@@ -1,5 +1,4 @@
-# Gesetz, betreffend die Unzulässigkeit der Pfändung von
-Eisenbahnfahrbetriebsmitteln
+# Gesetz, betreffend die Unzulässigkeit der Pfändung von Eisenbahnfahrbetriebsmitteln
 
 **Abkürzung:** EBPfSchG
 **Ausfertigungsdatum:** 1886-05-03
@@ -8,6 +7,8 @@ Eisenbahnfahrbetriebsmitteln
 ---
 
 ### Eingangsformel
+
+Wir ... verordnen im Namen des Reichs, nach erfolgter Zustimmung des Bundesrats und des Reichstags, was folgt:
 
 ### (XXXX)
 

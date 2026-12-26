@@ -1,5 +1,4 @@
-# Verordnung über die Prüfung zum anerkannten Abschluß Geprüfter
-Leasingfachwirt/Geprüfte Leasingfachwirtin
+# Verordnung über die Prüfung zum anerkannten Abschluß Geprüfter Leasingfachwirt/Geprüfte Leasingfachwirtin
 
 **Abkürzung:** LeasFachwirtPrV
 **Ausfertigungsdatum:** 1995-11-30
@@ -36,6 +35,8 @@ Auf Grund des § 46 Abs. 2 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 2. eine mit Erfolg abgelegte Abschlußprüfung in einem anerkannten kaufmännischen oder verwaltenden Ausbildungsberuf und danach eine mindestens dreijährige Berufspraxis oder
 
 3. eine mindestens sechsjährige Berufspraxis
+
+nachweist. Die Berufspraxis im Sinne des Satzes 1 muß in Tätigkeiten abgeleistet sein, die inhaltlich wesentliche Bezüge zum Leasinggeschäft haben.
 
 (2) Abweichend von Absatz 1 kann zur Prüfung auch zugelassen werden, wer durch Vorlage von Zeugnissen oder auf andere Weise glaubhaft macht, daß er Kenntnisse, Fertigkeiten und Erfahrungen erworben hat, die die Zulassung zur Prüfung rechtfertigen.
 
@@ -75,7 +76,9 @@ Auf Grund des § 46 Abs. 2 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 
 6. Konjunktur und Wirtschaftswachstum,
 
-7. Abgrenzung: Betriebswirtschaftslehre - Volkswirtschaftslehre,
+7. Abgrenzung:
+
+Betriebswirtschaftslehre - Volkswirtschaftslehre,
 
 8. Verhältnis Ökonomie - Ökologie,
 
@@ -89,19 +92,75 @@ Auf Grund des § 46 Abs. 2 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 
 (3) Im Prüfungsfach "Unternehmensführung, Personalwirtschaft und Betriebsorganisation" soll die zu prüfende Person nachweisen, daß sie Aufgaben und Ziele der betrieblichen Organisation kennt und als Grundlage für die Unternehmensführung einzuordnen versteht. Sie soll ferner nachweisen, daß sie die Instrumente der Unternehmens- und Mitarbeiterführung kennt und zur Lösung betrieblicher Aufgaben einsetzen kann. In diesem Rahmen können geprüft werden:
 
-1. Unternehmensführung:a)Grundlagen,b)Ziele, Planung und Planungstechniken,c)Mitarbeiterführung; Grundlagen, Ziele, Planung und Planungstechniken, Mitarbeiterführung;
+1. Unternehmensführung:
 
-2. Personalwirtschaft:a)Personalplanung,b)Aufgaben und Organisation der betrieblichen Personalwirtschaft,c)Personalbeurteilung und -entwicklung,d)Entgeltformen,e)Führungsverhalten im Betrieb,f)betriebliches Bildungswesen,g)betriebliches Sozialwesen,h)betriebliche Mitbestimmung,i)Arbeits- und Sozialrecht; Personalplanung, Aufgaben und Organisation der betrieblichen Personalwirtschaft, Personalbeurteilung und -entwicklung, Entgeltformen, Führungsverhalten im Betrieb, betriebliches Bildungswesen, betriebliches Sozialwesen, betriebliche Mitbestimmung, Arbeits- und Sozialrecht;
+a) Grundlagen,
 
-3. Betriebsorganisation:a)Grundlagen,b)Aufbauorganisation,c)Ablauforganisation,d)Phasen und Methoden des Organisierens,e)Informations- und Kommunikationstechniken. Grundlagen, Aufbauorganisation, Ablauforganisation, Phasen und Methoden des Organisierens, Informations- und Kommunikationstechniken.
+b) Ziele, Planung und Planungstechniken,
+
+c) Mitarbeiterführung;
+
+2. Personalwirtschaft:
+
+a) Personalplanung,
+
+b) Aufgaben und Organisation der betrieblichen Personalwirtschaft,
+
+c) Personalbeurteilung und -entwicklung,
+
+d) Entgeltformen,
+
+e) Führungsverhalten im Betrieb,
+
+f) betriebliches Bildungswesen,
+
+g) betriebliches Sozialwesen,
+
+h) betriebliche Mitbestimmung,
+
+i) Arbeits- und Sozialrecht;
+
+3. Betriebsorganisation:
+
+a) Grundlagen,
+
+b) Aufbauorganisation,
+
+c) Ablauforganisation,
+
+d) Phasen und Methoden des Organisierens,
+
+e) Informations- und Kommunikationstechniken.
 
 (4) Im Prüfungsfach "Recht mit besonderem Bezug zum Leasing" soll die zu prüfende Person nachweisen, daß sie mit den Grundsätzen des Zivilrechts, des Handels- und Gesellschaftsrechts und des Verfahrensrechts vertraut ist und sie bei der Abwicklung von Leasinggeschäften anwenden kann. In diesem Rahmen können praxisbezogene Rechtsfragen aus folgenden Gebieten geprüft werden:
 
-1. Zivilrecht:a)Rechtsquellen,b)Grundlagen des Vertragsrechts,c)Eigentum und Besitz,d)Grundstücksrecht,e)Allgemeine Geschäftsbedingungen,f)Sicherungsrechte; Rechtsquellen, Grundlagen des Vertragsrechts, Eigentum und Besitz, Grundstücksrecht, Allgemeine Geschäftsbedingungen, Sicherungsrechte;
+1. Zivilrecht:
 
-2. Handels- und Gesellschaftsrecht:a)Kaufmann, Handelsregister und Firma,b)Rechtsformen der Unternehmen,c)Gesellschaftsrecht; Kaufmann, Handelsregister und Firma, Rechtsformen der Unternehmen, Gesellschaftsrecht;
+a) Rechtsquellen,
 
-3. Gerichtliche Verfahren:a)Erkenntnisverfahren (Mahnverfahren, Klage),b)Zwangsvollstreckungsverfahren. Erkenntnisverfahren (Mahnverfahren, Klage), Zwangsvollstreckungsverfahren.
+b) Grundlagen des Vertragsrechts,
+
+c) Eigentum und Besitz,
+
+d) Grundstücksrecht,
+
+e) Allgemeine Geschäftsbedingungen,
+
+f) Sicherungsrechte;
+
+2. Handels- und Gesellschaftsrecht:
+
+a) Kaufmann, Handelsregister und Firma,
+
+b) Rechtsformen der Unternehmen,
+
+c) Gesellschaftsrecht;
+
+3. Gerichtliche Verfahren:
+
+a) Erkenntnisverfahren (Mahnverfahren, Klage),
+
+b) Zwangsvollstreckungsverfahren.
 
 (5) Die Prüfung in dem in Absatz 1 Nr. 1 genannten Prüfungsfach ist mündlich, in den in Absatz 1 Nr. 2 und 3 genannten Prüfungsfächern schriftlich durchzuführen.
 
@@ -127,29 +186,99 @@ Auf Grund des § 46 Abs. 2 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 
 (2) Im Prüfungsfach "Allgemeine Leasinglehre" soll die zu prüfende Person nachweisen, daß sie den Leasingmarkt und die Grundlagen des Leasinggeschäfts kennt und mit den Leasingvertragsmodellen sowie deren Vorbereitung und Abwicklung vertraut ist. In diesem Rahmen können geprüft werden:
 
-1. Grundlagen des Leasing:a)Grundbegriffe,b)der Leasingmarkt (Anbieter, Nachfrager, Objekte),c)betriebs- und finanzwirtschaftliche Wirkungen des Leasing; Grundbegriffe, der Leasingmarkt (Anbieter, Nachfrager, Objekte), betriebs- und finanzwirtschaftliche Wirkungen des Leasing;
+1. Grundlagen des Leasing:
 
-2. Leasingvertrag:a)zivil-, handels- und steuerrechtliche Rahmenbedingungen,b)Einflußfaktoren auf die Vertragsgestaltung,c)Vertragsmodelle; zivil-, handels- und steuerrechtliche Rahmenbedingungen, Einflußfaktoren auf die Vertragsgestaltung, Vertragsmodelle;
+a) Grundbegriffe,
 
-3. Antragsbearbeitung und Engagementabwicklung:a)Prüfung des Leasingantrages,b)Bonitätsprüfung,c)Voraussetzungen für den Vertragsanlauf,d)Verwaltung und laufende Engagementbetreuung,e)Überwachung und Bearbeitung kritischer Engagements. Prüfung des Leasingantrages, Bonitätsprüfung, Voraussetzungen für den Vertragsanlauf, Verwaltung und laufende Engagementbetreuung, Überwachung und Bearbeitung kritischer Engagements.
+b) der Leasingmarkt (Anbieter, Nachfrager, Objekte),
+
+c) betriebs- und finanzwirtschaftliche Wirkungen des Leasing;
+
+2. Leasingvertrag:
+
+a) zivil-, handels- und steuerrechtliche Rahmenbedingungen,
+
+b) Einflußfaktoren auf die Vertragsgestaltung,
+
+c) Vertragsmodelle;
+
+3. Antragsbearbeitung und Engagementabwicklung:
+
+a) Prüfung des Leasingantrages,
+
+b) Bonitätsprüfung,
+
+c) Voraussetzungen für den Vertragsanlauf,
+
+d) Verwaltung und laufende Engagementbetreuung,
+
+e) Überwachung und Bearbeitung kritischer Engagements.
 
 (3) Im Prüfungsfach "Immobilien-Leasing" soll die zu prüfende Person nachweisen, daß sie den Immobilien-Leasingmarkt kennt und mit den Grundlagen des Immobilien-Leasinggeschäfts sowie mit den dafür in Frage kommenden Vertragsmodellen und deren Abwicklung vertraut ist. In diesem Rahmen können geprüft werden:
 
-1. die Immobilien-Leasinggesellschaft:a)Rechtsformen,b)Gestaltungsmöglichkeiten; Rechtsformen, Gestaltungsmöglichkeiten;
+1. die Immobilien-Leasinggesellschaft:
 
-2. der Immobilien-Leasingvertrag:a)zivil- und steuerrechtliche Aspekte,b)Vertragsgestaltung; zivil- und steuerrechtliche Aspekte, Vertragsgestaltung;
+a) Rechtsformen,
 
-3. Antragsbearbeitung und Engagementabwicklung:a)Standort- und Objektanalyse,b)Investitionskosten,c)Bewertungsfragen,d)Objektbegleitung während der Bauphase und Bauendabrechnung,e)Versicherungen,f)Objektmanagement,g)Objektverwertung. Standort- und Objektanalyse, Investitionskosten, Bewertungsfragen, Objektbegleitung während der Bauphase und Bauendabrechnung, Versicherungen, Objektmanagement, Objektverwertung.
+b) Gestaltungsmöglichkeiten;
+
+2. der Immobilien-Leasingvertrag:
+
+a) zivil- und steuerrechtliche Aspekte,
+
+b) Vertragsgestaltung;
+
+3. Antragsbearbeitung und Engagementabwicklung:
+
+a) Standort- und Objektanalyse,
+
+b) Investitionskosten,
+
+c) Bewertungsfragen,
+
+d) Objektbegleitung während der Bauphase und Bauendabrechnung,
+
+e) Versicherungen,
+
+f) Objektmanagement,
+
+g) Objektverwertung.
 
 (4) Im Prüfungsfach "Bilanzierung, Finanzierung und Kalkulation" soll die zu prüfende Person nachweisen, daß sie die für Leasinggesellschaften geltenden Bilanzierungs- und Bewertungsgrundsätze einschließlich der Besonderheiten im Immobilien-Leasing kennt. Sie soll zeigen, daß sie die Finanzierungsregeln sowie die Vor- und Nachteile der verschiedenen Finanzierungsarten darstellen kann. Sie soll ferner die Grundlagen der Preiskalkulation und die anzuwendenden Kalkulationsverfahren beherrschen. In diesem Rahmen können geprüft werden:
 
-1. Jahresabschluß der Leasinggesellschaften:a)Bilanz,b)Gewinn- und Verlustrechnung,c)Lagebericht,d)Bilanzpolitik; Bilanz, Gewinn- und Verlustrechnung, Lagebericht, Bilanzpolitik;
+1. Jahresabschluß der Leasinggesellschaften:
 
-2. Finanzierung von Leasingverträgen:a)Bedarfsermittlung,b)Bedarfsdeckung,c)Grundsätze der Finanzierung,d)Finanzierungsarten; Bedarfsermittlung, Bedarfsdeckung, Grundsätze der Finanzierung, Finanzierungsarten;
+a) Bilanz,
 
-3. Grundlagen der Preiskalkulation:a)Kostenbegriffe und Komponenten der Kalkulation,b)Kalkulationsverfahren und ihre Voraussetzungen; Kostenbegriffe und Komponenten der Kalkulation, Kalkulationsverfahren und ihre Voraussetzungen;
+b) Gewinn- und Verlustrechnung,
 
-4. Besonderheiten im Immobilien-Leasing:a)Bilanzierung,b)objektbezogene Einzelfinanzierung,c)Mietpreiskalkulation. Bilanzierung, objektbezogene Einzelfinanzierung, Mietpreiskalkulation.
+c) Lagebericht,
+
+d) Bilanzpolitik;
+
+2. Finanzierung von Leasingverträgen:
+
+a) Bedarfsermittlung,
+
+b) Bedarfsdeckung,
+
+c) Grundsätze der Finanzierung,
+
+d) Finanzierungsarten;
+
+3. Grundlagen der Preiskalkulation:
+
+a) Kostenbegriffe und Komponenten der Kalkulation,
+
+b) Kalkulationsverfahren und ihre Voraussetzungen;
+
+4. Besonderheiten im Immobilien-Leasing:
+
+a) Bilanzierung,
+
+b) objektbezogene Einzelfinanzierung,
+
+c) Mietpreiskalkulation.
 
 (5) Im Prüfungsfach "Situationsbezogenes Fachgespräch" soll die zu prüfende Person nachweisen, daß sie in der Lage ist, ihr Berufswissen in unternehmenstypischen Situationen anzuwenden und sachgerechte Lösungen vorzuschlagen. Dabei ist von einer praxisbezogenen Situationsaufgabe auszugehen.
 
@@ -229,11 +358,71 @@ Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 1 — (zu den §§ 7 und 8)
+### Anlage 1 — (zu den §§ 7 und 8) Bewertungsmaßstab und -schlüssel
+
+Fundstelle: BGBl. I 2019, 2195 - 2196)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 2 — (zu § 9)
+### Anlage 2 — (zu § 9) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2019, 2196)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -246,6 +435,8 @@ Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 5. Bezeichnung und Fundstelle dieser Fortbildungsordnung nach den Angaben im Bundesgesetzblatt unter Berücksichtigung erfolgter Änderungen dieser Verordnung,
 
 6. Datum der Ausstellung des Zeugnisses samt Unterschrift der zuständigen Stelle.
+
+Teil B – Zeugnis mit Prüfungsergebnissen:
 
 Alle Angaben des Teils A sowie zusätzlich:
 

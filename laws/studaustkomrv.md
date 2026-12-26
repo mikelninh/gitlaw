@@ -1,6 +1,4 @@
-# Verordnung über die Gewährung von Vorrechten und Befreiungen an die
-Kommission für den Studenten- und Dozentenaustausch zwischen der Bundesrepublik
-Deutschland und den Vereinigten Staaten von Amerika
+# Verordnung über die Gewährung von Vorrechten und Befreiungen an die Kommission für den Studenten- und Dozentenaustausch zwischen der Bundesrepublik Deutschland und den Vereinigten Staaten von Amerika
 
 **Abkürzung:** StudAustKomRV
 **Ausfertigungsdatum:** 1964-01-17

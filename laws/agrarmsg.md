@@ -2,7 +2,8 @@
 
 **Abkürzung:** AgrarMSG
 **Ausfertigungsdatum:** 2013-04-20
-**Stand:** Neugefasst durch Bek. v. 24.8.2021 I 4036;
+**Stand:** zuletzt geändert durch Art. 2 G v. 11.1.2026 I Nr. 8
+**Hinweis:** Neugefasst durch Bek. v. 24.8.2021 I 4036;
 
 ---
 
@@ -14,7 +15,13 @@
 
 (1) Dieses Gesetz regelt in Umsetzung und Durchführung der Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union (Unionsrecht)
 
-1. die staatliche Anerkennung von a)Erzeugerorganisationen und Vereinigungen von Erzeugerorganisationen (Vereinigungen) undb)Branchenverbänden,soweit sich deren Tätigkeit auf Agrarerzeugnisse bezieht (Agrarorganisationen), Erzeugerorganisationen und Vereinigungen von Erzeugerorganisationen (Vereinigungen) und Branchenverbänden,
+1. die staatliche Anerkennung von
+
+a) Erzeugerorganisationen und Vereinigungen von Erzeugerorganisationen (Vereinigungen) und
+
+b) Branchenverbänden,
+
+soweit sich deren Tätigkeit auf Agrarerzeugnisse bezieht (Agrarorganisationen),
 
 2. die Freistellung vom Kartellverbot von Agrarorganisationen einschließlich im Unionsrecht geregelter Organisationen und Verbände, die mit Agrarorganisationen vergleichbar sind,
 
@@ -34,23 +41,55 @@
 
 2. nicht anerkannter Vereinigungen landwirtschaftlicher Erzeugerbetriebe und nicht anerkannter Vereinigungen solcher Vereinigungen (sonstiger Vereinigungen),
 
+soweit eine Erstreckung von Vorschriften dieses Gesetzes sachlich gerechtfertigt oder unionsrechtlich zwingend ist.
+
 ### § 2 — Begriffsbestimmungen; Verordnungsermächtigung
 
 (1) Für dieses Gesetz gelten die folgenden Begriffsbestimmungen:
 
-1. Agrarerzeugnis ist a)ein im Wege der Urerzeugung gewonnenes Erzeugnis der Landwirtschaft (Agrarurerzeugnis) oderb)ein Erzeugnis, das aus einem Agrarurerzeugnis durch Bearbeitung oder Verarbeitung gewonnen wird (Agrarverarbeitungserzeugnis),soweit das jeweilige Erzeugnis in Anhang I des Vertrages über die Arbeitsweise der Europäischen Union angeführt ist; ein im Wege der Urerzeugung gewonnenes Erzeugnis der Landwirtschaft (Agrarurerzeugnis) oder ein Erzeugnis, das aus einem Agrarurerzeugnis durch Bearbeitung oder Verarbeitung gewonnen wird (Agrarverarbeitungserzeugnis),
+1. Agrarerzeugnis ist
 
-2. Fischereierzeugnis ist a)ein durch Fischerei oder Aquakultur gewonnenes Erzeugnis der Fischerei (Fischereiurerzeugnis) oderb)ein Erzeugnis, das aus einem Fischereiurerzeugnis durch Bearbeitung oder Verarbeitung gewonnen wird (Fischereiverarbeitungserzeugnis),soweit das jeweilige Erzeugnis in Anhang I des Vertrages über die Arbeitsweise der Europäischen Union angeführt ist; ein durch Fischerei oder Aquakultur gewonnenes Erzeugnis der Fischerei (Fischereiurerzeugnis) oder ein Erzeugnis, das aus einem Fischereiurerzeugnis durch Bearbeitung oder Verarbeitung gewonnen wird (Fischereiverarbeitungserzeugnis),
+a) ein im Wege der Urerzeugung gewonnenes Erzeugnis der Landwirtschaft (Agrarurerzeugnis) oder
+
+b) ein Erzeugnis, das aus einem Agrarurerzeugnis durch Bearbeitung oder Verarbeitung gewonnen wird (Agrarverarbeitungserzeugnis),
+
+soweit das jeweilige Erzeugnis in Anhang I des Vertrages über die Arbeitsweise der Europäischen Union angeführt ist;
+
+2. Fischereierzeugnis ist
+
+a) ein durch Fischerei oder Aquakultur gewonnenes Erzeugnis der Fischerei (Fischereiurerzeugnis) oder
+
+b) ein Erzeugnis, das aus einem Fischereiurerzeugnis durch Bearbeitung oder Verarbeitung gewonnen wird (Fischereiverarbeitungserzeugnis),
+
+soweit das jeweilige Erzeugnis in Anhang I des Vertrages über die Arbeitsweise der Europäischen Union angeführt ist;
 
 3. Lebensmittelerzeugnis ist ein Lebensmittel, das aus mindestens einem Agrar- oder Fischereierzeugnis hergestellt worden ist, einschließlich Getränken auf Wasserbasis, bei deren Herstellung mindestens ein Agrar- oder Fischereierzeugnis verwendet worden ist;
 
 4. verderbliche Agrar-, Fischerei- und Lebensmittelerzeugnisse sind solche Agrar-, Fischerei- und Lebensmittelerzeugnisse, bei denen auf Grund ihrer Beschaffenheit oder auf Grund ihrer Verarbeitungsstufe davon auszugehen ist, dass sie innerhalb von 30 Tagen nach der Ernte oder der Erzeugung, jeweils ohne Berücksichtigung etwaiger Schutzmaßnahmen, oder innerhalb von 30 Tagen nach der Verarbeitung nicht mehr zum Verkauf geeignet sind;
 
-5. Käufer ist a)jede natürliche oder juristische Person, die eine wirtschaftliche Tätigkeit ausübt, einschließlich Gruppen natürlicher oder juristischer Personen wie Zusammenschlüsse von Erzeugern und Vereinigungen solcher Zusammenschlüsse,b)jede Behörde in der Europäischen Union,die Agrar-, Fischerei- oder Lebensmittelerzeugnisse gegen Entgelt erwirbt, unabhängig davon, ob dem Erwerbsvorgang ein Kaufvertrag zugrunde liegt; jede natürliche oder juristische Person, die eine wirtschaftliche Tätigkeit ausübt, einschließlich Gruppen natürlicher oder juristischer Personen wie Zusammenschlüsse von Erzeugern und Vereinigungen solcher Zusammenschlüsse, jede Behörde in der Europäischen Union,
+5. Käufer ist
 
-6. Behörden sind a)Einrichtungen des öffentlichen Rechts,b)Zusammenschlüsse aus mindestens zwei Einrichtungen des öffentlichen Rechts; Einrichtungen des öffentlichen Rechts, Zusammenschlüsse aus mindestens zwei Einrichtungen des öffentlichen Rechts;
+a) jede natürliche oder juristische Person, die eine wirtschaftliche Tätigkeit ausübt, einschließlich Gruppen natürlicher oder juristischer Personen wie Zusammenschlüsse von Erzeugern und Vereinigungen solcher Zusammenschlüsse,
 
-7. Lieferant ist a)jeder Erzeuger eines Agrar- oder Fischereierzeugnisses,b)jede sonstige natürliche oder juristische Person,c)jede Mehrheit von Personen gemäß Buchstabe a oder Buchstabe b, insbesondere jeder Zusammenschluss von Erzeugern und jede Vereinigung solcher Zusammenschlüsse,der oder die Agrar-, Fischerei- oder Lebensmittelerzeugnisse gegen Entgelt veräußert, unabhängig davon, ob dem Veräußerungsvorgang ein Kaufvertrag zugrunde liegt. jeder Erzeuger eines Agrar- oder Fischereierzeugnisses, jede sonstige natürliche oder juristische Person, jede Mehrheit von Personen gemäß Buchstabe a oder Buchstabe b, insbesondere jeder Zusammenschluss von Erzeugern und jede Vereinigung solcher Zusammenschlüsse,
+b) jede Behörde in der Europäischen Union,
+
+die Agrar-, Fischerei- oder Lebensmittelerzeugnisse gegen Entgelt erwirbt, unabhängig davon, ob dem Erwerbsvorgang ein Kaufvertrag zugrunde liegt;
+
+6. Behörden sind
+
+a) Einrichtungen des öffentlichen Rechts,
+
+b) Zusammenschlüsse aus mindestens zwei Einrichtungen des öffentlichen Rechts;
+
+7. Lieferant ist
+
+a) jeder Erzeuger eines Agrar- oder Fischereierzeugnisses,
+
+b) jede sonstige natürliche oder juristische Person,
+
+c) jede Mehrheit von Personen gemäß Buchstabe a oder Buchstabe b, insbesondere jeder Zusammenschluss von Erzeugern und jede Vereinigung solcher Zusammenschlüsse,
+
+der oder die Agrar-, Fischerei- oder Lebensmittelerzeugnisse gegen Entgelt veräußert, unabhängig davon, ob dem Veräußerungsvorgang ein Kaufvertrag zugrunde liegt.
 
 (2) Abweichend von Absatz 1 Nummer 1 ist ein nicht in Anhang I des Vertrages über die Arbeitsweise der Europäischen Union angeführtes Agrarerzeugnis ein Agrarerzeugnis im Sinne des Teils 2 dieses Gesetzes, soweit
 
@@ -78,11 +117,39 @@
 
 1. die Agrarerzeugnisse, für die jeweils Agrarorganisationen anerkannt werden, zu bestimmen,
 
-2. die Voraussetzungen, bei deren Vorliegen eine Agrarorganisation anerkannt wird, festzulegen, insbesondere a)die von den Agrarorganisationen zu verfolgenden Ziele,b)Erforderlichkeit und Inhalt einer Satzung oder eines vergleichbaren Rechtsaktes, in dem insbesondere die Ziele der Agrarorganisation sowie die Rechte und Pflichten der Mitglieder beschrieben sind (Satzung),c)im Falle einer Erzeugerorganisation oder Vereinigung bezüglich der von der jeweiligen Agrarorganisation erfassten Agrarerzeugnisse aa)Mindestmengen,bb)Mindestmarktwerte,cc)Mindestanbauflächen,d)Anforderungen an die Mitgliedschaft, insbesondere aa)eine Mindestmitgliederzahl,bb)die Mitgliedschaft in mehr als einer Agrarorganisation,cc)im Falle einer Erzeugerorganisation oder Vereinigung die Pflicht zur Andienung der Erzeugnisse der Mitglieder, die von den Agrarorganisationen zu verfolgenden Ziele, Erforderlichkeit und Inhalt einer Satzung oder eines vergleichbaren Rechtsaktes, in dem insbesondere die Ziele der Agrarorganisation sowie die Rechte und Pflichten der Mitglieder beschrieben sind (Satzung), im Falle einer Erzeugerorganisation oder Vereinigung bezüglich der von der jeweiligen Agrarorganisation erfassten Agrarerzeugnisse aa)Mindestmengen,bb)Mindestmarktwerte,cc)Mindestanbauflächen, Mindestmengen, Mindestmarktwerte, Mindestanbauflächen, Anforderungen an die Mitgliedschaft, insbesondere aa)eine Mindestmitgliederzahl,bb)die Mitgliedschaft in mehr als einer Agrarorganisation,cc)im Falle einer Erzeugerorganisation oder Vereinigung die Pflicht zur Andienung der Erzeugnisse der Mitglieder, eine Mindestmitgliederzahl, die Mitgliedschaft in mehr als einer Agrarorganisation, im Falle einer Erzeugerorganisation oder Vereinigung die Pflicht zur Andienung der Erzeugnisse der Mitglieder,
+2. die Voraussetzungen, bei deren Vorliegen eine Agrarorganisation anerkannt wird, festzulegen, insbesondere
+
+a) die von den Agrarorganisationen zu verfolgenden Ziele,
+
+b) Erforderlichkeit und Inhalt einer Satzung oder eines vergleichbaren Rechtsaktes, in dem insbesondere die Ziele der Agrarorganisation sowie die Rechte und Pflichten der Mitglieder beschrieben sind (Satzung),
+
+c) im Falle einer Erzeugerorganisation oder Vereinigung bezüglich der von der jeweiligen Agrarorganisation erfassten Agrarerzeugnisse
+
+aa) Mindestmengen,
+
+bb) Mindestmarktwerte,
+
+cc) Mindestanbauflächen,
+
+d) Anforderungen an die Mitgliedschaft, insbesondere
+
+aa) eine Mindestmitgliederzahl,
+
+bb) die Mitgliedschaft in mehr als einer Agrarorganisation,
+
+cc) im Falle einer Erzeugerorganisation oder Vereinigung die Pflicht zur Andienung der Erzeugnisse der Mitglieder,
 
 3. Einzelheiten über die Bestimmung des Hauptsitzes zu treffen,
 
-4. das Verfahren der Anerkennung, insbesondere hinsichtlich a)des Ruhens der Anerkennung,b)der Anerkennung von Agrarorganisationen, die Länder oder Mitgliedstaaten übergreifend tätig sind, undc)der Beteiligung der zuständigen Kartellbehörden,zu regeln und des Ruhens der Anerkennung, der Anerkennung von Agrarorganisationen, die Länder oder Mitgliedstaaten übergreifend tätig sind, und der Beteiligung der zuständigen Kartellbehörden,
+4. das Verfahren der Anerkennung, insbesondere hinsichtlich
+
+a) des Ruhens der Anerkennung,
+
+b) der Anerkennung von Agrarorganisationen, die Länder oder Mitgliedstaaten übergreifend tätig sind, und
+
+c) der Beteiligung der zuständigen Kartellbehörden,
+
+zu regeln und
 
 5. die Anerkennung vor einer missbräuchlichen Nutzung zu schützen.
 
@@ -91,6 +158,8 @@
 1. in Rechtsverordnungen nach Absatz 1 Nummer 1 die Ermächtigung im Hinblick auf Branchenverbände, die Erzeugnisse aus dem Weinbereich betreffen, die in Anhang I des Vertrages über die Arbeitsweise der Europäischen Union angeführt sind, auf die Landesregierungen übertragen werden und
 
 2. in Rechtsverordnungen nach Absatz 1 Nummer 2 Buchstabe c und d Doppelbuchstabe aa die jeweilige Ermächtigung ganz oder teilweise auf die Landesregierungen übertragen werden.
+
+Die Landesregierungen können die Ermächtigung durch Rechtsverordnung auf oberste Landesbehörden übertragen.
 
 (3) Eine Agrarorganisation darf zu keinem Zeitpunkt in dem von der Anerkennung umfassten Bereich den Wettbewerb ausschließen.
 
@@ -114,6 +183,8 @@
 
 3. hat die Agrarorganisation einschließlich des von der Allgemeinverbindlichkeit erfassten räumlichen Bereichs anzuführen und die jeweilige Vorschrift im Wortlaut zu enthalten.
 
+Der Antrag kann wiederholt gestellt werden.
+
 (4) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Wirtschaft und Klimaschutz durch Rechtsverordnung, die mit Ausnahme der Regelung zu Nummer 1 der Zustimmung des Bundesrates bedarf, zu regeln
 
 1. nach Maßgabe des Satzes 2 die Erzeugnisbereiche, für die eine Rechtsverordnung nach Absatz 1 erlassen werden kann,
@@ -123,6 +194,8 @@
 3. die Voraussetzungen und das Verfahren für die vorzeitige Aufhebung einer Rechtsverordnung nach Absatz 1, einschließlich von Mitteilungspflichten,
 
 4. die Voraussetzungen für die Bestimmung des Repräsentativitätsgrads eines Branchenverbands nach Maßgabe des Unionsrechts, soweit das Unionsrecht den Repräsentativitätsgrad nicht abschließend regelt.
+
+Die Einbeziehung eines Erzeugnisbereichs nach Satz 1 Nummer 1 darf nur erfolgen, soweit dies zur Verhinderung oder Beseitigung von Nachteilen für die Entwicklung des jeweils betroffenen Erzeugnisbereichs zweckmäßig ist.
 
 (5) Für die vorzeitige Aufhebung einer Rechtsverordnung nach Absatz 1 sind das Einvernehmen des Bundesministeriums für Wirtschaft und Klimaschutz und die Zustimmung des Bundesrates nicht erforderlich.
 
@@ -150,6 +223,8 @@
 
 2. die Ausübung von Optionen vorgenommen
 
+werden, soweit es zur Beseitigung des schweren Ungleichgewichts auf den Märkten sachlich gerechtfertigt ist.
+
 (3) Soweit ein Rechtsakt der Europäischen Union die Nichtanwendung von Artikel 101 Absatz 1 des Vertrags über die Arbeitsweise der Europäischen Union auf Vereinbarungen und Beschlüsse im Sinne des Absatzes 1 Satz 1 anordnet, gilt das Verbot des § 1 des Gesetzes gegen Wettbewerbsbeschränkungen für solche Vereinbarungen und Beschlüsse nicht. Rechtsverordnungen nach Absatz 1, auch in Verbindung mit Absatz 2, können auch für die Durchführung des Satzes 1 erlassen werden. In Rechtsverordnungen nach Satz 2 können auch Pflichten zur Mitteilung der Vereinbarungen und Beschlüsse an die zuständige Behörde vorgesehen werden.
 
 ### § 8 — Agrarorganisationenregister; Verordnungsermächtigungen
@@ -165,6 +240,8 @@
 4. die Angaben nach Absatz 3 und
 
 5. die Angaben nach einer Rechtsverordnung auf Grund des Absatzes 4
+
+enthält.
 
 (2) Auskünfte aus dem Register können im Wege des automatisierten Abrufs über das Internet erteilt werden. Beim automatisierten Abruf über das Internet sind dem jeweiligen Stand der Technik entsprechende Maßnahmen zur Sicherstellung von Datenschutz und Datensicherheit zu treffen.
 
@@ -202,9 +279,21 @@
 
 (1) Dieser Abschnitt gilt für den Verkauf von Agrar-, Fischerei- und Lebensmittelerzeugnissen durch Lieferanten, die einen globalen Jahresumsatz von höchstens 350 000 000 Euro haben, an
 
-1. Käufer, die einen globalen Jahresumsatz von mehr als 2 000 000 Euro haben, sofern ihr globaler Jahresumsatz höher ist als der des Lieferanten, wobei folgende Pauschalierungen gelten: Stufeglobaler Jahresumsatz des Lieferantenglobaler Jahresumsatz des Käufers1bis 2 000 000 Euroüber 2 000 000 Euro2über 2 000 000 Euro bis 10 000 000 Euroüber 10 000 000 Euro3über 10 000 000 Euro bis 50 000 000 Euroüber 50 000 000 Euro4über 50 000 000 Euro bis 150 000 000 Euroüber 150 000 000 Euro5über 150 000 000 Euro bis 350 000 000 Euroüber 350 000 000 Euro oder
+1. Käufer, die einen globalen Jahresumsatz von mehr als 2 000 000 Euro haben, sofern ihr globaler Jahresumsatz höher ist als der des Lieferanten, wobei folgende Pauschalierungen gelten:
+
+| Stufe | globaler Jahresumsatz des Lieferanten | globaler Jahresumsatz des Käufers |
+| --- | --- | --- |
+| 1 | bis 2 000 000 Euro | über 2 000 000 Euro |
+| 2 | über 2 000 000 Euro bis 10 000 000 Euro | über 10 000 000 Euro |
+| 3 | über 10 000 000 Euro bis 50 000 000 Euro | über 50 000 000 Euro |
+| 4 | über 50 000 000 Euro bis 150 000 000 Euro | über 150 000 000 Euro |
+| 5 | über 150 000 000 Euro bis 350 000 000 Euro | über 350 000 000 Euro |
+
+oder
 
 2. Käufer, bei denen es sich um Behörden handelt,
+
+sofern mindestens eine der beiden Vertragsparteien ihren Sitz in Deutschland hat. Dieser Abschnitt gilt darüber hinaus auch für den Verkauf von Milch- und Fleischprodukten sowie von Obst-, Gemüse- und Gartenbauprodukten einschließlich Kartoffeln durch Lieferanten, die einen Jahresumsatz im jeweiligen Verkaufssegment in Deutschland von höchstens 4 000 000 000 Euro haben, an Käufer, wenn der globale Jahresumsatz des Lieferanten höchstens 15 000 000 000 Euro und nicht mehr als 20 Prozent des globalen Jahresumsatzes des Käufers beträgt.
 
 (2) Der Jahresumsatz und die Stufe gemäß der Tabelle in Absatz 1 Satz 1 Nummer 1 sind zum Zeitpunkt des Vertragsschlusses zwischen Lieferant und Käufer nach den Artikeln 3, 4 und 6 des Anhangs zu der Empfehlung der Kommission vom 6. Mai 2003 betreffend die Definition der Kleinstunternehmen sowie der kleinen und mittleren Unternehmen (2003/361/EG) (ABl. L 124 vom 20.5.2003, S. 36) in der jeweils geltenden Fassung zu bestimmen. Der Jahresumsatz ist im Einklang mit Artikel 4 Absatz 1 Satz 1 des Anhangs zu der Empfehlung 2003/361/EG auf Jahresbasis zu berechnen; hierzu ist der letzte Rechnungsabschluss heranzuziehen.
 
@@ -219,6 +308,8 @@
 1. für verderbliche Agrar-, Fischerei- oder Lebensmittelerzeugnisse innerhalb von 30 Tagen nach der Lieferung,
 
 2. für andere Agrar-, Fischerei- oder Lebensmittelerzeugnisse innerhalb von 60 Tagen nach der Lieferung.
+
+Wurde eine regelmäßige Lieferung vereinbart, so beginnt die Frist nach Satz 1 mit Ablauf des vereinbarten Lieferzeitraums, spätestens jedoch einen Monat nach der ersten Lieferung. Käufer und Lieferant können vereinbaren, dass abweichend von Satz 1 der Zeitpunkt des Zugangs einer Rechnung oder gleichwertigen Zahlungsaufstellung an die Stelle des Zeitpunkts der Lieferung oder des Ablaufs des Lieferzeitraums tritt.
 
 (3) Absatz 2 gilt nicht für
 
@@ -239,6 +330,8 @@ Der Käufer kann mit dem Lieferanten nicht wirksam vereinbaren, dass er nicht ve
 1. den geschuldeten Kaufpreis für die Erzeugnisse und
 
 2. die Kosten für die Beseitigung der Erzeugnisse, soweit die Erzeugnisse nicht mehr verwendbar sind.
+
+Satz 1 gilt nicht, wenn die nicht verkauften Erzeugnisse mindestens zwölf Monate weiter zum Verkauf geeignet sind.
 
 ### § 13 — Vereinbarung einer kurzfristigen Beendigung des Vertrages über den Kauf von verderblichen Erzeugnissen
 
@@ -304,7 +397,17 @@ Der Käufer hat dem Lieferanten auf Verlangen den Inhalt eines mündlich geschlo
 
 1. Rücknahme nicht verkaufter, an den Lieferanten zurückgeschickter Agrar-, Fischerei- oder Lebensmittelerzeugnisse im Sinne des § 12 Satz 2 ohne Zahlung des geschuldeten Kaufpreises oder
 
-2. Zahlungen oder Preisnachlässen für a)die Lagerung der gelieferten Agrar-, Fischerei- oder Lebensmittelerzeugnisse, wenn der Käufer ein Zusammenschluss der Lieferanten im Sinne des § 14 Satz 2 ist,b)die Listung der gelieferten Agrar-, Fischerei- oder Lebensmittelerzeugnisse bei deren Markteinführung,c)die Vermarktung der gelieferten Agrar-, Fischerei- oder Lebensmittelerzeugnisse, einschließlich Verkaufsangeboten, der Werbung, Preisnachlässen im Rahmen von Verkaufsaktionen sowie der Bereitstellung auf dem Markt, oderd)das Einrichten der Räumlichkeiten, in denen die Erzeugnisse des Lieferanten verkauft werden,ist unlauter, es sei denn, diese Handelspraktik wurde zuvor klar und eindeutig, insbesondere auch unter Beachtung des § 16, zwischen Käufer und Lieferant vereinbart. die Lagerung der gelieferten Agrar-, Fischerei- oder Lebensmittelerzeugnisse, wenn der Käufer ein Zusammenschluss der Lieferanten im Sinne des § 14 Satz 2 ist, die Listung der gelieferten Agrar-, Fischerei- oder Lebensmittelerzeugnisse bei deren Markteinführung, die Vermarktung der gelieferten Agrar-, Fischerei- oder Lebensmittelerzeugnisse, einschließlich Verkaufsangeboten, der Werbung, Preisnachlässen im Rahmen von Verkaufsaktionen sowie der Bereitstellung auf dem Markt, oder das Einrichten der Räumlichkeiten, in denen die Erzeugnisse des Lieferanten verkauft werden,
+2. Zahlungen oder Preisnachlässen für
+
+a) die Lagerung der gelieferten Agrar-, Fischerei- oder Lebensmittelerzeugnisse, wenn der Käufer ein Zusammenschluss der Lieferanten im Sinne des § 14 Satz 2 ist,
+
+b) die Listung der gelieferten Agrar-, Fischerei- oder Lebensmittelerzeugnisse bei deren Markteinführung,
+
+c) die Vermarktung der gelieferten Agrar-, Fischerei- oder Lebensmittelerzeugnisse, einschließlich Verkaufsangeboten, der Werbung, Preisnachlässen im Rahmen von Verkaufsaktionen sowie der Bereitstellung auf dem Markt, oder
+
+d) das Einrichten der Räumlichkeiten, in denen die Erzeugnisse des Lieferanten verkauft werden,
+
+ist unlauter, es sei denn, diese Handelspraktik wurde zuvor klar und eindeutig, insbesondere auch unter Beachtung des § 16, zwischen Käufer und Lieferant vereinbart.
 
 (2) Eine Vereinbarung zu Preisnachlässen im Rahmen von Verkaufsaktionen im Sinne des Absatzes 1 Nummer 2 Buchstabe c ist nur wirksam, wenn sich der Käufer auch verpflichtet, dem Lieferanten rechtzeitig vor Beginn der Verkaufsaktion in Textform den Aktionszeitraum und eine Schätzung der Menge der Erzeugnisse mitzuteilen, die zu dem niedrigeren Preis bestellt werden soll. Erfüllt der Käufer seine vertragliche Pflicht zur Unterrichtung des Lieferanten nicht, kann er den vereinbarten Preisnachlass nicht verlangen.
 
@@ -312,9 +415,15 @@ Der Käufer hat dem Lieferanten auf Verlangen den Inhalt eines mündlich geschlo
 
 Wurden Zahlungen oder Preisnachlässe nach § 20 Absatz 1 Nummer 2 zwischen Käufer und Lieferant vereinbart, kann der Lieferant verlangen, dass ihm der Käufer folgende Informationen in Textform übermittelt:
 
-1. eine Schätzung a)der Höhe der vereinbarten Zahlungen und Preisnachlässe je Einheit und der Anzahl der Einheiten oder,b)sofern eine Schätzung nach Buchstabe a nicht möglich ist, der Höhe der Zahlungen und Preisnachlässe insgesamt sowie der Höhe der vereinbarten Zahlungen und Preisnachlässe je Einheit und der Anzahl der Einheiten oder, sofern eine Schätzung nach Buchstabe a nicht möglich ist, der Höhe der Zahlungen und Preisnachlässe insgesamt sowie
+1. eine Schätzung
+
+a) der Höhe der vereinbarten Zahlungen und Preisnachlässe je Einheit und der Anzahl der Einheiten oder,
+
+b) sofern eine Schätzung nach Buchstabe a nicht möglich ist, der Höhe der Zahlungen und Preisnachlässe insgesamt sowie
 
 2. eine begründete Kostenschätzung.
+
+Satz 1 Nummer 2 gilt nicht für Vereinbarungen zu Preisnachlässen im Rahmen von Verkaufsaktionen.
 
 ### § 22 — Wirksamkeit des Vertrages
 
@@ -326,7 +435,23 @@ Wurden Zahlungen oder Preisnachlässe nach § 20 Absatz 1 Nummer 2 zwischen Käu
 
 Die Ausnutzung des wirtschaftlichen Ungleichgewichts zwischen dem Käufer und dem Lieferanten durch unlautere Handelspraktiken des Käufers ist verboten. Eine Ausnutzung des wirtschaftlichen Ungleichgewichts nach Satz 1 liegt ausschließlich vor, wenn der Käufer
 
-1. Vertragsbedingungen verwendet, die a)längere als die in § 11 Absatz 2 Satz 1 Nummer 1 oder 2 genannten Zahlungsfristen vorsehen,b)das Zurückschicken nicht verkaufter Agrar-, Fischerei- oder Lebensmittelerzeugnisse ohne Zahlung des geschuldeten Kaufpreises oder, soweit die Agrar-, Fischerei- oder Lebensmittelerzeugnisse nicht mehr verwendbar sind, ohne die Zahlung der Kosten der Beseitigung vorsehen, das nach § 12 Satz 1 nicht wirksam vereinbart werden kann,c)Fristen für die Beendigung des Vertrages oder die Abbestellung von Lieferungen vorsehen, die nach § 13 nicht wirksam vereinbart werden können,d)eine Beteiligung an den Lagerkosten vorsehen, die nach § 14 Satz 1 nicht wirksam vereinbart werden kann,e)Rechte zur Änderung des Vertrages durch den Käufer vorsehen, die nach § 15 nicht wirksam vereinbart werden können,f)eine Pflicht zur Kostenübernahme durch den Lieferanten vorsehen, die nach § 16 nicht wirksam vereinbart werden kann,g)eine Beteiligung an den Listungskosten vorsehen, die nach § 17 Satz 1 nicht wirksam vereinbart werden kann, oderh)eine Umgehung der Verbote nach den Buchstaben a bis e und g bewirken, längere als die in § 11 Absatz 2 Satz 1 Nummer 1 oder 2 genannten Zahlungsfristen vorsehen, das Zurückschicken nicht verkaufter Agrar-, Fischerei- oder Lebensmittelerzeugnisse ohne Zahlung des geschuldeten Kaufpreises oder, soweit die Agrar-, Fischerei- oder Lebensmittelerzeugnisse nicht mehr verwendbar sind, ohne die Zahlung der Kosten der Beseitigung vorsehen, das nach § 12 Satz 1 nicht wirksam vereinbart werden kann, Fristen für die Beendigung des Vertrages oder die Abbestellung von Lieferungen vorsehen, die nach § 13 nicht wirksam vereinbart werden können, eine Beteiligung an den Lagerkosten vorsehen, die nach § 14 Satz 1 nicht wirksam vereinbart werden kann, Rechte zur Änderung des Vertrages durch den Käufer vorsehen, die nach § 15 nicht wirksam vereinbart werden können, eine Pflicht zur Kostenübernahme durch den Lieferanten vorsehen, die nach § 16 nicht wirksam vereinbart werden kann, eine Beteiligung an den Listungskosten vorsehen, die nach § 17 Satz 1 nicht wirksam vereinbart werden kann, oder eine Umgehung der Verbote nach den Buchstaben a bis e und g bewirken,
+1. Vertragsbedingungen verwendet, die
+
+a) längere als die in § 11 Absatz 2 Satz 1 Nummer 1 oder 2 genannten Zahlungsfristen vorsehen,
+
+b) das Zurückschicken nicht verkaufter Agrar-, Fischerei- oder Lebensmittelerzeugnisse ohne Zahlung des geschuldeten Kaufpreises oder, soweit die Agrar-, Fischerei- oder Lebensmittelerzeugnisse nicht mehr verwendbar sind, ohne die Zahlung der Kosten der Beseitigung vorsehen, das nach § 12 Satz 1 nicht wirksam vereinbart werden kann,
+
+c) Fristen für die Beendigung des Vertrages oder die Abbestellung von Lieferungen vorsehen, die nach § 13 nicht wirksam vereinbart werden können,
+
+d) eine Beteiligung an den Lagerkosten vorsehen, die nach § 14 Satz 1 nicht wirksam vereinbart werden kann,
+
+e) Rechte zur Änderung des Vertrages durch den Käufer vorsehen, die nach § 15 nicht wirksam vereinbart werden können,
+
+f) eine Pflicht zur Kostenübernahme durch den Lieferanten vorsehen, die nach § 16 nicht wirksam vereinbart werden kann,
+
+g) eine Beteiligung an den Listungskosten vorsehen, die nach § 17 Satz 1 nicht wirksam vereinbart werden kann, oder
+
+h) eine Umgehung der Verbote nach den Buchstaben a bis e und g bewirken,
 
 2. seine vertraglichen Zahlungspflichten nicht oder nicht innerhalb der in § 11 Absatz 2 Satz 1 Nummer 1 oder 2 vorgesehenen Frist erfüllt, es sei denn, der Käufer hat ein Recht, die Leistung zu verweigern,
 
@@ -356,9 +481,21 @@ Die Vorschriften des Gesetzes gegen Wettbewerbsbeschränkungen, insbesondere die
 
 1. der Lieferant;
 
-2. folgende wirtschaftliche Vereinigungen oder Zusammenschlüsse: a)eine wirtschaftliche Vereinigung von Lieferanten, deren Mitglied der Lieferant ist, oderb)ein Zusammenschluss von wirtschaftlichen Lieferantenvereinigungen, aa)dessen Mitglied der Lieferant ist oderbb)dessen Mitglied eine Lieferantenvereinigung ist, in der der Lieferant Mitglied ist,wenn der Lieferant diese Vereinigung oder den Zusammenschluss mit der Einlegung der Beschwerde beauftragt hat; eine wirtschaftliche Vereinigung von Lieferanten, deren Mitglied der Lieferant ist, oder ein Zusammenschluss von wirtschaftlichen Lieferantenvereinigungen, aa)dessen Mitglied der Lieferant ist oderbb)dessen Mitglied eine Lieferantenvereinigung ist, in der der Lieferant Mitglied ist,wenn der Lieferant diese Vereinigung oder den Zusammenschluss mit der Einlegung der Beschwerde beauftragt hat; dessen Mitglied der Lieferant ist oder dessen Mitglied eine Lieferantenvereinigung ist, in der der Lieferant Mitglied ist,
+2. folgende wirtschaftliche Vereinigungen oder Zusammenschlüsse:
+
+a) eine wirtschaftliche Vereinigung von Lieferanten, deren Mitglied der Lieferant ist, oder
+
+b) ein Zusammenschluss von wirtschaftlichen Lieferantenvereinigungen,
+
+aa) dessen Mitglied der Lieferant ist oder
+
+bb) dessen Mitglied eine Lieferantenvereinigung ist, in der der Lieferant Mitglied ist,
+
+wenn der Lieferant diese Vereinigung oder den Zusammenschluss mit der Einlegung der Beschwerde beauftragt hat;
 
 3. andere unabhängige juristische Personen, die mit ihrer Tätigkeit keinen Erwerbszweck verfolgen und die ein berechtigtes Interesse daran haben, Lieferanten zu vertreten, wenn sie der Lieferant mit der Einlegung der Beschwerde beauftragt hat.
+
+In der Beschwerde ist darzulegen, gegen welche der nach § 23 Satz 2 in Verbindung mit den §§ 11 bis 21 und in Verbindung mit § 4 des Gesetzes zum Schutz von Geschäftsgeheimnissen verbotenen Handelspraktiken der Käufer gegenüber dem Lieferanten verstoßen haben soll.
 
 (2) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Wirtschaft und Klimaschutz durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, das Beschwerdeverfahren näher zu regeln.
 
@@ -369,6 +506,8 @@ Die Vorschriften des Gesetzes gegen Wettbewerbsbeschränkungen, insbesondere die
 1. die Identität des von der unlauteren Handelspraktik Betroffenen zu schützen sowie
 
 2. alle sonstigen Informationen, deren Offenlegung nach Ansicht des von der unlauteren Handelspraktik Betroffenen seinen Interessen schaden würde, zu schützen.
+
+In dem Antrag ist anzugeben, welche Informationen aus der Beschwerde vertraulich zu behandeln sind.
 
 (2) Kann die Durchsetzungsbehörde die Untersuchung der Beschwerde nicht abschließen, ohne vertrauliche Informationen im Sinne des Absatzes 1 Satz 2 offenzulegen, so teilt sie dem Beschwerdeführer mit, dass sie das Verfahren einstellt, sofern der Beschwerdeführer nicht innerhalb einer angemessenen Frist der erforderlichen Offenlegung der Informationen zustimmt. Ist der Beschwerdeführer nicht der Betroffene, so kann der Beschwerdeführer nur nach Einwilligung des Betroffenen der Offenlegung zustimmen; die Einwilligung bedarf der Textform. Der Beschwerdeführer hat die Einwilligung zusammen mit der Zustimmungserklärung der Durchsetzungsbehörde vorzulegen.
 
@@ -389,6 +528,8 @@ Unbeschadet des Rechts des Lieferanten, nach § 25 eine Beschwerde einzulegen, u
 3. ihre nach Nummer 2 sowie nach § 55 Absatz 1 Nummer 1a und 1b gegenüber Käufern getroffenen Entscheidungen nach Maßgabe der Absätze 3 bis 5 zu veröffentlichen und
 
 4. Leitlinien zur Einstufung von Erzeugnissen als verderblich im Sinne des § 2 Absatz 1 Nummer 4 zu veröffentlichen.
+
+In Verfügungen nach Satz 1 Nummer 2 kann die Durchsetzungsbehörde eine Rückerstattung der aus dem rechtswidrigen Verhalten erwirtschafteten Vorteile anordnen. Die erwirtschafteten Vorteile einschließlich der Zinsvorteile können geschätzt werden. Nach Ablauf der in der Anordnung bestimmten Frist für die Rückerstattung sind die bis zu diesem Zeitpunkt erwirtschafteten Vorteile entsprechend § 288 Absatz 2 und § 289 Satz 1 des Bürgerlichen Gesetzbuchs zu verzinsen.
 
 (2) Die Durchsetzungsbehörde kann Anordnungen nach Absatz 1 Satz 1 Nummer 2 mit Zwangsmitteln nach den Bestimmungen des Verwaltungs-Vollstreckungsgesetzes durchsetzen. Dabei kann sie die Zwangsmittel für jeden Fall der Nichtbefolgung androhen. Sie kann auch Zwangsmittel gegen Behörden anwenden. Die Höhe des Zwangsgelds kann bis zu 300 000 Euro betragen.
 
@@ -520,6 +661,8 @@ Vor dem zuständigen Gericht müssen sich die Beteiligten durch einen Rechtsanwa
 
 2. das Gericht den Anspruch dieses Beteiligten auf rechtliches Gehör in entscheidungserheblicher Weise verletzt hat.
 
+Gegen eine der Endentscheidung vorausgehende Entscheidung findet die Rüge nicht statt.
+
 (2) Die Rüge ist innerhalb von zwei Wochen nach Kenntnis von der Verletzung des rechtlichen Gehörs zu erheben; der Zeitpunkt der Kenntniserlangung ist glaubhaft zu machen. Nach Ablauf eines Jahres seit Bekanntgabe der angegriffenen Entscheidung kann die Rüge nicht mehr erhoben werden. Formlos mitgeteilte Entscheidungen gelten mit dem vierten Tag nach Aufgabe zur Post als bekannt gegeben. Die Rüge ist schriftlich oder zur Niederschrift des Urkundsbeamten der Geschäftsstelle bei dem Gericht zu erheben, dessen Entscheidung angegriffen wird. Die Rüge muss die angegriffene Entscheidung bezeichnen und das Vorliegen der in Absatz 1 Satz 1 Nummer 2 genannten Voraussetzungen darlegen.
 
 (3) Den übrigen Beteiligten ist, soweit erforderlich, Gelegenheit zur Stellungnahme zu geben.
@@ -586,6 +729,8 @@ Für Verfahren vor dem zuständigen Gericht gelten, soweit nichts anderes bestim
 
 2. die §§ 192 bis 201 des Gerichtsverfassungsgesetzes über die Beratung und Abstimmung sowie über den Rechtsschutz bei überlangen Gerichtsverfahren.
 
+Für den Erlass einstweiliger Anordnungen ist das nach § 32 Absatz 1 zuständige Gericht zuständig.
+
 (5) Wird die Revision nicht zugelassen, so wird die Entscheidung des Oberlandesgerichts mit der Zustellung des Beschlusses des Bundesgerichtshofs rechtskräftig. Wird die Revision zugelassen, so beginnt mit der Zustellung des Beschlusses des Bundesgerichtshofs der Lauf der Beschwerdefrist.
 
 ### § 46 — Revisionsberechtigte, Form und Frist
@@ -619,6 +764,8 @@ Im Klageverfahren und im Revisionsverfahren kann das Gericht anordnen, dass die 
 1. im gerichtlichen Verfahren wegen einer Ordnungswidrigkeit nach § 55 Absatz 1 Nummer 1a oder 1b,
 
 2. über einen Antrag auf gerichtliche Entscheidung (§ 62 des Gesetzes über Ordnungswidrigkeiten) in den Fällen des § 52 Absatz 2 Satz 3 und des § 69 Absatz 1 Satz 2 des Gesetzes über Ordnungswidrigkeiten.
+
+§ 140 Absatz 1 Nummer 1 der Strafprozessordnung in Verbindung mit § 46 Absatz 1 des Gesetzes über Ordnungswidrigkeiten findet keine Anwendung.
 
 (2) Das Oberlandesgericht entscheidet in der Besetzung von drei Mitgliedern, das vorsitzende Mitglied eingeschlossen.
 
@@ -662,6 +809,8 @@ Der nach § 91 Satz 1 des Gesetzes gegen Wettbewerbsbeschränkungen bei dem Ober
 
 3. die Pflicht des Erzeugers oder des Verarbeiters von Agrarerzeugnissen, auf Aufforderung oder in einem Antragsverfahren den Vertrag und andere Unterlagen, die zur Beurteilung des Vertragsverhältnisses von Bedeutung sind, der zuständigen Stelle vorzulegen,
 
+zu erlassen.
+
 (2) Soweit das Unionsrecht den Mitgliedstaaten die Möglichkeit eröffnet, das in Absatz 1 bezeichnete Unionsrecht anzuwenden, kann in einer Rechtsverordnung nach Absatz 1 die Anwendung ganz oder teilweise nach Maßgabe des Satzes 2 angeordnet werden. Eine Rechtsverordnung darf nur ergehen, soweit dies zur Verhinderung oder Beseitigung von Nachteilen für die Entwicklung des jeweils betroffenen Agrarerzeugnissektors sachgerecht ist.
 
 (3) Soweit das in Absatz 1 bezeichnete Unionsrecht für die Mitgliedstaaten einen Gestaltungsspielraum enthält, ist die Rechtsverordnung nach Absatz 1
@@ -692,7 +841,15 @@ Der nach § 91 Satz 1 des Gesetzes gegen Wettbewerbsbeschränkungen bei dem Ober
 
 1b. entgegen § 23 Satz 1 ein wirtschaftliches Ungleichgewicht nach § 23 Satz 2 ausnutzt,
 
-2. einer Rechtsverordnung nach a)§ 4 Absatz 1 Nummer 4 Buchstabe a oder b, § 5 Absatz 4 Satz 1 Nummer 3, § 6 Absatz 2 Nummer 3 oder § 53 Absatz 1 Nummer 3,b)§ 4 Absatz 1 Nummer 5 oderc)§ 7 Absatz 3 Satz 3 oder § 54 Absatz 1 Satz 1oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, oder § 4 Absatz 1 Nummer 4 Buchstabe a oder b, § 5 Absatz 4 Satz 1 Nummer 3, § 6 Absatz 2 Nummer 3 oder § 53 Absatz 1 Nummer 3, § 4 Absatz 1 Nummer 5 oder § 7 Absatz 3 Satz 3 oder § 54 Absatz 1 Satz 1
+2. einer Rechtsverordnung nach
+
+a) § 4 Absatz 1 Nummer 4 Buchstabe a oder b, § 5 Absatz 4 Satz 1 Nummer 3, § 6 Absatz 2 Nummer 3 oder § 53 Absatz 1 Nummer 3,
+
+b) § 4 Absatz 1 Nummer 5 oder
+
+c) § 7 Absatz 3 Satz 3 oder § 54 Absatz 1 Satz 1
+
+oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, oder
 
 3. einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Union zuwiderhandelt, die inhaltlich einer Regelung entspricht, zu der die in Nummer 2 genannten Vorschriften ermächtigen, soweit eine Rechtsverordnung nach Absatz 3 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
 

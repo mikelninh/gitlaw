@@ -139,8 +139,7 @@ Die Stiftungen stehen unter der Rechtsaufsicht des Landes, in dem sie ihren Sitz
 
 (4) Entstehung und Aufhebung einer Stiftung sowie der Stifter und der Stiftungszweck sind öffentlich bekannt zu machen.
 
-## IV.: Satzungsänderung und Beendigung der
-Stiftungen
+## IV.: Satzungsänderung und Beendigung der Stiftungen
 
 ### § 21 — Satzungsänderung
 
@@ -240,6 +239,10 @@ Bestehen Zweifel über die Rechtsnatur einer Stiftung, die für sie geltende Sat
 
 (1) Dieses Gesetz tritt am 24. September 1990 in Kraft.
 
+(2) § 9 des Einführungsgesetzes zum Zivilgesetzbuch vom 19. Juni 1975 (GBl. I Nr. 27 S. 517) wird aufgehoben.
+
 > § 32 Abs. 2 Kursivdruck: Aufhebungsvorschrift
 
 ### Schlußformel
+
+Die Präsidentin der Volkskammer der Deutschen Demokratischen Republik

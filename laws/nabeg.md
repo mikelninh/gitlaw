@@ -2,7 +2,8 @@
 
 **Abkürzung:** NABEG
 **Ausfertigungsdatum:** 2011-07-28
-**Stand:** Zuletzt geändert durch Art. 16 G v. 18.12.2025 I Nr. 347
+**Stand:** Zuletzt geändert durch Art. 3 G v. 22.12.2025 I Nr. 351
+**Hinweis:** Das G ist gem. Art. 7 Abs. 1 G v. 28.7.2011 I 1690 am 5.8.2011 in Kraft getreten
 
 ---
 
@@ -32,7 +33,15 @@
 
 Im Sinne dieses Gesetzes ist oder sind:
 
-1. „Änderung oder Erweiterung einer Leitung“ die Änderung oder der Ausbau einer Leitung in einer Bestandstrasse, wobei die bestehende Leitung grundsätzlich fortbestehen soll; hierzu zählen auch a)die Mitführung von zusätzlichen Seilsystemen auf einer bestehenden Maststruktur einschließlich einer gegebenenfalls hierfür erforderlichen Erhöhung von Masten um bis zu 20 Prozent nebst den hierfür erforderlichen Änderungen des Fundaments (Zubeseilung),b)die Ersetzung eines bereits bestehenden Seilsystems durch ein neues leistungsstärkeres Seilsystem, soweit hierfür mehr als geringfügige bauliche Änderungen von Masten, insbesondere eine Erhöhung von Masten um mehr als 5 und bis zu 20 Prozent, erforderlich sind, nebst den hierfür erforderlichen Änderungen des Fundaments (Umbeseilung), undc)die standortnahe Änderung von Masten, soweit hierfür mehr als geringfügige bauliche Änderungen an diesen, insbesondere eine Erhöhung von Masten um mehr als 5 und bis zu 20 Prozent, erforderlich sind, nebst den hierfür erforderlichen Änderungen des Fundaments (standortnahe Maständerung),nicht jedoch Maßnahmen, die die Auslastung der Leitungen betrieblich anpassen einschließlich der für diese Anpassung erforderlichen geringfügigen und punktuellen baulichen Änderungen an den Masten nebst den hierfür erforderlichen Änderungen des Fundaments (Änderung des Betriebskonzepts) und die Ersetzung eines bereits bestehenden Seilsystems, auch durch ein neues leistungsstärkeres Seilsystem, einschließlich geringfügiger baulicher Änderungen an den Masten, insbesondere eine gegebenenfalls hierfür erforderliche Erhöhung von Masten um bis zu 5 Prozent, nebst den hierfür erforderlichen Änderungen des Fundaments (Seiltausch), sowie die standortgleiche Änderung von Masten einschließlich geringfügiger baulicher Änderungen an diesen, insbesondere eine hierfür erforderliche Erhöhung der Masten um bis zu 5 Prozent, nebst den hierfür erforderlichen Änderungen des Fundaments (standortgleiche Maständerung), wenn und soweit die zuständige Immissionsschutzbehörde feststellt, dass die Vorgaben nach den §§ 3, 3a und 4 der Verordnung über elektromagnetische Felder und die Vorgaben der Technischen Anleitung zum Schutz gegen Lärm vom 26. August 1998 (GMBl S. 503) in der jeweils geltenden Fassung eingehalten sind, die Mitführung von zusätzlichen Seilsystemen auf einer bestehenden Maststruktur einschließlich einer gegebenenfalls hierfür erforderlichen Erhöhung von Masten um bis zu 20 Prozent nebst den hierfür erforderlichen Änderungen des Fundaments (Zubeseilung), die Ersetzung eines bereits bestehenden Seilsystems durch ein neues leistungsstärkeres Seilsystem, soweit hierfür mehr als geringfügige bauliche Änderungen von Masten, insbesondere eine Erhöhung von Masten um mehr als 5 und bis zu 20 Prozent, erforderlich sind, nebst den hierfür erforderlichen Änderungen des Fundaments (Umbeseilung), und die standortnahe Änderung von Masten, soweit hierfür mehr als geringfügige bauliche Änderungen an diesen, insbesondere eine Erhöhung von Masten um mehr als 5 und bis zu 20 Prozent, erforderlich sind, nebst den hierfür erforderlichen Änderungen des Fundaments (standortnahe Maständerung),
+1. „Änderung oder Erweiterung einer Leitung“ die Änderung oder der Ausbau einer Leitung in einer Bestandstrasse, wobei die bestehende Leitung grundsätzlich fortbestehen soll; hierzu zählen auch
+
+a) die Mitführung von zusätzlichen Seilsystemen auf einer bestehenden Maststruktur einschließlich einer gegebenenfalls hierfür erforderlichen Erhöhung von Masten um bis zu 20 Prozent nebst den hierfür erforderlichen Änderungen des Fundaments (Zubeseilung),
+
+b) die Ersetzung eines bereits bestehenden Seilsystems durch ein neues leistungsstärkeres Seilsystem, soweit hierfür mehr als geringfügige bauliche Änderungen von Masten, insbesondere eine Erhöhung von Masten um mehr als 5 und bis zu 20 Prozent, erforderlich sind, nebst den hierfür erforderlichen Änderungen des Fundaments (Umbeseilung), und
+
+c) die standortnahe Änderung von Masten, soweit hierfür mehr als geringfügige bauliche Änderungen an diesen, insbesondere eine Erhöhung von Masten um mehr als 5 und bis zu 20 Prozent, erforderlich sind, nebst den hierfür erforderlichen Änderungen des Fundaments (standortnahe Maständerung),
+
+nicht jedoch Maßnahmen, die die Auslastung der Leitungen betrieblich anpassen einschließlich der für diese Anpassung erforderlichen geringfügigen und punktuellen baulichen Änderungen an den Masten nebst den hierfür erforderlichen Änderungen des Fundaments (Änderung des Betriebskonzepts) und die Ersetzung eines bereits bestehenden Seilsystems, auch durch ein neues leistungsstärkeres Seilsystem, einschließlich geringfügiger baulicher Änderungen an den Masten, insbesondere eine gegebenenfalls hierfür erforderliche Erhöhung von Masten um bis zu 5 Prozent, nebst den hierfür erforderlichen Änderungen des Fundaments (Seiltausch), sowie die standortgleiche Änderung von Masten einschließlich geringfügiger baulicher Änderungen an diesen, insbesondere eine hierfür erforderliche Erhöhung der Masten um bis zu 5 Prozent, nebst den hierfür erforderlichen Änderungen des Fundaments (standortgleiche Maständerung), wenn und soweit die zuständige Immissionsschutzbehörde feststellt, dass die Vorgaben nach den §§ 3, 3a und 4 der Verordnung über elektromagnetische Felder und die Vorgaben der Technischen Anleitung zum Schutz gegen Lärm vom 26. August 1998 (GMBl S. 503) in der jeweils geltenden Fassung eingehalten sind,
 
 2. „Bestandstrasse“ die Trasse einer bestehenden oder bereits zugelassenen Hoch- oder Höchstspannungsleitung,
 
@@ -84,6 +93,8 @@ Für die in einem Gesetz über den Bundesbedarfsplan nach § 12e Absatz 4 Satz 1
 
 3. eine möglichst wirtschaftliche Errichtung und einen möglichst wirtschaftlichen Betrieb des Vorhabens.
 
+Satz 1 Nummer 2 ist nicht anzuwenden, soweit im Antrag des Vorhabenträgers eine Bündelung mit anderer linearer Infrastruktur dargestellt wird.
+
 (6) Bei der Durchführung der Bundesfachplanung für Offshore-Anbindungsleitungen ist der Flächenentwicklungsplan gemäß § 5 des Windenergie-auf-See-Gesetzes in der jeweils geltenden Fassung von der Bundesnetzagentur zu berücksichtigen.
 
 (7) Für die Bundesfachplanung ist nach den Bestimmungen des Gesetzes über die Umweltverträglichkeitsprüfung eine Strategische Umweltprüfung durchzuführen.
@@ -99,6 +110,8 @@ Für die in einem Gesetz über den Bundesbedarfsplan nach § 12e Absatz 4 Satz 1
 2. bei einem Ersatzneubau oder
 
 3. bei einem Neubau oder der Verlegung von Leerrohren innerhalb eines Trassenkorridors, der in einem Raumordnungsplan im Sinne von § 3 Absatz 1 Nummer 7 des Raumordnungsgesetzes festgelegt oder im Bundesnetzplan ausgewiesen ist.
+
+Der Verzicht auf die Durchführung der Bundesfachplanung kann auf einzelne Trassenabschnitte beschränkt werden. Bei der Änderung oder Erweiterung einer Leitung soll nach Satz 1 Nummer 1 auch dann auf die Durchführung der Bundesfachplanung verzichtet werden, wenn abweichend von § 3 Nummer 1 Buchstabe a, b und c eine Erhöhung von Masten von mehr als 20 Prozent erforderlich ist.
 
 (2) Auf die Durchführung der Bundesfachplanung kann bei einem Ersatz- oder Parallelneubau, der weit überwiegend in oder unmittelbar neben einer Bestandstrasse erfolgt, verzichtet werden. Der Verzicht auf die Durchführung der Bundesfachplanung kann auf einzelne Trassenabschnitte beschränkt werden.
 
@@ -200,6 +213,8 @@ Der Vorhabenträger legt der Bundesnetzagentur auf Grundlage der Ergebnisse der 
 
 2. kleinräumig außerhalb eines Trassenkorridors verlaufen soll, der in einem Raumordnungsplan im Sinne von § 3 Absatz 1 Nummer 7 des Raumordnungsgesetzes ausgewiesen ist.
 
+Das vereinfachte Verfahren kann auf einzelne Trassenabschnitte beschränkt werden.
+
 (2) In dem vereinfachten Verfahren stellt die Bundesnetzagentur im Benehmen mit den zuständigen Landesbehörden fest, ob die Ausbaumaßnahme raumverträglich ist.
 
 (3) Das vereinfachte Verfahren ist binnen drei Monaten nach Vorliegen der vollständigen Unterlagen bei der Bundesnetzagentur abzuschließen. Hat eine Behörden- und Öffentlichkeitsbeteiligung nach § 9 stattgefunden, beträgt die Frist nach Satz 1 sechs Monate.
@@ -217,6 +232,8 @@ Der Vorhabenträger legt der Bundesnetzagentur auf Grundlage der Ergebnisse der 
 3. bei Vorhaben im Sinne von § 2 Absatz 5 des Bundesbedarfsplangesetzes eine Kennzeichnung, inwieweit sich der Trassenkorridor für die Errichtung und den Betrieb eines Erdkabels eignet, und
 
 4. das Ergebnis der Prüfung von alternativen Trassenkorridoren.
+
+Der Entscheidung ist eine Begründung beizufügen, in der die Raumverträglichkeit im Einzelnen darzustellen ist. Bei Vorhaben im Sinne von § 2 Absatz 5 des Bundesbedarfsplangesetzes sind auch die Gründe anzugeben, aus denen in Teilabschnitten ausnahmsweise eine Freileitung in Betracht kommt. Die Bundesnetzagentur hat nach Abschluss der Bundesfachplanung den nach den §§ 11 und 12 des Energiewirtschaftsgesetzes verpflichteten Vorhabenträger durch Bescheid aufzufordern, innerhalb einer zu bestimmenden angemessenen Frist den erforderlichen Antrag auf Planfeststellung zu stellen. Die zuständigen obersten Landesbehörden der Länder, auf deren Gebiet ein Trassenkorridor verläuft, sind von der Frist zu benachrichtigen.
 
 (3) Abweichend von Absatz 2 Satz 1 Nummer 1 bis 3 enthält die Entscheidung im Fall des vereinfachten Verfahrens nach § 11 Absatz 1 Satz 1 Nummer 1 den Verlauf der geringfügigen Änderung und im Fall des vereinfachten Verfahrens nach § 11 Absatz 1 Satz 1 Nummer 2 eine Darstellung der kleinräumig außerhalb des Trassenkorridors verlaufenden Abschnitte der Ausbaumaßnahme.
 
@@ -248,6 +265,8 @@ Jedes Land, das von der Entscheidung nach § 12 Absatz 2 und 3 betroffen ist, is
 
 2. dass keine sonstigen erheblichen oder wesentlich wertsteigernden Veränderungen am Grundstück oder an baulichen Anlagen auf dem Grundstück durchgeführt werden dürfen.
 
+Die Veränderungssperre ist auf einen Zeitraum von fünf Jahren zu befristen. Die Bundesnetzagentur kann die Frist um weitere fünf Jahre verlängern, wenn besondere Umstände dies erfordern.
+
 (2) Die Veränderungssperre ist aufzuheben, wenn die auf dem Trassenkorridor vorgesehene Ausbaumaßnahme anderweitig verwirklicht oder endgültig nicht mehr verwirklicht wird. Die Veränderungssperre ist auf Antrag aufzuheben, wenn überwiegende Belange von Betroffenen entgegenstehen.
 
 (3) Die Veränderungssperre ergeht als Allgemeinverfügung. Von der Anhörung nach § 28 des Verwaltungsverfahrensgesetzes soll abgesehen werden.
@@ -278,6 +297,8 @@ Die durch die Bundesfachplanung bestimmten Trassenkorridore und die für Offshor
 
 2. die zuständige Behörde anhand der Umstände des Einzelfalls davon ausgehen kann, dass die Leerrohre innerhalb von 15 Jahren nach der Planfeststellung zur Durchführung einer Stromleitung genutzt werden.
 
+Bei Vorhaben, die im Bundesbedarfsplangesetz entsprechend gekennzeichnet sind, stehen die energiewirtschaftliche Notwendigkeit und der vordringliche Bedarf für Leerrohre, die im räumlichen und zeitlichen Zusammenhang mit der Baumaßnahme des gekennzeichneten Vorhabens verlegt werden, fest. Im Fall des Satzes 2 darf sich die Trassenbreite im Vergleich zu den Annahmen im Bundesfachplanungsverfahren nicht wesentlich vergrößern. Dies ist im Planfeststellungsverfahren für die gekennzeichneten Vorhaben zu prüfen. Gegenstand des Planfeststellungsverfahrens bei Vorhaben im Sinne des § 2 Absatz 8 des Bundesbedarfsplangesetzes ist die Verlegung von Leerrohren. Für die Nutzung der Leerrohre zur Durchführung einer Stromleitung und zu deren anschließendem Betrieb bedarf es eines weiteren Planfeststellungs- oder Plangenehmigungsverfahrens. Die Einbeziehung von Leerrohren nach Satz 1 kann auf einzelne Abschnitte des betroffenen Vorhabens beschränkt werden.
+
 (3a) Bei Einbeziehung von Leerrohren nach Absatz 3 und von Erdkabeln nach § 26 Satz 2 ist der durch die Bundesfachplanung bestimmte Trassenkorridor des Vorhabens im Sinne von § 2 Absatz 3, 5 und 6 des Bundesbedarfsplangesetzes zu beachten. Insoweit ist eine Prüfung in Frage kommender Alternativen für den beabsichtigten Verlauf der Trasse auf diesen Trassenkorridor beschränkt. Eine Prüfung außerhalb dieses Trassenkorridors ist nur aus zwingenden Gründen durchzuführen. Sie ist insbesondere dann erforderlich, wenn die Leerrohre oder die Erdkabel einzeln oder im Zusammenwirken mit dem Vorhaben
 
 1. nach § 34 Absatz 2 des Bundesnaturschutzgesetzes unzulässig wären oder
@@ -289,6 +310,8 @@ Die durch die Bundesfachplanung bestimmten Trassenkorridore und die für Offshor
 1. das Vorhaben in oder unmittelbar neben der Bestandstrasse zu errichten ist, soweit eine Bestandstrasse vorhanden ist, und
 
 2. bei einem Vorhaben gemäß § 2 Absatz 7 Satz 2 oder Satz 3 des Bundesbedarfsplangesetzes der für das weitere Vorhaben in den Bundesnetzplan aufgenommene Trassenkorridor oder der durch Landesplanungen oder nach Landesrecht bestimmte Leitungsverlauf für Erdkabel zur Höchstspannungs-Gleichstrom-Übertragung zu beachten ist.
+
+Ziele der Raumordnung, die den Abstand von Höchstspannungsleitungen zu Gebäuden oder überbaubaren Grundstücksflächen regeln, sind keine zwingenden Gründe im Sinne von Absatz 3a Satz 3. Absatz 4 Satz 3 bis 6 ist insoweit nicht anzuwenden. Satz 1 Nummer 1 und die Sätze 2 und 3 sind entsprechend anzuwenden, wenn bei einer beantragten Änderung oder Erweiterung einer Leitung, bei einem beantragten Ersatzneubau oder bei einem beantragten Parallelneubau nicht auf die Bundesfachplanung verzichtet wurde.
 
 (3c) Für Vorhaben, die im Bereich eines Präferenzraums nach § 3 Nummer 10 realisiert werden sollen, sind die Trasse sowie die in Frage kommenden Alternativen auf der Grundlage des Präferenzraums zu ermitteln. Bei der Ermittlung der Trasse ist Absatz 3a Satz 2 bis 4 entsprechend anzuwenden.
 
@@ -331,6 +354,8 @@ Die durch die Bundesfachplanung bestimmten Trassenkorridore und die für Offshor
 1. die Träger öffentlicher Belange, die von dem beantragten Vorhaben berührt sind, und
 
 2. die Vereinigungen.
+
+Die Übermittlung der Unterlagen soll dadurch erfolgen, dass diese für die Empfänger nach Satz 1 auf der Internetseite der Planfeststellungsbehörde bereitgestellt werden.
 
 (2) Die Planfeststellungsbehörde fordert die Träger öffentlicher Belange, einschließlich der Raumordnungsbehörden der Länder, die von dem Vorhaben berührt sind, zur Stellungnahme innerhalb einer von ihr zu setzenden Frist auf, die drei Monate nicht überschreiten darf. Die Möglichkeit, Stellungnahmen nach Satz 1 abzugeben, erstreckt sich nicht auf die Gegenstände, welche die Bundesfachplanung betreffen und zu denen bereits in der Bundesfachplanung Stellung genommen werden konnte. Die Stellungnahmen können schriftlich oder elektronisch abgegeben werden. Nach Ablauf der Frist nach Satz 1 eingehende Stellungnahmen werden nicht mehr berücksichtigt, es sei denn, die vorgebrachten Belange sind für die Rechtmäßigkeit der Entscheidung von Bedeutung.
 
@@ -384,6 +409,8 @@ Die Prüfung der Umweltverträglichkeit nach den Bestimmungen des Gesetzes über
 
 3. Zubeseilungen.
 
+Satz 1 Nummer 2 und 3 ist nur anzuwenden, wenn die Planfeststellungsbehörde feststellt, dass die Vorgaben der §§ 3, 3a und 4 der Verordnung über elektromagnetische Felder und die Vorgaben der Technischen Anleitung zum Schutz gegen Lärm vom 26. August 1998 (GMBl S. 503) in der jeweils geltenden Fassung eingehalten sind. Einer Feststellung, dass die Vorgaben der Technischen Anleitung zum Schutz gegen Lärm vom 26. August 1998 (GMBl S. 503) in der jeweils geltenden Fassung eingehalten sind, bedarf es nicht bei Änderungen, welche nicht zu Änderungen der Beurteilungspegel im Sinne der Technischen Anleitung zum Schutz gegen Lärm in der jeweils geltenden Fassung führen. Satz 1 ist ferner nur anzuwenden, sofern einzeln oder im Zusammenwirken mit anderen Vorhaben eine erhebliche Beeinträchtigung eines Natura 2000-Gebiets oder eines bedeutenden Brut- oder Rastgebiets geschützter Vogelarten nicht zu erwarten ist. Satz 1 ist bei Höchstspannungsfreileitungen mit einer Nennspannung von 220 Kilovolt oder mehr ferner nur anzuwenden, wenn die Zubeseilung eine Länge von höchstens 15 Kilometern hat, oder die standortnahen Maständerungen oder die bei einer Umbeseilung erforderlichen Masterhöhungen räumlich zusammenhängend auf einer Länge von höchstens 15 Kilometern erfolgen.
+
 (3) Abweichend von Absatz 1 Satz 2 Nummer 2 kann eine Änderung oder Erweiterung auch dann im Anzeigeverfahren zugelassen werden, wenn die Planfeststellungsbehörde im Einvernehmen mit der nach Landesrecht zuständigen Immissionsschutzbehörde feststellt, dass die Vorgaben nach den §§ 3, 3a und 4 der Verordnung über elektromagnetische Felder und die Vorgaben der Technischen Anleitung zum Schutz gegen Lärm vom 26. August 1998 (GMBl S. 503) in der jeweils geltenden Fassung eingehalten sind, und wenn weitere öffentliche Belange nicht berührt sind oder die hierfür erforderlichen behördlichen Entscheidungen vorliegen und sie dem Plan nicht entgegenstehen. Absatz 2 Satz 3 ist entsprechend anzuwenden.
 
 (4) Der Vorhabenträger zeigt gegenüber der Planfeststellungsbehörde die von ihm geplante Maßnahme an. Der Anzeige sind in ausreichender Weise Erläuterungen beizufügen, aus denen sich ergibt, dass die geplante Änderung oder Erweiterung den Voraussetzungen der Absätze 1 bis 3 genügt. Insbesondere bedarf es einer Darstellung zu den zu erwartenden Umweltauswirkungen. Die Planfeststellungsbehörde entscheidet innerhalb eines Monats, ob anstelle des Anzeigeverfahrens ein Plangenehmigungs- oder Planfeststellungsverfahren durchzuführen ist oder die Maßnahme von einem förmlichen Verfahren freigestellt ist. Prüfgegenstand ist nur die jeweils angezeigte Änderung oder Erweiterung; im Fall der standortnahen Maständerung bleibt es unabhängig von den Vorgaben der §§ 3, 3a und 4 der Verordnung über elektromagnetische Felder und den Vorgaben der Technischen Anleitung zum Schutz gegen Lärm vom 26. August 1998 (GMBl S. 503) in der jeweils geltenden Fassung beim Anzeigeverfahren. Die Entscheidung ist dem Vorhabenträger bekannt zu machen.
@@ -397,6 +424,8 @@ In Planfeststellungsverfahren kann eine einheitliche Entscheidung für ein Vorha
 1. für Erdkabelvorhaben nach § 2 Absatz 1 oder
 
 2. für sonstige Erdkabel.
+
+§ 78 des Verwaltungsverfahrensgesetzes bleibt unberührt. Die Planfeststellungsverfahren richten sich nach den Vorgaben dieses Gesetzes. Ist danach eine andere Behörde als die Bundesnetzagentur zuständig, wendet diese die Vorgaben des dritten Abschnitts an.
 
 ### § 27 — Vorzeitige Besitzeinweisung und Enteignungsverfahren
 
@@ -457,6 +486,8 @@ Abweichend von § 15 Absatz 1 des Raumordnungsgesetzes in Verbindung mit § 1 Sa
 7. Erlass einer Duldungsanordnung nach § 8 Satz 4 in Verbindung mit § 44 Absatz 2 Satz 2 des Energiewirtschaftsgesetzes oder § 18 Absatz 5 in Verbindung mit § 44 Absatz 2 Satz 2 des Energiewirtschaftsgesetzes und
 
 8. Ausweisung von Infrastrukturgebieten nach § 12j Absatz 1 Satz 1 des Energiewirtschaftsgesetzes.
+
+Wird ein Antrag auf eine der in Satz 1 genannten Amtshandlungen nach Beginn der sachlichen Bearbeitung zurückgenommen, ist derjenige Teil der für die gesamte Amtshandlung vorgesehenen Gebühr zu erheben, der dem Fortschritt der Bearbeitung entspricht. Für einen Antrag, der aus anderen Gründen als der Unzuständigkeit der Behörde abgelehnt wird, ist die volle Gebühr zu erheben. Die Gebühr kann ermäßigt werden oder es kann von der Erhebung abgesehen werden, wenn dies der Billigkeit entspricht.
 
 (2) Die Höhe der Gebühr richtet sich nach der Länge der zu planenden Trasse. Bei der Durchführung der Bundesfachplanung und der Ausweisung von Infrastrukturgebieten ist die nach der Luftlinie bemessene geographische Entfernung der durch eine Trasse zu verbindenden Orte maßgeblich. Die Gebühr für Amtshandlungen nach Absatz 1 Satz 1 Nummer 2 beträgt 30 000 Euro je angefangenen Kilometer. Für die Durchführung der Planfeststellung richtet sich die Gebühr nach der mittleren Länge des im Rahmen der Bundesfachplanung festgelegten Korridors. Für Amtshandlungen nach Absatz 1 Satz 1 Nummer 3 beträgt die Gebühr 50 000 Euro je angefangenen Kilometer. Bei Entscheidungen nach Absatz 1 Satz 1 Nummer 1, 4 und 6 beträgt die Gebühr jeweils 10 000 Euro je angefangenen Kilometer. Bei Entscheidungen nach Absatz 1 Satz 1 Nummer 5 beträgt die Gebühr 5 000 Euro je angefangenen Kilometer. Die Gebühr für Amtshandlungen nach Absatz 1 Nummer 8 beträgt 20 000 Euro je angefangenen Kilometer.
 

@@ -14,11 +14,17 @@ Auf Grund des § 81 Abs. 4 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 
 (1) Durch die Meisterprüfung ist festzustellen, ob der Prüfungsteilnehmer die notwendigen Fähigkeiten und Erfahrungen besitzt, folgende Aufgaben eines Gärtnermeisters/einer Gärtnermeisterin als Fach- und Führungskraft wahrzunehmen:
 
-1. Produktion, Dienstleistung und Vermarktung: Erstellen von Planungen und Kalkulationen für die Produktion oder für Dienstleistungen unter Beachtung der Betriebs- und Marktverhältnisse; Entscheiden über Art und Zeitpunkt der Maßnahmen in Produktion oder Dienstleistung; Durchführen der Arbeiten in diesen Bereichen unter Beachtung der Anforderungen des Marktes und der Belange des Umweltschutzes; Kontrollieren und Beurteilen von Pflanzenbeständen oder gärtnerischen Anlagen; Vermarkten von Erzeugnissen oder Dienstleistungen; Durchführen der erforderlichen Maßnahmen des Arbeitsschutzes und der Unfallverhütung in Zusammenarbeit mit den mit der Arbeitssicherheit befaßten Stellen;
+1. Produktion, Dienstleistung und Vermarktung:
 
-2. Betriebs- und Unternehmensführung: kaufmännische Disposition beim Beschaffen von Betriebsmitteln sowie beim Arbeits-, Material- und Maschineneinsatz; ökonomische Kontrolle der Betriebsteile und des Gesamtbetriebes, Analysieren und Planen der betrieblichen Abläufe und der Betriebsorganisation nach wirtschaftlichen Gesichtspunkten und unter Beachtung sozialer, ökologischer und rechtlicher Erfordernisse; Planen und Kalkulieren von Investitionen sowie Ermitteln und Beurteilen von deren Kosten; Zusammenarbeiten mit Marktpartnern und anderen Betrieben; Nutzen der Möglichkeiten der Information und Beratung;
+Erstellen von Planungen und Kalkulationen für die Produktion oder für Dienstleistungen unter Beachtung der Betriebs- und Marktverhältnisse; Entscheiden über Art und Zeitpunkt der Maßnahmen in Produktion oder Dienstleistung; Durchführen der Arbeiten in diesen Bereichen unter Beachtung der Anforderungen des Marktes und der Belange des Umweltschutzes; Kontrollieren und Beurteilen von Pflanzenbeständen oder gärtnerischen Anlagen; Vermarkten von Erzeugnissen oder Dienstleistungen; Durchführen der erforderlichen Maßnahmen des Arbeitsschutzes und der Unfallverhütung in Zusammenarbeit mit den mit der Arbeitssicherheit befaßten Stellen;
 
-3. Berufsausbildung und Mitarbeiterführung: Prüfen der betrieblichen und persönlichen Ausbildungsvoraussetzungen; Planen der Ausbildung unter inhaltlichen, methodischen und zeitlichen Aspekten entsprechend der Vorgaben der Ausbildungsordnung; Auswählen und Einstellen von Auszubildenden; Durchführen der Ausbildung unter Anwenden geeigneter Methoden bei der Vermittlung von Ausbildungsinhalten; Hinführen der Auszubildenden zu selbständigem Handeln, Vorbereiten auf Prüfungen, Informieren und Beraten über Fortbildungsmöglichkeiten; Auswählen und Einstellen von Mitarbeitern; Übertragen von Aufgaben auf Mitarbeiter entsprechend ihrer Leistungsfähigkeit, Qualifikation und Eignung; Anleiten und Kontrollieren von Mitarbeitern in Arbeitsprozessen, kooperatives Führen, Fördern und Motivieren; Unterstützen der beruflichen Weiterbildung von Mitarbeitern.
+2. Betriebs- und Unternehmensführung:
+
+kaufmännische Disposition beim Beschaffen von Betriebsmitteln sowie beim Arbeits-, Material- und Maschineneinsatz; ökonomische Kontrolle der Betriebsteile und des Gesamtbetriebes, Analysieren und Planen der betrieblichen Abläufe und der Betriebsorganisation nach wirtschaftlichen Gesichtspunkten und unter Beachtung sozialer, ökologischer und rechtlicher Erfordernisse; Planen und Kalkulieren von Investitionen sowie Ermitteln und Beurteilen von deren Kosten; Zusammenarbeiten mit Marktpartnern und anderen Betrieben; Nutzen der Möglichkeiten der Information und Beratung;
+
+3. Berufsausbildung und Mitarbeiterführung:
+
+Prüfen der betrieblichen und persönlichen Ausbildungsvoraussetzungen; Planen der Ausbildung unter inhaltlichen, methodischen und zeitlichen Aspekten entsprechend der Vorgaben der Ausbildungsordnung; Auswählen und Einstellen von Auszubildenden; Durchführen der Ausbildung unter Anwenden geeigneter Methoden bei der Vermittlung von Ausbildungsinhalten; Hinführen der Auszubildenden zu selbständigem Handeln, Vorbereiten auf Prüfungen, Informieren und Beraten über Fortbildungsmöglichkeiten; Auswählen und Einstellen von Mitarbeitern; Übertragen von Aufgaben auf Mitarbeiter entsprechend ihrer Leistungsfähigkeit, Qualifikation und Eignung; Anleiten und Kontrollieren von Mitarbeitern in Arbeitsprozessen, kooperatives Führen, Fördern und Motivieren; Unterstützen der beruflichen Weiterbildung von Mitarbeitern.
 
 (2) Die erfolgreich abgelegte Prüfung führt zum anerkannten Abschluß Gärtnermeister/Gärtnermeisterin mit Angabe der gewählten Fachrichtung.
 
@@ -31,6 +37,8 @@ Auf Grund des § 81 Abs. 4 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 2. eine mit Erfolg abgelegte Abschlussprüfung in einem anerkannten landwirtschaftlichen Ausbildungsberuf und danach eine mindestens dreijährige Berufspraxis oder
 
 3. eine mindestens fünfjährige Berufspraxis
+
+nachweist.
 
 (2) Die Berufspraxis nach Absatz 1 muss im Bereich des Gartenbaus nachgewiesen werden.
 
@@ -56,19 +64,141 @@ Auf Grund des § 81 Abs. 4 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 
 (2) Die Prüfung erstreckt sich auf folgende Inhalte:
 
-1. In der Fachrichtung Baumschule:a)Produktions-, Sortiments- und Anbauplanung unter Berücksichtigung betrieblicher Erzeugungs- und Vermarktungsmöglichkeiten,b)Planung und Auswahl von Kultur- und Arbeitsverfahren,c)Durchführung der Produktion; Maßnahmen der Qualitätssicherung,d)Wechselbeziehungen zwischen Betrieb und Umwelt; umweltgerechte Maßnahmen bei Beschaffung, Produktion, Vermarktung und Entsorgung; Bodenschutz,e)Organisation der Arbeit sowie des Arbeitskräfte- und Maschineneinsatzes; Arbeitsschutz und Arbeitssicherheit,f)Aufbereitung; Versand; Vermarktung,g)Pflanzenverwendung,h)rechtliche Bestimmungen für Produktion, Umweltschutz und Vermarktung,i)Preiskalkulation; ökonomische Kontrolle und Beurteilung der Produktionsverfahren; Produktions-, Sortiments- und Anbauplanung unter Berücksichtigung betrieblicher Erzeugungs- und Vermarktungsmöglichkeiten, Planung und Auswahl von Kultur- und Arbeitsverfahren, Durchführung der Produktion; Maßnahmen der Qualitätssicherung, Wechselbeziehungen zwischen Betrieb und Umwelt; umweltgerechte Maßnahmen bei Beschaffung, Produktion, Vermarktung und Entsorgung; Bodenschutz, Organisation der Arbeit sowie des Arbeitskräfte- und Maschineneinsatzes; Arbeitsschutz und Arbeitssicherheit, Aufbereitung; Versand; Vermarktung, Pflanzenverwendung, rechtliche Bestimmungen für Produktion, Umweltschutz und Vermarktung, Preiskalkulation; ökonomische Kontrolle und Beurteilung der Produktionsverfahren;
+1. In der Fachrichtung Baumschule:
 
-2. in der Fachrichtung Friedhofsgärtnerei:a)Planung von friedhofsgärtnerischen Dienstleistungen und der Produktion unter Berücksichtigung der betrieblichen Bedingungen,b)Gestaltung, Anlage und Pflege von Grabstätten und Beachtung der einschlägigen Richtlinien,c)Gestaltung von Trauerbinderei und Dekorationen,d)Pflanzenverwendung,e)Planung und Auswahl von Kultur- und Arbeitsverfahren; Durchführung der Produktion,f)Wechselbeziehungen zwischen Betrieb und Umwelt; umweltgerechte Maßnahmen bei Beschaffung, Produktion, Dienstleistung, Vermarktung und Entsorgung,g)Organisation der Arbeit sowie des Arbeitskräfte- und Maschineneinsatzes; Arbeitsschutz und Arbeitssicherheit,h)Kundenberatung und Verkauf,i)rechtliche Bestimmungen, einschließlich Friedhofssatzungen und -ordnungen,k)Preiskalkulation; ökonomische Kontrolle und Beurteilung; Planung von friedhofsgärtnerischen Dienstleistungen und der Produktion unter Berücksichtigung der betrieblichen Bedingungen, Gestaltung, Anlage und Pflege von Grabstätten und Beachtung der einschlägigen Richtlinien, Gestaltung von Trauerbinderei und Dekorationen, Pflanzenverwendung, Planung und Auswahl von Kultur- und Arbeitsverfahren; Durchführung der Produktion, Wechselbeziehungen zwischen Betrieb und Umwelt; umweltgerechte Maßnahmen bei Beschaffung, Produktion, Dienstleistung, Vermarktung und Entsorgung, Organisation der Arbeit sowie des Arbeitskräfte- und Maschineneinsatzes; Arbeitsschutz und Arbeitssicherheit, Kundenberatung und Verkauf, rechtliche Bestimmungen, einschließlich Friedhofssatzungen und -ordnungen, Preiskalkulation; ökonomische Kontrolle und Beurteilung;
+a) Produktions-, Sortiments- und Anbauplanung unter Berücksichtigung betrieblicher Erzeugungs- und Vermarktungsmöglichkeiten,
 
-3. in der Fachrichtung Garten- und Landschaftsbau:a)Auftragsbeschaffung; Ausschreibung und Kalkulation,b)Planung und Vorbereitung von Bauleistungen und Pflegemaßnahmen, insbesondere Arbeitskräfte- und Maschineneinsatz; Bauzeitenplan; Massenliste; Pflanzplan,c)Abwicklung von Neuanlagen und Pflegeaufträgen, insbesondere Erdarbeiten, Entwässerungsarbeiten, Wege- und Mauerbau, vegetationstechnische Arbeiten,d)Pflanzenverwendung; Lebensbereiche; Kultur- und Wildpflanzen; Ansprüche der Pflanzen an die Wachstumsfaktoren und deren Beeinflussung,e)Bauüberwachung; Aufmaß; Abrechnung; Nachkalkulation,f)Wechselbeziehungen zwischen Betrieb und Umwelt; umweltgerechte Maßnahmen bei der Beschaffung von Betriebsmitteln, der Durchführung von landschaftsgärtnerischen Arbeiten und der Entsorgung; Bodenschutz,g)Organisation der Arbeit sowie des Arbeitskräfte- und Maschineneinsatzes; Arbeitsschutz und Arbeitssicherheit,h)rechtliche Bestimmungen, einschließlich der Verdingungsordnung für Bauleistungen, der Fachnormen und sonstiger anerkannter Regeln der Technik; Auftragsbeschaffung; Ausschreibung und Kalkulation, Planung und Vorbereitung von Bauleistungen und Pflegemaßnahmen, insbesondere Arbeitskräfte- und Maschineneinsatz; Bauzeitenplan; Massenliste; Pflanzplan, Abwicklung von Neuanlagen und Pflegeaufträgen, insbesondere Erdarbeiten, Entwässerungsarbeiten, Wege- und Mauerbau, vegetationstechnische Arbeiten, Pflanzenverwendung; Lebensbereiche; Kultur- und Wildpflanzen; Ansprüche der Pflanzen an die Wachstumsfaktoren und deren Beeinflussung, Bauüberwachung; Aufmaß; Abrechnung; Nachkalkulation, Wechselbeziehungen zwischen Betrieb und Umwelt; umweltgerechte Maßnahmen bei der Beschaffung von Betriebsmitteln, der Durchführung von landschaftsgärtnerischen Arbeiten und der Entsorgung; Bodenschutz, Organisation der Arbeit sowie des Arbeitskräfte- und Maschineneinsatzes; Arbeitsschutz und Arbeitssicherheit, rechtliche Bestimmungen, einschließlich der Verdingungsordnung für Bauleistungen, der Fachnormen und sonstiger anerkannter Regeln der Technik;
+b) Planung und Auswahl von Kultur- und Arbeitsverfahren,
 
-4. in der Fachrichtung Gemüsebau:a)Sortiments- und Anbauplanung unter Berücksichtigung betrieblicher Erzeugungs- und Vermarktungsmöglichkeiten,b)Planung und Auswahl von Produktions- und Arbeitsverfahren,c)Durchführung der Produktion; Maßnahmen der Qualitätssicherung,d)Wechselbeziehungen zwischen Betrieb und Umwelt; umweltgerechte Maßnahmen bei Beschaffung, Produktion, Vermarktung und Entsorgung; Bodenschutz,e)Organisation der Arbeit sowie des Arbeitskräfte- und Maschineneinsatzes; Arbeitsschutz und Arbeitssicherheit,f)Aufbereitung; Sortierung; Vermarktung,g)rechtliche Bestimmungen für Produktion, Umweltschutz und Vermarktung,h)Preiskalkulation; ökonomische Kontrolle und Beurteilung der Produktionsverfahren; Sortiments- und Anbauplanung unter Berücksichtigung betrieblicher Erzeugungs- und Vermarktungsmöglichkeiten, Planung und Auswahl von Produktions- und Arbeitsverfahren, Durchführung der Produktion; Maßnahmen der Qualitätssicherung, Wechselbeziehungen zwischen Betrieb und Umwelt; umweltgerechte Maßnahmen bei Beschaffung, Produktion, Vermarktung und Entsorgung; Bodenschutz, Organisation der Arbeit sowie des Arbeitskräfte- und Maschineneinsatzes; Arbeitsschutz und Arbeitssicherheit, Aufbereitung; Sortierung; Vermarktung, rechtliche Bestimmungen für Produktion, Umweltschutz und Vermarktung, Preiskalkulation; ökonomische Kontrolle und Beurteilung der Produktionsverfahren;
+c) Durchführung der Produktion; Maßnahmen der Qualitätssicherung,
 
-5. in der Fachrichtung Obstbau:a)Sortiments- und Anbauplanung unter Berücksichtigung betrieblicher Erzeugungs- und Vermarktungsmöglichkeiten,b)Planung und Auswahl von Produktions- und Arbeitsverfahren,c)Durchführung der Produktion; Maßnahmen der Qualitätssicherung,d)Wechselbeziehungen zwischen Betrieb und Umwelt; umweltgerechte Maßnahmen bei Beschaffung, Produktion, Vermarktung und Entsorgung; Bodenschutz,e)Organisation der Arbeit sowie des Arbeitskräfte- und Maschineneinsatzes; Arbeitsschutz und Arbeitssicherheit,f)Aufbereitung; Sortierung; Vermarktung,g)rechtliche Bestimmungen für Produktion, Umweltschutz und Vermarktung,h)Preiskalkulation; ökonomische Kontrolle und Beurteilung der Produktionsverfahren; Sortiments- und Anbauplanung unter Berücksichtigung betrieblicher Erzeugungs- und Vermarktungsmöglichkeiten, Planung und Auswahl von Produktions- und Arbeitsverfahren, Durchführung der Produktion; Maßnahmen der Qualitätssicherung, Wechselbeziehungen zwischen Betrieb und Umwelt; umweltgerechte Maßnahmen bei Beschaffung, Produktion, Vermarktung und Entsorgung; Bodenschutz, Organisation der Arbeit sowie des Arbeitskräfte- und Maschineneinsatzes; Arbeitsschutz und Arbeitssicherheit, Aufbereitung; Sortierung; Vermarktung, rechtliche Bestimmungen für Produktion, Umweltschutz und Vermarktung, Preiskalkulation; ökonomische Kontrolle und Beurteilung der Produktionsverfahren;
+d) Wechselbeziehungen zwischen Betrieb und Umwelt; umweltgerechte Maßnahmen bei Beschaffung, Produktion, Vermarktung und Entsorgung; Bodenschutz,
 
-6. in der Fachrichtung Staudengärtnerei:a)Produktions-, Sortiments- und Anbauplanung unter Berücksichtigung betrieblicher Erzeugungs- und Vermarktungsmöglichkeiten,b)Planung und Auswahl von Kultur- und Arbeitsverfahren,c)Durchführung der Produktion; Maßnahmen der Qualitätssicherung,d)Wechselbeziehungen zwischen Betrieb und Umwelt; umweltgerechte Maßnahmen bei Beschaffung, Produktion, Vermarktung und Entsorgung,e)Organisation der Arbeit sowie des Arbeitskräfte- und Maschineneinsatzes; Arbeitsschutz und Arbeitssicherheit,f)Aufbereitung; Vermarktung,g)Pflanzenverwendung; Lebensbereiche,h)rechtliche Bestimmungen für Produktion, Umweltschutz und Vermarktung,i)Preiskalkulation; ökonomische Kontrolle und Beurteilung der Produktionsverfahren; Produktions-, Sortiments- und Anbauplanung unter Berücksichtigung betrieblicher Erzeugungs- und Vermarktungsmöglichkeiten, Planung und Auswahl von Kultur- und Arbeitsverfahren, Durchführung der Produktion; Maßnahmen der Qualitätssicherung, Wechselbeziehungen zwischen Betrieb und Umwelt; umweltgerechte Maßnahmen bei Beschaffung, Produktion, Vermarktung und Entsorgung, Organisation der Arbeit sowie des Arbeitskräfte- und Maschineneinsatzes; Arbeitsschutz und Arbeitssicherheit, Aufbereitung; Vermarktung, Pflanzenverwendung; Lebensbereiche, rechtliche Bestimmungen für Produktion, Umweltschutz und Vermarktung, Preiskalkulation; ökonomische Kontrolle und Beurteilung der Produktionsverfahren;
+e) Organisation der Arbeit sowie des Arbeitskräfte- und Maschineneinsatzes; Arbeitsschutz und Arbeitssicherheit,
 
-7. in der Fachrichtung Zierpflanzenbau:a)Produktions-, Sortiments- und Anbauplanung unter Berücksichtigung betrieblicher Erzeugungs- und Vermarktungsmöglichkeiten,b)Planung und Auswahl von Kultur- und Arbeitsverfahren,c)Durchführung der Produktion; Maßnahmen der Qualitätssicherung,d)Wechselbeziehungen zwischen Betrieb und Umwelt; umweltgerechte Maßnahmen bei Beschaffung, Produktion, Vermarktung und Entsorgung,e)Organisation der Arbeit sowie des Arbeitskräfte- und Maschineneinsatzes; Arbeitsschutz und Arbeitssicherheit,f)Aufbereitung; Vermarktung,g)Pflanzenverwendung,h)rechtliche Bestimmungen für Produktion, Umweltschutz und Vermarktung,i)Preiskalkulation; ökonomische Kontrolle und Beurteilung der Produktionsverfahren. Produktions-, Sortiments- und Anbauplanung unter Berücksichtigung betrieblicher Erzeugungs- und Vermarktungsmöglichkeiten, Planung und Auswahl von Kultur- und Arbeitsverfahren, Durchführung der Produktion; Maßnahmen der Qualitätssicherung, Wechselbeziehungen zwischen Betrieb und Umwelt; umweltgerechte Maßnahmen bei Beschaffung, Produktion, Vermarktung und Entsorgung, Organisation der Arbeit sowie des Arbeitskräfte- und Maschineneinsatzes; Arbeitsschutz und Arbeitssicherheit, Aufbereitung; Vermarktung, Pflanzenverwendung, rechtliche Bestimmungen für Produktion, Umweltschutz und Vermarktung, Preiskalkulation; ökonomische Kontrolle und Beurteilung der Produktionsverfahren.
+f) Aufbereitung; Versand; Vermarktung,
+
+g) Pflanzenverwendung,
+
+h) rechtliche Bestimmungen für Produktion, Umweltschutz und Vermarktung,
+
+i) Preiskalkulation; ökonomische Kontrolle und Beurteilung der Produktionsverfahren;
+
+2. in der Fachrichtung Friedhofsgärtnerei:
+
+a) Planung von friedhofsgärtnerischen Dienstleistungen und der Produktion unter Berücksichtigung der betrieblichen Bedingungen,
+
+b) Gestaltung, Anlage und Pflege von Grabstätten und Beachtung der einschlägigen Richtlinien,
+
+c) Gestaltung von Trauerbinderei und Dekorationen,
+
+d) Pflanzenverwendung,
+
+e) Planung und Auswahl von Kultur- und Arbeitsverfahren; Durchführung der Produktion,
+
+f) Wechselbeziehungen zwischen Betrieb und Umwelt; umweltgerechte Maßnahmen bei Beschaffung, Produktion, Dienstleistung, Vermarktung und Entsorgung,
+
+g) Organisation der Arbeit sowie des Arbeitskräfte- und Maschineneinsatzes; Arbeitsschutz und Arbeitssicherheit,
+
+h) Kundenberatung und Verkauf,
+
+i) rechtliche Bestimmungen, einschließlich Friedhofssatzungen und -ordnungen,
+
+k) Preiskalkulation; ökonomische Kontrolle und Beurteilung;
+
+3. in der Fachrichtung Garten- und Landschaftsbau:
+
+a) Auftragsbeschaffung; Ausschreibung und Kalkulation,
+
+b) Planung und Vorbereitung von Bauleistungen und Pflegemaßnahmen, insbesondere Arbeitskräfte- und Maschineneinsatz; Bauzeitenplan; Massenliste; Pflanzplan,
+
+c) Abwicklung von Neuanlagen und Pflegeaufträgen, insbesondere Erdarbeiten, Entwässerungsarbeiten, Wege- und Mauerbau, vegetationstechnische Arbeiten,
+
+d) Pflanzenverwendung; Lebensbereiche; Kultur- und Wildpflanzen; Ansprüche der Pflanzen an die Wachstumsfaktoren und deren Beeinflussung,
+
+e) Bauüberwachung; Aufmaß; Abrechnung; Nachkalkulation,
+
+f) Wechselbeziehungen zwischen Betrieb und Umwelt; umweltgerechte Maßnahmen bei der Beschaffung von Betriebsmitteln, der Durchführung von landschaftsgärtnerischen Arbeiten und der Entsorgung; Bodenschutz,
+
+g) Organisation der Arbeit sowie des Arbeitskräfte- und Maschineneinsatzes; Arbeitsschutz und Arbeitssicherheit,
+
+h) rechtliche Bestimmungen, einschließlich der Verdingungsordnung für Bauleistungen, der Fachnormen und sonstiger anerkannter Regeln der Technik;
+
+4. in der Fachrichtung Gemüsebau:
+
+a) Sortiments- und Anbauplanung unter Berücksichtigung betrieblicher Erzeugungs- und Vermarktungsmöglichkeiten,
+
+b) Planung und Auswahl von Produktions- und Arbeitsverfahren,
+
+c) Durchführung der Produktion; Maßnahmen der Qualitätssicherung,
+
+d) Wechselbeziehungen zwischen Betrieb und Umwelt; umweltgerechte Maßnahmen bei Beschaffung, Produktion, Vermarktung und Entsorgung; Bodenschutz,
+
+e) Organisation der Arbeit sowie des Arbeitskräfte- und Maschineneinsatzes; Arbeitsschutz und Arbeitssicherheit,
+
+f) Aufbereitung; Sortierung; Vermarktung,
+
+g) rechtliche Bestimmungen für Produktion, Umweltschutz und Vermarktung,
+
+h) Preiskalkulation; ökonomische Kontrolle und Beurteilung der Produktionsverfahren;
+
+5. in der Fachrichtung Obstbau:
+
+a) Sortiments- und Anbauplanung unter Berücksichtigung betrieblicher Erzeugungs- und Vermarktungsmöglichkeiten,
+
+b) Planung und Auswahl von Produktions- und Arbeitsverfahren,
+
+c) Durchführung der Produktion; Maßnahmen der Qualitätssicherung,
+
+d) Wechselbeziehungen zwischen Betrieb und Umwelt; umweltgerechte Maßnahmen bei Beschaffung, Produktion, Vermarktung und Entsorgung; Bodenschutz,
+
+e) Organisation der Arbeit sowie des Arbeitskräfte- und Maschineneinsatzes; Arbeitsschutz und Arbeitssicherheit,
+
+f) Aufbereitung; Sortierung; Vermarktung,
+
+g) rechtliche Bestimmungen für Produktion, Umweltschutz und Vermarktung,
+
+h) Preiskalkulation; ökonomische Kontrolle und Beurteilung der Produktionsverfahren;
+
+6. in der Fachrichtung Staudengärtnerei:
+
+a) Produktions-, Sortiments- und Anbauplanung unter Berücksichtigung betrieblicher Erzeugungs- und Vermarktungsmöglichkeiten,
+
+b) Planung und Auswahl von Kultur- und Arbeitsverfahren,
+
+c) Durchführung der Produktion; Maßnahmen der Qualitätssicherung,
+
+d) Wechselbeziehungen zwischen Betrieb und Umwelt; umweltgerechte Maßnahmen bei Beschaffung, Produktion, Vermarktung und Entsorgung,
+
+e) Organisation der Arbeit sowie des Arbeitskräfte- und Maschineneinsatzes; Arbeitsschutz und Arbeitssicherheit,
+
+f) Aufbereitung; Vermarktung,
+
+g) Pflanzenverwendung; Lebensbereiche,
+
+h) rechtliche Bestimmungen für Produktion, Umweltschutz und Vermarktung,
+
+i) Preiskalkulation; ökonomische Kontrolle und Beurteilung der Produktionsverfahren;
+
+7. in der Fachrichtung Zierpflanzenbau:
+
+a) Produktions-, Sortiments- und Anbauplanung unter Berücksichtigung betrieblicher Erzeugungs- und Vermarktungsmöglichkeiten,
+
+b) Planung und Auswahl von Kultur- und Arbeitsverfahren,
+
+c) Durchführung der Produktion; Maßnahmen der Qualitätssicherung,
+
+d) Wechselbeziehungen zwischen Betrieb und Umwelt; umweltgerechte Maßnahmen bei Beschaffung, Produktion, Vermarktung und Entsorgung,
+
+e) Organisation der Arbeit sowie des Arbeitskräfte- und Maschineneinsatzes; Arbeitsschutz und Arbeitssicherheit,
+
+f) Aufbereitung; Vermarktung,
+
+g) Pflanzenverwendung,
+
+h) rechtliche Bestimmungen für Produktion, Umweltschutz und Vermarktung,
+
+i) Preiskalkulation; ökonomische Kontrolle und Beurteilung der Produktionsverfahren.
 
 (3) Die Prüfung besteht aus einer praxisbezogenen Aufgabe nach Maßgabe des Absatzes 4 und einer schriftlichen Prüfung nach Maßgabe des Absatzes 5.
 

@@ -2,7 +2,8 @@
 
 **Abkürzung:** FPStatG
 **Ausfertigungsdatum:** 1992-12-21
-**Stand:** Neugefasst durch Bek. v. 22.2.2006 I 438;
+**Stand:** zuletzt geändert durch Art. 1 G v. 28.11.2024 I Nr. 377
+**Hinweis:** Neugefasst durch Bek. v. 22.2.2006 I 438;
 
 ---
 
@@ -36,11 +37,15 @@ Im Geltungsbereich dieses Gesetzes werden folgende Statistiken der öffentlichen
 
 4. die Sozialversicherungsträger und die Bundesagentur für Arbeit im Hinblick auf ihre Kernhaushalte.
 
+Stellen, die über keine eigene Rechnungsführung verfügen und in den Kernhaushalten nach den Nummern 1 bis 4 geführt werden, gehören zu der jeweiligen Erhebungseinheit. Dies gilt auch für Einrichtungen für Forschung und Entwicklung.
+
 (3) Weitere Erhebungseinheiten sind Stellen in öffentlich-rechtlicher Rechtsform, die nach den Definitionen im Anhang A der Verordnung (EU) Nr. 549/2013 des Europäischen Parlaments und des Rates vom 21. Mai 2013 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Union (ABl. L 174 vom 26.6.2013, S. 1), die durch die Delegierte Verordnung (EU) 2015/1342 (ABl. L 207 vom 4.8.2015, S. 35) geändert worden ist, in der jeweils geltenden Fassung zum öffentlichen Sektor gehören, insbesondere
 
 1. die Deutsche Bundesbank,
 
 2. die Fonds, Einrichtungen und Unternehmen sowie Stiftungen, einschließlich der Einrichtungen für Forschung und Entwicklung sowie der Institute an Hochschulen.
+
+Zu den Erhebungseinheiten nach Satz 1 gehören auch solche Stellen, die rechtlich unselbständig sind und für die Sonderrechnungen geführt werden, sowie Zweckverbände und andere juristische Personen zwischengemeindlicher Zusammenarbeit.
 
 (4) Weitere Erhebungseinheiten sind Stellen in privater Rechtsform, die nach den Definitionen im Anhang A der Verordnung (EU) Nr. 549/2013 in der jeweils geltenden Fassung zum öffentlichen Sektor gehören, insbesondere Fonds, Einrichtungen und Unternehmen sowie Stiftungen, einschließlich der Einrichtungen für Forschung und Entwicklung sowie der Institute an Hochschulen.
 
@@ -58,29 +63,81 @@ Im Geltungsbereich dieses Gesetzes werden folgende Statistiken der öffentlichen
 
 2. Institute an Hochschulen,
 
+wenn sie in privater Rechtsform betrieben werden und nicht zum öffentlichen Sektor nach den Definitionen im Anhang A der Verordnung (EU) Nr. 549/2013 in der jeweils geltenden Fassung gehören.
+
 ### § 3 — Statistik der Ausgaben und Einnahmen
 
 (1) Die Statistik nach § 1 Nr. 1 erfasst bei den Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 1 und 2 folgende Erhebungsmerkmale:
 
-1. jährlicha)die Haushaltsansätze der Einnahmen und Ausgaben in haushaltsrechtlicher Gliederung nach Einzelplan und Kapitel sowie in der Gliederung nach Einnahme- und Ausgabearten sowie Aufgabenbereichen entsprechend dem jeweils festgelegten Gruppierungs- und Funktionenplan;b)(weggefallen)c)die Ist-Einnahmen und Ist-Ausgaben nach der Haushaltsrechnung in haushaltsrechtlicher Gliederung nach Einzelplan und Kapitel sowie in der Gliederung nach Einnahme- und Ausgabearten sowie Aufgabenbereichen entsprechend dem jeweils festgelegten Gruppierungs- und Funktionenplan;d)bei Einrichtungen mit kameralistischem Rechnungswesen die Ist-Einnahmen und Ist-Ausgaben und bei Einrichtungen mit kaufmännischem Rechnungswesen die Erträge, Aufwendungen und Investitionsausgaben der Hochschulen, Hochschulkliniken und Berufsakademien, soweit sie nicht von der Hochschule, Hochschulklinik oder Berufsakademie bewirtschaftet werden, in der Gliederung, die in der jeweils geltenden Fassung des Hochschulstatistikgesetzes vom 2. November 1990 (BGBl. I S. 2414) festgelegt ist; die Haushaltsansätze der Einnahmen und Ausgaben in haushaltsrechtlicher Gliederung nach Einzelplan und Kapitel sowie in der Gliederung nach Einnahme- und Ausgabearten sowie Aufgabenbereichen entsprechend dem jeweils festgelegten Gruppierungs- und Funktionenplan; (weggefallen) die Ist-Einnahmen und Ist-Ausgaben nach der Haushaltsrechnung in haushaltsrechtlicher Gliederung nach Einzelplan und Kapitel sowie in der Gliederung nach Einnahme- und Ausgabearten sowie Aufgabenbereichen entsprechend dem jeweils festgelegten Gruppierungs- und Funktionenplan; bei Einrichtungen mit kameralistischem Rechnungswesen die Ist-Einnahmen und Ist-Ausgaben und bei Einrichtungen mit kaufmännischem Rechnungswesen die Erträge, Aufwendungen und Investitionsausgaben der Hochschulen, Hochschulkliniken und Berufsakademien, soweit sie nicht von der Hochschule, Hochschulklinik oder Berufsakademie bewirtschaftet werden, in der Gliederung, die in der jeweils geltenden Fassung des Hochschulstatistikgesetzes vom 2. November 1990 (BGBl. I S. 2414) festgelegt ist;
+1. jährlich
 
-2. vierteljährlicha)die Ist-Einnahmen und Ist-Ausgaben nach dem Kassenergebnis entsprechend dem jeweils festgelegten Gruppierungsplan;b)die Bauausgaben nach Aufgabenbereichen;c)bei Einrichtungen mit kameralistischem Rechnungswesen die Ist-Einnahmen und Ist-Ausgaben und bei Einrichtungen mit kaufmännischem Rechnungswesen die Erträge, Aufwendungen und Investitionsausgaben der Hochschulen, Hochschulkliniken und Berufsakademien, soweit sie nicht von der Hochschule, Hochschulklinik oder Berufsakademie bewirtschaftet werden, in der Gliederung, die in der jeweils geltenden Fassung des Hochschulstatistikgesetzes vom 2. November 1990 (BGBl. I S. 2414) festgelegt ist; die Ist-Einnahmen und Ist-Ausgaben nach dem Kassenergebnis entsprechend dem jeweils festgelegten Gruppierungsplan; die Bauausgaben nach Aufgabenbereichen; bei Einrichtungen mit kameralistischem Rechnungswesen die Ist-Einnahmen und Ist-Ausgaben und bei Einrichtungen mit kaufmännischem Rechnungswesen die Erträge, Aufwendungen und Investitionsausgaben der Hochschulen, Hochschulkliniken und Berufsakademien, soweit sie nicht von der Hochschule, Hochschulklinik oder Berufsakademie bewirtschaftet werden, in der Gliederung, die in der jeweils geltenden Fassung des Hochschulstatistikgesetzes vom 2. November 1990 (BGBl. I S. 2414) festgelegt ist;
+a) die Haushaltsansätze der Einnahmen und Ausgaben in haushaltsrechtlicher Gliederung nach Einzelplan und Kapitel sowie in der Gliederung nach Einnahme- und Ausgabearten sowie Aufgabenbereichen entsprechend dem jeweils festgelegten Gruppierungs- und Funktionenplan;
 
-3. monatlich a)die Summe der Ist-Einnahmen und Ist-Ausgaben und den Finanzierungssaldo im Sinne des § 39 Nummer 2 des Haushaltsgrundsätzegesetzes vom 19. August 1969 (BGBl. I S. 1273);b)die Steuereinnahmen;c)die Veräußerungserlöse;d)die Personalausgaben;e)den laufenden Sachaufwand;f)die Zinsausgaben;g)die Investitionsausgaben;h)die Einnahmen von und Zahlungen an Verwaltungen;i)die Aufnahme und die Tilgung von Kreditmarktmitteln. die Summe der Ist-Einnahmen und Ist-Ausgaben und den Finanzierungssaldo im Sinne des § 39 Nummer 2 des Haushaltsgrundsätzegesetzes vom 19. August 1969 (BGBl. I S. 1273); die Steuereinnahmen; die Veräußerungserlöse; die Personalausgaben; den laufenden Sachaufwand; die Zinsausgaben; die Investitionsausgaben; die Einnahmen von und Zahlungen an Verwaltungen; die Aufnahme und die Tilgung von Kreditmarktmitteln.
+b) (weggefallen)
+
+c) die Ist-Einnahmen und Ist-Ausgaben nach der Haushaltsrechnung in haushaltsrechtlicher Gliederung nach Einzelplan und Kapitel sowie in der Gliederung nach Einnahme- und Ausgabearten sowie Aufgabenbereichen entsprechend dem jeweils festgelegten Gruppierungs- und Funktionenplan;
+
+d) bei Einrichtungen mit kameralistischem Rechnungswesen die Ist-Einnahmen und Ist-Ausgaben und bei Einrichtungen mit kaufmännischem Rechnungswesen die Erträge, Aufwendungen und Investitionsausgaben der Hochschulen, Hochschulkliniken und Berufsakademien, soweit sie nicht von der Hochschule, Hochschulklinik oder Berufsakademie bewirtschaftet werden, in der Gliederung, die in der jeweils geltenden Fassung des Hochschulstatistikgesetzes vom 2. November 1990 (BGBl. I S. 2414) festgelegt ist;
+
+2. vierteljährlich
+
+a) die Ist-Einnahmen und Ist-Ausgaben nach dem Kassenergebnis entsprechend dem jeweils festgelegten Gruppierungsplan;
+
+b) die Bauausgaben nach Aufgabenbereichen;
+
+c) bei Einrichtungen mit kameralistischem Rechnungswesen die Ist-Einnahmen und Ist-Ausgaben und bei Einrichtungen mit kaufmännischem Rechnungswesen die Erträge, Aufwendungen und Investitionsausgaben der Hochschulen, Hochschulkliniken und Berufsakademien, soweit sie nicht von der Hochschule, Hochschulklinik oder Berufsakademie bewirtschaftet werden, in der Gliederung, die in der jeweils geltenden Fassung des Hochschulstatistikgesetzes vom 2. November 1990 (BGBl. I S. 2414) festgelegt ist;
+
+3. monatlich
+
+a) die Summe der Ist-Einnahmen und Ist-Ausgaben und den Finanzierungssaldo im Sinne des § 39 Nummer 2 des Haushaltsgrundsätzegesetzes vom 19. August 1969 (BGBl. I S. 1273);
+
+b) die Steuereinnahmen;
+
+c) die Veräußerungserlöse;
+
+d) die Personalausgaben;
+
+e) den laufenden Sachaufwand;
+
+f) die Zinsausgaben;
+
+g) die Investitionsausgaben;
+
+h) die Einnahmen von und Zahlungen an Verwaltungen;
+
+i) die Aufnahme und die Tilgung von Kreditmarktmitteln.
 
 (2) Die Statistik nach § 1 Nr. 1 erfasst bei den Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 3 folgende Erhebungsmerkmale:
 
-1. jährlich a)bei Anwendung des kameralistischen Rechnungswesens: die Ist-Einnahmen und Ist-Ausgaben nach Arten und Aufgabenbereichen oder Produktgruppen entsprechend der für die Finanzstatistik maßgeblichen Systematik;b)bei Anwendung des kommunal doppischen Rechnungswesens: aa)die Ein- und Auszahlungen nach Arten und Produktgruppen jeweils entsprechend der für die Finanzstatistik maßgeblichen Systematik;bb)die Aktiva und Passiva der Vermögensrechnung nach Arten sowie die Erträge und Aufwendungen der Ergebnisrechnung nach Arten und Produktgruppen entsprechend der für die Finanzstatistik maßgeblichen geltenden Systematik und Ansatz- und Bewertungsvorschriften;cc)den Status der erfassten Ein- und Auszahlungen, der Vermögensrechnung und der Ergebnisrechnung; bei Anwendung des kameralistischen Rechnungswesens: die Ist-Einnahmen und Ist-Ausgaben nach Arten und Aufgabenbereichen oder Produktgruppen entsprechend der für die Finanzstatistik maßgeblichen Systematik; bei Anwendung des kommunal doppischen Rechnungswesens: aa)die Ein- und Auszahlungen nach Arten und Produktgruppen jeweils entsprechend der für die Finanzstatistik maßgeblichen Systematik;bb)die Aktiva und Passiva der Vermögensrechnung nach Arten sowie die Erträge und Aufwendungen der Ergebnisrechnung nach Arten und Produktgruppen entsprechend der für die Finanzstatistik maßgeblichen geltenden Systematik und Ansatz- und Bewertungsvorschriften;cc)den Status der erfassten Ein- und Auszahlungen, der Vermögensrechnung und der Ergebnisrechnung; die Ein- und Auszahlungen nach Arten und Produktgruppen jeweils entsprechend der für die Finanzstatistik maßgeblichen Systematik; die Aktiva und Passiva der Vermögensrechnung nach Arten sowie die Erträge und Aufwendungen der Ergebnisrechnung nach Arten und Produktgruppen entsprechend der für die Finanzstatistik maßgeblichen geltenden Systematik und Ansatz- und Bewertungsvorschriften; den Status der erfassten Ein- und Auszahlungen, der Vermögensrechnung und der Ergebnisrechnung;
+1. jährlich
 
-2. vierteljährlicha)die Ist-Einnahmen und Ist-Ausgaben oder die Ein- und Auszahlungen, jeweils nach Arten entsprechend der für die Finanzstatistik maßgeblichen Systematik;b)die Ausgaben oder Auszahlungen für soziale Sicherung sowie die Ausgaben und Auszahlungen für Baumaßnahmen nach Aufgabenbereichen oder Produktgruppen entsprechend der für die Finanzstatistik maßgeblichen Systematik. die Ist-Einnahmen und Ist-Ausgaben oder die Ein- und Auszahlungen, jeweils nach Arten entsprechend der für die Finanzstatistik maßgeblichen Systematik; die Ausgaben oder Auszahlungen für soziale Sicherung sowie die Ausgaben und Auszahlungen für Baumaßnahmen nach Aufgabenbereichen oder Produktgruppen entsprechend der für die Finanzstatistik maßgeblichen Systematik.
+a) bei Anwendung des kameralistischen Rechnungswesens: die Ist-Einnahmen und Ist-Ausgaben nach Arten und Aufgabenbereichen oder Produktgruppen entsprechend der für die Finanzstatistik maßgeblichen Systematik;
+
+b) bei Anwendung des kommunal doppischen Rechnungswesens:
+
+aa) die Ein- und Auszahlungen nach Arten und Produktgruppen jeweils entsprechend der für die Finanzstatistik maßgeblichen Systematik;
+
+bb) die Aktiva und Passiva der Vermögensrechnung nach Arten sowie die Erträge und Aufwendungen der Ergebnisrechnung nach Arten und Produktgruppen entsprechend der für die Finanzstatistik maßgeblichen geltenden Systematik und Ansatz- und Bewertungsvorschriften;
+
+cc) den Status der erfassten Ein- und Auszahlungen, der Vermögensrechnung und der Ergebnisrechnung;
+
+2. vierteljährlich
+
+a) die Ist-Einnahmen und Ist-Ausgaben oder die Ein- und Auszahlungen, jeweils nach Arten entsprechend der für die Finanzstatistik maßgeblichen Systematik;
+
+b) die Ausgaben oder Auszahlungen für soziale Sicherung sowie die Ausgaben und Auszahlungen für Baumaßnahmen nach Aufgabenbereichen oder Produktgruppen entsprechend der für die Finanzstatistik maßgeblichen Systematik.
 
 (3) (weggefallen)
 
 (4) Die Statistik nach § 1 Nr. 1 erfasst bei Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 4 folgende Erhebungsmerkmale:
 
-1. jährlich die Einnahmen und Ausgaben auf der Grundlage der für eigene Zwecke dieser Körperschaften erstellten Rechnungsunterlagen in einer Gliederung, die eine Zuordnung zu den Gruppen des jeweils festgelegten Gruppierungsplanes gewährleistet;
+1. jährlich
 
-2. vierteljährlich die Einnahmen und Ausgaben auf der Grundlage der für eigene Zwecke dieser Körperschaften erstellten Rechnungsunterlagen in einer Gliederung, die eine Zuordnung zu den Gruppen des jeweils festgelegten Gruppierungsplanes gewährleistet; dies gilt nicht für die Träger der gesetzlichen Unfallversicherung.
+die Einnahmen und Ausgaben auf der Grundlage der für eigene Zwecke dieser Körperschaften erstellten Rechnungsunterlagen in einer Gliederung, die eine Zuordnung zu den Gruppen des jeweils festgelegten Gruppierungsplanes gewährleistet;
+
+2. vierteljährlich
+
+die Einnahmen und Ausgaben auf der Grundlage der für eigene Zwecke dieser Körperschaften erstellten Rechnungsunterlagen in einer Gliederung, die eine Zuordnung zu den Gruppen des jeweils festgelegten Gruppierungsplanes gewährleistet; dies gilt nicht für die Träger der gesetzlichen Unfallversicherung.
 
 (5) Die Statistik nach § 1 Nummer 1 erfasst bei den Einrichtungen für Forschung und Entwicklung und den Instituten an Hochschulen der Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 1 bis 3, Absatz 5 und 7 folgende Erhebungsmerkmale:
 
@@ -92,6 +149,24 @@ Im Geltungsbereich dieses Gesetzes werden folgende Statistiken der öffentlichen
 
 4. bei Anwendung des kaufmännischen Rechnungswesens die Erträge und Aufwendungen sowie die Investitionsausgaben.
 
+Die Erhebungsmerkmale nach Satz 1 sind folgendermaßen zu erfassen:
+
+1. jährlich
+
+a) nach Arten;
+
+b) nach Wissenschaftsgebieten;
+
+2. alle vier Jahre jeweils eine der folgenden zusätzlichen Gliederungen in der nachstehenden Reihenfolge abhängig von der Art des Rechnungswesens:
+
+a) die Ist-Ausgaben, die Auszahlungen oder die Aufwendungen und Investitionsausgaben nach sozioökonomischen Forschungszielen und Technologiebereichen;
+
+b) die Ist-Einnahmen, die Einzahlungen oder die Erträge nach Mittelgebern;
+
+c) die Ist-Ausgaben, die Auszahlungen oder Aufwendungen und Investitionsausgaben nach Art der Forschungstätigkeit;
+
+d) ohne eine der zusätzlichen Gliederungen nach Buchstabe a bis c.
+
 (5a) Die Statistik nach § 1 Nummer 1 erfasst bei den Einrichtungen für Forschung und Entwicklung und den Instituten an Hochschulen nach § 2 Absatz 3 Satz 1 Nummer 2 und Absatz 4 folgende Erhebungsmerkmale:
 
 1. bei Anwendung des kameralistischen Rechnungswesens: die Ist-Einnahmen und Ist-Ausgaben entsprechend der für die Finanzstatistik maßgeblichen Systematik,
@@ -101,6 +176,24 @@ Im Geltungsbereich dieses Gesetzes werden folgende Statistiken der öffentlichen
 3. bei Anwendung des staatlich doppischen Rechnungswesens: die Ist-Einnahmen und Ist-Ausgaben entsprechend der für die Finanzstatistik maßgeblichen Systematik,
 
 4. bei Anwendung des kaufmännischen Rechnungswesens: die Daten der Gewinn- und Verlustrechnung sowie die Daten des Anlagennachweises.
+
+Die Erhebungsmerkmale nach Satz 1 sind folgendermaßen zu erfassen:
+
+1. jährlich
+
+a) nach Arten;
+
+b) nach Wissenschaftsgebieten;
+
+2. alle vier Jahre jeweils eine der folgenden zusätzlichen Gliederungen in der nachstehenden Reihenfolge abhängig von der Art des Rechnungswesens:
+
+a) die Ist-Ausgaben, die Auszahlungen oder die Aufwendungen und Investitionsausgaben nach sozioökonomischen Forschungszielen und Technologiebereichen;
+
+b) die Ist-Einnahmen, die Einzahlungen oder die Erträge nach Mittelgebern;
+
+c) die Ist-Ausgaben, die Auszahlungen oder die Aufwendungen und Investitionsausgaben nach Art der Forschungstätigkeit;
+
+d) ohne eine der zusätzlichen Gliederungen nach Buchstabe a bis c.
 
 (6) Die Statistik nach § 1 Nummer 1 erfasst bei den Erhebungseinheiten nach § 2 Absatz 3 Satz 1 Nummer 2 und Absatz 4, die nach den Definitionen im Anhang A der Verordnung (EU) Nr. 549/2013 in der jeweils geltenden Fassung dem Sektor Staat zugerechnet werden, vierteljährlich folgende Erhebungsmerkmale:
 
@@ -112,15 +205,25 @@ Im Geltungsbereich dieses Gesetzes werden folgende Statistiken der öffentlichen
 
 4. bei Anwendung des kaufmännischen Rechnungswesens, sofern die gesamten Erträge oder Aufwendungen 1 000 000 Euro im Jahr übersteigen, die Erträge und Aufwendungen sowie die Daten des Anlagennachweises.
 
+Bei den Hochschulen und Berufsakademien kann von einer Erhebung abgesehen werden.
+
 (7) Die Statistik nach § 1 Nummer 1 erfasst bei den Erhebungseinheiten nach § 2 Absatz 3 Satz 1 Nummer 2 und Absatz 4 jährlich folgende Erhebungsmerkmale:
 
 1. bei Anwendung des kameralistischen Rechnungswesens die Ist-Einnahmen und Ist-Ausgaben, wobei jeweils nach Arten und Aufgabenbereichen entsprechend der für die Finanzstatistik maßgeblichen Systematik zu unterteilen ist;
 
-2. bei Anwendung des kommunal doppischen Rechnungswesens: a)die Ein- und Auszahlungen nach Arten und Produktgruppen jeweils entsprechend der für die Finanzstatistik maßgeblichen Systematik;b)die Aktiva und Passiva der Vermögensrechnung nach Arten sowie die Erträge und Aufwendungen der Ergebnisrechnung nach Arten und Produktgruppen entsprechend der für die Finanzstatistik maßgeblichen geltenden Systematik und Ansatz- und Bewertungsvorschriften;c)den Status der erfassten Ein- und Auszahlungen, der Vermögensrechnung und der Ergebnisrechnung; die Ein- und Auszahlungen nach Arten und Produktgruppen jeweils entsprechend der für die Finanzstatistik maßgeblichen Systematik; die Aktiva und Passiva der Vermögensrechnung nach Arten sowie die Erträge und Aufwendungen der Ergebnisrechnung nach Arten und Produktgruppen entsprechend der für die Finanzstatistik maßgeblichen geltenden Systematik und Ansatz- und Bewertungsvorschriften; den Status der erfassten Ein- und Auszahlungen, der Vermögensrechnung und der Ergebnisrechnung;
+2. bei Anwendung des kommunal doppischen Rechnungswesens:
+
+a) die Ein- und Auszahlungen nach Arten und Produktgruppen jeweils entsprechend der für die Finanzstatistik maßgeblichen Systematik;
+
+b) die Aktiva und Passiva der Vermögensrechnung nach Arten sowie die Erträge und Aufwendungen der Ergebnisrechnung nach Arten und Produktgruppen entsprechend der für die Finanzstatistik maßgeblichen geltenden Systematik und Ansatz- und Bewertungsvorschriften;
+
+c) den Status der erfassten Ein- und Auszahlungen, der Vermögensrechnung und der Ergebnisrechnung;
 
 3. bei Anwendung des staatlich doppischen Rechnungswesens die Ist-Einnahmen und Ist-Ausgaben, wobei jeweils nach Arten und Aufgabenbereichen entsprechend dem jeweils festgelegten Gruppierungs- und Funktionenplan zu unterteilen ist;
 
 4. bei Anwendung des kaufmännischen Rechnungswesens die Daten der Bilanz, der Gewinn- und Verlustrechnung, des Anlagenachweises sowie der Behandlung des Jahresergebnisses, auch soweit sie sich aus dem Anhang ergeben.
+
+Bei Einrichtungen für Forschung und Entwicklung und bei Instituten an Hochschulen werden die Merkmale nach Satz 1 nicht erhoben.
 
 (8) (weggefallen)
 
@@ -128,21 +231,73 @@ Im Geltungsbereich dieses Gesetzes werden folgende Statistiken der öffentlichen
 
 Die Statistik nach § 1 Nr. 2 erfasst
 
-1. bei den Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 1 und 2 folgende Erhebungsmerkmale:a)jährlichden Gemeindeanteil an der Einkommen- und Umsatzsteuer und die Gewerbesteuerumlage nach dem Ergebnis der Schlussabrechnung;b)monatlichdas Aufkommen aus Steuern nach Steuerarten und Zöllen; jährlich den Gemeindeanteil an der Einkommen- und Umsatzsteuer und die Gewerbesteuerumlage nach dem Ergebnis der Schlussabrechnung; monatlich das Aufkommen aus Steuern nach Steuerarten und Zöllen;
+1. bei den Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 1 und 2 folgende Erhebungsmerkmale:
 
-2. bei den Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 3 folgende Erhebungsmerkmale:a)jährlichdie Hebesätze der Realsteuern nach der Festlegung in der Haushaltssatzung, die bis zum 30. Juni beschlossenen Änderungen der Hebesätze sowie die Umlagesätze der allgemeinen Umlagen und der Sonderumlagen;b)vierteljährlichdas Aufkommen aus Steuern nach Steuerarten. jährlich die Hebesätze der Realsteuern nach der Festlegung in der Haushaltssatzung, die bis zum 30. Juni beschlossenen Änderungen der Hebesätze sowie die Umlagesätze der allgemeinen Umlagen und der Sonderumlagen; vierteljährlich das Aufkommen aus Steuern nach Steuerarten.
+a) jährlich
+
+den Gemeindeanteil an der Einkommen- und Umsatzsteuer und die Gewerbesteuerumlage nach dem Ergebnis der Schlussabrechnung;
+
+b) monatlich
+
+das Aufkommen aus Steuern nach Steuerarten und Zöllen;
+
+2. bei den Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 3 folgende Erhebungsmerkmale:
+
+a) jährlich
+
+die Hebesätze der Realsteuern nach der Festlegung in der Haushaltssatzung, die bis zum 30. Juni beschlossenen Änderungen der Hebesätze sowie die Umlagesätze der allgemeinen Umlagen und der Sonderumlagen;
+
+b) vierteljährlich
+
+das Aufkommen aus Steuern nach Steuerarten.
 
 ### § 5 — Statistik über die Schulden, Sicherheiten für Schulden und Finanzaktiva
 
 Die Statistik nach § 1 Nummer 3 erfasst
 
-1. bei den Erhebungseinheiten nach § 2 Absatz 2 und Absatz 3 Satz 1 Nummer 2 und Absatz 4, soweit sie nach den Definitionen im Anhang A der Verordnung (EU) Nr. 549/2013 in der jeweils geltenden Fassung dem Sektor Staat zugerechnet werden, jährlich zum 31. Dezember folgende Erhebungsmerkmale: a)den Stand der Schulden und den berichtigten Schuldenstand des Vorjahres, wobei nach Schuldarten zu unterteilen ist;b)den Stand der Schulden und den berichtigten Schuldenstand des Vorjahres für Wertpapiere und für Kredite, wobei für die Wertpapiere jeweils nach Arten und Laufzeiten und für die Kredite jeweils nach Gläubigern und Laufzeiten zu unterteilen ist;c)den Stand der Schulden bei Kreditinstituten und inländischen Unternehmen, die nicht öffentliche Unternehmen oder Kreditinstitute sind, und bei natürlichen und juristischen Personen des Auslandes, soweit sie nicht zu den Kreditinstituten zählen, wobei jeweils nach dem Jahr der Fälligkeit zu unterteilen ist;d)die Summe der Bürgschaften, Garantien und sonstigen Gewährleistungen, die Summe der neu im Berichtsjahr gewährten Bürgschaften, Garantien und sonstigen Gewährleistungen und die berichtigte Summe der Bürgschaften, Garantien und sonstigen Gewährleistungen des Vorjahres, wobei bei den Bürgschaften jeweils nach Bürgschaftsnehmern und bei den Garantien und sonstigen Gewährleistungen jeweils nach den aus der Garantie oder Gewährleistung Begünstigten zu unterteilen ist;e)die Schuldenaufnahmen und Schuldentilgungen im Laufe des Jahres für Wertpapiere und Kredite, wobei für die Wertpapiere jeweils nach Arten und Laufzeiten und für die Kredite jeweils nach Gläubigern und Laufzeiten zu unterteilen ist;f)die sonstigen Zu- und Abgänge im Laufe des Jahres für Wertpapiere und für Kredite, wobei für die Wertpapiere jeweils nach Arten und Laufzeiten und für die Kredite jeweils nach Gläubigern und Laufzeiten zu unterteilen ist;g)die Verbindlichkeiten aus Lieferungen und Leistungen und erhaltene Anzahlungen nach Laufzeiten, wobei bei den Verbindlichkeiten und Anzahlungen mit einer Laufzeit von über einem Jahr anzugeben ist, ob deren Gläubiger dem Sektor Staat zugerechnet werden;h)die Schuldenübernahmen nach Schuldarten und jeweils unterteilt nach Schuldnern, wobei die Schuldenübernahmen von garantierten Schulden nach Schuldarten und jeweils nach Schuldnern, die nach den Definitionen im Anhang A der Verordnung (EU) Nr. 549/2013 in der jeweils geltenden Fassung dem öffentlichen Sektor und nicht dem Sektor Staat zugerechnet werden, und Schuldnern, die Kreditinstituten in öffentlich-rechtlicher oder privater Rechtsform und nach den Definitionen im Anhang A der Verordnung (EU) Nr. 549/2013 in der jeweils geltenden Fassung staatlich kontrolliert sind und dem Sektor Finanzielle Kapitalgesellschaften zugerechnet werden, zu unterteilen sind;i)den Stand der Finanzaktiva, wie sie im Anhang A der Verordnung (EU) Nr. 549/2013 in der jeweils geltenden Fassung definiert sind, wobei nach Arten zu unterteilen ist;j)die Schuldenerlasse und den Verzicht auf Forderungen nach Vermögensarten, wobei jeweils nach Schuldnern zu unterteilen ist, den Stand der Schulden und den berichtigten Schuldenstand des Vorjahres, wobei nach Schuldarten zu unterteilen ist; den Stand der Schulden und den berichtigten Schuldenstand des Vorjahres für Wertpapiere und für Kredite, wobei für die Wertpapiere jeweils nach Arten und Laufzeiten und für die Kredite jeweils nach Gläubigern und Laufzeiten zu unterteilen ist; den Stand der Schulden bei Kreditinstituten und inländischen Unternehmen, die nicht öffentliche Unternehmen oder Kreditinstitute sind, und bei natürlichen und juristischen Personen des Auslandes, soweit sie nicht zu den Kreditinstituten zählen, wobei jeweils nach dem Jahr der Fälligkeit zu unterteilen ist; die Summe der Bürgschaften, Garantien und sonstigen Gewährleistungen, die Summe der neu im Berichtsjahr gewährten Bürgschaften, Garantien und sonstigen Gewährleistungen und die berichtigte Summe der Bürgschaften, Garantien und sonstigen Gewährleistungen des Vorjahres, wobei bei den Bürgschaften jeweils nach Bürgschaftsnehmern und bei den Garantien und sonstigen Gewährleistungen jeweils nach den aus der Garantie oder Gewährleistung Begünstigten zu unterteilen ist; die Schuldenaufnahmen und Schuldentilgungen im Laufe des Jahres für Wertpapiere und Kredite, wobei für die Wertpapiere jeweils nach Arten und Laufzeiten und für die Kredite jeweils nach Gläubigern und Laufzeiten zu unterteilen ist; die sonstigen Zu- und Abgänge im Laufe des Jahres für Wertpapiere und für Kredite, wobei für die Wertpapiere jeweils nach Arten und Laufzeiten und für die Kredite jeweils nach Gläubigern und Laufzeiten zu unterteilen ist; die Verbindlichkeiten aus Lieferungen und Leistungen und erhaltene Anzahlungen nach Laufzeiten, wobei bei den Verbindlichkeiten und Anzahlungen mit einer Laufzeit von über einem Jahr anzugeben ist, ob deren Gläubiger dem Sektor Staat zugerechnet werden; die Schuldenübernahmen nach Schuldarten und jeweils unterteilt nach Schuldnern, wobei die Schuldenübernahmen von garantierten Schulden nach Schuldarten und jeweils nach Schuldnern, die nach den Definitionen im Anhang A der Verordnung (EU) Nr. 549/2013 in der jeweils geltenden Fassung dem öffentlichen Sektor und nicht dem Sektor Staat zugerechnet werden, und Schuldnern, die Kreditinstituten in öffentlich-rechtlicher oder privater Rechtsform und nach den Definitionen im Anhang A der Verordnung (EU) Nr. 549/2013 in der jeweils geltenden Fassung staatlich kontrolliert sind und dem Sektor Finanzielle Kapitalgesellschaften zugerechnet werden, zu unterteilen sind; den Stand der Finanzaktiva, wie sie im Anhang A der Verordnung (EU) Nr. 549/2013 in der jeweils geltenden Fassung definiert sind, wobei nach Arten zu unterteilen ist; die Schuldenerlasse und den Verzicht auf Forderungen nach Vermögensarten, wobei jeweils nach Schuldnern zu unterteilen ist,
+1. bei den Erhebungseinheiten nach § 2 Absatz 2 und Absatz 3 Satz 1 Nummer 2 und Absatz 4, soweit sie nach den Definitionen im Anhang A der Verordnung (EU) Nr. 549/2013 in der jeweils geltenden Fassung dem Sektor Staat zugerechnet werden, jährlich zum 31. Dezember folgende Erhebungsmerkmale:
 
-2. bei den Erhebungseinheiten nach § 2 Absatz 3 Satz 1 Nummer 2 und Absatz 4, die dem öffentlichen Sektor und nicht dem Sektor Staat nach den Definitionen im Anhang A der Verordnung (EU) Nr. 549/2013 in der jeweils geltenden Fassung zugerechnet werden, jährlich zum 31. Dezember folgende Erhebungsmerkmale: a)den Stand der Schulden und den berichtigten Schuldenstand des Vorjahres, wobei jeweils nach Schuldarten und Gläubigergruppen zu unterteilen ist;b)den Stand der Schulden und den berichtigten Schuldenstand des Vorjahres für Wertpapiere und Kredite, wobei für die Wertpapiere jeweils nach Laufzeiten und für die Kredite jeweils nach Gläubigergruppen und Laufzeiten zu unterteilen ist;c)die Schuldenaufnahmen und Schuldentilgungen im Laufe des Jahres nach Gläubigergruppen;d)die Schuldenaufnahmen und -tilgungen im Laufe des Jahres für Wertpapiere und Kredite, wobei für die Wertpapiere jeweils nach Laufzeiten und für die Kredite jeweils nach Gläubigergruppen und Laufzeiten zu unterteilen ist;e)die sonstigen Zu- und Abgänge im Laufe des Jahres, wobei jeweils nach Gläubigergruppen zu unterteilen ist;f)die sonstigen Zu- und Abgänge im Laufe des Jahres für Wertpapiere und für Kredite, wobei für die Wertpapiere jeweils nach Laufzeiten und für die Kredite jeweils nach Gläubigergruppen und Laufzeiten zu unterteilen ist;g)die Summe der Bürgschaften und die berichtigte Summe der Bürgschaften des Vorjahres; den Stand der Schulden und den berichtigten Schuldenstand des Vorjahres, wobei jeweils nach Schuldarten und Gläubigergruppen zu unterteilen ist; den Stand der Schulden und den berichtigten Schuldenstand des Vorjahres für Wertpapiere und Kredite, wobei für die Wertpapiere jeweils nach Laufzeiten und für die Kredite jeweils nach Gläubigergruppen und Laufzeiten zu unterteilen ist; die Schuldenaufnahmen und Schuldentilgungen im Laufe des Jahres nach Gläubigergruppen; die Schuldenaufnahmen und -tilgungen im Laufe des Jahres für Wertpapiere und Kredite, wobei für die Wertpapiere jeweils nach Laufzeiten und für die Kredite jeweils nach Gläubigergruppen und Laufzeiten zu unterteilen ist; die sonstigen Zu- und Abgänge im Laufe des Jahres, wobei jeweils nach Gläubigergruppen zu unterteilen ist; die sonstigen Zu- und Abgänge im Laufe des Jahres für Wertpapiere und für Kredite, wobei für die Wertpapiere jeweils nach Laufzeiten und für die Kredite jeweils nach Gläubigergruppen und Laufzeiten zu unterteilen ist; die Summe der Bürgschaften und die berichtigte Summe der Bürgschaften des Vorjahres;
+a) den Stand der Schulden und den berichtigten Schuldenstand des Vorjahres, wobei nach Schuldarten zu unterteilen ist;
+
+b) den Stand der Schulden und den berichtigten Schuldenstand des Vorjahres für Wertpapiere und für Kredite, wobei für die Wertpapiere jeweils nach Arten und Laufzeiten und für die Kredite jeweils nach Gläubigern und Laufzeiten zu unterteilen ist;
+
+c) den Stand der Schulden bei Kreditinstituten und inländischen Unternehmen, die nicht öffentliche Unternehmen oder Kreditinstitute sind, und bei natürlichen und juristischen Personen des Auslandes, soweit sie nicht zu den Kreditinstituten zählen, wobei jeweils nach dem Jahr der Fälligkeit zu unterteilen ist;
+
+d) die Summe der Bürgschaften, Garantien und sonstigen Gewährleistungen, die Summe der neu im Berichtsjahr gewährten Bürgschaften, Garantien und sonstigen Gewährleistungen und die berichtigte Summe der Bürgschaften, Garantien und sonstigen Gewährleistungen des Vorjahres, wobei bei den Bürgschaften jeweils nach Bürgschaftsnehmern und bei den Garantien und sonstigen Gewährleistungen jeweils nach den aus der Garantie oder Gewährleistung Begünstigten zu unterteilen ist;
+
+e) die Schuldenaufnahmen und Schuldentilgungen im Laufe des Jahres für Wertpapiere und Kredite, wobei für die Wertpapiere jeweils nach Arten und Laufzeiten und für die Kredite jeweils nach Gläubigern und Laufzeiten zu unterteilen ist;
+
+f) die sonstigen Zu- und Abgänge im Laufe des Jahres für Wertpapiere und für Kredite, wobei für die Wertpapiere jeweils nach Arten und Laufzeiten und für die Kredite jeweils nach Gläubigern und Laufzeiten zu unterteilen ist;
+
+g) die Verbindlichkeiten aus Lieferungen und Leistungen und erhaltene Anzahlungen nach Laufzeiten, wobei bei den Verbindlichkeiten und Anzahlungen mit einer Laufzeit von über einem Jahr anzugeben ist, ob deren Gläubiger dem Sektor Staat zugerechnet werden;
+
+h) die Schuldenübernahmen nach Schuldarten und jeweils unterteilt nach Schuldnern, wobei die Schuldenübernahmen von garantierten Schulden nach Schuldarten und jeweils nach Schuldnern, die nach den Definitionen im Anhang A der Verordnung (EU) Nr. 549/2013 in der jeweils geltenden Fassung dem öffentlichen Sektor und nicht dem Sektor Staat zugerechnet werden, und Schuldnern, die Kreditinstituten in öffentlich-rechtlicher oder privater Rechtsform und nach den Definitionen im Anhang A der Verordnung (EU) Nr. 549/2013 in der jeweils geltenden Fassung staatlich kontrolliert sind und dem Sektor Finanzielle Kapitalgesellschaften zugerechnet werden, zu unterteilen sind;
+
+i) den Stand der Finanzaktiva, wie sie im Anhang A der Verordnung (EU) Nr. 549/2013 in der jeweils geltenden Fassung definiert sind, wobei nach Arten zu unterteilen ist;
+
+j) die Schuldenerlasse und den Verzicht auf Forderungen nach Vermögensarten, wobei jeweils nach Schuldnern zu unterteilen ist,
+
+2. bei den Erhebungseinheiten nach § 2 Absatz 3 Satz 1 Nummer 2 und Absatz 4, die dem öffentlichen Sektor und nicht dem Sektor Staat nach den Definitionen im Anhang A der Verordnung (EU) Nr. 549/2013 in der jeweils geltenden Fassung zugerechnet werden, jährlich zum 31. Dezember folgende Erhebungsmerkmale:
+
+a) den Stand der Schulden und den berichtigten Schuldenstand des Vorjahres, wobei jeweils nach Schuldarten und Gläubigergruppen zu unterteilen ist;
+
+b) den Stand der Schulden und den berichtigten Schuldenstand des Vorjahres für Wertpapiere und Kredite, wobei für die Wertpapiere jeweils nach Laufzeiten und für die Kredite jeweils nach Gläubigergruppen und Laufzeiten zu unterteilen ist;
+
+c) die Schuldenaufnahmen und Schuldentilgungen im Laufe des Jahres nach Gläubigergruppen;
+
+d) die Schuldenaufnahmen und -tilgungen im Laufe des Jahres für Wertpapiere und Kredite, wobei für die Wertpapiere jeweils nach Laufzeiten und für die Kredite jeweils nach Gläubigergruppen und Laufzeiten zu unterteilen ist;
+
+e) die sonstigen Zu- und Abgänge im Laufe des Jahres, wobei jeweils nach Gläubigergruppen zu unterteilen ist;
+
+f) die sonstigen Zu- und Abgänge im Laufe des Jahres für Wertpapiere und für Kredite, wobei für die Wertpapiere jeweils nach Laufzeiten und für die Kredite jeweils nach Gläubigergruppen und Laufzeiten zu unterteilen ist;
+
+g) die Summe der Bürgschaften und die berichtigte Summe der Bürgschaften des Vorjahres;
 
 3. bei den Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 1 bis 3 sowie den Erhebungseinheiten nach § 2 Absatz 3 Satz 1 Nummer 2 und Absatz 4, soweit sie dem Sektor Staat nach den Definitionen im Anhang A der Verordnung (EU) Nr. 549/2013 in der jeweils geltenden Fassung zugerechnet werden und sofern sie nach § 3 Absatz 6 herangezogen werden, vierteljährlich zum Quartalsende den Stand der Schulden jeweils nach Schuldarten und Gläubigern.
 
 4. bei den Erhebungseinheiten nach § 2 Absatz 2 sowie den Erhebungseinheiten nach § 2 Absatz 3 Satz 1 Nummer 2 und Absatz 4, soweit sie dem Sektor Staat nach den Definitionen im Anhang A der Verordnung (EU) Nr. 549/2013 in der jeweils geltenden Fassung zugerechnet werden und sofern sie nach § 3 Absatz 6 herangezogen werden, vierteljährlich zum Quartalsende die finanziellen Transaktionen, wie sie im Anhang A der Verordnung (EU) Nr. 549/2013 in der jeweils geltenden Fassung definiert sind und soweit diese Transaktionen nicht nach § 3 erhoben werden, wobei nach Arten zu unterteilen ist.
+
+§ 3 Absatz 6 Satz 2 ist auf die Nummern 3 und 4 nicht anzuwenden.
 
 ### § 6 — Statistik über das Personal im öffentlichen Dienst (Personalstandstatistik)
 
@@ -206,6 +361,8 @@ Die Statistik nach § 1 Nummer 3 erfasst
 
 3. Arbeitsort nach dem jeweiligen Schlüssel im Gemeindeverzeichnis oder der Gemeindename mit Postleitzahl der Arbeitsanschrift, bei einem Ort im Ausland die Angabe hierzu.
 
+Einrichtungen für Forschung und Entwicklung und Institute an Hochschulen werden nicht erhoben.
+
 (7) Bei den Erhebungseinheiten nach § 2 Absatz 4, sofern es sich um Einrichtungen für Forschung und Entwicklung oder Institute an Hochschulen handelt, und bei den Erhebungseinheiten nach § 2 Absatz 7 werden bei den in einem unmittelbaren Arbeits- oder Berufsausbildungsverhältnis stehenden Beschäftigten erfasst:
 
 1. die Erhebungsmerkmale nach Absatz 2 Nummer 1 bis 3,
@@ -260,7 +417,19 @@ Die Statistik nach § 1 Nummer 5 erfasst bei den Erhebungseinheiten nach § 2 Ab
 
 Zusätzliche Erhebungsmerkmale sind
 
-1. bei den Einrichtungen für Forschung und Entwicklung und den Instituten an Hochschulen nach § 2 Absatz 2 und 3 Satz 1 Nummer 2, Absatz 4, 5 und 7 für die Erhebung nach § 3: a)die Art der Einrichtung,b)die Rechtsform,c)die Art der Buchführung,d)die Gemeinde, in der die Einrichtung ihren Sitz hat,e)der Anteil von Forschung und Entwicklung an der Gesamttätigkeit der Einrichtung undf)der Aufgabenbereich der Einrichtung; die Art der Einrichtung, die Rechtsform, die Art der Buchführung, die Gemeinde, in der die Einrichtung ihren Sitz hat, der Anteil von Forschung und Entwicklung an der Gesamttätigkeit der Einrichtung und der Aufgabenbereich der Einrichtung;
+1. bei den Einrichtungen für Forschung und Entwicklung und den Instituten an Hochschulen nach § 2 Absatz 2 und 3 Satz 1 Nummer 2, Absatz 4, 5 und 7 für die Erhebung nach § 3:
+
+a) die Art der Einrichtung,
+
+b) die Rechtsform,
+
+c) die Art der Buchführung,
+
+d) die Gemeinde, in der die Einrichtung ihren Sitz hat,
+
+e) der Anteil von Forschung und Entwicklung an der Gesamttätigkeit der Einrichtung und
+
+f) der Aufgabenbereich der Einrichtung;
 
 2. bei den Erhebungseinheiten nach § 2 Absatz 2 bis 7 für die Erhebungen nach den §§ 6 und 7 der Beschäftigungsbereich.
 
@@ -279,6 +448,8 @@ Zusätzliche Erhebungsmerkmale sind
 4. für Zusammenführungen nach § 13 Absatz 2,
 
 5. für Analyse- und Auswertungszwecke.
+
+Die in Absatz 1 genannten Stellen dürfen nur die ihren jeweiligen Aufgabenbereich betreffenden Daten verwenden.
 
 (3) Die in Absatz 1 genannten Stellen führen in der Datenbank folgende Angaben zu den Erhebungseinheiten nach § 2 Absatz 2 bis 7:
 
@@ -299,6 +470,8 @@ Zusätzliche Erhebungsmerkmale sind
 8. Wirtschaftszweig, Einzelplan und Kapitel, Umsatzsteuerpflicht und Angaben zur Art der Datenlieferung,
 
 9. Beschäftigungsbereich und Hochschulart, Klassifikation, Forschungs- und Entwicklungstätigkeit.
+
+Die Angaben sollen jährlich aktualisiert werden.
 
 (4) Die Angaben nach Absatz 3 dürfen folgenden Quellen entnommen werden:
 
@@ -336,13 +509,29 @@ Hilfsmerkmale sind
 
 (2) Auskunftspflichtig sind
 
-1. für die Erhebungen nach den §§ 3 und 5 a)bei den Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 1 und 2: die Finanzministerinnen und -minister und Finanzsenatorinnen und -senatoren; für die Mittel der Hochschulen und Berufsakademien auch die Leitungen der öffentlichen Besoldungsstellen, der Amtskassen, der Bauämter oder anderer Stellen, soweit diese Mittel für die Hochschule oder Berufsakademie bewirtschaften;b)bei den Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 3: die Leitungen dieser Erhebungseinheiten oder der für das Haushalts-, Kassen- und Rechnungswesen zuständigen Stellen;c)bei den Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 4: die Leitungen dieser Erhebungseinheiten;d)bei den Erhebungseinheiten nach § 2 Absatz 3 Satz 1 Nummer 2 und Absatz 4: die Leitungen dieser Erhebungseinheiten oder die für das Haushalts-, Kassen- und Rechnungswesen zuständigen Stellen oder, sofern die Angaben bei diesen Stellen nicht erlangt werden können, die Träger dieser Erhebungseinheiten; bei den Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 1 und 2: die Finanzministerinnen und -minister und Finanzsenatorinnen und -senatoren; für die Mittel der Hochschulen und Berufsakademien auch die Leitungen der öffentlichen Besoldungsstellen, der Amtskassen, der Bauämter oder anderer Stellen, soweit diese Mittel für die Hochschule oder Berufsakademie bewirtschaften; bei den Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 3: die Leitungen dieser Erhebungseinheiten oder der für das Haushalts-, Kassen- und Rechnungswesen zuständigen Stellen; bei den Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 4: die Leitungen dieser Erhebungseinheiten; bei den Erhebungseinheiten nach § 2 Absatz 3 Satz 1 Nummer 2 und Absatz 4: die Leitungen dieser Erhebungseinheiten oder die für das Haushalts-, Kassen- und Rechnungswesen zuständigen Stellen oder, sofern die Angaben bei diesen Stellen nicht erlangt werden können, die Träger dieser Erhebungseinheiten;
+1. für die Erhebungen nach den §§ 3 und 5
+
+a) bei den Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 1 und 2: die Finanzministerinnen und -minister und Finanzsenatorinnen und -senatoren; für die Mittel der Hochschulen und Berufsakademien auch die Leitungen der öffentlichen Besoldungsstellen, der Amtskassen, der Bauämter oder anderer Stellen, soweit diese Mittel für die Hochschule oder Berufsakademie bewirtschaften;
+
+b) bei den Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 3: die Leitungen dieser Erhebungseinheiten oder der für das Haushalts-, Kassen- und Rechnungswesen zuständigen Stellen;
+
+c) bei den Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 4: die Leitungen dieser Erhebungseinheiten;
+
+d) bei den Erhebungseinheiten nach § 2 Absatz 3 Satz 1 Nummer 2 und Absatz 4: die Leitungen dieser Erhebungseinheiten oder die für das Haushalts-, Kassen- und Rechnungswesen zuständigen Stellen oder, sofern die Angaben bei diesen Stellen nicht erlangt werden können, die Träger dieser Erhebungseinheiten;
 
 2. für die Erhebung nach § 3 Absatz 5 bei den Erhebungseinheiten nach § 2 Absatz 2, 5 und 7 sowie für die Erhebung nach § 3 Absatz 5a bei den Erhebungseinheiten nach § 2 Absatz 3 Satz 1 Nummer 2 und Absatz 4: die Leitungen dieser Erhebungseinheiten;
 
-3. für die Erhebung nach § 4 a)bei den Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 1 und 2: die Finanzministerinnen und -minister sowie Finanzsenatorinnen und -senatoren; für die Erhebung nach § 4 Nummer 1 Buchstabe a: die oder der für den Finanzausgleich unter den Ländern zuständige Ministerin oder Minister oder Senatorin oder Senator des jeweiligen Landes;b)bei den Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 3: die Leitungen dieser Erhebungseinheiten oder die Leitungen der für das Haushalts-, Kassen- und Rechnungswesen zuständigen Stellen; bei den Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 1 und 2: die Finanzministerinnen und -minister sowie Finanzsenatorinnen und -senatoren; für die Erhebung nach § 4 Nummer 1 Buchstabe a: die oder der für den Finanzausgleich unter den Ländern zuständige Ministerin oder Minister oder Senatorin oder Senator des jeweiligen Landes; bei den Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 3: die Leitungen dieser Erhebungseinheiten oder die Leitungen der für das Haushalts-, Kassen- und Rechnungswesen zuständigen Stellen;
+3. für die Erhebung nach § 4
 
-4. für die Erhebungen nach den §§ 6 und 7 a)bei den Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 1 und 2 sowie nach § 2 Absatz 3 Satz 1 Nummer 2, soweit es sich um Sonderrechnungen der Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 1 und 2 handelt: die zuständigen Bundesministerinnen und -minister, Landesministerinnen und -minister sowie Landessenatorinnen und -senatoren oder die Leitungen der für die Zahlbarmachung der Bezüge zuständigen Stellen;b)bei den Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 3 und 4 sowie nach § 2 Absatz 3, soweit es sich nicht um Sonderrechnungen der Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 1 und 2 handelt, sowie bei den Erhebungseinheiten nach § 2 Absatz 4 bis 7: die Leitungen dieser Erhebungseinheiten oder der für die Zahlbarmachung der Bezüge zuständigen Stellen. bei den Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 1 und 2 sowie nach § 2 Absatz 3 Satz 1 Nummer 2, soweit es sich um Sonderrechnungen der Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 1 und 2 handelt: die zuständigen Bundesministerinnen und -minister, Landesministerinnen und -minister sowie Landessenatorinnen und -senatoren oder die Leitungen der für die Zahlbarmachung der Bezüge zuständigen Stellen; bei den Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 3 und 4 sowie nach § 2 Absatz 3, soweit es sich nicht um Sonderrechnungen der Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 1 und 2 handelt, sowie bei den Erhebungseinheiten nach § 2 Absatz 4 bis 7: die Leitungen dieser Erhebungseinheiten oder der für die Zahlbarmachung der Bezüge zuständigen Stellen.
+a) bei den Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 1 und 2: die Finanzministerinnen und -minister sowie Finanzsenatorinnen und -senatoren; für die Erhebung nach § 4 Nummer 1 Buchstabe a: die oder der für den Finanzausgleich unter den Ländern zuständige Ministerin oder Minister oder Senatorin oder Senator des jeweiligen Landes;
+
+b) bei den Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 3: die Leitungen dieser Erhebungseinheiten oder die Leitungen der für das Haushalts-, Kassen- und Rechnungswesen zuständigen Stellen;
+
+4. für die Erhebungen nach den §§ 6 und 7
+
+a) bei den Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 1 und 2 sowie nach § 2 Absatz 3 Satz 1 Nummer 2, soweit es sich um Sonderrechnungen der Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 1 und 2 handelt: die zuständigen Bundesministerinnen und -minister, Landesministerinnen und -minister sowie Landessenatorinnen und -senatoren oder die Leitungen der für die Zahlbarmachung der Bezüge zuständigen Stellen;
+
+b) bei den Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 3 und 4 sowie nach § 2 Absatz 3, soweit es sich nicht um Sonderrechnungen der Erhebungseinheiten nach § 2 Absatz 2 Satz 1 Nummer 1 und 2 handelt, sowie bei den Erhebungseinheiten nach § 2 Absatz 4 bis 7: die Leitungen dieser Erhebungseinheiten oder der für die Zahlbarmachung der Bezüge zuständigen Stellen.
 
 (3) Für die Erhebungsmerkmale nach § 9 gilt Absatz 2 entsprechend.
 
@@ -471,6 +660,8 @@ Das Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung darf b
 1. für Zwecke der internationalen Berichterstattung gemäß den Anforderungen, die sich aus der Richtlinie Converged Statistical Reporting Directives for the Creditor Reporting System (CRS) and the Annual DAC Questionnaire (OECD/DAC-Richtlinie DCD/DAC/STAT(2018)9/FINAL) in der jeweils geltenden Fassung ergeben, sowie
 
 2. für Zwecke der nationalen Berichterstattung zur Entwicklungszusammenarbeit.
+
+Die Erhebung und die Auswertung der Daten führt das Statistische Bundesamt im Auftrag und nach näherer Bestimmung des Bundesministeriums für wirtschaftliche Zusammenarbeit und Entwicklung durch.
 
 ### § 17 — Übergangsregelung
 

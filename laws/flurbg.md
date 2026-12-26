@@ -2,12 +2,12 @@
 
 **Abkürzung:** FlurbG
 **Ausfertigungsdatum:** 1953-07-14
-**Stand:** Neugefasst durch Bek. v. 16.3.1976 I 546;
+**Stand:** zuletzt geändert durch Art. 17 G v. 19.12.2008 I 2794
+**Hinweis:** Neugefasst durch Bek. v. 16.3.1976 I 546;
 
 ---
 
-## Erster Teil: Grundlagen der
-Flurbereinigung
+## Erster Teil: Grundlagen der Flurbereinigung
 
 ### § 1
 
@@ -71,8 +71,7 @@ Die obere Flurbereinigungsbehörde kann die Flurbereinigung anordnen und das Flu
 
 (2) Die Flurbereinigungsbehörde sorgt für die Herstellung eines geordneten Zustandes und für den Ausgleich der entstandenen Kosten, nötigenfalls unter Aufwendung von öffentlichen Mitteln.
 
-## Erster Abschnitt: Die einzelnen
-Beteiligten
+## Erster Abschnitt: Die einzelnen Beteiligten
 
 ### § 10
 
@@ -80,7 +79,19 @@ Am Flurbereinigungsverfahren sind beteiligt (Beteiligte):
 
 1. als Teilnehmer die Eigentümer der zum Flurbereinigungsgebiet gehörenden Grundstücke sowie die den Eigentümern gleichstehenden Erbbauberechtigten;
 
-2. als Nebenbeteiligte:a)Gemeinden und Gemeindeverbände, in deren Bezirk Grundstücke vom Flurbereinigungsverfahren betroffen werden; b)andere Körperschaften des öffentlichen Rechts, die Land für gemeinschaftliche oder öffentliche Anlagen erhalten (§§ 39 und 40) oder deren Grenzen geändert werden (§ 58 Abs. 2); c)Wasser- und Bodenverbände, deren Gebiet mit dem Flurbereinigungsgebiet räumlich zusammenhängt und dieses beeinflußt oder von ihm beeinflußt wird; d)Inhaber von Rechten an den zum Flurbereinigungsgebiet gehörenden Grundstücken oder von Rechten an solchen Rechten oder von persönlichen Rechten, die zum Besitz oder zur Nutzung solcher Grundstücke berechtigen oder die Benutzung solcher Grundstücke beschränken; e)Empfänger neuer Grundstücke nach den §§ 54 und 55 bis zum Eintritt des neuen Rechtszustandes (§ 61 Satz 2); f)Eigentümer von nicht zum Flurbereinigungsgebiet gehörenden Grundstücken, denen ein Beitrag zu den Unterhaltungs- oder Ausführungskosten auferlegt wird (§ 42 Abs. 3 und § 106) oder die zur Errichtung fester Grenzzeichen an der Grenze des Flurbereinigungsgebietes mitzuwirken haben (§ 56). Gemeinden und Gemeindeverbände, in deren Bezirk Grundstücke vom Flurbereinigungsverfahren betroffen werden; andere Körperschaften des öffentlichen Rechts, die Land für gemeinschaftliche oder öffentliche Anlagen erhalten (§§ 39 und 40) oder deren Grenzen geändert werden (§ 58 Abs. 2); Wasser- und Bodenverbände, deren Gebiet mit dem Flurbereinigungsgebiet räumlich zusammenhängt und dieses beeinflußt oder von ihm beeinflußt wird; Inhaber von Rechten an den zum Flurbereinigungsgebiet gehörenden Grundstücken oder von Rechten an solchen Rechten oder von persönlichen Rechten, die zum Besitz oder zur Nutzung solcher Grundstücke berechtigen oder die Benutzung solcher Grundstücke beschränken; Empfänger neuer Grundstücke nach den §§ 54 und 55 bis zum Eintritt des neuen Rechtszustandes (§ 61 Satz 2); Eigentümer von nicht zum Flurbereinigungsgebiet gehörenden Grundstücken, denen ein Beitrag zu den Unterhaltungs- oder Ausführungskosten auferlegt wird (§ 42 Abs. 3 und § 106) oder die zur Errichtung fester Grenzzeichen an der Grenze des Flurbereinigungsgebietes mitzuwirken haben (§ 56).
+2. als Nebenbeteiligte:
+
+a) Gemeinden und Gemeindeverbände, in deren Bezirk Grundstücke vom Flurbereinigungsverfahren betroffen werden;
+
+b) andere Körperschaften des öffentlichen Rechts, die Land für gemeinschaftliche oder öffentliche Anlagen erhalten (§§ 39 und 40) oder deren Grenzen geändert werden (§ 58 Abs. 2);
+
+c) Wasser- und Bodenverbände, deren Gebiet mit dem Flurbereinigungsgebiet räumlich zusammenhängt und dieses beeinflußt oder von ihm beeinflußt wird;
+
+d) Inhaber von Rechten an den zum Flurbereinigungsgebiet gehörenden Grundstücken oder von Rechten an solchen Rechten oder von persönlichen Rechten, die zum Besitz oder zur Nutzung solcher Grundstücke berechtigen oder die Benutzung solcher Grundstücke beschränken;
+
+e) Empfänger neuer Grundstücke nach den §§ 54 und 55 bis zum Eintritt des neuen Rechtszustandes (§ 61 Satz 2);
+
+f) Eigentümer von nicht zum Flurbereinigungsgebiet gehörenden Grundstücken, denen ein Beitrag zu den Unterhaltungs- oder Ausführungskosten auferlegt wird (§ 42 Abs. 3 und § 106) oder die zur Errichtung fester Grenzzeichen an der Grenze des Flurbereinigungsgebietes mitzuwirken haben (§ 56).
 
 ### § 11
 
@@ -120,8 +131,7 @@ Die Flurbereinigungsbehörde hat die Beteiligten nach Maßgabe der §§ 12 bis 1
 
 Wer ein Grundstück erwirbt, das im Flurbereinigungsgebiet liegt, muß das bis zu seiner Eintragung im Grundbuch oder bis zur Anmeldung des Erwerbs durchgeführte Verfahren gegen sich gelten lassen. Das gilt entsprechend für denjenigen, der durch Erwerb eines Rechts Beteiligter wird.
 
-## Zweiter Abschnitt: Die
-Teilnehmergemeinschaft
+## Zweiter Abschnitt: Die Teilnehmergemeinschaft
 
 ### § 16
 
@@ -205,8 +215,7 @@ Die Mitglieder des Vorstandes und ihre Stellvertreter wirken ehrenamtlich. Die F
 
 (3) Der Vorsitzende führt die Vorstandsbeschlüsse aus und vertritt die Teilnehmergemeinschaft gerichtlich und außergerichtlich.
 
-## Dritter Abschnitt: Verband der
-Teilnehmergemeinschaften
+## Dritter Abschnitt: Verband der Teilnehmergemeinschaften
 
 ### § 26a
 
@@ -294,8 +303,7 @@ Die Nachweisungen über die Ergebnisse der Wertermittlung sind zur Einsichtnahme
 
 Die Länder können die Vornahme der Wertermittlung sowie die Bekanntgabe und Feststellung der Wertermittlungsergebnisse abweichend regeln.
 
-## Fünfter Abschnitt: Zeitweilige
-Einschränkungen des Eigentums
+## Fünfter Abschnitt: Zeitweilige Einschränkungen des Eigentums
 
 ### § 34
 
@@ -327,8 +335,7 @@ Einschränkungen des Eigentums
 
 (2) Soweit der Zustand eines Grundstücks für die Ermittlung des Wertes und für die Bemessung der Entschädigung von Bedeutung ist, hat ihn die Flurbereinigungsbehörde, nötigenfalls unter Zuziehung von Sachverständigen, rechtzeitig festzustellen.
 
-## Dritter Teil: Neugestaltung des
-Flurbereinigungsgebietes
+## Dritter Teil: Neugestaltung des Flurbereinigungsgebietes
 
 ### § 37
 
@@ -340,10 +347,11 @@ Flurbereinigungsgebietes
 
 ### § 38
 
+Die Flurbereinigungsbehörde stellt im Benehmen mit der landwirtschaftlichen Berufsvertretung und den beteiligten Behörden und Organisationen, insbesondere den von der zuständigen landwirtschaftlichen Behörde bestellten Fachberatern für Flurbereinigung, allgemeine Grundsätze für die zweckmäßige Neugestaltung des Flurbereinigungsgebietes auf. Dabei sind die Ergebnisse der Vorplanung nach § 1 Abs. 2 des Gesetzes über die Gemeinschaftsaufgabe "Verbesserung der Agrarstruktur und des Küstenschutzes" vom 3. September 1969 (Bundesgesetzbl. I S. 1573), geändert durch das Gesetz zur Änderung der Gesetze über die Gemeinschaftsaufgaben vom 23. Dezember 1971 (Bundesgesetzbl. I S. 2140), und Vorplanungen der landwirtschaftlichen Berufsvertretung oder anderer landwirtschaftlicher Stellen sowie des Naturschutzes und der Landschaftspflege zu erörtern und in dem möglichen Umfange zu berücksichtigen. Die Erfordernisse der Raumordnung, der Landesplanung und des Städtebaues sind zu beachten.
+
 > § 38 Kursivdruck: Jetzt idF d. Bek. v. 21.7.1988 I 1055
 
-## Erster Abschnitt: Gemeinschaftliche und
-öffentliche Anlagen
+## Erster Abschnitt: Gemeinschaftliche und öffentliche Anlagen
 
 ### § 39
 
@@ -381,8 +389,7 @@ Für Anlagen, die dem öffentlichen Verkehr oder einem anderen öffentlichen Int
 
 Sollen Anlagen im Sinne des Gesetzes über Wasser- und Bodenverbände (Wasserverbandsgesetz) vom 12. Februar 1991 (BGBl. I S. 405) im Flurbereinigungsverfahren ausgeführt werden, so kann die Flurbereinigungsbehörde zur Ausführung und Unterhaltung dieser Anlagen einen Wasser- und Bodenverband nach den Vorschriften über Wasser- und Bodenverbände gründen. Während des Flurbereinigungsverfahrens sind die Flurbereinigungsbehörde die Aufsichtsbehörde und die obere Flurbereinigungsbehörde die obere Aufsichtsbehörde des Verbandes.
 
-## Zweiter Abschnitt: Grundsätze für die
-Abfindung
+## Zweiter Abschnitt: Grundsätze für die Abfindung
 
 ### § 44
 
@@ -427,6 +434,8 @@ Abfindung
 10. Sol- und Mineralquellen mit den dazugehörenden Grundstücken;
 
 11. Gewerbliche Anlagen zur Gewinnung von Bodenbestandteilen, sofern sie dauernd in Betrieb sind, und Lagerstätten von Bodenschätzen, die der Aufsicht der Bergbehörde unterliegen.
+
+In den Fällen der Nummern 9 bis 11 ist die Zustimmung der Eigentümer erforderlich. Sie ist in den Fällen der Nummer 9 nicht erforderlich, sofern es sich um Anlagen handelt, die einem gemeinschaftlichen Interesse im Sinne des § 39 Abs. 1 dienen.
 
 (2) Wenn der Zweck der Flurbereinigung in anderer Weise nicht erreicht werden kann, können die in Absatz 1 Nr. 1 bis 8 bezeichneten Grundstücke verlegt oder einem anderen gegeben werden. Bei Wohngebäuden und in den Fällen der Nummern 2, 7 und 8 ist jedoch die Zustimmung der Eigentümer, bei Friedhöfen auch die Zustimmung der beteiligten Kirchen erforderlich.
 
@@ -542,8 +551,7 @@ Vor der Aufstellung des Flurbereinigungsplanes sind die Teilnehmer über ihre W�
 
 (2) Die nach Abschluß der Verhandlungen verbleibenden Widersprüche legt die Flurbereinigungsbehörde gemäß der Vorschrift des § 141 Abs. 1 der oberen Flurbereinigungsbehörde vor.
 
-## Vierter Abschnitt: Ausführung des
-Flurbereinigungsplanes
+## Vierter Abschnitt: Ausführung des Flurbereinigungsplanes
 
 ### § 61
 
@@ -567,8 +575,7 @@ Ist der Flurbereinigungsplan unanfechtbar geworden, ordnet die Flurbereinigungsb
 
 Die Flurbereinigungsbehörde kann den Flurbereinigungsplan auch nach der Ausführungsanordnung (§§ 61 und 63) ändern oder ergänzen, wenn öffentliche Interessen oder wichtige, nicht vorherzusehende wirtschaftliche Bedürfnisse der Beteiligten es erfordern oder wenn ihr eine rechtskräftige gerichtliche Entscheidung bekannt wird. Für das Verfahren gelten die §§ 59 bis 63 sinngemäß; § 63 Abs. 2 gilt auch, wenn die Ausführung des Flurbereinigungsplanes gemäß § 61 Satz 1 angeordnet war.
 
-## Fünfter Abschnitt: Vorläufige
-Besitzeinweisung
+## Fünfter Abschnitt: Vorläufige Besitzeinweisung
 
 ### § 65
 
@@ -590,8 +597,7 @@ Besitzeinweisung
 
 (2) Beträge, die nach den endgültigen Festsetzungen im Flurbereinigungsplan in anderer Höhe oder von anderen Beteiligten zu zahlen sind, sind nach Ausführung des Flurbereinigungsplanes auszugleichen.
 
-## Sechster Abschnitt: Wahrung der
-Rechte Dritter
+## Sechster Abschnitt: Wahrung der Rechte Dritter
 
 ### § 68
 
@@ -667,8 +673,7 @@ Die Vorschriften der §§ 74 bis 76 gelten entsprechend, wenn Rechte Dritter an 
 
 Die Teilnehmergemeinschaft hat Geldabfindungen bis zu ihrer Verwendung für die Empfangsberechtigten auf Sonderkonto bei einem Kreditinstitut bereitzuhalten.
 
-## Siebenter Abschnitt: Berichtigung der
-öffentlichen Bücher
+## Siebenter Abschnitt: Berichtigung der öffentlichen Bücher
 
 ### § 79
 
@@ -732,8 +737,7 @@ Für die Einbeziehung von Waldgrundstücken in ein Flurbereinigungsverfahren gel
 
 10. § 31 Abs. 2 und § 50 gelten entsprechend.
 
-## Zweiter Abschnitt: Vereinfachtes
-Flurbereinigungsverfahren zur Landentwicklung
+## Zweiter Abschnitt: Vereinfachtes Flurbereinigungsverfahren zur Landentwicklung
 
 ### § 86
 
@@ -767,8 +771,7 @@ Flurbereinigungsverfahren zur Landentwicklung
 
 (3) Der Träger von Maßnahmen nach Absatz 1 hat an die Teilnehmergemeinschaft die von ihm verursachten Ausführungskosten (§ 105) zu zahlen; ein entsprechender Beitrag ist ihm durch den Flurbereinigungsplan aufzuerlegen. In den Fällen des Absatzes 1 Nr. 2 sollen dem Träger der Maßnahme die Ausführungskosten entsprechend den durch die Herstellung, Änderung oder Beseitigung der Anlage entstandenen Nachteilen auferlegt werden, soweit die Nachteile in einem Planfeststellungsverfahren nach anderen gesetzlichen Vorschriften nicht berücksichtigt und erst nach der Planfeststellung erkennbar geworden sind. Nach Ablauf von fünf Jahren seit der Herstellung, Änderung oder Beseitigung der Anlage können dem Träger der Maßnahme Kosten nach Satz 2 nicht mehr auferlegt werden.
 
-## Dritter Abschnitt: Bereitstellung von
-Land in großem Umfange für Unternehmen
+## Dritter Abschnitt: Bereitstellung von Land in großem Umfange für Unternehmen
 
 ### § 87
 
@@ -814,8 +817,7 @@ Für das Flurbereinigungsverfahren im Falle des § 87 gelten folgende Sondervors
 
 Wenn für ländliche Grundstücke eine Grundabtretung nach berggesetzlichen Vorschriften in großem Umfange durchgeführt oder zulässig ist und die Grundstückseigentümer den begründeten Anspruch erheben, daß der Bergwerksunternehmer das Eigentum an den Grundstücken erwirbt, kann der den Betroffenen entstehende Landverlust im Wege eines Flurbereinigungsverfahrens auf einen größeren Kreis von Eigentümern verteilt werden. In diesem Falle erwirbt der Bergwerksunternehmer das Eigentum durch den Flurbereinigungsplan. Die Vorschriften des § 88 sind sinngemäß anzuwenden.
 
-## Fünfter Teil: Beschleunigtes
-Zusammenlegungsverfahren
+## Fünfter Teil: Beschleunigtes Zusammenlegungsverfahren
 
 ### § 91
 
@@ -860,6 +862,8 @@ Für die Abfindung gelten die Grundsätze der §§ 44 bis 55 mit der Einschränk
 (1) Die Abfindungen sind nach Möglichkeit durch Vereinbarungen mit den Beteiligten zu bestimmen. Die Vereinbarungen bedürfen der Genehmigung der Flurbereinigungsbehörde. Zu ihrer Wirksamkeit genügt die schriftliche Form (§ 126 des Bürgerlichen Gesetzbuchs).
 
 (2) Die Flurbereinigungsbehörde kann geeignete Stellen, insbesondere die landwirtschaftliche Berufsvertretung oder Dienststellen der landwirtschaftlichen Verwaltung, mit deren Zustimmung oder sachkundige Personen beauftragen, die Verhandlungen zur Erzielung einer Vereinbarung mit den Beteiligten zu führen und einen Zusammenlegungsplan vorzulegen. Der Auftrag kann zurückgezogen werden.
+
+(3) Ist eine Vereinbarung nicht zu erzielen, so werden die Abfindungen von Amts wegen durch die Flurbereinigungsbehörde bestimmt. Dabei sind die Ergebnisse einer Vorplanung nach § 1 Abs. 2 des Gesetzes über die Gemeinschaftsaufgabe "Verbesserung der Agrarstruktur und des Küstenschutzes" vom 3. September 1969 (Bundesgesetzbl. I S. 1573), geändert durch das Gesetz zur Änderung der Gesetze über die Gemeinschaftsaufgaben vom 23. Dezember 1971 (Bundesgesetzbl. I S. 2140), Vorplanungen der landwirtschaftlichen Berufsvertretung oder anderer landwirtschaftlicher Stellen sowie des Naturschutzes und der Landschaftspflege in dem möglichen Umfange zu berücksichtigen, die Erfordernisse der Raumordnung, der Landesplanung und des Städtebaues sind zu beachten; die übrigen Vorschriften der §§ 38 und 56 sind nicht anzuwenden.
 
 > § 99 Abs. 3 Kursivdruck: Jetzt idF d. Bek. v. 21.7.1988 I 1055
 
@@ -931,9 +935,7 @@ Die Schlußfeststellung (§ 149) ist nicht erforderlich. Das Verfahren ist beend
 
 Die Durchführung eines freiwilligen Landtausches schließt die spätere Durchführung eines beschleunigten Zusammenlegungsverfahrens oder eines Flurbereinigungsverfahrens nicht aus.
 
-## Siebenter Teil: Verbindung von
-Flurbereinigungsverfahren beschleunigtem
-Zusammenlegungsverfahren und freiwilligem Landtausch
+## Siebenter Teil: Verbindung von Flurbereinigungsverfahren beschleunigtem Zusammenlegungsverfahren und freiwilligem Landtausch
 
 ### § 103j
 
@@ -971,8 +973,7 @@ Eigentümern von Grundstücken, die nicht zum Flurbereinigungsgebiet gehören, a
 
 (3) Die Absätze 1 und 2 gelten nicht für die Grunderwerbsteuer.
 
-## Neunter Teil: Allgemeine
-Verfahrensvorschriften
+## Neunter Teil: Allgemeine Verfahrensvorschriften
 
 ### § 109
 
@@ -1152,6 +1153,8 @@ Jedem Beteiligten müssen auf Verlangen gegen Erstattung der Kosten Abschriften 
 
 ### § 136
 
+(1) Für die Vollstreckung von Geldforderungen sind die §§ 1 bis 5 des Verwaltungs-Vollstreckungsgesetzes (VwVG) vom 27. April 1953 (Bundesgesetzblatt I S. 157), zuletzt geändert durch das Einführungsgesetz zum Strafgesetzbuch vom 2. März 1974 (Bundesgesetzbl. I S. 469), sinngemäß anzuwenden. Geldforderungen der Teilnehmergemeinschaft werden im Verwaltungszwangsverfahren wie Gemeindeabgaben vollstreckt.
+
 (2) Vollstreckungsbehörde für Vollstreckungsmaßnahmen nach Absatz 1 ist die Flurbereinigungsbehörde.
 
 ### § 137
@@ -1161,6 +1164,8 @@ Jedem Beteiligten müssen auf Verlangen gegen Erstattung der Kosten Abschriften 
 1. Verwaltungsakte der Flurbereinigungsbehörde, der oberen Flurbereinigungsbehörde, der Teilnehmergemeinschaft und des Verbandes (§§ 26a und 26e);
 
 2. in eine Verhandlungsniederschrift dieser Behörden, der Teilnehmergemeinschaft oder des Verbandes (§§ 26a und 26e) aufgenommene Verpflichtungserklärungen und Vereinbarungen.
+
+Die §§ 6 bis 18 VwVG gelten entsprechend. Vollzugsbehörde im Sinne des § 7 VwVG ist die Flurbereinigungsbehörde.
 
 (2) Kommt die Teilnehmergemeinschaft oder der Verband einer im Rahmen ihrer Befugnisse (§ 17 Abs. 1, §§ 26d und 26e Abs. 7) getroffenen Anordnung der Aufsichtsbehörde nicht nach, so können gegen sie die in den §§ 10 und 12 VwVG genannten Zwangsmittel angewendet werden.
 
@@ -1193,6 +1198,8 @@ Das Flurbereinigungsgericht entscheidet über die Anfechtung von Verwaltungsakte
 2. Verwaltungsakte der Teilnehmergemeinschaft bei der Flurbereinigungsbehörde;
 
 3. Verwaltungsakte eines Verbandes der Teilnehmergemeinschaften oder eines Gesamtverbandes bei der nach den §§ 26d und 26e für die Aufsicht zuständigen Behörde.
+
+§ 59 Abs. 2 bleibt unberührt. § 60 Abs. 1 Satz 3 und 4 gilt entsprechend.
 
 (2) Die Länder können bestimmen, daß zu den Entscheidungen über Widersprüche gegen die Ergebnisse der Wertermittlung oder den Flurbereinigungsplan zwei Landwirte ehrenamtlich zuzuziehen sind, für deren Bestellung § 139 Abs. 3 entsprechend anzuwenden ist. Ist eine solche Bestimmung getroffen, entscheidet die Behörde, die den Widerspruchsbescheid zu erlassen hat, nach ihrer freien, aus den gesamten Verhandlungen und Ermittlungen gewonnenen Überzeugung.
 
@@ -1240,8 +1247,7 @@ In den Fällen der §§ 32 und 59 Abs. 2 gelten folgende Sondervorschriften:
 
 Für die Vollstreckung der Urteile des Flurbereinigungsgerichts gelten die §§ 136 und 137 entsprechend.
 
-## Elfter Teil: Abschluß des
-Flurbereinigungsverfahrens
+## Elfter Teil: Abschluß des Flurbereinigungsverfahrens
 
 ### § 149
 
@@ -1265,10 +1271,11 @@ Flurbereinigungsverfahrens
 
 4. eine Abschrift der Schlußfeststellung.
 
+Erstreckt sich das Flurbereinigungsgebiet auf mehrere Gemeinden, so bestimmt die Flurbereinigungsbehörde die Gemeinde.
+
 (2) Jeder Beteiligte und jeder, der ein berechtigtes Interesse darlegt, kann die in Absatz 1 aufgeführten Unterlagen einsehen.
 
-## Zwölfter Teil: Die Teilnehmergemeinschaft
-nach der Beendigung des Flurbereinigungsverfahrens
+## Zwölfter Teil: Die Teilnehmergemeinschaft nach der Beendigung des Flurbereinigungsverfahrens
 
 ### § 151
 
@@ -1282,8 +1289,9 @@ Für die Verteilung von Einkünften der Teilnehmergemeinschaft gilt § 19 Abs. 1
 
 (1) Die Flurbereinigungsbehörde hat die Teilnehmergemeinschaft aufzulösen, wenn ihre Aufgaben erfüllt sind. Dies gilt sinngemäß für die Gemeindeaufsichtsbehörde, soweit auf sie die Aufsichtsbefugnisse der Flurbereinigungsbehörde übergegangen sind (§ 151 Satz 2 zweiter Halbsatz). Die Auflösung ist öffentlich bekanntzumachen.
 
-## Dreizehnter Teil: Schluß- und
-Übergangsbestimmungen
+(2) Die nach dem Bayerischen Flurbereinigungsgesetz in der Fassung vom 11. Februar 1932 (Gesetz- und Verordnungsblatt für den Freistaat Bayern S. 73), zuletzt geändert durch das Gesetz zur Ausführung des Flurbereinigungsgesetzes vom 11. August 1954 (Bayerisches Gesetz- und Verordnungsblatt S. 165), noch bestehenden Flurbereinigungsgenossenschaften können durch Beschluß des Vorstandes aufgelöst werden, wenn das Unternehmen abgeschlossen ist und ihre Aufgaben erfüllt sind.
+
+## Dreizehnter Teil: Schluß- und Übergangsbestimmungen
 
 ### § 154
 

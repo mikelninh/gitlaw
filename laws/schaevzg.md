@@ -1,5 +1,4 @@
-# Gesetz über eine staatliche Vorauszahlung an durch Straftaten geschädigte
-Bürger
+# Gesetz über eine staatliche Vorauszahlung an durch Straftaten geschädigte Bürger
 
 **Abkürzung:** SchaEVZG
 **Ausfertigungsdatum:** 1988-12-14
@@ -22,8 +21,7 @@ Dieses Gesetz regelt die Voraussetzungen und das Verfahren für die Gewährung e
 
 (3) Die staatliche Vorauszahlung erfolgt durch die Staatliche Versicherung der DDR.
 
-## -: Voraussetzungen und Umfang der staatlichen
-Vorauszahlung
+## -: Voraussetzungen und Umfang der staatlichen Vorauszahlung
 
 ### § 3
 
@@ -71,6 +69,8 @@ Die Gewährung einer staatlichen Vorauszahlung erfolgt auf Antrag. Antragsberech
 
 - Ausländer mit zeitlich unbefristetem oder länger befristetem Aufenthalt in der DDR,
 
+die auf dem Staatsgebiet der Deutschen Demokratischen Republik durch eine Straftat geschädigt wurden.
+
 ### § 11 — Zuständigkeit des Gerichts
 
 (1) Für die Entscheidung über die Gewährung einer staatlichen Vorauszahlung ist das Kreisgericht zuständig, bei dem die Vollstreckung durchzuführen ist. Ist für die Vollstreckung ein Gericht außerhalb der Deutschen Demokratischen Republik zuständig, obliegt die Entscheidung dem für den Wohnsitz des geschädigten Bürgers zuständigen Kreisgericht.
@@ -93,15 +93,13 @@ Die Gewährung einer staatlichen Vorauszahlung erfolgt auf Antrag. Antragsberech
 
 (7) Im übrigen finden die Bestimmungen der Zivilprozeßordnung entsprechende Anwendung.
 
-### § 13 — Gewährung einer staatlichen Vorauszahlung in
-besonderen Fällen
+### § 13 — Gewährung einer staatlichen Vorauszahlung in besonderen Fällen
 
 (1) Liegen die in den §§ 3 bis 6 genannten, nicht jedoch die nach diesem Gesetz weiterhin erforderlichen Voraussetzungen vor, kann dem geschädigten Bürger zur Vermeidung von Härten ausnahmsweise eine staatliche Vorauszahlung gewährt werden.
 
 (2) Die Entscheidung darüber trifft der Minister der Justiz.
 
-### § 14 — Leistungen durch die Staatliche Versicherung
-der DDR
+### § 14 — Leistungen durch die Staatliche Versicherung der DDR
 
 (1) Die staatliche Vorauszahlung wird in Höhe des im Beschluß des Gerichts zuerkannten Betrages durch die Staatliche Versicherung der DDR an den geschädigten Bürger geleistet. Sie erfolgt durch die Kreisdirektion der Staatlichen Versicherung der DDR am Wohnsitz des geschädigten Bürgers.
 
@@ -138,3 +136,5 @@ Durchführungsbestimmungen zu diesem Gesetz erläßt der Minister der Justiz.
 Dieses Gesetz tritt am 1. März 1989 in Kraft.
 
 ### Schlußformel
+
+Der Vorsitzende des Staatsrates der Deutschen Demokratischen Republik

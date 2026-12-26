@@ -1,6 +1,4 @@
-# Gesetz zu dem Europäischen Auslieferungsübereinkommen vom 13. Dezember
-1957 und zu dem Europäischen Übereinkommen vom 20. April 1959 über die
-Rechtshilfe in Strafsachen
+# Gesetz zu dem Europäischen Auslieferungsübereinkommen vom 13. Dezember 1957 und zu dem Europäischen Übereinkommen vom 20. April 1959 über die Rechtshilfe in Strafsachen
 
 **Abkürzung:** EuAuslf/RHiÜbkG
 **Ausfertigungsdatum:** 1964-11-03

@@ -93,6 +93,8 @@ Die Änderung des Geschlechtseintrags und der Vornamen ist von der erklärenden 
 
 4. bei der eine künstliche Befruchtung durchgeführt wird oder der Eizellen oder Embryonen entnommen oder übertragen werden.
 
+Gleiches gilt für Gesetze und Verordnungen, die Regelungen im Kontext von Schwangerschaft, Geburt, Wochenbett und Stillen treffen.
+
 (2) Gesetze und Verordnungen, die an die Entnahme oder Übertragung von Samenzellen oder die Verwendung von Samenzellen zur künstlichen Befruchtung, an die Stellung als leiblicher Vater oder daran anknüpfen, dass ein Mann der Mutter eines Kindes während dessen Empfängniszeit beigewohnt hat, gelten unabhängig von dem im Personenstandsregister eingetragenen Geschlecht der jeweiligen Person,
 
 1. die zeugungsfähig war oder ist,
@@ -127,6 +129,16 @@ Die rechtliche Zuordnung einer Person zum männlichen Geschlecht bleibt, soweit 
 
 6. Zahlungskarten.
 
+Nicht mit dem geänderten Geschlechtseintrag und den geänderten Vornamen neu ausgestellt werden:
+
+1. gerichtliche Dokumente,
+
+2. nach dem Beurkundungsgesetz oder dem Personenstandsgesetz errichtete Dokumente,
+
+3. Dokumente, die durch die Veränderung des Vornamens oder des Geschlechts ungültig werden.
+
+Bei der Neuausstellung sind die zu ändernden Dokumente von dieser Person im Original vorzulegen und von der Stelle im Sinne des Absatzes 3 einzuziehen oder für ungültig zu erklären. Kann das zu ändernde Dokument nicht vorgelegt werden, so hat die Person an Eides statt zu versichern, dass sie weder im Besitz des Dokumentes ist noch Kenntnis von dessen Verbleib hat.
+
 (3) Der Anspruch nach Absatz 2 richtet sich gegen die öffentliche oder private Stelle oder Person,
 
 1. die das zu ändernde Dokument ausgestellt hat,
@@ -134,6 +146,8 @@ Die rechtliche Zuordnung einer Person zum männlichen Geschlecht bleibt, soweit 
 2. die ausstellender Vertragspartner der nach Absatz 2 berechtigten Person ist oder
 
 3. die sonst zur Ausstellung einer Zweitschrift befugt ist.
+
+Die nach Absatz 2 berechtigte Person hat die angemessenen Kosten der Neuausstellung zu tragen.
 
 > (+++ § 10: Zur Geltung vgl. § 15 Abs. 2 +++)
 
@@ -160,6 +174,8 @@ Gesetzliche Regelungen, die sich auf Männer und Frauen beziehen und für beide 
 2. besondere Gründe des öffentlichen Interesses eine Offenbarung der Daten nach Satz 1 erfordern oder
 
 3. ein rechtliches Interesse an den Daten nach Satz 1 glaubhaft gemacht wird.
+
+Besondere Gründe des öffentlichen Interesses nach Satz 2 Nummer 2 sind insbesondere dann gegeben, wenn die Offenbarung der Daten zur Erfüllung der Aufgaben von Strafverfolgungs- oder Sicherheitsbehörden sowie amtlichen Stellen mit Sicherheitsaufgaben erforderlich ist.
 
 (2) Ein früherer und der derzeitige Ehegatte, Verwandte in gerader Linie und der andere Elternteil eines Kindes der betroffenen Person sind nur dann verpflichtet, deren geänderten Geschlechtseintrag oder deren geänderte Vornamen anzugeben, wenn dies für die Führung öffentlicher Bücher und Register oder im Rechtsverkehr erforderlich ist. Im Übrigen gilt für sie das Offenbarungs- und Ausforschungsverbot nach Absatz 1 Satz 1 nicht, es sei denn, sie handeln in Schädigungsabsicht. Die Ausnahme nach Satz 1 gilt nicht für
 

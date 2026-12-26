@@ -2,11 +2,402 @@
 
 **Abkürzung:** SGB 7
 **Ausfertigungsdatum:** 1996-08-07
-**Stand:** Zuletzt geändert durch Art. 62 Abs. 5 G v. 4.2.2026 I Nr. 33
+**Stand:** Zuletzt geändert durch Art. 3 G v. 12.5.2026 I Nr. 140
 
 ---
 
 ### Inhaltsübersicht
+
+| Erstes Kapitel |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Aufgaben, versicherter Personenkreis, Versicherungsfall |  |  |  |  |  |
+|  |  | Erster Abschnitt |  |  |  |  |
+|  |  |  | Aufgaben der Unfallversicherung |  |  |  |
+| § 1 | Prävention, Rehabilitation, Entschädigung |  |  |  |  |  |
+|  |  | Zweiter Abschnitt |  |  |  |  |
+|  |  |  | Versicherter Personenkreis |  |  |  |
+| § 2 | Versicherung kraft Gesetzes |  |  |  |  |  |
+| § 3 | Versicherung kraft Satzung |  |  |  |  |  |
+| § 4 | Versicherungsfreiheit |  |  |  |  |  |
+| § 5 | Versicherungsbefreiung |  |  |  |  |  |
+| § 6 | Freiwillige Versicherung |  |  |  |  |  |
+|  |  | Dritter Abschnitt |  |  |  |  |
+|  |  |  | Versicherungsfall |  |  |  |
+| § 7 | Begriff |  |  |  |  |  |
+| § 8 | Arbeitsunfall |  |  |  |  |  |
+| § 9 | Berufskrankheit |  |  |  |  |  |
+| § 10 | Erweiterung in der See- und Binnenschiffahrt |  |  |  |  |  |
+| § 11 | Mittelbare Folgen eines Versicherungsfalls |  |  |  |  |  |
+| § 12 | Versicherungsfall einer Leibesfrucht |  |  |  |  |  |
+| § 12a | Gesundheitsschaden im Zusammenhang mit der Spende von Blut oder körpereigenen Organen, Organteilen oder Gewebe |  |  |  |  |  |
+| § 13 | Sachschäden bei Hilfeleistungen |  |  |  |  |  |
+| Zweites Kapitel |  |  |  |  |  |  |
+|  | Prävention |  |  |  |  |  |
+| § 14 | Grundsatz |  |  |  |  |  |
+| § 15 | Unfallverhütungsvorschriften |  |  |  |  |  |
+| § 16 | Geltung bei Zuständigkeit anderer Unfallversicherungsträger und für ausländische Unternehmen |  |  |  |  |  |
+| § 17 | Überwachung und Beratung |  |  |  |  |  |
+| § 18 | Aufsichtspersonen |  |  |  |  |  |
+| § 19 | Befugnisse der Aufsichtspersonen |  |  |  |  |  |
+| § 20 | Zusammenarbeit mit Dritten |  |  |  |  |  |
+| § 21 | Verantwortung des Unternehmers, Mitwirkung der Versicherten |  |  |  |  |  |
+| § 22 | Sicherheitsbeauftragte |  |  |  |  |  |
+| § 23 | Aus- und Fortbildung |  |  |  |  |  |
+| § 24 | Überbetrieblicher arbeitsmedizinischer und sicherheitstechnischer Dienst |  |  |  |  |  |
+| § 25 | Bericht gegenüber dem Bundestag |  |  |  |  |  |
+| Drittes Kapitel |  |  |  |  |  |  |
+|  | Leistungen nach Eintritt eines Versicherungsfalls |  |  |  |  |  |
+|  |  | Erster Abschnitt |  |  |  |  |
+|  |  |  | Heilbehandlung, Leistungen zur Teilhabe am Arbeitsleben, Leistungen zur Sozialen Teilhabe und ergänzende Leistungen, Pflege, Geldleistungen |  |  |  |
+|  |  |  |  |  | Erster Unterabschnitt |  |
+|  |  |  |  |  |  | Anspruch und Leistungsarten |
+| § 26 | Grundsatz |  |  |  |  |  |
+|  |  |  |  |  | Zweiter Unterabschnitt |  |
+|  |  |  |  |  |  | Heilbehandlung |
+| § 27 | Umfang der Heilbehandlung, Anschluss an die Telematikinfrastruktur |  |  |  |  |  |
+| §27a | Nutzung der Telematikinfrastruktur |  |  |  |  |  |
+| § 28 | Ärztliche und zahnärztliche Behandlung |  |  |  |  |  |
+| § 29 | Arznei- und Verbandmittel |  |  |  |  |  |
+| § 30 | Heilmittel |  |  |  |  |  |
+| § 31 | Hilfsmittel |  |  |  |  |  |
+| § 32 | Häusliche Krankenpflege |  |  |  |  |  |
+| § 33 | Behandlung in Krankenhäusern und Rehabilitationseinrichtungen |  |  |  |  |  |
+| § 34 | Durchführung der Heilbehandlung |  |  |  |  |  |
+|  |  |  |  |  | Dritter Unterabschnitt |  |
+|  |  |  |  |  |  | Leistungen zur Teilhabe am Arbeitsleben |
+| § 35 | Leistungen zur Teilhabe am Arbeitsleben |  |  |  |  |  |
+| §§ 36 bis 38 | (weggefallen) |  |  |  |  |  |
+|  |  |  |  |  | Vierter Unterabschnitt |  |
+|  |  |  |  |  |  | Leistungen zur Sozialen Teilhabe und ergänzende Leistungen |
+| § 39 | Leistungen zur Sozialen Teilhabe und ergänzende Leistungen |  |  |  |  |  |
+| § 40 | Kraftfahrzeughilfe |  |  |  |  |  |
+| § 41 | Wohnungshilfe |  |  |  |  |  |
+| § 42 | Haushaltshilfe und Kinderbetreuungskosten |  |  |  |  |  |
+| § 43 | Reisekosten |  |  |  |  |  |
+|  |  |  |  |  | Fünfter Unterabschnitt |  |
+|  |  |  |  |  |  | Leistungen bei Pflegebedürftigkeit |
+| § 44 | Pflege |  |  |  |  |  |
+|  |  |  |  |  | Sechster Unterabschnitt |  |
+|  |  |  |  |  |  | Geldleistungen während der Heilbehandlung und der Leistungen zur Teilhabe am Arbeitsleben |
+| § 45 | Voraussetzungen für das Verletztengeld |  |  |  |  |  |
+| § 46 | Beginn und Ende des Verletztengeldes |  |  |  |  |  |
+| § 47 | Höhe des Verletztengeldes |  |  |  |  |  |
+| § 47a | Beitragszahlung der Unfallversicherungsträger an berufsständische Versorgungseinrichtungen und private Krankenversicherungen |  |  |  |  |  |
+| § 48 | Verletztengeld bei Wiedererkrankung |  |  |  |  |  |
+| § 49 | Übergangsgeld |  |  |  |  |  |
+| § 50 | Höhe und Berechnung des Übergangsgeldes |  |  |  |  |  |
+| § 51 | (weggefallen) |  |  |  |  |  |
+| § 52 | Anrechnung von Einkommen auf Verletzten- und Übergangsgeld |  |  |  |  |  |
+|  |  |  |  |  | Siebter Unterabschnitt |  |
+|  |  |  |  |  |  | Besondere Vorschriften für die Versicherten in der Seefahrt |
+| § 53 | Vorrang der medizinischen Betreuung durch die Reeder |  |  |  |  |  |
+|  |  |  |  |  | Achter Unterabschnitt |  |
+|  |  |  |  |  |  | Besondere Vorschriften für die Versicherten der landwirtschaftlichen Unfallversicherung |
+| § 54 | Betriebs- und Haushaltshilfe |  |  |  |  |  |
+| § 55 | Art und Form der Betriebs- und Haushaltshilfe |  |  |  |  |  |
+| § 55a | Sonstige Ansprüche, Verletztengeld |  |  |  |  |  |
+|  |  | Zweiter Abschnitt |  |  |  |  |
+|  |  |  | Renten, Beihilfen, Abfindungen |  |  |  |
+|  |  |  |  |  | Erster Unterabschnitt |  |
+|  |  |  |  |  |  | Renten an Versicherte |
+| § 56 | Voraussetzungen und Höhe des Rentenanspruchs |  |  |  |  |  |
+| § 57 | Erhöhung der Rente bei Schwerverletzten |  |  |  |  |  |
+| § 58 | Erhöhung der Rente bei Arbeitslosigkeit |  |  |  |  |  |
+| § 59 | Höchstbetrag bei mehreren Renten |  |  |  |  |  |
+| § 60 | Minderung bei Heimpflege |  |  |  |  |  |
+| § 61 | Renten für Beamte und Berufssoldaten |  |  |  |  |  |
+| § 62 | Rente als vorläufige Entschädigung |  |  |  |  |  |
+|  |  |  |  |  | Zweiter Unterabschnitt |  |
+|  |  |  |  |  |  | Leistungen an Hinterbliebene |
+| § 63 | Leistungen bei Tod |  |  |  |  |  |
+| § 64 | Sterbegeld und Erstattung von Überführungskosten |  |  |  |  |  |
+| § 65 | Witwen- und Witwerrente |  |  |  |  |  |
+| § 66 | Witwen- und Witwerrente an frühere Ehegatten; mehrere Berechtigte |  |  |  |  |  |
+| § 67 | Voraussetzungen der Waisenrente |  |  |  |  |  |
+| § 68 | Höhe der Waisenrente |  |  |  |  |  |
+| § 69 | Rente an Verwandte der aufsteigenden Linie |  |  |  |  |  |
+| § 70 | Höchstbetrag der Hinterbliebenenrenten |  |  |  |  |  |
+| § 71 | Witwen-, Witwer- und Waisenbeihilfe |  |  |  |  |  |
+|  |  |  |  |  | Dritter Unterabschnitt |  |
+|  |  |  |  |  |  | Beginn, Änderung und Ende von Renten |
+| § 72 | Beginn von Renten |  |  |  |  |  |
+| § 73 | Änderungen und Ende von Renten |  |  |  |  |  |
+| § 74 | Ausnahmeregelungen für die Änderung von Renten |  |  |  |  |  |
+|  |  |  |  |  | Vierter Unterabschnitt |  |
+|  |  |  |  |  |  | Abfindung |
+| § 75 | Abfindung mit einer Gesamtvergütung |  |  |  |  |  |
+| § 76 | Abfindung bei Minderung der Erwerbsfähigkeit unter 40 vom Hundert |  |  |  |  |  |
+| § 77 | Wiederaufleben der abgefundenen Rente |  |  |  |  |  |
+| § 78 | Abfindung bei Minderung der Erwerbsfähigkeit ab 40 vom Hundert |  |  |  |  |  |
+| § 79 | Umfang der Abfindung |  |  |  |  |  |
+| § 80 | Abfindung bei Wiederheirat |  |  |  |  |  |
+|  |  |  |  |  | Fünfter Unterabschnitt |  |
+|  |  |  |  |  |  | Besondere Vorschriften für die Versicherten der landwirtschaftlichen Unfallversicherung |
+| § 80a | Voraussetzungen für den Rentenanspruch, Wartezeit |  |  |  |  |  |
+|  |  | Dritter Abschnitt |  |  |  |  |
+|  |  |  | Jahresarbeitsverdienst |  |  |  |
+|  |  |  |  |  | Erster Unterabschnitt |  |
+|  |  |  |  |  |  | Allgemeines |
+| § 81 | Jahresarbeitsverdienst als Berechnungsgrundlage |  |  |  |  |  |
+|  |  |  |  |  | Zweiter Unterabschnitt |  |
+|  |  |  |  |  |  | Erstmalige Festsetzung |
+| § 82 | Regelberechnung |  |  |  |  |  |
+| § 83 | Jahresarbeitsverdienst kraft Satzung |  |  |  |  |  |
+| § 84 | Jahresarbeitsverdienst bei Berufskrankheiten |  |  |  |  |  |
+| § 85 | Mindest- und Höchstjahresarbeitsverdienst |  |  |  |  |  |
+| § 86 | (weggefallen) |  |  |  |  |  |
+| § 87 | Jahresarbeitsverdienst nach billigem Ermessen |  |  |  |  |  |
+| § 88 | Erhöhung des Jahresarbeitsverdienstes für Hinterbliebene |  |  |  |  |  |
+| § 89 | Berücksichtigung von Anpassungen |  |  |  |  |  |
+|  |  |  |  |  | Dritter Unterabschnitt |  |
+|  |  |  |  |  |  | Neufestsetzung |
+| § 90 | Neufestsetzung nach Altersstufen |  |  |  |  |  |
+| § 91 | Neufestsetzung nach Schul- oder Berufsausbildung |  |  |  |  |  |
+|  |  |  |  |  | Vierter Unterabschnitt |  |
+|  |  |  |  |  |  | Besondere Vorschriften für die bei der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation versicherten Seeleute und ihre Hinterbliebenen |
+| § 92 | Jahresarbeitsverdienst für Seeleute |  |  |  |  |  |
+|  |  |  |  |  | Fünfter Unterabschnitt |  |
+|  |  |  |  |  |  | Besondere Vorschriften für die Versicherten der landwirtschaftlichen Unfallversicherung und ihre Hinterbliebenen |
+| § 93 | Jahresarbeitsverdienst für landwirtschaftliche Unternehmer, ihre Ehegatten und Familienangehörigen |  |  |  |  |  |
+|  |  | Vierter Abschnitt |  |  |  |  |
+|  |  |  | Mehrleistungen |  |  |  |
+| § 94 | Mehrleistungen |  |  |  |  |  |
+|  |  | Fünfter Abschnitt |  |  |  |  |
+|  |  |  | Gemeinsame Vorschriften für Leistungen |  |  |  |
+| § 95 | Anpassung von Geldleistungen |  |  |  |  |  |
+| § 96 | Fälligkeit, Auszahlung und Berechnungsgrundsätze |  |  |  |  |  |
+| § 97 | Leistungen ins Ausland |  |  |  |  |  |
+| § 98 | Anrechnung anderer Leistungen |  |  |  |  |  |
+| § 99 | Wahrnehmung von Aufgaben durch die Deutsche Post AG |  |  |  |  |  |
+| § 100 | Verordnungsermächtigung |  |  |  |  |  |
+| § 101 | Ausschluß oder Minderung von Leistungen |  |  |  |  |  |
+| § 102 | Schriftform |  |  |  |  |  |
+| § 103 | Zwischennachricht, Unfalluntersuchung |  |  |  |  |  |
+| Viertes Kapitel |  |  |  |  |  |  |
+|  | Haftung von Unternehmern, Unternehmensangehörigen und anderen Personen |  |  |  |  |  |
+|  |  | Erster Abschnitt |  |  |  |  |
+|  |  |  | Beschränkung der Haftung gegenüber Versicherten, ihren Angehörigen und Hinterbliebenen |  |  |  |
+| § 104 | Beschränkung der Haftung der Unternehmer |  |  |  |  |  |
+| § 105 | Beschränkung der Haftung anderer im Betrieb tätiger Personen |  |  |  |  |  |
+| § 106 | Beschränkung der Haftung anderer Personen |  |  |  |  |  |
+| § 107 | Besonderheiten in der Seefahrt |  |  |  |  |  |
+| § 108 | Bindung der Gerichte |  |  |  |  |  |
+| § 109 | Feststellungsberechtigung von in der Haftung beschränkten Personen |  |  |  |  |  |
+|  |  | Zweiter Abschnitt |  |  |  |  |
+|  |  |  | Haftung gegenüber den Sozialversicherungsträgern |  |  |  |
+| § 110 | Haftung gegenüber den Sozialversicherungsträgern |  |  |  |  |  |
+| § 111 | Haftung des Unternehmens |  |  |  |  |  |
+| § 112 | Bindung der Gerichte |  |  |  |  |  |
+| § 113 | Verjährung |  |  |  |  |  |
+| Fünftes Kapitel |  |  |  |  |  |  |
+|  | Organisation |  |  |  |  |  |
+|  |  | Erster Abschnitt |  |  |  |  |
+|  |  |  | Unfallversicherungsträger |  |  |  |
+| § 114 | Unfallversicherungsträger |  |  |  |  |  |
+| § 115 | Prävention bei der Unfallversicherung Bund und Bahn |  |  |  |  |  |
+| § 116 | Unfallversicherungsträger im Landesbereich |  |  |  |  |  |
+| § 117 | Unfallversicherungsträger im kommunalen Bereich |  |  |  |  |  |
+| § 118 | Vereinigung von Berufsgenossenschaften |  |  |  |  |  |
+| § 119 | (weggefallen) |  |  |  |  |  |
+| § 119a | (weggefallen) |  |  |  |  |  |
+| § 120 | Bundes- und Landesgarantie |  |  |  |  |  |
+|  |  | Zweiter Abschnitt |  |  |  |  |
+|  |  |  | Zuständigkeit |  |  |  |
+|  |  |  |  |  | Erster Unterabschnitt |  |
+|  |  |  |  |  |  | Zuständigkeit der gewerblichen Berufsgenossenschaften |
+| § 121 | Zuständigkeit der gewerblichen Berufsgenossenschaften |  |  |  |  |  |
+| § 122 | Sachliche und örtliche Zuständigkeit |  |  |  |  |  |
+|  |  |  |  |  | Zweiter Unterabschnitt |  |
+|  |  |  |  |  |  | Zuständigkeit der landwirtschaftlichen Berufsgenossenschaft |
+| § 123 | Zuständigkeit der landwirtschaftlichen Berufsgenossenschaft |  |  |  |  |  |
+| § 124 | Bestandteile des landwirtschaftlichen Unternehmens |  |  |  |  |  |
+|  |  |  |  |  | Dritter Unterabschnitt |  |
+|  |  |  |  |  |  | Zuständigkeit der Unfallversicherungsträger der öffentlichen Hand |
+| § 125 | Zuständigkeit der Unfallversicherung Bund und Bahn |  |  |  |  |  |
+| § 126 | (weggefallen) |  |  |  |  |  |
+| § 127 | (weggefallen) |  |  |  |  |  |
+| § 128 | Zuständigkeit der Unfallversicherungsträger im Landesbereich |  |  |  |  |  |
+| § 129 | Zuständigkeit der Unfallversicherungsträger im kommunalen Bereich |  |  |  |  |  |
+| § 129a | Zuständigkeit bei gemeinsamer Beteiligung von Bund, Ländern, Gemeinden oder Gemeindeverbänden an Unternehmen |  |  |  |  |  |
+|  |  |  |  |  | Vierter Unterabschnitt |  |
+|  |  |  |  |  |  | Gemeinsame Vorschriften über die Zuständigkeit |
+| § 130 | Örtliche Zuständigkeit |  |  |  |  |  |
+| § 131 | Zuständigkeit für Hilfs- und Nebenunternehmen |  |  |  |  |  |
+| § 132 | Zuständigkeit für Unfallversicherungsträger |  |  |  |  |  |
+| § 133 | Zuständigkeit für Versicherte |  |  |  |  |  |
+| § 134 | Zuständigkeit bei Berufskrankheiten |  |  |  |  |  |
+| § 135 | Versicherung nach mehreren Vorschriften |  |  |  |  |  |
+| § 136 | Bescheid über die Zuständigkeit, Begriff des Unternehmers |  |  |  |  |  |
+| § 136a | Unternehmernummer |  |  |  |  |  |
+| § 136b | Verarbeitung zu Zwecken des Unternehmensbasisdatenregisters |  |  |  |  |  |
+| § 136c | Betriebsstättenverzeichnis |  |  |  |  |  |
+| § 137 | Wirkung von Zuständigkeitsänderungen |  |  |  |  |  |
+| § 138 | Unterrichtung der Versicherten |  |  |  |  |  |
+| § 139 | Vorläufige Zuständigkeit |  |  |  |  |  |
+| § 139a | Deutsche Verbindungsstelle Unfallversicherung - Ausland |  |  |  |  |  |
+|  |  | Dritter Abschnitt |  |  |  |  |
+|  |  |  | Weitere Versicherungseinrichtungen |  |  |  |
+| § 140 | Haftpflicht- und Auslandsversicherung |  |  |  |  |  |
+| § 141 | Träger der Versicherungseinrichtungen, Aufsicht |  |  |  |  |  |
+| § 142 | Gemeinsame Einrichtungen |  |  |  |  |  |
+| § 143 | (weggefallen) |  |  |  |  |  |
+|  |  | Vierter Abschnitt |  |  |  |  |
+|  |  |  | Dienstrecht |  |  |  |
+| § 144 | Dienstordnung |  |  |  |  |  |
+| § 145 | Regelungen in der Dienstordnung |  |  |  |  |  |
+| § 146 | Verletzung der Dienstordnung |  |  |  |  |  |
+| § 147 | Aufstellung und Änderung der Dienstordnung |  |  |  |  |  |
+| § 147a | Dienstbezüge der Geschäftsführer der gewerblichen Berufsgenossenschaften und der Sozialversicherung für Landwirtschaft, Forsten und Gartenbau |  |  |  |  |  |
+| § 148 | Dienstrechtliche Vorschriften der Unfallversicherung Bund und Bahn |  |  |  |  |  |
+| § 149 | Dienstrechtliche Vorschriften für die gewerblichen Berufsgenossenschaften |  |  |  |  |  |
+| § 149a | (weggefallen) |  |  |  |  |  |
+| Sechstes Kapitel |  |  |  |  |  |  |
+|  | Aufbringung der Mittel |  |  |  |  |  |
+|  |  | Erster Abschnitt |  |  |  |  |
+|  |  |  | Allgemeine Vorschriften |  |  |  |
+|  |  |  |  |  | Erster Unterabschnitt |  |
+|  |  |  |  |  |  | Beitragspflicht |
+| § 150 | Beitragspflichtige |  |  |  |  |  |
+| § 151 | Beitragserhebung bei überbetrieblichen arbeitsmedizinischen und sicherheitstechnischen Diensten |  |  |  |  |  |
+|  |  |  |  |  | Zweiter Unterabschnitt |  |
+|  |  |  |  |  |  | Beitragshöhe |
+| § 152 | Umlage |  |  |  |  |  |
+| § 153 | Berechnungsgrundlagen |  |  |  |  |  |
+| § 154 | Berechnungsgrundlagen in besonderen Fällen |  |  |  |  |  |
+| § 155 | Beiträge nach der Zahl der Versicherten |  |  |  |  |  |
+| § 156 | Beiträge nach einem auf Arbeitsstunden aufgeteilten Arbeitsentgelt |  |  |  |  |  |
+| § 157 | Gefahrtarif |  |  |  |  |  |
+| § 158 | Genehmigung |  |  |  |  |  |
+| § 159 | Veranlagung der Unternehmen zu den Gefahrklassen |  |  |  |  |  |
+| § 160 | Änderung der Veranlagung |  |  |  |  |  |
+| § 161 | Mindestbeitrag |  |  |  |  |  |
+| § 162 | Zuschläge, Nachlässe, Prämien |  |  |  |  |  |
+| § 163 | Beitragszuschüsse für Küstenfischer |  |  |  |  |  |
+|  |  |  |  |  | Dritter Unterabschnitt |  |
+|  |  |  |  |  |  | Vorschüsse und Sicherheitsleistungen |
+| § 164 | Beitragsvorschüsse und Sicherheitsleistungen |  |  |  |  |  |
+|  |  |  |  |  | Vierter Unterabschnitt |  |
+|  |  |  |  |  |  | Umlageverfahren |
+| § 165 | Nachweise |  |  |  |  |  |
+| § 166 | Auskunftspflicht der Unternehmer und Beitragsüberwachung |  |  |  |  |  |
+| § 167 | Beitragsberechnung |  |  |  |  |  |
+| § 168 | Beitragsbescheid |  |  |  |  |  |
+| § 169 | Erhebung von Säumniszuschlägen |  |  |  |  |  |
+| § 170 | Beitragszahlung an einen anderen Unfallversicherungsträger |  |  |  |  |  |
+|  |  |  |  |  | Fünfter Unterabschnitt |  |
+|  |  |  |  |  |  | Betriebsmittel, Rücklage und Verwaltungsvermögen |
+| § 171 | (weggefallen) |  |  |  |  |  |
+| § 172 | Betriebsmittel |  |  |  |  |  |
+| § 172a | Rücklage |  |  |  |  |  |
+| § 172b | Verwaltungsvermögen |  |  |  |  |  |
+| § 172c | Altersrückstellungen |  |  |  |  |  |
+|  |  |  |  |  | Sechster Unterabschnitt |  |
+|  |  |  |  |  |  | Zusammenlegung und Teilung der Last, Teilung der Entschädigungslast bei Berufskrankheiten, Erstattungsansprüche der landwirtschaftlichen Berufsgenossenschaft |
+| § 173 | Zusammenlegung und Teilung der Last |  |  |  |  |  |
+| § 174 | Teilung der Entschädigungslast bei Berufskrankheiten |  |  |  |  |  |
+| § 175 | Erstattungsansprüche der landwirtschaftlichen Berufsgenossenschaft |  |  |  |  |  |
+|  |  |  |  |  | Siebter Unterabschnitt |  |
+|  |  |  |  |  |  | Lastenverteilung zwischen den gewerblichen Berufsgenossenschaften |
+| § 176 | Grundsatz |  |  |  |  |  |
+| § 177 | Begriffsbestimmungen |  |  |  |  |  |
+| § 178 | Gemeinsame Tragung der Rentenlasten |  |  |  |  |  |
+| § 179 | Sonderregelung bei außergewöhnlicher Belastung |  |  |  |  |  |
+| § 180 | Freibeträge, Unternehmen ohne Gewinnerzielungsabsicht |  |  |  |  |  |
+| § 181 | Durchführung des Ausgleichs |  |  |  |  |  |
+|  |  | Zweiter Abschnitt |  |  |  |  |
+|  |  |  | Besondere Vorschriften für die landwirtschaftliche Unfallversicherung |  |  |  |
+| § 182 | Berechnungsgrundlagen |  |  |  |  |  |
+| § 183 | Umlageverfahren |  |  |  |  |  |
+| § 183a | Rechenschaft über die Verwendung der Mittel |  |  |  |  |  |
+| § 184 | Rücklage |  |  |  |  |  |
+| § 184a | (weggefallen) |  |  |  |  |  |
+| § 184b | (weggefallen) |  |  |  |  |  |
+| § 184c | (weggefallen) |  |  |  |  |  |
+| § 184d | (weggefallen) |  |  |  |  |  |
+|  |  | Dritter Abschnitt |  |  |  |  |
+|  |  |  | Besondere Vorschriften für die Unfallversicherungsträger der öffentlichen Hand |  |  |  |
+| § 185 | Gemeindeunfallversicherungsverbände, Unfallkassen der Länder und Gemeinden, gemeinsame Unfallkassen, Feuerwehr-Unfallkassen |  |  |  |  |  |
+| § 186 | Aufwendungen der Unfallversicherung Bund und Bahn |  |  |  |  |  |
+|  |  | Vierter Abschnitt |  |  |  |  |
+|  |  |  | Gemeinsame Vorschriften |  |  |  |
+|  |  |  |  |  | Erster Unterabschnitt |  |
+|  |  |  |  |  |  | Berechnungsgrundsätze |
+| § 187 | Berechnungsgrundsätze |  |  |  |  |  |
+|  |  |  |  |  | Zweiter Unterabschnitt |  |
+|  |  |  |  |  |  | Reduzierung der Kosten für Verwaltung und Verfahren |
+| § 187a | Reduzierung der Kosten für Verwaltung und Verfahren in der landwirtschaftlichen Unfallversicherung |  |  |  |  |  |
+| Siebtes Kapitel |  |  |  |  |  |  |
+|  | Zusammenarbeit der Unfallversicherungsträger mit anderen Leistungsträgern und ihre Beziehungen zu Dritten |  |  |  |  |  |
+|  |  | Erster Abschnitt |  |  |  |  |
+|  |  |  | Zusammenarbeit der Unfallversicherungsträger mit anderen Leistungsträgern |  |  |  |
+| § 188 | Auskunftspflicht der Krankenkassen |  |  |  |  |  |
+| § 189 | Beauftragung einer Krankenkasse |  |  |  |  |  |
+| § 190 | Pflicht der Unfallversicherungsträger zur Benachrichtigung der Rentenversicherungsträger beim Zusammentreffen von Renten |  |  |  |  |  |
+|  |  | Zweiter Abschnitt |  |  |  |  |
+|  |  |  | Beziehungen der Unfallversicherungsträger zu Dritten |  |  |  |
+| § 191 | Unterstützungspflicht der Unternehmer |  |  |  |  |  |
+| § 192 | Mitteilungs- und Auskunftspflichten von Unternehmern und Bauherren |  |  |  |  |  |
+| § 193 | Pflicht zur Anzeige eines Versicherungsfalls durch die Unternehmer |  |  |  |  |  |
+| § 194 | Meldepflicht der Eigentümer von Seeschiffen |  |  |  |  |  |
+| § 195 | Unterstützungs- und Mitteilungspflichten von Kammern und der für die Erteilung einer Gewerbeoder Bauerlaubnis zuständigen Behörden |  |  |  |  |  |
+| § 196 | Mitteilungspflichten der Schiffsvermessungs- und -registerbehörden |  |  |  |  |  |
+| § 197 | Übermittlungspflicht weiterer Behörden |  |  |  |  |  |
+| § 198 | Auskunftspflicht der Grundstückseigentümer |  |  |  |  |  |
+| Achtes Kapitel |  |  |  |  |  |  |
+|  | Datenschutz |  |  |  |  |  |
+|  |  | Erster Abschnitt |  |  |  |  |
+|  |  |  | Grundsätze |  |  |  |
+| § 199 | Verarbeitung von Daten durch die Unfallversicherungsträger |  |  |  |  |  |
+| § 200 | Einschränkung der Übermittlungsbefugnis |  |  |  |  |  |
+|  |  | Zweiter Abschnitt |  |  |  |  |
+|  |  |  | Datenverarbeitung durch Ärzte |  |  |  |
+| § 201 | Erhebung, Speicherung und Übermittlung von Daten durch Ärzte und Psychotherapeuten |  |  |  |  |  |
+| § 202 | Anzeigepflicht von Ärzten bei Berufskrankheiten |  |  |  |  |  |
+| § 203 | Auskunftspflicht von Ärzten |  |  |  |  |  |
+|  |  | Dritter Abschnitt |  |  |  |  |
+|  |  |  | Dateisysteme |  |  |  |
+| § 204 | Errichtung eines Dateisystems für mehrere Unfallversicherungsträger |  |  |  |  |  |
+| § 205 | (weggefallen) |  |  |  |  |  |
+|  |  | Vierter Abschnitt |  |  |  |  |
+|  |  |  | Sonstige Vorschriften |  |  |  |
+| § 206 | Verarbeitung von Daten für die Forschung zur Bekämpfung von Berufskrankheiten |  |  |  |  |  |
+| § 207 | Verarbeitung von Daten zur Verhütung von Versicherungsfällen und arbeitsbedingten Gesundheitsgefahren |  |  |  |  |  |
+| § 208 | Auskünfte der Deutschen Post AG |  |  |  |  |  |
+| Neuntes Kapitel |  |  |  |  |  |  |
+|  | Bußgeldvorschriften |  |  |  |  |  |
+| § 209 | Bußgeldvorschriften |  |  |  |  |  |
+| § 210 | Zuständige Verwaltungsbehörde |  |  |  |  |  |
+| § 211 | Zusammenarbeit bei der Verfolgung und Ahndung von Ordnungswidrigkeiten |  |  |  |  |  |
+| Zehntes Kapitel |  |  |  |  |  |  |
+|  | Übergangsrecht |  |  |  |  |  |
+| § 212 | Grundsatz |  |  |  |  |  |
+| § 213 | Versicherungsschutz |  |  |  |  |  |
+| § 214 | Geltung auch für frühere Versicherungsfälle |  |  |  |  |  |
+| § 215 | Sondervorschriften für Versicherungsfälle in dem in Artikel 3 des Einigungsvertrages genannten Gebiet |  |  |  |  |  |
+| § 216 | (weggefallen) |  |  |  |  |  |
+| § 217 | Bestandsschutz |  |  |  |  |  |
+| § 218 | (weggefallen) |  |  |  |  |  |
+| § 218a | Leistungen an Hinterbliebene |  |  |  |  |  |
+| § 218b | Rückwirkende Anerkennung von Berufskrankheiten |  |  |  |  |  |
+| § 218c | Auszahlung laufender Geldleistungen bei Beginn vor dem 1. April 2004 |  |  |  |  |  |
+| § 218d | Besondere Zuständigkeiten |  |  |  |  |  |
+| § 218e | Übergangsregelungen aus Anlass des Übergangs der Beitragsüberwachung auf die Träger der Deutschen Rentenversicherung |  |  |  |  |  |
+| § 218f | Evaluation |  |  |  |  |  |
+| § 218g | Übergangsregelungen bei epidemischer Lage von nationaler Tragweite |  |  |  |  |  |
+| § 219 | (weggefallen) |  |  |  |  |  |
+| § 219a | Altersrückstellungen |  |  |  |  |  |
+| § 220 | Ausgleich unter den gewerblichen Berufsgenossenschaften |  |  |  |  |  |
+| § 221 | Besondere Vorschriften für die landwirtschaftliche Unfallversicherung |  |  |  |  |  |
+| § 221a | Verarbeitung von Daten durch die landwirtschaftliche Berufsgenossenschaft |  |  |  |  |  |
+| § 221b | Übergangszeit und Beitragsangleichung in der landwirtschaftlichen Unfallversicherung |  |  |  |  |  |
+| Elftes Kapitel |  |  |  |  |  |  |
+|  | Übergangsvorschriften zur Neuorganisation der gesetzlichen Unfallversicherung |  |  |  |  |  |
+| § 222 | Neuorganisation der gewerblichen Berufsgenossenschaften |  |  |  |  |  |
+| § 223 | Neuorganisation der landesunmittelbaren Unfallversicherungsträger der öffentlichen Hand |  |  |  |  |  |
+| § 224 | (weggefallen) |  |  |  |  |  |
+| § 225 | (weggefallen) |  |  |  |  |  |
+| Anlage 1 | Gewerbliche Berufsgenossenschaften |  |  |  |  |  |
+| Anlage 2 | (weggefallen) |  |  |  |  |  |
 
 ## Erster Abschnitt: Aufgaben der Unfallversicherung
 
@@ -32,27 +423,77 @@ Aufgabe der Unfallversicherung ist es, nach Maßgabe der Vorschriften dieses Buc
 
 4. behinderte Menschen, die in anerkannten Werkstätten für behinderte Menschen, bei einem anderen Leistungsanbieter nach § 60 des Neunten Buches oder in Blindenwerkstätten im Sinne des § 226 des Neunten Buches oder für diese Einrichtungen in Heimarbeit tätig sind,
 
-5. Personen, diea)Unternehmer eines landwirtschaftlichen Unternehmens sind und ihre im Unternehmen mitarbeitenden Ehegatten oder Lebenspartner,b)im landwirtschaftlichen Unternehmen nicht nur vorübergehend mitarbeitende Familienangehörige sind,c)in landwirtschaftlichen Unternehmen in der Rechtsform von Kapital- oder rechtsfähigen Personengesellschaften regelmäßig wie Unternehmer selbständig tätig sind,d)ehrenamtlich in Unternehmen tätig sind, die unmittelbar der Sicherung, Überwachung oder Förderung der Landwirtschaft überwiegend dienen,e)ehrenamtlich in den Berufsverbänden der Landwirtschaft tätig sind,wenn für das Unternehmen die landwirtschaftliche Berufsgenossenschaft zuständig ist. Unternehmer eines landwirtschaftlichen Unternehmens sind und ihre im Unternehmen mitarbeitenden Ehegatten oder Lebenspartner, im landwirtschaftlichen Unternehmen nicht nur vorübergehend mitarbeitende Familienangehörige sind, in landwirtschaftlichen Unternehmen in der Rechtsform von Kapital- oder rechtsfähigen Personengesellschaften regelmäßig wie Unternehmer selbständig tätig sind, ehrenamtlich in Unternehmen tätig sind, die unmittelbar der Sicherung, Überwachung oder Förderung der Landwirtschaft überwiegend dienen, ehrenamtlich in den Berufsverbänden der Landwirtschaft tätig sind,
+5. Personen, die
+
+a) Unternehmer eines landwirtschaftlichen Unternehmens sind und ihre im Unternehmen mitarbeitenden Ehegatten oder Lebenspartner,
+
+b) im landwirtschaftlichen Unternehmen nicht nur vorübergehend mitarbeitende Familienangehörige sind,
+
+c) in landwirtschaftlichen Unternehmen in der Rechtsform von Kapital- oder rechtsfähigen Personengesellschaften regelmäßig wie Unternehmer selbständig tätig sind,
+
+d) ehrenamtlich in Unternehmen tätig sind, die unmittelbar der Sicherung, Überwachung oder Förderung der Landwirtschaft überwiegend dienen,
+
+e) ehrenamtlich in den Berufsverbänden der Landwirtschaft tätig sind,
+
+wenn für das Unternehmen die landwirtschaftliche Berufsgenossenschaft zuständig ist.
 
 6. Hausgewerbetreibende und Zwischenmeister sowie ihre mitarbeitenden Ehegatten oder Lebenspartner,
 
 7. selbständig tätige Küstenschiffer und Küstenfischer, die zur Besatzung ihres Fahrzeugs gehören oder als Küstenfischer ohne Fahrzeug fischen und regelmäßig nicht mehr als vier Arbeitnehmer beschäftigen, sowie ihre mitarbeitenden Ehegatten oder Lebenspartner,
 
-8. a)Kinder während des Besuchs von Tageseinrichtungen, deren Träger für den Betrieb der Einrichtungen der Erlaubnis nach § 45 des Achten Buches oder einer Erlaubnis aufgrund einer entsprechenden landesrechtlichen Regelung bedürfen, während der Betreuung durch geeignete Tagespflegepersonen im Sinne von § 23 des Achten Buches sowie während der Teilnahme an vorschulischen Sprachförderungskursen, wenn die Teilnahme auf Grund landesrechtlicher Regelungen erfolgt,b)Schüler während des Besuchs von allgemein- oder berufsbildenden Schulen und während der Teilnahme an unmittelbar vor oder nach dem Unterricht von der Schule oder im Zusammenwirken mit ihr durchgeführten Betreuungsmaßnahmen,c)Studierende während der Aus- und Fortbildung an Hochschulen, Kinder während des Besuchs von Tageseinrichtungen, deren Träger für den Betrieb der Einrichtungen der Erlaubnis nach § 45 des Achten Buches oder einer Erlaubnis aufgrund einer entsprechenden landesrechtlichen Regelung bedürfen, während der Betreuung durch geeignete Tagespflegepersonen im Sinne von § 23 des Achten Buches sowie während der Teilnahme an vorschulischen Sprachförderungskursen, wenn die Teilnahme auf Grund landesrechtlicher Regelungen erfolgt, Schüler während des Besuchs von allgemein- oder berufsbildenden Schulen und während der Teilnahme an unmittelbar vor oder nach dem Unterricht von der Schule oder im Zusammenwirken mit ihr durchgeführten Betreuungsmaßnahmen, Studierende während der Aus- und Fortbildung an Hochschulen,
+8. a) Kinder während des Besuchs von Tageseinrichtungen, deren Träger für den Betrieb der Einrichtungen der Erlaubnis nach § 45 des Achten Buches oder einer Erlaubnis aufgrund einer entsprechenden landesrechtlichen Regelung bedürfen, während der Betreuung durch geeignete Tagespflegepersonen im Sinne von § 23 des Achten Buches sowie während der Teilnahme an vorschulischen Sprachförderungskursen, wenn die Teilnahme auf Grund landesrechtlicher Regelungen erfolgt,
+
+b) Schüler während des Besuchs von allgemein- oder berufsbildenden Schulen und während der Teilnahme an unmittelbar vor oder nach dem Unterricht von der Schule oder im Zusammenwirken mit ihr durchgeführten Betreuungsmaßnahmen,
+
+c) Studierende während der Aus- und Fortbildung an Hochschulen,
 
 9. Personen, die selbständig oder unentgeltlich, insbesondere ehrenamtlich im Gesundheitswesen oder in der Wohlfahrtspflege tätig sind,
 
-10. Personen, diea)für Körperschaften, Anstalten oder Stiftungen des öffentlichen Rechts oder deren Verbände oder Arbeitsgemeinschaften, für die in den Nummern 2 und 8 genannten Einrichtungen oder für privatrechtliche Organisationen im Auftrag oder mit ausdrücklicher Einwilligung, in besonderen Fällen mit schriftlicher Genehmigung von Gebietskörperschaften ehrenamtlich tätig sind oder an Ausbildungsveranstaltungen für diese Tätigkeit teilnehmen,b)für öffentlich-rechtliche Religionsgemeinschaften und deren Einrichtungen oder für privatrechtliche Organisationen im Auftrag oder mit ausdrücklicher Einwilligung, in besonderen Fällen mit schriftlicher Genehmigung von öffentlich-rechtlichen Religionsgemeinschaften ehrenamtlich tätig sind oder an Ausbildungsveranstaltungen für diese Tätigkeit teilnehmen, für Körperschaften, Anstalten oder Stiftungen des öffentlichen Rechts oder deren Verbände oder Arbeitsgemeinschaften, für die in den Nummern 2 und 8 genannten Einrichtungen oder für privatrechtliche Organisationen im Auftrag oder mit ausdrücklicher Einwilligung, in besonderen Fällen mit schriftlicher Genehmigung von Gebietskörperschaften ehrenamtlich tätig sind oder an Ausbildungsveranstaltungen für diese Tätigkeit teilnehmen, für öffentlich-rechtliche Religionsgemeinschaften und deren Einrichtungen oder für privatrechtliche Organisationen im Auftrag oder mit ausdrücklicher Einwilligung, in besonderen Fällen mit schriftlicher Genehmigung von öffentlich-rechtlichen Religionsgemeinschaften ehrenamtlich tätig sind oder an Ausbildungsveranstaltungen für diese Tätigkeit teilnehmen,
+10. Personen, die
 
-11. Personen, diea)von einer Körperschaft, Anstalt oder Stiftung des öffentlichen Rechts zur Unterstützung einer Diensthandlung herangezogen werden,b)von einer dazu berechtigten öffentlichen Stelle als Zeugen zur Beweiserhebung herangezogen werden, von einer Körperschaft, Anstalt oder Stiftung des öffentlichen Rechts zur Unterstützung einer Diensthandlung herangezogen werden, von einer dazu berechtigten öffentlichen Stelle als Zeugen zur Beweiserhebung herangezogen werden,
+a) für Körperschaften, Anstalten oder Stiftungen des öffentlichen Rechts oder deren Verbände oder Arbeitsgemeinschaften, für die in den Nummern 2 und 8 genannten Einrichtungen oder für privatrechtliche Organisationen im Auftrag oder mit ausdrücklicher Einwilligung, in besonderen Fällen mit schriftlicher Genehmigung von Gebietskörperschaften ehrenamtlich tätig sind oder an Ausbildungsveranstaltungen für diese Tätigkeit teilnehmen,
+
+b) für öffentlich-rechtliche Religionsgemeinschaften und deren Einrichtungen oder für privatrechtliche Organisationen im Auftrag oder mit ausdrücklicher Einwilligung, in besonderen Fällen mit schriftlicher Genehmigung von öffentlich-rechtlichen Religionsgemeinschaften ehrenamtlich tätig sind oder an Ausbildungsveranstaltungen für diese Tätigkeit teilnehmen,
+
+11. Personen, die
+
+a) von einer Körperschaft, Anstalt oder Stiftung des öffentlichen Rechts zur Unterstützung einer Diensthandlung herangezogen werden,
+
+b) von einer dazu berechtigten öffentlichen Stelle als Zeugen zur Beweiserhebung herangezogen werden,
 
 12. Personen, die in Unternehmen zur Hilfe bei Unglücksfällen oder im Zivilschutz unentgeltlich, insbesondere ehrenamtlich tätig sind oder an Ausbildungsveranstaltungen dieser Unternehmen einschließlich der satzungsmäßigen Veranstaltungen, die der Nachwuchsförderung dienen, teilnehmen,
 
-13. Personen, diea)bei Unglücksfällen oder gemeiner Gefahr oder Not Hilfe leisten oder einen anderen aus erheblicher gegenwärtiger Gefahr für seine Gesundheit retten,b)Blut oder körpereigene Organe, Organteile oder Gewebe spenden oder bei denen Voruntersuchungen oder Nachsorgemaßnahmen anlässlich der Spende vorgenommen werden,c)sich bei der Verfolgung oder Festnahme einer Person, die einer Straftat verdächtig ist oder zum Schutz eines widerrechtlich Angegriffenen persönlich einsetzen,d)Tätigkeiten als Notärztin oder Notarzt im Rettungsdienst ausüben, wenn diese Tätigkeiten neben aa)einer Beschäftigung mit einem Umfang von regelmäßig mindestens 15 Stunden wöchentlich außerhalb des Rettungsdienstes oderbb)einer Tätigkeit als zugelassener Vertragsarzt oder als Arzt in privater Niederlassungausgeübt werden, bei Unglücksfällen oder gemeiner Gefahr oder Not Hilfe leisten oder einen anderen aus erheblicher gegenwärtiger Gefahr für seine Gesundheit retten, Blut oder körpereigene Organe, Organteile oder Gewebe spenden oder bei denen Voruntersuchungen oder Nachsorgemaßnahmen anlässlich der Spende vorgenommen werden, sich bei der Verfolgung oder Festnahme einer Person, die einer Straftat verdächtig ist oder zum Schutz eines widerrechtlich Angegriffenen persönlich einsetzen, Tätigkeiten als Notärztin oder Notarzt im Rettungsdienst ausüben, wenn diese Tätigkeiten neben aa)einer Beschäftigung mit einem Umfang von regelmäßig mindestens 15 Stunden wöchentlich außerhalb des Rettungsdienstes oderbb)einer Tätigkeit als zugelassener Vertragsarzt oder als Arzt in privater Niederlassungausgeübt werden, einer Beschäftigung mit einem Umfang von regelmäßig mindestens 15 Stunden wöchentlich außerhalb des Rettungsdienstes oder einer Tätigkeit als zugelassener Vertragsarzt oder als Arzt in privater Niederlassung
+13. Personen, die
 
-14. Personen, die a)nach den Vorschriften des Zweiten oder des Dritten Buches der Meldepflicht unterliegen, wenn sie einer besonderen, an sie im Einzelfall gerichteten Aufforderung der Bundesagentur für Arbeit, des nach § 6 Absatz 1 Satz 1 Nummer 2 des Zweiten Buches zuständigen Trägers oder eines nach § 6a des Zweiten Buches zugelassenen kommunalen Trägers nachkommen, diese oder eine andere Stelle aufzusuchen,b)an einer Maßnahme teilnehmen, wenn die Person selbst oder die Maßnahme über die Bundesagentur für Arbeit, einen nach § 6 Absatz 1 Satz 1 Nummer 2 des Zweiten Buches zuständigen Träger oder einen nach § 6a des Zweiten Buches zugelassenen kommunalen Träger gefördert wird, nach den Vorschriften des Zweiten oder des Dritten Buches der Meldepflicht unterliegen, wenn sie einer besonderen, an sie im Einzelfall gerichteten Aufforderung der Bundesagentur für Arbeit, des nach § 6 Absatz 1 Satz 1 Nummer 2 des Zweiten Buches zuständigen Trägers oder eines nach § 6a des Zweiten Buches zugelassenen kommunalen Trägers nachkommen, diese oder eine andere Stelle aufzusuchen, an einer Maßnahme teilnehmen, wenn die Person selbst oder die Maßnahme über die Bundesagentur für Arbeit, einen nach § 6 Absatz 1 Satz 1 Nummer 2 des Zweiten Buches zuständigen Träger oder einen nach § 6a des Zweiten Buches zugelassenen kommunalen Träger gefördert wird,
+a) bei Unglücksfällen oder gemeiner Gefahr oder Not Hilfe leisten oder einen anderen aus erheblicher gegenwärtiger Gefahr für seine Gesundheit retten,
 
-15. Personen, diea)auf Kosten einer Krankenkasse oder eines Trägers der gesetzlichen Rentenversicherung oder der landwirtschaftlichen Alterskasse stationäre oder teilstationäre Behandlung oder stationäre, teilstationäre oder ambulante Leistungen zur medizinischen Rehabilitation erhalten,b)zur Vorbereitung von Leistungen zur Teilhabe am Arbeitsleben auf Aufforderung eines Trägers der gesetzlichen Rentenversicherung oder der Bundesagentur für Arbeit einen dieser Träger oder eine andere Stelle aufsuchen,c)auf Kosten eines Unfallversicherungsträgers an vorbeugenden Maßnahmen nach § 3 der Berufskrankheiten-Verordnung teilnehmen,d)auf Kosten eines Trägers der gesetzlichen Rentenversicherung, der landwirtschaftlichen Alterskasse oder eines Trägers der gesetzlichen Unfallversicherung an Präventionsmaßnahmen teilnehmen, auf Kosten einer Krankenkasse oder eines Trägers der gesetzlichen Rentenversicherung oder der landwirtschaftlichen Alterskasse stationäre oder teilstationäre Behandlung oder stationäre, teilstationäre oder ambulante Leistungen zur medizinischen Rehabilitation erhalten, zur Vorbereitung von Leistungen zur Teilhabe am Arbeitsleben auf Aufforderung eines Trägers der gesetzlichen Rentenversicherung oder der Bundesagentur für Arbeit einen dieser Träger oder eine andere Stelle aufsuchen, auf Kosten eines Unfallversicherungsträgers an vorbeugenden Maßnahmen nach § 3 der Berufskrankheiten-Verordnung teilnehmen, auf Kosten eines Trägers der gesetzlichen Rentenversicherung, der landwirtschaftlichen Alterskasse oder eines Trägers der gesetzlichen Unfallversicherung an Präventionsmaßnahmen teilnehmen,
+b) Blut oder körpereigene Organe, Organteile oder Gewebe spenden oder bei denen Voruntersuchungen oder Nachsorgemaßnahmen anlässlich der Spende vorgenommen werden,
+
+c) sich bei der Verfolgung oder Festnahme einer Person, die einer Straftat verdächtig ist oder zum Schutz eines widerrechtlich Angegriffenen persönlich einsetzen,
+
+d) Tätigkeiten als Notärztin oder Notarzt im Rettungsdienst ausüben, wenn diese Tätigkeiten neben
+
+aa) einer Beschäftigung mit einem Umfang von regelmäßig mindestens 15 Stunden wöchentlich außerhalb des Rettungsdienstes oder
+
+bb) einer Tätigkeit als zugelassener Vertragsarzt oder als Arzt in privater Niederlassung
+
+ausgeübt werden,
+
+14. Personen, die
+
+a) nach den Vorschriften des Zweiten oder des Dritten Buches der Meldepflicht unterliegen, wenn sie einer besonderen, an sie im Einzelfall gerichteten Aufforderung der Bundesagentur für Arbeit, des nach § 6 Absatz 1 Satz 1 Nummer 2 des Zweiten Buches zuständigen Trägers oder eines nach § 6a des Zweiten Buches zugelassenen kommunalen Trägers nachkommen, diese oder eine andere Stelle aufzusuchen,
+
+b) an einer Maßnahme teilnehmen, wenn die Person selbst oder die Maßnahme über die Bundesagentur für Arbeit, einen nach § 6 Absatz 1 Satz 1 Nummer 2 des Zweiten Buches zuständigen Träger oder einen nach § 6a des Zweiten Buches zugelassenen kommunalen Träger gefördert wird,
+
+15. Personen, die
+
+a) auf Kosten einer Krankenkasse oder eines Trägers der gesetzlichen Rentenversicherung oder der landwirtschaftlichen Alterskasse stationäre oder teilstationäre Behandlung oder stationäre, teilstationäre oder ambulante Leistungen zur medizinischen Rehabilitation erhalten,
+
+b) zur Vorbereitung von Leistungen zur Teilhabe am Arbeitsleben auf Aufforderung eines Trägers der gesetzlichen Rentenversicherung oder der Bundesagentur für Arbeit einen dieser Träger oder eine andere Stelle aufsuchen,
+
+c) auf Kosten eines Unfallversicherungsträgers an vorbeugenden Maßnahmen nach § 3 der Berufskrankheiten-Verordnung teilnehmen,
+
+d) auf Kosten eines Trägers der gesetzlichen Rentenversicherung, der landwirtschaftlichen Alterskasse oder eines Trägers der gesetzlichen Unfallversicherung an Präventionsmaßnahmen teilnehmen,
 
 16. Personen, die bei der Schaffung öffentlich geförderten Wohnraums im Sinne des Zweiten Wohnungsbaugesetzes oder im Rahmen der sozialen Wohnraumförderung bei der Schaffung von Wohnraum im Sinne des § 16 Abs. 1 Nr. 1 bis 3 des Wohnraumförderungsgesetzes oder entsprechender landesrechtlicher Regelungen im Rahmen der Selbsthilfe tätig sind,
 
@@ -66,9 +507,23 @@ Aufgabe der Unfallversicherung ist es, nach Maßgabe der Vorschriften dieses Buc
 
 1. Personen, die im Ausland bei einer amtlichen Vertretung des Bundes oder der Länder oder bei deren Leitern, Mitgliedern oder Bediensteten beschäftigt und in der gesetzlichen Rentenversicherung nach § 4 Absatz 1 Satz 2 des Sechsten Buches pflichtversichert sind,
 
-2. Personen, die a)im Sinne des Entwicklungshelfer-Gesetzes Entwicklungsdienst oder Vorbereitungsdienst leisten,b)einen entwicklungspolitischen Freiwilligendienst „weltwärts” im Sinne der Richtlinie des Bundesministeriums für wirtschaftliche Zusammenarbeit und Entwicklung vom 1. August 2007 (BAnz. 2008 S. 1297) leisten,c)einen Internationalen Jugendfreiwilligendienst im Sinne der Richtlinie Internationaler Jugendfreiwilligendienst des Bundesministeriums für Familie, Senioren, Frauen und Jugend vom 20. Dezember 2010 (GMBl S. 1778) leisten, im Sinne des Entwicklungshelfer-Gesetzes Entwicklungsdienst oder Vorbereitungsdienst leisten, einen entwicklungspolitischen Freiwilligendienst „weltwärts” im Sinne der Richtlinie des Bundesministeriums für wirtschaftliche Zusammenarbeit und Entwicklung vom 1. August 2007 (BAnz. 2008 S. 1297) leisten, einen Internationalen Jugendfreiwilligendienst im Sinne der Richtlinie Internationaler Jugendfreiwilligendienst des Bundesministeriums für Familie, Senioren, Frauen und Jugend vom 20. Dezember 2010 (GMBl S. 1778) leisten,
+2. Personen, die
 
-3. Personen, diea)eine Tätigkeit bei einer zwischenstaatlichen oder überstaatlichen Organisation ausüben und deren Beschäftigungsverhältnis im öffentlichen Dienst während dieser Zeit ruht,b)als Lehrkräfte vom Auswärtigen Amt durch das Bundesverwaltungsamt an Schulen im Ausland vermittelt worden sind oderc)für ihre Tätigkeit bei internationalen Einsätzen zur zivilen Krisenprävention als Sekundierte nach dem Sekundierungsgesetz abgesichert werden. eine Tätigkeit bei einer zwischenstaatlichen oder überstaatlichen Organisation ausüben und deren Beschäftigungsverhältnis im öffentlichen Dienst während dieser Zeit ruht, als Lehrkräfte vom Auswärtigen Amt durch das Bundesverwaltungsamt an Schulen im Ausland vermittelt worden sind oder für ihre Tätigkeit bei internationalen Einsätzen zur zivilen Krisenprävention als Sekundierte nach dem Sekundierungsgesetz abgesichert werden.
+a) im Sinne des Entwicklungshelfer-Gesetzes Entwicklungsdienst oder Vorbereitungsdienst leisten,
+
+b) einen entwicklungspolitischen Freiwilligendienst „weltwärts” im Sinne der Richtlinie des Bundesministeriums für wirtschaftliche Zusammenarbeit und Entwicklung vom 1. August 2007 (BAnz. 2008 S. 1297) leisten,
+
+c) einen Internationalen Jugendfreiwilligendienst im Sinne der Richtlinie Internationaler Jugendfreiwilligendienst des Bundesministeriums für Familie, Senioren, Frauen und Jugend vom 20. Dezember 2010 (GMBl S. 1778) leisten,
+
+3. Personen, die
+
+a) eine Tätigkeit bei einer zwischenstaatlichen oder überstaatlichen Organisation ausüben und deren Beschäftigungsverhältnis im öffentlichen Dienst während dieser Zeit ruht,
+
+b) als Lehrkräfte vom Auswärtigen Amt durch das Bundesverwaltungsamt an Schulen im Ausland vermittelt worden sind oder
+
+c) für ihre Tätigkeit bei internationalen Einsätzen zur zivilen Krisenprävention als Sekundierte nach dem Sekundierungsgesetz abgesichert werden.
+
+Die Versicherung nach Satz 1 Nummer 3 Buchstabe a und c erstreckt sich auch auf Unfälle oder Krankheiten, die infolge einer Verschleppung oder einer Gefangenschaft eintreten oder darauf beruhen, dass der Versicherte aus sonstigen mit seiner Tätigkeit zusammenhängenden Gründen, die er nicht zu vertreten hat, dem Einflussbereich seines Arbeitgebers oder der für die Durchführung seines Einsatzes verantwortlichen Einrichtung entzogen ist. Gleiches gilt, wenn Unfälle oder Krankheiten auf gesundheitsschädigende oder sonst vom Inland wesentlich abweichende Verhältnisse bei der Tätigkeit oder dem Einsatz im Ausland zurückzuführen sind. Soweit die Absätze 1 bis 2 weder eine Beschäftigung noch eine selbständige Tätigkeit voraussetzen, gelten sie abweichend von § 3 Nr. 2 des Vierten Buches für alle Personen, die die in diesen Absätzen genannten Tätigkeiten im Inland ausüben; § 4 des Vierten Buches gilt entsprechend. Absatz 1 Nr. 13 gilt auch für Personen, die im Ausland tätig werden, wenn sie im Inland ihren Wohnsitz oder gewöhnlichen Aufenthalt haben.
 
 (4) Familienangehörige im Sinne des Absatzes 1 Nr. 5 Buchstabe b sind
 
@@ -78,6 +533,8 @@ Aufgabe der Unfallversicherung ist es, nach Maßgabe der Vorschriften dieses Buc
 
 3. Pflegekinder (§ 56 Abs. 2 Nr. 2 des Ersten Buches)
 
+der Unternehmer, ihrer Ehegatten oder ihrer Lebenspartner.
+
 ### § 3 — Versicherung kraft Satzung
 
 (1) Die Satzung kann bestimmen, daß und unter welchen Voraussetzungen sich die Versicherung erstreckt auf
@@ -86,7 +543,13 @@ Aufgabe der Unfallversicherung ist es, nach Maßgabe der Vorschriften dieses Buc
 
 2. Personen, die sich auf der Unternehmensstätte aufhalten; § 2 Absatz 3 Satz 4 erster Halbsatz gilt entsprechend,
 
-3. Personen, diea)im Ausland bei einer staatlichen deutschen Einrichtung beschäftigt werden,b)im Ausland von einer staatlichen deutschen Einrichtung anderen Staaten zur Arbeitsleistung zur Verfügung gestellt werden; im Ausland bei einer staatlichen deutschen Einrichtung beschäftigt werden, im Ausland von einer staatlichen deutschen Einrichtung anderen Staaten zur Arbeitsleistung zur Verfügung gestellt werden; Versicherungsschutz besteht nur, soweit die Personen nach dem Recht des Beschäftigungsstaates nicht unfallversichert sind,
+3. Personen, die
+
+a) im Ausland bei einer staatlichen deutschen Einrichtung beschäftigt werden,
+
+b) im Ausland von einer staatlichen deutschen Einrichtung anderen Staaten zur Arbeitsleistung zur Verfügung gestellt werden;
+
+Versicherungsschutz besteht nur, soweit die Personen nach dem Recht des Beschäftigungsstaates nicht unfallversichert sind,
 
 4. ehrenamtlich Tätige und bürgerschaftlich Engagierte,
 
@@ -142,6 +605,8 @@ Von der Versicherung nach § 2 Abs. 1 Nr. 5 werden auf Antrag Unternehmer landwi
 
 5. Personen, die ehrenamtlich für Parteien im Sinne des Parteiengesetzes tätig sind oder an Ausbildungsveranstaltungen für diese Tätigkeit teilnehmen.
 
+In den Fällen des Satzes 1 Nummer 3 kann auch die Organisation, für die die Ehrenamtsträger tätig sind, oder ein Verband, in dem die Organisation Mitglied ist, den Antrag stellen; eine namentliche Bezeichnung der Versicherten ist in diesen Fällen nicht erforderlich. In den Fällen des Satzes 1 Nummer 4 und 5 gilt Satz 2 entsprechend.
+
 (2) Die Versicherung beginnt mit dem Tag, der dem Eingang des Antrags folgt. Die Versicherung erlischt, wenn der Beitrag oder Beitragsvorschuß binnen zwei Monaten nach Fälligkeit nicht gezahlt worden ist. Eine Neuanmeldung bleibt so lange unwirksam, bis der rückständige Beitrag oder Beitragsvorschuß entrichtet worden ist.
 
 ## Dritter Abschnitt: Versicherungsfall
@@ -160,7 +625,11 @@ Von der Versicherung nach § 2 Abs. 1 Nr. 5 werden auf Antrag Unternehmer landwi
 
 1. das Zurücklegen des mit der versicherten Tätigkeit zusammenhängenden unmittelbaren Weges nach und von dem Ort der Tätigkeit,
 
-2. das Zurücklegen des von einem unmittelbaren Weg nach und von dem Ort der Tätigkeit abweichenden Weges, uma)Kinder von Versicherten (§ 56 des Ersten Buches), die mit ihnen in einem gemeinsamen Haushalt leben, wegen ihrer, ihrer Ehegatten oder ihrer Lebenspartner beruflichen Tätigkeit fremder Obhut anzuvertrauen oderb)mit anderen Berufstätigen oder Versicherten gemeinsam ein Fahrzeug zu benutzen, Kinder von Versicherten (§ 56 des Ersten Buches), die mit ihnen in einem gemeinsamen Haushalt leben, wegen ihrer, ihrer Ehegatten oder ihrer Lebenspartner beruflichen Tätigkeit fremder Obhut anzuvertrauen oder mit anderen Berufstätigen oder Versicherten gemeinsam ein Fahrzeug zu benutzen,
+2. das Zurücklegen des von einem unmittelbaren Weg nach und von dem Ort der Tätigkeit abweichenden Weges, um
+
+a) Kinder von Versicherten (§ 56 des Ersten Buches), die mit ihnen in einem gemeinsamen Haushalt leben, wegen ihrer, ihrer Ehegatten oder ihrer Lebenspartner beruflichen Tätigkeit fremder Obhut anzuvertrauen oder
+
+b) mit anderen Berufstätigen oder Versicherten gemeinsam ein Fahrzeug zu benutzen,
 
 2a. das Zurücklegen des unmittelbaren Weges nach und von dem Ort, an dem Kinder von Versicherten nach Nummer 2 Buchstabe a fremder Obhut anvertraut werden, wenn die versicherte Tätigkeit an dem Ort des gemeinsamen Haushalts ausgeübt wird,
 
@@ -230,6 +699,8 @@ Von der Versicherung nach § 2 Abs. 1 Nr. 5 werden auf Antrag Unternehmer landwi
 
 3. der zur Aufklärung des Sachverhalts eines Versicherungsfalls angeordneten Untersuchung
 
+einschließlich der dazu notwendigen Wege.
+
 (2) Absatz 1 gilt entsprechend, wenn die Versicherten auf Aufforderung des Unfallversicherungsträgers diesen oder eine von ihm bezeichnete Stelle zur Vorbereitung von Maßnahmen der Heilbehandlung, der Leistungen zur Teilhabe am Arbeitsleben oder von Maßnahmen nach § 3 der Berufskrankheiten-Verordnung aufsuchen. Der Aufforderung durch den Unfallversicherungsträger nach Satz 1 steht eine Aufforderung durch eine mit der Durchführung der genannten Maßnahmen beauftragte Stelle gleich.
 
 ### § 12 — Versicherungsfall einer Leibesfrucht
@@ -280,6 +751,8 @@ Den nach § 2 Abs. 1 Nr. 11 Buchstabe a, Nr. 12 und Nr. 13 Buchstabe a und c Ver
 
 7. die Zahl der Sicherheitsbeauftragten, die nach § 22 unter Berücksichtigung der in den Unternehmen für Leben und Gesundheit der Versicherten bestehenden arbeitsbedingten Gefahren und der Zahl der Beschäftigten zu bestellen sind.
 
+In der Unfallverhütungsvorschrift nach Satz 1 Nr. 3 kann bestimmt werden, daß arbeitsmedizinische Vorsorgeuntersuchungen auch durch den Unfallversicherungsträger veranlaßt werden können. Die Deutsche Gesetzliche Unfallversicherung e. V. wirkt beim Erlass von Unfallverhütungsvorschriften auf Rechtseinheitlichkeit hin.
+
 (1a) In der landwirtschaftlichen Unfallversicherung ist Absatz 1 mit der Maßgabe anzuwenden, dass Unfallverhütungsvorschriften von der landwirtschaftlichen Berufsgenossenschaft erlassen werden.
 
 (2) Soweit die Unfallversicherungsträger Vorschriften nach Absatz 1 Satz 1 Nr. 3 erlassen, können sie zu den dort genannten Zwecken auch die Verarbeitung von folgenden Daten über die untersuchten Personen durch den Unternehmer vorsehen:
@@ -306,6 +779,8 @@ Den nach § 2 Abs. 1 Nr. 11 Buchstabe a, Nr. 12 und Nr. 13 Buchstabe a und c Ver
 
 11. Name und Anschrift des untersuchenden Arztes.
 
+Soweit die Unfallversicherungsträger Vorschriften nach Absatz 1 Satz 2 erlassen, gelten Satz 1 sowie § 24 Abs. 1 Satz 3 und 4 entsprechend.
+
 (3) Absatz 1 Satz 1 Nr. 1 bis 5 gilt nicht für die unter bergbehördlicher Aufsicht stehenden Unternehmen.
 
 (4) Die Vorschriften nach Absatz 1 bedürfen der Genehmigung durch das Bundesministerium für Arbeit und Soziales. Die Entscheidung hierüber wird im Benehmen mit den zuständigen obersten Verwaltungsbehörden der Länder getroffen. Soweit die Vorschriften von einem Unfallversicherungsträger erlassen werden, welcher der Aufsicht eines Landes untersteht, entscheidet die zuständige oberste Landesbehörde über die Genehmigung im Benehmen mit dem Bundesministerium für Arbeit und Soziales. Die Genehmigung ist zu erteilen, wenn die Vorschriften sich im Rahmen der Ermächtigung nach Absatz 1 halten und ordnungsgemäß von der Vertreterversammlung beschlossen worden sind. Die Erfüllung der Genehmigungsvoraussetzungen nach Satz 4 ist im Antrag auf Erteilung der Genehmigung darzulegen. Dabei hat der Unfallversicherungsträger insbesondere anzugeben, dass
@@ -316,10 +791,11 @@ Den nach § 2 Abs. 1 Nr. 11 Buchstabe a, Nr. 12 und Nr. 13 Buchstabe a und c Ver
 
 3. die nach Nummer 1 und 2 erforderlichen Feststellungen in einem besonderen Verfahren unter Beteiligung von Arbeitsschutzbehörden des Bundes und der Länder getroffen worden sind.
 
+Für die Angabe nach Satz 6 reicht bei Unfallverhütungsvorschriften nach Absatz 1 Satz 1 Nr. 6 ein Hinweis darauf aus, dass das Bundesministerium für Arbeit und Soziales von der Ermächtigung zum Erlass einer Rechtsverordnung nach § 14 des Gesetzes über Betriebsärzte, Sicherheitsingenieure und andere Fachkräfte für Arbeitssicherheit keinen Gebrauch macht.
+
 (5) Die Unternehmer sind über die Vorschriften nach Absatz 1 zu unterrichten und zur Unterrichtung der Versicherten verpflichtet.
 
-### § 16 — Geltung bei Zuständigkeit anderer Unfallversicherungsträger
-und für ausländische Unternehmen
+### § 16 — Geltung bei Zuständigkeit anderer Unfallversicherungsträger und für ausländische Unternehmen
 
 (1) Die Unfallverhütungsvorschriften eines Unfallversicherungsträgers gelten auch, soweit in dem oder für das Unternehmen Versicherte tätig werden, für die ein anderer Unfallversicherungsträger zuständig ist.
 
@@ -347,6 +823,8 @@ und für ausländische Unternehmen
 
 2. zur Abwendung besonderer Unfall- und Gesundheitsgefahren.
 
+Die Aufsichtspersonen sind berechtigt, bei Gefahr im Verzug sofort vollziehbare Anordnungen zur Abwendung von arbeitsbedingten Gefahren für Leben und Gesundheit zu treffen. Anordnungen nach den Sätzen 1 und 2 können auch gegenüber Unternehmerinnen und Unternehmern sowie gegenüber Beschäftigten von ausländischen Unternehmen getroffen werden, die eine Tätigkeit im Inland ausüben, ohne einem Unfallversicherungsträger anzugehören.
+
 (2) Zur Überwachung der Maßnahmen zur Verhütung von Arbeitsunfällen, Berufskrankheiten, arbeitsbedingten Gesundheitsgefahren und für eine wirksame Erste Hilfe sind die Aufsichtspersonen insbesondere befugt,
 
 1. zu den Betriebs- und Geschäftszeiten Grundstücke und Betriebsstätten zu betreten, zu besichtigen und zu prüfen,
@@ -364,6 +842,8 @@ und für ausländische Unternehmen
 7. zu untersuchen, ob und auf welche betriebliche Ursachen ein Unfall, eine Erkrankung oder ein Schadensfall zurückzuführen ist,
 
 8. die Begleitung durch den Unternehmer oder eine von ihm beauftragte Person zu verlangen.
+
+Der Unternehmer hat die Maßnahmen nach Satz 1 Nr. 1 und 3 bis 7 zu dulden. Zur Verhütung dringender Gefahren können die Maßnahmen nach Satz 1 auch in Wohnräumen und zu jeder Tages- und Nachtzeit getroffen werden. Das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 des Grundgesetzes) wird insoweit eingeschränkt. Die Eigentümer und Besitzer der Grundstücke, auf denen der Unternehmer tätig ist, haben das Betreten der Grundstücke zu gestatten.
 
 (3) Der Unternehmer hat die Aufsichtsperson zu unterstützen, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist. Auskünfte auf Fragen, deren Beantwortung den Unternehmer selbst oder einen seiner in § 383 Abs. 1 Nr. 1 bis 3 der Zivilprozeßordnung bezeichneten Angehörigen der Gefahr der Verfolgung wegen einer Straftat oder Ordnungswidrigkeit aussetzen würde, können verweigert werden.
 
@@ -397,17 +877,33 @@ und für ausländische Unternehmen
 
 9. Art der betriebsärztlichen Betreuung,
 
-10. Bewertung der Arbeitsschutzorganisation einschließlich a)der Unterweisung,b)der arbeitsmedizinischen Vorsorge undc)der Ersten Hilfe und sonstiger Notfallmaßnahmen, der Unterweisung, der arbeitsmedizinischen Vorsorge und der Ersten Hilfe und sonstiger Notfallmaßnahmen,
+10. Bewertung der Arbeitsschutzorganisation einschließlich
 
-11. Bewertung der Gefährdungsbeurteilung einschließlich a)der Ermittlung von Gefährdungen und Festlegung von Maßnahmen,b)der Prüfung der Umsetzung der Maßnahmen und ihrer Wirksamkeit undc)der Dokumentation der Gefährdungen und Maßnahmen, der Ermittlung von Gefährdungen und Festlegung von Maßnahmen, der Prüfung der Umsetzung der Maßnahmen und ihrer Wirksamkeit und der Dokumentation der Gefährdungen und Maßnahmen,
+a) der Unterweisung,
+
+b) der arbeitsmedizinischen Vorsorge und
+
+c) der Ersten Hilfe und sonstiger Notfallmaßnahmen,
+
+11. Bewertung der Gefährdungsbeurteilung einschließlich
+
+a) der Ermittlung von Gefährdungen und Festlegung von Maßnahmen,
+
+b) der Prüfung der Umsetzung der Maßnahmen und ihrer Wirksamkeit und
+
+c) der Dokumentation der Gefährdungen und Maßnahmen,
 
 12. Verwaltungshandeln in Form von Feststellungen, Anordnungen oder Bußgeldern.
+
+Die übertragenen Daten dürfen von den für den Arbeitsschutz zuständigen Behörden nur zur Erfüllung der in ihrer Zuständigkeit nach § 21 Absatz 1 des Arbeitsschutzgesetzes liegenden Arbeitsschutzaufgaben verarbeitet werden.
 
 (2) Zur Förderung der Zusammenarbeit nach Absatz 1 wird für den Bereich eines oder mehrerer Länder eine gemeinsame landesbezogene Stelle bei einem Unfallversicherungsträger oder einem Landesverband mit Sitz im jeweiligen örtlichen Zuständigkeitsbereich eingerichtet. Die Deutsche Gesetzliche Unfallversicherung e. V. koordiniert die organisatorisch und verfahrensmäßig notwendigen Festlegungen für die Bildung, Mandatierung und Tätigkeit der gemeinsamen landesbezogenen Stellen. Die gemeinsame landesbezogene Stelle hat die Aufgabe, mit Wirkung für die von ihr vertretenen Unfallversicherungsträger mit den für den Arbeitsschutz zuständigen Behörden Vereinbarungen über
 
 1. die zur Umsetzung der gemeinsamen Beratungs- und Überwachungsstrategie notwendigen Maßnahmen,
 
 2. gemeinsame Arbeitsprogramme, insbesondere zur Umsetzung der Eckpunkte im Sinne des § 20a Abs. 2 Nr. 2 des Arbeitsschutzgesetzes,
+
+abzuschließen und deren Zielerreichung mit den von der Nationalen Arbeitsschutzkonferenz nach § 20a Abs. 2 Nr. 3 des Arbeitsschutzgesetzes bestimmten Kennziffern zu evaluieren. Die landwirtschaftliche Berufsgenossenschaft wirkt an der Tätigkeit der gemeinsamen landesbezogenen Stelle mit.
 
 (3) Durch allgemeine Verwaltungsvorschriften, die der Zustimmung des Bundesrates bedürfen, wird geregelt das Zusammenwirken
 
@@ -416,6 +912,8 @@ und für ausländische Unternehmen
 2. der Unfallversicherungsträger einschließlich der gemeinsamen landesbezogenen Stellen nach Absatz 2 mit den für den Arbeitsschutz zuständigen Landesbehörden,
 
 3. der Unfallversicherungsträger mit den für die Bergaufsicht zuständigen Behörden.
+
+Die Verwaltungsvorschriften nach Satz 1 Nr. 1 werden vom Bundesministerium für Arbeit und Soziales im Einvernehmen mit dem Bundesministerium des Innern, für Bau und Heimat, die Verwaltungsvorschriften nach Satz 1 Nr. 2 und 3 werden von der Bundesregierung erlassen. Die Verwaltungsvorschriften nach Satz 1 Nr. 2 werden erst erlassen, wenn innerhalb einer vom Bundesministerium für Arbeit und Soziales gesetzten angemessenen Frist nicht für jedes Land eine Vereinbarung nach Absatz 2 Satz 3 abgeschlossen oder eine unzureichend gewordene Vereinbarung nicht geändert worden ist.
 
 ### § 21 — Verantwortung des Unternehmers, Mitwirkung der Versicherten
 
@@ -427,11 +925,11 @@ und für ausländische Unternehmen
 
 ### § 22 — Sicherheitsbeauftragte
 
-(1) In Unternehmen mit regelmäßig mehr als 20 Beschäftigten hat der Unternehmer unter Beteiligung des Betriebsrates oder Personalrates Sicherheitsbeauftragte unter Berücksichtigung der im Unternehmen für die Beschäftigten bestehenden Unfall- und Gesundheitsgefahren und der Zahl der Beschäftigten zu bestellen. Als Beschäftigte gelten auch die nach § 2 Abs. 1 Nr. 2, 8 und 12 Versicherten. In Unternehmen mit besonderen Gefahren für Leben und Gesundheit kann der Unfallversicherungsträger anordnen, daß Sicherheitsbeauftragte auch dann zu bestellen sind, wenn die Mindestbeschäftigtenzahl nach Satz 1 nicht erreicht wird. Für Unternehmen mit geringen Gefahren für Leben und Gesundheit kann der Unfallversicherungsträger die Zahl 20 in seiner Unfallverhütungsvorschrift erhöhen.
+(1) In Unternehmen mit regelmäßig 50 oder mehr Beschäftigten hat der Unternehmer unter Beteiligung des Betriebsrates oder Personalrates Sicherheitsbeauftragte unter Berücksichtigung der im Unternehmen für die Beschäftigten bestehenden Unfall- und Gesundheitsgefahren und der Zahl der Beschäftigten zu bestellen. Als Beschäftigte gelten auch die nach § 2 Absatz 1 Nummer 2, 8 und 12 Versicherten. In Unternehmen mit regelmäßig mehr als 20 und weniger als 50 Beschäftigten hat der Unternehmer unter Beteiligung des Betriebsrates oder Personalrates einen Sicherheitsbeauftragten zu bestellen, wenn unter Zugrundelegung der Beurteilung der Arbeitsbedingungen nach § 5 des Arbeitsschutzgesetzes eine besondere Gefährdung für Leben und Gesundheit besteht. In Unternehmen mit regelmäßig weniger als 250 Beschäftigten und keiner besonderen Gefährdung für Leben und Gesundheit erfüllt der Unternehmer die Voraussetzungen nach Satz 1, wenn er einen Sicherheitsbeauftragten bestellt. Der Unfallversicherungsträger kann anordnen, dass Sicherheitsbeauftragte zu bestellen sind, wenn eine besondere Gefährdung für Leben und Gesundheit besteht.
 
 (2) Die Sicherheitsbeauftragten haben den Unternehmer bei der Durchführung der Maßnahmen zur Verhütung von Arbeitsunfällen und Berufskrankheiten zu unterstützen, insbesondere sich von dem Vorhandensein und der ordnungsgemäßen Benutzung der vorgeschriebenen Schutzeinrichtungen und persönlichen Schutzausrüstungen zu überzeugen und auf Unfall- und Gesundheitsgefahren für die Versicherten aufmerksam zu machen.
 
-(3) Die Sicherheitsbeauftragten dürfen wegen der Erfüllung der ihnen übertragenen Aufgaben nicht benachteiligt werden.
+(3) Die Sicherheitsbeauftragten dürfen ab der Bestellung bis zum Widerruf der Bestellung wegen der Erfüllung der ihnen übertragenen Aufgaben nicht benachteiligt werden.
 
 ### § 23 — Aus- und Fortbildung
 
@@ -443,8 +941,7 @@ und für ausländische Unternehmen
 
 (4) Bei der Ausbildung von Sicherheitsbeauftragten und Fachkräften für Arbeitssicherheit sind die für den Arbeitsschutz zuständigen Landesbehörden zu beteiligen.
 
-### § 24 — Überbetrieblicher arbeitsmedizinischer und sicherheitstechnischer
-Dienst
+### § 24 — Überbetrieblicher arbeitsmedizinischer und sicherheitstechnischer Dienst
 
 (1) Unfallversicherungsträger können überbetriebliche arbeitsmedizinische und sicherheitstechnische Dienste einrichten; das Nähere bestimmt die Satzung. Die von den Diensten gespeicherten Daten dürfen nur mit Einwilligung des Betroffenen an die Unfallversicherungsträger übermittelt werden; § 203 bleibt unberührt. Die Dienste sind organisatorisch, räumlich und personell von den übrigen Organisationseinheiten der Unfallversicherungsträger zu trennen. Zugang zu den Daten dürfen nur Beschäftigte der Dienste haben.
 
@@ -501,6 +998,8 @@ Dienst
 6. Behandlung in Krankenhäusern und Rehabilitationseinrichtungen,
 
 7. Leistungen zur medizinischen Rehabilitation nach § 42 Abs. 2 Nr 1 und 3 bis 7 und Abs. 3 des Neunten Buches.
+
+Für die an der Heilbehandlung nach Satz 1 beteiligten Ärzte, Zahnärzte, Einrichtungen und sonstigen Leistungserbringer, die Leistungen für die gesetzliche Unfallversicherung erbringen und für die aufgrund der Regelungen des Fünften Buches noch keine Möglichkeit zur Anbindung an die Telematikinfrastruktur besteht, gilt eine Pflicht zur Anbindung ab dem 1. Januar 2027. Satz 2 gilt ebenso für die Verpflichtung zur Empfangsbereitschaft elektronischer Briefe nach § 295 Absatz 1c des Fünften Buches. Zum Ausgleich der in § 376 des Fünften Buches genannten Ausstattungs- und Betriebskosten erhalten die in Satz 2 genannten Leistungserbringer die in der jeweils geltenden Fassung der Vereinbarung nach § 378 Absatz 2 des Fünften Buches für die an der vertragsärztlichen Versorgung teilnehmenden Leistungserbringer vereinbarten Erstattungen von der gesetzlichen Unfallversicherung.
 
 (1a) Sofern bei der Erbringung von Leistungen nach Absatz 1 telemedizinische Verfahren angewandt werden, sollen diese die nach den §§ 364 bis 368 des Fünften Buches festgelegten Anforderungen erfüllen.
 
@@ -646,6 +1145,8 @@ Haushaltshilfe und Leistungen zur Kinderbetreuung nach § 74 Abs. 1 bis 3 des Ne
 
 4. Wegstreckenentschädigung
 
+für die Versicherten und für eine wegen des Gesundheitsschadens erforderliche Begleitperson.
+
 (3) Reisekosten werden im Regelfall für zwei Familienheimfahrten im Monat oder anstelle von Familienheimfahrten für zwei Fahrten eines Angehörigen zum Aufenthaltsort des Versicherten übernommen.
 
 (4) Entgangener Arbeitsverdienst einer Begleitperson wird ersetzt, wenn der Ersatz in einem angemessenen Verhältnis zu den sonst für eine Pflegekraft entstehenden Kosten steht.
@@ -668,8 +1169,7 @@ Haushaltshilfe und Leistungen zur Kinderbetreuung nach § 74 Abs. 1 bis 3 des Ne
 
 (6) Die Bundesregierung setzt mit Zustimmung des Bundesrates die neuen Mindest- und Höchstbeträge nach Absatz 2 und den Anpassungsfaktor nach Absatz 4 in der Rechtsverordnung über die Bestimmung des für die Rentenanpassung in der gesetzlichen Rentenversicherung maßgebenden aktuellen Rentenwertes fest.
 
-## Sechster Unterabschnitt: Geldleistungen während der Heilbehandlung und der
-Leistungen zur Teilhabe am Arbeitsleben
+## Sechster Unterabschnitt: Geldleistungen während der Heilbehandlung und der Leistungen zur Teilhabe am Arbeitsleben
 
 ### § 45 — Voraussetzungen für das Verletztengeld
 
@@ -677,7 +1177,7 @@ Leistungen zur Teilhabe am Arbeitsleben
 
 1. infolge des Versicherungsfalls arbeitsunfähig sind oder wegen einer Maßnahme der Heilbehandlung eine ganztägige Erwerbstätigkeit nicht ausüben können und
 
-2. unmittelbar vor Beginn der Arbeitsunfähigkeit oder der Heilbehandlung Anspruch auf Arbeitsentgelt, Arbeitseinkommen, Krankengeld, Pflegeunterstützungsgeld, Verletztengeld, Krankengeld der Sozialen Entschädigung, Krankengeld der Soldatenentschädigung, Übergangsgeld, Unterhaltsgeld, Kurzarbeitergeld, Qualifizierungsgeld, Arbeitslosengeld, nicht nur darlehensweise gewährtes Bürgergeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches oder nicht nur Leistungen für Erstausstattungen für Bekleidung bei Schwangerschaft und Geburt nach dem Zweiten Buch oder Mutterschaftsgeld hatten.
+2. unmittelbar vor Beginn der Arbeitsunfähigkeit oder der Heilbehandlung Anspruch auf Arbeitsentgelt, Arbeitseinkommen, Krankengeld, Pflegeunterstützungsgeld, Verletztengeld, Krankengeld der Sozialen Entschädigung, Krankengeld der Soldatenentschädigung, Übergangsgeld, Unterhaltsgeld, Kurzarbeitergeld, Qualifizierungsgeld, Arbeitslosengeld, nicht nur darlehensweise gewährtes Grundsicherungsgeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches oder nicht nur Leistungen für Erstausstattungen für Bekleidung bei Schwangerschaft und Geburt nach dem Zweiten Buch oder Mutterschaftsgeld hatten.
 
 (2) Verletztengeld wird auch erbracht, wenn
 
@@ -689,6 +1189,8 @@ Leistungen zur Teilhabe am Arbeitsleben
 
 4. die Voraussetzungen des Absatzes 1 Nr. 2 erfüllt sind.
 
+Das Verletztengeld wird bis zum Beginn der Leistungen zur Teilhabe am Arbeitsleben erbracht. Die Sätze 1 und 2 gelten entsprechend für die Zeit bis zum Beginn und während der Durchführung einer Maßnahme der Berufsfindung und Arbeitserprobung.
+
 (3) Werden in einer Einrichtung Maßnahmen der Heilbehandlung und gleichzeitig Leistungen zur Teilhabe am Arbeitsleben für Versicherte erbracht, erhalten Versicherte Verletztengeld, wenn sie arbeitsunfähig sind oder wegen der Maßnahmen eine ganztägige Erwerbstätigkeit nicht ausüben können und die Voraussetzungen des Absatzes 1 Nr. 2 erfüllt sind.
 
 (4) Im Fall der Beaufsichtigung, Betreuung oder Pflege eines durch einen Versicherungsfall verletzten Kindes gilt § 45 des Fünften Buches entsprechend mit der Maßgabe, dass
@@ -696,6 +1198,8 @@ Leistungen zur Teilhabe am Arbeitsleben
 1. das Verletztengeld 100 Prozent des ausgefallenen Nettoarbeitsentgelts beträgt und
 
 2. das Arbeitsentgelt bis zu einem Betrag in Höhe des 450. Teils des Höchstjahresarbeitsverdienstes zu berücksichtigen ist.
+
+Erfolgt die Berechnung des Verletztengeldes aus Arbeitseinkommen, beträgt dies 80 Prozent des erzielten regelmäßigen Arbeitseinkommens bis zu einem Betrag in Höhe des 450. Teils des Höchstjahresarbeitsverdienstes.
 
 ### § 46 — Beginn und Ende des Verletztengeldes
 
@@ -709,6 +1213,14 @@ Leistungen zur Teilhabe am Arbeitsleben
 
 2. mit dem Tag, der dem Tag vorausgeht, an dem ein Anspruch auf Übergangsgeld entsteht.
 
+Wenn mit dem Wiedereintritt der Arbeitsfähigkeit nicht zu rechnen ist und Leistungen zur Teilhabe am Arbeitsleben nicht zu erbringen sind, endet das Verletztengeld
+
+1. mit dem Tag, an dem die Heilbehandlung so weit abgeschlossen ist, daß die Versicherten eine zumutbare, zur Verfügung stehende Berufs- oder Erwerbstätigkeit aufnehmen können,
+
+2. mit Beginn der in § 50 Abs. 1 Satz 1 des Fünften Buches genannten Leistungen, es sei denn, daß diese Leistungen mit dem Versicherungsfall im Zusammenhang stehen,
+
+3. im übrigen mit Ablauf der 78. Woche, gerechnet vom Tag des Beginns der Arbeitsunfähigkeit an, jedoch nicht vor dem Ende der stationären Behandlung.
+
 ### § 47 — Höhe des Verletztengeldes
 
 (1) Versicherte, die Arbeitsentgelt oder Arbeitseinkommen erzielt haben, erhalten Verletztengeld entsprechend § 47 Absatz 1, 2 und 5 des Fünften Buches mit der Maßgabe, daß
@@ -717,9 +1229,11 @@ Leistungen zur Teilhabe am Arbeitsleben
 
 2. das Verletztengeld 80 vom Hundert des Regelentgelts beträgt und das bei Anwendung des § 47 Absatz 1, 2 und 5 des Fünften Buches berechnete Nettoarbeitsentgelt nicht übersteigt.
 
+Arbeitseinkommen ist bei der Ermittlung des Regelentgelts mit dem 360. Teil des im Kalenderjahr vor Beginn der Arbeitsunfähigkeit oder der Maßnahmen der Heilbehandlung erzielten Arbeitseinkommens zugrunde zu legen. Die Satzung hat bei nicht kontinuierlicher Arbeitsverrichtung und -vergütung abweichende Bestimmungen zur Zahlung und Berechnung des Verletztengeldes vorzusehen, die sicherstellen, daß das Verletztengeld seine Entgeltersatzfunktion erfüllt.
+
 (1a) Für Ansprüche auf Verletztengeld, die vor dem 1. Januar 2001 entstanden sind, ist § 47 Abs. 1 und 2 des Fünften Buches in der vor dem 22. Juni 2000 jeweils geltenden Fassung für Zeiten nach dem 31. Dezember 1996 mit der Maßgabe entsprechend anzuwenden, dass sich das Regelentgelt um 10 vom Hundert, höchstens aber bis zu einem Betrag in Höhe des dreihundertsechzigsten Teils des Höchstjahresarbeitsverdienstes erhöht. Das regelmäßige Nettoarbeitsentgelt ist um denselben Vomhundertsatz zu erhöhen. Satz 1 und 2 gilt für Ansprüche, über die vor dem 22. Juni 2000 bereits unanfechtbar entschieden war, nur für Zeiten vom 22. Juni 2000 an bis zum Ende der Leistungsdauer. Entscheidungen über die Ansprüche, die vor dem 22. Juni 2000 unanfechtbar geworden sind, sind nicht nach § 44 Abs. 1 des Zehnten Buches zurückzunehmen.
 
-(2) Versicherte, die Arbeitslosengeld, Unterhaltsgeld, Kurzarbeitergeld oder Qualifizierungsgeld bezogen haben, erhalten Verletztengeld in Höhe des Krankengeldes nach § 47b des Fünften Buches. Versicherte, die nicht nur darlehensweise gewährtes Bürgergeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches oder nicht nur Leistungen für Erstausstattungen für Bekleidung bei Schwangerschaft und Geburt nach dem Zweiten Buch bezogen haben, erhalten Verletztengeld in Höhe des Betrages des Bürgergeldes nach § 19 Absatz 1 Satz 1 des Zweiten Buches.
+(2) Versicherte, die Arbeitslosengeld, Unterhaltsgeld, Kurzarbeitergeld oder Qualifizierungsgeld bezogen haben, erhalten Verletztengeld in Höhe des Krankengeldes nach § 47b des Fünften Buches. Versicherte, die nicht nur darlehensweise gewährtes Grundsicherungsgeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches oder nicht nur Leistungen für Erstausstattungen für Bekleidung bei Schwangerschaft und Geburt nach dem Zweiten Buch bezogen haben, erhalten Verletztengeld in Höhe des Betrages des Grundsicherungsgeldes nach § 19 Absatz 1 Satz 1 des Zweiten Buches.
 
 (3) Versicherte, die als Entwicklungshelfer Unterhaltsleistungen nach § 4 Abs. 1 Nr. 1 des Entwicklungshelfer-Gesetzes bezogen haben, erhalten Verletztengeld in Höhe dieses Betrages.
 
@@ -761,10 +1275,9 @@ Auf das Verletzten- und Übergangsgeld werden von dem gleichzeitig erzielten Ein
 
 1. beitragspflichtiges Arbeitsentgelt oder Arbeitseinkommen, das bei Arbeitnehmern um die gesetzlichen Abzüge und bei sonstigen Versicherten um 20 vom Hundert vermindert ist; dies gilt nicht für einmalig gezahltes Arbeitsentgelt,
 
-2. Mutterschaftsgeld, Krankengeld der Sozialen Entschädigung, Krankengeld der Soldatenentschädigung, Unterhaltsgeld, Kurzarbeitergeld, Qualifizierungsgeld, Arbeitslosengeld, nicht nur darlehensweise gewährtes Bürgergeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches; dies gilt auch, wenn Ansprüche auf Leistungen nach dem Dritten Buch wegen einer Sperrzeit ruhen oder der Auszahlungsanspruch auf Bürgergeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches gemindert ist.
+2. Mutterschaftsgeld, Krankengeld der Sozialen Entschädigung, Krankengeld der Soldatenentschädigung, Unterhaltsgeld, Kurzarbeitergeld, Qualifizierungsgeld, Arbeitslosengeld, nicht nur darlehensweise gewährtes Grundsicherungsgeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches; dies gilt auch, wenn Ansprüche auf Leistungen nach dem Dritten Buch wegen einer Sperrzeit ruhen oder der Auszahlungsanspruch auf Grundsicherungsgeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches gemindert ist.
 
-## Siebter Unterabschnitt: Besondere Vorschriften für die Versicherten in der
-Seefahrt
+## Siebter Unterabschnitt: Besondere Vorschriften für die Versicherten in der Seefahrt
 
 ### § 53 — Vorrang der medizinischen Betreuung durch die Reeder
 
@@ -828,7 +1341,7 @@ Können Versicherte mit Anspruch auf eine Rente nach einer Minderung der Erwerbs
 
 ### § 58 — Erhöhung der Rente bei Arbeitslosigkeit
 
-Solange Versicherte infolge des Versicherungsfalls ohne Anspruch auf Arbeitsentgelt oder Arbeitseinkommen sind und die Rente zusammen mit dem Arbeitslosengeld oder dem Bürgergeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches nicht den sich aus § 66 Abs. 1 des Neunten Buches ergebenden Betrag des Übergangsgeldes erreicht, wird die Rente längstens für zwei Jahre nach ihrem Beginn um den Unterschiedsbetrag erhöht. Der Unterschiedsbetrag wird bei dem Bürgergeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches nicht als Einkommen berücksichtigt. Satz 1 gilt nicht, solange Versicherte Anspruch auf weiteres Erwerbsersatzeinkommen (§ 18a Abs. 3 des Vierten Buches) haben, das zusammen mit der Rente das Übergangsgeld erreicht. Wird Bürgergeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches nur darlehensweise gewährt oder erhält der Versicherte nur Leistungen nach § 24 Absatz 3 Satz 1 des Zweiten Buches, finden die Sätze 1 und 2 keine Anwendung.
+Solange Versicherte infolge des Versicherungsfalls ohne Anspruch auf Arbeitsentgelt oder Arbeitseinkommen sind und die Rente zusammen mit dem Arbeitslosengeld oder dem Grundsicherungsgeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches nicht den sich aus § 66 Abs. 1 des Neunten Buches ergebenden Betrag des Übergangsgeldes erreicht, wird die Rente längstens für zwei Jahre nach ihrem Beginn um den Unterschiedsbetrag erhöht. Der Unterschiedsbetrag wird bei dem Grundsicherungsgeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches nicht als Einkommen berücksichtigt. Satz 1 gilt nicht, solange Versicherte Anspruch auf weiteres Erwerbsersatzeinkommen (§ 18a Abs. 3 des Vierten Buches) haben, das zusammen mit der Rente das Übergangsgeld erreicht. Wird Grundsicherungsgeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches nur darlehensweise gewährt oder erhält der Versicherte nur Leistungen nach § 24 Absatz 3 Satz 1 des Zweiten Buches, finden die Sätze 1 und 2 keine Anwendung.
 
 ### § 59 — Höchstbetrag bei mehreren Renten
 
@@ -864,6 +1377,8 @@ Für die Dauer einer Heimpflege von mehr als einem Kalendermonat kann der Unfall
 
 4. Beihilfe.
 
+Der Anspruch auf Leistungen nach Satz 1 Nr. 1 bis 3 besteht nur, wenn der Tod infolge eines Versicherungsfalls eingetreten ist.
+
 (1a) Die Vorschriften dieses Unterabschnitts über Hinterbliebenenleistungen an Witwen und Witwer gelten auch für Hinterbliebenenleistungen an Lebenspartner.
 
 (2) Dem Tod infolge eines Versicherungsfalls steht der Tod von Versicherten gleich, deren Erwerbsfähigkeit durch die Folgen einer Berufskrankheit nach den Nummern 4101 bis 4104 der Anlage 1 der Berufskrankheiten-Verordnung vom 20. Juni 1968 (BGBl. I S. 721) in der Fassung der Zweiten Verordnung zur Änderung der Berufskrankheiten-Verordnung vom 18. Dezember 1992 (BGBl. I S. 2343) um 50 vom Hundert oder mehr gemindert war. Dies gilt nicht, wenn offenkundig ist, daß der Tod mit der Berufskrankheit nicht in ursächlichem Zusammenhang steht; eine Obduktion zum Zwecke einer solchen Feststellung darf nicht gefordert werden.
@@ -892,7 +1407,13 @@ Für die Dauer einer Heimpflege von mehr als einem Kalendermonat kann der Unfall
 
 2. 30 vom Hundert des Jahresarbeitsverdienstes nach Ablauf des dritten Kalendermonats,
 
-3. 40 vom Hundert des Jahresarbeitsverdienstes nach Ablauf des dritten Kalendermonats,a)solange Witwen oder Witwer ein waisenrentenberechtigtes Kind erziehen oder für ein Kind sorgen, das wegen körperlicher, geistiger oder seelischer Behinderung Anspruch auf Waisenrente hat oder nur deswegen nicht hat, weil das 27. Lebensjahr vollendet wurde,b)wenn Witwen oder Witwer das 47. Lebensjahr vollendet haben oderc)solange Witwen oder Witwer erwerbsgemindert, berufs- oder erwerbsunfähig im Sinne des Sechsten Buches sind; Entscheidungen des Trägers der Rentenversicherung über Erwerbsminderung, Berufs- oder Erwerbsunfähigkeit sind für den Unfallversicherungsträger bindend. solange Witwen oder Witwer ein waisenrentenberechtigtes Kind erziehen oder für ein Kind sorgen, das wegen körperlicher, geistiger oder seelischer Behinderung Anspruch auf Waisenrente hat oder nur deswegen nicht hat, weil das 27. Lebensjahr vollendet wurde, wenn Witwen oder Witwer das 47. Lebensjahr vollendet haben oder solange Witwen oder Witwer erwerbsgemindert, berufs- oder erwerbsunfähig im Sinne des Sechsten Buches sind; Entscheidungen des Trägers der Rentenversicherung über Erwerbsminderung, Berufs- oder Erwerbsunfähigkeit sind für den Unfallversicherungsträger bindend.
+3. 40 vom Hundert des Jahresarbeitsverdienstes nach Ablauf des dritten Kalendermonats,
+
+a) solange Witwen oder Witwer ein waisenrentenberechtigtes Kind erziehen oder für ein Kind sorgen, das wegen körperlicher, geistiger oder seelischer Behinderung Anspruch auf Waisenrente hat oder nur deswegen nicht hat, weil das 27. Lebensjahr vollendet wurde,
+
+b) wenn Witwen oder Witwer das 47. Lebensjahr vollendet haben oder
+
+c) solange Witwen oder Witwer erwerbsgemindert, berufs- oder erwerbsunfähig im Sinne des Sechsten Buches sind; Entscheidungen des Trägers der Rentenversicherung über Erwerbsminderung, Berufs- oder Erwerbsunfähigkeit sind für den Unfallversicherungsträger bindend.
 
 (3) Einkommen (§§ 18a bis 18e des Vierten Buches) von Witwen oder Witwern, das mit einer Witwenrente oder Witwerrente nach Absatz 2 Nr. 2 und 3 zusammentrifft, wird hierauf angerechnet. Anrechenbar ist das Einkommen, das monatlich das 26,4fache des aktuellen Rentenwerts der gesetzlichen Rentenversicherung übersteigt. Das nicht anrechenbare Einkommen erhöht sich um das 5,6fache des aktuellen Rentenwerts für jedes waisenrentenberechtigte Kind von Witwen oder Witwern. Von dem danach verbleibenden anrechenbaren Einkommen werden 40 vom Hundert angerechnet.
 
@@ -903,6 +1424,8 @@ Für die Dauer einer Heimpflege von mehr als einem Kalendermonat kann der Unfall
 2. Witwenrente oder Witwerrente,
 
 3. Witwenrente oder Witwerrente nach dem vorletzten Ehegatten.
+
+Das auf eine Rente anrechenbare Einkommen mindert sich um den Betrag, der bereits zu einer Einkommensanrechnung auf eine vorrangige Rente geführt hat.
 
 (5) Witwenrente oder Witwerrente wird auf Antrag auch an überlebende Ehegatten gezahlt, die wieder geheiratet haben, wenn die erneute Ehe aufgelöst oder für nichtig erklärt ist und sie im Zeitpunkt der Wiederheirat Anspruch auf eine solche Rente hatten. Auf eine solche Witwenrente oder Witwerrente nach dem vorletzten Ehegatten werden für denselben Zeitraum bestehende Ansprüche auf Witwenrente oder Witwerrente, auf Versorgung, auf Unterhalt oder auf sonstige Rente nach dem letzten Ehegatten angerechnet, es sei denn, daß die Ansprüche nicht zu verwirklichen sind; dabei werden die Vorschriften über die Einkommensanrechnung auf Renten wegen Todes nicht berücksichtigt.
 
@@ -936,7 +1459,17 @@ Für die Dauer einer Heimpflege von mehr als einem Kalendermonat kann der Unfall
 
 1. bis zur Vollendung des 18. Lebensjahres,
 
-2. bis zur Vollendung des 27. Lebensjahres, wenn die Waisea)sich in Schulausbildung oder Berufsausbildung befindet oderb)sich in einer Übergangszeit von höchstens vier Kalendermonaten befindet, die zwischen zwei Ausbildungsabschnitten oder zwischen einem Ausbildungsabschnitt und der Ableistung des gesetzlichen Wehr- oder Zivildienstes oder der Ableistung eines freiwilligen Dienstes im Sinne des Buchstabens c liegt, oderc)einen freiwilligen Dienst im Sinne des § 32 Absatz 4 Satz 1 Nummer 2 Buchstabe d des Einkommensteuergesetzes leistet oderd)wegen körperlicher, geistiger oder seelischer Behinderung außerstande ist, sich selbst zu unterhalten. sich in Schulausbildung oder Berufsausbildung befindet oder sich in einer Übergangszeit von höchstens vier Kalendermonaten befindet, die zwischen zwei Ausbildungsabschnitten oder zwischen einem Ausbildungsabschnitt und der Ableistung des gesetzlichen Wehr- oder Zivildienstes oder der Ableistung eines freiwilligen Dienstes im Sinne des Buchstabens c liegt, oder einen freiwilligen Dienst im Sinne des § 32 Absatz 4 Satz 1 Nummer 2 Buchstabe d des Einkommensteuergesetzes leistet oder wegen körperlicher, geistiger oder seelischer Behinderung außerstande ist, sich selbst zu unterhalten.
+2. bis zur Vollendung des 27. Lebensjahres, wenn die Waise
+
+a) sich in Schulausbildung oder Berufsausbildung befindet oder
+
+b) sich in einer Übergangszeit von höchstens vier Kalendermonaten befindet, die zwischen zwei Ausbildungsabschnitten oder zwischen einem Ausbildungsabschnitt und der Ableistung des gesetzlichen Wehr- oder Zivildienstes oder der Ableistung eines freiwilligen Dienstes im Sinne des Buchstabens c liegt, oder
+
+c) einen freiwilligen Dienst im Sinne des § 32 Absatz 4 Satz 1 Nummer 2 Buchstabe d des Einkommensteuergesetzes leistet oder
+
+d) wegen körperlicher, geistiger oder seelischer Behinderung außerstande ist, sich selbst zu unterhalten.
+
+Eine Schulausbildung oder Berufsausbildung im Sinne des Satzes 1 liegt nur vor, wenn die Ausbildung einen tatsächlichen zeitlichen Aufwand von wöchentlich mehr als 20 Stunden erfordert. Der tatsächliche zeitliche Aufwand ist ohne Bedeutung für Zeiten, in denen das Ausbildungsverhältnis trotz einer Erkrankung fortbesteht und damit gerechnet werden kann, dass die Ausbildung fortgesetzt wird. Das gilt auch für die Dauer der Schutzfristen nach dem Mutterschutzgesetz.
 
 (4) In den Fällen des Absatzes 3 Nr. 2 Buchstabe a erhöht sich die maßgebende Altersgrenze bei Unterbrechung oder Verzögerung der Schulausbildung oder Berufsausbildung durch den gesetzlichen Wehrdienst, Zivildienst oder einen gleichgestellten Dienst um die Zeit dieser Dienstleistung, höchstens um einen der Dauer des gesetzlichen Grundwehrdienstes oder Zivildienstes entsprechenden Zeitraum. Die Ableistung eines Dienstes im Sinne von Absatz 3 Nr. 2 Buchstabe c ist kein gleichgestellter Dienst im Sinne von Satz 1.
 
@@ -986,6 +1519,8 @@ Für die Dauer einer Heimpflege von mehr als einem Kalendermonat kann der Unfall
 
 2. die Versicherten zur Zeit ihres Todes Anspruch auf eine Rente nach einer Minderung der Erwerbsfähigkeit von 50 vom Hundert oder mehr oder auf mehrere Renten hatten, deren Vomhundertsätze zusammen mindestens die Zahl 50 erreichen; soweit Renten abgefunden wurden, wird von dem Vomhundertsatz der abgefundenen Rente ausgegangen.
 
+§ 65 Abs. 6 gilt entsprechend.
+
 (2) Beim Zusammentreffen mehrerer Renten oder Abfindungen wird die Beihilfe nach dem höchsten Jahresarbeitsverdienst berechnet, der den Renten oder Abfindungen zugrunde lag. Die Beihilfe zahlt der Unfallversicherungsträger, der die danach berechnete Leistung erbracht hat, bei gleich hohen Jahresarbeitsverdiensten derjenige, der für den frühesten Versicherungsfall zuständig ist.
 
 (3) Für Vollwaisen, die bei Tod der Versicherten infolge eines Versicherungsfalls Anspruch auf Waisenrente hätten, gelten die Absätze 1 und 2 entsprechend, wenn sie zur Zeit des Todes der Versicherten mit ihnen in häuslicher Gemeinschaft gelebt haben und von ihnen überwiegend unterhalten worden sind. Sind mehrere Waisen vorhanden, wird die Waisenbeihilfe gleichmäßig verteilt.
@@ -1034,8 +1569,7 @@ Für die Dauer einer Heimpflege von mehr als einem Kalendermonat kann der Unfall
 
 Ist nach allgemeinen Erfahrungen unter Berücksichtigung der besonderen Verhältnisse des Einzelfalles zu erwarten, daß nur eine Rente in Form der vorläufigen Entschädigung zu zahlen ist, kann der Unfallversicherungsträger die Versicherten nach Abschluß der Heilbehandlung mit einer Gesamtvergütung in Höhe des voraussichtlichen Rentenaufwandes abfinden. Nach Ablauf des Zeitraumes, für den die Gesamtvergütung bestimmt war, wird auf Antrag Rente als vorläufige Entschädigung oder Rente auf unbestimmte Zeit gezahlt, wenn die Voraussetzungen hierfür vorliegen.
 
-### § 76 — Abfindung bei Minderung der Erwerbsfähigkeit unter
-40 vom Hundert
+### § 76 — Abfindung bei Minderung der Erwerbsfähigkeit unter 40 vom Hundert
 
 (1) Versicherte, die Anspruch auf eine Rente wegen einer Minderung der Erwerbsfähigkeit von weniger als 40 vom Hundert haben, können auf ihren Antrag mit einem dem Kapitalwert der Rente entsprechenden Betrag abgefunden werden. Versicherte, die Anspruch auf mehrere Renten aus der Unfallversicherung haben, deren Vomhundertsätze zusammen die Zahl 40 nicht erreichen, können auf ihren Antrag mit einem Betrag abgefunden werden, der dem Kapitalwert einer oder mehrerer dieser Renten entspricht. Die Bundesregierung bestimmt durch Rechtsverordnung mit Zustimmung des Bundesrates die Berechnung des Kapitalwertes.
 
@@ -1049,8 +1583,7 @@ Ist nach allgemeinen Erfahrungen unter Berücksichtigung der besonderen Verhält
 
 (2) Die Abfindungssumme wird auf die Rente angerechnet, soweit sie die Summe der Rentenbeträge übersteigt, die den Versicherten während des Abfindungszeitraumes zugestanden hätten. Die Anrechnung hat so zu erfolgen, daß den Versicherten monatlich mindestens die halbe Rente verbleibt.
 
-### § 78 — Abfindung bei Minderung der Erwerbsfähigkeit ab
-40 vom Hundert
+### § 78 — Abfindung bei Minderung der Erwerbsfähigkeit ab 40 vom Hundert
 
 (1) Versicherte, die Anspruch auf eine Rente wegen einer Minderung der Erwerbsfähigkeit von 40 vom Hundert oder mehr haben, können auf ihren Antrag durch einen Geldbetrag abgefunden werden. Das gleiche gilt für Versicherte, die Anspruch auf mehrere Renten haben, deren Vomhundertsätze zusammen die Zahl 40 erreichen oder übersteigen.
 
@@ -1118,11 +1651,13 @@ Bei Berufskrankheiten gilt für die Berechnung des Jahresarbeitsverdienstes als 
 
 1. für Versicherte, die im Zeitpunkt des Versicherungsfalls das sechste Lebensjahr nicht vollendet haben, 25 Prozent,
 
-2. für Versicherte, die im Zeitpunkt des Versicherungsfalls das sechste, aber nicht das 15. Lebensjahr vollendet haben, 331/3 Prozent,
+2. für Versicherte, die im Zeitpunkt des Versicherungsfalls das sechste, aber nicht das 15. Lebensjahr vollendet haben, 33¹/₃ Prozent,
 
 3. für Versicherte, die im Zeitpunkt des Versicherungsfalls das 15., aber noch nicht das 18. Lebensjahr vollendet haben, 40 Prozent,
 
 4. für Versicherte, die im Zeitpunkt des Versicherungsfalls das 25., aber noch nicht das 30. Lebensjahr vollendet haben, 75 Prozent
+
+der im Zeitpunkt des Versicherungsfalls maßgebenden Bezugsgröße.
 
 (1b) Die Absätze 1 und 1a finden keine Anwendung auf Versicherte nach § 3 Absatz 1 Nummer 3.
 
@@ -1206,11 +1741,15 @@ Beginnt die vom Jahresarbeitsverdienst abhängige Geldleistung nach dem 30. Juni
 
 3. regelmäßig wie landwirtschaftliche Unternehmer selbständig Tätigen,
 
+beträgt für Versicherungsfälle, die im Jahre 1996 oder früher eingetreten sind, 19 115 Deutsche Mark. Für Versicherungsfälle, die im Jahre 1997 oder später eintreten, wird der in Satz 1 genannte Betrag, erstmalig zum 1. Juli 1997, entsprechend § 95 angepaßt; § 215 Abs. 5 findet keine Anwendung. Die landwirtschaftliche Berufsgenossenschaft unterrichtet die landwirtschaftlichen Unternehmer über den jeweils geltenden Jahresarbeitsverdienst.
+
 (2) Solange die in Absatz 1 genannten Personen Anspruch auf eine Rente auf unbestimmte Zeit nach einer Minderung der Erwerbsfähigkeit von 50 vom Hundert oder mehr haben, erhöhen sich die in Absatz 1 genannten Beträge um
 
 1. 25 vom Hundert bei einer Minderung der Erwerbsfähigkeit von weniger als 75 vom Hundert,
 
 2. 50 vom Hundert bei einer Minderung der Erwerbsfähigkeit von 75 vom Hundert und mehr.
+
+Haben Versicherte Anspruch auf mehrere Renten auf unbestimmte Zeit, deren Vomhundertsätze zusammen wenigstens die Zahl 50 erreichen und für die ein Jahresarbeitsverdienst nach dieser Vorschrift festzusetzen ist, bestimmt sich der Jahresarbeitsverdienst nach dem Betrag, der sich aus Satz 1 für die Summe der Vomhundertsätze der Minderung der Erwerbsfähigkeit ergibt.
 
 (3) Für die im landwirtschaftlichen Unternehmen nicht nur vorübergehend mitarbeitenden Familienangehörigen im Sinne des § 2 Abs. 1 Nr. 5 Buchstabe b gilt der Mindestjahresarbeitsverdienst als Jahresarbeitsverdienst. Hatte der mitarbeitende Familienangehörige im Zeitpunkt des Versicherungsfalls das 15. Lebensjahr noch nicht vollendet, gilt die Vorschrift über den Jahresarbeitsverdienst für Kinder entsprechend. Der Jahresarbeitsverdienst wird mit Vollendung des 15. und 18. Lebensjahres entsprechend der Regelung über den Mindestjahresarbeitsverdienst neu festgesetzt.
 
@@ -1226,6 +1765,18 @@ Beginnt die vom Jahresarbeitsverdienst abhängige Geldleistung nach dem 30. Juni
 
 3. 35 vom Hundert für die übrigen Versicherten.
 
+Für Versicherte, die im Zeitpunkt des Versicherungsfalls das 65. Lebensjahr noch nicht vollendet haben und die Anspruch auf
+
+1. vorzeitige Altersrente oder Rente wegen voller Erwerbsminderung aus der Alterssicherung der Landwirte,
+
+2. Witwen- oder Witwerrente aus der Alterssicherung der Landwirte wegen Erwerbsminderung,
+
+3. Überbrückungsgeld aus der Alterssicherung der Landwirte oder
+
+4. Produktionsaufgaberente nach dem Gesetz zur Förderung der Einstellung der landwirtschaftlichen Erwerbstätigkeit
+
+haben, ist Satz 1 entsprechend anzuwenden; die Verringerung beträgt 35 vom Hundert.
+
 (7) Soweit Geldleistungen nach dem Jahresarbeitsverdienst im Sinne des Absatzes 1 berechnet werden, ist der nach Absatz 1 Satz 1 und 2 am 31. Dezember 2001 geltende, in Euro umzurechnende Jahresarbeitsverdienst auf zwei Dezimalstellen aufzurunden. Absatz 1 Satz 2 gilt entsprechend.
 
 ## Vierter Abschnitt: Mehrleistungen
@@ -1240,11 +1791,15 @@ Beginnt die vom Jahresarbeitsverdienst abhängige Geldleistung nach dem 30. Juni
 
 3. Personen, die nach § 2 Abs. 1 Nr. 1 oder § 2 Absatz 3 Satz 1 Nummer 3 Buchstabe a versichert sind, wenn diese an einer besonderen Auslandsverwendung im Sinne des § 31a des Beamtenversorgungsgesetzes oder des § 87 des Soldatenversorgungsgesetzes teilnehmen, sowie Personen, die nach § 2 Absatz 3 Satz 1 Nummer 3 Buchstabe c versichert sind.
 
+Dabei können die Art der versicherten Tätigkeit, insbesondere ihre Gefährlichkeit, sowie Art und Schwere des Gesundheitsschadens berücksichtigt werden.
+
 (2) Die Mehrleistungen zu Renten dürfen zusammen mit
 
 1. Renten an Versicherte ohne die Zulage für Schwerverletzte 85 vom Hundert,
 
 2. Renten an Hinterbliebene 80 vom Hundert
+
+des Höchstjahresarbeitsverdienstes nicht überschreiten.
 
 (2a) Für die in Absatz 1 Satz 1 Nummer 3 genannten Personen kann die Satzung die Höhe des Jahresarbeitsverdienstes bis zur Höhe des Eineinhalbfachen des Jahresarbeitsverdienstes bestimmen, der nach dem Dritten Abschnitt des Dritten Kapitels maßgebend ist. Absatz 2 ist in diesen Fällen nicht anzuwenden.
 
@@ -1332,8 +1887,7 @@ In den Fällen des § 36a Abs. 1 Satz 1 Nr. 2 des Vierten Buches wird die Entsch
 
 (2) Der Versicherte ist berechtigt, an der Untersuchung eines Versicherungsfalls, die am Arbeitsplatz oder am Unfallort durchgeführt wird, teilzunehmen. Hinterbliebene, die aufgrund des Versicherungsfalls Ansprüche haben können, können an der Untersuchung teilnehmen, wenn sie dies verlangen.
 
-## Erster Abschnitt: Beschränkung der Haftung gegenüber Versicherten,
-ihren Angehörigen und Hinterbliebenen
+## Erster Abschnitt: Beschränkung der Haftung gegenüber Versicherten, ihren Angehörigen und Hinterbliebenen
 
 ### § 104 — Beschränkung der Haftung der Unternehmer
 
@@ -1343,8 +1897,7 @@ ihren Angehörigen und Hinterbliebenen
 
 (3) Die nach Absatz 1 oder 2 verbleibenden Ersatzansprüche vermindern sich um die Leistungen, die Berechtigte nach Gesetz oder Satzung infolge des Versicherungsfalls erhalten.
 
-### § 105 — Beschränkung der Haftung anderer im Betrieb tätiger
-Personen
+### § 105 — Beschränkung der Haftung anderer im Betrieb tätiger Personen
 
 (1) Personen, die durch eine betriebliche Tätigkeit einen Versicherungsfall von Versicherten desselben Betriebs verursachen, sind diesen sowie deren Angehörigen und Hinterbliebenen nach anderen gesetzlichen Vorschriften zum Ersatz des Personenschadens nur verpflichtet, wenn sie den Versicherungsfall vorsätzlich oder auf einem nach § 8 Abs. 2 Nr. 1 bis 4 versicherten Weg herbeigeführt haben. Satz 1 gilt entsprechend bei der Schädigung von Personen, die für denselben Betrieb tätig und nach § 4 Abs. 1 Nr. 1 versicherungsfrei sind. § 104 Abs. 1 Satz 2, Abs. 2 und 3 gilt entsprechend.
 
@@ -1384,8 +1937,7 @@ Personen
 
 (2) Das Gericht hat sein Verfahren auszusetzen, bis eine Entscheidung nach Absatz 1 ergangen ist. Falls ein solches Verfahren noch nicht eingeleitet ist, bestimmt das Gericht dafür eine Frist, nach deren Ablauf die Aufnahme des ausgesetzten Verfahrens zulässig ist.
 
-### § 109 — Feststellungsberechtigung von in der Haftung beschränkten
-Personen
+### § 109 — Feststellungsberechtigung von in der Haftung beschränkten Personen
 
 Personen, deren Haftung nach den §§ 104 bis 107 beschränkt ist und gegen die Versicherte, ihre Angehörigen und Hinterbliebene Schadenersatzforderungen erheben, können statt der Berechtigten die Feststellungen nach § 108 beantragen oder das entsprechende Verfahren nach dem Sozialgerichtsgesetz betreiben. Der Ablauf von Fristen, die ohne ihr Verschulden verstrichen sind, wirkt nicht gegen sie; dies gilt nicht, soweit diese Personen das Verfahren selbst betreiben.
 
@@ -1430,6 +1982,8 @@ Für die Verjährung der Ansprüche nach den §§ 110 und 111 gelten die §§ 19
 6. die Feuerwehr-Unfallkassen,
 
 7. die gemeinsamen Unfallkassen für den Landes- und den kommunalen Bereich.
+
+Die landwirtschaftliche Berufsgenossenschaft nimmt in der landwirtschaftlichen Unfallversicherung Verbandsaufgaben wahr.
 
 (2) Soweit dieses Gesetz die Unfallversicherungsträger ermächtigt, Satzungen zu erlassen, bedürfen diese der Genehmigung der Aufsichtsbehörde. Ergibt sich nachträglich, daß eine Satzung nicht hätte genehmigt werden dürfen, kann die Aufsichtsbehörde anordnen, daß der Unfallversicherungsträger innerhalb einer bestimmten Frist die erforderliche Änderung vornimmt. Kommt der Unfallversicherungsträger der Anordnung nicht innerhalb dieser Frist nach, kann die Aufsichtsbehörde die erforderliche Änderung anstelle des Unfallversicherungsträgers selbst vornehmen.
 
@@ -1511,7 +2065,13 @@ Soweit durch Rechtsvorschriften des Bundes oder der Länder nicht etwas anderes 
 
 4. für die aus dem Sondervermögen der Deutschen Bundespost hervorgegangenen Aktiengesellschaften,
 
-5. für die Unternehmen, die a)aus den Unternehmen im Sinne der Nummer 4 ausgegliedert worden sind und von diesen überwiegend beherrscht werden oderb)aus den Unternehmen im Sinne des Buchstabens a ausgegliedert worden sind und von diesen überwiegend beherrscht werdenund unmittelbar und überwiegend Post-, Postbank- oder Telekommunikationsaufgaben erfüllen oder diesen Zwecken wie Hilfsunternehmen dienen, aus den Unternehmen im Sinne der Nummer 4 ausgegliedert worden sind und von diesen überwiegend beherrscht werden oder aus den Unternehmen im Sinne des Buchstabens a ausgegliedert worden sind und von diesen überwiegend beherrscht werden
+5. für die Unternehmen, die
+
+a) aus den Unternehmen im Sinne der Nummer 4 ausgegliedert worden sind und von diesen überwiegend beherrscht werden oder
+
+b) aus den Unternehmen im Sinne des Buchstabens a ausgegliedert worden sind und von diesen überwiegend beherrscht werden
+
+und unmittelbar und überwiegend Post-, Postbank- oder Telekommunikationsaufgaben erfüllen oder diesen Zwecken wie Hilfsunternehmen dienen,
 
 6. für die betrieblichen Sozialeinrichtungen und in den durch Satzung anerkannten Selbsthilfeeinrichtungen der Bundesanstalt für Post und Telekommunikation Deutsche Bundespost,
 
@@ -1519,15 +2079,27 @@ Soweit durch Rechtsvorschriften des Bundes oder der Länder nicht etwas anderes 
 
 8. für die Museumsstiftung Post und Telekommunikation.
 
+§ 125 Absatz 4 gilt entsprechend. Über die Übernahme von Unternehmen nach Satz 1 Nummer 3 bis 8 und den Widerruf entscheidet das Bundesministerium der Finanzen.
+
 (3) Seefahrt im Sinne dieses Buches ist
 
-1. die Fahrt außerhalb dera)Festland- und Inselküstenlinie bei mittlerem Hochwasser,b)seewärtigen Begrenzung der Binnenwasserstraßen,c)Verbindungslinie der Molenköpfe bei an der Küste gelegenen Häfen,d)Verbindungslinie der äußeren Uferausläufe bei Mündungen von Flüssen, die keine Binnenwasserstraßen sind, Festland- und Inselküstenlinie bei mittlerem Hochwasser, seewärtigen Begrenzung der Binnenwasserstraßen, Verbindungslinie der Molenköpfe bei an der Küste gelegenen Häfen, Verbindungslinie der äußeren Uferausläufe bei Mündungen von Flüssen, die keine Binnenwasserstraßen sind,
+1. die Fahrt außerhalb der
+
+a) Festland- und Inselküstenlinie bei mittlerem Hochwasser,
+
+b) seewärtigen Begrenzung der Binnenwasserstraßen,
+
+c) Verbindungslinie der Molenköpfe bei an der Küste gelegenen Häfen,
+
+d) Verbindungslinie der äußeren Uferausläufe bei Mündungen von Flüssen, die keine Binnenwasserstraßen sind,
 
 2. die Fahrt auf Buchten, Haffen und Watten der See,
 
 3. für die Fischerei auch die Fahrt auf anderen Gewässern, die mit der See verbunden sind, bis zu der durch die Seeschiffahrtstraßen-Ordnung in der Fassung der Bekanntmachung vom 15. April 1987 (BGBl. I S. 1266), zuletzt geändert durch Artikel 3 der Verordnung vom 7. Dezember 1994 (BGBl. I S. 3744), bestimmten inneren Grenze,
 
 4. das Fischen ohne Fahrzeug auf den in den Nummern 1 bis 3 genannten Gewässern.
+
+Die Fahrt von Binnenschiffen mit einer technischen Zulassung für die Zone 1 oder 2 der Binnenschiffs-Untersuchungsordnung vom 17. März 1988 (BGBl. I S. 238), zuletzt geändert durch Artikel 10 Abs. 1 der Verordnung vom 19. Dezember 1994 (BGBl. II S. 3822), binnenwärts der Grenzen nach Anlage 8 zu § 1 Abs. 1 der Schiffssicherheitsverordnung in der Fassung der Bekanntmachung vom 21. Oktober 1994 (BGBl. I S. 3281) gilt nicht als Seefahrt im Sinne des Satzes 1. Bei Inkrafttreten dieses Gesetzes bestehende Zuständigkeiten für Unternehmen der gewerblichen Schiffahrt bleiben unberührt.
 
 ### § 122 — Sachliche und örtliche Zuständigkeit
 
@@ -1563,6 +2135,8 @@ Soweit durch Rechtsvorschriften des Bundes oder der Länder nicht etwas anderes 
 
 2. andere Kleingärten im Sinne des Bundeskleingartengesetzes vom 28. Februar 1983 (BGBl. I S. 210), zuletzt geändert durch Artikel 5 des Gesetzes vom 21. September 1994 (BGBl. I S. 2538),
 
+es sei denn, sie werden regelmäßig oder in erheblichem Umfang mit besonderen Arbeitskräften bewirtschaftet oder ihre Erzeugnisse dienen nicht hauptsächlich dem eigenen Haushalt.
+
 (3) Das Bundesministerium für Arbeit und Soziales kann im Einvernehmen mit dem Bundesministerium für Ernährung und Landwirtschaft durch Rechtsverordnung mit Zustimmung des Bundesrates bestimmen, daß auch andere als die in Absatz 1 genannten Unternehmen als landwirtschaftliche Unternehmen gelten, wenn diese überwiegend der Land- und Forstwirtschaft dienen.
 
 (4) Unternehmen, die aufgrund von Allgemeinen Entscheidungen des Reichsversicherungsamtes beim Inkrafttreten dieses Buches einer landwirtschaftlichen Berufsgenossenschaft angehören, gelten als landwirtschaftliche Unternehmen. Das Bundesministerium für Arbeit und Soziales kann im Einvernehmen mit dem Bundesministerium für Ernährung und Landwirtschaft diese Unternehmen in einer Rechtsverordnung mit Zustimmung des Bundesrates zusammenfassen. Dabei können die Zuständigkeiten auch abweichend von den Entscheidungen des Reichsversicherungsamtes bestimmt werden, soweit dies erforderlich ist, um zusammengehörige Unternehmensarten einheitlich der landwirtschaftlichen Berufsgenossenschaft oder den gewerblichen Berufsgenossenschaften zuzuweisen.
@@ -1577,8 +2151,7 @@ Zum landwirtschaftlichen Unternehmen gehören
 
 3. Arbeiten, die Unternehmer aufgrund einer öffentlich-rechtlichen Verpflichtung als landwirtschaftliche Unternehmer zu leisten haben.
 
-## Dritter Unterabschnitt: Zuständigkeit der Unfallversicherungsträger der
-öffentlichen Hand
+## Dritter Unterabschnitt: Zuständigkeit der Unfallversicherungsträger der öffentlichen Hand
 
 ### § 125 — Zuständigkeit der Unfallversicherung Bund und Bahn
 
@@ -1594,7 +2167,11 @@ Zum landwirtschaftlichen Unternehmen gehören
 
 5. für die in den Gemeinschaften des Deutschen Roten Kreuzes ehrenamtlich Tätigen sowie für sonstige beim Deutschen Roten Kreuz mit Ausnahme der Unternehmen des Gesundheitswesens und der Wohlfahrtspflege Tätige,
 
-6. für Personen, die a)nach § 2 Absatz 3 Satz 1 Nummer 2 Buchstabe a versichert sind,b)nach § 2 Absatz 3 Satz 1 Nummer 2 Buchstabe b versichert sind, nach § 2 Absatz 3 Satz 1 Nummer 2 Buchstabe a versichert sind, nach § 2 Absatz 3 Satz 1 Nummer 2 Buchstabe b versichert sind,
+6. für Personen, die
+
+a) nach § 2 Absatz 3 Satz 1 Nummer 2 Buchstabe a versichert sind,
+
+b) nach § 2 Absatz 3 Satz 1 Nummer 2 Buchstabe b versichert sind,
 
 7. für Personen, die nach § 2 Absatz 3 Satz 1 Nummer 1 versichert sind, wenn es sich um eine Vertretung des Bundes handelt,
 
@@ -1608,7 +2185,13 @@ Zum landwirtschaftlichen Unternehmen gehören
 
 2. für die Deutsche Bahn AG und für die aus der Gesellschaft gemäß § 2 Absatz 1 des Deutsche Bahn Gründungsgesetzes vom 27. Dezember 1993 (BGBl. I S. 2378, 2386) ausgegliederten Aktiengesellschaften,
 
-3. für die Unternehmen, a)die gemäß § 3 Absatz 3 des Deutsche Bahn Gründungsgesetzes aus den Unternehmen im Sinne der Nummer 2 ausgegliedert worden sind,b)die von den in Nummer 2 genannten Unternehmen überwiegend beherrscht werden undc)die unmittelbar und überwiegend Eisenbahnverkehrsleistungen erbringen oder Eisenbahninfrastruktur betreiben oder diesen Zwecken wie Hilfsunternehmen dienen, die gemäß § 3 Absatz 3 des Deutsche Bahn Gründungsgesetzes aus den Unternehmen im Sinne der Nummer 2 ausgegliedert worden sind, die von den in Nummer 2 genannten Unternehmen überwiegend beherrscht werden und die unmittelbar und überwiegend Eisenbahnverkehrsleistungen erbringen oder Eisenbahninfrastruktur betreiben oder diesen Zwecken wie Hilfsunternehmen dienen,
+3. für die Unternehmen,
+
+a) die gemäß § 3 Absatz 3 des Deutsche Bahn Gründungsgesetzes aus den Unternehmen im Sinne der Nummer 2 ausgegliedert worden sind,
+
+b) die von den in Nummer 2 genannten Unternehmen überwiegend beherrscht werden und
+
+c) die unmittelbar und überwiegend Eisenbahnverkehrsleistungen erbringen oder Eisenbahninfrastruktur betreiben oder diesen Zwecken wie Hilfsunternehmen dienen,
 
 4. für die Bahnversicherungsträger und die in der Anlage zu § 15 Absatz 2 des Bundeseisenbahnneugliederungsgesetzes vom 27. Dezember 1993 (BGBl. I S. 2378; 1994 I S. 2439) aufgeführten betrieblichen Sozialeinrichtungen und der Selbsthilfeeinrichtungen mit Ausnahme der in der Anlage unter B Nummer 6 genannten Einrichtungen sowie für die der Krankenversorgung der Bundesbahnbeamten dienenden Einrichtungen,
 
@@ -1628,7 +2211,11 @@ Zum landwirtschaftlichen Unternehmen gehören
 
 1. für die Unternehmen des Landes,
 
-1a. für Unternehmen, die in selbständiger Rechtsform betrieben werden und an denen das Land a)bei Kapitalgesellschaften unmittelbar oder mittelbar die Mehrheit der Kapitalanteile auf sich vereint oderb)bei sonstigen Unternehmen die Stimmenmehrheit in dem Organ, dem die Verwaltung und Führung des Unternehmens obliegt, auf sich vereint, bei Kapitalgesellschaften unmittelbar oder mittelbar die Mehrheit der Kapitalanteile auf sich vereint oder bei sonstigen Unternehmen die Stimmenmehrheit in dem Organ, dem die Verwaltung und Führung des Unternehmens obliegt, auf sich vereint,
+1a. für Unternehmen, die in selbständiger Rechtsform betrieben werden und an denen das Land
+
+a) bei Kapitalgesellschaften unmittelbar oder mittelbar die Mehrheit der Kapitalanteile auf sich vereint oder
+
+b) bei sonstigen Unternehmen die Stimmenmehrheit in dem Organ, dem die Verwaltung und Führung des Unternehmens obliegt, auf sich vereint,
 
 2. für Kinder in Tageseinrichtungen von Trägern der freien Jugendhilfe und in anderen privaten, als gemeinnützig im Sinne des Steuerrechts anerkannten Tageseinrichtungen, sowie für Kinder, die durch geeignete Tagespflegepersonen im Sinne von § 23 des Achten Buches betreut werden,
 
@@ -1668,7 +2255,11 @@ Zum landwirtschaftlichen Unternehmen gehören
 
 1. für die Unternehmen der Gemeinden und Gemeindeverbände,
 
-1a. für Unternehmen, die in selbständiger Rechtsform betrieben werden und an denen Gemeinden oder Gemeindeverbände a)bei Kapitalgesellschaften unmittelbar oder mittelbar die Mehrheit der Kapitalanteile auf sich vereinen oderb)bei sonstigen Unternehmen die Stimmenmehrheit in dem Organ, dem die Verwaltung und Führung des Unternehmens obliegt, auf sich vereinen, bei Kapitalgesellschaften unmittelbar oder mittelbar die Mehrheit der Kapitalanteile auf sich vereinen oder bei sonstigen Unternehmen die Stimmenmehrheit in dem Organ, dem die Verwaltung und Führung des Unternehmens obliegt, auf sich vereinen,
+1a. für Unternehmen, die in selbständiger Rechtsform betrieben werden und an denen Gemeinden oder Gemeindeverbände
+
+a) bei Kapitalgesellschaften unmittelbar oder mittelbar die Mehrheit der Kapitalanteile auf sich vereinen oder
+
+b) bei sonstigen Unternehmen die Stimmenmehrheit in dem Organ, dem die Verwaltung und Führung des Unternehmens obliegt, auf sich vereinen,
 
 2. für Haushalte,
 
@@ -1693,6 +2284,8 @@ Zum landwirtschaftlichen Unternehmen gehören
 2. Elektrizitäts-, Gas- und Wasserwerke sowie
 
 3. Unternehmen, die Seefahrt betreiben.
+
+Absatz 1 Nummer 1 und 1a gilt nicht für landwirtschaftliche Unternehmen der in § 123 Absatz 1 Nummer 1, 4 und 5 genannten Art.
 
 > (+++ § 129 Abs. 1 Nr. 1a: Zur Anwendung vgl. § 218d F 2008-10-30 +++)
 
@@ -1864,11 +2457,13 @@ Die Unternehmer haben die in ihren Unternehmen tätigen Versicherten darüber zu
 
 ### § 139a — Deutsche Verbindungsstelle Unfallversicherung – Ausland
 
-(1) Die Deutsche Gesetzliche Unfallversicherung
+(1) Die Deutsche Gesetzliche Unfallversicherung e. V. nimmt die Aufgaben
 
 1. der Deutschen Verbindungsstelle Unfallversicherung – Ausland (Verbindungsstelle) auf der Grundlage des über- und zwischenstaatlichen Rechts sowie
 
 2. des Trägers des Wohn- und Aufenthaltsorts aufgrund überstaatlichen Rechts für den Bereich der Unfallversicherung
+
+wahr.
 
 (2) Zu den Aufgaben nach Absatz 1 gehören insbesondere
 
@@ -1938,6 +2533,20 @@ Widerspricht ein Dienstvertrag der Dienstordnung, ist er insoweit nichtig. Dies 
 
 ### § 147a — Dienstbezüge der Geschäftsführer der gewerblichen Berufsgenossenschaften und der Sozialversicherung für Landwirtschaft, Forsten und Gartenbau
 
+(1) Die Dienstbezüge im Dienstordnungsverhältnis oder die vertraglich zu vereinbarende Vergütung der Geschäftsführerinnen oder der Geschäftsführer oder der Vorsitzenden der Geschäftsführung der gewerblichen Berufsgenossenschaften dürfen die Dienstbezüge der folgenden Besoldungsgruppen nicht übersteigen:
+
+| Gewerbliche Berufsgenossenschaft | Höchstgrenze |  |
+| --- | --- | --- |
+| 1. | Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation | Besoldungsgruppe B 6 |
+| 2. | Berufsgenossenschaft Energie Textil Elektro Medienerzeugnisse | Besoldungsgruppe B 7 |
+| 3. | Berufsgenossenschaft Handel und Warendistribution | Besoldungsgruppe B 7 |
+| 4. | Berufsgenossenschaft Nahrungsmittel und Gastgewerbe | Besoldungsgruppe B 7 |
+| 5. | Berufsgenossenschaft Rohstoffe und chemische Industrie | Besoldungsgruppe B 7 |
+| 6. | Berufsgenossenschaft für Gesundheitsdienst und Wohlfahrtspflege | Besoldungsgruppe B 8 |
+| 7. | Berufsgenossenschaft der Bauwirtschaft | Besoldungsgruppe B 8 |
+| 8. | Berufsgenossenschaft Holz und Metall | Besoldungsgruppe B 8 |
+| 9. | Verwaltungs-Berufsgenossenschaft | Besoldungsgruppe B 8 |
+
 (2) Für die Geschäftsführerin oder den Geschäftsführer oder die Vorsitzende oder den Vorsitzenden der Geschäftsführung der Sozialversicherung für Landwirtschaft, Forsten und Gartenbau ist die Besoldungsgruppe B 7 die Besoldungshöchstgrenze.
 
 (3) Die stellvertretende Geschäftsführerin oder der stellvertretende Geschäftsführer, die Mitglieder einer Geschäftsführung sowie die leitende technische Aufsichtsperson sind jeweils mindestens eine Besoldungsgruppe niedriger einzustufen als die Geschäftsführerin oder der Geschäftsführer oder die Vorsitzende oder der Vorsitzende einer Geschäftsführung.
@@ -1974,12 +2583,13 @@ Widerspricht ein Dienstvertrag der Dienstordnung, ist er insoweit nichtig. Dies 
 
 2. die Reeder, soweit beim Betrieb von Seeschiffen andere Unternehmer sind oder auf Seeschiffen durch andere ein Unternehmen betrieben wird.
 
+Die in Satz 1 Nr. 1 und 2 Genannten sowie die in § 130 Abs. 2 Satz 1 und Abs. 3 genannten Bevollmächtigten haften mit den Unternehmern als Gesamtschuldner.
+
 (3) Für die Beitragshaftung bei der Arbeitnehmerüberlassung gilt § 28e Abs. 2 und 4 des Vierten Buches, für die Beitragshaftung bei der Ausführung eines Dienst- oder Werkvertrages im Baugewerbe gilt § 28e Absatz 3a bis 3f des Vierten Buches und für die Beitragshaftung bei der Ausführung eines Dienst- oder Werkvertrages durch Unternehmer im Speditions-, Transport- und damit verbundenen Logistikgewerbe, die im Bereich der Kurier-, Express- und Paketdienste tätig sind und im Auftrag eines anderen Unternehmers adressierte Pakete befördern, gilt § 28e Absatz 3g des Vierten Buches entsprechend. Der Nachunternehmer oder der von diesem beauftragte Verleiher hat für den Nachweis nach § 28e Absatz 3f des Vierten Buches eine qualifizierte Unbedenklichkeitsbescheinigung des zuständigen Unfallversicherungsträgers vorzulegen; diese enthält insbesondere Angaben über die bei dem Unfallversicherungsträger eingetragenen Unternehmensteile und diesen zugehörigen Lohnsummen des Nachunternehmers oder des von diesem beauftragten Verleihers sowie die ordnungsgemäße Zahlung der Beiträge.
 
 (4) Bei einem Wechsel der Person des Unternehmers sind der bisherige Unternehmer und sein Nachfolger bis zum Ablauf des Kalenderjahres, in dem der Wechsel angezeigt wurde, zur Zahlung der Beiträge und damit zusammenhängender Leistungen als Gesamtschuldner verpflichtet.
 
-### § 151 — Beitragserhebung bei überbetrieblichen arbeitsmedizinischen
-und sicherheitstechnischen Diensten
+### § 151 — Beitragserhebung bei überbetrieblichen arbeitsmedizinischen und sicherheitstechnischen Diensten
 
 Die Mittel für die Einrichtungen nach § 24 werden von den Unternehmern aufgebracht, die diesen Einrichtungen angeschlossen sind. Die Satzung bestimmt das Nähere über den Maßstab, nach dem die Mittel aufzubringen sind, und über die Fälligkeit.
 
@@ -2015,8 +2625,7 @@ Die Mittel für die Einrichtungen nach § 24 werden von den Unternehmern aufgebr
 
 Die Satzung kann bestimmen, daß die Beiträge nicht nach Arbeitsentgelten, sondern nach der Zahl der Versicherten unter Berücksichtigung der Gefährdungsrisiken berechnet werden. Grundlage für die Ermittlung der Gefährdungsrisiken sind die Leistungsaufwendungen. § 157 Abs. 5 und § 158 Abs. 2 gelten entsprechend.
 
-### § 156 — Beiträge nach einem auf Arbeitsstunden aufgeteilten
-Arbeitsentgelt
+### § 156 — Beiträge nach einem auf Arbeitsstunden aufgeteilten Arbeitsentgelt
 
 Die Satzung kann bestimmen, daß das für die Berechnung der Beiträge maßgebende Arbeitsentgelt nach der Zahl der geleisteten Arbeitsstunden oder den für die jeweiligen Arbeiten nach allgemeinen Erfahrungswerten durchschnittlich aufzuwendenden Arbeitsstunden berechnet wird; als Entgelt für die Arbeitsstunde kann höchstens der 2.100. Teil der Bezugsgröße bestimmt werden.
 
@@ -2112,6 +2721,8 @@ Die Satzung kann bestimmen, daß ein einheitlicher Mindestbeitrag erhoben wird.
 
 2. wenn der Unfallversicherungsträger das Ende seiner Zuständigkeit für das Unternehmen durch einen Bescheid nach § 136 Absatz 1 festgestellt hat.
 
+Unternehmer, bei denen keine Prüfung nach § 28p des Vierten Buches durchzuführen ist, prüfen die Unfallversicherungsträger; hierfür bestimmen sie die Prüfungsabstände. Die Unfallversicherungsträger können die Prüfung nach Absatz 1 selbst durchführen, wenn Anhaltspunkte vorliegen, dass der Unternehmer Arbeitsentgelte nicht oder nicht zur richtigen Gefahrklasse gemeldet hat. Der für die Prüfung zuständige Rentenversicherungsträger ist über den Beginn und über das Ergebnis der Prüfung zu informieren.
+
 (3) Das Nähere über die Größe der Stichprobe nach Absatz 2 Satz 2 sowie über Art, Umfang und Zeitpunkt der Übermittlung der Angaben über die von der Prüfung ausgenommenen Unternehmen regeln die Deutsche Gesetzliche Unfallversicherung e. V. und die Deutsche Rentenversicherung Bund in einer Vereinbarung. Die Träger der Rentenversicherung erhalten für die Beitragsüberwachung von den Trägern der Unfallversicherung eine pauschale Vergütung, mit der alle dadurch entstehenden Kosten abgegolten werden. Die Höhe wird regelmäßig durch Vereinbarung zwischen der Deutschen Gesetzlichen Unfallversicherung e. V. und der Deutschen Rentenversicherung Bund festgesetzt. Die Deutsche Gesetzliche Unfallversicherung e. V. prüft bei den Trägern der Rentenversicherung deren Aufgabenerfüllung nach Absatz 2 Satz 1.
 
 ### § 167 — Beitragsberechnung
@@ -2134,6 +2745,8 @@ Die Satzung kann bestimmen, daß ein einheitlicher Mindestbeitrag erhoben wird.
 
 3. (weggefallen)
 
+Wird der Beitragsbescheid aufgrund der Feststellungen einer Prüfung nach § 166 Abs. 2 aufgehoben, bedarf es nicht einer Anhörung durch den Unfallversicherungsträger nach § 24 des Zehnten Buches, soweit die für die Aufhebung erheblichen Tatsachen in der Prüfung festgestellt worden sind und der Arbeitgeber Gelegenheit hatte, gegenüber dem Rentenversicherungsträger hierzu Stellung zu nehmen.
+
 (2a) Enthält eine Meldung nach § 99 des Vierten Buches unrichtige Angaben, unterbleibt eine Aufhebung des Beitragsbescheides nach § 44 des Zehnten Buches zugunsten des Unternehmers, solange die fehlerhaften Meldungen nicht durch den Unternehmer korrigiert worden sind.
 
 (3) Die Satzung kann bestimmen, daß die Unternehmer ihren Beitrag selbst zu errechnen haben; sie regelt das Verfahren sowie die Fälligkeit des Beitrages.
@@ -2147,6 +2760,8 @@ Ein Säumniszuschlag nach § 24 Absatz 1 Satz 1 des Vierten Buches ist nicht zu 
 1. dieser einen Betrag von 5 Euro unterschreitet oder
 
 2. ein Säumnis bis zu drei Tagen vorliegt.
+
+Dies gilt nicht für die landwirtschaftliche Unfallversicherung.
 
 ### § 170 — Beitragszahlung an einen anderen Unfallversicherungsträger
 
@@ -2268,6 +2883,8 @@ Die gewerblichen Berufsgenossenschaften tragen ihre Rentenlasten nach Maßgabe d
 
 3. die Tarifstelle mindestens zwölf Kalenderjahre unverändert bestanden hat.
 
+Wird die Tarifstelle aufgelöst, findet Satz 1 weiterhin Anwendung, wenn die Voraussetzungen der Nummern 1 und 2 im Übrigen vorliegen.
+
 (2) Der von den Berufsgenossenschaften nach § 178 Abs. 2 und 3 gemeinsam zu tragende Betrag umfasst über die Rentenlasten hinaus auch die einer Tarifstelle zuzuordnenden Rehabilitationslasten für Arbeitsunfälle und Berufskrankheiten, wenn
 
 1. die Gesamtrentenlast der Tarifstelle mindestens 2 Prozent der Gesamtrentenlast aller Berufsgenossenschaften beträgt,
@@ -2275,6 +2892,8 @@ Die gewerblichen Berufsgenossenschaften tragen ihre Rentenlasten nach Maßgabe d
 2. die Entschädigungslast der Tarifstelle mindestens 75 Prozent der ihr zuzuordnenden Entgeltsumme beträgt und
 
 3. die Tarifstelle mindestens zwölf Kalenderjahre unverändert bestanden hat;
+
+dies gilt bis zum Ausgleichsjahr 2031 auch für die der Tarifstelle zuzuordnenden anteiligen Verwaltungs- und Verfahrenskosten. Wird die Tarifstelle aufgelöst, findet Satz 1 weiterhin Anwendung, wenn die Voraussetzungen der Nummern 1 und 2 im Übrigen vorliegen. Rehabilitationslasten nach Satz 1 sind die Aufwendungen der Berufsgenossenschaft für Leistungen nach dem Ersten Abschnitt des Dritten Kapitels einschließlich der Leistungen nach dem Neunten Buch. Entschädigungslast nach Satz 1 Nr. 2 sind die Aufwendungen für Rehabilitation nach Satz 3 und für Renten, Sterbegeld, Beihilfen und Abfindungen. Die anteiligen Verwaltungs- und Verfahrenskosten nach Satz 1 sind entsprechend dem Verhältnis der Entschädigungslast der Tarifstelle zur Entschädigungslast aller Tarifstellen der Berufsgenossenschaft zu ermitteln. Ergibt sich aus dem Verhältnis der Entschädigungslast der Tarifstelle zur Entschädigungslast aller gewerblichen Berufsgenossenschaften ein geringerer Verwaltungskostenbetrag, ist stattdessen dieser zugrunde zu legen. Er wird den jeweils nach § 178 Abs. 2 und 3 zu verteilenden Lasten im Verhältnis der Entschädigungslasten der Tarifstelle für Unfälle und Berufskrankheiten zugeordnet.
 
 ### § 180 — Freibeträge, Unternehmen ohne Gewinnerzielungsabsicht
 
@@ -2340,6 +2959,8 @@ Die gewerblichen Berufsgenossenschaften tragen ihre Rentenlasten nach Maßgabe d
 
 3. die Feststellung der Beiträge auf unrichtigen Angaben des Unternehmers oder wegen unterlassener Angaben des Unternehmers auf einer Schätzung beruht.
 
+Einer Anhörung nach § 24 des Zehnten Buches bedarf es nur in den Fällen des Satzes 2.
+
 (5a) Zur Sicherung des Beitragsaufkommens soll die landwirtschaftliche Berufsgenossenschaft Vorschüsse bis zur Höhe des voraussichtlichen Jahresbedarfs erheben. Die Satzung regelt das Nähere zur Fälligkeit der Beiträge und Vorschüsse sowie zum Verfahren der Zahlung.
 
 (5b) Der Beitrag und die Vorschüsse sollen auf der Grundlage eines Lastschriftmandats eingezogen werden.
@@ -2362,8 +2983,7 @@ Abweichend von § 172a Abs. 2 wird die Rücklage mindestens in einfacher Höhe d
 
 ### § 184d — (weggefallen)
 
-## Dritter Abschnitt: Besondere Vorschriften für die Unfallversicherungsträger
-der öffentlichen Hand
+## Dritter Abschnitt: Besondere Vorschriften für die Unfallversicherungsträger der öffentlichen Hand
 
 ### § 185 — Gemeindeunfallversicherungsverbände, Unfallkassen der Länder und Gemeinden, gemeinsame Unfallkassen, Feuerwehr-Unfallkassen
 
@@ -2411,8 +3031,7 @@ der öffentlichen Hand
 
 (2) Bei der Ermittlung der Verwaltungs- und Verfahrenskosten nach Absatz 1 Satz 1 bleiben Versorgungsaufwendungen und Zuführungen zum Altersrückstellungsvermögen unberücksichtigt.
 
-## Erster Abschnitt: Zusammenarbeit der Unfallversicherungsträger mit
-anderen Leistungsträgern
+## Erster Abschnitt: Zusammenarbeit der Unfallversicherungsträger mit anderen Leistungsträgern
 
 ### § 188 — Auskunftspflicht der Krankenkassen
 
@@ -2422,9 +3041,7 @@ Die Unfallversicherungsträger können von den Krankenkassen Auskunft über die 
 
 Unfallversicherungsträger können Krankenkassen beauftragen, die ihnen obliegenden Geldleistungen zu erbringen; die Einzelheiten werden durch Vereinbarung geregelt.
 
-### § 190 — Pflicht der Unfallversicherungsträger zur Benachrichtigung
-der Rentenversicherungsträger beim Zusammentreffen
-von Renten
+### § 190 — Pflicht der Unfallversicherungsträger zur Benachrichtigung der Rentenversicherungsträger beim Zusammentreffen von Renten
 
 Erbringt ein Unfallversicherungsträger für einen Versicherten oder einen Hinterbliebenen, der eine Rente aus der gesetzlichen Rentenversicherung bezieht, Rente oder Heimpflege oder ergeben sich Änderungen bei diesen Leistungen, hat der Unfallversicherungsträger den Rentenversicherungsträger unverzüglich zu benachrichtigen; bei Zahlung einer Rente ist das Maß der Minderung der Erwerbsfähigkeit anzugeben.
 
@@ -2446,6 +3063,8 @@ Die Unternehmer haben die für ihre Unternehmen zuständigen Unfallversicherungs
 
 4. in den Fällen des § 130 Abs. 2 und 3 den Namen und den Wohnsitz oder gewöhnlichen Aufenthalt des Bevollmächtigten
 
+mitzuteilen. Die Mitteilungspflicht gilt als erfüllt, wenn eine Anzeige nach den §§ 14, 55c der Gewerbeordnung binnen einer Woche nach Beginn des Unternehmens gegenüber der zuständigen Stelle erstattet wurde.
+
 (2) Die Unternehmer haben Änderungen von
 
 1. Art und Gegenstand ihrer Unternehmen, die für die Prüfung der Zuständigkeit der Unfallversicherungsträger von Bedeutung sein können,
@@ -2453,6 +3072,8 @@ Die Unternehmer haben die für ihre Unternehmen zuständigen Unfallversicherungs
 2. Voraussetzungen für die Zuordnung zu den Gefahrklassen,
 
 3. sonstigen Grundlagen für die Berechnung der Beiträge
+
+innerhalb von vier Wochen dem Unfallversicherungsträger mitzuteilen.
 
 (3) Die Unternehmer haben ferner auf Verlangen des zuständigen Unfallversicherungsträgers die Auskünfte zu geben und die Beweisurkunden vorzulegen, die zur Erfüllung der gesetzlichen Aufgaben des Unfallversicherungsträgers (§ 199) erforderlich sind. Ist bei einer Schule der Schulhoheitsträger nicht Unternehmer, hat auch der Schulhoheitsträger die Verpflichtung zur Auskunft nach Satz 1.
 
@@ -2519,6 +3140,8 @@ Das Bundesamt für Seeschiffahrt und Hydrographie teilt jede Vermessung eines Se
 6. dem Ersatzwirtschaftswert oder zu den bei dessen Ermittlung anfallenden Berechnungsgrundlagen sowie
 
 7. den Ertragswerten für Abbauland und Geringstland.
+
+Die landwirtschaftliche Berufsgenossenschaft, die landwirtschaftliche Krankenkasse und die landwirtschaftliche Alterskasse dürfen diese Daten nur zur Feststellung der Versicherungspflicht, der Beitragserhebung oder zur Überprüfung von Rentenansprüchen nach dem Gesetz über die Alterssicherung der Landwirte nutzen. Sind übermittelte Daten für die Überprüfung nach Satz 2 nicht mehr erforderlich, sind sie unverzüglich zu löschen.
 
 (3) Das Bundesministerium für Arbeit und Soziales wird ermächtigt, das Nähere über das Verfahren der automatisierten Datenübermittlung durch Rechtsverordnung im Einvernehmen mit dem Bundesministerium der Finanzen und dem Bundesministerium für Ernährung und Landwirtschaft und mit Zustimmung des Bundesrates zu regeln. Die Einrichtung eines automatisierten Abrufverfahrens ist ausgeschlossen.
 
@@ -2594,6 +3217,8 @@ Haben Ärzte oder Zahnärzte den begründeten Verdacht, daß bei Versicherten ei
 
 6. um Daten über Entschädigungsfälle, in denen Rentenleistungen oder Leistungen bei Tod erbracht werden, in einer Renten-Dokumentation zu verarbeiten und dadurch Erkenntnisse über den Rentenverlauf und zur Verbesserung der Prävention und der Maßnahmen zur Teilhabe zu gewinnen.
 
+In den Fällen des Satzes 1 Nr. 1 und 3 bis 6 findet § 76 des Zehnten Buches keine Anwendung.
+
 (2) Für die Dateisysteme nach Absatz 1 dürfen nach Maßgabe der Sätze 2 und 3 nur folgende Daten von Versicherten erhoben werden:
 
 1. der zuständige Unfallversicherungsträger und die zuständige staatliche Arbeitsschutzbehörde,
@@ -2624,6 +3249,8 @@ Haben Ärzte oder Zahnärzte den begründeten Verdacht, daß bei Versicherten ei
 
 14. Entscheidungen (Nummer 10) mit ihrer Begründung einschließlich im Verwaltungs- oder Sozialgerichtsverfahren erstatteter Gutachten mit Angabe der Gutachter.
 
+Für die Aufnahme in Dateisysteme nach Absatz 1 Satz 1 Nr. 1 dürfen nur Daten nach Satz 1 Nr. 1 bis 4, 6 bis 10 und 14 erhoben werden. Für die Aufnahme in Dateisysteme nach Absatz 1 Satz 1 Nr. 3 bis 6 dürfen nur Daten nach Satz 1 Nr. 1 bis 12 erhoben werden. Die Speicherung der Sozialdaten eines Versicherten in Dateisystemen nach Absatz 1 Satz 1 Nummer 1 und 2 ist nur zulässig, wenn die betroffene Person vorher über die Art der gespeicherten Daten, die speichernde Stelle und den Zweck des Dateisystems durch den Unfallversicherungsträger schriftlich unterrichtet wird. Dabei ist auf § 83 des Zehnten Buches hinzuweisen.
+
 (3) Die Errichtung eines Dateisystems für mehrere Unfallversicherungsträger bei einem Unfallversicherungsträger oder bei einem Verband der Unfallversicherungsträger ist auch zulässig, um die von den Pflegekassen und den privaten Versicherungsunternehmen nach § 44 Abs. 2 des Elften Buches zu übermittelnden Daten zu verarbeiten.
 
 (4) Die Errichtung eines Dateisystems für mehrere Unfallversicherungsträger bei einem Unfallversicherungsträger oder bei einem Verband der Unfallversicherungsträger ist auch zulässig, soweit dies erforderlich ist, um neue Erkenntnisse zur Verhütung von Versicherungsfällen oder zur Abwendung von arbeitsbedingten Gesundheitsgefahren zu gewinnen, und dieser Zweck nur durch ein gemeinsames Dateisystem für mehrere oder alle Unfallversicherungsträger erreicht werden kann. In dem Dateisystem nach Satz 1 dürfen personenbezogene Daten nur verarbeitet werden, soweit der Zweck des Dateisystems ohne die Verarbeitung dieser Daten nicht erreicht werden kann. Das Bundesministerium für Arbeit und Soziales bestimmt in einer Rechtsverordnung, die der Zustimmung des Bundesrates bedarf, die Art der zu verhütenden Versicherungsfälle und der abzuwendenden arbeitsbedingten Gesundheitsgefahren sowie die Art der Daten, die in dem Dateisystem nach Satz 1 verarbeitet werden dürfen. In dem Dateisystem nach Satz 1 dürfen Daten nach Absatz 2 Satz 1 Nr. 13 nicht gespeichert werden.
@@ -2648,6 +3275,8 @@ Haben Ärzte oder Zahnärzte den begründeten Verdacht, daß bei Versicherten ei
 
 2. der Zweck dieses Forschungsvorhabens nicht auf andere Weise, insbesondere nicht durch Verarbeitung anonymisierter Daten, erreicht werden kann.
 
+Voraussetzung ist, daß die zuständige oberste Bundes- oder Landesbehörde die Verarbeitung der Daten für das Forschungsvorhaben genehmigt hat. Erteilt die zuständige oberste Bundesbehörde die Genehmigung, sind die Bundesärztekammer und der oder die Bundesbeauftragte für den Datenschutz und die Informationsfreiheit anzuhören, in den übrigen Fällen die nach Landesrecht für die Kontrolle des Datenschutzes zuständige Stelle und die Ärztekammer des Landes.
+
 (3) Das Forschungsvorhaben darf nur durchgeführt werden, wenn sichergestellt ist, daß keinem Beschäftigten, der an Entscheidungen über Sozialleistungen oder deren Vorbereitung beteiligt ist, die Daten, die für das Forschungsvorhaben verarbeitet werden, zugänglich sind oder von Zugriffsberechtigten weitergegeben werden.
 
 (4) Die Durchführung der Forschung ist organisatorisch und räumlich von anderen Aufgaben zu trennen. Die übermittelten Einzelangaben dürfen nicht mit anderen personenbezogenen Daten zusammengeführt werden. § 67c Absatz 6 Satz 2 und 3 des Zehnten Buches bleibt unberührt.
@@ -2661,6 +3290,8 @@ Haben Ärzte oder Zahnärzte den begründeten Verdacht, daß bei Versicherten ei
 1. Daten zu Stoffen, Zubereitungen und Erzeugnissen,
 
 2. Betriebs- und Expositionsdaten zur Gefährdungsanalyse
+
+erheben, speichern, verändern, löschen, nutzen und untereinander übermitteln, soweit dies zur Verhütung von Versicherungsfällen und arbeitsbedingten Gesundheitsgefahren erforderlich ist.
 
 (2) Daten nach Absatz 1 dürfen an die für den Arbeitsschutz zuständigen Landesbehörden und an die für den Vollzug des Chemikaliengesetzes sowie des Rechts der Bio- und Gentechnologie zuständigen Behörden übermittelt werden.
 
@@ -2682,9 +3313,17 @@ Soweit die Deutsche Post AG Aufgaben der Unfallversicherung wahrnimmt, gilt § 1
 
 3. entgegen § 19 Abs. 2 Satz 2 eine Maßnahme nicht duldet,
 
+3a. entgegen § 22 Absatz 1 Satz 1, 3 oder 4 keinen Sicherheitsbeauftragten bestellt,
+
 4. entgegen § 138 die Versicherten nicht unterrichtet,
 
-5. entgegena)§ 165 Absatz 1 Satz 1, auch in Verbindung mit einer Satzung nach § 165 Absatz 1 Satz 2 oder Satz 3 dieses Buches, jeweils in Verbindung mit § 34 Absatz 1 Satz 1 des Vierten Buches, oderb)§ 194eine Meldung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht, § 165 Absatz 1 Satz 1, auch in Verbindung mit einer Satzung nach § 165 Absatz 1 Satz 2 oder Satz 3 dieses Buches, jeweils in Verbindung mit § 34 Absatz 1 Satz 1 des Vierten Buches, oder § 194
+5. entgegen
+
+a) § 165 Absatz 1 Satz 1, auch in Verbindung mit einer Satzung nach § 165 Absatz 1 Satz 2 oder Satz 3 dieses Buches, jeweils in Verbindung mit § 34 Absatz 1 Satz 1 des Vierten Buches, oder
+
+b) § 194
+
+eine Meldung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
 
 6. entgegen § 165 Absatz 2 Satz 1 in Verbindung mit einer Satzung nach § 34 Absatz 1 Satz 1 des Vierten Buches einen dort genannten Nachweis nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig einreicht,
 
@@ -2700,9 +3339,11 @@ Soweit die Deutsche Post AG Aufgaben der Unfallversicherung wahrnimmt, gilt § 1
 
 11. entgegen § 198 oder 203 Abs. 1 Satz 1 eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt.
 
+In den Fällen der Nummer 5, die sich auf geringfügige Beschäftigungen in Privathaushalten im Sinne von § 8a des Vierten Buches beziehen, findet § 266a Abs. 2 des Strafgesetzbuches keine Anwendung.
+
 (2) Ordnungswidrig handelt, wer als Unternehmer Versicherten Beiträge ganz oder zum Teil auf das Arbeitsentgelt anrechnet.
 
-(3) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nr. 1 bis 3 mit einer Geldbuße bis zu zehntausend Euro, in den Fällen des Absatzes 2 mit einer Geldbuße bis zu fünftausend Euro, in den übrigen Fällen mit einer Geldbuße bis zu zweitausendfünfhundert Euro geahndet werden.
+(3) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nummer 1 bis 3a mit einer Geldbuße bis zu zehntausend Euro, in den Fällen des Absatzes 2 mit einer Geldbuße bis zu fünftausend Euro, in den übrigen Fällen mit einer Geldbuße bis zu zweitausendfünfhundert Euro geahndet werden.
 
 ### § 210 — Zuständige Verwaltungsbehörde
 
@@ -2731,6 +3372,8 @@ Zur Verfolgung und Ahndung von Ordnungswidrigkeiten arbeiten die Unfallversicher
 9. Verstöße gegen das Mindestlohngesetz,
 
 10. Verstöße gegen das Arbeitnehmer-Entsendegesetz
+
+ergeben. Sie unterrichten die für die Verfolgung und Ahndung zuständigen Behörden, die Träger der Sozialhilfe sowie die Behörden nach § 71 des Aufenthaltsgesetzes. Die Unterrichtung kann auch Angaben über die Tatsachen, die für die Einziehung der Beiträge zur Unfallversicherung erforderlich sind, enthalten. Medizinische und psychologische Daten, die über einen Versicherten erhoben worden sind, dürfen die Unfallversicherungsträger nicht übermitteln.
 
 ## Zehntes Kapitel: Übergangsrecht
 
@@ -2904,11 +3547,15 @@ Die Verbände der Unfallversicherungsträger haben bis zum 31. Dezember 2026 dem
 
 4. die zum 22. März 2022 erfasste Anbaufläche oder Tierzahl
 
+unter den Voraussetzungen des Satzes 2 zum Zweck der Gewährung einer Beihilfe aus dem Bundeshaushalt übermitteln. Die Übermittlung ist nur zulässig, sofern die Unternehmer nach der vom Bundesministerium für Ernährung und Landwirtschaft im Rahmen der Regelung zur vorübergehenden Gewährung geringfügiger Beihilfen im Geltungsbereich der Bundesrepublik Deutschland auf der Grundlage des Befristeten Krisenrahmens der Europäischen Kommission für staatliche Beihilfen zur Stützung der Wirtschaft infolge der Aggression Russlands gegen die Ukraine vom 22. April 2022 (BAnz AT 27.04.2022 B2) erlassenen Richtlinie dem Grunde nach beihilfeberechtigt sind und nicht bereits eine Anpassungsbeihilfe in Durchführung der in Absatz 1 genannten Aufgabe erhalten haben.
+
 (3) Die Bundesanstalt für Landwirtschaft und Ernährung
 
 1. darf den Datenbestand nach Absatz 2 verarbeiten, soweit dies zur Durchführung oder Kontrolle der Beihilfegewährung auf Grundlage der Kleinbeihilfenregelung erforderlich ist, und
 
 2. hat diesen Datenbestand unmittelbar nach dem rechtskräftigen Abschluss der Beihilfeverfahren zu löschen.
+
+Das Nähere zum Verfahren der Datenübermittlung nach Absatz 2 und zur Erstattung der Kosten ist in einer Verwaltungsvereinbarung zwischen der Bundesanstalt für Landwirtschaft und Ernährung und der landwirtschaftlichen Berufsgenossenschaft zu regeln.
 
 ### § 221b — Übergangszeit und Beitragsangleichung in der landwirtschaftlichen Unfallversicherung
 
@@ -2923,6 +3570,8 @@ Die Verbände der Unfallversicherungsträger haben bis zum 31. Dezember 2026 dem
 3. Ausgangssatz ist der Prozentsatz des Ausgangsbeitrags im Verhältnis zum Zielbeitrag;
 
 4. der jährliche Veränderungssatz ist ein Fünftel der Differenz zwischen dem Prozentsatz des Zielbeitrags und dem Ausgangssatz.
+
+Der Angleichungssatz im ersten Jahr ergibt sich aus der Summe des Ausgangssatzes und des jährlichen Veränderungssatzes. Die Angleichungssätze in den Folgejahren ergeben sich aus der Summe des Angleichungssatzes des Vorjahres und des jährlichen Veränderungssatzes. Bei der Berechnung der Angleichungssätze ist § 187 Absatz 1 anzuwenden. Die Angleichungssätze für die Übergangszeit sind dem Unternehmer zusammen mit dem Bescheid über die Umlage für das Jahr 2013 mitzuteilen.
 
 (3) Ändern sich in der Übergangszeit die betrieblichen Verhältnisse gegenüber den für den Ausgangsbeitrag maßgebenden Verhältnissen, bleiben die Angleichungssätze nach Absatz 2 unverändert. Für während der Übergangszeit neu aufzunehmende Unternehmer sind die für vorherige Unternehmer nach Absatz 2 festgestellten Angleichungssätze anzuwenden.
 
@@ -2952,7 +3601,7 @@ Die Verbände der Unfallversicherungsträger haben bis zum 31. Dezember 2026 dem
 
 (2) Die Länder setzen die Konzepte nach Absatz 1 bis zum 31. Dezember 2009 um. Dabei ist eine angemessene Vertretung der Interessen von Ländern, Kommunen und Feuerwehrverbänden in den Selbstverwaltungsgremien sowie eine ortsnahe Betreuung der Versicherten und Unternehmen sicherzustellen.
 
-### Anlage 1 — (zu § 114)
+### Anlage 1 — (zu § 114) Gewerbliche Berufsgenossenschaften
 
 1. Berufsgenossenschaft Rohstoffe und chemische Industrie,
 

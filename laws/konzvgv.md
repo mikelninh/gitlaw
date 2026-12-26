@@ -2,7 +2,7 @@
 
 **Abkürzung:** KonzVgV
 **Ausfertigungsdatum:** 2016-04-12
-**Stand:** Zuletzt geändert durch Art. 4 V v. 17.8.2023 I Nr. 222
+**Stand:** Zuletzt geändert durch Art. 11 G v. 12.5.2026 I Nr. 137
 
 ---
 
@@ -72,33 +72,21 @@ Diese Verordnung trifft nähere Bestimmungen über das einzuhaltende Verfahren b
 
 2. einen Bewerber oder Bieter beraten oder sonst unterstützen oder als gesetzlicher Vertreter oder nur in dem Vergabeverfahren vertreten oder
 
-3. beschäftigt oder tätig sind a)bei einem Bewerber oder Bieter gegen Entgelt oder als Organmitglied oderb)für ein in das Vergabeverfahren eingeschaltetes Unternehmen, wenn dieses Unternehmen zugleich geschäftliche Beziehungen zum Konzessionsgeber und zum Bewerber oder Bieter hat. bei einem Bewerber oder Bieter gegen Entgelt oder als Organmitglied oder für ein in das Vergabeverfahren eingeschaltetes Unternehmen, wenn dieses Unternehmen zugleich geschäftliche Beziehungen zum Konzessionsgeber und zum Bewerber oder Bieter hat.
+3. beschäftigt oder tätig sind
+
+a) bei einem Bewerber oder Bieter gegen Entgelt oder als Organmitglied oder
+
+b) für ein in das Vergabeverfahren eingeschaltetes Unternehmen, wenn dieses Unternehmen zugleich geschäftliche Beziehungen zum Konzessionsgeber und zum Bewerber oder Bieter hat.
 
 (4) Die Vermutung des Absatzes 3 gilt auch für Personen, deren Angehörige die Voraussetzungen nach Absatz 3 Nummer 1 bis 3 erfüllen. Angehörige sind der Verlobte, der Ehegatte, Lebenspartner, Verwandte und Verschwägerte gerader Linie, Geschwister, Kinder der Geschwister, Ehegatten und Lebenspartner der Geschwister und Geschwister der Ehegatten und Lebenspartner, Geschwister der Eltern sowie Pflegeeltern und Pflegekinder.
 
 ### § 6 — Dokumentation und Vergabevermerk
 
-(1) Der Konzessionsgeber dokumentiert das Vergabeverfahren von Beginn an fortlaufend in Textform nach § 126b des Bürgerlichen Gesetzbuchs, soweit dies für die Begründung von Entscheidungen auf jeder Stufe des Vergabeverfahrens erforderlich ist. Dazu gehört zum Beispiel die Dokumentation der Kommunikation mit Unternehmen und internen Beratungen, der Vorbereitung der Konzessionsbekanntmachung und der Vergabeunterlagen, der Öffnung der Teilnahmeanträge und Angebote, der Verhandlungen mit den Bewerbern und Bietern sowie der Gründe für Auswahlentscheidungen und den Zuschlag.
+(1) Der Konzessionsgeber dokumentiert das Vergabeverfahren fortlaufend in Textform, sodass die einzelnen Stufen des Verfahrens, die einzelnen Maßnahmen sowie die Begründungen der einzelnen Entscheidungen festgehalten werden. Er erstellt einen zusammenfassenden Vergabevermerk in Textform.
 
-(2) Der Konzessionsgeber fertigt über jedes Vergabeverfahren einen Vermerk in Textform nach § 126b des Bürgerlichen Gesetzbuchs an. Dieser Vergabevermerk umfasst mindestens Folgendes:
+(2) Die Dokumentation, der Vergabevermerk, die Teilnahmeanträge und die Angebote einschließlich ihrer Anlagen sind bis zum Ende der Vertragslaufzeit vertraulich zu behandeln und aufzubewahren, mindestens jedoch für drei Jahre ab dem Tag des Zuschlags.
 
-1. den Namen und die Anschrift des Konzessionsgebers sowie Gegenstand und Vertragswert der Konzession,
-
-2. die Namen der berücksichtigten Bewerber oder Bieter und die Gründe für ihre Auswahl,
-
-3. die nicht berücksichtigten Teilnahmeanträge und Angebote sowie die Namen der nicht berücksichtigten Bewerber oder Bieter und die Gründe für ihre Nichtberücksichtigung,
-
-4. den Namen des erfolgreichen Bieters und die Gründe für die Auswahl seines Angebots sowie, falls bekannt, den Anteil an der Konzession, den der erfolgreiche Bieter an Dritte weiterzugeben beabsichtigt, und die Namen der Unterauftragnehmer,
-
-5. die Gründe, aus denen der Konzessionsgeber auf die Vergabe einer Konzession verzichtet hat,
-
-6. die Gründe, aus denen andere als elektronische Mittel für die Einreichung der Angebote verwendet wurden, und
-
-7. Angaben zu aufgedeckten Interessenkonflikten und getroffenen Abhilfemaßnahmen.
-
-(3) Die Dokumentation, der Vergabevermerk, die Teilnahmeanträge und die Angebote einschließlich ihrer Anlagen sind bis zum Ende der Vertragslaufzeit vertraulich zu behandeln und aufzubewahren, mindestens jedoch für drei Jahre ab dem Tag des Zuschlags.
-
-(4) § 4 bleibt unberührt.
+(3) § 4 bleibt unberührt.
 
 ## Unterabschnitt 2: Kommunikation; Bekanntmachungen
 
@@ -222,7 +210,7 @@ Die Vergabeunterlagen umfassen jede Unterlage, die vom Konzessionsgeber erstellt
 
 ### § 17 — Bereitstellung der Vergabeunterlagen
 
-(1) Der Konzessionsgeber gibt in der Konzessionsbekanntmachung oder – sofern die Konzessionsbekanntmachung keine Aufforderung zur Angebotsabgabe enthält – in der Aufforderung zur Angebotsabgabe eine elektronische Adresse an, unter der die Vergabeunterlagen unentgeltlich, uneingeschränkt, vollständig und direkt abgerufen werden können.
+(1) Der Konzessionsgeber gibt in der Konzessionsbekanntmachung oder – sofern die Konzessionsbekanntmachung keine Aufforderung zur Angebotsabgabe enthält – in der Aufforderung zur Angebotsabgabe eine elektronische Adresse an, unter der die Vergabeunterlagen nach § 16 unentgeltlich, uneingeschränkt, vollständig und direkt abgerufen werden können.
 
 (2) Der Konzessionsgeber kann die Vergabeunterlagen auf einem anderen geeigneten Weg übermitteln, wenn aufgrund hinreichend begründeter Umstände aus außergewöhnlichen Sicherheitsgründen oder technischen Gründen oder aufgrund der besonderen Sensibilität von Handelsinformationen, die eines sehr hohen Datenschutzniveaus bedürfen, ein unentgeltlicher, uneingeschränkter und vollständiger elektronischer Zugang nicht angeboten werden kann. In diesem Fall gibt der Konzessionsgeber in der Konzessionsbekanntmachung oder der Aufforderung zur Angebotsabgabe an, dass die Vergabeunterlagen auf einem anderen geeigneten Weg übermittelt werden können und die Frist für den Eingang der Angebote verlängert wird.
 
@@ -254,9 +242,15 @@ Der Konzessionsgeber erteilt allen Unternehmen, die sich an dem Vergabeverfahren
 
 4. Rechte des geistigen Eigentums oder andere als die in § 101 Absatz 2 in Verbindung mit § 100 Absatz 2 Satz 1 des Gesetzes gegen Wettbewerbsbeschränkungen definierten ausschließlichen Rechte zu beachten sind.
 
+Satz 1 Nummer 2 bis 4 ist nur anzuwenden, wenn es keine sinnvolle Alternative oder Ersatzlösung gibt und der fehlende Wettbewerb nicht das Ergebnis einer künstlichen Einengung der Parameter der Konzessionsvergabe ist.
+
 (2) Von einer neuen Konzessionsbekanntmachung kann abgesehen werden, wenn bei einem vorausgegangenen Vergabeverfahren keine oder keine geeigneten Teilnahmeanträge oder Angebote eingereicht wurden, sofern die ursprünglichen Bedingungen des Konzessionsvertrags nicht grundlegend geändert werden und der Europäischen Kommission auf Anforderung ein Verfahrensbericht vorgelegt wird. Ungeeignet sind
 
-1. ein Teilnahmeantrag, wenn a)der Bewerber gemäß § 154 Nummer 2 in Verbindung mit den §§ 123 bis 126 des Gesetzes gegen Wettbewerbsbeschränkungen aufgrund eines zwingenden oder fakultativen Ausschlussgrunds auszuschließen ist oder ausgeschlossen werden könnte oder der Bewerber die gemäß § 152 Absatz 2 in Verbindung mit § 122 des Gesetzes gegen Wettbewerbsbeschränkungen festgelegten Eignungskriterien nicht erfüllt oderb)der Teilnahmeantrag ein ungeeignetes Angebot enthält, weil dieses ohne wesentliche Abänderung den in den Vergabeunterlagen genannten Bedürfnissen und Anforderungen des Konzessionsgebers offensichtlich nicht entsprechen kann, und der Bewerber gemäß § 154 Nummer 2 in Verbindung mit den §§ 123 bis 126 des Gesetzes gegen Wettbewerbsbeschränkungen aufgrund eines zwingenden oder fakultativen Ausschlussgrunds auszuschließen ist oder ausgeschlossen werden könnte oder der Bewerber die gemäß § 152 Absatz 2 in Verbindung mit § 122 des Gesetzes gegen Wettbewerbsbeschränkungen festgelegten Eignungskriterien nicht erfüllt oder der Teilnahmeantrag ein ungeeignetes Angebot enthält, weil dieses ohne wesentliche Abänderung den in den Vergabeunterlagen genannten Bedürfnissen und Anforderungen des Konzessionsgebers offensichtlich nicht entsprechen kann, und
+1. ein Teilnahmeantrag, wenn
+
+a) der Bewerber gemäß § 154 Nummer 2 in Verbindung mit den §§ 123 bis 126 des Gesetzes gegen Wettbewerbsbeschränkungen aufgrund eines zwingenden oder fakultativen Ausschlussgrunds auszuschließen ist oder ausgeschlossen werden könnte oder der Bewerber die gemäß § 152 Absatz 2 in Verbindung mit § 122 des Gesetzes gegen Wettbewerbsbeschränkungen festgelegten Eignungskriterien nicht erfüllt oder
+
+b) der Teilnahmeantrag ein ungeeignetes Angebot enthält, weil dieses ohne wesentliche Abänderung den in den Vergabeunterlagen genannten Bedürfnissen und Anforderungen des Konzessionsgebers offensichtlich nicht entsprechen kann, und
 
 2. ein Angebot, wenn es ohne wesentliche Abänderung den in den Vergabeunterlagen genannten Bedürfnissen und Anforderungen des Konzessionsgebers offensichtlich nicht entsprechen kann.
 
@@ -265,6 +259,8 @@ Der Konzessionsgeber erteilt allen Unternehmen, die sich an dem Vergabeverfahren
 (1) Der Konzessionsgeber übermittelt spätestens 48 Tage nach der Vergabe einer Konzession eine Vergabebekanntmachung mit dem Ergebnis des Vergabeverfahrens an das Amt für Veröffentlichungen der Europäischen Union über den Datenservice Öffentlicher Einkauf. Die Vergabebekanntmachung wird nach den Vorgaben der Spalte 32 der Tabelle 2 des Anhangs der Durchführungsverordnung (EU) 2019/1780 in Verbindung mit § 8a erstellt.
 
 (2) Bekanntmachungen über Änderungen einer Konzession gemäß § 154 Nummer 3 in Verbindung mit § 132 Absatz 5 des Gesetzes gegen Wettbewerbsbeschränkungen werden nach den Vorgaben der Spalte 40 in Tabelle 2 des Anhangs der Durchführungsverordnung (EU) 2019/1780 in Verbindung mit § 8a erstellt.
+
+> (+++ § 21 Abs. 1: Zur Anwendung vgl. § 22 Abs. 2 +++) (+++ § 21 Abs. 2: Zur Anwendung vgl. § 22 Abs. 4 +++)
 
 ### § 22 — Konzessionen, die soziale und andere besondere Dienstleistungen betreffen
 
@@ -283,6 +279,8 @@ Der Konzessionsgeber erteilt allen Unternehmen, die sich an dem Vergabeverfahren
 (2) Als Nachweis der Veröffentlichung dient die Bestätigung des Eingangs der Bekanntmachung und der Veröffentlichung der übermittelten Information, die der Konzessionsgeber vom Amt für Veröffentlichungen der Europäischen Union erhält.
 
 (3) Bekanntmachungen dürfen frühestens 48 Stunden nach der Bestätigung des Amtes für Veröffentlichungen der Europäischen Union über die Veröffentlichung der übermittelten Informationen auf nationaler Ebene veröffentlicht werden. Die Veröffentlichung darf nur die Angaben enthalten, die in der an das Amt für Veröffentlichungen der Europäischen Union übermittelten Bekanntmachung enthalten sind. In der nationalen Bekanntmachung ist das Datum der Übermittlung an das Amt für Veröffentlichungen der Europäischen Union anzugeben.
+
+(4) Wird bei der Übermittlung an das Amt für Veröffentlichungen der Europäischen Union ein späterer Tag zur Veröffentlichung angegeben, kommt es für Fristberechnungen nicht auf den Tag der Absendung oder dessen Bestätigung, sondern auf den angegebenen Tag zur Veröffentlichung an.
 
 ## Unterabschnitt 4: Auswahlverfahren und Zuschlag
 
@@ -304,17 +302,21 @@ Der Konzessionsgeber erteilt allen Unternehmen, die sich an dem Vergabeverfahren
 
 2. den Wettbewerb zu gewährleisten.
 
+Bei der Auswahl der Eignungskriterien und Eignungsnachweise sind die besonderen Umstände von jungen sowie von kleinen und mittleren Unternehmen angemessen zu berücksichtigen. Eine Begründung ist nicht erforderlich.
+
 (3) Zur Erfüllung der Eignungskriterien darf ein Unternehmen Kapazitäten anderer Unternehmen einbeziehen, unabhängig davon, welche rechtlichen Beziehungen zwischen ihm und diesen Unternehmen bestehen. Hinsichtlich der finanziellen Leistungsfähigkeit kann der Konzessionsgeber verlangen, dass die Unternehmen gemeinschaftlich für die Vertragsdurchführung haften.
 
 > (+++ § 25 Abs. 3: Zur Anwendung vgl. § 33 Abs. 1 +++)
 
 ### § 26 — Beleg für die Eignung und das Nichtvorliegen von Ausschlussgründen
 
-(1) Der Konzessionsgeber prüft die Eignung und das Nichtvorliegen von Ausschlussgründen aufgrund der Vorlage von Eigenerklärungen oder von Nachweisen.
+(1) Der Konzessionsgeber prüft die Eignung und das Nichtvorliegen von Ausschlussgründen grundsätzlich aufgrund der Vorlage von Eigenerklärungen, ansonsten von Nachweisen.
 
 (2) In der Konzessionsbekanntmachung ist anzugeben, mit welchen Unterlagen Unternehmen die Eignung und das Nichtvorliegen von Ausschlussgründen zu belegen haben. Ist eine Konzessionsbekanntmachung gemäß § 20 nicht erforderlich, sind diese Angaben in die Vergabeunterlagen aufzunehmen.
 
 (3) Bei Einbeziehung von Kapazitäten anderer Unternehmen gemäß § 25 Absatz 3 können Konzessionsgeber den Nachweis verlangen, dass die zur Erfüllung der Eignungskriterien erforderlichen Mittel während der gesamten Konzessionslaufzeit zur Verfügung stehen werden.
+
+(4) Kann ein Bewerber oder Bieter aus einem berechtigten Grund die geforderten Unterlagen nicht beibringen, so kann er seine wirtschaftliche und finanzielle Leistungsfähigkeit durch Vorlage anderer, vom Konzessionsgeber als geeignet angesehener Unterlagen belegen. Ein berechtigter Grund kann insbesondere auch in solchen Fällen vorliegen, in denen es sich bei dem Bewerber oder Bieter um ein junges Unternehmen handelt. Der Konzessionsgeber kann in den Vergabeunterlagen auf die Möglichkeit der Vorlage anderer Unterlagen nach Satz 1 hinweisen.
 
 ### § 27 — Fristen für den Eingang von Teilnahmeanträgen und Angeboten
 
@@ -364,6 +366,8 @@ Der Konzessionsgeber prüft den Inhalt der Teilnahmeanträge und Angebote erst n
 
 3. die berechtigten geschäftlichen Interessen von Unternehmen schädigen oder den lauteren Wettbewerb zwischen ihnen beeinträchtigen
 
+würde.
+
 ### § 31 — Zuschlagskriterien
 
 (1) Die Zuschlagskriterien nach § 152 Absatz 3 des Gesetzes gegen Wettbewerbsbeschränkungen sind in absteigender Rangfolge anzugeben.
@@ -383,6 +387,8 @@ Der Konzessionsgeber prüft den Inhalt der Teilnahmeanträge und Angebote erst n
 3. kein wirtschaftliches Ergebnis erzielt wurde oder
 
 4. andere schwerwiegende Gründe bestehen.
+
+Im Übrigen ist der Konzessionsgeber grundsätzlich nicht verpflichtet, den Zuschlag zu erteilen.
 
 (2) Der Konzessionsgeber teilt den Bewerbern oder Bietern nach Aufhebung des Vergabeverfahrens unverzüglich die Gründe für seine Entscheidung mit, auf die Vergabe einer Konzession zu verzichten oder das Verfahren erneut einzuleiten. Auf Antrag teilt er ihnen dies in Textform nach § 126b des Bürgerlichen Gesetzbuchs mit.
 

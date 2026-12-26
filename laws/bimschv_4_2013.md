@@ -3,6 +3,7 @@
 **Abkürzung:** BImSchV 4 2013
 **Ausfertigungsdatum:** 2013-05-02
 **Stand:** Neugefasst durch Bek. v. 31.5.2017 I 1440;
+**Status:** Seit 2026-11-25 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

@@ -1,5 +1,4 @@
-# Verordnung zur Übertragung von Aufgaben auf dem Gebiet der Seeschiffahrt
-zur Ausübung auf die Bundespolizei und die Zollverwaltung
+# Verordnung zur Übertragung von Aufgaben auf dem Gebiet der Seeschiffahrt zur Ausübung auf die Bundespolizei und die Zollverwaltung
 
 **Abkürzung:** SeeSchAÜV
 **Ausfertigungsdatum:** 1982-06-23
@@ -15,9 +14,27 @@ Auf Grund des § 3 Abs. 2 des Gesetzes über die Aufgaben des Bundes auf dem Geb
 
 (1) Seewärts der Begrenzung des deutschen Küstenmeeres werden der Bundespolizei und der Zollverwaltung folgende Aufgaben nach § 1 Nr. 3 Buchstabe a, b und d Doppelbuchstabe aa des Seeaufgabengesetzes zur Ausübung übertragen:
 
-1. die Einhaltung der Vorschriften übera)die Sicherheit und Leichtigkeit des Verkehrs, die Abwehr von Gefahren für das Wasser und die Verhütung der von der Seeschiffahrt ausgehenden Gefahren und schädlichen Umwelteinwirkungen, b)die Schiffssicherheit einschließlich des Freibords, c)die Besetzung und Bemannung von Schiffen, d)die Eignung und Befähigung des Kapitäns und der Besatzungsmitglieder von Schiffen und e)die Sicherheit und Gesundheit der Seeleute, die Sicherheit und Leichtigkeit des Verkehrs, die Abwehr von Gefahren für das Wasser und die Verhütung der von der Seeschiffahrt ausgehenden Gefahren und schädlichen Umwelteinwirkungen, die Schiffssicherheit einschließlich des Freibords, die Besetzung und Bemannung von Schiffen, die Eignung und Befähigung des Kapitäns und der Besatzungsmitglieder von Schiffen und die Sicherheit und Gesundheit der Seeleute, soweit das Völkerrecht dies zuläßt oder erfordert, zu überwachen,
+1. die Einhaltung der Vorschriften über
 
-2. die unaufschiebbaren Maßnahmen zura)Abwehr von Gefahren für den Schiffsverkehr oder für das Wasser, die von Schiffen unter der Bundesflagge ausgehen, nach pflichtgemäßem Ermessen, b)Erfüllung völkerrechtlicher oder zwischenstaatlicher Verpflichtungen oder zur Wahrnehmung völkerrechtlicher oder zwischenstaatlicher Befugnisse der Bundesrepublik Deutschland Abwehr von Gefahren für den Schiffsverkehr oder für das Wasser, die von Schiffen unter der Bundesflagge ausgehen, nach pflichtgemäßem Ermessen, Erfüllung völkerrechtlicher oder zwischenstaatlicher Verpflichtungen oder zur Wahrnehmung völkerrechtlicher oder zwischenstaatlicher Befugnisse der Bundesrepublik Deutschland zu treffen,
+a) die Sicherheit und Leichtigkeit des Verkehrs, die Abwehr von Gefahren für das Wasser und die Verhütung der von der Seeschiffahrt ausgehenden Gefahren und schädlichen Umwelteinwirkungen,
+
+b) die Schiffssicherheit einschließlich des Freibords,
+
+c) die Besetzung und Bemannung von Schiffen,
+
+d) die Eignung und Befähigung des Kapitäns und der Besatzungsmitglieder von Schiffen und
+
+e) die Sicherheit und Gesundheit der Seeleute,
+
+soweit das Völkerrecht dies zuläßt oder erfordert, zu überwachen,
+
+2. die unaufschiebbaren Maßnahmen zur
+
+a) Abwehr von Gefahren für den Schiffsverkehr oder für das Wasser, die von Schiffen unter der Bundesflagge ausgehen, nach pflichtgemäßem Ermessen,
+
+b) Erfüllung völkerrechtlicher oder zwischenstaatlicher Verpflichtungen oder zur Wahrnehmung völkerrechtlicher oder zwischenstaatlicher Befugnisse der Bundesrepublik Deutschland
+
+zu treffen,
 
 3. die Vollzugs- und Ermittlungsmaßnahmen auf den in Nummer 1 genannten Gebieten auf Ersuchen der zuständigen Behörden durchzuführen.
 
@@ -26,6 +43,8 @@ Auf Grund des § 3 Abs. 2 des Gesetzes über die Aufgaben des Bundes auf dem Geb
 1. die zur Beseitigung einer bereits eingetretenen Störung der Sicherheit oder Leichtigkeit des Schiffsverkehrs und
 
 2. die zur Abwehr einer unmittelbar bevorstehenden Gefahr
+
+notwendigen Vollzugsmaßnahmen zu treffen, soweit sie nicht nach Maßgabe der Vereinbarungen zwischen dem Bund und den Küstenländern über die Ausübung der schiffahrtpolizeilichen Vollzugsaufgaben von der Wasserschutzpolizei der Länder ausgeübt werden oder diese nicht erreichbar ist.
 
 ### § 2
 
@@ -36,3 +55,5 @@ Die Bundespolizei und die Zollverwaltung nehmen die Aufgaben nach den von den zu
 Diese Verordnung tritt am ersten Tage des auf die Verkündung folgenden Kalendermonats in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Verkehr

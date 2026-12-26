@@ -2,11 +2,100 @@
 
 **Abkürzung:** BVO 2
 **Ausfertigungsdatum:** 1957-10-17
-**Stand:** Neugefasst durch Bek. v. 12.10.1990 I 2178;
+**Stand:** zuletzt geändert durch Art. 78 Abs. 2 G v. 23.11.2007 I 2614
+**Hinweis:** Neugefasst durch Bek. v. 12.10.1990 I 2178;
 
 ---
 
 ### Inhaltsübersicht
+
+| Teil I |  |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | Allgemeine Vorschriften |  |  |  |
+|  |  |  | Anwendungsbereich der Verordnung | § 1 |
+|  |  |  | (weggefallen) | §§ 1a bis 1d |
+| Teil II |  |  |  |  |
+|  | Wirtschaftlichkeitsberechnung |  |  |  |
+|  |  | Erster Abschnitt |  |  |
+|  |  |  | Gegenstand, Gliederung und Aufstellung der Berechnung |  |
+|  |  |  | Gegenstand der Berechnung | § 2 |
+|  |  |  | Gliederung der Berechnung | § 3 |
+|  |  |  | Maßgebende Verhältnisse für die Aufstellung der Berechnung | § 4 |
+|  |  |  | Berücksichtigung von Änderungen bei Aufstellung der Berechnung | § 4a |
+|  |  |  | Berechnung für steuerbegünstigten Wohnraum, der mit Aufwendungszuschüssen oder Aufwendungsdarlehen gefördert ist | § 4b |
+|  |  |  | Berechnung des angemessenen Kaufpreises aus den Gesamtkosten | § 4c |
+|  |  | Zweiter Abschnitt |  |  |
+|  |  |  | Berechnung der Gesamtkosten |  |
+|  |  |  | Gliederung der Gesamtkosten | § 5 |
+|  |  |  | Kosten des Baugrundstücks | § 6 |
+|  |  |  | Baukosten | § 7 |
+|  |  |  | Baunebenkosten | § 8 |
+|  |  |  | Sach- und Arbeitsleistungen | § 9 |
+|  |  |  | Leistungen gegen Renten | § 10 |
+|  |  |  | Änderung der Gesamtkosten, bauliche Änderungen | § 11 |
+|  |  |  | Nicht feststellbare Gesamtkosten | § 11a |
+|  |  | Dritter Abschnitt |  |  |
+|  |  |  | Finanzierungsplan |  |
+|  |  |  | Inhalt des Finanzierungsplanes | § 12 |
+|  |  |  | Fremdmittel | § 13 |
+|  |  |  | Verlorene Baukostenzuschüsse | § 14 |
+|  |  |  | Eigenleistungen | § 15 |
+|  |  |  | Ersatz der Eigenleistung | § 16 |
+|  |  |  | (weggefallen) | § 17 |
+|  |  | Vierter Abschnitt |  |  |
+|  |  |  | Laufende Aufwendungen und Erträge |  |
+|  |  |  | Laufende Aufwendungen | § 18 |
+|  |  |  | Kapitalkosten | § 19 |
+|  |  |  | Eigenkapitalkosten | § 20 |
+|  |  |  | Fremdkapitalkosten | § 21 |
+|  |  |  | Zinsersatz bei erhöhten Tilgungen | § 22 |
+|  |  |  | Änderung der Kapitalkosten | § 23 |
+|  |  |  | Marktüblicher Zinssatz für erste Hypotheken | § 23a |
+|  |  |  | Bewirtschaftungskosten | § 24 |
+|  |  |  | Abschreibung | § 25 |
+|  |  |  | Verwaltungskosten | § 26 |
+|  |  |  | Betriebskosten | § 27 |
+|  |  |  | Instandhaltungskosten | § 28 |
+|  |  |  | Mietausfallwagnis | § 29 |
+|  |  |  | Änderung der Bewirtschaftungskosten | § 30 |
+|  |  |  | Erträge | § 31 |
+|  |  | Fünfter Abschnitt |  |  |
+|  |  |  | Besondere Arten der Wirtschaftlichkeitsberechnung |  |
+|  |  |  | Voraussetzungen für besondere Arten der Wirtschaftlichkeitsberechnung | § 32 |
+|  |  |  | Teilwirtschaftlichkeitsberechnung | § 33 |
+|  |  |  | Gesamtkosten in der Teilwirtschaftlichkeitsberechnung | § 34 |
+|  |  |  | Finanzierungsmittel in der Teilwirtschaftlichkeitsberechnung | § 35 |
+|  |  |  | Laufende Aufwendungen und Erträge in der Teilwirtschaftlichkeitsberechnung | § 36 |
+|  |  |  | Gesamtwirtschaftlichkeitsberechnung | § 37 |
+|  |  |  | Teilberechnungen der laufenden Aufwendungen | § 38 |
+|  |  |  | Vereinfachte Wirtschaftlichkeitsberechnung | § 39 |
+|  |  |  | Zusatzberechnung | § 39a |
+| Teil III |  |  |  |  |
+|  | Lastenberechnung |  |  |  |
+|  |  |  | Lastenberechnung | § 40 |
+|  |  |  | Aufstellung der Lastenberechnung durch den Bauherrn | § 40a |
+|  |  |  | Aufstellung der Lastenberechnung durch den Erwerber | § 40b |
+|  |  |  | Ermittlung der Belastung | § 40c |
+|  |  |  | Belastung aus dem Kapitaldienst | § 40d |
+|  |  |  | Belastung aus der Bewirtschaftung | § 41 |
+| Teil IV |  |  |  |  |
+|  | Wohnflächenberechnung |  |  |  |
+|  |  |  | Wohnfläche | § 42 |
+|  |  |  | (weggefallen) | § 43 |
+|  |  |  | (weggefallen) | § 44 |
+| Teil V |  |  |  |  |
+|  | Schluß- und Überleitungsvorschriften |  |  |  |
+|  |  |  | Befugnisse des Bauherrn und seines Rechtsnachfolgers | § 45 |
+|  |  |  | Überleitungsvorschriften | § 46 |
+|  |  |  | (weggefallen) | § 47 |
+|  |  |  | (weggefallen) | § 48 |
+|  |  |  | Berlin-Klausel | § 48a |
+|  |  |  | Geltung im Saarland | § 49 |
+|  |  |  | (Inkrafttreten) | § 50 |
+| Anlagen |  |  |  |  |
+| Anlage 1 (zu § 5 Abs. 5): Aufstellung der Gesamtkosten |  |  |  |  |
+| Anlage 2 (zu den §§ 11a und 34 Abs. 1): Berechnung des umbauten Raumes |  |  |  |  |
+| Anlage 3 (weggefallen) |  |  |  |  |
 
 ## Teil I: Allgemeine Vorschriften
 
@@ -14,18 +103,25 @@
 
 (1) Diese Verordnung ist anzuwenden, wenn
 
-1. die Wirtschaftlichkeit, Belastung, Wohnfläche oder der angemessene Kaufpreis für öffentlich geförderten Wohnraum bei Anwendung des Zweiten Wohnungsbaugesetzes oder des Wohnungsbindungsgesetzes,
+1. die Wirtschaftlichkeit, Belastung, Wohnfläche oder der angemessene Kaufpreis für öffentlich geförderten Wohnraum
 
-2. die Wirtschaftlichkeit, Belastung oder Wohnfläche für steuerbegünstigten oder freifinanzierten Wohnraum bei Anwendung des Zweiten Wohnungsbaugesetzes,
+bei Anwendung des Zweiten Wohnungsbaugesetzes oder des Wohnungsbindungsgesetzes,
 
-3. die Wirtschaftlichkeit, Wohnfläche oder der angemessene Kaufpreis bei Anwendung der Verordnung zur Durchführung des Wohnungsgemeinnützigkeitsgesetzes
+2. die Wirtschaftlichkeit, Belastung oder Wohnfläche für steuerbegünstigten oder freifinanzierten Wohnraum
+
+bei Anwendung des Zweiten Wohnungsbaugesetzes,
+
+3. die Wirtschaftlichkeit, Wohnfläche oder der angemessene Kaufpreis
+
+bei Anwendung der Verordnung zur Durchführung des Wohnungsgemeinnützigkeitsgesetzes
+
+zu berechnen ist.
 
 (2) Diese Verordnung ist ferner anzuwenden, wenn in anderen Rechtsvorschriften die Anwendung vorgeschrieben oder vorausgesetzt ist. Das gleiche gilt, wenn in anderen Rechtsvorschriften die Anwendung der Ersten Berechnungsverordnung vorgeschrieben oder vorausgesetzt ist.
 
 ### (XXXX) §§ 1a bis 1d — (weggefallen)
 
-## Erster Abschnitt: Gegenstand, Gliederung und
-Aufstellung der Berechnung
+## Erster Abschnitt: Gegenstand, Gliederung und Aufstellung der Berechnung
 
 ### § 2 — Gegenstand der Berechnung
 
@@ -79,6 +175,8 @@ Die Wirtschaftlichkeitsberechnung muß enthalten
 
 4. der Ansatz von laufenden Aufwendungen nach dieser Verordnung nicht mehr oder nur in geringerer Höhe zulässig ist.
 
+In den Fällen der Nummern 3 und 4 bleiben die Gesamtkosten und die Finanzierungsmittel unverändert. Nummer 3 ist erst nach dem Ablauf von 6 Jahren seit der Bezugsfertigkeit der Wohnungen anzuwenden, es sei denn, daß eine andere Frist bei der Bewilligung der öffentlichen Mittel vereinbart worden ist.
+
 (2) Ist im öffentlich geförderten sozialen Wohnungsbau der Bewilligung der öffentlichen Mittel eine Wirtschaftlichkeitsberechnung nicht zugrunde gelegt worden, wohl aber eine ähnliche Berechnung oder eine Berechnung der Gesamtkosten und Finanzierungsmittel, so gilt Absatz 1 entsprechend, soweit bei der Bewilligung auf Grund dieser Berechnung Gesamtkosten, Finanzierungsmittel oder laufende Aufwendungen zugrunde gelegt worden sind; im übrigen gilt Absatz 3 entsprechend.
 
 (3) Ist im öffentlich geförderten sozialen Wohnungsbau der Bewilligung der öffentlichen Mittel eine Wirtschaftlichkeitsberechnung oder eine Berechnung der in Absatz 2 bezeichneten Art nicht zugrunde gelegt worden und haben sich die Gesamtkosten, Finanzierungsmittel oder laufenden Aufwendungen nach der Bewilligung der öffentlichen Mittel geändert oder sind danach bauliche Änderungen vorgenommen worden, so dürfen diese Änderungen nur berücksichtigt werden, soweit es sich bei entsprechender Anwendung der Vorschriften dieser Verordnung, die die Änderung von Gesamtkosten, Finanzierungsmitteln oder laufenden Aufwendungen oder die bauliche Änderungen zum Gegenstand haben, ergibt.
@@ -87,8 +185,7 @@ Die Wirtschaftlichkeitsberechnung muß enthalten
 
 (5) Soweit eine Berücksichtigung geänderter Verhältnisse nach dieser Verordnung nicht zulässig ist, bleiben die Verhältnisse im Zeitpunkt nach § 4 maßgebend.
 
-### § 4b — Berechnung für steuerbegünstigten Wohnraum, der mit
-Aufwendungszuschüssen oder Aufwendungsdarlehen gefördert ist
+### § 4b — Berechnung für steuerbegünstigten Wohnraum, der mit Aufwendungszuschüssen oder Aufwendungsdarlehen gefördert ist
 
 (1) Ist die Wirtschaftlichkeit für steuerbegünstigte Wohnungen, die mit Aufwendungszuschüssen oder Aufwendungsdarlehen nach § 88 des Zweiten Wohnungsbaugesetzes gefördert worden sind, zu berechnen, so sind die Vorschriften für öffentlich geförderte Wohnungen entsprechend anzuwenden. Bei der entsprechenden Anwendung von § 4 Abs. 1 sind die Verhältnisse im Zeitpunkt der Bewilligung der Aufwendungszuschüsse oder Aufwendungsdarlehen zugrunde zu legen.
 
@@ -134,6 +231,8 @@ Ist in Fällen des § 1 Abs. 1 Nr. 1 oder Nr. 3 der angemessene Kaufpreis zu ber
 
 3. in anderen Fällen der Verkehrswert in dem nach § 4 maßgebenden Zeitpunkt oder der Kaufpreis, es sei denn, daß er unangemessen hoch gewesen ist.
 
+Für den Begriff des Verkehrswertes gilt § 194 des Baugesetzbuchs. Im steuerbegünstigten Wohnungsbau dürfen neben dem Verkehrswert Kosten der Zwischenfinanzierung, Kapitalkosten und Steuerbelastungen des Baugrundstücks, die auf die Bauzeit fallen, nicht angesetzt werden. Ist die Wirtschaftlichkeitsberechnung nach § 87a des Zweiten Wohnungsbaugesetzes aufzustellen, so darf der Bauherr den Wert des Baugrundstücks nach Satz 1 ansetzen, soweit nicht mit dem Darlehens- oder Zuschußgeber vertraglich ein anderer Ansatz vereinbart ist.
+
 (2) Bei Ausbau durch Umwandlung oder Umbau darf als Wert des Baugrundstücks höchstens der Verkehrswert vergleichbarer unbebauter Grundstücke für Wohngebäude in dem nach § 4 maßgebenden Zeitpunkt angesetzt werden. Der Wert des Baugrundstücks darf nicht angesetzt werden beim Ausbau durch Umbau einer Wohnung, deren Bau bereits mit öffentlichen Mitteln oder mit Wohnungsfürsorgemitteln gefördert worden ist.
 
 (3) Soweit Preisvorschriften in dem nach § 4 maßgebenden Zeitpunkt bestanden haben, dürfen höchstens die danach zulässigen Preise zugrunde gelegt werden.
@@ -170,7 +269,28 @@ Ist in Fällen des § 1 Abs. 1 Nr. 1 oder Nr. 3 der angemessene Kaufpreis zu ber
 
 3. die auf das ansetzbare Entgelt und die nachgewiesenen Nebenkosten fallende Umsatzsteuer
 
+angesetzt werden. Höhere Entgelte und Entgelte für andere Leistungen dürfen nur angesetzt werden, soweit die nach Satz 2 Nr. 1 zulässigen Ansätze den erforderlichen Leistungen nicht gerecht werden. Die in Satz 3 bezeichneten Entgelte dürfen nur angesetzt werden, soweit
+
+1. im öffentlich geförderten sozialen Wohnungsbau die Bewilligungsstelle,
+
+2. im steuerbegünstigten oder freifinanzierten Wohnungsbau, der mit Wohnungsfürsorgemitteln gefördert worden ist, der Darlehns- oder Zuschußgeber
+
+ihnen zugestimmt hat.
+
 (3) Der Berechnung des Höchstbetrages für die Kosten der Verwaltungsleistungen ist ein Vomhundertsatz der Baukosten ohne Baunebenkosten und, soweit der Bauherr die Erschließung auf eigene Rechnung durchführt, auch der Erschließungskosten zugrunde zu legen, und zwar bei Kosten in der Stufe
+
+| 1. | bis 127.822,97 Euro einschließlich 3,40 vom Hundert, |
+| --- | --- |
+| 2. | bis 255.645,94 Euro einschließlich 3,10 vom Hundert, |
+| 3. | bis 511.291,88 Euro einschließlich 2,80 vom Hundert, |
+| 4. | bis 818.067,01 Euro einschließlich 2,50 vom Hundert, |
+| 5. | bis 1.278.229,70 Euro einschließlich 2,20 vom Hundert, |
+| 6. | bis 1.789.521,58 Euro einschließlich 1,90 vom Hundert, |
+| 7. | bis 2.556.459,41 Euro einschließlich 1,60 vom Hundert, |
+| 8. | bis 3.579.043,17 Euro einschließlich 1,30 vom Hundert, |
+| 9. | über 3.579.043,17 Euro 1,00 vom Hundert. |
+
+Die Vomhundertsätze erhöhen sich
 
 1. um 0,5 im Falle der Betreuung des Baues von Eigenheimen, Eigensiedlungen und Eigentumswohnungen sowie im Falle des Baues von Kaufeigenheimen, Trägerkleinsiedlungen und Kaufeigentumswohnungen,
 
@@ -179,6 +299,8 @@ Ist in Fällen des § 1 Abs. 1 Nr. 1 oder Nr. 3 der angemessene Kaufpreis zu ber
 3. um 0,5, wenn die Vorbereitung oder Durchführung des Bauvorhabens mit sonstigen besonderen Verwaltungsschwierigkeiten verbunden ist,
 
 4. um 1,5, wenn für den Bau eines Familienheims oder einer eigengenutzten Eigentumswohnung Selbsthilfe in Höhe von mehr als 10 vom Hundert der Baukosten geleistet wird.
+
+Erhöhungen nach den Nummern 1, 2 und 3 sowie nach den Nummern 2 und 4 dürfen nebeneinander angesetzt werden. Bei der Berechnung des Höchstbetrages für die Kosten von Verwaltungsleistungen, die bei baulichen Änderungen nach § 11 Abs. 4 bis 6 erbracht werden, sind Satz 1 und Satz 2 Nr. 3 entsprechend anzuwenden. Neben dem Höchstbetrag darf die Umsatzsteuer angesetzt werden.
 
 (4) Statt des Höchstbetrages, der sich aus den nach Absatz 3 Satz 1 oder 4 maßgebenden Kosten und dem Vomhundertsatz der entsprechenden Kostenstufe ergibt, darf der Höchstbetrag der vorangehenden Kostenstufe gewählt werden. Die aus Absatz 3 Satz 2 und 3 folgenden Erhöhungen werden in den Fällen des Absatzes 3 Satz 1 hinzugerechnet. Absatz 3 Satz 5 gilt entsprechend.
 
@@ -218,6 +340,8 @@ Ist in Fällen des § 1 Abs. 1 Nr. 1 oder Nr. 3 der angemessene Kaufpreis zu ber
 
 2. im steuerbegünstigten Wohnungsbau nach der Bezugsfertigkeit,
 
+so sind in Wirtschaftlichkeitsberechnungen, die nach diesen Zeitpunkten aufgestellt werden, die geänderten Gesamtkosten anzusetzen. Dies gilt bei einer Erhöhung der Gesamtkosten nur, wenn sie auf Umständen beruht, die der Bauherr nicht zu vertreten hat. Bei öffentlich gefördertem Wohnraum, auf den das Zweite Wohnungsbaugesetz nicht anwendbar ist, dürfen erhöhte Gesamtkosten nur angesetzt werden, wenn sie in der Schlußabrechnung oder sonst von der Bewilligungsstelle anerkannt worden sind.
+
 (2) Wertänderungen sind nicht als Änderungen der Gesamtkosten anzusehen.
 
 (3) Die Gesamtkosten können sich auch dadurch erhöhen,
@@ -233,6 +357,8 @@ Ist in Fällen des § 1 Abs. 1 Nr. 1 oder Nr. 3 der angemessene Kaufpreis zu ber
 1. im öffentlich geförderten sozialen Wohnungsbau nach der Bewilligung der öffentlichen Mittel,
 
 2. im steuerbegünstigten Wohnungsbau nach der Bezugsfertigkeit
+
+bauliche Änderungen vorgenommen worden, so dürfen die durch die Änderungen entstehenden Kosten nach den Absätzen 5 und 6 den Gesamtkosten hinzugerechnet werden. Erneuerungen, Instandhaltungen und Instandsetzungen sind keine baulichen Änderungen; jedoch fallen Instandsetzungen, die durch Maßnahmen der Modernisierung (Absatz 6) verursacht werden, unter die Modernisierung.
 
 (5) Die Kosten von baulichen Änderungen dürfen den Gesamtkosten nur hinzugerechnet werden, soweit die Änderungen
 
@@ -260,6 +386,8 @@ Sind die Bau-, Erwerbs- oder Erschließungskosten nach § 6 Abs. 4 und 5, den §
 
 3. die Eigenleistungen.
 
+Vor- oder Zwischenfinanzierungsmittel sind nicht als Finanzierungsmittel auszuweisen.
+
 (2) Werden nach § 11 Abs. 1 bis 3 geänderte Gesamtkosten angesetzt, so sind die Finanzierungsmittel auszuweisen, die zur Deckung der geänderten Gesamtkosten dienen.
 
 (3) Werden nach § 11 Abs. 4 bis 6 die Kosten von baulichen Änderungen den Gesamtkosten hinzugerechnet, so sind die Mittel, die zur Deckung dieser Kosten dienen, im Finanzierungsplan auszuweisen. Für diese Mittel gelten die Vorschriften über Finanzierungsmittel.
@@ -269,6 +397,8 @@ Sind die Bau-, Erwerbs- oder Erschließungskosten nach § 6 Abs. 4 und 5, den §
 1. im öffentlich geförderten sozialen Wohnungsbau nach der Bewilligung der öffentlichen Mittel oder
 
 2. im steuerbegünstigten Wohnungsbau nach der Bezugsfertigkeit
+
+Finanzierungsmittel durch andere Mittel ersetzt worden, so sind die neuen Mittel an der Stelle der bisherigen Finanzierungsmittel auszuweisen. Sind die Kapitalkosten der neuen Mittel zusammen mit den Kapitalkosten der Mittel, die der Deckung der einmaligen Kosten der Ersetzung dienen, höher als die Kapitalkosten der bisherigen Finanzierungsmittel, so sind die neuen Mittel nur auszuweisen, wenn die Ersetzung auf Umständen beruht, die der Bauherr nicht zu vertreten hat. Bei einem Tilgungsdarlehen ist der Betrag, der planmäßig getilgt ist, unter Hinweis hierauf in der bisherigen Weise auszuweisen; die Sätze 1 und 2 finden auf diesen Betrag keine Anwendung.
 
 (5) Sind die als Darlehen gewährten öffentlichen Mittel gemäß § 16 des Wohnungsbindungsgesetzes vorzeitig zurückgezahlt oder abgelöst worden, so sind die zur Rückzahlung oder Ablösung aufgewandten Finanzierungsmittel an der Stelle der öffentlichen Mittel auszuweisen. Der Betrag des Darlehens, der planmäßig getilgt oder bei der Ablösung erlassen ist, ist unter Hinweis hierauf in der bisherigen Weise auszuweisen.
 
@@ -287,6 +417,8 @@ Sind die Bau-, Erwerbs- oder Erschließungskosten nach § 6 Abs. 4 und 5, den §
 4. kapitalisierte Beträge wiederkehrender Leistungen, namentlich von Rentenschulden,
 
 5. Mietvorauszahlungen,
+
+die zur Deckung der Gesamtkosten dienen.
 
 (2) Vor der Bebauung vorhandene Verbindlichkeiten, die auf dem Baugrundstück dinglich gesichert sind, gelten als Fremdmittel, soweit sie den Wert des Baugrundstücks und der verwendeten Gebäudeteile nicht übersteigen.
 
@@ -342,8 +474,7 @@ Verlorene Baukostenzuschüsse sind Geld-, Sach- und Arbeitsleistungen an den Bau
 
 (weggefallen)
 
-## Vierter Abschnitt: Laufende Aufwendungen und
-Erträge
+## Vierter Abschnitt: Laufende Aufwendungen und Erträge
 
 ### § 18 — Laufende Aufwendungen
 
@@ -389,6 +520,8 @@ b) in den übrigen Fällen eine Verzinsung in Höhe von 6,5 vom Hundert.
 
 3. sonstige wiederkehrende Leistungen aus Fremdmitteln, namentlich aus Rentenschulden.
 
+Als Fremdkapitalkosten gelten auch die Erbbauzinsen. Laufende Nebenleistungen, namentlich Verwaltungskostenbeiträge, sind wie Zinsen zu behandeln.
+
 (2) Zinsen für Fremdmittel, namentlich für Tilgungsdarlehen, sind mit dem Betrage anzusetzen, der sich aus dem im Finanzierungsplan ausgewiesenen Fremdmittel mit dem maßgebenden Zinssatz errechnet.
 
 (3) Maßgebend ist, soweit nichts anderes vorgeschrieben ist, der vereinbarte Zinssatz oder, wenn die Zinsen tatsächlich nach einem niedrigeren Zinssatz zu entrichten sind, dieser, höchstens jedoch der für erste Hypotheken im Zeitpunkt nach § 4 marktübliche Zinssatz. Der niedrigere Zinssatz bleibt maßgebend
@@ -417,6 +550,8 @@ b) in den übrigen Fällen eine Verzinsung in Höhe von 6,5 vom Hundert.
 
 3. im sonstigen Wohnungsbau von gemeinnützigen Wohnungsunternehmen die Anerkennungsbehörde
 
+zustimmt. Dem höheren Ansatz soll zugestimmt werden, soweit der seit dem 1. Januar 1971 zulässige Ansatz unter Berücksichtigung aller Umstände des Einzelfalles für den Vermieter zu einer unbilligen Härte führen würde. Dem Ansatz von Zinsersatz für Mietvorauszahlungen oder Mieterdarlehen darf nicht zugestimmt werden.
+
 ### § 23 — Änderung der Kapitalkosten
 
 (1) Hat sich der Zins- oder Tilgungssatz für ein Fremdmittel geändert
@@ -424,6 +559,8 @@ b) in den übrigen Fällen eine Verzinsung in Höhe von 6,5 vom Hundert.
 1. im öffentlich geförderten sozialen Wohnungsbau nach der Bewilligung der öffentlichen Mittel gegenüber dem bei der Bewilligung auf Grund der Wirtschaftlichkeitsberechnung zugrunde gelegten Satz,
 
 2. im steuerbegünstigten Wohnungsbau nach der Bezugsfertigkeit,
+
+so sind in Wirtschaftlichkeitsberechnungen, die nach diesen Zeitpunkten aufgestellt werden, die Kapitalkosten anzusetzen, die sich auf Grund der Änderung nach Maßgabe des § 21 oder des § 22 ergeben. Dies gilt bei einer Erhöhung der Kapitalkosten nur, wenn sie auf Umständen beruht, die der Bauherr nicht zu vertreten hat, und nur insoweit, als der Kapitalkostenbetrag im Rahmen des § 21 oder des § 22 den Betrag nicht übersteigt, der sich aus der Verzinsung des Fremdmittels zu dem bei der Kapitalkostenerhöhung marktüblichen Zinssatz für erste Hypotheken ergibt.
 
 (2) Bei einer Änderung der in § 21 Abs. 4 bezeichneten Fremdkapitalkosten gilt Absatz 1 entsprechend. Übersteigt der erhöhte Erbbauzins den nach Absatz 1 ermittelten Betrag, so darf der übersteigende Betrag im öffentlich geförderten sozialen Wohnungsbau nur mit Zustimmung der Bewilligungsstelle in der Wirtschaftlichkeitsberechnung angesetzt werden. Die Zustimmung ist zu erteilen, soweit die Erhöhung auf Umständen beruht, die der Bauherr nicht zu vertreten hat, und unter Berücksichtigung aller Umstände nach § 9a des Erbbaurechtsgesetzes nicht unbillig ist. Im steuerbegünstigten Wohnungsbau darf der übersteigende Betrag angesetzt werden, soweit die Voraussetzungen der Zustimmung nach Satz 3 gegeben sind.
 
@@ -467,6 +604,19 @@ b) in den übrigen Fällen eine Verzinsung in Höhe von 6,5 vom Hundert.
 
 (2) Die Abschreibung soll bei Gebäuden 1 vom Hundert der Baukosten, bei Erbbaurechten 1 vom Hundert der Gesamtkosten nicht übersteigen, sofern nicht besondere Umstände eine Überschreitung rechtfertigen.
 
+(3) Als besondere Abschreibung für Anlagen und Einrichtungen dürfen zusätzlich angesetzt werden von den in der Wirtschaftlichkeitsberechnung enthaltenen Kosten
+
+| 1. | der Öfen und Herde | 3 vom Hundert, |
+| --- | --- | --- |
+| 2. | der Einbaumöbel | 3 vom Hundert, |
+| 3. | der Anlagen und der Geräte zur Versorgung mit Warmwasser, sofern sie nicht mit einer Sammelheizung verbunden sind, | 4 vom Hundert, |
+| 4. | der Sammelheizung einschließlich einer damit verbundenen Anlage zur Versorgung mit Warmwasser | 3 vom Hundert, |
+| 5. | der Hausanlage bei eigenständig gewerblicher Lieferung von Wärme | 0,5 vom Hundert |
+| und einer damit verbundenen Anlage zur Versorgung mit Warmwasser | 4 vom Hundert, |  |
+| 6. | des Aufzugs | 2 vom Hundert, |
+| 7. | der Gemeinschaftsantenne | 9 vom Hundert, |
+| 8. | der maschinellen Wascheinrichtung | 9 vom Hundert. |
+
 ### § 26 — Verwaltungskosten
 
 (1) Verwaltungskosten sind die Kosten der zur Verwaltung des Gebäudes oder der Wirtschaftseinheit erforderlichen Arbeitskräfte und Einrichtungen, die Kosten der Aufsicht sowie der Wert der vom Vermieter persönlich geleisteten Verwaltungsarbeit. Zu den Verwaltungskosten gehören auch die Kosten für die gesetzlichen oder freiwilligen Prüfungen des Jahresabschlusses und der Geschäftsführung.
@@ -499,6 +649,8 @@ b) in den übrigen Fällen eine Verzinsung in Höhe von 6,5 vom Hundert.
 
 3. für Wohnungen, deren Bezugsfertigkeit am Ende des Kalenderjahres mindestens 32 Jahre zurückliegt, höchstens 11,50 Euro.
 
+Diese Sätze verringern sich bei eigenständig gewerblicher Leistung von Wärme im Sinne des § 1 Abs. 2 Nr. 2 der Verordnung über Heizkostenabrechnung in der Fassung der Bekanntmachung vom 20. Januar 1989 (BGBl. I S. 115) um 0,20 Euro. Diese Sätze erhöhen sich für Wohnungen, für die ein maschinell betriebener Aufzug vorhanden ist, um 1 Euro.
+
 (3) Trägt der Mieter die Kosten für kleine Instandhaltungen in der Wohnung, so verringern sich die Sätze nach Absatz 2 um 1,05 Euro. Die kleinen Instandhaltungen umfassen nur das Beheben kleiner Schäden an den Installationsgegenständen für Elektrizität, Wasser und Gas, den Heiz- und Kocheinrichtungen, den Fenster- und Türverschlüssen sowie den Verschlußvorrichtungen von Fensterläden.
 
 (4) Die Kosten der Schönheitsreparaturen in Wohnungen sind in den Sätzen nach Absatz 2 nicht enthalten. Trägt der Vermieter die Kosten dieser Schönheitsreparaturen, so dürfen sie höchstens mit 8,50 Euro je Quadratmeter Wohnfläche im Jahr angesetzt werden. Schönheitsreparaturen umfassen nur das Tapezieren, Anstreichen oder Kalken der Wände und Decken, das Streichen der Fußböden, Heizkörper einschließlich Heizrohre, der Innentüren sowie der Fenster und Außentüren von innen.
@@ -525,6 +677,8 @@ Mietausfallwagnis ist das Wagnis einer Ertragsminderung, die durch uneinbringlic
 
 2. im steuerbegünstigten Wohnungsbau nach der Bezugsfertigkeit,
 
+so sind in Wirtschaftlichkeitsberechnungen, die nach diesen Zeitpunkten aufgestellt werden, die geänderten Kosten anzusetzen. Dies gilt bei einer Erhöhung dieser Kosten nur, wenn sie auf Umständen beruht, die der Bauherr nicht zu vertreten hat. Die Verwaltungskosten dürfen bis zu der in § 26 zugelassenen Höhe, die Instandhaltungskosten bis zu der in § 28 zugelassenen Höhe ohne Nachweis einer Kostenerhöhung angesetzt werden, es sei denn, daß der Ansatz im Einzelfall unter Berücksichtigung der jeweiligen Verhältnisse nicht angemessen ist. Eine Überschreitung der für die Verwaltungskosten und die Instandhaltungskosten zugelassenen Sätze ist nicht zulässig.
+
 (2) Der Ansatz für die Abschreibung ist in Wirtschaftlichkeitsberechnungen, die nach den in Absatz 1 bezeichneten Zeitpunkten aufgestellt werden, zu ändern, wenn nach § 11 Abs. 1 bis 3 geänderte Gesamtkosten angesetzt werden; eine Änderung des für die Abschreibung angesetzten Vomhundertsatzes ist unzulässig.
 
 (3) Der Ansatz für das Mietausfallwagnis ist in Wirtschaftlichkeitsberechnungen, die nach den in Absatz 1 bezeichneten Zeitpunkten aufgestellt werden, zu ändern, wenn sich die Jahresmiete ändert; eine Änderung des Vomhundertsatzes für das Mietausfallwagnis ist zulässig, wenn sich die Voraussetzungen für seine Bemessung nachhaltig geändert haben.
@@ -539,8 +693,7 @@ Mietausfallwagnis ist das Wagnis einer Ertragsminderung, die durch uneinbringlic
 
 (3) Wird die Wirtschaftlichkeitsberechnung aufgestellt, um für Wohnraum die zur Deckung der laufenden Aufwendungen erforderliche Miete (Kostenmiete) zu ermitteln, so ist der Gesamtbetrag der Erträge in derselben Höhe wie der Gesamtbetrag der laufenden Aufwendungen auszuweisen. Aus dem nach Abzug der Vergütungen verbleibenden Betrag ist die Miete nach den für ihre Ermittlung maßgebenden Vorschriften zu berechnen.
 
-## Fünfter Abschnitt: Besondere Arten der
-Wirtschaftlichkeitsberechnung
+## Fünfter Abschnitt: Besondere Arten der Wirtschaftlichkeitsberechnung
 
 ### § 32 — Voraussetzungen für besondere Arten der Wirtschaftlichkeitsberechnung
 
@@ -555,6 +708,8 @@ Wirtschaftlichkeitsberechnung
 1. durch Gewährung öffentlicher Mittel als Darlehen oder Zuschüsse zur Deckung von laufenden Aufwendungen, Fremdkapitalkosten, Annuitäten oder Bewirtschaftungskosten (§ 18 Abs. 2) oder
 
 2. durch Gewährung von höheren, der nachstelligen Finanzierung dienenden öffentlichen Baudarlehen.
+
+Anstelle einer besonderen Form der Wirtschaftlichkeitsberechnung nach Satz 1 darf eine Wirtschaftlichkeitsberechnung nach den Vorschriften des Ersten bis Vierten Abschnitts aufgestellt werden, wenn eine Senkung der laufenden Aufwendungen für den begünstigten Wohnraum auf Grund von Umständen, die vom Bauherrn nicht zu vertreten sind, nicht mehr erzielt werden kann oder die besondere Zweckbestimmung für diesen Teil des Wohnraums entfallen ist.
 
 (4a) Ist eine Wirtschaftlichkeitsberechnung nach den Vorschriften des Ersten bis Vierten Abschnitts oder nach den Absätzen 1 bis 4 aufgestellt worden, bleibt diese als Teilwirtschaftlichkeitsberechnung für den Wohnraum, der Gegenstand ihrer Berechnung ist, weiterhin maßgebend, wenn neuer Wohnraum durch Ausbau oder Erweiterung des Gebäudes oder der zur Wirtschaftseinheit gehörenden Gebäude geschaffen worden ist. Ist für den neu geschaffenen Wohnraum eine Wirtschaftlichkeitsberechnung erforderlich, ist sie als Teilwirtschaftlichkeitsberechnung aufzustellen.
 
@@ -588,8 +743,7 @@ In der Teilwirtschaftlichkeitsberechnung ist die Gegenüberstellung der laufende
 
 In der Teilwirtschaftlichkeitsberechnung sind zur Deckung der angesetzten anteiligen Gesamtkosten die Finanzierungsmittel, die nur für den Teil des Gebäudes oder der Wirtschaftseinheit bestimmt sind, der Gegenstand der Berechnung ist, in voller Höhe im Finanzierungsplan auszuweisen. Die anderen Finanzierungsmittel sind angemessen zu verteilen.
 
-### § 36 — Laufende Aufwendungen und Erträge in der
-Teilwirtschaftlichkeitsberechnung
+### § 36 — Laufende Aufwendungen und Erträge in der Teilwirtschaftlichkeitsberechnung
 
 (1) In der Teilwirtschaftlichkeitsberechnung sind die laufenden Aufwendungen anzusetzen, die für den Teil des Gebäudes oder der Wirtschaftseinheit, der Gegenstand der Berechnung ist, entstehen.
 
@@ -618,6 +772,8 @@ Teilwirtschaftlichkeitsberechnung
 1. von dem Teil der laufenden Aufwendungen, der auf den begünstigten Wohnraum fällt, die für die höheren öffentlichen Baudarlehen angesetzten Rechnungszinsen,
 
 2. von dem Teil der laufenden Aufwendungen, der auf den anderen Wohnraum fällt, die für die anderen öffentlichen Baudarlehen angesetzten Rechnungszinsen.
+
+Die Zinsen, die sich nach § 21 Abs. 2 und 3 für die öffentlichen Baudarlehen ergeben, sind sodann jeweils hinzuzurechnen.
 
 (4) Absatz 3 gilt sinngemäß, wenn Darlehen oder Zuschüsse zur Senkung der Kapitalkosten von Fremdmitteln unmittelbar dem Gläubiger gewährt werden und für den begünstigten Wohnraum höhere Fremdmittel dieser Art ausgewiesen sind als für den anderen Wohnraum; Absatz 2 ist in diesem Falle nicht anzuwenden.
 
@@ -671,7 +827,11 @@ Teilwirtschaftlichkeitsberechnung
 
 1. bei einem Eigenheim, einer Kleinsiedlung oder einem Kaufeigenheim für das Gebäude,
 
-2. bei einer eigengenutzten Eigentumswohnung oder einer Kaufeigentumswohnunga)für die im Sondereigentum stehende Wohnung und den damit verbundenen Miteigentumsanteil an dem gemeinschaftlichen Eigentum oder b)in der Weise, daß die Berechnung für die Eigentumswohnungen oder Kaufeigentumswohnungen des Gebäudes oder der Wirtschaftseinheit (§ 2 Abs. 2) zusammengefaßt und die Gesamtkosten nach dem Verhältnis der Miteigentumsanteile aufgeteilt werden, für die im Sondereigentum stehende Wohnung und den damit verbundenen Miteigentumsanteil an dem gemeinschaftlichen Eigentum oder in der Weise, daß die Berechnung für die Eigentumswohnungen oder Kaufeigentumswohnungen des Gebäudes oder der Wirtschaftseinheit (§ 2 Abs. 2) zusammengefaßt und die Gesamtkosten nach dem Verhältnis der Miteigentumsanteile aufgeteilt werden,
+2. bei einer eigengenutzten Eigentumswohnung oder einer Kaufeigentumswohnung
+
+a) für die im Sondereigentum stehende Wohnung und den damit verbundenen Miteigentumsanteil an dem gemeinschaftlichen Eigentum oder
+
+b) in der Weise, daß die Berechnung für die Eigentumswohnungen oder Kaufeigentumswohnungen des Gebäudes oder der Wirtschaftseinheit (§ 2 Abs. 2) zusammengefaßt und die Gesamtkosten nach dem Verhältnis der Miteigentumsanteile aufgeteilt werden,
 
 3. bei einer Wohnung in der Rechtsform des eigentumsähnlichen Dauerwohnrechts für die Wohnung und den Teil des Grundstücks, auf den sich das Dauerwohnrecht erstreckt.
 
@@ -737,6 +897,8 @@ Teilwirtschaftlichkeitsberechnung
 
 3. die Ausgaben für die Instandhaltung.
 
+Die Vorschriften der §§ 24, 28 und 30 sind entsprechend anzuwenden.
+
 (2) § 26 ist entsprechend anzuwenden mit der Maßgabe, daß bei Eigentumswohnungen, Kaufeigentumswohnungen oder Wohnungen in der Rechtsform des eigentumsähnlichen Dauerwohnrechts als Ausgaben für die Verwaltung höchstens 275 Euro angesetzt werden dürfen. Der in Satz 1 bezeichnete Betrag verändert sich entsprechend § 26 Abs. 4.
 
 (3) § 27 ist entsprechend anzuwenden mit der Maßgabe, daß als Betriebskosten angesetzt werden dürfen
@@ -752,6 +914,14 @@ Teilwirtschaftlichkeitsberechnung
 5. Kosten der Schornsteinreinigung,
 
 6. Kosten der Sach- und Haftpflichtversicherung.
+
+Bei einer Eigentumswohnung, einer Kaufeigentumswohnung und einer Wohnung in der Rechtsform des eigentumsähnlichen Dauerwohnrechts dürfen als Betriebskosten außerdem angesetzt werden
+
+1. Kosten des Betriebes des Fahrstuhls,
+
+2. Kosten der Gebäudereinigung und Ungezieferbekämpfung,
+
+3. Kosten für den Hauswart.
 
 ## Teil IV: Wohnflächenberechnung
 
@@ -803,15 +973,109 @@ Diese Verordnung gilt nicht im Saarland.
 
 (Inkrafttreten)
 
-### Anlage 1 — (zu § 5 Abs. 5)
+### Anlage 1 — (zu § 5 Abs. 5) Aufstellung der Gesamtkosten
+
+Fundstelle des Originaltextes: BGBl. I 1990, 2198 - 2199
+
+Die Gesamtkosten bestehen aus: I. Kosten des Baugrundstücks Zu den Kosten des Baugrundstücks gehören:
 
 1. Der Wert des Baugrundstücks
 
-2. Die Erwerbskosten Hierzu gehören alle durch den Erwerb des Baugrundstücks verursachten Nebenkosten, z. B. Gerichts- und Notarkosten, Maklerprovisionen, Grunderwerbsteuern, Vermessungskosten, Gebühren für Wertberechnungen und amtliche Genehmigungen, Kosten der Bodenuntersuchung zur Beurteilung des Grundstückswertes. Zu den Erwerbskosten gehören auch Kosten, die im Zusammenhang mit einer das Baugrundstück betreffenden freiwilligen oder gesetzlich geregelten Umlegung, Zusammenlegung oder Grenzregelung (Bodenordnung) entstehen, außer den Kosten der dem Bauherrn dabei obliegenden Verwaltungsleistungen.
+2. Die Erwerbskosten
 
-3. Die Erschließungskosten Hierzu gehören:a)Abfindungen und Entschädigungen an Mieter, Pächter und sonstige Dritte zur Erlangung der freien Verfügung über das Baugrundstück,b)Kosten für das Herrichten des Baugrundstücks, z. B. Abräumen, Abholzen, Roden, Bodenbewegung, Enttrümmern, Gesamtabbruch,c)Kosten der öffentlichen Entwässerungs- und Versorgungsanlagen, die nicht Kosten der Gebäude oder der Außenanlagen sind, und Kosten öffentlicher Flächen für Straßen, Freiflächen und dgl., soweit diese Kosten vom Grundstückseigentümer auf Grund gesetzlicher Bestimmungen (z. B. Anliegerleistungen) oder vertraglicher Vereinbarungen (z. B. Unternehmerstraßen) zu tragen und vom Bauherrn zu übernehmen sind,d)Kosten der nichtöffentlichen Entwässerungs- und Versorgungsanlagen, die nicht Kosten der Gebäude oder der Außenanlagen sind, und Kosten nichtöffentlicher Flächen für Straßen, Freiflächen und dgl., wie Privatstraßen, Abstellflächen für Kraftfahrzeuge, wenn es sich um Daueranlagen handelt, d. h. um Anlagen, die auch nach etwaigem Abgang der Bauten im Rahmen der allgemeinen Ortsplanung bestehen bleiben müssen,e)andere einmalige Abgaben, die vom Bauherrn nach gesetzlichen Bestimmungen verlangt werden (z. B. Bauabgaben, Ansiedlungsleistungen, Ausgleichsbeträge). Abfindungen und Entschädigungen an Mieter, Pächter und sonstige Dritte zur Erlangung der freien Verfügung über das Baugrundstück, Kosten für das Herrichten des Baugrundstücks, z. B. Abräumen, Abholzen, Roden, Bodenbewegung, Enttrümmern, Gesamtabbruch, Kosten der öffentlichen Entwässerungs- und Versorgungsanlagen, die nicht Kosten der Gebäude oder der Außenanlagen sind, und Kosten öffentlicher Flächen für Straßen, Freiflächen und dgl., soweit diese Kosten vom Grundstückseigentümer auf Grund gesetzlicher Bestimmungen (z. B. Anliegerleistungen) oder vertraglicher Vereinbarungen (z. B. Unternehmerstraßen) zu tragen und vom Bauherrn zu übernehmen sind, Kosten der nichtöffentlichen Entwässerungs- und Versorgungsanlagen, die nicht Kosten der Gebäude oder der Außenanlagen sind, und Kosten nichtöffentlicher Flächen für Straßen, Freiflächen und dgl., wie Privatstraßen, Abstellflächen für Kraftfahrzeuge, wenn es sich um Daueranlagen handelt, d. h. um Anlagen, die auch nach etwaigem Abgang der Bauten im Rahmen der allgemeinen Ortsplanung bestehen bleiben müssen, andere einmalige Abgaben, die vom Bauherrn nach gesetzlichen Bestimmungen verlangt werden (z. B. Bauabgaben, Ansiedlungsleistungen, Ausgleichsbeträge).
+Hierzu gehören alle durch den Erwerb des Baugrundstücks verursachten Nebenkosten, z. B. Gerichts- und Notarkosten, Maklerprovisionen, Grunderwerbsteuern, Vermessungskosten, Gebühren für Wertberechnungen und amtliche Genehmigungen, Kosten der Bodenuntersuchung zur Beurteilung des Grundstückswertes.
 
-### Anlage 2 — (zu den §§ 11a und 34 Abs. 1)
+Zu den Erwerbskosten gehören auch Kosten, die im Zusammenhang mit einer das Baugrundstück betreffenden freiwilligen oder gesetzlich geregelten Umlegung, Zusammenlegung oder Grenzregelung (Bodenordnung) entstehen, außer den Kosten der dem Bauherrn dabei obliegenden Verwaltungsleistungen.
+
+3. Die Erschließungskosten
+
+Hierzu gehören:
+
+a) Abfindungen und Entschädigungen an Mieter, Pächter und sonstige Dritte zur Erlangung der freien Verfügung über das Baugrundstück,
+
+b) Kosten für das Herrichten des Baugrundstücks, z. B. Abräumen, Abholzen, Roden, Bodenbewegung, Enttrümmern, Gesamtabbruch,
+
+c) Kosten der öffentlichen Entwässerungs- und Versorgungsanlagen, die nicht Kosten der Gebäude oder der Außenanlagen sind, und Kosten öffentlicher Flächen für Straßen, Freiflächen und dgl., soweit diese Kosten vom Grundstückseigentümer auf Grund gesetzlicher Bestimmungen (z. B. Anliegerleistungen) oder vertraglicher Vereinbarungen (z. B. Unternehmerstraßen) zu tragen und vom Bauherrn zu übernehmen sind,
+
+d) Kosten der nichtöffentlichen Entwässerungs- und Versorgungsanlagen, die nicht Kosten der Gebäude oder der Außenanlagen sind, und Kosten nichtöffentlicher Flächen für Straßen, Freiflächen und dgl., wie Privatstraßen, Abstellflächen für Kraftfahrzeuge, wenn es sich um Daueranlagen handelt, d. h. um Anlagen, die auch nach etwaigem Abgang der Bauten im Rahmen der allgemeinen Ortsplanung bestehen bleiben müssen,
+
+e) andere einmalige Abgaben, die vom Bauherrn nach gesetzlichen Bestimmungen verlangt werden (z. B. Bauabgaben, Ansiedlungsleistungen, Ausgleichsbeträge).
+
+II. Baukosten Zu den Baukosten gehören:
+
+1. Die Kosten der Gebäude
+
+Das sind die Kosten (getrennt nach der Art der Gebäude oder Gebäudeteile) sämtlicher Bauleistungen, die für die Errichtung der Gebäude erforderlich sind.
+
+Zu den Kosten der Gebäude gehören auch
+
+die Kosten aller eingebauten oder mit den Gebäuden fest verbundenen Sachen, z. B. Anlagen zur Beleuchtung, Erwärmung, Kühlung und Lüftung von Räumen und zur Versorgung mit Elektrizität, Gas, Kalt- und Warmwasser (bauliche Betriebseinrichtungen), bis zum Hausanschluß an die Außenanlagen, Öfen, Koch- und Waschherde, Bade- und Wascheinrichtungen, eingebaute Rundfunkanlagen, Gemeinschaftsantennen, Blitzschutzanlagen, Luftschutzanlagen, Luftschutzvorsorgeanlagen, bildnerischer und malerischer Schmuck an und in Gebäuden, eingebaute Möbel,
+
+die Kosten aller vom Bauherrn erstmalig zu beschaffenden, nicht eingebauten oder nicht fest verbundenen Sachen an und in den Gebäuden, die zur Benutzung und zum Betrieb der baulichen Anlagen erforderlich sind oder zum Schutz der Gebäude dienen, z. B. Öfen, Koch- und Waschherde, Bade- und Wascheinrichtungen, soweit sie nicht unter den vorstehenden Absatz fallen, Aufsteckschlüssel für innere Leitungshähne und -ventile, Bedienungseinrichtungen für Sammelheizkessel (Schaufeln, Schürstangen usw.), Dachaussteige- und Schornsteinleitern, Feuerlöschanlagen (Schläuche, Stand- und Strahlrohre für eingebaute Feuerlöschanlagen), Schlüssel für Fenster- und Türverschlüsse usw..
+
+Zu den Kosten der Gebäude gehören auch die Kosten von Teilabbrüchen innerhalb der Gebäude sowie der etwa angesetzte Wert verwendeter Gebäudeteile.
+
+2. Die Kosten der Außenanlagen
+
+Das sind die Kosten sämtlicher Bauleistungen, die für die Herstellung der Außenanlagen erforderlich sind.
+
+Hierzu gehören
+
+a) die Kosten der Entwässerungs- und Versorgungsanlagen vom Hausanschluß ab bis an das öffentliche Netz oder an nichtöffentliche Anlagen, die Daueranlagen sind (I 3 d), außerdem alle anderen Entwässerungs- und Versorgungsanlagen außerhalb der Gebäude, Kleinkläranlagen, Sammelgruben, Brunnen, Zapfstellen usw.,
+
+b) die Kosten für das Anlegen von Höfen, Wegen und Einfriedungen, nichtöffentlichen Spielplätzen usw.,
+
+c) die Kosten der Gartenanlagen und Pflanzungen, die nicht zu den besonderen Betriebseinrichtungen gehören, der nicht mit einem Gebäude verbundenen Freitreppen, Stützmauern, fest eingebauten Flaggenmaste, Teppichklopfstangen, Wäschepfähle usw.,
+
+d) die Kosten sonstiger Außenanlagen, z. B. Luftschutzaußenanlagen, Kosten für Teilabbrüche außerhalb der Gebäude, soweit sie nicht zu den Kosten für das Herrichten des Baugrundstücks gehören.
+
+Zu den Kosten der Außenanlagen gehören auch
+
+die Kosten aller eingebauten oder mit den Außenanlagen fest verbundenen Sachen,
+
+die Kosten aller vom Bauherrn erstmalig zu beschaffenden, nicht eingebauten oder nicht fest verbundenen Sachen an und in den Außenanlagen, z. B. Aufsteckschlüssel für äußere Leitungshähne und -ventile, Feuerlöschanlagen (Schläuche, Stand- und Strahlrohre für äußere Feuerlöschanlagen).
+
+3. Die Baunebenkosten
+
+Das sind
+
+a) Kosten der Architekten- und Ingenieurleistungen; diese Leistungen umfassen namentlich Planungen, Ausschreibungen, Bauleitung, Bauführung und Bauabrechnung,
+
+b) Kosten der dem Bauherrn obliegenden Verwaltungsleistungen bei Vorbereitung und Durchführung des Bauvorhabens,
+
+c) Kosten der Behördenleistungen; hierzu gehören die Kosten der Prüfungen und Genehmigungen der Behörden oder Beauftragten der Behörden,
+
+d) folgende Kosten:
+
+aa) Kosten der Beschaffung der Finanzierungsmittel, z. B. Maklerprovisionen, Gerichts- und Notarkosten, einmalige Geldbeschaffungskosten (Hypothekendisagio, Kreditprovisionen und Spesen, Wertberechnungs- und Bearbeitungsgebühren, Bereitstellungskosten usw.),
+
+bb) Kapitalkosten und Erbbauzinsen, die auf die Bauzeit entfallen,
+
+cc) Kosten der Beschaffung und Verzinsung der Zwischenfinanzierungsmittel einschließlich der gestundeten Geldbeschaffungskosten (Disagiodarlehen),
+
+dd) Steuerbelastungen des Baugrundstücks, die auf die Bauzeit entfallen,
+
+ee) Kosten der Beschaffung von Darlehen und Zuschüssen zur Deckung von laufenden Aufwendungen, Fremdkapitalkosten, Annuitäten und Bewirtschaftungskosten,
+
+e) sonstige Nebenkosten, z. B. die Kosten der Bauversicherungen während der Bauzeit, der Bauwache, der Baustoffprüfungen des Bauherrn, der Grundsteinlegungs- und Richtfeier.
+
+4. Die Kosten der besonderen Betriebseinrichtungen
+
+Das sind z. B. die Kosten für Personen- und Lastenaufzüge, Müllbeseitigungsanlagen, Hausfernsprecher, Uhrenanlagen, gemeinschaftliche Wasch- und Badeeinrichtungen usw..
+
+5. Die Kosten des Gerätes und sonstiger Wirtschaftsausstattungen
+
+Das sind
+
+die Kosten für alle vom Bauherrn erstmalig zu beschaffenden beweglichen Sachen, die nicht unter die Kosten der Gebäude oder der Außenanlagen fallen, z. B. Asche- und Müllkästen, abnehmbare Fahnen, Fenster- und Türbehänge, Feuerlösch- und Luftschutzgerät, Haus- und Stallgerät usw.,
+
+die Kosten für Wirtschaftsausstattungen bei Kleinsiedlungen usw., z. B. Ackergerät, Dünger, Kleinvieh, Obstbäume, Saatgut.
+
+### Anlage 2 — (zu den §§ 11a und 34 Abs. 1) Berechnung des umbauten Raumes
+
+(Fundstelle des Originaltextes: BGBl. I 1990, 2200)
+
+Der umbaute Raum ist in cbm anzugeben. 1.1 Voll anzurechnen ist der umbaute Raum eines Gebäudes, der umschlossen wird: 1.11 seitlich von den Außenflächen der Umfassungen, 1.12 unten 1.121 bei unterkellerten Gebäuden von den Oberflächen der untersten Geschoßfußböden, 1.122 bei nichtunterkellerten Gebäuden von der Oberfläche des Geländes. Liegt der Fußboden des untersten Geschosses tiefer als das Gelände, gilt Abschnitt 1.121, 1.13 oben 1.131 bei nichtausgebautem Dachgeschoß von den Oberflächen der Fußböden über den obersten Vollgeschossen, 1.132 bei ausgebautem Dachgeschoß, bei Treppenhausköpfen und Fahrstuhlschächten von den Außenflächen der umschließenden Wände und Decken. (Bei Ausbau mit Leichtbauplatten sind die begrenzenden Außenflächen durch die Außen- oder Oberkante der Teile zu legen, welche diese Platten unmittelbar tragen), 1.133 bei Dachdecken, die gleichzeitig die Decke des obersten Vollgeschosses bilden, von den Oberflächen der Tragdecke oder Balkenlage, 1.134 bei Gebäuden oder Bauteilen ohne Geschoßdecken von den Außenflächen des Daches, vgl. Abschnitt 1.35. 1.2 Mit einem Drittel anzurechnen ist der umbaute Raum des nichtausgebauten Dachraumes, der umschlossen wird von den Flächen nach Abschnitt 1.131 oder 1.132 und den Außenflächen des Daches. 1.3 Bei den Berechnungen nach Abschnitt 1.1 und 1.2 ist: 1.31 die Gebäudegrundfläche nach den Rohbaumaßen des Erdgeschosses zu berechnen, 1.32 bei wesentlich verschiedenen Geschoßgrundflächen der umbaute Raum geschoßweise zu berechnen, 1.33 nicht abzuziehen der umbaute Raum, der gebildet wird von: 1.331 äußeren Leibungen von Fenstern und Türen und äußeren Nischen in den Umfassungen, 1.332 Hauslauben (Loggien), d. h. an höchstens zwei Seitenflächen offenen, im übrigen umbauten Räumen, 1.34 nicht hinzuzurechnen der umbaute Raum, den folgende Bauteile bilden: 1.341 stehende Dachfenster und Dachaufbauten mit einer vorderen Ansichtsfläche bis zu je 2 qm (Dachaufbauten mit größerer Ansichtsfläche siehe Abschnitt 1.42), 1.342 Balkonplatten und Vordächer bis zu 0,5 m Ausladung (weiter ausladende Balkonplatten und Vordächer siehe Abschnitt 1.44), 1.343 Dachüberstände, Gesimse, ein bis drei nicht unterkellerte, vorgelagerte Stufen, Wandpfeiler, Halbsäulen und Pilaster, 1.344 Gründungen gewöhnlicher Art, deren Unterfläche bei unterkellerten Bauten nicht tiefer als 0,5 m unter der Oberfläche des Kellergeschoßfußbodens, bei nichtunterkellerten Bauten nicht tiefer als 1 m unter der Oberfläche des umgebenden Geländes liegt (Gründungen außergewöhnlicher Art und Tiefe siehe Abschnitt 1.48), 1.345 Kellerlichtschächte und Lichtgräben, 1.35 für Teile eines Baues, deren Innenraum ohne Zwischendecken bis zur Dachfläche durchgeht, der umbaute Raum getrennt zu berechnen, vgl. Abschnitt 1.134, 1.36 für zusammenhängende Teile eines Baues, die sich nach dem Zweck und deshalb in der Art des Ausbaues wesentlich von den übrigen Teilen unterscheiden, der umbaute Raum getrennt zu berechnen. 1.4 Von der Berechnung des umbauten Raumes nicht erfaßt werden folgende (besonders zu veranschlagende) Bauausführungen und Bauteile: 1.41 geschlossene Anbauten in leichter Bauart und mit geringwertigem Ausbau und offene Anbauten, wie Hallen, Überdachungen (mit oder ohne Stützen) von Lichthöfen, Unterfahrten auf Stützen, Veranden, 1.42 Dachaufbauten mit vorderen Ansichtsflächen von mehr als 2 qm und Dachreiter, 1.43 Brüstungen von Balkonen und begehbaren Dachflächen, 1.44 Balkonplatten und Vordächer mit mehr als 0,5 m Ausladung, 1.45 Freitreppen mit mehr als 3 Stufen und Terrassen (und ihre Brüstungen), 1.46 Füchse, Gründungen für Kessel und Maschinen, 1.47 freistehende Schornsteine und der Teil von Hausschornsteinen, der mehr als 1 m über den Dachfirst hinausragt, 1.48 Gründungen außergewöhnlicher Art, wie Pfahlgründungen und Gründungen außergewöhnlicher Tiefe, deren Unterfläche tiefer liegt als im Abschnitt 1.344 angegeben, 1.49 wasserdruckhaltende Dichtungen.
 
 ### Anlage 3
 

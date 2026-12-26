@@ -3,6 +3,7 @@
 **Abkürzung:** ÜbPrV
 **Ausfertigungsdatum:** 2017-05-08
 **Stand:** Geändert durch Art. 81 V v. 9.12.2019 I 2153
+**Hinweis:** Ersetzt V 806-21-7-75 v. 18.5.2004 I 1004 (ÜDolmPrV)
 
 ---
 
@@ -46,6 +47,8 @@ Diese Verordnung regelt die Prüfung zum anerkannten Fortbildungsabschluss Gepr�
 
 2. gehobene fremdsprachliche Kenntnisse und übersetzungsmethodische Fertigkeiten in der jeweiligen Zielsprache sowie gehobene wirtschaftsbezogene Kenntnisse, erlangt durch ausreichende wissenschaftliche oder praktische Tätigkeit.
 
+Die Voraussetzungen nach den Nummern 1 und 2 sind in der Regel durch den Nachweis einer erfolgreich abgelegten öffentlich-rechtlichen Prüfung sowie durch die Bestätigung der Teilnahme an entsprechenden Qualifizierungsmaßnahmen nachzuweisen.
+
 (2) Die Berufspraxis nach Absatz 1 muss der Fortbildung zum Geprüften Übersetzer und zur Geprüften Übersetzerin dienlich sein und wesentliche Bezüge zu den Aufgaben nach § 2 Absatz 3 haben.
 
 (3) Abweichend von Absatz 1 ist zur Prüfung auch zuzulassen, wer durch Vorlage von Zeugnissen oder auf andere Weise glaubhaft macht, Fertigkeiten, Kenntnisse und Fähigkeiten erworben zu haben, die der beruflichen Handlungsfähigkeit entsprechen und die Zulassung zur Prüfung rechtfertigen.
@@ -81,6 +84,8 @@ Diese Verordnung regelt die Prüfung zum anerkannten Fortbildungsabschluss Gepr�
 8. Recht und
 
 9. Politik.
+
+Interkulturelle Fähigkeiten und Fertigkeiten sowie landeskundliche Kenntnisse der jeweiligen Zielkultur sind für alle Handlungsbereiche grundlegend.
 
 ### § 5 — Handlungsbereich „Übersetzen aus der und in die Fremdsprache“
 
@@ -178,6 +183,8 @@ Diese Verordnung regelt die Prüfung zum anerkannten Fortbildungsabschluss Gepr�
 
 (4) Die Aufgabenstellung der schriftlichen Prüfung ist so zu gestalten, dass die Handlungsbereiche nach § 4 Absatz 1 Nummer 1 und 2 abgedeckt werden.
 
+> (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++) (+++ § 10: zur Anwendung vgl. § 12 +++)
+
 ### § 11 — Übersetzungsprojekt mit anschließendem Fachgespräch
 
 (1) Das Übersetzungsprojekt ist nach erfolgreichem Abschluss der schriftlichen Prüfung durchzuführen.
@@ -195,6 +202,8 @@ Diese Verordnung regelt die Prüfung zum anerkannten Fortbildungsabschluss Gepr�
 (5) Das projektbezogene Fachgespräch ist nach erfolgreichem Abschluss des Übersetzungsprojekts nach Absatz 3 durchzuführen.
 
 (6) In dem projektbezogenen Fachgespräch soll die zu prüfende Person nachweisen, dass sie in der Lage ist, entsprechend der Handlungsbereiche nach § 4 Absatz 1 Nummer 1, 3 und 4 auf hohem sprachlichem Niveau in der Fremdsprache mündlich zu kommunizieren und unterschiedliche Aspekte der Übersetzungspraxis und des wirtschaftsbezogenen Themengebietes zu erörtern. Das projektbezogene Fachgespräch soll nicht länger als 45 Minuten dauern.
+
+> (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++) (+++ § 11: zur Anwendung vgl. § 12 +++)
 
 ### § 12 — Deutsch als Fremdsprache
 
@@ -216,7 +225,11 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 1. in der schriftlichen Prüfung die drei Aufgabenstellungen nach § 10 Absatz 1 Nummer 1 bis 3,
 
-2. im Übersetzungsprojekt a)die Übersetzung nach § 11 Absatz 3 Nummer 1 undb)die Dokumentation nach § 11 Absatz 3 Nummer 2 und die Übersetzung nach § 11 Absatz 3 Nummer 1 und die Dokumentation nach § 11 Absatz 3 Nummer 2 und
+2. im Übersetzungsprojekt
+
+a) die Übersetzung nach § 11 Absatz 3 Nummer 1 und
+
+b) die Dokumentation nach § 11 Absatz 3 Nummer 2 und
 
 3. das projektbezogene Fachgespräch nach § 11 Absatz 6.
 
@@ -228,7 +241,11 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 1. in der schriftlichen Prüfung in den drei Aufgabenstellungen nach § 11 Absatz 1 Nummer 1 bis 3 und
 
-2. im Übersetzungsprojekt a)in der Übersetzung nach § 11 Absatz 3 Nummer 1 undb)in der Dokumentation nach § 11 Absatz 3 Nummer 2 sowie in der Übersetzung nach § 11 Absatz 3 Nummer 1 und in der Dokumentation nach § 11 Absatz 3 Nummer 2 sowie
+2. im Übersetzungsprojekt
+
+a) in der Übersetzung nach § 11 Absatz 3 Nummer 1 und
+
+b) in der Dokumentation nach § 11 Absatz 3 Nummer 2 sowie
 
 3. im Fachgespräch nach § 11 Absatz 6.
 
@@ -276,19 +293,83 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 ### § 18 — Übergangsvorschriften
 
+(1) Vor Ablauf des 31. Dezember 2017 angemeldete Prüfungen nach der Verordnung über die Prüfungen zu den anerkannten Abschlüssen Geprüfter Übersetzer/Geprüfte Übersetzerin und Geprüfter Dolmetscher/Geprüfte Dolmetscherin vom 18. Mai 2004 (BGBl. I S. 1004) werden bis zum 30. Juni 2020 nach den bisherigen Vorschriften zu Ende geführt.
+
 (2) Die Wiederholungsprüfung kann auf Antrag des Prüfungsteilnehmers oder der Prüfungsteilnehmerin auch nach dieser Verordnung durchgeführt werden; die Wiederholungsprüfung ist bis zum 31. Dezember 2021 zu Ende zu führen. § 16 Absatz 4 ist in diesem Fall nicht anzuwenden.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
 ### § 19 — Inkrafttreten, Außerkrafttreten
 
-> (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
-
-### Anlage 1 — (zu den §§ 14 und 15)
+Diese Verordnung tritt am 1. Januar 2018 in Kraft. Gleichzeitig tritt die Verordnung über die Prüfungen zu den anerkannten Abschlüssen Geprüfter Übersetzer/Geprüfte Übersetzerin und Geprüfter Dolmetscher/Geprüfte Dolmetscherin vom 18. Mai 2004 (BGBl. I S. 1004) außer Kraft.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 2 — (zu § 16)
+### Anlage 1 — (zu den §§ 14 und 15) Bewertungsmaßstab und -schlüssel
+
+(Fundstelle: BGBl. I 2019, 2432 – 2433)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
+
+> (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
+
+### Anlage 2 — (zu § 16) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2019, 2433 - 2434)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -304,11 +385,17 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 7. Datum der Ausstellung des Zeugnisses samt Unterschrift der zuständigen Stelle.
 
+Teil B – Zeugnis mit Prüfungsergebnissen:
+
 Alle Angaben des Teils A sowie zusätzlich:
 
 1. Benennung der Handlungsbereiche nach § 4 Absatz 1 und Bewertung mit Punkten sowie Angabe der Hauptsprache und der Zielsprache,
 
-2. zum Übersetzungsprojekt nach § 11 Absatz 2 bis 4: a)Benennung der Übersetzung nach § 11 Absatz 3 Nummer 1 und Bewertung mit Punkten sowie Angabe der Hauptsprache und der Zielsprache,b)Benennung der Dokumentation nach § 11 Absatz 3 Nummer 2 und Bewertung mit Punkten sowie Angabe der Hauptsprache und der Zielsprache, Benennung der Übersetzung nach § 11 Absatz 3 Nummer 1 und Bewertung mit Punkten sowie Angabe der Hauptsprache und der Zielsprache, Benennung der Dokumentation nach § 11 Absatz 3 Nummer 2 und Bewertung mit Punkten sowie Angabe der Hauptsprache und der Zielsprache,
+2. zum Übersetzungsprojekt nach § 11 Absatz 2 bis 4:
+
+a) Benennung der Übersetzung nach § 11 Absatz 3 Nummer 1 und Bewertung mit Punkten sowie Angabe der Hauptsprache und der Zielsprache,
+
+b) Benennung der Dokumentation nach § 11 Absatz 3 Nummer 2 und Bewertung mit Punkten sowie Angabe der Hauptsprache und der Zielsprache,
 
 3. Benennung des Fachgesprächs nach § 11 Absatz 6 und Bewertung mit Punkten sowie Angabe der Hauptsprache und der Zielsprache,
 

@@ -3,6 +3,7 @@
 **Abkürzung:** ERPWiPlanG 2025
 **Ausfertigungsdatum:** 2025-02-21
 **Stand:** Die §§ 2 bis 5 treten gem. § 6 am Tag der Verkündung des ERP-Wirtschaftsplangesetzes 2026, frühestens jedoch am 31.12.2025, außer Kraft
+**Status:** Seit 2026-05-13 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

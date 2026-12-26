@@ -1,5 +1,4 @@
-# Verordnung zur Übertragung von Aufgaben nach dem
-Bundesschuldenwesengesetz
+# Verordnung zur Übertragung von Aufgaben nach dem Bundesschuldenwesengesetz
 
 **Abkürzung:** BSchuWV
 **Ausfertigungsdatum:** 2006-07-19

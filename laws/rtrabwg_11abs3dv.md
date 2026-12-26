@@ -24,6 +24,8 @@ Auf Grund des § 11 Abs. 3 des Rechtsträger-Abwicklungsgesetzes vom 6. Septembe
 
 5. Entlassungsgeld.
 
+(2) Zu den Zahlungen nach Absatz 1 gehören auch jährliche Sonderzuwendungen nach dem Gesetz vom 15. Juli 1965 (Bundesgesetzbl. I S. 609) und frühere auf Gesetz beruhende einmalige Zahlungen (z.B. Weihnachtszuwendungen, Überbrückungszulagen).
+
 > § 1 Abs. 2 Kursivdruck: Jetzt G v. 23.5.1975 I 1173; G 2032-6
 
 ### § 2
@@ -61,3 +63,5 @@ Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes vom 4. Januar
 Diese Verordnung tritt mit Wirkung vom 1. November 1965 in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister der Finanzen Der Bundesminister des Innern

@@ -1,5 +1,4 @@
-# Verordnung zur Änderung luftrechtlicher Verordnungen und
-Durchführungsverordnungen zur Regelung des Betriebes von Luftsportgeräten
+# Verordnung zur Änderung luftrechtlicher Verordnungen und Durchführungsverordnungen zur Regelung des Betriebes von Luftsportgeräten
 
 **Abkürzung:** LuftRÄndV
 **Ausfertigungsdatum:** 1993-05-26

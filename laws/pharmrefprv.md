@@ -1,5 +1,4 @@
-# Verordnung über die Prüfung zum anerkannten Abschluss Geprüfter 
-Pharmareferent/Geprüfte Pharmareferentin
+# Verordnung über die Prüfung zum anerkannten Abschluss Geprüfter Pharmareferent/Geprüfte Pharmareferentin
 
 **Abkürzung:** PharmRefPrV
 **Ausfertigungsdatum:** 2007-06-26
@@ -20,6 +19,16 @@ Auf Grund des § 53 Abs. 1 in Verbindung mit Abs. 2 des Berufsbildungsgesetzes v
 1. Angehörige von Heilberufen fachlich, kritisch und vollständig über Arzneimittel unter Beachtung der geltenden Rechtsvorschriften zu informieren und
 
 2. Mitteilungen von Angehörigen der Heilberufe über unerwünschte Arzneimittelwirkungen und Gegenanzeigen oder sonstige Risiken bei Arzneimitteln oder Einnahmeproblemen der Therapeutika zu dokumentieren, schriftlich aufzuzeichnen und dem Auftraggeber zu übermitteln.
+
+Dazu gehört die Befähigung,
+
+1. biologische, biochemische und molekularbiologische Zusammenhänge sowie die klinischen Grundlagen von Krankheitsbildern zu beschreiben,
+
+2. Krankheitsverläufe mit Pharmakotherapien zu verknüpfen,
+
+3. Wirkungen von Arzneimittel und Anwendungsempfehlungen zu erläutern,
+
+4. Beratungsgespräche zu führen und Marketinginstrumente einzusetzen.
 
 (3) Die erfolgreich abgelegte Prüfung führt zum anerkannten Abschluss "Geprüfter Pharmareferent/Geprüfte Pharmareferentin".
 
@@ -51,13 +60,75 @@ Auf Grund des § 53 Abs. 1 in Verbindung mit Abs. 2 des Berufsbildungsgesetzes v
 
 (2) Im Qualifikationsbereich "Naturwissenschaftliche und medizinische Grundlagen" soll die Fähigkeit nachgewiesen werden, biologische, biochemische und molekularbiologische Zusammenhänge unter Berücksichtigung der Grundlagen von Chemie und Physik sowie Basiswissen der Anatomie und Physiologie darstellen und mit Inhalten des Qualifikationsbereiches "Pharmakologie, Pharmakotherapie und Krankheitsbilder" verknüpfen zu können. In diesem Rahmen können geprüft werden:
 
-1. Chemie und Physika)Aufbau der Materie, b)Chemische Bindungen, c)Chemische Reaktionen, d)Lösungssysteme, e)Grundlagen der organischen Chemie, f)Grundlagen der Physik; Aufbau der Materie, Chemische Bindungen, Chemische Reaktionen, Lösungssysteme, Grundlagen der organischen Chemie, Grundlagen der Physik;
+1. Chemie und Physik
 
-2. Biologiea)Bau und Funktion der Zelle, b)Vererbungslehre, c)Gewebelehre, d)Grundzüge der Molekularbiologie, e)Grundzüge der Biotechnologie, f)Grundzüge der Gentechnologie, g)Mikrobiologische Grundlagen; Bau und Funktion der Zelle, Vererbungslehre, Gewebelehre, Grundzüge der Molekularbiologie, Grundzüge der Biotechnologie, Grundzüge der Gentechnologie, Mikrobiologische Grundlagen;
+a) Aufbau der Materie,
 
-3. Biochemiea)Ernährung und Verdauung, b)Kohlenhydrate, c)Lipide, d)Proteine und Aminosäuren, e)Biologische Oxidation, f)Enzyme, g)Nucleinstoffwechsel, h)Stoffwechselregulation, i)Vitamine, j)Mineralstoffe und Spurenelemente, k)Wasser- und Elektrolythaushalt; Ernährung und Verdauung, Kohlenhydrate, Lipide, Proteine und Aminosäuren, Biologische Oxidation, Enzyme, Nucleinstoffwechsel, Stoffwechselregulation, Vitamine, Mineralstoffe und Spurenelemente, Wasser- und Elektrolythaushalt;
+b) Chemische Bindungen,
 
-4. Anatomie, Physiologiea)Medizinische Terminologie und Lagebezeichnungen, b)Regulation, Koordination und Kontrolle, c)Transportsysteme, d)Stoffwechsel, e)Bewegung und Stabilität, f)Abwehr- und Überlebensfunktion, g)Fortpflanzung und Sexualität. Medizinische Terminologie und Lagebezeichnungen, Regulation, Koordination und Kontrolle, Transportsysteme, Stoffwechsel, Bewegung und Stabilität, Abwehr- und Überlebensfunktion, Fortpflanzung und Sexualität.
+c) Chemische Reaktionen,
+
+d) Lösungssysteme,
+
+e) Grundlagen der organischen Chemie,
+
+f) Grundlagen der Physik;
+
+2. Biologie
+
+a) Bau und Funktion der Zelle,
+
+b) Vererbungslehre,
+
+c) Gewebelehre,
+
+d) Grundzüge der Molekularbiologie,
+
+e) Grundzüge der Biotechnologie,
+
+f) Grundzüge der Gentechnologie,
+
+g) Mikrobiologische Grundlagen;
+
+3. Biochemie
+
+a) Ernährung und Verdauung,
+
+b) Kohlenhydrate,
+
+c) Lipide,
+
+d) Proteine und Aminosäuren,
+
+e) Biologische Oxidation,
+
+f) Enzyme,
+
+g) Nucleinstoffwechsel,
+
+h) Stoffwechselregulation,
+
+i) Vitamine,
+
+j) Mineralstoffe und Spurenelemente,
+
+k) Wasser- und Elektrolythaushalt;
+
+4. Anatomie, Physiologie
+
+a) Medizinische Terminologie und Lagebezeichnungen,
+
+b) Regulation, Koordination und Kontrolle,
+
+c) Transportsysteme,
+
+d) Stoffwechsel,
+
+e) Bewegung und Stabilität,
+
+f) Abwehr- und Überlebensfunktion,
+
+g) Fortpflanzung und Sexualität.
 
 (3) Im Qualifikationsbereich "Pharmakologie, Pharmakotherapie und Krankheitsbilder" soll die Fähigkeit nachgewiesen werden, die klinischen Grundlagen von Krankheitsbildern beschreiben, Krankheitsverläufe mit möglichen Pharmakotherapien verknüpfen sowie Wirksamkeit, Wirkmechanismen, Bioverfügbarkeit, Risiken, unerwünschte Arzneimittelwirkungen, Interaktionen und Anwendungsempfehlungen von Arzneimitteln erläutern und kommunizieren zu können. In diesem Zusammenhang ist insbesondere zu zeigen, dass
 
@@ -67,23 +138,185 @@ Auf Grund des § 53 Abs. 1 in Verbindung mit Abs. 2 des Berufsbildungsgesetzes v
 
 3. Krankheitsbilder mit Arzneimitteltherapien verknüpft
 
+werden können. In diesem Rahmen können geprüft werden:
+
+1. Allgemeine Pharmakologie
+
+a) Grundbegriffe,
+
+b) Wirkungen des Organismus auf Pharmaka,
+
+c) Wirkungen von Pharmaka auf den Organismus,
+
+d) Unerwünschte Arzneimittelwirkungen,
+
+e) Wechselwirkungen von Arzneimitteln,
+
+f) Pharmakogenetik,
+
+g) Gen- und Antisensetherapie,
+
+h) Chronopharmakologie,
+
+i) Arzneimittelentwicklung und -prüfung,
+
+j) Arzneimittelsicherheit und Pharmakovigilanz,
+
+k) Phytopharmaka,
+
+l) Homöopathika,
+
+m) Diagnostika und Laborhilfsmittel;
+
+2. Pharmazie und pharmazeutische Technologie
+
+a) Definitionen,
+
+b) Galenik,
+
+c) Herstellung von Fertigarzneimitteln,
+
+d) Qualitätssicherung,
+
+e) Qualitätskontrolle,
+
+f) Arzneimittelsicherheit;
+
+3. Allgemeine Pathologie
+
+a) Gesundheit und Krankheit,
+
+b) Zell- und Gewebereaktionen,
+
+c) Noxen,
+
+d) Reversible Schäden und Degeneration,
+
+e) Entzündung,
+
+f) Tumorpathologie,
+
+g) Allgemeine Begriffserklärungen zur Pathologie der Systeme;
+
+4. Pharmakoprofile und Pharmakotherapie häufiger Krankheiten
+
+a) Nervensystem,
+
+b) Endokrines System,
+
+c) Blut- und Gerinnungssystem,
+
+d) Niere und ableitende Harnwege; Wasser- und Elektrolythaushalt,
+
+e) Kardiovaskuläres System,
+
+f) Atmungssystem,
+
+g) Verdauungssystem,
+
+h) Stoffwechsel,
+
+i) Bewegungsapparat,
+
+j) Haut,
+
+k) Eingriffe in das Immunsystem,
+
+l) Klinische Grundlagen von Tumorerkrankungen,
+
+m) Infektionslehre,
+
+n) Antiinfektiva.
+
 (4) Im Qualifikationsbereich "Arzneimittelrecht, Gesundheitsmanagement und -ökonomie" soll die Fähigkeit nachgewiesen werden, im Sinne des Arzneimittelgesetzes und unter Beachtung weiterer einschlägiger Rechtsvorschriften handeln zu können. Dazu gehört die Fähigkeit, über Risiken, unerwünschte Arzneimittelwirkungen, Interaktionen und Gegenanzeigen zu informieren sowie unerwünschte Wirkungen dokumentieren und schriftlich weiterleiten zu können. Dazu zählt weiterhin, im Rahmen der Beratungstätigkeit, Struktur und Rahmenbedingungen des Gesundheitswesens sowie des relevanten Marktes beachten zu können. In diesem Rahmen können geprüft werden:
 
-1. Arzneimittelrechta)Zuständige Behörden, relevante Gesetze, b)Gesetzliche Begriffsbestimmungen, c)Anforderungen an Arzneimittel, d)Herstellung, e)Zulassung, f)Klinische Prüfung, g)Abgabe von Arzneimitteln, h)Sicherung und Kontrolle, i)Beobachtung, Sammlung und Auswertung von Arzneimittelrisiken, j)Überwachung der Arzneimittelsicherheit, k)Grenzüberschreitender Arzneimittelverkehr, l)Pflichten des Pharmaberaters, m)Haftung für Arzneimittelschäden; Zuständige Behörden, relevante Gesetze, Gesetzliche Begriffsbestimmungen, Anforderungen an Arzneimittel, Herstellung, Zulassung, Klinische Prüfung, Abgabe von Arzneimitteln, Sicherung und Kontrolle, Beobachtung, Sammlung und Auswertung von Arzneimittelrisiken, Überwachung der Arzneimittelsicherheit, Grenzüberschreitender Arzneimittelverkehr, Pflichten des Pharmaberaters, Haftung für Arzneimittelschäden;
+1. Arzneimittelrecht
 
-2. Europäisches Arzneimittelrechta)Bedeutung von EU-Richtlinien, Verordnungen und Leitlinien, b)Zulassungsverfahren, c)Qualitätssicherungsvorschriften; Bedeutung von EU-Richtlinien, Verordnungen und Leitlinien, Zulassungsverfahren, Qualitätssicherungsvorschriften;
+a) Zuständige Behörden, relevante Gesetze,
 
-3. Heilmittelwerbunga)Werbung für Publikum und Fachkreise, b)Selbstverpflichtungen; Werbung für Publikum und Fachkreise, Selbstverpflichtungen;
+b) Gesetzliche Begriffsbestimmungen,
 
-4. Gesundheitsmanagement und -ökonomiea)Aufgaben und Organisation des Gesundheitswesens, b)Kranken- und Pflegeversicherung, c)Wirtschaftlichkeit von Arzneimittelverordnungen, d)Evidenzbasierte Medizin, e)Qualitätsmanagement im Gesundheitswesen. Aufgaben und Organisation des Gesundheitswesens, Kranken- und Pflegeversicherung, Wirtschaftlichkeit von Arzneimittelverordnungen, Evidenzbasierte Medizin, Qualitätsmanagement im Gesundheitswesen.
+c) Anforderungen an Arzneimittel,
+
+d) Herstellung,
+
+e) Zulassung,
+
+f) Klinische Prüfung,
+
+g) Abgabe von Arzneimitteln,
+
+h) Sicherung und Kontrolle,
+
+i) Beobachtung, Sammlung und Auswertung von Arzneimittelrisiken,
+
+j) Überwachung der Arzneimittelsicherheit,
+
+k) Grenzüberschreitender Arzneimittelverkehr,
+
+l) Pflichten des Pharmaberaters,
+
+m) Haftung für Arzneimittelschäden;
+
+2. Europäisches Arzneimittelrecht
+
+a) Bedeutung von EU-Richtlinien, Verordnungen und Leitlinien,
+
+b) Zulassungsverfahren,
+
+c) Qualitätssicherungsvorschriften;
+
+3. Heilmittelwerbung
+
+a) Werbung für Publikum und Fachkreise,
+
+b) Selbstverpflichtungen;
+
+4. Gesundheitsmanagement und -ökonomie
+
+a) Aufgaben und Organisation des Gesundheitswesens,
+
+b) Kranken- und Pflegeversicherung,
+
+c) Wirtschaftlichkeit von Arzneimittelverordnungen,
+
+d) Evidenzbasierte Medizin,
+
+e) Qualitätsmanagement im Gesundheitswesen.
 
 (5) Im Qualifikationsbereich "Kommunikation, Pharmamarkt, Pharmamarketing" soll die Fähigkeit nachgewiesen werden, Beratungsgespräche führen und damit insbesondere Fachinformationen kommunizieren, Informationsmedien und -techniken zielorientiert einsetzen sowie mit Partnern innerhalb und außerhalb des Unternehmens kooperieren zu können. Hierzu gehört weiterhin, Marketinginstrumente unter Beachtung der Besonderheiten des Pharmamarktes sowie rechtlicher Rahmenbedingungen einsetzen zu können. In diesem Rahmen können geprüft werden:
 
-1. Kommunikationa)Kommunikationspsychologie, b)Grundlagen der Gesprächspsychologie, c)Beratungsgespräch, d)Präsentations- und Moderationstechniken, e)Arbeitstechniken und Zeitmanagement; Kommunikationspsychologie, Grundlagen der Gesprächspsychologie, Beratungsgespräch, Präsentations- und Moderationstechniken, Arbeitstechniken und Zeitmanagement;
+1. Kommunikation
 
-2. Pharmamarkta)Relevanter Markt, b)Pharmamarktdaten, c)Akteure, d)Marktverhalten, e)Wettbewerb; Relevanter Markt, Pharmamarktdaten, Akteure, Marktverhalten, Wettbewerb;
+a) Kommunikationspsychologie,
 
-3. Pharmamarketinga)Projektmanagement, b)Grundzüge des Marketing und der Marktforschung, c)Marketinginstrumente. Projektmanagement, Grundzüge des Marketing und der Marktforschung, Marketinginstrumente.
+b) Grundlagen der Gesprächspsychologie,
+
+c) Beratungsgespräch,
+
+d) Präsentations- und Moderationstechniken,
+
+e) Arbeitstechniken und Zeitmanagement;
+
+2. Pharmamarkt
+
+a) Relevanter Markt,
+
+b) Pharmamarktdaten,
+
+c) Akteure,
+
+d) Marktverhalten,
+
+e) Wettbewerb;
+
+3. Pharmamarketing
+
+a) Projektmanagement,
+
+b) Grundzüge des Marketing und der Marktforschung,
+
+c) Marketinginstrumente.
 
 ### § 4 — Durchführung der Prüfung
 
@@ -163,11 +396,71 @@ Diese Verordnung tritt am 1. Juli 2007 in Kraft. Gleichzeitig tritt die Verordnu
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 1 — (zu den §§ 6 und 7)
+### Anlage 1 — (zu den §§ 6 und 7) Bewertungsmaßstab und -schlüssel
+
+(Fundstelle: BGBl. I 2019, 2286 – 2287)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 2 — (zu § 8)
+### Anlage 2 — (zu § 8) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2019, 2288)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -180,6 +473,8 @@ Diese Verordnung tritt am 1. Juli 2007 in Kraft. Gleichzeitig tritt die Verordnu
 5. Bezeichnung und Fundstelle dieser Fortbildungsordnung nach den Angaben im Bundesgesetzblatt unter Berücksichtigung erfolgter Änderungen dieser Verordnung,
 
 6. Datum der Ausstellung des Zeugnisses samt Unterschrift der zuständigen Stelle.
+
+Teil B – Zeugnis mit Prüfungsergebnissen:
 
 Alle Angaben des Teils A sowie zusätzlich:
 
@@ -199,6 +494,144 @@ Alle Angaben des Teils A sowie zusätzlich:
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 3 — (zu § 2 Abs. 1 Nr. 3)
+### Anlage 3 — (zu § 2 Abs. 1 Nr. 3) Anforderungen an die Durchführung von Bildungsmaßnahmen zur Vorbereitung auf die Prüfung zum anerkannten Abschluss Geprüfter Pharmareferent/Geprüfte Pharmareferentin
+
+(Fundstelle: BGBl. I 2007, 1198 - 1201; bzgl. einzelner Änderungen vgl. Fußnote)
+
+|  | Inhaltsübersicht |  |  |
+| --- | --- | --- | --- |
+|  | Qualifikationsbereiche | Richtwert Unterrichtsstunden |  |
+|  | I. | Naturwissenschaftliche und medizinische Grundlagen | 250 |
+|  | II. | Pharmakologie, Pharmakotherapie und Krankheitsbilder | 420 |
+|  | III. | Arzneimittelrecht, Gesundheitsmanagement und -ökonomie | 180 |
+|  | IV. | Kommunikation, Pharmamarkt, Pharmamarketing | 150 |
+|  | Insgesamt | 1 000 |  |
+| Qualifikationsbereiche | Lerninhalte | Zahl der Unterrichtsstunden |  |
+| I. | Naturwissenschaftliche und medizinische Grundlagen | 250 Stunden |  |
+|  | Es sollen Grundkenntnisse, die zum Verständnis der anderen Lernbereiche erforderlich sind, vermittelt werden. Der Schwerpunkt ist hierbei auf Struktur, Stoffumsetzung und Reaktionsablauf zu legen, insbesondere soweit sie zum Verständnis von Biochemie und Arzneimittelwirkungen erforderlich sind. Physikalische Grundlagen sind nur insoweit zu vermitteln, wie sie für das Verständnis biologischer, pharmazeutischer und pharmakologischer Prozesse erforderlich sind. | 1 | Chemie und Physik |
+| 1.1 | Aufbau der Materie |  |  |
+| 1.2 | Chemische Bindungen |  |  |
+| 1.3 | Chemische Reaktionen |  |  |
+| 1.4 | Lösungssysteme |  |  |
+| 1.5 | Grundlagen der organischen Chemie |  |  |
+| 1.6 | Grundlagen der Physik |  |  |
+|  | Es sollen Kenntnisse des Aufbaus und der Funktion von Zellen und Zellverbänden vermittelt werden, um Organbau und -funktionen verstehen zu können. Darüber hinausgehende Kenntnisse sollen nur insoweit vermittelt werden, als sie zum Verständnis der Mikrobiologie und Molekularbiologie notwendig sind. | 2 | Biologie |
+| 2.1 | Bau und Funktion der Zelle |  |  |
+| 2.2 | Vererbungslehre |  |  |
+| 2.3 | Gewebelehre |  |  |
+| 2.4 | Grundzüge der Molekularbiologie |  |  |
+| 2.5 | Grundzüge der Biotechnologie |  |  |
+| 2.6 | Grundzüge der Gentechnologie |  |  |
+| 2.7 | Mikrobiologische Grundlagen |  |  |
+|  | In der Biochemie sollen grundlegende biochemische Vorgänge im Organismus vermittelt werden. Dabei soll der Schwerpunkt auf die Aufnahme, Verarbeitung und Ausscheidung von Stoffen sowie Auf- und Abbau von Zellstrukturen gelegt werden, um Metabolismus und Wirkung von Arzneimitteln verstehen zu können. | 3 | Biochemie |
+| 3.1 | Ernährung und Verdauung |  |  |
+| 3.2 | Kohlenhydrate |  |  |
+| 3.3 | Lipide |  |  |
+| 3.4 | Proteine und Aminosäuren |  |  |
+| 3.5 | Biologische Oxidation |  |  |
+| 3.6 | Enzyme |  |  |
+| 3.7 | Nucleinstoffwechsel |  |  |
+| 3.8 | Stoffwechselregulation |  |  |
+| 3.9 | Vitamine |  |  |
+| 3.10 | Mineralstoffe und Spurenelemente |  |  |
+| 3.11 | Wasser- und Elektrolythaushalt |  |  |
+|  | Es sollen Kenntnisse über Lage, Bau und Funktionen des menschlichen Organismus sowie Störungen von Funktionsabläufen zusammenhängend vermittelt werden. Die medizinische Nomenklatur und anatomischer Feinbau sind hierbei im notwendigen Maße zu vermitteln. | 4 | Anatomie, Physiologie |
+| 4.1 | Medizinische Terminologie und Lagebezeichnungen |  |  |
+| 4.2 | Regulation, Koordination und Kontrolle |  |  |
+| 4.3 | Transportsysteme |  |  |
+| 4.4 | Stoffwechsel |  |  |
+| 4.5 | Bewegung und Stabilität: Knochen, Knorpel, Muskel und Gelenke |  |  |
+| 4.6 | Abwehr- und Überlebensfunktionen: Haut und Immunsystem |  |  |
+| 4.7 | Fortpflanzung und Sexualität |  |  |
+| II. | Pharmakologie, Pharmakotherapie und Krankheitsbilder | 420 Stunden |  |
+|  | Es sollen Kenntnisse und mögliche Gefahren im Umgang mit Arzneimitteln vermittelt werden. Im Mittelpunkt stehen Aufnahme, Umbau und Ausscheidung von Pharmaka. Des Weiteren sind Wirkungsmechanismen zu veranschaulichen und Arzneimittelrisiken aufzuzeigen. Ebenso sind die Wege der Arzneimittelentwicklung, Prüfung und Sicherheit zu vermitteln. | 1 | Allgemeine Pharmakologie |
+| 1.1 | Grundbegriffe |  |  |
+| 1.2 | Wirkungen des Organismus auf Pharmaka |  |  |
+| 1.3 | Wirkungen von Pharmaka auf den Organismus |  |  |
+| 1.4 | Unerwünschte Arzneimittelwirkungen |  |  |
+| 1.5 | Wechselwirkungen von Arzneimitteln |  |  |
+| 1.6 | Pharmakogenetik |  |  |
+| 1.7 | Gen- und Antisensetherapie |  |  |
+| 1.8 | Chronopharmakologie |  |  |
+| 1.9 | Arzneimittelentwicklung und -prüfung |  |  |
+| 1.10 | Arzneimittelsicherheit und Pharmakovigilanz |  |  |
+| 1.11 | Phytopharmaka |  |  |
+| 1.12 | Homöopathika |  |  |
+| 1.13 | Diagnostika und Laborhilfsmittel |  |  |
+|  | Es sind Kenntnisse über die Herstellung von Fertigarzneimitteln zu vermitteln. Dabei ist der Schwerpunkt auf die unterschiedlichen Darreichungsformen und Anforderungen an die Verpackungen zu richten. Begleitend ist die Bedeutung von Qualitätssicherung und -kontrolle sowie Arzneimittelsicherheit zu verdeutlichen. | 2 | Pharmazie und pharmazeutische Technologie |
+| 2.1 | Definitionen |  |  |
+| 2.2 | Galenik |  |  |
+| 2.3 | Herstellung von Fertigarzneimitteln |  |  |
+| 2.4 | Qualitätssicherung |  |  |
+| 2.5 | Qualitätskontrolle |  |  |
+| 2.6 | Arzneimittelsicherheit |  |  |
+|  | Es sollen Kenntnisse über krankhafte Veränderungen an Zellen und Geweben, deren Auslöser und pathophysiologischen Manifestationen vermittelt werden. | 3 | Allgemeine Pathologie |
+| 3.1 | Gesundheit und Krankheit |  |  |
+| 3.2 | Zell- und Gewerbeaktionen |  |  |
+| 3.3 | Noxen |  |  |
+| 3.4 | Reversible Schäden und Degeneration |  |  |
+| 3.5 | Entzündung |  |  |
+| 3.6 | Tumorpathologie |  |  |
+| 3.7 | Allgemeine Begriffserklärungen zur Pathologie der Systeme |  |  |
+|  | Hier sind Krankheiten und Krankheitsverläufe mit den dazugehörigen möglichen medikamentösen Therapien, ihren Wirkungen, Interaktionen, unerwünschten Wirkungen und ihre Auswirkungen auf den menschlichen Organismus zu verknüpfen. Dabei stehen die großen Volkskrankheiten im Vordergrund. | 4 | Pharmakoprofile und Pharmakotherapie häufiger Krankheiten |
+| 4.1 | Nervensystem |  |  |
+| 4.2 | Endokrines System |  |  |
+| 4.3 | Blut- und Gerinnungssystem |  |  |
+| 4.4 | Niere und ableitende Harnwege; Wasser- und Elektrolythaushalt |  |  |
+| 4.5 | Kardiovaskuläres System |  |  |
+| 4.6 | Atmungssystem |  |  |
+| 4.7 | Verdauungssystem |  |  |
+| 4.8 | Stoffwechsel |  |  |
+| 4.9 | Bewegungsapparat |  |  |
+| 4.10 | Haut |  |  |
+| 4.11 | Eingriffe in das Immunsystem |  |  |
+| 4.12 | Klinische Grundlagen von Tumorerkrankungen |  |  |
+| 4.13 | Infektionslehre |  |  |
+| 4.14 | Antiinfektiva |  |  |
+| III. | Arzneimittelrecht, Gesundheitsmanagement und -ökonomie | 180 Stunden |  |
+|  | Der Pharmareferent soll in die Lage versetzt werden, nationale und europäische rechtliche Rahmenbedingungen beachten zu können, um Patientensicherheit und Produktsicherheit zu gewährleisten. Hierzu gehören auch gesetzlich festgelegte Informationspflichten und Selbstverpflichtungen. | 1 | Arzneimittelrecht |
+| 1.1 | Zuständige Behörden, relevante Gesetze |  |  |
+| 1.2 | Gesetzliche Begriffsbestimmungen |  |  |
+| 1.3 | Anforderungen an Arzneimittel |  |  |
+| 1.4 | Herstellung |  |  |
+| 1.5 | Zulassung |  |  |
+| 1.6 | Klinische Prüfung |  |  |
+| 1.7 | Abgabe von Arzneimitteln |  |  |
+| 1.8 | Sicherung und Kontrolle |  |  |
+| 1.9 | Beobachtung, Sammlung und Auswertung von Arzneimittelrisiken |  |  |
+| 1.10 | Überwachung der Arzneimittelsicherheit |  |  |
+| 1.11 | Grenzüberschreitender Arzneimittelverkehr |  |  |
+| 1.12 | Pflichten des Pharmaberaters |  |  |
+| 1.13 | Haftung für Arzneimittelschäden |  |  |
+|  |  | 2 | Europäisches Arzneimittelrecht |
+| 2.1 | Bedeutung von EU-Richtlinien, Verordnungen und Leitlinien |  |  |
+| 2.2 | Zulassungsverfahren |  |  |
+| 2.3 | Qualitätssicherungsvorschriften |  |  |
+|  |  | 3 | Heilmittelwerbung |
+| 3.1 | Werbung für Publikum und Fachkreise |  |  |
+| 3.2 | Selbstverpflichtungen |  |  |
+|  | Es soll ein Überblick über das nationale Gesundheitswesen sowie die Kranken- und Pflegeversicherung vermittelt werden. Weitere Schwerpunkte sind die Wirtschaftlichkeit von Arzneimittelverordnungen sowie die evidenzbasierte Medizin. | 4 | Gesundheitsmanagement und -ökonomie |
+| 4.1 | Aufgaben und Organisation des Gesundheitswesens |  |  |
+| 4.2 | Kranken- und Pflegeversicherung |  |  |
+| 4.3 | Wirtschaftlichkeit von Arzneimittelverordnungen |  |  |
+| 4.4 | Evidenzbasierte Medizin |  |  |
+| 4.5 | Qualitätsmanagement im Gesundheitswesen |  |  |
+| IV. | Kommunikation, Pharmamarkt, Pharmamarketing | 150 Stunden |  |
+|  | Pharmareferenten sollen in die Lage versetzt werden, durch die Umsetzung kommunikations- und gesprächspsychologischer Kenntnisse den Beratungsauftrag gemäß des Arzneimittelgesetzes gegenüber Ärzten, Apothekern und anderen Angehörigen der Heilberufe wahrnehmen zu können. Dabei soll der Pharmareferent über Produkteigenschaften informieren und auf die in den anderen Qualifikationsbereichen erworbenen Kenntnisse zurückgreifen können. Daneben sollen dem Pharmareferenten Präsentations- und Moderationstechniken vermittelt werden, die es ermöglichen, weitere Aufgaben wie zum Beispiel Schulungen, Beratungen und Informationsveranstaltungen durchführen zu können. | 1 | Kommunikation |
+| 1.1 | Kommunikationspsychologie |  |  |
+| 1.2 | Grundlagen der Gesprächspsychologie |  |  |
+| 1.3 | Beratungsgespräch |  |  |
+| 1.4 | Präsentations- und Moderationstechnik |  |  |
+| 1.5 | Arbeitstechniken und Zeitmanagement |  |  |
+|  | Es soll die Fähigkeit erworben werden, anhand von Marktdaten, -teilnehmern und -strukturen relevante Märkte beurteilen zu können. | 2 | Pharmamarkt |
+| 2.1 | Relevanter Markt |  |  |
+| 2.2 | Pharmamarktdaten |  |  |
+| 2.3 | Akteure |  |  |
+| 2.4 | Marktverhalten |  |  |
+| 2.5 | Wettbewerb |  |  |
+|  | Der Pharmareferent soll die auf dem Pharmamarkt eingesetzten Marketinginstrumente kennen. | 3 | Pharmamarketing |
+| 3.1 | Projektmanagement |  |  |
+| 3.2 | Grundzüge des Marketing und der Marktforschung |  |  |
+| 3.3 | Marketinginstrumente |  |  |
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)

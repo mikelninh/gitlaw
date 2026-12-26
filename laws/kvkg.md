@@ -1,5 +1,4 @@
-# Gesetz zur Dämpfung der Ausgabenentwicklung und zur Strukturverbesserung
-in der gesetzlichen Krankenversicherung
+# Gesetz zur Dämpfung der Ausgabenentwicklung und zur Strukturverbesserung in der gesetzlichen Krankenversicherung
 
 **Abkürzung:** KVKG
 **Ausfertigungsdatum:** 1977-06-27
@@ -12,6 +11,8 @@ in der gesetzlichen Krankenversicherung
 Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:
 
 ### (XXXX) §§ 1 bis 4
+
+> Art. 1 § 1 Nr. 37 Buchst. a: Mit dem GG vereinbar gem. BVerfGE v. 8.12.1982; 1983 I 81 - 2 BvL 12/79 -
 
 ### § 5 — (weggefallen)
 
@@ -28,6 +29,8 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 ### § 2
 
 Personen, die bis zum 30. Juni 1978 eine Rente aus der gesetzlichen Rentenversicherung beantragen, gelten bis zu dem in § 315a Abs. 2 Satz 2 der Reichsversicherungsordnung genannten Zeitpunkt als Mitglieder, wenn sie nach dem Inkrafttreten dieses Gesetzes die Voraussetzungen des § 315a Abs. 1 der Reichsversicherungsordnung nicht mehr erfüllen. § 315b der Reichsversicherungsordnung gilt entsprechend.
+
+> Art. 2 §§ 1 u. 2: Gem. BVerfGE v. 16.7.1985 I 1629 mit dem GG vereinbar - 1 BvL 5/80 u. a. -
 
 ### § 3
 
@@ -73,6 +76,8 @@ Die Bewertungsmaßstäbe nach § 368g Abs. 4 der Reichsversicherungsordnung sind
 
 (2) § 368n Abs. 5 und 6 der Reichsversicherungsordnung in der bis zum Inkrafttreten dieses Gesetzes geltenden Fassung gilt für bei Inkrafttreten dieses Gesetzes anhängige Prüfungs- und Beschwerdeverfahren bis zu deren Abschluß fort.
 
+> Art. 2 § 10 Abs. 1: Mit dem GG vereinbar gem. BVerfGE v. 8.12.1982; 1983 I 81 -2 BvL 12/79 -
+
 ### § 11
 
 -
@@ -100,5 +105,7 @@ Dieses Gesetz gilt nach Maßgabe des § 13 Abs. 1 des Dritten Überleitungsgeset
 ### § 17
 
 (1) Dieses Gesetz tritt mit Ausnahme der in Absatz 2 genannten Vorschriften am 1. Juli 1977 in Kraft.
+
+(2) Artikel 1 § 1 Nr. 10 und 40, § 3 Nr. 8, 20 und 21 sowie § 5 tritt am 1. Januar 1978 in Kraft.
 
 > Art. 2 § 17 Abs. 2 Kursivdruck: Betr. Inkrafttreten von Änderungsvorschriften

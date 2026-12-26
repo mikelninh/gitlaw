@@ -1,6 +1,4 @@
-# Verordnung über die Zuständigkeit der Bundesanstalt für Landwirtschaft
-und Ernährung für die Registrierung der Vermehrungsverträge für Saatgut in
-Drittländern
+# Verordnung über die Zuständigkeit der Bundesanstalt für Landwirtschaft und Ernährung für die Registrierung der Vermehrungsverträge für Saatgut in Drittländern
 
 **Abkürzung:** BEFZustV 1979
 **Ausfertigungsdatum:** 1979-04-10
@@ -21,3 +19,5 @@ Zuständig für die Durchführung von Rechtsakten des Rates und der Kommission d
 Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Ernährung, Landwirtschaft und Forsten

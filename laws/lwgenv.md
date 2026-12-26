@@ -1,5 +1,4 @@
-# Verordnung über die Zugehörigkeit von Zusammenschlüssen
-landwirtschaftlicher Genossenschaften zu den Industrie- und Handelskammern
+# Verordnung über die Zugehörigkeit von Zusammenschlüssen landwirtschaftlicher Genossenschaften zu den Industrie- und Handelskammern
 
 **Abkürzung:** LwGenV
 **Ausfertigungsdatum:** 1958-01-06
@@ -23,3 +22,5 @@ Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes vom 4. Januar
 Diese Verordnung tritt am 1. Januar 1957 in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Wirtschaft

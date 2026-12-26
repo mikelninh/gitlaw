@@ -1,5 +1,4 @@
-# Anordnung über die Übertragung von Befugnissen auf dem Gebiet des 
-Disziplinarrechts im Bereich der Deutschen Rentenversicherung Bund
+# Anordnung über die Übertragung von Befugnissen auf dem Gebiet des Disziplinarrechts im Bereich der Deutschen Rentenversicherung Bund
 
 **Abkürzung:** RVBundDiszRAnO
 **Ausfertigungsdatum:** 2006-10-19
@@ -20,4 +19,8 @@ Auf Grund des § 33 Abs. 5, des § 34 Abs. 2 Satz 2, des § 42 Abs. 1 Satz 2 und
 
 5. den Dienstherrn bei Klagen, die ihren Ursprung im Bundesdisziplinargesetz haben, zu vertreten.
 
+Diese Anordnung tritt rückwirkend am 1. Oktober 2005 in Kraft.
+
 ### Schlussformel
+
+Für den Trägerausschuss des Vorstandes der Deutschen Rentenversicherung Bund Der Vorsitzende

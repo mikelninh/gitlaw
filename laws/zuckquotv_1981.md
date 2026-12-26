@@ -2,7 +2,8 @@
 
 **Abkürzung:** ZuckQuotV 1981
 **Ausfertigungsdatum:** 1981-10-22
-**Stand:** Neugefasst durch Bek. v. 9.11.2006 I 2601;
+**Stand:** zuletzt geändert durch Art. 1 V v. 2.6.2014 I 700
+**Hinweis:** Neugefasst durch Bek. v. 9.11.2006 I 2601;
 
 ---
 
@@ -16,11 +17,39 @@ Die Vorschriften dieser Verordnung gelten für die Durchführung der Rechtsakte 
 
 (2) Die Bundesanstalt für Landwirtschaft und Ernährung (Bundesanstalt) ist zuständig für
 
-1. die Erfassung und Weiterleitung der Mitteilungen der Zuckerhersteller und der Rohzuckerraffinierer der in Weißzucker ausgedrückten Gesamtmengen ana)Weißzucker,b)Rohzucker,c)Invertzucker,d)Sirupen aus Saccharose oder aus Invertzucker, die eine Reinheit von mindestens 70 vom Hundert aufweisen und aus Zuckerrüben hergestellt sind unde)Sirupen aus Saccharose oder aus Invertzucker, die eine Reinheit von mindestens 75 vom Hundert aufweisen und aus Zuckerrohr hergestellt worden sind, Weißzucker, Rohzucker, Invertzucker, Sirupen aus Saccharose oder aus Invertzucker, die eine Reinheit von mindestens 70 vom Hundert aufweisen und aus Zuckerrüben hergestellt sind und Sirupen aus Saccharose oder aus Invertzucker, die eine Reinheit von mindestens 75 vom Hundert aufweisen und aus Zuckerrohr hergestellt worden sind, die sich in ihrem Besitz befinden oder Gegenstand eines Optionsscheines sind und am Ende des Vormonats im freien Warenverkehr im Unionsgebiet gelagert waren,
+1. die Erfassung und Weiterleitung der Mitteilungen der Zuckerhersteller und der Rohzuckerraffinierer der in Weißzucker ausgedrückten Gesamtmengen an
 
-2. die a)Erfassung der Mitteilungen nach Artikel 137 Absatz 2 Buchstabe a bis c der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 992/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007 (ABl. L 347 vom 20.12.2013, S. 671) in der jeweils geltenden Fassung mit Ausnahme der Angaben über die Zuckererzeugung,b)Kontrolle der Mitteilung nach Artikel 137 Absatz 2 Buchstabe c der Verordnung (EU) Nr. 1308/2013,c)Erfassung und Kontrolle der Angaben nach Artikel 21 Absatz 1 der Verordnung (EG) Nr. 952/2006 der Kommission vom 29. Juni 2006 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 318/2006 des Rates hinsichtlich der Binnenmarktordnung und Quotenregelung für Zucker (ABl. L 178 vom 1.7.2006, S. 39) in der jeweils geltenden Fassung,d)Mitteilungen nach Artikel 15a Unterabsatz 2 und Artikel 21 Absatz 2 der Verordnung (EG) Nr. 952/2006 sowiee)Überprüfung der Verpflichtung nach Artikel 10 Absatz 2 Unterabsatz 4 der Verordnung (EG) Nr. 952/2006. Erfassung der Mitteilungen nach Artikel 137 Absatz 2 Buchstabe a bis c der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 992/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007 (ABl. L 347 vom 20.12.2013, S. 671) in der jeweils geltenden Fassung mit Ausnahme der Angaben über die Zuckererzeugung, Kontrolle der Mitteilung nach Artikel 137 Absatz 2 Buchstabe c der Verordnung (EU) Nr. 1308/2013, Erfassung und Kontrolle der Angaben nach Artikel 21 Absatz 1 der Verordnung (EG) Nr. 952/2006 der Kommission vom 29. Juni 2006 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 318/2006 des Rates hinsichtlich der Binnenmarktordnung und Quotenregelung für Zucker (ABl. L 178 vom 1.7.2006, S. 39) in der jeweils geltenden Fassung, Mitteilungen nach Artikel 15a Unterabsatz 2 und Artikel 21 Absatz 2 der Verordnung (EG) Nr. 952/2006 sowie Überprüfung der Verpflichtung nach Artikel 10 Absatz 2 Unterabsatz 4 der Verordnung (EG) Nr. 952/2006.
+a) Weißzucker,
 
-3. die Erfassung und Weiterleitung der Angaben über die Flächen und Erzeugungsmengen, die im laufenden Wirtschaftsjahr und voraussichtlich im darauf folgenden Wirtschaftsjahr im Fall vona)Zuckerrüben für die Erzeugung von Zucker, Bioethanol oder anderen Erzeugnissen undb)im Fall von Zichorien für die Erzeugung von Inulinsirup Zuckerrüben für die Erzeugung von Zucker, Bioethanol oder anderen Erzeugnissen und im Fall von Zichorien für die Erzeugung von Inulinsirup bestimmt sind.
+b) Rohzucker,
+
+c) Invertzucker,
+
+d) Sirupen aus Saccharose oder aus Invertzucker, die eine Reinheit von mindestens 70 vom Hundert aufweisen und aus Zuckerrüben hergestellt sind und
+
+e) Sirupen aus Saccharose oder aus Invertzucker, die eine Reinheit von mindestens 75 vom Hundert aufweisen und aus Zuckerrohr hergestellt worden sind,
+
+die sich in ihrem Besitz befinden oder Gegenstand eines Optionsscheines sind und am Ende des Vormonats im freien Warenverkehr im Unionsgebiet gelagert waren,
+
+2. die
+
+a) Erfassung der Mitteilungen nach Artikel 137 Absatz 2 Buchstabe a bis c der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 992/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007 (ABl. L 347 vom 20.12.2013, S. 671) in der jeweils geltenden Fassung mit Ausnahme der Angaben über die Zuckererzeugung,
+
+b) Kontrolle der Mitteilung nach Artikel 137 Absatz 2 Buchstabe c der Verordnung (EU) Nr. 1308/2013,
+
+c) Erfassung und Kontrolle der Angaben nach Artikel 21 Absatz 1 der Verordnung (EG) Nr. 952/2006 der Kommission vom 29. Juni 2006 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 318/2006 des Rates hinsichtlich der Binnenmarktordnung und Quotenregelung für Zucker (ABl. L 178 vom 1.7.2006, S. 39) in der jeweils geltenden Fassung,
+
+d) Mitteilungen nach Artikel 15a Unterabsatz 2 und Artikel 21 Absatz 2 der Verordnung (EG) Nr. 952/2006 sowie
+
+e) Überprüfung der Verpflichtung nach Artikel 10 Absatz 2 Unterabsatz 4 der Verordnung (EG) Nr. 952/2006.
+
+3. die Erfassung und Weiterleitung der Angaben über die Flächen und Erzeugungsmengen, die im laufenden Wirtschaftsjahr und voraussichtlich im darauf folgenden Wirtschaftsjahr im Fall von
+
+a) Zuckerrüben für die Erzeugung von Zucker, Bioethanol oder anderen Erzeugnissen und
+
+b) im Fall von Zichorien für die Erzeugung von Inulinsirup
+
+bestimmt sind.
 
 (3) Die Bundesfinanzverwaltung ist zuständig für
 

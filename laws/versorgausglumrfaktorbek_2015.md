@@ -11,17 +11,41 @@ Auf Grund des § 187 Absatz 3 Satz 2 und des § 281a Absatz 3 Satz 3 des Sechste
 
 Die auf Grund des vorläufigen Durchschnittsentgelts und des Beitragssatzes für das Jahr 2015 berechneten Faktoren betragen im Jahr 2015
 
-1.
+1. in der allgemeinen Rentenversicherung für die Umrechnung
 
 a)
 
+| von Entgeltpunkten in Beiträge | 6544,8130, |
+| --- | --- |
+
+| von Entgeltpunkten (Ost) in Beiträge | 5585,7412, |
+| --- | --- |
+
 b)
 
-2.
+| von Beiträgen, Barwerten, Deckungskapitalien und vergleichbaren Deckungsrücklagen in Entgeltpunkte | 0,0001527928, |
+| --- | --- |
+
+| von Beiträgen in Entgeltpunkte (Ost) | 0,0001790273, |
+| --- | --- |
+
+2. in der knappschaftlichen Rentenversicherung für die Umrechnung
 
 a)
 
+| von Entgeltpunkten in Beiträge | 8679,7520, |
+| --- | --- |
+
+| von Entgeltpunkten (Ost) in Beiträge | 7407,8279, |
+| --- | --- |
+
 b)
+
+| von Beiträgen in Entgeltpunkte | 0,0001152107, |
+| --- | --- |
+
+| von Beiträgen in Entgeltpunkte (Ost) | 0,0001349923. |
+| --- | --- |
 
 ### Schlussformel
 

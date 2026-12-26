@@ -2,7 +2,7 @@
 
 **Abkürzung:** VFBAZV
 **Ausfertigungsdatum:** 2008-06-12
-**Stand:** Zuletzt geändert durch Art. 1 V v. 14.12.2023 I Nr. 371
+**Stand:** Zuletzt geändert durch Art. 1 V v. 15.10.2026 I Nr. 303
 
 ---
 
@@ -16,17 +16,21 @@ Der für die Höhe der regelmäßigen Zuweisungen nach § 366a Absatz 2 Nummer 1
 
 ### § 2 — Verrechnung
 
-(1) Die Höhe der regelmäßigen Zuweisungen (Zahlungsbetrag) berechnet sich nach folgender Formel: In dieser Formel bedeutet:
+(1) Die Höhe der regelmäßigen Zuweisungen (Zahlungsbetrag) berechnet sich nach folgender Formel:
 
-ZB:
+ZB = SBE x ZS + EBet – VA.
 
-S
+In dieser Formel bedeutet:
 
-ZS:
+ZB: Zahlungsbetrag in Euro,
 
-E
+SBE: Summe der im Vorquartal gezahlten ruhegehaltfähigen Dienstbezüge und Entgelte in Euro,
 
-VA:
+ZS: zum Zahlungstermin (§ 3 Absatz 1) geltender Zuweisungssatz in Prozent,
+
+EBet: im Vorquartal erzielte Einnahmen aus der Beteiligung anderer Dienstherren an den Versorgungsausgaben der Bundesagentur für Arbeit in Euro,
+
+VA: Versorgungsausgaben im Vorquartal in Euro.
 
 (2) Ergibt sich ein negativer Zahlungsbetrag, so ist er durch eine Zahlung aus dem Sondervermögen an die Bundesagentur für Arbeit auszugleichen.
 

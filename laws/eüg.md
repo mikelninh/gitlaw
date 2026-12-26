@@ -3,6 +3,7 @@
 **Abkürzung:** EÜG
 **Ausfertigungsdatum:** 1956-01-20
 **Stand:** Zuletzt geändert durch Art. 11a G v. 11.12.2018 I 2387
+**Hinweis:** Die Vorschrift gilt im Saarland gem. § 1 Nr. 59 V v. 26.8.1957 I 1255
 
 ---
 
@@ -62,6 +63,8 @@ Eine Werkwohnung ist für die Dauer der Eignungsübung weiterzugewähren. Bildet
 
 (3) Aus der Teilnahme an einer Eignungsübung darf dem Beamten oder Richter kein Nachteil erwachsen. Die Bundesregierung regelt durch Rechtsverordnung, inwieweit der Erholungsurlaub aus dem Dienstverhältnis als Beamter oder Richter von den Streitkräften gewährt wird.
 
+(4) Der Vorbereitungsdienst wird um die Zeit der Eignungsübung verlängert. Die Verzögerungen, die sich aus der Verlängerung des Vorbereitungsdiensts für den Beginn des Diätendienstalters und im Fall der unmittelbaren Anstellung für den Beginn des Besoldungsdienstalters oder, bei Beamten und Richtern des Bundes, für den Beginn der Erfahrungszeit ergeben, sind auszugleichen. Die außerplanmäßige Mindestdienstzeit und die Probezeit werden um die Zeit der Verzögerung gekürzt.
+
 (5) Bleibt der Beamte oder Richter im Anschluß an die Eignungsübung als freiwilliger Soldat in den Streitkräften, so ist er mit der Übernahme aus seinem bisherigen Dienstverhältnis entlassen.
 
 (6) Setzt der Beamte oder Richter die Eignungsübung über vier Monate hinaus freiwillig fort, so ist er mit Ablauf der vier Monate aus seinem bisherigen Dienstverhältnis entlassen. Dies gilt nicht, wenn bis zum Ablauf der vier Monate die Eignung des Beamten oder Richters wegen Krankheit von mehr als vier Wochen nicht endgültig beurteilt worden ist und der Beamte oder Richter aus diesem Grund die Eignungsübung freiwillig fortsetzt; in diesem Fall ist der Urlaub um höchstens weitere vier Monate verlängert. Setzt der Beamte oder Richter die Eignungsübung auch noch über diesen Zeitpunkt hinaus freiwillig fort, gilt Satz 1 entsprechend.
@@ -98,8 +101,7 @@ Eine Werkwohnung ist für die Dauer der Eignungsübung weiterzugewähren. Bildet
 
 (5) Handwerkern, die nach dem Sechsten Buch Sozialgesetzbuch versicherungspflichtig sind, sowie Personen die nach dem Gesetz über die Alterssicherung der Landwirte verpflichtet sind, Beiträge zu zahlen werden auf Antrag die Beiträge für Zeiten der Teilnahme an einer Eignungsübung erstattet. Die Absätze 2 und 4 gelten entsprechend.
 
-### § 9a — Öffentlich-rechtliche Versicherungs- oder
-Versorgungseinrichtungen
+### § 9a — Öffentlich-rechtliche Versicherungs- oder Versorgungseinrichtungen
 
 (1) War der Teilnehmer an einer Eignungsübung bis zu deren Beginn auf Grund einer durch Gesetz angeordneten oder auf Gesetz beruhenden Verpflichtung Mitglied einer öffentlich-rechtlichen Versicherungs- oder Versorgungseinrichtung seiner Berufsgruppe und hat er sich deswegen von der Versicherungspflicht in der gesetzlichen Rentenversicherung befreien lassen, so hat der Bund ihm die Beiträge zu dieser Einrichtung für die Zeit der Teilnahme an der Eignungsübung in der Höhe zu erstatten, in der sie zuletzt vor der Eignungsübung nach der Satzung oder den Versicherungsbedingungen als Pflichtbeiträge zu zahlen waren, wenn er nicht in den Streitkräften verbleibt.
 

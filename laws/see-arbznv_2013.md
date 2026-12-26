@@ -22,11 +22,15 @@ Die Übersicht über die Arbeitsorganisation an Bord und die Arbeitszeitnachweis
 
 1. den See- und Hafendienstplan für jedes an Bord beschäftigte Besatzungsmitglied,
 
-2. a)die Höchstarbeitszeiten und die Mindestruhezeiten nach § 48 Absatz 1 des Seearbeitsgesetzes,b)die auf Grund des Seearbeitsgesetzes zulässigen von § 48 Absatz 1 abweichenden Höchstarbeitszeiten und Mindestruhezeiten, die Höchstarbeitszeiten und die Mindestruhezeiten nach § 48 Absatz 1 des Seearbeitsgesetzes, die auf Grund des Seearbeitsgesetzes zulässigen von § 48 Absatz 1 abweichenden Höchstarbeitszeiten und Mindestruhezeiten,
+2. a) die Höchstarbeitszeiten und die Mindestruhezeiten nach § 48 Absatz 1 des Seearbeitsgesetzes,
+
+b) die auf Grund des Seearbeitsgesetzes zulässigen von § 48 Absatz 1 abweichenden Höchstarbeitszeiten und Mindestruhezeiten,
 
 3. die Aufgaben im Wachdienst und jede zu erwartende zusätzliche Arbeit und
 
 4. für jedes Besatzungsmitglied die Gesamtstundenzahl der geplanten Arbeitszeit.
+
+Beruht im Falle des Satzes 1 Nummer 2 Buchstabe b die Abweichung auf einer Verordnung oder einer Vereinbarung, ist in der Übersicht über die Arbeitsorganisation die maßgebliche Regelung der Verordnung oder die maßgebliche Vereinbarung zu bezeichnen.
 
 (3) Auf Fischereifahrzeugen ist die Übersicht derart zu führen, dass der Kapitän die Wachdienste der Besatzungsmitglieder auf See und im Hafen insoweit einzutragen hat, als diese nach einem wiederkehrenden regelmäßigen Rhythmus eingeteilt sind.
 
@@ -52,6 +56,8 @@ Die Übersicht über die Arbeitsorganisation nach § 2 sowie die Arbeitszeitnach
 
 2. die Arbeitszeitnachweise für die Besatzungsmitglieder ab dem Zeitpunkt der Unterzeichnung nach § 3 Absatz 3
 
+mindestens drei Jahre an Bord des Schiffes aufbewahrt werden. Wird das Schiff vor Ablauf einer Aufbewahrungsfrist außer Dienst gestellt oder wechselt es vorher die Flagge, sind die Übersichten über die Arbeitsorganisation und die Arbeitszeitnachweise bei der Reederei für die verbliebene Verwahrungszeit aufzubewahren. Die Aufbewahrung in digitalisierter oder elektronischer Form ist möglich.
+
 (2) Bei Schiffen in der nationalen Fahrt können die Übersichten über die Arbeitsorganisation und die Arbeitszeitnachweise abweichend von Absatz 1 Satz 1 am Sitz der Reederei so aufbewahrt werden, dass die Berufsgenossenschaft für Transport und Verkehrswirtschaft während der üblichen Geschäftszeiten Einsicht nehmen kann.
 
 ### § 6 — Ordnungswidrigkeiten
@@ -62,7 +68,12 @@ Ordnungswidrig im Sinne des § 145 Absatz 1 Nummer 18 des Seearbeitsgesetzes han
 
 Diese Verordnung tritt am 1. August 2013 in Kraft. Gleichzeitig tritt die See-Arbeitszeitnachweisverordnung vom 5. Juli 2002 (BGBl. I S. 2571) außer Kraft.
 
-### Anlage 1 — (zu § 2 Absatz 1)
+### Anlage 1 — (zu § 2 Absatz 1) Standardmuster für die Übersicht über die Arbeitsorganisation an Bord
+
+(Fundstelle: BGBl. I 2013, 2797)
+
+| Name des Schiffes: | Flagge: | IMO-Nr. (falls vorhanden) | Letzte Aktualisierung der Übersicht: | ( ) von ( ) Seiten |
+| --- | --- | --- | --- | --- |
 
 Die Höchstarbeitszeit und die Mindestruhezeit unterliegen nachstehender Regelung: Seearbeitsgesetz, das dem Seearbeitsübereinkommen 2006 der IAO und dem Internationalen Übereinkommen über Normen für die Ausbildung, die Erteilung von Befähigungszeugnissen und den Wachdienst von Seeleuten (1978) in seiner geänderten Fassung (STCW-Übereinkommen) entspricht.
 
@@ -70,11 +81,39 @@ Höchstarbeitszeit und Mindestruhezeit:
 
 Sonstige Bestimmungen:
 
+| Dienstliche Stellung/Rang | Tägliche Regelarbeitszeit auf See | Tägliche Regelarbeitszeit im Hafen | Bemerkungen | Tägliche Gesamtarbeitszeit/ Gesamtruhezeit (Std.) |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Wachdienst (von … bis …) | Sonstige Pflichten (von … bis …) | Wachdienst (von … bis …) | Sonstige Pflichten (von … bis …)³ | Auf See | Im Hafen |
+
 Unterschrift des Kapitäns: _______________________
 
 _______________
 
-### Anlage 2 — (zu § 3 Absatz 1)
+Die in diesem Muster verwendeten Begriffe sind in den Arbeitssprachen des Schiffes sowie in Englisch anzugeben.
+
+Hier sind die gleichen wie die im Schiffsbesatzungszeugnis für diese dienstliche Stellung/Ränge enthaltenen Begriffe zu verwenden.
+
+Nichtzutreffendes streichen.
+
+Für das Wachpersonal können unter der Rubrik „Bemerkungen“ Angaben zu der voraussichtlich für außerplanmäßige Dienste abzuleistenden Stundenzahl eingetragen werden; diese Stunden sind in die Rubrik zur Angabe der täglichen Gesamtarbeitszeit aufzunehmen.
+
+### Anlage 2 — (zu § 3 Absatz 1) Standardmuster für die Übersicht über die Arbeitszeiten und Ruhezeiten von Besatzungsmitgliedern
+
+(Fundstelle: BGBl. I 2013, 2798 - 2799)
+
+| Name des Schiffes: _____________________ | IMO-Nummer (falls vorhanden) __________ | Flagge des Schiffes: _____________________ |
+| --- | --- | --- |
+| Besatzungsmitglied (vollständiger Name): __________________________________________ | Dienstliche Stellung/Rang: _________________ |  |
+| Monat und Jahr: ________________________ |  | Wachdienst ja ⃞ nein ⃞ |
+
+Übersicht über die Arbeits-/Ruhezeiten
+
+Bitte kennzeichnen Sie die Arbeits- oder Ruhezeiten ggf. mit einem „X“ oder verwenden Sie eine durchgehende Pfeillinie.
+
+|  | Bitte füllen Sie die umstehende Tabelle aus |  |
+| --- | --- | --- |
+
+Für dieses Schiff gelten die nachstehenden Rechts- und Verwaltungsvorschriften über die Begrenzung der Arbeitszeiten oder Mindestruhezeiten: §§ 42 bis 55 Seearbeitsgesetz___________________________________
 
 Für dieses Schiff gelten die nachstehenden Tarifverträge über die Begrenzung der Arbeitszeiten oder Mindestruhezeiten: ___________________
 
@@ -83,3 +122,20 @@ Ich bestätige, dass die Übersicht die Arbeits- bzw. Ruhezeiten des betroffenen
 Name des Kapitäns oder der vom Kapitän zur Unterzeichnung dieser Übersicht beauftragten Person: _________________________________
 
 Unterschrift des Kapitäns oder der hierzu beauftragten Person: _________________ Unterschrift des Besatzungsmitglieds: ________________
+
+Dem Besatzungsmitglied ist eine Kopie dieses Nachweises auszuhändigen.
+
+|  | Dieses Formular ist gemäß den von der Berufsgenossenschaft für Transport- und Verkehrswirtschaft aufgestellten Verfahren zu prüfen. |
+| --- | --- |
+
+_______________
+
+Die in dieser Mustertabelle enthaltenen Angaben sind in den Arbeitssprachen des Schiffes sowie in Englisch zu machen.
+
+Mit √ bestätigen.
+
+Nichtzutreffendes streichen.
+
+Auszufüllen und zu verwenden gemäß den von der Berufsgenossenschaft für Transport und Verkehrswirtschaft vorgegebenen Verfahren.
+
+Um die Einhaltung der einschlägigen Anforderungen an die Arbeits- und Ruhezeiten der Besatzungsmitglieder sicherzustellen, können sich zusätzliche Berechnungen und Überprüfungen als erforderlich erweisen.

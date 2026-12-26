@@ -1,6 +1,4 @@
-# Verordnung über die Verteilung der pauschalen Abgeltung für
-Aufwendungen der Krankenkassen für versicherungsfremde Leistungen
-durch den Bund
+# Verordnung über die Verteilung der pauschalen Abgeltung für Aufwendungen der Krankenkassen für versicherungsfremde Leistungen durch den Bund
 
 **Abkürzung:** PauschAV
 **Ausfertigungsdatum:** 2004-04-26
@@ -30,6 +28,8 @@ durch den Bund
 
 2. für den Termin 1. November sind der gesamte Abgeltungsbetrag für das Jahr und die in der Vierteljahresrechnung für den Berichtszeitraum 1. Januar bis 30. Juni ausgewiesene Summe der Ausgaben nach § 2
 
+zugrunde zu legen.
+
 (3) Das Bundesamt für Soziale Sicherung teilt die nach den Absätzen 1 und 2 ermittelte Verteilungsquote unverzüglich den Spitzenverbänden der Krankenkassen mit. Die Spitzenverbände stellen sicher, dass die Krankenkassen, für die sie zuständig sind, unverzüglich Kenntnis von der Verteilungsquote erhalten. Das Bundesamt für Soziale Sicherung macht die Verteilungsquote im Bundesanzeiger bekannt.
 
 ### § 4 — Verteilungsverfahren
@@ -51,3 +51,32 @@ durch den Bund
 Werden nach Abschluss der Ermittlung der Werte nach § 4 Abs. 1 sachliche oder rechnerische Fehler in den Berechnungsgrundlagen festgestellt, berücksichtigt das Bundesamt für Soziale Sicherung diese im nächsten Verteilungsverfahren. Das Nähere regelt das Bundesamt für Soziale Sicherung im Einvernehmen mit den Spitzenverbänden der Krankenkassen.
 
 ### Anlage — (zu § 2 Abs. 1)
+
+(Fundstelle: BGBl. I 2004, 645)
+
+| Nr. | Bezeichnung der Kontengruppe, der Kontenart und des Kontos |  |
+| --- | --- | --- |
+| 1 | Kontengruppe 47: | Krankengeld und Beiträge aus Krankengeld |
+| 1a | Konto 4710: | Krankengeld bei Betreuung eines kranken Kindes - Mitglieder bis unter 12 Jahre - |
+| 1b | Konto 4715: | Krankengeld bei Betreuung eines kranken Kindes - Mitglieder ab 12 Jahre - |
+| 1c | Konto 4720: | Krankengeld bei Vorsorgeleistungen und medizinischer Vorsorge für Mütter |
+| 1d | Konto 4730: | Krankengeld bei stationären Rehabilitationsleistungen und medizinischer Rehabilitation für Mütter |
+| 1e | Konto 4740: | Krankengeld bei Sterilisation und Schwangerschaftsabbruch |
+| 2 | Kontengruppe 53: | Empfängnisverhütung, Sterilisation und Schwangerschaftsabbruch |
+| 2a | Kontenart 530: | Ärztliche Beratung und Behandlung |
+| 2b | Kontenart 531: | Krankenhausbehandlung |
+| 2c | Kontenart 532: | Arznei- und Verbandmittel |
+| 2d | Kontenart 537: | Investitionszuschlag nach Art. 14 Abs. 3 GSG |
+| 2e | Kontenart 539: | Übrige Aufwendungen |
+| 3 | Kontengruppe 55: | Leistungen bei Schwangerschaft und Mutterschaft |
+| 3a | Kontenart 550: | Ärztliche Betreuung |
+| 3b | Kontenart 551: | Hebammenhilfe |
+| 3c | Kontenart 552: | Stationäre Entbindung |
+| 3d | Kontenart 553: | Häusliche Pflege wegen Schwangerschaft oder Entbindung |
+| 3e | Kontenart 554: | Haushaltshilfe wegen Schwangerschaft oder Entbindung |
+| 3f | Kontenart 555: | Sonstige Sachleistungen |
+| 3g | Kontenart 556: | Mutterschaftsgeld nach § 200 RVO, § 29 KVLG/Beiträge zur Bundesagentur für Arbeit |
+| 3h | Kontenart 559: | Investitionszuschlag nach Art. 14 Abs. 3 GSG |
+| 4 | Kontengruppe 56: | Betriebs-, Haushaltshilfe und häusliche Krankenpflege |
+| 4a | Kontenart 564: | Gestellte Haushaltshilfe - Regelleistung - |
+| 4b | Kontenart 565: | Erstattungen für selbst beschaffte Haushaltshilfe - Regelleistung - |

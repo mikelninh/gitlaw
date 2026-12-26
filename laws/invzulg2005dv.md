@@ -1,5 +1,4 @@
-# Verordnung zur Durchführung von § 5 Abs. 2 Satz 4 des
-Investitionszulagengesetzes 2005
+# Verordnung zur Durchführung von § 5 Abs. 2 Satz 4 des Investitionszulagengesetzes 2005
 
 **Abkürzung:** InvZulG2005DV
 **Ausfertigungsdatum:** 2005-08-10
@@ -19,6 +18,8 @@ Die Investitionszulage ist der Europäischen Kommission zur Genehmigung vorzuleg
 2. als Unternehmen in Schwierigkeiten Umstrukturierungsbeihilfen im Sinne der "Leitlinien der Gemeinschaft für staatliche Beihilfen zur Rettung und Umstrukturierung von Unternehmen in Schwierigkeiten" vom 8. Juli 1999 (ABl. EG Nr. C 288 S. 2, 2000 Nr. C 121 S. 29) erhalten hat und im Umstrukturierungsplan Investitionszulage nach dem Gesetz nicht berücksichtigt worden ist sowie
 
 3. sich noch in der Umstrukturierungsphase befindet. Die Umstrukturierungsphase beginnt mit der Genehmigung des Umstrukturierungsplans im Sinne der "Leitlinien der Gemeinschaft für staatliche Beihilfen zur Rettung und Umstrukturierung von Unternehmen in Schwierigkeiten" und endet mit der vollständigen Durchführung des Umstrukturierungsplans.
+
+§ 5 Abs. 2 Satz 5 des Gesetzes bleibt hiervon unberührt.
 
 ### § 2 — Inkrafttreten
 

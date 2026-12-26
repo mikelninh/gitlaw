@@ -21,4 +21,11 @@ Der Entwurf der Münze stammt von Herrn Wolfgang Th. Doehm, Stuttgart.
 
 ### Schlussformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX)
+
+( Fundstelle: BGBl. I 2008, 1786 )
+
+| [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| --- | --- |

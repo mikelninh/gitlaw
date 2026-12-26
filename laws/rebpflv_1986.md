@@ -48,6 +48,20 @@ Im Sinne dieser Verordnung sind
 
 14. Kennfarbe: zur Kennzeichnung von Pflanzgut dienende Farbe von Etiketten und Einlegern; die Kennfarbe ist bei
 
+| a) | Basispflanzgut | weiß, |
+| --- | --- | --- |
+| b) | Zertifiziertem Pflanzgut | blau, |
+| c) | Standardpflanzgut | dunkelgelb, |
+| d) | Vorstufenpflanzgut | weiß mit einem von links unten nach rechts oben verlaufenden 5 mm breiten violetten Diagonalstreifen; |
+
+15. Bezugsnummer der Partie:
+
+a) bei Pflanzgut von Rebe außer Wurzelreben und Pfropfreben, die vorgeschriebene Anerkennungsnummer,
+
+b) bei Wurzelreben und Pfropfreben die vom Erzeuger verwendete Nummer der Partie (Seriennummer);
+
+16. RNQPs: unionsgeregelte Nicht-Quarantäneschädlinge (regulated non-quarantine pests) im Sinne des Artikels 36 der Verordnung (EU) 2016/2031 des Europäischen Parlaments und des Rates vom 26. Oktober 2016 über Maßnahmen zum Schutz vor Pflanzenschädlingen, zur Änderung der Verordnungen (EU) Nr. 228/2013, (EU) Nr. 652/2014 und (EU) Nr. 1143/2014 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinien 69/464/EWG, 74/647/EWG, 93/85/EWG, 98/57/EG, 2000/29/EG, 2006/91/EG und 2007/33/EG des Rates (ABl. L 317 vom 23.11.2016, S. 4; L 35 vom 7.2.2020, S. 51), die durch die Verordnung (EU) 2017/625 (ABl. L 95 vom 7.4.2017, S. 1; L 137 vom 24.5.2017, S. 40; L 322 vom 18.12.2018, S. 85) geändert worden ist, in der jeweils geltenden Fassung.
+
 ### § 2a — Gestattung des Inverkehrbringens von Standardpflanzgut
 
 Standardpflanzgut, außer Standardpflanzgut von Unterlagsreben, darf zu gewerblichen Zwecken in den Verkehr gebracht werden.
@@ -70,9 +84,17 @@ Standardpflanzgut, außer Standardpflanzgut von Unterlagsreben, darf zu gewerbli
 
 (3) Der Antragsteller hat im Antrag zu erklären
 
-1. bei Vorstufenpflanzgut, dass der Rebenbestand aus Pflanzgut einer dem Basispflanzgut vorhergehenden Generation der angegebenen Sorte oder des angegebenen Klons erwächst,a)das nach den Grundsätzen systematischer Erhaltungszüchtung vom Züchter oder unter dessen Aufsicht und nach seiner Anweisung gewonnen worden ist undb)bei dem die in Anlage 1 Nummer 2.3.2 für Mutterrebenbestände zur Erzeugung von Vorstufenpflanzgut vorgeschriebene Prüfung durchgeführt worden ist und der Rebenbestand die dort genannten Anforderungen erfüllt; das nach den Grundsätzen systematischer Erhaltungszüchtung vom Züchter oder unter dessen Aufsicht und nach seiner Anweisung gewonnen worden ist und bei dem die in Anlage 1 Nummer 2.3.2 für Mutterrebenbestände zur Erzeugung von Vorstufenpflanzgut vorgeschriebene Prüfung durchgeführt worden ist und der Rebenbestand die dort genannten Anforderungen erfüllt;
+1. bei Vorstufenpflanzgut, dass der Rebenbestand aus Pflanzgut einer dem Basispflanzgut vorhergehenden Generation der angegebenen Sorte oder des angegebenen Klons erwächst,
 
-2. bei Basispflanzgut, dass der Rebenbestand aus anerkanntem Vorstufenpflanzgut der angegebenen Sorte oder des angegebenen Klons erwächst,a)das nach den Grundsätzen systematischer Erhaltungszüchtung vom Züchter oder unter dessen Aufsicht und nach seiner Anweisung gewonnen worden ist undb)bei dem die in Anlage 1 Nummer 2.3.3 für Mutterrebenbestände zur Erzeugung von Basispflanzgut vorgeschriebene Prüfung durchgeführt worden ist und der Rebenbestand die dort genannten Anforderungen erfüllt; das nach den Grundsätzen systematischer Erhaltungszüchtung vom Züchter oder unter dessen Aufsicht und nach seiner Anweisung gewonnen worden ist und bei dem die in Anlage 1 Nummer 2.3.3 für Mutterrebenbestände zur Erzeugung von Basispflanzgut vorgeschriebene Prüfung durchgeführt worden ist und der Rebenbestand die dort genannten Anforderungen erfüllt;
+a) das nach den Grundsätzen systematischer Erhaltungszüchtung vom Züchter oder unter dessen Aufsicht und nach seiner Anweisung gewonnen worden ist und
+
+b) bei dem die in Anlage 1 Nummer 2.3.2 für Mutterrebenbestände zur Erzeugung von Vorstufenpflanzgut vorgeschriebene Prüfung durchgeführt worden ist und der Rebenbestand die dort genannten Anforderungen erfüllt;
+
+2. bei Basispflanzgut, dass der Rebenbestand aus anerkanntem Vorstufenpflanzgut der angegebenen Sorte oder des angegebenen Klons erwächst,
+
+a) das nach den Grundsätzen systematischer Erhaltungszüchtung vom Züchter oder unter dessen Aufsicht und nach seiner Anweisung gewonnen worden ist und
+
+b) bei dem die in Anlage 1 Nummer 2.3.3 für Mutterrebenbestände zur Erzeugung von Basispflanzgut vorgeschriebene Prüfung durchgeführt worden ist und der Rebenbestand die dort genannten Anforderungen erfüllt;
 
 3. bei Zertifiziertem Pflanzgut, dass der Rebenbestand aus Basispflanzgut oder aus anerkanntem Vorstufenpflanzgut der angegebenen Sorte oder des angegebenen Klons erwächst, bei dem die in Anlage 1 Nummer 2.3.4 für Mutterrebenbestände zur Erzeugung von Zertifiziertem Pflanzgut vorgeschriebene Prüfung durchgeführt worden ist und der Rebenbestand die dort genannten Anforderungen erfüllt;
 
@@ -134,7 +156,11 @@ Das Ergebnis der Rebenbestandsprüfung wird dem Antragsteller und dem Vermehrer 
 
 1. das Pflanzgut bis zum Abpacken nach der Sorte, im Fall eines nach Klonen getrennten Rebenbestandes nach Klonen und im Fall von Pfropfreben nach Pfropfkombinationen getrennt gehalten und gekennzeichnet wird;
 
-2. derjenige, in dessen Betrieb die Prüfung stattfinden soll, der Anerkennungsstelle oder der von ihr bestimmten Stelle oder Persona)unter Angabe der Stückzahl angezeigt hat, daß das Pflanzgut aufbereitet ist undb)schriftlich erklärt hat, daß die Partie ausschließlich aus Rebenbeständen stammt, die sich bei ihrer Prüfung als für die Anerkennung geeignet erwiesen haben. unter Angabe der Stückzahl angezeigt hat, daß das Pflanzgut aufbereitet ist und schriftlich erklärt hat, daß die Partie ausschließlich aus Rebenbeständen stammt, die sich bei ihrer Prüfung als für die Anerkennung geeignet erwiesen haben.
+2. derjenige, in dessen Betrieb die Prüfung stattfinden soll, der Anerkennungsstelle oder der von ihr bestimmten Stelle oder Person
+
+a) unter Angabe der Stückzahl angezeigt hat, daß das Pflanzgut aufbereitet ist und
+
+b) schriftlich erklärt hat, daß die Partie ausschließlich aus Rebenbeständen stammt, die sich bei ihrer Prüfung als für die Anerkennung geeignet erwiesen haben.
 
 (3) Ergibt die Prüfung, daß die Anforderungen nicht erfüllt sind, so gestattet die Anerkennungsstelle auf Antrag eine weitere Beschaffenheitsprüfung, wenn durch Darlegung von Umständen glaubhaft gemacht wird, daß der festgestellte Mangel beseitigt ist.
 
@@ -152,7 +178,13 @@ Das Ergebnis der Rebenbestandsprüfung wird dem Antragsteller und dem Vermehrer 
 
 5. die Größe und Bezeichnung der Vermehrungsfläche, außer bei Pfropfreben, Topfreben und Kartonagereben,
 
-6. im Falle der Anerkennunga)die Anzahl der Packungen oder Bündel und deren Stückzahl, bei Topfreben und Kartonagereben statt dessen die angegebene Stückzahl, b)die Kategorie, c)die Anerkennungsnummer. die Anzahl der Packungen oder Bündel und deren Stückzahl, bei Topfreben und Kartonagereben statt dessen die angegebene Stückzahl, die Kategorie, die Anerkennungsnummer.
+6. im Falle der Anerkennung
+
+a) die Anzahl der Packungen oder Bündel und deren Stückzahl, bei Topfreben und Kartonagereben statt dessen die angegebene Stückzahl,
+
+b) die Kategorie,
+
+c) die Anerkennungsnummer.
 
 (2) Die Anerkennungsnummer setzt sich aus den Buchstaben DE und einem Schrägstrich, dem für den Sitz der Anerkennungsstelle geltenden Unterscheidungszeichen der Verwaltungsbezirke nach § 23 Abs. 2 in Verbindung mit Anlage I der Straßenverkehrs-Zulassungs-Ordnung (Kennzeichen der Anerkennungsstelle) und einer mehrstelligen, von der Anerkennungsstelle festgesetzten Zahl zusammen.
 
@@ -186,8 +218,7 @@ Die Nachprüfung durch Anbau soll in der der Probenahme folgenden Vegetationsper
 
 Wird auf Grund des Ergebnisses der Nachprüfung die Anerkennung zurückgenommen und ist der Antragsteller nicht mehr im Besitz des Pflanzgutes, so hat er der Anerkennungsstelle Namen und Anschrift desjenigen mitzuteilen, an den er das Pflanzgut abgegeben hat. Dies gilt entsprechend für den Erwerber dieses Pflanzgutes. Die Anerkennungsstelle, welche die Anerkennung zurückgenommen hat, hat die für den Besitzer des Pflanzgutes zuständige Anerkennungsstelle unter Angabe der Pflanzgutart (§ 2 Nr. 1), der Sortenbezeichnung und der Bezeichnung des Klones sowie der Anerkennungsnummer oder Betriebsnummer des Erzeugers von der Rücknahme zu unterrichten.
 
-## Abschnitt 3: Verpackung, Kennzeichnung und
-Verschließung
+## Abschnitt 3: Verpackung, Kennzeichnung und Verschließung
 
 ### § 16 — Verpackung
 
@@ -210,6 +241,8 @@ Wer Edelreiser, veredelungsfähige Unterlagsreben, Blindholz, Wurzelreben und Pf
 2. die Vorschriften der Durchführungsverordnung (EU) 2017/2313 der Kommission vom 13. Dezember 2017 zur Festlegung der formalen Anforderungen an den Pflanzenpass für die Verbringung innerhalb des Gebiets der Union und den Pflanzenpass für das Einführen in ein Schutzgebiet und die Verbringung innerhalb dieses Gebiets (ABl. L 331 vom 14.12.2017, S. 44) in der jeweils geltenden Fassung und
 
 3. die Vorschriften der Durchführungsverordnung (EU) 2019/2072 der Kommission vom 28. November 2019 zur Festlegung einheitlicher Bedingungen für die Durchführung der Verordnung (EU) 2016/2031 des Europäischen Parlaments und des Rates in Bezug auf Maßnahmen zum Schutz vor Pflanzenschädlingen und zur Aufhebung der Verordnung (EG) Nr. 690/2008 der Kommission sowie zur Änderung der Durchführungsverordnung (EU) 2018/2019 der Kommission (ABl. L 319 vom 10.12.2019, S. 1) in der jeweils geltenden Fassung.
+
+Dies gilt insbesondere für die Vorschriften der in Satz 1 genannten Rechtsakte, nach denen bei Pflanzgut, das als Vorstufenpflanzgut, Basispflanzgut, Zertifiziertes Pflanzgut oder Standardpflanzgut erzeugt oder auf dem Markt bereitgestellt werden soll, der Pflanzenpass mit dem amtlichen Etikett kombiniert wird.
 
 (2) Der Pflanzenpass wird durch die zuständige Behörde ausgestellt und nach den Vorgaben der in Absatz 1 genannten Rechtsakte mit dem amtlichen Etikett zu einem gemeinsamen Etikett zusammengefasst. Das gemeinsame Etikett enthält die nach den in Absatz 1 genannten Rechtsakten erforderlichen Angaben.
 
@@ -235,6 +268,8 @@ Wer Edelreiser, veredelungsfähige Unterlagsreben, Blindholz, Wurzelreben und Pf
 
 2. bei der Verwendung von Kunststoffbändern die Verschweißungsstelle.
 
+Die Plombe trägt die Aufschrift "Anerkanntes Pflanzgut" und die Betriebsnummer. Bei der Verwendung von Kunststoffbändern ist die Betriebsnummer in die Verschweißungsstelle einzustanzen.
+
 (4) Die nach Anlage 4 erforderliche Betriebsnummer wird Betrieben, die Pflanzgut bündeln, von der Anerkennungsstelle, in deren Bereich der Betrieb liegt, auf Antrag festgesetzt. Die Betriebsnummer setzt sich aus den Buchstaben DE, einer Zahl und dem Kennzeichen der Anerkennungsstelle zusammen.
 
 ### § 19a — Aufbewahrungspflicht
@@ -259,8 +294,7 @@ Zertifiziertes Pflanzgut und Standardpflanzgut darf aus vorschriftsmäßig geken
 
 5. die Anerkennungsnummer oder die Betriebsnummer des Erzeugers.
 
-### § 22 — Kennzeichnung von nicht anerkanntem Pflanzgut in
-besonderen Fällen
+### § 22 — Kennzeichnung von nicht anerkanntem Pflanzgut in besonderen Fällen
 
 Wird Pflanzgut, das nicht anerkannt ist, in den Fällen des § 3 Abs. 1 Nr. 5, 6 und 8 und Abs. 2 des Saatgutverkehrsgesetzes zu gewerblichen Zwecken in den Verkehr gebracht oder nach § 2 Nr. 12 Buchstabe b Doppelbuchstabe aa des Saatgutverkehrsgesetzes abgegeben, so ist jede Packung oder jedes Bündel mit einem besonderen Etikett zu versehen. Dieses Etikett muß folgende Angaben enthalten:
 
@@ -270,7 +304,19 @@ Wird Pflanzgut, das nicht anerkannt ist, in den Fällen des § 3 Abs. 1 Nr. 5, 6
 
 3. die Sortenbezeichnung und die Bezeichnung des Klones sowie
 
-4. im Fallea)des § 3 Abs. 1 Satz 1 Nr. 5 des Saatgutverkehrsgesetzes den Hinweis "Nicht anerkanntes Vorstufenpflanzgut zum vertraglichen Vermehrungsanbau", b)des § 3 Abs. 1 Satz 1 Nr. 6 des Saatgutverkehrsgesetzes je nach Verwendungszweck den Hinweis "Pflanzgut für Ausstellungszwecke" oder "Zum Anbau außerhalb der EU bestimmt", c)des § 3 Abs. 1 Satz 1 Nr. 8 des Saatgutverkehrsgesetzes den Hinweis "Pflanzgut für wissenschaftliche Zwecke oder Züchtungszwecke", d)des § 3 Abs. 2 des Saatgutverkehrsgesetzes den Hinweis "Pflanzgut einer nicht zugelassenen Sorte"; hat das Bundessortenamt die Genehmigung mit einer Auflage für die Kennzeichnung des Pflanzgutes verbunden, so ist eine Angabe entsprechend der Auflage zu machen, e)des § 2 Nr. 12 Buchstabe b Doppelbuchstabe aa des Saatgutverkehrsgesetzes den Hinweis "Nicht anerkanntes Pflanzgut, zur Bearbeitung". des § 3 Abs. 1 Satz 1 Nr. 5 des Saatgutverkehrsgesetzes den Hinweis "Nicht anerkanntes Vorstufenpflanzgut zum vertraglichen Vermehrungsanbau", des § 3 Abs. 1 Satz 1 Nr. 6 des Saatgutverkehrsgesetzes je nach Verwendungszweck den Hinweis "Pflanzgut für Ausstellungszwecke" oder "Zum Anbau außerhalb der EU bestimmt", des § 3 Abs. 1 Satz 1 Nr. 8 des Saatgutverkehrsgesetzes den Hinweis "Pflanzgut für wissenschaftliche Zwecke oder Züchtungszwecke", des § 3 Abs. 2 des Saatgutverkehrsgesetzes den Hinweis "Pflanzgut einer nicht zugelassenen Sorte"; hat das Bundessortenamt die Genehmigung mit einer Auflage für die Kennzeichnung des Pflanzgutes verbunden, so ist eine Angabe entsprechend der Auflage zu machen, des § 2 Nr. 12 Buchstabe b Doppelbuchstabe aa des Saatgutverkehrsgesetzes den Hinweis "Nicht anerkanntes Pflanzgut, zur Bearbeitung".
+4. im Falle
+
+a) des § 3 Abs. 1 Satz 1 Nr. 5 des Saatgutverkehrsgesetzes den Hinweis "Nicht anerkanntes Vorstufenpflanzgut zum vertraglichen Vermehrungsanbau",
+
+b) des § 3 Abs. 1 Satz 1 Nr. 6 des Saatgutverkehrsgesetzes je nach Verwendungszweck den Hinweis "Pflanzgut für Ausstellungszwecke" oder "Zum Anbau außerhalb der EU bestimmt",
+
+c) des § 3 Abs. 1 Satz 1 Nr. 8 des Saatgutverkehrsgesetzes den Hinweis "Pflanzgut für wissenschaftliche Zwecke oder Züchtungszwecke",
+
+d) des § 3 Abs. 2 des Saatgutverkehrsgesetzes den Hinweis "Pflanzgut einer nicht zugelassenen Sorte"; hat das Bundessortenamt die Genehmigung mit einer Auflage für die Kennzeichnung des Pflanzgutes verbunden, so ist eine Angabe entsprechend der Auflage zu machen,
+
+e) des § 2 Nr. 12 Buchstabe b Doppelbuchstabe aa des Saatgutverkehrsgesetzes den Hinweis "Nicht anerkanntes Pflanzgut, zur Bearbeitung".
+
+Satz 1 gilt nicht für Topfreben oder Kartonagereben, wenn die in Satz 2 vorgeschriebenen Angaben schriftlich gegenüber dem Erwerber bei der Übergabe gemacht werden.
 
 ## Abschnitt 4: Schlußvorschriften
 
@@ -280,7 +326,11 @@ Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 ### Schlußformel
 
-### Anlage 1 — (zu § 4 Abs. 3, § 6 Satz 1)
+Der Bundesminister für Ernährung, Landwirtschaft und Forsten
+
+### Anlage 1 — (zu § 4 Abs. 3, § 6 Satz 1) Anforderungen an den Rebenbestand
+
+(Fundstelle: BGBl. I 2006, 1440 - 1441; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 1 Allgemeines
 
@@ -294,27 +344,121 @@ Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 2. RNQPs
 
-2.1 Die nachfolgend genannten RNQPs sind bei der amtlichen Prüfung nach Maßgabe der Nummern 2.2 bis 2.4 entsprechend zu berücksichtigen: a)Insekten: Viteus vitifoliae Fitchb)Bakterien: Xylophilus ampelinus Willems et al.c)Viren, Viroide, virusähnliche Krankheiten und Phytoplasmen: aa)Candidatus Phytoplasma solani Quaglino et al.bb)Arabis mosaic viruscc)Grapevine fanleaf virusdd)Grapevine leafroll associated virus 1ee)Grapevine leafroll associated virus 3ff)Grapevine fleck virus (nur bei Unterlagsreben) Insekten: Viteus vitifoliae Fitch Bakterien: Xylophilus ampelinus Willems et al. Viren, Viroide, virusähnliche Krankheiten und Phytoplasmen: aa)Candidatus Phytoplasma solani Quaglino et al.bb)Arabis mosaic viruscc)Grapevine fanleaf virusdd)Grapevine leafroll associated virus 1ee)Grapevine leafroll associated virus 3ff)Grapevine fleck virus (nur bei Unterlagsreben) Candidatus Phytoplasma solani Quaglino et al. Arabis mosaic virus Grapevine fanleaf virus Grapevine leafroll associated virus 1 Grapevine leafroll associated virus 3 Grapevine fleck virus (nur bei Unterlagsreben)
+2.1 Die nachfolgend genannten RNQPs sind bei der amtlichen Prüfung nach Maßgabe der Nummern 2.2 bis 2.4 entsprechend zu berücksichtigen:
 
-2.2 Visuelle Kontrollen bei Vorstufenpflanzgut, Basispflanzgut, Zertifiziertem Pflanzgut und Standardpflanzgut Die für die Erzeugung der genannten Pflanzgutkategorien bestimmten Mutterrebenbestände und Rebschulen werden mindestens jährlich einer amtlichen Bestandsbesichtigung aller Pflanzen auf das Vorhandensein der in Nummer 2.1 genannten RNQPs unterzogen.
+a) Insekten: Viteus vitifoliae Fitch
+
+b) Bakterien: Xylophilus ampelinus Willems et al.
+
+c) Viren, Viroide, virusähnliche Krankheiten und Phytoplasmen:
+
+aa) Candidatus Phytoplasma solani Quaglino et al.
+
+bb) Arabis mosaic virus
+
+cc) Grapevine fanleaf virus
+
+dd) Grapevine leafroll associated virus 1
+
+ee) Grapevine leafroll associated virus 3
+
+ff) Grapevine fleck virus (nur bei Unterlagsreben)
+
+2.2 Visuelle Kontrollen bei Vorstufenpflanzgut, Basispflanzgut, Zertifiziertem Pflanzgut und Standardpflanzgut
+
+Die für die Erzeugung der genannten Pflanzgutkategorien bestimmten Mutterrebenbestände und Rebschulen werden mindestens jährlich einer amtlichen Bestandsbesichtigung aller Pflanzen auf das Vorhandensein der in Nummer 2.1 genannten RNQPs unterzogen.
 
 2.3 Beprobung und Untersuchung
 
 2.3.1 Die Ergebnisse der Beprobung und Untersuchung nach den Nummern 2.3.2 bis 2.3.4 müssen vor einer Anerkennung der betreffenden Mutterrebenbestände vorliegen.
 
-2.3.2 Vorstufenpflanzgut In den für die Erzeugung von Vorstufenpflanzgut bestimmten Mutterrebenbeständen werden alle Reben im Hinblick auf das Vorhandensein der in Nummer 2.1 Buchstabe c Doppelbuchstabe bb bis ff genannten Viren beprobt und untersucht. Dabei ist ein Verfahren mit Indikatorpflanzen oder ein gleichwertiges international anerkanntes Testverfahren anzuwenden. Die Beprobung und Untersuchung im Hinblick auf das Vorhandensein der in Nummer 2.1 Buchstabe c Doppelbuchstabe bb bis ee genannten Viren sind alle fünf Jahre zu wiederholen.
+2.3.2 Vorstufenpflanzgut
 
-2.3.3 Basispflanzgut In den für die Erzeugung von Basispflanzgut bestimmten Mutterrebenbeständen werden alle Reben im Hinblick auf das Vorhandensein der in Nummer 2.1 Buchstabe c Doppelbuchstabe bb bis ee genannten Viren beprobt und untersucht. Die Beprobung und Untersuchung beginnen bei sechs Jahre alten Mutterrebenbeständen und sind alle sechs Jahre zu wiederholen.
+In den für die Erzeugung von Vorstufenpflanzgut bestimmten Mutterrebenbeständen werden alle Reben im Hinblick auf das Vorhandensein der in Nummer 2.1 Buchstabe c Doppelbuchstabe bb bis ff genannten Viren beprobt und untersucht. Dabei ist ein Verfahren mit Indikatorpflanzen oder ein gleichwertiges international anerkanntes Testverfahren anzuwenden. Die Beprobung und Untersuchung im Hinblick auf das Vorhandensein der in Nummer 2.1 Buchstabe c Doppelbuchstabe bb bis ee genannten Viren sind alle fünf Jahre zu wiederholen.
 
-2.3.4 Zertifiziertes Pflanzgut In den für die Erzeugung von Zertifiziertem Pflanzgut bestimmten Mutterrebenbeständen wird ein repräsentativer Anteil der Reben im Hinblick auf das Vorhandensein der in Nummer 2.1 Buchstabe c Doppelbuchstabe bb bis ee genannten Viren beprobt und untersucht. Die Beprobung und Untersuchung beginnen bei zehn Jahre alten Mutterrebenbeständen und sind alle zehn Jahre zu wiederholen.
+2.3.3 Basispflanzgut
+
+In den für die Erzeugung von Basispflanzgut bestimmten Mutterrebenbeständen werden alle Reben im Hinblick auf das Vorhandensein der in Nummer 2.1 Buchstabe c Doppelbuchstabe bb bis ee genannten Viren beprobt und untersucht. Die Beprobung und Untersuchung beginnen bei sechs Jahre alten Mutterrebenbeständen und sind alle sechs Jahre zu wiederholen.
+
+2.3.4 Zertifiziertes Pflanzgut
+
+In den für die Erzeugung von Zertifiziertem Pflanzgut bestimmten Mutterrebenbeständen wird ein repräsentativer Anteil der Reben im Hinblick auf das Vorhandensein der in Nummer 2.1 Buchstabe c Doppelbuchstabe bb bis ee genannten Viren beprobt und untersucht. Die Beprobung und Untersuchung beginnen bei zehn Jahre alten Mutterrebenbeständen und sind alle zehn Jahre zu wiederholen.
 
 2.4 Anforderungen an die Rebenbestände hinsichtlich der unter Nummer 2.1 genannten RNQPs
 
-2.4.1 Bestände zur Erzeugung von Vorstufenpflanzgut, Basispflanzgut und Zertifiziertem Pflanzgut a)Candidatus Phytoplasma solani Quaglino et al.aa)Die Vermehrungsbestände liegen in Gebieten, die bekanntermaßen frei sind von Candidatus Phytoplasma solani Quaglino et al., oderbb)während der gesamten abgeschlossenen Vegetationsperiode wurden an Reben der Vermehrungsbestände keine Symptome von Candidatus Phytoplasma solani Quaglino et al. gefunden odercc)alle Reben, die Symptome von Candidatus Phytoplasma solani Quaglino et al. aufweisen, wurden bei Mutterrebenbeständen für die Erzeugung von Vorstufenpflanzgut und Basispflanzgut entfernt, für die Erzeugung von Zertifiziertem Pflanzgut zumindest von der Vermehrung ausgeschlossen und bei dem zum Inverkehrbringen bestimmten Pflanzgut, das Symptome von Candidatus Phytoplasma solani Quaglino et al. aufweist, wurde die gesamte Pflanzgutpartie einer Warmwasserbehandlung oder einer anderen geeigneten Behandlung gemäß den EPPO-Protokollen oder anderen international anerkannten Protokollen unterzogen, um sicherzustellen, dass das Pflanzgut frei ist von Candidatus Phytoplasma solani Quaglino et al.b)Xylophilus ampelinus Willems et al.aa)Die Vermehrungsbestände liegen in Gebieten, die bekanntermaßen frei sind von Xylophilus ampelinus Willems et al., oderbb)während der gesamten abgeschlossenen Vegetationsperiode wurden an Reben der Vermehrungsbestände keine Symptome von Xylophilus ampelinus Willems et al. gefunden odercc)alle Reben der Mutterrebenbestände für die Erzeugung von Vorstufenpflanzgut, Basispflanzgut und Zertifiziertem Pflanzgut, die Symptome von Xylophilus ampelinus Willems et al. aufweisen, wurden entfernt und es werden geeignete Hygienemaßnahmen durchgeführt und Reben auf der Vermehrungsfläche, die Symptome von Xylophilus ampelinus Willems et al. aufweisen, werden nach dem Rebschnitt mit einem Bakterizid behandelt, um sicherzustellen, dass sie frei von Xylophilus ampelinus Willems et al. sind, und bei dem zum Inverkehrbringen bestimmten Pflanzgut, das Symptome von Xylophilus ampelinus Willems et al. aufweist, wird die gesamte Pflanzgutpartie einer Warmwasserbehandlung oder einer anderen geeigneten Behandlung gemäß den EPPO-Protokollen oder anderen international anerkannten Protokollen unterzogen, um sicherzustellen, dass das Pflanzgut frei ist von Xylophilus ampelinus Willems et al.c)Arabis mosaic virus, Grapevine fanleaf virus, Grapevine leafroll associated virus 1, Grapevine leafroll associated virus 3 aa)An Reben der Mutterrebenbestände für die Erzeugung von Vorstufenpflanzgut und Basispflanzgut wurden keine Symptome eines Befalls mit den genannten Viren festgestellt und befallene Pflanzen wurden entfernt und vernichtet und bei Mutterrebenbeständen für die Erzeugung von Zertifiziertem Pflanzgut weisen nicht mehr als 5 v. H. der Reben Symptome eines Befalls mit den genannten Viren auf und die befallenen Reben wurden von der Vermehrung ausgeschlossen oderbb)alle Reben der Mutterrebenbestände für die Erzeugung von Vorstufenpflanzgut, sowie das Vorstufenpflanzgut selbst werden in insektensicheren Einrichtungen gehalten, um sicherzustellen, dass sie frei von Grapevine leafroll associated Virus 1 und Grapevine leafroll associated Virus 3 sind.d)Viteus vitifoliae Fitch aa)Die Vermehrungsbestände liegen in Gebieten, die bekanntermaßen frei von Viteus vitifoliae Fitch sind, oderbb)Reben werden auf Unterlagen gepfropft, die widerstandsfähig gegen Viteus vitifoliae Fitch sind, odercc)alle Reben der Mutterrebenbestände für die Erzeugung von Vorstufenpflanzgut sowie das Vorstufenpflanzgut selbst werden in insektensicheren Einrichtungen gehalten und während der gesamten abgeschlossenen Vegetationsperiode wurde an den Reben kein Befall mit Viteus vitifoliae Fitch festgestellt und wenn zum Inverkehrbringen bestimmtes Pflanzgut Symptome von Viteus vitifoliae Fitch aufweist, wird die gesamte Pflanzgutpartie einer Begasung oder Warmwasserbehandlung oder einer anderen geeigneten Behandlung gemäß den EPPO-Protokollen oder anderen international anerkannten Protokollen unterzogen, um sicherzustellen, dass das Pflanzgut frei von Viteus vitifoliae Fitch ist. Candidatus Phytoplasma solani Quaglino et al. aa)Die Vermehrungsbestände liegen in Gebieten, die bekanntermaßen frei sind von Candidatus Phytoplasma solani Quaglino et al., oderbb)während der gesamten abgeschlossenen Vegetationsperiode wurden an Reben der Vermehrungsbestände keine Symptome von Candidatus Phytoplasma solani Quaglino et al. gefunden odercc)alle Reben, die Symptome von Candidatus Phytoplasma solani Quaglino et al. aufweisen, wurden bei Mutterrebenbeständen für die Erzeugung von Vorstufenpflanzgut und Basispflanzgut entfernt, für die Erzeugung von Zertifiziertem Pflanzgut zumindest von der Vermehrung ausgeschlossen und bei dem zum Inverkehrbringen bestimmten Pflanzgut, das Symptome von Candidatus Phytoplasma solani Quaglino et al. aufweist, wurde die gesamte Pflanzgutpartie einer Warmwasserbehandlung oder einer anderen geeigneten Behandlung gemäß den EPPO-Protokollen oder anderen international anerkannten Protokollen unterzogen, um sicherzustellen, dass das Pflanzgut frei ist von Candidatus Phytoplasma solani Quaglino et al. Die Vermehrungsbestände liegen in Gebieten, die bekanntermaßen frei sind von Candidatus Phytoplasma solani Quaglino et al., oder während der gesamten abgeschlossenen Vegetationsperiode wurden an Reben der Vermehrungsbestände keine Symptome von Candidatus Phytoplasma solani Quaglino et al. gefunden oder alle Reben, die Symptome von Candidatus Phytoplasma solani Quaglino et al. aufweisen, wurden bei Mutterrebenbeständen für die Erzeugung von Vorstufenpflanzgut und Basispflanzgut entfernt, für die Erzeugung von Zertifiziertem Pflanzgut zumindest von der Vermehrung ausgeschlossen und bei dem zum Inverkehrbringen bestimmten Pflanzgut, das Symptome von Candidatus Phytoplasma solani Quaglino et al. aufweist, wurde die gesamte Pflanzgutpartie einer Warmwasserbehandlung oder einer anderen geeigneten Behandlung gemäß den EPPO-Protokollen oder anderen international anerkannten Protokollen unterzogen, um sicherzustellen, dass das Pflanzgut frei ist von Candidatus Phytoplasma solani Quaglino et al. Xylophilus ampelinus Willems et al.aa)Die Vermehrungsbestände liegen in Gebieten, die bekanntermaßen frei sind von Xylophilus ampelinus Willems et al., oderbb)während der gesamten abgeschlossenen Vegetationsperiode wurden an Reben der Vermehrungsbestände keine Symptome von Xylophilus ampelinus Willems et al. gefunden odercc)alle Reben der Mutterrebenbestände für die Erzeugung von Vorstufenpflanzgut, Basispflanzgut und Zertifiziertem Pflanzgut, die Symptome von Xylophilus ampelinus Willems et al. aufweisen, wurden entfernt und es werden geeignete Hygienemaßnahmen durchgeführt und Reben auf der Vermehrungsfläche, die Symptome von Xylophilus ampelinus Willems et al. aufweisen, werden nach dem Rebschnitt mit einem Bakterizid behandelt, um sicherzustellen, dass sie frei von Xylophilus ampelinus Willems et al. sind, und bei dem zum Inverkehrbringen bestimmten Pflanzgut, das Symptome von Xylophilus ampelinus Willems et al. aufweist, wird die gesamte Pflanzgutpartie einer Warmwasserbehandlung oder einer anderen geeigneten Behandlung gemäß den EPPO-Protokollen oder anderen international anerkannten Protokollen unterzogen, um sicherzustellen, dass das Pflanzgut frei ist von Xylophilus ampelinus Willems et al. Die Vermehrungsbestände liegen in Gebieten, die bekanntermaßen frei sind von Xylophilus ampelinus Willems et al., oder während der gesamten abgeschlossenen Vegetationsperiode wurden an Reben der Vermehrungsbestände keine Symptome von Xylophilus ampelinus Willems et al. gefunden oder alle Reben der Mutterrebenbestände für die Erzeugung von Vorstufenpflanzgut, Basispflanzgut und Zertifiziertem Pflanzgut, die Symptome von Xylophilus ampelinus Willems et al. aufweisen, wurden entfernt und es werden geeignete Hygienemaßnahmen durchgeführt und Reben auf der Vermehrungsfläche, die Symptome von Xylophilus ampelinus Willems et al. aufweisen, werden nach dem Rebschnitt mit einem Bakterizid behandelt, um sicherzustellen, dass sie frei von Xylophilus ampelinus Willems et al. sind, und bei dem zum Inverkehrbringen bestimmten Pflanzgut, das Symptome von Xylophilus ampelinus Willems et al. aufweist, wird die gesamte Pflanzgutpartie einer Warmwasserbehandlung oder einer anderen geeigneten Behandlung gemäß den EPPO-Protokollen oder anderen international anerkannten Protokollen unterzogen, um sicherzustellen, dass das Pflanzgut frei ist von Xylophilus ampelinus Willems et al. Arabis mosaic virus, Grapevine fanleaf virus, Grapevine leafroll associated virus 1, Grapevine leafroll associated virus 3 aa)An Reben der Mutterrebenbestände für die Erzeugung von Vorstufenpflanzgut und Basispflanzgut wurden keine Symptome eines Befalls mit den genannten Viren festgestellt und befallene Pflanzen wurden entfernt und vernichtet und bei Mutterrebenbeständen für die Erzeugung von Zertifiziertem Pflanzgut weisen nicht mehr als 5 v. H. der Reben Symptome eines Befalls mit den genannten Viren auf und die befallenen Reben wurden von der Vermehrung ausgeschlossen oderbb)alle Reben der Mutterrebenbestände für die Erzeugung von Vorstufenpflanzgut, sowie das Vorstufenpflanzgut selbst werden in insektensicheren Einrichtungen gehalten, um sicherzustellen, dass sie frei von Grapevine leafroll associated Virus 1 und Grapevine leafroll associated Virus 3 sind. An Reben der Mutterrebenbestände für die Erzeugung von Vorstufenpflanzgut und Basispflanzgut wurden keine Symptome eines Befalls mit den genannten Viren festgestellt und befallene Pflanzen wurden entfernt und vernichtet und bei Mutterrebenbeständen für die Erzeugung von Zertifiziertem Pflanzgut weisen nicht mehr als 5 v. H. der Reben Symptome eines Befalls mit den genannten Viren auf und die befallenen Reben wurden von der Vermehrung ausgeschlossen oder alle Reben der Mutterrebenbestände für die Erzeugung von Vorstufenpflanzgut, sowie das Vorstufenpflanzgut selbst werden in insektensicheren Einrichtungen gehalten, um sicherzustellen, dass sie frei von Grapevine leafroll associated Virus 1 und Grapevine leafroll associated Virus 3 sind. Viteus vitifoliae Fitch aa)Die Vermehrungsbestände liegen in Gebieten, die bekanntermaßen frei von Viteus vitifoliae Fitch sind, oderbb)Reben werden auf Unterlagen gepfropft, die widerstandsfähig gegen Viteus vitifoliae Fitch sind, odercc)alle Reben der Mutterrebenbestände für die Erzeugung von Vorstufenpflanzgut sowie das Vorstufenpflanzgut selbst werden in insektensicheren Einrichtungen gehalten und während der gesamten abgeschlossenen Vegetationsperiode wurde an den Reben kein Befall mit Viteus vitifoliae Fitch festgestellt und wenn zum Inverkehrbringen bestimmtes Pflanzgut Symptome von Viteus vitifoliae Fitch aufweist, wird die gesamte Pflanzgutpartie einer Begasung oder Warmwasserbehandlung oder einer anderen geeigneten Behandlung gemäß den EPPO-Protokollen oder anderen international anerkannten Protokollen unterzogen, um sicherzustellen, dass das Pflanzgut frei von Viteus vitifoliae Fitch ist. Die Vermehrungsbestände liegen in Gebieten, die bekanntermaßen frei von Viteus vitifoliae Fitch sind, oder Reben werden auf Unterlagen gepfropft, die widerstandsfähig gegen Viteus vitifoliae Fitch sind, oder alle Reben der Mutterrebenbestände für die Erzeugung von Vorstufenpflanzgut sowie das Vorstufenpflanzgut selbst werden in insektensicheren Einrichtungen gehalten und während der gesamten abgeschlossenen Vegetationsperiode wurde an den Reben kein Befall mit Viteus vitifoliae Fitch festgestellt und wenn zum Inverkehrbringen bestimmtes Pflanzgut Symptome von Viteus vitifoliae Fitch aufweist, wird die gesamte Pflanzgutpartie einer Begasung oder Warmwasserbehandlung oder einer anderen geeigneten Behandlung gemäß den EPPO-Protokollen oder anderen international anerkannten Protokollen unterzogen, um sicherzustellen, dass das Pflanzgut frei von Viteus vitifoliae Fitch ist.
+2.4.1 Bestände zur Erzeugung von Vorstufenpflanzgut, Basispflanzgut und Zertifiziertem Pflanzgut
 
-2.4.2 Bestände zur Erzeugung von Standardpflanzgut a)Candidatus Phytoplasma solani Quaglino et al.Die Anforderungen nach Nummer 2.4.1 Buchstabe a gelten entsprechend.b)Xylophilus ampelinus Willems et al.Die Anforderungen nach Nummer 2.4.1 Buchstabe b gelten entsprechend.c)Arabis mosaic virus, Grapevine fanleaf virus, Grapevine leafroll associated virus 1, Grapevine leafroll associated virus 3Bei Mutterbeständen für die Erzeugung von Standardpflanzgut dürfen nicht mehr als 10 v. H. der Reben Symptome eines Befalls mit den genannten Viren aufweisen und die befallenen Reben wurden von der Vermehrung ausgeschlossen.d)Viteus vitifoliae Fitch aa)Die Vermehrungsbestände liegen in Gebieten, die bekanntermaßen frei von Viteus vitifoliae Fitch sind, oderbb)Reben werden auf Unterlagen gepfropft, die widerstandsfähig gegen Viteus vitifoliae Fitch sind, odercc)wenn zum Inverkehrbringen bestimmtes Pflanzgut Symptome von Viteus vitifoliae Fitch aufweist, wird die gesamte Pflanzgutpartie einer Begasung oder Warmwasserbehandlung oder einer anderen geeigneten Behandlung gemäß den EPPO-Protokollen oder anderen international anerkannten Protokollen unterzogen, um sicherzustellen, dass das Pflanzgut frei von Viteus vitifoliae Fitch ist. Candidatus Phytoplasma solani Quaglino et al. Die Anforderungen nach Nummer 2.4.1 Buchstabe a gelten entsprechend. Xylophilus ampelinus Willems et al. Die Anforderungen nach Nummer 2.4.1 Buchstabe b gelten entsprechend. Arabis mosaic virus, Grapevine fanleaf virus, Grapevine leafroll associated virus 1, Grapevine leafroll associated virus 3 Bei Mutterbeständen für die Erzeugung von Standardpflanzgut dürfen nicht mehr als 10 v. H. der Reben Symptome eines Befalls mit den genannten Viren aufweisen und die befallenen Reben wurden von der Vermehrung ausgeschlossen. Viteus vitifoliae Fitch aa)Die Vermehrungsbestände liegen in Gebieten, die bekanntermaßen frei von Viteus vitifoliae Fitch sind, oderbb)Reben werden auf Unterlagen gepfropft, die widerstandsfähig gegen Viteus vitifoliae Fitch sind, odercc)wenn zum Inverkehrbringen bestimmtes Pflanzgut Symptome von Viteus vitifoliae Fitch aufweist, wird die gesamte Pflanzgutpartie einer Begasung oder Warmwasserbehandlung oder einer anderen geeigneten Behandlung gemäß den EPPO-Protokollen oder anderen international anerkannten Protokollen unterzogen, um sicherzustellen, dass das Pflanzgut frei von Viteus vitifoliae Fitch ist. Die Vermehrungsbestände liegen in Gebieten, die bekanntermaßen frei von Viteus vitifoliae Fitch sind, oder Reben werden auf Unterlagen gepfropft, die widerstandsfähig gegen Viteus vitifoliae Fitch sind, oder wenn zum Inverkehrbringen bestimmtes Pflanzgut Symptome von Viteus vitifoliae Fitch aufweist, wird die gesamte Pflanzgutpartie einer Begasung oder Warmwasserbehandlung oder einer anderen geeigneten Behandlung gemäß den EPPO-Protokollen oder anderen international anerkannten Protokollen unterzogen, um sicherzustellen, dass das Pflanzgut frei von Viteus vitifoliae Fitch ist.
+a) Candidatus Phytoplasma solani Quaglino et al.
 
-### Anlage 2 — (zu § 6 Satz 2)
+aa) Die Vermehrungsbestände liegen in Gebieten, die bekanntermaßen frei sind von Candidatus Phytoplasma solani Quaglino et al., oder
+
+bb) während der gesamten abgeschlossenen Vegetationsperiode wurden an Reben der Vermehrungsbestände keine Symptome von Candidatus Phytoplasma solani Quaglino et al. gefunden oder
+
+cc) alle Reben, die Symptome von Candidatus Phytoplasma solani Quaglino et al. aufweisen, wurden bei Mutterrebenbeständen für die Erzeugung von Vorstufenpflanzgut und Basispflanzgut entfernt, für die Erzeugung von Zertifiziertem Pflanzgut zumindest von der Vermehrung ausgeschlossen und bei dem zum Inverkehrbringen bestimmten Pflanzgut, das Symptome von Candidatus Phytoplasma solani Quaglino et al. aufweist, wurde die gesamte Pflanzgutpartie einer Warmwasserbehandlung oder einer anderen geeigneten Behandlung gemäß den EPPO-Protokollen oder anderen international anerkannten Protokollen unterzogen, um sicherzustellen, dass das Pflanzgut frei ist von Candidatus Phytoplasma solani Quaglino et al.
+
+b) Xylophilus ampelinus Willems et al.
+
+aa) Die Vermehrungsbestände liegen in Gebieten, die bekanntermaßen frei sind von Xylophilus ampelinus Willems et al., oder
+
+bb) während der gesamten abgeschlossenen Vegetationsperiode wurden an Reben der Vermehrungsbestände keine Symptome von Xylophilus ampelinus Willems et al. gefunden oder
+
+cc) alle Reben der Mutterrebenbestände für die Erzeugung von Vorstufenpflanzgut, Basispflanzgut und Zertifiziertem Pflanzgut, die Symptome von Xylophilus ampelinus Willems et al. aufweisen, wurden entfernt und es werden geeignete Hygienemaßnahmen durchgeführt und Reben auf der Vermehrungsfläche, die Symptome von Xylophilus ampelinus Willems et al. aufweisen, werden nach dem Rebschnitt mit einem Bakterizid behandelt, um sicherzustellen, dass sie frei von Xylophilus ampelinus Willems et al. sind, und bei dem zum Inverkehrbringen bestimmten Pflanzgut, das Symptome von Xylophilus ampelinus Willems et al. aufweist, wird die gesamte Pflanzgutpartie einer Warmwasserbehandlung oder einer anderen geeigneten Behandlung gemäß den EPPO-Protokollen oder anderen international anerkannten Protokollen unterzogen, um sicherzustellen, dass das Pflanzgut frei ist von Xylophilus ampelinus Willems et al.
+
+c) Arabis mosaic virus, Grapevine fanleaf virus, Grapevine leafroll associated virus 1, Grapevine leafroll associated virus 3
+
+aa) An Reben der Mutterrebenbestände für die Erzeugung von Vorstufenpflanzgut und Basispflanzgut wurden keine Symptome eines Befalls mit den genannten Viren festgestellt und befallene Pflanzen wurden entfernt und vernichtet und bei Mutterrebenbeständen für die Erzeugung von Zertifiziertem Pflanzgut weisen nicht mehr als 5 v. H. der Reben Symptome eines Befalls mit den genannten Viren auf und die befallenen Reben wurden von der Vermehrung ausgeschlossen oder
+
+bb) alle Reben der Mutterrebenbestände für die Erzeugung von Vorstufenpflanzgut, sowie das Vorstufenpflanzgut selbst werden in insektensicheren Einrichtungen gehalten, um sicherzustellen, dass sie frei von Grapevine leafroll associated Virus 1 und Grapevine leafroll associated Virus 3 sind.
+
+d) Viteus vitifoliae Fitch
+
+aa) Die Vermehrungsbestände liegen in Gebieten, die bekanntermaßen frei von Viteus vitifoliae Fitch sind, oder
+
+bb) Reben werden auf Unterlagen gepfropft, die widerstandsfähig gegen Viteus vitifoliae Fitch sind, oder
+
+cc) alle Reben der Mutterrebenbestände für die Erzeugung von Vorstufenpflanzgut sowie das Vorstufenpflanzgut selbst werden in insektensicheren Einrichtungen gehalten und während der gesamten abgeschlossenen Vegetationsperiode wurde an den Reben kein Befall mit Viteus vitifoliae Fitch festgestellt und wenn zum Inverkehrbringen bestimmtes Pflanzgut Symptome von Viteus vitifoliae Fitch aufweist, wird die gesamte Pflanzgutpartie einer Begasung oder Warmwasserbehandlung oder einer anderen geeigneten Behandlung gemäß den EPPO-Protokollen oder anderen international anerkannten Protokollen unterzogen, um sicherzustellen, dass das Pflanzgut frei von Viteus vitifoliae Fitch ist.
+
+2.4.2 Bestände zur Erzeugung von Standardpflanzgut
+
+a) Candidatus Phytoplasma solani Quaglino et al.
+
+Die Anforderungen nach Nummer 2.4.1 Buchstabe a gelten entsprechend.
+
+b) Xylophilus ampelinus Willems et al.
+
+Die Anforderungen nach Nummer 2.4.1 Buchstabe b gelten entsprechend.
+
+c) Arabis mosaic virus, Grapevine fanleaf virus, Grapevine leafroll associated virus 1, Grapevine leafroll associated virus 3
+
+Bei Mutterbeständen für die Erzeugung von Standardpflanzgut dürfen nicht mehr als 10 v. H. der Reben Symptome eines Befalls mit den genannten Viren aufweisen und die befallenen Reben wurden von der Vermehrung ausgeschlossen.
+
+d) Viteus vitifoliae Fitch
+
+aa) Die Vermehrungsbestände liegen in Gebieten, die bekanntermaßen frei von Viteus vitifoliae Fitch sind, oder
+
+bb) Reben werden auf Unterlagen gepfropft, die widerstandsfähig gegen Viteus vitifoliae Fitch sind, oder
+
+cc) wenn zum Inverkehrbringen bestimmtes Pflanzgut Symptome von Viteus vitifoliae Fitch aufweist, wird die gesamte Pflanzgutpartie einer Begasung oder Warmwasserbehandlung oder einer anderen geeigneten Behandlung gemäß den EPPO-Protokollen oder anderen international anerkannten Protokollen unterzogen, um sicherzustellen, dass das Pflanzgut frei von Viteus vitifoliae Fitch ist.
+
+3 Mutterrebenbestände
+
+3.1 Die Rebenbestände müssen so angelegt sein, dass eine ordnungsgemäße Bewirtschaftung möglich ist.
+
+3.2 Ausbildung, Reife und Ertrag des Holzes, bei Ertragsreben auch der Trauben, müssen die Ruten als für den Nutzungszweck geeignet erscheinen lassen.
+
+4 Rebschulen
+
+4.1 Rebschulen dürfen nicht in Ertragsweinbergen oder Mutterrebenbeständen angelegt werden. Der Mindestabstand zu einem Ertragsweinberg oder Mutterrebenbestand beträgt 3 Meter.
+
+4.2 Der Bestand einer Sorte ist durch einen deutlichen Abstand von den Beständen anderer Sorten zu trennen. Anfang und Ende des Bestandes jeder Sorte und jedes Klones, bei Pfropfreben jeder Kombination, sind kenntlich zu machen.
+
+5 Topfreben und Kartonagereben
+
+Das Pflanzgut muss deutlich getrennt nach den jeweiligen Kombinationen vorgestellt werden.
+
+### Anlage 2 — (zu § 6 Satz 2) Anforderungen an die Beschaffenheit des Pflanzgutes
+
+(Fundstelle: BGBl. I 2006, 1441 - 1442; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 1 Allgemeine Anforderungen
 
@@ -334,12 +478,137 @@ Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 2 Besondere Anforderungen
 
-2.1 Veredelungsfähige Unterlagsreben, Blindholz und EdelreiserA.DurchmesserEs wird der größte Durchmesser des Querschnitts gemessen. Diese Norm gilt nicht für grüne Triebe.a)Veredelungsfähige Unterlagsreben und Edelreiser:aa)Durchmesser am schwächeren Ende: 6,5 bis 12 mm,bb)Höchstdurchmesser am stärkeren Ende: 15 mm, es sei denn, es handelt sich um zur Standortveredelung bestimmte Edelreiser.b)Blindholz:Mindestdurchmesser am schwächeren Ende: 3,5 mm.B.AugenzahlBei Edelreisern beträgt die Zahl der veredelungsfähigen Augen entweder 1 oder mindestens 5. Durchmesser Es wird der größte Durchmesser des Querschnitts gemessen. Diese Norm gilt nicht für grüne Triebe.a)Veredelungsfähige Unterlagsreben und Edelreiser:aa)Durchmesser am schwächeren Ende: 6,5 bis 12 mm,bb)Höchstdurchmesser am stärkeren Ende: 15 mm, es sei denn, es handelt sich um zur Standortveredelung bestimmte Edelreiser.b)Blindholz:Mindestdurchmesser am schwächeren Ende: 3,5 mm. Veredelungsfähige Unterlagsreben und Edelreiser:aa)Durchmesser am schwächeren Ende: 6,5 bis 12 mm,bb)Höchstdurchmesser am stärkeren Ende: 15 mm, es sei denn, es handelt sich um zur Standortveredelung bestimmte Edelreiser. Durchmesser am schwächeren Ende: 6,5 bis 12 mm, Höchstdurchmesser am stärkeren Ende: 15 mm, es sei denn, es handelt sich um zur Standortveredelung bestimmte Edelreiser. Blindholz: Mindestdurchmesser am schwächeren Ende: 3,5 mm. Augenzahl Bei Edelreisern beträgt die Zahl der veredelungsfähigen Augen entweder 1 oder mindestens 5.
+2.1 Veredelungsfähige Unterlagsreben, Blindholz und Edelreiser
 
-2.2 WurzelrebenA.DurchmesserDer größte Durchmesser, gemessen in der Mitte des Internodiums unter dem obersten Trieb beträgt mindestens 5 mm.Diese Norm gilt nicht für Wurzelreben aus grünen Trieben.B.LängeDie Mindestlänge vom untersten Wurzelansatz bis zum Ansatz des obersten Triebes beträgt mindestens:a)bei für Sizilien bestimmten bewurzelten Unterlagsreben 20 cm, bei allen übrigen bewurzelten Unterlagsreben 30 cm,b)20 cm bei anderen Wurzelreben.Diese Norm gilt nicht für Wurzelreben aus grünen Trieben.C.WurzelnJede Pflanze muss mindestens 3 gut entwickelte und hinreichend gut verteilte Wurzeln haben. Die Sorte 420 A braucht jedoch nur 2 gut entwickelte Wurzeln zu haben, sofern diese gegenständig sind.D.FußDer Schnitt muss so weit unterhalb des Diaphragmas erfolgen, dass dieses nicht beschädigt wird, darf jedoch nicht mehr als 1 cm darunter liegen. Durchmesser Der größte Durchmesser, gemessen in der Mitte des Internodiums unter dem obersten Trieb beträgt mindestens 5 mm. Diese Norm gilt nicht für Wurzelreben aus grünen Trieben. Länge Die Mindestlänge vom untersten Wurzelansatz bis zum Ansatz des obersten Triebes beträgt mindestens:a)bei für Sizilien bestimmten bewurzelten Unterlagsreben 20 cm, bei allen übrigen bewurzelten Unterlagsreben 30 cm,b)20 cm bei anderen Wurzelreben.Diese Norm gilt nicht für Wurzelreben aus grünen Trieben. bei für Sizilien bestimmten bewurzelten Unterlagsreben 20 cm, bei allen übrigen bewurzelten Unterlagsreben 30 cm, 20 cm bei anderen Wurzelreben. Diese Norm gilt nicht für Wurzelreben aus grünen Trieben. Wurzeln Jede Pflanze muss mindestens 3 gut entwickelte und hinreichend gut verteilte Wurzeln haben. Die Sorte 420 A braucht jedoch nur 2 gut entwickelte Wurzeln zu haben, sofern diese gegenständig sind. Fuß Der Schnitt muss so weit unterhalb des Diaphragmas erfolgen, dass dieses nicht beschädigt wird, darf jedoch nicht mehr als 1 cm darunter liegen.
+A. Durchmesser
 
-2.3 PfropfrebenA.LängeDie Länge der Wurzelstange beträgt mindestens 20 cm.Diese Norm gilt nicht für Pfropfreben aus grünen Trieben.B.WurzelnJede Pflanze muss mindestens 3 gut entwickelte und hinreichend gut verteilte Wurzeln haben. Die Sorte 420 A braucht jedoch nur 2 gut entwickelte Wurzeln zu haben, sofern diese gegenständig sind.C.VeredelungsstelleJede Pflanze ist an der Veredelungsstelle bei allseitiger Kallusbildung gleichmäßig und hinreichend fest verwachsen.D.FußDer Schnitt muss so weit unterhalb des Diaphragmas erfolgen, dass dieses nicht beschädigt wird, darf jedoch nicht mehr als 1 cm darunter liegen. Länge Die Länge der Wurzelstange beträgt mindestens 20 cm. Diese Norm gilt nicht für Pfropfreben aus grünen Trieben. Wurzeln Jede Pflanze muss mindestens 3 gut entwickelte und hinreichend gut verteilte Wurzeln haben. Die Sorte 420 A braucht jedoch nur 2 gut entwickelte Wurzeln zu haben, sofern diese gegenständig sind. Veredelungsstelle Jede Pflanze ist an der Veredelungsstelle bei allseitiger Kallusbildung gleichmäßig und hinreichend fest verwachsen. Fuß Der Schnitt muss so weit unterhalb des Diaphragmas erfolgen, dass dieses nicht beschädigt wird, darf jedoch nicht mehr als 1 cm darunter liegen.
+Es wird der größte Durchmesser des Querschnitts gemessen. Diese Norm gilt nicht für grüne Triebe.
 
-### Anlage 3 — (zu § 11 Abs. 1, § 16, § 21 Abs. 1)
+a) Veredelungsfähige Unterlagsreben und Edelreiser:
 
-### Anlage 4 — (zu § 17 Absatz 2, § 17a, § 19 Absatz 4)
+aa) Durchmesser am schwächeren Ende: 6,5 bis 12 mm,
+
+bb) Höchstdurchmesser am stärkeren Ende: 15 mm, es sei denn, es handelt sich um zur Standortveredelung bestimmte Edelreiser.
+
+b) Blindholz:
+
+Mindestdurchmesser am schwächeren Ende: 3,5 mm.
+
+B. Augenzahl
+
+Bei Edelreisern beträgt die Zahl der veredelungsfähigen Augen entweder 1 oder mindestens 5.
+
+2.2 Wurzelreben
+
+A. Durchmesser
+
+Der größte Durchmesser, gemessen in der Mitte des Internodiums unter dem obersten Trieb beträgt mindestens 5 mm.
+
+Diese Norm gilt nicht für Wurzelreben aus grünen Trieben.
+
+B. Länge
+
+Die Mindestlänge vom untersten Wurzelansatz bis zum Ansatz des obersten Triebes beträgt mindestens:
+
+a) bei für Sizilien bestimmten bewurzelten Unterlagsreben 20 cm, bei allen übrigen bewurzelten Unterlagsreben 30 cm,
+
+b) 20 cm bei anderen Wurzelreben.
+
+Diese Norm gilt nicht für Wurzelreben aus grünen Trieben.
+
+C. Wurzeln
+
+Jede Pflanze muss mindestens 3 gut entwickelte und hinreichend gut verteilte Wurzeln haben. Die Sorte 420 A braucht jedoch nur 2 gut entwickelte Wurzeln zu haben, sofern diese gegenständig sind.
+
+D. Fuß
+
+Der Schnitt muss so weit unterhalb des Diaphragmas erfolgen, dass dieses nicht beschädigt wird, darf jedoch nicht mehr als 1 cm darunter liegen.
+
+2.3 Pfropfreben
+
+A. Länge
+
+Die Länge der Wurzelstange beträgt mindestens 20 cm.
+
+Diese Norm gilt nicht für Pfropfreben aus grünen Trieben.
+
+B. Wurzeln
+
+Jede Pflanze muss mindestens 3 gut entwickelte und hinreichend gut verteilte Wurzeln haben. Die Sorte 420 A braucht jedoch nur 2 gut entwickelte Wurzeln zu haben, sofern diese gegenständig sind.
+
+C. Veredelungsstelle
+
+Jede Pflanze ist an der Veredelungsstelle bei allseitiger Kallusbildung gleichmäßig und hinreichend fest verwachsen.
+
+D. Fuß
+
+Der Schnitt muss so weit unterhalb des Diaphragmas erfolgen, dass dieses nicht beschädigt wird, darf jedoch nicht mehr als 1 cm darunter liegen.
+
+### Anlage 3 — (zu § 11 Abs. 1, § 16, § 21 Abs. 1) Verpackung
+
+(Fundstelle des Originaltextes: BGBl. I 2006, 1442)
+
+| 1 | Inhalt der Packungen oder Bündel |  |
+| --- | --- | --- |
+| Art des Pflanzgutes | Stückzahl | Höchstmenge |
+| 1 | 2 | 3 |
+| 1.1 Pfropfreben | 25, 50, 100 oder ein Vielfaches von 100 | 500 |
+| 1.2 Wurzelreben | 50, 100 oder ein Vielfaches von 100 | 500 |
+| 1.3 Edelreiser |  |  |
+| – bei mindestens 5 verwendbaren Augen | 100 oder 200 | 200 |
+| – bei einem verwendbaren Auge | 500 oder ein Vielfaches davon | 5.000 |
+| 1.4 veredelungsfähige Unterlagsreben | 100 oder ein Vielfaches davon | 1.000 |
+| 1.5 Blindholz | 100 oder ein Vielfaches davon | 500 |
+| 2 | Besondere Bedingungen |  |
+| 2.1 | Kleine Mengen Erforderlichenfalls kann die Stückzahl des in den Packungen und Bündeln der in Spalte 1 der Tabelle nach Nummer 1 genannten Pflanzgutarten enthaltenen Pflanzgutes die in Spalte 2 der genannten Tabelle aufgeführten Mindestmengen unterschreiten. |  |
+| 2.2 | Topfreben und Kartonagereben Die in der Tabelle nach Nummer 1 aufgeführten Stückzahlen und Höchstmengen finden keine Anwendung. |  |
+
+### Anlage 4 — (zu § 17 Absatz 2, § 17a, § 19 Absatz 4) Angaben auf dem Etikett
+
+(Fundstelle: BGBl. I 1986, 213; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+1 Basispflanzgut, Zertifiziertes Pflanzgut, Standardpflanzgut
+
+1.1 "EU-Norm"
+
+1.2 Erzeugerland
+
+1.3 Kennzeichen der Anerkennungsstelle
+
+1.4 Name und Anschrift oder Betriebsnummer des Erzeugers
+
+1.5 "Vitis L."
+
+1.6 Pflanzgutart (§ 2 Nr. 1)
+
+1.7 Kategorie
+
+1.8 Sortenbezeichnung, gegebenenfalls Klon (Bei Pfropfreben ist diese Angabe für die Unterlage und das Edelreis erforderlich.)
+
+1.9 Bezugsnummer der Partie (§ 2 Nr. 15)
+
+1.10 Inhalt (Stückzahl)
+
+1.11 Länge – nur bei veredelungsfähigen Unterlagsreben
+
+1.12 Erntejahr (bei Edelreisern und Unterlagsreben das Jahr des Aufwuchses; bei Pfropfreben und Wurzelreben das letzte Rebschuljahr)
+
+2 Anerkanntes Vorstufenpflanzgut
+
+2.1 Angaben nach den Nummern 1.1 bis 1.6 und 1.8 bis 1.12
+
+2.2 "Vorstufenpflanzgut"
+
+3 Kleine Mengen
+
+3.1 Mehr als ein Stück
+
+3.1.1 Angaben nach Nummer 1
+
+3.2 Nur ein Stück
+
+3.2.1 Angaben nach den Nummern 1.1 bis 1.5 und 1.8.
+
+4. Kennzeichnung mit einem Pflanzenpass
+
+Die Kennzeichnung erfolgt bei Vorstufenpflanzgut, Basispflanzgut, Zertifiziertem Pflanzgut und Standardpflanzgut sowie bei Pflanzgut von Zierreben und Tafeltrauben mit einem nach den in § 17a Absatz 1 genannten Rechtsakten der Europäischen Union erforderlichen Pflanzenpass entsprechend den dort geregelten Vorgaben.

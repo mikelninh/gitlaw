@@ -2,7 +2,7 @@
 
 **Abkürzung:** EnSiG 1975
 **Ausfertigungsdatum:** 1974-12-20
-**Stand:** Zuletzt geändert durch Art. 21 G v. 18.12.2025 I Nr. 347
+**Stand:** Zuletzt geändert durch Art. 7 G v. 11.3.2026 I Nr. 66
 
 ---
 
@@ -26,9 +26,33 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 4. die Errichtung, den Einsatz und den Betrieb digitaler Plattformen durch die Verwaltungsbehörde oder durch Dritte für die Vorbereitung und Umsetzung von Maßnahmen nach den Nummern 1 bis 3; soweit Dritte aufgrund ihrer Funktion zur Errichtung, zum Einsatz oder zum Betrieb einer digitalen Plattform verpflichtet werden, sind insbesondere Regelungen zu den Rechten und Pflichten des Betreibers, zu den Registrierungs- und Mitwirkungspflichten von Teilnehmern der Plattform sowie zur Ausgestaltung der Kosten und Entgelte des Betriebs und der Teilnahme vorzusehen,
 
-5. befristete Abweichungen oder Ausnahmen für den Betrieb von Anlagen, soweit diese zwingend erforderlich sind, um die Deckung des lebenswichtigen Bedarfs an Energie zu sichern, oder für den Betrieb sonstiger Anlagen, insbesondere, um diesen zu ermöglichen, den Einsatzbrennstoff zu wechseln, damit dieser für die Sicherstellung der Energieversorgung zur Verfügung gestellt werden kann, von a)den §§ 5 und 22 des Bundes-Immissionsschutzgesetzes in der Fassung der Bekanntmachung vom 17. Mai 2013 (BGBl. I S. 1274; 2021 I S. 123), das zuletzt durch Artikel 1 des Gesetzes vom 24. September 2021 (BGBl. I S. 4458) geändert worden ist, in der jeweils geltenden Fassung, in Verbindung mitb)den auf das Bundes-Immissionsschutzgesetz gestützten folgenden Vorschriften: aa)Verordnung über Großfeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen vom 6. Juli 2021 (BGBl. I S. 2514) in der jeweils geltenden Fassung,bb)Verordnung über die Verbrennung und die Mitverbrennung von Abfällen vom 2. Mai 2013 (BGBl. I S. 1021, 1044, 3754), die durch Artikel 2 der Verordnung vom 6. Juli 2021 (BGBl. I S. 2514) geändert worden ist, in der jeweils geltenden Fassung,cc)Verordnung über mittelgroße Feuerungs-, Gasturbinen- und Verbrennungsmotoranlagen vom 13. Juni 2019 (BGBl. I S. 804), die durch Artikel 3 Absatz 1 der Verordnung vom 6. Juli 2021 (BGBl. I S. 2514) geändert worden ist, in der jeweils geltenden Fassung,dd)Technische Anleitung zum Schutz gegen Lärm vom 26. August 1998 (GMBl S. 503) in der jeweils geltenden Fassung,ee)Technische Anleitung zur Reinhaltung der Luft vom 18. August 2021 (GMBl S. 1050) in der jeweils geltenden Fassung, sowiec)den Regelungen des Abschnitts 3 des Kapitels 5 des Bundesnaturschutzgesetzes vom 29. Juli 2009 (BGBl. I S. 2542), das zuletzt durch Artikel 1 des Gesetzes vom 18. August 2021 (BGBl. I S. 3908) geändert worden ist, in der jeweils geltenden Fassung, die den Betrieb von Windenergieanlagen betreffen,d)folgenden Verordnungen: aa)der Verordnung über Anlagen zum Umgang mit wassergefährdenden Stoffen vom 18. April 2017 (BGBl. I S. 905), die durch Artikel 256 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, in der jeweils geltenden Fassung, sowie den darauf gestützten Technischen Regeln für wassergefährdende Stoffe,bb)der Rohrfernleitungsverordnung vom 27. September 2002 (BGBl. I S. 3777, 3809), die zuletzt durch Artikel 224 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, in der jeweils geltenden Fassung, und den §§ 5 und 22 des Bundes-Immissionsschutzgesetzes in der Fassung der Bekanntmachung vom 17. Mai 2013 (BGBl. I S. 1274; 2021 I S. 123), das zuletzt durch Artikel 1 des Gesetzes vom 24. September 2021 (BGBl. I S. 4458) geändert worden ist, in der jeweils geltenden Fassung, in Verbindung mit den auf das Bundes-Immissionsschutzgesetz gestützten folgenden Vorschriften: aa)Verordnung über Großfeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen vom 6. Juli 2021 (BGBl. I S. 2514) in der jeweils geltenden Fassung,bb)Verordnung über die Verbrennung und die Mitverbrennung von Abfällen vom 2. Mai 2013 (BGBl. I S. 1021, 1044, 3754), die durch Artikel 2 der Verordnung vom 6. Juli 2021 (BGBl. I S. 2514) geändert worden ist, in der jeweils geltenden Fassung,cc)Verordnung über mittelgroße Feuerungs-, Gasturbinen- und Verbrennungsmotoranlagen vom 13. Juni 2019 (BGBl. I S. 804), die durch Artikel 3 Absatz 1 der Verordnung vom 6. Juli 2021 (BGBl. I S. 2514) geändert worden ist, in der jeweils geltenden Fassung,dd)Technische Anleitung zum Schutz gegen Lärm vom 26. August 1998 (GMBl S. 503) in der jeweils geltenden Fassung,ee)Technische Anleitung zur Reinhaltung der Luft vom 18. August 2021 (GMBl S. 1050) in der jeweils geltenden Fassung, sowie Verordnung über Großfeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen vom 6. Juli 2021 (BGBl. I S. 2514) in der jeweils geltenden Fassung, Verordnung über die Verbrennung und die Mitverbrennung von Abfällen vom 2. Mai 2013 (BGBl. I S. 1021, 1044, 3754), die durch Artikel 2 der Verordnung vom 6. Juli 2021 (BGBl. I S. 2514) geändert worden ist, in der jeweils geltenden Fassung, Verordnung über mittelgroße Feuerungs-, Gasturbinen- und Verbrennungsmotoranlagen vom 13. Juni 2019 (BGBl. I S. 804), die durch Artikel 3 Absatz 1 der Verordnung vom 6. Juli 2021 (BGBl. I S. 2514) geändert worden ist, in der jeweils geltenden Fassung, Technische Anleitung zum Schutz gegen Lärm vom 26. August 1998 (GMBl S. 503) in der jeweils geltenden Fassung, Technische Anleitung zur Reinhaltung der Luft vom 18. August 2021 (GMBl S. 1050) in der jeweils geltenden Fassung, sowie den Regelungen des Abschnitts 3 des Kapitels 5 des Bundesnaturschutzgesetzes vom 29. Juli 2009 (BGBl. I S. 2542), das zuletzt durch Artikel 1 des Gesetzes vom 18. August 2021 (BGBl. I S. 3908) geändert worden ist, in der jeweils geltenden Fassung, die den Betrieb von Windenergieanlagen betreffen, folgenden Verordnungen: aa)der Verordnung über Anlagen zum Umgang mit wassergefährdenden Stoffen vom 18. April 2017 (BGBl. I S. 905), die durch Artikel 256 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, in der jeweils geltenden Fassung, sowie den darauf gestützten Technischen Regeln für wassergefährdende Stoffe,bb)der Rohrfernleitungsverordnung vom 27. September 2002 (BGBl. I S. 3777, 3809), die zuletzt durch Artikel 224 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, in der jeweils geltenden Fassung, und der Verordnung über Anlagen zum Umgang mit wassergefährdenden Stoffen vom 18. April 2017 (BGBl. I S. 905), die durch Artikel 256 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, in der jeweils geltenden Fassung, sowie den darauf gestützten Technischen Regeln für wassergefährdende Stoffe, der Rohrfernleitungsverordnung vom 27. September 2002 (BGBl. I S. 3777, 3809), die zuletzt durch Artikel 224 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, in der jeweils geltenden Fassung, und
+5. befristete Abweichungen oder Ausnahmen für den Betrieb von Anlagen, soweit diese zwingend erforderlich sind, um die Deckung des lebenswichtigen Bedarfs an Energie zu sichern, oder für den Betrieb sonstiger Anlagen, insbesondere, um diesen zu ermöglichen, den Einsatzbrennstoff zu wechseln, damit dieser für die Sicherstellung der Energieversorgung zur Verfügung gestellt werden kann, von
+
+a) den §§ 5 und 22 des Bundes-Immissionsschutzgesetzes in der Fassung der Bekanntmachung vom 17. Mai 2013 (BGBl. I S. 1274; 2021 I S. 123), das zuletzt durch Artikel 1 des Gesetzes vom 24. September 2021 (BGBl. I S. 4458) geändert worden ist, in der jeweils geltenden Fassung, in Verbindung mit
+
+b) den auf das Bundes-Immissionsschutzgesetz gestützten folgenden Vorschriften:
+
+aa) Verordnung über Großfeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen vom 6. Juli 2021 (BGBl. I S. 2514) in der jeweils geltenden Fassung,
+
+bb) Verordnung über die Verbrennung und die Mitverbrennung von Abfällen vom 2. Mai 2013 (BGBl. I S. 1021, 1044, 3754), die durch Artikel 2 der Verordnung vom 6. Juli 2021 (BGBl. I S. 2514) geändert worden ist, in der jeweils geltenden Fassung,
+
+cc) Verordnung über mittelgroße Feuerungs-, Gasturbinen- und Verbrennungsmotoranlagen vom 13. Juni 2019 (BGBl. I S. 804), die durch Artikel 3 Absatz 1 der Verordnung vom 6. Juli 2021 (BGBl. I S. 2514) geändert worden ist, in der jeweils geltenden Fassung,
+
+dd) Technische Anleitung zum Schutz gegen Lärm vom 26. August 1998 (GMBl S. 503) in der jeweils geltenden Fassung,
+
+ee) Technische Anleitung zur Reinhaltung der Luft vom 18. August 2021 (GMBl S. 1050) in der jeweils geltenden Fassung, sowie
+
+c) den Regelungen des Abschnitts 3 des Kapitels 5 des Bundesnaturschutzgesetzes vom 29. Juli 2009 (BGBl. I S. 2542), das zuletzt durch Artikel 1 des Gesetzes vom 18. August 2021 (BGBl. I S. 3908) geändert worden ist, in der jeweils geltenden Fassung, die den Betrieb von Windenergieanlagen betreffen,
+
+d) folgenden Verordnungen:
+
+aa) der Verordnung über Anlagen zum Umgang mit wassergefährdenden Stoffen vom 18. April 2017 (BGBl. I S. 905), die durch Artikel 256 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, in der jeweils geltenden Fassung, sowie den darauf gestützten Technischen Regeln für wassergefährdende Stoffe,
+
+bb) der Rohrfernleitungsverordnung vom 27. September 2002 (BGBl. I S. 3777, 3809), die zuletzt durch Artikel 224 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, in der jeweils geltenden Fassung, und
 
 6. befristete Abweichungen oder Ausnahmen für die Errichtung, den Betrieb und die Änderung von Anlagen, soweit diese Abweichungen oder Ausnahmen zwingend erforderlich sind, um die Deckung des lebenswichtigen Bedarfs an Energie zu sichern, oder von sonstigen Anlagen, insbesondere, um diesen zu ermöglichen, den Einsatzbrennstoff zu wechseln, damit dieser für die Sicherstellung der Energieversorgung zur Verfügung gestellt werden kann, nach Abschnitt 3 der Betriebssicherheitsverordnung vom 3. Februar 2015 (BGBl. I S. 49), die zuletzt durch Artikel 7 des Gesetzes vom 27. Juli 2021 (BGBl. I S. 3146) geändert worden ist, in der jeweils geltenden Fassung.
+
+Als lebenswichtig gilt auch der Bedarf zur Erfüllung öffentlicher Aufgaben sowie europäischer und internationaler Verpflichtungen.
 
 (2) Absatz 1 ist auch anzuwenden, soweit die Güter für nichtenergetische Zwecke bestimmt sind.
 
@@ -78,6 +102,8 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 3. die Errichtung, den Betrieb und die Nutzung einer digitalen Plattform nach § 1 Absatz 1 Satz 1 Nummer 4 oder für Rechtsverordnungen nach § 2b Absatz 2
 
+bei Erdöl, Erdölerzeugnissen, elektrischer Energie und Erdgas.
+
 (3a) Die Rechtsverordnung nach Absatz 3 Satz 2 in Verbindung mit Satz 1 ist nach ihrer Verkündung dem Bundestag mitzuteilen. Die Rechtsverordnung ist unverzüglich aufzuheben, wenn es der Bundestag innerhalb von zwei Monaten nach der Mitteilung verlangt.
 
 (4) Die Anwendung der Rechtsverordnungen kann, auch solange die Energieversorgung im Sinne des § 1 Abs. 1 und des § 2 Abs. 3 gefährdet oder gestört ist, durch Rechtsverordnung ohne Zustimmung des Bundesrates ausgesetzt und wieder hergestellt werden. Der Lauf der in Absatz 2 Satz 1 festgelegten Frist wird durch eine Aussetzung der Anwendung nicht unterbrochen. Die Rechtsverordnungen nach § 1 sind unverzüglich aufzuheben oder außer Anwendung zu setzen, wenn keine Gefährdung oder Störung der Energieversorgung im Sinne des § 1 Abs. 1 und des § 2 Abs. 3 mehr vorliegt oder wenn Bundestag und Bundesrat dies verlangen.
@@ -91,6 +117,8 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 2. das Bundesministerium für Wirtschaft und Energie mitgeteilt hat, dass ein Fall nach Nummer 1 eingetreten ist und dies in geeigneter Form veröffentlicht worden ist sowie
 
 3. die Erfüllung der Verpflichtung zu Solidaritätsmaßnahmen durch marktgerechte Maßnahmen nicht, nicht rechtzeitig oder nur mit unverhältnismäßigen Mitteln zu erreichen ist.
+
+§ 1 Absatz 4 Satz 2 und § 3 Absatz 3 Satz 4 gelten entsprechend.
 
 > § 3 Abs. 6 Satz 1 Nr. 2 Kursivdruck: Aufgrund offensichtlicher Unrichtigkeit wurde das Wort "veröffentlich" durch das Wort "veröffentlicht" ersetzt; idF d. Art. 21 Nr. 2 Buchst. b G v. 18.12.2025 I Nr. 347 mWv 23.12.2025
 
@@ -107,6 +135,8 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 2. ein Ausgleich der elektrizitäts- und gaswirtschaftlichen Bedürfnisse und Interessen der Länder herbeizuführen ist oder
 
 3. der Einsatz von unterirdischen Gasspeichern und sonstigen Gasversorgungsanlagen mit überregionaler Bedeutung zu regeln ist.
+
+Dies gilt auch für Rechtsverordnungen nach § 2a Absatz 1 und nach § 2b Absatz 2.
 
 (4) Rechtsverordnungen, die eine Bemessung der Verbrauchsmenge und eine Überwachung der Abgabe, des Bezugs oder der Verwendung von leichtem Heizöl anordnen, werden von der Zollverwaltung ausgeführt, soweit in ihnen nichts anderes bestimmt ist.
 
@@ -166,6 +196,8 @@ Der Bund und die Länder einschließlich der Gemeinden und Gemeindeverbände hab
 
 (7) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Vorschriften über die Verjährung der Ansprüche nach Absatz 1, über das Verfahren der Festsetzung einer Entschädigung sowie über die Zuständigkeit und das Verfahren der Gerichte nach den Grundsätzen der §§ 34, 49 bis 63 und 65 des Bundesleistungsgesetzes zu erlassen. Dabei treten an die Stelle der Anforderungsbehörden die in Absatz 6 bezeichneten Stellen.
 
+> (+++ § 11: Zur Anwendung vgl. § 30 Abs. 5 u. 6 +++) (+++ § 11: Zur Anwendung vgl. § 12 Abs. 4 +++)
+
 ### § 11a — Entschädigung für enteignete Gasspeichermengen
 
 (1) Für eine Enteignung aufgrund einer nach Kapitel 1 dieses Gesetzes erlassenen Rechtsverordnung oder einer Maßnahme aufgrund einer nach Kapitel 1 dieses Gesetzes erlassenen Rechtsverordnung, durch die in Gasspeichern eingelagertes Gas entzogen wird, ist eine Entschädigung in Geld zu leisten.
@@ -214,7 +246,13 @@ Der Bund und die Länder einschließlich der Gemeinden und Gemeindeverbände hab
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1. einer Rechtsverordnung a)nach § 1 Absatz 1 Satz 1 Nummer 1, 3 oder 4, jeweils auch in Verbindung mit § 1 Absatz 2 oder § 2a Absatz 1, nach § 2 Absatz 1 Satz 1, auch in Verbindung mit § 2 Absatz 3, oder nach § 30 Absatz 1 Nummer 1 oder 2 oderb)nach § 1 Absatz 1 Satz 1 Nummer 2, auch in Verbindung mit § 2a Absatz 1, oder nach § 2b Absatz 2oder einer vollziehbaren Anordnung aufgrund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, nach § 1 Absatz 1 Satz 1 Nummer 1, 3 oder 4, jeweils auch in Verbindung mit § 1 Absatz 2 oder § 2a Absatz 1, nach § 2 Absatz 1 Satz 1, auch in Verbindung mit § 2 Absatz 3, oder nach § 30 Absatz 1 Nummer 1 oder 2 oder nach § 1 Absatz 1 Satz 1 Nummer 2, auch in Verbindung mit § 2a Absatz 1, oder nach § 2b Absatz 2
+1. einer Rechtsverordnung
+
+a) nach § 1 Absatz 1 Satz 1 Nummer 1, 3 oder 4, jeweils auch in Verbindung mit § 1 Absatz 2 oder § 2a Absatz 1, nach § 2 Absatz 1 Satz 1, auch in Verbindung mit § 2 Absatz 3, oder nach § 30 Absatz 1 Nummer 1 oder 2 oder
+
+b) nach § 1 Absatz 1 Satz 1 Nummer 2, auch in Verbindung mit § 2a Absatz 1, oder nach § 2b Absatz 2
+
+oder einer vollziehbaren Anordnung aufgrund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
 
 2. entgegen § 10 Abs. 1 eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt oder
 
@@ -238,9 +276,17 @@ Der Bund und die Länder einschließlich der Gemeinden und Gemeindeverbände hab
 
 Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungswidrigkeiten ist
 
-1. bei Zuwiderhandlungen gegen Verfügungen nach § 10 Abs. 1 und 2,a)sofern sie von einer Bundesbehörde erlassen worden sind, diese Behörde,b)sofern sie von einer Landesbehörde erlassen worden sind, die in § 4 Abs. 5 genannten Stellen, sofern sie von einer Bundesbehörde erlassen worden sind, diese Behörde, sofern sie von einer Landesbehörde erlassen worden sind, die in § 4 Abs. 5 genannten Stellen,
+1. bei Zuwiderhandlungen gegen Verfügungen nach § 10 Abs. 1 und 2,
 
-2. bei Zuwiderhandlungen gegen eine nach § 1 oder nach § 2 erlassene Rechtsverordnung oder gegen eine auf Grund einer solchen Rechtsverordnung ergangene Verfügung,a)soweit Bundesbehörden zur Durchführung zuständig sind, das Bundesministerium für Wirtschaft und Energie oder diese Behörden, soweit sie durch Rechtsverordnungen für zuständig erklärt werden,b)soweit Landesbehörden zur Durchführung zuständig sind, die in § 4 Abs. 5 genannten Stellen. soweit Bundesbehörden zur Durchführung zuständig sind, das Bundesministerium für Wirtschaft und Energie oder diese Behörden, soweit sie durch Rechtsverordnungen für zuständig erklärt werden, soweit Landesbehörden zur Durchführung zuständig sind, die in § 4 Abs. 5 genannten Stellen.
+a) sofern sie von einer Bundesbehörde erlassen worden sind, diese Behörde,
+
+b) sofern sie von einer Landesbehörde erlassen worden sind, die in § 4 Abs. 5 genannten Stellen,
+
+2. bei Zuwiderhandlungen gegen eine nach § 1 oder nach § 2 erlassene Rechtsverordnung oder gegen eine auf Grund einer solchen Rechtsverordnung ergangene Verfügung,
+
+a) soweit Bundesbehörden zur Durchführung zuständig sind, das Bundesministerium für Wirtschaft und Energie oder diese Behörden, soweit sie durch Rechtsverordnungen für zuständig erklärt werden,
+
+b) soweit Landesbehörden zur Durchführung zuständig sind, die in § 4 Abs. 5 genannten Stellen.
 
 ## Abschnitt 1: Treuhandverwaltung und Enteignung
 
@@ -270,6 +316,8 @@ Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungsw
 
 (9) Die Absätze 1 bis 8 gelten nicht für Unternehmen, die in der Rechtsform einer inländischen juristischen Person des öffentlichen Rechts geführt werden oder an denen ausschließlich inländische juristische Personen des öffentlichen Rechts unmittelbar oder mittelbar beteiligt sind. Inländischen juristischen Personen des öffentlichen Rechts stehen juristische Personen des öffentlichen Rechts aus einem Mitgliedstaat der Europäischen Union oder des Europäischen Wirtschaftsraums gleich.
 
+> (+++ § 17 Abs. 1: Zur Anwendung vgl. § 31a Satz 1 +++) (+++ § 17 Abs. 3: Zur Anwendung vgl. § 17b Abs. 1 +++)
+
 ### § 17a — Kapitalmaßnahmen
 
 (1) Bei einem als Kapitalgesellschaft verfassten Unternehmen, das durch Anordnung nach § 17 Absatz 3 Satz 1 unter Treuhandverwaltung gestellt ist, können Kapitalerhöhungen, die Auflösung von Kapital- und Gewinnrücklagen oder Kapitalherabsetzungen (Kapitalmaßnahmen) angeordnet werden, wenn die konkrete Gefahr besteht, dass ohne eine Kapitalmaßnahme der Betrieb des Unternehmens gemäß seiner Bedeutung für das Funktionieren des Gemeinwesens im Sektor Energie nicht fortgeführt werden kann.
@@ -283,6 +331,8 @@ Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungsw
 2. Kapital- und Gewinnrücklagen eines unter Treuhandverwaltung gestellten Unternehmens aufgelöst werden oder
 
 3. das Grund- oder Stammkapital eines unter Treuhandverwaltung gestellten Unternehmens zum Ausgleich von Wertminderungen oder zur Deckung sonstiger Verluste herabgesetzt wird.
+
+Eine Kapitalherabsetzung nach Satz 1 Nummer 3 ist nur zulässig, nachdem der Teil der Kapital- und Gewinnrücklagen, der zusammen über 10 Prozent des nach der Herabsetzung verbleibenden Grund- oder Stammkapitals hinausgeht, vorweg aufgelöst ist und solange ein Gewinnvortrag nicht vorhanden ist.
 
 (4) Das Bundesministerium für Wirtschaft und Energie hat dem Eigentümer des von der Kapitalmaßnahme betroffenen Unternehmens im Rahmen der Anhörung nach § 28 des Verwaltungsverfahrensgesetzes insbesondere Gelegenheit zu geben, seine Bereitschaft zu erklären, die erforderliche Kapitalmaßnahme in den Handlungsformen des privaten Rechts einvernehmlich durchzuführen. Das Bundesministerium für Wirtschaft und Energie kann von einer Anhörung absehen, soweit diese mit unverhältnismäßigem Aufwand verbunden wäre oder den Zweck der Kapitalmaßnahme gefährden würde.
 
@@ -303,6 +353,8 @@ Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungsw
 1. die Übertragung erforderlich ist zur Sicherung des Funktionierens des Gemeinwesens im Sektor Energie sowie zur Aufrechterhaltung der Versorgungssicherheit und
 
 2. die bestehende Treuhandverwaltung nach § 17 nicht hinreichend geeignet ist, diesen Zweck zu erfüllen.
+
+Die Übertragung des Eigentums an den Vermögensgegenständen nach Satz 1 bedarf zu ihrer Wirksamkeit der Zustimmung des Bundesministeriums für Wirtschaft und Energie. Die Zustimmung des Bundesministeriums für Wirtschaft und Energie erfolgt durch Verwaltungsakt und im Einvernehmen mit dem Bundesministerium der Finanzen. § 17 Absatz 3 Satz 2 bis 4 ist entsprechend anzuwenden.
 
 (2) Begünstigte der Übertragung im Sinne des Absatzes 1 können der Bund und private oder öffentliche Unternehmen sein. Der übertragene Vermögensgegenstand darf nur für den in Absatz 1 Satz 1 Nummer 1 bezeichneten Zweck verwendet werden. Wenn die Übertragung an den Bund oder an ein unter Treuhand oder im Mehrheitseigentum des Bundes stehendes Unternehmen oder an eine Tochtergesellschaft eines derartigen Unternehmens, die letztlich unter der Kontrolle des Bundes steht, erfolgt, ist § 20 Absatz 3 entsprechend anzuwenden.
 
@@ -330,6 +382,8 @@ Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungsw
 
 3. Anteile an Unternehmen, die von Unternehmen nach Nummer 1 abhängig im Sinne des § 17 Absatz 1 des Aktiengesetzes sind, sowie sonstige Rechte, die Bestandteile der Eigenmittel solcher abhängigen Unternehmen sind.
 
+Als Anteile im Sinne von Satz 1 Nummer 1 gelten auch Anteile an Personengesellschaften. Entsprechendes gilt, wenn abhängige Unternehmen im Sinne des Satzes 1 Nummer 3 in der Rechtsform einer Personengesellschaft geführt werden. Satz 1 gilt nicht für Unternehmen, die in der Rechtsform einer inländischen juristischen Person des öffentlichen Rechts geführt werden oder an denen ausschließlich inländische juristische Personen des öffentlichen Rechts unmittelbar oder mittelbar beteiligt sind. Inländischen juristischen Personen des öffentlichen Rechts stehen juristische Personen des öffentlichen Rechts aus einem Mitgliedstaat der Europäischen Union oder des Europäischen Wirtschaftsraums gleich.
+
 (3) Die Enteignungsgegenstände werden auf Enteignungsbegünstigte übertragen. Enteignungsbegünstigte sind die Kreditanstalt für Wiederaufbau oder juristische Personen des öffentlichen Rechts oder des Privatrechts, deren Anteile ausschließlich vom Bund oder von der Kreditanstalt für Wiederaufbau unmittelbar oder mittelbar gehalten werden. Auf Verlangen eines Landes kann der Bund auch zugunsten dieses Landes enteignen.
 
 (4) Die Enteignung ist nur zulässig, wenn sie zur Sicherung des Funktionierens des Gemeinwesens im Sektor Energie und zur Aufrechterhaltung der Versorgungssicherheit erforderlich ist und eine zeitlich begrenzte Treuhandverwaltung nach § 17 nicht hinreichend geeignet ist, diesen Zweck zu erfüllen.
@@ -349,6 +403,8 @@ Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungsw
 4. die Angabe, wo die Begründung zur Rechtsverordnung veröffentlicht wird und elektronisch abrufbar ist,
 
 5. Angaben zur Höhe der Entschädigung, falls diese zum Zeitpunkt des Erlasses der Rechtsverordnung bereits feststeht.
+
+Die Begründung zur Rechtsverordnung ist im Bundesanzeiger zu veröffentlichen.
 
 (2) Zum Übergangszeitpunkt geht der Enteignungsgegenstand einschließlich aller damit zusammenhängenden Rechte auf den Enteignungsbegünstigten über. Sind über enteignete Anteile an Unternehmen nach § 18 Absatz 2 Satz 1 Nummer 1 und 3 oder sonstige Rechte im Sinne des § 18 Absatz 2 Satz 1 Nummer 2 Urkunden ausgegeben, so verbriefen sie ab dem Übergangszeitpunkt bis zur Aushändigung an den Enteignungsbegünstigten nur den Anspruch auf die Enteignungsentschädigung nach § 21. Der Übergangszeitpunkt ist von Amts wegen unverzüglich in das Handelsregister einzutragen.
 
@@ -376,6 +432,8 @@ Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungsw
 
 (5) Entschädigungsbeträge sind mit einem Prozentpunkt über dem Basiszinssatz nach § 247 des Bürgerlichen Gesetzbuchs jährlich von dem Übergangszeitpunkt an zu verzinsen.
 
+> (+++ § 21: Zur Anwendung vgl. § 23a Abs. 4 +++) (+++ § 21 Abs. 1: Zur Anwendung vgl. § 17b Abs. 4 +++)
+
 ### § 22 — Rechtsschutz
 
 (1) Das Bundesverwaltungsgericht entscheidet im ersten und letzten Rechtszug auf Antrag über die Gültigkeit von Rechtsverordnungen nach § 19.
@@ -402,6 +460,8 @@ Die Bundesregierung kann durch Rechtsverordnung, die nicht der Zustimmung des Bu
 
 3. sonstige Maßnahmen, die zur Sicherung des Funktionierens des Gemeinwesens im Sektor Energie im Rahmen einer Enteignung nach § 18 erforderlich sind.
 
+Die Rechtsverordnungen nach Satz 1 bedürfen der Zustimmung des Deutschen Bundestages. Hat sich der Deutsche Bundestag nach Ablauf von drei Sitzungswochen seit Eingang der Rechtsverordnung nicht mit ihr befasst, gilt seine Zustimmung zu der unveränderten Rechtsverordnung als erteilt.
+
 ### § 23a — Enteignung von beweglichen Sachen und Zugang zu Unterlagen
 
 (1) Zur Sicherung der Energieversorgung im Sinne des § 18 Absatz 1 können durch Verwaltungsakt Anordnungen getroffen werden über
@@ -420,6 +480,8 @@ Die Bundesregierung kann durch Rechtsverordnung, die nicht der Zustimmung des Bu
 
 3. der Enteignungsbegünstigte sich ernsthaft um den freihändigen Erwerb des Enteignungsgegenstandes zu angemessenen Bedingungen vergeblich bemüht hat.
 
+§ 19 Absatz 2 Satz 1 ist entsprechend anzuwenden.
+
 (4) Für eine Enteignung nach Absatz 1 Nummer 1 ist eine Entschädigung in Höhe des Verkehrswertes des Enteignungsgegenstandes zu leisten. § 21 Absatz 1 Satz 2 und 3, Absatz 2, 4 Satz 1 und 2 und Absatz 5 ist entsprechend anzuwenden. In dem Verwaltungsakt nach Absatz 1 Nummer 1 sind Angaben zur Höhe der Entschädigung aufzunehmen, wenn diese zum Zeitpunkt des Erlasses des Verwaltungsaktes bereits feststeht. Der Verwaltungsakt muss die in § 19 Absatz 1 Satz 2 Nummer 1 bis 3 genannten Angaben enthalten.
 
 (5) Der Zugang zu und das Recht zur Nutzung von Unterlagen im Sinne des Absatzes 1 Nummer 2 können auch zugunsten privater oder öffentlicher Unternehmen angeordnet werden, die die Erdgasleitungen im Sinne des Absatzes 1 errichten.
@@ -429,6 +491,8 @@ Die Bundesregierung kann durch Rechtsverordnung, die nicht der Zustimmung des Bu
 1. soweit die in den Unterlagen nach Absatz 1 Nummer 2 verkörperten Informationen nicht oder nicht in angemessener Frist auf andere Weise erlangt, erworben oder erstellt werden können und
 
 2. wenn der von der Anordnung Begünstigte sich ernsthaft um den freihändigen Erwerb der Unterlagen und der Rechte zur Nutzung nach Absatz 1 Nummer 2 zu angemessenen Bedingungen vergeblich bemüht hat.
+
+In der Anordnung muss bestimmt werden, dass der Begünstigte die Rechte zur Nutzung nur solange und soweit ausüben darf, wie dies für die Errichtung von Erdgasleitungen im Sinne des Absatzes 1 notwendig ist. Die Anordnung kann bestimmen, dass der Zugang zu Unterlagen auch durch die Übermittlung von Kopien erfolgen kann, wenn diese den mit dem Zugang verfolgten Zweck in gleicher Weise erfüllen. Die herausgegebenen Unterlagen sind zurückzugeben, wenn das Recht zur Nutzung gemäß Satz 2 nicht mehr ausgeübt werden darf, dabei sind angefertigte Kopien zu vernichten. Die Vorschriften des Gesetzes zum Schutz von Geschäftsgeheimnissen vom 18. April 2019 (BGBl. I S. 466) bleiben unberührt.
 
 (7) Für die Nutzung der Unterlagen im Sinne des Absatzes 1 Nummer 2, einschließlich der Einräumung von Nutzungsrechten in Bezug auf gewerbliche Schutzrechte und Urheberrechte, ist durch den Bund auf Antrag ein im Einzelfall angemessenes Entgelt zu leisten. Die Höhe des Entgelts kann in einem selbständigen Verwaltungsakt festgelegt werden. Die Erstattungsansprüche des Bundes gegen denjenigen, zu dessen Gunsten die Nutzungsrechte eingeräumt werden, können auch durch Verwaltungsakt festgesetzt werden.
 
@@ -510,35 +574,69 @@ Die Bundesregierung kann durch Rechtsverordnung, die nicht der Zustimmung des Bu
 
 (2) Für die Durchführung einer Stabilisierungsmaßnahme bei einem Unternehmen, das einen Antrag nach Absatz 1 Satz 1 gestellt hat, sind die folgenden Bestimmungen des Wirtschaftsstabilisierungsbeschleunigungsgesetzes vom 17. Oktober 2008 (BGBl. I S. 1982, 1986), das zuletzt durch Artikel 2 des Gesetzes vom 20. Dezember 2021 (BGBl. I S. 5247) geändert worden ist, mit nachstehenden Maßgaben anzuwenden:
 
-1. § 5 des Wirtschaftsstabilisierungsbeschleunigungsgesetzes mit der Maßgabe, dass Absatz 4 Satz 3 in folgender Fassung anzuwenden ist: „Entgegenstehende Regelungen in der Satzung oder in vor dem 12. Juli 2022 ergangenen Beschlüssen sind unbeachtlich.”,
+1. § 5 des Wirtschaftsstabilisierungsbeschleunigungsgesetzes mit der Maßgabe, dass Absatz 4 Satz 3 in folgender Fassung anzuwenden ist:
+
+„Entgegenstehende Regelungen in der Satzung oder in vor dem 12. Juli 2022 ergangenen Beschlüssen sind unbeachtlich.”,
 
 2. die §§ 6 bis 7d Satz 1 und 3 des Wirtschaftsstabilisierungsbeschleunigungsgesetzes,
 
-3. abweichend von § 7e des Wirtschaftsstabilisierungsbeschleunigungsgesetzes folgende Regelung: „Die §§ 7 bis 7d Satz 1 und 3 des Wirtschaftsstabilisierungsbeschleunigungsgesetzes gelten entsprechend für Kapitalmaßnahmen, insbesondere die Ausgabe neuer Aktien gegen Hingabe von Einlagen aus vom Bund eingegangenen stillen Gesellschaften oder zur Beschaffung von Mitteln zum Zweck der Rückgewähr solcher Einlagen, im Zusammenhang mit einer Stabilisierungsmaßnahme nach § 29 Absatz 1 des Energiesicherungsgesetzes, wenn die neuen Aktien aus der Kapitalmaßnahme auch oder ausschließlich durch Dritte gezeichnet werden. Dies gilt insbesondere, wenn durch die Kapitalmaßnahmen die Voraussetzung für eine Maßnahme nach § 29 Absatz 1 des Energiesicherungsgesetzes geschaffen werden soll.”,
+3. abweichend von § 7e des Wirtschaftsstabilisierungsbeschleunigungsgesetzes folgende Regelung:
+
+„Die §§ 7 bis 7d Satz 1 und 3 des Wirtschaftsstabilisierungsbeschleunigungsgesetzes gelten entsprechend für Kapitalmaßnahmen, insbesondere die Ausgabe neuer Aktien gegen Hingabe von Einlagen aus vom Bund eingegangenen stillen Gesellschaften oder zur Beschaffung von Mitteln zum Zweck der Rückgewähr solcher Einlagen, im Zusammenhang mit einer Stabilisierungsmaßnahme nach § 29 Absatz 1 des Energiesicherungsgesetzes, wenn die neuen Aktien aus der Kapitalmaßnahme auch oder ausschließlich durch Dritte gezeichnet werden. Dies gilt insbesondere, wenn durch die Kapitalmaßnahmen die Voraussetzung für eine Maßnahme nach § 29 Absatz 1 des Energiesicherungsgesetzes geschaffen werden soll.”,
 
 4. § 7f Absatz 1 Nummer 1 bis 5 und Absatz 2 des Wirtschaftsstabilisierungsbeschleunigungsgesetzes mit der Maßgabe, dass in Absatz 1 Nummer 1 der Bezug auf das Stabilisierungsfondsgesetz durch den Bezug auf das Energiesicherungsgesetz zu ersetzen ist,
 
-5. § 8 des Wirtschaftsstabilisierungsbeschleunigungsgesetzes mit der Maßgabe, dass a)in Absatz 1 Satz 1 der Stichtag „30. Juni 2022” nicht anzuwenden ist,b)im Falle des Absatzes 4 der Bund an die Stelle des dort genannten Fonds tritt, in Absatz 1 Satz 1 der Stichtag „30. Juni 2022” nicht anzuwenden ist, im Falle des Absatzes 4 der Bund an die Stelle des dort genannten Fonds tritt,
+5. § 8 des Wirtschaftsstabilisierungsbeschleunigungsgesetzes mit der Maßgabe, dass
 
-6. § 9 des Wirtschaftsstabilisierungsbeschleunigungsgesetzes mit der Maßgabe, dass Absatz 1 in folgender Fassung anzuwenden ist:„(1) Für Unternehmen, die in der Rechtsform der Kommanditgesellschaft auf Aktien oder der Europäischen Gesellschaft (SE) verfasst sind, gelten die §§ 5 bis 7d Satz 1 und 3, die §§ 7e, 7f Absatz 1 Nummer 1 bis 5 und Absatz 2 und § 8 sinngemäß.”,
+a) in Absatz 1 Satz 1 der Stichtag „30. Juni 2022” nicht anzuwenden ist,
 
-7. § 9a des Wirtschaftsstabilisierungsbeschleunigungsgesetzes mit der Maßgabe, dass Absatz 4 in folgender Fassung anzuwenden ist:„(4) Die §§ 7e, 7f Absatz 1 Nummer 1 bis 5 und Absatz 2 und § 8 gelten entsprechend.”,
+b) im Falle des Absatzes 4 der Bund an die Stelle des dort genannten Fonds tritt,
+
+6. § 9 des Wirtschaftsstabilisierungsbeschleunigungsgesetzes mit der Maßgabe, dass Absatz 1 in folgender Fassung anzuwenden ist:
+
+„(1) Für Unternehmen, die in der Rechtsform der Kommanditgesellschaft auf Aktien oder der Europäischen Gesellschaft (SE) verfasst sind, gelten die §§ 5 bis 7d Satz 1 und 3, die §§ 7e, 7f Absatz 1 Nummer 1 bis 5 und Absatz 2 und § 8 sinngemäß.”,
+
+7. § 9a des Wirtschaftsstabilisierungsbeschleunigungsgesetzes mit der Maßgabe, dass Absatz 4 in folgender Fassung anzuwenden ist:
+
+„(4) Die §§ 7e, 7f Absatz 1 Nummer 1 bis 5 und Absatz 2 und § 8 gelten entsprechend.”,
 
 8. § 9b des Wirtschaftsstabilisierungsbeschleunigungsgesetzes,
 
-9. § 10 des Wirtschaftsstabilisierungsbeschleunigungsgesetzes mit der Maßgabe, dass Absatz 3 in folgender Fassung anzuwenden ist:„(3) Die Absätze 1 und 2 gelten auch für nachträgliche Änderungen oder Ergänzungen und die Aufhebung einer Vereinbarung über stille Beteiligungen des Bundes an einem von ihm gestützten Unternehmen im Sinne des § 29 Absatz 1 des Energiesicherungsgesetzes oder einer Vereinbarung über stille Beteiligungen von Dritten an dem Unternehmen, die nach Absatz 1 abgeschlossen wurde.”,
+9. § 10 des Wirtschaftsstabilisierungsbeschleunigungsgesetzes mit der Maßgabe, dass Absatz 3 in folgender Fassung anzuwenden ist:
+
+„(3) Die Absätze 1 und 2 gelten auch für nachträgliche Änderungen oder Ergänzungen und die Aufhebung einer Vereinbarung über stille Beteiligungen des Bundes an einem von ihm gestützten Unternehmen im Sinne des § 29 Absatz 1 des Energiesicherungsgesetzes oder einer Vereinbarung über stille Beteiligungen von Dritten an dem Unternehmen, die nach Absatz 1 abgeschlossen wurde.”,
 
 10. die §§ 11 und 12 des Wirtschaftsstabilisierungsbeschleunigungsgesetzes,
 
-11. abweichend von § 14 des Wirtschaftsstabilisierungsbeschleunigungsgesetzes folgende Regelung: „(1) Wird die Kontrolle im Sinne des § 29 Absatz 2 des Wertpapiererwerbs- und Übernahmegesetzes über eine Zielgesellschaft durch den Bund im Zusammenhang mit einer Stabilisierungsmaßnahme nach dem Energiesicherungsgesetz, einschließlich der nachträglichen Erhöhung einer im Rahmen einer Stabilisierungsmaßnahme erworbenen Beteiligung des Bundes erlangt, so befreit ihn die Bundesanstalt für Finanzdienstleistungsaufsicht von der Pflicht zur Veröffentlichung nach § 35 Absatz 1 Satz 1 des Wertpapiererwerbs- und Übernahmegesetzes und zur Abgabe eines Angebots nach § 35 Absatz 2 Satz 1 des Wertpapiererwerbs- und Übernahmegesetzes.(2) § 30 Absatz 2 des Wertpapiererwerbs- und Übernahmegesetzes findet keine Anwendung, wenn sich Aktionäre einer Zielgesellschaft oder Personen oder Gesellschaften, denen nach § 30 Absatz 1 oder 2 des Wertpapiererwerbs- und Übernahmegesetzes Stimmrechte aus Aktien dieser Zielgesellschaft zugerechnet werden, ihr Verhalten in Bezug auf diese Zielgesellschaft aufgrund einer Vereinbarung oder in sonstiger Weise mit dem Bund im Zusammenhang mit Stabilisierungsmaßnahmen nach § 29 Absatz 1 des Energiesicherungsgesetzes über die Ausübung von Stimmrechten oder in sonstiger Weise in Bezug auf die Zielgesellschaft abstimmen.(3) Gibt der Bund im Zusammenhang mit einer Stabilisierung ein Angebot im Sinne des § 2 Absatz 1 des Wertpapiererwerbs- und Übernahmegesetzes zum Erwerb von Wertpapieren eines Unternehmens ab, gilt Folgendes: 1.Die Annahmefrist darf unter Abweichung von § 16 Absatz 1 des Wertpapiererwerbs- und Übernahmegesetzes nicht weniger als zwei Wochen betragen. Die weitere Annahmefrist im Sinne des § 16 Absatz 2 Satz 1 des Wertpapiererwerbs- und Übernahmegesetzes entfällt. Die Schwellenwerte in § 39a Absatz 1 Satz 1 und 2 des Wertpapiererwerbs- und Übernahmegesetzes betragen jeweils 90 Prozent. Die §§ 13, 16 Absatz 3 Satz 1 und § 22 Absatz 2 Satz 1 des Wertpapiererwerbs- und Übernahmegesetzes sind nicht anzuwenden.2.In der Angebotsunterlage bedarf es nicht der Aufnahme der ergänzenden Angaben nach § 11 Absatz 2 Satz 3 Nummer 1 und 4 des Wertpapiererwerbs- und Übernahmegesetzes und der ergänzenden Angaben nach § 2 Nummer 1 der WpÜG-Angebotsverordnung für solche Personen, die lediglich nach Maßgabe des § 2 Absatz 5 Satz 3 des Wertpapiererwerbs- und Übernahmegesetzes als gemeinsam handelnde Personen gelten, aber tatsächlich ihr Verhalten im Hinblick auf ihren Erwerb von Wertpapieren der Zielgesellschaft oder ihre Ausübung von Stimmrechten aus Aktien der Zielgesellschaft nicht mit dem Bund abstimmen.3.Abweichend von § 31 Absatz 1 Satz 2 des Wertpapiererwerbs- und Übernahmegesetzes und den §§ 4 bis 6 der WpÜG-Angebotsverordnung bemisst sich der Mindestwert bei Übernahmeangeboten nach Abschnitt 4 des Wertpapiererwerbs- und Übernahmegesetzes nach dem gewichteten durchschnittlichen inländischen Börsenkurs während der letzten zwei Wochen vor Bekanntgabe oder Bekanntwerden der Absicht eines Übernahmeangebots.(4) Der Bund kann ein Verlangen nach § 327a Absatz 1 Satz 1 des Aktiengesetzes stellen, wenn ihm Aktien der Gesellschaft in Höhe von 90 Prozent des Grundkapitals gehören. § 327b Absatz 3 des Aktiengesetzes ist nicht anzuwenden. Anstelle des § 327e Absatz 2 des Aktiengesetzes findet § 7c Satz 2 bis 4 entsprechende Anwendung. Ist eine gegen die Wirksamkeit des Hauptversammlungsbeschlusses gerichtete Klage begründet, hat der Bund den Aktionären ihre Aktien Zug um Zug gegen Erstattung einer bereits gezahlten Abfindung zurückzuübertragen. Im Übrigen sind die §§ 327a bis 327f des Aktiengesetzes anzuwenden.”, Die Annahmefrist darf unter Abweichung von § 16 Absatz 1 des Wertpapiererwerbs- und Übernahmegesetzes nicht weniger als zwei Wochen betragen. Die weitere Annahmefrist im Sinne des § 16 Absatz 2 Satz 1 des Wertpapiererwerbs- und Übernahmegesetzes entfällt. Die Schwellenwerte in § 39a Absatz 1 Satz 1 und 2 des Wertpapiererwerbs- und Übernahmegesetzes betragen jeweils 90 Prozent. Die §§ 13, 16 Absatz 3 Satz 1 und § 22 Absatz 2 Satz 1 des Wertpapiererwerbs- und Übernahmegesetzes sind nicht anzuwenden. In der Angebotsunterlage bedarf es nicht der Aufnahme der ergänzenden Angaben nach § 11 Absatz 2 Satz 3 Nummer 1 und 4 des Wertpapiererwerbs- und Übernahmegesetzes und der ergänzenden Angaben nach § 2 Nummer 1 der WpÜG-Angebotsverordnung für solche Personen, die lediglich nach Maßgabe des § 2 Absatz 5 Satz 3 des Wertpapiererwerbs- und Übernahmegesetzes als gemeinsam handelnde Personen gelten, aber tatsächlich ihr Verhalten im Hinblick auf ihren Erwerb von Wertpapieren der Zielgesellschaft oder ihre Ausübung von Stimmrechten aus Aktien der Zielgesellschaft nicht mit dem Bund abstimmen. Abweichend von § 31 Absatz 1 Satz 2 des Wertpapiererwerbs- und Übernahmegesetzes und den §§ 4 bis 6 der WpÜG-Angebotsverordnung bemisst sich der Mindestwert bei Übernahmeangeboten nach Abschnitt 4 des Wertpapiererwerbs- und Übernahmegesetzes nach dem gewichteten durchschnittlichen inländischen Börsenkurs während der letzten zwei Wochen vor Bekanntgabe oder Bekanntwerden der Absicht eines Übernahmeangebots.
+11. abweichend von § 14 des Wirtschaftsstabilisierungsbeschleunigungsgesetzes folgende Regelung:
+
+„(1) Wird die Kontrolle im Sinne des § 29 Absatz 2 des Wertpapiererwerbs- und Übernahmegesetzes über eine Zielgesellschaft durch den Bund im Zusammenhang mit einer Stabilisierungsmaßnahme nach dem Energiesicherungsgesetz, einschließlich der nachträglichen Erhöhung einer im Rahmen einer Stabilisierungsmaßnahme erworbenen Beteiligung des Bundes erlangt, so befreit ihn die Bundesanstalt für Finanzdienstleistungsaufsicht von der Pflicht zur Veröffentlichung nach § 35 Absatz 1 Satz 1 des Wertpapiererwerbs- und Übernahmegesetzes und zur Abgabe eines Angebots nach § 35 Absatz 2 Satz 1 des Wertpapiererwerbs- und Übernahmegesetzes.
+
+(2) § 30 Absatz 2 des Wertpapiererwerbs- und Übernahmegesetzes findet keine Anwendung, wenn sich Aktionäre einer Zielgesellschaft oder Personen oder Gesellschaften, denen nach § 30 Absatz 1 oder 2 des Wertpapiererwerbs- und Übernahmegesetzes Stimmrechte aus Aktien dieser Zielgesellschaft zugerechnet werden, ihr Verhalten in Bezug auf diese Zielgesellschaft aufgrund einer Vereinbarung oder in sonstiger Weise mit dem Bund im Zusammenhang mit Stabilisierungsmaßnahmen nach § 29 Absatz 1 des Energiesicherungsgesetzes über die Ausübung von Stimmrechten oder in sonstiger Weise in Bezug auf die Zielgesellschaft abstimmen.
+
+(3) Gibt der Bund im Zusammenhang mit einer Stabilisierung ein Angebot im Sinne des § 2 Absatz 1 des Wertpapiererwerbs- und Übernahmegesetzes zum Erwerb von Wertpapieren eines Unternehmens ab, gilt Folgendes:
+
+1. Die Annahmefrist darf unter Abweichung von § 16 Absatz 1 des Wertpapiererwerbs- und Übernahmegesetzes nicht weniger als zwei Wochen betragen. Die weitere Annahmefrist im Sinne des § 16 Absatz 2 Satz 1 des Wertpapiererwerbs- und Übernahmegesetzes entfällt. Die Schwellenwerte in § 39a Absatz 1 Satz 1 und 2 des Wertpapiererwerbs- und Übernahmegesetzes betragen jeweils 90 Prozent. Die §§ 13, 16 Absatz 3 Satz 1 und § 22 Absatz 2 Satz 1 des Wertpapiererwerbs- und Übernahmegesetzes sind nicht anzuwenden.
+
+2. In der Angebotsunterlage bedarf es nicht der Aufnahme der ergänzenden Angaben nach § 11 Absatz 2 Satz 3 Nummer 1 und 4 des Wertpapiererwerbs- und Übernahmegesetzes und der ergänzenden Angaben nach § 2 Nummer 1 der WpÜG-Angebotsverordnung für solche Personen, die lediglich nach Maßgabe des § 2 Absatz 5 Satz 3 des Wertpapiererwerbs- und Übernahmegesetzes als gemeinsam handelnde Personen gelten, aber tatsächlich ihr Verhalten im Hinblick auf ihren Erwerb von Wertpapieren der Zielgesellschaft oder ihre Ausübung von Stimmrechten aus Aktien der Zielgesellschaft nicht mit dem Bund abstimmen.
+
+3. Abweichend von § 31 Absatz 1 Satz 2 des Wertpapiererwerbs- und Übernahmegesetzes und den §§ 4 bis 6 der WpÜG-Angebotsverordnung bemisst sich der Mindestwert bei Übernahmeangeboten nach Abschnitt 4 des Wertpapiererwerbs- und Übernahmegesetzes nach dem gewichteten durchschnittlichen inländischen Börsenkurs während der letzten zwei Wochen vor Bekanntgabe oder Bekanntwerden der Absicht eines Übernahmeangebots.
+
+(4) Der Bund kann ein Verlangen nach § 327a Absatz 1 Satz 1 des Aktiengesetzes stellen, wenn ihm Aktien der Gesellschaft in Höhe von 90 Prozent des Grundkapitals gehören. § 327b Absatz 3 des Aktiengesetzes ist nicht anzuwenden. Anstelle des § 327e Absatz 2 des Aktiengesetzes findet § 7c Satz 2 bis 4 entsprechende Anwendung. Ist eine gegen die Wirksamkeit des Hauptversammlungsbeschlusses gerichtete Klage begründet, hat der Bund den Aktionären ihre Aktien Zug um Zug gegen Erstattung einer bereits gezahlten Abfindung zurückzuübertragen. Im Übrigen sind die §§ 327a bis 327f des Aktiengesetzes anzuwenden.”,
 
 12. die §§ 15 und 16 des Wirtschaftsstabilisierungsbeschleunigungsgesetzes,
 
-13. § 17 des Wirtschaftsstabilisierungsbeschleunigungsgesetzes mit der Maßgabe, dass Absatz 4 Satz 1 in folgender Fassung anzuwenden ist:„Die Rechtsgrundsätze der verdeckten Sacheinlage finden auf Rechtsgeschäfte zwischen dem Bund und einem Unternehmen im Sinne des § 29 Absatz 1 des Energiesicherungsgesetzes keine Anwendung.”,
+13. § 17 des Wirtschaftsstabilisierungsbeschleunigungsgesetzes mit der Maßgabe, dass Absatz 4 Satz 1 in folgender Fassung anzuwenden ist:
 
-14. § 18 des Wirtschaftsstabilisierungsbeschleunigungsgesetzes mit der Maßgabe, dass Satz 1 in folgender Fassung anzuwenden ist:„Die Übernahme, Umstrukturierung, Veränderung oder Veräußerung einer Beteiligung des Bundes an einem Unternehmen im Sinne des § 29 Absatz 1 des Energiesicherungsgesetzes stellt keinen wichtigen Grund zur Kündigung eines Schuldverhältnisses dar und führt auch nicht zu einer automatischen Beendigung von Schuldverhältnissen.”,
+„Die Rechtsgrundsätze der verdeckten Sacheinlage finden auf Rechtsgeschäfte zwischen dem Bund und einem Unternehmen im Sinne des § 29 Absatz 1 des Energiesicherungsgesetzes keine Anwendung.”,
+
+14. § 18 des Wirtschaftsstabilisierungsbeschleunigungsgesetzes mit der Maßgabe, dass Satz 1 in folgender Fassung anzuwenden ist:
+
+„Die Übernahme, Umstrukturierung, Veränderung oder Veräußerung einer Beteiligung des Bundes an einem Unternehmen im Sinne des § 29 Absatz 1 des Energiesicherungsgesetzes stellt keinen wichtigen Grund zur Kündigung eines Schuldverhältnisses dar und führt auch nicht zu einer automatischen Beendigung von Schuldverhältnissen.”,
 
 15. die §§ 19 und 20 des Wirtschaftsstabilisierungsbeschleunigungsgesetzes.
+
+Die Regelungen nach Satz 1 gelten auch im Fall einer Kapitalerhöhung nach § 17a, soweit der Verwaltungsakt nach § 17a Absatz 2 Satz 1 darauf verweist.
 
 (3) Soweit die nach Absatz 2 anzuwendenden Vorschriften des Wirtschaftsstabilisierungsbeschleunigungsgesetzes auf andere Vorschriften des Wirtschaftsstabilisierungsbeschleunigungsgesetzes weiter verweisen, gelten die Vorschriften, auf die weiter verwiesen wird, in der Gestalt, die sie durch Absatz 2 gefunden haben.
 
@@ -574,7 +672,29 @@ Die Bundesregierung kann durch Rechtsverordnung, die nicht der Zustimmung des Bu
 
 2. den schienengebundenen Transport von Erdöl und Erdölerzeugnissen, von sonstigen festen, flüssigen und gasförmigen Energieträgern oder von sonstigen Energien (Güter) oder von Betriebs-, Hilfs- und Abfallstoffen, die für den Betrieb von Anlagen zur Energieerzeugung erforderlich sind oder bei dem Betrieb solcher Anlagen anfallen, sowie Großtransformatoren,
 
-3. befristete Abweichungen oder Ausnahmen für den Betrieb von Anlagen, soweit diese zwingend erforderlich sind, um die Deckung des lebenswichtigen Bedarfs an Energie zu sichern, oder für den Betrieb sonstiger Anlagen, insbesondere, um diesen zu ermöglichen, den Einsatzbrennstoff zu wechseln, damit dieser für die Sicherstellung der Energieversorgung zur Verfügung gestellt werden kann, von a)den §§ 5 und 22 des Bundes-Immissionsschutzgesetzes in der Fassung der Bekanntmachung vom 17. Mai 2013 (BGBl. I S. 1274; 2021 I S. 123), das zuletzt durch Artikel 1 des Gesetzes vom 24. September 2021 (BGBl. I S. 4458) geändert worden ist, in der jeweils geltenden Fassung, in Verbindung mitb)den auf das Bundes-Immissionsschutzgesetz gestützten folgenden Vorschriften: aa)Verordnung über Großfeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen vom 6. Juli 2021 (BGBl. I S. 2514), in der jeweils geltenden Fassung,bb)Verordnung über die Verbrennung und die Mitverbrennung von Abfällen vom 2. Mai 2013 (BGBl. I S. 1021, 1044, 3754), die durch Artikel 2 der Verordnung vom 6. Juli 2021 (BGBl. I S. 2514) geändert worden ist, in der jeweils geltenden Fassung,cc)Verordnung über mittelgroße Feuerungs-, Gasturbinen- und Verbrennungsmotoranlagen vom 13. Juni 2019 (BGBl. I S. 804), die durch Artikel 3 Absatz 1 der Verordnung vom 6. Juli 2021 (BGBl. I S. 2514) geändert worden ist, in der jeweils geltenden Fassung,dd)Technische Anleitung zum Schutz gegen Lärm vom 26. August 1998 (GMBl S. 503), in der jeweils geltenden Fassung,ee)Technische Anleitung zur Reinhaltung der Luft vom 18. August 2021 (GMBl S. 1050), in der jeweils geltenden Fassung, undc)den Regelungen des Abschnitts 3 des Kapitels 5 des Bundesnaturschutzgesetzes vom 29. Juli 2009 (BGBl. I S. 2542), das zuletzt durch Artikel 1 des Gesetzes vom 18. August 2021 (BGBl. I S. 3908) geändert worden ist, in der jeweils geltenden Fassung, die den Betrieb von Windenergieanlagen betreffen sowied)den folgenden Verordnungen: aa)der Verordnung über Anlagen zum Umgang mit wassergefährdenden Stoffen vom 18. April 2017 (BGBl. I S. 905), die durch Artikel 256 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, in der jeweils geltenden Fassung, sowie den darauf gestützten Technischen Regeln für wassergefährdende Stoffe,bb)der Rohrfernleitungsverordnung vom 27. September 2002 (BGBl. I S. 3777, 3809), die zuletzt durch Artikel 224 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, in der jeweils geltenden Fassung, und den §§ 5 und 22 des Bundes-Immissionsschutzgesetzes in der Fassung der Bekanntmachung vom 17. Mai 2013 (BGBl. I S. 1274; 2021 I S. 123), das zuletzt durch Artikel 1 des Gesetzes vom 24. September 2021 (BGBl. I S. 4458) geändert worden ist, in der jeweils geltenden Fassung, in Verbindung mit den auf das Bundes-Immissionsschutzgesetz gestützten folgenden Vorschriften: aa)Verordnung über Großfeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen vom 6. Juli 2021 (BGBl. I S. 2514), in der jeweils geltenden Fassung,bb)Verordnung über die Verbrennung und die Mitverbrennung von Abfällen vom 2. Mai 2013 (BGBl. I S. 1021, 1044, 3754), die durch Artikel 2 der Verordnung vom 6. Juli 2021 (BGBl. I S. 2514) geändert worden ist, in der jeweils geltenden Fassung,cc)Verordnung über mittelgroße Feuerungs-, Gasturbinen- und Verbrennungsmotoranlagen vom 13. Juni 2019 (BGBl. I S. 804), die durch Artikel 3 Absatz 1 der Verordnung vom 6. Juli 2021 (BGBl. I S. 2514) geändert worden ist, in der jeweils geltenden Fassung,dd)Technische Anleitung zum Schutz gegen Lärm vom 26. August 1998 (GMBl S. 503), in der jeweils geltenden Fassung,ee)Technische Anleitung zur Reinhaltung der Luft vom 18. August 2021 (GMBl S. 1050), in der jeweils geltenden Fassung, und Verordnung über Großfeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen vom 6. Juli 2021 (BGBl. I S. 2514), in der jeweils geltenden Fassung, Verordnung über die Verbrennung und die Mitverbrennung von Abfällen vom 2. Mai 2013 (BGBl. I S. 1021, 1044, 3754), die durch Artikel 2 der Verordnung vom 6. Juli 2021 (BGBl. I S. 2514) geändert worden ist, in der jeweils geltenden Fassung, Verordnung über mittelgroße Feuerungs-, Gasturbinen- und Verbrennungsmotoranlagen vom 13. Juni 2019 (BGBl. I S. 804), die durch Artikel 3 Absatz 1 der Verordnung vom 6. Juli 2021 (BGBl. I S. 2514) geändert worden ist, in der jeweils geltenden Fassung, Technische Anleitung zum Schutz gegen Lärm vom 26. August 1998 (GMBl S. 503), in der jeweils geltenden Fassung, Technische Anleitung zur Reinhaltung der Luft vom 18. August 2021 (GMBl S. 1050), in der jeweils geltenden Fassung, und den Regelungen des Abschnitts 3 des Kapitels 5 des Bundesnaturschutzgesetzes vom 29. Juli 2009 (BGBl. I S. 2542), das zuletzt durch Artikel 1 des Gesetzes vom 18. August 2021 (BGBl. I S. 3908) geändert worden ist, in der jeweils geltenden Fassung, die den Betrieb von Windenergieanlagen betreffen sowie den folgenden Verordnungen: aa)der Verordnung über Anlagen zum Umgang mit wassergefährdenden Stoffen vom 18. April 2017 (BGBl. I S. 905), die durch Artikel 256 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, in der jeweils geltenden Fassung, sowie den darauf gestützten Technischen Regeln für wassergefährdende Stoffe,bb)der Rohrfernleitungsverordnung vom 27. September 2002 (BGBl. I S. 3777, 3809), die zuletzt durch Artikel 224 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, in der jeweils geltenden Fassung, und der Verordnung über Anlagen zum Umgang mit wassergefährdenden Stoffen vom 18. April 2017 (BGBl. I S. 905), die durch Artikel 256 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, in der jeweils geltenden Fassung, sowie den darauf gestützten Technischen Regeln für wassergefährdende Stoffe, der Rohrfernleitungsverordnung vom 27. September 2002 (BGBl. I S. 3777, 3809), die zuletzt durch Artikel 224 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, in der jeweils geltenden Fassung, und
+3. befristete Abweichungen oder Ausnahmen für den Betrieb von Anlagen, soweit diese zwingend erforderlich sind, um die Deckung des lebenswichtigen Bedarfs an Energie zu sichern, oder für den Betrieb sonstiger Anlagen, insbesondere, um diesen zu ermöglichen, den Einsatzbrennstoff zu wechseln, damit dieser für die Sicherstellung der Energieversorgung zur Verfügung gestellt werden kann, von
+
+a) den §§ 5 und 22 des Bundes-Immissionsschutzgesetzes in der Fassung der Bekanntmachung vom 17. Mai 2013 (BGBl. I S. 1274; 2021 I S. 123), das zuletzt durch Artikel 1 des Gesetzes vom 24. September 2021 (BGBl. I S. 4458) geändert worden ist, in der jeweils geltenden Fassung, in Verbindung mit
+
+b) den auf das Bundes-Immissionsschutzgesetz gestützten folgenden Vorschriften:
+
+aa) Verordnung über Großfeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen vom 6. Juli 2021 (BGBl. I S. 2514), in der jeweils geltenden Fassung,
+
+bb) Verordnung über die Verbrennung und die Mitverbrennung von Abfällen vom 2. Mai 2013 (BGBl. I S. 1021, 1044, 3754), die durch Artikel 2 der Verordnung vom 6. Juli 2021 (BGBl. I S. 2514) geändert worden ist, in der jeweils geltenden Fassung,
+
+cc) Verordnung über mittelgroße Feuerungs-, Gasturbinen- und Verbrennungsmotoranlagen vom 13. Juni 2019 (BGBl. I S. 804), die durch Artikel 3 Absatz 1 der Verordnung vom 6. Juli 2021 (BGBl. I S. 2514) geändert worden ist, in der jeweils geltenden Fassung,
+
+dd) Technische Anleitung zum Schutz gegen Lärm vom 26. August 1998 (GMBl S. 503), in der jeweils geltenden Fassung,
+
+ee) Technische Anleitung zur Reinhaltung der Luft vom 18. August 2021 (GMBl S. 1050), in der jeweils geltenden Fassung, und
+
+c) den Regelungen des Abschnitts 3 des Kapitels 5 des Bundesnaturschutzgesetzes vom 29. Juli 2009 (BGBl. I S. 2542), das zuletzt durch Artikel 1 des Gesetzes vom 18. August 2021 (BGBl. I S. 3908) geändert worden ist, in der jeweils geltenden Fassung, die den Betrieb von Windenergieanlagen betreffen sowie
+
+d) den folgenden Verordnungen:
+
+aa) der Verordnung über Anlagen zum Umgang mit wassergefährdenden Stoffen vom 18. April 2017 (BGBl. I S. 905), die durch Artikel 256 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, in der jeweils geltenden Fassung, sowie den darauf gestützten Technischen Regeln für wassergefährdende Stoffe,
+
+bb) der Rohrfernleitungsverordnung vom 27. September 2002 (BGBl. I S. 3777, 3809), die zuletzt durch Artikel 224 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, in der jeweils geltenden Fassung, und
 
 4. befristete Abweichungen oder Ausnahmen für die Errichtung, den Betrieb und die Änderung von Anlagen, soweit diese Abweichungen oder Ausnahmen zwingend erforderlich sind, um die Deckung des lebenswichtigen Bedarfs an Energie zu sichern, oder von sonstigen Anlagen, insbesondere, um diesen zu ermöglichen, den Einsatzbrennstoff zu wechseln, damit dieser für die Sicherstellung der Energieversorgung zur Verfügung gestellt werden kann, nach Abschnitt 3 der Betriebssicherheitsverordnung vom 3. Februar 2015 (BGBl. I S. 49), die zuletzt durch Artikel 7 des Gesetzes vom 27. Juli 2021 (BGBl. I S. 3146) geändert worden ist, in der jeweils geltenden Fassung.
 

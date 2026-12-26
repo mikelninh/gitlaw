@@ -1,7 +1,4 @@
-# Gesetz zu dem Allgemeinen Abkommen vom 7. Dezember 1957 zwischen der
-Bundesrepublik Deutschland und dem Königreich Belgien über Soziale Sicherheit
-nebst Schlußprotokoll, der Ersten, Zweiten und Dritten Zusatzvereinbarung und
-dem Zusatzprotokoll zu dem Abkommen
+# Gesetz zu dem Allgemeinen Abkommen vom 7. Dezember 1957 zwischen der Bundesrepublik Deutschland und dem Königreich Belgien über Soziale Sicherheit nebst Schlußprotokoll, der Ersten, Zweiten und Dritten Zusatzvereinbarung und dem Zusatzprotokoll zu dem Abkommen
 
 **Abkürzung:** SozSichAbkBELG
 **Ausfertigungsdatum:** 1963-05-29

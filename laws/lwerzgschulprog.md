@@ -24,6 +24,8 @@ Dieses Gesetz dient der Durchführung der Vorschriften über die Gewährung eine
 
 5. der zur Durchführung der in den Nummern 1 und 2 bezeichneten Vorschriften nach den Artikeln 24 oder 25 der Verordnung (EU) Nr. 1308/2013 oder nach Artikel 5 Absatz 2 der Verordnung (EU) Nr. 1370/2013 erlassenen Rechtsakte der Europäischen Kommission in der jeweils geltenden Fassung,
 
+durch die Länder nach Maßgabe der folgenden Bestimmungen.
+
 ### § 2 — Anwendbare Rechtsvorschriften
 
 Dieses Gesetz ist ein Gesetz im Sinne des § 1 Absatz 2 Nummer 4 des Marktorganisationsgesetzes mit folgenden Maßgaben:
@@ -36,6 +38,8 @@ Dieses Gesetz ist ein Gesetz im Sinne des § 1 Absatz 2 Nummer 4 des Marktorgani
 
 4. Zuständige Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten ist die nach Landesrecht zuständige Behörde.
 
+Die Landesregierungen können ihre Ermächtigungen nach Satz 1 Nummer 2 durch Rechtsverordnungen auf oberste Landesbehörden übertragen.
+
 ### § 3 — Teilnahme am Schulprogramm für landwirtschaftliche Erzeugnisse
 
 (1) Die Teilnahme am Schulprogramm für landwirtschaftliche Erzeugnisse ist für jedes vom 1. August bis zum 31. Juli des Folgejahres laufende Schuljahr von den Ländern dem Bundesministerium für Ernährung und Landwirtschaft (Bundesministerium) zum Zweck der Unterrichtung der Europäischen Kommission nach Maßgabe einer Rechtsverordnung nach § 6 Absatz 1 mitzuteilen.
@@ -46,11 +50,25 @@ Dieses Gesetz ist ein Gesetz im Sinne des § 1 Absatz 2 Nummer 4 des Marktorgani
 
 2. ihre geänderte regionale Strategie, falls sie von Artikel 2 Absatz 4 Satz 1 der Delegierten Verordnung (EU) 2017/40 Gebrauch machen.
 
+Die Übermittlung erfolgt nach Maßgabe einer Rechtsverordnung nach § 6 Absatz 1.
+
 (3) Die Länder teilen dem Bundesministerium für Ernährung und Landwirtschaft nach Artikel 3 der Durchführungsverordnung (EU) 2017/39 Folgendes mit:
 
-1. für das laufende Schuljahr a)die Bereitschaft, mehr als den jeweiligen gesamten Betrag der endgültigen Mittelzuweisung zu verwenden, sofern nach Artikel 7 Absatz 2 Satz 1 der Durchführungsverordnung (EU) 2017/39 zusätzliche Mittel zur Verfügung gestellt werden,b)die Übertragung zwischen den endgültigen Mittelzuweisungen gemäß Artikel 23a Absatz 4 Satz 3 Buchstabe b der Verordnung (EU) Nr. 1308/2013,c)den Betrag der endgültigen Mittelzuweisung, der nicht beantragt werden wird, sofern keine Bereitschaft besteht, den gesamten Betrag der endgültigen Mittelzuweisung zu verwenden, sowie die Bereitschaft, mehr als den jeweiligen gesamten Betrag der endgültigen Mittelzuweisung zu verwenden, sofern nach Artikel 7 Absatz 2 Satz 1 der Durchführungsverordnung (EU) 2017/39 zusätzliche Mittel zur Verfügung gestellt werden, die Übertragung zwischen den endgültigen Mittelzuweisungen gemäß Artikel 23a Absatz 4 Satz 3 Buchstabe b der Verordnung (EU) Nr. 1308/2013, den Betrag der endgültigen Mittelzuweisung, der nicht beantragt werden wird, sofern keine Bereitschaft besteht, den gesamten Betrag der endgültigen Mittelzuweisung zu verwenden, sowie
+1. für das laufende Schuljahr
 
-2. für das kommende Schuljahr a)die Bereitschaft, mehr als den jeweiligen gesamten Betrag der vorläufigen Mittelzuweisung zu verwenden, einschließlich der Höhe des Betrages, der beantragt werden wird, sofern nach Artikel 5 Absatz 5 Satz 1 der Verordnung (EU) Nr. 1370/2013 in Verbindung mit Artikel 7 Absatz 1 Satz 1 der Durchführungsverordnung (EU) 2017/39 zusätzliche Mittel zur Verfügung gestellt werden,b)den Betrag der vorläufigen Mittelzuweisung, der nicht beantragt werden wird, sofern keine Bereitschaft besteht, den gesamten Betrag der vorläufigen Mittelzuweisung zu verwenden. die Bereitschaft, mehr als den jeweiligen gesamten Betrag der vorläufigen Mittelzuweisung zu verwenden, einschließlich der Höhe des Betrages, der beantragt werden wird, sofern nach Artikel 5 Absatz 5 Satz 1 der Verordnung (EU) Nr. 1370/2013 in Verbindung mit Artikel 7 Absatz 1 Satz 1 der Durchführungsverordnung (EU) 2017/39 zusätzliche Mittel zur Verfügung gestellt werden, den Betrag der vorläufigen Mittelzuweisung, der nicht beantragt werden wird, sofern keine Bereitschaft besteht, den gesamten Betrag der vorläufigen Mittelzuweisung zu verwenden.
+a) die Bereitschaft, mehr als den jeweiligen gesamten Betrag der endgültigen Mittelzuweisung zu verwenden, sofern nach Artikel 7 Absatz 2 Satz 1 der Durchführungsverordnung (EU) 2017/39 zusätzliche Mittel zur Verfügung gestellt werden,
+
+b) die Übertragung zwischen den endgültigen Mittelzuweisungen gemäß Artikel 23a Absatz 4 Satz 3 Buchstabe b der Verordnung (EU) Nr. 1308/2013,
+
+c) den Betrag der endgültigen Mittelzuweisung, der nicht beantragt werden wird, sofern keine Bereitschaft besteht, den gesamten Betrag der endgültigen Mittelzuweisung zu verwenden, sowie
+
+2. für das kommende Schuljahr
+
+a) die Bereitschaft, mehr als den jeweiligen gesamten Betrag der vorläufigen Mittelzuweisung zu verwenden, einschließlich der Höhe des Betrages, der beantragt werden wird, sofern nach Artikel 5 Absatz 5 Satz 1 der Verordnung (EU) Nr. 1370/2013 in Verbindung mit Artikel 7 Absatz 1 Satz 1 der Durchführungsverordnung (EU) 2017/39 zusätzliche Mittel zur Verfügung gestellt werden,
+
+b) den Betrag der vorläufigen Mittelzuweisung, der nicht beantragt werden wird, sofern keine Bereitschaft besteht, den gesamten Betrag der vorläufigen Mittelzuweisung zu verwenden.
+
+Die Mitteilung erfolgt nach Maßgabe einer Rechtsverordnung nach § 6 Absatz 1.
 
 ### § 4 — Verteilung der Unionsbeihilfe auf die Länder
 
@@ -58,7 +76,13 @@ Dieses Gesetz ist ein Gesetz im Sinne des § 1 Absatz 2 Nummer 4 des Marktorgani
 
 1. für den Bereich von Schulobst- und -gemüse unter entsprechender Anwendung des Artikels 23a Absatz 2 Buchstabe a der Verordnung (EU) Nr. 1308/2013 anhand des jeweiligen Anteils der Länder an sechs- bis zehnjährigen Kindern in der Bundesrepublik Deutschland
 
-2. für den Bereich von Schulmilch und -milcherzeugnissen a)für die Schuljahre 2017/2018 bis 2019/2020 einschließlich anhand eines kombinierten Verteilerschlüssels, der sich für zu 75 vom Hundert aus dem jeweiligen Anteil der Länder an sechs- bis zehnjährigen Kindern in der Bundesrepublik Deutschland und zu 25 vom Hundert aus dem in Satz 2 bestimmten Verteilerschlüssel für Schulmilch zusammensetzt,b)ab dem Schuljahr 2020/2021 unter entsprechender Anwendung des Artikels 23a Absatz 2 Buchstabe a der Verordnung (EU) Nr. 1308/2013 anhand des jeweiligen Anteils der Länder an sechs- bis zehnjährigen Kindern in der Bundesrepublik Deutschland für die Schuljahre 2017/2018 bis 2019/2020 einschließlich anhand eines kombinierten Verteilerschlüssels, der sich für zu 75 vom Hundert aus dem jeweiligen Anteil der Länder an sechs- bis zehnjährigen Kindern in der Bundesrepublik Deutschland und zu 25 vom Hundert aus dem in Satz 2 bestimmten Verteilerschlüssel für Schulmilch zusammensetzt, ab dem Schuljahr 2020/2021 unter entsprechender Anwendung des Artikels 23a Absatz 2 Buchstabe a der Verordnung (EU) Nr. 1308/2013 anhand des jeweiligen Anteils der Länder an sechs- bis zehnjährigen Kindern in der Bundesrepublik Deutschland
+2. für den Bereich von Schulmilch und -milcherzeugnissen
+
+a) für die Schuljahre 2017/2018 bis 2019/2020 einschließlich anhand eines kombinierten Verteilerschlüssels, der sich für zu 75 vom Hundert aus dem jeweiligen Anteil der Länder an sechs- bis zehnjährigen Kindern in der Bundesrepublik Deutschland und zu 25 vom Hundert aus dem in Satz 2 bestimmten Verteilerschlüssel für Schulmilch zusammensetzt,
+
+b) ab dem Schuljahr 2020/2021 unter entsprechender Anwendung des Artikels 23a Absatz 2 Buchstabe a der Verordnung (EU) Nr. 1308/2013 anhand des jeweiligen Anteils der Länder an sechs- bis zehnjährigen Kindern in der Bundesrepublik Deutschland
+
+verteilt. Der in Satz 1 Nummer 2 Buchstabe a bezeichnete Verteilerschlüssel für den Bereich von Schulmilch und -milcherzeugnissen bestimmt sich für das jeweilige Schuljahr nach dem Anteil der Länder an der der Bundesrepublik Deutschland gewährten Unionsbeihilfe für Schulmilch und -milcherzeugnisse in dem diesem Schuljahr um zwei Schuljahre vorangegangenen Schuljahr. Unionsbeihilfen, die von einzelnen Ländern nicht abgerufen werden, werden nach den Schlüsseln des Satzes 1 auf die teilnehmenden Länder verteilt. Soweit eine Neuzuweisung der Unionsbeihilfe erfolgt, wird deren Verteilung auf die teilnehmenden Länder nach den Schlüsseln des Satzes 1 vorgenommen, wenn die von einem oder mehreren Ländern beantragten Mittel über den neu zugewiesenen Betrag hinausgehen.
 
 (2) Das Bundesministerium ermittelt unter Berücksichtigung der Meldung nach § 3 Absatz 1 den auf jedes teilnehmende Land entfallenden Anteil an der vorläufigen Mittelzuweisung und gibt den Ländern die voraussichtliche Höhe der auf sie entfallenden vorläufigen Mittelzuweisung nach Maßgabe einer Rechtsverordnung nach § 6 Absatz 1 bekannt.
 

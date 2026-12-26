@@ -1,6 +1,4 @@
-# Verordnung über das Meisterprüfungsberufsbild und über die
-Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im
-Gold- und Silberschmiede-Handwerk
+# Verordnung über das Meisterprüfungsberufsbild und über die Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im Gold- und Silberschmiede-Handwerk
 
 **Abkürzung:** GoldSilberschmiedMstrV
 **Ausfertigungsdatum:** 2003-05-08
@@ -114,11 +112,57 @@ Auf der Grundlage der Prüfungsleistungen im Meisterprüfungsprojekt wird ein Fa
 
 (3) In jedem der Prüfungsfächer ist mindestens eine Aufgaben zu bearbeiten, die fallorientiert sein muss:
 
-1. Gestaltung und Technik Der Prüfling soll nachweisen, dass er in der Lage ist, gestalterische und fertigungstechnische Aufgaben und Probleme unter Beachtung wirtschaftlicher und ökologischer Aspekte in einem Gold- und Silberschmiedebetrieb zu bearbeiten. Er soll fachliche Sachverhalte beurteilen und beschreiben. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:a)Gold- und Silberschmiedearbeiten berechnen, Entwürfe bewerten und korrigieren,b)Informationen für den Fertigungsprozess beurteilen, insbesondere Kundenwünsche, Stilelemente und Verarbeitungsrichtlinien; Werkstoffe, Werkzeuge und Maschinen auswählen und den entsprechenden Fertigungsverfahren zuordnen,c)Arten, Eigenschaften und Verhalten zu verarbeitender Metallwerkstoffe und deren Legierungen unterscheiden, prüfen und bewerten; Legierungen und Verschnitte berechnen und protokollieren,d)Edelsteine, Perlen, Natur- und Kunststoffe sowie deren Synthesen, Dubletten und Imitationen unterscheiden, prüfen und bewerten,e)mechanische, chemische, elektrochemische sowie lasergestützte Verfahren für die Fertigung und Gestaltung von Gold- und Silberschmiedearbeiten unterscheiden und Verwendungszwecken zuordnen,f)Verfahren zur Oberflächenbehandlung, -veredlung und -beschichtung auch unter Berücksichtigung kreativer Gestaltungsaspekte prüfen und bewerten; Gold- und Silberauflagen berechnen und protokollieren,g)die Bedeutung der Stilkunde, der sakralen Symbolik, der Heraldik und der Kunstgeschichte sowie der historischen und zeitgemäßen Entwicklung der Gold- und Silberschmiedekunst für die Anfertigung oder Instandhaltung von Gold- und Silberschmiedearbeiten darstellen,h)Skizzieren, Freihandzeichnen, perspektivisches Zeichnen und Kolorieren von Entwürfen beherrschen und anwenden; Gold- und Silberschmiedearbeiten berechnen, Entwürfe bewerten und korrigieren, Informationen für den Fertigungsprozess beurteilen, insbesondere Kundenwünsche, Stilelemente und Verarbeitungsrichtlinien; Werkstoffe, Werkzeuge und Maschinen auswählen und den entsprechenden Fertigungsverfahren zuordnen, Arten, Eigenschaften und Verhalten zu verarbeitender Metallwerkstoffe und deren Legierungen unterscheiden, prüfen und bewerten; Legierungen und Verschnitte berechnen und protokollieren, Edelsteine, Perlen, Natur- und Kunststoffe sowie deren Synthesen, Dubletten und Imitationen unterscheiden, prüfen und bewerten, mechanische, chemische, elektrochemische sowie lasergestützte Verfahren für die Fertigung und Gestaltung von Gold- und Silberschmiedearbeiten unterscheiden und Verwendungszwecken zuordnen, Verfahren zur Oberflächenbehandlung, -veredlung und -beschichtung auch unter Berücksichtigung kreativer Gestaltungsaspekte prüfen und bewerten; Gold- und Silberauflagen berechnen und protokollieren, die Bedeutung der Stilkunde, der sakralen Symbolik, der Heraldik und der Kunstgeschichte sowie der historischen und zeitgemäßen Entwicklung der Gold- und Silberschmiedekunst für die Anfertigung oder Instandhaltung von Gold- und Silberschmiedearbeiten darstellen, Skizzieren, Freihandzeichnen, perspektivisches Zeichnen und Kolorieren von Entwürfen beherrschen und anwenden;
+1. Gestaltung und Technik
 
-2. Auftragsabwicklung Der Prüfling soll nachweisen, dass er in der Lage ist, bei der Auftragsabwicklung die ablaufbezogenen Maßnahmen, die für den technischen und wirtschaftlichen Erfolg in einem Gold- und Silberschmiedebetrieb notwendig sind, kundenorientiert einzuleiten und abzuschließen. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:a)Auftragsabwicklungsprozesse planen,b)unter Berücksichtigung der Fertigungstechnik, der Montage sowie des Einsatzes von Material, Geräten und Personal Methoden und Verfahren der Arbeitsplanung und -organisation bewerten; dabei qualitätssichernde Aspekte darstellen sowie die Vor- und Nachkalkulation durchführen,c)technische Arbeitspläne, insbesondere Skizzen, Zeichnungen und Abwicklungen, auch unter Anwendung von elektronischen Datenverarbeitungssystemen, erarbeiten, bewerten und korrigieren,d)Daten erfassen und bewerten sowie Prüfergebnisse dokumentieren; Auftragsabwicklungsprozesse planen, unter Berücksichtigung der Fertigungstechnik, der Montage sowie des Einsatzes von Material, Geräten und Personal Methoden und Verfahren der Arbeitsplanung und -organisation bewerten; dabei qualitätssichernde Aspekte darstellen sowie die Vor- und Nachkalkulation durchführen, technische Arbeitspläne, insbesondere Skizzen, Zeichnungen und Abwicklungen, auch unter Anwendung von elektronischen Datenverarbeitungssystemen, erarbeiten, bewerten und korrigieren, Daten erfassen und bewerten sowie Prüfergebnisse dokumentieren;
+Der Prüfling soll nachweisen, dass er in der Lage ist, gestalterische und fertigungstechnische Aufgaben und Probleme unter Beachtung wirtschaftlicher und ökologischer Aspekte in einem Gold- und Silberschmiedebetrieb zu bearbeiten. Er soll fachliche Sachverhalte beurteilen und beschreiben. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:
 
-3. Betriebsführung und Betriebsorganisation Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und der Betriebsorganisation in einem Gold- und Silberschmiedebetrieb wahrzunehmen. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)Informations- und Kommunikationssysteme in Bezug auf ihre betrieblichen Einsatzmöglichkeiten beurteilen,c)betriebliches Qualitätsmanagement planen und darstellen,d)berufsbezogene Gesetze, Normen, Regeln und Vorschriften anwenden, insbesondere für den Umgang mit Edelmetallen, Gold- und Silberwaren,e)die Haftung bei der Herstellung, der Instandhaltung und bei Dienstleistungen beurteilen,f)Erfordernisse der Arbeitssicherheit, des Gesundheitsschutzes und des Umweltschutzes darstellen; Gefährdung beurteilen und Maßnahmen zur Gefahrenabwehr festlegen,g)Betriebs- und Lagerausstattung sowie Logistik planen und darstellen,h)Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden entwerfen. betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, Informations- und Kommunikationssysteme in Bezug auf ihre betrieblichen Einsatzmöglichkeiten beurteilen, betriebliches Qualitätsmanagement planen und darstellen, berufsbezogene Gesetze, Normen, Regeln und Vorschriften anwenden, insbesondere für den Umgang mit Edelmetallen, Gold- und Silberwaren, die Haftung bei der Herstellung, der Instandhaltung und bei Dienstleistungen beurteilen, Erfordernisse der Arbeitssicherheit, des Gesundheitsschutzes und des Umweltschutzes darstellen; Gefährdung beurteilen und Maßnahmen zur Gefahrenabwehr festlegen, Betriebs- und Lagerausstattung sowie Logistik planen und darstellen, Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden entwerfen.
+a) Gold- und Silberschmiedearbeiten berechnen, Entwürfe bewerten und korrigieren,
+
+b) Informationen für den Fertigungsprozess beurteilen, insbesondere Kundenwünsche, Stilelemente und Verarbeitungsrichtlinien; Werkstoffe, Werkzeuge und Maschinen auswählen und den entsprechenden Fertigungsverfahren zuordnen,
+
+c) Arten, Eigenschaften und Verhalten zu verarbeitender Metallwerkstoffe und deren Legierungen unterscheiden, prüfen und bewerten; Legierungen und Verschnitte berechnen und protokollieren,
+
+d) Edelsteine, Perlen, Natur- und Kunststoffe sowie deren Synthesen, Dubletten und Imitationen unterscheiden, prüfen und bewerten,
+
+e) mechanische, chemische, elektrochemische sowie lasergestützte Verfahren für die Fertigung und Gestaltung von Gold- und Silberschmiedearbeiten unterscheiden und Verwendungszwecken zuordnen,
+
+f) Verfahren zur Oberflächenbehandlung, -veredlung und -beschichtung auch unter Berücksichtigung kreativer Gestaltungsaspekte prüfen und bewerten; Gold- und Silberauflagen berechnen und protokollieren,
+
+g) die Bedeutung der Stilkunde, der sakralen Symbolik, der Heraldik und der Kunstgeschichte sowie der historischen und zeitgemäßen Entwicklung der Gold- und Silberschmiedekunst für die Anfertigung oder Instandhaltung von Gold- und Silberschmiedearbeiten darstellen,
+
+h) Skizzieren, Freihandzeichnen, perspektivisches Zeichnen und Kolorieren von Entwürfen beherrschen und anwenden;
+
+2. Auftragsabwicklung
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, bei der Auftragsabwicklung die ablaufbezogenen Maßnahmen, die für den technischen und wirtschaftlichen Erfolg in einem Gold- und Silberschmiedebetrieb notwendig sind, kundenorientiert einzuleiten und abzuschließen. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:
+
+a) Auftragsabwicklungsprozesse planen,
+
+b) unter Berücksichtigung der Fertigungstechnik, der Montage sowie des Einsatzes von Material, Geräten und Personal Methoden und Verfahren der Arbeitsplanung und -organisation bewerten; dabei qualitätssichernde Aspekte darstellen sowie die Vor- und Nachkalkulation durchführen,
+
+c) technische Arbeitspläne, insbesondere Skizzen, Zeichnungen und Abwicklungen, auch unter Anwendung von elektronischen Datenverarbeitungssystemen, erarbeiten, bewerten und korrigieren,
+
+d) Daten erfassen und bewerten sowie Prüfergebnisse dokumentieren;
+
+3. Betriebsführung und Betriebsorganisation
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und der Betriebsorganisation in einem Gold- und Silberschmiedebetrieb wahrzunehmen. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:
+
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
+
+b) Informations- und Kommunikationssysteme in Bezug auf ihre betrieblichen Einsatzmöglichkeiten beurteilen,
+
+c) betriebliches Qualitätsmanagement planen und darstellen,
+
+d) berufsbezogene Gesetze, Normen, Regeln und Vorschriften anwenden, insbesondere für den Umgang mit Edelmetallen, Gold- und Silberwaren,
+
+e) die Haftung bei der Herstellung, der Instandhaltung und bei Dienstleistungen beurteilen,
+
+f) Erfordernisse der Arbeitssicherheit, des Gesundheitsschutzes und des Umweltschutzes darstellen; Gefährdung beurteilen und Maßnahmen zur Gefahrenabwehr festlegen,
+
+g) Betriebs- und Lagerausstattung sowie Logistik planen und darstellen,
+
+h) Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden entwerfen.
 
 (4) Die Prüfung im Teil II ist schriftlich durchzuführen. Sie soll insgesamt nicht länger als acht Stunden dauern. Eine Prüfungsdauer von sechs Stunden täglich darf nicht überschritten werden.
 

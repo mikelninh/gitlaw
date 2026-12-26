@@ -1,14 +1,13 @@
-# Gesetz zur Aufhebung des Gesetzes über die Errichtung und das Verfahren
-der Schiedsstellen für Arbeitsrecht und zur Änderung des
-Arbeitsförderungsgesetzes
+# Gesetz zur Aufhebung des Gesetzes über die Errichtung und das Verfahren der Schiedsstellen für Arbeitsrecht und zur Änderung des Arbeitsförderungsgesetzes
 
 **Abkürzung:** ARSchiedsGAufhG
 **Ausfertigungsdatum:** 1991-12-20
 
 ---
 
-### Art 1 — Aufhebung des Gesetzes über die Errichtung und
-das Verfahren der Schiedsstellen für Arbeitsrecht
+### Art 1 — Aufhebung des Gesetzes über die Errichtung und das Verfahren der Schiedsstellen für Arbeitsrecht
+
+(1) Das Gesetz über die Errichtung und das Verfahren der Schiedsstellen für Arbeitsrecht vom 29. Juni 1990 (GBl. I Nr. 38 S. 505), das nach Anlage II Kapitel VIII Sachgebiet A Abschnitt III Nr. 3 des Einigungsvertrages vom 31. August 1990 in Verbindung mit Artikel 1 des Gesetzes vom 23. September 1990 (BGBl. 1990 II S. 885, 1207) mit Maßgaben und Änderungen fortgilt, tritt mit Ablauf des 31. Dezember 1992 außer Kraft.
 
 (2) Auf Verfahren, die bis zum Ablauf des 31. Dezember 1992 bei der Schiedsstelle eingeleitet sind, findet das Gesetz weiterhin Anwendung.
 

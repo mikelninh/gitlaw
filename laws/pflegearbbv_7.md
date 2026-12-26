@@ -2,7 +2,7 @@
 
 **Abkürzung:** PflegeArbbV 7
 **Ausfertigungsdatum:** 2026-03-03
-**Stand:** Die V tritt gem. § 6 dieser V mit Ablauf d. 30.9.2028 außer Kraft
+**Hinweis:** Die V tritt gem. § 6 dieser V mit Ablauf d. 30.9.2028 außer Kraft
 
 ---
 
@@ -55,6 +55,18 @@ Das Bundesministerium für Arbeit und Soziales verordnet aufgrund des § 11 des 
 1. ab dem 1. Juli 2026: 16,52 Euro brutto je Stunde,
 
 2. ab dem 1. Juli 2027: 16,95 Euro brutto je Stunde.
+
+Für Pflegekräfte mit einer mindestens einjährigen Ausbildung und einer entsprechenden Tätigkeit beträgt das Mindestentgelt abweichend von Satz 1
+
+1. ab dem 1. Juli 2026: 17,80 Euro brutto je Stunde,
+
+2. ab dem 1. Juli 2027: 18,26 Euro brutto je Stunde.
+
+Für Pflegefachkräfte beträgt das Mindestentgelt abweichend von den Sätzen 1 und 2
+
+1. ab dem 1. Juli 2026: 21,03 Euro brutto je Stunde,
+
+2. ab dem 1. Juli 2027: 21,58 Euro brutto je Stunde.
 
 (2) Pflegekräfte mit einer mindestens einjährigen Ausbildung im Sinne des Absatzes 1 Satz 2 sind diejenigen Arbeitnehmerinnen und Arbeitnehmer, die eine Ausbildung zur Pflegefachassistenz, zu einem Assistenz- und Helferberuf oder eine vergleichbare Ausbildung in der Pflege abgeschlossen haben, wobei die Ausbildungsdauer mindestens den Vorgaben der Nummer 2 der Eckpunkte für die in Länderzuständigkeit liegenden Ausbildungen zu Assistenz- und Helferberufen in der Pflege (BAnz AT 17.02.2016 B3) entspricht. Die Ausbildung kann im Ausland abgeschlossen worden sein. Eine entsprechende Tätigkeit liegt vor, wenn die Arbeitnehmerin oder der Arbeitnehmer jedenfalls auch Tätigkeiten nach Nummer 1 Buchstabe g der in Satz 1 genannten Eckpunkte auf Anweisung des Arbeitgebers durchführt.
 

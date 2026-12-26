@@ -1,6 +1,4 @@
-# Verordnung über das Berufsbild und über die Prüfungsanforderungen im
-praktischen und im fachtheoretischen Teil der Meisterprüfung für das
-Modisten-Handwerk
+# Verordnung über das Berufsbild und über die Prüfungsanforderungen im praktischen und im fachtheoretischen Teil der Meisterprüfung für das Modisten-Handwerk
 
 **Abkürzung:** ModMstrV
 **Ausfertigungsdatum:** 1994-09-09
@@ -15,6 +13,8 @@ Auf Grund des § 45 der Handwerksordnung in der Fassung der Bekanntmachung vom 2
 ## 1. Abschnitt: Berufsbild
 
 ### § 1 — Berufsbild
+
+(1) Dem Modisten-Handwerk sind folgende Tätigkeiten zuzurechnen: Entwurf, Anfertigung, Veränderung und Reparatur von Kopfbedeckungen und Beiwerk, insbesondere aus Filz, Stroh, Stoff, Pelz und Leder.
 
 (2) Dem Modisten-Handwerk sind folgende Kenntnisse und Fertigkeiten zuzurechnen:
 
@@ -60,11 +60,9 @@ Auf Grund des § 45 der Handwerksordnung in der Fassung der Bekanntmachung vom 2
 
 21. Pflegen und Instandhalten der berufsbezogenen Werkzeuge, Geräte und Maschinen.
 
-## 2. Abschnitt: Prüfungsanforderungen in den Teilen
-I und II der Meisterprüfung
+## 2. Abschnitt: Prüfungsanforderungen in den Teilen I und II der Meisterprüfung
 
-### § 2 — Gliederung, Dauer und Bestehen der praktischen
-Prüfung (Teil I)
+### § 2 — Gliederung, Dauer und Bestehen der praktischen Prüfung (Teil I)
 
 (1) In Teil I sind eine Meisterprüfungsarbeit anzufertigen und eine Arbeitsprobe auszuführen. Bei der Bestimmung der Meisterprüfungsarbeit sollen die Vorschläge des Prüflings nach Möglichkeit berücksichtigt werden.
 
@@ -98,13 +96,33 @@ Prüfung (Teil I)
 
 (1) In Teil II sind Kenntnisse in den folgenden vier Prüfungsfächern nachzuweisen:
 
-1. Fachzeichnen und Fachrechnen:a)Anfertigen von Skizzen, Schnittmustern, Schnitt- und Entwurfszeichnungen für Modelle, b)Berechnen von Material, Mustern und Schnittanlagen; Anfertigen von Skizzen, Schnittmustern, Schnitt- und Entwurfszeichnungen für Modelle, Berechnen von Material, Mustern und Schnittanlagen;
+1. Fachzeichnen und Fachrechnen:
 
-2. Fachtechnologie:a)Kopfbedeckungen, b)berufsbezogene Farblehre, insbesondere Farbenzusammenstellung, c)Oberbekleidung, insbesondere Kostüme und Trachten, d)berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes, e)Fertigungs- und Betriebskunde, f)Werkzeug-, Geräte- und Maschinenkunde; Kopfbedeckungen, berufsbezogene Farblehre, insbesondere Farbenzusammenstellung, Oberbekleidung, insbesondere Kostüme und Trachten, berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes, Fertigungs- und Betriebskunde, Werkzeug-, Geräte- und Maschinenkunde;
+a) Anfertigen von Skizzen, Schnittmustern, Schnitt- und Entwurfszeichnungen für Modelle,
 
-3. Werkstoffkunde: Arten, Eigenschaften, Herstellung, Lagerung, Verwendung und Verarbeitung der Werk- und Hilfsstoffe;
+b) Berechnen von Material, Mustern und Schnittanlagen;
 
-4. Kalkulation: Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren.
+2. Fachtechnologie:
+
+a) Kopfbedeckungen,
+
+b) berufsbezogene Farblehre, insbesondere Farbenzusammenstellung,
+
+c) Oberbekleidung, insbesondere Kostüme und Trachten,
+
+d) berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes,
+
+e) Fertigungs- und Betriebskunde,
+
+f) Werkzeug-, Geräte- und Maschinenkunde;
+
+3. Werkstoffkunde:
+
+Arten, Eigenschaften, Herstellung, Lagerung, Verwendung und Verarbeitung der Werk- und Hilfsstoffe;
+
+4. Kalkulation:
+
+Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren.
 
 (2) Die Prüfung ist schriftlich und mündlich durchzuführen.
 

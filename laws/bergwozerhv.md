@@ -1,5 +1,4 @@
-# Verordnung über die Erhebung der Zinsen für Darlehen des Bundes zum
-Bergarbeiterwohnungsbau
+# Verordnung über die Erhebung der Zinsen für Darlehen des Bundes zum Bergarbeiterwohnungsbau
 
 **Abkürzung:** BergWoZErhV
 **Ausfertigungsdatum:** 1982-10-11

@@ -1,5 +1,4 @@
-# Gesetz zu dem Übereinkommen vom 4. August 1963 zur Errichtung der
-Afrikanischen Entwicklungsbank
+# Gesetz zu dem Übereinkommen vom 4. August 1963 zur Errichtung der Afrikanischen Entwicklungsbank
 
 **Abkürzung:** AfrEntwBkÜbkG
 **Ausfertigungsdatum:** 1981-06-01

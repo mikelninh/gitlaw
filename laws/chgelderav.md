@@ -45,6 +45,8 @@ Das Bundesministerium der Justiz verordnet aufgrund
 
 ### § 3 — Formular
 
+Für ausgehende Vollstreckungshilfeersuchen stellt das Bundesamt für Justiz über seine Internetseite www.bundesjustizamt.de ein Formular elektronisch zur Verfügung, das neben Angaben zu der zu vollstreckenden Entscheidung und der betroffenen Person auch die nach Artikel 48 Absatz 3 Satz 3 des Deutsch-Schweizerischen Polizeivertrages erforderliche Erklärung ermöglicht.
+
 ### § 4 — Zulassung der elektronischen Aktenführung
 
 Das Bundesamt für Justiz kann ab dem 1. Mai 2025 die Akten in Verfahren nach den Artikeln 48 bis 51 des Deutsch-Schweizerischen Polizeivertrages in Verbindung mit dem Deutsch-Schweizerischer-Polizeivertrag-Umsetzungsgesetz einschließlich der Akten in Zwangsvollstreckungsverfahren elektronisch führen.

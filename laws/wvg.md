@@ -12,8 +12,129 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 ### Inhaltsübersicht
 
-## Erster Teil: Allgemeine Vorschriften
-für den Verband
+| Erster Teil |  |  |  |
+| --- | --- | --- | --- |
+|  | Allgemeine Vorschriften für den Verband |  |  |
+| § 1 | Zweck und Rechtsform |  |  |
+| § 2 | Zulässige Aufgaben |  |  |
+| § 3 | Name |  |  |
+| § 4 | Mögliche Verbandsmitglieder |  |  |
+| § 5 | Unternehmen, Plan, Lagerbuch |  |  |
+| § 6 | Satzung |  |  |
+| Zweiter Teil |  |  |  |
+|  | Errichtung des Verbands |  |  |
+|  |  | Erster Abschnitt |  |
+|  |  |  | Errichtungsarten |
+| § 7 | Arten der Errichtung, Entstehung des Verbands |  |  |
+| § 8 | Beteiligte |  |  |
+| § 9 | Heranziehung zur Mitgliedschaft |  |  |
+| § 10 | Zulässigkeit der Errichtung von Amts wegen |  |  |
+|  |  | Zweiter Abschnitt |  |
+|  |  |  | Errichtungsverfahren |
+| § 11 | Einleitung des Errichtungsverfahrens |  |  |
+| § 12 | Vorarbeiten |  |  |
+| § 13 | Feststellung der Beteiligten, Stimmenzahl |  |  |
+| § 14 | Bekanntmachung des Vorhabens, Verhandlungstermin |  |  |
+| § 15 | Beschlußfassung |  |  |
+| § 16 | Errichtung von Amts wegen |  |  |
+| § 17 | Überleitung eines Errichtungsverfahrens |  |  |
+| § 18 | Entscheidung über Anträge und Einwendungen eines Beteiligten |  |  |
+| § 19 | Änderung der Errichtungsunterlagen |  |  |
+| § 20 | Erste Berufung der Organe |  |  |
+| § 21 | Verfahrenskosten |  |  |
+| Dritter Teil |  |  |  |
+|  | Rechtsverhältnisse des Verbands zu seinen Mitgliedern und Dritten |  |  |
+|  |  | Erster Abschnitt |  |
+|  |  |  | Mitgliedschaft |
+| § 22 | Mitgliedschaft |  |  |
+| § 23 | Begründung und Erweiterung der Mitgliedschaft bei bestehenden Verbänden |  |  |
+| § 24 | Aufhebung der Mitgliedschaft |  |  |
+| § 25 | Verfahren |  |  |
+| § 26 | Auskunftspflicht |  |  |
+| § 27 | Verschwiegenheitspflicht |  |  |
+|  |  | Zweiter Abschnitt |  |
+|  |  |  | Verbandsbeiträge |
+| § 28 | Verbandsbeiträge |  |  |
+| § 29 | Öffentliche Last |  |  |
+| § 30 | Maßstab für Verbandsbeiträge |  |  |
+| § 31 | Erhebung der Verbandsbeiträge |  |  |
+| § 32 | Vorausleistungen auf Verbandsbeiträge |  |  |
+|  |  | Dritter Abschnitt |  |
+|  | Benutzung von Grundstücken |  |  |
+| § 33 | Benutzung der Grundstücke dinglicher Verbandsmitglieder |  |  |
+| § 34 | Deichvorland |  |  |
+| § 35 | Grundstücke mit öffentlichen Zwecken |  |  |
+| § 36 | Ausgleich für Nachteile |  |  |
+| § 37 | Ausgleichsverfahren |  |  |
+| § 38 | Anspruch auf Grundstückserwerb |  |  |
+| § 39 | Rechtsverhältnisse bei abgeleiteten Grundstücksnutzungen |  |  |
+|  |  | Vierter Abschnitt |  |
+|  | Enteignung für das Unternehmen |  |  |
+| § 40 | Zweck und Gegenstand der Enteignung |  |  |
+| § 41 | Zulässigkeit und Umfang der Enteignung |  |  |
+| § 42 | Entschädigung |  |  |
+| § 43 | Anwendung von Landesrecht |  |  |
+|  |  | Fünfter Abschnitt |  |
+|  |  |  | Verbandsschau |
+| § 44 | Verbandsschau, Schaubeauftragte |  |  |
+| § 45 | Durchführung der Verbandsschau |  |  |
+| Vierter Teil |  |  |  |
+|  | Verbandsverfassung |  |  |
+| § 46 | Organe |  |  |
+| § 47 | Verbandsversammlung |  |  |
+| § 48 | Sitzungen der Verbandsversammlung |  |  |
+| § 49 | Verbandsausschuß |  |  |
+| § 50 | Sitzungen des Verbandsausschusses |  |  |
+| § 51 | Unterrichtung der Verbandsmitglieder |  |  |
+| § 52 | Vorstand, Verbandsvorsteher |  |  |
+| § 53 | Wahl und Abberufung der Vorstandsmitglieder |  |  |
+| § 54 | Geschäfte des Vorstands |  |  |
+| § 55 | Gesetzliche Vertretung des Verbands |  |  |
+| § 56 | Sitzungen des Vorstands |  |  |
+| § 57 | Geschäftsführer |  |  |
+| Fünfter Teil |  |  |  |
+|  | Satzungsänderung sowie Umgestaltung und Auflösung des Verbands |  |  |
+|  |  | Erster Abschnitt |  |
+|  |  |  | Satzungsänderung |
+| § 58 | Änderung der Satzung |  |  |
+| § 59 | Satzungsänderung durch die Aufsichtsbehörde |  |  |
+|  |  | Zweiter Abschnitt |  |
+|  | Umgestaltung |  |  |
+| § 60 | Zusammenschluß |  |  |
+| § 61 | Übertragung von Aufgaben |  |  |
+|  |  | Dritter Abschnitt |  |
+|  |  |  | Auflösung |
+| § 62 | Auflösung des Verbands |  |  |
+| § 63 | Abwicklung |  |  |
+| § 64 | Aufbewahrung der Bücher, Einsicht |  |  |
+| Sechster Teil |  |  |  |
+|  | Rechnungswesen |  |  |
+| § 65 | Haushalt, Rechnungslegung, Prüfung |  |  |
+| § 66 | Schuldübernahme |  |  |
+| Siebter Teil |  |  |  |
+|  | Verfahrensvorschriften |  |  |
+| § 67 | Öffentliche Bekanntmachungen |  |  |
+| § 68 | Anordnungsbefugnis |  |  |
+| § 69 | Freiheit von Kosten |  |  |
+| § 70 | Geltung von Landesrecht |  |  |
+| § 71 | Schiedsgericht |  |  |
+| Achter Teil |  |  |  |
+|  | Aufsicht, Oberverband, Unterverband |  |  |
+| § 72 | Aufsicht, Oberverband, Unterverband |  |  |
+| § 73 | Örtliche Zuständigkeit |  |  |
+| § 74 | Informationsrecht der Aufsichtsbehörde |  |  |
+| § 75 | Zustimmung zu Geschäften |  |  |
+| § 76 | Ersatzvornahme |  |  |
+| § 77 | Bestellung eines Beauftragten |  |  |
+| Neunter Teil |  |  |  |
+|  | Übergangs- und Schlußbestimmungen |  |  |
+| § 78 | Außerkrafttreten |  |  |
+| § 79 | Bestehende Verbände |  |  |
+| § 80 | Verbände auf besonderer gesetzlicher Grundlage |  |  |
+| § 81 | Änderung des Flurbereinigungsgesetzes |  |  |
+| § 82 | Inkrafttreten |  |  |
+
+## Erster Teil: Allgemeine Vorschriften für den Verband
 
 ### § 1 — Zweck und Rechtsform
 
@@ -113,8 +234,7 @@ Vorbehaltlich abweichender Regelung durch Landesrecht können Aufgaben des Verba
 
 ## Erster Abschnitt: Errichtungsarten
 
-### § 7 — Arten der Errichtung, Entstehung
-des Verbands
+### § 7 — Arten der Errichtung, Entstehung des Verbands
 
 (1) Ein Verband wird errichtet
 
@@ -123,6 +243,8 @@ des Verbands
 2. durch einen Mehrheitsbeschluß der Beteiligten, die aufsichtsbehördliche Genehmigung der Errichtung und der Satzung sowie die Heranziehung nicht einverstandener oder anderer Beteiligter als Verbandsmitglieder in dem Genehmigungsakt oder
 
 3. von Amts wegen.
+
+Der Verband entsteht mit der öffentlichen Bekanntmachung der Satzung, sofern diese nicht einen späteren Zeitpunkt vorsieht.
 
 (2) Die Genehmigung der Errichtung kann aus Gründen des öffentlichen Interesses versagt werden, insbesondere wenn in Aussicht genommene Verbandsaufgaben anderweitig besser gelöst werden können oder von einer bereits bestehenden Einrichtung wahrgenommen werden oder wahrgenommen werden können.
 
@@ -138,14 +260,15 @@ des Verbands
 
 3. die voraussichtlich Maßnahmen des Verbands zu dulden haben,
 
+wenn sie von der Aufsichtsbehörde nach § 13 Abs. 1 Satz 1 als Beteiligte festgestellt worden sind. Gemeinsame Eigentümer oder Erbbauberechtigte gelten als ein Beteiligter.
+
 (2) Vorteile im Sinne dieses Gesetzes sind auch die Abnahme und die Erleichterung einer Pflicht und die Möglichkeit, Maßnahmen des Verbands zweckmäßig oder wirtschaftlich auszunutzen.
 
 ### § 9 — Heranziehung zur Mitgliedschaft
 
 Beteiligte, die der Errichtung des Verbands nicht zugestimmt haben, sind - auch gegen ihren Willen - als Verbandsmitglieder heranzuziehen. Die Aufsichtsbehörde kann in besonders gelagerten Einzelfällen von der Heranziehung absehen, wenn zu erwarten ist, daß dadurch die Erfüllung der Verbandsaufgaben nicht beeinträchtigt wird.
 
-### § 10 — Zulässigkeit der Errichtung von Amts
-wegen
+### § 10 — Zulässigkeit der Errichtung von Amts wegen
 
 (1) Ein Verband kann von Amts wegen errichtet werden, wenn es im öffentlichen Interesse geboten ist.
 
@@ -185,8 +308,7 @@ wegen
 
 (3) Stellt die Aufsichtsbehörde zu Unrecht Personen als Beteiligte fest oder unterläßt sie zu Unrecht eine solche Feststellung, hat dies auf die Wirksamkeit von Beschlüssen der Beteiligten im Errichtungsverfahren sowie auf die Errichtung des Verbands keinen Einfluß.
 
-### § 14 — Bekanntmachung des Vorhabens,
-Verhandlungstermin
+### § 14 — Bekanntmachung des Vorhabens, Verhandlungstermin
 
 (1) Die Aufsichtsbehörde hat das Errichtungsvorhaben sowie Zeit und Ort der Auslegung der Errichtungsunterlagen öffentlich bekanntzumachen. Die Errichtungsunterlagen nach § 11 Abs. 2 bis 4 sind für die Dauer von mindestens einem Monat vor dem ersten Verhandlungstermin auszulegen. Die Einsicht in das Verzeichnis derjenigen, die Beteiligte werden sollen, ist nur dem gestattet, der ein berechtigtes Interesse darlegt.
 
@@ -220,8 +342,7 @@ Verhandlungstermin
 
 Lehnt in einem Errichtungsverfahren nach § 7 Abs. 1 Nr. 1 oder 2 die Mehrheit der Beteiligten die Errichtung eines Verbands ab, kann die Aufsichtsbehörde das Verfahren in ein solches nach § 7 Abs. 1 Nr. 3 überleiten, sofern die Gründung des Verbands im öffentlichen Interesse geboten ist. Nach § 16 Abs. 1 vorgeschriebene Verfahrenshandlungen, die bereits im bisherigen Verfahren vorgenommen worden sind, brauchen nicht wiederholt zu werden.
 
-### § 18 — Entscheidung über Anträge und Einwendungen
-eines Beteiligten
+### § 18 — Entscheidung über Anträge und Einwendungen eines Beteiligten
 
 (1) Über Anträge und Einwendungen eines Beteiligten im Sinne des § 14 Abs. 4, die von der Mehrheit im Verhandlungstermin abgelehnt worden sind, entscheidet die Aufsichtsbehörde auf schriftlichen Antrag des Beteiligten durch besonderen Bescheid; dieser Antrag kann nur innerhalb eines Monats nach der öffentlichen Bekanntmachung der Satzung des Verbands gestellt werden.
 
@@ -253,8 +374,7 @@ Nach der Entstehung des Verbands sorgt die Aufsichtsbehörde für die erste Beru
 
 Verbandsmitglieder sind - vorbehaltlich der Regelungen in den §§ 23 und 24 - die Beteiligten, die der Errichtung des Verbands zugestimmt haben oder die zur Mitgliedschaft herangezogen worden sind, sowie deren jeweilige Rechtsnachfolger. Gemeinsame Eigentümer oder Erbbauberechtigte gelten als ein Mitglied.
 
-### § 23 — Begründung und Erweiterung der Mitgliedschaft
-bei bestehenden Verbänden
+### § 23 — Begründung und Erweiterung der Mitgliedschaft bei bestehenden Verbänden
 
 (1) Wer einen Vorteil aus der Durchführung der Verbandsaufgabe zu erwarten oder wer Maßnahmen des Verbands zu dulden hat, hat Anspruch auf Aufnahme als Verbandsmitglied in einen bestehenden Verband. Über den Aufnahmeantrag entscheidet der Vorstand.
 
@@ -277,6 +397,8 @@ a) § 23 Abs. 1 die Verbandsversammlung oder der Verbandsausschuß,
 b) § 23 Abs. 2 der Vorstand sowie die künftigen Verbandsmitglieder
 
 c) § 24 Abs. 1 die Verbandsversammlung oder der Verbandsausschuß
+
+zu hören.
 
 (2) Sind mehr als 50 Verbandsmitglieder oder künftige Verbandsmitglieder zu hören, kann die Anhörung durch die Möglichkeit der Einsicht in die Unterlagen über die Angelegenheit ersetzt werden; dies ist öffentlich bekanntzumachen.
 
@@ -334,11 +456,9 @@ Verbandsbeiträge sind öffentliche Abgaben. Die Beitragspflicht der dinglichen 
 
 Soweit es für die Durchführung des Unternehmens und die Verwaltung des Verbands erforderlich ist, kann der Vorstand nach einem sich aus der Satzung ergebenden Maßstab Vorausleistungen auf die Verbandsbeiträge festsetzen.
 
-## Dritter Abschnitt: Benutzung von
-Grundstücken
+## Dritter Abschnitt: Benutzung von Grundstücken
 
-### § 33 — Benutzung der Grundstücke dinglicher
-Verbandsmitglieder
+### § 33 — Benutzung der Grundstücke dinglicher Verbandsmitglieder
 
 (1) Der Verband ist berechtigt, Grundstücke, welche die dingliche Mitgliedschaft bei ihm oder einem seiner Unterverbände begründen, zu betreten und zu benutzen, soweit dies für die Durchführung des Unternehmens erforderlich ist.
 
@@ -368,8 +488,7 @@ Kommt eine Einigung über den Ausgleich nicht zustande, entscheidet der Vorstand
 
 Sind Vermögensnachteile im Sinne des § 36 so wesentlich, daß das benutzte Grundstück für den Betroffenen nur noch einen verhältnismäßig geringen oder keinen wirtschaftlichen Wert mehr hat, kann er verlangen, daß der Verband das Grundstück zu Eigentum erwirbt. Für die Ermittlung des Gegenwertes ist der Zeitpunkt der Benutzung des Grundstücks durch den Verband maßgeblich.
 
-### § 39 — Rechtsverhältnisse bei abgeleiteten
-Grundstücksnutzungen
+### § 39 — Rechtsverhältnisse bei abgeleiteten Grundstücksnutzungen
 
 (1) Wird ein zum Verband gehörendes Grundstück zu der Zeit, zu der es von dem Unternehmen betroffen wird, auf Grund eines vom Eigentümer abgeleiteten Rechts genutzt, hat der Nutzungsberechtigte vorbehaltlich einer abweichenden vertraglichen Regelung gegen den Eigentümer Anspruch auf die durch das Verbandsunternehmen entstehenden Vorteile. Der Nutzungsberechtigte ist in diesem Falle dem Eigentümer gegenüber verpflichtet, die Beiträge an den Verband zu leisten.
 
@@ -379,8 +498,7 @@ Grundstücksnutzungen
 
 2. die Aufhebung eines anderen Nutzungsrechts ohne Einhaltung einer Frist verlangen.
 
-## Vierter Abschnitt: Enteignung für
-das Unternehmen
+## Vierter Abschnitt: Enteignung für das Unternehmen
 
 ### § 40 — Zweck und Gegenstand der Enteignung
 
@@ -624,8 +742,7 @@ Erstreckt sich das Verbandsgebiet auf mehr als ein Land, gilt für die Rechtsver
 
 Die Satzung kann die Schaffung eines Schiedsgerichts vorsehen, das bei Streitigkeiten über Verbandsangelegenheiten, insbesondere über Beitragsangelegenheiten, auf schriftlichen Antrag der Parteien entscheidet. Auf das Verfahren vor dem Schiedsgericht finden die Verfahrensvorschriften des Zehnten Buches der Zivilprozeßordnung entsprechend Anwendung.
 
-## Achter Teil: Aufsicht, Oberverband,
-Unterverband
+## Achter Teil: Aufsicht, Oberverband, Unterverband
 
 ### § 72 — Aufsicht, Oberverband, Unterverband
 
@@ -671,16 +788,17 @@ Kommt der Verband einer Anweisung der Aufsichtsbehörde, die diese auf Grund ihr
 
 Wenn und solange die ordnungsgemäße Verwaltung des Verbands es erfordert, kann die Aufsichtsbehörde einen Beauftragten bestellen, der alle oder einzelne Geschäfte des Verbands oder eines Verbandsorgans auf Kosten des Verbands führt. Für den Beauftragten gilt § 27 entsprechend.
 
-## Neunter Teil: Übergangs- und
-Schlußbestimmungen
+## Neunter Teil: Übergangs- und Schlußbestimmungen
 
 ### § 78 — Außerkrafttreten
 
-(1)
+(1) Soweit nachfolgend nichts anderes bestimmt ist, treten mit dem Inkrafttreten dieses Gesetzes
 
 1. das Gesetz über Wasser- und Bodenverbände in der im Bundesgesetzblatt Teil III, Gliederungsnummer 753-2, veröffentlichten bereinigten Fassung,
 
 2. die Erste Verordnung über Wasser- und Bodenverbände in der im Bundesgesetzblatt Teil III, Gliederungsnummer 753-2-1, veröffentlichten bereinigten Fassung
+
+mit den dazu erlassenen Ausführungsvorschriften außer Kraft.
 
 (2) Rechtsbehelfsverfahren sowie Verfahren zur Gründung, Satzungsänderung, Umgestaltung oder Auflösung von Verbänden, die bei Inkrafttreten dieses Gesetzes anhängig sind, werden nach dem bisher geltenden Recht fortgeführt.
 
@@ -696,8 +814,7 @@ Schlußbestimmungen
 
 (3) Für Altverbände kann innerhalb von fünf Jahren nach Inkrafttreten dieses Gesetzes durch Landesrecht eine vereinfachte Möglichkeit der Auflösung, der Übertragung von Aufgaben und des Zusammenschlusses von Amts wegen zugelassen werden.
 
-### § 80 — Verbände auf besonderer gesetzlicher
-Grundlage
+### § 80 — Verbände auf besonderer gesetzlicher Grundlage
 
 Auf Verbände, die durch besonderes Gesetz errichtet worden sind oder errichtet werden, findet dieses Gesetz nur Anwendung, wenn dies durch Rechtsvorschriften ausdrücklich angeordnet oder zugelassen worden ist.
 

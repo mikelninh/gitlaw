@@ -44,6 +44,8 @@ Das Bundesministerium für Ernährung und Landwirtschaft ist Anlaufstelle im Sin
 
 2. Artikel 4 oder 5 der Verordnung (EG) Nr. 1830/2003
 
+gekennzeichnet sind oder, soweit sie in den Verkehr gebracht würden, zu kennzeichnen wären.
+
 (3) Es dürfen keine Lebensmittel und Lebensmittelzutaten verwendet werden, die in den Anwendungsbereich der Verordnung (EG) Nr. 1829/2003 fallen, aber nach Artikel 12 Abs. 2 der Verordnung (EG) Nr. 1829/2003 oder Artikel 4 Abs. 7 oder 8 oder Artikel 5 Abs. 4 der Verordnung (EG) Nr. 1830/2003 von den Kennzeichnungsvorschriften ausgenommen sind.
 
 (4) Im Falle eines Lebensmittels oder einer Lebensmittelzutat tierischer Herkunft darf dem Tier, von dem das Lebensmittel gewonnen worden ist, kein Futtermittel verabreicht worden sein, das nach
@@ -51,6 +53,8 @@ Das Bundesministerium für Ernährung und Landwirtschaft ist Anlaufstelle im Sin
 1. Artikel 24 und 25 der Verordnung (EG) Nr. 1829/2003 oder
 
 2. Artikel 4 oder 5 der Verordnung (EG) Nr. 1830/2003
+
+gekennzeichnet ist oder, soweit es in den Verkehr gebracht würde, zu kennzeichnen wäre. Für den Zeitraum vor Gewinnung des Lebensmittels, innerhalb dessen eine Verfütterung von genetisch veränderten Futtermitteln unzulässig ist, gelten für die in der Anlage genannten Tierarten die dort geregelten Anforderungen.
 
 (5) Zum Zubereiten, Bearbeiten, Verarbeiten oder Mischen eines Lebensmittels oder einer Lebensmittelzutat dürfen keine durch einen genetisch veränderten Organismus hergestellten Lebensmittel, Lebensmittelzutaten, Verarbeitungshilfsstoffe sowie Stoffe im Sinne des § 5 Abs. 2 der Lebensmittel-Kennzeichnungsverordnung in der Fassung der Bekanntmachung vom 15. Dezember 1999 (BGBl. I S. 2464), die zuletzt durch Artikel 1 der Verordnung vom 18. Dezember 2007 (BGBl. I S. 3011) geändert worden ist, verwendet worden sein. Satz 1 gilt nicht für Lebensmittel, Lebensmittelzutaten, Verarbeitungshilfsstoffe sowie Stoffe im Sinne des § 5 Abs. 2 der Lebensmittel-Kennzeichnungsverordnung, für die auf Grund einer Entscheidung oder eines Beschlusses der Europäischen Kommission nach Artikel 22 Abs. 2 Buchstabe g in Verbindung mit Artikel 37 Abs. 2 der Verordnung (EG) Nr. 834/2007 des Rates vom 28. Juni 2007 über die ökologische/biologische Produktion und die Kennzeichnung von ökologischen/biologischen Erzeugnissen und zur Aufhebung der Verordnung (EWG) Nr. 2092/91 (ABl. EU Nr. L 189 S. 1) eine Ausnahme zugelassen ist.
 
@@ -70,6 +74,8 @@ Derjenige, der Lebensmittel mit der Angabe nach § 3a Abs. 1 in den Verkehr brin
 
 3. im Fall des § 3a Abs. 3 Analyseberichte oder eine Dokumentation, aus der mit hinreichender Sicherheit hervorgeht, dass die Voraussetzung für die Kennzeichnung erfüllt ist.
 
+Die Kennzeichnung eines Lebensmittels mit einer Angabe im Sinne des § 3a Abs. 1 ist unzulässig, soweit die Nachweise nach Satz 1 nicht geführt werden können.
+
 ### § 4 — Überwachung
 
 (1) Soweit in diesem Gesetz nichts anderes bestimmt ist, obliegt die Überwachung der Einhaltung der
@@ -80,6 +86,8 @@ Derjenige, der Lebensmittel mit der Angabe nach § 3a Abs. 1 in den Verkehr brin
 
 3. Verordnung (EG) Nr. 1946/2003
 
+der nach Landesrecht zuständigen Behörde.
+
 (2) Die nach Landesrecht zuständige Behörde kann bis zum Erlass einer Entscheidung oder eines Beschlusses der Europäischen Gemeinschaften oder der Europäischen Union oder bis zum Erlass einer Anordnung der zuständigen Bundesbehörde nach § 1 Abs. 2 unter den Voraussetzungen des Artikels 34 der Verordnung (EG) Nr. 1829/2003 in Verbindung mit Artikel 54 der Verordnung (EG) Nr. 178/2002 vorläufige Schutzmaßnahmen im Sinne des Artikels 54 Abs. 1 Satz 1 der Verordnung (EG) Nr. 178/2002 treffen. Sie kann insbesondere das Inverkehrbringen eines genetisch veränderten Lebensmittels oder Futtermittels oder eines zur Verwendung als oder in Lebensmitteln oder Futtermitteln bestimmten genetisch veränderten Organismus vorläufig ganz oder teilweise untersagen.
 
 (3) Im Übrigen gelten § 38 Absatz 1 bis 5 und 7 bis 9, die §§ 38b, 39 Absatz 1 bis 4 und 7, § 40 sowie die §§ 42 bis 44 des Lebensmittel- und Futtermittelgesetzbuches entsprechend für die Überwachung von
@@ -89,6 +97,8 @@ Derjenige, der Lebensmittel mit der Angabe nach § 3a Abs. 1 in den Verkehr brin
 2. in Artikel 15 der Verordnung (EG) Nr. 1829/2003 genannten Futtermitteln und
 
 3. Lebensmitteln, die mit einer Angabe im Sinne des § 3a Absatz 1 in den Verkehr gebracht oder beworben werden.
+
+Für die Überwachung von anderen als den in den Nummern 1 bis 3 bezeichneten gentechnisch veränderten Organismen gelten die §§ 25, 26 und 28a des Gentechnikgesetzes entsprechend.
 
 ### § 5 — Mitwirkung von Zollstellen
 
@@ -101,6 +111,8 @@ Im Falle der Einfuhr, der Ausfuhr oder der Durchfuhr von Erzeugnissen, die in de
 1. das Inverkehrbringen von bestimmten Lebensmitteln oder Futtermitteln oder
 
 2. das Verbringen von bestimmten Lebensmitteln oder Futtermitteln in das Inland oder die Europäische Union, in eine Freizone, in ein Freilager oder in ein Zolllager
+
+auf Dauer oder vorübergehend zu verbieten oder zu beschränken sowie die hierfür erforderlichen Maßnahmen vorzuschreiben.
 
 (2) Rechtsverordnungen nach Absatz 1 können bei Gefahr im Verzuge oder, wenn ihr unverzügliches Inkrafttreten zur Durchführung von Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union erforderlich ist, ohne Zustimmung des Bundesrates erlassen werden. Rechtsverordnungen nach Satz 1 bedürfen nicht des Einvernehmens mit dem Bundesministerium für Wirtschaft und Energie. Die Rechtsverordnungen treten spätestens sechs Monate nach ihrem Inkrafttreten außer Kraft. Ihre Geltungsdauer kann nur mit Zustimmung des Bundesrates verlängert werden.
 
@@ -125,6 +137,8 @@ Im Falle der Einfuhr, der Ausfuhr oder der Durchfuhr von Erzeugnissen, die in de
 1. in Absatz 1 oder Absatz 2 Nr. 2 oder
 
 2. in Absatz 2 Nr. 1
+
+bezeichnete Handlung Leib oder Leben eines anderen, fremde Sachen von bedeutendem Wert oder Bestandteile des Naturhaushalts von erheblicher ökologischer Bedeutung gefährdet.
 
 (3a) Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer entgegen § 3a Abs. 1 Satz 1 ein Lebensmittel in den Verkehr bringt oder für ein Lebensmittel wirbt.
 
@@ -180,4 +194,15 @@ Im Falle der Einfuhr, der Ausfuhr oder der Durchfuhr von Erzeugnissen, die in de
 
 (7) Die Ordnungswidrigkeit kann in den Fällen der Absätze 1 und 6 Nr. 2 und 3 mit einer Geldbuße bis zu zwanzigtausend Euro, in den übrigen Fällen mit einer Geldbuße bis zu fünfzigtausend Euro geahndet werden.
 
-### Anlage — (zu § 3a Abs. 4 Satz 2)
+### Anlage — (zu § 3a Abs. 4 Satz 2) Zeitraum vor Gewinnung des Lebensmittels, innerhalb dessen eine Verfütterung von genetisch veränderten Futtermitteln unzulässig ist
+
+Fundstelle des Originaltextes: BGBl. I 2008, 506
+
+| lfd. Nr. | Tierart | Zeitraum |
+| --- | --- | --- |
+| 1 | bei Equiden und Rindern (einschließlich Bubalus und Bison-Arten) für die Fleischerzeugung | zwölf Monate und auf jeden Fall mindestens drei Viertel ihres Lebens |
+| 2 | bei kleinen Wiederkäuern | sechs Monate |
+| 3 | bei Schweinen | vier Monate |
+| 4 | bei milchproduzierenden Tieren | drei Monate |
+| 5 | bei Geflügel für die Fleischerzeugung, das eingestallt wurde, bevor es drei Tage alt war | zehn Wochen |
+| 6 | bei Geflügel für die Eierzeugung | sechs Wochen. |

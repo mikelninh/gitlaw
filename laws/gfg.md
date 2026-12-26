@@ -1,9 +1,9 @@
-# Gesetz über die Förderung des wissenschaftlichen Nachwuchses an den
-Hochschulen
+# Gesetz über die Förderung des wissenschaftlichen Nachwuchses an den Hochschulen
 
 **Abkürzung:** GFG
 **Ausfertigungsdatum:** 1971-09-02
-**Stand:** Das G ist nach Maßgabe d. Art. 29 G v. 22.12.1983 I 1532; 1984 I 261 mWv 1.1.1984 außer Kraft getreten, ausgenommen sind die Bestimmungen über die Rückzahlung von Darlehen
+**Stand:** zuletzt geändert durch Art. 57 V v. 25.11.2003 I 2304
+**Hinweis:** Das G ist nach Maßgabe d. Art. 29 G v. 22.12.1983 I 1532; 1984 I 261 mWv 1.1.1984 außer Kraft getreten, ausgenommen sind die Bestimmungen über die Rückzahlung von Darlehen; Neugefasst durch Bek. v. 22.1.1976 I 207;
 
 ---
 
@@ -59,6 +59,16 @@ Die Stipendien werden als Darlehen, Zuschläge für Sach- und Reisekosten werden
 
 (3) Das Darlehen ist in gleichbleibenden monatlichen Raten, mindestens jedoch mit 100 Deutschen Mark, innerhalb von 15 Jahren zurückzuzahlen. Die erste Rate ist drei Jahre nach dem Zeitpunkt zu leisten, zu dem die Gewährung des Stipendiums gemäß § 8 Abs. 3 geendet hat.
 
+(4) Zur Rückzahlung ist der Stipendiat nur soweit verpflichtet, wie in einem Kalendermonat sein Einkommen den Betrag von 640 DM übersteigt. Der in Satz 1 bezeichnete Betrag erhöht sich für
+
+| 1. | den Ehegatten um | 360 DM, |
+| --- | --- | --- |
+| 2. | jedes Kind des Stipendiaten, das zu Beginn des in Satz 1 bezeichneten Monats |  |
+| a) | das 15. Lebensjahr noch nicht vollendet hat, um | 240 DM, |
+| b) | das 15. Lebensjahr vollendet hat, um | 320 DM. |
+
+Die Beträge nach Satz 2 mindern sich um das Einkommen des Ehegatten und des Kindes. Hat auch der Ehegatte ein Stipendium nach diesem Gesetz zurückzuzahlen, so wird der Betrag nach Satz 2 Nr. 1 nicht, der Betrag nach Satz 2 Nr. 2 nur einmal berücksichtigt. Der Stipendiat hat das Vorliegen der Voraussetzungen nach Satz 1 bis 4 geltend und glaubhaft zu machen.
+
 (5) Die Beträge nach Absatz 4 Satz 1 und Satz 2 Nr. 1 werden um 50 vom Hundert erhöht, wenn und solange der Stipendiat Darlehen nach dem Bundesausbildungsförderungsgesetz oder den in § 59 Abs. 2 Nr. 2 und Abs. 3 des Bundesausbildungsförderungsgesetzes bezeichneten Vorschriften zu tilgen hat, Absatz 4 Satz 3 bis 5 gilt entsprechend.
 
 ### § 7b — Rückzahlungspflicht
@@ -83,7 +93,11 @@ Haben die Voraussetzungen für die Leistung der Graduiertenförderung an keinem 
 
 1. mit Ablauf des Bewilligungszeitraums,
 
-2. innerhalb des Bewilligungszeitraumsa)mit Ablauf des Monats der mündlichen Doktorprüfung oder des Abschlusses des weiteren Studiums, b)mit Ablauf des Monats, in dem der Stipendiat eine entgeltliche berufliche Tätigkeit aufnimmt. mit Ablauf des Monats der mündlichen Doktorprüfung oder des Abschlusses des weiteren Studiums, mit Ablauf des Monats, in dem der Stipendiat eine entgeltliche berufliche Tätigkeit aufnimmt.
+2. innerhalb des Bewilligungszeitraums
+
+a) mit Ablauf des Monats der mündlichen Doktorprüfung oder des Abschlusses des weiteren Studiums,
+
+b) mit Ablauf des Monats, in dem der Stipendiat eine entgeltliche berufliche Tätigkeit aufnimmt.
 
 ### § 9 — Nebentätigkeit
 
@@ -94,6 +108,8 @@ Haben die Voraussetzungen für die Leistung der Graduiertenförderung an keinem 
 1. wissenschaftliche Mitarbeit bei Forschungsaufgaben, die einen unmittelbaren Beitrag zu dem wissenschaftlichen Vorhaben des Stipendiaten darstellt, und
 
 2. wissenschaftliche Mitarbeit bei Lehraufgaben an einer Hochschule bis zu 10 Wochenstunden einschließlich von Zeiten zur Vor- und Nachbereitung.
+
+Der Stipendiat ist zur Übernahme einer dieser Tätigkeiten nicht verpflichtet.
 
 ### § 10 — Pfändungsschutz
 
@@ -149,7 +165,15 @@ Die Vergabe der Stipendien und die Verteilung der Förderungsmittel auf die Fach
 
 2. des Anteils der Förderung innerhalb der Regelförderungsdauer (§ 8 Abs. 1) und des Anteils der Förderung in besonderen Fällen (§ 8 Abs. 2) an den Ausgaben,
 
-3. der Summe der Ausgabena)für Grundstipendien, b)für Familienzuschläge, c)für die Förderung von Auslandsaufenthalten, d)für Sachkosten und Reisekosten im Inland, für Grundstipendien, für Familienzuschläge, für die Förderung von Auslandsaufenthalten, für Sachkosten und Reisekosten im Inland,
+3. der Summe der Ausgaben
+
+a) für Grundstipendien,
+
+b) für Familienzuschläge,
+
+c) für die Förderung von Auslandsaufenthalten,
+
+d) für Sachkosten und Reisekosten im Inland,
 
 4. die bei der Beendigung der Förderung erreichte Förderungsdauer sowie Zahl und Ergebnisse der Doktorprüfungen.
 

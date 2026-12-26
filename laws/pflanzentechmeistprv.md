@@ -21,11 +21,61 @@ Auf Grund des § 53 Absatz 3 in Verbindung mit Absatz 2 des Berufsbildungsgesetz
 
 (3) Durch die Erweiterung der beruflichen Handlungsfähigkeit soll der Pflanzentechnologiemeister oder die Pflanzentechnologiemeisterin in der Lage sein, die in den drei Bereichen (Satz 3 Nummer 1 bis 3) genannten Aufgaben in unterschiedlich strukturierten Unternehmen der Pflanzenzüchtung, des pflanzenbaulichen Untersuchungswesens, der Pflanzenkultur oder der Pflanzenuntersuchung wahrzunehmen. Der Pflanzentechnologiemeister oder die Pflanzentechnologiemeisterin soll dabei diese Unternehmen oder Teile von ihnen eigenverantwortlich führen und Leitungsaufgaben ausüben können sowie auf sich verändernde Anforderungen und Rahmenbedingungen reagieren können. Zur erweiterten beruflichen Handlungsfähigkeit gehören im Einzelnen folgende Bereiche und Aufgaben:
 
-1. Pflanzenkultur, Verfahrenstechnik, Untersuchungstechnik und Dienstleistung: a)Planen, Kalkulieren und Organisieren der Kultur von Pflanzen, ihrer Vermehrung, Untersuchung und züchterischen Bearbeitung sowie des Angebots von Dienstleistungen, des Personal- und Technikeinsatzes sowie der Qualitätssicherung, jeweils unter Beachtung der Betriebsverhältnisse und der Anforderungen des Marktes,b)Entwickeln und Umsetzen von betrieblichen Qualitäts- und Quantitätsvorgaben,c)Entscheiden über Art, Umfang, Zielsetzung und Zeitpunkt betrieblicher Maßnahmen und Abläufe,d)Kontrollieren und Bewerten der Maßnahmen und Arbeiten unter Beachtung der Anforderungen des Marktes, der Auftraggeber sowie der vor- und nachgelagerten Arbeitsschritte,e)Vermarkten von Produkten und Dienstleistungen,f)Vorbereiten und Durchführen der erforderlichen Maßnahmen des Arbeits- und Gesundheitsschutzes in Zusammenarbeit mit den mit der Arbeitssicherheit befassten Stellen; Planen, Kalkulieren und Organisieren der Kultur von Pflanzen, ihrer Vermehrung, Untersuchung und züchterischen Bearbeitung sowie des Angebots von Dienstleistungen, des Personal- und Technikeinsatzes sowie der Qualitätssicherung, jeweils unter Beachtung der Betriebsverhältnisse und der Anforderungen des Marktes, Entwickeln und Umsetzen von betrieblichen Qualitäts- und Quantitätsvorgaben, Entscheiden über Art, Umfang, Zielsetzung und Zeitpunkt betrieblicher Maßnahmen und Abläufe, Kontrollieren und Bewerten der Maßnahmen und Arbeiten unter Beachtung der Anforderungen des Marktes, der Auftraggeber sowie der vor- und nachgelagerten Arbeitsschritte, Vermarkten von Produkten und Dienstleistungen, Vorbereiten und Durchführen der erforderlichen Maßnahmen des Arbeits- und Gesundheitsschutzes in Zusammenarbeit mit den mit der Arbeitssicherheit befassten Stellen;
+1. Pflanzenkultur, Verfahrenstechnik, Untersuchungstechnik und Dienstleistung:
 
-2. Betriebs- und Unternehmensführung: a)Entwickeln von Konzepten und Maßnahmen für die Kultur, Vermehrung, Untersuchung und züchterische Bearbeitung von Pflanzen, für Dienstleistungen sowie für das Vermarkten von Produkten und Dienstleistungen, jeweils unter Beachtung der Betriebsverhältnisse und der Anforderungen des Marktes,b)Analysieren und Planen der betrieblichen Abläufe und der Betriebsorganisation nach wirtschaftlichen Gesichtspunkten unter Beachtung rechtlicher Erfordernisse sowie der Prinzipien der Nachhaltigkeit,c)kaufmännische Disposition beim Beschaffen von Betriebsmitteln und Dienstleistungen, beim Arbeits-, Material- und Maschineneinsatz sowie bei der Vermarktung von Produkten und Dienstleistungen,d)ökonomische Kontrolle der Betriebsteile und des Gesamtbetriebes,e)Planen, Kalkulieren und Beurteilen von Investitionen,f)Zusammenarbeiten mit Markt- und Kooperationspartnern,g)Nutzen der Möglichkeiten von Information, Beratung und Förderung; Entwickeln von Konzepten und Maßnahmen für die Kultur, Vermehrung, Untersuchung und züchterische Bearbeitung von Pflanzen, für Dienstleistungen sowie für das Vermarkten von Produkten und Dienstleistungen, jeweils unter Beachtung der Betriebsverhältnisse und der Anforderungen des Marktes, Analysieren und Planen der betrieblichen Abläufe und der Betriebsorganisation nach wirtschaftlichen Gesichtspunkten unter Beachtung rechtlicher Erfordernisse sowie der Prinzipien der Nachhaltigkeit, kaufmännische Disposition beim Beschaffen von Betriebsmitteln und Dienstleistungen, beim Arbeits-, Material- und Maschineneinsatz sowie bei der Vermarktung von Produkten und Dienstleistungen, ökonomische Kontrolle der Betriebsteile und des Gesamtbetriebes, Planen, Kalkulieren und Beurteilen von Investitionen, Zusammenarbeiten mit Markt- und Kooperationspartnern, Nutzen der Möglichkeiten von Information, Beratung und Förderung;
+a) Planen, Kalkulieren und Organisieren der Kultur von Pflanzen, ihrer Vermehrung, Untersuchung und züchterischen Bearbeitung sowie des Angebots von Dienstleistungen, des Personal- und Technikeinsatzes sowie der Qualitätssicherung, jeweils unter Beachtung der Betriebsverhältnisse und der Anforderungen des Marktes,
 
-3. Berufsausbildung und Mitarbeiterführung: a)Prüfen der betrieblichen und persönlichen Ausbildungsvoraussetzungen,b)Planen der Ausbildung unter inhaltlichen, methodischen und zeitlichen Aspekten entsprechend den Vorgaben der Ausbildungsordnung,c)Auswählen und Einstellen von Auszubildenden,d)Durchführen der Ausbildung unter Anwendung geeigneter Methoden bei der Vermittlung von Ausbildungsinhalten,e)Hinführen der Auszubildenden zu selbständigem Handeln,f)Vorbereiten auf Prüfungen,g)Informieren und Beraten über Fortbildungsmöglichkeiten,h)Auswählen und Einstellen von Mitarbeitern und Mitarbeiterinnen,i)Übertragen von Aufgaben auf Mitarbeiter und Mitarbeiterinnen entsprechend ihrer Leistungsfähigkeit, Qualifikation und Eignung,j)Anleiten und Kontrollieren von Mitarbeitern und Mitarbeiterinnen in Arbeitsprozessen,k)kooperatives Führen sowie Fördern und Motivieren von Mitarbeitern und Mitarbeiterinnen undl)Unterstützen der beruflichen Weiterbildung von Mitarbeitern und Mitarbeiterinnen. Prüfen der betrieblichen und persönlichen Ausbildungsvoraussetzungen, Planen der Ausbildung unter inhaltlichen, methodischen und zeitlichen Aspekten entsprechend den Vorgaben der Ausbildungsordnung, Auswählen und Einstellen von Auszubildenden, Durchführen der Ausbildung unter Anwendung geeigneter Methoden bei der Vermittlung von Ausbildungsinhalten, Hinführen der Auszubildenden zu selbständigem Handeln, Vorbereiten auf Prüfungen, Informieren und Beraten über Fortbildungsmöglichkeiten, Auswählen und Einstellen von Mitarbeitern und Mitarbeiterinnen, Übertragen von Aufgaben auf Mitarbeiter und Mitarbeiterinnen entsprechend ihrer Leistungsfähigkeit, Qualifikation und Eignung, Anleiten und Kontrollieren von Mitarbeitern und Mitarbeiterinnen in Arbeitsprozessen, kooperatives Führen sowie Fördern und Motivieren von Mitarbeitern und Mitarbeiterinnen und Unterstützen der beruflichen Weiterbildung von Mitarbeitern und Mitarbeiterinnen.
+b) Entwickeln und Umsetzen von betrieblichen Qualitäts- und Quantitätsvorgaben,
+
+c) Entscheiden über Art, Umfang, Zielsetzung und Zeitpunkt betrieblicher Maßnahmen und Abläufe,
+
+d) Kontrollieren und Bewerten der Maßnahmen und Arbeiten unter Beachtung der Anforderungen des Marktes, der Auftraggeber sowie der vor- und nachgelagerten Arbeitsschritte,
+
+e) Vermarkten von Produkten und Dienstleistungen,
+
+f) Vorbereiten und Durchführen der erforderlichen Maßnahmen des Arbeits- und Gesundheitsschutzes in Zusammenarbeit mit den mit der Arbeitssicherheit befassten Stellen;
+
+2. Betriebs- und Unternehmensführung:
+
+a) Entwickeln von Konzepten und Maßnahmen für die Kultur, Vermehrung, Untersuchung und züchterische Bearbeitung von Pflanzen, für Dienstleistungen sowie für das Vermarkten von Produkten und Dienstleistungen, jeweils unter Beachtung der Betriebsverhältnisse und der Anforderungen des Marktes,
+
+b) Analysieren und Planen der betrieblichen Abläufe und der Betriebsorganisation nach wirtschaftlichen Gesichtspunkten unter Beachtung rechtlicher Erfordernisse sowie der Prinzipien der Nachhaltigkeit,
+
+c) kaufmännische Disposition beim Beschaffen von Betriebsmitteln und Dienstleistungen, beim Arbeits-, Material- und Maschineneinsatz sowie bei der Vermarktung von Produkten und Dienstleistungen,
+
+d) ökonomische Kontrolle der Betriebsteile und des Gesamtbetriebes,
+
+e) Planen, Kalkulieren und Beurteilen von Investitionen,
+
+f) Zusammenarbeiten mit Markt- und Kooperationspartnern,
+
+g) Nutzen der Möglichkeiten von Information, Beratung und Förderung;
+
+3. Berufsausbildung und Mitarbeiterführung:
+
+a) Prüfen der betrieblichen und persönlichen Ausbildungsvoraussetzungen,
+
+b) Planen der Ausbildung unter inhaltlichen, methodischen und zeitlichen Aspekten entsprechend den Vorgaben der Ausbildungsordnung,
+
+c) Auswählen und Einstellen von Auszubildenden,
+
+d) Durchführen der Ausbildung unter Anwendung geeigneter Methoden bei der Vermittlung von Ausbildungsinhalten,
+
+e) Hinführen der Auszubildenden zu selbständigem Handeln,
+
+f) Vorbereiten auf Prüfungen,
+
+g) Informieren und Beraten über Fortbildungsmöglichkeiten,
+
+h) Auswählen und Einstellen von Mitarbeitern und Mitarbeiterinnen,
+
+i) Übertragen von Aufgaben auf Mitarbeiter und Mitarbeiterinnen entsprechend ihrer Leistungsfähigkeit, Qualifikation und Eignung,
+
+j) Anleiten und Kontrollieren von Mitarbeitern und Mitarbeiterinnen in Arbeitsprozessen,
+
+k) kooperatives Führen sowie Fördern und Motivieren von Mitarbeitern und Mitarbeiterinnen und
+
+l) Unterstützen der beruflichen Weiterbildung von Mitarbeitern und Mitarbeiterinnen.
 
 (4) Die erfolgreich abgelegte Prüfung führt zum anerkannten Fortbildungsabschluss Pflanzentechnologiemeister oder Pflanzentechnologiemeisterin.
 
@@ -322,6 +372,22 @@ Für die Befreiung von einzelnen Prüfungsteilen nach § 3 oder von Prüfungen n
 ### § 18 — Bewertungen in den Prüfungen
 
 (1) Die drei Prüfungsteile nach § 3 sind gesondert zu bewerten.
+
+(2) Für die Bewertung des Prüfungsteils „Pflanzenkultur, Verfahrenstechnik, Untersuchungstechnik und Dienstleistung“ ist eine Note aus der Bewertung des Arbeitsprojekts (§ 6) und der Bewertung der schriftlichen Prüfung (§ 7) nach folgender Formel zu bilden:
+
+[Abbildung: siehe amtliche Fassung] .
+
+(3) Für die Bewertung des Prüfungsteils „Betriebs- und Unternehmensführung“ ist eine Note aus der Bewertung des Arbeitsprojekts (§ 10) und der Bewertung der schriftlichen Prüfung (§ 11) nach folgender Formel zu bilden:
+
+[Abbildung: siehe amtliche Fassung] .
+
+(4) Im Prüfungsteil „Berufsausbildung und Mitarbeiterführung“ ist zunächst eine Note für die Bewertung des Abschnitts „Berufsausbildung“ aus der Bewertung des praktischen Teils (§ 14) und der Bewertung des schriftlichen Teils (§ 15) nach folgender Formel zu bilden:
+
+[Abbildung: siehe amtliche Fassung] .
+
+Anschließend ist für die Bewertung des Prüfungsteils „Berufsausbildung und Mitarbeiterführung“ eine Note aus der Bewertung der Leistung im Abschnitt „Berufsausbildung“ nach Satz 1 und der Bewertung der Fallstudie (§ 16) nach folgender Formel zu bilden:
+
+[Abbildung: siehe amtliche Fassung] .
 
 (5) Über die Gesamtleistung in der Prüfung ist eine Note zu bilden; sie wird als arithmetisches Mittel aus den Noten für die einzelnen Prüfungsteile errechnet. Im Falle der Befreiung von einzelnen Prüfungsbestandteilen nach § 17 entfällt diese Verpflichtung.
 

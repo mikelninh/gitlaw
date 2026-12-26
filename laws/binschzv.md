@@ -1,6 +1,4 @@
-# Binnenschiffsgüter-Berufszugangsverordnung (Artikel 1 der Verordnung über
-den Zugang zum Beruf des Unternehmers im innerstaatlichen und
-grenzüberschreitenden Binnenschiffsgüterverkehr)
+# Binnenschiffsgüter-Berufszugangsverordnung (Artikel 1 der Verordnung über den Zugang zum Beruf des Unternehmers im innerstaatlichen und grenzüberschreitenden Binnenschiffsgüterverkehr)
 
 **Abkürzung:** BinSchZV
 **Ausfertigungsdatum:** 1992-09-30
@@ -58,6 +56,8 @@ Eine Erlaubnis ist nicht erforderlich
 
 2. eine Abschlußprüfung in einem anerkannten Ausbildungsberuf oder eine Prüfung über durch berufliche Fortbildung oder durch berufliche Umschulung erworbene Kenntnisse vor der Industrie- und Handelskammer als zuständiger Stelle nach dem Berufsbildungsgesetz vom 14. August 1969 (BGBl. I S. 1112), zuletzt geändert durch Artikel 7 des Gesetzes vom 27. Juli 1992 (BGBl. I S. 1398), bestanden haben,
 
+wird die fachliche Eignung zur Führung eines Unternehmens des Binnenschiffsgüterverkehrs von der Erlaubnisbehörde zuerkannt, wenn in geeigneter Form nachgewiesen wird, daß die erforderlichen Kenntnisse auf den in der Anlage genannten Sachgebieten Gegenstand der Prüfung waren.
+
 (2) Auf Antrag wird diesen Personen eine Erlaubnisurkunde ausgestellt.
 
 ### § 7
@@ -111,3 +111,75 @@ Bei Unternehmern, die nachweislich bis zum Zeitpunkt des Inkrafttretens dieser V
 Ordnungswidrig im Sinne des § 7 Abs. 1 des Binnenschiffahrtsaufgabengesetzes handelt, wer vorsätzlich oder fahrlässig ohne Erlaubnis nach § 2 Abs. 1 eine dort genannte Tätigkeit gewerbsmäßig ausübt.
 
 ### Anlage — (zu § 4 Abs. 2, § 5 Abs. 2, § 6 Abs. 1 Nr. 2, § 9 Abs. 1 und § 10 Abs. 2)
+
+Erforderliche Kenntnisse
+
+Nachzuweisen sind Kenntnisse in folgenden Sachgebieten:
+
+A. von Unternehmern, die nur Beförderungen im innerstaatlichen Verkehr durchführen wollen
+
+1. Recht
+
+für die Ausübung des Berufs erforderlichen Kenntnisse im Zivil-, Handels-, Sozial- und Steuerrecht, insbesondere in Bezug auf
+
+- Verträge im allgemeinen
+
+- Beförderungsverträge, insbesondere die Haftung des Verkehrsunternehmers (Art und Grenzen)
+
+- Handelsgesellschaften
+
+- Geschäftsbücher
+
+- Arbeitsrecht, soziale Sicherheit
+
+- Steuerrecht
+
+2. Kaufmännische und finanzielle Betriebsführung
+
+- Zahlungsverkehr und Finanzierungsverfahren
+
+- Berechnung der Selbstkosten
+
+- Beförderungspreise und -bedingungen
+
+- kaufmännisches Rechnungswesen
+
+- Versicherungswesen
+
+- Ausstellung von Rechnungen
+
+- Verkehrshilfsgewerbe
+
+3. Zugang zum Markt
+
+- Vorschriften für den Zugang zum Beruf und dessen Ausübung
+
+- Befrachtungsregelungen
+
+- Beförderungs- und Begleitpapiere
+
+4. Technische Normen und technische Begriffe
+
+- technische Merkmale der Schiffe
+
+- Wahl des Schiffes
+
+- Eintragung
+
+- Liegezeit und Überliegezeit
+
+5. Sicherheit
+
+- Rechts- und Verwaltungsvorschriften für den Binnenschiffsverkehr
+
+- Unfallverhütung und Maßnahmen bei Unfällen
+
+B. von Unternehmern, die Beförderungen im grenzüberschreitenden Verkehr durchführen wollen
+
+1. die unter Buchstabe A genannten Sachgebiete
+
+2. Bestimmungen, die auf Grund einzelstaatlicher Rechtsvorschriften, gemeinschaftlicher Regeln und internationaler Übereinkommen und Abkommen für den Binnenschiffsverkehr zwischen den Mitgliedstaaten sowie zwischen der Gemeinschaft und Drittländern gelten, insbesondere auf den Gebieten der Befrachtung sowie der Beförderungspreise und -bedingungen
+
+3. Zollpraxis und -förmlichkeiten
+
+4. wichtigste verkehrspolizeiliche Vorschriften in den Mitgliedstaaten

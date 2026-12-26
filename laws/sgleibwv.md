@@ -178,6 +178,8 @@ Der Wahlvorstand gibt unverzüglich nach Ablauf der Bewerbungsfrist (§ 11 Abs. 
 
 5. ein Merkblatt über die Art und Weise der Briefwahl.
 
+Der Wahlvorstand vermerkt die Aushändigung oder Übersendung der Unterlagen in der Wählerinnenliste. Die Stimmzettel und die Wahlumschläge müssen den Anforderungen des § 15 Abs. 2 Satz 3 und 4 jeweils entsprechen.
+
 (2) Bei einer von der Dienststelle angeordneten Briefwahl (§ 14 Abs. 2) werden die in Absatz 1 bezeichneten Unterlagen mit einem entsprechenden Vermerk in der Wählerinnenliste vom Wahlvorstand unaufgefordert spätestens zwei Wochen vor dem Wahltag den Wahlberechtigten ausgehändigt.
 
 (3) Die Wählerin gibt ihre Stimme in der Weise ab, dass sie
@@ -187,6 +189,8 @@ Der Wahlvorstand gibt unverzüglich nach Ablauf der Bewerbungsfrist (§ 11 Abs. 
 2. die vorgedruckte Erklärung (Absatz 1 Satz 1 Nr. 3) unter Angabe des Ortes und des Datums unterschreibt und
 
 3. die Wahlumschläge und die unterschriebene Erklärung in dem Freiumschlag verschließt und diesen so rechtzeitig an den Wahlvorstand absendet oder übergibt, dass er vor Ablauf der Frist (§ 10 Abs. 1 Satz 2 Nr. 11) vorliegt.
+
+Die Wählerin kann unter den Voraussetzungen des § 16 Abs. 4 die in den Nummern 1 bis 3 bezeichneten Tätigkeiten durch eine Person ihres Vertrauens verrichten lassen.
 
 (4) Wählerinnen, die am Wahltag im Ausland eingesetzt werden, sind die in Absatz 1 bezeichneten Unterlagen mit einem entsprechenden Vermerk in der Wählerinnenliste vom Wahlvorstand unaufgefordert so rechtzeitig zu übersenden, dass die Wahlunterlagen den Wahlberechtigten vor Ort spätestens vier Wochen vor dem Wahltag ausgehändigt werden können. Die Stelle, bei der Freiumschläge zur dienstlichen Beförderung nach Deutschland abgegeben werden können, ist gemeinsam mit dem Wahlausschreiben, spätestens vier Wochen vor dem Wahltag, vor Ort bekannt zu geben.
 

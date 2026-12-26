@@ -50,6 +50,8 @@ Die Wahl soll mindestens zwei Wochen vor Ablauf des Geschäftsjahres stattfinden
 
 6. den Hinweis auf das Einspruchsrecht nach Absatz 3.
 
+Bestehen Zweigstellen oder auswärtige Spruchkörper, so sind die Wahlbekanntmachungen auch dort auszuhängen.
+
 (2) Auf den Wahlbekanntmachungen ist der erste Tag des Aushangs zu vermerken.
 
 (3) Jedes wahlberechtigte Mitglied des Gerichts kann gegen die Richtigkeit der Wahlverzeichnisse binnen einer Woche seit ihrer Bekanntmachung oder der Bekanntmachung einer Änderung schriftlich bei dem Wahlvorstand Einspruch einlegen. Der Wahlvorstand hat über den Einspruch unverzüglich zu entscheiden und bei begründetem Einspruch die Wahlverzeichnisse zu berichtigen. Die Entscheidung des Wahlvorstandes ist dem Mitglied des Gerichts, das den Einspruch eingelegt hat, schriftlich mitzuteilen. Sie muß ihm spätestens am Tage vor der Wahl zugehen.
@@ -83,6 +85,8 @@ Die Wahl soll mindestens zwei Wochen vor Ablauf des Geschäftsjahres stattfinden
 1. einem auswärtigen Spruchkörper oder einer Zweigstelle des Gerichts angehören oder für nicht mehr als drei Monate an ein anderes Gericht abgeordnet sind,
 
 2. aus sonstigen Gründen an einer Stimmabgabe nach § 5 Abs. 3 verhindert sind und dies dem Wahlvorstand rechtzeitig anzeigen,
+
+leitet der Wahlvorstand einen Stimmzettel und einen Wahlumschlag sowie einen größeren Freiumschlag zu, der die Anschrift des Wahlvorstandes und als Absender die Anschrift des wahlberechtigten Mitglieds des Gerichts sowie den Vermerk "Schriftliche Stimmabgabe zur Wahl des Präsidiums" trägt. Er übersendet außerdem eine vorgedruckte, vom Wähler abzugebende Erklärung, in der dieser dem Wahlvorstand gegenüber versichert, daß er den Stimmzettel persönlich gekennzeichnet hat. Die Absendung ist in der Wählerliste zu vermerken.
 
 (2) In einem besonderen Schreiben ist zugleich anzugeben, bis zu welchem Zeitpunkt spätestens der Stimmzettel bei dem Wahlvorstand eingegangen sein muß.
 

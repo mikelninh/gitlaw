@@ -62,6 +62,8 @@ Im Geschäftsbereich des Bundesministeriums für Ernährung und Landwirtschaft (
 
 14. Produktsicherheitsgesetzes, soweit sein Anwendungsbereich sich auf Produkte erstreckt, die von den in den Nummern 1 bis 13 genannten Gesetzen erfasst werden,
 
+sowie zur Durchführung von im Anwendungsbereich dieser Gesetze unmittelbar geltenden Rechtsakten der Europäischen Gemeinschaft, der Europäischen Union oder der Europäischen Atomgemeinschaft erforderliche allgemeine Verwaltungsvorschriften können vom Bundesamt im Rahmen seiner Aufgaben und Tätigkeiten im Benehmen mit dem nach Absatz 5 jeweils fachlich zuständigen Ausschuss vorbereitet werden.
+
 (3) Zur Vorbereitung allgemeiner Verwaltungsvorschriften nach Absatz 2 werden beim Bundesamt folgende Ausschüsse eingerichtet:
 
 1. Ausschuss Verbraucherschutz und Lebensmittelsicherheit; dieser Ausschuss hat die Aufgabe, gesetzesübergreifende, grundsätzliche und andere als die Überwachung betreffende Fragen im Bereich des Verbraucherschutzes und der Lebensmittelsicherheit zu behandeln,
@@ -69,6 +71,14 @@ Im Geschäftsbereich des Bundesministeriums für Ernährung und Landwirtschaft (
 1a. Ausschuss für tierische Nebenprodukte; dieser Ausschuss hat die Aufgabe, gesetzesübergreifende grundsätzliche und andere als die Überwachung betreffende Fragen im Bereich der tierischen Nebenprodukte und Folgeprodukte zu behandeln,
 
 2. Ausschuss Überwachung; dieser Ausschuss hat die Aufgabe, gesetzesübergreifende, grundsätzliche Überwachungsfragen im Bereich des gesundheitlichen Verbraucherschutzes und der Lebensmittelsicherheit sowie im Bereich der tierischen Nebenprodukte und Folgeprodukte zu behandeln.
+
+Jedem der in Satz 1 genannten Ausschüsse gehören an:
+
+1. bis zu zwei Vertreterinnen oder Vertreter aus jedem Land,
+
+2. zwei Vertreterinnen oder Vertreter des Bundesamtes und
+
+3. eine Vertreterin oder ein Vertreter des Bundesinstitutes für Risikobewertung.
 
 (4) Die Ausschüsse beraten unter dem Vorsitz einer Vertreterin oder eines Vertreters des Bundesamtes. Sie tagen nach Bedarf; auf Verlangen eines Landes ist
 
@@ -97,6 +107,8 @@ In Rechtsverordnungen auf Grund des Lebensmittel- und Futtermittelgesetzbuches, 
 1. Entscheidungen der Europäischen Gemeinschaft oder Entscheidungen oder Beschlüsse der Europäischen Union zur Durchführung von Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union im Anwendungsbereich der genannten Gesetze im Bundesanzeiger bekannt zu machen,
 
 2. sonstige Bekanntmachungen zur Durchführung der genannten Gesetze und der auf Grund dieser Gesetze erlassenen Rechtsverordnungen im Bundesanzeiger zu veröffentlichen.
+
+In den in Satz 1 bezeichneten Rechtsverordnungen kann die Zuständigkeit des Bundesministeriums ganz oder teilweise auf das Bundesamt übertragen werden.
 
 ### § 5 — Aufsicht im besonderen Fall
 

@@ -2,7 +2,8 @@
 
 **Abkürzung:** EssigV
 **Ausfertigungsdatum:** 1972-04-25
-**Stand:** Neugefasst durch Bek. v. 26.01.2023 I Nr. 31;
+**Stand:** geändert durch Art. 3 V v. 16.10.2024 I Nr. 315
+**Hinweis:** Neugefasst durch Bek. v. 26.01.2023 I Nr. 31;
 
 ---
 

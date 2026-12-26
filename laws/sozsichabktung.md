@@ -1,7 +1,4 @@
-# Gesetz zu dem Abkommen vom 16. April 1984 zwischen der Bundesrepublik
-Deutschland und der Tunesischen Republik über Soziale Sicherheit, dem
-Zusatzprotokoll zu diesem Abkommen und der Vereinbarung zur Durchführung des
-Abkommens
+# Gesetz zu dem Abkommen vom 16. April 1984 zwischen der Bundesrepublik Deutschland und der Tunesischen Republik über Soziale Sicherheit, dem Zusatzprotokoll zu diesem Abkommen und der Vereinbarung zur Durchführung des Abkommens
 
 **Abkürzung:** SozSichAbkTUNG
 **Ausfertigungsdatum:** 1986-04-10

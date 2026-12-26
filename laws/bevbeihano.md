@@ -13,6 +13,8 @@ Nach
 
 – § 56 Absatz 2 der Bundesbeihilfeverordnung vom 13. Februar 2009 (BGBl. I S. 326)
 
+ordnet der Präsident des Bundeseisenbahnvermögens an:
+
 ### § 1 — Beihilfebearbeitung und Führung der Beihilfeakte
 
 Die Zuständigkeit für die Beihilfebearbeitung und die Führung der Beihilfeakte nach der Bundesbeihilfeverordnung wird der Krankenversorgung der Bundesbahnbeamten übertragen, soweit es sich um eine Beamtin oder einen Beamten des Bundeseisenbahnvermögens handelt.

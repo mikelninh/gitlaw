@@ -1,5 +1,4 @@
-# Verordnung zur Übertragung von Befugnissen zum Erlassen von
-Rechtsverordnungen im Bereich der Binnenschifffahrt
+# Verordnung zur Übertragung von Befugnissen zum Erlassen von Rechtsverordnungen im Bereich der Binnenschifffahrt
 
 **Abkürzung:** BinSchÜbertragungsV
 **Ausfertigungsdatum:** 2002-12-18

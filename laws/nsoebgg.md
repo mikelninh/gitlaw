@@ -1,5 +1,4 @@
-# Gesetz über Entschädigungen für Opfer des Nationalsozialismus im
-Beitrittsgebiet
+# Gesetz über Entschädigungen für Opfer des Nationalsozialismus im Beitrittsgebiet
 
 **Abkürzung:** NSOEBGG
 **Ausfertigungsdatum:** 1992-04-22

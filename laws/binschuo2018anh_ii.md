@@ -1,4 +1,4 @@
-# Nationale Sonderbestimmungen
+# Nationale Sonderbestimmungen (Anhang II der Binnenschiffsuntersuchungsordnung BGBl I 2018, 1398)
 
 **Abkürzung:** BinSchUO2018Anh II
 **Ausfertigungsdatum:** 2018-09-21
@@ -64,6 +64,8 @@ In diesem Anhang gelten als:
 
 22. „Fährdeck" das durchlaufende Deck der Fähren, auf dem die beförderten Fahrzeuge oder die sonstige Ladung aufgestellt sowie Fahrgäste versammelt werden.
 
+Für die Anwendung des ES-TRIN tritt das Fährzeugnis an die Stelle des Schiffsattestes, des Unionszeugnisses oder des Binnenschiffszeugnisses.
+
 ### § 1.03 — Fährzeugnis
 
 1. Die Ergebnisse aus den Stabilitäts- und Festigkeitsberechnungen sind im Fährzeugnis einzutragen und an Bord der Fähre an auffallender Stelle deutlich sichtbar anzubringen.
@@ -88,17 +90,55 @@ Für Fähren sind der ES-TRIN sowie die Anhänge III bis VII mit den sich aus de
 
 2. Kapitel 15 ES-TRIN gilt, wenn die ständige Anwesenheit von Besatzungsmitgliedern auch außerhalb der Arbeitsstunden erforderlich ist.
 
-3. Kapitel 19 ES-TRIN gilt mit folgenden Abweichungen: a)Artikel 19.01 Nummer 3 ES-TRIN gilt nicht.b)Befinden sich die Verkehrsflächen, die für die Nutzung durch Personen mit eingeschränkter Mobilität vorgesehen sind, auf dem freien Fährdeck und ist dieses über ausreichend breite Landeklappen zugänglich, so müssen nur die für Personen mit eingeschränkter Mobilität vorgesehenen Plätze den Anforderungen des Artikels 19.01 Nummer 4 ES-TRIN entsprechen.c)Landeklappen sind als Sammelflächen nach Artikel 19.06 Nummer 8 ES-TRIN geeignet, wenn die Festigkeit und die Stabilität nachgewiesen und die Landeklappen durch feste Absperrvorrichtungen nach § 2.08 Nummer 1 ES-TRIN gesichert sind.d)Landstege nach Artikel 19.06 Nummer 12 Buchstabe e ES-TRIN können durch mindestens zwei gegenüberliegende Landeklappen ersetzt werden, wenn diese geeignet sind, die Aufgabe der Landstege zu erfüllen; bei Personenfähren genügt eine Landeklappe.e)Toiletten nach Artikel 19.06 Nummer 17 ES-TRIN sind nur erforderlich, wenn beim Übersetzverkehr von einem Ufer zum anderen die Fahrtdauer zehn Minuten übersteigt. Soweit keine Toiletten erforderlich sind, sind Einrichtungen zum Sammeln und Entsorgen häuslicher Abwässer nach Artikel 19.14 ES-TRIN nicht erforderlich.f)Ein zweites unabhängiges Antriebssystem nach Artikel 19.07 ES-TRIN ist für seil- und kettengebundene Fähren nicht erforderlich.g)Abweichend von Artikel 19.10 Nummer 7 ES-TRIN können Lichtmaschinen als Notstromquelle genutzt werden, wenn folgende Bedingungen erfüllt sind: aa)es sind mindestens drei voneinander unabhängige Hauptmaschinenräume mit jeweils einer Antriebsmaschine und einer entsprechenden Lichtmaschine vorhanden,bb)jede dieser Lichtmaschinen kann im Bedarfsfall die Funktion des Notstromaggregats übernehmen undcc)die Hauptmaschinenräume können nicht gleichzeitig geflutet werden. Artikel 19.01 Nummer 3 ES-TRIN gilt nicht. Befinden sich die Verkehrsflächen, die für die Nutzung durch Personen mit eingeschränkter Mobilität vorgesehen sind, auf dem freien Fährdeck und ist dieses über ausreichend breite Landeklappen zugänglich, so müssen nur die für Personen mit eingeschränkter Mobilität vorgesehenen Plätze den Anforderungen des Artikels 19.01 Nummer 4 ES-TRIN entsprechen. Landeklappen sind als Sammelflächen nach Artikel 19.06 Nummer 8 ES-TRIN geeignet, wenn die Festigkeit und die Stabilität nachgewiesen und die Landeklappen durch feste Absperrvorrichtungen nach § 2.08 Nummer 1 ES-TRIN gesichert sind. Landstege nach Artikel 19.06 Nummer 12 Buchstabe e ES-TRIN können durch mindestens zwei gegenüberliegende Landeklappen ersetzt werden, wenn diese geeignet sind, die Aufgabe der Landstege zu erfüllen; bei Personenfähren genügt eine Landeklappe. Toiletten nach Artikel 19.06 Nummer 17 ES-TRIN sind nur erforderlich, wenn beim Übersetzverkehr von einem Ufer zum anderen die Fahrtdauer zehn Minuten übersteigt. Soweit keine Toiletten erforderlich sind, sind Einrichtungen zum Sammeln und Entsorgen häuslicher Abwässer nach Artikel 19.14 ES-TRIN nicht erforderlich. Ein zweites unabhängiges Antriebssystem nach Artikel 19.07 ES-TRIN ist für seil- und kettengebundene Fähren nicht erforderlich. Abweichend von Artikel 19.10 Nummer 7 ES-TRIN können Lichtmaschinen als Notstromquelle genutzt werden, wenn folgende Bedingungen erfüllt sind: aa)es sind mindestens drei voneinander unabhängige Hauptmaschinenräume mit jeweils einer Antriebsmaschine und einer entsprechenden Lichtmaschine vorhanden,bb)jede dieser Lichtmaschinen kann im Bedarfsfall die Funktion des Notstromaggregats übernehmen undcc)die Hauptmaschinenräume können nicht gleichzeitig geflutet werden. es sind mindestens drei voneinander unabhängige Hauptmaschinenräume mit jeweils einer Antriebsmaschine und einer entsprechenden Lichtmaschine vorhanden, jede dieser Lichtmaschinen kann im Bedarfsfall die Funktion des Notstromaggregats übernehmen und die Hauptmaschinenräume können nicht gleichzeitig geflutet werden.
+3. Kapitel 19 ES-TRIN gilt mit folgenden Abweichungen:
 
-4. Anhang III gilt mit folgenden Abweichungen: a)§ 6.05 gilt nicht für Fähren auf Wasserstraßen der Zone 2-Binnen,b)die Kapitel 3 und 4 sowie § 6.05 gelten nicht für Fähren auf Wasserstraßen der Zone 2-See,c)die §§ 10.02 bis 10.04 gelten nicht für Fähren auf Wasserstraßen der Zone 1. § 6.05 gilt nicht für Fähren auf Wasserstraßen der Zone 2-Binnen, die Kapitel 3 und 4 sowie § 6.05 gelten nicht für Fähren auf Wasserstraßen der Zone 2-See, die §§ 10.02 bis 10.04 gelten nicht für Fähren auf Wasserstraßen der Zone 1.
+a) Artikel 19.01 Nummer 3 ES-TRIN gilt nicht.
+
+b) Befinden sich die Verkehrsflächen, die für die Nutzung durch Personen mit eingeschränkter Mobilität vorgesehen sind, auf dem freien Fährdeck und ist dieses über ausreichend breite Landeklappen zugänglich, so müssen nur die für Personen mit eingeschränkter Mobilität vorgesehenen Plätze den Anforderungen des Artikels 19.01 Nummer 4 ES-TRIN entsprechen.
+
+c) Landeklappen sind als Sammelflächen nach Artikel 19.06 Nummer 8 ES-TRIN geeignet, wenn die Festigkeit und die Stabilität nachgewiesen und die Landeklappen durch feste Absperrvorrichtungen nach § 2.08 Nummer 1 ES-TRIN gesichert sind.
+
+d) Landstege nach Artikel 19.06 Nummer 12 Buchstabe e ES-TRIN können durch mindestens zwei gegenüberliegende Landeklappen ersetzt werden, wenn diese geeignet sind, die Aufgabe der Landstege zu erfüllen; bei Personenfähren genügt eine Landeklappe.
+
+e) Toiletten nach Artikel 19.06 Nummer 17 ES-TRIN sind nur erforderlich, wenn beim Übersetzverkehr von einem Ufer zum anderen die Fahrtdauer zehn Minuten übersteigt. Soweit keine Toiletten erforderlich sind, sind Einrichtungen zum Sammeln und Entsorgen häuslicher Abwässer nach Artikel 19.14 ES-TRIN nicht erforderlich.
+
+f) Ein zweites unabhängiges Antriebssystem nach Artikel 19.07 ES-TRIN ist für seil- und kettengebundene Fähren nicht erforderlich.
+
+g) Abweichend von Artikel 19.10 Nummer 7 ES-TRIN können Lichtmaschinen als Notstromquelle genutzt werden, wenn folgende Bedingungen erfüllt sind:
+
+aa) es sind mindestens drei voneinander unabhängige Hauptmaschinenräume mit jeweils einer Antriebsmaschine und einer entsprechenden Lichtmaschine vorhanden,
+
+bb) jede dieser Lichtmaschinen kann im Bedarfsfall die Funktion des Notstromaggregats übernehmen und
+
+cc) die Hauptmaschinenräume können nicht gleichzeitig geflutet werden.
+
+4. Anhang III gilt mit folgenden Abweichungen:
+
+a) § 6.05 gilt nicht für Fähren auf Wasserstraßen der Zone 2-Binnen,
+
+b) die Kapitel 3 und 4 sowie § 6.05 gelten nicht für Fähren auf Wasserstraßen der Zone 2-See,
+
+c) die §§ 10.02 bis 10.04 gelten nicht für Fähren auf Wasserstraßen der Zone 1.
 
 5. Auf Wasserstraßen der Zone 4 sind die §§ 3.02 und 3.03 des Anhangs IV nicht anzuwenden.
 
 6. Auf Wasserstraßen der Zone 1 und Zone 2-See sind seil- und kettengebundene Fähren nicht zugelassen.
 
-7. Auf Fähren, die für die Beförderung von weniger als 100 Fahrgästen zugelassen sind und deren LWL 25 m nicht überschreitet, ist abweichend von dem ES-TRIN a)eine motorisch angetriebene Lenzpumpe nach Artikel 19.08 Nummer 5 ES-TRIN,b)eine tragbare Feuerlöschpumpe nach Artikel 19.12 Nummer 2 ES-TRIN undc)ein Hydrant am Steuerhaus nach Artikel 19.12 Nummer 3 Buchstabe a ES-TRIN ausreichend. eine motorisch angetriebene Lenzpumpe nach Artikel 19.08 Nummer 5 ES-TRIN, eine tragbare Feuerlöschpumpe nach Artikel 19.12 Nummer 2 ES-TRIN und ein Hydrant am Steuerhaus nach Artikel 19.12 Nummer 3 Buchstabe a ES-TRIN ausreichend.
+7. Auf Fähren, die für die Beförderung von weniger als 100 Fahrgästen zugelassen sind und deren LWL 25 m nicht überschreitet, ist abweichend von dem ES-TRIN
 
-8. Auf Personenfähren, die für die Beförderung von bis zu zwölf Fahrgästen zugelassen sind und deren Länge 15 m nicht überschreitet, gelten folgende Bestimmungen nicht: a)Artikel 19.08 Nummer 4 bis 6 sowie Nummer 9 und 10 ES-TRIN,b)Artikel 19.09 Nummer 1 Satz 1 und Nummer 11 ES-TRIN,c)Artikel 19.12 Nummer 1 bis 8 ES-TRIN. Artikel 19.08 Nummer 4 bis 6 sowie Nummer 9 und 10 ES-TRIN, Artikel 19.09 Nummer 1 Satz 1 und Nummer 11 ES-TRIN, Artikel 19.12 Nummer 1 bis 8 ES-TRIN.
+a) eine motorisch angetriebene Lenzpumpe nach Artikel 19.08 Nummer 5 ES-TRIN,
+
+b) eine tragbare Feuerlöschpumpe nach Artikel 19.12 Nummer 2 ES-TRIN und
+
+c) ein Hydrant am Steuerhaus nach Artikel 19.12 Nummer 3 Buchstabe a ES-TRIN ausreichend.
+
+8. Auf Personenfähren, die für die Beförderung von bis zu zwölf Fahrgästen zugelassen sind und deren Länge 15 m nicht überschreitet, gelten folgende Bestimmungen nicht:
+
+a) Artikel 19.08 Nummer 4 bis 6 sowie Nummer 9 und 10 ES-TRIN,
+
+b) Artikel 19.09 Nummer 1 Satz 1 und Nummer 11 ES-TRIN,
+
+c) Artikel 19.12 Nummer 1 bis 8 ES-TRIN.
 
 ### § 2.02 — Fährkörper
 
@@ -112,17 +152,152 @@ Für Fähren sind der ES-TRIN sowie die Anhänge III bis VII mit den sich aus de
 
 2. Können beim Krängungsversuch nur ungenügende Krängungswinkel erzielt werden oder führt die Durchführung des Krängungsversuchs zu unzumutbaren Schwierigkeiten, so kann Artikel 22.06 Nummer 2 ES-TRIN angewendet werden.
 
-3. In der Berechnung für Personen, Landfahrzeuge und Großvieh sind mindestens folgende Last- und Maßannahmen zu verwenden: NutzlastLast- annahmenAbmessungen L ∙ B ∙ Hmittlere Höhe der Ladung über Deckmittlere Höhe des Massen- schwer- punktes über Deckmittlere Höhe des Schwerpunktes der Windangriffsfläche der Ladung über Deck[t][m][m][m][m]Personen0,075–1,81,00,85Lastkraftwagen mit Ladung3212 · 2,55 · 44,01,62,00Sattelzug mit Ladung4415,5 · 2,55 · 44,01,62,00Personenkraftwagen ohne Personen1,74,2 · 1,9 · 1,71,70,80,75Großvieh0,752,5 · 1 · 1,71,71,01,00 Die mittlere Höhe des Gewichtsschwerpunktes der Ladung und des Schwerpunktes der Windangriffsfläche der Ladung ist auf den tiefsten Punkt des Fährdecks auf halber Länge der Fähre zu beziehen und bei nicht durchgehenden, höher gelegenen Decks auf die halbe Länge des betreffenden Decks zu beziehen. Der seitliche Abstand von Fahrzeugen ist so zu planen, dass die Fahrzeuge im Notfall verlassen werden können.
+3. In der Berechnung für Personen, Landfahrzeuge und Großvieh sind mindestens folgende Last- und Maßannahmen zu verwenden:
 
-4. Die Berechnung der Intaktstabilität muss abweichend von Artikel 19.03 Nummer 2 ES-TRIN mindestens folgende Ladefälle erfassen: a)Fähre ausschließlich mit Personen beladen, aa)maximale Anzahl der Personen in möglichst ungünstigen Aufstellungen, die wie folgt festzulegen sind:Für die Berechnung der ungünstigsten Lage der Schwerpunkte bezüglich der Krängung werden die maximal seitlichen Positionen der Personenansammlung SBb und SStb ermittelt.Für die Berechnung der ungünstigsten Lage der Schwerpunkte bezüglich des Trimms werden die maximal möglichen Positionen der Personenansammlung Sa und Sv in Längsrichtung ermittelt.Für die Berechnung der ungünstigsten Lage der Schwerpunkte bezüglich Krängung und Trimm werden die vier Koordinaten mit SL und SQ bestimmt und wie folgt berechnet:Mit: Sv= Schwerpunkt der Personenansammlung mit minimaler Distanz zum Bug,Sa= Schwerpunkt der Personenansammlung mit minimaler Distanz zum Heck,SBb= Schwerpunkt der Personenansammlung maximal nach Backbord verschoben,SStb= Schwerpunkt der Personenansammlung maximal nach Steuerbord verschoben,SL= Schwerpunkt in Längsrichtung,SQ= Schwerpunkt in Querschiffsrichtung.Von den beiden Schwerpunktlagen Sv oder Sa ist die Position mit dem größeren Abstand zum Auftriebsschwerpunkt für die Berechnung der Intaktstabilität zu nutzen.Von den beiden Schwerpunktlagen SBb oder SStb ist die Position mit dem größeren Abstand zum Auftriebsschwerpunkt für die Berechnung der Intaktstabilität zu nutzen.Von den vier Schwerpunktlagen, die mit den Formeln für SL und SQ bestimmt werden, ist die Position mit dem größten Abstand zum Auftriebsschwerpunkt für die Berechnung der Intaktstabilität zu nutzen.Abbildung 1: Skizze zur maximalen Anzahl der Personen in möglichst ungünstigsten Aufstellungenbb)alle Tanks zu 50 % gefüllt,b)Fähre einseitig jeweils nach Steuer- und nach Backbord beladen, aa)mit Landfahrzeugen in möglichst ungünstigen Aufstellungen, entsprechend zu Buchstabe a ermittelt, bis zur Fährmitte, wobei der noch zur Verfügung stehende Platz der belasteten Seite mit kleineren Landfahrzeugen und mit Personen aufzufüllen ist,bb)alle Tanks zu 50 % gefüllt,c)Fähre ausschließlich mit Landfahrzeugen beladen, aa)Landfahrzeuge „in möglichst ungünstigsten Aufstellungen“, entsprechend zu Buchstabe a ermittelt,bb)alle Tanks zu 50 % gefüllt,d)Fähre mit dem schwersten Landfahrzeug beladen, aa)schwerstes Landfahrzeug nach § 1.02 Nummer 17 in mittiger Aufstellung auf dem Fährdeck,bb)alle Tanks zu 50 % gefüllt,e)Fähre bis an die Grenze der Tragfähigkeit beladen, aa)maximale Anzahl der Personen,bb)maximale Anzahl der Landfahrzeuge,cc)Treibstoff- und Frischwassertanks zu 98 % gefüllt,dd)Abwassertank zu 10 % gefüllt,f)Fähre leer, aa)ohne Personen und ohne Landfahrzeuge,bb)Treibstoff- und Frischwassertanks zu 10 % gefüllt,cc)Vorratsräume und Abwassertanks leer.Im Fall der Nummer 4 Buchstabe b und c ist die Annahme einer Verschiebung der Landfahrzeuge höchstens bis zum Schrammbord ausreichend. Für die Erfüllung der Intaktstabilität nach Nummer 1 müssen die Ladefälle nach Nummer 4 Buchstabe a bis f nachgewiesen sein. Bei den vorgenannten Ladefällen ist bei Wagenfähren a)das Fährdeck rutschhemmend auszuführen undb)im Lateralplan nach Artikel 19.03 Nummer 5 ES-TRIN die Beladung mit zum Beispiel Lastkraftwagen oder Personenkraftwagen zu berücksichtigen.Die Generaldirektion Wasserstraßen und Schifffahrt kann Nachweise für weitere Ladefälle verlangen. Fähre ausschließlich mit Personen beladen, aa)maximale Anzahl der Personen in möglichst ungünstigen Aufstellungen, die wie folgt festzulegen sind:Für die Berechnung der ungünstigsten Lage der Schwerpunkte bezüglich der Krängung werden die maximal seitlichen Positionen der Personenansammlung SBb und SStb ermittelt.Für die Berechnung der ungünstigsten Lage der Schwerpunkte bezüglich des Trimms werden die maximal möglichen Positionen der Personenansammlung Sa und Sv in Längsrichtung ermittelt.Für die Berechnung der ungünstigsten Lage der Schwerpunkte bezüglich Krängung und Trimm werden die vier Koordinaten mit SL und SQ bestimmt und wie folgt berechnet:Mit: Sv= Schwerpunkt der Personenansammlung mit minimaler Distanz zum Bug,Sa= Schwerpunkt der Personenansammlung mit minimaler Distanz zum Heck,SBb= Schwerpunkt der Personenansammlung maximal nach Backbord verschoben,SStb= Schwerpunkt der Personenansammlung maximal nach Steuerbord verschoben,SL= Schwerpunkt in Längsrichtung,SQ= Schwerpunkt in Querschiffsrichtung.Von den beiden Schwerpunktlagen Sv oder Sa ist die Position mit dem größeren Abstand zum Auftriebsschwerpunkt für die Berechnung der Intaktstabilität zu nutzen.Von den beiden Schwerpunktlagen SBb oder SStb ist die Position mit dem größeren Abstand zum Auftriebsschwerpunkt für die Berechnung der Intaktstabilität zu nutzen.Von den vier Schwerpunktlagen, die mit den Formeln für SL und SQ bestimmt werden, ist die Position mit dem größten Abstand zum Auftriebsschwerpunkt für die Berechnung der Intaktstabilität zu nutzen.Abbildung 1: Skizze zur maximalen Anzahl der Personen in möglichst ungünstigsten Aufstellungenbb)alle Tanks zu 50 % gefüllt, maximale Anzahl der Personen in möglichst ungünstigen Aufstellungen, die wie folgt festzulegen sind: Für die Berechnung der ungünstigsten Lage der Schwerpunkte bezüglich der Krängung werden die maximal seitlichen Positionen der Personenansammlung SBb und SStb ermittelt. Für die Berechnung der ungünstigsten Lage der Schwerpunkte bezüglich des Trimms werden die maximal möglichen Positionen der Personenansammlung Sa und Sv in Längsrichtung ermittelt. Für die Berechnung der ungünstigsten Lage der Schwerpunkte bezüglich Krängung und Trimm werden die vier Koordinaten mit SL und SQ bestimmt und wie folgt berechnet: Mit: Sv= Schwerpunkt der Personenansammlung mit minimaler Distanz zum Bug,Sa= Schwerpunkt der Personenansammlung mit minimaler Distanz zum Heck,SBb= Schwerpunkt der Personenansammlung maximal nach Backbord verschoben,SStb= Schwerpunkt der Personenansammlung maximal nach Steuerbord verschoben,SL= Schwerpunkt in Längsrichtung,SQ= Schwerpunkt in Querschiffsrichtung. = Schwerpunkt der Personenansammlung mit minimaler Distanz zum Bug, = Schwerpunkt der Personenansammlung mit minimaler Distanz zum Heck, = Schwerpunkt der Personenansammlung maximal nach Backbord verschoben, = Schwerpunkt der Personenansammlung maximal nach Steuerbord verschoben, = Schwerpunkt in Längsrichtung, = Schwerpunkt in Querschiffsrichtung. Von den beiden Schwerpunktlagen Sv oder Sa ist die Position mit dem größeren Abstand zum Auftriebsschwerpunkt für die Berechnung der Intaktstabilität zu nutzen. Von den beiden Schwerpunktlagen SBb oder SStb ist die Position mit dem größeren Abstand zum Auftriebsschwerpunkt für die Berechnung der Intaktstabilität zu nutzen. Von den vier Schwerpunktlagen, die mit den Formeln für SL und SQ bestimmt werden, ist die Position mit dem größten Abstand zum Auftriebsschwerpunkt für die Berechnung der Intaktstabilität zu nutzen. Abbildung 1: Skizze zur maximalen Anzahl der Personen in möglichst ungünstigsten Aufstellungen alle Tanks zu 50 % gefüllt, Fähre einseitig jeweils nach Steuer- und nach Backbord beladen, aa)mit Landfahrzeugen in möglichst ungünstigen Aufstellungen, entsprechend zu Buchstabe a ermittelt, bis zur Fährmitte, wobei der noch zur Verfügung stehende Platz der belasteten Seite mit kleineren Landfahrzeugen und mit Personen aufzufüllen ist,bb)alle Tanks zu 50 % gefüllt, mit Landfahrzeugen in möglichst ungünstigen Aufstellungen, entsprechend zu Buchstabe a ermittelt, bis zur Fährmitte, wobei der noch zur Verfügung stehende Platz der belasteten Seite mit kleineren Landfahrzeugen und mit Personen aufzufüllen ist, alle Tanks zu 50 % gefüllt, Fähre ausschließlich mit Landfahrzeugen beladen, aa)Landfahrzeuge „in möglichst ungünstigsten Aufstellungen“, entsprechend zu Buchstabe a ermittelt,bb)alle Tanks zu 50 % gefüllt, Landfahrzeuge „in möglichst ungünstigsten Aufstellungen“, entsprechend zu Buchstabe a ermittelt, alle Tanks zu 50 % gefüllt, Fähre mit dem schwersten Landfahrzeug beladen, aa)schwerstes Landfahrzeug nach § 1.02 Nummer 17 in mittiger Aufstellung auf dem Fährdeck,bb)alle Tanks zu 50 % gefüllt, schwerstes Landfahrzeug nach § 1.02 Nummer 17 in mittiger Aufstellung auf dem Fährdeck, alle Tanks zu 50 % gefüllt, Fähre bis an die Grenze der Tragfähigkeit beladen, aa)maximale Anzahl der Personen,bb)maximale Anzahl der Landfahrzeuge,cc)Treibstoff- und Frischwassertanks zu 98 % gefüllt,dd)Abwassertank zu 10 % gefüllt, maximale Anzahl der Personen, maximale Anzahl der Landfahrzeuge, Treibstoff- und Frischwassertanks zu 98 % gefüllt, Abwassertank zu 10 % gefüllt, Fähre leer, aa)ohne Personen und ohne Landfahrzeuge,bb)Treibstoff- und Frischwassertanks zu 10 % gefüllt,cc)Vorratsräume und Abwassertanks leer. ohne Personen und ohne Landfahrzeuge, Treibstoff- und Frischwassertanks zu 10 % gefüllt, Vorratsräume und Abwassertanks leer. das Fährdeck rutschhemmend auszuführen und im Lateralplan nach Artikel 19.03 Nummer 5 ES-TRIN die Beladung mit zum Beispiel Lastkraftwagen oder Personenkraftwagen zu berücksichtigen.
+| Nutzlast | Last- annahmen | Abmessungen L ∙ B ∙ H | mittlere Höhe der Ladung über Deck | mittlere Höhe des Massen- schwer- punktes über Deck | mittlere Höhe des Schwerpunktes der Windangriffsfläche der Ladung über Deck |
+| --- | --- | --- | --- | --- | --- |
+| [t] | [m] | [m] | [m] | [m] |  |
+| Personen | 0,075 | – | 1,8 | 1,0 | 0,85 |
+| Lastkraftwagen mit Ladung | 32 | 12 · 2,55 · 4 | 4,0 | 1,6 | 2,00 |
+| Sattelzug mit Ladung | 44 | 15,5 · 2,55 · 4 | 4,0 | 1,6 | 2,00 |
+| Personenkraftwagen ohne Personen | 1,7 | 4,2 · 1,9 · 1,7 | 1,7 | 0,8 | 0,75 |
+| Großvieh | 0,75 | 2,5 · 1 · 1,7 | 1,7 | 1,0 | 1,00 |
 
-5. Als Ergebnis der Stabilitätsberechnung sind im Fährzeugnis festzulegen: a)bei Belastung der Fähre ausschließlich mit Personen, aa)die höchstzulässige Anzahl der Fahrgäste,bb)die Verdrängung (m3),b)bei Belastung der Fähre mit Personen, Landfahrzeugen oder sonstigen Lasten, aa)die höchstzulässige Anzahl der Fahrgäste,bb)die Tragfähigkeit in Tonnen (t),cc)das Gesamtgewicht eines von mehreren Landfahrzeugen in Tonnen (t),dd)das maximale Gesamtgewicht des schwersten Landfahrzeugs in Tonnen (t). bei Belastung der Fähre ausschließlich mit Personen, aa)die höchstzulässige Anzahl der Fahrgäste,bb)die Verdrängung (m3), die höchstzulässige Anzahl der Fahrgäste, die Verdrängung (m3), bei Belastung der Fähre mit Personen, Landfahrzeugen oder sonstigen Lasten, aa)die höchstzulässige Anzahl der Fahrgäste,bb)die Tragfähigkeit in Tonnen (t),cc)das Gesamtgewicht eines von mehreren Landfahrzeugen in Tonnen (t),dd)das maximale Gesamtgewicht des schwersten Landfahrzeugs in Tonnen (t). die höchstzulässige Anzahl der Fahrgäste, die Tragfähigkeit in Tonnen (t), das Gesamtgewicht eines von mehreren Landfahrzeugen in Tonnen (t), das maximale Gesamtgewicht des schwersten Landfahrzeugs in Tonnen (t).
+Die mittlere Höhe des Gewichtsschwerpunktes der Ladung und des Schwerpunktes der Windangriffsfläche der Ladung ist auf den tiefsten Punkt des Fährdecks auf halber Länge der Fähre zu beziehen und bei nicht durchgehenden, höher gelegenen Decks auf die halbe Länge des betreffenden Decks zu beziehen. Der seitliche Abstand von Fahrzeugen ist so zu planen, dass die Fahrzeuge im Notfall verlassen werden können.
 
-6. Der Antragsteller muss durch eine Berechnung nachweisen, dass die Leckstabilität der Fähre angemessen ist. Die Berechnung muss nach Artikel 19.03 Nummer 7, 9 bis 13 ES-TRIN in Verbindung mit §§ 1.02, 7.03 oder 10.08 des Anhangs III sowie § 4.03 des Anhangs IV durchgeführt werden. Sie muss in Abhängigkeit von der zu befahrenden Wasserstraße durchgeführt werden. Hierbei a)müssen abweichend vom Artikel 19.03 Nummer 8 Satz 1 ES-TRIN die Ladefälle nach Nummer 4 nachgewiesen werden,b)müssen die Fähren den 1-Abteilungsstatus nach Artikel 19.03 Nummer 9 ES-TRIN nicht einhalten, wenn der 2-Abteilungsstatus nach Artikel 19.03 ES-TRIN eingehalten wird,c)darf der B/3-Abstand nach Artikel 19.03 Nummer 9 Buchstabe a ES-TRIN auf einen B/5-Abstand vermindert werden.Für Fähren, die für die Beförderung von mehr als 50 und weniger als 100 Fahrgästen zugelassen sind und deren LWL 25 m nicht überschreitet, gilt Artikel 19.15 Nummer 1 ES-TRIN entsprechend. müssen abweichend vom Artikel 19.03 Nummer 8 Satz 1 ES-TRIN die Ladefälle nach Nummer 4 nachgewiesen werden, müssen die Fähren den 1-Abteilungsstatus nach Artikel 19.03 Nummer 9 ES-TRIN nicht einhalten, wenn der 2-Abteilungsstatus nach Artikel 19.03 ES-TRIN eingehalten wird, darf der B/3-Abstand nach Artikel 19.03 Nummer 9 Buchstabe a ES-TRIN auf einen B/5-Abstand vermindert werden.
+4. Die Berechnung der Intaktstabilität muss abweichend von Artikel 19.03 Nummer 2 ES-TRIN mindestens folgende Ladefälle erfassen:
+
+a) Fähre ausschließlich mit Personen beladen,
+
+aa) maximale Anzahl der Personen in möglichst ungünstigen Aufstellungen, die wie folgt festzulegen sind:
+
+Für die Berechnung der ungünstigsten Lage der Schwerpunkte bezüglich der Krängung werden die maximal seitlichen Positionen der Personenansammlung SBb und SStb ermittelt.
+
+Für die Berechnung der ungünstigsten Lage der Schwerpunkte bezüglich des Trimms werden die maximal möglichen Positionen der Personenansammlung Sa und Sv in Längsrichtung ermittelt.
+
+Für die Berechnung der ungünstigsten Lage der Schwerpunkte bezüglich Krängung und Trimm werden die vier Koordinaten mit SL und SQ bestimmt und wie folgt berechnet:
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+Mit:
+
+Sv = Schwerpunkt der Personenansammlung mit minimaler Distanz zum Bug,
+
+Sa = Schwerpunkt der Personenansammlung mit minimaler Distanz zum Heck,
+
+SBb = Schwerpunkt der Personenansammlung maximal nach Backbord verschoben,
+
+SStb = Schwerpunkt der Personenansammlung maximal nach Steuerbord verschoben,
+
+SL = Schwerpunkt in Längsrichtung,
+
+SQ = Schwerpunkt in Querschiffsrichtung.
+
+Von den beiden Schwerpunktlagen Sv oder Sa ist die Position mit dem größeren Abstand zum Auftriebsschwerpunkt für die Berechnung der Intaktstabilität zu nutzen.
+
+Von den beiden Schwerpunktlagen SBb oder SStb ist die Position mit dem größeren Abstand zum Auftriebsschwerpunkt für die Berechnung der Intaktstabilität zu nutzen.
+
+Von den vier Schwerpunktlagen, die mit den Formeln für SL und SQ bestimmt werden, ist die Position mit dem größten Abstand zum Auftriebsschwerpunkt für die Berechnung der Intaktstabilität zu nutzen.
+
+[Abbildung: siehe amtliche Fassung]
+
+Abbildung 1: Skizze zur maximalen Anzahl der Personen in möglichst ungünstigsten Aufstellungen
+
+bb) alle Tanks zu 50 % gefüllt,
+
+b) Fähre einseitig jeweils nach Steuer- und nach Backbord beladen,
+
+aa) mit Landfahrzeugen in möglichst ungünstigen Aufstellungen, entsprechend zu Buchstabe a ermittelt, bis zur Fährmitte, wobei der noch zur Verfügung stehende Platz der belasteten Seite mit kleineren Landfahrzeugen und mit Personen aufzufüllen ist,
+
+bb) alle Tanks zu 50 % gefüllt,
+
+c) Fähre ausschließlich mit Landfahrzeugen beladen,
+
+aa) Landfahrzeuge „in möglichst ungünstigsten Aufstellungen“, entsprechend zu Buchstabe a ermittelt,
+
+bb) alle Tanks zu 50 % gefüllt,
+
+d) Fähre mit dem schwersten Landfahrzeug beladen,
+
+aa) schwerstes Landfahrzeug nach § 1.02 Nummer 17 in mittiger Aufstellung auf dem Fährdeck,
+
+bb) alle Tanks zu 50 % gefüllt,
+
+e) Fähre bis an die Grenze der Tragfähigkeit beladen,
+
+aa) maximale Anzahl der Personen,
+
+bb) maximale Anzahl der Landfahrzeuge,
+
+cc) Treibstoff- und Frischwassertanks zu 98 % gefüllt,
+
+dd) Abwassertank zu 10 % gefüllt,
+
+f) Fähre leer,
+
+aa) ohne Personen und ohne Landfahrzeuge,
+
+bb) Treibstoff- und Frischwassertanks zu 10 % gefüllt,
+
+cc) Vorratsräume und Abwassertanks leer.
+
+Im Fall der Nummer 4 Buchstabe b und c ist die Annahme einer Verschiebung der Landfahrzeuge höchstens bis zum Schrammbord ausreichend. Für die Erfüllung der Intaktstabilität nach Nummer 1 müssen die Ladefälle nach Nummer 4 Buchstabe a bis f nachgewiesen sein. Bei den vorgenannten Ladefällen ist bei Wagenfähren
+
+a) das Fährdeck rutschhemmend auszuführen und
+
+b) im Lateralplan nach Artikel 19.03 Nummer 5 ES-TRIN die Beladung mit zum Beispiel Lastkraftwagen oder Personenkraftwagen zu berücksichtigen.
+
+Die Generaldirektion Wasserstraßen und Schifffahrt kann Nachweise für weitere Ladefälle verlangen.
+
+5. Als Ergebnis der Stabilitätsberechnung sind im Fährzeugnis festzulegen:
+
+a) bei Belastung der Fähre ausschließlich mit Personen,
+
+aa) die höchstzulässige Anzahl der Fahrgäste,
+
+bb) die Verdrängung (m³),
+
+b) bei Belastung der Fähre mit Personen, Landfahrzeugen oder sonstigen Lasten,
+
+aa) die höchstzulässige Anzahl der Fahrgäste,
+
+bb) die Tragfähigkeit in Tonnen (t),
+
+cc) das Gesamtgewicht eines von mehreren Landfahrzeugen in Tonnen (t),
+
+dd) das maximale Gesamtgewicht des schwersten Landfahrzeugs in Tonnen (t).
+
+6. Der Antragsteller muss durch eine Berechnung nachweisen, dass die Leckstabilität der Fähre angemessen ist. Die Berechnung muss nach Artikel 19.03 Nummer 7, 9 bis 13 ES-TRIN in Verbindung mit §§ 1.02, 7.03 oder 10.08 des Anhangs III sowie § 4.03 des Anhangs IV durchgeführt werden. Sie muss in Abhängigkeit von der zu befahrenden Wasserstraße durchgeführt werden. Hierbei
+
+a) müssen abweichend vom Artikel 19.03 Nummer 8 Satz 1 ES-TRIN die Ladefälle nach Nummer 4 nachgewiesen werden,
+
+b) müssen die Fähren den 1-Abteilungsstatus nach Artikel 19.03 Nummer 9 ES-TRIN nicht einhalten, wenn der 2-Abteilungsstatus nach Artikel 19.03 ES-TRIN eingehalten wird,
+
+c) darf der B/3-Abstand nach Artikel 19.03 Nummer 9 Buchstabe a ES-TRIN auf einen B/5-Abstand vermindert werden.
+
+Für Fähren, die für die Beförderung von mehr als 50 und weniger als 100 Fahrgästen zugelassen sind und deren LWL 25 m nicht überschreitet, gilt Artikel 19.15 Nummer 1 ES-TRIN entsprechend.
 
 7. Während der Fahrt und beim Beladen oder Entladen der Fähre darf der nach Artikel 19.03 Nummer 2 und 3 ES-TRIN zulässige Krängungswinkel nicht überschritten und der für die jeweilige Zone zulässige Restfreibord nicht unterschritten werden, wobei beim Beladevorgang oder Entladevorgang die Fähre freischwimmend zu betrachten ist, es sei denn, das Fährgefäß wird beim Abstützen auf der Rampe durch eine formschlüssige Verbindung in einer festen Lage gehalten.
 
-8. Für Personenfähren für die Beförderung von bis zu zwölf Fahrgästen, deren Länge 15 m nicht überschreitet, müssen im symmetrisch gefluteten Zustand folgende Anforderungen durch eine Berechnung nachgewiesen werden: a)die Fähre darf maximal bis zur Tauchgrenze eintauchen undb)die verbleibende metazentrische Höhe GMR darf 0,10 m nicht unterschreiten.Der erforderliche Restauftrieb ist durch a)die geeignete Wahl des Materials des Schiffskörpers,b)Auftriebskörper aus geschlossenzelligem Schaum, die fest mit dem Rumpf verbunden sind,c)örtliche Unterteilungen, die wasserdichte Teilräume bilden,d)einen 1-Abteilungsstatus nach Artikel 19.03 Nummer 9 ES-TRIN odere)eine Kombination aus den genannten Möglichkeiten nach Satz 2 Buchstabe a bis d zu gewährleisten. die Fähre darf maximal bis zur Tauchgrenze eintauchen und die verbleibende metazentrische Höhe GMR darf 0,10 m nicht unterschreiten. die geeignete Wahl des Materials des Schiffskörpers, Auftriebskörper aus geschlossenzelligem Schaum, die fest mit dem Rumpf verbunden sind, örtliche Unterteilungen, die wasserdichte Teilräume bilden, einen 1-Abteilungsstatus nach Artikel 19.03 Nummer 9 ES-TRIN oder eine Kombination aus den genannten Möglichkeiten nach Satz 2 Buchstabe a bis d zu gewährleisten.
+8. Für Personenfähren für die Beförderung von bis zu zwölf Fahrgästen, deren Länge 15 m nicht überschreitet, müssen im symmetrisch gefluteten Zustand folgende Anforderungen durch eine Berechnung nachgewiesen werden:
+
+a) die Fähre darf maximal bis zur Tauchgrenze eintauchen und
+
+b) die verbleibende metazentrische Höhe GMR darf 0,10 m nicht unterschreiten.
+
+Der erforderliche Restauftrieb ist durch
+
+a) die geeignete Wahl des Materials des Schiffskörpers,
+
+b) Auftriebskörper aus geschlossenzelligem Schaum, die fest mit dem Rumpf verbunden sind,
+
+c) örtliche Unterteilungen, die wasserdichte Teilräume bilden,
+
+d) einen 1-Abteilungsstatus nach Artikel 19.03 Nummer 9 ES-TRIN oder
+
+e) eine Kombination aus den genannten Möglichkeiten nach Satz 2 Buchstabe a bis d zu gewährleisten.
 
 ### § 2.04 — Einsenkungsmarken
 
@@ -154,7 +329,29 @@ b) die zulässige Achslast einer Doppelachse von Landfahrzeugen in Tonnen (t).
 
 ### § 2.08 — Zusätzliche Ausrüstung
 
-1. Die bordseitigen, dem Zu- und Abgang dienenden Öffnungen von Personenfähren oder Wagenfähren müssen abweichend von Artikel 19.06 Nummer 10 und Nummer 12 Buchstabe b und c ES-TRIN durch feste oder flexible Absperrvorrichtungen wie folgt gesichert sein: a)alle Absperrvorrichtungen müssen: aa)eine Höhe von mindestens 1,10 m aufweisen,bb)deutlich sichtbar gekennzeichnet sein undcc)mit geeigneten Zwischenzügen oder geeigneter Feldauskleidung versehen sein;b)feste Absperrvorrichtungen wie Schwenkbalken, Schranken und Geländer müssen mindestens folgende Festigkeitsanforderungen erfüllen: aa)Belastungsannahme von 1 000 N/m,bb)Höchst-Auslenkung ohne bleibende Verformung und ohne Berücksichtigung des Lagerspiels von 50 mm;c)flexible Absperrvorrichtungen wie Absperrketten und Kunststoffseile dürfen auf Fährdecks verwendet werden, wenn aa)hinter der Absperrvorrichtung mindestens 2 m Decksfläche oder Landeklappe folgt,bb)der Deckbereich von 0,80 m vor der Kette oder dem Seil für die Fahrgäste durch deutlich sichtbare Markierung als gesperrt gekennzeichnet ist undcc)die Kette oder das Seil eine Mindestbruchkraft von 40 kN hat. alle Absperrvorrichtungen müssen: aa)eine Höhe von mindestens 1,10 m aufweisen,bb)deutlich sichtbar gekennzeichnet sein undcc)mit geeigneten Zwischenzügen oder geeigneter Feldauskleidung versehen sein; eine Höhe von mindestens 1,10 m aufweisen, deutlich sichtbar gekennzeichnet sein und mit geeigneten Zwischenzügen oder geeigneter Feldauskleidung versehen sein; feste Absperrvorrichtungen wie Schwenkbalken, Schranken und Geländer müssen mindestens folgende Festigkeitsanforderungen erfüllen: aa)Belastungsannahme von 1 000 N/m,bb)Höchst-Auslenkung ohne bleibende Verformung und ohne Berücksichtigung des Lagerspiels von 50 mm; Belastungsannahme von 1 000 N/m, Höchst-Auslenkung ohne bleibende Verformung und ohne Berücksichtigung des Lagerspiels von 50 mm; flexible Absperrvorrichtungen wie Absperrketten und Kunststoffseile dürfen auf Fährdecks verwendet werden, wenn aa)hinter der Absperrvorrichtung mindestens 2 m Decksfläche oder Landeklappe folgt,bb)der Deckbereich von 0,80 m vor der Kette oder dem Seil für die Fahrgäste durch deutlich sichtbare Markierung als gesperrt gekennzeichnet ist undcc)die Kette oder das Seil eine Mindestbruchkraft von 40 kN hat. hinter der Absperrvorrichtung mindestens 2 m Decksfläche oder Landeklappe folgt, der Deckbereich von 0,80 m vor der Kette oder dem Seil für die Fahrgäste durch deutlich sichtbare Markierung als gesperrt gekennzeichnet ist und die Kette oder das Seil eine Mindestbruchkraft von 40 kN hat.
+1. Die bordseitigen, dem Zu- und Abgang dienenden Öffnungen von Personenfähren oder Wagenfähren müssen abweichend von Artikel 19.06 Nummer 10 und Nummer 12 Buchstabe b und c ES-TRIN durch feste oder flexible Absperrvorrichtungen wie folgt gesichert sein:
+
+a) alle Absperrvorrichtungen müssen:
+
+aa) eine Höhe von mindestens 1,10 m aufweisen,
+
+bb) deutlich sichtbar gekennzeichnet sein und
+
+cc) mit geeigneten Zwischenzügen oder geeigneter Feldauskleidung versehen sein;
+
+b) feste Absperrvorrichtungen wie Schwenkbalken, Schranken und Geländer müssen mindestens folgende Festigkeitsanforderungen erfüllen:
+
+aa) Belastungsannahme von 1 000 N/m,
+
+bb) Höchst-Auslenkung ohne bleibende Verformung und ohne Berücksichtigung des Lagerspiels von 50 mm;
+
+c) flexible Absperrvorrichtungen wie Absperrketten und Kunststoffseile dürfen auf Fährdecks verwendet werden, wenn
+
+aa) hinter der Absperrvorrichtung mindestens 2 m Decksfläche oder Landeklappe folgt,
+
+bb) der Deckbereich von 0,80 m vor der Kette oder dem Seil für die Fahrgäste durch deutlich sichtbare Markierung als gesperrt gekennzeichnet ist und
+
+cc) die Kette oder das Seil eine Mindestbruchkraft von 40 kN hat.
 
 2. Landeklappen können als Absperrvorrichtungen genutzt werden, wenn sie im hochgestellten Zustand eine Höhe von 1,10 m über dem Fährdeck erreichen und festgestellt werden können.
 
@@ -170,7 +367,29 @@ Für Kahnfähren und Kahnseilfähren gelten die nachstehenden Anforderungen:
 
 1. für alle Kahnfähren und Kahnseilfähren gelten zusätzlich § 2.08 entsprechend und §§ 3.04 bis 3.07 falls zutreffend.
 
-2. Für alle Kahnfähren und Kahnseilfähren gelten: a)Kapitel 3 ES-TRIN sinngemäß,b)Artikel 8.08 Nummer 1 und 2 ES-TRIN, wobei eine Handlenzpumpe oder ein Schöpfgefäß ausreicht,c)Kapitel 10 bis 12 ES-TRIN sinngemäß,d)Artikel 13.02 Nummer 2 Buchstabe b ES-TRIN, wobei ein Behälter ausreicht,e)Artikel 13.02 Nummer 3 Buchstabe a, c und e bis h ES-TRIN,f)Artikel 13.08 Nummer 2 ES-TRIN,g)Artikel 19.01 Nummer 2 ES-TRIN,h)Artikel 19.06 Nummer 10 und 12 Buchstabe a, b, c ES-TRIN, soweit baulich zumutbar,i)Artikel 19.09 Nummer 1 ES-TRIN, wobei zwei Rettungsringe ausreichen,j)Artikel 19.09 Nummer 4, 8 und 9 ES-TRIN undk)Kapitel 8 und 9 des ES-TRIN entsprechend sowie Artikel 13.03 ES-TRIN, wobei ein Feuerlöscher ausreicht, wenn die Kahnfähre oder Kahnseilfähre mit einem Hilsantrieb oder Hilfsmotor ausgestattet ist. Kapitel 3 ES-TRIN sinngemäß, Artikel 8.08 Nummer 1 und 2 ES-TRIN, wobei eine Handlenzpumpe oder ein Schöpfgefäß ausreicht, Kapitel 10 bis 12 ES-TRIN sinngemäß, Artikel 13.02 Nummer 2 Buchstabe b ES-TRIN, wobei ein Behälter ausreicht, Artikel 13.02 Nummer 3 Buchstabe a, c und e bis h ES-TRIN, Artikel 13.08 Nummer 2 ES-TRIN, Artikel 19.01 Nummer 2 ES-TRIN, Artikel 19.06 Nummer 10 und 12 Buchstabe a, b, c ES-TRIN, soweit baulich zumutbar, Artikel 19.09 Nummer 1 ES-TRIN, wobei zwei Rettungsringe ausreichen, Artikel 19.09 Nummer 4, 8 und 9 ES-TRIN und Kapitel 8 und 9 des ES-TRIN entsprechend sowie Artikel 13.03 ES-TRIN, wobei ein Feuerlöscher ausreicht, wenn die Kahnfähre oder Kahnseilfähre mit einem Hilsantrieb oder Hilfsmotor ausgestattet ist.
+2. Für alle Kahnfähren und Kahnseilfähren gelten:
+
+a) Kapitel 3 ES-TRIN sinngemäß,
+
+b) Artikel 8.08 Nummer 1 und 2 ES-TRIN, wobei eine Handlenzpumpe oder ein Schöpfgefäß ausreicht,
+
+c) Kapitel 10 bis 12 ES-TRIN sinngemäß,
+
+d) Artikel 13.02 Nummer 2 Buchstabe b ES-TRIN, wobei ein Behälter ausreicht,
+
+e) Artikel 13.02 Nummer 3 Buchstabe a, c und e bis h ES-TRIN,
+
+f) Artikel 13.08 Nummer 2 ES-TRIN,
+
+g) Artikel 19.01 Nummer 2 ES-TRIN,
+
+h) Artikel 19.06 Nummer 10 und 12 Buchstabe a, b, c ES-TRIN, soweit baulich zumutbar,
+
+i) Artikel 19.09 Nummer 1 ES-TRIN, wobei zwei Rettungsringe ausreichen,
+
+j) Artikel 19.09 Nummer 4, 8 und 9 ES-TRIN und
+
+k) Kapitel 8 und 9 des ES-TRIN entsprechend sowie Artikel 13.03 ES-TRIN, wobei ein Feuerlöscher ausreicht, wenn die Kahnfähre oder Kahnseilfähre mit einem Hilsantrieb oder Hilfsmotor ausgestattet ist.
 
 3. Für alle Fahrgäste muss fest eingebautes Sitzmobiliar vorhanden sein.
 
@@ -220,15 +439,187 @@ Abweichend von § 1.02 gelten für dieses Kapitel als
 
 1. Ergänzend zu § 2.03 muss sich der Nachweis ausreichender Intaktstabilität für seilgebundene oder kettengebundene Fähren auf Berechnungen für Neigungen der seilgebundenen oder kettengebundenen Fähre nach Oberstrom und nach Unterstrom erstrecken.
 
-2. Der Nachweis ausreichender Intaktstabilität ist erbracht, wenn unter gleichzeitiger Einwirkung der folgenden Faktoren die Anforderungen des Satzes 2 erfüllt sind: a)einer seitlichen Verschiebung der Landfahrzeuge und Personen,b)des Windwiderstandes,c)einer seitlichen Anströmung undd)dem Gefällewiderstand.Die folgenden Anforderungen müssen eingehalten werden: a)bei Krängung nach Oberstrom mit MKrO = 0 ist ein Restfreibord von mindestens 0,1 m vorhanden;b)bei Krängung nach Oberstrom mit MKrO = 0 wird ein Krängungswinkel von 5° nicht überschritten;c)bei Krängung nach Unterstrom mit MKrU = 0 ist ein Restfreibord von mindestens 0,0 m vorhanden;d)bei Krängung nach Unterstrom mit MKrU = 0 wird ein Krängungswinkel von 10° nicht überschritten;e)die seil- oder kettengebundene Fähre ist jeweils mit den Beladungen aus Nummer 3 und krängenden Momenten aus Nummer 4 zu berechnen. Seil- oder kettengebundene Fähren mit Hilfsantrieb sind zudem jeweils mit halbgefüllten Brennstofftanks zu berechnen. einer seitlichen Verschiebung der Landfahrzeuge und Personen, des Windwiderstandes, einer seitlichen Anströmung und dem Gefällewiderstand. bei Krängung nach Oberstrom mit MKrO = 0 ist ein Restfreibord von mindestens 0,1 m vorhanden; bei Krängung nach Oberstrom mit MKrO = 0 wird ein Krängungswinkel von 5° nicht überschritten; bei Krängung nach Unterstrom mit MKrU = 0 ist ein Restfreibord von mindestens 0,0 m vorhanden; bei Krängung nach Unterstrom mit MKrU = 0 wird ein Krängungswinkel von 10° nicht überschritten; die seil- oder kettengebundene Fähre ist jeweils mit den Beladungen aus Nummer 3 und krängenden Momenten aus Nummer 4 zu berechnen. Seil- oder kettengebundene Fähren mit Hilfsantrieb sind zudem jeweils mit halbgefüllten Brennstofftanks zu berechnen. WOges = WQ – Ww WUges = WQ + Ww FSO = H – TS FSU = H – 2 · T + TS In diesen Formeln bedeuten (siehe auch Abbildung): •;•;•;•;•;•;•;•;•WQ = Widerstand durch Queranströmung [kN];•WW = Windwiderstand nach Artikel 19.03 Nummer 5 ES-TRIN [kN];•WOges = Gesamtwiderstand bei Krängung Richtung Oberstrom [kN];•WUges = Gesamtwiderstand bei Krängung Richtung Unterstrom [kN];•ALat = Lateralplanfläche in Strömungsrichtung ohne Gierschwert [m2];•AGier = Zusätzliche Lateralplanfläche durch ein Gierschwert [m2];•;•;•∆ = Masse der Verdrängung [t];•;•Bewuchs = 1 bei starkem Bewuchs der Außenhaut, 0 bei schwachem Bewuchs;•L = Länge [m];•B = Breite [m];•T = Tiefgang mit eventuellem Gierschwert [m];•H = Seitenhöhe bis zum tiefsten Punkt des Fährdecks [m];•h = Wassertiefe [m];•Φ = Krängungswinkel [°];•;•Aufstau = Hydrodynamische Vergrößerung des Tiefgangs oberstromseitig [m];•TS = Tiefgang vergrößert durch Krängung und Aufstau [m];•FSO = Freibord Richtung Oberstrom, verringert durch Krängung und Aufstau [m];•FSU = Freibord Richtung Unterstrom, verringert durch Krängung und Aufstau [m];•MA [Φ] = Aufrichtendes hydrostatisches Moment bei Krängunswinkel Φ [kNm];•MQKr = Krängendes Moment aus der Queranströmung [kNm];•MW = Krängendes Moment aus dem Winddruck [kNm];•MZO = Krängendes Moment Ladungsverschiebung Richtung Oberstrom [kNm];•MZU = Krängendes Moment Ladungsverschiebung Richtung Unterstrom [kNm];•MKrO = Summe der krängenden Momente Richtung Oberstrom [kNm];•MKrU = Summe der krängenden Momente Richtung Unterstrom [kNm];•ZF = Vertikaler Angriffspunkt des Führungsseils ab Basis [m];•YF = Angriffspunkt des Führungsseils aus Mitte Schiff (MS) [m];•∝= Richtung des Führungsseils am Angriffspunkt gegenüber der Horizontalen [°];•∝ist positiv wie gezeichnet, negativ, wenn das Seil zum Gewässergrund führt.Für die Werte mit „o“ als Aufzählungszeichen gilt, dass ein positiver Wert Richtung Oberstrom und ein negativer Wert Richtung Unterstrom weist. ; ; ; ; ; ; ; ; WQ = Widerstand durch Queranströmung [kN]; WW = Windwiderstand nach Artikel 19.03 Nummer 5 ES-TRIN [kN]; WOges = Gesamtwiderstand bei Krängung Richtung Oberstrom [kN]; WUges = Gesamtwiderstand bei Krängung Richtung Unterstrom [kN]; ALat = Lateralplanfläche in Strömungsrichtung ohne Gierschwert [m2]; AGier = Zusätzliche Lateralplanfläche durch ein Gierschwert [m2]; ; ; ∆ = Masse der Verdrängung [t]; ; Bewuchs = 1 bei starkem Bewuchs der Außenhaut, 0 bei schwachem Bewuchs; L = Länge [m]; B = Breite [m]; T = Tiefgang mit eventuellem Gierschwert [m]; H = Seitenhöhe bis zum tiefsten Punkt des Fährdecks [m]; h = Wassertiefe [m]; Φ = Krängungswinkel [°]; ; Aufstau = Hydrodynamische Vergrößerung des Tiefgangs oberstromseitig [m]; TS = Tiefgang vergrößert durch Krängung und Aufstau [m]; FSO = Freibord Richtung Oberstrom, verringert durch Krängung und Aufstau [m]; FSU = Freibord Richtung Unterstrom, verringert durch Krängung und Aufstau [m]; MA [Φ] = Aufrichtendes hydrostatisches Moment bei Krängunswinkel Φ [kNm]; MQKr = Krängendes Moment aus der Queranströmung [kNm]; MW = Krängendes Moment aus dem Winddruck [kNm]; MZO = Krängendes Moment Ladungsverschiebung Richtung Oberstrom [kNm]; MZU = Krängendes Moment Ladungsverschiebung Richtung Unterstrom [kNm]; MKrO = Summe der krängenden Momente Richtung Oberstrom [kNm]; MKrU = Summe der krängenden Momente Richtung Unterstrom [kNm]; ZF = Vertikaler Angriffspunkt des Führungsseils ab Basis [m]; YF = Angriffspunkt des Führungsseils aus Mitte Schiff (MS) [m]; ∝= Richtung des Führungsseils am Angriffspunkt gegenüber der Horizontalen [°]; ∝ist positiv wie gezeichnet, negativ, wenn das Seil zum Gewässergrund führt. Abbildung 2: Darstellung der Winkel und Bezugsgrößen für den Nachweis der Intaktstabilität
+2. Der Nachweis ausreichender Intaktstabilität ist erbracht, wenn unter gleichzeitiger Einwirkung der folgenden Faktoren die Anforderungen des Satzes 2 erfüllt sind:
 
-3. Für die Berechnungen nach Nummer 2 ist eine gemischte Beladung Z aus Landfahrzeugen und Personen in homogener Verteilung anzunehmen. Sie ist für jeweils einen Rechengang aufzuteilen in a)Z1 = (0 · PF) + (0 · PP1) (Seil- oder kettengebundene Fähre leer),b)Z2 = (0,5 · PF) + (1 · PP2) (halbe Zuladung),c)Z3 = (1 · PF) + (1 · PP3) (ganze Zuladung),wobei Z das Gewicht der Zuladung in Tonnen, PF das Gewicht der Landfahrzeuge in Tonnen und PP das Gewicht der Personen in Tonnen ist. Z1 = (0 · PF) + (0 · PP1) (Seil- oder kettengebundene Fähre leer), Z2 = (0,5 · PF) + (1 · PP2) (halbe Zuladung), Z3 = (1 · PF) + (1 · PP3) (ganze Zuladung), Die Anzahl der Personen PP1, PP2 und PP3 kann in dem Rahmen festgelegt werden, in dem die Bedingungen für die Intaktstabilität nach Nummer 2 erfüllt werden.
+a) einer seitlichen Verschiebung der Landfahrzeuge und Personen,
 
-4. Das Moment aus der seitlichen Verschiebung der Zuladung ist nach folgender Formel zu berechnen: MZ = Zn · e In dieser Formel bedeutet: Zn = Gewicht der Zuladung Z2 oder Z3 in Tonnen (t), e = größter seitlicher Verschiebungsweg der Zuladung aus der Mittellängsachse der seil- oder kettengebundenen Fähre in Metern (m). Sind die Schrammborde so gesetzt, dass eine seitliche Verschiebung der Landfahrzeuge nicht möglich ist, so ist nur die seitliche Verschiebung der Personen nach folgender Formel in die Rechnung einzusetzen: MZ = PP · e
+b) des Windwiderstandes,
 
-5. In den Berechnungen nach Nummer 2 ist die mittlere Fließgeschwindigkeit des Wassers vornehmlich zu berücksichtigen bei a)Hochwasserstand (HW),b)Mittelwasserstand (MW) undc)Niedrigwasserstand (NW).Die Werte müssen sich nachweisbar auf die Fährstelle beziehen und müssen vom zuständigen Wasserstraßen- und Schifffahrtsamt bestätigt sein. Eine Querprofilzeichnung der Fährstelle ist der Rechnung beizufügen. Hochwasserstand (HW), Mittelwasserstand (MW) und Niedrigwasserstand (NW).
+c) einer seitlichen Anströmung und
 
-6. Als Ergebnisse der Berechnung sind festzulegen: a)bei Belastung der seil- oder kettengebundenen Fähre ausschließlich mit Personen aa)die höchstzulässige Anzahl der Fahrgäste,bb)die Verdrängung (m3),b)bei Belastung der seil- oder kettengebundenen Fähre mit Personen, Landfahrzeugen oder sonstigen Lasten aa)die höchstzulässige Anzahl der Fahrgäste,bb)die Tragfähigkeit in Tonnen (t) einschließlich der Personen nach Nummer 3,cc)das Gesamtgewicht eines von mehreren Landfahrzeugen in Tonnen (t),dd)das maximale Gesamtgewicht des schwersten und einzigen Landfahrzeugs in Tonnen (t),ee)die zulässige Achslast einer Einzelachse und einer Doppelachse von Landfahrzeugen in Tonnen (t)jeweils bei Niedrigwasserstand, Mittelwasserstand und Hochwasserstand. bei Belastung der seil- oder kettengebundenen Fähre ausschließlich mit Personen aa)die höchstzulässige Anzahl der Fahrgäste,bb)die Verdrängung (m3), die höchstzulässige Anzahl der Fahrgäste, die Verdrängung (m3), bei Belastung der seil- oder kettengebundenen Fähre mit Personen, Landfahrzeugen oder sonstigen Lasten aa)die höchstzulässige Anzahl der Fahrgäste,bb)die Tragfähigkeit in Tonnen (t) einschließlich der Personen nach Nummer 3,cc)das Gesamtgewicht eines von mehreren Landfahrzeugen in Tonnen (t),dd)das maximale Gesamtgewicht des schwersten und einzigen Landfahrzeugs in Tonnen (t),ee)die zulässige Achslast einer Einzelachse und einer Doppelachse von Landfahrzeugen in Tonnen (t) die höchstzulässige Anzahl der Fahrgäste, die Tragfähigkeit in Tonnen (t) einschließlich der Personen nach Nummer 3, das Gesamtgewicht eines von mehreren Landfahrzeugen in Tonnen (t), das maximale Gesamtgewicht des schwersten und einzigen Landfahrzeugs in Tonnen (t), die zulässige Achslast einer Einzelachse und einer Doppelachse von Landfahrzeugen in Tonnen (t)
+d) dem Gefällewiderstand.
+
+Die folgenden Anforderungen müssen eingehalten werden:
+
+a) bei Krängung nach Oberstrom mit MKrO = 0 ist ein Restfreibord von mindestens 0,1 m vorhanden;
+
+b) bei Krängung nach Oberstrom mit MKrO = 0 wird ein Krängungswinkel von 5° nicht überschritten;
+
+c) bei Krängung nach Unterstrom mit MKrU = 0 ist ein Restfreibord von mindestens 0,0 m vorhanden;
+
+d) bei Krängung nach Unterstrom mit MKrU = 0 wird ein Krängungswinkel von 10° nicht überschritten;
+
+e) die seil- oder kettengebundene Fähre ist jeweils mit den Beladungen aus Nummer 3 und krängenden Momenten aus Nummer 4 zu berechnen. Seil- oder kettengebundene Fähren mit Hilfsantrieb sind zudem jeweils mit halbgefüllten Brennstofftanks zu berechnen.
+
+WOges = WQ – Ww
+
+WUges = WQ + Ww
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+FSO = H – TS
+
+FSU = H – 2 · T + TS
+
+In diesen Formeln bedeuten (siehe auch Abbildung):
+
+• [Abbildung: siehe amtliche Fassung] ;
+
+• [Abbildung: siehe amtliche Fassung] ;
+
+• [Abbildung: siehe amtliche Fassung] ;
+
+• [Abbildung: siehe amtliche Fassung] ;
+
+• [Abbildung: siehe amtliche Fassung] ;
+
+• [Abbildung: siehe amtliche Fassung] ;
+
+• [Abbildung: siehe amtliche Fassung] ;
+
+• [Abbildung: siehe amtliche Fassung] ;
+
+• WQ = Widerstand durch Queranströmung [kN];
+
+• WW = Windwiderstand nach Artikel 19.03 Nummer 5 ES-TRIN [kN];
+
+• WOges = Gesamtwiderstand bei Krängung Richtung Oberstrom [kN];
+
+• WUges = Gesamtwiderstand bei Krängung Richtung Unterstrom [kN];
+
+• ALat = Lateralplanfläche in Strömungsrichtung ohne Gierschwert [m²];
+
+• AGier = Zusätzliche Lateralplanfläche durch ein Gierschwert [m²];
+
+• [Abbildung: siehe amtliche Fassung] ;
+
+• [Abbildung: siehe amtliche Fassung] ;
+
+• ∆ = Masse der Verdrängung [t];
+
+• [Abbildung: siehe amtliche Fassung] ;
+
+• Bewuchs = 1 bei starkem Bewuchs der Außenhaut, 0 bei schwachem Bewuchs;
+
+• L = Länge [m];
+
+• B = Breite [m];
+
+• T = Tiefgang mit eventuellem Gierschwert [m];
+
+• H = Seitenhöhe bis zum tiefsten Punkt des Fährdecks [m];
+
+• h = Wassertiefe [m];
+
+• Φ = Krängungswinkel [°];
+
+• [Abbildung: siehe amtliche Fassung] ;
+
+• Aufstau = Hydrodynamische Vergrößerung des Tiefgangs oberstromseitig [m];
+
+• TS = Tiefgang vergrößert durch Krängung und Aufstau [m];
+
+• FSO = Freibord Richtung Oberstrom, verringert durch Krängung und Aufstau [m];
+
+• FSU = Freibord Richtung Unterstrom, verringert durch Krängung und Aufstau [m];
+
+• MA [Φ] = Aufrichtendes hydrostatisches Moment bei Krängunswinkel Φ [kNm];
+
+• MQKr = Krängendes Moment aus der Queranströmung [kNm];
+
+• MW = Krängendes Moment aus dem Winddruck [kNm];
+
+• MZO = Krängendes Moment Ladungsverschiebung Richtung Oberstrom [kNm];
+
+• MZU = Krängendes Moment Ladungsverschiebung Richtung Unterstrom [kNm];
+
+• MKrO = Summe der krängenden Momente Richtung Oberstrom [kNm];
+
+• MKrU = Summe der krängenden Momente Richtung Unterstrom [kNm];
+
+• ZF = Vertikaler Angriffspunkt des Führungsseils ab Basis [m];
+
+• YF = Angriffspunkt des Führungsseils aus Mitte Schiff (MS) [m];
+
+• ∝= Richtung des Führungsseils am Angriffspunkt gegenüber der Horizontalen [°];
+
+• ∝ist positiv wie gezeichnet, negativ, wenn das Seil zum Gewässergrund führt.
+
+Für die Werte mit „o“ als Aufzählungszeichen gilt, dass ein positiver Wert Richtung Oberstrom und ein negativer Wert Richtung Unterstrom weist.
+
+[Abbildung: siehe amtliche Fassung]
+
+Abbildung 2: Darstellung der Winkel und Bezugsgrößen für den Nachweis der Intaktstabilität
+
+3. Für die Berechnungen nach Nummer 2 ist eine gemischte Beladung Z aus Landfahrzeugen und Personen in homogener Verteilung anzunehmen. Sie ist für jeweils einen Rechengang aufzuteilen in
+
+a) Z₁ = (0 · PF) + (0 · PP1) (Seil- oder kettengebundene Fähre leer),
+
+b) Z₂ = (0,5 · PF) + (1 · PP2) (halbe Zuladung),
+
+c) Z₃ = (1 · PF) + (1 · PP3) (ganze Zuladung),
+
+wobei Z das Gewicht der Zuladung in Tonnen, PF das Gewicht der Landfahrzeuge in Tonnen und PP das Gewicht der Personen in Tonnen ist.
+
+Die Anzahl der Personen PP1, PP2 und PP3 kann in dem Rahmen festgelegt werden, in dem die Bedingungen für die Intaktstabilität nach Nummer 2 erfüllt werden.
+
+4. Das Moment aus der seitlichen Verschiebung der Zuladung ist nach folgender Formel zu berechnen:
+
+MZ = Zn · e
+
+In dieser Formel bedeutet:
+
+Zn = Gewicht der Zuladung Z₂ oder Z₃ in Tonnen (t),
+
+e = größter seitlicher Verschiebungsweg der Zuladung aus der Mittellängsachse der seil- oder kettengebundenen Fähre in Metern (m).
+
+Sind die Schrammborde so gesetzt, dass eine seitliche Verschiebung der Landfahrzeuge nicht möglich ist, so ist nur die seitliche Verschiebung der Personen nach folgender Formel in die Rechnung einzusetzen:
+
+MZ = PP · e
+
+5. In den Berechnungen nach Nummer 2 ist die mittlere Fließgeschwindigkeit des Wassers vornehmlich zu berücksichtigen bei
+
+a) Hochwasserstand (HW),
+
+b) Mittelwasserstand (MW) und
+
+c) Niedrigwasserstand (NW).
+
+Die Werte müssen sich nachweisbar auf die Fährstelle beziehen und müssen vom zuständigen Wasserstraßen- und Schifffahrtsamt bestätigt sein. Eine Querprofilzeichnung der Fährstelle ist der Rechnung beizufügen.
+
+6. Als Ergebnisse der Berechnung sind festzulegen:
+
+a) bei Belastung der seil- oder kettengebundenen Fähre ausschließlich mit Personen
+
+aa) die höchstzulässige Anzahl der Fahrgäste,
+
+bb) die Verdrängung (m³),
+
+b) bei Belastung der seil- oder kettengebundenen Fähre mit Personen, Landfahrzeugen oder sonstigen Lasten
+
+aa) die höchstzulässige Anzahl der Fahrgäste,
+
+bb) die Tragfähigkeit in Tonnen (t) einschließlich der Personen nach Nummer 3,
+
+cc) das Gesamtgewicht eines von mehreren Landfahrzeugen in Tonnen (t),
+
+dd) das maximale Gesamtgewicht des schwersten und einzigen Landfahrzeugs in Tonnen (t),
+
+ee) die zulässige Achslast einer Einzelachse und einer Doppelachse von Landfahrzeugen in Tonnen (t)
+
+jeweils bei Niedrigwasserstand, Mittelwasserstand und Hochwasserstand.
 
 7. Während der Fahrt und beim Be- und Entladen der Fähre darf der höchstzulässige Krängungswinkel nach § 3.02 Nummer 2 nicht überschritten und der Restfreibord nach § 3.02 Nummer 2 nicht unterschritten werden, wobei beim Be- und Entladevorgang die Fähre freischwimmend zu betrachten ist, es sei denn, das Fährgefäß wird beim Abstützen auf der Rampe durch eine kraftschlüssige Verbindung in einer festen Lage gehalten.
 
@@ -261,6 +652,8 @@ Seilanlagen und Kettenanlagen sind
 2. vor der Wiederinbetriebnahme nach einer wesentlichen Änderung oder Instandsetzung und
 
 3. bei jeder Erneuerung der Bescheinigung nach § 3.07
+
+von einem Sachverständigen daraufhin zu prüfen, ob die Anlage den Anforderungen dieses Kapitels entspricht. Über die Prüfung ist ein vom Sachverständigen unterzeichnetes Abnahmeprotokoll nach Muster 5 des Anhangs V auszustellen, aus dem das Datum der Prüfung und die Gültigkeitsdauer ersichtlich sind. Eine Kopie hiervon ist der Untersuchungskommission vom Sachverständigen vorzulegen.
 
 ### § 3.06 — Prüfbedingungen und Prüfinhalte
 
@@ -296,9 +689,27 @@ Die Seilanlagen und Kettenanlagen sind wie folgt zu prüfen:
 
 Fähren, die bereits in Betrieb sind und den Vorschriften der Kapitel 1 bis 3 nicht entsprechen, müssen an die in nachstehender Tabelle aufgeführten Übergangsbestimmungen angepasst werden. Die nachfolgenden Bestimmungen gehen § 37 Absatz 1 bis 5 und 6 Nummer 1 vor. In der Tabelle bedeuten
 
-– „N.E.U.“: Die Vorschrift gilt nicht für Fähren, die schon in Betrieb sind, es sei denn, die betroffenen Teile werden ersetzt oder umgebaut, d. h. die Vorschrift gilt nur für Neubauten sowie bei Ersatz oder bei Umbau der betroffenen Teile oder Bereiche. Werden bestehende Teile durch Austauschteile in gleicher Technik und Machart ersetzt, bedeutet dies keinen Ersatz „E“ im Sinne dieser Übergangsbestimmungen.
+– „N.E.U.“:
 
-– „Erteilung oder Erneuerung des Fährzeugnisses“: Die Vorschrift muss bei der Erteilung oder der nächsten Erneuerung der Gültigkeitsdauer des Fährzeugnisses erfüllt sein.§§ und NummerInhaltFrist oder Bemerkungen2.01 Nr. 3automatisierter externer DefibrillatorN.E.U., spätestens bei Erneuerung der Fahrtauglichkeitsbescheinigung2.01 Nr. 3SicherheitsorganisationN.E.U., spätestens bei Erneuerung der Fahrtauglichkeitsbescheinigung2.01 Nr. 3Ausrüstung mit Abwassersammeltanks oder BordkläranlagenN.E.U., spätestens bei Erneuerung der Fahrtauglichkeitsbescheinigung nach dem 30. Dezember 20292.02 Nr. 2FährdeckN.E.U., spätestens bei Erneuerung des Fährzeugnisses nach dem 30. Dezember 20292.03Nachweis Intakt- und LeckstabilitätN.E.U., spätestens bei Erneuerung des Fährzeugnisses nach dem 30. Dezember 20492.08 Nr. 1Anforderungen an AbsperrvorrichtungenN.E.U., spätestens bei Erneuerung des Fährzeugnisses3.02Nachweis Intakt- und Leckstabilität für seil- oder kettengebundene FährenN.E.U., spätestens bei Erneuerung des Fährzeugnisses nach dem 30. Dezember 20493.04 Nr. 3Nachweis der ausreichenden Festigkeit durch BerechnungN.E.U., spätestens bei Erneuerung des Fährzeugnisses nach dem 30. Dezember 20293.05PrüfungN.E.U., spätestens bei Erneuerung des Fährzeugnisses3.06PrüfbedingungenN.E.U., spätestens bei Erneuerung des Fährzeugnisses3.07BescheinigungN.E.U., spätestens bei Erneuerung des Fährzeugnisses
+Die Vorschrift gilt nicht für Fähren, die schon in Betrieb sind, es sei denn, die betroffenen Teile werden ersetzt oder umgebaut, d. h. die Vorschrift gilt nur für Neubauten sowie bei Ersatz oder bei Umbau der betroffenen Teile oder Bereiche. Werden bestehende Teile durch Austauschteile in gleicher Technik und Machart ersetzt, bedeutet dies keinen Ersatz „E“ im Sinne dieser Übergangsbestimmungen.
+
+– „Erteilung oder Erneuerung des Fährzeugnisses“:
+
+Die Vorschrift muss bei der Erteilung oder der nächsten Erneuerung der Gültigkeitsdauer des Fährzeugnisses erfüllt sein.
+
+| §§ und Nummer | Inhalt | Frist oder Bemerkungen |
+| --- | --- | --- |
+| 2.01 Nr. 3 | automatisierter externer Defibrillator | N.E.U., spätestens bei Erneuerung der Fahrtauglichkeitsbescheinigung |
+| 2.01 Nr. 3 | Sicherheitsorganisation | N.E.U., spätestens bei Erneuerung der Fahrtauglichkeitsbescheinigung |
+| 2.01 Nr. 3 | Ausrüstung mit Abwassersammeltanks oder Bordkläranlagen | N.E.U., spätestens bei Erneuerung der Fahrtauglichkeitsbescheinigung nach dem 30. Dezember 2029 |
+| 2.02 Nr. 2 | Fährdeck | N.E.U., spätestens bei Erneuerung des Fährzeugnisses nach dem 30. Dezember 2029 |
+| 2.03 | Nachweis Intakt- und Leckstabilität | N.E.U., spätestens bei Erneuerung des Fährzeugnisses nach dem 30. Dezember 2049 |
+| 2.08 Nr. 1 | Anforderungen an Absperrvorrichtungen | N.E.U., spätestens bei Erneuerung des Fährzeugnisses |
+| 3.02 | Nachweis Intakt- und Leckstabilität für seil- oder kettengebundene Fähren | N.E.U., spätestens bei Erneuerung des Fährzeugnisses nach dem 30. Dezember 2049 |
+| 3.04 Nr. 3 | Nachweis der ausreichenden Festigkeit durch Berechnung | N.E.U., spätestens bei Erneuerung des Fährzeugnisses nach dem 30. Dezember 2029 |
+| 3.05 | Prüfung | N.E.U., spätestens bei Erneuerung des Fährzeugnisses |
+| 3.06 | Prüfbedingungen | N.E.U., spätestens bei Erneuerung des Fährzeugnisses |
+| 3.07 | Bescheinigung | N.E.U., spätestens bei Erneuerung des Fährzeugnisses |
 
 ## Kapitel 5: Sondervorschriften für Barkassen
 
@@ -306,7 +717,11 @@ Fähren, die bereits in Betrieb sind und den Vorschriften der Kapitel 1 bis 3 ni
 
 1. Für Barkassen sind der ES-TRIN und der Anhang III mit den sich aus den nachfolgenden Vorschriften ergebenden Maßgaben anzuwenden.
 
-2. Die Erleichterungen und Sonderbestimmungen dieses Kapitels gelten jedoch nicht für Barkassen a)mit Kiellegung nach dem 1. Juli 2001 oderb)die zu diesem Zeitpunkt nicht zur Beförderung von Fahrgästen zugelassen waren. mit Kiellegung nach dem 1. Juli 2001 oder die zu diesem Zeitpunkt nicht zur Beförderung von Fahrgästen zugelassen waren.
+2. Die Erleichterungen und Sonderbestimmungen dieses Kapitels gelten jedoch nicht für Barkassen
+
+a) mit Kiellegung nach dem 1. Juli 2001 oder
+
+b) die zu diesem Zeitpunkt nicht zur Beförderung von Fahrgästen zugelassen waren.
 
 3. Bei einer Personenbarkasse befindet sich der Fahrgastraum in der versenkten Plicht, die zu mindestens einem Drittel ihrer Länge offen ist.
 
@@ -334,9 +749,25 @@ Fähren, die bereits in Betrieb sind und den Vorschriften der Kapitel 1 bis 3 ni
 
 4. Eine Personenbarkasse, die zur Fahrt in Zone 1 oder 2-See zugelassen ist, muss abweichend von Artikel 19.02 Nummer 2 ES-TRIN durch wasserdichte Schotte so unterteilt sein, dass sie nach dem Fluten einer beliebigen wasserdichten Abteilung die Anforderungen nach Nummer 6 erfüllt.
 
-5. Eine Personenbarkasse, die zur Fahrt in Zone 2-Binnen, Zone 3 oder 4 zugelassen ist, muss die Anforderungen an die Lage des Innenbodens und an das Entwässerungssystem nach § 5.02 Nummer 1 nicht erfüllen, wenn ein ausreichender Auftrieb nach dem Fluten einer beliebigen wasserdichten Abteilung, einer beliebigen wasserdichten Zelle oder einer wasserdichten Plicht nach Nummer 6 erbracht wird a)durch eine Schotteinteilung nach Nummer 4,b)durch wasserdichte Hohlräume,c)durch fest am Rumpf angebrachte Auftriebskörper,d)in anderer geeigneter Weise odere)durch eine Kombination aus den Buchstaben a bis d. durch eine Schotteinteilung nach Nummer 4, durch wasserdichte Hohlräume, durch fest am Rumpf angebrachte Auftriebskörper, in anderer geeigneter Weise oder durch eine Kombination aus den Buchstaben a bis d.
+5. Eine Personenbarkasse, die zur Fahrt in Zone 2-Binnen, Zone 3 oder 4 zugelassen ist, muss die Anforderungen an die Lage des Innenbodens und an das Entwässerungssystem nach § 5.02 Nummer 1 nicht erfüllen, wenn ein ausreichender Auftrieb nach dem Fluten einer beliebigen wasserdichten Abteilung, einer beliebigen wasserdichten Zelle oder einer wasserdichten Plicht nach Nummer 6 erbracht wird
 
-6. In allen Zwischenzuständen und im Endzustand der Flutung müssen die folgenden Kriterien eingehalten werden: a)die Personenbarkasse darf maximal bis zur Tauchgrenze eintauchen;b)jede ungesicherte Öffnung muss mindestens 0,40 m über dem Wasserspiegel liegen;c)die verbleibende metazentrische Höhe GMR darf 0,10 m nicht unterschreiten. die Personenbarkasse darf maximal bis zur Tauchgrenze eintauchen; jede ungesicherte Öffnung muss mindestens 0,40 m über dem Wasserspiegel liegen; die verbleibende metazentrische Höhe GMR darf 0,10 m nicht unterschreiten.
+a) durch eine Schotteinteilung nach Nummer 4,
+
+b) durch wasserdichte Hohlräume,
+
+c) durch fest am Rumpf angebrachte Auftriebskörper,
+
+d) in anderer geeigneter Weise oder
+
+e) durch eine Kombination aus den Buchstaben a bis d.
+
+6. In allen Zwischenzuständen und im Endzustand der Flutung müssen die folgenden Kriterien eingehalten werden:
+
+a) die Personenbarkasse darf maximal bis zur Tauchgrenze eintauchen;
+
+b) jede ungesicherte Öffnung muss mindestens 0,40 m über dem Wasserspiegel liegen;
+
+c) die verbleibende metazentrische Höhe GMR darf 0,10 m nicht unterschreiten.
 
 ### § 5.04 — Höchstzulässige Zahl der Fahrgäste
 
@@ -380,7 +811,15 @@ Bei einer Personenbarkasse ist für die Berechnung des Freibordes, für die Übe
 
 Barkassen, die den Vorschriften des Kapitels 5 nicht entsprechen, müssen den in nachstehender Tabelle aufgeführten Übergangsbestimmungen angepasst werden. In der Tabelle bedeuten
 
-– „E.U.“: Die Vorschrift gilt nicht für Barkassen, die schon in Betrieb sind, es sei denn, die betroffenen Teile werden ersetzt oder umgebaut, d. h. die Vorschrift gilt nur bei Ersatz oder bei Umbau der betroffenen Teile oder Bereiche. Werden bestehende Teile durch Austauschteile in gleicher Technik und Machart ersetzt, bedeutet dies keinen Ersatz „E“ im Sinne dieser Übergangsbestimmungen.§§ und NummerInhaltFrist oder Bemerkungen5.01 Nr. 1AllgemeinesE.U.5.03StabilitätE.U.5.08 Nr. 3automatisierter externer DefibrillatorE.U., spätestens bei Erneuerung der Fahrtauglichkeitsbescheinigung nach dem 01.01.2024
+– „E.U.“:
+
+Die Vorschrift gilt nicht für Barkassen, die schon in Betrieb sind, es sei denn, die betroffenen Teile werden ersetzt oder umgebaut, d. h. die Vorschrift gilt nur bei Ersatz oder bei Umbau der betroffenen Teile oder Bereiche. Werden bestehende Teile durch Austauschteile in gleicher Technik und Machart ersetzt, bedeutet dies keinen Ersatz „E“ im Sinne dieser Übergangsbestimmungen.
+
+| §§ und Nummer | Inhalt | Frist oder Bemerkungen |
+| --- | --- | --- |
+| 5.01 Nr. 1 | Allgemeines | E.U. |
+| 5.03 | Stabilität | E.U. |
+| 5.08 Nr. 3 | automatisierter externer Defibrillator | E.U., spätestens bei Erneuerung der Fahrtauglichkeitsbescheinigung nach dem 01.01.2024 |
 
 ## Kapitel 7: Sondervorschriften für Fahrgastboote
 
@@ -410,9 +849,29 @@ Für die Wasserstraßen nach Anhang I Zone 2 zugelassene Fahrgastboote unterlieg
 
 6. Es muss ein motorisches Hauptantriebssystem vorhanden sein, das ausreichende Fahr- und Manövriereigenschaften gewährleistet, wobei die Geschwindigkeit gegen Wasser mindestens 10 km/h betragen muss.
 
-7. Unbeschadet der Nummer 1 Satz 1 muss folgende Ausrüstung an Bord vorhanden sein: a)die Geräte und Vorrichtungen, die zum Geben der in der Seeschifffahrtsstraßen-Ordnung und in den Kollisionsverhütungsregeln vorgeschriebenen Sichtzeichen sowie zur Bezeichnung der Fahrzeuge erforderlich sind;b)mindestens eine Funkanlage für die Teilnahme am Binnenschifffahrtsfunk nach den Bestimmungen der Regionalen Vereinbarung über den Binnenschifffahrtsfunk;c)auf den Wasserstraßen nach Anhang I Zone 2-See ein Kompass nach Anhang III § 6.02;d)die vorgeschriebenen aa)Seekarten nach § 13 Absatz 1 Nummer 2 Buchstabe a der Schiffssicherheitsverordnung undbb)ein Abdruck der Seeschifffahrtsstraßen-Ordnung und der Kollisionsverhütungsregeln nach § 40 der Seeschifffahrtsstraßen-Ordnung;e)gekennzeichnete feuerbeständige Behälter mit Deckel für Hausmüll und ölhaltige Putzlappen;f)zwei Schöpfgefäße (Eimer);g)Rettungswesten nach Artikel 13.08 Nummer 2 ES-TRIN für insgesamt 100 Prozent der höchstzulässigen Zahl der Fahrgäste und der Besatzung, wobei für die Fahrgäste auch Feststoff- oder halbautomatisch aufblasbare Rettungswesten nach den in Artikel 13.08 Nummer 2 ES-TRIN genannten Normen zulässig sind. die Geräte und Vorrichtungen, die zum Geben der in der Seeschifffahrtsstraßen-Ordnung und in den Kollisionsverhütungsregeln vorgeschriebenen Sichtzeichen sowie zur Bezeichnung der Fahrzeuge erforderlich sind; mindestens eine Funkanlage für die Teilnahme am Binnenschifffahrtsfunk nach den Bestimmungen der Regionalen Vereinbarung über den Binnenschifffahrtsfunk; auf den Wasserstraßen nach Anhang I Zone 2-See ein Kompass nach Anhang III § 6.02; die vorgeschriebenen aa)Seekarten nach § 13 Absatz 1 Nummer 2 Buchstabe a der Schiffssicherheitsverordnung undbb)ein Abdruck der Seeschifffahrtsstraßen-Ordnung und der Kollisionsverhütungsregeln nach § 40 der Seeschifffahrtsstraßen-Ordnung; Seekarten nach § 13 Absatz 1 Nummer 2 Buchstabe a der Schiffssicherheitsverordnung und ein Abdruck der Seeschifffahrtsstraßen-Ordnung und der Kollisionsverhütungsregeln nach § 40 der Seeschifffahrtsstraßen-Ordnung; gekennzeichnete feuerbeständige Behälter mit Deckel für Hausmüll und ölhaltige Putzlappen; zwei Schöpfgefäße (Eimer); Rettungswesten nach Artikel 13.08 Nummer 2 ES-TRIN für insgesamt 100 Prozent der höchstzulässigen Zahl der Fahrgäste und der Besatzung, wobei für die Fahrgäste auch Feststoff- oder halbautomatisch aufblasbare Rettungswesten nach den in Artikel 13.08 Nummer 2 ES-TRIN genannten Normen zulässig sind.
+7. Unbeschadet der Nummer 1 Satz 1 muss folgende Ausrüstung an Bord vorhanden sein:
+
+a) die Geräte und Vorrichtungen, die zum Geben der in der Seeschifffahrtsstraßen-Ordnung und in den Kollisionsverhütungsregeln vorgeschriebenen Sichtzeichen sowie zur Bezeichnung der Fahrzeuge erforderlich sind;
+
+b) mindestens eine Funkanlage für die Teilnahme am Binnenschifffahrtsfunk nach den Bestimmungen der Regionalen Vereinbarung über den Binnenschifffahrtsfunk;
+
+c) auf den Wasserstraßen nach Anhang I Zone 2-See ein Kompass nach Anhang III § 6.02;
+
+d) die vorgeschriebenen
+
+aa) Seekarten nach § 13 Absatz 1 Nummer 2 Buchstabe a der Schiffssicherheitsverordnung und
+
+bb) ein Abdruck der Seeschifffahrtsstraßen-Ordnung und der Kollisionsverhütungsregeln nach § 40 der Seeschifffahrtsstraßen-Ordnung;
+
+e) gekennzeichnete feuerbeständige Behälter mit Deckel für Hausmüll und ölhaltige Putzlappen;
+
+f) zwei Schöpfgefäße (Eimer);
+
+g) Rettungswesten nach Artikel 13.08 Nummer 2 ES-TRIN für insgesamt 100 Prozent der höchstzulässigen Zahl der Fahrgäste und der Besatzung, wobei für die Fahrgäste auch Feststoff- oder halbautomatisch aufblasbare Rettungswesten nach den in Artikel 13.08 Nummer 2 ES-TRIN genannten Normen zulässig sind.
 
 8. Bei einer Geschwindigkeit der Fahrgastboote von 40 km/h oder mehr haben die Fahrgäste und die Besatzung Rettungswesten anzulegen und der Schiffsführer seine Aufgaben im Steuerstand sitzend auszuüben.
+
+Richtlinie 2013/53/EU des Europäischen Parlaments und des Rates vom 20. November 2013 über Sportboote und Wassermotorräder und zur Aufhebung der Richtlinie 94/25/EG (ABl. L 354 vom 28.12.2013, S. 90; L 297 vom 13.11.2015, S. 9).
 
 > (+++ § 7.02 Nr. 6: Zur Nichtanwendung vgl. § 7.04 Satz 1 Nr. 1 +++)
 
@@ -420,7 +879,13 @@ Für die Wasserstraßen nach Anhang I Zone 2 zugelassene Fahrgastboote unterlieg
 
 Für die Wasserstraßen nach Anhang I Zone 3 oder 4 zugelassene Fahrgastboote unterliegen folgenden Anforderungen an Ausrüstung und Betrieb:
 
-1. Die technischen Anforderungen nach Artikel 26.01 Nummer 2 ES-TRIN sind zu erfüllen. Anstelle der darin genannten Richtlinie 2013/53/EU ist die Verordnung über Sportboote und Wassermotorräder anzuwenden; dabei müssen die Fahrgastboote a)für die Wasserstraßen nach Anhang I Zone 3 mindestens der Entwurfskategorie C undb)für die Wasserstraßen nach Anhang I Zone 4 mindestens der Entwurfskategorie Dnach der Richtlinie 2013/53/EU entsprechen. für die Wasserstraßen nach Anhang I Zone 3 mindestens der Entwurfskategorie C und für die Wasserstraßen nach Anhang I Zone 4 mindestens der Entwurfskategorie D
+1. Die technischen Anforderungen nach Artikel 26.01 Nummer 2 ES-TRIN sind zu erfüllen. Anstelle der darin genannten Richtlinie 2013/53/EU ist die Verordnung über Sportboote und Wassermotorräder anzuwenden; dabei müssen die Fahrgastboote
+
+a) für die Wasserstraßen nach Anhang I Zone 3 mindestens der Entwurfskategorie C und
+
+b) für die Wasserstraßen nach Anhang I Zone 4 mindestens der Entwurfskategorie D
+
+nach der Richtlinie 2013/53/EU entsprechen.
 
 2. Die Fahrgastboote dürfen nur in der Betriebsform A nach § 101 Absatz 2 der Binnenschiffspersonalverordnung eingesetzt werden.
 
@@ -430,7 +895,17 @@ Für die Wasserstraßen nach Anhang I Zone 3 oder 4 zugelassene Fahrgastboote un
 
 5. Es muss ein motorisches Hauptantriebssystem vorhanden sein, das ausreichende Fahr- und Manövriereigenschaften gewährleistet, wobei die Geschwindigkeit gegen Wasser mindestens 10 km/h betragen muss.
 
-6. Unbeschadet der Nummer 1 Satz 1 muss folgende Ausrüstung an Bord vorhanden sein: a)mindestens eine Funkanlage für die Teilnahme am Binnenschifffahrtsfunk nach den Bestimmungen der Regionalen Vereinbarung über den Binnenschifffahrtsfunk;b)gekennzeichnete feuerbeständige Behälter mit Deckel für Hausmüll und ölhaltige Putzlappen;c)zwei Schöpfgefäße (Eimer);d)Rettungswesten nach Artikel 13.08 Nummer 2 ES-TRIN für insgesamt 100 Prozent der höchstzulässigen Zahl der Fahrgäste und der Besatzung, wobei für die Fahrgäste auch Feststoff- oder halbautomatisch aufblasbare Rettungswesten nach den in Artikel 13.08 Nummer 2 ES-TRIN genannten Normen zulässig sind;e)ein automatisierter externer Defibrillator nach Artikel 19.08 Nummer 10 ES-TRIN, wenn das Fahrgastboot zur Beförderung von mehr als 12 Fahrgästen zugelassen ist. mindestens eine Funkanlage für die Teilnahme am Binnenschifffahrtsfunk nach den Bestimmungen der Regionalen Vereinbarung über den Binnenschifffahrtsfunk; gekennzeichnete feuerbeständige Behälter mit Deckel für Hausmüll und ölhaltige Putzlappen; zwei Schöpfgefäße (Eimer); Rettungswesten nach Artikel 13.08 Nummer 2 ES-TRIN für insgesamt 100 Prozent der höchstzulässigen Zahl der Fahrgäste und der Besatzung, wobei für die Fahrgäste auch Feststoff- oder halbautomatisch aufblasbare Rettungswesten nach den in Artikel 13.08 Nummer 2 ES-TRIN genannten Normen zulässig sind; ein automatisierter externer Defibrillator nach Artikel 19.08 Nummer 10 ES-TRIN, wenn das Fahrgastboot zur Beförderung von mehr als 12 Fahrgästen zugelassen ist.
+6. Unbeschadet der Nummer 1 Satz 1 muss folgende Ausrüstung an Bord vorhanden sein:
+
+a) mindestens eine Funkanlage für die Teilnahme am Binnenschifffahrtsfunk nach den Bestimmungen der Regionalen Vereinbarung über den Binnenschifffahrtsfunk;
+
+b) gekennzeichnete feuerbeständige Behälter mit Deckel für Hausmüll und ölhaltige Putzlappen;
+
+c) zwei Schöpfgefäße (Eimer);
+
+d) Rettungswesten nach Artikel 13.08 Nummer 2 ES-TRIN für insgesamt 100 Prozent der höchstzulässigen Zahl der Fahrgäste und der Besatzung, wobei für die Fahrgäste auch Feststoff- oder halbautomatisch aufblasbare Rettungswesten nach den in Artikel 13.08 Nummer 2 ES-TRIN genannten Normen zulässig sind;
+
+e) ein automatisierter externer Defibrillator nach Artikel 19.08 Nummer 10 ES-TRIN, wenn das Fahrgastboot zur Beförderung von mehr als 12 Fahrgästen zugelassen ist.
 
 7. Bei einer Geschwindigkeit der Fahrgastboote von 40 km/h oder mehr haben die Fahrgäste und die Besatzung Rettungswesten anzulegen und der Schiffsführer seine Aufgaben im Steuerstand sitzend auszuüben.
 
@@ -448,6 +923,8 @@ Fahrgastboote nach den §§ 7.02 und 7.03, die gebaut und eingerichtet sind, um 
 
 4. Ein Windmesser ist an Bord mitzuführen.
 
+Die Prüfbescheinigung nach Satz 1 Nummer 2 und die Reffvorschrift nach Satz 1 Nummer 3 sind der Generaldirektion Wasserstraßen und Schifffahrt vor der erstmaligen Inbetriebnahme des Fahrgastbootes vorzulegen.
+
 ### § 7.05 — Sicherheit am Arbeitsplatz
 
 Soweit die Vorschriften dieses Kapitels nicht entgegenstehen, gelten die Artikel 14.01 bis 14.06, 14.08, 14.09, 14.11 und 14.13 ES-TRIN entsprechend. Weitergehende arbeitsschutzrechtliche Vorschriften bleiben unberührt.
@@ -456,7 +933,19 @@ Soweit die Vorschriften dieses Kapitels nicht entgegenstehen, gelten die Artikel
 
 1. Die §§ 7.02 und 7.04 gelten bis zum Ablauf des 6. Oktober 2033 nicht für Zeesboote, die schon in Betrieb sind. Auf diese Zeesboote ist die Binnenschiffsuntersuchungsordnung in der bis zum 6. Oktober 2018 geltenden Fassung anzuwenden. Zeesboote sind Fahrzeuge für die Boddengewässer, die gebaut und eingerichtet sind, um auch durch Segel fortbewegt zu werden.
 
-2. Fahrgastboote, die den Vorschriften des Kapitels 7 nicht entsprechen, müssen entsprechend den in der nachstehenden Tabelle aufgeführten Übergangsbestimmungen angepasst werden. In der nachstehenden Tabelle bedeuten –„N.E.U.“:Die Vorschrift gilt nicht für Fahrgastboote, die schon in Betrieb sind, es sei denn, die betroffenen Teile werden ersetzt oder umgebaut, das heißt die Vorschrift gilt nur für Neubauten sowie bei Ersatz oder bei Umbau der betroffenen Teile oder Bereiche. Werden bestehende Teile durch Austauschteile in gleicher Technik und Machart ersetzt, bedeutet dies keinen Ersatz „E“ im Sinne dieser Übergangsbestimmungen.–„Erteilung oder Erneuerung der Fahrtauglichkeitsbescheinigung“:Die Vorschrift muss bei der Erteilung oder der nächsten Erneuerung der Gültigkeitsdauer der Fahrtauglichkeitsbescheinigung erfüllt sein. „N.E.U.“: Die Vorschrift gilt nicht für Fahrgastboote, die schon in Betrieb sind, es sei denn, die betroffenen Teile werden ersetzt oder umgebaut, das heißt die Vorschrift gilt nur für Neubauten sowie bei Ersatz oder bei Umbau der betroffenen Teile oder Bereiche. Werden bestehende Teile durch Austauschteile in gleicher Technik und Machart ersetzt, bedeutet dies keinen Ersatz „E“ im Sinne dieser Übergangsbestimmungen. „Erteilung oder Erneuerung der Fahrtauglichkeitsbescheinigung“: Die Vorschrift muss bei der Erteilung oder der nächsten Erneuerung der Gültigkeitsdauer der Fahrtauglichkeitsbescheinigung erfüllt sein. §§ und NummerInhaltFrist oder Bemerkungen7.03 Nr. 6 Buchstabe eAutomatisierter externer DefibrillatorN.E.U., spätestens bei Erneuerung der Fahrtauglichkeitsbescheinigung
+2. Fahrgastboote, die den Vorschriften des Kapitels 7 nicht entsprechen, müssen entsprechend den in der nachstehenden Tabelle aufgeführten Übergangsbestimmungen angepasst werden. In der nachstehenden Tabelle bedeuten
+
+– „N.E.U.“:
+
+Die Vorschrift gilt nicht für Fahrgastboote, die schon in Betrieb sind, es sei denn, die betroffenen Teile werden ersetzt oder umgebaut, das heißt die Vorschrift gilt nur für Neubauten sowie bei Ersatz oder bei Umbau der betroffenen Teile oder Bereiche. Werden bestehende Teile durch Austauschteile in gleicher Technik und Machart ersetzt, bedeutet dies keinen Ersatz „E“ im Sinne dieser Übergangsbestimmungen.
+
+– „Erteilung oder Erneuerung der Fahrtauglichkeitsbescheinigung“:
+
+Die Vorschrift muss bei der Erteilung oder der nächsten Erneuerung der Gültigkeitsdauer der Fahrtauglichkeitsbescheinigung erfüllt sein.
+
+| §§ und Nummer | Inhalt | Frist oder Bemerkungen |
+| --- | --- | --- |
+| 7.03 Nr. 6 Buchstabe e | Automatisierter externer Defibrillator | N.E.U., spätestens bei Erneuerung der Fahrtauglichkeitsbescheinigung |
 
 ## Kapitel 8: Abweichungen
 

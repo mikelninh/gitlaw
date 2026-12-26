@@ -52,6 +52,8 @@ Die Durchführung einer Raumverträglichkeitsprüfung erfolgt nur auf Grundlage 
 
 19. Errichtung von Einkaufszentren, großflächigen Einzelhandelsbetrieben und sonstigen großflächigen Handelsbetrieben.
 
+Die Befugnis der für die Raumordnung zuständigen Landesbehörden, bei weiteren raumbedeutsamen Planungen und Maßnahmen von überörtlicher Bedeutung nach landesrechtlichen Vorschriften eine Raumverträglichkeitsprüfung durchzuführen, bleibt unberührt.
+
 ### § 2
 
 (weggefallen)

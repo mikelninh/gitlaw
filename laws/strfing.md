@@ -6,8 +6,7 @@
 
 ---
 
-## Abschnitt I: Finanzierung des Ausbaus der
-Bundesfernstraßen
+## Abschnitt I: Finanzierung des Ausbaus der Bundesfernstraßen
 
 ### Art 1 — Zweckbindung des Aufkommens der Mineralölsteuer
 
@@ -37,8 +36,7 @@ Das Bundesministerium der Finanzen wird ermächtigt, im Vorgriff auf das zweckge
 
 (4) Die Vorschriften über die Aufstellung und Feststellung des Bundeshaushaltsplans gelten sinngemäß für den Straßenbauplan.
 
-## Abschnitt II: Änderung mineralölsteuerrechtlicher
-Vorschriften
+## Abschnitt II: Änderung mineralölsteuerrechtlicher Vorschriften
 
 ### (XXXX) Art 4 bis 8
 
@@ -51,6 +49,8 @@ a) unmittelbar zwischen Berlin West und dem Bundesgebiet,
 b) unmittelbar zwischen dem Zonenrandgebiet oder den Frachthilfegebieten und dem übrigen Geltungsbereich des Grundgesetzes,
 
 c) innerhalb des Zonenrandgebietes oder der Frachthilfegebiete.
+
+Das Bundesministerium der Finanzen bestimmt im Einvernehmen mit dem Bundesministerium für Verkehr und digitale Infrastruktur durch Rechtsverordnung, von welchen weiteren Voraussetzungen die Betriebsbeihilfe abhängt, insbesondere welche örtlichen Beziehungen zwischen dem Unternehmer und den bezeichneten Gebieten bestehen müssen, inwieweit eine direkte Beförderung von oder zu bestimmten Standorten zwischen diesen Gebieten und dem übrigen Bundesgebiet erforderlich ist und inwieweit und in welcher Form ein besonderer Buchnachweis für die Beförderungen zu fordern ist. Das Bundesministerium der Finanzen bestimmt ferner durch Rechtsverordnung, welche Gebiete als Zonenrandgebiet und als Frachthilfegebiete anzusehen sind.
 
 (2) Die Mittel für die Betriebsbeihilfen werden für jedes Rechnungsjahr in den Bundeshaushaltsplan eingestellt. Die Bemessungsgrundlage für die Haushaltsmittel ist der Verbrauch der begünstigten Verbrauchergruppen an Gasöl für die begünstigten Zwecke im vorangegangenen Kalenderjahr. Dabei werden für je 100 kg des Verbrauches 8,30 DM angesetzt.
 

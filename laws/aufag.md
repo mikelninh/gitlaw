@@ -2,7 +2,7 @@
 
 **Abkürzung:** AufAG
 **Ausfertigungsdatum:** 2005-12-22
-**Stand:** Zuletzt geändert durch Art. 15 G v. 20.12.2022 I 2759
+**Stand:** Zuletzt geändert durch Art. 7a G v. 24.7.2026 I Nr. 228
 
 ---
 
@@ -13,6 +13,8 @@
 1. des für den in § 3 Abs. 1 und 2 und den in § 9 Abs. 1 des Entgeltfortzahlungsgesetzes bezeichneten Zeitraum an Arbeitnehmer und Arbeitnehmerinnen fortgezahlten Arbeitsentgelts,
 
 2. der auf die Arbeitsentgelte nach der Nummer 1 entfallenden von den Arbeitgebern zu tragenden Beiträge zur Bundesagentur für Arbeit und der Arbeitgeberanteile an Beiträgen zur gesetzlichen Kranken- und Rentenversicherung, zur sozialen Pflegeversicherung und die Arbeitgeberzuschüsse nach § 172a des Sechsten Buches Sozialgesetzbuch sowie der Beitragszuschüsse nach § 257 des Fünften und nach § 61 des Elften Buches Sozialgesetzbuch.
+
+Satz 1 gilt entsprechend für den Zeitraum, in dem ein Arbeitgeber anteiliges Arbeitsentgelt nach § 44c Absatz 4 des Fünften Buches Sozialgesetzbuch gewährt.
 
 (2) Die Krankenkassen mit Ausnahme der landwirtschaftlichen Krankenkasse erstatten den Arbeitgebern in vollem Umfang
 
@@ -51,6 +53,8 @@
 1. schuldhaft falsche oder unvollständige Angaben gemacht hat oder
 
 2. Erstattungsbeträge gefordert hat, obwohl er wusste oder wissen musste, dass ein Anspruch nach § 3 Abs. 1 und 2 oder § 9 Abs. 1 des Entgeltfortzahlungsgesetzes oder nach § 18 oder § 20 Absatz 1 des Mutterschutzgesetzes nicht besteht.
+
+Der Arbeitgeber kann sich nicht darauf berufen, dass er durch die zu Unrecht gezahlten Beträge nicht mehr bereichert sei. Von der Rückforderung kann abgesehen werden, wenn der zu Unrecht gezahlte Betrag gering ist und der entstehende Verwaltungsaufwand unverhältnismäßig groß sein würde.
 
 ### § 5 — Abtretung
 

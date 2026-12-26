@@ -2,7 +2,7 @@
 
 **Abkürzung:** StVFernLV
 **Ausfertigungsdatum:** 2025-07-16
-**Stand:** V aufgeh. durch § 19 dieser V mWv 1.12.2030
+**Hinweis:** V aufgeh. durch § 19 dieser V mWv 1.12.2030
 
 ---
 
@@ -17,8 +17,6 @@ Das Bundesministerium für Verkehr verordnet aufgrund des § 6 Absatz 1 Satz 1 N
 (2) Soweit in dieser Verordnung nicht die Zuständigkeit des Kraftfahrt-Bundesamts bestimmt wird, ist zuständige Behörde die nach Landesrecht zuständige Behörde.
 
 (3) Die Vorschriften der §§ 1a bis 1k des Straßenverkehrsgesetzes bleiben unberührt.
-
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 16.7.2025 I Nr. 176 +++)
 
 ### § 2 — Begriffsbestimmungen
 
@@ -60,11 +58,27 @@ Das Bundesministerium für Verkehr verordnet aufgrund des § 6 Absatz 1 Satz 1 N
 
 1. das Gesamtsystem zum Fernlenken die Anforderungen nach Anlage 1 erfüllt,
 
-2. für das Kraftfahrzeug unbeschadet des Einbaus der technischen Ausrüstung zum Fernlenken eine der folgenden Betriebserlaubnisse erteilt worden ist: a)eine EU-Typgenehmigung nach den Vorschriften der Verordnung (EU) 2018/858,b)eine Allgemeine Betriebserlaubnis für Typen nach den Vorschriften der Straßenverkehrs-Zulassungs-Ordnung oderc)eine Betriebserlaubnis für Einzelfahrzeuge nach den Vorschriften der Straßenverkehrs-Zulassungs-Ordnung, eine EU-Typgenehmigung nach den Vorschriften der Verordnung (EU) 2018/858, eine Allgemeine Betriebserlaubnis für Typen nach den Vorschriften der Straßenverkehrs-Zulassungs-Ordnung oder eine Betriebserlaubnis für Einzelfahrzeuge nach den Vorschriften der Straßenverkehrs-Zulassungs-Ordnung,
+2. für das Kraftfahrzeug unbeschadet des Einbaus der technischen Ausrüstung zum Fernlenken eine der folgenden Betriebserlaubnisse erteilt worden ist:
+
+a) eine EU-Typgenehmigung nach den Vorschriften der Verordnung (EU) 2018/858,
+
+b) eine Allgemeine Betriebserlaubnis für Typen nach den Vorschriften der Straßenverkehrs-Zulassungs-Ordnung oder
+
+c) eine Betriebserlaubnis für Einzelfahrzeuge nach den Vorschriften der Straßenverkehrs-Zulassungs-Ordnung,
 
 3. das Kraftfahrzeug nach dem Einbau der technischen Ausrüstung zum Fernlenken nicht von den für die Sicherheit des Straßenverkehrs notwendigen Anforderungen der europäischen Rechtsakte und UN-Regelungen, die in Anhang II der Verordnung (EU) 2018/858 genannt sind, oder von den Bau- und Betriebsvorschriften der Straßenverkehrs-Zulassungs-Ordnung abweicht,
 
-4. der Halter dem Antrag folgende Unterlagen beifügt: a)einen Nachweis über die Erfüllung der Anforderungen der Nummern 2 und 3,b)ein Sicherheitskonzept zur funktionalen Sicherheit für das Gesamtsystem zum Fernlenken nach Anlage 1 Nummer 1.1,c)Reparatur- und Wartungsinformationen für das Gesamtsystem zum Fernlenken nach Anlage 1 Nummer 1.2,d)ein Konzept zur Sicherheit im Bereich der Informationstechnologie nach Anlage 1 Nummer 3.10 unde)auf Anforderung des Kraftfahrt-Bundesamts weitere Unterlagen zum Nachweis der Einhaltung der in Anlage 1 niedergelegten Anforderungen und einen Nachweis über die Erfüllung der Anforderungen der Nummern 2 und 3, ein Sicherheitskonzept zur funktionalen Sicherheit für das Gesamtsystem zum Fernlenken nach Anlage 1 Nummer 1.1, Reparatur- und Wartungsinformationen für das Gesamtsystem zum Fernlenken nach Anlage 1 Nummer 1.2, ein Konzept zur Sicherheit im Bereich der Informationstechnologie nach Anlage 1 Nummer 3.10 und auf Anforderung des Kraftfahrt-Bundesamts weitere Unterlagen zum Nachweis der Einhaltung der in Anlage 1 niedergelegten Anforderungen und
+4. der Halter dem Antrag folgende Unterlagen beifügt:
+
+a) einen Nachweis über die Erfüllung der Anforderungen der Nummern 2 und 3,
+
+b) ein Sicherheitskonzept zur funktionalen Sicherheit für das Gesamtsystem zum Fernlenken nach Anlage 1 Nummer 1.1,
+
+c) Reparatur- und Wartungsinformationen für das Gesamtsystem zum Fernlenken nach Anlage 1 Nummer 1.2,
+
+d) ein Konzept zur Sicherheit im Bereich der Informationstechnologie nach Anlage 1 Nummer 3.10 und
+
+e) auf Anforderung des Kraftfahrt-Bundesamts weitere Unterlagen zum Nachweis der Einhaltung der in Anlage 1 niedergelegten Anforderungen und
 
 5. der Halter erklärt, den Bericht nach Absatz 8 zu erstatten und einen Nachweis beibringt, dass der Hersteller der technischen Ausrüstung zum Fernlenken dessen Erstellung unterstützt.
 
@@ -88,7 +102,7 @@ Das Bundesministerium für Verkehr verordnet aufgrund des § 6 Absatz 1 Satz 1 N
 
 3. die Zweckmäßigkeit der Anforderungen dieser Verordnung.
 
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 16.7.2025 I Nr. 176 +++)
+Das Ergebnis des Forschungsvorhabens ist in einem Abschlussbericht nach den anerkannten Regeln der Wissenschaft schriftlich darzulegen. Der Abschlussbericht ist 36 Monate nach der Zulassung des ferngelenkten Kraftfahrzeugs dem Kraftfahrt-Bundesamt, der Bundesanstalt für Straßen- und Verkehrswesen und der für die Genehmigung des Betriebsbereichs zuständigen Landesbehörde vorzulegen. Der Halter hat den in Satz 3 genannten Stellen ab Beginn des Forschungsvorhabens jährliche Zwischenberichte über die Auswirkungen und die Zweckmäßigkeit nach Satz 1 vorzulegen.
 
 ### § 5 — Marktüberwachung
 
@@ -152,6 +166,8 @@ Das Bundesministerium für Verkehr verordnet aufgrund des § 6 Absatz 1 Satz 1 N
 
 6. der Halter die nach § 8 Absatz 2 beizubringenden weiteren Unterlagen, Nachweise und Erklärungen vorlegt.
 
+Vor Erteilung der Betriebsbereichsgenehmigung ist das Benehmen mit dem jeweiligen Träger der Straßenbaulast sowie mit der zuständigen Straßenverkehrsbehörde herzustellen.
+
 (3) Die Betriebsbereichsgenehmigung kann jederzeit mit Nebenbestimmungen versehen werden, um die Einhaltung der Voraussetzungen nach Absatz 2 zu gewährleisten. Insbesondere kann die Betriebsbereichsgenehmigung mit der Auflage verbunden werden, für einen bestimmten Zeitraum einen Sicherheitsfahrer einzusetzen oder keine Personenbeförderung oder keinen Gütertransport vorzunehmen.
 
 (4) Die Betriebsbereichsgenehmigung wird unbeschadet der Rechte anderer erteilt. Die Betriebsbereichsgenehmigung gewährt keinen Anspruch darauf, dass der Betriebsbereich verfügbar ist oder die tatsächlichen Gegebenheiten, die der Betriebsbereichsgenehmigung zugrunde lagen, sich nicht verändern.
@@ -172,7 +188,13 @@ Das Bundesministerium für Verkehr verordnet aufgrund des § 6 Absatz 1 Satz 1 N
 
 3. die Benennung der fernlenkenden Personen, die für den Betrieb des betreffenden ferngelenkten Kraftfahrzeugs zur Verfügung stehen,
 
-4. für jede der gemäß Nummer 3 benannten Personen einen Nachweis über a)das Bestehen eines Arbeitsverhältnisses nach § 10 Absatz 1 Nummer 1,b)die erfolgte Schulung nach § 10 Absatz 2 Satz 1 undc)deren Einwilligung zur Vorlage der sie betreffenden Nachweise durch den Halter bei der zuständigen Behörde, das Bestehen eines Arbeitsverhältnisses nach § 10 Absatz 1 Nummer 1, die erfolgte Schulung nach § 10 Absatz 2 Satz 1 und deren Einwilligung zur Vorlage der sie betreffenden Nachweise durch den Halter bei der zuständigen Behörde,
+4. für jede der gemäß Nummer 3 benannten Personen einen Nachweis über
+
+a) das Bestehen eines Arbeitsverhältnisses nach § 10 Absatz 1 Nummer 1,
+
+b) die erfolgte Schulung nach § 10 Absatz 2 Satz 1 und
+
+c) deren Einwilligung zur Vorlage der sie betreffenden Nachweise durch den Halter bei der zuständigen Behörde,
 
 5. die Bestätigung des Halters, dass jede der gemäß Nummer 3 benannten Personen die übrigen Anforderungen nach § 10 erfüllt,
 
@@ -200,7 +222,11 @@ Das Bundesministerium für Verkehr verordnet aufgrund des § 6 Absatz 1 Satz 1 N
 
 6. der Halter die Pflichten nach § 14 nicht oder nicht mehr erfüllt, oder
 
-7. durch den Betrieb des ferngelenkten Kraftfahrzeugs a)die Sicherheit und Leichtigkeit des Straßenverkehrs beeinträchtigt werden kann oderb)eine Gefährdung von Leib oder Leben von Personen nicht auszuschließen ist, die über das allgemeine Risiko einer Beeinträchtigung durch den für den genehmigten Betriebsbereich ortsüblichen Straßenverkehr hinaus geht. die Sicherheit und Leichtigkeit des Straßenverkehrs beeinträchtigt werden kann oder eine Gefährdung von Leib oder Leben von Personen nicht auszuschließen ist, die über das allgemeine Risiko einer Beeinträchtigung durch den für den genehmigten Betriebsbereich ortsüblichen Straßenverkehr hinaus geht.
+7. durch den Betrieb des ferngelenkten Kraftfahrzeugs
+
+a) die Sicherheit und Leichtigkeit des Straßenverkehrs beeinträchtigt werden kann oder
+
+b) eine Gefährdung von Leib oder Leben von Personen nicht auszuschließen ist, die über das allgemeine Risiko einer Beeinträchtigung durch den für den genehmigten Betriebsbereich ortsüblichen Straßenverkehr hinaus geht.
 
 (2) Wenn die Anforderungen der Anlage 2 vorübergehend nicht erfüllt sind und der Halter nicht nachweist, dass ein sicherer Betrieb des ferngelenkten Kraftfahrzeugs weiterhin gewährleistet ist, kann die zuständige Behörde das Ruhen einer nach § 7 Absatz 2 erteilten Betriebsbereichsgenehmigung anordnen.
 
@@ -260,6 +286,8 @@ Das Bundesministerium für Verkehr verordnet aufgrund des § 6 Absatz 1 Satz 1 N
 
 2. nicht die Gewähr dafür bietet, dass sie der besonderen Verantwortung zum Fernlenken eines Kraftfahrzeugs gerecht wird.
 
+Die fehlende Eignung nach Satz 1 wird unwiderleglich vermutet, wenn sich für die Person ein Punktestand von mehr als drei Punkten nach dem Fahreignungs-Bewertungssystem gemäß § 4 des Straßenverkehrsgesetzes ergibt.
+
 ### § 11 — Sicherstellungspflichten des Halters in Bezug auf die Anforderungen an die fernlenkende Person
 
 (1) Der Halter hat sicherzustellen und zu dokumentieren, dass ihm eine für den Betrieb eines ferngelenkten Kraftfahrzeugs hinreichende Zahl an fernlenkenden Personen zur Verfügung steht, die die Anforderungen an das Fernlenken von Kraftfahrzeugen nach § 10 Absatz 1 erfüllen. Die Befugnisse der zuständigen Behörde nach § 3 der Fahrerlaubnis-Verordnung bleiben hiervon unberührt.
@@ -312,15 +340,23 @@ Das Bundesministerium für Verkehr verordnet aufgrund des § 6 Absatz 1 Satz 1 N
 
 (2) Der Hersteller der technischen Ausrüstung zum Fernlenken hat die Dokumente nach Absatz 1 Nummer 1 bis 4 dem Halter zur Verfügung zu stellen.
 
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 16.7.2025 I Nr. 176 +++)
-
 ### § 14 — Pflichten des Halters
 
 (1) Der Halter ist zur Erhaltung der Verkehrssicherheit und der Umweltverträglichkeit des ferngelenkten Kraftfahrzeugs verpflichtet und hat die hierfür erforderlichen Vorkehrungen zu treffen. Er hat
 
-1. die regelmäßige Wartung des Gesamtsystems zum Fernlenken sicherzustellen, insbesondere muss er a)sicherstellen, dass Anweisungen zur ordnungsgemäßen Durchführung der Reparaturarbeiten und Wartungsarbeiten befolgt werden undb)Berichte über die Durchführung von Reparaturarbeiten und Wartungsarbeiten unverzüglich erstellen und unterzeichnen, sicherstellen, dass Anweisungen zur ordnungsgemäßen Durchführung der Reparaturarbeiten und Wartungsarbeiten befolgt werden und Berichte über die Durchführung von Reparaturarbeiten und Wartungsarbeiten unverzüglich erstellen und unterzeichnen,
+1. die regelmäßige Wartung des Gesamtsystems zum Fernlenken sicherzustellen, insbesondere muss er
 
-2. sicherzustellen, dass die fernlenkende Person während des Fernlenkens eines ferngelenkten Kraftfahrzeugs a)nicht zeitgleich ein weiteres Kraftfahrzeug führt,b)die geltenden Bestimmungen für Lenk- und Ruhezeiten einhält undc)keine gefährlichen Güter im Sinne des Gefahrgutbeförderungsgesetz befördert und nicht zeitgleich ein weiteres Kraftfahrzeug führt, die geltenden Bestimmungen für Lenk- und Ruhezeiten einhält und keine gefährlichen Güter im Sinne des Gefahrgutbeförderungsgesetz befördert und
+a) sicherstellen, dass Anweisungen zur ordnungsgemäßen Durchführung der Reparaturarbeiten und Wartungsarbeiten befolgt werden und
+
+b) Berichte über die Durchführung von Reparaturarbeiten und Wartungsarbeiten unverzüglich erstellen und unterzeichnen,
+
+2. sicherzustellen, dass die fernlenkende Person während des Fernlenkens eines ferngelenkten Kraftfahrzeugs
+
+a) nicht zeitgleich ein weiteres Kraftfahrzeug führt,
+
+b) die geltenden Bestimmungen für Lenk- und Ruhezeiten einhält und
+
+c) keine gefährlichen Güter im Sinne des Gefahrgutbeförderungsgesetz befördert und
 
 3. Vorkehrungen dafür zu treffen, dass die sonstigen nicht an die Fahrzeugführung gerichteten Verkehrsvorschriften eingehalten werden.
 
@@ -335,8 +371,6 @@ Das Bundesministerium für Verkehr verordnet aufgrund des § 6 Absatz 1 Satz 1 N
 3. eine Funktionsprüfung der Audioübertragung.
 
 (4) Der Halter hat für das ferngelenkte Kraftfahrzeug eine Hauptuntersuchung nach Maßgabe der Anlage VIII in Verbindung mit Anlage VIIIa der Straßenverkehrs-Zulassungs-Ordnung zu veranlassen. Abweichend von § 29 Absatz 1 in Verbindung mit Anlage VIII Nummer 2 der Straßenverkehrs-Zulassungs-Ordnung betragen die Zeitabstände für die Hauptuntersuchung sechs Monate ab dem Zeitpunkt der Zulassung des ferngelenkten Kraftfahrzeugs.
-
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 16.7.2025 I Nr. 176 +++)
 
 ### § 15 — Datenverarbeitung
 
@@ -364,9 +398,9 @@ Das Bundesministerium für Verkehr verordnet aufgrund des § 6 Absatz 1 Satz 1 N
 
 3. Bundes-, Landes- und Kommunalbehörden mit Forschungs-, Entwicklungs-, Verkehrsplanungs- oder Stadtplanungsaufgaben.
 
-(6) Der Halter und das Kraftfahrt-Bundesamt haben Daten nach Absatz 5 über den gesamten Zeitraum des Forschungsvorhabens sowie ab dem Tag seiner Beendigung bis zum Ablauf von zwölf Monaten zu speichern und anschließend unverzüglich zu löschen.
+Die in Satz 1 genannten Stellen dürfen die Daten ausschließlich für die in Satz 1 genannten Zwecke verwenden.
 
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 16.7.2025 I Nr. 176 +++)
+(6) Der Halter und das Kraftfahrt-Bundesamt haben Daten nach Absatz 5 über den gesamten Zeitraum des Forschungsvorhabens sowie ab dem Tag seiner Beendigung bis zum Ablauf von zwölf Monaten zu speichern und anschließend unverzüglich zu löschen.
 
 ### § 16 — Maßgaben zur Anwendung der Fahrzeug-Zulassungsverordnung
 
@@ -412,7 +446,9 @@ Diese Verordnung tritt mit Ablauf des 30. November 2030 außer Kraft.
 
 Diese Verordnung tritt am 1. Dezember 2025 in Kraft.
 
-### Anlage 1 — (zu § 4 Absatz 1 Nummer 1 und 4 sowie Absatz 5, § 6 Absatz 1 Nummer 1,
+### Anlage 1 — (zu § 4 Absatz 1 Nummer 1 und 4 sowie Absatz 5, § 6 Absatz 1 Nummer 1, § 13 Absatz 1 Nummer 1 bis 3, Anlage 3) Technische Anforderungen an das Gesamtsystem zum Fernlenken
+
+(Fundstelle: BGBl. 2025 I Nr. 176, S. 12 - 18)
 
 1 Technische Anforderungen und funktionale Sicherheit
 
@@ -420,37 +456,59 @@ Diese Verordnung tritt am 1. Dezember 2025 in Kraft.
 
 1.2 Die Reparatur- und Wartungsinformationen müssen Anweisungen enthalten, wie das Gesamtsystem in einem sicheren und funktionstüchtigen Zustand zu erhalten ist.
 
-2 Datenübertragung und Latenz Die Datenübertragung zwischen dem ferngelenkten Kraftfahrzeug und dem Leitstand ist mit einem Fokus auf niedrige Latenzzeiten, hohe Verfügbarkeit, hohe Zuverlässigkeit, hohe Robustheit und niedrige Fehlerraten auszulegen. Es sind funktionale Redundanzen hinsichtlich der Datenübertragung vorzusehen. Es ist für eine angemessene Übertragung von Bildsignalen, Audiosignalen und Steuersignalen vom Endgerät in Richtung des Telekommunikationsnetzes und vom Telekommunikationsnetz in Richtung des Endgerätes zu sorgen.
+2 Datenübertragung und Latenz
+
+Die Datenübertragung zwischen dem ferngelenkten Kraftfahrzeug und dem Leitstand ist mit einem Fokus auf niedrige Latenzzeiten, hohe Verfügbarkeit, hohe Zuverlässigkeit, hohe Robustheit und niedrige Fehlerraten auszulegen. Es sind funktionale Redundanzen hinsichtlich der Datenübertragung vorzusehen. Es ist für eine angemessene Übertragung von Bildsignalen, Audiosignalen und Steuersignalen vom Endgerät in Richtung des Telekommunikationsnetzes und vom Telekommunikationsnetz in Richtung des Endgerätes zu sorgen.
 
 2.1 Übertragung von Bildsignalen
 
 2.1.1 Für die Übertragung der visuellen Darstellung der Umgebung des ferngelenkten Kraftfahrzeugs ist eine bestimmte Latenzzeit einzuhalten. Diese Latenzzeit ist die Zeitspanne, die zwischen der Aufnahme des Bildes bis zur vollständigen Darstellung auf dem Ausgabebildschirm des Leitstands verstreicht. Diese Latenzzeit wird nachfolgend als Glas-zu-Glas-Latenz (tLatenzGlasZuGlas) bezeichnet.
 
-2.1.2 Die Glas-zu-Glas-Latenz (tLatenzGlasZuGlas) darf ohne die Umsetzung zusätzlicher Maßnahmen zur Risikominimierung nach Nummer 2.6 einen Wert von 0,2 Sekunden minus den Wert für die Steuerbefehl-Latenz (Nummer 2.2) nicht überschreiten. tLatenzGlasZuGlas ≤ 0,2 Sekunden – tLatenzSteuerbefehl
+2.1.2 Die Glas-zu-Glas-Latenz (tLatenzGlasZuGlas) darf ohne die Umsetzung zusätzlicher Maßnahmen zur Risikominimierung nach Nummer 2.6 einen Wert von 0,2 Sekunden minus den Wert für die Steuerbefehl-Latenz (Nummer 2.2) nicht überschreiten.
+
+tLatenzGlasZuGlas ≤ 0,2 Sekunden – tLatenzSteuerbefehl
 
 2.2 Übertragung von Steuerbefehlen
 
 2.2.1 Für die Übertragung von Steuerbefehlen vom Leitstand zum ferngelenkten Kraftfahrzeug ist eine bestimmte Latenzzeit einzuhalten. Diese Latenzzeit ist die Zeitspanne, die zwischen der Signalausgabe eines Steuerelements am Leitstand bis zum Eingang des entsprechenden Steuerbefehls an den angesteuerten Aktuatoren im ferngelenkten Kraftfahrzeug verstreicht. Diese Latenzzeit wird nachfolgend als Steuerbefehl-Latenz (tLatenzSteuerbefehl) bezeichnet.
 
-2.2.2 Die Steuerbefehl-Latenz (tLatenzSteuerbefehl) darf ohne die Umsetzung zusätzlicher Maßnahmen zur Risikominimierung nach Nummer 2.6 einen Wert von 0,2 Sekunden minus den Wert für die Glas-zu-Glas-Latenz (tLatenzGlasZuGlas) nicht überschreiten. tLatenzSteuerbefehl ≤ 0,2 Sekunden – tLatenzGlasZuGlas
+2.2.2 Die Steuerbefehl-Latenz (tLatenzSteuerbefehl) darf ohne die Umsetzung zusätzlicher Maßnahmen zur Risikominimierung nach Nummer 2.6 einen Wert von 0,2 Sekunden minus den Wert für die Glas-zu-Glas-Latenz (tLatenzGlasZuGlas) nicht überschreiten.
+
+tLatenzSteuerbefehl ≤ 0,2 Sekunden – tLatenzGlasZuGlas
 
 2.3 Übertragung von Audiosignalen
 
 2.3.1 Für die Übertragung von Geräuschen aus der Umgebung des ferngelenkten Kraftfahrzeugs ist eine bestimmte Latenzzeit einzuhalten. Diese Latenzzeit ist die Zeitspanne, die zwischen dem Ansprechen des Aufnahmesensors des Geräusches im ferngelenkten Kraftfahrzeug bis zur Ausgabe aus dem Ausgabeaktuator im Leitstand verstreicht. Diese Latenzzeit wird nachfolgend als Audio-Latenz (tLatenzAudio) bezeichnet.
 
-2.3.2 Die Audio-Latenz (tLatenzAudio) darf den Wert der Glas-zu-Glas-Latenz (tLatenzGlasZuGlas) nicht überschreiten. tLatenzAudio ≤ tLatenzGlasZuGlas
+2.3.2 Die Audio-Latenz (tLatenzAudio) darf den Wert der Glas-zu-Glas-Latenz (tLatenzGlasZuGlas) nicht überschreiten.
+
+tLatenzAudio ≤ tLatenzGlasZuGlas
 
 2.4 Übertragung von Systemsignalen
 
 2.4.1 Für die Übertragung von Systemsignalen vom ferngelenkten Kraftfahrzeug zum Leitstand und vom Leitstand zum ferngelenkten Kraftfahrzeug ist eine bestimmte Latenzzeit einzuhalten. Diese Latenzzeit ist die Zeitspanne, die zwischen der Ausgabe der Signaldaten durch die Leitstandsysteme oder Kraftfahrzeugsysteme bis zum vollständigen Empfang der Signaldaten durch die Kraftfahrzeugsysteme oder Leitstandsysteme verstreicht. Diese Latenz wird nachfolgend als Signal-Latenz (tLatenzSignal) bezeichnet.
 
-2.4.2 Für Signale, die die fernlenkende Person direkt in der Ausführung der dynamischen Fahraufgabe unterstützen, darf der Wert der Signal-Latenz (tLatenzSignal) 0,2 Sekunden nicht überschreiten. tLatenzSignal ≤ 0,2 Sekunden
+2.4.2 Für Signale, die die fernlenkende Person direkt in der Ausführung der dynamischen Fahraufgabe unterstützen, darf der Wert der Signal-Latenz (tLatenzSignal) 0,2 Sekunden nicht überschreiten.
+
+tLatenzSignal ≤ 0,2 Sekunden
 
 2.4.3 Signale, die die fernlenkende Person direkt in der Ausführung der dynamischen Fahraufgabe unterstützen, umfassen Warnungen durch Fahrerassistenzsysteme und andere für die sichere Ausführung der dynamischen Fahraufgabe relevante Signale und Warnungen, insbesondere Warnungen bezüglich des Bremssystems oder Hinweise auf Bodenfrostgefahr.
 
-2.5 Allgemeine Maßnahmen zur Risikominimierung Der Halter muss Maßnahmen ergreifen, um die fernlenkende Person in der Minimierung der durch Latenzen in der Datenübertragung entstehenden Sicherheitsrisiken zu unterstützen. Der fernlenkenden Person müssen mindestens die folgenden Informationen am Leitstand angezeigt werden: a)der Anhalteweg, als Summe des abgeschätzten Reaktionswegs, des abgeschätzten Bremswegs und des durch die Summe aus der Steuerbefehl-Latenz und der Glas-to-Glas-Latenz entstehenden Fahrtverzugs,b)die Fahrspur und die Trajektorie des ferngelenkten Kraftfahrzeugs,c)die aktuell gemessene Summe aus Glas-zu-Glas-Latenz und Steuerbefehl-Latenz.Die Anzeige der Summe aus Glas-zu-Glas-Latenz und Steuerbefehl-Latenz kann als abgeschätzte graphische Positions- bzw. Wegedarstellung in dem Monitorbild am Leitstand erfolgen. der Anhalteweg, als Summe des abgeschätzten Reaktionswegs, des abgeschätzten Bremswegs und des durch die Summe aus der Steuerbefehl-Latenz und der Glas-to-Glas-Latenz entstehenden Fahrtverzugs, die Fahrspur und die Trajektorie des ferngelenkten Kraftfahrzeugs, die aktuell gemessene Summe aus Glas-zu-Glas-Latenz und Steuerbefehl-Latenz.
+2.5 Allgemeine Maßnahmen zur Risikominimierung
 
-2.6 Besondere Maßnahmen zur Risikominimierung bei hoher Latenz Der Halter muss mindestens folgende Maßnahmen ergreifen, um die fernlenkende Person in der Minimierung der durch hohe Latenzen in der Datenübertragung entstehenden Sicherheitsrisiken zu unterstützen.
+Der Halter muss Maßnahmen ergreifen, um die fernlenkende Person in der Minimierung der durch Latenzen in der Datenübertragung entstehenden Sicherheitsrisiken zu unterstützen. Der fernlenkenden Person müssen mindestens die folgenden Informationen am Leitstand angezeigt werden:
+
+a) der Anhalteweg, als Summe des abgeschätzten Reaktionswegs, des abgeschätzten Bremswegs und des durch die Summe aus der Steuerbefehl-Latenz und der Glas-to-Glas-Latenz entstehenden Fahrtverzugs,
+
+b) die Fahrspur und die Trajektorie des ferngelenkten Kraftfahrzeugs,
+
+c) die aktuell gemessene Summe aus Glas-zu-Glas-Latenz und Steuerbefehl-Latenz.
+
+Die Anzeige der Summe aus Glas-zu-Glas-Latenz und Steuerbefehl-Latenz kann als abgeschätzte graphische Positions- bzw. Wegedarstellung in dem Monitorbild am Leitstand erfolgen.
+
+2.6 Besondere Maßnahmen zur Risikominimierung bei hoher Latenz
+
+Der Halter muss mindestens folgende Maßnahmen ergreifen, um die fernlenkende Person in der Minimierung der durch hohe Latenzen in der Datenübertragung entstehenden Sicherheitsrisiken zu unterstützen.
 
 2.6.1 Bei hoher Latenz ist eine angepasste Geschwindigkeit zu errechnen und anzuzeigen. Die angepasste Geschwindigkeit ist die zulässige relative Höchstgeschwindigkeit. Die fernlenkende Person muss die angepasste Geschwindigkeit unter Berücksichtigung der konkreten Verkehrsumstände verkehrssicher erreichen.
 
@@ -458,27 +516,81 @@ Diese Verordnung tritt am 1. Dezember 2025 in Kraft.
 
 2.6.3 Die angepasste Geschwindigkeit ist die Geschwindigkeit, die bei der aktuellen, erhöhten Summe aus Glas-zu-Glas-Latenz und Steuerbefehl-Latenz zum gleichen Fahrtverzug wie bei einer Summe aus Glas-zu-Glas-Latenz und Steuerbefehl-Latenz von 0,2 Sekunden führt.
 
-2.6.4 Beispiel zur Berechnung: Es errechnen sich folgende angepasste Geschwindigkeiten bei einer Überschreitung des Wertes von 0,2 Sekunden für die Summe aus Glas-zu-Glas-Latenz und Steuerbefehl-Latenz um 0,05 Sekunden: Geschwindigkeit bei Überschreitung in km/hBerechneter Fahrtverzug bei Latenz von 0,2 Sekunden in mResultierende angepasste Geschwindigkeit bei Latenz von 0,25 Sekunden in km/h100,56 8301,6724502,7840703,8956804,4464
+2.6.4 Beispiel zur Berechnung: Es errechnen sich folgende angepasste Geschwindigkeiten bei einer Überschreitung des Wertes von 0,2 Sekunden für die Summe aus Glas-zu-Glas-Latenz und Steuerbefehl-Latenz um 0,05 Sekunden:
+
+| Geschwindigkeit bei Überschreitung in km/h | Berechneter Fahrtverzug bei Latenz von 0,2 Sekunden in m | Resultierende angepasste Geschwindigkeit bei Latenz von 0,25 Sekunden in km/h |
+| --- | --- | --- |
+| 10 | 0,56 | 8 |
+| 30 | 1,67 | 24 |
+| 50 | 2,78 | 40 |
+| 70 | 3,89 | 56 |
+| 80 | 4,44 | 64 |
 
 2.6.5 Die fernlenkende Person muss über ein visuelles, akustisches oder haptisches Signal am Leitstand darauf hingewiesen werden, dass die Summe aus Glas-zu-Glas-Latenz und Steuerbefehl-Latenz den Wert 0,2 Sekunden überschritten hat.
 
 2.6.6 Mit dem Erreichen der angepassten Geschwindigkeit erfolgt bei fortdauernder Überschreitung der Summe aus Glas-zu-Glas-Latenz und Steuerbefehl-Latenz von 0,2 Sekunden eine erneute Berechnung einer angepassten Geschwindigkeit unter Zugrundelegung der für die bereits angepasste Geschwindigkeit geltenden Fahrtverzuges von 0,2 Sekunden.
 
-3 Weitere Anforderungen an das Gesamtsystem zum Fernlenken Folgende weitere Anforderungen muss das Gesamtsystem zum Fernlenken erfüllen.
+3 Weitere Anforderungen an das Gesamtsystem zum Fernlenken
 
-3.1 Allgemeine Sicherheit des Gesamtsystems zum Fernlenken Das Gesamtsystem zum Fernlenken muss die Sicherheitsanforderungen nach den Buchstaben a bis e erfüllen.a)Das Gesamtsystem muss es der fernlenkenden Person ermöglichen, die entsprechenden Verkehrsvorschriften für die Fahrzeugführung einzuhalten.b)Alle Komponenten, deren Ausfall sich direkt auf die sichere Steuerung des ferngelenkten Kraftfahrzeugs auswirkt, sind so auszulegen, dass die Ausfallwahrscheinlichkeit dieser Komponenten minimiert und die Verfügbarkeit dieser Komponenten maximiert wird.c)Im Stillstand hat das ferngelenkte Kraftfahrzeug selbstständig eine vollständige Diagnose der Systeme, die für die dynamische Fahraufgabe benötigt werden, durchzuführen.d)Bei einem Funktionsausfall von Kraftfahrzeugkomponenten oder im Fall einer reduzierten Verfügbarkeit der durch die Kraftfahrzeugkomponenten erzeugten Daten ist dies umgehend der fernlenkenden Person mitzuteilen oder das ferngelenkte Kraftfahrzeug unverzüglich in den risikominimalen Zustand zu versetzen.e)Im deaktivierten Zustand darf die technische Ausrüstung zum Fernlenken keinen Einfluss auf die Steuerung des Kraftfahrzeugs haben. Ist für den Betrieb des Kraftfahrzeugs vorgesehen, dass eine Person im Kraftfahrzeug die Führung des Kraftfahrzeugs durch Betätigung der Hand- und Fußbedienelemente am Kraftfahrzeugführerplatz übernehmen kann, so hat die Betätigung der Hand- und Fußbedienelemente am Kraftfahrzeugführerplatz die technische Ausrüstung zum Fernlenken zu deaktivieren. Das Gesamtsystem muss es der fernlenkenden Person ermöglichen, die entsprechenden Verkehrsvorschriften für die Fahrzeugführung einzuhalten. Alle Komponenten, deren Ausfall sich direkt auf die sichere Steuerung des ferngelenkten Kraftfahrzeugs auswirkt, sind so auszulegen, dass die Ausfallwahrscheinlichkeit dieser Komponenten minimiert und die Verfügbarkeit dieser Komponenten maximiert wird. Im Stillstand hat das ferngelenkte Kraftfahrzeug selbstständig eine vollständige Diagnose der Systeme, die für die dynamische Fahraufgabe benötigt werden, durchzuführen. Bei einem Funktionsausfall von Kraftfahrzeugkomponenten oder im Fall einer reduzierten Verfügbarkeit der durch die Kraftfahrzeugkomponenten erzeugten Daten ist dies umgehend der fernlenkenden Person mitzuteilen oder das ferngelenkte Kraftfahrzeug unverzüglich in den risikominimalen Zustand zu versetzen. Im deaktivierten Zustand darf die technische Ausrüstung zum Fernlenken keinen Einfluss auf die Steuerung des Kraftfahrzeugs haben. Ist für den Betrieb des Kraftfahrzeugs vorgesehen, dass eine Person im Kraftfahrzeug die Führung des Kraftfahrzeugs durch Betätigung der Hand- und Fußbedienelemente am Kraftfahrzeugführerplatz übernehmen kann, so hat die Betätigung der Hand- und Fußbedienelemente am Kraftfahrzeugführerplatz die technische Ausrüstung zum Fernlenken zu deaktivieren.
+Folgende weitere Anforderungen muss das Gesamtsystem zum Fernlenken erfüllen.
+
+3.1 Allgemeine Sicherheit des Gesamtsystems zum Fernlenken
+
+Das Gesamtsystem zum Fernlenken muss die Sicherheitsanforderungen nach den Buchstaben a bis e erfüllen.
+
+a) Das Gesamtsystem muss es der fernlenkenden Person ermöglichen, die entsprechenden Verkehrsvorschriften für die Fahrzeugführung einzuhalten.
+
+b) Alle Komponenten, deren Ausfall sich direkt auf die sichere Steuerung des ferngelenkten Kraftfahrzeugs auswirkt, sind so auszulegen, dass die Ausfallwahrscheinlichkeit dieser Komponenten minimiert und die Verfügbarkeit dieser Komponenten maximiert wird.
+
+c) Im Stillstand hat das ferngelenkte Kraftfahrzeug selbstständig eine vollständige Diagnose der Systeme, die für die dynamische Fahraufgabe benötigt werden, durchzuführen.
+
+d) Bei einem Funktionsausfall von Kraftfahrzeugkomponenten oder im Fall einer reduzierten Verfügbarkeit der durch die Kraftfahrzeugkomponenten erzeugten Daten ist dies umgehend der fernlenkenden Person mitzuteilen oder das ferngelenkte Kraftfahrzeug unverzüglich in den risikominimalen Zustand zu versetzen.
+
+e) Im deaktivierten Zustand darf die technische Ausrüstung zum Fernlenken keinen Einfluss auf die Steuerung des Kraftfahrzeugs haben. Ist für den Betrieb des Kraftfahrzeugs vorgesehen, dass eine Person im Kraftfahrzeug die Führung des Kraftfahrzeugs durch Betätigung der Hand- und Fußbedienelemente am Kraftfahrzeugführerplatz übernehmen kann, so hat die Betätigung der Hand- und Fußbedienelemente am Kraftfahrzeugführerplatz die technische Ausrüstung zum Fernlenken zu deaktivieren.
 
 3.2 Anforderungen an Beginn, Durchführung und Beendigung des Fernlenkens
 
-3.2.1 Das Fernlenken durch die fernlenkende Person darf nur beginnen, wenn die Anforderungen nach den Buchstaben a bis g erfüllt sind.a)Eine Diagnose des Gesamtsystems ist ohne sicherheitsrelevante Fehlermeldungen abgeschlossen und die technische Ausrüstung ist aktiv und funktioniert fehlerfrei.b)Die erforderlichen Datenverbindungen sind nachweislich vorhanden und funktionieren fehlerfrei. Die Systeme zur Datenverarbeitung nach Anlage 3 sind betriebsbereit.c)Das ferngelenkte Kraftfahrzeug befindet sich nachweislich im genehmigten Betriebsbereich oder auf einem privaten Betriebsgelände.d)Die zum Fernlenken erforderlichen Systeme am Leitstand sind aktiv und funktionieren fehlerfrei.e)Die fernlenkende Person ist erfolgreich authentifiziert und am Gesamtsystem angemeldet.f)Die fernlenkende Person bestätigt vor Übernahme der dynamischen Fahraufgabe ihre Einsatzbereitschaft.g)Die zur Feststellung der Fahrtüchtigkeit erforderlichen Systeme des Leitstandes stellen die Fahrtüchtigkeit der fernlenkenden Person fest. Eine Diagnose des Gesamtsystems ist ohne sicherheitsrelevante Fehlermeldungen abgeschlossen und die technische Ausrüstung ist aktiv und funktioniert fehlerfrei. Die erforderlichen Datenverbindungen sind nachweislich vorhanden und funktionieren fehlerfrei. Die Systeme zur Datenverarbeitung nach Anlage 3 sind betriebsbereit. Das ferngelenkte Kraftfahrzeug befindet sich nachweislich im genehmigten Betriebsbereich oder auf einem privaten Betriebsgelände. Die zum Fernlenken erforderlichen Systeme am Leitstand sind aktiv und funktionieren fehlerfrei. Die fernlenkende Person ist erfolgreich authentifiziert und am Gesamtsystem angemeldet. Die fernlenkende Person bestätigt vor Übernahme der dynamischen Fahraufgabe ihre Einsatzbereitschaft. Die zur Feststellung der Fahrtüchtigkeit erforderlichen Systeme des Leitstandes stellen die Fahrtüchtigkeit der fernlenkenden Person fest.
+3.2.1 Das Fernlenken durch die fernlenkende Person darf nur beginnen, wenn die Anforderungen nach den Buchstaben a bis g erfüllt sind.
 
-3.2.2 Während des Fernlenkens müssen die Anforderungen der Buchstaben a bis d erfüllt sein.a)Der Beginn des Fernlenkens muss für Fahrzeuginsassen des ferngelenkten Kraftfahrzeugs eindeutig durch ein visuelles und akustisches Signal erkennbar sein. Befindet sich keine Person in dem Kraftfahrzeug, entfällt diese Anforderung.b)Das Fernlenken muss Fahrzeuginsassen dauerhaft angezeigt werden. Befindet sich keine Person in dem Kraftfahrzeug, entfällt diese Anforderung.c)Ein Informationssystem für Fahrzeuginsassen muss aktiviert sein, um diesen Personen Informationen zur Verfügung stellen zu können, wie zum Beispiel über eine Panne, einen Ausfall der technischen Ausrüstung zum Fernlenken oder das Verhalten im Notfall. Befindet sich keine Person in dem Kraftfahrzeug, entfällt diese Anforderung.d)Die Fahrgeschwindigkeit des Kraftfahrzeugs muss auf 80 km/h begrenzt sein. Der Beginn des Fernlenkens muss für Fahrzeuginsassen des ferngelenkten Kraftfahrzeugs eindeutig durch ein visuelles und akustisches Signal erkennbar sein. Befindet sich keine Person in dem Kraftfahrzeug, entfällt diese Anforderung. Das Fernlenken muss Fahrzeuginsassen dauerhaft angezeigt werden. Befindet sich keine Person in dem Kraftfahrzeug, entfällt diese Anforderung. Ein Informationssystem für Fahrzeuginsassen muss aktiviert sein, um diesen Personen Informationen zur Verfügung stellen zu können, wie zum Beispiel über eine Panne, einen Ausfall der technischen Ausrüstung zum Fernlenken oder das Verhalten im Notfall. Befindet sich keine Person in dem Kraftfahrzeug, entfällt diese Anforderung. Die Fahrgeschwindigkeit des Kraftfahrzeugs muss auf 80 km/h begrenzt sein.
+a) Eine Diagnose des Gesamtsystems ist ohne sicherheitsrelevante Fehlermeldungen abgeschlossen und die technische Ausrüstung ist aktiv und funktioniert fehlerfrei.
 
-3.2.3 Bei der geplanten Beendigung des Fernlenkens müssen die Anforderungen der Buchstaben a und b erfüllt sein.a)Die Beendigung des Fernlenkens muss für Fahrzeuginsassen eindeutig durch ein akustisches Signal erkennbar sein. Befindet sich keine Person im Kraftfahrzeug, entfällt diese Anforderung.b)Die dauerhafte Beendigung des Fernlenkens muss für Fahrzeuginsassen dauerhaft erkennbar sein. Befindet sich keine Person im Kraftfahrzeug, entfällt diese Anforderung. Die Beendigung des Fernlenkens muss für Fahrzeuginsassen eindeutig durch ein akustisches Signal erkennbar sein. Befindet sich keine Person im Kraftfahrzeug, entfällt diese Anforderung. Die dauerhafte Beendigung des Fernlenkens muss für Fahrzeuginsassen dauerhaft erkennbar sein. Befindet sich keine Person im Kraftfahrzeug, entfällt diese Anforderung.
+b) Die erforderlichen Datenverbindungen sind nachweislich vorhanden und funktionieren fehlerfrei. Die Systeme zur Datenverarbeitung nach Anlage 3 sind betriebsbereit.
+
+c) Das ferngelenkte Kraftfahrzeug befindet sich nachweislich im genehmigten Betriebsbereich oder auf einem privaten Betriebsgelände.
+
+d) Die zum Fernlenken erforderlichen Systeme am Leitstand sind aktiv und funktionieren fehlerfrei.
+
+e) Die fernlenkende Person ist erfolgreich authentifiziert und am Gesamtsystem angemeldet.
+
+f) Die fernlenkende Person bestätigt vor Übernahme der dynamischen Fahraufgabe ihre Einsatzbereitschaft.
+
+g) Die zur Feststellung der Fahrtüchtigkeit erforderlichen Systeme des Leitstandes stellen die Fahrtüchtigkeit der fernlenkenden Person fest.
+
+3.2.2 Während des Fernlenkens müssen die Anforderungen der Buchstaben a bis d erfüllt sein.
+
+a) Der Beginn des Fernlenkens muss für Fahrzeuginsassen des ferngelenkten Kraftfahrzeugs eindeutig durch ein visuelles und akustisches Signal erkennbar sein. Befindet sich keine Person in dem Kraftfahrzeug, entfällt diese Anforderung.
+
+b) Das Fernlenken muss Fahrzeuginsassen dauerhaft angezeigt werden. Befindet sich keine Person in dem Kraftfahrzeug, entfällt diese Anforderung.
+
+c) Ein Informationssystem für Fahrzeuginsassen muss aktiviert sein, um diesen Personen Informationen zur Verfügung stellen zu können, wie zum Beispiel über eine Panne, einen Ausfall der technischen Ausrüstung zum Fernlenken oder das Verhalten im Notfall. Befindet sich keine Person in dem Kraftfahrzeug, entfällt diese Anforderung.
+
+d) Die Fahrgeschwindigkeit des Kraftfahrzeugs muss auf 80 km/h begrenzt sein.
+
+3.2.3 Bei der geplanten Beendigung des Fernlenkens müssen die Anforderungen der Buchstaben a und b erfüllt sein.
+
+a) Die Beendigung des Fernlenkens muss für Fahrzeuginsassen eindeutig durch ein akustisches Signal erkennbar sein. Befindet sich keine Person im Kraftfahrzeug, entfällt diese Anforderung.
+
+b) Die dauerhafte Beendigung des Fernlenkens muss für Fahrzeuginsassen dauerhaft erkennbar sein. Befindet sich keine Person im Kraftfahrzeug, entfällt diese Anforderung.
 
 3.3 Automatisierte Rückfallebene und risikominimaler Zustand
 
-3.3.1 Das ferngelenkte Kraftfahrzeug muss Folgendes selbstständig erkennen: a)den Abbruch einer zum Fernlenken zwingend benötigten Datenverbindung,b)jeden Ausfall von für die dynamische Fahraufgabe relevanten Systemen oder Funktionen undc)das Erreichen der Grenzen des vorgesehenen Betriebsbereichs. den Abbruch einer zum Fernlenken zwingend benötigten Datenverbindung, jeden Ausfall von für die dynamische Fahraufgabe relevanten Systemen oder Funktionen und das Erreichen der Grenzen des vorgesehenen Betriebsbereichs.
+3.3.1 Das ferngelenkte Kraftfahrzeug muss Folgendes selbstständig erkennen:
+
+a) den Abbruch einer zum Fernlenken zwingend benötigten Datenverbindung,
+
+b) jeden Ausfall von für die dynamische Fahraufgabe relevanten Systemen oder Funktionen und
+
+c) das Erreichen der Grenzen des vorgesehenen Betriebsbereichs.
 
 3.3.2 Erkennt das ferngelenkte Kraftfahrzeug eines der in Nummer 3.3.1 Buchstabe a und b genannten Ereignisse, muss es in der Lage sein, selbstständig und ohne andere Verkehrsteilnehmende zu gefährden, einen risikominimalen Zustand zu erreichen. Erkennt das Kraftfahrzeug ein in Nummer 3.3.1 Buchstabe c genanntes Ereignis, muss es in der Lage sein, einen solchen Zustand entweder selbstständig oder durch die fernlenkende Person zu erreichen.
 
@@ -490,19 +602,33 @@ Diese Verordnung tritt am 1. Dezember 2025 in Kraft.
 
 3.3.6 Das Kraftfahrzeug kann den risikominimalen Zustand verlassen, indem die Fahraufgabe im Kraftfahrzeug übernommen wird.
 
-3.4 Notbremsassistenzsystem Das ferngelenkte Kraftfahrzeug muss mit einem Notbremsassistenzsystem ausgerüstet sein. Das Notbremsassistenzsystem ist nicht funktional identisch mit dem System zur Herbeiführung eines risikominimalen Zustands auszuführen. Das Notbremsassistenzsystem muss entsprechend der Anforderungen in den zur Typgenehmigung solcher Systeme anzuwendenden Regelungen in der jeweiligen Fassung entsprechend dem Übereinkommen vom 20. März 1958 über die Annahme einheitlicher Bedingungen für die Genehmigung der Ausrüstungsgegenstände und Teile von Kraftfahrzeugen und über die gegenseitige Anerkennung der Genehmigung (BGBl. 1965 II S. 857, 858), soweit diese von der Bundesrepublik Deutschland angewendet werden, ausgeführt sein. Ist das Notbremsassistenzsystem nicht entsprechend vorstehender Regelungen ausgeführt, so muss der Halter bei der Beantragung der Betriebserlaubnis für das ferngelenkte Kraftfahrzeug nachweisen, dass das Notbremsassistenzsystem gleichwertige Anforderungen erfüllt. Der Halter kann einen amtlich anerkannten Sachverständigen für den Kraftfahrzeugverkehr oder einen Technischen Dienst mit Gesamtfahrzeugbefugnissen der jeweiligen Fahrzeugklasse beauftragen, die Gleichwertigkeit schriftlich zu bestätigen.
+3.4 Notbremsassistenzsystem
 
-3.5 Spurhalteassistenzsystem Wird das ferngelenkte Kraftfahrzeug auf Bundesautobahnen betrieben, muss es mit einem Spurhalteassistenzsystem ausgerüstet sein. Das Spurhalteassistenzsystem ist nicht funktional identisch mit dem System zur Herbeiführung eines risikominimalen Zustands auszuführen. Das Spurhalteassistenzsystem muss entsprechend der Regelungen in der jeweiligen Fassung entsprechend dem Übereinkommen vom 20. März 1958 über die Annahme einheitlicher Bedingungen für die Genehmigung der Ausrüstungsgegenstände und Teile von Kraftfahrzeugen und über die gegenseitige Anerkennung der Genehmigung (BGBl. 1965 II S. 857, 858), soweit diese von der Bundesrepublik Deutschland angewendet werden, ausgeführt sein.
+Das ferngelenkte Kraftfahrzeug muss mit einem Notbremsassistenzsystem ausgerüstet sein. Das Notbremsassistenzsystem ist nicht funktional identisch mit dem System zur Herbeiführung eines risikominimalen Zustands auszuführen. Das Notbremsassistenzsystem muss entsprechend der Anforderungen in den zur Typgenehmigung solcher Systeme anzuwendenden Regelungen in der jeweiligen Fassung entsprechend dem Übereinkommen vom 20. März 1958 über die Annahme einheitlicher Bedingungen für die Genehmigung der Ausrüstungsgegenstände und Teile von Kraftfahrzeugen und über die gegenseitige Anerkennung der Genehmigung (BGBl. 1965 II S. 857, 858), soweit diese von der Bundesrepublik Deutschland angewendet werden, ausgeführt sein. Ist das Notbremsassistenzsystem nicht entsprechend vorstehender Regelungen ausgeführt, so muss der Halter bei der Beantragung der Betriebserlaubnis für das ferngelenkte Kraftfahrzeug nachweisen, dass das Notbremsassistenzsystem gleichwertige Anforderungen erfüllt. Der Halter kann einen amtlich anerkannten Sachverständigen für den Kraftfahrzeugverkehr oder einen Technischen Dienst mit Gesamtfahrzeugbefugnissen der jeweiligen Fahrzeugklasse beauftragen, die Gleichwertigkeit schriftlich zu bestätigen.
 
-3.6 Not-Aus-Schalter für Fahrzeuginsassen Für Fahrzeuginsassen muss es möglich sein, die ferngelenkte Fahrt in einer Gefahrensituation über einen Not-Aus-Schalter zu beenden. Bei Betätigung des Not-Aus-Schalters muss sich das ferngelenkte Kraftfahrzeug selbstständig in den risikominimalen Zustand bringen. Der Not-Aus-Schalter ist vor unbeabsichtigter Betätigung zu schützen.
+3.5 Spurhalteassistenzsystem
 
-3.7 Not-Aus-Schalter für die fernlenkende Person Für die fernlenkende Person muss es möglich sein, die Fernlenkung in einer Gefahrensituation über einen Not-Aus-Schalter zu beenden. Bei Betätigung des Not-Aus-Schalters durch die fernlenkende Person muss sich das ferngelenkte Kraftfahrzeug in den risikominimalen Zustand versetzen.
+Wird das ferngelenkte Kraftfahrzeug auf Bundesautobahnen betrieben, muss es mit einem Spurhalteassistenzsystem ausgerüstet sein. Das Spurhalteassistenzsystem ist nicht funktional identisch mit dem System zur Herbeiführung eines risikominimalen Zustands auszuführen. Das Spurhalteassistenzsystem muss entsprechend der Regelungen in der jeweiligen Fassung entsprechend dem Übereinkommen vom 20. März 1958 über die Annahme einheitlicher Bedingungen für die Genehmigung der Ausrüstungsgegenstände und Teile von Kraftfahrzeugen und über die gegenseitige Anerkennung der Genehmigung (BGBl. 1965 II S. 857, 858), soweit diese von der Bundesrepublik Deutschland angewendet werden, ausgeführt sein.
 
-3.8 Kraftfahrzeugführerplatz Ist vorgesehen, dass während des Fernlenkens Personen mit dem Kraftfahrzeug befördert werden, so ist ein Eingriff in die Fernlenkung aus dem Kraftfahrzeug heraus durch Betätigung der Hand- und Fußbedienelemente zu verhindern. Dies ist nicht zwingend vorzusehen, wenn für den Betrieb des Kraftfahrzeugs vorgesehen ist, dass eine Person im Kraftfahrzeug die Führung des Kraftfahrzeugs durch Betätigung der Hand- und Fußbedienelemente am Kraftfahrzeugführerplatz übernehmen kann.
+3.6 Not-Aus-Schalter für Fahrzeuginsassen
 
-3.9 Kennzeichnung des Kraftfahrzeugs und Notfallkontakt Auf der seitlichen Fahrzeugscheibe neben dem Sitz des Fahrzeugführers muss klar erkenntlich der Hinweis „Ferngelenktes Kraftfahrzeug“ angebracht sein. Der Hinweis muss in schwarzer Schrift mit Buchstaben, die nicht kleiner als 3 cm sind, auf weißem Grund geschrieben sein. Um die Kontaktaufnahme mit der fernlenkenden Person bei blockierten Außentüren zu ermöglichen, muss unter dem Hinweis eine Notfall-Telefonnummer angegeben sein. Die Telefonnummer muss in schwarzer Schrift mit Buchstaben, die nicht kleiner als 1 cm sind, auf weißem Grund geschrieben sein.
+Für Fahrzeuginsassen muss es möglich sein, die ferngelenkte Fahrt in einer Gefahrensituation über einen Not-Aus-Schalter zu beenden. Bei Betätigung des Not-Aus-Schalters muss sich das ferngelenkte Kraftfahrzeug selbstständig in den risikominimalen Zustand bringen. Der Not-Aus-Schalter ist vor unbeabsichtigter Betätigung zu schützen.
 
-3.10 Informationssicherheit Das Konzept zur Sicherheit im Bereich der Informationstechnologie muss alle für den Betrieb der ferngelenkten Fahrfunktion notwendigen technischen, organisatorischen, personellen und infrastrukturellen Komponenten umfassen.
+3.7 Not-Aus-Schalter für die fernlenkende Person
+
+Für die fernlenkende Person muss es möglich sein, die Fernlenkung in einer Gefahrensituation über einen Not-Aus-Schalter zu beenden. Bei Betätigung des Not-Aus-Schalters durch die fernlenkende Person muss sich das ferngelenkte Kraftfahrzeug in den risikominimalen Zustand versetzen.
+
+3.8 Kraftfahrzeugführerplatz
+
+Ist vorgesehen, dass während des Fernlenkens Personen mit dem Kraftfahrzeug befördert werden, so ist ein Eingriff in die Fernlenkung aus dem Kraftfahrzeug heraus durch Betätigung der Hand- und Fußbedienelemente zu verhindern. Dies ist nicht zwingend vorzusehen, wenn für den Betrieb des Kraftfahrzeugs vorgesehen ist, dass eine Person im Kraftfahrzeug die Führung des Kraftfahrzeugs durch Betätigung der Hand- und Fußbedienelemente am Kraftfahrzeugführerplatz übernehmen kann.
+
+3.9 Kennzeichnung des Kraftfahrzeugs und Notfallkontakt
+
+Auf der seitlichen Fahrzeugscheibe neben dem Sitz des Fahrzeugführers muss klar erkenntlich der Hinweis „Ferngelenktes Kraftfahrzeug“ angebracht sein. Der Hinweis muss in schwarzer Schrift mit Buchstaben, die nicht kleiner als 3 cm sind, auf weißem Grund geschrieben sein. Um die Kontaktaufnahme mit der fernlenkenden Person bei blockierten Außentüren zu ermöglichen, muss unter dem Hinweis eine Notfall-Telefonnummer angegeben sein. Die Telefonnummer muss in schwarzer Schrift mit Buchstaben, die nicht kleiner als 1 cm sind, auf weißem Grund geschrieben sein.
+
+3.10 Informationssicherheit
+
+Das Konzept zur Sicherheit im Bereich der Informationstechnologie muss alle für den Betrieb der ferngelenkten Fahrfunktion notwendigen technischen, organisatorischen, personellen und infrastrukturellen Komponenten umfassen.
 
 3.11 Funkverbindungen
 
@@ -514,13 +640,29 @@ Diese Verordnung tritt am 1. Dezember 2025 in Kraft.
 
 3.11.4 Hinsichtlich der Cybersicherheit des Kraftfahrzeugs selbst ist grundsätzlicher Schutz vor Cyberangriffen nach dem Stand der Technik umzusetzen. Insbesondere müssen die Schlüsselspeicher der Kraftfahrzeuge ein adäquates Schutzniveau nach dem Stand der Technik aufweisen. Dies soll durch eine Schwachstellenanalyse in geeigneter Prüftiefe durch ein Zertifikat der Erfüllung der Anforderungen der Common Criteria (CC) nach ISO/IEC 15408: 2022, Ausgabe August 2022 durch die ISO und die bei der Beuth-Verlag GmbH, Berlin, zu beziehen und bei der Deutschen Nationalbibliothek archivmäßig gesichert niedergelegt ist, nachgewiesen werden. Darüber hinaus sollten die Vertrauensanker sicher im Schlüsselspeicher eingebracht werden, damit die Prüfung der eingesetzten Zertifikatskette auf sichere Weise erfolgen kann.
 
-4 Anforderungen an den Leitstand Der Leitstand hat der fernlenkenden Person die Steuerung des Kraftfahrzeugs aus der Ferne zu ermöglichen. Der Leitstand muss die Anforderungen der Buchstaben a bis d erfüllen.a)Der Leitstand stellt der fernlenkenden Person die zur Ausführung der dynamischen Fahraufgabe notwendigen Informationen bereit.b)Der Leitstand ermöglicht der fernlenkenden Person die Steuerung des ferngelenkten Kraftfahrzeugs mittels geeigneter Hand- und Fußbedienelemente nach Nummer 4.8.c)Der Leitstand unterstützt die fernlenkende Person in der konzentrierten und sicheren Ausführung ihrer Aufgaben.d)Der Leitstand ist während der Fernlenkung von Kraftfahrzeugen ortsfest. Der Leitstand stellt der fernlenkenden Person die zur Ausführung der dynamischen Fahraufgabe notwendigen Informationen bereit. Der Leitstand ermöglicht der fernlenkenden Person die Steuerung des ferngelenkten Kraftfahrzeugs mittels geeigneter Hand- und Fußbedienelemente nach Nummer 4.8. Der Leitstand unterstützt die fernlenkende Person in der konzentrierten und sicheren Ausführung ihrer Aufgaben. Der Leitstand ist während der Fernlenkung von Kraftfahrzeugen ortsfest.
+4 Anforderungen an den Leitstand
 
-4.1 Authentisierung der fernlenkenden Person Vor Beginn des Fernlenkens hat sich die fernlenkende Person am Leitstand mit einem persönlichen Schlüssel anzumelden und zu authentisieren. Der persönliche Schlüssel der fernlenkenden Person ist durch entsprechende Sicherungsmaßnahmen gegen unbefugten Zugriff zu schützen.
+Der Leitstand hat der fernlenkenden Person die Steuerung des Kraftfahrzeugs aus der Ferne zu ermöglichen. Der Leitstand muss die Anforderungen der Buchstaben a bis d erfüllen.
+
+a) Der Leitstand stellt der fernlenkenden Person die zur Ausführung der dynamischen Fahraufgabe notwendigen Informationen bereit.
+
+b) Der Leitstand ermöglicht der fernlenkenden Person die Steuerung des ferngelenkten Kraftfahrzeugs mittels geeigneter Hand- und Fußbedienelemente nach Nummer 4.8.
+
+c) Der Leitstand unterstützt die fernlenkende Person in der konzentrierten und sicheren Ausführung ihrer Aufgaben.
+
+d) Der Leitstand ist während der Fernlenkung von Kraftfahrzeugen ortsfest.
+
+4.1 Authentisierung der fernlenkenden Person
+
+Vor Beginn des Fernlenkens hat sich die fernlenkende Person am Leitstand mit einem persönlichen Schlüssel anzumelden und zu authentisieren. Der persönliche Schlüssel der fernlenkenden Person ist durch entsprechende Sicherungsmaßnahmen gegen unbefugten Zugriff zu schützen.
 
 4.2 Automatische Leitstandüberwachung
 
-4.2.1 Der Leitstand ist mit einer Einrichtung zu versehen, welche die Fahrtüchtigkeit der fernlenkenden Person fortwährend überprüft. Die Fahrtüchtigkeit der fernlenkenden Person ist festgestellt, wenn a)die fernlenkende Person im für die Ausführung der Steuerung vorgesehenen Platz des Leitstandes anwesend und aufmerksam ist undb)vor Beginn der Arbeitszeit durch einen Test der Atemalkoholkonzentration der fernlenkenden Person festgestellt wurde, dass die Person nicht unter Einfluss von Alkohol steht. die fernlenkende Person im für die Ausführung der Steuerung vorgesehenen Platz des Leitstandes anwesend und aufmerksam ist und vor Beginn der Arbeitszeit durch einen Test der Atemalkoholkonzentration der fernlenkenden Person festgestellt wurde, dass die Person nicht unter Einfluss von Alkohol steht.
+4.2.1 Der Leitstand ist mit einer Einrichtung zu versehen, welche die Fahrtüchtigkeit der fernlenkenden Person fortwährend überprüft. Die Fahrtüchtigkeit der fernlenkenden Person ist festgestellt, wenn
+
+a) die fernlenkende Person im für die Ausführung der Steuerung vorgesehenen Platz des Leitstandes anwesend und aufmerksam ist und
+
+b) vor Beginn der Arbeitszeit durch einen Test der Atemalkoholkonzentration der fernlenkenden Person festgestellt wurde, dass die Person nicht unter Einfluss von Alkohol steht.
 
 4.2.2 Wird die Anwesenheit der fernlenkenden Person nicht festgestellt, muss sich das ferngelenkte Kraftfahrzeug in den risikominimalen Zustand versetzen. Wird die Aufmerksamkeit der fernlenkenden Person nicht festgestellt, ist die fernlenkende Person zunächst durch geeignete Maßnahmen, insbesondere Signale, zu warnen. Reagiert die fernlenkende Person nicht auf diese Maßnahmen, muss sich das ferngelenkte Kraftfahrzeug in den risikominimalen Zustand versetzen.
 
@@ -542,7 +684,9 @@ Diese Verordnung tritt am 1. Dezember 2025 in Kraft.
 
 4.4.4 Ferngelenkte Kraftfahrzeuge der Klassen M2, M3, N2 und N3 müssen mit Anfahrinformationssystemen ausgestattet sein. Diese Anfahrinformationssysteme müssen die Anforderungen nach UN-Regelung Nr. 159 – Einheitliche Bedingungen für die Genehmigung von Kraftfahrzeugen hinsichtlich des Anfahrinformationssystems zur Erkennung von Fußgängern und Fahrradfahrern (ABl. L 184 vom 25.5.2021, S. 62) erfüllen. Im Antrag auf Erteilung der Betriebserlaubnis für das ferngelenkte Kraftfahrzeug ist nachzuweisen, dass der dargestellte Sichtkanal der fernlenkenden Person die sichere Steuerung des ferngelenkten Kraftfahrzeugs ermöglicht.
 
-4.5 Rückwärtige Sicht Für Rückwärtsfahrten ist ein Sichtfeld darzustellen, das den in Nummer 15.2. der UN-Regelung Nr. 158 – Einheitliche Vorschriften für die Genehmigung von Einrichtungen zum Rückwärtsfahren und von Kraftfahrzeugen hinsichtlich der Wahrnehmung ungeschützter Verkehrsteilnehmer hinter dem Kraftfahrzeug durch den Kraftfahrzeugführer (ABl. L 184 vom 25.5.2021, S. 20) genannten Anforderungen entspricht.
+4.5 Rückwärtige Sicht
+
+Für Rückwärtsfahrten ist ein Sichtfeld darzustellen, das den in Nummer 15.2. der UN-Regelung Nr. 158 – Einheitliche Vorschriften für die Genehmigung von Einrichtungen zum Rückwärtsfahren und von Kraftfahrzeugen hinsichtlich der Wahrnehmung ungeschützter Verkehrsteilnehmer hinter dem Kraftfahrzeug durch den Kraftfahrzeugführer (ABl. L 184 vom 25.5.2021, S. 20) genannten Anforderungen entspricht.
 
 4.6 Indirekte Sicht
 
@@ -550,15 +694,21 @@ Diese Verordnung tritt am 1. Dezember 2025 in Kraft.
 
 4.6.2 Die Darstellung der Sichtfelder muss die Anforderungen nach UN-Regelung Nr. 46 der Wirtschaftskommission für Europa der Vereinten Nationen (UNECE) – Einheitliche Bedingungen für die Genehmigung von Einrichtungen für indirekte Sicht und von Kraftfahrzeugen hinsichtlich der Anbringung solcher Einrichtungen (ABl. L 237 vom 8.8.2014, S. 24), erfüllen. Abweichend von der Vorschrift der UN-Regelung, diese Sichtfelder durch den Einsatz von Spiegeln zu erzeugen, müssen die Sichtfelder nicht durch den Einsatz von Spiegeln erzeugt werden. Die Zuordnung der erforderlichen Sichtfelder entsprechend Nummer 15.2.1.1.1 UN-Regelung Nr. 46 zur Kraftfahrzeugklasse des ferngelenkten Kraftfahrzeugs bleibt bestehen. Die zur Bemessung der Sichtfelder nötigen Augenpunkte des Fahrers dürfen in normaler Fahrtrichtung vorwärts und parallel zur Kraftfahrzeugachse in Längsrichtung bis zum vordersten Punkt des Kraftfahrzeugs auf der Kraftfahrzeugachse verschoben werden.
 
-4.7 Darstellung der Abmessungen des ferngelenkten Kraftfahrzeugs Sollten die äußeren Kraftfahrzeugmaße in der Darstellung der direkten Sicht nach vorn nicht klar zu erkennen sein, müssen die äußeren Kraftfahrzeugmaße in der Darstellung der direkten Sicht nach vorn sinnbildlich dargestellt werden.
+4.7 Darstellung der Abmessungen des ferngelenkten Kraftfahrzeugs
 
-4.8 Anforderungen an die Anzeigen, akustischen Signale und Bedienelemente des Leitstandes Die Anzeigen, die akustischen Signale sowie die Handbedien- und Fußbedienelemente des Leitstandes müssen die Anforderungen der Vorschriften erfüllen, die für dasjenige Kraftfahrzeug gelten, von dem das ferngelenkte Kraftfahrzeug abgeleitet ist. Die Bedienelemente sind so zu realisieren, dass die haptische Wahrnehmung der fernlenkenden Person unterstützt wird, insbesondere bezüglich der Wahrnehmung von Bremsdruck und von Lenkwiderständen.
+Sollten die äußeren Kraftfahrzeugmaße in der Darstellung der direkten Sicht nach vorn nicht klar zu erkennen sein, müssen die äußeren Kraftfahrzeugmaße in der Darstellung der direkten Sicht nach vorn sinnbildlich dargestellt werden.
 
-4.9 Anforderungen an die Audiowiedergabe Um der fernlenkenden Person eine ganzheitliche Wahrnehmung der Umgebung des ferngelenkten Kraftfahrzeugs zu vermitteln, muss der Leitstand Geräusche aus der Umgebung des ferngelenkten Kraftfahrzeugs am Kraftfahrzeugführerplatz wiedergeben. Die Geräusche sind in einer Form wiederzugeben, die die räumliche Wahrnehmung des ferngelenkten Kraftfahrzeugs in dessen Umgebung unterstützt. Die Wiedergabe darf nicht abschaltbar sein.
+4.8 Anforderungen an die Anzeigen, akustischen Signale und Bedienelemente des Leitstandes
 
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 16.7.2025 I Nr. 176 +++)
+Die Anzeigen, die akustischen Signale sowie die Handbedien- und Fußbedienelemente des Leitstandes müssen die Anforderungen der Vorschriften erfüllen, die für dasjenige Kraftfahrzeug gelten, von dem das ferngelenkte Kraftfahrzeug abgeleitet ist. Die Bedienelemente sind so zu realisieren, dass die haptische Wahrnehmung der fernlenkenden Person unterstützt wird, insbesondere bezüglich der Wahrnehmung von Bremsdruck und von Lenkwiderständen.
 
-### Anlage 2 — (zu § 7 Absatz 2 Satz 1 Nummer 2, § 8 Absatz 2 Nummer 1, § 9 Absatz 2)
+4.9 Anforderungen an die Audiowiedergabe
+
+Um der fernlenkenden Person eine ganzheitliche Wahrnehmung der Umgebung des ferngelenkten Kraftfahrzeugs zu vermitteln, muss der Leitstand Geräusche aus der Umgebung des ferngelenkten Kraftfahrzeugs am Kraftfahrzeugführerplatz wiedergeben. Die Geräusche sind in einer Form wiederzugeben, die die räumliche Wahrnehmung des ferngelenkten Kraftfahrzeugs in dessen Umgebung unterstützt. Die Wiedergabe darf nicht abschaltbar sein.
+
+### Anlage 2 — (zu § 7 Absatz 2 Satz 1 Nummer 2, § 8 Absatz 2 Nummer 1, § 9 Absatz 2) Voraussetzungen für die Erteilung der Betriebsbereichsgenehmigung
+
+(Fundstelle: BGBl. 2025 I Nr. 176, S. 19 - 20)
 
 1 Antragsdokumente für die Betriebsbereichsgenehmigung
 
@@ -568,11 +718,43 @@ Diese Verordnung tritt am 1. Dezember 2025 in Kraft.
 
 1.3 Die vom Halter einzureichenden Unterlagen für den Antrag auf die Betriebsbereichsgenehmigung müssen eine eindeutige Kennzeichnung der zum Betriebsbereich gehörenden Straßenabschnitte (z. B. Koordinatensystem ETRS 89/UTM) enthalten. Diese Kennzeichnung ist in geordneten Planunterlagen darzustellen. Die Planunterlagen sind in einem sinnvollen Maßstab auszuführen sowie mit einem einheitlichen Plankopf und einer Legende auszustatten.
 
-1.4 Insbesondere müssen die vom Halter einzureichenden Unterlagen für den Antrag auf die Betriebsbereichsgenehmigung folgende Informationen zum Betriebsbereich enthalten: a)Fahrbahngeometrie,b)Geschwindigkeitsbeschränkungen,c)Topografie,d)Einrichtungen des öffentlichen Personennahverkehrs,e)schutzwürdige Einrichtungen wie Kindergärten, Kindertagesstätten, Spielplätze, hochfrequentierte Schulwege, allgemeinbildende Schulen, Förderschulen, Alten- und Pflegeheime, Einrichtungen für Menschen mit Behinderungen oder Krankenhäuser,f)Gefahrstellen,g)Bahnübergänge,h)digitale Kommunikationseinrichtungen der Infrastruktur,i)Verwaltungsgrenzen auf Gemeindeebene (flurstückscharf),j)zu befahrende Richtungen,k)Verbindungsrampen,l)Netzabdeckung mit verfügbarer Bandbreite bei Nutzung von Mobilfunk undm)Erläuterungen zum Verfahren der Ermittlung der Netzabdeckung. Fahrbahngeometrie, Geschwindigkeitsbeschränkungen, Topografie, Einrichtungen des öffentlichen Personennahverkehrs, schutzwürdige Einrichtungen wie Kindergärten, Kindertagesstätten, Spielplätze, hochfrequentierte Schulwege, allgemeinbildende Schulen, Förderschulen, Alten- und Pflegeheime, Einrichtungen für Menschen mit Behinderungen oder Krankenhäuser, Gefahrstellen, Bahnübergänge, digitale Kommunikationseinrichtungen der Infrastruktur, Verwaltungsgrenzen auf Gemeindeebene (flurstückscharf), zu befahrende Richtungen, Verbindungsrampen, Netzabdeckung mit verfügbarer Bandbreite bei Nutzung von Mobilfunk und Erläuterungen zum Verfahren der Ermittlung der Netzabdeckung.
+1.4 Insbesondere müssen die vom Halter einzureichenden Unterlagen für den Antrag auf die Betriebsbereichsgenehmigung folgende Informationen zum Betriebsbereich enthalten:
+
+a) Fahrbahngeometrie,
+
+b) Geschwindigkeitsbeschränkungen,
+
+c) Topografie,
+
+d) Einrichtungen des öffentlichen Personennahverkehrs,
+
+e) schutzwürdige Einrichtungen wie Kindergärten, Kindertagesstätten, Spielplätze, hochfrequentierte Schulwege, allgemeinbildende Schulen, Förderschulen, Alten- und Pflegeheime, Einrichtungen für Menschen mit Behinderungen oder Krankenhäuser,
+
+f) Gefahrstellen,
+
+g) Bahnübergänge,
+
+h) digitale Kommunikationseinrichtungen der Infrastruktur,
+
+i) Verwaltungsgrenzen auf Gemeindeebene (flurstückscharf),
+
+j) zu befahrende Richtungen,
+
+k) Verbindungsrampen,
+
+l) Netzabdeckung mit verfügbarer Bandbreite bei Nutzung von Mobilfunk und
+
+m) Erläuterungen zum Verfahren der Ermittlung der Netzabdeckung.
 
 2 Eignung des Betriebsbereichs
 
-2.1 Der Betriebsbereich für das ferngelenkte Kraftfahrzeug ist geeignet, wenn die zuständige Behörde feststellt, dass a)die Fahraufgabe im Betriebsbereich ferngelenkt bewältigt werden kann,b)durch das Fernlenken des Kraftfahrzeugs in diesem Betriebsbereich weder die Sicherheit und Leichtigkeit des Straßenverkehrs beeinträchtigt noch Leib und Leben von Personen über das allgemeine Risiko einer Beeinträchtigung durch den für den beantragten Betriebsbereich ortsüblichen Straßenverkehr hinaus erheblich gefährdet werden undc)sonstige öffentliche Belange, etwa Belange des Immissionsschutzes, der Genehmigung nicht entgegenstehen. die Fahraufgabe im Betriebsbereich ferngelenkt bewältigt werden kann, durch das Fernlenken des Kraftfahrzeugs in diesem Betriebsbereich weder die Sicherheit und Leichtigkeit des Straßenverkehrs beeinträchtigt noch Leib und Leben von Personen über das allgemeine Risiko einer Beeinträchtigung durch den für den beantragten Betriebsbereich ortsüblichen Straßenverkehr hinaus erheblich gefährdet werden und sonstige öffentliche Belange, etwa Belange des Immissionsschutzes, der Genehmigung nicht entgegenstehen.
+2.1 Der Betriebsbereich für das ferngelenkte Kraftfahrzeug ist geeignet, wenn die zuständige Behörde feststellt, dass
+
+a) die Fahraufgabe im Betriebsbereich ferngelenkt bewältigt werden kann,
+
+b) durch das Fernlenken des Kraftfahrzeugs in diesem Betriebsbereich weder die Sicherheit und Leichtigkeit des Straßenverkehrs beeinträchtigt noch Leib und Leben von Personen über das allgemeine Risiko einer Beeinträchtigung durch den für den beantragten Betriebsbereich ortsüblichen Straßenverkehr hinaus erheblich gefährdet werden und
+
+c) sonstige öffentliche Belange, etwa Belange des Immissionsschutzes, der Genehmigung nicht entgegenstehen.
 
 2.2 Zur Feststellung der Geeignetheit des Betriebsbereichs sind insbesondere die Eigenschaften des Gesamtsystems zum Fernlenken mit den im Betriebsbereich tatsächlich auftretenden oder möglichen Anforderungen abzugleichen. Ebenso ist zu prüfen, inwieweit statistisch bekannte besondere Witterungserscheinungen, insbesondere Nebel, Schneeverwehungen und Sandstürme, die Anforderungen des Betriebsbereichs beeinflussen.
 
@@ -580,15 +762,51 @@ Diese Verordnung tritt am 1. Dezember 2025 in Kraft.
 
 2.4 In aufgrund der Funkabdeckung als kritisch einzuschätzenden Bereichen, insbesondere in Tunnelabschnitten oder engen Häuserschluchten, ist zu prüfen, ob diese Bereiche zur ferngelenkten Fahrt geeignet sind. Ebenso ist zu überprüfen, wie das Gesamtsystem zum Fernlenken reagiert, wenn die Grenze des Betriebsbereichs überschritten wird. Die Umsetzung des risikominimalen Zustands ist unter realen Bedingungen im Betriebsbereich zu überprüfen.
 
-3 Möglichkeit zur Anpassung des Antrags auf Erteilung einer Betriebsbereichsgenehmigung Wenn die zuständige Behörde feststellt, dass die Fahraufgabe im Betriebsbereich nicht bewältigt werden kann, gibt die zuständige Behörde dem Halter die Möglichkeit, seinen Antrag auf Erteilung einer Betriebsbereichsgenehmigung anzupassen.
+3 Möglichkeit zur Anpassung des Antrags auf Erteilung einer Betriebsbereichsgenehmigung
 
-### Anlage 3 — (zu § 15 Absatz 1, 4 und 5, Anlage 1)
+Wenn die zuständige Behörde feststellt, dass die Fahraufgabe im Betriebsbereich nicht bewältigt werden kann, gibt die zuständige Behörde dem Halter die Möglichkeit, seinen Antrag auf Erteilung einer Betriebsbereichsgenehmigung anzupassen.
 
-1 Datensätze und Datenformate Die folgende Tabelle legt die erforderlichen Datensätze und Datenformate fest. Die zeitliche Auflösung der gespeicherten Daten richtet sich grundsätzlich nach der im System des ferngelenkten Kraftfahrzeugs oder des Leitstandes verfügbaren Auflösung der Daten. Die zeitliche Auflösung der gespeicherten Daten muss hoch genug sein, um eine Analyse der Ereignisse zu ermöglichen. Besondere Anforderungen an die zeitliche Auflösung sind der Spalte 3 der nachfolgenden Tabelle zu entnehmen.Lfd. NummerSpalte 1: DatenSpalte 2: DatenformatSpalte 3: Zeitliche Auflösung1.FahrzeugidentifizierungsnummerAlphanumerische Zeichen [A–Z; 0–9] Beispiel: AAAAAA654398GFRDEZu Beginn einer Speicherung und bei Änderungen2.PositionsdatenBreiten- und Längengrad [±ddd.ddddd°, Angabe in ±Graden (°) und Dezimalgraden, 5 Nachkommastellen] Höhenangaben in Metern Ausgabe im Globalen Positionsbestimmungssystem – Austauschformat als Abfolge von Punkten, in denen eine Änderung der Fortbewegungsrichtung erfolgte; Angabe des (Karten-)BezugssystemsSystemauflösung3.Datum und Zeit des Beginns/Endes des Fernlenkens, fortlaufende Nummerierung der ferngelenkten FahrtenDatum (Jahr-Monat-Tag), Zeit (Stunde:Minute:Sekunde), Nummer der Fahrt Beispiel: 2019-07-16, 05:25:12, Fahrt 108Zu Beginn einer Speicherung und bei Änderungen4.Fernlenkende PersonZertifikatsdetails, insbesondere Name und Gültigkeit des ZertifikatesZu Beginn einer Speicherung und bei Änderungen5.Systemüberwachungsdaten und Fehlerspeichereinträge samt SoftwarestandAlphanumerische Zeichen [A–Z; 0--9] samt Erklärung Beispiel: P0601 Motorsteuergerät – Speicher PrüfsummenfehlerZu Beginn einer Speicherung und bei Änderungen6.Umwelt- und WetterbedingungenTemperatur (°C), Helligkeit/Beleuchtungsstärke (Lux), Stellung des Scheibenwischers (eingeschaltet/ausgeschaltet)Systemauflösung7.Vernetzung und DatenübertragungVernetzungsparameter, mindestens Latenzzeiten nach Anlage 1 Nummer 2.1 bis 2.5 und verfügbare BandbreiteSystemauflösung8.Aktivierte aktive sowie passive Sicherheitssysteme und Auslösung dieser SystemeBeispiel: AEBS Notbremsassistenzsystem – Notbremsung 1,2 SekundenSystemauflösung9.Geschwindigkeit des ferngelenkten KraftfahrzeugsNumerischer Wert in Meter pro SekundeSystemauflösung10.Längs- und Querbeschleunigung des ferngelenkten KraftfahrzeugsNumerischer Wert in Meter pro Sekunde zum QuadratSystemauflösung11.Spannungsversorgung des ferngelenkten KraftfahrzeugsNumerischer Wert in Volt für Bordsysteme und technische Ausrüstung zum FernlenkenSystemauflösung12.Von extern an das ferngelenkte Kraftfahrzeug gesendete Befehle und InformationenBefehle sind im gesendeten Format zu speichern. Für Informationen sind Metadaten zu speichern: Dateigröße, Dateiformat, Quelle, Ziel, ÜbertragungszeitpunktZu Beginn einer Speicherung und bei Änderungen13.Status der lichttechnischen EinrichtungenIdentifikation der lichttechnischen Einrichtung, Status der lichttechnischen Einrichtung (eingeschaltet/ausgeschaltet)Systemauflösung14.Einleitung des risikominimalen ZustandsDatum (Jahr-Monat-Tag), Zeit (Stunde:Minute:Sekunde), Nummer der Fahrt Beispiel: 2019-07-16, 05:25:12, Fahrt 108Systemauflösung15.Übernahme der dynamischen Fahraufgabe durch eine lenkende Person im KraftfahrzeugDatum (Jahr-Monat-Tag), Zeit (Stunde:Minute:Sekunde), Nummer der Fahrt Beispiel: 2019-07-16, 05:25:12, Fahrt 108Systemauflösung
+### Anlage 3 — (zu § 15 Absatz 1, 4 und 5, Anlage 1) Anforderungen an die Datenverarbeitung
+
+(Fundstelle: BGBl. 2025 I Nr. 176, S. 21 - 22)
+
+1 Datensätze und Datenformate
+
+Die folgende Tabelle legt die erforderlichen Datensätze und Datenformate fest. Die zeitliche Auflösung der gespeicherten Daten richtet sich grundsätzlich nach der im System des ferngelenkten Kraftfahrzeugs oder des Leitstandes verfügbaren Auflösung der Daten. Die zeitliche Auflösung der gespeicherten Daten muss hoch genug sein, um eine Analyse der Ereignisse zu ermöglichen. Besondere Anforderungen an die zeitliche Auflösung sind der Spalte 3 der nachfolgenden Tabelle zu entnehmen.
+
+| Lfd. Nummer | Spalte 1: Daten | Spalte 2: Datenformat | Spalte 3: Zeitliche Auflösung |
+| --- | --- | --- | --- |
+| 1. | Fahrzeugidentifizierungsnummer | Alphanumerische Zeichen [A–Z; 0–9] Beispiel: AAAAAA654398GFRDE | Zu Beginn einer Speicherung und bei Änderungen |
+| 2. | Positionsdaten | Breiten- und Längengrad [±ddd.ddddd°, Angabe in ±Graden (°) und Dezimalgraden, 5 Nachkommastellen] Höhenangaben in Metern Ausgabe im Globalen Positionsbestimmungssystem – Austauschformat als Abfolge von Punkten, in denen eine Änderung der Fortbewegungsrichtung erfolgte; Angabe des (Karten-)Bezugssystems | Systemauflösung |
+| 3. | Datum und Zeit des Beginns/Endes des Fernlenkens, fortlaufende Nummerierung der ferngelenkten Fahrten | Datum (Jahr-Monat-Tag), Zeit (Stunde:Minute:Sekunde), Nummer der Fahrt Beispiel: 2019-07-16, 05:25:12, Fahrt 108 | Zu Beginn einer Speicherung und bei Änderungen |
+| 4. | Fernlenkende Person | Zertifikatsdetails, insbesondere Name und Gültigkeit des Zertifikates | Zu Beginn einer Speicherung und bei Änderungen |
+| 5. | Systemüberwachungsdaten und Fehlerspeichereinträge samt Softwarestand | Alphanumerische Zeichen [A–Z; 0--9] samt Erklärung Beispiel: P0601 Motorsteuergerät – Speicher Prüfsummenfehler | Zu Beginn einer Speicherung und bei Änderungen |
+| 6. | Umwelt- und Wetterbedingungen | Temperatur (°C), Helligkeit/Beleuchtungsstärke (Lux), Stellung des Scheibenwischers (eingeschaltet/ausgeschaltet) | Systemauflösung |
+| 7. | Vernetzung und Datenübertragung | Vernetzungsparameter, mindestens Latenzzeiten nach Anlage 1 Nummer 2.1 bis 2.5 und verfügbare Bandbreite | Systemauflösung |
+| 8. | Aktivierte aktive sowie passive Sicherheitssysteme und Auslösung dieser Systeme | Beispiel: AEBS Notbremsassistenzsystem – Notbremsung 1,2 Sekunden | Systemauflösung |
+| 9. | Geschwindigkeit des ferngelenkten Kraftfahrzeugs | Numerischer Wert in Meter pro Sekunde | Systemauflösung |
+| 10. | Längs- und Querbeschleunigung des ferngelenkten Kraftfahrzeugs | Numerischer Wert in Meter pro Sekunde zum Quadrat | Systemauflösung |
+| 11. | Spannungsversorgung des ferngelenkten Kraftfahrzeugs | Numerischer Wert in Volt für Bordsysteme und technische Ausrüstung zum Fernlenken | Systemauflösung |
+| 12. | Von extern an das ferngelenkte Kraftfahrzeug gesendete Befehle und Informationen | Befehle sind im gesendeten Format zu speichern. Für Informationen sind Metadaten zu speichern: Dateigröße, Dateiformat, Quelle, Ziel, Übertragungszeitpunkt | Zu Beginn einer Speicherung und bei Änderungen |
+| 13. | Status der lichttechnischen Einrichtungen | Identifikation der lichttechnischen Einrichtung, Status der lichttechnischen Einrichtung (eingeschaltet/ausgeschaltet) | Systemauflösung |
+| 14. | Einleitung des risikominimalen Zustands | Datum (Jahr-Monat-Tag), Zeit (Stunde:Minute:Sekunde), Nummer der Fahrt Beispiel: 2019-07-16, 05:25:12, Fahrt 108 | Systemauflösung |
+| 15. | Übernahme der dynamischen Fahraufgabe durch eine lenkende Person im Kraftfahrzeug | Datum (Jahr-Monat-Tag), Zeit (Stunde:Minute:Sekunde), Nummer der Fahrt Beispiel: 2019-07-16, 05:25:12, Fahrt 108 | Systemauflösung |
 
 2 Speicherung und Übertragung
 
-2.1 Die in Nummer 1 genannten Daten müssen zum Zeitpunkt der Ereignisse nach den Buchstaben a bis f im ferngelenkten Kraftfahrzeug gespeichert werden: a)Beginn und Abschluss des Fernlenkens,b)Störungen im Betriebsablauf, technische Störungen des Gesamtsystems, insbesondere Abbruch der Funkverbindung während des Betriebs,c)Beinahe-Unfall und Unfall-Szenarien,d)Konfliktszenarien, insbesondere Verlassen des Fahrstreifens aufgrund von Fahrtverzug,e)Einleitung des risikominimalen Zustands undf)Übernahme der dynamischen Fahraufgabe durch eine lenkende Person im Kraftfahrzeug. Beginn und Abschluss des Fernlenkens, Störungen im Betriebsablauf, technische Störungen des Gesamtsystems, insbesondere Abbruch der Funkverbindung während des Betriebs, Beinahe-Unfall und Unfall-Szenarien, Konfliktszenarien, insbesondere Verlassen des Fahrstreifens aufgrund von Fahrtverzug, Einleitung des risikominimalen Zustands und Übernahme der dynamischen Fahraufgabe durch eine lenkende Person im Kraftfahrzeug.
+2.1 Die in Nummer 1 genannten Daten müssen zum Zeitpunkt der Ereignisse nach den Buchstaben a bis f im ferngelenkten Kraftfahrzeug gespeichert werden:
+
+a) Beginn und Abschluss des Fernlenkens,
+
+b) Störungen im Betriebsablauf, technische Störungen des Gesamtsystems, insbesondere Abbruch der Funkverbindung während des Betriebs,
+
+c) Beinahe-Unfall und Unfall-Szenarien,
+
+d) Konfliktszenarien, insbesondere Verlassen des Fahrstreifens aufgrund von Fahrtverzug,
+
+e) Einleitung des risikominimalen Zustands und
+
+f) Übernahme der dynamischen Fahraufgabe durch eine lenkende Person im Kraftfahrzeug.
 
 2.2 Für die Ereignisse nach Nummer 2.1 Buchstabe b bis f sind die Daten jeweils für einen Zeitraum zu speichern, der zehn Sekunden vor dem Ereignis beginnt und zehn Sekunden nach dem Ereignis endet.
 

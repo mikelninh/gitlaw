@@ -22,6 +22,8 @@
 
 4. Forderungen oder Finanzinstrumente aus dem Vermögen der Unternehmen nach Nummer 1 oder Nummer 3 sowie Verbindlichkeiten gegenüber Dritten, deren Erfüllung von dem betreffenden Unternehmen nach Nummer 1 oder Nummer 3 geschuldet wird und die in sachlichem Zusammenhang zu den zu enteignenden Forderungen oder Wertpapieren stehen, einschließlich Forderungen und Verbindlichkeiten aus Derivate-, Pensions- und ähnlichen Geschäften.
 
+Satz 1 Nummer 1 und 3 gilt nicht für Unternehmen des Finanzsektors, die in der Rechtsform einer juristischen Person des öffentlichen Rechts geführt werden oder an denen ausschließlich juristische Personen des öffentlichen Rechts unmittelbar oder mittelbar beteiligt sind. Wird ein Unternehmen des Finanzsektors in der Rechtsform einer Kommanditgesellschaft geführt, gelten auch die Anteile an Komplementären als Anteile im Sinne des Satzes 1 Nummer 1. Entsprechendes gilt, wenn Tochterunternehmen im Sinne des Satzes 1 Nummer 3 in der Rechtsform einer Kommanditgesellschaft geführt werden.
+
 (3) Die Enteignungsgegenstände werden auf Enteignungsbegünstigte übertragen. Enteignungsbegünstigte sind:
 
 1. der Finanzmarktstabilisierungsfonds nach § 1 des Stabilisierungsfondsgesetzes (Fonds),
@@ -32,7 +34,13 @@
 
 1. Die Enteignung ist nur zulässig, wenn sie für die Sicherung der Finanzmarktstabilität erforderlich ist und andere rechtlich und wirtschaftlich zumutbare Lösungen in dem für die Sicherung erforderlichen Zeitraum nicht mehr zur Verfügung stehen, mit denen die Finanzmarktstabilität gleichermaßen, aber auf weniger einschneidende Weise gesichert werden kann.
 
-2. Voraussetzung für eine Enteignung nach Nummer 1 ist insbesondere, dass a)die Sicherung der Finanzmarktstabilität eine Stabilisierung von Unternehmen nach Absatz 2 Satz 1 Nummer 1 oder Nummer 3 erfordert (Systemrelevanz),b)für eine rechtssichere, nachhaltige und wirtschaftlich zumutbare Stabilisierung von Unternehmen nach Absatz 2 Satz 1 Nummer 1 oder Nummer 3 Stabilisierungsmaßnahmen nach dem Stabilisierungsfondsgesetz nicht ausreichen,c)eine Übertragung des Enteignungsgegenstandes auf den Enteignungsbegünstigten in dem für die Sicherung der Finanzmarktstabilität erforderlichen Zeitraum rechtssicher und zu wirtschaftlich zumutbaren Bedingungen nicht auf weniger einschneidende Weise, insbesondere nicht durch Maßnahmen nach dem Wirtschaftsstabilisierungsbeschleunigungsgesetz erreicht werden kann (alternativer Erwerb). Eine Enteignung ist nur zulässig, wenn sich die Enteignungsbehörde zuvor um den alternativen Erwerb vergeblich bemüht hat oder dieser angesichts der Dringlichkeit keine ausreichende Aussicht auf Erfolg hat. Voraussetzung für die Enteignung ist insbesondere, dass für eine entsprechende Kapitalmaßnahme in der Hauptversammlung die erforderliche Mehrheit nicht erreicht worden ist oder der Beschluss nicht rechtzeitig eingetragen wird. die Sicherung der Finanzmarktstabilität eine Stabilisierung von Unternehmen nach Absatz 2 Satz 1 Nummer 1 oder Nummer 3 erfordert (Systemrelevanz), für eine rechtssichere, nachhaltige und wirtschaftlich zumutbare Stabilisierung von Unternehmen nach Absatz 2 Satz 1 Nummer 1 oder Nummer 3 Stabilisierungsmaßnahmen nach dem Stabilisierungsfondsgesetz nicht ausreichen, eine Übertragung des Enteignungsgegenstandes auf den Enteignungsbegünstigten in dem für die Sicherung der Finanzmarktstabilität erforderlichen Zeitraum rechtssicher und zu wirtschaftlich zumutbaren Bedingungen nicht auf weniger einschneidende Weise, insbesondere nicht durch Maßnahmen nach dem Wirtschaftsstabilisierungsbeschleunigungsgesetz erreicht werden kann (alternativer Erwerb). Eine Enteignung ist nur zulässig, wenn sich die Enteignungsbehörde zuvor um den alternativen Erwerb vergeblich bemüht hat oder dieser angesichts der Dringlichkeit keine ausreichende Aussicht auf Erfolg hat. Voraussetzung für die Enteignung ist insbesondere, dass für eine entsprechende Kapitalmaßnahme in der Hauptversammlung die erforderliche Mehrheit nicht erreicht worden ist oder der Beschluss nicht rechtzeitig eingetragen wird.
+2. Voraussetzung für eine Enteignung nach Nummer 1 ist insbesondere, dass
+
+a) die Sicherung der Finanzmarktstabilität eine Stabilisierung von Unternehmen nach Absatz 2 Satz 1 Nummer 1 oder Nummer 3 erfordert (Systemrelevanz),
+
+b) für eine rechtssichere, nachhaltige und wirtschaftlich zumutbare Stabilisierung von Unternehmen nach Absatz 2 Satz 1 Nummer 1 oder Nummer 3 Stabilisierungsmaßnahmen nach dem Stabilisierungsfondsgesetz nicht ausreichen,
+
+c) eine Übertragung des Enteignungsgegenstandes auf den Enteignungsbegünstigten in dem für die Sicherung der Finanzmarktstabilität erforderlichen Zeitraum rechtssicher und zu wirtschaftlich zumutbaren Bedingungen nicht auf weniger einschneidende Weise, insbesondere nicht durch Maßnahmen nach dem Wirtschaftsstabilisierungsbeschleunigungsgesetz erreicht werden kann (alternativer Erwerb). Eine Enteignung ist nur zulässig, wenn sich die Enteignungsbehörde zuvor um den alternativen Erwerb vergeblich bemüht hat oder dieser angesichts der Dringlichkeit keine ausreichende Aussicht auf Erfolg hat. Voraussetzung für die Enteignung ist insbesondere, dass für eine entsprechende Kapitalmaßnahme in der Hauptversammlung die erforderliche Mehrheit nicht erreicht worden ist oder der Beschluss nicht rechtzeitig eingetragen wird.
 
 ### § 2 — Enteignungsakt
 
@@ -47,6 +55,8 @@
 4. die Angabe, wo die Begründung für die Enteignung veröffentlicht wird und elektronisch abrufbar ist;
 
 5. Angaben zur Höhe der Entschädigung, sofern diese zum Zeitpunkt des Erlasses der Rechtsverordnung bereits feststeht.
+
+Die Begründung zur Rechtsverordnung ist im Bundesanzeiger zu veröffentlichen.
 
 (2) Zum Übergangszeitpunkt geht der Enteignungsgegenstand einschließlich aller damit zusammenhängender Rechte auf den Enteignungsbegünstigten über. Außenstehende Bezugsrechte auf den Enteignungsgegenstand, etwa aus Wandel- und Optionsanleihen, erlöschen. Die Inhaber der Bezugsrechte haben einen Anspruch auf eine angemessene Barabfindung. Sind über enteignete Anteile an Unternehmen nach § 1 Absatz 2 Satz 1 Nummer 1 und 3 oder sonstige Rechte im Sinne des § 1 Absatz 2 Satz 1 Nummer 2 Urkunden ausgegeben, so verbriefen sie ab dem Übergangszeitpunkt bis zur Aushändigung an den Enteignungsbegünstigten nur den Anspruch auf die Enteignungsentschädigung nach § 4. Der Übergangszeitpunkt ist von Amts wegen unverzüglich in das Handelsregister einzutragen.
 

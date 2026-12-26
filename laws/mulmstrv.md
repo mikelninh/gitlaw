@@ -1,6 +1,4 @@
-# Verordnung über das Meisterprüfungsberufsbild und über die
-Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im Maler- und
-Lackierer-Handwerk
+# Verordnung über das Meisterprüfungsberufsbild und über die Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im Maler- und Lackierer-Handwerk
 
 **Abkürzung:** MuLMstrV
 **Ausfertigungsdatum:** 2005-06-13
@@ -66,13 +64,81 @@ Auf Grund des § 45 der Handwerksordnung in der Fassung der Bekanntmachung vom 2
 
 (3) In den einzelnen Schwerpunkten im Maler- und Lackierer-Handwerk sind zum Zwecke der Meisterprüfung folgende spezifische Fertigkeiten und Kenntnisse als ganzheitliche Qualifikationen zu berücksichtigen:
 
-1. Schwerpunkt Gestaltung und Instandhaltunga)Untergründe herstellen und Instandhaltungsarbeiten an Untergründen, insbesondere unter Berücksichtigung von Spachtel-, Putz- und Glättarbeiten durchführen, b)Raumgestaltungen mit Decken-, Wand- und Bodenbelägen unter Berücksichtigung von Fertigparkett und Schichtwerkstoffen sowie Heimtextilien planen, ausführen und kontrollieren, c)Beschichtungen, Applikationen, Bekleidungen, Beläge und Dekorationen in Räumen, an Fassaden und Objekten unter Beachtung der Alterungsästhetik und historischer Gegebenheiten sowie physikalischer und chemischer Anforderungen ausführen, d)Dekorationen, Ornamente, Formen, Schriften, Bildzeichen, Signets und Werbezeichen auch rechnergestützt entwerfen, zeichnen, konstruieren, übertragen und ausführen, e)Instandhaltung von durch Mikroorganismen und Schädlingen gefährdeten oder geschädigten Bereichen unter Berücksichtigung von Präventivmaßnahmen, Trockenlegung und Isolierarbeiten planen und ausführen, f)Brand- und Schadstoffsanierungen, insbesondere unter Beachtung der Gefährdungs- und Belastungspotenziale asbestbelasteter Bausubstanzen, planen und ausführen, g)Dämmarbeiten, insbesondere Wärmedämm-Verbundsysteme zur Energieeinsparung und Verminderung von CO (tief)2-Emissionen, planen, ausführen und kontrollieren; bauphysikalische Berechnungen durchführen, h)Ausbau- und Montagearbeiten objektspezifisch planen, ausführen und kontrollieren, i)Schneide-, Füge- und Verbindungstechniken beherrschen, j)Abdichtungs-, Verfugungs-, Verkittungs- und Verglasungsarbeiten planen, durchführen und kontrollieren, k)Markierungsarbeiten, insbesondere Fahrbahnmarkierungen, nach Vorgaben planen, koordinieren, ausführen und kontrollieren; Untergründe herstellen und Instandhaltungsarbeiten an Untergründen, insbesondere unter Berücksichtigung von Spachtel-, Putz- und Glättarbeiten durchführen, Raumgestaltungen mit Decken-, Wand- und Bodenbelägen unter Berücksichtigung von Fertigparkett und Schichtwerkstoffen sowie Heimtextilien planen, ausführen und kontrollieren, Beschichtungen, Applikationen, Bekleidungen, Beläge und Dekorationen in Räumen, an Fassaden und Objekten unter Beachtung der Alterungsästhetik und historischer Gegebenheiten sowie physikalischer und chemischer Anforderungen ausführen, Dekorationen, Ornamente, Formen, Schriften, Bildzeichen, Signets und Werbezeichen auch rechnergestützt entwerfen, zeichnen, konstruieren, übertragen und ausführen, Instandhaltung von durch Mikroorganismen und Schädlingen gefährdeten oder geschädigten Bereichen unter Berücksichtigung von Präventivmaßnahmen, Trockenlegung und Isolierarbeiten planen und ausführen, Brand- und Schadstoffsanierungen, insbesondere unter Beachtung der Gefährdungs- und Belastungspotenziale asbestbelasteter Bausubstanzen, planen und ausführen, Dämmarbeiten, insbesondere Wärmedämm-Verbundsysteme zur Energieeinsparung und Verminderung von CO (tief)2-Emissionen, planen, ausführen und kontrollieren; bauphysikalische Berechnungen durchführen, Ausbau- und Montagearbeiten objektspezifisch planen, ausführen und kontrollieren, Schneide-, Füge- und Verbindungstechniken beherrschen, Abdichtungs-, Verfugungs-, Verkittungs- und Verglasungsarbeiten planen, durchführen und kontrollieren, Markierungsarbeiten, insbesondere Fahrbahnmarkierungen, nach Vorgaben planen, koordinieren, ausführen und kontrollieren;
+1. Schwerpunkt Gestaltung und Instandhaltung
 
-2. Schwerpunkt Kirchenmalerei und Denkmalpflegea)Befunderstellungen, -analysen und -dokumentationen sowie Schadensfeststellungen, -kartierungen, -analysen und -dokumentationen durchführen, b)Untergründe nach historischen Vorgaben, unter Beachtung von bau- und klimaphysikalischen Bedingungen im und am Denkmal, herstellen und in Stand setzen, c)Werk-, Hilfs- und Beschichtungsstoffe nach historischen Rezepturen zubereiten und aufbringen, d)gestaltende Arbeiten, insbesondere Imitations- und Illusionsmalerei unter Beachtung denkmalpflegerischer Auflagen sowie historischer Vorgaben und Vorlagen planen, ausführen und dokumentieren, e)Sanierungsmaßnahmen, insbesondere Beseitigung von Schadensquellen, Schutz vor biologischem Befall, Festigungen und Imprägnierungen unter Beachtung der Beseitigung gesundheitsgefährdender Altlasten, umweltschützender Vorsorgemaßnahmen und unter Berücksichtigung statischer Beanspruchung planen, ausführen und dokumentieren, f)Instandsetzungsmaßnahmen und Instandhaltungsmethoden, insbesondere Restaurierungen, Rekonstruktionen und Reproduktionen im Innen- und Außenbereich unter Beachtung der Vorgaben der Denkmalpflege und zur Erhaltung des kulturellen Erbes konzipieren und durchführen, g)Dekorationen, Ornamente, Formen und Schriften nach historischen Vorgaben sowie Vorlagen auch rechnergestützt entwerfen, zeichnen, konstruieren, übertragen und ausführen; Befunderstellungen, -analysen und -dokumentationen sowie Schadensfeststellungen, -kartierungen, -analysen und -dokumentationen durchführen, Untergründe nach historischen Vorgaben, unter Beachtung von bau- und klimaphysikalischen Bedingungen im und am Denkmal, herstellen und in Stand setzen, Werk-, Hilfs- und Beschichtungsstoffe nach historischen Rezepturen zubereiten und aufbringen, gestaltende Arbeiten, insbesondere Imitations- und Illusionsmalerei unter Beachtung denkmalpflegerischer Auflagen sowie historischer Vorgaben und Vorlagen planen, ausführen und dokumentieren, Sanierungsmaßnahmen, insbesondere Beseitigung von Schadensquellen, Schutz vor biologischem Befall, Festigungen und Imprägnierungen unter Beachtung der Beseitigung gesundheitsgefährdender Altlasten, umweltschützender Vorsorgemaßnahmen und unter Berücksichtigung statischer Beanspruchung planen, ausführen und dokumentieren, Instandsetzungsmaßnahmen und Instandhaltungsmethoden, insbesondere Restaurierungen, Rekonstruktionen und Reproduktionen im Innen- und Außenbereich unter Beachtung der Vorgaben der Denkmalpflege und zur Erhaltung des kulturellen Erbes konzipieren und durchführen, Dekorationen, Ornamente, Formen und Schriften nach historischen Vorgaben sowie Vorlagen auch rechnergestützt entwerfen, zeichnen, konstruieren, übertragen und ausführen;
+a) Untergründe herstellen und Instandhaltungsarbeiten an Untergründen, insbesondere unter Berücksichtigung von Spachtel-, Putz- und Glättarbeiten durchführen,
 
-3. Schwerpunkt Bauten- und Korrosionsschutza)Oberflächen unter Beachtung ökologischer und ökonomischer Anforderungen, insbesondere unter Einsatz von Geräten, Maschinen und Anlagen herstellen, in Stand setzen und schützen, b)Reinigungs-, Entschichtungs- und Strahlarbeiten planen, ausführen und protokollieren, c)Beschichtungen, Applikationen, Be- und Auskleidungen an Bauwerken, Bauteilen und Objekten aus Beton, Stahl oder Steinen zum Oberflächenschutz sowie zur Sicherung, Erhaltung oder Wiederherstellung planen, ausführen und kontrollieren, d)Korrosions- und Bautenschutzmaßnahmen konzipieren und ausführen, Schutzfunktionen und Prüfverfahren dokumentieren, e)Betonerhaltungs- und -instandsetzungsarbeiten, Bauwerksabdichtungen und Verfugungsarbeiten planen, durchführen und kontrollieren; Instandhaltungskonzepte erarbeiten, f)Konzepte für Sicherheitskennzeichnungen erstellen, Einsatz von Kommunikationsmitteln für Sicherheits- und Leitfunktionen planen, koordinieren und kontrollieren, g)Methoden zur messtechnischen Überwachung des Arbeitsplatzes auf Einhaltung von Grenzwerten beherrschen; Oberflächen unter Beachtung ökologischer und ökonomischer Anforderungen, insbesondere unter Einsatz von Geräten, Maschinen und Anlagen herstellen, in Stand setzen und schützen, Reinigungs-, Entschichtungs- und Strahlarbeiten planen, ausführen und protokollieren, Beschichtungen, Applikationen, Be- und Auskleidungen an Bauwerken, Bauteilen und Objekten aus Beton, Stahl oder Steinen zum Oberflächenschutz sowie zur Sicherung, Erhaltung oder Wiederherstellung planen, ausführen und kontrollieren, Korrosions- und Bautenschutzmaßnahmen konzipieren und ausführen, Schutzfunktionen und Prüfverfahren dokumentieren, Betonerhaltungs- und -instandsetzungsarbeiten, Bauwerksabdichtungen und Verfugungsarbeiten planen, durchführen und kontrollieren; Instandhaltungskonzepte erarbeiten, Konzepte für Sicherheitskennzeichnungen erstellen, Einsatz von Kommunikationsmitteln für Sicherheits- und Leitfunktionen planen, koordinieren und kontrollieren, Methoden zur messtechnischen Überwachung des Arbeitsplatzes auf Einhaltung von Grenzwerten beherrschen;
+b) Raumgestaltungen mit Decken-, Wand- und Bodenbelägen unter Berücksichtigung von Fertigparkett und Schichtwerkstoffen sowie Heimtextilien planen, ausführen und kontrollieren,
 
-4. Schwerpunkt Fahrzeuglackierunga)Mess-, Rückform- und Prüftechniken beherrschen; Karosserieteile vermessen und austauschen sowie Elektrik, Elektronik und Personenrückhaltssysteme zur Vorbereitung von Applikationen und Beschichtungen ein- und ausbauen sowie prüfen, b)Konzepte zur Gestaltung, Beschichtung und Beschriftung unter Beachtung der gestalterischen, technischen und rechtlichen Vorgaben entwerfen, präsentieren und umsetzen, c)Aus-, Ein- und Umbau sowie Nachrüstarbeiten an Fahrzeugen durchführen, insbesondere Bauteile, Baugruppen, Aggregate und Fahrzeugverglasungen aus- und einbauen, Verkehrs- und Betriebssicherheit wiederherstellen und kontrollieren, d)Arbeitsverfahren einschließlich der spezifischen Arbeitsmittel und Ausrüstungen für die Bearbeitung von Untergründen, insbesondere Reinigungs-, Entschichtungs-, Strahl- und Korrosionsschutzarbeiten, bestimmen und anwenden, e)Reparaturen zur Vorbereitung der Lackierung von Fahrzeugen und Karosserien, insbesondere unter Anwendung von Ausbeul-, Trenn- und Fügetechniken, planen und ausführen; Sicht- und Funktionskontrollen durchführen, f)Lackier- und Applikationsverfahren, unter Berücksichtigung von Beschichtungssystemen und Trocknungsverfahren, auswählen und anwenden; Restaurierungen planen und durchführen, g)Instandhaltungsarbeiten von Untergründen und Oberflächen an Karosserien und Fahrzeugen planen, ausführen und kontrollieren, soweit dies zur Vorbereitung der Lackierung erforderlich ist, h)karosserie- und fahrzeugspezifische Informationen beschaffen, analysieren und berücksichtigen, i)Maßnahmen, insbesondere zur Pflege, Wartung und Konservierung von Fahrzeugen konzipieren, durchführen und kontrollieren. Mess-, Rückform- und Prüftechniken beherrschen; Karosserieteile vermessen und austauschen sowie Elektrik, Elektronik und Personenrückhaltssysteme zur Vorbereitung von Applikationen und Beschichtungen ein- und ausbauen sowie prüfen, Konzepte zur Gestaltung, Beschichtung und Beschriftung unter Beachtung der gestalterischen, technischen und rechtlichen Vorgaben entwerfen, präsentieren und umsetzen, Aus-, Ein- und Umbau sowie Nachrüstarbeiten an Fahrzeugen durchführen, insbesondere Bauteile, Baugruppen, Aggregate und Fahrzeugverglasungen aus- und einbauen, Verkehrs- und Betriebssicherheit wiederherstellen und kontrollieren, Arbeitsverfahren einschließlich der spezifischen Arbeitsmittel und Ausrüstungen für die Bearbeitung von Untergründen, insbesondere Reinigungs-, Entschichtungs-, Strahl- und Korrosionsschutzarbeiten, bestimmen und anwenden, Reparaturen zur Vorbereitung der Lackierung von Fahrzeugen und Karosserien, insbesondere unter Anwendung von Ausbeul-, Trenn- und Fügetechniken, planen und ausführen; Sicht- und Funktionskontrollen durchführen, Lackier- und Applikationsverfahren, unter Berücksichtigung von Beschichtungssystemen und Trocknungsverfahren, auswählen und anwenden; Restaurierungen planen und durchführen, Instandhaltungsarbeiten von Untergründen und Oberflächen an Karosserien und Fahrzeugen planen, ausführen und kontrollieren, soweit dies zur Vorbereitung der Lackierung erforderlich ist, karosserie- und fahrzeugspezifische Informationen beschaffen, analysieren und berücksichtigen, Maßnahmen, insbesondere zur Pflege, Wartung und Konservierung von Fahrzeugen konzipieren, durchführen und kontrollieren.
+c) Beschichtungen, Applikationen, Bekleidungen, Beläge und Dekorationen in Räumen, an Fassaden und Objekten unter Beachtung der Alterungsästhetik und historischer Gegebenheiten sowie physikalischer und chemischer Anforderungen ausführen,
+
+d) Dekorationen, Ornamente, Formen, Schriften, Bildzeichen, Signets und Werbezeichen auch rechnergestützt entwerfen, zeichnen, konstruieren, übertragen und ausführen,
+
+e) Instandhaltung von durch Mikroorganismen und Schädlingen gefährdeten oder geschädigten Bereichen unter Berücksichtigung von Präventivmaßnahmen, Trockenlegung und Isolierarbeiten planen und ausführen,
+
+f) Brand- und Schadstoffsanierungen, insbesondere unter Beachtung der Gefährdungs- und Belastungspotenziale asbestbelasteter Bausubstanzen, planen und ausführen,
+
+g) Dämmarbeiten, insbesondere Wärmedämm-Verbundsysteme zur Energieeinsparung und Verminderung von CO (tief)2-Emissionen, planen, ausführen und kontrollieren; bauphysikalische Berechnungen durchführen,
+
+h) Ausbau- und Montagearbeiten objektspezifisch planen, ausführen und kontrollieren,
+
+i) Schneide-, Füge- und Verbindungstechniken beherrschen,
+
+j) Abdichtungs-, Verfugungs-, Verkittungs- und Verglasungsarbeiten planen, durchführen und kontrollieren,
+
+k) Markierungsarbeiten, insbesondere Fahrbahnmarkierungen, nach Vorgaben planen, koordinieren, ausführen und kontrollieren;
+
+2. Schwerpunkt Kirchenmalerei und Denkmalpflege
+
+a) Befunderstellungen, -analysen und -dokumentationen sowie Schadensfeststellungen, -kartierungen, -analysen und -dokumentationen durchführen,
+
+b) Untergründe nach historischen Vorgaben, unter Beachtung von bau- und klimaphysikalischen Bedingungen im und am Denkmal, herstellen und in Stand setzen,
+
+c) Werk-, Hilfs- und Beschichtungsstoffe nach historischen Rezepturen zubereiten und aufbringen,
+
+d) gestaltende Arbeiten, insbesondere Imitations- und Illusionsmalerei unter Beachtung denkmalpflegerischer Auflagen sowie historischer Vorgaben und Vorlagen planen, ausführen und dokumentieren,
+
+e) Sanierungsmaßnahmen, insbesondere Beseitigung von Schadensquellen, Schutz vor biologischem Befall, Festigungen und Imprägnierungen unter Beachtung der Beseitigung gesundheitsgefährdender Altlasten, umweltschützender Vorsorgemaßnahmen und unter Berücksichtigung statischer Beanspruchung planen, ausführen und dokumentieren,
+
+f) Instandsetzungsmaßnahmen und Instandhaltungsmethoden, insbesondere Restaurierungen, Rekonstruktionen und Reproduktionen im Innen- und Außenbereich unter Beachtung der Vorgaben der Denkmalpflege und zur Erhaltung des kulturellen Erbes konzipieren und durchführen,
+
+g) Dekorationen, Ornamente, Formen und Schriften nach historischen Vorgaben sowie Vorlagen auch rechnergestützt entwerfen, zeichnen, konstruieren, übertragen und ausführen;
+
+3. Schwerpunkt Bauten- und Korrosionsschutz
+
+a) Oberflächen unter Beachtung ökologischer und ökonomischer Anforderungen, insbesondere unter Einsatz von Geräten, Maschinen und Anlagen herstellen, in Stand setzen und schützen,
+
+b) Reinigungs-, Entschichtungs- und Strahlarbeiten planen, ausführen und protokollieren,
+
+c) Beschichtungen, Applikationen, Be- und Auskleidungen an Bauwerken, Bauteilen und Objekten aus Beton, Stahl oder Steinen zum Oberflächenschutz sowie zur Sicherung, Erhaltung oder Wiederherstellung planen, ausführen und kontrollieren,
+
+d) Korrosions- und Bautenschutzmaßnahmen konzipieren und ausführen, Schutzfunktionen und Prüfverfahren dokumentieren,
+
+e) Betonerhaltungs- und -instandsetzungsarbeiten, Bauwerksabdichtungen und Verfugungsarbeiten planen, durchführen und kontrollieren; Instandhaltungskonzepte erarbeiten,
+
+f) Konzepte für Sicherheitskennzeichnungen erstellen, Einsatz von Kommunikationsmitteln für Sicherheits- und Leitfunktionen planen, koordinieren und kontrollieren,
+
+g) Methoden zur messtechnischen Überwachung des Arbeitsplatzes auf Einhaltung von Grenzwerten beherrschen;
+
+4. Schwerpunkt Fahrzeuglackierung
+
+a) Mess-, Rückform- und Prüftechniken beherrschen; Karosserieteile vermessen und austauschen sowie Elektrik, Elektronik und Personenrückhaltssysteme zur Vorbereitung von Applikationen und Beschichtungen ein- und ausbauen sowie prüfen,
+
+b) Konzepte zur Gestaltung, Beschichtung und Beschriftung unter Beachtung der gestalterischen, technischen und rechtlichen Vorgaben entwerfen, präsentieren und umsetzen,
+
+c) Aus-, Ein- und Umbau sowie Nachrüstarbeiten an Fahrzeugen durchführen, insbesondere Bauteile, Baugruppen, Aggregate und Fahrzeugverglasungen aus- und einbauen, Verkehrs- und Betriebssicherheit wiederherstellen und kontrollieren,
+
+d) Arbeitsverfahren einschließlich der spezifischen Arbeitsmittel und Ausrüstungen für die Bearbeitung von Untergründen, insbesondere Reinigungs-, Entschichtungs-, Strahl- und Korrosionsschutzarbeiten, bestimmen und anwenden,
+
+e) Reparaturen zur Vorbereitung der Lackierung von Fahrzeugen und Karosserien, insbesondere unter Anwendung von Ausbeul-, Trenn- und Fügetechniken, planen und ausführen; Sicht- und Funktionskontrollen durchführen,
+
+f) Lackier- und Applikationsverfahren, unter Berücksichtigung von Beschichtungssystemen und Trocknungsverfahren, auswählen und anwenden; Restaurierungen planen und durchführen,
+
+g) Instandhaltungsarbeiten von Untergründen und Oberflächen an Karosserien und Fahrzeugen planen, ausführen und kontrollieren, soweit dies zur Vorbereitung der Lackierung erforderlich ist,
+
+h) karosserie- und fahrzeugspezifische Informationen beschaffen, analysieren und berücksichtigen,
+
+i) Maßnahmen, insbesondere zur Pflege, Wartung und Konservierung von Fahrzeugen konzipieren, durchführen und kontrollieren.
 
 ### § 3 — Gliederung des Teils I
 
@@ -86,13 +152,29 @@ Der Teil I der Meisterprüfung umfasst als Prüfungsbereich ein Meisterprüfungs
 
 (3) Als Meisterprüfungsprojekt ist in dem gewählten Schwerpunkt die nachfolgende Aufgabe durchzuführen:
 
-1. Schwerpunkt Gestaltung und Instandhaltung eine gestalterische Lösung für die Neugestaltung oder Instandsetzung eines Gebäudes oder eines Gebäudeteils entwerfen, die ablauf-, anwendungs- und werkstofftechnische Ausführung planen und die Leistung kalkulieren, die Arbeiten durchführen sowie eine Dokumentation erstellen,
+1. Schwerpunkt Gestaltung und Instandhaltung
 
-2. Schwerpunkt Kirchenmalerei und Denkmalpflege eine gestalterische Lösung für die Neufassung oder Instandsetzung eines historischen Objekts entwerfen, die ablauf-, anwendungs- und werkstofftechnische Ausführung planen und die Leistung kalkulieren, die Arbeiten durchführen sowie eine Dokumentation erstellen,
+eine gestalterische Lösung für die Neugestaltung oder Instandsetzung eines Gebäudes oder eines Gebäudeteils entwerfen, die ablauf-, anwendungs- und werkstofftechnische Ausführung planen und die Leistung kalkulieren, die Arbeiten durchführen sowie eine Dokumentation erstellen,
 
-3. Schwerpunkt Bauten- und Korrosionsschutz eine Lösung für den Erstschutz oder die Instandsetzung eines Bauwerks oder eines Objekts aus Stahl, Beton oder Stein entwerfen, die ablauf-, anwendungs- und werkstofftechnische Ausführung planen und die Leistung kalkulieren, die Arbeiten durchführen sowie eine Dokumentation erstellen,
+2. Schwerpunkt Kirchenmalerei und Denkmalpflege
 
-4. Schwerpunkt Fahrzeuglackierung eine gestalterische Lösung für die Lackierunga)eines Fahrzeuges oder Fahrzeugteils sowie die für die Lackierung erforderliche Instandsetzung von Karosserieschäden oder b)eines historischen Fahrzeuges oder eines historischen Fahrzeugteils sowie die für die Lackierung erforderliche Restaurierung oder c)eines Objekts oder eines Serienteils mit einer Design- oder Effektlackierung eines Fahrzeuges oder Fahrzeugteils sowie die für die Lackierung erforderliche Instandsetzung von Karosserieschäden oder eines historischen Fahrzeuges oder eines historischen Fahrzeugteils sowie die für die Lackierung erforderliche Restaurierung oder eines Objekts oder eines Serienteils mit einer Design- oder Effektlackierung entwerfen, die ablauf-, anwendungs- und werkstofftechnische Ausführung planen und die Leistung kalkulieren, die Arbeiten durchführen sowie eine Dokumentation erstellen.
+eine gestalterische Lösung für die Neufassung oder Instandsetzung eines historischen Objekts entwerfen, die ablauf-, anwendungs- und werkstofftechnische Ausführung planen und die Leistung kalkulieren, die Arbeiten durchführen sowie eine Dokumentation erstellen,
+
+3. Schwerpunkt Bauten- und Korrosionsschutz
+
+eine Lösung für den Erstschutz oder die Instandsetzung eines Bauwerks oder eines Objekts aus Stahl, Beton oder Stein entwerfen, die ablauf-, anwendungs- und werkstofftechnische Ausführung planen und die Leistung kalkulieren, die Arbeiten durchführen sowie eine Dokumentation erstellen,
+
+4. Schwerpunkt Fahrzeuglackierung
+
+eine gestalterische Lösung für die Lackierung
+
+a) eines Fahrzeuges oder Fahrzeugteils sowie die für die Lackierung erforderliche Instandsetzung von Karosserieschäden oder
+
+b) eines historischen Fahrzeuges oder eines historischen Fahrzeugteils sowie die für die Lackierung erforderliche Restaurierung oder
+
+c) eines Objekts oder eines Serienteils mit einer Design- oder Effektlackierung
+
+entwerfen, die ablauf-, anwendungs- und werkstofftechnische Ausführung planen und die Leistung kalkulieren, die Arbeiten durchführen sowie eine Dokumentation erstellen.
 
 (4) Zum Nachweis der schwerpunktübergreifenden Qualifikationen sind bei der Durchführung des Meisterprüfungsprojekts nach Absatz 3 Be- und Verarbeitungsverfahren, unter Berücksichtigung der Untergrundprüfungen und -diagnosen, der Werk- und Hilfsstoffeignung sowie deren Auswahl unter Einbeziehung ökologischer und humantoxikologischer Gefährdungspotenziale anzuwenden und die objektbezogene Beratung unter Berücksichtigung der Farben-, Formen- und Gestaltungslehre, der Schrift sowie der Stilformen durchzuführen.
 
@@ -124,11 +206,77 @@ Nach Durchführung des Meisterprüfungsprojekts ist hierüber das Fachgespräch 
 
 (3) In jedem Handlungsfeld ist mindestens eine Aufgabe zu bearbeiten, die fallorientiert sein muss.
 
-1. Technik und Gestaltung Der Prüfling soll nachweisen, dass er in der Lage ist, anwendungstechnische und gestalterische Aufgaben unter Berücksichtigung wirtschaftlicher und ökologischer Aspekte in einem Maler- und Lackiererbetrieb zu bearbeiten. Dabei soll er berufsbezogene Sachverhalte analysieren und bewerten. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis m aufgeführten Qualifikationen verknüpft werden:a)Informationen für den Auftragsabwicklungsprozess eines Kundenauftrages beurteilen, insbesondere unter Berücksichtigung physikalischer, chemischer und biologischer Faktoren sowie der berufsbezogenen rechtlichen Vorschriften und technischen Normen,b)Verfahren zur Oberflächenerstellung, -behandlung und -gestaltung, insbesondere unter Berücksichtigung der Untergrundbeschaffenheit und von Gestaltungsaspekten, beschreiben und bewerten,c)Maßnahmen, Methoden und Alternativen der Instandsetzung und Instandhaltung darstellen und auswählen,d)Lösungen zur Durchführung von Restaurierungsarbeiten entwickeln, bewerten und korrigieren,e)werkstoffgerechten und anwendungsbezogenen Einsatz von Anlagen, Maschinen, Werkzeugen und Geräten beurteilen und bewerten,f)Anwendung von Messsystemen, -geräten und -methoden sowie von physikalischen und chemischen Mess- und Analysetechniken beschreiben und bewerten,g)Arten, Eigenschaften und Verhalten zu verarbeitender Werk- und Hilfsstoffe unterscheiden und Verwendungszwecken zuordnen, Prüfmethoden darstellen,h)Gestaltungs-, Imitations-, Mal- und Sondertechniken beschreiben und beurteilen,i)Sicherheits- und Kennzeichnungsfarben für Leit- und Orientierungssysteme auswählen und zuordnen,j)Farbvorschläge unter Berücksichtigung der Farbenlehre und lichttechnischer Aspekte erarbeiten, bewerten und korrigieren; farbsymbolische und farbpsychologische Grundlagen beschreiben,k)objekt- und funktionsgerechte Farbpläne erstellen, Stilepochen und objektspezifische Besonderheiten bestimmen und bei Konzeptionserstellung berücksichtigen,l)Formanalysen durchführen, Lösungen für die Integration von Form und Fläche erarbeiten, bewerten und korrigieren,m)auf der Grundlage berufsbezogener rechtlicher Vorschriften und technischer Normen Gesamtkonzepte mit Texten, Symbolen und Werbezeichen planen, darstellen und beurteilen; Informationen für den Auftragsabwicklungsprozess eines Kundenauftrages beurteilen, insbesondere unter Berücksichtigung physikalischer, chemischer und biologischer Faktoren sowie der berufsbezogenen rechtlichen Vorschriften und technischen Normen, Verfahren zur Oberflächenerstellung, -behandlung und -gestaltung, insbesondere unter Berücksichtigung der Untergrundbeschaffenheit und von Gestaltungsaspekten, beschreiben und bewerten, Maßnahmen, Methoden und Alternativen der Instandsetzung und Instandhaltung darstellen und auswählen, Lösungen zur Durchführung von Restaurierungsarbeiten entwickeln, bewerten und korrigieren, werkstoffgerechten und anwendungsbezogenen Einsatz von Anlagen, Maschinen, Werkzeugen und Geräten beurteilen und bewerten, Anwendung von Messsystemen, -geräten und -methoden sowie von physikalischen und chemischen Mess- und Analysetechniken beschreiben und bewerten, Arten, Eigenschaften und Verhalten zu verarbeitender Werk- und Hilfsstoffe unterscheiden und Verwendungszwecken zuordnen, Prüfmethoden darstellen, Gestaltungs-, Imitations-, Mal- und Sondertechniken beschreiben und beurteilen, Sicherheits- und Kennzeichnungsfarben für Leit- und Orientierungssysteme auswählen und zuordnen, Farbvorschläge unter Berücksichtigung der Farbenlehre und lichttechnischer Aspekte erarbeiten, bewerten und korrigieren; farbsymbolische und farbpsychologische Grundlagen beschreiben, objekt- und funktionsgerechte Farbpläne erstellen, Stilepochen und objektspezifische Besonderheiten bestimmen und bei Konzeptionserstellung berücksichtigen, Formanalysen durchführen, Lösungen für die Integration von Form und Fläche erarbeiten, bewerten und korrigieren, auf der Grundlage berufsbezogener rechtlicher Vorschriften und technischer Normen Gesamtkonzepte mit Texten, Symbolen und Werbezeichen planen, darstellen und beurteilen;
+1. Technik und Gestaltung
 
-2. Auftragsabwicklung Der Prüfling soll nachweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse, auch unter Anwendung branchenüblicher Software, erfolgs-, kunden- und qualitätsorientiert zu planen, deren Durchführung zu kontrollieren und sie abzuschließen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis h aufgeführten Qualifikationen verknüpft werden:a)Möglichkeiten der Auftragsbeschaffung darstellen,b)Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen,c)Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Be- und Verarbeitungstechnik, des Einsatzes von Material, Geräten und Personal bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen,d)berufsbezogene rechtliche Vorschriften und technische Normen sowie anerkannte Regeln der Technik anwenden, insbesondere Haftung bei der Herstellung, der Instandhaltung und bei Dienstleistungen beurteilen,e)Arbeitspläne, Skizzen und Zeichnungen erarbeiten, bewerten und korrigieren,f)Unteraufträge vergeben und abwickeln,g)Mängel- und Schadensaufnahme an Bauwerken, Bauteilen, Bauelementen sowie an Anlagen und deren Komponenten oder an Fahrzeugen oder Fahrzeugteilen durchführen und darstellen, Instandsetzungsalternativen aufzeigen und begründen sowie die erforderliche Abwicklung festlegen,h)Mengen ermitteln und berechnen; Vor- und Nachkalkulation durchführen; Möglichkeiten der Auftragsbeschaffung darstellen, Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen, Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Be- und Verarbeitungstechnik, des Einsatzes von Material, Geräten und Personal bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen, berufsbezogene rechtliche Vorschriften und technische Normen sowie anerkannte Regeln der Technik anwenden, insbesondere Haftung bei der Herstellung, der Instandhaltung und bei Dienstleistungen beurteilen, Arbeitspläne, Skizzen und Zeichnungen erarbeiten, bewerten und korrigieren, Unteraufträge vergeben und abwickeln, Mängel- und Schadensaufnahme an Bauwerken, Bauteilen, Bauelementen sowie an Anlagen und deren Komponenten oder an Fahrzeugen oder Fahrzeugteilen durchführen und darstellen, Instandsetzungsalternativen aufzeigen und begründen sowie die erforderliche Abwicklung festlegen, Mengen ermitteln und berechnen; Vor- und Nachkalkulation durchführen;
+Der Prüfling soll nachweisen, dass er in der Lage ist, anwendungstechnische und gestalterische Aufgaben unter Berücksichtigung wirtschaftlicher und ökologischer Aspekte in einem Maler- und Lackiererbetrieb zu bearbeiten. Dabei soll er berufsbezogene Sachverhalte analysieren und bewerten. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis m aufgeführten Qualifikationen verknüpft werden:
 
-3. Betriebsführung und Betriebsorganisation Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation unter Berücksichtigung der rechtlichen Vorschriften, auch unter Anwendung von Informations- und Kommunikationssystemen, wahrzunehmen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis i aufgeführten Qualifikationen verknüpft werden:a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln,c)Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten,d)betriebliches Qualitätsmanagement planen und darstellen,e)Aufgaben der Personalverwaltung wahrnehmen; den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung darstellen,f)betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,g)Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen,h)betriebliches Formularwesen, insbesondere Baustellen- und Werkstattdokumentationen, erarbeiten und darstellen,i)Chancen und Risiken betrieblicher Kooperation darstellen und beurteilen. betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln, Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten, betriebliches Qualitätsmanagement planen und darstellen, Aufgaben der Personalverwaltung wahrnehmen; den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung darstellen, betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen, Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen, betriebliches Formularwesen, insbesondere Baustellen- und Werkstattdokumentationen, erarbeiten und darstellen, Chancen und Risiken betrieblicher Kooperation darstellen und beurteilen.
+a) Informationen für den Auftragsabwicklungsprozess eines Kundenauftrages beurteilen, insbesondere unter Berücksichtigung physikalischer, chemischer und biologischer Faktoren sowie der berufsbezogenen rechtlichen Vorschriften und technischen Normen,
+
+b) Verfahren zur Oberflächenerstellung, -behandlung und -gestaltung, insbesondere unter Berücksichtigung der Untergrundbeschaffenheit und von Gestaltungsaspekten, beschreiben und bewerten,
+
+c) Maßnahmen, Methoden und Alternativen der Instandsetzung und Instandhaltung darstellen und auswählen,
+
+d) Lösungen zur Durchführung von Restaurierungsarbeiten entwickeln, bewerten und korrigieren,
+
+e) werkstoffgerechten und anwendungsbezogenen Einsatz von Anlagen, Maschinen, Werkzeugen und Geräten beurteilen und bewerten,
+
+f) Anwendung von Messsystemen, -geräten und -methoden sowie von physikalischen und chemischen Mess- und Analysetechniken beschreiben und bewerten,
+
+g) Arten, Eigenschaften und Verhalten zu verarbeitender Werk- und Hilfsstoffe unterscheiden und Verwendungszwecken zuordnen, Prüfmethoden darstellen,
+
+h) Gestaltungs-, Imitations-, Mal- und Sondertechniken beschreiben und beurteilen,
+
+i) Sicherheits- und Kennzeichnungsfarben für Leit- und Orientierungssysteme auswählen und zuordnen,
+
+j) Farbvorschläge unter Berücksichtigung der Farbenlehre und lichttechnischer Aspekte erarbeiten, bewerten und korrigieren; farbsymbolische und farbpsychologische Grundlagen beschreiben,
+
+k) objekt- und funktionsgerechte Farbpläne erstellen, Stilepochen und objektspezifische Besonderheiten bestimmen und bei Konzeptionserstellung berücksichtigen,
+
+l) Formanalysen durchführen, Lösungen für die Integration von Form und Fläche erarbeiten, bewerten und korrigieren,
+
+m) auf der Grundlage berufsbezogener rechtlicher Vorschriften und technischer Normen Gesamtkonzepte mit Texten, Symbolen und Werbezeichen planen, darstellen und beurteilen;
+
+2. Auftragsabwicklung
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse, auch unter Anwendung branchenüblicher Software, erfolgs-, kunden- und qualitätsorientiert zu planen, deren Durchführung zu kontrollieren und sie abzuschließen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis h aufgeführten Qualifikationen verknüpft werden:
+
+a) Möglichkeiten der Auftragsbeschaffung darstellen,
+
+b) Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen,
+
+c) Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Be- und Verarbeitungstechnik, des Einsatzes von Material, Geräten und Personal bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen,
+
+d) berufsbezogene rechtliche Vorschriften und technische Normen sowie anerkannte Regeln der Technik anwenden, insbesondere Haftung bei der Herstellung, der Instandhaltung und bei Dienstleistungen beurteilen,
+
+e) Arbeitspläne, Skizzen und Zeichnungen erarbeiten, bewerten und korrigieren,
+
+f) Unteraufträge vergeben und abwickeln,
+
+g) Mängel- und Schadensaufnahme an Bauwerken, Bauteilen, Bauelementen sowie an Anlagen und deren Komponenten oder an Fahrzeugen oder Fahrzeugteilen durchführen und darstellen, Instandsetzungsalternativen aufzeigen und begründen sowie die erforderliche Abwicklung festlegen,
+
+h) Mengen ermitteln und berechnen; Vor- und Nachkalkulation durchführen;
+
+3. Betriebsführung und Betriebsorganisation
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation unter Berücksichtigung der rechtlichen Vorschriften, auch unter Anwendung von Informations- und Kommunikationssystemen, wahrzunehmen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis i aufgeführten Qualifikationen verknüpft werden:
+
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
+
+b) betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln,
+
+c) Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten,
+
+d) betriebliches Qualitätsmanagement planen und darstellen,
+
+e) Aufgaben der Personalverwaltung wahrnehmen; den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung darstellen,
+
+f) betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,
+
+g) Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen,
+
+h) betriebliches Formularwesen, insbesondere Baustellen- und Werkstattdokumentationen, erarbeiten und darstellen,
+
+i) Chancen und Risiken betrieblicher Kooperation darstellen und beurteilen.
 
 (4) Die Prüfung in Teil II ist schriftlich durchzuführen. Sie soll in jedem Handlungsfeld nicht länger als drei Stunden dauern. Eine Prüfungsdauer von sechs Stunden täglich darf nicht überschritten werden.
 

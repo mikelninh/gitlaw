@@ -8,6 +8,65 @@
 
 ### Inhaltsübersicht
 
+| Abschnitt 1 |  |  |
+| --- | --- | --- |
+|  | Allgemeine dienstrechtliche Regelungen |  |
+|  | § 1 | Dienstrechtliche Zuständigkeiten der Postnachfolgeunternehmen |
+|  | § 2 | Rechtsverhältnisse der Beamten, Zahlungs- und Kostentragungspflicht |
+|  | § 3 | Dienstrechtliche Zuständigkeiten des Bundesministeriums der Finanzen |
+|  | § 4 | Beamtenrechtliche Regelungen |
+|  | § 5 | Berufliches Fortkommen |
+|  | § 6 | Verwendung auf einem Arbeitsposten mit geringerer Wertigkeit |
+|  | § 7 | Haftung |
+| Abschnitt 2 |  |  |
+|  | Besoldungsrechtliche Regelungen |  |
+|  | § 8 | Ämterbewertung |
+|  | § 9 | Stellenplan |
+|  | § 10 | Besoldungsrechtliche Sonderregelungen |
+|  | § 11 | Belohnungen, Aufwandsentschädigungen |
+| Abschnitt 3 |  |  |
+|  | Reise- und umzugskostenrechtliche Regelungen |  |
+|  | § 12 | Reise- und umzugskostenrechtliche Regelungen |
+|  | § 13 | (weggefallen) |
+| Abschnitt 4 |  |  |
+|  | Versorgungs- und beihilferechtliche Regelungen |  |
+|  | § 14 | Grundsätze |
+|  | § 15 | Postbeamtenversorgungskasse |
+|  | § 16 | Finanzierung der Postbeamtenversorgungskasse |
+|  | § 17 | Weiterbeschäftigte Beamte |
+|  | § 18 | Ausgleichszahlung bei Anspruch auf Altersgeld, Nachversicherung |
+| Abschnitt 5 |  |  |
+|  | (weggefallen) |  |
+|  | § 19 | (weggefallen) |
+| Abschnitt 6 |  |  |
+|  | Rechtsaufsicht |  |
+|  | § 20 | Rechtsaufsicht |
+| Abschnitt 7 |  |  |
+|  | (weggefallen) |  |
+|  | § 21 | (weggefallen) |
+|  | § 22 | (weggefallen) |
+|  | § 23 | (weggefallen) |
+| Abschnitt 8 |  |  |
+|  | Betriebliche Interessenvertretungen |  |
+|  | § 24 | Anwendung des Betriebsverfassungsgesetzes |
+|  | § 25 | (weggefallen) |
+|  | § 26 | Wahlen, Ersatzmitglieder |
+|  | § 27 | (weggefallen) |
+|  | § 28 | Beteiligung des Betriebsrats in Angelegenheiten der Beamten |
+|  | § 29 | Verfahren |
+|  | § 30 | Besetzung der Einigungsstelle |
+|  | § 31 | Beteiligung des Betriebsrats und der Schwerbehindertenvertretung bei Entscheidungen des Bundesministeriums der Finanzen |
+|  | § 32 | Gesamtbetriebsrat |
+|  | § 33 | Konzernbetriebsrat |
+|  | § 34 | Änderung der Wahlordnungen |
+|  | § 35 | Gesetzesvorrang |
+|  | § 36 | Sprecherausschuss |
+|  | § 37 | Schwerbehindertenvertretung |
+| Abschnitt 9 |  |  |
+|  | Rechtsverhältnisse der Postnachfolgeunternehmen |  |
+|  | § 38 | Postnachfolgeunternehmen |
+|  | § 39 | Umwandlung und Auflösung |
+
 ## Abschnitt 1: Allgemeine dienstrechtliche Regelungen
 
 ### § 1 — Dienstrechtliche Zuständigkeiten der Postnachfolgeunternehmen
@@ -54,6 +113,8 @@
 
 4. im Einvernehmen mit dem Bundesministerium des Innern, für Bau und Heimat die Voraussetzungen für die Bewilligung von Altersteilzeit – auch in Form der Blockbildung im Sinne des § 9 der Arbeitszeitverordnung – abweichend von § 93 des Bundesbeamtengesetzes festzulegen.
 
+Die Rechtsverordnungen bedürfen nicht der Zustimmung des Bundesrates.
+
 (4) Das Bundesministerium der Finanzen wird ermächtigt, nach Anhörung oder auf Vorschlag des Vorstands durch Rechtsverordnung für die bei dem Postnachfolgeunternehmen beschäftigten Beamten die besonderen Vorschriften für die einzelnen Laufbahnen in sinngemäßer Anwendung des § 26 Absatz 2 des Bundesbeamtengesetzes zu erlassen. Absatz 3 Satz 2 gilt entsprechend.
 
 (5) Das Bundesministerium der Finanzen wird ermächtigt, nach Anhörung oder auf Vorschlag des Vorstands durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nach Maßgabe des § 84 des Bundesbeamtengesetzes für die bei den Postnachfolgeunternehmen beschäftigten Beamten besondere Vorschriften zur Gewährung einer Jubiläumszuwendung als Entgelt, Sachbezug oder in Form anderer Vergünstigungen zu erlassen, die den von den Postnachfolgeunternehmen für die Arbeitnehmer in Betriebsvereinbarungen mit dem Gesamtbetriebsrat oder dem Konzernbetriebsrat oder in Tarifverträgen getroffenen Regelungen entsprechen.
@@ -76,6 +137,8 @@
 
 2. zur Aufnahme eines sonstigen privatrechtlichen Beschäftigungsverhältnisses, wenn eine dem Amt angemessene Verwendung bei dem Postnachfolgeunternehmen oder bei einem Unternehmen nach Absatz 4 Satz 2 nicht möglich oder aus betrieblichen Gründen nicht zweckmäßig ist.
 
+Die Beurlaubung dient dienstlichen Interessen. Sie steht einer Beförderung im Rahmen einer regelmäßigen Laufbahnentwicklung nicht entgegen. Die Zeit der Beurlaubung ist ruhegehaltfähig; in den Fällen des Satzes 1 Nummer 1 kann auf die Erhebung eines Versorgungszuschlags verzichtet werden. Die Beurlaubung ist zu befristen. Verlängerungen sind zulässig. Die Beurlaubung kann in entsprechender Anwendung des § 24 der Sonderurlaubsverordnung widerrufen werden. Beurlaubungen aus anderen Gründen bleiben unberührt.
+
 (3) Beamten mit Dienstbezügen in Bereichen mit Personalüberhang kann zum Zwecke der Begründung eines anderen Dienstverhältnisses oder zur Aufnahme eines Beschäftigungsverhältnisses, soweit eine anderweitige Verwendung nicht möglich oder nicht zumutbar ist, auf Antrag Sonderurlaub unter Fortzahlung der Dienstbezüge gewährt werden. Die Beurlaubung dient dienstlichen Interessen. Der Urlaub kann bis zu einer Dauer von fünf Jahren bewilligt werden. Eine Verlängerung ist bis zu drei Jahren möglich.
 
 (4) Dem Beamten kann mit seiner Zustimmung vorübergehend eine Tätigkeit bei einem Unternehmen zugewiesen werden, wenn das Postnachfolgeunternehmen, bei dem er beschäftigt ist, hieran ein dringendes betriebliches oder personalwirtschaftliches Interesse hat. Eine dauerhafte Zuweisung einer dem Amt entsprechenden Tätigkeit ist zulässig, wenn die Zuweisung nach allgemeinen beamtenrechtlichen Grundsätzen zumutbar ist und die Zuweisung der Tätigkeit bei einem Unternehmen erfolgt,
@@ -87,6 +150,8 @@
 3. dem die Anteile des Postnachfolgeunternehmens ganz oder mehrheitlich gehören oder
 
 4. dessen Anteile ganz oder mehrheitlich Unternehmen nach Nummer 3 gehören.
+
+Unter den in § 6 genannten Voraussetzungen kann dem Beamten vorübergehend auch eine Tätigkeit zugewiesen werden, deren Wertigkeit einem Amt mit geringerem Endgrundgehalt entspricht. Für die Zuweisung einer Tätigkeit nach Satz 2 Nummer 3 oder Nummer 4 sowie für die Zuweisung einer Tätigkeit im Ausland bedarf es der Zustimmung des Beamten. Wird die nach Satz 2 erforderliche Mehrheit der Anteile aufgegeben, gilt für Beamte, denen eine Tätigkeit zugewiesen ist, Satz 1 mit der Maßgabe, dass die fehlende Zustimmung ausdrücklich erklärt werden muss; eine dauerhafte Zuweisung ist in eine vorübergehende umzuwandeln. Die Rechtsstellung des Beamten bleibt unberührt. Die Zuweisung steht einer Beförderung im Rahmen einer regelmäßigen Laufbahnentwicklung nicht entgegen. Das Unternehmen ist zur Erteilung von Anordnungen befugt, soweit die Tätigkeit im Unternehmen es erfordert. § 106 Absatz 2 Satz 3 des Bundesbeamtengesetzes gilt bei dauerhafter Zuweisung einer Tätigkeit entsprechend, soweit der Betriebsablauf des Unternehmens oder Zwecke der Personalbewirtschaftung die Führung von Nebenakten erfordern. Erhält ein Beamter im Rahmen seiner Verwendung bei dem Unternehmen anderweitige Bezüge, gilt § 10 Absatz 3 entsprechend.
 
 (5) Die Beamten können nach den allgemeinen beamtenrechtlichen Vorschriften zu einem anderen Postnachfolgeunternehmen oder zu einer Dienststelle der öffentlichen Verwaltung abgeordnet oder versetzt werden.
 
@@ -164,7 +229,15 @@ Der Vorstand wird ermächtigt, für die bei den Postnachfolgeunternehmen beschä
 
 (1) § 2 Absatz 2 und 3 gilt entsprechend für:
 
-1. Ruhestandsbeamte, Versorgungsempfänger und frühere Beamte a)des ehemaligen Sondervermögens Deutsche Bundespost,b)des ehemaligen Teilsondervermögens Deutsche Bundespost POSTDIENST,c)des ehemaligen Teilsondervermögens Deutsche Bundespost POSTBANK undd)des ehemaligen Teilsondervermögens Deutsche Bundespost TELEKOM, des ehemaligen Sondervermögens Deutsche Bundespost, des ehemaligen Teilsondervermögens Deutsche Bundespost POSTDIENST, des ehemaligen Teilsondervermögens Deutsche Bundespost POSTBANK und des ehemaligen Teilsondervermögens Deutsche Bundespost TELEKOM,
+1. Ruhestandsbeamte, Versorgungsempfänger und frühere Beamte
+
+a) des ehemaligen Sondervermögens Deutsche Bundespost,
+
+b) des ehemaligen Teilsondervermögens Deutsche Bundespost POSTDIENST,
+
+c) des ehemaligen Teilsondervermögens Deutsche Bundespost POSTBANK und
+
+d) des ehemaligen Teilsondervermögens Deutsche Bundespost TELEKOM,
 
 2. Beschäftigte der Postnachfolgeunternehmen, denen aus einem Beamtenverhältnis Ansprüche auf Versorgung zustehen, und
 
@@ -179,6 +252,8 @@ Der Vorstand wird ermächtigt, für die bei den Postnachfolgeunternehmen beschä
 2. die beamtenrechtlich ausgestalteten Versorgungsansprüche, die sich aus Verträgen nach § 19 Absatz 3 in der bis zum 5. Juni 2015 geltenden Fassung ergeben, und
 
 3. die vor dem 1. Januar 1995 aus dem Tarifvertrag für die Postbetriebsärzte entstandenen Versorgungsansprüche.
+
+Vertragsverlängerungen durch die Postnachfolgeunternehmen bleiben hierbei unberücksichtigt.
 
 ### § 15 — Postbeamtenversorgungskasse
 
@@ -199,6 +274,8 @@ Der Vorstand wird ermächtigt, für die bei den Postnachfolgeunternehmen beschä
 1. Die Postbeamtenversorgungskasse weist die ordnungs- und bestimmungsgemäße Verwendung der Mittel nach.
 
 2. Die Postnachfolgeunternehmen weisen Höhe und Zahlungszeitpunkt der von ihnen an die Postbeamtenversorgungskasse geleisteten Beiträge nach.
+
+Im Rahmen der Nachweispflicht steht dem Bundesministerium der Finanzen ein uneingeschränktes Informationsrecht durch die Postnachfolgeunternehmen und ein Weisungsrecht ihnen gegenüber zu.
 
 (5) Soweit der Bund nach Absatz 1 Satz 8 oder Absatz 3 Leistungen an die Postbeamtenversorgungskasse erbringt, kann er von den Postnachfolgeunternehmen keine Erstattung verlangen.
 
@@ -372,6 +449,8 @@ Die Vorbereitung der Neuwahl der Schwerbehindertenvertretungen bestimmt sich nac
 
 2. das Interesse des Dienstherrn Bundesrepublik Deutschland an der weiteren Erfüllung der Verpflichtungen des Postnachfolgeunternehmens nach diesem Gesetz, dem Bundesanstalt-Post-Gesetz, dem Gesetz zur Errichtung der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation, dem Gesetz zur Errichtung einer Museumsstiftung Post und Telekommunikation und den allgemeinen beamtenrechtlichen Vorschriften.
 
+Die geplante Umwandlung ist dem Bundesministerium der Finanzen durch den Vorstand spätestens drei Monate vor der Anteilsinhaberversammlung, in der über die Umwandlung beschlossen werden soll, schriftlich anzuzeigen. Soweit die Maßnahme Auswirkungen auf die Weiterbeschäftigung der Beamten haben kann, steht dem Bundesministerium der Finanzen ein Recht auf uneingeschränkte Information durch den Vorstand und den Aufsichtsrat zu.
+
 (2) Soweit es nicht ausgeschlossen erscheint, dass nach der Umwandlung die Erfüllung der gegenwärtigen und zukünftigen Zahlungs- und Kostentragungspflichten des Postnachfolgeunternehmens nach den in Absatz 1 Satz 1 Nummer 2 genannten Vorschriften gefährdet ist, ordnet das Bundesministerium der Finanzen im Einvernehmen mit dem Bundesministerium des Innern, für Bau und Heimat und dem Bundesministerium für Wirtschaft und Energie an, dass das Postnachfolgeunternehmen der Bundesrepublik Deutschland für die Erfüllung Sicherheit zu leisten hat, und bestimmt Art und Höhe der Sicherheit. Widerspruch und Anfechtungsklage gegen die Entscheidung nach Satz 1 haben keine aufschiebende Wirkung.
 
 (3) Die Mitglieder des Vorstands und des Aufsichtsrats des Postnachfolgeunternehmens sind der Bundesrepublik Deutschland als Gesamtschuldner zum Ersatz des Schadens verpflichtet, den diese erleidet, wenn nach einer Umwandlung die gegenwärtigen und zukünftigen Zahlungs- und Kostentragungspflichten des Postnachfolgeunternehmens nach den in Absatz 1 Satz 1 Nummer 2 genannten Vorschriften nicht erfüllt werden. Ein Mitglied des Vorstands oder des Aufsichtsrats ist von der Ersatzpflicht befreit, wenn
@@ -381,6 +460,8 @@ Die Vorbereitung der Neuwahl der Schwerbehindertenvertretungen bestimmt sich nac
 2. die nach Absatz 2 festgesetzte Sicherheit geleistet worden ist oder
 
 3. die Zahlungs- und Kostentragungspflichten auch ohne die Umwandlung nicht hätten erfüllt werden können.
+
+Der Schadensersatzanspruch verjährt in zehn Jahren. Die Verjährungsfrist beginnt mit dem Schluss des Jahres, in dem die Umwandlung wirksam wird. Die §§ 203 bis 217, 249 Absatz 1 sowie die §§ 251 und 252 des Bürgerlichen Gesetzbuchs gelten entsprechend.
 
 (4) Für diese Ansprüche sowie für alle Ansprüche der Bundesrepublik Deutschland und der Bundesanstalt für Post und Telekommunikation Deutsche Bundespost nach den in Absatz 1 Satz 1 Nummer 2 genannten Vorschriften gilt das Postnachfolgeunternehmen als unverändert fortbestehend.
 

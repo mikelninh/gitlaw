@@ -2,7 +2,8 @@
 
 **Abkürzung:** RindTbV
 **Ausfertigungsdatum:** 1972-06-16
-**Stand:** Neugefasst durch Bek. v. 12.7.2013 I 2445, 2014 I 47;
+**Stand:** Zuletzt geändert durch Art. 2 V v. 17.5.2017 I 1253
+**Hinweis:** Neugefasst durch Bek. v. 12.7.2013 I 2445, 2014 I 47;
 
 ---
 
@@ -12,9 +13,29 @@
 
 Im Sinne dieser Verordnung liegen vor:
 
-1. Tuberkulose der Rinder, wenn diese durch a)bakteriologischen Nachweis von Mycobacterium bovis, Mycobacterium caprae, Mycobacterium tuberculosis, Mycobacterium africanum oder Mycobacterium microti,b)molekularbiologische Untersuchung mittels Nukleinsäureamplifikationstechnik,c)allergologische Untersuchungen mittels intrakutaner Tuberkulinprobe als Monotest oder Simultantest (Tuberkulinprobe) oderd)Interferon-Gamma-Freisetzungstest,im Falle der Buchstaben c und d jeweils in Verbindung mit dem bakteriologischen Nachweis von Mycobacterium bovis, Mycobacterium caprae, Mycobacterium tuberculosis, Mycobacterium africanum oder Mycobacterium microti oder in Verbindung mit einer molekularbiologischen Untersuchung mittels Nukleinsäureamplifikationstechnik mit positivem Ergebnis festgestellt ist; bakteriologischen Nachweis von Mycobacterium bovis, Mycobacterium caprae, Mycobacterium tuberculosis, Mycobacterium africanum oder Mycobacterium microti, molekularbiologische Untersuchung mittels Nukleinsäureamplifikationstechnik, allergologische Untersuchungen mittels intrakutaner Tuberkulinprobe als Monotest oder Simultantest (Tuberkulinprobe) oder Interferon-Gamma-Freisetzungstest,
+1. Tuberkulose der Rinder, wenn diese durch
 
-2. Verdacht auf Tuberkulose der Rinder, wenn das Ergebnis a)einer der Untersuchungen nach Nummer 1,b)einer klinischen Untersuchung oderc)einer pathologisch-anatomischen Untersuchungden Ausbruch der Tuberkulose befürchten lässt. einer der Untersuchungen nach Nummer 1, einer klinischen Untersuchung oder einer pathologisch-anatomischen Untersuchung
+a) bakteriologischen Nachweis von Mycobacterium bovis, Mycobacterium caprae, Mycobacterium tuberculosis, Mycobacterium africanum oder Mycobacterium microti,
+
+b) molekularbiologische Untersuchung mittels Nukleinsäureamplifikationstechnik,
+
+c) allergologische Untersuchungen mittels intrakutaner Tuberkulinprobe als Monotest oder Simultantest (Tuberkulinprobe) oder
+
+d) Interferon-Gamma-Freisetzungstest,
+
+im Falle der Buchstaben c und d jeweils in Verbindung mit dem bakteriologischen Nachweis von Mycobacterium bovis, Mycobacterium caprae, Mycobacterium tuberculosis, Mycobacterium africanum oder Mycobacterium microti oder in Verbindung mit einer molekularbiologischen Untersuchung mittels Nukleinsäureamplifikationstechnik mit positivem Ergebnis festgestellt ist;
+
+2. Verdacht auf Tuberkulose der Rinder, wenn das Ergebnis
+
+a) einer der Untersuchungen nach Nummer 1,
+
+b) einer klinischen Untersuchung oder
+
+c) einer pathologisch-anatomischen Untersuchung
+
+den Ausbruch der Tuberkulose befürchten lässt.
+
+Weist die molekularbiologische Untersuchung nach Satz 1 Nummer 1 Buchstabe b ein zweifelhaftes Ergebnis auf, bedarf es zur Feststellung der Tuberkulose der Rinder ebenfalls eines zusätzlichen bakteriologischen Nachweises von Mycobacterium bovis, Mycobacterium caprae, Mycobacterium tuberculosis, Mycobacterium africanum oder Mycobacterium microti.
 
 ## 1.: Allgemeine Schutzmaßregeln
 
@@ -30,11 +51,15 @@ Impfungen gegen die Tuberkulose des Rindes und Heilversuche sind verboten. Die z
 
 2. ihr das Ergebnis dieser Untersuchung mitgeteilt wird.
 
+Bis zur Mitteilung des Ergebnisses nach Satz 1 Nummer 2 darf der Schlachtkörper aus der Schlachtstätte nicht verbracht werden. Weist eine Untersuchung nach Satz 1 Nummer 1 ein positives oder zweifelhaftes Ergebnis auf, so teilt die nach Satz 1 zuständige Behörde unverzüglich der für den Herkunftsbestand des betroffenen Rindes zuständigen Behörde das Ergebnis der Untersuchung mit.
+
 (2) Die für den Herkunftsbestand zuständige Behörde untersucht unverzüglich im Falle der Mitteilung
 
 1. eines zweifelhaften Ergebnisses oder
 
 2. eines positiven Ergebnisses
+
+alle über sechs Wochen alten Rinder des betroffenen Bestandes mittels Simultantest nach Anhang B Nummer 2.2 der Richtlinie 64/432/EWG des Rates vom 26. Juni 1964 zur Regelung viehseuchenrechtlicher Fragen beim innergemeinschaftlichen Handelsverkehr mit Rindern und Schweinen (ABl. EG vom 29.7.1964, S. 1977) in der jeweils geltenden Fassung auf Tuberkulose. Ist das Ergebnis der Untersuchung nach Satz 1 Nummer 2 negativ, ist eine weitere Tuberkulinprobe der nach Satz 1 untersuchten Rinder des Bestandes im Abstand von sechs Wochen nach Abschluss der vorangegangenen Tuberkulinprobe durchzuführen. Bis zur Vorlage der Ergebnisse der Untersuchungen nach den Sätzen 1 und 2 dürfen Rinder aus dem Bestand nicht verbracht werden.
 
 (3) Abweichend von Absatz 2 Satz 1 kann die zuständige Behörde, soweit Belange der Tierseuchenbekämpfung nicht entgegenstehen,
 
@@ -50,17 +75,43 @@ Impfungen gegen die Tuberkulose des Rindes und Heilversuche sind verboten. Die z
 
 Ist das Ergebnis der Tuberkulinprobe bei einem Rind zweifelhaft im Sinne der Nummer 2.2.5.3.1 Buchstabe b oder der Nummer 2.2.5.3.2 Buchstabe b des Anhangs B der Richtlinie 64/432/EWG, so sind
 
-1. das betroffene Rind a)zu töten, pathologisch-anatomisch zu untersuchen und, aa)soweit pathologisch-anatomische Veränderungen festgestellt werden, die auf Tuberkulose hindeuten, aaa)die veränderten Organe und die jeweils diesen Organen zugehörigen Lymphknoten zu entnehmen, mittels Nukleinsäureamplifikationstechnik molekularbiologisch auf Tuberkulose zu untersuchen und für mögliche weitergehende Untersuchungen aufzubewahren undbbb)Teile der Lunge, die Tonsillen und die Retropharyngeal-, Lungen-, Darm-, Leber-, Nieren- und Euterlymphknoten, soweit sie keine Veränderungen aufweisen, zu entnehmen und für mögliche weitergehende Untersuchungen aufzubewahren,oder,bb)soweit keine pathologisch-anatomischen Veränderungen festgestellt werden, die auf Tuberkulose hindeuten, Teile der Lunge, die Tonsillen, die Retropharyngeal-, Lungen-, Darm-, Leber-, Nieren- und Euterlymphknoten zu entnehmen, mittels Nukleinsäureamplifikationstechnik molekularbiologisch auf Tuberkulose zu untersuchen und für mögliche weitergehende Untersuchungen aufzubewahren, oderb)mittels Tuberkulinprobe frühestens sechs Wochen nach Abschluss der vorangegangenen Tuberkulinprobe erneut zu untersuchen oderc)mittels Interferon-Gamma-Freisetzungstest zu untersuchen und zu töten, pathologisch-anatomisch zu untersuchen und, aa)soweit pathologisch-anatomische Veränderungen festgestellt werden, die auf Tuberkulose hindeuten, aaa)die veränderten Organe und die jeweils diesen Organen zugehörigen Lymphknoten zu entnehmen, mittels Nukleinsäureamplifikationstechnik molekularbiologisch auf Tuberkulose zu untersuchen und für mögliche weitergehende Untersuchungen aufzubewahren undbbb)Teile der Lunge, die Tonsillen und die Retropharyngeal-, Lungen-, Darm-, Leber-, Nieren- und Euterlymphknoten, soweit sie keine Veränderungen aufweisen, zu entnehmen und für mögliche weitergehende Untersuchungen aufzubewahren,oder,bb)soweit keine pathologisch-anatomischen Veränderungen festgestellt werden, die auf Tuberkulose hindeuten, Teile der Lunge, die Tonsillen, die Retropharyngeal-, Lungen-, Darm-, Leber-, Nieren- und Euterlymphknoten zu entnehmen, mittels Nukleinsäureamplifikationstechnik molekularbiologisch auf Tuberkulose zu untersuchen und für mögliche weitergehende Untersuchungen aufzubewahren, oder soweit pathologisch-anatomische Veränderungen festgestellt werden, die auf Tuberkulose hindeuten, aaa)die veränderten Organe und die jeweils diesen Organen zugehörigen Lymphknoten zu entnehmen, mittels Nukleinsäureamplifikationstechnik molekularbiologisch auf Tuberkulose zu untersuchen und für mögliche weitergehende Untersuchungen aufzubewahren undbbb)Teile der Lunge, die Tonsillen und die Retropharyngeal-, Lungen-, Darm-, Leber-, Nieren- und Euterlymphknoten, soweit sie keine Veränderungen aufweisen, zu entnehmen und für mögliche weitergehende Untersuchungen aufzubewahren,oder, die veränderten Organe und die jeweils diesen Organen zugehörigen Lymphknoten zu entnehmen, mittels Nukleinsäureamplifikationstechnik molekularbiologisch auf Tuberkulose zu untersuchen und für mögliche weitergehende Untersuchungen aufzubewahren und Teile der Lunge, die Tonsillen und die Retropharyngeal-, Lungen-, Darm-, Leber-, Nieren- und Euterlymphknoten, soweit sie keine Veränderungen aufweisen, zu entnehmen und für mögliche weitergehende Untersuchungen aufzubewahren, soweit keine pathologisch-anatomischen Veränderungen festgestellt werden, die auf Tuberkulose hindeuten, Teile der Lunge, die Tonsillen, die Retropharyngeal-, Lungen-, Darm-, Leber-, Nieren- und Euterlymphknoten zu entnehmen, mittels Nukleinsäureamplifikationstechnik molekularbiologisch auf Tuberkulose zu untersuchen und für mögliche weitergehende Untersuchungen aufzubewahren, oder mittels Tuberkulinprobe frühestens sechs Wochen nach Abschluss der vorangegangenen Tuberkulinprobe erneut zu untersuchen oder mittels Interferon-Gamma-Freisetzungstest zu untersuchen und
+1. das betroffene Rind
+
+a) zu töten, pathologisch-anatomisch zu untersuchen und,
+
+aa) soweit pathologisch-anatomische Veränderungen festgestellt werden, die auf Tuberkulose hindeuten,
+
+aaa) die veränderten Organe und die jeweils diesen Organen zugehörigen Lymphknoten zu entnehmen, mittels Nukleinsäureamplifikationstechnik molekularbiologisch auf Tuberkulose zu untersuchen und für mögliche weitergehende Untersuchungen aufzubewahren und
+
+bbb) Teile der Lunge, die Tonsillen und die Retropharyngeal-, Lungen-, Darm-, Leber-, Nieren- und Euterlymphknoten, soweit sie keine Veränderungen aufweisen, zu entnehmen und für mögliche weitergehende Untersuchungen aufzubewahren,
+
+oder,
+
+bb) soweit keine pathologisch-anatomischen Veränderungen festgestellt werden, die auf Tuberkulose hindeuten, Teile der Lunge, die Tonsillen, die Retropharyngeal-, Lungen-, Darm-, Leber-, Nieren- und Euterlymphknoten zu entnehmen, mittels Nukleinsäureamplifikationstechnik molekularbiologisch auf Tuberkulose zu untersuchen und für mögliche weitergehende Untersuchungen aufzubewahren, oder
+
+b) mittels Tuberkulinprobe frühestens sechs Wochen nach Abschluss der vorangegangenen Tuberkulinprobe erneut zu untersuchen oder
+
+c) mittels Interferon-Gamma-Freisetzungstest zu untersuchen und
 
 2. alle über sechs Wochen alten, noch nicht mittels Tuberkulinprobe untersuchten Rinder des Bestandes mittels Tuberkulinprobe zu untersuchen.
+
+Für den Fall, dass die Untersuchung der pathologisch-anatomisch veränderten Organe und der dazu gehörenden Lymphknoten nach Satz 1 Nummer 1 Buchstabe a Doppelbuchstabe aa Dreifachbuchstabe aaa mit negativem Ergebnis durchgeführt worden ist, sind die nach Satz 1 Nummer 1 Buchstabe a Doppelbuchstabe aa Dreifachbuchstabe bbb entnommenen Teile der Lunge, Tonsillen und Lymphknoten mittels Nukleinsäureamplifikationstechnik molekularbiologisch auf Tuberkulose zu untersuchen. Bis zum Abschluss der Untersuchungen nach Satz 1 Nummer 2 dürfen die Tiere aus dem Gehöft oder von dem sonstigen Standort nur mit Genehmigung der zuständigen Behörde entfernt werden; dies gilt nicht, wenn die Tiere unter amtlicher Kontrolle zur Schlachtung verbracht werden.
 
 ### § 4a
 
 Ist das Ergebnis der Tuberkulinprobe bei einem Rind positiv im Sinne der Nummer 2.2.5.3.1 Buchstabe a oder der Nummer 2.2.5.3.2 Buchstabe a des Anhangs B der Richtlinie 64/432/EWG, das Ergebnis der erneuten Tuberkulinprobe nach § 4 Satz 1 Nummer 1 Buchstabe b zweifelhaft im Sinne der Nummer 2.2.5.3.1 Buchstabe b oder Nummer 2.2.5.3.2 Buchstabe b des Anhangs B der Richtlinie 64/432/EWG oder das Ergebnis des Interferon-Gamma-Freisetzungstests positiv, so sind
 
-1. das betroffene Rind zu töten, pathologisch-anatomisch zu untersuchen und a)die Organe mit pathologisch-anatomischen Veränderungen, die auf Tuberkulose hindeuten und die jeweils diesen Organen zugehörigen Lymphknoten undb)Teile der Lunge, die Tonsillen und die Retropharyngeal-, Lungen-, Darm-, Leber-, Nieren- und Euterlymphknoten, soweit sie keine Veränderungen aufweisen,zu entnehmen, mittels Nukleinsäureamplifikationstechnik molekularbiologisch auf Tuberkulose zu untersuchen und für mögliche weitergehende Untersuchungen aufzubewahren und die Organe mit pathologisch-anatomischen Veränderungen, die auf Tuberkulose hindeuten und die jeweils diesen Organen zugehörigen Lymphknoten und Teile der Lunge, die Tonsillen und die Retropharyngeal-, Lungen-, Darm-, Leber-, Nieren- und Euterlymphknoten, soweit sie keine Veränderungen aufweisen,
+1. das betroffene Rind zu töten, pathologisch-anatomisch zu untersuchen und
+
+a) die Organe mit pathologisch-anatomischen Veränderungen, die auf Tuberkulose hindeuten und die jeweils diesen Organen zugehörigen Lymphknoten und
+
+b) Teile der Lunge, die Tonsillen und die Retropharyngeal-, Lungen-, Darm-, Leber-, Nieren- und Euterlymphknoten, soweit sie keine Veränderungen aufweisen,
+
+zu entnehmen, mittels Nukleinsäureamplifikationstechnik molekularbiologisch auf Tuberkulose zu untersuchen und für mögliche weitergehende Untersuchungen aufzubewahren und
 
 2. alle über sechs Wochen alten, noch nicht mittels Tuberkulinprobe untersuchten Rinder des Bestandes mittels Tuberkulinprobe zu untersuchen.
+
+§ 4 Satz 3 gilt entsprechend.
 
 ### § 5
 
@@ -72,7 +123,13 @@ Werden in einem Rinderbestand Tuberkulinproben durchgeführt, so hat der Tierhal
 
 (1) Ist bei Rindern der Ausbruch der Tuberkulose amtlich festgestellt, so gilt für das Gehöft oder den sonstigen Standort Folgendes:
 
-1. Der Tierhalter hat die Rinder des Bestandes unverzüglich a)im Stall oderb)mit Genehmigung der zuständigen Behörde auf der Weideabzusondern. im Stall oder mit Genehmigung der zuständigen Behörde auf der Weide
+1. Der Tierhalter hat die Rinder des Bestandes unverzüglich
+
+a) im Stall oder
+
+b) mit Genehmigung der zuständigen Behörde auf der Weide
+
+abzusondern.
 
 2. Der Tierhalter darf Rinder nur mit Genehmigung der zuständigen Behörde aus dem Bestand entfernen.
 
@@ -97,6 +154,20 @@ Die zuständige Behörde ordnet die Tötung von Rindern an, bei denen Tuberkulos
 1. von denen die Seuche eingeschleppt oder
 
 2. in die die Seuche bereits weiterverschleppt
+
+worden sein kann, der behördlichen Beobachtung. Die zuständige Behörde ordnet bei den Rindern, die aus einem Bestand verbracht worden sind, in dem Tuberkulose oder Verdacht auf Tuberkulose der Rinder amtlich festgestellt worden ist, die Untersuchung auf Tuberkulose an. Wird die Untersuchung nach Satz 2
+
+1. mit negativem Ergebnis durchgeführt, hebt die zuständige Behörde die behördliche Beobachtung auf,
+
+2. mit positivem Ergebnis durchgeführt, ordnet sie bei allen über sechs Wochen alten der behördlichen Beobachtung unterliegenden Rindern die Untersuchung auf Tuberkulose an.
+
+Abweichend von Satz 3 Nummer 2 können
+
+1. in Betrieben, in denen mindestens 30 vom Hundert der gehaltenen Rinder Kühe sind, deren in Stallhaltung gemästete Nachkommen von der Untersuchung ausgenommen werden,
+
+2. in Betrieben, in denen Rinder ausschließlich in Stallhaltung gemästet und zur Schlachtung abgegeben werden, nur so viele Tiere auf Tuberkulose untersucht werden, dass Tuberkulose mit einer Wahrscheinlichkeit von 95 vom Hundert und einer Prävalenzschwelle von 25 vom Hundert festgestellt werden kann.
+
+Die epidemiologischen Nachforschungen nach Satz 1 erstrecken sich auf einen Zeitraum von fünf Jahren.
 
 (2) Rinder dürfen aus Gehöften oder von sonstigen Standorten, die der behördlichen Beobachtung nach Absatz 1 unterliegen, erst dann verbracht werden, wenn die Untersuchungen nach Absatz 1 Satz 2 mit negativem Ergebnis auf Tuberkulose durchgeführt worden sind. Die zuständige Behörde kann Ausnahmen für das Verbringen von Rindern zur sofortigen Schlachtung in einen von ihr bestimmten Schlachthof, zu diagnostischen Zwecken oder zur sofortigen Tötung und unschädlichen Beseitigung genehmigen.
 
@@ -126,15 +197,31 @@ Die zuständige Behörde ordnet die Tötung von Rindern an, bei denen Tuberkulos
 
 (2) Die Tuberkulose gilt als erloschen, wenn
 
-1. a)die Rinder des Bestandes verendet sind, getötet oder entfernt worden sind,b)die seuchenkranken und seuchenverdächtigen Rinder, im Falle der Anordnung nach § 7 Satz 2 auch die ansteckungsverdächtigen Rinder, entfernt worden sind und bei den übrigen Rindern des Bestandes frühestens acht Wochen nach der Entfernung eine klinische Untersuchung in Verbindung mit einer Tuberkulinprobe sowie eine weitere, im Abstand von mindestens acht Wochen durchgeführte Tuberkulinprobe einen negativen Befund ergeben haben und die Rinder des Bestandes verendet sind, getötet oder entfernt worden sind, die seuchenkranken und seuchenverdächtigen Rinder, im Falle der Anordnung nach § 7 Satz 2 auch die ansteckungsverdächtigen Rinder, entfernt worden sind und bei den übrigen Rindern des Bestandes frühestens acht Wochen nach der Entfernung eine klinische Untersuchung in Verbindung mit einer Tuberkulinprobe sowie eine weitere, im Abstand von mindestens acht Wochen durchgeführte Tuberkulinprobe einen negativen Befund ergeben haben und
+1. a) die Rinder des Bestandes verendet sind, getötet oder entfernt worden sind,
+
+b) die seuchenkranken und seuchenverdächtigen Rinder, im Falle der Anordnung nach § 7 Satz 2 auch die ansteckungsverdächtigen Rinder, entfernt worden sind und bei den übrigen Rindern des Bestandes frühestens acht Wochen nach der Entfernung eine klinische Untersuchung in Verbindung mit einer Tuberkulinprobe sowie eine weitere, im Abstand von mindestens acht Wochen durchgeführte Tuberkulinprobe einen negativen Befund ergeben haben und
 
 2. die Desinfektion nach näherer Anweisung der zuständigen Behörde unter amtlicher Überwachung durchgeführt und von ihr abgenommen worden ist.
 
 (3) Der Verdacht auf Tuberkulose hat sich als unbegründet erwiesen, wenn
 
-1. die nach a)§ 4 Satz 1 Nummer 1 Buchstabe a mittels Nukleinsäureamplifikationstechnik durchgeführte Untersuchung und die nach § 4 Satz 1 Nummer 2 durchgeführte Tuberkulinprobe der übrigen Rinder des Bestandes ein negatives Ergebnis ergeben haben,b)§ 4 Satz 1 Nummer 1 Buchstabe b bei dem betroffenen Rind durchgeführte Tuberkulinprobe und die nach § 4 Satz 1 Nummer 2 durchgeführte Tuberkulinprobe der übrigen Rinder des Bestandes ein negatives Ergebnis ergeben haben,c)§ 4 Satz 1 Nummer 1 Buchstabe c bei dem betroffenen Rind durchgeführte Untersuchung und die nach § 4 Satz 1 Nummer 2 durchgeführte Tuberkulinprobe der übrigen Rinder des Bestandes ein negatives Ergebnis ergeben haben oderd)§ 4a Nummer 1 mittels Nukleinsäureamplifikationstechnik durchgeführte Untersuchung und die nach § 4a Nummer 2 durchgeführte Tuberkulinprobe der übrigen Rinder des Bestandes ein negatives Ergebnis ergeben haben sowie eine weitere im Abstand von mindestens sechs Wochen nach Abschluss der vorangegangenen Tuberkulinprobe durchgeführte Tuberkulinprobe ein negatives Ergebnis ergeben hat, § 4 Satz 1 Nummer 1 Buchstabe a mittels Nukleinsäureamplifikationstechnik durchgeführte Untersuchung und die nach § 4 Satz 1 Nummer 2 durchgeführte Tuberkulinprobe der übrigen Rinder des Bestandes ein negatives Ergebnis ergeben haben, § 4 Satz 1 Nummer 1 Buchstabe b bei dem betroffenen Rind durchgeführte Tuberkulinprobe und die nach § 4 Satz 1 Nummer 2 durchgeführte Tuberkulinprobe der übrigen Rinder des Bestandes ein negatives Ergebnis ergeben haben, § 4 Satz 1 Nummer 1 Buchstabe c bei dem betroffenen Rind durchgeführte Untersuchung und die nach § 4 Satz 1 Nummer 2 durchgeführte Tuberkulinprobe der übrigen Rinder des Bestandes ein negatives Ergebnis ergeben haben oder § 4a Nummer 1 mittels Nukleinsäureamplifikationstechnik durchgeführte Untersuchung und die nach § 4a Nummer 2 durchgeführte Tuberkulinprobe der übrigen Rinder des Bestandes ein negatives Ergebnis ergeben haben sowie eine weitere im Abstand von mindestens sechs Wochen nach Abschluss der vorangegangenen Tuberkulinprobe durchgeführte Tuberkulinprobe ein negatives Ergebnis ergeben hat,
+1. die nach
 
-2. im Falle eines zweifelhaften Ergebnisses einer molekularbiologischen Untersuchung mittels Nukleinsäureamplifikationstechnik nach den §§ 4 oder 4a a)eine bakteriologische Untersuchung aus dem Probenmaterial zum Nachweis von Mycobacterium bovis, Mycobacterium caprae, Mycobacterium tuberculosis, Mycobacterium africanum oder Mycobacterium microti undb)eine Tuberkulinprobe, die im Abstand von mindestens acht Wochen nach Entfernung der seuchenverdächtigen Rinder bei den übrigen Rindern des Bestandesein negatives Ergebnis ergeben haben und die Desinfektion nach näherer Anweisung der zuständigen Behörde durchgeführt und von ihr abgenommen worden ist. eine bakteriologische Untersuchung aus dem Probenmaterial zum Nachweis von Mycobacterium bovis, Mycobacterium caprae, Mycobacterium tuberculosis, Mycobacterium africanum oder Mycobacterium microti und eine Tuberkulinprobe, die im Abstand von mindestens acht Wochen nach Entfernung der seuchenverdächtigen Rinder bei den übrigen Rindern des Bestandes
+a) § 4 Satz 1 Nummer 1 Buchstabe a mittels Nukleinsäureamplifikationstechnik durchgeführte Untersuchung und die nach § 4 Satz 1 Nummer 2 durchgeführte Tuberkulinprobe der übrigen Rinder des Bestandes ein negatives Ergebnis ergeben haben,
+
+b) § 4 Satz 1 Nummer 1 Buchstabe b bei dem betroffenen Rind durchgeführte Tuberkulinprobe und die nach § 4 Satz 1 Nummer 2 durchgeführte Tuberkulinprobe der übrigen Rinder des Bestandes ein negatives Ergebnis ergeben haben,
+
+c) § 4 Satz 1 Nummer 1 Buchstabe c bei dem betroffenen Rind durchgeführte Untersuchung und die nach § 4 Satz 1 Nummer 2 durchgeführte Tuberkulinprobe der übrigen Rinder des Bestandes ein negatives Ergebnis ergeben haben oder
+
+d) § 4a Nummer 1 mittels Nukleinsäureamplifikationstechnik durchgeführte Untersuchung und die nach § 4a Nummer 2 durchgeführte Tuberkulinprobe der übrigen Rinder des Bestandes ein negatives Ergebnis ergeben haben sowie eine weitere im Abstand von mindestens sechs Wochen nach Abschluss der vorangegangenen Tuberkulinprobe durchgeführte Tuberkulinprobe ein negatives Ergebnis ergeben hat,
+
+2. im Falle eines zweifelhaften Ergebnisses einer molekularbiologischen Untersuchung mittels Nukleinsäureamplifikationstechnik nach den §§ 4 oder 4a
+
+a) eine bakteriologische Untersuchung aus dem Probenmaterial zum Nachweis von Mycobacterium bovis, Mycobacterium caprae, Mycobacterium tuberculosis, Mycobacterium africanum oder Mycobacterium microti und
+
+b) eine Tuberkulinprobe, die im Abstand von mindestens acht Wochen nach Entfernung der seuchenverdächtigen Rinder bei den übrigen Rindern des Bestandes
+
+ein negatives Ergebnis ergeben haben und die Desinfektion nach näherer Anweisung der zuständigen Behörde durchgeführt und von ihr abgenommen worden ist.
 
 (4) Die zuständige Behörde kann Ausnahmen von den nach den Absätzen 2 und 3 durchzuführenden Untersuchungen zulassen für
 
@@ -160,6 +247,8 @@ Ein Rinderbestand, der sich im Inland befindet, ist im Sinne des Artikels 1 Absa
 
 2. Tuberkulose amtlich festgestellt worden ist.
 
+In den Fällen des Verdachts auf Tuberkulose kann die zuständige Behörde für die Dauer der behördlichen Untersuchungen anstelle des Entzugs das Ruhen der amtlichen Anerkennung anordnen, soweit zu erwarten ist, dass über den Ausbruch der Tuberkulose in absehbarer Zeit behördlich entschieden werden kann.
+
 (2) Ist die amtliche Anerkennung nach Absatz 1 Satz 1 entzogen worden, erkennt die zuständige Behörde den Rinderbestand erneut amtlich als tuberkulosefrei an, soweit sich der Verdacht nach § 9 Absatz 3 als unbegründet erwiesen hat oder die Tuberkulose im Sinne des § 9 Absatz 2 erloschen ist.
 
 (3) Die zuständige Behörde hebt die Anordnung des Ruhens der amtlichen Anerkennung nach Absatz 1 Satz 2 auf, soweit sich der Verdacht nach § 9 Absatz 3 als unbegründet erwiesen hat.
@@ -170,7 +259,13 @@ Ein Rinderbestand, der sich im Inland befindet, ist im Sinne des Artikels 1 Absa
 
 (1) Ist in einem Rinderbestand bei anderen Haustieren als Rindern eine bakteriologische Untersuchung nach § 1 Satz 1 Nummer 1 Buchstabe a oder eine molekularbiologische Untersuchung nach § 1 Satz 1 Nummer 1 Buchstabe b mit positivem Ergebnis durchgeführt worden,
 
-1. hat der Tierhalter a)die zuständige Behörde hiervon unverzüglich zu unterrichten,b)die seuchenkranken Tiere abzusondern und von den Rindern des Bestandes fernzuhalten undc)eine von der zuständigen Behörde angeordnete Untersuchung zu dulden; die zuständige Behörde hiervon unverzüglich zu unterrichten, die seuchenkranken Tiere abzusondern und von den Rindern des Bestandes fernzuhalten und eine von der zuständigen Behörde angeordnete Untersuchung zu dulden;
+1. hat der Tierhalter
+
+a) die zuständige Behörde hiervon unverzüglich zu unterrichten,
+
+b) die seuchenkranken Tiere abzusondern und von den Rindern des Bestandes fernzuhalten und
+
+c) eine von der zuständigen Behörde angeordnete Untersuchung zu dulden;
 
 2. ordnet die zuständige Behörde eine allergologische Untersuchung der über sechs Wochen alten weiblichen Rinder des Bestandes mittels Tuberkulinprobe an.
 
@@ -185,6 +280,8 @@ Der Halter eines Rinderbestandes hat dafür zu sorgen, dass die Rinder seines Be
 1. nicht mit Personen, die an ansteckender Tuberkulose leiden, und
 
 2. nicht mit tuberkulosekranken und verdächtigen Haustieren anderer Besitzer
+
+in Berührung kommen.
 
 ### § 16 — (weggefallen)
 
@@ -221,6 +318,8 @@ Ordnungswidrig im Sinne des § 32 Absatz 2 Nummer 4 Buchstabe a des Tiergesundhe
 1. wegen des Verdachts auf Tuberkulose eine Untersuchung bei einem Rind oder sonstige Schutzmaßregeln im Hinblick auf den Rinderbestand angeordnet hat oder
 
 2. Tuberkulose in dem Rinderbestand amtlich festgestellt worden ist.
+
+Die zuständige Behörde erkennt den Rinderbestand amtlich als tuberkulosefrei an, soweit die Voraussetzungen nach § 13 Absatz 2 vorliegen.
 
 ### § 18a
 

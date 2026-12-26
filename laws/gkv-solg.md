@@ -1,5 +1,4 @@
-# Gesetz zur Stärkung der Solidarität
-in der gesetzlichen Krankenversicherung
+# Gesetz zur Stärkung der Solidarität in der gesetzlichen Krankenversicherung
 
 **Abkürzung:** GKV-SolG
 **Ausfertigungsdatum:** 1998-12-19
@@ -51,8 +50,7 @@ In Verträgen nach § 73a Fünftes Buch Sozialgesetzbuch ist das Vergütungsvolu
 
 (6) Für Leistungen nach § 85 Abs. 3a Satz 4 des Fünften Buches Sozialgesetzbuch gilt Absatz 1 entsprechend.
 
-### Art 15 — Budget- und Preisregelung vertragszahnärztlicher
-Versorgung im Jahr 1999
+### Art 15 — Budget- und Preisregelung vertragszahnärztlicher Versorgung im Jahr 1999
 
 (1) Für das Jahr 1999 darf in der nach § 85 Abs. 2 und 3 Fünftes Buch Sozialgesetzbuch zu vereinbarenden Gesamtvergütung das Ausgabenvolumen für zahnärztliche Leistungen ohne Zahnersatz und Kieferorthopädie die Gesamtheit der über die Kassenzahnärztlichen Vereinigungen abgerechneten entsprechenden Vergütungen für das Jahr 1997 nicht überschreiten. Das Ausgabenvolumen für Zahnersatz und Kieferorthopädie, jeweils ohne zahntechnische Leistungen, darf für das Jahr 1999 die Gesamtheit der über die Kassenzahnärztlichen Vereinigungen abgerechneten entsprechenden Vergütungen für das Jahr 1997 abzüglich 5 vom Hundert nicht überschreiten; bei der Berechnung der Bezugsgröße sind die für das erste Halbjahr 1997 über die Kassenzahnärztlichen Vereinigungen abgerechneten Vergütungen für kieferorthopädische Behandlungen zu verdoppeln. Eine Veränderung der Zahl der Mitglieder der beteiligten Krankenkassen in den Jahren 1997 bis 1999 ist zu beachten. § 85 Abs. 3c erster Halbsatz Fünftes Buch Sozialgesetzbuch gilt nicht. Die Vergütung vertragszahnärztlicher Leistungen nach den §§ 22 und 26 Abs. 1 Satz 2 des Fünften Buches Sozialgesetzbuch und nach § 196 Abs. 1 Satz 2 der Reichsversicherungsordnung unterliegt nicht der Begrenzung nach Satz 1 bis 4. Die Vertragsparteien haben sicherzustellen, daß die jeweiligen Ausgabenvolumina gleichmäßig auf das gesamte Jahr verteilt werden. Vereinbaren die Vertragsparteien des Gesamtvertrages im Rahmen der Gesamtvergütung nach Satz 2 Punktwerte für zahnärztliche Leistungen bei Zahnersatz einschließlich Zahnkronen und Kieferorthopädie, dürfen diese die am 31. Dezember 1997 geltenden Punktwerte abzüglich 5 vom Hundert nicht überschreiten.
 
@@ -82,8 +80,7 @@ Versicherungspflichtige und ihre versicherten Familienangehörigen, die auf Grun
 
 -
 
-### Art 21 — Ende der laufenden Wahlperiode der Vertreterversammlungen
-der Kassenärztlichen/Kassenzahnärztlichen Vereinigungen
+### Art 21 — Ende der laufenden Wahlperiode der Vertreterversammlungen der Kassenärztlichen/Kassenzahnärztlichen Vereinigungen
 
 Soweit die laufenden Wahlperioden und die Amtsdauer der Mitglieder der Vertreterversammlungen der Kassenärztlichen Vereinigungen und der Kassenzahnärztlichen Vereinigungen vor dem 31. Dezember 2000 enden, verlängern sie sich bis zu diesem Zeitpunkt.
 

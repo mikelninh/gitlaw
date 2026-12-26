@@ -3,6 +3,7 @@
 **Abkürzung:** PsychThG 2020
 **Ausfertigungsdatum:** 2019-11-15
 **Stand:** Geändert durch Art. 17 G v. 19.5.2020 I 1018
+**Hinweis:** Ersetzt G 2122-5 v. 16.6.1998 I 1311 (PsychThG)
 
 ---
 
@@ -74,7 +75,11 @@
 
 2. diese Qualifikation in einem anderen Mitgliedstaat, einem anderen Vertragsstaat oder einem gleichgestellten Staat erworben hat,
 
-3. mit dieser Qualifikation in dem jeweiligen Mitgliedstaat, dem jeweiligen Vertragsstaat oder dem gleichgestellten Staat Zugang zu einer Berufstätigkeit hat, a)die der Tätigkeit einer Psychotherapeutin oder eines Psychotherapeuten nach diesem Gesetz nur partiell entspricht, undb)die sich objektiv von den anderen Tätigkeiten trennen lässt, die den Beruf der Psychotherapeutin oder des Psychotherapeuten nach diesem Gesetz prägen, die der Tätigkeit einer Psychotherapeutin oder eines Psychotherapeuten nach diesem Gesetz nur partiell entspricht, und die sich objektiv von den anderen Tätigkeiten trennen lässt, die den Beruf der Psychotherapeutin oder des Psychotherapeuten nach diesem Gesetz prägen,
+3. mit dieser Qualifikation in dem jeweiligen Mitgliedstaat, dem jeweiligen Vertragsstaat oder dem gleichgestellten Staat Zugang zu einer Berufstätigkeit hat,
+
+a) die der Tätigkeit einer Psychotherapeutin oder eines Psychotherapeuten nach diesem Gesetz nur partiell entspricht, und
+
+b) die sich objektiv von den anderen Tätigkeiten trennen lässt, die den Beruf der Psychotherapeutin oder des Psychotherapeuten nach diesem Gesetz prägen,
 
 4. sich nicht eines Verhaltens schuldig gemacht hat, aus dem sich die Unwürdigkeit oder Unzuverlässigkeit zur Ausübung des Berufs ergibt,
 
@@ -87,6 +92,8 @@
 1. zum Schutz von Patientinnen und Patienten oder zum Schutz der öffentlichen Gesundheit zwingend erforderlich ist und
 
 2. geeignet ist, diese Ziele in angemessener Form zu erreichen.
+
+Zur Vermeidung einer Versagung kann die Erlaubnis mit Auflagen versehen werden.
 
 (3) Eine Erlaubnis zur partiellen Berufsausübung ist auf die Tätigkeiten und Beschäftigungsstellen zu beschränken, in denen die antragstellende Person eine abgeschlossene Qualifikation im Bereich der Psychotherapie nachgewiesen hat. Die Erteilung erfolgt unbefristet.
 
@@ -104,6 +111,8 @@
 
 2. dauerhaft die Voraussetzung nach § 2 Absatz 1 Nummer 3 wegfällt.
 
+Im Übrigen bleiben die dem § 49 des Verwaltungsverfahrensgesetzes entsprechenden landesrechtlichen Vorschriften unberührt.
+
 (3) Das Ruhen der Approbation kann angeordnet werden, wenn
 
 1. gegen die betreffende Person wegen des Verdachts einer Straftat, aus der sich die Unwürdigkeit oder Unzuverlässigkeit zur Ausübung des Berufs ergeben würde, ein Strafverfahren eingeleitet worden ist,
@@ -115,6 +124,8 @@
 4. sich erweist, dass die betreffende Person nicht über die für die Ausübung des Berufs erforderlichen Kenntnisse der deutschen Sprache verfügt oder
 
 5. sich ergibt, dass die betreffende Person nicht ausreichend gegen die sich aus ihrer Berufsausübung ergebenden Haftpflichtgefahren versichert ist, sofern kraft Landesrechts oder kraft Standesrechts eine Pflicht zur Versicherung besteht.
+
+Die Anordnung des Ruhens der Erlaubnis ist aufzuheben, sobald die Voraussetzung für die Anordnung nicht mehr vorliegt.
 
 (4) Die Absätze 1 bis 3 gelten entsprechend für Personen mit einer Erlaubnis zur vorübergehenden Berufsausübung oder einer Erlaubnis zur partiellen Berufsausübung.
 
@@ -174,6 +185,8 @@ Die zuständige Behörde stellt die wissenschaftliche Anerkennung eines psychoth
 
 2. die berufspraktischen Einsätze.
 
+Für diese Bestandteile sind über den Studienverlauf von Bachelor- und Masterstudium insgesamt 180 ECTS Punkte zu vergeben, was einem Arbeitsaufwand von 5 400 Stunden entspricht.
+
 (7) Die hochschulische Lehre dient der Vermittlung von Kompetenzen, die zur Ausübung des Berufs der Psychotherapeutin und des Psychotherapeuten erforderlich sind. Für die hochschulische Lehre sind folgende ECTS Punkte zu vergeben:
 
 1. im Bachelorstudium 82 ECTS Punkte, was einem Arbeitsaufwand von 2 460 Stunden entspricht, und
@@ -216,6 +229,8 @@ Die zuständige Behörde stellt die wissenschaftliche Anerkennung eines psychoth
 
 2. in dem Staat, in dem die antragstellende Person ihre Berufsqualifikation erworben hat, eine oder mehrere Tätigkeiten des in diesem Gesetz oder in der auf Grund des § 20 erlassenen Rechtsverordnung geregelten Berufs der Psychotherapeutin oder des Psychotherapeuten nicht Bestandteil der Tätigkeit des Berufs ist oder sind, der dem der Psychotherapeutin oder des Psychotherapeuten entspricht, und wenn sich dadurch die von der antragstellenden Person erworbene Berufsqualifikation oder einzelne Bestandteile ihrer Berufsqualifikation wesentlich von der Berufsqualifikation nach diesem Gesetz und nach der auf Grund des § 20 erlassenen Rechtsverordnung unterscheiden.
 
+Einzelne Bestandteile unterscheiden sich wesentlich, wenn die von der antragstellenden Person erworbene Berufsqualifikation wesentliche Abweichungen hinsichtlich der Art und Weise der Ausbildungsvermittlung oder wesentliche inhaltliche Abweichungen hinsichtlich der Kenntnisse und Fähigkeiten aufweist, die eine wesentliche Voraussetzung für die Ausübung des Berufs der Psychotherapeutin oder des Psychotherapeuten in Deutschland sind.
+
 (3) Wesentliche Unterschiede nach Absatz 2 Satz 2 können ganz oder teilweise durch Kenntnisse und Fähigkeiten ausgeglichen werden, die die antragstellende Person im Rahmen ihrer tatsächlichen und rechtmäßigen Ausübung des Berufs, der dem der Psychotherapeutin oder des Psychotherapeuten entspricht, in Voll- oder Teilzeit oder durch lebenslanges Lernen erworben hat. Die Anerkennung von Kenntnissen und Fähigkeiten, die durch lebenslanges Lernen erworben wurden, setzt voraus, dass sie von einer dafür in dem jeweiligen Staat zuständigen Stelle formell als gültig anerkannt wurden. Es ist nicht entscheidend, in welchem Staat die jeweiligen Kenntnisse und Fähigkeiten erworben worden sind.
 
 (4) Ist die Gleichwertigkeit der erworbenen Berufsqualifikation nicht gegeben oder kann sie nur mit unangemessenem zeitlichen oder sachlichen Aufwand festgestellt werden, weil die erforderlichen Unterlagen oder Nachweise aus Gründen, die die antragstellende Person nicht zu vertreten hat, von dieser nicht vorgelegt werden können, ist ein gleichwertiger Kenntnisstand nachzuweisen. Dieser Nachweis wird durch eine Kenntnisprüfung erbracht, die sich auf den Inhalt der psychotherapeutischen Prüfung nach § 10 Absatz 1 erstreckt.
@@ -227,6 +242,32 @@ Die zuständige Behörde stellt die wissenschaftliche Anerkennung eines psychoth
 1. diese Berufsqualifikation in dem Staat, in dem sie erworben wurde, für den unmittelbaren Zugang zu einem dem Beruf der Psychotherapeutin und des Psychotherapeuten entsprechenden Beruf erforderlich ist und
 
 2. die Gleichwertigkeit der erworbenen Berufsqualifikation mit der Berufsqualifikation einer Psychotherapeutin oder eines Psychotherapeuten gegeben ist.
+
+Zum Nachweis der Berufsqualifikation kann die antragstellende Person einen Europäischen Berufsausweis oder einen Ausbildungsnachweis vorlegen, aus dem hervorgeht, dass sie eine Berufsqualifikation erworben hat, die in diesem Staat für den unmittelbaren Zugang zu einem dem Beruf der Psychotherapeutin und des Psychotherapeuten entsprechenden Beruf erforderlich ist. Ausbildungsnachweise im Sinne dieses Gesetzes sind
+
+1. Ausbildungsnachweise gemäß Artikel 3 Absatz 1 Buchstabe c der Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. L 255 vom 30.9.2005, S. 22), die zuletzt durch den Delegierten Beschluss (EU) 2017/2113 (ABl. L 317 vom 1.12.2017, S. 119) geändert worden ist, die mindestens dem in Artikel 11 Buchstabe b der Richtlinie 2005/36/EG genannten Niveau entsprechen und denen eine Bescheinigung über das Ausbildungsniveau von dem Mitgliedstaat, dem anderen Vertragsstaat oder dem gleichgestellten Staat beigefügt ist, in dem die antragstellende Person ihre Berufsqualifikation erworben hat,
+
+2. Ausbildungsnachweise oder eine Gesamtheit von Ausbildungsnachweisen, die
+
+a) von einer zuständigen Behörde in einem anderen Mitgliedstaat, einem anderen Vertragsstaat oder einem gleichgestellten Staat ausgestellt worden sind,
+
+b) den erfolgreichen Abschluss einer Berufsqualifikation bescheinigen, die
+
+aa) in einem anderen Mitgliedstaat, einem anderen Vertragsstaat oder einem gleichgestellten Staat auf Voll- oder Teilzeitbasis im Rahmen formaler oder nichtformaler Ausbildungsprogramme erworben worden ist,
+
+bb) von dem anderen Mitgliedstaat, dem anderen Vertragsstaat oder dem gleichgestellten Staat, der die Ausbildungsnachweise ausgestellt hat, als gleichwertig anerkannt wurde und
+
+cc) zur Aufnahme oder Ausübung des Berufs der Psychotherapeutin und des Psychotherapeuten berechtigt oder auf die Ausübung des Berufs der Psychotherapeutin und des Psychotherapeuten vorbereitet, oder
+
+3. Ausbildungsnachweise oder eine Gesamtheit von Ausbildungsnachweisen, die
+
+a) von einer zuständigen Behörde in einem anderen Mitgliedstaat, einem anderen Vertragsstaat oder einem gleichgestellten Staat ausgestellt worden sind und
+
+b) den erfolgreichen Abschluss einer Berufsqualifikation bescheinigen, die
+
+aa) in diesem anderen Mitgliedstaat, anderen Vertragsstaat oder gleichgestellten Staat auf Voll- oder Teilzeitbasis im Rahmen formaler oder nichtformaler Ausbildungsprogramme erworben worden ist, und
+
+bb) zwar nicht den Erfordernissen der Rechts- oder Verwaltungsvorschriften dieses anderen Mitgliedstaats, anderen Vertragsstaats oder gleichgestellten Staats für die Aufnahme oder Ausübung des Berufs der Psychotherapeutin und des Psychotherapeuten entspricht, gemäß dessen Rechts- und Verwaltungsvorschriften ihrer Inhaberin oder ihrem Inhaber jedoch die Befugnis zur Aufnahme oder Ausübung des Berufs der Psychotherapeutin und des Psychotherapeuten in diesem anderen Mitgliedstaat, anderem Vertragsstaat oder gleichgestellten Staat auf Grund von erworbenen Rechten verleiht.
 
 (2) Die erworbene Berufsqualifikation ist als gleichwertig anzusehen, wenn sie keine wesentlichen Unterschiede gegenüber der Berufsqualifikation aufweist, die in diesem Gesetz und in der auf Grund des § 20 erlassenen Rechtsverordnung geregelt ist. § 11 Absatz 2 Satz 3 und 4 und Absatz 3 gilt entsprechend.
 
@@ -266,6 +307,8 @@ Die zuständige Behörde stellt die wissenschaftliche Anerkennung eines psychoth
 
 2. den Beruf der Psychotherapeutin oder des Psychotherapeuten während der vorhergehenden zehn Jahre mindestens ein Jahr in einem oder mehreren anderen Mitgliedstaaten, in einem oder mehreren anderen Vertragsstaaten oder in einem oder mehreren gleichgestellten Staaten, in dem oder denen sie oder er niedergelassen war, rechtmäßig ausgeübt hat, sofern der Beruf der Psychotherapeutin oder des Psychotherapeuten oder die Qualifikation zu diesem Beruf in diesem Staat oder diesen Staaten nicht reglementiert ist.
 
+Der vorübergehende und gelegentliche Charakter der Dienstleistungserbringung wird im Einzelfall beurteilt. In die Beurteilung sind Dauer, Häufigkeit, regelmäßige Wiederkehr und Kontinuität der Dienstleistung einzubeziehen.
+
 (2) Die für die Ausübung der Dienstleistung erforderlichen Kenntnisse der deutschen Sprache müssen vorhanden sein.
 
 (3) Abweichend von Absatz 1 dürfen keine vorübergehenden und gelegentlichen Dienstleistungen im Sinne des Artikels 57 des Vertrages über die Arbeitsweise der Europäischen Union im Geltungsbereich dieses Gesetzes im Beruf als Psychotherapeutin oder Psychotherapeut ausgeübt werden, wenn die jeweilige Person sich eines Verhaltens schuldig gemacht hat, aus dem sich die Unwürdigkeit oder Unzuverlässigkeit zur Ausübung dieses Berufs ergibt, oder sie in gesundheitlicher Hinsicht zur Ausübung dieses Berufs ungeeignet ist.
@@ -284,7 +327,11 @@ Staatsangehörige eines Mitgliedstaates, eines anderen Vertragsstaates oder eine
 
 2. einen Nachweis der beruflichen Qualifikation, die für die Ausübung des Berufs als Psychotherapeutin oder Psychotherapeut in dem anderen Mitgliedstaat, dem anderen Vertragsstaat oder dem gleichgestellten Staat, in dem sie niedergelassen ist, erforderlich ist,
 
-3. einen der beiden folgenden Nachweise: a)eine Bescheinigung, aus der sich ergibt, dass zum Zeitpunkt ihrer Vorlage die dienstleistungserbringende Person rechtmäßig in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat als Psychotherapeutin oder Psychotherapeut niedergelassen ist, oderb)einen Nachweis in beliebiger Form darüber, dass die dienstleistungserbringende Person den Beruf der Psychotherapeutin oder des Psychotherapeuten während der vorhergehenden zehn Jahre mindestens ein Jahr lang in einem oder mehreren anderen Mitgliedstaaten, in einem oder mehreren anderen Vertragsstaaten oder in einem oder mehreren gleichgestellten Staaten rechtmäßig ausgeübt hat, eine Bescheinigung, aus der sich ergibt, dass zum Zeitpunkt ihrer Vorlage die dienstleistungserbringende Person rechtmäßig in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat als Psychotherapeutin oder Psychotherapeut niedergelassen ist, oder einen Nachweis in beliebiger Form darüber, dass die dienstleistungserbringende Person den Beruf der Psychotherapeutin oder des Psychotherapeuten während der vorhergehenden zehn Jahre mindestens ein Jahr lang in einem oder mehreren anderen Mitgliedstaaten, in einem oder mehreren anderen Vertragsstaaten oder in einem oder mehreren gleichgestellten Staaten rechtmäßig ausgeübt hat,
+3. einen der beiden folgenden Nachweise:
+
+a) eine Bescheinigung, aus der sich ergibt, dass zum Zeitpunkt ihrer Vorlage die dienstleistungserbringende Person rechtmäßig in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat als Psychotherapeutin oder Psychotherapeut niedergelassen ist, oder
+
+b) einen Nachweis in beliebiger Form darüber, dass die dienstleistungserbringende Person den Beruf der Psychotherapeutin oder des Psychotherapeuten während der vorhergehenden zehn Jahre mindestens ein Jahr lang in einem oder mehreren anderen Mitgliedstaaten, in einem oder mehreren anderen Vertragsstaaten oder in einem oder mehreren gleichgestellten Staaten rechtmäßig ausgeübt hat,
 
 4. eine Bescheinigung, dass der dienstleistungserbringenden Person die Ausübung dieser Tätigkeit nicht, auch nicht vorübergehend, untersagt ist und dass die dienstleistungserbringende Person nicht vorbestraft ist,
 
@@ -406,7 +453,13 @@ Staatsangehörige eines Mitgliedstaates, eines anderen Vertragsstaates oder eine
 
 (2) Die Unterrichtung nach Absatz 1 (Warnmitteilung) enthält folgende Angaben:
 
-1. die zur Identifizierung der betroffenen Person erforderlichen Angaben, insbesondere a)ihren Namen und Vornamen,b)ihr Geburtsdatum undc)ihren Geburtsort, ihren Namen und Vornamen, ihr Geburtsdatum und ihren Geburtsort,
+1. die zur Identifizierung der betroffenen Person erforderlichen Angaben, insbesondere
+
+a) ihren Namen und Vornamen,
+
+b) ihr Geburtsdatum und
+
+c) ihren Geburtsort,
 
 2. den Beruf der betroffenen Person,
 
@@ -424,6 +477,8 @@ Staatsangehörige eines Mitgliedstaates, eines anderen Vertragsstaates oder eine
 
 3. nach einem Verzicht nach Absatz 1 Nummer 2, 4 oder Nummer 6.
 
+Für die Warnmitteilung ist das Binnenmarkt-Informationssystem zu verwenden, das eingerichtet worden ist durch die Verordnung (EU) Nr. 1024/2012 des Europäischen Parlaments und des Rates vom 25. Oktober 2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“) (ABl. L 316 vom 14.11.2012, S. 1), die zuletzt durch die Verordnung (EU) 2018/1724 (ABl. L 295 vom 21.11.2018, S. 1) geändert worden ist.
+
 (4) Gleichzeitig mit der Warnmitteilung unterrichtet die Behörde, die die Warnmitteilung getätigt hat, die betroffene Person schriftlich über die Warnmitteilung und ihren Inhalt. Der Unterrichtung hat sie eine Rechtsbehelfsbelehrung beizufügen. Wird ein Rechtsbehelf gegen die Warnmitteilung eingelegt, so ergänzt die Behörde, die die Warnmitteilung getätigt hat, die Warnmitteilung um einen entsprechenden Hinweis.
 
 (5) Ändert sich der Zeitraum, in dem eine in Absatz 1 genannte Entscheidung gilt oder für den ein Verzicht wirkt, so unterrichtet die Behörde, die die Warnmitteilung getätigt hat, die zuständigen Behörden der anderen Mitgliedstaaten, der anderen Vertragsstaaten und der gleichgestellten Staaten im Binnenmarkt-Informationssystem unverzüglich über den geänderten Zeitraum.
@@ -434,7 +489,13 @@ Staatsangehörige eines Mitgliedstaates, eines anderen Vertragsstaates oder eine
 
 (1) Wird gerichtlich festgestellt, dass eine Person bei ihrem Antrag auf Erteilung der Approbation, auf Feststellung der Gleichwertigkeit ihrer Berufsqualifikation, auf Erteilung der Erlaubnis zur vorübergehenden Berufsausübung oder auf Erteilung der Erlaubnis zur partiellen Berufsausübung gefälschte Berufsqualifikationsnachweise verwendet hat, so unterrichtet die zuständige Behörde die zuständigen Behörden der anderen Mitgliedstaaten, der anderen Vertragsstaaten und der gleichgestellten Staaten über
 
-1. die Identität dieser Person, insbesondere über a)ihren Namen und Vornamen,b)ihr Geburtsdatum,c)ihren Geburtsort, und ihren Namen und Vornamen, ihr Geburtsdatum, ihren Geburtsort, und
+1. die Identität dieser Person, insbesondere über
+
+a) ihren Namen und Vornamen,
+
+b) ihr Geburtsdatum,
+
+c) ihren Geburtsort, und
 
 2. den Umstand, dass diese Person gefälschte Berufsqualifikationsnachweise verwendet hat.
 
@@ -459,6 +520,8 @@ Psychologische Psychotherapeutinnen und Psychologische Psychotherapeuten sowie K
 1. verzahnt mit einem Masterstudiengang an einer Hochschule für angewandte Wissenschaften ableisten, der von den Ländern auf der Grundlage von § 5 Absatz 2 des Psychotherapeutengesetzes in der bis zum 31. August 2020 geltenden Fassung eingerichtet worden war, und
 
 2. diese Ausbildungsmöglichkeit erhalten werden muss, um die regionale psychotherapeutische Versorgung sicherzustellen.
+
+Ausbildungen nach Satz 1 sind von den Ländern durch eine unabhängige wissenschaftsnahe Einrichtung und unter Einbindung der nach Landesrecht für Gesundheit zuständigen Stelle zu evaluieren. In die Evaluierung sind insbesondere die Qualität der Ausbildungsmöglichkeit im Verhältnis zu der Ausbildung nach diesem Gesetz und der nach § 20 erlassenen Rechtsverordnung sowie die regionale Versorgungssituation einzubeziehen. Über das Ergebnis der Evaluierung haben die Länder dem Bundesministerium für Gesundheit bis zum 1. September 2025 zu berichten.
 
 (3) Die zuständige Behörde kann auf Antrag bestimmen, dass eine Ausbildung abweichend von Absatz 2 oder Absatz 2a auch noch nach dem 1. September 2032 abgeschlossen werden kann, wenn
 

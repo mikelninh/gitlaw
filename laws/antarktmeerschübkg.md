@@ -1,5 +1,4 @@
-# Gesetz zu dem Übereinkommen vom 20. Mai 1980 über die Erhaltung der
-lebenden Meeresschätze der Antarktis
+# Gesetz zu dem Übereinkommen vom 20. Mai 1980 über die Erhaltung der lebenden Meeresschätze der Antarktis
 
 **Abkürzung:** AntarktMeerSchÜbkG
 **Ausfertigungsdatum:** 1982-04-14

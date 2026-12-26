@@ -1,5 +1,4 @@
-# Gesetz zum Übereinkommen Nr. 147 der Internationalen Arbeitsorganisation
-vom 29. Oktober 1976 über Mindestnormen auf Handelsschiffen
+# Gesetz zum Übereinkommen Nr. 147 der Internationalen Arbeitsorganisation vom 29. Oktober 1976 über Mindestnormen auf Handelsschiffen
 
 **Abkürzung:** IAOÜbk147G
 **Ausfertigungsdatum:** 1980-04-28

@@ -61,7 +61,13 @@ Im Sinne dieser Verordnung ist
 
 1. selbst zuverlässig ist und über eine zuverlässige Geschäftsführung verfügt;
 
-2. über eine für die Aufgabenwahrnehmung hinreichende Zahl an Transportbegleitern verfügt, die a)im Rahmen eines Arbeitsverhältnisses mit dem Unternehmen beschäftigt sind,b)fachlich geeignet sind undc)zuverlässig sind; im Rahmen eines Arbeitsverhältnisses mit dem Unternehmen beschäftigt sind, fachlich geeignet sind und zuverlässig sind;
+2. über eine für die Aufgabenwahrnehmung hinreichende Zahl an Transportbegleitern verfügt, die
+
+a) im Rahmen eines Arbeitsverhältnisses mit dem Unternehmen beschäftigt sind,
+
+b) fachlich geeignet sind und
+
+c) zuverlässig sind;
 
 3. über eine für die Aufgabenwahrnehmung hinreichende Zahl geeigneter Begleitfahrzeuge und die für die Aufgabenwahrnehmung erforderliche Ausstattung für die Transportbegleiter verfügt;
 
@@ -73,7 +79,11 @@ Im Sinne dieser Verordnung ist
 
 1. bei einer Eintragung im Fahreignungsregister von mehr als drei Punkten;
 
-2. bei einer rechtskräftigen Verurteilung a)zu einer Freiheitsstrafe von mindestens einem Jahr wegen einer Straftat, wenn seit dem Eintritt der Rechtskraft der Verurteilung zehn Jahre noch nicht verstrichen sind, oderb)zu einer Freiheitsstrafe von mindestens sechs Monaten oder einer Geldstrafe von mindestens 180 Tagessätzen wegen eines Gewalt- oder Verkehrsdeliktes, wenn seit dem Eintritt der Rechtskraft der Verurteilung fünf Jahre noch nicht verstrichen sind; zu einer Freiheitsstrafe von mindestens einem Jahr wegen einer Straftat, wenn seit dem Eintritt der Rechtskraft der Verurteilung zehn Jahre noch nicht verstrichen sind, oder zu einer Freiheitsstrafe von mindestens sechs Monaten oder einer Geldstrafe von mindestens 180 Tagessätzen wegen eines Gewalt- oder Verkehrsdeliktes, wenn seit dem Eintritt der Rechtskraft der Verurteilung fünf Jahre noch nicht verstrichen sind;
+2. bei einer rechtskräftigen Verurteilung
+
+a) zu einer Freiheitsstrafe von mindestens einem Jahr wegen einer Straftat, wenn seit dem Eintritt der Rechtskraft der Verurteilung zehn Jahre noch nicht verstrichen sind, oder
+
+b) zu einer Freiheitsstrafe von mindestens sechs Monaten oder einer Geldstrafe von mindestens 180 Tagessätzen wegen eines Gewalt- oder Verkehrsdeliktes, wenn seit dem Eintritt der Rechtskraft der Verurteilung fünf Jahre noch nicht verstrichen sind;
 
 3. wenn eine Person nicht die Gewähr dafür bietet, dass sie für die freiheitlich-demokratische Grundordnung im Sinne des Grundgesetzes eintritt, insbesondere wenn Anhaltspunkte dafür bestehen, dass sie einzeln oder als Mitglied einer Vereinigung Bestrebungen und Tätigkeiten im Sinne des § 3 Absatz 1 des Bundesverfassungsschutzgesetzes vom 20. Dezember 1990 (BGBl. I S. 2954, 2970), das zuletzt durch Artikel 1 des Gesetzes vom 19. Dezember 2022 (BGBl. I S. 2632) geändert worden ist, verfolgt oder unterstützt oder in den letzten fünf Jahren verfolgt oder unterstützt hat.
 
@@ -88,6 +98,22 @@ Im Sinne dieser Verordnung ist
 1. ein Führungszeugnis im Sinne des § 30a Absatz 1 Nummer 1 des Bundeszentralregistergesetzes nach Maßgabe des § 30 Absatz 5 des Bundeszentralregistergesetzes und
 
 2. eine Auskunft beim Fahreignungsregister.
+
+Die zuständige Behörde hat die Daten nach Satz 1 Nummer 1 und 2
+
+1. hinsichtlich eines Mitglieds der Geschäftsführung eines Transportbegleitungsunternehmens an dem Tag unverzüglich zu löschen, an dem
+
+a) dieses Mitglied der Geschäftsführung eines Transportbegleitungsunternehmens seine Tätigkeit bei diesem Unternehmen beendet oder
+
+b) die dem Transportbegleitungsunternehmen übertragene Anordnungsbefugnis bei der Transportbegleitung rechtswirksam endet,
+
+2. hinsichtlich eines Transportbegleiters unverzüglich zu löschen
+
+a) an dem Tag, an dem die dem Transportbegleitungsunternehmen übertragene Anordnungsbefugnis bei der Transportbegleitung rechtswirksam endet, oder
+
+b) am Tag der Beendigung seiner Tätigkeit bei diesem Transportbegleitungsunternehmen.
+
+Das Transportbegleitungsunternehmen hat der zuständigen Behörde den Tag der Beendigung der Tätigkeit hinsichtlich eines Mitglieds der Geschäftsführung oder eines Transportbegleiters bei diesem Transportbegleitungsunternehmen unverzüglich mitzuteilen.
 
 (5) Das Transportbegleitungsunternehmen darf einen Transportbegleiter erstmals einsetzen, wenn der nach Landesrecht für die Übertragung zuständigen Behörde spätestens 14 Tage vor dem ersten Einsatz für diese Person die Informationen nach Absatz 4 Satz 1 vorgelegt werden. Die Informationen dürfen zum Zeitpunkt der Vorlage nicht älter als drei Monate sein.
 
@@ -129,6 +155,8 @@ Im Sinne dieser Verordnung ist
 
 10. Verkehrspsychologie.
 
+Zu den in Satz 1 Nummer 1 und 2 genannten Inhalten sind umfassende Kenntnisse zu vermitteln. Zu den in Satz 1 Nummer 3 bis 10 genannten Inhalten sind Grundkenntnisse zu vermitteln, soweit diese Kenntnisse in einem unmittelbaren Zusammenhang mit der sicheren und geordneten Durchführung von Großraum- oder Schwertransporten stehen. In der schriftlichen und mündlichen Prüfung nach Absatz 1 Nummer 1 ist der Erwerb der Kenntnisse nach Satz 1 in Verbindung mit Satz 2 und 3 nachzuweisen.
+
 (3) Spätestens fünf Jahre nach dem Abschluss der theoretischen Schulung nach Absatz 1 Nummer 1 hat ein Transportbegleiter eine Fortbildung im Umfang von mindestens 40 Unterrichtseinheiten bei einer nach Landesrecht bestimmten oder anerkannten Ausbildungsstätte abzuschließen, um die erforderlichen Fertigkeiten und Kenntnisse auf dem neuesten Stand zu halten. Die Fortbildung ist im Abstand von jeweils höchstens fünf Jahren zu wiederholen.
 
 (4) Die Landesregierungen können durch Rechtsverordnung regeln:
@@ -164,6 +192,8 @@ Im Sinne dieser Verordnung ist
 1. den Nachweis der nach § 2 erteilten Anordnungsbefugnis durch eine – auch digitale – Kopie des Bescheides über die Übertragung der Anordnungsbefugnis an das Unternehmen, für das die Transportbegleiter tätig sind, und
 
 2. den gültigen Ausweis über ihre jeweilige Aus- oder Fortbildung
+
+mitzuführen und den zu einer Kontrolle Berechtigten oder den von einer Anordnung Betroffenen auf Verlangen vorzulegen.
 
 (4) Der Ausweis nach Absatz 3 Nummer 2 ist auf Antrag durch die nach Landesrecht zuständige Behörde auszustellen. Für den Ausweis ist ein Muster zu verwenden, das das Bundesministerium für Digitales und Verkehr nach Anhörung der obersten Landesbehörden im Verkehrsblatt bekannt gibt.
 
@@ -202,6 +232,8 @@ Eine Übertragung ist durch die nach Landesrecht zuständige Behörde zurückzun
 1. durch arglistige Täuschung, Drohung oder Bestechung oder
 
 2. durch eine falsche oder irreführende Angabe in Bezug auf das Erfüllen der Anforderungen nach den §§ 4 und 5 Absatz 1 bis 3, auf Grund derer die Übertragung erteilt wurde.
+
+Im Übrigen bleiben die Vorschriften über die Rücknahme von Verwaltungsakten unberührt.
 
 ### § 12 — Widerruf einer Übertragung
 

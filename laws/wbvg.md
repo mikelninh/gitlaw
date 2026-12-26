@@ -20,6 +20,8 @@
 
 3. der Unternehmer den Abschluss des Vertrags über die Überlassung von Wohnraum von dem Abschluss des Vertrags über die Erbringung von Pflege- oder Betreuungsleistungen tatsächlich abhängig macht.
 
+Dies gilt auch, wenn in den Fällen des Satzes 1 die Leistungen von verschiedenen Unternehmern geschuldet werden, es sei denn, diese sind nicht rechtlich oder wirtschaftlich miteinander verbunden.
+
 ### § 2 — Ausnahmen vom Anwendungsbereich
 
 Dieses Gesetz ist nicht anzuwenden auf Verträge über
@@ -55,6 +57,8 @@ Dieses Gesetz ist nicht anzuwenden auf Verträge über
 4. der Voraussetzungen für mögliche Leistungs- und Entgeltveränderungen,
 
 5. des Umfangs und der Folgen eines Ausschlusses der Angebotspflicht nach § 8 Absatz 4, wenn ein solcher Ausschluss vereinbart werden soll.
+
+Die Darstellung nach Satz 1 Nummer 5 muss in hervorgehobener Form erfolgen.
 
 (4) Erfüllt der Unternehmer seine Informationspflichten nach den Absätzen 1 bis 3 nicht, ist § 6 Absatz 2 Satz 2 und 3 entsprechend anzuwenden. Weitergehende zivilrechtliche Ansprüche des Verbrauchers bleiben unberührt.
 
@@ -148,11 +152,23 @@ Dieses Gesetz ist nicht anzuwenden auf Verträge über
 
 1. der Unternehmer den Betrieb einstellt, wesentlich einschränkt oder in seiner Art verändert und die Fortsetzung des Vertrags für den Unternehmer eine unzumutbare Härte bedeuten würde,
 
-2. der Unternehmer eine fachgerechte Pflege- oder Betreuungsleistung nicht erbringen kann, weil a)der Verbraucher eine vom Unternehmer angebotene Anpassung der Leistungen nach § 8 Absatz 1 nicht annimmt oderb)der Unternehmer eine Anpassung der Leistungen aufgrund eines Ausschlusses nach § 8 Absatz 4 nicht anbietet der Verbraucher eine vom Unternehmer angebotene Anpassung der Leistungen nach § 8 Absatz 1 nicht annimmt oder der Unternehmer eine Anpassung der Leistungen aufgrund eines Ausschlusses nach § 8 Absatz 4 nicht anbietet und dem Unternehmer deshalb ein Festhalten an dem Vertrag nicht zumutbar ist,
+2. der Unternehmer eine fachgerechte Pflege- oder Betreuungsleistung nicht erbringen kann, weil
+
+a) der Verbraucher eine vom Unternehmer angebotene Anpassung der Leistungen nach § 8 Absatz 1 nicht annimmt oder
+
+b) der Unternehmer eine Anpassung der Leistungen aufgrund eines Ausschlusses nach § 8 Absatz 4 nicht anbietet
+
+und dem Unternehmer deshalb ein Festhalten an dem Vertrag nicht zumutbar ist,
 
 3. der Verbraucher seine vertraglichen Pflichten schuldhaft so gröblich verletzt, dass dem Unternehmer die Fortsetzung des Vertrags nicht mehr zugemutet werden kann, oder
 
-4. der Verbraucher a)für zwei aufeinander folgende Termine mit der Entrichtung des Entgelts oder eines Teils des Entgelts, der das Entgelt für einen Monat übersteigt, im Verzug ist oderb)in einem Zeitraum, der sich über mehr als zwei Termine erstreckt, mit der Entrichtung des Entgelts in Höhe eines Betrags in Verzug gekommen ist, der das Entgelt für zwei Monate erreicht. für zwei aufeinander folgende Termine mit der Entrichtung des Entgelts oder eines Teils des Entgelts, der das Entgelt für einen Monat übersteigt, im Verzug ist oder in einem Zeitraum, der sich über mehr als zwei Termine erstreckt, mit der Entrichtung des Entgelts in Höhe eines Betrags in Verzug gekommen ist, der das Entgelt für zwei Monate erreicht.
+4. der Verbraucher
+
+a) für zwei aufeinander folgende Termine mit der Entrichtung des Entgelts oder eines Teils des Entgelts, der das Entgelt für einen Monat übersteigt, im Verzug ist oder
+
+b) in einem Zeitraum, der sich über mehr als zwei Termine erstreckt, mit der Entrichtung des Entgelts in Höhe eines Betrags in Verzug gekommen ist, der das Entgelt für zwei Monate erreicht.
+
+Eine Kündigung des Vertrags zum Zwecke der Erhöhung des Entgelts ist ausgeschlossen.
 
 (2) Der Unternehmer kann aus dem Grund des Absatzes 1 Satz 3 Nummer 2 Buchstabe a nur kündigen, wenn er zuvor dem Verbraucher gegenüber sein Angebot nach § 8 Absatz 1 Satz 1 unter Bestimmung einer angemessenen Annahmefrist und unter Hinweis auf die beabsichtigte Kündigung erneuert hat und der Kündigungsgrund durch eine Annahme des Verbrauchers im Sinne des § 8 Absatz 1 Satz 2 nicht entfallen ist.
 

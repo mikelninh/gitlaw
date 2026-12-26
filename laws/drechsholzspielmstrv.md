@@ -1,7 +1,4 @@
-# Verordnung über das Meisterprüfungsberufsbild und
-über die Prüfungsanforderungen in den Teilen I und II der
-Meisterprüfung im Drechsler-(Elfenbeinschnitzer-) und
-Holzspielzeugmacher-Handwerk
+# Verordnung über das Meisterprüfungsberufsbild und über die Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im Drechsler-(Elfenbeinschnitzer-) und Holzspielzeugmacher-Handwerk
 
 **Abkürzung:** DrechsHolzspielMstrV
 **Ausfertigungsdatum:** 2001-11-05
@@ -141,11 +138,59 @@ Auf der Grundlage der Prüfungsleistungen im Meisterprüfungsprojekt wird ein Fa
 
 (3) In jedem der Prüfungsfächer ist mindestens eine fallorientierte Aufgabe zu bearbeiten.
 
-1. Gestaltung und Fachtechnik Der Prüfling soll nachweisen, dass er in der Lage ist, gestalterische und fertigungstechnische Aufgaben und Probleme unter Beachtung wirtschaftlicher, technischer und organisatorischer Aspekte in einem Drechsler- (Elfenbeinschnitzer-) und Holzspielzeugmacher-Betrieb zu bearbeiten. Er soll fachliche Sachverhalte beurteilen und beschreiben. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:a)Lösungen zu Aufgaben aus dem Bereich des Drechsler- (Elfenbeinschnitzer-) und Holzspielzeugmacher-Handwerks unter Berücksichtigung von Gestaltungsgrundsätzen und Materialvorgaben erarbeiten, beurteilen und korrigieren,b)Form- und Farbenlehre unter gestalterischen Aspekten umsetzen,c)Lösungen zur Durchführung von Restaurierungs- und Reparaturarbeiten erarbeiten, bewerten und korrigieren,d)Einsatz von Werk- und Hilfsstoffen bei unterschiedlichen Problemstellungen darlegen und begründen,e)Konstruktionsunterlagen, Stücklisten und Teilezeichnung erstellen,f)Probleme der Materialbe- und -verarbeitung beschreiben, Lösungen erarbeiten, bewerten und korrigieren,g)werkstoff- und fertigungsgerechten Einsatz von Maschinen und Werkzeugen bewerten,h)Vorrichtungen zur Fertigung unter besonderer Berücksichtigung des Arbeitsschutzes planen,i)Verfahren der Oberflächenveredelung und des Oberflächenschutzes darstellen und bewerten; Lösungen zu Aufgaben aus dem Bereich des Drechsler- (Elfenbeinschnitzer-) und Holzspielzeugmacher-Handwerks unter Berücksichtigung von Gestaltungsgrundsätzen und Materialvorgaben erarbeiten, beurteilen und korrigieren, Form- und Farbenlehre unter gestalterischen Aspekten umsetzen, Lösungen zur Durchführung von Restaurierungs- und Reparaturarbeiten erarbeiten, bewerten und korrigieren, Einsatz von Werk- und Hilfsstoffen bei unterschiedlichen Problemstellungen darlegen und begründen, Konstruktionsunterlagen, Stücklisten und Teilezeichnung erstellen, Probleme der Materialbe- und -verarbeitung beschreiben, Lösungen erarbeiten, bewerten und korrigieren, werkstoff- und fertigungsgerechten Einsatz von Maschinen und Werkzeugen bewerten, Vorrichtungen zur Fertigung unter besonderer Berücksichtigung des Arbeitsschutzes planen, Verfahren der Oberflächenveredelung und des Oberflächenschutzes darstellen und bewerten;
+1. Gestaltung und Fachtechnik
 
-2. Auftragsabwicklung Der Prüfling soll nachweisen, dass er in der Lage ist, bei der Auftragsabwicklung die ablaufbezogenen Maßnahmen, die für den technischen und wirtschaftlichen Erfolg in einem Drechsler- (Elfenbeinschnitzer-) und Holzspielzeugmacher-Betrieb notwendig sind, kundenorientiert einzuleiten und abzuschließen. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:a)Auftragsabwicklungsprozesse planen,b)Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Fertigungstechnik sowie des Einsatzes von Material, Geräten und Personal bewerten, dabei Aspekte des Qualitätsmanagements darstellen,c)technische Arbeitspläne, auch unter Anwendung von elektronischen Datenverarbeitungssystemen, erarbeiten, bewerten und korrigieren, Arbeitsplatzgestaltung bewerten,d)Vor- und Nachkalkulation durchführen; Auftragsabwicklungsprozesse planen, Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Fertigungstechnik sowie des Einsatzes von Material, Geräten und Personal bewerten, dabei Aspekte des Qualitätsmanagements darstellen, technische Arbeitspläne, auch unter Anwendung von elektronischen Datenverarbeitungssystemen, erarbeiten, bewerten und korrigieren, Arbeitsplatzgestaltung bewerten, Vor- und Nachkalkulation durchführen;
+Der Prüfling soll nachweisen, dass er in der Lage ist, gestalterische und fertigungstechnische Aufgaben und Probleme unter Beachtung wirtschaftlicher, technischer und organisatorischer Aspekte in einem Drechsler- (Elfenbeinschnitzer-) und Holzspielzeugmacher-Betrieb zu bearbeiten. Er soll fachliche Sachverhalte beurteilen und beschreiben. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:
 
-3. Betriebsführung und Betriebsorganisation Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation in einem Drechsler- (Elfenbeinschnitzer-) und Holzspielzeugmacher-Betrieb wahrzunehmen. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)betriebliches Qualitätsmanagement planen und darstellen,c)Fertigungszeiterfassung bewerten und Zeitkalkulation erstellen,d)berufsbezogene Gesetze, Normen, Regeln und Vorschriften anwenden, insbesondere die Vorschriften des Umwelt- und Artenschutzes,e)Beschaffung, Lagerung und Auswahl der Werkstoffe planen und darstellen,f)die Haftung bei der Herstellung, der Instandhaltung und bei Dienstleistungen beurteilen,g)Informations- und Kommunikationssysteme in Bezug auf ihre betrieblichen Einsatzmöglichkeiten beurteilen,h)Erfordernisse der Arbeitssicherheit, des Gesundheitsschutzes und des Umweltschutzes darstellen; Gefahren beurteilen und Maßnahmen zur Gefahrenabwehr festlegen,i)Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden beschreiben. betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, betriebliches Qualitätsmanagement planen und darstellen, Fertigungszeiterfassung bewerten und Zeitkalkulation erstellen, berufsbezogene Gesetze, Normen, Regeln und Vorschriften anwenden, insbesondere die Vorschriften des Umwelt- und Artenschutzes, Beschaffung, Lagerung und Auswahl der Werkstoffe planen und darstellen, die Haftung bei der Herstellung, der Instandhaltung und bei Dienstleistungen beurteilen, Informations- und Kommunikationssysteme in Bezug auf ihre betrieblichen Einsatzmöglichkeiten beurteilen, Erfordernisse der Arbeitssicherheit, des Gesundheitsschutzes und des Umweltschutzes darstellen; Gefahren beurteilen und Maßnahmen zur Gefahrenabwehr festlegen, Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden beschreiben.
+a) Lösungen zu Aufgaben aus dem Bereich des Drechsler- (Elfenbeinschnitzer-) und Holzspielzeugmacher-Handwerks unter Berücksichtigung von Gestaltungsgrundsätzen und Materialvorgaben erarbeiten, beurteilen und korrigieren,
+
+b) Form- und Farbenlehre unter gestalterischen Aspekten umsetzen,
+
+c) Lösungen zur Durchführung von Restaurierungs- und Reparaturarbeiten erarbeiten, bewerten und korrigieren,
+
+d) Einsatz von Werk- und Hilfsstoffen bei unterschiedlichen Problemstellungen darlegen und begründen,
+
+e) Konstruktionsunterlagen, Stücklisten und Teilezeichnung erstellen,
+
+f) Probleme der Materialbe- und -verarbeitung beschreiben, Lösungen erarbeiten, bewerten und korrigieren,
+
+g) werkstoff- und fertigungsgerechten Einsatz von Maschinen und Werkzeugen bewerten,
+
+h) Vorrichtungen zur Fertigung unter besonderer Berücksichtigung des Arbeitsschutzes planen,
+
+i) Verfahren der Oberflächenveredelung und des Oberflächenschutzes darstellen und bewerten;
+
+2. Auftragsabwicklung Der Prüfling soll nachweisen, dass er in der Lage ist, bei der Auftragsabwicklung die ablaufbezogenen Maßnahmen, die für den technischen und wirtschaftlichen Erfolg in einem Drechsler- (Elfenbeinschnitzer-) und Holzspielzeugmacher-Betrieb notwendig sind, kundenorientiert einzuleiten und abzuschließen. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:
+
+a) Auftragsabwicklungsprozesse planen,
+
+b) Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Fertigungstechnik sowie des Einsatzes von Material, Geräten und Personal bewerten, dabei Aspekte des Qualitätsmanagements darstellen,
+
+c) technische Arbeitspläne, auch unter Anwendung von elektronischen Datenverarbeitungssystemen, erarbeiten, bewerten und korrigieren, Arbeitsplatzgestaltung bewerten,
+
+d) Vor- und Nachkalkulation durchführen;
+
+3. Betriebsführung und Betriebsorganisation
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation in einem Drechsler- (Elfenbeinschnitzer-) und Holzspielzeugmacher-Betrieb wahrzunehmen. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:
+
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
+
+b) betriebliches Qualitätsmanagement planen und darstellen,
+
+c) Fertigungszeiterfassung bewerten und Zeitkalkulation erstellen,
+
+d) berufsbezogene Gesetze, Normen, Regeln und Vorschriften anwenden, insbesondere die Vorschriften des Umwelt- und Artenschutzes,
+
+e) Beschaffung, Lagerung und Auswahl der Werkstoffe planen und darstellen,
+
+f) die Haftung bei der Herstellung, der Instandhaltung und bei Dienstleistungen beurteilen,
+
+g) Informations- und Kommunikationssysteme in Bezug auf ihre betrieblichen Einsatzmöglichkeiten beurteilen,
+
+h) Erfordernisse der Arbeitssicherheit, des Gesundheitsschutzes und des Umweltschutzes darstellen; Gefahren beurteilen und Maßnahmen zur Gefahrenabwehr festlegen,
+
+i) Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden beschreiben.
 
 (4) Die Prüfung im Teil II ist schriftlich durchzuführen. Sie soll insgesamt nicht länger als sechs Stunden dauern.
 

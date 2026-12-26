@@ -18,6 +18,8 @@ Die Vorschriften dieser Verordnung gelten für die Durchführung
 
 2. der Verordnung (EG) Nr. 1359/2007 der Kommission vom 21. November 2007 zur Festlegung der Bedingungen für die Gewährung von Sondererstattungen bei der Ausfuhr von bestimmten Arten von entbeintem Rindfleisch (ABl. EU Nr. L 304 S. 21, 2008 Nr. L 11 S. 23)
 
+in der jeweils geltenden Fassung.
+
 ### § 2 — Zuständigkeit
 
 (1) Die Bundesanstalt für Landwirtschaft und Ernährung (Bundesanstalt) ist zuständig für die Durchführung der in § 1 genannten Rechtsakte hinsichtlich
@@ -35,6 +37,8 @@ Die Vorschriften dieser Verordnung gelten für die Durchführung
 (3) Im übrigen gelten hinsichtlich der Zuständigkeit und des Verfahrens bei der Ausfuhrerstattung die Vorschriften der Ausfuhrerstattungsverordnung.
 
 ### § 3 — Mindestmenge
+
+Die Bundesanstalt trifft die in § 2 Abs. 1 genannten Maßnahmen nur, falls je Schlachtstätte wenigstens 120 Viertel, 60 "quartiers compenses", 60 halbe Tierkörper oder 30 ganze Tierkörper bereitgehalten werden und dies der Bundesanstalt rechtzeitig mitgeteilt worden ist. Die Bundesanstalt kann Ausnahmen von Satz 1 zulassen.
 
 ### § 4 — Gewinnung, Verpackung und Nämlichkeitssicherung der Teilstücke
 
@@ -65,6 +69,8 @@ Der Inhaber des Zerlegebetriebes hat sicherzustellen, daß
 -
 
 ### § 7 — Inkrafttreten
+
+Diese Verordnung tritt am Tage nach der Verkündung in Kraft. Gleichzeitig tritt die Rindfleisch-Sondererstattungs-Verordnung vom 18. August 1982 (BGBl. I S. 1229), zuletzt geändert durch die Verordnung vom 23. Februar 1984 (BGBl. I S. 358), außer Kraft. Die in Satz 2 genannte Verordnung ist für die Gewährung der Sondererstattung nach den in § 1 genannten Rechtsakten weiter anzuwenden, die vor dem Tage des Inkrafttretens der in Satz 1 genannten Verordnung beantragt worden ist.
 
 > § 7 Satz 2 (Kursivdruck): Aufhebungsvorschrift
 

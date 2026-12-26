@@ -2,21 +2,227 @@
 
 **Abkürzung:** SeeSchStrO 1971
 **Ausfertigungsdatum:** 1971-05-03
-**Stand:** Neugefasst durch Bek. v. 22.10.1998 I 3209; 1999 I 193;
+**Stand:** zuletzt geändert durch Art. 3 V v. 18.9.2024 I Nr. 286
+**Hinweis:** Neugefasst durch Bek. v. 22.10.1998 I 3209; 1999 I 193;
 
 ---
 
 ### Inhaltsübersicht
 
+| Erster Abschnitt |  |
+| --- | --- |
+| Allgemeine Bestimmungen |  |
+| § 1 | Geltungsbereich |
+| § 2 | Begriffsbestimmungen |
+| § 3 | Grundregeln für das Verhalten im Verkehr |
+| § 4 | Verantwortlichkeit |
+| § 5 | Schiffahrtszeichen |
+| § 6 | Sichtzeichen und Schallsignale der Fahrzeuge |
+| § 7 | Fahrzeuge des öffentlichen Dienstes |
+| Zweiter Abschnitt |  |
+| Sichtzeichen und Schallsignale der Fahrzeuge |  |
+| § 8 | Allgemeines |
+| § 9 | Verwendung von Positionslaternen |
+| § 10 | Kleine Fahrzeuge |
+| § 11 | Schallsignale der Binnenschiffe |
+| §§ 12 bis 18 | (aufgehoben) |
+| Dritter Abschnitt |  |
+| Schallsignale der Fahrzeuge |  |
+| §§ 19 und 20 | (aufgehoben) |
+| Vierter Abschnitt |  |
+| Fahrregeln |  |
+| § 21 | Grundsätze |
+| § 22 | Ausnahmen vom Rechtsfahrgebot |
+| § 23 | Überholen |
+| § 24 | Begegnen |
+| § 25 | Vorfahrt der Schiffahrt im Fahrwasser |
+| § 26 | Fahrgeschwindigkeit |
+| § 27 | Schleppen und Schieben |
+| § 28 | Durchfahren von Brücken und Sperrwerken |
+| § 29 | Einlaufen in Schleusen und Auslaufen |
+| § 30 | Fahrbeschränkungen und Fahrverbote |
+| § 31 | Wasserskilaufen, Schleppen von Wassersportanhängen, Wassermotorradfahren, Kite- und Segelsurfen |
+| Fünfter Abschnitt |  |
+| Ruhender Verkehr |  |
+| § 32 | Ankern |
+| § 33 | Anlegen und Festmachen |
+| § 34 | Umschlag |
+| § 35 | Ankern, Anlegen, Festmachen und Vorbeifahren von und an Fahrzeugen, die bestimmte gefährliche Güter befördern |
+| § 36 | Umschlag bestimmter gefährlicher Güter |
+| Sechster Abschnitt |  |
+| Sonstige Vorschriften |  |
+| § 37 | Verhalten bei Schiffsunfällen und bei Verlust von Gegenständen |
+| § 38 | Ausübung der Fischerei und der Jagd |
+| § 39 | Fahrpläne für Fahrgastschiffe und Fähren |
+| § 40 | Mitführen von Unterlagen |
+| Siebenter Abschnitt |  |
+| Ergänzende Vorschriften für den Nord-Ostsee-Kanal |  |
+| § 41 | Geltungsbereich |
+| § 42 | Zulassung |
+| § 43 | An- und Abmeldung |
+| § 44 | (aufgehoben) |
+| § 45 | Verkehr in den Zufahrten |
+| § 46 | Vorfahrt beim Einlaufen in die Schleusen und beim Auslaufen |
+| § 47 | Verbot des Einlaufens in die Schleusen und des Auslaufens |
+| § 48 | Fahrabstand |
+| § 49 | Verhalten vor und in den Weichengebieten |
+| § 50 | Fahrregeln für Freifahrer und Schub- und Schleppverbände |
+| § 51 | Fahrregeln für Sportfahrzeuge |
+| § 52 | (aufgehoben) |
+| § 53 | Fahrregeln und Festmachen auf dem Gieselaukanal |
+| § 54 | (aufgehoben) |
+| Achter Abschnitt |  |
+| Aufgaben und Zuständigkeiten der Behörden der Wasserstraßen- und Schifffahrtsverwaltung des Bundes |  |
+| § 55 | Schifffahrtspolizei |
+| § 55a | Verkehrszentralen |
+| § 56 | Schiffahrtspolizeiliche Verfügungen |
+| § 57 | Schiffahrtspolizeiliche Genehmigungen |
+| § 58 | Schiffahrtspolizeiliche Meldungen |
+| § 59 | Befreiung |
+| § 60 | Ermächtigung zum Erlaß von schiffahrtspolizeilichen Bekanntmachungen und Rechtsverordnungen |
+| Neunter Abschnitt |  |
+| Bußgeld- und Schlußvorschriften |  |
+| § 61 | Ordnungswidrigkeiten |
+| § 62 | (Inkrafttreten; Aufhebung von Vorschriften) |
+| Anlage I |  |
+| Schiffahrtszeichen |  |
+| Vorbemerkungen |  |
+| Abschnitt I - Sichtzeichen |  |
+| A. Gebots- und Verbotszeichen |  |
+| Nr. |  |
+| A. 1 | Überholverbot |
+| A. 2 | Begegnungsverbot an Engstellen |
+| A. 3 | Geschwindigkeitsbeschränkung |
+| A. 4 | Geschwindigkeitsbeschränkung wegen Gefährdung durch Sog oder Wellenschlag |
+| A. 5 | Geschwindigkeitsbeschränkung vor Stellen mit Badebetrieb |
+| A. 6 | Einhalten eines Fahrabstandes |
+| A. 7 | Anhalten vor beweglichen Brücken, Sperrwerken und Schleusen |
+| A. 8 | Ankerverbot |
+| A. 9 | Festmacheverbot |
+| A.10 | Liegeverbot |
+| A.11 | Einhalten einer Fahrtrichtung |
+| A.12 | Abgabe von Schallsignalen |
+| A.13 | Anhalten in Schleusen |
+| A.14 | Durchfahren von Brücken |
+| A.15 | Ende einer Gebots- oder Verbotsstrecke in einer Richtung |
+| A.16 | Aufforderung zum Anhalten |
+| A.17 | Gesperrte Wasserflächen |
+| A.18 | Sperrung der gesamten Seeschiffahrtsstraße oder einer Teilstrecke |
+| A.19 | Durchfahren beweglicher Brücken und Sperrwerke sowie Einfahren in Schleusen und Ausfahren sowie der Zufahrten zu ihnen |
+| A.20 | Einfahren in die Zufahrten zum Nord-Ostsee-Kanal |
+| A.21 | Einfahren in die Schleusenvorhäfen und in die Schleusen des Nord-Ostsee-Kanals in Brunsbüttel und Kiel-Holtenau |
+| A.22 | Durchfahren der Weichengebiete des Nord-Ostsee-Kanals |
+| A.23 | Verkehr beim Ölhafen Brunsbüttel |
+| A.24 | Ein- und Ausfahren Gieselaukanal und Toter Travearm (Altarm der Teerhofinsel) |
+| A.25 | Einfahren in die Husumer Au |
+| B. Warnzeichen und Hinweiszeichen |  |
+| B. 1 | Fährstelle |
+| B. 2 | Durchfahren von festen Brücken |
+| B. 3 | Fernsprechstelle |
+| B. 4 | Grenzen eines Weichengebietes am Nord-Ostsee-Kanal |
+| B. 5 | Wasserski |
+| B. 6 | Außergewöhnliche Schiffahrtsbehinderung |
+| B. 7 | Querströmung |
+| B. 8 | Wassermotorräder |
+| B. 9 | (aufgehoben) |
+| B.10 | Kennzeichnung der Zufahrten zu Fahrwassern und der Mitte von Schiffahrtswegen |
+| B.11 | Bezeichnung der Fahrwasserseiten |
+| B.12 | (aufgehoben) |
+| B.13 | Bezeichnung von abzweigenden oder einmündenden Fahrwassern |
+| B.14 | Reeden |
+| B.15 | Gefahrenstellen |
+| B.16 | Kennzeichnung besonderer Gebiete und Stellen |
+| B.17 | Festmachetonne |
+| Abschnitt II - Schallsignale |  |
+| C. 1 | Anhalten |
+| C. 2 | Durchfahren/Einfahren verboten |
+| C. 3 | Durchfahren/Einfahren |
+| C. 4 | Sperrung der Seeschiffahrtsstraße |
+| C. 5 | Einfahren in die Zufahrten und Schleusen des Nord-Ostsee-Kanals von See |
+| C. 6 | Einfahren in die Schleusen des Nord-Ostsee-Kanals vom Kanal aus |
+| Anlage II |  |
+| Sichtzeichen und Schallsignale der Fahrzeuge |  |
+| Erläuterung zur Anlage II |  |
+| II.1 Sichtzeichen der Fahrzeuge |  |
+| Nr. |  |
+| 1 | Fahrzeuge des öffentlichen Dienstes bei Erfüllung polizeilicher Aufgaben |
+| 2 | Zollfahrzeuge |
+| 3 | Fahrzeuge der Bundeswehr und der Bundespolizei sowie Maschinenfahrzeuge, die Schießscheiben schleppen |
+| 4 | (aufgehoben) |
+| 5 | Fähren |
+| 6 | Fahrzeuge und Schub- und Schleppverbände, die bestimmte gefährliche Güter befördern, und leere Fahrzeuge im Sinne des § 30 Abs. 1 Nr. 2 |
+| 7 und 8 | (aufgehoben) |
+| 9 | Schwimmendes Zubehör |
+| 10 | Manövrierbehinderte Fahrzeuge, die im Fahrwasser baggern oder Unterwasserarbeiten ausführen |
+| 11 | Festgemachte Fahrzeuge, schwimmende Anlagen und außergewöhnliche Schwimmkörper |
+| 12 | Fahrzeuge mit Seelotsen auf dem Nord-Ostsee-Kanal |
+| 13 | Freifahrer auf dem Nord-Ostsee-Kanal |
+| 14 | Am Ufer festgekommene Fahrzeuge auf dem Nord-Ostsee-Kanal |
+| 15 | Fahrzeuge, die einen Seelotsen anfordern |
+| 16 | Fahrzeuge, die einen Seelotsen absetzen wollen |
+| II.2 Schallsignale der Fahrzeuge |  |
+| 1 | Achtungssignal |
+| 2 | Gefahr- und Warnsignal |
+| 3 | Schallsignale bei verminderter Sicht |
+| 4 | (aufgehoben) |
+| 5 | Ausweichsignale |
+| 6 | Anforderungssignale "Brücke/Sperrtor/Schleuse öffnen" |
+| 7 | Schleppersignale |
+| 8 | (aufgehoben) |
+| Anlage III |  |
+| Karte zu § 1 Abs. 5 |  |
+| Anlage IV |  |
+| Benennung berauschender Mittel |  |
+
 ## Erster Abschnitt: Allgemeine Bestimmungen
 
 ### § 1 — Geltungsbereich
 
-(1) Die Verordnung gilt auf den Seeschiffahrtsstraßen mit Ausnahme der Emsmündung, die im Osten durch eine Verbindungslinie zwischen dem Pilsumer Watt (53
+(1) Die Verordnung gilt auf den Seeschiffahrtsstraßen mit Ausnahme der Emsmündung, die im Osten durch eine Verbindungslinie zwischen dem Pilsumer Watt (53 Grad 29' 08" N; 07 Grad 01' 52" O), Borkum (53 Grad 34' 06" N; 06 Grad 45' 31" O) und dem Schnittpunkt der Koordinaten 53 Grad 39' 35" N; 06 Grad 35' 00" O begrenzt wird. Seeschiffahrtsstraßen im Sinne dieser Verordnung sind
 
 1. die Wasserflächen zwischen der Küstenlinie bei mittlerem Hochwasser oder der seewärtigen Begrenzung der Binnenwasserstraßen und einer Linie von drei Seemeilen Abstand seewärts der Basislinie,
 
 2. die durchgehend durch Sichtzeichen B.11 der Anlage 1 begrenzten Wasserflächen der seewärtigen Teile der Fahrwasser im Küstenmeer.
+
+Darüber hinaus sind Seeschiffahrtsstraßen im Sinne dieser Verordnung die Wasserflächen zwischen den Ufern der nachstehend bezeichneten Teile der angrenzenden Binnenwasserstraßen:
+
+3. Weser bis zur Nordwestkante der Eisenbahnbrücke in Bremen mit den Nebenarmen Schweiburg, Rechter Nebenarm, Rekumer Loch;
+
+4. Lesum und Wümme bis zur Ostkante der Franzosenbrücke in Borgfeld;
+
+5. Hunte bis zum Hafen Oldenburg einerseits und bis 140 Meter unterhalb der Amalienbrücke in Oldenburg andererseits;
+
+6. Elbe bis zur unteren Grenze des Hamburger Hafens bei km 638,98 rechtes Ufer (Tinsdal) und km 633,35 linkes Ufer (Finkenwerder) mit der Wischhafener Süderelbe (von km 8,03 bis zur Mündung in die Elbe), dem Ruthenstrom (von km 3,75 bis zur Mündung in die Elbe) und der Bützflether Süderelbe (von km 0,69 bis zur Mündung in die Elbe);
+
+7. Oste bis 210 m oberhalb der Achse der Straßenbrücke über das Ostesperrwerk (km 69,360);
+
+8. Freiburger Hafenpriel bis zur Ostkante der Deichschleuse in Freiburg an der Elbe;
+
+9. Schwinge bis zur Nordkante der Salztorschleuse in Stade;
+
+10. Lühe bis zum Unterwasser der Au-Mühle in Horneburg;
+
+11. Este bis zum Unterwasser der Schleuse Buxtehude;
+
+12. Stör bis 46 m oberhalb des Pegel Rensing;
+
+13. Krückau bis zur Südwestkante der im Verlauf der Straße Wedenkamp liegenden Straßenbrücke in Elmshorn;
+
+14. Pinnau bis zur Westkante der im Verlauf der Elmshorner Straße liegenden Straßenbrücke in Pinneberg;
+
+15. Eider bis Rendsburg und Sorge bis zur Südwestkante der im Verlauf der Bundesstraße 202 liegenden Straßenbrücke an der Sandschleuse;
+
+16. Gieselaukanal;
+
+17. Nord-Ostsee-Kanal - einschließlich Audorfer See und Schirnauer See - von der Verbindungslinie zwischen den Molenköpfen in Brunsbüttel bis zu der Verbindungslinie zwischen den Einfahrtsfeuern in Kiel-Holtenau mit Borgstedter See mit Enge, Flemhuder See und Achterwehrer Schiffahrtskanal;
+
+18. Trave bis zur Nordwestkante der Eisenbahnhubbrücke in Lübeck mit Pötenitzer Wiek und Dassower See;
+
+19. Warnow bis zur Südkante der Eisenbahnbrücke Rostock-Stralsund;
+
+20. Ryck bis zur Ostkante der Steinbecker-Brücke in Greifswald;
+
+21. Uecker bis zur Südwestkante der Straßenbrücke in Ueckermünde.
 
 (2) Auf den Wasserflächen zwischen der seewärtigen Begrenzung im Sinne des Absatzes 1 Satz 2 und der seewärtigen Begrenzung des Küstenmeeres sind lediglich § 2 Abs. 1 Nr. 3, Nr. 13 Buchstabe b, Nr. 22 bis 25 und 27, die §§ 3, 4, 5, 7 und § 32 Abs. 3, § 35 Abs. 1 und 2 sowie die §§ 55 bis 61 anzuwenden.
 
@@ -30,77 +236,169 @@
 
 (1) Für diese Verordnung gelten die Begriffsbestimmungen der Regeln 3, 21 und 32 der Kollisionsverhütungsregeln; im übrigen sind im Sinne dieser Verordnung:
 
-1. Fahrwasser die Teile der Wasserflächen, die durch die Sichtzeichen B.11 und B.13 der Anlage 1 begrenzt oder gekennzeichnet sind oder die, soweit dies nicht der Fall ist, auf den Binnenwasserstraßen für die durchgehende Schiffahrt bestimmt sind; die Fahrwasser gelten als enge Fahrwasser im Sinne der Kollisionsverhütungsregeln;
+1. Fahrwasser
 
-2. Steuerbordseiten der Fahrwasser die Seiten, die bei den von See einlaufenden Fahrzeugen an Steuerbord liegen. Verbindet ein Fahrwasser zwei Meeresteile oder zwei durch Gründe voneinander getrennte Wasserflächen, so gilt als Steuerbordseite eines Fahrwassers die Seite, die von den Fahrzeugen an Steuerbord gelassen wird, wenn sie aus westlicher Richtung kommen, das heißt von Nord (einschließlich) über West bis Süd (ausschließlich). Ist ein solches Fahrwasser stark gekrümmt, so ist die am weitesten nördlich liegende Einfahrt für das gesamte zusammenhängende Fahrwasser maßgebend;
+die Teile der Wasserflächen, die durch die Sichtzeichen B.11 und B.13 der Anlage 1 begrenzt oder gekennzeichnet sind oder die, soweit dies nicht der Fall ist, auf den Binnenwasserstraßen für die durchgehende Schiffahrt bestimmt sind; die Fahrwasser gelten als enge Fahrwasser im Sinne der Kollisionsverhütungsregeln;
 
-3. Reeden durch Sichtzeichen B.14 der Anlage I gekennzeichnete, nach § 60 Abs. 1 bekanntgemachte oder in den Seekarten eingetragene Wasserflächen zum Ankern;
+2. Steuerbordseiten der Fahrwasser
 
-4. schwimmende Geräte manövrierbehinderte Fahrzeuge im Sinne von Regel 3 Buchstabe g der Kollisionsverhütungsregeln auch dann, wenn sie nicht in Fahrt sind, insbesondere Kräne, Rammen, Hebefahrzeuge einschließlich ihres schwimmenden Zubehörs;
+die Seiten, die bei den von See einlaufenden Fahrzeugen an Steuerbord liegen. Verbindet ein Fahrwasser zwei Meeresteile oder zwei durch Gründe voneinander getrennte Wasserflächen, so gilt als Steuerbordseite eines Fahrwassers die Seite, die von den Fahrzeugen an Steuerbord gelassen wird, wenn sie aus westlicher Richtung kommen, das heißt von Nord (einschließlich) über West bis Süd (ausschließlich). Ist ein solches Fahrwasser stark gekrümmt, so ist die am weitesten nördlich liegende Einfahrt für das gesamte zusammenhängende Fahrwasser maßgebend;
 
-5. schwimmende Anlagen schwimmende Einrichtungen, die gewöhnlich nicht zur Fortbewegung bestimmt sind, insbesondere Docks und Anlegebrücken; sie gelten im Falle der Überführung als Fahrzeuge im Sinne dieser Verordnung und im Sinne von Regel 24 Buchstabe g der Kollisionsverhütungsregeln;
+3. Reeden
 
-6. außergewöhnliche Schwimmkörper einzelne oder zu mehreren zusammengefaßte schwer erkennbare, teilweise getauchte oder nicht über die Wasseroberfläche hinausragende Fahrzeuge und Gegenstände, die im Wasser fortbewegt werden sollen, insbesondere Hölzer, Rohre, Faltbehälter, Sinkstücke oder ähnliche Schwimmkörper. Im Falle ihrer Fortbewegung gelten sie als geschleppte Fahrzeuge oder Gegenstände im Sinne von Regel 24 Buchstabe g der Kollisionsverhütungsregeln;
+durch Sichtzeichen B.14 der Anlage I gekennzeichnete, nach § 60 Abs. 1 bekanntgemachte oder in den Seekarten eingetragene Wasserflächen zum Ankern;
 
-7. Schleppverbände die Zusammenstellung von einem oder mehreren schleppenden Maschinenfahrzeugen (Schlepper) und einem oder mehreren dahinter oder daneben geschleppten Anhängen, die keine oder keine betriebsbereite Antriebsanlage besitzen oder in ihrer Manövrierfähigkeit eingeschränkt sind; Motorsportfahrzeuge, die andere Sportfahrzeuge schleppen, gelten nicht als schleppende Maschinenfahrzeuge im Sinne der Kollisionsverhütungsregeln;
+4. schwimmende Geräte
 
-7a. Maschinenfahrzeuge mit Schlepperhilfe ein manövrierfähiges Maschinenfahrzeug mit betriebsklarer Maschine in Fahrt, das sich eines oder mehrerer Schlepper zur Unterstützung bedient (bugsieren); es gilt als ein allein fahrendes Maschinenfahrzeug im Sinne von Regel 23 Buchstabe a der Kollisionsverhütungsregeln;
+manövrierbehinderte Fahrzeuge im Sinne von Regel 3 Buchstabe g der Kollisionsverhütungsregeln auch dann, wenn sie nicht in Fahrt sind, insbesondere Kräne, Rammen, Hebefahrzeuge einschließlich ihres schwimmenden Zubehörs;
 
-8. Schubverbände eine starre Verbindung von Fahrzeugen, von denen sich mindestens eines vor dem oder den Fahrzeugen mit Maschinenantrieb befindet, das oder die den Verband fortbewegen und als "schiebendes Fahrzeug" oder "schiebende Fahrzeuge" bezeichnet werden;
+5. schwimmende Anlagen
 
-9. außergewöhnliche Schub- und Schleppverbände Schub- und Schleppverbände, die die für eine Seeschiffahrtsstraße nach § 60 Abs. 1 bekanntgemachten Abmessungen nach Länge, Breite oder Tiefgang überschreiten, die die Schiffahrt außergewöhnlich behindern können oder besonderer Rücksicht durch die Schiffahrt bedürfen; sie gelten als manövrierbehinderte Fahrzeuge im Sinne von Regel 3 Buchstabe g der Kollisionsverhütungsregeln;
+schwimmende Einrichtungen, die gewöhnlich nicht zur Fortbewegung bestimmt sind, insbesondere Docks und Anlegebrücken; sie gelten im Falle der Überführung als Fahrzeuge im Sinne dieser Verordnung und im Sinne von Regel 24 Buchstabe g der Kollisionsverhütungsregeln;
 
-10. außergewöhnlich große Fahrzeuge Fahrzeuge, die die für eine Seeschiffahrtsstraße nach § 60 Abs. 1 bekanntgemachten Abmessungen nach Länge, Breite oder Tiefgang überschreiten;
+6. außergewöhnliche Schwimmkörper
 
-10a. Hochgeschwindigkeitsfahrzeuge Fahrzeuge, die nach dem Code für Hochgeschwindigkeitsfahrzeuge (BAnz. Nr. 21a vom 3. Januar 1996) gebaut sind und entsprechend betrieben werden sowie sonstige Fahrzeuge, die entsprechend dem Code betrieben werden;
+einzelne oder zu mehreren zusammengefaßte schwer erkennbare, teilweise getauchte oder nicht über die Wasseroberfläche hinausragende Fahrzeuge und Gegenstände, die im Wasser fortbewegt werden sollen, insbesondere Hölzer, Rohre, Faltbehälter, Sinkstücke oder ähnliche Schwimmkörper. Im Falle ihrer Fortbewegung gelten sie als geschleppte Fahrzeuge oder Gegenstände im Sinne von Regel 24 Buchstabe g der Kollisionsverhütungsregeln;
 
-11. Fahrgastschiffe Fahrzeuge, die mehr als zwölf Personen gewerblich befördern oder hierfür zugelassen und eingesetzt sind;
+7. Schleppverbände
 
-12. Fähren Fahrzeuge, die dem Übersetzverkehr von einem Ufer zum anderen dienen;
+die Zusammenstellung von einem oder mehreren schleppenden Maschinenfahrzeugen (Schlepper) und einem oder mehreren dahinter oder daneben geschleppten Anhängen, die keine oder keine betriebsbereite Antriebsanlage besitzen oder in ihrer Manövrierfähigkeit eingeschränkt sind; Motorsportfahrzeuge, die andere Sportfahrzeuge schleppen, gelten nicht als schleppende Maschinenfahrzeuge im Sinne der Kollisionsverhütungsregeln;
 
-13. Wegerechtschiffea)Fahrzeuge mit Ausnahme der auf dem Nord-Ostsee-Kanal befindlichen, die die für eine Seeschiffahrtsstraße nach § 60 Abs. 1 bekanntgemachten Abmessungen überschreiten oder die wegen ihres Tiefgangs, ihrer Länge oder wegen anderer Eigenschaften gezwungen sind, den tiefsten Teil des Fahrwassers für sich in Anspruch zu nehmen,b)Fahrzeuge im Bereich der Wasserflächen zwischen der seewärtigen Begrenzung im Sinne des § 1 Abs. 1 Satz 2 Nr. 1 und 2 und der seewärtigen Begrenzung des Küstenmeeres, die die nach § 60 Abs. 1 bekanntgemachten Voraussetzungen erfüllen; Fahrzeuge mit Ausnahme der auf dem Nord-Ostsee-Kanal befindlichen, die die für eine Seeschiffahrtsstraße nach § 60 Abs. 1 bekanntgemachten Abmessungen überschreiten oder die wegen ihres Tiefgangs, ihrer Länge oder wegen anderer Eigenschaften gezwungen sind, den tiefsten Teil des Fahrwassers für sich in Anspruch zu nehmen, Fahrzeuge im Bereich der Wasserflächen zwischen der seewärtigen Begrenzung im Sinne des § 1 Abs. 1 Satz 2 Nr. 1 und 2 und der seewärtigen Begrenzung des Küstenmeeres, die die nach § 60 Abs. 1 bekanntgemachten Voraussetzungen erfüllen; sie gelten als manövrierbehinderte Fahrzeuge im Sinne von Regel 3 Buchstabe g der Kollisionsverhütungsregeln;
+7a. Maschinenfahrzeuge mit Schlepperhilfe
 
-14. Binnenschiffe Fahrzeuge, denen eine Fahrtauglichkeitsbescheinigung nach der Binnenschiffsuntersuchungsordnung vom 21. September 2018 (BGBl. I S. 1398) in der jeweils geltenden Fassung, erteilt worden ist sowie Binnenfahrzeuge unter fremder Flagge;
+ein manövrierfähiges Maschinenfahrzeug mit betriebsklarer Maschine in Fahrt, das sich eines oder mehrerer Schlepper zur Unterstützung bedient (bugsieren); es gilt als ein allein fahrendes Maschinenfahrzeug im Sinne von Regel 23 Buchstabe a der Kollisionsverhütungsregeln;
 
-15. Freifahrer Fahrzeuge, die von der Verpflichtung zur Annahme eines Seelotsen befreit sind;
+8. Schubverbände
 
-16. bestimmte gefährliche Güter Güter der Klasse 1 - Unterklassen 1.1, 1.2, 1.3 - und der Klassen 4.1 und 5.2 des IMDG-Code deutsch (Internationaler Code für die Beförderung gefährlicher Güter mit Seeschiffen - BAnz. Nr. 158a vom 23. August 1995) in seiner jeweils geltenden Fassung, für die das zusätzliche Kennzeichen "Explosionsgefahr" vorgeschrieben ist, von mehr als 100 Kilogramm Gesamtmenge je Fahrzeug sowie die als Massengut in Tankschiffen oder Schub- und Schleppverbänden beförderten Güter im Sinne des § 30 Abs. 1 Nr. 1;
+eine starre Verbindung von Fahrzeugen, von denen sich mindestens eines vor dem oder den Fahrzeugen mit Maschinenantrieb befindet, das oder die den Verband fortbewegen und als "schiebendes Fahrzeug" oder "schiebende Fahrzeuge" bezeichnet werden;
 
-17. Flammpunkt die in Grad Celsius ausgedrückte niedrigste Temperatur, bei der sich entflammbare Dämpfe in solcher Menge entwickeln, daß sie entzündet werden können. Die in dieser Verordnung angegebenen Werte gelten für Versuche mit geschlossenem Tiegel, die in zugelassenen Prüfgeräten ermittelt werden;
+9. außergewöhnliche Schub- und Schleppverbände
 
-18. im Rahmen der Vorschriften für den Nord-Ostsee-Kanala)Verkehrsgruppenfür die Verkehrslenkung eingeteilte Fahrzeuggruppen, die nach § 60 Abs. 1 bekanntgemacht sind,b)SportfahrzeugeWasserfahrzeuge, die ausschließlich Sport- oder Erholungszwecken dienen,c)WeichengebieteWasserflächen, die zum Warten, Begegnen oder Überholen dienen,d)ZufahrtenWasserflächen vor den Schleusenvorhäfen des Nord-Ostsee-Kanals; sie gelten als Fahrwasser im Sinne dieser Verordnung,e)Schleusenvorhäfendie Wasserflächen zwischen den Verbindungslinien der Außenhäupter der Schleusen und der Einfahrtsfeuer in Brunsbüttel und Kiel-Holtenau; Verkehrsgruppen für die Verkehrslenkung eingeteilte Fahrzeuggruppen, die nach § 60 Abs. 1 bekanntgemacht sind, Sportfahrzeuge Wasserfahrzeuge, die ausschließlich Sport- oder Erholungszwecken dienen, Weichengebiete Wasserflächen, die zum Warten, Begegnen oder Überholen dienen, Zufahrten Wasserflächen vor den Schleusenvorhäfen des Nord-Ostsee-Kanals; sie gelten als Fahrwasser im Sinne dieser Verordnung, Schleusenvorhäfen die Wasserflächen zwischen den Verbindungslinien der Außenhäupter der Schleusen und der Einfahrtsfeuer in Brunsbüttel und Kiel-Holtenau;
+Schub- und Schleppverbände, die die für eine Seeschiffahrtsstraße nach § 60 Abs. 1 bekanntgemachten Abmessungen nach Länge, Breite oder Tiefgang überschreiten, die die Schiffahrt außergewöhnlich behindern können oder besonderer Rücksicht durch die Schiffahrt bedürfen; sie gelten als manövrierbehinderte Fahrzeuge im Sinne von Regel 3 Buchstabe g der Kollisionsverhütungsregeln;
 
-19. Sichtzeichen der Fahrzeuge Lichter, Signalkörper, Flaggen und Tafeln;
+10. außergewöhnlich große Fahrzeuge
 
-20. Signalkörper der Fahrzeuge Bälle, Kegel, Rhomben und Zylinder;
+Fahrzeuge, die die für eine Seeschiffahrtsstraße nach § 60 Abs. 1 bekanntgemachten Abmessungen nach Länge, Breite oder Tiefgang überschreiten;
 
-21. Wassermotorräder motorisierte Wassersportgeräte, die als Personal Water Craft wie "Wasserbob", "Wasserscooter", "Jetbike" oder "Jetski" bezeichnet werden, oder sonstige gleichartige Geräte; sie gelten nicht als Fahrzeuge im Sinne dieser Verordnung;
+10a. Hochgeschwindigkeitsfahrzeuge
 
-21a. Parasailing Drachenfliegen und Fallschirmfliegen hinter einem ziehenden Wasserfahrzeug;
+Fahrzeuge, die nach dem Code für Hochgeschwindigkeitsfahrzeuge (BAnz. Nr. 21a vom 3. Januar 1996) gebaut sind und entsprechend betrieben werden sowie sonstige Fahrzeuge, die entsprechend dem Code betrieben werden;
 
-21b. Wassersportanhänge von Wassersportfahrzeugen gezogene aufblasbare Schwimmkörper, auf denen sich Personen befinden;
+11. Fahrgastschiffe
 
-21c. Kitesurfen Surfen mit einem von einem Drachen gezogenen Surfbrett;".
+Fahrzeuge, die mehr als zwölf Personen gewerblich befördern oder hierfür zugelassen und eingesetzt sind;
 
-22. Maritime Verkehrssicherung die von der Verkehrszentrale zur Verhütung von Kollisionen und Grundberührungen, zur Verkehrsablaufsteuerung oder zur Verhütung von der Schiffahrt ausgehender Gefahren für die Meeresumwelt gegebenen Verkehrsinformationen und Verkehrsunterstützungen sowie erlassenen Verfügungen zur Verkehrsregelung und -lenkung;
+12. Fähren
 
-23. Verkehrsinformationen nautische Warnnachrichten sowie Mitteilungen der Verkehrszentrale über die Verkehrslage, Fahrwasser- sowie Wetter- und Tideverhältnisse, die zu festgelegten Zeiten in regelmäßigen Abständen oder auf Anforderung einzelner Schiffe gegeben werden;
+Fahrzeuge, die dem Übersetzverkehr von einem Ufer zum anderen dienen;
 
-24. Verkehrsunterstützungen Hinweise und Warnungen der Verkehrszentrale an die Schiffahrt sowie Empfehlungen im Rahmen einer Schiffsberatung von der Verkehrszentrale aus durch Seelotsen nach § 23 Abs. 1 des Gesetzes über das Seelotswesen in der Fassung der Bekanntmachung vom 13. September 1984 (BGBl. I S. 1213), zuletzt geändert durch Artikel 3 des Gesetzes vom 17. Juli 1997 (BGBl. I S. 1832), in der jeweils geltenden Fassung, die bei verminderter Sicht, auf Anforderung oder wenn die Verkehrszentrale es auf Grund der Verkehrsbeobachtung für erforderlich hält, gegeben werden und sich entsprechend den Erfordernissen der Verkehrslage, der Fahrwasser- sowie der Wetter- und Tideverhältnisse auch auf Positionen, Passierzeiten, Kurse, Geschwindigkeiten oder Manöver bestimmter Schiffe erstrecken können;
+13. Wegerechtschiffe
 
-25. Verkehrsregelungen schiffahrtspolizeiliche Verfügungen der Verkehrszentrale im Einzelfall, die entsprechend den Erfordernissen der Verkehrslage, der Fahrwasser- sowie der Wetter- und Tideverhältnisse Regelungen über Vorfahrt, Überholen, Begegnen, Höchst- und Mindestgeschwindigkeiten oder über das Befahren einer Seeschiffahrtsstraße umfassen können;
+a) Fahrzeuge mit Ausnahme der auf dem Nord-Ostsee-Kanal befindlichen, die die für eine Seeschiffahrtsstraße nach § 60 Abs. 1 bekanntgemachten Abmessungen überschreiten oder die wegen ihres Tiefgangs, ihrer Länge oder wegen anderer Eigenschaften gezwungen sind, den tiefsten Teil des Fahrwassers für sich in Anspruch zu nehmen,
 
-26. Verkehrslenkung Maßnahmen der Verkehrszentralen am Nord-Ostsee-Kanal, durch die der Verkehr zum Zweck der Gefahrenabwehr oder der Verkehrsablaufsteuerung gelenkt wird;
+b) Fahrzeuge im Bereich der Wasserflächen zwischen der seewärtigen Begrenzung im Sinne des § 1 Abs. 1 Satz 2 Nr. 1 und 2 und der seewärtigen Begrenzung des Küstenmeeres, die die nach § 60 Abs. 1 bekanntgemachten Voraussetzungen erfüllen;
 
-27. Verkehrszentralen die von der Wasserstraßen- und Schifffahrtsverwaltung des Bundes eingerichteten Revierzentralen;
+sie gelten als manövrierbehinderte Fahrzeuge im Sinne von Regel 3 Buchstabe g der Kollisionsverhütungsregeln;
 
-28. AIS Automatisches Schiffsidentifizierungssystem im Sinne der Regel V/19.2.4 des Internationalen Übereinkommens von 1974 zum Schutz des menschlichen Lebens auf See (BGBl. 1979 II S. 141), das zuletzt nach Maßgabe des Gesetzes vom 22. Dezember 2003 (BGBl. 2003 II S. 2018) geändert worden ist.
+14. Binnenschiffe
+
+Fahrzeuge, denen eine Fahrtauglichkeitsbescheinigung nach der Binnenschiffsuntersuchungsordnung vom 21. September 2018 (BGBl. I S. 1398) in der jeweils geltenden Fassung, erteilt worden ist sowie Binnenfahrzeuge unter fremder Flagge;
+
+15. Freifahrer
+
+Fahrzeuge, die von der Verpflichtung zur Annahme eines Seelotsen befreit sind;
+
+16. bestimmte gefährliche Güter
+
+Güter der Klasse 1 - Unterklassen 1.1, 1.2, 1.3 - und der Klassen 4.1 und 5.2 des IMDG-Code deutsch (Internationaler Code für die Beförderung gefährlicher Güter mit Seeschiffen - BAnz. Nr. 158a vom 23. August 1995) in seiner jeweils geltenden Fassung, für die das zusätzliche Kennzeichen "Explosionsgefahr" vorgeschrieben ist, von mehr als 100 Kilogramm Gesamtmenge je Fahrzeug sowie die als Massengut in Tankschiffen oder Schub- und Schleppverbänden beförderten Güter im Sinne des § 30 Abs. 1 Nr. 1;
+
+17. Flammpunkt
+
+die in Grad Celsius ausgedrückte niedrigste Temperatur, bei der sich entflammbare Dämpfe in solcher Menge entwickeln, daß sie entzündet werden können. Die in dieser Verordnung angegebenen Werte gelten für Versuche mit geschlossenem Tiegel, die in zugelassenen Prüfgeräten ermittelt werden;
+
+18. im Rahmen der Vorschriften für den Nord-Ostsee-Kanal
+
+a) Verkehrsgruppen
+
+für die Verkehrslenkung eingeteilte Fahrzeuggruppen, die nach § 60 Abs. 1 bekanntgemacht sind,
+
+b) Sportfahrzeuge
+
+Wasserfahrzeuge, die ausschließlich Sport- oder Erholungszwecken dienen,
+
+c) Weichengebiete
+
+Wasserflächen, die zum Warten, Begegnen oder Überholen dienen,
+
+d) Zufahrten
+
+Wasserflächen vor den Schleusenvorhäfen des Nord-Ostsee-Kanals; sie gelten als Fahrwasser im Sinne dieser Verordnung,
+
+e) Schleusenvorhäfen
+
+die Wasserflächen zwischen den Verbindungslinien der Außenhäupter der Schleusen und der Einfahrtsfeuer in Brunsbüttel und Kiel-Holtenau;
+
+19. Sichtzeichen der Fahrzeuge
+
+Lichter, Signalkörper, Flaggen und Tafeln;
+
+20. Signalkörper der Fahrzeuge
+
+Bälle, Kegel, Rhomben und Zylinder;
+
+21. Wassermotorräder
+
+motorisierte Wassersportgeräte, die als Personal Water Craft wie "Wasserbob", "Wasserscooter", "Jetbike" oder "Jetski" bezeichnet werden, oder sonstige gleichartige Geräte; sie gelten nicht als Fahrzeuge im Sinne dieser Verordnung;
+
+21a. Parasailing
+
+Drachenfliegen und Fallschirmfliegen hinter einem ziehenden Wasserfahrzeug;
+
+21b. Wassersportanhänge
+
+von Wassersportfahrzeugen gezogene aufblasbare Schwimmkörper, auf denen sich Personen befinden;
+
+21c. Kitesurfen
+
+Surfen mit einem von einem Drachen gezogenen Surfbrett;".
+
+22. Maritime Verkehrssicherung
+
+die von der Verkehrszentrale zur Verhütung von Kollisionen und Grundberührungen, zur Verkehrsablaufsteuerung oder zur Verhütung von der Schiffahrt ausgehender Gefahren für die Meeresumwelt gegebenen Verkehrsinformationen und Verkehrsunterstützungen sowie erlassenen Verfügungen zur Verkehrsregelung und -lenkung;
+
+23. Verkehrsinformationen
+
+nautische Warnnachrichten sowie Mitteilungen der Verkehrszentrale über die Verkehrslage, Fahrwasser- sowie Wetter- und Tideverhältnisse, die zu festgelegten Zeiten in regelmäßigen Abständen oder auf Anforderung einzelner Schiffe gegeben werden;
+
+24. Verkehrsunterstützungen
+
+Hinweise und Warnungen der Verkehrszentrale an die Schiffahrt sowie Empfehlungen im Rahmen einer Schiffsberatung von der Verkehrszentrale aus durch Seelotsen nach § 23 Abs. 1 des Gesetzes über das Seelotswesen in der Fassung der Bekanntmachung vom 13. September 1984 (BGBl. I S. 1213), zuletzt geändert durch Artikel 3 des Gesetzes vom 17. Juli 1997 (BGBl. I S. 1832), in der jeweils geltenden Fassung, die bei verminderter Sicht, auf Anforderung oder wenn die Verkehrszentrale es auf Grund der Verkehrsbeobachtung für erforderlich hält, gegeben werden und sich entsprechend den Erfordernissen der Verkehrslage, der Fahrwasser- sowie der Wetter- und Tideverhältnisse auch auf Positionen, Passierzeiten, Kurse, Geschwindigkeiten oder Manöver bestimmter Schiffe erstrecken können;
+
+25. Verkehrsregelungen
+
+schiffahrtspolizeiliche Verfügungen der Verkehrszentrale im Einzelfall, die entsprechend den Erfordernissen der Verkehrslage, der Fahrwasser- sowie der Wetter- und Tideverhältnisse Regelungen über Vorfahrt, Überholen, Begegnen, Höchst- und Mindestgeschwindigkeiten oder über das Befahren einer Seeschiffahrtsstraße umfassen können;
+
+26. Verkehrslenkung
+
+Maßnahmen der Verkehrszentralen am Nord-Ostsee-Kanal, durch die der Verkehr zum Zweck der Gefahrenabwehr oder der Verkehrsablaufsteuerung gelenkt wird;
+
+27. Verkehrszentralen
+
+die von der Wasserstraßen- und Schifffahrtsverwaltung des Bundes eingerichteten Revierzentralen;
+
+28. AIS
+
+Automatisches Schiffsidentifizierungssystem im Sinne der Regel V/19.2.4 des Internationalen Übereinkommens von 1974 zum Schutz des menschlichen Lebens auf See (BGBl. 1979 II S. 141), das zuletzt nach Maßgabe des Gesetzes vom 22. Dezember 2003 (BGBl. 2003 II S. 2018) geändert worden ist.
 
 (2) Im Sinne der Verordnung bedeutet:
 
-1. am Tage die Zeit von Sonnenaufgang bis Sonnenuntergang;
+1. am Tage
 
-2. bei Nacht die Zeit von Sonnenuntergang bis Sonnenaufgang.
+die Zeit von Sonnenaufgang bis Sonnenuntergang;
+
+2. bei Nacht
+
+die Zeit von Sonnenuntergang bis Sonnenaufgang.
 
 ### § 3 — Grundregeln für das Verhalten im Verkehr
 
@@ -148,8 +446,7 @@
 
 Von den Vorschriften dieser Verordnung sind Fahrzeuge des öffentlichen Dienstes befreit, soweit dies zur Erfüllung hoheitlicher Aufgaben unter gebührender Berücksichtigung der öffentlichen Sicherheit und Ordnung dringend geboten ist. Satz 1 gilt für Fahrzeuge der Deutschen Gesellschaft zur Rettung Schiffbrüchiger, soweit diese Maßnahmen des Such- und Rettungsdienstes in Seenotfällen nach § 1 Nr. 7 des Seeaufgabengesetzes durchführen, entsprechend.
 
-## Zweiter Abschnitt: Sichtzeichen und Schallsignale
-der Fahrzeuge
+## Zweiter Abschnitt: Sichtzeichen und Schallsignale der Fahrzeuge
 
 ### § 8 — Allgemeines
 
@@ -250,6 +547,8 @@ der Fahrzeuge
 
 4. die Verkehrslage es erlaubt.
 
+Ist das zu überholende Fahrzeug einverstanden, so kann es seine Zustimmung abweichend von Regel 34 Buchstabe c Ziffer ii der Kollisionsverhütungsregeln über UKW-Sprechfunk geben und Maßnahmen für ein sicheres Passieren treffen. Liegen die Voraussetzungen für die Absprache über UKW-Sprechfunk nicht vor, gilt ausschließlich Regel 9 Buchstabe e der Kollisionsverhütungsregeln.
+
 (5) Außerhalb der Weichengebiete im Nord-Ostsee-Kanal ist das Überholen nur gestattet, wenn die Summe der Verkehrsgruppenzahlen der sich überholenden Fahrzeuge nicht die nach § 60 Abs. 1 bekanntgemachte Zahl überschreitet.
 
 ### § 24 — Begegnen
@@ -267,6 +566,8 @@ der Fahrzeuge
 3. durch die Wahl des UKW-Kanals sichergestellt wird, daß möglichst alle betroffenen Verkehrsteilnehmer die UKW-Absprache mithören können, und
 
 4. die Verkehrslage es erlaubt.
+
+Liegen die Voraussetzungen für die Absprache über UKW-Sprechfunk nicht vor, so ist dem Gegenkommer die Absicht durch das Schallsignal nach Nummer 5 der Anlage II.2 anzuzeigen. Auf dem Nord-Ostsee-Kanal hat der Gegenkommer zur Bestätigung mit diesem Schallsignal zu antworten.
 
 (4) Außerhalb der Weichengebiete im Nord-Ostsee-Kanal ist das Begegnen nur gestattet, wenn die Summe der Verkehrsgruppenzahlen der sich begegnenden Fahrzeuge nicht die nach § 60 Abs. 1 bekanntgemachte Zahl überschreitet. Einem Fahrzeug der Verkehrsgruppen 4 bis 6 ist auszuweichen.
 
@@ -293,6 +594,8 @@ der Fahrzeuge
 1. in Tidegewässern und in tidefreien Gewässern mit Strömung das mit dem Strom fahrende Fahrzeug, bei Stromstillstand das Fahrzeug, das vorher gegen den Strom gefahren ist,
 
 2. in tidefreien Gewässern ohne Strömung das Fahrzeug, das grundsätzlich die Steuerbordseite des Fahrwassers zu benutzen hat.
+
+Das wartepflichtige Fahrzeug muß außerhalb der Engstelle so lange warten, bis das andere Fahrzeug vorbeigefahren ist.
 
 (6) Ein Fahrzeug, das die Vorfahrt zu gewähren hat, muß rechtzeitig durch sein Fahrverhalten erkennen lassen, daß es warten wird. Es darf nur weiterfahren, wenn es übersehen kann, daß die Schiffahrt nicht beeinträchtigt wird.
 
@@ -356,7 +659,15 @@ der Fahrzeuge
 
 (1) Die Seeschiffahrtsstraßen Jade, Weser, Hunte, Elbe, Nord-Ostsee-Kanal, Kieler Förde und Trave sowie die Wasserflächen der Zufahrten zu den Häfen Wismar, Rostock mit Warnow, Stralsund mit Gellenstrom, Landtief und Osttief und Wolgast dürfen von den nachstehend aufgeführten Fahrzeugen, von denen auf Grund der Art der beförderten Ladung besondere Gefahren für die übrige Schiffahrt ausgehen können, nur unter den in Absatz 2 genannten Voraussetzungen befahren werden:
 
-1. Tankschiffe und Schub- und Schleppverbände, welchea)gasförmige Güter nach dem Internationalen Code für den Bau und die Ausrüstung von Schiffen zur Beförderung verflüssigter Gase als Massengut (IGC-Code) (VkBl. 2007 S. 8, S. 80 und S. 152), in der jeweils geltenden Fassung, außer Gase und Gasgemische der Klasse 2.2 ohne Zusatzgefahr,b)flüssige Chemikalien nach dem Internationalen Code für den Bau und die Ausrüstung von Schiffen zur Beförderung gefährlicher Chemikalien als Massengut (IBC-Code) (VkBl. 2007 S. 8, S. 80 und S. 152) in der jeweils geltenden Fassung, für die nach Kapitel 15 Abschnitt 15.19 des IBC-Code in vollem Umfang Überfüllsicherungen und Füllstandsalarme vorgeschrieben sind und die daher den Eintrag "15.19" in Spalte "o" der Tabelle in Kapitel 17 des Codes haben, oderc)flüssige Güter nach Anlage I des Internationalen Übereinkommens von 1973 zur Verhütung der Meeresverschmutzung durch Schiffe mit dem Protokoll von 1978 zu dem Übereinkommen (BGBl. 1982 II S. 2) in der jeweils geltenden Fassung gasförmige Güter nach dem Internationalen Code für den Bau und die Ausrüstung von Schiffen zur Beförderung verflüssigter Gase als Massengut (IGC-Code) (VkBl. 2007 S. 8, S. 80 und S. 152), in der jeweils geltenden Fassung, außer Gase und Gasgemische der Klasse 2.2 ohne Zusatzgefahr, flüssige Chemikalien nach dem Internationalen Code für den Bau und die Ausrüstung von Schiffen zur Beförderung gefährlicher Chemikalien als Massengut (IBC-Code) (VkBl. 2007 S. 8, S. 80 und S. 152) in der jeweils geltenden Fassung, für die nach Kapitel 15 Abschnitt 15.19 des IBC-Code in vollem Umfang Überfüllsicherungen und Füllstandsalarme vorgeschrieben sind und die daher den Eintrag "15.19" in Spalte "o" der Tabelle in Kapitel 17 des Codes haben, oder flüssige Güter nach Anlage I des Internationalen Übereinkommens von 1973 zur Verhütung der Meeresverschmutzung durch Schiffe mit dem Protokoll von 1978 zu dem Übereinkommen (BGBl. 1982 II S. 2) in der jeweils geltenden Fassung als Massengut befördern,
+1. Tankschiffe und Schub- und Schleppverbände, welche
+
+a) gasförmige Güter nach dem Internationalen Code für den Bau und die Ausrüstung von Schiffen zur Beförderung verflüssigter Gase als Massengut (IGC-Code) (VkBl. 2007 S. 8, S. 80 und S. 152), in der jeweils geltenden Fassung, außer Gase und Gasgemische der Klasse 2.2 ohne Zusatzgefahr,
+
+b) flüssige Chemikalien nach dem Internationalen Code für den Bau und die Ausrüstung von Schiffen zur Beförderung gefährlicher Chemikalien als Massengut (IBC-Code) (VkBl. 2007 S. 8, S. 80 und S. 152) in der jeweils geltenden Fassung, für die nach Kapitel 15 Abschnitt 15.19 des IBC-Code in vollem Umfang Überfüllsicherungen und Füllstandsalarme vorgeschrieben sind und die daher den Eintrag "15.19" in Spalte "o" der Tabelle in Kapitel 17 des Codes haben, oder
+
+c) flüssige Güter nach Anlage I des Internationalen Übereinkommens von 1973 zur Verhütung der Meeresverschmutzung durch Schiffe mit dem Protokoll von 1978 zu dem Übereinkommen (BGBl. 1982 II S. 2) in der jeweils geltenden Fassung
+
+als Massengut befördern,
 
 2. Fahrzeuge, die nach dem Internationalen Code für die sichere Beförderung von verpackten bestrahlten Kernbrennstoffen, Plutonium und hochradioaktiven Abfällen mit Seeschiffen (INF-Code) (BAnz. 2000 S. 23 322), in der jeweils geltenden Fassung, die dort genannten Stoffe befördern,
 
@@ -374,8 +685,7 @@ der Fahrzeuge
 
 (3) Unbeschadet des Absatzes 1 können für Fahrzeuge oder Fahrzeuggruppen weitere schiffahrtspolizeiliche Voraussetzungen für das Befahren der Seeschiffahrtsstraßen oder einzelner Wasserflächen nach § 60 Abs. 1 bekanntgemacht werden.
 
-### § 31 — Wasserskilaufen, Schleppen von Wassersportanhängen, Wasser-
-motorradfahren, Kite- und Segelsurfen
+### § 31 — Wasserskilaufen, Schleppen von Wassersportanhängen, Wasser- motorradfahren, Kite- und Segelsurfen
 
 (1) Im Fahrwasser ist das Wasserskilaufen und das Schleppen von Wassersportanhängen sowie das Fahren mit einem Wassermotorrad oder einem Kite- und Segelsurfbrett mit Ausnahme auf den nach § 60 Abs. 1 bekannt gemachten oder durch Sichtzeichen freigegebenen Wasserflächen verboten. Außerhalb des Fahrwassers ist das Wasserskilaufen, und das Schleppen von Wassersportanhängen sowie das Fahren mit einem Wassermotorrad oder einem Segelsurfbrett vorbehaltlich des § 26 Abs. 5 erlaubt; dies gilt nicht auf den nach § 60 Abs. 1 bekanntgemachten Wasserflächen.
 
@@ -439,9 +749,7 @@ motorradfahren, Kite- und Segelsurfen
 
 Außerhalb der Häfen und Umschlagstellen ist der Umschlag einschließlich des Bunkerns nur auf den nach § 60 Abs. 1 hierfür bekanntgemachten Reeden und Liegestellen und nur unter Einhaltung der bekanntgemachten Voraussetzungen gestattet.
 
-### § 35 — Ankern, Anlegen, Festmachen
-und Vorbeifahren von und an Fahrzeugen,
-die bestimmte gefährliche Güter befördern
+### § 35 — Ankern, Anlegen, Festmachen und Vorbeifahren von und an Fahrzeugen, die bestimmte gefährliche Güter befördern
 
 (1) Fahrzeuge, die bestimmte gefährliche Güter (§ 2 Abs. 1 Nr. 16) befördern, dürfen nur auf den nach § 60 Abs. 1 bekanntgemachten Reeden und Liegestellen und nur unter Einhaltung der bekanntgemachten Voraussetzungen ankern oder festmachen.
 
@@ -476,6 +784,8 @@ die bestimmte gefährliche Güter befördern
 1. in der Seeschifffahrtsstraße hilflos treibende, festgekommene, gestrandete oder gesunkene Fahrzeuge, schwimmende Anlagen oder außergewöhnliche Schwimmkörper oder durch andere treibende oder auf Grund geratene Gegenstände oder
 
 2. Schiffsunfälle, Brände oder sonstige Vorkommnisse auf Fahrzeugen, schwimmenden Anlagen und außergewöhnlichen Schwimmkörpern
+
+beeinträchtigt oder gefährdet, so ist das zuständige Wasserstraßen- und Schifffahrtsamt oder die Verkehrszentrale unverzüglich zu unterrichten.
 
 (3) Der Ort eines gesunkenen Fahrzeugs ist vom Fahrzeugführer unverzüglich behelfsmäßig zu bezeichnen. Nach einem Zusammenstoß ist hierzu auch der Führer eines beteiligten schwimmfähig gebliebenen Fahrzeugs verpflichtet. Er darf die Fahrt erst nach Genehmigung des zuständigen Wasserstraßen- und Schifffahrtsamtes fortsetzen.
 
@@ -513,8 +823,7 @@ Der Schiffsführer eines Binnenschiffs hat dafür zu sorgen, dass sich an Bord d
 
 2. Schubleichter und andere Fahrzeuge ohne Antriebsmaschine, die nicht über Wohnräume, Steuerhäuser oder Aufenthaltsräume verfügen.
 
-## Siebenter Abschnitt: Ergänzende Vorschriften
-für den Nord-Ostsee-Kanal
+## Siebenter Abschnitt: Ergänzende Vorschriften für den Nord-Ostsee-Kanal
 
 ### § 41 — Geltungsbereich
 
@@ -533,6 +842,8 @@ Auf dem Nord-Ostsee-Kanal und seinen Zufahrten gelten die Vorschriften dieses Ab
 4. keine Gegenstände über die Bordwand hinausragen und
 
 5. die Sicherheit und Leichtigkeit des Verkehrs nicht in anderer Weise beeinträchtigt ist.
+
+Dies gilt für schwimmende Geräte und schwimmende Anlagen entsprechend.
 
 (2) Bei Schleppverbänden muß sichergestellt sein, daß eine Geschwindigkeit von 9 Kilometern (4,9 Seemeilen) in der Stunde eingehalten werden kann und sich auf jedem Anhang mindestens zwei schiffahrtskundige Personen befinden.
 
@@ -578,8 +889,7 @@ Die Zufahrten dürfen nur von Fahrzeugen benutzt werden, die in den Nord-Ostsee-
 
 4. für Fahrzeuge der Strom- und Schiffahrtspolizei, Lotsenversetzfahrzeuge und zugelassene Schlepper.
 
-### § 46 — Vorfahrt beim Einlaufen in die Schleusen
-und beim Auslaufen
+### § 46 — Vorfahrt beim Einlaufen in die Schleusen und beim Auslaufen
 
 (1) Die in den nachfolgenden Absätzen enthaltenen Regelungen gelten abweichend von der Regel 9 Buchstabe b bis d und den Regeln 15 und 18 Buchstabe a bis c der Kollisionsverhütungsregeln.
 
@@ -587,8 +897,7 @@ und beim Auslaufen
 
 (3) In Brunsbüttel und in Kiel-Holtenau haben die aus den Neuen Schleusen auslaufenden Fahrzeuge Vorfahrt gegenüber den aus den Alten Schleusen auslaufenden Fahrzeugen.
 
-### § 47 — Verbot des Einlaufens in die Schleusen
-und des Auslaufens
+### § 47 — Verbot des Einlaufens in die Schleusen und des Auslaufens
 
 (1) Bei verminderter Sicht dürfen Fahrzeuge nicht aus den Schleusen nach den Binnenhäfen und in Kiel-Holtenau auch nicht nach dem Schleusenvorhafen auslaufen, solange von dort andere Fahrzeuge in die Schleusen einlaufen.
 
@@ -601,6 +910,8 @@ und des Auslaufens
 1. der Verkehrsgruppen 1, 2 und 3 einen Abstand von mindestens 600 Metern,
 
 2. der Verkehrsgruppen 4 und höher einen Abstand von mindestens 1000 Metern
+
+von einem vorausfahrenden Fahrzeug einzuhalten, es sei denn, daß sie dieses gemäß § 23 Abs. 4 und 5 überholen.
 
 (2) Von und gegenüber Fahrzeugen von weniger als 20 Metern Länge kann der vorgeschriebene Mindestabstand geringer sein.
 
@@ -616,14 +927,15 @@ und des Auslaufens
 
 (5) Fahrzeugen ist das Liegen in den Weichengebieten aus anderen als verkehrs- oder wetterbedingten Gründen nur mit Zustimmung der zuständigen Verkehrszentrale gestattet.
 
-### § 50 — Fahrregeln für Freifahrer
-und Schub- und Schleppverbände
+### § 50 — Fahrregeln für Freifahrer und Schub- und Schleppverbände
 
 (1) Freifahrer dürfen bei verminderter Sicht auf dem Nord-Ostsee-Kanal nur fahren, wenn
 
 1. das Radargerät einwandfrei arbeitet und
 
 2. sich außer dem Fahrzeugführer eine fachkundige Person zur Bedienung des Radargerätes auf der Brücke befindet.
+
+Andernfalls hat das Fahrzeug die Kanalfahrt zu unterbrechen und im nächsten Weichengebiet nach Möglichkeit hinter den Dalben oder an der nächsten Liegestelle festzumachen.
 
 (2) Freifahrer und Schub- und Schleppverbände, welche die nach § 60 Abs. 1 bekanntgemachten Voraussetzungen für die Nachtfahrt nicht erfüllen, dürfen nur während der nach § 60 Abs. 1 bekanntgemachten Zeiten (Tagfahrzeiten) den Nord-Ostsee-Kanal befahren. Außerhalb dieser Zeiten ist gestattet
 
@@ -652,6 +964,8 @@ und Schub- und Schleppverbände
 1. im Schleusenvorhafen Kiel-Holtenau vor den Alten Schleusen,
 
 2. außerhalb des Fahrwassers auf dem Borgstedter See, dem Audorfer See und dem Obereidersee.
+
+Sportfahrzeuge mit Maschinenantrieb dürfen zusätzlich die Segel setzen.
 
 (6) Ein motorbetriebenes Sportfahrzeug darf nur ein Sportfahrzeug schleppen, wobei das geschleppte Sportfahrzeug nur eine Länge von weniger als 15 Metern haben darf. Die Mindestgeschwindigkeit des Schleppverbandes muß 9 Kilometer (4,9 Seemeilen) in der Stunde betragen.
 
@@ -725,13 +1039,39 @@ b) die von der Schiffahrt ausgehenden schädlichen Umwelteinwirkungen im Sinne d
 
 c) die eine Gefahr für die Meeresumwelt verhindern oder beseitigen.
 
+Die Genehmigung wird für eine bestimmte angemessene Frist erteilt.
+
 ### § 58 — Schiffahrtspolizeiliche Meldungen
 
 (1) Die Führer von Fahrzeugen, Schub- und Schleppverbänden, die die nach § 60 Abs. 1 bekannt gemachten Abmessungen und Größen überschreiten, sowie von Fahrzeugen im Sinne des § 30 Abs. 1 haben der nach § 60 Abs. 1 bekannt gemachten Verkehrszentrale folgende Angaben zu melden:
 
-1. soweit die Meldung der nachfolgenden Angaben nicht schon nach § 1 Abs. 1 in Verbindung mit Nummer 2.6 der Anlage zu § 1 Abs. 1 der Anlaufbedingungsverordnung vorgenommen worden ist, rechtzeitig vor dem Befahren der nach § 60 Abs. 1 bekannt gemachten Seeschifffahrtsstraßen:a)Name, Unterscheidungssignal, gegebenenfalls IMO-Schiffsidentifikationsnummer oder Maritime Mobile Service Identity (MMSI)-Nummer und Art des Fahrzeugs, b)Position des Fahrzeugs, c)Länge, Breite und aktueller Frischwassertiefgang des Fahrzeugs in Metern, d)letzter Auslauf- und nächster Anlaufhafen, e)Angabe, ob Massengüter im Sinne des § 30 Abs. 1 Nr. 1 befördert werden und, wenn dies zutrifft, Angabe der Ladungsart und -menge und der UN-Nummer, oder ob solche Güter befördert worden sind und danach die Tanks nicht gereinigt und entgast oder vollständig inertisiert sind, f)Angabe, ob gefährliche oder umweltschädliche Güter im Sinne der Anlage zu § 1 Abs. 1 der Anlaufbedingungsverordnung befördert werden, g)Erklärung, ob Mängel an Schiff oder Ladung vorliegen und h)Gesamtzahl der Personen an Bord; Name, Unterscheidungssignal, gegebenenfalls IMO-Schiffsidentifikationsnummer oder Maritime Mobile Service Identity (MMSI)-Nummer und Art des Fahrzeugs, Position des Fahrzeugs, Länge, Breite und aktueller Frischwassertiefgang des Fahrzeugs in Metern, letzter Auslauf- und nächster Anlaufhafen, Angabe, ob Massengüter im Sinne des § 30 Abs. 1 Nr. 1 befördert werden und, wenn dies zutrifft, Angabe der Ladungsart und -menge und der UN-Nummer, oder ob solche Güter befördert worden sind und danach die Tanks nicht gereinigt und entgast oder vollständig inertisiert sind, Angabe, ob gefährliche oder umweltschädliche Güter im Sinne der Anlage zu § 1 Abs. 1 der Anlaufbedingungsverordnung befördert werden, Erklärung, ob Mängel an Schiff oder Ladung vorliegen und Gesamtzahl der Personen an Bord;
+1. soweit die Meldung der nachfolgenden Angaben nicht schon nach § 1 Abs. 1 in Verbindung mit Nummer 2.6 der Anlage zu § 1 Abs. 1 der Anlaufbedingungsverordnung vorgenommen worden ist, rechtzeitig vor dem Befahren der nach § 60 Abs. 1 bekannt gemachten Seeschifffahrtsstraßen:
 
-2. während der weiteren Fahrt bei den nach § 60 Abs. 1 bekannt gemachten Positionen:a)Name und Unterscheidungssignal des Fahrzeugs, b)Position des Fahrzeugs, c)Geschwindigkeit des Fahrzeugs und d)Passierzeit des Fahrzeugs; Name und Unterscheidungssignal des Fahrzeugs, Position des Fahrzeugs, Geschwindigkeit des Fahrzeugs und Passierzeit des Fahrzeugs;
+a) Name, Unterscheidungssignal, gegebenenfalls IMO-Schiffsidentifikationsnummer oder Maritime Mobile Service Identity (MMSI)-Nummer und Art des Fahrzeugs,
+
+b) Position des Fahrzeugs,
+
+c) Länge, Breite und aktueller Frischwassertiefgang des Fahrzeugs in Metern,
+
+d) letzter Auslauf- und nächster Anlaufhafen,
+
+e) Angabe, ob Massengüter im Sinne des § 30 Abs. 1 Nr. 1 befördert werden und, wenn dies zutrifft, Angabe der Ladungsart und -menge und der UN-Nummer, oder ob solche Güter befördert worden sind und danach die Tanks nicht gereinigt und entgast oder vollständig inertisiert sind,
+
+f) Angabe, ob gefährliche oder umweltschädliche Güter im Sinne der Anlage zu § 1 Abs. 1 der Anlaufbedingungsverordnung befördert werden,
+
+g) Erklärung, ob Mängel an Schiff oder Ladung vorliegen und
+
+h) Gesamtzahl der Personen an Bord;
+
+2. während der weiteren Fahrt bei den nach § 60 Abs. 1 bekannt gemachten Positionen:
+
+a) Name und Unterscheidungssignal des Fahrzeugs,
+
+b) Position des Fahrzeugs,
+
+c) Geschwindigkeit des Fahrzeugs und
+
+d) Passierzeit des Fahrzeugs;
 
 3. Unterbrechung und Fortsetzung der Fahrt.
 
@@ -851,28 +1191,1819 @@ Die Schiffahrtspolizeibehörden können von Vorschriften dieser Verordnung im Ei
 
 ### Anlage I — Schiffahrtszeichen
 
-Vorbemerkung
+Fundstelle des Originaltextes: BGBl. I 1998, 3228 - 3251; bzgl. der einzelnen Änderungen vgl. Fußnote
 
-1. Sichtzeichen Man unterscheidet-Flaggenzeichen,-Tafelzeichen (u. U. mit Zusatzzeichen),-Körperzeichen,-Feuer,-Lichtsignale,die Gebote, Verbote, Warnungen und Hinweise geben. Flaggenzeichen, Tafelzeichen (u. U. mit Zusatzzeichen), Körperzeichen, Feuer, Lichtsignale, die Gebote, Verbote, Warnungen und Hinweise geben. Außer den abgebildeten Warnzeichen und Hinweiszeichen B.1 bis B.17 können weitere derartige Sichtzeichen durch Bekanntmachung der zuständigen Schiffahrtspolizeibehörde eingeführt und gesetzt werden.a)FlaggenzeichenEs werden einfarbige Flaggen (rot, grün) oder Flaggen des Internationalen Signalbuches verwendet.b)Tafelzeichen(1)Tafelzeichen, die ein Gebot oder ein Verbot aussagen, gelten entweder im Bereich des Standortes der Tafel oder in der Strecke, die durch Zusatzzeichen nach Buchstabe c für Entfernungs- oder Streckenangaben oder durch das Tafelzeichen A.15 begrenzt werden. Sie gelten im allgemeinen über die ganze Breite der Seeschiffahrtsstraße. Die Tafeln können auf besonderen Vorrichtungen oder an einem anderen Zwecken dienenden Bauwerk angebracht sein. Die Tafel kann im Einzelfall dadurch ersetzt sein, daß das Schiffahrtszeichen auf einem beliebigen Untergrund aufgetragen ist.(2)Die Tafelzeichen sind entsprechend ihrer Aussage Gebotszeichen, Verbotszeichen, Warnzeichen und Hinweiszeichen, die mit wenigen Ausnahmen wie folgt dargestellt sind:Gebotszeichenrechteckige weiße Tafeln mit rotem Rand und schwarzem Symbol im weißen Mittelfeld, das das gebotene Verhalten darstellt;Verbotszeichenrechteckige weiße Tafeln mit rotem Rand, rotem Schrägstrich von links oben nach rechts unten mit schwarzem Symbol im weißen Mittelfeld, das das verbotene Verhalten darstellt;Warnzeichen und Hinweiszeichenrechteckige Tafeln mit verschiedener, meistens blauer Farbgebung und zum Teil mit einem Symbol, durch die auf besondere Verhältnisse oder Anlagen der Seeschiffahrtsstraße hingewiesen wird;c)Zusatzzeichenfür Entfernungsangabenrechteckige weiße Tafel über dem zu ergänzenden Schiffahrtszeichen mit der Angabe der Entfernung, in der dieses, von seinem Standort aus gemessen, Geltung hat;... (Abb.)für Streckenangabendreieckige weiße Tafel neben dem zu ergänzenden Schiffahrtszeichen, deren Dreieckspitze in Richtung der Strecke weist, in der das Schiffahrtszeichen gültig ist, gegebenenfalls mit der Angabe der Länge der Strecke im Dreieck;... (Abb.)für zusätzliche Erklärungen oder Hinweiserechteckige weiße Tafel unter dem zu ergänzenden Schiffahrtszeichen mit den erforderlichen Erklärungen oder Hinweisen.... (Abb.)d)Körperzeichensind-Tonnen, Pricken, Stangen, Bälle, Kegel, Zylinder.e)FeuerEs werden verwendet-Festfeuer (F/F.) ... (Abb.)-Unterbrochenes Feuermit Einzelunterbrechung (Oc/Ubr.) ... (Abb.)odermit Gruppen von 2 Unterbrechungen (Oc 2/Ubr. 2) ... (Abb.)odermit Gruppen von 3 Unterbrechungen (Oc 3/Ubr. 3) ... (Abb.)-Gleichtaktfeuer (Iso/Glt.) ... (Abb.)-Blitzfeuermit Einzelblitzen (Fl./Blz.) ... (Abb.) odermit Gruppen von 2 Blitzen (Fl. 2/Blz. 2) ... (Abb.)odermit Gruppen von 2 + 1 Blitzen (Fl. <2 + 1>/Blz. <2 + 1>) ... (Abb.)odermit Gruppen von 5 Blitzen (Fl. 5/Blz. 5) ... (Abb.)-Funkelfeuermit dauerndem Funkeln (Q/Fkl.) ... (Abb.)odermit Gruppen von 3 Funkeln (Q 3/Fkl. 3) ... (Abb.)odermit Gruppen von 9 Funkeln (Q 9/Fkl. 9) ... (Abb.)odermit Gruppen von 6 Funkeln und 1 Blink (Q 6 +LFI/Fkl. 6 + Blk.) ... (Abb.)odermit Unterbrechungen (IQ/Fkl. unt.) ... (Abb.)-Schnelles Funkelfeuermit dauerndem schnellen Funkel (VQ/SFkl.) ... (Abb.)odermit Gruppen von 3 schnellen Funkeln (VQ 3/SFkl. 3) ... (Abb.)odermit Gruppen von 9 schnellen Funkeln (VQ 9/SFkl. 9) ... (Abb.)odermit Gruppen von 6 schnellen Funkeln und 1 Blink (VQ 6 + LFI/SFkl. 6 + Blk.) ... (Abb.)odermit Unterbrechungen (IVQ/SFkl. unt.) ... (Abb.)Ein Funkelfeuer wird mit 60 Lichterscheinungen/Minute und ein schnelles Funkelfeuer mit 100 bis 120 Lichterscheinungen/Minute ausgesendet. Ein Blinken wird als Lichterscheinung von mehr als 2 Sekunden Dauer sichtbar. In den Klammern ist für jede Kennung die englische/deutsche Abkürzung genannt.f)Lichtsignale(1)Lichtsignale, die zur Regelung des Verkehrs von Signallichtanlagen ausgestrahlt werden, werden bei Nacht und mit gleichem Signalbild auch am Tage gezeigt. Liegen mehrere Durch- und Einfahrten nebeneinander, so werden die Lichtsignale an einer gemeinsamen Signalanlage jeweils auf der der Durch- oder Einfahrt entsprechenden Seite oder an getrennten Signalanlagen gezeigt. Die Lichtsignale haben entsprechend ihrer Anzahl, Anordnung und Farbe folgende Bedeutung:-Fahrverbotein rotes oder zwei rote Lichter neben- oder übereinander, die nach Anzahl oder Anordnung für verschiedene Fahrzeugarten eine unterschiedliche Aussage darstellen können;-Fahrgebotein grünes Licht oder zwei grüne Lichter nebeneinander, die verschiedene Aussagen darstellen können;-Fahrverbot oder Fahrgebot unter einschränkenden Bedingungenweiße Zusatzlichter über den roten oder grünen Lichtern, die je nach Anzahl unterschiedliche einschränkende Aussagen darstellen können.(2)Kennungen der Signallichterfestes Licht in der angegebenen Farbe,... (Abb.)dauerndes oder unterbrochenes Funkellicht in der angegebenen Farbe,... (Abb.)Gleichtaktlicht in der angegebenen Farbe mit gleich langen Lichterscheinungen und Pausen,... (Abb.)unterbrochenes Licht in der angegebenen Farbe mit kurzen Unterbrechungen zwischen langen Scheinen.... (Abb.) Flaggenzeichen Es werden einfarbige Flaggen (rot, grün) oder Flaggen des Internationalen Signalbuches verwendet. Tafelzeichen(1)Tafelzeichen, die ein Gebot oder ein Verbot aussagen, gelten entweder im Bereich des Standortes der Tafel oder in der Strecke, die durch Zusatzzeichen nach Buchstabe c für Entfernungs- oder Streckenangaben oder durch das Tafelzeichen A.15 begrenzt werden. Sie gelten im allgemeinen über die ganze Breite der Seeschiffahrtsstraße. Die Tafeln können auf besonderen Vorrichtungen oder an einem anderen Zwecken dienenden Bauwerk angebracht sein. Die Tafel kann im Einzelfall dadurch ersetzt sein, daß das Schiffahrtszeichen auf einem beliebigen Untergrund aufgetragen ist.(2)Die Tafelzeichen sind entsprechend ihrer Aussage Gebotszeichen, Verbotszeichen, Warnzeichen und Hinweiszeichen, die mit wenigen Ausnahmen wie folgt dargestellt sind:Gebotszeichenrechteckige weiße Tafeln mit rotem Rand und schwarzem Symbol im weißen Mittelfeld, das das gebotene Verhalten darstellt;Verbotszeichenrechteckige weiße Tafeln mit rotem Rand, rotem Schrägstrich von links oben nach rechts unten mit schwarzem Symbol im weißen Mittelfeld, das das verbotene Verhalten darstellt;Warnzeichen und Hinweiszeichenrechteckige Tafeln mit verschiedener, meistens blauer Farbgebung und zum Teil mit einem Symbol, durch die auf besondere Verhältnisse oder Anlagen der Seeschiffahrtsstraße hingewiesen wird; Tafelzeichen, die ein Gebot oder ein Verbot aussagen, gelten entweder im Bereich des Standortes der Tafel oder in der Strecke, die durch Zusatzzeichen nach Buchstabe c für Entfernungs- oder Streckenangaben oder durch das Tafelzeichen A.15 begrenzt werden. Sie gelten im allgemeinen über die ganze Breite der Seeschiffahrtsstraße. Die Tafeln können auf besonderen Vorrichtungen oder an einem anderen Zwecken dienenden Bauwerk angebracht sein. Die Tafel kann im Einzelfall dadurch ersetzt sein, daß das Schiffahrtszeichen auf einem beliebigen Untergrund aufgetragen ist. Die Tafelzeichen sind entsprechend ihrer Aussage Gebotszeichen, Verbotszeichen, Warnzeichen und Hinweiszeichen, die mit wenigen Ausnahmen wie folgt dargestellt sind: Gebotszeichen rechteckige weiße Tafeln mit rotem Rand und schwarzem Symbol im weißen Mittelfeld, das das gebotene Verhalten darstellt; Verbotszeichen rechteckige weiße Tafeln mit rotem Rand, rotem Schrägstrich von links oben nach rechts unten mit schwarzem Symbol im weißen Mittelfeld, das das verbotene Verhalten darstellt; Warnzeichen und Hinweiszeichen rechteckige Tafeln mit verschiedener, meistens blauer Farbgebung und zum Teil mit einem Symbol, durch die auf besondere Verhältnisse oder Anlagen der Seeschiffahrtsstraße hingewiesen wird; Zusatzzeichen für Entfernungsangaben rechteckige weiße Tafel über dem zu ergänzenden Schiffahrtszeichen mit der Angabe der Entfernung, in der dieses, von seinem Standort aus gemessen, Geltung hat; ... (Abb.) für Streckenangaben dreieckige weiße Tafel neben dem zu ergänzenden Schiffahrtszeichen, deren Dreieckspitze in Richtung der Strecke weist, in der das Schiffahrtszeichen gültig ist, gegebenenfalls mit der Angabe der Länge der Strecke im Dreieck; ... (Abb.) für zusätzliche Erklärungen oder Hinweise rechteckige weiße Tafel unter dem zu ergänzenden Schiffahrtszeichen mit den erforderlichen Erklärungen oder Hinweisen. ... (Abb.) Körperzeichen sind-Tonnen, Pricken, Stangen, Bälle, Kegel, Zylinder. Tonnen, Pricken, Stangen, Bälle, Kegel, Zylinder. Feuer Es werden verwendet-Festfeuer (F/F.) ... (Abb.)-Unterbrochenes Feuermit Einzelunterbrechung (Oc/Ubr.) ... (Abb.)odermit Gruppen von 2 Unterbrechungen (Oc 2/Ubr. 2) ... (Abb.)odermit Gruppen von 3 Unterbrechungen (Oc 3/Ubr. 3) ... (Abb.)-Gleichtaktfeuer (Iso/Glt.) ... (Abb.)-Blitzfeuermit Einzelblitzen (Fl./Blz.) ... (Abb.) odermit Gruppen von 2 Blitzen (Fl. 2/Blz. 2) ... (Abb.)odermit Gruppen von 2 + 1 Blitzen (Fl. <2 + 1>/Blz. <2 + 1>) ... (Abb.)odermit Gruppen von 5 Blitzen (Fl. 5/Blz. 5) ... (Abb.)-Funkelfeuermit dauerndem Funkeln (Q/Fkl.) ... (Abb.)odermit Gruppen von 3 Funkeln (Q 3/Fkl. 3) ... (Abb.)odermit Gruppen von 9 Funkeln (Q 9/Fkl. 9) ... (Abb.)odermit Gruppen von 6 Funkeln und 1 Blink (Q 6 +LFI/Fkl. 6 + Blk.) ... (Abb.)odermit Unterbrechungen (IQ/Fkl. unt.) ... (Abb.)-Schnelles Funkelfeuermit dauerndem schnellen Funkel (VQ/SFkl.) ... (Abb.)odermit Gruppen von 3 schnellen Funkeln (VQ 3/SFkl. 3) ... (Abb.)odermit Gruppen von 9 schnellen Funkeln (VQ 9/SFkl. 9) ... (Abb.)odermit Gruppen von 6 schnellen Funkeln und 1 Blink (VQ 6 + LFI/SFkl. 6 + Blk.) ... (Abb.)odermit Unterbrechungen (IVQ/SFkl. unt.) ... (Abb.) Festfeuer (F/F.) ... (Abb.) Unterbrochenes Feuer mit Einzelunterbrechung (Oc/Ubr.) ... (Abb.) oder mit Gruppen von 2 Unterbrechungen (Oc 2/Ubr. 2) ... (Abb.) oder mit Gruppen von 3 Unterbrechungen (Oc 3/Ubr. 3) ... (Abb.) Gleichtaktfeuer (Iso/Glt.) ... (Abb.) Blitzfeuer mit Einzelblitzen (Fl./Blz.) ... (Abb.) oder mit Gruppen von 2 Blitzen (Fl. 2/Blz. 2) ... (Abb.) oder mit Gruppen von 2 + 1 Blitzen (Fl. <2 + 1>/Blz. <2 + 1>) ... (Abb.) oder mit Gruppen von 5 Blitzen (Fl. 5/Blz. 5) ... (Abb.) Funkelfeuer mit dauerndem Funkeln (Q/Fkl.) ... (Abb.) oder mit Gruppen von 3 Funkeln (Q 3/Fkl. 3) ... (Abb.) oder mit Gruppen von 9 Funkeln (Q 9/Fkl. 9) ... (Abb.) oder mit Gruppen von 6 Funkeln und 1 Blink (Q 6 +LFI/Fkl. 6 + Blk.) ... (Abb.) oder mit Unterbrechungen (IQ/Fkl. unt.) ... (Abb.) Schnelles Funkelfeuer mit dauerndem schnellen Funkel (VQ/SFkl.) ... (Abb.) oder mit Gruppen von 3 schnellen Funkeln (VQ 3/SFkl. 3) ... (Abb.) oder mit Gruppen von 9 schnellen Funkeln (VQ 9/SFkl. 9) ... (Abb.) oder mit Gruppen von 6 schnellen Funkeln und 1 Blink (VQ 6 + LFI/SFkl. 6 + Blk.) ... (Abb.) oder mit Unterbrechungen (IVQ/SFkl. unt.) ... (Abb.) Ein Funkelfeuer wird mit 60 Lichterscheinungen/Minute und ein schnelles Funkelfeuer mit 100 bis 120 Lichterscheinungen/Minute ausgesendet. Ein Blinken wird als Lichterscheinung von mehr als 2 Sekunden Dauer sichtbar. In den Klammern ist für jede Kennung die englische/deutsche Abkürzung genannt. Lichtsignale(1)Lichtsignale, die zur Regelung des Verkehrs von Signallichtanlagen ausgestrahlt werden, werden bei Nacht und mit gleichem Signalbild auch am Tage gezeigt. Liegen mehrere Durch- und Einfahrten nebeneinander, so werden die Lichtsignale an einer gemeinsamen Signalanlage jeweils auf der der Durch- oder Einfahrt entsprechenden Seite oder an getrennten Signalanlagen gezeigt. Die Lichtsignale haben entsprechend ihrer Anzahl, Anordnung und Farbe folgende Bedeutung:-Fahrverbotein rotes oder zwei rote Lichter neben- oder übereinander, die nach Anzahl oder Anordnung für verschiedene Fahrzeugarten eine unterschiedliche Aussage darstellen können;-Fahrgebotein grünes Licht oder zwei grüne Lichter nebeneinander, die verschiedene Aussagen darstellen können;-Fahrverbot oder Fahrgebot unter einschränkenden Bedingungenweiße Zusatzlichter über den roten oder grünen Lichtern, die je nach Anzahl unterschiedliche einschränkende Aussagen darstellen können.(2)Kennungen der Signallichterfestes Licht in der angegebenen Farbe,... (Abb.)dauerndes oder unterbrochenes Funkellicht in der angegebenen Farbe,... (Abb.)Gleichtaktlicht in der angegebenen Farbe mit gleich langen Lichterscheinungen und Pausen,... (Abb.)unterbrochenes Licht in der angegebenen Farbe mit kurzen Unterbrechungen zwischen langen Scheinen.... (Abb.) Lichtsignale, die zur Regelung des Verkehrs von Signallichtanlagen ausgestrahlt werden, werden bei Nacht und mit gleichem Signalbild auch am Tage gezeigt. Liegen mehrere Durch- und Einfahrten nebeneinander, so werden die Lichtsignale an einer gemeinsamen Signalanlage jeweils auf der der Durch- oder Einfahrt entsprechenden Seite oder an getrennten Signalanlagen gezeigt. Die Lichtsignale haben entsprechend ihrer Anzahl, Anordnung und Farbe folgende Bedeutung:-Fahrverbotein rotes oder zwei rote Lichter neben- oder übereinander, die nach Anzahl oder Anordnung für verschiedene Fahrzeugarten eine unterschiedliche Aussage darstellen können;-Fahrgebotein grünes Licht oder zwei grüne Lichter nebeneinander, die verschiedene Aussagen darstellen können;-Fahrverbot oder Fahrgebot unter einschränkenden Bedingungenweiße Zusatzlichter über den roten oder grünen Lichtern, die je nach Anzahl unterschiedliche einschränkende Aussagen darstellen können. Fahrverbot ein rotes oder zwei rote Lichter neben- oder übereinander, die nach Anzahl oder Anordnung für verschiedene Fahrzeugarten eine unterschiedliche Aussage darstellen können; Fahrgebot ein grünes Licht oder zwei grüne Lichter nebeneinander, die verschiedene Aussagen darstellen können; Fahrverbot oder Fahrgebot unter einschränkenden Bedingungen weiße Zusatzlichter über den roten oder grünen Lichtern, die je nach Anzahl unterschiedliche einschränkende Aussagen darstellen können. Kennungen der Signallichter festes Licht in der angegebenen Farbe, ... (Abb.) dauerndes oder unterbrochenes Funkellicht in der angegebenen Farbe, ... (Abb.) Gleichtaktlicht in der angegebenen Farbe mit gleich langen Lichterscheinungen und Pausen, ... (Abb.) unterbrochenes Licht in der angegebenen Farbe mit kurzen Unterbrechungen zwischen langen Scheinen. ... (Abb.)
+Vorbemerkung Anlage I enthält die Schiffahrtszeichen im Sinne des § 5 Abs. 1 Seeschiffahrtsstraßen-Ordnung.
 
-2. Schallsignale Verwendung der Schallsignale Die Schallsignale werden, bis auf das Gebotssignal "Anhalten", nur bei verminderter Sicht zur Ergänzung der von Signallichtanlagen gegebenen Lichtsignale zur Regelung des Verkehrs ausgesendet. Sie sind-Gebotssignale-Verbotssignale-Hinweissignale Gebotssignale Verbotssignale Hinweissignale Zeitmaße der Schallsignale Die Dauer eines kurzen Tones beträgt etwa 1 Sekunde. Die Dauer eines langen Tones beträgt 4 bis 6 Sekunden, soweit sich aus dieser Anlage nicht etwas anderes ergibt. Darstellung der Schallsignale 1 langer Ton ... (Abb.) 1 kurzer Ton ... (Abb.) Glockenschlag ... (Abb.) Rasches Läuten der Glocke ... (Abb.)
+1. Sichtzeichen
+
+Man unterscheidet
+
+- Flaggenzeichen,
+
+- Tafelzeichen (u. U. mit Zusatzzeichen),
+
+- Körperzeichen,
+
+- Feuer,
+
+- Lichtsignale,
+
+die Gebote, Verbote, Warnungen und Hinweise geben.
+
+Außer den abgebildeten Warnzeichen und Hinweiszeichen B.1 bis B.17 können weitere derartige Sichtzeichen durch Bekanntmachung der zuständigen Schiffahrtspolizeibehörde eingeführt und gesetzt werden.
+
+a) Flaggenzeichen
+
+Es werden einfarbige Flaggen (rot, grün) oder Flaggen des Internationalen Signalbuches verwendet.
+
+b) Tafelzeichen
+
+(1) Tafelzeichen, die ein Gebot oder ein Verbot aussagen, gelten entweder im Bereich des Standortes der Tafel oder in der Strecke, die durch Zusatzzeichen nach Buchstabe c für Entfernungs- oder Streckenangaben oder durch das Tafelzeichen A.15 begrenzt werden. Sie gelten im allgemeinen über die ganze Breite der Seeschiffahrtsstraße. Die Tafeln können auf besonderen Vorrichtungen oder an einem anderen Zwecken dienenden Bauwerk angebracht sein. Die Tafel kann im Einzelfall dadurch ersetzt sein, daß das Schiffahrtszeichen auf einem beliebigen Untergrund aufgetragen ist.
+
+(2) Die Tafelzeichen sind entsprechend ihrer Aussage Gebotszeichen, Verbotszeichen, Warnzeichen und Hinweiszeichen, die mit wenigen Ausnahmen wie folgt dargestellt sind:
+
+Gebotszeichen
+
+rechteckige weiße Tafeln mit rotem Rand und schwarzem Symbol im weißen Mittelfeld, das das gebotene Verhalten darstellt;
+
+Verbotszeichen
+
+rechteckige weiße Tafeln mit rotem Rand, rotem Schrägstrich von links oben nach rechts unten mit schwarzem Symbol im weißen Mittelfeld, das das verbotene Verhalten darstellt;
+
+Warnzeichen und Hinweiszeichen
+
+rechteckige Tafeln mit verschiedener, meistens blauer Farbgebung und zum Teil mit einem Symbol, durch die auf besondere Verhältnisse oder Anlagen der Seeschiffahrtsstraße hingewiesen wird;
+
+c) Zusatzzeichen
+
+für Entfernungsangaben
+
+rechteckige weiße Tafel über dem zu ergänzenden Schiffahrtszeichen mit der Angabe der Entfernung, in der dieses, von seinem Standort aus gemessen, Geltung hat;
+
+... (Abb.)
+
+für Streckenangaben
+
+dreieckige weiße Tafel neben dem zu ergänzenden Schiffahrtszeichen, deren Dreieckspitze in Richtung der Strecke weist, in der das Schiffahrtszeichen gültig ist, gegebenenfalls mit der Angabe der Länge der Strecke im Dreieck;
+
+... (Abb.)
+
+für zusätzliche Erklärungen oder Hinweise
+
+rechteckige weiße Tafel unter dem zu ergänzenden Schiffahrtszeichen mit den erforderlichen Erklärungen oder Hinweisen.
+
+... (Abb.)
+
+d) Körperzeichen
+
+sind
+
+- Tonnen, Pricken, Stangen, Bälle, Kegel, Zylinder.
+
+e) Feuer
+
+Es werden verwendet
+
+- Festfeuer (F/F.) ... (Abb.)
+
+- Unterbrochenes Feuer
+
+mit Einzelunterbrechung (Oc/Ubr.) ... (Abb.)
+
+oder
+
+mit Gruppen von 2 Unterbrechungen (Oc ² /Ubr. ² ) ... (Abb.)
+
+oder
+
+mit Gruppen von 3 Unterbrechungen (Oc ³ /Ubr. ³ ) ... (Abb.)
+
+- Gleichtaktfeuer (Iso/Glt.) ... (Abb.)
+
+- Blitzfeuer
+
+mit Einzelblitzen (Fl./Blz.) ... (Abb.) oder
+
+mit Gruppen von 2 Blitzen (Fl. ² /Blz. ² ) ... (Abb.)
+
+oder
+
+mit Gruppen von 2 + 1 Blitzen (Fl. <2 + 1>/Blz. <2 + 1>) ... (Abb.)
+
+oder
+
+mit Gruppen von 5 Blitzen (Fl. ⁵ /Blz. ⁵ ) ... (Abb.)
+
+- Funkelfeuer
+
+mit dauerndem Funkeln (Q/Fkl.) ... (Abb.)
+
+oder
+
+mit Gruppen von 3 Funkeln (Q ³ /Fkl. ³ ) ... (Abb.)
+
+oder
+
+mit Gruppen von 9 Funkeln (Q ⁹ /Fkl. ⁹ ) ... (Abb.)
+
+oder
+
+mit Gruppen von 6 Funkeln und 1 Blink (Q ⁶ +LFI/Fkl. ⁶ + Blk.) ... (Abb.)
+
+oder
+
+mit Unterbrechungen (IQ/Fkl. unt.) ... (Abb.)
+
+- Schnelles Funkelfeuer
+
+mit dauerndem schnellen Funkel (VQ/SFkl.) ... (Abb.)
+
+oder
+
+mit Gruppen von 3 schnellen Funkeln (VQ ³ /SFkl. ³ ) ... (Abb.)
+
+oder
+
+mit Gruppen von 9 schnellen Funkeln (VQ ⁹ /SFkl. ⁹ ) ... (Abb.)
+
+oder
+
+mit Gruppen von 6 schnellen Funkeln und 1 Blink (VQ ⁶ + LFI/SFkl. ⁶ + Blk.) ... (Abb.)
+
+oder
+
+mit Unterbrechungen (IVQ/SFkl. unt.) ... (Abb.)
+
+Ein Funkelfeuer wird mit 60 Lichterscheinungen/Minute und ein schnelles Funkelfeuer mit 100 bis 120 Lichterscheinungen/Minute ausgesendet. Ein Blinken wird als Lichterscheinung von mehr als 2 Sekunden Dauer sichtbar. In den Klammern ist für jede Kennung die englische/deutsche Abkürzung genannt.
+
+f) Lichtsignale
+
+(1) Lichtsignale, die zur Regelung des Verkehrs von Signallichtanlagen ausgestrahlt werden, werden bei Nacht und mit gleichem Signalbild auch am Tage gezeigt. Liegen mehrere Durch- und Einfahrten nebeneinander, so werden die Lichtsignale an einer gemeinsamen Signalanlage jeweils auf der der Durch- oder Einfahrt entsprechenden Seite oder an getrennten Signalanlagen gezeigt. Die Lichtsignale haben entsprechend ihrer Anzahl, Anordnung und Farbe folgende Bedeutung:
+
+- Fahrverbot
+
+ein rotes oder zwei rote Lichter neben- oder übereinander, die nach Anzahl oder Anordnung für verschiedene Fahrzeugarten eine unterschiedliche Aussage darstellen können;
+
+- Fahrgebot
+
+ein grünes Licht oder zwei grüne Lichter nebeneinander, die verschiedene Aussagen darstellen können;
+
+- Fahrverbot oder Fahrgebot unter einschränkenden Bedingungen
+
+weiße Zusatzlichter über den roten oder grünen Lichtern, die je nach Anzahl unterschiedliche einschränkende Aussagen darstellen können.
+
+(2) Kennungen der Signallichter
+
+festes Licht in der angegebenen Farbe,
+
+... (Abb.)
+
+dauerndes oder unterbrochenes Funkellicht in der angegebenen Farbe,
+
+... (Abb.)
+
+Gleichtaktlicht in der angegebenen Farbe mit gleich langen Lichterscheinungen und Pausen,
+
+... (Abb.)
+
+unterbrochenes Licht in der angegebenen Farbe mit kurzen Unterbrechungen zwischen langen Scheinen.
+
+... (Abb.)
+
+2. Schallsignale
+
+Verwendung der Schallsignale
+
+Die Schallsignale werden, bis auf das Gebotssignal "Anhalten", nur bei verminderter Sicht zur Ergänzung der von Signallichtanlagen gegebenen Lichtsignale zur Regelung des Verkehrs ausgesendet.
+
+Sie sind
+
+- Gebotssignale
+
+- Verbotssignale
+
+- Hinweissignale
+
+Zeitmaße der Schallsignale
+
+Die Dauer eines kurzen Tones beträgt etwa 1 Sekunde.
+
+Die Dauer eines langen Tones beträgt 4 bis 6 Sekunden, soweit sich aus dieser Anlage nicht etwas anderes ergibt.
+
+Darstellung der Schallsignale
+
+1 langer Ton ... (Abb.)
+
+1 kurzer Ton ... (Abb.)
+
+Glockenschlag ... (Abb.)
+
+Rasches Läuten der Glocke ... (Abb.)
 
 Abschnitt I - Sichtzeichen
 
+A. Gebots- und Verbotszeichen
+
+A.1 Überholverbot
+
+a) für alle Fahrzeuge
+
+rechteckige weiße Tafeln mit rotem Rand, rotem Schrägstrich und zwei senkrechten schwarzen Pfeilen - Spitzen nach oben.
+
+... (Abb.) (Fundstelle: BGBl. I 1998, 2921)
+
+b) für Schleppverbände
+
+rechteckige weiße Tafeln mit rotem Rand, rotem Schrägstrich und zwei senkrechten schwarzen Doppelpfeilen - Spitzen nach oben.
+
+... (Abb.)
+
+A.2 Begegnungsverbot an Engstellen
+
+Engstellen, in denen das Begegnen verboten und die Vorfahrt nach § 25 Abs. 5 zu beachten ist:
+
+rechteckige weiße Tafeln mit rotem Rand, rotem Schrägstrich und zwei senkrechten schwarzen Pfeilen - Spitzen entgegengesetzt.
+
+... (Abb.)
+
+A.3 Geschwindigkeitsbeschränkung
+
+Verbot, die angegebene Geschwindigkeit in der nachfolgenden Strecke zu überschreiten:
+
+quadratische weiße Tafel mit rotem Rand und schwarzer Zahl, die die zulässige Höchstgeschwindigkeit durch das Wasser, auf dem Nord-Ostsee-Kanal über Grund, in Kilometern pro Stunde angibt (Beispiel: 12 km/h).
+
+... (Abb.)
+
+A.4 Geschwindigkeitsbeschränkung wegen Gefährdung durch Sog oder Wellenschlag
+
+Verbot, in der nachfolgenden Strecke oder an der Stelle so schnell zu fahren, daß Gefährdungen durch Sog oder Wellenschlag eintreten:
+
+eine quadratische weiße Tafel mit rotem Rand, rotem Schrägstrich und zwei waagerechten schwarzen Wellenlinien oder
+
+... (Abb.) (Fundstelle: BGBl. I 1998, 2922)
+
+ein roter Zylinder oder
+
+... (Abb.)
+
+drei feste Lichter übereinander, das obere weiß, das mittlere rot, das untere weiß.
+
+... (Abb.)
+
+A.5 Geschwindigkeitsbeschränkung vor Stellen mit Badebetrieb
+
+Verbot, vor Stellen mit erkennbarem Badebetrieb außerhalb des Fahrwassers in einem Abstand von weniger als 500 m von der jeweiligen Wasserlinie des Ufers mit einer Geschwindigkeit von mehr als 8 km (4,3 sm) in der Stunde (Fahrt durch das Wasser) zu fahren:
+
+Stangen mit einem gelben liegenden Kreuz.
+
+... (Abb.)
+
+A.6 Einhalten eines Fahrabstandes
+
+Gebot, in der nachfolgenden Strecke einen Mindestabstand von dem Aufstellungsort des Zeichens einzuhalten:
+
+rechteckige weiße Tafel mit rotem Rand, deren eine Hälfte auf schwarzem Grund, der dreieckig in die andere Hälfte, auf der die Passierseite liegt, weist, eine weiße Zahl zeigt, die den zu haltenden Abstand in Metern angibt (Beispiel: 40 m von der in Fahrtrichtung rechten Seite).
+
+... (Abb.)
+
+A.7 Anhalten vor beweglichen Brücken, Sperrwerken und Schleusen
+
+Gebot, vor beweglichen Brücken, Sperrwerken und Schleusen vor der Tafel anzuhalten, solange die Durchfahrt nicht freigegeben ist:
+
+quadratische weiße Tafel mit rotem Rand und einem waagerechten schwarzen Strich.
+
+... (Abb.)
+
+A.8 Ankerverbot
+
+Verbot, in einem Abstand von weniger als 300 m beiderseits der Linie, die die Tafeln verbindet oder die die Verlängerung der Verbindungslinie von Oberbake und Unterbake der Tafel an einem Ufer bildet, zu ankern und Anker, Trossen oder Ketten schleifen zu lassen (bei Entfernungs- und Streckenangaben nach Nr. 1c der Vorbemerkung gelten diese Angaben anstelle des beiderseitigen Abstandes von 300 m):
+
+rechteckige weiße Tafeln mit rotem Rand, rotem Schrägstrich und umgekehrtem schwarzen Anker an beiden Ufern oder
+
+... (Abb.) (Fundstelle: BGBl. I 1998, 2923)
+
+an einem Ufer eine rechteckige weiße Tafel mit rotem Rand, rotem Schrägstrich und umgekehrtem schwarzen Anker und darüber eine weiße dreieckige Tafel mit rotem Rand - Spitze oben - als Unterbake sowie dahinter eine Stange mit einer weißen dreieckigen Tafel mit rotem Rand - Spitze unten - als Oberbake.
+
+... (Abb.)
+
+A.9 Festmacheverbot
+
+Verbot, in der nachfolgenden Strecke an dem Ufer festzumachen, an dem die Tafel aufgestellt ist:
+
+quadratische weiße Tafel mit rotem Rand, rotem Schrägstrich und schwarzem Poller, um den eine Trosse gelegt ist.
+
+... (Abb.)
+
+A.10 Liegeverbot
+
+Verbot, in der nachfolgenden Strecke auf der Seite der Seeschiffahrtsstraße liegen zu bleiben (ankern oder festmachen), auf der das Zeichen steht:
+
+quadratische weiße Tafel mit rotem Rand, rotem Schrägstrich und einem schwarzen "P".
+
+... (Abb.)
+
+A.11 Einhalten einer Fahrtrichtung
+
+Gebot, die durch den Pfeil angezeigte Richtung einzuschlagen:
+
+rechteckige weiße Tafel mit rotem Rand und waagerechtem schwarzen Pfeil.
+
+... (Abb.)
+
+A.12 Abgabe von Schallsignalen
+
+Gebot, an dieser Stelle das in der zusätzlichen Tafel angegebene Schallsignal zu geben:
+
+quadratische weiße Tafel mit rotem Rand und einem schwarzen Punkt.
+
+... (Abb.) (Fundstelle: BGBl. I 1998, 2924)
+
+A.13 Anhalten in Schleusen
+
+Gebot, vor den Tafeln an den Schleusenmauern anzuhalten, solange die Ausfahrt aus der Schleuse nicht freigegeben ist:
+
+senkrechter gelber Streifen an den Schleusenmauern vor den Schleusentoren vom Wasserspiegel bis zur Schleusenplattform, der auf der Schleusenplattform in einer Länge von 1 m weitergeführt ist.
+
+... (Abb.)
+
+A.14 Durchfahren von Brücken
+
+Verbot, die Brückenöffnung außerhalb des durch die beiden Tafeln begrenzten Raumes zu durchfahren (das Verbot gilt nicht für kleine Fahrzeuge im Sinne des § 10):
+
+zwei quadratische, auf der Spitze stehende rot-weiße Tafeln.
+
+... (Abb.)
+
+A.15 Ende einer Gebots- oder Verbotsstrecke in einer Richtung
+
+rechteckige blaue Tafel mit weißem Diagonalstreifen von links oben nach rechts unten.
+
+... (Abb.)
+
+A.16 Aufforderung zum Anhalten
+
+Gebot zum Anhalten durch Fahrzeuge des öffentlichen Dienstes:
+
+der als Lichtzeichen gegebene Buchstabe "L" oder
+
+... (Abb.)
+
+die Flagge "L" des Internationalen Signalbuches.
+
+... (Abb.)
+
+A.17 Gesperrte Wasserflächen
+
+a) Fahrverbot für Maschinenfahrzeuge, Wassermotorräder und Surffahrzeuge
+
+Verbot für Maschinenfahrzeuge, Wassermotorräder und Surffahrzeuge die wegen Badebetriebs gesperrten Wasserflächen zu befahren.
+
+Farbe: bei Tonne
+
+weiß mit einem - von oben gesehen - rechtwinkligen gelben Kreuz
+
+... (Abb.) (Fundstelle: BGBl. I 1998, 2925)
+
+bei Stange
+
+weiß mit einem breiten gelben Band
+
+... (Abb.)
+
+Form: Faßtonne, Kugeltonne oder Stange
+
+Toppzeichen: Für Maschinenfahrzeuge und Wassermotorräder geöffnete Durchfahrtsschneisen können durch zusätzliche weiße Flaggen als Toppzeichen gekennzeichnet werden.
+
+... (Abb.)
+
+b) Sperrgebiete
+
+Verbot, die gesperrte Wasserfläche zu befahren - mit Ausnahme der berechtigten Fahrzeuge.
+
+Farbe: bei Faßtonne und Leuchttonne
+
+gelb mit einem - von oben gesehen - rechtwinkligen roten Kreuz
+
+... (Abb.)
+
+bei Spierentonne und Stange
+
+gelb mit einem roten Band
+
+... (Abb.)
+
+Form: Faßtonne, Leuchttonne, Spierentonne oder Stange
+
+Beschriftung: Nur auf Faßtonne und Leuchttonne mit schwarzen Buchstaben "Sperrgebiet" oder "Sperr-G."
+
+Toppzeichen (wenn vorhanden):
+
+gelbes liegendes Kreuz. Spierentonnen und Stangen sind immer mit Toppzeichen versehen.
+
+... (Abb.)
+
+Feuer (wenn vorhanden):
+
+... (Abb.)
+
+Farbe: gelb
+
+Kennung: Fl/Blz., Oc(2)/Ubr.(2) oder Oc(3)/Ubr.(3).
+
+... (Abb.)
+
+A.18 Sperrung der gesamten Seeschiffahrtsstraße oder einer Teilstrecke
+
+Gebot, wegen Sperrung der Seeschiffahrtsstraße oder einer Teilstrecke vor dem Sichtzeichen anzuhalten:
+
+a) Dauernde Sperrung
+
+drei Körperzeichen übereinander, oben ein schwarzer Ball, in der Mitte ein schwarzer Kegel - Spitze unten -, unten ein schwarzer Kegel - Spitze oben - oder
+
+... (Abb.) (Fundstelle: BGBl. I 1998, 2926)
+
+drei feste Lichter übereinander, das obere rot, das mittlere grün, das untere weiß.
+
+... (Abb.)
+
+Bei Sperrung einer Teilstrecke der Seeschiffahrtsstraße eine rechteckige rote Tafel mit waagerechtem weißen Streifen.
+
+... (Abb.)
+
+b) Vorübergehende Sperrung
+
+Beginn: Schwenken eines roten Lichtes oder einer roten Flagge.
+
+... (Abb.)
+
+Ende: Schwenken eines grünen Lichtes oder einer grünen Flagge.
+
+... (Abb.)
+
+A.19 Durchfahren beweglicher Brücken und Sperrwerke sowie Einfahren in Schleusen und Ausfahren sowie der Zufahrten zu ihnen
+
+(Nord-Ostsee-Kanal siehe Zeichen A.21)
+
+a) Durchfahren/Einfahren verboten
+
+(Brücke/Sperrwerk/Schleuse geschlossen)
+
+ohne Einschränkungen:
+
+zwei feste rote Lichter nebeneinander;
+
+... (Abb.) (Fundstelle: BGBl. I 1998, 2927)
+
+die Freigabe wird vorbereitet:
+
+(Die Herrenbrücke über die Trave darf von Fahrzeugen durchfahren werden, für die die Durchfahrthöhe mit Sicherheit ausreicht.)
+
+ein festes rotes Licht;
+
+... (Abb.)
+
+die Anlage (Brücke/Sperrwerk/Schleuse) kann unter Beachtung der Vorfahrt des Gegenverkehrs nach § 25 Abs. 5 von Fahrzeugen durchfahren werden, für die die Durchfahrthöhe mit Sicherheit ausreicht:
+
+zusätzlich ein festes weißes Licht über dem linken roten Licht;
+
+... (Abb.)
+
+die Hubbrücke steht in der ersten Hubstufe und kann von Fahrzeugen durchfahren werden, für die die Durchfahrthöhe mit Sicherheit ausreicht:
+
+zusätzlich zwei feste weiße Lichter über den roten Lichtern.
+
+... (Abb.)
+
+b) Durchfahren/Einfahren
+
+(Brücke/Sperrwerk/Schleuse geöffnet. Hubbrücken dürfen jedoch nur von Fahrzeugen durchfahren werden, für die die Durchfahrthöhe der letzten Hubstufe mit Sicherheit ausreicht.)
+
+Gegenverkehr gesperrt:
+
+zwei feste grüne Lichter nebeneinander;
+
+... (Abb.)
+
+Gegenverkehr, Vorfahrt nach § 25 Abs. 5 beachten:
+
+zusätzlich ein festes weißes Licht über dem linken grünen Licht.
+
+... (Abb.)
+
+c) Ausfahren aus Schleusen
+
+Ausfahren verboten:
+
+ein festes rotes Licht;
+
+... (Abb.)
+
+Ausfahren:
+
+ein festes grünes Licht.
+
+... (Abb.)
+
+d) Die Anlage ist für die Schiffahrt gesperrt:
+
+zwei feste rote Lichter übereinander.
+
+... (Abb.)
+
+A.20 Einfahren in die Zufahrten zum Nord-Ostsee-Kanal
+
+Nachstehende Regeln gelten nicht für Fahrzeuge der Strom- und Schiffahrtspolizei, Lotsenversetzfahrzeuge und zugelassene Schlepper im Sinne des § 45 Satz 2 Nr. 4
+
+a) Einfahren verboten
+
+ohne Einschränkungen:
+
+ein unterbrochenes rotes Licht;
+
+... (Abb.) (Fundstelle: BGBl. I 1998, 2928)
+
+die Freigabe wird vorbereitet:
+
+ein unterbrochenes weißes Licht über einem unterbrochenen roten Licht.... (Abb.)
+
+b) Einfahren
+
+für Fahrzeuge mit Seelotsen:
+
+ein unterbrochenes grünes Licht; ... (Abb.)
+
+für Freifahrer:
+
+ein unterbrochenes weißes Licht über einem unterbrochenen grünen Licht; ... (Abb.)
+
+für Sportfahrzeuge:
+
+ein unterbrochenes weißes Licht.... (Abb.)
+
+A.21 Einfahren in die Schleusenvorhäfen und in die Schleusen des Nord-Ostsee-Kanals in Brunsbüttel und Kiel-Holtenau
+
+Nachstehende Regeln gelten nicht für Fahrzeuge der Strom- und Schiffahrtspolizei, Lotsenversetzfahrzeuge und zugelassene Schlepper im Sinne des § 45 Satz 2 Nr. 4 für den Verkehr in den Vorhäfen. Die Lichter werden auf der Seite des Signalmastes gezeigt, auf der die Schleusenkammer liegt, für die die Einfahrt geregelt wird.
+
+a) Einfahren verboten
+
+ohne Einschränkungen:
+
+ein unterbrochenes rotes Licht; ... (Abb.)
+
+die Freigabe wird vorbereitet:
+
+ein unterbrochenes weißes Licht über einem unterbrochenen roten Licht.... (Abb.)
+
+b) Einfahren für Fahrzeuge mit Seelotsen
+
+an der Mittelmauer festmachen:
+
+ein unterbrochenes grünes Licht; ... (Abb.)
+
+an der Seitenmauer festmachen:
+
+ein unterbrochenes weißes Licht neben einem unterbrochenen grünen Licht.... (Abb.)
+
+(Das weiße Licht wird auf der Seite gezeigt, auf der die Seitenmauer liegt).
+
+c) Einfahren für Freifahrer
+
+an der Mittelmauer festmachen:
+
+ein unterbrochenes weißes Licht über einem unterbrochenen grünen Licht:
+
+grünen Licht: ... (Abb.) (Fundstelle: BGBl. I 1998, 2929)
+
+an der Seitenmauer festmachen:
+
+je ein unterbrochenes weißes Licht neben und über einem unterbrochenen grünen Licht.... (Abb.)
+
+(Das weiße Licht neben dem grünen Licht wird auf der Seite gezeigt, auf der die Seitenmauer liegt.)
+
+d) Einfahren für Sportfahrzeuge:
+
+ein unterbrochenes weißes Licht.... (Abb.)
+
+A.22 Durchfahren der Weichengebiete des Nord-Ostsee-Kanals
+
+a) Einfahren in das Weichengebiet
+
+(Die Lichter werden am Weicheneinfahrtsignalmast gezeigt.)
+
+Einfahren verboten:
+
+ein rotes Funkellicht.... (Abb.)
+
+Einfahren:
+
+mit freier Durchfahrt kann gerechnet werden:
+
+ein unterbrochenes grünes Licht; ... (Abb.)
+
+mit Durchfahrtverbot für eine oder mehrere Verkehrsgruppen muß gerechnet werden:
+
+ein unterbrochenes weißes Licht.... (Abb.)
+
+b) Ausfahren aus den Weichengebieten
+
+(Die Lichter werden an den Weichenausfahrtsignalmasten gezeigt; die Lichter für Fahrzeuge der Verkehrsgruppen 1 und 2 unter 15 km/h und die Lichter für die Freigabe einer oder mehrerer Verkehrsgruppen werden allein oder zusätzlich seitlich neben den übrigen Lichtern gezeigt.)
+
+Ausfahren verboten,
+
+Weichengebietsgrenze darf nicht überfahren werden:
+
+für Fahrzeuge der Verkehrsgruppen 1 und 2 unter 15 km/h:
+
+zwei weiße Gleichtaktlichter übereinander; ... (Abb.)
+
+für Fahrzeuge der Verkehrsgruppen 2 und höher:
+
+drei unterbrochene Lichter übereinander, das obere und das untere rot, das mittlere weiß; ... (Abb.)
+
+für Fahrzeuge der Verkehrsgruppen 3 und höher:
+
+ein unterbrochenes rotes Licht; ... (Abb.)
+
+für Fahrzeuge der Verkehrsgruppen 4 und höher:
+
+zwei unterbrochene rote Lichter übereinander; ... (Abb.)
+
+... (Abb.) (Fundstelle: BGBl. I 1998, 2930)
+
+für Fahrzeuge der Verkehrsgruppen 5 und höher:
+
+drei unterbrochene Lichter übereinander, die beiden oberen rot, das untere weiß; ... (Abb.)
+
+für Schleppverbände:
+
+ein unterbrochenes rotes Licht über einem unterbrochenen weißen Licht; ... (Abb.)
+
+für alle Fahrzeuge:
+
+drei unterbrochene rote Lichter übereinander; ... (Abb.)
+
+die Freigabe wird für eine oder mehrere Verkehrsgruppen in Kürze erfolgen:
+
+ein weißes Gleichtaktlicht.... (Abb.)
+
+Ausfahren, für alle Fahrzeuge:
+
+ein unterbrochenes grünes Licht.... (Abb.)
+
+A.23 Verkehr beim Ölhafen Brunsbüttel
+
+a) Ausfahren aus dem Wendebecken vor dem Ölhafen in den Nord-Ostsee-Kanal
+
+Ausfahren verboten:
+
+für alle Fahrzeuge:
+
+zwei feste rote Lichter nebeneinander; ... (Abb.)
+
+Fahrzeuge ohne Schlepperhilfe dürfen unter Beachtung der Vorfahrt des Verkehrs auf dem Nord-Ostsee-Kanal ausfahren:
+
+zwei feste rote Lichter nebeneinander und ein festes weißes Licht über dem linken roten Licht.... (Abb.)
+
+Ausfahren:
+
+zwei feste grüne Lichter nebeneinander.... (Abb.)
+
+b) Verkehr auf dem Nord-Ostsee-Kanal beim Wendebecken
+
+Weiterfahren verboten:
+
+zwei feste rote Lichter nebeneinander.... (Abb.) (Fundstelle: BGBl. I 1998, 2931)
+
+Weiterfahren
+
+ohne Einschränkungen:
+
+zwei feste grüne Lichter nebeneinander; ... (Abb.)
+
+mit Verkehr aus dem Wendebecken ist zu rechnen:
+
+zwei feste grüne Lichter nebeneinander und ein festes weißes Licht über dem linken grünen Licht.... (Abb.)
+
+A.24 Ein- und Ausfahren Gieselaukanal und Toter Travearm
+
+(Altarm der Teerhofinsel)
+
+a) Ein- und Ausfahren verboten:
+
+ein festes rotes Licht.... (Abb.)
+
+b) Ein- und Ausfahren gestattet:
+
+kein besonderes Sichtzeichen.
+
+A.25 Einfahren in die Husumer Au
+
+Einfahren verboten:
+
+ein festes rotes Licht.... (Abb.)
+
+A.25 Einfahren in die Husumer Au
+
+Einfahren verboten:
+
+ein festes rotes Licht.... (Abb.)
+
+A.26 Einfahren in die Zufahrten zum Eidersperrwerk
+
+Einfahren verboten:
+
+ein rotes schnelles Funkellicht.... (Abb.)
+
+B. Warnzeichen und Hinweiszeichen
+
+B.1 Fährstelle
+
+a) für freifahrende Fähren
+
+eine rechteckige blaue Tafel mit weißem Symbol eines Fährschiffes;
+
+... (Abb.)
+
+b) für nicht freifahrende Fähren
+
+eine rechteckige blaue Tafel mit weißem Symbol eines Fährschiffes über einem waagerechten weißen Band.
+
+... (Abb.)
+
+B.2 Durchfahren von festen Brücken
+
+Öffnungen fester Brücken, deren Benutzung der Schiffahrt empfohlen wird:
+
+a) in beiden Richtungen befahrbar
+
+eine quadratische, auf der Spitze stehende gelbe Tafel;
+
+... (Abb.) (Fundstelle: BGBl. I 1998, 2932)
+
+b) in einer Richtung befahrbar (Gegenverkehr gesperrt)
+
+zwei quadratische, auf der Spitze stehende gelbe Tafeln nebeneinander.
+
+... (Abb.)
+
+B.3 Fernsprechstelle
+
+quadratische blaue Tafel mit weißem Symbol des Telefonhörers.
+
+... (Abb.)
+
+B.4 Grenzen eines Weichengebietes am Nord-Ostsee-Kanal
+
+(§ 2 Abs. 1 Nr. 18 Buchstabe c)
+
+quadratische weiße Tafel mit schwarzem Rand.
+
+(Der Westteil der Weiche Audorf-Rade wird im Norden durch die Tonne 2/Oberreider 1 begrenzt.)
+
+... (Abb.)
+
+B.5 Wasserski
+
+(§ 31 Abs. 1 Satz 1)
+
+Wasserflächen im Fahrwasser, auf denen Wasserskilaufen erlaubt ist:
+
+rechteckige blaue Tafel mit dem weißen Symbol eines Wasserskiläufers.
+
+... (Abb.)
+
+B.6 Außergewöhnliche Schiffahrtsbehinderung
+
+Bei Nacht:
+
+drei feste Lichter übereinander, die beiden oberen rot, das untere grün.
+
+... (Abb.) (Fundstelle: BGBl. I 1998, 2933)
+
+Am Tage:
+
+zwei schwarze Bälle übereinander und darunter ein schwarzer Kegel - Spitze unten.
+
+... (Abb.)
+
+B.7 Querströmung
+
+mit gefährlichen Querströmungen ist zu rechnen:
+
+zwei feste weiße senkrecht nebeneinander stehende Lichtbalken.
+
+... (Abb.)
+
+B.8 Wassermotorräder
+
+(§ 31 Abs. 1 Satz 1)
+
+Wasserflächen im Fahrwasser, auf denen das Fahren mit Wassermotorrädern erlaubt ist:
+
+rechteckige blaue Tafel mit dem weißen Symbol eines Wassermotorrades.
+
+... (Abb.)
+
+B.9 Segelsurfbretter
+
+(§ 31 Abs. 1 Satz 1)
+
+Wasserflächen im Fahrwasser, auf denen das Fahren mit Segelsurfbrettern erlaubt ist:
+
+rechteckige blaue Tafel mit dem weißen Symbol eines Segelsurfers.
+
+... (Abb.)
+
+B.10 Kennzeichnung der Zufahrt zu Fahrwassern und der Mitte von Schiffahrtswegen
+
+Kennzeichnung der Zufahrt zu Fahrwassern von See aus sowie der Mitte von Schiffahrtswegen, sofern sie nicht durch Feuerschiffe, Großtonnen, Baken, Molen usw. erkennbar sind:
+
+Farbe: rote und weiße senkrechte Streifen.
+
+Form: Kugeltonne, Leuchttonne, Spierentonne oder Stange (ggf. ohne Farbe).
+
+Beschriftung: fortlaufende Beschriftung und/oder Nummern, ggf. mit dem (auch abgekürzten) Namen des Fahrwassers.
+
+Toppzeichen (wenn vorhanden):
+
+roter Ball; Spierentonnen und Stangen sind immer mit Toppzeichen versehen.
+
+Feuer (wenn vorhanden):
+
+Farbe: weiß.
+
+Kennung: Iso/Glt. oder Oc/Ubr.
+
+... (Abb.) (Fundstelle: BGBl. I 1998, 2934)
+
+B.11 Bezeichnung der Fahrwasserseiten
+
+(Laterale Zeichen)
+
+a) Steuerbordseite des Fahrwassers:
+
+Farbe: grün.
+
+Form: Spitztonne, Leuchttonne oder Stange (ggf. ohne Farbe).
+
+Beschriftung (wenn vorhanden):
+
+fortlaufende ungerade Nummern - von See beginnend oder nach festgelegter Richtung - ggf. mit einem angehängten kleinen Buchstaben, ggf. in Verbindung mit dem (auch abgekürzten) Namen des Fahrwassers.
+
+... (Abb.)
+
+Toppzeichen (wenn vorhanden):
+
+grüner Kegel, Spitze oben, oder Besen abwärts; Stangen sind immer mit Toppzeichen versehen.
+
+Feuer (wenn vorhanden):
+
+Farbe: grün.
+
+Kennung: FL/Blz., Fl(2)/Blz.(2), Oc(2)/Ubr.(2), Oc(3)/Ubr.(3), Q/Fkl., IQ/Fkl. unt. oder Iso/Glt.
+
+... (Abb.)
+
+b) Backbordseite des Fahrwassers
+
+Farbe: rot.
+
+Form: Stumpftonne, Leuchttonne, Spierentonne, Stange (ggf. ohne Farbe) oder Pricke (ohne Farbe).
+
+Beschriftung (wenn vorhanden):
+
+fortlaufende gerade Nummern - von See beginnend oder nach festgelegter Richtung -, ggf. mit einem angehängten kleinen Buchstaben, ggf. in Verbindung mit dem (auch abgekürzten) Namen des Fahrwassers.
+
+... (Abb.) (Fundstelle: BGBl. I 1998, 2935)
+
+Toppzeichen (wenn vorhanden):
+
+roter Zylinder oder Besen aufwärts;
+
+Stangen sind immer mit Toppzeichen versehen.
+
+Feuer (wenn vorhanden):
+
+Farbe: rot.
+
+Kennung: Fl/Blz., Fl(2)/Blz.(2), Oc(2)/Ubr.(2), Oc(3)/Ubr.(3), Q/Fkl., IQ/Fkl. unt. oder Iso/Glt.
+
+... (Abb.)
+
+B.12 (aufgehoben)
+
+B.13 Bezeichnung von abzweigenden oder einmündenden Fahrwassern
+
+a) Steuerbordseite des durchgehenden Fahrwassers/Backbordseite des abzweigenden oder einmündenden Fahrwassers:
+
+Farbe: grün mit einem waagerechten roten Band.
+
+Form: Spitztonne, Leuchttonne oder Stange.
+
+Beschriftung (wenn vorhanden):
+
+Unter der fortlaufenden ungeraden Nummer der Lateralbezeichnung des durchgehenden Fahrwassers, durch waagerechten Strich getrennt, der Name - ggf. abgekürzt - und die erste Nummer des abzweigenden oder die letzte Nummer des einmündenden Fahrwassers.
+
+... (Abb.)
+
+Toppzeichen: grüner Kegel, Spitze oben oder Besen abwärts.
+
+Feuer (wenn vorhanden):
+
+Farbe: grün.
+
+Kennung: Fl(2+1)/Blz.(2+1).
+
+... (Abb.)
+
+b) Backbordseite des durchgehenden Fahrwassers/Steuerbordseite des abzweigenden oder einmündenden Fahrwassers:
+
+Farbe: rot mit einem waagerechten grünen Band.
+
+Form: Stumpftonne, Leuchttonne, Spierentonne oder Stange.
+
+Beschriftung (wenn vorhanden):
+
+Unter der fortlaufenden geraden Nummer der Lateralbezeichnung des durchgehenden Fahrwassers, durch waagerechten Strich getrennt, der Name - ggf. abgekürzt - und die erste Nummer des abzweigenden oder die letzte Nummer des einmündenden Fahrwassers.
+
+... (Abb.) (Fundstelle: BGBl. I 1998, 2936)
+
+Toppzeichen: roter Zylinder oder Besen aufwärts.
+
+Feuer (wenn vorhanden):
+
+Farbe: rot.
+
+Kennung: Fl(2+1)/Blz.(2+1).
+
+... (Abb.)
+
+Die Positionen Steuerbordseite des durchgehenden Fahrwassers/Steuerbordseite des abzweigenden oder einmündenden Fahrwassers und Backbordseite des durchgehenden Fahrwassers/Backbordseite des abzweigenden oder einmündenden Fahrwassers können mit lateralen Zeichen (Zeichen B.11) bezeichnet werden. Sie erhalten dann eine Beschriftung wie vorstehend beschrieben, sowie ein Toppzeichen.
+
+Außerdem können abzweigende oder einmündende Fahrwasser mit kardinalen Zeichen (Zeichen B.15) und der vorstehenden Beschriftung bezeichnet werden.
+
+... (Abb.)
+
+B.14 Reeden
+
+(§ 2 Abs. 1 Nr. 3)
+
+a) Kennzeichnung allgemeiner Reeden:
+
+Farbe: gelb.
+
+Form: Faßtonne oder Leuchttonne.
+
+Beschriftung: mit schwarzen Buchstaben ausgeschriebener oder abgekürzter Name der Reede und ggf. Nummer.
+
+Toppzeichen (wenn vorhanden):
+
+gelbes liegendes Kreuz.
+
+Feuer (wenn vorhanden):
+
+Farbe: gelb.
+
+Kennung: Fl./Blz., Oc(2)/Ubr.(2) oder Oc(3)/Ubr.(3).
+
+... (Abb.)
+
+Grenzt die Reede an die Steuerbord- oder Backbordseite eines Fahrwassers, so ist diese Seite der Reede mit der entsprechenden Fahrwasserseitenbezeichnung gekennzeichnet (Zeichen B.11), die unter einem waagerechten Strich zusätzlich den ausgeschriebenen oder abgekürzten Namen der Reede und ggf. eine Nummer anzeigt.
+
+... (Abb.)
+
+b) Kennzeichnung von Reeden für Fahrzeuge, die bestimmte gefährliche Güter befördern:
+
+Farbe: gelb.
+
+Form: Faßtonne.
+
+Beschriftung: großes schwarzes "P", ggf. mit Nummer.
+
+Toppzeichen (wenn vorhanden):
+
+gelbes liegendes Kreuz.
+
+... (Abb.) (Fundstelle: BGBl. I 1998, 2937)
+
+c) Kennzeichnung von Reeden für unter Quarantäne stehende Fahrzeuge:
+
+Farbe: gelb.
+
+Form: Faßtonne.
+
+Beschriftung: großes schwarzes "Q", ggf. mit Nummer.
+
+Toppzeichen (wenn vorhanden):
+
+gelbes liegendes Kreuz
+
+... (Abb.)
+
+B.15 Gefahrenstellen
+
+Allgemeine Gefahrenstellen (z.B. Untiefen, Wracks, Buhnen und sonstige Schiffahrtshindernisse).
+
+Eine allgemeine Gefahrenstelle ist in der Regel mit einem oder mehreren kardinalen Zeichen bezeichnet, die für die verschiedenen Quadranten den Bezug zur Lage der Gefahrenstelle angeben.
+
+... (Abb.)
+
+a) Nord-Kardinal-Zeichen:
+
+Farbe: schwarz über gelb.
+
+Form: Leuchttonne, Bakentonne, Spierentonne oder Stange.
+
+Beschriftung (wenn vorhanden):
+
+Angabe des Bezugs, ggf. abgekürzt, und/oder Kompaßrichtung.
+
+Toppzeichen: zwei schwarze Kegel übereinander, Spitzen oben.
+
+Feuer (wenn vorhanden):
+
+Farbe: weiß.
+
+Kennung: VQ/SFkl. oder Q/Fkl.
+
+... (Abb.)
+
+b) Ost-Kardinal-Zeichen:
+
+Farbe: schwarz mit einem breiten waagerechten gelben Band.
+
+Form: Leuchttonne, Bakentonne, Spierentonne oder Stange.
+
+Beschriftung (wenn vorhanden):
+
+Angabe des Bezuges, ggf. abgekürzt, und/oder Kompaßrichtung.
+
+Toppzeichen: zwei schwarze Kegel übereinander, Spitzen voneinander.
+
+Feuer (wenn vorhanden):
+
+Farbe: weiß.
+
+Kennung: VQ(3)/SFkl.(3) oder Q(3)/Fkl.(3).
+
+... (Abb.) (Fundstelle: BGBl. I 1998, 2938)
+
+c) Süd-Kardinal-Zeichen:
+
+Farbe: gelb über schwarz.
+
+Form: Leuchttonne, Bakentonne, Spierentonne oder Stange.
+
+Beschriftung (wenn vorhanden):
+
+Angabe des Bezuges, ggf. abgekürzt, und/oder Kompaßrichtung.
+
+Toppzeichen: zwei schwarze Kegel übereinander, Spitzen unten.
+
+Feuer (wenn vorhanden):
+
+Farbe: weiß.
+
+Kennung: VQ(6)+LFI/SFkl.(6)+Blk. oder VQ(6)+LFl/Fkl.(6)+Blk.
+
+... (Abb.)
+
+d) West-Kardinal-Zeichen:
+
+Farbe: gelb mit einem breiten waagerechten schwarzen Band.
+
+Form: Leuchttonne, Bakentonne, Spierentonne oder Stange.
+
+Beschriftung (wenn vorhanden):
+
+Angabe des Bezuges, ggf. abgekürzt, und/oder Kompaßrichtung.
+
+Toppzeichen: zwei schwarze Kegel übereinander, Spitzen zueinander.
+
+Feuer (wenn vorhanden):
+
+Farbe: weiß.
+
+Kennung: VQ(9)/SFkl.(9) oder Q(9)/Fkl.(9).
+
+... (Abb.)
+
+e) Einzelgefahrenstelle
+
+Die Gefahrenstelle kann an allen Seiten passiert werden.
+
+Farbe: schwarz mit einem breiten waagerechten roten Band.
+
+Form: Leuchttonne, Bakentonne, Spierentonne oder Stange.
+
+Beschriftung (wenn vorhanden):
+
+Name der Gefahrenstelle.
+
+Toppzeichen: zwei schwarze Bälle übereinander.
+
+Feuer (wenn vorhanden):
+
+Farbe: weiß.
+
+Kennung: Fl(2)/Blz.(2).
+
+... (Abb.)
+
+f) Neue Gefahrenstellen
+
+Bezeichnung wie allgemeine Gefahrenstellen oder Einzelgefahrenstellen, jedoch wegen besonderer Umstände mindestens ein Sichtzeichen doppelt und ggf. mit einer Radarantwortbake mit der Kennung "D" versehen.
+
+B.16 Kennzeichnung besonderer Gebiete und Stellen
+
+Die Bedeutung ist den Seekarten oder anderen nautischen Veröffentlichungen zu entnehmen und ggf. auch aus der Beschriftung des Zeichens zu erkennen.
+
+Farbe: gelb.
+
+Form: beliebig, vorzugsweise Faßtonne, Leuchttonne, Spierentonne oder Stange.
+
+Beschriftung (wenn vorhanden):
+
+jeweilige Bedeutung in schwarzen Buchstaben.
+
+Toppzeichen (wenn vorhanden):
+
+gelbes liegendes Kreuz.
+
+Feuer (wenn vorhanden):
+
+Farbe: gelb.
+
+Kennung: Fl/Blz., Oc(2)/Ubr.(2) oder Oc(3)/Ubr.(3), bei dem Beispiel g) nur Fl(5)/Blz.(5).
+
+... (Abb.)
+
+Beispiele für Beschriftung:
+
+a) Warngebiet
+
+Grenze eines Gebietes, vor dessen Befahren, z.B. wegen militärischer Übungen oder wegen Forschungs- und Vermessungsarbeiten, hydrographischer Untersuchungen und ähnliche Arbeiten, gewarnt wird.
+
+Beschriftung: "Warngebiet" oder "Warn.-G".
+
+Wenn das Warngebiet durch das Zeigen auf Grund besonderer Rechtsvorschriften eingeführter Sichtzeichen vorübergehend zum Sperrgebiet werden kann, tragen die Faßtonnen, Leuchttonnen, Spierentonnen oder Stangen ein
+
+Toppzeichen: gelbes liegendes Kreuz.
+
+b) Warnstelle
+
+Stelle (z.B. für militärische Zwecke und für Forschungs- und Vermessungsarbeiten, hydrographische und ozeanographische Untersuchungen und ähnliche Arbeiten sowie die dazugehörigen Geräte), vor deren Annäherung oder Überfahren gewarnt wird.
+
+Beschriftung: "Warnstelle" oder "Warn-St.".
+
+c) Fischereigründe
+
+Begrenzung von Fischereigründen, Schongebieten und Muschelkulturen sowie ggf. der Zufahrten zu ihnen.
+
+Beschriftung: "Fischerei" oder "Fisch".
+
+Toppzeichen: gelber Körper in Form eines Fisches.
+
+d) Baggerschüttstelle
+
+Begrenzung eines Gebietes, in dem Baggergut verklappt wird.
+
+Beschriftung: "Schüttstelle" oder "Schütt-St.".
+
+e) Kabel und Rohrleitungen
+
+Kennzeichnung von Trassen, Kabeln und Rohrleitungen.
+
+Beschriftung: "Kabel", "K", "Pipeline" oder "Pipe".
+
+f) Gemessene Meile
+
+Zeichen, die eine gemessene Meile bezeichnen;
+
+Beschriftung: "Meile".
+
+g) Ozeanographische Meßstationen (ODAS)
+
+Kennzeichnung schwimmender Einrichtungen, mit denen ozeanographische Daten gemessen werden;
+
+Beschriftung: "ODAS".
+
+Kennzeichnung: Fl(5)/Blz.(5).
+
+B.17 Festmachetonne
+
+Tonne, an der festgemacht werden darf.
+
+Farbe: gelb.
+
+Form: Faßtonne, Zylindertonne oder Tonne in beliebiger Form.
+
+Beschriftung: mit schwarzen Buchstaben "Festmachen" oder "Festm.".
+
+... (Abb.) (Fundstelle: BGBl. I 1998, 2940)
+
 Abschnitt II - Schallsignale
+
+C.1 Anhalten
+
+von einem Fahrzeug des öffentlichen Dienstes:
+
+ein kurzer Ton, ein langer Ton, zwei kurze Töne.... (Abb.) (Fundstelle: BGBl. I 1998, 2941)
+
+C.2 Durchfahren/Einfahren verboten
+
+(Brücke, Sperrwerk, Schleuse kann vorübergehend nicht geöffnet werden)
+
+vier kurze Töne.... (Abb.)
+
+C.3 Durchfahren/Einfahren
+
+(Brücke/Sperrwerk/Schleuse geöffnet, Hubbrücken dürfen jedoch nur von Fahrzeugen durchfahren werden, für die die Durchfahrtshöhe der letzten Hubstufe mit Sicherheit ausreicht.)
+
+a) für seewärts fahrende Fahrzeuge
+
+zwei lange Töne, ein kurzer Ton, ein langer Ton.... (Abb.)
+
+b) für binnenwärts fahrende Fahrzeuge
+
+zwei lange Töne, zwei kurze Töne, ein langer Ton.... (Abb.)
+
+C.4 Sperrung der Seeschiffahrtsstraße
+
+zwei Gruppen von drei langen Tönen.... (Abb.)
+
+C.5 Einfahren in die Zufahrten und Schleusen des Nord-Ostsee-Kanals von See
+
+a) Brunsbüttel (Neue Schleuse):
+
+ein nach jeweils 7 Sekunden wiederkehrender Ton von 3 Sekunden Dauer.... (Abb.)
+
+b) Kiel-Holtenau (Neue Schleuse)
+
+in die rechte Schleusenkammer:
+
+ein nach jeweils 7 Sekunden wiederkehrender Ton von 3 Sekunden Dauer.... (Abb.)
+
+in die linke Schleusenkammer:
+
+eine nach jeweils 5 Sekunden wiederkehrende Gruppe von zwei Tönen von je zwei Sekunden Dauer mit einer Unterbrechung von 1 Sekunde.... (Abb.)
+
+C.6 Einfahren in die Schleusen des Nord-Ostsee-Kanals vom Kanal aus
+
+a) Brunsbüttel (Neue Schleuse)
+
+in die rechte Schleusenkammer:
+
+dauernde Einzelschläge der Glocke.... (Abb.)
+
+in die linke Schleusenkammer:
+
+Doppelschläge der Glocke in Zwischenräumen von 4 Sekunden.... (Abb.)
+
+b) Kiel-Holtenau (Neue Schleuse)
+
+in die rechte Schleusenkammer:
+
+Einzelschläge der Glocke alle 3 Sekunden.... (Abb.)
+
+in die linke Schleusenkammer:
+
+Doppelschläge der Glocke alle 3 Sekunden.... (Abb.)
 
 ### Anlage II — Sichtzeichen und Schallsignale der Fahrzeuge
 
-II.1 Sichtzeichen
+Fundstelle des Originaltextes: BGBl. I 1998, 3252 - 3262; bzgl. der einzelnen Änderungen vgl. Fußnote
+
+II.1 Sichtzeichen II.2 Schallsignale Erläuterung zur Anlage II
+
+1. Allgemeines
+
+Gemäß § 6 Abs. 1 haben Fahrzeuge zusätzlich zu den in den Kollisionsverhütungsregeln vorgeschriebenen Sichtzeichen und Schallsignalen nur solche nach Maßgabe dieser Anlage zu führen, zu zeigen oder zu geben.
+
+2. Zu den Lichtern
+
+Die nach den Kollisionsverhütungsregeln vorgeschriebenen Lichter sind zusätzlich dargestellt.
+
+2.1 Kennzeichnung der Lichter
+
+Ist ein Funkellicht vorgeschrieben, so ist als Zeitmaß mindestens 120 Lichterscheinungen in der Minute einzuhalten.
+
+2.2 Darstellung der Lichter
+
+Rundumlicht in der angegebenen Farbe, ... (Abb.)
+
+festes Licht in der angegebenen Farbe, sichtbar über einen begrenzten Horizontbogen, ... (Abb.)
+
+festes Licht in der angegebenen Farbe, sichtbar über einen begrenzten Horizontbogen, vom Beobachter abgekehrte Richtung, ... (Abb.)
+
+Funkellicht in der angegebenen Farbe, sichtbar über den ganzen Horizont, ... (Abb.)
+
+Gleichtaktlicht in der angegebenen Farbe, sichtbar über den ganzen Horizont, ... (Abb.)
+
+auf und nieder bewegtes Licht in der angegebenen Farbe, sichtbar über den ganzen Horizont, ... (Abb.)
+
+Leuchtkugel mit Sternen in der angegebenen Farbe.... (Abb.)
+
+3. Zu den Schallsignalen
+
+Darstellung der Schallsignale
+
+1 langer Ton ... (Abb.)
+
+1 kurzer Ton ... (Abb.
+
+Glockenschlag ... (Abb.)
+
+rasches Läuten der Glocke.... (Abb.)
+
+II.1 Sichtzeichen der Fahrzeuge
+
+1. Fahrzeuge des öffentlichen Dienstes bei Erfüllung polizeilicher Aufgaben
+
+(§ 7)
+
+Fahrzeuge des öffentlichen Dienstes haben bei der Erfüllung polizeilicher Aufgaben, wenn dadurch die Sicherheit und Leichtigkeit des Verkehrs gefährdet wird, zu zeigen:
+
+ein dauerndes blaues Funkellicht.
+
+Gleiches gilt für Fahrzeuge der Deutschen Gesellschaft zur Rettung Schiffbrüchiger bei der Durchführung eines Rettungseinsatzes.
+
+... (Abb.)
+
+2. Zollfahrzeuge
+
+Bei Nacht:
+
+drei grüne Rundumlichter senkrecht übereinander.
+
+... (Abb.)
+
+Am Tage:
+
+eine viereckige grüne Flagge an beliebiger Stelle.
+
+3. Fahrzeuge der Bundeswehr und der Bundespolizei sowie Maschinenfahrzeuge, die Schießscheiben schleppen
+
+Fahrzeuge der Bundeswehr und der Bundespolizei sowie Maschinenfahrzeuge, die Schießscheiben schleppen, denen sich bei Nacht Fahrzeuge in Gefahr drohender Weise nähern und von denen ein ausreichender Abstand zu halten ist:
+
+Leuchtkugeln mit weißen Sternen.
+
+... (Abb.)
+
+4. (aufgehoben)
+
+5. Fähren
+
+(§ 2 Abs. 1 Nr. 12)
+
+5.1 Nicht freifahrende Fähren in Fahrt
+
+Bei Nacht:
+
+ein grünes Rundumlicht über einem weißen Rundumlicht.
+
+... (Abb.)
+
+5.2 Freifahrende Fähren auf dem Nord-Ostsee-Kanal, der Trave und der Warnow in Fahrt
+
+Bei Nacht:
+
+je ein gelbes Gleichtaktlicht im Topp sowie vorn und hinten an jeder Seite (bei den Ecklichtern nur sichtbar im fahrzeugabgewandten Sichtwinkel).
+
+... (Abb.)
+
+6. Fahrzeuge und Schub- und Schleppverbände, die bestimmte gefährliche Güter befördern (§ 2 Abs. 1 Nr. 16) und leere Fahrzeuge im Sinne des § 30 Abs. 1 Nr. 3 sowie auf dem Nord-Ostsee-Kanal die bekannt gemachten besonders gefährlichen Fahrzeuge, Schub- und Schleppverbände
+
+Bei Nacht:
+
+ein rotes Rundumlicht.
+
+... (Abb.)
+
+Am Tage:
+
+die Flagge "B" des Internationalen Signalbuches.
+
+Auf dem Nord-Ostsee-Kanal müssen diese Sichtzeichen an der Backbord-Rah oder an anderer geeigneter, von vorn gut sichtbarer Stelle der Backbordseite geführt werden.
+
+Diese Sichtzeichen sind auch zu führen, wenn die Fahrzeuge ankern oder festgemacht haben.
+
+Von dieser Regelung sind Kriegsfahrzeuge ausgenommen.
+
+... (Abb.)
+
+7. (aufgehoben)
+
+8. (aufgehoben)
+
+9 Schwimmendes Zubehör, das von Fahrzeugen, die baggern oder Unterwasserarbeiten ausführen, bei ihrem Einsatz verwendet wird
+
+Bei Nacht:
+
+ein weißes Rundumlicht.
+
+... (Abb.)
+
+Am Tage:
+
+eine viereckige rote Tafel.
+
+... (Abb.)
+
+10. Manövrierbehinderte Fahrzeuge, die im Fahrwasser baggern oder Unterwasserarbeiten ausführen
+
+Manövrierbehinderte Fahrzeuge, die im Fahrwasser baggern oder Unterwasserarbeiten ausführen, haben, wenn an keiner Seite eine Behinderung besteht, zusätzlich zu der Bezeichnung nach Regel 27 Buchstabe b der Kollisionsverhütungsregeln an jeder Seite zu führen:
+
+Bei Nacht:
+
+zwei grüne Rundumlichter senkrecht übereinander.
+
+... (Abb.)
+
+Am Tage:
+
+zwei Rhomben senkrecht übereinander.
+
+... (Abb.)
+
+11. Festgemachte Fahrzeuge, schwimmende Anlagen (§ 2 Abs. 1 Nr. 5) und außergewöhnliche Schwimmkörper (§ 2 Abs. 1 Nr. 6)
+
+11.1 Bei einer Fahrzeuglänge von weniger als 50 m
+
+Bei Nacht:
+
+ein weißes Rundumlicht mittschiffs an der Fahrwasserseite oder an dem am weitesten zum Fahrwasser reichenden Ende, möglichst in Deckshöhe.
+
+... (Abb.)
+
+11.2 Bei einer Fahrzeuglänge von 50 m und mehr
+
+Bei Nacht:
+
+je ein weißes Rundumlicht vorn und hinten an der Fahrwasserseite, möglichst in Deckshöhe.
+
+... (Abb.)
+
+11.3 Ausnahmen und Sonderregelungen
+
+Festgemachte Fahrzeuge brauchen, ausgenommen auf dem Nord-Ostsee-Kanal, keine Sichtzeichen zu führen, wenn die Umrisse des Fahrzeugs durch andere Lichtquellen ausreichend und dauernd erkennbar sind oder das Fahrzeug im Bereich einer Liegestelle liegt, deren Umrisse ausreichend und dauernd erkennbar sind.
+
+Dies gilt auch für schwimmende Anlagen und außergewöhnliche Schwimmkörper. Auf dem Nord-Ostsee-Kanal brauchen Sportfahrzeuge an den dafür bestimmten Liegestellen keine Lichter zu führen.
+
+Sind zwei oder mehrere Fahrzeuge nebeneinander festgemacht, so braucht nur das dem Fahrwasser am nächsten liegende Fahrzeug das Sichtzeichen zu führen. Dies gilt auch für außergewöhnliche Schwimmkörper.
+
+Fahrzeuge auf dem Nord-Ostsee-Kanal, die in den Weichengebieten aus anderen als verkehrs- oder wetterbedingten Gründen liegen, haben das Sichtzeichen zu zeigen; bei einem Schleppverband hat jedes Fahrzeug die Sichtzeichen zu führen.
+
+11.4 Fahrzeuge, die an einer Festmachetonne B.17 der Anlage I liegen
+
+Diese Fahrzeuge haben das Sichtzeichen für Ankerlieger nach Regel 30 der Kollisionsverhütungsregeln zu führen.
+
+12. Fahrzeuge mit Seelotsen auf dem Nord-Ostsee-Kanal (§ 2 Abs. 1 Nr. 18a) vor dem Auslaufen aus der Schleuse zum Kanal
+
+Die Sichtzeichen sind vor dem Auslaufen aus der Schleuse zum Kanal zu setzen.
+
+12.1 Verkehrsgruppen 1 und 2
+
+Am Tage:
+
+die Flagge "H" des Internationalen Signalbuches.
+
+... (Abb.)
+
+12.2 Verkehrsgruppe 3
+
+keine besondere Kennzeichnung.
+
+12.3 Verkehrsgruppe 4
+
+Bei Nacht:
+
+ein grünes Rundumlicht.
+
+... (Abb.)
+
+Am Tage:
+
+ein schwarzer Zylinder.
+
+... (Abb.)
+
+12.4 Verkehrsgruppen 5 und 6
+
+Bei Nacht:
+
+zwei grüne Rundumlichter senkrecht übereinander.
+
+... (Abb.)
+
+Am Tage:
+
+ein schwarzer Zylinder, darunter ein schwarzer Ball.
+
+... (Abb.)
+
+Die Sichtzeichen der Verkehrsgruppen 4 bis 6 müssen an der Steuerbord-Rah oder an anderer geeigneter, von vorn gut sichtbarer Stelle der Steuerbordseite geführt werden.
+
+13. Freifahrer auf dem Nord-Ostsee-Kanal (§ 2 Abs. 1 Nr. 15) einschließlich des Einlaufens in die Schleusen
+
+Die Sichtanzeigen sind vor dem Einlaufen in die Schleusen zum Kanal zu setzen.
+
+13.1 Verkehrsgruppe 1
+
+Bei Nacht:
+
+ein gelbes Rundumlicht mindestens 1,50 m senkrecht unterhalb des vorderen Topplichtes.
+
+... (Abb.)
+
+Am Tage:
+
+die Flagge "N" des Internationalen Signalbuches.
+
+... (Abb.)
+
+13.2 Verkehrsgruppe 2
+
+Bei Nacht:
+
+ein gelbes Rundumlicht mindestens 1,50 m senkrecht unterhalb des vorderen Topplichtes.
+
+... (Abb.)
+
+Am Tage:
+
+die Flagge "N" und darunter den Zahlenwimpel "2" des Internationalen Signalbuches.
+
+... (Abb.)
+
+13.3 Verkehrsgruppe 3
+
+Bei Nacht:
+
+ein gelbes Rundumlicht mindestens 1,50 m senkrecht unterhalb des vorderen Topplichtes.
+
+... (Abb.)
+
+Am Tage:
+
+die Flagge "N" und darunter den Zahlenwimpel "3" des Internationalen Signalbuches.
+
+... (Abb.)
+
+13.4 Verkehrsgruppe 4
+
+Bei Nacht:
+
+ein gelbes Rundumlicht mindestens 1,50 m senkrecht unterhalb des vorderen Topplichtes, ein grünes Rundumlicht.
+
+... (Abb.)
+
+Am Tage:
+
+die Flagge "N" und darunter den Zahlenwimpel "4" des Internationalen Signalbuches, ein schwarzer Zylinder.
+
+... (Abb.)
+
+Die Sichtzeichen der Verkehrsgruppe 4 müssen an der Steuerbord-Rah oder an anderer geeigneter, von vorn gut sichtbarer Stelle der Steuerbordseite geführt werden.
+
+14. Am Ufer festgekommene Fahrzeuge auf dem Nord-Ostsee-Kanal an der Seite, an der vorbeigefahren werden darf
+
+Bei Nacht:
+
+ein weißes Rundumlicht an dem am weitesten ins Fahrwasser reichenden Fahrzeugteil.
+
+... (Abb.)
+
+15. Fahrzeuge, die einen Seelotsen anfordern
+
+15.1 Bei den Außenstationen der Seelotsenreviere für die Revierfahrten, auf der Reede vor Bremerhaven für die Fahrt nach der Außenstation des Lotsenfahrzeugs oder nach den stadtbremischen Häfen in Bremen oder auf der Reede vor Brunsbüttel für die Fahrt nach der Außenstation des Lotsenfahrzeugs oder nach Hamburg
+
+Am Tage:
+
+die Flagge "G" des Internationalen Signalbuches.
+
+... (Abb.)
+
+15.2 Bei der Station des Lotsenfahrzeugs in der Jade/Weser- Ansteuerung für die Fahrt nach Wilhelmshaven, auf der Reede vor Bremerhaven für die Fahrt nach einem niedersächsischen Hafen im Wesergebiet oder auf den Reeden vor Brunsbüttel und Kiel-Holtenau für die Fahrtstrecken des Nord-Ostsee-Kanals
+
+Am Tage:
+
+die Flagge "G" des Internationalen Signalbuches und der darunter gesetzte Wimpel 1.
+
+... (Abb.)
+
+16. Fahrzeuge, die einen Seelotsen absetzen wollen
+
+Am Tage:
+
+die halbgehißte Flagge "G" des Internationalen Signalbuches.
+
+... (Abb.)
 
 II.2 Schallsignale der Fahrzeuge
 
-### Anlage III — Darstellung des Geltungsbereichs der Schiffahrtsstraßen-Ordnung
+1. Achtungssignal
+
+Das Schallsignal ist in allen Fällen zu geben, in denen die Verkehrslage ein Achtungssignal erfordert, insbesondere
+
+beim Einlaufen in andere Fahrwasser und Häfen, beim Auslaufen aus ihnen sowie aus Schleusen und beim Verlassen von Liege- und Ankerplätzen und
+
+auf dem Nord-Ostsee-Kanal bei der Annäherung an schwimmende Geräte und an Stellen, die durch ein Sichtzeichen A.4 (Anlage I) gekennzeichnet sind, sowie beim Ablegen von der Bunkerstation Projensdorf, wenn das Fahrzeug westwärts fahren will.
+
+Ein Maschinenfahrzeug, das Schießscheiben schleppt, hat das Schallsignal zu geben, wenn sich bei Nacht ein Fahrzeug in Gefahr drohender Weise nähert.
+
+1.1 Auf allen Seeschiffahrtsstraßen mit Ausnahme auf dem Nord-Ostsee-Kanal:
+
+ein langer Ton.... (Abb.)
+
+1.2 Auf dem Nord-Ostsee-Kanal:
+
+1.2.1 Westwärts fahrende Fahrzeuge:
+
+ein langer Ton.... (Abb.)
+
+1.2.2 Ostwärts fahrende Fahrzeuge:
+
+zwei lange Töne.... (Abb.)
+
+2. Gefahr- und Warnsignal
+
+2.1 Allgemeines Gefahr- und Warnsignal
+
+Gefährdet ein Fahrzeug ein anderes Fahrzeug oder wird es durch dieses selbst gefährdet, hat es soweit möglich rechtzeitig das Schallsignal zu geben:
+
+ein langer Ton, vier kurze Töne, ... (Abb.)
+
+ein langer Ton, vier kurze Töne.... (Abb.)
+
+2.2 Bleib-weg-Signal
+
+Werden auf Fahrzeugen oder Schub- und Schleppverbänden bestimmte gefährliche Güter oder radioaktive Stoffe im Sinne von § 2 Abs. 1 Nr. 16 frei oder drohen freizuwerden oder besteht Explosionsgefahr, ist das folgende Schallsignal so lange zu geben, wie die Verkehrslage es erfordert:
+
+ein kurzer Ton, ein langer Ton; das Signal ist in jeder Minute mindestens 5mal hintereinander mit jeweils 2 Sekunden Zwischenpause zu geben; sofern entsprechende Einrichtungen an Bord sind, ist das Schallsignal gleichzeitig als Lichtsignal mit einem weißen Rundumlicht zu geben.
+
+... (Abb.)
+
+Im Bereich von Liege- und Umschlagsstellen ist das Signal auch von dem für den Betrieb der Umschlagsanlage Verantwortlichen zu geben.
+
+Für die Ausrüstung zum Geben der Schallsignale von Umschlaganlagen gilt Anlage III der Kollisionsverhütungsregeln sinngemäß.
+
+2.3 Warnsignal auf dem Nord-Ostsee-Kanal "ich vermindere meine Geschwindigkeit"
+
+Vermindert ein Fahrzeug seine Geschwindigkeit, während sich ein anderes Fahrzeug nähert, hat es rechtzeitig das Schallsignal zu geben:
+
+ein langer Ton, drei kurze Töne, ... (Abb.)
+
+ein langer Ton, drei kurze Töne.... (Abb.)
+
+2.4 Warnsignal auf dem Nord-Ostsee-Kanal "ich will anlegen"
+
+Will ein Fahrzeug in einem Hafen oder an einer Umschlagsstelle festmachen, während sich ein anderes Fahrzeug nähert, hat es rechtzeitig das Schallsignal zu geben:
+
+ein langer Ton, drei kurze Töne.... (Abb.)
+
+3. Schallsignale bei verminderter Sicht
+
+3.1 Auf dem Nord-Ostsee-Kanal haben in Fahrt befindliche Fahrzeuge mit Ausnahme der Fähren an Stellen, die durch Sichtzeichen B.1 (Anlage 1) gekennzeichnet sind, das Schallsignal zu geben:
+
+3.1.1 westwärts fahrende Fahrzeuge:
+
+ein langer Ton; ... (Abb.)
+
+3.1.2 ortswärts fahrende Fahrzeuge:
+
+zwei lange Töne. ... (Abb.)
+
+Im übrigen ist das Schallsignal bei Erfordernis zu geben.
+
+3.2 Bugsierte Maschinenfahrzeuge in Fahrt
+
+Abweichend von Regel 35 Buchstabe a und b der Kollisionsverhütungsregeln ist das Schallsignal mindestens alle 2 Minuten zu geben:
+
+ein langer Ton, ein kurzer Ton, zwei lange Töne.... (Abb.)
+
+Die bugsierenden Schlepper dürfen das Schallsignal nach Regel 35 Buchstabe c der Kollisionsverhütungsregeln nicht geben.
+
+3.3 Fähren während der ganzen Fahrt
+
+3.3.1 Nicht freifahrende Fähren:
+
+dauernde Einzelschläge der Glocke.... (Abb.)
+
+3.3.2 Freifahrende Fähren:
+
+ein kurzer Ton, zwei lange Töne.... (Abb.)
+
+4. (aufgehoben)
+
+5. Ausweichsignal
+
+(§ 24 Abs. 3)
+
+5.1 Hinweissignal "Ich will links ausweichen" sowie auf dem Nord-Ostsee-Kanal das Antwortsignal des Gegenkommers:
+
+ein langer Ton mit zwei Gruppen von zwei kurzen Tönen.... (Abb.)
+
+5.2 (aufgehoben)
+
+6. Anforderungssignal
+
+"Brücke/Sperrtor/Schleuse öffnen"
+
+6.1 Auf allen Seeschiffahrtsstraßen mit Ausnahme auf der Trave (bei Hubbrücken mit zwei Hubstufen "öffnen bis zur 1. Hubstufe"):
+
+zwei lange Töne.... (Abb.)
+
+6.2 Auf der Trave
+
+6.2.1 Seewärts fahrende Fahrzeuge:
+
+zwei lange Töne.... (Abb.)
+
+6.2.2 Binnenwärts fahrende Fahrzeuge:
+
+zwei Gruppen von zwei langen Tönen.... (Abb.)
+
+6.3 Bei Hubbrücken mit zwei Hubstufen "öffnen bis zur letzten Hubstufe":
+
+zwei lange Töne, ein kurzer Ton.... (Abb.)
+
+7. Schleppersignale
+
+7.1 Hinweissignal "Ich möchte einen Schlepper":
+
+ein kurzer Ton, ein langer Ton, ein kurzer Ton, ein langer Ton.... (Abb.)
+
+7.2 Manövriersignale beim Schleppen
+
+7.2.1 Hinweissignal "Bugschlepper Schleppleine nehmen, anschleppen (antauen) oder loswerfen":
+
+ein langer Ton, zwei kurze Töne, ein langer Ton.... (Abb.)
+
+7.2.2 Hinweissignal "Heckschlepper Schleppleine nehmen, anschleppen (antauen) oder loswerfen":
+
+ein langer Ton, zwei kurze Töne, zwei lange Töne.... (Abb.)
+
+7.2.3 Hinweissignal "Bugschlepper nach Steuerbord schleppen (austauen)":
+
+ein kurzer Ton.... (Abb.)
+
+7.2.4 Hinweissignal "Bugschlepper nach Backbord schleppen (austauen)":
+
+zwei kurze Töne.... (Abb.)
+
+7.2.5 Hinweissignal "Heckschlepper zurückschleppen (zurücktauen)":
+
+drei kurze Töne.... (Abb.)
+
+7.2.6 Hinweissignal "Heckschlepper nach Steuerbord schleppen (austauen)":
+
+drei kurze Töne und nach einer Pause ein weiterer kurzer Ton.... (Abb.)
+
+7.2.7 Hinweissignal "Heckschlepper nach Backbord schleppen (austauen)":
+
+drei kurze Töne und nach einer Pause zwei weitere kurze Töne.... (Abb.)
+
+7.2.8 Hinweissignal "Manöver verlangsamen oder einstellen":
+
+ein langer Ton.... (Abb.)
+
+7.2.9 Hinweissignal "Gefahr":
+
+fünf kurze Töne oder mehr.... (Abb.)
+
+8. (aufgehoben)
+
+### Anlage III — Darstellung des Geltungsbereichs der Schiffahrtsstraßen-Ordnung (zu § 1 Abs. 5)
+
+(Inhalt: nicht darstellbare kartographische Karte; Fundstelle: BGBl. I 1998, 3264)
 
 ### Anlage IV — Liste der berauschenden Mittel und Substanzen
 
+(Fundstelle: BGBl. 2024 I Nr. 286, S. 27)
+
+| Mittel | Substanz |
+| --- | --- |
+| Heroin | Morphin |
+| Morphin | Morphin |
+| Kokain | Benzoylecgonin |
+| Amfetamine | Amfetamin |
+| Designer Amfetamine | Methylendioxyamfetamin (MDA) |
+| Methylendioxyethylamfetamin (MDE) |  |
+| Methylendioxymetamfetamin (MDAE) |  |
+| Metamfetamin | Metamfetamin |
+
 Zum gesicherten Nachweis auf das Vorhandensein der in der Tabelle genannten Substanzen im Blut gelten die jeweils aktuellen Empfehlungen der Grenzwertkommission beim Bundesministerium für Digitales und Verkehr für den Bereich des Straßenverkehrs.
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel XI Sachgebiet D Abschnitt III
+### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel XI Sachgebiet D Abschnitt III (BGBl. II 1990, 889, 1108)
 
-8. Seeschiffahrtsstraßen-Ordnung in der Fassung der Bekanntmachung vom 15. April 1987 (BGBl. I S. 1266), geändert durch Verordnung vom 8. August 1989 (BGBl. I S. 1583), mit folgender Maßgabe: Sämtliche bisherigen Seegewässer der Deutschen Demokratischen Republik gelten bis zu einer anderweitigen Regelung als Seeschiffahrtsstraßen im Sinne dieser Verordnung.
+Bundesrecht tritt in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft: 1. - 7. ...
+
+8. Seeschiffahrtsstraßen-Ordnung in der Fassung der Bekanntmachung vom 15. April 1987 (BGBl. I S. 1266), geändert durch Verordnung vom 8. August 1989 (BGBl. I S. 1583),
+
+mit folgender Maßgabe:
+
+Sämtliche bisherigen Seegewässer der Deutschen Demokratischen Republik gelten bis zu einer anderweitigen Regelung als Seeschiffahrtsstraßen im Sinne dieser Verordnung.
+
+...

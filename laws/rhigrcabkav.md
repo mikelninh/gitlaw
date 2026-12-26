@@ -1,5 +1,4 @@
-# Verordnung zur Ausführung des deutsch-griechischen Abkommens über die
-gegenseitige Rechtshilfe in Angelegenheiten des bürgerlichen und Handels-Rechts
+# Verordnung zur Ausführung des deutsch-griechischen Abkommens über die gegenseitige Rechtshilfe in Angelegenheiten des bürgerlichen und Handels-Rechts
 
 **Abkürzung:** RHiGRCAbkAV
 **Ausfertigungsdatum:** 1939-05-31
@@ -58,3 +57,5 @@ Aus den für vollstreckbar erklärten Kostenentscheidungen findet die Zwangsvoll
 -
 
 ### Schlußformel
+
+Der Reichsminister der Justiz Der Reichsminister des Auswärtigen

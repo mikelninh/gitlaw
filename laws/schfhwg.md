@@ -2,7 +2,7 @@
 
 **Abkürzung:** SchfHwG
 **Ausfertigungsdatum:** 2008-11-26
-**Stand:** Zuletzt geändert durch Art. 1 G v. 3.4.2025 I Nr. 106
+**Stand:** Zuletzt geändert durch Art. 8 Abs. 5 G v. 23.7.2026 I Nr. 226
 
 ---
 
@@ -18,11 +18,23 @@
 
 2. die Schornsteinfegerarbeiten, die für kleine und mittlere Feuerungsanlagen durch Rechtsverordnung nach § 23 Absatz 1 des Bundes-Immissionsschutzgesetzes vorgeschrieben sind.
 
+Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, mit Zustimmung des Bundesrates zum Zweck der Erhaltung der Betriebs- und Brandsicherheit, des Umweltschutzes, der Energieeinsparung und des Klimaschutzes durch Rechtsverordnung zu bestimmen,
+
+1. welche Abgasanlagen, Feuerstätten, Rauchableitungen, Lüftungsanlagen oder sonstige Einrichtungen (Anlagen) in welchen Zeiträumen gereinigt oder überprüft werden müssen,
+
+2. welche Grenzwerte an Ab- und Verbrennungsgasen zum Erhalt der Betriebs- und Brandsicherheit von diesen Anlagen nicht überschritten werden dürfen,
+
+3. welche Verfahren bei der Reinigung und Überprüfung einzuhalten sind.
+
+Die Landesregierungen werden ermächtigt, über die vom Bundesministerium für Wirtschaft und Energie getroffenen Regelungen hinaus durch Rechtsverordnung weitere Anlagen zu bestimmen, die zu den in Satz 2 aufgeführten Zwecken gereinigt oder überprüft werden müssen, und in welchen Zeiträumen dies zu geschehen hat. Die Landesregierungen können diese Ermächtigung auf oberste Landesbehörden übertragen.
+
 (2) Jeder Eigentümer hat unverzüglich dem zuständigen bevollmächtigten Bezirksschornsteinfeger schriftlich oder elektronisch mitzuteilen:
 
 1. Änderungen an kehr- und überprüfungspflichtigen Anlagen, den Einbau neuer Anlagen und die Inbetriebnahme stillgelegter Anlagen sowie
 
 2. die dauerhafte Stilllegung einer kehr- und überprüfungspflichtigen Anlage.
+
+Im Fall des Übergangs des Eigentums an einem Grundstück oder einem Raum hat der neue Eigentümer dies unter Angabe seines Namens und seiner Anschrift unverzüglich nach dem Eigentumsübergang dem zuständigen bevollmächtigten Bezirksschornsteinfeger schriftlich oder elektronisch mitzuteilen.
 
 (3) Jeder Eigentümer oder Besitzer eines Grundstücks oder eines Raums ist verpflichtet, dem bevollmächtigten Bezirksschornsteinfeger und sonstigen Beauftragten der zuständigen Behörden für die Durchführung der in den §§ 14, 15 und 26 bezeichneten Tätigkeiten sowie von Tätigkeiten, die durch Landesrecht vorgesehen sind, Zutritt zu den Grundstücken und Räumen zu gestatten. Jeder Besitzer ist zusätzlich verpflichtet, dem mit Schornsteinfegerarbeiten Beauftragten für die Durchführung von in § 2 Absatz 1 Satz 1 bezeichneten Tätigkeiten Zutritt zu gestatten.
 
@@ -31,6 +43,8 @@
 1. den Zutritt zu dem Grundstück oder dem Gebäude entgegen Absatz 3 oder
 
 2. die Durchführung einer Tätigkeit, die auf Grund einer der in Absatz 3 bezeichneten Vorschriften durchzuführen ist,
+
+nicht gestattet, erlässt die zuständige Behörde unverzüglich eine Duldungsverfügung. § 25 Absatz 3 und 4 ist entsprechend anzuwenden.
 
 (5) Das Grundrecht der Unverletzlichkeit der Wohnung wird nach Maßgabe der Absätze 3 und 4 eingeschränkt.
 
@@ -41,6 +55,8 @@
 1. mit dem Schornsteinfegerhandwerk in die Handwerksrolle eingetragen sind oder
 
 2. die Anforderungen für eine grenzüberschreitende Erbringung von Dienstleistungen auf Grund einer Rechtsverordnung nach § 9 Absatz 1 der Handwerksordnung erfüllen.
+
+In einem Betrieb nach Satz 2 beschäftigte Personen dürfen auch ohne Begleitung durch den Betriebsleiter oder die Betriebsleiterin Schornsteinfegerarbeiten ausführen, wenn sie als Mindestqualifikation eine Gesellenprüfung im Schornsteinfegerhandwerk oder eine vergleichbare Qualifikation besitzen.
 
 (2) Die nach Absatz 1 Satz 2 und 3 berechtigten Personen sind verpflichtet,
 
@@ -61,6 +77,8 @@
 4. bei bevollmächtigten Bezirksschornsteinfegern Datum der Bestellung und Angabe des betreffenden Bezirks,
 
 5. Teiltätigkeiten des Schornsteinfegerhandwerks, die im Einzelnen in die Handwerksrolle eingetragen sind.
+
+Weitere Daten dürfen nicht eingetragen werden. Die Eintragung in das Register ist kostenlos. Auskünfte aus dem Register werden im Wege des automatisierten Abrufs über das Internet erteilt. Das Bundesamt für Wirtschaft und Ausfuhrkontrolle hat dem jeweiligen Stand der Technik entsprechende Maßnahmen zur Gewährleistung der Datensicherheit nach den Artikeln 24, 25 und 32 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2) in der jeweils geltenden Fassung zu treffen, die insbesondere die Richtigkeit und Echtheit der gespeicherten Daten gewährleisten.
 
 (2) Die Handwerkskammer oder Behörde übermittelt die in Absatz 1 genannten Daten unmittelbar an das Bundesamt für Wirtschaft und Ausfuhrkontrolle, sofern die betroffene Person dem nicht widersprochen hat. Änderungen der Daten sind dem Bundesamt für Wirtschaft und Ausfuhrkontrolle durch die Handwerkskammer oder Behörde unverzüglich mitzuteilen. Die Daten sind unverzüglich zu löschen, wenn
 
@@ -108,6 +126,8 @@ Die zuständige Behörde hat die Bestellung zum bevollmächtigten Bezirksschorns
 
 2. das Statusamt eines bevollmächtigten Bezirksschornsteinfegers ausschreiben.
 
+Im Falle der Ausschreibung des Statusamtes nach Satz 2 Nummer 2 weist die zuständige Behörde dem ausgewählten Bewerber einen Bezirk zu.
+
 ### § 9a — Bewerber und Bewerberinnen
 
 (1) Bewerber und Bewerberinnen, die in ihrer Person die handwerksrechtlichen Voraussetzungen zur selbstständigen Ausübung des Schornsteinfegerhandwerks erfüllen, können zum bevollmächtigten Bezirksschornsteinfeger bestellt werden.
@@ -126,13 +146,21 @@ Die zuständige Behörde hat die Bestellung zum bevollmächtigten Bezirksschorns
 
 6. die Zustimmungserklärung zur Einholung einer Auskunft aus dem Gewerbezentralregister oder deren Vorlage, sowie die Vorlage eines einfachen polizeilichen Führungszeugnisses,
 
-7. die Erklärung darüber, ob innerhalb der letzten zwölf Monate vor Veröffentlichung der Ausschreibung gegen den Bewerber oder die Bewerberin a)strafgerichtliche Verurteilungen ergangen sind,b)ein gerichtliches Strafverfahren anhängig geworden ist oderc)ein anhängiges Ermittlungs- oder Gewerbeuntersagungsverfahren bekannt geworden ist, strafgerichtliche Verurteilungen ergangen sind, ein gerichtliches Strafverfahren anhängig geworden ist oder ein anhängiges Ermittlungs- oder Gewerbeuntersagungsverfahren bekannt geworden ist,
+7. die Erklärung darüber, ob innerhalb der letzten zwölf Monate vor Veröffentlichung der Ausschreibung gegen den Bewerber oder die Bewerberin
+
+a) strafgerichtliche Verurteilungen ergangen sind,
+
+b) ein gerichtliches Strafverfahren anhängig geworden ist oder
+
+c) ein anhängiges Ermittlungs- oder Gewerbeuntersagungsverfahren bekannt geworden ist,
 
 8. die Angabe des Bewerbers oder der Bewerberin zur Rangfolge bevorzugter Bezirke,
 
 9. den Nachweis über die derzeitige Tätigkeit als bevollmächtigter Bezirksschornsteinfeger oder als Vertreter nach § 11b oder die Erklärung, dass kein solches Amt ausgeübt wird, und
 
 10. die Angabe, ob eine frühere Tätigkeit als bevollmächtigter Bezirksschornsteinfeger oder als Vertreter nach § 11b innerhalb der letzten sieben Jahre nach § 12 Absatz 1 aufgehoben wurde oder ob ein derartiges Aufhebungsverfahren anhängig war oder ist.
+
+In der Ausschreibung hat die zuständige Behörde anzugeben, welche in Satz 1 bezeichneten Unterlagen vorzulegen sind.
 
 (3) Die zuständige Behörde nimmt die Auswahl zwischen den Bewerbern und Bewerberinnen nach ihrer Eignung, Befähigung und fachlichen Leistung vor. Sie legt die Rangfolge der Bewerber und Bewerberinnen anhand dieser Kriterien fest.
 
@@ -194,6 +222,8 @@ Die Landesregierungen werden ermächtigt, durch Rechtsverordnung das Nähere üb
 
 3. der Arbeitsvertrag des Betriebsangehörigen.
 
+Die zuständige Behörde kann die Vorlage weiterer Unterlagen der vorgeschlagenen Person entsprechend § 9a Absatz 2 verlangen. § 9a Absatz 2 Satz 1 Nummer 7 ist dabei mit der Maßgabe entsprechend anzuwenden, dass für die Bestimmung des Erklärungszeitraums auf den Zeitpunkt der Antragstellung abzustellen ist.
+
 (3) Der betriebsangehörige Vertreter ist zu bestellen, wenn dieser persönlich und fachlich geeignet ist. Bei einem befristeten Arbeitsvertrag ist die Bestellung zum Ablauf des Arbeitsverhältnisses zu befristen. Soweit keine kürzere Frist bestimmt ist, endet die Bestellung spätestens mit dem Ende oder der Aufhebung der Bestellung des bevollmächtigten Bezirksschornsteinfegers. Bei Beendigung des Arbeitsvertrages vor Ablauf der Bestellungsfrist ist die Vertreterbestellung aufzuheben. Der bevollmächtigte Bezirksschornsteinfeger hat ein Ende des Arbeitsvertrages der Behörde unverzüglich anzuzeigen. Sofern der Betriebsangehörige über Arbeitsverträge mit mehreren bevollmächtigten Bezirksschornsteinfegern verfügt, kann entsprechend § 8 Absatz 1 die Bestellung als betriebsangehöriger Vertreter nur für einen erfolgen; maßgeblich ist der zuerst gestellte Antrag. Die Bestellung und eine etwaige Befristung sind öffentlich bekannt zu machen.
 
 (4) Bei einer Verhinderung des bevollmächtigten Bezirksschornsteinfegers ist § 11 anzuwenden. Der betriebsangehörige Vertreter wird im Namen und in Verantwortung des bevollmächtigten Bezirksschornsteinfegers tätig. Ein Fehlverhalten ist dem bevollmächtigten Bezirksschornsteinfeger im Sinne des § 21 Absatz 3 zuzurechnen. § 10 Absatz 1, § 12 Absatz 1 Satz 1 und 2, Absatz 2 und 3 und § 18 Absatz 1 sind entsprechend anzuwenden, wobei im Falle des § 12 Absatz 1 Satz 1 Nummer 1 sowohl der bevollmächtigte Bezirksschornsteinfeger als auch der Betriebsangehörige jeweils einzeln und unabhängig voneinander antragsberechtigt sind.
@@ -207,6 +237,8 @@ Die Landesregierungen werden ermächtigt, durch Rechtsverordnung das Nähere üb
 2. wenn Tatsachen nachweislich belegen, dass der bevollmächtigte Bezirksschornsteinfeger die erforderliche persönliche oder fachliche Zuverlässigkeit für die Ausübung des Amtes nicht besitzt,
 
 3. wenn Tatsachen nachweislich belegen, dass der bevollmächtigte Bezirksschornsteinfeger wegen eines körperlichen Gebrechens oder einer Schwäche seiner körperlichen oder geistigen Kräfte dauernd unfähig ist, seinen Beruf auszuüben.
+
+In einem Antrag nach Nummer 1 ist anzugeben, zu welchem Zeitpunkt die Bestellung aufgehoben werden soll. Dieser Zeitpunkt soll frühestens drei Monate nach der Antragstellung liegen. Wird kein Zeitpunkt angegeben, soll die Aufhebung der Bestellung zum Zeitpunkt drei Monate nach Antragstellung erfolgen. Die Behörde kann auf die Einhaltung der Frist verzichten.
 
 (2) Die zuständige Behörde kann zur Klärung des Vorliegens der Voraussetzungen des Absatzes 1 Satz 1 Nummer 3 den bevollmächtigten Bezirksschornsteinfeger auffordern, auf seine Kosten ein amtsärztliches Gutachten über seinen Gesundheitszustand vorzulegen, wenn nachweislich Anzeichen für ein körperliches Gebrechen oder eine Schwäche seiner körperlichen oder geistigen Kräfte vorliegen.
 
@@ -240,6 +272,8 @@ Die bevollmächtigten Bezirksschornsteinfeger kontrollieren die Einhaltung der P
 
 3. Arbeiten nach den landesrechtlichen Bauordnungen.
 
+Der bevollmächtigte Bezirksschornsteinfeger prüft die Betriebs- und Brandsicherheit der Anlagen (Feuerstättenschau). Eine Feuerstättenschau darf frühestens drei Jahre und soll spätestens fünf Jahre nach der letzten Feuerstättenschau durchgeführt werden.
+
 (2) Stellt der bevollmächtigte Bezirksschornsteinfeger bei der Feuerstättenschau fest, dass eine Anlage nicht betriebs- oder brandsicher ist, und ist Gefahr im Verzug, so trifft er die erforderlichen vorläufigen Sicherungsmaßnahmen. Als vorläufige Sicherungsmaßnahme ist auch die vorläufige Stilllegung einer Anlage zulässig. Der bevollmächtigte Bezirksschornsteinfeger unterrichtet die zuständige Behörde unverzüglich über die getroffenen Sicherungsmaßnahmen. Diese hat die vorläufigen Sicherungsmaßnahmen als Sicherungsmaßnahmen zu verfügen oder diese aufzuheben.
 
 (3) Der bevollmächtigte Bezirksschornsteinfeger hat dem Eigentümer die bei der Feuerstättenschau festgestellten Mängel schriftlich oder in elektronischer Form mitzuteilen. § 5 Absatz 1 Satz 2 und 3 ist entsprechend anzuwenden.
@@ -255,6 +289,8 @@ Die bevollmächtigten Bezirksschornsteinfeger kontrollieren die Einhaltung der P
 2. die Anzahl der Schornsteinfegerarbeiten im Kalenderjahr und
 
 3. den Fristbeginn und das Fristende für die Durchführung der jeweiligen Arbeiten.
+
+Der bevollmächtigte Bezirksschornsteinfeger bestimmt die Fristen nach pflichtgemäßem Ermessen insbesondere unter Berücksichtigung der Betriebs- und Brandsicherheit.
 
 (2) Der bevollmächtigte Bezirksschornsteinfeger weist den Eigentümer im Feuerstättenbescheid auf die Frist des § 4 Absatz 2 hin.
 
@@ -284,6 +320,8 @@ Die bevollmächtigten Bezirksschornsteinfeger haben die Befugnis zur Durchführu
 
 2. unmittelbar von der Anlage schädliche Umwelteinwirkungen ausgehen, die nach dem Stand der Technik vermeidbar sind, oder nach dem Stand der Technik unvermeidbare schädliche Umwelteinwirkungen nicht auf ein Mindestmaß beschränkt werden.
 
+Die Überprüfung ist der zuständigen Behörde unter Angabe der Gründe und des Ergebnisses unverzüglich anzuzeigen. § 14 Absatz 2 gilt entsprechend.
+
 > (+++ Teil 1 Kap. 3 u. 4 (§§ 13 bis 26): Zur Anwendung vgl. § 11 Abs. 4 Satz 2 +++)
 
 ### § 16 — Weitere Aufgaben
@@ -306,29 +344,49 @@ Die bevollmächtigten Bezirksschornsteinfeger haben die Befugnis zur Durchführu
 
 2. eine Gesellschaft verkauft, eingebaut oder anderen zur Nutzung überlassen hat, an welcher der bevollmächtigte Bezirksschornsteinfeger oder seine Angehörigen oder Angehörige seines Betriebs rechtlich oder wirtschaftlich beteiligt sind.
 
+Angehörige des bevollmächtigten Bezirksschornsteinfegers im Sinne des Satzes 1 sind die in § 20 Absatz 5 des Verwaltungsverfahrensgesetzes bezeichneten Angehörigen.
+
 (3) In den Fällen des Absatzes 2 hat sich der bevollmächtigte Bezirksschornsteinfeger nach den Vorschriften über die Vertretung des bevollmächtigten Bezirksschornsteinfegers vertreten zu lassen. § 11 ist entsprechend anzuwenden.
 
 (4) Der bevollmächtigte Bezirksschornsteinfeger hat seine Vertretung durch einen Betriebsangehörigen für die Feuerstättenschau nach § 11b, sofern bestellt, regelmäßig zu überwachen.
+
+> (+++ Teil 1 Kap. 3 u. 4 (§§ 13 bis 26): Zur Anwendung vgl. § 11 Abs. 4 Satz 2 +++) (+++ § 18 Abs. 1: Zur Anwendung vgl. § 11b Abs. 4 Satz 4 +++)
 
 ### § 19 — Führung des Kehrbuchs
 
 (1) In das Kehrbuch sind die folgenden Daten einzutragen:
 
-1. Vor- und Familienname sowie Anschrift a)des Eigentümers und, falls davon abweichend, des Besitzers oderb)des Verwalters im Sinne des Wohnungseigentumsgesetzes im Fall von Wohnungseigentum und, wenn die Anlage zum Sondereigentum gehört, des Wohnungseigentümers und, wenn davon abweichend, des Besitzers, oderc)der Wohnungseigentümer, wenn kein Verwalter bestellt ist, und, wenn abweichend, der Besitzer; des Eigentümers und, falls davon abweichend, des Besitzers oder des Verwalters im Sinne des Wohnungseigentumsgesetzes im Fall von Wohnungseigentum und, wenn die Anlage zum Sondereigentum gehört, des Wohnungseigentümers und, wenn davon abweichend, des Besitzers, oder der Wohnungseigentümer, wenn kein Verwalter bestellt ist, und, wenn abweichend, der Besitzer;
+1. Vor- und Familienname sowie Anschrift
 
-2. Angaben zur Anlage hinsichtlich: a)Art, Brennstoff, Nennwärmeleistung, Alter sowie die Angabe, ob es sich um einen Niedertemperatur-Heizkessel oder Brennwertkessel im Sinne des Gebäudeenergiegesetzes handelt,b)Betrieb, Standort und Zuweisung zur Abgasanlage,c)Angaben der Eigentümer zu Ausnahmetatbeständen nach den §§ 71 bis 71m, 72 und 73 sowie 102 des Gebäudeenergiegesetzes, auch in Verbindung mit § 69 des Gebäudeenergiegesetzes, sowie Angaben darüber, dass entsprechende Nachweise vorgelegen haben, undd)im Falle von Einzelraumfeuerungsanlagen für feste Brennstoffe, die vor dem 22. März 2010 errichtet und in Betrieb genommen wurden, Angabe der Rechtsgrundlage für die Zulässigkeit des Weiterbetriebs nach § 26 der Verordnung über kleine und mittlere Feuerungsanlagen; Art, Brennstoff, Nennwärmeleistung, Alter sowie die Angabe, ob es sich um einen Niedertemperatur-Heizkessel oder Brennwertkessel im Sinne des Gebäudeenergiegesetzes handelt, Betrieb, Standort und Zuweisung zur Abgasanlage, Angaben der Eigentümer zu Ausnahmetatbeständen nach den §§ 71 bis 71m, 72 und 73 sowie 102 des Gebäudeenergiegesetzes, auch in Verbindung mit § 69 des Gebäudeenergiegesetzes, sowie Angaben darüber, dass entsprechende Nachweise vorgelegen haben, und im Falle von Einzelraumfeuerungsanlagen für feste Brennstoffe, die vor dem 22. März 2010 errichtet und in Betrieb genommen wurden, Angabe der Rechtsgrundlage für die Zulässigkeit des Weiterbetriebs nach § 26 der Verordnung über kleine und mittlere Feuerungsanlagen;
+a) des Eigentümers und, falls davon abweichend, des Besitzers oder
+
+b) des Verwalters im Sinne des Wohnungseigentumsgesetzes im Fall von Wohnungseigentum und, wenn die Anlage zum Sondereigentum gehört, des Wohnungseigentümers und, wenn davon abweichend, des Besitzers, oder
+
+c) der Wohnungseigentümer, wenn kein Verwalter bestellt ist, und, wenn abweichend, der Besitzer;
+
+2. Angaben zur Anlage hinsichtlich:
+
+a) Art, Brennstoff, Nennwärmeleistung, Alter sowie die Angabe, ob es sich um einen Niedertemperatur-Heizkessel oder Brennwertkessel im Sinne des Gebäudemodernisierungsgesetzes handelt,
+
+b) Betrieb, Standort und Zuweisung zur Abgasanlage,
+
+c) Angaben des Eigentümers zu Ausnahmetatbeständen nach § 69 Absatz 3 und 4 in Verbindung mit Absatz 2 und § 102 des Gebäudemodernisierungsgesetzes sowie Angaben darüber, dass entsprechende Nachweise vorgelegen haben, und
+
+d) im Falle von Einzelraumfeuerungsanlagen für feste Brennstoffe, die vor dem 22. März 2010 errichtet und in Betrieb genommen wurden, Angabe der Rechtsgrundlage für die Zulässigkeit des Weiterbetriebs nach § 26 der Verordnung über kleine und mittlere Feuerungsanlagen;
 
 3. die nach den Rechtsverordnungen nach § 1 Abs. 1 Satz 2 und 3 und die nach der Verordnung über kleine und mittlere Feuerungsanlagen vorgeschriebenen und nach § 14a festgesetzten Arbeiten und das Datum der Ausführung;
 
 4. das Datum und das Ergebnis der letzten beiden Feuerstättenschauen sowie der Name der durchführenden Person;
 
-5. in dem Formblatt nach § 4 vermerkte Mängel oder selbst festgestellte Mängel sowie Beanstandungen nach § 97 Absatz 1, 2 und 4 des Gebäudeenergiegesetzes und das Datum des Abstellens der Mängel oder der Beanstandungen;
+5. in dem Formblatt nach § 4 vermerkte Mängel oder selbst festgestellte Mängel sowie Beanstandungen nach § 97 Absatz 1, 2 und 4 des Gebäudemodernisierungsgesetzes und das Datum des Abstellens der Mängel oder der Beanstandungen;
 
 6. das Datum und das Ergebnis einer Bescheinigung nach § 16 Absatz 1 sowie Name und Stellung der feststellenden Person;
 
 7. der Anlass, das Datum und das Ergebnis einer Überprüfung nach § 15 Satz 1;
 
 8. die für die Aufstellung von Emissionskatastern im Sinne des § 46 des Bundes-Immissionsschutzgesetzes erforderlichen Angaben nach Maßgabe der öffentlich-rechtlichen Vorschriften auf dem Gebiet des Immissionsschutzes.
+
+Soweit die in Satz 1 genannten Daten den bevollmächtigten Bezirksschornsteinfegern nicht ohnehin auf Grund ihrer Tätigkeit bekannt sind, entnehmen sie die Daten den ausgefüllten Formblättern nach § 4.
 
 (2) Der bevollmächtigte Bezirksschornsteinfeger hat die Eintragungen im elektronisch zu führenden Kehrbuch vollständig und chronologisch geordnet vorzunehmen sowie vorhandene Eintragungen regelmäßig, mindestens aber vierteljährlich, auf ihre Vollständigkeit und Richtigkeit zu überprüfen. Als unvollständig oder unrichtig erkannte Eintragungen sind unverzüglich zu ergänzen oder zu aktualisieren. In den Fällen des Satzes 2 darf eine Eintragung nicht in einer Art und Weise verändert werden, dass die ursprüngliche Eintragung nicht mehr feststellbar ist. Das Kehrbuch muss jährlich abgeschlossen werden.
 
@@ -340,6 +398,8 @@ Die bevollmächtigten Bezirksschornsteinfeger haben die Befugnis zur Durchführu
 
 3. elektronisch gespeicherte Kehrbücher und andere auf seine Tätigkeit als bevollmächtigter Bezirksschornsteinfeger bezogene Daten maschinell verwertbar und lesbar zu übermitteln.
 
+Der Nachfolger hat die übergebenen Kehrbücher und Unterlagen stichprobenartig auf Vollständigkeit des Datensatzes sowie elektronisch Gespeichertes auf maschinelle Auslesbarkeit zu prüfen. Er hat dem übergebenden bevollmächtigten Bezirksschornsteinfeger binnen sechs Wochen schriftlich oder elektronisch die ordnungsgemäße Übergabe zu bestätigen oder die Übergabe zu beanstanden. Im Fall einer Beanstandung hat der übergebende bevollmächtigte Bezirksschornsteinfeger binnen drei Wochen die Übergabe nachzubessern. Satz 2 ist sodann mit einer Frist von drei Wochen entsprechend anzuwenden. Ist auch die Nachbesserung ungenügend oder erfolgt innerhalb der Prüffrist keine Rückmeldung durch den Nachfolger, ist die Aufsichtsbehörde zu benachrichtigen und der jeweils Säumige hierüber zu unterrichten. Unverzüglich nach dem Erhalt der Bestätigung über die ordnungsgemäße Übergabe durch den Nachfolger oder die Aufsichtsbehörde hat der übergebende bevollmächtigte Bezirksschornsteinfeger alle durch die hoheitliche Tätigkeit erlangten Daten zu löschen, es sei denn, dass andere Rechtsvorschriften eine längere Aufbewahrung vorschreiben. Wenn der übergebende bevollmächtigte Bezirksschornsteinfeger seinen Pflichten nach den Sätzen 1 und 4 nicht nachkommt und der Nachfolger die Daten des Kehrbuchs erheben muss, hat der bisherige bevollmächtigte Bezirksschornsteinfeger die Kosten für die Erhebung zu tragen.
+
 (4) Der bevollmächtigte Bezirksschornsteinfeger hat ein Kehrbuch sowie die für die Führung des Kehrbuchs erforderlichen Unterlagen einschließlich der eingereichten Formblätter bis zum Ablauf von sieben Jahren ab der letzten Eintragung aufzubewahren, sofern nicht andere Rechtsvorschriften eine längere Aufbewahrung vorschreiben. Nach Ablauf der Aufbewahrungsfrist sind die Daten zu löschen und die Unterlagen zu vernichten. Die Frist nach Satz 1 beginnt mit dem Ende des Kalenderjahres, in dem die letzte Eintragung vorgenommen wurde.
 
 (5) Bevollmächtigte Bezirksschornsteinfeger verarbeiten die Daten nach Absatz 1, soweit das zur Erfüllung ihrer Aufgaben nach diesem Gesetz erforderlich ist. Personenbezogene Daten aus dem Kehrbuch werden an die zuständige Behörde übermittelt, wenn und soweit dies zur Erfüllung der Aufgaben dieser Behörde nach diesem Gesetz erforderlich ist; im Übrigen werden Daten an öffentliche Stellen übermittelt, soweit das Landesrecht dies zulässt. An nicht öffentliche Stellen dürfen die Daten nur übermittelt werden, soweit
@@ -347,6 +407,8 @@ Die bevollmächtigten Bezirksschornsteinfeger haben die Befugnis zur Durchführu
 1. die Übermittlung nach dem Landesrecht zulässig ist und
 
 2. der Dritte, an den die Daten übermittelt werden, ein rechtliches Interesse an der Kenntnis der Daten und der Betroffene kein schutzwürdiges Interesse an dem Unterbleiben der Übermittlung hat.
+
+Die Verordnung (EU) 2016/679 bleibt unberührt.
 
 > (+++ Teil 1 Kap. 3 u. 4 (§§ 13 bis 26): Zur Anwendung vgl. § 11 Abs. 4 Satz 2 +++)
 
@@ -558,6 +620,8 @@ Für alle Streitigkeiten, die Angelegenheiten der Zusatzversorgung der bevollmä
 
 4. die Bestellung auf Grund des § 12 aufgehoben worden ist.
 
+Satz 1 Nummer 3 ist nicht anzuwenden auf Versorgungsberechtigte, die vor dem 1. Januar 1973 geboren worden sind, nicht von ihrem Befreiungsrecht in der gesetzlichen Rentenversicherung Gebrauch gemacht haben und nicht später als zwei Jahre nach Aufhebung der Bestellung berufsunfähig geworden sind. Der Anspruch besteht ab dem Beginn des Monats, der auf den Eintritt des Versorgungsfalles folgt. Der Anspruch endet mit Ablauf des Monats, in dem die Voraussetzungen nach Satz 1 entfallen sind oder der Versorgungsberechtigte verstorben ist. Die Höhe des Anspruchs ergibt sich aus den Absätzen 5 und 6.
+
 (2) Berufsunfähig ist ein Versorgungsberechtigter, der infolge von Krankheit oder anderen Gebrechen oder von Schwäche seiner körperlichen oder geistigen Kräfte außerstande ist, eine Erwerbstätigkeit als bevollmächtigter Bezirksschornsteinfeger auszuüben.
 
 (3) Solange Berufsunfähigkeit nur als vorübergehend festgestellt ist, besteht nach Eintritt des Versorgungsfalles kein Anspruch für die Dauer von vier Monaten nach Eintritt der Berufsunfähigkeit. Geht die vorübergehende in dauernde Berufsunfähigkeit über, so wird das Ruhegeld vom Eintritt des Versorgungsfalles an nachgezahlt. Absatz 1 Satz 3 ist entsprechend anzuwenden.
@@ -571,6 +635,8 @@ Für alle Streitigkeiten, die Angelegenheiten der Zusatzversorgung der bevollmä
 1. einer Versichertenrente wegen verminderter Erwerbsfähigkeit oder wegen Alters, die dem Anspruchsberechtigten in der gesetzlichen Rentenversicherung zusteht, oder
 
 2. einer Verletztenrente auf Grund eines Arbeitsunfalls im Sinne der gesetzlichen Unfallversicherung, der zum Versorgungsfall geführt hat.
+
+Im Übrigen ist § 37 Absatz 6 entsprechend anzuwenden.
 
 ### § 39 — Witwen- und Witwergeld
 

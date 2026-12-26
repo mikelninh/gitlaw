@@ -22,6 +22,8 @@ a) die Wahlberechtigten, Wahlscheinvermerke und die Beteiligung an der Wahl nach
 
 b) die Wähler und ihre Stimmabgabe für die einzelnen Wahlvorschläge nach Geschlecht und Geburtsjahresgruppen sowie die Gründe für die Ungültigkeit von Stimmen
 
+als Bundesstatistik zu erstellen.
+
 (2) In die Statistik nach Absatz 1 Buchstabe b sind ausgewählte Briefwahlbezirke einzubeziehen. Ein Briefwahlbezirk wird bestimmt durch die dem Briefwahlvorstand zugewiesene Zuständigkeit nach Wahlbezirken, die auf der Grundlage von § 2 Abs. 3 des Bundeswahlgesetzes oder von § 3 Abs. 2 des Europawahlgesetzes gebildet worden sind.
 
 ### § 3 — Stichprobenauswahl

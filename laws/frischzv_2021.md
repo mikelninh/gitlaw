@@ -2,7 +2,7 @@
 
 **Abkürzung:** FrischZV 2021
 **Ausfertigungsdatum:** 2021-05-10
-**Stand:** Ersetzt V 2121-51-1-2-3 v. 4.3.1997 I 432 (FrischZV)
+**Hinweis:** Ersetzt V 2121-51-1-2-3 v. 4.3.1997 I 432 (FrischZV)
 
 ---
 
@@ -14,9 +14,23 @@ Auf Grund des § 6 Absatz 2 des Arzneimittelgesetzes, der durch Artikel 1 Nummer
 
 Frischzellen im Sinne dieser Verordnung sind
 
-1. biologische Stoffe, a)die unmittelbar aus tierischen Organen oder Geweben oder tierischem Blut gewonnen werden undb)die aa)lebende oder nichtlebende tierische Zellen sind oder solche Zellen enthalten,bb)Gemische von lebenden oder nichtlebenden tierischen Zellen sind oder solche Gemische enthalten,cc)Zellbruchstücke sind oder enthalten oderdd)Zellbestandteile sind oder enthalten, oder die unmittelbar aus tierischen Organen oder Geweben oder tierischem Blut gewonnen werden und die aa)lebende oder nichtlebende tierische Zellen sind oder solche Zellen enthalten,bb)Gemische von lebenden oder nichtlebenden tierischen Zellen sind oder solche Gemische enthalten,cc)Zellbruchstücke sind oder enthalten oderdd)Zellbestandteile sind oder enthalten, oder lebende oder nichtlebende tierische Zellen sind oder solche Zellen enthalten, Gemische von lebenden oder nichtlebenden tierischen Zellen sind oder solche Gemische enthalten, Zellbruchstücke sind oder enthalten oder Zellbestandteile sind oder enthalten, oder
+1. biologische Stoffe,
+
+a) die unmittelbar aus tierischen Organen oder Geweben oder tierischem Blut gewonnen werden und
+
+b) die
+
+aa) lebende oder nichtlebende tierische Zellen sind oder solche Zellen enthalten,
+
+bb) Gemische von lebenden oder nichtlebenden tierischen Zellen sind oder solche Gemische enthalten,
+
+cc) Zellbruchstücke sind oder enthalten oder
+
+dd) Zellbestandteile sind oder enthalten, oder
 
 2. Zubereitungen aus solchen biologischen Stoffen.
+
+Bei Stoffen nach Satz 1 ist es unerheblich, ob sie in unbearbeitetem oder bearbeitetem Zustand vorliegen.
 
 ### § 2 — Verbot der Verwendung von Frischzellen
 
@@ -40,7 +54,11 @@ Es ist verboten, bei der Herstellung von Arzneimitteln, die zur parenteralen Anw
 
 7. von homöopathischen Arzneimitteln, die gemäß § 39 Absatz 1 oder Absatz 2a des Arzneimittelgesetzes registriert sind oder die gemäß § 1 der Verordnung über Standardregistrierungen von Arzneimitteln vom 3. Dezember 1982 (BGBl. I S. 1602), die zuletzt durch Artikel 1 der Verordnung vom 7. Juli 2007 (BGBl. I S. 1387) geändert worden ist, von der Registrierung freigestellt sind,
 
-8. von Arzneimitteln, die bei einer klinischen Prüfung angewendet werden, die a)nach Maßgabe des § 42 Absatz 1 des Arzneimittelgesetzes von der zuständigen Ethik-Kommission zustimmend bewertet worden ist undb)nach Maßgabe des § 42 Absatz 2 des Arzneimittelgesetzes von der zuständigen Bundesoberbehörde genehmigt worden ist, oder nach Maßgabe des § 42 Absatz 1 des Arzneimittelgesetzes von der zuständigen Ethik-Kommission zustimmend bewertet worden ist und nach Maßgabe des § 42 Absatz 2 des Arzneimittelgesetzes von der zuständigen Bundesoberbehörde genehmigt worden ist, oder
+8. von Arzneimitteln, die bei einer klinischen Prüfung angewendet werden, die
+
+a) nach Maßgabe des § 42 Absatz 1 des Arzneimittelgesetzes von der zuständigen Ethik-Kommission zustimmend bewertet worden ist und
+
+b) nach Maßgabe des § 42 Absatz 2 des Arzneimittelgesetzes von der zuständigen Bundesoberbehörde genehmigt worden ist, oder
 
 9. von Arzneimitteln, bei denen die als Wirkstoff oder Hilfsstoff verwendeten Frischzellen ausschließlich auf der Basis stoffbezogener Monographien des Europäischen Arzneibuchs hergestellt worden sind.
 
@@ -51,6 +69,8 @@ Es ist verboten, bei der Herstellung von Arzneimitteln, die zur parenteralen Anw
 2. ein Antrag nach § 22 Absatz 1 des Arzneimittelgesetzes auf Zulassung bei der zuständigen Bundesoberbehörde oder ein Antrag nach Artikel 4 der Verordnung (EG) Nr. 726/2004 auf Genehmigung bei der Europäischen Arzneimittel-Agentur, oder
 
 3. ein Antrag nach § 42 Absatz 1 Satz 1 oder Satz 2 des Arzneimittelgesetzes auf zustimmende Bewertung einer klinischen Prüfung sowie ein Antrag nach § 42 Absatz 2 Satz 1 des Arzneimittelgesetzes auf Genehmigung derselben klinischen Prüfung.
+
+Die Ausnahme vom Verbot gilt für die Zwecke der späteren Verwendung gemäß dem Antrag. Sie gilt ab dem Zeitpunkt, an dem der antragstellenden Person eine Bestätigung über den Eingang vollständiger Antragsunterlagen der Behörde vorliegt, die für die Entscheidung über die nach den Nummern 1 bis 3 gestellten Anträge zuständig ist. Sie gilt bis zu dem Zeitpunkt der Rücknahme des Antrags oder der Bekanntgabe der Versagung des Antrags.
 
 ### § 4 — Hinweis auf Strafvorschriften des Arzneimittelgesetzes
 

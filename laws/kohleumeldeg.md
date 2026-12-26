@@ -10,9 +10,33 @@
 
 (1) Die Unternehmen, die in der Bundesrepublik Deutschland Steinkohlenbergbau betreiben (Bergbauunternehmen), melden dem Bundesministerium für Wirtschaft und Energie bis zum 15. November eines jeden Jahres nach Maßgabe des Absatzes 2
 
-1. bezogen auf Anfang und Ende des vorangegangenen Kalenderjahresa)ihre Produktionskapazität an Steinkohle und Steinkohleerzeugnissen insgesamt sowie für die einzelnen Betriebe,b)die Zahl ihrer Arbeitnehmer,c)den Haldenstand, die übrigen Bestände an Steinkohle und Steinkohleerzeugnissen sowied)die Kohlenvorräte unter Tage; ihre Produktionskapazität an Steinkohle und Steinkohleerzeugnissen insgesamt sowie für die einzelnen Betriebe, die Zahl ihrer Arbeitnehmer, den Haldenstand, die übrigen Bestände an Steinkohle und Steinkohleerzeugnissen sowie die Kohlenvorräte unter Tage;
+1. bezogen auf Anfang und Ende des vorangegangenen Kalenderjahres
 
-2. bezogen auf das gesamte vorangegangene Kalenderjahra)die Menge der geförderten Steinkohle,b)die Erzeugung der Veredelungsbetriebe,c)den Absatz an Steinkohle und Steinkohleerzeugnissen,d)die Zahl der Feierschichten und die dadurch ausgefallene Förderung,e)die Bewertung der Haldenbestände,f)die Kostenstellen-, Kostenträger- und Erlösrechnungen für die einzelnen Gruben- und Veredelungsbetriebe, die Ergebnisrechnung Bergwerk sowie die Ergänzungsmeldungen nach den Richtlinien für das betriebliche Rechnungswesen im Steinkohlenbergbau sowieg)Art und Umfang der Investitionen. die Menge der geförderten Steinkohle, die Erzeugung der Veredelungsbetriebe, den Absatz an Steinkohle und Steinkohleerzeugnissen, die Zahl der Feierschichten und die dadurch ausgefallene Förderung, die Bewertung der Haldenbestände, die Kostenstellen-, Kostenträger- und Erlösrechnungen für die einzelnen Gruben- und Veredelungsbetriebe, die Ergebnisrechnung Bergwerk sowie die Ergänzungsmeldungen nach den Richtlinien für das betriebliche Rechnungswesen im Steinkohlenbergbau sowie Art und Umfang der Investitionen.
+a) ihre Produktionskapazität an Steinkohle und Steinkohleerzeugnissen insgesamt sowie für die einzelnen Betriebe,
+
+b) die Zahl ihrer Arbeitnehmer,
+
+c) den Haldenstand, die übrigen Bestände an Steinkohle und Steinkohleerzeugnissen sowie
+
+d) die Kohlenvorräte unter Tage;
+
+2. bezogen auf das gesamte vorangegangene Kalenderjahr
+
+a) die Menge der geförderten Steinkohle,
+
+b) die Erzeugung der Veredelungsbetriebe,
+
+c) den Absatz an Steinkohle und Steinkohleerzeugnissen,
+
+d) die Zahl der Feierschichten und die dadurch ausgefallene Förderung,
+
+e) die Bewertung der Haldenbestände,
+
+f) die Kostenstellen-, Kostenträger- und Erlösrechnungen für die einzelnen Gruben- und Veredelungsbetriebe, die Ergebnisrechnung Bergwerk sowie die Ergänzungsmeldungen nach den Richtlinien für das betriebliche Rechnungswesen im Steinkohlenbergbau sowie
+
+g) Art und Umfang der Investitionen.
+
+Mit den Meldungen teilen die Bergbauunternehmen dem Bundesministerium für Wirtschaft und Energie zugleich die für das laufende und für die darauffolgenden drei Kalenderjahre zu erwartende Entwicklung der nach Satz 1 zu meldenden Daten mit.
 
 (2) Für die Meldungen nach Absatz 1 sind die vom Bundesministerium für Wirtschaft und Energie herausgegebenen Vordrucke zu verwenden, die eine weitere Aufschlüsselung vorsehen können.
 

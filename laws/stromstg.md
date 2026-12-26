@@ -44,7 +44,7 @@ Im Sinne dieses Gesetzes ist oder sind
 
 9a. Zwischenspeicherung von Strom: die Umwandlung von Strom in eine andere Energieform, die Speicherung der umgewandelten Energie und ihre anschließende Rückumwandlung in Strom;
 
-10. hocheffiziente KWK-Anlagen: ortsfeste Anlagen zur gekoppelten Erzeugung von Kraft und Wärme, in denen Strom erzeugt wird und die die Kriterien des Anhangs III zu der Richtlinie (EU) 2023/1791 mit der Maßgabe erfüllen, dass unabhängig vom Datum der Inbetriebnahme der Anlagen die direkten CO2-Emissionen aus der kombinierten Erzeugung mit fossilen Brennstoffen je Kilowattstunde Energieertrag, einschließlich Wärme, Kälte, Strom und mechanischer Energie, je Stromerzeugungseinheit weniger als 270 Gramm betragen;
+10. hocheffiziente KWK-Anlagen: ortsfeste Anlagen zur gekoppelten Erzeugung von Kraft und Wärme, in denen Strom erzeugt wird und die die Kriterien des Anhangs III zu der Richtlinie (EU) 2023/1791 mit der Maßgabe erfüllen, dass unabhängig vom Datum der Inbetriebnahme der Anlagen die direkten CO₂-Emissionen aus der kombinierten Erzeugung mit fossilen Brennstoffen je Kilowattstunde Energieertrag, einschließlich Wärme, Kälte, Strom und mechanischer Energie, je Stromerzeugungseinheit weniger als 270 Gramm betragen;
 
 11. Netz der allgemeinen Versorgung mit Strom: ein Netz, das der Verteilung von Strom an Dritte dient und von seiner Dimensionierung nicht von vornherein nur auf die Versorgung bestimmter, schon bei der Netzerrichtung feststehender oder bestimmbarer Personen ausgelegt ist, sondern grundsätzlich jedermann für die Versorgung offensteht.
 
@@ -57,6 +57,8 @@ Im Sinne dieses Gesetzes ist oder sind
 1. im Sinn des Artikels 1 Absatz 4 Buchstabe c, des Artikels 2 Nummer 18 der Verordnung (EU) Nr. 651/2014, soweit diese Anwendung findet, oder
 
 2. im Sinn der Leitlinien für staatliche Beihilfen zur Rettung und Umstrukturierung nichtfinanzieller Unternehmen in Schwierigkeiten (2014/C 249/01) (ABl. C 249 vom 31.7.2014, S. 1 ff.) in der jeweils geltenden Fassung, soweit die Allgemeine Gruppenfreistellungsverordnung keine Anwendung findet.
+
+Im Falle einer Steuerbefreiung oder Inanspruchnahme einer Steuerermäßigung hat das betreffende Unternehmen dem zuständigen Hauptzollamt unverzüglich mitzuteilen, wenn es sich im Sinn des Satzes 1 in wirtschaftlichen Schwierigkeiten befindet. Im Falle eines Antrages auf Steuerentlastung ist bei Antragstellung zu versichern, dass kein Fall von Satz 1 vorliegt.
 
 (3) Staatliche Beihilfen im Sinn des Artikels 107 des Vertrags über die Arbeitsweise der Europäischen Union, die der Kommission anzuzeigen oder von ihr zu genehmigen sind, sind in diesem Gesetz § 9 Absatz 1 Nummer 1 und 3, Absatz 2 und 3 sowie die §§ 9b und 9c.
 
@@ -138,6 +140,8 @@ Bezieht ein Letztverbraucher Strom aus einem Gebiet außerhalb des Steuergebiets
 
 4. zweckwidrig nach § 9 Absatz 6 entnommen,
 
+hat der Steuerschuldner unverzüglich eine Steueranmeldung abzugeben. Die Steuer ist sofort zu entrichten. Die Sätze 1 und 2 gelten im Falle des § 9 Absatz 8 nur für den Nichtberechtigten.
+
 (10) Für die nach § 5 oder § 7 entstehende Steuer kann das Hauptzollamt im Voraus Sicherheit verlangen, wenn Anzeichen für eine Gefährdung der Steuer erkennbar sind.
 
 ### § 9 — Steuerbefreiungen, Steuerermäßigungen
@@ -148,15 +152,29 @@ Bezieht ein Letztverbraucher Strom aus einem Gebiet außerhalb des Steuergebiets
 
 2. Strom, der zur Stromerzeugung oder zur Aufrechterhaltung der Fähigkeit, elektrischen Strom zu erzeugen, entnommen wird;
 
-3. Strom, der in Anlagen mit einer elektrischen Nennleistung von bis zu 2 Megawatt ausschließlich aus Windkraft, Sonnenenergie, Erdwärme oder Wasserkraft oder in hocheffizienten KWK-Anlagen mit einer elektrischen Nennleistung von bis zu 2 Megawatt erzeugt wird und der a)vom Betreiber der Anlage als Eigenerzeuger im räumlichen Zusammenhang zu der Anlage zum Selbstverbrauch entnommen wird oderb)von demjenigen, der die Anlage betreibt oder betreiben lässt, an Letztverbraucher geleistet wird, die den Strom im räumlichen Zusammenhang zu der Anlage entnehmen; vom Betreiber der Anlage als Eigenerzeuger im räumlichen Zusammenhang zu der Anlage zum Selbstverbrauch entnommen wird oder von demjenigen, der die Anlage betreibt oder betreiben lässt, an Letztverbraucher geleistet wird, die den Strom im räumlichen Zusammenhang zu der Anlage entnehmen;
+3. Strom, der in Anlagen mit einer elektrischen Nennleistung von bis zu 2 Megawatt ausschließlich aus Windkraft, Sonnenenergie, Erdwärme oder Wasserkraft oder in hocheffizienten KWK-Anlagen mit einer elektrischen Nennleistung von bis zu 2 Megawatt erzeugt wird und der
+
+a) vom Betreiber der Anlage als Eigenerzeuger im räumlichen Zusammenhang zu der Anlage zum Selbstverbrauch entnommen wird oder
+
+b) von demjenigen, der die Anlage betreibt oder betreiben lässt, an Letztverbraucher geleistet wird, die den Strom im räumlichen Zusammenhang zu der Anlage entnehmen;
 
 4. Strom, der in Anlagen erzeugt wird, soweit diese der vorübergehenden Stromversorgung im Falle des Ausfalls oder der Störung der sonst üblichen Stromversorgung dienen (Notstromanlagen);
 
 5. Strom, der auf Wasserfahrzeugen oder in Luftfahrzeugen erzeugt und eben dort entnommen wird, sowie Strom, der in Schienenfahrzeugen im Schienenbahnverkehr erzeugt und zu begünstigten Zwecken nach Absatz 2 entnommen wird;
 
-6. Strom, zu dessen Erzeugung nachweislich versteuerte Energieerzeugnisse eingesetzt werden und der in Anlagen mit einer elektrischen Nennleistung von bis zu 2 Megawatt erzeugt und a)am Ort der Erzeugung entnommen wird, sofern die Anlagen weder mittel- noch unmittelbar an das Netz der allgemeinen Versorgung mit Strom angeschlossen sind, oderb)am Ort der Erzeugung entnommen wird, ohne durch ein Netz der allgemeinen Versorgung mit Strom durchgeleitet zu werden; am Ort der Erzeugung entnommen wird, sofern die Anlagen weder mittel- noch unmittelbar an das Netz der allgemeinen Versorgung mit Strom angeschlossen sind, oder am Ort der Erzeugung entnommen wird, ohne durch ein Netz der allgemeinen Versorgung mit Strom durchgeleitet zu werden;
+6. Strom, zu dessen Erzeugung nachweislich versteuerte Energieerzeugnisse eingesetzt werden und der in Anlagen mit einer elektrischen Nennleistung von bis zu 2 Megawatt erzeugt und
 
-7. Strom, für den bei der Entnahme die Voraussetzungen vorliegen nach a)Artikel XI des Abkommens vom 19. Juni 1951 zwischen den Parteien des Nordatlantikvertrags über die Rechtsstellung ihrer Truppen (BGBl. 1961 II S. 1183, 1190) in der jeweils geltenden Fassung und den Artikeln 65 bis 67 des Zusatzabkommens vom 3. August 1959 zu dem Abkommen vom 19. Juni 1951 zwischen den Parteien des Nordatlantikvertrages über die Rechtsstellung ihrer Truppen hinsichtlich der in der Bundesrepublik Deutschland stationierten ausländischen Truppen (BGBl. 1961 II S. 1183, 1218) in der jeweils geltenden Fassung,b)Artikel 15 des Abkommens vom 13. März 1967 zwischen der Bundesrepublik Deutschland und dem Obersten Hauptquartier der Alliierten Mächte, Europa, über die besonderen Bedingungen für die Einrichtung und den Betrieb internationaler militärischer Hauptquartiere in der Bundesrepublik Deutschland (BGBl. 1969 II S. 1997, 2009) in der jeweils geltenden Fassung undc)den Artikeln III bis V des Abkommens zwischen der Bundesrepublik Deutschland und den Vereinigten Staaten von Amerika vom 15. Oktober 1954 über die von der Bundesrepublik Deutschland zu gewährenden Abgabenvergünstigungen für die von den Vereinigten Staaten im Interesse der gemeinsamen Verteidigung geleisteten Ausgaben (BGBl. 1955 II S. 821, 823) in der jeweils geltenden Fassung; Artikel XI des Abkommens vom 19. Juni 1951 zwischen den Parteien des Nordatlantikvertrags über die Rechtsstellung ihrer Truppen (BGBl. 1961 II S. 1183, 1190) in der jeweils geltenden Fassung und den Artikeln 65 bis 67 des Zusatzabkommens vom 3. August 1959 zu dem Abkommen vom 19. Juni 1951 zwischen den Parteien des Nordatlantikvertrages über die Rechtsstellung ihrer Truppen hinsichtlich der in der Bundesrepublik Deutschland stationierten ausländischen Truppen (BGBl. 1961 II S. 1183, 1218) in der jeweils geltenden Fassung, Artikel 15 des Abkommens vom 13. März 1967 zwischen der Bundesrepublik Deutschland und dem Obersten Hauptquartier der Alliierten Mächte, Europa, über die besonderen Bedingungen für die Einrichtung und den Betrieb internationaler militärischer Hauptquartiere in der Bundesrepublik Deutschland (BGBl. 1969 II S. 1997, 2009) in der jeweils geltenden Fassung und den Artikeln III bis V des Abkommens zwischen der Bundesrepublik Deutschland und den Vereinigten Staaten von Amerika vom 15. Oktober 1954 über die von der Bundesrepublik Deutschland zu gewährenden Abgabenvergünstigungen für die von den Vereinigten Staaten im Interesse der gemeinsamen Verteidigung geleisteten Ausgaben (BGBl. 1955 II S. 821, 823) in der jeweils geltenden Fassung;
+a) am Ort der Erzeugung entnommen wird, sofern die Anlagen weder mittel- noch unmittelbar an das Netz der allgemeinen Versorgung mit Strom angeschlossen sind, oder
+
+b) am Ort der Erzeugung entnommen wird, ohne durch ein Netz der allgemeinen Versorgung mit Strom durchgeleitet zu werden;
+
+7. Strom, für den bei der Entnahme die Voraussetzungen vorliegen nach
+
+a) Artikel XI des Abkommens vom 19. Juni 1951 zwischen den Parteien des Nordatlantikvertrags über die Rechtsstellung ihrer Truppen (BGBl. 1961 II S. 1183, 1190) in der jeweils geltenden Fassung und den Artikeln 65 bis 67 des Zusatzabkommens vom 3. August 1959 zu dem Abkommen vom 19. Juni 1951 zwischen den Parteien des Nordatlantikvertrages über die Rechtsstellung ihrer Truppen hinsichtlich der in der Bundesrepublik Deutschland stationierten ausländischen Truppen (BGBl. 1961 II S. 1183, 1218) in der jeweils geltenden Fassung,
+
+b) Artikel 15 des Abkommens vom 13. März 1967 zwischen der Bundesrepublik Deutschland und dem Obersten Hauptquartier der Alliierten Mächte, Europa, über die besonderen Bedingungen für die Einrichtung und den Betrieb internationaler militärischer Hauptquartiere in der Bundesrepublik Deutschland (BGBl. 1969 II S. 1997, 2009) in der jeweils geltenden Fassung und
+
+c) den Artikeln III bis V des Abkommens zwischen der Bundesrepublik Deutschland und den Vereinigten Staaten von Amerika vom 15. Oktober 1954 über die von der Bundesrepublik Deutschland zu gewährenden Abgabenvergünstigungen für die von den Vereinigten Staaten im Interesse der gemeinsamen Verteidigung geleisteten Ausgaben (BGBl. 1955 II S. 821, 823) in der jeweils geltenden Fassung;
 
 8. Strom, der von in internationalen Übereinkommen vorgesehenen internationalen Einrichtungen entnommen wird.
 
@@ -177,6 +195,8 @@ Bezieht ein Letztverbraucher Strom aus einem Gebiet außerhalb des Steuergebiets
 2. nach Absatz 2 oder Absatz 3 begünstigten Strom entnehmen will oder
 
 3. von der Steuer befreiten Strom nach Absatz 1 Nummer 3 Buchstabe b an Letztverbraucher leisten will.
+
+Die Erlaubnis wird auf Antrag unter Widerrufsvorbehalt Personen erteilt, gegen deren steuerliche Zuverlässigkeit keine Bedenken bestehen. Sie ist zu widerrufen, wenn die Voraussetzung nach Satz 2 nicht mehr erfüllt ist.
 
 (5) (weggefallen)
 
@@ -199,6 +219,8 @@ Bezieht ein Letztverbraucher Strom aus einem Gebiet außerhalb des Steuergebiets
 3. für die Metallerzeugung und -bearbeitung sowie im Rahmen der Herstellung von Metallerzeugnissen für die Herstellung von Schmiede-, Press-, Zieh- und Stanzteilen, gewalzten Ringen und pulvermetallurgischen Erzeugnissen und zur Oberflächenveredlung und Wärmebehandlung jeweils zum Schmelzen, Erwärmen, Warmhalten, Entspannen oder sonstigen Wärmebehandlung oder
 
 4. für chemische Reduktionsverfahren
+
+entnommen hat.
 
 (2) Entlastungsberechtigt ist derjenige, der den Strom entnommen hat.
 
@@ -226,7 +248,11 @@ Bezieht ein Letztverbraucher Strom aus einem Gebiet außerhalb des Steuergebiets
 
 2. in Kraftfahrzeugen in Verkehren nach § 1 Nummer 4 Buchstabe d, g und i der Freistellungs-Verordnung vom 30. August 1962 (BGBl. I S. 601), die zuletzt durch Artikel 1 der Verordnung vom 4. Mai 2012 (BGBl. I S. 1037) geändert worden ist, in der jeweils geltenden Fassung,
 
+zum Antrieb des Kraftfahrzeuges entnommen worden ist, wenn in der Mehrzahl der Beförderungsfälle eines Verkehrsmittels die gesamte Reiseweite 50 Kilometer oder die gesamte Reisezeit eine Stunde nicht übersteigt. Die Steuerentlastung nach Satz 1 wird nur für den Anteil an Strom gewährt, der im Steuergebiet nach § 1 Absatz 1 Satz 2 entnommen worden ist. Die Steuerentlastung wird nicht gewährt, sofern der Strom bereits anderweitig von der Stromsteuer befreit oder für betriebsinterne Werkverkehre entnommen worden ist.
+
 (2) Die Steuerentlastung beträgt 9,08 Euro für eine Megawattstunde.
+
+(3) Eine Steuerentlastung wird nur gewährt, wenn der Entlastungsbetrag nach Absatz 2 mindestens 50 Euro im Kalenderjahr beträgt.
 
 (4) Entlastungsberechtigt ist derjenige, der den Strom entnommen hat.
 
@@ -250,6 +276,8 @@ Bezieht ein Letztverbraucher Strom aus einem Gebiet außerhalb des Steuergebiets
 
 2. für die Versorgung ihrer Kasinos oder Kantinen entnommen worden ist,
 
+wenn diese Streitkräfte im Steuergebiet an einer Verteidigungsanstrengung teilnehmen, die zur Durchführung einer Tätigkeit der Europäischen Union im Zusammenhang mit der Gemeinsamen Sicherheits- und Verteidigungspolitik unternommen wird.
+
 (2) Entlastungsberechtigt ist derjenige, der den Strom unmittelbar zu dem begünstigten Zweck geleistet hat.
 
 ### § 10 — (weggefallen)
@@ -258,7 +286,13 @@ Bezieht ein Letztverbraucher Strom aus einem Gebiet außerhalb des Steuergebiets
 
 (1) Die Generalzolldirektion sowie die Hauptzollämter dürfen Informationen, einschließlich personenbezogener Daten sowie Betriebs- und Geschäftsgeheimnisse, die ihnen in einem Steuerverfahren bekannt geworden sind, an folgende Stellen übermitteln, soweit dies für die Erfüllung der jeweiligen gesetzlichen Aufgaben erforderlich ist:
 
-1. an die Übertragungsnetzbetreiber zur Erfüllung ihrer Aufgaben im Zusammenhang mit a)dem Betrieb der Energieversorgungsnetze und der Systemverantwortung für die Energieversorgungsnetze nach dem Energiewirtschaftsgesetz und den dazu erlassenen Rechtsverordnungen,b)der Erhebung der nach Teil 4 Abschnitt 4 des Energiefinanzierungsgesetzes begrenzten Umlagen oderc)den Vermarktungspflichten nach dem Erneuerbare-Energien-Gesetz und den dazu erlassenen Rechtsverordnungen, dem Betrieb der Energieversorgungsnetze und der Systemverantwortung für die Energieversorgungsnetze nach dem Energiewirtschaftsgesetz und den dazu erlassenen Rechtsverordnungen, der Erhebung der nach Teil 4 Abschnitt 4 des Energiefinanzierungsgesetzes begrenzten Umlagen oder den Vermarktungspflichten nach dem Erneuerbare-Energien-Gesetz und den dazu erlassenen Rechtsverordnungen,
+1. an die Übertragungsnetzbetreiber zur Erfüllung ihrer Aufgaben im Zusammenhang mit
+
+a) dem Betrieb der Energieversorgungsnetze und der Systemverantwortung für die Energieversorgungsnetze nach dem Energiewirtschaftsgesetz und den dazu erlassenen Rechtsverordnungen,
+
+b) der Erhebung der nach Teil 4 Abschnitt 4 des Energiefinanzierungsgesetzes begrenzten Umlagen oder
+
+c) den Vermarktungspflichten nach dem Erneuerbare-Energien-Gesetz und den dazu erlassenen Rechtsverordnungen,
 
 2. an die Bundesnetzagentur zur Erfüllung ihrer Aufgaben nach dem Energiewirtschaftsgesetz, dem Erneuerbare-Energien-Gesetz, dem Energiefinanzierungsgesetz, dem Kraft-Wärme-Kopplungsgesetz oder den zu diesen Gesetzen erlassenen Rechtsverordnungen,
 
@@ -276,9 +310,27 @@ Das Bundesministerium der Finanzen wird ermächtigt, zur Durchführung dieses Ge
 
 1. die nach § 1 Abs. 2 anzuwendende Fassung der Kombinierten Nomenklatur neu zu bestimmen und den Wortlaut dieses Gesetzes sowie der Durchführungsverordnungen an die geänderte Nomenklatur anzupassen, soweit sich hieraus steuerliche Änderungen nicht ergeben;
 
-2. zur Sicherung des Steueraufkommens und der Gleichmäßigkeit der Besteuerung, zur Verfahrenserleichterung und zur Vermeidung unangemessener wirtschaftlicher Belastungen Bestimmungen zu den §§ 1 bis 2a zu erlassen und dabei insbesondere a)die Begriffe des Versorgers, des Letztverbrauchers und des Eigenerzeugers abweichend von § 2 Nummer 1 und 2 zu bestimmen,b)die Begriffe des § 2a näher zu bestimmen und für die Mitteilungspflichten die Form, den Inhalt, den Umfang und die Art und Weise der Übermittlung festzulegen sowie besondere Vorgaben, einschließlich der Fristen, innerhalb derer die Angaben zu machen sind, zu erlassen,c)den Begriff der Anlage zur Stromerzeugung näher zu bestimmen, dabei kann es nach eingesetzten Energieträgern unterscheiden; die Begriffe des Versorgers, des Letztverbrauchers und des Eigenerzeugers abweichend von § 2 Nummer 1 und 2 zu bestimmen, die Begriffe des § 2a näher zu bestimmen und für die Mitteilungspflichten die Form, den Inhalt, den Umfang und die Art und Weise der Übermittlung festzulegen sowie besondere Vorgaben, einschließlich der Fristen, innerhalb derer die Angaben zu machen sind, zu erlassen, den Begriff der Anlage zur Stromerzeugung näher zu bestimmen, dabei kann es nach eingesetzten Energieträgern unterscheiden;
+2. zur Sicherung des Steueraufkommens und der Gleichmäßigkeit der Besteuerung, zur Verfahrenserleichterung und zur Vermeidung unangemessener wirtschaftlicher Belastungen Bestimmungen zu den §§ 1 bis 2a zu erlassen und dabei insbesondere
 
-3. zur Sicherung des Steueraufkommens und der Gleichmäßigkeit der Besteuerung, zur Verfahrenserleichterung und zur Vermeidung unangemessener wirtschaftlicher Belastungen Bestimmungen für die Elektromobilität (§ 2 Nummer 8) und für Ladepunkte und bidirektionales Laden (§ 2 Nummer 8a bis 8c, § 5a) zu erlassen und dabei insbesondere a)die Begriffe der elektrisch betriebenen Fahrzeuge sowie der Ladepunkte näher zu bestimmen und den Kreis der elektrisch betriebenen Fahrzeuge einzugrenzen,b)im Zusammenhang mit der Leistung von Strom an elektrisch betriebene Fahrzeuge Ausnahmen vom Status als Versorger vorzusehen und eine Meldepflicht für geleisteten oder entnommenen Strom für die Abgebenden oder die Letztverbraucher einzuführen,c)das Erteilen und das Erlöschen einer Erlaubnis sowie das zugehörige Erlaubnisverfahren im Übrigen zu regeln oder eine Anzeigepflicht im Zusammenhang mit der Leistung von Strom an elektrisch betriebene Fahrzeuge oder für die Entnahme von Strom durch elektrisch betriebene Fahrzeuge einzuführen,d)für die Speicherung von Strom in den Batterien oder sonstigen Speichern der elektrisch betriebenen Fahrzeuge das Erteilen und das Erlöschen einer Erlaubnis sowie das zugehörige Erlaubnisverfahren im Übrigen zu regeln, die Verfahren für die Steuerentstehung oder die Steuerentlastung zu regeln und Vorschriften über Angaben und Nachweise zu erlassen, die für die Steuerentlastungen erforderlich sind; dabei kann es anordnen, dass der Anspruch auf Erlass, Erstattung oder Vergütung der Steuer innerhalb bestimmter Fristen geltend zu machen ist,e)Regelungen zur Steueranmeldung, zur Erfassung, Abgrenzung und Mitteilung von Strommengen, zur Berechnung und Entrichtung der Steuer sowie zur Festsetzung von monatlichen Vorauszahlungen vorzusehen,f)Regelungen zur Zwischenspeicherung von Strom in unmittelbar und dauerhaft mit Ladepunkten verbundenen Stromspeichern und zu bidirektionalen Ladevorgängen an Ladepunkten und Ausnahmen vom Versorgerstatus vorzusehen; die Begriffe der elektrisch betriebenen Fahrzeuge sowie der Ladepunkte näher zu bestimmen und den Kreis der elektrisch betriebenen Fahrzeuge einzugrenzen, im Zusammenhang mit der Leistung von Strom an elektrisch betriebene Fahrzeuge Ausnahmen vom Status als Versorger vorzusehen und eine Meldepflicht für geleisteten oder entnommenen Strom für die Abgebenden oder die Letztverbraucher einzuführen, das Erteilen und das Erlöschen einer Erlaubnis sowie das zugehörige Erlaubnisverfahren im Übrigen zu regeln oder eine Anzeigepflicht im Zusammenhang mit der Leistung von Strom an elektrisch betriebene Fahrzeuge oder für die Entnahme von Strom durch elektrisch betriebene Fahrzeuge einzuführen, für die Speicherung von Strom in den Batterien oder sonstigen Speichern der elektrisch betriebenen Fahrzeuge das Erteilen und das Erlöschen einer Erlaubnis sowie das zugehörige Erlaubnisverfahren im Übrigen zu regeln, die Verfahren für die Steuerentstehung oder die Steuerentlastung zu regeln und Vorschriften über Angaben und Nachweise zu erlassen, die für die Steuerentlastungen erforderlich sind; dabei kann es anordnen, dass der Anspruch auf Erlass, Erstattung oder Vergütung der Steuer innerhalb bestimmter Fristen geltend zu machen ist, Regelungen zur Steueranmeldung, zur Erfassung, Abgrenzung und Mitteilung von Strommengen, zur Berechnung und Entrichtung der Steuer sowie zur Festsetzung von monatlichen Vorauszahlungen vorzusehen, Regelungen zur Zwischenspeicherung von Strom in unmittelbar und dauerhaft mit Ladepunkten verbundenen Stromspeichern und zu bidirektionalen Ladevorgängen an Ladepunkten und Ausnahmen vom Versorgerstatus vorzusehen;
+a) die Begriffe des Versorgers, des Letztverbrauchers und des Eigenerzeugers abweichend von § 2 Nummer 1 und 2 zu bestimmen,
+
+b) die Begriffe des § 2a näher zu bestimmen und für die Mitteilungspflichten die Form, den Inhalt, den Umfang und die Art und Weise der Übermittlung festzulegen sowie besondere Vorgaben, einschließlich der Fristen, innerhalb derer die Angaben zu machen sind, zu erlassen,
+
+c) den Begriff der Anlage zur Stromerzeugung näher zu bestimmen, dabei kann es nach eingesetzten Energieträgern unterscheiden;
+
+3. zur Sicherung des Steueraufkommens und der Gleichmäßigkeit der Besteuerung, zur Verfahrenserleichterung und zur Vermeidung unangemessener wirtschaftlicher Belastungen Bestimmungen für die Elektromobilität (§ 2 Nummer 8) und für Ladepunkte und bidirektionales Laden (§ 2 Nummer 8a bis 8c, § 5a) zu erlassen und dabei insbesondere
+
+a) die Begriffe der elektrisch betriebenen Fahrzeuge sowie der Ladepunkte näher zu bestimmen und den Kreis der elektrisch betriebenen Fahrzeuge einzugrenzen,
+
+b) im Zusammenhang mit der Leistung von Strom an elektrisch betriebene Fahrzeuge Ausnahmen vom Status als Versorger vorzusehen und eine Meldepflicht für geleisteten oder entnommenen Strom für die Abgebenden oder die Letztverbraucher einzuführen,
+
+c) das Erteilen und das Erlöschen einer Erlaubnis sowie das zugehörige Erlaubnisverfahren im Übrigen zu regeln oder eine Anzeigepflicht im Zusammenhang mit der Leistung von Strom an elektrisch betriebene Fahrzeuge oder für die Entnahme von Strom durch elektrisch betriebene Fahrzeuge einzuführen,
+
+d) für die Speicherung von Strom in den Batterien oder sonstigen Speichern der elektrisch betriebenen Fahrzeuge das Erteilen und das Erlöschen einer Erlaubnis sowie das zugehörige Erlaubnisverfahren im Übrigen zu regeln, die Verfahren für die Steuerentstehung oder die Steuerentlastung zu regeln und Vorschriften über Angaben und Nachweise zu erlassen, die für die Steuerentlastungen erforderlich sind; dabei kann es anordnen, dass der Anspruch auf Erlass, Erstattung oder Vergütung der Steuer innerhalb bestimmter Fristen geltend zu machen ist,
+
+e) Regelungen zur Steueranmeldung, zur Erfassung, Abgrenzung und Mitteilung von Strommengen, zur Berechnung und Entrichtung der Steuer sowie zur Festsetzung von monatlichen Vorauszahlungen vorzusehen,
+
+f) Regelungen zur Zwischenspeicherung von Strom in unmittelbar und dauerhaft mit Ladepunkten verbundenen Stromspeichern und zu bidirektionalen Ladevorgängen an Ladepunkten und Ausnahmen vom Versorgerstatus vorzusehen;
 
 4. die Zuordnung von Unternehmen zu einem Abschnitt oder einer Klasse der Klassifikation der Wirtschaftszweige (§ 2 Nummer 3 und 5) auch abweichend von den Zuordnungsregelungen der Klassifikation der Wirtschaftszweige zu regeln;
 
@@ -292,7 +344,19 @@ Das Bundesministerium der Finanzen wird ermächtigt, zur Durchführung dieses Ge
 
 7a. vorzusehen, dass die Steuer auf der Rechnung gesondert auszuweisen ist und die hierfür notwendigen Vorgaben zu machen;
 
-8. zur Sicherung der Gleichmäßigkeit der Besteuerung, zur Verfahrensvereinfachung und zur Vermeidung unangemessener wirtschaftlicher Belastungen Bestimmungen zu § 9 zu erlassen und dabei insbesonderea)die Voraussetzungen für die steuerbegünstigte Entnahme von Strom einschließlich der Begriffe näher zu bestimmen, das Erteilen und das Erlöschen einer Erlaubnis und das zugehörige Erlaubnisverfahren im Übrigen zu regeln sowie die Erlaubnis allgemein zu erteilen; dabei kann es anordnen, dass die Steuer in Person des Erlaubnisinhabers entsteht, wenn die Voraussetzungen der Steuerbegünstigung nicht oder nicht mehr vorliegen, und das erforderliche Verfahren regeln;b)statt der Steuerbegünstigung eine Steuerentlastung anzuordnen und das dafür erforderliche Verfahren zu regeln sowie Vorschriften über die zum Zwecke der Steuerentlastung erforderlichen Angaben und Nachweise einschließlich ihrer Aufbewahrung zu erlassen; dabei kann es anordnen, dass der Anspruch auf Steuerentlastung innerhalb bestimmter Fristen geltend zu machen ist;c)vorzusehen, dass Inhaber von Erlaubnissen zur steuerbegünstigten Entnahme von Strom, die Strom auch zu anderen Zwecken entnehmen oder Strom sowohl entnehmen als auch an Dritte leisten, auf Antrag den zu anderen Zwecken entnommenen oder den an Dritte geleisteten Strom mit dem Unterschiedsbetrag zwischen den jeweiligen Steuersätzen versteuern können; dabei kann es die dafür erforderlichen Bestimmungen erlassen;d)vorzuschreiben, in welchen Fällen die Steuer oder die Steuerbegünstigungen auf der Rechnung gesondert auszuweisen sind und die hierfür notwendigen Vorgaben zu machen;e)Vorgaben zur Abgrenzung des Kraft-Wärme-Kopplungsprozesses zu erlassen sowie den Betreibern von Anlagen nach § 9 Vorgaben und Pflichten zum Nachweis der dort genannten Voraussetzungen aufzuerlegen;f)(weggefallen) die Voraussetzungen für die steuerbegünstigte Entnahme von Strom einschließlich der Begriffe näher zu bestimmen, das Erteilen und das Erlöschen einer Erlaubnis und das zugehörige Erlaubnisverfahren im Übrigen zu regeln sowie die Erlaubnis allgemein zu erteilen; dabei kann es anordnen, dass die Steuer in Person des Erlaubnisinhabers entsteht, wenn die Voraussetzungen der Steuerbegünstigung nicht oder nicht mehr vorliegen, und das erforderliche Verfahren regeln; statt der Steuerbegünstigung eine Steuerentlastung anzuordnen und das dafür erforderliche Verfahren zu regeln sowie Vorschriften über die zum Zwecke der Steuerentlastung erforderlichen Angaben und Nachweise einschließlich ihrer Aufbewahrung zu erlassen; dabei kann es anordnen, dass der Anspruch auf Steuerentlastung innerhalb bestimmter Fristen geltend zu machen ist; vorzusehen, dass Inhaber von Erlaubnissen zur steuerbegünstigten Entnahme von Strom, die Strom auch zu anderen Zwecken entnehmen oder Strom sowohl entnehmen als auch an Dritte leisten, auf Antrag den zu anderen Zwecken entnommenen oder den an Dritte geleisteten Strom mit dem Unterschiedsbetrag zwischen den jeweiligen Steuersätzen versteuern können; dabei kann es die dafür erforderlichen Bestimmungen erlassen; vorzuschreiben, in welchen Fällen die Steuer oder die Steuerbegünstigungen auf der Rechnung gesondert auszuweisen sind und die hierfür notwendigen Vorgaben zu machen; Vorgaben zur Abgrenzung des Kraft-Wärme-Kopplungsprozesses zu erlassen sowie den Betreibern von Anlagen nach § 9 Vorgaben und Pflichten zum Nachweis der dort genannten Voraussetzungen aufzuerlegen; (weggefallen)
+8. zur Sicherung der Gleichmäßigkeit der Besteuerung, zur Verfahrensvereinfachung und zur Vermeidung unangemessener wirtschaftlicher Belastungen Bestimmungen zu § 9 zu erlassen und dabei insbesondere
+
+a) die Voraussetzungen für die steuerbegünstigte Entnahme von Strom einschließlich der Begriffe näher zu bestimmen, das Erteilen und das Erlöschen einer Erlaubnis und das zugehörige Erlaubnisverfahren im Übrigen zu regeln sowie die Erlaubnis allgemein zu erteilen; dabei kann es anordnen, dass die Steuer in Person des Erlaubnisinhabers entsteht, wenn die Voraussetzungen der Steuerbegünstigung nicht oder nicht mehr vorliegen, und das erforderliche Verfahren regeln;
+
+b) statt der Steuerbegünstigung eine Steuerentlastung anzuordnen und das dafür erforderliche Verfahren zu regeln sowie Vorschriften über die zum Zwecke der Steuerentlastung erforderlichen Angaben und Nachweise einschließlich ihrer Aufbewahrung zu erlassen; dabei kann es anordnen, dass der Anspruch auf Steuerentlastung innerhalb bestimmter Fristen geltend zu machen ist;
+
+c) vorzusehen, dass Inhaber von Erlaubnissen zur steuerbegünstigten Entnahme von Strom, die Strom auch zu anderen Zwecken entnehmen oder Strom sowohl entnehmen als auch an Dritte leisten, auf Antrag den zu anderen Zwecken entnommenen oder den an Dritte geleisteten Strom mit dem Unterschiedsbetrag zwischen den jeweiligen Steuersätzen versteuern können; dabei kann es die dafür erforderlichen Bestimmungen erlassen;
+
+d) vorzuschreiben, in welchen Fällen die Steuer oder die Steuerbegünstigungen auf der Rechnung gesondert auszuweisen sind und die hierfür notwendigen Vorgaben zu machen;
+
+e) Vorgaben zur Abgrenzung des Kraft-Wärme-Kopplungsprozesses zu erlassen sowie den Betreibern von Anlagen nach § 9 Vorgaben und Pflichten zum Nachweis der dort genannten Voraussetzungen aufzuerlegen;
+
+f) (weggefallen)
 
 8a. zur Sicherung der Gleichmäßigkeit der Besteuerung, zur Verfahrensvereinfachung und zur Vermeidung unangemessener wirtschaftlicher Belastungen festzulegen, dass die Steuerbegünstigung nach § 9 Absatz 1 Nummer 2 wahlweise auch in Form festgesetzter pauschaler Werte in Anspruch genommen werden kann, die sich an der Bruttostromerzeugung der jeweiligen Anlage orientieren; dabei kann es nach eingesetzten Energieträgern und der Art und Größe der Stromerzeugungsanlage unterscheiden;
 
@@ -304,13 +368,49 @@ Das Bundesministerium der Finanzen wird ermächtigt, zur Durchführung dieses Ge
 
 12. (weggefallen)
 
-13. zur Umsetzung der sich aus Durchführungsverordnungen des Rates auf Grund von Artikel 109 des Vertrags über die Arbeitsweise der Europäischen Union, Verordnungen der Kommission auf Grund von Artikel 108 Absatz 4 des Vertrags über die Arbeitsweise der Europäischen Union sowie Beschlüssen, Rahmen, Leitlinien oder Mitteilungen der Kommission zu den Artikeln 107 bis 109 des Vertrags über die Arbeitsweise der Europäischen Union ergebenden unionsrechtlichen Veröffentlichungs-, Informations- und Transparenzverpflichtungen für die Gewährung staatlicher Beihilfen ergänzende Bestimmungen zu erlassen und dabei Folgendes zu regeln: a)die Meldepflichten einschließlich des Verfahrens zur Erhebung der erforderlichen Informationen bei den Begünstigten zu bestimmen,b)den Begünstigten Pflichten zum Nachweis der beihilferechtlichen Voraussetzungen aufzuerlegen,c)die Art und Weise der Übermittlung der nach den Buchstaben a und b zu übermittelnden Daten zu regeln,d)das Nähere über Form, Inhalt, Umfang, Verarbeitung, Nutzung und Sicherung der nach den Buchstaben a und b zu übermittelnden Daten zu bestimmen,e)die Weitergabe und Veröffentlichung der nach den Buchstaben a und b zu übermittelnden Daten vorzusehen,f)die Zuständigkeit für die Entgegennahme, Verarbeitung, Nutzung und Weitergabe der nach den Buchstaben a und b zu übermittelnden Daten zu regeln,g)die Einhaltung der in den ergänzenden Bestimmungen normierten Verpflichtungen im Wege der Steueraufsicht sicherzustellen und zu regeln. die Meldepflichten einschließlich des Verfahrens zur Erhebung der erforderlichen Informationen bei den Begünstigten zu bestimmen, den Begünstigten Pflichten zum Nachweis der beihilferechtlichen Voraussetzungen aufzuerlegen, die Art und Weise der Übermittlung der nach den Buchstaben a und b zu übermittelnden Daten zu regeln, das Nähere über Form, Inhalt, Umfang, Verarbeitung, Nutzung und Sicherung der nach den Buchstaben a und b zu übermittelnden Daten zu bestimmen, die Weitergabe und Veröffentlichung der nach den Buchstaben a und b zu übermittelnden Daten vorzusehen, die Zuständigkeit für die Entgegennahme, Verarbeitung, Nutzung und Weitergabe der nach den Buchstaben a und b zu übermittelnden Daten zu regeln, die Einhaltung der in den ergänzenden Bestimmungen normierten Verpflichtungen im Wege der Steueraufsicht sicherzustellen und zu regeln.
+13. zur Umsetzung der sich aus Durchführungsverordnungen des Rates auf Grund von Artikel 109 des Vertrags über die Arbeitsweise der Europäischen Union, Verordnungen der Kommission auf Grund von Artikel 108 Absatz 4 des Vertrags über die Arbeitsweise der Europäischen Union sowie Beschlüssen, Rahmen, Leitlinien oder Mitteilungen der Kommission zu den Artikeln 107 bis 109 des Vertrags über die Arbeitsweise der Europäischen Union ergebenden unionsrechtlichen Veröffentlichungs-, Informations- und Transparenzverpflichtungen für die Gewährung staatlicher Beihilfen ergänzende Bestimmungen zu erlassen und dabei Folgendes zu regeln:
 
-14. zur Sicherung des Steueraufkommens und der Gleichmäßigkeit der Besteuerung, zur Verfahrenserleichterung und zur Vermeidung unangemessener wirtschaftlicher Belastungen Bestimmungen in Bezug auf die steuerliche Begünstigung der in § 9 Absatz 1 Nummer 8 genannten internationalen Einrichtungen und von deren Mitgliedern zu erlassen und dabei insbesondere a)die Voraussetzungen für die Gewährung einer Steuerbefreiung einschließlich der Begriffe näher zu bestimmen, das Verfahren der Steuerbefreiung zu regeln und Pflichten für die Abgabe, den Bezug und die Verwendung des Stroms vorzusehen,b)die Voraussetzungen für die Gewährung einer Steuerentlastung einschließlich der Begriffe näher zu bestimmen und das Verfahren der Steuerentlastung zu regeln sowie Vorschriften zu erlassen über die für die Steuerentlastung erforderlichen Angaben und Nachweise einschließlich ihrer Aufbewahrung und zu bestimmen, dass der Anspruch auf Steuerentlastung innerhalb bestimmter Fristen geltend zu machen ist,c)vorzusehen, dass bei Abgabe des Stroms an Nichtbegünstigte die Steuer entsteht, und das dafür erforderliche Verfahren einschließlich des Verfahrens der Steuererhebung zu regeln und zu bestimmen, dass die Steueranmeldung innerhalb bestimmter Fristen abzugeben ist; die Voraussetzungen für die Gewährung einer Steuerbefreiung einschließlich der Begriffe näher zu bestimmen, das Verfahren der Steuerbefreiung zu regeln und Pflichten für die Abgabe, den Bezug und die Verwendung des Stroms vorzusehen, die Voraussetzungen für die Gewährung einer Steuerentlastung einschließlich der Begriffe näher zu bestimmen und das Verfahren der Steuerentlastung zu regeln sowie Vorschriften zu erlassen über die für die Steuerentlastung erforderlichen Angaben und Nachweise einschließlich ihrer Aufbewahrung und zu bestimmen, dass der Anspruch auf Steuerentlastung innerhalb bestimmter Fristen geltend zu machen ist, vorzusehen, dass bei Abgabe des Stroms an Nichtbegünstigte die Steuer entsteht, und das dafür erforderliche Verfahren einschließlich des Verfahrens der Steuererhebung zu regeln und zu bestimmen, dass die Steueranmeldung innerhalb bestimmter Fristen abzugeben ist;
+a) die Meldepflichten einschließlich des Verfahrens zur Erhebung der erforderlichen Informationen bei den Begünstigten zu bestimmen,
+
+b) den Begünstigten Pflichten zum Nachweis der beihilferechtlichen Voraussetzungen aufzuerlegen,
+
+c) die Art und Weise der Übermittlung der nach den Buchstaben a und b zu übermittelnden Daten zu regeln,
+
+d) das Nähere über Form, Inhalt, Umfang, Verarbeitung, Nutzung und Sicherung der nach den Buchstaben a und b zu übermittelnden Daten zu bestimmen,
+
+e) die Weitergabe und Veröffentlichung der nach den Buchstaben a und b zu übermittelnden Daten vorzusehen,
+
+f) die Zuständigkeit für die Entgegennahme, Verarbeitung, Nutzung und Weitergabe der nach den Buchstaben a und b zu übermittelnden Daten zu regeln,
+
+g) die Einhaltung der in den ergänzenden Bestimmungen normierten Verpflichtungen im Wege der Steueraufsicht sicherzustellen und zu regeln.
+
+14. zur Sicherung des Steueraufkommens und der Gleichmäßigkeit der Besteuerung, zur Verfahrenserleichterung und zur Vermeidung unangemessener wirtschaftlicher Belastungen Bestimmungen in Bezug auf die steuerliche Begünstigung der in § 9 Absatz 1 Nummer 8 genannten internationalen Einrichtungen und von deren Mitgliedern zu erlassen und dabei insbesondere
+
+a) die Voraussetzungen für die Gewährung einer Steuerbefreiung einschließlich der Begriffe näher zu bestimmen, das Verfahren der Steuerbefreiung zu regeln und Pflichten für die Abgabe, den Bezug und die Verwendung des Stroms vorzusehen,
+
+b) die Voraussetzungen für die Gewährung einer Steuerentlastung einschließlich der Begriffe näher zu bestimmen und das Verfahren der Steuerentlastung zu regeln sowie Vorschriften zu erlassen über die für die Steuerentlastung erforderlichen Angaben und Nachweise einschließlich ihrer Aufbewahrung und zu bestimmen, dass der Anspruch auf Steuerentlastung innerhalb bestimmter Fristen geltend zu machen ist,
+
+c) vorzusehen, dass bei Abgabe des Stroms an Nichtbegünstigte die Steuer entsteht, und das dafür erforderliche Verfahren einschließlich des Verfahrens der Steuererhebung zu regeln und zu bestimmen, dass die Steueranmeldung innerhalb bestimmter Fristen abzugeben ist;
 
 15. im Benehmen mit dem Bundesministerium des Innern, für Bau und Heimat alternativ zur qualifizierten elektronischen Signatur ein anderes sicheres Verfahren zuzulassen, das den Datenübermittler authentifiziert und die Vertraulichkeit und Integrität des elektronisch übermittelten Datensatzes gewährleistet. § 87a Absatz 6 Satz 2 der Abgabenordnung gilt entsprechend. In der Rechtsverordnung können auch Ausnahmen von der Pflicht zur Verwendung des nach Satz 1 zugelassenen Verfahrens vorgesehen werden. Die Datenübermittlung kann in der Rechtsverordnung auch durch Verweis auf Veröffentlichungen sachverständiger Stellen geregelt werden;
 
-16. zur Verfahrensvereinfachung zu bestimmen, dass in diesem Gesetz oder einer auf Grund dieses Gesetzes erlassenen Verordnung vorgesehene Steuererklärungen oder sonstige Erklärungen, Steueranmeldungen, Anträge, Anzeigen, Mitteilungen, Nachweise oder sonstige für das Verfahren erforderliche Daten oder zur Erfüllung unionsrechtlicher Veröffentlichungs-, Informations- und Transparenzvorschriften nach Nummer 13 erforderliche Daten ganz oder teilweise durch Datenfernübertragung zu übermitteln sind oder übermittelt werden können, und dabei insbesondere Folgendes zu regeln: a)die Voraussetzungen für die Anwendung des Verfahrens der Datenfernübertragung,b)das Nähere über Form, Verarbeitung und Sicherung der zu übermittelnden Daten,c)die Art und Weise der Übermittlung der Daten,d)die Zuständigkeit für die Entgegennahme der zu übermittelnden Daten,e)die Mitwirkungspflichten Dritter und deren Haftung, wenn auf Grund unrichtiger Erhebung, Verarbeitung oder Übermittlung der Daten Steuern verkürzt oder Steuervorteile erlangt werden,f)die Haftung des Datenübermittlers für verkürzte Steuern oder für zu Unrecht erlangte Steuervorteile, wenn der Datenübermittler sich keine Gewissheit über die Identität des Auftraggebers verschafft hat,g)den Umfang und die Form der für dieses Verfahren erforderlichen besonderen Erklärungspflichten des Steuerpflichtigen oder Antragstellers.Bei der Datenübermittlung ist ein sicheres Verfahren zu verwenden, das den Datenübermittler authentifiziert und die Vertraulichkeit und Integrität des elektronisch übermittelten Datensatzes gewährleistet. Die Datenübermittlung kann in der Rechtsverordnung auch durch Verweis auf Veröffentlichungen sachverständiger Stellen geregelt werden. die Voraussetzungen für die Anwendung des Verfahrens der Datenfernübertragung, das Nähere über Form, Verarbeitung und Sicherung der zu übermittelnden Daten, die Art und Weise der Übermittlung der Daten, die Zuständigkeit für die Entgegennahme der zu übermittelnden Daten, die Mitwirkungspflichten Dritter und deren Haftung, wenn auf Grund unrichtiger Erhebung, Verarbeitung oder Übermittlung der Daten Steuern verkürzt oder Steuervorteile erlangt werden, die Haftung des Datenübermittlers für verkürzte Steuern oder für zu Unrecht erlangte Steuervorteile, wenn der Datenübermittler sich keine Gewissheit über die Identität des Auftraggebers verschafft hat, den Umfang und die Form der für dieses Verfahren erforderlichen besonderen Erklärungspflichten des Steuerpflichtigen oder Antragstellers.
+16. zur Verfahrensvereinfachung zu bestimmen, dass in diesem Gesetz oder einer auf Grund dieses Gesetzes erlassenen Verordnung vorgesehene Steuererklärungen oder sonstige Erklärungen, Steueranmeldungen, Anträge, Anzeigen, Mitteilungen, Nachweise oder sonstige für das Verfahren erforderliche Daten oder zur Erfüllung unionsrechtlicher Veröffentlichungs-, Informations- und Transparenzvorschriften nach Nummer 13 erforderliche Daten ganz oder teilweise durch Datenfernübertragung zu übermitteln sind oder übermittelt werden können, und dabei insbesondere Folgendes zu regeln:
+
+a) die Voraussetzungen für die Anwendung des Verfahrens der Datenfernübertragung,
+
+b) das Nähere über Form, Verarbeitung und Sicherung der zu übermittelnden Daten,
+
+c) die Art und Weise der Übermittlung der Daten,
+
+d) die Zuständigkeit für die Entgegennahme der zu übermittelnden Daten,
+
+e) die Mitwirkungspflichten Dritter und deren Haftung, wenn auf Grund unrichtiger Erhebung, Verarbeitung oder Übermittlung der Daten Steuern verkürzt oder Steuervorteile erlangt werden,
+
+f) die Haftung des Datenübermittlers für verkürzte Steuern oder für zu Unrecht erlangte Steuervorteile, wenn der Datenübermittler sich keine Gewissheit über die Identität des Auftraggebers verschafft hat,
+
+g) den Umfang und die Form der für dieses Verfahren erforderlichen besonderen Erklärungspflichten des Steuerpflichtigen oder Antragstellers.
+
+Bei der Datenübermittlung ist ein sicheres Verfahren zu verwenden, das den Datenübermittler authentifiziert und die Vertraulichkeit und Integrität des elektronisch übermittelten Datensatzes gewährleistet. Die Datenübermittlung kann in der Rechtsverordnung auch durch Verweis auf Veröffentlichungen sachverständiger Stellen geregelt werden.
 
 ### § 12 — (weggefallen)
 

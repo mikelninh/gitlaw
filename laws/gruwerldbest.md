@@ -1,5 +1,4 @@
-# Durchführungsbestimmungen zum Erlaß über die Stiftung des
-Grubenwehr-Ehrenzeichens
+# Durchführungsbestimmungen zum Erlaß über die Stiftung des Grubenwehr-Ehrenzeichens
 
 **Abkürzung:** GruWErlDBest
 **Ausfertigungsdatum:** 1953-07-14
@@ -31,3 +30,5 @@ Personen, denen auf Grund der Verordnung vom 30. Januar 1938 (Reichsgesetzbl. I 
 Verlorengegangene Grubenwehr-Ehrenzeichen werden nicht ersetzt. Der Inhaber ist berechtigt, sich auf seine Kosten ein Ersatzstück zu beschaffen.
 
 ### Schlußformel
+
+Der Bundespräsident Der Bundeskanzler Der Bundesminister für Wirtschaft

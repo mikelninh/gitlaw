@@ -24,6 +24,8 @@ Bund und Länder haben bei ihren wirtschafts- und finanzpolitischen Maßnahmen d
 
 3. eine Darlegung der für das laufende Jahr geplanten Wirtschafts- und Finanzpolitik.
 
+(2) Maßnahmen nach § 6 Abs. 2 und 3 und nach den §§ 15 und 19 dieses Gesetzes sowie nach § 51 Abs. 3 des Einkommensteuergesetzes und nach § 19c des Körperschaftsteuergesetzes dürfen nur getroffen werden, wenn die Bundesregierung gleichzeitig gegenüber dem Bundestag und dem Bundesrat begründet, daß diese Maßnahmen erforderlich sind, um eine Gefährdung der Ziele des § 1 zu verhindern.
+
 > § 2 Abs. 2 Kursivdruck: Vgl. jetzt § 23 Abs. 2 des Körperschaftsteuergesetzes 611-4-4
 
 ### § 3
@@ -96,6 +98,8 @@ Bei einer die Ziele des § 1 gefährdenden Abschwächung der allgemeinen Wirtsch
 
 3. der Förderung des Produktivitätsfortschritts und des Wachstums von Betrieben oder Wirtschaftszweigen, insbesondere durch Entwicklung neuer Produktionsmethoden und -richtungen
 
+dienen.
+
 (3) In entsprechender Gliederung des Absatzes 2 wird eine Übersicht der Steuervergünstigungen zusammen mit den geschätzten Mindereinnahmen beigefügt.
 
 (4) Zu den in Absatz 2 und 3 genannten Übersichten gibt die Bundesregierung an, auf welchen Rechtsgründen oder sonstigen Verpflichtungen die jeweiligen Finanzhilfen und Steuervergünstigungen beruhen und wann nach der gegebenen Rechtslage mit einer Beendigung der Finanzhilfen und Steuervergünstigungen zu rechnen ist. Sie macht zugleich Vorschläge hinsichtlich der gesetzlichen oder sonstigen Voraussetzungen für eine frühere Beendigung oder einen stufenweisen Abbau der Verpflichtungen. Hierzu wird ein Zeitplan entsprechend der in Absatz 2 beschriebenen Gliederung aufgestellt.
@@ -119,6 +123,8 @@ Die §§ 5, 6 Abs. 1 und 2, §§ 7, 9 bis 11 sowie § 12 Abs. 1 gelten sinngemä
 (2) In der Rechtsverordnung ist der Gesamtbetrag zu bestimmen, der von Bund und Ländern aufzubringen ist. Er soll unbeschadet der nach Absatz 4 den Konjunkturausgleichsrücklagen zuzuführenden Beträge in einem Haushaltsjahr drei vom Hundert der von Bund und Ländern im vorangegangenen Haushaltsjahr erzielten Steuereinnahmen nicht überschreiten.
 
 (3) Soweit Bund und Länder keine andere Aufbringung vereinbaren, haben sie den Gesamtbetrag im Verhältnis der von ihnen im vorangegangenen Haushaltsjahr erzielten Steuereinnahmen unter Berücksichtigung der Ausgleichszuweisungen und Ausgleichsbeiträge nach dem Länderfinanzausgleich aufzubringen. Bei der Berechnung der Steuereinnahmen der Länder bleiben die Gemeindesteuern der Länder Berlin, Bremen, Hamburg und die nach § 6 Abs. 2 des Lastenausgleichsgesetzes zu leistenden Zuschüsse außer Betracht. Haben der Bund oder einzelne Länder ihrer Konjunkturausgleichsrücklage im gleichen Haushaltsjahr bereits Mittel zugeführt, so werden diese auf ihre Verpflichtung angerechnet.
+
+(4) Werden die Einkommensteuer auf Grund der Ermächtigung in § 51 Abs. 3 Ziff. 2 des Einkommensteuergesetzes und die Körperschaftsteuer auf Grund des § 19c des Körperschaftsteuergesetzes erhöht, so haben der Bund und die Länder zusätzlich laufend ihren Konjunkturausgleichsrücklagen aus dem Aufkommen an Einkommensteuer und Körperschaftsteuer während des Zeitraums, für den die Erhöhung gilt, jeweils Beträge in dem Verhältnis zuzuführen, in dem der Hundertsatz, um den die Einkommensteuer und die Körperschaftsteuer erhöht worden sind, zu der aus 100 und diesem Hundertsatz gebildeten Summe steht.
 
 (5) Die den Konjunkturausgleichsrücklagen auf Grund einer Rechtsverordnung nach Absatz 1 oder gemäß Absatz 4 zugeführten Beträge dürfen nur insoweit entnommen werden, als sie durch Rechtsverordnung der Bundesregierung mit Zustimmung des Bundesrates freigegeben sind. Die Freigabe ist nur zur Vermeidung einer die Ziele des § 1 gefährdenden Abschwächung der allgemeinen Wirtschaftstätigkeit zulässig. Die Sätze 1 und 2 sind auf die in Absatz 3 Satz 3 bezeichneten Mittel anzuwenden.
 
@@ -144,11 +150,15 @@ Bund und Länder erteilen sich gegenseitig die Auskünfte, die zur Durchführung
 
 3. vier Vertreter der Gemeinden und der Gemeindeverbände, die vom Bundesrat auf Vorschlag der kommunalen Spitzenverbände bestimmt werden.
 
+Den Vorsitz im Konjunkturrat führt der Bundesminister für Wirtschaft und Energie.
+
 (2) Der Konjunkturrat berät nach einer vom Bundesministerium für Wirtschaft und Energie zu erlassenden Geschäftsordnung in regelmäßigen Abständen:
 
 1. alle zur Erreichung der Ziele dieses Gesetzes erforderlichen konjunkturpolitischen Maßnahmen;
 
 2. die Möglichkeiten der Deckung des Kreditbedarfs der öffentlichen Haushalte.
+
+Der Konjunkturrat ist insbesondere vor allen Maßnahmen nach den §§ 15, 19 und 20 zu hören.
 
 (3) Der Konjunkturrat bildet einen besonderen Ausschuß für Kreditfragen der öffentlichen Hand, der unter Vorsitz des Bundesministers der Finanzen nach einer von diesem zu erlassenden Geschäftsordnung berät.
 

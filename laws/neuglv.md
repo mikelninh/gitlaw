@@ -1,5 +1,4 @@
-# Verordnung zur Durchführung des Gesetzes nach Artikel 29 Abs. 6 des
-Grundgesetzes
+# Verordnung zur Durchführung des Gesetzes nach Artikel 29 Abs. 6 des Grundgesetzes
 
 **Abkürzung:** NeuGlV
 **Ausfertigungsdatum:** 1984-11-12
@@ -8,6 +7,142 @@ Grundgesetzes
 ---
 
 ### Inhaltsübersicht
+
+| Erster Abschnitt |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Volksentscheid |  |  |  |  |  |
+|  |  | Erster Unterabschnitt |  |  |  |  |
+|  |  |  | Abstimmungsorgane |  |  |  |
+|  |  |  | Abstimmungsleiter | § 1 |  |  |
+|  |  |  | Aufforderung zu Vorschlägen für die Berufung der Beisitzer in den Abstimmungsausschüssen und Abstimmungsvorständen | § 2 |  |  |
+|  |  |  | Bildung der Abstimmungsausschüsse | § 3 |  |  |
+|  |  |  | Tätigkeit der Abstimmungsausschüsse | § 4 |  |  |
+|  |  |  | Abstimmungsvorsteher und Abstimmungsvorstand | § 5 |  |  |
+|  |  |  | Briefabstimmungsvorsteher und Briefabstimmungsvorstand | § 6 |  |  |
+|  |  |  | Beweglicher Abstimmungsvorstand | § 7 |  |  |
+|  |  |  | Ehrenämter, Auslagenersatz, Erfrischungsgeld | § 8 |  |  |
+|  |  | Zweiter Unterabschnitt |  |  |  |  |
+|  |  |  | Vorbereitung des Volksentscheids |  |  |  |
+|  |  |  |  | 1. | Stimmbezirke |  |
+|  |  |  | Allgemeine Stimmbezirke und Sonderstimmbezirke | § 9 |  |  |
+|  |  |  |  | 2. | Stimmrecht, Stimmscheine |  |
+|  |  |  | Stimmrecht, Stimmberechtigtenverzeichnis | § 10 |  |  |
+|  |  |  | Zuständige Behörde | § 11 |  |  |
+|  |  |  | Stimmscheinanträge | § 12 |  |  |
+|  |  |  | Entscheidung über die Stimmscheinanträge | § 13 |  |  |
+|  |  |  | Erteilung von Stimmscheinen | § 14 |  |  |
+|  |  |  | Stimmscheinverzeichnisse | § 15 |  |  |
+|  |  |  | Ungültigkeitserklärung von Stimmscheinen | § 16 |  |  |
+|  |  |  | Verlorene Stimmscheine | § 17 |  |  |
+|  |  |  | Erteilung von Stimmscheinen an bestimmte Personengruppen | § 18 |  |  |
+|  |  |  | Vermerk im Stimmberechtigtenverzeichnis | § 19 |  |  |
+|  |  |  |  | 3. | Abstimmungsräume, Abstimmungsbekanntmachung |  |
+|  |  |  | Abstimmungsräume | § 20 |  |  |
+|  |  |  | Abstimmungsbekanntmachung der Gemeindebehörde | § 21 |  |  |
+|  |  | Dritter Unterabschnitt |  |  |  |  |
+|  |  |  | Abstimmungshandlung |  |  |  |
+|  |  |  | Ausstattung des Abstimmungsvorstands | § 22 |  |  |
+|  |  |  | Anwendbarkeit der Bundeswahlordnung | § 23 |  |  |
+|  |  |  | Briefabstimmung | § 24 |  |  |
+|  |  | Vierter Unterabschnitt |  |  |  |  |
+|  |  |  | Ermittlung und Feststellung der Abstimmungsergebnisse |  |  |  |
+|  |  |  | Ermittlung der zum Bundestag Wahlberechtigten | § 25 |  |  |
+|  |  |  | Ermittlung und Feststellung des Abstimmungsergebnisses im Stimmbezirk | § 26 |  |  |
+|  |  |  | Zählung der Abstimmenden | § 27 |  |  |
+|  |  |  | Zählung der Stimmen | § 28 |  |  |
+|  |  |  | Bekanntgabe des Abstimmungsergebnisses | § 29 |  |  |
+|  |  |  | Schnellmeldungen, vorläufige Abstimmungsergebnisse | § 30 |  |  |
+|  |  |  | Abstimmungsniederschrift | § 31 |  |  |
+|  |  |  | Übergabe und Verwahrung der Abstimmungsunterlagen | § 32 |  |  |
+|  |  |  | Behandlung der rechtzeitig eingegangenen Stimmbriefe | § 33 |  |  |
+|  |  |  | Vorbereitung der Ermittlung und Feststellung des Briefabstimmungsergebnisses | § 34 |  |  |
+|  |  |  | Behandlung der verspätet eingegangenen Stimmbriefe | § 35 |  |  |
+|  |  |  | Zulassung der Stimmbriefe | § 36 |  |  |
+|  |  |  | Ermittlung und Feststellung des Briefabstimmungsergebnisses in den Kreisen und kreisfreien Städten | § 37 |  |  |
+|  |  |  | Ermittlung und Feststellung des Briefabstimmungsergebnisses bei weniger als 50 eingegangenen Stimmbriefen | § 38 |  |  |
+|  |  |  | Nachträgliche Ermittlung und Feststellung des Briefabstimmungsergebnisses | § 39 |  |  |
+|  |  |  | Ermittlung und Feststellung des Abstimmungsergebnisses in den Kreisen und kreisfreien Städten | § 40 |  |  |
+|  |  |  | Ermittlung und Feststellung des Abstimmungsergebnisses im Land | § 41 |  |  |
+|  |  |  | Abschließende Ermittlung und Feststellung des Abstimmungsergebnisses | § 42 |  |  |
+|  |  |  | Niederschriften der Abstimmungsausschüsse | § 43 |  |  |
+|  |  |  | Bekanntgabe der endgültigen Abstimmungsergebnisse | § 44 |  |  |
+|  |  |  | Überprüfung der Abstimmung durch die Landesabstimmungsleiter und den Gesamtabstimmungsleiter | § 45 |  |  |
+| Zweiter Abschnitt |  |  |  |  |  |  |
+|  | Volksbegehren |  |  |  |  |  |
+|  |  | Erster Unterabschnitt |  |  |  |  |
+|  |  |  | Zulassungsverfahren |  |  |  |
+|  |  |  | Zulassungsantrag | § 46 |  |  |
+|  |  |  | Form des Zulassungsantrags | § 47 |  |  |
+|  |  |  | Unterzeichnung des Zulassungsantrags | § 48 |  |  |
+|  |  |  | Bescheinigung der Unterschriftsberechtigung | § 49 |  |  |
+|  |  |  | Ordnung, Zusammenstellung und Einreichen der Unterschriftsblätter | § 50 |  |  |
+|  |  |  | Zurücknahme und Änderung des Zulassungsantrags | § 51 |  |  |
+|  |  |  | Kostentragung | § 52 |  |  |
+|  |  | Zweiter Unterabschnitt |  |  |  |  |
+|  |  |  | Eintragungsorgane |  |  |  |
+|  |  |  | Eintragungsleiter | § 53 |  |  |
+|  |  |  | Aufforderung zu Vorschlägen für die Berufung der Eintragungsausschußbeisitzer | § 54 |  |  |
+|  |  |  | Bildung und Tätigkeit der Eintragungsausschüsse | § 55 |  |  |
+|  |  |  | Ehrenämter, Auslagenersatz, Erfrischungsgeld | § 56 |  |  |
+|  |  | Dritter Unterabschnitt |  |  |  |  |
+|  |  |  | Vorbereitung des Volksbegehrens |  |  |  |
+|  |  |  |  | 1. | Eintragungsbezirke |  |
+|  |  |  | Allgemeine Eintragungsbezirke | § 57 |  |  |
+|  |  |  | Sondereintragungsbezirke | § 58 |  |  |
+|  |  |  |  | 2. | Eintragungsberechtigung, Eintragungsscheine |  |
+|  |  |  | Eintragungsberechtigung, Eintragungsberechtigtenverzeichnis | § 59 |  |  |
+|  |  |  | Beantragung von Eintragungsscheinen | § 60 |  |  |
+|  |  |  | Erteilung von Eintragungsscheinen | § 61 |  |  |
+|  |  |  | Verzeichnisse der Eintragungsscheine | § 62 |  |  |
+|  |  |  | Ungültigkeitserklärung von Eintragungsscheinen | § 63 |  |  |
+|  |  |  | Verlorene Eintragungsscheine | § 64 |  |  |
+|  |  |  | Erteilung von Eintragungsscheinen an bestimmte Personengruppen | § 65 |  |  |
+|  |  |  | Vermerk im Eintragungsberechtigtenverzeichnis | § 66 |  |  |
+|  |  |  | Einspruch und Beschwerde | § 67 |  |  |
+|  |  |  |  | 3. | Eintragungsblätter, Eintragungsräume, Bekanntmachung |  |
+|  |  |  | Eintragungsblätter | § 68 |  |  |
+|  |  |  | Eintragungsräume | § 69 |  |  |
+|  |  |  | Bekanntmachung zum Volksbegehren | § 70 |  |  |
+|  |  | Vierter Unterabschnitt |  |  |  |  |
+|  |  |  | Eintragungshandlung |  |  |  |
+|  |  |  | Auslegung der Eintragungsblätter | § 71 |  |  |
+|  |  |  | Aufsichtsführender | § 72 |  |  |
+|  |  |  | Ausstattung des Aufsichtsführenden | § 73 |  |  |
+|  |  |  | Berichtigung des Eintragungsberechtigtenverzeichnisses | § 74 |  |  |
+|  |  |  | Öffentlichkeit | § 75 |  |  |
+|  |  |  | Ordnung im Eintragungsraum | § 76 |  |  |
+|  |  |  | Prüfung der Eintragungsberechtigung | § 77 |  |  |
+|  |  |  | Eintragung in die Eintragungsblätter | § 78 |  |  |
+|  |  |  | Vermerk über die Eintragung | § 79 |  |  |
+|  |  |  | Eintragung von Inhabern eines Eintragungsscheins | § 80 |  |  |
+|  |  |  | Schluß der Eintragungshandlung | § 81 |  |  |
+|  |  |  | Eintragung in Sondereintragungsbezirken | § 82 |  |  |
+|  |  |  | Eintragung in gesperrten Wohnstätten | § 83 |  |  |
+|  |  | Fünfter Unterabschnitt |  |  |  |  |
+|  |  |  | Ermittlung und Feststellung der Eintragungsergebnisse |  |  |  |
+|  |  |  | Ermittlung der zum Bundestag Wahlberechtigten | § 84 |  |  |
+|  |  |  | Abschluß der Eintragungsblätter in den Eintragungsbezirken | § 85 |  |  |
+|  |  |  | Vorläufige Eintragungsergebnisse, Schnellmeldungen | § 86 |  |  |
+|  |  |  | Abschluß der Eintragungsblätter durch die Gemeinde | § 87 |  |  |
+|  |  |  | Ermittlung und Feststellung des Eintragungsergebnisses in den Kreisen und kreisfreien Städten | § 88 |  |  |
+|  |  |  | Ermittlung und Feststellung des Eintragungsergebnisses im Land | § 89 |  |  |
+|  |  |  | Ermittlung und Feststellung des Eintragungsergebnisses im Raum des zugelassenen Volksbegehrens | § 90 |  |  |
+|  |  |  | Sitzungsniederschriften und Bekanntgabe der Ergebnisse | § 91 |  |  |
+|  |  |  | Überprüfung des Volksbegehrens | § 92 |  |  |
+| Dritter Abschnitt |  |  |  |  |  |  |
+|  | Volksbefragung |  |  |  |  |  |
+|  |  |  | Abstimmungsbereiche, Geltung der Vorschriften des Ersten Abschnitts | § 93 |  |  |
+| Vierter Abschnitt |  |  |  |  |  |  |
+|  | Schlußbestimmungen |  |  |  |  |  |
+|  |  |  | Öffentliche Bekanntmachungen | § 94 |  |  |
+|  |  |  | Zustellungen | § 95 |  |  |
+|  |  |  | Beschaffung von Abstimmungs- und Eintragungsunterlagen | § 96 |  |  |
+|  |  |  | Sicherung der Stimmberechtigten- und Eintragungsberechtigtenverzeichnisse | § 97 |  |  |
+|  |  |  | Vernichtung von Unterlagen | § 98 |  |  |
+|  |  |  | Stadtstaatenklausel | § 99 |  |  |
+|  |  |  | Inkrafttreten | § 100 |  |  |
+|  |  |  | Anlage |  |  |  |
+|  |  |  | (zu den §§ 47 und 49) |  |  |  |
 
 ### Eingangsformel
 
@@ -21,8 +156,7 @@ Auf Grund des § 40 des Gesetzes über das Verfahren bei Volksentscheid, Volksbe
 
 (2) Die Abstimmungsleiter und ihre Stellvertreter üben ihr Amt auch nach der Abstimmung aus. Ihre Amtszeit endet auch in Fällen einer Nachabstimmung sechs Monate nach dem Tag der Abstimmung oder dem Tag der Wiederholung der Abstimmung, wenn diese nach § 16 des Gesetzes wiederholt wird. Sind in dem Zeitpunkt, in dem die Amtszeit nach Satz 2 endet, noch Prüfungsverfahren (§ 14 Abs. 3 des Gesetzes) anhängig, so endet die Amtszeit mit dem rechtskräftigen Abschluß des letzten Prüfungsverfahrens, es sei denn, daß die Wiederholung der Abstimmung angeordnet wird.
 
-### § 2 — Aufforderung zu Vorschlägen für die Berufung der Beisitzer
-in den Abstimmungsausschüssen und Abstimmungsvorständen
+### § 2 — Aufforderung zu Vorschlägen für die Berufung der Beisitzer in den Abstimmungsausschüssen und Abstimmungsvorständen
 
 (1) In den Bekanntmachungen nach § 1 Abs. 1 Satz 2 ist zugleich unter Fristsetzung auf die Möglichkeit hinzuweisen, dem jeweiligen Abstimmungsleiter Stimmberechtigte als Beisitzer und als stellvertretende Beisitzer für die Abstimmungsausschüsse vorzuschlagen.
 
@@ -70,6 +204,8 @@ in den Abstimmungsausschüssen und Abstimmungsvorständen
 
 (8) Während der Abstimmungshandlung müssen immer mindestens drei Mitglieder des Abstimmungsvorstands, darunter der Abstimmungsvorsteher und der Schriftführer oder ihre Stellvertreter, anwesend sein. Bei der Ermittlung und Feststellung des Abstimmungsergebnisses sollen alle Mitglieder des Abstimmungsvorstands anwesend sein.
 
+(9) Der Abstimmungsvorstand ist beschlußfähig während der Abstimmung, wenn mindestens drei Mitglieder, bei der Ermittlung und Feststellung des Abstimmungsergebnisses, wenn mindestens fünf Mitglieder, darunter jeweils der Abstimmungsvorsteher und der Schriftführer oder ihre Stellvertreter, anwesend sind. Fehlende Beisitzer sind vom Abstimmungsvorsteher durch Stimmberechtigte zu ersetzen, wenn es mit Rücksicht auf die Beschlußfähigkeit des Abstimmungsvorstands erforderlich ist. Sie sind vom Abstimmungsvorsteher nach Absatz 3 zu verpflichten.
+
 (10) Bei Bedarf stellt die Gemeindebehörde dem Abstimmungsvorstand die erforderlichen Hilfskräfte zur Verfügung.
 
 ### § 6 — Briefabstimmungsvorsteher und Briefabstimmungsvorstand
@@ -82,7 +218,15 @@ Für den Briefabstimmungsvorsteher und den Briefabstimmungsvorstand gilt § 5 en
 
 3. Der Kreisabstimmungsleiter macht Ort und Zeit des Zusammentritts des Briefabstimmungsvorstands öffentlich bekannt, verpflichtet den Briefabstimmungsvorsteher und seinen Stellvertreter zur unparteiischen Wahrnehmung ihrer Aufgaben und zur Verschwiegenheit über die ihnen bei ihrer amtlichen Tätigkeit bekanntgewordenen Tatsachen, insbesondere über alle dem Abstimmungsgeheimnis unterliegenden Angelegenheiten, unterrichtet den Briefabstimmungsvorstand über seine Aufgaben und beruft ihn ein. Sind Briefabstimmungsvorstände für jeden Abstimmungsbereich innerhalb eines Kreises zu bilden, nimmt die nach Nummer 1 betraute Gemeindebehörde diese Aufgaben wahr.
 
-4. Der Briefabstimmungsvorstand ist beschlußfähig bei der Zulassung oder Zurückweisung der Stimmbriefe nach § 36, wenn mindestens drei Mitglieder, bei der Ermittlung und Feststellung des Briefabstimmungsergebnisses nach § 37 Abs. 1 und § 38 Abs. 1, wenn mindestens fünf Mitglieder, darunter jeweils der Briefabstimmungsvorsteher und der Schriftführer oder ihre Stellvertreter, anwesend sind.
+4. Der Briefabstimmungsvorstand ist beschlußfähig
+
+bei der Zulassung oder Zurückweisung der Stimmbriefe nach § 36, wenn mindestens drei Mitglieder,
+
+bei der Ermittlung und Feststellung des Briefabstimmungsergebnisses nach § 37 Abs. 1 und § 38 Abs. 1, wenn mindestens fünf Mitglieder,
+
+darunter jeweils der Briefabstimmungsvorsteher und der Schriftführer oder ihre Stellvertreter,
+
+anwesend sind.
 
 ### § 7 — Beweglicher Abstimmungsvorstand
 
@@ -111,6 +255,8 @@ Die Vorschriften der Bundeswahlordnung über Ehrenämter, den Auslagenersatz fü
 2. Binnenschiffer und die Angehörigen ihres Hausstands,
 
 3. im Vollzug gerichtlich angeordneter Freiheitsstrafe befindliche Personen und andere Untergebrachte,
+
+die keine Wohnung innehaben und nach den Vorschriften des Bundeswahlgesetzes und der Bundeswahlordnung von Amts wegen oder auf Antrag in ein Wählerverzeichnis einzutragen sind, wenn für ihre Aufnahme in ein Wählerverzeichnis am Abstimmungstag seit mindestens drei Monaten eine Gemeinde zuständig ist, die in dem Abstimmungsgebiet liegt.
 
 (2) Auf das Stimmberechtigtenverzeichnis finden die Vorschriften der Bundeswahlordnung über das Wählerverzeichnis entsprechende Anwendung. Wird eine Gemeinde von Abstimmungsbereichsgrenzen durchschnitten, ist getrennt für jeden Abstimmungsbereich ein Stimmberechtigtenverzeichnis anzulegen.
 
@@ -156,6 +302,8 @@ Der Stimmschein wird von der Gemeindebehörde erteilt, in deren Stimmberechtigte
 
 4. ein Merkblatt für die Briefabstimmung.
 
+Der Stimmberechtigte kann diese Papiere nachträglich bis spätestens am Abstimmungstag, 12.00 Uhr, anfordern.
+
 (4) An einen anderen als den Stimmberechtigten persönlich dürfen Stimmschein und Briefabstimmungsunterlagen nur ausgehändigt werden, wenn die Berechtigung zur Empfangnahme durch Vorlage einer schriftlichen Vollmacht nachgewiesen wird. Postsendungen sind von der Gemeindebehörde freizumachen. Die Gemeindebehörde übersendet dem Stimmberechtigten Stimmschein und Briefabstimmungsunterlagen mit Luftpost, wenn sich aus seinem Antrag ergibt, daß er aus einem außereuropäischen Gebiet abstimmen will, oder wenn die Verwendung der Luftpost sonst geboten erscheint.
 
 ### § 15 — Stimmscheinverzeichnisse
@@ -183,6 +331,10 @@ Verlorene Stimmscheine werden nicht ersetzt. Versichert ein Stimmberechtigter gl
 1. der Einrichtungen, für die ein Sonderstimmbezirk gebildet worden ist, und
 
 2. der kleineren Krankenhäuser, kleineren Alten- oder Pflegeheime, Klöster, sozialtherapeutischen Anstalten und Justizvollzugsanstalten, für deren Stimmberechtigte die Stimmabgabe vor einem beweglichen Abstimmungsvorstand vorgesehen ist,
+
+ein Verzeichnis der stimmberechtigten Insassen und Bediensteten aus der Gemeinde, die am Abstimmungstag in der Einrichtung abstimmen wollen. Sie erteilt diesen Stimmberechtigten Stimmscheine und übersendet sie der Leitung der Einrichtung zur unverzüglichen Aushändigung.
+
+(2) Die Gemeindebehörde veranlaßt die Leitungen der im Absatz 1 Nr. 1 und 2 bezeichneten Einrichtungen spätestens am 13. Tag vor der Abstimmung, die stimmberechtigten Insassen und Bediensteten, die in Stimmberechtigtenverzeichnissen anderer Gemeinden des gleichen Abstimmungsbereichs geführt werden, zu verständigen, daß sie in der Einrichtung nur abstimmen können, wenn sie sich von der Gemeindebehörde, in deren Stimmberechtigtenverzeichnis sie eingetragen sind, einen Stimmschein beschafft haben, die stimmberechtigten Insassen und Bediensteten, die in Stimmberechtigtenverzeichnissen von Gemeinden anderer Abstimmungsbereiche geführt werden, zu verständigen, daß sie ihr Stimmrecht nur durch Briefabstimmung in ihrem Heimatabstimmungsbereich ausüben können und sich dafür von der Gemeindebehörde, in deren Stimmberechtigtenverzeichnis sie eingetragen sind, einen Stimmschein mit Briefabstimmungsunterlagen beschaffen müssen.
 
 (3) Die Gemeindebehörde ersucht spätestens am 13. Tag vor der Abstimmung die Truppenteile, die ihren Standort im Gemeindegebiet haben, die stimmberechtigten Soldaten entsprechend Absatz 2 zu verständigen.
 
@@ -248,8 +400,7 @@ Auf die Abstimmungshandlung sind die Vorschriften der Bundeswahlordnung über di
 
 (2) Im übrigen sind auf die Briefabstimmung die Vorschriften der Bundeswahlordnung über die Briefwahl entsprechend anzuwenden.
 
-## Vierter Unterabschnitt: Ermittlung und Feststellung der
-Abstimmungsergebnisse
+## Vierter Unterabschnitt: Ermittlung und Feststellung der Abstimmungsergebnisse
 
 ### § 25 — Ermittlung der zum Bundestag Wahlberechtigten
 
@@ -259,8 +410,9 @@ Am Tag der Abstimmung ermittelt die Gemeindebehörde
 
 2. für jeden Stimmbezirk, soweit er innerhalb der Gemeinde liegt,
 
-### § 26 — Ermittlung und Feststellung des Abstimmungsergebnisses
-im Stimmbezirk
+die Zahl der am Abstimmungstag zum Bundestag Wahlberechtigten und teilt sie unverzüglich dem Kreisabstimmungsleiter mit. Die Mitteilung soll spätestens eine Stunde nach dem Ablauf der Abstimmungszeit bei dem Kreisabstimmungsleiter eingegangen sein.
+
+### § 26 — Ermittlung und Feststellung des Abstimmungsergebnisses im Stimmbezirk
 
 Im Anschluß an die Abstimmungshandlung ermittelt der Abstimmungsvorstand unverzüglich das Abstimmungsergebnis im Stimmbezirk und stellt fest
 
@@ -288,6 +440,8 @@ Vor dem Öffnen der Stimmurne werden alle nicht benutzten Stimmumschläge und St
 
 2. einen weiteren Stapel mit den leeren Stimmumschlägen und den ungekennzeichneten Stimmzetteln.
 
+Stimmumschläge und Stimmzettel, die Anlaß zu Bedenken geben, und Stimmumschläge, die mehrere Stimmzettel enthalten, werden ausgesondert und von einem vom Abstimmungsvorsteher hierzu bestimmten Beisitzer in Verwahrung genommen.
+
 (2) Die Beisitzer, die die nach den zur Abstimmung gestellten Fragen geordneten Stimmzettel (Absatz 1 Satz 1 Nr. 1) unter ihrer Aufsicht haben, übergeben den einen Stapel dem Abstimmungsvorsteher und den anderen Stapel seinem Stellvertreter. Diese prüfen, ob die Kennzeichnung der Stimmzettel des ihnen übergebenen Stapels gleichlautet, und sagen zu dem Stapel laut an, für welche der zur Abstimmung gestellten Fragen er Stimmen enthält. Gibt ein Stimmzettel dem Abstimmungsvorsteher oder seinem Stellvertreter Anlaß zu Bedenken, so fügen sie ihn den nach Absatz 1 Satz 2 ausgesonderten Stimmzetteln bei.
 
 (3) Hierauf prüft der Abstimmungsvorsteher die leeren Stimmumschläge und ungekennzeichneten Stimmzettel (Absatz 1 Satz 1 Nr. 2), die ihm hierzu von dem Beisitzer, der sie in Verwahrung hat, übergeben werden. Der Abstimmungsvorsteher sagt an, daß hier die Stimmen ungültig sind.
@@ -305,6 +459,8 @@ Vor dem Öffnen der Stimmurne werden alle nicht benutzten Stimmumschläge und St
 2. die leer abgegebenen Stimmumschläge und die ungekennzeichneten Stimmzettel,
 
 3. die Stimmumschläge und Stimmzettel, die Anlaß zu Bedenken gegeben haben, und die Stimmumschläge mit mehreren Stimmzetteln
+
+je für sich und behalten sie unter Aufsicht.
 
 ### § 29 — Bekanntgabe des Abstimmungsergebnisses
 
@@ -326,6 +482,10 @@ Im Anschluß an die Feststellungen nach § 26 gibt der Abstimmungsvorsteher das 
 
 ### § 31 — Abstimmungsniederschrift
 
+(1) Über die Abstimmungshandlung sowie die Ermittlung und Feststellung des Abstimmungsergebnisses ist vom Schriftführer eine Niederschrift zu fertigen. In dieser sind auch zu vermerken die Beschlüsse des Abstimmungsvorstands über die Zurückweisung oder Zulassung zur Stimmabgabe von Personen, die im Stimmberechtigtenverzeichnis eingetragen sind, oder von Inhabern von Stimmscheinen, über die Gültigkeit abgegebener Stimmen (§ 28 Abs. 5), über Anstände bei der Abstimmungshandlung oder bei der Ermittlung und Feststellung des Abstimmungsergebnisses.
+
+(2) Die Niederschrift ist zu verlesen und anschließend von den Mitgliedern des Abstimmungsvorstands zu unterschreiben. Verweigert ein Mitglied des Abstimmungsvorstands die Unterschrift, so ist der Grund hierfür in der Abstimmungsniederschrift zu vermerken. Mit ihrer Unterschrift genehmigen die Mitglieder des Abstimmungsvorstands die Abstimmungsniederschrift. Der Abstimmungsniederschrift sind beizufügen die Stimmzettel und Stimmumschläge, über die der Abstimmungsvorstand nach § 28 Abs. 5 besonders beschlossen hat, sowie die Stimmscheine, über die der Abstimmungsvorstand besonders beschlossen hat.
+
 (3) Der Abstimmungsvorsteher hat die Abstimmungsniederschrift mit den Anlagen unverzüglich dem Kreisabstimmungsleiter auf schnellstem Wege zu übersenden.
 
 (4) Der Abstimmungsvorsteher und der Kreisabstimmungsleiter haben sicherzustellen, daß die Abstimmungsniederschriften mit den Anlagen Unbefugten nicht zugänglich sind.
@@ -340,6 +500,8 @@ Im Anschluß an die Feststellungen nach § 26 gibt der Abstimmungsvorsteher das 
 
 3. die eingenommenen Stimmscheine,
 
+soweit sie nicht der Abstimmungsniederschrift beigefügt sind, versiegelt die einzelnen Pakete, versieht sie mit einer Inhaltsangabe und übergibt sie der Gemeindebehörde. Bis zur Übergabe an die Gemeindebehörde hat der Abstimmungsvorsteher sicherzustellen, daß die unter den Nummern 1 bis 3 aufgeführten Unterlagen Unbefugten nicht zugänglich sind.
+
 (2) Die Gemeindebehörde hat die Pakete zu verwahren, bis die Vernichtung der Abstimmungsunterlagen zugelassen ist (§ 98 Abs. 1). Sie hat sicherzustellen, daß die Pakete Unbefugten nicht zugänglich sind.
 
 (3) Der Abstimmungsvorsteher gibt der Gemeindebehörde die ihm nach § 22 zur Verfügung gestellten Unterlagen und Ausstattungsgegenstände zurück. Die Gemeindebehörde bewahrt die Stimmumschläge für künftige Wahlen oder Abstimmungen auf.
@@ -352,12 +514,13 @@ Im Anschluß an die Feststellungen nach § 26 gibt der Abstimmungsvorsteher das 
 
 (2) Die zuständige Stelle trifft durch nähere Vereinbarung mit dem Postamtsvorsteher Vorkehrungen dafür, daß alle am Abstimmungstag bei dem Zustellpostamt ihres Sitzes noch vor Schluß der Abstimmungszeit eingegangenen Stimmbriefe zur Abholung bereitgehalten und von einem Beauftragten gegen Vorlage eines von ihr erteilten Ausweises am Abstimmungstag bis zum Schluß der Abstimmungszeit in Empfang genommen werden.
 
-### § 34 — Vorbereitung der Ermittlung und Feststellung des
-Briefabstimmungsergebnisses
+### § 34 — Vorbereitung der Ermittlung und Feststellung des Briefabstimmungsergebnisses
 
 (1) Sind bis zum Abstimmungstag, 13.00 Uhr, bei der für den Eingang der Stimmbriefe zuständigen Stelle, in den Fällen des § 6 Nr. 1 bei der mit der Durchführung der Briefabstimmung betrauten Gemeinde, weniger als 50 Stimmbriefe eingegangen, so ist darüber auf schnellstem Wege der Kreisabstimmungsleiter zu unterrichten. Dieser betraut unverzüglich den Abstimmungsvorstand eines Stimmbezirks in seinem Kreis oder in seiner kreisfreien Stadt mit der gemeinsamen Ermittlung und Feststellung des Briefabstimmungsergebnisses und des Urnenabstimmungsergebnisses des Stimmbezirks. Der Kreisabstimmungsleiter hat den Abstimmungsvorstand eines Stimmbezirks zu betrauen, der zu demselben Abstimmungsbereich gehört wie das Gebiet, für das der Briefabstimmungsvorstand gebildet worden ist.
 
 (2) Über die Anordnung nach Absatz 1 sind unverzüglich und auf schnellstem Wege der Briefabstimmungsvorstand, der betraute Abstimmungsvorstand, der Landesabstimmungsleiter und der Gesamtabstimmungsleiter zu unterrichten.
+
+(3) Die für den Eingang der Stimmbriefe zuständige Stelle, in den Fällen des § 6 Nr. 1 die mit der Durchführung der Briefabstimmung betraute Gemeinde, übergibt dem jeweils für den Kreis, den Abstimmungsbereich innerhalb des Kreises (§ 6 Nr. 1) oder die kreisfreie Stadt gebildeten Briefabstimmungsvorstand die Stimmbriefe und die Stimmscheinverzeichnisse (§ 15 Abs. 3), sorgt für die Bereitstellung des Abstimmungsraums und stellt dem Briefabstimmungsvorstand etwa notwendige Hilfskräfte zur Verfügung.
 
 ### § 35 — Behandlung der verspätet eingegangenen Stimmbriefe
 
@@ -371,8 +534,7 @@ Briefabstimmungsergebnisses
 
 (2) Werden gegen einen Stimmbrief Bedenken erhoben, so beschließt der Briefabstimmungsvorstand über die Zulassung oder Zurückweisung. Der Stimmbrief ist vom Briefabstimmungsvorstand zurückzuweisen, wenn ein Tatbestand nach § 12 Abs. 3 Satz 1 Nr. 2 bis 8 des Gesetzes vorliegt. Die Zahl der beanstandeten, der nach besonderer Beschlußfassung zugelassenen und die Zahl der zurückgewiesenen Stimmbriefe sind in der Abstimmungsniederschrift zu vermerken. Die zurückgewiesenen Stimmbriefe sind samt Inhalt auszusondern, mit einem Vermerk über den Zurückweisungsgrund zu versehen, wieder zu verschließen und fortlaufend zu numerieren. Die Einsender zurückgewiesener Stimmbriefe werden nicht als Abstimmende gezählt; ihre Stimmen gelten als nicht abgegeben (§ 12 Abs. 3 Satz 2 des Gesetzes).
 
-### § 37 — Ermittlung und Feststellung des Briefabstimmungsergebnisses
-in den Kreisen und kreisfreien Städten
+### § 37 — Ermittlung und Feststellung des Briefabstimmungsergebnisses in den Kreisen und kreisfreien Städten
 
 (1) Nachdem die Stimmumschläge den Stimmbriefen entnommen und in die Stimmurne gelegt worden sind, jedoch nicht vor Schluß der allgemeinen Abstimmungszeit, ermittelt der Briefabstimmungsvorstand das Abstimmungsergebnis mit den im § 26 Nr. 2 bis 6 bezeichneten Angaben und stellt es fest; die §§ 27 bis 29 gelten entsprechend.
 
@@ -394,8 +556,7 @@ in den Kreisen und kreisfreien Städten
 
 (7) Das Abstimmungsergebnis der Briefabstimmung wird vom Kreisabstimmungsleiter in die Schnellmeldung nach § 30 Abs. 3 und in die Zusammenstellung des endgültigen Abstimmungsergebnisses des Kreises oder der kreisfreien Stadt nach § 40 übernommen.
 
-### § 38 — Ermittlung und Feststellung des Briefabstimmungsergebnisses
-bei weniger als 50 rechtzeitig eingegangenen Stimmbriefen
+### § 38 — Ermittlung und Feststellung des Briefabstimmungsergebnisses bei weniger als 50 rechtzeitig eingegangenen Stimmbriefen
 
 (1) Im Falle des § 34 Abs. 1 verfährt der Briefabstimmungsvorstand nach den Vorschriften des § 36 und ermittelt sodann nur die Zahl der Abstimmenden und der abgegebenen Stimmen nach den Vorschriften des § 27. Im Anschluß daran werden die Stimmumschläge ungeöffnet in die Stimmurne zurückgelegt.
 
@@ -407,13 +568,11 @@ bei weniger als 50 rechtzeitig eingegangenen Stimmbriefen
 
 (5) Der nach § 34 Abs. 1 betraute Abstimmungsvorstand vermerkt die Zahl der ihm vom Briefabstimmungsvorsteher übergebenen Stimmumschläge in der Abstimmungsniederschrift und weist sie bei der Feststellung des Abstimmungsergebnisses als Zahl der Briefabstimmenden neben der Zahl der im Stimmbezirk Abstimmenden aus. Der Abstimmungsniederschrift ist als Anlage die Zweitausfertigung der Niederschrift des Briefabstimmungsvorstands beizufügen.
 
-### § 39 — Nachträgliche Ermittlung und Feststellung des
-Briefabstimmungsergebnisses
+### § 39 — Nachträgliche Ermittlung und Feststellung des Briefabstimmungsergebnisses
 
 Stellt der Gesamtabstimmungsleiter fest, daß im Bundesgebiet infolge von Naturkatastrophen oder ähnlichen Ereignissen höherer Gewalt die regelmäßige Beförderung von Stimmbriefen gestört war, gelten die dadurch betroffenen Stimmbriefe, die nach dem Poststempel spätestens am Tag vor der Abstimmung zur Post gegeben worden sind, als rechtzeitig eingegangen. In einem solchen Fall werden, sobald die Auswirkungen des Ereignisses behoben sind, spätestens aber am 21. Tag nach der Abstimmung, die durch das Ereignis betroffenen Stimmbriefe ausgesondert und dem Briefabstimmungsvorstand zur nachträglichen Feststellung des Briefabstimmungsergebnisses überwiesen.
 
-### § 40 — Ermittlung und Feststellung des Abstimmungsergebnisses in
-den Kreisen und kreisfreien Städten
+### § 40 — Ermittlung und Feststellung des Abstimmungsergebnisses in den Kreisen und kreisfreien Städten
 
 (1) Der Kreisabstimmungsleiter prüft die Abstimmungsniederschriften der Abstimmungsvorstände auf Vollständigkeit und Ordnungsmäßigkeit. Er stellt auf Grund der Abstimmungsniederschriften das endgültige Ergebnis der Abstimmung in seinem Kreis, gegebenenfalls getrennt für jeden Abstimmungsbereich, oder seiner kreisfreien Stadt stimmbezirksweise unter Hinzufügen des Briefabstimmungsergebnisses zusammen und bildet für die Gemeinden Zwischensummen, soweit möglich unter Einschluß der Briefabstimmenden. Ergeben sich aus der Abstimmungsniederschrift oder aus sonstigen Gründen Bedenken gegen die Ordnungsmäßigkeit des Abstimmungsgeschäfts, so klärt sie der Kreisabstimmungsleiter soweit wie möglich auf.
 
@@ -433,6 +592,8 @@ den Kreisen und kreisfreien Städten
 
 7. die Zahl der für die Bildung des neuen oder neu umgrenzten Landes abgegebenen gültigen Stimmen.
 
+Der Kreisabstimmungsausschuß ist berechtigt, rechnerische Berichtigungen an den Feststellungen der Abstimmungsvorstände vorzunehmen und über die Gültigkeit abgegebener Stimmen abweichend zu beschließen. Ungeklärte Bedenken vermerkt er in der Niederschrift.
+
 (3) Der Niederschrift über die Sitzung ist eine Zusammenstellung des festgestellten Abstimmungsergebnisses beizufügen, die, gegebenenfalls getrennt für jeden Abstimmungsbereich, auch die Vom-Hundert-Sätze des Stimmenanteils für die eine und für die andere der zur Abstimmung gestellten Fragen an der Zahl
 
 1. der am Abstimmungstag zum Bundestag Wahlberechtigten,
@@ -443,10 +604,11 @@ den Kreisen und kreisfreien Städten
 
 4. den Vom-Hundert-Satz der abgegebenen Stimmen an der Zahl der Stimmberechtigten
 
+enthalten soll. Für die einzelnen Stimmbezirke und kreisangehörigen Gemeinden brauchen die im Satz 1 bezeichneten Vom-Hundert-Sätze nicht ausgewiesen zu werden.
+
 (4) Der Kreisabstimmungsleiter übersendet dem Landesabstimmungsleiter und dem Gesamtabstimmungsleiter auf schnellstem Wege eine Ausfertigung der Niederschrift des Kreisabstimmungsausschusses mit der dazugehörigen Zusammenstellung.
 
-### § 41 — Ermittlung und Feststellung des Abstimmungsergebnisses
-im Land
+### § 41 — Ermittlung und Feststellung des Abstimmungsergebnisses im Land
 
 (1) Der Landesabstimmungsleiter prüft die Abstimmungsniederschriften der Kreisabstimmungsausschüsse und stellt danach die endgültigen Abstimmungsergebnisse in den einzelnen Kreisen und kreisfreien Städten des Landes getrennt nach Abstimmungsbereichen (§ 40 Abs. 2) zum Abstimmungsergebnis des Landes zusammen.
 
@@ -461,6 +623,12 @@ im Land
 (1) Der Gesamtabstimmungsleiter prüft die Abstimmungsniederschriften der Landesabstimmungsausschüsse. Er stellt nach den Niederschriften der Landes- und Kreisabstimmungsausschüsse gesondert für jeden Abstimmungsbereich und gesondert für jedes der betroffenen Länder
 
 1. das Abstimmungsergebnis mit den im § 40 Abs. 2 Satz 1 Nr. 1 bis 7 bezeichneten Angaben
+
+zusammen und ermittelt
+
+2. die im § 40 Abs. 3 Satz 1 Nr. 1 bis 4 bezeichneten Vom-Hundert-Sätze. § 41 Abs. 2 Satz 2 gilt entsprechend.
+
+Im Falle des § 14 Abs. 1 Satz 9 des Gesetzes ist zusätzlich das Gesamtergebnis der mehreren Gebietsteile nach den Vorschriften des Satzes 2 zu ermitteln und auszuweisen.
 
 (2) Nach Berichterstattung durch den Gesamtabstimmungsleiter stellt der Gesamtabstimmungsausschuß fest
 
@@ -480,8 +648,7 @@ In den Fällen der §§ 40 bis 42 sind die Niederschrift über die Sitzung des j
 
 Im Anschluß an die Feststellungen des jeweiligen Abstimmungsausschusses gibt der Abstimmungsleiter das Abstimmungsergebnis seines Gebiets mündlich bekannt. Der Gesamtabstimmungsleiter gibt auch die im § 42 Abs. 2 Nr. 2 bezeichnete Feststellung mündlich bekannt.
 
-### § 45 — Überprüfung der Abstimmung durch die Landesabstimmungsleiter
-und den Gesamtabstimmungsleiter
+### § 45 — Überprüfung der Abstimmung durch die Landesabstimmungsleiter und den Gesamtabstimmungsleiter
 
 (1) Die Landesabstimmungsleiter und der Gesamtabstimmungsleiter prüfen, ob die Abstimmung nach den Vorschriften des Gesetzes über das Verfahren bei Volksentscheid, Volksbegehren und Volksbefragung nach Artikel 29 Abs. 6 des Grundgesetzes und der auf Grund dieses Gesetzes erlassenen Verordnungen durchgeführt worden ist. Nach dem Ergebnis ihrer Prüfung entscheiden sie, ob Einspruch gegen die Abstimmung einzulegen ist.
 
@@ -513,8 +680,7 @@ Der Antrag auf Zulassung eines Volksbegehrens ist nach Formblatt (§ 47) an den 
 
 (2) Werden bei der Sammlung der Unterschriften Unregelmäßigkeiten festgestellt, so hat die Gemeinde dies zu vermerken.
 
-### § 50 — Ordnung, Zusammenstellung und Einreichen der
-Unterschriftsblätter
+### § 50 — Ordnung, Zusammenstellung und Einreichen der Unterschriftsblätter
 
 (1) Die Unterschriftsblätter sind von den Antragstellern zunächst nach Regierungsbezirken, sodann nach kreisfreien Städten, Kreisen und kreisangehörigen Gemeinden zu ordnen. Sie sind auch dann nach Regierungsbezirken und Kreisen zu ordnen, wenn diese nicht insgesamt zum Neugliederungsraum gehören.
 
@@ -536,8 +702,7 @@ Die Kosten des Zulassungsantrags sowie die Kosten der Zurücknahme und der Ände
 
 Der Gesamteintragungsleiter, die Landeseintragungsleiter, die Kreiseintragungsleiter und ihre Stellvertreter werden für jedes Volksbegehren unverzüglich nach der Bestimmung der Eintragungsfrist ernannt. § 1 Abs. 1 Satz 2 und 3 gilt entsprechend.
 
-### § 54 — Aufforderung zu Vorschlägen für die Berufung der
-Eintragungsausschußbeisitzer
+### § 54 — Aufforderung zu Vorschlägen für die Berufung der Eintragungsausschußbeisitzer
 
 In den öffentlichen Bekanntmachungen (§ 53 Satz 2, § 1 Abs. 1 Satz 2) ist zugleich unter Fristsetzung auf die Möglichkeit hinzuweisen, Eintragungsberechtigte als Beisitzer für die Eintragungsausschüsse und als stellvertretende Beisitzer vorzuschlagen.
 
@@ -627,8 +792,7 @@ Hat ein Eintragungsberechtigter einen Eintragungsschein erhalten, so wird im Ein
 
 (2) Die Beschwerde wird bei der Gemeindebehörde schriftlich oder durch Erklärung zur Niederschrift eingelegt. Die Gemeindebehörde legt die Beschwerde mit den Vorgängen unverzüglich der Rechtsaufsichtsbehörde vor. Diese hat unverzüglich über die Beschwerde zu entscheiden. Die Beschwerdeentscheidung ist dem Beschwerdeführer und der Gemeindebehörde bekanntzugeben.
 
-## 3.: Eintragungsblätter, Eintragungsräume,
-Bekanntmachung
+## 3.: Eintragungsblätter, Eintragungsräume, Bekanntmachung
 
 ### § 68 — Eintragungsblätter
 
@@ -716,6 +880,8 @@ Der Aufsichtsführende sorgt für Ruhe und Ordnung im Eintragungsraum. Er ordnet
 
 2. keinen Eintragungsschein vorlegt, obwohl sich im Eintragungsberechtigtenverzeichnis ein Eintragungsscheinvermerk (§ 66) befindet und er im Eintragungsscheinverzeichnis eingetragen ist.
 
+Im Falle des Satzes 1 Nr. 1 ist der Eintragungswillige darauf hinzuweisen, daß er innerhalb der im § 60 Abs. 1 bezeichneten Frist bei der Gemeindebehörde einen Eintragungsschein beantragen kann, wenn er eintragungsberechtigt ist. Im Falle des Satzes 1 Nr. 2 ist er auf die Bestimmung des § 64 hinzuweisen.
+
 ### § 78 — Eintragung in die Eintragungsblätter
 
 (1) Die Unterschriften dürfen nur auf den amtlichen Eintragungsblättern und nur in den Eintragungsräumen während der festgesetzten Eintragungszeit abgegeben werden.
@@ -748,6 +914,8 @@ Der Inhaber eines Eintragungsscheins nennt seinen Namen, weist sich aus und übe
 
 2. die Eintragungszeit innerhalb der Eintragungsfrist.
 
+Eintragungsräume und Eintragungszeit sind so zu bestimmen, daß jeder Eintragungsberechtigte an dem Volksbegehren teilnehmen kann. Soweit es erforderlich ist, sind die Eintragungsblätter auf Verlangen der Eintragungsberechtigten in deren Zimmern und an deren Betten vorzulegen.
+
 (3) Die Leitung der Einrichtung gibt den Eintragungsberechtigten am Tag vor dem Beginn der Eintragungszeit die Eintragungsräume und die Eintragungszeit bekannt und weist dabei auf die Möglichkeit der Eintragung nach Absatz 2 Satz 3 hin.
 
 (4) Die Öffentlichkeit der Eintragungshandlung soll nach Möglichkeit durch die Anwesenheit anderer Eintragungsberechtigter gewährleistet werden.
@@ -766,14 +934,15 @@ Der Inhaber eines Eintragungsscheins nennt seinen Namen, weist sich aus und übe
 
 2. die Eintragungszeit innerhalb der Eintragungsfrist.
 
+§ 82 Abs. 2 Satz 2 und 3 gilt entsprechend.
+
 (3) Die Gemeindebehörde gibt spätestens einen Tag vor Beginn der Eintragungszeit die Eintragungsorte und die Eintragungszeit bekannt und weist dabei auf die Möglichkeit der Eintragung nach § 82 Abs. 2 Satz 3 hin.
 
 (4) Kann das Eintragungsblatt den Eintragungsberechtigten nicht zur Unterschrift ausgehändigt werden, so wird diese durch die Feststellung der Erklärung ersetzt. § 78 Abs. 2 Satz 2 gilt entsprechend.
 
 (5) Im übrigen gelten die allgemeinen Bestimmungen.
 
-## Fünfter Unterabschnitt: Ermittlung und Feststellung der
-Eintragungsergebnisse
+## Fünfter Unterabschnitt: Ermittlung und Feststellung der Eintragungsergebnisse
 
 ### § 84 — Ermittlung der zum Bundestag Wahlberechtigten
 
@@ -791,6 +960,8 @@ Am letzten Tag der Eintragungsfrist ermittelt die Gemeindebehörde die Zahl der 
 
 4. die Zahl der Eintragungen, gegen deren Gültigkeit der Aufsichtsführende nach den Vorschriften des § 77 Abs. 2 und des § 80 Satz 3 und 4 Bedenken erhoben hat.
 
+Eingetragene, die im Eintragungsberechtigtenverzeichnis gestrichen worden sind, sind als Eintragungsberechtigte nach Satz 1 Nr. 1 mitzuzählen, wenn sie sich vor dem Tag eingetragen haben, an dem die Voraussetzungen für die Streichung im Eintragungsberechtigtenverzeichnis (§ 59 Abs. 3) eingetreten sind.
+
 (2) Der Aufsichtsführende überträgt das nach Absatz 1 ermittelte vorläufige Eintragungsergebnis auf die Schnellmeldung und übermittelt es auf schnellstem Wege der Gemeindebehörde. Während der Übermittlung dürfen die Unterlagen über das Volksbegehren nicht unbeaufsichtigt oder unverschlossen bleiben.
 
 (3) Der Aufsichtsführende verpackt
@@ -803,6 +974,8 @@ Am letzten Tag der Eintragungsfrist ermittelt die Gemeindebehörde die Zahl der 
 
 4. die nach § 77 Abs. 2 Satz 3 und § 80 Satz 4 gefertigte Anlage mit den beigefügten Eintragungsscheinen,
 
+versiegelt das Paket und übergibt es zusammen mit den anderen Unterlagen über das Volksbegehren unverzüglich der Gemeindebehörde.
+
 (4) In Gesamteintragungsbezirken kann gesondert für jeden Teileintragungsbezirk nach den Absätzen 1 bis 3 verfahren werden, soweit das Eintragungsberechtigtenverzeichnis den Teileintragungsbezirken entsprechend geteilt ist. Dies gilt auch, wenn in einem Eintragungsbezirk mehrere Eintragungsräume eingerichtet sind.
 
 (5) In Sondereintragungsbezirken und gesperrten Wohnstätten wird nach Ablauf der für sie bestimmten Eintragungszeit nach den Absätzen 1 bis 3 verfahren. Die Schnellmeldung ist in das zu versiegelnde Paket zu legen. Die Gemeindebehörde öffnet das Paket nicht vor dem Ablauf der Eintragungsfrist. Vor diesem Zeitpunkt darf der Aufsichtsführende das Ergebnis Dritten nicht mitteilen.
@@ -814,6 +987,8 @@ Am letzten Tag der Eintragungsfrist ermittelt die Gemeindebehörde die Zahl der 
 1. die Zahl der Eintragungsberechtigten nach dem Eintragungsberechtigtenverzeichnis um die Zahl der Eintragungsberechtigten, denen nach § 29 Abs. 2 des Gesetzes ein Eintragungsschein erteilt wurde, und
 
 2. das vorläufige Eintragungsergebnis um die Zahl der am letzten Tag der Eintragungsfrist zum Bundestag Wahlberechtigten
+
+und meldet das vorläufige Eintragungsergebnis auf schnellstem Wege dem Kreiseintragungsleiter.
 
 (2) Der Kreiseintragungsleiter ermittelt nach den Schnellmeldungen der Gemeindebehörden das vorläufige Eintragungsergebnis in seinem Kreis oder seiner kreisfreien Stadt und teilt es auf schnellstem Wege dem Landeseintragungsleiter mit. Der Landeseintragungsleiter meldet dem Gesamteintragungsleiter die eingehenden Eintragungsergebnisse aus den Kreisen und kreisfreien Städten sofort und laufend weiter.
 
@@ -839,10 +1014,19 @@ Am letzten Tag der Eintragungsfrist ermittelt die Gemeindebehörde die Zahl der 
 
 2. die Zahl der Eintragungsberechtigten
 
+mit und übersendet ihm zugleich
+
+3. die Eintragungsblätter oder gegebenenfalls die Mitteilung, daß in der Gemeinde keine Eintragungen vorgenommen worden sind,
+
+4. die im Absatz 2 bezeichnete Anlage mit den beigefügten Eintragungsscheinen und
+
+5. die von dem Aufsichtsführenden nach § 77 Abs. 2 Satz 3 und § 80 Satz 4 gefertigte Anlage mit den beigefügten Eintragungsscheinen, soweit diese nicht der im Absatz 2 bezeichneten Anlage beigefügt sind.
+
+§ 85 Abs. 1 Satz 2 gilt entsprechend.
+
 (4) Die Eintragungsscheine, die nicht benutzten Eintragungsblätter und die sonstigen Unterlagen über das Volksbegehren, soweit sie nicht dem Kreiseintragungsleiter übersandt sind, hat die Gemeindebehörde zu verwahren, bis die Vernichtung der Unterlagen zugelassen ist (§ 98 Abs. 1). Sie hat sicherzustellen, daß die Unterlagen Unbefugten nicht zugänglich sind. Auf Anforderung sind die Unterlagen dem Kreiseintragungsleiter vorzulegen.
 
-### § 88 — Ermittlung und Feststellung des Eintragungsergebnisses in den
-Kreisen und kreisfreien Städten
+### § 88 — Ermittlung und Feststellung des Eintragungsergebnisses in den Kreisen und kreisfreien Städten
 
 (1) Der Kreiseintragungsleiter prüft die ihm von der Gemeindebehörde übersandten Unterlagen auf Vollständigkeit und Ordnungsmäßigkeit und legt sie mit einer Zusammenstellung des Eintragungsergebnisses des Kreises oder der kreisfreien Stadt dem Kreiseintragungsausschuß vor. Für die einzelnen Gemeinden sind in der Zusammenstellung Zwischensummen zu bilden.
 
@@ -858,13 +1042,19 @@ Kreisen und kreisfreien Städten
 
 5. die Zahl der ungültigen Eintragungen.
 
+Der Kreiseintragungsausschuß ist berechtigt, rechnerische Berichtigungen an den Feststellungen in den von den Gemeindebehörden übersandten Unterlagen vorzunehmen. Ungeklärte Bedenken vermerkt er in der Niederschrift.
+
 (3) Der Niederschrift über die Sitzung ist eine Zusammenstellung des Eintragungsergebnisses beizufügen, die auch den Vom-Hundert-Satz der gültigen Eintragungen an der Zahl
 
 1. der am letzten Tag der Eintragungsfrist zum Bundestag Wahlberechtigten und
 
-2. der Eintragungsberechtigten sowie
+2. der Eintragungsberechtigten
+
+sowie
 
 3. den Vom-Hundert-Satz der Eintragungen insgesamt an der Zahl der Eintragungsberechtigten
+
+enthalten soll. Für die einzelnen Gemeinden brauchen die im Satz 1 bezeichneten Vom-Hundert-Sätze nicht ausgewiesen zu werden.
 
 (4) § 40 Abs. 4 gilt entsprechend.
 
@@ -874,8 +1064,7 @@ Kreisen und kreisfreien Städten
 
 (2) Der Landeseintragungsausschuß stellt das Eintragungsergebnis im Land mit den im § 88 Abs. 2 Satz 1 Nr. 1 bis 5 bezeichneten Angaben fest. Im übrigen sind § 88 Abs. 2 und 3 und § 41 Abs. 4 entsprechend anzuwenden.
 
-### § 90 — Ermittlung und Feststellung des Eintragungsergebnisses
-im Raum des zugelassenen Volksbegehrens
+### § 90 — Ermittlung und Feststellung des Eintragungsergebnisses im Raum des zugelassenen Volksbegehrens
 
 (1) Der Gesamteintragungsleiter prüft die Niederschriften der Landeseintragungsausschüsse, stellt nach den Niederschriften der Kreiseintragungsausschüsse und der Landeseintragungsausschüsse das Eintragungsergebnis in dem Raum des zugelassenen Volksbegehrens zusammen und erstattet dem Gesamteintragungsausschuß Bericht.
 
@@ -897,8 +1086,7 @@ Die Landeseintragungsleiter und der Gesamteintragungsleiter prüfen, ob das Volk
 
 ## Dritter Abschnitt: Volksbefragung
 
-### § 93 — Abstimmungsbereiche, Geltung der Vorschriften des Ersten
-Abschnitts
+### § 93 — Abstimmungsbereiche, Geltung der Vorschriften des Ersten Abschnitts
 
 (1) Stellt das Gesetz, das Gegenstand der Volksbefragung ist, zwei Änderungsvorschläge zur Wahl, so bilden Gebiete oder Gebietsteile eines betroffenen Landes, soweit sie nach dem Inhalt des einen Änderungsvorschlags zu einem anderen Abstimmungsbereich im Sinne des § 2 des Gesetzes gehören als nach dem Inhalt des anderen Änderungsvorschlags, einen eigenen Abstimmungsbereich. Bei der Feststellung, ob eine Mehrheit für einen Änderungsvorschlag gestimmt hat, wird dieser Abstimmungsbereich demjenigen Abstimmungsbereich zugerechnet, zu dem er nach § 2 des Gesetzes und dem Inhalt des jeweiligen Änderungsvorschlags gehört.
 
@@ -907,6 +1095,8 @@ Abschnitts
 ## Vierter Abschnitt: Schlußbestimmungen
 
 ### § 94 — Öffentliche Bekanntmachung
+
+(1) Die nach dem Gesetz über das Verfahren bei Volksentscheid, Volksbegehren und Volksbefragung nach Artikel 29 Abs. 6 des Grundgesetzes oder nach den auf Grund dieses Gesetzes erlassenen Verordnungen vorgeschriebenen öffentlichen Bekanntmachungen erfolgen, soweit der Bundesminister des Innern, für Bau und Heimat zuständig ist, im Bundesanzeiger, soweit die Kreisabstimmungsleiter zuständig sind, in den Amtsblättern oder Zeitungen, die allgemein für Bekanntmachungen der Kreise und kreisfreien Städte des jeweiligen Gebiets bestimmt sind, soweit die Gemeindebehörden zuständig sind, in ortsüblicher Weise.
 
 (2) Für die öffentliche Bekanntmachung nach § 4 Abs. 3 genügt Aushang am oder im Eingang des Sitzungsgebäudes mit dem Hinweis, daß jedermann Zutritt zu der Sitzung hat.
 
@@ -927,6 +1117,8 @@ Für Zustellungen gilt das Verwaltungszustellungsgesetz des Bundes.
 4. die Vordrucke für die Zusammenstellung der endgültigen Abstimmungsergebnisse,
 
 5. die Vordrucke für die Abstimmungsniederschriften zur Ermittlung und Feststellung des Briefabstimmungsergebnisses
+
+für seinen Kreis oder seine kreisfreie Stadt. Der Kreiseintragungsleiter beschafft für seinen Kreis oder seine kreisfreie Stadt die Eintragungslisten und die Unterlagen für das Volksbegehren, die den im Satz 1 Nr. 1, 3 und 4 bezeichneten Unterlagen entsprechen.
 
 (2) Der Landesabstimmungsleiter beschafft
 
@@ -958,4 +1150,81 @@ Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 ### Schlußformel
 
+Der Bundesminister des Innern
+
 ### Anlage — (zu den §§ 47 und 49)
+
+(Fundstelle des Originaltextes: BGBl. I 1984, 1364 - 1365; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| (Vorderseite) |  |  |
+| --- | --- | --- |
+| An den |  |  |
+| Bundesminister des Innern, für Bau und Heimat |  |  |
+| Postfach 17 02 90 |  |  |
+| 5300 Bonn 1 | Lfd. Nr.: .................. |  |
+
+| Antrag auf Zulassung eines Volksbegehrens |  |  |
+| --- | --- | --- |
+| Die Unterzeichneten, die zum Deutschen Bundestag wahlberechtigt sind, beantragen die Durchführung eines Volksbegehrens folgenden Inhalts: |  |  |
+| Für den zusammenhängenden, abgegrenzten Siedlungs- und Wirtschaftsraum, bestehend aus: |  |  |
+| 1. | den Regierungsbezirken: ..........................................................................................................................................................................................................., |  |
+|  | kreisfreien Städten: ................................................................................, | Kreisen: ....................................................................................... |
+|  | Gemeinden: ............................................................................................ , | (Kreis: .........................................................................................., |
+|  | des Landes ..................................................................................................................................................................................................................................., |  |
+| 2. | den Regierungsbezirken: ............................................................................................................................................................................................................ |  |
+|  | kreisfreien Städten: ................................................................................, | Kreisen: ....................................................................................... |
+|  | Gemeinden: ............................................................................................, | (Kreis:.........................................................................................., |
+|  | des Landes ..................................................................................................................................................................................................................................., |  |
+| soll eine einheitliche Landeszugehörigkeit herbeigeführt werden, indem |  |  |
+| aus den unter Nummer 1 bis ............... genannten Gebietsteilen der Länder ............................................................................................................................ |  |  |
+| ein neues Bundesland ..............................................................................................................................................................................................gebildet wird |  |  |
+| die unter Nr. 2 bis ............. genannten Gebietsteile aus dem Land/den Ländern ....................................................................................................................... |  |  |
+| ausgegliedert und in das Land ........................................................................................................................................................................................................ |  |  |
+| eingegliedert werden. |  |  |
+| Die Unterzeichner dieses Antrags sind seit mindestens drei Monaten Einwohner des oben bezeichneten Neugliederungsraums. |  |  |
+| Vertrauensmann ist: ..................................................................... | Sein Stellvertreter ist: .................................................. |  |
+
+(Rückseite)
+
+(Die Eintragungen sind von dem Unterzeichner persönlich und handschriftlich vorzunehmen)
+
+| Bitte in Druckbuchstaben ausfüllen |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Familienname | Vorname | Geburtstag | Geburtsort | Wohnort, Straße, Nr. (Nur Hauptwohnung!) | Unterschrift |
+| ................................................ | ........................................... | ........................................... | ........................................... | ................................................ | ........................................... |
+| ................................................ | ........................................... | ........................................... | ........................................... | ................................................ | ........................................... |
+| ................................................ | ........................................... | ........................................... | ........................................... | ................................................ | ........................................... |
+| ................................................ | ........................................... | ........................................... | ........................................... | ................................................ | ........................................... |
+
+| Bestätigung der Gemeinde |  |
+| --- | --- |
+|  | Zusammenstellung umfaßt ............ Blätter, die durchnumeriert sind. |
+| Es wird hiermit bestätigt, daß die auf den Blättern mit den laufenden Nummern .......................... eingetragenen Unterzeichner vorstehenden Antrags zum Bundestag wahlberechtigt sind und seit mindestens drei Monaten in dem oben bezeichneten Neugliederungsraum wohnen. Die auf den Blättern mit den laufenden Nummern .................. eingetragenen Unterzeichner sind nicht zum Bundestag wahlberechtigt oder wohnen noch nicht drei Monate in dem oben bezeichneten Neugliederungsraum. Die Zusammenstellung enthält damit die Unterschriften von ........... unterschriftsberechtigten Unterzeichneten. Bei der Sammlung der Unterschriften wurden - folgende - Unregelmäßigkeiten - nicht - festgestellt: |  |
+| ........................................................................................................................................................................................................................................................................................................ |  |
+| ........................................................................................................................................................................................................................................................................................................ |  |
+| ........................................................................................................................................................................................................................................................................................................ |  |
+| ................................................................................................................................................................................. , den ....................................................................................................... |  |
+
+| (Dienststempel) | (Gemeinde) | ........................................................................... |
+| --- | --- | --- |
+|  |  | (Unterschrift) |
+
+Anmerkungen zur Anlage
+
+Es sind nur die Regierungsbezirke aufzuführen, die insgesamt zum Neugliederungsraum gehören. An Stelle von Regierungsbezirken können andere Verwaltungsbezirke - z. B. Siedlungs- oder Planungsverband, Großraum - genannt werden, die mehr als eine kreisfreie Stadt oder einen Kreis umfassen und insgesamt innerhalb des Neugliederungsraumes liegen.
+
+Es sind nur die kreisfreien Städte und Kreise aufzuführen, die nicht zu einem Regierungsbezirk - oder einem anderweitigen Verwaltungsbezirk, wenn ein solcher an Stelle eines Regierungsbezirkes genannt ist - gehören, der insgesamt innerhalb des Neugliederungsraumes liegt.
+
+Es sind nur die Gemeinden aufzuführen, die nicht zu einem Kreis gehören, der insgesamt innerhalb des Neugliederungsraumes liegt.
+
+Unter Nummer 1 ist dasjenige Land aufzuführen, in das gegebenenfalls Gebietsteile eines oder mehrerer anderer Länder eingegliedert werden sollen.
+
+Gebietsteile weiterer von der vorgeschlagenen Neugliederung betroffener Länder sind getrennt für jedes Land unter der fortlaufenden Nummer nach dem Muster der Nummern 1 und 2 aufzuführen.
+
+Hier ist der vorgeschlagene Name des neu zu bildenden Bundeslandes einzusetzen.
+
+Der Zulassungsantrag darf nur eine der beiden Neugliederungsmöglichkeiten nennen.
+
+Auf dem ersten Unterschriftsblatt unterschreibt der Vertrauensmann, auf dem zweiten sein Stellvertreter. Fehlen dieses Angaben, so gilt der Unterzeichner auf dem ersten Unterschriftsblatt als Vertrauensmann, der Unterzeichner auf dem zweiten Unterschriftsblatt als sein Stellvertreter.
+
+Die Gemeinde bestätigt nur einmal auf einem Formblatt für alle Unterschriftsblätter aus der Gemeinde.

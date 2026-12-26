@@ -25,6 +25,8 @@ Im Sinne dieser Verordnung ist:
 
 5. Einführer: eine natürliche oder juristische Person oder eine nicht rechtsfähige Personenvereinigung, die ein Biozid-Produkt in den Geltungsbereich dieser Verordnung verbringt; kein Einführer ist, wer lediglich einen Transitverkehr unter zollamtlicher Überwachung durchführt, soweit keine Be- oder Verarbeitung erfolgt.
 
+Die Begriffsbestimmungen nach Artikel 3 Absatz 1 und 2 der Verordnung (EU) Nr. 528/2012 des Europäischen Parlaments und des Rates vom 22. Mai 2012 über die Bereitstellung auf dem Markt und die Verwendung von Biozidprodukten (ABl. L 167 vom 27.6.2012, S. 1; L 303 vom 20.11.2015, S. 109; L 280 vom 28.10.2017, S. 57), die zuletzt durch die Verordnung (EU) 2019/1825 vom 8. August 2019 (ABl. L 279 vom 31.10.2019, S. 19) geändert worden ist, in der jeweils geltenden Fassung, gelten ergänzend.
+
 ## Abschnitt 2: Meldung von Biozid-Produkten
 
 ### § 3 — Aufbringen und Angabe der Registriernummer
@@ -45,11 +47,23 @@ Im Sinne dieser Verordnung ist:
 
 3. die Produktarten nach Anhang V der Verordnung (EU) Nr. 528/2012, denen das Biozid-Produkt zuzuordnen ist, und
 
-4. die Bezeichnung der in dem Biozid-Produkt enthaltenen Biozid-Wirkstoffe unter Angabe a)der Wirkstoffkonzentration undb)wenn vorhanden, aa)der Chemical Abstract Service-Nummer (CAS-Nummer) entsprechend dem Eintrag in Anhang II der Delegierten Verordnung (EU) Nr. 1062/2014 der Kommission vom 4. August 2014 über das Arbeitsprogramm zur systematischen Prüfung aller in Biozidprodukten enthaltenen alten Wirkstoffe gemäß der Verordnung (EU) Nr. 528/2012 des Europäischen Parlaments und des Rates (ABl. L 294 vom 10.10.2014, S. 1; L 198 vom 28.7.2015, S. 28), die zuletzt durch die Delegierte Verordnung (EU) 2019/227 der Kommission vom 28. November 2018 (ABl. L 37 vom 8.2.2019, S. 1; L 249 vom 26.9.2019, S. 39) geändert worden ist, in der jeweils geltenden Fassung, undbb)der EG-Nummer entsprechend dem Eintrag in Anhang II der Delegierten Verordnung (EU) Nr. 1062/2014, der Wirkstoffkonzentration und wenn vorhanden, aa)der Chemical Abstract Service-Nummer (CAS-Nummer) entsprechend dem Eintrag in Anhang II der Delegierten Verordnung (EU) Nr. 1062/2014 der Kommission vom 4. August 2014 über das Arbeitsprogramm zur systematischen Prüfung aller in Biozidprodukten enthaltenen alten Wirkstoffe gemäß der Verordnung (EU) Nr. 528/2012 des Europäischen Parlaments und des Rates (ABl. L 294 vom 10.10.2014, S. 1; L 198 vom 28.7.2015, S. 28), die zuletzt durch die Delegierte Verordnung (EU) 2019/227 der Kommission vom 28. November 2018 (ABl. L 37 vom 8.2.2019, S. 1; L 249 vom 26.9.2019, S. 39) geändert worden ist, in der jeweils geltenden Fassung, undbb)der EG-Nummer entsprechend dem Eintrag in Anhang II der Delegierten Verordnung (EU) Nr. 1062/2014, der Chemical Abstract Service-Nummer (CAS-Nummer) entsprechend dem Eintrag in Anhang II der Delegierten Verordnung (EU) Nr. 1062/2014 der Kommission vom 4. August 2014 über das Arbeitsprogramm zur systematischen Prüfung aller in Biozidprodukten enthaltenen alten Wirkstoffe gemäß der Verordnung (EU) Nr. 528/2012 des Europäischen Parlaments und des Rates (ABl. L 294 vom 10.10.2014, S. 1; L 198 vom 28.7.2015, S. 28), die zuletzt durch die Delegierte Verordnung (EU) 2019/227 der Kommission vom 28. November 2018 (ABl. L 37 vom 8.2.2019, S. 1; L 249 vom 26.9.2019, S. 39) geändert worden ist, in der jeweils geltenden Fassung, und der EG-Nummer entsprechend dem Eintrag in Anhang II der Delegierten Verordnung (EU) Nr. 1062/2014,
+4. die Bezeichnung der in dem Biozid-Produkt enthaltenen Biozid-Wirkstoffe unter Angabe
+
+a) der Wirkstoffkonzentration und
+
+b) wenn vorhanden,
+
+aa) der Chemical Abstract Service-Nummer (CAS-Nummer) entsprechend dem Eintrag in Anhang II der Delegierten Verordnung (EU) Nr. 1062/2014 der Kommission vom 4. August 2014 über das Arbeitsprogramm zur systematischen Prüfung aller in Biozidprodukten enthaltenen alten Wirkstoffe gemäß der Verordnung (EU) Nr. 528/2012 des Europäischen Parlaments und des Rates (ABl. L 294 vom 10.10.2014, S. 1; L 198 vom 28.7.2015, S. 28), die zuletzt durch die Delegierte Verordnung (EU) 2019/227 der Kommission vom 28. November 2018 (ABl. L 37 vom 8.2.2019, S. 1; L 249 vom 26.9.2019, S. 39) geändert worden ist, in der jeweils geltenden Fassung, und
+
+bb) der EG-Nummer entsprechend dem Eintrag in Anhang II der Delegierten Verordnung (EU) Nr. 1062/2014,
 
 5. das Datum der Antragstellung eines in § 28 Absatz 8 Satz 2 Nummer 2 oder Nummer 3 des Chemikaliengesetzes genannten Antrags und die dazugehörige bei der Antragstellung vergebene Fallnummer, sofern ein solcher Antrag gestellt wurde,
 
-6. die Angabe, wer gemäß Listung nach Artikel 95 Absatz 1 Unterabsatz 1 der Verordnung (EU) Nr. 528/2012 für die Produktart oder die Produktarten, denen das Biozid-Produkt zuzuordnen ist, handelt als a)Stofflieferant des Wirkstoffs, aus dem das Biozid-Produkt besteht, den es enthält oder den es erzeugt, oderb)Produktlieferant des Biozid-Produkts, Stofflieferant des Wirkstoffs, aus dem das Biozid-Produkt besteht, den es enthält oder den es erzeugt, oder Produktlieferant des Biozid-Produkts,
+6. die Angabe, wer gemäß Listung nach Artikel 95 Absatz 1 Unterabsatz 1 der Verordnung (EU) Nr. 528/2012 für die Produktart oder die Produktarten, denen das Biozid-Produkt zuzuordnen ist, handelt als
+
+a) Stofflieferant des Wirkstoffs, aus dem das Biozid-Produkt besteht, den es enthält oder den es erzeugt, oder
+
+b) Produktlieferant des Biozid-Produkts,
 
 7. die Bestätigung, dass das Biozid-Produkt die ihm durch die Produktbezeichnung, die Gebrauchsanleitung oder die Produktwerbung zugeschriebene Wirkung hat.
 
@@ -63,7 +77,13 @@ Die Bundesstelle für Chemikalien erteilt die Registriernummer spätestens inner
 
 3. der in der Meldung angegebene Stofflieferant oder Produktlieferant für das Biozid-Produkt in der Liste nach Artikel 95 Absatz 1 Unterabsatz 1 der Verordnung (EU) Nr. 528/2012 mit der Produktart oder den Produktarten des Biozid-Produkts aufgeführt ist und
 
-4. alle in der Meldung genannten Produktarten a)den in Anhang II der Delegierten Verordnung (EU) Nr. 1062/2014 für den betreffenden Wirkstoff genannten Produktarten entsprechen, sofern der jeweilige Wirkstoff darin aufgeführt ist, oderb)den Produktarten, für die der betreffende Wirkstoff gemäß Artikel 18 der Delegierten Verordnung (EU) Nr. 1062/2014 in das Prüfprogramm einbezogen wurde, entsprechen. den in Anhang II der Delegierten Verordnung (EU) Nr. 1062/2014 für den betreffenden Wirkstoff genannten Produktarten entsprechen, sofern der jeweilige Wirkstoff darin aufgeführt ist, oder den Produktarten, für die der betreffende Wirkstoff gemäß Artikel 18 der Delegierten Verordnung (EU) Nr. 1062/2014 in das Prüfprogramm einbezogen wurde, entsprechen.
+4. alle in der Meldung genannten Produktarten
+
+a) den in Anhang II der Delegierten Verordnung (EU) Nr. 1062/2014 für den betreffenden Wirkstoff genannten Produktarten entsprechen, sofern der jeweilige Wirkstoff darin aufgeführt ist, oder
+
+b) den Produktarten, für die der betreffende Wirkstoff gemäß Artikel 18 der Delegierten Verordnung (EU) Nr. 1062/2014 in das Prüfprogramm einbezogen wurde, entsprechen.
+
+Die Erteilung der Registriernummer nach Satz 1 kann vollständig durch automatische Einrichtungen erfolgen.
 
 ### § 6 — Aktualisierung und Bestätigung der Meldung
 
@@ -95,7 +115,13 @@ Regelt die Zulassung eines Biozid-Produkts, dass das Biozid-Produkt nur durch be
 
 1. Biozid-Produkte, wenn eine oder mehrere Verwendungen dieser Produkte gemäß der durch die Zulassung vorgegebenen Kennzeichnung nicht durch die breite Öffentlichkeit gestattet sind.
 
-2. Biozid-Produkte, die nicht unter Nummer 1 fallen und die den folgenden Produktarten des Anhangs V der Verordnung (EU) Nr. 528/2012 zuzuordnen sind: a)Produktart 14 „Rodentizide“ (Produkte zur Bekämpfung von Mäusen, Ratten und anderen Nagetieren durch andere Mittel als Fernhaltung oder Köderung),b)Produktart 18 „Insektizide, Akarizide und Produkte gegen andere Arthropoden“ (Produkte zur Bekämpfung von Arthropoden (zum Beispiel Insekten, Spinnentiere und Schalentiere) durch andere Mittel als Fernhaltung oder Köderung) sowiec)Produktart 21 „Antifouling-Produkte“ (Produkte zur Bekämpfung des Wachstums und der Ansiedlung von bewuchsbildenden Organismen (Mikroben und höhere Pflanzen- und Tierarten) an Wasserfahrzeugen, Ausrüstung für die Aquakultur und anderen im Wasser eingesetzten Bauten). Produktart 14 „Rodentizide“ (Produkte zur Bekämpfung von Mäusen, Ratten und anderen Nagetieren durch andere Mittel als Fernhaltung oder Köderung), Produktart 18 „Insektizide, Akarizide und Produkte gegen andere Arthropoden“ (Produkte zur Bekämpfung von Arthropoden (zum Beispiel Insekten, Spinnentiere und Schalentiere) durch andere Mittel als Fernhaltung oder Köderung) sowie Produktart 21 „Antifouling-Produkte“ (Produkte zur Bekämpfung des Wachstums und der Ansiedlung von bewuchsbildenden Organismen (Mikroben und höhere Pflanzen- und Tierarten) an Wasserfahrzeugen, Ausrüstung für die Aquakultur und anderen im Wasser eingesetzten Bauten).
+2. Biozid-Produkte, die nicht unter Nummer 1 fallen und die den folgenden Produktarten des Anhangs V der Verordnung (EU) Nr. 528/2012 zuzuordnen sind:
+
+a) Produktart 14 „Rodentizide“ (Produkte zur Bekämpfung von Mäusen, Ratten und anderen Nagetieren durch andere Mittel als Fernhaltung oder Köderung),
+
+b) Produktart 18 „Insektizide, Akarizide und Produkte gegen andere Arthropoden“ (Produkte zur Bekämpfung von Arthropoden (zum Beispiel Insekten, Spinnentiere und Schalentiere) durch andere Mittel als Fernhaltung oder Köderung) sowie
+
+c) Produktart 21 „Antifouling-Produkte“ (Produkte zur Bekämpfung des Wachstums und der Ansiedlung von bewuchsbildenden Organismen (Mikroben und höhere Pflanzen- und Tierarten) an Wasserfahrzeugen, Ausrüstung für die Aquakultur und anderen im Wasser eingesetzten Bauten).
 
 (2) Biozid-Produkte, die nicht Absatz 1 unterfallen und die den folgenden Produktarten des Anhangs V der Verordnung (EU) Nr. 528/2012 zuzuordnen sind, dürfen nur angeboten und abgegeben werden, wenn durch organisatorische Maßnahmen sichergestellt ist, dass vor Abschluss des Kaufvertrags durch eine Person, die die Anforderungen des § 13 erfüllt, ein Abgabegespräch mit den Inhalten des § 11 Absatz 2 Nummer 2 stattfindet und § 11 Absatz 2 Nummer 1 eingehalten wird:
 
@@ -115,7 +141,17 @@ Regelt die Zulassung eines Biozid-Produkts, dass das Biozid-Produkt nur durch be
 
 1. der abgebenden Person bekannt ist oder sie sich vom Erwerber hat bestätigen oder durch Vorlage entsprechender Unterlagen nachweisen lassen, dass dieser zu der in der Zulassung genannten Verwenderkategorie gehört und die Biozid-Produkte in bestimmungsgemäßer und sachgerechter Weise verwenden will,
 
-2. im Falle von Biozid-Produkten nach § 10 Absatz 1 Nummer 2 die abgebende Person den Erwerber im Rahmen eines Abgabegesprächs unterrichtet hat über a)mögliche präventive Maßnahmen zur Bekämpfung von Schadorganismen sowie mögliche alternative Maßnahmen mit geringem Risiko,b)die bestimmungsgemäße und sachgerechte Anwendung des Biozid-Produkts gemäß der Gebrauchsanweisung, insbesondere über Verbote und Beschränkungen,c)die mit der Verwendung des Biozid-Produkts verbundenen Risiken und mögliche Risikominderungsmaßnahmen,d)die notwendigen Vorsichtsmaßnahmen beim bestimmungsgemäßen Gebrauch und für den Fall des unvorhergesehenen Verschüttens oder Freisetzens sowiee)die sachgerechte Lagerung und ordnungsgemäße Entsorgung. mögliche präventive Maßnahmen zur Bekämpfung von Schadorganismen sowie mögliche alternative Maßnahmen mit geringem Risiko, die bestimmungsgemäße und sachgerechte Anwendung des Biozid-Produkts gemäß der Gebrauchsanweisung, insbesondere über Verbote und Beschränkungen, die mit der Verwendung des Biozid-Produkts verbundenen Risiken und mögliche Risikominderungsmaßnahmen, die notwendigen Vorsichtsmaßnahmen beim bestimmungsgemäßen Gebrauch und für den Fall des unvorhergesehenen Verschüttens oder Freisetzens sowie die sachgerechte Lagerung und ordnungsgemäße Entsorgung.
+2. im Falle von Biozid-Produkten nach § 10 Absatz 1 Nummer 2 die abgebende Person den Erwerber im Rahmen eines Abgabegesprächs unterrichtet hat über
+
+a) mögliche präventive Maßnahmen zur Bekämpfung von Schadorganismen sowie mögliche alternative Maßnahmen mit geringem Risiko,
+
+b) die bestimmungsgemäße und sachgerechte Anwendung des Biozid-Produkts gemäß der Gebrauchsanweisung, insbesondere über Verbote und Beschränkungen,
+
+c) die mit der Verwendung des Biozid-Produkts verbundenen Risiken und mögliche Risikominderungsmaßnahmen,
+
+d) die notwendigen Vorsichtsmaßnahmen beim bestimmungsgemäßen Gebrauch und für den Fall des unvorhergesehenen Verschüttens oder Freisetzens sowie
+
+e) die sachgerechte Lagerung und ordnungsgemäße Entsorgung.
 
 (3) Weitergehende Regelungen nach der Chemikalien-Verbotsverordnung bleiben unberührt.
 
@@ -148,6 +184,8 @@ Erfolgt die Abgabe im Online-Handel oder sonst im Versandwege, gelten § 10 Absa
 1. ob die Bekämpfung der betreffenden Wirbeltierart durch den Einsatz eines Biozid-Produkts zwingend erforderlich ist und
 
 2. in welchem Ausmaß Auswirkungen auf Nichtzielorganismen vermieden werden.
+
+Die Zulassung ist auf die Verwendung durch geschulte berufsmäßige Verwender zu begrenzen.
 
 (2) Absatz 1 gilt auch für Anträge auf gegenseitige Anerkennung nach Artikel 32 der Verordnung (EU) Nr. 528/2012.
 
@@ -183,7 +221,13 @@ Biozid-Produkte, die Wirkstoffe enthalten, die ein Ausschlusskriterium nach Arti
 
 1. entgegen § 3 Absatz 2 oder § 10 Absatz 1 oder 2 ein Biozid-Produkt anbietet oder
 
-2. entgegen a)§ 9 Satz 1, § 10 Absatz 1 oder § 11 Absatz 1 oderb)§ 10 Absatz 2 oder § 11 Absatz 2, jeweils auch in Verbindung mit § 12,ein Biozid-Produkt abgibt. § 9 Satz 1, § 10 Absatz 1 oder § 11 Absatz 1 oder § 10 Absatz 2 oder § 11 Absatz 2, jeweils auch in Verbindung mit § 12,
+2. entgegen
+
+a) § 9 Satz 1, § 10 Absatz 1 oder § 11 Absatz 1 oder
+
+b) § 10 Absatz 2 oder § 11 Absatz 2, jeweils auch in Verbindung mit § 12,
+
+ein Biozid-Produkt abgibt.
 
 (2) Ordnungswidrig im Sinne des § 26 Absatz 1 Nummer 10a des Chemikaliengesetzes handelt, wer vorsätzlich oder fahrlässig
 

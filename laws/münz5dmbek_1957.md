@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5
-Deutschen Mark
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5 Deutschen Mark
 
 **Abkürzung:** Münz5DMBek 1957
 **Ausfertigungsdatum:** 1957-11-12
@@ -26,4 +25,10 @@ Deutschen Mark
 
 ### Schlußformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Inhalt: nicht darstellbare Abbildung)
+
+Fundstelle: BGBl I 1957, 1793

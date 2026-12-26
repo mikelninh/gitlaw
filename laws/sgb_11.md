@@ -2,11 +2,376 @@
 
 **Abkürzung:** SGB 11
 **Ausfertigungsdatum:** 1994-05-26
-**Stand:** Zuletzt geändert durch Art. 12 G v. 22.12.2025 I Nr. 355
+**Stand:** Zuletzt geändert durch Art. 2c G v. 24.7.2026 I Nr. 228
+**Hinweis:** Bek. v. 16.9.2026 I Nr. 282 ist berücksichtigt
 
 ---
 
 ### Inhaltsübersicht
+
+| Erstes Kapitel |  |
+| --- | --- |
+| Allgemeine Vorschriften |  |
+| § 1 | Soziale Pflegeversicherung |
+| § 2 | Selbstbestimmung |
+| § 3 | Vorrang der häuslichen Pflege |
+| § 4 | Art und Umfang der Leistungen |
+| § 5 | Prävention in Pflegeeinrichtungen und in der häuslichen Pflege, Vorrang von Prävention und medizinischer Rehabilitation |
+| § 6 | Eigenverantwortung |
+| § 7 | Aufklärung, Auskunft |
+| § 7a | Pflegeberatung |
+| § 7b | Personalbemessung in vollstationären Pflegeeinrichtungen |
+| § 7c | Pflegestützpunkte, Verordnungsermächtigung |
+| § 8 | Gemeinsame Verantwortung |
+| § 8a | Gemeinsame Empfehlungen zur pflegerischen Versorgung |
+| § 9 | Aufgaben der Länder |
+| § 10 | Berichtspflichten des Bundes und der Länder |
+| § 11 | Rechte und Pflichten der Pflegeeinrichtungen |
+| § 12 | Aufgaben der Pflegekassen |
+| § 13 | Verhältnis der Leistungen der Pflegeversicherung zu anderen Sozialleistungen |
+| Zweites Kapitel |  |
+| Leistungsberechtigter Personenkreis, Verfahren zur Feststellung der Pflegebedürftigkeit und Berichtspflichten, Begriff der Pflegeperson |  |
+| § 14 | Begriff der Pflegebedürftigkeit |
+| § 15 | Ermittlung des Grades der Pflegebedürftigkeit, Begutachtungsinstrument |
+| § 16 | Verordnungsermächtigung |
+| § 17 | Richtlinien des Medizinischen Dienstes Bund; Richtlinien der Pflegekassen |
+| § 17a | Richtlinien zur Empfehlung von Pflegehilfsmitteln und Hilfsmitteln nach § 40 Absatz 6 |
+| § 18 | Beauftragung der Begutachtung |
+| § 18a | Begutachtungsverfahren |
+| § 18b | Inhalt und Übermittlung des Gutachtens |
+| § 18c | Entscheidung über den Antrag, Fristen |
+| § 18d | Berichtspflichten und Statistik zum Verfahren zur Feststellung der Pflegebedürftigkeit |
+| § 18e | Weiterentwicklung des Verfahrens zur Pflegebegutachtung durch Modellvorhaben, Studien und wissenschaftliche Expertisen |
+| § 19 | Begriff der Pflegeperson |
+| Drittes Kapitel |  |
+| Versicherungspflichtiger Personenkreis |  |
+| § 20 | Versicherungspflicht in der sozialen Pflegeversicherung für Mitglieder der gesetzlichen Krankenversicherung |
+| § 21 | Versicherungspflicht in der sozialen Pflegeversicherung für sonstige Personen |
+| § 21a | Versicherungspflicht in der sozialen Pflegeversicherung bei Mitgliedern von Solidargemeinschaften |
+| § 22 | Befreiung von der Versicherungspflicht |
+| § 23 | Versicherungspflicht für Versicherte der privaten Krankenversicherungsunternehmen |
+| § 24 | Versicherungspflicht der Abgeordneten |
+| § 25 | Familienversicherung |
+| § 26 | Weiterversicherung |
+| § 26a | Beitrittsrecht |
+| § 27 | Kündigung eines privaten Pflegeversicherungsvertrages |
+| Viertes Kapitel |  |
+| Leistungen der Pflegeversicherung |  |
+| Erster Abschnitt |  |
+| Übersicht über die Leistungen |  |
+| § 28 | Leistungsarten, Grundsätze |
+| § 28a | Leistungen bei Pflegegrad 1 |
+| Zweiter Abschnitt |  |
+| Gemeinsame Vorschriften |  |
+| § 29 | Wirtschaftlichkeitsgebot |
+| § 30 | Dynamisierung |
+| § 31 | Vorrang der Rehabilitation vor Pflege |
+| § 32 | Vorläufige Leistungen zur medizinischen Rehabilitation |
+| § 33 | Leistungsvoraussetzungen |
+| § 33a | Leistungsausschluss |
+| § 34 | Ruhen der Leistungsansprüche |
+| § 35 | Erlöschen der Leistungsansprüche |
+| § 35a | Teilnahme an einem Persönlichen Budget nach § 29 des Neunten Buches |
+| Dritter Abschnitt |  |
+| Leistungen |  |
+| Erster Titel |  |
+| Leistungen bei häuslicher Pflege |  |
+| § 36 | Pflegesachleistung |
+| § 37 | Pflegegeld für selbst beschaffte Pflegehilfen |
+| § 38 | Kombination von Geldleistung und Sachleistung (Kombinationsleistung) |
+| § 38a | (weggefallen) |
+| § 39 | Verhinderungspflege |
+| § 39a | Ergänzende Unterstützung bei Nutzung von digitalen Pflegeanwendungen |
+| § 40 | Pflegehilfsmittel und wohnumfeldverbessernde Maßnahmen |
+| § 40a | Digitale Pflegeanwendungen |
+| § 40b | Leistungsanspruch beim Einsatz digitaler Pflegeanwendungen |
+| Zweiter Titel |  |
+| Teilstationäre Pflege und Kurzzeitpflege |  |
+| § 41 | Tagespflege und Nachtpflege |
+| § 42 | Kurzzeitpflege |
+| Dritter Titel |  |
+| Gemeinsamer Jahresbetrag für Verhinderungspflege und Kurzzeitpflege |  |
+| § 42a | Gemeinsamer Jahresbetrag |
+| Vierter Titel |  |
+| Pflegerische Versorgung bei Vorsorge- oder Rehabilitationsmaßnahmen der Pflegeperson |  |
+| § 42b | Versorgung Pflegebedürftiger bei Inanspruchnahme von Vorsorge- oder Rehabilitationsleistungen durch die Pflegeperson |
+| Fünfter Titel |  |
+| Vollstationäre Pflege |  |
+| § 43 | Inhalt der Leistung |
+| Sechster Titel |  |
+| Pauschalleistung für die Pflege von Menschen mit Behinderungen |  |
+| § 43a | Inhalt der Leistungen |
+| Siebter Titel |  |
+| Zusätzliche Betreuung und Aktivierung in stationären Pflegeeinrichtungen |  |
+| § 43b | Inhalt der Leistung |
+| Achter Titel |  |
+| Pflegebedingter Eigenanteil bei vollstationärer Pflege |  |
+| § 43c | Begrenzung des Eigenanteils an den pflegebedingten Aufwendungen |
+| Vierter Abschnitt |  |
+| Leistungen für Pflegepersonen |  |
+| § 44 | Leistungen zur sozialen Sicherung der Pflegepersonen |
+| § 44a | Zusätzliche Leistungen bei Pflegezeit und kurzzeitiger Arbeitsverhinderung |
+| § 45 | Pflegekurse für Angehörige und ehrenamtliche Pflegepersonen |
+| Fünfter Abschnitt |  |
+| Angebote zur Unterstützung im Alltag; Weitere Leistungen bei häuslicher Pflege; Förderung der Weiterentwicklung der Versorgungsstrukturen, des Ehrenamts, der Selbsthilfe und der Zusammenarbeit in regionalen Netzwerken |  |
+| § 45a | Angebote zur Unterstützung im Alltag, Umwandlung des ambulanten Sachleistungsbetrags (Umwandlungsanspruch), Verordnungsermächtigung |
+| § 45b | Entlastungsbetrag |
+| § 45c | Förderung der Weiterentwicklung der Versorgungsstrukturen und des Ehrenamts, Verordnungsermächtigung |
+| § 45d | Förderung der Selbsthilfe in der Pflege, Verordnungsermächtigung |
+| § 45e | Förderung der Zusammenarbeit in regionalen Netzwerken |
+| Sechster Abschnitt |  |
+| Leistungen in ambulant betreuten Wohngruppen und in gemeinschaftlichen Wohnformen |  |
+| § 45f | Zusätzliche Leistungen für Pflegebedürftige in ambulant betreuten Wohngruppen |
+| § 45g | Anschubfinanzierung zur Gründung von ambulant betreuten Wohngruppen |
+| § 45h | Leistungen in gemeinschaftlichen Wohnformen mit Verträgen zur pflegerischen Versorgung gemäß § 92c |
+| Fünftes Kapitel |  |
+| Organisation |  |
+| Erster Abschnitt |  |
+| Träger der Pflegeversicherung |  |
+| § 46 | Pflegekassen |
+| § 47 | Satzung |
+| § 47a | Stellen zur Bekämpfung von Fehlverhalten im Gesundheitswesen |
+| § 47b | Aufgabenerledigung durch Dritte |
+| Zweiter Abschnitt |  |
+| Zuständigkeit, Mitgliedschaft |  |
+| § 48 | Zuständigkeit für Versicherte einer Krankenkasse und sonstige Versicherte |
+| § 49 | Mitgliedschaft |
+| Dritter Abschnitt |  |
+| Meldungen |  |
+| § 50 | Melde- und Auskunftspflichten bei Mitgliedern der sozialen Pflegeversicherung |
+| § 51 | Meldungen bei Mitgliedern der privaten Pflegeversicherung |
+| Vierter Abschnitt |  |
+| Wahrnehmung der Verbandsaufgaben |  |
+| § 52 | Aufgaben auf Landesebene |
+| § 53 | Aufgaben auf Bundesebene |
+| § 53a | Beauftragung von anderen unabhängigen Gutachtern durch die Pflegekassen im Verfahren zur Feststellung der Pflegebedürftigkeit |
+| § 53b | Richtlinien zur Qualifikation und zu den Aufgaben zusätzlicher Betreuungskräfte |
+| Fünfter Abschnitt |  |
+| Medizinische Dienste, Medizinischer Dienst Bund |  |
+| § 53c | Medizinische Dienste, Medizinischer Dienst Bund, Übergangsregelung |
+| § 53d | Aufgaben des Medizinischen Dienstes Bund |
+| Sechstes Kapitel |  |
+| Finanzierung |  |
+| Erster Abschnitt |  |
+| Beiträge |  |
+| § 54 | Grundsatz |
+| § 55 | Beitragssatz, Beitragsbemessungsgrenze, Verordnungsermächtigung |
+| § 55a | Automatisiertes Übermittlungsverfahren zur Erhebung und zum Nachweis der Elterneigenschaft sowie der Anzahl der berücksichtigungsfähigen Kinder für die Beitragssatzermittlung> |
+| § 55b | Meldung der Pflegekasse im Verfahren nach § 55a bei Selbstzahlern |
+| § 56 | Beitragsfreiheit |
+| § 57 | Beitragspflichtige Einnahmen |
+| § 58 | Tragung der Beiträge bei versicherungspflichtig Beschäftigten |
+| § 59 | Beitragstragung bei anderen Mitgliedern |
+| § 59a | Berücksichtigung des Beitragsabschlags für Eltern bei der Beitragstragung |
+| § 60 | Beitragszahlung |
+| Zweiter Abschnitt |  |
+| Beitragszuschüsse |  |
+| § 61 | Beitragszuschüsse für freiwillige Mitglieder der gesetzlichen Krankenversicherung und Privatversicherte |
+| Dritter Abschnitt |  |
+| Bundesmittel |  |
+| § 61a | Beteiligung des Bundes an Aufwendungen |
+| Vierter Abschnitt |  |
+| Verwendung und Verwaltung der Mittel |  |
+| § 62 | Mittel der Pflegekasse |
+| § 63 | Betriebsmittel |
+| § 64 | Rücklage |
+| Fünfter Abschnitt |  |
+| Ausgleichsfonds, Finanzausgleich |  |
+| § 65 | Ausgleichsfonds |
+| § 66 | Finanzausgleich |
+| § 67 | Monatlicher Ausgleich |
+| § 68 | Jahresausgleich |
+| Siebtes Kapitel |  |
+| Beziehungen der Pflegekassen zu den Leistungserbringern |  |
+| Erster Abschnitt |  |
+| Allgemeine Grundsätze |  |
+| § 69 | Sicherstellungsauftrag |
+| § 70 | Beitragssatzstabilität |
+| Zweiter Abschnitt |  |
+| Beziehungen zu den Pflegeeinrichtungen |  |
+| § 71 | Pflegeeinrichtungen |
+| § 72 | Zulassung zur Pflege durch Versorgungsvertrag |
+| § 73 | Abschluß von Versorgungsverträgen |
+| § 73a | Beeinträchtigungen bei Versorgungsverträgen |
+| § 74 | Kündigung von Versorgungsverträgen |
+| § 75 | Rahmenverträge, Bundesempfehlungen und -vereinbarungen über die pflegerische Versorgung |
+| § 76 | Schiedsstelle |
+| Dritter Abschnitt |  |
+| Beziehungen zu sonstigen Leistungserbringern |  |
+| § 77 | Häusliche Pflege durch Einzelpersonen |
+| § 78 | Verträge über Pflegehilfsmittel, Pflegehilfsmittelverzeichnis und Empfehlungen zu wohnumfeldverbessernden Maßnahmen |
+| § 78a | Verträge über digitale Pflegeanwendungen und Verzeichnis für digitale Pflegeanwendungen, Verordnungsermächtigung |
+| Vierter Abschnitt |  |
+| Wirtschaftlichkeitsprüfungen |  |
+| § 79 | Wirtschaftlichkeits- und Abrechnungsprüfungen |
+| § 80 | (weggefallen) |
+| § 80a | (weggefallen) |
+| § 81 | Verfahrensregelungen |
+| Achtes Kapitel |  |
+| Pflegevergütung |  |
+| Erster Abschnitt |  |
+| Allgemeine Vorschriften |  |
+| § 82 | Finanzierung der Pflegeeinrichtungen |
+| § 82a | Ausbildungsvergütung |
+| § 82b | Ehrenamtliche Unterstützung |
+| § 82c | Wirtschaftlichkeit von Personalaufwendungen |
+| § 83 | Verordnung zur Regelung der Pflegevergütung |
+| Zweiter Abschnitt |  |
+| Vergütung der stationären Pflegeleistungen |  |
+| § 84 | Bemessungsgrundsätze |
+| § 85 | Pflegesatzverfahren |
+| § 86 | Pflegesatzkommission |
+| § 86a | Verfahrensleitlinien für die Vergütungsverhandlungen und -vereinbarungen |
+| § 87 | Unterkunft und Verpflegung |
+| § 87a | Berechnung und Zahlung des Heimentgelts |
+| § 87b | (weggefallen) |
+| § 88 | Zusatzleistungen |
+| § 88a | Wirtschaftlich tragfähige Vergütung für Kurzzeitpflege |
+| Dritter Abschnitt |  |
+| Vergütung der ambulanten Pflegeleistungen |  |
+| § 89 | Grundsätze für die Vergütungsregelung |
+| § 90 | Gebührenordnung für ambulante Pflegeleistungen |
+| Vierter Abschnitt |  |
+| Kostenerstattung, Pflegeheimvergleich |  |
+| § 91 | Kostenerstattung |
+| § 92 | (weggefallen) |
+| § 92a | Pflegeheimvergleich |
+| Fünfter Abschnitt |  |
+| Integrierte Versorgung und Verträge zur pflegerischen Versorgung in gemeinschaftlichen Wohnformen |  |
+| § 92b | Integrierte Versorgung |
+| § 92c | Verträge zur pflegerischen Versorgung in gemeinschaftlichen Wohnformen |
+| § 92d | Alternative Überleitung der Pflegesätze |
+| § 92e | Verfahren für die Umrechnung |
+| § 92f | Pflichten der Beteiligten |
+| Neuntes Kapitel |  |
+| Datenschutz, Statistik und Interopertabilität |  |
+| Erster Abschnitt |  |
+| Informationsgrundlagen |  |
+| Erster Titel |  |
+| Grundsätze der Datenverarbeitung |  |
+| § 93 | Anzuwendende Vorschriften |
+| § 94 | Personenbezogene Daten bei den Pflegekassen |
+| § 95 | Personenbezogene Daten bei den Verbänden der Pflegekassen |
+| § 96 | Gemeinsame Verarbeitung personenbezogener Daten |
+| § 97 | Personenbezogene Daten beim Medizinischen Dienst |
+| § 97a | Qualitätssicherung durch Sachverständige |
+| § 97b | Personenbezogene Daten bei den nach heimrechtlichen Vorschriften zuständigen Aufsichtsbehörden und den Trägern der Sozialhilfe |
+| § 97c | Qualitätssicherung durch den Prüfdienst des Verbandes der privaten Krankenversicherung e. V. |
+| § 97d | Begutachtung durch unabhängige Gutachter |
+| § 98 | Forschungsvorhaben |
+| Zweiter Titel |  |
+| Informationsgrundlagen der Pflegekassen |  |
+| § 99 | Versichertenverzeichnis |
+| § 100 | Nachweispflicht bei Familienversicherung |
+| § 101 | Pflegeversichertennummer |
+| § 102 | Angaben über Leistungsvoraussetzungen |
+| § 103 | Kennzeichen für Leistungsträger und Leistungserbringer |
+| § 103a | IT-Sicherheit der Pflegekassen |
+| Zweiter Abschnitt |  |
+| Übermittlung von Leistungsdaten, Nutzung der Telematikinfrastruktur |  |
+| § 104 | Pflichten der Leistungserbringer |
+| § 105 | Abrechnung pflegerischer Leistungen |
+| § 106 | Abweichende Vereinbarungen |
+| § 106a | Mitteilungspflichten |
+| § 106b | Finanzierung der Einbindung der Pflegeeinrichtungen in die Telematikinfrastruktur |
+| § 106c | Einbindung der Medizinischen Dienste in die Telematikinfrastruktur |
+| Dritter Abschnitt |  |
+| Datenlöschung, Auskunftspflicht |  |
+| § 107 | Löschen von Daten |
+| § 108 | Auskünfte an Versicherte |
+| Vierter Abschnitt |  |
+| Statistik |  |
+| § 109 | Pflegestatistiken |
+| Fünfter Abschnitt |  |
+| Interoperabilität |  |
+| § 109a | Recht auf Interoperabilität |
+| Zehntes Kapitel |  |
+| Private Pflegeversicherung |  |
+| § 110 | Regelungen für die private Pflegeversicherung |
+| § 110a | Befristeter Zuschlag zu privaten Pflege-Pflichtversicherungsverträgen zur Finanzierung pandemiebedingter Mehrausgaben |
+| § 111 | Risikoausgleich |
+| Elftes Kapitel |  |
+| Qualitätssicherung, Sonstige Regelungen zum Schutz der Pflegebedürftigen |  |
+| § 112 | Qualitätsverantwortung |
+| § 112a | Übergangsregelung zur Qualitätssicherung bei Betreuungsdiensten |
+| § 113 | Maßstäbe und Grundsätze zur Sicherung und Weiterentwicklung der Pflegequalität |
+| § 113a | (weggefallen) |
+| § 113b | Qualitätsausschuss |
+| § 113c | Personalbemessung in vollstationären Pflegeeinrichtungen |
+| § 113d | Geschäftsstelle zur Begleitung und Unterstützung der fachlich fundierten Personal- und Organisationsentwicklung von Pflegeeinrichtungen |
+| § 114 | Qualitätsprüfungen |
+| § 114a | Durchführung der Qualitätsprüfungen |
+| § 114b | Erhebung und Übermittlung von indikatorenbezogenen Daten zur vergleichenden Messung und Darstellung von Ergebnisqualität in vollstationären Pflegeeinrichtungen |
+| § 114c | Richtlinien zur Verlängerung des Prüfrhythmus in vollstationären, teilstationären und ambulanten Einrichtungen bei guter Qualität und zur Veranlassung unangemeldeter Prüfungen; Berichtspflicht |
+| § 115 | Ergebnisse von Qualitätsprüfungen, Qualitätsdarstellung, Vergütungskürzung |
+| § 115a | Übergangsregelung für Pflege-Transparenzvereinbarungen und Qualitätsprüfungs-Richtlinien |
+| § 116 | Kostenregelungen |
+| § 117 | Zusammenarbeit mit den nach heimrechtlichen Vorschriften zuständigen Aufsichtsbehörden |
+| § 118 | Beteiligung von Interessenvertretungen, Verordnungsermächtigung |
+| § 118a | Maßgebliche Organisationen der Pflegeberufe auf Bundesebene, Verordnungsermächtigung |
+| § 119 | Verträge mit Pflegeheimen außerhalb des Anwendungsbereichs des Wohn- und Betreuungsvertragsgesetzes |
+| § 120 | Pflegevertrag bei häuslicher Pflege |
+| Zwölftes Kapitel |  |
+| Bußgeldvorschrift |  |
+| § 121 | Bußgeldvorschrift |
+| Dreizehntes Kapitel |  |
+| Befristete Modellvorhaben |  |
+| § 122 | Kooperationsprojekt zu Erleichterungen in der Praxis bei der Beantragung von Leistungen der Pflegeversicherung |
+| § 123 | Gemeinsame Modellvorhaben für Unterstützungsmaßnahmen und -strukturen vor Ort und im Quartier |
+| § 124 | Wissenschaftliche Begleitung und Auswertung der gemeinsamen Modellvorhaben für Unterstützungsmaßnahmen und -strukturen vor Ort und im Quartier |
+| § 125 | Modellvorhaben zur Einbindung der Pflegeeinrichtungen in die Telematikinfrastruktur |
+| § 125a | Modellvorhaben zur Erprobung von Telepflege |
+| § 125b | Kompetenzzentrum Digitalisierung und Pflege |
+| § 125c | Modellvorhaben zur Erprobung digitaler Verhandlungen der Pflegevergütung |
+| § 125d | Modellvorhaben zur Erprobung der Flexibilisierung der Leistungserbringung stationärer Pflegeeinrichtungen |
+| Vierzehntes Kapitel |  |
+| Zulagenförderung der privaten Pflegevorsorge |  |
+| § 126 | Zulageberechtigte |
+| § 127 | Pflegevorsorgezulage; Fördervoraussetzungen |
+| § 128 | Verfahren; Haftung des Versicherungsunternehmens |
+| § 129 | Wartezeit bei förderfähigen Pflege-Zusatzversicherungen |
+| § 130 | Verordnungsermächtigung |
+| Fünfzehntes Kapitel |  |
+| Bildung eines Pflegevorsorgefonds |  |
+| § 131 | Pflegevorsorgefonds |
+| § 132 | Zweck des Vorsorgefonds |
+| § 133 | Rechtsform und Vertretung in gerichtlichen Verfahren |
+| § 134 | Verwaltung und Anlage der Mittel |
+| § 135 | Zuführung der Mittel |
+| § 136 | Verwendung des Sondervermögens |
+| § 137 | Vermögenstrennung |
+| § 138 | Jahresrechnung |
+| § 139 | Auflösung |
+| Sechzehntes Kapitel |  |
+| Überleitungs- und Übergangsrecht |  |
+| Erster Abschnitt |  |
+| Regelungen zur Rechtsanwendung im Übergangszeitraum, zur Überleitung in die Pflegegrade, zum Besitzstandsschutz für Leistungen der Pflegeversicherung sowie Übergangsregelungen im Begutachtungsverfahren im Rahmen der Einführung des neuen Pflegebedürftigkeitsbegriffs |  |
+| § 140 | Anzuwendendes Recht und Überleitung in die Pflegegrade |
+| § 141 | Besitzstandsschutz und Übergangsrecht zur sozialen Sicherung von Pflegepersonen |
+| § 142 | Übergangsregelungen im Begutachtungsverfahren |
+| § 142a | Übergangsregelung für eine telefonische Begutachtung |
+| § 143 | Sonderanpassungsrecht für die Allgemeinen Versicherungsbedingungen und die technischen Berechnungsgrundlagen privater Pflegeversicherungsverträge |
+| Zweiter Abschnitt |  |
+| Sonstige Überleitungs-, Übergangs- und Besitzstandsschutzregelungen |  |
+| § 144 | Überleitungs- und Übergangsregelungen, Verordnungsermächtigung |
+| § 145 | Besitzstandsschutz für pflegebedürftige Menschen mit Behinderungen in häuslicher Pflege |
+| § 146 | Übergangs- und Überleitungsregelung zur Beratung nach § 37 Absatz 3 |
+| § 146a | Übergangsregelung zur Versorgung von pflegebedürftigen Mitgliedern geistlicher Genossenschaften, Diakonissen und ähnlichen Personen in ordensinterner Pflege |
+| Dritter Abschnitt |  |
+| Maßnahmen zur Aufrechterhaltung der pflegerischen Versorgung während der durch das neuartige Coronavirus SARS-CoV-2 verursachten Pandemie |  |
+| § 147 | Verfahren zur Feststellung der Pflegebedürftigkeit nach § 18 |
+| § 148 | Beratungsbesuche nach § 37 |
+| § 149 | Einrichtungen zur Inanspruchnahme von Kurzzeitpflege und anderweitige vollstationäre pflegerische Versorgung |
+| § 150 | Sicherstellung der pflegerischen Versorgung, Kostenerstattung für Pflegeeinrichtungen und Pflegebedürftige |
+| § 150a | Pflegebonus zur Anerkennung der besonderen Leistungen in der Coronavirus-SARS-CoV-2-Pandemie |
+| § 150b | Nichtanrechnung von Arbeitstagen mit Bezug von Pflegeunterstützungsgeld, Betriebshilfe oder Kostenerstattung gemäß § 150 Absatz 5d |
+| § 150c | Sonderleistungen für zugelassene voll- und teilstationäre Pflegeeinrichtungen zur Anerkennung und Umsetzung zusätzlicher Aufgaben nach § 35 Absatz 1 des Infektionsschutzgesetzes |
+| § 151 | Qualitätsprüfungen nach § 114 |
+| § 152 | Verordnungsermächtigung |
+| § 153 | Erstattung pandemiebedingter Kosten durch den Bund; Verordnungsermächtigung |
+| Vierter Abschnitt |  |
+| Maßnahmen zum Ausgleich außergewöhnlicher Kostenentwicklungen |  |
+| § 154 | Ergänzungshilfen für stationäre Pflegeeinrichtungen zum Ausgleich steigender Preise für Erdgas, Wärme und Strom |
 
 Anlage 1 (zu § 15) Einzelpunkte der Module 1 bis 6; Bildung der Summe der Einzelpunkte in jedem Modul
 
@@ -62,6 +427,8 @@ Die Pflegeversicherung soll mit ihren Leistungen vorrangig die häusliche Pflege
 
 2. eine Präventionsempfehlung durch Pflegefachpersonen oder durch gemäß § 7a Absatz 3 Satz 2 qualifizierte Pflegeberaterinnen und Pflegeberater.
 
+Zur Unterstützung der in Satz 3 genannten Umsetzung sollen die Pflegekassen eine Bedarfserhebung hinsichtlich präventiver und gesundheitsfördernder Maßnahmen durchführen. Im Zusammenhang mit einer Beratung nach den §§ 7a und 7c, mit einer Leistungserbringung nach § 36 oder mit einem Beratungsbesuch nach § 37 Absatz 3 kann eine Empfehlung für die in § 20 Absatz 4 Nummer 1 des Fünften Buches genannten Leistungen zur verhaltensbezogenen Prävention ausgesprochen werden. Die Bedarfserhebung, die Beratung und die Präventionsempfehlung sollen frühestmöglich nach Feststellung der Pflegebedürftigkeit unter Berücksichtigung der Empfehlungen nach § 18b und auch während fortbestehender Pflegebedürftigkeit erfolgen. Die Pflichten der Pflegeeinrichtungen nach § 11 Absatz 1 bleiben unberührt. Der Spitzenverband Bund der Pflegekassen legt unter Einbeziehung unabhängigen Sachverstandes die Kriterien für die Verfahren nach den Sätzen 1 bis 3 fest, insbesondere hinsichtlich des Inhalts, der Methodik, der Qualität, der wissenschaftlichen Evaluation und der Messung der Erreichung der mit den Maßnahmen verfolgten Ziele.
+
 (2) Die Ausgaben der Pflegekassen für die Wahrnehmung ihrer Aufgaben nach den Absätzen 1 und 1a sollen insgesamt im Jahr 2016 für jeden ihrer Versicherten einen Betrag von 0,30 Euro umfassen. Die Ausgaben sind in den Folgejahren entsprechend der prozentualen Veränderung der monatlichen Bezugsgröße nach § 18 Absatz 1 des Vierten Buches anzupassen. Sind in einem Jahr die Ausgaben rundungsbedingt nicht anzupassen, ist die unterbliebene Anpassung bei der Berechnung der Anpassung der Ausgaben im Folgejahr zu berücksichtigen.
 
 (3) Bei der Wahrnehmung ihrer Aufgaben nach den Absätzen 1 und 1a sollen die Pflegekassen zusammenarbeiten und kassenübergreifende Leistungen zur Prävention erbringen. Erreicht eine Pflegekasse den in Absatz 2 festgelegten Betrag in einem Jahr nicht, stellt sie die nicht verausgabten Mittel im Folgejahr dem Spitzenverband Bund der Pflegekassen zur Verfügung, der die Mittel nach einem von ihm festzulegenden Schlüssel auf die Pflegekassen zur Wahrnehmung der Aufgaben nach den Absätzen 1 und 1a verteilt, die Kooperationsvereinbarungen zur Durchführung kassenübergreifender Leistungen geschlossen haben. Auf die zum Zwecke der Vorbereitung und Umsetzung der Kooperationsvereinbarungen nach Satz 2 gebildeten Arbeitsgemeinschaften findet § 94 Absatz 1a Satz 2 und 3 des Zehnten Buches keine Anwendung.
@@ -71,8 +438,6 @@ Die Pflegeversicherung soll mit ihren Leistungen vorrangig die häusliche Pflege
 (5) Die Pflegekassen beteiligen sich an der nationalen Präventionsstrategie nach den §§ 20d bis 20f des Fünften Buches mit den Aufgaben nach den Absätzen 1 bis 2.
 
 (6) Die Leistungsträger haben im Rahmen ihres Leistungsrechts auch nach Eintritt der Pflegebedürftigkeit ihre Leistungen zur medizinischen Rehabilitation und ergänzenden Leistungen in vollem Umfang einzusetzen und darauf hinzuwirken, die Pflegebedürftigkeit zu überwinden, zu mindern sowie eine Verschlimmerung zu verhindern.
-
-(7) (weggefallen)
 
 ### § 6 — Eigenverantwortung
 
@@ -89,6 +454,8 @@ Die Pflegeversicherung soll mit ihren Leistungen vorrangig die häusliche Pflege
 1. des Gutachtens des Medizinischen Dienstes oder eines anderen von der Pflegekasse beauftragten Gutachters sowie
 
 2. der gesonderten Präventions- und Rehabilitationsempfehlung gemäß § 18c Absatz 4.
+
+Mit Einwilligung des Versicherten haben der behandelnde Arzt, das Krankenhaus, die Rehabilitations- und Vorsorgeeinrichtungen sowie die Sozialleistungsträger unverzüglich die zuständige Pflegekasse zu benachrichtigen, wenn sich der Eintritt von Pflegebedürftigkeit abzeichnet oder wenn Pflegebedürftigkeit festgestellt wird. Die zuständige Pflegekasse informiert die Versicherten unverzüglich nach Eingang eines Antrags auf Leistungen nach diesem Buch insbesondere über ihren Anspruch auf die unentgeltliche Pflegeberatung nach § 7a, den nächstgelegenen Pflegestützpunkt nach § 7c sowie die Leistungs- und Preisvergleichsliste nach Absatz 3. Ebenso gibt die zuständige Pflegekasse Auskunft über die in ihren Verträgen zur integrierten Versorgung nach § 92b Absatz 2 getroffenen Festlegungen, insbesondere zu Art, Inhalt und Umfang der zu erbringenden Leistungen und der für die Versicherten entstehenden Kosten, und veröffentlicht diese Angaben auf einer eigenen Internetseite.
 
 (3) Zur Unterstützung der pflegebedürftigen Person bei der Ausübung ihres Wahlrechts nach § 2 Absatz 2 sowie zur Förderung des Wettbewerbs und der Überschaubarkeit des vorhandenen Angebots hat die zuständige Pflegekasse der antragstellenden Person auf Anforderung unverzüglich und in geeigneter Form eine Leistungs- und Preisvergleichsliste zu übermitteln; die Leistungs- und Preisvergleichsliste muss für den Einzugsbereich der antragstellenden Person, in dem die pflegerische Versorgung und Betreuung gewährleistet werden soll, die Leistungen und Vergütungen der zugelassenen Pflegeeinrichtungen, die Angebote zur Unterstützung im Alltag nach § 45a sowie Angaben zur Person des zugelassenen oder anerkannten Leistungserbringers enthalten. Die Landesverbände der Pflegekassen erstellen eine Leistungs- und Preisvergleichsliste nach Satz 1, aktualisieren diese einmal im Quartal und veröffentlichen sie auf einer eigenen Internetseite. Die Liste hat zumindest die jeweils geltenden Festlegungen der Vergütungsvereinbarungen nach dem Achten Kapitel sowie die im Rahmen der Vereinbarungen nach Absatz 4 übermittelten Angaben zu Art, Inhalt und Umfang der Angebote sowie zu den Kosten in einer Form zu enthalten, die einen regionalen Vergleich von Angeboten und Kosten und der regionalen Verfügbarkeit ermöglicht. Auf der Internetseite nach Satz 2 sind auch die nach § 115 Absatz 1a veröffentlichten Ergebnisse der Qualitätsprüfungen und die nach § 115 Absatz 1b veröffentlichten Informationen zu berücksichtigen. Die Leistungs- und Preisvergleichsliste ist der Pflegekasse sowie dem Verband der privaten Krankenversicherung e. V. für die Wahrnehmung ihrer Aufgaben nach diesem Buch und zur Veröffentlichung nach Absatz 2 Satz 4 und 5 vom Landesverband der Pflegekassen durch elektronische Datenübertragung zur Verfügung zu stellen. Die Landesverbände der Pflegekassen erarbeiten Nutzungsbedingungen für eine zweckgerechte, nicht gewerbliche Nutzung der Angaben nach Satz 1 durch Dritte; die Übermittlung der Angaben erfolgt gegen Verwaltungskostenersatz, es sei denn, es handelt sich bei den Dritten um öffentlich-rechtliche Stellen.
 
@@ -110,6 +477,8 @@ Die Pflegeversicherung soll mit ihren Leistungen vorrangig die häusliche Pflege
 
 6. über Leistungen zur Entlastung der Pflegepersonen zu informieren.
 
+Der Versorgungsplan wird nach Maßgabe der Richtlinien nach § 17 Absatz 1a erstellt und umgesetzt; er beinhaltet insbesondere Empfehlungen zu den im Einzelfall erforderlichen Maßnahmen nach Satz 3 Nummer 3, Hinweise zu dem dazu vorhandenen örtlichen Leistungsangebot sowie zur Überprüfung und Anpassung der empfohlenen Maßnahmen. Bei Erstellung und Umsetzung des Versorgungsplans ist Einvernehmen mit dem Hilfesuchenden und allen an der Pflege, Versorgung und Betreuung Beteiligten anzustreben. Soweit Leistungen nach sonstigen bundes- oder landesrechtlichen Vorschriften erforderlich sind, sind die zuständigen Leistungsträger frühzeitig mit dem Ziel der Abstimmung einzubeziehen. Eine enge Zusammenarbeit mit anderen Koordinierungsstellen, insbesondere den Ansprechstellen der Rehabilitationsträger nach § 12 Absatz 1 Satz 3 des Neunten Buches, ist sicherzustellen. Ein Anspruch auf Pflegeberatung besteht auch dann, wenn ein Antrag auf Leistungen nach diesem Buch gestellt wurde und erkennbar ein Hilfe- und Beratungsbedarf besteht. Es ist sicherzustellen, dass im jeweiligen Pflegestützpunkt nach § 7c Pflegeberatung im Sinne dieser Vorschrift in Anspruch genommen werden kann und die Unabhängigkeit der Beratung gewährleistet ist.
+
 (2) Auf Wunsch einer anspruchsberechtigten Person nach Absatz 1 Satz 1 erfolgt die Pflegeberatung auch gegenüber ihren Angehörigen oder weiteren Personen oder unter deren Einbeziehung. Sie erfolgt auf Wunsch einer anspruchsberechtigten Person nach Absatz 1 Satz 1 in der häuslichen Umgebung oder in der Einrichtung, in der diese Person lebt. Die Pflegeberatung kann auf Wunsch einer anspruchsberechtigten Person nach Absatz 1 Satz 1 durch barrierefreie digitale Angebote der Pflegekassen ergänzt werden und in diesem Rahmen mittels barrierefreier digitaler Anwendungen erfolgen, bei denen im Fall der Verarbeitung personenbezogener Daten die dafür geltenden Vorschriften zum Datenschutz eingehalten und die Anforderungen an die Datensicherheit nach dem Stand der Technik gewährleistet werden. Bei der Durchführung der Beratung als Videokonferenz gelten die nach § 365 Absatz 1 Satz 1 des Fünften Buches vereinbarten Anforderungen an die technischen Verfahren zu Videosprechstunden. Für digitale Angebote sowie andere digitale Anwendungen nach dieser Vorschrift gelten die Anforderungen, die der Spitzenverband Bund der Pflegekassen in seiner Richtlinie nach § 17 Absatz 1a zur Durchführung von Beratungen für den Datenschutz und die Datensicherheit bestimmt hat. Ein Versicherter kann einen Leistungsantrag nach diesem oder dem Fünften Buch auch gegenüber dem Pflegeberater oder der Pflegeberaterin stellen. Der Antrag ist unverzüglich der zuständigen Pflege- oder Krankenkasse zu übermitteln, die den Leistungsbescheid unverzüglich dem Antragsteller und zeitgleich dem Pflegeberater oder der Pflegeberaterin zuleitet. Erfolgt die individuelle Beratung nach Absatz 1 Satz 1 mittels barrierefreier digitaler Anwendungen, bleibt der Anspruch der Versicherten auf eine Beratung nach Satz 2 unberührt.
 
 (3) Die Anzahl von Pflegeberatern und Pflegeberaterinnen ist so zu bemessen, dass die Aufgaben nach Absatz 1 im Interesse der Hilfesuchenden zeitnah und umfassend wahrgenommen werden können. Die Pflegekassen setzen für die persönliche Beratung und Betreuung durch Pflegeberater und Pflegeberaterinnen entsprechend qualifiziertes Personal ein, insbesondere Pflegefachpersonen, Sozialversicherungsfachangestellte oder Sozialarbeiter mit der jeweils erforderlichen Zusatzqualifikation. Der Spitzenverband Bund der Pflegekassen gibt unter Beteiligung der in § 17 Absatz 1a Satz 2 genannten Parteien Empfehlungen zur erforderlichen Anzahl, Qualifikation und Fortbildung von Pflegeberaterinnen und Pflegeberatern ab.
@@ -130,6 +499,8 @@ Die Pflegeversicherung soll mit ihren Leistungen vorrangig die häusliche Pflege
 
 5. Agenturen für Arbeit und Träger der Grundsicherung für Arbeitsuchende,
 
+dürfen Sozialdaten für Zwecke der Pflegeberatung nur verarbeiten, soweit dies zur Erfüllung der Aufgaben nach diesem Buch erforderlich oder durch Rechtsvorschriften des Sozialgesetzbuches oder Regelungen des Versicherungsvertrags- oder des Versicherungsaufsichtsgesetzes angeordnet oder erlaubt ist.
+
 (7) Die Landesverbände der Pflegekassen vereinbaren gemeinsam und einheitlich mit dem Verband der privaten Krankenversicherung e. V., den nach Landesrecht bestimmten Stellen für die wohnortnahe Betreuung im Rahmen der Altenhilfe und den zuständigen Trägern der Sozialhilfe sowie mit den kommunalen Spitzenverbänden auf Landesebene Rahmenverträge über die Zusammenarbeit in der Beratung. Zu den Verträgen nach Satz 1 sind die Verbände der Träger weiterer nicht gewerblicher Beratungsstellen auf Landesebene anzuhören, die für die Beratung Pflegebedürftiger und ihrer Angehörigen von Bedeutung sind. Die Landesverbände der Pflegekassen vereinbaren gemeinsam und einheitlich mit dem Verband der privaten Krankenversicherung e. V. und dem zuständigen Träger der Sozialhilfe auf dessen Verlangen eine ergänzende Vereinbarung zu den Verträgen nach Satz 1 über die Zusammenarbeit in der örtlichen Beratung im Gebiet des Kreises oder der kreisfreien Stadt für den Bereich der örtlichen Zuständigkeit des Trägers der Sozialhilfe.
 
 (8) Die Pflegekassen stellen eine angemessene Beratung ihrer Versicherten sicher. Die Pflegekassen im Land können hierfür einheitlich und gemeinsam Vereinbarungen zur kassenartenübergreifenden Organisation der Pflegeberatung im Land und zur Abstimmung und Zuordnung der Beratungsstrukturen zu bestimmten räumlichen Einzugsbereichen treffen; sie können diese Aufgabe auch an die Landesverbände der Pflegekassen übertragen. Die Pflegekassen können sich zur Wahrnehmung ihrer Beratungsaufgaben nach diesem Buch aus ihren Verwaltungsmitteln an der Finanzierung und arbeitsteiligen Organisation von Beratungsaufgaben anderer Träger beteiligen; die Neutralität und Unabhängigkeit der Beratung sind zu gewährleisten. Die Pflegekassen können ihre Beratungsaufgaben nach diesem Buch auch ganz oder teilweise auf Dritte übertragen; § 80 des Zehnten Buches bleibt unberührt.
@@ -140,6 +511,8 @@ Die Pflegeversicherung soll mit ihren Leistungen vorrangig die häusliche Pflege
 
 2. die Durchführung, Ergebnisse und Wirkungen der Beratung in der eigenen Häuslichkeit sowie die Fortentwicklung der Beratungsstrukturen nach § 37 Absatz 3 bis 8.
 
+Er kann hierfür Mittel nach § 8 Absatz 3 einsetzen.
+
 ### § 7b — Pflicht zum Beratungsangebot und Beratungsgutscheine
 
 (1) Die Pflegekasse hat dem Versicherten unmittelbar nach Eingang eines erstmaligen Antrags auf Leistungen nach diesem Buch oder des erklärten Bedarfs einer Begutachtung zur Feststellung der Pflegebedürftigkeit oder weiterer Anträge auf Leistungen nach den §§ 36 bis 38, 40 Absatz 1 und 4, den §§ 40b, 41, 42b, 43, 44a, 45, 45f bis 45h, 87a Absatz 2 Satz 1 und § 115 Absatz 4 entweder
@@ -147,6 +520,8 @@ Die Pflegeversicherung soll mit ihren Leistungen vorrangig die häusliche Pflege
 1. unter Angabe einer Kontaktperson einen konkreten Beratungstermin anzubieten, der spätestens innerhalb von zwei Wochen nach Antragseingang durchzuführen ist, oder
 
 2. einen Beratungsgutschein auszustellen, in dem Beratungsstellen benannt sind, bei denen er zu Lasten der Pflegekasse innerhalb von zwei Wochen nach Antragseingang eingelöst werden kann; § 7a Absatz 4 Satz 5 ist entsprechend anzuwenden.
+
+Dabei ist ausdrücklich auf die Möglichkeiten des individuellen Versorgungsplans nach § 7a hinzuweisen und über dessen Nutzen aufzuklären. Die Beratung richtet sich nach § 7a. Auf Wunsch des Versicherten hat die Beratung in der häuslichen Umgebung stattzufinden und kann auch nach Ablauf der in Satz 1 genannten Frist durchgeführt werden; über diese Möglichkeiten hat ihn die Pflegekasse aufzuklären. Die Sätze 1 bis 4 finden auch Anwendung bei der erstmaligen Beantragung von Leistungen nach § 40 Absatz 2, den §§ 39 sowie 42 jeweils in Verbindung mit § 42a, nach § 45a Absatz 4 und § 45b.
 
 (2) Die Pflegekasse hat sicherzustellen, dass die Beratungsstellen die Anforderungen an die Beratung nach § 7a einhalten. Die Pflegekasse schließt hierzu allein oder gemeinsam mit anderen Pflegekassen vertragliche Vereinbarungen mit unabhängigen und neutralen Beratungsstellen, die insbesondere Regelungen treffen für
 
@@ -161,6 +536,8 @@ Die Pflegeversicherung soll mit ihren Leistungen vorrangig die häusliche Pflege
 1. für die wohnortnahe Betreuung im Rahmen der örtlichen Altenhilfe oder
 
 2. für die Gewährung der Hilfe zur Pflege nach dem Zwölften Buch
+
+Pflegeberatung im Sinne von § 7a erbringen, sind sie Beratungsstellen, bei denen Pflegebedürftige nach Absatz 1 Satz 1 Nummer 2 Beratungsgutscheine einlösen können; sie haben die Empfehlungen nach § 7a Absatz 3 Satz 3 zu berücksichtigen und die Pflegeberatungs-Richtlinien nach § 17 Absatz 1a zu beachten. Absatz 2 Satz 1 findet keine Anwendung. Die Pflegekasse schließt hierzu allein oder gemeinsam mit anderen Pflegekassen mit den in Satz 1 genannten Stellen vertragliche Vereinbarungen über die Vergütung. Für die Verarbeitung der Sozialdaten gilt § 7a Absatz 6 entsprechend.
 
 (3) Stellen nach Absatz 1 Satz 1 Nummer 2 dürfen personenbezogene Daten nur verarbeiten, soweit dies für Zwecke der Beratung nach § 7a erforderlich ist und der Versicherte oder sein gesetzlicher Vertreter eingewilligt hat. Zudem ist der Versicherte oder sein gesetzlicher Vertreter zu Beginn der Beratung darauf hinzuweisen, dass die Einwilligung jederzeit widerrufen werden kann.
 
@@ -180,6 +557,26 @@ Die Pflegeversicherung soll mit ihren Leistungen vorrangig die häusliche Pflege
 
 3. Vernetzung aufeinander abgestimmter pflegerischer und sozialer Versorgungs- und Betreuungsangebote.
 
+Auf vorhandene vernetzte Beratungsstrukturen ist zurückzugreifen. Die Pflegekassen haben jederzeit darauf hinzuwirken, dass sich insbesondere die
+
+1. nach Landesrecht zu bestimmenden Stellen für die wohnortnahe Betreuung im Rahmen der örtlichen Altenhilfe und für die Gewährung der Hilfe zur Pflege nach dem Zwölften Buch,
+
+2. im Land zugelassenen und tätigen Pflegeeinrichtungen,
+
+3. im Land tätigen Unternehmen der privaten Kranken- und Pflegeversicherung
+
+an den Pflegestützpunkten beteiligen. Die Krankenkassen haben sich an den Pflegestützpunkten zu beteiligen. Träger der Pflegestützpunkte sind die beteiligten Kosten- und Leistungsträger. Die Träger
+
+1. sollen Pflegefachpersonen in die Tätigkeit der Pflegestützpunkte einbinden,
+
+2. haben nach Möglichkeit Mitglieder von Selbsthilfegruppen sowie ehrenamtliche und sonstige zum bürgerschaftlichen Engagement bereite Personen und Organisationen in die Tätigkeit der Pflegestützpunkte einzubinden,
+
+3. sollen interessierten kirchlichen sowie sonstigen religiösen und gesellschaftlichen Trägern und Organisationen sowie nicht gewerblichen, gemeinwohlorientierten Einrichtungen mit öffentlich zugänglichen Angeboten und insbesondere Selbsthilfe stärkender und generationenübergreifender Ausrichtung in kommunalen Gebietskörperschaften die Beteiligung an den Pflegestützpunkten ermöglichen,
+
+4. können sich zur Erfüllung ihrer Aufgaben dritter Stellen bedienen,
+
+5. sollen im Hinblick auf die Vermittlung und Qualifizierung von für die Pflege und Betreuung geeigneten Kräften eng mit dem Träger der Arbeitsförderung nach dem Dritten Buch und den Trägern der Grundsicherung für Arbeitsuchende nach dem Zweiten Buch zusammenarbeiten.
+
 (3) Die an den Pflegestützpunkten beteiligten Kostenträger und Leistungserbringer können für das Einzugsgebiet der Pflegestützpunkte Verträge zur wohnortnahen integrierten Versorgung schließen; insoweit ist § 92b mit der Maßgabe entsprechend anzuwenden, dass die Pflege- und Krankenkassen gemeinsam und einheitlich handeln.
 
 (4) Der Pflegestützpunkt kann bei einer im Land zugelassenen und tätigen Pflegeeinrichtung errichtet werden, wenn dies nicht zu einer unzulässigen Beeinträchtigung des Wettbewerbs zwischen den Pflegeeinrichtungen führt. Die für den Betrieb des Pflegestützpunktes erforderlichen Aufwendungen werden von den Trägern der Pflegestützpunkte unter Berücksichtigung der anrechnungsfähigen Aufwendungen für das eingesetzte Personal auf der Grundlage einer vertraglichen Vereinbarung anteilig getragen. Die Verteilung der für den Betrieb des Pflegestützpunktes erforderlichen Aufwendungen wird mit der Maßgabe vereinbart, dass der auf eine einzelne Pflegekasse entfallende Anteil nicht höher sein darf als der von der Krankenkasse, bei der sie errichtet ist, zu tragende Anteil. Soweit sich private Versicherungsunternehmen, die die private Pflege-Pflichtversicherung durchführen, nicht an der Finanzierung der Pflegestützpunkte beteiligen, haben sie mit den Trägern der Pflegestützpunkte über Art, Inhalt und Umfang der Inanspruchnahme der Pflegestützpunkte durch privat Pflege-Pflichtversicherte sowie über die Vergütung der hierfür je Fall entstehenden Aufwendungen Vereinbarungen zu treffen; dies gilt für private Versicherungsunternehmen, die die private Krankenversicherung durchführen, entsprechend.
@@ -195,6 +592,8 @@ Die Pflegeversicherung soll mit ihren Leistungen vorrangig die häusliche Pflege
 4. Mitglieder von Selbsthilfegruppen, ehrenamtliche und sonstige zum bürgerschaftlichen Engagement bereite Personen und Organisationen sowie
 
 5. Agenturen für Arbeit und Träger der Grundsicherung für Arbeitsuchende,
+
+dürfen Sozialdaten nur verarbeiten, soweit dies zur Erfüllung der Aufgaben nach diesem Buch erforderlich oder durch Rechtsvorschriften des Sozialgesetzbuches oder Regelungen des Versicherungsvertrags- oder des Versicherungsaufsichtsgesetzes angeordnet oder erlaubt ist.
 
 (6) Sofern die zuständige oberste Landesbehörde die Einrichtung von Pflegestützpunkten bestimmt hat, vereinbaren die Landesverbände der Pflegekassen mit den Landesverbänden der Krankenkassen sowie den Ersatzkassen und den für die Hilfe zur Pflege zuständigen Trägern der Sozialhilfe nach dem Zwölften Buch und den kommunalen Spitzenverbänden auf Landesebene Rahmenverträge zur Arbeit und zur Finanzierung der Pflegestützpunkte. Bestandskräftige Rahmenverträge gelten bis zum Inkrafttreten von Rahmenverträgen nach Satz 1 fort. Die von der zuständigen obersten Landesbehörde getroffene Bestimmung zur Einrichtung von Pflegestützpunkten sowie die Empfehlungen nach Absatz 9 sind beim Abschluss der Rahmenverträge zu berücksichtigen. In den Rahmenverträgen nach Satz 1 sind die Strukturierung der Zusammenarbeit mit weiteren Beteiligten sowie die Zuständigkeit insbesondere für die Koordinierung der Arbeit, die Qualitätssicherung und die Auskunftspflicht gegenüber den Trägern, den Ländern und dem Bundesversicherungsamt zu bestimmen. Ferner sollen Regelungen zur Aufteilung der Kosten unter Berücksichtigung der Vorschriften nach Absatz 4 getroffen werden. Die Regelungen zur Kostenaufteilung gelten unmittelbar für die Pflegestützpunkte, soweit in den Verträgen zur Errichtung der Pflegestützpunkte nach Absatz 1 nichts anderes vereinbart ist.
 
@@ -243,6 +642,14 @@ Die Pflegeversicherung soll mit ihren Leistungen vorrangig die häusliche Pflege
 7. Maßnahmen zur Schaffung einer familienfreundlichen Unternehmenskultur sowie
 
 8. Maßnahmen zur betrieblichen Integration von Pflege- und Betreuungspersonal aus dem Ausland.
+
+Die Maßnahmen im Sinne des Satzes 1 umfassen jeweils alle erforderlichen Maßnahmen zur betrieblichen Umsetzung, insbesondere die Bedarfsanalyse, Konzeptentwicklung, Personal- und Organisationsentwicklung, Schulung und Weiterbildung der Führungskräfte und Beschäftigten sowie die Begleitung der Umsetzung. Ab dem 1. Juli 2023 sind folgende jährliche Förderzuschüsse möglich:
+
+1. bei Pflegeeinrichtungen mit bis zu 25 Mitarbeiterinnen und Mitarbeitern, die Leistungen in der Pflege oder Betreuung von Pflegebedürftigen erbringen, in Höhe von bis zu 10 000 Euro; dabei werden bis zu 70 Prozent der durch die Pflegeeinrichtung für eine Maßnahme verausgabten Mittel gefördert;
+
+2. bei Pflegeeinrichtungen ab 26 Mitarbeiterinnen und Mitarbeitern, die Leistungen in der Pflege oder Betreuung von Pflegebedürftigen erbringen, in Höhe von bis zu 7 500 Euro; dabei werden bis zu 50 Prozent der durch die Pflegeeinrichtung für eine Maßnahme verausgabten Mittel gefördert.
+
+Die Landesverbände der Pflegekassen stellen die sachgerechte Verteilung der Mittel sicher. Die in den Sätzen 1 und 2 genannten Beträge sollen unter Berücksichtigung der Zahl der Pflegeeinrichtungen auf die Länder aufgeteilt werden. Antrag und Nachweis sollen einfach ausgestaltet sein. Pflegeeinrichtungen können in einem Antrag die Förderung von zeitlich und sachlich unterschiedlichen Maßnahmen beantragen. Soweit eine Pflegeeinrichtung den Förderhöchstbetrag nach Satz 6 innerhalb eines Kalenderjahres nicht in Anspruch genommen hat und die für das Land, in dem die Pflegeeinrichtung ihren Sitz hat, in diesem Kalenderjahr bereitgestellte Gesamtfördersumme noch nicht ausgeschöpft ist, erhöht sich der mögliche Förderhöchstbetrag für diese Pflegeeinrichtung im nachfolgenden Kalenderjahr um den aus dem Vorjahr durch die Pflegeeinrichtung nicht in Anspruch genommenen Betrag. Der Spitzenverband Bund der Pflegekassen erlässt im Einvernehmen mit dem Verband der privaten Krankenversicherung e. V. nach Anhörung der Verbände der Leistungserbringer auf Bundesebene, erstmals bis zum 31. März 2019, Richtlinien über das Nähere der Voraussetzungen, Ziele, Inhalte und Durchführung der Förderung sowie zu dem Verfahren zur Vergabe der Fördermittel durch eine Pflegekasse. Die Richtlinien bedürfen der Genehmigung des Bundesministeriums für Gesundheit. Die Genehmigung gilt als erteilt, wenn die Richtlinien nicht innerhalb eines Monats, nachdem sie dem Bundesministerium für Gesundheit vorgelegt worden sind, beanstandet werden. Das Bundesministerium für Gesundheit kann im Rahmen der Richtlinienprüfung vom Spitzenverband Bund der Pflegekassen zusätzliche Informationen und ergänzende Stellungnahmen anfordern; bis zu deren Eingang ist der Lauf der Frist nach Satz 14 unterbrochen. Beanstandungen des Bundesministeriums für Gesundheit sind innerhalb der von ihm gesetzten Frist zu beheben. Die Genehmigung kann vom Bundesministerium für Gesundheit mit Auflagen verbunden werden.
 
 (8) Aus den Mitteln des Ausgleichsfonds der Pflegeversicherung wird in den Jahren 2019 bis 2030 ein einmaliger Zuschuss für jede ambulante und stationäre Pflegeeinrichtung bereitgestellt, um digitale Anwendungen, insbesondere zur Entlastung der Pflegekräfte, zur Verbesserung der pflegerischen Versorgung sowie für eine stärkere Beteiligung der Pflegebedürftigen zu fördern. Förderfähig sind Anschaffungen von digitaler oder technischer Ausrüstung sowie damit verbundene Schulungen, die beispielsweise Investitionen in die IT- und Cybersicherheit, das interne Qualitätsmanagement, die Erhebung von Qualitätsindikatoren, verbesserte Arbeitsabläufe und Organisation bei der Pflege und die Zusammenarbeit zwischen Ärzten und stationären Pflegeeinrichtungen unterstützen. Förderfähig sind auch die Aus-, Fort- und Weiterbildungen sowie Schulungen zu digitalen Kompetenzen von Pflegebedürftigen und Pflegekräften in der Langzeitpflege. Gefördert werden bis zu 40 Prozent der durch die Pflegeeinrichtung verausgabten Mittel. Pro Pflegeeinrichtung ist höchstens ein einmaliger Zuschuss in Höhe von 12 000 Euro möglich. Der Spitzenverband Bund der Pflegekassen beschließt im Einvernehmen mit dem Verband der privaten Krankenversicherung e. V. nach Anhörung der Verbände der Leistungserbringer auf Bundesebene bis zum 31. Oktober 2023 Richtlinien über das Nähere der Voraussetzungen und zu dem Verfahren der Gewährung des Zuschusses, der durch eine Pflegekasse ausgezahlt wird. Die Richtlinien bedürfen der Genehmigung des Bundesministeriums für Gesundheit. Die Genehmigung gilt als erteilt, wenn die Richtlinien nicht innerhalb eines Monats, nachdem sie dem Bundesministerium für Gesundheit vorgelegt worden sind, beanstandet werden. Das Bundesministerium für Gesundheit kann im Rahmen der Richtlinienprüfung vom Spitzenverband Bund der Pflegekassen zusätzliche Informationen und ergänzende Stellungnahmen anfordern; bis zu deren Eingang ist der Lauf der Frist nach Satz 8 unterbrochen. Beanstandungen des Bundesministeriums für Gesundheit sind innerhalb der von ihm gesetzten Frist zu beheben. Die Genehmigung kann vom Bundesministerium für Gesundheit mit Auflagen verbunden werden.
 
@@ -312,6 +719,8 @@ Die Länder sind verantwortlich für die Vorhaltung einer leistungsfähigen, zah
 
 3. (weggefallen)
 
+vor, soweit dieses Buch nichts anderes bestimmt. Leistungen zur Pflege nach diesen Gesetzen sind zu gewähren, wenn und soweit Leistungen der Pflegeversicherung nicht erbracht werden oder diese Gesetze dem Grunde oder der Höhe nach weitergehende Leistungen als die Pflegeversicherung vorsehen. Die Leistungen der Eingliederungshilfe für Menschen mit Behinderungen nach dem Neunten Buch, die Leistungen zur Teilhabe nach dem Vierzehnten Buch, die Leistungen der Eingliederungshilfe nach dem Soldatenentschädigungsgesetz und die Leistungen der Eingliederungshilfe nach dem Achten Buch bleiben unberührt, sie sind im Verhältnis zur Pflegeversicherung nicht nachrangig; die notwendige Hilfe in den Einrichtungen und Räumlichkeiten nach § 71 Abs. 4 ist einschließlich der Pflegeleistungen zu gewähren.
+
 (3a) (weggefallen)
 
 (4) Treffen Leistungen der Pflegeversicherung und Leistungen der Eingliederungshilfe zusammen, vereinbaren mit Zustimmung des Leistungsberechtigten die zuständige Pflegekasse und der für die Eingliederungshilfe zuständige Träger,
@@ -321,6 +730,8 @@ Die Länder sind verantwortlich für die Vorhaltung einer leistungsfähigen, zah
 2. dass die zuständige Pflegekasse dem für die Eingliederungshilfe zuständigen Träger die Kosten der von ihr zu tragenden Leistungen zu erstatten hat sowie
 
 3. die Modalitäten der Übernahme und der Durchführung der Leistungen sowie der Erstattung.
+
+Die bestehenden Wunsch- und Wahlrechte der Leistungsberechtigten bleiben unberührt und sind zu beachten. Die Ausführung der Leistungen erfolgt nach den für den zuständigen Leistungsträger geltenden Rechtsvorschriften. Soweit auch Leistungen der Hilfe zur Pflege nach dem Zwölften Buch zu erbringen sind, ist der für die Hilfe zur Pflege zuständige Träger zu beteiligen. Der Spitzenverband Bund der Pflegekassen beschließt gemeinsam mit der Bundesarbeitsgemeinschaft der überörtlichen Träger der Sozialhilfe bis zum 1. Januar 2018 in einer Empfehlung Näheres zu den Modalitäten der Übernahme und der Durchführung der Leistungen sowie der Erstattung und zu der Beteiligung des für die Hilfe zur Pflege zuständigen Trägers. Die Länder, die kommunalen Spitzenverbände auf Bundesebene, die Bundesarbeitsgemeinschaft der Freien Wohlfahrtspflege, die Vereinigungen der Träger der Pflegeeinrichtungen auf Bundesebene, die Vereinigungen der Leistungserbringer der Eingliederungshilfe auf Bundesebene sowie die auf Bundesebene maßgeblichen Organisationen für die Wahrnehmung der Interessen und der Selbsthilfe pflegebedürftiger und behinderter Menschen sind vor dem Beschluss anzuhören. Die Empfehlung bedarf der Zustimmung des Bundesministeriums für Gesundheit und des Bundesministeriums für Arbeit und Soziales.
 
 (4a) Bestehen im Einzelfall Anhaltspunkte für ein Zusammentreffen von Leistungen der Pflegeversicherung und Leistungen der Eingliederungshilfe, bezieht der für die Durchführung eines Teilhabeplanverfahrens oder Gesamtplanverfahrens verantwortliche Träger mit Zustimmung des Leistungsberechtigten die zuständige Pflegekasse in das Verfahren beratend mit ein, um die Vereinbarung nach Absatz 4 gemeinsam vorzubereiten.
 
@@ -350,7 +761,15 @@ Die Länder sind verantwortlich für die Vorhaltung einer leistungsfähigen, zah
 
 4. Selbstversorgung: Waschen des vorderen Oberkörpers, Körperpflege im Bereich des Kopfes, Waschen des Intimbereichs, Duschen und Baden einschließlich Waschen der Haare, An- und Auskleiden des Oberkörpers, An- und Auskleiden des Unterkörpers, mundgerechtes Zubereiten der Nahrung und Eingießen von Getränken, Essen, Trinken, Benutzen einer Toilette oder eines Toilettenstuhls, Bewältigen der Folgen einer Harninkontinenz und Umgang mit Dauerkatheter und Urostoma, Bewältigen der Folgen einer Stuhlinkontinenz und Umgang mit Stoma, Ernährung parenteral oder über Sonde, Bestehen gravierender Probleme bei der Nahrungsaufnahme bei Kindern bis zu 18 Monaten, die einen außergewöhnlich pflegeintensiven Hilfebedarf auslösen;
 
-5. Bewältigung von und selbständiger Umgang mit krankheits- oder therapiebedingten Anforderungen und Belastungen: a)in Bezug auf Medikation, Injektionen, Versorgung intravenöser Zugänge, Absaugen und Sauerstoffgabe, Einreibungen sowie Kälte- und Wärmeanwendungen, Messung und Deutung von Körperzuständen, körpernahe Hilfsmittel,b)in Bezug auf Verbandswechsel und Wundversorgung, Versorgung mit Stoma, regelmäßige Einmalkatheterisierung und Nutzung von Abführmethoden, Therapiemaßnahmen in häuslicher Umgebung,c)in Bezug auf zeit- und technikintensive Maßnahmen in häuslicher Umgebung, Arztbesuche, Besuche anderer medizinischer oder therapeutischer Einrichtungen, zeitlich ausgedehnte Besuche medizinischer oder therapeutischer Einrichtungen, Besuch von Einrichtungen zur Frühförderung bei Kindern sowied)in Bezug auf das Einhalten einer Diät oder anderer krankheits- oder therapiebedingter Verhaltensvorschriften; in Bezug auf Medikation, Injektionen, Versorgung intravenöser Zugänge, Absaugen und Sauerstoffgabe, Einreibungen sowie Kälte- und Wärmeanwendungen, Messung und Deutung von Körperzuständen, körpernahe Hilfsmittel, in Bezug auf Verbandswechsel und Wundversorgung, Versorgung mit Stoma, regelmäßige Einmalkatheterisierung und Nutzung von Abführmethoden, Therapiemaßnahmen in häuslicher Umgebung, in Bezug auf zeit- und technikintensive Maßnahmen in häuslicher Umgebung, Arztbesuche, Besuche anderer medizinischer oder therapeutischer Einrichtungen, zeitlich ausgedehnte Besuche medizinischer oder therapeutischer Einrichtungen, Besuch von Einrichtungen zur Frühförderung bei Kindern sowie in Bezug auf das Einhalten einer Diät oder anderer krankheits- oder therapiebedingter Verhaltensvorschriften;
+5. Bewältigung von und selbständiger Umgang mit krankheits- oder therapiebedingten Anforderungen und Belastungen:
+
+a) in Bezug auf Medikation, Injektionen, Versorgung intravenöser Zugänge, Absaugen und Sauerstoffgabe, Einreibungen sowie Kälte- und Wärmeanwendungen, Messung und Deutung von Körperzuständen, körpernahe Hilfsmittel,
+
+b) in Bezug auf Verbandswechsel und Wundversorgung, Versorgung mit Stoma, regelmäßige Einmalkatheterisierung und Nutzung von Abführmethoden, Therapiemaßnahmen in häuslicher Umgebung,
+
+c) in Bezug auf zeit- und technikintensive Maßnahmen in häuslicher Umgebung, Arztbesuche, Besuche anderer medizinischer oder therapeutischer Einrichtungen, zeitlich ausgedehnte Besuche medizinischer oder therapeutischer Einrichtungen, Besuch von Einrichtungen zur Frühförderung bei Kindern sowie
+
+d) in Bezug auf das Einhalten einer Diät oder anderer krankheits- oder therapiebedingter Verhaltensvorschriften;
 
 6. Gestaltung des Alltagslebens und sozialer Kontakte: Gestaltung des Tagesablaufs und Anpassung an Veränderungen, Ruhen und Schlafen, Sichbeschäftigen, Vornehmen von in die Zukunft gerichteten Planungen, Interaktion mit Personen im direkten Kontakt, Kontaktpflege zu Personen außerhalb des direkten Umfelds.
 
@@ -371,6 +790,18 @@ Die Länder sind verantwortlich für die Vorhaltung einer leistungsfähigen, zah
 4. Punktbereich 3: schwere Beeinträchtigungen der Selbständigkeit oder der Fähigkeiten und
 
 5. Punktbereich 4: schwerste Beeinträchtigungen der Selbständigkeit oder der Fähigkeiten.
+
+Jedem Punktbereich in einem Modul werden unter Berücksichtigung der in ihm zum Ausdruck kommenden Schwere der Beeinträchtigungen der Selbständigkeit oder der Fähigkeiten sowie der folgenden Gewichtung der Module die in Anlage 2 festgelegten, gewichteten Punkte zugeordnet. Die Module des Begutachtungsinstruments werden wie folgt gewichtet:
+
+1. Mobilität mit 10 Prozent,
+
+2. kognitive und kommunikative Fähigkeiten sowie Verhaltensweisen und psychische Problemlagen zusammen mit 15 Prozent,
+
+3. Selbstversorgung mit 40 Prozent,
+
+4. Bewältigung von und selbständiger Umgang mit krankheits- oder therapiebedingten Anforderungen und Belastungen mit 20 Prozent,
+
+5. Gestaltung des Alltagslebens und sozialer Kontakte mit 15 Prozent.
 
 (3) Zur Ermittlung des Pflegegrades sind die bei der Begutachtung festgestellten Einzelpunkte in jedem Modul zu addieren und dem in Anlage 2 festgelegten Punktbereich sowie den sich daraus ergebenden gewichteten Punkten zuzuordnen. Den Modulen 2 und 3 ist ein gemeinsamer gewichteter Punkt zuzuordnen, der aus den höchsten gewichteten Punkten entweder des Moduls 2 oder des Moduls 3 besteht. Aus den gewichteten Punkten aller Module sind durch Addition die Gesamtpunkte zu bilden. Auf der Basis der erreichten Gesamtpunkte sind pflegebedürftige Personen in einen der nachfolgenden Pflegegrade einzuordnen:
 
@@ -404,7 +835,15 @@ Die Länder sind verantwortlich für die Vorhaltung einer leistungsfähigen, zah
 
 1. die Darstellung der Erfahrungen der Pflegekassen und der Medizinischen Dienste mit dem Begutachtungsinstrument nach den Absätzen 1 bis 7, einschließlich der Beurteilung der Wirkung der zur Ermittlung des Grades der Pflegebedürftigkeit zu verwendenden Bewertungssystematik, sowie Vorschläge zur möglichen Weiterentwicklung des Begutachtungsinstruments,
 
-2. eine auf wissenschaftlicher Grundlage durchzuführende Untersuchung der Entwicklung der Zahl der Pflegebedürftigen seit 2017 unter Berücksichtigung insbesondere von a)medizinisch-pflegerischen Aspekten,b)demographischen Faktoren undc)sozioökonomischen Einflüssen. medizinisch-pflegerischen Aspekten, demographischen Faktoren und sozioökonomischen Einflüssen.
+2. eine auf wissenschaftlicher Grundlage durchzuführende Untersuchung der Entwicklung der Zahl der Pflegebedürftigen seit 2017 unter Berücksichtigung insbesondere von
+
+a) medizinisch-pflegerischen Aspekten,
+
+b) demographischen Faktoren und
+
+c) sozioökonomischen Einflüssen.
+
+Der Spitzenverband Bund der Pflegekassen kann für die Erstellung des Berichts Mittel nach § 8 Absatz 3 einsetzen.
 
 ### § 16 — Verordnungsermächtigung
 
@@ -438,6 +877,8 @@ Das Bundesministerium für Gesundheit wird ermächtigt, im Einvernehmen mit dem 
 
 2. das Nähere zum Verfahren der Empfehlung gemäß § 40 Absatz 6 durch die Pflegefachperson bei der Antragstellung.
 
+Dabei ist der nach § 73d Absatz 1 Satz 1 Nummer 2 des Fünften Buches vereinbarte Katalog zu beachten. Den maßgeblichen Organisationen der Pflegeberufe auf Bundesebene ist unter Übermittlung der hierfür erforderlichen Informationen innerhalb einer angemessenen Frist vor der Entscheidung über die Inhalte der Richtlinien Gelegenheit zur Stellungnahme zu geben; die Stellungnahmen sind in die Entscheidung einzubeziehen.
+
 (2) Die Richtlinien werden erst wirksam, wenn das Bundesministerium für Gesundheit sie genehmigt. Die Genehmigung gilt als erteilt, wenn die Richtlinien nicht innerhalb eines Monats, nachdem sie dem Bundesministerium für Gesundheit vorgelegt worden sind, beanstandet werden. Beanstandungen des Bundesministeriums für Gesundheit sind innerhalb der von ihm gesetzten Frist zu beheben. Die Richtlinien sind alle drei Jahre zu überprüfen und in geeigneten Zeitabständen an den allgemein anerkannten Stand medizinisch-pflegerischer Erkenntnisse anzupassen; für diese Verfahren gilt Absatz 1 Satz 3 entsprechend.
 
 (3) Der Spitzenverband Bund der Pflegekassen evaluiert die in den Richtlinien festgelegten Verfahren in fachlicher und wirtschaftlicher Hinsicht, insbesondere hinsichtlich der Auswirkungen auf die Qualität und Sicherheit der Versorgung und hinsichtlich Wirtschaftlichkeitsaspekten, unter Beteiligung des Medizinischen Dienstes Bund sowie der maßgeblichen Organisationen der Pflegeberufe auf Bundesebene. Der Spitzenverband Bund der Pflegekassen legt dem Bundesministerium für Gesundheit bis zum 31. Dezember 2029 einen Bericht über die Ergebnisse der Evaluation vor.
@@ -454,6 +895,8 @@ Das Bundesministerium für Gesundheit wird ermächtigt, im Einvernehmen mit dem 
 
 2. wenn innerhalb von 20 Arbeitstagen ab Antragstellung keine Begutachtung erfolgt ist.
 
+Der Antragsteller ist auf die Qualifikation und auf die Unabhängigkeit der benannten Gutachterinnen und Gutachter hinzuweisen. Hat sich der Antragsteller für eine benannte Gutachterin oder einen benannten Gutachter entschieden, wird dem Wunsch entsprochen. Der Antragsteller hat der Pflegekasse seine Entscheidung innerhalb einer Woche ab Kenntnis der Namen der Gutachterinnen und Gutachter mitzuteilen, ansonsten kann die Pflegekasse eine Gutachterin oder einen Gutachter aus der übersandten Liste beauftragen. Satz 1 Nummer 2 findet keine Anwendung, wenn die Pflegekasse die Verzögerung nicht zu vertreten hat.
+
 (4) Die Pflegekassen und die Krankenkassen sowie die Leistungserbringer sind verpflichtet, dem Medizinischen Dienst oder den von der Pflegekasse beauftragten Gutachterinnen und Gutachtern die für die Begutachtung erforderlichen Unterlagen vorzulegen und Auskünfte zu erteilen, soweit diese jeweils für die Begutachtung erforderlich sind. Die Pflegekassen haben die Unterlagen in gesicherter elektronischer Form weiterzuleiten; eine davon abweichende Form der Weiterleitung der Unterlagen ist bis einschließlich 30. November 2023 zulässig. Für die Pflegekassen und die Krankenkassen gilt § 276 Absatz 1 Satz 2 und 3 des Fünften Buches entsprechend.
 
 ### § 18a — Begutachtungsverfahren
@@ -466,11 +909,15 @@ Das Bundesministerium für Gesundheit wird ermächtigt, im Einvernehmen mit dem 
 
 2. bei einer Krisensituation von nationaler Tragweite oder, bezogen auf den Aufenthaltsort des Versicherten, von regionaler Tragweite der Antrag auf Pflegeleistungen während der Krisensituation gestellt wird oder ein Untersuchungstermin, der bereits vereinbart war, in den Zeitraum einer Krisensituation fällt.
 
+Eine Begutachtung nach Satz 5 Nummer 2 setzt voraus, dass die Krisensituation einer Untersuchung des Versicherten in seinem Wohnbereich entgegensteht; der Wunsch des Versicherten, persönlich in seinem Wohnbereich untersucht zu werden, ist zu berücksichtigen. Grundlage für eine Begutachtung nach Satz 5 Nummer 2 bilden die zum Versicherten zur Verfügung stehenden Unterlagen sowie die Angaben und Auskünfte, die beim Versicherten, seinen Angehörigen und sonstigen zur Auskunft fähigen Personen einzuholen sind. Das Nähere zu den Voraussetzungen und die weiteren, insbesondere inhaltlichen und organisatorischen Einzelheiten für eine Begutachtung nach Satz 5 Nummer 2 konkretisiert der Medizinische Dienst Bund im Benehmen mit dem Spitzenverband Bund der Pflegekassen bis spätestens 31. Oktober 2023 in den Richtlinien nach § 17 Absatz 1.
+
 (3) Bei der Begutachtung sind darüber hinaus die Beeinträchtigungen der Selbständigkeit oder der Fähigkeiten in den Bereichen außerhäusliche Aktivitäten und Haushaltsführung festzustellen. Beide Bereiche werden bei der rechnerischen Ermittlung des Pflegegrades nicht gesondert berücksichtigt; § 14 Absatz 3 bleibt unberührt. Mit den Feststellungen nach Satz 1 sollen eine umfassende Beratung und das Erstellen eines individuellen Versorgungsplans nach § 7a, das Versorgungsmanagement nach § 11 Absatz 4 des Fünften Buches und eine individuelle Pflegeplanung sowie eine sachgerechte Erbringung von Hilfen bei der Haushaltsführung ermöglicht werden. Bei der Feststellung nach Satz 1 ist im Einzelnen auf die nachfolgenden Kriterien abzustellen:
 
 1. in Bezug auf außerhäusliche Aktivitäten: Verlassen des Bereiches der Wohnung oder der Einrichtung, Fortbewegen außerhalb der Wohnung oder der Einrichtung, Nutzung öffentlicher Verkehrsmittel im Nahverkehr, Mitfahren in einem Kraftfahrzeug, Teilnahme an kulturellen, religiösen oder sportlichen Veranstaltungen, Besuch von Schule, Kindergarten, Arbeitsplatz, einer Werkstatt für behinderte Menschen oder Besuch einer Einrichtung der Tages- oder Nachtpflege oder eines Tagesbetreuungsangebots, Teilnahme an sonstigen Aktivitäten mit anderen Menschen;
 
 2. in Bezug auf Haushaltsführung: Einkaufen für den täglichen Bedarf, Zubereitung einfacher Mahlzeiten, einfache Aufräum- und Reinigungsarbeiten, aufwändige Aufräum- und Reinigungsarbeiten einschließlich Wäschepflege, Nutzung von Dienstleistungen, Umgang mit finanziellen Angelegenheiten, Umgang mit Behördenangelegenheiten.
+
+Der Medizinische Dienst Bund konkretisiert in den Richtlinien nach § 17 Absatz 1 die in Satz 4 genannten Kriterien für die Bereiche außerhäusliche Aktivitäten und Haushaltsführung im Benehmen mit dem Spitzenverband Bund der Pflegekassen pflegefachlich unter Berücksichtigung der Ziele nach Satz 3.
 
 (4) Im Übrigen erstreckt sich die Begutachtung auf die im Gutachten gemäß § 18b darzulegenden Feststellungen und Empfehlungen.
 
@@ -481,6 +928,8 @@ Das Bundesministerium für Gesundheit wird ermächtigt, im Einvernehmen mit dem 
 2. die Inanspruchnahme von Pflegezeit nach dem Pflegezeitgesetz gegenüber dem Arbeitgeber der pflegenden Person angekündigt wurde oder
 
 3. mit dem Arbeitgeber der pflegenden Person eine Familienpflegezeit nach § 2 Absatz 1 des Familienpflegezeitgesetzes vereinbart wurde.
+
+Die Frist nach Satz 1 kann durch regionale Vereinbarungen verkürzt werden. Die verkürzte Begutachtungsfrist nach Satz 1 oder Satz 2 gilt auch dann, wenn der Antragsteller sich in einem Hospiz befindet oder ambulant palliativ versorgt wird.
 
 (6) Befindet sich der Antragsteller in häuslicher Umgebung, ohne palliativ versorgt zu werden, und wurde die Inanspruchnahme von Pflegezeit nach dem Pflegezeitgesetz gegenüber dem Arbeitgeber der pflegenden Person angekündigt oder mit dem Arbeitgeber der pflegenden Person eine Familienpflegezeit nach § 2 Absatz 1 des Familienpflegezeitgesetzes vereinbart, so ist
 
@@ -506,7 +955,25 @@ Das Bundesministerium für Gesundheit wird ermächtigt, im Einvernehmen mit dem 
 
 1. die Feststellungen, die in der Begutachtung nach § 18a vorzunehmen sind, insbesondere das Ergebnis der Prüfung, ob die Voraussetzungen der Pflegebedürftigkeit erfüllt sind und welcher Pflegegrad vorliegt, sowie
 
-2. Feststellungen, ob und in welchem Umfang Maßnahmen zur Vermeidung, Überwindung, Minderung oder Verhinderung einer Verschlimmerung der Pflegebedürftigkeit geeignet, notwendig und zumutbar sind; Empfehlungen auszusprechen sind insbesondere zu a)Maßnahmen der Prävention,b)Maßnahmen der medizinischen Rehabilitation,c)Maßnahmen zur Hilfsmittel- und Pflegehilfsmittelversorgung,d)Maßnahmen zur Heilmittelversorgung,e)anderen therapeutischen Maßnahmen,f)Maßnahmen zur Verbesserung des individuellen oder gemeinsamen Wohnumfelds,g)edukativen Maßnahmen undh)einer Beratung zu Leistungen zur verhaltensbezogenen Primärprävention nach § 20 Absatz 5 des Fünften Buches. Maßnahmen der Prävention, Maßnahmen der medizinischen Rehabilitation, Maßnahmen zur Hilfsmittel- und Pflegehilfsmittelversorgung, Maßnahmen zur Heilmittelversorgung, anderen therapeutischen Maßnahmen, Maßnahmen zur Verbesserung des individuellen oder gemeinsamen Wohnumfelds, edukativen Maßnahmen und einer Beratung zu Leistungen zur verhaltensbezogenen Primärprävention nach § 20 Absatz 5 des Fünften Buches.
+2. Feststellungen, ob und in welchem Umfang Maßnahmen zur Vermeidung, Überwindung, Minderung oder Verhinderung einer Verschlimmerung der Pflegebedürftigkeit geeignet, notwendig und zumutbar sind; Empfehlungen auszusprechen sind insbesondere zu
+
+a) Maßnahmen der Prävention,
+
+b) Maßnahmen der medizinischen Rehabilitation,
+
+c) Maßnahmen zur Hilfsmittel- und Pflegehilfsmittelversorgung,
+
+d) Maßnahmen zur Heilmittelversorgung,
+
+e) anderen therapeutischen Maßnahmen,
+
+f) Maßnahmen zur Verbesserung des individuellen oder gemeinsamen Wohnumfelds,
+
+g) edukativen Maßnahmen und
+
+h) einer Beratung zu Leistungen zur verhaltensbezogenen Primärprävention nach § 20 Absatz 5 des Fünften Buches.
+
+Beantragt der Pflegebedürftige Pflegegeld, hat sich die gutachterliche Stellungnahme auch darauf zu erstrecken, ob die häusliche Pflege in geeigneter Weise sichergestellt ist.
 
 (2) Die Feststellungen zur Prävention und zur medizinischen Rehabilitation sind auf der Grundlage eines bundeseinheitlichen, strukturierten Verfahrens zu treffen und in einer gesonderten Präventions- und Rehabilitationsempfehlung zu dokumentieren. Im Umfang des nach Absatz 1 Satz 1 Nummer 2 Buchstabe b festgestellten Bedarfs an Leistungen zur medizinischen Rehabilitation haben Versicherte einen Anspruch gegen den zuständigen Träger auf diese Leistungen.
 
@@ -544,6 +1011,8 @@ Das Bundesministerium für Gesundheit wird ermächtigt, im Einvernehmen mit dem 
 
 6. die Maßnahmen, die die Pflegekassen im jeweiligen Einzelfall regelmäßig durchführen, um ihre Aufgaben nach § 18c Absatz 4 und § 31 Absatz 3 zu erfüllen.
 
+Die Meldung durch die Pflegekassen erfolgt bis zum 31. März des dem Berichtsjahr folgenden Jahres. Näheres über das Verfahren und die Inhalte der Meldung regelt der Spitzenverband Bund der Pflegekassen im Einvernehmen mit dem Bundesministerium für Gesundheit. Die Pflegekasse leitet die Meldung zusätzlich der für die Aufsicht über sie zuständigen Stelle zu.
+
 (2) Der Spitzenverband Bund der Pflegekassen bereitet die nach Absatz 1 gemeldeten Daten auf und leitet die aufbereiteten und auf Plausibilität geprüften Daten bis zum 30. Juni des dem Berichtsjahr folgenden Jahres dem Bundesministerium für Gesundheit zu. Er hat die aufbereiteten Daten der landesunmittelbaren Versicherungsträger auch den für die Sozialversicherung zuständigen obersten Verwaltungsbehörden der Länder oder den von diesen bestimmten Stellen auf Verlangen zuzuleiten. Der Spitzenverband Bund der Pflegekassen veröffentlicht auf Basis der gemeldeten Daten sowie sonstiger Erkenntnisse jährlich einen Bericht bis zum 1. September des dem Berichtsjahr folgenden Jahres.
 
 (3) Der Spitzenverband Bund der Pflegekassen berichtet dem Bundesministerium für Gesundheit für die Geschäftsjahre ab 2024 jährlich bis zum 30. Juni des Folgejahres über Daten, die im Zusammenhang mit den Anträgen auf Pflegeleistungen nach § 33 Absatz 1 Satz 1 und dem weiteren Verfahren bei den Pflegekassen stehen, und über die daraus abzuleitenden Erkenntnisse; dabei ist jeweils nach Erst- und Höherstufungsanträgen zu differenzieren. Der Spitzenverband Bund der Pflegekassen bestimmt zu diesem Zweck die von seinen Mitgliedern zu übermittelnden statistischen Informationen. Von den Pflegekassen sind insbesondere folgende Daten an den Spitzenverband Bund der Pflegekassen zu melden:
@@ -559,6 +1028,8 @@ Das Bundesministerium für Gesundheit wird ermächtigt, im Einvernehmen mit dem 
 5. die Anzahl an Fällen, in denen im Gutachten Empfehlungen für Heilmittel abgegeben wurden, und die Anzahl an Fällen, in denen die Pflegekasse eine Mitteilung über empfohlene Heilmittel an den Arzt oder die Ärztin des Antragstellers weitergeleitet hat, jeweils unterteilt nach Art der Heilmittel,
 
 6. die Anzahl an Fällen, in denen Widerspruch gegen die Entscheidung der Pflegekasse nach § 18c Absatz 1 Satz 1 und § 18a Absatz 5 und 6 eingelegt wurde, unter Angabe der Gründe, auf die der Widerspruch jeweils gestützt wurde, sowie die Anzahl an zurückgewiesenen und stattgegebenen Widersprüchen, jeweils unter Angabe der Entscheidungsgründe und der Dauer des Widerspruchsverfahrens (bis zur schriftlichen Mitteilung der Entscheidung der Pflegekasse), und, soweit zum Zeitpunkt der Berichtslegung bekannt, in wie vielen Fällen nach erfolglosem Widerspruchsverfahren Klage erhoben worden ist.
+
+Der Spitzenverband Bund der Pflegekassen hat die gemeldeten Daten vor der Berichtslegung aufzubereiten und auf Plausibilität zu prüfen. Für die Berichterstattung über das Geschäftsjahr 2025 beauftragt er eine unabhängige wissenschaftliche Einrichtung oder einen unabhängigen Sachverständigen mit einer Evaluation hinsichtlich der Ergebnisse und Wirkungen der Zuleitung von Mitteilungen zu empfohlenen Heilmitteln nach § 18c Absatz 3 Satz 3. Der Bericht über das Geschäftsjahr 2025 hat sich zum Ergebnis der Evaluation zu verhalten; das Ergebnis der Evaluation ist dem Bericht beizufügen.
 
 (4) Die Pflegekassen und die privaten Versicherungsunternehmen veröffentlichen jährlich jeweils bis zum 31. März des dem Berichtsjahr folgenden Jahres eine Statistik über die Einhaltung der Fristen nach § 18a Absatz 5 und 6 und § 18c Absatz 1 Satz 1.
 
@@ -580,14 +1051,21 @@ Das Bundesministerium für Gesundheit wird ermächtigt, im Einvernehmen mit dem 
 
 2. ob und inwieweit sich die Feststellungen und Empfehlungen der in der Versorgung tätigen Pflegefachpersonen von den gutachterlichen Feststellungen und Empfehlungen des Medizinischen Dienstes, insbesondere hinsichtlich des festzustellenden Pflegegrads, bezogen auf vergleichbare Gruppen von Pflegebedürftigen unterscheiden und
 
-3. ob die Feststellung von Pflegebedürftigkeit und die Empfehlung eines Pflegegrads sowie weitere Feststellungen und Empfehlungen durch Pflegefachpersonen zukünftig regelhaft erfolgen sollen und wie die regelhafte Durchführung von Feststellungen und Empfehlungen zur Pflegebedürftigkeit durch in der Versorgung tätige Pflegefachpersonen zukünftig umgesetzt werden kann, insbesondere a)für welche Antrags- und Versorgungssituationen eine Übernahme von Aufgaben im Sinne von Nummer 1 in Betracht käme,b)welche nach § 18b zu treffenden Feststellungen und Empfehlungen für welche Gruppen von Pflegebedürftigen durch in der Versorgung tätige Pflegefachpersonen getroffen werden könnten undc)welche Veränderungen im Verfahren der Begutachtung unter Bezugnahme auf die Richtlinien nach § 17 Absatz 1 Satz 1 dafür erforderlich wären; es ist gesondert darauf einzugehen, wie die Begutachtung neutral und unabhängig erfolgen kann. für welche Antrags- und Versorgungssituationen eine Übernahme von Aufgaben im Sinne von Nummer 1 in Betracht käme, welche nach § 18b zu treffenden Feststellungen und Empfehlungen für welche Gruppen von Pflegebedürftigen durch in der Versorgung tätige Pflegefachpersonen getroffen werden könnten und welche Veränderungen im Verfahren der Begutachtung unter Bezugnahme auf die Richtlinien nach § 17 Absatz 1 Satz 1 dafür erforderlich wären; es ist gesondert darauf einzugehen, wie die Begutachtung neutral und unabhängig erfolgen kann.
+3. ob die Feststellung von Pflegebedürftigkeit und die Empfehlung eines Pflegegrads sowie weitere Feststellungen und Empfehlungen durch Pflegefachpersonen zukünftig regelhaft erfolgen sollen und wie die regelhafte Durchführung von Feststellungen und Empfehlungen zur Pflegebedürftigkeit durch in der Versorgung tätige Pflegefachpersonen zukünftig umgesetzt werden kann, insbesondere
+
+a) für welche Antrags- und Versorgungssituationen eine Übernahme von Aufgaben im Sinne von Nummer 1 in Betracht käme,
+
+b) welche nach § 18b zu treffenden Feststellungen und Empfehlungen für welche Gruppen von Pflegebedürftigen durch in der Versorgung tätige Pflegefachpersonen getroffen werden könnten und
+
+c) welche Veränderungen im Verfahren der Begutachtung unter Bezugnahme auf die Richtlinien nach § 17 Absatz 1 Satz 1 dafür erforderlich wären; es ist gesondert darauf einzugehen, wie die Begutachtung neutral und unabhängig erfolgen kann.
+
+Die Medizinischen Dienste sind bei der Durchführung des Modellvorhabens zu beteiligen. Der Medizinische Dienst Bund hat einen Zwischenbericht und einen Abschlussbericht zu verfassen. Der Zwischenbericht ist dem Bundesministerium für Gesundheit innerhalb eines Monats nach Fertigstellung vorzulegen. Der Abschlussbericht hat eine abschließende und begründete Empfehlung zu beinhalten und ist dem Bundesministerium für Gesundheit bis zum 30. Juni 2028 vorzulegen.
 
 ### § 19 — Begriff der Pflegeperson
 
 Pflegepersonen im Sinne dieses Buches sind Personen, die nicht erwerbsmäßig einen Pflegebedürftigen im Sinne des § 14 in seiner häuslichen Umgebung pflegen. Leistungen zur sozialen Sicherung nach § 44 erhält eine Pflegeperson nur dann, wenn sie eine oder mehrere pflegebedürftige Personen wenigstens zehn Stunden wöchentlich, verteilt auf regelmäßig mindestens zwei Tage in der Woche, pflegt.
 
-## Drittes Kapitel: Versicherungspflichtiger
-Personenkreis
+## Drittes Kapitel: Versicherungspflichtiger Personenkreis
 
 ### § 20 — Versicherungspflicht in der sozialen Pflegeversicherung für Mitglieder der gesetzlichen Krankenversicherung
 
@@ -597,7 +1075,7 @@ Personenkreis
 
 2. Personen in der Zeit, für die sie Arbeitslosengeld nach dem Dritten Buch beziehen oder nur deshalb nicht beziehen, weil der Anspruch wegen einer Sperrzeit (§ 159 des Dritten Buches) oder wegen einer Urlaubsabgeltung (§ 157 Absatz 2 des Dritten Buches) ruht; dies gilt auch, wenn die Entscheidung, die zum Bezug der Leistung geführt hat, rückwirkend aufgehoben oder die Leistung zurückgefordert oder zurückgezahlt worden ist,
 
-2a. Personen in der Zeit, für die sie Bürgergeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches beziehen, auch wenn die Entscheidung, die zum Bezug der Leistung geführt hat, rückwirkend aufgehoben oder die Leistung zurückgefordert oder zurückgezahlt worden ist, es sei denn, dass diese Leistung nur darlehensweise gewährt wird oder nur Leistungen nach § 24 Absatz 3 Satz 1 des Zweiten Buches bezogen werden,
+2a. Personen in der Zeit, für die sie Grundsicherungsgeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches beziehen, auch wenn die Entscheidung, die zum Bezug der Leistung geführt hat, rückwirkend aufgehoben oder die Leistung zurückgefordert oder zurückgezahlt worden ist, es sei denn, dass diese Leistung nur darlehensweise gewährt wird oder nur Leistungen nach § 24 Absatz 3 Satz 1 des Zweiten Buches bezogen werden,
 
 3. Landwirte, ihre mitarbeitenden Familienangehörigen und Altenteiler, die nach § 2 des Zweiten Gesetzes über die Krankenversicherung der Landwirte versicherungspflichtig sind,
 
@@ -644,6 +1122,8 @@ Versicherungspflicht in der sozialen Pflegeversicherung besteht auch für Person
 5. krankenversorgungsberechtigt nach dem Bundesentschädigungsgesetz sind,
 
 6. in das Dienstverhältnis eines Soldaten auf Zeit berufen worden sind,
+
+wenn sie gegen das Risiko Krankheit weder in der gesetzlichen Krankenversicherung noch bei einem privaten Krankenversicherungsunternehmen versichert sind.
 
 ### § 21a — Versicherungspflicht in der sozialen Pflegeversicherung bei Mitgliedern von Solidargemeinschaften
 
@@ -701,6 +1181,8 @@ Mitglieder des Bundestages, des Europäischen Parlaments und der Parlamente der 
 
 5. kein Gesamteinkommen haben, das regelmäßig im Monat ein Siebtel der monatlichen Bezugsgröße nach § 18 des Vierten Buches überschreitet.
 
+§ 7 Absatz 1 Satz 3 und 4 und Absatz 2 des Zweiten Gesetzes über die Krankenversicherung der Landwirte sowie § 10 Absatz 1 Satz 3 bis 8 des Fünften Buches gelten entsprechend.
+
 (2) Kinder sind versichert:
 
 1. bis zur Vollendung des 18. Lebensjahres,
@@ -710,6 +1192,8 @@ Mitglieder des Bundestages, des Europäischen Parlaments und der Parlamente der 
 3. bis zur Vollendung des 25. Lebensjahres, wenn sie sich in Schul- oder Berufsausbildung befinden oder ein freiwilliges soziales Jahr oder ein freiwilliges ökologisches Jahr im Sinne des Jugendfreiwilligendienstegesetzes leisten; wird die Schul- oder Berufsausbildung durch Erfüllung einer gesetzlichen Dienstpflicht des Kindes unterbrochen oder verzögert, besteht die Versicherung auch für einen der Dauer dieses Dienstes entsprechenden Zeitraum über das 25. Lebensjahr hinaus; dies gilt auch bei einer Unterbrechung durch den freiwilligen Wehrdienst nach § 58b des Soldatengesetzes, einen Freiwilligendienst nach dem Bundesfreiwilligendienstgesetz, dem Jugendfreiwilligendienstegesetz oder einen vergleichbaren anerkannten Freiwilligendienst oder durch eine Tätigkeit als Entwicklungshelfer im Sinne des § 1 Absatz 1 des Entwicklungshelfer-Gesetzes für die Dauer von höchstens zwölf Monaten; wird als Berufsausbildung ein Studium an einer staatlichen oder staatlich anerkannten Hochschule abgeschlossen, besteht die Versicherung bis zum Ablauf des Semesters fort, längstens bis zur Vollendung des 25. Lebensjahres; § 186 Absatz 7 Satz 2 und 3 des Fünften Buches gilt entsprechend,
 
 4. ohne Altersgrenze, wenn sie wegen körperlicher, geistiger oder seelischer Behinderung (§ 2 Abs. 1 des Neunten Buches) außerstande sind, sich selbst zu unterhalten; Voraussetzung ist, daß die Behinderung (§ 2 Abs. 1 des Neunten Buches) zu einem Zeitpunkt vorlag, in dem das Kind innerhalb der Altersgrenzen nach den Nummern 1, 2 oder 3 familienversichert war oder die Familienversicherung nur wegen einer Vorrangversicherung nach Absatz 1 Satz 1 Nummer 2 ausgeschlossen war.
+
+§ 10 Abs. 4 und 5 des Fünften Buches gilt entsprechend.
 
 (3) Kinder sind nicht versichert, wenn der mit den Kindern verwandte Ehegatte oder Lebenspartner des Mitglieds nach § 22 von der Versicherungspflicht befreit oder nach § 23 in der privaten Pflegeversicherung pflichtversichert ist und sein Gesamteinkommen regelmäßig im Monat ein Zwölftel der Jahresarbeitsentgeltgrenze nach dem Fünften Buch übersteigt und regelmäßig höher als das Gesamteinkommen des Mitglieds ist; bei Renten wird der Zahlbetrag berücksichtigt.
 
@@ -744,8 +1228,6 @@ Personen, die nach den § 20, § 21 oder § 21a Absatz 1 versicherungspflichtig 
 2. Pflegegeld für selbst beschaffte Pflegehilfen (§ 37),
 
 3. Kombination von Geldleistung und Sachleistung (§ 38),
-
-3a. (weggefallen)
 
 4. Verhinderungspflege (§ 39 in Verbindung mit § 42a),
 
@@ -839,6 +1321,8 @@ Bei Vorliegen des Pflegegrades 1 gewährt die Pflegeversicherung folgende Leistu
 
 (2) Die neuen Beträge für die Leistungen der Pflegeversicherung werden vom Bundesministerium für Gesundheit jeweils im Bundesanzeiger bekannt gemacht.
 
+> (+++ Hinweis: Leistungsbeträge gem. § 30 Abs. 1 u. 2 SGB 11: ab dem 1.1.2025 vgl. Bek. v. 14.11.2024 BAnz AT 12.12.2024 B7 (siehe: SGB11§30Bek 2025) +++)
+
 ### § 31 — Vorrang der Rehabilitation vor Pflege
 
 (1) Die Pflegekassen prüfen im Einzelfall, welche Leistungen zur medizinischen Rehabilitation und ergänzenden Leistungen geeignet und zumutbar sind, Pflegebedürftigkeit zu überwinden, zu mindern oder ihre Verschlimmerung zu verhüten. Werden Leistungen nach diesem Buch gewährt, ist bei Nachuntersuchungen die Frage geeigneter und zumutbarer Leistungen zur medizinischen Rehabilitation mit zu prüfen.
@@ -923,6 +1407,8 @@ Pflegebedürftigen werden auf Antrag die Leistungen nach den §§ 36, 37 Abs. 1,
 
 (4) Häusliche Pflegehilfe ist auch zulässig, wenn Pflegebedürftige nicht in ihrem eigenen Haushalt gepflegt werden; sie ist nicht zulässig, wenn Pflegebedürftige in einer stationären Pflegeeinrichtung oder in einer Einrichtung oder in Räumlichkeiten im Sinne des § 71 Absatz 4 gepflegt werden. Häusliche Pflegehilfe wird durch geeignete Pflegekräfte erbracht, die entweder von der Pflegekasse oder bei ambulanten Pflegeeinrichtungen, mit denen die Pflegekasse einen Versorgungsvertrag abgeschlossen hat, angestellt sind. Dabei sind auch Kooperationen mit Anbietern haushaltsnaher Dienstleistungen möglich. Auch durch Einzelpersonen, mit denen die Pflegekasse einen Vertrag nach § 77 Absatz 1 abgeschlossen hat, kann häusliche Pflegehilfe als Sachleistung erbracht werden. Mehrere Pflegebedürftige können häusliche Pflegehilfe gemeinsam in Anspruch nehmen.
 
+> (+++ Hinweis: Leistungsbeträge gem. § 36 iVm § 30 Abs. 1 SGB 11: ab dem 1.1.2025 vgl. Bek. v. 14.11.2024 BAnz AT 12.12.2024 B7 (siehe: SGB11§30Bek 2025) +++)
+
 ### § 37 — Pflegegeld für selbst beschaffte Pflegehilfen
 
 (1) Pflegebedürftige der Pflegegrade 2 bis 5 können anstelle der häuslichen Pflegehilfe ein Pflegegeld beantragen. Der Anspruch setzt voraus, dass der Pflegebedürftige mit dem Pflegegeld dessen Umfang entsprechend die erforderlichen körperbezogenen Pflegemaßnahmen und pflegerischen Betreuungsmaßnahmen sowie Hilfen bei der Haushaltsführung in geeigneter Weise selbst sicherstellt. Das Pflegegeld beträgt je Kalendermonat
@@ -949,6 +1435,8 @@ Pflegebedürftigen werden auf Antrag die Leistungen nach den §§ 36, 37 Abs. 1,
 
 4. sonstige geeignete Beratungs- oder Hilfsangebote.
 
+Die Beratungsperson soll der jeweiligen Pflegesituation entsprechende Empfehlungen zur Inanspruchnahme der in Satz 2 genannten Möglichkeiten oder zu deren Kombination aussprechen und diese Empfehlungen mit Einwilligung des Pflegebedürftigen in den Nachweis über einen Beratungsbesuch nach Absatz 4 aufnehmen. Die Pflegekassen sind verpflichtet, die Pflegebedürftigen und die sie häuslich Pflegenden bei der Inanspruchnahme der in Satz 2 genannten Möglichkeiten zeitnah zu unterstützen.
+
 (3b) Die Beratung nach Absatz 3 kann durchgeführt werden durch
 
 1. einen zugelassenen Pflegedienst,
@@ -969,6 +1457,8 @@ Pflegebedürftigen werden auf Antrag die Leistungen nach den §§ 36, 37 Abs. 1,
 
 3. zu erforderlichenfalls einzuleitenden Maßnahmen im Einzelfall.
 
+Fordert das Bundesministerium für Gesundheit oder eine Vertragspartei nach § 113 im Einvernehmen mit dem Bundesministerium für Gesundheit die Vertragsparteien schriftlich zum Beschluss neuer Empfehlungen nach Satz 1 auf, sind diese innerhalb von sechs Monaten nach Eingang der Aufforderung neu zu beschließen. Die Empfehlungen gelten für die anerkannten Beratungsstellen entsprechend.
+
 (5a) Der Spitzenverband Bund der Pflegekassen beschließt mit dem Verband der privaten Krankenversicherung e. V. Richtlinien zur Aufbereitung, Bewertung und standardisierten Dokumentation der Erkenntnisse aus dem jeweiligen Beratungsbesuch, einschließlich der Erkenntnisse zu der Umsetzung der Empfehlungen nach Absatz 3a Satz 3 und 4, durch die Pflegekasse oder das private Versicherungsunternehmen. Die Richtlinien werden erst wirksam, wenn das Bundesministerium für Gesundheit sie genehmigt. Die Genehmigung gilt als erteilt, wenn die Richtlinien nicht innerhalb von zwei Monaten, nachdem sie dem Bundesministerium für Gesundheit vorgelegt worden sind, beanstandet werden. Beanstandungen des Bundesministeriums für Gesundheit sind innerhalb der von ihm gesetzten Frist zu beheben.
 
 (6) Rufen Pflegebedürftige die Beratung nach Absatz 3 Satz 1 nicht ab, hat die Pflegekasse oder das private Versicherungsunternehmen das Pflegegeld angemessen zu kürzen und im Wiederholungsfall zu entziehen.
@@ -978,6 +1468,8 @@ Pflegebedürftigen werden auf Antrag die Leistungen nach den §§ 36, 37 Abs. 1,
 (8) Die Beratungsbesuche nach Absatz 3 können auch von Pflegeberaterinnen und Pflegeberatern im Sinne des § 7a oder von Beratungspersonen der kommunalen Gebietskörperschaften, die die erforderliche pflegefachliche Kompetenz aufweisen, durchgeführt werden. Absatz 4 findet entsprechende Anwendung. Die Inhalte der Empfehlungen zur Qualitätssicherung der Beratungsbesuche nach Absatz 5 sind zu beachten.
 
 (9) Beratungsbesuche nach Absatz 3 dürfen von Betreuungsdiensten im Sinne des § 71 Absatz 1a nicht durchgeführt werden.
+
+> (+++ Hinweis: Leistungsbeträge gem. § 37 iVm § 30 Abs. 1 SGB 11: ab dem 1.1.2025 vgl. Bek. v. 14.11.2024 BAnz AT 12.12.2024 B7 (siehe: SGB11§30Bek 2025) +++)
 
 ### § 38 — Kombination von Geldleistung und Sachleistung (Kombinationsleistung)
 
@@ -991,9 +1483,11 @@ Nimmt der Pflegebedürftige die ihm nach § 36 Absatz 3 zustehende Sachleistung 
 
 (3) Wird die Ersatzpflege durch Ersatzpflegepersonen sichergestellt, die mit dem Pflegebedürftigen bis zum zweiten Grade verwandt oder verschwägert sind oder die mit ihm in häuslicher Gemeinschaft leben, dürfen sich die Aufwendungen der Pflegekasse je Kalenderjahr höchstens bis auf die Höhe des Gemeinsamen Jahresbetrags nach § 42a belaufen, wenn die Ersatzpflege von diesen Personen erwerbsmäßig ausgeübt wird. Wird die Ersatzpflege von diesen Personen nicht erwerbsmäßig ausgeübt, dürfen die Aufwendungen der Pflegekasse im Kalenderjahr regelmäßig den für den Pflegegrad des Pflegebedürftigen geltenden Betrag des Pflegegeldes nach § 37 Absatz 1 Satz 3 für bis zu zwei Monate nicht überschreiten. Auf Nachweis können von der Pflegekasse bei einer Ersatzpflege nach Satz 2 notwendige Aufwendungen, die der Ersatzpflegeperson im Zusammenhang mit der Ersatzpflege entstanden sind, auch über diesen Betrag hinaus übernommen werden. Die Aufwendungen der Pflegekasse nach den Sätzen 2 und 3 zusammen dürfen im Kalenderjahr den Gemeinsamen Jahresbetrag nach § 42a nicht übersteigen.
 
+> (+++ Hinweis: Leistungsbeträge gem. § 39 iVm § 30 SGB 11: ab dem 1.1.2025 vgl. Bek. v. 14.11.2024 BAnz AT 12.12.2024 B7 (siehe: SGB11§30Bek 2025) +++)
+
 ### § 39a — Ergänzende Unterstützung bei Nutzung von digitalen Pflegeanwendungen
 
-Pflegebedürftige haben bei der Nutzung digitaler Pflegeanwendungen im Sinne des § 40a Anspruch auf ergänzende Unterstützungsleistungen, deren Erforderlichkeit das Bundesinstitut für Arzneimittel und Medizinprodukte nach § 78a Absatz 5 Satz 6 festgestellt hat, durch nach diesem Buch zugelassene ambulante Pflegeeinrichtungen.
+Pflegebedürftige haben bei der Nutzung digitaler Pflegeanwendungen im Sinne des § 40a Anspruch auf ergänzende Unterstützungsleistungen durch nach diesem Buch zugelassene ambulante Pflegeeinrichtungen.
 
 ### § 40 — Pflegehilfsmittel und wohnumfeldverbessernde Maßnahmen
 
@@ -1011,15 +1505,17 @@ Pflegebedürftige haben bei der Nutzung digitaler Pflegeanwendungen im Sinne des
 
 (7) Die Pflegekasse hat über einen Antrag auf Pflegehilfsmittel oder Zuschüsse zu wohnumfeldverbessernden Maßnahmen zügig, spätestens bis zum Ablauf von drei Wochen nach Antragseingang oder in Fällen, in denen eine Pflegefachperson oder der Medizinische Dienst nach Absatz 1 Satz 2 beteiligt wird, innerhalb von fünf Wochen nach Antragseingang zu entscheiden. Über einen Antrag auf ein Pflegehilfsmittel, das von einer Pflegefachperson bei der Antragstellung nach Absatz 6 Satz 2 empfohlen wurde, hat die Pflegekasse zügig, spätestens bis zum Ablauf von drei Wochen nach Antragseingang, zu entscheiden. Kann die Pflegekasse die Fristen nach Satz 1 oder Satz 2 nicht einhalten, teilt sie dies den Antragstellern unter Darlegung der Gründe rechtzeitig schriftlich mit. Erfolgt keine Mitteilung eines hinreichenden Grundes, gilt die Leistung nach Ablauf der Frist als genehmigt.
 
+> (+++ Hinweis: Leistungsbeträge gem. § 40 iVm § 30 Abs. 1 SGB 11: ab dem 1.1.2025 vgl. Bek. v. 14.11.2024 BAnz AT 12.12.2024 B7 (siehe: SGB11§30Bek 2025) +++)
+
 ### § 40a — Digitale Pflegeanwendungen
 
 (1) Pflegebedürftige haben Anspruch auf Versorgung mit Anwendungen, die wesentlich auf digitalen Technologien beruhen und von den Pflegebedürftigen oder in der Interaktion von Pflegebedürftigen mit Angehörigen, sonstigen ehrenamtlich Pflegenden oder zugelassenen ambulanten Pflegeeinrichtungen genutzt werden, um Beeinträchtigungen der Selbständigkeit oder der Fähigkeiten des Pflegebedürftigen zu mindern oder einer Verschlimmerung der Pflegebedürftigkeit entgegenzuwirken, soweit die Anwendung nicht wegen Krankheit oder Behinderung von der Krankenversicherung oder anderen zuständigen Leistungsträgern zu leisten ist (digitale Pflegeanwendungen).
 
-(1a) Digitale Pflegeanwendungen im Sinne des Absatzes 1 sind auch solche Anwendungen, die pflegende Angehörige oder sonstige ehrenamtlich Pflegende in den in § 14 Absatz 2 genannten Bereichen oder bei der Haushaltsführung unterstützen und die häusliche Versorgungssituation des Pflegebedürftigen stabilisieren. Keine digitalen Pflegeanwendungen im Sinne des Absatzes 1 sind insbesondere Anwendungen, deren Zweck dem allgemeinen Lebensbedarf oder der allgemeinen Lebensführung dient, sowie Anwendungen zur Arbeitsorganisation von ambulanten Pflegeeinrichtungen, zur Wissensvermittlung, Information oder Kommunikation, zur Beantragung oder Verwaltung von Leistungen oder andere digitale Anwendungen, die ausschließlich auf Auskunft oder Beratung zur Auswahl und Inanspruchnahme von Sozialleistungen oder sonstigen Hilfsangeboten ausgerichtet sind.
+(1a) Digitale Pflegeanwendungen im Sinne des Absatzes 1 sind auch solche Anwendungen, die pflegende Angehörige oder sonstige ehrenamtlich Pflegende unterstützen und entweder die häusliche Versorgungssituation des Pflegebedürftigen stabilisieren oder pflegende Angehörige oder sonstige ehrenamtlich Pflegende entlasten. Keine digitalen Pflegeanwendungen im Sinne des Absatzes 1 sind insbesondere Anwendungen, deren Zweck dem allgemeinen Lebensbedarf oder der allgemeinen Lebensführung dient, sowie Anwendungen zur Arbeitsorganisation von ambulanten Pflegeeinrichtungen, zur Wissensvermittlung, Information oder Kommunikation, zur Beantragung oder Verwaltung von Leistungen oder andere digitale Anwendungen, die ausschließlich auf Auskunft oder Beratung zur Auswahl und Inanspruchnahme von Sozialleistungen oder sonstigen Hilfsangeboten ausgerichtet sind.
 
 (1b) Sofern digitale Pflegeanwendungen nach den geltenden medizinprodukterechtlichen Vorschriften Medizinprodukte sind, umfasst der Anspruch nur digitale Pflegeanwendungen, die nach § 33a Absatz 2 des Fünften Buches Medizinprodukte mit niedriger Risikoklasse sind.
 
-(2) Der Anspruch umfasst nur digitale Pflegeanwendungen, die vom Bundesinstitut für Arzneimittel und Medizinprodukte in das Verzeichnis für digitale Pflegeanwendungen nach § 78a Absatz 3 aufgenommen sind. Die Pflegekasse entscheidet auf Antrag des Pflegebedürftigen über die Notwendigkeit der Versorgung des Pflegebedürftigen mit einer digitalen Pflegeanwendung. Die erstmalige Bewilligung ist zu befristen. Die Befristung darf höchstens sechs Monate betragen. Innerhalb der Frist hat die Pflegekasse eine Prüfung vorzunehmen und eine unbefristete Bewilligung zu erteilen, wenn die Prüfung ergibt, dass die digitale Pflegeanwendung genutzt und die Zwecksetzung der Versorgung mit der digitalen Pflegeanwendung gemäß Absatz 1 bezogen auf die konkrete Versorgungssituation erreicht wird. Die Pflegekasse darf dazu die pflegebedürftige Person befragen. Ein erneuter Antrag ist nicht erforderlich. Entscheiden sich Pflegebedürftige für eine digitale Pflegeanwendung, deren Funktionen oder Anwendungsbereiche über die in das Verzeichnis für digitale Pflegeanwendungen nach § 78a Absatz 3 aufgenommenen digitalen Pflegeanwendungen hinausgehen, haben sie die Mehrkosten selbst zu tragen.
+(2) Der Anspruch umfasst nur digitale Pflegeanwendungen, die vom Bundesinstitut für Arzneimittel und Medizinprodukte in das Verzeichnis für digitale Pflegeanwendungen nach § 78a Absatz 3 aufgenommen sind, und wird ab dem von den Vertragsparteien vereinbarten Zeitpunkt für die Geltung der Vergütungsvereinbarung wirksam. Die Pflegekasse entscheidet auf Antrag des Pflegebedürftigen über die Notwendigkeit der Versorgung des Pflegebedürftigen mit einer digitalen Pflegeanwendung. Die erstmalige Bewilligung ist zu befristen. Die Befristung darf höchstens sechs Monate betragen. Innerhalb der Frist hat die Pflegekasse eine Prüfung vorzunehmen und eine unbefristete Bewilligung zu erteilen, wenn die Prüfung ergibt, dass die digitale Pflegeanwendung genutzt und die Zwecksetzung der Versorgung mit der digitalen Pflegeanwendung gemäß den Absätzen 1 oder 1a bezogen auf die konkrete Versorgungssituation erreicht wird. Die Pflegekasse darf dazu die pflegebedürftige Person befragen. Ein erneuter Antrag ist nicht erforderlich. Entscheiden sich Pflegebedürftige für eine digitale Pflegeanwendung, deren Funktionen oder Anwendungsbereiche über die in das Verzeichnis für digitale Pflegeanwendungen nach § 78a Absatz 3 aufgenommenen digitalen Pflegeanwendungen hinausgehen, haben sie die Mehrkosten selbst zu tragen.
 
 (3) Ansprüche nach anderen Vorschriften dieses Buches bleiben unberührt.
 
@@ -1035,8 +1531,9 @@ Pflegebedürftige haben bei der Nutzung digitaler Pflegeanwendungen im Sinne des
 
 (2) Die Pflegekasse informiert den Pflegebedürftigen barrierefrei in schriftlicher oder elektronischer Form über die Kosten, die von ihm für die digitale Pflegeanwendung, einschließlich der Mehrkosten nach § 40a Absatz 2 Satz 8, selbst zu tragen sind, und über die Kosten, die von ihm für ergänzende Unterstützungsleistungen selbst zu tragen sind.
 
-## Zweiter Titel: Teilstationäre Pflege und
-Kurzzeitpflege
+> (+++ Hinweis: Leistungsbeträge gem. § 40b iVm § 30 Abs. 1 SGB 11: ab dem 1.1.2025 vgl. Bek. v. 14.11.2024 BAnz AT 12.12.2024 B7 (siehe: SGB11§30Bek 2025) +++)
+
+## Zweiter Titel: Teilstationäre Pflege und Kurzzeitpflege
 
 ### § 41 — Tagespflege und Nachtpflege
 
@@ -1056,6 +1553,8 @@ Kurzzeitpflege
 
 (4) bis (7) (weggefallen)
 
+> (+++ Hinweis: Leistungsbeträge gem. § 41 iVm § 30 Abs. 1 SGB 11: ab dem 1.1.2025 vgl. Bek. v. 14.11.2024 BAnz AT 12.12.2024 B7 (siehe: SGB11§30Bek 2025) +++)
+
 ### § 42 — Kurzzeitpflege
 
 (1) Kann die häusliche Pflege zeitweise nicht, noch nicht oder nicht im erforderlichen Umfang erbracht werden und reicht auch teilstationäre Pflege nicht aus, besteht für Pflegebedürftige der Pflegegrade 2 bis 5 Anspruch auf Pflege in einer vollstationären Einrichtung. Dies gilt:
@@ -1067,6 +1566,8 @@ Kurzzeitpflege
 (2) Der Anspruch auf Kurzzeitpflege ist auf acht Wochen pro Kalenderjahr beschränkt. Die Pflegekasse übernimmt die pflegebedingten Aufwendungen einschließlich der Aufwendungen für Betreuung sowie die Aufwendungen für Leistungen der medizinischen Behandlungspflege pro Kalenderjahr höchstens bis zu einem Betrag in Höhe des Gemeinsamen Jahresbetrags nach § 42a.
 
 (3) Abweichend von den Absätzen 1 und 2 besteht der Anspruch auf Kurzzeitpflege in begründeten Einzelfällen bei zu Hause gepflegten Pflegebedürftigen auch in geeigneten Einrichtungen der Hilfe für behinderte Menschen und anderen geeigneten Einrichtungen, wenn die Pflege in einer von den Pflegekassen zur Kurzzeitpflege zugelassenen Pflegeeinrichtung nicht möglich ist oder nicht zumutbar erscheint. § 34 Abs. 2 Satz 1 findet keine Anwendung. Sind in dem Entgelt für die Einrichtung Kosten für Unterkunft und Verpflegung sowie Aufwendungen für Investitionen enthalten, ohne gesondert ausgewiesen zu sein, so sind 60 vom Hundert des Entgelts zuschussfähig. In begründeten Einzelfällen kann die Pflegekasse in Ansehung der Kosten für Unterkunft und Verpflegung sowie der Aufwendungen für Investitionen davon abweichende pauschale Abschläge vornehmen.
+
+> (+++ Hinweis: Leistungsbeträge gem. § 42 iVm § 30 SGB 11: ab dem 1.1.2025 vgl. Bek. v. 14.11.2024 BAnz AT 12.12.2024 B7 (siehe: SGB11§30Bek 2025) +++)
 
 ## Dritter Titel: Gemeinsamer Jahresbetrag für Verhinderungspflege und Kurzzeitpflege
 
@@ -1116,15 +1617,25 @@ Kurzzeitpflege
 
 4. 2 096 Euro für Pflegebedürftige des Pflegegrades 5.
 
+Abweichend von Satz 1 übernimmt die Pflegekasse auch Aufwendungen für Unterkunft und Verpflegung, soweit der nach Satz 2 gewährte Leistungsbetrag die in Satz 1 genannten Aufwendungen übersteigt.
+
 (3) Wählen Pflegebedürftige des Pflegegrades 1 vollstationäre Pflege, erhalten sie für die in Absatz 2 Satz 1 genannten Aufwendungen einen Zuschuss in Höhe von 131 Euro monatlich.
 
 (4) Bei vorübergehender Abwesenheit von Pflegebedürftigen aus dem Pflegeheim werden die Leistungen für vollstationäre Pflege erbracht, solange die Voraussetzungen des § 87a Abs. 1 Satz 5 und 6 vorliegen.
+
+> (+++ Hinweis: Leistungsbeträge gem. § 43 iVm § 30 Abs. 1 SGB 11: ab dem 1.1.2025 vgl. Bek. v. 14.11.2024 BAnz AT 12.12.2024 B7 (siehe: SGB11§30Bek 2025) +++)
 
 ## Sechster Titel: Pauschalleistung für die Pflege von Menschen mit Behinderungen
 
 ### § 43a — Inhalt der Leistung
 
 Für Pflegebedürftige der Pflegegrade 2 bis 5 in einer vollstationären Einrichtung im Sinne des § 71 Absatz 4 Nummer 1, in der die Teilhabe am Arbeitsleben, an Bildung oder die soziale Teilhabe, die schulische Ausbildung oder die Erziehung von Menschen mit Behinderungen im Vordergrund des Einrichtungszwecks stehen, übernimmt die Pflegekasse zur Abgeltung der in § 43 Absatz 2 genannten Aufwendungen 15 Prozent der nach Teil 2 Kapitel 8 des Neunten Buches vereinbarten Vergütung. Die Aufwendungen der Pflegekasse dürfen im Einzelfall je Kalendermonat 278 Euro nicht überschreiten. Die Sätze 1 und 2 gelten auch für Pflegebedürftige der Pflegegrade 2 bis 5 in Räumlichkeiten im Sinne des § 71 Absatz 4 Nummer 3, die Leistungen der Eingliederungshilfe für Menschen mit Behinderungen nach Teil 2 des Neunten Buches erhalten. Wird für die Tage, an denen die Pflegebedürftigen im Sinne der Sätze 1 und 3 zu Hause gepflegt und betreut werden, anteiliges Pflegegeld beansprucht, gelten die Tage der An- und Abreise als volle Tage der häuslichen Pflege.
+
+> (+++ § 43a: Zur Nichtanwendung vgl. § 145 +++)
+> 
+> (+++ Hinweis: Leistungsbeträge gem. § 43a iVm § 30 SGB 11:
+> 
+> ab dem 1.1.2025 vgl. Bek. v. 14.11.2024 BAnz AT 12.12.2024 B7 (siehe: SGB11§30Bek 2025) +++)
 
 ## Siebter Titel: Zusätzliche Betreuung und Aktivierung in stationären Pflegeeinrichtungen
 
@@ -1167,6 +1678,8 @@ Pflegebedürftige der Pflegegrade 2 bis 5, die bis einschließlich zwölf Monate
 7. den Pflegegrad des Pflegebedürftigen und
 
 8. die nach § 166 Absatz 2 des Sechsten Buches maßgeblichen beitragspflichtigen Einnahmen.
+
+Der Spitzenverband Bund der Pflegekassen sowie der Verband der privaten Krankenversicherung e. V. können mit der Deutschen Rentenversicherung Bund Näheres über das Meldeverfahren vereinbaren.
 
 (4) Der Inhalt der Meldung nach Absatz 3 Satz 2 Nr. 1 bis 6 und 8 ist der Pflegeperson, der Inhalt der Meldung nach Absatz 3 Satz 2 Nr. 7 dem Pflegebedürftigen schriftlich mitzuteilen.
 
@@ -1226,6 +1739,8 @@ Pflegebedürftige der Pflegegrade 2 bis 5, die bis einschließlich zwölf Monate
 
 3. Angebote, die dazu dienen, die Pflegebedürftigen bei der Bewältigung von allgemeinen oder pflegebedingten Anforderungen des Alltags oder im Haushalt, insbesondere bei der Haushaltsführung, oder bei der eigenverantwortlichen Organisation individuell benötigter Hilfeleistungen zu unterstützen (Angebote zur Entlastung im Alltag).
 
+Die Angebote benötigen eine Anerkennung durch die zuständige Behörde nach Maßgabe des gemäß Absatz 3 erlassenen Landesrechts. Durch ein Angebot zur Unterstützung im Alltag können auch mehrere der in Satz 2 Nummer 1 bis 3 genannten Bereiche abgedeckt werden. In Betracht kommen als Angebote zur Unterstützung im Alltag insbesondere Betreuungsgruppen für an Demenz erkrankte Menschen, Helferinnen- und Helferkreise zur stundenweisen Entlastung pflegender Angehöriger oder vergleichbar nahestehender Pflegepersonen im häuslichen Bereich, die Tagesbetreuung in Kleingruppen oder Einzelbetreuung durch anerkannte Helferinnen oder Helfer, Agenturen zur Vermittlung von Betreuungs- und Entlastungsleistungen für Pflegebedürftige und pflegende Angehörige sowie vergleichbar nahestehende Pflegepersonen, Familienentlastende Dienste, Alltagsbegleiter, Pflegebegleiter und Serviceangebote für haushaltsnahe Dienstleistungen.
+
 (2) Angebote zur Unterstützung im Alltag beinhalten die Übernahme von Betreuung und allgemeiner Beaufsichtigung, eine die vorhandenen Ressourcen und Fähigkeiten stärkende oder stabilisierende Alltagsbegleitung, Unterstützungsleistungen für Angehörige und vergleichbar Nahestehende in ihrer Eigenschaft als Pflegende zur besseren Bewältigung des Pflegealltags, die Erbringung von Dienstleistungen, organisatorische Hilfestellungen oder andere geeignete Maßnahmen. Die Angebote verfügen über ein Konzept, das Angaben zur Qualitätssicherung des Angebots sowie eine Übersicht über die Leistungen, die angeboten werden sollen, und die Höhe der den Pflegebedürftigen hierfür in Rechnung gestellten Kosten enthält. Das Konzept umfasst ferner Angaben zur zielgruppen- und tätigkeitsgerechten Qualifikation der Helfenden und zu dem Vorhandensein von Grund- und Notfallwissen im Umgang mit Pflegebedürftigen sowie dazu, wie eine angemessene Schulung und Fortbildung der Helfenden sowie eine kontinuierliche fachliche Begleitung und Unterstützung insbesondere von ehrenamtlich Helfenden in ihrer Arbeit gesichert werden. Bei wesentlichen Änderungen hinsichtlich der angebotenen Leistungen ist das Konzept entsprechend fortzuschreiben; bei Änderung der hierfür in Rechnung gestellten Kosten sind die entsprechenden Angaben zu aktualisieren.
 
 (3) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung das Nähere über die Anerkennung der Angebote zur Unterstützung im Alltag im Sinne der Absätze 1 und 2 einschließlich der Vorgaben zur regelmäßigen Qualitätssicherung der Angebote und zur regelmäßigen Übermittlung einer Übersicht über die aktuell angebotenen Leistungen und die Höhe der hierfür erhobenen Kosten zu bestimmen. Beim Erlass der Rechtsverordnung sollen sie die gemäß § 45c Absatz 7 beschlossenen Empfehlungen berücksichtigen.
@@ -1244,11 +1759,15 @@ Pflegebedürftige der Pflegegrade 2 bis 5, die bis einschließlich zwölf Monate
 
 4. Leistungen der nach Landesrecht anerkannten Angebote zur Unterstützung im Alltag im Sinne des § 45a.
 
+Die Erstattung der Aufwendungen aus dem Entlastungsbetrag erfolgt auch in dem Fall, in dem für die in Satz 3 genannten Leistungen Mittel im Rahmen einer Verhinderungspflege gemäß § 39 eingesetzt werden. Die Leistung nach Satz 1 kann innerhalb des jeweiligen Kalenderjahres in Anspruch genommen werden; wird die Leistung in einem Kalenderjahr nicht ausgeschöpft, kann der nicht verbrauchte Betrag in das folgende Kalenderhalbjahr übertragen werden.
+
 (2) Der Anspruch auf den Entlastungsbetrag entsteht, sobald die in Absatz 1 Satz 1 genannten Anspruchsvoraussetzungen vorliegen, ohne dass es einer vorherigen Antragstellung bedarf. Die Kostenerstattung in Höhe des Entlastungsbetrags nach Absatz 1 erhalten die Pflegebedürftigen von der zuständigen Pflegekasse oder dem zuständigen privaten Versicherungsunternehmen sowie im Fall der Beihilfeberechtigung anteilig von der Beihilfefestsetzungsstelle bei Beantragung der dafür erforderlichen finanziellen Mittel gegen Vorlage entsprechender Belege über entstandene Eigenbelastungen im Zusammenhang mit der Inanspruchnahme der in Absatz 1 Satz 3 genannten Leistungen. Für Zwecke der statistischen Erfassung bei den Pflegekassen und den privaten Versicherungsunternehmen muss auf den Belegen eindeutig und deutlich erkennbar angegeben sein, im Zusammenhang mit welcher der in Absatz 1 Satz 3 Nummer 1 bis 4 genannten Leistungen die Aufwendungen jeweils entstanden sind.
 
 (3) Der Entlastungsbetrag nach Absatz 1 Satz 1 findet bei den Fürsorgeleistungen zur Pflege nach § 13 Absatz 3 Satz 1 keine Berücksichtigung. § 63b Absatz 1 des Zwölften Buches findet auf den Entlastungsbetrag keine Anwendung. Abweichend von den Sätzen 1 und 2 darf der Entlastungsbetrag hinsichtlich der Leistungen nach § 64i oder § 66 des Zwölften Buches bei der Hilfe zur Pflege Berücksichtigung finden, soweit nach diesen Vorschriften Leistungen zu gewähren sind, deren Inhalte den Leistungen nach Absatz 1 Satz 3 entsprechen.
 
 (4) Die für die Erbringung von Leistungen nach Absatz 1 Satz 3 Nummer 1 bis 4 verlangte Vergütung darf die Preise für vergleichbare Sachleistungen von zugelassenen Pflegeeinrichtungen nicht übersteigen. Näheres zur Ausgestaltung einer entsprechenden Begrenzung der Vergütung, die für die Erbringung von Leistungen nach Absatz 1 Satz 3 Nummer 4 durch nach Landesrecht anerkannte Angebote zur Unterstützung im Alltag verlangt werden darf, können die Landesregierungen in der Rechtsverordnung nach § 45a Absatz 3 bestimmen.
+
+> (+++ Hinweis: Leistungsbeträge gem. § 45b iVm § 30 Abs. 1 SGB 11: ab dem 1.1.2025 vgl. Bek. v. 14.11.2024 BAnz AT 12.12.2024 B7 (siehe: SGB11§30Bek 2025) +++)
 
 ### § 45c — Förderung der Weiterentwicklung der Versorgungsstrukturen und des Ehrenamts, Verordnungsermächtigung
 
@@ -1259,6 +1778,8 @@ Pflegebedürftige der Pflegegrade 2 bis 5, die bis einschließlich zwölf Monate
 2. den Auf- und Ausbau und die Unterstützung von Gruppen ehrenamtlich tätiger sowie sonstiger zum bürgerschaftlichen Engagement bereiter Personen und entsprechender ehrenamtlicher Strukturen sowie
 
 3. Modellvorhaben zur Erprobung neuer Versorgungskonzepte und Versorgungsstrukturen insbesondere für an Demenz erkrankte Pflegebedürftige sowie andere Gruppen von Pflegebedürftigen, deren Versorgung in besonderem Maße der strukturellen Weiterentwicklung bedarf.
+
+Die privaten Versicherungsunternehmen, die die private Pflege-Pflichtversicherung durchführen, beteiligen sich an dieser Förderung mit insgesamt 10 Prozent des in Satz 1 genannten Fördervolumens. Im Rahmen der Förderung nach Satz 1 können jeweils auch digitale Anwendungen berücksichtigt werden, sofern diese den geltenden Anforderungen an den Datenschutz entsprechen und die Datensicherheit nach dem Stand der Technik gewährleisten; eine Förderung kann dabei auch zur Herstellung oder Verbesserung der Barrierefreiheit erfolgen.
 
 (2) Der Zuschuss aus Mitteln der sozialen und privaten Pflegeversicherung ergänzt eine Förderung der in Absatz 1 Satz 1 genannten Zwecke durch das jeweilige Land oder die jeweilige kommunale Gebietskörperschaft. Der Zuschuss wird jeweils in gleicher Höhe gewährt wie der Zuschuss, der vom Land oder von der kommunalen Gebietskörperschaft für die einzelne Fördermaßnahme geleistet wird, sodass insgesamt ein Fördervolumen von 50 Millionen Euro im Kalenderjahr erreicht wird. Im Einvernehmen mit allen Fördergebern können Zuschüsse der kommunalen Gebietskörperschaften auch als Personal- oder Sachmittel eingebracht werden, sofern diese Mittel nachweislich ausschließlich und unmittelbar dazu dienen, den jeweiligen Förderzweck zu erreichen. Soweit Mittel der Arbeitsförderung bei einem Projekt eingesetzt werden, sind diese einem vom Land oder von der Kommune geleisteten Zuschuss gleichgestellt.
 
@@ -1274,8 +1795,6 @@ Pflegebedürftige der Pflegegrade 2 bis 5, die bis einschließlich zwölf Monate
 
 (8) Der Finanzierungsanteil, der auf die privaten Versicherungsunternehmen entfällt, kann von dem Verband der privaten Krankenversicherung e. V. unmittelbar an das Bundesamt für Soziale Sicherung zugunsten des Ausgleichsfonds der Pflegeversicherung (§ 65) überwiesen werden. Näheres über das Verfahren der Auszahlung der Fördermittel, die aus dem Ausgleichsfonds zu finanzieren sind, sowie über die Zahlung und Abrechnung des Finanzierungsanteils der privaten Versicherungsunternehmen regeln das Bundesamt für Soziale Sicherung, der Spitzenverband Bund der Pflegekassen und der Verband der privaten Krankenversicherung e. V. durch Vereinbarung. Der Spitzenverband Bund der Pflegekassen kann im Einvernehmen mit dem Verband der privaten Krankenversicherung e. V. und im Benehmen mit dem Bundesministerium für Gesundheit sowie dem Bundesamt für Soziale Sicherung Festlegungen für das Verfahren zur Abwicklung der Förderung, insbesondere zur Erteilung der Förderzusagen, zur Aufhebung von Förderentscheidungen und zur Rückforderung von Fördermitteln zugunsten des Ausgleichsfonds der sozialen Pflegeversicherung, beschließen. Die Länder sind vor dem Beschluss anzuhören und ihr Vorbringen ist zu berücksichtigen. Soweit Belange von Fördermittelempfangenden betroffen sind, sind auch die Verbände der Menschen mit Behinderungen, der Pflegebedürftigen und ihrer Angehörigen und vergleichbar Nahestehenden auf Bundesebene vor dem Beschluss anzuhören.
 
-(9) (weggefallen)
-
 ### § 45d — Förderung der Selbsthilfe in der Pflege, Verordnungsermächtigung
 
 (1) Zum Auf- und Ausbau und zur Unterstützung von Selbsthilfegruppen, -organisationen und -kontaktstellen, die sich die Unterstützung von Pflegebedürftigen sowie von deren Angehörigen und vergleichbar Nahestehenden zum Ziel gesetzt haben, werden je Kalenderjahr Fördermittel im Umfang von 0,21 Euro pro in der sozialen Pflegeversicherung und der privaten Pflege-Pflichtversicherung Versichertem zur Verfügung gestellt. Im Rahmen der Förderung der Selbsthilfe können auch digitale Anwendungen berücksichtigt werden, sofern diese den geltenden Anforderungen an den Datenschutz entsprechen und die Datensicherheit nach dem Stand der Technik gewährleisten; eine Förderung kann dabei auch zur Herstellung oder Verbesserung der Barrierefreiheit erfolgen.
@@ -1284,7 +1803,7 @@ Pflegebedürftige der Pflegegrade 2 bis 5, die bis einschließlich zwölf Monate
 
 (3) Von den in Absatz 1 Satz 1 genannten Fördermitteln werden zur Förderung der in Absatz 1 genannten Zwecke Mittel im Umfang von 0,16 Euro pro Versichertem nach dem Königsteiner Schlüssel auf die Länder aufgeteilt, um Zuschüsse zu finanzieren, die eine Förderung durch das jeweilige Land oder die jeweilige kommunale Gebietskörperschaft ergänzen. Der Zuschuss aus den Mitteln der sozialen Pflegeversicherung und der privaten Pflege-Pflichtversicherung wird dabei jeweils in Höhe von 75 Prozent der Fördermittel gewährt, die für die einzelne Fördermaßnahme insgesamt geleistet werden.
 
-(4) Von den in Absatz 1 Satz 1 genannten Fördermitteln werden Mittel im Umfang von 0,05 Euro pro Versichertem zur Verfügung gestellt, um bundesweite Tätigkeiten und Strukturen von Selbsthilfegruppen, ‑organisationen und ‑kontaktstellen zu fördern sowie um Gründungszuschüsse für neue Selbsthilfegruppen, ‑organisationen und -kontaktstellen zu gewähren, ohne dass es einer Mitfinanzierung durch ein Land oder durch eine kommunale Gebietskörperschaft bedarf; die Gewährung insbesondere von Gründungszuschüssen im Rahmen einer Förderung nach Absatz 3 bleibt davon unberührt. Die Förderung nach Satz 1 ist von den Selbsthilfegruppen, -organisationen oder -kontaktstellen unmittelbar beim Spitzenverband Bund der Pflegekassen zu beantragen. Durch den Spitzenverband Bund der Pflegekassen soll eine Bewilligung der Fördermittel in der Regel jeweils für einen Zeitraum von fünf Jahren, mindestens aber für einen Zeitraum von drei Jahren erfolgen, es sei denn, dass sich aus dem Antrag oder den Besonderheiten des Einzelfalls ein kürzerer Förderzeitraum ergibt. Nach erneuter Antragstellung kann eine Förderung für bundesweite Tätigkeiten und Strukturen von Selbsthilfegruppen, -organisationen und -kontaktstellen erneut bewilligt werden. Um eine sachgerechte Verteilung der Fördermittel zu gewährleisten, kann der Spitzenverband Bund der Pflegekassen gemeinsam mit dem Verband der privaten Krankenversicherung e. V. Kriterien zur Vergabe der Fördermittel beschließen. Im Rahmen der Entwicklung der Kriterien sind die in der Selbsthilfe tätigen Verbände der Menschen mit Behinderungen, der Pflegebedürftigen und ihrer Angehörigen und vergleichbar Nahestehenden zu beteiligen. Der Beschluss der Kriterien bedarf der Zustimmung des Bundesministeriums für Gesundheit. Die Einzelheiten zu den Voraussetzungen, Zielen, Inhalten und der Durchführung der Förderung sowie zu dem Verfahren zur Vergabe der Fördermittel werden im Übrigen in den Empfehlungen nach § 45c Absatz 7 festgelegt.
+(4) Von den in Absatz 1 Satz 1 genannten Fördermitteln werden Mittel im Umfang von 0,05 Euro pro Versichertem zur Verfügung gestellt, um bundesweite Tätigkeiten und Strukturen von Selbsthilfegruppen, -organisationen und -kontaktstellen zu fördern sowie um Gründungszuschüsse für neue Selbsthilfegruppen, -organisationen und -kontaktstellen zu gewähren, ohne dass es einer Mitfinanzierung durch ein Land oder durch eine kommunale Gebietskörperschaft bedarf; die Gewährung insbesondere von Gründungszuschüssen im Rahmen einer Förderung nach Absatz 3 bleibt davon unberührt. Die Förderung nach Satz 1 ist von den Selbsthilfegruppen, -organisationen oder -kontaktstellen unmittelbar beim Spitzenverband Bund der Pflegekassen zu beantragen. Durch den Spitzenverband Bund der Pflegekassen soll eine Bewilligung der Fördermittel in der Regel jeweils für einen Zeitraum von fünf Jahren, mindestens aber für einen Zeitraum von drei Jahren erfolgen, es sei denn, dass sich aus dem Antrag oder den Besonderheiten des Einzelfalls ein kürzerer Förderzeitraum ergibt. Nach erneuter Antragstellung kann eine Förderung für bundesweite Tätigkeiten und Strukturen von Selbsthilfegruppen, -organisationen und -kontaktstellen erneut bewilligt werden. Um eine sachgerechte Verteilung der Fördermittel zu gewährleisten, kann der Spitzenverband Bund der Pflegekassen gemeinsam mit dem Verband der privaten Krankenversicherung e. V. Kriterien zur Vergabe der Fördermittel beschließen. Im Rahmen der Entwicklung der Kriterien sind die in der Selbsthilfe tätigen Verbände der Menschen mit Behinderungen, der Pflegebedürftigen und ihrer Angehörigen und vergleichbar Nahestehenden zu beteiligen. Der Beschluss der Kriterien bedarf der Zustimmung des Bundesministeriums für Gesundheit. Die Einzelheiten zu den Voraussetzungen, Zielen, Inhalten und der Durchführung der Förderung sowie zu dem Verfahren zur Vergabe der Fördermittel werden im Übrigen in den Empfehlungen nach § 45c Absatz 7 festgelegt.
 
 (5) Für die Förderung der Selbsthilfe in der Pflege werden die Vorgaben des § 45c und das dortige Verfahren entsprechend angewendet, das schließt eine entsprechende Anwendung von § 45c Absatz 2 Satz 3 und 4, Absatz 6 Satz 2 bis 9, Absatz 7 Satz 1 bis 4 und Absatz 8 ein. Die Landesregierungen werden ermächtigt, durch Rechtsverordnung das Nähere über die Umsetzung der in entsprechender Anwendung des § 45c Absatz 7 beschlossenen Empfehlungen zur Förderung der Selbsthilfe in der Pflege zu bestimmen, soweit die Empfehlungen sich auf Inhalte einer Förderung im Rahmen des Absatzes 3 beziehen.
 
@@ -1312,9 +1831,13 @@ Pflegebedürftige der Pflegegrade 2 bis 5, die bis einschließlich zwölf Monate
 
 3. in den Stadtstaaten, die nur aus einer kreisfreien Stadt bestehen, pro Bezirk bis zu zwei regionale Netzwerke.
 
+Der Förderbetrag pro regionalem Netzwerk darf jeweils 30 000 Euro je Kalenderjahr nicht überschreiten. Die Fördermittel werden dem jeweiligen regionalen Netzwerk für mindestens ein Kalenderjahr und längstens für drei Kalenderjahre bewilligt; bei neu gegründeten Netzwerken soll die Förderung für drei Kalenderjahre bewilligt werden. Bei erneuter Antragstellung kann eine Förderung erneut bewilligt werden. § 45c Absatz 7 Satz 1 und 3 und Absatz 8 findet entsprechende Anwendung.
+
 (4) Die Landesverbände der Pflegekassen erstellen jährlich bis zum 30. November für das Folgejahr eine Übersicht über die in ihrem Zuständigkeitsbereich geförderten regionalen Netzwerke und stellen diese der Geschäftsstelle nach Absatz 5 zur Verfügung. Die jährlichen Übersichten sind durch die Geschäftsstelle auf einer eigenen Internetseite gebündelt zu veröffentlichen.
 
 (5) Die in Absatz 1 Satz 4 genannten Mittel werden in den Jahren 2026 bis 2031 für die Finanzierung einer Geschäftsstelle zur Unterstützung von Netzwerkgründungen, der flächendeckenden Etablierung von Netzwerken, der qualitativen Weiterentwicklung regionaler Netzwerke sowie für eine wissenschaftliche Begleitung und Auswertung im Hinblick auf die Erreichung der Ziele der Geschäftsstelle verwendet. Die Geschäftsstelle wird vom Spitzenverband Bund der Pflegekassen bis zum 1. Oktober 2026 im Benehmen mit dem Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend im Rahmen seiner Zuständigkeit errichtet. Die Errichtung bedarf der Zustimmung des Bundesministeriums für Gesundheit. Der Spitzenverband Bund der Pflegekassen hat zudem eine wissenschaftliche Begleitung und Auswertung im Hinblick auf die Erreichung der Ziele der Geschäftsstelle nach allgemeinen wissenschaftlichen Standards zu veranlassen. Näheres über das Verfahren zur Durchführung und Abwicklung der Förderung und zur Auszahlung der Fördermittel regeln das Bundesamt für Soziale Sicherung, der Spitzenverband Bund der Pflegekassen und der Verband der privaten Krankenversicherung e. V. durch Vereinbarung.
+
+> (+++ Hinweis: Leistungsbeträge gem. § 45e iVm § 30 Abs. 1 SGB 11: ab dem 1.1.2025 vgl. Bek. v. 14.11.2024 BAnz AT 12.12.2024 B7 (siehe: SGB11§30Bek 2025) +++)
 
 ## Sechster Abschnitt: Leistungen in ambulant betreuten Wohngruppen und in gemeinschaftlichen Wohnformen
 
@@ -1329,6 +1852,8 @@ Pflegebedürftige der Pflegegrade 2 bis 5, die bis einschließlich zwölf Monate
 3. eine Person durch die Mitglieder der Wohngruppe gemeinschaftlich beauftragt ist, unabhängig von der individuellen pflegerischen Versorgung allgemeine organisatorische, verwaltende, betreuende oder das Gemeinschaftsleben fördernde Tätigkeiten zu verrichten oder die Wohngruppenmitglieder bei der Haushaltsführung zu unterstützen, und
 
 4. keine Versorgungsform einschließlich teilstationärer Pflege vorliegt, in der ein Anbieter der Wohngruppe oder ein Dritter den Pflegebedürftigen Leistungen anbietet oder gewährleistet, die dem im jeweiligen Rahmenvertrag nach § 75 Absatz 1 für vollstationäre Pflege vereinbarten Leistungsumfang weitgehend entsprechen; der Anbieter einer ambulant betreuten Wohngruppe hat die Pflegebedürftigen vor deren Einzug in die Wohngruppe in geeigneter Weise darauf hinzuweisen, dass dieser Leistungsumfang von ihm oder einem Dritten nicht erbracht wird, sondern die Versorgung in der Wohngruppe auch durch die aktive Einbindung ihrer eigenen Ressourcen und ihres sozialen Umfelds sichergestellt werden kann.
+
+Leistungen der Tages- und Nachtpflege gemäß § 41 können neben den Leistungen nach dieser Vorschrift nur in Anspruch genommen werden, wenn gegenüber der zuständigen Pflegekasse durch eine Prüfung des Medizinischen Dienstes nachgewiesen ist, dass die Pflege in der ambulant betreuten Wohngruppe ohne teilstationäre Pflege nicht in ausreichendem Umfang sichergestellt ist; dies gilt entsprechend für die Versicherten der privaten Pflege-Pflichtversicherung.
 
 (2) Die Pflegekassen sind berechtigt, zur Feststellung der Anspruchsvoraussetzungen des Absatzes 1 folgende Daten zu verarbeiten und bei dem Antragsteller folgende Unterlagen anzufordern:
 
@@ -1420,6 +1945,8 @@ Pflegebedürftige der Pflegegrade 2 bis 5, die bis einschließlich zwölf Monate
 
 6. die Behörden und berufsständischen Kammern, die für Entscheidungen über die Erteilung, die Rücknahme, den Widerruf oder die Anordnung des Ruhens einer Erlaubnis zum Führen der Berufsbezeichnung in den Pflegeberufen oder für berufsrechtliche Verfahren zuständig sind.
 
+Die nach Satz 1 übermittelten Daten dürfen von dem jeweiligen Empfänger nur zu dem Zweck verarbeitet werden, zu dem sie ihm übermittelt worden sind. Die Stellen nach Satz 1 Nummer 4 dürfen personenbezogene Daten, die von ihnen zur Erfüllung ihrer Aufgaben nach diesem Buch erhoben oder an sie übermittelt wurden, an die Einrichtungen nach Absatz 1 Satz 2 übermitteln, soweit dies für die Feststellung und Bekämpfung von Fehlverhalten im Gesundheitswesen durch die Einrichtungen nach Absatz 1 Satz 2 erforderlich ist. Die nach Satz 3 übermittelten Daten dürfen von den Einrichtungen nach Absatz 1 Satz 2 nur zu dem Zweck verarbeitet werden, zu dem sie ihnen übermittelt worden sind.
+
 ### § 47b — Aufgabenerledigung durch Dritte
 
 Pflegekassen können die ihnen obliegenden Aufgaben durch Arbeitsgemeinschaften oder durch Dritte mit deren Zustimmung wahrnehmen lassen, wenn die Aufgabenwahrnehmung durch die Arbeitsgemeinschaften oder den Dritten wirtschaftlicher ist, es im wohlverstandenen Interesse der Betroffenen liegt und Rechte und Interessen der Versicherten nicht beeinträchtigt werden. Wesentliche Aufgaben zur Versorgung der Versicherten dürfen nicht in Auftrag gegeben werden. § 88 Absatz 3 und 4 und die §§ 89 bis 92 und 97 des Zehnten Buches gelten entsprechend.
@@ -1439,6 +1966,8 @@ Pflegekassen können die ihnen obliegenden Aufgaben durch Arbeitsgemeinschaften 
 2. der Allgemeinen Ortskrankenkasse ihres Wohnsitzes oder gewöhnlichen Aufenthaltes errichtet ist,
 
 3. einer Ersatzkasse errichtet ist, wenn sie zu dem Mitgliederkreis gehören, den die gewählte Ersatzkasse aufnehmen darf.
+
+Ab 1. Januar 1996 können sie die Mitgliedschaft bei der Pflegekasse wählen, die bei der Krankenkasse errichtet ist, die sie nach § 173 Abs. 2 des Fünften Buches wählen könnten, wenn sie in der gesetzlichen Krankenversicherung versicherungspflichtig wären; dies gilt auch für Mitglieder von Solidargemeinschaften, die nach § 21a Absatz 1 versicherungspflichtig sind.
 
 ### § 49 — Mitgliedschaft
 
@@ -1480,6 +2009,8 @@ Pflegekassen können die ihnen obliegenden Aufgaben durch Arbeitsgemeinschaften 
 
 2. Änderungen in den Verhältnissen, die für die Feststellung der Versicherungs- und Beitragspflicht erheblich sind und nicht durch Dritte gemeldet werden, unverzüglich mitzuteilen.
 
+Sie haben auf Verlangen die Unterlagen, aus denen die Tatsachen oder die Änderung der Verhältnisse hervorgehen, der Pflegekasse in deren Geschäftsräumen unverzüglich vorzulegen.
+
 (4) Entstehen der Pflegekasse durch eine Verletzung der Pflichten nach Absatz 3 zusätzliche Aufwendungen, kann sie von dem Verpflichteten die Erstattung verlangen.
 
 (5) Die Krankenkassen übermitteln den Pflegekassen die zur Erfüllung ihrer Aufgaben erforderlichen personenbezogenen Daten.
@@ -1494,8 +2025,7 @@ Pflegekassen können die ihnen obliegenden Aufgaben durch Arbeitsgemeinschaften 
 
 (3) Die Meldepflichten bestehen auch für die Fälle, in denen eine bestehende private Pflegeversicherung gekündigt und der Abschluß eines neuen Vertrages bei einem anderen Versicherungsunternehmen nicht nachgewiesen wird.
 
-## Vierter Abschnitt: Wahrnehmung der
-Verbandsaufgaben
+## Vierter Abschnitt: Wahrnehmung der Verbandsaufgaben
 
 ### § 52 — Aufgaben auf Landesebene
 
@@ -1559,6 +2089,8 @@ Der Spitzenverband Bund der Pflegekassen hat für die zusätzlich einzusetzenden
 
 6. über Grundsätze zur Fort- und Weiterbildung für den Bereich der sozialen Pflegeversicherung.
 
+Die Richtlinien nach Satz 1 Nummer 2 sind bis spätestens 30. Juni 2022 zu erlassen. In den Richtlinien ist eine bundeseinheitliche Methodik und Vorgehensweise nach angemessenen und anerkannten Methoden der Personalbedarfsermittlung vorzugeben und eine Unterteilung entsprechend der Aufgabenbereiche Begutachtungen, Qualitätsprüfungen und Qualitätssicherung vorzunehmen. Die für den Erlass der Richtlinien nach Satz 1 Nummer 2 erforderlichen Daten sind in allen Medizinischen Diensten unter Koordinierung des Medizinischen Dienstes Bund nach einer bundeseinheitlichen Methodik und Vorgehensweise spätestens ab dem 1. Januar 2022 zu erheben und in nicht personenbezogener Form an den Medizinischen Dienst Bund zu übermitteln. Der Medizinische Dienst Bund wertet die übermittelten Daten unter fachlicher Beteiligung der Medizinischen Dienste aus. Die Richtlinien nach Satz 1 sind für die Medizinischen Dienste verbindlich und bedürfen der Genehmigung des Bundesministeriums für Gesundheit. Beanstandungen des Bundesministeriums für Gesundheit sind innerhalb der von ihm gesetzten Frist zu beheben.
+
 (3) Der Medizinische Dienst Bund erlässt unter Beachtung des geltenden Leistungs- und Leistungserbringungsrechts im Benehmen mit dem Spitzenverband Bund der Pflegekassen und unter fachlicher Beteiligung der Medizinischen Dienste Richtlinien
 
 1. zur Durchführung und Sicherstellung einer einheitlichen Begutachtung nach § 17 Absatz 1 sowie zur Qualitätssicherung der Begutachtung,
@@ -1574,6 +2106,10 @@ Der Spitzenverband Bund der Pflegekassen hat für die zusätzlich einzusetzenden
 6. zur Zusammenarbeit der Pflegekassen mit den Medizinischen Diensten und
 
 7. zu den von den Medizinischen Diensten zu übermittelnden Berichten und Statistiken.
+
+Die Richtlinien werden erst wirksam, wenn das Bundesministerium für Gesundheit sie genehmigt. Beanstandungen des Bundesministeriums für Gesundheit sind innerhalb der von ihm gesetzten Frist zu beheben. Die Richtlinien nach Satz 1 Nummer 1 bis 6 sind für die Medizinischen Dienste und die Pflegekassen verbindlich. Die Richtlinie nach Satz 1 Nummer 7 ist für die Medizinischen Dienste verbindlich.
+
+(4) Der Medizinische Dienst Bund kann in den in den Absätzen 2 und 3 genannten Richtlinien auch Regelungen zu einheitlichen und digitalen Prozessen zur Umsetzung der Richtlinien treffen.
 
 ## Erster Abschnitt: Beiträge
 
@@ -1595,7 +2131,7 @@ Der Spitzenverband Bund der Pflegekassen hat für die zusätzlich einzusetzenden
 
 (2) Beitragspflichtige Einnahmen sind bis zu einem Betrag von 1/360 der in § 6 Abs. 7 des Fünften Buches festgelegten Jahresarbeitsentgeltgrenze für den Kalendertag zu berücksichtigen (Beitragsbemessungsgrenze).
 
-(3) Der Beitragssatz nach Absatz 1 Satz 1 und 3 erhöht sich für Mitglieder nach Ablauf des Monats, in dem sie das 23. Lebensjahr vollendet haben, um einen Beitragszuschlag in Höhe von 0,6 Beitragssatzpunkten (Beitragszuschlag für Kinderlose). Satz 1 gilt nicht für Mitglieder, die vor dem 1. Januar 1940 geboren wurden, für Wehr- und Zivildienstleistende sowie für Bezieher von Bürgergeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches. Satz 1 gilt auch nicht für Eltern im Sinne des § 56 Absatz 1 Satz 1 Nummer 3 und Absatz 3 Nummer 2 und 3 des Ersten Buches. Für diese reduziert sich der Beitragssatz nach Absatz 1 Satz 1 und 3 für jedes Kind ab dem zweiten Kind bis zum fünften Kind um jeweils einen Abschlag in Höhe von 0,25 Beitragssatzpunkten bis zum Ablauf des Monats, in dem das jeweilige Kind das 25. Lebensjahr vollendet hat oder vollendet hätte; bei der Ermittlung des Abschlags nicht berücksichtigungsfähig sind Kinder, die das 25. Lebensjahr vollendet haben. Satz 4 gilt auch für Eltern, die das 23. Lebensjahr noch nicht vollendet haben.
+(3) Der Beitragssatz nach Absatz 1 Satz 1 und 3 erhöht sich für Mitglieder nach Ablauf des Monats, in dem sie das 23. Lebensjahr vollendet haben, um einen Beitragszuschlag in Höhe von 0,6 Beitragssatzpunkten (Beitragszuschlag für Kinderlose). Satz 1 gilt nicht für Mitglieder, die vor dem 1. Januar 1940 geboren wurden, für Wehr- und Zivildienstleistende sowie für Bezieher von Grundsicherungsgeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches. Satz 1 gilt auch nicht für Eltern im Sinne des § 56 Absatz 1 Satz 1 Nummer 3 und Absatz 3 Nummer 2 und 3 des Ersten Buches. Für diese reduziert sich der Beitragssatz nach Absatz 1 Satz 1 und 3 für jedes Kind ab dem zweiten Kind bis zum fünften Kind um jeweils einen Abschlag in Höhe von 0,25 Beitragssatzpunkten bis zum Ablauf des Monats, in dem das jeweilige Kind das 25. Lebensjahr vollendet hat oder vollendet hätte; bei der Ermittlung des Abschlags nicht berücksichtigungsfähig sind Kinder, die das 25. Lebensjahr vollendet haben. Satz 4 gilt auch für Eltern, die das 23. Lebensjahr noch nicht vollendet haben.
 
 (3a) Die Elterneigenschaft sowie die Anzahl der Kinder unter 25 Jahren müssen gegenüber der beitragsabführenden Stelle, bei Selbstzahlern gegenüber der Pflegekasse, nachgewiesen sein, sofern diesen die Angaben nicht bereits bekannt sind. Der Spitzenverband Bund der Pflegekassen gibt Empfehlungen im Hinblick darauf, welche Nachweise geeignet sind. Nachweise, die über das automatisierte Übermittlungsverfahren nach § 55a erbracht werden, sind im Fall der Geburt eines Kindes ab Beginn des Monats der Geburt, ansonsten ab Eintritt eines vergleichbaren Ereignisses, das eine beitragsrechtliche Zuordnung als Kind nach dieser Vorschrift begründet, zu berücksichtigen. Gleiches gilt für Nachweise, die nicht über das automatisierte Übermittlungsverfahren nach § 55a erfolgen, wenn sie innerhalb von sechs Monaten nach der Geburt des Kindes oder dem Eintritt eines vergleichbaren Ereignisses erbracht werden. Ansonsten wirkt der Nachweis ab Beginn des Monats, der dem Monat folgt, in dem der Nachweis erbracht wird. Die beitragsabführenden Stellen und die Pflegekassen sind berechtigt, entsprechende Nachweise anzufordern.
 
@@ -1611,7 +2147,7 @@ Der Spitzenverband Bund der Pflegekassen hat für die zusätzlich einzusetzenden
 
 2. Stiefeltern, wenn das Kind zum Zeitpunkt der Eheschließung oder der Begründung der eingetragenen Lebenspartnerschaft gemäß § 1 des Lebenspartnerschaftsgesetzes mit dem Elternteil des Kindes bereits die in § 25 Abs. 2 vorgesehenen Altersgrenzen erreicht hat oder wenn das Kind vor Erreichen dieser Altersgrenzen nicht in den gemeinsamen Haushalt mit dem Mitglied aufgenommen worden ist.
 
-(5) Sind landwirtschaftliche Unternehmer, die nicht zugleich Bürgergeld beziehen, sowie mitarbeitende Familienangehörige Mitglied der landwirtschaftlichen Krankenkasse, wird der Beitrag abweichend von den Absätzen 1 bis 3 in Form eines Zuschlags auf den Krankenversicherungsbeitrag, den sie nach den Vorschriften des Zweiten Gesetzes über die Krankenversicherung der Landwirte aus dem Arbeitseinkommen aus Land- und Forstwirtschaft zu zahlen haben, erhoben. Die Höhe des Zuschlags ergibt sich aus dem Verhältnis des Beitragssatzes nach Absatz 1 Satz 1 zu dem um den durchschnittlichen Zusatzbeitragssatz erhöhten allgemeinen Beitragssatz nach § 241 des Fünften Buches. Sind die Voraussetzungen für einen Beitragszuschlag für Kinderlose nach Absatz 3 Satz 1 erfüllt und handelt es sich nicht um Mitglieder, die vor dem 1. Januar 1940 geboren wurden und nicht um Wehr- und Zivildienstleistende, erhöht sich der Zuschlag nach Satz 2 um das Verhältnis des Beitragszuschlags für Kinderlose zu dem Beitragssatz nach Absatz 1 Satz 1. Sind die Voraussetzungen für einen Abschlag nach Absatz 3 Satz 4 und 5 erfüllt und handelt es sich nicht um Wehr- und Zivildienstleistende, reduziert sich der Zuschlag nach Satz 2 um das Verhältnis des Abschlags zu dem Beitragssatz nach Absatz 1 Satz 1; § 59a Satz 2 findet keine Anwendung auf mitarbeitende Familienangehörige.
+(5) Sind landwirtschaftliche Unternehmer, die nicht zugleich Grundsicherungsgeld beziehen, sowie mitarbeitende Familienangehörige Mitglied der landwirtschaftlichen Krankenkasse, wird der Beitrag abweichend von den Absätzen 1 bis 3 in Form eines Zuschlags auf den Krankenversicherungsbeitrag, den sie nach den Vorschriften des Zweiten Gesetzes über die Krankenversicherung der Landwirte aus dem Arbeitseinkommen aus Land- und Forstwirtschaft zu zahlen haben, erhoben. Die Höhe des Zuschlags ergibt sich aus dem Verhältnis des Beitragssatzes nach Absatz 1 Satz 1 zu dem um den durchschnittlichen Zusatzbeitragssatz erhöhten allgemeinen Beitragssatz nach § 241 des Fünften Buches. Sind die Voraussetzungen für einen Beitragszuschlag für Kinderlose nach Absatz 3 Satz 1 erfüllt und handelt es sich nicht um Mitglieder, die vor dem 1. Januar 1940 geboren wurden und nicht um Wehr- und Zivildienstleistende, erhöht sich der Zuschlag nach Satz 2 um das Verhältnis des Beitragszuschlags für Kinderlose zu dem Beitragssatz nach Absatz 1 Satz 1. Sind die Voraussetzungen für einen Abschlag nach Absatz 3 Satz 4 und 5 erfüllt und handelt es sich nicht um Wehr- und Zivildienstleistende, reduziert sich der Zuschlag nach Satz 2 um das Verhältnis des Abschlags zu dem Beitragssatz nach Absatz 1 Satz 1; § 59a Satz 2 findet keine Anwendung auf mitarbeitende Familienangehörige.
 
 ### § 55a — Automatisiertes Übermittlungsverfahren zur Erhebung und zum Nachweis der Elterneigenschaft sowie der Anzahl der berücksichtigungsfähigen Kinder für die Beitragssatzermittlung
 
@@ -1647,7 +2183,9 @@ Der Spitzenverband Bund der Pflegekassen hat für die zusätzlich einzusetzenden
 
 4. die Kundennummer der Pflegekasse bei der zentralen Stelle nach § 81 des Einkommensteuergesetzes.
 
-(2) Die Pflegekassen müssen ab dem 1. Juli 2025 für Selbstzahler, die bereits vor diesem Zeitpunkt in diesem Status Mitglied der sozialen Pflegeversicherung waren, eine Meldung entsprechend Absatz 1 erstatten. Die Meldung hat spätestens bis zum 31. Dezember 2025 zu erfolgen. Bei Pflegekassen, die im Zeitraum vom 1. Juli 2023 bis zum 30. Juni 2025 sich weder die Elterneigenschaft sowie die Anzahl der Kinder nach § 55 Absatz 3a Satz 1 haben nachweisen lassen noch an dem Nachweisverfahren nach § 55 Absatz 3d Satz 2 teilgenommen haben, erstreckt sich die Meldung auf den gesamten genannten Zeitraum."
+Bei Meldung des Beginns der Mitgliedschaft hat das Bundeszentralamt für Steuern über die zentrale Stelle nach § 81 des Einkommensteuergesetzes der Pflegekasse unverzüglich die auf den Tag des Beginns der Mitgliedschaft bezogenen erforderlichen Daten zum Nachweis der Elterneigenschaft sowie zur Ermittlung der Anzahl der berücksichtigungsfähigen Kinder nach Maßgabe des § 55a Absatz 4 Satz 1 und 2 zu übermitteln. Änderungen bei der Elterneigenschaft oder der Anzahl der berücksichtigungsfähigen Kinder während einer laufenden Mitgliedschaft werden der Pflegekasse nach Maßgabe des § 55a Absatz 5 mitgeteilt.
+
+(2) (weggefallen)
 
 ### § 56 — Beitragsfreiheit
 
@@ -1663,6 +2201,8 @@ Der Spitzenverband Bund der Pflegekassen hat für die zusätzlich einzusetzenden
 
 4. den hinterbliebenen Ehegatten oder hinterbliebenen Lebenspartner eines Beziehers von Landabgaberente.
 
+Satz 1 gilt nicht, wenn der Rentenantragsteller eine eigene Rente, Arbeitsentgelt, Arbeitseinkommen oder Versorgungsbezüge erhält.
+
 (3) Beitragsfrei sind Mitglieder für die Dauer des Bezuges von Mutterschafts- oder Elterngeld. Die Beitragsfreiheit erstreckt sich nur auf die in Satz 1 genannten Leistungen.
 
 (4) Beitragsfrei sind auf Antrag Mitglieder, die sich auf nicht absehbare Dauer in stationärer Pflege befinden und bereits Leistungen bei Pflegebedürftigkeit nach § 74 Satz 1 Nummer 1 des Vierzehnten Buches oder Pflegeleistungen für Geschädigte nach § 146 Absatz 2 des Vierzehnten Buches in Verbindung mit § 43 des Elften Buches, nach § 44 des Siebten Buches, nach § 34 des Beamtenversorgungsgesetzes, nach § 16 Nummer 8 des Soldatenentschädigungsgesetzes in Verbindung mit § 17 des Soldatenentschädigungsgesetzes oder nach Gesetzen erhalten, die eine entsprechende Anwendung des Vierzehnten Buches vorsehen, sofern sie keine Familienangehörigen haben, für die eine Versicherung nach § 25 besteht.
@@ -1671,21 +2211,7 @@ Der Spitzenverband Bund der Pflegekassen hat für die zusätzlich einzusetzenden
 
 ### § 57 — Beitragspflichtige Einnahmen
 
-(1) Bei Mitgliedern der Pflegekasse, die in der gesetzlichen Krankenversicherung pflichtversichert sind, gelten für die Beitragsbemessung § 226 Absatz 1, 2 Satz 1 und 3, Absatz 3 bis 6 sowie die §§ 227 bis 232a, 233 bis 238 und § 244 des Fünften Buches sowie die §§ 23a und 23b Abs. 2 bis 4 des Vierten Buches. Bei Personen, die Bürgergeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches beziehen, ist abweichend von § 232a Abs. 1 Satz 1 Nr. 2 des Fünften Buches das 0,2266fache der monatlichen Bezugsgröße zugrunde zu legen und sind abweichend von § 54 Absatz 2 Satz 2 die Beiträge für jeden Kalendermonat, in dem mindestens für einen Tag eine Mitgliedschaft besteht, zu zahlen; § 232a Absatz 1a des Fünften Buches gilt entsprechend.
-
-(2) Bei Beziehern von Krankengeld gilt als beitragspflichtige Einnahmen 80 vom Hundert des Arbeitsentgelts, das der Bemessung des Krankengeldes zugrundeliegt. Dies gilt auch für den Krankengeldbezug eines rentenversicherungspflichtigen mitarbeitenden Familienangehörigen eines landwirtschaftlichen Unternehmers. Beim Krankengeldbezug eines nicht rentenversicherungspflichtigen mitarbeitenden Familienangehörigen ist der Zahlbetrag der Leistung der Beitragsbemessung zugrunde zu legen. Bei Personen, die Krankengeld nach § 44a des Fünften Buches beziehen, wird das der Leistung zugrunde liegende Arbeitsentgelt oder Arbeitseinkommen zugrunde gelegt; wird dieses Krankengeld nach § 47b des Fünften Buches gezahlt, gelten die Sätze 1 bis 3. Bei Personen, die Leistungen für den Ausfall von Arbeitseinkünften von einem privaten Krankenversicherungsunternehmen, von einem Beihilfeträger des Bundes, von einem sonstigen öffentlich-rechtlichen Träger von Kosten in Krankheitsfällen auf Bundesebene, von dem Träger der Heilfürsorge im Bereich des Bundes, von dem Träger der truppenärztlichen Versorgung oder von einem öffentlich-rechtlichen Träger von Kosten in Krankheitsfällen auf Landesebene, soweit Landesrecht dies vorsieht, im Zusammenhang mit einer nach den §§ 8 und 8a des Transplantationsgesetzes erfolgenden Spende von Organen oder Geweben oder im Zusammenhang mit einer im Sinne von § 9 des Transfusionsgesetzes erfolgenden Spende von Blut zur Separation von Blutstammzellen oder anderen Blutbestandteilen erhalten, wird das diesen Leistungen zugrunde liegende Arbeitsentgelt oder Arbeitseinkommen zugrunde gelegt. Bei Personen, die Krankengeld nach § 45 Absatz 1 oder Absatz 1a des Fünften Buches beziehen, gelten als beitragspflichtige Einnahmen 80 Prozent des während der Freistellung ausgefallenen, laufenden Arbeitsentgelts oder des der Leistung zugrunde liegenden Arbeitseinkommens.
-
-(3) Für die Beitragsbemessung der in § 20 Absatz 1 Satz 2 Nummer 3 genannten Altenteiler gilt § 45 des Zweiten Gesetzes über die Krankenversicherung der Landwirte.
-
-(4) Bei freiwilligen Mitgliedern der gesetzlichen Krankenversicherung und bei Mitgliedern der sozialen Pflegeversicherung, die nicht in der gesetzlichen Krankenversicherung versichert sind, ist für die Beitragsbemessung § 240 des Fünften Buches entsprechend anzuwenden. Für die Beitragsbemessung der in der gesetzlichen Krankenversicherung versicherten Rentenantragsteller und freiwillig versicherten Rentner finden darüber hinaus die §§ 238a und 239 des Fünften Buches entsprechende Anwendung. Abweichend von Satz 1 ist bei Mitgliedern nach § 20 Abs. 1 Nr. 10, die in der gesetzlichen Krankenversicherung freiwillig versichert sind, § 236 des Fünften Buches entsprechend anzuwenden; als beitragspflichtige Einnahmen der satzungsmäßigen Mitglieder geistlicher Genossenschaften, Diakonissen und ähnlicher Personen, die freiwillig in der gesetzlichen Krankenversicherung versichert sind, sind der Wert für gewährte Sachbezüge oder das ihnen zur Beschaffung der unmittelbaren Lebensbedürfnisse an Wohnung, Verpflegung, Kleidung und dergleichen gezahlte Entgelt zugrunde zu legen. Bei freiwilligen Mitgliedern der gesetzlichen Krankenversicherung, die von einem Rehabilitationsträger Verletztengeld, Krankengeld der Sozialen Entschädigung, Krankengeld der Soldatenentschädigung oder Übergangsgeld erhalten, gilt für die Beitragsbemessung § 235 Abs. 2 des Fünften Buches entsprechend; für die in der landwirtschaftlichen Krankenversicherung freiwillig Versicherten gilt § 46 des Zweiten Gesetzes über die Krankenversicherung der Landwirte.
-
-(5) Der Beitragsberechnung von Personen, die nach § 26 Abs. 2 weiterversichert sind, werden für den Kalendertag der 180. Teil der monatlichen Bezugsgröße nach § 18 des Vierten Buches zugrunde gelegt.
-
-> § 57 Abs. 1 Satz 1: Nach Maßgabe der Entscheidungsformel mit dem GG unvereinbar gem. BVerfGE v. 7.4.2022 I 1023 - 1 BvL 3/18, 1 BvR 717/16, 1 BvR 2257/16, 1 BvR 2824/17 -. Zur Umsetzung der Anforderungen des BVerfG vgl. G v. 19.6.2023 I Nr. 155 mWv 1.7.2023
-
-### § 57 — Beitragspflichtige Einnahmen
-
-(1) Bei Mitgliedern der Pflegekasse, die in der gesetzlichen Krankenversicherung pflichtversichert sind, gelten für die Beitragsbemessung § 226 Absatz 1, 2 Satz 1 und 3, Absatz 3 bis 6 sowie die §§ 227 bis 232a, 234 bis 238 und § 244 des Fünften Buches sowie die §§ 23a und 23b Abs. 2 bis 4 des Vierten Buches. Bei Personen, die Bürgergeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches beziehen, ist abweichend von § 232a Abs. 1 Satz 1 Nr. 2 des Fünften Buches das 0,2266fache der monatlichen Bezugsgröße zugrunde zu legen und sind abweichend von § 54 Absatz 2 Satz 2 die Beiträge für jeden Kalendermonat, in dem mindestens für einen Tag eine Mitgliedschaft besteht, zu zahlen; § 232a Absatz 1a des Fünften Buches gilt entsprechend.
+(1) Bei Mitgliedern der Pflegekasse, die in der gesetzlichen Krankenversicherung pflichtversichert sind, gelten für die Beitragsbemessung § 226 Absatz 1, 2 Satz 1 und 3, Absatz 3 bis 6 sowie die §§ 227 bis 232a, 233 bis 238 und § 244 des Fünften Buches sowie die §§ 23a und 23b Abs. 2 bis 4 des Vierten Buches. Bei Personen, die Grundsicherungsgeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches beziehen, ist abweichend von § 232a Abs. 1 Satz 1 Nr. 2 des Fünften Buches das 0,2266fache der monatlichen Bezugsgröße zugrunde zu legen und sind abweichend von § 54 Absatz 2 Satz 2 die Beiträge für jeden Kalendermonat, in dem mindestens für einen Tag eine Mitgliedschaft besteht, zu zahlen; § 232a Absatz 1a des Fünften Buches gilt entsprechend.
 
 (2) Bei Beziehern von Krankengeld gilt als beitragspflichtige Einnahmen 80 vom Hundert des Arbeitsentgelts, das der Bemessung des Krankengeldes zugrundeliegt. Dies gilt auch für den Krankengeldbezug eines rentenversicherungspflichtigen mitarbeitenden Familienangehörigen eines landwirtschaftlichen Unternehmers. Beim Krankengeldbezug eines nicht rentenversicherungspflichtigen mitarbeitenden Familienangehörigen ist der Zahlbetrag der Leistung der Beitragsbemessung zugrunde zu legen. Bei Personen, die Krankengeld nach § 44a des Fünften Buches beziehen, wird das der Leistung zugrunde liegende Arbeitsentgelt oder Arbeitseinkommen zugrunde gelegt; wird dieses Krankengeld nach § 47b des Fünften Buches gezahlt, gelten die Sätze 1 bis 3. Bei Personen, die Leistungen für den Ausfall von Arbeitseinkünften von einem privaten Krankenversicherungsunternehmen, von einem Beihilfeträger des Bundes, von einem sonstigen öffentlich-rechtlichen Träger von Kosten in Krankheitsfällen auf Bundesebene, von dem Träger der Heilfürsorge im Bereich des Bundes, von dem Träger der truppenärztlichen Versorgung oder von einem öffentlich-rechtlichen Träger von Kosten in Krankheitsfällen auf Landesebene, soweit Landesrecht dies vorsieht, im Zusammenhang mit einer nach den §§ 8 und 8a des Transplantationsgesetzes erfolgenden Spende von Organen oder Geweben oder im Zusammenhang mit einer im Sinne von § 9 des Transfusionsgesetzes erfolgenden Spende von Blut zur Separation von Blutstammzellen oder anderen Blutbestandteilen erhalten, wird das diesen Leistungen zugrunde liegende Arbeitsentgelt oder Arbeitseinkommen zugrunde gelegt. Bei Personen, die Krankengeld nach § 45 Absatz 1 oder Absatz 1a des Fünften Buches beziehen, gelten als beitragspflichtige Einnahmen 80 Prozent des während der Freistellung ausgefallenen, laufenden Arbeitsentgelts oder des der Leistung zugrunde liegenden Arbeitseinkommens.
 
@@ -1713,7 +2239,7 @@ Der Spitzenverband Bund der Pflegekassen hat für die zusätzlich einzusetzenden
 
 (1) Für die nach § 20 Abs. 1 Satz 2 Nr. 2 bis 12 versicherten Mitglieder der sozialen Pflegeversicherung, die in der gesetzlichen Krankenversicherung pflichtversichert sind, gelten für die Tragung der Beiträge § 250 Absatz 1 und 3, die §§ 251 und 413 des Fünften Buches sowie § 48 des Zweiten Gesetzes über die Krankenversicherung der Landwirte entsprechend; die Beiträge aus der Rente der gesetzlichen Rentenversicherung sind von dem Mitglied allein zu tragen. Bei Beziehern einer Rente nach dem Gesetz über die Alterssicherung der Landwirte, die nach § 20 Abs. 1 Satz 2 Nr. 3 versichert sind, und bei Beziehern von Produktionsaufgaberente oder Ausgleichsgeld, die nach § 14 Abs. 4 des Gesetzes zur Förderung der Einstellung der landwirtschaftlichen Erwerbstätigkeit versichert sind, werden die Beiträge aus diesen Leistungen von den Beziehern der Leistung allein getragen.
 
-(2) Die Beiträge für Bezieher von Krankengeld werden von den Leistungsbeziehern und den Krankenkassen je zur Hälfte getragen, soweit sie auf das Krankengeld entfallen und dieses nicht in Höhe der Leistungen der Bundesagentur für Arbeit zu zahlen ist, im übrigen von den Krankenkassen; die Beiträge werden auch dann von den Krankenkassen getragen, wenn das dem Krankengeld zugrunde liegende monatliche Arbeitsentgelt die Geringfügigkeitsgrenze nicht übersteigt. Die Beiträge für Bezieher von Krankengeld nach § 44a des Fünften Buches oder für den Ausfall von Arbeitseinkünften im Zusammenhang mit einer nach den §§ 8 und 8a des Transplantationsgesetzes erfolgenden Spende von Organen oder Geweben oder im Zusammenhang mit einer im Sinne von § 9 des Transfusionsgesetzes erfolgenden Spende von Blut zur Separation von Blutstammzellen oder anderen Blutbestandteilen sind von der Stelle zu tragen, die die Leistung erbringt; wird die Leistung von mehreren Stellen erbracht, sind die Beiträge entsprechend anteilig zu tragen.
+(2) Die Beiträge für Bezieher von Krankengeld werden von den Leistungsbeziehern und den Krankenkassen je zur Hälfte getragen, soweit sie auf das Krankengeld entfallen und dieses nicht in Höhe der Leistungen der Bundesagentur für Arbeit oder des § 47 Absatz 2a des Fünften Buches zu zahlen ist, im Übrigen von den Krankenkassen; die Beiträge werden auch dann von den Krankenkassen getragen, wenn das dem Krankengeld zugrunde liegende monatliche Arbeitsentgelt die Geringfügigkeitsgrenze nicht übersteigt. Die Beiträge für Bezieher von Krankengeld nach § 44a des Fünften Buches oder für den Ausfall von Arbeitseinkünften im Zusammenhang mit einer nach den §§ 8 und 8a des Transplantationsgesetzes erfolgenden Spende von Organen oder Geweben oder im Zusammenhang mit einer im Sinne von § 9 des Transfusionsgesetzes erfolgenden Spende von Blut zur Separation von Blutstammzellen oder anderen Blutbestandteilen sind von der Stelle zu tragen, die die Leistung erbringt; wird die Leistung von mehreren Stellen erbracht, sind die Beiträge entsprechend anteilig zu tragen.
 
 (3) Die Beiträge für die nach § 21 Nr. 1 bis 5 versicherten Leistungsempfänger werden vom jeweiligen Leistungsträger getragen. Beiträge auf Grund des Leistungsbezugs im Rahmen der Leistungen zur Teilhabe nach Kapitel 6 des Vierzehnten Buches gelten als Aufwendungen für die Leistungen zur Teilhabe nach Kapitel 6 des Vierzehnten Buches.
 
@@ -1722,6 +2248,8 @@ Der Spitzenverband Bund der Pflegekassen hat für die zusätzlich einzusetzenden
 1. die auf Grund des Bezuges von Verletztengeld, Krankengeld der Sozialen Entschädigung nach Kapitel 5 des Vierzehnten Buches, Krankengeld der Soldatenentschädigung oder von Übergangsgeld zu zahlenden Beiträge von dem zuständigen Rehabilitationsträger,
 
 2. die Beiträge für satzungsmäßige Mitglieder geistlicher Genossenschaften, Diakonissen und ähnliche Personen einschließlich der Beiträge bei einer Weiterversicherung nach § 26 von der Gemeinschaft
+
+allein getragen.
 
 (5) Den Beitragszuschlag für Kinderlose nach § 55 Absatz 3 Satz 1 trägt das Mitglied.
 
@@ -1865,6 +2393,8 @@ Die Mittel der Pflegekasse umfassen die Betriebsmittel und die Rücklage.
 
 3. das Verfahren bei der Durchführung des Finanzausgleichs sowie die hierfür von den Pflegekassen mitzuteilenden Angaben
 
+regeln.
+
 ## Erster Abschnitt: Allgemeine Grundsätze
 
 ### § 69 — Sicherstellungsauftrag
@@ -1879,8 +2409,7 @@ Die Mittel der Pflegekasse umfassen die Betriebsmittel und die Rücklage.
 
 (2) Vereinbarungen über die Höhe der Vergütungen, die dem Grundsatz der Beitragssatzstabilität widersprechen, sind unwirksam.
 
-## Zweiter Abschnitt: Beziehungen zu den
-Pflegeeinrichtungen
+## Zweiter Abschnitt: Beziehungen zu den Pflegeeinrichtungen
 
 ### § 71 — Pflegeeinrichtungen
 
@@ -1904,13 +2433,21 @@ Pflegeeinrichtungen
 
 4. Altenpflegerin oder Altenpfleger
 
+eine praktische Berufserfahrung in dem erlernten Ausbildungsberuf von zwei Jahren innerhalb der letzten acht Jahre erforderlich. Bei ambulanten Pflegeeinrichtungen, die überwiegend behinderte Menschen pflegen und betreuen, gelten auch nach Landesrecht ausgebildete Heilerziehungspflegerinnen und Heilerziehungspfleger sowie Heilerzieherinnen und Heilerzieher mit einer praktischen Berufserfahrung von zwei Jahren innerhalb der letzten acht Jahre als ausgebildete Pflegefachperson. Bei Betreuungsdiensten kann anstelle der verantwortlichen Pflegefachperson eine entsprechend qualifizierte, fachlich geeignete und zuverlässige Fachkraft mit praktischer Berufserfahrung im erlernten Beruf von zwei Jahren innerhalb der letzten acht Jahre (verantwortliche Fachkraft) eingesetzt werden. Die Rahmenfrist nach den Sätzen 1, 2 oder 3 beginnt acht Jahre vor dem Tag, zu dem die verantwortliche Pflegefachperson im Sinne des Absatzes 1 oder 2 bestellt werden soll. Für die Anerkennung als verantwortliche Pflegefachperson ist ferner Voraussetzung, dass eine Weiterbildungsmaßnahme für leitende Funktionen mit einer Mindeststundenzahl, die 460 Stunden nicht unterschreiten soll, erfolgreich durchgeführt wurde. Anerkennungen als verantwortliche Fachkraft, die im Rahmen der Durchführung des Modellvorhabens zur Erprobung von Leistungen der häuslichen Betreuung durch Betreuungsdienste erfolgt sind, gelten fort. Für die Anerkennung einer verantwortlichen Fachkraft ist ferner ab dem 1. Januar 2023 ebenfalls Voraussetzung, dass eine Weiterbildungsmaßnahme im Sinne von Satz 5 durchgeführt wurde.
+
 (4) Keine Pflegeeinrichtungen im Sinne des Absatzes 2 sind
 
 1. stationäre Einrichtungen, in denen die Leistungen zur medizinischen Vorsorge, zur medizinischen Rehabilitation, zur Teilhabe am Arbeitsleben, zur Teilhabe an Bildung oder zur sozialen Teilhabe, die schulische Ausbildung oder die Erziehung kranker Menschen oder von Menschen mit Behinderungen im Vordergrund des Zweckes der Einrichtung stehen,
 
 2. Krankenhäuser sowie
 
-3. Räumlichkeiten, a)in denen der Zweck des Wohnens von Menschen mit Behinderungen und der Erbringung von Leistungen der Eingliederungshilfe für diese im Vordergrund steht,b)auf deren Überlassung das Wohn- und Betreuungsvertragsgesetz Anwendung findet undc)in denen der Umfang der Gesamtversorgung der dort wohnenden Menschen mit Behinderungen durch Leistungserbringer regelmäßig einen Umfang erreicht, der weitgehend der Versorgung in einer vollstationären Einrichtung entspricht; bei einer Versorgung der Menschen mit Behinderungen sowohl in Räumlichkeiten im Sinne der Buchstaben a und b als auch in Einrichtungen im Sinne der Nummer 1 ist eine Gesamtbetrachtung anzustellen, ob der Umfang der Versorgung durch Leistungserbringer weitgehend der Versorgung in einer vollstationären Einrichtung entspricht. in denen der Zweck des Wohnens von Menschen mit Behinderungen und der Erbringung von Leistungen der Eingliederungshilfe für diese im Vordergrund steht, auf deren Überlassung das Wohn- und Betreuungsvertragsgesetz Anwendung findet und in denen der Umfang der Gesamtversorgung der dort wohnenden Menschen mit Behinderungen durch Leistungserbringer regelmäßig einen Umfang erreicht, der weitgehend der Versorgung in einer vollstationären Einrichtung entspricht; bei einer Versorgung der Menschen mit Behinderungen sowohl in Räumlichkeiten im Sinne der Buchstaben a und b als auch in Einrichtungen im Sinne der Nummer 1 ist eine Gesamtbetrachtung anzustellen, ob der Umfang der Versorgung durch Leistungserbringer weitgehend der Versorgung in einer vollstationären Einrichtung entspricht.
+3. Räumlichkeiten,
+
+a) in denen der Zweck des Wohnens von Menschen mit Behinderungen und der Erbringung von Leistungen der Eingliederungshilfe für diese im Vordergrund steht,
+
+b) auf deren Überlassung das Wohn- und Betreuungsvertragsgesetz Anwendung findet und
+
+c) in denen der Umfang der Gesamtversorgung der dort wohnenden Menschen mit Behinderungen durch Leistungserbringer regelmäßig einen Umfang erreicht, der weitgehend der Versorgung in einer vollstationären Einrichtung entspricht; bei einer Versorgung der Menschen mit Behinderungen sowohl in Räumlichkeiten im Sinne der Buchstaben a und b als auch in Einrichtungen im Sinne der Nummer 1 ist eine Gesamtbetrachtung anzustellen, ob der Umfang der Versorgung durch Leistungserbringer weitgehend der Versorgung in einer vollstationären Einrichtung entspricht.
 
 (5) Mit dem Ziel, eine einheitliche Rechtsanwendung zu fördern, erlässt der Spitzenverband Bund der Pflegekassen spätestens bis zum 1. Juli 2019 Richtlinien zur näheren Abgrenzung, wann die in Absatz 4 Nummer 3 Buchstabe c in der ab dem 1. Januar 2020 geltenden Fassung genannten Merkmale vorliegen und welche Kriterien bei der Prüfung dieser Merkmale mindestens heranzuziehen sind. Die Richtlinien nach Satz 1 sind im Benehmen mit dem Verband der privaten Krankenversicherung e. V., der Bundesarbeitsgemeinschaft der überörtlichen Träger der Sozialhilfe und den kommunalen Spitzenverbänden auf Bundesebene zu beschließen; die Länder, die Bundesarbeitsgemeinschaft der Freien Wohlfahrtspflege sowie die Vereinigungen der Träger der Pflegeeinrichtungen auf Bundesebene sind zu beteiligen. Für die Richtlinien nach Satz 1 gilt § 17 Absatz 2 entsprechend mit der Maßgabe, dass das Bundesministerium für Gesundheit die Genehmigung im Einvernehmen mit dem Bundesministerium für Arbeit und Soziales erteilt und die Genehmigung als erteilt gilt, wenn die Richtlinien nicht innerhalb von zwei Monaten, nachdem sie dem Bundesministerium für Gesundheit vorgelegt worden sind, beanstandet werden.
 
@@ -1934,6 +2471,8 @@ Pflegeeinrichtungen
 
 5. sich verpflichten, an dem Verfahren zur Übermittlung von Daten nach § 35 Absatz 6 des Infektionsschutzgesetzes teilzunehmen, sofern es sich bei ihnen um stationäre Pflegeeinrichtungen im Sinne des § 71 Absatz 2 handelt;
 
+ein Anspruch auf Abschluß eines Versorgungsvertrages besteht, soweit und solange die Pflegeeinrichtung diese Voraussetzungen erfüllt. Bei notwendiger Auswahl zwischen mehreren geeigneten Pflegeeinrichtungen sollen die Versorgungsverträge vorrangig mit freigemeinnützigen und privaten Trägern abgeschlossen werden. Bei ambulanten Pflegediensten ist in den Versorgungsverträgen der Einzugsbereich festzulegen, in dem die Leistungen ressourcenschonend und effizient zu erbringen sind.
+
 (3a) Ab dem 1. September 2022 dürfen Versorgungsverträge nur mit Pflegeeinrichtungen abgeschlossen werden, die ihren Arbeitnehmerinnen und Arbeitnehmern, die Leistungen der Pflege oder Betreuung von Pflegebedürftigen erbringen, Gehälter zahlen, die in Tarifverträgen oder kirchlichen Arbeitsrechtsregelungen vereinbart ist, an die die jeweiligen Pflegeeinrichtungen gebunden sind.
 
 (3b) Mit Pflegeeinrichtungen, die nicht an Tarifverträge oder kirchliche Arbeitsrechtsregelungen für ihre Arbeitnehmerinnen und Arbeitnehmer, die Leistungen der Pflege oder Betreuung von Pflegebedürftigen erbringen, gebunden sind, dürfen Versorgungsverträge ab dem 1. September 2022 nur abgeschlossen werden, wenn diese Pflegeeinrichtungen ihren Arbeitnehmerinnen und Arbeitnehmern, die Leistungen der Pflege oder Betreuung für Pflegebedürftige erbringen, eine Entlohnung zahlen, die
@@ -1946,6 +2485,30 @@ Pflegeeinrichtungen
 
 4. hinsichtlich der Entlohnungsbestandteile nach Satz 2 Nummer 1 bis 5, die den Arbeitnehmerinnen und Arbeitnehmern der in § 82c Absatz 2 Satz 4 genannten Qualifikationsgruppen jeweils im Durchschnitt gezahlt werden, die Höhe der jeweiligen regional üblichen Entlohnungsniveaus nach § 82c Absatz 2 Satz 2 Nummer 2 und hinsichtlich der pflegetypischen Zuschläge nach Satz 2 Nummer 6, die den in Satz 1 genannten Arbeitnehmerinnen und Arbeitnehmern im Durchschnitt gezahlt werden, die Höhe der regional üblichen Niveaus der pflegetypischen Zuschläge nach § 82c Absatz 2 Satz 2 Nummer 3, jeweils in der nach § 82c Absatz 5 veröffentlichten Höhe, nicht unterschreitet.
 
+Zur Entlohnung im Sinne dieses Gesetzes zählen
+
+1. der Grundlohn,
+
+2. regelmäßige Jahressonderzahlungen,
+
+3. vermögenswirksame Leistungen des Arbeitgebers,
+
+4. pflegetypische Zulagen,
+
+5. der Lohn für Bereitschaftsdienst und Rufbereitschaft sowie
+
+6. pflegetypische Zuschläge.
+
+Pflegetypische Zuschläge im Sinne von Satz 2 Nummer 6 sind Nachtzuschläge, Sonntagszuschläge und Feiertagszuschläge. Diese sind von den Pflegeeinrichtungen im Fall von Satz 1 Nummer 4 unter den folgenden Voraussetzungen zu zahlen:
+
+1. Nachtzuschläge für eine Tätigkeit in der Nacht, mindestens im Zeitraum zwischen 23 und 6 Uhr,
+
+2. Sonntagszuschläge für eine Tätigkeit an Sonntagen im Zeitraum zwischen 0 und 24 Uhr,
+
+3. Feiertagszuschläge für eine Tätigkeit an gesetzlichen Feiertagen im Zeitraum zwischen 0 und 24 Uhr.
+
+Die in Satz 1 genannten Pflegeeinrichtungen haben die Entlohnung im Sinne von Satz 1, soweit mit ihr die Voraussetzungen nach dieser Vorschrift erfüllt werden, in Geld zu zahlen. Tritt im Fall von Satz 1 Nummer 1 bis 3 eine Änderung im Hinblick auf die in dem jeweiligen Tarifvertrag oder in den jeweiligen kirchlichen Arbeitsrechtsregelungen vereinbarte Entlohnung ein, haben die in Satz 1 genannten Pflegeeinrichtungen die erforderlichen Anpassungen der von ihnen gezahlten Entlohnung spätestens innerhalb von drei Monaten vorzunehmen, nachdem die jeweilige Änderung nach § 82c Absatz 5 veröffentlicht wurde. Erhöhen sich im Fall von Satz 1 Nummer 4 die nach § 82c Absatz 5 veröffentlichten regional üblichen Entlohnungsniveaus nach § 82c Absatz 2 Satz 2 Nummer 2 oder die nach § 82c Absatz 5 veröffentlichten regional üblichen Niveaus der pflegetypischen Zuschläge nach § 82c Absatz 2 Satz 2 Nummer 3, haben die Pflegeeinrichtungen ihren Arbeitnehmerinnen und Arbeitnehmern, die Leistungen der Pflege oder Betreuung für Pflegebedürftige erbringen, die höhere Entlohnung im Zeitraum ab dem 1. Dezember 2022 spätestens ab dem 1. Februar 2023, nach dem 1. Februar 2023 jeweils spätestens ab dem 1. Januar des Jahres, das auf die Veröffentlichung der Werte nach § 82c Absatz 5 folgt, zu zahlen. Zur Erfüllung der Vorgaben von Satz 1 Nummer 4 sind im Zeitraum vom 1. September 2022 bis zum 31. Januar 2023 die aufgrund der Mitteilung nach Absatz 3e in der am 20. Juli 2021 geltenden Fassung und auf der Grundlage von § 82c Absatz 5 in der am 20. Juli 2021 geltenden Fassung veröffentlichten regional üblichen Entgeltniveaus in drei Qualifikationsgruppen und pflegetypischen Zuschläge nach den Sätzen 3 und Satz 4 maßgebend.
+
 (3c) Der Spitzenverband Bund der Pflegekassen legt in Richtlinien, erstmals bis zum Ablauf des 30. September 2021, das Nähere insbesondere zu den Verfahrens- und Prüfgrundsätzen für die Einhaltung der Vorgaben der Absätze 3a und 3b sowie zu den nach Absatz 3e Satz 1 Nummer 2 erforderlichen Angaben fest. In den Richtlinien ist auch festzulegen, welche Folgen eintreten, wenn eine Pflegeeinrichtung ihre Mitteilungspflicht nach Absatz 3d Satz 2 oder Absatz 3e nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erfüllt. Die in den Richtlinien vorgesehenen Folgen müssen verhältnismäßig sein und im Einzelfall durch den jeweiligen Landesverband der Pflegekassen gegenüber der Pflegeeinrichtung verhältnismäßig angewendet werden. Bei der Festlegung hat der Spitzenverband Bund der Pflegekassen die Bundesarbeitsgemeinschaft der überörtlichen Träger der Sozialhilfe und der Eingliederungshilfe zu beteiligen. Die Richtlinien werden erst wirksam, wenn das Bundesministerium für Gesundheit sie im Einvernehmen mit dem Bundesministerium für Arbeit und Soziales genehmigt. Beanstandungen des Bundesministeriums für Gesundheit sind innerhalb der von ihm gesetzten Frist zu beheben. Die Richtlinien sind für die Pflegekassen und ihre Verbände sowie für die Pflegeeinrichtungen verbindlich.
 
 (3d) Pflegeeinrichtungen haben den Landesverbänden der Pflegekassen zur Feststellung des Vorliegens der Voraussetzungen des Absatzes 3a oder des Absatzes 3b mitzuteilen,
@@ -1956,11 +2519,15 @@ Pflegeeinrichtungen
 
 3. ob im Fall des Absatzes 3b Satz 1 Nummer 4 die veröffentlichte Höhe der regional üblichen Entlohnungsniveaus nach § 82c Absatz 2 Satz 2 Nummer 2 und die veröffentlichte Höhe der regional üblichen Niveaus der pflegetypischen Zuschläge nach § 82c Absatz 2 Satz 2 Nummer 3 für sie maßgebend sind.
 
+Im Jahr 2022 sind alle Pflegeeinrichtungen verpflichtet, den Landesverbänden der Pflegekassen die in Satz 1 in der am 20. Juli 2021 geltenden Fassung genannten Angaben spätestens bis zum Ablauf des 28. Februar 2022 mitzuteilen. Die Mitteilung nach Satz 2 gilt, sofern die Pflegeeinrichtung dem nicht widerspricht, als Antrag auf entsprechende Anpassung des Versorgungsvertrags mit Wirkung zum 1. September 2022.
+
 (3e) Pflegeeinrichtungen, die im Sinne von Absatz 3a an Tarifverträge oder an kirchliche Arbeitsrechtsregelungen gebunden sind, haben dem jeweiligen Landesverband der Pflegekassen bis zum Ablauf des 31. Juli jeden Jahres Folgendes mitzuteilen:
 
 1. an welchen Tarifvertrag oder an welche kirchlichen Arbeitsrechtsregelungen sie gebunden sind,
 
 2. Angaben über die sich aus diesen Tarifverträgen oder kirchlichen Arbeitsrechtsregelungen ergebende am 1. Juli des Jahres gezahlte Entlohnung der Arbeitnehmerinnen und Arbeitnehmer, die Leistungen der Pflege oder Betreuung von Pflegebedürftigen erbringen, soweit diese Angaben zur Feststellung des Vorliegens der Voraussetzungen nach den Absätzen 3a und 3b oder zur Ermittlung des oder der regional üblichen Entlohnungsniveaus sowie der regional üblichen Niveaus der pflegetypischen Zuschläge nach § 82c Absatz 2 Satz 2 erforderlich sind.
+
+Der Mitteilung ist die jeweils am 1. Juli des Jahres geltende durchgeschriebene Fassung des mitgeteilten Tarifvertrags oder der mitgeteilten kirchlichen Arbeitsrechtsregelungen beizufügen. Tritt nach der Mitteilung nach Satz 1 eine Änderung im Hinblick auf die Wirksamkeit oder den Inhalt des mitgeteilten Tarifvertrags oder der mitgeteilten kirchlichen Arbeitsrechtsregelungen ein, haben die in Satz 1 genannten Pflegeeinrichtungen dem jeweiligen Landesverband der Pflegekassen diese Änderung unverzüglich mitzuteilen und dem jeweiligen Landesverband der Pflegekassen unverzüglich die aktuelle, durchgeschriebene Fassung des geänderten Tarifvertrags oder der geänderten kirchlichen Arbeitsrechtsregelungen zu übermitteln.
 
 (3f) Das Bundesministerium für Gesundheit evaluiert unter Beteiligung des Bundesministeriums für Arbeit und Soziales bis zum 31. Dezember 2025 die Wirkungen der Regelungen der Absätze 3a und 3b und des § 82c. Im Rahmen der Evaluation ist bis spätestens 31. Dezember 2026 auch zu prüfen, inwiefern das Verfahren und die Methode zur Ermittlung der regional üblichen Entlohnungsniveaus vereinfacht werden können.
 
@@ -2030,11 +2597,21 @@ Pflegeeinrichtungen
 
 10. die Anforderungen an die nach § 85 Absatz 3 geeigneten Nachweise zur Darlegung der prospektiven Sach- und Personalaufwendungen einschließlich der Aufwendungen für die Personalbeschaffung sowie geeigneter Qualitätsnachweise für die Anwerbung von Pflegepersonal aus Drittstaaten bei den Vergütungsverhandlungen, soweit nicht von den Richtlinien gemäß § 82c Absatz 4 umfasst.
 
+Durch die Regelung der sächlichen Ausstattung in Satz 1 Nr. 3 werden Ansprüche der Pflegeheimbewohner nach § 33 des Fünften Buches auf Versorgung mit Hilfsmitteln weder aufgehoben noch eingeschränkt.
+
 (3) Als Teil der Verträge nach Absatz 2 Nr. 3 sind entweder
 
 1. landesweite Verfahren zur Ermittlung des Personalbedarfs oder zur Bemessung der Pflegezeiten oder
 
 2. landesweite Personalrichtwerte
+
+zu vereinbaren. Dabei ist jeweils der besondere Pflege- und Betreuungsbedarf Pflegebedürftiger mit geistigen Behinderungen, psychischen Erkrankungen, demenzbedingten Fähigkeitsstörungen und anderen Leiden des Nervensystems zu beachten. Bei der Vereinbarung der Verfahren nach Satz 1 Nr. 1 sind auch in Deutschland erprobte und bewährte internationale Erfahrungen zu berücksichtigen. Die Personalrichtwerte nach Satz 1 Nr. 2 können als Bandbreiten vereinbart werden und umfassen bei teil- oder vollstationärer Pflege wenigstens
+
+1. das Verhältnis zwischen der Zahl der Heimbewohner und der Zahl der Pflege- und Betreuungskräfte (in Vollzeitkräfte umgerechnet), unterteilt nach Pflegegrad (Personalanhaltszahlen), sowie
+
+2. im Bereich der Pflege, der Betreuung und der medizinischen Behandlungspflege zusätzlich den Anteil der ausgebildeten Fachkräfte am Pflege- und Betreuungspersonal.
+
+Die Maßstäbe und Grundsätze nach Absatz 2 Nummer 3 sind auch daraufhin auszurichten, dass das Personal bei demselben Einrichtungsträger in verschiedenen Versorgungsbereichen flexibel eingesetzt werden kann. Dies umfasst auch Personalpools oder vergleichbare betriebliche Ausfallkonzepte auf Grundlage einer einrichtungsspezifischen Konzeption, mit denen die vertraglich vereinbarte Personalausstattung bei kurzfristigen Personalausfällen oder vorübergehend nicht besetzbaren Stellen sichergestellt wird.
 
 (4) Kommt ein Vertrag nach Absatz 1 innerhalb von sechs Monaten ganz oder teilweise nicht zustande, nachdem eine Vertragspartei schriftlich zu Vertragsverhandlungen aufgefordert hat, wird sein Inhalt auf Antrag einer Vertragspartei durch die Schiedsstelle nach § 76 festgesetzt. Satz 1 gilt auch für Verträge, mit denen bestehende Rahmenverträge geändert oder durch neue Verträge abgelöst werden sollen.
 
@@ -2058,8 +2635,7 @@ Pflegeeinrichtungen
 
 (6) Abweichend von § 85 Abs. 5 können die Parteien der Pflegesatzvereinbarung (§ 85 Abs. 2) gemeinsam eine unabhängige Schiedsperson bestellen. Diese setzt spätestens bis zum Ablauf von 28 Kalendertagen nach ihrer Bestellung die Pflegesätze und den Zeitpunkt ihres Inkrafttretens fest. Gegen die Festsetzungsentscheidung kann ein Antrag auf gerichtliche Aufhebung nur gestellt werden, wenn die Festsetzung der öffentlichen Ordnung widerspricht. Die Kosten des Schiedsverfahrens tragen die Vertragspartner zu gleichen Teilen. § 85 Abs. 6 gilt entsprechend.
 
-## Dritter Abschnitt: Beziehungen zu sonstigen
-Leistungserbringern
+## Dritter Abschnitt: Beziehungen zu sonstigen Leistungserbringern
 
 ### § 77 — Häusliche Pflege durch Einzelpersonen
 
@@ -2068,6 +2644,8 @@ Leistungserbringern
 1. das Beschäftigungsverhältnis vor dem 1. Mai 1996 bestanden hat und
 
 2. die vor dem 1. Mai 1996 erbrachten Pflegeleistungen von der zuständigen Pflegekasse aufgrund eines von ihr mit der Pflegekraft abgeschlossenen Vertrages vergütet worden sind.
+
+In den Pflegeverträgen zwischen den Pflegebedürftigen und den Pflegekräften sind mindestens Art, Inhalt und Umfang der Leistungen einschließlich der dafür mit den Kostenträgern vereinbarten Vergütungen zu beschreiben. § 120 Absatz 1 Satz 2 gilt entsprechend.
 
 (2) Die Pflegekassen können bei Bedarf einzelne Pflegekräfte zur Sicherstellung der körperbezogenen Pflege, der pflegerischen Betreuung sowie der Haushaltsführung im Sinne des § 36 anstellen, für die hinsichtlich der Wirtschaftlichkeit und Qualität ihrer Leistungen die gleichen Anforderungen wie für die zugelassenen Pflegedienste nach diesem Buch gelten.
 
@@ -2091,6 +2669,8 @@ Leistungserbringern
 
 2. die Angaben zur Höhe des tatsächlichen Preises bei Abgabe an Selbstzahler und in anderen europäischen Ländern.
 
+Die Hersteller digitaler Pflegeanwendungen stellen dem Spitzenverband Bund der Pflegekassen nach Aufnahme in das Verzeichnis nach Absatz 3 einen kostenfreien und auf drei Monate beschränkten Zugang zu den digitalen Pflegeanwendungen zur Verfügung.
+
 (2) Der Spitzenverband Bund der Pflegekassen trifft im Einvernehmen mit der Bundesarbeitsgemeinschaft der überörtlichen Träger der Sozialhilfe und der Eingliederungshilfe mit den für die Wahrnehmung der wirtschaftlichen Interessen gebildeten maßgeblichen Spitzenorganisationen der Hersteller von digitalen Pflegeanwendungen auf Bundesebene eine Rahmenvereinbarung über die Maßstäbe für die Vereinbarungen der Vergütungsbeträge sowie zu den Grundsätzen der technischen und vertraglichen Rahmenbedingungen für die Zurverfügungstellung der digitalen Pflegeanwendungen. Kommt innerhalb von drei Monaten nach Inkrafttreten der Rechtsverordnung nach Absatz 6 eine Rahmenvereinbarung nicht zustande, setzen die unparteiischen Mitglieder der Schiedsstelle nach Absatz 1 Satz 3 innerhalb von drei Monaten die Rahmenvereinbarung im Benehmen mit dem Spitzenverband Bund der Pflegekassen sowie den in Satz 1 genannten Verbänden auf Antrag einer Vertragspartei und im Einvernehmen mit der Bundesarbeitsgemeinschaft der überörtlichen Träger der Sozialhilfe und der Eingliederungshilfe fest.
 
 (3) Das Bundesinstitut für Arzneimittel und Medizinprodukte führt ein barrierefreies Verzeichnis für digitale Pflegeanwendungen. § 139e Absatz 1 Satz 2 und 3 des Fünften Buches gilt entsprechend.
@@ -2102,6 +2682,22 @@ Leistungserbringern
 2. die Anforderungen an den Datenschutz erfüllt und die Datensicherheit nach dem Stand der Technik gewährleistet und
 
 3. im Sinne der Rechtsverordnung nach Absatz 6 Nummer 2 einen pflegerischen Nutzen im Sinne des § 40a Absatz 1 oder 1a aufweist.
+
+Die Qualität einer digitalen Pflegeanwendung im Sinne des Satzes 3 Nummer 1 bemisst sich insbesondere nach folgenden Kriterien:
+
+1. Barrierefreiheit,
+
+2. altersgerechte Nutzbarkeit,
+
+3. Robustheit,
+
+4. Verbraucherschutz,
+
+5. Qualität der pflegebezogenen Inhalte und
+
+6. Unterstützung der Pflegebedürftigen, Angehörigen und zugelassenen ambulanten Pflegeeinrichtungen bei der Nutzung der digitalen Pflegeanwendung.
+
+Auch wenn die digitale Pflegeanwendung mehrfach zur Nutzung abgerufen wird oder eine andere Funktion beinhaltet, die nicht in das Verzeichnis nach Absatz 3 aufgenommen wurde, steht dem Hersteller für die digitale Pflegeanwendung kein höherer als der nach Absatz 1 vereinbarte Vergütungsbetrag zu. Eine Differenzierung der Vergütungsbeträge nach Absatz 1 nach Kostenträgern ist nicht zulässig. Die nach Absatz 1 vereinbarten Vergütungsbeträge sind für den Hersteller und gegenüber den Pflegebedürftigen bindend.
 
 (5) Das Bundesinstitut für Arzneimittel und Medizinprodukte entscheidet über den Antrag des Herstellers innerhalb von drei Monaten nach Eingang der vollständigen Antragsunterlagen durch Bescheid; in begründeten Einzelfällen kann die Frist um bis zu weitere drei Monate verlängert werden. Legt der Hersteller unvollständige Antragsunterlagen vor, fordert ihn das Bundesinstitut für Arzneimittel und Medizinprodukte auf, den Antrag innerhalb von einer Frist von drei Monaten zu ergänzen. Liegen nach Ablauf der Frist keine vollständigen Antragsunterlagen vor und hat der Hersteller keine Erprobung nach Absatz 6a beantragt, ist der Antrag abzulehnen. Das Bundesinstitut für Arzneimittel und Medizinprodukte berät die Hersteller digitaler Pflegeanwendungen zu den Antrags- und Anzeigeverfahren sowie zu den Voraussetzungen, die erfüllt sein müssen, damit die Versorgung mit der jeweiligen digitalen Pflegeanwendung nach den §§ 40a und 40b zu Lasten der Pflegeversicherung erbracht werden kann. Im Übrigen gilt § 139e Absatz 6 bis 8 des Fünften Buches entsprechend. Das Bundesinstitut für Arzneimittel und Medizinprodukte informiert die Vertragsparteien nach § 75 Absatz 1, die an Rahmenverträgen über ambulante Pflege beteiligt sind, über die erforderlichen ergänzenden Unterstützungsleistungen. Das Bundesinstitut für Arzneimittel und Medizinprodukte informiert unverzüglich den Spitzenverband Bund der Pflegekassen über die Aufnahme einer digitalen Pflegeanwendung in das Verzeichnis nach Absatz 3. Der Spitzenverband Bund der Pflegekassen informiert unverzüglich das Bundesinstitut für Arzneimittel und Medizinprodukte über den nach Absatz 1 vereinbarten Vergütungsbetrag.
 
@@ -2129,6 +2725,8 @@ Leistungserbringern
 
 3. ein von einer herstellerunabhängigen Institution erstelltes wissenschaftliches Evaluationskonzept zum Nachweis des pflegerischen Nutzens.
 
+Über die Aufnahme der digitalen Pflegeanwendung in das Verzeichnis nach Absatz 3 zur Erprobung entscheidet das Bundesinstitut für Arzneimittel und Medizinprodukte durch Bescheid. Die Erprobung und ihre Dauer sind im Verzeichnis für digitale Pflegeanwendungen kenntlich zu machen. Der Hersteller hat dem Bundesinstitut für Arzneimittel und Medizinprodukte spätestens nach Ablauf des Erprobungszeitraums den Nachweis des pflegerischen Nutzens der erprobten digitalen Pflegeanwendung vorzulegen. Das Bundesinstitut für Arzneimittel und Medizinprodukte entscheidet über die endgültige Aufnahme der erprobten digitalen Pflegeanwendung in das Verzeichnis innerhalb von drei Monaten nach Eingang der vollständigen Nachweise durch Bescheid. Ist der pflegerische Nutzen nicht hinreichend belegt, besteht aber aufgrund der vorgelegten Erprobungsergebnisse eine überwiegende Wahrscheinlichkeit einer späteren Nachweisführung, so kann das Bundesinstitut für Arzneimittel und Medizinprodukte den Zeitraum der vorläufigen Aufnahme in das Verzeichnis zur Erprobung um bis zu zwölf Monate verlängern. Lehnt das Bundesinstitut für Arzneimittel und Medizinprodukte eine Aufnahme in das Verzeichnis endgültig ab, so hat es die zur Erprobung vorläufig aufgenommene digitale Pflegeanwendung aus dem Verzeichnis zu streichen. Eine erneute Antragstellung nach Absatz 4 ist frühestens zwölf Monate nach dem ablehnenden Bescheid des Bundesinstituts für Arzneimittel und Medizinprodukte und auch nur dann zulässig, wenn neue Nachweise vorgelegt werden. Eine wiederholte vorläufige Aufnahme in das Verzeichnis zur Erprobung ist nicht zulässig. Soweit in diesem Absatz nichts anderes bestimmt ist, gelten die Absätze 1 bis 6 und 7 bis 9 entsprechend.
+
 (7) Das Bundesamt für Sicherheit in der Informationstechnik legt im Einvernehmen mit dem Bundesinstitut für Arzneimittel und Medizinprodukte und im Benehmen mit der oder dem Bundesbeauftragten für den Datenschutz und die Informationsfreiheit erstmals bis zum 31. Dezember 2021 und dann in der Regel jährlich die von digitalen Pflegeanwendungen nach Absatz 4 Satz 3 Nummer 2 zu gewährleistenden Anforderungen an die Datensicherheit fest. § 139e Absatz 10 Satz 2 bis 4 des Fünften Buches gilt entsprechend.
 
 (8) Das Bundesinstitut für Arzneimittel und Medizinprodukte legt im Einvernehmen mit der oder dem Bundesbeauftragten für den Datenschutz und die Informationsfreiheit und im Benehmen mit dem Bundesamt für Sicherheit in der Informationstechnik erstmals bis zum 31. März 2022 und dann in der Regel jährlich die Prüfkriterien für die von Herstellern einer digitalen Pflegeanwendung nach Absatz 4 Satz 3 Nummer 2 nachzuweisende Erfüllung der Anforderungen an den Datenschutz fest. § 139e Absatz 11 Satz 2 des Fünften Buches gilt entsprechend.
@@ -2150,6 +2748,8 @@ Leistungserbringern
 1. auf die Abrechnung von Leistungen, die zu Lasten der Pflegeversicherung erbracht oder erstattet werden, sowie
 
 2. auf die Abrechnung der Leistungen für Unterkunft und Verpflegung (§ 87).
+
+Für die Abrechnungsprüfung sind Absatz 1 Satz 3 und 4 sowie die Absätze 2 und 3 entsprechend anzuwenden.
 
 ### § 80 — (weggefallen)
 
@@ -2176,6 +2776,8 @@ Leistungserbringern
 1. eine leistungsgerechte Vergütung für die allgemeinen Pflegeleistungen (Pflegevergütung) sowie
 
 2. bei stationärer Pflege ein angemessenes Entgelt für Unterkunft und Verpflegung.
+
+Die Pflegevergütung ist von den Pflegebedürftigen oder deren Kostenträgern zu tragen. Sie umfasst auch die Betreuung und, soweit bei stationärer Pflege kein Anspruch auf außerklinische Intensivpflege nach § 37c des Fünften Buches besteht, die medizinische Behandlungspflege. Für Unterkunft und Verpflegung bei stationärer Pflege hat der Pflegebedürftige selbst aufzukommen.
 
 (2) In der Pflegevergütung und in den Entgelten für Unterkunft und Verpflegung dürfen keine Aufwendungen berücksichtigt werden für
 
@@ -2205,6 +2807,8 @@ Leistungserbringern
 
 2. die Ausbildungsvergütung durch ein landesrechtliches Umlageverfahren nach Absatz 3 finanziert wird.
 
+Die Ausbildungsvergütung ist in der Vergütungsvereinbarung über die allgemeinen Pflegeleistungen gesondert auszuweisen; die §§ 84 bis 86 und 89 gelten entsprechend.
+
 (3) Wird die Ausbildungsvergütung ganz oder teilweise durch ein landesrechtliches Umlageverfahren finanziert, so ist die Umlage in der Vergütung der allgemeinen Pflegeleistungen nur insoweit berücksichtigungsfähig, als sie auf der Grundlage nachfolgender Berechnungsgrundsätze ermittelt wird:
 
 1. Die Kosten der Ausbildungsvergütung werden nach einheitlichen Grundsätzen gleichmäßig auf alle zugelassenen ambulanten, teilstationären und stationären Pflegeeinrichtungen und die Altenheime im Land verteilt. Bei der Bemessung und Verteilung der Umlage ist sicherzustellen, daß der Verteilungsmaßstab nicht einseitig zu Lasten der zugelassenen Pflegeeinrichtungen gewichtet ist. Im übrigen gilt Absatz 2 Satz 2 und 3 entsprechend.
@@ -2225,6 +2829,8 @@ Leistungserbringern
 
 3. für den Ersatz des angemessenen Aufwands
 
+der Mitglieder von Selbsthilfegruppen sowie der ehrenamtlichen und sonstigen zum bürgerschaftlichen Engagement bereiten Personen und Organisationen, für von der Pflegeversicherung versorgte Leistungsempfänger nicht anderweitig gedeckte Aufwendungen entstehen, sind diese bei stationären Pflegeeinrichtungen in den Pflegesätzen (§ 84 Abs. 1) und bei ambulanten Pflegeeinrichtungen in den Vergütungen (§ 89) berücksichtigungsfähig. Die Aufwendungen können in der Vergütungsvereinbarung über die allgemeinen Pflegeleistungen gesondert ausgewiesen werden.
+
 (2) Stationäre Pflegeeinrichtungen können für ehrenamtliche Unterstützung durch An- und Zugehörige oder Dritte als ergänzendes Engagement bei allgemeinen Pflegeleistungen Aufwandsentschädigungen zahlen. Absatz 1 gilt entsprechend.
 
 ### § 82c — Wirtschaftlichkeit von Personalaufwendungen
@@ -2239,6 +2845,16 @@ Leistungserbringern
 
 3. die regional üblichen Niveaus der pflegetypischen Zuschläge.
 
+Das regional übliche Entlohnungsniveau im Sinne von Satz 2 Nummer 1 ist der Durchschnitt der Entlohnungsbestandteile nach § 72 Absatz 3b Satz 2 Nummer 1 bis 5, die die Arbeitnehmerinnen und Arbeitnehmer, die Leistungen der Pflege oder Betreuung von Pflegebedürftigen erbringen, in der jeweiligen Region nach den jeweils angewendeten Tarifverträgen und kirchlichen Arbeitsrechtsregelungen erhalten. Die regional üblichen Entlohnungsniveaus im Sinne von Satz 2 Nummer 2 sind der jeweilige Durchschnitt der Entlohnungsbestandteile nach § 72 Absatz 3b Satz 2 Nummer 1 bis 5, die die in Satz 3 genannten Arbeitnehmerinnen und Arbeitnehmer, getrennt nach den folgenden drei Qualifikationsgruppen nach den in der jeweiligen Region angewendeten Tarifverträgen und kirchlichen Arbeitsrechtsregelungen erhalten:
+
+1. Pflege- und Betreuungskräfte ohne mindestens einjährige Berufsausbildung,
+
+2. Pflege- und Betreuungskräfte mit mindestens einjähriger Berufsausbildung,
+
+3. Fachkräfte in den Bereichen Pflege und Betreuung mit mindestens dreijähriger Berufsausbildung.
+
+Die regional üblichen Niveaus der pflegetypischen Zuschläge im Sinne von Satz 2 Nummer 3 sind jeweils der Durchschnitt der drei in § 72 Absatz 3b Satz 4 genannten pflegetypischen Zuschläge, die die Arbeitnehmerinnen und Arbeitnehmer, die Leistungen der Pflege oder Betreuung erbringen, in der jeweiligen Region nach den jeweils angewendeten Tarifverträgen und kirchlichen Arbeitsrechtsregelungen erhalten.
+
 (2a) Bei Pflegeeinrichtungen, die ihre Arbeitnehmerinnen und Arbeitnehmer, die Leistungen der Pflege oder Betreuung von Pflegebedürftigen erbringen, nach § 72 Absatz 3b Satz 1 Nummer 1, Nummer 2 oder Nummer 3 entlohnen, kann eine Bezahlung von Gehältern der Arbeitnehmerinnen und Arbeitnehmer, die keine Leistungen der Pflege oder Betreuung von Pflegebedürftigen erbringen, bis zur Höhe des Tarifvertrags nach § 72 Absatz 3b Satz 1 Nummer 1 oder Nummer 2 oder der kirchlichen Arbeitsrechtsregelungen nach § 72 Absatz 3b Satz 1 Nummer 3 nicht als unwirtschaftlich abgelehnt werden. Ist für die Arbeitnehmerinnen und Arbeitnehmer, die keine Leistungen der Pflege oder Betreuung von Pflegebedürftigen erbringen, ein anderer Tarifvertrag oder eine andere kirchliche Arbeitsrechtsregelung als nach Satz 1 zeitlich, räumlich, fachlich oder persönlich anwendbar, so können ihre Gehälter bis zur Höhe der in diesem Tarifvertrag oder dieser kirchlichen Arbeitsrechtsregelung vereinbarten Gehälter nicht als unwirtschaftlich abgelehnt werden. Bei Pflegeeinrichtungen, die ihre Arbeitnehmerinnen und Arbeitnehmer, die Leistungen der Pflege oder Betreuung von Pflegebedürftigen erbringen, nach § 72 Absatz 3b Satz 1 Nummer 4 entlohnen, gelten hinsichtlich der Bezahlung von Gehältern der Arbeitnehmerinnen und Arbeitnehmer, die keine Leistungen der Pflege oder Betreuung von Pflegebedürftigen erbringen, die allgemeinen Bemessungsgrundsätze nach den §§ 84 und 89.
 
 (2b) Für Entgelte für Personal, das Leistungen der Pflege oder Betreuung von Pflegebedürftigen ohne direktes Arbeitsverhältnis mit der zugelassenen Pflegeeinrichtung erbringt, insbesondere für Leiharbeitnehmerinnen und Leiharbeitnehmer im Sinne des Arbeitnehmerüberlassungsgesetzes sowie für Arbeitnehmerinnen oder Arbeitnehmer, die im Rahmen eines Werk- oder Dienstleistungsvertrags eingesetzt werden, gelten die Regelungen nach den Absätzen 1 und 2 für Beschäftigte, die Leistungen der Pflege oder Betreuung von Pflegebedürftigen mit direktem Arbeitsverhältnis mit der zugelassenen Pflegeeinrichtung erbringen, entsprechend. Die Zahlung von Vermittlungsentgelten kann nicht als wirtschaftlich anerkannt werden.
@@ -2251,7 +2867,31 @@ Leistungserbringern
 
 1. eine Liste der Tarifverträge und kirchlichen Arbeitsrechtsregelungen, die eine Entlohnung vorsehen, die nach Absatz 2 Satz 1 nicht als unwirtschaftlich abgelehnt werden kann,
 
-2. alle weiteren Informationen, die erforderlich sind, um überprüfen zu können, a)ob eine Pflegeeinrichtung die Voraussetzungen nach § 72 Absatz 3a oder Absatz 3b erfüllt undb)ob bei einer Pflegeeinrichtung die Entlohnung nach Absatz 2 Satz 1 nicht als unwirtschaftlich abgelehnt werden kann. ob eine Pflegeeinrichtung die Voraussetzungen nach § 72 Absatz 3a oder Absatz 3b erfüllt und ob bei einer Pflegeeinrichtung die Entlohnung nach Absatz 2 Satz 1 nicht als unwirtschaftlich abgelehnt werden kann.
+2. alle weiteren Informationen, die erforderlich sind, um überprüfen zu können,
+
+a) ob eine Pflegeeinrichtung die Voraussetzungen nach § 72 Absatz 3a oder Absatz 3b erfüllt und
+
+b) ob bei einer Pflegeeinrichtung die Entlohnung nach Absatz 2 Satz 1 nicht als unwirtschaftlich abgelehnt werden kann.
+
+Die Liste und die Informationen sind einmal monatlich zu aktualisieren. Zu jedem in der Liste genannten Tarifvertrag und zu jeder der in der Liste genannten kirchlichen Arbeitsrechtsregelungen sind, soweit diese Angaben dem jeweiligen Landesverband der Pflegekassen vorliegen, mindestens folgende Angaben zu veröffentlichen:
+
+1. Laufzeit des Tarifvertrags oder der kirchlichen Arbeitsrechtsregelungen oder Datum, zu dem frühestens eine Kündigung erfolgen kann,
+
+2. Angabe, ob eine Kündigung oder anderweitige Beendigung des Tarifvertrags oder der kirchlichen Arbeitsrechtsregelungen erfolgt ist,
+
+3. Angabe, zu welchem Zeitpunkt die Kündigung oder anderweitige Beendigung wirksam wird,
+
+4. Angabe, ob eine Änderung der Entlohnung nach § 72 Absatz 3b Satz 2 für Arbeitnehmerinnen und Arbeitnehmer, die Leistungen der Pflege oder Betreuung von Pflegebedürftigen erbringen, erfolgt ist und wenn ja, zu welchem Datum diese wirksam wird.
+
+Zu den erforderlichen Informationen nach Satz 1 Nummer 2 gehören insbesondere auch
+
+1. das regional übliche Entlohnungsniveau im Sinne von Absatz 2 Satz 2 Nummer 1,
+
+2. die regional üblichen Entlohnungsniveaus im Sinne von Absatz 2 Satz 2 Nummer 2 sowie
+
+3. die regional üblichen Niveaus der pflegetypischen Zuschläge im Sinne von Absatz 2 Satz 2 Nummer 3.
+
+Die Landesverbände der Pflegekassen stellen sicher, dass die nach § 72 Absatz 3e Satz 2 und 3 übermittelten Fassungen der Tarifverträge und der kirchlichen Arbeitsrechtsregelungen den Pflegeeinrichtungen auf Wunsch zur Verfügung gestellt werden, soweit nicht zwingende betriebliche Gründe dagegensprechen.
 
 (6) Der Spitzenverband Bund der Pflegekassen richtet bis zum 31. Dezember 2022 eine Geschäftsstelle ein. Jeder Landesverband der Pflegekassen kann die Geschäftsstelle beauftragen, ihn bei der Erfüllung der folgenden Aufgaben zu unterstützen oder die folgenden Aufgaben in seinem Auftrag für ihn durchzuführen:
 
@@ -2259,9 +2899,17 @@ Leistungserbringern
 
 2. Zurverfügungstellung der übermittelten Tarifverträge und kirchlichen Arbeitsrechtsregelungen nach Absatz 5 Satz 5,
 
-3. Ermittlung a)des regional üblichen Entlohnungsniveaus im Sinne von Absatz 2 Satz 2 Nummer 1,b)der regional üblichen Entlohnungsniveaus im Sinne von Absatz 2 Satz 2 Nummer 2 sowiec)der regional üblichen Niveaus der pflegetypischen Zuschläge im Sinne von Absatz 2 Satz 2 Nummer 3, des regional üblichen Entlohnungsniveaus im Sinne von Absatz 2 Satz 2 Nummer 1, der regional üblichen Entlohnungsniveaus im Sinne von Absatz 2 Satz 2 Nummer 2 sowie der regional üblichen Niveaus der pflegetypischen Zuschläge im Sinne von Absatz 2 Satz 2 Nummer 3,
+3. Ermittlung
+
+a) des regional üblichen Entlohnungsniveaus im Sinne von Absatz 2 Satz 2 Nummer 1,
+
+b) der regional üblichen Entlohnungsniveaus im Sinne von Absatz 2 Satz 2 Nummer 2 sowie
+
+c) der regional üblichen Niveaus der pflegetypischen Zuschläge im Sinne von Absatz 2 Satz 2 Nummer 3,
 
 4. Zusammenstellung der nach Absatz 5 zu veröffentlichenden Listen und Informationen sowie Veröffentlichung dieser Listen und Informationen.
+
+Darüber hinaus soll die Geschäftsstelle die Landesverbände der Pflegekassen zu den in Satz 2 genannten Aufgaben fachlich beraten. Soweit ein Landesverband der Pflegekassen die Geschäftsstelle mit der Unterstützung bei den oder der Durchführung von den in Satz 2 genannten Aufgaben beauftragt, stellt er der Geschäftsstelle die hierfür erforderlichen Informationen und Unterlagen zur Verfügung, soweit die Erhebung dieser Informationen und Unterlagen nicht bereits Teil der Beauftragung der Geschäftsstelle ist. Die Pflegekassen sowie die Landesverbände der Pflegekassen berichten auf begründete Anforderung des Bundesministeriums für Gesundheit zu den Wirkungen der Regelungen der Absätze 1 bis 3 sowie des § 72 Absatz 3a bis 3e. Soweit ein Landesverband der Pflegekassen die Geschäftsstelle im Sinne von Satz 2 beauftragt hat, obliegt die Berichterstattung der Geschäftsstelle. Für die Berichterstattung nach den Sätzen 5 und 6 haben die Landesverbände der Pflegekassen oder die Geschäftsstelle auf Anforderung des Bundesministeriums für Gesundheit die von den Pflegekassen und Landesverbänden der Pflegekassen erhobenen oder erhaltenen nicht personenbezogenen Daten aufzubereiten und auszuwerten. Für die Evaluation nach § 72 Absatz 3f gelten die Sätze 5 bis 7 entsprechend. Soweit es erforderlich ist, können auch Informationen angefordert werden, die Betriebs- oder Geschäftsgeheimnisse enthalten. Die Geschäftsstelle hat dem Bundesministerium für Gesundheit bis zum 28. Februar 2026 zu berichten, unter welchen technischen Voraussetzungen Pflegeeinrichtungen, die im Sinne von § 72 Absatz 3a an Tarifverträge oder an kirchliche Arbeitsrechtsregelungen gebunden sind, die verpflichtenden Meldungen nach § 72 Absatz 3e Satz 1 auch aus den ihnen verfügbaren Daten ihrer Lohnbuchhaltung elektronisch übermitteln könnten. Das Bundesministerium für Gesundheit bestimmt mit der Anforderung die Art, den Umfang und die Art der Aufbereitung und Auswertung der angeforderten Informationen.
 
 ### § 83 — Verordnung zur Regelung der Pflegevergütung
 
@@ -2277,10 +2925,11 @@ Leistungserbringern
 
 5. die nähere Abgrenzung der Leistungsaufwendungen nach Nummer 2 von den Investitionsaufwendungen und sonstigen Aufwendungen nach § 82 Abs. 2.
 
+§ 90 bleibt unberührt.
+
 (2) Nach Erlass der Rechtsverordnung sind Rahmenverträge und Schiedsstellenregelungen nach § 75 zu den von der Verordnung erfassten Regelungsbereichen nicht mehr zulässig.
 
-## Zweiter Abschnitt: Vergütung der stationären
-Pflegeleistungen
+## Zweiter Abschnitt: Vergütung der stationären Pflegeleistungen
 
 ### § 84 — Bemessungsgrundsätze
 
@@ -2318,6 +2967,8 @@ Pflegeleistungen
 
 3. die Arbeitsgemeinschaften der unter Nummer 1 und 2 genannten Träger,
 
+soweit auf den jeweiligen Kostenträger oder die Arbeitsgemeinschaft im Jahr vor Beginn der Pflegesatzverhandlungen jeweils mehr als fünf vom Hundert der Berechnungstage des Pflegeheimes entfallen. Die Pflegesatzvereinbarung ist für jedes zugelassene Pflegeheim gesondert abzuschließen; § 86 Abs. 2 bleibt unberührt. Die Vereinigungen der Pflegeheime im Land, die Landesverbände der Pflegekassen sowie der Verband der privaten Krankenversicherung e. V. im Land können sich am Pflegesatzverfahren beteiligen.
+
 (3) Die Pflegesatzvereinbarung ist im voraus, vor Beginn der jeweiligen Wirtschaftsperiode des Pflegeheimes, für einen zukünftigen Zeitraum (Pflegesatzzeitraum) zu treffen. Das Pflegeheim hat Art, Inhalt, Umfang und Kosten der Leistungen, für die es eine Vergütung beansprucht, durch Pflegedokumentationen und andere geeignete Nachweise rechtzeitig vor Beginn der Pflegesatzverhandlungen darzulegen; es hat außerdem die schriftliche Stellungnahme der nach heimrechtlichen Vorschriften vorgesehenen Interessenvertretung der Bewohnerinnen und Bewohner beizufügen. Soweit dies zur Beurteilung seiner Wirtschaftlichkeit und Leistungsfähigkeit im Einzelfall erforderlich ist, hat das Pflegeheim auf Verlangen einer Vertragspartei zusätzliche Unterlagen vorzulegen und Auskünfte zu erteilen. Hierzu gehören auch pflegesatzerhebliche Angaben zum Jahresabschluß entsprechend den Grundsätzen ordnungsgemäßer Pflegebuchführung, zur personellen und sachlichen Ausstattung des Pflegeheims einschließlich der Kosten sowie zur tatsächlichen Stellenbesetzung und Eingruppierung. Dabei sind insbesondere die in der Pflegesatzverhandlung geltend gemachten, voraussichtlichen Personalkosten einschließlich entsprechender Erhöhungen im Vergleich zum bisherigen Pflegesatzzeitraum vorzuweisen. Personenbezogene Daten sind zu anonymisieren.
 
 (4) Die Pflegesatzvereinbarung kommt durch Einigung zwischen dem Träger des Pflegeheimes und der Mehrheit der Kostenträger nach Absatz 2 Satz 1 zustande, die an der Pflegesatzverhandlung teilgenommen haben. Sie ist schriftlich abzuschließen. Soweit Vertragsparteien sich bei den Pflegesatzverhandlungen durch Dritte vertreten lassen, haben diese vor Verhandlungsbeginn den übrigen Vertragsparteien eine schriftliche Verhandlungs- und Abschlußvollmacht vorzulegen.
@@ -2335,6 +2986,8 @@ Pflegeleistungen
 2. in der Regel für jeden Pflegebedürftigen 5 Prozent der Personalaufwendungen für eine zusätzliche Vollzeitkraft finanziert wird und
 
 3. die Vertragsparteien Einvernehmen erzielt haben, dass der vereinbarte Vergütungszuschlag nicht berechnet werden darf, soweit die zusätzliche Betreuung und Aktivierung für Pflegebedürftige nicht erbracht wird.
+
+Pflegebedürftige und ihre Angehörigen sind von der stationären Pflegeeinrichtung im Rahmen der Verhandlung und des Abschlusses des stationären Pflegevertrages nachprüfbar und deutlich darauf hinzuweisen, dass ein zusätzliches Betreuungsangebot besteht. Im Übrigen gelten die Absätze 1 bis 7 entsprechend.
 
 ### § 86 — Pflegesatzkommission
 
@@ -2362,6 +3015,8 @@ Pflegeleistungen
 
 5. Handreichungen zum Umgang mit aktuellen Herausforderungen bei den Vereinbarungsverfahren.
 
+In den Empfehlungen ist zu berücksichtigen, dass vereinbarte Pauschalen in Einzel- und Gruppenverfahren für jede Pflegeeinrichtung in einem angemessenen Verhältnis zur tatsächlichen Höhe von Personal- und Sachaufwendungen sowie von weiteren relevanten Positionen stehen müssen. Die Vertragspartner nach § 75 Absatz 1 in den Ländern können von Satz 2 abweichende Vorgaben in ihren Rahmenverträgen vereinbaren; im Übrigen sind die Empfehlungen nach Satz 2 für die Parteien der Pflegesatz- und Vergütungsvereinbarungen unmittelbar verbindlich.
+
 (4) Kommen die Empfehlungen nach Absatz 3 innerhalb der in Absatz 3 Satz 1 genannten Frist ganz oder teilweise nicht zustande, bestellen die in § 75 Absatz 6 genannten Parteien gemeinsam eine unabhängige Schiedsperson. Kommt eine Einigung auf eine Schiedsperson bis zum Ablauf von 28 Kalendertagen ab der Feststellung der Nichteinigung nicht zustande, erfolgt eine Bestellung der Schiedsperson durch das Bundesministerium für Gesundheit im Einvernehmen mit dem Bundesministerium für Arbeit und Soziales. Die Schiedsperson setzt den betreffenden Empfehlungsinhalt einschließlich der Kostentragung des Verfahrens innerhalb von drei Monaten nach ihrer Bestellung fest.
 
 (5) Die Empfehlungen nach Absatz 3 können, bevor sie insgesamt geeint sind, auch in Teilen abgegeben werden; hinsichtlich der Anwendung gilt bis zur Gesamteinigung Absatz 3 Satz 4 entsprechend. Die Empfehlungen sind von den Beteiligten anlassbezogen und in regelmäßigen Abständen auf Aktualisierungs- und Ergänzungsbedarf zu überprüfen.
@@ -2380,6 +3035,8 @@ Die als Pflegesatzparteien betroffenen Leistungsträger (§ 85 Abs. 2) vereinbar
 
 (4) Pflegeeinrichtungen, die Leistungen im Sinne des § 43 erbringen, erhalten von der Pflegekasse zusätzlich den Betrag von 3 085 Euro, wenn der Pflegebedürftige nach der Durchführung aktivierender oder rehabilitativer Maßnahmen in einen niedrigeren Pflegegrad zurückgestuft wurde oder festgestellt wurde, dass er nicht mehr pflegebedürftig im Sinne der §§ 14 und 15 ist. Der Betrag wird entsprechend § 30 angepasst. Der von der Pflegekasse gezahlte Betrag ist von der Pflegeeinrichtung zurückzuzahlen, wenn der Pflegebedürftige innerhalb von sechs Monaten in einen höheren Pflegegrad oder wieder als pflegebedürftig im Sinne der §§ 14 und 15 eingestuft wird.
 
+> (+++ Hinweis: Leistungsbeträge gem. § 87a iVm § 30 SGB 11: ab dem 1.1.2025 vgl. Bek. v. 14.11.2024 BAnz AT 12.12.2024 B7 (siehe: SGB11§30Bek 2025) +++)
+
 ### § 87b — (weggefallen)
 
 ### § 88 — Zusatzleistungen
@@ -2389,6 +3046,8 @@ Die als Pflegesatzparteien betroffenen Leistungsträger (§ 85 Abs. 2) vereinbar
 1. besondere Komfortleistungen bei Unterkunft und Verpflegung sowie
 
 2. zusätzliche pflegerisch-betreuende Leistungen
+
+vereinbaren (Zusatzleistungen). Der Inhalt der notwendigen Leistungen und deren Abgrenzung von den Zusatzleistungen werden in den Rahmenverträgen nach § 75 festgelegt.
 
 (2) Die Gewährung und Berechnung von Zusatzleistungen ist nur zulässig, wenn:
 
@@ -2404,8 +3063,7 @@ Die als Pflegesatzparteien betroffenen Leistungsträger (§ 85 Abs. 2) vereinbar
 
 (2) Kommen die Empfehlungen nach Absatz 1 innerhalb der in Absatz 1 Satz 1 genannten Frist ganz oder teilweise nicht zustande, bestellen die in § 75 Absatz 6 genannten Parteien gemeinsam eine unabhängige Schiedsperson. Kommt eine Einigung auf eine Schiedsperson bis zum Ablauf von 28 Kalendertagen ab der Feststellung der Nichteinigung auf die Empfehlungen nicht zustande, erfolgt eine Bestellung der Schiedsperson durch das Bundesministerium für Gesundheit im Einvernehmen mit dem Bundesministerium für Arbeit und Soziales. Die Schiedsperson setzt den betreffenden Empfehlungsinhalt einschließlich der Kostentragung des Verfahrens innerhalb von zwei Monaten nach Bestellung fest.
 
-## Dritter Abschnitt: Vergütung der ambulanten
-Pflegeleistungen
+## Dritter Abschnitt: Vergütung der ambulanten Pflegeleistungen
 
 ### § 89 — Grundsätze für die Vergütungsregelung
 
@@ -2418,6 +3076,8 @@ Pflegeleistungen
 2. die Träger der Sozialhilfe, die für die durch den Pflegedienst versorgten Pflegebedürftigen zuständig sind, sowie
 
 3. die Arbeitsgemeinschaften der unter Nummer 1 und 2 genannten Träger,
+
+soweit auf den jeweiligen Kostenträger oder die Arbeitsgemeinschaft im Jahr vor Beginn der Vergütungsverhandlungen jeweils mehr als 5 vom Hundert der vom Pflegedienst betreuten Pflegebedürftigen entfallen. Die Vergütungsvereinbarung ist für jeden Pflegedienst gesondert abzuschließen und gilt für den nach § 72 Abs. 3 Satz 3 vereinbarten Einzugsbereich, soweit nicht ausdrücklich etwas Abweichendes vereinbart wird.
 
 (3) Die Vergütungen können, je nach Art und Umfang der Pflegeleistung, nach dem dafür erforderlichen Zeitaufwand oder unabhängig vom Zeitaufwand nach dem Leistungsinhalt des jeweiligen Pflegeeinsatzes, nach Komplexleistungen oder in Ausnahmefällen auch nach Einzelleistungen bemessen werden; sonstige Leistungen wie hauswirtschaftliche Versorgung, Behördengänge oder Fahrkosten können auch mit Pauschalen vergütet werden. Die Vergütungen haben zu berücksichtigen, dass Leistungen von mehreren Pflegebedürftigen gemeinsam abgerufen und in Anspruch genommen werden können; die sich aus einer gemeinsamen Leistungsinanspruchnahme ergebenden Zeit- und Kostenersparnisse kommen den Pflegebedürftigen zugute. Bei der Vereinbarung der Vergütung sind die Grundsätze für die Vergütung von längeren Wegezeiten, insbesondere in ländlichen Räumen, die in den Rahmenempfehlungen nach § 132a Absatz 1 Satz 4 Nummer 5 des Fünften Buches vorzusehen sind, zu berücksichtigen; die in den Rahmenempfehlungen geregelten Verfahren zum Vorweis der voraussichtlichen Personalkosten im Sinne von § 85 Absatz 3 Satz 5 können berücksichtigt werden. § 84 Absatz 4 Satz 2 und Absatz 7, § 85 Absatz 3 bis 7, die §§ 86 und 86a gelten entsprechend.
 
@@ -2451,6 +3111,8 @@ Pflegeleistungen
 
 3. die Pflegekassen bei der Erstellung der Leistungs- und Preisvergleichslisten (§ 7 Abs. 3)
 
+zu unterstützen. Die Pflegeheime sind länderbezogen, Einrichtung für Einrichtung, insbesondere hinsichtlich ihrer Leistungs- und Belegungsstrukturen, ihrer Pflegesätze und Entgelte sowie ihrer gesondert berechenbaren Investitionskosten miteinander zu vergleichen.
+
 (2) In der Verordnung nach Absatz 1 sind insbesondere zu regeln:
 
 1. die Organisation und Durchführung des Pflegeheimvergleichs durch eine oder mehrere von dem Spitzenverband Bund der Pflegekassen oder den Landesverbänden der Pflegekassen gemeinsam beauftragte Stellen,
@@ -2465,6 +3127,8 @@ Pflegeleistungen
 
 2. die Leistungen, Pflegesätze und sonstigen Entgelte der Pflegeheime
 
+und auf die Daten aus den Vereinbarungen über Zusatzleistungen zurückzugreifen. Soweit dies für die Zwecke des Pflegeheimvergleichs erforderlich ist, haben die Pflegeheime der mit der Durchführung des Pflegeheimvergleichs beauftragten Stelle auf Verlangen zusätzliche Unterlagen vorzulegen und Auskünfte zu erteilen, insbesondere auch über die von ihnen gesondert berechneten Investitionskosten (§ 82 Abs. 3 und 4).
+
 (4) Durch die Verordnung nach Absatz 1 ist sicherzustellen, dass die Vergleichsdaten
 
 1. den zuständigen Landesbehörden,
@@ -2478,6 +3142,8 @@ Pflegeleistungen
 5. dem Verband der privaten Krankenversicherung e. V. im Land sowie
 
 6. den nach Landesrecht zuständigen Trägern der Sozialhilfe
+
+zugänglich gemacht werden. Die Beteiligten nach Satz 1 sind befugt, die Vergleichsdaten ihren Verbänden oder Vereinigungen auf Bundesebene zu übermitteln; die Landesverbände der Pflegekassen sind verpflichtet, die für Prüfzwecke erforderlichen Vergleichsdaten den von ihnen zur Durchführung von Wirtschaftlichkeits- und Qualitätsprüfungen bestellten Sachverständigen zugänglich zu machen.
 
 (5) Vor Erlass der Rechtsverordnung nach Absatz 1 sind der Spitzenverband Bund der Pflegekassen, der Verband der privaten Krankenversicherung e. V., die Bundesarbeitsgemeinschaft der überörtlichen Träger der Sozialhilfe, die Bundesvereinigung der kommunalen Spitzenverbände und die Vereinigungen der Träger der Pflegeheime auf Bundesebene anzuhören. Im Rahmen der Anhörung können diese auch Vorschläge für eine Rechtsverordnung nach Absatz 1 oder für einzelne Regelungen einer solchen Rechtsverordnung vorlegen.
 
@@ -2513,11 +3179,15 @@ Pflegeleistungen
 
 6. die Vergütung und Abrechnung der Leistungen nach den Nummern 1 bis 3 unter Einbezug der bestehenden Leistungs- und Vergütungsvereinbarungen; hinsichtlich der in den Nummern 1 und 3 genannten Basispakete ist § 87a Absatz 1 entsprechend anzuwenden.
 
+Bei der Vereinbarung einer Versorgung mit Leistungen der häuslichen Krankenpflege nach Satz 2 Nummer 3, die über das Basispaket hinausgehen, sind die Rahmenempfehlungen nach § 132a Absatz 1 des Fünften Buches zugrunde zu legen; § 132a Absatz 4 Satz 1 bis 10 und 16 bis 18 des Fünften Buches gilt entsprechend.
+
 (2) Voraussetzung für den Vertragsabschluss nach Absatz 1 ist, dass
 
 1. mehr als zwei pflegebedürftige Personen zur gemeinschaftlich organisierten pflegerischen Versorgung zusammenleben und die räumliche Gestaltung einer selbstbestimmten Versorgung entspricht und
 
 2. eine qualitätsgesicherte pflegerische Versorgung für die Pflegebedürftigen auf Grundlage eines entsprechenden Versorgungskonzeptes sowie ein aufgaben- und kompetenzorientierter Personaleinsatz sichergestellt ist.
+
+Mit Vertragsabschluss obliegt der ambulanten Pflegeeinrichtung nach Absatz 1 Satz 1 die Verantwortung für die Qualität der Leistungen nach Absatz 1 Satz 2 in der gemeinschaftlichen Wohnform, die von ihr selbst oder im Rahmen einer Kooperation von einem Pflegedienst im Sinne des § 71 Absatz 1 oder von einem Betreuungsdienst im Sinne des § 71 Absatz 1a erbracht werden. Betreuungsdienste im Sinne des § 71 Absatz 1a können keine Verträge nach Absatz 1 Satz 1 schließen. Träger von stationären Pflegeeinrichtungen, die gleichzeitig Träger einer selbständig wirtschaftenden ambulanten Pflegeeinrichtung sind, können einen Vertrag nach Absatz 1 für diese ambulante Pflegeeinrichtung schließen. Hierfür ist der Weg über einen Gesamtversorgungsvertrag nach § 72 Absatz 2 Satz 1 eröffnet.
 
 (3) Im Fall der Nichteinigung wird der Vertragsinhalt auf Antrag einer Vertragspartei durch die Schiedsstelle nach § 76 festgelegt. Der Schiedsstelle gehören in diesem Fall auch Vertreter der Landesverbände der Krankenkassen und der Ersatzkassen an, die auf die Zahl der Vertreter der Pflegekassen angerechnet werden.
 
@@ -2528,6 +3198,8 @@ Pflegeleistungen
 1. über die erforderliche Anwesenheit und Erreichbarkeit von Personal in den gemeinschaftlichen Wohnformen und
 
 2. darüber, welche Leistungen der häuslichen Krankenpflege gemäß § 37 des Fünften Buches von dem in Absatz 1 Satz 2 Nummer 1 genannten Basispaket umfasst sein können.
+
+Die die Empfehlungen beschließenden Parteien arbeiten mit den maßgeblichen Organisationen der Pflegeberufe auf Bundesebene eng zusammen; die auf Bundesebene maßgeblichen Organisationen für die Wahrnehmung der Interessen und der Selbsthilfe pflegebedürftiger und behinderter Menschen wirken nach Maßgabe von § 118 mit. Werden die Empfehlungen innerhalb der genannten Frist ganz oder teilweise nicht beschlossen, bestellen die Parteien gemeinsam eine unabhängige Schiedsperson. Kommt eine Einigung auf eine Schiedsperson bis zum Ablauf von 28 Kalendertagen ab der Feststellung der Nichteinigung auf die Empfehlungen nicht zustande, erfolgt eine Bestellung der Schiedsperson durch das Bundesministerium für Gesundheit im Einvernehmen mit dem Bundesministerium für Arbeit und Soziales. Die Schiedsperson setzt den betreffenden Empfehlungsinhalt einschließlich der Kostentragung des Verfahrens innerhalb von zwei Monaten nach ihrer Bestellung fest.
 
 (6) Der Spitzenverband Bund der Pflegekassen legt dem Bundesministerium für Gesundheit und dem Bundesministerium für Arbeit und Soziales zum 1. Januar 2030 einen unter wissenschaftlicher Begleitung zu erstellenden Bericht über den Stand der abgeschlossenen Verträge zur pflegerischen Versorgung in gemeinschaftlichen Wohnformen nach Absatz 1 vor. Der Schwerpunkt des Berichts liegt insbesondere auf der Zahl, dem Standort, der Trägerschaft, der Personalstruktur und -ausstattung, der Vergütung, den Leistungsausgaben und der Eigenbeteiligung der Pflegebedürftigen sowie auf der Qualität der Versorgung im Vergleich zur Versorgung in sonstiger ambulanter und in vollstationärer Pflege. Bei der Evaluation ist auch die Einbeziehung Angehöriger, sonstiger Pflegepersonen und ehrenamtlich Tätiger in die Versorgung zu berücksichtigen.
 
@@ -2569,6 +3241,8 @@ Für den Schutz personenbezogener Daten bei der Verarbeitung in der Pflegeversic
 
 12. Auswertungen nach § 25b des Fünften Buches
 
+erforderlich ist.
+
 (2) Die nach Absatz 1 erhobenen und gespeicherten personenbezogenen Daten dürfen für andere Zwecke nur verarbeitet werden, soweit dies durch Rechtsvorschriften des Sozialgesetzbuches angeordnet oder erlaubt ist. Auf Ersuchen des Betreuungsgerichts hat die Pflegekasse diesem zu dem in § 282 Abs. 1 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit genannten Zweck das nach den §§ 18 bis 18c zur Feststellung der Pflegebedürftigkeit erstellte Gutachten einschließlich der Befunde des Medizinischen Dienstes zu übermitteln.
 
 (3) Versicherungs- und Leistungsdaten der für Aufgaben der Pflegekasse eingesetzten Beschäftigten einschließlich der Daten ihrer mitversicherten Angehörigen dürfen Personen, die kasseninterne Personalentscheidungen treffen oder daran mitwirken können, weder zugänglich sein noch diesen Personen von Zugriffsberechtigten offenbart werden.
@@ -2586,6 +3260,8 @@ Für den Schutz personenbezogener Daten bei der Verarbeitung in der Pflegeversic
 3. die Wahrnehmung der ihnen nach §§ 52 und 53 zugewiesenen Aufgaben,
 
 4. die Unterstützung der Versicherten bei der Verfolgung von Schadensersatzansprüchen (§ 115 Abs. 3 Satz 7)
+
+erforderlich sind.
 
 (2) § 94 Abs. 2 und 3 gilt entsprechend.
 
@@ -2617,7 +3293,7 @@ Für den Schutz personenbezogener Daten bei der Verarbeitung in der Pflegeversic
 
 Die nach heimrechtlichen Vorschriften zuständigen Aufsichtsbehörden und die zuständigen Träger der Sozialhilfe sind berechtigt, die für Zwecke der Pflegeversicherung nach den §§ 112, 113, 114, 114a, 115 und 117 erhobenen personenbezogenen Daten zu verarbeiten, soweit dies zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist; § 107 findet entsprechende Anwendung.
 
-### § 97c — Qualitätssicherung durch den Prüfdienst des Verbandes der privaten Krankenversicherung e. V.
+### § 97c — Qualitätssicherung durch den Prüfdienst des Verbandes der privaten Krankenversicherung e. V.
 
 Bei Wahrnehmung der Aufgaben auf dem Gebiet der Qualitätssicherung und Qualitätsprüfung im Sinne dieses Buches durch den Prüfdienst des Verbandes der privaten Krankenversicherung e. V. gilt der Prüfdienst als Stelle im Sinne des § 35 Absatz 1 Satz 1 des Ersten Buches. Die §§ 97 und 97a gelten entsprechend.
 
@@ -2635,12 +3311,11 @@ Bei Wahrnehmung der Aufgaben auf dem Gebiet der Qualitätssicherung und Qualitä
 
 (2) Personenbezogene Daten sind zu anonymisieren.
 
-## Zweiter Titel: Informationsgrundlagen der
-Pflegekassen
+## Zweiter Titel: Informationsgrundlagen der Pflegekassen
 
 ### § 99 — Versichertenverzeichnis
 
-Die Pflegekasse hat ein Versichertenverzeichnis zu führen. Sie hat in das Versichertenverzeichnis alle Angaben einzutragen, die zur Feststellung der Versicherungspflicht oder -berechtigung und des Anspruchs auf Familienversicherung, zur Bemessung und Einziehung der Beiträge sowie zur Feststellung des Leistungsanspruchs erforderlich sind.
+Die Pflegekasse hat ein Versichertenverzeichnis zu führen. Sie hat in das Versichertenverzeichnis alle Angaben einzutragen, die zur Feststellung der Versicherungspflicht oder -berechtigung und des Anspruchs auf Familienversicherung, zur Bemessung und Einziehung der Beiträge sowie zur Feststellung des Leistungsanspruchs erforderlich sind. Darüber hinaus enthält das Versichertenverzeichnis die Identifikationsnummer nach dem Identifikationsnummerngesetz.
 
 ### § 100 — Nachweispflicht bei Familienversicherung
 
@@ -2698,6 +3373,8 @@ Die Pflegekasse hat Angaben über Leistungen, die zur Prüfung der Voraussetzung
 
 3. im Falle der Abrechnung pflegerischer Leistungen (§ 105)
 
+die für die Erfüllung der Aufgaben der Pflegekassen und ihrer Verbände erforderlichen Angaben zu speichern und den Pflegekassen sowie den Verbänden oder den mit der Datenverarbeitung beauftragten Stellen zu übermitteln.
+
 (2) Soweit dies für die in Absatz 1 Nr. 2 und 2a genannten Zwecke erforderlich ist, sind die Leistungserbringer berechtigt, die personenbezogenen Daten auch an die Medizinischen Dienste und die in den §§ 112, 113, 114, 114a, 115 und 117 genannten Stellen zu übermitteln.
 
 (3) Trägervereinigungen dürfen die ihnen nach Absatz 2 oder § 115 Absatz 1 Satz 2 übermittelten personenbezogenen Daten verarbeiten, soweit dies für ihre Beteiligung an Qualitätsprüfungen oder Maßnahmen der Qualitätssicherung nach diesem Buch erforderlich ist.
@@ -2712,6 +3389,8 @@ Die Pflegekasse hat Angaben über Leistungen, die zur Prüfung der Voraussetzung
 
 3. bei der Abrechnung über die Abgabe von Hilfsmitteln die Bezeichnungen des Hilfsmittelverzeichnisses nach § 78 zu verwenden.
 
+Vom 1. Januar 1996 an sind maschinenlesbare Abrechnungsunterlagen zu verwenden.
+
 (2) Das Nähere über Form und Inhalt der Abrechnungsunterlagen sowie Einzelheiten des Datenträgeraustausches werden vom Spitzenverband Bund der Pflegekassen im Einvernehmen mit den Verbänden der Leistungserbringer festgelegt. Der Spitzenverband Bund der Pflegekassen und die Verbände der Leistungserbringer legen bis zum 1. Januar 2018 die Einzelheiten für eine elektronische Datenübertragung aller Angaben und Nachweise fest, die für die Abrechnung pflegerischer Leistungen in der Form elektronischer Dokumente erforderlich sind. Kommt eine Festlegung nach Satz 1 oder Satz 2 ganz oder teilweise nicht zustande, wird ihr Inhalt für Abrechnungen von Leistungen der häuslichen Pflegehilfe im Sinne des § 36 sowie von häuslicher Krankenpflege nach § 37 des Fünften Buches durch die Schiedsstelle nach § 132a Absatz 3 Satz 1 des Fünften Buches auf Antrag des Spitzenverbandes Bund der Pflegekassen oder der Verbände der Leistungserbringer bestimmt. Die Schiedsstelle kann auch vom Bundesministerium für Gesundheit angerufen werden. Sie bestimmt den Inhalt der Festlegung innerhalb von drei Monaten ab der Anrufung. Die Regelungen der Rahmenempfehlung nach § 132a Absatz 1 Satz 4 Nummer 6 des Fünften Buches sind bei der Bestimmung durch die Schiedsstelle zu berücksichtigen. Für die elektronische Datenübertragung elektronischer Dokumente ist neben der qualifizierten elektronischen Signatur auch ein anderes sicheres Verfahren vorzusehen, das den Absender der Daten authentifiziert und die Integrität des elektronisch übermittelten Datensatzes gewährleistet. Zur Authentifizierung des Absenders der Daten können auch der elektronische Heilberufs- oder Berufsausweis nach § 339 Absatz 3 Satz 1 des Fünften Buches, die elektronische Gesundheitskarte nach § 291 des Fünften Buches sowie der elektronische Identitätsnachweis des Personalausweises genutzt werden; die zur Authentifizierung des Absenders der Daten erforderlichen Daten dürfen zusammen mit den übrigen übermittelten Daten gespeichert und verwendet werden. § 302 Absatz 2 Satz 2 und 3 des Fünften Buches gilt entsprechend.
 
 (3) Im Rahmen der Abrechnung pflegerischer Leistungen nach § 105 sind vorbehaltlich des Satzes 2 von den Pflegekassen und den Leistungserbringern ab dem 1. März 2021 ausschließlich elektronische Verfahren zur Übermittlung von Abrechnungsunterlagen einschließlich des Leistungsnachweises zu nutzen, wenn der Leistungserbringer
@@ -2722,6 +3401,8 @@ Die Pflegekasse hat Angaben über Leistungen, die zur Prüfung der Voraussetzung
 
 3. der Pflegekasse die für die elektronische Übermittlung von Abrechnungsunterlagen erforderlichen Angaben übermittelt hat.
 
+Die Verpflichtung nach Satz 1 besteht nach Ablauf von drei Monaten, nachdem der Leistungserbringer die für die elektronische Übermittlung von Abrechnungsunterlagen erforderlichen Angaben an die Pflegekasse übermittelt hat.
+
 ### § 106 — Abweichende Vereinbarungen
 
 Die Landesverbände der Pflegekassen (§ 52) können mit den Leistungserbringern oder ihren Verbänden vereinbaren, daß
@@ -2729,6 +3410,8 @@ Die Landesverbände der Pflegekassen (§ 52) können mit den Leistungserbringern
 1. der Umfang der zu übermittelnden Abrechnungsbelege eingeschränkt,
 
 2. bei der Abrechnung von Leistungen von einzelnen Angaben ganz oder teilweise abgesehen
+
+wird, wenn dadurch eine ordnungsgemäße Abrechnung und die Erfüllung der gesetzlichen Aufgaben der Pflegekassen nicht gefährdet werden.
 
 ### § 106a — Mitteilungspflichten
 
@@ -2741,6 +3424,8 @@ Zugelassene Pflegedienste, anerkannte Beratungsstellen, beauftragte Pflegefachpe
 1. der erforderlichen Ausstattungskosten aufgrund von Anforderungen an die Ausstattung nach dem Fünften Buch, die in der Festlegungs-, Erprobungs- und Einführungsphase der Telematikinfrastruktur entstehen, und
 
 2. der erforderlichen Betriebskosten, die im laufenden Betrieb der Telematikinfrastruktur entstehen,
+
+erhalten nach § 72 zugelassene ambulante und stationäre Pflegeeinrichtungen in entsprechender Anwendung der Finanzierungsregelungen für die an der vertragsärztlichen Versorgung teilnehmenden Leistungserbringer die sich aus § 378 Absatz 2 des Fünften Buches ergebenden Erstattungen nach Maßgabe des Absatzes 2 in Form einer monatlichen Pauschale (TI-Pauschale) aus dem Ausgleichsfonds der Pflegeversicherung.
 
 (2) Näheres zum Ausgleich nach Absatz 1, dem Zahlungs- und Abrechnungsverfahren sowie der Beteiligung der privaten Versicherungsunternehmen, die die private Pflege-Pflichtversicherung durchführen, an den Kosten, legen der Spitzenverband Bund der Pflegekassen, der Verband der Privaten Krankenversicherung e. V. und die Vereinigungen der Träger der Pflegeeinrichtungen auf Bundesebene in einer Finanzierungsvereinbarung im Benehmen mit dem Bundesministerium für Gesundheit fest. Grundlage dieser Finanzierungsvereinbarung sind die nach § 378 Absatz 2 des Fünften Buches vereinbarten Bundesmantelverträge. Ein abweichender Erstattungsbedarf der Pflegeeinrichtungen gegenüber den an der vertragsärztlichen Versorgung teilnehmenden Leistungserbringern aufgrund ihrer Besonderheiten, insbesondere bezogen auf Größe und Beschäftigtenanzahl, ist dabei zu berücksichtigen. Zudem sind Übergangsregelungen festzulegen, um die Erstattungsmodalitäten beim Übergang von den bisher geltenden auf die neuen Erstattungsregelungen zu bestimmen. Die Finanzierungsvereinbarung nach Satz 1 ist bis zum 29. Februar 2024 zu schließen. Kommt eine Vereinbarung nach Satz 1 nicht oder nicht vollständig bis zum 29. Februar 2024 zustande, legt das Bundesministerium für Gesundheit den Vereinbarungsinhalt innerhalb von zwei Monaten nach Ablauf der in Satz 1 genannten Frist fest. Klagen gegen die Festlegung des Vereinbarungsinhalts nach Satz 6 haben keine aufschiebende Wirkung.
 
@@ -2764,6 +3449,8 @@ Bei der Erfüllung der ihnen nach diesem Buch zugewiesenen Aufgaben haben die Me
 
 2. sonstige Daten aus der Abrechnung pflegerischer Leistungen (§ 105), aus Wirtschaftlichkeitsprüfungen (§ 79), aus Prüfungen zur Qualitätssicherung (§§ 112, 113, 114, 114a, 115 und 117) und aus dem Abschluss oder der Durchführung von Verträgen (§§ 72 bis 74, 85, 86 oder 89) spätestens nach zwei Jahren
 
+zu löschen sind. Die Fristen beginnen mit dem Ende des Geschäftsjahres, in dem die Leistungen gewährt oder abgerechnet wurden. Die Pflegekassen können für Zwecke der Pflegeversicherung Leistungsdaten länger aufbewahren, wenn sichergestellt ist, daß ein Bezug zu natürlichen Personen nicht mehr herstellbar ist.
+
 (2) Im Falle des Wechsels der Pflegekasse ist die bisher zuständige Pflegekasse verpflichtet, auf Verlangen die für die Fortführung der Versicherung erforderlichen Angaben nach den §§ 99 und 102 der neuen Pflegekasse mitzuteilen.
 
 ### § 108 — Auskünfte an Versicherte
@@ -2775,6 +3462,8 @@ Bei der Erfüllung der ihnen nach diesem Buch zugewiesenen Aufgaben haben die Me
 2. Auskünfte darüber geben, welche Leistungsbestandteile im Einzelnen durch Leistungserbringende in Bezug auf die Versicherten zur Abrechnung bei der Pflegekasse eingereicht worden sind; die Informationen sind in für die Versicherten verständlicher Form aufzubereiten;
 
 3. eine Durchschrift der von Leistungserbringenden bei der Pflegekasse eingereichten Abrechnungsunterlagen übermitteln; sind die Abrechnungen in einer Form bei der Pflegekasse eingereicht worden, von der eine Durchschrift nicht gefertigt werden kann, sind die Abrechnungsinhalte in einer Form aufzubereiten und an die Versicherten zu übermitteln, die inhaltlich einer Durchschrift von Abrechnungsunterlagen entspricht; erforderlichenfalls sind dazu Erläuterungen zur Verfügung zu stellen, die die Abrechnungsinhalte für die Versicherten nachvollziehbar und verständlich machen.
+
+Die Übermittlung aller nach diesem Absatz bereitgestellten Informationen hat in einer für die Versicherten wahrnehmbaren Form zu erfolgen; die geltenden Anforderungen an den Datenschutz sind dabei zu beachten und die erforderliche Datensicherheit ist zu gewährleisten. Eine Mitteilung an die Leistungserbringer über die Unterrichtung des Versicherten nach diesem Absatz ist nicht zulässig. Die Pflegekassen können in ihren Satzungen das Nähere über das Verfahren der Unterrichtung regeln.
 
 (2) Die Berechtigung der Versicherten, auf die in der elektronischen Patientenakte gespeicherten Angaben über ihre pflegerische Versorgung zuzugreifen, folgt aus § 336 Absatz 2 des Fünften Buches. § 336 Absatz 2 Nummer 1 des Fünften Buches ist entsprechend auf die Pflegekassen anzuwenden.
 
@@ -2798,6 +3487,8 @@ Bei der Erfüllung der ihnen nach diesem Buch zugewiesenen Aufgaben haben die Me
 
 7. Kosten der Pflegeeinrichtungen nach Kostenarten sowie Erlöse nach Art, Höhe und Kostenträgern.
 
+Auskunftspflichtig sind die Träger der Pflegeeinrichtungen, die Träger der Pflegeversicherung sowie die privaten Versicherungsunternehmen gegenüber den statistischen Ämtern der Länder; die Rechtsverordnung kann Ausnahmen von der Auskunftspflicht vorsehen.
+
 (2) Die Bundesregierung wird ermächtigt, für Zwecke dieses Buches durch Rechtsverordnung mit Zustimmung des Bundesrates jährliche Erhebungen über die Situation Pflegebedürftiger und ehrenamtlich Pflegender als Bundesstatistik anzuordnen. Die Bundesstatistik kann folgende Sachverhalte umfassen:
 
 1. Ursachen von Pflegebedürftigkeit,
@@ -2813,6 +3504,8 @@ Bei der Erfüllung der ihnen nach diesem Buch zugewiesenen Aufgaben haben die Me
 6. Bedarf an Pflegehilfsmitteln und technischen Hilfen,
 
 7. Maßnahmen zur Verbesserung des Wohnumfeldes.
+
+Auskunftspflichtig ist der Medizinische Dienst gegenüber den statistischen Ämtern der Länder; Absatz 1 Satz 3 zweiter Halbsatz gilt entsprechend.
 
 (3) Die nach Absatz 1 Satz 3 und Absatz 2 Satz 3 Auskunftspflichtigen teilen die von der jeweiligen Statistik umfaßten Sachverhalte gleichzeitig den für die Planung und Investitionsfinanzierung der Pflegeeinrichtungen zuständigen Landesbehörden mit. Die Befugnis der Länder, zusätzliche, von den Absätzen 1 und 2 nicht erfaßte Erhebungen über Sachverhalte des Pflegewesens als Landesstatistik anzuordnen, bleibt unberührt. Die Verordnung nach Absatz 1 Satz 1 hat sicherzustellen, dass die Pflegeeinrichtungen diesen Auskunftsverpflichtungen gemeinsam mit der Auskunftsverpflichtung nach Absatz 1 durch eine einheitliche Auskunftserteilung nachkommen können.
 
@@ -2844,7 +3537,23 @@ Bei der Erfüllung der ihnen nach diesem Buch zugewiesenen Aufgaben haben die Me
 
 1. mit allen in § 22 und § 23 Abs. 1, 3 und 4 genannten versicherungspflichtigen Personen auf Antrag einen Versicherungsvertrag abzuschließen, der einen Versicherungsschutz in dem in § 23 Abs. 1 und 3 festgelegten Umfang vorsieht (Kontrahierungszwang); dies gilt auch für das nach § 23 Abs. 2 gewählte Versicherungsunternehmen,
 
-2. in den Verträgen, die Versicherungspflichtige in dem nach § 23 Abs. 1 und 3 vorgeschriebenen Umfang abschließen,a)keinen Ausschluß von Vorerkrankungen der Versicherten,b)keinen Ausschluß bereits pflegebedürftiger Personen,c)keine längeren Wartezeiten als in der sozialen Pflegeversicherung (§ 33 Abs. 2),d)keine Staffelung der Prämien nach Geschlecht und Gesundheitszustand der Versicherten,e)keine Prämienhöhe, die den Höchstbeitrag der sozialen Pflegeversicherung übersteigt, bei Personen, die nach § 23 Abs. 3 einen Teilkostentarif abgeschlossen haben, keine Prämienhöhe, die 50 vom Hundert des Höchstbeitrages der sozialen Pflegeversicherung übersteigt,f)die beitragsfreie Mitversicherung der Kinder des Versicherungsnehmers unter denselben Voraussetzungen, wie in § 25 festgelegt,g)für Ehegatten oder Lebenspartner ab dem Zeitpunkt des Nachweises der zur Inanspruchnahme der Beitragsermäßigung berechtigenden Umstände keine Prämie in Höhe von mehr als 150 vom Hundert des Höchstbeitrages der sozialen Pflegeversicherung, wenn ein Ehegatte oder ein Lebenspartner kein Gesamteinkommen hat, das die in § 25 Abs. 1 Satz 1 Nr. 5 genannten Einkommensgrenzen überschreitet, keinen Ausschluß von Vorerkrankungen der Versicherten, keinen Ausschluß bereits pflegebedürftiger Personen, keine längeren Wartezeiten als in der sozialen Pflegeversicherung (§ 33 Abs. 2), keine Staffelung der Prämien nach Geschlecht und Gesundheitszustand der Versicherten, keine Prämienhöhe, die den Höchstbeitrag der sozialen Pflegeversicherung übersteigt, bei Personen, die nach § 23 Abs. 3 einen Teilkostentarif abgeschlossen haben, keine Prämienhöhe, die 50 vom Hundert des Höchstbeitrages der sozialen Pflegeversicherung übersteigt, die beitragsfreie Mitversicherung der Kinder des Versicherungsnehmers unter denselben Voraussetzungen, wie in § 25 festgelegt, für Ehegatten oder Lebenspartner ab dem Zeitpunkt des Nachweises der zur Inanspruchnahme der Beitragsermäßigung berechtigenden Umstände keine Prämie in Höhe von mehr als 150 vom Hundert des Höchstbeitrages der sozialen Pflegeversicherung, wenn ein Ehegatte oder ein Lebenspartner kein Gesamteinkommen hat, das die in § 25 Abs. 1 Satz 1 Nr. 5 genannten Einkommensgrenzen überschreitet,
+2. in den Verträgen, die Versicherungspflichtige in dem nach § 23 Abs. 1 und 3 vorgeschriebenen Umfang abschließen,
+
+a) keinen Ausschluß von Vorerkrankungen der Versicherten,
+
+b) keinen Ausschluß bereits pflegebedürftiger Personen,
+
+c) keine längeren Wartezeiten als in der sozialen Pflegeversicherung (§ 33 Abs. 2),
+
+d) keine Staffelung der Prämien nach Geschlecht und Gesundheitszustand der Versicherten,
+
+e) keine Prämienhöhe, die den Höchstbeitrag der sozialen Pflegeversicherung übersteigt, bei Personen, die nach § 23 Abs. 3 einen Teilkostentarif abgeschlossen haben, keine Prämienhöhe, die 50 vom Hundert des Höchstbeitrages der sozialen Pflegeversicherung übersteigt,
+
+f) die beitragsfreie Mitversicherung der Kinder des Versicherungsnehmers unter denselben Voraussetzungen, wie in § 25 festgelegt,
+
+g) für Ehegatten oder Lebenspartner ab dem Zeitpunkt des Nachweises der zur Inanspruchnahme der Beitragsermäßigung berechtigenden Umstände keine Prämie in Höhe von mehr als 150 vom Hundert des Höchstbeitrages der sozialen Pflegeversicherung, wenn ein Ehegatte oder ein Lebenspartner kein Gesamteinkommen hat, das die in § 25 Abs. 1 Satz 1 Nr. 5 genannten Einkommensgrenzen überschreitet,
+
+vorzusehen.
 
 (2) Die in Absatz 1 genannten Bedingungen gelten für Versicherungsverträge, die mit Personen abgeschlossen werden, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes Mitglied bei einem privaten Krankenversicherungsunternehmen mit Anspruch auf allgemeine Krankenhausleistungen sind oder sich nach Artikel 41 des Pflege-Versicherungsgesetzes innerhalb von sechs Monaten nach Inkrafttreten dieses Gesetzes von der Versicherungspflicht in der sozialen Pflegeversicherung befreien lassen. Die in Absatz 1 Nr. 1 und 2 Buchstabe a bis f genannten Bedingungen gelten auch für Verträge mit Personen, die im Basistarif nach § 152 des Versicherungsaufsichtsgesetzes versichert sind. Für Personen, die im Basistarif nach § 152 des Versicherungsaufsichtsgesetzes versichert sind und deren Beitrag zur Krankenversicherung sich nach § 152 Absatz 4 des Versicherungsaufsichtsgesetzes vermindert, und für Personen, die Mitglied in einer in § 176 Absatz 1 des Fünften Buches genannten Solidargemeinschaft sind und deren Beitrag zur Solidargemeinschaft sich nach § 176 Absatz 5 des Fünften Buches vermindert, darf der Beitrag 50 vom Hundert des sich nach Absatz 1 Nr. 2 Buchstabe e ergebenden Beitrags nicht übersteigen; die Beitragsbegrenzung für Ehegatten oder Lebenspartner nach Absatz 1 Nr. 2 Buchstabe g gilt für diese Versicherten nicht. Würde allein durch die Zahlung des Beitrags zur Pflegeversicherung nach Satz 2 Hilfebedürftigkeit im Sinne des Zweiten oder Zwölften Buches entstehen, gilt Satz 3 entsprechend; die Hilfebedürftigkeit ist vom zuständigen Träger nach dem Zweiten oder Zwölften Buch auf Antrag des Versicherten zu prüfen und zu bescheinigen.
 
@@ -2876,6 +3585,8 @@ Bei der Erfüllung der ihnen nach diesem Buch zugewiesenen Aufgaben haben die Me
 
 2. nicht durch Minderausgaben im Bereich der privaten Pflege-Pflichtversicherung in dem Zeitraum, für den der Erstattungsbetrag nach § 150 Absatz 2 an die zugelassenen Pflegeeinrichtungen gezahlt wurde, kompensiert werden können.
 
+Für die Ermittlung der Minderausgaben nach Satz 1 Nummer 2 ist ein Vergleich mit den Ausgaben im Bereich der privaten Pflege-Pflichtversicherung im entsprechenden Zeitraum des Jahres 2019 zugrunde zu legen. Alterungsrückstellungen sind für den Zuschlag nicht zu bilden.
+
 (3) Die Mehrausgaben im Sinne des Absatzes 2 sind auf die Tarifstufen gemäß der Zahl der Leistungsempfänger der jeweiligen Tarifstufe zu verteilen und mit dem Zuschlag nach Absatz 1 gleichmäßig durch alle Versicherten der jeweiligen Tarifstufe der privaten Pflege-Pflichtversicherung zu finanzieren.
 
 (4) Die Erhebung des Zuschlags nach den Absätzen 1 bis 3 bedarf der Zustimmung eines unabhängigen Treuhänders. § 155 Absatz 1 des Versicherungsaufsichtsgesetzes ist entsprechend anzuwenden.
@@ -2896,8 +3607,7 @@ Bei der Erfüllung der ihnen nach diesem Buch zugewiesenen Aufgaben haben die Me
 
 (2) Die Errichtung, die Ausgestaltung, die Änderung und die Durchführung des Ausgleichs unterliegen der Aufsicht der Bundesanstalt für Finanzdienstleistungsaufsicht.
 
-## Elftes Kapitel: Qualitätssicherung, Sonstige Regelungen
-zum Schutz der Pflegebedürftigen
+## Elftes Kapitel: Qualitätssicherung, Sonstige Regelungen zum Schutz der Pflegebedürftigen
 
 ### § 112 — Qualitätsverantwortung
 
@@ -2947,7 +3657,11 @@ zum Schutz der Pflegebedürftigen
 
 (4) Die Vertragsparteien nach § 113 beauftragen zur Sicherstellung der Wissenschaftlichkeit bei der Wahrnehmung ihrer Aufgaben mit Unterstützung der qualifizierten Geschäftsstelle nach Absatz 6 fachlich unabhängige wissenschaftliche Einrichtungen oder Sachverständige. Diese wissenschaftlichen Einrichtungen oder Sachverständigen werden beauftragt, insbesondere
 
-1. bis zum 31. März 2017 die Instrumente für die Prüfung der Qualität der Leistungen, die von den stationären Pflegeeinrichtungen erbracht werden, und für die Qualitätsberichterstattung in der stationären Pflege zu entwickeln, wobei a)insbesondere die 2011 vorgelegten Ergebnisse des vom Bundesministerium für Gesundheit und vom Bundesministerium für Familie, Senioren, Frauen und Jugend geförderten Projektes „Entwicklung und Erprobung von Instrumenten zur Beurteilung der Ergebnisqualität in der stationären Altenhilfe“ und die Ergebnisse der dazu durchgeführten Umsetzungsprojekte einzubeziehen sind undb)Aspekte der Prozess- und Strukturqualität zu berücksichtigen sind; insbesondere die 2011 vorgelegten Ergebnisse des vom Bundesministerium für Gesundheit und vom Bundesministerium für Familie, Senioren, Frauen und Jugend geförderten Projektes „Entwicklung und Erprobung von Instrumenten zur Beurteilung der Ergebnisqualität in der stationären Altenhilfe“ und die Ergebnisse der dazu durchgeführten Umsetzungsprojekte einzubeziehen sind und Aspekte der Prozess- und Strukturqualität zu berücksichtigen sind;
+1. bis zum 31. März 2017 die Instrumente für die Prüfung der Qualität der Leistungen, die von den stationären Pflegeeinrichtungen erbracht werden, und für die Qualitätsberichterstattung in der stationären Pflege zu entwickeln, wobei
+
+a) insbesondere die 2011 vorgelegten Ergebnisse des vom Bundesministerium für Gesundheit und vom Bundesministerium für Familie, Senioren, Frauen und Jugend geförderten Projektes „Entwicklung und Erprobung von Instrumenten zur Beurteilung der Ergebnisqualität in der stationären Altenhilfe“ und die Ergebnisse der dazu durchgeführten Umsetzungsprojekte einzubeziehen sind und
+
+b) Aspekte der Prozess- und Strukturqualität zu berücksichtigen sind;
 
 2. bis zum 31. März 2017 auf der Grundlage der Ergebnisse nach Nummer 1 unter Beachtung des Prinzips der Datensparsamkeit ein bundesweites Datenerhebungsinstrument, bundesweite Verfahren für die Übermittlung und Auswertung der Daten einschließlich einer Bewertungssystematik sowie für die von Externen durchzuführende Prüfung der Daten zu entwickeln;
 
@@ -2958,6 +3672,8 @@ zum Schutz der Pflegebedürftigen
 5. die Umsetzung der nach den Nummern 1 bis 3 entwickelten Verfahren zur Qualitätsmessung und Qualitätsdarstellung wissenschaftlich zu evaluieren und den Vertragsparteien nach § 113 Vorschläge zur Anpassung der Verfahren an den neuesten Stand der wissenschaftlichen Erkenntnisse zu unterbreiten sowie
 
 6. bis zum 1. Januar 2029 spezifische Regelungen für die Prüfung der Qualität der Leistungen von ambulanten Pflegediensten und ihren Kooperationspartnern in gemeinschaftlichen Wohnformen mit Verträgen zur pflegerischen Versorgung gemäß § 92c und für die Qualitätsberichterstattung zu entwickeln und einen Abschlussbericht vorzulegen; dabei ist auch zu prüfen, ob ein indikatorengestütztes Verfahren zur vergleichenden Messung und Darstellung von Ergebnisqualität in gemeinschaftlichen Wohnformen anwendbar ist; sofern dies der Fall ist, sind diesbezügliche Vorschläge zur Umsetzung vorzulegen.
+
+Das Bundesministerium für Gesundheit, das Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend in Abstimmung mit dem Bundesministerium für Gesundheit und der unparteiische Vorsitzende nach Absatz 3 Satz 1 können den Vertragsparteien nach § 113 weitere Themen zur wissenschaftlichen Bearbeitung vorschlagen. Die Ablehnung eines Vorschlags muss in einer schriftlichen Stellungnahme begründet werden. Diese ist auf der Internetseite des Qualitätsausschusses zu veröffentlichen.
 
 (4a) Die Vertragsparteien nach § 113 stellen sicher, dass die nach Absatz 4 Satz 2 Nummer 1, 2, 3 und 6 entwickelten Qualitätssysteme dem medizinisch-pflegefachlichen und technischen Fortschritt entsprechend weiterentwickelt werden. Sie haben darauf hinzuwirken, dass die Evaluationsergebnisse nach Absatz 4 Satz 2 Nummer 5 umgesetzt und die Berichte des Spitzenverbandes Bund der Pflegekassen nach § 114c Absatz 3 bei der Weiterentwicklung der Qualitätssysteme nach Satz 1 berücksichtigt werden. Zur Sicherstellung der Wissenschaftlichkeit bei der Weiterentwicklung der Qualitätssysteme beauftragen die Vertragsparteien fachlich unabhängige wissenschaftliche Einrichtungen oder Sachverständige. Für die Erteilung und Bearbeitung der Aufträge gilt Absatz 5 Satz 2 bis 5 entsprechend.
 
@@ -2987,6 +3703,8 @@ zum Schutz der Pflegebedürftigen
 
 10. zur Verteilung der Kosten für die Entschädigung der unparteiischen Mitglieder und der einbezogenen weiteren Sachverständigen und Gutachter sowie für die Erstattung von Reisekosten nach § 118 Absatz 1 Satz 6; die Kosten können auch den Kosten der qualifizierten Geschäftsstelle nach Absatz 6 zugerechnet werden.
 
+Die Geschäftsordnung und die Änderung der Geschäftsordnung sind durch das Bundesministerium für Gesundheit im Benehmen mit dem Bundesministerium für Familie, Senioren, Frauen und Jugend zu genehmigen. Kommt die Geschäftsordnung nicht bis zum 29. Februar 2016 zustande, wird ihr Inhalt durch das Bundesministerium für Gesundheit im Benehmen mit dem Bundesministerium für Familie, Senioren, Frauen und Jugend bestimmt.
+
 (8) Die Vertragsparteien nach § 113 sind verpflichtet, dem Bundesministerium für Gesundheit jährlich zum 1. September über ihre Arbeit, insbesondere über den Stand der Bearbeitung der Aufgaben nach Absatz 1 Satz 2 und über den Stand der Auftragserteilung und Bearbeitung der nach den Absätzen 4 und 4a zu erteilenden Aufträge, sowie über gegebenenfalls erforderliche besondere Maßnahmen zur Einhaltung von Fristen zu berichten. Die besonderen Schwierigkeiten, die zu einer Fristüberschreitung geführt haben, sind im Einzelnen darzulegen. Die Vertragsparteien legen dem Bundesministerium für Gesundheit auf Verlangen jederzeit einen konkreten Zeitplan für die Bearbeitung ihrer Aufgaben vor, aus dem einzelne Umsetzungsschritte erkennbar sind. Der Zeitplan ist durch das Bundesministerium für Gesundheit im Benehmen mit dem Bundesministerium für Familie, Senioren, Frauen und Jugend zu genehmigen. Die Vertragsparteien nach § 113 sind verpflichtet, das Bundesministerium für Gesundheit unverzüglich zu informieren, wenn absehbar ist, dass ein Zeitziel des Zeitplans nicht eingehalten werden kann. In diesem Fall kann das Bundesministerium für Gesundheit im Benehmen mit dem Bundesministerium für Familie, Senioren, Frauen und Jugend einzelne Umsetzungsschritte im Wege der Ersatzvornahme selbst vornehmen.
 
 (9) Die durch den Qualitätsausschuss getroffenen Entscheidungen sind dem Bundesministerium für Gesundheit vorzulegen, ausgenommen sind die zur Wahrnehmung der Aufgabe nach § 8 Absatz 5 Satz 2 getroffenen Entscheidungen. Es kann die Entscheidungen innerhalb von zwei Monaten beanstanden. Das Bundesministerium für Gesundheit kann im Rahmen der Prüfung vom Qualitätsausschuss zusätzliche Informationen und ergänzende Stellungnahmen anfordern; bis zu deren Eingang ist der Lauf der Frist nach Satz 2 unterbrochen. Beanstandungen des Bundesministeriums für Gesundheit sind innerhalb der von ihm gesetzten Frist zu beheben. Die Nichtbeanstandung von Entscheidungen kann vom Bundesministerium für Gesundheit mit Auflagen verbunden werden. Kommen Entscheidungen des Qualitätsausschusses ganz oder teilweise nicht fristgerecht zustande oder werden die Beanstandungen des Bundesministeriums für Gesundheit nicht innerhalb der von ihm gesetzten Frist behoben, kann das Bundesministerium für Gesundheit den Inhalt der Vereinbarungen und der Beschlüsse nach Absatz 1 Satz 2 festsetzen. Bei den Verfahren nach den Sätzen 1 bis 6 setzt sich das Bundesministerium für Gesundheit mit dem Bundesministerium für Familie, Senioren, Frauen und Jugend ins Benehmen. Bezüglich der Vereinbarungen nach § 115 Absatz 3b setzt sich das Bundesministerium für Gesundheit bei den Verfahren nach den Sätzen 1 bis 6 darüber hinaus mit dem Bundesministerium für Arbeit und Soziales ins Benehmen.
@@ -2997,11 +3715,41 @@ zum Schutz der Pflegebedürftigen
 
 (1) Ab dem 1. Juli 2023 kann in den Pflegesatzvereinbarungen nach § 84 Absatz 5 Satz 2 Nummer 2 für vollstationäre Pflegeeinrichtungen höchstens die sich aus nachfolgenden Personalanhaltswerten ergebende personelle Ausstattung mit Pflege- und Betreuungspersonal vereinbart werden:
 
-1. für Hilfskraftpersonal ohne Ausbildung nach Nummer 2 a)0,0872 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 1,b)0,1202 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 2,c)0,1449 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 3,d)0,1627 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 4,e)0,1758 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 5, 0,0872 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 1, 0,1202 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 2, 0,1449 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 3, 0,1627 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 4, 0,1758 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 5,
+1. für Hilfskraftpersonal ohne Ausbildung nach Nummer 2
 
-2. für Hilfskraftpersonal mit landesrechtlich geregelter Helfer- oder Assistenzausbildung in der Pflege mit einer Ausbildungsdauer von mindestens einem Jahr a)0,0564 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 1,b)0,0675 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 2,c)0,1074 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 3,d)0,1413 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 4,e)0,1102 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 5, 0,0564 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 1, 0,0675 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 2, 0,1074 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 3, 0,1413 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 4, 0,1102 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 5,
+a) 0,0872 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 1,
 
-3. für Fachkraftpersonal a)0,0770 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 1,b)0,1037 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 2,c)0,1551 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 3,d)0,2463 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 4,e)0,3842 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 5. 0,0770 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 1, 0,1037 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 2, 0,1551 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 3, 0,2463 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 4, 0,3842 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 5.
+b) 0,1202 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 2,
+
+c) 0,1449 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 3,
+
+d) 0,1627 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 4,
+
+e) 0,1758 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 5,
+
+2. für Hilfskraftpersonal mit landesrechtlich geregelter Helfer- oder Assistenzausbildung in der Pflege mit einer Ausbildungsdauer von mindestens einem Jahr
+
+a) 0,0564 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 1,
+
+b) 0,0675 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 2,
+
+c) 0,1074 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 3,
+
+d) 0,1413 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 4,
+
+e) 0,1102 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 5,
+
+3. für Fachkraftpersonal
+
+a) 0,0770 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 1,
+
+b) 0,1037 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 2,
+
+c) 0,1551 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 3,
+
+d) 0,2463 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 4,
+
+e) 0,3842 Vollzeitäquivalente je Pflegebedürftigen des Pflegegrades 5.
 
 (2) Abweichend von Absatz 1 kann ab dem 1. Juli 2023 eine höhere personelle Ausstattung mit Pflege- und Betreuungspersonal vereinbart werden, wenn
 
@@ -3011,11 +3759,29 @@ zum Schutz der Pflegebedürftigen
 
 3. die Pflegeeinrichtung sachliche Gründe für die Überschreitung der personellen Ausstattung nach Absatz 1 darlegen kann.
 
+Als sachlicher Grund nach Satz 1 Nummer 3 gilt unter anderem die Vereinbarung einer personellen Ausstattung mit Pflege- und Betreuungspersonal, das
+
+1. auf Grundlage eines entsprechenden betrieblichen Konzepts ganz oder teilweise in Personalpools oder im Rahmen vergleichbarer betrieblicher Ausfallkonzepte tätig ist, mit denen die vertragliche vereinbarte Personalausstattung bei kurzfristigen Personalausfällen oder vorübergehend nicht besetzbaren Stellen sichergestellt wird, oder
+
+2. für die Zwecke des Modellvorhabens nach § 8 Absatz 3b beschäftigt wurde oder
+
+3. die Erlaubnis zum Führen der Berufsbezeichnung nach § 1 Satz 2 des Pflegeberufegesetzes hat und überwiegend Leistungen der unmittelbar bewohnerbezogenen Pflege oder Betreuung von Pflegebedürftigen erbringt.
+
 (3) Sofern ab dem 1. Juli 2023 eine personelle Ausstattung mit Pflege- und Betreuungspersonal vereinbart wird, die über die mindestens zu vereinbarende personelle Ausstattung im Sinne von Absatz 5 Satz 1 Nummer 1 hinausgeht, kann die Pflegeeinrichtung
 
 1. bis zum 31. Dezember 2026 für die Stellenanteile der personellen Ausstattung nach Absatz 1 Nummer 2, die über die mindestens zu vereinbarende personelle Ausstattung hinausgehen, auch Personal vorhalten, das über eine mindestens einjährige medizinische, soziale oder hauswirtschaftliche Qualifikation verfügt und entsprechend der Qualifikation administrative oder pflegerische Aufgaben zur Entlastung des Fachkraftpersonals nach Absatz 1 Nummer 3 übernimmt, und
 
-2. für die Stellenanteile der personellen Ausstattung, die über die mindestens zu vereinbarende personelle Ausstattung hinausgehen, auch Pflegehilfskraftpersonal vorhalten, a)das eine der folgenden Ausbildungen berufsbegleitend durchläuft: aa)für Stellenanteile nach Absatz 1 Nummer 2 eine Ausbildung, die die von der Arbeits- und Sozialministerkonferenz 2012 und von der Gesundheitsministerkonferenz 2013 als Mindestanforderung beschlossenen „Eckpunkte für die in Länderzuständigkeit liegenden Ausbildungen zu Assistenz- und Helferberufen in der Pflege“ (BAnz AT 17.02.2016 B3) erfüllt, oderbb)für Stellenanteile nach Absatz 1 Nummer 3 eine Ausbildung nach Teil 2, Teil 3 oder Teil 5 des Pflegeberufegesetzes oder einen Anpassungslehrgang nach § 40 Absatz 3 oder § 41 Absatz 2, 3, 4 oder 5 des Pflegeberufegesetzes oderb)das für Stellenanteile nach Absatz 1 Nummer 2 berücksichtigt werden kann, wenn das Bestehen einer berufsqualifizierenden Prüfung aufgrund von berufspraktischen Erfahrungen in der Pflege, sonstigen Qualifizierungsmaßnahmen oder beidem nach landesrechtlichen Regelungen auf die Dauer der in Absatz 1 Nummer 2 genannten Ausbildungen angerechnet werden kann. Finanziert werden kann auch die Differenz zwischen dem Gehalt der Pflegehilfskraft und der Ausbildungsvergütung, sofern die Pflegehilfskraft mindestens ein Jahr beruflich tätig war. das eine der folgenden Ausbildungen berufsbegleitend durchläuft: aa)für Stellenanteile nach Absatz 1 Nummer 2 eine Ausbildung, die die von der Arbeits- und Sozialministerkonferenz 2012 und von der Gesundheitsministerkonferenz 2013 als Mindestanforderung beschlossenen „Eckpunkte für die in Länderzuständigkeit liegenden Ausbildungen zu Assistenz- und Helferberufen in der Pflege“ (BAnz AT 17.02.2016 B3) erfüllt, oderbb)für Stellenanteile nach Absatz 1 Nummer 3 eine Ausbildung nach Teil 2, Teil 3 oder Teil 5 des Pflegeberufegesetzes oder einen Anpassungslehrgang nach § 40 Absatz 3 oder § 41 Absatz 2, 3, 4 oder 5 des Pflegeberufegesetzes oder für Stellenanteile nach Absatz 1 Nummer 2 eine Ausbildung, die die von der Arbeits- und Sozialministerkonferenz 2012 und von der Gesundheitsministerkonferenz 2013 als Mindestanforderung beschlossenen „Eckpunkte für die in Länderzuständigkeit liegenden Ausbildungen zu Assistenz- und Helferberufen in der Pflege“ (BAnz AT 17.02.2016 B3) erfüllt, oder für Stellenanteile nach Absatz 1 Nummer 3 eine Ausbildung nach Teil 2, Teil 3 oder Teil 5 des Pflegeberufegesetzes oder einen Anpassungslehrgang nach § 40 Absatz 3 oder § 41 Absatz 2, 3, 4 oder 5 des Pflegeberufegesetzes oder das für Stellenanteile nach Absatz 1 Nummer 2 berücksichtigt werden kann, wenn das Bestehen einer berufsqualifizierenden Prüfung aufgrund von berufspraktischen Erfahrungen in der Pflege, sonstigen Qualifizierungsmaßnahmen oder beidem nach landesrechtlichen Regelungen auf die Dauer der in Absatz 1 Nummer 2 genannten Ausbildungen angerechnet werden kann. Finanziert werden kann auch die Differenz zwischen dem Gehalt der Pflegehilfskraft und der Ausbildungsvergütung, sofern die Pflegehilfskraft mindestens ein Jahr beruflich tätig war.
+2. für die Stellenanteile der personellen Ausstattung, die über die mindestens zu vereinbarende personelle Ausstattung hinausgehen, auch Pflegehilfskraftpersonal vorhalten,
+
+a) das eine der folgenden Ausbildungen berufsbegleitend durchläuft:
+
+aa) für Stellenanteile nach Absatz 1 Nummer 2 eine Ausbildung, die die von der Arbeits- und Sozialministerkonferenz 2012 und von der Gesundheitsministerkonferenz 2013 als Mindestanforderung beschlossenen „Eckpunkte für die in Länderzuständigkeit liegenden Ausbildungen zu Assistenz- und Helferberufen in der Pflege“ (BAnz AT 17.02.2016 B3) erfüllt, oder
+
+bb) für Stellenanteile nach Absatz 1 Nummer 3 eine Ausbildung nach Teil 2, Teil 3 oder Teil 5 des Pflegeberufegesetzes oder einen Anpassungslehrgang nach § 40 Absatz 3 oder § 41 Absatz 2, 3, 4 oder 5 des Pflegeberufegesetzes oder
+
+b) das für Stellenanteile nach Absatz 1 Nummer 2 berücksichtigt werden kann, wenn das Bestehen einer berufsqualifizierenden Prüfung aufgrund von berufspraktischen Erfahrungen in der Pflege, sonstigen Qualifizierungsmaßnahmen oder beidem nach landesrechtlichen Regelungen auf die Dauer der in Absatz 1 Nummer 2 genannten Ausbildungen angerechnet werden kann. Finanziert werden kann auch die Differenz zwischen dem Gehalt der Pflegehilfskraft und der Ausbildungsvergütung, sofern die Pflegehilfskraft mindestens ein Jahr beruflich tätig war.
+
+Finanziert werden kann auch die Differenz zwischen dem Gehalt der Pflegehilfskraft und der Ausbildungsvergütung, sofern die Pflegehilfskraft mindestens ein Jahr beruflich tätig war. Finanziert werden können zudem Ausbildungsaufwendungen, soweit diese Aufwendungen nicht von anderer Stelle finanziert werden. Die Stellenanteile, die bis zum 31. Dezember 2026 mit Personal nach Satz 1 Nummer 1 besetzt wurden, können ab dem 1. Januar 2027 zusätzlich zu den verhandelten Stellenanteilen nach Absatz 1 Nummer 2 vereinbart werden. Der Durchführung einer Ausbildung nach Satz 1 Nummer 2 Buchstabe a Doppelbuchstabe aa steht es gleich, wenn die Pflegeeinrichtung nachweist, dass die Ausbildung schnellstmöglich, spätestens jedoch bis zum 30. Dezember 2028, begonnen wird und das Pflegehilfskraftpersonal bei Abschluss der Vereinbarung mindestens fünf Jahre mit im Jahresdurchschnitt mindestens hälftiger Vollzeitbeschäftigung in der Pflege tätig war.
 
 (4) Der Spitzenverband Bund der Pflegekassen und die Vereinigungen der Träger der Pflegeeinrichtungen auf Bundesebene geben unter Beteiligung des Medizinischen Dienstes Bund, des Verbandes der privaten Krankenversicherung e. V. sowie unabhängiger Sachverständiger gemeinsam mit der Bundesvereinigung der kommunalen Spitzenverbände und der Bundesarbeitsgemeinschaft der überörtlichen Träger der Sozialhilfe und der Eingliederungshilfe gemeinsame Empfehlungen zu den Inhalten der Verträge nach Absatz 5 ab. Die gemeinsamen Empfehlungen nach Satz 1 umfassen auch Empfehlungen zu den Aufgabenbereichen für Personal nach Absatz 2 Satz 2 Nummer 3; wissenschaftliche Expertisen, die nach § 8 Absatz 3c erarbeitet wurden, sind dabei zu berücksichtigen. Die Parteien nach Satz 1 arbeiten im Rahmen der gemeinsamen Empfehlungen mit den maßgeblichen Organisationen der Pflegeberufe auf Bundesebene sowie den auf Bundesebene maßgeblichen Organisationen für die Wahrnehmung der Interessen und der Selbsthilfe pflegebedürftiger und behinderter Menschen eng zusammen. Kommen die gemeinsamen Empfehlungen nach Satz 1 nicht zustande, wird auf Antrag einer Partei nach Satz 1 ein Schiedsgremium aus drei unparteiischen und unabhängigen Schiedspersonen gebildet. Der unparteiische Vorsitzende des Schiedsgremiums und die zwei weiteren unparteiischen Mitglieder führen ihr Amt als Ehrenamt. Sie werden vom Spitzenverband Bund der Pflegekassen und den Vereinigungen der Träger der Pflegeeinrichtungen auf Bundesebene benannt. Kommt eine Einigung über ihre Benennung nicht innerhalb einer vom Bundesministerium für Gesundheit gesetzten Frist zustande, erfolgt die Benennung durch das Bundesministerium für Gesundheit im Einvernehmen mit dem Bundesministerium für Arbeit und Soziales. Das Schiedsgremium setzt mit der Mehrheit seiner Mitglieder spätestens bis zum Ablauf von zwei Monaten nach seiner Bestellung die gemeinsamen Empfehlungen fest. Die Kosten des Schiedsverfahrens tragen der Spitzenverband Bund der Pflegekassen und die Vereinigungen zu gleichen Teilen.
 
@@ -3027,6 +3793,8 @@ zum Schutz der Pflegebedürftigen
 
 3. die erforderlichen Qualifikationen für das Pflege- und Betreuungspersonal, das von der Pflegeeinrichtung für die personelle Ausstattung nach Absatz 1 oder Absatz 2 vorzuhalten ist; bei der personellen Ausstattung mit Fachkräften sollen neben Pflegefachpersonen auch andere Fachkräfte aus dem Gesundheits- und Sozialbereich vorgehalten werden können, dazu gehören insbesondere staatlich anerkannte Hauswirtschafter, Ergotherapeuten, Logopäden, medizinische Fachangestellte und Physiotherapeuten sowie konzeptabhängig Heilerziehungspfleger, deren Qualifikationsprofil die Voraussetzungen des Beschlusses der Kultusministerkonferenz vom 16. Dezember 2021 „Kompetenzorientiertes Qualifikationsprofil für die Ausbildung von Heilerziehungspflegerinnen und Heilerziehungspflegern an Fachschulen“ in der Fassung, die auf der Internetseite der Kultusministerkonferenz veröffentlicht ist, erfüllen; die erforderlichen Qualifikationen für das vorzuhaltende Personal nach Absatz 1 Nummer 1 oder 2 werden auch eingehalten, wenn hierfür das Personal mit einer jeweils höheren Qualifikation vorgehalten wird; im Fall des § 72 Absatz 3b Satz 1 Nummer 1 bis 3 wird die Eingruppierung und im Fall des § 72 Absatz 3b Satz 1 Nummer 4 die Zuordnung zu einer Qualifikationsgruppe jeweils durch den konkreten Einsatz bestimmt.
 
+Geregelt werden kann auch, dass die Personalanhaltswerte nach Absatz 1 Nummer 1 weiter nach Qualifikationen unterteilt werden. § 75 Absatz 1 Satz 4 gilt entsprechend. Ab dem 1. Juli 2023 gelten die Empfehlungen nach Absatz 4 als unmittelbar verbindlich, soweit die Rahmenverträge nach § 75 Absatz 1 keine Vorgaben nach Satz 1 Nummer 1 bis 3 regeln.
+
 (6) Ab dem 1. Juli 2023 können Anträge auf Vergütungszuschläge zur Finanzierung von zusätzlichen Fachkräften nach § 8 Absatz 6 und von zusätzlichen Pflegehilfskräften nach § 84 Absatz 9 in Verbindung mit § 85 Absatz 9 bis 11 jeweils nicht mehr gestellt werden. Vergütungszuschläge nach Satz 1, die bis zum Beginn des ersten nach dem 1. Juli 2023 stattfindenden Pflegesatzverfahrens vereinbart oder beschieden worden sind, werden in diesem Pflegesatzverfahren in die Pflegesätze nach § 84 Absatz 1 und die Leistungs- und Qualitätsmerkmale nach § 84 Absatz 5 übertragen. Die Übertragung hat spätestens bis zum 31. Dezember 2025 zu erfolgen.
 
 (7) Das Bundesministerium für Gesundheit prüft alle zwei Jahre, erstmals im Jahr 2025, eine Anpassung der Personalanhaltswerte nach Absatz 1 und der Grundlagen für die mindestens zu vereinbarende personelle Ausstattung nach Absatz 5 Satz 1 Nummer 1. Die Prüfung erfolgt insbesondere im Hinblick auf
@@ -3036,6 +3804,8 @@ zum Schutz der Pflegebedürftigen
 2. die Erkenntnisse aus dem Bericht des Spitzenverbandes Bund der Pflegekassen nach Absatz 8 und
 
 3. die Arbeitsmarkt- und Ausbildungssituation im Pflegebereich.
+
+Das Bundesministerium für Gesundheit legt unverzüglich im Anschluss an die Prüfung nach Satz 1 im Einvernehmen mit dem Bundesministerium für Familie, Senioren, Frauen und Jugend und dem Bundesministerium für Arbeit und Soziales den gesetzgebenden Körperschaften des Bundes einen Bericht über das Ergebnis der Prüfung nach Satz 1 und die tragenden Gründe sowie einen Vorschlag für die weitere Umsetzung des wissenschaftlich fundierten Verfahrens zur einheitlichen Bemessung des Personalbedarfs nach qualitativen und quantitativen Maßstäben für vollstationäre Pflegeeinrichtungen vor.
 
 (8) Das Bundesministerium für Gesundheit legt erstmals bis zum 30. Juni 2024 und anschließend alle zwei Jahre, beginnend mit dem 31. Dezember 2025, im Einvernehmen mit dem Bundesministerium für Familie, Senioren, Frauen und Jugend und dem Bundesministerium für Arbeit und Soziales sowie nach Anhörung der Länder, des Spitzenverbandes Bund der Pflegekassen, der Arbeitsgemeinschaften der örtlichen Träger der Sozialhilfe und der überörtlichen Träger der Sozialhilfe, des Verbandes der privaten Krankenversicherung e. V. und der Vereinigungen der Träger der stationären Pflegeeinrichtungen Zielwerte für eine bundeseinheitliche, mindestens zu vereinbarende personelle Ausstattung fest. Die Festlegung wird durch Veröffentlichung im Bundesanzeiger bekannt gemacht. Der Spitzenverband Bund der Pflegekassen berichtet dem Bundesministerium für Gesundheit erstmals bis zum 30. Juni 2025, aufgeschlüsselt nach Ländern für den Stichtag 1. Mai 2025, und anschließend alle zwei Jahre, beginnend mit dem 31. Dezember 2026, aufgeschlüsselt nach Ländern für den Stichtag 1. November des Berichtsjahres, ob vollstationäre Pflegeeinrichtungen, die eine Pflegesatzvereinbarung im Sinne von Absatz 1 geschlossen haben, die Zielwerte nach Satz 1 einhalten können und welche Auswirkungen auf die pflegerische Versorgung durch die Einführung einer bundeseinheitlichen, mindestens zu vereinbarenden personellen Ausstattung zu erwarten wären. Ferner berichtet der Spitzenverband Bund der Pflegekassen über den Umfang des Pflegehilfskraftpersonals, das nach Absatz 2 Nummer 1 die Personalanhaltswerte nach Absatz 1 Nummer 1 überschreitet, über den Umfang des Pflegehilfskraftpersonals, das nach Absatz 3 vorgehalten wird, und über die Anzahl der vollstationären Pflegeeinrichtungen, die Personal- und Organisationsentwicklungsmaßnahmen durchführen, die im Modellprojekt nach § 8 Absatz 3b entwickelt und erprobt wurden oder die sich an den Zielen und der Konzeption der Modellprojekte nach § 8 Absatz 3b orientieren. Die Grundlagen des Berichts nach den Sätzen 3 und 4 legt der Spitzenverband Bund der Pflegekassen bis zum 31. März 2024 fest. Die Grundlagen des Berichts bedürfen der Zustimmung des Bundesministeriums für Gesundheit.
 
@@ -3053,6 +3823,14 @@ Die maßgeblichen Organisationen der Pflegeberufe auf Bundesebene beauftragen ge
 
 5. Pflegefachpersonen und Pflegeeinrichtungen bei der Umsetzung eines ganzheitlichen, personzentrierten Pflegeverständnisses, das die Stärkung der Selbständigkeit und der Fähigkeiten der pflegebedürftigen Menschen in den Mittelpunkt stellt.
 
+Die Unterstützung nach Satz 2 soll insbesondere erfolgen durch
+
+1. die Entwicklung und Durchführung von Schulungsmaßnahmen zu den Maßnahmen nach Satz 2, insbesondere für Multiplikatorinnen und Multiplikatoren, um entsprechende Schulungsmaßnahmen bundesweit in geeigneter regionaler Dichte und Häufigkeit anbieten zu können, sowie
+
+2. die Entwicklung und Bewertung fachlicher Informationen, von Assessmentinstrumenten und Konzepten zur Nutzung durch Pflegefachpersonen und Leitungskräfte in der Pflege zu den Maßnahmen nach Satz 2 und die öffentliche Bereitstellung dieser Informationen, Assessmentinstrumente und Konzepte im Internet.
+
+Der Medizinische Dienst Bund und die maßgeblichen Organisationen für die Wahrnehmung der Interessen und der Selbsthilfe der pflegebedürftigen und behinderten Menschen nach Maßgabe von § 118 sowie weitere relevante Fachorganisationen sind bei der Entwicklung der Maßnahmen nach Satz 2 zu beteiligen. Näheres zur Zusammensetzung und Arbeitsweise der Geschäftsstelle, insbesondere zur Auswahl und Qualifikation der Multiplikatorinnen und Multiplikatoren, regeln die maßgeblichen Organisationen der Pflegeberufe auf Bundesebene und die Vertragsparteien nach § 113 Absatz 1 Satz 1 in einer Geschäftsordnung. Die Geschäftsstelle ist bis zum 31. Dezember 2029 befristet. Sie legt der oder dem Bevollmächtigten der Bundesregierung für Pflege jährlich, erstmals zum 31. März 2028, einen Bericht über ihre Arbeit vor. Die Geschäftsstelle wird aus Mitteln des Ausgleichsfonds der Pflegeversicherung finanziert. Das Nähere über das Verfahren zur Anforderung und Auszahlung der Mittel vereinbaren das Bundesamt für Soziale Sicherung, die maßgeblichen Organisationen der Pflegeberufe auf Bundesebene und die Vertragsparteien nach § 113 Absatz 1 Satz 1.
+
 ### § 114 — Qualitätsprüfungen
 
 (1) Zur Durchführung einer Qualitätsprüfung erteilen die Landesverbände der Pflegekassen dem Medizinischen Dienst, dem Prüfdienst des Verbandes der privaten Krankenversicherung e. V. im Umfang von 10 Prozent der in einem Jahr anfallenden Prüfaufträge oder den von ihnen bestellten Sachverständigen einen Prüfauftrag. Der Prüfauftrag enthält Angaben zur Prüfart, zum Prüfgegenstand und zum Prüfumfang. Die Prüfung erfolgt als Regelprüfung, Anlassprüfung oder Wiederholungsprüfung. Die Pflegeeinrichtungen haben die ordnungsgemäße Durchführung der Prüfungen zu ermöglichen. Vollstationäre Pflegeeinrichtungen sind ab dem 1. Januar 2014 verpflichtet, die Landesverbände der Pflegekassen unmittelbar nach einer Regelprüfung darüber zu informieren, wie die ärztliche, fachärztliche und zahnärztliche Versorgung sowie die Arzneimittelversorgung in den Einrichtungen geregelt sind. Sie sollen insbesondere auf Folgendes hinweisen:
@@ -3062,6 +3840,8 @@ Die maßgeblichen Organisationen der Pflegeberufe auf Bundesebene beauftragen ge
 2. auf den Abschluss von Vereinbarungen mit Apotheken sowie
 
 3. ab dem 1. Juli 2016 auf die Zusammenarbeit mit einem Hospiz- und Palliativnetz.
+
+Wesentliche Änderungen hinsichtlich der ärztlichen, fachärztlichen und zahnärztlichen Versorgung, der Arzneimittelversorgung sowie der Zusammenarbeit mit einem Hospiz- und Palliativnetz sind den Landesverbänden der Pflegekassen innerhalb von vier Wochen zu melden.
 
 (1a) Die Prüfaufträge nach Absatz 1 werden ab dem 1. Januar 2028 digital erteilt. Der Spitzenverband Bund der Pflegekassen errichtet im Einvernehmen mit dem Medizinischen Dienst Bund und dem Verband der privaten Krankenversicherung e. V. zur Planung, zur Auftragsvergabe und zur Durchführung von Qualitätsprüfungen bis zum 31. Oktober 2027 eine Daten- und Kommunikationsplattform; durch die Landesverbände der Pflegekassen eingesetzte digitale Formate zur Übermittlung der Prüfaufträge und der Ergebnisse der Qualitätsprüfungen nach § 115 Absatz 1 sind dabei zu berücksichtigen. Die privaten Versicherungsunternehmen, die die private Pflege-Pflichtversicherung durchführen, beteiligen sich mit 10 Prozent an den Kosten für den Aufbau und den Betrieb der Daten- und Kommunikationsplattform. Die Plattform enthält aktuelle einrichtungsbezogene Daten und Informationen, insbesondere zu Anzahl und Art der durchgeführten Prüfungen sowie für den vollstationären Bereich zu unangemeldeten Prüfungen nach § 114a Absatz 1 Satz 3 und zu Verlängerungen des Prüfrhythmus nach § 114c. Der Spitzenverband Bund der Pflegekassen erstellt auf Grundlage der Daten- und Kommunikationsplattform statistische Datenauswertungen
 
@@ -3083,6 +3863,8 @@ Die maßgeblichen Organisationen der Pflegeberufe auf Bundesebene beauftragen ge
 
 3. die Veröffentlichung der von den Pflegeeinrichtungen erbrachten Leistungen und deren Qualität gemäß § 115 Absatz 1a gewährleistet ist.
 
+Die Pflegeeinrichtung kann verlangen, dass von einer Verringerung der Prüfpflicht abgesehen wird.
+
 (4) Bei Anlassprüfungen geht der Prüfauftrag in der Regel über den jeweiligen Prüfanlass hinaus; er umfasst eine vollständige Prüfung mit dem Schwerpunkt der Ergebnisqualität. Gibt es im Rahmen einer Anlass-, Regel- oder Wiederholungsprüfung sachlich begründete Hinweise auf eine nicht fachgerechte Pflege bei Pflegebedürftigen, auf die sich die Prüfung nicht erstreckt, sind die betroffenen Pflegebedürftigen unter Beachtung der datenschutzrechtlichen Bestimmungen in die Prüfung einzubeziehen. Die Prüfung ist insgesamt als Anlassprüfung durchzuführen. Im Zusammenhang mit einer zuvor durchgeführten Regel- oder Anlassprüfung kann von den Landesverbänden der Pflegekassen eine Wiederholungsprüfung veranlasst werden, um zu überprüfen, ob die festgestellten Qualitätsmängel durch die nach § 115 Abs. 2 angeordneten Maßnahmen beseitigt worden sind.
 
 > § 114 Abs. 1 idF d. G v. 28.5.2008 I 874: Nordrhein-Westfalen - Abweichung durch § 19 Abs. 3 Wohn- und Teilhabegesetz (WTG NW) v. 18.11.2008 GV NRW 2008, 738 mWv 1.1.2009 (vgl. BGBl I 2008, 2984)
@@ -3090,6 +3872,8 @@ Die maßgeblichen Organisationen der Pflegeberufe auf Bundesebene beauftragen ge
 ### § 114a — Durchführung der Qualitätsprüfungen
 
 (1) Der Medizinische Dienst, der Prüfdienst des Verbandes der privaten Krankenversicherung e. V. und die von den Landesverbänden der Pflegekassen bestellten Sachverständigen sind im Rahmen ihres Prüfauftrags nach § 114 jeweils berechtigt und verpflichtet, an Ort und Stelle zu überprüfen, ob die zugelassenen Pflegeeinrichtungen die Leistungs- und Qualitätsanforderungen nach diesem Buch erfüllen. Die Prüfungen sind grundsätzlich zwei Arbeitstage zuvor anzukündigen; Anlassprüfungen sollen unangemeldet erfolgen. Die Prüfungen in zugelassenen vollstationären Pflegeeinrichtungen sollen unangekündigt erfolgen, wenn die Einrichtung ihrer Verpflichtung nach § 114b Absatz 1 gar nicht nachkommt, die Datenübermittlung unvollständig war oder von der Datenauswertungsstelle nach § 113 Absatz 1b mangelnde Plausibilität der übermittelten Daten festgestellt wurde. Der Medizinische Dienst, der Prüfdienst des Verbandes der privaten Krankenversicherung e. V. und die von den Landesverbänden der Pflegekassen bestellten Sachverständigen beraten im Rahmen der Qualitätsprüfungen die Pflegeeinrichtungen in Fragen der Qualitätssicherung. § 112 Abs. 3 gilt entsprechend.
+
+(2) Sowohl bei teil- als auch bei vollstationärer Pflege sind der Medizinische Dienst, der Prüfdienst des Verbandes der privaten Krankenversicherung e. V. und die von den Landesverbänden der Pflegekassen bestellten Sachverständigen jeweils berechtigt, zum Zwecke der Qualitätssicherung die für das Pflegeheim benutzten Grundstücke und Räume jederzeit zu betreten, dort Prüfungen und Besichtigungen vorzunehmen, sich mit den Pflegebedürftigen, ihren Angehörigen, vertretungsberechtigten Personen und Betreuern in Verbindung zu setzen sowie die Beschäftigten und die Interessenvertretung der Bewohnerinnen und Bewohner zu befragen. Bei der Prüfung von ambulanten Pflegediensten sind der Medizinische Dienst, der Prüfdienst des Verbandes der privaten Krankenversicherung e. V. und die von den Landesverbänden der Pflegekassen bestellten Sachverständigen berechtigt, die Qualität der Leistungen des Pflegedienstes mit Einwilligung der von dem Pflegedienst versorgten Person auch in deren Wohnung zu überprüfen; bei ambulanten Pflegediensten mit Verträgen zur pflegerischen Versorgung in gemeinschaftlichen Wohnformen nach § 92c sind diese berechtigt, die Qualität der Leistungen des Pflegedienstes sowohl in den Gemeinschaftsräumen als auch in den Wohnräumen der versorgten Personen zu überprüfen. Soweit Räume im Sinne der Sätze 1 und 2 zweiter Halbsatz einem Wohnrecht unterliegen, dürfen sie ohne Einwilligung der darin Wohnenden nur betreten werden, soweit dies zur Verhütung dringender Gefahren für die öffentliche Sicherheit und Ordnung erforderlich ist; das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 Absatz 1 des Grundgesetzes) wird insoweit eingeschränkt. Prüfungen und Besichtigungen zur Nachtzeit sind nur zulässig, wenn und soweit das Ziel der Qualitätssicherung zu anderen Tageszeiten nicht erreicht werden kann. Der Medizinische Dienst und der Prüfdienst des Verbandes der privaten Krankenversicherung e. V. sollen die nach heimrechtlichen Vorschriften zuständige Aufsichtsbehörde an Prüfungen beteiligen, soweit dadurch die Prüfung nicht verzögert wird.
 
 (3) Die Prüfungen beinhalten auch Inaugenscheinnahmen des gesundheitlichen und pflegerischen Zustands von durch die Pflegeeinrichtung versorgten Personen. Zum gesundheitlichen und pflegerischen Zustand der durch Inaugenscheinnahme in die Prüfung einbezogenen Personen können sowohl diese Personen selbst als auch Beschäftigte der Pflegeeinrichtungen, Betreuer und Angehörige sowie Mitglieder der heimrechtlichen Interessenvertretungen der Bewohnerinnen und Bewohner befragt werden. Bei der Beurteilung der Pflegequalität sind die Pflegedokumentation, die Inaugenscheinnahme von Personen nach Satz 1 und Befragungen der Beschäftigten der Pflegeeinrichtungen sowie der durch Inaugenscheinnahme in die Prüfung einbezogenen Personen, ihrer Angehörigen und der vertretungsberechtigten Personen angemessen zu berücksichtigen. An die Pflegedokumentation dürfen nur die in den Maßstäben und Grundsätzen nach § 113 Absatz 1 Satz 2 festgelegten Anforderungen gestellt werden. Die Teilnahme an Inaugenscheinnahmen und Befragungen ist freiwillig. Durch die Ablehnung dürfen keine Nachteile entstehen. Einsichtnahmen in Pflegedokumentationen, Inaugenscheinnahmen von Personen nach Satz 1 und Befragungen von Personen nach Satz 2 sowie die damit jeweils zusammenhängende Verarbeitung personenbezogener Daten von durch Inaugenscheinnahme in die Prüfung einbezogenen Personen zum Zwecke der Erstellung eines Prüfberichts bedürfen der Einwilligung der betroffenen Personen.
 
@@ -3115,6 +3899,8 @@ Die maßgeblichen Organisationen der Pflegeberufe auf Bundesebene beauftragen ge
 
 ### § 114c — Richtlinien zur Verlängerung des Prüfrhythmus in vollstationären, teilstationären und ambulanten Einrichtungen bei guter Qualität und zur Veranlassung unangemeldeter Prüfungen; Berichtspflicht
 
+(1) Abweichend von § 114 Absatz 2 soll eine Prüfung in einer zugelassenen vollstationären Pflegeeinrichtung ab dem 1. Januar 2023 und in einer zugelassenen teilstationären oder ambulanten Pflegeeinrichtung ab dem 1. Januar 2027 regelmäßig im Abstand von höchstens zwei Jahren stattfinden, wenn durch die jeweilige Einrichtung ein hohes Qualitätsniveau erreicht worden ist. Die Landesverbände der Pflegekassen informieren die betroffenen Einrichtungen entsprechend den Maßgaben eines vom Spitzenverband Bund der Pflegekassen festgelegten bundeseinheitlichen Informationsverfahrens über die Verlängerung des Prüfrhythmus. Der Medizinische Dienst Bund legt im Benehmen mit dem Spitzenverband Bund der Pflegekassen und unter Beteiligung des Prüfdienstes des Verbandes der privaten Krankenversicherung e. V. in Richtlinien Kriterien zur Feststellung eines hohen Qualitätsniveaus sowie Kriterien für die Veranlassung unangemeldeter Prüfungen nach § 114a Absatz 1 Satz 3 fest. Bei der Erstellung der Richtlinien sind für vollstationäre und teilstationäre Einrichtungen die Empfehlungen heranzuziehen, die in dem Abschlussbericht des wissenschaftlichen Verfahrens zur Entwicklung der Instrumente und Verfahren für Qualitätsprüfungen nach den §§ 114 bis 114b und die Qualitätsdarstellung nach § 115 Absatz 1a in der stationären Pflege „Darstellung der Konzeption für das neue Prüfverfahren und die Qualitätsdarstellung“ in der vom Qualitätsausschuss Pflege am 17. September 2018 abgenommenen Fassung zum indikatorengestützten Verfahren dargelegt wurden. Dabei sind die Besonderheiten der teilstationären Pflege zu berücksichtigen. Die Feststellung, ob ein hohes Qualitätsniveau durch eine vollstationäre Einrichtung erreicht worden ist, soll von den Landesverbänden der Pflegekassen auf der Grundlage der durch die Datenauswertungsstelle nach § 113 Absatz 1b Satz 3 übermittelten Daten und der Ergebnisse der nach § 114 durchgeführten Qualitätsprüfungen erfolgen. Die Ergebnisse der Qualitätsprüfungen sind hierbei für teilstationäre Pflegeeinrichtungen allein maßgeblich. Für ambulante Pflegeeinrichtungen sollen mit ihrem Wirksamwerden die Instrumente für die Prüfung der Qualität nach § 113b Absatz 4 Satz 2 Nummer 3 sowie die Ergebnisse der nach § 114 durchgeführten Qualitätsprüfungen für die Feststellung sowie für die Erstellung der Richtlinien im Übrigen maßgeblich sein. Die auf Bundesebene maßgeblichen Organisationen für die Wahrnehmung der Interessen und der Selbsthilfe pflegebedürftiger und behinderter Menschen wirken nach Maßgabe von § 118 an der Erstellung und Änderung der Richtlinien mit. Der Medizinische Dienst Bund hat die Vereinigungen der Träger der Pflegeeinrichtungen auf Bundesebene, die maßgeblichen Organisationen der Pflegeberufe auf Bundesebene, den Verband der privaten Krankenversicherung e. V., die Bundesarbeitsgemeinschaft der überörtlichen Träger der Sozialhilfe und der Eingliederungshilfe und die kommunalen Spitzenverbände auf Bundesebene zu beteiligen. Ihnen ist unter Übermittlung der hierfür erforderlichen Informationen innerhalb einer angemessenen Frist vor der Entscheidung Gelegenheit zur Stellungnahme zu geben; die Stellungnahmen sind in die Entscheidung einzubeziehen. Die Kriterien nach Satz 3 sind auf der Basis der empirischen Erkenntnisse der Datenauswertungsstelle nach § 113 Absatz 1b zur Messung und Bewertung der Qualität der Pflege in den Einrichtungen sowie des allgemein anerkannten Standes der medizinisch-pflegerischen Erkenntnisse regelmäßig, erstmals nach zwei Jahren, zu überprüfen.
+
 (2) Die Richtlinien werden erst wirksam, wenn das Bundesministerium für Gesundheit sie genehmigt. Die Genehmigung gilt als erteilt, wenn die Richtlinien nicht innerhalb eines Monats, nachdem sie dem Bundesministerium für Gesundheit vorgelegt worden sind, beanstandet werden. Beanstandungen des Bundesministeriums für Gesundheit sind innerhalb der von ihm gesetzten Frist zu beheben.
 
 (3) Der Spitzenverband Bund der Pflegekassen berichtet dem Bundesministerium für Gesundheit zum 30. Juni 2022, zum 31. März 2023 und danach jährlich über die Erfahrungen der Pflegekassen mit
@@ -3122,6 +3908,8 @@ Die maßgeblichen Organisationen der Pflegeberufe auf Bundesebene beauftragen ge
 1. der Erhebung und Übermittlung von indikatorenbezogenen Daten zur vergleichenden Messung und Darstellung von Ergebnisqualität in vollstationären Pflegeeinrichtungen nach § 114b Absatz 1 und
 
 2. Qualitätsprüfungen, die nach § 114 in vollstationären, teilstationären und ambulanten Pflegeeinrichtungen sowie in gemeinschaftlichen Wohnformen mit Verträgen zur pflegerischen Versorgung gemäß § 92c durchgeführt werden; die entsprechenden Daten sollen nach Ländern aufgeschlüsselt werden.
+
+Für die Berichterstattung zum 31. März 2023 beauftragt der Spitzenverband Bund der Pflegekassen eine unabhängige wissenschaftliche Einrichtung oder einen unabhängigen Sachverständigen mit der Evaluation der in den Qualitätsdarstellungsvereinbarungen festgelegten Bewertungssystematik für die Ergebnisse der Qualitätsprüfungen. Der Bericht nach Satz 1 hat erstmals zum 31. März 2028 und danach jährlich jeweils eine statistische Datenauswertung gemäß § 114 Absatz 1a Satz 5 aufgeschlüsselt nach Ländern zum Stichtag 31. Dezember zu enthalten.
 
 ### § 115 — Ergebnisse von Qualitätsprüfungen, Qualitätsdarstellung, Vergütungskürzung
 
@@ -3142,6 +3930,8 @@ Die maßgeblichen Organisationen der Pflegeberufe auf Bundesebene beauftragen ge
 1. bei einem planmäßigen und zielgerichteten Verstoß des Trägers der Einrichtung gegen seine Verpflichtung zur Einhaltung der nach § 84 Absatz 5 Satz 2 Nummer 2 vereinbarten Personalausstattung oder
 
 2. bei nicht nur vorübergehenden Unterschreitungen der nach § 84 Absatz 5 Satz 2 Nummer 2 vereinbarten Personalausstattung.
+
+Entsprechendes gilt bei Nichtbezahlung der nach § 82c zugrunde gelegten Gehälter und Entlohnung. Abweichend von Absatz 3 Satz 2 und 3 ist das Einvernehmen über den Kürzungsbetrag unverzüglich herbeizuführen und die Schiedsstelle hat in der Regel binnen drei Monaten zu entscheiden. Bei Verstößen im Sinne von Satz 1 Nummer 1 können die Landesverbände der Pflegekassen gemeinsam den Versorgungsvertrag gemäß § 74 Absatz 1, in schwerwiegenden Fällen nach § 74 Absatz 2, kündigen; § 73 Absatz 2 gilt entsprechend.
 
 (3b) Die Vertragsparteien nach § 113 vereinbaren durch den Qualitätsausschuss gemäß § 113b bis zum 1. Januar 2018 das Verfahren zur Kürzung der Pflegevergütung nach den Absätzen 3 und 3a. Die Vereinbarungen sind im Bundesanzeiger zu veröffentlichen und gelten vom ersten Tag des auf die Veröffentlichung folgenden Monats. Sie sind für alle Pflegekassen und deren Verbände sowie für die zugelassenen Pflegeeinrichtungen unmittelbar verbindlich.
 
@@ -3181,6 +3971,8 @@ Die maßgeblichen Organisationen der Pflegeberufe auf Bundesebene beauftragen ge
 
 3. Verständigung über die im Einzelfall notwendigen Maßnahmen
 
+wirksam aufeinander abzustimmen. Dabei ist sicherzustellen, dass Doppelprüfungen nach Möglichkeit vermieden werden. Zur Erfüllung dieser Aufgaben sind die Landesverbände der Pflegekassen sowie der Medizinische Dienst und der Prüfdienst des Verbandes der privaten Krankenversicherung e. V. verpflichtet, in den Arbeitsgemeinschaften nach den heimrechtlichen Vorschriften mitzuwirken und sich an entsprechenden Vereinbarungen zu beteiligen.
+
 (2) Die Landesverbände der Pflegekassen sowie der Medizinische Dienst und der Prüfdienst des Verbandes der privaten Krankenversicherung e. V. können mit den nach heimrechtlichen Vorschriften zuständigen Aufsichtsbehörden oder den obersten Landesbehörden ein Modellvorhaben vereinbaren, das darauf zielt, eine abgestimmte Vorgehensweise bei der Prüfung der Qualität von Pflegeeinrichtungen nach diesem Buch und nach heimrechtlichen Vorschriften zu erarbeiten. Von den Richtlinien nach § 114a Absatz 7 und den nach § 115 Absatz 1a bundesweit getroffenen Vereinbarungen kann dabei für die Zwecke und die Dauer des Modellvorhabens abgewichen werden. Die Verantwortung der Pflegekassen und ihrer Verbände für die inhaltliche Bestimmung, Sicherung und Prüfung der Pflege-, Versorgungs- und Betreuungsqualität nach diesem Buch kann durch eine Zusammenarbeit mit den nach heimrechtlichen Vorschriften zuständigen Aufsichtsbehörden oder den obersten Landesbehörden weder eingeschränkt noch erweitert werden.
 
 (3) Zur Verwirklichung der engen Zusammenarbeit sind die Landesverbände der Pflegekassen sowie der Medizinische Dienst und der Prüfdienst des Verbandes der privaten Krankenversicherung e. V. berechtigt und auf Anforderung verpflichtet, der nach heimrechtlichen Vorschriften zuständigen Aufsichtsbehörde die ihnen nach diesem Buch zugänglichen Daten über die Pflegeeinrichtungen, insbesondere über die Zahl und Art der Pflegeplätze und der betreuten Personen (Belegung), über die personelle und sächliche Ausstattung sowie über die Leistungen und Vergütungen der Pflegeeinrichtungen, mitzuteilen. Personenbezogene Daten sind vor der Datenübermittlung zu anonymisieren.
@@ -3200,6 +3992,8 @@ Die maßgeblichen Organisationen der Pflegeberufe auf Bundesebene beauftragen ge
 2. der Vereinbarungen und Beschlüsse nach § 37 Absatz 5 in der ab dem 1. Januar 2017 geltenden Fassung, den §§ 113, 115 Absatz 1a sowie § 115a Absatz 1 Satz 3 und Absatz 2 durch den Qualitätsausschuss nach § 113b sowie der Vereinbarungen und Beschlüsse nach § 113c und der Vereinbarungen nach § 115a Absatz 1 Satz 1 und
 
 3. von Empfehlungen nach § 92c Absatz 5
+
+wirken die auf Bundesebene maßgeblichen Organisationen für die Wahrnehmung der Interessen und der Selbsthilfe pflegebedürftiger und behinderter Menschen nach Maßgabe der Verordnung nach Absatz 2 beratend mit. Das Mitberatungsrecht beinhaltet auch das Recht zur Anwesenheit bei Beschlussfassungen. Bei den durch den Qualitätsausschuss nach § 113b zu treffenden Entscheidungen erhalten diese Organisationen das Recht, Anträge zu stellen. Der Qualitätsausschuss nach § 113b hat über solche Anträge in der nächsten Sitzung zu beraten. Wenn über einen Antrag nicht entschieden werden kann, soll in der Sitzung das Verfahren hinsichtlich der weiteren Beratung und Entscheidung festgelegt werden. Ehrenamtlich Tätige, die von den auf Bundesebene maßgeblichen Organisationen nach Maßgabe einer auf Grund des Absatzes 2 erlassenen Verordnung in die Gremien des Qualitätsausschusses nach § 113b entsandt werden, damit sie dort die in den Sätzen 1 und 3 genannten Rechte dieser Organisationen wahrnehmen, haben Anspruch auf Erstattung der Reisekosten, die ihnen durch die Entsendung entstanden sind, sowie auf den Ersatz des Verdienstausfalls in entsprechender Anwendung des § 41 Absatz 2 des Vierten Buches und einen Pauschbetrag für Zeitaufwand in Höhe eines Fünfzigstels der monatlichen Bezugsgröße (§ 18 des Vierten Buches) für jeden Kalendertag einer Sitzung. Das Nähere regeln die Vereinbarungspartner in der Geschäftsordnung nach § 113b Absatz 7.
 
 (2) Das Bundesministerium für Gesundheit wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Einzelheiten festzulegen für
 
@@ -3279,6 +4073,8 @@ Für den Vertrag zwischen dem Träger einer zugelassenen stationären Pflegeeinr
 
 5. eine gute Digitalisierbarkeit der Bearbeitung von Anträgen, die bei den Pflegekassen eingehen, vorzubereiten.
 
+In die Überlegungen sind dabei gleichberechtigt sowohl digitale Möglichkeiten der Antragstellung als auch andere, nicht digitale Möglichkeiten und Zugangswege zu einer Antragstellung einzubeziehen. In die Untersuchung können ebenfalls formale Vorgaben mit einbezogen werden, die sich nicht auf die Beantragung von Leistungen der Pflegeversicherung beziehen. Der Verband der privaten Krankenversicherung e. V. wird auf dessen Wunsch in das Gremium einbezogen. Die Umsetzung der in dem Gremium erarbeiteten Ergebnisse durch die Pflegekassen im Rahmen der Selbstverwaltung erfolgt fortlaufend; das Gremium veranlasst bei Vorliegen von umsetzungsreifen Ergebnissen jeweils die Weitergabe an die für die Umsetzung zuständigen Stellen, um Erleichterungen in der Praxis zeitnah zu verwirklichen.
+
 (2) Zu den Aufgaben des Gremiums gehört auch
 
 1. sich im Rahmen der Selbstverwaltung der Pflegekassen für eine sachgerechte Verankerung einer dauerhaften Vereinfachung und Vereinheitlichung bei der Beantragung von Leistungen der Pflegeversicherung und einer Reduktion formaler Vorgaben auf das erforderliche Maß einzusetzen sowie dabei ebenfalls eine für alle Beteiligten praxisgerechte Digitalisierbarkeit im Rahmen der Antragsbearbeitung in den Blick zu nehmen,
@@ -3313,6 +4109,8 @@ Für den Vertrag zwischen dem Träger einer zugelassenen stationären Pflegeeinr
 
 8. die Pflegeangebote untereinander digital zu vernetzen.
 
+Die Förderung nach den Sätzen 1 und 2 erfolgt, wenn die Modellvorhaben auf der Grundlage landes- oder kommunalrechtlicher Vorschriften auch durch das jeweilige Land oder die jeweilige kommunale Gebietskörperschaft gefördert werden. Sie erfolgt jeweils in gleicher Höhe wie die Förderung, die vom Land oder von der kommunalen Gebietskörperschaft für die einzelne Fördermaßnahme geleistet wird, so dass insgesamt ein Fördervolumen von 60 Millionen Euro im Kalenderjahr erreicht werden kann. Die Förderung von Modellvorhaben durch den Spitzenverband Bund der Pflegekassen nach den Sätzen 1 und 2 setzt voraus, dass diese den Empfehlungen nach Absatz 3 entsprechen, und erfolgt jeweils im Einvernehmen mit dem Bundesministerium für Gesundheit.
+
 (2) Die privaten Versicherungsunternehmen, die die private Pflege-Pflichtversicherung durchführen, beteiligen sich mit insgesamt 7 Prozent des in Absatz 1 Satz 2 genannten Fördervolumens an der Förderung nach Absatz 1 Satz 1 und 2.
 
 (3) Der Spitzenverband Bund der Pflegekassen beschließt im Einvernehmen mit dem Verband der privaten Krankenversicherung e. V. und den Ländern Empfehlungen, in denen festzulegen ist,
@@ -3330,6 +4128,8 @@ Für den Vertrag zwischen dem Träger einer zugelassenen stationären Pflegeeinr
 6. welchen Anforderungen die Einbringung von Zuschüssen der kommunalen Gebietskörperschaften als Personal- oder Sachmittel mit Zweckbindung genügen müssen, sowie wie im Einzelfall zu prüfen ist, ob die Nutzung von Mitteln und Möglichkeiten der Arbeitsförderung zweckentsprechend eingesetzt werden kann, und
 
 7. wie die Zwischen- und Abschlussberichte der wissenschaftlichen Begleitung dem Spitzenverband Bund der Pflegekassen zugehen.
+
+Vor dem Beschluss der Empfehlungen müssen die kommunalen Spitzenverbände auf Bundesebene, die Landesverbände der Pflegekassen, die Bundesarbeitsgemeinschaft der überörtlichen Träger der Sozialhilfe und der Eingliederungshilfe, die auf Bundesebene maßgeblichen Organisationen für die Wahrnehmung der Interessen und der Selbsthilfe pflegebedürftiger und behinderter Menschen und ihrer Angehörigen, das Bundesamt für Soziale Sicherung sowie die oder der Bevollmächtigte der Bundesregierung für Pflege angehört werden. Die Empfehlungen bedürfen der Zustimmung des Bundesministeriums für Gesundheit unter Beteiligung des Bundesministeriums für Familie, Senioren, Frauen und Jugend. Sie sind dem Bundesministerium für Gesundheit bis zum 30. Juni 2024 vorzulegen.
 
 (4) Die Modellvorhaben sind auf längstens vier Jahre zu befristen. Bei der Vereinbarung und Durchführung von Modellvorhaben kann von den Regelungen des § 37 Absatz 3 bis 9, des Siebten und des Achten Kapitels abgewichen werden, soweit dies zur Erreichung der Ziele eines Modellvorhabens zwingend erforderlich ist.
 
@@ -3431,6 +4231,8 @@ Personen, die nach dem Dritten Kapitel in der sozialen oder privaten Pflegeversi
 
 8. die Höhe der in Ansatz gebrachten Verwaltungs- und Abschlusskosten begrenzt; das Nähere dazu wird in der Rechtsverordnung nach § 130 geregelt.
 
+Der Verband der privaten Krankenversicherung e. V. wird damit beliehen, hierfür brancheneinheitliche Vertragsmuster festzulegen, die von den Versicherungsunternehmen als Teil der Allgemeinen Versicherungsbedingungen förderfähiger Pflege-Zusatzversicherungen zu verwenden sind. Die Beleihung nach Satz 2 umfasst die Befugnis, für Versicherungsunternehmen, die förderfähige private Pflege-Zusatzversicherungen anbieten, einen Ausgleich für Überschäden einzurichten; § 111 Absatz 1 Satz 1 und 2 und Absatz 2 gilt entsprechend. Die Fachaufsicht über den Verband der privaten Krankenversicherung e. V. zu den in den Sätzen 2 und 3 genannten Aufgaben übt das Bundesministerium für Gesundheit aus.
+
 (3) Der Anspruch auf die Zulage entsteht mit Ablauf des Kalenderjahres, für das die Beiträge zu einer privaten Pflege-Zusatzversicherung gemäß § 127 Absatz 1 geleistet worden sind (Beitragsjahr).
 
 ### § 128 — Verfahren; Haftung des Versicherungsunternehmens
@@ -3450,6 +4252,8 @@ Personen, die nach dem Dritten Kapitel in der sozialen oder privaten Pflegeversi
 6. die Bestätigung, dass der Antragsteller eine zulageberechtigte Person im Sinne des § 126 ist, sowie
 
 7. die Bestätigung, dass der jeweilige Versicherungsvertrag die Voraussetzungen des § 127 Absatz 2 erfüllt.
+
+Die zulageberechtigte Person ist verpflichtet, dem Versicherungsunternehmen unverzüglich eine Änderung der Verhältnisse mitzuteilen, die zu einem Wegfall des Zulageanspruchs führt. Hat für das Beitragsjahr, für das das Versicherungsunternehmen bereits eine Zulage beantragt hat, kein Zulageanspruch bestanden, hat das Versicherungsunternehmen diesen Antragsdatensatz zu stornieren.
 
 (2) Die Auszahlung der Zulage erfolgt durch eine zentrale Stelle bei der Deutschen Rentenversicherung Bund; das Nähere, insbesondere die Höhe der Verwaltungskostenerstattung, wird durch Verwaltungsvereinbarung zwischen dem Bundesministerium für Gesundheit und der Deutschen Rentenversicherung Bund geregelt. Die Zulage wird bei Vorliegen der Voraussetzungen an das Versicherungsunternehmen gezahlt, bei dem der Vertrag über die private Pflege-Zusatzversicherung besteht, für den die Zulage beantragt wurde. Wird für eine zulageberechtigte Person die Zulage für mehr als einen privaten Pflege-Zusatzversicherungsvertrag beantragt, so wird die Zulage für den jeweiligen Monat nur für den Vertrag gewährt, für den der Antrag zuerst bei der zentralen Stelle eingegangen ist. Soweit der zuständige Träger der Rentenversicherung keine Versicherungsnummer vergeben hat, vergibt die zentrale Stelle zur Erfüllung der ihr zugewiesenen Aufgaben eine Zulagenummer. Im Fall eines Antrags nach Absatz 1 Satz 3 teilt die zentrale Stelle dem Versicherungsunternehmen die Zulagenummer mit; von dort wird sie an den Antragsteller weitergeleitet. Die zentrale Stelle stellt aufgrund der ihr vorliegenden Informationen fest, ob ein Anspruch auf Zulage besteht, und veranlasst die Auszahlung an das Versicherungsunternehmen zugunsten der zulageberechtigten Person. Ein gesonderter Zulagebescheid ergeht vorbehaltlich des Satzes 9 nicht. Das Versicherungsunternehmen hat die erhaltenen Zulagen unverzüglich dem begünstigten Vertrag gutzuschreiben. Eine Festsetzung der Zulage erfolgt nur auf besonderen Antrag der zulageberechtigten Person. Der Antrag ist schriftlich innerhalb eines Jahres nach Übersendung der Information nach Absatz 3 durch das Versicherungsunternehmen vom Antragsteller an das Versicherungsunternehmen zu richten. Das Versicherungsunternehmen leitet den Antrag der zentralen Stelle zur Festsetzung zu. Es hat dem Antrag eine Stellungnahme und die zur Festsetzung erforderlichen Unterlagen beizufügen. Die zentrale Stelle teilt die Festsetzung auch dem Versicherungsunternehmen mit. Erkennt die zentrale Stelle nachträglich, dass der Zulageanspruch nicht bestanden hat oder weggefallen ist, so hat sie zu Unrecht gutgeschriebene oder ausgezahlte Zulagen zurückzufordern und dies dem Versicherungsunternehmen durch Datensatz mitzuteilen.
 
@@ -3535,6 +4339,28 @@ Das Sondervermögen gilt nach Auszahlung seines Vermögens als aufgelöst.
 
 2. bei denen spätestens am 31. Dezember 2016 alle Voraussetzungen für einen Anspruch auf eine regelmäßig wiederkehrende Leistung der Pflegeversicherung vorliegen,
 
+werden mit Wirkung ab dem 1. Januar 2017 ohne erneute Antragstellung und ohne erneute Begutachtung nach Maßgabe von Satz 3 einem Pflegegrad zugeordnet. Die Zuordnung ist dem Versicherten schriftlich mitzuteilen. Für die Zuordnung gelten die folgenden Kriterien:
+
+1. Versicherte, bei denen eine Pflegestufe nach den §§ 14 und 15 in der am 31. Dezember 2016 geltenden Fassung, aber nicht zusätzlich eine erheblich eingeschränkte Alltagskompetenz nach § 45a in der am 31. Dezember 2016 geltenden Fassung festgestellt wurde, werden übergeleitet
+
+a) von Pflegestufe I in den Pflegegrad 2,
+
+b) von Pflegestufe II in den Pflegegrad 3,
+
+c) von Pflegestufe III in den Pflegegrad 4 oder
+
+d) von Pflegestufe III in den Pflegegrad 5, soweit die Voraussetzungen für Leistungen nach § 36 Absatz 4 oder § 43 Absatz 3 in der am 31. Dezember 2016 geltenden Fassung festgestellt wurden;
+
+2. Versicherte, bei denen eine erheblich eingeschränkte Alltagskompetenz nach § 45a in der am 31. Dezember 2016 geltenden Fassung festgestellt wurde, werden übergeleitet
+
+a) bei nicht gleichzeitigem Vorliegen einer Pflegestufe nach den §§ 14 und 15 in der am 31. Dezember 2016 geltenden Fassung in den Pflegegrad 2,
+
+b) bei gleichzeitigem Vorliegen der Pflegestufe I nach den §§ 14 und 15 in der am 31. Dezember 2016 geltenden Fassung in den Pflegegrad 3,
+
+c) bei gleichzeitigem Vorliegen der Pflegestufe II nach den §§ 14 und 15 in der am 31. Dezember 2016 geltenden Fassung in den Pflegegrad 4,
+
+d) bei gleichzeitigem Vorliegen der Pflegestufe III nach den §§ 14 und 15 in der am 31. Dezember 2016 geltenden Fassung, auch soweit zusätzlich die Voraussetzungen für Leistungen nach § 36 Absatz 4 oder § 43 Absatz 3 in der am 31. Dezember 2016 geltenden Fassung festgestellt wurden, in den Pflegegrad 5.
+
 (3) Die Zuordnung zu dem Pflegegrad, in den der Versicherte gemäß Absatz 2 übergeleitet worden ist, bleibt auch bei einer Begutachtung nach dem ab dem 1. Januar 2017 geltenden Recht erhalten, es sei denn, die Begutachtung führt zu einer Anhebung des Pflegegrades oder zu der Feststellung, dass keine Pflegebedürftigkeit im Sinne der §§ 14 und 15 in der ab dem 1. Januar 2017 geltenden Fassung mehr vorliegt. Satz 1 gilt auch bei einem Erlöschen der Mitgliedschaft im Sinne von § 35 ab dem 1. Januar 2017, wenn die neue Mitgliedschaft unmittelbar im Anschluss begründet wird. Die Pflegekasse, bei der die Mitgliedschaft beendet wird, ist verpflichtet, der Pflegekasse, bei der die neue Mitgliedschaft begründet wird, die bisherige Einstufung des Versicherten rechtzeitig schriftlich mitzuteilen. Entsprechendes gilt bei einem Wechsel zwischen privaten Krankenversicherungsunternehmen und einem Wechsel von sozialer zu privater sowie von privater zu sozialer Pflegeversicherung.
 
 (4) Stellt ein Versicherter, bei dem das Vorliegen einer Pflegebedürftigkeit oder einer erheblich eingeschränkten Alltagskompetenz nach § 45a in der am 31. Dezember 2016 geltenden Fassung festgestellt wurde, ab dem 1. Januar 2017 einen erneuten Antrag auf Feststellung von Pflegebedürftigkeit und lagen die tatsächlichen Voraussetzungen für einen höheren als durch die Überleitung erreichten Pflegegrad bereits vor dem 1. Januar 2017 vor, richten sich die ab dem Zeitpunkt der Änderung der tatsächlichen Verhältnisse zu erbringenden Leistungen im Zeitraum vom 1. November 2016 bis 31. Dezember 2016 nach dem ab 1. Januar 2017 geltenden Recht. Entsprechendes gilt für Versicherte bei einem privaten Pflegeversicherungsunternehmen.
@@ -3548,6 +4374,8 @@ Das Sondervermögen gilt nach Auszahlung seines Vermögens als aufgelöst.
 1. die am 31. Dezember 2016 einen Anspruch auf den erhöhten Betrag nach § 45b Absatz 1 in der am 31. Dezember 2016 geltenden Fassung haben und
 
 2. deren Höchstleistungsansprüche, die ihnen nach den §§ 36, 37 und 41 unter Berücksichtigung des § 140 Absatz 2 und 3 ab dem 1. Januar 2017 zustehen, nicht um jeweils mindestens 83 Euro monatlich höher sind als die entsprechenden Höchstleistungsansprüche, die ihnen nach den §§ 36, 37 und 41 unter Berücksichtigung des § 123 in der am 31. Dezember 2016 geltenden Fassung am 31. Dezember 2016 zustanden,
+
+haben ab dem 1. Januar 2017 Anspruch auf einen Zuschlag auf den Entlastungsbetrag nach § 45b in der ab dem 1. Januar 2017 jeweils geltenden Fassung. Die Höhe des monatlichen Zuschlags ergibt sich aus der Differenz zwischen 208 Euro und dem Leistungsbetrag, der in § 45b Absatz 1 Satz 1 in der ab dem 1. Januar 2017 jeweils geltenden Fassung festgelegt ist. Das Bestehen eines Anspruchs auf diesen Zuschlag ist den Versicherten schriftlich mitzuteilen und zu erläutern. Für den Zuschlag auf den Entlastungsbetrag gilt § 45b Absatz 3 entsprechend. Bei Versicherten, die keinen Anspruch auf einen Zuschlag haben und deren Ansprüche nach § 45b zum 1. Januar 2017 von 208 Euro auf 125 Euro monatlich abgesenkt werden, sind zur Sicherstellung des Besitzstandsschutzes monatlich Leistungen der Pflegeversicherung in Höhe von bis zu 83 Euro nicht auf Fürsorgeleistungen zur Pflege anzurechnen.
 
 (3) (weggefallen)
 
@@ -3566,6 +4394,8 @@ Das Sondervermögen gilt nach Auszahlung seines Vermögens als aufgelöst.
 1. bei der versorgten Person keine Pflegebedürftigkeit im Sinne der §§ 14 und 15 in der ab dem 1. Januar 2017 geltenden Fassung vorliegt oder
 
 2. die pflegende Person keine Pflegeperson im Sinne des § 19 in der ab dem 1. Januar 2017 geltenden Fassung ist.
+
+Absatz 4 ist auch nicht mehr anwendbar, wenn sich nach dem 31. Dezember 2016 eine Änderung in den Pflegeverhältnissen ergibt, die zu einer Änderung der beitragspflichtigen Einnahmen nach § 166 Absatz 2 des Sechsten Buches in der ab dem 1. Januar 2017 geltenden Fassung führt oder ein Ausschlussgrund nach § 3 Satz 2 oder 3 des Sechsten Buches eintritt.
 
 (6) Für Pflegepersonen im Sinne des § 44 Absatz 2 gelten die Absätze 4, 4a und 5 entsprechend.
 
@@ -3590,6 +4420,8 @@ Bei Versicherten, die nach § 140 von einer Pflegestufe in einen Pflegegrad übe
 3. es sich um eine Prüfung der Pflegebedürftigkeit von Kindern handelt oder
 
 4. die der Begutachtung unmittelbar vorangegangene Begutachtung das Ergebnis enthält, dass Pflegebedürftigkeit im Sinne des § 14 Absatz 1 nicht vorliegt.
+
+Sowohl Personen- und Altersgruppen als auch Begutachtungsanlässe und Begutachtungssituationen, in denen eine Begutachtung durch ein strukturiertes telefonisches Interview aus fachlicher Sicht entweder nicht oder nur bei Anwesenheit einer weiteren Person, die die antragstellende Person bei der Begutachtung unterstützt, angezeigt ist, sind in den Anpassungen nach Absatz 1 abschließend aufzuführen. Für Fallkonstellationen nach Satz 4 ist eine ergänzende oder alternative Begutachtung aufgrund eines strukturierten telefonischen Interviews ausgeschlossen oder, sofern die Anwesenheit einer weiteren Person zur Unterstützung bei der Begutachtung angezeigt ist, nur bei Anwesenheit einer weiteren Person möglich; die Anwesenheit der Unterstützungsperson ist vor Beginn der Begutachtung festzustellen. Gutachterinnen und Gutachter, die strukturierte telefonische Interviews durchführen, müssen über Vorerfahrungen in der Begutachtung mittels persönlicher Untersuchung von Versicherten in deren Wohnbereich verfügen; weitere Einzelheiten zu der Qualifikation von Gutachterinnen und Gutachtern sind in den Anpassungen nach Absatz 1 vorzugeben.
 
 (3) § 17 Absatz 2 findet Anwendung. Eine Genehmigung des Bundesministeriums für Gesundheit wird frühestens am 15. August 2023 wirksam. Die Nichtbeanstandung der nach Absatz 1 angepassten Richtlinien kann vom Bundesministerium für Gesundheit mit Auflagen verbunden werden. Das Bundesministerium für Gesundheit kann zur Erfüllung dieser Auflagen eine angemessene Frist setzen.
 
@@ -3640,6 +4472,8 @@ Für pflegebedürftige Menschen mit Behinderungen, die am 1. Januar 2017 Anspruc
 1. diese innerhalb des Klausurbereichs einer Ordenseinrichtung leben, in der die pflegerische Versorgung der Ordensmitglieder oder Angehöriger anderer Ordensgemeinschaften bis zum 31. Dezember 2025 auf eigener vertraglicher Grundlage mit den Pflegekassen erbracht wurde, und
 
 2. die pflegerische Versorgung weiterhin innerhalb des Klausurbereichs einer Ordenseinrichtung erbracht und durch diese sichergestellt wird.
+
+Der Anspruch ist in Abhängigkeit vom jeweiligen Pflegegrad je Kalendermonat auf die Höhe der Beträge nach § 43 Absatz 2 Satz 2 und Absatz 3 begrenzt. Weitere Ansprüche auf Leistungen nach den §§ 36 bis 45h stehen den Pflegebedürftigen daneben nicht zu.
 
 (2) Der Spitzenverband Bund der Pflegekassen für die Verbände der Pflegekassen auf Bundesebene und die Vereinigungen der Ordensgemeinschaften entwickeln gemeinsam ein Konzept zur langfristigen pflegerischen Versorgung der pflegebedürftigen Personen nach Absatz 1 unter Einhaltung der Vorschriften dieses Buches und ergreifen entsprechende Maßnahmen zur Umsetzung.
 
@@ -3701,6 +4535,8 @@ Abweichend von § 37 Absatz 3 Satz 1 erfolgt die von den Pflegebedürftigen abzu
 
 3. die häusliche Pflege nicht anders sichergestellt werden kann.
 
+Abweichend von § 44a Absatz 6 Satz 1 haben landwirtschaftliche Unternehmer nach § 2 Absatz 1 Nummer 1 und 2 des Zweiten Gesetzes über die Krankenversicherung der Landwirte Anspruch auf Betriebshilfe für bis zu insgesamt 20 Arbeitstage, um die Pflege eines pflegebedürftigen nahen Angehörigen im Sinne des § 7 Absatz 3 des Pflegezeitgesetzes sicherzustellen oder zu organisieren, unabhängig davon, ob eine akut aufgetretene Pflegesituation vorliegt, sofern die Voraussetzungen nach Satz 1 Nummer 1 und 3 erfüllt sind. Abweichend von § 44a Absatz 6 Satz 3 haben privat pflegeversicherte landwirtschaftliche Unternehmer Anspruch auf Kostenerstattung für bis zu insgesamt 20 Arbeitstage Betriebshilfe, um die Pflege eines pflegebedürftigen nahen Angehörigen im Sinne des § 7 Absatz 3 des Pflegezeitgesetzes sicherzustellen oder zu organisieren, unabhängig davon, ob eine akut aufgetretene Pflegesituation vorliegt, sofern die Voraussetzungen nach Satz 1 Nummer 1 und 3 erfüllt sind.
+
 (6) Die Absätze 1, 5 und 5b gelten bis einschließlich 30. April 2023. Absatz 5d gilt in dem Zeitraum vom 23. Mai 2020 bis einschließlich 30. April 2023.
 
 ### § 150a — Pflegebonus zur Anerkennung der besonderen Leistungen in der Coronavirus-SARS-CoV-2-Pandemie
@@ -3712,6 +4548,16 @@ Abweichend von § 37 Absatz 3 Satz 1 erfolgt die von den Pflegebedürftigen abzu
 1. am 30. Juni 2022 nur deshalb nicht mehr beschäftigt und tätig sind, weil für sie zu diesem Zeitpunkt ein Anspruch auf Rente aus der gesetzlichen Rentenversicherung bestand oder
 
 2. am 30. Juni 2022 nur deshalb nicht beschäftigt und tätig sind, weil sie Krankengeld, Krankentagegeld, Verletztengeld, Versorgungskrankengeld, Übergangsgeld, Pflegeunterstützungsgeld oder Mutterschaftsgeld beziehen oder nach den gesetzlichen Vorschriften Erziehungsgeld oder Elterngeld beziehen oder Elternzeit oder eine Freistellung nach § 3 des Pflegezeitgesetzes in Anspruch nehmen oder Wehrdienst oder Zivildienst leisten.
+
+Einen Anspruch auf einen Corona-Pflegebonus haben auch Freiwillige im Sinne von § 2 des Bundesfreiwilligendienstgesetzes und Freiwillige im Sinne von § 2 des Jugendfreiwilligendienstegesetzes im freiwilligen sozialen Jahr, die im Bemessungszeitraum mindestens drei Monate in einer zugelassenen oder für eine zugelassene Pflegeeinrichtung ihren Dienst geleistet haben. Die Höhe des Corona-Pflegebonus beträgt
+
+1. 550 Euro für Beschäftigte, die Leistungen nach diesem Buch oder im ambulanten Bereich nach dem Fünften Buch durch die direkte Pflege und Betreuung von Pflegebedürftigen erbringen,
+
+2. 370 Euro für andere Beschäftigte, die in einem Umfang von mindestens 25 Prozent ihrer Arbeitszeit gemeinsam mit Pflegebedürftigen tagesstrukturierend, aktivierend, betreuend oder pflegend tätig sind,
+
+3. 60 Euro für Freiwillige im Sinne von § 2 des Bundesfreiwilligendienstgesetzes und Freiwillige im Sinne von § 2 des Jugendfreiwilligendienstegesetzes im freiwilligen sozialen Jahr und
+
+4. 190 Euro für alle Beschäftigten, die nicht unter die Nummern 1 bis 3 fallen.
 
 (3) Den folgenden Auszubildenden, die mit einer zugelassenen Pflegeeinrichtung einen Ausbildungsvertrag geschlossen haben oder im Bemessungszeitraum mindestens drei Monate in einer zugelassenen Pflegeeinrichtung zur Durchführung der praktischen Ausbildung tätig waren, ist ein Corona-Pflegebonus in Höhe von 330 Euro zu zahlen:
 
@@ -3726,6 +4572,8 @@ Abweichend von § 37 Absatz 3 Satz 1 erfolgt die von den Pflegebedürftigen abzu
 5. Auszubildenden zur Gesundheits- und Kinderkrankenpflegerin oder zum Gesundheits- und Kinderkrankenpfleger nach § 66 Absatz 1 Satz 1 Nummer 2 des Pflegeberufegesetzes oder
 
 6. Auszubildenden zur Pflegefachfrau oder zum Pflegefachmann nach dem Pflegeberufegesetz.
+
+Satz 1 gilt entsprechend für Auszubildende in landesrechtlich geregelten Assistenz- oder Helferausbildungen in der Pflege von mindestens einjähriger Dauer.
 
 (4) An Beschäftigte, die im Bemessungszeitraum mindestens drei Monate in einer zugelassenen Pflegeeinrichtung tätig waren und in dieser Zeit ganz oder teilweise in Teilzeit gearbeitet haben, ist der Corona-Pflegebonus anteilig im Verhältnis zu den in Absatz 2 Satz 1 genannten Höhen zu zahlen. Der jeweilige Anteil entspricht dem Anteil der von ihnen wöchentlich durchschnittlich in dem Bemessungszeitraum tatsächlich geleisteten Stunden im Verhältnis zur regelmäßigen Wochenarbeitszeit der bei derselben Pflegeeinrichtung Vollzeitbeschäftigten, mindestens jedoch dem Anteil der mit ihnen vertraglich vereinbarten durchschnittlichen Wochenarbeitszeit im Verhältnis zur regelmäßigen Wochenarbeitszeit der bei der Pflegeeinrichtung Vollzeitbeschäftigten. Abweichend von Satz 1 ist der Corona-Pflegebonus nach Absatz 2 ungekürzt an Teilzeitbeschäftigte zu zahlen, wenn sie im Bemessungszeitraum mindestens drei Monate in einer zugelassenen Pflegeeinrichtung tätig waren und ihre wöchentliche tatsächliche oder vertragliche Arbeitszeit in diesem Zeitraum 35 Stunden oder mehr betrug.
 
@@ -3803,13 +4651,92 @@ Wenn der Mittelbestand der sozialen Pflegeversicherung aufgrund pandemiebedingte
 
 (7) Der Spitzenverband Bund der Pflegekassen evaluiert die Auswirkungen der Regelungen dieses Abschnitts insbesondere auf die Entwicklung der Heimentgelte und legt hierzu bis zum 29. November 2024 einen entsprechenden Bericht vor.
 
-### Anlage 1 — (zu § 15)
+### Anlage 1 — (zu § 15) Einzelpunkte der Module 1 bis 6; Bildung der Summe der Einzelpunkte in jedem Modul
+
+Modul 1: Einzelpunkte im Bereich der Mobilität
+
+Das Modul umfasst fünf Kriterien, deren Ausprägungen in den folgenden Kategorien mit den nachstehenden Einzelpunkten gewertet werden:
+
+| Ziffer | Kriterien | selbständig | überwiegend selbständig | überwiegend unselbständig | unselbständig |
+| --- | --- | --- | --- | --- | --- |
+| 1.1 | Positionswechsel im Bett | 0 | 1 | 2 | 3 |
+| 1.2 | Halten einer stabilen Sitzposition | 0 | 1 | 2 | 3 |
+| 1.3 | Umsetzen | 0 | 1 | 2 | 3 |
+| 1.4 | Fortbewegen innerhalb des Wohnbereichs | 0 | 1 | 2 | 3 |
+| 1.5 | Treppensteigen | 0 | 1 | 2 | 3 |
+
+Modul 2: Einzelpunkte im Bereich der kognitiven und kommunikativen Fähigkeiten
+
+Das Modul umfasst elf Kriterien, deren Ausprägungen in den folgenden Kategorien mit den nachstehenden Einzelpunkten gewertet werden:
+
+| Ziffer | Kriterien | Fähigkeit vorhanden/ unbeeinträchtigt | Fähigkeit größtenteils vorhanden | Fähigkeit in geringem Maße vorhanden | Fähigkeit nicht vorhanden |
+| --- | --- | --- | --- | --- | --- |
+| 2.1 | Erkennen von Personen aus dem näheren Umfeld | 0 | 1 | 2 | 3 |
+| 2.2 | Örtliche Orientierung | 0 | 1 | 2 | 3 |
+| 2.3 | Zeitliche Orientierung | 0 | 1 | 2 | 3 |
+| 2.4 | Erinnern an wesentliche Ereignisse oder Beobachtungen | 0 | 1 | 2 | 3 |
+| 2.5 | Steuern von mehrschrittigen Alltagshandlungen | 0 | 1 | 2 | 3 |
+| 2.6 | Treffen von Entscheidungen im Alltag | 0 | 1 | 2 | 3 |
+| 2.7 | Verstehen von Sachverhalten und Informationen | 0 | 1 | 2 | 3 |
+| 2.8 | Erkennen von Risiken und Gefahren | 0 | 1 | 2 | 3 |
+| 2.9 | Mitteilen von elementaren Bedürfnissen | 0 | 1 | 2 | 3 |
+| 2.10 | Verstehen von Aufforderungen | 0 | 1 | 2 | 3 |
+| 2.11 | Beteiligen an einem Gespräch | 0 | 1 | 2 | 3 |
+
+Modul 3: Einzelpunkte im Bereich der Verhaltensweisen und psychische Problemlagen
+
+Das Modul umfasst dreizehn Kriterien, deren Häufigkeit des Auftretens in den folgenden Kategorien mit den nachstehenden Einzelpunkten gewertet wird:
+
+| Ziffer | Kriterien | nie oder sehr selten | selten (ein- bis dreimal innerhalb von zwei Wochen) | häufig (zweimal bis mehrmals wöchentlich, aber nicht täglich) | täglich |
+| --- | --- | --- | --- | --- | --- |
+| 3.1 | Motorisch geprägte Verhaltensauffälligkeiten | 0 | 1 | 3 | 5 |
+| 3.2 | Nächtliche Unruhe | 0 | 1 | 3 | 5 |
+| 3.3 | Selbstschädigendes und autoaggressives Verhalten | 0 | 1 | 3 | 5 |
+| 3.4 | Beschädigen von Gegenständen | 0 | 1 | 3 | 5 |
+| 3.5 | Physisch aggressives Verhalten gegenüber anderen Personen | 0 | 1 | 3 | 5 |
+| 3.6 | Verbale Aggression | 0 | 1 | 3 | 5 |
+| 3.7 | Andere pflegerelevante vokale Auffälligkeiten | 0 | 1 | 3 | 5 |
+| 3.8 | Abwehr pflegerischer und anderer unterstützender Maßnahmen | 0 | 1 | 3 | 5 |
+| 3.9 | Wahnvorstellungen | 0 | 1 | 3 | 5 |
+| 3.10 | Ängste | 0 | 1 | 3 | 5 |
+| 3.11 | Antriebslosigkeit bei depressiver Stimmungslage | 0 | 1 | 3 | 5 |
+| 3.12 | Sozial inadäquate Verhaltensweisen | 0 | 1 | 3 | 5 |
+| 3.13 | Sonstige pflegerelevante inadäquate Handlungen | 0 | 1 | 3 | 5 |
+
+Modul 4: Einzelpunkte im Bereich der Selbstversorgung
 
 Das Modul umfasst dreizehn Kriterien:
+
+Einzelpunkte für die Kriterien der Ziffern 4.1 bis 4.12
+
+Die Ausprägungen der Kriterien 4.1 bis 4.12 werden in den folgenden Kategorien mit den nachstehenden Punkten gewertet:
+
+| Ziffer | Kriterien | selbständig | überwiegend selbständig | überwiegend unselbständig | unselbständig |
+| --- | --- | --- | --- | --- | --- |
+| 4.1 | Waschen des vorderen Oberkörpers | 0 | 1 | 2 | 3 |
+| 4.2 | Körperpflege im Bereich des Kopfes (Kämmen, Zahnpflege/Prothesenreinigung, Rasieren) | 0 | 1 | 2 | 3 |
+| 4.3 | Waschen des Intimbereichs | 0 | 1 | 2 | 3 |
+| 4.4 | Duschen und Baden einschließlich Waschen der Haare | 0 | 1 | 2 | 3 |
+| 4.5 | An- und Auskleiden des Oberkörpers | 0 | 1 | 2 | 3 |
+| 4.6 | An- und Auskleiden des Unterkörpers | 0 | 1 | 2 | 3 |
+| 4.7 | Mundgerechtes Zubereiten der Nahrung und Eingießen von Getränken | 0 | 1 | 2 | 3 |
+| 4.8 | Essen | 0 | 3 | 6 | 9 |
+| 4.9 | Trinken | 0 | 2 | 4 | 6 |
+| 4.10 | Benutzen einer Toilette oder eines Toilettenstuhls | 0 | 2 | 4 | 6 |
+| 4.11 | Bewältigen der Folgen einer Harninkontinenz und Umgang mit Dauerkatheter und Urostoma | 0 | 1 | 2 | 3 |
+| 4.12 | Bewältigen der Folgen einer Stuhlinkontinenz und Umgang mit Stoma | 0 | 1 | 2 | 3 |
 
 Die Ausprägungen des Kriteriums der Ziffer 4.8 sowie die Ausprägung der Kriterien der Ziffern 4.9 und 4.10 werden wegen ihrer besonderen Bedeutung für die pflegerische Versorgung stärker gewichtet.
 
 Die Einzelpunkte für die Kriterien der Ziffern 4.11 und 4.12 gehen in die Berechnung nur ein, wenn bei der Begutachtung beim Versicherten darüber hinaus die Feststellung „überwiegend inkontinent“ oder „vollständig inkontinent“ getroffen wird oder eine künstliche Ableitung von Stuhl oder Harn erfolgt.
+
+Einzelpunkte für das Kriterium der Ziffer 4.13
+
+Die Ausprägungen des Kriteriums der Ziffer 4.13 werden in den folgenden Kategorien mit den nachstehenden Einzelpunkten gewertet:
+
+| Ziffer | Kriterium | entfällt | teilweise | vollständig |
+| --- | --- | --- | --- | --- |
+| 4.13 | Ernährung parental oder über Sonde | 0 | 6 | 3 |
 
 Das Kriterium ist mit „entfällt“ (0 Punkte) zu bewerten, wenn eine regelmäßige und tägliche parenterale Ernährung oder Sondenernährung auf Dauer, voraussichtlich für mindestens sechs Monate, nicht erforderlich ist. Kann die parenterale Ernährung oder Sondenernährung ohne Hilfe durch andere selbständig durchgeführt werden, werden ebenfalls keine Punkte vergeben.
 
@@ -3819,22 +4746,135 @@ Das Kriterium ist mit „vollständig“ (3 Punkte) zu bewerten, wenn die Aufnah
 
 Bei einer vollständigen parenteralen Ernährung oder Sondenernährung werden weniger Punkte vergeben als bei einer teilweisen parenteralen Ernährung oder Sondenernährung, da der oft hohe Aufwand zur Unterstützung bei der oralen Nahrungsaufnahme im Fall ausschließlich parenteraler oder Sondenernährung weitgehend entfällt.
 
+Einzelpunkte für das Kriterium der Ziffer 4.K
+
+Bei Kindern im Alter bis 18 Monate werden die Kriterien der Ziffern 4.1 bis 4.13 durch das Kriterium 4.K ersetzt und wie folgt gewertet:
+
+| Ziffer | Kriterium | Einzelpunkte |
+| --- | --- | --- |
+| 4.K | Bestehen gravierender Probleme bei der Nahrungsaufnahme bei Kindern bis zu 18 Monaten, die einen außergewöhnlich pflegeintensiven Hilfebedarf auslösen | 20 |
+
+Modul 5: Einzelpunkte im Bereich der Bewältigung von und des selbständigen Umgangs mit krankheits- oder therapiebedingten Anforderungen und Belastungen
+
 Das Modul umfasst sechzehn Kriterien.
+
+Einzelpunkte für die Kriterien der Ziffern 5.1 bis 5.7
+
+Die durchschnittliche Häufigkeit der Maßnahmen pro Tag bei den Kriterien der Ziffern 5.1 bis 5.7 wird in den folgenden Kategorien mit den nachstehenden Einzelpunkten gewertet:
+
+| Ziffer | Kriterien in Bezug auf | entfällt oder selbständig | Anzahl der Maßnahmen |  |  |
+| --- | --- | --- | --- | --- | --- |
+| pro Tag | pro Woche | pro Monat |  |  |  |
+| 5.1 | Medikation | 0 |  |  |  |
+| 5.2 | Injektionen (subcutan oder intramuskulär) | 0 |  |  |  |
+| 5.3 | Versorgung intravenöser Zugänge (Port) | 0 |  |  |  |
+| 5.4 | Absaugen und Sauerstoffgabe | 0 |  |  |  |
+| 5.5 | Einreibungen oder Kälte- und Wärmeanwendungen | 0 |  |  |  |
+| 5.6 | Messung und Deutung von Körperzuständen | 0 |  |  |  |
+| 5.7 | Körpernahe Hilfsmittel | 0 |  |  |  |
+| Summe der Maßnahmen aus 5.1 bis 5.7 | 0 |  |  |  |  |
+| Umrechnung in Maßnahmen pro Tag | 0 |  |  |  |  |
+
+| Einzelpunkte für die Kriterien der Ziffern 5.1 bis 5.7 |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Maßnahme pro Tag | keine oder seltener als einmal täglich | mindestens einmal bis maximal dreimal täglich | mehr als dreimal bis maximal achtmal täglich | mehr als achtmal täglich |
+| Einzelpunkte | 0 | 1 | 2 | 3 |
 
 Für jedes der Kriterien 5.1 bis 5.7 wird zunächst die Anzahl der durchschnittlich durchgeführten Maßnahmen, die täglich und auf Dauer, voraussichtlich für mindestens sechs Monate, vorkommen, in der Spalte pro Tag, die Maßnahmen, die wöchentlich und auf Dauer, voraussichtlich für mindestens sechs Monate, vorkommen, in der Spalte pro Woche und die Maßnahmen, die monatlich und auf Dauer, voraussichtlich für mindestens sechs Monate, vorkommen, in der Spalte pro Monat erfasst. Berücksichtigt werden nur Maßnahmen, die vom Versicherten nicht selbständig durchgeführt werden können.
 
 Die Zahl der durchschnittlich durchgeführten täglichen, wöchentlichen und monatlichen Maßnahmen wird für die Kriterien 5.1 bis 5.7 summiert (erfolgt zum Beispiel täglich dreimal eine Medikamentengabe – Kriterium 5.1 – und einmal Blutzuckermessen – Kriterium 5.6 –, entspricht dies vier Maßnahmen pro Tag). Diese Häufigkeit wird umgerechnet in einen Durchschnittswert pro Tag. Für die Umrechnung der Maßnahmen pro Monat in Maßnahmen pro Tag wird die Summe der Maßnahmen pro Monat durch 30 geteilt. Für die Umrechnung der Maßnahmen pro Woche in Maßnahmen pro Tag wird die Summe der Maßnahmen pro Woche durch 7 geteilt.
 
+Einzelpunkte für die Kriterien der Ziffern 5.8 bis 5.11
+
+Die durchschnittliche Häufigkeit der Maßnahmen pro Tag bei den Kriterien der Ziffern 5.8 bis 5.11 wird in den folgenden Kategorien mit den nachstehenden Einzelpunkten gewertet:
+
+| Ziffer | Kriterien in Bezug auf | entfällt oder selbständig | Anzahl der Maßnahmen |  |  |
+| --- | --- | --- | --- | --- | --- |
+| pro Tag | pro Woche | pro Monat |  |  |  |
+| 5.8 | Verbandswechsel und Wundversorgung | 0 |  |  |  |
+| 5.9 | Versorgung mit Stoma | 0 |  |  |  |
+| 5.10 | Regelmäßige Einmalkatheterisierung und Nutzung von Abführmethoden | 0 |  |  |  |
+| 5.11 | Therapiemaßnahmen in häuslicher Umgebung | 0 |  |  |  |
+| Summe der Maßnahmen aus 5.8 bis 5.11 | 0 |  |  |  |  |
+| Umrechnung in Maßnahmen pro Tag | 0 |  |  |  |  |
+
+| Einzelpunkte für die Kriterien der Ziffern 5.8 bis 5.11 |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Maßnahme pro Tag | keine oder seltener als einmal wöchentlich | ein- bis mehrmals wöchentlich | ein- bis unter dreimal täglich | mindestens dreimal täglich |
+| Einzelpunkte | 0 | 1 | 2 | 3 |
+
 Für jedes der Kriterien 5.8 bis 5.11 wird zunächst die Anzahl der durchschnittlich durchgeführten Maßnahmen, die täglich und auf Dauer, voraussichtlich für mindestens sechs Monate, vorkommen, in der Spalte pro Tag, die Maßnahmen, die wöchentlich und auf Dauer, voraussichtlich für mindestens sechs Monate, vorkommen, in der Spalte pro Woche und die Maßnahmen, die monatlich und auf Dauer, voraussichtlich für mindestens sechs Monate, vorkommen, in der Spalte pro Monat erfasst. Berücksichtigt werden nur Maßnahmen, die vom Versicherten nicht selbständig durchgeführt werden können.
 
 Die Zahl der durchschnittlich durchgeführten täglichen, wöchentlichen und monatlichen Maßnahmen wird für die Kriterien 5.8 bis 5.11 summiert. Diese Häufigkeit wird umgerechnet in einen Durchschnittswert pro Tag. Für die Umrechnung der Maßnahmen pro Monat in Maßnahmen pro Tag wird die Summe der Maßnahmen pro Monat durch 30 geteilt. Für die Umrechnung der Maßnahmen pro Woche in Maßnahmen pro Tag wird die Summe der Maßnahmen pro Woche durch 7 geteilt.
+
+Einzelpunkte für die Kriterien der Ziffern 5.12 bis 5.K
+
+Die durchschnittliche wöchentliche oder monatliche Häufigkeit von zeit- und technikintensiven Maßnahmen in häuslicher Umgebung, die auf Dauer, voraussichtlich für mindestens sechs Monate, vorkommen, wird in den folgenden Kategorien mit den nachstehenden Einzelpunkten gewertet:
+
+| Ziffer | Kriterium in Bezug auf | entfällt oder selbständig | täglich | wöchentliche Häufigkeit multipliziert mit | monatliche Häufigkeit multipliziert mit |
+| --- | --- | --- | --- | --- | --- |
+| 5.12 | Zeit- und technikintensive Maßnahmen in häuslicher Umgebung | 0 | 60 | 8,6 | 2 |
 
 Für das Kriterium der Ziffer 5.12 wird zunächst die Anzahl der regelmäßig und mit durchschnittlicher Häufigkeit durchgeführten Maßnahmen, die wöchentlich vorkommen, und die Anzahl der regelmäßig und mit durchschnittlicher Häufigkeit durchgeführten Maßnahmen, die monatlich vorkommen, erfasst. Kommen Maßnahmen regelmäßig täglich vor, werden 60 Punkte vergeben.
 
 Jede regelmäßige wöchentliche Maßnahme wird mit 8,6 Punkten gewertet. Jede regelmäßige monatliche Maßnahme wird mit zwei Punkten gewertet.
 
+Die durchschnittliche wöchentliche oder monatliche Häufigkeit der Kriterien der Ziffern 5.13 bis 5.K wird wie folgt erhoben und mit den nachstehenden Punkten gewertet:
+
+| Ziffer | Kriterien | entfällt oder selbständig | wöchentliche Häufigkeit multipliziert mit | monatliche Häufigkeit multipliziert mit |
+| --- | --- | --- | --- | --- |
+| 5.13 | Arztbesuche | 0 | 4,3 | 1 |
+| 5.14 | Besuch anderer medizinischer oder therapeutischer Einrichtungen (bis zu drei Stunden) | 0 | 4,3 | 1 |
+| 5.15 | Zeitlich ausgedehnte Besuche anderer medizinischer oder therapeutischer Einrichtungen (länger als drei Stunden) | 0 | 8,6 | 2 |
+| 5.K | Besuche von Einrichtungen zur Frühförderung bei Kindern | 0 | 4,3 | 1 |
+
 Für jedes der Kriterien der Ziffern 5.13 bis 5.K wird zunächst die Anzahl der regelmäßig und mit durchschnittlicher Häufigkeit durchgeführten Besuche, die wöchentlich und auf Dauer, voraussichtlich für mindestens sechs Monate, vorkommen, und die Anzahl der regelmäßig und mit durchschnittlicher Häufigkeit durchgeführten Besuche, die monatlich und auf Dauer, voraussichtlich für mindestens sechs Monate, vorkommen, erfasst. Jeder regelmäßige monatliche Besuch wird mit einem Punkt gewertet. Jeder regelmäßige wöchentliche Besuch wird mit 4,3 Punkten gewertet. Handelt es sich um zeitlich ausgedehnte Arztbesuche oder Besuche von anderen medizinischen oder therapeutischen Einrichtungen, werden sie doppelt gewertet.
+
+Die Punkte der Kriterien 5.12 bis 5.15 – bei Kindern bis 5.K – werden addiert. Die Kriterien der Ziffern 5.12 bis 5.15 – bei Kindern bis 5.K – werden anhand der Summe der so erreichten Punkte mit den nachstehenden Einzelpunkten gewertet:
+
+| Summe | Einzelpunkte |  |  |
+| --- | --- | --- | --- |
+| 0 | bis unter | 4,3 | 0 |
+| 4,3 | bis unter | 8,6 | 1 |
+| 8,6 | bis unter | 12,9 | 2 |
+| 12,9 | bis unter | 60 | 3 |
+| 60 und | mehr |  | 6 |
+
+Einzelpunkte für das Kriterium der Ziffer 5.16
+
+Die Ausprägungen des Kriteriums der Ziffer 5.16 werden in den folgenden Kategorien mit den nachstehenden Einzelpunkten gewertet:
+
+| Ziffer | Kriterien | entfällt oder selbständig | überwiegend selbständig | überwiegend unselbständig | unselbständig |
+| --- | --- | --- | --- | --- | --- |
+| 5.16 | Einhaltung einer Diät und anderer krankheits- oder therapiebedingter Verhaltensvorschriften | 0 | 1 | 2 | 3 |
+
+Modul 6: Einzelpunkte im Bereich der Gestaltung des Alltagslebens und sozialer Kontakte
 
 Das Modul umfasst sechs Kriterien, deren Ausprägungen in den folgenden Kategorien mit den nachstehenden Punkten gewertet werden:
 
-### Anlage 2 — (zu § 15)
+| Ziffer | Kriterien | selbständig | überwiegend selbständig | überwiegend unselbständig | unselbständig |
+| --- | --- | --- | --- | --- | --- |
+| 6.1 | Gestaltung des Tagesablaufs und Anpassung an Veränderungen | 0 | 1 | 2 | 3 |
+| 6.2 | Ruhen und Schlafen | 0 | 1 | 2 | 3 |
+| 6.3 | Sichbeschäftigen | 0 | 1 | 2 | 3 |
+| 6.4 | Vornehmen von in die Zukunft gerichteten Planungen | 0 | 1 | 2 | 3 |
+| 6.5 | Interaktion mit Personen im direkten Kontakt | 0 | 1 | 2 | 3 |
+| 6.6 | Kontaktpflege zu Personen außerhalb des direkten Umfelds | 0 | 1 | 2 | 3 |
+
+### Anlage 2 — (zu § 15) Bewertungssystematik (Summe der Punkte und gewichtete Punkte) Schweregrad der Beeinträchtigungen der Selbständigkeit oder der Fähigkeiten im Modul
+
+|  | Module | Gewichtung | 0 Keine | 1 Geringe | 2 Erhebliche | 3 Schwere | 4 Schwerste |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | Mobilität | 10 % | 0 – 1 | 2 – 3 | 4 – 5 | 6 – 9 | 10 – 15 | Summe der Einzelpunkte im Modul 1 |
+| 0 | 2,5 | 5 | 7,5 | 10 | Gewichtete Punkte im Modul 1 |  |  |  |
+| 2 | Kognitive und kommunikative Fähigkeiten | 15 % | 0 – 1 | 2 – 5 | 6 – 10 | 11 – 16 | 17 – 33 | Summe der Einzelpunkte im Modul 2 |
+| 3 | Verhaltensweisen und psychische Problemlagen | 0 | 1 – 2 | 3 – 4 | 5 – 6 | 7 – 65 | Summe der Einzelpunkte im Modul 3 |  |
+|  | Höchster Wert aus Modul 2 oder Modul 3 | 0 | 3,75 | 7,5 | 11,25 | 15 | Gewichtete Punkte für die Module 2 und 3 |  |
+| 4 | Selbstversorgung | 40 % | 0 – 2 | 3 – 7 | 8 – 18 | 19 – 36 | 37 – 54 | Summe der Einzelpunkte im Modul 4 |
+| 0 | 10 | 20 | 30 | 40 | Gewichtete Punkte im Modul 4 |  |  |  |
+| 5 | Bewältigung von und selbständiger Umgang mit krankheits- oder therapiebedingten Anforderungen und Belastungen | 20 % | 0 | 1 | 2 – 3 | 4 – 5 | 6 – 15 | Summe der Einzelpunkte im Modul 5 |
+| 0 | 5 | 10 | 15 | 20 | Gewichtete Punkte im Modul 5 |  |  |  |
+| 6 | Gestaltung des Alltagslebens und sozialer Kontakte | 15 % | 0 | 1 – 3 | 4 – 6 | 7 – 11 | 12 – 18 | Summe der Einzelpunkte im Modul 6 |
+| 0 | 3,75 | 7,5 | 11,25 | 15 | Gewichtete Punkte im Modul 6 |  |  |  |
+| 7 | Außerhäusliche Aktivitäten |  | Die Berechnung einer Modulbewertung ist entbehrlich, da die Darstellung der qualitativen Ausprägungen bei den einzelnen Kriterien ausreichend ist, um Anhaltspunkte für eine Versorgungs- und Pflegeplanung ableiten zu können. |  |  |  |  |  |
+| 8 | Haushaltsführung |  |  |  |  |  |  |  |

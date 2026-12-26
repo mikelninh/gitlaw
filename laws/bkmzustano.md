@@ -2,7 +2,7 @@
 
 **Abkürzung:** BKMZustAnO
 **Ausfertigungsdatum:** 2022-01-05
-**Stand:** Ersetzt AnO 2030-11-48-1 v. 18.2.2005 I 453 (BKMErnAnO), AnO 2030-14-164 v. 15.3.2009 I 598 (BKMWidAnO 2009) u. AnO 2031-4-22 v. 18.2.2005 I 454 (BKMBDGAnO 2005)
+**Hinweis:** Ersetzt AnO 2030-11-48-1 v. 18.2.2005 I 453 (BKMErnAnO), AnO 2030-14-164 v. 15.3.2009 I 598 (BKMWidAnO 2009) u. AnO 2031-4-22 v. 18.2.2005 I 454 (BKMBDGAnO 2005)
 
 ---
 
@@ -15,6 +15,8 @@ Nach
 – § 126 Absatz 3 Satz 2 und § 127 Absatz 3 Satz 1 des Bundesbeamtengesetzes vom 5. Februar 2009 (BGBl. I S. 160),
 
 – § 33 Absatz 5, § 34 Absatz 2 Satz 2, § 42 Absatz 1 Satz 2 und § 84 Satz 2 des Bundesdisziplinargesetzes vom 9. Juli 2001 (BGBl. I S. 1510)
+
+ordnet die Beauftragte der Bundesregierung für Kultur und Medien an:
 
 ### § 1 — Ernennung und Entlassung
 
@@ -35,6 +37,8 @@ Die Zuständigkeit für den Erlass des Widerspruchsbescheids nach § 126 Absatz 
 2. der Kunstverwaltung des Bundes und
 
 3. dem Bundesinstitut für Kultur und Geschichte der Deutschen im östlichen Europa.
+
+Ist die Behördenleiterin oder der Behördenleiter selbst betroffen, so erlässt die Beauftragte der Bundesregierung für Kultur und Medien den Widerspruchsbescheid. Richtet sich der Widerspruch gegen eine dienstliche Beurteilung, entscheiden die in Satz 1 genannten Behörden, soweit ihnen nach § 1 die Befugnis zur Ernennung und Entlassung von Beamtinnen und Beamten übertragen ist. Satz 1 gilt für das Bundesverwaltungsamt im Rahmen der ihm übertragenen Aufgaben entsprechend.
 
 ### § 3 — Vertretung bei Klagen
 

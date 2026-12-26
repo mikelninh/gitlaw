@@ -2,7 +2,8 @@
 
 **Abkürzung:** StVG
 **Ausfertigungsdatum:** 1909-05-03
-**Stand:** Neugefasst durch Bek. v. 5.3.2003 I 310, 919;
+**Stand:** zuletzt geändert durch Art. 1 G v. 20.11.2026 I Nr. 356
+**Hinweis:** Neugefasst durch Bek. v. 5.3.2003 I 310, 919;; Entfristung durch Art. 1 G v. 3.12.2020 I 2667 ist berücksichtigt; Mittelbare Änderung durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 (Nr. 41) ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten war
 
 ---
 
@@ -20,15 +21,17 @@
 
 2. wenn der Fahrer im Treten einhält,
 
-### § 1a — Kraftfahrzeuge mit hoch- oder vollautomatisierter Fahrfunktion
+unterbrochen wird. Satz 1 gilt auch dann, soweit die in Satz 1 bezeichneten Fahrzeuge zusätzlich über eine elektromotorische Anfahr- oder Schiebehilfe verfügen, die eine Beschleunigung des Fahrzeuges auf eine Geschwindigkeit von bis zu 6 km/h, auch ohne gleichzeitiges Treten des Fahrers, ermöglicht. Für Fahrzeuge im Sinne der Sätze 1 und 2 sind die Vorschriften über Fahrräder anzuwenden.
 
-(1) Der Betrieb eines Kraftfahrzeugs mittels hoch- oder vollautomatisierter Fahrfunktion ist zulässig, wenn die Funktion bestimmungsgemäß verwendet wird.
+### § 1a — Kraftfahrzeuge mit automatisierter Fahrfunktion
 
-(2) Kraftfahrzeuge mit hoch- oder vollautomatisierter Fahrfunktion im Sinne dieses Gesetzes sind solche, die über eine technische Ausrüstung verfügen,
+(1) Der Betrieb eines Kraftfahrzeugs mittels automatisierter Fahrfunktion ist zulässig, wenn die Funktion bestimmungsgemäß verwendet wird.
+
+(2) Kraftfahrzeuge mit automatisierter Fahrfunktion im Sinne dieses Gesetzes sind solche, die über eine technische Ausrüstung verfügen,
 
 1. die zur Bewältigung der Fahraufgabe – einschließlich Längs- und Querführung – das jeweilige Kraftfahrzeug nach Aktivierung steuern (Fahrzeugsteuerung) kann,
 
-2. die in der Lage ist, während der hoch- oder vollautomatisierten Fahrzeugsteuerung den an die Fahrzeugführung gerichteten Verkehrsvorschriften zu entsprechen,
+2. die in der Lage ist, während der automatisierten Fahrzeugsteuerung den an die Fahrzeugführung gerichteten Verkehrsvorschriften zu entsprechen,
 
 3. die jederzeit durch den Fahrzeugführer manuell übersteuerbar oder deaktivierbar ist,
 
@@ -38,27 +41,29 @@
 
 6. die auf eine der Systembeschreibung zuwiderlaufende Verwendung hinweist.
 
-(3) Die vorstehenden Absätze sind nur auf solche Fahrzeuge anzuwenden, die nach § 1 Absatz 1 zugelassen sind, den in Absatz 2 Satz 1 enthaltenen Vorgaben entsprechen und deren hoch- oder vollautomatisierte Fahrfunktionen
+Der Hersteller eines solchen Kraftfahrzeugs hat in der Systembeschreibung verbindlich zu erklären, dass das Fahrzeug den Voraussetzungen des Satzes 1 entspricht.
+
+(3) Die vorstehenden Absätze sind nur auf solche Fahrzeuge anzuwenden, die nach § 1 Absatz 1 zugelassen sind, den in Absatz 2 Satz 1 enthaltenen Vorgaben entsprechen und deren automatisierte Fahrfunktionen
 
 1. in internationalen, im Geltungsbereich dieses Gesetzes anzuwendenden Vorschriften beschrieben sind und diesen entsprechen oder
 
 2. eine Typgenehmigung gemäß Artikel 20 der Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates vom 5. September 2007 zur Schaffung eines Rahmens für die Genehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge (Rahmenrichtlinie) (ABl. L 263 vom 9.10.2007, S. 1) erteilt bekommen haben.
 
-(4) Fahrzeugführer ist auch derjenige, der eine hoch- oder vollautomatisierte Fahrfunktion im Sinne des Absatzes 2 aktiviert und zur Fahrzeugsteuerung verwendet, auch wenn er im Rahmen der bestimmungsgemäßen Verwendung dieser Funktion das Fahrzeug nicht eigenhändig steuert.
+(4) Fahrzeugführer ist auch derjenige, der eine automatisierte Fahrfunktion im Sinne des Absatzes 2 aktiviert und zur Fahrzeugsteuerung verwendet, auch wenn er im Rahmen der bestimmungsgemäßen Verwendung dieser Funktion das Fahrzeug nicht eigenhändig steuert.
 
-### § 1b — Rechte und Pflichten des Fahrzeugführers bei Nutzung hoch- oder vollautomatisierter Fahrfunktionen
+### § 1b — Rechte und Pflichten des Fahrzeugführers bei Nutzung automatisierter Fahrfunktionen
 
-(1) Der Fahrzeugführer darf sich während der Fahrzeugführung mittels hoch- oder vollautomatisierter Fahrfunktionen gemäß § 1a vom Verkehrsgeschehen und der Fahrzeugsteuerung abwenden; dabei muss er derart wahrnehmungsbereit bleiben, dass er seiner Pflicht nach Absatz 2 jederzeit nachkommen kann.
+(1) Der Fahrzeugführer darf sich während der Fahrzeugführung mittels automatisierter Fahrfunktionen gemäß § 1a vom Verkehrsgeschehen und der Fahrzeugsteuerung abwenden; dabei muss er derart wahrnehmungsbereit bleiben, dass er seiner Pflicht nach Absatz 2 jederzeit nachkommen kann.
 
 (2) Der Fahrzeugführer ist verpflichtet, die Fahrzeugsteuerung unverzüglich wieder zu übernehmen,
 
-1. wenn das hoch- oder vollautomatisierte System ihn dazu auffordert oder
+1. wenn das automatisierte System ihn dazu auffordert oder
 
-2. wenn er erkennt oder auf Grund offensichtlicher Umstände erkennen muss, dass die Voraussetzungen für eine bestimmungsgemäße Verwendung der hoch- oder vollautomatisierten Fahrfunktionen nicht mehr vorliegen.
+2. wenn er erkennt oder auf Grund offensichtlicher Umstände erkennen muss, dass die Voraussetzungen für eine bestimmungsgemäße Verwendung der automatisierten Fahrfunktionen nicht mehr vorliegen.
 
 ### § 1c — Evaluierung
 
-Das Bundesministerium für Digitales und Verkehr wird die Anwendung der Regelungen in Artikel 1 des Gesetzes vom 16. Juni 2017 (BGBl. I S. 1648) nach Ablauf des Jahres 2019 auf wissenschaftlicher Grundlage evaluieren. Die Bundesregierung unterrichtet den Deutschen Bundestag über die Ergebnisse der Evaluierung.
+Das Bundesministerium für Verkehr wird die Anwendung der Regelungen in Artikel 1 des Gesetzes vom 16. Juni 2017 (BGBl. I S. 1648) nach Ablauf des Jahres 2019 auf wissenschaftlicher Grundlage evaluieren. Die Bundesregierung unterrichtet den Deutschen Bundestag über die Ergebnisse der Evaluierung.
 
 ### § 1d — Kraftfahrzeuge mit autonomer Fahrfunktion in festgelegten Betriebsbereichen
 
@@ -80,21 +85,33 @@ Das Bundesministerium für Digitales und Verkehr wird die Anwendung der Regelung
 
 1. das Kraftfahrzeug den technischen Voraussetzungen gemäß Absatz 2 entspricht,
 
-2. für das Kraftfahrzeug eine Betriebserlaubnis nach Absatz 4 erteilt worden ist,
+2. für das Kraftfahrzeug eine Betriebserlaubnis nach Absatz 4 oder eine Typgenehmigung nach der Durchführungsverordnung (EU) 2022/1426 oder eine vergleichbare Genehmigung auf Grundlage einer im Geltungsbereich dieses Gesetzes anwendbaren Vorschrift erteilt worden ist,
 
 3. das Kraftfahrzeug in einem von der nach Bundes- oder Landesrecht zuständigen Behörde oder auf Bundesfernstraßen, soweit dem Bund die Verwaltung zusteht, von der Gesellschaft privaten Rechts im Sinne des Infrastrukturgesellschaftserrichtungsgesetzes genehmigten, festgelegten Betriebsbereich eingesetzt wird und
 
 4. das Kraftfahrzeug zur Teilnahme am öffentlichen Straßenverkehr gemäß § 1 Absatz 1 zugelassen ist.
 
+Ein Betrieb eines Kraftfahrzeugs gemäß § 1h und die Zulassung im Übrigen gemäß § 1 Absatz 1 bleiben hiervon unberührt.
+
 (2) Kraftfahrzeuge mit autonomer Fahrfunktion müssen über eine technische Ausrüstung verfügen, die in der Lage ist,
 
 1. die Fahraufgabe innerhalb des jeweiligen festgelegten Betriebsbereichs selbstständig zu bewältigen, ohne dass eine fahrzeugführende Person in die Steuerung eingreift oder die Fahrt des Kraftfahrzeugs permanent von der Technischen Aufsicht überwacht wird,
 
-2. selbstständig den an die Fahrzeugführung gerichteten Verkehrsvorschriften zu entsprechen und die über ein System der Unfallvermeidung verfügt, das a)auf Schadensvermeidung und Schadensreduzierung ausgelegt ist,b)bei einer unvermeidbaren alternativen Schädigung unterschiedlicher Rechtsgüter die Bedeutung der Rechtsgüter berücksichtigt, wobei der Schutz menschlichen Lebens die höchste Priorität besitzt, undc)für den Fall einer unvermeidbaren alternativen Gefährdung von Menschenleben keine weitere Gewichtung anhand persönlicher Merkmale vorsieht, auf Schadensvermeidung und Schadensreduzierung ausgelegt ist, bei einer unvermeidbaren alternativen Schädigung unterschiedlicher Rechtsgüter die Bedeutung der Rechtsgüter berücksichtigt, wobei der Schutz menschlichen Lebens die höchste Priorität besitzt, und für den Fall einer unvermeidbaren alternativen Gefährdung von Menschenleben keine weitere Gewichtung anhand persönlicher Merkmale vorsieht,
+2. selbstständig den an die Fahrzeugführung gerichteten Verkehrsvorschriften zu entsprechen und die über ein System der Unfallvermeidung verfügt, das
+
+a) auf Schadensvermeidung und Schadensreduzierung ausgelegt ist,
+
+b) bei einer unvermeidbaren alternativen Schädigung unterschiedlicher Rechtsgüter die Bedeutung der Rechtsgüter berücksichtigt, wobei der Schutz menschlichen Lebens die höchste Priorität besitzt, und
+
+c) für den Fall einer unvermeidbaren alternativen Gefährdung von Menschenleben keine weitere Gewichtung anhand persönlicher Merkmale vorsieht,
 
 3. das Kraftfahrzeug selbstständig in einen risikominimalen Zustand zu versetzen, wenn die Fortsetzung der Fahrt nur durch eine Verletzung des Straßenverkehrsrechts möglich wäre,
 
-4. im Fall der Nummer 3 der Technischen Aufsicht selbstständig a)mögliche Fahrmanöver zur Fortsetzung der Fahrt vorzuschlagen sowieb)Daten zur Beurteilung der Situation zu liefern, damit die Technische Aufsicht über eine Freigabe des vorgeschlagenen Fahrmanövers entscheiden kann, mögliche Fahrmanöver zur Fortsetzung der Fahrt vorzuschlagen sowie Daten zur Beurteilung der Situation zu liefern, damit die Technische Aufsicht über eine Freigabe des vorgeschlagenen Fahrmanövers entscheiden kann,
+4. im Fall der Nummer 3 der Technischen Aufsicht selbstständig
+
+a) mögliche Fahrmanöver zur Fortsetzung der Fahrt vorzuschlagen sowie
+
+b) Daten zur Beurteilung der Situation zu liefern, damit die Technische Aufsicht über eine Freigabe des vorgeschlagenen Fahrmanövers entscheiden kann,
 
 5. ein von der Technischen Aufsicht vorgegebenes Fahrmanöver zu überprüfen und dieses nicht auszuführen, sondern das Kraftfahrzeug selbstständig in einen risikominimalen Zustand zu versetzen, wenn das Fahrmanöver am Verkehr teilnehmende oder unbeteiligte Personen gefährden würde,
 
@@ -186,6 +203,12 @@ Das Bundesministerium für Digitales und Verkehr wird die Anwendung der Regelung
 
 13. von extern an das Kraftfahrzeug gesendete Befehle und Informationen.
 
+Der Halter ist verpflichtet, dem Kraftfahrt-Bundesamt und der nach Bundes- oder Landesrecht zuständigen Behörde oder auf Bundesfernstraßen, soweit dem Bund die Verwaltung zusteht, der Gesellschaft privaten Rechts im Sinne des Infrastrukturgesellschaftserrichtungsgesetzes auf Verlangen die Daten nach Satz 1 zu übermitteln, soweit dies erforderlich ist
+
+1. bezüglich des Kraftfahrt-Bundesamts für dessen Aufgabenerfüllung nach den Absätzen 4 und 5 und
+
+2. bezüglich der nach Bundes- oder Landesrecht zuständigen Behörde oder auf Bundesfernstraßen, soweit dem Bund die Verwaltung zusteht, der Gesellschaft privaten Rechts im Sinne des Infrastrukturgesellschaftserrichtungsgesetzes für deren Aufgabenerfüllung nach Absatz 6.
+
 (2) Die Daten gemäß Absatz 1 sind bei den folgenden Anlässen zu speichern:
 
 1. bei Eingriffen durch die Technische Aufsicht,
@@ -204,6 +227,8 @@ Das Bundesministerium für Digitales und Verkehr wird die Anwendung der Regelung
 
 2. Vor- und Nachname der als Technische Aufsicht eingesetzten Person sowie Nachweise über ihre fachliche Qualifikation.
 
+Setzt der Halter seinerseits Beschäftigte gemäß § 26 des Bundesdatenschutzgesetzes als Technische Aufsicht ein, findet § 26 des Bundesdatenschutzgesetzes Anwendung. Das Kraftfahrt-Bundesamt hat die Daten unverzüglich zu löschen, sobald sie für die Zwecke nach Satz 1 nicht mehr erforderlich sind, spätestens nach Ablauf von drei Jahren nach Einstellung des Betriebs des entsprechenden Kraftfahrzeugs.
+
 (5) Sofern es sich nicht um ein Kraftfahrzeug im Sinne des § 1k handelt, ist das Kraftfahrt-Bundesamt berechtigt, die nach Absatz 4 Nummer 1 in Verbindung mit Absatz 1 beim Halter erhobenen nicht personenbezogenen Daten für verkehrsbezogene Gemeinwohlzwecke, insbesondere zum Zweck der wissenschaftlichen Forschung im Bereich der Digitalisierung, Automatisierung und Vernetzung sowie zum Zweck der Unfallforschung im Straßenverkehr, folgenden Stellen zugänglich zu machen:
 
 1. Hochschulen und Universitäten,
@@ -212,11 +237,15 @@ Das Bundesministerium für Digitales und Verkehr wird die Anwendung der Regelung
 
 3. Bundes-, Landes- und Kommunalbehörden mit Forschungs-, Entwicklungs-, Verkehrsplanungs- oder Stadtplanungsaufgaben.
 
+Die in Satz 1 genannten Stellen dürfen die Daten ausschließlich für die in Satz 1 genannten Zwecke verwenden. Absatz 4 Satz 2 gilt entsprechend. Allgemeine Übermittlungsvorschriften bleiben unberührt.
+
 (6) Die für die Genehmigung von festgelegten Betriebsbereichen nach Bundes- oder Landesrecht zuständigen Behörden oder auf Bundesfernstraßen, soweit dem Bund die Verwaltung zusteht, die Gesellschaft privaten Rechts im Sinne des Infrastrukturgesellschaftserrichtungsgesetzes sind berechtigt, folgende Daten beim Halter zu erheben, zu speichern und zu verwenden, soweit dies für die Prüfung und Überwachung erforderlich ist, ob der festgelegte Betriebsbereich für den Betrieb des Kraftfahrzeugs mit autonomer Fahrfunktion geeignet ist, insbesondere für die Überprüfung und Überwachung, ob die Voraussetzungen der jeweiligen Genehmigung vorliegen und die damit verbundenen Auflagen eingehalten werden:
 
 1. Daten nach Absatz 1 und
 
 2. Vor- und Nachname der als Technische Aufsicht eingesetzten Person sowie Nachweise über ihre fachliche Qualifikation.
+
+Die für die Genehmigung von festgelegten Betriebsbereichen nach Bundes- oder Landesrecht zuständigen Behörden oder auf Bundesfernstraßen, soweit dem Bund die Verwaltung zusteht, die Gesellschaft privaten Rechts im Sinne des Infrastrukturgesellschaftserrichtungsgesetzes haben diese Daten unverzüglich zu löschen, sobald sie für die Zwecke nach Satz 1 nicht mehr erforderlich sind, spätestens nach Ablauf von drei Jahren nach Einstellung des Betriebs des entsprechenden Kraftfahrzeugs.
 
 (7) Unbeschadet der Absätze 1 bis 6 können Dritte vom Halter Auskunft über die gemäß Absatz 1 und 2 gespeicherten Daten verlangen, soweit diese Daten zur Geltendmachung, Befriedigung oder Abwehr von Rechtsansprüchen im Zusammenhang mit einem in § 7 Absatz 1 geregelten Ereignis erforderlich sind und das entsprechende Kraftfahrzeug mit autonomer Fahrfunktion an diesem Ereignis beteiligt war. Die Dritten haben die Daten unverzüglich zu löschen, sobald sie zur Geltendmachung von Rechtsansprüchen nicht mehr erforderlich sind, spätestens mit Verjährung der Ansprüche, für deren Geltendmachung, Befriedigung oder Abwehr die Daten erhoben wurden. Eine Verwendung dieser Daten durch die Dritten ist nur zu den in Satz 1 genannten Zwecken zulässig.
 
@@ -228,7 +257,7 @@ Das Bundesministerium für Digitales und Verkehr wird die Anwendung der Regelung
 
 ### § 1i — Erprobung von automatisierten und autonomen Fahrfunktionen
 
-(1) Kraftfahrzeuge, die zur Erprobung von Entwicklungsstufen für die Entwicklung automatisierter oder autonomer Fahrfunktionen dienen, dürfen auf öffentlichen Straßen nur betrieben werden, wenn
+(1) Kraftfahrzeuge, die zur Erprobung oder Entwicklung automatisierter oder autonomer Fahrfunktionen dienen, dürfen auf öffentlichen Straßen nur betrieben werden, wenn
 
 1. für das Kraftfahrzeug eine Erprobungsgenehmigung durch das Kraftfahrt-Bundesamt nach Absatz 2 erteilt worden ist,
 
@@ -236,7 +265,11 @@ Das Bundesministerium für Digitales und Verkehr wird die Anwendung der Regelung
 
 3. das Kraftfahrzeug ausschließlich zur Erprobung betrieben wird und
 
-4. das Kraftfahrzeug im Betrieb wie folgt permanent überwacht wird: a)bei automatisierten Fahrfunktionen erfolgt die Überwachung durch einen in Bezug auf technische Entwicklungen für den Kraftfahrzeugverkehr zuverlässigen Fahrzeugführer,b)bei autonomen Fahrfunktionen erfolgt die Überwachung durch eine vor Ort anwesende, in Bezug auf technische Entwicklungen für den Kraftfahrzeugverkehr zuverlässige Technische Aufsicht. bei automatisierten Fahrfunktionen erfolgt die Überwachung durch einen in Bezug auf technische Entwicklungen für den Kraftfahrzeugverkehr zuverlässigen Fahrzeugführer, bei autonomen Fahrfunktionen erfolgt die Überwachung durch eine vor Ort anwesende, in Bezug auf technische Entwicklungen für den Kraftfahrzeugverkehr zuverlässige Technische Aufsicht.
+4. das Kraftfahrzeug im Betrieb wie folgt permanent überwacht wird:
+
+a) bei automatisierten Fahrfunktionen erfolgt die Überwachung durch einen in Bezug auf technische Entwicklungen für den Kraftfahrzeugverkehr zuverlässigen Fahrzeugführer,
+
+b) bei autonomen Fahrfunktionen erfolgt die Überwachung durch eine vor Ort anwesende, in Bezug auf technische Entwicklungen für den Kraftfahrzeugverkehr zuverlässige Technische Aufsicht.
 
 (2) Eine Erprobungsgenehmigung gemäß Absatz 1 Nummer 1 wird vom Kraftfahrt-Bundesamt auf Antrag des Halters erteilt. Das Kraftfahrt-Bundesamt kann die Erprobungsgenehmigung jederzeit mit Nebenbestimmungen versehen, die den sicheren Betrieb des Fahrzeugs sicherstellen. Zu Nebenbestimmungen, die den Betrieb auf einen bestimmten Betriebsbereich beschränken, ist die nach Landesrecht zuständige Behörde des örtlich betroffenen Landes anzuhören. Die Gesellschaft privaten Rechts im Sinne des Infrastrukturgesellschaftserrichtungsgesetzes ist anzuhören, soweit der Betriebsbereich Bundesautobahnen oder Bundesstraßen in Bundesverwaltung umfasst oder dies vorgesehen ist.
 
@@ -246,15 +279,33 @@ Das Bundesministerium für Digitales und Verkehr wird die Anwendung der Regelung
 
 ### § 1j — Verordnungsermächtigung
 
-(1) Das Bundesministerium für Digitales und Verkehr wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Einzelheiten der Zulassung und des Betriebs von Kraftfahrzeugen mit autonomer Fahrfunktion auf öffentlichen Straßen nach den §§ 1d bis 1i zu regeln betreffend
+(1) Das Bundesministerium für Verkehr wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Einzelheiten der Zulassung und des Betriebs von Kraftfahrzeugen mit autonomer Fahrfunktion auf öffentlichen Straßen nach den §§ 1d bis 1i zu regeln betreffend
 
-1. die technischen Anforderungen und das Verfahren zur Erteilung einer Betriebserlaubnis gemäß § 1e Absatz 2 bis 4 durch das Kraftfahrt-Bundesamt, einschließlich a)der vom Hersteller zu beachtenden technischen Anforderungen an den Bau, die Beschaffenheit und die technische Ausrüstung des Kraftfahrzeugs, der vom Hersteller zu beachtenden Anforderungen an die Datenspeicherung, die Sicherheit der eingesetzten Informationstechnik und die funktionale Sicherheit des Kraftfahrzeugs, der vom Hersteller zu beachtenden Anforderungen an die Erklärung gemäß § 1f Absatz 3 Nummer 4 sowie der vom Hersteller zu beachtenden Dokumentationspflichten,b)der Anforderungen an die Prüfung und Validierung des Kraftfahrzeugs durch das Kraftfahrt-Bundesamt,c)der Anforderungen an den Betrieb des Kraftfahrzeugs,d)der Anforderungen an die Begutachtung des Kraftfahrzeugs durch das Kraftfahrt-Bundesamt,e)der Marktüberwachung einschließlich Vorgaben zur Beteiligung weiterer Behörden bei der Bewertung der informationstechnischen Sicherheit von Kraftfahrzeugen und Fahrzeugteilen sowie der Regelung von Mitwirkungspflichten für Hersteller und Halter von Kraftfahrzeugen mit autonomer Fahrfunktion undf)der Anerkennung und Bewertung der Wirkungsgleichheit von Erlaubnissen und Genehmigungen von automatisierten und autonomen Kraftfahrzeugen, die in einem anderen Mitgliedstaat der Europäischen Union auf Grundlage der jeweils geltenden nationalen Bestimmungen erteilt worden sind, der vom Hersteller zu beachtenden technischen Anforderungen an den Bau, die Beschaffenheit und die technische Ausrüstung des Kraftfahrzeugs, der vom Hersteller zu beachtenden Anforderungen an die Datenspeicherung, die Sicherheit der eingesetzten Informationstechnik und die funktionale Sicherheit des Kraftfahrzeugs, der vom Hersteller zu beachtenden Anforderungen an die Erklärung gemäß § 1f Absatz 3 Nummer 4 sowie der vom Hersteller zu beachtenden Dokumentationspflichten, der Anforderungen an die Prüfung und Validierung des Kraftfahrzeugs durch das Kraftfahrt-Bundesamt, der Anforderungen an den Betrieb des Kraftfahrzeugs, der Anforderungen an die Begutachtung des Kraftfahrzeugs durch das Kraftfahrt-Bundesamt, der Marktüberwachung einschließlich Vorgaben zur Beteiligung weiterer Behörden bei der Bewertung der informationstechnischen Sicherheit von Kraftfahrzeugen und Fahrzeugteilen sowie der Regelung von Mitwirkungspflichten für Hersteller und Halter von Kraftfahrzeugen mit autonomer Fahrfunktion und der Anerkennung und Bewertung der Wirkungsgleichheit von Erlaubnissen und Genehmigungen von automatisierten und autonomen Kraftfahrzeugen, die in einem anderen Mitgliedstaat der Europäischen Union auf Grundlage der jeweils geltenden nationalen Bestimmungen erteilt worden sind,
+1. die technischen Anforderungen und das Verfahren zur Erteilung einer Betriebserlaubnis gemäß § 1e Absatz 2 bis 4 durch das Kraftfahrt-Bundesamt, einschließlich
+
+a) der vom Hersteller zu beachtenden technischen Anforderungen an den Bau, die Beschaffenheit und die technische Ausrüstung des Kraftfahrzeugs, der vom Hersteller zu beachtenden Anforderungen an die Datenspeicherung, die Sicherheit der eingesetzten Informationstechnik und die funktionale Sicherheit des Kraftfahrzeugs, der vom Hersteller zu beachtenden Anforderungen an die Erklärung gemäß § 1f Absatz 3 Nummer 4 sowie der vom Hersteller zu beachtenden Dokumentationspflichten,
+
+b) der Anforderungen an die Prüfung und Validierung des Kraftfahrzeugs durch das Kraftfahrt-Bundesamt,
+
+c) der Anforderungen an den Betrieb des Kraftfahrzeugs,
+
+d) der Anforderungen an die Begutachtung des Kraftfahrzeugs durch das Kraftfahrt-Bundesamt,
+
+e) der Marktüberwachung einschließlich Vorgaben zur Beteiligung weiterer Behörden bei der Bewertung der informationstechnischen Sicherheit von Kraftfahrzeugen und Fahrzeugteilen sowie der Regelung von Mitwirkungspflichten für Hersteller und Halter von Kraftfahrzeugen mit autonomer Fahrfunktion und
+
+f) der Anerkennung und Bewertung der Wirkungsgleichheit von Erlaubnissen und Genehmigungen von automatisierten und autonomen Kraftfahrzeugen, die in einem anderen Mitgliedstaat der Europäischen Union auf Grundlage der jeweils geltenden nationalen Bestimmungen erteilt worden sind,
 
 2. die Eignung von Betriebsbereichen und das Verfahren für die Bewertung und die Genehmigung von festgelegten Betriebsbereichen durch die nach Bundes- oder Landesrecht zuständigen Behörden oder auf Bundesfernstraßen, soweit dem Bund die Verwaltung zusteht, die Gesellschaft privaten Rechts im Sinne des Infrastrukturgesellschaftserrichtungsgesetzes,
 
 3. Besonderheiten des Verfahrens der Zulassung, einschließlich der Kennzeichnung der Kraftfahrzeuge und Fahrzeugteile, um deren Betriebsweisen kenntlich zu machen und um die Verkehrssicherheit zu gewährleisten,
 
-4. Anforderungen an und Pflichten für Hersteller, Halter und die Technische Aufsicht zur Gewährleistung der Verkehrssicherheit und eines sicheren Betriebs, einschließlich von a)Anforderungen zur Freigabe von Fahrmanövern und zur Deaktivierung eines Kraftfahrzeugs durch die Technische Aufsicht gemäß § 1f Absatz 2 Nummer 1 und 2,b)technischen und organisatorischen Anforderungen an den Halter undc)Anforderungen an die fachliche Qualifikation und die Zuverlässigkeit der am Betrieb eines Kraftfahrzeugs mit autonomer Fahrfunktion beteiligten Personen einschließlich der hierfür erforderlichen Nachweise, Anforderungen zur Freigabe von Fahrmanövern und zur Deaktivierung eines Kraftfahrzeugs durch die Technische Aufsicht gemäß § 1f Absatz 2 Nummer 1 und 2, technischen und organisatorischen Anforderungen an den Halter und Anforderungen an die fachliche Qualifikation und die Zuverlässigkeit der am Betrieb eines Kraftfahrzeugs mit autonomer Fahrfunktion beteiligten Personen einschließlich der hierfür erforderlichen Nachweise,
+4. Anforderungen an und Pflichten für Hersteller, Halter und die Technische Aufsicht zur Gewährleistung der Verkehrssicherheit und eines sicheren Betriebs, einschließlich von
+
+a) Anforderungen zur Freigabe von Fahrmanövern und zur Deaktivierung eines Kraftfahrzeugs durch die Technische Aufsicht gemäß § 1f Absatz 2 Nummer 1 und 2,
+
+b) technischen und organisatorischen Anforderungen an den Halter und
+
+c) Anforderungen an die fachliche Qualifikation und die Zuverlässigkeit der am Betrieb eines Kraftfahrzeugs mit autonomer Fahrfunktion beteiligten Personen einschließlich der hierfür erforderlichen Nachweise,
 
 5. die technischen Einzelheiten der Speicherung der beim Betrieb des Kraftfahrzeugs mittels der autonomen Fahrfunktion erzeugten Daten nach § 1g Absatz 1, insbesondere über die genauen Zeitpunkte der Datenspeicherungen, die Parameter der Datenkategorien und die Datenformate,
 
@@ -264,21 +315,33 @@ Das Bundesministerium für Digitales und Verkehr wird die Anwendung der Regelung
 
 8. Abweichungen von den §§ 1d bis 1i in Bezug auf Kraftfahrzeuge der Bundeswehr, der Bundespolizei, des Bundeskriminalamts, des Bundesnachrichtendienstes, des Zollkriminalamts, des Bundesamts für Verfassungsschutz, der Gesellschaft privaten Rechts im Sinne des Infrastrukturgesellschaftserrichtungsgesetzes, der Landespolizei, der Landeskriminalämter, der Landesämter für Verfassungsschutz, des Zivil- und Katastrophenschutzes, der Feuerwehren, der Rettungsdienste und der Straßenbauverwaltungen.
 
-(2) Das Bundesministerium für Digitales und Verkehr wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates Ausnahmen von den auf Grundlage des Absatzes 1 erlassenen Rechtsverordnungen zur Erprobung neuartiger Fahrzeugsteuerungseinrichtungen zu regeln. Es wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates diese Ermächtigung auf das Kraftfahrt-Bundesamt zu übertragen.
+(2) Das Bundesministerium für Verkehr wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates Ausnahmen von den auf Grundlage des Absatzes 1 erlassenen Rechtsverordnungen zur Erprobung neuartiger Fahrzeugsteuerungseinrichtungen zu regeln. Es wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates diese Ermächtigung auf das Kraftfahrt-Bundesamt zu übertragen.
 
 ### § 1k — Ausnahmen
 
-(1) Für Kraftfahrzeuge mit autonomer Fahrfunktion gemäß § 1d Absatz 1, die für militärische, nachrichtendienstliche oder polizeiliche Zwecke, für Zwecke der Zollfahndung, des Zivil- oder Katastrophenschutzes, der Brandbekämpfung, der Straßenbauverwaltung oder der Rettungsdienste bestimmt sind, können das Bundesministerium der Finanzen, das Bundesministerium des Innern und für Heimat, das Bundesministerium der Verteidigung, das Bundesministerium für Digitales und Verkehr, das Bundeskanzleramt und die nach Landesrecht zuständigen Behörden Dienststellen in ihren jeweiligen Geschäftsbereichen, das Bundesministerium der Verteidigung Dienststellen der Bundeswehr bestimmen, die die Aufgaben des Kraftfahrt-Bundesamts an dessen Stelle für den jeweiligen Geschäftsbereich wahrnehmen.
+(1) Für Kraftfahrzeuge mit autonomer Fahrfunktion gemäß § 1d Absatz 1, die für militärische, nachrichtendienstliche oder polizeiliche Zwecke, für Zwecke der Zollfahndung, des Zivil- oder Katastrophenschutzes, der Brandbekämpfung, der Straßenbauverwaltung oder der Rettungsdienste bestimmt sind, können das Bundesministerium der Finanzen, das Bundesministerium des Innern, das Bundesministerium der Verteidigung, das Bundesministerium für Verkehr, das Bundeskanzleramt und die nach Landesrecht zuständigen Behörden Dienststellen in ihren jeweiligen Geschäftsbereichen, das Bundesministerium der Verteidigung Dienststellen der Bundeswehr bestimmen, die die Aufgaben des Kraftfahrt-Bundesamts an dessen Stelle für den jeweiligen Geschäftsbereich wahrnehmen.
 
 (2) Kraftfahrzeuge mit autonomer Fahrfunktion, die in der Bundeswehr, in der Bundespolizei, im Bundeskriminalamt, im Bundesnachrichtendienst, im Bundesamt für Verfassungsschutz, im Zollkriminalamt, in der Gesellschaft privaten Rechts im Sinne des Infrastrukturgesellschaftserrichtungsgesetzes, in der Landespolizei, in den Landeskriminalämtern, in den Landesämtern für Verfassungsschutz, im Zivil- und Katastrophenschutz, in den Feuerwehren, in den Rettungsdiensten oder in den Straßenbauverwaltungen eingesetzt werden, dürfen von den technischen Vorgaben, von Regelungen zur Festlegung von Betriebsbereichen und von Betriebsvorschriften sowie von den gemäß § 1j Absatz 1 erlassenen Verordnungen abweichen, wenn die Kraftfahrzeuge zur Erfüllung hoheitlicher Aufgaben bestimmt, für diese Zwecke gebaut oder ausgerüstet sind und wenn gewährleistet ist, dass die Kraftfahrzeuge unter gebührender Berücksichtigung der öffentlichen Sicherheit eingesetzt werden. Technische Voraussetzungen, Regelungen zur Festlegung von Betriebsbereichen und Betriebsvorschriften sind dabei sinngemäß anzuwenden, sofern es der jeweilige Zweck nach Absatz 1 zulässt; Abweichungen sind auf das zwingend erforderliche Maß zu beschränken.
 
 ### § 1l — Evaluierung
 
-Das Bundesministerium für Digitales und Verkehr wird die Anwendung der Regelungen des Gesetzes vom 12. Juli 2021 (BGBl. I S. 3108) nach Ablauf des Jahres 2023 insbesondere im Hinblick auf die Auswirkungen auf die Entwicklung des autonomen Fahrens, die Vereinbarkeit mit Datenschutzvorschriften sowie die aufgrund von Erprobungsgenehmigungen im Sinne des § 1i Absatz 2 gewonnenen Erkenntnisse auf wissenschaftlicher Grundlage in nicht personenbezogener Form evaluieren und den Deutschen Bundestag über die Ergebnisse der Evaluierung unterrichten. Sofern erforderlich, soll das Bundesministerium für Digitales und Verkehr die Evaluierung zu einem von ihm festzulegenden Zeitpunkt bis zum Jahr 2030 erneut durchführen.
+Das Bundesministerium für Verkehr wird die Anwendung der Regelungen des Gesetzes vom 12. Juli 2021 (BGBl. I S. 3108) nach Ablauf des Jahres 2023 insbesondere im Hinblick auf die Auswirkungen auf die Entwicklung des autonomen Fahrens, die Vereinbarkeit mit Datenschutzvorschriften sowie die aufgrund von Erprobungsgenehmigungen im Sinne des § 1i Absatz 2 gewonnenen Erkenntnisse auf wissenschaftlicher Grundlage in nicht personenbezogener Form evaluieren und den Deutschen Bundestag über die Ergebnisse der Evaluierung unterrichten. Sofern erforderlich, soll das Bundesministerium für Verkehr die Evaluierung zu einem von ihm festzulegenden Zeitpunkt bis zum Jahr 2030 erneut durchführen.
 
 ### § 2 — Fahrerlaubnis und Führerschein
 
-(1) Wer auf öffentlichen Straßen ein Kraftfahrzeug führt, bedarf der Erlaubnis (Fahrerlaubnis) der zuständigen Behörde (Fahrerlaubnisbehörde). Die Fahrerlaubnis wird in bestimmten Klassen erteilt. Sie ist durch eine amtliche Bescheinigung (Führerschein) nachzuweisen. Nach näherer Bestimmung durch Rechtsverordnung auf Grund des § 6 Absatz 1 Satz 1 Nummer 1 Buchstabe a und Absatz 3 Nummer 2 kann die Gültigkeitsdauer der Führerscheine festgelegt werden.
+(1) Wer auf öffentlichen Straßen ein Kraftfahrzeug führt, bedarf der Erlaubnis (Fahrerlaubnis) der zuständigen Behörde (Fahrerlaubnisbehörde). Die Fahrerlaubnis wird in bestimmten Klassen erteilt. Sie ist vorbehaltlich des Absatzes 1a durch eine amtliche Bescheinigung (Führerschein) nachzuweisen. Nach näherer Bestimmung durch Rechtsverordnung auf Grund des § 6 Absatz 1 Satz 1 Nummer 1 Buchstabe a und Absatz 3 Nummer 2 kann die Gültigkeitsdauer der Führerscheine festgelegt werden.
+
+(1a) Der Inhaber eines Führerscheins nach Absatz 1 Satz 3 kann diesen durch einen digitalen Führerschein nach § 2d nachweisen. Der digitale Führerschein berechtigt im Inland zum Nachweis des Führerscheins. Das Aushändigen eines Führerscheins wird beim digitalen Führerschein durch das Vorzeigen und Ermöglichen der Überprüfung der Daten ersetzt.
+
+(1b) Der Nachweis des Führerscheins durch einen digitalen Führerschein ist ausgeschlossen,
+
+1. solange gegen den Inhaber des Führerscheins ein Fahrverbot wirksam ist,
+
+2. wenn die Fahrerlaubnis des Inhabers des Führerscheins erloschen ist,
+
+3. wenn dem Inhaber des Führerscheins die Fahrerlaubnis nach § 111a Absatz 1 der Strafprozessordnung vorläufig entzogen worden ist oder
+
+4. wenn sich der Führerschein auf Grund behördlicher Maßnahmen nicht im Besitz seines Inhabers befindet und kein Fall der Nummern 1 bis 3 vorliegt.
 
 (2) Die Fahrerlaubnis ist für die jeweilige Klasse zu erteilen, wenn der Bewerber
 
@@ -295,6 +358,8 @@ Das Bundesministerium für Digitales und Verkehr wird die Anwendung der Regelung
 6. Erste Hilfe leisten kann und
 
 7. keine in einem Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum erteilte Fahrerlaubnis dieser Klasse besitzt.
+
+Nach näherer Bestimmung durch Rechtsverordnung gemäß § 6 Absatz 1 Satz 1 Nummer 1 Buchstabe b können als weitere Voraussetzungen der Vorbesitz anderer Klassen oder Fahrpraxis in einer anderen Klasse festgelegt werden. Die Fahrerlaubnis kann für die Klassen C und D sowie ihre Unterklassen und Anhängerklassen befristet erteilt werden. Sie ist auf Antrag zu verlängern, wenn der Bewerber zum Führen von Kraftfahrzeugen geeignet ist und kein Anlass zur Annahme besteht, dass eine der aus den Sätzen 1 und 2 ersichtlichen sonstigen Voraussetzungen fehlt.
 
 (3) Nach näherer Bestimmung durch Rechtsverordnung gemäß § 6 Absatz 1 Satz 1 Nummer 1 Buchstabe a und b kann für die Personenbeförderung in anderen Fahrzeugen als Kraftomnibussen zusätzlich zur Fahrerlaubnis nach Absatz 1 eine besondere Erlaubnis verlangt werden. Die Erlaubnis wird befristet erteilt. Für die Erteilung und Verlängerung können dieselben Voraussetzungen bestimmt werden, die für die Fahrerlaubnis zum Führen von Kraftomnibussen gelten. Außerdem kann ein Fachkundenachweis verlangt werden. Im Übrigen gelten die Bestimmungen für Fahrerlaubnisse entsprechend, soweit gesetzlich nichts anderes bestimmt ist.
 
@@ -316,6 +381,8 @@ Das Bundesministerium für Digitales und Verkehr wird die Anwendung der Regelung
 
 2. das Vorliegen der Voraussetzungen nach Absatz 2 Satz 1 Nr. 1 bis 6 und Satz 2 und Absatz 3
 
+sowie ein Lichtbild abzugeben. Außerdem hat der Antragsteller eine Erklärung darüber abzugeben, ob er bereits eine in- oder ausländische Fahrerlaubnis der beantragten Klasse oder einen entsprechenden Führerschein besitzt.
+
 (7) Die Fahrerlaubnisbehörde hat zu ermitteln, ob der Antragsteller zum Führen von Kraftfahrzeugen, gegebenenfalls mit Anhänger, geeignet und befähigt ist und ob er bereits eine in- oder ausländische Fahrerlaubnis oder einen entsprechenden Führerschein besitzt. Sie hat dazu Auskünfte aus dem Fahreignungsregister und dem Zentralen Fahrerlaubnisregister nach den Vorschriften dieses Gesetzes einzuholen. Sie kann außerdem insbesondere entsprechende Auskünfte aus ausländischen Registern oder von ausländischen Stellen einholen sowie die Beibringung eines Führungszeugnisses zur Vorlage bei der Verwaltungsbehörde nach den Vorschriften des Bundeszentralregistergesetzes verlangen.
 
 (8) Werden Tatsachen bekannt, die Bedenken gegen die Eignung oder Befähigung des Bewerbers begründen, so kann die Fahrerlaubnisbehörde anordnen, dass der Antragsteller ein Gutachten oder Zeugnis eines Facharztes oder Amtsarztes, ein Gutachten einer amtlich anerkannten Begutachtungsstelle für Fahreignung oder eines amtlichen anerkannten Sachverständigen oder Prüfers für den Kraftfahrzeugverkehr innerhalb einer angemessenen Frist beibringt. Anstelle eines erneuten Gutachtens einer amtlich anerkannten Begutachtungsstelle für Fahreignung genügt zum Nachweis der Wiederherstellung der Eignung in der Regel die Vorlage einer Bescheinigung über die Teilnahme an einem amtlich anerkannten Kurs zur Wiederherstellung der Kraftfahreignung, wenn
@@ -325,6 +392,8 @@ Das Bundesministerium für Digitales und Verkehr wird die Anwendung der Regelung
 2. der Betroffene nicht Inhaber einer Fahrerlaubnis ist und
 
 3. die Fahrerlaubnisbehörde der Kursteilnahme zugestimmt hat.
+
+Satz 2 gilt nicht, wenn die Beibringung eines Gutachtens einer amtlich anerkannten Begutachtungsstelle für Fahreignung nach § 4 Absatz 10 Satz 4 oder wegen erheblichen oder wiederholten Verstoßes gegen verkehrsrechtliche Vorschriften oder gegen Strafgesetze angeordnet wird.
 
 (9) Die Registerauskünfte, Führungszeugnisse, Gutachten und Gesundheitszeugnisse dürfen nur zur Feststellung oder Überprüfung der Eignung oder Befähigung verwendet werden. Sie sind nach spätestens zehn Jahren zu vernichten, es sei denn, mit ihnen im Zusammenhang stehende Eintragungen im Fahreignungsregister oder im Zentralen Fahrerlaubnisregister sind nach den Bestimmungen für diese Register zu einem früheren oder späteren Zeitpunkt zu tilgen oder zu löschen. In diesem Fall ist für die Vernichtung oder Löschung der frühere oder spätere Zeitpunkt maßgeblich. Die Zehnjahresfrist nach Satz 2 beginnt mit der rechts- oder bestandskräftigen Entscheidung oder mit der Rücknahme des Antrags durch den Antragsteller. Die Sätze 1 bis 4 gelten auch für entsprechende Unterlagen, die der Antragsteller nach Absatz 6 Satz 1 Nr. 2 beibringt. Anstelle einer Vernichtung der Unterlagen ist die Verarbeitung der darin enthaltenen Daten einzuschränken, wenn die Vernichtung wegen der besonderen Art der Führung der Akten nicht oder nur mit unverhältnismäßigem Aufwand möglich ist.
 
@@ -337,6 +406,8 @@ Das Bundesministerium für Digitales und Verkehr wird die Anwendung der Regelung
 2. in das Führen von Einsatzfahrzeugen bis zu einer zulässigen Gesamtmasse von 4,75 t eingewiesen worden sein und
 
 3. in einer praktischen Prüfung seine Befähigung nachgewiesen haben.
+
+Die Fahrberechtigung gilt im gesamten Hoheitsgebiet der Bundesrepublik Deutschland zur Aufgabenerfüllung der in Satz 1 genannten Organisationen oder Einrichtungen. Die Sätze 1 bis 3 gelten entsprechend für den Erwerb der Fahrberechtigung zum Führen von Einsatzfahrzeugen bis zu einer zulässigen Gesamtmasse von 7,5 t – auch mit Anhängern, sofern die zulässige Gesamtmasse der Kombination 7,5 t nicht übersteigt.
 
 (11) Nach näherer Bestimmung durch Rechtsverordnung gemäß § 6 Absatz 1 Satz 1 Nummer 1 in Verbindung mit Absatz 3 Nummer 1 und 2 berechtigen auch ausländische Fahrerlaubnisse zum Führen von Kraftfahrzeugen im Inland.
 
@@ -356,6 +427,8 @@ Das Bundesministerium für Digitales und Verkehr wird die Anwendung der Regelung
 
 3. zum Zeitpunkt der Einweisungs- und Prüfungsfahrten im Fahreignungsregister mit nicht mehr als zwei Punkten belastet ist,
 
+begleitet werden. Absatz 15 Satz 2 gilt entsprechend. Die nach Landesrecht zuständige Behörde kann überprüfen, ob die Voraussetzungen des Satzes 1 erfüllt sind; sie kann die Auskunft nach Satz 1 Nummer 3 beim Fahreignungsregister einholen. Die Fahrerlaubnis nach Satz 1 Nummer 2 ist durch einen gültigen Führerschein nachzuweisen, der während der Einweisungs- und Prüfungsfahrten mitzuführen und zur Überwachung des Straßenverkehrs berechtigten Personen auszuhändigen ist; der Nachweis eines gültigen Führerscheins kann gemäß Absatz 1a auch durch einen digitalen Führerschein erfolgen.
+
 ### § 2a — Fahrerlaubnis auf Probe
 
 (1) Bei erstmaligem Erwerb einer Fahrerlaubnis wird diese auf Probe erteilt; die Probezeit dauert zwei Jahre vom Zeitpunkt der Erteilung an. Bei Erteilung einer Fahrerlaubnis an den Inhaber einer im Ausland erteilten Fahrerlaubnis ist die Zeit seit deren Erwerb auf die Probezeit anzurechnen. Die Regelungen über die Fahrerlaubnis auf Probe finden auch Anwendung auf Inhaber einer gültigen Fahrerlaubnis aus einem Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, die ihren ordentlichen Wohnsitz in das Inland verlegt haben. Die Zeit seit dem Erwerb der Fahrerlaubnis ist auf die Probezeit anzurechnen. Die Beschlagnahme, Sicherstellung oder Verwahrung von Führerscheinen nach § 94 der Strafprozessordnung, die vorläufige Entziehung nach § 111a der Strafprozessordnung und die sofort vollziehbare Entziehung durch die Fahrerlaubnisbehörde hemmen den Ablauf der Probezeit. Die Probezeit endet vorzeitig, wenn die Fahrerlaubnis entzogen wird oder der Inhaber auf sie verzichtet. In diesem Fall beginnt mit der Erteilung einer neuen Fahrerlaubnis eine neue Probezeit, jedoch nur im Umfang der Restdauer der vorherigen Probezeit.
@@ -368,6 +441,8 @@ Das Bundesministerium für Digitales und Verkehr wird die Anwendung der Regelung
 
 3. ihm die Fahrerlaubnis zu entziehen, wenn er nach Ablauf der in Nummer 2 genannten Frist innerhalb der Probezeit eine weitere schwerwiegende oder zwei weitere weniger schwerwiegende Zuwiderhandlungen begangen hat.
 
+Die Fahrerlaubnisbehörde ist bei den Maßnahmen nach den Nummern 1 bis 3 an die rechtskräftige Entscheidung über die Straftat oder Ordnungswidrigkeit gebunden.
+
 (2a) Die Probezeit verlängert sich um zwei Jahre, wenn die Teilnahme an einem Aufbauseminar nach Absatz 2 Satz 1 Nr. 1 angeordnet worden ist. Die Probezeit verlängert sich außerdem um zwei Jahre, wenn die Anordnung nur deshalb nicht erfolgt ist, weil die Fahrerlaubnis entzogen worden ist oder der Inhaber der Fahrerlaubnis auf sie verzichtet hat.
 
 (3) Ist der Inhaber einer Fahrerlaubnis einer vollziehbaren Anordnung der zuständigen Behörde nach Absatz 2 Satz 1 Nr. 1 in der festgesetzten Frist nicht nachgekommen, so ist die Fahrerlaubnis zu entziehen.
@@ -379,6 +454,8 @@ Das Bundesministerium für Digitales und Verkehr wird die Anwendung der Regelung
 1. nach § 3 oder nach § 4 Absatz 5 Satz 1 Nummer 3 dieses Gesetzes, weil innerhalb der Probezeit Zuwiderhandlungen begangen wurden, oder nach § 69 oder § 69b des Strafgesetzbuches,
 
 2. nach Absatz 3, weil einer Anordnung zur Teilnahme an einem Aufbauseminar nicht nachgekommen wurde,
+
+oder wurde die Fahrerlaubnis nach § 6e Absatz 2 widerrufen, so darf eine neue Fahrerlaubnis unbeschadet der übrigen Voraussetzungen nur erteilt werden, wenn der Antragsteller nachweist, dass er an einem Aufbauseminar teilgenommen hat. Das Gleiche gilt, wenn der Antragsteller nur deshalb nicht an einem angeordneten Aufbauseminar teilgenommen hat oder die Anordnung nur deshalb nicht erfolgt ist, weil die Fahrerlaubnis aus anderen Gründen entzogen worden ist oder er zwischenzeitlich auf die Fahrerlaubnis verzichtet hat. Ist die Fahrerlaubnis nach Absatz 2 Satz 1 Nr. 3 entzogen worden, darf eine neue Fahrerlaubnis frühestens drei Monate nach Wirksamkeit der Entziehung erteilt werden; die Frist beginnt mit der Ablieferung des Führerscheins. Auf eine mit der Erteilung einer Fahrerlaubnis nach vorangegangener Entziehung gemäß Absatz 1 Satz 7 beginnende neue Probezeit ist Absatz 2 nicht anzuwenden. Die zuständige Behörde hat in diesem Fall in der Regel die Beibringung eines Gutachtens einer amtlich anerkannten Begutachtungsstelle für Fahreignung anzuordnen, sobald der Inhaber einer Fahrerlaubnis innerhalb der neuen Probezeit erneut eine schwerwiegende oder zwei weniger schwerwiegende Zuwiderhandlungen begangen hat.
 
 (6) Widerspruch und Anfechtungsklage gegen die Anordnung des Aufbauseminars nach Absatz 2 Satz 1 Nr. 1 und Absatz 4 Satz 2 sowie die Entziehung der Fahrerlaubnis nach Absatz 2 Satz 1 Nr. 3 und Absatz 3 haben keine aufschiebende Wirkung.
 
@@ -402,11 +479,37 @@ Das Bundesministerium für Digitales und Verkehr wird die Anwendung der Regelung
 
 Das Kraftfahrt-Bundesamt hat die zuständige Behörde zu unterrichten, wenn über den Inhaber einer Fahrerlaubnis Entscheidungen in das Fahreignungsregister eingetragen werden, die zu Anordnungen nach § 2a Abs. 2, 4 und 5 führen können. Hierzu übermittelt es die notwendigen Daten aus dem Zentralen Fahrerlaubnisregister sowie den Inhalt der Eintragungen im Fahreignungsregister über die innerhalb der Probezeit begangenen Straftaten und Ordnungswidrigkeiten. Hat bereits eine Unterrichtung nach Satz 1 stattgefunden, so hat das Kraftfahrt-Bundesamt bei weiteren Unterrichtungen auch hierauf hinzuweisen.
 
+### § 2d — Digitaler Führerschein
+
+(1) Der Inhaber eines gültigen deutschen Führerscheins, der ab dem 1. Januar 1999 als Kartenführerschein ausgestellt worden ist, kann die Erstellung eines digitalen Führerscheins beim Kraftfahrt-Bundesamt beantragen.
+
+(2) Das Kraftfahrt-Bundesamt erstellt den digitalen Führerschein, wenn
+
+1. der Antragsteller Inhaber eines gültigen deutschen Führerscheins ist, der ab dem 1. Januar 1999 als Kartenführerschein ausgestellt worden ist,
+
+2. beim Antragsteller ein geeignetes mobiles Endgerät vorhanden ist und auf diesem ein Anwenderprogramm eingerichtet ist, das die Darstellung des digitalen Führerscheins ermöglicht, und
+
+3. der Antragsteller Inhaber eines Ausweises oder eines mobilen Endgerätes ist, mit dem er einen elektronischen Identitätsnachweis nach § 18 des Personalausweisgesetzes im Rahmen der Antragstellung führen kann.
+
+(3) Die Form des Antrags auf Erstellung des digitalen Führerscheins und dessen technische Ausgestaltung werden in einem Standard des Kraftfahrt-Bundesamtes festgelegt, der die Weiternutzung des digitalen Führerscheins in einer europäischen Brieftasche für die Digitale Identität gemäß Artikel 5a Absatz 1 der Verordnung (EU) Nr. 910/2014 gewährleistet. Das Kraftfahrt-Bundesamt hat den Standard auf seiner Internetseite zu veröffentlichen und hierauf sowie auf Änderungen des Standards im Bundesanzeiger sowie im Verkehrsblatt hinzuweisen.
+
+(4) Der digitale Führerschein enthält alle Daten eines deutschen Führerscheins, mit Ausnahme der Unterschrift.
+
+(5) Zur Generierung des digitalen Führerscheins verarbeitet das Kraftfahrt-Bundesamt die Daten nach Absatz 4 aus dem Zentralen Fahrerlaubnisregister sowie Daten aus dem Fahreignungsregister, die die Berechtigung zum Führen von Kraftfahrzeugen oder den Nachweis dieser Berechtigung berühren. Das Lichtbild des Antragstellers darf zum Zweck der Erstellung des digitalen Führerscheins vom Kraftfahrt-Bundesamt auch
+
+1. aus den Pass- und Personalausweisregistern der Pass- und Ausweisbehörden oder
+
+2. aus zentralen Lichtbildbeständen der Register nach Nummer 1, soweit diese nach Landesrecht vorgesehen sind,
+
+gemäß § 22a Absatz 2 Satz 6 Nummer 1 des Passgesetzes und § 25 Absatz 2 Satz 5 Nummer 1 des Personalausweisgesetzes abgerufen und zur Generierung des digitalen Führerscheins weiterverarbeitet werden; der Antragsteller willigt gegenüber dem Kraftfahrt-Bundesamt im Rahmen der Online-Beantragung des digitalen Führerscheins im Anwenderprogramm in diesen Lichtbildabruf und dieses Weiterverarbeiten ein.
+
+(6) Das Kraftfahrt-Bundesamt darf die Daten nach den Absätzen 4 und 5 auch nach Erstellung des digitalen Führerscheins in diesem und in den Systemen des Anwenderprogramms verarbeiten, soweit dies für den Betrieb des Anwenderprogramms zum digitalen Führerschein erforderlich ist. Lässt sich aus den Daten schließen, dass ein Fall des § 2 Absatz 1b vorliegt, darf das Kraftfahrt-Bundesamt den digitalen Führerschein im Anwenderprogramm als ungültig darstellen.
+
 ### § 3 — Entziehung der Fahrerlaubnis
 
 (1) Erweist sich jemand als ungeeignet oder nicht befähigt zum Führen von Kraftfahrzeugen, so hat ihm die Fahrerlaubnisbehörde die Fahrerlaubnis zu entziehen. Bei einer ausländischen Fahrerlaubnis hat die Entziehung - auch wenn sie nach anderen Vorschriften erfolgt - die Wirkung einer Aberkennung des Rechts, von der Fahrerlaubnis im Inland Gebrauch zu machen. § 2 Abs. 7 und 8 gilt entsprechend.
 
-(2) Mit der Entziehung erlischt die Fahrerlaubnis. Bei einer ausländischen Fahrerlaubnis erlischt das Recht zum Führen von Kraftfahrzeugen im Inland. Nach der Entziehung ist der Führerschein der Fahrerlaubnisbehörde abzuliefern oder zur Eintragung der Entscheidung vorzulegen. Die Sätze 1 bis 3 gelten auch, wenn die Fahrerlaubnisbehörde die Fahrerlaubnis auf Grund anderer Vorschriften entzieht.
+(2) Mit der Entziehung erlischt die Fahrerlaubnis. Bei einer ausländischen Fahrerlaubnis erlischt das Recht zum Führen von Kraftfahrzeugen im Inland. Nach der Entziehung ist der Führerschein der Fahrerlaubnisbehörde abzuliefern oder zur Eintragung der Entscheidung vorzulegen. Satz 3 gilt nicht, sofern es sich um einen Führerschein handelt, der in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ausgestellt wurde und dessen Inhaber seinen ordentlichen Wohnsitz nicht im Inland hat. Die Sätze 1 bis 4 gelten auch, wenn die Fahrerlaubnisbehörde die Fahrerlaubnis auf Grund anderer Vorschriften entzieht.
 
 (3) Solange gegen den Inhaber der Fahrerlaubnis ein Strafverfahren anhängig ist, in dem die Entziehung der Fahrerlaubnis nach § 69 des Strafgesetzbuchs in Betracht kommt, darf die Fahrerlaubnisbehörde den Sachverhalt, der Gegenstand des Strafverfahrens ist, in einem Entziehungsverfahren nicht berücksichtigen. Dies gilt nicht, wenn die Fahrerlaubnis von einer Dienststelle der Bundeswehr, der Bundespolizei oder der Polizei für Dienstfahrzeuge erteilt worden ist.
 
@@ -422,6 +525,8 @@ Das Kraftfahrt-Bundesamt hat die zuständige Behörde zu unterrichten, wenn übe
 
 2. für die Erteilung des Rechts, nach vorangegangener Entziehung oder vorangegangenem Verzicht von einer ausländischen Fahrerlaubnis im Inland wieder Gebrauch zu machen, an Personen mit ordentlichem Wohnsitz im Ausland
 
+bestimmt werden.
+
 ### § 4 — Fahreignungs-Bewertungssystem
 
 (1) Zum Schutz vor Gefahren, die von Inhabern einer Fahrerlaubnis ausgehen, die wiederholt gegen die die Sicherheit des Straßenverkehrs betreffenden straßenverkehrsrechtlichen oder gefahrgutbeförderungsrechtlichen Vorschriften verstoßen, hat die nach Landesrecht zuständige Behörde die in Absatz 5 genannten Maßnahmen (Fahreignungs-Bewertungssystem) zu ergreifen. Den in Satz 1 genannten Vorschriften stehen jeweils Vorschriften gleich, die dem Schutz
@@ -429,6 +534,8 @@ Das Kraftfahrt-Bundesamt hat die zuständige Behörde zu unterrichten, wenn übe
 1. von Maßnahmen zur Rettung aus Gefahren für Leib und Leben von Menschen oder
 
 2. zivilrechtlicher Ansprüche Unfallbeteiligter
+
+dienen. Das Fahreignungs-Bewertungssystem ist nicht anzuwenden, wenn sich die Notwendigkeit früherer oder anderer die Fahreignung betreffender Maßnahmen nach den Vorschriften über die Entziehung der Fahrerlaubnis nach § 3 Absatz 1 oder einer auf Grund § 6 Absatz 1 Satz 1 Nummer 1 erlassenen Rechtsverordnung ergibt. Das Fahreignungs-Bewertungssystem und die Regelungen über die Fahrerlaubnis auf Probe sind nebeneinander anzuwenden.
 
 (2) Für die Anwendung des Fahreignungs-Bewertungssystems sind die in einer Rechtsverordnung nach § 6 Absatz 1 Satz 1 Nummer 4 Buchstabe b bezeichneten Straftaten und Ordnungswidrigkeiten maßgeblich. Sie werden nach Maßgabe der in Satz 1 genannten Rechtsverordnung wie folgt bewertet:
 
@@ -438,6 +545,8 @@ Das Kraftfahrt-Bundesamt hat die zuständige Behörde zu unterrichten, wenn übe
 
 3. verkehrssicherheitsbeeinträchtigende oder gleichgestellte Ordnungswidrigkeiten mit einem Punkt.
 
+Punkte ergeben sich mit der Begehung der Straftat oder Ordnungswidrigkeit, sofern sie rechtskräftig geahndet wird. Soweit in Entscheidungen über Straftaten oder Ordnungswidrigkeiten auf Tateinheit entschieden worden ist, wird nur die Zuwiderhandlung mit der höchsten Punktzahl berücksichtigt.
+
 (3) Wird eine Fahrerlaubnis erteilt, dürfen Punkte für vor der Erteilung rechtskräftig gewordene Entscheidungen über Zuwiderhandlungen nicht mehr berücksichtigt werden. Diese Punkte werden gelöscht. Die Sätze 1 und 2 gelten auch, wenn
 
 1. die Fahrerlaubnis entzogen,
@@ -445,6 +554,18 @@ Das Kraftfahrt-Bundesamt hat die zuständige Behörde zu unterrichten, wenn übe
 2. eine Sperre nach § 69a Absatz 1 Satz 3 des Strafgesetzbuches angeordnet oder
 
 3. auf die Fahrerlaubnis verzichtet
+
+worden ist und die Fahrerlaubnis danach neu erteilt wird. Die Sätze 1 und 2 gelten nicht bei
+
+1. Entziehung der Fahrerlaubnis nach § 2a Absatz 3,
+
+2. Verlängerung einer Fahrerlaubnis,
+
+3. Erteilung nach Erlöschen einer befristet erteilten Fahrerlaubnis,
+
+4. Erweiterung einer Fahrerlaubnis oder
+
+5. vereinfachter Erteilung einer Fahrerlaubnis an Inhaber einer Dienstfahrerlaubnis oder Inhaber einer ausländischen Fahrerlaubnis.
 
 (4) Inhaber einer Fahrerlaubnis mit einem Punktestand von einem Punkt bis zu drei Punkten sind mit der Speicherung der zugrunde liegenden Entscheidungen nach § 28 Absatz 3 Nummer 1 oder 3 Buchstabe a oder c für die Zwecke des Fahreignungs-Bewertungssystems vorgemerkt.
 
@@ -456,11 +577,21 @@ Das Kraftfahrt-Bundesamt hat die zuständige Behörde zu unterrichten, wenn übe
 
 3. ergeben sich acht oder mehr Punkte, gilt der Inhaber einer Fahrerlaubnis als ungeeignet zum Führen von Kraftfahrzeugen und die Fahrerlaubnis ist zu entziehen.
 
+Die Ermahnung nach Satz 1 Nummer 1 und die Verwarnung nach Satz 1 Nummer 2 enthalten daneben den Hinweis, dass ein Fahreignungsseminar nach § 4a freiwillig besucht werden kann, um das Verkehrsverhalten zu verbessern; im Fall der Verwarnung erfolgt zusätzlich der Hinweis, dass hierfür kein Punktabzug gewährt wird. In der Verwarnung nach Satz 1 Nummer 2 ist darüber zu unterrichten, dass bei Erreichen von acht Punkten die Fahrerlaubnis entzogen wird. Die nach Landesrecht zuständige Behörde ist bei den Maßnahmen nach Satz 1 an die rechtskräftige Entscheidung über die Straftat oder die Ordnungswidrigkeit gebunden. Sie hat für das Ergreifen der Maßnahmen nach Satz 1 auf den Punktestand abzustellen, der sich zum Zeitpunkt der Begehung der letzten zur Ergreifung der Maßnahme führenden Straftat oder Ordnungswidrigkeit ergeben hat. Bei der Berechnung des Punktestandes werden Zuwiderhandlungen
+
+1. unabhängig davon berücksichtigt, ob nach deren Begehung bereits Maßnahmen ergriffen worden sind,
+
+2. nur dann berücksichtigt, wenn deren Tilgungsfrist zu dem in Satz 5 genannten Zeitpunkt noch nicht abgelaufen war.
+
+Spätere Verringerungen des Punktestandes auf Grund von Tilgungen bleiben unberücksichtigt.
+
 (6) Die nach Landesrecht zuständige Behörde darf eine Maßnahme nach Absatz 5 Satz 1 Nummer 2 oder 3 erst ergreifen, wenn die Maßnahme der jeweils davor liegenden Stufe nach Absatz 5 Satz 1 Nummer 1 oder 2 bereits ergriffen worden ist. Sofern die Maßnahme der davor liegenden Stufe noch nicht ergriffen worden ist, ist diese zu ergreifen. Im Fall des Satzes 2 verringert sich der Punktestand mit Wirkung vom Tag des Ausstellens der ergriffenen
 
 1. Ermahnung auf fünf Punkte,
 
 2. Verwarnung auf sieben Punkte,
+
+wenn der Punktestand zu diesem Zeitpunkt nicht bereits durch Tilgungen oder Punktabzüge niedriger ist. Punkte für Zuwiderhandlungen, die vor der Verringerung nach Satz 3 begangen worden sind und von denen die nach Landesrecht zuständige Behörde erst nach der Verringerung Kenntnis erhält, erhöhen den sich nach Satz 3 ergebenden Punktestand. Späteren Tilgungen oder Punktabzügen wird der sich nach Anwendung der Sätze 3 und 4 ergebende Punktestand zugrunde gelegt.
 
 (7) Nehmen Inhaber einer Fahrerlaubnis freiwillig an einem Fahreignungsseminar teil und legen sie hierüber der nach Landesrecht zuständigen Behörde innerhalb von zwei Wochen nach Beendigung des Seminars eine Teilnahmebescheinigung vor, wird ihnen bei einem Punktestand von ein bis fünf Punkten ein Punkt abgezogen; maßgeblich ist der Punktestand zum Zeitpunkt der Ausstellung der Teilnahmebescheinigung. Der Besuch eines Fahreignungsseminars führt jeweils nur einmal innerhalb von fünf Jahren zu einem Punktabzug. Für den zu verringernden Punktestand und die Berechnung der Fünfjahresfrist ist jeweils das Ausstellungsdatum der Teilnahmebescheinigung maßgeblich.
 
@@ -472,9 +603,17 @@ Das Kraftfahrt-Bundesamt hat die zuständige Behörde zu unterrichten, wenn übe
 
 3. den §§ 24a oder 24c
 
+ergangen ist, der nach Landesrecht zuständigen Behörde die vorhandenen Eintragungen aus dem Fahreignungsregister zu übermitteln.
+
 (9) Widerspruch und Anfechtungsklage gegen die Entziehung nach Absatz 5 Satz 1 Nummer 3 haben keine aufschiebende Wirkung.
 
-(10) Ist die Fahrerlaubnis nach Absatz 5 Satz 1 Nummer 3 entzogen worden, darf eine neue Fahrerlaubnis frühestens sechs Monate nach Wirksamkeit der Entziehung erteilt werden. Das gilt auch bei einem Verzicht auf die Fahrerlaubnis, wenn zum Zeitpunkt der Wirksamkeit des Verzichtes mindestens zwei Entscheidungen nach § 28 Absatz 3 Nummer 1 oder 3 Buchstabe a oder c gespeichert waren. Die Frist nach Satz 1, auch in Verbindung mit Satz 2, beginnt mit der Ablieferung des Führerscheins nach § 3 Absatz 2 Satz 3 in Verbindung mit dessen Satz 4. In den Fällen des Satzes 1, auch in Verbindung mit Satz 2, hat die nach Landesrecht zuständige Behörde unbeschadet der Erfüllung der sonstigen Voraussetzungen für die Erteilung der Fahrerlaubnis zum Nachweis, dass die Eignung zum Führen von Kraftfahrzeugen wiederhergestellt ist, in der Regel die Beibringung eines Gutachtens einer amtlich anerkannten Begutachtungsstelle für Fahreignung anzuordnen.
+(10) Ist die Fahrerlaubnis nach Absatz 5 Satz 1 Nummer 3 entzogen worden, darf eine neue Fahrerlaubnis frühestens sechs Monate nach Wirksamkeit der Entziehung erteilt werden. Das gilt auch bei einem Verzicht auf die Fahrerlaubnis, wenn zum Zeitpunkt der Wirksamkeit des Verzichtes mindestens zwei Entscheidungen nach § 28 Absatz 3 Nummer 1 oder 3 Buchstabe a oder c gespeichert waren. Im Fall des Satzes 1, auch in Verbindung mit Satz 2, beginnt die Frist
+
+1. in den Fällen, in denen der Führerschein der Fahrerlaubnisbehörde abzuliefern oder zur Eintragung der Entscheidung vorzulegen ist, mit der Ablieferung oder Vorlage des Führerscheins nach § 3 Absatz 2 Satz 3 in Verbindung mit Satz 5,
+
+2. in den Fällen, in denen der Führerschein weder abzuliefern noch zur Eintragung der Entscheidung vorzulegen ist, mit Wirksamkeit der Entziehung nach Absatz 5 Satz 1 Nummer 3.
+
+In den Fällen des Satzes 1, auch in Verbindung mit Satz 2, hat die nach Landesrecht zuständige Behörde unbeschadet der Erfüllung der sonstigen Voraussetzungen für die Erteilung der Fahrerlaubnis zum Nachweis, dass die Eignung zum Führen von Kraftfahrzeugen wiederhergestellt ist, in der Regel die Beibringung eines Gutachtens einer amtlich anerkannten Begutachtungsstelle für Fahreignung anzuordnen.
 
 ### § 4a — Fahreignungsseminar
 
@@ -486,6 +625,8 @@ Das Kraftfahrt-Bundesamt hat die zuständige Behörde zu unterrichten, wenn übe
 
 2. für die verkehrspsychologische Teilmaßnahme Personen, die über eine Seminarerlaubnis Verkehrspsychologie nach Absatz 3
 
+verfügen.
+
 (3) Wer die verkehrspsychologische Teilmaßnahme des Fahreignungsseminars im Sinne des Absatzes 2 Satz 2 Nummer 2 durchführt, bedarf der Erlaubnis (Seminarerlaubnis Verkehrspsychologie). Die Seminarerlaubnis Verkehrspsychologie wird durch die nach Landesrecht zuständige Behörde erteilt. Die nach Landesrecht zuständige Behörde kann nachträglich Auflagen anordnen, soweit dies erforderlich ist, um die Einhaltung der Anforderungen an Fahreignungsseminare und deren ordnungsgemäße Durchführung sicherzustellen. § 13 des Fahrlehrergesetzes gilt entsprechend.
 
 (4) Die Seminarerlaubnis Verkehrspsychologie wird auf Antrag erteilt, wenn der Bewerber
@@ -494,11 +635,21 @@ Das Kraftfahrt-Bundesamt hat die zuständige Behörde zu unterrichten, wenn übe
 
 2. eine verkehrspsychologische Ausbildung an einer Universität oder gleichgestellten Hochschule oder Stelle, die sich mit der Begutachtung oder Wiederherstellung der Kraftfahreignung befasst, oder eine fachpsychologische Qualifikation nach dem Stand der Wissenschaft durchlaufen hat,
 
-3. über Erfahrungen in der Verkehrspsychologie a)durch eine mindestens dreijährige Begutachtung von Kraftfahrern an einer Begutachtungsstelle für Fahreignung oder eine mindestens dreijährige Durchführung von besonderen Aufbauseminaren oder von Kursen zur Wiederherstellung der Kraftfahreignung,b)durch eine mindestens fünfjährige freiberufliche verkehrspsychologische Tätigkeit, deren Nachweis durch Bestätigungen von Behörden oder Begutachtungsstellen für Fahreignung oder durch die Dokumentation von zehn Therapiemaßnahmen für verkehrsauffällige Kraftfahrer, die mit einer positiven Begutachtung abgeschlossen wurden, erbracht werden kann, oderc)durch eine mindestens dreijährige freiberufliche verkehrspsychologische Tätigkeit nach vorherigem Erwerb einer Qualifikation als klinischer Psychologe oder Psychotherapeut nach dem Stand der Wissenschaftverfügt, durch eine mindestens dreijährige Begutachtung von Kraftfahrern an einer Begutachtungsstelle für Fahreignung oder eine mindestens dreijährige Durchführung von besonderen Aufbauseminaren oder von Kursen zur Wiederherstellung der Kraftfahreignung, durch eine mindestens fünfjährige freiberufliche verkehrspsychologische Tätigkeit, deren Nachweis durch Bestätigungen von Behörden oder Begutachtungsstellen für Fahreignung oder durch die Dokumentation von zehn Therapiemaßnahmen für verkehrsauffällige Kraftfahrer, die mit einer positiven Begutachtung abgeschlossen wurden, erbracht werden kann, oder durch eine mindestens dreijährige freiberufliche verkehrspsychologische Tätigkeit nach vorherigem Erwerb einer Qualifikation als klinischer Psychologe oder Psychotherapeut nach dem Stand der Wissenschaft
+3. über Erfahrungen in der Verkehrspsychologie
+
+a) durch eine mindestens dreijährige Begutachtung von Kraftfahrern an einer Begutachtungsstelle für Fahreignung oder eine mindestens dreijährige Durchführung von besonderen Aufbauseminaren oder von Kursen zur Wiederherstellung der Kraftfahreignung,
+
+b) durch eine mindestens fünfjährige freiberufliche verkehrspsychologische Tätigkeit, deren Nachweis durch Bestätigungen von Behörden oder Begutachtungsstellen für Fahreignung oder durch die Dokumentation von zehn Therapiemaßnahmen für verkehrsauffällige Kraftfahrer, die mit einer positiven Begutachtung abgeschlossen wurden, erbracht werden kann, oder
+
+c) durch eine mindestens dreijährige freiberufliche verkehrspsychologische Tätigkeit nach vorherigem Erwerb einer Qualifikation als klinischer Psychologe oder Psychotherapeut nach dem Stand der Wissenschaft
+
+verfügt,
 
 4. im Fahreignungsregister mit nicht mehr als zwei Punkten belastet ist und
 
 5. eine zur Durchführung der verkehrspsychologischen Teilmaßnahme geeignete räumliche und sachliche Ausstattung nachweist.
+
+Die Erlaubnis ist zu versagen, wenn Tatsachen vorliegen, die Bedenken gegen die Zuverlässigkeit des Antragstellers begründen.
 
 (5) Die Seminarerlaubnis Verkehrspsychologie ist zurückzunehmen, wenn bei ihrer Erteilung eine der Voraussetzungen des Absatzes 4 nicht vorgelegen hat. Die nach Landesrecht zuständige Behörde kann von der Rücknahme absehen, wenn der Mangel nicht mehr besteht. Die Seminarerlaubnis Verkehrspsychologie ist zu widerrufen, wenn nachträglich eine der in Absatz 4 genannten Voraussetzungen weggefallen ist. Bedenken gegen die Zuverlässigkeit bestehen insbesondere dann, wenn der Seminarleiter wiederholt die Pflichten grob verletzt hat, die ihm nach diesem Gesetz oder den auf ihm beruhenden Rechtsverordnungen obliegen.
 
@@ -506,19 +657,31 @@ Das Kraftfahrt-Bundesamt hat die zuständige Behörde zu unterrichten, wenn übe
 
 1. vom Inhaber der Seminarerlaubnis Verkehrspsychologie längstens neun Monate nach der Ausstellung der Teilnahmebescheinigung für die Durchführung des jeweiligen Fahreignungsseminars verwendet werden,
 
-2. vom Inhaber der Seminarerlaubnis Verkehrspsychologie der Bundesanstalt für Straßenwesen übermittelt und von dieser zur Evaluierung nach § 4b verwendet werden,
+2. vom Inhaber der Seminarerlaubnis Verkehrspsychologie der Bundesanstalt für Straßen- und Verkehrswesen übermittelt und von dieser zur Evaluierung nach § 4b verwendet werden,
 
-3. von der Bundesanstalt für Straßenwesen oder in ihrem Auftrag an Dritte, die die Evaluierung nach § 4b im Auftrag der Bundesanstalt für Straßenwesen durchführen oder an ihr beteiligt sind, übermittelt und von den Dritten für die Evaluierung verwendet werden,
+3. von der Bundesanstalt für Straßenwesen oder in ihrem Auftrag an Dritte, die die Evaluierung nach § 4b im Auftrag der Bundesanstalt für Straßen- und Verkehrswesen durchführen oder an ihr beteiligt sind, übermittelt und von den Dritten für die Evaluierung verwendet werden,
 
-4. vom Inhaber der Seminarerlaubnis Verkehrspsychologie ausschließlich in Gestalt von Name, Vorname, Geburtsdatum und Anschrift des Seminarteilnehmers sowie dessen Unterschrift zur Teilnahmebestätigung a)der nach Landesrecht zuständigen Behörde übermittelt und von dieser zur Überwachung nach Absatz 8 verwendet werden,b)an Dritte, die ein von der zuständigen Behörde genehmigtes Qualitätssicherungssystem nach Absatz 8 Satz 6 betreiben und an dem der Inhaber der Seminarerlaubnis Verkehrspsychologie teilnimmt, übermittelt und im Rahmen dieses Qualitätssicherungssystems verwendet werden. der nach Landesrecht zuständigen Behörde übermittelt und von dieser zur Überwachung nach Absatz 8 verwendet werden, an Dritte, die ein von der zuständigen Behörde genehmigtes Qualitätssicherungssystem nach Absatz 8 Satz 6 betreiben und an dem der Inhaber der Seminarerlaubnis Verkehrspsychologie teilnimmt, übermittelt und im Rahmen dieses Qualitätssicherungssystems verwendet werden.
+4. vom Inhaber der Seminarerlaubnis Verkehrspsychologie ausschließlich in Gestalt von Name, Vorname, Geburtsdatum und Anschrift des Seminarteilnehmers sowie dessen Unterschrift zur Teilnahmebestätigung
+
+a) der nach Landesrecht zuständigen Behörde übermittelt und von dieser zur Überwachung nach Absatz 8 verwendet werden,
+
+b) an Dritte, die ein von der zuständigen Behörde genehmigtes Qualitätssicherungssystem nach Absatz 8 Satz 6 betreiben und an dem der Inhaber der Seminarerlaubnis Verkehrspsychologie teilnimmt, übermittelt und im Rahmen dieses Qualitätssicherungssystems verwendet werden.
+
+Die Empfänger nach Satz 2 haben die Daten unverzüglich zu löschen, wenn sie nicht mehr für die in Satz 2 jeweils genannten Zwecke benötigt werden, spätestens jedoch fünf Jahre nach der Ausstellung der Teilnahmebescheinigung nach Satz 1.
 
 (7) Jeder Inhaber einer Seminarerlaubnis Verkehrspsychologie hat alle zwei Jahre an einer insbesondere die Fahreignung betreffenden verkehrspsychologischen Fortbildung von mindestens sechs Stunden teilzunehmen.
 
-(8) Die Durchführung der verkehrspsychologischen Teilmaßnahme des Fahreignungsseminars unterliegt der Überwachung der nach Landesrecht zuständigen Behörde. Die nach Landesrecht zuständige Behörde kann sich bei der Überwachung geeigneter Personen oder Stellen nach Landesrecht bedienen. Die nach Landesrecht zuständige Behörde hat mindestens alle zwei Jahre an Ort und Stelle zu prüfen, ob die gesetzlichen Anforderungen an die Durchführung der verkehrspsychologischen Teilmaßnahme eingehalten werden. Der Inhaber der Seminarerlaubnis Verkehrspsychologie hat die Prüfung zu ermöglichen. Die in Satz 3 genannte Frist kann von der nach Landesrecht zuständigen Behörde auf vier Jahre verlängert werden, wenn in zwei aufeinanderfolgenden Überprüfungen keine oder nur geringfügige Mängel festgestellt worden sind. Die nach Landesrecht zuständige Behörde kann von der wiederkehrenden Überwachung nach den Sätzen 1 bis 5 absehen, wenn der Inhaber einer Seminarerlaubnis Verkehrspsychologie sich einem von der nach Landesrecht zuständigen Behörde anerkannten Qualitätssicherungssystem angeschlossen hat. Im Fall des Satzes 6 bleibt die Befugnis der nach Landesrecht zuständigen Behörde zur Überwachung im Sinne der Sätze 1 bis 5 unberührt. Das Bundesministerium für Digitales und Verkehr soll durch Rechtsverordnung mit Zustimmung des Bundesrates Anforderung an Qualitätssicherungssysteme und Regeln für die Durchführung der Qualitätssicherung bestimmen.
+(8) Die Durchführung der verkehrspsychologischen Teilmaßnahme des Fahreignungsseminars unterliegt der Überwachung der nach Landesrecht zuständigen Behörde. Die nach Landesrecht zuständige Behörde kann sich bei der Überwachung geeigneter Personen oder Stellen nach Landesrecht bedienen. Die nach Landesrecht zuständige Behörde hat mindestens alle zwei Jahre an Ort und Stelle zu prüfen, ob die gesetzlichen Anforderungen an die Durchführung der verkehrspsychologischen Teilmaßnahme eingehalten werden. Der Inhaber der Seminarerlaubnis Verkehrspsychologie hat die Prüfung zu ermöglichen. Die in Satz 3 genannte Frist kann von der nach Landesrecht zuständigen Behörde auf vier Jahre verlängert werden, wenn in zwei aufeinanderfolgenden Überprüfungen keine oder nur geringfügige Mängel festgestellt worden sind. Die nach Landesrecht zuständige Behörde kann von der wiederkehrenden Überwachung nach den Sätzen 1 bis 5 absehen, wenn der Inhaber einer Seminarerlaubnis Verkehrspsychologie sich einem von der nach Landesrecht zuständigen Behörde anerkannten Qualitätssicherungssystem angeschlossen hat. Im Fall des Satzes 6 bleibt die Befugnis der nach Landesrecht zuständigen Behörde zur Überwachung im Sinne der Sätze 1 bis 5 unberührt. Das Bundesministerium für Verkehr soll durch Rechtsverordnung mit Zustimmung des Bundesrates Anforderung an Qualitätssicherungssysteme und Regeln für die Durchführung der Qualitätssicherung bestimmen.
 
 ### § 4b — Evaluierung
 
-Das Fahreignungsseminar, die Vorschriften hierzu und der Vollzug werden von der Bundesanstalt für Straßenwesen wissenschaftlich begleitet und evaluiert. Die Evaluierung hat insbesondere zu untersuchen, ob das Fahreignungsseminar eine verhaltensverbessernde Wirkung im Hinblick auf die Verkehrssicherheit hat. Die Bundesanstalt für Straßenwesen legt das Ergebnis der Evaluierung bis zum 1. Mai 2019 dem Bundesministerium für Digitales und Verkehr in einem Bericht zur Weiterleitung an den Deutschen Bundestag vor.
+Das Fahreignungsseminar, die Vorschriften hierzu und der Vollzug werden von der Bundesanstalt für Straßen- und Verkehrswesen wissenschaftlich begleitet und evaluiert. Die Evaluierung hat insbesondere zu untersuchen, ob das Fahreignungsseminar eine verhaltensverbessernde Wirkung im Hinblick auf die Verkehrssicherheit hat. Die Bundesanstalt für Straßen- und Verkehrswesen legt das Ergebnis der Evaluierung bis zum 1. Mai 2019 dem Bundesministerium für Verkehr in einem Bericht zur Weiterleitung an den Deutschen Bundestag vor.
+
+### § 4c — Verbot der Täuschung über den Beteiligten an einem Verkehrsverstoß
+
+(1) Es ist verboten, es zu unternehmen, eine Behörde über den Beteiligten an einer der in Anlage 13 der Fahrerlaubnis-Verordnung bezeichneten Ordnungswidrigkeiten zu täuschen, oder eine solche Unternehmung anzubieten.
+
+(2) Es ist verboten, den Kontakt zu einem Dritten zu vermitteln, der bereit ist, es zu unternehmen, eine Behörde über den Beteiligten an einer der in Anlage 13 der Fahrerlaubnis-Verordnung bezeichneten Ordnungswidrigkeiten zu täuschen, oder eine solche Vermittlung anzubieten.
 
 ### § 5 — Verlust von Dokumenten und Kennzeichen
 
@@ -530,7 +693,7 @@ Besteht eine Verpflichtung zur Ablieferung oder Vorlage eines Führerscheins, Fa
 
 ### § 5b — Unterhaltung der Verkehrszeichen
 
-(1) Die Kosten der Beschaffung, Anbringung, Entfernung, Unterhaltung und des Betriebs der amtlichen Verkehrszeichen und -einrichtungen sowie der sonstigen vom Bundesministerium für Digitales und Verkehr zugelassenen Verkehrszeichen und -einrichtungen trägt der Träger der Straßenbaulast für diejenige Straße, in deren Verlauf sie angebracht werden oder angebracht worden sind, bei geteilter Straßenbaulast der für die durchgehende Fahrbahn zuständige Träger der Straßenbaulast. Ist ein Träger der Straßenbaulast nicht vorhanden, so trägt der Eigentümer der Straße die Kosten.
+(1) Die Kosten der Beschaffung, Anbringung, Entfernung, Unterhaltung und des Betriebs der amtlichen Verkehrszeichen und -einrichtungen sowie der sonstigen vom Bundesministerium für Verkehr zugelassenen Verkehrszeichen und -einrichtungen trägt der Träger der Straßenbaulast für diejenige Straße, in deren Verlauf sie angebracht werden oder angebracht worden sind, bei geteilter Straßenbaulast der für die durchgehende Fahrbahn zuständige Träger der Straßenbaulast. Ist ein Träger der Straßenbaulast nicht vorhanden, so trägt der Eigentümer der Straße die Kosten.
 
 (2) Diese Kosten tragen abweichend vom Absatz 1
 
@@ -546,7 +709,7 @@ e) die Unternehmer von Werkstätten, Tankstellen sowie sonstigen Anlagen und Ver
 
 f) die Träger der Straßenbaulast der Straßen, von denen der Verkehr umgeleitet werden soll, für Wegweiser für Bedarfsumleitungen.
 
-(3) Das Bundesministerium für Digitales und Verkehr wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates bei der Einführung neuer amtlicher Verkehrszeichen und -einrichtungen zu bestimmen, dass abweichend von Absatz 1 die Kosten entsprechend den Regelungen des Absatzes 2 ein anderer zu tragen hat.
+(3) Das Bundesministerium für Verkehr wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates bei der Einführung neuer amtlicher Verkehrszeichen und -einrichtungen zu bestimmen, dass abweichend von Absatz 1 die Kosten entsprechend den Regelungen des Absatzes 2 ein anderer zu tragen hat.
 
 (4) Kostenregelungen auf Grund kreuzungsrechtlicher Vorschriften nach Bundes- und Landesrecht bleiben unberührt.
 
@@ -556,25 +719,61 @@ f) die Träger der Straßenbaulast der Straßen, von denen der Verkehr umgeleite
 
 ### § 6 — Verordnungsermächtigungen
 
-(1) Das Bundesministerium für Digitales und Verkehr wird ermächtigt, soweit es zur Abwehr von Gefahren für die Sicherheit oder Leichtigkeit des Verkehrs auf öffentlichen Straßen erforderlich ist, Rechtsverordnungen mit Zustimmung des Bundesrates über Folgendes zu erlassen:
+(1) Das Bundesministerium für Verkehr wird ermächtigt, soweit es zur Abwehr von Gefahren für die Sicherheit oder Leichtigkeit des Verkehrs auf öffentlichen Straßen erforderlich ist, Rechtsverordnungen mit Zustimmung des Bundesrates über Folgendes zu erlassen:
 
-1. die Zulassung von Personen zum Straßenverkehr, insbesondere über a)den Inhalt und die Gültigkeitsdauer von Fahrerlaubnissen, insbesondere unterschieden nach Fahrerlaubnisklassen, über die Probezeit sowie über Auflagen und Beschränkungen zu Fahrerlaubnissen,b)die erforderliche Befähigung und Eignung von Personen für ihre Teilnahme am Straßenverkehr, das Mindestalter und die sonstigen Anforderungen und Voraussetzungen zur Teilnahme am Straßenverkehr,c)die Ausbildung und die Fortbildung von Personen zur Herstellung und zum Erhalt der Voraussetzungen nach Buchstabe b und die sonstigen Maßnahmen, um die sichere Teilnahme von Personen am Straßenverkehr zu gewährleisten, insbesondere hinsichtlich Personen, die nur bedingt geeignet oder ungeeignet oder nicht befähigt zur Teilnahme am Straßenverkehr sind,d)die Prüfung und Beurteilung des Erfüllens der Voraussetzungen nach den Buchstaben b und c,e)Ausnahmen von einzelnen Anforderungen und Inhalten der Zulassung von Personen, insbesondere von der Fahrerlaubnispflicht und von einzelnen Erteilungsvoraussetzungen, den Inhalt und die Gültigkeitsdauer von Fahrerlaubnissen, insbesondere unterschieden nach Fahrerlaubnisklassen, über die Probezeit sowie über Auflagen und Beschränkungen zu Fahrerlaubnissen, die erforderliche Befähigung und Eignung von Personen für ihre Teilnahme am Straßenverkehr, das Mindestalter und die sonstigen Anforderungen und Voraussetzungen zur Teilnahme am Straßenverkehr, die Ausbildung und die Fortbildung von Personen zur Herstellung und zum Erhalt der Voraussetzungen nach Buchstabe b und die sonstigen Maßnahmen, um die sichere Teilnahme von Personen am Straßenverkehr zu gewährleisten, insbesondere hinsichtlich Personen, die nur bedingt geeignet oder ungeeignet oder nicht befähigt zur Teilnahme am Straßenverkehr sind, die Prüfung und Beurteilung des Erfüllens der Voraussetzungen nach den Buchstaben b und c, Ausnahmen von einzelnen Anforderungen und Inhalten der Zulassung von Personen, insbesondere von der Fahrerlaubnispflicht und von einzelnen Erteilungsvoraussetzungen,
+1. die Zulassung von Personen zum Straßenverkehr, insbesondere über
+
+a) den Inhalt und die Gültigkeitsdauer von Fahrerlaubnissen, insbesondere unterschieden nach Fahrerlaubnisklassen, über die Probezeit sowie über Auflagen und Beschränkungen zu Fahrerlaubnissen,
+
+b) die erforderliche Befähigung und Eignung von Personen für ihre Teilnahme am Straßenverkehr, das Mindestalter und die sonstigen Anforderungen und Voraussetzungen zur Teilnahme am Straßenverkehr,
+
+c) die Ausbildung und die Fortbildung von Personen zur Herstellung und zum Erhalt der Voraussetzungen nach Buchstabe b und die sonstigen Maßnahmen, um die sichere Teilnahme von Personen am Straßenverkehr zu gewährleisten, insbesondere hinsichtlich Personen, die nur bedingt geeignet oder ungeeignet oder nicht befähigt zur Teilnahme am Straßenverkehr sind,
+
+d) die Prüfung und Beurteilung des Erfüllens der Voraussetzungen nach den Buchstaben b und c,
+
+e) Ausnahmen von einzelnen Anforderungen und Inhalten der Zulassung von Personen, insbesondere von der Fahrerlaubnispflicht und von einzelnen Erteilungsvoraussetzungen,
 
 2. das Verhalten im Verkehr, auch im ruhenden Verkehr,
 
-3. das Verhalten der Beteiligten nach einem Verkehrsunfall, das geboten ist, um a)den Verkehr zu sichern und Verletzten zu helfen,b)Feststellungen zu ermöglichen, die zur Geltendmachung oder Abwehr von zivilrechtlichen Schadensersatzansprüchen erforderlich sind, insbesondere Feststellungen zur Person der Beteiligten, zur Art ihrer Beteiligung, zum Unfallhergang und zum Versicherer der unfallbeteiligten Fahrzeuge, den Verkehr zu sichern und Verletzten zu helfen, Feststellungen zu ermöglichen, die zur Geltendmachung oder Abwehr von zivilrechtlichen Schadensersatzansprüchen erforderlich sind, insbesondere Feststellungen zur Person der Beteiligten, zur Art ihrer Beteiligung, zum Unfallhergang und zum Versicherer der unfallbeteiligten Fahrzeuge,
+3. das Verhalten der Beteiligten nach einem Verkehrsunfall, das geboten ist, um
 
-4. die Bezeichnung von im Fahreignungsregister zu speichernden Straftaten und Ordnungswidrigkeiten a)für die Maßnahmen nach den Regelungen der Fahrerlaubnis auf Probe nebst der Bewertung dieser Straftaten und Ordnungswidrigkeiten als schwerwiegend oder weniger schwerwiegend,b)für die Maßnahmen des Fahreignungsbewertungssystems, wobei aa)bei der Bezeichnung von Straftaten deren Bedeutung für die Sicherheit im Straßenverkehr zugrunde zu legen ist,bb)Ordnungswidrigkeiten mit Punkten bewertet werden und bei der Bezeichnung und Bewertung von Ordnungswidrigkeiten deren jeweilige Bedeutung für die Sicherheit des Straßenverkehrs und die Höhe des angedrohten Regelsatzes der Geldbuße oder eines Regelfahrverbotes zugrunde zu legen sind, für die Maßnahmen nach den Regelungen der Fahrerlaubnis auf Probe nebst der Bewertung dieser Straftaten und Ordnungswidrigkeiten als schwerwiegend oder weniger schwerwiegend, für die Maßnahmen des Fahreignungsbewertungssystems, wobei aa)bei der Bezeichnung von Straftaten deren Bedeutung für die Sicherheit im Straßenverkehr zugrunde zu legen ist,bb)Ordnungswidrigkeiten mit Punkten bewertet werden und bei der Bezeichnung und Bewertung von Ordnungswidrigkeiten deren jeweilige Bedeutung für die Sicherheit des Straßenverkehrs und die Höhe des angedrohten Regelsatzes der Geldbuße oder eines Regelfahrverbotes zugrunde zu legen sind, bei der Bezeichnung von Straftaten deren Bedeutung für die Sicherheit im Straßenverkehr zugrunde zu legen ist, Ordnungswidrigkeiten mit Punkten bewertet werden und bei der Bezeichnung und Bewertung von Ordnungswidrigkeiten deren jeweilige Bedeutung für die Sicherheit des Straßenverkehrs und die Höhe des angedrohten Regelsatzes der Geldbuße oder eines Regelfahrverbotes zugrunde zu legen sind,
+a) den Verkehr zu sichern und Verletzten zu helfen,
 
-5. die Anforderungen an a)Bau, Einrichtung, Ausrüstung, Beschaffenheit, Prüfung und Betrieb von Fahrzeugen,b)die in oder auf Fahrzeugen einzubauenden oder zu verwendenden Fahrzeugteile, insbesondere Anlagen, Bauteile, Instrumente, Geräte und sonstige Ausrüstungsgegenstände, einschließlich deren Prüfung, Bau, Einrichtung, Ausrüstung, Beschaffenheit, Prüfung und Betrieb von Fahrzeugen, die in oder auf Fahrzeugen einzubauenden oder zu verwendenden Fahrzeugteile, insbesondere Anlagen, Bauteile, Instrumente, Geräte und sonstige Ausrüstungsgegenstände, einschließlich deren Prüfung,
+b) Feststellungen zu ermöglichen, die zur Geltendmachung oder Abwehr von zivilrechtlichen Schadensersatzansprüchen erforderlich sind, insbesondere Feststellungen zur Person der Beteiligten, zur Art ihrer Beteiligung, zum Unfallhergang und zum Versicherer der unfallbeteiligten Fahrzeuge,
 
-6. die Zulassung von Fahrzeugen zum Straßenverkehr, insbesondere über a)die Voraussetzungen für die Zulassung, die Vorgaben für das Inbetriebsetzen zulassungspflichtiger und zulassungsfreier Fahrzeuge, die regelmäßige Untersuchung der Fahrzeuge sowie über die Verantwortung, die Pflichten und die Rechte der Halter,b)Ausnahmen von der Pflicht zur Zulassung sowie Ausnahmen von einzelnen Anforderungen nach Buchstabe a, die Voraussetzungen für die Zulassung, die Vorgaben für das Inbetriebsetzen zulassungspflichtiger und zulassungsfreier Fahrzeuge, die regelmäßige Untersuchung der Fahrzeuge sowie über die Verantwortung, die Pflichten und die Rechte der Halter, Ausnahmen von der Pflicht zur Zulassung sowie Ausnahmen von einzelnen Anforderungen nach Buchstabe a,
+4. die Bezeichnung von im Fahreignungsregister zu speichernden Straftaten und Ordnungswidrigkeiten
+
+a) für die Maßnahmen nach den Regelungen der Fahrerlaubnis auf Probe nebst der Bewertung dieser Straftaten und Ordnungswidrigkeiten als schwerwiegend oder weniger schwerwiegend,
+
+b) für die Maßnahmen des Fahreignungsbewertungssystems, wobei
+
+aa) bei der Bezeichnung von Straftaten deren Bedeutung für die Sicherheit im Straßenverkehr zugrunde zu legen ist,
+
+bb) Ordnungswidrigkeiten mit Punkten bewertet werden und bei der Bezeichnung und Bewertung von Ordnungswidrigkeiten deren jeweilige Bedeutung für die Sicherheit des Straßenverkehrs und die Höhe des angedrohten Regelsatzes der Geldbuße oder eines Regelfahrverbotes zugrunde zu legen sind,
+
+5. die Anforderungen an
+
+a) Bau, Einrichtung, Ausrüstung, Beschaffenheit, Prüfung und Betrieb von Fahrzeugen,
+
+b) die in oder auf Fahrzeugen einzubauenden oder zu verwendenden Fahrzeugteile, insbesondere Anlagen, Bauteile, Instrumente, Geräte und sonstige Ausrüstungsgegenstände, einschließlich deren Prüfung,
+
+6. die Zulassung von Fahrzeugen zum Straßenverkehr, insbesondere über
+
+a) die Voraussetzungen für die Zulassung, die Vorgaben für das Inbetriebsetzen zulassungspflichtiger und zulassungsfreier Fahrzeuge, die regelmäßige Untersuchung der Fahrzeuge sowie über die Verantwortung, die Pflichten und die Rechte der Halter,
+
+b) Ausnahmen von der Pflicht zur Zulassung sowie Ausnahmen von einzelnen Anforderungen nach Buchstabe a,
 
 7. die Einrichtung einer zentralen Stelle zur Erarbeitung und Evaluierung von verbindlichen Prüfvorgaben bei regelmäßigen Fahrzeuguntersuchungen,
 
 8. die zur Verhütung von Belästigungen anderer, zur Verhütung von schädlichen Umwelteinwirkungen im Sinne des Bundes-Immissionsschutzgesetzes oder zur Unterstützung einer geordneten städtebaulichen Entwicklung erforderlichen Maßnahmen,
 
-9. die Maßnahmen a)über den Straßenverkehr, die zur Erhaltung der öffentlichen Sicherheit oder zu Verteidigungszwecken erforderlich sind,b)zur Durchführung von Großraum- und Schwertransporten,c)im Übrigen, die zur Erhaltung der Sicherheit und Ordnung auf öffentlichen Straßen oder zur Verhütung einer über das verkehrsübliche Maß hinausgehenden Abnutzung der Straßen erforderlich sind, insbesondere bei Großveranstaltungen, über den Straßenverkehr, die zur Erhaltung der öffentlichen Sicherheit oder zu Verteidigungszwecken erforderlich sind, zur Durchführung von Großraum- und Schwertransporten, im Übrigen, die zur Erhaltung der Sicherheit und Ordnung auf öffentlichen Straßen oder zur Verhütung einer über das verkehrsübliche Maß hinausgehenden Abnutzung der Straßen erforderlich sind, insbesondere bei Großveranstaltungen,
+9. die Maßnahmen
+
+a) über den Straßenverkehr, die zur Erhaltung der öffentlichen Sicherheit oder zu Verteidigungszwecken erforderlich sind,
+
+b) zur Durchführung von Großraum- und Schwertransporten,
+
+c) im Übrigen, die zur Erhaltung der Sicherheit und Ordnung auf öffentlichen Straßen oder zur Verhütung einer über das verkehrsübliche Maß hinausgehenden Abnutzung der Straßen erforderlich sind, insbesondere bei Großveranstaltungen,
 
 10. das Anbieten zum Verkauf, das Veräußern, das Verwenden, das Erwerben oder das sonstige Inverkehrbringen von Fahrzeugen und Fahrzeugteilen,
 
@@ -586,7 +785,13 @@ f) die Träger der Straßenbaulast der Straßen, von denen der Verkehr umgeleite
 
 14. die Überwachung der gewerbsmäßigen Vermietung von Kraftfahrzeugen und Anhängern an Selbstfahrer,
 
-15. die Beschränkung des Straßenverkehrs einschließlich des ruhenden Verkehrs a)zugunsten schwerbehinderter Menschen mit außergewöhnlicher Gehbehinderung, mit beidseitiger Amelie oder Phokomelie oder vergleichbaren Funktionseinschränkungen sowie zugunsten blinder Menschen,b)zugunsten der Bewohner städtischer Quartiere mit erheblichem Parkraummangel, der nachweislich besteht oder auf Grund konkretisierter städtebaulich-verkehrsplanerischer Erwägungen zu erwarten ist,c)zur Erforschung des Unfallgeschehens, des Verkehrsverhaltens, der Verkehrsabläufe oder zur Erprobung geplanter verkehrssichernder oder verkehrsregelnder Maßnahmen, zugunsten schwerbehinderter Menschen mit außergewöhnlicher Gehbehinderung, mit beidseitiger Amelie oder Phokomelie oder vergleichbaren Funktionseinschränkungen sowie zugunsten blinder Menschen, zugunsten der Bewohner städtischer Quartiere mit erheblichem Parkraummangel, der nachweislich besteht oder auf Grund konkretisierter städtebaulich-verkehrsplanerischer Erwägungen zu erwarten ist, zur Erforschung des Unfallgeschehens, des Verkehrsverhaltens, der Verkehrsabläufe oder zur Erprobung geplanter verkehrssichernder oder verkehrsregelnder Maßnahmen,
+15. die Beschränkung des Straßenverkehrs einschließlich des ruhenden Verkehrs
+
+a) zugunsten schwerbehinderter Menschen mit mobilitätsbezogenen Beeinträchtigungen,
+
+b) zugunsten der Bewohner und bestimmter Personengruppen mit besonderem Gebietsbezug oder mit besonderem gebietsübergreifenden Parkraumbedarf in Gebieten mit erheblichem Parkraummangel, der nachweislich besteht oder auf Grund konkretisierter städtebaulich-verkehrsplanerischer Erwägungen zu erwarten ist,
+
+c) zur Erforschung des Unfallgeschehens, des Verkehrsverhaltens, der Verkehrsabläufe oder zur Erprobung geplanter verkehrssichernder oder verkehrsregelnder Maßnahmen,
 
 16. die Einrichtung von Sonderfahrspuren für Linienomnibusse und Taxen sowie zur Erprobung neuer Mobilitätsformen oder der Verringerung der Anzahl von Fahrten,
 
@@ -596,29 +801,69 @@ f) die Träger der Straßenbaulast der Straßen, von denen der Verkehr umgeleite
 
 19. die Befugnis von Personal der Bundeswehr zur dringend gebotenen Verkehrsregelung bei Durchführung von militärisch notwendigen Verkehrsbewegungen zur Erfüllung von Aufgaben der Landes- und Bündnisverteidigung.
 
-(2) Das Bundesministerium für Digitales und Verkehr wird ermächtigt, soweit es zur Abwehr von Gefahren für die Sicherheit oder Leichtigkeit des Verkehrs auf öffentlichen Straßen erforderlich ist, Rechtsverordnungen ohne Zustimmung des Bundesrates über Folgendes zu erlassen:
+Rechtsverordnungen nach Satz 1 Nummer 18 über allgemeine Ausnahmen von Verkehrsvorschriften nach diesem Gesetz sind für die Dauer von längstens fünf Jahren zu befristen; eine einmalige Verlängerung der Geltungsdauer um längstens fünf Jahre ist zulässig. Rechtsverordnungen können nicht nach Satz 1 erlassen werden über solche Regelungsgegenstände, über die Rechtsverordnungen nach Absatz 2 erlassen werden dürfen. Die Abwehr von Gefahren für die Sicherheit oder Leichtigkeit des Verkehrs auf öffentlichen Straßen nach Satz 1 umfasst auch den straßenverkehrsrechtlichen Schutz von Maßnahmen zur Rettung aus Gefahren für Leib und Leben von Menschen oder den Schutz zivilrechtlicher Schadensersatzansprüche Unfallbeteiligter.
 
-1. die Typgenehmigung von Fahrzeugen, Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge, sofern sie unionsrechtlichen Vorgaben unterliegt, über die Fahrzeugeinzelgenehmigung, sofern ihr nach Unionrecht eine Geltung in allen Mitgliedstaaten der Europäischen Union zukommt, sowie über das Anbieten zum Verkauf, das Inverkehrbringen, die Inbetriebnahme, das Veräußern oder die Einfuhr von derart genehmigten oder genehmigungspflichtigen Fahrzeugen, Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge, insbesondere über a)die Systematisierung von Fahrzeugen,b)die technischen und baulichen Anforderungen an Fahrzeuge, Systeme, Bauteile und selbstständige technische Einheiten, einschließlich der durchzuführenden Prüfverfahren zur Feststellung der Konformität,c)die Sicherstellung der Übereinstimmung von Fahrzeugen, Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge mit einem genehmigten Typ bei ihrer Herstellung,d)den Zugang zu technischen Informationen sowie zu Reparatur- und Wartungsinformationen,e)die Bewertung, Benennung und Überwachung von technischen Diensten,f)die Kennzeichnung und Verpackung von Systemen, Bauteilen und selbstständigen technischen Einheiten für Fahrzeuge oderg)die Zulassung von Teilen und Ausrüstungen, von denen eine ernste Gefahr für das einwandfreie Funktionieren wesentlicher Systeme von Fahrzeugen ausgehen kann, die Systematisierung von Fahrzeugen, die technischen und baulichen Anforderungen an Fahrzeuge, Systeme, Bauteile und selbstständige technische Einheiten, einschließlich der durchzuführenden Prüfverfahren zur Feststellung der Konformität, die Sicherstellung der Übereinstimmung von Fahrzeugen, Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge mit einem genehmigten Typ bei ihrer Herstellung, den Zugang zu technischen Informationen sowie zu Reparatur- und Wartungsinformationen, die Bewertung, Benennung und Überwachung von technischen Diensten, die Kennzeichnung und Verpackung von Systemen, Bauteilen und selbstständigen technischen Einheiten für Fahrzeuge oder die Zulassung von Teilen und Ausrüstungen, von denen eine ernste Gefahr für das einwandfreie Funktionieren wesentlicher Systeme von Fahrzeugen ausgehen kann,
+(2) Das Bundesministerium für Verkehr wird ermächtigt, soweit es zur Abwehr von Gefahren für die Sicherheit oder Leichtigkeit des Verkehrs auf öffentlichen Straßen erforderlich ist, Rechtsverordnungen ohne Zustimmung des Bundesrates über Folgendes zu erlassen:
+
+1. die Typgenehmigung von Fahrzeugen, Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge, sofern sie unionsrechtlichen Vorgaben unterliegt, über die Fahrzeugeinzelgenehmigung, sofern ihr nach Unionrecht eine Geltung in allen Mitgliedstaaten der Europäischen Union zukommt, sowie über das Anbieten zum Verkauf, das Inverkehrbringen, die Inbetriebnahme, das Veräußern oder die Einfuhr von derart genehmigten oder genehmigungspflichtigen Fahrzeugen, Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge, insbesondere über
+
+a) die Systematisierung von Fahrzeugen,
+
+b) die technischen und baulichen Anforderungen an Fahrzeuge, Systeme, Bauteile und selbstständige technische Einheiten, einschließlich der durchzuführenden Prüfverfahren zur Feststellung der Konformität,
+
+c) die Sicherstellung der Übereinstimmung von Fahrzeugen, Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge mit einem genehmigten Typ bei ihrer Herstellung,
+
+d) den Zugang zu technischen Informationen sowie zu Reparatur- und Wartungsinformationen,
+
+e) die Bewertung, Benennung und Überwachung von technischen Diensten,
+
+f) die Kennzeichnung und Verpackung von Systemen, Bauteilen und selbstständigen technischen Einheiten für Fahrzeuge oder
+
+g) die Zulassung von Teilen und Ausrüstungen, von denen eine ernste Gefahr für das einwandfreie Funktionieren wesentlicher Systeme von Fahrzeugen ausgehen kann,
 
 2. die Marktüberwachung von Fahrzeugen, Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge,
 
-3. die Pflichten der Hersteller und ihrer Bevollmächtigten, der Einführer sowie der Händler im Rahmen a)des Typgenehmigungsverfahrens im Sinne der Nummer 1,b)des Fahrzeugeinzelgenehmigungsverfahrens im Sinne der Nummer 1 oderc)des Anbietens zum Verkauf, des Inverkehrbringens, der Inbetriebnahme, des Veräußerns, der Einfuhr sowie der Marktüberwachung von Fahrzeugen, Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge oder des Typgenehmigungsverfahrens im Sinne der Nummer 1, des Fahrzeugeinzelgenehmigungsverfahrens im Sinne der Nummer 1 oder des Anbietens zum Verkauf, des Inverkehrbringens, der Inbetriebnahme, des Veräußerns, der Einfuhr sowie der Marktüberwachung von Fahrzeugen, Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge oder
+3. die Pflichten der Hersteller und ihrer Bevollmächtigten, der Einführer sowie der Händler im Rahmen
 
-4. die Technologien, Strategien und andere Mittel, für die festgestellt ist, dass a)sie die Leistungen der Fahrzeuge, Systeme, Bauteile oder selbstständigen technischen Einheiten für Fahrzeuge bei Prüfverfahren unter ordnungsgemäßen Betriebsbedingungen verfälschen oderb)ihre Verwendung im Rahmen des Typgenehmigungsverfahrens oder des Fahrzeugeinzelgenehmigungsverfahrens im Sinne der Nummer 1 aus anderen Gründen nicht zulässig ist. sie die Leistungen der Fahrzeuge, Systeme, Bauteile oder selbstständigen technischen Einheiten für Fahrzeuge bei Prüfverfahren unter ordnungsgemäßen Betriebsbedingungen verfälschen oder ihre Verwendung im Rahmen des Typgenehmigungsverfahrens oder des Fahrzeugeinzelgenehmigungsverfahrens im Sinne der Nummer 1 aus anderen Gründen nicht zulässig ist.
+a) des Typgenehmigungsverfahrens im Sinne der Nummer 1,
+
+b) des Fahrzeugeinzelgenehmigungsverfahrens im Sinne der Nummer 1 oder
+
+c) des Anbietens zum Verkauf, des Inverkehrbringens, der Inbetriebnahme, des Veräußerns, der Einfuhr sowie der Marktüberwachung von Fahrzeugen, Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge oder
+
+4. die Technologien, Strategien und andere Mittel, für die festgestellt ist, dass
+
+a) sie die Leistungen der Fahrzeuge, Systeme, Bauteile oder selbstständigen technischen Einheiten für Fahrzeuge bei Prüfverfahren unter ordnungsgemäßen Betriebsbedingungen verfälschen oder
+
+b) ihre Verwendung im Rahmen des Typgenehmigungsverfahrens oder des Fahrzeugeinzelgenehmigungsverfahrens im Sinne der Nummer 1 aus anderen Gründen nicht zulässig ist.
 
 (3) In Rechtsverordnungen nach Absatz 1 oder Absatz 2 können hinsichtlich der dort genannten Gegenstände jeweils auch geregelt werden:
 
 1. die Erteilung, Beschränkung oder Entziehung von Rechten, die sonstigen Maßnahmen zur Anordnung oder Umsetzung, die Anerkennung ausländischer Berechtigungen oder Maßnahmen, die Verwaltungsverfahren einschließlich der erforderlichen Nachweise sowie die Zuständigkeiten und die Ausnahmebefugnisse der vollziehenden Behörden im Einzelfall,
 
-2. Art, Inhalt, Herstellung, Gestaltung, Lieferung, Ausfertigung, Beschaffenheit und Gültigkeit von Kennzeichen, Plaketten, Urkunden, insbesondere von Führerscheinen, und sonstigen Bescheinigungen,
+2. Art, Form, Beschaffenheit, Inhalt, Gestaltung, Gültigkeit, Herstellung, Erstellung, Lieferung, Ausfertigung, Verwendung und Überprüfung von Kennzeichen, Plaketten, Urkunden, insbesondere von Führerscheinen und Berichten, und von sonstigen Bescheinigungen, einschließlich der Verarbeitung personenbezogener Daten, soweit erforderlich, und der Beteiligung Dritter an den genannten Prozessen,
 
-3. die Anerkennung, Zulassung, Registrierung, Akkreditierung, Begutachtung, Beaufsichtigung oder Überwachung von natürlichen oder juristischen Personen des Privatrechts oder von sonstigen Einrichtungen im Hinblick auf ihre Tätigkeiten a)der Prüfung, Untersuchung, Beurteilung und Begutachtung von Personen, Fahrzeugen oder Fahrzeugteilen sowie der Herstellung und Lieferung nach Nummer 2,b)des Anbietens von Maßnahmen zur Herstellung oder zum Erhalt der Voraussetzungen nach Absatz 1 Satz 1 Nummer 1 Buchstabe b oderc)der Prüfung und Zertifizierung von Qualitätssicherungssystemen,einschließlich der jeweiligen Voraussetzungen, insbesondere der Anforderungen an die natürlichen oder juristischen Personen des Privatrechts oder an die Einrichtungen, an ihre Träger und an ihre verantwortlichen oder ausführenden Personen, einschließlich der Vorgabe eines Erfahrungsaustausches sowie einschließlich der Verarbeitung von personenbezogenen Daten über die die Tätigkeiten ausführenden oder hieran teilnehmenden Personen durch die zuständigen Behörden, durch die natürlichen oder juristischen Personen des Privatrechts oder durch die Einrichtungen in dem Umfang, der für ihre jeweilige Tätigkeit und deren Qualitätssicherung erforderlich ist, der Prüfung, Untersuchung, Beurteilung und Begutachtung von Personen, Fahrzeugen oder Fahrzeugteilen sowie der Herstellung und Lieferung nach Nummer 2, des Anbietens von Maßnahmen zur Herstellung oder zum Erhalt der Voraussetzungen nach Absatz 1 Satz 1 Nummer 1 Buchstabe b oder der Prüfung und Zertifizierung von Qualitätssicherungssystemen,
+3. die Anerkennung, Zulassung, Registrierung, Akkreditierung, Begutachtung, Beaufsichtigung oder Überwachung von natürlichen oder juristischen Personen des Privatrechts oder von sonstigen Einrichtungen im Hinblick auf ihre Tätigkeiten
+
+a) der Prüfung, Untersuchung, Beurteilung und Begutachtung von Personen, Fahrzeugen oder Fahrzeugteilen sowie der Herstellung und Lieferung nach Nummer 2,
+
+b) des Anbietens von Maßnahmen zur Herstellung oder zum Erhalt der Voraussetzungen nach Absatz 1 Satz 1 Nummer 1 Buchstabe b oder
+
+c) der Prüfung und Zertifizierung von Qualitätssicherungssystemen,
+
+einschließlich der jeweiligen Voraussetzungen, insbesondere der Anforderungen an die natürlichen oder juristischen Personen des Privatrechts oder an die Einrichtungen, an ihre Träger und an ihre verantwortlichen oder ausführenden Personen, einschließlich der Vorgabe eines Erfahrungsaustausches sowie einschließlich der Verarbeitung von personenbezogenen Daten über die die Tätigkeiten ausführenden oder hieran teilnehmenden Personen durch die zuständigen Behörden, durch die natürlichen oder juristischen Personen des Privatrechts oder durch die Einrichtungen in dem Umfang, der für ihre jeweilige Tätigkeit und deren Qualitätssicherung erforderlich ist,
 
 4. Emissionsgrenzwerte unter Berücksichtigung der technischen Entwicklung zum Zeitpunkt des Erlasses der jeweiligen Rechtsverordnung,
 
-5. die Mitwirkung natürlicher oder juristischer Personen des Privatrechts bei der Aufgabenwahrnehmung in Form ihrer Beauftragung, bei der Durchführung von bestimmten Aufgaben zu helfen (Verwaltungshilfe), oder in Form der Übertragung bestimmter Aufgaben nach Absatz 1 Satz 1 Nummer 1, 5, 6, 7 oder 9 Buchstabe b oder Absatz 2 auf diese Personen (Beleihung), insbesondere a)die Bestimmung der Aufgaben und die Art und Weise der Aufgabenerledigung,b)die Anforderungen an diese Personen und ihre Überwachung einschließlich des Verfahrens und des Zusammenwirkens der zuständigen Behörden bei der Überwachung oderc)die Verarbeitung von personenbezogenen Daten durch diese Personen, insbesondere die Übermittlung solcher Daten an die zuständige Behörde, die Bestimmung der Aufgaben und die Art und Weise der Aufgabenerledigung, die Anforderungen an diese Personen und ihre Überwachung einschließlich des Verfahrens und des Zusammenwirkens der zuständigen Behörden bei der Überwachung oder die Verarbeitung von personenbezogenen Daten durch diese Personen, insbesondere die Übermittlung solcher Daten an die zuständige Behörde,
+5. die Mitwirkung natürlicher oder juristischer Personen des Privatrechts bei der Aufgabenwahrnehmung in Form ihrer Beauftragung, bei der Durchführung von bestimmten Aufgaben zu helfen (Verwaltungshilfe), oder in Form der Übertragung bestimmter Aufgaben nach Absatz 1 Satz 1 Nummer 1, 5, 6, 7 oder 9 Buchstabe b oder Absatz 2 auf diese Personen (Beleihung), insbesondere
 
-6. die Übertragung der Wahrnehmung von einzelnen Aufgaben auf die Bundesanstalt für Straßenwesen oder das Kraftfahrt-Bundesamt oder
+a) die Bestimmung der Aufgaben und die Art und Weise der Aufgabenerledigung,
+
+b) die Anforderungen an diese Personen und ihre Überwachung einschließlich des Verfahrens und des Zusammenwirkens der zuständigen Behörden bei der Überwachung oder
+
+c) die Verarbeitung von personenbezogenen Daten durch diese Personen, insbesondere die Übermittlung solcher Daten an die zuständige Behörde,
+
+6. die Übertragung der Wahrnehmung von einzelnen Aufgaben auf die Bundesanstalt für Straßen- und Verkehrswesen oder das Kraftfahrt-Bundesamt oder
 
 7. die notwendige Versicherung der natürlichen oder juristischen Personen des Privatrechts oder der sonstigen Einrichtungen in den Fällen der Nummer 3 oder Nummer 5 zur Deckung aller im Zusammenhang mit den dort genannten Tätigkeiten entstehenden Ansprüche sowie die Freistellung der für die Anerkennung, Zulassung, Registrierung, Akkreditierung, Begutachtung, Beaufsichtigung, Überwachung, Beauftragung oder Aufgabenübertragung zuständigen Bundes- oder Landesbehörde von Ansprüchen Dritter wegen Schäden, die diese Personen oder Einrichtungen verursachen.
 
@@ -630,19 +875,31 @@ f) die Träger der Straßenbaulast der Straßen, von denen der Verkehr umgeleite
 
 3. zum Schutz der Verbraucher.
 
+Rechtsverordnungen nach Absatz 1 Satz 1 Nummer 1, 2, 5 und 8, auch in Verbindung mit Absatz 3, können auch erlassen werden
+
+1. zum Schutz der Bevölkerung in Fußgängerbereichen oder verkehrsberuhigten Bereichen, der Wohnbevölkerung oder der Erholungssuchenden vor Emissionen, die vom Verkehr auf öffentlichen Straßen ausgehen, insbesondere zum Schutz vor Lärm oder vor Abgasen,
+
+2. für Sonderregelungen an Sonn- und Feiertagen oder
+
+3. für Sonderregelungen über das Parken in der Zeit von 22 Uhr bis 6 Uhr.
+
 (4a) Rechtsverordnungen nach Absatz 1 Satz 1 Nummer 2, 8, 15 Buchstabe b oder c, Nummer 16 oder 18 können auch erlassen werden zur Verbesserung des Schutzes der Umwelt, darunter des Klimaschutzes, zum Schutz der Gesundheit oder zur Unterstützung der städtebaulichen Entwicklung, soweit sie nicht bereits nach Absatz 4 erlassen werden können. Diese Rechtsverordnungen sollen insbesondere vorsehen, dass Gemeinden bei den nach Landesrecht für die Ausführung der Rechtsverordnungen bestimmten Behörden den Erlass von Anordnungen zur Gewährleistung der Sicherheit und Leichtigkeit des Verkehrs, zur Verbesserung des Schutzes der Umwelt, zum Schutz der Gesundheit oder zur Unterstützung der städtebaulichen Entwicklung beantragen können. Die nach Satz 1 erlassenen Rechtsverordnungen und auf ihnen beruhenden Anordnungen müssen neben der Verbesserung des Schutzes der Umwelt, des Schutzes der Gesundheit oder der Unterstützung der städtebaulichen Entwicklung die Leichtigkeit des Verkehrs berücksichtigen und dürfen die Sicherheit des Verkehrs nicht beeinträchtigen.
 
 (5) Rechtsverordnungen nach Absatz 1 oder 2 können auch zur Durchführung von Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union und zur Durchführung von zwischenstaatlichen Vereinbarungen im Anwendungsbereich dieses Gesetzes erlassen werden.
 
-(6) Rechtsverordnungen nach Absatz 1 Satz 1 Nummer 1, 5 oder 8 oder nach Absatz 2, sofern sie jeweils in Verbindung mit Absatz 4 Satz 1 Nummer 2 oder Satz 2 Nummer 1 erlassen werden, oder Rechtsverordnungen nach Absatz 1 Satz 1 Nummer 12 werden vom Bundesministerium für Digitales und Verkehr und vom Bundesministerium für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz gemeinsam erlassen. Rechtsverordnungen nach Absatz 1 Satz 1 Nummer 11, 13 oder 14 oder nach Absatz 3 Nummer 2 in Verbindung mit Absatz 1 Nummer 1 oder 6 können auch zum Zweck der Bekämpfung von Straftaten erlassen werden. Im Fall des Satzes 2 werden diese Rechtsverordnungen vom Bundesministerium für Digitales und Verkehr und vom Bundesministerium des Innern und für Heimat gemeinsam erlassen. Rechtsverordnungen nach Absatz 1 Satz 1 Nummer 1, 2, 5 oder 8 oder nach Absatz 2, sofern sie jeweils in Verbindung mit Absatz 4 Satz 1 Nummer 3 erlassen werden, werden vom Bundesministerium für Digitales und Verkehr und vom Bundesministerium für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz gemeinsam erlassen. Rechtsverordnungen nach Absatz 1 Satz 1 Nummer 2, 8, 15 Buchstabe b oder c, Nummer 16 oder 18, sofern sie jeweils in Verbindung mit Absatz 4a erlassen werden, werden vom Bundesministerium für Digitales und Verkehr, vom Bundesministerium für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz und vom Bundesministerium für Wirtschaft und Klimaschutz gemeinsam erlassen.
+(6) Rechtsverordnungen nach Absatz 1 Satz 1 Nummer 1, 5 oder 8 oder nach Absatz 2, sofern sie jeweils in Verbindung mit Absatz 4 Satz 1 Nummer 2 oder Satz 2 Nummer 1 erlassen werden, oder Rechtsverordnungen nach Absatz 1 Satz 1 Nummer 12 werden vom Bundesministerium für Verkehr und vom Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit gemeinsam erlassen. Rechtsverordnungen nach Absatz 1 Satz 1 Nummer 11, 13 oder 14 oder nach Absatz 3 Nummer 2 in Verbindung mit Absatz 1 Nummer 1 oder 6 können auch zum Zweck der Bekämpfung von Straftaten erlassen werden. Im Fall des Satzes 2 werden diese Rechtsverordnungen vom Bundesministerium für Verkehr und vom Bundesministerium des Innern gemeinsam erlassen. Rechtsverordnungen nach Absatz 1 Satz 1 Nummer 1, 2, 5 oder 8 oder nach Absatz 2, sofern sie jeweils in Verbindung mit Absatz 4 Satz 1 Nummer 3 erlassen werden, oder Rechtsverordnungen nach Absatz 1 Satz 1 Nummer 2, 8, 15 Buchstabe b oder c, Nummer 16 oder 18, sofern sie jeweils in Verbindung mit Absatz 4a erlassen werden, werden vom Bundesministerium für Verkehr und vom Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit gemeinsam erlassen.
 
 (7) Keiner Zustimmung des Bundesrates bedürfen Rechtsverordnungen
 
-1. zur Durchführung der Vorschriften nach Absatz 1 Satz 1 Nummer 5 in Verbindung mit Absatz 3 oder
+1. zur Durchführung der Vorschriften nach Absatz 1 Satz 1 Nummer 5 in Verbindung mit Absatz 3,
 
-2. über allgemeine Ausnahmen nach Absatz 1 Satz 1 Nummer 18, auch in Verbindung mit den Absätzen 3 bis 6.
+2. nach Absatz 1 zur Anpassung von Verweisungen auf amtliche Bekanntmachungen im Verkehrsblatt, wenn diese Bekanntmachungen auf Grund technischer Entwicklungen zu ändern, zu ergänzen oder aufzuheben waren, oder
 
-(8) Das Bundesministerium für Digitales und Verkehr wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates, jedoch unbeschadet des Absatzes 6,
+3. über allgemeine Ausnahmen nach Absatz 1 Satz 1 Nummer 18, auch in Verbindung mit den Absätzen 3 bis 6.
+
+Vor ihrem Erlass sind die zuständigen obersten Landesbehörden zu hören.
+
+(8) Das Bundesministerium für Verkehr wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates, jedoch unbeschadet des Absatzes 6,
 
 1. sofern Verordnungen nach diesem Gesetz geändert oder abgelöst werden, Verweisungen in Gesetzen und Rechtsverordnungen auf diese geänderten oder abgelösten Vorschriften durch Verweisungen auf die jeweils inhaltsgleichen neuen Vorschriften zu ersetzen,
 
@@ -656,13 +913,23 @@ f) die Träger der Straßenbaulast der Straßen, von denen der Verkehr umgeleite
 
 (1) Kosten (Gebühren und Auslagen) werden erhoben
 
-1. für Amtshandlungen, einschließlich Prüfungen und Überprüfungen im Rahmen der Qualitätssicherung, Abnahmen, Begutachtungen, Untersuchungen, Verwarnungen - ausgenommen Verwarnungen im Sinne des Gesetzes über Ordnungswidrigkeiten -, Informationserteilungen und Registerauskünftena)nach diesem Gesetz und nach den auf diesem Gesetz beruhenden Rechtsvorschriften,b)nach dem Gesetz zu dem Übereinkommen vom 20. März 1958 über die Annahme einheitlicher Bedingungen für die Genehmigung der Ausrüstungsgegenstände und Teile von Kraftfahrzeugen und über die gegenseitige Anerkennung der Genehmigung vom 12. Juni 1965 (BGBl. 1965 II S. 857) in der Fassung des Gesetzes vom 20. Dezember 1968 (BGBl. 1968 II S. 1224) und nach den auf diesem Gesetz beruhenden Rechtsvorschriften,c)nach dem Gesetz zu dem Europäischen Übereinkommen vom 30. September 1957 über die internationale Beförderung gefährlicher Güter auf der Straße (ADR) vom 18. August 1969 (BGBl. 1969 II S. 1489) und nach den auf diesem Gesetz beruhenden Rechtsvorschriften,d)nach dem Fahrpersonalgesetz und den darauf beruhenden Rechtsverordnungen, soweit die Amtshandlungen vom Kraftfahrt-Bundesamt vorgenommen werden,e)nach dem Berufskraftfahrerqualifikationsgesetz und den darauf beruhenden Rechtsverordnungen, nach diesem Gesetz und nach den auf diesem Gesetz beruhenden Rechtsvorschriften, nach dem Gesetz zu dem Übereinkommen vom 20. März 1958 über die Annahme einheitlicher Bedingungen für die Genehmigung der Ausrüstungsgegenstände und Teile von Kraftfahrzeugen und über die gegenseitige Anerkennung der Genehmigung vom 12. Juni 1965 (BGBl. 1965 II S. 857) in der Fassung des Gesetzes vom 20. Dezember 1968 (BGBl. 1968 II S. 1224) und nach den auf diesem Gesetz beruhenden Rechtsvorschriften, nach dem Gesetz zu dem Europäischen Übereinkommen vom 30. September 1957 über die internationale Beförderung gefährlicher Güter auf der Straße (ADR) vom 18. August 1969 (BGBl. 1969 II S. 1489) und nach den auf diesem Gesetz beruhenden Rechtsvorschriften, nach dem Fahrpersonalgesetz und den darauf beruhenden Rechtsverordnungen, soweit die Amtshandlungen vom Kraftfahrt-Bundesamt vorgenommen werden, nach dem Berufskraftfahrerqualifikationsgesetz und den darauf beruhenden Rechtsverordnungen,
+1. für Amtshandlungen, einschließlich Prüfungen und Überprüfungen im Rahmen der Qualitätssicherung, Abnahmen, Begutachtungen, Untersuchungen, Verwarnungen - ausgenommen Verwarnungen im Sinne des Gesetzes über Ordnungswidrigkeiten -, Informationserteilungen und Registerauskünften
+
+a) nach diesem Gesetz und nach den auf diesem Gesetz beruhenden Rechtsvorschriften,
+
+b) nach dem Gesetz zu dem Übereinkommen vom 20. März 1958 über die Annahme einheitlicher Bedingungen für die Genehmigung der Ausrüstungsgegenstände und Teile von Kraftfahrzeugen und über die gegenseitige Anerkennung der Genehmigung vom 12. Juni 1965 (BGBl. 1965 II S. 857) in der Fassung des Gesetzes vom 20. Dezember 1968 (BGBl. 1968 II S. 1224) und nach den auf diesem Gesetz beruhenden Rechtsvorschriften,
+
+c) nach dem Gesetz zu dem Europäischen Übereinkommen vom 30. September 1957 über die internationale Beförderung gefährlicher Güter auf der Straße (ADR) vom 18. August 1969 (BGBl. 1969 II S. 1489) und nach den auf diesem Gesetz beruhenden Rechtsvorschriften,
+
+d) nach dem Fahrpersonalgesetz und den darauf beruhenden Rechtsverordnungen, soweit die Amtshandlungen vom Kraftfahrt-Bundesamt vorgenommen werden,
+
+e) nach dem Berufskraftfahrerqualifikationsgesetz und den darauf beruhenden Rechtsverordnungen,
 
 2. für Untersuchungen von Fahrzeugen nach dem Personenbeförderungsgesetz in der im Bundesgesetzblatt Teil III, Gliederungsnummer 9240-1, veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 7 des Gesetzes über die unentgeltliche Beförderung Schwerbehinderter im öffentlichen Personenverkehr vom 9. Juli 1979 (BGBl. I S. 989), und nach den auf diesem Gesetz beruhenden Rechtsvorschriften,
 
 3. für Maßnahmen im Zusammenhang mit der Außerbetriebsetzung von Kraftfahrzeugen und Kraftfahrzeuganhängern.
 
-(2) Das Bundesministerium für Digitales und Verkehr wird ermächtigt, die gebührenpflichtigen Amtshandlungen sowie die Gebührensätze für die einzelnen Amtshandlungen, einschließlich Prüfungen und Überprüfungen im Rahmen der Qualitätssicherung, Abnahmen, Begutachtungen, Untersuchungen, Verwarnungen - ausgenommen Verwarnungen im Sinne des Gesetzes über Ordnungswidrigkeiten -, Informationserteilungen und Registerauskünften im Sinne des Absatzes 1 durch Rechtsverordnung zu bestimmen und dabei feste Sätze, auch in Form von Zeitgebühren, oder Rahmensätze vorzusehen. Die Gebührensätze sind so zu bemessen, dass der mit den Amtshandlungen, einschließlich Prüfungen, Abnahmen, Begutachtungen, Untersuchungen, Verwarnungen - ausgenommen Verwarnungen im Sinne des Gesetzes über Ordnungswidrigkeiten -, Informationserteilungen und Registerauskünften verbundene Personal- und Sachaufwand gedeckt wird; der Sachaufwand kann den Aufwand für eine externe Begutachtung umfassen; bei begünstigenden Amtshandlungen kann daneben die Bedeutung, der wirtschaftliche Wert oder der sonstige Nutzen für den Gebührenschuldner angemessen berücksichtigt werden. Im Bereich der Gebühren der Landesbehörden übt das Bundesministerium für Digitales und Verkehr die Ermächtigung auf der Grundlage eines Antrags oder einer Stellungnahme von mindestens fünf Ländern beim Bundesministerium für Digitales und Verkehr aus. Der Antrag oder die Stellungnahme sind mit einer Schätzung des Personal- und Sachaufwands zu begründen. Das Bundesministerium für Digitales und Verkehr kann die übrigen Länder ebenfalls zur Beibringung einer Schätzung des Personal- und Sachaufwands auffordern.
+(2) Das Bundesministerium für Verkehr wird ermächtigt, die gebührenpflichtigen Amtshandlungen sowie die Gebührensätze für die einzelnen Amtshandlungen, einschließlich Prüfungen und Überprüfungen im Rahmen der Qualitätssicherung, Abnahmen, Begutachtungen, Untersuchungen, Verwarnungen - ausgenommen Verwarnungen im Sinne des Gesetzes über Ordnungswidrigkeiten -, Informationserteilungen und Registerauskünften im Sinne des Absatzes 1 durch Rechtsverordnung zu bestimmen und dabei feste Sätze, auch in Form von Zeitgebühren, oder Rahmensätze vorzusehen. Die Gebührensätze sind so zu bemessen, dass der mit den Amtshandlungen, einschließlich Prüfungen, Abnahmen, Begutachtungen, Untersuchungen, Verwarnungen - ausgenommen Verwarnungen im Sinne des Gesetzes über Ordnungswidrigkeiten -, Informationserteilungen und Registerauskünften verbundene Personal- und Sachaufwand gedeckt wird; der Sachaufwand kann den Aufwand für eine externe Begutachtung umfassen; bei begünstigenden Amtshandlungen kann daneben die Bedeutung, der wirtschaftliche Wert oder der sonstige Nutzen für den Gebührenschuldner angemessen berücksichtigt werden. Im Bereich der Gebühren der Landesbehörden übt das Bundesministerium für Verkehr die Ermächtigung auf der Grundlage eines Antrags oder einer Stellungnahme von mindestens fünf Ländern beim Bundesministerium für Verkehr aus. Der Antrag oder die Stellungnahme sind mit einer Schätzung des Personal- und Sachaufwands zu begründen. Das Bundesministerium für Verkehr kann die übrigen Länder ebenfalls zur Beibringung einer Schätzung des Personal- und Sachaufwands auffordern.
 
 (3) Im Übrigen findet das Verwaltungskostengesetz in der bis zum 14. August 2013 geltenden Fassung Anwendung. In den Rechtsverordnungen nach Absatz 2 können jedoch die Kostenbefreiung, die Kostengläubigerschaft, die Kostenschuldnerschaft, der Umfang der zu erstattenden Auslagen und die Kostenerhebung abweichend von den Vorschriften des Verwaltungskostengesetzes geregelt werden.
 
@@ -670,7 +937,7 @@ f) die Träger der Straßenbaulast der Straßen, von denen der Verkehr umgeleite
 
 (5) Rechtsverordnungen über Kosten, deren Gläubiger der Bund ist, bedürfen nicht der Zustimmung des Bundesrates.
 
-(5a) Für das Ausstellen von Parkausweisen für Bewohner städtischer Quartiere mit erheblichem Parkraummangel können die nach Landesrecht zuständigen Behörden Gebühren erheben. Für die Festsetzung der Gebühren werden die Landesregierungen ermächtigt, Gebührenordnungen zu erlassen. In den Gebührenordnungen können auch die Bedeutung der Parkmöglichkeiten, deren wirtschaftlicher Wert oder der sonstige Nutzen der Parkmöglichkeiten für die Bewohner angemessen berücksichtigt werden. In den Gebührenordnungen kann auch ein Höchstsatz festgelegt werden. Die Ermächtigung kann durch Rechtsverordnung weiter übertragen werden.
+(5a) Für die Erteilung von Parkberechtigungen in Gebieten nach § 6 Absatz 1 Satz 1 Nummer 15 Buchstabe b können die nach Landesrecht zuständigen Behörden Gebühren erheben. Für die Festsetzung der Gebühren werden die Landesregierungen ermächtigt, Gebührenordnungen zu erlassen. In den Gebührenordnungen können auch die Bedeutung der Parkmöglichkeiten, deren wirtschaftlicher Wert oder der sonstige Nutzen der Parkmöglichkeiten für die Inhaber der Parkberechtigung angemessen berücksichtigt werden. In den Gebührenordnungen kann auch ein Höchstsatz festgelegt werden. Die Ermächtigung kann durch Rechtsverordnung weiter übertragen werden.
 
 (6) Für das Parken auf öffentlichen Wegen und Plätzen können in Ortsdurchfahrten die Gemeinden, im Übrigen die Träger der Straßenbaulast, Gebühren erheben. Für die Festsetzung der Gebühren werden die Landesregierungen ermächtigt, Gebührenordnungen zu erlassen. In diesen kann auch ein Höchstsatz festgelegt werden. Die Ermächtigung kann durch Rechtsverordnung weiter übertragen werden.
 
@@ -678,9 +945,11 @@ f) die Träger der Straßenbaulast der Straßen, von denen der Verkehr umgeleite
 
 (8) Die Zulassung eines Fahrzeugs oder die Zuteilung eines Kennzeichens für ein zulassungsfreies Fahrzeug kann durch Rechtsvorschriften davon abhängig gemacht werden, dass die nach Absatz 1 in Verbindung mit einer Rechtsverordnung nach Absatz 2 für die Zulassung des Fahrzeugs oder Zuteilung des Kennzeichens vorgesehenen Gebühren und Auslagen, einschließlich rückständiger Gebühren und Auslagen aus vorausgegangenen Zulassungsvorgängen, entrichtet sind. Eine solche Regelung darf
 
-1. für den Fall eines in bundesrechtlichen Vorschriften geregelten internetbasierten Zulassungsverfahrens vom Bundesministerium für Digitales und Verkehr durch Rechtsverordnung mit Zustimmung des Bundesrates,
+1. für den Fall eines in bundesrechtlichen Vorschriften geregelten internetbasierten Zulassungsverfahrens vom Bundesministerium für Verkehr durch Rechtsverordnung mit Zustimmung des Bundesrates,
 
-2. von den Ländern in den übrigen Fällen sowie im Fall der Nummer 1, solange und soweit das Bundesministerium für Digitales und Verkehr von seiner Ermächtigung nach Nummer 1 nicht Gebrauch gemacht hat,
+2. von den Ländern in den übrigen Fällen sowie im Fall der Nummer 1, solange und soweit das Bundesministerium für Verkehr von seiner Ermächtigung nach Nummer 1 nicht Gebrauch gemacht hat,
+
+getroffen werden.
 
 ### § 6b — Herstellung, Vertrieb und Ausgabe von Kennzeichen
 
@@ -700,7 +969,7 @@ f) die Träger der Straßenbaulast der Straßen, von denen der Verkehr umgeleite
 
 ### § 6c — Herstellung, Vertrieb und Ausgabe von Kennzeichenvorprodukten
 
-§ 6b Abs. 1, 3, 4 Nr. 1 sowie Abs. 5 gilt entsprechend für die Herstellung, den Vertrieb oder die Ausgabe von bestimmten - nach näherer Bestimmung durch das Bundesministerium für Digitales und Verkehr festzulegenden (§ 6 Absatz 1 Satz 1 Nummer 6 in Verbindung mit Absatz 3 Nummer 2) - Kennzeichenvorprodukten, bei denen nur noch die Beschriftung fehlt.
+§ 6b Abs. 1, 3, 4 Nr. 1 sowie Abs. 5 gilt entsprechend für die Herstellung, den Vertrieb oder die Ausgabe von bestimmten - nach näherer Bestimmung durch das Bundesministerium für Verkehr festzulegenden (§ 6 Absatz 1 Satz 1 Nummer 6 in Verbindung mit Absatz 3 Nummer 2) - Kennzeichenvorprodukten, bei denen nur noch die Beschriftung fehlt.
 
 ### § 6d — Auskunft und Prüfung
 
@@ -712,7 +981,7 @@ f) die Träger der Straßenbaulast der Straßen, von denen der Verkehr umgeleite
 
 ### § 6e — Führen von Kraftfahrzeugen in Begleitung
 
-(1) Das Bundesministerium für Digitales und Verkehr wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates zur Senkung des Unfallrisikos junger Fahranfänger die erforderlichen Vorschriften zu erlassen, insbesondere über
+(1) Das Bundesministerium für Verkehr wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates zur Senkung des Unfallrisikos junger Fahranfänger die erforderlichen Vorschriften zu erlassen, insbesondere über
 
 1. das Herabsetzen des allgemein vorgeschriebenen Mindestalters zum Führen von Kraftfahrzeugen mit einer Fahrerlaubnis der Klassen B und BE,
 
@@ -720,7 +989,15 @@ f) die Träger der Straßenbaulast der Straßen, von denen der Verkehr umgeleite
 
 3. die Aufgaben und Befugnisse der begleitenden Person nach Nummer 2, insbesondere über die Möglichkeit, dem Fahrerlaubnisinhaber als Ansprechpartner beratend zur Verfügung zu stehen,
 
-4. die Anforderungen an die begleitende Person nach Nummer 2, insbesondere übera)das Lebensalter,b)den Besitz einer Fahrerlaubnis sowie über deren Mitführen und Aushändigung an zur Überwachung zuständige Personen,c)ihre Belastung mit Eintragungen im Fahreignungsregister sowied)über Beschränkungen oder das Verbot des Genusses alkoholischer Getränke und berauschender Mittel, das Lebensalter, den Besitz einer Fahrerlaubnis sowie über deren Mitführen und Aushändigung an zur Überwachung zuständige Personen, ihre Belastung mit Eintragungen im Fahreignungsregister sowie über Beschränkungen oder das Verbot des Genusses alkoholischer Getränke und berauschender Mittel,
+4. die Anforderungen an die begleitende Person nach Nummer 2, insbesondere über
+
+a) das Lebensalter,
+
+b) den Besitz einer Fahrerlaubnis sowie über deren Mitführen und Aushändigung an zur Überwachung zuständige Personen,
+
+c) ihre Belastung mit Eintragungen im Fahreignungsregister sowie
+
+d) über Beschränkungen oder das Verbot des Genusses alkoholischer Getränke und berauschender Mittel,
 
 5. die Ausstellung einer Prüfungsbescheinigung, die abweichend von § 2 Abs. 1 Satz 3 ausschließlich im Inland längstens bis drei Monate nach Erreichen des allgemein vorgeschriebenen Mindestalters zum Nachweis der Fahrberechtigung dient, sowie über deren Mitführen und Aushändigung an zur Überwachung des Straßenverkehrs berechtigte Personen,
 
@@ -734,11 +1011,13 @@ f) die Träger der Straßenbaulast der Straßen, von denen der Verkehr umgeleite
 
 ### § 6f — Entgelte für Begutachtungsstellen für Fahreignung
 
-Das Bundesministerium für Digitales und Verkehr kann durch Rechtsverordnung mit Zustimmung des Bundesrates die Entgelte der Begutachtungsstellen für Fahreignung festsetzen, soweit
+Das Bundesministerium für Verkehr kann durch Rechtsverordnung mit Zustimmung des Bundesrates die Entgelte der Begutachtungsstellen für Fahreignung festsetzen, soweit
 
 1. die Begutachtungsstellen aus Anlass von Verwaltungsverfahren nach straßenverkehrsrechtlichen Vorschriften medizinisch-psychologische Untersuchungen durchführen und
 
 2. die Festsetzung erforderlich ist, um die Qualität der Begutachtung zu fördern.
+
+Bei der Festsetzung der Entgelte ist den berechtigten Interessen der Leistungsbringer und der zur Zahlung der Entgelte Verpflichteten Rechnung zu tragen. Soweit der Leistungsumfang nicht einheitlich geregelt ist, sind dabei Mindest- und Höchstsätze festzusetzen.
 
 ### § 6g — Internetbasierte Zulassungsverfahren bei Kraftfahrzeugen
 
@@ -750,19 +1029,33 @@ Das Bundesministerium für Digitales und Verkehr kann durch Rechtsverordnung mit
 
 2. sichergestellt ist, dass das Ergebnis der Prüfung nur die antragsgemäße Bescheidung oder die Ablehnung des Antrages sein kann.
 
+Ein nach Satz 1 erlassener Verwaltungsakt steht einen Monat, beginnend mit dem Tag, an dem der Verwaltungsakt wirksam wird, unter dem Vorbehalt der Nachprüfung. Solange der Vorbehalt wirksam ist, kann der Verwaltungsakt jederzeit aufgehoben oder geändert werden.
+
 (3) Nach näherer Bestimmung einer Rechtsverordnung nach Absatz 4 Satz 1 Nummer 3 bis 5 können
 
 1. natürlichen oder juristischen Personen des Privatrechts bestimmte Aufgaben eines internetbasierten Zulassungsverfahrens, ausgenommen die Entscheidung über den Antrag, oder bei der Inbetriebnahme derart zugelassener Fahrzeuge übertragen werden (Beleihung) oder
 
 2. natürliche oder juristische Personen des Privatrechts beauftragt werden, an der Durchführung von Aufgaben im Sinne der Nummer 1 mitzuwirken (Verwaltungshilfe).
 
-(4) Das Bundesministerium für Digitales und Verkehr wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates
+Personen im Sinne des Satzes 1 müssen fachlich geeignet, zuverlässig, auch hinsichtlich ihrer Finanzen, und unabhängig von den Interessen der sonstigen Beteiligten sein.
 
-1. die Einzelheiten des Erlasses und der Aufhebung eines Verwaltungsaktes im Sinne des Absatzes 2 zu regeln, insbesondere a)die Anforderungen an das Prüfprogramm,b)besondere Bestimmungen zur Bekanntgabe, zur Wirksamkeit sowie zur Rücknahme und zum Widerruf des Verwaltungsaktes, die Anforderungen an das Prüfprogramm, besondere Bestimmungen zur Bekanntgabe, zur Wirksamkeit sowie zur Rücknahme und zum Widerruf des Verwaltungsaktes,
+(4) Das Bundesministerium für Verkehr wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates
+
+1. die Einzelheiten des Erlasses und der Aufhebung eines Verwaltungsaktes im Sinne des Absatzes 2 zu regeln, insbesondere
+
+a) die Anforderungen an das Prüfprogramm,
+
+b) besondere Bestimmungen zur Bekanntgabe, zur Wirksamkeit sowie zur Rücknahme und zum Widerruf des Verwaltungsaktes,
 
 2. das für die Identifizierung von Antragstellern zu wahrende Vertrauensniveau zu regeln,
 
-3. die Aufgaben im Sinne des Absatzes 3 zu bestimmen, a)mit denen Personen beliehen oderb)an deren Durchführung Verwaltungshelfer beteiligtwerden können, sowie die Art und Weise der Aufgabenerledigung, mit denen Personen beliehen oder an deren Durchführung Verwaltungshelfer beteiligt
+3. die Aufgaben im Sinne des Absatzes 3 zu bestimmen,
+
+a) mit denen Personen beliehen oder
+
+b) an deren Durchführung Verwaltungshelfer beteiligt
+
+werden können, sowie die Art und Weise der Aufgabenerledigung,
 
 4. die näheren Anforderungen an Personen im Sinne des Absatzes 3 zu bestimmen, einschließlich deren Überwachung, des Verfahrens und des Zusammenwirkens der zuständigen Behörden bei der Überwachung,
 
@@ -770,15 +1063,25 @@ Das Bundesministerium für Digitales und Verkehr kann durch Rechtsverordnung mit
 
 6. bestimmte Aufgaben eines internetbasierten Zulassungsverfahrens dem Kraftfahrt-Bundesamt zu übertragen, soweit die Aufgaben eine bundeseinheitliche Durchführung erfordern, und das Zusammenwirken mit den für die Zulassung zuständigen Behörden zu regeln,
 
-7. besondere Anforderungen an die Inbetriebnahme von Fahrzeugen, die internetbasiert zugelassen sind, zu regeln, insbesondere hinsichtlich a)des Verwendens befristet gültiger Kennzeichenschilder einschließlich deren Herstellung, Ausstellung, Anbringung und Gültigkeitsdauer,b)des Versandes von Zulassungsunterlagen und der endgültigen Kennzeichenschilder, des Verwendens befristet gültiger Kennzeichenschilder einschließlich deren Herstellung, Ausstellung, Anbringung und Gültigkeitsdauer, des Versandes von Zulassungsunterlagen und der endgültigen Kennzeichenschilder,
+7. besondere Anforderungen an die Inbetriebnahme von Fahrzeugen, die internetbasiert zugelassen sind, zu regeln, insbesondere hinsichtlich
 
-8. die Ausstellung befristet gültiger elektronischer Fahrzeugdokumente, insbesondere zum Nachweis der Zulassung, und deren Umwandlung in körperliche Dokumente zu regeln, insbesondere a)die Art und Weise der Erstellung, der Verwendung und der Speicherung solcher Dokumente,b)die Speicherung der Dokumente in einem Dateisystem, das beim Kraftfahrt-Bundesamt errichtet und von diesem betrieben wird, die Art und Weise der Erstellung, der Verwendung und der Speicherung solcher Dokumente, die Speicherung der Dokumente in einem Dateisystem, das beim Kraftfahrt-Bundesamt errichtet und von diesem betrieben wird,
+a) des Verwendens befristet gültiger Kennzeichenschilder einschließlich deren Herstellung, Ausstellung, Anbringung und Gültigkeitsdauer,
 
-9. die Errichtung und den Betrieb eines zentralen Dateisystems beim Kraftfahrt-Bundesamt a)mit fahrzeugbezogenen Daten, die für die Prüfung der Zulassungsfähigkeit der Fahrzeuge erforderlich sind, insbesondere mit den Daten der unionsrechtlich vorgeschriebenen Übereinstimmungsbescheinigungen einschließlich der Fahrzeug-Identifizierungsnummer,b)mit den Daten der Fahrzeuge, die Auskunft über nach oder auf Grund von Unionsrecht einzuhaltende Fahrzeugeigenschaften geben,sowie die Pflicht zur Übermittlung dieser Daten durch die Hersteller oder Einführer der Fahrzeuge zu regeln, mit fahrzeugbezogenen Daten, die für die Prüfung der Zulassungsfähigkeit der Fahrzeuge erforderlich sind, insbesondere mit den Daten der unionsrechtlich vorgeschriebenen Übereinstimmungsbescheinigungen einschließlich der Fahrzeug-Identifizierungsnummer, mit den Daten der Fahrzeuge, die Auskunft über nach oder auf Grund von Unionsrecht einzuhaltende Fahrzeugeigenschaften geben,
+b) des Versandes von Zulassungsunterlagen und der endgültigen Kennzeichenschilder,
 
-10. die Durchführung anderer als straßenverkehrsrechtlicher Rechtsvorschriften bei einer internetbasierten Zulassung zu regeln.
+8. die Errichtung und den Betrieb eines zentralen Dateisystems beim Kraftfahrt-Bundesamt
 
-(5) Für Vorschriften des Verwaltungsverfahrens in den Absätzen 1 bis 3 und in Rechtsverordnungen auf Grund des Absatzes 4 kann durch Rechtsverordnung des Bundesministeriums für Digitales und Verkehr mit Zustimmung des Bundesrates vorgeschrieben werden, dass von diesen Vorschriften durch Landesrecht nicht abgewichen werden kann. Die Vorschriften, von denen durch Landesrecht nicht abgewichen werden kann, sind dabei zu nennen.
+a) mit fahrzeugbezogenen Daten, die für die Prüfung der Zulassungsfähigkeit der Fahrzeuge erforderlich sind, insbesondere mit den Daten der unionsrechtlich vorgeschriebenen Übereinstimmungsbescheinigungen einschließlich der Fahrzeug-Identifizierungsnummer,
+
+b) mit den Daten der Fahrzeuge, die Auskunft über nach oder auf Grund von Unionsrecht einzuhaltende Fahrzeugeigenschaften geben,
+
+sowie die Pflicht zur Übermittlung dieser Daten durch die Hersteller oder Einführer der Fahrzeuge zu regeln,
+
+9. die Durchführung anderer als straßenverkehrsrechtlicher Rechtsvorschriften bei einer internetbasierten Zulassung zu regeln.
+
+Das in Satz 1 Nummer 8 vorgesehene Dateisystem darf weder mit dem Zentralen Fahrzeugregister des Kraftfahrt-Bundesamtes noch mit den örtlichen Fahrzeugregistern der Zulassungsbehörden verknüpft werden.
+
+(5) Für Vorschriften des Verwaltungsverfahrens in den Absätzen 1 bis 3 und in Rechtsverordnungen auf Grund des Absatzes 4 kann durch Rechtsverordnung des Bundesministeriums für Verkehr mit Zustimmung des Bundesrates vorgeschrieben werden, dass von diesen Vorschriften durch Landesrecht nicht abgewichen werden kann. Die Vorschriften, von denen durch Landesrecht nicht abgewichen werden kann, sind dabei zu nennen.
 
 ## II.: Haftpflicht
 
@@ -794,7 +1097,7 @@ Das Bundesministerium für Digitales und Verkehr kann durch Rechtsverordnung mit
 
 Die Vorschriften des § 7 gelten nicht,
 
-1. wenn der Unfall durch ein Kraftfahrzeug verursacht wurde, das auf ebener Bahn mit keiner höheren Geschwindigkeit als 20 Kilometer in der Stunde fahren kann, es sei denn, es handelt sich um ein Kraftfahrzeug mit autonomer Fahrfunktion im Sinne des § 1d Absatz 1 und 2, das sich im autonomen Betrieb befindet,
+1. wenn der Unfall durch ein Kraftfahrzeug verursacht wurde, das auf ebener Bahn mit keiner höheren Geschwindigkeit als 20 Kilometer in der Stunde fahren kann, es sei denn, es handelt sich um ein Kraftfahrzeug mit autonomer Fahrfunktion im Sinne des § 1d Absatz 1 und 2, das sich im autonomen Betrieb befindet, oder um ein Kraftfahrzeug im Sinne des § 1 Absatz 1 der Elektrokleinstfahrzeuge-Verordnung,
 
 2. wenn der Verletzte bei dem Betrieb des Kraftfahrzeugs tätig war oder
 
@@ -824,9 +1127,11 @@ Im Fall der Verletzung des Körpers oder der Gesundheit ist der Schadensersatz d
 
 (1) Der Ersatzpflichtige haftet
 
-1. im Fall der Tötung oder Verletzung eines oder mehrerer Menschen durch dasselbe Ereignis nur bis zu einem Betrag von insgesamt fünf Millionen Euro, bei Verursachung des Schadens auf Grund der Verwendung einer hoch- oder vollautomatisierten Fahrfunktion gemäß § 1a oder beim Betrieb einer autonomen Fahrfunktion gemäß § 1e nur bis zu einem Betrag von insgesamt zehn Millionen Euro; im Fall einer entgeltlichen, geschäftsmäßigen Personenbeförderung erhöht sich für den ersatzpflichtigen Halter des befördernden Kraftfahrzeugs bei der Tötung oder Verletzung von mehr als acht beförderten Personen dieser Betrag um 600 000 Euro für jede weitere getötete oder verletzte beförderte Person;
+1. im Fall der Tötung oder Verletzung eines oder mehrerer Menschen durch dasselbe Ereignis nur bis zu einem Betrag von insgesamt fünf Millionen Euro, bei Verursachung des Schadens auf Grund der Verwendung einer automatisierten Fahrfunktion gemäß § 1a oder beim Betrieb einer autonomen Fahrfunktion gemäß § 1e nur bis zu einem Betrag von insgesamt zehn Millionen Euro; im Fall einer entgeltlichen, geschäftsmäßigen Personenbeförderung erhöht sich für den ersatzpflichtigen Halter des befördernden Kraftfahrzeugs bei der Tötung oder Verletzung von mehr als acht beförderten Personen dieser Betrag um 600 000 Euro für jede weitere getötete oder verletzte beförderte Person;
 
-2. im Fall der Sachbeschädigung, auch wenn durch dasselbe Ereignis mehrere Sachen beschädigt werden, nur bis zu einem Betrag von insgesamt einer Million Euro, bei Verursachung des Schadens auf Grund der Verwendung einer hoch- oder vollautomatisierten Fahrfunktion gemäß § 1a oder beim Betrieb einer autonomen Fahrfunktion gemäß § 1e, nur bis zu einem Betrag von insgesamt zwei Millionen Euro.
+2. im Fall der Sachbeschädigung, auch wenn durch dasselbe Ereignis mehrere Sachen beschädigt werden, nur bis zu einem Betrag von insgesamt einer Million Euro, bei Verursachung des Schadens auf Grund der Verwendung einer automatisierten Fahrfunktion gemäß § 1a oder beim Betrieb einer autonomen Fahrfunktion gemäß § 1e, nur bis zu einem Betrag von insgesamt zwei Millionen Euro.
+
+Die Höchstbeträge nach Satz 1 Nr. 1 gelten auch für den Kapitalwert einer als Schadensersatz zu leistenden Rente.
 
 (2) Übersteigen die Entschädigungen, die mehreren auf Grund desselben Ereignisses zu leisten sind, insgesamt die in Absatz 1 bezeichneten Höchstbeträge, so verringern sich die einzelnen Entschädigungen in dem Verhältnis, in welchem ihr Gesamtbetrag zu dem Höchstbetrag steht.
 
@@ -837,6 +1142,8 @@ Im Fall der Verletzung des Körpers oder der Gesundheit ist der Schadensersatz d
 1. im Fall der Tötung oder Verletzung eines oder mehrerer Menschen durch dasselbe Ereignis nur bis zu einem Betrag von insgesamt zehn Millionen Euro,
 
 2. im Fall der Sachbeschädigung an unbeweglichen Sachen, auch wenn durch dasselbe Ereignis mehrere Sachen beschädigt werden, nur bis zu einem Betrag von insgesamt zehn Millionen Euro,
+
+sofern der Schaden durch die die Gefährlichkeit der beförderten Güter begründenden Eigenschaften verursacht wird. Im Übrigen bleibt § 12 Abs. 1 unberührt.
 
 (2) Gefährliche Güter im Sinne dieses Gesetzes sind Stoffe und Gegenstände, deren Beförderung auf der Straße nach den Anlagen A und B zu dem Europäischen Übereinkommen vom 30. September 1957 über die internationale Beförderung gefährlicher Güter auf der Straße (ADR) (BGBl. 1969 II S. 1489) in der jeweils geltenden Fassung verboten oder nur unter bestimmten Bedingungen gestattet ist.
 
@@ -940,6 +1247,8 @@ Für Klagen, die auf Grund dieses Gesetzes erhoben werden, ist auch das Gericht 
 
 3. in den letzten drei Jahren vor der Tat schon einmal wegen einer Tat nach Absatz 1 verurteilt worden ist.
 
+> § 21 Abs. 1 Nr. 1 1. Alternative: Mit dem GG vereinbar, BVerfGE v. 27.3.1979 I 489 - 2 BvL 7/78 - § 21 Abs. 2 Nr. 1: Mit dem GG vereinbar, BVerfGE v. 27.3.1979 I 489 - 2 BvL 7/78 -
+
 ### § 22 — Kennzeichenmissbrauch
 
 (1) Wer in rechtswidriger Absicht
@@ -949,6 +1258,8 @@ Für Klagen, die auf Grund dieses Gesetzes erhoben werden, ist auch das Gericht 
 2. ein Kraftfahrzeug oder einen Kraftfahrzeuganhänger mit einer anderen als der amtlich für das Fahrzeug ausgegebenen oder zugelassenen Kennzeichnung versieht,
 
 3. das an einem Kraftfahrzeug oder einem Kraftfahrzeuganhänger angebrachte amtliche Kennzeichen verändert, beseitigt, verdeckt oder sonst in seiner Erkennbarkeit beeinträchtigt,
+
+wird, wenn die Tat nicht in anderen Vorschriften mit schwererer Strafe bedroht ist, mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft.
 
 (2) Die gleiche Strafe trifft Personen, welche auf öffentlichen Wegen oder Plätzen von einem Kraftfahrzeug oder einem Kraftfahrzeuganhänger Gebrauch machen, von denen sie wissen, dass die Kennzeichnung in der in Absatz 1 Nr. 1 bis 3 bezeichneten Art gefälscht, verfälscht oder unterdrückt worden ist.
 
@@ -980,17 +1291,43 @@ Für Klagen, die auf Grund dieses Gesetzes erhoben werden, ist auch das Gericht 
 
 (3) Gegenstände, auf die sich die Straftat nach Absatz 1 bezieht, können eingezogen werden. § 74a des Strafgesetzbuches ist anzuwenden.
 
-### § 23 — (weggefallen)
+### § 23 — Bußgeldvorschrift zum Verbot der Täuschung über den Beteiligten an einem Verkehrsverstoß
+
+(1) Ordnungswidrig handelt, wer entgegen § 4c eine dort genannte Unternehmung oder Vermittlung durchführt oder ein dort genanntes Angebot macht.
+
+(2) Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu dreißigtausend Euro geahndet werden.
 
 ### § 24 — Bußgeldvorschriften
 
-(1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig einer Rechtsverordnung nach § 1j Absatz 1 Nummer 1, 2, 4, 5 oder 6, § 6 Absatz 1 Satz 1 Nummer 1 Buchstabe a bis c oder d, Nummer 2, 3, 5, 6 Buchstabe a, Nummer 8 bis 16 oder 17, jeweils auch in Verbindung mit § 6 Absatz 3 Nummer 1 bis 5 oder 7, nach § 6e Absatz 1 Nummer 1 bis 5 oder 7 oder nach § 6g Absatz 4 Satz 1 Nummer 3, 5, 7 oder 9 oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
+(1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig einer Rechtsverordnung nach § 1j Absatz 1 Nummer 1, 2, 4, 5 oder 6, § 6 Absatz 1 Satz 1 Nummer 1 Buchstabe a bis c oder d, Nummer 2, 3, 5, 6 Buchstabe a, Nummer 8 bis 16 oder 17, jeweils auch in Verbindung mit § 6 Absatz 3 Nummer 1 bis 5 oder 7, nach § 6e Absatz 1 Nummer 1 bis 5 oder 7 oder nach § 6g Absatz 4 Satz 1 Nummer 3, 5, 7 oder 8 oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
 
 (2) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1. einer Rechtsverordnung nach § 6 Absatz 2 a)Nummer 1 Buchstabe a bis e oder g,b)Nummer 1 Buchstabe f, Nummer 2 oder 3 Buchstabe b,c)Nummer 3 Buchstabe a oder c oderd)Nummer 4,jeweils auch in Verbindung mit § 6 Absatz 3 Nummer 1, 2, 3 Buchstabe a oder c, Nummer 4, 5 oder 7 oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, oder Nummer 1 Buchstabe a bis e oder g, Nummer 1 Buchstabe f, Nummer 2 oder 3 Buchstabe b, Nummer 3 Buchstabe a oder c oder Nummer 4,
+1. einer Rechtsverordnung nach § 6 Absatz 2
 
-2. einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union zuwiderhandelt, die inhaltlich einer Regelung entspricht, zu der die in Nummer 1 a)Buchstabe a,b)Buchstabe b,c)Buchstabe c oderd)Buchstabe dgenannten Vorschriften ermächtigen, soweit eine Rechtsverordnung nach Satz 2 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist. Buchstabe a, Buchstabe b, Buchstabe c oder Buchstabe d
+a) Nummer 1 Buchstabe a bis e oder g,
+
+b) Nummer 1 Buchstabe f, Nummer 2 oder 3 Buchstabe b,
+
+c) Nummer 3 Buchstabe a oder c oder
+
+d) Nummer 4,
+
+jeweils auch in Verbindung mit § 6 Absatz 3 Nummer 1, 2, 3 Buchstabe a oder c, Nummer 4, 5 oder 7 oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, oder
+
+2. einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union zuwiderhandelt, die inhaltlich einer Regelung entspricht, zu der die in Nummer 1
+
+a) Buchstabe a,
+
+b) Buchstabe b,
+
+c) Buchstabe c oder
+
+d) Buchstabe d
+
+genannten Vorschriften ermächtigen, soweit eine Rechtsverordnung nach Satz 2 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
+
+Das Bundesministerium für Verkehr wird ermächtigt, soweit dies zur Durchsetzung der Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union erforderlich ist, durch Rechtsverordnung ohne Zustimmung des Bundesrates die Tatbestände zu bezeichnen, die als Ordnungswidrigkeit nach Satz 1 Nummer 2 geahndet werden können.
 
 (3) Die Ordnungswidrigkeit kann in den Fällen
 
@@ -1003,6 +1340,8 @@ Für Klagen, die auf Grund dieses Gesetzes erhoben werden, ist auch das Gericht 
 4. des Absatzes 2 Satz 1 Nummer 1 Buchstabe b und Nummer 2 Buchstabe b mit einer Geldbuße bis zu fünfzigtausend Euro,
 
 5. des Absatzes 1 mit einer Geldbuße bis zu zweitausend Euro
+
+geahndet werden.
 
 (4) In den Fällen des Absatzes 3 Nummer 1 und 2 ist § 30 Absatz 2 Satz 3 des Gesetzes über Ordnungswidrigkeiten anzuwenden.
 
@@ -1026,7 +1365,7 @@ Für Klagen, die auf Grund dieses Gesetzes erhoben werden, ist auch das Gericht 
 
 (4) Die Absätze 1a, 2 Satz 1 und Absatz 2a sind nicht anzuwenden, wenn eine dort oder in der Anlage zu dieser Vorschrift genannte Substanz aus der bestimmungsgemäßen Einnahme eines für einen konkreten Krankheitsfall verschriebenen Arzneimittels herrührt.
 
-(5) Das Bundesministerium für Digitales und Verkehr wird ermächtigt, durch Rechtsverordnung im Einvernehmen mit dem Bundesministerium für Gesundheit und dem Bundesministerium der Justiz mit Zustimmung des Bundesrates die Liste der berauschenden Mittel und Substanzen in der Anlage zu dieser Vorschrift zu ändern oder zu ergänzen, wenn dies nach wissenschaftlicher Erkenntnis im Hinblick auf die Sicherheit des Straßenverkehrs erforderlich ist.
+(5) Das Bundesministerium für Verkehr wird ermächtigt, durch Rechtsverordnung im Einvernehmen mit dem Bundesministerium für Gesundheit und dem Bundesministerium der Justiz und für Verbraucherschutz mit Zustimmung des Bundesrates die Liste der berauschenden Mittel und Substanzen in der Anlage zu dieser Vorschrift zu ändern oder zu ergänzen, wenn dies nach wissenschaftlicher Erkenntnis im Hinblick auf die Sicherheit des Straßenverkehrs erforderlich ist.
 
 ### § 24b — (weggefallen)
 
@@ -1046,23 +1385,31 @@ Für Klagen, die auf Grund dieses Gesetzes erhoben werden, ist auch das Gericht 
 
 (1) Wird gegen die betroffene Person wegen einer Ordnungswidrigkeit nach § 24 Absatz 1, die sie unter grober oder beharrlicher Verletzung der Pflichten eines Kraftfahrzeugführers begangen hat, eine Geldbuße festgesetzt, so kann ihr die Verwaltungsbehörde oder das Gericht in der Bußgeldentscheidung für die Dauer von einem Monat bis zu drei Monaten verbieten, im Straßenverkehr Kraftfahrzeuge jeder oder einer bestimmten Art zu führen. Wird gegen die betroffene Person wegen einer Ordnungswidrigkeit nach § 24a Absatz 1 bis 2a eine Geldbuße festgesetzt, so ist in der Regel auch ein Fahrverbot anzuordnen.
 
-(2) Das Fahrverbot wird mit der Rechtskraft der Bußgeldentscheidung wirksam. Für seine Dauer werden von einer deutschen Behörde ausgestellte nationale und internationale Führerscheine amtlich verwahrt. Dies gilt auch, wenn der Führerschein von einer Behörde eines Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum ausgestellt worden ist, sofern der Inhaber seinen ordentlichen Wohnsitz im Inland hat. Wird er nicht freiwillig herausgegeben, so ist er zu beschlagnahmen.
+(2) Das Fahrverbot wird wirksam, wenn der Führerschein nach Rechtskraft der Bußgeldentscheidung in amtliche Verwahrung gelangt oder das Fahrverbot im Inland in ihm vermerkt ist, spätestens jedoch einen Monat nach Eintritt der Rechtskraft der Bußgeldentscheidung.
 
-(2a) Ist in den zwei Jahren vor der Ordnungswidrigkeit ein Fahrverbot gegen die betroffene Person nicht verhängt worden und wird auch bis zur Bußgeldentscheidung ein Fahrverbot nicht verhängt, so bestimmt die Verwaltungsbehörde oder das Gericht abweichend von Absatz 2 Satz 1, dass das Fahrverbot erst wirksam wird, wenn der Führerschein nach Rechtskraft der Bußgeldentscheidung in amtliche Verwahrung gelangt, spätestens jedoch mit Ablauf von vier Monaten seit Eintritt der Rechtskraft.
+(2a) Für die Dauer des Fahrverbots werden von einer deutschen Behörde ausgestellte nationale und internationale Führerscheine amtlich verwahrt. Dies gilt auch, wenn der Führerschein von einer Behörde eines Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum ausgestellt wurde, sofern der Inhaber seinen ordentlichen Wohnsitz im Inland hat. In einem ausländischen Führerschein, der weder von einem Mitgliedstaat der Europäischen Union noch von einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ausgestellt wurde, wird das Fahrverbot vermerkt. Wird der Führerschein für die Zwecke der amtlichen Verwahrung oder der Eintragung des Vermerks nicht freiwillig herausgegeben, so ist er zu beschlagnahmen.
 
-(2b) Werden gegen die betroffene Person mehrere Fahrverbote rechtskräftig verhängt, so sind die Verbotsfristen nacheinander zu berechnen. Die Verbotsfrist auf Grund des früher wirksam gewordenen Fahrverbots läuft zuerst. Werden Fahrverbote gleichzeitig wirksam, so läuft die Verbotsfrist auf Grund des früher angeordneten Fahrverbots zuerst, bei gleichzeitiger Anordnung ist die frühere Tat maßgebend.
+(3) Ist in den zwei Jahren vor Begehen der Ordnungswidrigkeit nicht die Rechtskraft einer Entscheidung über ein gegen die betroffene Person verhängtes Fahrverbot eingetreten und tritt diese bis zur Entscheidung nach Absatz 1 auch nicht ein, so hat die Verwaltungsbehörde oder das Gericht,
 
-(3) In anderen als in Absatz 2 Satz 3 genannten ausländischen Führerscheinen wird das Fahrverbot vermerkt. Zu diesem Zweck kann der Führerschein beschlagnahmt werden.
+1. wenn der Führerschein amtlich zu verwahren oder das Fahrverbot auf dem Führerschein zu vermerken ist, zu bestimmen, dass abweichend von der in Absatz 2 genannten Frist von einem Monat nach Eintritt der Rechtskraft der Bußgeldentscheidung das Fahrverbot spätestens vier Monate nach Eintritt der Rechtskraft der Bußgeldentscheidung wirksam wird,
 
-(4) Wird der Führerschein in den Fällen des Absatzes 2 Satz 4 oder des Absatzes 3 Satz 2 bei der betroffenen Person nicht vorgefunden, so hat sie auf Antrag der Vollstreckungsbehörde (§ 92 des Gesetzes über Ordnungswidrigkeiten) bei dem Amtsgericht eine eidesstattliche Versicherung über den Verbleib des Führerscheins abzugeben. § 883 Abs. 2 und 3 der Zivilprozessordnung gilt entsprechend.
+2. in den in Nummer 1 nicht genannten Fällen abweichend von Absatz 2,
 
-(5) Ist ein Führerschein amtlich zu verwahren oder das Fahrverbot in einem ausländischen Führerschein zu vermerken, so wird die Verbotsfrist erst von dem Tag an gerechnet, an dem dies geschieht. In die Verbotsfrist wird die Zeit nicht eingerechnet, in welcher der Täter auf behördliche Anordnung in einer Anstalt verwahrt wird.
+a) wenn der Betroffene in einer schriftlichen oder elektronischen Erklärung einen Zeitpunkt abstrakt nach Tagen, Wochen oder Monaten nach Eintritt der Rechtskraft der Bußgeldentscheidung für den Beginn der Wirksamkeit des Fahrverbots benannt hat, der innerhalb eines Zeitraums von einem bis vier Monaten nach Eintritt der Rechtskraft der Bußgeldentscheidung liegt, diesen Zeitpunkt für den Beginn der Wirksamkeit des Fahrverbots festzulegen oder
 
-(6) Die Dauer einer vorläufigen Entziehung der Fahrerlaubnis (§ 111a der Strafprozessordnung) wird auf das Fahrverbot angerechnet. Es kann jedoch angeordnet werden, dass die Anrechnung ganz oder zum Teil unterbleibt, wenn sie im Hinblick auf das Verhalten der betroffenen Person nach Begehung der Ordnungswidrigkeit nicht gerechtfertigt ist. Der vorläufigen Entziehung der Fahrerlaubnis steht die Verwahrung, Sicherstellung oder Beschlagnahme des Führerscheins (§ 94 der Strafprozessordnung) gleich.
+b) wenn der Betroffene keine Erklärung im Sinne des Buchstabens a abgegeben hat, zu bestimmen, dass das Fahrverbot mit Ablauf von vier Monaten nach Eintritt der Rechtskraft der Bußgeldentscheidung wirksam wird.
 
-(7) Wird das Fahrverbot nach Absatz 1 im Strafverfahren angeordnet (§ 82 des Gesetzes über Ordnungswidrigkeiten), so kann die Rückgabe eines in Verwahrung genommenen, sichergestellten oder beschlagnahmten Führerscheins aufgeschoben werden, wenn die betroffene Person nicht widerspricht. In diesem Fall ist die Zeit nach dem Urteil unverkürzt auf das Fahrverbot anzurechnen.
+(4) Werden gegen die betroffene Person mehrere Fahrverbote rechtskräftig verhängt, so sind die Verbotsfristen nacheinander zu berechnen. Die Verbotsfrist auf Grund des früher wirksam gewordenen Fahrverbots läuft zuerst. Werden Fahrverbote gleichzeitig wirksam, so läuft die Verbotsfrist auf Grund des früher angeordneten Fahrverbots zuerst; bei gleichzeitiger Anordnung ist die frühere Tat maßgebend.
 
-(8) Über den Zeitpunkt der Wirksamkeit des Fahrverbots nach Absatz 2 oder 2a Satz 1 und über den Beginn der Verbotsfrist nach Absatz 5 Satz 1 ist die betroffene Person bei der Zustellung der Bußgeldentscheidung oder im Anschluss an deren Verkündung zu belehren.
+(5) Wird der Führerschein in den Fällen Absatzes 2a Satz 4 bei der betroffenen Person nicht vorgefunden, so hat sie auf Antrag der Vollstreckungsbehörde (§ 92 des Gesetzes über Ordnungswidrigkeiten) bei dem Amtsgericht eine eidesstattliche Versicherung über den Verbleib des Führerscheins abzugeben. § 883 Abs. 2 und 3 der Zivilprozessordnung gilt entsprechend.
+
+(6) Ist ein Führerschein amtlich zu verwahren oder das Fahrverbot in einem ausländischen Führerschein zu vermerken, so wird die Verbotsfrist erst von dem Tag an gerechnet, an dem dies geschieht. In den übrigen Fällen wird die Verbotsfrist ab dem Tag des Eintritts der Wirksamkeit des Fahrverbots gerechnet. In die Verbotsfrist wird die Zeit nicht eingerechnet, in welcher der Täter auf behördliche Anordnung in einer Anstalt verwahrt wird.
+
+(7) Die Dauer einer vorläufigen Entziehung der Fahrerlaubnis (§ 111a der Strafprozessordnung) wird auf das Fahrverbot angerechnet. Es kann jedoch angeordnet werden, dass die Anrechnung ganz oder zum Teil unterbleibt, wenn sie im Hinblick auf das Verhalten der betroffenen Person nach Begehung der Ordnungswidrigkeit nicht gerechtfertigt ist. Der vorläufigen Entziehung der Fahrerlaubnis steht die Verwahrung, Sicherstellung oder Beschlagnahme des Führerscheins (§ 94 der Strafprozessordnung) gleich.
+
+(8) Wird das Fahrverbot nach Absatz 1 im Strafverfahren angeordnet (§ 82 des Gesetzes über Ordnungswidrigkeiten), so kann die Rückgabe eines in Verwahrung genommenen, sichergestellten oder beschlagnahmten Führerscheins aufgeschoben werden, wenn die betroffene Person nicht widerspricht. In diesem Fall ist die Zeit nach dem Urteil unverkürzt auf das Fahrverbot anzurechnen.
+
+(9) Über den Zeitpunkt der Wirksamkeit des Fahrverbots nach Absatz 2 oder 3 und über den Beginn der Verbotsfrist nach Absatz 6 Satz 1 oder 2 ist die betroffene Person bei der Zustellung der Bußgeldentscheidung oder im Anschluss an deren Verkündung zu belehren.
 
 > § 25 Abs. 1 Satz 1: Mit dem GG vereinbar, BVerfGE v. 16.7.1969 I 1444 - 2 BvL 11/69 -; IdF d. Art. 137 Nr. 6 Buchst. a DBuchst. aa G v. 20.11.2019 I 1626 mWv 26.11.2019 u. d. Art. 1 Nr. 13 G v. 12.7.2021 I 3091 mWv 28.7.2021
 
@@ -1078,7 +1425,7 @@ Für Klagen, die auf Grund dieses Gesetzes erhoben werden, ist auch das Gericht 
 
 ### § 26 — Zuständige Verwaltungsbehörde; Verjährung
 
-(1) Bei Ordnungswidrigkeiten nach den § 24 Absatz 1, § 24a Absatz 1 bis 2a und § 24c Absatz 1 ist Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungswidrigkeiten die Behörde oder Dienststelle der Polizei, die von der Landesregierung durch Rechtsverordnung näher bestimmt wird. Die Landesregierung kann die Ermächtigung auf die zuständige oberste Landesbehörde übertragen.
+(1) Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten ist in den Fällen des § 23 Absatz 1, § 24 Absatz 1, § 24a Absatz 1 bis 2a und § 24c Absatz 1 die Behörde oder Dienststelle der Polizei, die von der Landesregierung durch Rechtsverordnung näher bestimmt wird. Die Landesregierung kann die Ermächtigung auf die zuständige oberste Landesbehörde übertragen.
 
 (2) Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten ist das Kraftfahrt-Bundesamt
 
@@ -1086,13 +1433,13 @@ Für Klagen, die auf Grund dieses Gesetzes erhoben werden, ist auch das Gericht 
 
 2. bei Ordnungswidrigkeiten nach § 24 Absatz 2 Satz 1.
 
-(3) Die Frist der Verfolgungsverjährung beträgt bei Ordnungswidrigkeiten nach § 24 Absatz 1 drei Monate, solange wegen der Handlung weder ein Bußgeldbescheid ergangen ist noch öffentliche Klage erhoben worden ist, danach sechs Monate. Abweichend von Satz 1 beträgt die Frist der Verfolgungsverjährung bei Ordnungswidrigkeiten nach § 24 Absatz 1 in Verbindung mit § 6 Absatz 1 Satz 1 Nummer 5 oder 10 zwei Jahre, soweit diese Ordnungswidrigkeiten Zuwiderhandlungen gegen Vorschriften mit Anforderungen an Fahrzeuge oder Fahrzeugteile betreffen, die der Genehmigung ihrer Bauart bedürfen. Die Frist der Verfolgungsverjährung beträgt bei Ordnungswidrigkeiten nach § 24 Absatz 2 Satz 1 Nummer 1 Buchstabe c und d und Nummer 2 Buchstabe c und d fünf Jahre.
+(3) Die Frist der Verfolgungsverjährung beträgt bei Ordnungswidrigkeiten nach § 24 Absatz 1 sechs Monate. Abweichend von Satz 1 beträgt die Frist der Verfolgungsverjährung bei Ordnungswidrigkeiten nach § 24 Absatz 1 in Verbindung mit § 6 Absatz 1 Satz 1 Nummer 5 oder 10 zwei Jahre, soweit diese Ordnungswidrigkeiten Zuwiderhandlungen gegen Vorschriften mit Anforderungen an Fahrzeuge oder Fahrzeugteile betreffen, die der Genehmigung ihrer Bauart bedürfen. Die Frist der Verfolgungsverjährung beträgt bei Ordnungswidrigkeiten nach § 24 Absatz 2 Satz 1 Nummer 1 Buchstabe c und d und Nummer 2 Buchstabe c und d fünf Jahre.
 
-> § 26 Abs. 1 Satz 1: Mit dem GG vereinbar, BVerfGE v. 16.7.1969 I 1444 - 2 BvL 2/69 -
+> § 26 Abs. 1 Satz 1 (idF G v. 24.5.1968 I 503): Mit dem GG vereinbar, BVerfGE v. 16.7.1969 I 1444 - 2 BvL 2/69 -
 
 ### § 26a — Bußgeldkatalog
 
-(1) Das Bundesministerium für Digitales und Verkehr wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Vorschriften zu erlassen über
+(1) Das Bundesministerium für Verkehr wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Vorschriften zu erlassen über
 
 1. die Erteilung einer Verwarnung (§ 56 des Gesetzes über Ordnungswidrigkeiten) wegen einer Ordnungswidrigkeit nach § 24 Absatz 1,
 
@@ -1130,13 +1477,27 @@ Für Klagen, die auf Grund dieses Gesetzes erhoben werden, ist auch das Gericht 
 
 2. rechtskräftige Entscheidungen der Strafgerichte, die die Entziehung der Fahrerlaubnis, eine isolierte Sperre oder ein Fahrverbot anordnen, sofern sie nicht von Nummer 1 erfasst sind, sowie Entscheidungen der Strafgerichte, die die vorläufige Entziehung der Fahrerlaubnis anordnen,
 
-3. rechtskräftige Entscheidungen wegen einer Ordnungswidrigkeit a)nach den § 24 Absatz 1, § 24a oder § 24c, soweit sie in der Rechtsverordnung nach § 6 Absatz 1 Satz 1 Nummer 4 bezeichnet ist und gegen die betroffene Person aa)ein Fahrverbot nach § 25 angeordnet worden ist oderbb)eine Geldbuße von mindestens sechzig Euro festgesetzt worden ist und § 28a nichts anderes bestimmt,b)nach den § 24 Absatz 1, § 24a oder § 24c, soweit kein Fall des Buchstaben a vorliegt und ein Fahrverbot angeordnet worden ist,c)nach § 10 des Gefahrgutbeförderungsgesetzes, soweit sie in der Rechtsverordnung nach § 6 Absatz 1 Satz 1 Nummer 4 bezeichnet ist, nach den § 24 Absatz 1, § 24a oder § 24c, soweit sie in der Rechtsverordnung nach § 6 Absatz 1 Satz 1 Nummer 4 bezeichnet ist und gegen die betroffene Person aa)ein Fahrverbot nach § 25 angeordnet worden ist oderbb)eine Geldbuße von mindestens sechzig Euro festgesetzt worden ist und § 28a nichts anderes bestimmt, ein Fahrverbot nach § 25 angeordnet worden ist oder eine Geldbuße von mindestens sechzig Euro festgesetzt worden ist und § 28a nichts anderes bestimmt, nach den § 24 Absatz 1, § 24a oder § 24c, soweit kein Fall des Buchstaben a vorliegt und ein Fahrverbot angeordnet worden ist, nach § 10 des Gefahrgutbeförderungsgesetzes, soweit sie in der Rechtsverordnung nach § 6 Absatz 1 Satz 1 Nummer 4 bezeichnet ist,
+3. rechtskräftige Entscheidungen wegen einer Ordnungswidrigkeit
+
+a) nach den § 24 Absatz 1, § 24a oder § 24c, soweit sie in der Rechtsverordnung nach § 6 Absatz 1 Satz 1 Nummer 4 bezeichnet ist und gegen die betroffene Person
+
+aa) ein Fahrverbot nach § 25 angeordnet worden ist oder
+
+bb) eine Geldbuße von mindestens sechzig Euro festgesetzt worden ist und § 28a nichts anderes bestimmt,
+
+b) nach den § 24 Absatz 1, § 24a oder § 24c, soweit kein Fall des Buchstaben a vorliegt und ein Fahrverbot angeordnet worden ist,
+
+c) nach § 10 des Gefahrgutbeförderungsgesetzes, soweit sie in der Rechtsverordnung nach § 6 Absatz 1 Satz 1 Nummer 4 bezeichnet ist,
 
 4. unanfechtbare oder sofort vollziehbare Verbote oder Beschränkungen, ein fahrerlaubnisfreies Fahrzeug zu führen,
 
 5. unanfechtbare Versagungen einer Fahrerlaubnis,
 
-6. unanfechtbare oder sofort vollziehbare a)Entziehungen, Widerrufe oder Rücknahmen einer Fahrerlaubnis,b)Feststellungen über die fehlende Berechtigung, von einer ausländischen Fahrerlaubnis im Inland Gebrauch zu machen, Entziehungen, Widerrufe oder Rücknahmen einer Fahrerlaubnis, Feststellungen über die fehlende Berechtigung, von einer ausländischen Fahrerlaubnis im Inland Gebrauch zu machen,
+6. unanfechtbare oder sofort vollziehbare
+
+a) Entziehungen, Widerrufe oder Rücknahmen einer Fahrerlaubnis,
+
+b) Feststellungen über die fehlende Berechtigung, von einer ausländischen Fahrerlaubnis im Inland Gebrauch zu machen,
 
 7. Verzichte auf die Fahrerlaubnis,
 
@@ -1168,6 +1529,8 @@ Wird die Geldbuße wegen einer Ordnungswidrigkeit nach den § 24 Absatz 1, § 24
 
 2. weniger als sechzig Euro beträgt und eine Geldbuße von sechzig Euro oder mehr festgesetzt wird.
 
+In diesen Fällen ist für die Eintragung in das Fahreignungsregister der im Bußgeldkatalog vorgesehene Regelsatz maßgebend.
+
 ### § 28b
 
 (weggefallen)
@@ -1176,11 +1539,31 @@ Wird die Geldbuße wegen einer Ordnungswidrigkeit nach den § 24 Absatz 1, § 24
 
 (1) Die im Register gespeicherten Eintragungen werden nach Ablauf der in Satz 2 bestimmten Fristen getilgt. Die Tilgungsfristen betragen
 
-1. zwei Jahre und sechs Monate bei Entscheidungen über eine Ordnungswidrigkeit, a)die in der Rechtsverordnung nach § 6 Absatz 1 Satz 1 Nummer 4 Buchstabe b als verkehrssicherheitsbeeinträchtigende oder gleichgestellte Ordnungswidrigkeit mit einem Punkt bewertet ist oderb)soweit weder ein Fall des Buchstaben a noch der Nummer 2 Buchstabe b vorliegt und in der Entscheidung ein Fahrverbot angeordnet worden ist, die in der Rechtsverordnung nach § 6 Absatz 1 Satz 1 Nummer 4 Buchstabe b als verkehrssicherheitsbeeinträchtigende oder gleichgestellte Ordnungswidrigkeit mit einem Punkt bewertet ist oder soweit weder ein Fall des Buchstaben a noch der Nummer 2 Buchstabe b vorliegt und in der Entscheidung ein Fahrverbot angeordnet worden ist,
+1. zwei Jahre und sechs Monate
 
-2. fünf Jahre a)bei Entscheidungen über eine Straftat, vorbehaltlich der Nummer 3 Buchstabe a,b)bei Entscheidungen über eine Ordnungswidrigkeit, die in der Rechtsverordnung nach § 6 Absatz 1 Satz 1 Nummer 4 Buchstabe b als besonders verkehrssicherheitsbeeinträchtigende oder gleichgestellte Ordnungswidrigkeit mit zwei Punkten bewertet ist,c)bei von der nach Landesrecht zuständigen Behörde verhängten Verboten oder Beschränkungen, ein fahrerlaubnisfreies Fahrzeug zu führen,d)bei Mitteilungen über die Teilnahme an einem Fahreignungsseminar, einem Aufbauseminar, einem besonderen Aufbauseminar oder einer verkehrspsychologischen Beratung, bei Entscheidungen über eine Straftat, vorbehaltlich der Nummer 3 Buchstabe a, bei Entscheidungen über eine Ordnungswidrigkeit, die in der Rechtsverordnung nach § 6 Absatz 1 Satz 1 Nummer 4 Buchstabe b als besonders verkehrssicherheitsbeeinträchtigende oder gleichgestellte Ordnungswidrigkeit mit zwei Punkten bewertet ist, bei von der nach Landesrecht zuständigen Behörde verhängten Verboten oder Beschränkungen, ein fahrerlaubnisfreies Fahrzeug zu führen, bei Mitteilungen über die Teilnahme an einem Fahreignungsseminar, einem Aufbauseminar, einem besonderen Aufbauseminar oder einer verkehrspsychologischen Beratung,
+bei Entscheidungen über eine Ordnungswidrigkeit,
 
-3. zehn Jahre a)bei Entscheidungen über eine Straftat, in denen die Fahrerlaubnis entzogen oder eine isolierte Sperre angeordnet worden ist,b)bei Entscheidungen über Maßnahmen oder Verzichte nach § 28 Absatz 3 Nummer 5 bis 8. bei Entscheidungen über eine Straftat, in denen die Fahrerlaubnis entzogen oder eine isolierte Sperre angeordnet worden ist, bei Entscheidungen über Maßnahmen oder Verzichte nach § 28 Absatz 3 Nummer 5 bis 8.
+a) die in der Rechtsverordnung nach § 6 Absatz 1 Satz 1 Nummer 4 Buchstabe b als verkehrssicherheitsbeeinträchtigende oder gleichgestellte Ordnungswidrigkeit mit einem Punkt bewertet ist oder
+
+b) soweit weder ein Fall des Buchstaben a noch der Nummer 2 Buchstabe b vorliegt und in der Entscheidung ein Fahrverbot angeordnet worden ist,
+
+2. fünf Jahre
+
+a) bei Entscheidungen über eine Straftat, vorbehaltlich der Nummer 3 Buchstabe a,
+
+b) bei Entscheidungen über eine Ordnungswidrigkeit, die in der Rechtsverordnung nach § 6 Absatz 1 Satz 1 Nummer 4 Buchstabe b als besonders verkehrssicherheitsbeeinträchtigende oder gleichgestellte Ordnungswidrigkeit mit zwei Punkten bewertet ist,
+
+c) bei von der nach Landesrecht zuständigen Behörde verhängten Verboten oder Beschränkungen, ein fahrerlaubnisfreies Fahrzeug zu führen,
+
+d) bei Mitteilungen über die Teilnahme an einem Fahreignungsseminar, einem Aufbauseminar, einem besonderen Aufbauseminar oder einer verkehrspsychologischen Beratung,
+
+3. zehn Jahre
+
+a) bei Entscheidungen über eine Straftat, in denen die Fahrerlaubnis entzogen oder eine isolierte Sperre angeordnet worden ist,
+
+b) bei Entscheidungen über Maßnahmen oder Verzichte nach § 28 Absatz 3 Nummer 5 bis 8.
+
+Eintragungen über Maßnahmen der nach Landesrecht zuständigen Behörde nach § 2a Absatz 2 Satz 1 Nummer 1 und 2 und § 4 Absatz 5 Satz 1 Nummer 1 und 2 werden getilgt, wenn dem Inhaber einer Fahrerlaubnis die Fahrerlaubnis entzogen wird. Sonst erfolgt eine Tilgung bei den Maßnahmen nach § 2a Absatz 2 Satz 1 Nummer 1 und 2 ein Jahr nach Ablauf der Probezeit und bei Maßnahmen nach § 4 Absatz 5 Satz 1 Nummer 1 und 2 dann, wenn die letzte Eintragung wegen einer Straftat oder Ordnungswidrigkeit getilgt ist.Verkürzungen der Tilgungsfristen nach Absatz 1 können durch Rechtsverordnung gemäß § 30c Abs. 1 Nr. 2 zugelassen werden, wenn die eingetragene Entscheidung auf körperlichen oder geistigen Mängeln oder fehlender Befähigung beruht.
 
 (2) Die Tilgungsfristen gelten nicht, wenn die Erteilung einer Fahrerlaubnis oder die Erteilung des Rechts, von einer ausländischen Fahrerlaubnis wieder Gebrauch zu machen, für immer untersagt ist.
 
@@ -1216,11 +1599,15 @@ Wird die Geldbuße wegen einer Ordnungswidrigkeit nach den § 24 Absatz 1, § 24
 
 4. zur Verwendung für die Durchführung anderer als der in den Nummern 1 oder 2 genannten Verfahren zur Erteilung oder Entziehung einer Fahrerlaubnis, wenn die Tat als Grundlage in einer noch gespeicherten Maßnahme nach § 28 Absatz 3 Nummer 5, 6 oder 8 genannt ist.
 
+Die Löschung einer Eintragung nach § 28 Absatz 3 Nummer 3 Buchstabe a oder c unterbleibt in jedem Fall so lange, wie die betroffene Person im Zentralen Fahrerlaubnisregister als Inhaber einer Fahrerlaubnis auf Probe gespeichert ist; während dieser Zeit gilt Satz 3 Nummer 1, 3 und 4 nach Ablauf der Überliegefrist entsprechend.
+
 (7) Ist eine Eintragung im Fahreignungsregister gelöscht, dürfen die Tat und die Entscheidung der betroffenen Person für die Zwecke des § 28 Absatz 2 nicht mehr vorgehalten und nicht zu ihrem Nachteil verwertet werden. Abweichend von Satz 1 darf eine Tat und die hierauf bezogene Entscheidung trotz ihrer Löschung aus dem Fahreignungsregister für die Durchführung anderer als der in Absatz 6 Satz 3 Nummer 4 genannten Verfahren zur Erteilung oder Entziehung einer Fahrerlaubnis verwendet werden, solange die Tat als Grundlage in einer noch gespeicherten Maßnahme nach § 28 Absatz 3 Nummer 5, 6 oder 8 genannt ist. Unterliegt eine Eintragung im Fahreignungsregister über eine gerichtliche Entscheidung nach Absatz 1 Satz 2 Nummer 3 Buchstabe a einer zehnjährigen Tilgungsfrist, darf sie nach Ablauf eines Zeitraums, der einer fünfjährigen Tilgungsfrist nach den vorstehenden Vorschriften entspricht, nur noch für folgende Zwecke an die nach Landesrecht zuständige Behörde übermittelt und dort verwendet werden:
 
 1. zur Durchführung von Verfahren, die eine Erteilung oder Entziehung einer Fahrerlaubnis zum Gegenstand haben,
 
 2. zum Ergreifen von Maßnahmen nach dem Fahreignungs-Bewertungssystem nach § 4 Absatz 5.
+
+Außerdem dürfen für die Prüfung der Berechtigung zum Führen von Kraftfahrzeugen Entscheidungen der Gerichte nach den §§ 69 bis 69b des Strafgesetzbuches an die nach Landesrecht zuständige Behörde übermittelt und dort verwendet werden. Die Sätze 1 bis 3 gelten nicht für Eintragungen wegen strafgerichtlicher Entscheidungen, die für die Ahndung von Straftaten herangezogen werden. Insoweit gelten die Regelungen des Bundeszentralregistergesetzes.
 
 ### § 30 — Übermittlung
 
@@ -1231,6 +1618,8 @@ Wird die Geldbuße wegen einer Ordnungswidrigkeit nach den § 24 Absatz 1, § 24
 2. für die Verfolgung von Ordnungswidrigkeiten und die Vollstreckung von Bußgeldbescheiden und ihren Nebenfolgen nach diesem Gesetz und dem Gesetz über das Fahrpersonal im Straßenverkehr oder
 
 3. für Verwaltungsmaßnahmen auf Grund dieses Gesetzes oder der auf ihm beruhenden Rechtsvorschriften
+
+zuständig sind, übermittelt werden, soweit dies für die Erfüllung der diesen Stellen obliegenden Aufgaben zu den in § 28 Abs. 2 genannten Zwecken jeweils erforderlich ist.
 
 (2) Die Eintragungen im Fahreignungsregister dürfen an die Stellen, die für Verwaltungsmaßnahmen auf Grund des Gesetzes über die Beförderung gefährlicher Güter, des Kraftfahrsachverständigengesetzes, des Fahrlehrergesetzes, des Personenbeförderungsgesetzes, der gesetzlichen Bestimmungen über die Notfallrettung und den Krankentransport, des Güterkraftverkehrsgesetzes einschließlich der Verordnung (EWG) Nr. 881/92 des Rates vom 26. März 1992 über den Zugang zum Güterkraftverkehrsmarkt in der Gemeinschaft für Beförderungen aus oder nach einem Mitgliedstaat oder durch einen oder mehrere Mitgliedstaaten (ABl. EG Nr. L 95 S. 1), des Gesetzes über das Fahrpersonal im Straßenverkehr oder der auf Grund dieser Gesetze erlassenen Rechtsvorschriften zuständig sind, übermittelt werden, soweit dies für die Erfüllung der diesen Stellen obliegenden Aufgaben zu den in § 28 Abs. 2 Nr. 2 und 4 genannten Zwecken jeweils erforderlich ist.
 
@@ -1252,13 +1641,17 @@ Wird die Geldbuße wegen einer Ordnungswidrigkeit nach den § 24 Absatz 1, § 24
 
 2. zur Verfolgung von Zuwiderhandlungen gegen Rechtsvorschriften auf dem Gebiet des Straßenverkehrs oder
 
-3. zur Verfolgung von Straftaten, die im Zusammenhang mit dem Straßenverkehr oder sonst mit Kraftfahrzeugen, Anhängern oder Fahrzeugpapieren, Fahrerlaubnissen oder Führerscheinen stehen,
+3. zur Verfolgung von Straftaten, die im Zusammenhang mit dem Straßenverkehr oder sonst mit Kraftfahrzeugen, Anhängern oder Fahrzeugpapieren, Fahrerlaubnissen, Führerscheinen oder digitalen Führerscheinen stehen,
+
+erforderlich ist. Der Empfänger ist darauf hinzuweisen, dass die übermittelten Daten nur zu dem Zweck verarbeitet werden dürfen, zu dessen Erfüllung sie ihm übermittelt werden. Die Übermittlung unterbleibt, wenn durch sie schutzwürdige Interessen der betroffenen Person beeinträchtigt würden, insbesondere wenn im Empfängerland ein angemessener Datenschutzstandard nicht gewährleistet ist.
 
 (8) Der betroffenen Person wird auf Antrag schriftlich über den sie betreffenden Inhalt des Fahreignungsregisters und über die Anzahl der Punkte unentgeltlich Auskunft erteilt. Der Antragsteller hat dem Antrag einen Identitätsnachweis beizufügen und den Antrag, wenn er schriftlich gestellt wird, eigenhändig zu unterschreiben. Die Auskunft kann elektronisch erteilt werden, wenn der Antrag unter Nutzung des elektronischen Identitätsnachweises nach § 18 des Personalausweisgesetzes, nach § 12 des eID-Karte-Gesetzes oder nach § 78 Absatz 5 des Aufenthaltsgesetzes gestellt wird. Hinsichtlich der Protokollierung gilt § 30a Absatz 3 entsprechend.
 
 (9) Übermittlungen von Daten aus dem Fahreignungsregister sind nur auf Ersuchen zulässig, es sei denn, auf Grund besonderer Rechtsvorschrift wird bestimmt, dass die Registerbehörde bestimmte Daten von Amts wegen zu übermitteln hat. Die Verantwortung für die Zulässigkeit der Übermittlung trägt die übermittelnde Stelle. Erfolgt die Übermittlung auf Ersuchen des Empfängers, trägt dieser die Verantwortung. In diesem Fall prüft die übermittelnde Stelle nur, ob das Übermittlungsersuchen im Rahmen der Aufgaben des Empfängers liegt, es sei denn, dass besonderer Anlass zur Prüfung der Zulässigkeit der Übermittlung besteht. Begründet sich der besondere Anlass nach Satz 4 in Zweifeln an der Identität einer Person, auf die sich ein Ersuchen auf Datenübermittlung bezieht, gilt § 28 Absatz 5 Satz 1 bis 3 entsprechend.
 
-(10) Die Eintragungen über rechtskräftige oder unanfechtbare Entscheidungen nach § 28 Absatz 3 Nummer 1 bis 3 und 6, in denen Inhabern ausländischer Fahrerlaubnisse die Fahrerlaubnis entzogen oder ein Fahrverbot angeordnet wird oder die fehlende Berechtigung von der Fahrerlaubnis im Inland Gebrauch zu machen festgestellt wird, werden vom Kraftfahrt-Bundesamt an die zuständigen Stellen der Mitgliedstaaten der Europäischen Union übermittelt, um ihnen die Einleitung eigener Maßnahmen zu ermöglichen. Der Umfang der zu übermittelnden Daten wird durch Rechtsverordnung bestimmt (§ 30c Absatz 1 Nummer 3).
+(10) Die Eintragungen über rechtskräftige oder unanfechtbare Entscheidungen nach § 28 Absatz 3 Nummer 1 bis 3 und 6, in denen Inhabern ausländischer Fahrerlaubnisse die Fahrerlaubnis entzogen oder ein Fahrverbot angeordnet wird oder die fehlende Berechtigung von der Fahrerlaubnis im Inland Gebrauch zu machen festgestellt wird, werden vom Kraftfahrt-Bundesamt an die zuständigen Stellen der Mitgliedstaaten der Europäischen Union oder der Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum übermittelt, um ihnen die Einleitung eigener Maßnahmen zu ermöglichen. Der Umfang der zu übermittelnden Daten wird durch Rechtsverordnung bestimmt (§ 30c Absatz 1 Nummer 3).
+
+> (+++ Hinweis: Die Änderung d. Art. 6 Abs. 1 G v. 21.6.2019 I 846 durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 (Verschiebung d. Inkrafttretens zum 1.11.2020) ist nicht ausführbar, da Art. 5 d. G v. 21.6.2019 I 846 zum Zeitpunkt d. Inkrafttretens d. G v. 20.11.2019 I 1626 bereits mWv 1.11.2019 in Kraft getreten war +++)
 
 ### § 30a — Direkteinstellung und Abruf im automatisierten Verfahren
 
@@ -1276,15 +1669,39 @@ Wird die Geldbuße wegen einer Ordnungswidrigkeit nach den § 24 Absatz 1, § 24
 
 (5) Durch Abruf im automatisierten Verfahren dürfen aus dem Fahreignungsregister für die in § 30 Abs. 7 genannten Maßnahmen an die hierfür zuständigen öffentlichen Stellen in einem Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum übermittelt werden:
 
-1. die Tatsache folgender Entscheidungen der Verwaltungsbehörden:a)die unanfechtbare Versagung einer Fahrerlaubnis, einschließlich der Ablehnung der Verlängerung einer befristeten Fahrerlaubnis,b)die unanfechtbaren oder sofort vollziehbaren Entziehungen, Widerrufe oder Rücknahmen einer Fahrerlaubnis oder Feststellungen über die fehlende Berechtigung, von einer ausländischen Fahrerlaubnis im Inland Gebrauch zu machen,c)die rechtskräftige Anordnung eines Fahrverbots, die unanfechtbare Versagung einer Fahrerlaubnis, einschließlich der Ablehnung der Verlängerung einer befristeten Fahrerlaubnis, die unanfechtbaren oder sofort vollziehbaren Entziehungen, Widerrufe oder Rücknahmen einer Fahrerlaubnis oder Feststellungen über die fehlende Berechtigung, von einer ausländischen Fahrerlaubnis im Inland Gebrauch zu machen, die rechtskräftige Anordnung eines Fahrverbots,
+1. die Tatsache folgender Entscheidungen der Verwaltungsbehörden:
 
-2. die Tatsache folgender Entscheidungen der Gerichte:a)die rechtskräftige oder vorläufige Entziehung einer Fahrerlaubnis,b)die rechtskräftige Anordnung einer Fahrerlaubnissperre,c)die rechtskräftige Anordnung eines Fahrverbots, die rechtskräftige oder vorläufige Entziehung einer Fahrerlaubnis, die rechtskräftige Anordnung einer Fahrerlaubnissperre, die rechtskräftige Anordnung eines Fahrverbots,
+a) die unanfechtbare Versagung einer Fahrerlaubnis, einschließlich der Ablehnung der Verlängerung einer befristeten Fahrerlaubnis,
+
+b) die unanfechtbaren oder sofort vollziehbaren Entziehungen, Widerrufe oder Rücknahmen einer Fahrerlaubnis oder Feststellungen über die fehlende Berechtigung, von einer ausländischen Fahrerlaubnis im Inland Gebrauch zu machen,
+
+c) die rechtskräftige Anordnung eines Fahrverbots,
+
+2. die Tatsache folgender Entscheidungen der Gerichte:
+
+a) die rechtskräftige oder vorläufige Entziehung einer Fahrerlaubnis,
+
+b) die rechtskräftige Anordnung einer Fahrerlaubnissperre,
+
+c) die rechtskräftige Anordnung eines Fahrverbots,
 
 3. die Tatsache der Beschlagnahme, Sicherstellung oder Verwahrung des Führerscheins nach § 94 der Strafprozessordnung,
 
 4. die Tatsache des Verzichts auf eine Fahrerlaubnis und
 
-5. zusätzlicha)Klasse, Art und etwaige Beschränkungen der Fahrerlaubnis, die Gegenstand der Entscheidung nach Nummer 1 oder Nummer 2 oder des Verzichts nach Nummer 4 ist, undb)Familiennamen, Geburtsnamen, sonstige frühere Namen, Vornamen, Ordens- oder Künstlernamen, Tag und Ort der Geburt der Person, zu der eine Eintragung nach den Nummern 1 bis 3 vorliegt. Klasse, Art und etwaige Beschränkungen der Fahrerlaubnis, die Gegenstand der Entscheidung nach Nummer 1 oder Nummer 2 oder des Verzichts nach Nummer 4 ist, und Familiennamen, Geburtsnamen, sonstige frühere Namen, Vornamen, Ordens- oder Künstlernamen, Tag und Ort der Geburt der Person, zu der eine Eintragung nach den Nummern 1 bis 3 vorliegt.
+5. zusätzlich
+
+a) Klasse, Art und etwaige Beschränkungen der Fahrerlaubnis, die Gegenstand der Entscheidung nach Nummer 1 oder Nummer 2 oder des Verzichts nach Nummer 4 ist, und
+
+b) Familiennamen, Geburtsnamen, sonstige frühere Namen, Vornamen, Ordens- oder Künstlernamen, Tag und Ort der Geburt der Person, zu der eine Eintragung nach den Nummern 1 bis 3 vorliegt.
+
+Der Abruf ist nur zulässig, wenn
+
+1. diese Form der Datenübermittlung unter Berücksichtigung der schutzwürdigen Interessen der betroffenen Personen wegen der Vielzahl der Übermittlungen oder wegen ihrer besonderen Eilbedürftigkeit angemessen ist und
+
+2. der Empfängerstaat die Verordnung (EU) 2016/679 anwendet.
+
+Die Absätze 2 und 3 sowie Absatz 4 wegen des Anlasses der Abrufe sind entsprechend anzuwenden.
 
 ### § 30b — Automatisiertes Anfrage- und Auskunftsverfahren beim Kraftfahrt-Bundesamt
 
@@ -1300,7 +1717,7 @@ Wird die Geldbuße wegen einer Ordnungswidrigkeit nach den § 24 Absatz 1, § 24
 
 ### § 30c — Verordnungsermächtigungen, Ausführungsvorschriften
 
-Das Bundesministerium für Digitales und Verkehr wird ermächtigt, Rechtsverordnungen mit Zustimmung des Bundesrates zu erlassen über
+Das Bundesministerium für Verkehr wird ermächtigt, Rechtsverordnungen mit Zustimmung des Bundesrates zu erlassen über
 
 1. den Inhalt der Eintragungen einschließlich der Personendaten nach § 28 Abs. 3,
 
@@ -1317,6 +1734,8 @@ Das Bundesministerium für Digitales und Verkehr wird ermächtigt, Rechtsverordn
 7. die Art und Weise der Durchführung von Datenübermittlungen,
 
 8. die Zusammenarbeit zwischen Bundeszentralregister und Fahreignungsregister.
+
+Die Rechtsverordnungen nach Satz 1 Nummer 7, soweit Justizbehörden betroffen sind, und nach Satz 1 Nummer 8 werden im Einvernehmen mit dem Bundesministerium der Justiz und für Verbraucherschutz erlassen.
 
 ## V.: Fahrzeugregister
 
@@ -1346,7 +1765,7 @@ Das Bundesministerium für Digitales und Verkehr wird ermächtigt, Rechtsverordn
 
 7. (weggefallen)
 
-8. für Maßnahmen zur Durchführung der Datenverarbeitung bei Kraftfahrzeugen mit hoch-oder vollautomatisierter Fahrfunktion nach diesem Gesetz oder nach den auf diesem Gesetz beruhenden Rechtsvorschriften und
+8. für Maßnahmen zur Durchführung der Datenverarbeitung bei Kraftfahrzeugen mit automatisierter Fahrfunktion nach diesem Gesetz oder nach den auf diesem Gesetz beruhenden Rechtsvorschriften und
 
 9. für Maßnahmen nach oder zur Umsetzung von unionsrechtlichen Vorschriften, soweit diese die Verwendung von in den Fahrzeugregistern gespeicherten Daten erfordern.
 
@@ -1358,11 +1777,15 @@ Das Bundesministerium für Digitales und Verkehr wird ermächtigt, Rechtsverordn
 
 3. Fahrzeugdaten
 
+festzustellen oder zu bestimmen.
+
 (3) Das Zentrale Fahrzeugregister wird außerdem geführt zur Verwendung und Übermittlung der nach § 33 Absatz 1 gespeicherten Daten, um im Einzelfall Halter von Fahrzeugen zu informieren über fahrzeugbezogene Maßnahmen,
 
 1. die für ihre Fahrzeuge in Betracht kommen und
 
 2. die dem Schutz der Verkehrssicherheit, der Gesundheit von Personen oder der Umwelt dienen.
+
+Fahrzeugbezogene Maßnahmen können insbesondere auf die Verbesserung von Fahrzeugeigenschaften, insbesondere auf die Verbesserung des Abgasverhaltens, des Geräuschverhaltens, des Kraftstoffverbrauchs oder des Fahrverhaltens abzielen.
 
 ### § 33 — Inhalt der Fahrzeugregister
 
@@ -1370,7 +1793,33 @@ Das Bundesministerium für Digitales und Verkehr wird ermächtigt, Rechtsverordn
 
 1. nach näherer Bestimmung durch Rechtsverordnung (§ 47 Nummer 1 und 1a) Daten über Beschaffenheit, Ausrüstung, Identifizierungsmerkmale, Zulassungsmerkmale, Prüfung und Untersuchung einschließlich der durchführenden Stelle und einer Kennung für die Feststellung des für die Durchführung der Prüfung oder Untersuchung Verantwortlichen, Kennzeichnung und Papiere des Fahrzeugs sowie über tatsächliche und rechtliche Verhältnisse in Bezug auf das Fahrzeug, insbesondere auch über die Haftpflichtversicherung, die Kraftfahrzeugbesteuerung des Fahrzeugs und die Verwertung oder Nichtentsorgung des Fahrzeugs als Abfall im Inland (Fahrzeugdaten), sowie
 
-2. Daten über denjenigen, dem ein Kennzeichen für das Fahrzeug zugeteilt oder ausgegeben wird (Halterdaten), und zwara)bei natürlichen Personen:Familienname, Geburtsname, Vornamen, vom Halter für die Zuteilung oder die Ausgabe des Kennzeichens angegebener Ordens- oder Künstlername, Tag sowie Staat und Ort der Geburt, Geschlecht, Anschrift; bei Fahrzeugen mit Versicherungskennzeichen entfällt die Speicherung von Geburtsnamen, Ort der Geburt und Geschlecht des Halters,b)bei juristischen Personen und Behörden:Name oder Bezeichnung und Anschrift undc)bei Vereinigungen:benannter Vertreter mit den Angaben nach Buchstabe a oder b und gegebenenfalls Name der Vereinigung. bei natürlichen Personen: Familienname, Geburtsname, Vornamen, vom Halter für die Zuteilung oder die Ausgabe des Kennzeichens angegebener Ordens- oder Künstlername, Tag sowie Staat und Ort der Geburt, Geschlecht, Anschrift; bei Fahrzeugen mit Versicherungskennzeichen entfällt die Speicherung von Geburtsnamen, Ort der Geburt und Geschlecht des Halters, bei juristischen Personen und Behörden: Name oder Bezeichnung und Anschrift und bei Vereinigungen: benannter Vertreter mit den Angaben nach Buchstabe a oder b und gegebenenfalls Name der Vereinigung.
+2. Daten über denjenigen, dem ein Kennzeichen für das Fahrzeug zugeteilt oder ausgegeben wird (Halterdaten), und zwar
+
+a) bei natürlichen Personen:
+
+Familienname, Geburtsname, Vornamen, vom Halter für die Zuteilung oder die Ausgabe des Kennzeichens angegebener Ordens- oder Künstlername, Tag sowie Staat und Ort der Geburt, Geschlecht, Anschrift; bei Fahrzeugen mit Versicherungskennzeichen entfällt die Speicherung von Geburtsnamen, Ort der Geburt und Geschlecht des Halters,
+
+b) bei juristischen Personen und Behörden:
+
+Name oder Bezeichnung und Anschrift und
+
+c) bei Vereinigungen:
+
+benannter Vertreter mit den Angaben nach Buchstabe a oder b und gegebenenfalls Name der Vereinigung.
+
+Im örtlichen und im Zentralen Fahrzeugregister werden zur Erfüllung der in § 32 genannten Aufgaben außerdem Daten über denjenigen gespeichert, an den ein Fahrzeug mit einem amtlichen Kennzeichen veräußert wurde (Halterdaten), und zwar
+
+a) bei natürlichen Personen:
+
+Familienname, Vornamen und Anschrift,
+
+b) bei juristischen Personen und Behörden:
+
+Name oder Bezeichnung und Anschrift und
+
+c) bei Vereinigungen:
+
+benannter Vertreter mit den Angaben nach Buchstabe a oder b und gegebenenfalls Name der Vereinigung.
 
 (2) Im örtlichen und im Zentralen Fahrzeugregister werden über beruflich Selbständige, denen ein amtliches Kennzeichen für ein Fahrzeug zugeteilt wird, für die Aufgaben nach § 32 Abs. 1 Nr. 4 und 5 Berufsdaten gespeichert, und zwar
 
@@ -1390,6 +1839,8 @@ Das Bundesministerium für Digitales und Verkehr wird ermächtigt, Rechtsverordn
 
 2. die nach § 33 Abs. 1 Satz 1 Nr. 2 zu speichernden Halterdaten
 
+mitzuteilen und auf Verlangen nachzuweisen. Zur Mitteilung und zum Nachweis der Daten über die Haftpflichtversicherung ist gegenüber der Zulassungsbehörde auch der jeweilige Versicherer befugt. Die Zulassungsbehörde kann durch Einholung von Auskünften aus dem Melderegister die Richtigkeit und Vollständigkeit der vom Antragsteller mitgeteilten Daten überprüfen.
+
 (2) Wer die Zuteilung eines amtlichen Kennzeichens für ein Fahrzeug beantragt, hat der Zulassungsbehörde außerdem die Daten über Beruf oder Gewerbe (Wirtschaftszweig) mitzuteilen, soweit sie nach § 33 Abs. 2 zu speichern sind.
 
 (3) Wird ein Fahrzeug veräußert, für das ein amtliches Kennzeichen zugeteilt ist, so hat der Veräußerer der Zulassungsbehörde, die dieses Kennzeichen zugeteilt hat, die in § 33 Abs. 1 Satz 2 aufgeführten Daten des Erwerbers (Halterdaten) mitzuteilen. Die Mitteilung ist nicht erforderlich, wenn der neue Eigentümer bereits seiner Meldepflicht nach Absatz 4 nachgekommen ist.
@@ -1401,6 +1852,8 @@ Das Bundesministerium für Digitales und Verkehr wird ermächtigt, Rechtsverordn
 1. das Nichtbestehen oder die Beendigung des Versicherungsverhältnisses über die vorgeschriebene Haftpflichtversicherung für das betreffende Fahrzeug oder
 
 2. die Halterdaten, sofern die Zulassungsbehörde dem Versicherer gegenüber dargelegt hat, dass sie die Mitteilung dieser Daten zur Erfüllung ihrer gesetzlichen Aufgaben für erforderlich hält.
+
+Die Versicherer haben dem Kraftfahrt-Bundesamt im Rahmen der Zulassung von Fahrzeugen mit Versicherungskennzeichen die erforderlichen Fahrzeugdaten nach näherer Bestimmung durch Rechtsverordnung (§ 47 Nummer 2) und die Halterdaten nach § 33 Absatz 1 Satz 1 Nummer 2 sowie jede Änderung dieser Daten mitzuteilen.
 
 (6) Die Technischen Prüfstellen, amtlich anerkannten Überwachungsorganisationen und anerkannten Kraftfahrzeugwerkstätten, soweit diese Werkstätten Sicherheitsprüfungen durchführen, haben dem Kraftfahrt-Bundesamt nach näherer Bestimmung durch Rechtsverordnung auf Grund des § 47 Nummer 1a die nach § 33 Absatz 1 Satz 1 Nummer 1 zu speichernden oder zu einer Änderung oder Löschung einer Eintragung führenden Daten über Prüfungen und Untersuchungen einschließlich der durchführenden Stellen und Kennungen zur Feststellung der für die Durchführung der Prüfung oder Untersuchung Verantwortlichen zu übermitteln. Im Fall der anerkannten Kraftfahrzeugwerkstätten erfolgt die Übermittlung über Kopfstellen; im Fall der Technischen Prüfstellen und anerkannten Überwachungsorganisationen kann die Übermittlung über Kopfstellen erfolgen. Eine Speicherung der nach Satz 2 zur Übermittlung an das Kraftfahrt-Bundesamt erhaltenen Daten bei den Kopfstellen erfolgt ausschließlich zu diesem Zweck. Nach erfolgter Übermittlung haben die Kopfstellen die nach Satz 3 gespeicherten Daten unverzüglich, bei elektronischer Speicherung automatisiert, zu löschen.
 
@@ -1440,29 +1893,55 @@ Das Bundesministerium für Digitales und Verkehr wird ermächtigt, Rechtsverordn
 
 16. zur Erfüllung der den Behörden der Zollverwaltung in § 2 Absatz 1 des Schwarzarbeitsbekämpfungsgesetzes übertragenen Prüfungsaufgaben,
 
-17. zur Durchführung eines Vollstreckungsverfahrens an die für die Vollstreckung nach dem Verwaltungs-Vollstreckungsgesetz oder nach den Verwaltungsvollstreckungsgesetzen der Länder zuständige Behörde, wenn der Vollstreckungsschuldner als Halter des Fahrzeugs eingetragen ist, kein Grund zu der Annahme besteht, dass dadurch schutzwürdige Interessen des Betroffenen beeinträchtigt werden, und a)die Ladung zu dem Termin zur Abgabe der Vermögensauskunft an den Vollstreckungsschuldner nicht zustellbar ist und aa)die Anschrift, unter der die Zustellung ausgeführt werden sollte, mit der Anschrift übereinstimmt, die von einer der in § 755 Absatz 1 und 2 der Zivilprozessordnung genannten Stellen innerhalb von drei Monaten vor oder nach dem Zustellungsversuch mitgeteilt wurde, oderbb)die Meldebehörde nach dem Zustellungsversuch die Auskunft erteilt, dass ihr keine derzeitige Anschrift des Vollstreckungsschuldners bekannt ist, odercc)die Meldebehörde innerhalb von drei Monaten vor Erlass der Vollstreckungsanordnung die Auskunft erteilt hat, dass ihr keine derzeitige Anschrift des Vollstreckungsschuldners bekannt ist;b)der Vollstreckungsschuldner seiner Pflicht zur Abgabe der Vermögensauskunft in dem dem Ersuchen zugrundeliegenden Vollstreckungsverfahren nicht nachkommt oderc)bei einer Vollstreckung in die in der Vermögensauskunft aufgeführten Vermögensgegenstände eine vollständige Befriedigung der Forderung nicht zu erwarten ist, die Ladung zu dem Termin zur Abgabe der Vermögensauskunft an den Vollstreckungsschuldner nicht zustellbar ist und aa)die Anschrift, unter der die Zustellung ausgeführt werden sollte, mit der Anschrift übereinstimmt, die von einer der in § 755 Absatz 1 und 2 der Zivilprozessordnung genannten Stellen innerhalb von drei Monaten vor oder nach dem Zustellungsversuch mitgeteilt wurde, oderbb)die Meldebehörde nach dem Zustellungsversuch die Auskunft erteilt, dass ihr keine derzeitige Anschrift des Vollstreckungsschuldners bekannt ist, odercc)die Meldebehörde innerhalb von drei Monaten vor Erlass der Vollstreckungsanordnung die Auskunft erteilt hat, dass ihr keine derzeitige Anschrift des Vollstreckungsschuldners bekannt ist; die Anschrift, unter der die Zustellung ausgeführt werden sollte, mit der Anschrift übereinstimmt, die von einer der in § 755 Absatz 1 und 2 der Zivilprozessordnung genannten Stellen innerhalb von drei Monaten vor oder nach dem Zustellungsversuch mitgeteilt wurde, oder die Meldebehörde nach dem Zustellungsversuch die Auskunft erteilt, dass ihr keine derzeitige Anschrift des Vollstreckungsschuldners bekannt ist, oder die Meldebehörde innerhalb von drei Monaten vor Erlass der Vollstreckungsanordnung die Auskunft erteilt hat, dass ihr keine derzeitige Anschrift des Vollstreckungsschuldners bekannt ist; der Vollstreckungsschuldner seiner Pflicht zur Abgabe der Vermögensauskunft in dem dem Ersuchen zugrundeliegenden Vollstreckungsverfahren nicht nachkommt oder bei einer Vollstreckung in die in der Vermögensauskunft aufgeführten Vermögensgegenstände eine vollständige Befriedigung der Forderung nicht zu erwarten ist,
+17. zur Durchführung eines Vollstreckungsverfahrens an die für die Vollstreckung nach dem Verwaltungs-Vollstreckungsgesetz oder nach den Verwaltungsvollstreckungsgesetzen der Länder zuständige Behörde, wenn der Vollstreckungsschuldner als Halter des Fahrzeugs eingetragen ist, kein Grund zu der Annahme besteht, dass dadurch schutzwürdige Interessen des Betroffenen beeinträchtigt werden, und
+
+a) die Ladung zu dem Termin zur Abgabe der Vermögensauskunft an den Vollstreckungsschuldner nicht zustellbar ist und
+
+aa) die Anschrift, unter der die Zustellung ausgeführt werden sollte, mit der Anschrift übereinstimmt, die von einer der in § 755 Absatz 1 und 2 der Zivilprozessordnung genannten Stellen innerhalb von drei Monaten vor oder nach dem Zustellungsversuch mitgeteilt wurde, oder
+
+bb) die Meldebehörde nach dem Zustellungsversuch die Auskunft erteilt, dass ihr keine derzeitige Anschrift des Vollstreckungsschuldners bekannt ist, oder
+
+cc) die Meldebehörde innerhalb von drei Monaten vor Erlass der Vollstreckungsanordnung die Auskunft erteilt hat, dass ihr keine derzeitige Anschrift des Vollstreckungsschuldners bekannt ist;
+
+b) der Vollstreckungsschuldner seiner Pflicht zur Abgabe der Vermögensauskunft in dem dem Ersuchen zugrundeliegenden Vollstreckungsverfahren nicht nachkommt oder
+
+c) bei einer Vollstreckung in die in der Vermögensauskunft aufgeführten Vermögensgegenstände eine vollständige Befriedigung der Forderung nicht zu erwarten ist,
 
 18. zur Überprüfung der Einhaltung von Verkehrsbeschränkungen und Verkehrsverboten, die aufgrund des § 40 des Bundes-Immissionsschutzgesetzes nach Maßgabe der straßenverkehrsrechtlichen Vorschriften angeordnet worden oder aufgrund straßenverkehrsrechtlicher Vorschriften zum Schutz der Wohnbevölkerung oder der Bevölkerung vor Abgasen ergangen sind,
 
-19. zur Überprüfung und Ergänzung der Angaben in Anträgen und Verwendungsnachweisen zu einer Förderung hinsichtlich der Einhaltung der Regelungen über die Förderung des Absatzes von elektrisch betriebenen Fahrzeugen (Umweltbonus)
+19. zur Überprüfung und Ergänzung der Angaben in Anträgen und Verwendungsnachweisen zu einer Förderung hinsichtlich der Einhaltung der Regelungen über die Förderung des Absatzes von elektrisch betriebenen Fahrzeugen,
 
-20. für die in § 98 Absatz 1a Satz 1 der Insolvenzordnung genannten Zwecke, soweit kein Grund zu der Annahme besteht, dass dadurch schutzwürdige Interessen des Betroffenen beeinträchtigt werden oder
+20. für die in § 98 Absatz 1a Satz 1 der Insolvenzordnung genannten Zwecke, soweit kein Grund zu der Annahme besteht, dass dadurch schutzwürdige Interessen des Betroffenen beeinträchtigt werden,
 
-21. für Maßnahmen nach dem Außenwirtschaftsgesetz, dem Sanktionsdurchsetzungsgesetz oder den jeweils auf den genannten Gesetzen beruhenden Rechtsvorschriften
+21. für Maßnahmen nach dem Außenwirtschaftsgesetz, dem Sanktionsdurchsetzungsgesetz oder den jeweils auf den genannten Gesetzen beruhenden Rechtsvorschriften,
 
-22. für das Ausstellen von Parkausweisen für Bewohner städtischer Quartiere mit erheblichem Parkraummangel.
+22. für die Erteilung von Parkberechtigungen in Gebieten nach § 6 Absatz 1 Satz 1 Nummer 15 Buchstabe b,
+
+23. zur Überprüfung der vom Betreiber eines Ladepunktes oder von einer von ihm bestimmten Person dem Umweltbundesamt mitgeteilten energetischen Menge des elektrischen Stroms, der zur Verwendung in Kraftfahrzeugen entnommen wurde und auf die Erfüllung der Verpflichtung zur Minderung der Treibhausgasemissionen angerechnet werden kann, und zur Ausstellung der Bescheinigung über diese Menge nach § 8 Absatz 2 der Verordnung zur Festlegung weiterer Bestimmungen zur Treibhausgasminderung bei Kraftstoffen vom 8. Dezember 2017 (BGBl. I S. 3892), die zuletzt durch Artikel 1 der Verordnung vom 25. November 2024 (BGBl. 2024 I Nr. 367) geändert worden ist, oder
+
+24. zur Untersuchung von Straßenverkehrsunfällen nach § 63f.
 
 (1a) Die nach § 33 Absatz 1 Nummer 1 gespeicherten Daten über Beschaffenheit, Ausrüstung und Identifizierungsmerkmale von Fahrzeugen dürfen den Zentralen Leitstellen für Brandschutz, Katastrophenschutz und Rettungsdienst, wenn dies für Zwecke nach § 32 Absatz 2 Nummer 3 erforderlich ist, zur Rettung von Unfallopfern übermittelt werden.
 
 (2) Die nach § 33 Absatz 1 gespeicherten Fahrzeugdaten und Halterdaten dürfen, soweit dies jeweils erforderlich ist, übermittelt werden
 
-1. für die Zwecke des § 32 Absatz 1 Nummer 1 an Inhaber von Betriebserlaubnissen für Fahrzeuge, an Fahrzeughersteller oder an für den Mangel verantwortliche Teilehersteller, Werkstätten oder sonstige Produktverantwortliche, um Folgendes zu ermöglichen: a)Rückrufmaßnahmen zur Beseitigung von sicherheitsgefährdenden Mängeln an bereits ausgelieferten Fahrzeugen,b)Rückrufmaßnahmen zur Beseitigung von für die Umwelt erheblichen Mängeln an bereits ausgelieferten Fahrzeugen oderc)Rückrufmaßnahmen, die die Typgenehmigungsbehörde oder die Marktüberwachungsbehörde zur Beseitigung von sonstigen Unvorschriftsmäßigkeiten an bereits ausgelieferten Fahrzeugen für erforderlich erachtet, Rückrufmaßnahmen zur Beseitigung von sicherheitsgefährdenden Mängeln an bereits ausgelieferten Fahrzeugen, Rückrufmaßnahmen zur Beseitigung von für die Umwelt erheblichen Mängeln an bereits ausgelieferten Fahrzeugen oder Rückrufmaßnahmen, die die Typgenehmigungsbehörde oder die Marktüberwachungsbehörde zur Beseitigung von sonstigen Unvorschriftsmäßigkeiten an bereits ausgelieferten Fahrzeugen für erforderlich erachtet,
+1. für die Zwecke des § 32 Absatz 1 Nummer 1 oder 9 an Inhaber von Betriebserlaubnissen für Fahrzeuge, an Fahrzeughersteller oder an verantwortliche Teilehersteller, Werkstätten oder sonstige Produktverantwortliche, um Folgendes zu ermöglichen oder zu unterstützen:
+
+a) fahrzeugbezogene Maßnahmen einschließlich Rückrufe zur Beseitigung von sicherheitsgefährdenden Mängeln an bereits ausgelieferten Fahrzeugen,
+
+b) fahrzeugbezogene Maßnahmen einschließlich Rückrufe zur Beseitigung von für die Umwelt erheblichen Mängeln an bereits ausgelieferten Fahrzeugen,
+
+c) fahrzeugbezogene Maßnahmen einschließlich Rückrufe, die die Typgenehmigungsbehörde oder die Marktüberwachungsbehörde zur Beseitigung von sonstigen Unvorschriftsmäßigkeiten an bereits ausgelieferten Fahrzeugen für erforderlich erachtet,
+
+d) die Erfüllung unionsrechtlicher Meldepflichten,
 
 2. für die Zwecke des § 32 Absatz 1 Nummer 6 an Fahrzeughersteller und Importeure von Fahrzeugen sowie an deren Rechtsnachfolger zur Überprüfung der Angaben über die Verwertung des Fahrzeugs nach dem Altfahrzeugrecht,
 
 3. für die Zwecke des § 32 Absatz 1 Nummer 2 an Versicherer zur Gewährleistung des vorgeschriebenen Versicherungsschutzes oder
 
 4. für die Zwecke des § 32 Absatz 1 Nummer 1 unmittelbar oder über Kopfstellen an Technische Prüfstellen und amtlich anerkannte Überwachungsorganisationen sowie über Kopfstellen an anerkannte Kraftfahrzeugwerkstätten, soweit diese Werkstätten Sicherheitsprüfungen durchführen, für die Durchführung der regelmäßigen Untersuchungen und Prüfungen, um die Verkehrssicherheit der Fahrzeuge und den Schutz der Verkehrsteilnehmer zu gewährleisten; § 34 Absatz 6 Satz 3 und 4 gilt entsprechend.
+
+Bei Übermittlungen nach Satz 1 Nummer 4 erfolgt eine Speicherung der Daten bei den Kopfstellen ausschließlich zum Zweck der Übermittlung an Technische Prüfstellen, amtlich anerkannte Überwachungsorganisationen und anerkannte Kraftfahrzeugwerkstätten, soweit diese Werkstätten Sicherheitsprüfungen durchführen. Nach erfolgter Übermittlung haben die Kopfstellen die nach Satz 2 gespeicherten Daten unverzüglich, bei elektronischer Speicherung automatisiert, zu löschen.
 
 (2a) Die nach § 33 Absatz 3 gespeicherten Daten über die Fahrtenbuchauflagen dürfen
 
@@ -1472,11 +1951,27 @@ Das Bundesministerium für Digitales und Verkehr wird ermächtigt, Rechtsverordn
 
 3. den hierfür zuständigen Behörden oder Gerichten zur Verfolgung von Straftaten oder von Ordnungswidrigkeiten nach § 24 Absatz 1, § 24a oder § 24c
 
+jeweils im Einzelfall übermittelt werden.
+
 (3) Die Übermittlung von Fahrzeugdaten und Halterdaten zu anderen Zwecken als der Feststellung oder Bestimmung von Haltern oder Fahrzeugen (§ 32 Abs. 2) ist, unbeschadet der Absätze 4, 4a bis 4c unzulässig, es sei denn, die Daten sind
 
-1. unerlässlich zura)Verfolgung von Straftaten oder zur Vollstreckung oder zum Vollzug von Strafen,b)Abwehr einer im Einzelfall bestehenden Gefahr für die öffentliche Sicherheit,c)Erfüllung der den Verfassungsschutzbehörden, dem Militärischen Abschirmdienst und dem Bundesnachrichtendienst durch Gesetz übertragenen Aufgaben,d)Erfüllung der gesetzlichen Mitteilungspflichten zur Sicherung des Steueraufkommens nach § 93 der Abgabenordnung, soweit diese Vorschrift unmittelbar anwendbar ist, odere)Erfüllung gesetzlicher Mitteilungspflichten nach § 118 Abs. 4 Satz 4 Nr. 6 des Zwölften Buches Sozialgesetzbuch, Verfolgung von Straftaten oder zur Vollstreckung oder zum Vollzug von Strafen, Abwehr einer im Einzelfall bestehenden Gefahr für die öffentliche Sicherheit, Erfüllung der den Verfassungsschutzbehörden, dem Militärischen Abschirmdienst und dem Bundesnachrichtendienst durch Gesetz übertragenen Aufgaben, Erfüllung der gesetzlichen Mitteilungspflichten zur Sicherung des Steueraufkommens nach § 93 der Abgabenordnung, soweit diese Vorschrift unmittelbar anwendbar ist, oder Erfüllung gesetzlicher Mitteilungspflichten nach § 118 Abs. 4 Satz 4 Nr. 6 des Zwölften Buches Sozialgesetzbuch, und
+1. unerlässlich zur
+
+a) Verfolgung von Straftaten oder zur Vollstreckung oder zum Vollzug von Strafen,
+
+b) Abwehr einer im Einzelfall bestehenden Gefahr für die öffentliche Sicherheit,
+
+c) Erfüllung der den Verfassungsschutzbehörden, dem Militärischen Abschirmdienst und dem Bundesnachrichtendienst durch Gesetz übertragenen Aufgaben,
+
+d) Erfüllung der gesetzlichen Mitteilungspflichten zur Sicherung des Steueraufkommens nach § 93 der Abgabenordnung, soweit diese Vorschrift unmittelbar anwendbar ist, oder
+
+e) Erfüllung gesetzlicher Mitteilungspflichten nach § 118 Abs. 4 Satz 4 Nr. 6 des Zwölften Buches Sozialgesetzbuch,
+
+und
 
 2. auf andere Weise nicht oder nicht rechtzeitig oder nur mit unverhältnismäßigem Aufwand zu erlangen.
+
+Die ersuchende Behörde hat Aufzeichnungen über das Ersuchen mit einem Hinweis auf dessen Anlass zu führen. Die Aufzeichnungen sind gesondert aufzubewahren, durch technische und organisatorische Maßnahmen zu sichern und am Ende des Kalenderjahres, das dem Jahr der Erstellung der Aufzeichnung folgt, zu vernichten. Die Aufzeichnungen dürfen nur zur Kontrolle der Zulässigkeit der Übermittlungen verwertet werden, es sei denn, es liegen Anhaltspunkte dafür vor, dass ihre Verwertung zur Aufklärung oder Verhütung einer schwerwiegenden Straftat gegen Leib, Leben oder Freiheit einer Person führen kann und die Aufklärung oder Verhütung ohne diese Maßnahme aussichtslos oder wesentlich erschwert wäre.
 
 (4) Auf Ersuchen des Bundeskriminalamtes kann das Kraftfahrt-Bundesamt die im Zentralen Fahrzeugregister gespeicherten Halterdaten mit dem polizeilichen Fahndungsbestand der mit Haftbefehl gesuchten Personen abgleichen. Die dabei ermittelten Daten gesuchter Personen dürfen dem Bundeskriminalamt übermittelt werden. Das Ersuchen des Bundeskriminalamtes erfolgt durch Übersendung eines Datenträgers.
 
@@ -1489,6 +1984,8 @@ Das Bundesministerium für Digitales und Verkehr wird ermächtigt, Rechtsverordn
 1. dem Gerichtsvollzieher zu den in § 755 der Zivilprozessordnung genannten Zwecken und
 
 2. der für die Vollstreckung nach dem Verwaltungs-Vollstreckungsgesetz oder nach den Verwaltungsvollstreckungsgesetzen der Länder zuständigen Behörde, soweit diese die Angaben nicht durch Anfrage bei der Meldebehörde ermitteln kann, zur Durchführung eines Vollstreckungsverfahrens
+
+die nach § 33 Absatz 1 Satz 1 Nummer 2 gespeicherten Halterdaten, soweit kein Grund zu der Annahme besteht, dass dadurch schutzwürdige Interessen des Betroffenen beeinträchtigt werden.
 
 (5) Die nach § 33 Absatz 1 oder 3 gespeicherten Fahrzeugdaten und Halterdaten dürfen nach näherer Bestimmung durch Rechtsverordnung (§ 47 Nummer 3) regelmäßig übermittelt werden
 
@@ -1506,17 +2003,31 @@ Das Bundesministerium für Digitales und Verkehr wird ermächtigt, Rechtsverordn
 
 (6) Das Kraftfahrt-Bundesamt als übermittelnde Behörde hat Aufzeichnungen zu führen, die die übermittelten Daten, den Zeitpunkt der Übermittlung, den Empfänger der Daten und den vom Empfänger angegebenen Zweck enthalten. Die Aufzeichnungen dürfen nur zur Kontrolle der Zulässigkeit der Übermittlungen verwertet werden, sind durch technische und organisatorische Maßnahmen gegen Missbrauch zu sichern und am Ende des Kalenderhalbjahres, das dem Halbjahr der Übermittlung folgt, zu löschen oder zu vernichten. Bei Übermittlung nach Absatz 5 sind besondere Aufzeichnungen entbehrlich, wenn die Angaben nach Satz 1 aus dem Register oder anderen Unterlagen entnommen werden können. Die Sätze 1 und 2 gelten auch für die Übermittlungen durch das Kraftfahrt-Bundesamt nach den §§ 37 bis 40.
 
+(7) Die Übermittlung nach den Absätzen 1 bis 6 unterbleibt, wenn die Übermittlung bei entsprechendem Abruf auf Grund von § 36 im automatisierten Verfahren erfolgen dürfte.
+
 ### § 36 — Abruf im automatisierten Verfahren
 
-(1) Die Übermittlung nach § 35 Absatz 1 Nummer 1, soweit es sich um Aufgaben nach § 32 Absatz 1 Nummer 1 handelt, aus dem Zentralen Fahrzeugregister
+(1) Die Übermittlung nach § 35 Absatz 1 Nummer 1, soweit es sich um Aufgaben nach § 32 Absatz 1 Nummer 1 oder 9 handelt, oder nach § 35 Absatz 1 Nummer 24 aus dem Zentralen Fahrzeugregister darf durch Abruf im automatisierten Verfahren erfolgen
 
-1. an die Zulassungsbehörden oder
+1. an die Zulassungsbehörden,
 
-2. im Rahmen einer internetbasierten Zulassung an Personen im Sinne des § 6g Absatz 3
+2. im Rahmen einer internetbasierten Zulassung an Personen im Sinne des § 6g Absatz 3,
+
+3. an das Kraftfahrt-Bundesamt oder
+
+4. an die Bundesanstalt für Straßen- und Verkehrswesen.
 
 (2) Die Übermittlung nach § 35 Abs. 1 Nr. 1 bis 5 aus dem Zentralen Fahrzeugregister darf durch Abruf im automatisierten Verfahren erfolgen
 
-1. an die Polizeien des Bundes und der Länder sowie an Dienststellen der Zollverwaltung, soweit sie Befugnisse nach § 10 des Zollverwaltungsgesetzes ausüben oder grenzpolizeiliche Aufgaben wahrnehmen,a)zur Kontrolle, ob die Fahrzeuge einschließlich ihrer Ladung und die Fahrzeugpapiere vorschriftsmäßig sind,b)zur Verfolgung von Ordnungswidrigkeiten nach §§ 24, 24a oder § 24c,c)zur Verfolgung von Straftaten oder zur Vollstreckung oder zum Vollzug von Strafen oderd)zur Abwehr von Gefahren für die öffentliche Sicherheit, zur Kontrolle, ob die Fahrzeuge einschließlich ihrer Ladung und die Fahrzeugpapiere vorschriftsmäßig sind, zur Verfolgung von Ordnungswidrigkeiten nach §§ 24, 24a oder § 24c, zur Verfolgung von Straftaten oder zur Vollstreckung oder zum Vollzug von Strafen oder zur Abwehr von Gefahren für die öffentliche Sicherheit,
+1. an die Polizeien des Bundes und der Länder sowie an Dienststellen der Zollverwaltung, soweit sie Befugnisse nach § 10 des Zollverwaltungsgesetzes ausüben oder grenzpolizeiliche Aufgaben wahrnehmen,
+
+a) zur Kontrolle, ob die Fahrzeuge einschließlich ihrer Ladung und die Fahrzeugpapiere vorschriftsmäßig sind,
+
+b) zur Verfolgung von Ordnungswidrigkeiten nach §§ 24, 24a oder § 24c,
+
+c) zur Verfolgung von Straftaten oder zur Vollstreckung oder zum Vollzug von Strafen oder
+
+d) zur Abwehr von Gefahren für die öffentliche Sicherheit,
 
 1a. an die Verwaltungsbehörden im Sinne des § 26 Abs. 1 für die Verfolgung von Ordnungswidrigkeiten nach § 24 Absatz 1, § 24a oder § 24c,
 
@@ -1524,9 +2035,13 @@ Das Bundesministerium für Digitales und Verkehr wird ermächtigt, Rechtsverordn
 
 2a. an die Behörden der Zollverwaltung zur Verfolgung von Straftaten, die mit einem der in § 2 Absatz 1 des Schwarzarbeitsbekämpfungsgesetzes genannten Prüfgegenstände unmittelbar zusammenhängen, und
 
-3. an die Verfassungsschutzbehörden, den Militärischen Abschirmdienst und den Bundesnachrichtendienst zur Erfüllung ihrer durch Gesetz übertragenen Aufgaben und
+3. an die Verfassungsschutzbehörden, den Militärischen Abschirmdienst und den Bundesnachrichtendienst zur Erfüllung ihrer durch Gesetz übertragenen Aufgaben,
 
-4. an die Zentralstelle für Finanztransaktionsuntersuchungen zur Erfüllung ihrer Aufgaben nach dem Geldwäschegesetz.
+4. an die Zentralstelle für Finanztransaktionsuntersuchungen zur Erfüllung ihrer Aufgaben nach dem Geldwäschegesetz und
+
+5. an die Staatsanwaltschaften zur Erfüllung ihrer Aufgaben als Vermögensabschöpfungsstelle nach Artikel 5 der Richtlinie (EU) 2024/1260 in der Fassung vom 24. April 2024.
+
+Satz 1 gilt entsprechend für den Abruf der örtlich zuständigen Polizeidienststellen der Länder und Verwaltungsbehörden im Sinne des § 26 Abs. 1 aus den jeweiligen örtlichen Fahrzeugregistern.
 
 (2a) Die Übermittlung nach § 35 Absatz 1 Nummer 9 aus dem Zentralen Fahrzeugregister darf durch Abruf im automatisierten Verfahren erfolgen
 
@@ -1556,9 +2071,11 @@ Das Bundesministerium für Digitales und Verkehr wird ermächtigt, Rechtsverordn
 
 (2k) Die Übermittlung nach § 35 Absatz 1 Nummer 20 aus dem Zentralen Fahrzeugregister darf durch Abruf im automatisierten Verfahren an das Insolvenzgericht erfolgen.
 
-(2l) Die Übermittlung nach § 35 Absatz 1 Nummer 21 darf durch Abruf im automatisierten Verfahren an die nach dem Außenwirtschaftsgesetz zuständigen Behörden und an die Zentralstelle zur Sanktionsdurchsetzung erfolgen.
+(2l) Die Übermittlung nach § 35 Absatz 1 Nummer 21 darf durch Abruf im automatisierten Verfahren an die nach dem Außenwirtschaftsgesetz zuständigen Behörden und an die Zentralstelle für Sanktionsdurchsetzung erfolgen.
 
-(2m) Die Übermittlung nach § 35 Absatz 1 Nummer 22 darf durch Abruf im automatisierten Verfahren an die nach Landesrecht für das Ausstellen von Parkausweisen für Bewohner städtischer Quartiere mit erheblichem Parkraummangel zuständigen Behörden erfolgen.
+(2m) Die Übermittlung nach § 35 Absatz 1 Nummer 22 darf durch Abruf im automatisierten Verfahren an die nach Landesrecht für die Erteilung von Parkberechtigungen in Gebieten nach § 6 Absatz 1 Satz 1 Nummer 15 Buchstabe b zuständigen Behörden erfolgen.
+
+(2n) Die Übermittlung nach § 35 Absatz 1 Nummer 23 darf durch Abruf im automatisierten Verfahren an das Umweltbundesamt erfolgen.
 
 (3) Die Übermittlung nach § 35 Abs. 3 Satz 1 aus dem Zentralen Fahrzeugregister darf ferner durch Abruf im automatisierten Verfahren an die Polizeien des Bundes und der Länder zur Verfolgung von Straftaten oder zur Vollstreckung oder zum Vollzug von Strafen oder zur Abwehr einer im Einzelfall bestehenden Gefahr für die öffentliche Sicherheit, an die Zollfahndungsdienststellen zur Verhütung oder Verfolgung von Steuer- und Wirtschaftsstraftaten, an die mit der Steuerfahndung betrauten Dienststellen der Landesfinanzbehörden zur Verhütung oder Verfolgung von Steuerstraftaten sowie an die Verfassungsschutzbehörden, den Militärischen Abschirmdienst und den Bundesnachrichtendienst zur Erfüllung ihrer durch Gesetz übertragenen Aufgaben vorgenommen werden.
 
@@ -1590,19 +2107,23 @@ Das Bundesministerium für Digitales und Verkehr wird ermächtigt, Rechtsverordn
 
 2. ohne die sofortige Einsichtnahme die Erfüllung dieser Aufgaben gefährdet wäre.
 
+Die Polizeidienststelle hat die Tatsache der Einsichtnahme, deren Datum und Anlass sowie den Namen des Einsichtnehmenden aufzuzeichnen; die Aufzeichnungen sind für die Dauer eines Jahres aufzubewahren und nach Ablauf des betreffenden Kalenderjahres zu vernichten. Die Sätze 1 und 2 finden entsprechende Anwendung auf die Einsichtnahme durch die Zollfahndungsämter zur Erfüllung der in Absatz 2 Satz 1 Nr. 2 bezeichneten Aufgaben.
+
 ### § 36a — Automatisiertes Anfrage- und Auskunftsverfahren beim Kraftfahrt-Bundesamt
 
 Die Übermittlung der Daten aus dem Zentralen Fahrzeugregister nach den §§ 35 und 37 darf nach näherer Bestimmung durch Rechtsverordnung nach § 47 Nummer 4a auch in einem automatisierten Anfrage- und Auskunftsverfahren erfolgen. Für die Einrichtung und Durchführung des Verfahrens gilt § 30b Abs. 1 Satz 2, Abs. 2 und 3 entsprechend.
 
 ### § 36b — Abgleich mit den Sachfahndungsdaten des Bundeskriminalamtes
 
-(1) Das Bundeskriminalamt übermittelt regelmäßig dem Kraftfahrt-Bundesamt die im Polizeilichen Informationssystem gespeicherten Daten von Fahrzeugen, Kennzeichen, Fahrzeugpapieren und Führerscheinen, die zur Beweissicherung, Einziehung, Beschlagnahme, Sicherstellung, Eigentumssicherung und Eigentümer- oder Besitzerermittlung ausgeschrieben sind. Die Daten dienen zum Abgleich mit den im Zentralen Fahrzeugregister erfassten Fahrzeugen und Fahrzeugpapieren sowie mit den im Zentralen Fahrerlaubnisregister erfassten Führerscheinen.
+(1) Das Bundeskriminalamt übermittelt regelmäßig dem Kraftfahrt-Bundesamt die im Polizeilichen Informationssystem gespeicherten Daten von Fahrzeugen, Kennzeichen, Fahrzeugpapieren und Führerscheinen, die zur Beweissicherung, Einziehung, Beschlagnahme, Sicherstellung, Eigentumssicherung und Eigentümer- oder Besitzerermittlung ausgeschrieben sind. Die Daten dienen zum Abgleich mit den im Zentralen Fahrzeugregister erfassten Fahrzeugen, Kennzeichen und Fahrzeugpapieren sowie mit den im Zentralen Fahrerlaubnisregister erfassten Führerscheinen und werden als Suchvermerke in diesen Registern gespeichert, bis das Bundeskriminalamt die Beendigung der Ausschreibung entsprechend Satz 1 mitteilt.
 
 (2) Die Übermittlung der Daten nach Absatz 1 darf auch im automatisierten Verfahren erfolgen.
 
+(3) Das Kraftfahrt-Bundesamt teilt der sachbearbeitenden Polizeidienststelle oder der ausschreibenden Behörde etwaige Erkenntnisse aus dem Abgleich oder, sofern dem Register nach dem Abgleich eine Mitteilung oder Anfrage zu einem mit einem Suchvermerk versehenen Fahrzeug, Kennzeichen, Fahrzeugpapier oder Führerschein zugeht, die Bezeichnung und die Anschrift der mitteilenden oder anfragenden Stelle, deren Geschäftszeichen, das Datum der Mitteilung oder der Anfrage und die mitgeteilten Daten mit.
+
 ### § 37 — Übermittlung von Fahrzeugdaten und Halterdaten an Stellen außerhalb des Geltungsbereiches dieses Gesetzes
 
-(1) Die nach § 33 Absatz 1 gespeicherten Fahrzeugdaten und Halterdaten dürfen vom Kraftfahrt-Bundesamt an die zuständigen Stellen anderer Staaten übermittelt werden, soweit dies nach unionsrechtlichen Vorschriften vorgeschrieben ist oder soweit dies
+(1) Die nach § 33 Absatz 1 gespeicherten Fahrzeugdaten und Halterdaten dürfen vom Kraftfahrt-Bundesamt an die zuständigen Stellen anderer Staaten oder an Europol übermittelt werden, soweit dies nach unionsrechtlichen Vorschriften vorgeschrieben ist oder soweit dies
 
 1. für Verwaltungsmaßnahmen auf dem Gebiet des Straßenverkehrs,
 
@@ -1610,7 +2131,9 @@ Die Übermittlung der Daten aus dem Zentralen Fahrzeugregister nach den §§ 35 
 
 3. zur Verfolgung von Zuwiderhandlungen gegen Rechtsvorschriften auf dem Gebiet des Straßenverkehrs oder
 
-4. zur Verfolgung von Straftaten, die im Zusammenhang mit dem Straßenverkehr oder sonst mit Kraftfahrzeugen, Anhängern, Kennzeichen oder Fahrzeugpapieren, Fahrerlaubnissen oder Führerscheinen stehen,
+4. zur Verfolgung von Straftaten, die im Zusammenhang mit dem Straßenverkehr oder sonst mit Kraftfahrzeugen, Anhängern, Kennzeichen oder Fahrzeugpapieren, Fahrerlaubnissen, Führerscheinen oder digitalen Führerscheinen stehen,
+
+erforderlich ist und keine Anhaltspunkte für Zweifel an der Gegenseitigkeit einer solchen Auskunftserteilung hinsichtlich des jeweiligen Anfragegrundes nach den Nummern 1 bis 4 und hinsichtlich der den Anfragegrund begründenden Sachverhalte durch den anderen Staat gegeben sind.
 
 (1a) Nach Maßgabe völkerrechtlicher Verträge zwischen Mitgliedstaaten der Europäischen Union oder mit den anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum, die der Mitwirkung der gesetzgebenden Körperschaften nach Artikel 59 Absatz 2 des Grundgesetzes bedürfen, sowie nach Artikel 12 des Beschlusses des Rates 2008/615/JI vom 23. Juni 2008 (ABl. L 210 vom 6.8.2008, S. 1) dürfen die nach § 33 Absatz 1 gespeicherten Fahrzeugdaten und Halterdaten vom Kraftfahrt-Bundesamt an die zuständigen Stellen dieser Staaten auch übermittelt werden, soweit dies erforderlich ist
 
@@ -1628,7 +2151,7 @@ Die Übermittlung der Daten aus dem Zentralen Fahrzeugregister nach den §§ 35 
 
 ### § 37a — Abruf im automatisierten Verfahren durch Stellen außerhalb des Geltungsbereiches dieses Gesetzes
 
-(1) Durch Abruf im automatisierten Verfahren dürfen aus dem Zentralen Fahrzeugregister für die in § 37 Abs. 1 und 1a genannten Maßnahmen an die hierfür zuständigen öffentlichen Stellen in einem Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum die zu deren Aufgabenerfüllung erforderlichen Daten nach näherer Bestimmung durch Rechtsverordnung nach § 47 Nummer 5b und 5c durch das Kraftfahrt-Bundesamt übermittelt werden. Dieses automatisierte Verfahren setzt jedoch voraus, dass das Europäische Fahrzeug- und Führerschein-Informationssystem oder ein anderes informationstechnisches Verfahren genutzt wird, das vom Kraftfahrt-Bundesamt als mit vertretbarem Aufwand betreibbar beurteilt wird
+(1) Durch Abruf im automatisierten Verfahren dürfen aus dem Zentralen Fahrzeugregister für die in § 37 Abs. 1 und 1a genannten Maßnahmen an die hierfür zuständigen öffentlichen Stellen in einem Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder an Europol die zu deren Aufgabenerfüllung erforderlichen Daten nach näherer Bestimmung durch Rechtsverordnung nach § 47 Nummer 5b und 5c durch das Kraftfahrt-Bundesamt übermittelt werden. Dieses automatisierte Verfahren setzt jedoch voraus, dass das Europäische Fahrzeug- und Führerschein-Informationssystem oder ein anderes informationstechnisches Verfahren genutzt wird, das vom Kraftfahrt-Bundesamt als mit vertretbarem Aufwand betreibbar beurteilt wird
 
 (2) Der Abruf darf nur unter Verwendung von Fahrzeugdaten, bei Abrufen für die in § 37 Abs. 1a genannten Zwecke nur unter Verwendung der vollständigen Fahrzeug-Identifizierungsnummer oder des vollständigen Kennzeichens, erfolgen und sich nur auf ein bestimmtes Fahrzeug oder einen bestimmten Halter richten. Ein unionsrechtlich vorgeschriebener Abruf darf ergänzend zu Satz 1
 
@@ -1636,13 +2159,17 @@ Die Übermittlung der Daten aus dem Zentralen Fahrzeugregister nach den §§ 35 
 
 2. sich auf mehrere Fahrzeuge eines bestimmten Halters oder auf alle aktuellen oder früheren Halter eines bestimmten Fahrzeugs richten,
 
-(3) Der Abruf ist nur zulässig, wenn
+soweit dies unionsrechtlich vorgesehen ist.
+
+(3) Ist ein Abruf nicht nach unionsrechtlichen Vorschriften vorgeschrieben, so ist der Abruf nur zulässig, wenn
 
 1. diese Form der Datenübermittlung unter Berücksichtigung der schutzwürdigen Interessen der betroffenen Personen wegen der Vielzahl der Übermittlungen oder wegen ihrer besonderen Eilbedürftigkeit angemessen ist,
 
 2. der Empfängerstaat die Verordnung (EU) 2016/679 anwendet und
 
 3. die Gegenseitigkeit der Auskunftserteilung im Sinne von § 37 Absatz 1 durch geeignete Mittel sichergestellt ist.
+
+Vorbehaltlich unionsrechtlicher Vorgaben ist § 36 Absatz 5 und 6 sowie Absatz 7 wegen des Anlasses der Abrufe entsprechend anzuwenden.
 
 ### § 37b — Übermittlung von Fahrzeug- und Halterdaten nach der Richtlinie (EU) 2015/413
 
@@ -1691,6 +2218,8 @@ Die Übermittlung der Daten aus dem Zentralen Fahrzeugregister nach den §§ 35 
 12. Rechtsperson,
 
 13. Geburtsort,
+
+wenn dies im Einzelfall für die Erfüllung einer Aufgabe der nationalen Kontaktstelle des anfragenden Mitgliedstaates der Europäischen Union oder der zuständigen Behörde des anfragenden Mitgliedstaates der Europäischen Union erforderlich ist.
 
 ### § 37c — Übermittlung von Fahrzeugdaten und Halterdaten an die Europäische Kommission
 
@@ -1768,6 +2297,8 @@ Das Kraftfahrt-Bundesamt übermittelt zur Erfüllung der Berichtspflicht nach Ar
 
 11. Kraftfahrzeugkennzeichen
 
+durch die Zulassungsbehörde oder durch das Kraftfahrt-Bundesamt zu übermitteln, wenn der Empfänger unter Angabe des betreffenden Kennzeichens oder der betreffenden Fahrzeug-Identifizierungsnummer darlegt, dass er die Daten zur Geltendmachung, Sicherung oder Vollstreckung oder zur Befriedigung oder Abwehr von Rechtsansprüchen im Zusammenhang mit der Teilnahme am Straßenverkehr oder zur Erhebung einer Privatklage wegen im Straßenverkehr begangener Verstöße benötigt (einfache Registerauskunft).
+
 (2) Weitere Fahrzeugdaten und Halterdaten als die nach Absatz 1 zulässigen sind zu übermitteln, wenn der Empfänger unter Angabe von Fahrzeugdaten oder Personalien des Halters glaubhaft macht, dass er
 
 1. die Daten zur Geltendmachung, Sicherung oder Vollstreckung, zur Befriedigung oder Abwehr von Rechtsansprüchen im Zusammenhang mit der Teilnahme am Straßenverkehr, dem Diebstahl, dem sonstigen Abhandenkommen des Fahrzeugs oder zur Erhebung einer Privatklage wegen im Straßenverkehr begangener Verstöße benötigt und
@@ -1778,11 +2309,19 @@ Das Kraftfahrt-Bundesamt übermittelt zur Erfüllung der Berichtspflicht nach Ar
 
 (3) Die in Absatz 1 Nr. 1 bis 5 und 11 angeführten Halterdaten und Fahrzeugdaten dürfen übermittelt werden, wenn der Empfänger unter Angabe von Fahrzeugdaten oder Personalien des Halters glaubhaft macht, dass er
 
-1. die Daten zur Geltendmachung, Sicherung oder Vollstreckunga)von nicht mit der Teilnahme am Straßenverkehr im Zusammenhang stehenden öffentlich-rechtlichen Ansprüchen oderb)von gemäß § 7 des Unterhaltsvorschussgesetzes, § 33 des Zweiten Buches Sozialgesetzbuch oder § 94 des Zwölften Buches Sozialgesetzbuch übergegangenen Ansprüchen von nicht mit der Teilnahme am Straßenverkehr im Zusammenhang stehenden öffentlich-rechtlichen Ansprüchen oder von gemäß § 7 des Unterhaltsvorschussgesetzes, § 33 des Zweiten Buches Sozialgesetzbuch oder § 94 des Zwölften Buches Sozialgesetzbuch übergegangenen Ansprüchen in Höhe von jeweils mindestens 500 Euro benötigt,
+1. die Daten zur Geltendmachung, Sicherung oder Vollstreckung
+
+a) von nicht mit der Teilnahme am Straßenverkehr im Zusammenhang stehenden öffentlich-rechtlichen Ansprüchen oder
+
+b) von gemäß § 7 des Unterhaltsvorschussgesetzes, § 33 des Zweiten Buches Sozialgesetzbuch oder § 94 des Zwölften Buches Sozialgesetzbuch übergegangenen Ansprüchen
+
+in Höhe von jeweils mindestens 500 Euro benötigt,
 
 2. ohne Kenntnis der Daten zur Geltendmachung, Sicherung oder Vollstreckung des Rechtsanspruchs nicht in der Lage wäre und
 
 3. die Daten auf andere Weise entweder nicht oder nur mit unverhältnismäßigem Aufwand erlangen könnte.
+
+§ 35 Abs. 3 Satz 2 und 3 gilt entsprechend. Die Aufzeichnungen dürfen nur zur Kontrolle der Zulässigkeit der Übermittlungen verwendet werden.
 
 (4) Ist der Empfänger eine öffentlich-rechtliche Stelle mit Sitz im Ausland oder handelt er im Namen oder im Auftrag einer solchen Stelle, ist für den Antrag und die Auskunft nur das Kraftfahrt-Bundesamt zuständig.
 
@@ -1792,11 +2331,17 @@ Das Kraftfahrt-Bundesamt übermittelt zur Erfüllung der Berichtspflicht nach Ar
 
 (2) Einer Person darf auf Antrag schriftlich über die zu einem Dritten als Halter im örtlichen oder im Zentralen Fahrzeugregister gespeicherten Fahrzeugdaten unentgeltlich Auskunft erteilt werden, wenn
 
-1. der Antragsteller a)nachweist, dass die Verfügungsbefugnis des Halters über dessen Fahrzeuge gesetzlich oder in Folge gerichtlicher Anordnung auf den Antragsteller übergegangen ist oder auch vom Antragsteller ausgeübt werden kann, undb)glaubhaft macht, dass er die Daten zur Wahrnehmung straßenverkehrsrechtlicher Angelegenheiten des Halters benötigt, nachweist, dass die Verfügungsbefugnis des Halters über dessen Fahrzeuge gesetzlich oder in Folge gerichtlicher Anordnung auf den Antragsteller übergegangen ist oder auch vom Antragsteller ausgeübt werden kann, und glaubhaft macht, dass er die Daten zur Wahrnehmung straßenverkehrsrechtlicher Angelegenheiten des Halters benötigt,
+1. der Antragsteller
+
+a) nachweist, dass die Verfügungsbefugnis des Halters über dessen Fahrzeuge gesetzlich oder in Folge gerichtlicher Anordnung auf den Antragsteller übergegangen ist oder auch vom Antragsteller ausgeübt werden kann, und
+
+b) glaubhaft macht, dass er die Daten zur Wahrnehmung straßenverkehrsrechtlicher Angelegenheiten des Halters benötigt,
 
 2. der Antragsteller die Daten auf andere Weise entweder nicht oder nur mit unverhältnismäßigem Aufwand erlangen könnte und
 
 3. kein Grund zu der Annahme besteht, dass durch die Auskunft schutzwürdige Interessen des Halters beeinträchtigt werden.
+
+Für die sichere Identifizierung bei der Antragstellung und für die elektronische Auskunftserteilung gilt § 30 Absatz 8 Satz 2 und 3 entsprechend; abweichend von § 35 Absatz 6 Satz 4 gilt hinsichtlich der Protokollierung § 36 Absatz 6 entsprechend.
 
 ### § 40 — Übermittlung sonstiger Daten
 
@@ -1806,7 +2351,7 @@ Die nach § 33 Abs. 2 gespeicherten Daten über Beruf und Gewerbe (Wirtschaftszw
 
 (1) Die Anordnung von Übermittlungssperren in den Fahrzeugregistern ist zulässig, wenn erhebliche öffentliche Interessen gegen die Offenbarung der Halterdaten bestehen.
 
-(2) Außerdem sind Übermittlungssperren auf Antrag der betroffenen Person anzuordnen, wenn sie glaubhaft macht, dass durch die Übermittlung ihre schutzwürdigen Interessen beeinträchtigt würden.
+(2) Außerdem sind Übermittlungssperren auf Antrag der betroffenen Person anzuordnen, wenn sie glaubhaft macht, dass durch die Übermittlung ihre schutzwürdigen Interessen beeinträchtigt würden. Eine Übermittlungssperre nach Satz 1 kann befristet werden; die Befristung darf zwei Jahre nicht unterschreiten. Die Übermittlungssperre kann auf Antrag oder von Amts wegen verlängert werden. Die betroffene Person ist vor Aufhebung der Übermittlungssperre zu unterrichten, sofern sie erreichbar ist.
 
 (3) Die Übermittlung trotz bestehender Sperre ist im Einzelfall zulässig, wenn an der Kenntnis der gesperrten Daten ein überwiegendes öffentliches Interesse, insbesondere an der Verfolgung von Straftaten besteht. Vor der Übermittlung ist der betroffenen Person Gelegenheit zur Stellungnahme zu geben, es sei denn, die Anhörung würde dem Zweck der Übermittlung zuwiderlaufen.
 
@@ -1836,17 +2381,49 @@ Die nach § 33 Abs. 2 gespeicherten Daten über Beruf und Gewerbe (Wirtschaftszw
 
 ### § 45 — Anonymisierte Daten
 
-Auf die Verarbeitung von Daten, die keinen Bezug zu einer bestimmten oder bestimmbaren Person ermöglichen, finden die Vorschriften dieses Abschnitts keine Anwendung. Zu den Daten, die einen Bezug zu einer bestimmten oder bestimmbaren Person ermöglichen, gehören auch das Kennzeichen eines Fahrzeugs, die Fahrzeug-Identifizierungsnummer und die Fahrzeugbriefnummer.
+Auf die Verarbeitung von Daten, die keinen Bezug zu einer bestimmten oder bestimmbaren Person ermöglichen, finden die Vorschriften dieses Abschnitts keine Anwendung. Zu den Daten, die einen Bezug zu einer bestimmten oder bestimmbaren Person ermöglichen, gehören auch das Kennzeichen eines Fahrzeugs, die Fahrzeug-Identifizierungsnummer und die Nummer der Zulassungsbescheinigung Teil II.
 
-### § 46
+### § 46 — Auskunft über Fahrzeugdaten unter Verarbeitung personenbezogener Daten
 
-(weggefallen)
+(1) Das Kraftfahrt-Bundesamt darf nach Maßgabe des Satzes 2 Auskünfte unter Verarbeitung der Fahrzeug-Identifizierungsnummer erteilen über
+
+1. Fahrzeugdaten,
+
+a) soweit diese Fahrzeugdaten zugänglich zu machen sind nach Artikel 12 Absatz 2 der Verordnung (EU) 2018/858 oder
+
+b) soweit diese Fahrzeugdaten im Umfang der jeweiligen unionsrechtlichen Übereinstimmungsbescheinigung in einer Fahrzeugdatenbank beim Kraftfahrt-Bundesamt vorhanden sind und Fahrzeugklassen betreffen, die nicht von Buchstabe a umfasst sind,
+
+2. fahrzeugbezogene Maßnahmen
+
+a) im Sinne des § 32 Absatz 3 und deren Durchführungsstand oder
+
+b) im Sinne des § 35 Absatz 2 Satz 1 Nummer 1 Buchstabe a, b oder c, einschließlich Rückrufe, und deren Durchführungsstand.
+
+Das Kraftfahrt-Bundesamt darf die Auskünfte nach Satz 1 zu einem Fahrzeug für diejenige Person elektronisch bereitstellen, die die zugehörige Fahrzeug-Identifizierungsnummer in einer Anwendung auf der Internetseite des Kraftfahrt-Bundesamtes angibt.
+
+(2) Das Kraftfahrt-Bundesamt darf den Zulassungsstatus eines Fahrzeugs in einer zum Zweck der Marktüberwachung oder der Erteilung von Auskünften nach Absatz 1 Satz 1 Nummer 2 geführten Datenbank regelmäßig anhand der Fahrzeug-Identifizierungsnummer mit dem Zentralen Fahrzeugregister abgleichen, um von diesbezüglichen Maßnahmen betroffene Fahrzeuge zu identifizieren.
+
+(3) Enthalten eine fahrzeugbezogene Genehmigung oder eine fahrzeugbezogene Bescheinigung die Angabe von Fahrzeug-Identifizierungsnummern oder des Kennzeichens des Fahrzeugs, so darf das Kraftfahrt-Bundesamt diese Fahrzeug-Identifizierungsnummern und das Kennzeichen als Bestandteil der Genehmigung oder der Bescheinigung verarbeiten, sofern die Verarbeitung der Genehmigung oder der Bescheinigung zur Erfüllung seiner ihm durch eine Rechtsvorschrift zugewiesenen Aufgaben erforderlich ist.
+
+(4) Das Kraftfahrt-Bundesamt darf die Fahrzeug-Identifizierungsnummer zu Zwecken der wissenschaftlichen Forschung oder der amtlichen Statistik erheben, speichern und verwenden, sofern
+
+1. dies zur Erreichung dieser Zwecke erforderlich ist und
+
+2. die Datensätze neben der Fahrzeug-Identifizierungsnummer jeweils nur Angaben nach § 33 Absatz 1 Satz 1 Nummer 1 und Absatz 2 oder Daten der unionsrechtlich vorgeschriebenen Übereinstimmungsbescheinigungen enthalten.
+
+Datensätze nach Satz 1 Nummer 2 sind unverzüglich zu anonymisieren, wenn die Verwendung der Fahrzeug-Identifizierungsnummer als Identifizierungsmerkmal nicht mehr erforderlich ist.
 
 ### § 47 — Verordnungsermächtigungen, Ausführungsvorschriften
 
-Das Bundesministerium für Digitales und Verkehr wird ermächtigt, Rechtsverordnung mit Zustimmung des Bundesrates zu erlassen
+Das Bundesministerium für Verkehr wird ermächtigt, Rechtsverordnung mit Zustimmung des Bundesrates zu erlassen
 
-1. darüber,a)welche im Einzelnen zu bestimmenden Fahrzeugdaten (§ 33 Abs. 1 Satz 1 Nr. 1) undb)welche Halterdaten nach § 33 Abs. 1 Satz 1 Nr. 2 in welchen Fällen der Zuteilung oder Ausgabe des Kennzeichens unter Berücksichtigung der in § 32 genannten Aufgaben welche im Einzelnen zu bestimmenden Fahrzeugdaten (§ 33 Abs. 1 Satz 1 Nr. 1) und welche Halterdaten nach § 33 Abs. 1 Satz 1 Nr. 2 in welchen Fällen der Zuteilung oder Ausgabe des Kennzeichens unter Berücksichtigung der in § 32 genannten Aufgaben im örtlichen und im Zentralen Fahrzeugregister jeweils gespeichert (§ 33 Abs. 1) und zur Speicherung erhoben (§ 34 Abs. 1) werden,
+1. darüber,
+
+a) welche im Einzelnen zu bestimmenden Fahrzeugdaten (§ 33 Abs. 1 Satz 1 Nr. 1) und
+
+b) welche Halterdaten nach § 33 Abs. 1 Satz 1 Nr. 2 in welchen Fällen der Zuteilung oder Ausgabe des Kennzeichens unter Berücksichtigung der in § 32 genannten Aufgaben
+
+im örtlichen und im Zentralen Fahrzeugregister jeweils gespeichert (§ 33 Abs. 1) und zur Speicherung erhoben (§ 34 Abs. 1) werden,
 
 1a. darüber, welche im Einzelnen zu bestimmenden Fahrzeugdaten und Daten über Prüfungen und Untersuchungen einschließlich der durchführenden Stellen und Kennungen zur Feststellung der für die Durchführung der Prüfung oder Untersuchung Verantwortlichen die Technischen Prüfstellen, amtlich anerkannten Überwachungsorganisationen und anerkannten Kraftfahrzeugwerkstätten, soweit diese Werkstätten Sicherheitsprüfungen durchführen, zur Speicherung im Zentralen Fahrzeugregister nach § 34 Absatz 6 mitzuteilen haben, und über die Einzelheiten des Mitteilungs- sowie des Auskunftsverfahrens,
 
@@ -1880,6 +2457,8 @@ Das Bundesministerium für Digitales und Verkehr wird ermächtigt, Rechtsverordn
 
 2. Entscheidungen, die Bestand, Art und Umfang von Fahrerlaubnissen oder sonstige Berechtigungen, ein Fahrzeug zu führen, betreffen.
 
+Abweichend von Satz 1 Nr. 2 darf die zur Erteilung einer Prüfbescheinigung zuständige Stelle Aufzeichnungen über von ihr ausgegebene Bescheinigungen für die Berechtigung zum Führen fahrerlaubnisfreier Fahrzeug führen. Sobald ein örtliches Fahrerlaubnisregister nach Maßgabe des § 65 Absatz 2 Satz 1 nicht mehr geführt werden darf, gilt Satz 1 in Verbindung mit Satz 2 nur noch für die in § 65 Absatz 2a bezeichneten Daten.
+
 (2) Das Kraftfahrt-Bundesamt führt ein Register über Fahrerlaubnisse und die entsprechenden Führerscheine (Zentrales Fahrerlaubnisregister), die von den nach Landesrecht für den Vollzug des Fahrerlaubnisrechtes zuständigen Behörden (Fahrerlaubnisbehörden) erteilt sind.
 
 (3) Bei einer zentralen Herstellung der Führscheine übermittelt die Fahrerlaubnisbehörde dem Hersteller die hierfür notwendigen Daten. Der Hersteller darf ausschließlich zum Nachweis des Verbleibs der Führerscheine alle Führerscheinnummern der hergestellten Führerscheine speichern. Die Speicherung der übrigen im Führerschein enthaltenen Angaben beim Hersteller ist unzulässig, soweit sie nicht ausschließlich und vorübergehend der Herstellung des Führerscheins dient; die Angaben sind anschließend zu löschen. Die Daten nach den Sätzen 1 und 2 dürfen nach näherer Bestimmung durch Rechtsverordnung gemäß § 63 Nummer 1 an das Kraftfahrt-Bundesamt zur Speicherung im Zentralen Fahrerlaubnisregister übermittelt werden; sie sind dort spätestens nach Ablauf von zwölf Monaten zu löschen, sofern dem Amt die Erteilung oder Änderung der Fahrerlaubnis innerhalb dieser Frist nicht mitgeteilt wird; beim Hersteller sind die Daten nach der Übermittlung zu löschen. Vor Eingang der Mitteilung beim Kraftfahrt-Bundesamt über die Erteilung oder Änderung der Fahrerlaubnis darf das Amt über die Daten keine Auskunft erteilen.
@@ -1896,17 +2475,23 @@ Das Bundesministerium für Digitales und Verkehr wird ermächtigt, Rechtsverordn
 
 ### § 50 — Inhalt der Fahrerlaubnisregister
 
-(1) In den örtlichen Fahrerlaubnisregistern und im Zentralen Fahrerlaubnisregister werden gespeichert
+(1) In den örtlichen Fahrerlaubnisregistern und im Zentralen Fahrerlaubnisregister werden gespeichert:
 
 1. Familiennamen, Geburtsnamen, sonstige frühere Namen, Vornamen, Ordens- oder Künstlername, Doktorgrad, Geschlecht, Tag und Ort der Geburt,
 
-2. nach näherer Bestimmung durch Rechtsverordnung gemäß § 63 Nummer 2 Daten über Erteilung und Registrierung (einschließlich des Umtausches oder der Registrierung einer deutschen Fahrerlaubnis im Ausland), Bestand, Art, Umfang, Gültigkeitsdauer, Verlängerung und Änderung der Fahrerlaubnis, Datum des Beginns und des Ablaufs der Probezeit, Nebenbestimmungen zur Fahrerlaubnis, über Führerscheine und deren Geltung einschließlich der Ausschreibung zur Sachfahndung, sonstige Berechtigungen, ein Kraftfahrzeug zu führen, sowie Hinweise auf Eintragungen im Fahreignungsregister, die die Berechtigung zum Führen von Kraftfahrzeugen berühren.
+2. nach näherer Bestimmung durch Rechtsverordnung gemäß § 63 Nummer 2 Daten über Erteilung und Registrierung (einschließlich des Umtausches oder der Registrierung einer deutschen Fahrerlaubnis im Ausland), Bestand, Art, Umfang, Gültigkeitsdauer, Verlängerung und Änderung der Fahrerlaubnis, Datum des Beginns und des Ablaufs der Probezeit, Nebenbestimmungen zur Fahrerlaubnis, über Führerscheine und digitale Führerscheine und deren Geltung einschließlich der Ausschreibung zur Sachfahndung, sonstige Berechtigungen, ein Kraftfahrzeug zu führen, sowie Hinweise auf Eintragungen im Fahreignungsregister, die die Berechtigung zum Führen von Kraftfahrzeugen berühren.
+
+Im Zentralen Fahrerlaubnisregister dürfen zusätzlich zu Satz 1 das Lichtbild und die Unterschrift gespeichert werden.
 
 (2) In den örtlichen Fahrerlaubnisregistern dürfen außerdem gespeichert werden
 
 1. die Anschrift und die E-Mail-Adresse, soweit vom Antragsteller angegeben, der betroffenen Person, Staatsangehörigkeit, Art des Ausweisdokuments sowie
 
-2. nach näherer Bestimmung durch Rechtsverordnung gemäß § 63 Nummer 2 Daten übera)Versagung, Entziehung, Widerruf und Rücknahme der Fahrerlaubnis, Verzicht auf die Fahrerlaubnis, isolierte Sperren, Fahrverbote sowie die Beschlagnahme, Sicherstellung und Verwahrung von Führerscheinen sowie Maßnahmen nach § 2a Abs. 2 und § 4 Absatz 5,b)Verbote oder Beschränkungen, ein Fahrzeug zu führen. Versagung, Entziehung, Widerruf und Rücknahme der Fahrerlaubnis, Verzicht auf die Fahrerlaubnis, isolierte Sperren, Fahrverbote sowie die Beschlagnahme, Sicherstellung und Verwahrung von Führerscheinen sowie Maßnahmen nach § 2a Abs. 2 und § 4 Absatz 5, Verbote oder Beschränkungen, ein Fahrzeug zu führen.
+2. nach näherer Bestimmung durch Rechtsverordnung gemäß § 63 Nummer 2 Daten über
+
+a) Versagung, Entziehung, Widerruf und Rücknahme der Fahrerlaubnis, Verzicht auf die Fahrerlaubnis, isolierte Sperren, Fahrverbote sowie die Beschlagnahme, Sicherstellung und Verwahrung von Führerscheinen sowie Maßnahmen nach § 2a Abs. 2 und § 4 Absatz 5,
+
+b) Verbote oder Beschränkungen, ein Fahrzeug zu führen.
 
 (3) Im Zentralen Fahrerlaubnisregister dürfen zusätzlich zu Absatz 1 der Grund des Erlöschens der Fahrerlaubnis oder einer Fahrerlaubnisklasse, die Dauer der Probezeit einschließlich der Restdauer nach vorzeitiger Beendigung der Probezeit, Beginn und Ende einer Hemmung der Probezeit und die Behörde, die die Unterlagen im Zusammenhang mit dem Erteilen, dem Entziehen oder dem Erlöschen einer Fahrerlaubnis oder Fahrerlaubnisklasse (Fahrerlaubnisakte) führt, gespeichert werden.
 
@@ -1925,6 +2510,8 @@ Die Fahrerlaubnisbehörden teilen dem Kraftfahrt-Bundesamt zur Speicherung im Ze
 2. für die Verfolgung von Ordnungswidrigkeiten und die Vollstreckung von Bußgeldbescheiden und ihren Nebenfolgen nach diesem Gesetz oder
 
 3. für Verwaltungsmaßnahmen auf Grund dieses Gesetzes oder der auf ihm beruhenden Rechtsvorschriften, soweit es um Fahrerlaubnisse, Führerscheine oder sonstige Berechtigungen, ein Fahrzeug zu führen, geht,
+
+zuständig sind, übermittelt werden, soweit dies zur Erfüllung der diesen Stellen obliegenden Aufgaben zu den in § 49 genannten Zwecken jeweils erforderlich ist.
 
 (2) Die in den Fahrerlaubnisregistern gespeicherten Daten dürfen zu den in § 49 Abs. 1 und 2 Nr. 2 genannten Zwecken an die für Verkehrs- und Grenzkontrollen zuständigen Stellen sowie an die für Straßenkontrollen zuständigen Stellen übermittelt werden, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist.
 
@@ -1952,9 +2539,9 @@ Die Fahrerlaubnisbehörden teilen dem Kraftfahrt-Bundesamt zur Speicherung im Ze
 
 2. ohne die sofortige Einsichtnahme die Erfüllung dieser Aufgaben gefährdet wäre.
 
-### § 54 — Automatisiertes Mitteilungs-, Anfrage- und Auskunftsverfahren beim Kraftfahrt-Bundesamt
+Die Polizeidienststelle hat die Tatsache der Einsichtnahme, deren Datum und Anlass sowie den Namen des Einsichtnehmenden aufzuzeichnen; die Aufzeichnungen sind für die Dauer eines Jahres aufzubewahren und nach Ablauf des betreffenden Kalenderjahres zu vernichten.
 
-Die Übermittlung der Daten an das Zentrale Fahrerlaubnisregister und aus dem Zentralen Fahrerlaubnisregister nach den §§ 51, 52 und 55 darf nach näherer Bestimmung durch Rechtsverordnung gemäß § 63 Nummer 5 auch in einem automatisierten Mitteilungs-, Anfrage- und Auskunftsverfahren erfolgen. Für die Einrichtung und Durchführung des Verfahrens gilt § 30b Abs. 1 Satz 2, Abs. 2 und 3 entsprechend. Die Protokolldaten der Mitteilungen sind mit Vollendung des 110. Lebensjahres der betroffenen Person zu löschen.
+### § 54 — (weggefallen)
 
 ### § 55 — Übermittlung von Daten an Stellen außerhalb des Geltungsbereiches dieses Gesetzes
 
@@ -1964,7 +2551,9 @@ Die Übermittlung der Daten an das Zentrale Fahrerlaubnisregister und aus dem Ze
 
 2. zur Verfolgung von Zuwiderhandlungen gegen Rechtsvorschriften auf dem Gebiet des Straßenverkehrs oder
 
-3. zur Verfolgung von Straftaten, die im Zusammenhang mit dem Straßenverkehr oder sonst mit Kraftfahrzeugen oder Anhängern oder Fahrzeugpapieren, Fahrerlaubnissen oder Führerscheinen stehen,
+3. zur Verfolgung von Straftaten, die im Zusammenhang mit dem Straßenverkehr oder sonst mit Kraftfahrzeugen oder Anhängern oder Fahrzeugpapieren, Fahrerlaubnissen, Führerscheinen oder digitalen Führerscheinen stehen,
+
+erforderlich ist.
 
 (2) Der Empfänger ist darauf hinzuweisen, dass die übermittelten Daten nur zu dem Zweck verarbeitet werden dürfen, zu dessen Erfüllung sie ihm übermittelt werden.
 
@@ -1979,6 +2568,8 @@ Die Übermittlung der Daten an das Zentrale Fahrerlaubnisregister und aus dem Ze
 1. diese Form der Datenübermittlung unter Berücksichtigung der schutzwürdigen Interessen der betroffenen Personen wegen der Vielzahl der Übermittlungen oder wegen ihrer besonderen Eilbedürftigkeit angemessen ist und
 
 2. der Empfängerstaat die Verordnung (EU) 2016/679 anwendet.
+
+§ 53 Abs. 2 und 3 sowie Abs. 4 wegen des Anlasses der Abrufe ist entsprechend anzuwenden.
 
 ### § 57 — Übermittlung an und Verwendung durch den Empfänger für wissenschaftliche, statistische und gesetzgeberische Zwecke
 
@@ -2010,11 +2601,15 @@ Einer Privatperson wird auf Antrag schriftlich über den sie betreffenden Inhalt
 
 2. eine amtliche Mitteilung über den Tod der betroffenen Person eingeht.
 
+Die Angaben zur Probezeit werden ein Jahr nach deren Ablauf gelöscht. Satz 1 Nummer 1 gilt nicht für die nach § 50 Absatz 1 Nummer 1 gespeicherten Daten, eine erloschene Fahrerlaubnis oder Fahrerlaubnisklasse, das Datum der jeweiligen Erteilung, das Datum des jeweiligen Erlöschens, den Grund des Erlöschens einer Fahrerlaubnis oder einer Fahrerlaubnisklasse, den Beginn und das Ende der Probezeit, die Dauer der Probezeit einschließlich der Restdauer nach einer vorzeitigen Beendigung, den Beginn und das Ende der Hemmung der Probezeit, die Beschränkungen und Auflagen zur Fahrerlaubnis oder Fahrerlaubnisklasse, die Fahrerlaubnisnummer und die Behörde, die die Fahrerlaubnisakte führt.
+
 (2) Über die in Absatz 1 Satz 1 Nummer 1 genannten Daten darf nach dem Erlöschen der Fahrerlaubnis nur
 
 1. den betroffenen Personen und
 
 2. den Fahrerlaubnisbehörden zur Überprüfung im Verfahren zur Neuerteilung oder Erweiterung einer Fahrerlaubnis
+
+Auskunft erteilt werden.
 
 (3) Soweit die örtlichen Fahrerlaubnisregister Entscheidungen enthalten, die auch im Fahreignungsregister einzutragen sind, gilt für die Löschung § 29 entsprechend. Für die Löschung der übrigen Daten gilt Absatz 1.
 
@@ -2032,7 +2627,7 @@ Einer Privatperson wird auf Antrag schriftlich über den sie betreffenden Inhalt
 
 ### § 63 — Verordnungsermächtigungen, Ausführungsvorschriften
 
-Das Bundesministerium für Digitales und Verkehr wird ermächtigt, Rechtsverordnungen mit Zustimmung des Bundesrates zu erlassen
+Das Bundesministerium für Verkehr wird ermächtigt, Rechtsverordnungen mit Zustimmung des Bundesrates zu erlassen
 
 1. über die Übermittlung der Daten durch den Hersteller von Führerscheinen an das Kraftfahrt-Bundesamt und die dortige Speicherung nach § 48 Abs. 3 Satz 4,
 
@@ -2042,7 +2637,7 @@ Das Bundesministerium für Digitales und Verkehr wird ermächtigt, Rechtsverordn
 
 4. über die Art und den Umfang der zu übermittelnden Daten, die Maßnahmen zur Sicherung gegen Missbrauch und die weiteren Aufzeichnungen beim Abruf im automatisierten Verfahren nach § 53,
 
-5. über die Art und den Umfang der zu übermittelnden Daten und die Maßnahmen zur Sicherung gegen Missbrauch nach § 54,
+5. (weggefallen)
 
 6. darüber, welche Daten durch Abruf im automatisierten Verfahren nach § 56 übermittelt werden dürfen,
 
@@ -2054,9 +2649,9 @@ Das Bundesministerium für Digitales und Verkehr wird ermächtigt, Rechtsverordn
 
 ## VIa.: Datenverarbeitung
 
-### § 63a — Datenverarbeitung bei Kraftfahrzeugen mit hoch- oder vollautomatisierter Fahrfunktion
+### § 63a — Datenverarbeitung bei Kraftfahrzeugen mit automatisierter Fahrfunktion
 
-(1) Kraftfahrzeuge gemäß § 1a speichern die durch ein Satellitennavigationssystem ermittelten Positions- und Zeitangaben, wenn ein Wechsel der Fahrzeugsteuerung zwischen Fahrzeugführer und dem hoch- oder vollautomatisierten System erfolgt. Eine derartige Speicherung erfolgt auch, wenn der Fahrzeugführer durch das System aufgefordert wird, die Fahrzeugsteuerung zu übernehmen oder eine technische Störung des Systems auftritt.
+(1) Kraftfahrzeuge gemäß § 1a speichern die durch ein Satellitennavigationssystem ermittelten Positions- und Zeitangaben, wenn ein Wechsel der Fahrzeugsteuerung zwischen Fahrzeugführer und dem automatisierter System erfolgt. Eine derartige Speicherung erfolgt auch, wenn der Fahrzeugführer durch das System aufgefordert wird, die Fahrzeugsteuerung zu übernehmen oder eine technische Störung des Systems auftritt.
 
 (2) Die gemäß Absatz 1 gespeicherten Daten dürfen den nach Landesrecht für die Ahndung von Verkehrsverstößen zuständigen Behörden auf deren Verlangen übermittelt werden. Die übermittelten Daten dürfen durch diese gespeichert und verwendet werden. Der Umfang der Datenübermittlung ist auf das Maß zu beschränken, das für den Zweck der Feststellung des Absatzes 1 im Zusammenhang mit dem durch diese Behörden geführten Verfahren der eingeleiteten Kontrolle notwendig ist. Davon unberührt bleiben die allgemeinen Regelungen zur Verarbeitung personenbezogener Daten.
 
@@ -2072,13 +2667,15 @@ Das Bundesministerium für Digitales und Verkehr wird ermächtigt, Rechtsverordn
 
 ### § 63b — Verordnungsermächtigungen
 
-Das Bundesministerium für Digitales und Verkehr wird ermächtigt, im Benehmen mit der Beauftragten für den Datenschutz und die Informationsfreiheit, zur Durchführung von § 63a Rechtsverordnungen zu erlassen über
+Das Bundesministerium für Verkehr wird ermächtigt, im Benehmen mit der Beauftragten für den Datenschutz und die Informationsfreiheit, zur Durchführung von § 63a Rechtsverordnungen zu erlassen über
 
 1. die technische Ausgestaltung und den Ort des Speichermediums sowie die Art und Weise der Speicherung gemäß § 63a Absatz 1,
 
 2. den Adressaten der Speicherpflicht nach § 63a Absatz 1,
 
 3. Maßnahmen zur Sicherung der gespeicherten Daten gegen unbefugten Zugriff bei Verkauf des Kraftfahrzeugs.
+
+Rechtsverordnungen nach Satz 1 sind vor Verkündung dem Deutschen Bundestag zur Kenntnis zuzuleiten.
 
 ### § 63c — Datenverarbeitung im Rahmen der Überprüfung der Einhaltung von Verkehrsbeschränkungen und Verkehrsverboten aufgrund immissionsschutzrechtlicher Vorschriften oder aufgrund straßenverkehrsrechtlicher Vorschriften zum Schutz vor Abgasen
 
@@ -2092,6 +2689,8 @@ Das Bundesministerium für Digitales und Verkehr wird ermächtigt, im Benehmen m
 
 4. den Ort und die Zeit der Teilnahme am Verkehr im Gebiet mit Verkehrsbeschränkungen oder Verkehrsverboten.
 
+Eine verdeckte Datenerhebung ist unzulässig.
+
 (2) Die nach Landesrecht zuständige Behörde darf anhand der Daten nach Absatz 1 Satz 1 Nummer 1 beim Zentralen Fahrzeugregister die nach § 33 Absatz 1 Satz 1 Nummer 1 für das jeweilige Fahrzeug gespeicherten und für die Überprüfung der Einhaltung der jeweiligen Verkehrsbeschränkungen und Verkehrsverbote erforderlichen Fahrzeugdaten in dem in § 36 Absatz 2i vorgesehenen Verfahren abrufen, um festzustellen, ob für das Fahrzeug eine Verkehrsbeschränkung oder ein Verkehrsverbot gilt. Der Abruf und die Feststellung haben unverzüglich zu erfolgen.
 
 (3) Die Daten nach Absatz 1 Satz 1 Nummer 1 bis 4 und Absatz 2 dürfen ausschließlich zum Zweck der Verfolgung von diesbezüglichen Ordnungswidrigkeiten an die hierfür zuständige Verwaltungsbehörde übermittelt werden. Diese Datenübermittlung hat unverzüglich nach Abschluss der Prüfung nach Absatz 2 zu erfolgen.
@@ -2102,13 +2701,15 @@ Das Bundesministerium für Digitales und Verkehr wird ermächtigt, im Benehmen m
 
 2. nach der Übermittlung an die in Absatz 3 genannte, für die Verfolgung von diesbezüglichen Ordnungswidrigkeiten zuständige Verwaltungsbehörde, wenn die nach Absatz 2 vorzunehmende Prüfung ergibt, dass das Fahrzeug nicht berechtigt ist, am Verkehr im Gebiet mit Verkehrsbeschränkungen oder Verkehrsverboten teilzunehmen.
 
+Alle Daten sind von der in Absatz 1 genannten Behörde, sofern sie nach den vorgenannten Vorschriften nicht vorher zu löschen sind, spätestens zwei Wochen nach ihrer erstmaligen Erhebung zu löschen.
+
 (5) Für die Löschung der Daten nach Absatz 1 Satz 1 Nummer 1 bis 4 und Absatz 2 durch die für die Verfolgung von diesbezüglichen Ordnungswidrigkeiten zuständige Verwaltungsbehörde gelten die Vorschriften für das Bußgeldverfahren.
 
 (6) Sonstige Regelungen über die Überprüfung der Einhaltung des Straßenverkehrsrechts, insbesondere des Landesrechts, bleiben unberührt.
 
 ### § 63d — Informationen an die Halter
 
-Das Kraftfahrt-Bundesamt darf die nach § 33 Absatz 1 gespeicherten Fahrzeugdaten und Halterdaten im Einvernehmen mit dem Bundesministerium für Digitales und Verkehr zu den in § 32 Absatz 3 genannten Zwecken verwenden und im Einzelfall schriftliche Informationen an die Fahrzeughalter übermitteln, um sie über Maßnahmen im Sinne des § 32 Absatz 3 zu informieren. Das Bundesministerium für Digitales und Verkehr erteilt sein Einvernehmen nach Satz 1, wenn es die jeweilige Maßnahme für geeignet hält, die in § 32 Absatz 3 Nummer 2 genannten Zwecke unter Berücksichtigung der Umstände des Einzelfalls und unter Abwägung dieser Zwecke mit den Interessen der betroffenen Fahrzeughalter angemessen zu fördern. Die Eignung der angemessenen Zweckförderung wird bei staatlich geförderten Maßnahmen vermutet, so dass das Einvernehmen ohne nähere Prüfung erteilt werden darf.
+Das Kraftfahrt-Bundesamt darf die nach § 33 Absatz 1 gespeicherten Fahrzeugdaten und Halterdaten im Einvernehmen mit dem Bundesministerium für Verkehr zu den in § 32 Absatz 3 genannten Zwecken verwenden und im Einzelfall schriftliche Informationen an die Fahrzeughalter übermitteln, um sie über Maßnahmen im Sinne des § 32 Absatz 3 zu informieren. Das Bundesministerium für Verkehr erteilt sein Einvernehmen nach Satz 1, wenn es die jeweilige Maßnahme für geeignet hält, die in § 32 Absatz 3 Nummer 2 genannten Zwecke unter Berücksichtigung der Umstände des Einzelfalls und unter Abwägung dieser Zwecke mit den Interessen der betroffenen Fahrzeughalter angemessen zu fördern. Die Eignung der angemessenen Zweckförderung wird bei staatlich geförderten Maßnahmen vermutet, so dass das Einvernehmen ohne nähere Prüfung erteilt werden darf.
 
 ### § 63e — Datenerhebung, Datenspeicherung und Datenverwendung für das Verkehrsmanagement
 
@@ -2144,9 +2745,25 @@ Das Kraftfahrt-Bundesamt darf die nach § 33 Absatz 1 gespeicherten Fahrzeugdate
 
 (2) Verkehrsmanagement im Sinne dieser Vorschrift ist
 
-1. die Erfassung der Verkehrsstärke und der sonstigen Verkehrssituation einschließlich sicherheitsrelevanter Umfeldsituationen anhand a)der Anzahl der Fahrzeuge,b)der Fahrzeuggeschwindigkeit,c)der Art und Maße des Fahrzeugs,d)der Lenkung, des Beleuchtungs- und des Scheibenwischerstatus des Fahrzeugs,e)der zum Durchfahren eines bestimmten Abschnitts erforderlichen Zeit (Reisezeit),f)abrupter Fahrzeugverzögerungen undg)des Liegenbleibens von Fahrzeugen auf der Fahrbahn sowie der Anzahl der Fahrzeuge, der Fahrzeuggeschwindigkeit, der Art und Maße des Fahrzeugs, der Lenkung, des Beleuchtungs- und des Scheibenwischerstatus des Fahrzeugs, der zum Durchfahren eines bestimmten Abschnitts erforderlichen Zeit (Reisezeit), abrupter Fahrzeugverzögerungen und des Liegenbleibens von Fahrzeugen auf der Fahrbahn sowie
+1. die Erfassung der Verkehrsstärke und der sonstigen Verkehrssituation einschließlich sicherheitsrelevanter Umfeldsituationen anhand
+
+a) der Anzahl der Fahrzeuge,
+
+b) der Fahrzeuggeschwindigkeit,
+
+c) der Art und Maße des Fahrzeugs,
+
+d) der Lenkung, des Beleuchtungs- und des Scheibenwischerstatus des Fahrzeugs,
+
+e) der zum Durchfahren eines bestimmten Abschnitts erforderlichen Zeit (Reisezeit),
+
+f) abrupter Fahrzeugverzögerungen und
+
+g) des Liegenbleibens von Fahrzeugen auf der Fahrbahn sowie
 
 2. die unverzügliche statistische Auswertung der erfassten Daten zum Zwecke der Verkehrslenkung sowie der Verbesserung des Verkehrsflusses und der Verkehrssicherheit.
+
+Die Verarbeitung der Daten zu anderen Zwecken ist unzulässig.
 
 (3) Der jeweils für das Verkehrsmanagement zuständige Straßenbaulastträger oder die abweichend hiervon nach Landesrecht für das Verkehrsmanagement zuständige Behörde hat die in Absatz 1 genannten Daten zu dem in Absatz 2 genannten Zweck
 
@@ -2160,7 +2777,7 @@ Das Kraftfahrt-Bundesamt darf die nach § 33 Absatz 1 gespeicherten Fahrzeugdate
 
 ### § 63f — Verkehrsunfallforschung, Verordnungsermächtigung
 
-(1) Die Bundesanstalt für Straßenwesen darf zum Zweck der Verkehrsunfallforschung die folgenden personenbezogenen Daten der Unfallbeteiligten, der Mitfahrer zum Unfallzeitpunkt und der sonstigen Verletzten nach Maßgabe der Absätze 2 und 3 sowie nach näherer Bestimmung durch Rechtsverordnung nach Absatz 4 Nummer 2 erheben, übermitteln, speichern und verwenden:
+(1) Die Bundesanstalt für Straßen- und Verkehrswesen darf zum Zweck der Verkehrsunfallforschung die folgenden personenbezogenen Daten der Unfallbeteiligten, der Mitfahrer zum Unfallzeitpunkt und der sonstigen Verletzten nach Maßgabe der Absätze 2 und 3 sowie nach näherer Bestimmung durch Rechtsverordnung nach Absatz 4 Nummer 2 erheben, übermitteln, speichern und verwenden:
 
 1. Vornamen, Name, Anschrift, Telefonnummern, Geburtsdatum, Erreichbarkeit in einer medizinischen Versorgungseinrichtung,
 
@@ -2182,13 +2799,51 @@ Das Kraftfahrt-Bundesamt darf die nach § 33 Absatz 1 gespeicherten Fahrzeugdate
 
 2. soweit eine Einwilligung der betroffenen Person gemäß Artikel 4 Nummer 11 der Verordnung (EU) 2016/679 vorliegt.
 
-(3) Die personenbezogenen Daten nach Absatz 1 dürfen von der Bundesanstalt für Straßenwesen ausschließlich für den in Absatz 1 genannten Zweck verarbeitet werden und nur zum Zweck der Erhebung weiterer Daten nach Absatz 1 übermittelt werden. Sie sind unverzüglich nach Erreichen des Erhebungsumfangs in der Unfallakte oder nach sonstiger Beendigung der Erhebung zu anonymisieren. Eine Verarbeitung der personenbezogenen Daten durch Dritte zu anderen Zwecken oder eine Beschlagnahme dieser Daten bei der Bundesanstalt für Straßenwesen nach anderen Rechtsvorschriften ist unzulässig.
+Die Bundesanstalt für Straßen- und Verkehrswesen darf die personenbezogenen Daten nach Absatz 1 Nummer 1 der jeweils betroffenen Person und die amtlichen Kennzeichen der beteiligten Fahrzeuge zunächst ohne Einwilligung bei der Stelle, die den Unfall aufgenommen hat, erheben sowie die erhobenen Daten speichern und verwenden, um die Einwilligung nach Satz 1 Nummer 2 einzuholen. Wird die Einwilligung nicht innerhalb von drei Monaten erteilt oder wird die Einwilligung verweigert, so hat die Bundesanstalt für Straßen- und Verkehrswesen die personenbezogenen Daten der betroffenen Person unverzüglich zu löschen.
 
-(4) Das Bundesministerium für Digitales und Verkehr wird ermächtigt, Rechtsverordnungen zu erlassen über die Verarbeitung von Straßenverkehrs- und Unfalldaten durch die Bundesanstalt für Straßenwesen zum Zweck der Verkehrsunfallforschung, insbesondere über
+(3) Die personenbezogenen Daten nach Absatz 1 dürfen von der Bundesanstalt für Straßen- und Verkehrswesen ausschließlich für den in Absatz 1 genannten Zweck verarbeitet werden und nur zum Zweck der Erhebung weiterer Daten nach Absatz 1 übermittelt werden. Sie sind unverzüglich nach Erreichen des Erhebungsumfangs in der Unfallakte oder nach sonstiger Beendigung der Erhebung zu anonymisieren. Eine Verarbeitung der personenbezogenen Daten durch Dritte zu anderen Zwecken oder eine Beschlagnahme dieser Daten bei der Bundesanstalt für Straßen- und Verkehrswesen nach anderen Rechtsvorschriften ist unzulässig.
+
+(4) Das Bundesministerium für Digitales und Verkehr wird ermächtigt, Rechtsverordnungen zu erlassen über die Verarbeitung von Straßenverkehrs- und Unfalldaten durch die Bundesanstalt für Straßen- und Verkehrswesen zum Zweck der Verkehrsunfallforschung, insbesondere über
 
 1. die Art und den Umfang der zu verarbeitenden nichtpersonenbezogenen Daten und
 
 2. die näheren technischen Bestimmungen der Art und Weise der Erhebung und der sonstigen Verarbeitung der personenbezogenen Daten nach Absatz 1.
+
+### § 63g — Datenverarbeitung zur Kontrolle des ruhenden Verkehrs
+
+(1) Die zuständigen Behörden können bestimmen, dass an Einrichtungen und Vorrichtungen zur Überwachung der Parkzeit das amtliche Kennzeichen des Fahrzeugs anzugeben ist. Sie dürfen zum Zweck der Kontrolle der Parkberechtigung folgende Daten bis zu 24 Stunden nach Ende des Geltungszeitraums der Parkberechtigung automatisiert speichern:
+
+1. das angegebene Kennzeichen und
+
+2. den Geltungsbereich und den Geltungszeitraum der Parkberechtigung.
+
+Die nach Satz 2 gespeicherten Daten sowie die im Rahmen der Erteilung dauerhafter Parkberechtigungen gespeicherten amtlichen Kennzeichen und die Geltungsbereiche und Geltungszeiträume der damit jeweils verbundenen Parkberechtigungen dürfen von den zuständigen Behörden verarbeitet werden, soweit es zur Kontrolle der Parkberechtigung erforderlich ist.
+
+(2) Die zuständigen Behörden dürfen im Rahmen einer stichprobenartigen Überwachung des ruhenden Verkehrs mittels mobiler optisch-elektronischer Einrichtungen (Videokontrolle) folgende Daten zum Zweck der Kontrolle der Parkberechtigung automatisiert erheben, übermitteln und speichern:
+
+1. Bilder des Fahrzeuges, seines amtlichen Kennzeichens und seiner unmittelbaren Umgebung, sofern bei Erstellung der Aufnahmen alle anderen personenbezogenen Daten, insbesondere erkennbare Personen und weitere amtliche Kennzeichen, nach dem Stand der Technik automatisiert unkenntlich gemacht werden,
+
+2. den Standort des Fahrzeugs,
+
+3. das Datum und die Uhrzeit der Kontrolle.
+
+Die nach Satz 1 gespeicherten Daten sind nach der Erhebung unverzüglich automatisiert mit den Daten nach Absatz 1 Satz 2 und 3 abzugleichen und sofort automatisiert zu löschen, wenn der Abgleich zum Ergebnis hat, dass eine Parkberechtigung besteht. Ergibt der Abgleich nach Satz 2 keine Parkberechtigung und wird das Fehlen einer Parkberechtigung mittels Sichtkontrolle des Fahrzeugs durch eine Überwachungskraft innerhalb von 24 Stunden bestätigt, so dürfen die nach Satz 1 gespeicherten Daten und das Ergebnis des Abgleichs zum Zweck der Verfolgung entsprechender Verkehrsordnungswidrigkeiten weiterverarbeitet werden. Anderenfalls sind die nach Satz 1 gespeicherten Daten und das Ergebnis des Abgleichs spätestens 24 Stunden nach dem Abgleich automatisiert zu löschen. Einer Sichtkontrolle nach Satz 3 bedarf es nicht, wenn sichergestellt ist, dass sich der Abgleich nach Satz 2 auf alle in Betracht kommenden Parkberechtigungen erstreckt.
+
+(3) Die zuständigen Behörden dürfen im Rahmen einer stichprobenartigen Überwachung des ruhenden Verkehrs zur automatisierten Ermittlung von Fahrzeugen, die unzulässig an einem Ort oder in einer Weise halten oder parken, die unabhängig von einer Parkberechtigung regelwidrig ist, Videokontrolle einsetzen. Ergibt die Videokontrolle hinreichend sicher einen Verstoß nach Satz 1, so dürfen folgende Daten zum Zweck der Verfolgung entsprechender Verkehrsordnungswidrigkeiten automatisiert verarbeitet werden:
+
+1. Bilder des Fahrzeugs, seines amtlichen Kennzeichens und seiner unmittelbaren Umgebung, sofern bei Erstellung der Aufnahmen alle anderen personenbezogenen Daten, insbesondere erkennbare Personen und weitere amtliche Kennzeichen, nach dem Stand der Technik automatisiert unkenntlich gemacht werden,
+
+2. der Standort des Fahrzeugs,
+
+3. das Datum und die Uhrzeit der Kontrolle.
+
+Ergibt die Videokontrolle lediglich Anhaltspunkte für einen Verstoß nach Satz 1, die erst durch erneute Videokontrolle mit zeitlichem Abstand oder durch Kontrolle einer Überwachungskraft bestätigt werden können, so dürfen die Daten nach Satz 2 mit der Maßgabe erhoben und gespeichert werden, dass das Kennzeichen des betroffenen Fahrzeugs unkenntlich zu machen ist; ein nach dem Stand der Technik erzeugter Hash-Wert des Kennzeichens darf gespeichert werden. Bestätigt sich innerhalb von 24 Stunden nach der Videokontrolle durch erneute Videokontrolle oder durch Kontrolle einer Überwachungskraft ein Verstoß nach Satz 1, so dürfen die Daten nach den Sätzen 2 und 3 zum Zweck der Verfolgung entsprechender Verkehrsordnungswidrigkeiten weiterverarbeitet werden. Anderenfalls sind sie spätestens 24 Stunden nach der Erhebung automatisiert zu löschen.
+
+(4) Die zuständigen Behörden haben über die Abrufe der in Absatz 1 Satz 2 und 3 genannten Daten Aufzeichnungen zu fertigen, welche die bei der Durchführung der Abrufe verwendeten Daten, den Tag und die Uhrzeit der Abrufe, die Kennung der abrufenden Dienststelle und die abgerufenen Daten enthalten müssen. Die zuständigen Behörden haben über die Erhebung, Kombination und Löschung von Daten nach Absatz 2 Satz 1, 2 und 4 sowie nach Absatz 3 Satz 2, 3 und 5 Aufzeichnungen zu fertigen, die das amtliche Kennzeichen oder im Fall von Absatz 3 Satz 3 den Hash-Wert des Kennzeichens, den Standort des Fahrzeugs und das Datum und die Uhrzeit des Verarbeitungsvorgangs enthalten müssen. Die protokollierten Daten dürfen nur für Zwecke der Datenschutzkontrolle, der Datensicherung oder zur Sicherstellung eines ordnungsgemäßen Betriebs der Datenverarbeitungsanlage verwendet werden. Die Protokolldaten sind durch technische und organisatorische Vorkehrungen gegen zweckfremde Verwendung und gegen sonstigen Missbrauch zu schützen und nach 30 Tagen zu löschen.
+
+(5) Eine verdeckte Durchführung der Videokontrolle nach den Absätzen 2 und 3 ist unzulässig. Sowohl die überwachten Gebiete als auch die Durchführung der Videokontrollen einschließlich der dazu eingesetzten Fahrzeuge sind als solche kenntlich zu machen.
+
+(6) Die Verarbeitung der nach den Absätzen 1 bis 4 gespeicherten Daten für andere Zwecke oder zur Profilbildung sowie die Beschlagnahme der Daten nach anderen Rechtsvorschriften sind unzulässig. Nach dieser Vorschrift gespeicherte Daten dürfen in anonymisierter Form für statistische Zwecke und für Zwecke des Verkehrsmanagements verwendet werden.
 
 ## VII.: Gemeinsame Vorschriften, Übergangsbestimmungen
 
@@ -2212,11 +2867,13 @@ Das Kraftfahrt-Bundesamt darf die nach § 33 Absatz 1 gespeicherten Fahrzeugdate
 
 8. Datum und Aktenzeichen des zugrunde liegenden Rechtsakts.
 
+Enthält das Fahreignungsregister oder das Zentrale Fahrerlaubnisregister eine Eintragung über diese Person, so ist der neue Name bei der Eintragung zu vermerken. Eine Mitteilung nach Satz 1 darf nur für den in Satz 2 genannten Zweck verwendet werden. Enthalten die Register keine Eintragung über diese Person, ist die Mitteilung vom Kraftfahrt-Bundesamt unverzüglich zu vernichten.
+
 (2) Unbeschadet anderer landesrechtlicher Regelungen können durch Landesrecht Aufgaben der Zulassung von Kraftfahrzeugen auf die für das Meldewesen zuständigen Behörden übertragen werden, sofern kein neues Kennzeichen erteilt werden muss oder sich die technischen Daten des Fahrzeugs nicht ändern.
 
 (3) Die Vorschriften der Abschnitte IV bis VI sind für den Zugang zu amtlichen Informationen abschließend.
 
-### § 65 — Übergangsbestimmungen
+### § 65 — Übergangsbestimmungen; Anwendungsbestimmungen
 
 (1) Registerauskünfte, Führungszeugnisse, Gutachten und Gesundheitszeugnisse, die sich am 1. Januar 1999 bereits in den Akten befinden, brauchen abweichend von § 2 Abs. 9 Satz 2 bis 4 erst dann vernichtet zu werden, wenn sich die Fahrerlaubnisbehörde aus anderem Anlass mit dem Vorgang befasst. Eine Überprüfung der Akten muss jedoch spätestens bis zum 1. Januar 2014 durchgeführt werden. Anstelle einer Vernichtung der Unterlagen sind die darin enthaltenen Daten zu sperren, wenn die Vernichtung wegen der besonderen Art der Führung der Akten nicht oder nur mit unverhältnismäßigem Aufwand möglich ist.
 
@@ -2228,25 +2885,65 @@ Das Kraftfahrt-Bundesamt darf die nach § 33 Absatz 1 gespeicherten Fahrzeugdate
 
 3. der Fahrerlaubnisbehörde die Daten, die ihr nach § 30 Abs. 1 Nr. 3 und § 52 Abs. 1 Nr. 3 aus den zentralen Registern mitgeteilt werden dürfen, durch Abruf im automatisierten Verfahren mitgeteilt werden können.
 
+Die Fahrerlaubnisbehörden löschen aus ihrem örtlichen Fahrerlaubnisregister spätestens bis zum 31. Dezember 2014 die im Zentralen Fahrerlaubnisregister gespeicherten Daten, nachdem sie sich von der Vollständigkeit und Richtigkeit der in das Zentrale Fahrerlaubnisregister übernommenen Einträge überzeugt haben. Die noch nicht im Zentralen Fahrerlaubnisregister gespeicherten Daten der Fahrerlaubnisbehörden werden bis zur jeweiligen Übernahme im örtlichen Register gespeichert. Maßnahmen der Fahrerlaubnisbehörde nach § 2a Abs. 2 Satz 1 Nr. 1 und 2 und § 4 Absatz 5 Satz 1 Nr. 1 und 2 werden erst dann im Fahreignungsregister gespeichert, wenn eine Speicherung im örtlichen Fahrerlaubnisregister nicht mehr vorgenommen wird.
+
 (2a) Absatz 2 ist nicht auf die Daten anzuwenden, die vor dem 1. Januar 1999 in örtlichen Fahrerlaubnisregistern gespeichert worden sind.
 
 (3) Die Regelungen über das Verkehrszentralregister und das Punktsystem werden in die Regelungen über das Fahreignungsregister und das Fahreignungs-Bewertungssystem nach folgenden Maßgaben überführt:
 
 1. Entscheidungen, die nach § 28 Absatz 3 in der bis zum Ablauf des 30. April 2014 anwendbaren Fassung im Verkehrszentralregister gespeichert worden sind und nach § 28 Absatz 3 in der ab dem 1. Mai 2014 anwendbaren Fassung nicht mehr zu speichern wären, werden am 1. Mai 2014 gelöscht. Für die Feststellung nach Satz 1, ob eine Entscheidung nach § 28 Absatz 3 in der ab dem 1. Mai 2014 anwendbaren Fassung nicht mehr zu speichern wäre, bleibt die Höhe der festgesetzten Geldbuße außer Betracht.
 
-2. Entscheidungen, die nach § 28 Absatz 3 in der bis zum Ablauf des 30. April 2014 anwendbaren Fassung im Verkehrszentralregister gespeichert worden und nicht von Nummer 1 erfasst sind, werden bis zum Ablauf des 30. April 2019 nach den Bestimmungen des § 29 in der bis zum Ablauf des 30. April 2014 anwendbaren Fassung getilgt und gelöscht. Dabei kann eine Ablaufhemmung nach § 29 Absatz 6 Satz 2 in der bis zum Ablauf des 30. April 2014 anwendbaren Fassung nicht durch Entscheidungen, die erst ab dem 1. Mai 2014 im Fahreignungsregister gespeichert werden, ausgelöst werden. Für Entscheidungen wegen Ordnungswidrigkeiten nach § 24a gilt Satz 1 mit der Maßgabe, dass sie spätestens fünf Jahre nach Rechtskraft der Entscheidung getilgt werden. Ab dem 1. Mai 2019 gilt a)für die Berechnung der Tilgungsfrist § 29 Absatz 1 bis 5 in der ab dem 1. Mai 2014 anwendbaren Fassung mit der Maßgabe, dass die nach Satz 1 bisher abgelaufene Tilgungsfrist angerechnet wird,b)für die Löschung § 29 Absatz 6 in der ab dem 1. Mai 2014 anwendbaren Fassung. für die Berechnung der Tilgungsfrist § 29 Absatz 1 bis 5 in der ab dem 1. Mai 2014 anwendbaren Fassung mit der Maßgabe, dass die nach Satz 1 bisher abgelaufene Tilgungsfrist angerechnet wird, für die Löschung § 29 Absatz 6 in der ab dem 1. Mai 2014 anwendbaren Fassung.
+2. Entscheidungen, die nach § 28 Absatz 3 in der bis zum Ablauf des 30. April 2014 anwendbaren Fassung im Verkehrszentralregister gespeichert worden und nicht von Nummer 1 erfasst sind, werden bis zum Ablauf des 30. April 2019 nach den Bestimmungen des § 29 in der bis zum Ablauf des 30. April 2014 anwendbaren Fassung getilgt und gelöscht. Dabei kann eine Ablaufhemmung nach § 29 Absatz 6 Satz 2 in der bis zum Ablauf des 30. April 2014 anwendbaren Fassung nicht durch Entscheidungen, die erst ab dem 1. Mai 2014 im Fahreignungsregister gespeichert werden, ausgelöst werden. Für Entscheidungen wegen Ordnungswidrigkeiten nach § 24a gilt Satz 1 mit der Maßgabe, dass sie spätestens fünf Jahre nach Rechtskraft der Entscheidung getilgt werden. Ab dem 1. Mai 2019 gilt
+
+a) für die Berechnung der Tilgungsfrist § 29 Absatz 1 bis 5 in der ab dem 1. Mai 2014 anwendbaren Fassung mit der Maßgabe, dass die nach Satz 1 bisher abgelaufene Tilgungsfrist angerechnet wird,
+
+b) für die Löschung § 29 Absatz 6 in der ab dem 1. Mai 2014 anwendbaren Fassung.
 
 3. Auf Entscheidungen, die bis zum Ablauf des 30. April 2014 begangene Zuwiderhandlungen ahnden und erst ab dem 1. Mai 2014 im Fahreignungsregister gespeichert werden, sind dieses Gesetz und die auf Grund des § 6 Absatz 1 Nummer 1 Buchstabe s in der bis zum 27. Juli 2021 geltenden Fassung erlassenen Rechtsverordnungen in der ab dem 1. Mai 2014 geltenden Fassung anzuwenden. Dabei sind § 28 Absatz 3 Nummer 3 Buchstabe a Doppelbuchstabe bb und § 28a in der ab dem 1. Mai 2014 geltenden Fassung mit der Maßgabe anzuwenden, dass jeweils anstelle der dortigen Grenze von sechzig Euro die Grenze von vierzig Euro gilt.
 
-4. Personen, zu denen bis zum Ablauf des 30. April 2014 im Verkehrszentralregister eine oder mehrere Entscheidungen nach § 28 Absatz 3 Satz 1 Nummer 1 bis 3 in der bis zum Ablauf des 30. April 2014 anwendbaren Fassung gespeichert worden sind, sind wie folgt in das Fahreignungs-Bewertungssystem einzuordnen: Punktestandvor dem1. Mai 2014Fahreignungs-Bewertungssystem ab dem 1. Mai 2014PunktestandStufe 1 – 31Vormerkung (§ 4 Absatz 4) 4 – 52 6 – 73 8 – 1041: Ermahnung (§ 4 Absatz 5 Satz 1 Nummer 1)11 – 13514 – 1562: Verwarnung (§ 4 Absatz 5 Satz 1 Nummer 2)16 – 177> = 1883: Entzug (§ 4 Absatz 5 Satz 1 Nummer 3) Die am 1. Mai 2014 erreichte Stufe wird für Maßnahmen nach dem Fahreignungs-Bewertungssystem zugrunde gelegt. Die Einordnung nach Satz 1 führt allein nicht zu einer Maßnahme nach dem Fahreignungs-Bewertungssystem.
+4. Personen, zu denen bis zum Ablauf des 30. April 2014 im Verkehrszentralregister eine oder mehrere Entscheidungen nach § 28 Absatz 3 Satz 1 Nummer 1 bis 3 in der bis zum Ablauf des 30. April 2014 anwendbaren Fassung gespeichert worden sind, sind wie folgt in das Fahreignungs-Bewertungssystem einzuordnen:
 
-5. Die Regelungen über Punkteabzüge und Aufbauseminare werden wie folgt überführt: a)Punkteabzüge nach § 4 Absatz 4 Satz 1 und 2 in der bis zum Ablauf des 30. April 2014 anwendbaren Fassung sind vorzunehmen, wenn die Bescheinigung über die Teilnahme an einem Aufbauseminar oder einer verkehrspsychologischen Beratung bis zum Ablauf des 30. April 2014 der nach Landesrecht zuständigen Behörde vorgelegt worden ist. Punkteabzüge nach § 4 Absatz 4 Satz 1 und 2 in der bis zum Ablauf des 30. April 2014 anwendbaren Fassung bleiben bis zur Tilgung der letzten Eintragung wegen einer Straftat oder einer Ordnungswidrigkeit nach § 28 Absatz 3 Nummer 1 bis 3 in der bis zum Ablauf des 30. April 2014 anwendbaren Fassung, längstens aber zehn Jahre ab dem 1. Mai 2014 im Fahreignungsregister gespeichert.b)Bei der Berechnung der Fünfjahresfrist nach § 4 Absatz 7 Satz 2 und 3 sind auch Punkteabzüge zu berücksichtigen, die nach § 4 Absatz 4 Satz 1 und 2 in der bis zum Ablauf des 30. April 2014 anwendbaren Fassung vorgenommen worden sind.c)Aufbauseminare, die bis zum Ablauf des 30. April 2014 nach § 4 Absatz 3 Satz 1 Nummer 2 in der bis zum Ablauf des 30. April 2014 anwendbaren Fassung angeordnet, aber bis zum Ablauf des 30. April 2014 nicht abgeschlossen worden sind, sind bis zum Ablauf des 30. November 2014 nach dem bis zum Ablauf des 30. April 2014 anwendbaren Recht durchzuführen.d)Abweichend von Buchstabe c kann anstelle von Aufbauseminaren, die bis zum Ablauf des 30. April 2014 nach § 4 Absatz 3 Satz 1 Nummer 2 in der bis zum Ablauf des 30. April 2014 anwendbaren Fassung angeordnet, aber bis zum Ablauf des 30. April 2014 noch nicht begonnen worden sind, die verkehrspädagogische Teilmaßnahme des Fahreignungsseminars absolviert werden.e)Die nach Landesrecht zuständige Behörde hat dem Kraftfahrt-Bundesamt unverzüglich die Teilnahme an einem Aufbauseminar oder einer verkehrspsychologischen Beratung mitzuteilen. Punkteabzüge nach § 4 Absatz 4 Satz 1 und 2 in der bis zum Ablauf des 30. April 2014 anwendbaren Fassung sind vorzunehmen, wenn die Bescheinigung über die Teilnahme an einem Aufbauseminar oder einer verkehrspsychologischen Beratung bis zum Ablauf des 30. April 2014 der nach Landesrecht zuständigen Behörde vorgelegt worden ist. Punkteabzüge nach § 4 Absatz 4 Satz 1 und 2 in der bis zum Ablauf des 30. April 2014 anwendbaren Fassung bleiben bis zur Tilgung der letzten Eintragung wegen einer Straftat oder einer Ordnungswidrigkeit nach § 28 Absatz 3 Nummer 1 bis 3 in der bis zum Ablauf des 30. April 2014 anwendbaren Fassung, längstens aber zehn Jahre ab dem 1. Mai 2014 im Fahreignungsregister gespeichert. Bei der Berechnung der Fünfjahresfrist nach § 4 Absatz 7 Satz 2 und 3 sind auch Punkteabzüge zu berücksichtigen, die nach § 4 Absatz 4 Satz 1 und 2 in der bis zum Ablauf des 30. April 2014 anwendbaren Fassung vorgenommen worden sind. Aufbauseminare, die bis zum Ablauf des 30. April 2014 nach § 4 Absatz 3 Satz 1 Nummer 2 in der bis zum Ablauf des 30. April 2014 anwendbaren Fassung angeordnet, aber bis zum Ablauf des 30. April 2014 nicht abgeschlossen worden sind, sind bis zum Ablauf des 30. November 2014 nach dem bis zum Ablauf des 30. April 2014 anwendbaren Recht durchzuführen. Abweichend von Buchstabe c kann anstelle von Aufbauseminaren, die bis zum Ablauf des 30. April 2014 nach § 4 Absatz 3 Satz 1 Nummer 2 in der bis zum Ablauf des 30. April 2014 anwendbaren Fassung angeordnet, aber bis zum Ablauf des 30. April 2014 noch nicht begonnen worden sind, die verkehrspädagogische Teilmaßnahme des Fahreignungsseminars absolviert werden. Die nach Landesrecht zuständige Behörde hat dem Kraftfahrt-Bundesamt unverzüglich die Teilnahme an einem Aufbauseminar oder einer verkehrspsychologischen Beratung mitzuteilen.
+| Punktestand vor dem 1. Mai 2014 | Fahreignungs-Bewertungssystem ab dem 1. Mai 2014 |  |
+| --- | --- | --- |
+| Punktestand | Stufe |  |
+| 1 – 3 | 1 | Vormerkung (§ 4 Absatz 4) |
+| 4 – 5 | 2 |  |
+| 6 – 7 | 3 |  |
+| 8 – 10 | 4 | 1: Ermahnung (§ 4 Absatz 5 Satz 1 Nummer 1) |
+| 11 – 13 | 5 |  |
+| 14 – 15 | 6 | 2: Verwarnung (§ 4 Absatz 5 Satz 1 Nummer 2) |
+| 16 – 17 | 7 |  |
+| > = 18 | 8 | 3: Entzug (§ 4 Absatz 5 Satz 1 Nummer 3) |
+
+Die am 1. Mai 2014 erreichte Stufe wird für Maßnahmen nach dem Fahreignungs-Bewertungssystem zugrunde gelegt. Die Einordnung nach Satz 1 führt allein nicht zu einer Maßnahme nach dem Fahreignungs-Bewertungssystem.
+
+5. Die Regelungen über Punkteabzüge und Aufbauseminare werden wie folgt überführt:
+
+a) Punkteabzüge nach § 4 Absatz 4 Satz 1 und 2 in der bis zum Ablauf des 30. April 2014 anwendbaren Fassung sind vorzunehmen, wenn die Bescheinigung über die Teilnahme an einem Aufbauseminar oder einer verkehrspsychologischen Beratung bis zum Ablauf des 30. April 2014 der nach Landesrecht zuständigen Behörde vorgelegt worden ist. Punkteabzüge nach § 4 Absatz 4 Satz 1 und 2 in der bis zum Ablauf des 30. April 2014 anwendbaren Fassung bleiben bis zur Tilgung der letzten Eintragung wegen einer Straftat oder einer Ordnungswidrigkeit nach § 28 Absatz 3 Nummer 1 bis 3 in der bis zum Ablauf des 30. April 2014 anwendbaren Fassung, längstens aber zehn Jahre ab dem 1. Mai 2014 im Fahreignungsregister gespeichert.
+
+b) Bei der Berechnung der Fünfjahresfrist nach § 4 Absatz 7 Satz 2 und 3 sind auch Punkteabzüge zu berücksichtigen, die nach § 4 Absatz 4 Satz 1 und 2 in der bis zum Ablauf des 30. April 2014 anwendbaren Fassung vorgenommen worden sind.
+
+c) Aufbauseminare, die bis zum Ablauf des 30. April 2014 nach § 4 Absatz 3 Satz 1 Nummer 2 in der bis zum Ablauf des 30. April 2014 anwendbaren Fassung angeordnet, aber bis zum Ablauf des 30. April 2014 nicht abgeschlossen worden sind, sind bis zum Ablauf des 30. November 2014 nach dem bis zum Ablauf des 30. April 2014 anwendbaren Recht durchzuführen.
+
+d) Abweichend von Buchstabe c kann anstelle von Aufbauseminaren, die bis zum Ablauf des 30. April 2014 nach § 4 Absatz 3 Satz 1 Nummer 2 in der bis zum Ablauf des 30. April 2014 anwendbaren Fassung angeordnet, aber bis zum Ablauf des 30. April 2014 noch nicht begonnen worden sind, die verkehrspädagogische Teilmaßnahme des Fahreignungsseminars absolviert werden.
+
+e) Die nach Landesrecht zuständige Behörde hat dem Kraftfahrt-Bundesamt unverzüglich die Teilnahme an einem Aufbauseminar oder einer verkehrspsychologischen Beratung mitzuteilen.
 
 6. Nachträgliche Veränderungen des Punktestandes nach den Nummern 2 oder 5 führen zu einer Aktualisierung der nach der Tabelle zu Nummer 4 erreichten Stufe im Fahreignungs-Bewertungssystem.
 
 7. Sofern eine Fahrerlaubnis nach § 4 Absatz 7 in der bis zum 30. April 2014 anwendbaren Fassung entzogen worden ist, ist § 4 Absatz 3 Satz 1 bis 3 auf die Erteilung einer neuen Fahrerlaubnis nicht anwendbar.
 
-(4) (weggefallen)
+(4) Solange dem Kraftfahrt-Bundesamt der Abruf des Lichtbildes nach § 2d Absatz 5 Satz 2 technisch noch nicht möglich ist,
+
+1. muss der digitale Führerschein abweichend von § 2d Absatz 4 noch kein Lichtbild enthalten und
+
+2. gilt § 2 Absatz 1a mit der Maßgabe, dass zum Nachweis des Führerscheins durch einen digitalen Führerschein dessen Inhaber zusätzlich seinen Personalausweis oder Pass mitzuführen und zuständigen Personen auf Verlangen zur Prüfung auszuhändigen hat.
+
+Das Bundesministerium für Verkehr gibt den Zeitpunkt im Bundesgesetzblatt bekannt, zu dem der Lichtbildabruf durch das Kraftfahrt-Bundesamt bei allen Pass- und Ausweisbehörden technisch möglich geworden ist.
+
+(4) Solange der Abruf des Lichtbildes nach § 2d Absatz 5 Satz 2 technisch noch nicht möglich ist, muss abweichend von § 2d Absatz 4 das Lichtbild noch nicht im digitalen Führerschein enthalten sein.
+
+(4) Auf Unfälle, die sich vor dem 1. Oktober 2026 ereignet haben, ist § 8 Nummer 1 in seiner bis zum Ablauf des 30. September 2026 geltenden Fassung weiter anzuwenden.
 
 (5) Bis zum Erlass einer Rechtsverordnung nach § 6f Absatz 2, längstens bis zum Ablauf des 31. Juli 2018, gelten die in den Gebührennummern 451 bis 455 der Anlage der Gebührenordnung für Maßnahmen im Straßenverkehr vom 25. Januar 2011 (BGBl. I S. 98), die zuletzt durch Artikel 3 der Verordnung vom 15. September 2015 (BGBl. I S. 1573) geändert worden ist, in der am 6. Dezember 2016 geltenden Fassung festgesetzten Gebühren als Entgelte im Sinne des § 6f Absatz 1. Die Gebührennummern 403 und 451 bis 455 der Anlage der Gebührenordnung für Maßnahmen im Straßenverkehr sind nicht mehr anzuwenden.
 
@@ -2258,6 +2955,46 @@ Das Kraftfahrt-Bundesamt darf die nach § 33 Absatz 1 gespeicherten Fahrzeugdate
 
 ### Anlage — (zu § 24a)
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel XI Sachgebiet B Abschnitt III
+(Fundstelle: BGBl. I 2007, 1045)
 
-1. Straßenverkehrsgesetz in der im Bundesgesetzblatt Teil III, Gliederungsnummer 9231-1, veröffentlichten bereinigten Fassung, zuletzt geändert durch Gesetz vom 28. Januar 1987 (BGBl. I S. 486), mit folgenden Maßgaben:a)§ 24a findet bis zum 31. Dezember 1992 keine Anwendung.b)Für die nach bisherigem Recht der Deutschen Demokratischen Republik erfolgten Zulassungen dürfen die örtlichen Fahrzeugregister von den für die Zulassung zuständigen Behörden unter entsprechender Anwendung der § 31 Abs. 1, §§ 32 bis 35, 37 bis 47 des Straßenverkehrsgesetzes sowie der §§ 1 bis 3, 5, 8 und 15 der Fahrzeugregisterverordnung vom 20. Oktober 1987 (BGBl. I S. 2305) bis zum 31. Dezember 1993 weitergeführt werden.c)Nach bisherigem Recht der Deutschen Demokratischen Republik erfolgte Zulassungen dürfen an das Zentrale Fahrzeugregister übermittelt und dort unter entsprechender Anwendung der § 31 Abs. 2, §§ 32 bis 47 des Straßenverkehrsgesetzes sowie der §§ 4, 5, 12 Abs. 1, §§ 13 bis 15, 17 der Fahrzeugregisterverordnung bis zum 31. Dezember 1993 verarbeitet werden.d)Die Vorschriften des Straßenverkehrsgesetzes und der Fahrzeugregisterverordnung, die sich auf das Versicherungskennzeichen beziehen, gelten erst ab 1. Januar 1991; § 34 Abs. 5 Satz 2 gilt erst ab 1. März 1991.e)Der Bundesminister für Verkehr bestimmt nach Anhörung der zuständigen obersten Landesbehörden durch Rechtsverordnung ohne Zustimmung des Bundesrates die Festlegung von Unterscheidungszeichen der Verwaltungsbezirke und von Erkennungsnummern nach § 23 Abs. 2 der Straßenverkehrs-Zulassungs-Ordnung für das in Artikel 3 des Vertrages genannte Gebiet. Die Ermächtigung ist bis zum 31. Dezember 1991 befristet.f)Das Kraftfahrt-Bundesamt darf das bestehende Zentrale Fahrerlaubnisregister für das in Artikel 3 des Vertrages genannte Gebiet unter entsprechender Anwendung der §§ 29 bis 30a des Straßenverkehrsgesetzes sowie der §§ 13a bis 13d der Straßenverkehrs-Zulassungs-Ordnung bis zu einer gesetzlichen Regelung über die Übernahme in das Verkehrszentralregister weiterführen.g)Die Aufgaben der medizinisch-psychologischen Untersuchungsstellen können bis zum 31. Dezember 1991 vom Verkehrsmedizinischen Dienst der Deutschen Demokratischen Republik wahrgenommen werden.h)Für Maßnahmen nach den Vorschriften für die Fahrerlaubnis auf Probe tritt an die Stelle der Regelung des § 24a des Straßenverkehrsgesetzes die entsprechende Regelung, die in dem in Artikel 3 des Vertrages genannten Gebiet gilt.i)Die §§ 7 bis 20 des Straßenverkehrsgesetzes finden nur auf solche Schadensereignisse Anwendung, die nach Wirksamwerden des Beitritts eingetreten sind. § 24a findet bis zum 31. Dezember 1992 keine Anwendung. Für die nach bisherigem Recht der Deutschen Demokratischen Republik erfolgten Zulassungen dürfen die örtlichen Fahrzeugregister von den für die Zulassung zuständigen Behörden unter entsprechender Anwendung der § 31 Abs. 1, §§ 32 bis 35, 37 bis 47 des Straßenverkehrsgesetzes sowie der §§ 1 bis 3, 5, 8 und 15 der Fahrzeugregisterverordnung vom 20. Oktober 1987 (BGBl. I S. 2305) bis zum 31. Dezember 1993 weitergeführt werden. Nach bisherigem Recht der Deutschen Demokratischen Republik erfolgte Zulassungen dürfen an das Zentrale Fahrzeugregister übermittelt und dort unter entsprechender Anwendung der § 31 Abs. 2, §§ 32 bis 47 des Straßenverkehrsgesetzes sowie der §§ 4, 5, 12 Abs. 1, §§ 13 bis 15, 17 der Fahrzeugregisterverordnung bis zum 31. Dezember 1993 verarbeitet werden. Die Vorschriften des Straßenverkehrsgesetzes und der Fahrzeugregisterverordnung, die sich auf das Versicherungskennzeichen beziehen, gelten erst ab 1. Januar 1991; § 34 Abs. 5 Satz 2 gilt erst ab 1. März 1991. Der Bundesminister für Verkehr bestimmt nach Anhörung der zuständigen obersten Landesbehörden durch Rechtsverordnung ohne Zustimmung des Bundesrates die Festlegung von Unterscheidungszeichen der Verwaltungsbezirke und von Erkennungsnummern nach § 23 Abs. 2 der Straßenverkehrs-Zulassungs-Ordnung für das in Artikel 3 des Vertrages genannte Gebiet. Die Ermächtigung ist bis zum 31. Dezember 1991 befristet. Das Kraftfahrt-Bundesamt darf das bestehende Zentrale Fahrerlaubnisregister für das in Artikel 3 des Vertrages genannte Gebiet unter entsprechender Anwendung der §§ 29 bis 30a des Straßenverkehrsgesetzes sowie der §§ 13a bis 13d der Straßenverkehrs-Zulassungs-Ordnung bis zu einer gesetzlichen Regelung über die Übernahme in das Verkehrszentralregister weiterführen. Die Aufgaben der medizinisch-psychologischen Untersuchungsstellen können bis zum 31. Dezember 1991 vom Verkehrsmedizinischen Dienst der Deutschen Demokratischen Republik wahrgenommen werden. Für Maßnahmen nach den Vorschriften für die Fahrerlaubnis auf Probe tritt an die Stelle der Regelung des § 24a des Straßenverkehrsgesetzes die entsprechende Regelung, die in dem in Artikel 3 des Vertrages genannten Gebiet gilt. Die §§ 7 bis 20 des Straßenverkehrsgesetzes finden nur auf solche Schadensereignisse Anwendung, die nach Wirksamwerden des Beitritts eingetreten sind.
+Liste der berauschenden Mittel und Substanzen
+
+| Berauschende Mittel | Substanzen |
+| --- | --- |
+| Heroin | Morphin |
+| Morphin | Morphin |
+| Cocain | Cocain |
+| Cocain | Benzoylecgonin |
+| Amfetamin | Amfetamin |
+| Designer-Amfetamin | Methylendioxyamfetamin (MDA) |
+| Designer-Amfetamin | Methylendioxyethylamfetamin (MDE) |
+| Designer-Amfetamin | Methylendioxymetamfetamin (MDMA) |
+| Metamfetamin | Metamfetamin |
+
+### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel XI Sachgebiet B Abschnitt III (BGBl. II 1990, 889, 1099) - Maßgaben für das beigetretene Gebiet (Art. 3 EinigVtr) -
+
+Abschnitt III Bundesrecht tritt in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft:
+
+1. Straßenverkehrsgesetz in der im Bundesgesetzblatt Teil III, Gliederungsnummer 9231-1, veröffentlichten bereinigten Fassung, zuletzt geändert durch Gesetz vom 28. Januar 1987 (BGBl. I S. 486),
+
+mit folgenden Maßgaben:
+
+a) § 24a findet bis zum 31. Dezember 1992 keine Anwendung.
+
+b) Für die nach bisherigem Recht der Deutschen Demokratischen Republik erfolgten Zulassungen dürfen die örtlichen Fahrzeugregister von den für die Zulassung zuständigen Behörden unter entsprechender Anwendung der § 31 Abs. 1, §§ 32 bis 35, 37 bis 47 des Straßenverkehrsgesetzes sowie der §§ 1 bis 3, 5, 8 und 15 der Fahrzeugregisterverordnung vom 20. Oktober 1987 (BGBl. I S. 2305) bis zum 31. Dezember 1993 weitergeführt werden.
+
+c) Nach bisherigem Recht der Deutschen Demokratischen Republik erfolgte Zulassungen dürfen an das Zentrale Fahrzeugregister übermittelt und dort unter entsprechender Anwendung der § 31 Abs. 2, §§ 32 bis 47 des Straßenverkehrsgesetzes sowie der §§ 4, 5, 12 Abs. 1, §§ 13 bis 15, 17 der Fahrzeugregisterverordnung bis zum 31. Dezember 1993 verarbeitet werden.
+
+d) Die Vorschriften des Straßenverkehrsgesetzes und der Fahrzeugregisterverordnung, die sich auf das Versicherungskennzeichen beziehen, gelten erst ab 1. Januar 1991; § 34 Abs. 5 Satz 2 gilt erst ab 1. März 1991.
+
+e) Der Bundesminister für Verkehr bestimmt nach Anhörung der zuständigen obersten Landesbehörden durch Rechtsverordnung ohne Zustimmung des Bundesrates die Festlegung von Unterscheidungszeichen der Verwaltungsbezirke und von Erkennungsnummern nach § 23 Abs. 2 der Straßenverkehrs-Zulassungs-Ordnung für das in Artikel 3 des Vertrages genannte Gebiet. Die Ermächtigung ist bis zum 31. Dezember 1991 befristet.
+
+f) Das Kraftfahrt-Bundesamt darf das bestehende Zentrale Fahrerlaubnisregister für das in Artikel 3 des Vertrages genannte Gebiet unter entsprechender Anwendung der §§ 29 bis 30a des Straßenverkehrsgesetzes sowie der §§ 13a bis 13d der Straßenverkehrs-Zulassungs-Ordnung bis zu einer gesetzlichen Regelung über die Übernahme in das Verkehrszentralregister weiterführen.
+
+g) Die Aufgaben der medizinisch-psychologischen Untersuchungsstellen können bis zum 31. Dezember 1991 vom Verkehrsmedizinischen Dienst der Deutschen Demokratischen Republik wahrgenommen werden.
+
+h) Für Maßnahmen nach den Vorschriften für die Fahrerlaubnis auf Probe tritt an die Stelle der Regelung des § 24a des Straßenverkehrsgesetzes die entsprechende Regelung, die in dem in Artikel 3 des Vertrages genannten Gebiet gilt.
+
+i) Die §§ 7 bis 20 des Straßenverkehrsgesetzes finden nur auf solche Schadensereignisse Anwendung, die nach Wirksamwerden des Beitritts eingetreten sind.
+
+...

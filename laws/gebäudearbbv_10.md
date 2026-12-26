@@ -2,7 +2,7 @@
 
 **Abkürzung:** GebäudeArbbV 10
 **Ausfertigungsdatum:** 2025-01-23
-**Stand:** Die V tritt gem. § 2 am 1.1.2027 außer Kraft
+**Hinweis:** Die V tritt gem. § 2 am 1.1.2027 außer Kraft
 
 ---
 
@@ -22,4 +22,8 @@ Auf Grund des § 7 Absatz 1 und 2 in Verbindung mit Absatz 4 des Arbeitnehmer-En
 
 Diese Verordnung tritt am 1. Februar 2025 in Kraft und mit Ablauf des 31. Dezember 2026 außer Kraft.
 
-### Anlage — (zu § 1 Absatz 1)
+### Anlage — (zu § 1 Absatz 1) Rechtsnormen des Tarifvertrags zur Regelung der Mindestlöhne für gewerbliche Arbeitnehmer in der Gebäudereinigung im Gebiet der Bundesrepublik Deutschland (TV Mindestlohn) vom 15. November 2024
+
+(Fundstelle: BGBl. 2025 I Nr. 22)
+
+(Text der Anlage siehe: TVMindestlohnGebäude 2024)

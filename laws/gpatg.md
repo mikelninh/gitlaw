@@ -6,8 +6,7 @@
 
 ---
 
-### Art 1 — Anwendung und Änderung von Artikel II des Gesetzes über
-internationale Patentübereinkommen
+### Art 1 — Anwendung und Änderung von Artikel II des Gesetzes über internationale Patentübereinkommen
 
 (1)
 
@@ -47,7 +46,11 @@ internationale Patentübereinkommen
 
 (2) Artikel XI § 3 Abs. 6 des Gesetzes über internationale Patentübereinkommen bleibt unberührt.
 
+(3) Ist der Anmeldetag der letzte Tag eines Monats, so verlängert sich die Frist zur Entrichtung der Jahresgebühr (§ 11 Abs. 3 Satz 1 des Patentgesetzes) für Patentanmeldungen, die vor Inkrafttreten dieses Gesetzes beim Deutschen Patentamt bereits eingereicht worden sind, und für die darauf erteilten Patente um einen Tag.
+
 (4) § 4 Abs. 3, § 5 Satz 3 bis 5, § 11a Abs. 2, die §§ 12a, 15 Abs. 1 Satz 2, die §§ 18, 30 bis 36 Abs. 1 Satz 1 des Patentgesetzes sowie die Nummern 111 500 bis 112 200 des Gebührenverzeichnisses der Anlage zu § 1 des Gesetzes über die Gebühren des Patentamts und des Patentgerichts sind in der Fassung dieses Gesetzes nicht auf Patentanmeldungen anzuwenden, deren Bekanntmachung bei Inkrafttreten dieses Gesetzes bereits beschlossen worden ist; insoweit verbleibt es bei den bisher geltenden Vorschriften.
+
+(5) Für die bereits vor Inkrafttreten dieses Gesetzes beim Deutschen Patentamt eingereichten Patentanmeldungen, deren Bekanntmachung noch nicht beschlossen worden ist, ist anstelle der in § 30 des Patentgesetzes angeführten §§ 26, 26b und 26c des Patentgesetzes § 26 des Patentgesetzes in der bisherigen Fassung anzuwenden.
 
 > Art. 12 Abs. 3 Kursivdruck: Jetzt § 17 PatG idF d. Bek. v. 16.12.1980, 1981 I 1
 
@@ -59,7 +62,7 @@ internationale Patentübereinkommen
 
 ### Art 14 — Gebühr bei Prüfungsanträgen
 
-§ 4 des Gesetzes über die Gebühren des Patentamts und des Patentgerichts vom 18. August 1976 (BGBl. I S. 2188),
+§ 4 des Gesetzes über die Gebühren des Patentamts und des Patentgerichts vom 18. August 1976 (BGBl. I S. 2188), geändert durch Artikel 2 des Gesetzes vom 29. Januar 1979 (BGBl. I S. 125), ist auf Anträge gemäß § 28b des Patentgesetzes zu Patentanmeldungen, die vor dem 1. November 1976 eingereicht worden sind, wie folgt anzuwenden:
 
 1. Sind der Antrag und die Gebührenzahlung bis zum 3. August 1979 eingegangen, so gilt nur die Gebühr nach den bis zum 1. November 1976 anzuwendenden Gebührensätzen als geschuldet.
 

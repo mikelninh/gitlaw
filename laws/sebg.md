@@ -8,6 +8,88 @@
 
 ### Inhaltsübersicht
 
+| Teil 1 |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Allgemeine Vorschriften |  |  |  |  |  |
+| § 1 |  |  | Zielsetzung des Gesetzes |  |  |  |
+| § 2 |  |  | Begriffsbestimmungen |  |  |  |
+| § 3 |  |  | Geltungsbereich |  |  |  |
+| Teil 2 |  |  |  |  |  |  |
+|  | Besonderes Verhandlungsgremium |  |  |  |  |  |
+|  |  | Kapitel 1 |  |  |  |  |
+|  |  |  | Bildung und Zusammensetzung |  |  |  |
+| § 4 |  |  | Information der Leitungen |  |  |  |
+| § 5 |  |  | Zusammensetzung des besonderen Verhandlungsgremiums |  |  |  |
+| § 6 |  |  | Persönliche Voraussetzungen der auf das Inland entfallenden Mitglieder des besonderen Verhandlungsgremiums |  |  |  |
+| § 7 |  |  | Verteilung der auf das Inland entfallenden Sitze des besonderen Verhandlungsgremiums |  |  |  |
+|  |  | Kapitel 2 |  |  |  |  |
+|  |  |  | Wahlgremium |  |  |  |
+| § 8 |  |  | Zusammensetzung des Wahlgremiums; Urwahl |  |  |  |
+| § 9 |  |  | Einberufung des Wahlgremiums |  |  |  |
+| § 10 |  |  | Wahl der Mitglieder des besonderen Verhandlungsgremiums |  |  |  |
+|  |  | Kapitel 3 |  |  |  |  |
+|  |  |  | Verhandlungsverfahren |  |  |  |
+| § 11 |  |  | Information über die Mitglieder des besonderen Verhandlungsgremiums |  |  |  |
+| § 12 |  |  | Sitzungen; Geschäftsordnung |  |  |  |
+| § 13 |  |  | Zusammenarbeit zwischen besonderem Verhandlungsgremium und Leitungen |  |  |  |
+| § 14 |  |  | Sachverständige und Vertreter von geeigneten außenstehenden Organisationen |  |  |  |
+| § 15 |  |  | Beschlussfassung im besonderen Verhandlungsgremium |  |  |  |
+| § 16 |  |  | Nichtaufnahme oder Abbruch der Verhandlungen |  |  |  |
+| § 17 |  |  | Niederschrift |  |  |  |
+| § 18 |  |  | Wiederaufnahme der Verhandlungen |  |  |  |
+| § 19 |  |  | Kosten des besonderen Verhandlungsgremiums |  |  |  |
+| § 20 |  |  | Dauer der Verhandlungen |  |  |  |
+| Teil 3 |  |  |  |  |  |  |
+|  | Beteiligung der Arbeitnehmer in der SE |  |  |  |  |  |
+|  |  | Kapitel 1 |  |  |  |  |
+|  |  |  | Beteiligung der Arbeitnehmer kraft Vereinbarung |  |  |  |
+| § 21 |  |  | Inhalt der Vereinbarung |  |  |  |
+|  |  | Kapitel 2 |  |  |  |  |
+|  |  |  | Beteiligung der Arbeitnehmer kraft Gesetzes |  |  |  |
+|  |  |  | Abschnitt 1 |  |  |  |
+|  |  |  |  | SE-Betriebsrat kraft Gesetzes |  |  |
+|  |  |  |  |  | Unterabschnitt 1 |  |
+|  |  |  |  |  |  | Bildung und Geschäftsführung |
+| § 22 |  |  | Voraussetzung |  |  |  |
+| § 23 |  |  | Errichtung des SE-Betriebsrats |  |  |  |
+| § 24 |  |  | Sitzungen und Beschlüsse |  |  |  |
+| § 25 |  |  | Prüfung der Zusammensetzung des SE-Betriebsrats |  |  |  |
+| § 26 |  |  | Beschluss zur Aufnahme von Neuverhandlungen |  |  |  |
+|  |  |  |  |  | Unterabschnitt 2 |  |
+|  |  |  |  |  |  | Aufgaben |
+| § 27 |  |  | Zuständigkeiten des SE-Betriebsrats |  |  |  |
+| § 28 |  |  | Jährliche Unterrichtung und Anhörung |  |  |  |
+| § 29 |  |  | Unterrichtung und Anhörung über außergewöhnliche Umstände |  |  |  |
+| § 30 |  |  | Information durch den SE-Betriebsrat |  |  |  |
+|  |  |  |  |  | Unterabschnitt 3 |  |
+|  |  |  |  |  |  | Freistellung und Kosten |
+| § 31 |  |  | Fortbildung |  |  |  |
+| § 32 |  |  | Sachverständige |  |  |  |
+| § 33 |  |  | Kosten und Sachaufwand |  |  |  |
+|  |  |  | Abschnitt 2 |  |  |  |
+|  |  |  |  | Mitbestimmung kraft Gesetzes |  |  |
+| § 34 |  |  | Besondere Voraussetzungen |  |  |  |
+| § 35 |  |  | Umfang der Mitbestimmung |  |  |  |
+| § 36 |  |  | Sitzverteilung und Bestellung |  |  |  |
+| § 37 |  |  | Abberufung und Anfechtung |  |  |  |
+| § 38 |  |  | Rechtsstellung; Innere Ordnung |  |  |  |
+|  |  |  | Abschnitt 3 |  |  |  |
+|  |  |  |  | Tendenzschutz |  |  |
+| § 39 |  |  | Tendenzunternehmen |  |  |  |
+| Teil 4 |  |  |  |  |  |  |
+|  | Grundsätze der Zusammenarbeit und Schutzbestimmungen |  |  |  |  |  |
+| § 40 |  |  | Vertrauensvolle Zusammenarbeit |  |  |  |
+| § 41 |  |  | Geheimhaltung; Vertraulichkeit |  |  |  |
+| § 42 |  |  | Schutz der Arbeitnehmervertreter |  |  |  |
+| § 43 |  |  | Missbrauchsverbot |  |  |  |
+| § 44 |  |  | Errichtungs- und Tätigkeitsschutz |  |  |  |
+| Teil 5 |  |  |  |  |  |  |
+|  | Straf- und Bußgeldvorschriften; Schlussbestimmung |  |  |  |  |  |
+| § 45 |  |  | Strafvorschriften |  |  |  |
+| § 46 |  |  | Bußgeldvorschriften |  |  |  |
+| § 47 |  |  | Geltung nationalen Rechts |  |  |  |
+| § 48 |  |  |  |  |  | Sonderregelung aus Anlass der COVID-19-Pandemie |
+
 ## Teil 1: Allgemeine Vorschriften
 
 ### § 1 — Zielsetzung des Gesetzes
@@ -86,8 +168,7 @@
 
 (4) Treten während der Tätigkeitsdauer des besonderen Verhandlungsgremiums solche Änderungen in der Struktur oder Arbeitnehmerzahl der beteiligten Gesellschaften, der betroffenen Tochtergesellschaften oder der betroffenen Betriebe ein, dass sich die konkrete Zusammensetzung des besonderen Verhandlungsgremiums ändern würde, so ist das besondere Verhandlungsgremium entsprechend neu zusammenzusetzen. Über solche Änderungen haben die zuständigen Leitungen unverzüglich das besondere Verhandlungsgremium zu informieren. § 4 Abs. 2 bis 4 gilt entsprechend.
 
-### § 6 — Persönliche Voraussetzungen der auf das Inland entfallenden Mitglieder
-des besonderen Verhandlungsgremiums
+### § 6 — Persönliche Voraussetzungen der auf das Inland entfallenden Mitglieder des besonderen Verhandlungsgremiums
 
 (1) Die persönlichen Voraussetzungen der Mitglieder des besonderen Verhandlungsgremiums richten sich nach den jeweiligen Bestimmungen der Mitgliedstaaten, in denen sie gewählt oder bestellt werden.
 
@@ -97,8 +178,7 @@ des besonderen Verhandlungsgremiums
 
 (4) Gehören dem besonderen Verhandlungsgremium mehr als sechs Mitglieder aus dem Inland an, ist mindestens jedes siebte Mitglied ein leitender Angestellter.
 
-### § 7 — Verteilung der auf das Inland entfallenden Sitze des besonderen
-Verhandlungsgremiums
+### § 7 — Verteilung der auf das Inland entfallenden Sitze des besonderen Verhandlungsgremiums
 
 (1) Die Wahl oder Bestellung der Mitglieder des besonderen Verhandlungsgremiums nach § 5 erfolgt nach den jeweiligen Bestimmungen der Mitgliedstaaten.
 
@@ -168,8 +248,7 @@ Verhandlungsgremiums
 
 (2) Die Leitungen haben dem besonderen Verhandlungsgremium rechtzeitig alle erforderlichen Auskünfte zu erteilen und die erforderlichen Unterlagen zur Verfügung zu stellen. Das besondere Verhandlungsgremium ist insbesondere über das Gründungsvorhaben und den Verlauf des Verfahrens bis zur Eintragung der SE zu unterrichten. Zeitpunkt, Häufigkeit und Ort der Verhandlungen werden zwischen den Leitungen und dem besonderen Verhandlungsgremium einvernehmlich festgelegt.
 
-### § 14 — Sachverständige und Vertreter von geeigneten außenstehenden
-Organisationen
+### § 14 — Sachverständige und Vertreter von geeigneten außenstehenden Organisationen
 
 (1) Das besondere Verhandlungsgremium kann bei den Verhandlungen Sachverständige seiner Wahl, zu denen auch Vertreter von einschlägigen Gewerkschaftsorganisationen auf Gemeinschaftsebene zählen können, hinzuziehen, um sich von ihnen bei seiner Arbeit unterstützen zu lassen. Diese Sachverständigen können, wenn das besondere Verhandlungsgremium es wünscht, an den Verhandlungen in beratender Funktion teilnehmen.
 
@@ -212,6 +291,8 @@ In eine Niederschrift, die vom Vorsitzenden und einem weiteren Mitglied des beso
 2. ein Beschluss über die Nichtaufnahme oder den Abbruch der Verhandlungen nach § 16 Abs. 1 und
 
 3. die jeweiligen Mehrheiten, mit denen die Beschlüsse gefasst worden sind.
+
+Eine Abschrift der Niederschrift ist den Leitungen zu übermitteln.
 
 ### § 18 — Wiederaufnahme der Verhandlungen
 
@@ -389,9 +470,17 @@ Die durch die Bildung und Tätigkeit des SE-Betriebsrats und des geschäftsführ
 
 1. im Fall einer durch Umwandlung gegründeten SE, wenn in der Gesellschaft vor der Umwandlung Bestimmungen über die Mitbestimmung der Arbeitnehmer im Aufsichts- oder Verwaltungsorgan galten;
 
-2. im Fall einer durch Verschmelzung gegründeten SE, wenna)vor der Eintragung der SE in einer oder mehreren der beteiligten Gesellschaften eine oder mehrere Formen der Mitbestimmung bestanden und sich auf mindestens 25 Prozent der Gesamtzahl der Arbeitnehmer aller beteiligten Gesellschaften und betroffenen Tochtergesellschaften erstreckten oder b)vor der Eintragung der SE in einer oder mehreren der beteiligten Gesellschaften eine oder mehrere Formen der Mitbestimmung bestanden und sich auf weniger als 25 Prozent der Gesamtzahl der Arbeitnehmer aller beteiligten Gesellschaften und betroffenen Tochtergesellschaften erstreckten und das besondere Verhandlungsgremium einen entsprechenden Beschluss fasst; vor der Eintragung der SE in einer oder mehreren der beteiligten Gesellschaften eine oder mehrere Formen der Mitbestimmung bestanden und sich auf mindestens 25 Prozent der Gesamtzahl der Arbeitnehmer aller beteiligten Gesellschaften und betroffenen Tochtergesellschaften erstreckten oder vor der Eintragung der SE in einer oder mehreren der beteiligten Gesellschaften eine oder mehrere Formen der Mitbestimmung bestanden und sich auf weniger als 25 Prozent der Gesamtzahl der Arbeitnehmer aller beteiligten Gesellschaften und betroffenen Tochtergesellschaften erstreckten und das besondere Verhandlungsgremium einen entsprechenden Beschluss fasst;
+2. im Fall einer durch Verschmelzung gegründeten SE, wenn
 
-3. im Fall einer durch Errichtung einer Holding-Gesellschaft oder einer Tochtergesellschaft gegründeten SE, wenna)vor der Eintragung der SE in einer oder mehreren der beteiligten Gesellschaften eine oder mehrere Formen der Mitbestimmung bestanden und sich auf mindestens 50 Prozent der Gesamtzahl der Arbeitnehmer aller beteiligten Gesellschaften und betroffenen Tochtergesellschaften erstreckten oder b)vor der Eintragung der SE in einer oder mehreren der beteiligten Gesellschaften eine oder mehrere Formen der Mitbestimmung bestanden und sich auf weniger als 50 Prozent der Gesamtzahl der Arbeitnehmer aller beteiligten Gesellschaften und betroffenen Tochtergesellschaften erstreckten und das besondere Verhandlungsgremium einen entsprechenden Beschluss fasst. vor der Eintragung der SE in einer oder mehreren der beteiligten Gesellschaften eine oder mehrere Formen der Mitbestimmung bestanden und sich auf mindestens 50 Prozent der Gesamtzahl der Arbeitnehmer aller beteiligten Gesellschaften und betroffenen Tochtergesellschaften erstreckten oder vor der Eintragung der SE in einer oder mehreren der beteiligten Gesellschaften eine oder mehrere Formen der Mitbestimmung bestanden und sich auf weniger als 50 Prozent der Gesamtzahl der Arbeitnehmer aller beteiligten Gesellschaften und betroffenen Tochtergesellschaften erstreckten und das besondere Verhandlungsgremium einen entsprechenden Beschluss fasst.
+a) vor der Eintragung der SE in einer oder mehreren der beteiligten Gesellschaften eine oder mehrere Formen der Mitbestimmung bestanden und sich auf mindestens 25 Prozent der Gesamtzahl der Arbeitnehmer aller beteiligten Gesellschaften und betroffenen Tochtergesellschaften erstreckten oder
+
+b) vor der Eintragung der SE in einer oder mehreren der beteiligten Gesellschaften eine oder mehrere Formen der Mitbestimmung bestanden und sich auf weniger als 25 Prozent der Gesamtzahl der Arbeitnehmer aller beteiligten Gesellschaften und betroffenen Tochtergesellschaften erstreckten und das besondere Verhandlungsgremium einen entsprechenden Beschluss fasst;
+
+3. im Fall einer durch Errichtung einer Holding-Gesellschaft oder einer Tochtergesellschaft gegründeten SE, wenn
+
+a) vor der Eintragung der SE in einer oder mehreren der beteiligten Gesellschaften eine oder mehrere Formen der Mitbestimmung bestanden und sich auf mindestens 50 Prozent der Gesamtzahl der Arbeitnehmer aller beteiligten Gesellschaften und betroffenen Tochtergesellschaften erstreckten oder
+
+b) vor der Eintragung der SE in einer oder mehreren der beteiligten Gesellschaften eine oder mehrere Formen der Mitbestimmung bestanden und sich auf weniger als 50 Prozent der Gesamtzahl der Arbeitnehmer aller beteiligten Gesellschaften und betroffenen Tochtergesellschaften erstreckten und das besondere Verhandlungsgremium einen entsprechenden Beschluss fasst.
 
 (2) Bestanden in den Fällen von Absatz 1 Nr. 2 und 3 mehr als eine Form der Mitbestimmung im Sinne des § 2 Abs. 12 in den verschiedenen beteiligten Gesellschaften, so entscheidet das besondere Verhandlungsgremium, welche von ihnen in der SE eingeführt wird. Wenn das besondere Verhandlungsgremium keinen solchen Beschluss fasst und eine inländische Gesellschaft, deren Arbeitnehmern Mitbestimmungsrechte zustehen, an der Gründung der SE beteiligt ist, ist die Mitbestimmung nach § 2 Abs. 12 Nr. 1 maßgeblich. Ist keine inländische Gesellschaft, deren Arbeitnehmern Mitbestimmungsrechte zustehen, beteiligt, findet die Form der Mitbestimmung nach § 2 Abs. 12 Anwendung, die sich auf die höchste Zahl der in den beteiligten Gesellschaften beschäftigten Arbeitnehmer erstreckt.
 
@@ -425,6 +514,8 @@ Die durch die Bildung und Tätigkeit des SE-Betriebsrats und des geschäftsführ
 
 4. für ein Mitglied nach § 6 Abs. 4 nur der Sprecherausschuss, der das Mitglied vorgeschlagen hat.
 
+Für das Abberufungsverfahren gelten die §§ 8 bis 10 entsprechend mit der Maßgabe, dass an die Stelle der beteiligten Gesellschaften, betroffenen Tochtergesellschaften und betroffenen Betriebe die SE, ihre Tochtergesellschaften und Betriebe treten; abweichend von § 8 Abs. 5 und § 10 Abs. 1 Satz 3 bedarf der Beschluss einer Mehrheit von drei Vierteln der abgegebenen Stimmen. Die Arbeitnehmervertreter sind von der Hauptversammlung der SE abzuberufen.
+
 (2) Die Wahl eines Mitglieds oder eines Ersatzmitglieds der Arbeitnehmer aus dem Inland im Aufsichts- oder Verwaltungsorgan kann angefochten werden, wenn gegen wesentliche Vorschriften über das Wahlrecht, die Wählbarkeit oder das Wahlverfahren verstoßen worden und eine Berichtigung nicht erfolgt ist, es sei denn, dass durch den Verstoß das Wahlergebnis nicht geändert oder beeinflusst werden konnte. Zur Anfechtung berechtigt sind die in Absatz 1 Satz 2 Genannten, der SE-Betriebsrat und die Leitung der SE. Die Klage muss innerhalb eines Monats nach dem Bestellungsbeschluss der Hauptversammlung erhoben werden.
 
 ### § 38 — Rechtsstellung; Innere Ordnung
@@ -444,6 +535,8 @@ Die durch die Bildung und Tätigkeit des SE-Betriebsrats und des geschäftsführ
 1. politischen, koalitionspolitischen, konfessionellen, karitativen, erzieherischen, wissenschaftlichen oder künstlerischen Bestimmungen oder
 
 2. Zwecken der Berichterstattung oder Meinungsäußerung, auf die Artikel 5 Abs. 1 Satz 2 des Grundgesetzes anzuwenden ist,
+
+dient, findet Abschnitt 2 keine Anwendung.
 
 (2) Eine Unterrichtung und Anhörung beschränkt sich auf die Gegenstände des § 28 Abs. 2 Nr. 5 bis 10 und des § 29 und erfolgt nur über den Ausgleich oder die Milderung der wirtschaftlichen Nachteile, die den Arbeitnehmern infolge der Unternehmens- oder Betriebsänderung entstehen.
 
@@ -496,6 +589,14 @@ Bei der Wahrnehmung ihrer Aufgaben genießen die
 3. Arbeitnehmervertreter, die in sonstiger Weise bei einem Verfahren zur Unterrichtung und Anhörung mitwirken;
 
 4. Arbeitnehmervertreter im Aufsichts- oder Verwaltungsorgan der SE;
+
+die Beschäftigte der SE, ihrer Tochtergesellschaften oder Betriebe oder einer der beteiligten Gesellschaften, betroffenen Tochtergesellschaften oder betroffenen Betriebe sind, den gleichen Schutz und die gleichen Sicherheiten wie die Arbeitnehmervertreter nach den Gesetzen und Gepflogenheiten des Mitgliedstaats, in dem sie beschäftigt sind. Dies gilt insbesondere für
+
+1. den Kündigungsschutz,
+
+2. die Teilnahme an den Sitzungen der jeweiligen in Satz 1 genannten Gremien und
+
+3. die Entgeltfortzahlung.
 
 ### § 43 — Missbrauchsverbot
 

@@ -54,6 +54,8 @@ Dieses Gesetz gilt für:
 
 3. hat der Empfänger, soweit er nicht Betreiber der Anlage ist, die die Abfälle erhält, das Begleitformular an den entsprechenden Stellen auszufüllen, es bei der Übernahme der betreffenden Abfälle zu unterzeichnen, es dem Betreiber der Anlage, die die Abfälle erhält, bei der Übergabe der Abfälle auszuhändigen und eine Kopie davon selbst zu behalten.
 
+Für die elektronische Mitführung, Übermittlung, Ausfüllung und Unterzeichnung gilt Artikel 26 Abs. 2 Buchstabe c, Abs. 3 und 4 der Verordnung (EG) Nr. 1013/2006 entsprechend.
+
 (3) Der Beförderer hat der Ausfuhrzollstelle gemäß Artikel 35 Abs. 3 Buchstabe c, auch in Verbindung mit Artikel 37 Abs. 2 Unterabs. 2 und Artikel 37 Abs. 5, und Artikel 38 Abs. 3 Buchstabe b der Verordnung (EG) Nr. 1013/2006 eine Kopie des Begleitformulars bei der Abgabe der Zollanmeldung vorzulegen. Der Beförderer hat der Ausgangszollstelle gemäß Artikel 35 Abs. 3 Buchstabe c, auch in Verbindung mit Artikel 37 Abs. 2 Unterabs. 2 und Artikel 37 Abs. 5, sowie Artikel 38 Abs. 3 Buchstabe b, Artikel 47 und Artikel 48 und der Eingangszollstelle gemäß Artikel 42 Abs. 3 Buchstabe c, auch in Verbindung mit Artikel 44 Abs. 3 und Artikel 45, sowie Artikel 47 und Artikel 48 der Verordnung (EG) Nr. 1013/2006 eine Kopie des Begleitformulars vorzulegen, wenn die Abfälle bei der Zollstelle vorgeführt werden.
 
 (4) Der Betreiber einer Anlage, die die Abfälle erhält, hat unverzüglich die Abfälle und das Begleitformular zu prüfen. Falls diese Prüfung ergibt, dass die Abfälle nicht dem Begleitformular oder dem Vertrag gemäß Artikel 5 der Verordnung (EG) Nr. 1013/2006 entsprechen, hat der Betreiber unverzüglich die zuständige Behörde gemäß § 14 Abs. 1 Satz 1 zu unterrichten.
@@ -104,6 +106,8 @@ Durch Besondere Gebührenverordnung des Bundesministeriums für Umwelt, Umwelt, 
 
 2. Einrichtungen oder Börsen von Selbstverwaltungskörperschaften oder Verbänden der Wirtschaft, welche die Abfälle zur Verwertung vermittelt haben, soweit dies auf den Austausch von Adressen veröffentlichter Angebote und Nachfragen beschränkt ist.
 
+Diejenigen, die zur Übernahme von Kosten für die Rücknahme verpflichtet sind, sind untereinander nach den Grundsätzen der Gesamtschuld zum Ausgleich verpflichtet.
+
 (3) Die Kosten, die den zuständigen Behörden im Zusammenhang mit der Rücknahme und der Verwertung oder Beseitigung oder der Verwertung oder Beseitigung auf andere Weise entstehen, hat die kostenpflichtige Person gemäß Artikel 23 oder 25 der Verordnung (EG) Nr. 1013/2006 in Verbindung mit Absatz 2 zu tragen. Es kann bestimmt werden, dass die kostenpflichtige Person die voraussichtlichen Kosten, die im Zusammenhang mit der Rücknahme oder der Verwertung oder Beseitigung auf andere Weise entstehen, im Voraus zu zahlen hat.
 
 (4) Soweit eine kostenpflichtige Person gemäß Artikel 23 oder 25 der Verordnung (EG) Nr. 1013/2006 in Verbindung mit Absatz 2 nicht in Anspruch genommen werden kann, trägt das Land, in dem die nach Absatz 1 Satz 1 bis 3 zuständige Behörde liegt, die Kosten für die Rücknahme oder die Verwertung oder Beseitigung auf andere Weise, abzüglich der von den Verursachenden und sonstigen erstattungspflichtigen dritten Personen gegenüber der nach Absatz 1 zuständigen Behörde erstatteten Kosten. Für Fälle der Erfüllung der Rücknahmeverpflichtung durch eine gemeinsame Einrichtung gemäß Absatz 1 Satz 4 können die Länder eine Kostenverteilung vereinbaren.
@@ -122,11 +126,25 @@ Durch Besondere Gebührenverordnung des Bundesministeriums für Umwelt, Umwelt, 
 
 4. Durchführung der Abfallwirtschaftsplanung, soweit dabei Verbringungen aus dem oder in das Bundesgebiet einbezogen werden.
 
+Folgende Behörden dürfen den Namen und die Anschrift, Geburtsdatum und -ort, Telefon- und Telefaxnummern, E-Mail-Adressen und den Bereich der Abfallverbringungen betreffende Versicherungen von Personen, die an der Verbringung von Abfällen und der damit verbundenen Verwertung oder Beseitigung beteiligt sind, und deren im genannten Bereich tätigen Unternehmen, einschließlich der Erzeuger und Betreiber von Anlagen, erheben, soweit dies zur Erfüllung der in Satz 1 genannten Aufgaben erforderlich ist:
+
+1. die Anlaufstelle nach § 15, die für die Abfallwirtschaft nach Bundes- oder Landesrecht zuständigen Behörden, die durch Rechtsverordnung mit öffentlich-rechtlichen Aufgaben der Abfallwirtschaft beauftragten Träger, die obersten Landesumweltbehörden, die gemeinsame Einrichtung nach § 8 Abs. 1 Satz 4,
+
+2. die Behörden der Zollverwaltung,
+
+3. die zuständigen Polizeibehörden einschließlich des Bundeskriminalamtes und der Landeskriminalämter,
+
+4. das Bundesamt für Logistik und Mobilität, das Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA), das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit, die Bundesanstalt für Landwirtschaft und Ernährung und das Auswärtige Amt.
+
 (2) Soweit in diesem Gesetz und in den Abfallgesetzen des Bundes und der Länder nichts anderes bestimmt ist, dürfen personenbezogene Daten nur bei den betroffenen Personen erhoben werden. Ohne deren Mitwirkung dürfen sie nur erhoben werden,
 
 1. wenn dies zur Erfüllung der in Absatz 1 Satz 1 genannten Aufgaben erforderlich ist und
 
-2. wenn a)diese Aufgaben ihrer Art nach eine Erhebung bei anderen Personen oder Stellen erforderlich machen oderb)die Erhebung bei der betroffenen Person einen unverhältnismäßigen Aufwand erfordern würde und keine Anhaltspunkte dafür bestehen, dass überwiegende schutzwürdige Interessen der betroffenen Person beeinträchtigt werden. diese Aufgaben ihrer Art nach eine Erhebung bei anderen Personen oder Stellen erforderlich machen oder die Erhebung bei der betroffenen Person einen unverhältnismäßigen Aufwand erfordern würde und keine Anhaltspunkte dafür bestehen, dass überwiegende schutzwürdige Interessen der betroffenen Person beeinträchtigt werden.
+2. wenn
+
+a) diese Aufgaben ihrer Art nach eine Erhebung bei anderen Personen oder Stellen erforderlich machen oder
+
+b) die Erhebung bei der betroffenen Person einen unverhältnismäßigen Aufwand erfordern würde und keine Anhaltspunkte dafür bestehen, dass überwiegende schutzwürdige Interessen der betroffenen Person beeinträchtigt werden.
 
 (3) Die in Absatz 1 Satz 2 genannten Stellen dürfen die erhobenen Daten an die anderen in Absatz 1 Satz 2 genannten Stellen sowie an die Bundesministerien der Finanzen, des Innern, für Bau und Heimat, für Wirtschaft und Energie, für Verkehr und digitale Infrastruktur, für Ernährung und Landwirtschaft, für Umwelt, Naturschutz und nukleare Sicherheit und an das Umweltbundesamt übermitteln, soweit dies zur Erfüllung der in Absatz 1 Satz 1 genannten Aufgaben erforderlich ist. Personenbezogene Daten, die von den in Absatz 4 genannten oder anderen ausländischen Stellen übermittelt worden sind, dürfen an die in Satz 1 genannten Stellen übermittelt werden, soweit dies zur Erfüllung der in Absatz 1 Satz 1 genannten Aufgaben erforderlich ist. Die nach Absatz 1 Satz 2 erhobenen Daten und personenbezogene Daten, die von den in Absatz 4 genannten oder anderen ausländischen Stellen übermittelt worden sind, dürfen an Gerichte und Strafverfolgungsbehörden übermittelt werden, ohne dass diese schriftlich darum gebeten haben, soweit aus Sicht der übermittelnden Stellen tatsächliche Anhaltspunkte dafür vorliegen, dass die Kenntnis der Daten für die Verfolgung von Straftaten oder Ordnungswidrigkeiten erforderlich ist.
 
@@ -156,6 +174,8 @@ Durch Besondere Gebührenverordnung des Bundesministeriums für Umwelt, Umwelt, 
 
 3. im Falle der Verbringung durch das Bundesgebiet die für die Durchfuhr zuständige Behörde gemäß § 14 Abs. 4
 
+unverzüglich schriftlich oder elektronisch über den Verdacht und die Gründe dafür. Dies gilt nicht, falls das Bundesamt für Logistik und Mobilität den alleinigen Verdacht eines Verstoßes gegen die Kennzeichnungspflicht gemäß § 10 Absatz 1 Satz 1 hat und entweder für dessen Verfolgung nach § 18 Absatz 5 zuständig ist oder den Vorgang an die zuständige Behörde des jeweiligen Landes abgibt.
+
 (4) Nachdem die Landesbehörde, die für das Gebiet zuständig ist, in dem die Kontrolle durchgeführt wurde, gemäß Absatz 3 unterrichtet wurde und den Verdacht und die Gründe dafür als stichhaltig erachtet, stellt sie auf Kosten und Gefahr der verfügungsberechtigten Person sicher, dass Vorkehrungen für die sichere Lagerung getroffen werden, bis
 
 1. die zuständige Behörde am Versandort im Falle des Artikels 24 Abs. 2 Unterabs. 1 der Verordnung (EG) Nr. 1013/2006,
@@ -163,6 +183,8 @@ Durch Besondere Gebührenverordnung des Bundesministeriums für Umwelt, Umwelt, 
 2. die zuständige Behörde am Bestimmungsort im Falle des Artikels 24 Abs. 3 Unterabs. 1 der Verordnung (EG) Nr. 1013/2006 oder
 
 3. die in den Nummern 1 und 2 genannten Behörden zusammen im Falle des Artikels 24 Abs. 5 der Verordnung (EG) Nr. 1013/2006
+
+anderweitig entschieden hat oder haben und ihr ihre Entscheidung schriftlich oder elektronisch mitgeteilt hat oder haben.
 
 (5) Im Falle des Absatzes 3 und im Falle einer Entdeckung gemäß Artikel 22 Abs. 9, Artikel 24 Abs. 7, Artikel 35 Abs. 6, auch in Verbindung mit Artikel 37 Abs. 2 Unterabs. 2 und Artikel 37 Abs. 5, Artikel 38 Abs. 7, Artikel 42 Abs. 5, auch in Verbindung mit Artikel 45, Artikel 47 und Artikel 48 Abs. 1, sowie Artikel 44 Abs. 5, auch in Verbindung mit Artikel 48 Abs. 2, der Verordnung (EG) Nr. 1013/2006 können die in den Absätzen 1 und 2 genannten Behörden Abfälle sowie deren Transport- und Verpackungsmittel auf Kosten und Gefahr der verfügungsberechtigten Person bis zur Behebung der festgestellten Mängel oder bis zur sicheren Lagerung sicherstellen.
 
@@ -276,13 +298,23 @@ Das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit gibt im E
 
 17. einer vollziehbaren Anordnung nach § 13 Satz 2 zuwiderhandelt oder
 
-18. einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union über die Verbringung von Abfällen zuwiderhandelt, diea)bestimmt, dass eine Verbringung nur so lange erfolgen darf, wie die Zustimmungen aller zuständigen Behörden gültig sind, oder dass die Ausfuhr oder Einfuhr von Abfällen verboten ist,b)bestimmt, dass Abfälle während der Verbringung nicht mit anderen Abfällen vermischt werden dürfen, oderc)inhaltlich einem in Nummer 2 bis 5, 7 bis 10, 16 oder 17 bezeichneten Tatbestand entspricht,soweit eine Rechtsverordnung nach Absatz 6 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist. bestimmt, dass eine Verbringung nur so lange erfolgen darf, wie die Zustimmungen aller zuständigen Behörden gültig sind, oder dass die Ausfuhr oder Einfuhr von Abfällen verboten ist, bestimmt, dass Abfälle während der Verbringung nicht mit anderen Abfällen vermischt werden dürfen, oder inhaltlich einem in Nummer 2 bis 5, 7 bis 10, 16 oder 17 bezeichneten Tatbestand entspricht,
+18. einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union über die Verbringung von Abfällen zuwiderhandelt, die
+
+a) bestimmt, dass eine Verbringung nur so lange erfolgen darf, wie die Zustimmungen aller zuständigen Behörden gültig sind, oder dass die Ausfuhr oder Einfuhr von Abfällen verboten ist,
+
+b) bestimmt, dass Abfälle während der Verbringung nicht mit anderen Abfällen vermischt werden dürfen, oder
+
+c) inhaltlich einem in Nummer 2 bis 5, 7 bis 10, 16 oder 17 bezeichneten Tatbestand entspricht,
+
+soweit eine Rechtsverordnung nach Absatz 6 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
 
 (2) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig eine illegale Verbringung im Sinne des Artikels 2 Nummer 35 Buchstabe d, e oder Buchstabe g Ziffer iii der Verordnung (EG) Nr. 1013/2006
 
 1. von gefährlichen Abfällen im Sinne des Artikels 3 Nummer 2 der Richtlinie 2008/98/EG oder
 
 2. von Abfällen im Sinne des Artikels 3 Nummer 1 der Richtlinie 2008/98/EG, die keine gefährlichen Abfälle im Sinne des Artikels 3 Nummer 2 der Richtlinie 2008/98/EG sind,
+
+durchführt.
 
 (3) Der Versuch einer Ordnungswidrigkeit nach Absatz 1 Nr. 18 Buchstabe a kann geahndet werden.
 
@@ -298,7 +330,13 @@ Das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit gibt im E
 
 1. Buchstabe a, b, c oder Buchstabe g Ziffer i oder Ziffer ii der Verordnung (EG) Nr. 1013/2006 oder
 
-2. Buchstabe f in Verbindung mit a)Artikel 34 Absatz 1 oder Absatz 3, Artikel 39, Artikel 40 Absatz 1, Artikel 41 Absatz 1 erster Halbsatz oder Artikel 43 Absatz 1 der Verordnung (EG) Nr. 1013/2006 oderb)Artikel 36 Absatz 1, auch in Verbindung mit Artikel 40 Absatz 2, der Verordnung (EG) Nr. 1013/2006 Artikel 34 Absatz 1 oder Absatz 3, Artikel 39, Artikel 40 Absatz 1, Artikel 41 Absatz 1 erster Halbsatz oder Artikel 43 Absatz 1 der Verordnung (EG) Nr. 1013/2006 oder Artikel 36 Absatz 1, auch in Verbindung mit Artikel 40 Absatz 2, der Verordnung (EG) Nr. 1013/2006
+2. Buchstabe f in Verbindung mit
+
+a) Artikel 34 Absatz 1 oder Absatz 3, Artikel 39, Artikel 40 Absatz 1, Artikel 41 Absatz 1 erster Halbsatz oder Artikel 43 Absatz 1 der Verordnung (EG) Nr. 1013/2006 oder
+
+b) Artikel 36 Absatz 1, auch in Verbindung mit Artikel 40 Absatz 2, der Verordnung (EG) Nr. 1013/2006
+
+von gefährlichen Abfällen im Sinne des Artikels 3 Nummer 2 der Richtlinie 2008/98/EG durchführt.
 
 (2) Ebenso wird bestraft, wer durch eine in § 18 Absatz 2 Nummer 1 bezeichnete vorsätzliche Handlung Leben oder Gesundheit eines anderen, Tiere oder Pflanzen, Gewässer, die Luft oder den Boden oder fremde Sachen von bedeutendem Wert gefährdet.
 
@@ -328,7 +366,13 @@ Das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit gibt im E
 
 1. Buchstabe a, b, c oder Buchstabe g Ziffer i oder Ziffer ii der Verordnung (EG) Nr. 1013/2006 oder
 
-2. Buchstabe f in Verbindung mit a)Artikel 34 Absatz 1 oder Absatz 3, Artikel 39, Artikel 40 Absatz 1, Artikel 41 Absatz 1 erster Halbsatz oder Artikel 43 Absatz 1 der Verordnung (EG) Nr. 1013/2006 oderb)Artikel 36 Absatz 1 Buchstabe b, f oder Buchstabe g, jeweils auch in Verbindung mit Artikel 40 Absatz 2, der Verordnung (EG) Nr. 1013/2006 Artikel 34 Absatz 1 oder Absatz 3, Artikel 39, Artikel 40 Absatz 1, Artikel 41 Absatz 1 erster Halbsatz oder Artikel 43 Absatz 1 der Verordnung (EG) Nr. 1013/2006 oder Artikel 36 Absatz 1 Buchstabe b, f oder Buchstabe g, jeweils auch in Verbindung mit Artikel 40 Absatz 2, der Verordnung (EG) Nr. 1013/2006
+2. Buchstabe f in Verbindung mit
+
+a) Artikel 34 Absatz 1 oder Absatz 3, Artikel 39, Artikel 40 Absatz 1, Artikel 41 Absatz 1 erster Halbsatz oder Artikel 43 Absatz 1 der Verordnung (EG) Nr. 1013/2006 oder
+
+b) Artikel 36 Absatz 1 Buchstabe b, f oder Buchstabe g, jeweils auch in Verbindung mit Artikel 40 Absatz 2, der Verordnung (EG) Nr. 1013/2006
+
+von Abfällen im Sinne des Artikels 3 Nummer 1 der Richtlinie 2008/98/EG, die keine gefährlichen Abfälle im Sinne des Artikels 3 Nummer 2 der Richtlinie 2008/98/EG sind, durchführt.
 
 (2) Ebenso wird bestraft, wer durch eine in § 18 Absatz 2 Nummer 2 bezeichnete vorsätzliche Handlung Leben oder Gesundheit eines anderen, Tiere oder Pflanzen, Gewässer, die Luft oder den Boden oder fremde Sachen von bedeutendem Wert gefährdet.
 
@@ -366,11 +410,13 @@ Ist eine Straftat nach § 18a oder § 18b oder eine Ordnungswidrigkeit nach § 1
 
 2. Gegenstände, auf die sich die Straftat oder Ordnungswidrigkeit bezieht,
 
+eingezogen werden. § 74a des Strafgesetzbuches und § 23 des Gesetzes über Ordnungswidrigkeiten sind anzuwenden.
+
 ### § 20 — Bestimmungen zum Verwaltungsverfahren
 
 Von den in diesem Gesetz und auf Grund dieses Gesetzes getroffenen Regelungen des Verwaltungsverfahrens kann durch Landesrecht nicht abgewichen werden.
 
-### Anhang — (zu § 18c)
+### Anhang — (zu § 18c) Fundstellenverzeichnis der Vorschriften des Rechts der Europäischen Gemeinschaft oder der Europäischen Union
 
 1. Verordnung (EG) Nr. 1013/2006 des Europäischen Parlaments und des Rates vom 14. Juni 2006 über die Verbringung von Abfällen (ABl. L 190 vom 12.7.2006, S. 1, L 318 vom 28.11.2008, S. 15, L 334 vom 13.12.2013, S. 46, L 277 vom 22.10.2015, S. 61), die zuletzt durch die Delegierte Verordnung (EU) 2020/2174 (ABl. L 433 vom 22.12.2020, S. 11) geändert worden ist,
 

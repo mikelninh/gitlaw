@@ -3,6 +3,7 @@
 **Abkürzung:** BootsbMstrV
 **Ausfertigungsdatum:** 2016-04-26
 **Stand:** Geändert durch Art. 2 Abs. 86 V v. 18.1.2022 I 39
+**Hinweis:** Ersetzt V 7110-3-100 v. 25.8.1992 I 1582 (BootbMstrV) und V 7110-3-128 v. 18.9.1996 I 1480 (SchiffbMstrV)
 
 ---
 
@@ -24,7 +25,13 @@ Im Bootsbauer-Handwerk sind zum Zwecke der Meisterprüfung folgende Fertigkeiten
 
 3. Auftragsabwicklungsprozesse planen, organisieren, überwachen und anpassen, Unteraufträge vergeben und deren Durchführung kontrollieren,
 
-4. Aufträge ausführen, insbesondere unter Berücksichtigung a)von gestalterischen Aspekten, Konstruktionen, Fertigungs- und Montagetechniken, Instandhaltungsanforderungen, Energie- und Ressourceneffizienz,b)von berufsbezogenen rechtlichen Vorschriften, technischen Richtlinien und Normen sowie unter Berücksichtigung der allgemein anerkannten Regeln der Technik undc)des Einsatzes von Personal, Material, Maschinen und Geräten sowie der Möglichkeiten zum Einsatz von Auszubildenden, von gestalterischen Aspekten, Konstruktionen, Fertigungs- und Montagetechniken, Instandhaltungsanforderungen, Energie- und Ressourceneffizienz, von berufsbezogenen rechtlichen Vorschriften, technischen Richtlinien und Normen sowie unter Berücksichtigung der allgemein anerkannten Regeln der Technik und des Einsatzes von Personal, Material, Maschinen und Geräten sowie der Möglichkeiten zum Einsatz von Auszubildenden,
+4. Aufträge ausführen, insbesondere unter Berücksichtigung
+
+a) von gestalterischen Aspekten, Konstruktionen, Fertigungs- und Montagetechniken, Instandhaltungsanforderungen, Energie- und Ressourceneffizienz,
+
+b) von berufsbezogenen rechtlichen Vorschriften, technischen Richtlinien und Normen sowie unter Berücksichtigung der allgemein anerkannten Regeln der Technik und
+
+c) des Einsatzes von Personal, Material, Maschinen und Geräten sowie der Möglichkeiten zum Einsatz von Auszubildenden,
 
 5. Konzepte für Betriebsstätten einschließlich Betriebs- und Lagerausstattung sowie für logistische Prozesse entwickeln und umsetzen; Transport und Lagerung von Booten planen und durchführen, Sicherheitsvorschriften anwenden,
 
@@ -86,6 +93,8 @@ Im Bootsbauer-Handwerk sind zum Zwecke der Meisterprüfung folgende Fertigkeiten
 
 5. ein Konzept für den Einbau eines bordelektrischen und bordelektronischen Systems im Sicherheitskleinspannungsbereich einschließlich der Leitungen erstellen und auf dieser Grundlage den Einbau planen, kalkulieren und durchführen; die Vernetzung mit der technischen Bordeinrichtung, der Antriebs-, der Vortriebs-, der Steuerungs- und der Ruderanlage herstellen und das System in Betrieb nehmen.
 
+Die durchgeführten Arbeiten sind zu kontrollieren und zu dokumentieren.
+
 (4) Für die Bewertung des Meisterprüfungsprojekts werden die einzelnen Arbeiten wie folgt gewichtet:
 
 1. die Bewertung der Planungsunterlagen mit 40 Prozent,
@@ -132,11 +141,71 @@ Im Fachgespräch hat der Prüfling nachzuweisen, dass er in der Lage ist,
 
 (2) In jedem der nachfolgend aufgeführten Handlungsfelder ist mindestens eine komplexe fallbezogene Aufgabe zu bearbeiten. Die fallbezogenen Aufgaben sind handwerksspezifisch, wobei die in den Handlungsfeldern nach den Nummern 1 bis 3 aufgeführten Qualifikationen auch handlungsfeldübergreifend verknüpft werden können.
 
-1. Konstruktion, Fertigung, technische Ausrüstung Der Prüfling hat nachzuweisen, dass er in der Lage ist, gestalterische, konstruktions- und fertigungstechnische Aufgaben unter Berücksichtigung wirtschaftlicher und ökologischer Aspekte in einem Bootsbauerbetrieb zu bearbeiten; dabei soll er berufsbezogene Sachverhalte analysieren und bewerten; bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis j aufgeführten Qualifikationen verknüpft werden: a)Entwürfe und Konstruktionen für Boote einschließlich des Innenausbaus unter Berücksichtigung von Bootstypen, Antriebsarten, Materialien und Verwendungszweck erstellen und vorhandene Konstruktionen bewerten,b)Fertigungsverfahren und Materialien für den Neu-, Aus- und Umbau von Booten auswählen und Auswahl begründen,c)Verfahren zur Oberflächenbehandlung von Holz, Metall und Kunststoffen auswählen und Auswahl begründen,d)Lösungen für das Ausrüsten und Montieren von Riggsystemen entwickeln, planen und begründen,e)Lösungen für den Einbau von Antriebs-, Vortriebs-, Steuerungs- und Ruderanlagen entwickeln, planen und begründen,f)Lösungen für den Einbau von technischen Bordeinrichtungen, insbesondere für Wasser, Abwasser, Heizung und Klima, entwickeln, planen und begründen,g)Lösungen für den Einbau von bordelektrischen und bordelektronischen Systemen entwickeln, planen und begründen,h)Konzepte für Refits unter Berücksichtigung von Kundenanforderungen entwickeln und begründen,i)Schäden, Störungen und deren Ursachen analysieren, Maßnahmen zur Beseitigung der Schäden und Störungen entwickeln und begründen sowiej)Lösungen für die Herstellung und Montage von Luken, Fenstern, Türen, Zubehörteilen und Beschlägen sowie von Schließ- und Schutzsystemen planen und begründen; Entwürfe und Konstruktionen für Boote einschließlich des Innenausbaus unter Berücksichtigung von Bootstypen, Antriebsarten, Materialien und Verwendungszweck erstellen und vorhandene Konstruktionen bewerten, Fertigungsverfahren und Materialien für den Neu-, Aus- und Umbau von Booten auswählen und Auswahl begründen, Verfahren zur Oberflächenbehandlung von Holz, Metall und Kunststoffen auswählen und Auswahl begründen, Lösungen für das Ausrüsten und Montieren von Riggsystemen entwickeln, planen und begründen, Lösungen für den Einbau von Antriebs-, Vortriebs-, Steuerungs- und Ruderanlagen entwickeln, planen und begründen, Lösungen für den Einbau von technischen Bordeinrichtungen, insbesondere für Wasser, Abwasser, Heizung und Klima, entwickeln, planen und begründen, Lösungen für den Einbau von bordelektrischen und bordelektronischen Systemen entwickeln, planen und begründen, Konzepte für Refits unter Berücksichtigung von Kundenanforderungen entwickeln und begründen, Schäden, Störungen und deren Ursachen analysieren, Maßnahmen zur Beseitigung der Schäden und Störungen entwickeln und begründen sowie Lösungen für die Herstellung und Montage von Luken, Fenstern, Türen, Zubehörteilen und Beschlägen sowie von Schließ- und Schutzsystemen planen und begründen;
+1. Konstruktion, Fertigung, technische Ausrüstung
 
-2. Auftragsabwicklung Der Prüfling hat nachzuweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse in einem Bootsbauerbetrieb erfolgs-, kunden- und qualitätsorientiert zu planen und die Durchführung der Prozesse zu kontrollieren und abzuschließen, auch unter Anwendung branchenspezifischer Software; bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis i aufgeführten Qualifikationen verknüpft werden: a)Möglichkeiten der Auftragsbeschaffung darstellen,b)Vorgehensweise bei der Ermittlung von Kundenanforderungen aufzeigen und Kundenanforderungen hinsichtlich ihrer Umsetzbarkeit beurteilen,c)Angebotsunterlagen erstellen und externe Angebote auswerten, Angebotskalkulation durchführen und ein Angebot erstellen,d)Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung von Fertigung und Montage sowie unter Berücksichtigung des Einsatzes von Personal, Material und Geräten bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen,e)berufsbezogene rechtliche Vorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden, insbesondere Fragen der Haftung bei der Herstellung, der Montage und der Instandhaltung beurteilen,f)Arbeitspläne, Skizzen und Fertigungszeichnungen erstellen sowie vorgegebene Skizzen und Zeichnungen bewerten und anpassen,g)den auftragsbezogenen Einsatz von Material, Maschinen und Geräten bestimmen und die Auswahl begründen,h)Unteraufträge vergeben und kontrollieren,i)Nachkalkulationen durchführen; Möglichkeiten der Auftragsbeschaffung darstellen, Vorgehensweise bei der Ermittlung von Kundenanforderungen aufzeigen und Kundenanforderungen hinsichtlich ihrer Umsetzbarkeit beurteilen, Angebotsunterlagen erstellen und externe Angebote auswerten, Angebotskalkulation durchführen und ein Angebot erstellen, Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung von Fertigung und Montage sowie unter Berücksichtigung des Einsatzes von Personal, Material und Geräten bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen, berufsbezogene rechtliche Vorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden, insbesondere Fragen der Haftung bei der Herstellung, der Montage und der Instandhaltung beurteilen, Arbeitspläne, Skizzen und Fertigungszeichnungen erstellen sowie vorgegebene Skizzen und Zeichnungen bewerten und anpassen, den auftragsbezogenen Einsatz von Material, Maschinen und Geräten bestimmen und die Auswahl begründen, Unteraufträge vergeben und kontrollieren, Nachkalkulationen durchführen;
+Der Prüfling hat nachzuweisen, dass er in der Lage ist, gestalterische, konstruktions- und fertigungstechnische Aufgaben unter Berücksichtigung wirtschaftlicher und ökologischer Aspekte in einem Bootsbauerbetrieb zu bearbeiten; dabei soll er berufsbezogene Sachverhalte analysieren und bewerten; bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis j aufgeführten Qualifikationen verknüpft werden:
 
-3. Betriebsführung und Betriebsorganisation Der Prüfling hat nachzuweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und der Betriebsorganisation in einem Bootsbauerbetrieb unter Berücksichtigung der rechtlichen Vorschriften wahrzunehmen, auch unter Anwendung von Informations- und Kommunikationssystemen; bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis h aufgeführten Qualifikationen verknüpft werden: a)betriebliche Kosten ermitteln und dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)betriebliche Kostenstrukturen überprüfen und betriebliche Kennzahlen ermitteln,c)Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten,d)die Bedeutung des betrieblichen Qualitätsmanagements für den Unternehmenserfolg darstellen, Maßnahmen des Qualitätsmanagements festlegen und begründen sowie Dokumentationen dazu bewerten,e)Aufgaben der Personalverwaltung wahrnehmen und die Notwendigkeit der Personalentwicklung begründen, insbesondere unter Berücksichtigung von Auftragslage und Auftragsabwicklung,f)betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln, Gefahrenpotenziale ermitteln und beurteilen sowie Schutzmaßnahmen festlegen,g)Konzepte für Betriebsstätten, einschließlich gewerkspezifischer Betriebs- und Lagerausstattungen, sowie logistische Prozesse planen und darstellen,h)den Nutzen zwischenbetrieblicher Kooperationen auftragsbezogen prüfen sowie Konsequenzen aufzeigen und bewerten, insbesondere für die betriebsinterne Organisation sowie für das betriebliche Personalwesen. betriebliche Kosten ermitteln und dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, betriebliche Kostenstrukturen überprüfen und betriebliche Kennzahlen ermitteln, Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten, die Bedeutung des betrieblichen Qualitätsmanagements für den Unternehmenserfolg darstellen, Maßnahmen des Qualitätsmanagements festlegen und begründen sowie Dokumentationen dazu bewerten, Aufgaben der Personalverwaltung wahrnehmen und die Notwendigkeit der Personalentwicklung begründen, insbesondere unter Berücksichtigung von Auftragslage und Auftragsabwicklung, betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln, Gefahrenpotenziale ermitteln und beurteilen sowie Schutzmaßnahmen festlegen, Konzepte für Betriebsstätten, einschließlich gewerkspezifischer Betriebs- und Lagerausstattungen, sowie logistische Prozesse planen und darstellen, den Nutzen zwischenbetrieblicher Kooperationen auftragsbezogen prüfen sowie Konsequenzen aufzeigen und bewerten, insbesondere für die betriebsinterne Organisation sowie für das betriebliche Personalwesen.
+a) Entwürfe und Konstruktionen für Boote einschließlich des Innenausbaus unter Berücksichtigung von Bootstypen, Antriebsarten, Materialien und Verwendungszweck erstellen und vorhandene Konstruktionen bewerten,
+
+b) Fertigungsverfahren und Materialien für den Neu-, Aus- und Umbau von Booten auswählen und Auswahl begründen,
+
+c) Verfahren zur Oberflächenbehandlung von Holz, Metall und Kunststoffen auswählen und Auswahl begründen,
+
+d) Lösungen für das Ausrüsten und Montieren von Riggsystemen entwickeln, planen und begründen,
+
+e) Lösungen für den Einbau von Antriebs-, Vortriebs-, Steuerungs- und Ruderanlagen entwickeln, planen und begründen,
+
+f) Lösungen für den Einbau von technischen Bordeinrichtungen, insbesondere für Wasser, Abwasser, Heizung und Klima, entwickeln, planen und begründen,
+
+g) Lösungen für den Einbau von bordelektrischen und bordelektronischen Systemen entwickeln, planen und begründen,
+
+h) Konzepte für Refits unter Berücksichtigung von Kundenanforderungen entwickeln und begründen,
+
+i) Schäden, Störungen und deren Ursachen analysieren, Maßnahmen zur Beseitigung der Schäden und Störungen entwickeln und begründen sowie
+
+j) Lösungen für die Herstellung und Montage von Luken, Fenstern, Türen, Zubehörteilen und Beschlägen sowie von Schließ- und Schutzsystemen planen und begründen;
+
+2. Auftragsabwicklung
+
+Der Prüfling hat nachzuweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse in einem Bootsbauerbetrieb erfolgs-, kunden- und qualitätsorientiert zu planen und die Durchführung der Prozesse zu kontrollieren und abzuschließen, auch unter Anwendung branchenspezifischer Software; bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis i aufgeführten Qualifikationen verknüpft werden:
+
+a) Möglichkeiten der Auftragsbeschaffung darstellen,
+
+b) Vorgehensweise bei der Ermittlung von Kundenanforderungen aufzeigen und Kundenanforderungen hinsichtlich ihrer Umsetzbarkeit beurteilen,
+
+c) Angebotsunterlagen erstellen und externe Angebote auswerten, Angebotskalkulation durchführen und ein Angebot erstellen,
+
+d) Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung von Fertigung und Montage sowie unter Berücksichtigung des Einsatzes von Personal, Material und Geräten bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen,
+
+e) berufsbezogene rechtliche Vorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden, insbesondere Fragen der Haftung bei der Herstellung, der Montage und der Instandhaltung beurteilen,
+
+f) Arbeitspläne, Skizzen und Fertigungszeichnungen erstellen sowie vorgegebene Skizzen und Zeichnungen bewerten und anpassen,
+
+g) den auftragsbezogenen Einsatz von Material, Maschinen und Geräten bestimmen und die Auswahl begründen,
+
+h) Unteraufträge vergeben und kontrollieren,
+
+i) Nachkalkulationen durchführen;
+
+3. Betriebsführung und Betriebsorganisation
+
+Der Prüfling hat nachzuweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und der Betriebsorganisation in einem Bootsbauerbetrieb unter Berücksichtigung der rechtlichen Vorschriften wahrzunehmen, auch unter Anwendung von Informations- und Kommunikationssystemen; bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis h aufgeführten Qualifikationen verknüpft werden:
+
+a) betriebliche Kosten ermitteln und dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
+
+b) betriebliche Kostenstrukturen überprüfen und betriebliche Kennzahlen ermitteln,
+
+c) Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten,
+
+d) die Bedeutung des betrieblichen Qualitätsmanagements für den Unternehmenserfolg darstellen, Maßnahmen des Qualitätsmanagements festlegen und begründen sowie Dokumentationen dazu bewerten,
+
+e) Aufgaben der Personalverwaltung wahrnehmen und die Notwendigkeit der Personalentwicklung begründen, insbesondere unter Berücksichtigung von Auftragslage und Auftragsabwicklung,
+
+f) betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln, Gefahrenpotenziale ermitteln und beurteilen sowie Schutzmaßnahmen festlegen,
+
+g) Konzepte für Betriebsstätten, einschließlich gewerkspezifischer Betriebs- und Lagerausstattungen, sowie logistische Prozesse planen und darstellen,
+
+h) den Nutzen zwischenbetrieblicher Kooperationen auftragsbezogen prüfen sowie Konsequenzen aufzeigen und bewerten, insbesondere für die betriebsinterne Organisation sowie für das betriebliche Personalwesen.
 
 ### § 9 — Prüfungsdauer und Bestehen des Teils II
 

@@ -2,7 +2,8 @@
 
 **Abkürzung:** SchwbAwV
 **Ausfertigungsdatum:** 1981-05-15
-**Stand:** Neugefasst durch Bek. v. 25.7.1991 I 1739;
+**Stand:** zuletzt geändert durch Art. 52 G v. 20.8.2021 I 3932
+**Hinweis:** Neugefasst durch Bek. v. 25.7.1991 I 1739;
 
 ---
 
@@ -26,11 +27,59 @@
 
 (2) Im Ausweis sind folgende Merkzeichen einzutragen:
 
-1. VB a)wenn der schwerbehinderte Mensch wegen eines Grades der Schädigungsfolgen von mindestens 50 Anspruch auf Leistungen nach anderen Bundesgesetzen in entsprechender Anwendung aa)der Vorschriften des Vierzehnten Buches Sozialgesetzbuch oderbb)des Bundesversorgungsgesetzes in der bis zum 31. Dezember 2023 geltenden Fassung oderb)wenn der Grad der Schädigungsfolgen wegen des Zusammentreffens mehrerer Ansprüche auf folgende Leistungen in seiner Gesamtheit mindestens 50 beträgt und weder die Bezeichnung „kriegsbeschädigt“ noch das Merkzeichen „EB“ einzutragen ist: aa)auf Leistungen nach dem Vierzehnten Buch Sozialgesetzbuch,bb)auf Leistungen nach dem Bundesversorgungsgesetz in der bis zum 31. Dezember 2023 geltenden Fassung,cc)auf Leistungen nach Bundesgesetzen in entsprechender Anwendung der Vorschriften des Bundesversorgungsgesetzes in der bis zum 31. Dezember 2023 geltenden Fassung oderdd)auf Leistungen nach dem Bundesentschädigungsgesetz,c)wenn der schwerbehinderte Mensch wegen eines Grades der Schädigungsfolgen von mindestens 50 Anspruch auf Leistungen nach dem Soldatenentschädigungsgesetz, wenn der schwerbehinderte Mensch wegen eines Grades der Schädigungsfolgen von mindestens 50 Anspruch auf Leistungen nach anderen Bundesgesetzen in entsprechender Anwendung aa)der Vorschriften des Vierzehnten Buches Sozialgesetzbuch oderbb)des Bundesversorgungsgesetzes in der bis zum 31. Dezember 2023 geltenden Fassung oder der Vorschriften des Vierzehnten Buches Sozialgesetzbuch oder des Bundesversorgungsgesetzes in der bis zum 31. Dezember 2023 geltenden Fassung oder wenn der Grad der Schädigungsfolgen wegen des Zusammentreffens mehrerer Ansprüche auf folgende Leistungen in seiner Gesamtheit mindestens 50 beträgt und weder die Bezeichnung „kriegsbeschädigt“ noch das Merkzeichen „EB“ einzutragen ist: aa)auf Leistungen nach dem Vierzehnten Buch Sozialgesetzbuch,bb)auf Leistungen nach dem Bundesversorgungsgesetz in der bis zum 31. Dezember 2023 geltenden Fassung,cc)auf Leistungen nach Bundesgesetzen in entsprechender Anwendung der Vorschriften des Bundesversorgungsgesetzes in der bis zum 31. Dezember 2023 geltenden Fassung oderdd)auf Leistungen nach dem Bundesentschädigungsgesetz, auf Leistungen nach dem Vierzehnten Buch Sozialgesetzbuch, auf Leistungen nach dem Bundesversorgungsgesetz in der bis zum 31. Dezember 2023 geltenden Fassung, auf Leistungen nach Bundesgesetzen in entsprechender Anwendung der Vorschriften des Bundesversorgungsgesetzes in der bis zum 31. Dezember 2023 geltenden Fassung oder auf Leistungen nach dem Bundesentschädigungsgesetz, wenn der schwerbehinderte Mensch wegen eines Grades der Schädigungsfolgen von mindestens 50 Anspruch auf Leistungen nach dem Soldatenentschädigungsgesetz,
+1. VB
 
-2. EB wenn der schwerbehinderte Mensch wegen eines Grades der Schädigungsfolgen von mindestens 50 Entschädigung nach § 28 des Bundesentschädigungsgesetzes erhält. wenn der schwerbehinderte Mensch wegen eines Grades der Schädigungsfolgen von mindestens 50 Entschädigung nach § 28 des Bundesentschädigungsgesetzes erhält.
+a) wenn der schwerbehinderte Mensch wegen eines Grades der Schädigungsfolgen von mindestens 50 Anspruch auf Leistungen nach anderen Bundesgesetzen in entsprechender Anwendung
+
+aa) der Vorschriften des Vierzehnten Buches Sozialgesetzbuch oder
+
+bb) des Bundesversorgungsgesetzes in der bis zum 31. Dezember 2023 geltenden Fassung oder
+
+b) wenn der Grad der Schädigungsfolgen wegen des Zusammentreffens mehrerer Ansprüche auf folgende Leistungen in seiner Gesamtheit mindestens 50 beträgt und weder die Bezeichnung „kriegsbeschädigt“ noch das Merkzeichen „EB“ einzutragen ist:
+
+aa) auf Leistungen nach dem Vierzehnten Buch Sozialgesetzbuch,
+
+bb) auf Leistungen nach dem Bundesversorgungsgesetz in der bis zum 31. Dezember 2023 geltenden Fassung,
+
+cc) auf Leistungen nach Bundesgesetzen in entsprechender Anwendung der Vorschriften des Bundesversorgungsgesetzes in der bis zum 31. Dezember 2023 geltenden Fassung oder
+
+dd) auf Leistungen nach dem Bundesentschädigungsgesetz,
+
+c) wenn der schwerbehinderte Mensch wegen eines Grades der Schädigungsfolgen von mindestens 50 Anspruch auf Leistungen nach dem Soldatenentschädigungsgesetz,
+
+2. EB
+
+wenn der schwerbehinderte Mensch wegen eines Grades der Schädigungsfolgen von mindestens 50 Entschädigung nach § 28 des Bundesentschädigungsgesetzes erhält.
+
+Beim Zusammentreffen der Voraussetzungen für die Eintragung der Bezeichnung nach Absatz 1 und des Merkzeichens nach Satz 1 Nr. 2 ist die Bezeichnung "Kriegsbeschädigt" einzutragen, es sei denn, der schwerbehinderte Mensch beantragt die Eintragung des Merkzeichens "EB".
 
 ### § 3 — Weitere Merkzeichen
+
+(1) Im Ausweis sind auf der Rückseite folgende Merkzeichen einzutragen:
+
+| 1. | aG | wenn der schwerbehinderte Mensch außergewöhnlich gehbehindert im Sinne des § 229 Absatz 3 des Neunten Buches Sozialgesetzbuch ist, |
+| --- | --- | --- |
+
+| 2. | H | wenn der schwerbehinderte Mensch hilflos im Sinne des § 33b des Einkommensteuergesetzes oder entsprechender Vorschriften ist, |
+| --- | --- | --- |
+
+| 3. | BI | wenn der schwerbehinderte Mensch blind im Sinne des § 72 Abs. 5 des Zwölften Buches Sozialgesetzbuch oder entsprechender Vorschriften ist, |
+| --- | --- | --- |
+
+| 4. | GI | wenn der schwerbehinderte Mensch gehörlos im Sinne des § 228 des Neunten Buches Sozialgesetzbuch ist, |
+| --- | --- | --- |
+
+| 5. | RF | wenn der schwerbehinderte Mensch die landesrechtlich festgelegten gesundheitlichen Voraussetzungen für die Befreiung von der Rundfunkgebührenpflicht erfüllt, |
+| --- | --- | --- |
+
+| 6. | 1. Kl. | wenn der schwerbehinderte Mensch die im Verkehr mit Eisenbahnen tariflich festgelegten gesundheitlichen Voraussetzungen für die Benutzung der 1. Wagenklasse mit Fahrausweis der 2. Wagenklasse erfüllt, |
+| --- | --- | --- |
+
+| 7. | G | wenn der schwerbehinderte Mensch in seiner Bewegungsfähigkeit im Straßenverkehr erheblich beeinträchtigt im Sinne des § 229 Absatz 1 Satz 1 des Neunten Buches Sozialgesetzbuch oder entsprechender Vorschriften ist, |
+| --- | --- | --- |
+
+| 8. | TBI | wenn der schwerbehinderte Mensch wegen einer Störung der Hörfunktion mindestens einen Grad der Behinderung von 70 und wegen einer Störung des Sehvermögens einen Grad der Behinderung von 100 hat. |
+| --- | --- | --- |
 
 (2) Ist der schwerbehinderte Mensch zur Mitnahme einer Begleitperson im Sinne des § 229 Absatz 2 des Neunten Buches Sozialgesetzbuch berechtigt, sind auf der Vorderseite des Ausweises das Merkzeichen „B“ und der Satz „Die Berechtigung zur Mitnahme einer Begleitperson ist nachgewiesen“ einzutragen.
 
@@ -53,6 +102,8 @@
 (2) Die Eintragung von Merkzeichen oder sonstigen Vermerken, die in dieser Verordnung (§§ 2, 3, 4 Abs. 1 und § 5 Abs. 3) nicht vorgesehen sind, ist unzulässig.
 
 ### § 5 — Lichtbild
+
+(1) Der Ausweis ist mit einem Bild des schwerbehinderten Menschen zu versehen, wenn dieser das 10. Lebensjahr vollendet hat. Hierzu hat der schwerbehinderte Mensch ein Passbild beizubringen.
 
 (2) Bei schwerbehinderten Menschen, die das Haus nicht oder nur mit Hilfe eines Krankenwagens verlassen können, ist der Ausweis auf Antrag ohne Lichtbild auszustellen.
 
@@ -80,8 +131,7 @@
 
 ### § 7 — (weggefallen)
 
-## Zweiter Abschnitt: Ausweis für sonstige Personen
-zur unentgeltlichen Beförderung im öffentlichen Personenverkehr
+## Zweiter Abschnitt: Ausweis für sonstige Personen zur unentgeltlichen Beförderung im öffentlichen Personenverkehr
 
 ### § 8 — Ausweis für sonstige freifahrtberechtigte Personen
 
@@ -97,17 +147,52 @@ Bis zum 31. Dezember 2014 ausgestellte Ausweise, die keine Identifikationskarten
 
 ### Muster 1
 
+(Fundstelle: BGBl I 1991, 1743; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+(Vorderseite) (nicht darstellbares Ausweisformular) (Rückseite) (nicht darstellbares Ausweisformular) Der Ausweis ist amtlicher Nachweis für die Eigenschaft als schwerbehinderter Mensch, den Grad der Behinderung, die auf ihm eingetragenen weiteren gesundheitlichen Merkmale und die Zugehörigkeit zu Sondergruppen. Er dient dem Nachweis für die Inanspruchnahme von Rechten und Nachteilsausgleichen, die schwerbehinderten Menschen nach dem Neunten Buch Sozialgesetzbuch oder nach anderen Vorschriften zustehen. Änderungen in den für die Eintragungen maßgebenden Verhältnissen sind der ausstellenden Behörde unverzüglich mitzuteilen. Nach Aufforderung ist der Ausweis, der Eigentum der ausstellenden Behörde bleibt, zum Zwecke der Berichtigung oder Einziehung vorzulegen. Die mißbräuchliche Verwendung ist strafbar.
+
 ### Muster 2
+
+(Fundstelle: BGBl. I 2012, 1276)
+
+Beiblatt zum Ausweis des Versorgungsamtes
+
+[Abbildung: siehe amtliche Fassung]
 
 ### Muster 3
 
+(Inhalt: nicht darstellbares Muster, Fundstelle: BGBl I 1991, 1744)
+
 ### Muster 4
+
+(Fundstelle: BGBl I 1991, 1745; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+(Vorderseite) (nicht darstellbares Ausweisformular) (Rückseite) Der Ausweis ist amtlicher Nachweis für die Zugehörigkeit des Ausweisinhabers oder der Ausweisinhaberin zu den freifahrtberechtigten Personen im Sinne des Artikels 2 Abs. 1 des Gesetzes über die unentgeltliche Beförderung Schwerbehinderter im öffentlichen Personenverkehr vom 9. Juli 1979 (BGBl. I S. 989). Gegen Vorzeigen dieses Ausweises und des mit einer Wertmarke versehenen Beiblattes ist der Ausweisinhaber oder die Ausweisinhaberin im Nahverkehr im Sinne des § 147 abs. 1 des Neunten Buches Sozialgesetzbuch unentgeltlich zu befördern. Das gleiche gilt im Nah- und Fernverkehr im Sinne des § 147 des Neunten Buches Sozialgesetzbuch für die Beförderung
 
 1. einer Begleitperson des Ausweisinhabers oder der Ausweisinhaberin, wenn dieser infolge einer Behinderung in seiner Bewegungsfähigkeit im Straßenverkehr erheblich beeinträchtigt und infolgedessen auf eine ständige Begleitung angewiesen ist, sofern dies im Ausweis mit dem Merkzeichen B eingetragen ist, und
 
 2. des Handgepäcks, eines mitgeführten Krankenfahrstuhls, soweit die Beschaffenheit des Verkehrsmittels dies zuläßt, sonstiger orthopädischer Hilfsmittel und eines Führhundes.
 
+Änderungen in den für die Eintragungen maßgebenden Verhältnissen sind der ausstellenden Behörde unverzüglich mitzuteilen. Nach Aufforderung ist der Ausweis, der Eigentum der ausstellenden Behörde bleibt, zum Zwecke der Berichtigung oder Einziehung vorzulegen. Die mißbräuchliche Verwendung ist strafbar.
+
 ### Muster 5
+
+(Fundstelle: BGBl. I 2012, 1277)
+
+Schwerbehindertenausweis nach § 1 Absatz 5 (Vorder- und Rückseite)
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+Spezifikationen:
+
+| Größe | 85,60 mm x 53,98 mm (ID-1) entsprechend ISO/IEC 7810 |
+| --- | --- |
+| Beschaffenheit | entsprechend ISO/IEC 7810 |
+| Farben | grün: RAL 120 80 30 P orange: RAL 040 80 20 P |
+| Schrift | schwarz Schriftart: arial narrow bold Schriftgröße: 21 Punkt/12 Punkt/8 Punkt |
+| taktile Erkennbarkeit | Buchstabenfolge sch-b-a entsprechend ISO/IEC 7811-9. Wird auf Ausweise mit dem Merkzeichen „Bl“ aufgebracht. |
 
 Die Farbtöne sind dem Farbregister RAL Design System, herausgegeben von RAL Farben gGmbH, Siegburger Str. 39, 53757 St. Augustin, zu entnehmen.
 

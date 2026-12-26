@@ -2,7 +2,7 @@
 
 **Abkürzung:** BDBOSG
 **Ausfertigungsdatum:** 2006-08-28
-**Stand:** Zuletzt geändert durch Art. 9 G v. 19.12.2022 I 2632
+**Stand:** Zuletzt geändert durch Art. 12 Abs. 17 G v. 22.10.2026 I Nr. 318
 
 ---
 
@@ -102,6 +102,8 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 4. die Wirtschaftsführung einschließlich Buchführung und Rechnungslegung.
 
+Die Satzung darf nicht von den Vorgaben des Verwaltungsabkommens nach § 7 abweichen. § 109 Abs. 2 Satz 2 der Bundeshaushaltsordnung ist anzuwenden.
+
 ### § 7 — Verwaltungsabkommen
 
 Die Beteiligung der Länder am Digitalfunk BOS wird in einem Verwaltungsabkommen zwischen Bund und Ländern geregelt. Hierbei sollen insbesondere Bestimmungen getroffen werden über
@@ -133,6 +135,8 @@ Die Bundesanstalt untersteht der Aufsicht des Bundesministeriums des Innern, fü
 - eine Übersicht über die Planstellen und Stellen sowie
 
 - eine Überleitungsrechnung auf Einnahmen und Ausgaben
+
+umfasst. Der Wirtschaftsplan weist Investitionen und Aufwendungen für Aufgaben gemäß § 2 Absatz 1 Satz 1, Absatz 2 Satz 1 und Absatz 3 Satz 1 jeweils gesondert aus. Zusammen mit dem Wirtschaftsplan stellt die Präsidentin oder der Präsident eine mittelfristige Planung (Erfolgs-, Investitions- und Finanzierungsvorschau) auf, die das Planjahr und mindestens drei darauf folgende Geschäftsjahre umfasst. Geschäftsjahr ist das Kalenderjahr. Die näheren Einzelheiten regelt die Satzung.
 
 (2) Die Präsidentin oder der Präsident legt dem Verwaltungsrat und dem Bundesministerium des Innern, für Bau und Heimat den Wirtschaftsplan und die mittelfristige Planung unverzüglich vor. Der Wirtschaftsplan wird im Rahmen seiner Zuständigkeit gemäß § 5 Absatz 1 Satz 1 vom Verwaltungsrat und vom Bundesministerium des Innern, für Bau und Heimat für übertragene Aufgaben gemäß § 2 Absatz 2 Satz 1 und Absatz 3 Satz 1 festgestellt. Er bedarf der Genehmigung des Bundesministeriums des Innern, für Bau und Heimat im Einvernehmen mit dem Bundesministerium der Finanzen.
 
@@ -176,7 +180,9 @@ Auf die Arbeitnehmerinnen, Arbeitnehmer und Auszubildenden der Bundesanstalt sin
 
 3. Dritte von dem Zugang zu Gebäuden, Einrichtungen und Computersystemen oder von der Steuerung solcher Systeme ausschließen.
 
-(2) Anordnungen nach Absatz 1 müssen auf den Zeitraum beschränkt werden, in dem die Gefahr andauert. Im Übrigen gelten die §§ 15 bis 20 des Bundespolizeigesetzes entsprechend.
+Die Umsetzung der Anordnung nach Satz 1 erfolgt auf Ersuchen der Präsidentin oder des Präsidenten durch die zuständige Polizei- oder Ordnungsbehörde. Ein generelles Ersuchen ist zulässig. Die Voraussetzungen für ein Tätigwerden werden in diesem Fall durch vorherige Vereinbarung festgelegt. Die sonstigen Vorschriften und Grundsätze der Amts- und Vollzugshilfe bleiben unberührt.
+
+(2) Anordnungen nach Absatz 1 müssen auf den Zeitraum beschränkt werden, in dem die Gefahr andauert. Im Übrigen gelten die §§ 16 bis 21 des Bundespolizeigesetzes entsprechend.
 
 (3) Erleidet jemand infolge einer rechtmäßigen Anordnung nach Absatz 1 einen Schaden an seinem Eigentum, so ist ihm ein angemessener Ausgleich zu gewähren, soweit er den Schaden nicht durch ein Tun oder Unterlassen zu verantworten hat.
 
@@ -210,11 +216,21 @@ Auf die Arbeitnehmerinnen, Arbeitnehmer und Auszubildenden der Bundesanstalt sin
 
 1. die Anforderungen an den Antrag, die Reihenfolge der Bearbeitung der Anträge, die Mitwirkungspflichten von Antragstellern und die Veröffentlichung erteilter Zertifikate,
 
-2. die Form und die Voraussetzungen einer Veröffentlichung der von der Bundesanstalt vorgegebenen a)Leistungsmerkmale einschließlich der dazugehörigen Leistungsbeschreibungen, die sich auch auf die Bedienbarkeit beziehen können,b)Einstufung einzelner Leistungsmerkmale als zwingend erforderlich,c)weiteren Anforderungen nach § 15a Absatz 1 Satz 3 Nummer 2 sowied)Prüfkriterien nach § 15a Absatz 2 Satz 3, Leistungsmerkmale einschließlich der dazugehörigen Leistungsbeschreibungen, die sich auch auf die Bedienbarkeit beziehen können, Einstufung einzelner Leistungsmerkmale als zwingend erforderlich, weiteren Anforderungen nach § 15a Absatz 1 Satz 3 Nummer 2 sowie Prüfkriterien nach § 15a Absatz 2 Satz 3,
+2. die Form und die Voraussetzungen einer Veröffentlichung der von der Bundesanstalt vorgegebenen
+
+a) Leistungsmerkmale einschließlich der dazugehörigen Leistungsbeschreibungen, die sich auch auf die Bedienbarkeit beziehen können,
+
+b) Einstufung einzelner Leistungsmerkmale als zwingend erforderlich,
+
+c) weiteren Anforderungen nach § 15a Absatz 1 Satz 3 Nummer 2 sowie
+
+d) Prüfkriterien nach § 15a Absatz 2 Satz 3,
 
 3. die Dauer der in § 15a Absatz 5 genannten Übergangsfrist; die Übergangsfrist endet spätestens am 31. Dezember 2011,
 
 4. die Maßstäbe für die Einstufung einer Änderung eines bereits zertifizierten Endgerätes als wesentlich oder unwesentlich und die Einzelheiten der Anzeige nach § 15a Absatz 3 Satz 4.
+
+Das Bundesministerium des Innern, für Bau und Heimat kann diese Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
 
 (2) Für individuell zurechenbare öffentliche Leistungen nach § 15 Absatz 1 und § 15a werden zur Deckung des Verwaltungsaufwands Gebühren und Auslagen erhoben. Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, im Einvernehmen mit dem Bundesministerium der Finanzen durch Rechtsverordnung die gebührenpflichtigen Tatbestände, die Gebührensätze sowie die Auslagenerstattung zu bestimmen und dabei feste Sätze oder Rahmensätze vorzusehen. Die Auslagen können abweichend von § 23 Absatz 6 des Bundesgebührengesetzes bestimmt werden. Das Bundesministerium des Innern, für Bau und Heimat kann die Ermächtigung nach den Sätzen 2 und 3 durch Rechtsverordnung auf die Bundesanstalt übertragen.
 
@@ -270,6 +286,8 @@ Für die Verarbeitung personenbezogener Daten durch die Bundesanstalt gelten die
 
 4. zur Einführung von neuen Leistungsmerkmalen.
 
+Die Verkehrsdaten von Gesprächsteilnehmern außerhalb des Digitalfunk BOS sind unverzüglich zu anonymisieren. Im Übrigen ist von den Möglichkeiten der Pseudonymisierung und Anonymisierung zum frühestmöglichen Zeitpunkt Gebrauch zu machen.
+
 (4) Zur Sicherstellung, dass die Zwecke der Absätze 1 bis 3 erfüllt werden können, dürfen Verkehrsdaten nach ihrem Entstehen 75 Tage gespeichert werden. Nach Ablauf dieser Frist, sind die Verkehrsdaten zu löschen oder zu anonymisieren, es sei denn, ihre weitere Speicherung ist zu den in den Absätzen 1 bis 3 genannten Zwecken erforderlich. Die weitere Speicherung ist zu begründen und zu dokumentieren. In Abständen von drei Monaten ist zu überprüfen, ob eine weitere Speicherung der Verkehrsdaten für die in den Absätzen 1 bis 3 genannten Zwecke erforderlich ist. Wird im Rahmen der Überprüfung festgestellt, dass eine weitere Speicherung der Verkehrsdaten nicht erforderlich ist, sind die Verkehrsdaten unverzüglich zu löschen oder zu anonymisieren.
 
 ### § 20 — Übermittlung von Verkehrsdaten an die Zuständigen Stellen für den Betrieb des Digitalfunk BOS
@@ -285,6 +303,8 @@ Für die Verarbeitung personenbezogener Daten durch die Bundesanstalt gelten die
 1. die Kennung der Basisstationen, an denen sich das Endgerät seit dem Abhandenkommen eingebucht oder einzubuchen versucht hat, und
 
 2. den Zeitpunkt, zu dem die jeweilige Standortinformation erfasst wurde.
+
+Der Antrag ist durch den Nutzer über die für ihn verantwortliche Zuständige Stelle für den Betrieb des Digitalfunk BOS zu stellen und hat Angaben zur Identifizierung des Endgerätes zu enthalten.
 
 (3) Empfänger, an die Verkehrsdaten nach den Absätzen 1 und 2 übermittelt werden, dürfen diese nur für die Zwecke verarbeiten, zu deren Erfüllung sie ihnen übermittelt werden.
 

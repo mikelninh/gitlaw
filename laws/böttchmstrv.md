@@ -17,7 +17,25 @@ Diese Verordnung regelt das Meisterprüfungsberufsbild, die in der Prüfung in d
 
 In den Teilen I und II der Meisterprüfung im Böttcher-Handwerk hat der Prüfling die beruflichen Handlungskompetenzen nachzuweisen, die sich auf wesentliche Tätigkeiten seines Gewerbes und die erforderlichen fachtheoretischen Kenntnisse beziehen. Grundlage dafür sind folgende Fertigkeiten und Kenntnisse:
 
-1. einen Betrieb im Böttcher-Handwerk führen und organisieren und dabei technische Entscheidungen, kaufmännische Entscheidungen und personalwirtschaftliche Entscheidungen treffen sowie begründen, insbesondere unter Berücksichtigung a)der Kostenstrukturen,b)der Wettbewerbssituation,c)der für den Betrieb wesentlichen Ausbildung, Fortbildung und Weiterbildung des Personals,d)der Betriebsorganisation,e)des Qualitätsmanagements,f)des Arbeitsschutzrechtes,g)des Datenschutzes, der Datensicherheit sowie der Datenverarbeitung,h)der ökologischen Nachhaltigkeit, der ökonomischen Nachhaltigkeit sowie der sozialen Nachhaltigkeit sowiei)technologischer Entwicklungen sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien, der Kostenstrukturen, der Wettbewerbssituation, der für den Betrieb wesentlichen Ausbildung, Fortbildung und Weiterbildung des Personals, der Betriebsorganisation, des Qualitätsmanagements, des Arbeitsschutzrechtes, des Datenschutzes, der Datensicherheit sowie der Datenverarbeitung, der ökologischen Nachhaltigkeit, der ökonomischen Nachhaltigkeit sowie der sozialen Nachhaltigkeit sowie technologischer Entwicklungen sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
+1. einen Betrieb im Böttcher-Handwerk führen und organisieren und dabei technische Entscheidungen, kaufmännische Entscheidungen und personalwirtschaftliche Entscheidungen treffen sowie begründen, insbesondere unter Berücksichtigung
+
+a) der Kostenstrukturen,
+
+b) der Wettbewerbssituation,
+
+c) der für den Betrieb wesentlichen Ausbildung, Fortbildung und Weiterbildung des Personals,
+
+d) der Betriebsorganisation,
+
+e) des Qualitätsmanagements,
+
+f) des Arbeitsschutzrechtes,
+
+g) des Datenschutzes, der Datensicherheit sowie der Datenverarbeitung,
+
+h) der ökologischen Nachhaltigkeit, der ökonomischen Nachhaltigkeit sowie der sozialen Nachhaltigkeit sowie
+
+i) technologischer Entwicklungen sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
 
 2. Konzepte für Betriebsausstattung und Lagerausstattung sowie für logistische Geschäfts- und Arbeitsprozesse entwickeln und umsetzen,
 
@@ -25,9 +43,61 @@ In den Teilen I und II der Meisterprüfung im Böttcher-Handwerk hat der Prüfli
 
 4. Geschäfts- und Arbeitsprozesse zur Leistungserbringung planen, organisieren und überwachen,
 
-5. Leistungen im Böttcher-Handwerk erbringen, insbesondere a)Kundinnen und Kunden in Bezug auf Gebinde aus Holz, insbesondere Gebindeformen, Gebindetypen, Gebindegrößen sowie Zubehörteile, beraten,b)Kundinnen und Kunden zu Möglichkeiten der Umnutzung gebrauchter Gebinde aus Holz beraten,c)Verfahren zur Herstellung von Gebinden aus Holz sowie deren Bauteile auswählen,d)Pläne, Skizzen, technische Zeichnungen und Fertigungspläne, jeweils für Gebinde aus Holz sowie deren Bauteile, anfertigen unter Berücksichtigung aa)der Einsatzmöglichkeiten von Informations- und Kommunikationstechnologien,bb)der Materialbedarfsplanungen sowiecc)der Verfahrensauswahl,e)zu verarbeitende Rohstoffe unter fachlichen Gesichtspunkten, technischen Gesichtspunkten, wirtschaftlichen Gesichtspunkten, ökologischen Gesichtspunkten sowie sozialen Gesichtspunkten beurteilen und beschaffen,f)Modelle sowie Schablonen für Gebinde aus Holz, auch für deren einzelnen Bauteile, anfertigen, beurteilen sowie auswählen,g)Bauteile aus Metall für Gebinde aus Holz herstellen,h)Bauteile aus Holz für Gebinde aus Holz herstellen,i)Bauteile zu Gebinden aus Holz verbinden sowie diese auskleiden,j)Zubehörteile von Gebinden aus Holz anfertigen, montieren, einbauen sowie anbringen,k)Gebinde aus Holz, deren Bauteile sowie deren Zubehörteile beurteilen sowie instand setzen,l)gebrauchte Gebinde aus Holz umbauen sowiem)Werkzeuge instand halten, Kundinnen und Kunden in Bezug auf Gebinde aus Holz, insbesondere Gebindeformen, Gebindetypen, Gebindegrößen sowie Zubehörteile, beraten, Kundinnen und Kunden zu Möglichkeiten der Umnutzung gebrauchter Gebinde aus Holz beraten, Verfahren zur Herstellung von Gebinden aus Holz sowie deren Bauteile auswählen, Pläne, Skizzen, technische Zeichnungen und Fertigungspläne, jeweils für Gebinde aus Holz sowie deren Bauteile, anfertigen unter Berücksichtigung aa)der Einsatzmöglichkeiten von Informations- und Kommunikationstechnologien,bb)der Materialbedarfsplanungen sowiecc)der Verfahrensauswahl, der Einsatzmöglichkeiten von Informations- und Kommunikationstechnologien, der Materialbedarfsplanungen sowie der Verfahrensauswahl, zu verarbeitende Rohstoffe unter fachlichen Gesichtspunkten, technischen Gesichtspunkten, wirtschaftlichen Gesichtspunkten, ökologischen Gesichtspunkten sowie sozialen Gesichtspunkten beurteilen und beschaffen, Modelle sowie Schablonen für Gebinde aus Holz, auch für deren einzelnen Bauteile, anfertigen, beurteilen sowie auswählen, Bauteile aus Metall für Gebinde aus Holz herstellen, Bauteile aus Holz für Gebinde aus Holz herstellen, Bauteile zu Gebinden aus Holz verbinden sowie diese auskleiden, Zubehörteile von Gebinden aus Holz anfertigen, montieren, einbauen sowie anbringen, Gebinde aus Holz, deren Bauteile sowie deren Zubehörteile beurteilen sowie instand setzen, gebrauchte Gebinde aus Holz umbauen sowie Werkzeuge instand halten,
+5. Leistungen im Böttcher-Handwerk erbringen, insbesondere
 
-6. technische Gesichtspunkte, organisatorische Gesichtspunkte sowie rechtliche Gesichtspunkte bei der Leistungserbringung berücksichtigen, insbesondere a)die Arten und Arbeitsweisen von aa)Geräten,bb)Maschinen sowiecc)Werkzeugen,b)die berufsbezogenen Rechtsvorschriften und technischen Normen,c)lebensmittelrechtliche Vorschriften, insbesondere deren Umsetzung, deren Überwachung und deren Dokumentation,d)Vorschriften und Vorgaben zum Arbeitsschutz, Vorschriften und Vorgaben zum Gesundheitsschutz sowie Vorschriften und Vorgaben zur Unfallverhütung, insbesondere deren Umsetzung, deren Überwachung sowie deren Dokumentation,e)die allgemein anerkannten Regeln der Technik,f)das einzusetzende Personal sowie die Materialien, die Geräte, die Maschinen sowie die Werkzeuge sowieg)die Möglichkeiten zum Einsatz von Auszubildenden, die Arten und Arbeitsweisen von aa)Geräten,bb)Maschinen sowiecc)Werkzeugen, Geräten, Maschinen sowie Werkzeugen, die berufsbezogenen Rechtsvorschriften und technischen Normen, lebensmittelrechtliche Vorschriften, insbesondere deren Umsetzung, deren Überwachung und deren Dokumentation, Vorschriften und Vorgaben zum Arbeitsschutz, Vorschriften und Vorgaben zum Gesundheitsschutz sowie Vorschriften und Vorgaben zur Unfallverhütung, insbesondere deren Umsetzung, deren Überwachung sowie deren Dokumentation, die allgemein anerkannten Regeln der Technik, das einzusetzende Personal sowie die Materialien, die Geräte, die Maschinen sowie die Werkzeuge sowie die Möglichkeiten zum Einsatz von Auszubildenden,
+a) Kundinnen und Kunden in Bezug auf Gebinde aus Holz, insbesondere Gebindeformen, Gebindetypen, Gebindegrößen sowie Zubehörteile, beraten,
+
+b) Kundinnen und Kunden zu Möglichkeiten der Umnutzung gebrauchter Gebinde aus Holz beraten,
+
+c) Verfahren zur Herstellung von Gebinden aus Holz sowie deren Bauteile auswählen,
+
+d) Pläne, Skizzen, technische Zeichnungen und Fertigungspläne, jeweils für Gebinde aus Holz sowie deren Bauteile, anfertigen unter Berücksichtigung
+
+aa) der Einsatzmöglichkeiten von Informations- und Kommunikationstechnologien,
+
+bb) der Materialbedarfsplanungen sowie
+
+cc) der Verfahrensauswahl,
+
+e) zu verarbeitende Rohstoffe unter fachlichen Gesichtspunkten, technischen Gesichtspunkten, wirtschaftlichen Gesichtspunkten, ökologischen Gesichtspunkten sowie sozialen Gesichtspunkten beurteilen und beschaffen,
+
+f) Modelle sowie Schablonen für Gebinde aus Holz, auch für deren einzelnen Bauteile, anfertigen, beurteilen sowie auswählen,
+
+g) Bauteile aus Metall für Gebinde aus Holz herstellen,
+
+h) Bauteile aus Holz für Gebinde aus Holz herstellen,
+
+i) Bauteile zu Gebinden aus Holz verbinden sowie diese auskleiden,
+
+j) Zubehörteile von Gebinden aus Holz anfertigen, montieren, einbauen sowie anbringen,
+
+k) Gebinde aus Holz, deren Bauteile sowie deren Zubehörteile beurteilen sowie instand setzen,
+
+l) gebrauchte Gebinde aus Holz umbauen sowie
+
+m) Werkzeuge instand halten,
+
+6. technische Gesichtspunkte, organisatorische Gesichtspunkte sowie rechtliche Gesichtspunkte bei der Leistungserbringung berücksichtigen, insbesondere
+
+a) die Arten und Arbeitsweisen von
+
+aa) Geräten,
+
+bb) Maschinen sowie
+
+cc) Werkzeugen,
+
+b) die berufsbezogenen Rechtsvorschriften und technischen Normen,
+
+c) lebensmittelrechtliche Vorschriften, insbesondere deren Umsetzung, deren Überwachung und deren Dokumentation,
+
+d) Vorschriften und Vorgaben zum Arbeitsschutz, Vorschriften und Vorgaben zum Gesundheitsschutz sowie Vorschriften und Vorgaben zur Unfallverhütung, insbesondere deren Umsetzung, deren Überwachung sowie deren Dokumentation,
+
+e) die allgemein anerkannten Regeln der Technik,
+
+f) das einzusetzende Personal sowie die Materialien, die Geräte, die Maschinen sowie die Werkzeuge sowie
+
+g) die Möglichkeiten zum Einsatz von Auszubildenden,
 
 7. Arten und Eigenschaften von zu bearbeitenden und zu verarbeitenden Materialien bei Verfahren zur Umformung, zur Oberflächenbehandlung sowie zur Stoffeigenschaftsänderung, berücksichtigen,
 
@@ -57,7 +127,17 @@ In den Teilen I und II der Meisterprüfung im Böttcher-Handwerk hat der Prüfli
 
 (2) Als Meisterprüfungsprojekt ist ein bauchiges Gebinde aus Holz mit erhöhten Anforderungen an Herstellung und Verwendung mit mindestens 100 Litern und höchstens 600 Litern Fassungsvermögen zu planen, herzustellen und zu dokumentieren, dabei
 
-1. im Rahmen der Planungsarbeiten das Anfertigen a)einer technischen Zeichnung gemäß Kundenanforderungen,b)einer Materialbedarfsplanung,c)einer Nutzungsplanung der einzusetzenden Maschinen,d)einer Kostenkalkulation sowiee)einer Zeitplanung, einer technischen Zeichnung gemäß Kundenanforderungen, einer Materialbedarfsplanung, einer Nutzungsplanung der einzusetzenden Maschinen, einer Kostenkalkulation sowie einer Zeitplanung,
+1. im Rahmen der Planungsarbeiten das Anfertigen
+
+a) einer technischen Zeichnung gemäß Kundenanforderungen,
+
+b) einer Materialbedarfsplanung,
+
+c) einer Nutzungsplanung der einzusetzenden Maschinen,
+
+d) einer Kostenkalkulation sowie
+
+e) einer Zeitplanung,
 
 2. auf Grundlage der Tätigkeiten nach Nummer 1 die zugehörigen Modelle, Schablonen sowie das Gebinde herstellen sowie
 
@@ -147,11 +227,53 @@ In den Teilen I und II der Meisterprüfung im Böttcher-Handwerk hat der Prüfli
 
 (2) Das Handlungsfeld „Anforderungen von Kundinnen und Kunden eines Betriebs im Böttcher-Handwerk analysieren, Lösungen erarbeiten und anbieten“ besteht aus den folgenden Qualifikationen:
 
-1. Kundenwünsche und die Rahmenbedingungen zu deren Erfüllung analysieren, dokumentieren sowie bewerten und daraus Anforderungen ableiten, hierzu zählen insbesondere: a)Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten,b)Ausschreibungen oder Angebotsanfragen öffentlicher Auftraggeber oder privater Auftraggeber jeweils analysieren und bewerten,c)Vorgehensweise zur Feststellung der Rahmenbedingungen bei den Kundinnen und Kunden vor Ort erläutern und bewerten sowie fehlerhafte Vorleistungen erkennen sowied)Ergebnisse der vorstehenden Handlungsschritte dokumentieren und bewerten sowie daraus Anforderungen für die Umsetzung ableiten, Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, Ausschreibungen oder Angebotsanfragen öffentlicher Auftraggeber oder privater Auftraggeber jeweils analysieren und bewerten, Vorgehensweise zur Feststellung der Rahmenbedingungen bei den Kundinnen und Kunden vor Ort erläutern und bewerten sowie fehlerhafte Vorleistungen erkennen sowie Ergebnisse der vorstehenden Handlungsschritte dokumentieren und bewerten sowie daraus Anforderungen für die Umsetzung ableiten,
+1. Kundenwünsche und die Rahmenbedingungen zu deren Erfüllung analysieren, dokumentieren sowie bewerten und daraus Anforderungen ableiten, hierzu zählen insbesondere:
 
-2. Lösungsmöglichkeiten entwickeln, erläutern und begründen, auch unter Berücksichtigung der berufsbezogenen Rechtsvorschriften und technischen Normen sowie der allgemein anerkannten Regeln der Technik, hierzu zählen insbesondere: a)Möglichkeiten und Notwendigkeiten des Einsatzes von Geräten, von Maschinen, von Werkzeugen, von Materialien, von Rohstoffen, von Zubehör sowie von Personal, auch unter Berücksichtigung anzuwendender Verfahren, darstellen, erläutern und begründen,b)Sicherheitsrisiken, Gesundheitsrisiken sowie Haftungsrisiken bewerten und Konsequenzen ableiten,c)Verfahren zur Herstellung von Gebinden aus Holz sowie deren Bauteile auswählen, dabei folgende Anforderungen berücksichtigen: aa)lebensmittelspezifische Anforderungen,bb)materialtechnische Anforderungen sowiecc)technische Anforderungen,d)Pläne, Skizzen, technische Zeichnungen, Fertigungspläne mit Materialbedarfsplanungen für Gebinde aus Holz sowie deren Bauteile, auch unter Einsatz von Informations- und Kommunikationstechnologien, jeweils anfertigen, bewerten und korrigieren,e)Kriterien für die Vergabe von Unteraufträgen, insbesondere unter Berücksichtigung von Rechtsvorschriften sowie der Qualität der Leistungen, festlegen, darauf aufbauend Ausschreibungen oder Angebotsanfragen erstellen sowie hierauf eingehende Angebote bewerten sowief)Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf lebensmittelspezifische Anforderungen, materialtechnische Anforderungen, technische Anforderungen sowie Kostengesichtspunkte aa)erläutern,bb)abwägen sowie daraus eine Lösung auswählen sowiecc)die Auswahl nach Doppelbuchstabe bb begründen sowie Möglichkeiten und Notwendigkeiten des Einsatzes von Geräten, von Maschinen, von Werkzeugen, von Materialien, von Rohstoffen, von Zubehör sowie von Personal, auch unter Berücksichtigung anzuwendender Verfahren, darstellen, erläutern und begründen, Sicherheitsrisiken, Gesundheitsrisiken sowie Haftungsrisiken bewerten und Konsequenzen ableiten, Verfahren zur Herstellung von Gebinden aus Holz sowie deren Bauteile auswählen, dabei folgende Anforderungen berücksichtigen: aa)lebensmittelspezifische Anforderungen,bb)materialtechnische Anforderungen sowiecc)technische Anforderungen, lebensmittelspezifische Anforderungen, materialtechnische Anforderungen sowie technische Anforderungen, Pläne, Skizzen, technische Zeichnungen, Fertigungspläne mit Materialbedarfsplanungen für Gebinde aus Holz sowie deren Bauteile, auch unter Einsatz von Informations- und Kommunikationstechnologien, jeweils anfertigen, bewerten und korrigieren, Kriterien für die Vergabe von Unteraufträgen, insbesondere unter Berücksichtigung von Rechtsvorschriften sowie der Qualität der Leistungen, festlegen, darauf aufbauend Ausschreibungen oder Angebotsanfragen erstellen sowie hierauf eingehende Angebote bewerten sowie Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf lebensmittelspezifische Anforderungen, materialtechnische Anforderungen, technische Anforderungen sowie Kostengesichtspunkte aa)erläutern,bb)abwägen sowie daraus eine Lösung auswählen sowiecc)die Auswahl nach Doppelbuchstabe bb begründen sowie erläutern, abwägen sowie daraus eine Lösung auswählen sowie die Auswahl nach Doppelbuchstabe bb begründen sowie
+a) Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten,
 
-3. Angebote kalkulieren, erstellen und erläutern sowie Leistungen vereinbaren, hierzu zählen insbesondere: a)Personalkosten, Materialkosten sowie Gerätekosten auf der Grundlage der Planungen kalkulieren,b)auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Preise kalkulieren,c)Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen,d)Angebotsunterlagen vorbereiten sowie Angebote erstellen sowiee)Angebotspositionen und Vertragsbedingungen gegenüber Kundinnen und Kunden erläutern und begründen sowie Leistungen vereinbaren. Personalkosten, Materialkosten sowie Gerätekosten auf der Grundlage der Planungen kalkulieren, auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Preise kalkulieren, Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen, Angebotsunterlagen vorbereiten sowie Angebote erstellen sowie Angebotspositionen und Vertragsbedingungen gegenüber Kundinnen und Kunden erläutern und begründen sowie Leistungen vereinbaren.
+b) Ausschreibungen oder Angebotsanfragen öffentlicher Auftraggeber oder privater Auftraggeber jeweils analysieren und bewerten,
+
+c) Vorgehensweise zur Feststellung der Rahmenbedingungen bei den Kundinnen und Kunden vor Ort erläutern und bewerten sowie fehlerhafte Vorleistungen erkennen sowie
+
+d) Ergebnisse der vorstehenden Handlungsschritte dokumentieren und bewerten sowie daraus Anforderungen für die Umsetzung ableiten,
+
+2. Lösungsmöglichkeiten entwickeln, erläutern und begründen, auch unter Berücksichtigung der berufsbezogenen Rechtsvorschriften und technischen Normen sowie der allgemein anerkannten Regeln der Technik, hierzu zählen insbesondere:
+
+a) Möglichkeiten und Notwendigkeiten des Einsatzes von Geräten, von Maschinen, von Werkzeugen, von Materialien, von Rohstoffen, von Zubehör sowie von Personal, auch unter Berücksichtigung anzuwendender Verfahren, darstellen, erläutern und begründen,
+
+b) Sicherheitsrisiken, Gesundheitsrisiken sowie Haftungsrisiken bewerten und Konsequenzen ableiten,
+
+c) Verfahren zur Herstellung von Gebinden aus Holz sowie deren Bauteile auswählen, dabei folgende Anforderungen berücksichtigen:
+
+aa) lebensmittelspezifische Anforderungen,
+
+bb) materialtechnische Anforderungen sowie
+
+cc) technische Anforderungen,
+
+d) Pläne, Skizzen, technische Zeichnungen, Fertigungspläne mit Materialbedarfsplanungen für Gebinde aus Holz sowie deren Bauteile, auch unter Einsatz von Informations- und Kommunikationstechnologien, jeweils anfertigen, bewerten und korrigieren,
+
+e) Kriterien für die Vergabe von Unteraufträgen, insbesondere unter Berücksichtigung von Rechtsvorschriften sowie der Qualität der Leistungen, festlegen, darauf aufbauend Ausschreibungen oder Angebotsanfragen erstellen sowie hierauf eingehende Angebote bewerten sowie
+
+f) Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf lebensmittelspezifische Anforderungen, materialtechnische Anforderungen, technische Anforderungen sowie Kostengesichtspunkte
+
+aa) erläutern,
+
+bb) abwägen sowie daraus eine Lösung auswählen sowie
+
+cc) die Auswahl nach Doppelbuchstabe bb begründen sowie
+
+3. Angebote kalkulieren, erstellen und erläutern sowie Leistungen vereinbaren, hierzu zählen insbesondere:
+
+a) Personalkosten, Materialkosten sowie Gerätekosten auf der Grundlage der Planungen kalkulieren,
+
+b) auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Preise kalkulieren,
+
+c) Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen,
+
+d) Angebotsunterlagen vorbereiten sowie Angebote erstellen sowie
+
+e) Angebotspositionen und Vertragsbedingungen gegenüber Kundinnen und Kunden erläutern und begründen sowie Leistungen vereinbaren.
 
 ### § 10 — Handlungsfeld „Leistungen eines Betriebs im Böttcher-Handwerk erbringen, kontrollieren und übergeben“
 
@@ -159,11 +281,51 @@ In den Teilen I und II der Meisterprüfung im Böttcher-Handwerk hat der Prüfli
 
 (2) Das Handlungsfeld „Leistungen eines Betriebs im Böttcher-Handwerk erbringen, kontrollieren und übergeben“ besteht aus den folgenden Qualifikationen:
 
-1. die Erbringung der Leistungen vorbereiten, hierzu zählen insbesondere: a)Methoden der Arbeitsplanung und Arbeitsorganisation erläutern, auswählen und Auswahl begründen sowie unter Berücksichtigung anzuwendender Herstellungsverfahren sowie Instandsetzungsverfahren den Einsatz von Personal, Material, Geräten, Maschinen und Werkzeugen planen,b)mögliche Störungen bei der Leistungserbringung, auch in der Zusammenarbeit mit anderen an der Leistungserbringung Beteiligten, vorhersehen und Auswirkungen bewerten sowie Lösungen zu deren Vermeidung oder Behebung entwickeln,c)Handhabungshinweise für Geräte, für Maschinen, für Werkzeuge, für Materialien, für Rohstoffe sowie für Bauteile leistungsbezogen auswerten sowie erläutern,d)technische Zeichnungen, Fertigungspläne mit Materialbedarfsplanungen für die Herstellung von Gebinden aus Holz sowie deren Bauteile, auch unter Einsatz von Informations- und Kommunikationstechnologien, jeweils bewerten, korrigieren sowie deren Umsetzung sicherstellen sowiee)Verfahren zur Herstellung von Gebinden aus Holz sowie deren Bauteile erläutern, begründen und bewerten sowie Umsetzung der Verfahren sicherstellen, Methoden der Arbeitsplanung und Arbeitsorganisation erläutern, auswählen und Auswahl begründen sowie unter Berücksichtigung anzuwendender Herstellungsverfahren sowie Instandsetzungsverfahren den Einsatz von Personal, Material, Geräten, Maschinen und Werkzeugen planen, mögliche Störungen bei der Leistungserbringung, auch in der Zusammenarbeit mit anderen an der Leistungserbringung Beteiligten, vorhersehen und Auswirkungen bewerten sowie Lösungen zu deren Vermeidung oder Behebung entwickeln, Handhabungshinweise für Geräte, für Maschinen, für Werkzeuge, für Materialien, für Rohstoffe sowie für Bauteile leistungsbezogen auswerten sowie erläutern, technische Zeichnungen, Fertigungspläne mit Materialbedarfsplanungen für die Herstellung von Gebinden aus Holz sowie deren Bauteile, auch unter Einsatz von Informations- und Kommunikationstechnologien, jeweils bewerten, korrigieren sowie deren Umsetzung sicherstellen sowie Verfahren zur Herstellung von Gebinden aus Holz sowie deren Bauteile erläutern, begründen und bewerten sowie Umsetzung der Verfahren sicherstellen,
+1. die Erbringung der Leistungen vorbereiten, hierzu zählen insbesondere:
 
-2. die Leistungen erbringen, hierzu zählen insbesondere: a)berufsbezogene Rechtsvorschriften und technische Normen sowie die allgemein anerkannten Regeln der Technik anwenden,b)Maßnahmen zur Gefahrenvermeidung und Gefahrenbeseitigung erläutern sowie Konsequenzen ableiten,c)Fehler und Mängel in der Erbringung der Leistungen erläutern sowie Maßnahmen zu deren Beseitigung ableiten,d)die Auswahl, Bedienung sowie Rüstung, jeweils von Maschinen zur Holzbearbeitung sowie von Maschinen zur Metallbearbeitung, erläutern und begründen,e)Vorgehensweise zur Erbringung von Leistungen unter Berücksichtigung von Verfahren zur Herstellung von Gebinden aus Holz sowie Materialeigenschaften und deren Veränderungen im Zeitablauf erläutern und begründen,f)Vorgehensweise zur Instandsetzung von Gebinden aus Holz erläutern und begründen sowieg)Möglichkeiten und Vorgehensweisen zur Umarbeitung gebrauchter Gebinde aus Holz erläutern und begründen sowie berufsbezogene Rechtsvorschriften und technische Normen sowie die allgemein anerkannten Regeln der Technik anwenden, Maßnahmen zur Gefahrenvermeidung und Gefahrenbeseitigung erläutern sowie Konsequenzen ableiten, Fehler und Mängel in der Erbringung der Leistungen erläutern sowie Maßnahmen zu deren Beseitigung ableiten, die Auswahl, Bedienung sowie Rüstung, jeweils von Maschinen zur Holzbearbeitung sowie von Maschinen zur Metallbearbeitung, erläutern und begründen, Vorgehensweise zur Erbringung von Leistungen unter Berücksichtigung von Verfahren zur Herstellung von Gebinden aus Holz sowie Materialeigenschaften und deren Veränderungen im Zeitablauf erläutern und begründen, Vorgehensweise zur Instandsetzung von Gebinden aus Holz erläutern und begründen sowie Möglichkeiten und Vorgehensweisen zur Umarbeitung gebrauchter Gebinde aus Holz erläutern und begründen sowie
+a) Methoden der Arbeitsplanung und Arbeitsorganisation erläutern, auswählen und Auswahl begründen sowie unter Berücksichtigung anzuwendender Herstellungsverfahren sowie Instandsetzungsverfahren den Einsatz von Personal, Material, Geräten, Maschinen und Werkzeugen planen,
 
-3. die Leistungen kontrollieren, dokumentieren, übergeben und abrechnen, hierzu zählen insbesondere: a)Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern,b)Leistungen dokumentieren,c)Arbeitsberichte und auftragsbezogene Dokumente für die Übergabe der Produkte erstellen und bewerten,d)Vorgehensweise bei Übergabe der Leistungen und Information der Kundinnen und Kunden über Handhabung, Pflege und Wartung der Gebinde aus Holz erläutern,e)Leistungen abrechnen,f)auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten,g)Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen sowieh)Serviceleistungen anlässlich der Übergabe erläutern und bewerten. Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern, Leistungen dokumentieren, Arbeitsberichte und auftragsbezogene Dokumente für die Übergabe der Produkte erstellen und bewerten, Vorgehensweise bei Übergabe der Leistungen und Information der Kundinnen und Kunden über Handhabung, Pflege und Wartung der Gebinde aus Holz erläutern, Leistungen abrechnen, auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten, Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen sowie Serviceleistungen anlässlich der Übergabe erläutern und bewerten.
+b) mögliche Störungen bei der Leistungserbringung, auch in der Zusammenarbeit mit anderen an der Leistungserbringung Beteiligten, vorhersehen und Auswirkungen bewerten sowie Lösungen zu deren Vermeidung oder Behebung entwickeln,
+
+c) Handhabungshinweise für Geräte, für Maschinen, für Werkzeuge, für Materialien, für Rohstoffe sowie für Bauteile leistungsbezogen auswerten sowie erläutern,
+
+d) technische Zeichnungen, Fertigungspläne mit Materialbedarfsplanungen für die Herstellung von Gebinden aus Holz sowie deren Bauteile, auch unter Einsatz von Informations- und Kommunikationstechnologien, jeweils bewerten, korrigieren sowie deren Umsetzung sicherstellen sowie
+
+e) Verfahren zur Herstellung von Gebinden aus Holz sowie deren Bauteile erläutern, begründen und bewerten sowie Umsetzung der Verfahren sicherstellen,
+
+2. die Leistungen erbringen, hierzu zählen insbesondere:
+
+a) berufsbezogene Rechtsvorschriften und technische Normen sowie die allgemein anerkannten Regeln der Technik anwenden,
+
+b) Maßnahmen zur Gefahrenvermeidung und Gefahrenbeseitigung erläutern sowie Konsequenzen ableiten,
+
+c) Fehler und Mängel in der Erbringung der Leistungen erläutern sowie Maßnahmen zu deren Beseitigung ableiten,
+
+d) die Auswahl, Bedienung sowie Rüstung, jeweils von Maschinen zur Holzbearbeitung sowie von Maschinen zur Metallbearbeitung, erläutern und begründen,
+
+e) Vorgehensweise zur Erbringung von Leistungen unter Berücksichtigung von Verfahren zur Herstellung von Gebinden aus Holz sowie Materialeigenschaften und deren Veränderungen im Zeitablauf erläutern und begründen,
+
+f) Vorgehensweise zur Instandsetzung von Gebinden aus Holz erläutern und begründen sowie
+
+g) Möglichkeiten und Vorgehensweisen zur Umarbeitung gebrauchter Gebinde aus Holz erläutern und begründen sowie
+
+3. die Leistungen kontrollieren, dokumentieren, übergeben und abrechnen, hierzu zählen insbesondere:
+
+a) Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern,
+
+b) Leistungen dokumentieren,
+
+c) Arbeitsberichte und auftragsbezogene Dokumente für die Übergabe der Produkte erstellen und bewerten,
+
+d) Vorgehensweise bei Übergabe der Leistungen und Information der Kundinnen und Kunden über Handhabung, Pflege und Wartung der Gebinde aus Holz erläutern,
+
+e) Leistungen abrechnen,
+
+f) auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten,
+
+g) Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen sowie
+
+h) Serviceleistungen anlässlich der Übergabe erläutern und bewerten.
 
 ### § 11 — Handlungsfeld „Einen Betrieb im Böttcher-Handwerk führen und organisieren“
 
@@ -171,15 +333,77 @@ In den Teilen I und II der Meisterprüfung im Böttcher-Handwerk hat der Prüfli
 
 (2) Das Handlungsfeld „Einen Betrieb im Böttcher-Handwerk führen und organisieren“ besteht aus den folgenden Qualifikationen:
 
-1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen, hierzu zählen insbesondere: a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)betriebliche Kostenstrukturen überprüfen,c)betriebliche Kennzahlen ermitteln und vergleichen,d)Maßnahmen zur Effizienzsteigerung ableiten sowiee)Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen, betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, betriebliche Kostenstrukturen überprüfen, betriebliche Kennzahlen ermitteln und vergleichen, Maßnahmen zur Effizienzsteigerung ableiten sowie Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen,
+1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen, hierzu zählen insbesondere:
 
-2. Marketingmaßnahmen zur Kundengewinnung sowie Kundenpflege erarbeiten, hierzu zählen insbesondere: a)Auswirkungen technologischer Entwicklungen, wirtschaftlicher Entwicklungen, rechtlicher Entwicklungen, gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,b)Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung sowie Kundenpflege entwickeln,c)Informationen über Produkte sowie über das Leistungsspektrum des Betriebs erstellen sowied)Vertriebswege, auch informations- und kommunikationsgestützte, ermitteln und bewerten, Auswirkungen technologischer Entwicklungen, wirtschaftlicher Entwicklungen, rechtlicher Entwicklungen, gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen, Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung sowie Kundenpflege entwickeln, Informationen über Produkte sowie über das Leistungsspektrum des Betriebs erstellen sowie Vertriebswege, auch informations- und kommunikationsgestützte, ermitteln und bewerten,
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
 
-3. betriebliches Qualitätsmanagement entwickeln, dabei insbesondere: a)Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,b)Qualitätsmanagementsysteme unterscheiden und beurteilen,c)Maßnahmen zur Kontrolle und Dokumentation der Leistungen, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen, erläutern, begründen und bewertend)Maßnahmen zur kontinuierlichen Verbesserung von Geschäfts- und Arbeitsprozessen festlegen und bewerten sowiee)Erläutern von Maßnahmen zur Rückverfolgbarkeit der verarbeiteten sowie verwendeten aa)Rohstoffe,bb)Produkte sowiecc)Materialien, Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen, Qualitätsmanagementsysteme unterscheiden und beurteilen, Maßnahmen zur Kontrolle und Dokumentation der Leistungen, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen, erläutern, begründen und bewerten Maßnahmen zur kontinuierlichen Verbesserung von Geschäfts- und Arbeitsprozessen festlegen und bewerten sowie Erläutern von Maßnahmen zur Rückverfolgbarkeit der verarbeiteten sowie verwendeten aa)Rohstoffe,bb)Produkte sowiecc)Materialien, Rohstoffe, Produkte sowie Materialien,
+b) betriebliche Kostenstrukturen überprüfen,
 
-4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen, hierzu zählen insbesondere: a)Einsatz von Personal disponieren,b)Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,c)Methoden zur Anleitung von Personal erläutern,d)Qualifikationsbedarfe ermitteln sowiee)Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Böttcher-Handwerk, planen sowie Einsatz von Personal disponieren, Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren, Methoden zur Anleitung von Personal erläutern, Qualifikationsbedarfe ermitteln sowie Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Böttcher-Handwerk, planen sowie
+c) betriebliche Kennzahlen ermitteln und vergleichen,
 
-5. Betriebs- und Lagerausstattung sowie Abläufe planen, hierzu zählen insbesondere: a)Durchführung der rechtlich vorgeschriebenen Gefährdungsbeurteilung erläutern, Konsequenzen aus dem Ergebnis ableiten,b)Ausstattung des Betriebes, des Lagers und der Werkstatt, insbesondere unter Berücksichtigung der betrieblichen Bedarfe des Gewerbes, des Arbeitsschutzes, der Gefahrgutlagerung, der Rohstofflagerung sowie ökologischen Gesichtspunkten, ökonomischen Gesichtspunkten, sozialen Gesichtspunkten und logistischen Gesichtspunkten, planen und begründen,c)Maßnahmen zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrgutlagerung, zur Rohstofflagerung insbesondere unter Berücksichtigung ökologischer Gesichtspunkte, ökonomischer Gesichtspunkte sowie sozialer Gesichtspunkte, planen und begründen,d)Instandhaltung von Geräten, von Maschinen und von Werkzeugen planen und die Umsetzung der Instandhaltung erläutern sowiee)Betriebsabläufe planen und verbessern unter Berücksichtigung aa)der Nachfrage,bb)der betrieblichen Auslastung,cc)des Einsatzes von Personal sowiedd)des nachhaltigen Einsatzes von Materialien, von Geräten, von Maschinen und von Werkzeugen. Durchführung der rechtlich vorgeschriebenen Gefährdungsbeurteilung erläutern, Konsequenzen aus dem Ergebnis ableiten, Ausstattung des Betriebes, des Lagers und der Werkstatt, insbesondere unter Berücksichtigung der betrieblichen Bedarfe des Gewerbes, des Arbeitsschutzes, der Gefahrgutlagerung, der Rohstofflagerung sowie ökologischen Gesichtspunkten, ökonomischen Gesichtspunkten, sozialen Gesichtspunkten und logistischen Gesichtspunkten, planen und begründen, Maßnahmen zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrgutlagerung, zur Rohstofflagerung insbesondere unter Berücksichtigung ökologischer Gesichtspunkte, ökonomischer Gesichtspunkte sowie sozialer Gesichtspunkte, planen und begründen, Instandhaltung von Geräten, von Maschinen und von Werkzeugen planen und die Umsetzung der Instandhaltung erläutern sowie Betriebsabläufe planen und verbessern unter Berücksichtigung aa)der Nachfrage,bb)der betrieblichen Auslastung,cc)des Einsatzes von Personal sowiedd)des nachhaltigen Einsatzes von Materialien, von Geräten, von Maschinen und von Werkzeugen. der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal sowie des nachhaltigen Einsatzes von Materialien, von Geräten, von Maschinen und von Werkzeugen.
+d) Maßnahmen zur Effizienzsteigerung ableiten sowie
+
+e) Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen,
+
+2. Marketingmaßnahmen zur Kundengewinnung sowie Kundenpflege erarbeiten, hierzu zählen insbesondere:
+
+a) Auswirkungen technologischer Entwicklungen, wirtschaftlicher Entwicklungen, rechtlicher Entwicklungen, gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,
+
+b) Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung sowie Kundenpflege entwickeln,
+
+c) Informationen über Produkte sowie über das Leistungsspektrum des Betriebs erstellen sowie
+
+d) Vertriebswege, auch informations- und kommunikationsgestützte, ermitteln und bewerten,
+
+3. betriebliches Qualitätsmanagement entwickeln, dabei insbesondere:
+
+a) Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,
+
+b) Qualitätsmanagementsysteme unterscheiden und beurteilen,
+
+c) Maßnahmen zur Kontrolle und Dokumentation der Leistungen, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen, erläutern, begründen und bewerten
+
+d) Maßnahmen zur kontinuierlichen Verbesserung von Geschäfts- und Arbeitsprozessen festlegen und bewerten sowie
+
+e) Erläutern von Maßnahmen zur Rückverfolgbarkeit der verarbeiteten sowie verwendeten
+
+aa) Rohstoffe,
+
+bb) Produkte sowie
+
+cc) Materialien,
+
+4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen, hierzu zählen insbesondere:
+
+a) Einsatz von Personal disponieren,
+
+b) Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,
+
+c) Methoden zur Anleitung von Personal erläutern,
+
+d) Qualifikationsbedarfe ermitteln sowie
+
+e) Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Böttcher-Handwerk, planen sowie
+
+5. Betriebs- und Lagerausstattung sowie Abläufe planen, hierzu zählen insbesondere:
+
+a) Durchführung der rechtlich vorgeschriebenen Gefährdungsbeurteilung erläutern, Konsequenzen aus dem Ergebnis ableiten,
+
+b) Ausstattung des Betriebes, des Lagers und der Werkstatt, insbesondere unter Berücksichtigung der betrieblichen Bedarfe des Gewerbes, des Arbeitsschutzes, der Gefahrgutlagerung, der Rohstofflagerung sowie ökologischen Gesichtspunkten, ökonomischen Gesichtspunkten, sozialen Gesichtspunkten und logistischen Gesichtspunkten, planen und begründen,
+
+c) Maßnahmen zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrgutlagerung, zur Rohstofflagerung insbesondere unter Berücksichtigung ökologischer Gesichtspunkte, ökonomischer Gesichtspunkte sowie sozialer Gesichtspunkte, planen und begründen,
+
+d) Instandhaltung von Geräten, von Maschinen und von Werkzeugen planen und die Umsetzung der Instandhaltung erläutern sowie
+
+e) Betriebsabläufe planen und verbessern unter Berücksichtigung
+
+aa) der Nachfrage,
+
+bb) der betrieblichen Auslastung,
+
+cc) des Einsatzes von Personal sowie
+
+dd) des nachhaltigen Einsatzes von Materialien, von Geräten, von Maschinen und von Werkzeugen.
 
 ### § 12 — Gewichtung, Bestehen der Prüfung in Teil II
 

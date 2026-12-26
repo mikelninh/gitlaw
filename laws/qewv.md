@@ -14,6 +14,8 @@ Auf Grund
 
 – des § 8b Absatz 3 des Gesetzes gegen den unlauteren Wettbewerb und des § 4d des Unterlassungsklagengesetzes, von denen § 8b Absatz 3 des Gesetzes gegen den unlauteren Wettbewerb durch Artikel 1 Nummer 2 und § 4d des Unterlassungsklagengesetzes durch Artikel 2 Nummer 3 des Gesetzes vom 26. November 2020 (BGBl. I S. 2568) eingefügt worden sind,
 
+verordnet das Bundesministerium der Justiz und für Verbraucherschutz:
+
 ## Unterabschnitt 1: Eintragung in die Liste der qualifizierten Verbraucherverbände nach § 4 des Unterlassungsklagengesetzes
 
 ### § 1 — Antrag auf Eintragung in die Liste der qualifizierten Verbraucherverbände
@@ -46,6 +48,8 @@ Auf Grund
 
 2. zur finanziellen Ausstattung des Vereins und zu den öffentlichen Fördermitteln im Kalenderjahr der Antragstellung, anhand derer geprüft werden kann, ob der Verein überwiegend mit öffentlichen Mitteln gefördert wird.
 
+Dem Antrag nach Satz 2 sind Nachweise über die bewilligten öffentlichen Fördermittel für das Kalenderjahr der Antragstellung beizufügen.
+
 (4) Das Bundesamt für Justiz kann vom Antragsteller zur Prüfung und zum Nachweis der Eintragungsvoraussetzungen ergänzende Angaben und Unterlagen anfordern, insbesondere die Angaben und Unterlagen nach § 2 Absatz 2 und 3 Satz 2 und 3, § 3 Absatz 1 Satz 3, Absatz 3 Satz 2 und Absatz 4, § 4 Absatz 2, § 5 Absatz 2 und § 6 Absatz 2.
 
 ### § 2 — Angaben zu den Mitgliedern des Vereins
@@ -54,7 +58,13 @@ Auf Grund
 
 1. zu jeder natürlichen Person, deren Vorname und Nachname, deren Geburtsdatum sowie eine ladungsfähige Anschrift
 
-2. zu jedem Verband a)dessen Name oder Firma, eine ladungsfähige Anschrift, dessen Rechtsform, dessen satzungsmäßige Zwecke und Tätigkeiten sowieb)die Vornamen, Nachnamen und die ladungsfähigen Anschriften der Mitglieder von dessen Vertretungsorgan. dessen Name oder Firma, eine ladungsfähige Anschrift, dessen Rechtsform, dessen satzungsmäßige Zwecke und Tätigkeiten sowie die Vornamen, Nachnamen und die ladungsfähigen Anschriften der Mitglieder von dessen Vertretungsorgan.
+2. zu jedem Verband
+
+a) dessen Name oder Firma, eine ladungsfähige Anschrift, dessen Rechtsform, dessen satzungsmäßige Zwecke und Tätigkeiten sowie
+
+b) die Vornamen, Nachnamen und die ladungsfähigen Anschriften der Mitglieder von dessen Vertretungsorgan.
+
+Sofern die Vereinssatzung unterschiedliche Arten von Mitgliedschaften vorsieht, muss sich aus der Mitgliederliste ergeben, welche Art der Mitgliedschaft jedes darin aufgeführte Mitglied innehat.
 
 (2) Das Bundesamt für Justiz kann vom Verein verlangen, dass er die Mitgliedschaft von 75 der in der Liste aufgeführten natürlichen Personen oder von drei der in der Liste aufgeführten Verbände durch aktuelle schriftliche Beitrittserklärungen oder aktuelle schriftliche Bestätigungen der Mitgliedschaft durch die Mitglieder nachweist. Für einen Mitgliedsverband können vom Verein ergänzend Unterlagen verlangt werden, aus denen sich ergibt, dass der Verband mitgliedsfähig ist und im gleichen Aufgabenbereich tätig ist wie der Verein.
 
@@ -64,6 +74,10 @@ Auf Grund
 
 2. aufgrund von Rechtsgeschäften mit dem Verein soweit diese Zuwendungen nicht unter § 3 Absatz 2 oder § 5 Absatz 1 Satz 1 Nummer 3 und 4 fallen.
 
+Das Bundesamt für Justiz kann verlangen, dass der Verein Zuwendungen einzeln aufführt und für die einzelnen Zuwendungen die Höhe, den Empfänger und den Rechtsgrund angibt. Die Angaben nach den Sätzen 1 und 2 können auch für andere Kalenderjahre verlangt werden, wenn die Angaben für den Zeitraum nach Satz 1 nicht ausreichen, um festzustellen, ob die Anforderungen nach § 4 Absatz 2 Satz 1 Nummer 4 des Unterlassungsklagengesetzes erfüllt sind.
+
+> (+++ § 2 Abs. 3 Satz 3: Zur Anwendung vgl. § 3 Abs. 4 § 2 Abs. 3 Satz 3: Zur Anwendung vgl. § 5 Abs. 2 Satz 2 § 2 Abs. 2: Zur Anwendung vgl. § 7 Abs. 2 Satz 3 +++)
+
 ### § 3 — Angaben zu den Organmitgliedern
 
 (1) Der Verein hat eine zum Zeitpunkt der Antragstellung aktuelle Liste der Mitglieder aller Vereinsorgane, außer der Mitglieder der Mitgliederversammlung, jedoch einschließlich der besonderen Vertreter vorzulegen. In der Liste ist zu jedem Organmitglied Folgendes anzugeben:
@@ -72,11 +86,15 @@ Auf Grund
 
 2. besondere Qualifikationen für dessen Tätigkeiten für den Verein.
 
+Das Bundesamt für Justiz kann verlangen, dass der Verein die Bestellung eines Organmitglieds nachweist.
+
 (2) Der Verein hat für den Zeitraum seit Beginn des Kalenderjahres vor der Antragstellung bis zum Zeitpunkt der Antragstellung Folgendes anzugeben:
 
 1. die jeweilige Höhe der einem Organmitglied gewährten Vergütungen oder gewährten Aufwendungspauschalen unter Angabe des Umfangs und der Art der vergüteten Tätigkeit und
 
 2. die Gesamthöhe der anderen, nicht von Nummer 1 oder § 2 Absatz 3 Satz 1 Nummer 1 erfassten Zuwendungen an die Mitglieder der einzelnen Vereinsorgane.
+
+Erhält ein Mitglied eines Vereinsorgans neben Zuwendungen nach Satz 1 auch Zuwendungen nach § 2 Absatz 3 Satz 1 Nummer 1, so ist auch die Höhe der Zuwendungen nach § 2 Absatz 3 Satz 1 Nummer 1 anzugeben, die dem Organmitglied gewährt wurden.
 
 (3) Wird einem Organmitglied regelmäßig eine Vergütung oder eine Aufwendungspauschale gewährt, ist auch die vereinbarte jährliche Höhe der Vergütung oder der Aufwendungspauschale anzugeben. Das Bundesamt für Justiz kann verlangen, dass der Verein die anderen Zuwendungen an die Mitglieder einzelner Vereinsorgane nach Absatz 2 Nummer 2 einzeln aufführt und für jede Zuwendung die Höhe, den Empfänger und den Rechtsgrund angibt.
 
@@ -108,17 +126,29 @@ Auf Grund
 
 4. die Gesamthöhe sonstiger, nicht von Nummer 3 oder § 2 Absatz 3 Satz 1 Nummer 1 erfassten Zuwendungen, die Personen, die in Nummer 2 genannt sind, vom Beginn des Kalenderjahres vor der Antragstellung bis zum Zeitpunkt der Antragstellung vom Verein erhalten haben.
 
+Erhält eine in Satz 1 Nummer 2 genannte Person neben Zuwendungen nach Satz 1 Nummer 3 oder 4 auch Zuwendungen nach § 2 Absatz 3 Satz 1 Nummer 1, so ist für diese Personen ergänzend auch die Höhe der ihr gewährten Zuwendungen nach § 2 Absatz 3 Satz 1 Nummer 1 anzugeben.
+
 (2) Das Bundesamt für Justiz kann verlangen, dass der Verein auch
 
 1. Vornamen und Nachnamen der einzelnen, in Absatz 1 Satz 1 Nummer 2 genannten Personen angibt und
 
 2. Zuwendungen nach Absatz 1 Satz 1 Nummer 4 einzeln auflistet und die Zuwendungsempfänger und den jeweiligen Rechtsgrund der Zuwendung benennt.
 
+§ 2 Absatz 3 Satz 3 ist hinsichtlich der Angaben nach Absatz 1 Satz 1 Nummer 3 und 4 entsprechend anzuwenden.
+
 ### § 6 — Angaben zur finanziellen Ausstattung des Vereins
 
 (1) Der Verein hat eine Übersicht über seine Einnahmen und Ausgaben für das letzte vollständige Geschäftsjahr oder das erste Jahr der Tätigkeit, das vor der Antragstellung abgeschlossen wurde, vorzulegen. Aus dieser Übersicht muss sich jeweils insbesondere Folgendes ergeben:
 
-1. die jeweilige Höhe der Einnahmen des Vereins durch a)die Summe aller Mitgliedsbeiträge,b)staatliche Zuwendungen,c)Zuwendungen sonstiger Dritter undd)seine Tätigkeiten sowie die Summe aller Mitgliedsbeiträge, staatliche Zuwendungen, Zuwendungen sonstiger Dritter und seine Tätigkeiten sowie
+1. die jeweilige Höhe der Einnahmen des Vereins durch
+
+a) die Summe aller Mitgliedsbeiträge,
+
+b) staatliche Zuwendungen,
+
+c) Zuwendungen sonstiger Dritter und
+
+d) seine Tätigkeiten sowie
 
 2. die Höhe der Ausgaben des Vereins für die Aufklärungs- und Beratungstätigkeit des Vereins.
 
@@ -198,6 +228,8 @@ Auf Grund
 
 2. eine Kopie der gültigen Verbandssatzung.
 
+Verfolgt der Verband gemeinnützige Zwecke, ist dem Antrag auch eine Kopie der Bescheinigung des zuständigen Finanzamtes über die satzungsmäßigen Voraussetzungen der Gemeinnützigkeit nach § 60a der Abgabenordnung beizufügen.
+
 (3) Das Bundesamt für Justiz kann vom Antragsteller zur Prüfung oder zum Nachweis der Eintragungsvoraussetzungen ergänzende Angaben und Unterlagen anfordern, insbesondere die Angaben und Unterlagen nach § 11 Absatz 2 und 3 Satz 2 und 3, § 12 Absatz 1 Satz 3, Absatz 3 Satz 2 und Absatz 4, § 13 Absatz 2 und 3, § 14 Absatz 2 und § 15 Absatz 2.
 
 ### § 11 — Angaben zu den Mitgliedsunternehmern
@@ -208,6 +240,8 @@ Auf Grund
 
 2. zu jedem Mitgliedsunternehmer, der keine natürliche Person ist, die Vor- und Nachnamen sowie die ladungsfähigen Anschriften der Mitglieder von dessen Vertretungsorgan.
 
+Sofern die Verbandssatzung unterschiedliche Arten von Mitgliedschaften vorsieht, muss sich aus der Mitgliederliste ergeben, welche Art der Mitgliedschaft jedes darin aufgeführte Mitglied innehat.
+
 (2) Das Bundesamt für Justiz kann von dem Verband verlangen, dass er die Mitgliedschaft und die Unternehmereigenschaft von 75 der in der Mitgliederliste aufgeführten Unternehmern durch aktuelle schriftliche Beitrittserklärungen oder aktuelle schriftliche Bestätigungen der Mitgliedschaft durch die Mitglieder nachweist. Bei Mitgliedsunternehmern, die keine natürlichen Personen sind, kann es auch verlangen, dass die Rechtsfähigkeit nachgewiesen wird.
 
 (3) Der Verband hat die jeweilige Gesamthöhe der Zuwendungen anzugeben, die seine Mitgliedsunternehmer seit Beginn des Kalenderjahres vor der Antragstellung bis zum Zeitpunkt der Antragstellung vom Verband erhalten haben
@@ -215,6 +249,10 @@ Auf Grund
 1. aufgrund ihrer Mitgliedschaft im Verband und
 
 2. aufgrund von Rechtsgeschäften mit dem Verband, soweit diese Zuwendungen nicht unter § 12 Absatz 2 oder § 14 Absatz 1 Satz 1 Nummer 3 und 4 fallen.
+
+Das Bundesamt für Justiz kann verlangen, dass der Verband Zuwendungen einzeln aufführt und für die einzelnen Zuwendungen die Höhe, den Empfänger und den Rechtsgrund angibt. Die Angaben nach den Sätzen 1 und 2 kann es auch für andere Kalenderjahre verlangen, wenn die Angaben für den Zeitraum nach Satz 1 nicht ausreichen, um festzustellen, ob die Anforderungen nach § 8b Absatz 2 Nummer 4 des Gesetzes gegen den unlauteren Wettbewerb erfüllt sind.
+
+> (+++ § 11 Abs. 3 Satz 3: Zur Anwendung vgl. § 12 Abs. 4 § 11 Abs. 3 Satz 3: Zur Anwendung vgl. § 14 Abs. 2 Satz 2 +++)
 
 ### § 12 — Angaben zu den Organmitgliedern des Verbands
 
@@ -224,11 +262,15 @@ Auf Grund
 
 2. besondere Qualifikationen für dessen Tätigkeiten für den Verband.
 
+Das Bundesamt für Justiz kann verlangen, dass der Verband die Bestellung eines Organmitglieds nachweist.
+
 (2) Der Verband hat für den Zeitraum seit Beginn des Kalenderjahres vor der Antragstellung bis zum Zeitpunkt der Antragstellung Folgendes anzugeben:
 
 1. die jeweilige Höhe der einem Organmitglied gewährten Vergütung oder gewährten Aufwendungspauschalen unter Angabe des Umfangs und der Art der vergüteten Tätigkeit und
 
 2. die Gesamthöhe sonstiger, nicht von Nummer 1 oder § 11 Absatz 3 Satz 1 Nummer 1 erfassten Zuwendungen an die Mitglieder der einzelnen Verbandsorgane.
+
+Erhält ein Mitglied eines Verbandsorgans neben Zuwendungen nach Satz 1 auch Zuwendungen nach § 11 Absatz 3 Satz 1 Nummer 1, so ist für das Organmitglied ergänzend auch die Höhe der ihm gewährten Zuwendungen nach § 11 Absatz 3 Satz 1 Nummer 1 anzugeben.
 
 (3) Wird einem Organmitglied regelmäßig eine Vergütung oder eine Aufwendungspauschale gewährt, ist auch die vereinbarte jährliche Höhe der Vergütung oder der Aufwendungspauschale anzugeben. Das Bundesamt für Justiz kann verlangen, dass der Verband die anderen Zuwendungen an die Mitglieder einzelner Verbandsorgane (Absatz 2 Nummer 2) einzeln aufführt und für jede Zuwendung die Höhe, den Empfänger und den Rechtsgrund angibt.
 
@@ -268,19 +310,37 @@ Auf Grund
 
 4. die Gesamthöhe sonstiger, nicht von Nummer 3 oder § 11 Absatz 3 Satz 1 Nummer 1 erfasster Zuwendungen, die Personen nach Nummer 2 vom Beginn des Kalenderjahres vor der Antragstellung bis zum Zeitpunkt der Antragstellung vom Verband erhalten haben.
 
+Erhält eine in Satz 1 Nummer 2 genannte Person neben Zuwendungen nach Satz 1 Nummer 3 oder 4 auch Zuwendungen nach § 11 Absatz 3 Satz 1 Nummer 1, so ist für diese Personen ergänzend auch die Höhe der ihr gewährten Zuwendungen nach § 11 Absatz 3 Satz 1 Nummer 1 anzugeben.
+
 (2) Das Bundesamt für Justiz kann verlangen, dass der Verband auch
 
 1. Vornamen und Nachnamen der einzelnen, in Absatz 1 Satz 1 Nummer 2 genannten Personen auflistet und
 
 2. Zuwendungen nach Absatz 1 Satz 1 Nummer 4 einzeln auflistet und die Zuwendungsempfänger und den jeweiligen Rechtsgrund der Zuwendung benennt.
 
+§ 11 Absatz 3 Satz 3 ist hinsichtlich der Angaben nach Absatz 1 Satz 1 Nummer 3 und 4 entsprechend anzuwenden.
+
 ### § 15 — Angaben zur finanziellen Ausstattung des Verbands
 
 (1) Der Verband hat eine Übersicht über seine Einnahmen und Ausgaben für das letzte vollständige Rechnungsjahr oder das erste Jahr der Tätigkeit, das vor der Antragstellung abgeschlossen wurde, vorzulegen. Aus dieser Übersicht muss sich jeweils insbesondere Folgendes ergeben:
 
-1. die jeweilige Höhe der Einnahmen des Verbands durch a)die Summe aller Mitgliedsbeiträge,b)staatliche Zuwendungen,c)Zuwendungen sonstiger Dritter undd)seine Tätigkeiten sowie die Summe aller Mitgliedsbeiträge, staatliche Zuwendungen, Zuwendungen sonstiger Dritter und seine Tätigkeiten sowie
+1. die jeweilige Höhe der Einnahmen des Verbands durch
 
-2. die Höhe der Ausgaben des Verbands für a)die Informations- und Beratungstätigkeit zur Förderung des lauteren Wettbewerbs,b)die Förderung der gewerblichen und selbstständigen beruflichen Interessen der Mitgliedsunternehmer durch andere Tätigkeiten als nach Buchstabe a undc)Abmahnungen und gerichtliche Verfahren zur Durchsetzung von Ansprüchen nach dem Wettbewerbsrecht oder dem Unterlassungsklagengesetz. die Informations- und Beratungstätigkeit zur Förderung des lauteren Wettbewerbs, die Förderung der gewerblichen und selbstständigen beruflichen Interessen der Mitgliedsunternehmer durch andere Tätigkeiten als nach Buchstabe a und Abmahnungen und gerichtliche Verfahren zur Durchsetzung von Ansprüchen nach dem Wettbewerbsrecht oder dem Unterlassungsklagengesetz.
+a) die Summe aller Mitgliedsbeiträge,
+
+b) staatliche Zuwendungen,
+
+c) Zuwendungen sonstiger Dritter und
+
+d) seine Tätigkeiten sowie
+
+2. die Höhe der Ausgaben des Verbands für
+
+a) die Informations- und Beratungstätigkeit zur Förderung des lauteren Wettbewerbs,
+
+b) die Förderung der gewerblichen und selbstständigen beruflichen Interessen der Mitgliedsunternehmer durch andere Tätigkeiten als nach Buchstabe a und
+
+c) Abmahnungen und gerichtliche Verfahren zur Durchsetzung von Ansprüchen nach dem Wettbewerbsrecht oder dem Unterlassungsklagengesetz.
 
 (2) Das Bundesamt für Justiz kann verlangen, dass der Verband bei den Zuwendungen nach Absatz 1 Satz 2 Nummer 1 Buchstabe b und c die Art und die Höhe der einzelnen Zuwendungen sowie die Zuwendungsgeber benennt. Wenn die Angaben für den in Absatz 1 Satz 1 genannten Zeitraum nicht ausreichen, um festzustellen, ob die Voraussetzungen nach § 8b Absatz 2 Nummer 3 des Gesetzes gegen den unlauteren Wettbewerb vorliegen, kann es Übersichten über die Einnahmen und Ausgaben nach Absatz 1 auch für weitere Rechnungsjahre verlangen.
 
@@ -326,7 +386,11 @@ Auf Grund
 
 5. Angaben zum Zweck und zu den satzungsmäßigen Aufgaben der juristischen Personen sowie die Angabe, ob der verfolgte Zweck steuerbegünstigt ist,
 
-6. Angaben zu den internen Verfahren, durch die gewährleistet werden soll, dass a)die juristische Person bei der Erhebung von Verbandsklagen nicht unter dem Einfluss anderer Personen als Verbrauchern steht,b)Konflikte zwischen den Interessen Dritter, die Verbandsklagen finanzieren, vermieden werden und die juristische Person bei der Erhebung von Verbandsklagen nicht unter dem Einfluss anderer Personen als Verbrauchern steht, Konflikte zwischen den Interessen Dritter, die Verbandsklagen finanzieren, vermieden werden und
+6. Angaben zu den internen Verfahren, durch die gewährleistet werden soll, dass
+
+a) die juristische Person bei der Erhebung von Verbandsklagen nicht unter dem Einfluss anderer Personen als Verbrauchern steht,
+
+b) Konflikte zwischen den Interessen Dritter, die Verbandsklagen finanzieren, vermieden werden und
 
 7. die Adressen der Internetseiten, auf denen die Angaben nach § 4d Absatz 2 Satz 1 Nummer 5 des Unterlassungsklagengesetzes veröffentlicht sind und die für die Veröffentlichungen nach § 5a des Unterlassungsklagengesetzes genutzt werden sollen.
 
@@ -337,6 +401,8 @@ Auf Grund
 2. eine Kopie der zum Zeitpunkt der Antragstellung gültigen Satzung der juristischen Person und
 
 3. Ausdrucke der Internetseiten, auf denen die Angaben nach § 4d Absatz 2 Satz 1 Nummer 5 des Unterlassungsklagengesetzes veröffentlicht sind.
+
+Verfolgt die juristische Person gemeinnützige Zwecke, so ist dem Antrag auch eine Kopie der Bescheinigung des zuständigen Finanzamts über die satzungsmäßigen Voraussetzungen der Gemeinnützigkeit nach § 60a der Abgabenordnung beizufügen.
 
 (3) Das Bundesamt für Justiz kann vom Antragsteller zur Prüfung und zum Nachweis der Eintragungsvoraussetzungen ergänzende Angaben und Unterlagen verlangen, insbesondere, um die Richtigkeit der Angaben auf der nach Absatz 1 Satz 2 Nummer 6 mitgeteilten Internetseite zu überprüfen.
 

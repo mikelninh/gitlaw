@@ -2,6 +2,7 @@
 
 **Abkürzung:** FMVtr1973G
 **Ausfertigungsdatum:** 1976-07-09
+**Status:** Seit 2026-07-21 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

@@ -40,7 +40,19 @@ Der Vorbereitungsdienst für den gehobenen Bankdienst wird in einem Studiengang 
 
 (2) Für die besondere Fachverwendung Bargeldlogistik im mittleren Bankdienst können Bewerberinnen und Bewerber nach Maßgabe des § 19 der Bundeslaufbahnverordnung eingestellt werden, wenn sie die folgenden Voraussetzungen erfüllen:
 
-1. als Bildungsvoraussetzung einen Abschluss in einem anerkannten Ausbildungsberuf nach dem Berufsbildungsgesetz oder der Handwerksordnung a)im gewerblich-technischen Bereich,b)im handwerklichen Bereich,c)im Bereich Logistik,d)im Bereich Schutz und Sicherheit,e)im Bereich der Justiz, des Steuerwesens oder der öffentlichen Verwaltung oderf)im kaufmännischen Bereich und im gewerblich-technischen Bereich, im handwerklichen Bereich, im Bereich Logistik, im Bereich Schutz und Sicherheit, im Bereich der Justiz, des Steuerwesens oder der öffentlichen Verwaltung oder im kaufmännischen Bereich und
+1. als Bildungsvoraussetzung einen Abschluss in einem anerkannten Ausbildungsberuf nach dem Berufsbildungsgesetz oder der Handwerksordnung
+
+a) im gewerblich-technischen Bereich,
+
+b) im handwerklichen Bereich,
+
+c) im Bereich Logistik,
+
+d) im Bereich Schutz und Sicherheit,
+
+e) im Bereich der Justiz, des Steuerwesens oder der öffentlichen Verwaltung oder
+
+f) im kaufmännischen Bereich und
 
 2. eine hauptberufliche Tätigkeit in einem der in Nummer 1 genannten Bereiche oder im Bereich Bargeldlogistik der Deutschen Bundesbank von mindestens einem Jahr und sechs Monaten.
 
@@ -72,6 +84,80 @@ Beamtinnen und Beamte mit der Befähigung für die Laufbahn des Geldbearbeitungs
 
 > (+++ § 9 Satz 2 bis 4: Zur Geltung vgl. § 4a Abs. 3 Satz 2 +++)
 
-### Anlage 1 — (zu § 2 Abs 2)
+### Anlage 1 — (zu § 2 Abs 2) Laufbahnen, Ämter und Amtsbezeichnungen
+
+(Fundstelle: BGBl. 2025 I Nr. 198, S. 3)
+
+Tabelle 1: Laufbahn des einfachen nichttechnischen Verwaltungsdienstes
+
+| 1 | Zur Laufbahn gehörende Ämter | Amtsbezeichnungen |
+| --- | --- | --- |
+| 1.1 | Besoldungsgruppe A 3 | Bundesbankhauptamtsgehilfin/Bundesbankhauptamtsgehilfe |
+| 1.2 | Besoldungsgruppe A 4 | Bundesbankamtsmeisterin/Bundesbankamtsmeister |
+| 1.3 | Besoldungsgruppe A 5 | Bundesbankoberamtsmeisterin/Bundesbankoberamtsmeister |
+| 1.4 | Besoldungsgruppe A 6 | Bundesbankoberamtsmeisterin/Bundesbankoberamtsmeister |
+
+Tabelle 2: Laufbahn des mittleren Dienstes
+
+| 2 | Zur Laufbahn gehörende Ämter | Amtsbezeichnungen |
+| --- | --- | --- |
+| 2.1 | Besoldungsgruppe A 6 | Bundesbanksekretärin/Bundesbanksekretär |
+| 2.2 | Besoldungsgruppe A 7 | Bundesbankobersekretärin/Bundesbankobersekretär |
+| 2.3 | Besoldungsgruppe A 8 | Bundesbankhauptsekretärin/Bundesbankhauptsekretär |
+| 2.4 | Besoldungsgruppe A 9 | Bundesbankamtsinspektorin/Bundesbankamtsinspektor |
+
+Tabelle 3: Laufbahn des gehobenen Dienstes
+
+| 3 | Zur Laufbahn gehörende Ämter | Amtsbezeichnungen |
+| --- | --- | --- |
+| 3.1 | Besoldungsgruppe A 9 | Bundesbankinspektorin/Bundesbankinspektor |
+| 3.2 | Besoldungsgruppe A 10 | Bundesbankoberinspektorin/Bundesbankoberinspektor |
+| 3.3 | Besoldungsgruppe A 11 | Bundesbankamtfrau/Bundesbankamtmann |
+| 3.4 | Besoldungsgruppe A 12 | Bundesbankamtsrätin/Bundesbankamtsrat |
+| 3.5 | Besoldungsgruppe A 13 | Bundesbankoberamtsrätin/Bundesbankoberamtsrat |
+
+Tabelle 4: Laufbahn des höheren Dienstes
+
+| 4 | Zur Laufbahn gehörende Ämter | Amtsbezeichnungen |
+| --- | --- | --- |
+| 4.1 | Besoldungsgruppe A 13 | Bundesbankrätin/Bundesbankrat |
+| 4.2 | Besoldungsgruppe A 14 | Bundesbankoberrätin/Bundesbankoberrat |
+| 4.3 | Besoldungsgruppe A 15 | Die Amtsbezeichnungen zu den Ämtern der Besoldungsgruppen A 15 bis B 9 ergeben sich aus der Anlage I (Bundesbesoldungsordnungen A und B) zum Bundesbesoldungsgesetz. |
+| 4.4 | Besoldungsgruppe A 16 |  |
+| 4.5 | Besoldungsgruppe B 3 |  |
+| 4.6 | Besoldungsgruppe B 5 |  |
+| 4.7 | Besoldungsgruppe B 6 |  |
+| 4.8 | Besoldungsgruppe B 9 |  |
+
+Eingangsamt.
+
+Eingangsamt.
+
+Eingangsamt im mittleren technischen Dienst.
+
+Eingangsamt.
+
+Eingangsamt im gehobenen technischen Verwaltungsdienst und im gehobenen naturwissenschaftlichen Dienst, soweit ein Bachelorabschluss oder ein gleichwertiger Abschluss für die Einstellung in die Laufbahn gefordert wird.
+
+Eingangsamt.
 
 ### Anlage 2 — (zu § 8 Abs 1)
+
+(Fundstelle: BGBl. 2025 I Nr. 198, S. 4)
+
+|  | Laufbahnen nach der Anlage zu § 37 Absatz 2 der Vorschriften über die Vorbildung und die Laufbahnen der Beamten der Deutschen Bundesbank | Entsprechende Laufbahnen |
+| --- | --- | --- |
+| 1 | des höheren Dienstes |  |
+| 1.1 | Wirtschaftsverwaltungsdienst | Höherer Bankdienst |
+| 1.2 | Sprachendienst | Höherer sprach- und kulturwissenschaftlicher Dienst |
+| 1.3 | Dienst als Statistikerin/Dienst als Statistiker | Höherer naturwissenschaftlicher Dienst |
+| 1.4 | Dienst als Historikerin/Dienst als Historiker | Höherer sprach- und kulturwissenschaftlicher Dienst |
+| 1.5 | Dienst als Informatikerin/Dienst als Informatiker | Höherer technischer Verwaltungsdienst |
+| 1.6 | Dienst als Mathematikerin/Dienst als Mathematiker | Höherer naturwissenschaftlicher Dienst |
+| 1.7 | Technischer Dienst | Höherer technischer Verwaltungsdienst |
+| 2 | des gehobenen Dienstes |  |
+| 2.1 | Wirtschaftsverwaltungsdienst | Gehobener Bankdienst |
+| 2.2 | Technischer Dienst | Gehobener technischer Verwaltungsdienst |
+| 2.3 | Dienst als Informatikerin/Dienst als Informatiker | Gehobener technischer Verwaltungsdienst |
+| 3 | des mittleren Dienstes |  |
+| 3.1 | Technischer Dienst | Mittlerer technischer Verwaltungsdienst |

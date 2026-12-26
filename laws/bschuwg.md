@@ -6,8 +6,7 @@
 
 ---
 
-## Teil 1: Wahrnehmung von Aufgaben des Schuldenwesens des
-Bundes und parlamentarische Kontrolle
+## Teil 1: Wahrnehmung von Aufgaben des Schuldenwesens des Bundes und parlamentarische Kontrolle
 
 ### § 1 — Ermächtigung zur Übertragung von Aufgaben des Schuldenwesens
 
@@ -20,6 +19,8 @@ Bundes und parlamentarische Kontrolle
 3. Führung des Bundesschuldbuchs nach Maßgabe der §§ 5 bis 8;
 
 4. Abschluss von Geschäften zur Steuerung der Liquidität, einschließlich Geschäften zur Geldanlage.
+
+Aus den in Satz 1 genannten Rechtsgeschäften werden ausschließlich der Bund oder seine Sondervermögen berechtigt und verpflichtet. Über die Emissionsbedingungen und allgemeinen vertraglichen Bedingungen entscheidet das Bundesministerium der Finanzen.
 
 (2) Soweit dies für die Erfüllung der nach Absatz 1 übertragenen Aufgaben erforderlich ist, kann die Bundesrepublik Deutschland - Finanzagentur GmbH Anordnungen zur Annahme oder Leistung von Zahlungen nach § 70 der Bundeshaushaltsordnung erteilen, die von den Kassen des Bundes ausgeführt werden. Das Bundesministerium der Finanzen kann der Bundesrepublik Deutschland - Finanzagentur GmbH zur Erfüllung der übertragenen Aufgaben außerdem die Wahrnehmung des Zahlungsverkehrs als für Zahlungen zuständige Stelle und insoweit als Zahlstelle übertragen. Die Bestimmungen der Bundeshaushaltsordnung und die dazu erlassenen Ausführungsbestimmungen sind insoweit entsprechend anzuwenden.
 
@@ -75,6 +76,8 @@ Die Emissionsbedingungen der vom Bund begebenen Schuldverschreibungen mit einer 
 
 2. neben einem Mehrheitsbeschluss für alle betroffenen Anleihen gemeinsam zusätzlich einen Mehrheitsbeschluss in jeder betroffenen Anleihe (zweistufiges Mehrheitserfordernis).
 
+Für die Umschuldung gelten die §§ 4b bis 4k. Die Emissionsbedingungen können von den §§ 4b bis 4d Absatz 1 bis 3 und §§ 4e bis 4k abweichende Regelungen vorsehen.
+
 ### § 4b — Mehrheitsbeschlüsse der Gläubiger
 
 (1) Die Gläubiger können insbesondere folgende Umschuldungsmaßnahmen beschließen (wesentliche Beschlüsse):
@@ -107,11 +110,27 @@ Die Emissionsbedingungen der vom Bund begebenen Schuldverschreibungen mit einer 
 
 2. bei Beschlussfassung im Wege einer schriftlichen Abstimmung, einer Mehrheit von mindestens zwei Dritteln des Nennwertes der ausstehenden Schuldverschreibungen.
 
+Wesentliche Beschlüsse im Sinne des Absatzes 1, die eine anleiheübergreifende Änderung im Sinne von § 4a Satz 2 betreffen und für die in den Emissionsbedingungen ein einstufiges Mehrheitserfordernis im Sinne von § 4a Satz 3 Nummer 1 vorgesehen ist, bedürfen einer Mehrheit von mindestens zwei Dritteln des Nennwerts der ausstehenden Schuldverschreibungen hinsichtlich aller von der Änderung betroffenen Anleihen. Wesentliche Beschlüsse im Sinne des Absatzes 1, die eine anleiheübergreifende Änderung im Sinne von § 4a Satz 2 betreffen und für die in den Emissionsbedingungen ein zweistufiges Mehrheitserfordernis im Sinne von § 4a Satz 3 Nummer 2 vorgesehen ist, bedürfen
+
+1. bei Beschlussfassung in einer Gläubigerversammlung
+
+a) einer Mehrheit von mindestens 75 Prozent des bei der Beschlussfassung vertretenen Nennwertes der ausstehenden Schuldverschreibungen hinsichtlich aller von der Änderung betroffenen Anleihen sowie
+
+b) jeweils einer Mehrheit von mindestens zwei Dritteln des bei der Beschlussfassung vertretenen Nennwertes der ausstehenden Schuldverschreibungen hinsichtlich jeder einzelnen von der Änderung betroffenen Anleihe und
+
+2. bei Beschlussfassung im Wege einer schriftlichen Abstimmung
+
+a) einer Mehrheit von mindestens zwei Dritteln des Nennwertes der ausstehenden Schuldverschreibungen hinsichtlich aller von der Änderung betroffenen Anleihen sowie
+
+b) jeweils einer Mehrheit von mehr als 50 Prozent des Nennwertes der ausstehenden Schuldverschreibungen hinsichtlich jeder einzelnen von der Änderung betroffenen Anleihe.
+
 (4) Beschlüsse, die keine wesentlichen Beschlüsse im Sinne des § 4b Absatz 1 darstellen (einfache Beschlüsse) und eine einzelne Anleihe betreffen, bedürfen
 
 1. bei Beschlussfassung in einer Gläubigerversammlung einer Mehrheit von mehr als 50 Prozent des bei der Beschlussfassung vertretenen Nennwertes der ausstehenden Schuldverschreibungen,
 
 2. bei Beschlussfassung im Wege einer schriftlichen Abstimmung einer Mehrheit von mehr als 50 Prozent des Nennwertes der ausstehenden Schuldverschreibungen.
+
+Sofern nach den Bestimmungen der Emissionsbedingungen auch für einfache Beschlüsse anleiheübergreifende Änderungen mit einem einstufigen Mehrheitserfordernis im Sinne von § 4a Satz 3 Nummer 1 herbeigeführt werden können, bedürfen diese Beschlüsse einer Mehrheit von mehr als 50 Prozent des Nennwerts der ausstehenden Schuldverschreibungen hinsichtlich aller von der Änderung betroffenen Anleihen.
 
 (5) Die Gläubiger können den Inhalt wesentlicher Beschlüsse und den für eine Mehrheit erforderlichen Nennwert der ausstehenden Schuldverschreibungen abweichend von den Absätzen 1, 3 und 4 festlegen; eine Beschlussfassung hierüber gilt als wesentlicher Beschluss.
 
@@ -121,11 +140,17 @@ Die Emissionsbedingungen der vom Bund begebenen Schuldverschreibungen mit einer 
 
 2. der Fälligkeitstermin von Zahlungen in allen betroffenen Anleihen um denselben Zeitraum oder im selben Verhältnis verschoben wird,
 
-3. der Umtausch, die Umwandlung oder die Ersetzung a)für alle Gläubiger aller betroffenen Anleihen in dasselbe neue Instrument oder dieselbe neue sonstige Gegenleistung erfolgt oderb)in ein neues Instrument, in neue Instrumente oder in eine neue sonstige Gegenleistung nach Auswahl des Gläubigers aus einem allen Gläubigern aller betroffenen Anleihen angebotenen identischen Katalog verschiedener Instrumente oder sonstiger Gegenleistungen erfolgt, für alle Gläubiger aller betroffenen Anleihen in dasselbe neue Instrument oder dieselbe neue sonstige Gegenleistung erfolgt oder in ein neues Instrument, in neue Instrumente oder in eine neue sonstige Gegenleistung nach Auswahl des Gläubigers aus einem allen Gläubigern aller betroffenen Anleihen angebotenen identischen Katalog verschiedener Instrumente oder sonstiger Gegenleistungen erfolgt,
+3. der Umtausch, die Umwandlung oder die Ersetzung
+
+a) für alle Gläubiger aller betroffenen Anleihen in dasselbe neue Instrument oder dieselbe neue sonstige Gegenleistung erfolgt oder
+
+b) in ein neues Instrument, in neue Instrumente oder in eine neue sonstige Gegenleistung nach Auswahl des Gläubigers aus einem allen Gläubigern aller betroffenen Anleihen angebotenen identischen Katalog verschiedener Instrumente oder sonstiger Gegenleistungen erfolgt,
 
 4. die Emissionsbedingungen aller betroffenen Anleihen so geändert werden, dass für die geänderten Schuldverschreibungen die gleichen Bestimmungen gelten mit Ausnahme derjenigen Bedingungen, die auf unterschiedlichen Ausgabewährungen beruhen, oder
 
 5. die Emissionsbedingungen aller betroffenen Anleihen in Bezug auf Änderungen gemäß Absatz 1 Nummer 4 und 6 bis 10 oder Absatz 5 so geändert werden, dass die geänderten Schuldverschreibungen nach Umsetzung der Änderungen Gegenstand einer identischen Änderung sind.
+
+Bei einem Umtausch, einer Umwandlung oder einer Ersetzung gemäß Satz 2 Nummer 3 Buchstabe a oder einer Änderung der Emissionsbedingungen gemäß Satz 2 Nummer 4 liegt eine einheitliche Änderung nur vor, wenn den Gläubigern aller betroffenen Anleihen eine Gegenleistung in gleicher Höhe je Nennwert, je aufgelaufenem und je überfälligem Zinsbetrag angeboten wird. Bei einem Umtausch, einer Umwandlung oder einer Ersetzung gemäß Satz 2 Nummer 3 Buchstabe b liegt eine einheitliche Änderung nur vor, wenn den Gläubigern aller betroffenen Anleihen für den Fall, dass sie dieselbe Auswahl treffen, eine Gegenleistung in gleicher Höhe je Nennwert, je aufgelaufenem und je überfälligem Zinsbetrag angeboten wird.
 
 (7) Die Mehrheitsbeschlüsse der Gläubiger sind für alle Gläubiger derselben Schuldverschreibung und bei einer anleiheübergreifenden Änderung für alle Gläubiger der von der Änderung betroffenen Anleihen gleichermaßen verbindlich. Soweit die Emissionsbedingungen ein zweistufiges Mehrheitserfordernis im Sinne von § 4a Satz 3 Nummer 2 vorsehen, sind wesentliche Beschlüsse, die eine anleiheübergreifende Änderung betreffen und bei denen die erforderlichen Mehrheiten nur hinsichtlich einiger der von der Änderung betroffenen Anleihen erreicht werden, für die Gläubiger dieser Schuldverschreibungen verbindlich, wenn der Bund die Voraussetzungen, die hierfür gegeben sein müssen, vor einem von ihm bestimmten Termin (Stichtag), der höchstens fünf Geschäftstage vor der Gläubigerversammlung oder dem Beginn der schriftlichen Abstimmung liegen darf, bekannt macht und wenn diese Voraussetzungen auch tatsächlich vorliegen.
 
@@ -143,6 +168,14 @@ Die Emissionsbedingungen der vom Bund begebenen Schuldverschreibungen mit einer 
 
 2. ein vom Bund beherrschter Rechtsträger hält und dieser Rechtsträger bei einer Beschlussfassung nicht frei abstimmen kann.
 
+Ein Rechtsträger ist als vom Bund beherrscht anzusehen, wenn der Bund unmittelbar oder mittelbar berechtigt ist, der Geschäftsleitung des Rechtsträgers Weisungen zu erteilen oder wenn der Bund die Mehrheit der Mitglieder eines Aufsichtsrats oder vergleichbaren Aufsichtsorgans des Rechtsträgers wählen oder sonst berufen kann. Ein Gläubiger kann frei abstimmen, wenn er bei der Abstimmung
+
+1. keinen Weisungen des Bundes unterliegt,
+
+2. gemäß einem objektiven Sorgfaltsmaßstab im eigenen Interesse oder dem Interesse seiner Teilhaber handeln muss oder
+
+3. aufgrund einer treuhänderischen oder ähnlichen Pflicht im Interesse einer Person handeln muss, die keine Schuldverschreibungen hält, die als nicht ausstehend anzusehen wären.
+
 (3) Die Gläubiger können abweichend von Absatz 2 festlegen, unter welchen Voraussetzungen eine Schuldverschreibung als ausstehend gilt; eine Beschlussfassung hierüber gilt als wesentlicher Beschluss.
 
 (4) Der Bund macht vor dem Stichtag eine Liste mit sämtlichen Gläubigern bekannt, die zum Zeitpunkt der Veröffentlichung als vom Bund beherrschte Rechtsträger anzusehen sind und bei denen davon auszugehen ist, dass sie bei einer Beschlussfassung nicht frei abstimmen können.
@@ -158,6 +191,8 @@ Die Emissionsbedingungen der vom Bund begebenen Schuldverschreibungen mit einer 
 2. der Nennwert der am Stichtag als nicht ausstehend im Sinne von § 4c Absatz 2 Satz 1 geltenden Schuldverschreibungen und
 
 3. die Gläubiger der am Stichtag als nicht ausstehend im Sinne von § 4c Absatz 2 Satz 1 geltenden Schuldverschreibungen.
+
+Der Bund macht die Bescheinigung so rechtzeitig vor einer Beschlussfassung der Gläubiger bekannt, dass ein angemessen verständiger und sachkundiger Gläubiger die Richtigkeit der Angaben bis zur Beschlussfassung prüfen kann.
 
 (3) Die Angaben in der Bescheinigung nach Absatz 2 sind für alle Gläubiger und den Bund verbindlich, sofern nicht ein betroffener Gläubiger vor der Beschlussfassung der Gläubiger schriftlich und unter Mitteilung von Gründen der Richtigkeit der Angaben widerspricht und sofern nicht dieser Gläubiger einen Beschluss der Gläubiger, der auf einer unrichtigen Angabe beruht, binnen 15 Tagen nach Bekanntmachung des Beschlusses durch Klage nach Maßgabe des § 4i anficht.
 
@@ -184,6 +219,12 @@ Die Emissionsbedingungen der vom Bund begebenen Schuldverschreibungen mit einer 
 5. die Voraussetzungen, von denen die Verbindlichkeit von Gläubigerbeschlüssen bei einer anleiheübergreifenden Änderung abhängt, bei der die erforderlichen Mehrheiten nur hinsichtlich einiger der von der Änderung betroffenen Anleihen erreicht werden, und
 
 6. die Berechnungsstelle.
+
+Sind anleiheübergreifende Änderungen Gegenstand der Tagesordnung einer Gläubigerversammlung, sind die Angaben gemäß Satz 1 Nummer 2 um folgende weitere Angaben zu ergänzen:
+
+1. welche anderen betroffenen Anleihen Gegenstand der vorgeschlagenen anleiheübergreifenden Änderung sind,
+
+2. ob eine Zusammenfassung der Anleihen zu mehr als einer Gruppe von Anleihen vorgesehen ist, und wenn ja, ist zusätzlich eine Erläuterung beizufügen, aus der hervorgeht, wie die Bedingungen der Schuldverschreibungen jeder dieser Gruppen behandelt werden sollen.
 
 (4) Die Einberufung ist unverzüglich bekannt zu machen.
 
@@ -333,6 +374,8 @@ Die Bekanntmachungen nach § 4b Absatz 7 Satz 2 und Absatz 9, § 4c Absatz 4, §
 
 3. ihren Beschäftigten und für sie tätigen freien Mitarbeiterinnen und Mitarbeitern unter Berücksichtigung ihrer ausgeübten Funktion zu verbieten, Familienangehörigen zu empfehlen, mit Finanzinstrumenten im Sinne des § 2 Absatz 4 des Wertpapierhandelsgesetzes zu handeln, deren Handel ihnen selbst nach Nummer 1 verboten wurde.
 
+§ 6 Absatz 15 des Wertpapierhandelsgesetzes ist entsprechend anzuwenden. Das Auskunftsverweigerungsrecht besteht nicht für Unterlagen, deren Vorlage die Bundesrepublik Deutschland – Finanzagentur GmbH verlangen kann.
+
 (2) Der Bundesrepublik Deutschland – Finanzagentur GmbH wird die Befugnis eingeräumt, risikobasierte und geschäftsbezogene Sicherungssysteme einzuführen, zu aktualisieren sowie Kontrollen durchzuführen und Insiderlisten zu erstellen, die geeignet sind, Verstöße oder Zuwiderhandlungen der bei der Bundesrepublik Deutschland – Finanzagentur GmbH Beschäftigten gegen die Verbote nach Absatz 1 Nummer 1 oder Artikel 14 der Verordnung (EU) Nr. 596/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 über Marktmissbrauch (Marktmissbrauchsverordnung) und zur Aufhebung der Richtlinie 2003/6/EG des Europäischen Parlaments und des Rates und der Richtlinien 2003/124/EG, 2003/125/EG und 2004/72/EG der Kommission (ABl. L 173 vom 12.6.2014, S. 1; L 287 vom 21.10.2016, S. 320; L 306 vom 15.11.2016, S. 43; L 348 vom 21.12.2016, S. 83), die zuletzt durch die Verordnung (EU) 2019/2115 (ABl. L 320 vom 11.12.2019, S. 1) geändert worden ist, zu verhindern oder aufzuklären.
 
 ### § 13 — Speicherung und Verarbeitung personenbezogener Daten
@@ -391,9 +434,33 @@ Die Bundesrepublik Deutschland – Finanzagentur GmbH ist befugt, insbesondere d
 
 (3) In Bezug auf Vertragspartner, Verfügungsberechtigte sowie gesetzliche Vertreter und gegebenenfalls jeweils für diese auftretende Personen darf die Bundesrepublik Deutschland – Finanzagentur GmbH zum Zweck der Identifizierung folgende Angaben verarbeiten:
 
-1. bei einer natürlichen Person: a)den oder die Vornamen und den Nachnamen,b)den Geburtsort,c)das Geburtsdatum,d)die Staatsangehörigkeit,e)die Wohnanschrift oder, sofern kein fester Wohnsitz mit rechtmäßigem Aufenthalt in der Europäischen Union besteht, die postalische Anschrift, unter der der Vertragspartner sowie die gegenüber der Bundesrepublik Deutschland – Finanzagentur GmbH auftretende Person erreichbar ist,f)vollständige Kopien von Ausweisdokumenten undg)den Nachweis der Berechtigung bei auftretenden Personen, den oder die Vornamen und den Nachnamen, den Geburtsort, das Geburtsdatum, die Staatsangehörigkeit, die Wohnanschrift oder, sofern kein fester Wohnsitz mit rechtmäßigem Aufenthalt in der Europäischen Union besteht, die postalische Anschrift, unter der der Vertragspartner sowie die gegenüber der Bundesrepublik Deutschland – Finanzagentur GmbH auftretende Person erreichbar ist, vollständige Kopien von Ausweisdokumenten und den Nachweis der Berechtigung bei auftretenden Personen,
+1. bei einer natürlichen Person:
 
-2. bei einer juristischen Person oder bei einer Personengesellschaft: a)die Firma, den Namen oder die Bezeichnung,b)die Rechtsform,c)die Registernummer, falls vorhanden,d)die Anschrift des Sitzes oder der Hauptniederlassung unde)die Namen der Mitglieder des Vertretungsorgans oder die Namen der gesetzlichen Vertreter und, sofern ein Mitglied des Vertretungsorgans oder der gesetzliche Vertreter eine juristische Person ist, von dieser juristischen Person die Daten nach den Buchstaben a bis d. die Firma, den Namen oder die Bezeichnung, die Rechtsform, die Registernummer, falls vorhanden, die Anschrift des Sitzes oder der Hauptniederlassung und die Namen der Mitglieder des Vertretungsorgans oder die Namen der gesetzlichen Vertreter und, sofern ein Mitglied des Vertretungsorgans oder der gesetzliche Vertreter eine juristische Person ist, von dieser juristischen Person die Daten nach den Buchstaben a bis d.
+a) den oder die Vornamen und den Nachnamen,
+
+b) den Geburtsort,
+
+c) das Geburtsdatum,
+
+d) die Staatsangehörigkeit,
+
+e) die Wohnanschrift oder, sofern kein fester Wohnsitz mit rechtmäßigem Aufenthalt in der Europäischen Union besteht, die postalische Anschrift, unter der der Vertragspartner sowie die gegenüber der Bundesrepublik Deutschland – Finanzagentur GmbH auftretende Person erreichbar ist,
+
+f) vollständige Kopien von Ausweisdokumenten und
+
+g) den Nachweis der Berechtigung bei auftretenden Personen,
+
+2. bei einer juristischen Person oder bei einer Personengesellschaft:
+
+a) die Firma, den Namen oder die Bezeichnung,
+
+b) die Rechtsform,
+
+c) die Registernummer, falls vorhanden,
+
+d) die Anschrift des Sitzes oder der Hauptniederlassung und
+
+e) die Namen der Mitglieder des Vertretungsorgans oder die Namen der gesetzlichen Vertreter und, sofern ein Mitglied des Vertretungsorgans oder der gesetzliche Vertreter eine juristische Person ist, von dieser juristischen Person die Daten nach den Buchstaben a bis d.
 
 (4) In Bezug auf einen wirtschaftlich Berechtigten darf die Bundesrepublik Deutschland – Finanzagentur GmbH zum Zweck der Identifizierung dessen Vor- und Nachnamen, das Geburtsdatum, den Geburtsort und die Anschrift des wirtschaftlich Berechtigten verarbeiten.
 
@@ -429,6 +496,8 @@ Die Bundesrepublik Deutschland – Finanzagentur GmbH ist befugt, insbesondere d
 
 3. ihr diese Informationen unverzüglich und unmittelbar übermitteln.
 
+Die Bundesrepublik Deutschland – Finanzagentur GmbH ist befugt, angemessene Schritte zu unternehmen, um zu gewährleisten, dass die Dritten ihr auf ihre Anforderung hin unverzüglich Kopien derjenigen Dokumente zur Verfügung stellen, die zur Feststellung und Überprüfung der Identität des Vertragspartners oder Verfügungsberechtigten und der gegebenenfalls für diese auftretenden Personen sowie gesetzlichen Vertreter und eines etwaigen wirtschaftlich Berechtigten erforderlich sind. Dies umfasst, soweit verfügbar, die Vorlage von Informationen, die mittels elektronischer Identifizierungsverfahren nach § 16 Absatz 1 Nummer 2 eingeholt wurden, sowie von anderen für die Identitätsprüfung erforderlichen Unterlagen. Die Dritten sind befugt, zu diesem Zweck Kopien von Ausweisdokumenten zu erstellen und an die Bundesrepublik Deutschland – Finanzagentur GmbH weiterzuleiten.
+
 (3) Durch die Übertragung der allgemeinen Sorgfaltspflichten nach Absatz 1 dürfen nicht beeinträchtigt werden
 
 1. die Erfüllung der Pflichten nach diesem Gesetz durch die Bundesrepublik Deutschland – Finanzagentur GmbH,
@@ -447,11 +516,21 @@ Die Bundesrepublik Deutschland – Finanzagentur GmbH ist befugt, insbesondere d
 
 (3) Die gespeicherten Aufzeichnungen sind durch geeignete technische und organisatorische Maßnahmen gegen nachträgliche Verfälschung, unberechtigten Zugriff und unbefugte Verwendung zu sichern. Sie dürfen durch die Bundesrepublik Deutschland – Finanzagentur GmbH nur für folgende Zwecke ausgewertet und verwendet werden:
 
-1. zur Aufklärung des Sachverhalts a)im Falle von Unklarheiten über das Zustandekommen eines Handelsgeschäfts oder über dessen Inhalt oderb)bei Anhaltspunkten für das Vorliegen strafbaren Verhaltens, das insbesondere geeignet ist, das Vermögen des Bundes und seiner Sondervermögen zu schädigen, im Falle von Unklarheiten über das Zustandekommen eines Handelsgeschäfts oder über dessen Inhalt oder bei Anhaltspunkten für das Vorliegen strafbaren Verhaltens, das insbesondere geeignet ist, das Vermögen des Bundes und seiner Sondervermögen zu schädigen,
+1. zur Aufklärung des Sachverhalts
 
-2. soweit sich bei der Auswertung der Aufzeichnungen der Verdacht strafbaren Verhaltens bestätigt hat, a)zur Weitergabe zur Durchführung weiterer interner Untersuchungen undb)zur Weitergabe an die zuständigen Strafverfolgungsbehörden sowie zur Weitergabe zur Durchführung weiterer interner Untersuchungen und zur Weitergabe an die zuständigen Strafverfolgungsbehörden sowie
+a) im Falle von Unklarheiten über das Zustandekommen eines Handelsgeschäfts oder über dessen Inhalt oder
+
+b) bei Anhaltspunkten für das Vorliegen strafbaren Verhaltens, das insbesondere geeignet ist, das Vermögen des Bundes und seiner Sondervermögen zu schädigen,
+
+2. soweit sich bei der Auswertung der Aufzeichnungen der Verdacht strafbaren Verhaltens bestätigt hat,
+
+a) zur Weitergabe zur Durchführung weiterer interner Untersuchungen und
+
+b) zur Weitergabe an die zuständigen Strafverfolgungsbehörden sowie
 
 3. zu Beweiszwecken bei der Verfolgung und Durchsetzung zivilrechtlicher Ansprüche.
+
+Die Aufzeichnungen dürfen insbesondere nicht über die in Satz 2 genannten Zwecke hinaus zur Leistungs- und Verhaltenskontrolle der Mitarbeiterinnen und Mitarbeiter durch die Bundesrepublik Deutschland – Finanzagentur GmbH verwendet werden. Die Auswertung der Aufzeichnungen darf nur durch von der Bundesrepublik Deutschland – Finanzagentur GmbH gesondert zu benennende Mitarbeiterinnen oder Mitarbeiter erfolgen. Anlass, Zweck, Datum und Uhrzeit, die die Auswertung durchführenden Mitarbeiterinnen oder Mitarbeiter und die Ergebnisse der Auswertung sind zu dokumentieren.
 
 (4) Für die zur Dokumentation der Auswertung nach Absatz 3 Satz 5 erstellten Unterlagen gilt Absatz 3 Satz 1 und 2 Nummer 2 und 3 entsprechend. Zum Zweck der Verfolgung und Durchsetzung zivilrechtlicher Ansprüche des Bundes dürfen die Unterlagen durch die Bundesrepublik Deutschland – Finanzagentur GmbH an die jeweils zuständigen öffentlichen Stellen des Bundes übermittelt und von diesen verarbeitet werden.
 

@@ -11,23 +11,25 @@
 
 Diese Verordnung bezweckt die Vorbeugung vor Seuchen bei Tieren und deren Bekämpfung. Sie dient ferner der Umsetzung der Richtlinie 2003/99/EG und der Durchführung
 
-1.
+1. der Verordnung (EG) Nr. 999/2001,
 
-2.
+2. der Verordnung (EG) Nr. 2160/2003,
 
-3.
+3. der Verordnung (EU) 2016/429 sowie
 
-4.
+4. der auf Grundlage von Vorschriften der Verordnung (EU) 2016/429 erlassenen Delegierten Verordnungen und Durchführungsverordnungen.
 
 ### § 2 — Begriffsbestimmungen
 
-(1) Im Anwendungsbereich dieser Verordnung gelten die Begriffsbestimmungen Unternehmer im Sinne dieser Verordnung sind Unternehmer im Sinne des Artikels 4 Nummer 24 der Verordnung (EU) 2016/429 in der Fassung vom 25. Juli 2018.
+(1) Im Anwendungsbereich dieser Verordnung gelten die Begriffsbestimmungen
 
-1.
+1. der Verordnung (EU) 2016/429 in der Fassung vom 25. Juli 2018,
 
-2.
+2. der auf Grundlage von Vorschriften der Verordnung (EU) 2016/429 erlassenen Delegierten Verordnungen und Durchführungsverordnungen und
 
-3.
+3. der Verordnung (EU) 2017/625 in der Fassung vom 27. November 2024, soweit in Satz 2 nichts anderes geregelt ist.
+
+Unternehmer im Sinne dieser Verordnung sind Unternehmer im Sinne des Artikels 4 Nummer 24 der Verordnung (EU) 2016/429 in der Fassung vom 25. Juli 2018.
 
 (2) Arten und Artengruppen der Huftiere im Sinne dieser Verordnung sind Huftierarten im Sinne des Anhangs III der Verordnung (EU) 2016/429 in der Fassung vom 25. Juli 2018.
 
@@ -39,89 +41,97 @@ Diese Verordnung bezweckt die Vorbeugung vor Seuchen bei Tieren und deren Bekäm
 
 (2) Der Pflicht nach Absatz 1 unterliegen ferner
 
-1.
+1. Leiter öffentlicher Untersuchungs- oder Forschungseinrichtungen sowie in einer solchen öffentlichen Einrichtung beschäftigte Angehörige der mit Tieren befassten Berufe und Tierärzte und
 
-2.
+2. die folgenden Personen:
 
-a)
+a) Leiter privater Untersuchungs- oder Forschungseinrichtungen,
 
-b)
+b) andere als in Nummer 1 genannte Tierärzte,
 
-c)
+c) Transportunternehmer,
 
-d)
+d) ermächtigte Personen im Sinne von Artikel 4 Nummer 15 der Verordnung (EU) 2016/429 in der Fassung vom 25. Juli 2018,
 
-e)
+e) Jagdausübungsberechtigte,
 
-f)
+f) Personen, die zur Jagdausübung befugt sind, ohne jagdausübungsberechtigt zu sein,
 
-g)
+g) Fischereiberechtigte und Fischereiausübungsberechtigte,
 
-h)
+h) andere als die in Nummer 1 genannten Angehörigen der mit Tieren befassten Berufe sowie
 
-i)
+i) Futtermittelkontrolleure.
 
 (3) Beauftragt ein Tierarzt, ein Unternehmer oder ein Heimtierhalter eine private Untersuchungs- oder Forschungseinrichtung mit Sitz im Ausland mit der Untersuchung einer Probe eines Tieres oder mehrerer Tiere der in Anlage 1 jeweils in Spalte 3 oder Anlage 2 jeweils in Spalte 3 bezeichneten Arten oder Artengruppen auf das Vorliegen einer Seuche, die in Anlage 1 jeweils in Spalte 2 oder Anlage 2 jeweils in Spalte 2 bezeichnet ist, so hat er den im Rahmen dieser Untersuchung festgestellten Nachweis einer solchen Seuche nach Maßgabe des § 5 Absatz 1 Satz 1, auch in Verbindung mit § 5 Absatz 2 und auch in Verbindung mit § 5 Absatz 3 Satz 1 unverzüglich, nachdem er von diesem Nachweis Kenntnis erlangt hat, der zuständigen Behörde zu melden.
 
 ### § 4 — Zusätzliche Meldepflicht für Leiter von Untersuchungs- und Forschungseinrichtungen und Tierärzte
 
-Stellt einen Nachweis einer in Anlage 3 oder Anlage 4 jeweils in Spalte 2 bezeichneten Seuche bei einem Tier oder mehreren Tieren der in Anlage 3 oder Anlage 4 jeweils in Spalte 3 bezeichneten Arten oder Artengruppen oder bei einer Probe des betreffenden Tieres oder der betreffenden Tiere fest, so hat der Leiter der betreffenden Einrichtung dies nach Maßgabe des § 6 Satz 1 unverzüglich der für die Tierhaltung des Unternehmers oder des Heimtierhalters oder der für den Ort, an dem das wild lebende Tier oder die wild lebenden Tiere gefunden, erlegt oder gesichtet wurden, zuständigen Behörde zu melden. Der Pflicht zur Meldung nach Satz 1 unterliegen auch Tierärzte, die in Ausübung ihres Berufes einen solchen Nachweis feststellen oder Kenntnis über einen solchen Nachweis erlangen, es sei denn, sie haben eine öffentliche oder private Untersuchungs- oder Forschungseinrichtung mit Sitz im Inland mit der Untersuchung des betreffenden Tieres, der betreffenden Tiere oder einer Probe des betreffenden Tieres oder der betreffenden Tiere beauftragt.
+Stellt
 
-1.
+1. eine öffentliche Untersuchungs- oder Forschungseinrichtung oder
 
-2.
+2. eine private Untersuchungs- oder Forschungseinrichtung
+
+einen Nachweis einer in Anlage 3 oder Anlage 4 jeweils in Spalte 2 bezeichneten Seuche bei einem Tier oder mehreren Tieren der in Anlage 3 oder Anlage 4 jeweils in Spalte 3 bezeichneten Arten oder Artengruppen oder bei einer Probe des betreffenden Tieres oder der betreffenden Tiere fest, so hat der Leiter der betreffenden Einrichtung dies nach Maßgabe des § 6 Satz 1 unverzüglich der für die Tierhaltung des Unternehmers oder des Heimtierhalters oder der für den Ort, an dem das wild lebende Tier oder die wild lebenden Tiere gefunden, erlegt oder gesichtet wurden, zuständigen Behörde zu melden. Der Pflicht zur Meldung nach Satz 1 unterliegen auch Tierärzte, die in Ausübung ihres Berufes einen solchen Nachweis feststellen oder Kenntnis über einen solchen Nachweis erlangen, es sei denn, sie haben eine öffentliche oder private Untersuchungs- oder Forschungseinrichtung mit Sitz im Inland mit der Untersuchung des betreffenden Tieres, der betreffenden Tiere oder einer Probe des betreffenden Tieres oder der betreffenden Tiere beauftragt.
 
 ### § 5 — Inhalt der Meldung nach § 3
 
-(1) Eine Meldung nach § 3 Absatz 1 oder 3 hat die folgenden Angaben zu enthalten: Satz 1 gilt nur, soweit die Angaben bekannt sind oder sie ohne größere Anstrengung in Erfahrung gebracht werden können.
+(1) Eine Meldung nach § 3 Absatz 1 oder 3 hat die folgenden Angaben zu enthalten:
 
-1.
+1. die Bezeichnung der Seuche,
 
-2.
+2. das Datum der Feststellung des Nachweises oder der Feststellung der Gründe für den Verdacht,
 
-3.
+3. die Tierart und die Anzahl der Tiere, bei denen der Nachweis oder Gründe für den Verdacht einer Seuche festgestellt wurden,
 
-4.
+4. die Gründe für den Verdacht,
 
-5.
+5. den Standort, an dem die betroffenen Tiere gehalten werden, oder, sofern es sich um wild lebende Tiere handelt, die geografische Lage des Fund-, Erlege- oder Sichtungsortes,
 
-6.
+6. sofern es sich um gehaltene Tiere handelt, den Namen und die Anschrift des Unternehmers oder Heimtierhalters und
 
-7.
+7. den Namen und die Anschrift der meldenden Person, sofern es sich bei der meldenden Person nicht um den Unternehmer oder Heimtierhalter nach Nummer 6 handelt.
+
+Satz 1 gilt nur, soweit die Angaben bekannt sind oder sie ohne größere Anstrengung in Erfahrung gebracht werden können.
 
 (2) Sofern eine Untersuchung einer Probe eines Tieres oder mehrerer Tiere auf das Vorliegen einer Seuche durchgeführt wurde, hat die Meldung nach Absatz 1 zusätzlich die folgenden Angaben zu enthalten:
 
-1.
+1. die verwendeten Diagnosemethoden,
 
-2.
+2. das Datum der Untersuchung,
 
-3.
+3. das Untersuchungsergebnis sowie die Art des direkt oder indirekt nachgewiesenen Seuchenerregers, sofern ein solcher Nachweis erfolgte, und
 
-4.
+4. den Namen und die Anschrift der Einrichtung, welche die Untersuchung durchgeführt hat.
 
-(3) Im Falle der Feststellung eines Nachweises oder von Gründen für einen Verdacht einer in Anlage 1 jeweils in Spalte 2 bezeichneten Seuche bei einem Tier oder mehreren Tieren der in Anlage 1 jeweils in Spalte 3 bezeichneten Arten oder Artengruppen hat eine Meldung nach Absatz 1 zusätzlich die folgenden Angaben zu enthalten: Absatz 1 Satz 2 gilt entsprechend.
+(3) Im Falle der Feststellung eines Nachweises oder von Gründen für einen Verdacht einer in Anlage 1 jeweils in Spalte 2 bezeichneten Seuche bei einem Tier oder mehreren Tieren der in Anlage 1 jeweils in Spalte 3 bezeichneten Arten oder Artengruppen hat eine Meldung nach Absatz 1 zusätzlich die folgenden Angaben zu enthalten:
 
-1.
+1. die Haltungsform der gehaltenen Tiere und
 
-2.
+2. die Anzahl weiterer für die Seuche empfänglicher gehaltener Tiere der in Anlage 1 jeweils in Spalte 3 bezeichneten Arten oder Artengruppen, getrennt nach Tierart.
+
+Absatz 1 Satz 2 gilt entsprechend.
 
 ### § 6 — Inhalt der Meldung nach § 4
 
-Eine Meldung nach § 4 Satz 1 hat die folgenden Angaben zu enthalten: § 5 Absatz 1 Satz 2 gilt entsprechend.
+Eine Meldung nach § 4 Satz 1 hat die folgenden Angaben zu enthalten:
 
-1.
+1. die Bezeichnung der Seuche,
 
-2.
+2. das Datum der Untersuchung,
 
-3.
+3. die Tierart oder die Tierarten sowie die Anzahl der jeweils betroffenen Tiere, bei denen der Nachweis einer Seuche festgestellt wurde,
 
-4.
+4. das Untersuchungsergebnis sowie die Art des direkt oder indirekt nachgewiesenen Seuchenerregers, sofern ein solcher Nachweis erfolgte,
 
-5.
+5. die verwendeten Diagnosemethoden,
 
-6.
+6. sofern es sich um gehaltene Tiere handelt, die Anschrift des Unternehmers oder des Heimtierhalters oder, sofern es sich um wild lebende Tiere handelt, die Geokoordinaten des Ortes, an dem das Tier oder die Tiere gefunden, erlegt oder gesichtet wurden, oder, wenn die Geokoordinaten der meldenden Person nicht bekannt sind, die Anschrift oder sonstige Bezeichnung des Ortes, an dem das Tier oder die Tiere gefunden, erlegt oder gesichtet wurden, und
 
-7.
+7. den Namen und die Anschrift der Einrichtung, welche die Untersuchung durchgeführt hat.
+
+§ 5 Absatz 1 Satz 2 gilt entsprechend.
 
 ### § 7 — Formfreiheit der Meldung
 
@@ -133,15 +143,15 @@ Meldungen nach § 3 Absatz 1 und 3 sowie § 4 Satz 1 sind an keine bestimmte For
 
 (1) Die zuständige Behörde hat dem Bundesministerium für Landwirtschaft, Ernährung und Heimat (Bundesministerium) Folgendes mitzuteilen:
 
-1.
+1. im Falle einer Seuche, die in Anlage 1 jeweils in Spalte 2 bezeichnet ist, unverzüglich, dass sie ein Tier oder eine Gruppe von Tieren der in Anlage 1 jeweils in Spalte 3 bezeichneten Arten oder Artengruppen als bestätigten Fall eingestuft hat,
 
-2.
+2. im Falle einer Seuche, die in Anlage 1 Teil 1 Abschnitt 1 Spalte 2 bezeichnet ist, unverzüglich, dass sie ein Tier oder eine Gruppe von Tieren der in Anlage 1 Teil 1 Abschnitt 1 Spalte 3 bezeichneten Arten oder Artengruppen als Verdachtsfall eingestuft hat,
 
-3.
+3. im Falle einer Seuche, die in Anlage 2 jeweils in Spalte 2 bezeichnet ist, dass sie ein Tier oder eine Gruppe von Tieren der in Anlage 2 jeweils in Spalte 3 bezeichneten Arten oder Artengruppen als bestätigten Fall eingestuft hat, und zwar spätestens am ersten Arbeitstag der Woche, die derjenigen folgt, in der die entsprechende Einstufung durch die zuständige Behörde erfolgt ist,
 
-4.
+4. eine Meldung nach § 4 Satz 1 über den Nachweis einer Seuche, die in Anlage 3 jeweils in Spalte 2 bezeichnet ist, spätestens am ersten Arbeitstag der Woche, die derjenigen folgt, in der der zuständigen Behörde die Meldung zugegangen ist,
 
-5.
+5. eine Meldung nach § 4 Satz 1 über den Nachweis einer Seuche, die in Anlage 4 jeweils in Spalte 2 bezeichnet ist, spätestens am ersten Arbeitstag des Monats, der demjenigen folgt, in dem der zuständigen Behörde die Meldung zugegangen ist.
 
 (2) Die amtliche Bestätigung des Auftretens einer in Absatz 1 Nummer 1 oder 3 bezeichneten Seuche hat durch die Mitteilung nach diesen Vorschriften zu erfolgen.
 
@@ -149,57 +159,57 @@ Meldungen nach § 3 Absatz 1 und 3 sowie § 4 Satz 1 sind an keine bestimmte For
 
 (1) Eine Mitteilung der zuständigen Behörde nach § 8 Absatz 1 Nummer 1 oder 2 hat die folgenden Angaben zu enthalten:
 
-1.
+1. die Bezeichnung der Seuche sowie die Art des direkt oder indirekt nachgewiesenen Seuchenerregers, sofern ein solcher Nachweis erfolgte,
 
-2.
+2. die Bezugsnummer eines mit diesem Fall verbundenen Ausbruchs, soweit bekannt,
 
-3.
+3. die Region und die geografische Lage des Standorts, an dem die betroffenen Tiere gehalten werden, oder, sofern es sich um wild lebende Tiere handelt, des Fund-, Erlege- oder Sichtungsortes,
 
-4.
+4. das Datum der Feststellung des Verdachts sowie die Gründe für den Verdacht,
 
-5.
+5. die Tierart oder die Tierarten sowie die Anzahl der jeweils betroffenen Tiere, bei Bienen und Hummeln die Anzahl der jeweils betroffenen Völker,
 
-6.
+6. sofern das betroffene Tier oder die betroffenen Tiere oder Proben davon untersucht wurden, die verwendeten Diagnosemethoden sowie den Namen und die Anschrift der Einrichtung, welche die Untersuchung durchgeführt hat,
 
-7.
+7. den Ursprung der Seuche, soweit bekannt, und
 
-8.
+8. die Seuchenbekämpfungsmaßnahmen, soweit solche getroffen wurden.
 
 (2) Eine Mitteilung nach § 8 Absatz 1 Nummer 1 hat zusätzlich die folgenden Angaben zu enthalten:
 
-1.
+1. die Art des Ausbruchs,
 
-2.
+2. das Datum der Einstufung als bestätigter Fall,
 
-3.
+3. im Falle einer Seuche der Kategorie A im Sinne der Begriffsbestimmung nach Artikel 1 Nummer 1 der Durchführungsverordnung (EU) 2018/1882 in der Fassung vom 11. Januar 2024,
 
-a)
+a) die Angabe, ob der Ausbruch an einem Ort aufgetreten ist, der bereits Beschränkungen infolge der Einrichtung von Sperrzonen für dieselbe Seuche der Kategorie A nach den Artikeln 64, 70, 71, 257, 258 oder 259 der Verordnung (EU) 2016/429 in der Fassung vom 25. Juli 2018 unterlag, und
 
-b)
+b) im Falle eines Ausbruchs bei gehaltenen Tieren das Datum des Abschlusses der vorläufigen Reinigung und Desinfektion nach dem Ausbruch sowie
 
-4.
+4. im Falle einer Seuche der Kategorie B oder C nach Artikel 1 Nummer 2 oder 3 der Durchführungsverordnung (EU) 2018/1882 in der Fassung vom 11. Januar 2024 den Status des betreffenden Landkreises hinsichtlich des Status „seuchenfrei“ in Bezug auf diese Seuchen, sofern die Zieltierpopulation betroffen ist.
 
 (3) Eine Mitteilung nach § 8 Absatz 1 Nummer 3 hat die folgenden Angaben zu enthalten:
 
-1.
+1. die Bezeichnung der Seuche sowie die Art des direkt oder indirekt nachgewiesenen Seuchenerregers, sofern ein solcher Nachweis erfolgte,
 
-2.
+2. die Region und die geografische Lage des Standorts, an dem die betroffenen Tiere gehalten werden, oder des Fund-, Erlege- oder Sichtungsortes, sofern es sich um wild lebende Tiere handelt,
 
-3.
+3. das Datum der Bestätigung,
 
-4.
+4. die Tierart oder die Tierarten sowie die Anzahl der jeweils betroffenen Tiere, bei Bienen und Hummeln die Anzahl der jeweils betroffenen Völker,
 
-5.
+5. die verwendeten Diagnosemethoden,
 
-6.
+6. das Datum der Untersuchung und
 
-7.
+7. den Namen und die Anschrift der Einrichtung, welche die Untersuchung durchgeführt hat.
 
 (4) Eine Mitteilung nach § 8 Absatz 1 Nummer 4 oder 5 hat die nach § 4 Satz 1 in Verbindung mit § 6 Satz 1 übermittelten Angaben zu enthalten.
 
 ### § 10 — Mitteilung über die Einstellung von Seuchenbekämpfungsmaßnahmen
 
-Die zuständige Behörde hat dem Bundesministerium spätestens am ersten Arbeitstag der Woche, die derjenigen folgt, in der die letzte den jeweiligen Verdachtsfall oder bestätigten Fall betreffende Seuchenbekämpfungsmaßnahme im Sinne des § 9 Absatz 1 Nummer 8 eingestellt wurde, die Aufhebung sämtlicher den jeweiligen Verdachtsfall oder bestätigten Fall betreffenden Seuchenbekämpfungsmaßnahmen mitzuteilen.
+Die zuständige Behörde hat dem Bundesministerium spätestens am ersten Arbeitstag der Woche, die derjenigen folgt, in der die letzte den jeweiligen Verdachtsfall oder bestätigten Fall betreffende Seuchenbekämpfungsmaßnahme im Sinne des § 9 Absatz 1 Nummer 8 eingestellt wurde, die Aufhebung sämtlicher den jeweiligen Verdachtsfall oder bestätigten Fall betreffenden Seuchenbekämpfungsmaßnahmen mitzuteilen.
 
 ### § 11 — Form der Mitteilung
 
@@ -217,36 +227,212 @@ Die Mitteilungen nach § 8 Absatz 1 und § 10 haben mit der IT-Anwendung „Tier
 
 ### § 13 — Ordnungswidrigkeiten
 
-Ordnungswidrig im Sinne des § 32 Absatz 2 Nummer 4 Buchstabe a des Tiergesundheitsgesetzes handelt, wer vorsätzlich oder fahrlässig eine Meldung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht.
+Ordnungswidrig im Sinne des § 32 Absatz 2 Nummer 4 Buchstabe a des Tiergesundheitsgesetzes handelt, wer vorsätzlich oder fahrlässig
 
-1.
+1. entgegen § 3 Absatz 1, auch in Verbindung mit Absatz 2 Nummer 2,
 
-2.
+2. entgegen § 3 Absatz 3 oder
 
-3.
+3. entgegen § 4 Satz 1 Nummer 2, auch in Verbindung mit Satz 2,
 
-### Anlage 1
+eine Meldung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht.
+
+### Anlage 1 — Seuchen, die nach § 3 zu melden sind
+
+(Fundstelle: BGBl. 2026 I Nr. 61, S. 7 - 10)
 
 Teil 1 – Landtiere
 
+| 1 | 2 | 3 |
+| --- | --- | --- |
+| Nr. | Seuchen | Arten und Artengruppen |
+| Abschnitt 1 |  |  |
+| Nach Artikel 5 Absatz 1 der Verordnung (EU) 2016/429 in der Fassung vom 25. Juli 2018 gelistete Seuchen |  |  |
+| 1. | Maul- und Klauenseuche | Paarhufer, Rüsseltiere Artiodactyla, Proboscidea |
+| 2. | Klassische Schweinepest | Schweine, Nabelschweine Suidae, Tayassuidae |
+| 3. | Afrikanische Schweinepest | Schweine Suidae |
+| 4. | Hochpathogene Aviäre Influenza (Geflügelpest) | Vögel, Säugetiere Aves, Mammalia |
+| 5. | Afrikanische Pferdepest | Equiden Equidae |
+| 6. | Infektion mit Brucella abortus, B. melitensis, B. suis | Rinder, Schafe, Ziegen, Schweine Bison ssp., Bos ssp., Bubalus ssp., Ovis ssp., Capra ssp., Suidae |
+| 7. | Infektion mit dem Mycobacterium-tuberculosis-Komplex (M. bovis, M. caprae, M. tuberculosis) | Rinder Bison ssp., Bos ssp., Bubalus ssp. |
+| 8. | Infektion mit dem Tollwut-Virus (RABV) | Säugetiere Mammalia |
+| 9. | Infektiöse Bovine Rhinotracheitis/Infektiöse Pustulöse Vulvovaginitis | Rinder Bison ssp., Bos ssp., Bubalus ssp. |
+| 10. | Bovine Virus Diarrhoe | Rinder Bison ssp., Bos ssp., Bubalus ssp. |
+| 11. | Enzootische Leukose der Rinder | Rinder Bison ssp., Bos ssp., Bubalus ssp. |
+| 12. | Infektion mit dem Virus der Aujeszkyschen Krankheit | Schweine Suidae |
+| 13. | Milzbrand | Unpaarhufer, Paarhufer, Rüsseltiere Perissodactyla, Artiodactyla, Proboscidea |
+| 14. | Ebola-Virus-Infektion | Menschenaffen, Schweine Nichtmenschliche Primaten, Suidae |
+| 15. | Infektion mit dem Rinderpest-Virus | Paarhufer Artiodactyla |
+| 16. | Infektion mit dem Rifttal-Fieber-Virus | Unpaarhufer, Gabelhornträger, Hornträger, Kamele, Hirsche, Giraffenartige, Flusspferde, Moschustiere, Rüsseltiere Perissodactyla, Antilocapridae, Bovidae, Camelidae, Cervidae, Giraffidae, Hippopotamidae, Moschidae, Proboscidea |
+| 17. | Infektion mit dem Virus der Pest der kleinen Wiederkäuer | Schafe, Ziegen, Kamele, Hirsche Ovisssp., Capra ssp., Camelidae, Cervidae |
+| Nach Artikel 11 der Verordnung (EG) Nr. 999/2001 in der Fassung vom 19. Februar 2025 |  |  |
+| 18. | Transmissible spongiforme Enzephalopathie | Alle Tierarten |
+| Nicht nach EU-Recht gelistete Seuchen |  |  |
+| 19. | Mpox | Säugetiere Mammalia |
+| Abschnitt 2 |  |  |
+| Nach Artikel 5 Absatz 1 der Verordnung (EU) 2016/429 in der Fassung vom 25. Juli 2018 gelistete Seuchen |  |  |
+| 1. | Infektion mit dem Virus der Epizootischen Hämorrhagie | Gabelhornträger, Hornträger, Kamele, Hirsche, Giraffenartige, Moschustiere, Hirschferkel Antilocapridae, Bovidae, Camelidae, Cervidae, Giraffidae, Moschidae, Tragulidae |
+| 2. | Infektion mit dem Virus der Blauzungenkrankheit (Serotypen 1-24) | Gabelhornträger, Hornträger, Kamele, Hirsche, Giraffenartige, Moschustiere, Hirschferkel Antilocapridae, Bovidae, Camelidae, Cervidae, Giraffidae, Moschidae, Tragulidae |
+| 3. | Surra (Trypanosoma evansi) | Equiden, Paarhufer Equidae, Artiodactyla |
+| 4. | Japanische Enzephalitis | Equiden, Vögel, Schweine Equidae, Aves, Suidae |
+| 5. | West-Nil-Fieber | Equiden, Vögel Equidae, Aves |
+| 6. | Infektion mit dem Virus der Lumpy-skin-Krankheit | Rinder, Schafe, Ziegen Bison ssp., Bos ssp., Bubalus ssp., Ovis ssp., Capra ssp. |
+| 7. | Infektion mit Mycoplasma mycoides subsp.mycoides SC (Lungenseuche der Rinder) | Rinder, Kaffernbüffel (Afrikanischer Büffel) Bison ssp., Bos ssp., Bubalus ssp., Syncerus caffer |
+| 8. | Bovine Genitale Campylobakteriose | Rinder Bison ssp., Bos ssp., Bubalus ssp. |
+| 9. | Trichomonadose | Rinder Bison ssp., Bos ssp., Bubalus ssp. |
+| 10. | Pockenseuche der Schafe und Ziegen | Gabelhornträger, Hornträger, Kamele, Hirsche, Giraffenartige, Moschustiere, Hirschferkel Antilocapridae, Bovidae, Camelidae, Cervidae, Giraffidae, Moschidae, Tragulidae |
+| 11. | Infektion mit Mycoplasma capricolum subsp. capripneumoniae (Lungenseuche der Ziegen) | Schafe, Ziegen, Gazellen Ovis ssp., Capra ssp., Gazella ssp. |
+| 12. | Infektion mit Burkholderia mallei (Rotz) | Equiden, Ziegen, Kamele Equidae, Capra ssp., Camelidae |
+| 13. | Ansteckende Blutarmut der Einhufer | Equiden Equidae |
+| 14. | Beschälseuche | Equiden Equidae |
+| 15. | Venezolanische Pferdeenzephalomyelitis | Equiden Equidae |
+| 16. | Östliche und Westliche Pferdeenzephalomyelitis | Equiden Equidae |
+| 17. | Infektion mit dem Virus der Newcastle-Krankheit | Vögel Aves |
+| 18. | Infektion mit den niedrigpathogenen Viren der Aviären Influenza | Vögel (gehaltene Tiere) Aves (gehaltene Tiere) |
+| 19. | Befall mit Aethina tumida (Kleiner Bienenbeutenkäfer) | Honigbienen, Hummeln Apis, Bombus ssp. |
+| 20. | Amerikanische Faulbrut | Honigbienen Apis |
+| 21. | Befall mit der Tropilaelaps ssp. | Honigbienen Apis |
+| Nicht nach EU-Recht gelistete Seuchen |  |  |
+| 22. | Infektion mit anderen Lyssaviren als dem Tollwut-Virus (EBLV etc.) | Säugetiere Mammalia |
+
 Teil 2 – Wassertiere
+
+| 1 | 2 | 3 |
+| --- | --- | --- |
+| Nr. | Seuchen | Arten und Artengruppen |
+| Nach Artikel 5 Absatz 1 der Verordnung (EU) 2016/429 in der Fassung vom 25. Juli 2018 gelistete Seuchen |  |  |
+| 1. | Epizootische Hämatopoetische Nekrose | Ameiurus melas, Bidyanus bidyanus, Esox lucius, Galaxias olidus, Gambusia affinis, Gambusia holbrooki, Macquaria australasica, Melanotaenia fluviatilis, Oncorhynchus mykiss, Perca fluviatilis, Sander lucioperca |
+| 2. | Virale Hämorrhagische Septikämie | Alosa immaculata, Ameiurus nebulosus, Ambloplites rupestris, Ammodytes hexapterus, Aplodinotus grunniens, Centrolabrus exoletus, Clupea harengus, Clupea pallasii pallasii, Coregonus artedii, Coregonus clupeaformis, Coregonus lavaretus, Ctenolabrus rupestris, Cyclopterus lumpus, Cymatogaster aggregata, Dorosoma cepedianum, Danio rerio, Engraulis encrasicolus, Esox lucius, Esox masquinongy, Fundulus heteroclitus, Gadus macrocephalus, Gadus morhua, Gaidropsarus vulgaris, Gasterosteus aculeatus, Labrus bergylta, Labrus mixtus, Lampetra fluviatilis, Lepomis gibbosus, Lepomis macrochirus, Limanda limanda, Merlangius merlangus, Micropterus dolomieu, Micropterus salmoides, Micromesistius poutassou, Morone americana, Morone chrysops, Morone saxatilis, Mullus barbatus, Neogobius melanostomus, Notropis atherinoides, Notropis hudsonius, Oncorhynchus kisutch, Oncorhynchus mykiss, Oncorhynchus mykiss x Oncorhynchus kisutch Hybriden, Oncorhynchus tshawytscha, Paralichthys olivaceus, Perca flavescens, Pimephales notatus, Pimephales promelas, Platichthys flesus, Pleuronectes platessa, Pomatoschistus minutus, Pomoxis nigromaculatus, Raja clavata, Salmo marmoratus, Salmo salar, Salmo trutta, Salvelinus namaycush, Sander vitreus, Sardina pilchardus, Sardinops sagax, Scomber japonicus, Scophthalmus maximus, Solea senegalensis, Sprattus sprattus, Symphodus melops, Thaleichthys pacificus, Trachurus mediterraneus, Trisopterus esmarkii, Thymallus thymallus, Uranoscopus scaber |
+| 3. | Infektiöse Hämatopoetische Nekrose | Esox lucius, Onchorynchus clarkii, Oncorhynchus keta, Oncorhynchus kisutch, Oncorhynchus masou, Oncorhynchus mykiss, Oncorhynchus nerka, Oncorhynchus tshawytscha, Salmo marmoratus, Salvelinus namaycush, Salmo salar, Salmo trutta, Salvelinus alpinus, Salvelinus fontinalis |
+| 4. | Infektion mit dem HPR-deletierten Virus der Ansteckenden Blutarmut der Lachse | Oncorynchus mykiss, Salmo salar, Salmo trutta |
+| 5. | Infektion mit Microcytos mackini | Crassostrea gigas, Crassostrea sikamea, Ostrea edulis |
+| 6. | Infektion mit Perkinsus marinus | Crassostrea gigas, Crassostrea virginica |
+| 7. | Infektion mit dem Taura-Syndrom-Virus | Metapenaeus ensis, Penaeus aztecus, Penaeus monodon, Penaeus setiferus, Penaeus stylirostris, Penaeus vannamei |
+| 8. | Infektion mit dem Virus der Gelbkopf-Krankheit | Metapenaeus affinis, Penaeus monodon, Palaemonetes pugio, Penaeus stylirostris, Penaeus vannamei |
+| 9. | Infektion mit dem Virus der Weißpünktchenkrankheit | Alle zehnfüßigen Krebstiere (Ordnung der Dekapoden) |
 
 Teil 3 – Sonstige Tiere
 
-### Anlage 2
+| 1 | 2 | 3 |
+| --- | --- | --- |
+| Nr. | Seuchen | Arten und Artengruppen |
+| Nach Artikel 5 Absatz 1 der Verordnung (EU) 2016/429 in der Fassung vom 25. Juli 2018 gelistete Seuchen |  |  |
+| 1. | Infektion mit Batrachochytrium salamandrivorans | Schwanzlurche Caudata |
+
+### Anlage 2 — Weitere Seuchen, die nach § 3 zu melden sind
+
+(Fundstelle: BGBl. 2026 I Nr. 61, S. 11 - 12)
 
 Teil 1 – Landtiere
 
+| 1 | 2 | 3 |
+| --- | --- | --- |
+| Nr. | Seuchen | Arten und Artengruppen |
+| Nach Artikel 5 Absatz 1 der Verordnung (EU) 2016/429 in der Fassung vom 25. Juli 2018 gelistete Seuchen |  |  |
+| 1. | Infektion mit Brucella abortus, B. melitensis, B. suis | Paarhufer (außer Rinder, Schafe, Ziegen, Schweine), Einhufer, Raubtiere, Hasenartige Artiodactyla (außer Bison ssp., Bos ssp., Bubalus ssp., Ovis ssp., Capra ssp., Suidae), Perissodactyla, Carnivora, Lagomorpha |
+| 2. | Infektion mit dem Mycobacterium-tuberculosis-Komplex (M. bovis, M. caprae, M. tuberculosis) | Säugetiere (außer Rinder) Mammalia (außer Bison ssp., Bos ssp., Bubalus ssp.) |
+| 3. | Befall mit Echinococcus multilocularis | Hundeartige Canidae |
+| 4. | Paratuberkulose | Rinder, Schafe, Ziegen, Kamele, Hirsche Bison ssp., Bos ssp., Bubalus ssp., Ovis ssp., Capra ssp., Camelidae, Cervidae |
+| 5. | Q-Fieber | Rinder, Schafe, Ziegen Bison ssp., Bos ssp., Bubalus ssp., Ovis ssp., Capra ssp. |
+| 6. | Infektiöse Bovine Rhinotracheitis/Infektiöse Pustulöse Vulvovaginitis | Kamele, Hirsche Camelidae, Cervidae |
+| 7. | Infektiöse Epididymitis (Brucella ovis) | Schafe, Ziegen Ovis ssp., Capra ssp. |
+| 8. | Infektion mit dem Virus der Equinen Viralen Arteritis | Equiden Equidae |
+| 9. | Ansteckende Pferdemetritis (CEM) | Equiden Equidae |
+| 10. | Infektion mit dem Virus des Seuchenhaften Spätaborts der Schweine | Schweine Suidae |
+| 11. | Mykoplasmose des Geflügels (Mycoplasma gallisepticum und M. meleagridis) | Huhn, Truthuhn Gallus gallus, Meleagris gallopavo |
+| 12. | Infektion mit Salmonella Pullorum, S. Gallinarum, S. arizonae (außer Salmonellen, für die eine Mitteilungspflicht nach § 4 der Geflügel-Salmonellen-Verordnung besteht) | Huhn, Truthuhn, Helmperlhuhn, Wachtel, Fasan, Rebhuhn, Enten Gallus gallus, Meleagris gallopavo, Numida meleagris, Coturnix coturnix, Phasianus colchicus, Perdix perdix, Anas ssp. |
+| 13. | Infektion mit den niedrigpathogenen Viren der aviären Influenza | Vögel (wild lebende Tiere) Aves (wild lebende Tiere) |
+| 14. | Chlamydiose der Vögel | Papageienartige Psittaciformes |
+| 15. | Befall mit Varroa spp. (Varroose) | Honigbienen Apis |
+
 Teil 2 – Wassertiere
 
-### Anlage 3
+| 1 | 2 | 3 |
+| --- | --- | --- |
+| Nr. | Seuchen | Arten und Artengruppen |
+| Nach Artikel 5 Absatz 1 der Verordnung (EU) 2016/429 in der Fassung vom 25. Juli 2018 gelistete Seuchen |  |  |
+| 1. | Koi-Herpesvirus-Infektion | Alle Varianten und Unterarten von Cyprinus carpio und Cyprinus-carpio-Hybriden, z. B. Cyprinus carpio × Carassius auratus, Cyprinus carpio × Carassius carassius |
+| 2. | Infektion mit Bonamia exitiosa | Crassostrea ariakensis, Crassostrea virginica, Ostrea puelchana, Ostrea angasi, Ostrea chilensis, Ostrea equestris, Ostrea edulis, Ostrea lurida |
+| 3. | Infektion mit Bonamia ostreae | Crassostrea ariakensis, Ostrea chilensis, Ostrea edulis |
+| 4. | Infektion mit Marteilia refringens | Chamelea gallina, Ostrea edulis, Ostrea stentina, Solen marginatus, Xenostrobus securis |
+
+### Anlage 3 — Seuchen, die nach § 4 zu melden sind
+
+(Fundstelle: BGBl. 2026 I Nr. 61, S. 13 - 14)
 
 Landtiere
 
-### Anlage 4
+| 1 | 2 | 3 |
+| --- | --- | --- |
+| Nr. | Seuchen | Arten und Artengruppen |
+| Zoonosen in Übereinstimmung mit Richtlinie 2003/99/EG |  |  |
+| 1. | Infektion mit SARS-CoV-2 | Alle Tierarten |
+| 2. | Tuberkulose (Infektion mit M. microti, M. africanum, M. pinnipedii, M. orygis, M. mungi, M. suricattae) | Säugetiere, Vögel Mammalia, Aves |
+| 3. | Salmonellose/Salmonella ssp. (außer Salmonellen, für die eine Mitteilungspflicht nach § 4 der Geflügel-Salmonellen-Verordnung oder Anlage 2 Nr. 12 besteht) | Säugetiere, Vögel Mammalia, Aves |
+| 4. | Campylobacteriose (thermophile Campylobacter) | Säugetiere, Vögel Mammalia, Aves |
+| 5. | Leptospirose | Säugetiere Mammalia |
+| 6. | Befall mit Echinococcus multilocularis | Säugetiere außer Hundeartige Mammalia außer Canidae |
+| 7. | Echinokokkose (außer Befall mit E. multilocularis) | Säugetiere Mammalia |
+| 8. | Bornavirus-Infektionen der Säugetiere | Säugetiere Mammalia |
+| 9. | Säugerpocken (Orthopoxinfektion) | Säugetiere Mammalia |
+| 10. | Listeriose (Listeria monocytogenes) | Huftiere Ungulata |
+| 11. | Infektion mit Verotoxin bildenden Escherichia coli | Paarhufer Artiodactyla |
+| 12. | Toxoplasmose | Rinder, Schafe, Ziegen, Kamele, Hirsche, Schweine, Katzen, Hasenartige, Huhn, Truthuhn, Enten, Gänse Bison ssp., Bos ssp., Bubalus ssp., Ovis ssp., Capra ssp., Camelidae, Cervidae, Suidae, Felidae, Leporidae, Gallus gallus, Meleagris gallopavo, Anas ssp., Anser ssp. |
+| 13. | Infektion mit CCHFV (Krim-Kongo Hämorrhagisches Fieber) | Rind, Schaf, Ziege Bison ssp., Bos ssp., Bubalus ssp., Ovis ssp., Capra ssp. |
+| 14. | Q-Fieber | Hirsche (gehaltene Tiere), Kamele (gehaltene Tiere) Cervidae (gehaltene Tiere), Camelidae (gehaltene Tiere) |
+| 15. | Infektion mit MERS-CoV (Middle East respiratory syndrome coronavirus) | Kamele Camelidae |
+| 16. | Leishmaniose | Hunde Canidae |
+| 17. | Tularämie | Hasenartige und andere Tierarten Lagomorpha und andere Tierarten |
+| 18. | Infektion mit dem Mycobacterium-tuberculosis-Komplex (M. bovis, M. caprae, M. tuberculosis) | Vögel Aves |
+| 19. | Tuberkulose des Geflügels (M. avium subsp.avium, M. avium subsp.hominissuis, M. genavense) | Vögel Aves |
+| 20. | Chlamydiose der Vögel | Vögel außer Papageienartige Aves außer Psittaciformes |
+| Nicht nach EU-Recht gelistete Seuchen |  |  |
+| 21. | Hämorrhagische Septikämie (Pasteurella multocida Serotypen 6:b und 6:e) | Rinder, Schafe, Ziegen, Schweine, Equiden, Kamele, Hirsche Bison ssp., Bos ssp., Bubalus ssp., Ovis ssp., Capra ssp., Suidae, Equidae, Camelidae, Cervidae |
+| 22. | Infektion mit dem Virus der Aujeszkyschen Krankheit | Rinder, Schafe, Ziegen, Hirsche, Raubtiere Bison ssp., Bos ssp., Bubalus ssp., Ovis ssp., Capra ssp., Cervidae, Carnivora |
+| 23. | Rauschbrand | Rinder, Schafe, Ziegen Bison ssp., Bos ssp., Bubalus ssp., Ovis spp., Capra ssp. |
+| 24. | Infektion mit dem Schmallenberg-Virus | Rinder, Schafe, Ziegen Bison ssp., Bos ssp., Bubalus ssp., Ovis ssp., Capra ssp. |
+| 25. | Anaplasmose der Rinder | Rinder Bison ssp., Bos ssp., Bubalus ssp. |
+| 26. | Babesiose der Rinder | Rinder Bison ssp., Bos ssp., Bubalus ssp. |
+| 27. | Infektion mit Theileria annulata, Theileria orientalis und Theileria parva | Rinder Bison ssp., Bos ssp., Bubalus ssp. |
+| 28. | Chlamydiose der Schafe und Ziegen (Chlamydia abortus) | Schafe, Ziegen Ovis ssp., Capra ssp. |
+| 29. | Caprine arthritis/encephalitis (CAE) | Schafe, Ziegen Ovis ssp., Capra ssp. |
+| 30. | Maedi-Visna | Schafe, Ziegen Ovis ssp., Capra ssp. |
+| 31. | Infektion mit dem Equinen Herpesvirus-1 (Equine Rhinopneumonitis) | Equiden Equidae |
+| 32. | Infektion mit dem Virus der Equinen Influenza | Equiden Equidae |
+| 33. | Stomatitis vesicularis | Schweine, Equiden, Rinder Suidae, Equidae, Bison ssp., Bos ssp., Bubalus ssp. |
+| 34. | Vesikuläre Schweinekrankheit | Schweine Suidae |
+| 35. | Transmissible virale Gastroenteritis des Schweines (TGE) | Schweine Suidae |
+| 36. | Hämorrhagische Kaninchenkrankheit (Rabbit Haemorrhagic Disease (RHD)) | Hasenartige Lagomorpha |
+| 37. | Gumboro-Krankheit | Huhn, Truthuhn Gallus gallus, Meleagris gallopavo |
+| 38. | Infektiöse Laryngotracheitis des Geflügels (ILT) | Huhn Gallus gallus |
+
+### Anlage 4 — Weitere Seuchen, die nach § 4 zu melden sind
+
+(Fundstelle: BGBl. 2026 I Nr. 61, S. 15)
 
 Teil 1 – Landtiere
 
+| 1 | 2 | 3 |
+| --- | --- | --- |
+| Nr. | Seuchen | Arten und Artengruppen |
+| Zoonosen in Übereinstimmung mit Richtlinie 2003/99/EG |  |  |
+| 1. | Infektion mit dem Tick-borne encephalitis virus (TBEV) (auch Frühsommer-Meningoenzephalitis (FSME)) | Equiden, Hunde, Schafe, Ziegen Equidae, Canidae, Ovis ssp., Capra ssp. |
+| 2. | Infektion mit Brucella canis | Hunde Canidae |
+| Nicht nach EU-Recht gelistete Seuchen |  |  |
+| 3. | Besnoitiose | Rinder Bison ssp., Bos ssp., Bubalus ssp. |
+
 Teil 2 – Wassertiere
 
+| 1 | 2 | 3 |
+| --- | --- | --- |
+| Nr. | Seuchen | Arten und Artengruppen |
+| Nicht nach EU-Recht gelistete Seuchen |  |  |
+| 1. | Infektiöse Pankreasnekrose (IPN) | Anarhichas minor, Anguilla Anguilla, Anguilla japonica, Brevoortia tyrannus, Channa striata, Coregonus lavaretus, Ctenolabrus rupestris, Danio rerio, Dicentrarchus labrax, Esox lucius, Gadus morhua, Hippoglossus hippoglossus, Limanda limanda, Merluccius merluccius, Microstomus kitt, Morone saxatilis, Oncorhynchus spp., Pleuronectes platessa, Salmo salar, Salmo trutta, Salvelinus alpinus, Salvelinus fontinalis, Salvelinus namaycush, Scophthalmus maximus |
+
 Teil 3 – Sonstige Tiere
+
+| 1 | 2 | 3 |
+| --- | --- | --- |
+| Nr. | Seuchen | Arten und Artengruppen |
+| Zoonosen in Übereinstimmung mit Richtlinie 2003/99/EG |  |  |
+| 1. | Salmonellose/Salmonella ssp. | Reptilien Reptilia |

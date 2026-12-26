@@ -1,5 +1,4 @@
-# Gesetz zur Änderung und Ergänzung des
-Anspruchs- und Anwartschaftsüberführungsgesetzes
+# Gesetz zur Änderung und Ergänzung des Anspruchs- und Anwartschaftsüberführungsgesetzes
 
 **Abkürzung:** AAÜGÄndG
 **Ausfertigungsdatum:** 1996-11-11
@@ -12,8 +11,7 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 ### (XXXX) Art 1 u. 2
 
-### Art 3 — Gesetz über einen Ausgleich für Dienstbeschädigungen
-im Beitrittsgebiet
+### Art 3 — Gesetz über einen Ausgleich für Dienstbeschädigungen im Beitrittsgebiet
 
 -
 

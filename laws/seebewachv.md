@@ -31,6 +31,8 @@ Das Bundesamt für Wirtschaft und Ausfuhrkontrolle erteilt im Benehmen mit der n
 
 6. der Nachweis einer Haftpflichtversicherung nach § 12.
 
+Dem Antrag ist ferner ein Unternehmensprofil beizufügen, das eine Beschreibung der Marktposition des Bewachungsunternehmens im Bereich der maritimen Sicherheit enthält.
+
 (3) Der Antrag ist über ein elektronisches Portal des Bundesamtes für Wirtschaft und Ausfuhrkontrolle zu stellen. Zulassungen werden elektronisch erteilt.
 
 ### § 3 — Dauer der Zulassung
@@ -41,7 +43,17 @@ Die Zulassung wird für die Dauer von zwei Jahren erteilt.
 
 (1) Das Bewachungsunternehmen muss eine ordnungsgemäße betriebliche Organisation einrichten und dokumentieren, die die Einhaltung der gesetzlichen Bestimmungen, insbesondere der Anforderungen dieser Verordnung gewährleistet; diese muss während der Dauer der Zulassung aufrechterhalten werden. Die ordnungsgemäße betriebliche Organisation muss umfassen
 
-1. die Ernennung eines leitenden Angestellten zum Verantwortlichen mit folgenden Aufgaben: a)die Sicherstellung der Führung des Prozesshandbuchs durch das Bewachungsunternehmen gemäß Nummer 2,b)die Überwachung des Personalauswahl-, Personalüberprüfungs- und Personalweiterbildungsprozesses für die eingesetzten Wachpersonen gemäß Nummer 3,c)die Einleitung von Maßnahmen zur Beseitigung von festgestellten Mängeln der Kontroll- und Prüfprozesse gemäß Nummer 5,d)die interne Kommunikation gemäß Nummer 7 sowie die Kommunikation mit dem Bundesamt für Wirtschaft und Ausfuhrkontrolle unde)die Durchführung und Überwachung der Verfahrensabläufe und Dienstanweisungen gemäß § 5 Absatz 1 und 2, die Sicherstellung der Führung des Prozesshandbuchs durch das Bewachungsunternehmen gemäß Nummer 2, die Überwachung des Personalauswahl-, Personalüberprüfungs- und Personalweiterbildungsprozesses für die eingesetzten Wachpersonen gemäß Nummer 3, die Einleitung von Maßnahmen zur Beseitigung von festgestellten Mängeln der Kontroll- und Prüfprozesse gemäß Nummer 5, die interne Kommunikation gemäß Nummer 7 sowie die Kommunikation mit dem Bundesamt für Wirtschaft und Ausfuhrkontrolle und die Durchführung und Überwachung der Verfahrensabläufe und Dienstanweisungen gemäß § 5 Absatz 1 und 2,
+1. die Ernennung eines leitenden Angestellten zum Verantwortlichen mit folgenden Aufgaben:
+
+a) die Sicherstellung der Führung des Prozesshandbuchs durch das Bewachungsunternehmen gemäß Nummer 2,
+
+b) die Überwachung des Personalauswahl-, Personalüberprüfungs- und Personalweiterbildungsprozesses für die eingesetzten Wachpersonen gemäß Nummer 3,
+
+c) die Einleitung von Maßnahmen zur Beseitigung von festgestellten Mängeln der Kontroll- und Prüfprozesse gemäß Nummer 5,
+
+d) die interne Kommunikation gemäß Nummer 7 sowie die Kommunikation mit dem Bundesamt für Wirtschaft und Ausfuhrkontrolle und
+
+e) die Durchführung und Überwachung der Verfahrensabläufe und Dienstanweisungen gemäß § 5 Absatz 1 und 2,
 
 2. eine Aufbau- und Ablauforganisation einschließlich einem Prozesshandbuch zu den Verfahrensabläufen nach § 5 Absatz 1,
 
@@ -87,7 +99,17 @@ Die Zulassung wird für die Dauer von zwei Jahren erteilt.
 
 3. Reisedokumente und Visa, sofern Visa vom jeweiligen Staat vor der Einreise erteilt werden,
 
-4. Ausweise mit folgenden Angaben: a)Namen und Vornamen der Wachpersonen,b)Name und Anschrift des Bewachungsunternehmens,c)Lichtbilder der Wachpersonen undd)Unterschriften der Wachpersonen sowie einer Person nach § 11 Absatz 1 oder Absatz 2. Namen und Vornamen der Wachpersonen, Name und Anschrift des Bewachungsunternehmens, Lichtbilder der Wachpersonen und Unterschriften der Wachpersonen sowie einer Person nach § 11 Absatz 1 oder Absatz 2.
+4. Ausweise mit folgenden Angaben:
+
+a) Namen und Vornamen der Wachpersonen,
+
+b) Name und Anschrift des Bewachungsunternehmens,
+
+c) Lichtbilder der Wachpersonen und
+
+d) Unterschriften der Wachpersonen sowie einer Person nach § 11 Absatz 1 oder Absatz 2.
+
+Der Ausweis nach Satz 1 Nummer 4 muss sich von amtlichen Ausweisen deutlich unterscheiden. Das Bewachungsunternehmen hat die Ausweise fortlaufend zu nummerieren und in ein Verzeichnis einzutragen.
 
 ### § 6 — Ausrüstung; Übertragung der Verordnungsermächtigung
 
@@ -111,21 +133,53 @@ Das Bewachungsunternehmen darf für Bewachungsaufgaben nur Personen einsetzen, d
 
 (1) Personen sind nicht zuverlässig, wenn
 
-1. sie rechtskräftig verurteilt wurden a)wegen einer rechtswidrigen Tat, die im Mindestmaß mit Freiheitsstrafe von einem Jahr oder darüber bedroht ist oderb)wegen sonstiger vorsätzlicher Straftaten zu einer Freiheitsstrafe von mindestens einem Jahr,es sei denn, seit dem Eintritt der Rechtskraft der letzten Verurteilung sind zehn Jahre verstrichen, wegen einer rechtswidrigen Tat, die im Mindestmaß mit Freiheitsstrafe von einem Jahr oder darüber bedroht ist oder wegen sonstiger vorsätzlicher Straftaten zu einer Freiheitsstrafe von mindestens einem Jahr,
+1. sie rechtskräftig verurteilt wurden
 
-2. Tatsachen die Annahme rechtfertigen, dass sie Waffen oder Munition a)missbräuchlich oder leichtfertig verwenden,b)nicht vorsichtig oder nicht sachgemäß gebrauchen oder nicht sorgfältig verwahren, oderc)Personen überlassen, die zur Ausübung der tatsächlichen Gewalt über diese Gegenstände nicht berechtigt sind, oder missbräuchlich oder leichtfertig verwenden, nicht vorsichtig oder nicht sachgemäß gebrauchen oder nicht sorgfältig verwahren, oder Personen überlassen, die zur Ausübung der tatsächlichen Gewalt über diese Gegenstände nicht berechtigt sind, oder
+a) wegen einer rechtswidrigen Tat, die im Mindestmaß mit Freiheitsstrafe von einem Jahr oder darüber bedroht ist oder
+
+b) wegen sonstiger vorsätzlicher Straftaten zu einer Freiheitsstrafe von mindestens einem Jahr,
+
+es sei denn, seit dem Eintritt der Rechtskraft der letzten Verurteilung sind zehn Jahre verstrichen,
+
+2. Tatsachen die Annahme rechtfertigen, dass sie Waffen oder Munition
+
+a) missbräuchlich oder leichtfertig verwenden,
+
+b) nicht vorsichtig oder nicht sachgemäß gebrauchen oder nicht sorgfältig verwahren, oder
+
+c) Personen überlassen, die zur Ausübung der tatsächlichen Gewalt über diese Gegenstände nicht berechtigt sind, oder
 
 3. gegen diese Personen in einem im Amtsblatt der Europäischen Gemeinschaften oder der Europäischen Union veröffentlichten unmittelbar geltenden Rechtsakt der Europäischen Gemeinschaften oder der Europäischen Union Bereitstellungsverbote angeordnet oder deren Gelder und wirtschaftliche Ressourcen eingefroren wurden und dieser Rechtsakt der Durchführung einer vom Rat der Europäischen Union im Bereich der Gemeinsamen Außen- und Sicherheitspolitik beschlossenen wirtschaftlichen Sanktionsmaßnahme dient.
 
 (2) Personen sind in der Regel nicht zuverlässig, wenn sie
 
-1. zu einer Freiheitsstrafe, Jugendstrafe, Geldstrafe von mindestens 60 Tagessätzen oder mindestens zweimal zu einer geringeren Geldstrafe verurteilt worden sind, es sei denn, seit dem Eintritt der Rechtskraft der letzten Verurteilung sind fünf Jahre verstrichen,a)wegen einer vorsätzlichen rechtswidrigen Tat oderb)wegen einer fahrlässigen rechtswidrigen Tat im Zusammenhang mit dem Umgang mit Waffen, Munition oder explosionsgefährlichen Stoffen oderc)wegen einer fahrlässigen gemeingefährlichen Straftat, wegen einer vorsätzlichen rechtswidrigen Tat oder wegen einer fahrlässigen rechtswidrigen Tat im Zusammenhang mit dem Umgang mit Waffen, Munition oder explosionsgefährlichen Stoffen oder wegen einer fahrlässigen gemeingefährlichen Straftat,
+1. zu einer Freiheitsstrafe, Jugendstrafe, Geldstrafe von mindestens 60 Tagessätzen oder mindestens zweimal zu einer geringeren Geldstrafe verurteilt worden sind, es sei denn, seit dem Eintritt der Rechtskraft der letzten Verurteilung sind fünf Jahre verstrichen,
 
-2. einzeln oder als Mitglied einer Vereinigung Bestrebungen haben oder unterstützen oder in den letzten fünf Jahren gehabt oder unterstützt haben, die a)gegen die verfassungsmäßige Ordnung der Bundesrepublik Deutschland gerichtet sind,b)gegen den Gedanken der Völkerverständigung, insbesondere gegen das friedliche Zusammenleben der Völker, gerichtet sind, oderc)durch Anwendung von Gewalt oder darauf gerichtete Vorbereitungshandlungen auswärtige Belange der Bundesrepublik Deutschland gefährden, gegen die verfassungsmäßige Ordnung der Bundesrepublik Deutschland gerichtet sind, gegen den Gedanken der Völkerverständigung, insbesondere gegen das friedliche Zusammenleben der Völker, gerichtet sind, oder durch Anwendung von Gewalt oder darauf gerichtete Vorbereitungshandlungen auswärtige Belange der Bundesrepublik Deutschland gefährden,
+a) wegen einer vorsätzlichen rechtswidrigen Tat oder
+
+b) wegen einer fahrlässigen rechtswidrigen Tat im Zusammenhang mit dem Umgang mit Waffen, Munition oder explosionsgefährlichen Stoffen oder
+
+c) wegen einer fahrlässigen gemeingefährlichen Straftat,
+
+2. einzeln oder als Mitglied einer Vereinigung Bestrebungen haben oder unterstützen oder in den letzten fünf Jahren gehabt oder unterstützt haben, die
+
+a) gegen die verfassungsmäßige Ordnung der Bundesrepublik Deutschland gerichtet sind,
+
+b) gegen den Gedanken der Völkerverständigung, insbesondere gegen das friedliche Zusammenleben der Völker, gerichtet sind, oder
+
+c) durch Anwendung von Gewalt oder darauf gerichtete Vorbereitungshandlungen auswärtige Belange der Bundesrepublik Deutschland gefährden,
 
 3. innerhalb der letzten fünf Jahre mehr als einmal wegen Gewalttätigkeit mit richterlicher Genehmigung in polizeilichem Präventivgewahrsam waren oder
 
-4. wiederholt oder gröblich gegen die Vorschriften folgender Gesetze verstoßen haben: a)das Waffengesetz,b)das Gesetz über die Kontrolle von Kriegswaffen in der Fassung der Bekanntmachung vom 22. November 1990 (BGBl. I S. 2506), das zuletzt durch Artikel 4 des Gesetzes vom 27. Juli 2011 (BGBl. I S. 1595) geändert worden ist,c)das Sprengstoffgesetz in der Fassung der Bekanntmachung vom 10. September 2002 (BGBl. I S. 3518), das zuletzt durch Artikel 2 Absatz 64 des Gesetzes vom 22. Dezember 2011 (BGBl. I S. 3044) geändert worden ist, oderd)das Bundesjagdgesetz in der Fassung der Bekanntmachung vom 29. September 1976 (BGBl. I S. 2849), das zuletzt durch Artikel 3 des Gesetzes vom 6. Dezember 2011 (BGBl. I S. 2557) geändert worden ist. das Waffengesetz, das Gesetz über die Kontrolle von Kriegswaffen in der Fassung der Bekanntmachung vom 22. November 1990 (BGBl. I S. 2506), das zuletzt durch Artikel 4 des Gesetzes vom 27. Juli 2011 (BGBl. I S. 1595) geändert worden ist, das Sprengstoffgesetz in der Fassung der Bekanntmachung vom 10. September 2002 (BGBl. I S. 3518), das zuletzt durch Artikel 2 Absatz 64 des Gesetzes vom 22. Dezember 2011 (BGBl. I S. 3044) geändert worden ist, oder das Bundesjagdgesetz in der Fassung der Bekanntmachung vom 29. September 1976 (BGBl. I S. 2849), das zuletzt durch Artikel 3 des Gesetzes vom 6. Dezember 2011 (BGBl. I S. 2557) geändert worden ist.
+4. wiederholt oder gröblich gegen die Vorschriften folgender Gesetze verstoßen haben:
+
+a) das Waffengesetz,
+
+b) das Gesetz über die Kontrolle von Kriegswaffen in der Fassung der Bekanntmachung vom 22. November 1990 (BGBl. I S. 2506), das zuletzt durch Artikel 4 des Gesetzes vom 27. Juli 2011 (BGBl. I S. 1595) geändert worden ist,
+
+c) das Sprengstoffgesetz in der Fassung der Bekanntmachung vom 10. September 2002 (BGBl. I S. 3518), das zuletzt durch Artikel 2 Absatz 64 des Gesetzes vom 22. Dezember 2011 (BGBl. I S. 3044) geändert worden ist, oder
+
+d) das Bundesjagdgesetz in der Fassung der Bekanntmachung vom 29. September 1976 (BGBl. I S. 2849), das zuletzt durch Artikel 3 des Gesetzes vom 6. Dezember 2011 (BGBl. I S. 2557) geändert worden ist.
 
 (3) In die Frist nach Absatz 1 Nummer 1 oder Absatz 2 Nummer 1 wird die Zeit nicht eingerechnet, in welcher der Betroffene auf behördliche oder richterliche Anordnung in einer Anstalt verwahrt worden ist. Ist ein Verfahren wegen Straftaten im Sinne des Absatzes 1 Nummer 1 oder des Absatzes 2 Nummer 1 noch nicht abgeschlossen, kann das Bundesamt für Wirtschaft und Ausfuhrkontrolle die Entscheidung über die Zulassung des Bewachungsunternehmens bis zum Abschluss des Strafverfahrens aussetzen.
 
@@ -217,7 +271,15 @@ Das Bewachungsunternehmen darf für Bewachungsaufgaben nur Personen einsetzen, d
 
 1. Bewachungsvertrag mit Namen und Anschrift des Auftraggebers, Inhalt und Art des Auftrages sowie Tag des Vertragsabschlusses,
 
-2. Dokumentation jedes Einsatzes nach Beendigung des Einsatzes mit den folgenden Angaben: a)Name und IMO-Schiffsidentifikationsnummer des Seeschiffes,b)Reiseverlauf und Reisezeitraum durch das gefährdete Gebiet,c)Namen der eingesetzten Wachpersonen und die nach § 5 Absatz 4 erforderlichen Unterlagen,d)Liste der mitgeführten Waffen, Munition und sonstiger Ausrüstung nach § 6 Absatz 1 Satz 1 einschließlich etwaiger Ausfuhr-, Durchfuhr- oder Handelsgenehmigungen sowie einer Dokumentation über Verluste, Ersatz oder Verbrauch, Name und IMO-Schiffsidentifikationsnummer des Seeschiffes, Reiseverlauf und Reisezeitraum durch das gefährdete Gebiet, Namen der eingesetzten Wachpersonen und die nach § 5 Absatz 4 erforderlichen Unterlagen, Liste der mitgeführten Waffen, Munition und sonstiger Ausrüstung nach § 6 Absatz 1 Satz 1 einschließlich etwaiger Ausfuhr-, Durchfuhr- oder Handelsgenehmigungen sowie einer Dokumentation über Verluste, Ersatz oder Verbrauch,
+2. Dokumentation jedes Einsatzes nach Beendigung des Einsatzes mit den folgenden Angaben:
+
+a) Name und IMO-Schiffsidentifikationsnummer des Seeschiffes,
+
+b) Reiseverlauf und Reisezeitraum durch das gefährdete Gebiet,
+
+c) Namen der eingesetzten Wachpersonen und die nach § 5 Absatz 4 erforderlichen Unterlagen,
+
+d) Liste der mitgeführten Waffen, Munition und sonstiger Ausrüstung nach § 6 Absatz 1 Satz 1 einschließlich etwaiger Ausfuhr-, Durchfuhr- oder Handelsgenehmigungen sowie einer Dokumentation über Verluste, Ersatz oder Verbrauch,
 
 3. Name, Anschrift und Geburtsdatum der Wachpersonen unter Angabe des Tages des Vertragsschlusses,
 
@@ -325,94 +387,356 @@ Ordnungswidrig im Sinne des § 144 Absatz 2 Nummer 1 der Gewerbeordnung handelt,
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
-### Anlage — (zu § 10 Absatz 1)
+### Anlage — (zu § 10 Absatz 1) Sachkunde
 
-1. Grundzüge des Rechts der öffentlichen Sicherheit und Ordnung sowie der relevanten Vorschriften des Gewerberechts, des Bürgerlichen Gesetzbuchs, des Straf- und Verfahrensrechts, der Unfallverhütung und der maritimen Gesetze Die Unterrichtung soll 24 Zeitstunden nicht unterschreiten. Dieser Qualifikationsteil umfasst die folgenden Schwerpunkte:
+(Fundstelle: BGBl. I 2013, 1569 - 1573)
 
-1.1 Recht der öffentlichen Sicherheit und Ordnung a)Aufgaben und Befugnisse von Bewachungsunternehmen,b)Abgrenzung zu Aufgaben von Polizei und Ordnungsbehörden sowiec)wesentliche Polizei- und sonstige Gesetze, Grundrechte; Aufgaben und Befugnisse von Bewachungsunternehmen, Abgrenzung zu Aufgaben von Polizei und Ordnungsbehörden sowie wesentliche Polizei- und sonstige Gesetze, Grundrechte;
+1. Grundzüge des Rechts der öffentlichen Sicherheit und Ordnung sowie der relevanten Vorschriften des Gewerberechts, des Bürgerlichen Gesetzbuchs, des Straf- und Verfahrensrechts, der Unfallverhütung und der maritimen Gesetze
 
-1.2 Gewerberecht a)§§ 14 und 31 der Gewerbeordnung – Rechte und Pflichten des Bewachungsunternehmens sowieb)diese Rechtsverordnung – Anforderungen an Unternehmer und Beschäftigte, Haftpflichtversicherung; §§ 14 und 31 der Gewerbeordnung – Rechte und Pflichten des Bewachungsunternehmens sowie diese Rechtsverordnung – Anforderungen an Unternehmer und Beschäftigte, Haftpflichtversicherung;
+Die Unterrichtung soll 24 Zeitstunden nicht unterschreiten.
 
-1.3 Bürgerliches Gesetzbuch (BGB) a)§ 226 – Schikaneverbot – Voraussetzungen und Rechtsfolgen,b)§ 227 – Notwehr – Voraussetzungen und Grenzen,c)§§ 228 und 904 – Notstand – Unterscheidung von defensivem und aggressivem Notstand,d)§§ 229 bis 231 und 859 – Selbsthilfe,e)§§ 903 und 854 – Eigentum, Besitz – Unterscheidung beider Rechtsbegriffe,f)§ 855 – Besitzdiener – Status Besitzdiener,g)§ 859 – Verbotene Eigenmacht sowieh)§§ 823 bis 853 – Unerlaubte Handlungen; § 226 – Schikaneverbot – Voraussetzungen und Rechtsfolgen, § 227 – Notwehr – Voraussetzungen und Grenzen, §§ 228 und 904 – Notstand – Unterscheidung von defensivem und aggressivem Notstand, §§ 229 bis 231 und 859 – Selbsthilfe, §§ 903 und 854 – Eigentum, Besitz – Unterscheidung beider Rechtsbegriffe, § 855 – Besitzdiener – Status Besitzdiener, § 859 – Verbotene Eigenmacht sowie §§ 823 bis 853 – Unerlaubte Handlungen;
+Dieser Qualifikationsteil umfasst die folgenden Schwerpunkte:
+
+1.1 Recht der öffentlichen Sicherheit und Ordnung
+
+a) Aufgaben und Befugnisse von Bewachungsunternehmen,
+
+b) Abgrenzung zu Aufgaben von Polizei und Ordnungsbehörden sowie
+
+c) wesentliche Polizei- und sonstige Gesetze, Grundrechte;
+
+1.2 Gewerberecht
+
+a) §§ 14 und 31 der Gewerbeordnung – Rechte und Pflichten des Bewachungsunternehmens sowie
+
+b) diese Rechtsverordnung – Anforderungen an Unternehmer und Beschäftigte, Haftpflichtversicherung;
+
+1.3 Bürgerliches Gesetzbuch (BGB)
+
+a) § 226 – Schikaneverbot – Voraussetzungen und Rechtsfolgen,
+
+b) § 227 – Notwehr – Voraussetzungen und Grenzen,
+
+c) §§ 228 und 904 – Notstand – Unterscheidung von defensivem und aggressivem Notstand,
+
+d) §§ 229 bis 231 und 859 – Selbsthilfe,
+
+e) §§ 903 und 854 – Eigentum, Besitz – Unterscheidung beider Rechtsbegriffe,
+
+f) § 855 – Besitzdiener – Status Besitzdiener,
+
+g) § 859 – Verbotene Eigenmacht sowie
+
+h) §§ 823 bis 853 – Unerlaubte Handlungen;
 
 1.4 Strafrecht:
 
-1.4.1 Strafgesetzbuch, insbesondere a)§ 13 – Begehen durch Unterlassen und Garantenstellung,b)§ 32 – Notwehr/Nothilfe – Voraussetzungen, Grenzen, Rechtsfolgen,c)§ 33 – Notwehrüberschreitung,d)§§ 34 und 35 – Rechtfertigender und entschuldigender Notstand,e)§ 132 – Amtsanmaßung – Voraussetzungen und Grenzen für ein Einschreiten,f)§ 138 – Nichtanzeige geplanter Straftaten,g)§ 145 – Missbrauch von Notrufen und Beeinträchtigung von Unfallverhütungs- und Nothilfemitteln,h)§ 211 – Mord,i)§§ 212 und 213 – Totschlag,j)§§ 223 bis 231 – Körperverletzung,k)§ 239 – Freiheitsberaubung, § 239a – Erpresserischer Menschenraub, § 239b – Geiselnahme,l)§ 240 – Nötigung,m)§ 241 – Bedrohung,n)§ 303 – Sachbeschädigung,o)§ 308 – Herbeiführen einer Sprengstoffexplosion,p)§ 310 – Vorbereitung eines Explosions- oder Strahlungsverbrechens,q)§ 315 – Gefährlicher Eingriff in den Bahn-, Schiffs- oder Luftverkehr sowier)§ 323c – Unterlassene Hilfeleistung; § 13 – Begehen durch Unterlassen und Garantenstellung, § 32 – Notwehr/Nothilfe – Voraussetzungen, Grenzen, Rechtsfolgen, § 33 – Notwehrüberschreitung, §§ 34 und 35 – Rechtfertigender und entschuldigender Notstand, § 132 – Amtsanmaßung – Voraussetzungen und Grenzen für ein Einschreiten, § 138 – Nichtanzeige geplanter Straftaten, § 145 – Missbrauch von Notrufen und Beeinträchtigung von Unfallverhütungs- und Nothilfemitteln, § 211 – Mord, §§ 212 und 213 – Totschlag, §§ 223 bis 231 – Körperverletzung, § 239 – Freiheitsberaubung, § 239a – Erpresserischer Menschenraub, § 239b – Geiselnahme, § 240 – Nötigung, § 241 – Bedrohung, § 303 – Sachbeschädigung, § 308 – Herbeiführen einer Sprengstoffexplosion, § 310 – Vorbereitung eines Explosions- oder Strahlungsverbrechens, § 315 – Gefährlicher Eingriff in den Bahn-, Schiffs- oder Luftverkehr sowie § 323c – Unterlassene Hilfeleistung;
+1.4.1 Strafgesetzbuch, insbesondere
 
-1.4.2 Strafprozessordnung und Nebenstrafrecht, insbesondere: a)§ 127 der Strafprozessordnung – Vorläufige Festnahme,b)§§ 51, 52, 52a und 53 des Waffengesetzes – Straf- und Bußgeldvorschriften,c)§§ 33 und 34 des Außenwirtschaftsgesetzes in der Fassung der Bekanntmachung vom 27. Mai 2009 (BGBl. I S. 1150), das zuletzt durch Artikel 1 der Verordnung vom 12. Dezember 2012 (BAnz. AT 28.12.2012 V1) geändert worden ist, sowied)§§ 22a und 22b des Gesetzes über die Kontrolle von Kriegswaffen; § 127 der Strafprozessordnung – Vorläufige Festnahme, §§ 51, 52, 52a und 53 des Waffengesetzes – Straf- und Bußgeldvorschriften, §§ 33 und 34 des Außenwirtschaftsgesetzes in der Fassung der Bekanntmachung vom 27. Mai 2009 (BGBl. I S. 1150), das zuletzt durch Artikel 1 der Verordnung vom 12. Dezember 2012 (BAnz. AT 28.12.2012 V1) geändert worden ist, sowie §§ 22a und 22b des Gesetzes über die Kontrolle von Kriegswaffen;
+a) § 13 – Begehen durch Unterlassen und Garantenstellung,
 
-1.5 Berufsgenossenschaftliche Vorschriften (BGV) a)BGV A1 Grundsätze der Prävention sowieb)BGV C7 Wach- und Sicherungsdienste; BGV A1 Grundsätze der Prävention sowie BGV C7 Wach- und Sicherungsdienste;
+b) § 32 – Notwehr/Nothilfe – Voraussetzungen, Grenzen, Rechtsfolgen,
 
-1.6 Seerecht Hierunter fallen die für die Ausführung der Bewachungsaufgabe auf Seeschiffen relevanten Regelungen folgender Rechtsvorschriften in ihrer jeweils geltenden Fassung:
+c) § 33 – Notwehrüberschreitung,
 
-1.6.1 Seerechtsübereinkommen der Vereinten Nationen vom 10. Dezember 1982 (BGBl. 1994 II S. 1798, 1799) a)Artikel 2 und 3 – Rechtsstatus und Ausdehnung des Küstenmeeres,b)Artikel 17 bis 19, 21 – Recht der friedlichen Durchfahrt,c)Artikel 24 und 25 – Pflichten und Schutzrechte des Küstenstaates,d)Artikel 27 – Strafgerichtsbarkeit an Bord eines fremden Schiffes,e)Artikel 33 – Anschlusszone; Rechte des Küstenstaates,f)Artikel 55 bis 57 – Ausschließliche Wirtschaftszone, Rechte des Küstenstaates, Breite der Ausschließlichen Wirtschaftszone,g)Artikel 86 und 87 – Freiheit der Hohen See,h)Artikel 90 – Recht der Schifffahrt,i)Artikel 91 – Staatszugehörigkeit der Schiffe,j)Artikel 92 – Rechtsstellung der Schiffe,k)Artikel 94 – Pflichten des Flaggenstaats,l)Artikel 95 – Immunität von Kriegsschiffen auf Hoher See,m)Artikel 98 – Pflicht zur Hilfeleistung,n)Artikel 100 bis 105 – Seeräuberei,o)Artikel 108 – Unerlaubter Verkehr mit Suchtstoffen oder psychotropen Stoffen sowiep)Artikel 145 – Schutz der Meeresumwelt; Artikel 2 und 3 – Rechtsstatus und Ausdehnung des Küstenmeeres, Artikel 17 bis 19, 21 – Recht der friedlichen Durchfahrt, Artikel 24 und 25 – Pflichten und Schutzrechte des Küstenstaates, Artikel 27 – Strafgerichtsbarkeit an Bord eines fremden Schiffes, Artikel 33 – Anschlusszone; Rechte des Küstenstaates, Artikel 55 bis 57 – Ausschließliche Wirtschaftszone, Rechte des Küstenstaates, Breite der Ausschließlichen Wirtschaftszone, Artikel 86 und 87 – Freiheit der Hohen See, Artikel 90 – Recht der Schifffahrt, Artikel 91 – Staatszugehörigkeit der Schiffe, Artikel 92 – Rechtsstellung der Schiffe, Artikel 94 – Pflichten des Flaggenstaats, Artikel 95 – Immunität von Kriegsschiffen auf Hoher See, Artikel 98 – Pflicht zur Hilfeleistung, Artikel 100 bis 105 – Seeräuberei, Artikel 108 – Unerlaubter Verkehr mit Suchtstoffen oder psychotropen Stoffen sowie Artikel 145 – Schutz der Meeresumwelt;
+d) §§ 34 und 35 – Rechtfertigender und entschuldigender Notstand,
 
-1.6.2 SOLAS-Übereinkommen Grundgedanken, insbesondere: a)Kapitel I – Allgemeine Voraussetzungen, Schiffstypen,b)Kapitel II-2 – Bestimmungen zum Brandschutz/Branderkennung und Brandbekämpfung,c)Kapitel III – Anforderungen an Rettungsmittel,d)Kapitel V – Sicherheit der Navigation,e)Kapitel VI – Beförderung von Gütern sowief)Kapitel XI-2 – Besondere Maßnahmen zur Erhöhung der Gefahrenabwehr in der Schifffahrt; Kapitel I – Allgemeine Voraussetzungen, Schiffstypen, Kapitel II-2 – Bestimmungen zum Brandschutz/Branderkennung und Brandbekämpfung, Kapitel III – Anforderungen an Rettungsmittel, Kapitel V – Sicherheit der Navigation, Kapitel VI – Beförderung von Gütern sowie Kapitel XI-2 – Besondere Maßnahmen zur Erhöhung der Gefahrenabwehr in der Schifffahrt;
+e) § 132 – Amtsanmaßung – Voraussetzungen und Grenzen für ein Einschreiten,
+
+f) § 138 – Nichtanzeige geplanter Straftaten,
+
+g) § 145 – Missbrauch von Notrufen und Beeinträchtigung von Unfallverhütungs- und Nothilfemitteln,
+
+h) § 211 – Mord,
+
+i) §§ 212 und 213 – Totschlag,
+
+j) §§ 223 bis 231 – Körperverletzung,
+
+k) § 239 – Freiheitsberaubung, § 239a – Erpresserischer Menschenraub, § 239b – Geiselnahme,
+
+l) § 240 – Nötigung,
+
+m) § 241 – Bedrohung,
+
+n) § 303 – Sachbeschädigung,
+
+o) § 308 – Herbeiführen einer Sprengstoffexplosion,
+
+p) § 310 – Vorbereitung eines Explosions- oder Strahlungsverbrechens,
+
+q) § 315 – Gefährlicher Eingriff in den Bahn-, Schiffs- oder Luftverkehr sowie
+
+r) § 323c – Unterlassene Hilfeleistung;
+
+1.4.2 Strafprozessordnung und Nebenstrafrecht, insbesondere:
+
+a) § 127 der Strafprozessordnung – Vorläufige Festnahme,
+
+b) §§ 51, 52, 52a und 53 des Waffengesetzes – Straf- und Bußgeldvorschriften,
+
+c) §§ 33 und 34 des Außenwirtschaftsgesetzes in der Fassung der Bekanntmachung vom 27. Mai 2009 (BGBl. I S. 1150), das zuletzt durch Artikel 1 der Verordnung vom 12. Dezember 2012 (BAnz. AT 28.12.2012 V1) geändert worden ist, sowie
+
+d) §§ 22a und 22b des Gesetzes über die Kontrolle von Kriegswaffen;
+
+1.5 Berufsgenossenschaftliche Vorschriften (BGV)
+
+a) BGV A1 Grundsätze der Prävention sowie
+
+b) BGV C7 Wach- und Sicherungsdienste;
+
+1.6 Seerecht
+
+Hierunter fallen die für die Ausführung der Bewachungsaufgabe auf Seeschiffen relevanten Regelungen folgender Rechtsvorschriften in ihrer jeweils geltenden Fassung:
+
+1.6.1 Seerechtsübereinkommen der Vereinten Nationen vom 10. Dezember 1982 (BGBl. 1994 II S. 1798, 1799)
+
+a) Artikel 2 und 3 – Rechtsstatus und Ausdehnung des Küstenmeeres,
+
+b) Artikel 17 bis 19, 21 – Recht der friedlichen Durchfahrt,
+
+c) Artikel 24 und 25 – Pflichten und Schutzrechte des Küstenstaates,
+
+d) Artikel 27 – Strafgerichtsbarkeit an Bord eines fremden Schiffes,
+
+e) Artikel 33 – Anschlusszone; Rechte des Küstenstaates,
+
+f) Artikel 55 bis 57 – Ausschließliche Wirtschaftszone, Rechte des Küstenstaates, Breite der Ausschließlichen Wirtschaftszone,
+
+g) Artikel 86 und 87 – Freiheit der Hohen See,
+
+h) Artikel 90 – Recht der Schifffahrt,
+
+i) Artikel 91 – Staatszugehörigkeit der Schiffe,
+
+j) Artikel 92 – Rechtsstellung der Schiffe,
+
+k) Artikel 94 – Pflichten des Flaggenstaats,
+
+l) Artikel 95 – Immunität von Kriegsschiffen auf Hoher See,
+
+m) Artikel 98 – Pflicht zur Hilfeleistung,
+
+n) Artikel 100 bis 105 – Seeräuberei,
+
+o) Artikel 108 – Unerlaubter Verkehr mit Suchtstoffen oder psychotropen Stoffen sowie
+
+p) Artikel 145 – Schutz der Meeresumwelt;
+
+1.6.2 SOLAS-Übereinkommen
+
+Grundgedanken, insbesondere:
+
+a) Kapitel I – Allgemeine Voraussetzungen, Schiffstypen,
+
+b) Kapitel II-2 – Bestimmungen zum Brandschutz/Branderkennung und Brandbekämpfung,
+
+c) Kapitel III – Anforderungen an Rettungsmittel,
+
+d) Kapitel V – Sicherheit der Navigation,
+
+e) Kapitel VI – Beförderung von Gütern sowie
+
+f) Kapitel XI-2 – Besondere Maßnahmen zur Erhöhung der Gefahrenabwehr in der Schifffahrt;
 
 1.6.3 See-Eigensicherungsverordnung vom 19. September 2005 (BGBl. I S. 2787), die durch Artikel 516 der Verordnung vom 31. Oktober 2006 (BGBl. I S. 2407) geändert worden ist;
 
-1.6.4 Internationales Übereinkommen vom 7. Juli 1978 über Normen für die Ausbildung, die Erteilung von Befähigungszeugnissen und den Wachdienst von Seeleuten (STCW-Übereinkommen; BGBl. 1982 II S. 297, 298), zuletzt geändert durch Artikel 1 der Verordnung vom 26. August 2008 (BGBl. 2008 II S. 870): Allgemeiner Überblick und Einordnung in die Systematik der Seerechtsnormen. Einzelne Inhalte des Übereinkommens müssen nicht vermittelt werden;
+1.6.4 Internationales Übereinkommen vom 7. Juli 1978 über Normen für die Ausbildung, die Erteilung von Befähigungszeugnissen und den Wachdienst von Seeleuten (STCW-Übereinkommen; BGBl. 1982 II S. 297, 298), zuletzt geändert durch Artikel 1 der Verordnung vom 26. August 2008 (BGBl. 2008 II S. 870):
 
-1.6.5 Seearbeitsgesetz vom 20. April 2013 (BGBl. I S. 868), insbesondere: Die Wachpersonen müssen die gesetzlichen Arbeitsschutzvorschriften für Seeleute und die Regelungen in Abschnitt 7 Unterabschnitt 1 §§ 120 bis 126 zur Einhaltung der Ordnung an Bord kennen sowie die vorgeschriebene Sicherheitsunterweisung gemäß § 3 Absatz 4 Satz 5 absolviert haben.
+Allgemeiner Überblick und Einordnung in die Systematik der Seerechtsnormen. Einzelne Inhalte des Übereinkommens müssen nicht vermittelt werden;
 
-2. Verhalten in Gefahrensituationen und Deeskalationstechniken in Konfliktsituationen Die Unterrichtung soll acht Zeitstunden nicht unterschreiten. Dieser Qualifikationsteil umfasst folgende Schwerpunkte: a)Verhalten der Menschen im Normalfall und in besonderen Situationen,b)wichtigste Motive menschlichen Verhaltens,c)Konflikt als Auseinandersetzung,d)Stress als Auslöser von Konflikten und Verhalten in Stresssituationen,e)den Einsatzleiter und dessen Vertreter betreffend: Umgang mit Menschen – unter Vermeidung von Fehlerquellen, gegenüber Angehörigen verschiedener Personengruppen und in besonderen Situationen,f)richtiges Ansprechen und Gesprächsführung,g)den Einsatzleiter und dessen Vertreter betreffend: Personalführung,h)Beurteilung der Erforderlichkeit, Zweckmäßigkeit und Verhältnismäßigkeit des hinhaltenden Widerstandes in verschiedenen Situationen (Risikomanagement). Verhalten der Menschen im Normalfall und in besonderen Situationen, wichtigste Motive menschlichen Verhaltens, Konflikt als Auseinandersetzung, Stress als Auslöser von Konflikten und Verhalten in Stresssituationen, den Einsatzleiter und dessen Vertreter betreffend: Umgang mit Menschen – unter Vermeidung von Fehlerquellen, gegenüber Angehörigen verschiedener Personengruppen und in besonderen Situationen, richtiges Ansprechen und Gesprächsführung, den Einsatzleiter und dessen Vertreter betreffend: Personalführung, Beurteilung der Erforderlichkeit, Zweckmäßigkeit und Verhältnismäßigkeit des hinhaltenden Widerstandes in verschiedenen Situationen (Risikomanagement).
+1.6.5 Seearbeitsgesetz vom 20. April 2013 (BGBl. I S. 868), insbesondere:
 
-3. Kenntnis der Bestimmungen des ISPS-Codes und des ISM-Codes sowie im Umgang mit Gefahrguttransporten Die Unterrichtung soll zwei Zeitstunden nicht unterschreiten. Das Bewachungsunternehmen hat die Wachpersonen über den ISPS-Code und den ISM-Code zu unterrichten. In einer Grundschulung sollen den Wachpersonen die Grundzüge der Vorschriften, deren Entstehung sowie Zielsetzung vermittelt werden. Die Unterrichtung soll auf die für den möglichen Einsatz relevanten Themengebiete beschränkt werden. Für den Umgang mit Gefahrguttransporten ist eine Grundeinweisung vorzunehmen.
+Die Wachpersonen müssen die gesetzlichen Arbeitsschutzvorschriften für Seeleute und die Regelungen in Abschnitt 7 Unterabschnitt 1 §§ 120 bis 126 zur Einhaltung der Ordnung an Bord kennen sowie die vorgeschriebene Sicherheitsunterweisung gemäß § 3 Absatz 4 Satz 5 absolviert haben.
 
-4. Verhalten an Bord und seemännische Grundkenntnisse Die Unterrichtung soll zwölf Zeitstunden nicht unterschreiten. Der Qualifikationsteil „Verhalten an Bord und seemännische Grundkenntnisse“ umfasst folgende Schwerpunkte:
+2. Verhalten in Gefahrensituationen und Deeskalationstechniken in Konfliktsituationen
 
-4.1 Verhalten an Bord Grundkenntnisse zum Verhalten an Bord müssen in einem Umfang vorhanden sein, der es den Wachpersonen ermöglicht, sich sicher und ohne Eigengefährdung an Bord eines Seeschiffes zu bewegen und den Seeschiffsverkehr im Umfeld des Seeschiffes ihres Einsatzes einschätzen und bewerten zu können;
+Die Unterrichtung soll acht Zeitstunden nicht unterschreiten.
 
-4.2 Seemännische Grundkenntnisse Die seemännischen Grundkenntnisse umfassen die unterschiedlichen Schiffstypen und Aufbauten, die Funktionen der Besatzungsmitglieder und deren Arbeitsumgebung, das Leben an Bord, das Verhalten bei Seenotfällen, Havarien und Unwetter, wie sie zum Beispiel in den Tabellen A-VI/1-1, A-VI/1-2 und A-VI/1-4 der Anlage zum STCW-Übereinkommen beschrieben werden. Zu den seemännischen Grundkenntnissen zählen weiterhin die Bestimmungen des Umweltschutzes auf See.
+Dieser Qualifikationsteil umfasst folgende Schwerpunkte:
 
-5. Technische Kenntnisse in Bezug auf Seeschiff und Ausrüstung Die Unterrichtung soll sechs Zeitstunden nicht unterschreiten. Der Qualifikationsteil „Technische Kenntnisse“ umfasst folgende Schwerpunkte:
+a) Verhalten der Menschen im Normalfall und in besonderen Situationen,
 
-5.1 Grundzüge der Sicherheitstechnik Die Grundzüge der Sicherheitstechnik umfassen die mechanischen Sicherungseinrichtungen an Bord, Gefahrenmeldeanlagen, Kommunikationsmittel, Alarmverfolgung, Brandschutz und Brandbekämpfung;
+b) wichtigste Motive menschlichen Verhaltens,
 
-5.2 Die Handhabung von Rettungseinrichtungen Die Wachpersonen müssen Rettungsmittel, Signalmittel und Seenotsignale kennen und dem Seenotfall zuordnen können. Sie müssen Kenntnis über das richtige Verhalten im Seenotfall haben und in der Lage sein, die Rettungsmittel sicher anzuwenden. Des Weiteren müssen die Wachpersonen in den besonderen Gegebenheiten der Hilfeleistung auf See geschult sein;
+c) Konflikt als Auseinandersetzung,
+
+d) Stress als Auslöser von Konflikten und Verhalten in Stresssituationen,
+
+e) den Einsatzleiter und dessen Vertreter betreffend: Umgang mit Menschen – unter Vermeidung von Fehlerquellen, gegenüber Angehörigen verschiedener Personengruppen und in besonderen Situationen,
+
+f) richtiges Ansprechen und Gesprächsführung,
+
+g) den Einsatzleiter und dessen Vertreter betreffend: Personalführung,
+
+h) Beurteilung der Erforderlichkeit, Zweckmäßigkeit und Verhältnismäßigkeit des hinhaltenden Widerstandes in verschiedenen Situationen (Risikomanagement).
+
+3. Kenntnis der Bestimmungen des ISPS-Codes und des ISM-Codes sowie im Umgang mit Gefahrguttransporten
+
+Die Unterrichtung soll zwei Zeitstunden nicht unterschreiten.
+
+Das Bewachungsunternehmen hat die Wachpersonen über den ISPS-Code und den ISM-Code zu unterrichten. In einer Grundschulung sollen den Wachpersonen die Grundzüge der Vorschriften, deren Entstehung sowie Zielsetzung vermittelt werden. Die Unterrichtung soll auf die für den möglichen Einsatz relevanten Themengebiete beschränkt werden. Für den Umgang mit Gefahrguttransporten ist eine Grundeinweisung vorzunehmen.
+
+4. Verhalten an Bord und seemännische Grundkenntnisse
+
+Die Unterrichtung soll zwölf Zeitstunden nicht unterschreiten.
+
+Der Qualifikationsteil „Verhalten an Bord und seemännische Grundkenntnisse“ umfasst folgende Schwerpunkte:
+
+4.1 Verhalten an Bord
+
+Grundkenntnisse zum Verhalten an Bord müssen in einem Umfang vorhanden sein, der es den Wachpersonen ermöglicht, sich sicher und ohne Eigengefährdung an Bord eines Seeschiffes zu bewegen und den Seeschiffsverkehr im Umfeld des Seeschiffes ihres Einsatzes einschätzen und bewerten zu können;
+
+4.2 Seemännische Grundkenntnisse
+
+Die seemännischen Grundkenntnisse umfassen die unterschiedlichen Schiffstypen und Aufbauten, die Funktionen der Besatzungsmitglieder und deren Arbeitsumgebung, das Leben an Bord, das Verhalten bei Seenotfällen, Havarien und Unwetter, wie sie zum Beispiel in den Tabellen A-VI/1-1, A-VI/1-2 und A-VI/1-4 der Anlage zum STCW-Übereinkommen beschrieben werden. Zu den seemännischen Grundkenntnissen zählen weiterhin die Bestimmungen des Umweltschutzes auf See.
+
+5. Technische Kenntnisse in Bezug auf Seeschiff und Ausrüstung
+
+Die Unterrichtung soll sechs Zeitstunden nicht unterschreiten.
+
+Der Qualifikationsteil „Technische Kenntnisse“ umfasst folgende Schwerpunkte:
+
+5.1 Grundzüge der Sicherheitstechnik
+
+Die Grundzüge der Sicherheitstechnik umfassen die mechanischen Sicherungseinrichtungen an Bord, Gefahrenmeldeanlagen, Kommunikationsmittel, Alarmverfolgung, Brandschutz und Brandbekämpfung;
+
+5.2 Die Handhabung von Rettungseinrichtungen
+
+Die Wachpersonen müssen Rettungsmittel, Signalmittel und Seenotsignale kennen und dem Seenotfall zuordnen können. Sie müssen Kenntnis über das richtige Verhalten im Seenotfall haben und in der Lage sein, die Rettungsmittel sicher anzuwenden. Des Weiteren müssen die Wachpersonen in den besonderen Gegebenheiten der Hilfeleistung auf See geschult sein;
 
 5.3 Grundkenntnisse im Umgang mit dem Radar, Automatic Identification System (AIS);
 
 5.4 Die vom Bewachungsunternehmen eingesetzten Wachpersonen erfüllen die unter den Nummern 5.1 und 5.2 genannten Anforderungen, wenn sie einen Nachweis besitzen über eine Einführungs- und Sicherheitsgrundausbildung nach Maßgabe von Abschnitt A-VI/1 der Anlage zum STCW-Übereinkommen.
 
-6. Waffentechnische Kenntnisse Die Unterrichtung soll 18 Zeitstunden nicht unterschreiten.
+6. Waffentechnische Kenntnisse
 
-6.1 Die Einteilung von Waffen – technische Waffenbegriffe a)Bestandteile einer Schusswaffe und deren Funktion sowieb)geeignete Munition; Bestandteile einer Schusswaffe und deren Funktion sowie geeignete Munition;
+Die Unterrichtung soll 18 Zeitstunden nicht unterschreiten.
 
-6.2 Die Handhabung der Waffen a)Grundregeln beim Umgang mit Waffen,b)Entladung der Waffe,c)Sicherung/Entsicherung der Waffe sowied)Verhalten beim Versagen der Schusswaffe; Grundregeln beim Umgang mit Waffen, Entladung der Waffe, Sicherung/Entsicherung der Waffe sowie Verhalten beim Versagen der Schusswaffe;
+6.1 Die Einteilung von Waffen – technische Waffenbegriffe
 
-6.3 Ballistik a)Reichweite von Geschossen,b)Streuung von Geschossen,c)Drall sowied)Innenballistik/Außenballistik/Zielballistik; Reichweite von Geschossen, Streuung von Geschossen, Drall sowie Innenballistik/Außenballistik/Zielballistik;
+a) Bestandteile einer Schusswaffe und deren Funktion sowie
+
+b) geeignete Munition;
+
+6.2 Die Handhabung der Waffen
+
+a) Grundregeln beim Umgang mit Waffen,
+
+b) Entladung der Waffe,
+
+c) Sicherung/Entsicherung der Waffe sowie
+
+d) Verhalten beim Versagen der Schusswaffe;
+
+6.3 Ballistik
+
+a) Reichweite von Geschossen,
+
+b) Streuung von Geschossen,
+
+c) Drall sowie
+
+d) Innenballistik/Außenballistik/Zielballistik;
 
 6.4 Arten von Langwaffen;
 
 6.5 Arten von Kurzwaffen;
 
-6.6 Munition a)Bezeichnungen,b)Zündungsarten sowiec)Arten von Einzelgeschossen; Bezeichnungen, Zündungsarten sowie Arten von Einzelgeschossen;
+6.6 Munition
+
+a) Bezeichnungen,
+
+b) Zündungsarten sowie
+
+c) Arten von Einzelgeschossen;
 
 6.7 Praktische Schießübungen.
 
-7. Waffenrecht und Außenwirtschaftsrecht der Bundesrepublik Deutschland sowie der relevanten Hafen- und Küstenstaaten Die Unterrichtung soll sechs Zeitstunden nicht unterschreiten.
+7. Waffenrecht und Außenwirtschaftsrecht der Bundesrepublik Deutschland sowie der relevanten Hafen- und Küstenstaaten
 
-7.1 Waffenrechtliche Kenntnisse im Sinne des Waffengesetzes a)allgemeine waffenrechtliche Begriffe,b)Kennzeichnung von Waffen und Munition,c)Erwerben und Überlassen von Waffen und Munition,d)Führen von Waffen,e)Schießen,f)nicht gewerbliches Herstellen und Bearbeiten von Waffen und Munition,g)Sicherung gegen Verlust von Waffen und Munition und sonstige Pflichten des Waffen- und Munitionsbesitzers sowieh)verbotene Waffen/Gegenstände und verbotene Munition; allgemeine waffenrechtliche Begriffe, Kennzeichnung von Waffen und Munition, Erwerben und Überlassen von Waffen und Munition, Führen von Waffen, Schießen, nicht gewerbliches Herstellen und Bearbeiten von Waffen und Munition, Sicherung gegen Verlust von Waffen und Munition und sonstige Pflichten des Waffen- und Munitionsbesitzers sowie verbotene Waffen/Gegenstände und verbotene Munition;
+Die Unterrichtung soll sechs Zeitstunden nicht unterschreiten.
 
-7.2 Außenwirtschaftsrechtliche Bestimmungen bezüglich Waffen Relevante Normen des Außenwirtschaftsgesetzes und der Außenwirtschaftsverordnung in der Fassung der Bekanntmachung vom 22. November 1993 (BGBl. I S. 1934, 2493), die durch Artikel 1 der Verordnung vom 15. April 2013 (BAnz AT 16.04.2013 V1) geändert worden ist;
+7.1 Waffenrechtliche Kenntnisse im Sinne des Waffengesetzes
 
-7.3 Das Recht der relevanten Küsten- und Hafenstaaten zur Durchfuhr, Lagerung und Ausfuhr von Waffen Das Bewachungsunternehmen hat die Wachpersonen über die zu beachtenden Rechtsvorschriften in den möglichen Einsatzländern zu unterrichten. Die Wachpersonen sind darüber zu unterrichten, wie sie sich im Rahmen der erteilten Genehmigungen zu verhalten haben. Da oftmals Einsatzkonstellationen nicht vorhersehbar sind, muss die Unterrichtung an die Einsatzgegebenheiten individuell angepasst werden und vor dem Einsatz eine Einweisung erfolgen.
+a) allgemeine waffenrechtliche Begriffe,
+
+b) Kennzeichnung von Waffen und Munition,
+
+c) Erwerben und Überlassen von Waffen und Munition,
+
+d) Führen von Waffen,
+
+e) Schießen,
+
+f) nicht gewerbliches Herstellen und Bearbeiten von Waffen und Munition,
+
+g) Sicherung gegen Verlust von Waffen und Munition und sonstige Pflichten des Waffen- und Munitionsbesitzers sowie
+
+h) verbotene Waffen/Gegenstände und verbotene Munition;
+
+7.2 Außenwirtschaftsrechtliche Bestimmungen bezüglich Waffen
+
+Relevante Normen des Außenwirtschaftsgesetzes und der Außenwirtschaftsverordnung in der Fassung der Bekanntmachung vom 22. November 1993 (BGBl. I S. 1934, 2493), die durch Artikel 1 der Verordnung vom 15. April 2013 (BAnz AT 16.04.2013 V1) geändert worden ist;
+
+7.3 Das Recht der relevanten Küsten- und Hafenstaaten zur Durchfuhr, Lagerung und Ausfuhr von Waffen
+
+Das Bewachungsunternehmen hat die Wachpersonen über die zu beachtenden Rechtsvorschriften in den möglichen Einsatzländern zu unterrichten. Die Wachpersonen sind darüber zu unterrichten, wie sie sich im Rahmen der erteilten Genehmigungen zu verhalten haben. Da oftmals Einsatzkonstellationen nicht vorhersehbar sind, muss die Unterrichtung an die Einsatzgegebenheiten individuell angepasst werden und vor dem Einsatz eine Einweisung erfolgen.
 
 8. Kenntnisse in Erster Hilfe und Lebensrettung auf See
 
-8.1 Kenntnisse in Erster Hilfe Die Unterrichtung soll zwölf Zeitstunden nicht unterschreiten. Alle Wachpersonen haben einen Erste-Hilfe-Kurs zu absolvieren. Die vom Bewachungsunternehmen eingesetzten Wachpersonen erfüllen diese Anforderung, wenn sie einen Nachweis besitzen über eine Einführungs- und Sicherheitsgrundausbildung nach Maßgabe von Abschnitt A-VI/1, Tabelle A-VI/1-3 der Anlage zum STCW-Übereinkommen. Der Nachweis darf nicht älter als ein Jahr sein;
+8.1 Kenntnisse in Erster Hilfe
 
-8.2 Sanitätshelfer Die Unterrichtung soll 32 Zeitstunden nicht unterschreiten. Die als Sanitätshelfer eingesetzte Wachperson erfüllt die Anforderungen, wenn sie am Lehrgang „Sanitätshelfer“ einer anerkannten Hilfsorganisation teilgenommen hat. Es können auch andere vergleichbare bzw. höherwertigere medizinische Qualifikationen anerkannt werden. Das Bewachungsunternehmen hat in diesem Fall nachzuweisen, dass die Inhalte des Lehrgangs „Sanitätshelfer“ vermittelt wurden. Die besonderen Erfordernisse der Seefahrt werden durch die in den Nummern 4 und 5 dieser Anlage bezeichneten Kenntnisse erfüllt. Weiterhin ist eine Fortbildung bei der ärztlichen Versorgung von Schusswunden, Brandwunden und Verletzungen durch Explosionen erforderlich, sofern sie nicht durch den oben genannten Lehrgang bereits abgedeckt wird.
+Die Unterrichtung soll zwölf Zeitstunden nicht unterschreiten.
 
-9. Kenntnisse über die Bedrohungslage in gefährdeten Seegebieten, insbesondere Vorgehensweisen und Bewaffnung bestimmter Tätergruppierungen, Zielrichtungen von Überfällen Die Unterrichtung soll acht Zeitstunden nicht unterschreiten. Das Bewachungsunternehmen hat alle seine Wachpersonen in der Grundschulung über die allgemeine und besondere Bedrohungslage in den möglichen Einsatzgebieten zu unterrichten. Es sollen Kenntnisse über die Tätergruppierungen, deren Vorgehensweisen und Bewaffnung vermittelt werden.
+Alle Wachpersonen haben einen Erste-Hilfe-Kurs zu absolvieren.
 
-10. Kenntnisse über Militäroperationen in gefährdeten Seegebieten, insbesondere Meldeverfahren und mögliche Interventionsmaßnahmen eingesetzter Streitkräfte Die Unterrichtung soll drei Zeitstunden nicht unterschreiten. Das Bewachungsunternehmen hat sich aus frei zugänglichen Quellen über Militäroperationen, die im Einsatzraum stattfinden, zu informieren. Ziel ist es, dass die Wachpersonen die verschiedenen Militäroperationen kennen, diese einordnen können und über deren Möglichkeiten der Hilfeleistung informiert sind. Weiterhin hat das Bewachungsunternehmen sicherzustellen, dass die Wachpersonen mit den verschiedenen Meldeverfahren in gefährdeten Seegebieten vertraut sind und der Einsatzleiter in der Lage ist, den Kapitän bei seinen Meldungen zu unterstützen.
+Die vom Bewachungsunternehmen eingesetzten Wachpersonen erfüllen diese Anforderung, wenn sie einen Nachweis besitzen über eine Einführungs- und Sicherheitsgrundausbildung nach Maßgabe von Abschnitt A-VI/1, Tabelle A-VI/1-3 der Anlage zum STCW-Übereinkommen. Der Nachweis darf nicht älter als ein Jahr sein;
 
-11. Kenntnis der relevanten Leitlinien der Internationalen Seeschifffahrts-Organisation Die Unterrichtung soll acht Zeitstunden nicht unterschreiten. Das Bewachungsunternehmen hat die Wachpersonen in einer Grundschulung über die IMO-Seeschiffbewachungsleitlinien und die „Empfohlenen Handlungspraktiken zum Schutz gegen somalische Piraten“ (Best Management Practices for Protection against Somalia Based Piracy, BMP) zu unterrichten. Die Wachpersonen sollen die entsprechenden Vorschriften kennen und anwenden können. Die Wachpersonen sollen in der Lage sein, die Schiffsbesatzung bei der Umsetzung der jeweils aktuellen BMP zu unterstützen.
+8.2 Sanitätshelfer
+
+Die Unterrichtung soll 32 Zeitstunden nicht unterschreiten.
+
+Die als Sanitätshelfer eingesetzte Wachperson erfüllt die Anforderungen, wenn sie am Lehrgang „Sanitätshelfer“ einer anerkannten Hilfsorganisation teilgenommen hat. Es können auch andere vergleichbare bzw. höherwertigere medizinische Qualifikationen anerkannt werden. Das Bewachungsunternehmen hat in diesem Fall nachzuweisen, dass die Inhalte des Lehrgangs „Sanitätshelfer“ vermittelt wurden. Die besonderen Erfordernisse der Seefahrt werden durch die in den Nummern 4 und 5 dieser Anlage bezeichneten Kenntnisse erfüllt. Weiterhin ist eine Fortbildung bei der ärztlichen Versorgung von Schusswunden, Brandwunden und Verletzungen durch Explosionen erforderlich, sofern sie nicht durch den oben genannten Lehrgang bereits abgedeckt wird.
+
+9. Kenntnisse über die Bedrohungslage in gefährdeten Seegebieten, insbesondere Vorgehensweisen und Bewaffnung bestimmter Tätergruppierungen, Zielrichtungen von Überfällen
+
+Die Unterrichtung soll acht Zeitstunden nicht unterschreiten.
+
+Das Bewachungsunternehmen hat alle seine Wachpersonen in der Grundschulung über die allgemeine und besondere Bedrohungslage in den möglichen Einsatzgebieten zu unterrichten. Es sollen Kenntnisse über die Tätergruppierungen, deren Vorgehensweisen und Bewaffnung vermittelt werden.
+
+10. Kenntnisse über Militäroperationen in gefährdeten Seegebieten, insbesondere Meldeverfahren und mögliche Interventionsmaßnahmen eingesetzter Streitkräfte
+
+Die Unterrichtung soll drei Zeitstunden nicht unterschreiten.
+
+Das Bewachungsunternehmen hat sich aus frei zugänglichen Quellen über Militäroperationen, die im Einsatzraum stattfinden, zu informieren. Ziel ist es, dass die Wachpersonen die verschiedenen Militäroperationen kennen, diese einordnen können und über deren Möglichkeiten der Hilfeleistung informiert sind.
+
+Weiterhin hat das Bewachungsunternehmen sicherzustellen, dass die Wachpersonen mit den verschiedenen Meldeverfahren in gefährdeten Seegebieten vertraut sind und der Einsatzleiter in der Lage ist, den Kapitän bei seinen Meldungen zu unterstützen.
+
+11. Kenntnis der relevanten Leitlinien der Internationalen Seeschifffahrts-Organisation
+
+Die Unterrichtung soll acht Zeitstunden nicht unterschreiten.
+
+Das Bewachungsunternehmen hat die Wachpersonen in einer Grundschulung über die IMO-Seeschiffbewachungsleitlinien und die „Empfohlenen Handlungspraktiken zum Schutz gegen somalische Piraten“ (Best Management Practices for Protection against Somalia Based Piracy, BMP) zu unterrichten. Die Wachpersonen sollen die entsprechenden Vorschriften kennen und anwenden können. Die Wachpersonen sollen in der Lage sein, die Schiffsbesatzung bei der Umsetzung der jeweils aktuellen BMP zu unterstützen.
 
 12. Kenntnis der Dienstanweisungen nach § 5 Absatz 2 der Verordnung
 
-13. Kenntnisse der spezifischen Taktik für das Einsatzverfahren auf See Erforderlich ist die Kenntnis der neuesten, an Bord von Seeschiffen verwendbaren Sicherheitsvorkehrungen und deren Wirksamkeit. Die Wachpersonen sollen die Möglichkeiten der technischen Sicherung eines Seeschiffes gegen Angriffe kennen und anwenden können. Das Bewachungsunternehmen stellt sicher, dass im Rahmen der Grundschulung gemäß Nummer 11 dieser Anlage die verschiedenen technischen Abwehrmöglichkeiten unterrichtet werden. Hierbei sollen die jeweils aktuellen internationalen Empfehlungen zum Schutz gegen Piraterie auf Hoher See und zu dem Verhalten im Falle von Angriffen Grundlage sein. Die Wachpersonen müssen über die korrekte Bedienung und Anbringung von technischen Sicherungsmaßnahmen unterrichtet werden. Wirkweisen, Möglichkeiten der Anwendung und Grenzen der Maßnahmen müssen bekannt sein, um ein wirksames Schutzkonzept für ein Seeschiff zu erarbeiten und den Kapitän bei seiner Aufgabenerfüllung unterstützen zu können.
+13. Kenntnisse der spezifischen Taktik für das Einsatzverfahren auf See
 
-14. Kenntnisse der englischen Sprache Die Wachpersonen müssen über ausreichende englische Grundsprachkenntnisse verfügen, um sich an Bord des Seeschiffes insbesondere mit der Schiffsführung verständigen zu können. Die Englischkenntnisse des Einsatzleiters und seines Vertreters sollten sie zusätzlich in die Lage versetzen, mit militärischen Leitstellen und lokalen Behörden kommunizieren zu können. Die Sprachkenntnisse der Wachpersonen genügen den Anforderungen, wenn sie –bei klarer Standardsprache und vertrauten Dingen aus der Arbeit die Hauptpunkte verstehen können,–die meisten Situationen, denen man während eines Einsatzes begegnet, bewältigen können,–sich einfach und zusammenhängend über vertraute Themen und persönliche Interessengebiete äußern können und–über Erfahrungen und Ereignisse berichten, Absichten und persönliche Eindrücke beschreiben und zu Plänen und Ansichten kurze Begründungen oder Erklärungen geben können. bei klarer Standardsprache und vertrauten Dingen aus der Arbeit die Hauptpunkte verstehen können, die meisten Situationen, denen man während eines Einsatzes begegnet, bewältigen können, sich einfach und zusammenhängend über vertraute Themen und persönliche Interessengebiete äußern können und über Erfahrungen und Ereignisse berichten, Absichten und persönliche Eindrücke beschreiben und zu Plänen und Ansichten kurze Begründungen oder Erklärungen geben können.
+Erforderlich ist die Kenntnis der neuesten, an Bord von Seeschiffen verwendbaren Sicherheitsvorkehrungen und deren Wirksamkeit.
+
+Die Wachpersonen sollen die Möglichkeiten der technischen Sicherung eines Seeschiffes gegen Angriffe kennen und anwenden können. Das Bewachungsunternehmen stellt sicher, dass im Rahmen der Grundschulung gemäß Nummer 11 dieser Anlage die verschiedenen technischen Abwehrmöglichkeiten unterrichtet werden. Hierbei sollen die jeweils aktuellen internationalen Empfehlungen zum Schutz gegen Piraterie auf Hoher See und zu dem Verhalten im Falle von Angriffen Grundlage sein. Die Wachpersonen müssen über die korrekte Bedienung und Anbringung von technischen Sicherungsmaßnahmen unterrichtet werden. Wirkweisen, Möglichkeiten der Anwendung und Grenzen der Maßnahmen müssen bekannt sein, um ein wirksames Schutzkonzept für ein Seeschiff zu erarbeiten und den Kapitän bei seiner Aufgabenerfüllung unterstützen zu können.
+
+14. Kenntnisse der englischen Sprache
+
+Die Wachpersonen müssen über ausreichende englische Grundsprachkenntnisse verfügen, um sich an Bord des Seeschiffes insbesondere mit der Schiffsführung verständigen zu können. Die Englischkenntnisse des Einsatzleiters und seines Vertreters sollten sie zusätzlich in die Lage versetzen, mit militärischen Leitstellen und lokalen Behörden kommunizieren zu können.
+
+Die Sprachkenntnisse der Wachpersonen genügen den Anforderungen, wenn sie
+
+– bei klarer Standardsprache und vertrauten Dingen aus der Arbeit die Hauptpunkte verstehen können,
+
+– die meisten Situationen, denen man während eines Einsatzes begegnet, bewältigen können,
+
+– sich einfach und zusammenhängend über vertraute Themen und persönliche Interessengebiete äußern können und
+
+– über Erfahrungen und Ereignisse berichten, Absichten und persönliche Eindrücke beschreiben und zu Plänen und Ansichten kurze Begründungen oder Erklärungen geben können.

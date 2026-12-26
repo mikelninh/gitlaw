@@ -1,6 +1,4 @@
-# Verordnung zur Übertragung der Zuständigkeit für die Verfolgung und
-Ahndung bestimmter Ordnungswidrigkeiten nach § 37 Abs. 1 des
-Umweltauditgesetzes auf das Bundesverwaltungsamt
+# Verordnung zur Übertragung der Zuständigkeit für die Verfolgung und Ahndung bestimmter Ordnungswidrigkeiten nach § 37 Abs. 1 des Umweltauditgesetzes auf das Bundesverwaltungsamt
 
 **Abkürzung:** UAGOWiZustV
 **Ausfertigungsdatum:** 2004-04-05

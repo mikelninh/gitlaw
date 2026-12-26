@@ -2,7 +2,7 @@
 
 **Abkürzung:** ERVV
 **Ausfertigungsdatum:** 2017-11-24
-**Stand:** Zuletzt geändert durch Art. 6 G v. 22.12.2025 I Nr. 349
+**Stand:** Zuletzt geändert durch Art. 2 G v. 22.6.2026 I Nr. 192
 
 ---
 
@@ -20,13 +20,33 @@ Auf Grund
 
 – des § 52a Absatz 2 Satz 2 und Absatz 4 Nummer 3 der Finanzgerichtsordnung, der durch Artikel 6 Nummer 1 Buchstabe a des Gesetzes vom 10. Oktober 2013 (BGBl. I S. 3786) neu gefasst worden ist,
 
+jeweils in Verbindung mit Artikel 25 des Gesetzes zur Förderung des elektronischen Rechtsverkehrs mit den Gerichten vom 10. Oktober 2013 (BGBl. I S. 3786), und auf Grund
+
+– des § 14 Absatz 4 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit, der durch Artikel 13 Nummer 3 Buchstabe c des Gesetzes vom 5. Juli 2017 (BGBl. I S. 2208) geändert worden ist,
+
+– des § 81 Absatz 4 der Grundbuchordnung, der durch Artikel 1 Nummer 13 des Gesetzes vom 11. August 2009 (BGBl. I S. 2713) neu gefasst worden ist, und
+
+– des § 89 Absatz 4 der Schiffsregisterordnung, der durch Artikel 4 Absatz 5 Nummer 4 des Gesetzes vom 11. August 2009 (BGBl. I S. 2713) neu gefasst worden ist,
+
+verordnet die Bundesregierung:
+
 ## Kapitel 1: Allgemeine Vorschrift
 
 ### § 1 — Anwendungsbereich
 
-(1) Diese Verordnung gilt für die Übermittlung elektronischer Dokumente an die Gerichte der Länder und des Bundes sowie die Bearbeitung elektronischer Dokumente durch diese Gerichte nach § 130a der Zivilprozessordnung, § 46c des Arbeitsgerichtsgesetzes, § 65a des Sozialgerichtsgesetzes, § 55a der Verwaltungsgerichtsordnung und § 52a der Finanzgerichtsordnung. Sie gilt ferner nach Maßgabe des Kapitels 5 für die Übermittlung elektronischer Dokumente an Strafverfolgungsbehörden und Strafgerichte der Länder und des Bundes nach § 32a der Strafprozessordnung sowie die Bearbeitung elektronischer Dokumente.
+(1) Diese Verordnung gilt
+
+1. für die Übermittlung elektronischer Dokumente an die Gerichte der Länder und des Bundes nach § 130a der Zivilprozessordnung, § 46c des Arbeitsgerichtsgesetzes, § 65a des Sozialgerichtsgesetzes, § 55a der Verwaltungsgerichtsordnung und § 52a der Finanzgerichtsordnung sowie für die Eignung elektronischer Dokumente zur Bearbeitung durch die Gerichte,
+
+2. nach Maßgabe des Kapitels 5 für die Übermittlung elektronischer Dokumente an Strafverfolgungsbehörden und Strafgerichte der Länder und des Bundes nach § 32a der Strafprozessordnung sowie für die Eignung elektronischer Dokumente zur Bearbeitung durch Strafverfolgungsbehörden und Strafgerichte,
+
+3. nach Maßgabe des Kapitels 6 für die Übermittlung elektronischer Dokumente an die Notare nach den §§ 41a und 46 Absatz 2 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit,
+
+4. nach Maßgabe des Kapitels 7 für die Übermittlung elektronischer Dokumente an die Behörden und die Notare im Rahmen des elektronischen Notar-Verwaltungs-Austauschs.
 
 (2) Besondere bundesrechtliche Vorschriften über die Übermittlung elektronischer Dokumente und strukturierter maschinenlesbarer Datensätze bleiben unberührt.
+
+> § 1 Abs. 1 Nr. 4 Kursivdruck: Tritt gem Art. 20 Abs. 3 Nr. 2 Buchst. a G v. 22.6.2026 I Nr. 192 mWv 1.1.2027 in Kraft
 
 ## Kapitel 2: Technische Rahmenbedingungen des elektronischen Rechtsverkehrs
 
@@ -174,6 +194,8 @@ Wird glaubhaft gemacht, dass die nach § 5 Absatz 1 Nummer 3 bekanntgemachten H�
 
 5. eine in öffentlich beglaubigter Form abgegebene Erklärung über den Namen und die Anschrift des Postfachinhabers sowie die eindeutige Bezeichnung des Postfachs.
 
+Eine nach Satz 2 Nummer 5 angegebene geschäftliche Anschrift ist durch eine Bescheinigung nach § 21 Absatz 1 der Bundesnotarordnung, einen amtlichen Registerausdruck oder eine beglaubigte Registerabschrift nachzuweisen. Geht eine angegebene geschäftliche Anschrift nicht aus einem öffentlichen Register hervor, so stellt die Stelle nach Absatz 1 diese durch geeignete Maßnahmen fest. Die Übermittlung von Daten nach Satz 2 Nummer 3 bis 5 an die in Absatz 1 genannte öffentlich-rechtliche Stelle erfolgt in strukturierter maschinenlesbarer Form. Im Fall des Satzes 2 Nummer 5 ist der öffentlich-rechtlichen Stelle zusätzlich eine öffentlich beglaubigte elektronische Abschrift der Erklärung zu übermitteln.
+
 (3) Der Postfachinhaber hat sich beim Versand eines elektronischen Dokuments zu authentisieren durch
 
 1. den elektronischen Identitätsnachweis nach § 18 des Personalausweisgesetzes, nach § 12 des eID-Karte-Gesetzes oder nach § 78 Absatz 5 des Aufenthaltsgesetzes,
@@ -208,9 +230,29 @@ Wird glaubhaft gemacht, dass die nach § 5 Absatz 1 Nummer 3 bekanntgemachten H�
 
 (1) Zur Auffindbarkeit und Adressierung eines Postfachinhabers dürfen folgende personenbezogene Daten im sicheren elektronischen Verzeichnis (§ 10 Absatz 1 Nummer 3 und § 13 Absatz 3 Satz 1) gespeichert und aus dem Verzeichnis abgerufen werden:
 
-1. bei einer natürlichen Person: a)Vor- und Nachname,b)Anschrift,c)Staat,d)Nutzer-ID,e)Verschlüsselungszertifikat; Vor- und Nachname, Anschrift, Staat, Nutzer-ID, Verschlüsselungszertifikat;
+1. bei einer natürlichen Person:
 
-2. bei einer juristischen Person: a)Name,b)Anschrift des Sitzes,c)Staat,d)Nutzer-ID,e)Verschlüsselungszertifikat. Name, Anschrift des Sitzes, Staat, Nutzer-ID, Verschlüsselungszertifikat.
+a) Vor- und Nachname,
+
+b) Anschrift,
+
+c) Staat,
+
+d) Nutzer-ID,
+
+e) Verschlüsselungszertifikat;
+
+2. bei einer juristischen Person:
+
+a) Name,
+
+b) Anschrift des Sitzes,
+
+c) Staat,
+
+d) Nutzer-ID,
+
+e) Verschlüsselungszertifikat.
 
 (2) Für die Verarbeitung personenbezogener Daten im sicheren elektronischen Verzeichnis verantwortlich nach Artikel 4 Nummer 7 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2; L 74 vom 4.3.2021, S. 35) sind die Stellen, in deren Auftrag das sichere elektronische Verzeichnis betrieben wird.
 
@@ -239,3 +281,41 @@ Die Kapitel 2 bis 4 gelten im Bereich des elektronischen Rechtsverkehrs mit Stra
 ### Schlussformel
 
 Der Bundesrat hat zugestimmt.
+
+## Kapitel 6: Elektronischer Rechtsverkehr zwischen Gerichten und Notaren zur Genehmigung notarieller Rechtsgeschäfte
+
+### § 16 — Übermittlung der Anträge an das Gericht
+
+(1) Das elektronische Dokument, mit dem ein Notar bei einem Gericht die Genehmigung eines Rechtsgeschäfts beantragt, ist als strukturierter maschinenlesbarer Datensatz im Dateiformat XML zu übermitteln, der den nach § 5 Absatz 1 Nummer 2 und 6 bekanntgemachten Definitions- oder Schemadateien und technischen Eigenschaften entspricht. Der Datensatz muss mindestens die folgenden Angaben enthalten:
+
+1. die Angaben nach § 2 Absatz 3,
+
+2. den Namen und den Amtssitz des Notars,
+
+3. die Urkundenverzeichnisnummer und das Datum der Urkunde und
+
+4. den Antrag auf Genehmigung.
+
+(2) Für die Übermittlung der Abschrift einer Urkunde durch den Notar an ein Gericht im Zusammenhang mit einem Antrag nach Absatz 1 gelten § 2 Absatz 1 und 2 sowie die §§ 3 bis 5 entsprechend.
+
+(3) Ist die Übermittlung der in den Absätzen 1 und 2 genannten Dokumente als elektronische Dokumente aus technischen Gründen vorübergehend nicht möglich, so sind sie in Papierform zu übermitteln. Auf Anforderung sind sie als elektronische Dokumente nachzureichen.
+
+### § 17 — Übermittlung der Genehmigungsbeschlüsse und Rechtskraftzeugnisse an den Notar
+
+(1) Für die als elektronische Dokumente übermittelten Genehmigungsbeschlüsse, Negativatteste und Rechtskraftzeugnisse nach den §§ 41a und 46 Absatz 2 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit gelten die §§ 2 bis 5 mit der Maßgabe nach Absatz 2 entsprechend.
+
+(2) Der Datensatz nach § 2 Absatz 3 muss mindestens folgende Angaben enthalten:
+
+1. den Namen und den Amtssitz des Notars,
+
+2. die Urkundenverzeichnisnummer und das Datum der Urkunde,
+
+3. das ausstellende Gericht und die ausstellenden Personen,
+
+4. das Datum und das Aktenzeichen des Beschlusses,
+
+5. die Sachentscheidung und
+
+6. die Angabe, ob formelle Rechtskraft eingetreten ist.
+
+(3) Ist die Übermittlung der in Absatz 1 genannten Dokumente als elektronische Dokumente aus technischen Gründen vorübergehend nicht möglich, so sind sie in Papierform zu übermitteln. Auf Anforderung sind sie als elektronische Dokumente nachzureichen.

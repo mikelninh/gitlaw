@@ -27,13 +27,23 @@ Diese Verordnung regelt
 
 Im Sinne dieser Verordnung ist oder sind:
 
-1. „Energieversorgungsunternehmen“ a)ein Elektrizitätsversorgungsunternehmen im Sinne von § 2 Nummer 6 des Strompreisbremsegesetzes oderb)ein Lieferant im Sinne von § 2 Nummer 9 des Erdgas-Wärme-Preisbremsengesetzes; ein Elektrizitätsversorgungsunternehmen im Sinne von § 2 Nummer 6 des Strompreisbremsegesetzes oder ein Lieferant im Sinne von § 2 Nummer 9 des Erdgas-Wärme-Preisbremsengesetzes;
+1. „Energieversorgungsunternehmen“
 
-2. „Letztverbraucher“ ein Letztverbraucher im Sinne von § 2 Nummer 12 des Strompreisbremsegesetzes oder ein Letztverbraucher im Sinne von § 2 Nummer 8 des Erdgas-Wärme-Preisbremsengesetzes;
+a) ein Elektrizitätsversorgungsunternehmen im Sinne von § 2 Nummer 6 des Strompreisbremsegesetzes oder
 
-3. „Kunde“ ein Kunde im Sinne von § 2 Nummer 7 des Erdgas-Wärme-Preisbremsengesetzes;
+b) ein Lieferant im Sinne von § 2 Nummer 9 des Erdgas-Wärme-Preisbremsengesetzes;
 
-4. „überzahlte Entlastungen“ der Teil aller auf Basis des Strompreisbremsegesetzes und des Erdgas-Wärme-Preisbremsengesetzes an einen Letztverbraucher oder einen Kunden sowie die hiermit verbundenen Unternehmen gewährten Entlastungen, der die von der Prüfbehörde nach § 11 Absatz 1 oder § 11a Absatz 1 des Strompreisbremsegesetzes oder nach § 19 Absatz 1 des Erdgas-Wärme-Preisbremsengesetzes festgestellten absoluten oder relativen Höchstgrenzen überschreitet.
+2. „Letztverbraucher“
+
+ein Letztverbraucher im Sinne von § 2 Nummer 12 des Strompreisbremsegesetzes oder ein Letztverbraucher im Sinne von § 2 Nummer 8 des Erdgas-Wärme-Preisbremsengesetzes;
+
+3. „Kunde“
+
+ein Kunde im Sinne von § 2 Nummer 7 des Erdgas-Wärme-Preisbremsengesetzes;
+
+4. „überzahlte Entlastungen“
+
+der Teil aller auf Basis des Strompreisbremsegesetzes und des Erdgas-Wärme-Preisbremsengesetzes an einen Letztverbraucher oder einen Kunden sowie die hiermit verbundenen Unternehmen gewährten Entlastungen, der die von der Prüfbehörde nach § 11 Absatz 1 oder § 11a Absatz 1 des Strompreisbremsegesetzes oder nach § 19 Absatz 1 des Erdgas-Wärme-Preisbremsengesetzes festgestellten absoluten oder relativen Höchstgrenzen überschreitet.
 
 ## Abschnitt 2: Rückforderung überzahlter Entlastungen durch Energieversorgungsunternehmen
 
@@ -55,9 +65,23 @@ Der Rückforderungsanspruch des Energieversorgungsunternehmens gegen einen Letzt
 
 (1) Der Forderungsübergang auf den Bund nach § 5 setzt voraus, dass das Energieversorgungsunternehmen bis zum Ablauf des 28. Februar 2025
 
-1. an die Prüfbehörde Kopien der Dokumente übermittelt, mit denen es a)den Letztverbraucher oder den Kunden nach § 3 Satz 1 bis zum Ablauf des 30. Juni 2024 zur Rückzahlung der überzahlten Entlastungen in Textform aufgefordert hat undb)bei Nichtzahlung auf die Aufforderung nach § 3 Satz 1 den Letztverbraucher oder Kunden bis spätestens zum Ablauf des 30. September 2024 ein erstes Mal und bis spätestens zum Ablauf des 30. November 2024 ein zweites Mal in Textform gemahnt hat und im Rahmen beider Mahnungen auf die Möglichkeit eines Forderungsübergangs nach § 5 hingewiesen hat, den Letztverbraucher oder den Kunden nach § 3 Satz 1 bis zum Ablauf des 30. Juni 2024 zur Rückzahlung der überzahlten Entlastungen in Textform aufgefordert hat und bei Nichtzahlung auf die Aufforderung nach § 3 Satz 1 den Letztverbraucher oder Kunden bis spätestens zum Ablauf des 30. September 2024 ein erstes Mal und bis spätestens zum Ablauf des 30. November 2024 ein zweites Mal in Textform gemahnt hat und im Rahmen beider Mahnungen auf die Möglichkeit eines Forderungsübergangs nach § 5 hingewiesen hat,
+1. an die Prüfbehörde Kopien der Dokumente übermittelt, mit denen es
 
-2. gegenüber der Prüfbehörde in Textform versichert, a)dass es wegen des Rückforderungsanspruchs nicht Klage erhoben und nicht den Erlass eines Mahnbescheids beantragt hat,b)in welcher Höhe der Rückforderungsanspruch noch besteht,c)dass der Rückforderungsanspruch nicht mit Rechten Dritter belastet ist,d)dass es mit Blick auf den Rückforderungsanspruch verfügungsbefugt ist unde)dass es mit Blick auf den Rückforderungsanspruch noch nicht mit dem regelzonenverantwortlichen Übertragungsnetzbetreiber hinsichtlich seiner Erstattungsansprüche oder Vorauszahlungsansprüche nach § 20 oder § 22a des Strompreisbremsegesetzes endabgerechnet oder mit dem Beauftragten hinsichtlich seiner Erstattungsansprüche oder Vorauszahlungsansprüche nach § 31 oder § 32 des Erdgas-Wärme-Preisbremsengesetzes nach § 34 Absatz 1 oder Absatz 3 des Erdgas-Wärme-Preisbremsengesetzes endabgerechnet hat. dass es wegen des Rückforderungsanspruchs nicht Klage erhoben und nicht den Erlass eines Mahnbescheids beantragt hat, in welcher Höhe der Rückforderungsanspruch noch besteht, dass der Rückforderungsanspruch nicht mit Rechten Dritter belastet ist, dass es mit Blick auf den Rückforderungsanspruch verfügungsbefugt ist und dass es mit Blick auf den Rückforderungsanspruch noch nicht mit dem regelzonenverantwortlichen Übertragungsnetzbetreiber hinsichtlich seiner Erstattungsansprüche oder Vorauszahlungsansprüche nach § 20 oder § 22a des Strompreisbremsegesetzes endabgerechnet oder mit dem Beauftragten hinsichtlich seiner Erstattungsansprüche oder Vorauszahlungsansprüche nach § 31 oder § 32 des Erdgas-Wärme-Preisbremsengesetzes nach § 34 Absatz 1 oder Absatz 3 des Erdgas-Wärme-Preisbremsengesetzes endabgerechnet hat.
+a) den Letztverbraucher oder den Kunden nach § 3 Satz 1 bis zum Ablauf des 30. Juni 2024 zur Rückzahlung der überzahlten Entlastungen in Textform aufgefordert hat und
+
+b) bei Nichtzahlung auf die Aufforderung nach § 3 Satz 1 den Letztverbraucher oder Kunden bis spätestens zum Ablauf des 30. September 2024 ein erstes Mal und bis spätestens zum Ablauf des 30. November 2024 ein zweites Mal in Textform gemahnt hat und im Rahmen beider Mahnungen auf die Möglichkeit eines Forderungsübergangs nach § 5 hingewiesen hat,
+
+2. gegenüber der Prüfbehörde in Textform versichert,
+
+a) dass es wegen des Rückforderungsanspruchs nicht Klage erhoben und nicht den Erlass eines Mahnbescheids beantragt hat,
+
+b) in welcher Höhe der Rückforderungsanspruch noch besteht,
+
+c) dass der Rückforderungsanspruch nicht mit Rechten Dritter belastet ist,
+
+d) dass es mit Blick auf den Rückforderungsanspruch verfügungsbefugt ist und
+
+e) dass es mit Blick auf den Rückforderungsanspruch noch nicht mit dem regelzonenverantwortlichen Übertragungsnetzbetreiber hinsichtlich seiner Erstattungsansprüche oder Vorauszahlungsansprüche nach § 20 oder § 22a des Strompreisbremsegesetzes endabgerechnet oder mit dem Beauftragten hinsichtlich seiner Erstattungsansprüche oder Vorauszahlungsansprüche nach § 31 oder § 32 des Erdgas-Wärme-Preisbremsengesetzes nach § 34 Absatz 1 oder Absatz 3 des Erdgas-Wärme-Preisbremsengesetzes endabgerechnet hat.
 
 (2) Hat das Energieversorgungsunternehmen die Angaben nach Absatz 1 vollständig und fristgerecht und in der vorgeschrieben Form bei der Prüfbehörde eingereicht und ist der Forderungsübergang nicht nach § 7 ausgeschlossen, bestätigt die Prüfbehörde dem Energieversorgungsunternehmen innerhalb eines Monats nach Zugang der Angaben nach Absatz 1 in Textform, dass die Voraussetzungen für den Anspruchsübergang vorliegen.
 

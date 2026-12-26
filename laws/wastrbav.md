@@ -36,11 +36,15 @@ Die Generaldirektion Wasserstraßen und Schifffahrt verordnet
 
 2. bundeseigene Ufergrundstücke und Betriebswege außerhalb ihrer Zweckbestimmung, insbesondere durch Befahren mit Kraftfahrzeugen einschließlich Krafträdern, Kleinkrafträdern und Mobilitätshilfen, durch Abstellen von Fahrzeugen aller Art, Zelten, Viehtreiben, Reiten oder durch Entzünden von Feuer
 
+zu benutzen (Benutzungsverbot). Ausgenommen von dem Benutzungsverbot sind das Betreten der bundeseigenen Ufergrundstücke und Betriebswege durch Fußgänger und das Befahren der Betriebswege mit Fahrrädern. Handlungen im Sinne des Satzes 2 geschehen jeweils auf eigene Gefahr.
+
 (2) Soweit der für die Schifffahrt erforderliche Zustand der Bundeswasserstraße gefährdet wird, kann abweichend von Absatz 1 Satz 2
 
 1. Fußgängern das Betreten bestimmter bundeseigener Ufergrundstücke oder Betriebswege sowie
 
 2. Radfahrern das Befahren bestimmter bundeseigener Ufergrundstücke oder Betriebswege
+
+verboten werden.
 
 (3) Das Benutzungsverbot nach Absatz 1 Satz 1 kann durch ein Schild nach dem Muster 1 der Anlage kenntlich gemacht werden. Erfolgt eine Kenntlichmachung nach Satz 1, ist unter dem Schild nach dem Muster 1 der Anlage ein weiteres Schild nach dem Muster 2 der Anlage mit der Aufschrift „Ufergrundstücke und Betriebswege frei für Fußgänger und Radfahrer auf eigene Gefahr“ anzubringen, soweit nicht Absatz 2 anzuwenden ist. Im Falle des Absatzes 2 Nummer 1 ist unter dem Schild nach dem Muster 1 der Anlage das Schild nach dem Muster 2 der Anlage mit der Aufschrift „Betriebswege frei für Radfahrer auf eigene Gefahr“ anzubringen. Im Falle des Absatzes 2 Nummer 2 ist unter dem Schild nach dem Muster 1 der Anlage das Schild nach dem Muster 2 der Anlage mit der Aufschrift „Ufergrundstücke und Betriebswege frei für Fußgänger auf eigene Gefahr“ anzubringen.
 
@@ -55,6 +59,8 @@ Die Generaldirektion Wasserstraßen und Schifffahrt verordnet
 1. durch Einzelgenehmigung und
 
 2. durch allgemeine Genehmigung für bestimmte Personengruppen oder bestimmte Benutzungsarten
+
+zugelassen werden.
 
 (2) Eine Einzelgenehmigung wird dem Antragsteller unter dem Vorbehalt des Widerrufs schriftlich erteilt. Die Genehmigung kann mit Nebenbestimmungen versehen werden. Der Inhaber der Genehmigung hat den Genehmigungsbescheid mitzuführen und auf Verlangen den mit strompolizeilichen Vollzugsaufgaben beauftragten Bediensteten der Wasserstraßen- und Schifffahrtsverwaltung des Bundes zwecks Überprüfung auszuhändigen.
 
@@ -73,6 +79,8 @@ Von den Benutzungsverboten nach § 2 Absatz 1 oder den besonderen Betretens- und
 1. bundeseigene Schifffahrts- und Betriebsanlagen einschließlich der Kabel, Leitungen, Schifffahrtszeichen, Liegestellen, Lagepunkte, Höhenfestpunkte, Vermessungspunkte, Kabelmarkierungszeichen oder sonstigen Zeichen und Einrichtungen, die zur Abgrenzung, Absperrung, Vermessung oder als Hinweis- oder Verbotsschilder dienen,
 
 2. Ufergrundstücke, insbesondere Uferbefestigungen, Uferbewuchs oder Anpflanzungen, sowie Betriebswege
+
+unbefugt zu zerstören, zu beschädigen, unbrauchbar zu machen, zu verändern oder zu entfernen.
 
 (2) Im Bereich der Schleusenkammern, auf Schleusenplattformen, Schleusenbrücken und Schleusenstegen sowie an Gefahrgutliegestellen sind das Rauchen und der Umgang mit offenem Feuer oder glühenden Stoffen verboten.
 
@@ -108,6 +116,8 @@ Schilder, die am 30. Juni 2016 aufgestellt sind, gelten neben den nach dieser Ve
 
 4. die Strompolizeiverordnung zum Schutz bundeseigener Schifffahrts- und Betriebsanlagen an Bundeswasserstraßen (Betriebsanlagenverordnung, BAVO) im Bereich der Wasser- und Schifffahrtsdirektion Süd vom 15. September 1993 (VkBl. 1993 S. 701)
 
+weiter anzuwenden.
+
 ### § 9 — Inkrafttreten, Außerkrafttreten
 
 (1) Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
@@ -122,4 +132,18 @@ Schilder, die am 30. Juni 2016 aufgestellt sind, gelten neben den nach dieser Ve
 
 4. die Strompolizeiverordnung zum Schutz bundeseigener Schifffahrts- und Betriebsanlagen an Bundeswasserstraßen (Betriebsanlagenverordnung, BAVO) im Bereich der Wasser- und Schifffahrtsdirektion Süd vom 15. September 1993 (VkBl. 1993 S. 701)
 
-### Anlage — (zu § 2 Absatz 3, § 3 Absatz 4 und § 5 Absatz 3)
+außer Kraft.
+
+### Anlage — (zu § 2 Absatz 3, § 3 Absatz 4 und § 5 Absatz 3) Schilder zur Kennzeichnung der Verbote
+
+(Fundstelle: VkBl. 2016, 437 – 438)
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]

@@ -37,7 +37,11 @@ Zuständige Behörde im Sinne des Artikels 10 der Verordnung (EU) 2017/821 ist d
 
 5. die erforderlichen Anordnungen und Maßnahmen treffen, um festzustellen, ob der betroffene Unionseinführer die ihm aufgegebenen Abhilfemaßnahmen angemessen und innerhalb des ihm vorgegebenen Zeitraums umgesetzt hat, oder
 
-6. dem betroffenen Unionseinführer nach Feststellung eines Verstoßes und Anordnung einer Abhilfemaßnahme zusätzlich aufgeben, a)auf seine Kosten innerhalb eines bestimmten Zeitraums erneut eine Prüfung durch einen unabhängigen Dritten nach Artikel 6 der Verordnung (EU) 2017/821 vornehmen zu lassen, bei der insbesondere die Umsetzung der Abhilfemaßnahme zu berücksichtigen ist, undb)der Bundesanstalt den Prüfbericht des unabhängigen Dritten zur erneuten Kontrolle zukommen zu lassen. auf seine Kosten innerhalb eines bestimmten Zeitraums erneut eine Prüfung durch einen unabhängigen Dritten nach Artikel 6 der Verordnung (EU) 2017/821 vornehmen zu lassen, bei der insbesondere die Umsetzung der Abhilfemaßnahme zu berücksichtigen ist, und der Bundesanstalt den Prüfbericht des unabhängigen Dritten zur erneuten Kontrolle zukommen zu lassen.
+6. dem betroffenen Unionseinführer nach Feststellung eines Verstoßes und Anordnung einer Abhilfemaßnahme zusätzlich aufgeben,
+
+a) auf seine Kosten innerhalb eines bestimmten Zeitraums erneut eine Prüfung durch einen unabhängigen Dritten nach Artikel 6 der Verordnung (EU) 2017/821 vornehmen zu lassen, bei der insbesondere die Umsetzung der Abhilfemaßnahme zu berücksichtigen ist, und
+
+b) der Bundesanstalt den Prüfbericht des unabhängigen Dritten zur erneuten Kontrolle zukommen zu lassen.
 
 (4) Die Bundesanstalt hat bei dem risikobasierten Ansatz zur Auswahl der zu kontrollierenden Unionseinführer nach Artikel 11 Absatz 2 der Verordnung (EU) 2017/821 insbesondere zu berücksichtigen
 
@@ -48,6 +52,8 @@ Zuständige Behörde im Sinne des Artikels 10 der Verordnung (EU) 2017/821 ist d
 3. ob die eingeführten Minerale und Metalle anderen Risiken in der Lieferkette unterfallen, die zu einer kritischen Einstufung im Sinne der Leitsätze der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung für die Erfüllung der Sorgfaltspflicht zur Förderung verantwortungsvoller Lieferketten für Minerale aus Konflikt- und Hochrisikogebieten führen.
 
 (5) Die Bundesanstalt hat einmal jährlich über die Umsetzung der Verordnung (EU) 2017/821 im jeweils vorausgegangenen Kalenderjahr zu berichten. Der Bericht soll auf festgestellte Verstöße und angeordnete Abhilfemaßnahmen hinweisen und diese erläutern, ohne die von den konkret genannten Abhilfemaßnahmen betroffenen Unionseinführer zu benennen. Der Bericht nach Satz 1 ist erstmals für das Jahr 2021 vorzulegen und auf der Webseite der Bundesanstalt zu veröffentlichen.
+
+Amtlicher Hinweis: Zu beziehen beim Bundesministerium für Wirtschaft und Energie, 11019 Berlin; auch zu beziehen über www.bmwi.de.
 
 ### § 4 — Datenübermittlung durch die Zollbehörden an die Bundesanstalt
 

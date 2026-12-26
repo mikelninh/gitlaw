@@ -57,6 +57,8 @@ Im Sinne dieser Verordnung ist oder sind:
 
 2. den Bio-Anteil an Zutaten und Erzeugnissen nach Maßgabe des § 8 zusätzlich auszeichnen, sofern eine Kennzeichnung nach Nummer 1 erfolgt.
 
+Der Unternehmer hat sicherzustellen, dass er im Zeitpunkt der Kennzeichnung nach Satz 1 Nummer 1 oder der zusätzlichen Auszeichnung nach Satz 1 Nummer 2 im Besitz eines gültigen Zertifikats nach § 13 Absatz 3 oder § 14 Absatz 1 Satz 3 ist.
+
 (2) Es ist verboten, Zutaten und Erzeugnisse in anderer als der in Absatz 1 Nummer 1 bezeichneten Weise zu kennzeichnen.
 
 (3) Kindertageseinrichtungen und Schulen, in denen Erzeugnisse selbst, vor Ort, in eigenen Küchen und für den Eigenbedarf zubereitet werden, unterliegen der Zertifizierungspflicht nach Absatz 1 Satz 2 nur, wenn sie für die Auszeichnung ihres Bio-Anteils das Kennzeichen nach § 8 Absatz 2 verwenden. Die Kennzeichnung gemäß § 4 Absatz 1 sowie die Auszeichnung nach § 8 Absatz 1 darf auch ohne diese Zertifizierung verwendet werden. Im Fall einer Kennzeichnung gemäß § 4 Absatz 1 gelten die Vorgaben des § 4 Absatz 2, der §§ 6 und 11 sowie die Unternehmerpflichten nach § 10 nicht.
@@ -65,15 +67,25 @@ Im Sinne dieser Verordnung ist oder sind:
 
 (1) Ein Unternehmer darf Zutaten und Erzeugnisse unbeschadet der weiteren Anforderungen nach Absatz 2 Satz 1 nur dann
 
-1. als ökologisch/biologisch kennzeichnen, wenn er diese Zutaten und Erzeugnisse a)als nach Artikel 30 Absatz 1 der Verordnung (EU) 2018/848 gekennzeichnete Ware bezogen hat oderb)im eigenen landwirtschaftlichen Unternehmen, das nach Artikel 35 Absatz 1 der Verordnung (EU) 2018/848 zertifiziert ist, ökologisch/biologisch, ausgenommen während des Umstellungszeitraums nach Artikel 10 der Verordnung (EU) 2018/848, produziert hat, als nach Artikel 30 Absatz 1 der Verordnung (EU) 2018/848 gekennzeichnete Ware bezogen hat oder im eigenen landwirtschaftlichen Unternehmen, das nach Artikel 35 Absatz 1 der Verordnung (EU) 2018/848 zertifiziert ist, ökologisch/biologisch, ausgenommen während des Umstellungszeitraums nach Artikel 10 der Verordnung (EU) 2018/848, produziert hat,
+1. als ökologisch/biologisch kennzeichnen, wenn er diese Zutaten und Erzeugnisse
 
-2. als Umstellungsprodukt kennzeichnen, wenn er diese Zutaten und Erzeugnisse a)als nach Artikel 30 Absatz 3 Unterabsatz 2 der Verordnung (EU) 2018/848 gekennzeichnete Ware bezogen hat oderb)im eigenen landwirtschaftlichen Unternehmen, das nach Artikel 35 Absatz 1 der Verordnung (EU) 2018/848 zertifiziert ist, ökologisch/biologisch während des Umstellungszeitraums nach Artikel 10 der Verordnung (EU) 2018/848 produziert hat. als nach Artikel 30 Absatz 3 Unterabsatz 2 der Verordnung (EU) 2018/848 gekennzeichnete Ware bezogen hat oder im eigenen landwirtschaftlichen Unternehmen, das nach Artikel 35 Absatz 1 der Verordnung (EU) 2018/848 zertifiziert ist, ökologisch/biologisch während des Umstellungszeitraums nach Artikel 10 der Verordnung (EU) 2018/848 produziert hat.
+a) als nach Artikel 30 Absatz 1 der Verordnung (EU) 2018/848 gekennzeichnete Ware bezogen hat oder
+
+b) im eigenen landwirtschaftlichen Unternehmen, das nach Artikel 35 Absatz 1 der Verordnung (EU) 2018/848 zertifiziert ist, ökologisch/biologisch, ausgenommen während des Umstellungszeitraums nach Artikel 10 der Verordnung (EU) 2018/848, produziert hat,
+
+2. als Umstellungsprodukt kennzeichnen, wenn er diese Zutaten und Erzeugnisse
+
+a) als nach Artikel 30 Absatz 3 Unterabsatz 2 der Verordnung (EU) 2018/848 gekennzeichnete Ware bezogen hat oder
+
+b) im eigenen landwirtschaftlichen Unternehmen, das nach Artikel 35 Absatz 1 der Verordnung (EU) 2018/848 zertifiziert ist, ökologisch/biologisch während des Umstellungszeitraums nach Artikel 10 der Verordnung (EU) 2018/848 produziert hat.
 
 (2) Ein Unternehmer darf eine Zutat oder ein Erzeugnis nur dann mit Bezug auf die ökologische/biologische Produktion kennzeichnen, wenn er die gleiche Zutat oder das gleiche Erzeugnis aus nichtökologischer/nichtbiologischer Produktion nicht am selben Tag in derselben oder für dieselbe Betriebseinheit
 
 1. verwendet oder verwenden lässt und
 
 2. lagert oder lagern lässt.
+
+Satz 1 Nummer 2 gilt nicht, solange der Unternehmer die zusätzlichen Aufzeichnungspflichten nach § 11 Absatz 2 erfüllt.
 
 ### § 5 — Gestaltung der Kennzeichnung
 
@@ -119,6 +131,8 @@ Im Sinne dieser Verordnung ist oder sind:
 
 3. dritte Kategorie bei einem Bio-Anteil von 90 bis 100 Prozent.
 
+Der Bio-Anteil ist kaufmännisch auf ganze Zahlen zu runden.
+
 (3) Das AHV-Kennzeichen hat sich nach der Maßgabe des Musters und der technischen Beschreibung der Anlage 1 zu richten. Das Weglassen oder Hinzufügen von Bestandteilen oder sonstige Änderungen der Kennzeichnung sind verboten.
 
 (4) Es ist verboten,
@@ -143,6 +157,8 @@ Im Sinne dieser Verordnung ist oder sind:
 
 2. zur Einordnung in eine andere Auszeichnungskategorie führt oder der untere Schwellenwert der ersten Kategorie nicht mehr erreicht wird.
 
+Die Mitteilung hat unverzüglich nach Ablauf des Monats zu erfolgen. Die Kontrollstelle hat die Verringerung zu überprüfen und für den festgestellten Bio-Anteil ein aktualisiertes Zertifikat auszustellen.
+
 ## Abschnitt 3: Unternehmerpflichten
 
 ### § 10 — Allgemeine Pflichten der Unternehmer
@@ -157,6 +173,8 @@ Im Sinne dieser Verordnung ist oder sind:
 
 3. die Beschreibung der Tätigkeiten seiner Betriebseinheiten.
 
+Die Sätze 1 bis 3 gelten nicht für Unternehmer nach § 3 Absatz 3.
+
 (3) Ein Unternehmer muss sich vor Warenannahme über den Zertifizierungsstatus seiner Lieferanten informieren. Satz 1 gilt nicht beim Einkauf im Lebensmitteleinzelhandel und vergleichbaren Einkaufsstätten, auf Märkten, in Hofläden oder bei einem Bezug von Zutaten aus dem eigenen landwirtschaftlichen Unternehmen.
 
 (4) Der Unternehmer hat sicherzustellen, dass die ökologischen/biologischen Zutaten und Erzeugnisse, die Umstellungsprodukte sowie die nicht ökologischen/nicht biologischen Zutaten und Erzeugnisse im Lager eindeutig voneinander getrennt und als solche erkennbar sind und jedes Vertauschen ausgeschlossen ist. Ausgenommen von dieser Pflicht sind Unternehmer nach § 3 Absatz 3.
@@ -167,13 +185,21 @@ Im Sinne dieser Verordnung ist oder sind:
 
 2. die Kontrollstelle gewechselt hat.
 
+Im Fall von Satz 1 Nummer 2 hat der Unternehmer den Namen und die Anschrift der neuen Kontrollstelle anzuzeigen.
+
 ### § 11 — Aufzeichnungspflichten bei Kennzeichnung nach § 4
 
 (1) Sofern ein Unternehmer Zutaten oder Erzeugnisse nach § 4 kennzeichnet, hat er schriftlich oder elektronisch Folgendes aufzuzeichnen:
 
 1. den Namen und die Anschrift jedes Lieferanten oder der sonstigen Bezugsquellen,
 
-2. die Art, die Menge und den Zeitpunkt der von der Betriebseinheit bezogenen a)ökologischen/biologischen Zutaten und Erzeugnisse,b)Zutaten und Erzeugnisse aus der Umstellung auf die ökologische Produktion undc)nicht ökologischen/nicht biologischen Zutaten und Erzeugnisse. ökologischen/biologischen Zutaten und Erzeugnisse, Zutaten und Erzeugnisse aus der Umstellung auf die ökologische Produktion und nicht ökologischen/nicht biologischen Zutaten und Erzeugnisse.
+2. die Art, die Menge und den Zeitpunkt der von der Betriebseinheit bezogenen
+
+a) ökologischen/biologischen Zutaten und Erzeugnisse,
+
+b) Zutaten und Erzeugnisse aus der Umstellung auf die ökologische Produktion und
+
+c) nicht ökologischen/nicht biologischen Zutaten und Erzeugnisse.
 
 (2) Sofern ein Unternehmer zeitgleich in derselben Betriebseinheit gleiche Zutaten oder Erzeugnisse aus ökologischer/biologischer Produktion und aus nicht ökologischer/nicht biologischer Produktion lagert, hat er sicherzustellen, dass Art und Anzahl der ausgegebenen Speisen und Getränke aus der Buchführung hervorgehen. Eine Warenflussdokumentation ist nicht erforderlich.
 
@@ -208,6 +234,8 @@ Im Sinne dieser Verordnung ist oder sind:
 1. als Zertifikat mit Auszeichnung des Bio-Anteils entsprechend den Anforderungen des § 8 Absatz 2 oder
 
 2. als Zertifikat ohne Auszeichnung des Bio-Anteils.
+
+Das Zertifikat hat sich nach der Maßgabe des Musters der Anlage 2 zu richten. Das Weglassen oder Hinzufügen von Bestandteilen oder sonstige Änderungen des Zertifikates sind verboten.
 
 (4) Kontrollen haben als Vor-Ort-Kontrollen stattzufinden. Abweichend von Satz 1 können Kontrollen, die nur der Überprüfung des Bio-Anteils dienen, als Verwaltungskontrollen und mit Ankündigung erfolgen.
 
@@ -257,6 +285,8 @@ Im Sinne dieser Verordnung ist oder sind:
 
 2. geeignete Maßnahmen zu verhängen, um zu gewährleisten, dass der Unternehmer den Verstoß beendet und dass er erneute Verstöße dieser Art verhindert.
 
+Darüber hinaus kann die Kontrollstelle Nachkontrollen durchführen.
+
 (2) Erhält die zuständige Behörde, insbesondere aufgrund einer Unterrichtung einer Kontrollstelle nach § 5 Absatz 3 Satz 2 des Öko-Landbau-Gesetzes, davon Kenntnis, dass ein Unternehmer Zutaten oder Erzeugnisse unzutreffend mit Bezug auf die ökologische/biologische Produktion gekennzeichnet hat oder eine unzutreffende Auszeichnungskategorie nutzt und dieser Verstoß nicht nur geringfügig ist oder der Unternehmer den Maßnahmen der Kontrollstelle nach Absatz 1 nicht Folge leistet, kann sie
 
 1. dem Unternehmer die Kennzeichnung von Zutaten und Erzeugnissen mit Bezug auf die ökologische/biologische Produktion für einen bestimmten Zeitraum ganz oder teilweise untersagen und
@@ -285,18 +315,128 @@ Ordnungswidrig im Sinne des § 13 Absatz 2 Nummer 5 des Öko-Landbaugesetzes han
 
 6. entgegen § 16 Absatz 1 den Zugang zu einer Betriebsstätte nicht gewährt, eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt oder eine Unterlage nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vorlegt.
 
-### Anlage 1 — (zu § 8 Absatz 2 und 3)
+### Anlage 1 — (zu § 8 Absatz 2 und 3) AHV-Kennzeichen in 3 Kategorien
+
+(Fundstelle: BGBl. 2023 I Nr. 265, S. 10 - 13)
 
 Das AHV-Kennzeichen ist vorzugsweise in Farbe auszuführen. Im Bedarfsfall kann es in Schwarz-Weiß ausgeführt werden.
 
-1. Das AHV-Kennzeichen muss den nachstehenden Mustern entsprechen: a)Muster Kategorie „90–100“b)Muster Kategorie „50–89“c)Muster Kategorie „20–49“ Muster Kategorie „90–100“ Muster Kategorie „50–89“ Muster Kategorie „20–49“
+Kennzeichnung in 3 Kategorien in Farbe
 
-2. Technische Beschreibung der Kennzeichnung nach § 8 Absatz 2: a)FarbenDie Kennzeichnung kann je nach Anwendung mit Sonderfarbe (Pantone) oder vierfarbig (CMYK) umgesetzt werden. Je nach verwendetem Muster ist in den entsprechenden Farben zu drucken: aa)Muster „90–100“: Farbe Gold (Druck-Farbwert Pantone 8661 C, Druck-Farbwerte CMYK: C=25%, M=29%, Y=81%, K=9%)bb)Muster „50–89“: Farbe Silber (Druck-Farbwert Pantone 8001 C, Druck-Farbwerte CMYK: C=31%, M=25%, Y=25%, K=24%)cc)Muster „20–49“: Farbe Bronze (Druck-Farbwert Pantone 8582 C, Druck-Farbwerte CMYK: C=30%, M=51%, Y=72%, K=26%).Der Schriftzug „Bio“, die Prozentangabe sowie Gabel und Messer sind in weiß auszuführen.Das Kennzeichen ist auf weißem Grund zu drucken.b)AusgestaltungDas Kennzeichen ist kreisrund zu gestalten. Innerhalb des Kreises hat linksseitig horizontal das Wort „Bio“ zu stehen. Unter „Bio“ hat eine der drei Kategorien zu stehen: 1.„90–100 %“2.„50–89 %“3.„20–49 %“.Rechtsseitig sind Gabel und Messer abzubilden.c)GrößeDas AHV-Kennzeichen muss eine Mindesthöhe von 20 mm und eine Mindestbreite von 20 mm haben, das Verhältnis Höhe/Breite beträgt stets 1:1.d)DrehungEine Drehung des Kennzeichens ist nicht zulässig.e)Größen und RaumverhältnisDas Größenverhältnis und das räumliche Verhältnis der Wort- und der Grafikbestandteile der Kennzeichnung zueinander darf nicht verändert werden.f)SchutzzoneDas Kennzeichen verfügt über eine Schutzzone, in der kein anderes Element platziert werden darf. Die Schutzzone ergibt sich aus der Größe des Kennzeichenkreises und muss mindestens einem Drittel des Durchmessers des Kreises entsprechen, sodass ausreichend Platz um das Kennzeichen herum gewährleistet wird. Farben Die Kennzeichnung kann je nach Anwendung mit Sonderfarbe (Pantone) oder vierfarbig (CMYK) umgesetzt werden. Je nach verwendetem Muster ist in den entsprechenden Farben zu drucken: aa)Muster „90–100“: Farbe Gold (Druck-Farbwert Pantone 8661 C, Druck-Farbwerte CMYK: C=25%, M=29%, Y=81%, K=9%)bb)Muster „50–89“: Farbe Silber (Druck-Farbwert Pantone 8001 C, Druck-Farbwerte CMYK: C=31%, M=25%, Y=25%, K=24%)cc)Muster „20–49“: Farbe Bronze (Druck-Farbwert Pantone 8582 C, Druck-Farbwerte CMYK: C=30%, M=51%, Y=72%, K=26%).Der Schriftzug „Bio“, die Prozentangabe sowie Gabel und Messer sind in weiß auszuführen. Muster „90–100“: Farbe Gold (Druck-Farbwert Pantone 8661 C, Druck-Farbwerte CMYK: C=25%, M=29%, Y=81%, K=9%) Muster „50–89“: Farbe Silber (Druck-Farbwert Pantone 8001 C, Druck-Farbwerte CMYK: C=31%, M=25%, Y=25%, K=24%) Muster „20–49“: Farbe Bronze (Druck-Farbwert Pantone 8582 C, Druck-Farbwerte CMYK: C=30%, M=51%, Y=72%, K=26%). Das Kennzeichen ist auf weißem Grund zu drucken. Ausgestaltung Das Kennzeichen ist kreisrund zu gestalten. Innerhalb des Kreises hat linksseitig horizontal das Wort „Bio“ zu stehen. Unter „Bio“ hat eine der drei Kategorien zu stehen: 1.„90–100 %“2.„50–89 %“3.„20–49 %“.Rechtsseitig sind Gabel und Messer abzubilden. „90–100 %“ „50–89 %“ „20–49 %“. Größe Das AHV-Kennzeichen muss eine Mindesthöhe von 20 mm und eine Mindestbreite von 20 mm haben, das Verhältnis Höhe/Breite beträgt stets 1:1. Drehung Eine Drehung des Kennzeichens ist nicht zulässig. Größen und Raumverhältnis Das Größenverhältnis und das räumliche Verhältnis der Wort- und der Grafikbestandteile der Kennzeichnung zueinander darf nicht verändert werden. Schutzzone Das Kennzeichen verfügt über eine Schutzzone, in der kein anderes Element platziert werden darf. Die Schutzzone ergibt sich aus der Größe des Kennzeichenkreises und muss mindestens einem Drittel des Durchmessers des Kreises entsprechen, sodass ausreichend Platz um das Kennzeichen herum gewährleistet wird.
+1. Das AHV-Kennzeichen muss den nachstehenden Mustern entsprechen:
 
-1. Das AHV-Kennzeichen muss den nachstehenden Mustern entsprechen: a)Muster Kategorie „90–100“b)Muster Kategorie „50–89“c)Muster Kategorie „20–49“ Muster Kategorie „90–100“ Muster Kategorie „50–89“ Muster Kategorie „20–49“
+a) Muster Kategorie „90–100“
 
-2. Technische Beschreibung der Kennzeichnung nach § 8 Absatz 2: a)FarbenDie Kennzeichnung hat zweifarbig zu sein. Das kreisrunde Element ist in schwarz zu drucken (Schwarz-Anteil: black = 100 %).Der Schriftzug „Bio“, die Prozentangabe sowie Gabel und Messer sind in weiß auszuführen.b)Ausgestaltung, Größe, Drehung, Größen und Raumverhältnis, SchutzzoneDie technische Beschreibung der „Kennzeichnung in Farbe“ Nummer 2b bis f gilt entsprechend. Farben Die Kennzeichnung hat zweifarbig zu sein. Das kreisrunde Element ist in schwarz zu drucken (Schwarz-Anteil: black = 100 %). Der Schriftzug „Bio“, die Prozentangabe sowie Gabel und Messer sind in weiß auszuführen. Ausgestaltung, Größe, Drehung, Größen und Raumverhältnis, Schutzzone Die technische Beschreibung der „Kennzeichnung in Farbe“ Nummer 2b bis f gilt entsprechend.
+[Abbildung: siehe amtliche Fassung]
 
-### Anlage 2 — (zu § 13 Absatz 3)
+b) Muster Kategorie „50–89“
 
-### Anlage 3 — (zu § 14 Absatz 1 Satz 4)
+[Abbildung: siehe amtliche Fassung]
+
+c) Muster Kategorie „20–49“
+
+[Abbildung: siehe amtliche Fassung]
+
+2. Technische Beschreibung der Kennzeichnung nach § 8 Absatz 2:
+
+a) Farben
+
+Die Kennzeichnung kann je nach Anwendung mit Sonderfarbe (Pantone) oder vierfarbig (CMYK) umgesetzt werden. Je nach verwendetem Muster ist in den entsprechenden Farben zu drucken:
+
+aa) Muster „90–100“: Farbe Gold (Druck-Farbwert Pantone 8661 C, Druck-Farbwerte CMYK: C=25%, M=29%, Y=81%, K=9%)
+
+bb) Muster „50–89“: Farbe Silber (Druck-Farbwert Pantone 8001 C, Druck-Farbwerte CMYK: C=31%, M=25%, Y=25%, K=24%)
+
+cc) Muster „20–49“: Farbe Bronze (Druck-Farbwert Pantone 8582 C, Druck-Farbwerte CMYK: C=30%, M=51%, Y=72%, K=26%).
+
+Der Schriftzug „Bio“, die Prozentangabe sowie Gabel und Messer sind in weiß auszuführen.
+
+Das Kennzeichen ist auf weißem Grund zu drucken.
+
+b) Ausgestaltung
+
+Das Kennzeichen ist kreisrund zu gestalten. Innerhalb des Kreises hat linksseitig horizontal das Wort „Bio“ zu stehen. Unter „Bio“ hat eine der drei Kategorien zu stehen:
+
+1. „90–100 %“
+
+2. „50–89 %“
+
+3. „20–49 %“.
+
+Rechtsseitig sind Gabel und Messer abzubilden.
+
+c) Größe
+
+Das AHV-Kennzeichen muss eine Mindesthöhe von 20 mm und eine Mindestbreite von 20 mm haben, das Verhältnis Höhe/Breite beträgt stets 1:1.
+
+d) Drehung
+
+Eine Drehung des Kennzeichens ist nicht zulässig.
+
+e) Größen und Raumverhältnis
+
+Das Größenverhältnis und das räumliche Verhältnis der Wort- und der Grafikbestandteile der Kennzeichnung zueinander darf nicht verändert werden.
+
+f) Schutzzone
+
+Das Kennzeichen verfügt über eine Schutzzone, in der kein anderes Element platziert werden darf. Die Schutzzone ergibt sich aus der Größe des Kennzeichenkreises und muss mindestens einem Drittel des Durchmessers des Kreises entsprechen, sodass ausreichend Platz um das Kennzeichen herum gewährleistet wird.
+
+Kennzeichnung in 3 Kategorien in Schwarz-Weiß
+
+1. Das AHV-Kennzeichen muss den nachstehenden Mustern entsprechen:
+
+a) Muster Kategorie „90–100“
+
+[Abbildung: siehe amtliche Fassung]
+
+b) Muster Kategorie „50–89“
+
+[Abbildung: siehe amtliche Fassung]
+
+c) Muster Kategorie „20–49“
+
+[Abbildung: siehe amtliche Fassung]
+
+2. Technische Beschreibung der Kennzeichnung nach § 8 Absatz 2:
+
+a) Farben
+
+Die Kennzeichnung hat zweifarbig zu sein. Das kreisrunde Element ist in schwarz zu drucken (Schwarz-Anteil: black = 100 %).
+
+Der Schriftzug „Bio“, die Prozentangabe sowie Gabel und Messer sind in weiß auszuführen.
+
+b) Ausgestaltung, Größe, Drehung, Größen und Raumverhältnis, Schutzzone
+
+Die technische Beschreibung der „Kennzeichnung in Farbe“ Nummer 2b bis f gilt entsprechend.
+
+### Anlage 2 — (zu § 13 Absatz 3) Musterzertifikat
+
+(Fundstelle: BGBl. 2023 I Nr. 265, S. 14 - 17)
+
+Musterzertifikat bei Auszeichnung nach § 8 Absatz 2 und 3
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+Musterzertifikat ohne Auszeichnung nach § 8 Absatz 2 und 3
+
+[Abbildung: siehe amtliche Fassung]
+
+### Anlage 3 — (zu § 14 Absatz 1 Satz 4) Musterveranstaltungszertifikat
+
+(Fundstelle: BGBl. 2023 I Nr. 265, S. 18 - 21)
+
+Veranstaltungszertifikat bei Auszeichnung nach § 8 Absatz 2 und 3
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+Veranstaltungszertifikat ohne Auszeichnung nach § 8 Absatz 2 und 3
+
+[Abbildung: siehe amtliche Fassung]

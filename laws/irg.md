@@ -2,7 +2,8 @@
 
 **Abkürzung:** IRG
 **Ausfertigungsdatum:** 1982-12-23
-**Stand:** Neugefasst durch Bek. v. 27.6.1994 I 1537;
+**Stand:** zuletzt geändert durch Art. 2 G v. 10.2.2026 I Nr. 39
+**Hinweis:** Neugefasst durch Bek. v. 27.6.1994 I 1537;; Änderung durch Art. 5 G v. 22.10.2026 I Nr. 320 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet; Mittelbare Änderung durch Art. 15 Nr. 7 G v. 22.10.2026 I Nr. 321 ist berücksichtigt
 
 ---
 
@@ -97,6 +98,8 @@ Ist für die Tat auch die deutsche Gerichtsbarkeit begründet, so ist die Auslie
 3. eine Darstellung der anwendbaren gesetzlichen Bestimmungen sowie
 
 4. im Fall des Absatzes 2 eine Darstellung im Sinne dieser Vorschrift
+
+vorgelegt worden sind.
 
 ### § 11 — Spezialität
 
@@ -202,11 +205,15 @@ Liegen die Voraussetzungen eines Auslieferungshaftbefehls vor, so sind die Staat
 
 3. der Vollzug des Auslieferungshaftbefehls ausgesetzt ist,
 
+so ordnet der Richter beim Amtsgericht die Freilassung an.
+
 (4) Ist der Auslieferungshaftbefehl aufgehoben oder der Vollzug ausgesetzt, so ordnet der Richter beim Amtsgericht an, daß der Verfolgte bis zur Entscheidung des Oberlandesgerichts festzuhalten ist, wenn
 
 1. die Voraussetzungen eines neuen Auslieferungshaftbefehls wegen der Tat vorliegen oder
 
 2. Gründe dafür vorliegen, den Vollzug des Auslieferungshaftbefehls anzuordnen.
+
+Die Staatsanwaltschaft bei dem Oberlandesgericht führt unverzüglich die Entscheidung des Oberlandesgerichts herbei.
 
 (5) Erhebt der Verfolgte gegen den Auslieferungshaftbefehl oder gegen dessen Vollzug sonstige Einwendungen, die nicht offensichtlich unbegründet sind, oder hat der Richter beim Amtsgericht Bedenken gegen die Aufrechterhaltung der Haft, so teilt er dies der Staatsanwaltschaft bei dem Oberlandesgericht unverzüglich und auf dem schnellsten Weg mit. Die Staatsanwaltschaft bei dem Oberlandesgericht führt unverzüglich die Entscheidung des Oberlandesgerichts herbei.
 
@@ -320,6 +327,8 @@ Der Beschluß über die Zulässigkeit der Auslieferung ist zu begründen. Er wir
 
 2. nachgewiesen worden ist, daß der Ausgelieferte sich zu Protokoll eines Richters des ersuchenden Staates mit der Verfolgung oder mit der Vollstreckung der Strafe oder der sonstigen Sanktion einverstanden erklärt hat, und wegen der Tat die Auslieferung zulässig wäre.
 
+Wird um Zustimmung zur Verfolgung ersucht, so genügt anstelle eines Haftbefehls oder einer Urkunde mit entsprechender Rechtswirkung (§ 10 Abs. 1 Satz 1) die Urkunde einer zuständigen Stelle des ersuchenden Staates, aus der sich die dem Verfolgten zur Last gelegte Tat ergibt.
+
 (2) Für das Verfahren gelten § 29 mit der Maßgabe, daß an die Stelle des Einverständnisses des Verfolgten mit der vereinfachten Auslieferung sein Einverständnis im Sinne des Absatzes 1 Satz 1 Nr. 2 tritt, sowie § 30 Abs. 1, Abs. 2 Satz 2 bis 4, Abs. 3, § 31 Abs. 1 und 4, §§ 32, 33 Abs. 1 und 2 entsprechend. Zuständig für die gerichtliche Entscheidung nach Absatz 1 Satz 1 Nr. 1 ist das Oberlandesgericht, das im Auslieferungsverfahren zur Entscheidung über die Zulässigkeit der Auslieferung zuständig war.
 
 ### § 36 — Weiterlieferung
@@ -424,7 +433,15 @@ Der Beschluß über die Zulässigkeit der Auslieferung ist zu begründen. Er wir
 
 1. die dem Ersuchen zugrunde liegende Tat nach deutschem Recht mit Freiheitsstrafe bedroht ist oder bei sinngemäßer Umstellung des Sachverhalts mit Freiheitsstrafe bedroht wäre und
 
-2. wegen der dem Ersuchen zugrunde liegenden Tata)im Fall des Absatzes 1 die in § 10 Abs. 1 Satz 1 oder b)im Fall des Absatzes 2 die in § 10 Abs. 3 Nr. 1 bis 3 im Fall des Absatzes 1 die in § 10 Abs. 1 Satz 1 oder im Fall des Absatzes 2 die in § 10 Abs. 3 Nr. 1 bis 3 bezeichneten Unterlagen vorgelegt worden sind.
+2. wegen der dem Ersuchen zugrunde liegenden Tat
+
+a) im Fall des Absatzes 1 die in § 10 Abs. 1 Satz 1 oder
+
+b) im Fall des Absatzes 2 die in § 10 Abs. 3 Nr. 1 bis 3
+
+bezeichneten Unterlagen vorgelegt worden sind.
+
+Wird um Durchlieferung wegen mehrerer Taten ersucht, so genügt es, wenn die Voraussetzungen des Satzes 1 für mindestens eine der dem Ersuchen zugrunde liegenden Taten vorliegen.
 
 (4) Für die Durchlieferung gelten die §§ 6 bis 8 entsprechend.
 
@@ -480,8 +497,7 @@ Der Beschluß über die Zulässigkeit der Auslieferung ist zu begründen. Er wir
 
 (8) Die Durchlieferung darf nur bewilligt werden, wenn das Oberlandesgericht den Durchlieferungshaftbefehl aufrechterhalten hat.
 
-## Vierter Teil: Rechtshilfe durch Vollstreckung
-ausländischer Erkenntnisse
+## Vierter Teil: Rechtshilfe durch Vollstreckung ausländischer Erkenntnisse
 
 ### § 48 — Grundsatz
 
@@ -495,11 +511,19 @@ Rechtshilfe kann für ein Verfahren in einer strafrechtlichen Angelegenheit durc
 
 2. das ausländische Erkenntnis in einem Verfahren ergangen ist, welches mit der Europäischen Konvention vom 4. November 1950 zum Schutz der Menschenrechte und Grundfreiheiten einschließlich ihrer Zusatzprotokolle, soweit sie für die Bundesrepublik Deutschland in Kraft getreten sind, im Einklang steht,
 
-3. auch nach deutschem Recht, ungeachtet etwaiger Verfahrenshindernisse und gegebenenfalls nach sinngemäßer Umstellung des Sachverhalts, wegen der Tat, die dem ausländischen Erkenntnis zugrunde liegt, a)eine Strafe, eine Maßregel der Besserung und Sicherung oder eine Geldbuße hätte verhängt werden können oderb)in Fällen, in denen eine Anordnung der Einziehung vollstreckt werden soll, eine derartige Anordnung, hätte getroffen werden können, eine Strafe, eine Maßregel der Besserung und Sicherung oder eine Geldbuße hätte verhängt werden können oder in Fällen, in denen eine Anordnung der Einziehung vollstreckt werden soll, eine derartige Anordnung, hätte getroffen werden können,
+3. auch nach deutschem Recht, ungeachtet etwaiger Verfahrenshindernisse und gegebenenfalls nach sinngemäßer Umstellung des Sachverhalts, wegen der Tat, die dem ausländischen Erkenntnis zugrunde liegt,
+
+a) eine Strafe, eine Maßregel der Besserung und Sicherung oder eine Geldbuße hätte verhängt werden können oder
+
+b) in Fällen, in denen eine Anordnung der Einziehung vollstreckt werden soll, eine derartige Anordnung, hätte getroffen werden können,
 
 4. keine Entscheidung der in § 9 Nummer 1 genannten Art ergangen ist, es sei denn, in Fällen, in denen eine Anordnung der Einziehung vollstreckt werden soll, könnte eine solche Anordnung entsprechend § 76a des Strafgesetzbuchs selbständig angeordnet werden, und
 
-5. die Vollstreckung nicht nach deutschem Recht verjährt ist oder bei sinngemäßer Umstellung des Sachverhalts verjährt wäre; ungeachtet dessen ist die Vollstreckung einer Anordnung der Einziehung zulässig, wenn a)für die der Anordnung zugrunde liegende Tat deutsches Strafrecht nicht gilt oderb)eine solche Anordnung, gegebenenfalls bei sinngemäßer Umstellung des Sachverhalts, nach § 76a Absatz 2 Nummer 1 des Strafgesetzbuchs erfolgen könnte. für die der Anordnung zugrunde liegende Tat deutsches Strafrecht nicht gilt oder eine solche Anordnung, gegebenenfalls bei sinngemäßer Umstellung des Sachverhalts, nach § 76a Absatz 2 Nummer 1 des Strafgesetzbuchs erfolgen könnte.
+5. die Vollstreckung nicht nach deutschem Recht verjährt ist oder bei sinngemäßer Umstellung des Sachverhalts verjährt wäre; ungeachtet dessen ist die Vollstreckung einer Anordnung der Einziehung zulässig, wenn
+
+a) für die der Anordnung zugrunde liegende Tat deutsches Strafrecht nicht gilt oder
+
+b) eine solche Anordnung, gegebenenfalls bei sinngemäßer Umstellung des Sachverhalts, nach § 76a Absatz 2 Nummer 1 des Strafgesetzbuchs erfolgen könnte.
 
 (2) Ist in einem ausländischen Staat eine freiheitsentziehende Sanktion verhängt worden und hält die verurteilte Person sich dort auf, so ist die Vollstreckung ferner nur zulässig, wenn sich die verurteilte Person nach Belehrung zu Protokoll eines Richters des ausländischen Staates oder eines zur Beurkundung von Willenserklärungen ermächtigten deutschen Berufskonsularbeamten damit einverstanden erklärt hat. Das Einverständnis kann nicht widerrufen werden.
 
@@ -573,6 +597,8 @@ c) die Entscheidung bezieht sich auf Rechte Dritter an einem im Bundesgebiet bel
 
 2. die Voraussetzungen des § 76 des Strafgesetzbuchs in entsprechender Anwendung vorliegen.
 
+Ist die Anordnung der Einziehung dem Wert nach bestimmt, ist Absatz 2 entsprechend anzuwenden.
+
 (3) Bei der Umwandlung einer gegen einen Jugendlichen oder einen Heranwachsenden verhängten Sanktion gelten die Vorschriften des Jugendgerichtsgesetzes entsprechend.
 
 (4) Auf die festzusetzende Sanktion sind der Teil der Sanktion, der in einem ausländischen Staat gegen die verurteilte Person wegen der Tat bereits vollstreckt worden ist, sowie nach § 58 erlittene Haft anzurechnen. Ist die Anrechnung bei der Entscheidung über die Vollstreckbarkeit unterblieben oder treten danach die Voraussetzungen für die Anrechnung ein, so ist die Entscheidung zu ergänzen.
@@ -618,6 +644,8 @@ c) die Entscheidung bezieht sich auf Rechte Dritter an einem im Bundesgebiet bel
 3. die verletzte Person glaubhaft macht, dass der Vollstreckungstitel den Schadenersatz aus der der Anordnung der Einziehung von Taterträgen zugrunde liegenden Straftat umfasst und
 
 4. die verletzte Person glaubhaft macht, dass sie durch die Vollstreckung aus dem Titel ihre Befriedigung nicht vollständig erlangen könne.
+
+Die Entschädigung ist gegen Abtretung des Anspruchs auf Schadenersatz in entsprechender Höhe zu leisten.
 
 (2) Eine Entschädigung wird nicht gewährt, wenn die Rechte der verletzten Person gemäß § 75 Absatz 2 Satz 1 des Strafgesetzbuchs fortbestehen.
 
@@ -697,9 +725,15 @@ Hält die für die Bewilligung der Rechtshilfe zuständige Behörde die Vorausse
 
 1. eine Übermittlung ohne Ersuchen an ein deutsches Gericht oder eine deutsche Staatsanwaltschaft zulässig wäre,
 
-2. Tatsachen die Annahme rechtfertigen, dass die Übermittlung erforderlich ist, uma)ein Ersuchen des Empfängerstaates um Rechtshilfe in einem Verfahren zur Strafverfolgung oder zur Strafvollstreckung wegen einer im Geltungsbereich dieses Gesetzes im Höchstmaß mit Freiheitsstrafe von mehr als fünf Jahren bedrohten Straftat vorzubereiten und die Voraussetzungen zur Leistung von Rechtshilfe auf Ersuchen vorlägen, wenn ein solches gestellt würde, oder b)eine im Einzelfall bestehende Gefahr für den Bestand oder die Sicherheit des Staates oder für Leib, Leben oder Freiheit einer Person oder für Sachen von erheblichem Wert, deren Erhaltung im öffentlichen Interesse geboten ist, abzuwehren oder eine Straftat der in Buchstabe a genannten Art zu verhindern, und ein Ersuchen des Empfängerstaates um Rechtshilfe in einem Verfahren zur Strafverfolgung oder zur Strafvollstreckung wegen einer im Geltungsbereich dieses Gesetzes im Höchstmaß mit Freiheitsstrafe von mehr als fünf Jahren bedrohten Straftat vorzubereiten und die Voraussetzungen zur Leistung von Rechtshilfe auf Ersuchen vorlägen, wenn ein solches gestellt würde, oder eine im Einzelfall bestehende Gefahr für den Bestand oder die Sicherheit des Staates oder für Leib, Leben oder Freiheit einer Person oder für Sachen von erheblichem Wert, deren Erhaltung im öffentlichen Interesse geboten ist, abzuwehren oder eine Straftat der in Buchstabe a genannten Art zu verhindern, und
+2. Tatsachen die Annahme rechtfertigen, dass die Übermittlung erforderlich ist, um
+
+a) ein Ersuchen des Empfängerstaates um Rechtshilfe in einem Verfahren zur Strafverfolgung oder zur Strafvollstreckung wegen einer im Geltungsbereich dieses Gesetzes im Höchstmaß mit Freiheitsstrafe von mehr als fünf Jahren bedrohten Straftat vorzubereiten und die Voraussetzungen zur Leistung von Rechtshilfe auf Ersuchen vorlägen, wenn ein solches gestellt würde, oder
+
+b) eine im Einzelfall bestehende Gefahr für den Bestand oder die Sicherheit des Staates oder für Leib, Leben oder Freiheit einer Person oder für Sachen von erheblichem Wert, deren Erhaltung im öffentlichen Interesse geboten ist, abzuwehren oder eine Straftat der in Buchstabe a genannten Art zu verhindern, und
 
 3. die Stelle, an die die Daten übermittelt werden, für die zu treffende Maßnahme nach Nummer 2 zuständig ist.
+
+Ist im Empfängerstaat ein angemessenes Datenschutzniveau gewährleistet, so ist Satz 1 Nr. 2 Buchstabe a mit der Maßgabe anzuwenden, dass an die Stelle einer Straftat, die im Geltungsbereich dieses Gesetzes im Höchstmaß mit Freiheitsstrafe von mehr als fünf Jahren bedroht ist, eine Straftat von erheblicher Bedeutung tritt.
 
 (2) Die Übermittlung ist mit der Bedingung zu verbinden, dass
 
@@ -727,8 +761,7 @@ c) die übermittelten Daten im Falle einer Unterrichtung nach Absatz 4 unverzüg
 
 Die Auferlegung von Kosten oder die Festsetzung eines Ordnungsmittels gegen einen Zeugen oder Sachverständigen, der einer Ladung zur Einvernahme durch eine ausländische Justizbehörde im Wege der Videokonferenz keine Folge leistet, unterbleibt.
 
-### § 62 — Vorübergehende Überstellung in das Ausland für ein
-ausländisches Verfahren
+### § 62 — Vorübergehende Überstellung in das Ausland für ein ausländisches Verfahren
 
 (1) Wer sich im Geltungsbereich dieses Gesetzes in Untersuchungs- oder Strafhaft befindet oder auf Grund der Anordnung einer freiheitsentziehenden Maßregel der Besserung und Sicherung untergebracht ist, kann an einen ausländischen Staat auf Ersuchen einer zuständigen Stelle dieses Staates für ein dort anhängiges Verfahren als Zeuge zur Vernehmung, zur Gegenüberstellung oder zur Einnahme eines Augenscheins vorübergehend überstellt werden, wenn
 
@@ -739,6 +772,8 @@ ausländisches Verfahren
 3. gewährleistet ist, daß der Betroffene während der Zeit seiner Überstellung nicht bestraft, einer sonstigen Sanktion unterworfen oder durch Maßnahmen, die nicht auch in seiner Abwesenheit getroffen werden können, verfolgt werden wird und daß er im Fall seiner Freilassung den ersuchenden Staat verlassen darf, und
 
 4. gewährleistet ist, daß der Betroffene unverzüglich nach der Beweiserhebung zurücküberstellt werden wird, es sei denn, daß darauf verzichtet worden ist.
+
+Das Einverständnis (Satz 1 Nr. 1) kann nicht widerrufen werden.
 
 (2) Die Staatsanwaltschaft bei dem Oberlandesgericht bereitet die Überstellung vor und führt sie durch. Örtlich zuständig ist die Staatsanwaltschaft bei dem Oberlandesgericht, in dessen Bezirk die Freiheitsentziehung vollzogen wird.
 
@@ -834,8 +869,7 @@ Für Ersuchen eines internationalen Strafgerichtshofes und anderer zwischen- und
 
 (3) Die §§ 27, 45 Abs. 4, § 62 Absatz 1 Satz 1 Nummer 3 und Absatz 2 Satz 1, § 63 Abs. 2 gelten entsprechend.
 
-### § 70 — Vorübergehende Überstellung in das Ausland für ein deutsches
-Verfahren
+### § 70 — Vorübergehende Überstellung in das Ausland für ein deutsches Verfahren
 
 Wer sich im Geltungsbereich dieses Gesetzes in Untersuchungs- oder Strafhaft befindet oder auf Grund der Anordnung einer freiheitsentziehenden Maßregel der Besserung und Sicherung untergebracht ist, kann zu einer Beweiserhebung für ein im Geltungsbereich dieses Gesetzes geführtes Strafverfahren an einen ausländischen Staat überstellt werden, wenn die Voraussetzungen des § 62 Abs. 1 Satz 1 Nr. 1, 3 und 4 vorliegen. § 62 Abs. 1 Satz 2, Abs. 2 und 3 gilt entsprechend.
 
@@ -847,6 +881,8 @@ Wer sich im Geltungsbereich dieses Gesetzes in Untersuchungs- oder Strafhaft bef
 
 2. die Vollstreckung in dem ausländischen Staat im Interesse der verurteilten Person oder im öffentlichen Interesse liegt.
 
+Die Überstellung der verurteilten Person darf nur zur Vollstreckung einer freiheitsentziehenden Sanktion erfolgen; § 6 Absatz 2, § 11 gelten entsprechend.
+
 (2) Die Vollstreckung einer im Geltungsbereich dieses Gesetzes gegen eine Person mit deutscher Staatsangehörigkeit verhängten nicht freiheitsentziehenden Strafe oder Sanktion kann auf einen ausländischen Staat übertragen werden, wenn dies im öffentlichen Interesse liegt. Ferner kann die Vollstreckung einer im Geltungsbereich dieses Gesetzes gegen eine Person mit deutscher Staatsangehörigkeit verhängten freiheitsentziehenden Strafe oder sonstigen Sanktion auf einen ausländischen Staat übertragen werden, wenn
 
 1. die verurteilte Person in dem ausländischen Staat ihren Wohnsitz oder gewöhnlichen Aufenthalt hat oder sich dort aufhält,
@@ -854,6 +890,8 @@ Wer sich im Geltungsbereich dieses Gesetzes in Untersuchungs- oder Strafhaft bef
 2. die verurteilte Person nicht ausgeliefert wird, weil ein Auslieferungsersuchen nicht gestellt oder abgelehnt wird oder die Auslieferung nicht ausführbar ist, und
 
 3. der verurteilten Person durch die Vollstreckung in dem ausländischen Staat keine erheblichen, außerhalb des Strafzwecks liegenden Nachteile erwachsen.
+
+Hält sich die verurteilte Person nicht in dem ausländischen Staat auf, so darf die Vollstreckung einer freiheitsentziehenden Sanktion ferner nur übertragen werden, wenn sich die verurteilte Person nach Belehrung zu Protokoll eines Richters oder eines zur Beurkundung von Willenserklärungen ermächtigten Berufskonsularbeamten damit einverstanden erklärt hat. Das Einverständnis kann nicht widerrufen werden.
 
 (3) Die Vollstreckung darf nur übertragen werden, wenn gewährleistet ist, dass der ausländische Staat eine Rücknahme oder eine Beschränkung der Übertragung beachten wird.
 
@@ -923,6 +961,8 @@ Im Zusammenhang mit deutschen Rechtshilfeersuchen kann einem ausländischen Staa
 
 2. ob die Urschrift bei der Übertragung als Original oder in Abschrift vorgelegen hat,
 
+kann die Urschrift bereits vor Abschluss des Verfahrens vernichtet werden. Verfahrensinterne Erklärungen des Betroffenen und Dritter sowie ihnen beigefügte einfache Abschriften können unter den Voraussetzungen von Satz 1 vernichtet werden.
+
 (7) Im Übrigen gelten für die elektronische Kommunikation und die elektronische Aktenführung § 32 Absatz 2, § 32a Absatz 3 und 4 Satz 1 Nummer 1 bis 5, Absatz 5 Satz 2 und Absatz 6 Satz 2, § 32b Absatz 1 bis 4, § 32c Satz 1 bis 4, § 32d Satz 1, § 32e Absatz 2 bis 4, die §§ 32f und 497 der Strafprozessordnung sowie § 15 Absatz 1 des Einführungsgesetzes zur Strafprozessordnung sinngemäß. Abweichend von § 32b Absatz 1 Satz 2 der Strafprozessordnung ist bei der automatisierten Herstellung eines zu signierenden elektronischen Dokuments statt seiner die begleitende Verfügung zu signieren. § 32c Satz 1 gilt mit der Maßgabe, dass die Zustimmung des Bundesrates nicht erforderlich ist.
 
 ### § 77b — Verordnungsermächtigung
@@ -977,11 +1017,15 @@ Die Vorschriften dieses Abschnitts sind auf personenbezogene Daten anzuwenden, d
 
 3. die empfangende Stelle auf den Zweck der Datenübermittlung sowie darauf hingewiesen wird, dass die personenbezogenen Daten nur verwendet werden dürfen, soweit dies zur Zweckerreichung erforderlich ist.
 
+Die zuständige Stelle ist über die Übermittlung unverzüglich zu unterrichten, es sei denn, die Unterrichtung wäre wirkungslos oder ungeeignet.
+
 (4) Kann die nach Absatz 1 Nummer 3 erforderliche vorherige Zustimmung des betroffenen Mitgliedstaates der Europäischen Union oder des betroffenen Schengen-assoziierten Staates nicht rechtzeitig eingeholt werden, so ist die Übermittlung von personenbezogenen Daten auch ohne Zustimmung zulässig, wenn die Übermittlung erforderlich ist zur Abwehr einer gegenwärtigen und erheblichen Gefahr
 
 1. für die öffentliche Sicherheit eines Staates oder
 
 2. für wesentliche Interessen eines Mitgliedstaates der Europäischen Union oder eines Schengen-assoziierten Staates.
+
+Die für die Erteilung der Zustimmung zuständige Stelle des betroffenen Mitgliedstaates der Europäischen Union oder des Schengen-assoziierten Staates ist unverzüglich zu unterrichten.
 
 (5) Die Verantwortung für die Zulässigkeit der Übermittlung von personenbezogenen Daten trägt die übermittelnde Stelle. Die Möglichkeit, die Übermittlung personenbezogener Daten mit Bedingungen zu versehen, bleibt unberührt.
 
@@ -1059,8 +1103,7 @@ Wird die übermittelnde Stelle von der empfangenden Stelle um eine Zustimmung zu
 
 (3) Führen nach der Entscheidung nach Absatz 2 Satz 1 eingetretene oder bekannt gewordene Umstände, die geeignet sind, Bewilligungshindernisse geltend zu machen, nicht zu einer Ablehnung der Bewilligung, so unterliegt die Entscheidung, keine Bewilligungshindernisse geltend zu machen, der Überprüfung im Verfahren nach § 33.
 
-## Abschnitt 2: Auslieferung an einen Mitgliedstaat der 
-Europäischen Union
+## Abschnitt 2: Auslieferung an einen Mitgliedstaat der Europäischen Union
 
 ### § 80 — Auslieferung deutscher Staatsangehöriger
 
@@ -1070,6 +1113,8 @@ Europäischen Union
 
 2. die Tat einen maßgeblichen Bezug zum ersuchenden Mitgliedstaat aufweist.
 
+Ein maßgeblicher Bezug der Tat zum ersuchenden Mitgliedstaat liegt in der Regel vor, wenn die Tathandlung vollständig oder in wesentlichen Teilen auf seinem Hoheitsgebiet begangen wurde und der Erfolg zumindest in wesentlichen Teilen dort eingetreten ist, oder wenn es sich um eine schwere Tat mit typisch grenzüberschreitendem Charakter handelt, die zumindest teilweise auch auf seinem Hoheitsgebiet begangen wurde.
+
 (2) Liegen die Voraussetzungen des Absatzes 1 Satz 1 Nr. 2 nicht vor, ist die Auslieferung eines Deutschen zum Zwecke der Strafverfolgung nur zulässig, wenn
 
 1. die Voraussetzungen des Absatzes 1 Satz 1 Nr. 1 vorliegen und die Tat
@@ -1077,6 +1122,8 @@ Europäischen Union
 2. keinen maßgeblichen Bezug zum Inland aufweist und
 
 3. auch nach deutschem Recht eine rechtswidrige Tat ist, die den Tatbestand eines Strafgesetzes verwirklicht oder bei sinngemäßer Umstellung des Sachverhalts auch nach deutschem Recht eine solche Tat wäre, und bei konkreter Abwägung der widerstreitenden Interessen das schutzwürdige Vertrauen des Verfolgten in seine Nichtauslieferung nicht überwiegt.
+
+Ein maßgeblicher Bezug der Tat zum Inland liegt in der Regel vor, wenn die Tathandlung vollständig oder in wesentlichen Teilen im Geltungsbereich dieses Gesetzes begangen wurde und der Erfolg zumindest in wesentlichen Teilen dort eingetreten ist. Bei der Abwägung sind insbesondere der Tatvorwurf, die praktischen Erfordernisse und Möglichkeiten einer effektiven Strafverfolgung und die grundrechtlich geschützten Interessen des Verfolgten unter Berücksichtigung der mit der Schaffung eines Europäischen Rechtsraums verbundenen Ziele zu gewichten und zueinander ins Verhältnis zu setzen. Liegt wegen der Tat, die Gegenstand des Auslieferungsersuchens ist, eine Entscheidung einer Staatsanwaltschaft oder eines Gerichts vor, ein deutsches strafrechtliches Verfahren einzustellen oder nicht einzuleiten, so sind diese Entscheidung und ihre Gründe in die Abwägung mit einzubeziehen; Entsprechendes gilt, wenn ein Gericht das Hauptverfahren eröffnet oder einen Strafbefehl erlassen hat.
 
 (3) Die Auslieferung eines Deutschen zum Zwecke der Strafvollstreckung ist nur zulässig, wenn der Verfolgte nach Belehrung zu richterlichem Protokoll zustimmt. § 41 Abs. 3 und 4 gilt entsprechend.
 
@@ -1112,7 +1159,15 @@ Die §§ 5, 6 Abs. 1, § 7 und, soweit ein Europäischer Haftbefehl vorliegt, §
 
 (2) Die Auslieferung ist abweichend von Absatz 1 Nummer 3 jedoch zulässig, wenn
 
-1. die verurteilte Person a)rechtzeitig aa)persönlich zu der Verhandlung, die zu dem Urteil geführt hat, geladen wurde oderbb)auf andere Weise tatsächlich offiziell von dem vorgesehenen Termin und Ort der Verhandlung, die zu dem Urteil geführt hat, in Kenntnis gesetzt wurde, sodass zweifelsfrei nachgewiesen wurde, dass die verurteilte Person von der anberaumten Verhandlung Kenntnis hatte, undb)dabei darauf hingewiesen wurde, dass ein Urteil auch in ihrer Abwesenheit ergehen kann, rechtzeitig aa)persönlich zu der Verhandlung, die zu dem Urteil geführt hat, geladen wurde oderbb)auf andere Weise tatsächlich offiziell von dem vorgesehenen Termin und Ort der Verhandlung, die zu dem Urteil geführt hat, in Kenntnis gesetzt wurde, sodass zweifelsfrei nachgewiesen wurde, dass die verurteilte Person von der anberaumten Verhandlung Kenntnis hatte, und persönlich zu der Verhandlung, die zu dem Urteil geführt hat, geladen wurde oder auf andere Weise tatsächlich offiziell von dem vorgesehenen Termin und Ort der Verhandlung, die zu dem Urteil geführt hat, in Kenntnis gesetzt wurde, sodass zweifelsfrei nachgewiesen wurde, dass die verurteilte Person von der anberaumten Verhandlung Kenntnis hatte, und dabei darauf hingewiesen wurde, dass ein Urteil auch in ihrer Abwesenheit ergehen kann,
+1. die verurteilte Person
+
+a) rechtzeitig
+
+aa) persönlich zu der Verhandlung, die zu dem Urteil geführt hat, geladen wurde oder
+
+bb) auf andere Weise tatsächlich offiziell von dem vorgesehenen Termin und Ort der Verhandlung, die zu dem Urteil geführt hat, in Kenntnis gesetzt wurde, sodass zweifelsfrei nachgewiesen wurde, dass die verurteilte Person von der anberaumten Verhandlung Kenntnis hatte, und
+
+b) dabei darauf hingewiesen wurde, dass ein Urteil auch in ihrer Abwesenheit ergehen kann,
 
 2. die verurteilte Person in Kenntnis des gegen sie gerichteten Verfahrens, an dem ein Verteidiger beteiligt war, eine persönliche Ladung durch Flucht verhindert hat oder
 
@@ -1123,6 +1178,8 @@ Die §§ 5, 6 Abs. 1, § 7 und, soweit ein Europäischer Haftbefehl vorliegt, §
 1. ausdrücklich erklärt hat, das ergangene Urteil nicht anzufechten, oder
 
 2. innerhalb geltender Fristen keine Wiederaufnahme des Verfahrens oder kein Berufungsverfahren beantragt hat.
+
+Die verurteilte Person muss zuvor ausdrücklich über ihr Recht auf Wiederaufnahme des Verfahrens oder auf ein Berufungsverfahren, an dem sie teilnehmen kann und bei dem der Sachverhalt, einschließlich neuer Beweismittel, erneut geprüft und das ursprüngliche Urteil aufgehoben werden kann, belehrt worden sein.
 
 (4) Die Auslieferung ist abweichend von Absatz 1 Nummer 3 ferner zulässig, wenn der verurteilten Person unverzüglich nach ihrer Übergabe an den ersuchenden Mitgliedstaat das Urteil persönlich zugestellt werden wird und die verurteilte Person über ihr in Absatz 3 Satz 2 genanntes Recht auf Wiederaufnahme des Verfahrens oder ein Berufungsverfahren sowie über die hierfür geltenden Fristen belehrt werden wird.
 
@@ -1186,8 +1243,7 @@ Wurde der Verfolgte innerhalb von zehn Tagen nach Ablauf eines nach § 83c Absat
 
 (2) Bei der Vernehmung ist auf Ersuchen Vertretern des ersuchenden Mitgliedstaates die Anwesenheit zu gestatten.
 
-## Abschnitt 3: Durchlieferung an einen Mitgliedstaat der 
-Europäischen Union
+## Abschnitt 3: Durchlieferung an einen Mitgliedstaat der Europäischen Union
 
 ### § 83f — Durchlieferung
 
@@ -1201,6 +1257,8 @@ Europäischen Union
 
 4. die Umstände, unter denen die Straftat begangen wurde, einschließlich der Tatzeit und des Tatortes,
 
+ergeben.
+
 (2) Auf die Durchlieferung aus einem Drittstaat an einen Mitgliedstaat findet Absatz 1 mit der Maßgabe Anwendung, dass an die Stelle der in Absatz 1 Nr. 2 genannten Information die Information, dass ein Auslieferungsersuchen vorliegt, tritt.
 
 (3) Die Durchlieferung Deutscher zur Strafverfolgung ist nur zulässig, wenn der Mitgliedstaat, an den die Auslieferung erfolgt, zusichert, den Verfolgten auf deutsches Verlangen nach Verhängung einer rechtskräftigen Freiheitsstrafe oder sonstigen Sanktion zur Vollstreckung in den Geltungsbereich dieses Gesetzes zurückzuüberstellen. Die Durchlieferung Deutscher zur Strafvollstreckung ist nur zulässig, wenn der Betroffene zustimmt.
@@ -1211,8 +1269,7 @@ Europäischen Union
 
 § 83f gilt auch bei der Beförderung auf dem Luftweg, bei der es zu einer unvorhergesehenen Zwischenlandung im Geltungsbereich dieses Gesetzes kommt.
 
-## Abschnitt 4: Ausgehende Ersuchen um Auslieferung an einen
-Mitgliedstaat der Europäischen Union
+## Abschnitt 4: Ausgehende Ersuchen um Auslieferung an einen Mitgliedstaat der Europäischen Union
 
 ### § 83h — Spezialität
 
@@ -1276,11 +1333,21 @@ Die Bundesregierung unterrichtet den Rat der Europäischen Union, wenn es wieder
 
 (1) In Abweichung von § 49 ist die Vollstreckung eines ausländischen Erkenntnisses nach Maßgabe des Rahmenbeschlusses Freiheitsstrafen nur zulässig, wenn
 
-1. ein Gericht eines anderen Mitgliedstaates eine freiheitsentziehende Sanktion rechtskräftig verhängt hat, die a)vollstreckbar ist undb)in den Fällen des § 84g Absatz 5 in eine Sanktion umgewandelt werden kann, die ihr im deutschen Recht am meisten entspricht, vollstreckbar ist und in den Fällen des § 84g Absatz 5 in eine Sanktion umgewandelt werden kann, die ihr im deutschen Recht am meisten entspricht,
+1. ein Gericht eines anderen Mitgliedstaates eine freiheitsentziehende Sanktion rechtskräftig verhängt hat, die
+
+a) vollstreckbar ist und
+
+b) in den Fällen des § 84g Absatz 5 in eine Sanktion umgewandelt werden kann, die ihr im deutschen Recht am meisten entspricht,
 
 2. auch nach deutschem Recht, ungeachtet etwaiger Verfahrenshindernisse und gegebenenfalls bei sinngemäßer Umstellung des Sachverhalts, wegen der dem Erkenntnis zugrunde liegenden Tat eine Strafe, Maßregel der Besserung und Sicherung oder Geldbuße hätte verhängt werden können und
 
-3. die verurteilte Person a)die deutsche Staatsangehörigkeit besitzt oder in der Bundesrepublik Deutschland rechtmäßig auf Dauer ihren gewöhnlichen Aufenthalt hat und kein Verfahren zur Beendigung des Aufenthalts durchgeführt wird,b)sich in der Bundesrepublik Deutschland oder in dem Mitgliedstaat aufhält, in dem gegen sie das Erkenntnis ergangen ist, undc)sofern sie sich in dem Mitgliedstaat aufhält, in dem gegen sie das Erkenntnis ergangen ist, sich gemäß den Bestimmungen dieses Mitgliedstaates mit der Vollstreckung in der Bundesrepublik Deutschland einverstanden erklärt hat. die deutsche Staatsangehörigkeit besitzt oder in der Bundesrepublik Deutschland rechtmäßig auf Dauer ihren gewöhnlichen Aufenthalt hat und kein Verfahren zur Beendigung des Aufenthalts durchgeführt wird, sich in der Bundesrepublik Deutschland oder in dem Mitgliedstaat aufhält, in dem gegen sie das Erkenntnis ergangen ist, und sofern sie sich in dem Mitgliedstaat aufhält, in dem gegen sie das Erkenntnis ergangen ist, sich gemäß den Bestimmungen dieses Mitgliedstaates mit der Vollstreckung in der Bundesrepublik Deutschland einverstanden erklärt hat.
+3. die verurteilte Person
+
+a) die deutsche Staatsangehörigkeit besitzt oder in der Bundesrepublik Deutschland rechtmäßig auf Dauer ihren gewöhnlichen Aufenthalt hat und kein Verfahren zur Beendigung des Aufenthalts durchgeführt wird,
+
+b) sich in der Bundesrepublik Deutschland oder in dem Mitgliedstaat aufhält, in dem gegen sie das Erkenntnis ergangen ist, und
+
+c) sofern sie sich in dem Mitgliedstaat aufhält, in dem gegen sie das Erkenntnis ergangen ist, sich gemäß den Bestimmungen dieses Mitgliedstaates mit der Vollstreckung in der Bundesrepublik Deutschland einverstanden erklärt hat.
 
 (2) Abweichend von Absatz 1 Nummer 2 ist die Vollstreckung in Steuer-, Zoll- und Währungsangelegenheiten auch zulässig, wenn das deutsche Recht keine gleichartigen Steuer-, Zoll- und Währungsbestimmungen enthält wie das Recht des anderen Mitgliedstaates.
 
@@ -1292,6 +1359,8 @@ Die Bundesregierung unterrichtet den Rat der Europäischen Union, wenn es wieder
 
 2. der ersuchende Mitgliedstaat durch eine zuständige Stelle rechtskräftig entschieden hat, dass die verurteilte Person kein Aufenthaltsrecht in seinem Hoheitsbereich hat und sie deshalb nach der Entlassung aus dem Strafvollzug in die Bundesrepublik Deutschland ausgewiesen oder abgeschoben werden kann.
 
+> (+++ §§ 84 bis 85f: Zur Anwendung vgl. § 98b +++)
+
 ### § 84b — Ergänzende Zulässigkeitsvoraussetzungen
 
 (1) Die Vollstreckung ist nicht zulässig, wenn
@@ -1300,7 +1369,11 @@ Die Bundesregierung unterrichtet den Rat der Europäischen Union, wenn es wieder
 
 2. die verurteilte Person zu der Verhandlung, die dem Erkenntnis zugrunde liegt, nicht persönlich erschienen ist,
 
-3. die verurteilte Person a)wegen derselben Tat, die dem Erkenntnis zugrunde liegt, bereits von einem anderen Mitgliedstaat als dem, in dem gegen sie das Erkenntnis ergangen ist, rechtskräftig abgeurteilt worden ist undb)zu einer Sanktion verurteilt worden ist und diese bereits vollstreckt worden ist, gerade vollstreckt wird oder nach dem Recht des Urteilsstaates nicht mehr vollstreckt werden kann oder wegen derselben Tat, die dem Erkenntnis zugrunde liegt, bereits von einem anderen Mitgliedstaat als dem, in dem gegen sie das Erkenntnis ergangen ist, rechtskräftig abgeurteilt worden ist und zu einer Sanktion verurteilt worden ist und diese bereits vollstreckt worden ist, gerade vollstreckt wird oder nach dem Recht des Urteilsstaates nicht mehr vollstreckt werden kann oder
+3. die verurteilte Person
+
+a) wegen derselben Tat, die dem Erkenntnis zugrunde liegt, bereits von einem anderen Mitgliedstaat als dem, in dem gegen sie das Erkenntnis ergangen ist, rechtskräftig abgeurteilt worden ist und
+
+b) zu einer Sanktion verurteilt worden ist und diese bereits vollstreckt worden ist, gerade vollstreckt wird oder nach dem Recht des Urteilsstaates nicht mehr vollstreckt werden kann oder
 
 4. die Vollstreckung nach deutschem Recht verjährt ist oder bei sinngemäßer Umstellung des Sachverhalts verjährt wäre.
 
@@ -1308,7 +1381,13 @@ Die Bundesregierung unterrichtet den Rat der Europäischen Union, wenn es wieder
 
 (3) In Abweichung von Absatz 1 Nummer 2 ist die Vollstreckung auch zulässig, wenn
 
-1. die verurteilte Person rechtzeitig a)persönlich zu der Verhandlung, die zu dem Erkenntnis geführt hat, geladen wurde oderb)auf andere Weise tatsächlich offiziell von dem vorgesehenen Termin und Ort der Verhandlung, die zu dem Erkenntnis geführt hat, in Kenntnis gesetzt wurde, sodass zweifelsfrei nachgewiesen wurde, dass die verurteilte Person von der anberaumten Verhandlung Kenntnis hatte, undc)dabei darauf hingewiesen wurde, dass ein Erkenntnis auch in ihrer Abwesenheit ergehen kann, persönlich zu der Verhandlung, die zu dem Erkenntnis geführt hat, geladen wurde oder auf andere Weise tatsächlich offiziell von dem vorgesehenen Termin und Ort der Verhandlung, die zu dem Erkenntnis geführt hat, in Kenntnis gesetzt wurde, sodass zweifelsfrei nachgewiesen wurde, dass die verurteilte Person von der anberaumten Verhandlung Kenntnis hatte, und dabei darauf hingewiesen wurde, dass ein Erkenntnis auch in ihrer Abwesenheit ergehen kann,
+1. die verurteilte Person rechtzeitig
+
+a) persönlich zu der Verhandlung, die zu dem Erkenntnis geführt hat, geladen wurde oder
+
+b) auf andere Weise tatsächlich offiziell von dem vorgesehenen Termin und Ort der Verhandlung, die zu dem Erkenntnis geführt hat, in Kenntnis gesetzt wurde, sodass zweifelsfrei nachgewiesen wurde, dass die verurteilte Person von der anberaumten Verhandlung Kenntnis hatte, und
+
+c) dabei darauf hingewiesen wurde, dass ein Erkenntnis auch in ihrer Abwesenheit ergehen kann,
 
 2. die verurteilte Person in Kenntnis des gegen sie gerichteten Verfahrens, an dem ein Verteidiger beteiligt war, eine persönliche Ladung durch Flucht verhindert hat oder
 
@@ -1320,11 +1399,17 @@ Die Bundesregierung unterrichtet den Rat der Europäischen Union, wenn es wieder
 
 2. innerhalb geltender Fristen keine Wiederaufnahme des Verfahrens oder kein Berufungsverfahren beantragt hat.
 
+Die verurteilte Person muss zuvor ausdrücklich über ihr Recht auf Wiederaufnahme des Verfahrens oder auf ein Berufungsverfahren, an dem sie teilnehmen kann und bei dem der Sachverhalt, einschließlich neuer Beweismittel, erneut geprüft und das ursprüngliche Erkenntnis aufgehoben werden kann, belehrt worden sein.
+
+> (+++ §§ 84 bis 85f: Zur Anwendung vgl. § 98b +++)
+
 ### § 84c — Unterlagen
 
 (1) Die Vollstreckung eines ausländischen Erkenntnisses nach Maßgabe des Rahmenbeschlusses Freiheitsstrafen ist nur zulässig, wenn durch den anderen Mitgliedstaat das Original oder eine beglaubigte Abschrift des Erkenntnisses zusammen mit einer vollständig ausgefüllten Bescheinigung übermittelt wird, die dem Formblatt in Anhang I des Rahmenbeschlusses Freiheitsstrafen in der jeweils gültigen Fassung entspricht.
 
 (2) Liegt eine Bescheinigung nach Absatz 1 vor, ist diese jedoch unvollständig, so kann die zuständige Behörde auf die Vorlage einer vervollständigten Bescheinigung verzichten, wenn sich die erforderlichen Angaben aus dem zu vollstreckenden Erkenntnis oder aus anderen beigefügten Unterlagen ergeben.
+
+> (+++ §§ 84 bis 85f: Zur Anwendung vgl. § 98b +++)
 
 ### § 84d — Bewilligungshindernisse
 
@@ -1332,7 +1417,11 @@ Die Bewilligung einer nach den §§ 84a bis 84c zulässigen Vollstreckung kann n
 
 1. die Bescheinigung (§ 84c Absatz 1) unvollständig ist oder offensichtlich nicht dem zu vollstreckenden Erkenntnis entspricht und der andere Mitgliedstaat diese Angaben nicht vollständig oder berichtigt nachgereicht hat,
 
-2. das Erkenntnis gegen eine Person mit deutscher Staatsangehörigkeit vollstreckt werden soll und a)die Person weder ihren Lebensmittelpunkt in der Bundesrepublik Deutschland hat nochb)der andere Mitgliedstaat durch eine zuständige Stelle rechtskräftig entschieden hat, dass die Person kein Aufenthaltsrecht in seinem Hoheitsbereich hat und sie deshalb nach der Entlassung aus dem Strafvollzug in die Bundesrepublik Deutschland ausreisepflichtig ist, die Person weder ihren Lebensmittelpunkt in der Bundesrepublik Deutschland hat noch der andere Mitgliedstaat durch eine zuständige Stelle rechtskräftig entschieden hat, dass die Person kein Aufenthaltsrecht in seinem Hoheitsbereich hat und sie deshalb nach der Entlassung aus dem Strafvollzug in die Bundesrepublik Deutschland ausreisepflichtig ist,
+2. das Erkenntnis gegen eine Person mit deutscher Staatsangehörigkeit vollstreckt werden soll und
+
+a) die Person weder ihren Lebensmittelpunkt in der Bundesrepublik Deutschland hat noch
+
+b) der andere Mitgliedstaat durch eine zuständige Stelle rechtskräftig entschieden hat, dass die Person kein Aufenthaltsrecht in seinem Hoheitsbereich hat und sie deshalb nach der Entlassung aus dem Strafvollzug in die Bundesrepublik Deutschland ausreisepflichtig ist,
 
 3. die Tat zu einem wesentlichen Teil in der Bundesrepublik Deutschland oder in einem der in § 4 des Strafgesetzbuchs genannten Verkehrsmittel begangen wurde,
 
@@ -1342,6 +1431,8 @@ Die Bewilligung einer nach den §§ 84a bis 84c zulässigen Vollstreckung kann n
 
 6. der andere Mitgliedstaat seine Zustimmung dazu versagt hat, dass die verurteilte Person nach ihrer Überstellung wegen einer anderen Tat, die sie vor der Überstellung begangen hat und die nicht dem Erkenntnis zugrunde liegt, verfolgt, verurteilt oder einer freiheitsentziehenden Maßnahme unterworfen werden kann.
 
+> (+++ §§ 84 bis 85f: Zur Anwendung vgl. § 98b +++)
+
 ### § 84e — Vorläufige Bewilligungsentscheidung
 
 (1) Über die Bewilligung der Vollstreckung entscheidet die nach § 50 Satz 2 und § 51 zuständige Staatsanwaltschaft. Sie gibt der verurteilten Person Gelegenheit, sich zu äußern. Hiervon kann abgesehen werden, wenn die verurteilte Person bereits im anderen Mitgliedstaat angehört wurde.
@@ -1349,6 +1440,8 @@ Die Bewilligung einer nach den §§ 84a bis 84c zulässigen Vollstreckung kann n
 (2) Entscheidet die Staatsanwaltschaft, die Bewilligungshindernisse nach § 84d Nummer 1 bis 6 nicht geltend zu machen, begründet sie diese Entscheidung in dem Antrag auf gerichtliche Entscheidung über die Vollstreckbarkeit.
 
 (3) Bewilligt die Staatsanwaltschaft die Vollstreckung in der Bundesrepublik Deutschland nicht, begründet sie diese Entscheidung. Die Staatsanwaltschaft stellt der verurteilten Person die Entscheidung zu, sofern die verurteilte Person sich mit der Vollstreckung in der Bundesrepublik Deutschland einverstanden erklärt hat. Die verurteilte Person kann binnen zwei Wochen nach Zustellung einen Antrag auf gerichtliche Entscheidung stellen. Die §§ 297 bis 300 und 302 Absatz 1 Satz 1, Absatz 2 der Strafprozessordnung über Rechtsmittel und die §§ 42 bis 47 der Strafprozessordnung über Fristen und Wiedereinsetzung in den vorigen Stand gelten entsprechend.
+
+> (+++ §§ 84 bis 85f: Zur Anwendung vgl. § 98b +++)
 
 ### § 84f — Gerichtliches Verfahren
 
@@ -1362,6 +1455,8 @@ Die Bewilligung einer nach den §§ 84a bis 84c zulässigen Vollstreckung kann n
 
 (5) § 30 Absatz 2 Satz 2 gilt entsprechend mit der Maßgabe, dass das Gericht auch Beweis darüber erheben kann, ob die Staatsanwaltschaft ihr Ermessen fehlerfrei ausgeübt hat. § 30 Absatz 2 Satz 4, Absatz 3 sowie § 31 Absatz 1 und 4 gelten entsprechend. Befindet sich die verurteilte Person im Geltungsbereich dieses Gesetzes, so gelten auch § 30 Absatz 2 Satz 1 sowie § 31 Absatz 2 und 3 entsprechend.
 
+> (+++ §§ 84 bis 85f: Zur Anwendung vgl. § 98b +++)
+
 ### § 84g — Gerichtliche Entscheidung
 
 (1) Über die Anträge auf gerichtliche Entscheidung nach § 84e Absatz 2 und 3 entscheidet das Landgericht durch Beschluss.
@@ -1374,6 +1469,8 @@ Die Bewilligung einer nach den §§ 84a bis 84c zulässigen Vollstreckung kann n
 
 2. ihr Ermessen, Bewilligungshindernisse nach § 84d Nummer 1 bis 6 geltend zu machen, fehlerhaft ausgeübt hat und eine andere Ermessensentscheidung nicht gerechtfertigt ist; kommt jedoch eine andere Ermessensentscheidung in Betracht, hebt das Gericht die Entscheidung der Staatsanwaltschaft auf und reicht ihr die Akten zur erneuten Ermessensausübung unter Beachtung der Rechtsauffassung des Gerichts zurück.
 
+§ 54 Absatz 4 gilt entsprechend mit der Maßgabe, dass anstatt der nach § 58 erlittenen Haft die nach § 84j erlittene Haft anzurechnen ist. § 55 Absatz 2 und 3 gilt entsprechend.
+
 (4) Überschreitet die durch das ausländische Erkenntnis verhängte Sanktion das Höchstmaß, das im Geltungsbereich dieses Gesetzes für die Tat angedroht ist, ermäßigt das Gericht die Sanktion auf dieses Höchstmaß. § 54 Absatz 1 Satz 4 und § 54a Absatz 1 Nummer 1, Absatz 2 und 3 gelten entsprechend.
 
 (5) In seiner Entscheidung gemäß den Absätzen 3 und 4 wandelt das Gericht die verhängte Sanktion in die ihr im deutschen Recht am meisten entsprechende Sanktion um, wenn
@@ -1381,6 +1478,10 @@ Die Bewilligung einer nach den §§ 84a bis 84c zulässigen Vollstreckung kann n
 1. die verhängte Sanktion ihrer Art nach keiner Sanktion entspricht, die das im Geltungsbereich dieses Gesetzes geltende Recht vorsieht, oder
 
 2. die verurteilte Person zur Zeit der Tat das 21. Lebensjahr noch nicht vollendet hat; insoweit gelten die Vorschriften des Jugendgerichtsgesetzes entsprechend.
+
+Für die Höhe der umgewandelten Sanktion ist das ausländische Erkenntnis maßgebend; die im anderen Mitgliedstaat verhängte Sanktion darf nach Art oder Dauer durch die umgewandelte Sanktion nicht verschärft werden.
+
+> (+++ §§ 84 bis 85f: Zur Anwendung vgl. § 98b +++)
 
 ### § 84h — Bewilligung nach gerichtlicher Entscheidung
 
@@ -1391,6 +1492,8 @@ Die Bewilligung einer nach den §§ 84a bis 84c zulässigen Vollstreckung kann n
 (3) Die Bewilligungsentscheidung ist unanfechtbar.
 
 (4) Über die Bewilligung soll innerhalb von 90 Tagen nach Eingang der in § 84c Absatz 1 bezeichneten Unterlagen bei der Staatsanwaltschaft entschieden werden. Eine endgültig ablehnende Bewilligungsentscheidung ist zu begründen.
+
+> (+++ §§ 84 bis 85f: Zur Anwendung vgl. § 98b +++)
 
 ### § 84i — Spezialität
 
@@ -1406,6 +1509,10 @@ Die Bewilligung einer nach den §§ 84a bis 84c zulässigen Vollstreckung kann n
 
 4. der andere Mitgliedstaat oder die überstellte Person auf die Anwendung von Absatz 1 verzichtet hat.
 
+Der Verzicht der überstellten Person nach Satz 1 Nummer 4 ist nach ihrer Überstellung zu Protokoll eines Richters oder Staatsanwalts zu erklären. Die Verzichtserklärung ist unwiderruflich. Die überstellte Person ist über die Rechtsfolgen ihres Verzichts und dessen Unwiderruflichkeit zu belehren.
+
+> (+++ §§ 84 bis 85f: Zur Anwendung vgl. § 98b +++)
+
 ### § 84j — Sicherung der Vollstreckung
 
 § 58 Absatz 1, 2 und 4 gilt mit der Maßgabe, dass die Haft gegen die verurteilte Person angeordnet werden kann, wenn
@@ -1418,11 +1525,15 @@ Die Bewilligung einer nach den §§ 84a bis 84c zulässigen Vollstreckung kann n
 
 4. die Gefahr besteht, dass sich die verurteilte Person dem Verfahren über die Vollstreckbarkeit oder der Vollstreckung entzieht.
 
+> (+++ §§ 84 bis 85f: Zur Anwendung vgl. § 98b +++)
+
 ### § 84k — Ergänzende Regelungen zur Vollstreckung
 
 (1) Die Vollstreckung des Restes der freiheitsentziehenden Sanktion kann zur Bewährung ausgesetzt werden. Die Vorschriften des Strafgesetzbuchs gelten entsprechend. Die Entscheidung über eine Aussetzung zur Bewährung ist bereits zu dem Zeitpunkt zu treffen, zu dem die verurteilte Person bei einer fortwährenden Vollstreckung in dem anderen Mitgliedstaat nach dessen Recht einen Anspruch auf Prüfung der Aussetzung zur Bewährung hätte.
 
 (2) In Abweichung von § 57 Absatz 6 ist nach Beginn der Vollstreckung in der Bundesrepublik Deutschland von der Vollstreckung nur abzusehen, wenn eine zuständige Stelle des anderen Mitgliedstaates mitteilt, dass die Voraussetzungen für die Vollstreckung auf Grund eines Wiederaufnahmeverfahrens, einer Amnestie oder einer Gnadenentscheidung entfallen sind. Von der Vollstreckung kann ferner abgesehen werden, wenn die verurteilte Person aus der Haft in der Bundesrepublik Deutschland geflohen ist.
+
+> (+++ §§ 84 bis 85f: Zur Anwendung vgl. § 98b +++)
 
 ### § 84l — Durchbeförderung zur Vollstreckung
 
@@ -1434,11 +1545,15 @@ Die Bewilligung einer nach den §§ 84a bis 84c zulässigen Vollstreckung kann n
 
 (4) Die Durchbeförderung einer Person mit deutscher Staatsangehörigkeit ist nur zulässig, wenn sie gemäß den Bestimmungen des Mitgliedstaates zustimmt, in dem das zu vollstreckende Erkenntnis gegen sie ergangen ist. Die Zustimmung kann nicht widerrufen werden.
 
+> (+++ §§ 84 bis 85f: Zur Anwendung vgl. § 98b +++)
+
 ### § 84m — Durchbeförderungsverfahren
 
 (1) Für das Durchbeförderungsverfahren gelten die §§ 44 und 45 Absatz 1, 2, 4 bis 7 entsprechend. Eine Durchbeförderung ist zu bewilligen, wenn ein Durchbeförderungshaftbefehl erlassen worden ist.
 
 (2) Über ein Ersuchen auf Durchbeförderung soll innerhalb einer Woche ab Eingang des Ersuchens entschieden werden.
+
+> (+++ §§ 84 bis 85f: Zur Anwendung vgl. § 98b +++)
 
 ### § 84n — Durchbeförderung auf dem Luftweg
 
@@ -1447,6 +1562,8 @@ Die Bewilligung einer nach den §§ 84a bis 84c zulässigen Vollstreckung kann n
 (2) Zur Sicherung der Durchbeförderung sind bei einer unvorhergesehenen Zwischenlandung die Staatsanwaltschaft und die Beamten des Polizeidienstes zur vorläufigen Festnahme befugt.
 
 (3) § 47 Absatz 3, 4, 6 Satz 1 und Absatz 7 gilt entsprechend. § 47 Absatz 5 gilt entsprechend für den Durchbeförderungshaftbefehl mit der Maßgabe, dass dieser schon vor Eingang der Unterlagen gemäß § 84l Absatz 2 erlassen werden kann. Eine Durchbeförderung ist zu bewilligen, wenn das Oberlandesgericht den Durchbeförderungshaftbefehl aufrechterhalten hat.
+
+> (+++ §§ 84 bis 85f: Zur Anwendung vgl. § 98b +++)
 
 ## Unterabschnitt 2: Vollstreckung deutscher Erkenntnisse in einem anderen Mitgliedstaat der Europäischen Union
 
@@ -1460,17 +1577,23 @@ Die Bewilligung einer nach den §§ 84a bis 84c zulässigen Vollstreckung kann n
 
 2. das Gericht die Vollstreckung der freiheitsentziehenden Sanktion in dem anderen Mitgliedstaat auf Antrag der Vollstreckungsbehörde gemäß § 85c für zulässig erklärt hat.
 
+Das Einverständnis der verurteilten Person nach Satz 1 Nummer 1 ist zu Protokoll eines Richters zu erklären. Das Einverständnis kann nicht widerrufen werden. Die verurteilte Person ist über die Rechtsfolgen ihres Einverständnisses und dessen Unwiderruflichkeit zu belehren.
+
 (3) Entscheidet die Vollstreckungsbehörde, ein Ersuchen um Vollstreckung an einen anderen Mitgliedstaat zu stellen, so hat sie die verurteilte Person schriftlich davon zu unterrichten. Hält sich die verurteilte Person im Hoheitsbereich des anderen Mitgliedstaates auf, darf die Vollstreckungsbehörde dessen zuständige Behörde bitten, die Unterrichtung an die verurteilte Person weiterzuleiten. Dem Ersuchen um Vollstreckung sind die Stellungnahmen, die die verurteilte Person und ihr gesetzlicher Vertreter abgegeben haben, in schriftlicher Form beizufügen.
 
 (4) Die Vollstreckungsbehörde kann ein Ersuchen um Vollstreckung zurücknehmen, solange der andere Mitgliedstaat mit der Vollstreckung noch nicht begonnen hat.
 
 (5) Bewilligt die Vollstreckungsbehörde nicht, dass die freiheitsentziehende Sanktion in einem anderen Mitgliedstaat vollstreckt wird, oder nimmt sie ein Ersuchen gemäß Absatz 4 zurück, so begründet sie diese Entscheidung. Die Vollstreckungsbehörde stellt die Entscheidung der verurteilten Person zu, sofern die verurteilte Person die Vollstreckung in dem anderen Mitgliedstaat beantragt oder sie mit einer solchen Vollstreckung ihr Einverständnis erklärt hat. Die verurteilte Person kann binnen zwei Wochen nach Zustellung einen Antrag auf gerichtliche Entscheidung stellen. Die §§ 297 bis 300 und 302 Absatz 1 Satz 1, Absatz 2 der Strafprozessordnung über Rechtsmittel und die §§ 42 bis 47 der Strafprozessordnung über Fristen und Wiedereinsetzung in den vorigen Stand gelten entsprechend.
 
+> (+++ §§ 84 bis 85f: Zur Anwendung vgl. § 98b +++)
+
 ### § 85a — Gerichtliches Verfahren
 
 (1) Das nach § 71 Absatz 4 Satz 2 und 3 zuständige Oberlandesgericht entscheidet auf Antrag der Vollstreckungsbehörde nach § 85 Absatz 2 Satz 1 Nummer 2 oder auf Antrag der verurteilten Person nach § 85 Absatz 5 Satz 3 durch Beschluss. Die Vollstreckungsbehörde bereitet die Entscheidung vor.
 
 (2) § 13 Absatz 1 Satz 2, § 30 Absatz 2 Satz 2 und 4, Absatz 3, § 31 Absatz 1 und 4 sowie die §§ 33, 42 und 53 gelten entsprechend. Befindet sich die verurteilte Person im Geltungsbereich dieses Gesetzes, so gelten auch § 30 Absatz 2 Satz 1 sowie § 31 Absatz 2 und 3 entsprechend.
+
+> (+++ §§ 84 bis 85f: Zur Anwendung vgl. § 98b +++)
 
 ### § 85b — Gerichtliche Entscheidung auf Antrag der verurteilten Person
 
@@ -1484,6 +1607,8 @@ Die Bewilligung einer nach den §§ 84a bis 84c zulässigen Vollstreckung kann n
 
 (3) Soweit der Antrag der verurteilten Person auf gerichtliche Entscheidung zulässig und begründet ist, erklärt das Gericht die Vollstreckung der freiheitsentziehenden Sanktion in dem anderen Mitgliedstaat für zulässig, wenn eine andere Ermessensentscheidung nicht gerechtfertigt ist. Kommt jedoch eine andere Ermessensentscheidung in Betracht, hebt das Gericht die Entscheidung der Vollstreckungsbehörde auf und reicht ihr die Akten zur erneuten Ermessensausübung unter Beachtung der Rechtsauffassung des Gerichts zurück.
 
+> (+++ §§ 84 bis 85f: Zur Anwendung vgl. § 98b +++)
+
 ### § 85c — Gerichtliche Entscheidung auf Antrag der Vollstreckungsbehörde
 
 Auf Antrag der Vollstreckungsbehörde erklärt es das Gericht nach Maßgabe des Rahmenbeschlusses Freiheitsstrafen für zulässig, in einem anderen Mitgliedstaat eine freiheitsentziehende Sanktion gegen eine Person mit nichtdeutscher oder ohne Staatsangehörigkeit zu vollstrecken, wenn die verurteilte Person
@@ -1492,9 +1617,13 @@ Auf Antrag der Vollstreckungsbehörde erklärt es das Gericht nach Maßgabe des 
 
 2. gemäß § 50 des Aufenthaltsgesetzes nach Feststellung der zuständigen Stelle zur Ausreise aus der Bundesrepublik Deutschland verpflichtet ist.
 
+> (+++ §§ 84 bis 85f: Zur Anwendung vgl. § 98b +++)
+
 ### § 85d — Bewilligung nach gerichtlicher Entscheidung
 
 Die Vollstreckungsbehörde darf die Vollstreckung der freiheitsentziehenden Sanktion nur bewilligen, wenn das Gericht die Vollstreckung in dem anderen Mitgliedstaat für zulässig erklärt hat. Die Vollstreckungsbehörde bewilligt die Vollstreckung nach Maßgabe der rechtskräftigen gerichtlichen Entscheidung. Die Bewilligungsentscheidung ist unanfechtbar.
+
+> (+++ §§ 84 bis 85f: Zur Anwendung vgl. § 98b +++)
 
 ### § 85e — Inländisches Vollstreckungsverfahren
 
@@ -1503,6 +1632,8 @@ Die Vollstreckungsbehörde darf die Vollstreckung der freiheitsentziehenden Sank
 (2) Die deutsche Vollstreckungsbehörde sieht von der Vollstreckung ab, soweit der andere Mitgliedstaat sie übernommen und durchgeführt hat. Sie kann die Vollstreckung fortsetzen, sobald der andere Mitgliedstaat ihr mitgeteilt hat, dass die verurteilte Person aus der Haft geflohen ist.
 
 (3) Ersucht der andere Mitgliedstaat um Zustimmung, eine weitere Tat verfolgen oder eine Strafe oder sonstige Sanktion wegen einer weiteren Tat vollstrecken zu dürfen, so ist die Stelle für die Entscheidung über die Zustimmung zuständig, die für die Bewilligung einer Auslieferung zuständig wäre. Die Zustimmung wird erteilt, wenn eine Auslieferung gemäß § 79 Absatz 1 wegen der weiteren Tat zu bewilligen wäre. § 78 Absatz 1 und § 79 Absatz 2 bis § 83b gelten entsprechend. Anstelle der in § 83a Absatz 1 genannten Unterlagen genügt für die Erteilung der Zustimmung eine Urkunde der zuständigen Stelle des anderen Mitgliedstaates, die die in § 83a Absatz 1 bezeichneten Angaben enthält. Über die Zustimmung soll innerhalb von 30 Tagen entschieden werden, nachdem die Unterlagen mit den Angaben gemäß § 83a Absatz 1 bei der Vollstreckungsbehörde eingegangen sind.
+
+> (+++ §§ 84 bis 85f: Zur Anwendung vgl. § 98b +++)
 
 ### § 85f — Sicherung der weiteren Vollstreckung
 
@@ -1515,6 +1646,8 @@ Die Vollstreckungsbehörde darf die Vollstreckung der freiheitsentziehenden Sank
 (2) Bereits bevor die Vollstreckung auf den anderen Mitgliedstaat übertragen wird, kann das Gericht die Festhalteanordnung und zudem die Anordnung der Ausschreibung zur Festnahme und die Anordnung der erforderlichen Fahndungsmaßnahmen erlassen. Hält sich die verurteilte Person im Geltungsbereich dieses Gesetzes auf, ist sie zu richterlichem Protokoll über die Anordnungen nach Satz 1 zu belehren. Befindet sie sich im Hoheitsgebiet des anderen Mitgliedstaates, stellt ihr das Gericht eine Belehrung zu.
 
 (3) Die Festhalteanordnung, die Anordnung der Ausschreibung zur Festnahme und die Anordnung der erforderlichen Fahndungsmaßnahmen trifft das Gericht des ersten Rechtszuges. Wird gegen die verurteilte Person im Geltungsbereich dieses Gesetzes eine freiheitsentziehende Sanktion vollstreckt, trifft die Strafvollstreckungskammer die Anordnungen nach Satz 1. § 462a Absatz 1 Satz 1 und 2, Absatz 3 Satz 2 und 3, Absatz 6 der Strafprozessordnung gilt entsprechend. § 6 Absatz 2 Satz 1 und 2, die §§ 7 bis 9 Absatz 1 bis 4 Satz 1 und 2, die §§ 10 bis 14 Absatz 2 des Überstellungsausführungsgesetzes vom 26. September 1991 (BGBl. I S. 1954; 1992 I S. 1232; 1994 I S. 1425), das zuletzt durch Artikel 5 des Gesetzes vom 29. Juli 2009 (BGBl. I S. 2274) geändert worden ist, gelten entsprechend.
+
+> (+++ §§ 84 bis 85f: Zur Anwendung vgl. § 98b +++)
 
 ## Unterabschnitt 1: Allgemeine Regelungen
 
@@ -1549,6 +1682,8 @@ Die Vollstreckungsbehörde darf die Vollstreckung der freiheitsentziehenden Sank
 3. einer neben einer Sanktion nach Nummer 1 festgesetzten Entschädigung an das Opfer, wenn das Opfer im Rahmen des Verfahrens im ersuchenden Mitgliedstaat keine zivilrechtlichen Ansprüche geltend machen durfte und ein Gericht in Ausübung seiner strafrechtlichen Zuständigkeit tätig wurde, oder
 
 4. eines neben einer Sanktion nach Nummer 1 festgesetzten Geldbetrages an eine öffentliche Kasse oder an eine Organisation zur Unterstützung von Opfern.
+
+Keine Geldsanktionen sind Anordnungen über die Einziehung sowie Anordnungen zivilrechtlicher Natur, die sich aus Schadensersatzansprüchen und Klagen auf Wiederherstellung des früheren Zustands ergeben und gemäß der Verordnung (EU) Nr. 1215/2012 des Europäischen Parlaments und des Rates vom 12. Dezember 2012 über die gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen (ABl. L 351 vom 20.12.2012, S. 1) vollstreckbar sind.
 
 ### § 87a — Vollstreckungsunterlagen
 
@@ -1586,7 +1721,15 @@ Die Vollstreckung der Geldsanktion ist nur zulässig, wenn die folgenden Unterla
 
 (4) Die Vollstreckung der Geldsanktion ist abweichend von Absatz 3 Nummer 4 jedoch zulässig, wenn
 
-1. die betroffene Person a)rechtzeitig aa)persönlich zu der Verhandlung, die zu der Entscheidung geführt hat, geladen wurde oderbb)auf andere Weise tatsächlich offiziell von dem vorgesehenen Termin und Ort der Verhandlung, die zur Entscheidung geführt hat, in Kenntnis gesetzt wurde, sodass zweifelsfrei nachgewiesen wurde, dass die betroffene Person von der anberaumten Verhandlung Kenntnis hatte, undb)dabei darauf hingewiesen wurde, dass eine Entscheidung auch in ihrer Abwesenheit ergehen kann, rechtzeitig aa)persönlich zu der Verhandlung, die zu der Entscheidung geführt hat, geladen wurde oderbb)auf andere Weise tatsächlich offiziell von dem vorgesehenen Termin und Ort der Verhandlung, die zur Entscheidung geführt hat, in Kenntnis gesetzt wurde, sodass zweifelsfrei nachgewiesen wurde, dass die betroffene Person von der anberaumten Verhandlung Kenntnis hatte, und persönlich zu der Verhandlung, die zu der Entscheidung geführt hat, geladen wurde oder auf andere Weise tatsächlich offiziell von dem vorgesehenen Termin und Ort der Verhandlung, die zur Entscheidung geführt hat, in Kenntnis gesetzt wurde, sodass zweifelsfrei nachgewiesen wurde, dass die betroffene Person von der anberaumten Verhandlung Kenntnis hatte, und dabei darauf hingewiesen wurde, dass eine Entscheidung auch in ihrer Abwesenheit ergehen kann,
+1. die betroffene Person
+
+a) rechtzeitig
+
+aa) persönlich zu der Verhandlung, die zu der Entscheidung geführt hat, geladen wurde oder
+
+bb) auf andere Weise tatsächlich offiziell von dem vorgesehenen Termin und Ort der Verhandlung, die zur Entscheidung geführt hat, in Kenntnis gesetzt wurde, sodass zweifelsfrei nachgewiesen wurde, dass die betroffene Person von der anberaumten Verhandlung Kenntnis hatte, und
+
+b) dabei darauf hingewiesen wurde, dass eine Entscheidung auch in ihrer Abwesenheit ergehen kann,
 
 2. die betroffene Person in Kenntnis des gegen sie gerichteten Verfahrens, an dem ein Verteidiger beteiligt war, eine persönliche Ladung durch Flucht verhindert hat oder
 
@@ -1597,6 +1740,8 @@ Die Vollstreckung der Geldsanktion ist nur zulässig, wenn die folgenden Unterla
 1. ausdrücklich erklärt hat, die ergangene Entscheidung nicht anzufechten, oder
 
 2. innerhalb geltender Fristen keine Wiederaufnahme des Verfahrens oder kein Berufungsverfahren beantragt hat.
+
+Die betroffene Person muss zuvor ausdrücklich über ihr Recht auf Wiederaufnahme des Verfahrens oder auf ein Berufungsverfahren, an dem sie teilnehmen kann und bei dem der Sachverhalt, einschließlich neuer Beweismittel, erneut geprüft und die ursprüngliche Entscheidung aufgehoben werden kann, belehrt worden sein.
 
 (6) Die Vollstreckung der Geldsanktion ist abweichend von Absatz 3 Nummer 4 ferner zulässig, wenn die betroffene Person nach ausdrücklicher Unterrichtung über das Verfahren und die Möglichkeit, bei der Verhandlung persönlich zu erscheinen,
 
@@ -1671,6 +1816,8 @@ Die Vorschrift des § 53 über den Rechtsbeistand gilt entsprechend.
 2. die Bewilligungsbehörde ihr Ermessen, kein Bewilligungshindernis geltend zu machen, fehlerfrei ausgeübt hat und
 
 3. die Geldsanktion nach § 87f Absatz 2 fehlerfrei angepasst wurde.
+
+Soweit der Einspruch wegen Unzulässigkeit der Vollstreckung oder wegen fehlerhafter Ermessensausübung begründet ist, wird die Entscheidung des anderen Mitgliedstaates für nicht vollstreckbar erklärt. Soweit eine Anpassung nach § 87f Absatz 2 fehlerhaft ist oder unterlassen wurde, obwohl sie erforderlich war, passt das Gericht die Geldsanktion an und erklärt die Entscheidung für vollstreckbar. Soweit von der Bewilligungsentscheidung abgewichen wird, ist die Höhe der zu vollstreckenden Geldsanktion in der Beschlussformel anzugeben.
 
 (4) § 77b des Gesetzes über Ordnungswidrigkeiten ist entsprechend anzuwenden.
 
@@ -1788,6 +1935,8 @@ Die Vorschrift des § 53 über den Rechtsbeistand gilt entsprechend.
 
 2. der ersuchte Mitgliedstaat die Vollstreckung verweigert hat.
 
+Die Vollstreckung im Inland ist unzulässig, wenn der ersuchte Mitgliedstaat die Versagung der Vollstreckung darauf gestützt hat, dass gegen den Betroffenen wegen derselben Tat im ersuchten Mitgliedstaat eine Entscheidung ergangen ist oder in einem dritten Staat eine Entscheidung ergangen und vollstreckt worden ist.
+
 (2) § 79a Nummer 2 Buchstabe c des Strafgesetzbuchs und § 34 Absatz 4 Nummer 3 des Gesetzes über Ordnungswidrigkeiten gelten mit der Maßgabe, dass die Vollstreckungsverjährung auch dann ruht, wenn die Zahlungserleichterung in einem anderen Mitgliedstaat der Europäischen Union bewilligt wurde.
 
 ## Abschnitt 3: Einziehung
@@ -1802,7 +1951,11 @@ Außerhalb des Anwendungsbereichs der Verordnung (EU) 2018/1805 des Europäische
 
 1. eine zuständige Behörde eines anderen Mitgliedstaates der Europäischen Union unter Vorlage der in § 88b genannten Unterlagen darum ersucht hat und
 
-2. auch nach deutschem Recht, ungeachtet etwaiger Verfahrenshindernisse und gegebenenfalls bei sinngemäßer Umstellung des Sachverhalts, wegen der Tat, die der ausländischen Anordnung der Einziehung zugrunde liegt, eine derartige Anordnung hätte getroffen werden können, wobei a)außer bei Ersuchen um Vollstreckung einer dem § 73a oder dem § 74a des Strafgesetzbuchs entsprechenden Maßnahme die beiderseitige Strafbarkeit nicht zu prüfen ist, wenn die dem Ersuchen zugrunde liegende Tat nach dem Recht des ersuchenden Mitgliedstaates mit einer Freiheitsstrafe im Höchstmaß von mindestens drei Jahren bedroht ist und den in Artikel 6 Absatz 1 des Rahmenbeschlusses Einziehung aufgeführten Deliktsgruppen zugehörig ist undb)die Vollstreckung in Steuer-, Abgaben-, Zoll- oder Währungsangelegenheiten auch zulässig ist, wenn das deutsche Recht keine gleichartigen Steuern oder Abgaben vorschreibt oder keine gleichartigen Steuer-, Abgaben-, Zoll- oder Währungsbestimmungen enthält wie das Recht des ersuchenden Mitgliedstaates. außer bei Ersuchen um Vollstreckung einer dem § 73a oder dem § 74a des Strafgesetzbuchs entsprechenden Maßnahme die beiderseitige Strafbarkeit nicht zu prüfen ist, wenn die dem Ersuchen zugrunde liegende Tat nach dem Recht des ersuchenden Mitgliedstaates mit einer Freiheitsstrafe im Höchstmaß von mindestens drei Jahren bedroht ist und den in Artikel 6 Absatz 1 des Rahmenbeschlusses Einziehung aufgeführten Deliktsgruppen zugehörig ist und die Vollstreckung in Steuer-, Abgaben-, Zoll- oder Währungsangelegenheiten auch zulässig ist, wenn das deutsche Recht keine gleichartigen Steuern oder Abgaben vorschreibt oder keine gleichartigen Steuer-, Abgaben-, Zoll- oder Währungsbestimmungen enthält wie das Recht des ersuchenden Mitgliedstaates.
+2. auch nach deutschem Recht, ungeachtet etwaiger Verfahrenshindernisse und gegebenenfalls bei sinngemäßer Umstellung des Sachverhalts, wegen der Tat, die der ausländischen Anordnung der Einziehung zugrunde liegt, eine derartige Anordnung hätte getroffen werden können, wobei
+
+a) außer bei Ersuchen um Vollstreckung einer dem § 73a oder dem § 74a des Strafgesetzbuchs entsprechenden Maßnahme die beiderseitige Strafbarkeit nicht zu prüfen ist, wenn die dem Ersuchen zugrunde liegende Tat nach dem Recht des ersuchenden Mitgliedstaates mit einer Freiheitsstrafe im Höchstmaß von mindestens drei Jahren bedroht ist und den in Artikel 6 Absatz 1 des Rahmenbeschlusses Einziehung aufgeführten Deliktsgruppen zugehörig ist und
+
+b) die Vollstreckung in Steuer-, Abgaben-, Zoll- oder Währungsangelegenheiten auch zulässig ist, wenn das deutsche Recht keine gleichartigen Steuern oder Abgaben vorschreibt oder keine gleichartigen Steuer-, Abgaben-, Zoll- oder Währungsbestimmungen enthält wie das Recht des ersuchenden Mitgliedstaates.
 
 (2) Die Vollstreckung einer nach Absatz 1 übersandten Anordnung der Einziehung ist unzulässig, wenn
 
@@ -1816,7 +1969,15 @@ Außerhalb des Anwendungsbereichs der Verordnung (EU) 2018/1805 des Europäische
 
 (3) Die Vollstreckung einer nach Absatz 1 übersandten Anordnung der Einziehung ist in Abweichung von Absatz 2 Nummer 2 jedoch zulässig, wenn
 
-1. die betroffene Person a)rechtzeitig aa)persönlich zu der Verhandlung, die zu der Entscheidung geführt hat, geladen wurde oderbb)auf andere Weise tatsächlich offiziell von dem vorgesehenen Termin und Ort der Verhandlung, die zur Entscheidung geführt hat, in Kenntnis gesetzt wurde, sodass zweifelsfrei nachgewiesen wurde, dass die betroffene Person von der anberaumten Verhandlung Kenntnis hatte, undb)dabei darauf hingewiesen wurde, dass eine Entscheidung auch in ihrer Abwesenheit ergehen kann, rechtzeitig aa)persönlich zu der Verhandlung, die zu der Entscheidung geführt hat, geladen wurde oderbb)auf andere Weise tatsächlich offiziell von dem vorgesehenen Termin und Ort der Verhandlung, die zur Entscheidung geführt hat, in Kenntnis gesetzt wurde, sodass zweifelsfrei nachgewiesen wurde, dass die betroffene Person von der anberaumten Verhandlung Kenntnis hatte, und persönlich zu der Verhandlung, die zu der Entscheidung geführt hat, geladen wurde oder auf andere Weise tatsächlich offiziell von dem vorgesehenen Termin und Ort der Verhandlung, die zur Entscheidung geführt hat, in Kenntnis gesetzt wurde, sodass zweifelsfrei nachgewiesen wurde, dass die betroffene Person von der anberaumten Verhandlung Kenntnis hatte, und dabei darauf hingewiesen wurde, dass eine Entscheidung auch in ihrer Abwesenheit ergehen kann,
+1. die betroffene Person
+
+a) rechtzeitig
+
+aa) persönlich zu der Verhandlung, die zu der Entscheidung geführt hat, geladen wurde oder
+
+bb) auf andere Weise tatsächlich offiziell von dem vorgesehenen Termin und Ort der Verhandlung, die zur Entscheidung geführt hat, in Kenntnis gesetzt wurde, sodass zweifelsfrei nachgewiesen wurde, dass die betroffene Person von der anberaumten Verhandlung Kenntnis hatte, und
+
+b) dabei darauf hingewiesen wurde, dass eine Entscheidung auch in ihrer Abwesenheit ergehen kann,
 
 2. die betroffene Person in Kenntnis des gegen sie gerichteten Verfahrens, an dem ein Verteidiger beteiligt war, eine persönliche Ladung durch Flucht verhindert hat oder
 
@@ -1827,6 +1988,8 @@ Außerhalb des Anwendungsbereichs der Verordnung (EU) 2018/1805 des Europäische
 1. ausdrücklich erklärt hat, die ergangene Entscheidung nicht anzufechten, oder
 
 2. innerhalb geltender Fristen keine Wiederaufnahme des Verfahrens oder kein Berufungsverfahren beantragt hat.
+
+Die betroffene Person muss zuvor ausdrücklich über ihr Recht auf Wiederaufnahme des Verfahrens oder auf ein Berufungsverfahren, an dem sie teilnehmen kann und bei dem der Sachverhalt, einschließlich neuer Beweismittel, erneut geprüft und die ursprüngliche Entscheidung aufgehoben werden kann, belehrt worden sein.
 
 ### § 88b — Unterlagen
 
@@ -1926,19 +2089,73 @@ Auf Ersuchen eines Mitgliedstaates der Europäischen Union um eine Sicherstellun
 
 1. ein Gericht eines anderen Mitgliedstaates ein rechtskräftiges und vollstreckbares Erkenntnis erlassen hat,
 
-2. das Gericht a)die Vollstreckung einer in dem Erkenntnis verhängten freiheitsentziehenden Sanktion zur Bewährung ausgesetzt hat,b)die Vollstreckung des Restes einer in dem Erkenntnis verhängten freiheitsentziehenden Sanktion ausgesetzt hat oderc)gegen die verurteilte Person eine der in Nummer 6 genannten alternativen Sanktionen verhängt hat und für den Fall des Verstoßes gegen die Sanktion eine freiheitsentziehende Sanktion bestimmt hat, die Vollstreckung einer in dem Erkenntnis verhängten freiheitsentziehenden Sanktion zur Bewährung ausgesetzt hat, die Vollstreckung des Restes einer in dem Erkenntnis verhängten freiheitsentziehenden Sanktion ausgesetzt hat oder gegen die verurteilte Person eine der in Nummer 6 genannten alternativen Sanktionen verhängt hat und für den Fall des Verstoßes gegen die Sanktion eine freiheitsentziehende Sanktion bestimmt hat,
+2. das Gericht
+
+a) die Vollstreckung einer in dem Erkenntnis verhängten freiheitsentziehenden Sanktion zur Bewährung ausgesetzt hat,
+
+b) die Vollstreckung des Restes einer in dem Erkenntnis verhängten freiheitsentziehenden Sanktion ausgesetzt hat oder
+
+c) gegen die verurteilte Person eine der in Nummer 6 genannten alternativen Sanktionen verhängt hat und für den Fall des Verstoßes gegen die Sanktion eine freiheitsentziehende Sanktion bestimmt hat,
 
 3. die durch das Gericht verhängte oder gemäß Nummer 2 Buchstabe c bestimmte freiheitsentziehende Sanktion in den Fällen des § 90h Absatz 5 in eine Sanktion umgewandelt werden kann, die ihr im deutschen Recht am meisten entspricht,
 
 4. auch nach deutschem Recht, ungeachtet etwaiger Verfahrenshindernisse und gegebenenfalls bei sinngemäßer Umstellung des Sachverhalts, wegen der dem Erkenntnis zugrunde liegenden Tat eine Strafe, Maßregel der Besserung und Sicherung oder Geldbuße hätte verhängt werden können,
 
-5. die verurteilte Person a)die deutsche Staatsangehörigkeit besitzt oder in der Bundesrepublik Deutschland rechtmäßig ihren gewöhnlichen Aufenthalt hat und kein Verfahren zur Beendigung des Aufenthalts durchgeführt wird, undb)sich in der Bundesrepublik Deutschland aufhält, und die deutsche Staatsangehörigkeit besitzt oder in der Bundesrepublik Deutschland rechtmäßig ihren gewöhnlichen Aufenthalt hat und kein Verfahren zur Beendigung des Aufenthalts durchgeführt wird, und sich in der Bundesrepublik Deutschland aufhält, und
+5. die verurteilte Person
 
-6. der verurteilten Person eine der folgenden Bewährungsmaßnahmen auferlegt wurde oder gegen sie eine der folgenden alternativen Sanktionen verhängt wurde: a)die Verpflichtung, einer bestimmten Behörde jeden Wohnsitzwechsel oder Arbeitsplatzwechsel mitzuteilen,b)die Verpflichtung, bestimmte Orte, Plätze oder festgelegte Gebiete in dem anderen Mitgliedstaat oder in der Bundesrepublik Deutschland nicht zu betreten,c)eine Verpflichtung, die Beschränkungen für das Verlassen des Gebietes der Bundesrepublik Deutschland beinhaltet,d)eine Verpflichtung, die das Verhalten, den Aufenthalt, die Ausbildung und Schulung oder die Freizeitgestaltung betrifft oder die Beschränkungen oder Modalitäten der Ausübung einer beruflichen Tätigkeit beinhaltet,e)die Verpflichtung, sich zu bestimmten Zeiten bei einer bestimmten Behörde zu melden,f)die Verpflichtung, den Kontakt mit bestimmten Personen zu meiden,g)die Verpflichtung, den Kontakt mit bestimmten Gegenständen zu meiden, die von der verurteilten Person für die Begehung einer Straftat verwendet wurden oder verwendet werden könnten,h)die Verpflichtung, den durch die Tat verursachten Schaden finanziell wiedergutzumachen,i)die Verpflichtung, einen Nachweis darüber zu erbringen, dass die Verpflichtung nach Buchstabe h eingehalten wurde,j)die Verpflichtung, einen Nachweis darüber zu erbringen, dass der Schaden finanziell wiedergutgemacht wurde,k)die Verpflichtung, eine gemeinnützige Leistung zu erbringen,l)die Verpflichtung, mit einer Bewährungshelferin oder einem Bewährungshelfer zusammenzuarbeiten,m)die Verpflichtung, sich einer Heilbehandlung, die mit einem körperlichen Eingriff verbunden ist, oder einer Entziehungskur zu unterziehen, sofern die verurteilte Person und gegebenenfalls ihr Erziehungsberechtigter und ihr gesetzlicher Vertreter hierzu ihre Einwilligung erklärt haben,n)die Verpflichtung, nach Kräften den durch die Tat verursachten Schaden wiedergutzumachen,o)die Verpflichtung einer Person, die zur Tatzeit das 21. Lebensjahr noch nicht vollendet hatte, sich persönlich bei der verletzten Person zu entschuldigen,p)die Verpflichtung, einen Geldbetrag zugunsten einer gemeinnützigen Einrichtung zu zahlen, wenn dies im Hinblick auf die Tat und die Persönlichkeit des Täters angebracht ist, oderq)andere Verpflichtungen, die geeignet sind, der verurteilten Person zu helfen, keine Straftaten mehr zu begehen, oder die die Lebensführung der verurteilten Person, die zur Zeit der Tat das einundzwanzigste Lebensjahr noch nicht vollendet hat, regeln und dadurch ihre Erziehung fördern und sichern sollen. die Verpflichtung, einer bestimmten Behörde jeden Wohnsitzwechsel oder Arbeitsplatzwechsel mitzuteilen, die Verpflichtung, bestimmte Orte, Plätze oder festgelegte Gebiete in dem anderen Mitgliedstaat oder in der Bundesrepublik Deutschland nicht zu betreten, eine Verpflichtung, die Beschränkungen für das Verlassen des Gebietes der Bundesrepublik Deutschland beinhaltet, eine Verpflichtung, die das Verhalten, den Aufenthalt, die Ausbildung und Schulung oder die Freizeitgestaltung betrifft oder die Beschränkungen oder Modalitäten der Ausübung einer beruflichen Tätigkeit beinhaltet, die Verpflichtung, sich zu bestimmten Zeiten bei einer bestimmten Behörde zu melden, die Verpflichtung, den Kontakt mit bestimmten Personen zu meiden, die Verpflichtung, den Kontakt mit bestimmten Gegenständen zu meiden, die von der verurteilten Person für die Begehung einer Straftat verwendet wurden oder verwendet werden könnten, die Verpflichtung, den durch die Tat verursachten Schaden finanziell wiedergutzumachen, die Verpflichtung, einen Nachweis darüber zu erbringen, dass die Verpflichtung nach Buchstabe h eingehalten wurde, die Verpflichtung, einen Nachweis darüber zu erbringen, dass der Schaden finanziell wiedergutgemacht wurde, die Verpflichtung, eine gemeinnützige Leistung zu erbringen, die Verpflichtung, mit einer Bewährungshelferin oder einem Bewährungshelfer zusammenzuarbeiten, die Verpflichtung, sich einer Heilbehandlung, die mit einem körperlichen Eingriff verbunden ist, oder einer Entziehungskur zu unterziehen, sofern die verurteilte Person und gegebenenfalls ihr Erziehungsberechtigter und ihr gesetzlicher Vertreter hierzu ihre Einwilligung erklärt haben, die Verpflichtung, nach Kräften den durch die Tat verursachten Schaden wiedergutzumachen, die Verpflichtung einer Person, die zur Tatzeit das 21. Lebensjahr noch nicht vollendet hatte, sich persönlich bei der verletzten Person zu entschuldigen, die Verpflichtung, einen Geldbetrag zugunsten einer gemeinnützigen Einrichtung zu zahlen, wenn dies im Hinblick auf die Tat und die Persönlichkeit des Täters angebracht ist, oder andere Verpflichtungen, die geeignet sind, der verurteilten Person zu helfen, keine Straftaten mehr zu begehen, oder die die Lebensführung der verurteilten Person, die zur Zeit der Tat das einundzwanzigste Lebensjahr noch nicht vollendet hat, regeln und dadurch ihre Erziehung fördern und sichern sollen.
+a) die deutsche Staatsangehörigkeit besitzt oder in der Bundesrepublik Deutschland rechtmäßig ihren gewöhnlichen Aufenthalt hat und kein Verfahren zur Beendigung des Aufenthalts durchgeführt wird, und
+
+b) sich in der Bundesrepublik Deutschland aufhält, und
+
+6. der verurteilten Person eine der folgenden Bewährungsmaßnahmen auferlegt wurde oder gegen sie eine der folgenden alternativen Sanktionen verhängt wurde:
+
+a) die Verpflichtung, einer bestimmten Behörde jeden Wohnsitzwechsel oder Arbeitsplatzwechsel mitzuteilen,
+
+b) die Verpflichtung, bestimmte Orte, Plätze oder festgelegte Gebiete in dem anderen Mitgliedstaat oder in der Bundesrepublik Deutschland nicht zu betreten,
+
+c) eine Verpflichtung, die Beschränkungen für das Verlassen des Gebietes der Bundesrepublik Deutschland beinhaltet,
+
+d) eine Verpflichtung, die das Verhalten, den Aufenthalt, die Ausbildung und Schulung oder die Freizeitgestaltung betrifft oder die Beschränkungen oder Modalitäten der Ausübung einer beruflichen Tätigkeit beinhaltet,
+
+e) die Verpflichtung, sich zu bestimmten Zeiten bei einer bestimmten Behörde zu melden,
+
+f) die Verpflichtung, den Kontakt mit bestimmten Personen zu meiden,
+
+g) die Verpflichtung, den Kontakt mit bestimmten Gegenständen zu meiden, die von der verurteilten Person für die Begehung einer Straftat verwendet wurden oder verwendet werden könnten,
+
+h) die Verpflichtung, den durch die Tat verursachten Schaden finanziell wiedergutzumachen,
+
+i) die Verpflichtung, einen Nachweis darüber zu erbringen, dass die Verpflichtung nach Buchstabe h eingehalten wurde,
+
+j) die Verpflichtung, einen Nachweis darüber zu erbringen, dass der Schaden finanziell wiedergutgemacht wurde,
+
+k) die Verpflichtung, eine gemeinnützige Leistung zu erbringen,
+
+l) die Verpflichtung, mit einer Bewährungshelferin oder einem Bewährungshelfer zusammenzuarbeiten,
+
+m) die Verpflichtung, sich einer Heilbehandlung, die mit einem körperlichen Eingriff verbunden ist, oder einer Entziehungskur zu unterziehen, sofern die verurteilte Person und gegebenenfalls ihr Erziehungsberechtigter und ihr gesetzlicher Vertreter hierzu ihre Einwilligung erklärt haben,
+
+n) die Verpflichtung, nach Kräften den durch die Tat verursachten Schaden wiedergutzumachen,
+
+o) die Verpflichtung einer Person, die zur Tatzeit das 21. Lebensjahr noch nicht vollendet hatte, sich persönlich bei der verletzten Person zu entschuldigen,
+
+p) die Verpflichtung, einen Geldbetrag zugunsten einer gemeinnützigen Einrichtung zu zahlen, wenn dies im Hinblick auf die Tat und die Persönlichkeit des Täters angebracht ist, oder
+
+q) andere Verpflichtungen, die geeignet sind, der verurteilten Person zu helfen, keine Straftaten mehr zu begehen, oder die die Lebensführung der verurteilten Person, die zur Zeit der Tat das einundzwanzigste Lebensjahr noch nicht vollendet hat, regeln und dadurch ihre Erziehung fördern und sichern sollen.
+
+Die Entscheidung nach Satz 1 Nummer 2 Buchstabe b kann anstatt durch ein Gericht auch durch eine andere zuständige Behörde des anderen Mitgliedstaates getroffen werden.
+
+(2) Abweichend von Absatz 1 Satz 1 Nummer 4 sind die Vollstreckung des Erkenntnisses und die Überwachung der darauf beruhenden Bewährungsmaßnahmen oder alternativen Sanktionen in Steuer-, Zoll- und Währungsangelegenheiten auch zulässig, wenn das deutsche Recht keine gleichartigen Steuer-, Zoll- und Währungsbestimmungen enthält wie das Recht des anderen Mitgliedstaates.
 
 (3) Die Überwachung von Bewährungsmaßnahmen oder alternativen Sanktionen, nicht aber die Vollstreckung des ausländischen Erkenntnisses ist auch zulässig, wenn
 
-1. das Gericht statt der Entscheidungen in Absatz 1 Satz 1 Nummer 2 a)gegen die verurteilte Person eine der in Absatz 1 Satz 1 Nummer 6 genannten alternativen Sanktionen verhängt hat und wenn es für den Fall des Verstoßes gegen die Sanktion keine freiheitsentziehende Sanktion bestimmt hat,b)die Straffestsetzung dadurch bedingt zurückgestellt hat, dass der verurteilten Person eine oder mehrere Bewährungsmaßnahmen auferlegt wurden, oderc)der verurteilten Person eine oder mehrere Bewährungsmaßnahmen statt einer freiheitsentziehenden Sanktion auferlegt hat, gegen die verurteilte Person eine der in Absatz 1 Satz 1 Nummer 6 genannten alternativen Sanktionen verhängt hat und wenn es für den Fall des Verstoßes gegen die Sanktion keine freiheitsentziehende Sanktion bestimmt hat, die Straffestsetzung dadurch bedingt zurückgestellt hat, dass der verurteilten Person eine oder mehrere Bewährungsmaßnahmen auferlegt wurden, oder der verurteilten Person eine oder mehrere Bewährungsmaßnahmen statt einer freiheitsentziehenden Sanktion auferlegt hat,
+1. das Gericht statt der Entscheidungen in Absatz 1 Satz 1 Nummer 2
+
+a) gegen die verurteilte Person eine der in Absatz 1 Satz 1 Nummer 6 genannten alternativen Sanktionen verhängt hat und wenn es für den Fall des Verstoßes gegen die Sanktion keine freiheitsentziehende Sanktion bestimmt hat,
+
+b) die Straffestsetzung dadurch bedingt zurückgestellt hat, dass der verurteilten Person eine oder mehrere Bewährungsmaßnahmen auferlegt wurden, oder
+
+c) der verurteilten Person eine oder mehrere Bewährungsmaßnahmen statt einer freiheitsentziehenden Sanktion auferlegt hat,
 
 2. abweichend von Absatz 1 Satz 1 Nummer 3 die freiheitsentziehende Sanktion in den Fällen des § 90h Absatz 5 nicht in eine Sanktion umgewandelt werden kann, die ihr im deutschen Recht am meisten entspricht, oder
 
@@ -1952,7 +2169,11 @@ Auf Ersuchen eines Mitgliedstaates der Europäischen Union um eine Sicherstellun
 
 2. die verurteilte Person zu der Verhandlung, die dem Erkenntnis zugrunde liegt, nicht persönlich erschienen ist,
 
-3. die verurteilte Person a)wegen derselben Tat, die dem Erkenntnis zugrunde liegt, bereits von einem anderen Mitgliedstaat, als dem, in dem gegen sie das Erkenntnis ergangen ist, rechtskräftig abgeurteilt worden ist undb)zu einer Sanktion verurteilt worden ist und diese bereits vollstreckt worden ist, gerade vollstreckt wird oder nach dem Recht des Urteilsstaates nicht mehr vollstreckt werden kann oder wegen derselben Tat, die dem Erkenntnis zugrunde liegt, bereits von einem anderen Mitgliedstaat, als dem, in dem gegen sie das Erkenntnis ergangen ist, rechtskräftig abgeurteilt worden ist und zu einer Sanktion verurteilt worden ist und diese bereits vollstreckt worden ist, gerade vollstreckt wird oder nach dem Recht des Urteilsstaates nicht mehr vollstreckt werden kann oder
+3. die verurteilte Person
+
+a) wegen derselben Tat, die dem Erkenntnis zugrunde liegt, bereits von einem anderen Mitgliedstaat, als dem, in dem gegen sie das Erkenntnis ergangen ist, rechtskräftig abgeurteilt worden ist und
+
+b) zu einer Sanktion verurteilt worden ist und diese bereits vollstreckt worden ist, gerade vollstreckt wird oder nach dem Recht des Urteilsstaates nicht mehr vollstreckt werden kann oder
 
 4. für die Tat, die dem Erkenntnis zugrunde liegt, auch die deutsche Gerichtsbarkeit begründet ist und die Vollstreckung nach deutschem Recht verjährt ist oder bei sinngemäßer Umstellung des Sachverhalts verjährt wäre.
 
@@ -1960,7 +2181,15 @@ Auf Ersuchen eines Mitgliedstaates der Europäischen Union um eine Sicherstellun
 
 (3) In Abweichung von Absatz 1 Nummer 2 sind die Vollstreckung des Erkenntnisses und die Überwachung der darauf beruhenden Bewährungsmaßnahmen oder alternativen Sanktionen auch zulässig, wenn
 
-1. die verurteilte Person a)rechtzeitig aa)persönlich zu der Verhandlung, die zu dem Erkenntnis geführt hat, geladen wurde oderbb)auf andere Weise tatsächlich offiziell von dem vorgesehenen Termin und Ort der Verhandlung, die zu dem Erkenntnis geführt hat, in Kenntnis gesetzt wurde, so dass zweifelsfrei nachgewiesen wurde, dass die verurteilte Person von der anberaumten Verhandlung Kenntnis hatte, undb)dabei darauf hingewiesen wurde, dass ein Erkenntnis auch in ihrer Abwesenheit ergehen kann, rechtzeitig aa)persönlich zu der Verhandlung, die zu dem Erkenntnis geführt hat, geladen wurde oderbb)auf andere Weise tatsächlich offiziell von dem vorgesehenen Termin und Ort der Verhandlung, die zu dem Erkenntnis geführt hat, in Kenntnis gesetzt wurde, so dass zweifelsfrei nachgewiesen wurde, dass die verurteilte Person von der anberaumten Verhandlung Kenntnis hatte, und persönlich zu der Verhandlung, die zu dem Erkenntnis geführt hat, geladen wurde oder auf andere Weise tatsächlich offiziell von dem vorgesehenen Termin und Ort der Verhandlung, die zu dem Erkenntnis geführt hat, in Kenntnis gesetzt wurde, so dass zweifelsfrei nachgewiesen wurde, dass die verurteilte Person von der anberaumten Verhandlung Kenntnis hatte, und dabei darauf hingewiesen wurde, dass ein Erkenntnis auch in ihrer Abwesenheit ergehen kann,
+1. die verurteilte Person
+
+a) rechtzeitig
+
+aa) persönlich zu der Verhandlung, die zu dem Erkenntnis geführt hat, geladen wurde oder
+
+bb) auf andere Weise tatsächlich offiziell von dem vorgesehenen Termin und Ort der Verhandlung, die zu dem Erkenntnis geführt hat, in Kenntnis gesetzt wurde, so dass zweifelsfrei nachgewiesen wurde, dass die verurteilte Person von der anberaumten Verhandlung Kenntnis hatte, und
+
+b) dabei darauf hingewiesen wurde, dass ein Erkenntnis auch in ihrer Abwesenheit ergehen kann,
 
 2. die verurteilte Person in Kenntnis des gegen sie gerichteten Verfahrens, an dem ein Verteidiger beteiligt war, eine persönliche Ladung durch Flucht verhindert hat oder
 
@@ -1972,6 +2201,8 @@ Auf Ersuchen eines Mitgliedstaates der Europäischen Union um eine Sicherstellun
 
 2. innerhalb geltender Fristen keine Wiederaufnahme des Verfahrens oder kein Berufungsverfahren beantragt hat.
 
+Die verurteilte Person muss zuvor ausdrücklich über ihr Recht auf Wiederaufnahme des Verfahrens oder auf ein Berufungsverfahren, an dem sie teilnehmen kann und bei dem der Sachverhalt, einschließlich neuer Beweismittel, erneut geprüft und die ursprüngliche Entscheidung aufgehoben werden kann, belehrt worden sein.
+
 ### § 90d — Unterlagen
 
 (1) Die Vollstreckung eines ausländischen Erkenntnisses und die Überwachung der darauf beruhenden Bewährungsmaßnahmen oder alternativen Sanktionen nach Maßgabe des Rahmenbeschlusses Bewährungsüberwachung sind nur zulässig, wenn durch den anderen Mitgliedstaat das Original oder eine beglaubigte Abschrift des Erkenntnisses und gegebenenfalls der Bewährungsentscheidung zusammen mit einer vollständig ausgefüllten Bescheinigung übermittelt wird, die dem Formblatt in Anhang I des Rahmenbeschlusses Bewährungsüberwachung in der jeweils gültigen Fassung entspricht.
@@ -1982,7 +2213,11 @@ Auf Ersuchen eines Mitgliedstaates der Europäischen Union um eine Sicherstellun
 
 (1) Die Bewilligung der Vollstreckung eines ausländischen Erkenntnisses und der Überwachung der darauf beruhenden Bewährungsmaßnahmen oder alternativen Sanktionen, sofern die Vollstreckung und die Überwachung nach den §§ 90b bis 90d zulässig sind, kann nur abgelehnt werden, wenn eine oder mehrere der folgenden Bedingungen erfüllt sind:
 
-1. die Bescheinigung (§ 90d Absatz 1) a)ist im Hinblick auf Angaben, die im Formblatt verlangt sind, unvollständig oder entspricht offensichtlich nicht dem ausländischen Erkenntnis oder der Bewährungsentscheidung undb)der andere Mitgliedstaat hat diese Angaben nicht vollständig oder berichtigt nachgereicht, ist im Hinblick auf Angaben, die im Formblatt verlangt sind, unvollständig oder entspricht offensichtlich nicht dem ausländischen Erkenntnis oder der Bewährungsentscheidung und der andere Mitgliedstaat hat diese Angaben nicht vollständig oder berichtigt nachgereicht,
+1. die Bescheinigung (§ 90d Absatz 1)
+
+a) ist im Hinblick auf Angaben, die im Formblatt verlangt sind, unvollständig oder entspricht offensichtlich nicht dem ausländischen Erkenntnis oder der Bewährungsentscheidung und
+
+b) der andere Mitgliedstaat hat diese Angaben nicht vollständig oder berichtigt nachgereicht,
 
 2. das Erkenntnis soll gegen eine Person mit deutscher Staatsangehörigkeit vollstreckt werden, die ihren gewöhnlichen Wohnsitz nicht in der Bundesrepublik Deutschland hat,
 
@@ -2034,9 +2269,15 @@ Auf Ersuchen eines Mitgliedstaates der Europäischen Union um eine Sicherstellun
 
 2. die verurteilte Person zur Zeit der Tat das 21. Lebensjahr noch nicht vollendet hat; § 54 Absatz 3 gilt entsprechend.
 
+Für die Höhe der umgewandelten Sanktion ist das ausländische Erkenntnis maßgebend; die umgewandelte Sanktion darf nach Art oder Dauer die im anderen Mitgliedstaat verhängte Sanktion nicht verschärfen.
+
 (6) In Abweichung von Absatz 3 wird allein die Überwachung der Bewährungsmaßnahmen oder alternativen Sanktionen für zulässig erklärt, wenn
 
-1. nur die Überwachung der Bewährungsmaßnahmen oder alternativen Sanktionen nach § 90b Absatz 3 zulässig ist und die Staatsanwaltschaft a)ihr Ermessen, Bewilligungshindernisse nach § 90e Absatz 1 nicht geltend zu machen, fehlerfrei ausgeübt hat oderb)ihr Ermessen, Bewilligungshindernisse nach § 90e Absatz 1 geltend zu machen, fehlerhaft ausgeübt hat und eine andere Ermessensentscheidung nicht gerechtfertigt ist; kommt jedoch eine andere Ermessensentscheidung in Betracht, hebt das Gericht die Entscheidung der Staatsanwaltschaft auf und reicht ihr die Akten zur erneuten Ermessensausübung unter Beachtung der Rechtsauffassung des Gerichts zurück oder ihr Ermessen, Bewilligungshindernisse nach § 90e Absatz 1 nicht geltend zu machen, fehlerfrei ausgeübt hat oder ihr Ermessen, Bewilligungshindernisse nach § 90e Absatz 1 geltend zu machen, fehlerhaft ausgeübt hat und eine andere Ermessensentscheidung nicht gerechtfertigt ist; kommt jedoch eine andere Ermessensentscheidung in Betracht, hebt das Gericht die Entscheidung der Staatsanwaltschaft auf und reicht ihr die Akten zur erneuten Ermessensausübung unter Beachtung der Rechtsauffassung des Gerichts zurück oder
+1. nur die Überwachung der Bewährungsmaßnahmen oder alternativen Sanktionen nach § 90b Absatz 3 zulässig ist und die Staatsanwaltschaft
+
+a) ihr Ermessen, Bewilligungshindernisse nach § 90e Absatz 1 nicht geltend zu machen, fehlerfrei ausgeübt hat oder
+
+b) ihr Ermessen, Bewilligungshindernisse nach § 90e Absatz 1 geltend zu machen, fehlerhaft ausgeübt hat und eine andere Ermessensentscheidung nicht gerechtfertigt ist; kommt jedoch eine andere Ermessensentscheidung in Betracht, hebt das Gericht die Entscheidung der Staatsanwaltschaft auf und reicht ihr die Akten zur erneuten Ermessensausübung unter Beachtung der Rechtsauffassung des Gerichts zurück oder
 
 2. die Staatsanwaltschaft ihr Ermessen, das Bewilligungshindernis nach § 90e Absatz 2 geltend zu machen, fehlerfrei ausgeübt hat.
 
@@ -2049,6 +2290,8 @@ Auf Ersuchen eines Mitgliedstaates der Europäischen Union um eine Sicherstellun
 3. die auferlegten Bewährungsmaßnahmen oder die verhängten alternativen Sanktionen an die Lebensführung der verurteilten Person unzumutbare Anforderungen stellen oder
 
 4. die auferlegten Bewährungsmaßnahmen oder die verhängten alternativen Sanktionen nicht hinreichend bestimmt sind.
+
+Sieht das ausländische Erkenntnis oder die Bewährungsentscheidung eine Bewährungszeit oder Führungsaufsicht von mehr als fünf Jahren vor, so senkt das Gericht die Dauer der Bewährungszeit oder Führungsaufsicht außer in den Fällen des § 68c Absatz 2 und 3 des Strafgesetzbuchs auf das Höchstmaß von fünf Jahren. Wäre nach deutschem Recht Jugendstrafrecht anzuwenden, gilt Satz 2 mit der Maßgabe, dass im Fall einer Bewährungszeit oder Führungsaufsicht von mehr als drei Jahren das Höchstmaß drei Jahre beträgt. § 55 Absatz 1 Satz 2 gilt mit der Maßgabe, dass in der Entscheidungsformel auch die zu überwachenden Bewährungsmaßnahmen oder alternativen Sanktionen und gegebenenfalls die Dauer der Bewährungszeit anzugeben sind.
 
 ### § 90i — Bewilligung nach gerichtlicher Entscheidung
 
@@ -2074,11 +2317,15 @@ Auf Ersuchen eines Mitgliedstaates der Europäischen Union um eine Sicherstellun
 
 4. die Möglichkeit, die Aussetzung zu widerrufen oder die zuvor bestimmte freiheitsentziehende Sanktion zu verhängen.
 
+Hat das Gericht Auflagen und Weisungen nach § 90h Absatz 7 in Weisungen nach § 68b Absatz 1 des Strafgesetzbuchs umgewandelt, so belehrt das Gericht die verurteilte Person auch über die Möglichkeit einer Bestrafung nach § 145a des Strafgesetzbuchs. Der Vorsitzende kann einen beauftragten oder ersuchten Richter mit der Belehrung betrauen.
+
 (4) In Abweichung von § 57 Absatz 6 ist, nachdem mit der Überwachung der Bewährungsmaßnahmen oder alternativen Sanktionen in der Bundesrepublik Deutschland begonnen worden ist, von der Vollstreckung und Überwachung nur abzusehen, wenn
 
 1. eine zuständige Stelle des anderen Mitgliedstaates mitteilt, dass die Voraussetzungen für die Vollstreckung und Überwachung auf Grund eines Wiederaufnahmeverfahrens, einer Amnestie oder einer Gnadenentscheidung entfallen sind oder
 
 2. die verurteilte Person aus der Bundesrepublik Deutschland geflohen ist.
+
+Von der Vollstreckung und Überwachung kann ferner abgesehen werden, wenn die verurteilte Person keinen rechtmäßigen gewöhnlichen Aufenthalt in der Bundesrepublik Deutschland mehr hat oder der andere Mitgliedstaat ein Strafverfahren in anderer Sache gegen die verurteilte Person führt und um ein Absehen von der Vollstreckung und Überwachung ersucht hat.
 
 ### § 90k — Überwachung der verurteilten Person
 
@@ -2092,6 +2339,8 @@ Auf Ersuchen eines Mitgliedstaates der Europäischen Union um eine Sicherstellun
 
 3. die Erteilung, Änderung und Aufhebung von Auflagen und Weisungen, einschließlich der Weisung, die verurteilte Person für die Dauer oder für einen Teil der Bewährungszeit der Aufsicht und Leitung einer Bewährungshelferin oder eines Bewährungshelfers zu unterstellen.
 
+§ 90j Absatz 1 Satz 3 gilt entsprechend.
+
 (3) Nach Beginn der Überwachung der Bewährungsmaßnahmen oder alternativen Sanktionen wird von der Überwachung abgesehen, wenn
 
 1. eine zuständige Stelle des anderen Mitgliedstaates mitteilt, dass die Voraussetzungen für die Überwachung entfallen sind,
@@ -2100,6 +2349,8 @@ Auf Ersuchen eines Mitgliedstaates der Europäischen Union um eine Sicherstellun
 
 3. das Gericht eine Aussetzung zur Bewährung widerrufen würde oder eine freiheitsentziehende Sanktion gegen die verurteilte Person verhängen würde.
 
+§ 90j Absatz 4 Satz 2 gilt entsprechend.
+
 (4) Das Gericht unterrichtet die zuständige Behörde des anderen Mitgliedstaates unverzüglich über
 
 1. jeglichen Verstoß gegen eine Bewährungsmaßnahme oder alternative Sanktion, wenn es gemäß Absatz 1 während der Bewährungszeit allein die Lebensführung der verurteilten Person und die Einhaltung der Bewährungsmaßnahmen und alternativen Sanktionen überwacht,
@@ -2107,6 +2358,8 @@ Auf Ersuchen eines Mitgliedstaates der Europäischen Union um eine Sicherstellun
 2. die nachträglichen Entscheidungen nach Absatz 2 und
 
 3. das Absehen von der Überwachung nach Absatz 3.
+
+Für die Unterrichtung nach Satz 1 Nummer 1 und 2 und die Unterrichtung über das Absehen von der Überwachung nach Satz 1 Nummer 3 in Verbindung mit Absatz 3 Satz 1 Nummer 3 ist das in Anhang II des Rahmenbeschlusses Bewährungsüberwachung wiedergegebene Formblatt zu verwenden.
 
 (5) § 90j Absatz 3 gilt entsprechend mit der Maßgabe, dass das Gericht die verurteilte Person anstatt über die Möglichkeit, die Aussetzung zu widerrufen oder die zuvor bestimmte freiheitsentziehende Sanktion nach § 90j Absatz 3 Satz 1 Nummer 4 zu verhängen, über die Möglichkeit belehrt, von der Überwachung nach Absatz 3 Satz 1 Nummer 3 abzusehen.
 
@@ -2119,6 +2372,8 @@ Auf Ersuchen eines Mitgliedstaates der Europäischen Union um eine Sicherstellun
 1. die Vollstreckung einer im Geltungsbereich dieses Gesetzes verhängten freiheitsentziehenden Sanktion, deren Vollstreckung oder weitere Vollstreckung zur Bewährung ausgesetzt wurde, und
 
 2. die Überwachung der Auflagen und Weisungen, die der verurteilten Person für die Dauer oder für einen Teil der Bewährungszeit erteilt wurden.
+
+Die Vollstreckung nach Satz 1 Nummer 1 kann nur zusammen mit der Überwachung nach Satz 1 Nummer 2 übertragen werden. Die Vollstreckungsbehörde gibt der verurteilten Person Gelegenheit, sich zu äußern. Hiervon kann abgesehen werden, wenn die verurteilte Person einen Antrag auf Übertragung der Vollstreckung und Überwachung an den anderen Mitgliedstaat gestellt hat.
 
 (2) Hält sich die verurteilte Person in der Bundesrepublik Deutschland auf, darf die Vollstreckungsbehörde die Übertragung der Vollstreckung und Überwachung nur bewilligen, wenn sich die verurteilte Person damit einverstanden erklärt hat. Das Einverständnis der verurteilten Person ist zu Protokoll eines Richters zu erklären. Es kann nicht widerrufen werden. Die verurteilte Person ist über die Rechtsfolgen ihres Einverständnisses und dessen Unwiderruflichkeit zu belehren.
 
@@ -2170,9 +2425,31 @@ Auf Ersuchen eines Mitgliedstaates der Europäischen Union um eine Sicherstellun
 
 2. die zu überwachende Person sich, nach Unterrichtung über die Maßnahmen, mit einer Rückkehr in die Bundesrepublik Deutschland oder einem Verbleib dort einverstanden erklärt,
 
-3. die zu überwachende Person a)die deutsche Staatsangehörigkeit besitzt oder in der Bundesrepublik Deutschland rechtmäßig ihren gewöhnlichen Aufenthalt hat oderb)beabsichtigt, umgehend ihren gewöhnlichen Aufenthalt in der Bundesrepublik Deutschland zu begründen, und die Voraussetzungen für die Einreise in das Bundesgebiet und den Aufenthalt darin erfüllt und die deutsche Staatsangehörigkeit besitzt oder in der Bundesrepublik Deutschland rechtmäßig ihren gewöhnlichen Aufenthalt hat oder beabsichtigt, umgehend ihren gewöhnlichen Aufenthalt in der Bundesrepublik Deutschland zu begründen, und die Voraussetzungen für die Einreise in das Bundesgebiet und den Aufenthalt darin erfüllt und
+3. die zu überwachende Person
 
-4. eine oder mehrere der folgenden Maßnahmen überwacht werden soll beziehungsweise sollen: a)die Verpflichtung, einer bestimmten Behörde jeden Wohnsitzwechsel mitzuteilen,b)die Verpflichtung, bestimmte Orte, Plätze oder festgelegte Gebiete in der Bundesrepublik Deutschland oder im anderen Mitgliedstaat nicht zu betreten,c)die Verpflichtung, sich, gegebenenfalls zu einer bestimmten Zeit, an einem bestimmten Ort aufzuhalten,d)eine Verpflichtung, mit der das Verlassen der Bundesrepublik Deutschland eingeschränkt wird,e)die Verpflichtung, sich zu bestimmten Zeiten bei einer bestimmten Behörde zu melden,f)die Verpflichtung, den Kontakt mit bestimmten Personen zu meiden,g)die Verpflichtung, sich bestimmter Aktivitäten, die mit der zur Last gelegten Straftat im Zusammenhang stehen, zu enthalten,h)die Verpflichtung, einen bestimmten angemessenen Geldbetrag zu hinterlegen oder eine andere Sicherheitsleistung zu erbringen, entweder in festgelegten Raten oder als Gesamtbetrag,i)die Verpflichtung, den Kontakt mit bestimmten Gegenständen, die mit der zur Last gelegten Straftat im Zusammenhang stehen, zu meiden. die Verpflichtung, einer bestimmten Behörde jeden Wohnsitzwechsel mitzuteilen, die Verpflichtung, bestimmte Orte, Plätze oder festgelegte Gebiete in der Bundesrepublik Deutschland oder im anderen Mitgliedstaat nicht zu betreten, die Verpflichtung, sich, gegebenenfalls zu einer bestimmten Zeit, an einem bestimmten Ort aufzuhalten, eine Verpflichtung, mit der das Verlassen der Bundesrepublik Deutschland eingeschränkt wird, die Verpflichtung, sich zu bestimmten Zeiten bei einer bestimmten Behörde zu melden, die Verpflichtung, den Kontakt mit bestimmten Personen zu meiden, die Verpflichtung, sich bestimmter Aktivitäten, die mit der zur Last gelegten Straftat im Zusammenhang stehen, zu enthalten, die Verpflichtung, einen bestimmten angemessenen Geldbetrag zu hinterlegen oder eine andere Sicherheitsleistung zu erbringen, entweder in festgelegten Raten oder als Gesamtbetrag, die Verpflichtung, den Kontakt mit bestimmten Gegenständen, die mit der zur Last gelegten Straftat im Zusammenhang stehen, zu meiden.
+a) die deutsche Staatsangehörigkeit besitzt oder in der Bundesrepublik Deutschland rechtmäßig ihren gewöhnlichen Aufenthalt hat oder
+
+b) beabsichtigt, umgehend ihren gewöhnlichen Aufenthalt in der Bundesrepublik Deutschland zu begründen, und die Voraussetzungen für die Einreise in das Bundesgebiet und den Aufenthalt darin erfüllt und
+
+4. eine oder mehrere der folgenden Maßnahmen überwacht werden soll beziehungsweise sollen:
+
+a) die Verpflichtung, einer bestimmten Behörde jeden Wohnsitzwechsel mitzuteilen,
+
+b) die Verpflichtung, bestimmte Orte, Plätze oder festgelegte Gebiete in der Bundesrepublik Deutschland oder im anderen Mitgliedstaat nicht zu betreten,
+
+c) die Verpflichtung, sich, gegebenenfalls zu einer bestimmten Zeit, an einem bestimmten Ort aufzuhalten,
+
+d) eine Verpflichtung, mit der das Verlassen der Bundesrepublik Deutschland eingeschränkt wird,
+
+e) die Verpflichtung, sich zu bestimmten Zeiten bei einer bestimmten Behörde zu melden,
+
+f) die Verpflichtung, den Kontakt mit bestimmten Personen zu meiden,
+
+g) die Verpflichtung, sich bestimmter Aktivitäten, die mit der zur Last gelegten Straftat im Zusammenhang stehen, zu enthalten,
+
+h) die Verpflichtung, einen bestimmten angemessenen Geldbetrag zu hinterlegen oder eine andere Sicherheitsleistung zu erbringen, entweder in festgelegten Raten oder als Gesamtbetrag,
+
+i) die Verpflichtung, den Kontakt mit bestimmten Gegenständen, die mit der zur Last gelegten Straftat im Zusammenhang stehen, zu meiden.
 
 (2) Abweichend von Absatz 1 Satz 2 Nummer 1 ist die Überwachung von Maßnahmen in Steuer-, Zoll- und Währungsangelegenheiten auch zulässig, wenn das deutsche Recht keine gleichartigen Steuer-, Zoll- und Währungsbestimmungen enthält wie das Recht des anderen Mitgliedstaates.
 
@@ -2180,7 +2457,11 @@ Auf Ersuchen eines Mitgliedstaates der Europäischen Union um eine Sicherstellun
 
 1. die zu überwachende Person im Zeitpunkt der Tat nach § 19 des Strafgesetzbuchs schuldunfähig oder nach § 3 des Jugendgerichtsgesetzes strafrechtlich nicht verantwortlich war,
 
-2. die zu überwachende Person a)wegen derselben Tat, die der Entscheidung zugrunde liegt, bereits von einem anderen Mitgliedstaat als dem, in dem gegen sie die Entscheidung ergangen ist, rechtskräftig abgeurteilt worden ist undb)im Falle der Verurteilung zu einer Sanktion diese bereits vollstreckt worden ist, gerade vollstreckt wird oder nach dem Recht des Urteilsstaates nicht mehr vollstreckt werden kann oder wegen derselben Tat, die der Entscheidung zugrunde liegt, bereits von einem anderen Mitgliedstaat als dem, in dem gegen sie die Entscheidung ergangen ist, rechtskräftig abgeurteilt worden ist und im Falle der Verurteilung zu einer Sanktion diese bereits vollstreckt worden ist, gerade vollstreckt wird oder nach dem Recht des Urteilsstaates nicht mehr vollstreckt werden kann oder
+2. die zu überwachende Person
+
+a) wegen derselben Tat, die der Entscheidung zugrunde liegt, bereits von einem anderen Mitgliedstaat als dem, in dem gegen sie die Entscheidung ergangen ist, rechtskräftig abgeurteilt worden ist und
+
+b) im Falle der Verurteilung zu einer Sanktion diese bereits vollstreckt worden ist, gerade vollstreckt wird oder nach dem Recht des Urteilsstaates nicht mehr vollstreckt werden kann oder
 
 3. bei Straftaten, für die auch die deutsche Gerichtsbarkeit begründet ist, die Strafverfolgung nach deutschem Recht verjährt wäre.
 
@@ -2242,6 +2523,8 @@ Die Bewilligung einer nach den §§ 90p und 90q zulässigen Überwachung der Ma�
 
 2. die auferlegten Überwachungsmaßnahmen nicht hinreichend bestimmt sind.
 
+Die umgewandelten Maßnahmen müssen so weit wie möglich den vom Anordnungsstaat verhängten Maßnahmen entsprechen. Sie dürfen nicht schwerwiegender sein als die vom Anordnungsstaat verhängten Maßnahmen. Über die Umwandlung nach diesem Absatz ist die zuständige Behörde des anderen Mitgliedstaates unverzüglich zu informieren.
+
 (5) Gegen den Beschluss des Amtsgerichts können die Staatsanwaltschaft und die zu überwachende Person sofortige Beschwerde einlegen. Absatz 2 Satz 2 bleibt unberührt. § 42 ist entsprechend anwendbar.
 
 ### § 90v — Bewilligung nach gerichtlicher Entscheidung
@@ -2276,11 +2559,15 @@ Die Bewilligung einer nach den §§ 90p und 90q zulässigen Überwachung der Ma�
 
 4. die zuständige Behörde des anderen Mitgliedstaates die Maßnahmen so geändert hat, dass nunmehr keine Maßnahme im Sinne des § 90p Absatz 1 Satz 2 Nummer 4 vorliegt.
 
+Die Entscheidung nach Satz 1 ergeht durch Beschluss.
+
 (5) Das Gericht kann von der Überwachung der Maßnahme absehen, wenn die zuständige Behörde des anderen Mitgliedstaates keine weitere Entscheidung im Zusammenhang mit einer Entscheidung über Maßnahmen getroffen hat, obwohl das Gericht
 
 1. mehrfach die zuständige Behörde des anderen Mitgliedstaates bezüglich derselben Person gemäß Absatz 3 Nummer 3 unterrichtet hat und
 
 2. eine angemessene Frist zum Erlass einer weiteren Entscheidung im Zusammenhang mit einer Entscheidung über Maßnahmen gesetzt hat.
+
+Die Entscheidung nach Satz 1 ergeht durch Beschluss.
 
 (6) Hat das Gericht beschlossen, die Überwachung der Maßnahmen gemäß Absatz 5 einzustellen, unterrichtet es die zuständige Behörde des anderen Mitgliedstaates hiervon schriftlich mit Gründen.
 
@@ -2297,6 +2584,8 @@ Die Vorschriften der §§ 90o bis 90w gelten auch für die Übernahme und Überw
 2. sich mit einer Rückkehr in diesen Mitgliedstaat einverstanden erklärt hat, nachdem sie über die betreffenden Maßnahmen unterrichtet wurde, oder
 
 3. sich bereits in diesem Mitgliedstaat aufhält.
+
+Das Gericht gibt der Staatsanwaltschaft Gelegenheit zur Stellungnahme.
 
 (2) Abweichend von Absatz 1 Satz 2 Nummer 1 und 2 kann das Gericht die Überwachung von Maßnahmen an einen anderen Mitgliedstaat der Europäischen Union als denjenigen übertragen, in dem die zu überwachende Person ihren rechtmäßigen gewöhnlichen Aufenthalt hat, sofern die zu überwachende Person einen entsprechenden Antrag gestellt hat.
 
@@ -2331,6 +2620,8 @@ Die Vorschriften der §§ 90o bis 90w gelten auch für die Übernahme und Überw
 2. die zuständige Behörde des anderen Mitgliedstaates mitgeteilt hat, dass sie die Maßnahmen nur während eines begrenzten Zeitraums überwachen kann, oder
 
 3. die zuständige Behörde des anderen Mitgliedstaates mitgeteilt hat, dass sie es im Falle eines Verstoßes gegen die Maßnahmen ablehnen müsste, die zu überwachende Person auszuliefern.
+
+In den Fällen von Satz 2 hat die Rücknahme vor Beginn der Überwachung im anderen Mitgliedstaat und spätestens zehn Tage nach Eingang der Informationen bei dem zuständigen Gericht zu erfolgen.
 
 (2) Das Gericht ist für die Überwachung der Maßnahmen wieder zuständig, wenn
 
@@ -2380,7 +2671,11 @@ Die Vorschriften der §§ 90o bis 90w gelten auch für die Übernahme und Überw
 
 1. wenn sie im Gesetz besonders bezeichnete Straftaten oder Straftaten von einer bestimmten Erheblichkeit voraussetzt und die dem Ersuchen zugrunde liegende Tat diese Voraussetzung auch bei gegebenenfalls sinngemäßer Umstellung des Sachverhalts nicht erfüllt oder
 
-2. soweit a)Zeugnis- oder Auskunftsverweigerungsrechte, insbesondere nach den §§ 52, 53 oder 55 der Strafprozessordnung, oder hierauf Bezug nehmende Vorschriften entgegenstehen oderb)eine der in § 77 Absatz 2 genannten Vorschriften oder die §§ 18 bis 20 des Gerichtsverfassungsgesetzes eingreifen. Zeugnis- oder Auskunftsverweigerungsrechte, insbesondere nach den §§ 52, 53 oder 55 der Strafprozessordnung, oder hierauf Bezug nehmende Vorschriften entgegenstehen oder eine der in § 77 Absatz 2 genannten Vorschriften oder die §§ 18 bis 20 des Gerichtsverfassungsgesetzes eingreifen.
+2. soweit
+
+a) Zeugnis- oder Auskunftsverweigerungsrechte, insbesondere nach den §§ 52, 53 oder 55 der Strafprozessordnung, oder hierauf Bezug nehmende Vorschriften entgegenstehen oder
+
+b) eine der in § 77 Absatz 2 genannten Vorschriften oder die §§ 18 bis 20 des Gerichtsverfassungsgesetzes eingreifen.
 
 (2) Ein Ersuchen in Steuer-, Abgaben-, Zoll- oder Währungsangelegenheiten ist auch zulässig, wenn das deutsche Recht keine gleichartigen Steuer-, Abgaben-, Zoll- oder Währungsbestimmungen enthält wie das Recht des ersuchenden Mitgliedstaates.
 
@@ -2398,7 +2693,21 @@ Die Vorschriften der §§ 90o bis 90w gelten auch für die Übernahme und Überw
 
 1. Ersuchen, die in einem Verfahren nach § 1 Absatz 2 gestellt werden, oder
 
-2. Ersuchen um a)Auskunft zu Konten, die bei einem Finanzinstitut im Sinne des Artikels 3 Nummer 2 der Richtlinie (EU) 2015/849 des Europäischen Parlaments und des Rates vom 20. Mai 2015 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates und der Richtlinie 2006/70/EG der Kommission (ABl. L 141 vom 5.6.2015, S. 73) mit Sitz im Inland geführt werden,b)Auskunft zu einzelnen Kontobewegungen oder zu sonstigen Geschäften, die im Zusammenhang mit einem Konto im Sinne von Buchstabe a getätigt werden oderc)Ermittlungsmaßnahmen, die auf eine gewisse Dauer angelegt sind, insbesondere Ersuchen um aa)die Überwachung von einzelnen Kontobewegungen oder von sonstigen Geschäften, die über ein Konto bei einem Kreditinstitut im Sinne von § 1 Absatz 1 des Kreditwesengesetzes oder bei einem Finanzinstitut im Sinne von Buchstabe a getätigt werden,bb)die Durchführung von kontrollierten Lieferungen,cc)den Einsatz von verdeckten Ermittlern oderdd)die Überwachung der Telekommunikation. Auskunft zu Konten, die bei einem Finanzinstitut im Sinne des Artikels 3 Nummer 2 der Richtlinie (EU) 2015/849 des Europäischen Parlaments und des Rates vom 20. Mai 2015 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates und der Richtlinie 2006/70/EG der Kommission (ABl. L 141 vom 5.6.2015, S. 73) mit Sitz im Inland geführt werden, Auskunft zu einzelnen Kontobewegungen oder zu sonstigen Geschäften, die im Zusammenhang mit einem Konto im Sinne von Buchstabe a getätigt werden oder Ermittlungsmaßnahmen, die auf eine gewisse Dauer angelegt sind, insbesondere Ersuchen um aa)die Überwachung von einzelnen Kontobewegungen oder von sonstigen Geschäften, die über ein Konto bei einem Kreditinstitut im Sinne von § 1 Absatz 1 des Kreditwesengesetzes oder bei einem Finanzinstitut im Sinne von Buchstabe a getätigt werden,bb)die Durchführung von kontrollierten Lieferungen,cc)den Einsatz von verdeckten Ermittlern oderdd)die Überwachung der Telekommunikation. die Überwachung von einzelnen Kontobewegungen oder von sonstigen Geschäften, die über ein Konto bei einem Kreditinstitut im Sinne von § 1 Absatz 1 des Kreditwesengesetzes oder bei einem Finanzinstitut im Sinne von Buchstabe a getätigt werden, die Durchführung von kontrollierten Lieferungen, den Einsatz von verdeckten Ermittlern oder die Überwachung der Telekommunikation.
+2. Ersuchen um
+
+a) Auskunft zu Konten, die bei einem Finanzinstitut im Sinne des Artikels 3 Nummer 2 der Richtlinie (EU) 2015/849 des Europäischen Parlaments und des Rates vom 20. Mai 2015 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates und der Richtlinie 2006/70/EG der Kommission (ABl. L 141 vom 5.6.2015, S. 73) mit Sitz im Inland geführt werden,
+
+b) Auskunft zu einzelnen Kontobewegungen oder zu sonstigen Geschäften, die im Zusammenhang mit einem Konto im Sinne von Buchstabe a getätigt werden oder
+
+c) Ermittlungsmaßnahmen, die auf eine gewisse Dauer angelegt sind, insbesondere Ersuchen um
+
+aa) die Überwachung von einzelnen Kontobewegungen oder von sonstigen Geschäften, die über ein Konto bei einem Kreditinstitut im Sinne von § 1 Absatz 1 des Kreditwesengesetzes oder bei einem Finanzinstitut im Sinne von Buchstabe a getätigt werden,
+
+bb) die Durchführung von kontrollierten Lieferungen,
+
+cc) den Einsatz von verdeckten Ermittlern oder
+
+dd) die Überwachung der Telekommunikation.
 
 (3) § 62 Absatz 1 gilt mit der Maßgabe, dass die vorübergehende Überstellung auch zu anderen als den dort genannten Ermittlungsmaßnahmen erfolgen kann. § 62 Absatz 1 Satz 1 Nummer 3, auch in Verbindung mit § 63 Absatz 4, findet keine Anwendung, wenn die betroffene Person in den räumlichen Geltungsbereich des ersuchenden Mitgliedstaates oder dieses Gesetzes überstellt wurde und diesen Geltungsbereich innerhalb von 15 aufeinander folgenden Tagen, nachdem ihre Anwesenheit von den dort jeweils zuständigen Stellen nicht mehr verlangt wird, nicht verlassen hat, obwohl sie dazu die Möglichkeit hatte, oder nach Verlassen in ihn zurückgekehrt ist.
 
@@ -2424,7 +2733,11 @@ Die Vorschriften der §§ 90o bis 90w gelten auch für die Übernahme und Überw
 
 2. die verfolgte Person wurde wegen derselben Tat, die dem Ersuchen zugrunde liegt, bereits von einem anderen als dem ersuchenden Mitgliedstaat rechtskräftig abgeurteilt und im Fall der Verurteilung ist die Sanktion bereits vollstreckt worden, wird gerade vollstreckt oder kann nach dem Recht des Urteilsstaates nicht mehr vollstreckt werden,
 
-3. die dem Ersuchen zugrunde liegende Tat a)wurde außerhalb des Hoheitsgebiets des ersuchenden Mitgliedstaates und ganz oder teilweise im Inland oder in einem der in § 4 des Strafgesetzbuchs genannten Verkehrsmittel begangen undb)ist nach deutschem Recht weder als Straftat mit Strafe noch als Ordnungswidrigkeit mit Geldbuße bewehrt, wurde außerhalb des Hoheitsgebiets des ersuchenden Mitgliedstaates und ganz oder teilweise im Inland oder in einem der in § 4 des Strafgesetzbuchs genannten Verkehrsmittel begangen und ist nach deutschem Recht weder als Straftat mit Strafe noch als Ordnungswidrigkeit mit Geldbuße bewehrt,
+3. die dem Ersuchen zugrunde liegende Tat
+
+a) wurde außerhalb des Hoheitsgebiets des ersuchenden Mitgliedstaates und ganz oder teilweise im Inland oder in einem der in § 4 des Strafgesetzbuchs genannten Verkehrsmittel begangen und
+
+b) ist nach deutschem Recht weder als Straftat mit Strafe noch als Ordnungswidrigkeit mit Geldbuße bewehrt,
 
 4. bei Ersuchen um eine vorübergehende Überstellung von Personen aus dem ersuchenden Mitgliedstaat für ein dort anhängiges Verfahren gemäß § 63 stimmt die inhaftierte Person nicht zu,
 
@@ -2474,6 +2787,8 @@ Die Vorschriften der §§ 90o bis 90w gelten auch für die Übernahme und Überw
 
 2. Erkenntnisse, die bereits gesammelt wurden, während sich die überwachte Person im Hoheitsbereich der Bundesrepublik Deutschland befand, nicht oder nur unter Bedingungen verwendet werden dürfen; die Bedingungen und ihre Gründe sind mitzuteilen.
 
+§ 91d Absatz 3 Satz 2 gilt entsprechend.
+
 ### § 91h — Erledigung des Ersuchens
 
 (1) Liegen die Voraussetzungen für die Leistung der Rechtshilfe vor, ist das Ersuchen nach § 91d Absatz 1 nach denselben Vorschriften auszuführen, die gelten würden, wenn das Ersuchen von einer deutschen Stelle gestellt worden wäre; dies gilt auch für Zwangsmaßnahmen, die bei der Erledigung des Ersuchens notwendig werden.
@@ -2483,6 +2798,8 @@ Die Vorschriften der §§ 90o bis 90w gelten auch für die Übernahme und Überw
 1. sind besondere Formvorschriften oder Verfahrensvorschriften, die in dem Ersuchen nach § 91d Absatz 1 angegeben wurden, einzuhalten und
 
 2. ist Bitten um Teilnahme von Behörden des ersuchenden Mitgliedstaates an einer Amtshandlung zu entsprechen.
+
+Können besondere Formvorschriften oder Verfahrensvorschriften nach Satz 1 Nummer 1 nicht eingehalten werden oder kann Bitten nach Satz 1 Nummer 2 nicht entsprochen werden, ist die zuständige Stelle des ersuchenden Mitgliedstaates unverzüglich zu unterrichten; § 91d Absatz 3 Satz 2 gilt entsprechend.
 
 (3) Audiovisuelle Vernehmungen gemäß § 61c werden unter der Leitung der zuständigen Stelle und auf der Grundlage des Rechts des ersuchenden Mitgliedstaates durchgeführt. Die zuständige deutsche Stelle nimmt an der Vernehmung teil, stellt die Identität der zu vernehmenden Person fest und achtet auf die Einhaltung der wesentlichen Grundsätze der deutschen Rechtsordnung. Beschuldigte sind bei Beginn der Vernehmung über die Rechte zu belehren, die ihnen nach dem Recht des ersuchenden Mitgliedstaates und nach deutschem Verfahrensrecht zustehen. Zeugen und Sachverständige sind über die Zeugnis- oder Auskunftsverweigerungsrechte zu belehren, die ihnen nach dem Recht des ersuchenden Mitgliedstaates und nach deutschem Verfahrensrecht zustehen.
 
@@ -2516,6 +2833,142 @@ Die Vorschriften der §§ 90o bis 90w gelten auch für die Übernahme und Überw
 
 (5) § 69 gilt mit der Maßgabe, dass die vorübergehende Überstellung auch zu anderen als den dort genannten Ermittlungsmaßnahmen erfolgen kann. § 62 Absatz 1 Satz 1 Nummer 3 findet in Verbindung mit § 69 Absatz 3 oder § 70 Satz 1 keine Anwendung, wenn die betroffene Person in den räumlichen Geltungsbereich dieses Gesetzes oder des ersuchten Mitgliedstaates überstellt wurde und diesen Geltungsbereich innerhalb von 15 aufeinander folgenden Tagen, nachdem ihre Anwesenheit von den dort jeweils zuständigen Stellen nicht mehr verlangt wird, nicht verlassen hat, obwohl sie dazu die Möglichkeit hatte, oder nach Verlassen in ihn zurückgekehrt ist.
 
+## Unterabschnitt 1: Eingehende Ersuchen
+
+### § 91k — Übermittlung von Informationen auf Ersuchen an Vermögensabschöpfungsstellen anderer Mitgliedstaaten
+
+(1) Auf Ersuchen einer Vermögensabschöpfungsstelle eines Mitgliedstaates, das nach Maßgabe der Richtlinie (EU) 2024/1260 in der Fassung vom 24. April 2024 gestellt worden ist, kann eine deutsche Vermögensabschöpfungsstelle ihr zugängliche Informationen einschließlich personenbezogener Daten zum Zweck des Aufspürens und der Ermittlung von Vermögenswerten übermitteln.
+
+(2) Eine Information ist der deutschen Vermögensabschöpfungsstelle zugänglich gemäß Absatz 1, wenn die deutsche Vermögensabschöpfungsstelle nach Maßgabe von Bundes- und Landesrecht
+
+1. zu der Information umgehenden und direkten Zugang gemäß Artikel 6 Absatz 2 oder 3 der Richtlinie (EU) 2024/1260 in der Fassung vom 24. April 2024 hat oder
+
+2. die Information von anderen Behörden des Bundes oder der Länder einholen kann.
+
+(3) Vermögenswerte gemäß Absatz 1 sind Erträge, Vermögensgegenstände und Tatwerkzeuge gemäß Artikel 3 Nummer 1, 2 und 3 der Richtlinie (EU) 2024/1260 in der Fassung vom 24. April 2024, die Gegenstand einer Sicherstellungsentscheidung oder Einziehungsentscheidung einer zuständigen Behörde in einem anderen Mitgliedstaat sind oder werden könnten.
+
+### § 91l — Inhalt des Ersuchens
+
+Ein Ersuchen nach § 91k Absatz 1 soll Angaben zu Folgendem enthalten:
+
+1. zum Gegenstand des Ersuchens;
+
+2. zu den Gründen für das Ersuchen, einschließlich der Relevanz der erbetenen Informationen für das Aufspüren und die Ermittlung von einschlägigen Vermögensgegenständen;
+
+3. zur Art des Verfahrens;
+
+4. zur Art der Straftat, die dem Ersuchen zugrunde liegt;
+
+5. zur Verbindung zwischen dem Verfahren und der Bundesrepublik Deutschland;
+
+6. zu den von dem Ersuchen betroffenen oder den zu ermittelnden Vermögenswerten;
+
+7. sofern zur Identifizierung mutmaßlich beteiligter natürlicher oder juristischer Personen erforderlich und soweit verfügbar: Angaben zu jeglichen Identitätsdokumenten, insbesondere Name, Staatsangehörigkeit, Wohnort, nationale Identifikationsnummern oder Sozialversicherungsnummern, Anschriften, Geburtsdatum und -ort, Meldedaten, Land der Niederlassung und Angaben über Anteilseigner, Firmensitze und gegebenenfalls Tochtergesellschaften;
+
+8. zu den Gründen für die Dringlichkeit des Ersuchens, soweit erforderlich.
+
+### § 91m — Zwingende Ablehnungsgründe
+
+(1) Die Übermittlung von Informationen einschließlich personenbezogener Daten nach § 91k Absatz 1 ist abzulehnen, wenn
+
+1. es sich bei den angeforderten Informationen um andere personenbezogene Daten handelt als jene, die in Anhang II Buchstabe B Absatz 2 der Verordnung (EU) 2016/794, die zuletzt durch die Verordnung (EU) 2025/2611 vom 16. Dezember 2025 (ABl. L, 2025/2611, 22.12.2025) geändert worden ist, aufgeführt sind,
+
+2. es sich bei den angeforderten Informationen um Informationen für die forensische Identifizierung im Sinne des Anhangs II Buchstabe B Absatz 2 Buchstabe c Ziffer v der Verordnung (EU) 2016/794 in der Fassung vom 16. Dezember 2025 handelt,
+
+3. die angeforderten Informationen nicht gemäß § 91k Absatz 1 und 2 zugänglich sind oder
+
+4. dem Ersuchen ausschließlich eine Tat zugrunde liegt, die nach deutschem Recht nicht als Straftat im Höchstmaß mit einer Freiheitsstrafe von mindestens einem Jahr bedroht ist.
+
+(2) Vor Ablehnung eines Ersuchens kann die deutsche Vermögensabschöpfungsstelle die ersuchende Vermögensabschöpfungsstelle konsultieren.
+
+(3) Die Gründe für die Ablehnung eines Ersuchens teilt die deutsche Vermögensabschöpfungsstelle der ersuchenden Vermögensabschöpfungsstelle mit.
+
+### § 91n — Fakultative Ablehnungsgründe
+
+(1) Die Übermittlung von Informationen einschließlich personenbezogener Daten nach § 91k Absatz 1 kann abgelehnt werden, soweit konkrete Anhaltspunkte für die Annahme vorliegen, dass die Übermittlung der Informationen
+
+1. wesentliche Sicherheitsinteressen des Bundes oder der Länder beeinträchtigen würde,
+
+2. den Erfolg laufender Ermittlungen oder eines polizeilichen Erkenntnisgewinnungsverfahrens gefährden würde,
+
+3. eine unmittelbare Gefahr für das Leben oder die körperliche Unversehrtheit einer Person darstellen würde oder
+
+4. eindeutig in einem Missverhältnis zu den Zwecken, für die sie erbeten wurde, stehen würde oder für diese Zwecke irrelevant ist.
+
+(2) Die Übermittlung von Informationen einschließlich personenbezogener Daten gemäß § 91k Absatz 1 kann ferner abgelehnt werden, soweit das Ersuchen nicht den Anforderungen des § 91l entspricht.
+
+(3) Vor Ablehnung eines Ersuchens konsultiert die deutsche Vermögensabschöpfungsstelle die ersuchende Vermögensabschöpfungsstelle.
+
+(4) § 91m Absatz 3 gilt entsprechend.
+
+### § 91o — Fristen
+
+(1) Die deutschen Vermögensabschöpfungsstellen beantworten Ersuchen gemäß § 91k Absatz 1 unverzüglich, in jedem Fall aber innerhalb der folgenden Fristen:
+
+1. sieben Kalendertage bei allen nicht dringenden Ersuchen;
+
+2. acht Stunden bei dringenden Ersuchen um Informationen gemäß § 91k Absatz 2 Nummer 1;
+
+3. drei Kalendertage bei dringenden Ersuchen um Informationen gemäß § 91k Absatz 2 Nummer 2.
+
+(2) Die deutschen Vermögensabschöpfungsstellen können die Übermittlung von Informationen gemäß § 91k Absatz 1 aufschieben, wenn innerhalb der in Absatz 1 genannten Fristen
+
+1. die Erledigung des Ersuchens nach Absatz 1 Nummer 1 oder 3 einen unverhältnismäßigen Aufwand für die deutsche Vermögensabschöpfungsstelle darstellt oder
+
+2. die nach Absatz 1 Nummer 2 erbetenen Informationen nicht unmittelbar zur Verfügung stehen.
+
+Die deutschen Vermögensabschöpfungsstellen unterrichten die ersuchende Vermögensabschöpfungsstelle unverzüglich über eine Aufschiebung und übermitteln die erbetenen Informationen so bald wie möglich, spätestens innerhalb von sieben Tagen nach Ablauf der ursprünglichen Frist nach Absatz 1 Nummer 1 oder innerhalb von drei Tagen nach Ablauf der ursprünglichen Frist nach Absatz 1 Nummer 2 und 3.
+
+(3) Die in Absatz 1 genannten Fristen beginnen mit Eingang des Ersuchens bei der deutschen Vermögensabschöpfungsstelle.
+
+### § 91p — Informationsübermittlung ohne Ersuchen
+
+(1) Nach Maßgabe der Richtlinie (EU) 2024/1260 in der Fassung vom 24. April 2024 darf eine deutsche Vermögensabschöpfungsstelle ohne Ersuchen die ihr vorliegenden Informationen einschließlich personenbezogener Daten über Vermögenswerte gemäß § 91k Absatz 1 und 3 an die Vermögensabschöpfungsstelle eines anderen Mitgliedstaates gemäß Artikel 5 der Richtlinie (EU) 2024/1260 in der Fassung vom 24. April 2024 übermitteln, soweit der deutschen Vermögensabschöpfungsstelle objektive Anhaltspunkte dafür vorliegen, dass diese Informationen für die Wahrnehmung der Aufgaben der Vermögensabschöpfungsstelle des betreffenden anderen Mitgliedstaates gemäß Artikel 5 der Richtlinie (EU) 2024/1260 in der Fassung vom 24. April 2024 erforderlich sind.
+
+(2) § 91m Absatz 1 und § 91n Absatz 1 gelten entsprechend.
+
+(3) Bei der Übermittlung von Informationen gemäß Absatz 1 legt die deutsche Vermögensabschöpfungsstelle die Gründe dar, weshalb sie die Übermittlung der Information für erforderlich erachtet.
+
+### § 91q — Verwendung der Informationen in einem Gerichtsverfahren
+
+(1) Bei der Übermittlung von Informationen gemäß § 91k Absatz 1 oder § 91p Absatz 1 ist mitzuteilen, dass die Verwendung als Beweismittel in einem Gerichtsverfahren unzulässig ist.
+
+(2) Nimmt eine Staatsanwaltschaft die Aufgaben der Vermögensabschöpfungsstelle wahr, gilt Absatz 1 nicht, wenn die Staatsanwaltschaft mit der Übermittlung ihre Zustimmung zur Verwendung als Beweismittel in einem Gerichtsverfahren erteilt oder eine solche Verwendung auf Ersuchen nachträglich genehmigt.
+
+(3) Nimmt eine einem Bundesministerium nachgeordnete Bundesbehörde die Aufgaben der Vermögensabschöpfungsstelle wahr, gilt Absatz 1 nicht, wenn dieses Bundesministerium seine Zustimmung zur Verwendung als Beweismittel in einem Gerichtsverfahren erteilt oder eine solche Verwendung auf Ersuchen nachträglich genehmigt. Das nach Satz 1 zuständige Bundesministerium kann die Ausübung dieser Befugnis auf die nachgeordnete Bundesbehörde übertragen.
+
+### § 91r — Vorübergehende Sicherstellung von Vermögenswerten
+
+(1) Zur Sicherung von Vermögenswerten, die im Rahmen der Erledigung eines eingehenden Informationsersuchens gemäß § 91k aufgespürt und ermittelt wurden und deren Sicherstellung nach der Verordnung Sicherstellung und Einziehung in der Fassung vom 13. Dezember 2023 in Betracht kommt, können auch schon vor Eingang eines nach dieser Verordnung zu stellenden Ersuchens um Sicherstellung vorübergehend Sicherstellungsmaßnahmen nach den §§ 111b bis 111h der Strafprozessordnung getroffen werden.
+
+(2) Die nach § 96b Absatz 3 örtlich zuständige staatsanwaltliche Vermögensabschöpfungsstelle bereitet die Entscheidung des Gerichts vor.
+
+(3) Die nach Absatz 1 notwendig werdenden gerichtlichen Entscheidungen trifft das nach § 162 der Strafprozessordnung zuständige Gericht.
+
+(4) Bei Gefahr im Verzug sind die gemäß Absatz 2 zuständigen staatsanwaltlichen Vermögensabschöpfungsstellen befugt, die Sicherstellungsmaßnahmen nach Absatz 1 anzuordnen. § 111j Absatz 2 Satz 1 der Strafprozessordnung findet keine Anwendung.
+
+## Unterabschnitt 2: Ausgehende Ersuchen
+
+### § 91s — Ausgehende Ersuchen um Übermittlung von Informationen an Vermögensabschöpfungsstellen anderer Mitgliedstaaten
+
+(1) Die deutschen Vermögensabschöpfungsstellen, die Staatsanwaltschaften und die zuständigen Polizei-, Finanz- und Zollbehörden dürfen Ersuchen um Übermittlung von Informationen einschließlich personenbezogener Daten an eine nach der Richtlinie (EU) 2024/1260 in der Fassung vom 24. April 2024 benannte Vermögensabschöpfungsstelle eines anderen Mitgliedstaates zum Zweck des Aufspürens und der Ermittlung von Vermögenswerten, die nach deutschem Recht der Einziehung unterliegen, richten.
+
+(2) Die Übermittlung von Ersuchen nach Absatz 1 erfolgt durch die polizeiliche Vermögensabschöpfungsstelle.
+
+(3) Für die Stellung eines Ersuchens nach Absatz 1 gelten die §§ 91l, 91m Absatz 1 Nummer 1, 2 und 4 und § 91n Absatz 1 entsprechend.
+
+### § 91t — Verwendung von nach der Richtlinie (EU) 2024/1260 übermittelten Informationen
+
+(1) Informationen, die auf Grundlage der Richtlinie (EU) 2024/1260 in der Fassung vom 24. April 2024 übermittelt worden sind, dürfen nur für die Zwecke verwendet werden, für die sie übermittelt wurden.
+
+(2) Informationen gemäß Absatz 1 dürfen für einen anderen Zweck als für den, für den sie übermittelt wurden, oder als Beweismittel in einem Gerichtsverfahren nur verwendet werden, wenn der übermittelnde Mitgliedstaat zugestimmt hat oder eine solche Verwendung auf Ersuchen nachträglich genehmigt. Von dem übermittelnden Mitgliedstaat für die Verwendung der Informationen gestellte Bedingungen sind zu beachten.
+
+## Unterabschnitt 3: Kommunikation mit den Vermögensverwaltungsstellen
+
+### § 91u — Kommunikation mit den Vermögensverwaltungsstellen
+
+Die Staatsanwaltschaften und die deutschen Vermögensverwaltungsstellen können bei Bedarf und unter Einsatz aller geeigneten Kommunikationsmittel mit der Vermögensverwaltungsstelle oder der Vermögensabschöpfungsstelle eines anderen, an die Richtlinie (EU) 2024/1260 in der Fassung vom 24. April 2024 gebundenen Mitgliedstaates Rücksprache halten, um in grenzüberschreitenden Fällen die effiziente Verwaltung sichergestellter und eingezogener Vermögensgegenstände sicherzustellen.
+
 ## Unterabschnitt 1: Übermittlung von Informationen an einen anderen Mitgliedstaat der Europäischen Union
 
 ### § 92 — Übermittlung von Informationen einschließlich personenbezogener Daten auf Ersuchen an Mitgliedstaaten der Europäischen Union
@@ -2527,6 +2980,8 @@ Die Vorschriften der §§ 90o bis 90w gelten auch für die Übernahme und Überw
 1. wenn sie in einer Datenbank verfügbar ist, auf die die ersuchte Polizei-, Finanz- oder Zollbehörde nach Maßgabe von Bundes- und Landesrecht unmittelbar zugreifen kann, oder
 
 2. wenn die ersuchte Polizei-, Finanz- oder Zollbehörde nach Maßgabe von Bundes- und Landesrecht von anderen Behörden oder Privaten, die in der Bundesrepublik Deutschland ansässig sind, diese Information ohne Zwangsmaßnahmen einholen kann.
+
+(3) Die Übermittlung erfolgt unter den gleichen gesetzlichen Voraussetzungen wie an eine inländische Polizei-, Finanz- oder Zollbehörde. Die Regelungen des § 3 des Bundeskriminalamtgesetzes über den internationalen Dienstverkehr der Polizeien des Bundes und der Länder bleiben unberührt.
 
 (4) Bei der Übermittlung nach Absatz 1 ist mitzuteilen, dass die Verwendung als Beweismittel in einem Gerichtsverfahren unzulässig ist, es sei denn, die für Entscheidungen über Ersuchen nach dem Fünften Teil zuständige Bewilligungsbehörde hat ihre Zustimmung zur Verwendung als Beweismittel erteilt. Entsprechend entscheidet die für Ersuchen nach dem Fünften Teil zuständige Behörde auch über ein Ersuchen um nachträgliche Genehmigung der Verwertbarkeit als Beweismittel.
 
@@ -2566,7 +3021,11 @@ Ein Ersuchen nach § 92 Absatz 1 soll Folgendes enthalten:
 
 5. die angeforderten Informationen sich als unrichtig, unvollständig oder nicht mehr aktuell erwiesen haben,
 
-6. objektive Anhaltspunkte dafür vorliegen, dass die Bereitstellung der angeforderten Informationen a)den grundlegenden Sicherheitsinteressen des Bundes oder der Länder zuwiderlaufen oder sie schädigen würde,b)den Erfolg laufender Ermittlungen zu einer Straftat oder die Sicherheit einer Person gefährden würde, den grundlegenden Sicherheitsinteressen des Bundes oder der Länder zuwiderlaufen oder sie schädigen würde, den Erfolg laufender Ermittlungen zu einer Straftat oder die Sicherheit einer Person gefährden würde,
+6. objektive Anhaltspunkte dafür vorliegen, dass die Bereitstellung der angeforderten Informationen
+
+a) den grundlegenden Sicherheitsinteressen des Bundes oder der Länder zuwiderlaufen oder sie schädigen würde,
+
+b) den Erfolg laufender Ermittlungen zu einer Straftat oder die Sicherheit einer Person gefährden würde,
 
 7. die ersuchten Informationen ursprünglich von einem anderen Mitgliedstaat der Europäischen Union oder einem Drittstaat erlangt wurden und dieser Staat der Bereitstellung der Informationen nicht zugestimmt hat.
 
@@ -2574,7 +3033,11 @@ Ein Ersuchen nach § 92 Absatz 1 soll Folgendes enthalten:
 
 1. die angeforderten Informationen bei der ersuchten Polizei-, Finanz- oder Zollbehörde nicht nach § 92 Absatz 2 Nummer 1 verfügbar sind, jedoch ohne das Ergreifen von Zwangsmaßnahmen nach § 92 Absatz 2 Nummer 2 eingeholt werden können,
 
-2. das Ersuchen a)eine Straftat betrifft, die nach deutschem Recht mit einer Freiheitsstrafe von höchstens einem Jahr oder weniger geahndet werden kann, oderb)eine Angelegenheit betrifft, die nach deutschem Recht keine Straftat darstellt, eine Straftat betrifft, die nach deutschem Recht mit einer Freiheitsstrafe von höchstens einem Jahr oder weniger geahndet werden kann, oder eine Angelegenheit betrifft, die nach deutschem Recht keine Straftat darstellt,
+2. das Ersuchen
+
+a) eine Straftat betrifft, die nach deutschem Recht mit einer Freiheitsstrafe von höchstens einem Jahr oder weniger geahndet werden kann, oder
+
+b) eine Angelegenheit betrifft, die nach deutschem Recht keine Straftat darstellt,
 
 3. das Ersuchen nicht den Anforderungen des § 92a entspricht.
 
@@ -2648,13 +3111,15 @@ Ein Ersuchen nach § 92 Absatz 1 soll Folgendes enthalten:
 
 (1) Die zuständigen Polizei-, Finanz- und Zollbehörden dürfen Ersuchen um Übermittlung von Informationen, einschließlich personenbezogener Daten, an die Strafverfolgungsbehörden eines anderen Mitgliedstaates der Europäischen Union zum Zweck der Verfolgung von Straftaten richten. Die Regelungen des § 3 des Bundeskriminalamtgesetzes über den internationalen Dienstverkehr der Polizeien des Bundes und der Länder und des § 26a Absatz 6 des Bundeskriminalamtgesetzes über die Datenübermittlung an Mitgliedstaaten der Europäischen Union und Schengen-assoziierte Staaten gemäß der Richtlinie (EU) 2023/977 bleiben unberührt.
 
+(2) Eine Kopie eines Ersuchens nach Absatz 1 wird der für die Bundesrepublik Deutschland nach Artikel 14 der Richtlinie (EU) 2023/977 benannten zentrale Kontaktstelle sowie der nach Artikel 14 der Richtlinie (EU) 2023/977 benannten zentralen Kontaktstelle des ersuchten Mitgliedstaates der Europäischen Union übermittelt. Für die Übermittlung an die zentrale Kontaktstelle des ersuchten Mitgliedstaates der Europäischen Union nach Satz 1 gilt § 92c Absatz 2 entsprechend.
+
 (3) Bei Ersuchen nach Absatz 1 sollen die Anforderungen des § 92f Absatz 2 bis 4 eingehalten werden.
 
 ### § 92h — Verwendung von nach der Richtlinie (EU) 2023/977 übermittelten Informationen
 
 Informationen einschließlich personenbezogener Daten, die nach der Richtlinie (EU) 2023/977 an eine inländische Polizei-, Finanz- oder Zollbehörde übermittelt worden sind, dürfen nur für die Zwecke, für die sie übermittelt wurden, oder zur Abwehr einer gegenwärtigen und erheblichen Gefahr für die öffentliche Sicherheit verwendet werden. Für einen anderen Zweck oder als Beweismittel in einem gerichtlichen Verfahren dürfen sie nur verwendet werden, wenn der übermittelnde Staat zugestimmt hat oder diese Verwendung auf Ersuchen nachträglich genehmigt. Von dem übermittelnden Staat für die Verwendung der Informationen gestellte Bedingungen sind zu beachten.
 
-## Abschnitt 4: Besondere Formen der Rechtshilfe
+## Abschnitt 5: Besondere Formen der Rechtshilfe
 
 ### § 92i — Örtliche Zuständigkeit für Ersuchen um Überwachung des Telekommunikationsverkehrs ohne technische Hilfe; Verordnungsermächtigung
 
@@ -2718,6 +3183,8 @@ Informationen einschließlich personenbezogener Daten, die nach der Richtlinie (
 
 2. der Verfolgte wegen derselben Tat, die dem Ersuchen zu Grunde liegt, bereits von einem anderen als dem ersuchenden Mitgliedstaat rechtskräftig abgeurteilt worden ist, vorausgesetzt, dass im Fall der Verurteilung die Sanktion bereits vollstreckt worden ist, gerade vollstreckt wird oder nach dem Recht des Urteilsstaates nicht mehr vollstreckt werden kann.
 
+Dies gilt nicht, wenn das Ersuchen der Vorbereitung einer Anordnung der Einziehung dient und eine solche Maßnahme entsprechend § 76a des Strafgesetzbuchs selbständig angeordnet werden könnte.
+
 (3) Die Bewilligung von Ersuchen um Maßnahmen nach § 58 Abs. 3 und § 67 kann aufgeschoben werden, solange
 
 1. sie laufende strafrechtliche Ermittlungen beeinträchtigen könnte und
@@ -2754,7 +3221,7 @@ Soweit dieser Teil keine besonderen Regelungen enthält, ist § 77 anzuwenden.
 
 ### § 96b — Zuständigkeit und Verfahren für eingehende Ersuchen
 
-(1) Über die Anerkennung und Vollstreckung eingehender Sicherstellungsentscheidungen entscheidet das nach § 67 Absatz 3 zuständige Amtsgericht; § 51 Absatz 2 Satz 3 gilt entsprechend. Wird eine Sicherstellungsentscheidung gleichzeitig mit einer Einziehungsentscheidung übermittelt, so entscheidet das nach § 50 Satz 1 und § 51 zuständige Landgericht.
+(1) Über die Anerkennung und Vollstreckung eingehender Sicherstellungsentscheidungen entscheidet das nach § 162 der Strafprozessordnung zuständige Gericht. Wird eine Sicherstellungsentscheidung gleichzeitig mit einer Einziehungsentscheidung übermittelt, so entscheidet das nach § 50 Satz 1 und § 51 zuständige Landgericht.
 
 (2) Über die Anerkennung und Vollstreckung eingehender Einziehungsentscheidungen entscheidet das nach § 50 Satz 1 und § 51 zuständige Landgericht.
 

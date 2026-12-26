@@ -2,7 +2,8 @@
 
 **Abkürzung:** GVFG
 **Ausfertigungsdatum:** 1971-03-18
-**Stand:** Neugefasst durch Bek. v. 28.1.1988 I 100;
+**Stand:** Zuletzt geändert durch Art. 323 V v. 19.6.2020 I 1328
+**Hinweis:** Neugefasst durch Bek. v. 28.1.1988 I 100;
 
 ---
 
@@ -14,7 +15,13 @@ Der Bund gewährt den Ländern Finanzhilfen für Investitionen zur Verbesserung 
 
 (1) Die Länder können folgende Vorhaben durch Zuwendungen aus den Finanzhilfen fördern, soweit sie dem öffentlichen Personennahverkehr dienen und überwiegend auf besonderem Bahnkörper oder auf Streckenabschnitten, die eine Bevorrechtigung der Bahnen durch geeignete Bauformen beziehungsweise Fahrleitsysteme sicherstellen, geführt werden:
 
-1. Bau oder Ausbau von Verkehrswegen der a)Straßenbahnen, Hoch- und Untergrundbahnen sowie Bahnen besonderer Bauart,b)nichtbundeseigenen Eisenbahnen,c)Seilbahnsysteme, sofern die nach dem Beihilferecht der Europäischen Union zu beachtenden Voraussetzungen vorliegen, Straßenbahnen, Hoch- und Untergrundbahnen sowie Bahnen besonderer Bauart, nichtbundeseigenen Eisenbahnen, Seilbahnsysteme, sofern die nach dem Beihilferecht der Europäischen Union zu beachtenden Voraussetzungen vorliegen,
+1. Bau oder Ausbau von Verkehrswegen der
+
+a) Straßenbahnen, Hoch- und Untergrundbahnen sowie Bahnen besonderer Bauart,
+
+b) nichtbundeseigenen Eisenbahnen,
+
+c) Seilbahnsysteme, sofern die nach dem Beihilferecht der Europäischen Union zu beachtenden Voraussetzungen vorliegen,
 
 2. Reaktivierung oder Elektrifizierung von Schienenstrecken; Tank- und Ladeinfrastruktur für alternative Antriebe, sofern die nach dem Beihilferecht der Europäischen Union zu beachtenden Voraussetzungen vorliegen, und
 
@@ -36,9 +43,19 @@ Der Bund gewährt den Ländern Finanzhilfen für Investitionen zur Verbesserung 
 
 Voraussetzung für die Förderung nach § 2 ist, daß
 
-1. das Vorhabena)nach Art und Umfang zur Verbesserung der Verkehrsverhältnisse dringend erforderlich ist und die Ziele der Raumordnung und Landesplanung berücksichtigt,b)in einem Nahverkehrsplan oder einem für die Beurteilung gleichwertigen Plan vorgesehen ist,c)bau- und verkehrstechnisch einwandfrei und unter Beachtung des Grundsatzes der Wirtschaftlichkeit und Sparsamkeit geplant ist; es kann in besonderem Bundesinteresse liegen, bestimmte Kriterien im Bewertungsverfahren vorhabenspezifisch stärker zu gewichten, zum Beispiel Klima- und Umweltschutz, Verkehrsverlagerung oder Aspekte der Daseinsvorsorge. Für Vorhaben nach § 2 Absatz 3 ist ein gesamtwirtschaftlicher Nachweis entbehrlich.d)Belange behinderter und anderer Menschen mit Mobilitätsbeeinträchtigung berücksichtigt und den Anforderungen der Barrierefreiheit möglichst weitreichend entspricht. Bei der Vorhabenplanung sind die zuständigen Behindertenbeauftragten oder Behindertenbeiräte anzuhören. Verfügt eine Gebietskörperschaft nicht über Behindertenbeauftragte oder Behindertenbeiräte sind stattdessen die entsprechenden Verbände im Sinne des § 5 des Behindertengleichstellungsgesetzes anzuhören. nach Art und Umfang zur Verbesserung der Verkehrsverhältnisse dringend erforderlich ist und die Ziele der Raumordnung und Landesplanung berücksichtigt, in einem Nahverkehrsplan oder einem für die Beurteilung gleichwertigen Plan vorgesehen ist, bau- und verkehrstechnisch einwandfrei und unter Beachtung des Grundsatzes der Wirtschaftlichkeit und Sparsamkeit geplant ist; es kann in besonderem Bundesinteresse liegen, bestimmte Kriterien im Bewertungsverfahren vorhabenspezifisch stärker zu gewichten, zum Beispiel Klima- und Umweltschutz, Verkehrsverlagerung oder Aspekte der Daseinsvorsorge. Für Vorhaben nach § 2 Absatz 3 ist ein gesamtwirtschaftlicher Nachweis entbehrlich. Belange behinderter und anderer Menschen mit Mobilitätsbeeinträchtigung berücksichtigt und den Anforderungen der Barrierefreiheit möglichst weitreichend entspricht. Bei der Vorhabenplanung sind die zuständigen Behindertenbeauftragten oder Behindertenbeiräte anzuhören. Verfügt eine Gebietskörperschaft nicht über Behindertenbeauftragte oder Behindertenbeiräte sind stattdessen die entsprechenden Verbände im Sinne des § 5 des Behindertengleichstellungsgesetzes anzuhören.
+1. das Vorhaben
+
+a) nach Art und Umfang zur Verbesserung der Verkehrsverhältnisse dringend erforderlich ist und die Ziele der Raumordnung und Landesplanung berücksichtigt,
+
+b) in einem Nahverkehrsplan oder einem für die Beurteilung gleichwertigen Plan vorgesehen ist,
+
+c) bau- und verkehrstechnisch einwandfrei und unter Beachtung des Grundsatzes der Wirtschaftlichkeit und Sparsamkeit geplant ist; es kann in besonderem Bundesinteresse liegen, bestimmte Kriterien im Bewertungsverfahren vorhabenspezifisch stärker zu gewichten, zum Beispiel Klima- und Umweltschutz, Verkehrsverlagerung oder Aspekte der Daseinsvorsorge. Für Vorhaben nach § 2 Absatz 3 ist ein gesamtwirtschaftlicher Nachweis entbehrlich.
+
+d) Belange behinderter und anderer Menschen mit Mobilitätsbeeinträchtigung berücksichtigt und den Anforderungen der Barrierefreiheit möglichst weitreichend entspricht. Bei der Vorhabenplanung sind die zuständigen Behindertenbeauftragten oder Behindertenbeiräte anzuhören. Verfügt eine Gebietskörperschaft nicht über Behindertenbeauftragte oder Behindertenbeiräte sind stattdessen die entsprechenden Verbände im Sinne des § 5 des Behindertengleichstellungsgesetzes anzuhören.
 
 2. die übrige Finanzierung des Vorhabens oder eines Bauabschnittes des Vorhabens mit eigener Verkehrsbedeutung gewährleistet ist,
+
+3. (weggefallen)
 
 ### § 4 — Höhe und Umfang der Förderung
 
@@ -52,6 +69,8 @@ Voraussetzung für die Förderung nach § 2 ist, daß
 
 4. Vorhaben nach § 2 Absatz 3 in Höhe von bis zu 50 Prozent der jeweils zuwendungsfähigen Kosten.
 
+In Fällen des § 3 Nummer 1 Buchstabe c zweiter Halbsatz ist die Förderung von Vorhaben nach § 2 Absatz 1 und nach § 11 Absatz 1 in Höhe von bis zu 60 Prozent der jeweils zuwendungsfähigen Kosten zulässig.
+
 (2) Zuwendungsfähig sind die Kosten für das Vorhaben nach § 2. Beim Grunderwerb sind nur die Gestehungskosten zuwendungsfähig.
 
 (3) Nicht zuwendungsfähig sind
@@ -60,7 +79,11 @@ Voraussetzung für die Förderung nach § 2 ist, daß
 
 2. Verwaltungskosten,
 
-3. Kosten für den Erwerb solcher Grundstücke und Grundstücksteile, diea)nicht unmittelbar oder nicht dauernd für das Vorhaben benötigt werden, es sei denn, daß sie nicht nutzbar sind,b)vor dem 1. Januar 1961 erworben worden sind. nicht unmittelbar oder nicht dauernd für das Vorhaben benötigt werden, es sei denn, daß sie nicht nutzbar sind, vor dem 1. Januar 1961 erworben worden sind.
+3. Kosten für den Erwerb solcher Grundstücke und Grundstücksteile, die
+
+a) nicht unmittelbar oder nicht dauernd für das Vorhaben benötigt werden, es sei denn, daß sie nicht nutzbar sind,
+
+b) vor dem 1. Januar 1961 erworben worden sind.
 
 (4) Abweichend von Absatz 3 Nummer 2 sind bei Vorhaben nach § 2 Absatz 1 und nach § 11 Planungskosten zuwendungsfähig in Höhe von 10 Prozent der zuwendungsfähigen Kosten nach Absatz 2. Diese Planungskosten sind mit dem Vorhaben zusammen zu beantragen und können nur einmalig mit dem Vorhaben zusammen gefördert werden.
 
@@ -117,6 +140,8 @@ Die Finanzhilfen dürfen nur für Vorhaben verwendet werden, die in die Programm
 2. in den Jahren 2021 bis 2024 jährlich 1 000 Millionen Euro und
 
 3. im Jahr 2025 jährlich 2 000 Millionen Euro.
+
+Der Betrag nach Nummer 3 steigt ab dem Jahr 2026 jährlich um 1,8 Prozent.
 
 (2) Für Forschungszwecke steht dem Bundesministerium für Verkehr und digitale Infrastruktur neben den Mitteln nach Absatz 1 ein Betrag von jährlich 4,167 Millionen Euro zur Verfügung. Dieser Betrag kann, zu Lasten der Mittel nach Absatz 1, auf bis zu 8,334 Millionen Euro jährlich erhöht werden.
 

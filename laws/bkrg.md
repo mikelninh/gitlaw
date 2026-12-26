@@ -92,15 +92,113 @@ Das Zentrum für Krebsregisterdaten hat folgende Aufgaben:
 
 (1) Die Krebsregister übermitteln jährlich an das Zentrum für Krebsregisterdaten zur Erfüllung seiner Aufgaben nach § 2 zu allen bis zum Ende eines Kalenderjahres erfassten Erkrankungsfällen von Personen, die ihren Wohnort in dem Erfassungsgebiet des Krebsregisters haben, folgende Daten:
 
-1. Angaben zur Person: a)Geschlecht,b)Monat und Jahr der Geburt,c)die ersten fünf Ziffern des amtlichen Gemeindeschlüssels des Wohnortes zum Zeitpunkt der Erstdiagnose eines Tumors,d)eine einmalig für die Übermittlung von dem Krebsregister zu vergebende Kennzeichnung der Person, die ausschließlich eine Zuordnung weiterer gemeldeter Tumordiagnosen dieser Person ermöglicht und eine Wiederherstellung des Personenbezugs durch den Empfänger ausschließt, Geschlecht, Monat und Jahr der Geburt, die ersten fünf Ziffern des amtlichen Gemeindeschlüssels des Wohnortes zum Zeitpunkt der Erstdiagnose eines Tumors, eine einmalig für die Übermittlung von dem Krebsregister zu vergebende Kennzeichnung der Person, die ausschließlich eine Zuordnung weiterer gemeldeter Tumordiagnosen dieser Person ermöglicht und eine Wiederherstellung des Personenbezugs durch den Empfänger ausschließt,
+1. Angaben zur Person:
 
-2. Angaben mit Bezug zur Tumordiagnose: a)Tumordiagnose nach dem Schlüssel der Internationalen Klassifikation der Krankheiten in der jeweiligen vom Bundesinstitut für Arzneimittel und Medizinprodukte im Auftrag des Bundesministeriums für Gesundheit herausgegebenen und vom Bundesministerium für Gesundheit in Kraft gesetzten Fassung,b)Monat und Jahr der Erstdiagnose eines Tumors,c)Pathologiebefund: aa)Histologiebefund nach dem Schlüssel der aktuellen Internationalen Klassifikation der onkologischen Krankheiten,bb)Differenzierungsgrad,cc)Anzahl der untersuchten und befallenen Lymphknoten,d)Lokalisation des Tumors einschließlich der Angabe der Seite bei paarigen Organen nach dem Schlüssel der aktuellen Internationalen Klassifikation der onkologischen Krankheiten,e)Art der Diagnosesicherung: aa)ausschließlich über die Todesursache,bb)klinisch,cc)zytologisch,dd)histologisch,ee)durch Obduktion oderff)sonstige Art der Diagnosesicherung einschließlich der Information, ob der Erkrankungsfall initial über die Todesbescheinigung dem Krebsregister bekannt geworden ist,f)Stadium der Erkrankung und tumorspezifische prognostisch und therapeutisch relevante Charakteristika, insbesondere aa)nach der aktuellen Klassifikation maligner Tumore nach dem TNM-Schlüssel zur Darstellung der Größe und des Metastasierungsgrades des Tumors einschließlich der nach dem TNM-Schlüssel vorgesehenen Kennzeichen oderbb)nach der diagnosespezifischen Klassifikation für Tumorformen, für die der TNM-Schlüssel keine Anwendung findet, Tumordiagnose nach dem Schlüssel der Internationalen Klassifikation der Krankheiten in der jeweiligen vom Bundesinstitut für Arzneimittel und Medizinprodukte im Auftrag des Bundesministeriums für Gesundheit herausgegebenen und vom Bundesministerium für Gesundheit in Kraft gesetzten Fassung, Monat und Jahr der Erstdiagnose eines Tumors, Pathologiebefund: aa)Histologiebefund nach dem Schlüssel der aktuellen Internationalen Klassifikation der onkologischen Krankheiten,bb)Differenzierungsgrad,cc)Anzahl der untersuchten und befallenen Lymphknoten, Histologiebefund nach dem Schlüssel der aktuellen Internationalen Klassifikation der onkologischen Krankheiten, Differenzierungsgrad, Anzahl der untersuchten und befallenen Lymphknoten, Lokalisation des Tumors einschließlich der Angabe der Seite bei paarigen Organen nach dem Schlüssel der aktuellen Internationalen Klassifikation der onkologischen Krankheiten, Art der Diagnosesicherung: aa)ausschließlich über die Todesursache,bb)klinisch,cc)zytologisch,dd)histologisch,ee)durch Obduktion oderff)sonstige Art der Diagnosesicherung einschließlich der Information, ob der Erkrankungsfall initial über die Todesbescheinigung dem Krebsregister bekannt geworden ist, ausschließlich über die Todesursache, klinisch, zytologisch, histologisch, durch Obduktion oder sonstige Art der Diagnosesicherung einschließlich der Information, ob der Erkrankungsfall initial über die Todesbescheinigung dem Krebsregister bekannt geworden ist, Stadium der Erkrankung und tumorspezifische prognostisch und therapeutisch relevante Charakteristika, insbesondere aa)nach der aktuellen Klassifikation maligner Tumore nach dem TNM-Schlüssel zur Darstellung der Größe und des Metastasierungsgrades des Tumors einschließlich der nach dem TNM-Schlüssel vorgesehenen Kennzeichen oderbb)nach der diagnosespezifischen Klassifikation für Tumorformen, für die der TNM-Schlüssel keine Anwendung findet, nach der aktuellen Klassifikation maligner Tumore nach dem TNM-Schlüssel zur Darstellung der Größe und des Metastasierungsgrades des Tumors einschließlich der nach dem TNM-Schlüssel vorgesehenen Kennzeichen oder nach der diagnosespezifischen Klassifikation für Tumorformen, für die der TNM-Schlüssel keine Anwendung findet,
+a) Geschlecht,
 
-3. Angaben mit Bezug zur Therapie: a)Operation: aa)Monat und Jahr der Operation,bb)Anzahl der Tage zwischen dem Tag der Diagnose und dem Tag der Operation,cc)Intention,dd)Art der Operation nach dem Operationen- und Prozedurenschlüssel,ee)lokaler Residualstatus nach Abschluss der Operation,b)Strahlentherapie: aa)Monat und Jahr des Beginns,bb)Anzahl der Tage zwischen dem Tag der Diagnose und dem Tag des Beginns der Therapie,cc)Dauer der Therapie in Tagen,dd)Intention und Stellung zur operativen Therapie,ee)Zielgebiet,ff)Applikationsart,c)systemische oder abwartende Therapie: aa)Monat und Jahr des Beginns,bb)Anzahl der Tage zwischen dem Tag der Diagnose und dem Tag des Beginns der Therapie,cc)Dauer der Therapie in Tagen,dd)Intention und Stellung zur operativen Therapie,ee)Art der Therapie,ff)weitere Angaben zu aaa)den verwendeten Substanzen oderbbb)dem Protokoll,d)Residualstatus nach Abschluss der Primärtherapie, Operation: aa)Monat und Jahr der Operation,bb)Anzahl der Tage zwischen dem Tag der Diagnose und dem Tag der Operation,cc)Intention,dd)Art der Operation nach dem Operationen- und Prozedurenschlüssel,ee)lokaler Residualstatus nach Abschluss der Operation, Monat und Jahr der Operation, Anzahl der Tage zwischen dem Tag der Diagnose und dem Tag der Operation, Intention, Art der Operation nach dem Operationen- und Prozedurenschlüssel, lokaler Residualstatus nach Abschluss der Operation, Strahlentherapie: aa)Monat und Jahr des Beginns,bb)Anzahl der Tage zwischen dem Tag der Diagnose und dem Tag des Beginns der Therapie,cc)Dauer der Therapie in Tagen,dd)Intention und Stellung zur operativen Therapie,ee)Zielgebiet,ff)Applikationsart, Monat und Jahr des Beginns, Anzahl der Tage zwischen dem Tag der Diagnose und dem Tag des Beginns der Therapie, Dauer der Therapie in Tagen, Intention und Stellung zur operativen Therapie, Zielgebiet, Applikationsart, systemische oder abwartende Therapie: aa)Monat und Jahr des Beginns,bb)Anzahl der Tage zwischen dem Tag der Diagnose und dem Tag des Beginns der Therapie,cc)Dauer der Therapie in Tagen,dd)Intention und Stellung zur operativen Therapie,ee)Art der Therapie,ff)weitere Angaben zu aaa)den verwendeten Substanzen oderbbb)dem Protokoll, Monat und Jahr des Beginns, Anzahl der Tage zwischen dem Tag der Diagnose und dem Tag des Beginns der Therapie, Dauer der Therapie in Tagen, Intention und Stellung zur operativen Therapie, Art der Therapie, weitere Angaben zu aaa)den verwendeten Substanzen oderbbb)dem Protokoll, den verwendeten Substanzen oder dem Protokoll, Residualstatus nach Abschluss der Primärtherapie,
+b) Monat und Jahr der Geburt,
 
-4. Angaben mit Bezug zum Verlauf der Erkrankung: a)Angaben zu Rezidiven und Remissionen einschließlich Angaben zum Monat und Jahr der Feststellung,b)Angaben zur neu aufgetretenen Metastasierung und zum Ort dieser Metastasierung einschließlich Angaben zu Monat und Jahr der Feststellung, Angaben zu Rezidiven und Remissionen einschließlich Angaben zum Monat und Jahr der Feststellung, Angaben zur neu aufgetretenen Metastasierung und zum Ort dieser Metastasierung einschließlich Angaben zu Monat und Jahr der Feststellung,
+c) die ersten fünf Ziffern des amtlichen Gemeindeschlüssels des Wohnortes zum Zeitpunkt der Erstdiagnose eines Tumors,
 
-5. Angaben im Sterbefall: a)Sterbemonat und Sterbejahr,b)Todesursachen,c)Anzahl der Tage zwischen dem Tag der Diagnose und dem Sterbetag. Sterbemonat und Sterbejahr, Todesursachen, Anzahl der Tage zwischen dem Tag der Diagnose und dem Sterbetag.
+d) eine einmalig für die Übermittlung von dem Krebsregister zu vergebende Kennzeichnung der Person, die ausschließlich eine Zuordnung weiterer gemeldeter Tumordiagnosen dieser Person ermöglicht und eine Wiederherstellung des Personenbezugs durch den Empfänger ausschließt,
+
+2. Angaben mit Bezug zur Tumordiagnose:
+
+a) Tumordiagnose nach dem Schlüssel der Internationalen Klassifikation der Krankheiten in der jeweiligen vom Bundesinstitut für Arzneimittel und Medizinprodukte im Auftrag des Bundesministeriums für Gesundheit herausgegebenen und vom Bundesministerium für Gesundheit in Kraft gesetzten Fassung,
+
+b) Monat und Jahr der Erstdiagnose eines Tumors,
+
+c) Pathologiebefund:
+
+aa) Histologiebefund nach dem Schlüssel der aktuellen Internationalen Klassifikation der onkologischen Krankheiten,
+
+bb) Differenzierungsgrad,
+
+cc) Anzahl der untersuchten und befallenen Lymphknoten,
+
+d) Lokalisation des Tumors einschließlich der Angabe der Seite bei paarigen Organen nach dem Schlüssel der aktuellen Internationalen Klassifikation der onkologischen Krankheiten,
+
+e) Art der Diagnosesicherung:
+
+aa) ausschließlich über die Todesursache,
+
+bb) klinisch,
+
+cc) zytologisch,
+
+dd) histologisch,
+
+ee) durch Obduktion oder
+
+ff) sonstige Art der Diagnosesicherung einschließlich der Information, ob der Erkrankungsfall initial über die Todesbescheinigung dem Krebsregister bekannt geworden ist,
+
+f) Stadium der Erkrankung und tumorspezifische prognostisch und therapeutisch relevante Charakteristika, insbesondere
+
+aa) nach der aktuellen Klassifikation maligner Tumore nach dem TNM-Schlüssel zur Darstellung der Größe und des Metastasierungsgrades des Tumors einschließlich der nach dem TNM-Schlüssel vorgesehenen Kennzeichen oder
+
+bb) nach der diagnosespezifischen Klassifikation für Tumorformen, für die der TNM-Schlüssel keine Anwendung findet,
+
+3. Angaben mit Bezug zur Therapie:
+
+a) Operation:
+
+aa) Monat und Jahr der Operation,
+
+bb) Anzahl der Tage zwischen dem Tag der Diagnose und dem Tag der Operation,
+
+cc) Intention,
+
+dd) Art der Operation nach dem Operationen- und Prozedurenschlüssel,
+
+ee) lokaler Residualstatus nach Abschluss der Operation,
+
+b) Strahlentherapie:
+
+aa) Monat und Jahr des Beginns,
+
+bb) Anzahl der Tage zwischen dem Tag der Diagnose und dem Tag des Beginns der Therapie,
+
+cc) Dauer der Therapie in Tagen,
+
+dd) Intention und Stellung zur operativen Therapie,
+
+ee) Zielgebiet,
+
+ff) Applikationsart,
+
+c) systemische oder abwartende Therapie:
+
+aa) Monat und Jahr des Beginns,
+
+bb) Anzahl der Tage zwischen dem Tag der Diagnose und dem Tag des Beginns der Therapie,
+
+cc) Dauer der Therapie in Tagen,
+
+dd) Intention und Stellung zur operativen Therapie,
+
+ee) Art der Therapie,
+
+ff) weitere Angaben zu
+
+aaa) den verwendeten Substanzen oder
+
+bbb) dem Protokoll,
+
+d) Residualstatus nach Abschluss der Primärtherapie,
+
+4. Angaben mit Bezug zum Verlauf der Erkrankung:
+
+a) Angaben zu Rezidiven und Remissionen einschließlich Angaben zum Monat und Jahr der Feststellung,
+
+b) Angaben zur neu aufgetretenen Metastasierung und zum Ort dieser Metastasierung einschließlich Angaben zu Monat und Jahr der Feststellung,
+
+5. Angaben im Sterbefall:
+
+a) Sterbemonat und Sterbejahr,
+
+b) Todesursachen,
+
+c) Anzahl der Tage zwischen dem Tag der Diagnose und dem Sterbetag.
 
 (2) Die Übermittlung der Daten hat spätestens bis zum 31. Dezember des nächsten Kalenderjahres zu erfolgen; dabei sind die Daten nach Absatz 1 möglichst vollständig zu übermitteln. Die Übermittlung nach Absatz 1 erfolgt erstmals bis zum 31. Dezember 2022.
 
@@ -112,9 +210,23 @@ Das Zentrum für Krebsregisterdaten hat folgende Aufgaben:
 
 (6) Das Bundesministerium für Gesundheit wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Folgendes festzulegen:
 
-1. die Pflicht der Krebsregister, weitere Angaben mit folgendem Bezug nach Absatz 1 an das Zentrum für Krebsregisterdaten zu übermitteln: a)Angaben mit Bezug zur Tumordiagnose einschließlich Angaben aa)zum Pathologiebefund,bb)zu spezifischen tumordiagnostischen Charakteristika undcc)zu genetischen Varianten, sobald diese Angaben von den Krebsregistern qualitätsgesichert erhoben werden,b)Angaben mit Bezug zur Therapie undc)Angaben mit Bezug zum Verlauf der Erkrankung, Angaben mit Bezug zur Tumordiagnose einschließlich Angaben aa)zum Pathologiebefund,bb)zu spezifischen tumordiagnostischen Charakteristika undcc)zu genetischen Varianten, sobald diese Angaben von den Krebsregistern qualitätsgesichert erhoben werden, zum Pathologiebefund, zu spezifischen tumordiagnostischen Charakteristika und zu genetischen Varianten, sobald diese Angaben von den Krebsregistern qualitätsgesichert erhoben werden, Angaben mit Bezug zur Therapie und Angaben mit Bezug zum Verlauf der Erkrankung,
+1. die Pflicht der Krebsregister, weitere Angaben mit folgendem Bezug nach Absatz 1 an das Zentrum für Krebsregisterdaten zu übermitteln:
+
+a) Angaben mit Bezug zur Tumordiagnose einschließlich Angaben
+
+aa) zum Pathologiebefund,
+
+bb) zu spezifischen tumordiagnostischen Charakteristika und
+
+cc) zu genetischen Varianten, sobald diese Angaben von den Krebsregistern qualitätsgesichert erhoben werden,
+
+b) Angaben mit Bezug zur Therapie und
+
+c) Angaben mit Bezug zum Verlauf der Erkrankung,
 
 2. die Fristen zur Übermittlung der Angaben.
+
+In der Rechtsverordnung darf nicht festgelegt werden, dass die Krebsregister verpflichtet sind, an das Zentrum für Krebsregisterdaten andere als die in Absatz 1 Nummer 1 genannten Angaben zur Person oder Angaben zu den Leistungserbringern zu übermitteln.
 
 ### § 6 — Datenverarbeitung und Datenübermittlung, Mitarbeit in Organisationen
 
@@ -126,7 +238,17 @@ Das Zentrum für Krebsregisterdaten hat folgende Aufgaben:
 
 2. erstellt einen bundesweit einheitlichen Datensatz aus den von den Krebsregistern übermittelten Daten,
 
-3. führt Studien und Analysen zu wesentlichen Fragen des bundesweiten Krebsgeschehens einschließlich der Analyse regionaler Unterschiede durch, insbesondere zu a)den jährlichen Krebsneuerkrankungszahlen und Krebssterberaten,b)dem Verlauf der Erkrankungen,c)der Stadienverteilung bei Diagnose der Krebskrankheit,d)weiteren Indikatoren des Krebsgeschehens, insbesondere Prävalenz, Erkrankungsrisiken und Sterberisiken,e)dem Versorgungsgeschehen und den jährlichen Krebsneuerkrankungszahlen und Krebssterberaten, dem Verlauf der Erkrankungen, der Stadienverteilung bei Diagnose der Krebskrankheit, weiteren Indikatoren des Krebsgeschehens, insbesondere Prävalenz, Erkrankungsrisiken und Sterberisiken, dem Versorgungsgeschehen und
+3. führt Studien und Analysen zu wesentlichen Fragen des bundesweiten Krebsgeschehens einschließlich der Analyse regionaler Unterschiede durch, insbesondere zu
+
+a) den jährlichen Krebsneuerkrankungszahlen und Krebssterberaten,
+
+b) dem Verlauf der Erkrankungen,
+
+c) der Stadienverteilung bei Diagnose der Krebskrankheit,
+
+d) weiteren Indikatoren des Krebsgeschehens, insbesondere Prävalenz, Erkrankungsrisiken und Sterberisiken,
+
+e) dem Versorgungsgeschehen und
 
 4. arbeitet in wissenschaftlichen Gremien, europäischen und internationalen Organisationen mit Bezug zur Krebsregistrierung und Krebsepidemiologie mit.
 
@@ -152,6 +274,8 @@ Das Zentrum für Krebsregisterdaten hat folgende Aufgaben:
 
 2. das im Antrag angegebene Vorhaben mit den beim Zentrum für Krebsregisterdaten vorliegenden Daten bearbeitet werden kann und eine länderübergreifende Auswertung erfordert.
 
+Das Zentrum für Krebsregisterdaten kann einem Antragsteller nach Satz 1 auch aggregierte Daten, die entsprechend den Anforderungen des Antragstellers ausgewählt worden sind, übermitteln. Die in den Sätzen 1 und 2 genannten Daten sind den Datenempfängern in anonymisierter Form zu übermitteln.
+
 (2) Im Antrag sind insbesondere Zweck und Umfang der Nutzung der beantragten Daten sowie der methodische Ansatz der Datenverarbeitung zu begründen. Der Antrag hat Angaben zu den an der Datenverarbeitung beteiligten Personen und dazu zu enthalten, ob und gegebenenfalls mit welchen anderen Datenbeständen eine Zusammenführung der beantragten Daten vorgesehen ist.
 
 (3) Das Zentrum für Krebsregisterdaten legt den Antrag dem wissenschaftlichen Ausschuss vor. Das Zentrum für Krebsregisterdaten fordert den wissenschaftlichen Ausschuss zur Abgabe einer Stellungnahme auf, sofern der Umfang und die Schwierigkeit der Prüfung des Antrages dies erfordern. Das Zentrum für Krebsregisterdaten entscheidet über den Antrag unter Berücksichtigung der Stellungnahme des wissenschaftlichen Ausschusses. Es ist an die Stellungnahme nicht gebunden. Beabsichtigt das Zentrum für Krebsregisterdaten von der Stellungnahme des wissenschaftlichen Ausschusses abzuweichen, hat es dies gegenüber dem wissenschaftlichen Ausschuss zu begründen.
@@ -169,6 +293,8 @@ Das Zentrum für Krebsregisterdaten hat folgende Aufgaben:
 1. nur für die Zwecke nutzen, für die sie übermittelt oder bereitgestellt werden,
 
 2. nicht an Dritte weitergeben, es sei denn, das Zentrum für Krebsregisterdaten hat auf Antrag des Datenempfängers der Weitergabe zugestimmt.
+
+Die Datenempfänger haben bei der Verarbeitung der nach Absatz 1 übermittelten Daten oder der nach Absatz 6 bereitgestellten pseudonymisierten Einzeldatensätze darauf zu achten, keinen Bezug zu Personen herzustellen. Wird ein Bezug zu Personen unbeabsichtigt hergestellt, so ist dies dem Zentrum für Krebsregisterdaten zu melden. Die Verarbeitung der übermittelten oder bereitgestellten Daten zum Zweck der Herstellung eines Personenbezugs ist untersagt.
 
 (9) Wenn die zuständige Datenschutzaufsichtsbehörde feststellt, dass Datenempfänger die vom Zentrum für Krebsregisterdaten nach Absatz 1 übermittelten Daten oder nach Absatz 6 bereitgestellten pseudonymisierten Einzeldatensätze in einer Art und Weise verarbeitet haben, die nicht den geltenden datenschutzrechtlichen Vorschriften oder den Auflagen des Zentrums für Krebsregisterdaten entspricht, und die zuständige Datenaufsichtsbehörde wegen eines solchen Verstoßes eine Maßnahme nach Artikel 58 Absatz 2 Buchstabe b bis j der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2) gegenüber den Datenempfängern ergriffen hat, informiert sie das Zentrum für Krebsregisterdaten darüber. In diesem Fall schließt das Zentrum für Krebsregisterdaten die Datenempfänger für einen Zeitraum von bis zu zwei Jahren vom Datenzugang aus.
 
@@ -198,6 +324,8 @@ Beim Zentrum für Krebsregisterdaten wird eine zentrale Antrags- und Registerste
 
 2. Registrierung der an das Zentrum für Krebsregisterdaten gemeldeten Entscheidungen der Krebsregister über die Anträge nach Nummer 1 und die Weiterleitung der Entscheidung an die Antragsteller.
 
+Das Zentrum für Krebsregisterdaten, die Arbeitsgemeinschaft Deutscher Tumorzentren, die Deutsche Krebsgesellschaft, die Deutsche Krebshilfe und die Krebsregister erarbeiten gemeinsam mit Vertretern von Patientenorganisationen, die in der Verordnung nach § 140g des Fünften Buches Sozialgesetzbuch genannt oder nach der Verordnung anerkannt sind, bis zum 31. Dezember 2024 ein Konzept zur Schaffung einer Plattform, die eine bundesweite anlassbezogene Datenzusammenführung und Analyse der Krebsregisterdaten aus den Ländern sowie eine Verknüpfung von Krebsregisterdaten mit anderen Daten ermöglicht und die klinisch-wissenschaftliche Auswertung der Krebsregisterdaten fördert. Die Belange des Datenschutzes und der Informationssicherheit sind bei der Konzepterstellung zu berücksichtigen.
+
 ### § 11 — Berichterstattung zum Krebsgeschehen
 
 (1) Das Zentrum für Krebsregisterdaten berichtet regelmäßig über das Krebsgeschehen in der Bundesrepublik Deutschland, insbesondere über wesentliche bundesweite Ergebnisse aus der klinischen und epidemiologischen Krebsregistrierung, der Todesursachenstatistik und weiteren Daten- und Informationsquellen. Die Berichte veröffentlicht das Zentrum für Krebsregisterdaten in allgemeinverständlicher Form auf seiner Internetseite.
@@ -219,6 +347,8 @@ Das Zentrum für Krebsregisterdaten berichtet dem Bundesministerium für Gesundh
 2. Erfahrungen mit der Art und mit dem Umfang der von den Krebsregistern übermittelten Daten und Erfahrungen aus der Zusammenarbeit mit den Krebsregistern sowie
 
 3. Angaben über die Antragsbearbeitung und die Datenbereitstellung, einschließlich einer Statistik über die nachgefragten Datensätze.
+
+Das Zentrum für Krebsregisterdaten veröffentlicht den Bericht auf seiner Internetseite.
 
 ### § 13 — Strafvorschriften
 

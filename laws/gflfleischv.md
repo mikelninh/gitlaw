@@ -92,6 +92,8 @@ Börsen, Verwaltungen öffentlicher Märkte und sonstige Stellen, die amtliche o
 
 3. Auskunft verlangen.
 
+Diese Befugnisse erstrecken sich auch auf Erzeugnisse, die an öffentlichen Orten, insbesondere auf Märkten, Plätzen, Straßen oder im Umherziehen zum Verkauf vorrätig gehalten, angeboten, feilgehalten, geliefert, verkauft oder sonst in den Verkehr gebracht werden.
+
 (2) Inhaber oder Leiter der Betriebe sind verpflichtet, das Betreten der Geschäftsräume und Grundstücke, Verkaufseinrichtungen und Transportmittel sowie die dort vorzunehmenden Besichtigungen zu gestatten, die zu besichtigenden Erzeugnisse selbst oder durch andere so darzulegen, dass die Besichtigung ordnungsgemäß vorgenommen werden kann, selbst oder durch andere die erforderliche Hilfe bei der Besichtigung zu leisten, die geschäftlichen Unterlagen vorzulegen, prüfen zu lassen und Auskünfte zu erteilen.
 
 ### § 8b — Datenverarbeitung und Datenübermittlung

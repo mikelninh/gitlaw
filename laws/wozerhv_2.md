@@ -1,5 +1,4 @@
-# Zweite Verordnung über die Erhöhung der Zinsen für Darlehen aus
-Wohnungsfürsorgemitteln des Bundes
+# Zweite Verordnung über die Erhöhung der Zinsen für Darlehen aus Wohnungsfürsorgemitteln des Bundes
 
 **Abkürzung:** WoZErhV 2
 **Ausfertigungsdatum:** 1989-01-12

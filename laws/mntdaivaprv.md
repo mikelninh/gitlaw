@@ -42,6 +42,8 @@ Die Ausbildung vermittelt in enger Verbindung von Theorie und Praxis die Methode
 
 2. einer Beamtin oder einem Beamten des gehobenen oder mittleren nichttechnischen Verwaltungsdienstes des Bundes.
 
+Je Auswahlkommission kann eine Tarifbeschäftigte oder ein Tarifbeschäftigter anstelle einer Beamtin oder eines Beamten zum Mitglied bestellt werden, wenn sie oder er über vergleichbare Kenntnisse verfügt. Mitglieder und Ersatzmitglieder der Auswahlkommission werden von der Einstellungsbehörde für die Dauer von drei Jahren bestellt. Wiederbestellung ist zulässig.
+
 (5) Die Mitglieder der Auswahlkommission sind unabhängig und nicht weisungsgebunden.
 
 (6) Die Auswahlkommission entscheidet mit Stimmenmehrheit. Eine Stimmenthaltung ist nicht zulässig.
@@ -49,6 +51,27 @@ Die Ausbildung vermittelt in enger Verbindung von Theorie und Praxis die Methode
 (7) Bei Bedarf können mehrere Auswahlkommissionen eingerichtet werden. In diesem Fall ist sicherzustellen, dass alle Kommissionen die gleichen Auswahlmaßstäbe anlegen.
 
 ### § 5 — Bewertung der Leistungen
+
+(1) Die Leistungen der Anwärterinnen und Anwärter werden, soweit in dieser Verordnung nichts anderes bestimmt ist, wie folgt bewertet:
+
+| Prozentualer Anteil der erreichten Punktzahl an der erreichbaren Punktzahl | Rangpunkte/ Rangpunktzahlen | Note |
+| --- | --- | --- |
+| 93,70 bis 100,00 | 15 | sehr gut |
+| 87,50 bis 93,69 | 14 |  |
+| 83,40 bis 87,49 | 13 | gut |
+| 79,20 bis 83,39 | 12 |  |
+| 75,00 bis 79,19 | 11 |  |
+| 70,90 bis 74,99 | 10 | befriedigend |
+| 66,70 bis 70,89 | 9 |  |
+| 62,50 bis 66,69 | 8 |  |
+| 58,40 bis 62,49 | 7 | ausreichend |
+| 54,20 bis 58,39 | 6 |  |
+| 50,00 bis 54,19 | 5 |  |
+| 41,70 bis 49,99 | 4 | mangelhaft |
+| 33,40 bis 41,69 | 3 |  |
+| 25,00 bis 33,39 | 2 |  |
+| 12,50 bis 24,99 | 1 | ungenügend |
+| 00,00 bis 12,49 | 0 |  |
 
 (2) Bei der zusammenfassenden Bewertung von Leistungen werden, soweit in dieser Verordnung nichts anderes bestimmt ist, Rangpunktzahlen auf zwei Nachkommastellen ohne Rundung berechnet.
 
@@ -64,6 +87,17 @@ Erholungsurlaub soll nur während der berufspraktischen Ausbildung (§ 10) gewä
 
 (2) Für einzelne oder alle Lehrveranstaltungen können digitale Lehrformate genutzt werden.
 
+(3) Die Ausbildung gliedert sich in folgende Abschnitte:
+
+|  | Ausbildungsabschnitt | Behörde | Dauer |
+| --- | --- | --- | --- |
+| 1 | Einführungslehrgang | Bundesverwaltungsamt | 2 Monate |
+| 2 | Praktikum I | Bundesbehörde | 5 Monate |
+| 3 | Zwischenlehrgang | Bundesverwaltungsamt | 3 Monate |
+| 4 | Praktikum II | Kommunalbehörde | 3 Monate |
+| 5 | Praktikum III | Bundesbehörde | 6 Monate |
+| 6 | Abschlusslehrgang | Bundesverwaltungsamt | 5 Monate |
+
 (4) Das Bundesverwaltungsamt kann festlegen, dass das Praktikum II – abweichend von Absatz 2 – in einer Bundesbehörde absolviert wird.
 
 ### § 8 — Inhalt der fachtheoretischen Ausbildung
@@ -78,11 +112,35 @@ Erholungsurlaub soll nur während der berufspraktischen Ausbildung (§ 10) gewä
 
 3. bürgerliches Recht,
 
-4. Recht des öffentlichen Dienstes, insbesondere a)allgemeines Beamtenrecht,b)Besoldungsrecht,c)Beihilferecht,d)Reisekostenrecht,e)Arbeits- und Tarifrecht,f)Personalvertretungsrecht, allgemeines Beamtenrecht, Besoldungsrecht, Beihilferecht, Reisekostenrecht, Arbeits- und Tarifrecht, Personalvertretungsrecht,
+4. Recht des öffentlichen Dienstes, insbesondere
 
-5. öffentliche Finanzwirtschaft, insbesondere a)Haushalts- und Rechnungswesen,b)Kassenrecht,c)Kosten- und Leistungsrechnung,d)Controlling, Haushalts- und Rechnungswesen, Kassenrecht, Kosten- und Leistungsrechnung, Controlling,
+a) allgemeines Beamtenrecht,
 
-6. Organisation der Bundesverwaltung, insbesondere a)Aufbau der Bundesverwaltung,b)innerbehördliche Organisation, Aufbau der Bundesverwaltung, innerbehördliche Organisation,
+b) Besoldungsrecht,
+
+c) Beihilferecht,
+
+d) Reisekostenrecht,
+
+e) Arbeits- und Tarifrecht,
+
+f) Personalvertretungsrecht,
+
+5. öffentliche Finanzwirtschaft, insbesondere
+
+a) Haushalts- und Rechnungswesen,
+
+b) Kassenrecht,
+
+c) Kosten- und Leistungsrechnung,
+
+d) Controlling,
+
+6. Organisation der Bundesverwaltung, insbesondere
+
+a) Aufbau der Bundesverwaltung,
+
+b) innerbehördliche Organisation,
 
 7. Informationstechnik,
 
@@ -102,7 +160,13 @@ Erholungsurlaub soll nur während der berufspraktischen Ausbildung (§ 10) gewä
 
 2. im Zwischenlehrgang drei schriftliche Leistungstests,
 
-3. im Abschlusslehrgang a)fünf schriftliche Leistungstests undb)zwei schriftliche oder mündliche Leistungstests. fünf schriftliche Leistungstests und zwei schriftliche oder mündliche Leistungstests.
+3. im Abschlusslehrgang
+
+a) fünf schriftliche Leistungstests und
+
+b) zwei schriftliche oder mündliche Leistungstests.
+
+Die Inhalte der Leistungstests berücksichtigen die Schwerpunktsetzung in der Zwischenprüfung und in der Abschlussprüfung.
 
 (2) Schriftliche Leistungstests können mit Unterstützung durch Informationstechnik durchgeführt werden.
 
@@ -177,6 +241,8 @@ Für die Organisation und Durchführung der Zwischenprüfung und der Abschlusspr
 1. einer Beamtin oder einem Beamten des höheren Verwaltungsdienstes als Vorsitzender oder Vorsitzendem und
 
 2. zwei Beamtinnen oder Beamten des gehobenen Dienstes in der allgemeinen und inneren Verwaltung des Bundes als Beisitzenden.
+
+Eine oder einer der Beisitzenden kann Tarifbeschäftigte oder Tarifbeschäftigter sein, sofern sie oder er über vergleichbare Kenntnisse verfügt. Die Mitglieder und Ersatzmitglieder werden für höchstens drei Jahre bestellt. Wiederbestellung ist zulässig.
 
 (2) Die Mitglieder der Prüfungskommission sind in dieser Funktion unabhängig und nicht weisungsgebunden.
 
@@ -278,15 +344,32 @@ Die Laufbahnprüfung dient dazu, die Eignung und Befähigung der Anwärterinnen 
 
 (2) Die Rangpunktzahl der Laufbahnprüfung wird von der oder dem Vorsitzenden der Prüfungskommission im Anschluss an die mündliche Abschlussprüfung ermittelt. Sie wird aus den Durchschnittsrangpunktzahlen der Zwischenprüfung, der fachtheoretischen Ausbildung und der berufspraktischen Ausbildung sowie aus den Bewertungen der Klausuren der schriftlichen Abschlussprüfung und aus der Bewertung der mündlichen Abschlussprüfung errechnet; diese sind wie folgt zu gewichten:
 
-1. die fachtheoretische Ausbildung mit10 Prozent,
+1.
 
-2. die berufspraktische Ausbildung mit10 Prozent,
+| die fachtheoretische Ausbildung mit | 10 Prozent, |
+| --- | --- |
 
-3. die Zwischenprüfung mit5 Prozent,
+2.
 
-4. jede Klausur der schriftlichenAbschlussprüfung mit10 Prozent,
+| die berufspraktische Ausbildung mit | 10 Prozent, |
+| --- | --- |
 
-5. die mündliche Abschlussprüfung mit25 Prozent.
+3.
+
+| die Zwischenprüfung mit | 5 Prozent, |
+| --- | --- |
+
+4.
+
+| jede Klausur der schriftlichen Abschlussprüfung mit | 10 Prozent, |
+| --- | --- |
+
+5.
+
+| die mündliche Abschlussprüfung mit | 25 Prozent. |
+| --- | --- |
+
+Ist die Laufbahnprüfung bestanden, wird die Rangpunktzahl der Laufbahnprüfung für die Ermittlung der Abschlussnote bei Nachkommawerten ab 50 aufgerundet und bei kleineren Nachkommawerten abgerundet.
 
 (3) Die oder der Vorsitzende der Prüfungskommission teilt den Anwärterinnen und Anwärtern die erreichten Rangpunkte mit und erläutert die Bewertungen auf Wunsch kurz mündlich.
 
@@ -313,6 +396,8 @@ Die Laufbahnprüfung dient dazu, die Eignung und Befähigung der Anwärterinnen 
 3. die Anlage zur Niederschrift der Laufbahnprüfung und
 
 4. eine Ausfertigung des Abschlusszeugnisses oder des Bescheids über die nicht bestandene Laufbahnprüfung (§ 24).
+
+Die Prüfungsakten werden nach Beendigung des Vorbereitungsdienstes beim Bundesverwaltungsamt mindestens fünf Jahre aufbewahrt. Sie sind spätestens zehn Jahre nach Beendigung des Vorbereitungsdienstes zu vernichten.
 
 (2) Nach Zustellung des Zwischenprüfungs- oder Abschlusszeugnisses können die Betroffenen Einsicht in die sie betreffenden Prüfungsakten nehmen. Satz 1 gilt entsprechend, wenn die Zwischen- oder Laufbahnprüfung nicht bestanden wurde oder wenn keine Übernahme in das Beamtenverhältnis erfolgt ist.
 

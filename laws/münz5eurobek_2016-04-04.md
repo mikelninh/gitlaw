@@ -25,4 +25,11 @@ Der Entwurf stammt von dem Künstler Stefan Klein aus Iserlohn. Der Adlerentwurf
 
 ### Schlussformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX)
+
+(Fundstelle: BGBl. I 2016, 754)
+
+| [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| --- | --- |

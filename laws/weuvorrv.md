@@ -1,6 +1,4 @@
-# Verordnung über die Gewährung von Vorrechten und Befreiungen an die
-Westeuropäische Union, die nationalen Vertreter, das internationale Personal
-und die für die Westeuropäische Union tätigen Sachverständigen
+# Verordnung über die Gewährung von Vorrechten und Befreiungen an die Westeuropäische Union, die nationalen Vertreter, das internationale Personal und die für die Westeuropäische Union tätigen Sachverständigen
 
 **Abkürzung:** WEUVorRV
 **Ausfertigungsdatum:** 1959-06-19

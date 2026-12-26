@@ -2,7 +2,8 @@
 
 **Abkürzung:** BNV
 **Ausfertigungsdatum:** 1964-04-22
-**Stand:** Neugefasst durch Bek. v. 12.11.1987 I 2376;
+**Stand:** zuletzt geändert durch Art. 7 G v. 29.3.2017 I 626
+**Hinweis:** Neugefasst durch Bek. v. 12.11.1987 I 2376;
 
 ---
 
@@ -40,8 +41,7 @@ Aufgaben, die für den Bund oder bundesunmittelbare Körperschaften, Anstalten o
 
 (3) Pauschalierte Aufwandsentschädigungen sind in vollem Umfang, Tage- und Übernachtungsgelder insoweit, als sie die Beträge nach Absatz 2 Nr. 1 übersteigen, als Vergütung anzusehen.
 
-### § 5 — Allgemeine Erteilung, Widerruf der
-Genehmigung
+### § 5 — Allgemeine Erteilung, Widerruf der Genehmigung
 
 (1) Die zur Übernahme einer oder mehrerer Nebenbeschäftigungen gegen Vergütung erforderliche Genehmigung gilt allgemein als erteilt, wenn die Nebenbeschäftigungen insgesamt geringen Umfang haben, außerhalb der Dienstzeit ausgeübt werden und kein gesetzlicher Versagungsgrund vorliegt. Der Umfang einer oder mehrerer Nebenbeschäftigungen ist als gering anzusehen, wenn die Vergütung hierfür insgesamt 100 Euro im Monat nicht übersteigt und die zeitliche Beanspruchung durch eine oder mehrere Nebenbeschäftigungen in der Woche ein Fünftel der regelmäßigen wöchentlichen Arbeitszeit nicht überschreitet. In diesen Fällen ist die Nebenbeschäftigung dem Dienstvorgesetzten anzuzeigen, es sei denn, daß es sich um eine einmalige, gelegentliche Nebenbeschäftigung handelt.
 
@@ -57,6 +57,20 @@ Genehmigung
 
 2. Tätigkeiten, deren unentgeltliche Ausübung dem Beamten nicht zugemutet werden kann.
 
+Wird der Beamte für die Nebentätigkeit entsprechend entlastet, darf eine Vergütung nicht gewährt werden.
+
+(2) Werden Vergütungen nach Absatz 1 Satz 2 gewährt, so dürfen sie im Kalenderjahr insgesamt nicht übersteigen
+
+| für Beamte in den Besoldungsgruppen | Euro (Bruttobetrag) |
+| --- | --- |
+| A 1 bis A 8 | 3.700 |
+| A 9 bis A 12 | 4.300 |
+| A 13 bis A 16, B 1, C 1, C 2 bis C 3, R 1 und R 2 | 4.900 |
+| B 2 bis B 5, C 4, R 3 bis R 5 | 5.500 |
+| ab B 6, ab R 6 | 6.100. |
+
+Innerhalb des Höchstbetrages ist die Vergütung nach dem Umfang und der Bedeutung der Nebentätigkeit abzustufen. Mit Ausnahme von Tage- und Übernachtungsgeldern dürfen Auslagen nicht pauschaliert werden.
+
 (3) Erhält ein Beamter Vergütungen für eine oder mehrere Nebentätigkeiten im Bundesdienst oder für sonstige Nebentätigkeiten, die er im öffentlichen oder in dem ihm gleichstehenden Dienst oder auf Verlangen, Vorschlag oder Veranlassung seines Dienstvorgesetzten ausübt, so hat er sie insoweit an seinen Dienstherrn im Hauptamt abzuliefern, als sie für die in einem Kalenderjahr ausgeübten Tätigkeiten die in Absatz 2 Satz 1 genannten Bruttobeträge übersteigen. Vor der Ermittlung des abzuliefernden Betrages sind von den Vergütungen abzusetzen die im Zusammenhang mit der Nebentätigkeit entstandenen Aufwendungen für
 
 1. Fahrkosten sowie Unterkunft und Verpflegung bis zur Höhe der in § 4 Abs. 2 Nr. 1 genannten Beträge,
@@ -64,6 +78,8 @@ Genehmigung
 2. die Inanspruchnahme von Einrichtungen, Personal oder Material des Dienstherrn (einschließlich Vorteilsausgleich),
 
 3. sonstige Hilfeleistungen und selbst beschafftes Material.
+
+Voraussetzung ist, daß der Beamte für diese Aufwendungen keinen Auslagenersatz erhalten hat.
 
 (4) Vergütungen im Sinne des Absatzes 3 sind abzuliefern, sobald sie den Betrag übersteigen, der dem Beamten zu belassen ist.
 
@@ -87,8 +103,7 @@ Genehmigung
 
 Die Beamten haben nach Ablauf eines jeden Kalenderjahres ihrem Dienstvorgesetzten eine Abrechnung über die ihnen zugeflossenen Vergütungen im Sinne des § 6 vorzulegen, wenn die Vergütungen 500 Euro (brutto) im Kalenderjahr übersteigen. In den Fällen des § 6 Abs. 5 sind auch Ruhestandsbeamte und frühere Beamte hierzu verpflichtet.
 
-## Zweiter Abschnitt: Inanspruchnahme von Einrichtungen,
-Personal oder Material des Dienstherrn
+## Zweiter Abschnitt: Inanspruchnahme von Einrichtungen, Personal oder Material des Dienstherrn
 
 ### § 9 — Genehmigungspflicht
 
@@ -116,6 +131,14 @@ Personal oder Material des Dienstherrn
 
 ### § 11 — Allgemeines Entgelt
 
+(1) Das Entgelt außerhalb des in § 12 geregelten Bereichs wird pauschaliert nach einem Vomhundertsatz der für die Nebentätigkeit bezogenen (Brutto-) Vergütung bemessen. Es beträgt im Regelfall
+
+| 5 v.H. | für die Inanspruchnahme von Einrichtungen, |
+| --- | --- |
+| 10 v.H. | für die Inanspruchnahme von Personal, |
+| 5 v.H. | für den Verbrauch von Material, |
+| 10 v.H. | für den durch die Inanspruchnahme von Einrichtungen, Personal oder Material erwachsenen wirtschaftlichen Vorteil. |
+
 (2) Die oberste Dienstbehörde kann im Einvernehmen mit dem Bundesminister der Finanzen abweichend von Absatz 1 Gebührenordnungen und sonstige allgemeine Kostentarife, soweit sie die entstandenen Kosten abdecken und Vorteile ausgleichen, für anwendbar erklären; das gleiche gilt für die Aufsichtsbehörde der Träger der Sozialversicherung, soweit der zuständige Fachminister ihr diese Befugnis übertragen hat.
 
 (3) Wird die Nebentätigkeit unentgeltlich ausgeübt, ohne daß auf ein Entgelt nach § 10 Abs. 1 Satz 2 Nr. 1 verzichtet wird, so bemißt sich die Höhe des Entgelts nach dem Wert der Inanspruchnahme von Personal, Einrichtungen oder Material; das Entgelt für den wirtschaftlichen Vorteil entfällt.
@@ -129,6 +152,8 @@ Personal oder Material des Dienstherrn
 3. der Beschaffungs- und anteiligen Verwaltungskosten für das Material,
 
 4. des durch die Bereitstellung von Einrichtungen, Personal oder Material erwachsenen wirtschaftlichen Vorteils des Beamten (Vorteilsausgleich)
+
+festzusetzen. Der Beamte muß den Nachweis innerhalb einer Ausschlußfrist von drei Monaten nach Festsetzung des Entgelts erbringen. Die Entscheidung trifft die oberste Dienstbehörde. Sie kann diese Befugnis auf unmittelbar nachgeordnete Behörden übertragen.
 
 ### § 12 — Entgelt für ärztliche und zahnärztliche Nebentätigkeiten
 

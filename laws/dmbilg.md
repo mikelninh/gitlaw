@@ -2,11 +2,129 @@
 
 **Abkürzung:** DMBilG
 **Ausfertigungsdatum:** 1990-09-23
-**Stand:** Neugefasst durch Bek. v. 28.7.1994 I 1842;
+**Stand:** zuletzt geändert durch Art. 14 Abs. 1 G v. 10.5.2016 I 1142
+**Hinweis:** Neugefasst durch Bek. v. 28.7.1994 I 1842;
 
 ---
 
 ### Inhaltsübersicht
+
+| Abschnitt 1 |  |
+| --- | --- |
+| Inventar. Eröffnungsbilanz. Anhang |  |
+| Unterabschnitt 1 |  |
+| Inventar. Eröffnungsbilanz |  |
+| § 1 | Pflicht zur Aufstellung |
+| § 2 | Inventar |
+| § 3 | Inventur |
+| § 3a | Nachholung der Inventur |
+| § 4 | Aufstellung der Eröffnungsbilanz |
+| § 5 | Anzuwendende Vorschriften |
+| Unterabschnitt 2 |  |
+| Bilanzansatz- und Bewertungsvorschriften |  |
+| § 6 | Allgemeine Anforderungen |
+| § 7 | Neubewertung |
+| § 8 | Immaterielle Vermögensgegenstände |
+| § 9 | Grund und Boden |
+| § 10 | Bauten und andere Anlagen |
+| § 11 | Finanzanlagen |
+| § 12 | Vorräte |
+| § 13 | Forderungen |
+| § 14 | Kassenbestand, Schecks, Guthaben bei Geldinstituten |
+| § 15 | Rechnungsabgrenzungsposten |
+| § 16 | Verbindlichkeiten |
+| § 17 | Rückstellungen |
+| § 18 | Währungsumrechnung |
+| Unterabschnitt 3 |  |
+| Anhang. Vergleichende Darstellung |  |
+| § 19 | Anhang |
+| § 20 | Vergleichende Darstellung |
+| Abschnitt 2 |  |
+| Konzerneröffnungsbilanz. Gesamteröffnungsbilanz |  |
+| § 21 | Pflicht zur Aufstellung |
+| § 22 | Konzernanhang |
+| § 23 | Vorlage- und Auskunftspflichten |
+| Abschnitt 3 |  |
+| Kapitalausstattung |  |
+| Unterabschnitt 4 |  |
+| Vermögensausgleich und Eigenkapitalsicherung von bisher volkseigenen Unternehmen |  |
+| § 24 | Ausgleichsforderungen |
+| § 25 | Ausgleichsverbindlichkeiten |
+| § 26 | Eigenkapitalsicherung |
+| Unterabschnitt 5 |  |
+| Neufestsetzung der Kapitalverhältnisse privater Unternehmen |  |
+| § 27 | Neufestsetzung |
+| § 28 | Vorläufige Neufestsetzung |
+| § 29 | Gesellschaftsrechtliche Beziehungen |
+| § 30 | Auflösung von Kapitalentwertungskonten |
+| Unterabschnitt 6 |  |
+| Vorläufige Gewinnrücklage |  |
+| § 31 | Vorläufige Gewinnrücklage |
+| Abschnitt 4 |  |
+| Festsetzung und Anpassung von Leistungen in Deutscher Mark |  |
+| § 32 | Festsetzung und Anpassung von Leistungen in Deutscher Mark |
+| Abschnitt 5 |  |
+| Verfahren |  |
+| Unterabschnitt 7 |  |
+| Prüfung |  |
+| § 33 | Prüfung |
+| § 34 | Durchführung der Prüfung |
+| Unterabschnitt 8 |  |
+| Feststellung und Berichtigung |  |
+| § 35 | Feststellung |
+| § 36 | Berichtigung von Wertansätzen |
+| Unterabschnitt 9 |  |
+| Offenlegung |  |
+| § 37 | Offenlegung |
+| Abschnitt 6 |  |
+| Geschäftszweigbezogene Vorschriften |  |
+| Unterabschnitt 10a |  |
+| Vorschriften für Geldinstitute und Außenhandelsbetriebe |  |
+| § 38 | Anwendungsbereich |
+| § 39 | Eröffnungsbilanz |
+| § 40 | Ausgleichsforderungen |
+| § 41 | Ausgleichsverbindlichkeiten |
+| § 42 | Vergleichende Darstellung |
+| § 43 | Prüfung |
+| Unterabschnitt 10b |  |
+| Abführungspflicht für Geldinstitute und Außenhandelsbetriebe |  |
+| § 43a | Abführungspflicht für wertberichtigte Forderungen |
+| § 43b | Abführungspflicht für wertberichtigte Schulden |
+| § 43c | Fälligkeit |
+| § 43d | Prüfung der Abführung |
+| § 43e | Außenhandelsbetriebe |
+| Unterabschnitt 11 |  |
+| Vorschriften für Versicherungsunternehmen |  |
+| § 44 | Anwendungsbereich |
+| § 45 | Eröffnungsbilanz |
+| § 46 | Prüfung. Einreichung |
+| Abschnitt 7 |  |
+| Straf- und Bußgeldvorschriften. Zwangsgelder |  |
+| § 47 | Strafvorschriften |
+| § 48 | Bußgeldvorschriften |
+| § 49 | Festsetzung von Zwangsgeld |
+| Abschnitt 8 |  |
+| Steuern. Gebühren |  |
+| § 50 | Steuerliche Eröffnungsbilanz und Folgewirkungen |
+| § 51 | Umstellungsbedingte Vermögensänderungen |
+| § 52 | Steuerliche Ausgangswerte in anderen Fällen |
+| § 53 | Wirtschaftsjahre 1990 und steuerliche Schlußbilanz |
+| § 54 | Pensionsrückstellungen |
+| § 55 | Einlagen |
+| § 56 | Gebühren |
+| Abschnitt 9 |  |
+| Verfahren der Kapitalneufestsetzung. Sonstige Vorschriften |  |
+| § 56a | Einfache Mehrheit |
+| § 56b | Inhalt der Anmeldung. Prüfung durch das Gericht |
+| § 56c | Umtausch und Zusammenlegung von Anteilen |
+| § 56d | Überschuldung oder Verlust des halben gezeichneten Kapitals |
+| § 56e | Kredite an Treuhandunternehmen |
+| § 57 | Auflösung |
+| § 58 | Geschäftsjahr |
+| Abschnitt 10 |  |
+| Schlußvorschriften |  |
+| § 59 | Ermächtigung |
+| § 60 | Anwendung |
 
 ## Unterabschnitt 1: Inventar. Eröffnungsbilanz
 
@@ -59,6 +177,8 @@ Auf das Inventar zum 1. Juli 1990 ist § 240 des Handelsgesetzbuchs entsprechend
 ### § 3a — Nachholung der Inventur
 
 (1) Ist die nach § 3 vorgeschriebene Inventur nicht oder nicht ordnungsgemäß durchgeführt worden, so ist eine den Anforderungen des § 3 Abs. 2 bis 6 genügende Inventur auf einen Stichtag innerhalb der Feststellungsfrist nach § 35 Abs. 1 Satz 3 durchzuführen. Bei prüfungspflichtigen Unternehmen muß der Prüfer bei der Inventur anwesend sein. Das Inventar und die Eröffnungsbilanz für den 1. Juli 1990 sind zu berichtigen oder zu ergänzen, wenn sich anhand der neuen Inventur unter Berücksichtigung der seit dem 1. Juli 1990 nach § 238 Abs. 1 des Handelsgesetzbuchs geführten Handelsbücher mengen- oder wertmäßige Abweichungen ergeben. Die Änderungen und Ergänzungen sind im Anhang betragsmäßig anzugeben und zu erläutern.
+
+(2) Bei prüfungspflichtigen Unternehmen ist im Falle des Absatzes 1 der Bestätigungsvermerk ohne den Hinweis auf die Ordnungsmäßigkeit von Inventar und Inventur zu erteilen und, soweit er aus anderen Gründen nicht einzuschränken oder zu versagen ist, wie folgt zu fassen: "Die Buchführung, die Eröffnungsbilanz und der Anhang entsprechen nach meiner/unserer pflichtgemäßen Prüfung den gesetzlichen Vorschriften. Die Eröffnungsbilanz und der Anhang vermitteln unter Beachtung der Grundsätze ordnungsmäßiger Buchführung ein den tatsächlichen Verhältnissen entsprechendes Bild der Vermögenslage des Unternehmens. Die Inventur mußte gemäß § 3a des D-Markbilanzgesetzes nachgeholt werden. Ihre Ordnungsmäßigkeit wird bestätigt."
 
 ### § 4 — Aufstellung der Eröffnungsbilanz
 
@@ -184,6 +304,8 @@ Aktive und passive Rechnungsabgrenzungsposten nach § 250 des Handelsgesetzbuchs
 
 2. im Falle der Auflösung, Zahlungsunfähigkeit oder Überschuldung des Unternehmens hinter alle Gläubiger zurücktritt, die eine solche Erklärung nicht abgegeben haben.
 
+Der Gesamtbetrag solcher Verbindlichkeiten ist im Anhang unter den sonstigen finanziellen Verpflichtungen gesondert anzugeben, soweit sie nicht auf Grund einer Vereinbarung mit dem Unternehmen als nachrangiges Kapital ausgewiesen werden.
+
 (4) Verbindlichkeiten, die bis zur Feststellung der Eröffnungsbilanz erlassen oder von einem Dritten unentgeltlich übernommen werden, sind nicht zu bilanzieren.
 
 ### § 17 — Rückstellungen
@@ -218,7 +340,11 @@ Auf ausländische Währung lautende Vermögensgegenstände, Schulden und Rechnun
 
 (3) Im Anhang sind ferner anzugeben:
 
-1. zu den in der Bilanz ausgewiesenen Verbindlichkeitena)der Gesamtbetrag der Verbindlichkeiten mit einer Restlaufzeit von mehr als fünf Jahren, b)der Gesamtbetrag der Verbindlichkeiten, die durch Pfandrechte oder ähnliche Rechte gesichert sind, unter Angabe von Art und Form der Sicherheiten; der Gesamtbetrag der Verbindlichkeiten mit einer Restlaufzeit von mehr als fünf Jahren, der Gesamtbetrag der Verbindlichkeiten, die durch Pfandrechte oder ähnliche Rechte gesichert sind, unter Angabe von Art und Form der Sicherheiten;
+1. zu den in der Bilanz ausgewiesenen Verbindlichkeiten
+
+a) der Gesamtbetrag der Verbindlichkeiten mit einer Restlaufzeit von mehr als fünf Jahren,
+
+b) der Gesamtbetrag der Verbindlichkeiten, die durch Pfandrechte oder ähnliche Rechte gesichert sind, unter Angabe von Art und Form der Sicherheiten;
 
 2. die Aufgliederung der in Nummer 1 verlangten Angaben für jeden Posten der Verbindlichkeiten nach dem vorgeschriebenen Gliederungsschema, sofern sich diese Angaben nicht aus der Bilanz ergeben;
 
@@ -276,8 +402,7 @@ Unternehmen, die Geldinstitute oder Außenhandelsbetriebe sind, haben dem Anhang
 
 (2) Die Tochterunternehmen haben jedem Mutterunternehmen ihre Eröffnungsbilanz einschließlich Anhang und, wenn sie gleichzeitig Mutterunternehmen sind, ihre Konzerneröffnungsbilanz einschließlich Konzernanhang unverzüglich nach deren Aufstellung und die Prüfungsberichte unverzüglich nach deren Eingang einzureichen. Werden die einzureichenden Unterlagen nachträglich geändert, so sind die geänderten Fassungen unverzüglich nach der Änderung einzureichen. Werden die Unterlagen vor ihrer Feststellung eingereicht, ist die Feststellung mitzuteilen, sobald diese erfolgt ist.
 
-## Unterabschnitt 4: Vermögensausgleich und Eigenkapitalsicherung
-von bisher volkseigenen Unternehmen
+## Unterabschnitt 4: Vermögensausgleich und Eigenkapitalsicherung von bisher volkseigenen Unternehmen
 
 ### § 24 — Ausgleichsforderungen
 
@@ -317,8 +442,7 @@ von bisher volkseigenen Unternehmen
 
 (4) Hat der Anteilseigner nach Überführung des Unternehmens in eine private Rechtsform seine Einlage bis zum 30. Juni 1990 geleistet, so kann in den Fällen des Absatzes 3 ein Fehlbetrag dadurch ausgeglichen werden, daß auf der Aktivseite der Eröffnungsbilanz an Stelle der Ausstehenden Einlage in entsprechender Anwendung des § 28 Abs. 1 und 2 unter den dortigen Voraussetzungen ein Kapitalentwertungskonto ausgewiesen wird. § 30 ist anzuwenden.
 
-## Unterabschnitt 5: Neufestsetzung der Kapitalverhältnisse
-privater Unternehmen
+## Unterabschnitt 5: Neufestsetzung der Kapitalverhältnisse privater Unternehmen
 
 ### § 27 — Neufestsetzung
 
@@ -376,6 +500,8 @@ privater Unternehmen
 
 3. Zuschüsse, Beihilfen und andere Vermögensvorteile, die ohne Rückzahlungsverpflichtung von Dritten für Investitionen gewährt werden, dürfen aktiviert werden, sofern der Auftrag für die Investition bis zum Ablauf der Aufstellungsfrist für die Eröffnungsbilanz verbindlich erteilt worden ist.
 
+In Höhe der nach Satz 1 Nr. 1 bis 3 aktivierten Beträge ist auf der Passivseite eine Gewinnrücklage zu bilden, die bis zur Tilgung der aktivierten Beträge als vorläufige zu bezeichnen ist.
+
 (2) Der nach Absatz 1 Nr. 1 angesetzte Betrag ist planmäßig innerhalb der Zeit abzuschreiben, die der durchschnittlichen Restnutzungsdauer der nach § 7 neu bewerteten entgeltlich erworbenen immateriellen Vermögensgegenstände des Unternehmens entspricht. Fehlen Vergleichszahlen oder sind die Verhältnisse nicht vergleichbar, so ist der Betrag in jedem folgenden Geschäftsjahr zu mindestens einem Viertel durch Abschreibung zu tilgen.
 
 (3) Für die Ingangsetzung und Erweiterung des Geschäftsbetriebs nach Absatz 1 Nr. 2 ausgewiesene Beträge sind in jedem folgenden Geschäftsjahr zu mindestens einem Viertel durch Abschreibung zu tilgen.
@@ -390,11 +516,9 @@ privater Unternehmen
 
 (8) Nach Absatz 1 aktivierte Beträge und die in Höhe dieser Beträge gebildete Gewinnrücklage sind gesondert unter entsprechender Bezeichnung auszuweisen und im Anhang zu erläutern.
 
-## Abschnitt 4: Festsetzung und Anpassung von Leistungen
-in Deutscher Mark
+## Abschnitt 4: Festsetzung und Anpassung von Leistungen in Deutscher Mark
 
-### § 32 — Festsetzung und Anpassung von Leistungen
-in Deutscher Mark
+### § 32 — Festsetzung und Anpassung von Leistungen in Deutscher Mark
 
 (1) Verweisen Verträge, die erst nach dem 30. Juni 1990 zu erfüllen sind, auf Preise, die bisher nach staatlichen Preisvorschriften festgesetzt wurden, aber einer Preisbindung nicht mehr unterliegen, so ist der Preis, wenn eine Preisfestsetzung bis zum 30. Juni 1990 nicht stattgefunden hat, von dem Gläubiger durch Erklärung gegenüber dem zur Zahlung Verpflichteten zu bestimmen. Die getroffene Bestimmung ist für den anderen Teil jedoch nur verbindlich, wenn sie der Billigkeit entspricht. Entspricht sie nicht der Billigkeit, wird die Bestimmung durch Urteil getroffen; das gleiche gilt, wenn die Bestimmung verzögert wird.
 
@@ -421,6 +545,8 @@ in Deutscher Mark
 1. die Eröffnungsbilanz auf einer ordnungsgemäßen Inventur beruht oder die Inventur nach § 3a nachgeholt worden ist und
 
 2. die Eröffnungsbilanz und der Anhang von ihr unter Beachtung der Grundsätze ordnungsmäßiger Buchführung so aufgestellt worden ist, daß diese Unterlagen ein den tatsächlichen Verhältnissen entsprechendes Bild der Vermögenslage im Sinne des § 264 Abs. 2 Satz 1 des Handelsgesetzbuchs vermitteln.
+
+Der Eröffnungsbilanz ist die Erklärung nach Satz 2 und eine Erklärung der Geschäftsführung beizufügen, aus der sich ergibt, daß sie der aufstellenden Person alle Unterlagen vorgelegt und alle Auskünfte erteilt hat, die für die Aufstellung erforderlich waren. § 323 Abs. 2 des Handelsgesetzbuchs über die Haftung bei Fahrlässigkeit ist entsprechend anzuwenden. Die Sätze 1 bis 3 sind entsprechend auf die in § 34 Abs. 2 bezeichneten Prüfungsverbände anzuwenden.
 
 ### § 34 — Durchführung der Prüfung
 
@@ -472,8 +598,7 @@ in Deutscher Mark
 
 (4) Unternehmen, die nach den bis zum 30. Juni 1990 gültigen Rechtsvorschriften gegenüber dem Statistischen Amt der Deutschen Demokratischen Republik berichtspflichtig waren, haben die D-Markeröffnungsbilanz unverzüglich nach ihrer Feststellung der Treuhandanstalt in zweifacher Ausfertigung einzureichen.
 
-## Unterabschnitt 10a: Vorschriften für Geldinstitute
-und Außenhandelsbetriebe
+## Unterabschnitt 10a: Vorschriften für Geldinstitute und Außenhandelsbetriebe
 
 ### § 38 — Anwendungsbereich
 
@@ -499,13 +624,15 @@ und Außenhandelsbetriebe
 
 (3) Die Beibehaltung der Pauschalwertberichtigung in künftigen Bilanzen richtet sich nach den allgemeinen Bewertungsgrundsätzen.
 
-(4) Abweichend von § 16 Abs. 1 sind die nachstehend bezeichneten auf Mark der Deutschen Demokratischen Republik lautenden Verbindlichkeiten der Geldinstitute, die vor dem 1. Juli 1990 begründet wurden, mit der Wirkung auf Deutsche Mark umzurechnen, daß für eine Mark der Deutschen Demokratischen Republik eine Deutsche Mark anzusetzen ist:
+(4) Abweichend von § 16 Abs. 1 sind die nachstehend bezeichneten auf Mark der Deutschen Demokratischen Republik lautenden Verbindlichkeiten der Geldinstitute, die vor dem 1. Juli 1990 begründet wurden, mit der Wirkung auf Deutsche Mark umzurechnen, daß für eine Mark der Deutschen Demokratischen Republik eine Deutsche Mark anzusetzen ist: Verbindlichkeiten gegenüber natürlichen Personen mit Wohnsitz in der Deutschen Demokratischen Republik,
 
 - die nach dem 1. Juli 1976 geboren sind, bis zu zweitausend Mark,
 
 - die zwischen dem 2. Juli 1931 und dem 1. Juli 1976 geboren sind, bis zu viertausend Mark,
 
 - die vor dem 2. Juli 1931 geboren sind, bis zu sechstausend Mark,
+
+sofern sie einen entsprechenden Antrag gestellt haben. Ferner sind die nach dem 31. Dezember 1989 begründeten Verbindlichkeiten gegenüber natürlichen oder juristischen Personen oder Stellen, deren Wohnsitz sich außerhalb der Deutschen Demokratischen Republik befindet, in der Weise umzustellen, daß für drei Mark der Deutschen Demokratischen Republik eine Deutsche Mark gutgeschrieben wird, sofern diese Personen oder Stellen einen entsprechenden Antrag gestellt haben.
 
 ### § 40 — Ausgleichsforderungen
 
@@ -531,7 +658,15 @@ Geldinstitute haben in der vergleichenden Darstellung nach § 20 außerdem anzug
 
 1. für welche Forderungen über zehntausend Deutsche Mark sie zum Stichtag 1. Juli 1990 Einzelwertberichtigungen gebildet oder Abschreibungen vorgenommen haben; die abgesetzten Beträge sind anzugeben und zu begründen;
 
-2. die Anzahl der Konten, auf denen Guthaben in Mark der Deutschen Demokratischen Republika)bis zu zweitausend Deutsche Mark im Verhältnis eins zu eins, b)bis zu viertausend Deutsche Mark im Verhältnis eins zu eins, c)bis zu sechstausend Deutsche Mark im Verhältnis eins zu eins bis zu zweitausend Deutsche Mark im Verhältnis eins zu eins, bis zu viertausend Deutsche Mark im Verhältnis eins zu eins, bis zu sechstausend Deutsche Mark im Verhältnis eins zu eins gutgeschrieben wurden;
+2. die Anzahl der Konten, auf denen Guthaben in Mark der Deutschen Demokratischen Republik
+
+a) bis zu zweitausend Deutsche Mark im Verhältnis eins zu eins,
+
+b) bis zu viertausend Deutsche Mark im Verhältnis eins zu eins,
+
+c) bis zu sechstausend Deutsche Mark im Verhältnis eins zu eins
+
+gutgeschrieben wurden;
 
 3. den Gesamtbetrag der Guthaben in Mark der Deutschen Demokratischen Republik, für die ein Umstellungsantrag noch gestellt werden kann.
 
@@ -599,13 +734,33 @@ Die Vorschriften dieses Unterabschnitts sind auf Außenhandelsbetriebe entsprech
 
 (1) Ordnungswidrig handelt, wer als Mitglied des vertretungsberechtigten Organs oder des Aufsichtsrats eines Unternehmens oder als Geschäftsleiter im Sinne des § 1 Abs. 2 Satz 1 oder des § 53 Abs. 2 Nr. 1 des Gesetzes über das Kreditwesen oder als Inhaber eines in der Rechtsform des Einzelkaufmanns betriebenen Unternehmens
 
-1. bei der Aufstellung oder Feststellung der Eröffnungsbilanz oder des Anhangs einer Vorschrifta)des § 4 Abs. 2 Satz 1 oder 2 oder des § 5 Abs. 1 Satz 1 in Verbindung mit § 243 Abs. 1 oder 2, §§ 244, 245, 246, 247 Abs. 1 oder 2, §§ 248, 249 Abs. 1 Satz 1 oder Abs. 3, § 250 Abs. 1 Satz 1 oder Abs. 2 oder § 251 des Handelsgesetzbuchs über Form oder Inhalt,b)des § 5 Abs. 1 Satz 1 in Verbindung mit § 253 Abs. 1 Satz 2, Abs. 2 Satz 1, 2 oder 3 oder Abs. 3 Satz 1 oder 2, § 255 Abs. 1 oder 2 Satz 1, 2 oder 6 des Handelsgesetzbuchs oder der §§ 6 bis 18 über die Bewertung,c)des § 5 Abs. 1 Satz 2 in Verbindung mit § 265 Abs. 3 bis 8, §§ 266, 268 Abs. 3 bis 7 oder § 272 des Handelsgesetzbuchs oder des § 39 Abs. 1 oder 2 oder des § 45 über die Gliederung oderd)des § 19 Abs. 1 bis 3, der §§ 20 oder 22 über die im Anhang zu machenden Angaben, des § 4 Abs. 2 Satz 1 oder 2 oder des § 5 Abs. 1 Satz 1 in Verbindung mit § 243 Abs. 1 oder 2, §§ 244, 245, 246, 247 Abs. 1 oder 2, §§ 248, 249 Abs. 1 Satz 1 oder Abs. 3, § 250 Abs. 1 Satz 1 oder Abs. 2 oder § 251 des Handelsgesetzbuchs über Form oder Inhalt, des § 5 Abs. 1 Satz 1 in Verbindung mit § 253 Abs. 1 Satz 2, Abs. 2 Satz 1, 2 oder 3 oder Abs. 3 Satz 1 oder 2, § 255 Abs. 1 oder 2 Satz 1, 2 oder 6 des Handelsgesetzbuchs oder der §§ 6 bis 18 über die Bewertung, des § 5 Abs. 1 Satz 2 in Verbindung mit § 265 Abs. 3 bis 8, §§ 266, 268 Abs. 3 bis 7 oder § 272 des Handelsgesetzbuchs oder des § 39 Abs. 1 oder 2 oder des § 45 über die Gliederung oder des § 19 Abs. 1 bis 3, der §§ 20 oder 22 über die im Anhang zu machenden Angaben,
+1. bei der Aufstellung oder Feststellung der Eröffnungsbilanz oder des Anhangs einer Vorschrift
 
-2. bei der Aufstellung der Konzerneröffnungsbilanz oder des Konzernanhangs einer Vorschrifta)des § 21 Abs. 3 über den Konsolidierungskreis,b)des § 21 Abs. 4 Satz 1 in Verbindung mit den §§ 5 bis 19 oder § 297 Abs. 2 oder 3 oder § 298 Abs. 1 des Handelsgesetzbuchs, dieser in Verbindung mit § 243 Abs. 1 oder 2, §§ 244, 245, 246, 247 Abs. 1 oder 2, §§ 248, 249 Abs. 1 Satz 1 oder Abs. 3, § 250 Abs. 1 Satz 1 oder Abs. 2 oder § 251 des Handelsgesetzbuchs, über Form oder Inhalt,c)des § 21 Abs. 4 Satz 1 in Verbindung mit § 300 des Handelsgesetzbuchs über die Konsolidierungsgrundsätze oder das Vollständigkeitsgebot,d)des § 21 Abs. 4 Satz 1 in Verbindung mit § 311 Abs. 1 Satz 1 des Handelsgesetzbuchs, dieser in Verbindung mit § 312 des Handelsgesetzbuchs, über die Behandlung assoziierter Unternehmen, odere)des § 22 über die im Konzernanhang zu machenden Angaben, des § 21 Abs. 3 über den Konsolidierungskreis, des § 21 Abs. 4 Satz 1 in Verbindung mit den §§ 5 bis 19 oder § 297 Abs. 2 oder 3 oder § 298 Abs. 1 des Handelsgesetzbuchs, dieser in Verbindung mit § 243 Abs. 1 oder 2, §§ 244, 245, 246, 247 Abs. 1 oder 2, §§ 248, 249 Abs. 1 Satz 1 oder Abs. 3, § 250 Abs. 1 Satz 1 oder Abs. 2 oder § 251 des Handelsgesetzbuchs, über Form oder Inhalt, des § 21 Abs. 4 Satz 1 in Verbindung mit § 300 des Handelsgesetzbuchs über die Konsolidierungsgrundsätze oder das Vollständigkeitsgebot, des § 21 Abs. 4 Satz 1 in Verbindung mit § 311 Abs. 1 Satz 1 des Handelsgesetzbuchs, dieser in Verbindung mit § 312 des Handelsgesetzbuchs, über die Behandlung assoziierter Unternehmen, oder des § 22 über die im Konzernanhang zu machenden Angaben,
+a) des § 4 Abs. 2 Satz 1 oder 2 oder des § 5 Abs. 1 Satz 1 in Verbindung mit § 243 Abs. 1 oder 2, §§ 244, 245, 246, 247 Abs. 1 oder 2, §§ 248, 249 Abs. 1 Satz 1 oder Abs. 3, § 250 Abs. 1 Satz 1 oder Abs. 2 oder § 251 des Handelsgesetzbuchs über Form oder Inhalt,
+
+b) des § 5 Abs. 1 Satz 1 in Verbindung mit § 253 Abs. 1 Satz 2, Abs. 2 Satz 1, 2 oder 3 oder Abs. 3 Satz 1 oder 2, § 255 Abs. 1 oder 2 Satz 1, 2 oder 6 des Handelsgesetzbuchs oder der §§ 6 bis 18 über die Bewertung,
+
+c) des § 5 Abs. 1 Satz 2 in Verbindung mit § 265 Abs. 3 bis 8, §§ 266, 268 Abs. 3 bis 7 oder § 272 des Handelsgesetzbuchs oder des § 39 Abs. 1 oder 2 oder des § 45 über die Gliederung oder
+
+d) des § 19 Abs. 1 bis 3, der §§ 20 oder 22 über die im Anhang zu machenden Angaben,
+
+2. bei der Aufstellung der Konzerneröffnungsbilanz oder des Konzernanhangs einer Vorschrift
+
+a) des § 21 Abs. 3 über den Konsolidierungskreis,
+
+b) des § 21 Abs. 4 Satz 1 in Verbindung mit den §§ 5 bis 19 oder § 297 Abs. 2 oder 3 oder § 298 Abs. 1 des Handelsgesetzbuchs, dieser in Verbindung mit § 243 Abs. 1 oder 2, §§ 244, 245, 246, 247 Abs. 1 oder 2, §§ 248, 249 Abs. 1 Satz 1 oder Abs. 3, § 250 Abs. 1 Satz 1 oder Abs. 2 oder § 251 des Handelsgesetzbuchs, über Form oder Inhalt,
+
+c) des § 21 Abs. 4 Satz 1 in Verbindung mit § 300 des Handelsgesetzbuchs über die Konsolidierungsgrundsätze oder das Vollständigkeitsgebot,
+
+d) des § 21 Abs. 4 Satz 1 in Verbindung mit § 311 Abs. 1 Satz 1 des Handelsgesetzbuchs, dieser in Verbindung mit § 312 des Handelsgesetzbuchs, über die Behandlung assoziierter Unternehmen, oder
+
+e) des § 22 über die im Konzernanhang zu machenden Angaben,
 
 3. bei der Offenlegung, Veröffentlichung oder Vervielfältigung einer Vorschrift des § 37 Abs. 1 Satz 1 in Verbindung mit § 328 des Handelsgesetzbuchs über Form oder Inhalt oder
 
 4. der Vorschrift des § 37 Abs. 4 über die Einreichung der D-Markeröffnungsbilanz
+
+zuwiderhandelt.
 
 (2) Ordnungswidrig handelt auch, wer zu einer Eröffnungsbilanz oder einem Anhang oder einer Konzerneröffnungsbilanz oder einem Konzernanhang, die auf Grund gesetzlicher Vorschriften zu prüfen sind, einen Vermerk nach § 322 des Handelsgesetzbuchs erteilt, obwohl nach § 34 Abs. 5 in Verbindung mit § 319 Abs. 2, 3, 5, § 319a Abs. 1 Satz 1, Abs. 2 des Handelsgesetzbuchs er oder nach § 34 Abs. 5 in Verbindung mit § 319 Absatz 4 des Handelsgesetzbuchs, auch in Verbindung mit § 319a Absatz 1 Satz 2 des Handelsgesetzbuchs, die Wirtschaftsprüfungsgesellschaft oder Buchprüfungsgesellschaft, für die er tätig wird, nicht Prüfer sein darf.
 
@@ -619,8 +774,7 @@ Gegen Mitglieder des vertretungsberechtigten Organs, bei Einzelunternehmen gegen
 
 ## Abschnitt 8: Steuern. Gebühren
 
-### § 50 — Steuerliche Eröffnungsbilanz
-und Folgewirkungen
+### § 50 — Steuerliche Eröffnungsbilanz und Folgewirkungen
 
 (1) Steuerpflichtige, die Rechtsträger eines Unternehmens nach § 1 sind, haben die Vorschriften dieses Gesetzes auch für die steuerrechtliche Gewinnermittlung zu befolgen. Ein Steuerpflichtiger, der Rechtsträger eines Unternehmens ist, das nach § 1 Abs. 5 als zum 1. Juli 1990 entstanden angesehen wird, ist mit dem Unternehmen vom 1. Juli 1990 an für die Steuern vom Einkommen und Ertrag steuerpflichtig. Wird die Übertragung von Vermögensgegenständen oder Schulden nach § 4 Abs. 3 bereits in der Eröffnungsbilanz der betroffenen Unternehmen zum 1. Juli 1990 berücksichtigt, so gilt dies auch für die Steuerpflicht der Rechtsträger der betroffenen Unternehmen.
 
@@ -638,15 +792,13 @@ und Folgewirkungen
 
 (2) Die aus der Neufestsetzung sich ergebenden zahlenmäßigen Veränderungen im Vermögen der in § 1 bezeichneten Gesellschaften und deren Gesellschafter und im Vermögen der in § 1 bezeichneten Genossenschaften und deren Genossen unterliegen nicht den Steuern vom Kapitalverkehr.
 
-### § 52 — Steuerliche Ausgangswerte
-in anderen Fällen
+### § 52 — Steuerliche Ausgangswerte in anderen Fällen
 
 (1) Bei Steuerpflichtigen, die ihren Gewinn nach § 4 Abs. 3 des Einkommensteuergesetzes ermitteln, gelten als Anschaffungs- oder Herstellungskosten der Wirtschaftsgüter, die spätestens am 1. Juli 1990 Anlagevermögen gewesen sind oder auf den Steuerpflichtigen mit Wirkung vom 1. Juli 1990 übertragen worden sind, die Werte, die sich in entsprechender Anwendung der §§ 7 bis 11 und 18 ergeben. Wirtschaftsgüter nach Satz 1 sind unter Angabe ihres Werts zum 1. Juli 1990 in ein besonderes Verzeichnis (Anlageverzeichnis) aufzunehmen. Ergibt sich bis zum 31. Dezember 1994 einschließlich, daß sie zum 1. Juli 1990 nicht angesetzt werden durften oder zu Unrecht nicht oder wesentlich zu hoch oder zu niedrig angesetzt worden sind, so ist das Anlageverzeichnis insoweit zu berichtigen; sind bereits Steuerbescheide erlassen worden, so sind sie zu ändern, soweit die Berichtigung zu einem geänderten Gewinn oder Verlust führt.
 
 (2) Absatz 1 Satz 1 und 3 ist auf Steuerpflichtige mit Einkünften aus nichtselbständiger Arbeit, Kapitalvermögen, Vermietung und Verpachtung oder mit anderen Einkünften nach §§ 17 und 22 des Einkommensteuergesetzes entsprechend anzuwenden. Rückübertragungen nach dem Vermögensgesetz sind keine Anschaffungen. In diesen Fällen gelten als Anschaffungs- oder Herstellungskosten die Werte, die sich in entsprechender Anwendung des Absatzes 1 Satz 1 und 3 ergeben.
 
-### § 53 — Wirtschaftsjahre 1990 und steuerliche
-Schlußbilanz
+### § 53 — Wirtschaftsjahre 1990 und steuerliche Schlußbilanz
 
 Bei Steuerpflichtigen mit Einkünften nach § 2 Abs. 3 Nr. 1 bis 3 des Einkommensteuergesetzes sind Wirtschaftsjahre im Kalenderjahr 1990 die Zeiträume vom 1. Januar bis zum 30. Juni und vom 1. Juli bis zum 31. Dezember. In der steuerlichen Schlußbilanz zum 31. Dezember können Rückstellungen nach § 5 Abs. 4 des Einkommensteuergesetzes nicht und Pensionsrückstellungen nur unter den Voraussetzungen des § 54 gebildet werden.
 
@@ -671,6 +823,8 @@ Bei Steuerpflichtigen mit Einkünften nach § 2 Abs. 3 Nr. 1 bis 3 des Einkommen
 1. vor Beendigung des Dienstverhältnisses des Pensionsberechtigten der Barwert der künftigen Pensionsleistungen am Schluß des Wirtschaftsjahrs abzüglich des sich auf denselben Zeitpunkt ergebenden Barwerts betragsmäßig gleichbleibender Jahresbeträge. Die Jahresbeträge sind so zu bemessen, daß am Beginn des Wirtschaftsjahrs, in dem das Dienstverhältnis begonnen hat, ihr Barwert gleich dem Barwert der künftigen Pensionsleistungen ist; die künftigen Pensionsleistungen sind dabei mit dem Betrag anzusetzen, der sich nach den Verhältnissen am Bilanzstichtag ergibt. Es sind die Jahresbeträge zugrunde zu legen, die vom Beginn des Wirtschaftsjahrs, in dem das Dienstverhältnis begonnen hat, bis zu dem in der Pensionszusage vorgesehenen Zeitpunkt des Eintritts des Versorgungsfalls rechnungsmäßig aufzubringen sind. Erhöhungen oder Verminderungen der Pensionsleistungen nach dem Schluß des Wirtschaftsjahrs, die hinsichtlich des Zeitpunkts ihres Wirksamwerdens oder ihres Umfangs ungewiß sind, sind bei der Berechnung des Barwerts der künftigen Pensionsleistungen und der Jahresbeträge erst zu berücksichtigen, wenn sie eingetreten sind. Wird die Pensionszusage erst nach dem Beginn des Dienstverhältnisses erteilt, so ist die Zwischenzeit für die Berechnung der Jahresbeträge nur insoweit als Wartezeit zu behandeln, als sie in der Pensionszusage als solche bestimmt ist. Hat das Dienstverhältnis schon vor der Vollendung des 30. Lebensjahrs des Pensionsberechtigten bestanden, so gilt es als zu Beginn des Wirtschaftsjahrs begonnen, bis zu dessen Mitte der Pensionsberechtigte das 30. Lebensjahr vollendet;
 
 2. nach Beendigung des Dienstverhältnisses des Pensionsberechtigten unter Aufrechterhaltung seiner Pensionsanwartschaft oder nach Eintritt des Versorgungsfalls der Barwert der künftigen Pensionsleistungen am Schluß des Wirtschaftsjahrs; Nummer 1 Satz 4 gilt sinngemäß.
+
+Bei der Berechnung des Teilwerts der Pensionsverpflichtung sind ein Rechnungszinsfuß von sechs vom Hundert und die anerkannten Regeln der Versicherungsmathematik anzuwenden.
 
 (4) Eine Pensionsrückstellung darf höchstens um den Unterschied zwischen dem Teilwert der Pensionsverpflichtung am Schluß des am 31. Dezember 1990 endenden Wirtschaftsjahrs (Erstjahr) und dem Beginn des Wirtschaftsjahrs erhöht werden. Erhöht sich am Schluß des Erstjahrs gegenüber dem Beginn dieses Wirtschaftsjahrs der Barwert der künftigen Pensionsleistungen um mehr als 25 vom Hundert, so kann die für das Erstjahr zulässige Erhöhung der Pensionsrückstellung auf dieses Wirtschaftsjahr und die beiden folgenden Wirtschaftsjahre gleichmäßig verteilt werden. Darf am Schluß des Erstjahrs mit der Bildung einer Pensionsrückstellung begonnen werden, darf die Rückstellung bis zur Höhe des Teilwerts der Pensionsverpflichtung am Schluß dieses Wirtschaftsjahrs gebildet werden. Diese Rückstellung kann auf das Erstjahr und die beiden folgenden Wirtschaftsjahre gleichmäßig verteilt werden. Endet das Dienstverhältnis des Pensionsberechtigten unter Aufrechterhaltung seiner Pensionsanwartschaft im Erstjahr oder tritt der Versorgungsfall in diesem Wirtschaftsjahr ein, darf die Pensionsrückstellung stets bis zur Höhe des Teilwerts der Pensionsverpflichtung gebildet werden. Die für dieses Wirtschaftsjahr zulässige Erhöhung der Pensionsrückstellung kann auf das Erstjahr und die beiden folgenden Wirtschaftsjahre gleichmäßig verteilt werden.
 

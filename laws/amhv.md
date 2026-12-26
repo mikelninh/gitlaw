@@ -46,7 +46,13 @@ Auf Grund des § 80 Satz 1 Nummer 3a in Verbindung mit Satz 3 und 4 und in Verbi
 
 9. Kriterien für das Aussetzen oder vorzeitige Beendigen des Härtefallprogramms,
 
-10. Nähere Angaben a)zur genehmigten klinischen Prüfung des Arzneimittels im vorgesehenen Anwendungsgebiet mit Angabe der EudraCT-Nummer oderb)zur klinischen Prüfung des Arzneimittels im vorgesehenen Anwendungsgebiet in einem Drittstaat und Nachweis, dass diese nach den international harmonisierten Standards der Guten Klinischen Praxis durchgeführt wird, oderc)über den Genehmigungs- oder Zulassungsantrag, der für das Arzneimittel in dem vorgesehenen Anwendungsgebiet bei der Europäischen Arzneimittel-Agentur, der zuständigen Bundesoberbehörde oder einer für die Zulassung zuständigen Behörde eines Mitgliedstaates gestellt wurde, zur genehmigten klinischen Prüfung des Arzneimittels im vorgesehenen Anwendungsgebiet mit Angabe der EudraCT-Nummer oder zur klinischen Prüfung des Arzneimittels im vorgesehenen Anwendungsgebiet in einem Drittstaat und Nachweis, dass diese nach den international harmonisierten Standards der Guten Klinischen Praxis durchgeführt wird, oder über den Genehmigungs- oder Zulassungsantrag, der für das Arzneimittel in dem vorgesehenen Anwendungsgebiet bei der Europäischen Arzneimittel-Agentur, der zuständigen Bundesoberbehörde oder einer für die Zulassung zuständigen Behörde eines Mitgliedstaates gestellt wurde,
+10. Nähere Angaben
+
+a) zur genehmigten klinischen Prüfung des Arzneimittels im vorgesehenen Anwendungsgebiet mit Angabe der EudraCT-Nummer oder
+
+b) zur klinischen Prüfung des Arzneimittels im vorgesehenen Anwendungsgebiet in einem Drittstaat und Nachweis, dass diese nach den international harmonisierten Standards der Guten Klinischen Praxis durchgeführt wird, oder
+
+c) über den Genehmigungs- oder Zulassungsantrag, der für das Arzneimittel in dem vorgesehenen Anwendungsgebiet bei der Europäischen Arzneimittel-Agentur, der zuständigen Bundesoberbehörde oder einer für die Zulassung zuständigen Behörde eines Mitgliedstaates gestellt wurde,
 
 11. bei Arzneimitteln, die aus einem gentechnisch veränderten Organismus oder aus einer Kombination von gentechnisch veränderten Organismen bestehen oder solche enthalten, Unterlagen gemäß Anhang II und III der Richtlinie 2001/18/EG des Europäischen Parlaments und des Rates vom 12. März 2001 über die absichtliche Freisetzung genetisch veränderter Organismen in die Umwelt und zur Aufhebung der Richtlinie 90/220/EWG des Rates (ABl. L 106 vom 17.4.2001, S. 1),
 
@@ -112,7 +118,23 @@ Die verantwortliche Person nach § 3 Absatz 1 hat sicherzustellen, dass
 
 2. alle Bedingungen und Einschränkungen hinsichtlich der sicheren und wirksamen Anwendung des Arzneimittels erfüllt werden und den beteiligten Personen die hierfür erforderlichen Informationen gegeben werden,
 
-3. das Arzneimittel nur in Verkehr gelangt, wenn auf den Behältnissen und soweit verwendet auf den äußeren Umhüllungen mindestens folgende Angaben enthalten sind: a)Bezeichnung oder Code des Arzneimittels,b)Name und Anschrift der verantwortlichen Person,c)Chargenbezeichnung,d)Art der Anwendung,e)Wirkstoffbezeichnung,f)Verfalldatum,g)soweit erforderlich, Aufbewahrungs- und Lagerungshinweise,h)Hinweis, dass das Arzneimittel ohne Genehmigung oder Zulassung im Rahmen eines Härtefallprogramms zur Verfügung gestellt wird, Bezeichnung oder Code des Arzneimittels, Name und Anschrift der verantwortlichen Person, Chargenbezeichnung, Art der Anwendung, Wirkstoffbezeichnung, Verfalldatum, soweit erforderlich, Aufbewahrungs- und Lagerungshinweise, Hinweis, dass das Arzneimittel ohne Genehmigung oder Zulassung im Rahmen eines Härtefallprogramms zur Verfügung gestellt wird,
+3. das Arzneimittel nur in Verkehr gelangt, wenn auf den Behältnissen und soweit verwendet auf den äußeren Umhüllungen mindestens folgende Angaben enthalten sind:
+
+a) Bezeichnung oder Code des Arzneimittels,
+
+b) Name und Anschrift der verantwortlichen Person,
+
+c) Chargenbezeichnung,
+
+d) Art der Anwendung,
+
+e) Wirkstoffbezeichnung,
+
+f) Verfalldatum,
+
+g) soweit erforderlich, Aufbewahrungs- und Lagerungshinweise,
+
+h) Hinweis, dass das Arzneimittel ohne Genehmigung oder Zulassung im Rahmen eines Härtefallprogramms zur Verfügung gestellt wird,
 
 4. die Herstellung, Einfuhr und Freigabe nach den in der Arzneimittel- und Wirkstoffherstellungsverordnung vorgesehenen Regelungen für Prüfpräparate erfolgt,
 

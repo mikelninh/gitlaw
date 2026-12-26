@@ -10,10 +10,7 @@
 
 Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:
 
-## Erster Teil: Vorschriften zur Ausführung des
-Haager Übereinkommens vom 15. November 1965 über die Zustellung
-gerichtlicher und außergerichtlicher Schriftstücke im Ausland
-in Zivil- oder Handelssachen
+## Erster Teil: Vorschriften zur Ausführung des Haager Übereinkommens vom 15. November 1965 über die Zustellung gerichtlicher und außergerichtlicher Schriftstücke im Ausland in Zivil- oder Handelssachen
 
 ### § 1
 
@@ -43,9 +40,7 @@ Das Zustellungszeugnis (Artikel 6 Abs. 1, 2 des Übereinkommens) erteilt im Fall
 
 Eine Zustellung durch diplomatische oder konsularische Vertreter (Artikel 8 des Übereinkommens) ist nur zulässig, wenn das Schriftstück einem Angehörigen des Absendestaates zuzustellen ist. Eine Zustellung nach Artikel 10 des Übereinkommens findet nicht statt.
 
-## Zweiter Teil: Vorschriften zur Ausführung des
-Haager Übereinkommens vom 18. März 1970 über die
-Beweisaufnahme im Ausland in Zivil- oder Handelssachen
+## Zweiter Teil: Vorschriften zur Ausführung des Haager Übereinkommens vom 18. März 1970 über die Beweisaufnahme im Ausland in Zivil- oder Handelssachen
 
 ### § 7
 

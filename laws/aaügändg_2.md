@@ -1,5 +1,4 @@
-# Zweites Gesetz zur Änderung und Ergänzung des Anspruchs- und
-Anwartschaftsüberführungsgesetzes
+# Zweites Gesetz zur Änderung und Ergänzung des Anspruchs- und Anwartschaftsüberführungsgesetzes
 
 **Abkürzung:** AAÜGÄndG 2
 **Ausfertigungsdatum:** 2001-07-27
@@ -12,8 +11,7 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 ### (XXXX) Art 1 bis 9
 
-### Art 10 — Auflösung des Sondervermögens der Bundesrepublik
-Deutschland
+### Art 10 — Auflösung des Sondervermögens der Bundesrepublik Deutschland
 
 Das als Sondervermögen der Bundesrepublik Deutschland geführte Guthaben des Rentenfonds der Partei des Demokratischen Sozialismus wird aufgelöst und in den Haushalt des Bundes überführt.
 

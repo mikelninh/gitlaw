@@ -2,7 +2,7 @@
 
 **Abkürzung:** BaustellV
 **Ausfertigungsdatum:** 1998-06-10
-**Stand:** Zuletzt geändert durch Art. 1 V v. 19.12.2022; 2023 I Nr. 1
+**Stand:** Zuletzt geändert durch Art. 2 V v. 17.12.2025 I Nr. 337
 
 ---
 
@@ -27,6 +27,8 @@ Auf Grund des § 19 des Arbeitsschutzgesetzes vom 7. August 1996 (BGBl. I S. 124
 1. die voraussichtliche Dauer der Arbeiten mehr als 30 Arbeitstage beträgt und auf der mehr als 20 Beschäftigte gleichzeitig tätig werden, oder
 
 2. der Umfang der Arbeiten voraussichtlich 500 Personentage überschreitet,
+
+hat der nach § 4 Verantwortliche der zuständigen Behörde spätestens zwei Wochen vor Einrichtung der Baustelle eine Vorankündigung zu übermitteln, die mindestens die Angaben nach Anhang I enthält. Die Vorankündigung hat der nach § 4 Verantwortliche sichtbar auf der Baustelle auszuhängen und bei erheblichen Änderungen anzupassen.
 
 (3) Ist für eine Baustelle, auf der Beschäftigte mehrerer Arbeitgeber tätig werden, eine Vorankündigung zu übermitteln, oder werden auf einer Baustelle, auf der Beschäftigte mehrerer Arbeitgeber tätig werden, besonders gefährliche Arbeiten nach Anhang II ausgeführt, so hat der nach § 4 Verantwortliche dafür zu sorgen, daß vor Einrichtung der Baustelle ein Sicherheits- und Gesundheitsschutzplan erstellt wird. Der Plan muß die für die betreffende Baustelle anzuwendenden Arbeitsschutzbestimmungen erkennen lassen und besondere Maßnahmen für die besonders gefährlichen Arbeiten nach Anhang II enthalten. Erforderlichenfalls sind bei Erstellung des Planes betriebliche Tätigkeiten auf dem Gelände zu berücksichtigen.
 
@@ -78,6 +80,8 @@ Die Maßnahmen nach § 2 und § 3 Abs. 1 Satz 1 hat der Bauherr zu treffen, es s
 
 6. Ausführung besonders gefährlicher Arbeiten nach Anhang II auf der Baustelle
 
+zu treffen sowie die Unterrichtung nach § 2 Absatz 4, die Hinweise des Koordinators und den Sicherheits- und Gesundheitsschutzplan zu berücksichtigen.
+
 (2) Die Arbeitgeber haben die Beschäftigten in verständlicher Form und Sprache über die sie betreffenden Schutzmaßnahmen zu informieren.
 
 (3) Die Verantwortlichkeit der Arbeitgeber für die Erfüllung ihrer Arbeitsschutzpflichten wird durch die Maßnahmen nach den §§ 2 und 3 nicht berührt.
@@ -112,6 +116,8 @@ Der Bundesrat hat zugestimmt.
 
 ### Anhang I
 
+Fundstelle des Originaltextes: BGBl. I 1998, 1285
+
 1. Ort der Baustelle,
 
 2. Name und Anschrift des Bauherrn,
@@ -132,9 +138,23 @@ Der Bundesrat hat zugestimmt.
 
 ### Anhang II
 
+(Fundstelle: BGBl. I 1998, 1285; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Besonders gefährliche Arbeiten im Sinne des § 2 Abs. 3 sind:
+
 1. Arbeiten, bei denen die Beschäftigten der Gefahr des Versinkens, des Verschüttetwerdens in Baugruben oder in Gräben mit einer Tiefe von mehr als 5 m oder des Absturzes aus einer Höhe von mehr als 7 m ausgesetzt sind,
 
-2. Arbeiten, bei denen Beschäftigte ausgesetzt sind gegenüber a)biologischen Arbeitsstoffen der Risikogruppen 3 oder 4 im Sinne des § 3 Absatz 1 der Biostoffverordnung,b)Stoffen und Gemischen, die den in Anhang I der Verordnung (EG) Nr. 1272/2008 dargelegten Kriterien entsprechen für aa)Explosive Stoffe/Gemische und Erzeugnisse mit Explosivstoff,bb)Entzündbare Flüssigkeiten oder Akute Toxizität (jeweils Kategorie 1 oder 2) odercc)Keimzellmutagenität, Karzinogenität oder Reproduktionstoxizität (jeweils Kategorie 1A oder 1B),der Gefahrstoffverordnung, biologischen Arbeitsstoffen der Risikogruppen 3 oder 4 im Sinne des § 3 Absatz 1 der Biostoffverordnung, Stoffen und Gemischen, die den in Anhang I der Verordnung (EG) Nr. 1272/2008 dargelegten Kriterien entsprechen für aa)Explosive Stoffe/Gemische und Erzeugnisse mit Explosivstoff,bb)Entzündbare Flüssigkeiten oder Akute Toxizität (jeweils Kategorie 1 oder 2) odercc)Keimzellmutagenität, Karzinogenität oder Reproduktionstoxizität (jeweils Kategorie 1A oder 1B), Explosive Stoffe/Gemische und Erzeugnisse mit Explosivstoff, Entzündbare Flüssigkeiten oder Akute Toxizität (jeweils Kategorie 1 oder 2) oder Keimzellmutagenität, Karzinogenität oder Reproduktionstoxizität (jeweils Kategorie 1A oder 1B),
+2. Arbeiten, bei denen Beschäftigte ausgesetzt sind gegenüber
+
+a) biologischen Arbeitsstoffen der Risikogruppen 3 oder 4 im Sinne des § 3 Absatz 1 der Biostoffverordnung,
+
+b) Stoffen und Gemischen, die den in Anhang I der Verordnung (EG) Nr. 1272/2008 dargelegten Kriterien entsprechen für
+
+aa) Explosive Stoffe/Gemische und Erzeugnisse mit Explosivstoff,
+
+bb) Entzündbare Flüssigkeiten oder Akute Toxizität (jeweils Kategorie 1 oder 2) oder
+
+cc) Keimzellmutagenität, Karzinogenität oder Reproduktionstoxizität (jeweils Kategorie 1A oder 1B),
 
 3. Arbeiten mit ionisierenden Strahlungen, die die Festlegung von Kontroll- oder Überwachungsbereichen im Sinne des Strahlenschutzgesetzes und der auf dessen Grundlage erlassenen Rechtsverordnungen erfordern,
 

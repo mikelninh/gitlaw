@@ -3,6 +3,7 @@
 **Abkürzung:** VAAufsG 2018
 **Ausfertigungsdatum:** 2017-08-17
 **Stand:** Geändert durch Art. 12e G v. 11.2.2021 I 154
+**Hinweis:** Ersetzt G 7631-7 v. 17.12.1990 I 2864, 2866 (VAAufsG)
 
 ---
 
@@ -12,11 +13,13 @@ Das Bundesministerium für Arbeit und Soziales führt die Rechts- und Versicheru
 
 ### § 2
 
-Soweit in diesem Gesetz nichts anderes bestimmt ist, gelten für die Anstalten folgende Vorschriften des bayerischen Rechts entsprechend: An die Stelle des Verwaltungsausschusses tritt der Arbeitsausschuss, an die Stelle einer Veröffentlichung im Bayerischen Staatsanzeiger tritt die Veröffentlichung im Bundesanzeiger.
+Soweit in diesem Gesetz nichts anderes bestimmt ist, gelten für die Anstalten folgende Vorschriften des bayerischen Rechts entsprechend:
 
-1.
+1. der erste Teil des Bayerischen Gesetzes über das öffentliche Versorgungswesen in der Fassung der Bekanntmachung vom 16. Juni 2008 (Bayerisches Gesetz- und Verordnungsblatt S. 371), das zuletzt durch § 1 Absatz 330 der Verordnung vom 26. März 2019 (Bayerisches Gesetz- und Verordnungsblatt S. 98) geändert worden ist, und
 
-2.
+2. die Bayerische Verordnung zur Durchführung des Gesetzes über das öffentliche Versorgungswesen vom 20. Dezember 1994 (Bayerisches Gesetz- und Verordnungsblatt S. 1083), die zuletzt durch die Verordnung vom 30. September 2019 (Bayerisches Gesetz- und Verordnungsblatt S. 611) geändert worden ist.
+
+An die Stelle des Verwaltungsausschusses tritt der Arbeitsausschuss, an die Stelle einer Veröffentlichung im Bayerischen Staatsanzeiger tritt die Veröffentlichung im Bundesanzeiger.
 
 ### § 3
 

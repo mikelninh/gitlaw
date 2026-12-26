@@ -1,5 +1,4 @@
-# Gesetz über die Zusammenarbeit mit dem Internationalen Strafgerichtshof
-für das ehemalige Jugoslawien
+# Gesetz über die Zusammenarbeit mit dem Internationalen Strafgerichtshof für das ehemalige Jugoslawien
 
 **Abkürzung:** YUGStrGHG
 **Ausfertigungsdatum:** 1995-04-10

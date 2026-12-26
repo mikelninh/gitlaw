@@ -172,11 +172,15 @@ Alle rechnungsmäßigen Ansätze hat das Versicherungsunternehmen in überprüfb
 
 2. der Alterungsrückstellung für die gekündigten Tarife bis zur Höhe der fiktiven Alterungsrückstellung; ergibt sich ein negativer Wert, wird er durch Null ersetzt.
 
+Die Alterungsrückstellung für die gekündigten Tarife ist die gemäß § 341f Absatz 1 des Handelsgesetzbuchs berechnete Alterungsrückstellung, mindestens jedoch der Betrag der Alterungsrückstellung, der sich bei gleichmäßiger Verteilung der kalkulierten Abschluss- und Vertriebskosten, die mittels Zillmerung finanziert werden, auf die ersten fünf Versicherungsjahre ergibt. Die fiktive Alterungsrückstellung ist die Alterungsrückstellung, die sich ergeben hätte, wenn der Versicherte von Beginn an im Basistarif versichert gewesen wäre. Bei ihrer Berechnung sind die Rechnungsgrundlagen des brancheneinheitlichen Basistarifs nach § 152 des Versicherungsaufsichtsgesetzes zu verwenden.
+
 (2) Der Übertragungswert für vor dem 1. Januar 2009 abgeschlossene Verträge berechnet sich als Summe aus
 
 1. der Alterungsrückstellung, die aus dem Beitragszuschlag nach § 149 des Versicherungsaufsichtsgesetzes entstanden ist, und
 
 2. der Alterungsrückstellung für die gekündigten Tarife bis zur Höhe der fiktiven Alterungsrückstellung; ergibt sich ein negativer Wert, wird er durch Null ersetzt.
+
+Die Alterungsrückstellung für die gekündigten Tarife ist die gemäß § 341f Absatz 1 des Handelsgesetzbuchs berechnete Alterungsrückstellung. Die fiktive Alterungsrückstellung ist die Alterungsrückstellung, die sich ergeben hätte, wenn der Versicherte von Beginn an im Basistarif versichert gewesen wäre. Sie wird ermittelt aus dem anrechenbaren Alter des Versicherten und der zu diesem Alter und zu dem erreichten Alter gehörenden Alterungsrückstellung, die sich aus den Rechnungsgrundlagen der Erstkalkulation des brancheneinheitlichen Basistarifs gemäß § 152 des Versicherungsaufsichtsgesetzes ergibt; dabei wird ein brancheneinheitlicher Zillmersatz von drei Monatsbeiträgen zugrunde gelegt. Das anrechenbare Alter ergibt sich aus dem Vergleich der gezahlten Tarifbeiträge, ohne Berücksichtigung der aus der Rückstellung für Beitragsrückerstattung finanzierten Bestandteile, in den zum 8. Januar 2009 geführten Tarifen der substitutiven Krankenversicherung mit den dann gültigen Neugeschäftsbeiträgen.
 
 (3) Für Versicherte, die unter Mitgabe eines Übertragungswertes gemäß Absatz 1 oder 2 zu einem anderen Unternehmen gewechselt sind, darf die Finanzierung erneuter Abschlusskosten durch Zillmerung nicht zu einer Reduzierung dieses Übertragungswertes führen. Dies gilt auch für eine gleichzeitig gewechselte private Pflege-Pflichtversicherung.
 
@@ -250,6 +254,10 @@ Bei der Berechnung der Alterungsrückstellung nach § 341f des Handelsgesetzbuch
 
 (1) Zur Sicherstellung einer ausreichenden Mindestzuführung müssen die Versicherungsunternehmen in der nach Art der Lebensversicherung betriebenen Krankenversicherung einen angemessenen Teil des Überschusses, der auf diese Versicherung entfällt, der Rückstellung für erfolgsabhängige Beitragsrückerstattung zuführen. Der Überschuss berechnet sich nach folgender Formel:
 
+a1 + a3 – b1 – b3.
+
+Dabei sind:
+
 a1 = Betrag in der Nachweisung 231 Seite 2 Zeile 17 Spalte 01 der Versicherungsberichterstattungs-Verordnung,
 
 a3 = Betrag in der Nachweisung 231 Seite 2 Zeile 17 Spalte 03 der Versicherungsberichterstattungs-Verordnung,
@@ -258,11 +266,17 @@ b1 = Betrag in der Nachweisung 231 Seite 2 Zeile 21 Spalte 01 der Versicherungsb
 
 b3 = Betrag in der Nachweisung 231 Seite 2 Zeile 21 Spalte 03 der Versicherungsberichterstattungs-Verordnung.
 
+Der Zuführungssatz beträgt 80 Prozent des nach den Sätzen 2 und 3 errechneten Überschusses. Die Mindestzuführung ist um die bereits nach § 150 Absatz 1 des Versicherungsaufsichtsgesetzes gutgeschriebenen Überzinsen zu vermindern.
+
 (2) Zur Sicherstellung einer ausreichenden Mindestzuführung müssen die Versicherungsunternehmen in der privaten Pflegepflichtversicherung im Sinne des § 148 des Versicherungsaufsichtsgesetzes einen angemessenen Teil des Überschusses, der auf diese Versicherung entfällt, der Rückstellung für erfolgsabhängige Beitragsrückerstattung zuführen. Überschuss ist der Betrag in der Nachweisung 231 Seite 2 Zeile 17 Spalte 02 der Versicherungsberichterstattungs-Verordnung. Der Zuführungssatz beträgt 80 Prozent des Überschusses nach Satz 2.
 
 (3) Zur Sicherstellung einer ausreichenden Mindestzuführung müssen die Versicherungsunternehmen in der geförderten Pflegevorsorge im Sinne des § 148 des Versicherungsaufsichtsgesetzes einen angemessenen Teil des Überschusses, der auf diese Versicherung entfällt, der Rückstellung für erfolgsabhängige Beitragsrückerstattung zuführen. Überschuss ist der Betrag in der Nachweisung 231 Seite 2 Zeile 17 Spalte 04 der Versicherungsberichterstattungs-Verordnung. Der Zuführungssatz beträgt 80 Prozent des Überschusses nach Satz 2. Die Mindestzuführung ist um den Betrag in der Nachweisung 231 Seite 2 Zeile 21 Spalte 04 der Versicherungsberichterstattungs-Verordnung zu vermindern.
 
 (4) Zur Sicherstellung des durchschnittlichen Solvabilitätsbedarfs können die Mindestzuführungen vermindert werden, wenn für jedes der drei Vorjahre von folgender Summe mindestens 90 Prozent als Zuführung zur Rückstellung für erfolgsabhängige Beitragsrückerstattung, als Direktgutschrift nach § 150 Absatz 1 des Versicherungsaufsichtsgesetzes, als Zuführung zur Rückstellung für erfolgsunabhängige Beitragsrückerstattung in der privaten Pflegepflichtversicherung und als Einstellungen in Gewinnrücklagen (Formblatt 200 Seite 7 Zeile 24 Spalte 04 der Versicherungsberichterstattungs-Verordnung) verwendet wurden und für das Geschäftsjahr verwendet werden:
+
+c1 + c2 + c3 + c4 + c6.
+
+Dabei sind:
 
 c1 = Betrag in der Nachweisung 231 Seite 1 Zeile 22 Spalte 02 der Versicherungsberichterstattungs-Verordnung,
 
@@ -273,6 +287,12 @@ c3 = Betrag in der Nachweisung 231 Seite 1 Zeile 19 Spalte 02 der Versicherungsb
 c4 = Betrag in der Nachweisung 231 Seite 1 Zeile 20 Spalte 02 der Versicherungsberichterstattungs-Verordnung,
 
 c6 = Betrag in der Nachweisung 231 Seite 1 Zeile 23 Spalte 02 der Versicherungsberichterstattungs-Verordnung.
+
+Der Betrag, um den die Mindestzuführung unterschritten wird, ist den Rücklagen zuzuweisen. Dabei dürfen die anrechnungsfähigen Eigenmittel im Geschäftsjahr höchstens das Minimum der nachfolgenden Beträge erreichen:
+
+1. das Zweifache des Betrages der zu bildenden Solvabilitätskapitalanforderung,
+
+2. die Solvabilitätskapitalanforderung des Geschäftsjahres, vervielfacht mit dem aus den drei vorangegangenen Geschäftsjahren gebildeten Durchschnitt der Verhältnisse von anrechnungsfähigen Eigenmitteln zur Solvabilitätskapitalanforderung.
 
 (5) Verfügt ein Krankenversicherungsunternehmen in einem Geschäftsjahr nicht mehr über anrechnungsfähige Eigenmittel in Höhe der Solvabilitätskapitalanforderung, so können unabhängig von den Voraussetzungen des Absatzes 4 Satz 1 die Mindestzuführungen zur Rückstellung für erfolgsabhängige Beitragsrückerstattung unterschritten werden, wenn der gesamte Überschuss nach Absatz 1 Satz 2 und 3, Absatz 2 Satz 2 und Absatz 3 Satz 2 zur Erhöhung der Rücklagen verwendet wird. In diesem Fall dürfen die Eigenmittel höchstens bis zu dem sich aus Absatz 4 Satz 4 ergebenden Grenzbetrag erhöht werden.
 
@@ -288,9 +308,39 @@ c6 = Betrag in der Nachweisung 231 Seite 1 Zeile 23 Spalte 02 der Versicherungsb
 
 (1) Versicherungsunternehmen mit Sitz im Inland, die die private Krankenversicherung betreiben, haben der Bundesanstalt anhand der Daten ihrer Versicherungsbestände jährlich folgende auf das jeweils vorangegangene Kalenderjahr bezogene Daten für die inländischen Versicherungsbestände mitzuteilen:
 
-1. aus allen nach Art der Lebensversicherung betriebenen Versicherungstarifen unter Eliminierung der Abgänge der erst während des Kalenderjahres zugegangenen Personen: a)die Anzahl der zu Beginn des Kalenderjahres versicherten natürlichen Personen der Krankenversicherung einschließlich der Pflegekrankenversicherung des Unternehmens und die zugehörigen Abgänge durch Tod, jeweils getrennt nach erreichtem Einzelalter und Geschlecht, wobei die Krankenversicherungen der Beihilfeberechtigten gesondert zu erfassen sind,b)die Anzahl der zu Beginn des Kalenderjahres versicherten natürlichen Personen in den Tarifen der substitutiven Krankenversicherung des Unternehmens und die zugehörigen Abgänge durch Stornierungen, jeweils getrennt für die Beihilfevollversicherung, für die sonstige Vollversicherung, für die Krankentagegeldversicherung und für die Pflegekrankenversicherung sowie zusätzlich getrennt nach erreichtem Einzelalter und Geschlecht; die Anzahl der zu Beginn des Kalenderjahres versicherten natürlichen Personen der Krankenversicherung einschließlich der Pflegekrankenversicherung des Unternehmens und die zugehörigen Abgänge durch Tod, jeweils getrennt nach erreichtem Einzelalter und Geschlecht, wobei die Krankenversicherungen der Beihilfeberechtigten gesondert zu erfassen sind, die Anzahl der zu Beginn des Kalenderjahres versicherten natürlichen Personen in den Tarifen der substitutiven Krankenversicherung des Unternehmens und die zugehörigen Abgänge durch Stornierungen, jeweils getrennt für die Beihilfevollversicherung, für die sonstige Vollversicherung, für die Krankentagegeldversicherung und für die Pflegekrankenversicherung sowie zusätzlich getrennt nach erreichtem Einzelalter und Geschlecht;
+1. aus allen nach Art der Lebensversicherung betriebenen Versicherungstarifen unter Eliminierung der Abgänge der erst während des Kalenderjahres zugegangenen Personen:
 
-2. aus allen Tarifen der substitutiven Krankenversicherung, jeweils getrennt nach Einzelalter und Geschlecht, unter Eliminierung der Werte der Neuzugänge der letzten drei Kalenderjahre und unter Eliminierung der Werte der Personen, deren Versicherung zum Zeitpunkt der Erfassung ruht: a)die Anzahl der versicherten Personen in dem Tarif,b)für die Kostenerstattung für ambulante Heilbehandlungen die abgegrenzten Rechnungsbeträge und die abgegrenzten Erstattungsbeträge, jeweils getrennt nach jeder absoluten und prozentualen Selbstbehaltstufe,c)für die Kostenerstattung für stationäre Heilbehandlung die abgegrenzten Rechnungsbeträge und die abgegrenzten Erstattungsbeträge, jeweils getrennt für Versicherte, die aa)nur allgemeine Krankenhausleistungen versichert haben,bb)zusätzlich zu Doppelbuchstabe aa Unterbringung im Zweibettzimmer und wahlärztliche Behandlung versichert haben,cc)zusätzlich zu Doppelbuchstabe aa Unterbringung im Einbettzimmer und wahlärztliche Behandlung versichert haben oderdd)zusätzlich zu Doppelbuchstabe aa Unterbringung im Einbettzimmer, wahlärztliche Behandlung und Ersatzkrankenhaustagegeld bei Nichtinanspruchnahme des Einbettzimmers versichert haben,wobei außerdem nach jeder absoluten und prozentualen Selbstbehaltstufe zu trennen ist,d)für die Kostenerstattung für Zahnbehandlung und Zahnersatz die abgegrenzten Rechnungsbeträge und die abgegrenzten Erstattungsbeträge, jeweils getrennt nach Zahnbehandlung und Zahnersatz einschließlich Kieferorthopädie sowie zusätzlich getrennt nach jeder absoluten und prozentualen Selbstbehaltstufe,e)für das Krankentagegeld die abgegrenzte Anzahl der Leistungstage, jeweils getrennt nach der Karenzzeit,f)für die Pflegekosten die abgegrenzte Anzahl der Pflegefälle, die abgegrenzte Anzahl der Pflegetage, die abgegrenzten Rechnungsbeträge und die abgegrenzten Erstattungsbeträge jeweils getrennt nach ambulanten und stationären Leistungen sowie zusätzlich getrennt nach jeder Pflegestufe,g)für die Pflegetagegelder die abgegrenzte Anzahl der Pflegefälle und die abgegrenzte Anzahl der Pflegetage. die Anzahl der versicherten Personen in dem Tarif, für die Kostenerstattung für ambulante Heilbehandlungen die abgegrenzten Rechnungsbeträge und die abgegrenzten Erstattungsbeträge, jeweils getrennt nach jeder absoluten und prozentualen Selbstbehaltstufe, für die Kostenerstattung für stationäre Heilbehandlung die abgegrenzten Rechnungsbeträge und die abgegrenzten Erstattungsbeträge, jeweils getrennt für Versicherte, die aa)nur allgemeine Krankenhausleistungen versichert haben,bb)zusätzlich zu Doppelbuchstabe aa Unterbringung im Zweibettzimmer und wahlärztliche Behandlung versichert haben,cc)zusätzlich zu Doppelbuchstabe aa Unterbringung im Einbettzimmer und wahlärztliche Behandlung versichert haben oderdd)zusätzlich zu Doppelbuchstabe aa Unterbringung im Einbettzimmer, wahlärztliche Behandlung und Ersatzkrankenhaustagegeld bei Nichtinanspruchnahme des Einbettzimmers versichert haben,wobei außerdem nach jeder absoluten und prozentualen Selbstbehaltstufe zu trennen ist, nur allgemeine Krankenhausleistungen versichert haben, zusätzlich zu Doppelbuchstabe aa Unterbringung im Zweibettzimmer und wahlärztliche Behandlung versichert haben, zusätzlich zu Doppelbuchstabe aa Unterbringung im Einbettzimmer und wahlärztliche Behandlung versichert haben oder zusätzlich zu Doppelbuchstabe aa Unterbringung im Einbettzimmer, wahlärztliche Behandlung und Ersatzkrankenhaustagegeld bei Nichtinanspruchnahme des Einbettzimmers versichert haben, für die Kostenerstattung für Zahnbehandlung und Zahnersatz die abgegrenzten Rechnungsbeträge und die abgegrenzten Erstattungsbeträge, jeweils getrennt nach Zahnbehandlung und Zahnersatz einschließlich Kieferorthopädie sowie zusätzlich getrennt nach jeder absoluten und prozentualen Selbstbehaltstufe, für das Krankentagegeld die abgegrenzte Anzahl der Leistungstage, jeweils getrennt nach der Karenzzeit, für die Pflegekosten die abgegrenzte Anzahl der Pflegefälle, die abgegrenzte Anzahl der Pflegetage, die abgegrenzten Rechnungsbeträge und die abgegrenzten Erstattungsbeträge jeweils getrennt nach ambulanten und stationären Leistungen sowie zusätzlich getrennt nach jeder Pflegestufe, für die Pflegetagegelder die abgegrenzte Anzahl der Pflegefälle und die abgegrenzte Anzahl der Pflegetage.
+a) die Anzahl der zu Beginn des Kalenderjahres versicherten natürlichen Personen der Krankenversicherung einschließlich der Pflegekrankenversicherung des Unternehmens und die zugehörigen Abgänge durch Tod, jeweils getrennt nach erreichtem Einzelalter und Geschlecht, wobei die Krankenversicherungen der Beihilfeberechtigten gesondert zu erfassen sind,
+
+b) die Anzahl der zu Beginn des Kalenderjahres versicherten natürlichen Personen in den Tarifen der substitutiven Krankenversicherung des Unternehmens und die zugehörigen Abgänge durch Stornierungen, jeweils getrennt für die Beihilfevollversicherung, für die sonstige Vollversicherung, für die Krankentagegeldversicherung und für die Pflegekrankenversicherung sowie zusätzlich getrennt nach erreichtem Einzelalter und Geschlecht;
+
+2. aus allen Tarifen der substitutiven Krankenversicherung, jeweils getrennt nach Einzelalter und Geschlecht, unter Eliminierung der Werte der Neuzugänge der letzten drei Kalenderjahre und unter Eliminierung der Werte der Personen, deren Versicherung zum Zeitpunkt der Erfassung ruht:
+
+a) die Anzahl der versicherten Personen in dem Tarif,
+
+b) für die Kostenerstattung für ambulante Heilbehandlungen die abgegrenzten Rechnungsbeträge und die abgegrenzten Erstattungsbeträge, jeweils getrennt nach jeder absoluten und prozentualen Selbstbehaltstufe,
+
+c) für die Kostenerstattung für stationäre Heilbehandlung die abgegrenzten Rechnungsbeträge und die abgegrenzten Erstattungsbeträge, jeweils getrennt für Versicherte, die
+
+aa) nur allgemeine Krankenhausleistungen versichert haben,
+
+bb) zusätzlich zu Doppelbuchstabe aa Unterbringung im Zweibettzimmer und wahlärztliche Behandlung versichert haben,
+
+cc) zusätzlich zu Doppelbuchstabe aa Unterbringung im Einbettzimmer und wahlärztliche Behandlung versichert haben oder
+
+dd) zusätzlich zu Doppelbuchstabe aa Unterbringung im Einbettzimmer, wahlärztliche Behandlung und Ersatzkrankenhaustagegeld bei Nichtinanspruchnahme des Einbettzimmers versichert haben,
+
+wobei außerdem nach jeder absoluten und prozentualen Selbstbehaltstufe zu trennen ist,
+
+d) für die Kostenerstattung für Zahnbehandlung und Zahnersatz die abgegrenzten Rechnungsbeträge und die abgegrenzten Erstattungsbeträge, jeweils getrennt nach Zahnbehandlung und Zahnersatz einschließlich Kieferorthopädie sowie zusätzlich getrennt nach jeder absoluten und prozentualen Selbstbehaltstufe,
+
+e) für das Krankentagegeld die abgegrenzte Anzahl der Leistungstage, jeweils getrennt nach der Karenzzeit,
+
+f) für die Pflegekosten die abgegrenzte Anzahl der Pflegefälle, die abgegrenzte Anzahl der Pflegetage, die abgegrenzten Rechnungsbeträge und die abgegrenzten Erstattungsbeträge jeweils getrennt nach ambulanten und stationären Leistungen sowie zusätzlich getrennt nach jeder Pflegestufe,
+
+g) für die Pflegetagegelder die abgegrenzte Anzahl der Pflegefälle und die abgegrenzte Anzahl der Pflegetage.
+
+Bei den Rechnungs- und Erstattungsbeträgen sind die Leistungen wegen Schwangerschaft und Mutterschaft jeweils getrennt auszuweisen; Entsprechendes gilt für die Leistungstage.
 
 (2) Die Bundesanstalt gibt innerhalb der ersten zwei Monate eines jeden Kalenderjahres den Versicherern bekannt, für welche Tarife die Daten nach Absatz 1 bis spätestens vier Monate nach Ende des Kalenderjahres mitzuteilen sind. Erfolgt in einem Jahr keine Bekanntmachung der mitteilungspflichtigen Daten, so sind die Daten für die Tarife mitzuteilen, die im vorangegangenen Kalenderjahr mitzuteilen waren.
 
@@ -309,6 +359,8 @@ Als Leistungen wegen Schwangerschaft und Mutterschaft sind diejenigen Leistungen
 1. in dem Zeitraum anfallen, der acht Monate vor einer Geburt beginnt und einen Monat nach einer Geburt endet;
 
 2. auf Grund des § 192 Absatz 5 Satz 2 des Versicherungsvertragsgesetzes erbracht werden in den dort maßgeblichen Zeiträumen.
+
+Davon ausgenommen sind Leistungen, für die das Versicherungsunternehmen nachweisen kann, dass sie nicht im Zusammenhang mit Schwangerschaft und Mutterschaft gestanden haben.
 
 ### § 26 — Ausnahmevorschrift
 
@@ -332,7 +384,11 @@ Diese Verordnung findet mit Ausnahme der Regelung der § 5 Absatz 2, § 14 Absat
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
-### Anlage 1 — (zu § 10 Absatz 5, § 11 Absatz 2 und § 13 Absatz 5)
+### Anlage 1 — (zu § 10 Absatz 5, § 11 Absatz 2 und § 13 Absatz 5) Prämienberechnung nach § 10 Absatz 5, § 11 Absatz 2 und § 13 Absatz 5
+
+(Fundstelle: BGBl. I 2016,790 - 791)
+
+A. Prämienberechnung des Neuzugangs
 
 x = Alter
 
@@ -356,23 +412,54 @@ i = Rechnungszinsfuß
 
 Diskontierungsfaktor:
 
+[Abbildung: siehe amtliche Fassung]
+
 Ausscheideordnung:
+
+lx+1 = lx ·(1 – qx – wx )
 
 Diskontierte Lebende:
 
+Dx = lx · vx
+
 Rentenbarwert:
+
+[Abbildung: siehe amtliche Fassung]
 
 Leistungsbarwert:
 
+[Abbildung: siehe amtliche Fassung]
+
 Jährliche Nettoprämie:
+
+[Abbildung: siehe amtliche Fassung]
 
 Jährliche gezillmerte Bruttoprämie:
 
+[Abbildung: siehe amtliche Fassung]
+
+B. Prämienberechnung bei Prämienanpassungen und Umstufungen
+
+Die Rechnungsgrundlagen, die vor dem Zeitpunkt der Prämienanpassung gegolten haben, werden mit einem hochgestellten „a“ gekennzeichnet.
+
+| [Abbildung: siehe amtliche Fassung] | = einmalige Sanierungs- oder unmittelbare Abschlusskosten, gemessen im Mehrfachen der Differenz zwischen neuer und alter Jahresprämie des bereits Versicherten |
+| --- | --- |
+| u | = erreichtes Alter zum Zeitpunkt der Prämienanpassung |
+| [Abbildung: siehe amtliche Fassung] | = bisher gezahlte Prämie |
+
 Jährliche Bruttoprämie eines u-jährigen Versicherten nach der Prämienanpassung:
+
+[Abbildung: siehe amtliche Fassung]
 
 mit
 
-Der Ausdruck für
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+Der Ausdruck für [Abbildung: siehe amtliche Fassung] ändert sich entsprechend, wenn
 
 – ein Kostenzuschlagssystem nach § 8 Absatz 4 Satz 4 verwendet wird,
 
@@ -382,7 +469,13 @@ Der Ausdruck für
 
 – eine andere Formel für die Berechnung der Prämie des Neuzugangs nach § 10 Absatz 5 verwendet wird.
 
-### Anlage 2 — (zu § 15 Absatz 2 und 3)
+Interpolationen der Rechenwerte auf den Zeitpunkt der Prämienanpassung oder der Umstufung sind zulässig.
+
+### Anlage 2 — (zu § 15 Absatz 2 und 3) Berechnung des Grundkopfschadens und der erforderlichen Versicherungsleistungen nach § 15 Absatz 2 und 3
+
+(Fundstelle: BGBl. I 2016, 792)
+
+A. Tatsächlicher Grundkopfschaden eines Beobachtungsjahres
 
 S = abgegrenzter Schaden der Beobachtungseinheit im Beobachtungszeitraum abzüglich der Nettorisikozuschläge und einschließlich der geschlechtsunabhängig verteilten Leistungen wegen Schwangerschaft und Mutterschaft
 
@@ -392,10 +485,22 @@ kx = rechnungsmäßiger Profilwert für das Alter x
 
 Tatsächlicher Grundkopfschaden:
 
+[Abbildung: siehe amtliche Fassung]
+
+Dabei wird über alle Alter x der Beobachtungseinheit summiert. Die Wirkungen von Wartezeit und Selektion sind ausreichend zu berücksichtigen.
+
+B. Verfahren zur Berechnung der erforderlichen Versicherungsleistungen
+
 t − 2, t − 1, t = die letzten drei Beobachtungszeiträume
 
 Gt−2, Gt−1, Gt = tatsächliche Grundkopfschäden gemäß Abschnitt A, umgerechnet auf das Leistungsversprechen, das zum Extrapolationszeitpunkt gültig sein wird, und unter Zugrundelegung der aktuellen rechnungsmäßigen Profile
 
 Extrapolierter Grundkopfschaden:
 
+[Abbildung: siehe amtliche Fassung]
+
 Erforderliche Versicherungsleistungen:
+
+[Abbildung: siehe amtliche Fassung]
+
+mit Lx und kx gemäß Abschnitt A und Summation über alle Alter x.

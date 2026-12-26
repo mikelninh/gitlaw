@@ -3,11 +3,11 @@
 **Abkürzung:** DiätenG
 **Ausfertigungsdatum:** 1968-05-03
 **Stand:** Zuletzt geändert durch Art. VIII G v. 18.2.1977 I 297
+**Hinweis:** Dieses Gesetz wurde mit Einschränkung aufgeh. durch Art. I § 46 Abs. 1 Satz 2 G v. 18.2.1977 I 297
 
 ---
 
-## Erster Abschnitt: Aufwandsentschädigung, Alters-
-und Hinterbliebenenversorgung, Unfallversicherung
+## Erster Abschnitt: Aufwandsentschädigung, Alters- und Hinterbliebenenversorgung, Unfallversicherung
 
 ### § 1
 
@@ -43,6 +43,8 @@ Für die Mitglieder des Bundestages wird eine Alters- und Hinterbliebenenversorg
 
 3. das fünfundfünfzigste Lebensjahr vollendet und dem Bundestag mindestens sechzehn Jahre oder während der ganzen Dauer von vier Wahlperioden angehört haben.
 
+Eine Mitgliedschaft zum Bundestag von mehr als einem halben Jahr gilt als volles Jahr.
+
 (2) Bei einem späteren Wiedereintritt in den Bundestag ruht der Anspruch auf Ruhegeld für die Dauer der Mitgliedschaft.
 
 ### § 6
@@ -56,6 +58,8 @@ Scheidet ein Mitglied aus dem Bundestag aus, so ist der Austritt aus der Altersv
 (2) Das Ruhegeld wird vom ersten des auf das anspruchsbegründende Ereignis folgenden Monats bis zum Ablauf des Monats gewährt, in dem der Berechtigte stirbt.
 
 (3) Der Anspruch auf Ruhegeld ruht während der Zeit, für die nach § 2 ein Anspruch auf Aufwandsentschädigung besteht.
+
+(4) Leistungen aus der Alters- und Hinterbliebenenversorgung nach diesem Gesetz sind ausgeschlossen, wenn das Mitglied die Mitgliedschaft im Bundestag auf Grund des § 16 Abs. 2 Nr. 2 oder 3 des Bundeswahlgesetzes verliert oder, falls es dem Bundestag noch angehört hätte, verlieren würde. Eigene Beiträge werden jedoch zinslos erstattet.
 
 > § 7 Abs. 4 Satz 1: IdF d. Art. 4 Buchst. b G v. 24.6.1975 I 1593 mWv 3.7.1975; Kursivdruck vgl. jetzt § 15 Abs. 2 Nr. 2, 3 G v. 7.5.1956 111-1
 
@@ -99,8 +103,7 @@ Die Mitglieder des Bundestages werden gegen Unfall versichert. Sie können schri
 
 Der Präsident kann in besonderen Fällen Mitgliedern des Bundestages einmalige Unterstützungen, ausgeschiedenen Mitgliedern und ihren Hinterbliebenen einmalige Unterstützungen und laufende Unterhaltszuschüsse gewähren.
 
-## Zweiter Abschnitt: Unkosten- und Tagegeldpauschale
-sowie Reisekosten
+## Zweiter Abschnitt: Unkosten- und Tagegeldpauschale sowie Reisekosten
 
 ### § 13
 
@@ -130,6 +133,8 @@ Bezieht ein Mitglied des Bundestages an einem Tag, an dem es sich in die Anwesen
 
 ### § 17
 
+(1) Die Mitglieder des Bundestages haben das Recht auf freie Benutzung aller Verkehrsmittel der Deutschen Bundesbahn und der Deutschen Bundespost. Benutzen sie in Ausübung des Mandats innerhalb des Bundesgebietes Flugzeuge oder Schlafwagen, so werden die Kosten gegen Nachweis erstattet. Die Rechte nach den Sätzen 1 und 2 entstehen mit der Annahme der Wahl und erlöschen vierzehn Tage nach dem Ablauf der Wahlperiode. Im Falle der Auflösung des Bundestages stehen den Mitgliedern diese Rechte bis zum Ablauf des vierzehnten Tages nach der Neuwahl zu. Der Präsident, seine Stellvertreter, die Mitglieder und die stellvertretenden Mitglieder der gemäß den Artikeln 45 und 45a des Grundgesetzes eingesetzten Ausschüsse haben diese Rechte bis zum Ablauf des vierzehnten Tages nach dem Zusammentritt des neuen Bundestages.
+
 (2) Für die Dauer der Berechtigung zur Freifahrt darf ein Mitglied des Bundestages die Erstattung von Fahrkosten der Deutschen Bundesbahn und der Deutschen Bundespost für Reisen innerhalb des Bundesgebietes von anderer Seite nicht annehmen. Das gleiche gilt, wenn Kosten für die Benutzung von Flugzeugen oder Schlafwagen nach Absatz 1 erstattet werden.
 
 (3) Die Benutzung von Dienstkraftfahrzeugen durch Mitglieder des Bundestages wird durch den Ältestenrat geregelt.
@@ -143,6 +148,10 @@ Mit dem Reisekostenpauschale sind, unbeschadet der in § 17 Abs. 1 und § 19 get
 ### § 19
 
 (1) Dienstreisen von Mitgliedern des Bundestages bedürfen der vorherigen Zustimmung des Präsidenten.
+
+(2) Bei Inlandsdienstreisen gelten die Tagegelder durch das Tagegeldpauschale als abgegolten. Die Mitglieder erhalten jedoch in entsprechender Anwendung des § 10 des Bundesreisekostengesetzes vom 20. März 1965 (Bundesgesetzbl. I S. 133) Übernachtungsgeld nach Stufe E.
+
+(3) Bei Auslandsdienstreisen erhalten die Mitglieder Tagegelder in Höhe der Stufe E der Sonderbestimmungen für Auslandsdienstreisen der Beamten sowie die Fahrkosten I. Klasse von der Bundesgrenze bis zum Tagungsort und zurück. Für die Mitglieder der Beratenden Versammlung des Europarates und der Versammlung der Westeuropäischen Union setzt der Ältestenrat des Bundestages die Reisekostenvergütung fest.
 
 (4) Weist ein Mitglied des Bundestages anläßlich einer auswärtigen amtlichen Tätigkeit einen außergewöhnlichen Aufwand nach, der aus dem Übernachtungsgeld nicht gedeckt werden kann, so wird eine Entschädigung in Höhe des unvermeidbaren Mehrbetrages gewährt.
 

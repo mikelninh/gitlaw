@@ -1,6 +1,4 @@
-# Gesetz zu dem Abkommen vom 3. Februar 1977 zwischen der Bundesrepublik
-Deutschland und der Französischen Republik über die gegenseitige Hilfeleistung
-bei Katastrophen oder schweren Unglücksfällen
+# Gesetz zu dem Abkommen vom 3. Februar 1977 zwischen der Bundesrepublik Deutschland und der Französischen Republik über die gegenseitige Hilfeleistung bei Katastrophen oder schweren Unglücksfällen
 
 **Abkürzung:** KatHiLAbkFRAG
 **Ausfertigungsdatum:** 1980-01-14

@@ -1,5 +1,4 @@
-# Anordnung zur Übertragung disziplinarrechtlicher Befugnisse im Bereich
-der Deutschen Post AG
+# Anordnung zur Übertragung disziplinarrechtlicher Befugnisse im Bereich der Deutschen Post AG
 
 **Abkürzung:** DeutschePostAGDiszAnO 1995-11
 **Ausfertigungsdatum:** 1995-11-30
@@ -19,3 +18,5 @@ Die Disziplinarbefugnisse der obersten Dienstbehörde in Verfahren gegen Ruhesta
 Diese Anordnung tritt am 1. Januar 1996 in Kraft.
 
 ### Schlußformel
+
+Deutsche Post AG

@@ -2,7 +2,7 @@
 
 **Abkürzung:** KFV
 **Ausfertigungsdatum:** 2025-07-22
-**Stand:** V aufgeh. durch § 8 dieser V mWv 26.7.2028
+**Hinweis:** V aufgeh. durch § 8 dieser V mWv 26.7.2028
 
 ---
 
@@ -22,7 +22,13 @@ Abweichend von § 15 Absatz 5 Satz 1 der Binnenschiffspersonalverordnung berecht
 
 1. das Unionsbefähigungszeugnis über die Befähigung als Matrose oder Matrosin nach der Binnenschiffspersonalverordnung oder nach den Rechtsvorschriften der anderen Mitgliedsstaaten der Europäischen Union zur Umsetzung der Richtlinie (EU) 2017/2397 besitzen und
 
-2. eine Fahrzeit von a)mindestens 360 Tagen nachweisen oderb)mindestens 120 Tagen nachweisen, sofern zusätzlich eine als Mitglied einer Decksmannschaft auf einem Seeschiff erworbene Berufserfahrung von mindestens 330 Tagen nachgewiesen ist. mindestens 360 Tagen nachweisen oder mindestens 120 Tagen nachweisen, sofern zusätzlich eine als Mitglied einer Decksmannschaft auf einem Seeschiff erworbene Berufserfahrung von mindestens 330 Tagen nachgewiesen ist.
+2. eine Fahrzeit von
+
+a) mindestens 360 Tagen nachweisen oder
+
+b) mindestens 120 Tagen nachweisen, sofern zusätzlich eine als Mitglied einer Decksmannschaft auf einem Seeschiff erworbene Berufserfahrung von mindestens 330 Tagen nachgewiesen ist.
+
+Die Voraussetzungen nach § 39 Absatz 1 Nummer 1 bis 3 der Binnenschiffspersonalverordnung sind zu erfüllen.
 
 ### § 3 — Abweichende Regelungen zur behördlichen Befähigungsprüfung zum Erwerb des Kleinschifferzeugnisses
 
@@ -35,6 +41,8 @@ Abweichend von § 15 Absatz 5 Satz 1 der Binnenschiffspersonalverordnung berecht
 (4) Abweichend von § 38 Absatz 1 der Binnenschiffspersonalverordnung ist bei der Erweiterung des Kleinschifferzeugnisses für kleine Fahrgastschiffe zu einem Unionspatent nur die praktische Prüfung entsprechend den Vorgaben der Anlage 10 zur Binnenschiffspersonalverordnung abzulegen.
 
 ### § 4 — Abweichende Regelung zur Erteilung des Kleinschifferzeugnisses
+
+Abweichend von § 78 Absatz 3 Nummer 5 der Binnenschiffspersonalverordnung ist das Kleinschifferzeugnis für kleine Fahrgastschiffe nach dem Muster in Anlage 27 zur Binnenschiffspersonalverordnung in der Weise zu erteilen, dass unter der Anweisung Nummer 12 die Angabe „gilt für Fahrgastschiffe L < 35 Meter und ≤ 150 zugelassene Fahrgäste; gilt nicht auf dem Rhein“ einzutragen ist.
 
 ### § 5 — Besatzungsvorschriften für Fahrgastschiffe mit einer Länge von weniger als 35 Metern
 

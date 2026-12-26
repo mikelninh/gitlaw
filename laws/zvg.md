@@ -2,7 +2,7 @@
 
 **Abkürzung:** ZVG
 **Ausfertigungsdatum:** 1897-03-24
-**Stand:** Zuletzt geändert durch Art. 1 G v. 24.10.2024 I Nr. 329
+**Stand:** Zuletzt geändert durch Art. 5 G v. 20.5.2026 I Nr. 152
 
 ---
 
@@ -192,8 +192,7 @@ Ist die Zwangsversteigerung wegen des Anspruchs aus einem eingetragenen Recht an
 
 (2) Der Gläubiger, dessen Beitritt zugelassen ist, hat dieselben Rechte, wie wenn auf seinen Antrag die Versteigerung angeordnet wäre.
 
-## II.: Aufhebung und einstweilige
-Einstellung des Verfahrens
+## II.: Aufhebung und einstweilige Einstellung des Verfahrens
 
 ### § 28
 
@@ -248,6 +247,8 @@ War das Verfahren gemäß § 30a einstweilen eingestellt, so kann es auf Grund d
 3. durch die Versteigerung die Durchführung eines vorgelegten Insolvenzplans gefährdet würde oder
 
 4. in sonstiger Weise durch die Versteigerung die angemessene Verwertung der Insolvenzmasse wesentlich erschwert würde.
+
+Der Antrag ist abzulehnen, wenn die einstweilige Einstellung dem Gläubiger unter Berücksichtigung seiner wirtschaftlichen Verhältnisse nicht zuzumuten ist.
 
 (2) Hat der Schuldner einen Insolvenzplan vorgelegt und ist dieser nicht nach § 231 der Insolvenzordnung zurückgewiesen worden, so ist die Zwangsversteigerung auf Antrag des Schuldners unter den Voraussetzungen des Absatzes 1 Satz 1 Nr. 3, Satz 2 einstweilen einzustellen.
 
@@ -373,8 +374,7 @@ Die Terminsbestimmung muß enthalten:
 
 (2) Das gleiche gilt, wenn nicht vier Wochen vor dem Termin dem Schuldner ein Beschluß, auf Grund dessen die Versteigerung erfolgen kann, und allen Beteiligten, die schon zur Zeit der Anberaumung des Termins dem Gericht bekannt waren, die Terminsbestimmung zugestellt ist, es sei denn, daß derjenige, in Ansehung dessen die Frist nicht eingehalten ist, das Verfahren genehmigt.
 
-## IV.: Geringstes Gebot
-Versteigerungsbedingungen
+## IV.: Geringstes Gebot Versteigerungsbedingungen
 
 ### § 44
 
@@ -518,6 +518,8 @@ Das Gericht kann schon vor dem Versteigerungstermin Erörterungen der Beteiligte
 
 ### § 65
 
+(1) Das Gericht kann auf Antrag anordnen, daß eine Forderung oder eine bewegliche Sache von der Versteigerung des Grundstücks ausgeschlossen und besonders versteigert werden soll. Auf Antrag kann auch eine andere Art der Verwertung angeordnet, insbesondere zur Einziehung einer Forderung ein Vertreter bestellt oder die Forderung einem Beteiligten mit dessen Zustimmung an Zahlungs Statt überwiesen werden. Die Vorschriften der §§ 817, 820, 835 der Zivilprozeßordnung finden entsprechende Anwendung. Der Erlös ist zu hinterlegen.
+
 (2) Die besondere Versteigerung oder die anderweitige Verwertung ist nur zulässig, wenn das geringste Gebot erreicht ist.
 
 ## V.: Versteigerung
@@ -550,7 +552,7 @@ Das Gericht kann schon vor dem Versteigerungstermin Erörterungen der Beteiligte
 
 (1) Eine Sicherheitsleistung durch Barzahlung ist ausgeschlossen.
 
-(2) Zur Sicherheitsleistung sind Bundesbankschecks und Verrechnungsschecks geeignet, die frühestens am dritten Werktag vor dem Versteigerungstermin ausgestellt worden sind. Dies gilt nur, wenn sie von einem im Geltungsbereich dieses Gesetzes zum Betreiben von Bankgeschäften berechtigten Kreditinstitut oder der Bundesbank ausgestellt und im Inland zahlbar sind. Als berechtigt im Sinne dieser Vorschrift gelten Kreditinstitute, die in der Liste der zugelassenen Kreditinstitute gemäß Artikel 3 Abs. 7 und Artikel 10 Abs. 2 der Richtlinie 77/780/EWG des Rates vom 12. Dezember 1977 zur Koordinierung der Rechts- und Verwaltungsvorschriften über die Aufnahme und Ausübung der Tätigkeit der Kreditinstitute (ABl. EG Nr. L 322 S. 30) aufgeführt sind.
+(2) Die Sicherheitsleistung kann durch Übergabe von Verrechnungsschecks bewirkt werden, die frühestens am dritten Werktag vor dem Versteigerungstermin ausgestellt worden sind. Die Schecks müssen von einem Kreditinstitut, das in dem Institutsregister nach § 32 Absatz 5 Satz 1 des Kreditwesengesetzes aufgeführt ist, oder der Bundesbank ausgestellt und im Inland zahlbar sein.
 
 (3) Als Sicherheitsleistung ist eine unbefristete, unbedingte und selbstschuldnerische Bürgschaft eines Kreditinstituts im Sinne des Absatzes 2 zuzulassen, wenn die Verpflichtung aus der Bürgschaft im Inland zu erfüllen ist. Dies gilt nicht für Gebote des Schuldners oder eines neu eingetretenen Eigentümers.
 
@@ -769,6 +771,8 @@ Der Zuschlag wird mit der Verkündung wirksam.
 3. den geltenden Vorschriften zu Umgang, Nutzung und Bewirtschaftung nicht entspricht oder
 
 4. nicht angemessen genutzt wird.
+
+Liegt ein Antrag im Zeitpunkt der Bestimmung des Versteigerungstermins vor, so ist dies in der Terminsbestimmung anzugeben.
 
 (3) Die gerichtliche Verwaltung darf ab Erteilung des Zuschlags angeordnet werden. Sie ist aufzuheben, wenn der Teilungsplan durch Forderungsübertragung ausgeführt ist und
 
@@ -1274,8 +1278,7 @@ Die Vorschriften der §§ 143 bis 145 über die außergerichtliche Verteilung fi
 
 (4) Im übrigen finden auf die Aufhebung des Verfahrens die Vorschriften der §§ 28, 29, 32, 34 entsprechende Anwendung.
 
-## Erster Titel: Zwangsversteigerung von
-Schiffen und Schiffsbauwerken
+## Erster Titel: Zwangsversteigerung von Schiffen und Schiffsbauwerken
 
 ### § 162
 
@@ -1377,8 +1380,7 @@ Für die Zwangsversteigerung eines Schiffs, das mit einer Schiffshypothek in aus
 
 (5) Die Vorschriften der §§ 165, 166, 168 Abs. 1 und 3, §§ 169a, 170 Absatz 1 und 3 sind anzuwenden. Die vom Gericht angeordnete Überwachung und Verwahrung des Schiffs darf erst aufgehoben und das Schiff dem Ersteher erst übergeben werden, wenn die Berichtigung des Meistgebots oder die Einwilligung der Beteiligten nachgewiesen wird.
 
-## Zweiter Titel: Zwangsversteigerung von
-Luftfahrzeugen
+## Zweiter Titel: Zwangsversteigerung von Luftfahrzeugen
 
 ### § 171a
 
@@ -1458,8 +1460,7 @@ Die Beschwerde gegen die Erteilung des Zuschlags ist binnen sechs Monaten einzul
 
 Erlischt durch den Zuschlag das Recht zum Besitz eines Luftfahrzeugs auf Grund eines für einen Zeitraum von sechs oder mehr Monaten abgeschlossenen Mietvertrages, so gelten die Vorschriften über den Ersatz für einen Nießbrauch entsprechend.
 
-## Dritter Abschnitt: Zwangsversteigerung und
-Zwangsverwaltung in besonderen Fällen
+## Dritter Abschnitt: Zwangsversteigerung und Zwangsverwaltung in besonderen Fällen
 
 ### § 172
 

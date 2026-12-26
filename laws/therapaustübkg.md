@@ -1,5 +1,4 @@
-# Gesetz zu dem Europäischen Übereinkommen vom 15. Dezember 1958 über den
-Austausch therapeutischer Substanzen menschlichen Ursprungs
+# Gesetz zu dem Europäischen Übereinkommen vom 15. Dezember 1958 über den Austausch therapeutischer Substanzen menschlichen Ursprungs
 
 **Abkürzung:** TherapAustÜbkG
 **Ausfertigungsdatum:** 1962-10-03

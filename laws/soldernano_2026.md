@@ -2,7 +2,7 @@
 
 **Abkürzung:** SoldErnAnO 2026
 **Ausfertigungsdatum:** 2025-12-12
-**Stand:** Ersetzt AnO 51-1-13-10 v. 22.9.2015 I 1597 (SoldErnAnO 2015)
+**Hinweis:** Ersetzt AnO 51-1-13-10 v. 22.9.2015 I 1597 (SoldErnAnO 2015)
 
 ---
 
@@ -67,3 +67,5 @@ Für laufende Entlassungsverfahren verbleibt die Zuständigkeit bei der Stelle, 
 (2) Gleichzeitig wird die Anordnung über die Ernennung und Entlassung von Soldatinnen und Soldaten und die Ernennung von Reservistinnen und Reservisten vom 22. September 2015 (BGBl. I S. 1597) aufgehoben.
 
 ### Schlussformel
+
+Der Bundesminister der Verteidigung

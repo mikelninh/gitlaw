@@ -16,7 +16,11 @@
 
 Die Bibliothek hat die Aufgabe,
 
-1. a)die ab 1913 in Deutschland veröffentlichten Medienwerke und b)die ab 1913 im Ausland veröffentlichten deutschsprachigen Medienwerke, Übersetzungen deutschsprachiger Medienwerke in andere Sprachen und fremdsprachigen Medienwerke über Deutschland die ab 1913 in Deutschland veröffentlichten Medienwerke und die ab 1913 im Ausland veröffentlichten deutschsprachigen Medienwerke, Übersetzungen deutschsprachiger Medienwerke in andere Sprachen und fremdsprachigen Medienwerke über Deutschland im Original zu sammeln, zu inventarisieren, zu erschließen und bibliografisch zu verzeichnen, auf Dauer zu sichern und für die Allgemeinheit nutzbar zu machen sowie zentrale bibliothekarische und nationalbibliografische Dienste zu leisten,
+1. a) die ab 1913 in Deutschland veröffentlichten Medienwerke und
+
+b) die ab 1913 im Ausland veröffentlichten deutschsprachigen Medienwerke, Übersetzungen deutschsprachiger Medienwerke in andere Sprachen und fremdsprachigen Medienwerke über Deutschland
+
+im Original zu sammeln, zu inventarisieren, zu erschließen und bibliografisch zu verzeichnen, auf Dauer zu sichern und für die Allgemeinheit nutzbar zu machen sowie zentrale bibliothekarische und nationalbibliografische Dienste zu leisten,
 
 2. das Deutsche Exilarchiv 1933 - 1945, die Anne-Frank-Shoah-Bibliothek sowie das Deutsche Buch- und Schriftmuseum zu betreiben,
 
@@ -61,6 +65,8 @@ Organe der Bibliothek sind
 3. der Börsenverein des Deutschen Buchhandels entsendet drei Personen;
 
 4. die Deutsche Forschungsgemeinschaft, der Deutsche Musikverlegerverband, der Bundesverband der Phonographischen Wirtschaft, die Stadt Frankfurt am Main sowie die Stadt Leipzig entsenden jeweils eine Person.
+
+Für jedes Mitglied soll eine Stellvertreterin oder ein Stellvertreter bestellt werden.
 
 (2) Den Vorsitz führt ein von der Bundesregierung entsandtes und der für Kultur und Medien zuständigen obersten Bundesbehörde angehörendes Mitglied.
 

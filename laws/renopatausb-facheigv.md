@@ -1,6 +1,4 @@
-# Verordnung über die fachliche Eignung für die Berufsausbildung der
-Fachangestellten in Rechtsanwalt- und Patentanwaltschaft, Notariat und bei
-Rechtsbeiständen
+# Verordnung über die fachliche Eignung für die Berufsausbildung der Fachangestellten in Rechtsanwalt- und Patentanwaltschaft, Notariat und bei Rechtsbeiständen
 
 **Abkürzung:** ReNoPatAusb-FachEigV
 **Ausfertigungsdatum:** 2005-07-21

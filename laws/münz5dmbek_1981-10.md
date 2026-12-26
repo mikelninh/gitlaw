@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5
-Deutschen Mark (Gedenkmünze Carl Reichsfreiherr vom und zum Stein)
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5 Deutschen Mark (Gedenkmünze Carl Reichsfreiherr vom und zum Stein)
 
 **Abkürzung:** Münz5DMBek 1981-10
 **Ausfertigungsdatum:** 1981-10-14
@@ -18,11 +17,21 @@ Deutschen Mark (Gedenkmünze Carl Reichsfreiherr vom und zum Stein)
 
 (5) Die Bildseite zeigt das Porträt des Staatsmannes und die Umschrift:
 
+"CARL REICHSFREIHERR VOM STEIN
+
+1757-1831".
+
 (6) Die Wertseite trägt einen Adler und die Umschrift:
+
+"BUNDESREPUBLIK DEUTSCHLAND
+
+5 DEUTSCHE MARK 1981".
 
 (7) Die in "19" und "81" geteilte Jahreszahl ist beiderseits der Wertziffer 5 angebracht. Das Münzzeichen "G" der Staatlichen Münze Karlsruhe befindet sich rechts hinter dem Wort "MARK".
 
 (8) Der glatte Münzrand enthält die vertiefte Inschrift:
+
+"ICH HABE NUR EIN VATERLAND - DEUTSCHLAND".
 
 (9) Zwischen Ende und Anfang der Randschrift ist eine Arabeske eingeprägt.
 
@@ -32,4 +41,10 @@ Deutschen Mark (Gedenkmünze Carl Reichsfreiherr vom und zum Stein)
 
 ### Schlußformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Inhalt: nicht darstellbare Abbildung)
+
+Fundstelle: BGBl I 1981, 1139

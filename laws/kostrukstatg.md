@@ -30,7 +30,11 @@
 
 (1) Die Kostenstrukturerhebungen nach § 1 erfassen folgende Tatbestände:
 
-1. den Wert a)der steuerlichen und wirtschaftlichen Einnahmen,b)der Bruttoinvestitionen in Sachanlagen; der steuerlichen und wirtschaftlichen Einnahmen, der Bruttoinvestitionen in Sachanlagen;
+1. den Wert
+
+a) der steuerlichen und wirtschaftlichen Einnahmen,
+
+b) der Bruttoinvestitionen in Sachanlagen;
 
 2. die Kosten, untergliedert nach Kostenarten;
 

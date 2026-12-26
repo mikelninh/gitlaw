@@ -1,5 +1,4 @@
-# Anordnung des Bundespräsidenten über die Festsetzung von
-Amtsbezeichnungen
+# Anordnung des Bundespräsidenten über die Festsetzung von Amtsbezeichnungen
 
 **Abkürzung:** BPräsAmtsbezAnO 1968
 **Ausfertigungsdatum:** 1968-07-15

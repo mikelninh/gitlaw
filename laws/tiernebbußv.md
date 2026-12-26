@@ -10,17 +10,43 @@
 
 Ordnungswidrig im Sinne des § 14 Abs. 1 Nr. 9 des Tierische Nebenprodukte-Beseitigungsgesetzes handelt, wer gegen die Verordnung (EG) Nr. 1774/2002 des Europäischen Parlaments und des Rates vom 3. Oktober 2002 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte (ABl. EG Nr. L 273 S. 1), zuletzt geändert durch die Verordnung (EG) Nr. 777/2008 vom 4. August 2008 (ABl. L 207 vom 5.8.2008, S. 9), verstößt, indem er vorsätzlich oder fahrlässig
 
-1. entgegen Artikel 4 Abs. 2 Buchstabe a, b, c oder d als derjenige, der nach § 3 Abs. 1 Satz 3 des Tierische Nebenprodukte-Beseitigungsgesetzes als Dritter beteiligt ist oder dem nach § 3 Abs. 2 Satz 1 des Tierische Nebenprodukte-Beseitigungsgesetzes eine dort genannte Pflicht übertragen worden ist, Material der Kategorie 1 nicht, nicht richtig, nicht vollständig oder nicht rechtzeitiga)beseitigt,b)verbrennt oderc)mitverbrennt, beseitigt, verbrennt oder mitverbrennt,
+1. entgegen Artikel 4 Abs. 2 Buchstabe a, b, c oder d als derjenige, der nach § 3 Abs. 1 Satz 3 des Tierische Nebenprodukte-Beseitigungsgesetzes als Dritter beteiligt ist oder dem nach § 3 Abs. 2 Satz 1 des Tierische Nebenprodukte-Beseitigungsgesetzes eine dort genannte Pflicht übertragen worden ist, Material der Kategorie 1 nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig
+
+a) beseitigt,
+
+b) verbrennt oder
+
+c) mitverbrennt,
 
 1a. entgegen Artikel 4 Absatz 2 Buchstabe b oder Buchstabe c, jeweils in Verbindung mit Anhang VI Kapitel I Buchstabe C Nummer 10 Buchstabe b, als derjenige, der nach § 3 Absatz 1 Satz 3 des Tierische Nebenprodukte-Beseitigungsgesetzes als Dritter beteiligt ist oder dem nach § 3 Absatz 2 Satz 1 des Tierische Nebenprodukte-Beseitigungsgesetzes eine dort genannte Pflicht übertragen worden ist, ein verarbeitetes Erzeugnis nicht, nicht richtig oder nicht vollständig vor dem Verbringen aus dem Verarbeitungsbetrieb kennzeichnet,
 
 2. entgegen Artikel 4 Abs. 3, Artikel 5 Abs. 3 oder Artikel 6 Abs. 3 Material der Kategorie 1, 2 oder 3 zwischenbehandelt oder zwischenlagert,
 
-3. entgegen Artikel 5 Abs. 2 Buchstabe a, b oder c Nr. ii oder iii oder Buchstabe e Nr. i oder ii als derjenige, der nach § 3 Abs. 1 Satz 3 des Tierische Nebenprodukte-Beseitigungsgesetzes als Dritter beteiligt ist oder dem nach § 3 Abs. 2 Satz 1 des Tierische Nebenprodukte-Beseitigungsgesetzes eine dort genannte Pflicht übertragen worden ist, Material der Kategorie 2 nicht, nicht richtig, nicht vollständig oder nicht rechtzeitiga)beseitigt,b)weiterverarbeitet,c)verarbeitet,d)verwendet,e)behandelt oderf)ausbringt, beseitigt, weiterverarbeitet, verarbeitet, verwendet, behandelt oder ausbringt,
+3. entgegen Artikel 5 Abs. 2 Buchstabe a, b oder c Nr. ii oder iii oder Buchstabe e Nr. i oder ii als derjenige, der nach § 3 Abs. 1 Satz 3 des Tierische Nebenprodukte-Beseitigungsgesetzes als Dritter beteiligt ist oder dem nach § 3 Abs. 2 Satz 1 des Tierische Nebenprodukte-Beseitigungsgesetzes eine dort genannte Pflicht übertragen worden ist, Material der Kategorie 2 nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig
+
+a) beseitigt,
+
+b) weiterverarbeitet,
+
+c) verarbeitet,
+
+d) verwendet,
+
+e) behandelt oder
+
+f) ausbringt,
 
 3a. entgegen Artikel 5 Absatz 2 Buchstabe b in Verbindung mit Anhang VI Kapitel I Buchstabe C Nummer 10 Buchstabe b als derjenige, der nach § 3 Absatz 1 Satz 3 des Tierische Nebenprodukte-Beseitigungsgesetzes als Dritter beteiligt ist oder dem nach § 3 Absatz 2 Satz 1 des Tierische Nebenprodukte-Beseitigungsgesetzes eine dort genannte Pflicht übertragen worden ist, ein verarbeitetes Erzeugnis nicht, nicht richtig oder nicht vollständig vor dem Verbringen aus dem Verarbeitungsbetrieb kennzeichnet,
 
-4. entgegen Artikel 6 Abs. 2 Buchstabe a, b, c, d, e oder f als Verfügungsberechtigter Material der Kategorie 3 nicht, nicht richtig, nicht vollständig oder nicht rechtzeitiga)beseitigt,b)verarbeitet,c)aufbereitet oderd)verwendet, beseitigt, verarbeitet, aufbereitet oder verwendet,
+4. entgegen Artikel 6 Abs. 2 Buchstabe a, b, c, d, e oder f als Verfügungsberechtigter Material der Kategorie 3 nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig
+
+a) beseitigt,
+
+b) verarbeitet,
+
+c) aufbereitet oder
+
+d) verwendet,
 
 5. entgegen Artikel 7 Abs. 1 in Verbindung mit Anhang II Kapitel I Nr. 2 als Beförderer ein tierisches Nebenprodukt oder ein verarbeitetes Erzeugnis nicht, nicht richtig oder nicht vollständig kennzeichnet,
 

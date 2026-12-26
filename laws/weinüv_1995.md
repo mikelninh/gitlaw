@@ -3,6 +3,7 @@
 **Abkürzung:** WeinÜV 1995
 **Ausfertigungsdatum:** 1995-05-09
 **Stand:** Neugefasst durch Bek. v. 14.5.2002 I 1624;
+**Status:** Seit 2026-09-02 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

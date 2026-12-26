@@ -12,11 +12,27 @@
 
 (2) "PCB" bezeichnet im Sinne dieser Verordnung
 
-1. die Stoffea)polychlorierte Biphenyle: trichlorierte und höherchlorierte Biphenyle, b)polychlorierte Terphenyle, c)halogenierte Monomethyldiphenylmethane: Monomethyltetrachlordiphenylmethan, Monomethyldichlordiphenylmethan, Monomethyldibromdiphenylmethan, polychlorierte Biphenyle: trichlorierte und höherchlorierte Biphenyle, polychlorierte Terphenyle, halogenierte Monomethyldiphenylmethane: Monomethyltetrachlordiphenylmethan, Monomethyldichlordiphenylmethan, Monomethyldibromdiphenylmethan,
+1. die Stoffe
 
-2. Zubereitungen im Sinne des Chemikaliengesetzes,a)die insgesamt mehr als 50 mg/kg der Stoffe nach Nummer 1 enthalten, b)bei denen der Verdacht besteht, dass sie unter Buchstabe a fallen, solange bis das Gegenteil durch den Abfallerzeuger oder Abfallbesitzer bewiesen ist, die insgesamt mehr als 50 mg/kg der Stoffe nach Nummer 1 enthalten, bei denen der Verdacht besteht, dass sie unter Buchstabe a fallen, solange bis das Gegenteil durch den Abfallerzeuger oder Abfallbesitzer bewiesen ist,
+a) polychlorierte Biphenyle: trichlorierte und höherchlorierte Biphenyle,
 
-3. Erzeugnisse im Sinne des Chemikaliengesetzes,a)die Stoffe nach Nummer 1 zu insgesamt mehr als 50 mg/kg oder Zubereitungen nach Nummer 2 enthalten, b)bei denen der Verdacht besteht, dass sie unter Buchstabe a fallen, solange bis das Gegenteil durch den Abfallerzeuger oder Abfallbesitzer bewiesen ist. die Stoffe nach Nummer 1 zu insgesamt mehr als 50 mg/kg oder Zubereitungen nach Nummer 2 enthalten, bei denen der Verdacht besteht, dass sie unter Buchstabe a fallen, solange bis das Gegenteil durch den Abfallerzeuger oder Abfallbesitzer bewiesen ist. Bei der Beurteilung, ob ein aus mehreren Einzelerzeugnissen zusammengefügtes Erzeugnis unter Buchstabe a fällt, ist das Einzelerzeugnis maßgebend, welches die Stoffe nach Nummer 1 oder Zubereitungen nach Nummer 2 enthält.
+b) polychlorierte Terphenyle,
+
+c) halogenierte Monomethyldiphenylmethane: Monomethyltetrachlordiphenylmethan, Monomethyldichlordiphenylmethan, Monomethyldibromdiphenylmethan,
+
+2. Zubereitungen im Sinne des Chemikaliengesetzes,
+
+a) die insgesamt mehr als 50 mg/kg der Stoffe nach Nummer 1 enthalten,
+
+b) bei denen der Verdacht besteht, dass sie unter Buchstabe a fallen, solange bis das Gegenteil durch den Abfallerzeuger oder Abfallbesitzer bewiesen ist,
+
+3. Erzeugnisse im Sinne des Chemikaliengesetzes,
+
+a) die Stoffe nach Nummer 1 zu insgesamt mehr als 50 mg/kg oder Zubereitungen nach Nummer 2 enthalten,
+
+b) bei denen der Verdacht besteht, dass sie unter Buchstabe a fallen, solange bis das Gegenteil durch den Abfallerzeuger oder Abfallbesitzer bewiesen ist.
+
+Bei der Beurteilung, ob ein aus mehreren Einzelerzeugnissen zusammengefügtes Erzeugnis unter Buchstabe a fällt, ist das Einzelerzeugnis maßgebend, welches die Stoffe nach Nummer 1 oder Zubereitungen nach Nummer 2 enthält.
 
 (3) (weggefallen)
 

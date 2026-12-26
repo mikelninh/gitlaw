@@ -12,11 +12,67 @@ Auf Grund des § 15 Abs. 1 Nr. 2 des Bundesbeamtengesetzes in der Fassung der Be
 
 ### Inhaltsübersicht
 
+| Kapitel 1 |  |  |  |
+| --- | --- | --- | --- |
+|  | Laufbahn und Ausbildung |  |  |
+|  |  | § 1 | Laufbahnämter |
+|  |  | § 2 | Ziel der Ausbildung |
+|  |  | § 3 | Einstellungsbehörden |
+|  |  | § 4 | Einstellungsvoraussetzungen |
+|  |  | § 5 | Ausschreibung, Bewerbung |
+|  |  | § 6 | Auswahlverfahren |
+|  |  | § 7 | Einstellung in den Vorbereitungsdienst |
+|  |  | § 8 | Rechtsstellung während des Vorbereitungsdienstes |
+|  |  | § 9 | Dauer, Verkürzung und Verlängerung des Vorbereitungsdienstes |
+|  |  | § 10 | Urlaub während des Vorbereitungsdienstes |
+|  |  | § 11 | Ausbildungsakte |
+|  |  | § 12 | Gliederung des Vorbereitungsdienstes |
+|  |  | § 13 | Dienstführerschein der Bundeswehr, Einweisungs- und Überprüfungsfahrt, Standortverwaltung |
+|  |  | § 14 | Feuerwehrtechnischer Grundlehrgang |
+|  |  | § 15 | Praktische Ausbildung |
+|  |  | § 16 | Verwaltungslehrgang |
+|  |  | § 17 | Abschlusslehrgang |
+|  |  | § 18 | Ausbildungsleitung, Ausbildungsbeauftragte, Ausbilderinnen und Ausbilder |
+|  |  | § 19 | Leistungsnachweise während der fachtheoretischen Ausbildung |
+|  |  | § 20 | Bewertungen während der praktischen Ausbildung |
+| Kapitel 2 |  |  |  |
+|  | Prüfung |  |  |
+|  |  | § 21 | Prüfungsamt |
+|  |  | § 22 | Prüfungskommission |
+|  |  | § 23 | Laufbahnprüfung |
+|  |  | § 24 | Prüfungsort, Prüfungstermin |
+|  |  | § 25 | Praktische Prüfung |
+|  |  | § 26 | Zulassung zur schriftlichen Prüfung |
+|  |  | § 27 | Schriftliche Prüfung |
+|  |  | § 28 | Zulassung zur mündlichen Prüfung |
+|  |  | § 29 | Mündliche Prüfung |
+|  |  | § 30 | Verhinderung, Rücktritt, Säumnis |
+|  |  | § 31 | Täuschung, Ordnungsverstoß |
+|  |  | § 32 | Bewertung von Prüfungsleistungen |
+|  |  | § 33 | Gesamtergebnis |
+|  |  | § 34 | Zeugnis |
+|  |  | § 35 | Prüfungsakten, Einsichtnahme |
+|  |  | § 36 | Wiederholung |
+| Kapitel 3 |  |  |  |
+|  | Sonstige Vorschriften |  |  |
+|  |  | § 37 | Anderweitige Zuerkennung der Laufbahnbefähigung |
+|  |  | § 38 | Übergangsregelung |
+|  |  | § 39 | Inkrafttreten |
+
 ## Kapitel 1: Laufbahn und Ausbildung
 
 ### § 1 — Laufbahnämter
 
 (1) Die Laufbahn des mittleren feuerwehrtechnischen Dienstes der Bundeswehr umfasst den Vorbereitungsdienst, die Probezeit und alle Ämter dieser Laufbahn.
+
+(2) Die Beamtinnen und Beamten führen in der Laufbahn folgende Dienst- und Amtsbezeichnungen:
+
+| 1. | Brandmeisteranwärterin/ Brandmeisteranwärter | im Vorbereitungsdienst, |
+| --- | --- | --- |
+| 2. | Brandmeisterin zur Anstellung (z. A.)/ Brandmeister zur Anstellung (z. A.) | in der Probezeit bis zur Anstellung, |
+| 3. | Brandmeisterin/ Brandmeister | im Eingangsamt, |
+| 4. | Oberbrandmeisterin/ Oberbrandmeister | im ersten Beförderungsamt und |
+| 5. | Hauptbrandmeisterin/ Hauptbrandmeister | im zweiten Beförderungsamt. |
 
 (3) Die Ämter der Laufbahn sind regelmäßig zu durchlaufen.
 
@@ -54,7 +110,11 @@ In den Vorbereitungsdienst kann eingestellt werden, wer
 
 4. Ablichtungen der Zeugnisse über die Tätigkeiten seit der Schulentlassung sowie der Zeugnisse über abgelegte Prüfungen sowie
 
-5. gegebenenfallsa)eine Ablichtung des Zulassungs- oder Eingliederungsscheins oder der Bestätigung nach § 14 Absatz 3 des Soldatenversorgungsgesetzes undb)Ablichtungen der Zeugnisse, die bei Beendigung des Grundwehrdienstes und über Wehrübungen erteilt wurden. eine Ablichtung des Zulassungs- oder Eingliederungsscheins oder der Bestätigung nach § 14 Absatz 3 des Soldatenversorgungsgesetzes und Ablichtungen der Zeugnisse, die bei Beendigung des Grundwehrdienstes und über Wehrübungen erteilt wurden.
+5. gegebenenfalls
+
+a) eine Ablichtung des Zulassungs- oder Eingliederungsscheins oder der Bestätigung nach § 14 Absatz 3 des Soldatenversorgungsgesetzes und
+
+b) Ablichtungen der Zeugnisse, die bei Beendigung des Grundwehrdienstes und über Wehrübungen erteilt wurden.
 
 ### § 6 — Auswahlverfahren
 
@@ -74,6 +134,8 @@ In den Vorbereitungsdienst kann eingestellt werden, wer
 
 3. einer Beamtin oder einem Beamten des gehobenen oder mittleren feuerwehrtechnischen Dienstes der Bundeswehr als Beisitzender oder Beisitzendem.
 
+Die Mitglieder sind unabhängig und an Weisungen nicht gebunden. Die Auswahlkommission entscheidet über die Eignung mit Stimmenmehrheit. Stimmenthaltung ist nicht zulässig. Bei Bedarf können mehrere Kommissionen eingerichtet werden; gleiche Auswahlmaßstäbe sind sicherzustellen. Ersatzmitglieder sind in hinreichender Zahl zu bestellen.
+
 (6) Die Auswahlkommission bewertet die Ergebnisse und legt für jedes Auswahlverfahren eine Rangfolge der geeigneten Bewerberinnen und Bewerber fest. Sind mehrere Kommissionen eingerichtet, wird eine Rangfolge aller Bewerberinnen und Bewerber festgelegt. Absatz 3 gilt entsprechend.
 
 (7) Die Wehrbereichsverwaltungen bestellen die Mitglieder und Ersatzmitglieder der Auswahlkommission für die Dauer von drei Jahren; eine Wiederbestellung ist zulässig.
@@ -92,11 +154,17 @@ In den Vorbereitungsdienst kann eingestellt werden, wer
 
 4. ein Führungszeugnis nach § 30 des Bundeszentralregistergesetzes zur unmittelbaren Vorlage bei der Einstellungsbehörde,
 
-5. eine Erklärung der Bewerberin oder des Bewerbers darüber, ob sie oder era)in einem Ermittlungs- oder sonstigen Strafverfahren beschuldigt wird und b)in geordneten wirtschaftlichen Verhältnissen lebt, in einem Ermittlungs- oder sonstigen Strafverfahren beschuldigt wird und in geordneten wirtschaftlichen Verhältnissen lebt,
+5. eine Erklärung der Bewerberin oder des Bewerbers darüber, ob sie oder er
+
+a) in einem Ermittlungs- oder sonstigen Strafverfahren beschuldigt wird und
+
+b) in geordneten wirtschaftlichen Verhältnissen lebt,
 
 6. beglaubigte Ablichtungen der Fahrerlaubnis für Bundeswehrkraftfahrzeuge und Leistungsnachweise über sportliche Leistungen sowie
 
 7. eine Erste-Hilfe-Bescheinigung zum Dienstführerschein der Bundeswehr.
+
+Die Kosten des Gesundheitszeugnisses tragen die Wehrbereichsverwaltungen. Anstelle der Kostenübernahme kann die Bundeswehrverwaltung die Einstellungsuntersuchung selbst vornehmen.
 
 ### § 8 — Rechtsstellung während des Vorbereitungsdienstes
 
@@ -122,6 +190,8 @@ In den Vorbereitungsdienst kann eingestellt werden, wer
 
 4. aus anderen zwingenden Gründen
 
+unterbrochen worden und bei Verkürzung von Ausbildungsabschnitten die zielgerechte Fortsetzung des Vorbereitungsdienstes nicht gewährleistet ist.
+
 (5) Der Vorbereitungsdienst kann - nach Anhörung der Anwärterinnen und Anwärter - in den Fällen des Absatzes 4 Nr. 1 und 4 höchstens zweimal um nicht mehr als insgesamt zwölf Monate verlängert werden. Die Verlängerung soll so bemessen werden, dass die Laufbahnprüfung zusammen mit den Anwärterinnen und Anwärtern, die zu einem späteren Zeitpunkt eingestellt worden sind, abgelegt werden kann.
 
 (6) Bei Nichtbestehen der Laufbahnprüfung richtet sich die Verlängerung des Vorbereitungsdienstes nach § 36.
@@ -136,10 +206,23 @@ Für die Anwärterinnen und Anwärter sind Personalteilakten "Ausbildung" zu fü
 
 ### § 12 — Gliederung des Vorbereitungsdienstes
 
+(1) Der Vorbereitungsdienst gliedert sich in folgende Abschnitte:
+
+| 1. | Erster Ausbildungsabschnitt |  |  |
+| --- | --- | --- | --- |
+|  | a) | Erwerb des Dienstführerscheins der Bundeswehr BE/CE, |  |
+|  | b) | Einweisungs- und Überprüfungsfahrt und |  |
+|  | c) | Einweisung bei einer Standortverwaltung | 2 1/2 Monate, |
+| 2. | Zweiter Ausbildungsabschnitt feuerwehrtechnischer Grundlehrgang an der Zentralen Ausbildungsstätte Brandschutz der Bundeswehr | 5 1/2 Monate, |  |
+| 3. | Dritter Ausbildungsabschnitt praktische Ausbildung bei Dienststellen mit Bundeswehrfeuerwehren und Berufsfeuerwehren der Kommunalbehörden | 6 Monate, |  |
+| 4. | Vierter Ausbildungsabschnitt Verwaltungslehrgang an einer Bundeswehrverwaltungsschule | 1 Monat und |  |
+| 5. | Fünfter Ausbildungsabschnitt Abschlusslehrgang an der Zentralen Ausbildungsstätte Brandschutz der Bundeswehr | 3 Monate. |  |
+
+Die Reihenfolge des dritten und vierten Ausbildungsabschnitts kann geändert werden. Der Verwaltungslehrgang kann in Unterbrechung der praktischen Ausbildung durchgeführt werden.
+
 (2) Die Anwärterinnen und Anwärter sollen im Rahmen der körperlichen Schulung das Deutsche Sportabzeichen und das Deutsche Rettungsschwimmabzeichen in Bronze erwerben.
 
-### § 13 — Dienstführerschein der Bundeswehr, Einweisungs- und Überprüfungsfahrt,
-Standortverwaltung
+### § 13 — Dienstführerschein der Bundeswehr, Einweisungs- und Überprüfungsfahrt, Standortverwaltung
 
 (1) Anwärterinnen und Anwärter, die nicht im Besitz des Dienstführerscheins der Bundeswehr BE/CE sind, müssen diese vor dem feuerwehrtechnischen Grundlehrgang erwerben. Für Anwärterinnen und Anwärter, die den Dienstführerschein der Bundeswehr auch in der Wiederholungsprüfung nicht erworben haben, endet das Beamtenverhältnis auf Widerruf mit Ablauf des Tages der schriftlichen Bekanntgabe des Prüfungsergebnisses.
 
@@ -167,8 +250,7 @@ Im Verwaltungslehrgang werden die Anwärterinnen und Anwärter mit den gesetzlic
 
 Im Abschlusslehrgang werden die Anwärterinnen und Anwärter so ausgebildet, dass sie eine taktische Einheit bis zur Staffelstärke im Einsatz selbständig führen können, Sonderaufgaben im Innendienst wahrnehmen können und Grundkenntnisse über die Aufgaben der taktischen Einheiten bis zur Zugstärke besitzen. Einzelheiten regelt der Lehrplan.
 
-### § 18 — Ausbildungsleitung, Ausbildungsbeauftragte, Ausbilderinnen und
-Ausbilder
+### § 18 — Ausbildungsleitung, Ausbildungsbeauftragte, Ausbilderinnen und Ausbilder
 
 (1) In jeder Einstellungsbehörde wird eine Beamtin oder ein Beamter als Ausbildungsleitung bestellt. Die Ausbildungsleitung lenkt und überwacht die Ausbildung der Anwärterinnen und Anwärter.
 
@@ -218,11 +300,39 @@ Ausbilder
 
 (2) Mitglieder einer Prüfungskommission sind
 
-1. für die praktische Prüfunga)eine Beamtin oder ein Beamter des höheren feuerwehrtechnischen Dienstes, des höheren allgemeinen Verwaltungsdienstes oder des gehobenen feuerwehrtechnischen Dienstes als Vorsitzende oder Vorsitzender, b)eine Beamtin oder ein Beamter des gehobenen feuerwehrtechnischen Dienstes als Beisitzende oder Beisitzender und c)eine Beamtin oder ein Beamter des mittleren feuerwehrtechnischen Dienstes als Beisitzende oder Beisitzender, eine Beamtin oder ein Beamter des höheren feuerwehrtechnischen Dienstes, des höheren allgemeinen Verwaltungsdienstes oder des gehobenen feuerwehrtechnischen Dienstes als Vorsitzende oder Vorsitzender, eine Beamtin oder ein Beamter des gehobenen feuerwehrtechnischen Dienstes als Beisitzende oder Beisitzender und eine Beamtin oder ein Beamter des mittleren feuerwehrtechnischen Dienstes als Beisitzende oder Beisitzender,
+1. für die praktische Prüfung
 
-2. für die schriftliche Prüfunga)bei der Bewertung der schriftlichen Arbeit aus dem Prüfungsgebiet Allgemeine Rechts- und Verwaltungsgrundlagenaa)eine Beamtin oder ein Beamter des gehobenen nichttechnischen Verwaltungsdienstes als Vorsitzende oder Vorsitzender und bb)mindestens eine Beamtin oder ein Beamter des gehobenen nichttechnischen Verwaltungsdienstes als Beisitzende oder Beisitzender und b)bei der Bewertung der schriftlichen Arbeiten aus den Prüfungsgebieten Allgemeine mathematische und naturwissenschaftlich-technische Grundlagen und Brandschutzaa)eine Beamtin oder ein Beamter des höheren oder gehobenen feuerwehrtechnischen Dienstes als Vorsitzende oder als Vorsitzender und bb)mindestens eine Beamtin oder ein Beamter des gehobenen feuerwehrtechnischen Dienstes als Beisitzende oder Beisitzender sowie bei der Bewertung der schriftlichen Arbeit aus dem Prüfungsgebiet Allgemeine Rechts- und Verwaltungsgrundlagenaa)eine Beamtin oder ein Beamter des gehobenen nichttechnischen Verwaltungsdienstes als Vorsitzende oder Vorsitzender und bb)mindestens eine Beamtin oder ein Beamter des gehobenen nichttechnischen Verwaltungsdienstes als Beisitzende oder Beisitzender und eine Beamtin oder ein Beamter des gehobenen nichttechnischen Verwaltungsdienstes als Vorsitzende oder Vorsitzender und mindestens eine Beamtin oder ein Beamter des gehobenen nichttechnischen Verwaltungsdienstes als Beisitzende oder Beisitzender und bei der Bewertung der schriftlichen Arbeiten aus den Prüfungsgebieten Allgemeine mathematische und naturwissenschaftlich-technische Grundlagen und Brandschutzaa)eine Beamtin oder ein Beamter des höheren oder gehobenen feuerwehrtechnischen Dienstes als Vorsitzende oder als Vorsitzender und bb)mindestens eine Beamtin oder ein Beamter des gehobenen feuerwehrtechnischen Dienstes als Beisitzende oder Beisitzender sowie eine Beamtin oder ein Beamter des höheren oder gehobenen feuerwehrtechnischen Dienstes als Vorsitzende oder als Vorsitzender und mindestens eine Beamtin oder ein Beamter des gehobenen feuerwehrtechnischen Dienstes als Beisitzende oder Beisitzender sowie
+a) eine Beamtin oder ein Beamter des höheren feuerwehrtechnischen Dienstes, des höheren allgemeinen Verwaltungsdienstes oder des gehobenen feuerwehrtechnischen Dienstes als Vorsitzende oder Vorsitzender,
 
-3. für die mündliche Prüfunga)eine Beamtin oder ein Beamter des höheren feuerwehrtechnischen Dienstes oder des höheren allgemeinen Verwaltungsdienstes als Vorsitzende oder Vorsitzender, b)eine Beamtin oder ein Beamter des gehobenen feuerwehrtechnischen Dienstes als Beisitzende oder Beisitzender, c)eine Beamtin oder ein Beamter des gehobenen nichttechnischen Verwaltungsdienstes als Beisitzende oder Beisitzender und d)eine Beamtin oder ein Beamter des mittleren feuerwehrtechnischen Dienstes als Beisitzende oder Beisitzender. eine Beamtin oder ein Beamter des höheren feuerwehrtechnischen Dienstes oder des höheren allgemeinen Verwaltungsdienstes als Vorsitzende oder Vorsitzender, eine Beamtin oder ein Beamter des gehobenen feuerwehrtechnischen Dienstes als Beisitzende oder Beisitzender, eine Beamtin oder ein Beamter des gehobenen nichttechnischen Verwaltungsdienstes als Beisitzende oder Beisitzender und eine Beamtin oder ein Beamter des mittleren feuerwehrtechnischen Dienstes als Beisitzende oder Beisitzender.
+b) eine Beamtin oder ein Beamter des gehobenen feuerwehrtechnischen Dienstes als Beisitzende oder Beisitzender und
+
+c) eine Beamtin oder ein Beamter des mittleren feuerwehrtechnischen Dienstes als Beisitzende oder Beisitzender,
+
+2. für die schriftliche Prüfung
+
+a) bei der Bewertung der schriftlichen Arbeit aus dem Prüfungsgebiet Allgemeine Rechts- und Verwaltungsgrundlagen
+
+aa) eine Beamtin oder ein Beamter des gehobenen nichttechnischen Verwaltungsdienstes als Vorsitzende oder Vorsitzender und
+
+bb) mindestens eine Beamtin oder ein Beamter des gehobenen nichttechnischen Verwaltungsdienstes als Beisitzende oder Beisitzender und
+
+b) bei der Bewertung der schriftlichen Arbeiten aus den Prüfungsgebieten Allgemeine mathematische und naturwissenschaftlich-technische Grundlagen und Brandschutz
+
+aa) eine Beamtin oder ein Beamter des höheren oder gehobenen feuerwehrtechnischen Dienstes als Vorsitzende oder als Vorsitzender und
+
+bb) mindestens eine Beamtin oder ein Beamter des gehobenen feuerwehrtechnischen Dienstes als Beisitzende oder Beisitzender sowie
+
+3. für die mündliche Prüfung
+
+a) eine Beamtin oder ein Beamter des höheren feuerwehrtechnischen Dienstes oder des höheren allgemeinen Verwaltungsdienstes als Vorsitzende oder Vorsitzender,
+
+b) eine Beamtin oder ein Beamter des gehobenen feuerwehrtechnischen Dienstes als Beisitzende oder Beisitzender,
+
+c) eine Beamtin oder ein Beamter des gehobenen nichttechnischen Verwaltungsdienstes als Beisitzende oder Beisitzender und
+
+d) eine Beamtin oder ein Beamter des mittleren feuerwehrtechnischen Dienstes als Beisitzende oder Beisitzender.
+
+Wird mit dem Vorsitz der mündlichen Prüfung eine Beamtin oder ein Beamter des höheren allgemeinen Verwaltungsdienstes beauftragt, tritt an die Stelle der oder des Beisitzenden nach Satz 1 Nr. 3 Buchstabe c eine weitere Beamtin oder ein weiterer Beamter des gehobenen feuerwehrtechnischen Dienstes.
 
 (3) Als Mitglieder und Ersatzmitglieder einer Prüfungskommission können auch Soldatinnen und Soldaten sowie Angestellte vorgesehen werden, sofern sie über ausreichende einschlägige Kenntnisse verfügen.
 
@@ -330,13 +440,59 @@ Ausbilder
 
 ### § 32 — Bewertung von Prüfungsleistungen
 
+(1) Die Leistungen werden mit folgenden Noten und Rangpunkten bewertet:
+
+| sehr gut (1) 15 bis 14 Punkte | eine Leistung, die den Anforderungen in besonderem Maße entspricht, |
+| --- | --- |
+| gut (2) 13 bis 11 Punkte | eine Leistung, die den Anforderungen voll entspricht, |
+| befriedigend (3) 10 bis 8 Punkte | eine Leistung, die im Allgemeinen den Anforderungen entspricht, |
+| ausreichend (4) 7 bis 5 Punkte | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht, |
+| mangelhaft (5) 4 bis 2 Punkte | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden könnten, |
+| ungenügend (6) 1 bis 0 Punkte | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden könnten. |
+
+Durchschnittsrangpunktzahlen werden aus den Rangpunkten errechnet; sie werden auf zwei Dezimalstellen nach dem Komma ohne Auf- oder Abrundung berechnet.
+
 (2) Bei der Bewertung schriftlicher Leistungen werden den für die Leistung maßgebenden Anforderungen ihrer Anzahl, Zusammensetzung und Schwierigkeit entsprechend Leistungspunkte zugeteilt. Soweit eine Anforderung erfüllt ist, wird die entsprechende Anzahl von Punkten der Leistung zugerechnet.
 
 (3) Die Note "ausreichend" setzt voraus, dass der Anteil der erreichten Leistungspunkte 50 vom Hundert der erreichbaren Gesamtpunktzahl beträgt.
 
+(4) Die Leistungspunkte werden einer gleichmäßigen Steigerung des Anforderungsgrades entsprechend wie folgt nach ihrem Vom-Hundert-Anteil an der erreichbaren Gesamtpunktzahl der Rangpunkte zugeordnet:
+
+|  | Vom-Hundert-Anteil der Leistungspunkte | Rangpunkte |
+| --- | --- | --- |
+|  | 100 bis 93,7 | 15 |
+| unter | 93,7 bis 87,5 | 14 |
+| unter | 87,5 bis 83,4 | 13 |
+| unter | 83,4 bis 79,2 | 12 |
+| unter | 79,2 bis 75,0 | 11 |
+| unter | 75,0 bis 70,9 | 10 |
+| unter | 70,9 bis 66,7 | 9 |
+| unter | 66,7 bis 62,5 | 8 |
+| unter | 62,5 bis 58,4 | 7 |
+| unter | 58,4 bis 54,2 | 6 |
+| unter | 54,2 bis 50,0 | 5 |
+| unter | 50,0 bis 41,7 | 4 |
+| unter | 41,7 bis 33,4 | 3 |
+| unter | 33,4 bis 25,0 | 2 |
+| unter | 25,0 bis 12,5 | 1 |
+| unter | 12,5 bis 0 | 0. |
+
 (5) Ist nach der Art des Leistungsnachweises oder der Prüfungsarbeit die Bewertung nach Absatz 2 nicht durchführbar, werden den Grundsätzen der Absätze 3 und 4 entsprechend für den unteren Rangpunkt jeder Note typische Anforderungen festgelegt. Von diesen Anforderungen aus wird die Erteilung des der Leistung entsprechenden Rangpunktes begründet. Für die Bewertung mündlicher Leistungen gelten diese Grundsätze sinngemäß.
 
 ### § 33 — Gesamtergebnis
+
+(1) Im Anschluss an die mündliche Prüfung setzt die Prüfungskommission die Abschlussnote fest. Dabei werden berücksichtigt
+
+| 1. | die Durchschnittsrangpunktzahl des feuerwehrtechnischen Grundlehrgangs | mit 10 vom Hundert, |
+| --- | --- | --- |
+| 2. | die Durchschnittsrangpunktzahl des Verwaltungslehrgangs | mit 5 vom Hundert, |
+| 3. | die Durchschnittsrangpunktzahl der praktischen Ausbildung | mit 5 vom Hundert, |
+| 4. | die Durchschnittsrangpunktzahl des Abschlusslehrgangs | mit 10 vom Hundert, |
+| 5. | die Rangpunkte der drei schriftlichen Prüfungsarbeiten | mit jeweils 10 vom Hundert, |
+| 6. | die Durchschnittsrangpunktzahl der praktischen Prüfung | mit 25 vom Hundert und |
+| 7. | die Durchschnittsrangpunktzahl der mündlichen Prüfung | mit 15 vom Hundert. |
+
+Soweit die abschließend errechnete Durchschnittsrangpunktzahl 5 oder mehr beträgt, werden Dezimalstellen von 50 bis 99 für die Bildung der Abschlussnote aufgerundet; im Übrigen bleiben Dezimalstellen für die Bildung von Noten unberücksichtigt.
 
 (2) Die Prüfung ist bestanden, wenn im Gesamtergebnis nach Absatz 1 und in der mündlichen Prüfung mindestens die Durchschnittsrangpunktzahl 5 erreicht ist.
 

@@ -1,6 +1,4 @@
-# Gesetz zum Vertrag vom 5. Februar 1979 zwischen der Bundesrepublik
-Deutschland und dem Königreich Belgien über den Bau und die Unterhaltung einer
-Autobahnbrücke über die Our bei Steinebrück
+# Gesetz zum Vertrag vom 5. Februar 1979 zwischen der Bundesrepublik Deutschland und dem Königreich Belgien über den Bau und die Unterhaltung einer Autobahnbrücke über die Our bei Steinebrück
 
 **Abkürzung:** AutobBrVtrBELG
 **Ausfertigungsdatum:** 1980-06-13

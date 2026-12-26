@@ -2,7 +2,8 @@
 
 **Abkürzung:** HeizkostenV
 **Ausfertigungsdatum:** 1981-02-23
-**Stand:** Neugefasst durch Bek. v. 5.10.2009 I 3250;
+**Stand:** Zuletzt geändert durch Art. 3 G v. 16.10.2023 I Nr. 280
+**Hinweis:** Neugefasst durch Bek. v. 5.10.2009 I 3250;
 
 ---
 
@@ -13,6 +14,8 @@
 1. des Betriebs zentraler Heizungsanlagen und zentraler Warmwasserversorgungsanlagen,
 
 2. der eigenständig gewerblichen Lieferung von Wärme und Warmwasser, auch aus Anlagen nach Nummer 1, (Wärmelieferung, Warmwasserlieferung)
+
+durch den Gebäudeeigentümer auf die Nutzer der mit Wärme oder Warmwasser versorgten Räume.
 
 (2) Dem Gebäudeeigentümer stehen gleich
 
@@ -72,6 +75,8 @@ Die Vorschriften dieser Verordnung sind auf Wohnungseigentum anzuwenden unabhän
 
 2. die übrigen Kosten der Versorgung mit Warmwasser nach der Wohn- oder Nutzfläche auf die einzelnen Nutzergruppen zu verteilen.
 
+Die Kostenanteile der Nutzergruppen sind dann nach Absatz 1 auf die einzelnen Nutzer zu verteilen.
+
 (3) In den Fällen des § 4 Absatz 3 Satz 2 sind die Kosten nach dem Verhältnis der erfassten Anteile am Gesamtverbrauch auf die Gemeinschaftsräume und die übrigen Räume aufzuteilen. Die Verteilung der auf die Gemeinschaftsräume entfallenden anteiligen Kosten richtet sich nach rechtsgeschäftlichen Bestimmungen.
 
 (4) Die Wahl der Abrechnungsmaßstäbe nach Absatz 2 sowie nach § 7 Absatz 1 Satz 1, §§ 8 und 9 bleibt dem Gebäudeeigentümer überlassen. Er kann diese für künftige Abrechnungszeiträume durch Erklärung gegenüber den Nutzern ändern
@@ -82,11 +87,17 @@ Die Vorschriften dieser Verordnung sind auf Wohnungseigentum anzuwenden unabhän
 
 3. aus anderen sachgerechten Gründen nach deren erstmaliger Bestimmung.
 
+Die Festlegung und die Änderung der Abrechnungsmaßstäbe sind nur mit Wirkung zum Beginn eines Abrechnungszeitraumes zulässig.
+
 ### § 6a — Abrechnungs- und Verbrauchsinformationen; Informationen in der Abrechnung
 
 (1) Wenn fernablesbare Ausstattungen zur Verbrauchserfassung installiert wurden, hat der Gebäudeeigentümer den Nutzern Abrechnungs- oder Verbrauchsinformationen für Heizung und Warmwasser auf der Grundlage des tatsächlichen Verbrauchs oder der Ablesewerte von Heizkostenverteilern in folgenden Zeitabständen mitzuteilen:
 
-1. für alle Abrechnungszeiträume, die ab dem 1. Dezember 2021 beginnen a)auf Verlangen des Nutzers oder wenn der Gebäudeeigentümer sich gegenüber dem Versorgungsunternehmen für die Zustellung der Abrechnung auf elektronischem Wege entschieden hat, mindestens vierteljährlich undb)ansonsten mindestens zweimal im Jahr, auf Verlangen des Nutzers oder wenn der Gebäudeeigentümer sich gegenüber dem Versorgungsunternehmen für die Zustellung der Abrechnung auf elektronischem Wege entschieden hat, mindestens vierteljährlich und ansonsten mindestens zweimal im Jahr,
+1. für alle Abrechnungszeiträume, die ab dem 1. Dezember 2021 beginnen
+
+a) auf Verlangen des Nutzers oder wenn der Gebäudeeigentümer sich gegenüber dem Versorgungsunternehmen für die Zustellung der Abrechnung auf elektronischem Wege entschieden hat, mindestens vierteljährlich und
+
+b) ansonsten mindestens zweimal im Jahr,
 
 2. ab dem 1. Januar 2022 monatlich.
 
@@ -100,7 +111,13 @@ Die Vorschriften dieser Verordnung sind auf Wohnungseigentum anzuwenden unabhän
 
 (3) Wenn die Abrechnungen auf dem tatsächlichen Verbrauch oder auf den Ablesewerten von Heizkostenverteilern beruhen, muss der Gebäudeeigentümer den Nutzern für Abrechnungszeiträume, die ab dem 1. Dezember 2021 beginnen, zusammen mit den Abrechnungen folgende Informationen zugänglich machen:
 
-1. Informationen über a)den Anteil der eingesetzten Energieträger und bei Nutzern, die mit Fernwärme aus Fernwärmesystemen versorgt werden, auch über die damit verbundenen jährlichen Treibhausgasemissionen und den Primärenergiefaktor des Fernwärmenetzes, bei Fernwärmesystemen mit einer thermischen Gesamtleistung unter 20 Megawatt jedoch erst ab dem 1. Januar 2022,b)die erhobenen Steuern, Abgaben und Zölle,c)die Entgelte für die Gebrauchsüberlassung und Verwendung der Ausstattungen zur Verbrauchserfassung, einschließlich der Eichung, sowie für die Ablesung und Abrechnung, den Anteil der eingesetzten Energieträger und bei Nutzern, die mit Fernwärme aus Fernwärmesystemen versorgt werden, auch über die damit verbundenen jährlichen Treibhausgasemissionen und den Primärenergiefaktor des Fernwärmenetzes, bei Fernwärmesystemen mit einer thermischen Gesamtleistung unter 20 Megawatt jedoch erst ab dem 1. Januar 2022, die erhobenen Steuern, Abgaben und Zölle, die Entgelte für die Gebrauchsüberlassung und Verwendung der Ausstattungen zur Verbrauchserfassung, einschließlich der Eichung, sowie für die Ablesung und Abrechnung,
+1. Informationen über
+
+a) den Anteil der eingesetzten Energieträger und bei Nutzern, die mit Fernwärme aus Fernwärmesystemen versorgt werden, auch über die damit verbundenen jährlichen Treibhausgasemissionen und den Primärenergiefaktor des Fernwärmenetzes, bei Fernwärmesystemen mit einer thermischen Gesamtleistung unter 20 Megawatt jedoch erst ab dem 1. Januar 2022,
+
+b) die erhobenen Steuern, Abgaben und Zölle,
+
+c) die Entgelte für die Gebrauchsüberlassung und Verwendung der Ausstattungen zur Verbrauchserfassung, einschließlich der Eichung, sowie für die Ablesung und Abrechnung,
 
 2. Kontaktinformationen, darunter Internetadressen von Verbraucherorganisationen, Energieagenturen oder ähnlichen Einrichtungen, bei denen Informationen über angebotene Maßnahmen zur Energieeffizienzverbesserung, Endnutzer-Vergleichsprofile und objektive technische Spezifikationen für energiebetriebene Geräte eingeholt werden können,
 
@@ -109,6 +126,8 @@ Die Vorschriften dieser Verordnung sind auf Wohnungseigentum anzuwenden unabhän
 4. Vergleiche mit dem Verbrauch eines normierten oder durch Vergleichstests ermittelten Durchschnittsnutzers derselben Nutzerkategorie, wobei im Fall elektronischer Abrechnungen ein solcher Vergleich online bereitgestellt und in der Abrechnung darauf verwiesen werden kann,
 
 5. einen Vergleich des witterungsbereinigten Energieverbrauchs des jüngsten Abrechnungszeitraums des Nutzers mit seinem witterungsbereinigten Energieverbrauch im vorhergehenden Abrechnungszeitraum in grafischer Form.
+
+Der Energieverbrauch nach Satz 1 Nummer 5 umfasst den Wärmeverbrauch und den Warmwasserverbrauch. Dabei ist der Wärmeverbrauch einer Witterungsbereinigung unter Anwendung eines den anerkannten Regeln der Technik entsprechenden Verfahrens zu unterziehen. Die Einhaltung der anerkannten Regeln der Technik wird vermutet, soweit für den Vergleich der witterungsbereinigten Energieverbräuche Vereinfachungen verwendet werden, die vom Bundesministerium für Wirtschaft und Energie und vom Bundesministerium des Innern, für Bau und Heimat gemeinsam im Bundesanzeiger bekannt gemacht worden sind.
 
 (4) Die Pflichten gemäß § 556 Absatz 3 des Bürgerlichen Gesetzbuches bleiben unberührt.
 
@@ -148,6 +167,10 @@ Die Erhebung, Speicherung und Verwendung von Daten aus einer fernablesbaren Auss
 
 (2) Die auf die zentrale Warmwasserversorgungsanlage entfallende Wärmemenge (Q) ist mit einem Wärmezähler zu messen. Kann die Wärmemenge nur mit einem unzumutbar hohen Aufwand gemessen werden, kann sie nach folgender Zahlenwertgleichung als Ergebnis in Kilowattstunden pro Jahr bestimmt werden:
 
+Q = 2,5 x V x (tw-10).
+
+Dabei sind zu Grunde zu legen:
+
 1. der Wert 2,5 für die Erzeugeraufwandszahl des Wärmeerzeugers, die mittlere spezifische Wärmekapazität des Wassers, die Wärmeverluste für Warmwasserspeicher, Verteilung einschließlich Zirkulation, Messdatenerhebungen zum Warmwasserverbrauch,
 
 2. das gemessene Volumen des verbrauchten Warmwassers (V) in Kubikmetern,
@@ -156,11 +179,66 @@ Die Erhebung, Speicherung und Verwendung von Daten aus einer fernablesbaren Auss
 
 4. der Wert 10 für die übliche Kaltwassereintrittstemperatur in die Warmwasserversorgungsanlage in Grad Celsius.
 
+Wenn in Ausnahmefällen weder die Wärmemenge noch das Volumen des verbrauchten Warmwassers gemessen werden können, kann die Wärmemenge, die auf die zentrale Warmwasserversorgungsanlage entfällt, nach folgender Zahlenwertgleichung als Ergebnis in Kilowattstunden pro Jahr bestimmt werden:
+
+Q = 32 x AWohn.
+
+Dabei sind zu Grunde zu legen:
+
+1. der Wert 32 für den Nutzwärmebedarf für Warmwasser, die Erzeugeraufwandszahl des Wärmeerzeugers, Messdatenerhebungen zum Warmwasserverbrauch und
+
+2. die durch die zentrale Anlage mit Warmwasser versorgte Wohn- oder Nutzfläche (AWohn) in Quadratmeter.
+
+Die nach den Zahlenwertgleichungen in Satz 2 oder 4 bestimmte Wärmemenge (Q) ist
+
+1. bei brennwertbezogener Abrechnung von Erdgas mit 1,11 zu multiplizieren,
+
+2. bei eigenständiger gewerblicher Wärmelieferung durch 1,15 zu dividieren und
+
+3. bei dem Betrieb einer monovalenten Wärmepumpe mit 0,30 zu multiplizieren.
+
 (3) Bei Anlagen mit Heizkesseln ist der Brennstoffverbrauch der zentralen Warmwasserversorgungsanlage (B) in Litern, Kubikmetern oder Kilogramm nach folgender Gleichung zu bestimmen:
+
+[Abbildung: siehe amtliche Fassung] .
+
+Dabei sind zu Grunde zu legen
 
 1. die auf die zentrale Warmwasserversorgungsanlage entfallende Wärmemenge (Q) nach Absatz 2 in kWh;
 
 2. der Heizwert des verbrauchten Brennstoffes (Hi) in Kilowattstunden je Liter, Kubikmeter oder Kilogramm.
+
+Als Heizwerte nach Satz 2 Nummer 2 sind die in den Abrechnungsunterlagen des Energieversorgungsunternehmens oder Brennstofflieferanten angegebenen Heizwerte zu verwenden. Wenn diese vom Energieversorgungsunternehmen oder Brennstofflieferanten nicht angegeben werden, können hilfsweise folgende Werte verwendet werden:
+
+|  | Heiz- wert Hi | Einheit |
+| --- | --- | --- |
+| Leichtes Heizöl extra leichtflüssig | 10 | Kilowattstunden je Liter |
+| Schweres Heizöl | 10,9 | Kilowattstunden je Liter |
+| Erdgas H | 10 | Kilowattstunden je Kubikmeter |
+| Erdgas L | 9 | Kilowattstunden je Kubikmeter |
+| Flüssiggas | 13 | Kilowattstunden je Kilogramm |
+| Koks | 8 | Kilowattstunden je Kilogramm |
+| Braunkohle | 5,5 | Kilowattstunden je Kilogramm |
+| Steinkohle | 8 | Kilowattstunden je Kilogramm |
+| Brennholz (lufttrocken) | 4,1 | Kilowattstunden je Kilogramm |
+| Holzpellets | 5 | Kilowattstunden je Kilogramm |
+| Holzhackschnitzel (lufttrocken) | 4 | Kilowattstunden je Kilogramm |
+
+Soweit die Abrechnung über Kilowattstunden-Werte erfolgt, ist eine Umrechnung in Brennstoffverbrauch nicht erforderlich. Als Hi-Werte können verwendet werden für
+
+| Leichtes Heizöl EL | 10 | kWh/l |
+| --- | --- | --- |
+| Schweres Heizöl | 10,9 | kWh/l |
+| Erdgas H | 10 | kWh/m³ |
+| Erdgas L | 9 | kWh/m³ |
+| Flüssiggas | 13 | kWh/kg |
+| Koks | 8 | kWh/kg |
+| Braunkohle | 5,5 | kWh/kg |
+| Steinkohle | 8 | kWh/kg |
+| Holz (lufttrocken) | 4,1 | kWh/kg |
+| Holzpellets | 5 | kWh/kg |
+| Holzhackschnitzel | 650 | kWh/SRm. |
+
+Enthalten die Abrechnungsunterlagen des Energieversorgungsunternehmens oder Brennstofflieferanten Hi-Werte, so sind diese zu verwenden. Soweit die Abrechnung über kWh-Werte erfolgt, ist eine Umrechnung in Brennstoffverbrauch nicht erforderlich.
 
 (4) Der Anteil an den Kosten der Versorgung mit Wärme ist nach § 7 Absatz 1, der Anteil an den Kosten der Versorgung mit Warmwasser nach § 8 Absatz 1 zu verteilen, soweit diese Verordnung nichts anderes bestimmt oder zulässt.
 
@@ -188,11 +266,23 @@ Rechtsgeschäftliche Bestimmungen, die höhere als die in § 7 Absatz 1 und § 8
 
 (1) Soweit sich die §§ 3 bis 7 auf die Versorgung mit Wärme beziehen, sind sie nicht anzuwenden
 
-1. auf Räume, a)in Gebäuden, die einen Heizwärmebedarf von weniger als 15 kWh/(m2 · a) aufweisen,b)bei denen das Anbringen der Ausstattung zur Verbrauchserfassung, die Erfassung des Wärmeverbrauchs oder die Verteilung der Kosten des Wärmeverbrauchs nicht oder nur mit unverhältnismäßig hohen Kosten möglich ist; unverhältnismäßig hohe Kosten liegen vor, wenn diese nicht durch die Einsparungen, die in der Regel innerhalb von zehn Jahren erzielt werden können, erwirtschaftet werden können; oderc)die vor dem 1. Juli 1981 bezugsfertig geworden sind und in denen der Nutzer den Wärmeverbrauch nicht beeinflussen kann; in Gebäuden, die einen Heizwärmebedarf von weniger als 15 kWh/(m2 · a) aufweisen, bei denen das Anbringen der Ausstattung zur Verbrauchserfassung, die Erfassung des Wärmeverbrauchs oder die Verteilung der Kosten des Wärmeverbrauchs nicht oder nur mit unverhältnismäßig hohen Kosten möglich ist; unverhältnismäßig hohe Kosten liegen vor, wenn diese nicht durch die Einsparungen, die in der Regel innerhalb von zehn Jahren erzielt werden können, erwirtschaftet werden können; oder die vor dem 1. Juli 1981 bezugsfertig geworden sind und in denen der Nutzer den Wärmeverbrauch nicht beeinflussen kann;
+1. auf Räume,
 
-2. a)auf Alters- und Pflegeheime, Studenten- und Lehrlingsheime,b)auf vergleichbare Gebäude oder Gebäudeteile, deren Nutzung Personengruppen vorbehalten ist, mit denen wegen ihrer besonderen persönlichen Verhältnisse regelmäßig keine üblichen Mietverträge abgeschlossen werden; auf Alters- und Pflegeheime, Studenten- und Lehrlingsheime, auf vergleichbare Gebäude oder Gebäudeteile, deren Nutzung Personengruppen vorbehalten ist, mit denen wegen ihrer besonderen persönlichen Verhältnisse regelmäßig keine üblichen Mietverträge abgeschlossen werden;
+a) in Gebäuden, die einen Heizwärmebedarf von weniger als 15 kWh/(m² · a) aufweisen,
 
-3. auf Räume in Gebäuden, die überwiegend versorgt werden a)mit Wärme aus Anlagen zur Rückgewinnung von Wärme oder aus Solaranlagen oderb)mit Wärme aus Anlagen der Kraft-Wärme-Kopplung oder aus Anlagen zur Verwertung von Abwärme, sofern der Wärmeverbrauch des Gebäudes nicht erfasst wird; mit Wärme aus Anlagen zur Rückgewinnung von Wärme oder aus Solaranlagen oder mit Wärme aus Anlagen der Kraft-Wärme-Kopplung oder aus Anlagen zur Verwertung von Abwärme, sofern der Wärmeverbrauch des Gebäudes nicht erfasst wird;
+b) bei denen das Anbringen der Ausstattung zur Verbrauchserfassung, die Erfassung des Wärmeverbrauchs oder die Verteilung der Kosten des Wärmeverbrauchs nicht oder nur mit unverhältnismäßig hohen Kosten möglich ist; unverhältnismäßig hohe Kosten liegen vor, wenn diese nicht durch die Einsparungen, die in der Regel innerhalb von zehn Jahren erzielt werden können, erwirtschaftet werden können; oder
+
+c) die vor dem 1. Juli 1981 bezugsfertig geworden sind und in denen der Nutzer den Wärmeverbrauch nicht beeinflussen kann;
+
+2. a) auf Alters- und Pflegeheime, Studenten- und Lehrlingsheime,
+
+b) auf vergleichbare Gebäude oder Gebäudeteile, deren Nutzung Personengruppen vorbehalten ist, mit denen wegen ihrer besonderen persönlichen Verhältnisse regelmäßig keine üblichen Mietverträge abgeschlossen werden;
+
+3. auf Räume in Gebäuden, die überwiegend versorgt werden
+
+a) mit Wärme aus Anlagen zur Rückgewinnung von Wärme oder aus Solaranlagen oder
+
+b) mit Wärme aus Anlagen der Kraft-Wärme-Kopplung oder aus Anlagen zur Verwertung von Abwärme, sofern der Wärmeverbrauch des Gebäudes nicht erfasst wird;
 
 4. auf die Kosten des Betriebs der zugehörigen Hausanlagen, soweit diese Kosten in den Fällen des § 1 Absatz 3 nicht in den Kosten der Wärmelieferung enthalten sind, sondern vom Gebäudeeigentümer gesondert abgerechnet werden;
 
@@ -216,4 +306,22 @@ Rechtsgeschäftliche Bestimmungen, die höhere als die in § 7 Absatz 1 und § 8
 
 ### § 14 — (Inkrafttreten)
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel V Sachgebiet D Abschnitt III
+### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel V Sachgebiet D Abschnitt III (BGBl. II 1990, 889, 1007) - Maßgaben für das beigetretene Gebiet (Art. 3 EinigVtr) -
+
+Abschnitt III Bundesrecht tritt in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft: ... Verordnung über Heizkostenabrechnung in der Fassung der Bekanntmachung vom 20. Januar 1989 (BGBl. I S. 115) mit folgenden Maßgaben:
+
+a) Die Verordnung tritt zum 1. Januar 1991 in Kraft. Bis zum 31. Dezember 1990 kann in dem in Artikel 3 des Vertrages genannten Gebiet nach den bisherigen Regeln verfahren werden.
+
+b) Räume, die vor dem 1. Januar 1991 bezugsfertig geworden sind und in denen die nach der Verordnung erforderliche Ausstattung zur Verbrauchserfassung noch nicht vorhanden ist, sind bis spätestens zum 31. Dezember 1995 auszustatten. Der Gebäudeeigentümer ist berechtigt, die Ausstattung bereits vor dem 31. Dezember 1995 anzubringen.
+
+c) Soweit und solange die nach Landesrecht zuständigen Behörden des in Artikel 3 des Vertrages genannten Gebietes noch nicht die Eignung sachverständiger Stellen gemäß § 5 Abs. 1 Satz 2 und 3 der Verordnung bestätigt haben, können Ausstattungen zur Verbrauchserfassung verwendet werden für die eine sachverständige Stelle aus dem Gebiet, in dem die Verordnung schon vor dem Beitritt gegolten hat, die Bestätigung im Sinne von § 5 Abs. 1 Satz 2 erteilt hat.
+
+d) Als Heizwerte der verbrauchten Brennstoffe (Hu) nach § 9 Abs. 2 Ziff. 3 können auch verwendet werden:
+
+Braunkohlenbrikett 5,5 kWh/kg Braunkohlenhochtemperaturkoks 8,0 kWh/kg
+
+e) Die Vorschriften dieser Verordnung über die Kostenverteilung gelten erstmalig für den Abrechnungszeitraum, der nach dem Anbringen der Ausstattung beginnt.
+
+f) § 11 Abs. 1 Nr. 1 Buchstabe b) ist mit der Maßgabe anzuwenden, daß an die Stelle des Datums "1. Juli 1981" das Datum "1. Januar 1991" tritt.
+
+g) § 12 Abs. 2 ist mit der Maßgabe anzuwenden, daß an die Stelle der Daten "1. Januar 1987" und "1. Juli 1981" jeweils das Datum "1. Januar 1991" tritt.

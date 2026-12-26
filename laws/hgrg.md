@@ -2,7 +2,7 @@
 
 **Abkürzung:** HGrG
 **Ausfertigungsdatum:** 1969-08-19
-**Stand:** Zuletzt geändert durch Art. 2 G v. 20.10.2025 I Nr. 247
+**Stand:** Zuletzt geändert durch Art. 2 G v. 12.5.2026 I Nr. 137
 
 ---
 
@@ -10,8 +10,7 @@
 
 Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:
 
-## Teil I: Vorschriften für die Gesetzgebung des
-Bundes und der Länder
+## Teil I: Vorschriften für die Gesetzgebung des Bundes und der Länder
 
 ### § 1 — Gesetzgebungsauftrag
 
@@ -25,8 +24,7 @@ Die Vorschriften dieses Teils enthalten Grundsätze für die Gesetzgebung des Bu
 
 (3) Die Aufstellung und Ausführung des Haushaltsplans als Produkthaushalt erfolgt leistungsbezogen durch die Verbindung von nach Produkten strukturierten Mittelzuweisungen mit einer Spezialität nach Leistungszwecken. Art und Umfang der zu erbringenden Leistungen sind durch Gesetz oder den Haushaltsplan verbindlich festzulegen. Für die Bereiche, für die ein Produkthaushalt aufgestellt wird, ist grundsätzlich eine Kosten- und Leistungsrechnung einzuführen.
 
-## Abschnitt I: Allgemeine Vorschriften zum
-Haushaltsplan
+## Abschnitt I: Allgemeine Vorschriften zum Haushaltsplan
 
 ### § 2 — Bedeutung des Haushaltsplans
 
@@ -72,9 +70,21 @@ Alle Einnahmen dienen als Deckungsmittel für alle Ausgaben. Auf die Verwendung 
 
 2. Inventur,
 
-3. Bilanzierung nach den a)allgemeinen Grundsätzen der Bilanzierung,b)Gliederungsgrundsätzen für den Jahresabschluss,c)Grundsätzen der Aktivierung und Passivierung,d)Grundsätzen der Bewertung in der Eröffnungsbilanz,e)Grundsätzen der Bewertung in der Abschlussbilanz, allgemeinen Grundsätzen der Bilanzierung, Gliederungsgrundsätzen für den Jahresabschluss, Grundsätzen der Aktivierung und Passivierung, Grundsätzen der Bewertung in der Eröffnungsbilanz, Grundsätzen der Bewertung in der Abschlussbilanz,
+3. Bilanzierung nach den
+
+a) allgemeinen Grundsätzen der Bilanzierung,
+
+b) Gliederungsgrundsätzen für den Jahresabschluss,
+
+c) Grundsätzen der Aktivierung und Passivierung,
+
+d) Grundsätzen der Bewertung in der Eröffnungsbilanz,
+
+e) Grundsätzen der Bewertung in der Abschlussbilanz,
 
 4. Abschlussgliederung.
+
+Maßgeblich sind die Bestimmungen für Kapitalgesellschaften.
 
 (2) Konkretisierungen, insbesondere die Ausübung handelsrechtlicher Wahlrechte, und von Absatz 1 abweichende Regelungen, die aufgrund der Besonderheiten der öffentlichen Haushaltswirtschaft erforderlich sind, werden von Bund und Ländern in dem Gremium nach § 49a Absatz 1 erarbeitet.
 
@@ -114,7 +124,21 @@ Im Haushalt des Bundes sind bei Verkauf und Kauf von selbst emittierten Wertpapi
 
 1. bei den Einnahmen: Steuern, Verwaltungseinnahmen, Einnahmen aus Vermögensveräußerungen, Darlehensrückflüsse, Zuweisungen und Zuschüsse, Einnahmen aus Krediten, wozu nicht Kredite zur Aufrechterhaltung einer ordnungsmäßigen Kassenwirtschaft (Kassenverstärkungskredite) zählen, Entnahmen aus Rücklagen, Münzeinnahmen;
 
-2. bei den Ausgaben: Personalausgaben, sächliche Verwaltungsausgaben, Zinsausgaben, Zuweisungen an Gebietskörperschaften, Zuschüsse an Unternehmen, Tilgungsausgaben, Schuldendiensthilfen, Zuführungen an Rücklagen, Ausgaben für Investitionen. Ausgaben für Investitionen sind die Ausgaben füra)Baumaßnahmen, soweit sie nicht militärische Anlagen betreffen,b)den Erwerb von beweglichen Sachen, soweit sie nicht als sächliche Verwaltungsausgaben veranschlagt werden oder soweit es sich nicht um Ausgaben für militärische Beschaffungen handelt,c)den Erwerb von unbeweglichen Sachen,d)den Erwerb von Beteiligungen und sonstigem Kapitalvermögen, von Forderungen und Anteilsrechten an Unternehmen, von Wertpapieren sowie für die Heraufsetzung des Kapitals von Unternehmen,e)Darlehen,f)die Inanspruchnahme aus Gewährleistungen,g)Zuweisungen und Zuschüsse zur Finanzierung von Ausgaben für die in den Buchstaben a bis f genannten Zwecke. Baumaßnahmen, soweit sie nicht militärische Anlagen betreffen, den Erwerb von beweglichen Sachen, soweit sie nicht als sächliche Verwaltungsausgaben veranschlagt werden oder soweit es sich nicht um Ausgaben für militärische Beschaffungen handelt, den Erwerb von unbeweglichen Sachen, den Erwerb von Beteiligungen und sonstigem Kapitalvermögen, von Forderungen und Anteilsrechten an Unternehmen, von Wertpapieren sowie für die Heraufsetzung des Kapitals von Unternehmen, Darlehen, die Inanspruchnahme aus Gewährleistungen, Zuweisungen und Zuschüsse zur Finanzierung von Ausgaben für die in den Buchstaben a bis f genannten Zwecke.
+2. bei den Ausgaben: Personalausgaben, sächliche Verwaltungsausgaben, Zinsausgaben, Zuweisungen an Gebietskörperschaften, Zuschüsse an Unternehmen, Tilgungsausgaben, Schuldendiensthilfen, Zuführungen an Rücklagen, Ausgaben für Investitionen. Ausgaben für Investitionen sind die Ausgaben für
+
+a) Baumaßnahmen, soweit sie nicht militärische Anlagen betreffen,
+
+b) den Erwerb von beweglichen Sachen, soweit sie nicht als sächliche Verwaltungsausgaben veranschlagt werden oder soweit es sich nicht um Ausgaben für militärische Beschaffungen handelt,
+
+c) den Erwerb von unbeweglichen Sachen,
+
+d) den Erwerb von Beteiligungen und sonstigem Kapitalvermögen, von Forderungen und Anteilsrechten an Unternehmen, von Wertpapieren sowie für die Heraufsetzung des Kapitals von Unternehmen,
+
+e) Darlehen,
+
+f) die Inanspruchnahme aus Gewährleistungen,
+
+g) Zuweisungen und Zuschüsse zur Finanzierung von Ausgaben für die in den Buchstaben a bis f genannten Zwecke.
 
 (4) Der Gesamtplan enthält
 
@@ -124,15 +148,25 @@ Im Haushalt des Bundes sind bei Verkauf und Kauf von selbst emittierten Wertpapi
 
 3. eine Darstellung der Einnahmen aus Krediten und der Tilgungsausgaben (Kreditfinanzierungsplan).
 
+Bei doppisch basierten Haushalten tritt an die Stelle der Nummern 2 und 3 eine Übersicht über den Zahlungsmittelfluss von Ein- und Auszahlungen aus laufender Verwaltungstätigkeit, Investitionstätigkeit, Finanzierungstätigkeit sowie über die sich daraus ergebenden zahlungswirksamen Veränderungen des Zahlungsmittelbestandes (doppischer Finanzplan) und eine Übersicht über den Finanzierungssaldo.
+
 ### § 11 — Übersichten zum Haushaltsplan
 
 (1) Der Haushaltsplan hat folgende Anlagen:
 
-1. Darstellungen der Einnahmen und Ausgabena)in einer Gruppierung nach bestimmten Arten (Gruppierungsübersicht beziehungsweise Kontenrahmen),b)in einer Gliederung nach bestimmten Aufgabengebieten (Funktionenübersicht),c)in einer Zusammenfassung nach Buchstabe a und Buchstabe b (Haushaltsquerschnitt); in einer Gruppierung nach bestimmten Arten (Gruppierungsübersicht beziehungsweise Kontenrahmen), in einer Gliederung nach bestimmten Aufgabengebieten (Funktionenübersicht), in einer Zusammenfassung nach Buchstabe a und Buchstabe b (Haushaltsquerschnitt);
+1. Darstellungen der Einnahmen und Ausgaben
+
+a) in einer Gruppierung nach bestimmten Arten (Gruppierungsübersicht beziehungsweise Kontenrahmen),
+
+b) in einer Gliederung nach bestimmten Aufgabengebieten (Funktionenübersicht),
+
+c) in einer Zusammenfassung nach Buchstabe a und Buchstabe b (Haushaltsquerschnitt);
 
 2. eine Übersicht über die den Haushalt in Einnahmen und Ausgaben durchlaufenden Posten;
 
 3. eine Übersicht über die Planstellen der Beamtinnen und Beamten und die Stellen der Arbeitnehmerinnen und Arbeitnehmer.
+
+Die Anlagen sind dem Entwurf des Haushaltsplans beizufügen.
 
 (2) Die Funktionenübersicht richtet sich nach Verwaltungsvorschriften über die Gliederung der Einnahmen und Ausgaben des Haushaltsplans nach Aufgabengebieten (Funktionenplan).
 
@@ -264,16 +298,15 @@ Wenn die Entwicklung der Einnahmen oder Ausgaben es erfordert, kann es das für 
 
 (2) Personalausgaben, die nicht auf Gesetz oder Tarifvertrag beruhen, dürfen nur geleistet werden, wenn dafür Ausgabemittel besonders zur Verfügung gestellt sind.
 
-### § 29 — Baumaßnahmen, größere Beschaffungen, größere
-Entwicklungsvorhaben
+### § 29 — Baumaßnahmen, größere Beschaffungen, größere Entwicklungsvorhaben
 
 (1) Baumaßnahmen dürfen nur begonnen werden, wenn ausführliche Entwurfszeichnungen und Kostenberechnungen vorliegen, es sei denn, daß es sich um kleine Maßnahmen handelt. In den Zeichnungen und Berechnungen darf von den in § 16 bezeichneten Unterlagen nur insoweit abgewichen werden, als die Änderung nicht erheblich ist; weitergehende Ausnahmen bedürfen der Einwilligung des für die Finanzen zuständigen Ministeriums.
 
 (2) Größeren Beschaffungen und größeren Entwicklungsvorhaben sind ausreichende Unterlagen zugrunde zu legen. Absatz 1 Satz 2 gilt entsprechend.
 
-### § 30 — Öffentliche Ausschreibung
+### § 30 — Öffentliche Aufträge
 
-Dem Abschluss von Verträgen über Lieferungen und Leistungen muss eine Öffentliche Ausschreibung oder eine Beschränkte Ausschreibung mit Teilnahmewettbewerb vorausgehen, sofern nicht die Natur des Geschäfts oder besondere Umstände eine Ausnahme rechtfertigen. Teilnahmewettbewerb ist ein Verfahren, bei dem der öffentliche Auftraggeber nach vorheriger öffentlicher Aufforderung zur Teilnahme eine beschränkte Anzahl von geeigneten Unternehmen nach objektiven, transparenten und nichtdiskriminierenden Kriterien auswählt und zur Abgabe von Angeboten auffordert.
+Dem Abschluss von Verträgen über Lieferungen und Leistungen muss eine Öffentliche Ausschreibung, eine Beschränkte Ausschreibung mit Teilnahmewettbewerb, eine Verhandlungsvergabe oder eine freihändige Vergabe jeweils mit Teilnahmewettbewerb oder Bekanntmachung vorausgehen, sofern nicht die Natur des Geschäfts oder besondere Umstände eine Ausnahme rechtfertigen. Teilnahmewettbewerb ist ein Verfahren, bei dem der öffentliche Auftraggeber nach vorheriger öffentlicher Aufforderung zur Teilnahme eine beschränkte Anzahl von geeigneten Unternehmen nach objektiven, transparenten und nichtdiskriminierenden Kriterien auswählt und zur Abgabe von Angeboten auffordert. Bekanntmachung ist eine öffentliche Aufforderung zur Abgabe von Angeboten.
 
 ### § 31 — Änderung von Verträgen, Veränderung von Ansprüchen
 
@@ -291,8 +324,7 @@ Dem Abschluss von Verträgen über Lieferungen und Leistungen muss eine Öffentl
 
 (4) Andere Regelungen in Rechtsvorschriften bleiben unberührt.
 
-## Abschnitt IV: Zahlungen, Buchführung und
-Rechnungslegung
+## Abschnitt IV: Zahlungen, Buchführung und Rechnungslegung
 
 ### § 32 — Zahlungen
 
@@ -324,6 +356,8 @@ Zahlungen dürfen nur von Kassen und Zahlstellen angenommen oder geleistet werde
 
 3. im voraus zu zahlende Dienst-, Versorgungs- und entsprechende Bezüge sowie Renten für den ersten Monat des neuen Haushaltsjahres.
 
+Für doppisch basierte Haushalte sind die §§ 7a und 49a entsprechend anzuwenden.
+
 (5) Die Absätze 3 und 4 Nr. 1 gelten nicht für Steuern, Gebühren, andere Abgaben, Geldstrafen, Geldbußen sowie damit zusammenhängende Kosten.
 
 (6) Ausnahmen von den Absätzen 2 bis 4 können zugelassen werden.
@@ -354,9 +388,45 @@ Zahlungen dürfen nur von Kassen und Zahlstellen angenommen oder geleistet werde
 
 (2) In kameralen Haushalten sind bei den einzelnen Titeln und entsprechend bei den Schlusssummen besonders anzugeben:
 
-1. bei den Einnahmen:a)die Ist-Einnahmen,b)die zu übertragenden Einnahmereste,c)die Summe der Ist-Einnahmen und der zu übertragenden Einnahmereste,d)die vermögenswirksamen Beträge der Ist-Einnahmen, soweit eine Vermögensbuchführung besteht,e)die veranschlagten Einnahmen,f)die aus dem Vorjahr übertragenen Einnahmereste,g)die Summe der veranschlagten Einnahmen und der übertragenen Einnahmereste,h)der Mehr- oder Minderbetrag der Summe aus Buchstabe c gegenüber der Summe aus Buchstabe g; die Ist-Einnahmen, die zu übertragenden Einnahmereste, die Summe der Ist-Einnahmen und der zu übertragenden Einnahmereste, die vermögenswirksamen Beträge der Ist-Einnahmen, soweit eine Vermögensbuchführung besteht, die veranschlagten Einnahmen, die aus dem Vorjahr übertragenen Einnahmereste, die Summe der veranschlagten Einnahmen und der übertragenen Einnahmereste, der Mehr- oder Minderbetrag der Summe aus Buchstabe c gegenüber der Summe aus Buchstabe g;
+1. bei den Einnahmen:
 
-2. bei den Ausgaben:a)die Ist-Ausgaben,b)die zu übertragenden Ausgabereste oder die Vorgriffe,c)die Summe der Ist-Ausgaben und der zu übertragenden Ausgabereste oder der Vorgriffe,d)die vermögenswirksamen Beträge der Ist-Ausgaben, soweit eine Vermögensbuchführung besteht,e)die veranschlagten Ausgaben,f)die aus dem Vorjahr übertragenen Ausgabereste oder die Vorgriffe,g)die Summe der veranschlagten Ausgaben und der übertragenen Ausgabereste oder der Vorgriffe,h)der Mehr- oder Minderbetrag der Summe aus Buchstabe c gegenüber der Summe aus Buchstabe g,i)der Betrag der über- oder außerplanmäßigen Ausgaben sowie der Vorgriffe. die Ist-Ausgaben, die zu übertragenden Ausgabereste oder die Vorgriffe, die Summe der Ist-Ausgaben und der zu übertragenden Ausgabereste oder der Vorgriffe, die vermögenswirksamen Beträge der Ist-Ausgaben, soweit eine Vermögensbuchführung besteht, die veranschlagten Ausgaben, die aus dem Vorjahr übertragenen Ausgabereste oder die Vorgriffe, die Summe der veranschlagten Ausgaben und der übertragenen Ausgabereste oder der Vorgriffe, der Mehr- oder Minderbetrag der Summe aus Buchstabe c gegenüber der Summe aus Buchstabe g, der Betrag der über- oder außerplanmäßigen Ausgaben sowie der Vorgriffe.
+a) die Ist-Einnahmen,
+
+b) die zu übertragenden Einnahmereste,
+
+c) die Summe der Ist-Einnahmen und der zu übertragenden Einnahmereste,
+
+d) die vermögenswirksamen Beträge der Ist-Einnahmen, soweit eine Vermögensbuchführung besteht,
+
+e) die veranschlagten Einnahmen,
+
+f) die aus dem Vorjahr übertragenen Einnahmereste,
+
+g) die Summe der veranschlagten Einnahmen und der übertragenen Einnahmereste,
+
+h) der Mehr- oder Minderbetrag der Summe aus Buchstabe c gegenüber der Summe aus Buchstabe g;
+
+2. bei den Ausgaben:
+
+a) die Ist-Ausgaben,
+
+b) die zu übertragenden Ausgabereste oder die Vorgriffe,
+
+c) die Summe der Ist-Ausgaben und der zu übertragenden Ausgabereste oder der Vorgriffe,
+
+d) die vermögenswirksamen Beträge der Ist-Ausgaben, soweit eine Vermögensbuchführung besteht,
+
+e) die veranschlagten Ausgaben,
+
+f) die aus dem Vorjahr übertragenen Ausgabereste oder die Vorgriffe,
+
+g) die Summe der veranschlagten Ausgaben und der übertragenen Ausgabereste oder der Vorgriffe,
+
+h) der Mehr- oder Minderbetrag der Summe aus Buchstabe c gegenüber der Summe aus Buchstabe g,
+
+i) der Betrag der über- oder außerplanmäßigen Ausgaben sowie der Vorgriffe.
+
+Für doppisch basierte Haushalte sind die §§ 7a, 37 Absatz 3 und 4 sowie § 49a entsprechend anzuwenden.
 
 (3) Für die jeweiligen Ausgaben und entsprechend für die Schlußsummen ist die Höhe der eingegangenen Verpflichtungen und Geldforderungen besonders anzugeben, soweit sie nach § 33 Satz 2 der Buchführung unterliegen.
 
@@ -364,19 +434,45 @@ Zahlungen dürfen nur von Kassen und Zahlstellen angenommen oder geleistet werde
 
 In kameralen Haushalten sind in dem kassenmäßigen Abschluss nachzuweisen:
 
-1. a)die Summe der Ist-Einnahmen,b)die Summe der Ist-Ausgaben,c)der Unterschied aus Buchstabe a und Buchstabe b (kassenmäßiges Jahresergebnis),d)die haushaltsmäßig noch nicht abgewickelten kassenmäßigen Jahresergebnisse früherer Jahre,e)das kassenmäßige Gesamtergebnis aus Buchstabe c und Buchstabe d; die Summe der Ist-Einnahmen, die Summe der Ist-Ausgaben, der Unterschied aus Buchstabe a und Buchstabe b (kassenmäßiges Jahresergebnis), die haushaltsmäßig noch nicht abgewickelten kassenmäßigen Jahresergebnisse früherer Jahre, das kassenmäßige Gesamtergebnis aus Buchstabe c und Buchstabe d;
+1. a) die Summe der Ist-Einnahmen,
 
-2. a)die Summe der Ist-Einnahmen mit Ausnahme der Einnahmen aus Krediten vom Kreditmarkt, der Entnahmen aus Rücklagen, der Einnahmen aus kassenmäßigen Überschüssen und der Münzeinnahmen,b)die Summe der Ist-Ausgaben mit Ausnahme der Ausgaben zur Schuldentilgung am Kreditmarkt, der Zuführungen an Rücklagen und der Ausgaben zur Deckung eines kassenmäßigen Fehlbetrags,c)der Finanzierungssaldo aus Buchstabe a und Buchstabe b. die Summe der Ist-Einnahmen mit Ausnahme der Einnahmen aus Krediten vom Kreditmarkt, der Entnahmen aus Rücklagen, der Einnahmen aus kassenmäßigen Überschüssen und der Münzeinnahmen, die Summe der Ist-Ausgaben mit Ausnahme der Ausgaben zur Schuldentilgung am Kreditmarkt, der Zuführungen an Rücklagen und der Ausgaben zur Deckung eines kassenmäßigen Fehlbetrags, der Finanzierungssaldo aus Buchstabe a und Buchstabe b.
+b) die Summe der Ist-Ausgaben,
+
+c) der Unterschied aus Buchstabe a und Buchstabe b (kassenmäßiges Jahresergebnis),
+
+d) die haushaltsmäßig noch nicht abgewickelten kassenmäßigen Jahresergebnisse früherer Jahre,
+
+e) das kassenmäßige Gesamtergebnis aus Buchstabe c und Buchstabe d;
+
+2. a) die Summe der Ist-Einnahmen mit Ausnahme der Einnahmen aus Krediten vom Kreditmarkt, der Entnahmen aus Rücklagen, der Einnahmen aus kassenmäßigen Überschüssen und der Münzeinnahmen,
+
+b) die Summe der Ist-Ausgaben mit Ausnahme der Ausgaben zur Schuldentilgung am Kreditmarkt, der Zuführungen an Rücklagen und der Ausgaben zur Deckung eines kassenmäßigen Fehlbetrags,
+
+c) der Finanzierungssaldo aus Buchstabe a und Buchstabe b.
+
+Für doppisch basierte Haushalte sind die §§ 7a, 37 Absatz 3 und 4 sowie § 49a entsprechend anzuwenden.
 
 ### § 40 — Haushaltsabschluß
 
 In kameralen Haushalten sind in dem Haushaltsabschluss nachzuweisen:
 
-1. a)das kassenmäßige Jahresergebnis nach § 39 Nr. 1 Buchstabe c,b)das kassenmäßige Gesamtergebnis nach § 39 Nr. 1 Buchstabe e; das kassenmäßige Jahresergebnis nach § 39 Nr. 1 Buchstabe c, das kassenmäßige Gesamtergebnis nach § 39 Nr. 1 Buchstabe e;
+1. a) das kassenmäßige Jahresergebnis nach § 39 Nr. 1 Buchstabe c,
 
-2. a)die aus dem Vorjahr übertragenen Einnahmereste und Ausgabereste,b)die in das folgende Haushaltsjahr zu übertragenden Einnahmereste und Ausgabereste,c)der Unterschied aus Buchstabe a und Buchstabe b,d)das rechnungsmäßige Jahresergebnis aus Nummer 1 Buchstabe a und Nummer 2 Buchstabe c,e)das rechnungsmäßige Gesamtergebnis aus Nummer 1 Buchstabe b und Nummer 2 Buchstabe b; die aus dem Vorjahr übertragenen Einnahmereste und Ausgabereste, die in das folgende Haushaltsjahr zu übertragenden Einnahmereste und Ausgabereste, der Unterschied aus Buchstabe a und Buchstabe b, das rechnungsmäßige Jahresergebnis aus Nummer 1 Buchstabe a und Nummer 2 Buchstabe c, das rechnungsmäßige Gesamtergebnis aus Nummer 1 Buchstabe b und Nummer 2 Buchstabe b;
+b) das kassenmäßige Gesamtergebnis nach § 39 Nr. 1 Buchstabe e;
+
+2. a) die aus dem Vorjahr übertragenen Einnahmereste und Ausgabereste,
+
+b) die in das folgende Haushaltsjahr zu übertragenden Einnahmereste und Ausgabereste,
+
+c) der Unterschied aus Buchstabe a und Buchstabe b,
+
+d) das rechnungsmäßige Jahresergebnis aus Nummer 1 Buchstabe a und Nummer 2 Buchstabe c,
+
+e) das rechnungsmäßige Gesamtergebnis aus Nummer 1 Buchstabe b und Nummer 2 Buchstabe b;
 
 3. die Höhe der eingegangenen Verpflichtungen und Geldforderungen, soweit sie nach § 33 Satz 2 der Buchführung unterliegen.
+
+Für doppisch basierte Haushalte sind die §§ 7a, 37 Absatz 3 und 4 sowie § 49a entsprechend anzuwenden.
 
 ### § 41 — Abschlußbericht
 
@@ -412,12 +508,13 @@ Der kassenmäßige Abschluß und der Haushaltsabschluß sind in einem Bericht zu
 
 3. vom Bund oder Land Zuwendungen erhalten.
 
+Leiten diese Stellen die Mittel an Dritte weiter, so kann der Rechnungshof auch bei diesen prüfen.
+
 (2) Die Prüfung erstreckt sich auf die bestimmungsmäßige und wirtschaftliche Verwaltung und Verwendung. Bei Zuwendungen kann sie sich auch auf die sonstige Haushalts- und Wirtschaftsführung des Empfängers erstrecken, soweit es der Rechnungshof für seine Prüfung für notwendig hält.
 
 (3) Bei der Gewährung von Krediten aus Haushaltsmitteln sowie bei der Übernahme von Bürgschaften, Garantien oder sonstigen Gewährleistungen durch den Bund oder das Land kann der Rechnungshof bei den Beteiligten prüfen, ob sie ausreichende Vorkehrungen gegen Nachteile für den Bund oder das Land getroffen oder ob die Voraussetzungen für eine Inanspruchnahme des Bundes oder des Landes vorgelegen haben.
 
-### § 44 — Prüfung staatlicher Betätigung bei privatrechtlichen
-Unternehmen
+### § 44 — Prüfung staatlicher Betätigung bei privatrechtlichen Unternehmen
 
 (1) Der Rechnungshof prüft die Betätigung des Bundes oder des Landes bei Unternehmen in einer Rechtsform des privaten Rechts, an denen der Bund oder das Land unmittelbar oder mittelbar beteiligt ist, unter Beachtung kaufmännischer Grundsätze.
 
@@ -441,9 +538,7 @@ Sind für die Prüfung mehrere Rechnungshöfe zuständig, so soll gemeinsam gepr
 
 (2) Die Rechnung des Rechnungshofes wird von den gesetzgebenden Körperschaften geprüft, die auch die Entlastung erteilen.
 
-## Abschnitt VI: Sondervermögen des Bundes oder
-des Landes und bundesunmittelbare oder landesunmittelbare
-juristische Personen des öffentlichen Rechts
+## Abschnitt VI: Sondervermögen des Bundes oder des Landes und bundesunmittelbare oder landesunmittelbare juristische Personen des öffentlichen Rechts
 
 ### § 48 — Grundsatz
 
@@ -453,8 +548,7 @@ juristische Personen des öffentlichen Rechts
 
 (3) Für Unternehmen in der Rechtsform einer juristischen Person des privaten Rechts, an denen die in Absatz 2 Satz 1 genannten Unternehmen unmittelbar oder mittelbar mit Mehrheit beteiligt sind, gelten die §§ 53 und 54 entsprechend.
 
-## Teil II: Vorschriften, die einheitlich und
-unmittelbar gelten
+## Teil II: Vorschriften, die einheitlich und unmittelbar gelten
 
 ### § 49 — Grundsatz
 
@@ -512,7 +606,13 @@ Zur Koordinierung der Haushalts- und Finanzplanungen des Bundes, der Länder und
 
 1. im Rahmen der Abschlußprüfung auch die Ordnungsmäßigkeit der Geschäftsführung prüfen läßt;
 
-2. die Abschlußprüfer beauftragt, in ihrem Bericht auch darzustellena)die Entwicklung der Vermögens- und Ertragslage sowie die Liquidität und Rentabilität der Gesellschaft, b)verlustbringende Geschäfte und die Ursachen der Verluste, wenn diese Geschäfte und die Ursachen für die Vermögens- und Ertragslage von Bedeutung waren, c)die Ursachen eines in der Gewinn- und Verlustrechnung ausgewiesenen Jahresfehlbetrages; die Entwicklung der Vermögens- und Ertragslage sowie die Liquidität und Rentabilität der Gesellschaft, verlustbringende Geschäfte und die Ursachen der Verluste, wenn diese Geschäfte und die Ursachen für die Vermögens- und Ertragslage von Bedeutung waren, die Ursachen eines in der Gewinn- und Verlustrechnung ausgewiesenen Jahresfehlbetrages;
+2. die Abschlußprüfer beauftragt, in ihrem Bericht auch darzustellen
+
+a) die Entwicklung der Vermögens- und Ertragslage sowie die Liquidität und Rentabilität der Gesellschaft,
+
+b) verlustbringende Geschäfte und die Ursachen der Verluste, wenn diese Geschäfte und die Ursachen für die Vermögens- und Ertragslage von Bedeutung waren,
+
+c) die Ursachen eines in der Gewinn- und Verlustrechnung ausgewiesenen Jahresfehlbetrages;
 
 3. ihr den Prüfungsbericht der Abschlußprüfer und, wenn das Unternehmen einen Konzernabschluß aufzustellen hat, auch den Prüfungsbericht der Konzernabschlußprüfer unverzüglich nach Eingang übersendet.
 
@@ -550,8 +650,7 @@ Zur Koordinierung der Haushalts- und Finanzplanungen des Bundes, der Länder und
 
 ## Teil III: Übergangs- und Schlußbestimmungen
 
-### § 58 — Öffentlich-rechtliche Dienst- oder Amtsverhältnisse,
-Zuständigkeitsregelungen
+### § 58 — Öffentlich-rechtliche Dienst- oder Amtsverhältnisse, Zuständigkeitsregelungen
 
 (1) Vorschriften dieses Gesetzes für Beamte sind auf andere öffentlich-rechtliche Dienst- oder Amtsverhältnisse entsprechend anzuwenden.
 

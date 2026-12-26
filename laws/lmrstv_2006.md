@@ -2,7 +2,8 @@
 
 **Abkürzung:** LMRStV 2006
 **Ausfertigungsdatum:** 2006-09-19
-**Stand:** Neugefasst durch Bek. v. 9.5.2017 I 1170; 2018 I 1389;
+**Stand:** Zuletzt geändert durch Art. 1 V v. 19.4.2023 I Nr. 114
+**Hinweis:** Neugefasst durch Bek. v. 9.5.2017 I 1170; 2018 I 1389;
 
 ---
 
@@ -34,7 +35,15 @@ Ordnungswidrig im Sinne des § 60 Absatz 4 Nummer 2 Buchstabe a des Lebensmittel
 
 3. entgegen Artikel 4 Absatz 2 in Verbindung mit Anhang II Kapitel II Nummer 3 Satz 2 eine Vorrichtung zum Waschen von Lebensmitteln nicht sauber hält,
 
-4. entgegen Artikel 4 Absatz 2 in Verbindung mit Anhang II Kapitel IV a)Nummer 1 einen Transportbehälter oder einen Container nicht sauber oder nicht instand hält,b)Nummer 4 Satz 1 ein Lebensmittel in einem anderen als dort genannten Container oder Tank befördert,c)Nummer 4 Satz 2 einen Container nicht als Beförderungsmittel für Lebensmittel ausweist oderd)Nummer 5 einen Transportbehälter oder einen Container nicht, nicht richtig oder nicht rechtzeitig reinigt, Nummer 1 einen Transportbehälter oder einen Container nicht sauber oder nicht instand hält, Nummer 4 Satz 1 ein Lebensmittel in einem anderen als dort genannten Container oder Tank befördert, Nummer 4 Satz 2 einen Container nicht als Beförderungsmittel für Lebensmittel ausweist oder Nummer 5 einen Transportbehälter oder einen Container nicht, nicht richtig oder nicht rechtzeitig reinigt,
+4. entgegen Artikel 4 Absatz 2 in Verbindung mit Anhang II Kapitel IV
+
+a) Nummer 1 einen Transportbehälter oder einen Container nicht sauber oder nicht instand hält,
+
+b) Nummer 4 Satz 1 ein Lebensmittel in einem anderen als dort genannten Container oder Tank befördert,
+
+c) Nummer 4 Satz 2 einen Container nicht als Beförderungsmittel für Lebensmittel ausweist oder
+
+d) Nummer 5 einen Transportbehälter oder einen Container nicht, nicht richtig oder nicht rechtzeitig reinigt,
 
 5. entgegen Artikel 4 Absatz 2 in Verbindung mit Anhang II Kapitel V Nummer 1 Buchstabe a Gegenstände, Armaturen oder Ausrüstungen, mit denen Lebensmittel in Berührung kommen, nicht oder nicht richtig reinigt,
 
@@ -52,13 +61,37 @@ Ordnungswidrig im Sinne des § 60 Absatz 4 Nummer 2 Buchstabe a des Lebensmittel
 
 2. Abschnitt VI Nummer 1 nicht sicherstellt, dass ein dort genanntes Teil für die Herstellung von Fleischerzeugnissen nicht verwendet wird,
 
-3. Abschnitt VII a)Kapitel II Teil A Nummer 1 lebende Muscheln erntet,b)Kapitel II Teil A Nummer 2 in Verbindung mit Kapitel V Nummer 2 lebende Muscheln für den unmittelbaren menschlichen Verzehr in den Verkehr bringt,c)Kapitel II Teil A Nummer 3 lebende Muscheln zum menschlichen Verzehr in Verkehr bringt,d)Kapitel II Teil C Nummer 2 Satz 2 Buchstabe c lebende Muscheln nicht mindestens über einen Zeitraum von zwei Monaten in Meerwasser lagert,e)Kapitel IX Nummer 1 in Verbindung mit Kapitel V Nummer 2 Kammmuscheln in den Verkehr bringt oderf)Kapitel IX Nummer 3 Satz 1 Kammmuscheln für den menschlichen Verzehr in den Verkehr bringt, Kapitel II Teil A Nummer 1 lebende Muscheln erntet, Kapitel II Teil A Nummer 2 in Verbindung mit Kapitel V Nummer 2 lebende Muscheln für den unmittelbaren menschlichen Verzehr in den Verkehr bringt, Kapitel II Teil A Nummer 3 lebende Muscheln zum menschlichen Verzehr in Verkehr bringt, Kapitel II Teil C Nummer 2 Satz 2 Buchstabe c lebende Muscheln nicht mindestens über einen Zeitraum von zwei Monaten in Meerwasser lagert, Kapitel IX Nummer 1 in Verbindung mit Kapitel V Nummer 2 Kammmuscheln in den Verkehr bringt oder Kapitel IX Nummer 3 Satz 1 Kammmuscheln für den menschlichen Verzehr in den Verkehr bringt,
+3. Abschnitt VII
+
+a) Kapitel II Teil A Nummer 1 lebende Muscheln erntet,
+
+b) Kapitel II Teil A Nummer 2 in Verbindung mit Kapitel V Nummer 2 lebende Muscheln für den unmittelbaren menschlichen Verzehr in den Verkehr bringt,
+
+c) Kapitel II Teil A Nummer 3 lebende Muscheln zum menschlichen Verzehr in Verkehr bringt,
+
+d) Kapitel II Teil C Nummer 2 Satz 2 Buchstabe c lebende Muscheln nicht mindestens über einen Zeitraum von zwei Monaten in Meerwasser lagert,
+
+e) Kapitel IX Nummer 1 in Verbindung mit Kapitel V Nummer 2 Kammmuscheln in den Verkehr bringt oder
+
+f) Kapitel IX Nummer 3 Satz 1 Kammmuscheln für den menschlichen Verzehr in den Verkehr bringt,
 
 4. Abschnitt VIII Kapitel III Teil D Nummer 1 in Verbindung mit Nummer 2 nicht sicherstellt, dass ein Rohstoff oder ein Enderzeugnis einer dort genannten Gefrierbehandlung unterzogen wird,
 
-4a. Abschnitt VIII Kapitel IV Teil B Nummer 1 Satz 1 a)Buchstabe a nicht sicherstellt, dass ein Rohstoff von einem dort genannten Betrieb oder Fischereifahrzeug stammt, oderb)Buchstabe b nicht sicherstellt, dass ein Rohstoff aus einem Fischereierzeugnis stammt, das genusstauglich ist, Buchstabe a nicht sicherstellt, dass ein Rohstoff von einem dort genannten Betrieb oder Fischereifahrzeug stammt, oder Buchstabe b nicht sicherstellt, dass ein Rohstoff aus einem Fischereierzeugnis stammt, das genusstauglich ist,
+4a. Abschnitt VIII Kapitel IV Teil B Nummer 1 Satz 1
 
-5. Abschnitt VIII Kapitel V a)Teil C in Verbindung mit Anhang II Abschnitt II Kapitel I Nummer 1 Satz 1 der Verordnung (EG) Nr. 2074/2005 ein unverarbeitetes Fischereierzeugnis, das den TVB-N-Grenzwert überschreitet,b)Teil D Satz 2 ein Fischereierzeugnis für den menschlichen Verzehr oderc)Teil E Nummer 1 Satz 1 oder Nummer 2 Satz 1 ein dort genanntes Fischereierzeugnisin Verkehr bringt, Teil C in Verbindung mit Anhang II Abschnitt II Kapitel I Nummer 1 Satz 1 der Verordnung (EG) Nr. 2074/2005 ein unverarbeitetes Fischereierzeugnis, das den TVB-N-Grenzwert überschreitet, Teil D Satz 2 ein Fischereierzeugnis für den menschlichen Verzehr oder Teil E Nummer 1 Satz 1 oder Nummer 2 Satz 1 ein dort genanntes Fischereierzeugnis
+a) Buchstabe a nicht sicherstellt, dass ein Rohstoff von einem dort genannten Betrieb oder Fischereifahrzeug stammt, oder
+
+b) Buchstabe b nicht sicherstellt, dass ein Rohstoff aus einem Fischereierzeugnis stammt, das genusstauglich ist,
+
+5. Abschnitt VIII Kapitel V
+
+a) Teil C in Verbindung mit Anhang II Abschnitt II Kapitel I Nummer 1 Satz 1 der Verordnung (EG) Nr. 2074/2005 ein unverarbeitetes Fischereierzeugnis, das den TVB-N-Grenzwert überschreitet,
+
+b) Teil D Satz 2 ein Fischereierzeugnis für den menschlichen Verzehr oder
+
+c) Teil E Nummer 1 Satz 1 oder Nummer 2 Satz 1 ein dort genanntes Fischereierzeugnis
+
+in Verkehr bringt,
 
 6. Abschnitt IX Kapitel I Teil I Nummer 4 in Verbindung mit Nummer 1 Buchstabe a, c bis e oder Nummer 2 oder Teil II B Nummer 1 Buchstabe b Halbsatz 2 Rohmilch, Kolostrum oder Milch für den menschlichen Verzehr verwendet,
 
@@ -66,9 +99,21 @@ Ordnungswidrig im Sinne des § 60 Absatz 4 Nummer 2 Buchstabe a des Lebensmittel
 
 8. Abschnitt XII Kapitel II Nummer 2 ein Lösungsmittel gebraucht,
 
-9. Abschnitt XIV a)Kapitel I Nummer 1 in Verbindung mit Nummer 3 oder 4 Gelatine herstellt,b)Kapitel I Nummer 2 bei der Herstellung von Gelatine Häute oder Felle verwendet oderc)Kapitel IV nicht sicherstellt, dass beim Inverkehrbringen von Gelatine die dort genannten Rückstandsgrenzwerte eingehalten sind oder Kapitel I Nummer 1 in Verbindung mit Nummer 3 oder 4 Gelatine herstellt, Kapitel I Nummer 2 bei der Herstellung von Gelatine Häute oder Felle verwendet oder Kapitel IV nicht sicherstellt, dass beim Inverkehrbringen von Gelatine die dort genannten Rückstandsgrenzwerte eingehalten sind oder
+9. Abschnitt XIV
 
-10. Abschnitt XV a)Kapitel I Nummer 1 in Verbindung mit Nummer 3 oder 4 Kollagen herstellt,b)Kapitel I Nummer 2 bei der Herstellung von Kollagen Häute oder Felle verwendet oderc)Kapitel IV nicht sicherstellt, dass beim Inverkehrbringen von Kollagen die dort genannten Rückstandsgrenzwerte eingehalten sind. Kapitel I Nummer 1 in Verbindung mit Nummer 3 oder 4 Kollagen herstellt, Kapitel I Nummer 2 bei der Herstellung von Kollagen Häute oder Felle verwendet oder Kapitel IV nicht sicherstellt, dass beim Inverkehrbringen von Kollagen die dort genannten Rückstandsgrenzwerte eingehalten sind.
+a) Kapitel I Nummer 1 in Verbindung mit Nummer 3 oder 4 Gelatine herstellt,
+
+b) Kapitel I Nummer 2 bei der Herstellung von Gelatine Häute oder Felle verwendet oder
+
+c) Kapitel IV nicht sicherstellt, dass beim Inverkehrbringen von Gelatine die dort genannten Rückstandsgrenzwerte eingehalten sind oder
+
+10. Abschnitt XV
+
+a) Kapitel I Nummer 1 in Verbindung mit Nummer 3 oder 4 Kollagen herstellt,
+
+b) Kapitel I Nummer 2 bei der Herstellung von Kollagen Häute oder Felle verwendet oder
+
+c) Kapitel IV nicht sicherstellt, dass beim Inverkehrbringen von Kollagen die dort genannten Rückstandsgrenzwerte eingehalten sind.
 
 (2) Nach § 59 Absatz 3 Nummer 2 Buchstabe a des Lebensmittel- und Futtermittelgesetzbuches wird bestraft, wer gegen die Verordnung (EG) Nr. 853/2004 verstößt, indem er entgegen Artikel 3 Absatz 1 in Verbindung mit Anhang III
 
@@ -80,25 +125,135 @@ Ordnungswidrig im Sinne des § 60 Absatz 4 Nummer 2 Buchstabe a des Lebensmittel
 
 (4) Ordnungswidrig im Sinne des § 60 Absatz 4 Nummer 2 Buchstabe a des Lebensmittel- und Futtermittelgesetzbuches handelt, wer gegen die Verordnung (EG) Nr. 853/2004 verstößt, indem er vorsätzlich oder fahrlässig
 
-1. entgegen Artikel 3 Absatz 1 in Verbindung mit Anhang II Abschnitt III a)Nummer 1 in Verbindung mit Nummer 2 oder 3 ein Tier in Räumlichkeiten eines Schlachthofes zulässt,b)Nummer 5 Satz 1 eine Information nicht, nicht richtig oder nicht rechtzeitig zur Verfügung stellt oderc)Nummer 6 Satz 1 den amtlichen Tierarzt nicht oder nicht rechtzeitig in Kenntnis setzt, Nummer 1 in Verbindung mit Nummer 2 oder 3 ein Tier in Räumlichkeiten eines Schlachthofes zulässt, Nummer 5 Satz 1 eine Information nicht, nicht richtig oder nicht rechtzeitig zur Verfügung stellt oder Nummer 6 Satz 1 den amtlichen Tierarzt nicht oder nicht rechtzeitig in Kenntnis setzt,
+1. entgegen Artikel 3 Absatz 1 in Verbindung mit Anhang II Abschnitt III
+
+a) Nummer 1 in Verbindung mit Nummer 2 oder 3 ein Tier in Räumlichkeiten eines Schlachthofes zulässt,
+
+b) Nummer 5 Satz 1 eine Information nicht, nicht richtig oder nicht rechtzeitig zur Verfügung stellt oder
+
+c) Nummer 6 Satz 1 den amtlichen Tierarzt nicht oder nicht rechtzeitig in Kenntnis setzt,
 
 1a. entgegen Artikel 3 Absatz 1 in Verbindung mit Anhang II Abschnitt IV Nummer 2 nicht dafür sorgt, dass der zuständigen Behörde eine dort genannte Information zur Verfügung gestellt wird,
 
-2. entgegen Artikel 3 Absatz 1 in Verbindung mit Anhang III Abschnitt I a)Kapitel IV Nummer 2 Buchstabe a Fleisch für den menschlichen Verzehr verwendet,b)Kapitel IV Nummer 8 einen Schlachtkörper oder einen Körperteil nicht vollständig enthäutet,c)Kapitel IV Nummer 9 Satz 1 ein Schwein nicht, nicht richtig oder nicht rechtzeitig entborstet,d)Kapitel IV Nummer 20 eine Einrichtung nicht, nicht richtig oder nicht rechtzeitig reinigt, nicht, nicht richtig oder nicht rechtzeitig wäscht oder nicht, nicht richtig oder nicht rechtzeitig desinfiziert,e)Kapitel V Nummer 2 Satz 2 Buchstabe b, auch in Verbindung mit Abschnitt IV Kapitel II Nummer 9, nicht sicherstellt, dass Fleisch auf einer nicht höheren als dort genannten Temperatur gehalten wird oderf)Kapitel VII Nummer 5 Fleisch nicht richtig lagert oder nicht richtig befördert, Kapitel IV Nummer 2 Buchstabe a Fleisch für den menschlichen Verzehr verwendet, Kapitel IV Nummer 8 einen Schlachtkörper oder einen Körperteil nicht vollständig enthäutet, Kapitel IV Nummer 9 Satz 1 ein Schwein nicht, nicht richtig oder nicht rechtzeitig entborstet, Kapitel IV Nummer 20 eine Einrichtung nicht, nicht richtig oder nicht rechtzeitig reinigt, nicht, nicht richtig oder nicht rechtzeitig wäscht oder nicht, nicht richtig oder nicht rechtzeitig desinfiziert, Kapitel V Nummer 2 Satz 2 Buchstabe b, auch in Verbindung mit Abschnitt IV Kapitel II Nummer 9, nicht sicherstellt, dass Fleisch auf einer nicht höheren als dort genannten Temperatur gehalten wird oder Kapitel VII Nummer 5 Fleisch nicht richtig lagert oder nicht richtig befördert,
+2. entgegen Artikel 3 Absatz 1 in Verbindung mit Anhang III Abschnitt I
 
-3. entgegen Artikel 3 Absatz 1 in Verbindung mit Anhang III Abschnitt II a)Kapitel I Nummer 3 Satz 2 einen Transportbehälter nicht, nicht richtig oder nicht rechtzeitig reinigt, nicht, nicht richtig oder nicht rechtzeitig wäscht oder nicht, nicht richtig oder nicht rechtzeitig desinfiziert,b)Kapitel IV Nummer 1 Buchstabe a Fleisch für den menschlichen Verzehr verwendet,c)Kapitel IV Nummer 10 Satz 1 ein Tier schlachtet,d)Kapitel IV Nummer 10 Satz 2 Halbsatz 2 einen Schlachtraum nicht, nicht richtig oder nicht rechtzeitig reinigt oder nicht, nicht richtig oder nicht rechtzeitig desinfiziert,e)Kapitel V Nummer 1 Buchstabe b, auch in Verbindung mit Abschnitt IV Kapitel III Nummer 7, nicht sicherstellt, dass die Temperatur des Fleisches auf höchstens 4 °C gehalten wird,f)Kapitel V Nummer 4, auch in Verbindung mit Abschnitt IV Kapitel III Nummer 7, Fleisch nicht richtig lagert oder nicht richtig befördert,g)Kapitel VI Satz 1 ohne Genehmigung der zuständigen Behörde Geflügel im Haltungsbetrieb schlachtet,h)Kapitel VI Nummer 6 oder 7 als Lebensmittelunternehmer, der in seinem Haltungsbetrieb Geflügel schlachtet, einem Schlachtkörper die Erklärung oder die Bescheinigung nicht oder nicht rechtzeitig beifügt oderi)Kapitel VI Nummer 8 Satz 2 ein Tier nicht, nicht richtig oder nicht rechtzeitig ausweidet, Kapitel I Nummer 3 Satz 2 einen Transportbehälter nicht, nicht richtig oder nicht rechtzeitig reinigt, nicht, nicht richtig oder nicht rechtzeitig wäscht oder nicht, nicht richtig oder nicht rechtzeitig desinfiziert, Kapitel IV Nummer 1 Buchstabe a Fleisch für den menschlichen Verzehr verwendet, Kapitel IV Nummer 10 Satz 1 ein Tier schlachtet, Kapitel IV Nummer 10 Satz 2 Halbsatz 2 einen Schlachtraum nicht, nicht richtig oder nicht rechtzeitig reinigt oder nicht, nicht richtig oder nicht rechtzeitig desinfiziert, Kapitel V Nummer 1 Buchstabe b, auch in Verbindung mit Abschnitt IV Kapitel III Nummer 7, nicht sicherstellt, dass die Temperatur des Fleisches auf höchstens 4 °C gehalten wird, Kapitel V Nummer 4, auch in Verbindung mit Abschnitt IV Kapitel III Nummer 7, Fleisch nicht richtig lagert oder nicht richtig befördert, Kapitel VI Satz 1 ohne Genehmigung der zuständigen Behörde Geflügel im Haltungsbetrieb schlachtet, Kapitel VI Nummer 6 oder 7 als Lebensmittelunternehmer, der in seinem Haltungsbetrieb Geflügel schlachtet, einem Schlachtkörper die Erklärung oder die Bescheinigung nicht oder nicht rechtzeitig beifügt oder Kapitel VI Nummer 8 Satz 2 ein Tier nicht, nicht richtig oder nicht rechtzeitig ausweidet,
+a) Kapitel IV Nummer 2 Buchstabe a Fleisch für den menschlichen Verzehr verwendet,
 
-4. entgegen Artikel 3 Absatz 1 in Verbindung mit Anhang III Abschnitt IV a)Kapitel II Nummer 4 Buchstabe c Kopf oder Eingeweide nicht oder nicht vollständig beim Wildkörper belässt oderb)Kapitel II Nummer 6 das Übereinanderlegen von Wildkörpern nicht vermeidet oderc)Kapitel II Nummer 8 Buchstabe a frei lebendes Großwild enthäutet oder in den Verkehr bringt, Kapitel II Nummer 4 Buchstabe c Kopf oder Eingeweide nicht oder nicht vollständig beim Wildkörper belässt oder Kapitel II Nummer 6 das Übereinanderlegen von Wildkörpern nicht vermeidet oder Kapitel II Nummer 8 Buchstabe a frei lebendes Großwild enthäutet oder in den Verkehr bringt,
+b) Kapitel IV Nummer 8 einen Schlachtkörper oder einen Körperteil nicht vollständig enthäutet,
 
-5. entgegen Artikel 3 Absatz 1 in Verbindung mit Anhang III Abschnitt V Kapitel III a)Nummer 1 Satz 2 nicht sicherstellt, dass das Fleisch nicht eine höhere als die dort genannte Temperatur aufweist und nur nach Bedarf in den Arbeitsraum gebracht wird,b)Nummer 2 Buchstabe b Hackfleisch oder Fleischzubereitungen aus gekühltem Fleisch nach Ablauf der dort genannten Fristen herstellt,c)Nummer 2 Buchstabe c Satz 1 Hackfleisch oder Fleischzubereitungen nicht, nicht richtig oder nicht rechtzeitig umhüllt, nicht, nicht richtig oder nicht rechtzeitig verpackt, nicht, nicht richtig oder nicht rechtzeitig kühlt oder nicht, nicht richtig oder nicht rechtzeitig gefriert,d)Nummer 2 Buchstabe c Satz 2 eine dort genannte Temperatur bei der Lagerung oder Beförderung nicht einhält odere)Nummer 5 Hackfleisch, Fleischzubereitungen oder Separatorenfleisch nach dem Auftauen wieder einfriert, Nummer 1 Satz 2 nicht sicherstellt, dass das Fleisch nicht eine höhere als die dort genannte Temperatur aufweist und nur nach Bedarf in den Arbeitsraum gebracht wird, Nummer 2 Buchstabe b Hackfleisch oder Fleischzubereitungen aus gekühltem Fleisch nach Ablauf der dort genannten Fristen herstellt, Nummer 2 Buchstabe c Satz 1 Hackfleisch oder Fleischzubereitungen nicht, nicht richtig oder nicht rechtzeitig umhüllt, nicht, nicht richtig oder nicht rechtzeitig verpackt, nicht, nicht richtig oder nicht rechtzeitig kühlt oder nicht, nicht richtig oder nicht rechtzeitig gefriert, Nummer 2 Buchstabe c Satz 2 eine dort genannte Temperatur bei der Lagerung oder Beförderung nicht einhält oder Nummer 5 Hackfleisch, Fleischzubereitungen oder Separatorenfleisch nach dem Auftauen wieder einfriert,
+c) Kapitel IV Nummer 9 Satz 1 ein Schwein nicht, nicht richtig oder nicht rechtzeitig entborstet,
 
-6. entgegen Artikel 3 Absatz 1 in Verbindung mit Anhang III Abschnitt VII a)Kapitel I Nummer 1 lebende Muscheln in den Verkehr bringt,b)Kapitel I Nummer 3 in Verbindung mit Nummer 4 lebende Muscheln befördert,c)Kapitel I Nummer 6 eine Abschrift des Registrierscheins nicht oder nicht mindestens zwölf Monate aufbewahrt,d)Kapitel II Teil B Nummer 1 Satz 2 Buchstabe d oder Teil C Nummer 1 Satz 1 ein anderes als dort genanntes Gebiet nutzt,e)Kapitel II Teil C Nummer 3 nicht, nicht richtig oder nicht vollständig Buch führt,f)Kapitel IV Teil A Nummer 1 lebende Muscheln nicht von Schlamm oder angesammelten Schmutzpartikeln befreit,g)Kapitel IV Teil A Nummer 6 in einem Reinigungsbecken Krebstiere, Fische oder andere Meerestiere hält,h)Kapitel IV Teil A Nummer 7 als Lebensmittelunternehmer, der lebende Muscheln reinigt, ein Packstück nicht mit einem Etikett versieht,i)Kapitel VI Nummer 1 Austern nicht richtig umhüllt oder nicht richtig verpackt,j)Kapitel VII Nummer 3 oder Kapitel IX Nummer 4 Buchstabe b in Verbindung mit Kapitel VII Nummer 3 ein dort bezeichnetes Etikett nicht oder nicht mindestens 60 Tage aufbewahrt oderk)Kapitel VIII Nummer 2 lebende Muscheln in Wasser eintaucht oder mit Wasser besprengt, Kapitel I Nummer 1 lebende Muscheln in den Verkehr bringt, Kapitel I Nummer 3 in Verbindung mit Nummer 4 lebende Muscheln befördert, Kapitel I Nummer 6 eine Abschrift des Registrierscheins nicht oder nicht mindestens zwölf Monate aufbewahrt, Kapitel II Teil B Nummer 1 Satz 2 Buchstabe d oder Teil C Nummer 1 Satz 1 ein anderes als dort genanntes Gebiet nutzt, Kapitel II Teil C Nummer 3 nicht, nicht richtig oder nicht vollständig Buch führt, Kapitel IV Teil A Nummer 1 lebende Muscheln nicht von Schlamm oder angesammelten Schmutzpartikeln befreit, Kapitel IV Teil A Nummer 6 in einem Reinigungsbecken Krebstiere, Fische oder andere Meerestiere hält, Kapitel IV Teil A Nummer 7 als Lebensmittelunternehmer, der lebende Muscheln reinigt, ein Packstück nicht mit einem Etikett versieht, Kapitel VI Nummer 1 Austern nicht richtig umhüllt oder nicht richtig verpackt, Kapitel VII Nummer 3 oder Kapitel IX Nummer 4 Buchstabe b in Verbindung mit Kapitel VII Nummer 3 ein dort bezeichnetes Etikett nicht oder nicht mindestens 60 Tage aufbewahrt oder Kapitel VIII Nummer 2 lebende Muscheln in Wasser eintaucht oder mit Wasser besprengt,
+d) Kapitel IV Nummer 20 eine Einrichtung nicht, nicht richtig oder nicht rechtzeitig reinigt, nicht, nicht richtig oder nicht rechtzeitig wäscht oder nicht, nicht richtig oder nicht rechtzeitig desinfiziert,
 
-7. entgegen Artikel 3 Absatz 1 in Verbindung mit Anhang III Abschnitt VIII a)Kapitel III Teil A Nummer 1 Satz 1 ein Erzeugnis nicht, nicht richtig oder nicht rechtzeitig lagert,b)Kapitel III Teil D Nummer 4 Buchstabe a ein dort genanntes Fischereierzeugnis in den Verkehr bringt,c)Kapitel III Teil D Nummer 4 Buchstabe b Satz 1 nicht sicherstellt, dass ein dort genanntes Fischereierzeugnis von einem dort genannten Fanggrund oder von einer dort genannten Fischzucht stammt,d)Kapitel V Teil D Satz 1 nicht sicherstellt, dass ein Fischereierzeugnis einer Sichtkontrolle unterzogen wird,e)Kapitel VII Nummer 2 Halbsatz 1 ein Fischereierzeugnis nicht richtig lagert oderf)Kapitel VIII Nummer 1 Buchstabe b Halbsatz 1 ein Fischereierzeugnis nicht auf der dort genannten Temperatur hält, Kapitel III Teil A Nummer 1 Satz 1 ein Erzeugnis nicht, nicht richtig oder nicht rechtzeitig lagert, Kapitel III Teil D Nummer 4 Buchstabe a ein dort genanntes Fischereierzeugnis in den Verkehr bringt, Kapitel III Teil D Nummer 4 Buchstabe b Satz 1 nicht sicherstellt, dass ein dort genanntes Fischereierzeugnis von einem dort genannten Fanggrund oder von einer dort genannten Fischzucht stammt, Kapitel V Teil D Satz 1 nicht sicherstellt, dass ein Fischereierzeugnis einer Sichtkontrolle unterzogen wird, Kapitel VII Nummer 2 Halbsatz 1 ein Fischereierzeugnis nicht richtig lagert oder Kapitel VIII Nummer 1 Buchstabe b Halbsatz 1 ein Fischereierzeugnis nicht auf der dort genannten Temperatur hält,
+e) Kapitel V Nummer 2 Satz 2 Buchstabe b, auch in Verbindung mit Abschnitt IV Kapitel II Nummer 9, nicht sicherstellt, dass Fleisch auf einer nicht höheren als dort genannten Temperatur gehalten wird oder
 
-8. entgegen Artikel 3 Absatz 1 in Verbindung mit Anhang III Abschnitt IX a)Kapitel I Teil II A Nummer 4 Satz 1 eine Oberfläche nicht, nicht richtig oder nicht rechtzeitig reinigt,b)Kapitel I Teil II A Nummer 4 Satz 2 einen Behälter oder einen Tank nicht, nicht richtig oder nicht mindestens einmal pro Arbeitstag reinigt oder nicht, nicht richtig oder nicht mindestens einmal pro Arbeitstag desinfiziert,c)Kapitel I Teil II B Nummer 2 Buchstabe a Milch nicht, nicht richtig oder nicht rechtzeitig abkühlt,d)Kapitel I Teil II B Nummer 2 Buchstabe b Kolostrum nicht getrennt lagert, nicht, nicht richtig oder nicht rechtzeitig abkühlt oder nicht, nicht richtig oder nicht rechtzeitig einfriert,e)Kapitel II Teil I Nummer 1 Buchstabe a nicht sicherstellt, dass Milch auf die dort genannte Temperatur gekühlt und auf dieser Temperatur gehalten wird,f)Kapitel II Teil I Nummer 1 Buchstabe b nicht sicherstellt, dass Kolostrum auf die dort genannte Temperatur gekühlt wird oder eingefroren bleibt und auf dieser Temperatur gehalten wird oderg)Kapitel III Satz 1 in Verbindung mit Satz 2 eine Verpackung nicht, nicht richtig oder nicht rechtzeitig versiegelt, Kapitel I Teil II A Nummer 4 Satz 1 eine Oberfläche nicht, nicht richtig oder nicht rechtzeitig reinigt, Kapitel I Teil II A Nummer 4 Satz 2 einen Behälter oder einen Tank nicht, nicht richtig oder nicht mindestens einmal pro Arbeitstag reinigt oder nicht, nicht richtig oder nicht mindestens einmal pro Arbeitstag desinfiziert, Kapitel I Teil II B Nummer 2 Buchstabe a Milch nicht, nicht richtig oder nicht rechtzeitig abkühlt, Kapitel I Teil II B Nummer 2 Buchstabe b Kolostrum nicht getrennt lagert, nicht, nicht richtig oder nicht rechtzeitig abkühlt oder nicht, nicht richtig oder nicht rechtzeitig einfriert, Kapitel II Teil I Nummer 1 Buchstabe a nicht sicherstellt, dass Milch auf die dort genannte Temperatur gekühlt und auf dieser Temperatur gehalten wird, Kapitel II Teil I Nummer 1 Buchstabe b nicht sicherstellt, dass Kolostrum auf die dort genannte Temperatur gekühlt wird oder eingefroren bleibt und auf dieser Temperatur gehalten wird oder Kapitel III Satz 1 in Verbindung mit Satz 2 eine Verpackung nicht, nicht richtig oder nicht rechtzeitig versiegelt,
+f) Kapitel VII Nummer 5 Fleisch nicht richtig lagert oder nicht richtig befördert,
 
-9. entgegen Artikel 3 Absatz 1 in Verbindung mit Anhang III Abschnitt X a)Kapitel II Teil III Nummer 1 für die Herstellung von Eiprodukten andere als dort genannte Eier aufschlägt,b)Kapitel II Teil III Nummer 3 Satz 1 für die Herstellung von Eiprodukten die dort genannten Eier nicht getrennt bearbeitet oder nicht getrennt verarbeitet,c)Kapitel II Teil III Nummer 3 Satz 2 eine Ausrüstung nicht, nicht richtig oder nicht rechtzeitig reinigt oder nicht, nicht richtig oder nicht rechtzeitig desinfiziert,d)Kapitel II Teil III Nummer 4 für die Herstellung von Eiprodukten Eiinhalt durch Zentrifugieren oder Zerdrücken von Eiern gewinnt oder zur Gewinnung von Eiweißresten leere Schalen zentrifugiert odere)Kapitel II Teil III Nummer 7 Satz 2 Flüssigei vor der Verarbeitung länger als 48 Stunden lagert, Kapitel II Teil III Nummer 1 für die Herstellung von Eiprodukten andere als dort genannte Eier aufschlägt, Kapitel II Teil III Nummer 3 Satz 1 für die Herstellung von Eiprodukten die dort genannten Eier nicht getrennt bearbeitet oder nicht getrennt verarbeitet, Kapitel II Teil III Nummer 3 Satz 2 eine Ausrüstung nicht, nicht richtig oder nicht rechtzeitig reinigt oder nicht, nicht richtig oder nicht rechtzeitig desinfiziert, Kapitel II Teil III Nummer 4 für die Herstellung von Eiprodukten Eiinhalt durch Zentrifugieren oder Zerdrücken von Eiern gewinnt oder zur Gewinnung von Eiweißresten leere Schalen zentrifugiert oder Kapitel II Teil III Nummer 7 Satz 2 Flüssigei vor der Verarbeitung länger als 48 Stunden lagert,
+3. entgegen Artikel 3 Absatz 1 in Verbindung mit Anhang III Abschnitt II
+
+a) Kapitel I Nummer 3 Satz 2 einen Transportbehälter nicht, nicht richtig oder nicht rechtzeitig reinigt, nicht, nicht richtig oder nicht rechtzeitig wäscht oder nicht, nicht richtig oder nicht rechtzeitig desinfiziert,
+
+b) Kapitel IV Nummer 1 Buchstabe a Fleisch für den menschlichen Verzehr verwendet,
+
+c) Kapitel IV Nummer 10 Satz 1 ein Tier schlachtet,
+
+d) Kapitel IV Nummer 10 Satz 2 Halbsatz 2 einen Schlachtraum nicht, nicht richtig oder nicht rechtzeitig reinigt oder nicht, nicht richtig oder nicht rechtzeitig desinfiziert,
+
+e) Kapitel V Nummer 1 Buchstabe b, auch in Verbindung mit Abschnitt IV Kapitel III Nummer 7, nicht sicherstellt, dass die Temperatur des Fleisches auf höchstens 4 °C gehalten wird,
+
+f) Kapitel V Nummer 4, auch in Verbindung mit Abschnitt IV Kapitel III Nummer 7, Fleisch nicht richtig lagert oder nicht richtig befördert,
+
+g) Kapitel VI Satz 1 ohne Genehmigung der zuständigen Behörde Geflügel im Haltungsbetrieb schlachtet,
+
+h) Kapitel VI Nummer 6 oder 7 als Lebensmittelunternehmer, der in seinem Haltungsbetrieb Geflügel schlachtet, einem Schlachtkörper die Erklärung oder die Bescheinigung nicht oder nicht rechtzeitig beifügt oder
+
+i) Kapitel VI Nummer 8 Satz 2 ein Tier nicht, nicht richtig oder nicht rechtzeitig ausweidet,
+
+4. entgegen Artikel 3 Absatz 1 in Verbindung mit Anhang III Abschnitt IV
+
+a) Kapitel II Nummer 4 Buchstabe c Kopf oder Eingeweide nicht oder nicht vollständig beim Wildkörper belässt oder
+
+b) Kapitel II Nummer 6 das Übereinanderlegen von Wildkörpern nicht vermeidet oder
+
+c) Kapitel II Nummer 8 Buchstabe a frei lebendes Großwild enthäutet oder in den Verkehr bringt,
+
+5. entgegen Artikel 3 Absatz 1 in Verbindung mit Anhang III Abschnitt V Kapitel III
+
+a) Nummer 1 Satz 2 nicht sicherstellt, dass das Fleisch nicht eine höhere als die dort genannte Temperatur aufweist und nur nach Bedarf in den Arbeitsraum gebracht wird,
+
+b) Nummer 2 Buchstabe b Hackfleisch oder Fleischzubereitungen aus gekühltem Fleisch nach Ablauf der dort genannten Fristen herstellt,
+
+c) Nummer 2 Buchstabe c Satz 1 Hackfleisch oder Fleischzubereitungen nicht, nicht richtig oder nicht rechtzeitig umhüllt, nicht, nicht richtig oder nicht rechtzeitig verpackt, nicht, nicht richtig oder nicht rechtzeitig kühlt oder nicht, nicht richtig oder nicht rechtzeitig gefriert,
+
+d) Nummer 2 Buchstabe c Satz 2 eine dort genannte Temperatur bei der Lagerung oder Beförderung nicht einhält oder
+
+e) Nummer 5 Hackfleisch, Fleischzubereitungen oder Separatorenfleisch nach dem Auftauen wieder einfriert,
+
+6. entgegen Artikel 3 Absatz 1 in Verbindung mit Anhang III Abschnitt VII
+
+a) Kapitel I Nummer 1 lebende Muscheln in den Verkehr bringt,
+
+b) Kapitel I Nummer 3 in Verbindung mit Nummer 4 lebende Muscheln befördert,
+
+c) Kapitel I Nummer 6 eine Abschrift des Registrierscheins nicht oder nicht mindestens zwölf Monate aufbewahrt,
+
+d) Kapitel II Teil B Nummer 1 Satz 2 Buchstabe d oder Teil C Nummer 1 Satz 1 ein anderes als dort genanntes Gebiet nutzt,
+
+e) Kapitel II Teil C Nummer 3 nicht, nicht richtig oder nicht vollständig Buch führt,
+
+f) Kapitel IV Teil A Nummer 1 lebende Muscheln nicht von Schlamm oder angesammelten Schmutzpartikeln befreit,
+
+g) Kapitel IV Teil A Nummer 6 in einem Reinigungsbecken Krebstiere, Fische oder andere Meerestiere hält,
+
+h) Kapitel IV Teil A Nummer 7 als Lebensmittelunternehmer, der lebende Muscheln reinigt, ein Packstück nicht mit einem Etikett versieht,
+
+i) Kapitel VI Nummer 1 Austern nicht richtig umhüllt oder nicht richtig verpackt,
+
+j) Kapitel VII Nummer 3 oder Kapitel IX Nummer 4 Buchstabe b in Verbindung mit Kapitel VII Nummer 3 ein dort bezeichnetes Etikett nicht oder nicht mindestens 60 Tage aufbewahrt oder
+
+k) Kapitel VIII Nummer 2 lebende Muscheln in Wasser eintaucht oder mit Wasser besprengt,
+
+7. entgegen Artikel 3 Absatz 1 in Verbindung mit Anhang III Abschnitt VIII
+
+a) Kapitel III Teil A Nummer 1 Satz 1 ein Erzeugnis nicht, nicht richtig oder nicht rechtzeitig lagert,
+
+b) Kapitel III Teil D Nummer 4 Buchstabe a ein dort genanntes Fischereierzeugnis in den Verkehr bringt,
+
+c) Kapitel III Teil D Nummer 4 Buchstabe b Satz 1 nicht sicherstellt, dass ein dort genanntes Fischereierzeugnis von einem dort genannten Fanggrund oder von einer dort genannten Fischzucht stammt,
+
+d) Kapitel V Teil D Satz 1 nicht sicherstellt, dass ein Fischereierzeugnis einer Sichtkontrolle unterzogen wird,
+
+e) Kapitel VII Nummer 2 Halbsatz 1 ein Fischereierzeugnis nicht richtig lagert oder
+
+f) Kapitel VIII Nummer 1 Buchstabe b Halbsatz 1 ein Fischereierzeugnis nicht auf der dort genannten Temperatur hält,
+
+8. entgegen Artikel 3 Absatz 1 in Verbindung mit Anhang III Abschnitt IX
+
+a) Kapitel I Teil II A Nummer 4 Satz 1 eine Oberfläche nicht, nicht richtig oder nicht rechtzeitig reinigt,
+
+b) Kapitel I Teil II A Nummer 4 Satz 2 einen Behälter oder einen Tank nicht, nicht richtig oder nicht mindestens einmal pro Arbeitstag reinigt oder nicht, nicht richtig oder nicht mindestens einmal pro Arbeitstag desinfiziert,
+
+c) Kapitel I Teil II B Nummer 2 Buchstabe a Milch nicht, nicht richtig oder nicht rechtzeitig abkühlt,
+
+d) Kapitel I Teil II B Nummer 2 Buchstabe b Kolostrum nicht getrennt lagert, nicht, nicht richtig oder nicht rechtzeitig abkühlt oder nicht, nicht richtig oder nicht rechtzeitig einfriert,
+
+e) Kapitel II Teil I Nummer 1 Buchstabe a nicht sicherstellt, dass Milch auf die dort genannte Temperatur gekühlt und auf dieser Temperatur gehalten wird,
+
+f) Kapitel II Teil I Nummer 1 Buchstabe b nicht sicherstellt, dass Kolostrum auf die dort genannte Temperatur gekühlt wird oder eingefroren bleibt und auf dieser Temperatur gehalten wird oder
+
+g) Kapitel III Satz 1 in Verbindung mit Satz 2 eine Verpackung nicht, nicht richtig oder nicht rechtzeitig versiegelt,
+
+9. entgegen Artikel 3 Absatz 1 in Verbindung mit Anhang III Abschnitt X
+
+a) Kapitel II Teil III Nummer 1 für die Herstellung von Eiprodukten andere als dort genannte Eier aufschlägt,
+
+b) Kapitel II Teil III Nummer 3 Satz 1 für die Herstellung von Eiprodukten die dort genannten Eier nicht getrennt bearbeitet oder nicht getrennt verarbeitet,
+
+c) Kapitel II Teil III Nummer 3 Satz 2 eine Ausrüstung nicht, nicht richtig oder nicht rechtzeitig reinigt oder nicht, nicht richtig oder nicht rechtzeitig desinfiziert,
+
+d) Kapitel II Teil III Nummer 4 für die Herstellung von Eiprodukten Eiinhalt durch Zentrifugieren oder Zerdrücken von Eiern gewinnt oder zur Gewinnung von Eiweißresten leere Schalen zentrifugiert oder
+
+e) Kapitel II Teil III Nummer 7 Satz 2 Flüssigei vor der Verarbeitung länger als 48 Stunden lagert,
 
 10. entgegen Artikel 3 Absatz 1 in Verbindung mit Anhang III Abschnitt XI Nummer 5 Froschschenkel nicht, nicht richtig oder nicht rechtzeitig abwäscht, nicht, nicht richtig oder nicht rechtzeitig abkühlt, nicht, nicht richtig oder nicht rechtzeitig einfriert oder nicht, nicht richtig oder nicht rechtzeitig verarbeitet,
 
@@ -196,7 +351,9 @@ Verweisungen in dieser Verordnung auf Vorschriften in Rechtsakten der Europäisc
 
 ### § 20 — (Inkrafttreten; Außerkrafttreten)
 
-### Anlage — (zu § 19)
+### Anlage — (zu § 19) Fundstellenverzeichnis der Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union
+
+(Fundstelle: BGBl. I 2017, 1177 – 1178; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 1. Verordnung (EG) Nr. 999/2001 des Europäischen Parlaments und des Rates vom 22. Mai 2001 mit Vorschriften zur Verhütung, Kontrolle und Tilgung bestimmter transmissibler spongiformer Enzephalopathien (ABl. L 147 vom 31.5.2001, S. 1), die zuletzt durch die Verordnung (EU) 2018/969 (ABl. L 174 vom 10.7.2018, S. 12) geändert worden ist,
 

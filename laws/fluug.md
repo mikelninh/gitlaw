@@ -8,6 +8,52 @@
 
 ### Inhaltsübersicht
 
+| Erster Abschnitt |  |  |
+| --- | --- | --- |
+|  | Anwendungsbereich |  |
+| Anwendungsbereich des Gesetzes | § 1 |  |
+| Begriffsbestimmungen | § 2 |  |
+| Zweck und Gegenstand der Untersuchung | § 3 |  |
+| Zweiter Abschnitt |  |  |
+|  | Organisation |  |
+| Bundesstelle für Flugunfalluntersuchung | § 4 |  |
+| Zusammenarbeit mit anderen Staaten | § 5 |  |
+| Unterrichtung ausländischer Staaten und der Internationalen Zivilluftfahrt-Organisation | § 6 |  |
+| Unterrichtung anderer Behörden | § 7 |  |
+| Dritter Abschnitt |  |  |
+|  | Untersuchung |  |
+| Untersuchungsstatus | § 8 |  |
+| Untersuchungsverfahren | § 9 |  |
+| Einleitung der Untersuchung | § 10 |  |
+| Untersuchungsbefugnisse | § 11 |  |
+| Unfallstelle | § 12 |  |
+| Freigabe der Unfallstelle | § 13 |  |
+| Teilnehmer am Untersuchungsverfahren | § 14 |  |
+| Besorgnis der Befangenheit | § 15 |  |
+| Nachweismittel | § 16 |  |
+| Vierter Abschnitt |  |  |
+|  | Berichte und ihre Bekanntgabe |  |
+| Anhörung vor Abschluß eines Untersuchungsberichts | § 17 |  |
+| Untersuchungsbericht | § 18 |  |
+| Sicherheitsempfehlungen | § 19 |  |
+| Ausländische Untersuchungsberichte | § 20 |  |
+| Erteilung von Auskünften und Akteneinsicht | § 21 |  |
+| Wiederaufnahme eines Untersuchungsverfahrens | § 22 |  |
+| Fünfter Abschnitt |  |  |
+|  | Untersuchungskammer |  |
+| Zuständigkeit | § 23 |  |
+| Sechster Abschnitt |  |  |
+|  | Allgemeine Vorschriften |  |
+| Kostentragung | § 24 |  |
+| Verarbeitung von Daten | § 25 |  |
+| Datenübermittlung an öffentliche Stellen | § 26 |  |
+| Aufbewahrungs- und Löschungsfristen | § 27 |  |
+| Flugsicherheitsarbeit | § 28 |  |
+| Beteiligung am Such- und Rettungsdienst | § 29 |  |
+| Bußgeldvorschriften | § 30 |  |
+| Anhang |  |  |
+|  | Beispiele für schwere Störungen |  |
+
 ## Erster Abschnitt: Anwendungsbereich
 
 ### § 1 — Anwendungsbereich des Gesetzes
@@ -20,13 +66,57 @@
 
 ### § 2 — Begriffsbestimmungen
 
-Im Sinne dieses Gesetzes bedeutet:
+Im Sinne dieses Gesetzes bedeutet: Unfall Ein Ereignis bei dem Betrieb eines Luftfahrzeugs vom Beginn des Anbordgehens von Personen mit Flugabsicht bis zu dem Zeitpunkt, zu dem diese Personen das Luftfahrzeug wieder verlassen haben, wenn hierbei:
 
-1. eine Person tödlich oder schwer verletzt worden ist-an Bord eines Luftfahrzeugs oder -durch unmittelbare Berührung mit dem Luftfahrzeug oder einem seiner Teile, auch wenn sich dieser Teil vom Luftfahrzeug gelöst hat, oder -durch unmittelbare Einwirkung des Turbinen- oder Propellerstrahls eines Luftfahrzeugs, an Bord eines Luftfahrzeugs oder durch unmittelbare Berührung mit dem Luftfahrzeug oder einem seiner Teile, auch wenn sich dieser Teil vom Luftfahrzeug gelöst hat, oder durch unmittelbare Einwirkung des Turbinen- oder Propellerstrahls eines Luftfahrzeugs, es sei denn, daß der Geschädigte sich diese Verletzungen selbst zugefügt hat oder diese ihm von einer anderen Person zugefügt worden sind oder eine andere von dem Unfall unabhängige Ursachen haben, oder daß es sich um Verletzungen von unbefugt mitfliegenden Personen handelt, die sich außerhalb der den Fluggästen und Besatzungsmitgliedern normalerweise zugänglichen Räume verborgen hatten, oder
+1. eine Person tödlich oder schwer verletzt worden ist
 
-2. das Luftfahrzeug oder die Luftfahrzeugzelle einen Schaden erlitten hat und-dadurch der Festigkeitsverband der Luftfahrzeugzelle, die Flugleistungen oder die Flugeigenschaften beeinträchtigt sind und -die Behebung dieses Schadens in aller Regel eine große Reparatur oder einen Austausch des beschädigten Luftfahrzeugbauteils erfordern würde; dadurch der Festigkeitsverband der Luftfahrzeugzelle, die Flugleistungen oder die Flugeigenschaften beeinträchtigt sind und die Behebung dieses Schadens in aller Regel eine große Reparatur oder einen Austausch des beschädigten Luftfahrzeugbauteils erfordern würde; es sei denn, daß nach einem Triebwerkschaden oder Triebwerksausfall die Beschädigung des Luftfahrzeugs begrenzt ist auf das betroffene Triebwerk, seine Verkleidung oder sein Zubehör, oder daß der Schaden an einem Luftfahrzeug begrenzt ist auf Schäden an Propellern, Flügelspitzen, Funkantennen, Bereifung, Bremsen, Beplankung oder auf kleinere Einbeulungen oder Löcher in der Außenhaut, oder
+- an Bord eines Luftfahrzeugs oder
+
+- durch unmittelbare Berührung mit dem Luftfahrzeug oder einem seiner Teile, auch wenn sich dieser Teil vom Luftfahrzeug gelöst hat, oder
+
+- durch unmittelbare Einwirkung des Turbinen- oder Propellerstrahls eines Luftfahrzeugs,
+
+es sei denn, daß der Geschädigte sich diese Verletzungen selbst zugefügt hat oder diese ihm von einer anderen Person zugefügt worden sind oder eine andere von dem Unfall unabhängige Ursachen haben, oder daß es sich um Verletzungen von unbefugt mitfliegenden Personen handelt, die sich außerhalb der den Fluggästen und Besatzungsmitgliedern normalerweise zugänglichen Räume verborgen hatten,
+
+oder
+
+2. das Luftfahrzeug oder die Luftfahrzeugzelle einen Schaden erlitten hat und
+
+- dadurch der Festigkeitsverband der Luftfahrzeugzelle, die Flugleistungen oder die Flugeigenschaften beeinträchtigt sind und
+
+- die Behebung dieses Schadens in aller Regel eine große Reparatur oder einen Austausch des beschädigten Luftfahrzeugbauteils erfordern würde;
+
+es sei denn, daß nach einem Triebwerkschaden oder Triebwerksausfall die Beschädigung des Luftfahrzeugs begrenzt ist auf das betroffene Triebwerk, seine Verkleidung oder sein Zubehör, oder daß der Schaden an einem Luftfahrzeug begrenzt ist auf Schäden an Propellern, Flügelspitzen, Funkantennen, Bereifung, Bremsen, Beplankung oder auf kleinere Einbeulungen oder Löcher in der Außenhaut,
+
+oder
 
 3. das Luftfahrzeug vermißt wird oder nicht zugänglich ist.
+
+Störung Ein anderes Ereignis als ein Unfall, das mit dem Betrieb eines Luftfahrzeugs zusammenhängt und den sicheren Betrieb beeinträchtigt oder beeinträchtigen könnte. Schwere Störung Ein Ereignis beim Betrieb eines Luftfahrzeugs, dessen Umstände darauf hindeuten, daß sich beinahe ein Unfall ereignet hätte (Beispiele für schwere Störungen sind im Anhang aufgeführt). Tödliche Verletzung Eine Verletzung, die eine Person bei einem Unfall erlitten hat und die unmittelbar bei dem Unfall oder innerhalb von 30 Tagen nach dem Unfall ihren Tod zur Folge hat. Schwere Verletzung Eine Verletzung, die eine Person bei einem Unfall erlitten hat und die
+
+1. einen Krankenhausaufenthalt von mehr als 48 Stunden innerhalb von 7 Tagen nach der Verletzung erfordert
+
+oder
+
+2. Knochenbrüche zur Folge hat (mit Ausnahme einfacher Brüche von Fingern, Zehen oder der Nase)
+
+oder
+
+3. Rißwunden mit schweren Blutungen oder Verletzungen von Nerven, Muskel- oder Sehnensträngen zur Folge hat
+
+oder
+
+4. Schäden an inneren Organen verursacht hat
+
+oder
+
+5. Verbrennungen zweiten oder dritten Grades oder von mehr als fünf Prozent der Körperoberfläche zur Folge hat
+
+oder
+
+6. Folge einer nachgewiesenen Aussetzung gegenüber infektiösen Stoffen oder schädlicher Strahlung ist.
+
+Ursachen Handlungen, Unterlassungen, Ereignisse oder Umstände oder eine Kombination dieser Faktoren, die zu einem Unfall oder einer Störung geführt haben. Untersuchungsführer Eine Person, der aufgrund ihrer Qualifikation die Verantwortung für Organisation, Durchführung und Beaufsichtigung einer Untersuchung übertragen wird. Untersuchungsfachkraft Eine Person, die aufgrund ihrer Qualifikation Untersuchungstätigkeiten unter Aufsicht des Untersuchungsführers ausübt. Eintragungsstaat Staat, in dessen Luftfahrzeugregister das Luftfahrzeug eingetragen ist. Herstellerstaat Der Staat, der die luftrechtliche Aufsicht über das Unternehmen führt, welches für die Endmontage des Luftfahrzeugs verantwortlich ist. Halterstaat Der Staat, in dem der Halter eines Luftfahrzeugs seinen Hauptgeschäftssitz oder, falls kein Geschäftssitz besteht, seinen Hauptwohnsitz hat. Entwurfsstaat Der Staat, in dessen Hoheitsgebiet sich der Geschäftssitz des Unternehmens befindet, welches den Konstruktionsentwurf für das Luftfahrzeugmuster hergestellt hat. Sicherheitsempfehlung Vorschlag zur Verhütung von Unfällen und Störungen, den die Bundesstelle für Flugunfalluntersuchung auf der Grundlage von Fakten und Informationen unterbreitet, die sich während der Untersuchung ergeben hatten.
 
 ### § 3 — Zweck und Gegenstand der Untersuchung
 
@@ -48,7 +138,11 @@ Im Sinne dieses Gesetzes bedeutet:
 
 (4) Unfälle und schwere Störungen von
 
-a) Flugzeugen mit einer Höchstmasse bis 2.000 kg, wenn sich der Unfall oder die Störung nicht während des Betriebs in einem Luftfahrtunternehmen ereignet hat, und von Segelflugzeugen und Motorseglern werden nur dann untersucht, wenn die Bundesstelle für Flugunfalluntersuchung hiervon neue Erkenntnisse für die Sicherheit in der Luftfahrt erwartet;
+a) Flugzeugen mit einer Höchstmasse bis 2.000 kg, wenn sich der Unfall oder die Störung nicht während des Betriebs in einem Luftfahrtunternehmen ereignet hat, und von
+
+Segelflugzeugen und Motorseglern
+
+werden nur dann untersucht, wenn die Bundesstelle für Flugunfalluntersuchung hiervon neue Erkenntnisse für die Sicherheit in der Luftfahrt erwartet;
 
 b) anderen als den in Absatz 3 und unter Buchstabe a genannten Luftfahrzeugen können untersucht werden, wenn die Bundesstelle für Flugunfalluntersuchung hiervon bedeutende Erkenntnisse für die Sicherheit in der Luftfahrt erwartet.
 
@@ -76,14 +170,19 @@ b) anderen als den in Absatz 3 und unter Buchstabe a genannten Luftfahrzeugen k�
 
 (2) Bei Bedarf kann die Bundesstelle die zuständigen Stellen anderer Staaten darum ersuchen, zur Verfügung zu stellen:
 
-1. Anlagen, Einrichtungen und Geräte füra)die technische Untersuchung von Wrackteilen, Bordausrüstungen und anderen für die Untersuchung wichtigen Gegenständen,b)die Auswertung der Aufzeichnungen der Flugschreiber,c)die elektronische Speicherung und Auswertung von Unfalldaten, die technische Untersuchung von Wrackteilen, Bordausrüstungen und anderen für die Untersuchung wichtigen Gegenständen, die Auswertung der Aufzeichnungen der Flugschreiber, die elektronische Speicherung und Auswertung von Unfalldaten,
+1. Anlagen, Einrichtungen und Geräte für
+
+a) die technische Untersuchung von Wrackteilen, Bordausrüstungen und anderen für die Untersuchung wichtigen Gegenständen,
+
+b) die Auswertung der Aufzeichnungen der Flugschreiber,
+
+c) die elektronische Speicherung und Auswertung von Unfalldaten,
 
 2. Untersuchungsfachkräfte für bestimmte Aufgaben anläßlich der Untersuchung eines Unfalls von besonderer Bedeutung und Schwere.
 
 (3) Die Bundesstelle kann anderen Staaten diese Hilfe auf Ersuchen gewähren. Sie wird auf der Grundlage der Gegenseitigkeit kostenlos gewährt. Die Regelung in Absatz 1 Satz 4 gilt entsprechend.
 
-### § 6 — Unterrichtung ausländischer Staaten und der
-Internationalen Zivilluftfahrt-Organisation
+### § 6 — Unterrichtung ausländischer Staaten und der Internationalen Zivilluftfahrt-Organisation
 
 (1) Ereignet sich im Geltungsbereich dieses Gesetzes ein Unfall oder eine schwere Störung, unterrichtet die Bundesstelle unverzüglich auf dem schnellstmöglichen Wege
 
@@ -139,6 +238,8 @@ Begründen im Verlauf der Untersuchung ermittelte Tatsachen die Annahme, daß ei
 
 6. sachdienliche Information durch ungehinderte Einsichtnahme in die sachbezogenen schriftlichen Unterlagen des Eigentümers, des Halters und des Herstellers des Luftfahrzeugs und seiner Teile sowie der für die Zivilluftfahrt und den Flugplatzbetrieb zuständigen Behörden und gegebenenfalls die Anfertigung entsprechender Kopien,
 
+soweit dies zur Erreichung des Untersuchungszwecks erforderlich ist.
+
 (2) Der Untersuchungsführer ist im Einvernehmen mit der zuständigen Strafverfolgungsbehörde befugt, eine Autopsie der sterblichen Überreste von Besatzungsmitgliedern und anderen Insassen des Luftfahrzeugs zu verlangen, wenn der begründete Verdacht besteht, daß gesundheitliche Störungen Ursache des Unfalls sein können, oder wenn die Untersuchung des Insassenschutzes vor tödlichen Verletzungen (Überlebensaspekte) dies erfordert. Die Leichenöffnung und die Ausgrabung einer beerdigten Leiche werden vom Richter beim Amtsgericht angeordnet; der Untersuchungsführer ist zu der Anordnung befugt, wenn der Untersuchungserfolg durch Verzögerung gefährdet würde. § 87 Abs. 1 bis 3 und 4 Satz 2 der Strafprozeßordnung gilt entsprechend.
 
 (3) Die Sicherstellung von als Nachweismittel geeigneten Spuren und Gegenständen hat in enger Zusammenarbeit mit der zuständigen Strafverfolgungsbehörde zu erfolgen. Dies gilt insbesondere für solche Nachweismittel, die für einen erfolgreichen Ausgang der Untersuchung sofort gesichert und ausgewertet werden müssen wie die Identifizierung und Untersuchung der Opfer und die Aufzeichnungsanlagen.
@@ -154,6 +255,8 @@ a) Löschmaßnahmen, möglichst ohne die Lage der in Satz 1 genannten Gegenstän
 b) Maßnahmen zur Abwehr einer unmittelbar drohenden Gefahr,
 
 c) Bergung und Erste-Hilfe-Maßnahmen an Verletzten möglichst unter gleichzeitiger schriftlicher und bildlicher Dokumentierung ihrer Lage auf der Unfallstelle oder im Verhältnis zur Unfallstelle.
+
+Unzweifelhaft Tote und ihre Überreste sind bis zur Freigabe durch den Untersuchungsführer unverändert liegen zu lassen.
 
 ### § 13 — Freigabe der Unfallstelle und des Luftfahrzeugs
 
@@ -186,6 +289,8 @@ c) Bergung und Erste-Hilfe-Maßnahmen an Verletzten möglichst unter gleichzeiti
 7. die Teilnahme an weiterführenden Untersuchungen einschließlich der Beratungen über die Ergebnisse, Ursachen und Sicherheitsempfehlungen,
 
 8. Anregungen zum Untersuchungsumfang.
+
+Die Teilnahme der Vertreter von Staaten nach Absatz 1 Nr. 2 kann auf solche Bereiche beschränkt werden, für die die Bundesstelle ihre Zustimmung erteilt hat.
 
 (4) Der Untersuchungsführer kann Sachverständige und Helfer als Verwaltungshelfer hinzuziehen. Der Umfang ihrer Mitwirkung wird vom Untersuchungsführer bestimmt.
 
@@ -243,6 +348,8 @@ Liegt ein Grund vor, der geeignet ist, Mißtrauen gegen die unparteiische Ausüb
 
 3. die Kommission der Europäischen Gemeinschaft.
 
+Im übrigen erfolgt die Herausgabe des Berichts durch Bekanntgabe der Bezugsquelle im Verkehrsblatt des Bundesministeriums für Verkehr und digitale Infrastruktur.
+
 (4) Unfälle und Störungen, deren Untersuchungsergebnisse nicht von besonderer Bedeutung für die Flugsicherheit sind, werden mit einem summarischen Untersuchungsbericht abgeschlossen.
 
 (5) Der summarische Bericht nach Absatz 4 gibt lediglich Auskunft über die an dem Unfall oder der Störung beteiligten Luftfahrzeuge und den Unfallhergang.
@@ -276,6 +383,8 @@ Liegt ein Grund vor, der geeignet ist, Mißtrauen gegen die unparteiische Ausüb
 2. Aufnahmen von persönlichen Gesprächen auf Tonaufzeichnungsgeräten und deren Umschrift,
 
 3. medizinischer Daten einschließlich bildlicher Darstellungen von Personen,
+
+es sei denn, die betroffenen Personen haben ausdrücklich zugestimmt.
 
 (3) Unter den Voraussetzungen des Absatzes 1 kann Akteneinsicht gewährt werden, wenn die Erteilung von Auskünften einen unverhältnismäßigen Aufwand erfordert oder nach Darlegung dessen, der Akteneinsicht begeht, zur Wahrung des berechtigten Interesses nicht ausreichen würde. Von der Akteneinsicht werden zwecks Wahrung der Privatsphäre die in Absatz 2 genannten Bestandteile der Akte ausgenommen.
 

@@ -74,7 +74,11 @@ Für die Einfuhr von kosmetischen Mitteln gilt § 11a Absatz 1 der Bedarfsgegens
 
 4. entgegen Artikel 5 Absatz 1 in Verbindung mit Artikel 14 Absatz 1 Buchstabe e Nummer i nicht dafür sorgt, dass in einem kosmetischen Mittel ein in Anhang VI aufgeführter UV-Filter nicht enthalten ist, der unter Verstoß gegen die in Anhang VI Spalte g genannten Verwendungsbedingungen verwendet wird, oder
 
-5. entgegen Artikel 10 Absatz 1 Unterabsatz 1 nicht sicherstellt, dass a)ein kosmetisches Mittel eine dort genannte Sicherheitsbewertung durchlaufen hat, oderb)ein Sicherheitsbericht für das kosmetische Mittel gemäß Anhang I erstellt worden ist. ein kosmetisches Mittel eine dort genannte Sicherheitsbewertung durchlaufen hat, oder ein Sicherheitsbericht für das kosmetische Mittel gemäß Anhang I erstellt worden ist.
+5. entgegen Artikel 10 Absatz 1 Unterabsatz 1 nicht sicherstellt, dass
+
+a) ein kosmetisches Mittel eine dort genannte Sicherheitsbewertung durchlaufen hat, oder
+
+b) ein Sicherheitsbericht für das kosmetische Mittel gemäß Anhang I erstellt worden ist.
 
 ### § 9 — Ordnungswidrigkeiten
 
@@ -108,7 +112,13 @@ Für die Einfuhr von kosmetischen Mitteln gilt § 11a Absatz 1 der Bedarfsgegens
 
 11. entgegen Artikel 18 Absatz 1 Buchstabe b ein kosmetisches Mittel in Verkehr bringt, dessen Bestandteile oder Kombinationen von Bestandteilen zur Einhaltung der Bestimmungen des Artikels 3 Satz 1 Buchstabe a, b oder Buchstabe c durch Tierversuche bestimmt worden sind,
 
-12. entgegen a)Artikel 19 Absatz 1 Buchstabe a, c, e oder Buchstabe f oderb)Artikel 19 Absatz 1 Buchstabe d oder Buchstabe g, jeweils auch in Verbindung mit Absatz 2,ein kosmetisches Mittel auf dem Markt bereitstellt, Artikel 19 Absatz 1 Buchstabe a, c, e oder Buchstabe f oder Artikel 19 Absatz 1 Buchstabe d oder Buchstabe g, jeweils auch in Verbindung mit Absatz 2,
+12. entgegen
+
+a) Artikel 19 Absatz 1 Buchstabe a, c, e oder Buchstabe f oder
+
+b) Artikel 19 Absatz 1 Buchstabe d oder Buchstabe g, jeweils auch in Verbindung mit Absatz 2,
+
+ein kosmetisches Mittel auf dem Markt bereitstellt,
 
 13. entgegen Artikel 21 Satz 1 nicht gewährleistet, dass eine dort bezeichnete Angabe der Öffentlichkeit leicht zugänglich gemacht wird, oder
 

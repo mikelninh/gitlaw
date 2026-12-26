@@ -1,5 +1,4 @@
-# Gesetz zur Sammlung von Nachrichten über Kriegsgefangene, festgehaltene
-oder verschleppte Zivilpersonen und Vermißte
+# Gesetz zur Sammlung von Nachrichten über Kriegsgefangene, festgehaltene oder verschleppte Zivilpersonen und Vermißte
 
 **Abkürzung:** VermSammlG
 **Ausfertigungsdatum:** 1951-04-23
@@ -24,4 +23,4 @@ Das Gesetz tritt am Tag nach der Verkündung in Kraft.
 
 ### Anlage — zu § 1
 
-(Inhalt: Nicht darstellbare Anlage,
+(Inhalt: Nicht darstellbare Anlage, Fundstelle: BGBl I 1951, 268)

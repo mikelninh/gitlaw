@@ -58,6 +58,8 @@ Es verordnen, jeweils in Verbindung mit § 1 des Zuständigkeitsanpassungsgesetz
 
 2. das Inverkehrbringen zur Erfüllung der in § 1 Absatz 1 genannten Aufgaben erforderlich ist.
 
+Abweichend von Satz 1 kann für Arzneimittel, die ausschließlich im Geschäftsbereich des Bundesministeriums der Verteidigung in Verkehr gebracht werden, die Feststellung nach Satz 1 Nummer 2 durch das Bundesministerium der Verteidigung erfolgen.
+
 (2) Die §§ 10, 11 und 11a des Arzneimittelgesetzes finden auf die in § 1 Absatz 2 genannten Arzneimittel keine Anwendung. Werden Arzneimittel ohne Kennzeichnung oder Packungsbeilage oder mit einer von den §§ 10 und 11 des Arzneimittelgesetzes abweichenden Kennzeichnung oder Packungsbeilage in den Verkehr gebracht, haben die zuständigen obersten Bundes- und Landesbehörden sicherzustellen, dass der Endverbraucher des Arzneimittels und die Fachkreise in geeigneter Weise Zugang zu den erforderlichen Produktinformationen erhalten.
 
 (3) § 9 Absatz 2 des Arzneimittelgesetzes findet auf die in § 1 Absatz 2 genannten Arzneimittel keine Anwendung.
@@ -87,6 +89,8 @@ Es verordnen, jeweils in Verbindung mit § 1 des Zuständigkeitsanpassungsgesetz
 1. diese Arzneimittel unter Anwendung des § 2 Absatz 1 oder Absatz 4 oder § 5 Absatz 1 oder Absatz 2 als Reaktion auf die vermutete oder bestätigte Verbreitung von pathogenen Erregern, Toxinen, Chemikalien oder eine Freisetzung ionisierender Strahlung in Verkehr gebracht werden und
 
 2. nach den Gegebenheiten des Einzelfalls die auf § 2 Absatz 1 oder Absatz 4 oder § 5 Absatz 1 oder Absatz 2 gestützten Abweichungen von dem Zweiten oder Vierten Abschnitt des Arzneimittelgesetzes geeignet sind, den Schaden zu verursachen.
+
+Pharmazeutische Unternehmer, Hersteller und Angehörige von Gesundheitsberufen haben die Folgen der auf § 2 Absatz 1 oder Absatz 4 oder § 5 Absatz 1 oder Absatz 2 gestützten Abweichungen von dem Zweiten oder Vierten Abschnitt des Arzneimittelgesetzes nur bei grober Fahrlässigkeit oder Vorsatz zu vertreten. Im Übrigen bleibt die Haftung für schuldhaftes Handeln und für fehlerhafte Produkte nach den Vorschriften des Produkthaftungsgesetzes unberührt.
 
 (2) § 94 des Arzneimittelgesetzes findet auf die in § 1 Absatz 2 genannten Arzneimittel keine Anwendung.
 

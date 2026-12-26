@@ -21,6 +21,8 @@ Der Bund ermöglicht Soldatinnen und Soldaten den Bezug eines Fahrscheins für e
 
 2. nur für die Buchung einer einzigen Zugverbindung für die jeweilige Fahrt vom Abfahrtsort zum Zielort.
 
+Ein Anspruch auf die Buchung einer alternativen Zugverbindung besteht nur, wenn die gebuchte Verbindung nicht wahrgenommen werden kann, weil dem zwingende dienstliche Gründe entgegenstehen, die zum Zeitpunkt der Buchung nicht vorhersehbar gewesen sind.
+
 (2) Es besteht nur Anspruch auf einen Fahrschein
 
 1. für die niedrigste Beförderungsklasse,

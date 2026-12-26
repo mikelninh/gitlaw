@@ -22,11 +22,27 @@ Auf Grund des § 11 Abs. 2 des Betäubungsmittelgesetzes vom 28. Juli 1981 (BGBl
 
 2. Name oder Firma und Anschrift des gebietsfremden Ausführers sowie BtM-Nummer und Name des Ausfuhrlandes,
 
-3. für jedes einzuführende Betäubungsmittel:a)Pharmazentralnummer, soweit bekanntgemacht, b)Anzahl der Packungseinheiten, c)Packungseinheit (bei Stoffen und nicht abgeteilten Zubereitungen die Gewichtsmenge, bei abgeteilten Zubereitungen die Stückzahl), d)Bezeichnung des Betäubungsmittels; zusätzlich:-bei abgeteilten Zubereitungen die Darreichungsform und das Gewicht des enthaltenen reinen Stoffes in Milligramm je abgeteilte Form, -bei nicht abgeteilten Zubereitungen die Darreichungsform und das Gewicht des enthaltenen reinen Stoffes je Packungseinheit, -bei rohen, ungereinigten und nicht abgeteilten Betäubungsmitteln den Gewichtsvomhundertsatz des enthaltenen reinen Stoffes, Pharmazentralnummer, soweit bekanntgemacht, Anzahl der Packungseinheiten, Packungseinheit (bei Stoffen und nicht abgeteilten Zubereitungen die Gewichtsmenge, bei abgeteilten Zubereitungen die Stückzahl), Bezeichnung des Betäubungsmittels; zusätzlich:-bei abgeteilten Zubereitungen die Darreichungsform und das Gewicht des enthaltenen reinen Stoffes in Milligramm je abgeteilte Form, -bei nicht abgeteilten Zubereitungen die Darreichungsform und das Gewicht des enthaltenen reinen Stoffes je Packungseinheit, -bei rohen, ungereinigten und nicht abgeteilten Betäubungsmitteln den Gewichtsvomhundertsatz des enthaltenen reinen Stoffes, bei abgeteilten Zubereitungen die Darreichungsform und das Gewicht des enthaltenen reinen Stoffes in Milligramm je abgeteilte Form, bei nicht abgeteilten Zubereitungen die Darreichungsform und das Gewicht des enthaltenen reinen Stoffes je Packungseinheit, bei rohen, ungereinigten und nicht abgeteilten Betäubungsmitteln den Gewichtsvomhundertsatz des enthaltenen reinen Stoffes,
+3. für jedes einzuführende Betäubungsmittel:
+
+a) Pharmazentralnummer, soweit bekanntgemacht,
+
+b) Anzahl der Packungseinheiten,
+
+c) Packungseinheit (bei Stoffen und nicht abgeteilten Zubereitungen die Gewichtsmenge, bei abgeteilten Zubereitungen die Stückzahl),
+
+d) Bezeichnung des Betäubungsmittels; zusätzlich:
+
+- bei abgeteilten Zubereitungen die Darreichungsform und das Gewicht des enthaltenen reinen Stoffes in Milligramm je abgeteilte Form,
+
+- bei nicht abgeteilten Zubereitungen die Darreichungsform und das Gewicht des enthaltenen reinen Stoffes je Packungseinheit,
+
+- bei rohen, ungereinigten und nicht abgeteilten Betäubungsmitteln den Gewichtsvomhundertsatz des enthaltenen reinen Stoffes,
 
 4. den vorgesehenen Beförderungsweg sowie Namen und Anschriften der Beförderer,
 
-5. a)bei der Einfuhr aus einem Staat, der nicht Mitglied der Europäischen Union ist, Bezeichnung und Anschrift derjenigen Zollstelle, über die gemäß § 4 Satz 1 eingeführt werden soll, b)bei der Einfuhr aus einem Mitgliedstaat der Europäischen Union der Vermerk "EU-Warenverkehr", bei der Einfuhr aus einem Staat, der nicht Mitglied der Europäischen Union ist, Bezeichnung und Anschrift derjenigen Zollstelle, über die gemäß § 4 Satz 1 eingeführt werden soll, bei der Einfuhr aus einem Mitgliedstaat der Europäischen Union der Vermerk "EU-Warenverkehr",
+5. a) bei der Einfuhr aus einem Staat, der nicht Mitglied der Europäischen Union ist, Bezeichnung und Anschrift derjenigen Zollstelle, über die gemäß § 4 Satz 1 eingeführt werden soll,
+
+b) bei der Einfuhr aus einem Mitgliedstaat der Europäischen Union der Vermerk "EU-Warenverkehr",
 
 6. sofern die Betäubungsmittel unter zollamtlicher Überwachung gelagert werden sollen, Bezeichnung und Anschrift des Lagers sowie Name und Anschrift des Lagerhalters oder Lagerinhabers.
 
@@ -64,6 +80,8 @@ a) Nummer und Ausstellungsdatum der Handelsrechnung oder Packliste und
 
 b) Nummer und Ausstellungsdatum des Frachtdokumentes mit Angabe des Frachtführers
 
+und die Handelsrechnung oder Packliste der Einfuhrgenehmigung in Kopie beizufügen.
+
 (3) Werden die Betäubungsmittel nicht innerhalb der in der Einfuhrgenehmigung angegebenen Frist eingeführt, ist dies dem Bundesinstitut für Arzneimittel und Medizinprodukte unverzüglich anzuzeigen. Der Anzeige ist die Einfuhrgenehmigung beizufügen.
 
 ## II.: Ausfuhr
@@ -80,13 +98,29 @@ b) Nummer und Ausstellungsdatum des Frachtdokumentes mit Angabe des Frachtführe
 
 3. Nummer und Ausstellungsdatum der Einfuhrgenehmigung sowie Bezeichnung und Anschrift der ausstellenden Behörde des Einfuhrlandes,
 
-4. für jedes auszuführende Betäubungsmittel:a)Pharmazentralnummer, soweit bekanntgemacht, b)Anzahl der Packungseinheiten, c)Packungseinheit (bei Stoffen und nicht abgeteilten Zubereitungen die Gewichtsmenge, bei abgeteilten Zubereitungen die Stückzahl), d)Bezeichnung des Betäubungsmittels; zusätzlich:-bei abgeteilten Zubereitungen die Darreichungsform und das Gewicht des enthaltenen reines Stoffes in Milligramm je abgeteilte Form, -bei nicht abgeteilten Zubereitungen die Darreichungsform und das Gewicht des enthaltenen reinen Stoffes je Packungseinheit, -bei rohen, ungereinigten und nicht abgeteilten Betäubungsmitteln den Gewichtsvomhundertsatz des enthaltenen reinen Stoffes, Pharmazentralnummer, soweit bekanntgemacht, Anzahl der Packungseinheiten, Packungseinheit (bei Stoffen und nicht abgeteilten Zubereitungen die Gewichtsmenge, bei abgeteilten Zubereitungen die Stückzahl), Bezeichnung des Betäubungsmittels; zusätzlich:-bei abgeteilten Zubereitungen die Darreichungsform und das Gewicht des enthaltenen reines Stoffes in Milligramm je abgeteilte Form, -bei nicht abgeteilten Zubereitungen die Darreichungsform und das Gewicht des enthaltenen reinen Stoffes je Packungseinheit, -bei rohen, ungereinigten und nicht abgeteilten Betäubungsmitteln den Gewichtsvomhundertsatz des enthaltenen reinen Stoffes, bei abgeteilten Zubereitungen die Darreichungsform und das Gewicht des enthaltenen reines Stoffes in Milligramm je abgeteilte Form, bei nicht abgeteilten Zubereitungen die Darreichungsform und das Gewicht des enthaltenen reinen Stoffes je Packungseinheit, bei rohen, ungereinigten und nicht abgeteilten Betäubungsmitteln den Gewichtsvomhundertsatz des enthaltenen reinen Stoffes,
+4. für jedes auszuführende Betäubungsmittel:
+
+a) Pharmazentralnummer, soweit bekanntgemacht,
+
+b) Anzahl der Packungseinheiten,
+
+c) Packungseinheit (bei Stoffen und nicht abgeteilten Zubereitungen die Gewichtsmenge, bei abgeteilten Zubereitungen die Stückzahl),
+
+d) Bezeichnung des Betäubungsmittels; zusätzlich:
+
+- bei abgeteilten Zubereitungen die Darreichungsform und das Gewicht des enthaltenen reines Stoffes in Milligramm je abgeteilte Form,
+
+- bei nicht abgeteilten Zubereitungen die Darreichungsform und das Gewicht des enthaltenen reinen Stoffes je Packungseinheit,
+
+- bei rohen, ungereinigten und nicht abgeteilten Betäubungsmitteln den Gewichtsvomhundertsatz des enthaltenen reinen Stoffes,
 
 5. Anzahl und Art der Packstücke, in denen die Betäubungsmittel ausgeführt werden sollen und die auf diesen angebrachten Markierungen,
 
 6. Beförderungsweg sowie Namen und Anschriften der Beförderer,
 
-7. a)bei der Ausfuhr in einen Staat, der nicht Mitglied der Europäischen Union ist, Bezeichnung und Anschrift derjenigen Zollstelle, über die gemäß § 11 Abs. 1 Satz 1 ausgeführt werden soll, b)bei der Ausfuhr in einen Mitgliedstaat der Europäischen Union der Vermerk "EU-Warenverkehr", bei der Ausfuhr in einen Staat, der nicht Mitglied der Europäischen Union ist, Bezeichnung und Anschrift derjenigen Zollstelle, über die gemäß § 11 Abs. 1 Satz 1 ausgeführt werden soll, bei der Ausfuhr in einen Mitgliedstaat der Europäischen Union der Vermerk "EU-Warenverkehr",
+7. a) bei der Ausfuhr in einen Staat, der nicht Mitglied der Europäischen Union ist, Bezeichnung und Anschrift derjenigen Zollstelle, über die gemäß § 11 Abs. 1 Satz 1 ausgeführt werden soll,
+
+b) bei der Ausfuhr in einen Mitgliedstaat der Europäischen Union der Vermerk "EU-Warenverkehr",
 
 8. sofern die Betäubungsmittel unter zollamtlicher Überwachung lagern, Bezeichnung und Anschrift des Lagers sowie Name und Anschrift des Lagerhalters oder Lagerinhabers.
 
@@ -137,6 +171,8 @@ Zur Ausfuhr bestimmte Betäubungsmittel sind in den Handelsrechnungen, Liefersch
 a) Nummer und Ausstellungsdatum der Handelsrechnung oder Packliste und
 
 b) Nummer und Ausstellungsdatum des Frachtdokumentes mit Angabe des Frachtführers
+
+und die Handelsrechnung oder Packliste der Ausfuhrgenehmigung in Kopie beizufügen.
 
 (3) Werden die Betäubungsmittel nicht innerhalb der in der Ausfuhrgenehmigung angegebenen Frist ausgeführt, ist dies dem Bundesinstitut für Arzneimittel und Medizinprodukte unverzüglich anzuzeigen. Der Anzeige sind beide Ausfertigungen der Ausfuhrgenehmigung beizufügen.
 
@@ -189,6 +225,8 @@ b) Nummer und Ausstellungsdatum des Frachtdokumentes mit Angabe des Frachtführe
 1. durch Ärzte, Zahnärzte oder Tierärzte zur zulässigen ärztlichen, zahnärztlichen oder tierärztlichen Berufsausübung oder zur ersten Hilfeleistung in angemessenen Mengen oder
 
 2. durch andere Personen in der Dauer der Reise angemessenen Mengen auf Grund ärztlicher Verschreibung oder Bescheinigung für den eigenen Bedarf
+
+im grenzüberschreitenden Verkehr mitgeführt werden.
 
 (2) Die Vorschriften der §§ 1 bis 12 finden ferner keine Anwendung auf Betäubungsmittel, wenn diese in angemessenen Mengen als Ausrüstungen für die erste Hilfeleistung oder für sonstige dringende Fälle in Autobussen, Eisenbahnzügen, Luftfahrzeugen oder Schiffen im internationalen Verkehr mitgeführt werden.
 

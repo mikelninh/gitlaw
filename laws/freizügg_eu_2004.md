@@ -2,7 +2,8 @@
 
 **Abkürzung:** FreizügG/EU 2004
 **Ausfertigungsdatum:** 2004-07-30
-**Stand:** Zuletzt geändert durch Art. 5 G v. 16.7.2026 I Nr. 213
+**Stand:** Zuletzt geändert durch Art. 10 G v. 22.10.2026 I Nr. 318
+**Hinweis:** Bek. v. 3.9.2025 I Nr. 202 ist berücksichtigt
 
 ---
 
@@ -26,11 +27,29 @@
 
 1. sind Unionsbürger Staatsangehörige anderer Mitgliedstaaten der Europäischen Union, die nicht Deutsche sind,
 
-2. ist Lebenspartner einer Person a)ein Lebenspartner im Sinne des Lebenspartnerschaftsgesetzes sowieb)eine Person, die auf der Grundlage der Rechtsvorschriften eines Mitgliedstaates der Europäischen Union oder eines EWR-Staates eine eingetragene Partnerschaft eingegangen ist, ein Lebenspartner im Sinne des Lebenspartnerschaftsgesetzes sowie eine Person, die auf der Grundlage der Rechtsvorschriften eines Mitgliedstaates der Europäischen Union oder eines EWR-Staates eine eingetragene Partnerschaft eingegangen ist,
+2. ist Lebenspartner einer Person
 
-3. sind Familienangehörige einer Person a)der Ehegatte,b)der Lebenspartner,c)die Verwandten in gerader absteigender Linie der Person oder des Ehegatten oder des Lebenspartners, die das 21. Lebensjahr noch nicht vollendet haben oder denen von diesen Unterhalt gewährt wird, undd)die Verwandten in gerader aufsteigender Linie der Person oder des Ehegatten oder des Lebenspartners, denen von diesen Unterhalt gewährt wird, der Ehegatte, der Lebenspartner, die Verwandten in gerader absteigender Linie der Person oder des Ehegatten oder des Lebenspartners, die das 21. Lebensjahr noch nicht vollendet haben oder denen von diesen Unterhalt gewährt wird, und die Verwandten in gerader aufsteigender Linie der Person oder des Ehegatten oder des Lebenspartners, denen von diesen Unterhalt gewährt wird,
+a) ein Lebenspartner im Sinne des Lebenspartnerschaftsgesetzes sowie
 
-4. sind nahestehende Personen einer Person a)Verwandte im Sinne des § 1589 des Bürgerlichen Gesetzbuchs und die Verwandten des Ehegatten oder des Lebenspartners, die nicht Familienangehörige der Person im Sinne der Nummer 3 sind,b)ledige Kinder, die das 18. Lebensjahr noch nicht vollendet haben, unter Vormundschaft von oder in einem Pflegekindverhältnis zu der Person stehen und keine Familienangehörigen im Sinne von Nummer 3 Buchstabe c sind, sowiec)eine Lebensgefährtin oder ein Lebensgefährte, mit der oder dem die Person eine glaubhaft dargelegte, auf Dauer angelegte Gemeinschaft eingegangen ist, die keine weitere Lebensgemeinschaft gleicher Art zulässt, wenn die Personen beide weder verheiratet noch Lebenspartner einer Lebenspartnerschaft im Sinne der Nummer 2 sind, Verwandte im Sinne des § 1589 des Bürgerlichen Gesetzbuchs und die Verwandten des Ehegatten oder des Lebenspartners, die nicht Familienangehörige der Person im Sinne der Nummer 3 sind, ledige Kinder, die das 18. Lebensjahr noch nicht vollendet haben, unter Vormundschaft von oder in einem Pflegekindverhältnis zu der Person stehen und keine Familienangehörigen im Sinne von Nummer 3 Buchstabe c sind, sowie eine Lebensgefährtin oder ein Lebensgefährte, mit der oder dem die Person eine glaubhaft dargelegte, auf Dauer angelegte Gemeinschaft eingegangen ist, die keine weitere Lebensgemeinschaft gleicher Art zulässt, wenn die Personen beide weder verheiratet noch Lebenspartner einer Lebenspartnerschaft im Sinne der Nummer 2 sind,
+b) eine Person, die auf der Grundlage der Rechtsvorschriften eines Mitgliedstaates der Europäischen Union oder eines EWR-Staates eine eingetragene Partnerschaft eingegangen ist,
+
+3. sind Familienangehörige einer Person
+
+a) der Ehegatte,
+
+b) der Lebenspartner,
+
+c) die Verwandten in gerader absteigender Linie der Person oder des Ehegatten oder des Lebenspartners, die das 21. Lebensjahr noch nicht vollendet haben oder denen von diesen Unterhalt gewährt wird, und
+
+d) die Verwandten in gerader aufsteigender Linie der Person oder des Ehegatten oder des Lebenspartners, denen von diesen Unterhalt gewährt wird,
+
+4. sind nahestehende Personen einer Person
+
+a) Verwandte im Sinne des § 1589 des Bürgerlichen Gesetzbuchs und die Verwandten des Ehegatten oder des Lebenspartners, die nicht Familienangehörige der Person im Sinne der Nummer 3 sind,
+
+b) ledige Kinder, die das 18. Lebensjahr noch nicht vollendet haben, unter Vormundschaft von oder in einem Pflegekindverhältnis zu der Person stehen und keine Familienangehörigen im Sinne von Nummer 3 Buchstabe c sind, sowie
+
+c) eine Lebensgefährtin oder ein Lebensgefährte, mit der oder dem die Person eine glaubhaft dargelegte, auf Dauer angelegte Gemeinschaft eingegangen ist, die keine weitere Lebensgemeinschaft gleicher Art zulässt, wenn die Personen beide weder verheiratet noch Lebenspartner einer Lebenspartnerschaft im Sinne der Nummer 2 sind,
 
 5. ist das Austrittsabkommen das Abkommen über den Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union und der Europäischen Atomgemeinschaft (ABl. L 29 vom 31.1.2020, S. 7) und
 
@@ -65,6 +84,8 @@
 2. unfreiwilliger durch die zuständige Agentur für Arbeit bestätigter Arbeitslosigkeit oder Einstellung einer selbständigen Tätigkeit infolge von Umständen, auf die der Selbständige keinen Einfluss hatte, nach mehr als einem Jahr Tätigkeit,
 
 3. Aufnahme einer Berufsausbildung, wenn zwischen der Ausbildung und der früheren Erwerbstätigkeit ein Zusammenhang besteht; der Zusammenhang ist nicht erforderlich, wenn der Unionsbürger seinen Arbeitsplatz unfreiwillig verloren hat.
+
+Bei unfreiwilliger durch die zuständige Agentur für Arbeit bestätigter Arbeitslosigkeit nach weniger als einem Jahr Beschäftigung bleibt das Recht aus Absatz 1 während der Dauer von sechs Monaten unberührt.
 
 (4) Das Nichtbestehen des Rechts nach Absatz 1 kann festgestellt werden, wenn feststeht, dass die betreffende Person das Vorliegen einer Voraussetzung für dieses Recht durch die Verwendung von gefälschten oder verfälschten Dokumenten oder durch Vorspiegelung falscher Tatsachen vorgetäuscht hat. Das Nichtbestehen des Rechts nach Absatz 1 kann bei einem Familienangehörigen, der nicht Unionsbürger ist, außerdem festgestellt werden, wenn feststeht, dass er dem Unionsbürger nicht zur Herstellung oder Wahrung der familiären Lebensgemeinschaft nachzieht oder ihn nicht zu diesem Zweck begleitet. Einem Familienangehörigen, der nicht Unionsbürger ist, kann in diesen Fällen die Erteilung der Aufenthaltskarte oder des Visums versagt werden oder seine Aufenthaltskarte kann eingezogen werden. Entscheidungen nach den Sätzen 1 bis 3 bedürfen der Schriftform. Die Sätze 1, 2 und 4 sind auf nahestehende Personen, denen ein Recht zur Einreise und zum Aufenthalt im Bundesgebiet nach § 3a Absatz 1 verliehen worden ist, entsprechend anzuwenden.
 
@@ -102,7 +123,13 @@
 
 (1) Einer nahestehenden Person eines Unionsbürgers, die selbst nicht als Unionsbürger und nicht nach den §§ 3 oder 4 freizügigkeitsberechtigt ist, kann auf Antrag das Recht zur Einreise und zum Aufenthalt im Bundesgebiet verliehen werden, wenn
 
-1. es sich um eine nahestehende Person im Sinne des § 1 Absatz 2 Nummer 4 Buchstabe a handelt und a)der Unionsbürger ihr zum Zeitpunkt der erstmaligen Antragstellung nachhaltig, in der Regel mindestens zwei Jahre, und nicht nur vorübergehend Unterhalt gewährt,b)der Unionsbürger mit ihr in dem Staat, in dem sie vor der Verlegung des Wohnsitzes in das Bundesgebiet gelebt hat oder lebt, in häuslicher Gemeinschaft gelebt hat und die häusliche Gemeinschaft zwischen dem Unionsbürger und ihr mindestens zwei Jahre bestanden hat oderc)nicht nur vorübergehend schwerwiegende gesundheitliche Gründe zum Antragszeitpunkt die persönliche Pflege von ihr durch den Unionsbürger zwingend erforderlich machen, der Unionsbürger ihr zum Zeitpunkt der erstmaligen Antragstellung nachhaltig, in der Regel mindestens zwei Jahre, und nicht nur vorübergehend Unterhalt gewährt, der Unionsbürger mit ihr in dem Staat, in dem sie vor der Verlegung des Wohnsitzes in das Bundesgebiet gelebt hat oder lebt, in häuslicher Gemeinschaft gelebt hat und die häusliche Gemeinschaft zwischen dem Unionsbürger und ihr mindestens zwei Jahre bestanden hat oder nicht nur vorübergehend schwerwiegende gesundheitliche Gründe zum Antragszeitpunkt die persönliche Pflege von ihr durch den Unionsbürger zwingend erforderlich machen,
+1. es sich um eine nahestehende Person im Sinne des § 1 Absatz 2 Nummer 4 Buchstabe a handelt und
+
+a) der Unionsbürger ihr zum Zeitpunkt der erstmaligen Antragstellung nachhaltig, in der Regel mindestens zwei Jahre, und nicht nur vorübergehend Unterhalt gewährt,
+
+b) der Unionsbürger mit ihr in dem Staat, in dem sie vor der Verlegung des Wohnsitzes in das Bundesgebiet gelebt hat oder lebt, in häuslicher Gemeinschaft gelebt hat und die häusliche Gemeinschaft zwischen dem Unionsbürger und ihr mindestens zwei Jahre bestanden hat oder
+
+c) nicht nur vorübergehend schwerwiegende gesundheitliche Gründe zum Antragszeitpunkt die persönliche Pflege von ihr durch den Unionsbürger zwingend erforderlich machen,
 
 2. es sich um eine nahestehende Person im Sinne des § 1 Absatz 2 Nummer 4 Buchstabe b handelt und der Unionsbürger mit ihr im Bundesgebiet für längere Zeit in familiärer Gemeinschaft zusammenleben wird und sie vom Unionsbürger abhängig ist oder
 
@@ -122,11 +149,21 @@ Nicht erwerbstätige Unionsbürger und ihre Familienangehörigen, die den Unions
 
 (2) Abweichend von Absatz 1 haben Unionsbürger nach § 2 Abs. 2 Nr. 1 bis 3 vor Ablauf von fünf Jahren das Daueraufenthaltsrecht, wenn sie
 
-1. sich mindestens drei Jahre ständig im Bundesgebiet aufgehalten und mindestens während der letzten zwölf Monate im Bundesgebiet eine Erwerbstätigkeit ausgeübt haben unda)zum Zeitpunkt des Ausscheidens aus dem Erwerbsleben das 65. Lebensjahr erreicht haben oderb)ihre Beschäftigung im Rahmen einer Vorruhestandsregelung beenden oder zum Zeitpunkt des Ausscheidens aus dem Erwerbsleben das 65. Lebensjahr erreicht haben oder ihre Beschäftigung im Rahmen einer Vorruhestandsregelung beenden oder
+1. sich mindestens drei Jahre ständig im Bundesgebiet aufgehalten und mindestens während der letzten zwölf Monate im Bundesgebiet eine Erwerbstätigkeit ausgeübt haben und
 
-2. ihre Erwerbstätigkeit infolge einer vollen Erwerbsminderung aufgeben,a)die durch einen Arbeitsunfall oder eine Berufskrankheit eingetreten ist und einen Anspruch auf eine Rente gegenüber einem Leistungsträger im Bundesgebiet begründet oderb)nachdem sie sich zuvor mindestens zwei Jahre ständig im Bundesgebiet aufgehalten haben oder die durch einen Arbeitsunfall oder eine Berufskrankheit eingetreten ist und einen Anspruch auf eine Rente gegenüber einem Leistungsträger im Bundesgebiet begründet oder nachdem sie sich zuvor mindestens zwei Jahre ständig im Bundesgebiet aufgehalten haben oder
+a) zum Zeitpunkt des Ausscheidens aus dem Erwerbsleben das 65. Lebensjahr erreicht haben oder
+
+b) ihre Beschäftigung im Rahmen einer Vorruhestandsregelung beenden oder
+
+2. ihre Erwerbstätigkeit infolge einer vollen Erwerbsminderung aufgeben,
+
+a) die durch einen Arbeitsunfall oder eine Berufskrankheit eingetreten ist und einen Anspruch auf eine Rente gegenüber einem Leistungsträger im Bundesgebiet begründet oder
+
+b) nachdem sie sich zuvor mindestens zwei Jahre ständig im Bundesgebiet aufgehalten haben oder
 
 3. drei Jahre ständig im Bundesgebiet erwerbstätig waren und anschließend in einem anderen Mitgliedstaat der Europäischen Union erwerbstätig sind, ihren Wohnsitz im Bundesgebiet beibehalten und mindestens einmal in der Woche dorthin zurückkehren; für den Erwerb des Rechts nach den Nummern 1 und 2 gelten die Zeiten der Erwerbstätigkeit in einem anderen Mitgliedstaat der Europäischen Union als Zeiten der Erwerbstätigkeit im Bundesgebiet.
+
+Soweit der Ehegatte oder der Lebenspartner des Unionsbürgers Deutscher nach Artikel 116 des Grundgesetzes ist oder diese Rechtsstellung durch Eheschließung mit dem Unionsbürger bis zum 31. März 1953 verloren hat, entfallen in Satz 1 Nr. 1 und 2 die Voraussetzungen der Aufenthaltsdauer und der Dauer der Erwerbstätigkeit.
 
 (3) Familienangehörige und nahestehende Personen eines verstorbenen Unionsbürgers nach § 2 Abs. 2 Nr. 1 bis 3, die im Zeitpunkt seines Todes bei ihm ihren ständigen Aufenthalt hatten, haben das Daueraufenthaltsrecht, wenn
 
@@ -176,6 +213,8 @@ Nicht erwerbstätige Unionsbürger und ihre Familienangehörigen, die den Unions
 
 3. § 2 Abs. 2 Nr. 5 einen Nachweis über ausreichenden Krankenversicherungsschutz und ausreichende Existenzmittel
 
+verlangen. Ein nicht erwerbstätiger Unionsbürger im Sinne des § 2 Abs. 2 Nr. 5, der eine Bescheinigung vorlegt, dass er im Bundesgebiet eine Hochschule oder andere Ausbildungseinrichtung besucht, muss die Voraussetzungen nach Satz 1 Nr. 3 nur glaubhaft machen.
+
 (2) Die zuständige Behörde darf von Familienangehörigen in den Fällen des § 5 Absatz 2 oder für die Ausstellung der Aufenthaltskarte einen anerkannten oder sonst zugelassenen gültigen Pass oder Passersatz und zusätzlich Folgendes verlangen:
 
 1. einen Nachweis über das Bestehen der familiären Beziehung, bei Verwandten in absteigender und aufsteigender Linie einen urkundlichen Nachweis über Voraussetzungen des § 1 Absatz 2 Nummer 3,
@@ -184,7 +223,11 @@ Nicht erwerbstätige Unionsbürger und ihre Familienangehörigen, die den Unions
 
 (3) Die zuständige Behörde verlangt in den Fällen des § 3a für die Ausstellung der Aufenthaltskarte über die in Absatz 2 genannten Nachweise hinaus
 
-1. ein durch die zuständige Behörde des Ursprungs- oder Herkunftslands ausgestelltes Dokument, aus dem hervorgeht, a)in Fällen nach § 3a Absatz 1 Nummer 1 Buchstabe a, dass und seit wann die nahestehende Person vom Unionsbürger Unterhalt bezieht,b)in Fällen nach § 3a Absatz 1 Nummer 1 Buchstabe b, dass und wie lange die nahestehende Person mit dem Unionsbürger in häuslicher Gemeinschaft gelebt hat, in Fällen nach § 3a Absatz 1 Nummer 1 Buchstabe a, dass und seit wann die nahestehende Person vom Unionsbürger Unterhalt bezieht, in Fällen nach § 3a Absatz 1 Nummer 1 Buchstabe b, dass und wie lange die nahestehende Person mit dem Unionsbürger in häuslicher Gemeinschaft gelebt hat,
+1. ein durch die zuständige Behörde des Ursprungs- oder Herkunftslands ausgestelltes Dokument, aus dem hervorgeht,
+
+a) in Fällen nach § 3a Absatz 1 Nummer 1 Buchstabe a, dass und seit wann die nahestehende Person vom Unionsbürger Unterhalt bezieht,
+
+b) in Fällen nach § 3a Absatz 1 Nummer 1 Buchstabe b, dass und wie lange die nahestehende Person mit dem Unionsbürger in häuslicher Gemeinschaft gelebt hat,
 
 2. in Fällen nach § 3a Absatz 1 Nummer 1 Buchstabe c den Nachweis schwerwiegender gesundheitlicher Gründe, die die persönliche Pflege der nahestehenden Person durch den Unionsbürger zwingend erforderlich machen,
 
@@ -222,7 +265,11 @@ Nicht erwerbstätige Unionsbürger und ihre Familienangehörigen, die den Unions
 
 (1) Die Personen, deren Einreise und Aufenthalt nach § 1 Absatz 1 durch dieses Gesetz geregelt ist, sind verpflichtet,
 
-1. bei der Einreise in das oder der Ausreise aus dem Bundesgebiet einen Pass oder anerkannten Passersatza)mit sich zu führen undb)einem zuständigen Beamten auf Verlangen zur Prüfung vorzulegen, mit sich zu führen und einem zuständigen Beamten auf Verlangen zur Prüfung vorzulegen,
+1. bei der Einreise in das oder der Ausreise aus dem Bundesgebiet einen Pass oder anerkannten Passersatz
+
+a) mit sich zu führen und
+
+b) einem zuständigen Beamten auf Verlangen zur Prüfung vorzulegen,
 
 2. für die Dauer des Aufenthalts im Bundesgebiet den erforderlichen Pass oder Passersatz zu besitzen,
 
@@ -254,11 +301,11 @@ Nicht erwerbstätige Unionsbürger und ihre Familienangehörigen, die den Unions
 
 (4) Die Ordnungswidrigkeit kann in den Fällen der Absätze 1 und 3 mit einer Geldbuße bis zu dreitausend Euro, in den übrigen Fällen mit einer Geldbuße bis zu tausend Euro geahndet werden.
 
-(5) Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungswidrigkeiten ist in den Fällen der Absätze 1 und 3 die in der Rechtsverordnung nach § 58 Abs. 1 des Bundespolizeigesetzes bestimmte Bundespolizeibehörde.
+(5) Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungswidrigkeiten ist in den Fällen der Absätze 1 und 3 die in der Rechtsverordnung nach § 93 Absatz 1 des Bundespolizeigesetzes bestimmte Bundespolizeibehörde.
 
 ### § 11 — Anwendung des allgemeinen Aufenthaltsrechts; Ausnahmen von der Anwendung dieses Gesetzes
 
-(1) Auf die Personen, deren Einreise und Aufenthalt nach § 1 Absatz 1 durch dieses Gesetz geregelt ist, finden § 3 Absatz 2, § 11 Absatz 8, die §§ 13, 14 Absatz 2, § 44 Absatz 4, die §§ 45a, 46 Absatz 2, § 50 Absatz 3 bis 6, § 59 Absatz 1 Satz 6 und 7, die §§ 69, 71 Absatz 2 und 3 Nummer 2 erste Alternative, die §§ 73, 74 Absatz 2, § 77 Absatz 1, die §§ 80, 82 Absatz 5, die §§ 85 bis 88, 90, 91, 95 Absatz 1 Nummer 4 und 8, Absatz 2 Nummer 2, Absatz 4, die §§ 96, 97, 98 Absatz 2 Nummer 2, Absatz 2a, 3 Nummer 3, Absatz 4 und 5 sowie § 99 des Aufenthaltsgesetzes entsprechende Anwendung.
+(1) Auf die Personen, deren Einreise und Aufenthalt nach § 1 Absatz 1 durch dieses Gesetz geregelt ist, finden § 3 Absatz 2, § 11 Absatz 8, die §§ 13, 14 Absatz 2, § 44 Absatz 4, die §§ 45a, 46 Absatz 2, § 50 Absatz 3 bis 6, § 59 Absatz 1 Satz 6 und 7, die §§ 69, 71 Absatz 2 und 3 Nummer 2 erste Alternative, Absatz 3 Nummer 6, die §§ 73, 74 Absatz 2, § 77 Absatz 1, die §§ 80, 82 Absatz 5, die §§ 85 bis 88, 90, 91, 95 Absatz 1 Nummer 4 und 8, Absatz 2 Nummer 2, Absatz 4, die §§ 96, 97, 98 Absatz 2 Nummer 2, Absatz 2a, 3 Nummer 3, Absatz 4 und 5 sowie § 99 des Aufenthaltsgesetzes entsprechende Anwendung.
 
 (2) § 73 des Aufenthaltsgesetzes ist nur zur Feststellung von Gründen gemäß § 6 Absatz 1, hiervon abweichend in den Fällen des Absatzes 8 Satz 1 und des Absatzes 12 Satz 2 ohne Einschränkung anzuwenden.
 
@@ -279,6 +326,8 @@ Nicht erwerbstätige Unionsbürger und ihre Familienangehörigen, die den Unions
 2. nicht Unionsbürger sind, sich selbst als Ehegatten oder Lebenspartner im Bundesgebiet aufgehalten haben, und die nach der Scheidung oder Aufhebung der Ehe oder Aufhebung der Lebenspartnerschaft nach § 3 Absatz 4 ein Aufenthaltsrecht behalten, oder
 
 3. sich als nahestehende Personen eines verstorbenen Unionsbürgers auf Grund eines Rechts zur Einreise und zum Aufenthalt im Bundesgebiet nach § 3a Absatz 3 in Verbindung mit § 3 Absatz 2 im Bundesgebiet aufgehalten haben,
+
+sind die §§ 6 und 7 nicht anzuwenden. Insoweit findet das Aufenthaltsgesetz entsprechende Anwendung. Die Regelungen des Aufenthaltsgesetzes zum Familiennachzug zu Inhabern von Aufenthaltserlaubnissen aus familiären Gründen sind auf den Familiennachzug zu den in Satz 1 Nummer 1 und 2 genannten Personen sowie auf den Familiennachzug zu solchen nahestehenden Personen eines Unionsbürgers, denen ein Recht auf Einreise und Aufenthalt im Bundesgebiet nach § 3a verliehen wurde, entsprechend anzuwenden.
 
 (9) § 3 Absatz 1 ist für den Aufenthalt von Familienangehörigen von Personen nicht anzuwenden, die selbst Familienangehörige oder nahestehende Personen und nicht Unionsbürger sind und nach § 4a Absatz 1 Satz 2 ein Daueraufenthaltsrecht haben. Insoweit sind die Vorschriften des Aufenthaltsgesetzes zum Familiennachzug zu Inhabern einer Erlaubnis zum Daueraufenthalt – EU entsprechend anzuwenden.
 
@@ -333,6 +382,8 @@ Eine vor dem 28. August 2007 ausgestellte Aufenthaltserlaubnis-EU gilt als Aufen
 1. die das Recht nach Absatz 1 ausüben oder
 
 2. die das nach Artikel 24 Absatz 2, auch in Verbindung mit Artikel 25 Absatz 2, des Austrittsabkommens bestehende Recht ausüben, im Bundesgebiet zu wohnen,
+
+wird von Amts wegen ein Aufenthaltsdokument im Sinne des Artikels 18 Absatz 4 des Austrittsabkommens (Aufenthaltsdokument-GB) ausgestellt. Sie haben ihren Aufenthalt spätestens innerhalb von sechs Monaten nach dem Ende des Übergangszeitraums im Sinne des Teils Vier des Austrittsabkommens bei der zuständigen Ausländerbehörde anzuzeigen, wenn sie nicht bereits Inhaber einer Aufenthaltskarte oder Daueraufenthaltskarte sind. Die Vorschriften des Artikels 18 Absatz 1 Unterabsatz 2 Buchstabe b Satz 2 Buchstabe c sowie i bis n des Austrittsabkommens finden entsprechende Anwendung.
 
 (3) Britische Staatsangehörige, die nach Teil Zwei Titel II Kapitel 2 des Austrittsabkommens Rechte als Grenzgänger haben, sind verpflichtet, ein Dokument (Aufenthaltsdokument für Grenzgänger-GB) zu beantragen, mit dem diese Rechte bescheinigt werden.
 

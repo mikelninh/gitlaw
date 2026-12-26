@@ -15,6 +15,8 @@ Auf Grund
 
 – des § 44 Absatz 6 und des § 95 Absatz 1 Satz 2 des Siebten Buches Sozialgesetzbuch, von denen § 44 Absatz 6 durch Artikel 1 Nummer 2 Buchstabe b des Gesetzes vom 17. Juli 2001 (BGBl. I S. 1600) angefügt und § 95 Absatz 1 Satz 2 durch Artikel 4 Nummer 3 Buchstabe b des Gesetzes vom 21. Juli 2004 (BGBl. I S. 1791) geändert worden ist,
 
+verordnet die Bundesregierung:
+
 ### § 1 — Aktueller Rentenwert in der gesetzlichen Rentenversicherung
 
 Der aktuelle Rentenwert beträgt ab dem 1. Juli 2024 39,32 Euro.

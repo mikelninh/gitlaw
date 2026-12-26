@@ -3,6 +3,7 @@
 **Abkürzung:** EVPGV
 **Ausfertigungsdatum:** 2013-08-14
 **Stand:** Zuletzt geändert durch Art. 4 V v. 5.5.2021 I 942
+**Status:** Seit 2026-11-01 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

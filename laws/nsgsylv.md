@@ -3,6 +3,7 @@
 **Abkürzung:** NSGSylV
 **Ausfertigungsdatum:** 2017-09-22
 **Stand:** Geändert durch Art. 1 V v. 4.12.2024 I Nr. 397
+**Hinweis:** Ersetzt V 791-8-3 v, 15.9.2005 I 2782 (NatSGÖDeuBuchtV)
 
 ---
 
@@ -86,9 +87,41 @@ Das in § 2 näher bezeichnete Meeresgebiet im Bereich der deutschen ausschließ
 
 (1) Zu den im Bereich II des Naturschutzgebietes verfolgten Schutzzwecken gehören die Erhaltung oder, soweit erforderlich, die Wiederherstellung eines günstigen Erhaltungszustands
 
-1. der im Bereich vorkommenden Arten nach Anhang I der Richtlinie 2009/147/EG, insbesondere a)Sterntaucher (Gavia stellata, EU-Code A001),b)Prachttaucher (Gavia arctica, EU-Code A002),c)Zwergmöwe (Larus minutus, EU-Code A177),d)Brandseeschwalbe(Sterna sandvicensis, EU-Code A191),e)Flussseeschwalbe(Sterna hirundo, EU-Code A193) undf)Küstenseeschwalbe(Sterna paradiesaea, EU-Code A194), Sterntaucher (Gavia stellata, EU-Code A001), Prachttaucher (Gavia arctica, EU-Code A002), Zwergmöwe (Larus minutus, EU-Code A177), Brandseeschwalbe(Sterna sandvicensis, EU-Code A191), Flussseeschwalbe(Sterna hirundo, EU-Code A193) und Küstenseeschwalbe(Sterna paradiesaea, EU-Code A194),
+1. der im Bereich vorkommenden Arten nach Anhang I der Richtlinie 2009/147/EG, insbesondere
 
-2. der regelmäßig auftretenden Zugvogelarten, insbesondere a)Eissturmvogel(Fulmarus glacialis, EU-Code A009),b)Basstölpel (Sula bassana, EU-Code A016),c)Trauerente (Melanitta nigra, EU-Code A065),d)Skua (Stercorarius skua, EU-Code A175),e)Spatelraubmöwe(Stercorarius pomarinus, EU-Code A172),f)Sturmmöwe (Larus canus, EU-Code A182),g)Heringsmöwe (Larus fuscus, EU-Code A183),h)Dreizehenmöwe(Rissa tridactyla, EU-Code A188),i)Trottellumme (Uria aalge, EU-Code A199) undj)Tordalk (Alca torda, EU-Code A200), sowie Eissturmvogel(Fulmarus glacialis, EU-Code A009), Basstölpel (Sula bassana, EU-Code A016), Trauerente (Melanitta nigra, EU-Code A065), Skua (Stercorarius skua, EU-Code A175), Spatelraubmöwe(Stercorarius pomarinus, EU-Code A172), Sturmmöwe (Larus canus, EU-Code A182), Heringsmöwe (Larus fuscus, EU-Code A183), Dreizehenmöwe(Rissa tridactyla, EU-Code A188), Trottellumme (Uria aalge, EU-Code A199) und Tordalk (Alca torda, EU-Code A200), sowie
+a) Sterntaucher (Gavia stellata, EU-Code A001),
+
+b) Prachttaucher (Gavia arctica, EU-Code A002),
+
+c) Zwergmöwe (Larus minutus, EU-Code A177),
+
+d) Brandseeschwalbe (Sterna sandvicensis, EU-Code A191),
+
+e) Flussseeschwalbe (Sterna hirundo, EU-Code A193) und
+
+f) Küstenseeschwalbe (Sterna paradiesaea, EU-Code A194),
+
+2. der regelmäßig auftretenden Zugvogelarten, insbesondere
+
+a) Eissturmvogel (Fulmarus glacialis, EU-Code A009),
+
+b) Basstölpel (Sula bassana, EU-Code A016),
+
+c) Trauerente (Melanitta nigra, EU-Code A065),
+
+d) Skua (Stercorarius skua, EU-Code A175),
+
+e) Spatelraubmöwe (Stercorarius pomarinus, EU-Code A172),
+
+f) Sturmmöwe (Larus canus, EU-Code A182),
+
+g) Heringsmöwe (Larus fuscus, EU-Code A183),
+
+h) Dreizehenmöwe (Rissa tridactyla, EU-Code A188),
+
+i) Trottellumme (Uria aalge, EU-Code A199) und
+
+j) Tordalk (Alca torda, EU-Code A200), sowie
 
 3. des Bereiches in seiner Funktion als Nahrungs-, Überwinterungs-, Mauser-, Durchzugs- und Rastgebiet für die genannten Arten.
 
@@ -106,7 +139,11 @@ Das in § 2 näher bezeichnete Meeresgebiet im Bereich der deutschen ausschließ
 
 (1) Zu den im Bereich III des Naturschutzgebietes verfolgten Schutzzwecken gehören die Erhaltung oder, soweit erforderlich, die Wiederherstellung eines günstigen Erhaltungszustands
 
-1. der im Bereich vorkommenden Arten nach Anhang I der Richtlinie 2009/147/EG a)Sterntaucher (Gavia stellata, EU-Code A001) undb)Prachttaucher (Gavia arctica, EU-Code A002) sowie Sterntaucher (Gavia stellata, EU-Code A001) und Prachttaucher (Gavia arctica, EU-Code A002) sowie
+1. der im Bereich vorkommenden Arten nach Anhang I der Richtlinie 2009/147/EG
+
+a) Sterntaucher (Gavia stellata, EU-Code A001) und
+
+b) Prachttaucher (Gavia arctica, EU-Code A002) sowie
 
 2. des Bereiches in seiner Funktion als Nahrungs-, Überwinterungs-, Mauser, Durchzugs- und Rastgebiet für die genannten Arten.
 
@@ -126,7 +163,11 @@ Das in § 2 näher bezeichnete Meeresgebiet im Bereich der deutschen ausschließ
 
 2. die Einrichtung und der Betrieb mariner Aquakulturen,
 
-3. die Freizeitfischerei a)im Bereich I ganzjährig, mit Ausnahme des Gebiets westlich des Unterbereichs Ia,b)im Gebiet südlich von Bereich I und im Bereich III in der Zeit vom 1. Oktober bis zum 15. Mai sowie im Bereich I ganzjährig, mit Ausnahme des Gebiets westlich des Unterbereichs Ia, im Gebiet südlich von Bereich I und im Bereich III in der Zeit vom 1. Oktober bis zum 15. Mai sowie
+3. die Freizeitfischerei
+
+a) im Bereich I ganzjährig, mit Ausnahme des Gebiets westlich des Unterbereichs Ia,
+
+b) im Gebiet südlich von Bereich I und im Bereich III in der Zeit vom 1. Oktober bis zum 15. Mai sowie
 
 4. das Ausbringen von Tieren und Pflanzen gebietsfremder Arten.
 
@@ -150,6 +191,8 @@ Das in § 2 näher bezeichnete Meeresgebiet im Bereich der deutschen ausschließ
 
 4. zur Verlegung und zum Betrieb von unterseeischen Kabeln
 
+innerhalb des Naturschutzgebietes sind vor ihrer Zulassung oder Durchführung auf ihre Verträglichkeit mit dem Schutzzweck nach den §§ 4 bis 5a zu prüfen.
+
 (2) Projekte im Sinne des Absatzes 1 sind zulässig, wenn sie nach § 34 Absatz 2 des Bundesnaturschutzgesetzes nicht zu erheblichen Beeinträchtigungen der für den Schutzzweck nach den §§ 4 bis 5a maßgeblichen Bestandteile des Gebietes führen können oder die Anforderungen nach § 34 Absatz 3 bis 5 des Bundesnaturschutzgesetzes erfüllen.
 
 (3) Der Projektträger hat die zur Prüfung nach den Absätzen 1 und 2 erforderlichen Unterlagen vorzulegen.
@@ -163,6 +206,8 @@ Das in § 2 näher bezeichnete Meeresgebiet im Bereich der deutschen ausschließ
 2. Bohrungen im Festlandsockel, die Verwendung von Sprengstoffen, den Einsatz von Luftpulsern oder die Zuführung von Schadstoffen in die Meeresumwelt vorsehen oder
 
 3. von unmittelbarer Bedeutung für die Erforschung und Ausbeutung der lebenden oder nicht lebenden Ressourcen sind,
+
+gelten die Absätze 1 bis 3 entsprechend.
 
 (6) Für Pläne, die bei behördlichen Entscheidungen zu beachten oder zu berücksichtigen sind, gelten die Absätze 1 bis 4 entsprechend. Bei der Aufstellung, Änderung, Ergänzung oder Aufhebung von Raumordnungsplänen nach § 17 Absatz 3 des Raumordnungsgesetzes vom 22. Dezember 2008 (BGBl. I S. 2986), das zuletzt durch Artikel 2 Absatz 15 des Gesetzes vom 20. Juli 2017 (BGBl. I S. 2808) geändert worden ist, erfolgt die Verträglichkeitsprüfung nach Maßgabe des § 7 Absatz 6 des Raumordnungsgesetzes.
 
@@ -208,10 +253,78 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt 
 
 ### Anlage 1 — (zu § 2 Absatz 2, 4 und 5)
 
-1. Geographische Koordinaten des Bereiches ISYL155° 14' 03,9" N7° 12' 37,9" ESYL255° 05' 57,0" N8° 02' 39,7" ESYL454° 29' 55,4" N8° 02' 18,7" ESYL654° 32' 20,0" N7° 46' 42,0" ESYL754° 32' 20,0" N7° 33' 34,0" ESYL854° 32' 20,0" N7° 01' 13,0" ESYL954° 56' 51,0" N6° 19' 26,0" ESYL1055° 04' 06,0" N6° 37' 37,0" ESYL1154° 57' 26,0" N6° 56' 17,0" ESYL1455° 02' 54,0" N7° 15' 24,0" ESYL155° 14' 03,9" N7° 12' 37,9" E
+(Fundstelle: BGBl. I 2017, 3428; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-2. Geographische Koordinaten des Bereiches IISYL155° 14' 03,9" N7° 12' 37,9" ESYL255° 05' 57,0" N8° 02' 39,7" ESYL454° 29' 55,4" N8° 02' 18,7" ESYL554° 23' 22,1" N7° 47' 48,4" ESYL654° 32' 20,0" N7° 46' 42,0" ESYL754° 32' 20,0" N7° 33' 34,0" ESYL1254° 43' 59,0" N7° 20' 05,0" ESYL1354° 59' 49,8" N7° 16' 09,8" ESYL1455° 02' 54,0" N7° 15' 24,0" ESYL155° 14' 03,9" N7° 12' 37,9" E
+| Abschnitt A Geographische Koordinaten des Naturschutzgebietes „Sylter Außenriff – Östliche Deutsche Bucht“ |  |
+| --- | --- |
 
-3. Geografische Koordinaten des Bereiches IIISYL754° 32' 20,0" N7° 33' 34,0" ESYL854° 32' 20,0" N7° 01' 13,0" ESYL1154° 57' 26,0" N6° 56' 17,0" ESYL1354° 59' 49,8" N7° 16' 09,8" ESYL1254° 43' 59,0" N7° 20' 05,0" ESYL754° 32' 20,0" N7° 33' 34,0" E“
+| SYL1 | 55° 14' 03,9" N | 7° 12' 37,9" E |
+| --- | --- | --- |
+| SYL2 | 55° 05' 57,0" N | 8° 02' 39,7" E |
+| SYL4 | 54° 29' 55,4" N | 8° 02' 18,7" E |
+| SYL5 | 54° 23' 22,1" N | 7° 47' 48,4" E |
+| SYL6 | 54° 32' 20,0" N | 7° 46' 42,0" E |
+| SYL7 | 54° 32' 20,0" N | 7° 33' 34,0" E |
+| SYL8 | 54° 32' 20,0" N | 7° 01' 13,0" E |
+| SYL9 | 54° 56' 51,0" N | 6° 19' 26,0" E |
+| SYL10 | 55° 04' 06,0" N | 6° 37' 37,0" E |
+| SYL11 | 54° 57' 26,0" N | 6° 56' 17,0" E |
+| SYL14 | 55° 02' 54,0" N | 7° 15' 24,0" E |
+| SYL1 | 55° 14' 03,9" N | 7° 12' 37,9" E |
+
+| Abschnitt B |  |
+| --- | --- |
+
+1. Geographische Koordinaten des Bereiches I
+
+| SYL1 | 55° 14' 03,9" N | 7° 12' 37,9" E |
+| --- | --- | --- |
+| SYL2 | 55° 05' 57,0" N | 8° 02' 39,7" E |
+| SYL4 | 54° 29' 55,4" N | 8° 02' 18,7" E |
+| SYL6 | 54° 32' 20,0" N | 7° 46' 42,0" E |
+| SYL7 | 54° 32' 20,0" N | 7° 33' 34,0" E |
+| SYL8 | 54° 32' 20,0" N | 7° 01' 13,0" E |
+| SYL9 | 54° 56' 51,0" N | 6° 19' 26,0" E |
+| SYL10 | 55° 04' 06,0" N | 6° 37' 37,0" E |
+| SYL11 | 54° 57' 26,0" N | 6° 56' 17,0" E |
+| SYL14 | 55° 02' 54,0" N | 7° 15' 24,0" E |
+| SYL1 | 55° 14' 03,9" N | 7° 12' 37,9" E |
+
+2. Geographische Koordinaten des Bereiches II
+
+| SYL1 | 55° 14' 03,9" N | 7° 12' 37,9" E |
+| --- | --- | --- |
+| SYL2 | 55° 05' 57,0" N | 8° 02' 39,7" E |
+| SYL4 | 54° 29' 55,4" N | 8° 02' 18,7" E |
+| SYL5 | 54° 23' 22,1" N | 7° 47' 48,4" E |
+| SYL6 | 54° 32' 20,0" N | 7° 46' 42,0" E |
+| SYL7 | 54° 32' 20,0" N | 7° 33' 34,0" E |
+| SYL12 | 54° 43' 59,0" N | 7° 20' 05,0" E |
+| SYL13 | 54° 59' 49,8" N | 7° 16' 09,8" E |
+| SYL14 | 55° 02' 54,0" N | 7° 15' 24,0" E |
+| SYL1 | 55° 14' 03,9" N | 7° 12' 37,9" E |
+
+3. Geografische Koordinaten des Bereiches III
+
+| SYL7 | 54° 32' 20,0" N | 7° 33' 34,0" E |
+| --- | --- | --- |
+| SYL8 | 54° 32' 20,0" N | 7° 01' 13,0" E |
+| SYL11 | 54° 57' 26,0" N | 6° 56' 17,0" E |
+| SYL13 | 54° 59' 49,8" N | 7° 16' 09,8" E |
+| SYL12 | 54° 43' 59,0" N | 7° 20' 05,0" E |
+| SYL7 | 54° 32' 20,0" N | 7° 33' 34,0" E“ |
+
+| Abschnitt C |  |
+| --- | --- |
+
+Geographische Koordinaten des Unterbereiches Ib
+
+| SYL3 | 54° 33' 58,0" N | 7° 48' 00,0" E |
+| --- | --- | --- |
+| SYL4 | 54° 29' 55,4" N | 8° 02' 18,7" E |
 
 ### Anlage 2 — (zu § 2 Absatz 6) Übersichtskarte des Naturschutzgebietes "Sylter Außenriff - Östliche Deutsche Bucht"
+
+(Fundstelle: BGBl. 2024 I 397 S. 5)
+
+[Abbildung: siehe amtliche Fassung]

@@ -138,6 +138,8 @@ Der Arbeitgeber darf Beschäftigte nicht wegen der Inanspruchnahme von Rechten n
 
 (3) Bei der Beantwortung eines Auskunftsverlangens ist der Schutz personenbezogener Daten der auskunftverlangenden Beschäftigten sowie der vom Auskunftsverlangen betroffenen Beschäftigten zu wahren. Insbesondere ist das Vergleichsentgelt nicht anzugeben, wenn die Vergleichstätigkeit von weniger als sechs Beschäftigten des jeweils anderen Geschlechts ausgeübt wird. Es ist sicherzustellen, dass nur die mit der Beantwortung betrauten Personen Kenntnis von den hierfür notwendigen Daten erlangen.
 
+> (+++ § 12: Zur Anwendung vgl. § 16 +++) (+++ § 12 Abs. 1 u. 2: Zur Anwendung vgl. § 18 Abs. 3 +++)
+
 ### § 13 — Aufgaben und Rechte des Betriebsrates
 
 (1) Im Rahmen seiner Aufgabe nach § 80 Absatz 1 Nummer 2a des Betriebsverfassungsgesetzes fördert der Betriebsrat die Durchsetzung der Entgeltgleichheit von Frauen und Männern im Betrieb. Dabei nimmt der Betriebsrat insbesondere die Aufgaben nach § 14 Absatz 1 und § 15 Absatz 2 wahr. Betriebsverfassungsrechtliche, tarifrechtliche oder betrieblich geregelte Verfahren bleiben unberührt.
@@ -163,6 +165,8 @@ Der Arbeitgeber darf Beschäftigte nicht wegen der Inanspruchnahme von Rechten n
 (3) Besteht kein Betriebsrat, wenden sich die Beschäftigten an den Arbeitgeber. Der Arbeitgeber informiert die Vertreterinnen und Vertreter der zuständigen Tarifvertragsparteien nach § 6 Absatz 1 Satz 2 über seine Antwort zu eingegangenen Auskunftsverlangen. Der Arbeitgeber sowie die Vertreterinnen und Vertreter der zuständigen Tarifvertragsparteien können vereinbaren, dass die Vertreterinnen und Vertreter der zuständigen Tarifvertragsparteien die Beantwortung von Auskunftsverlangen übernehmen. In diesem Fall informiert der Arbeitgeber diese umfassend und rechtzeitig über eingehende Auskunftsverlangen. Die Beschäftigten sind jeweils darüber zu informieren, wer die Auskunft erteilt.
 
 (4) Soweit die Vertreterinnen und Vertreter der zuständigen Tarifvertragsparteien nach Absatz 3 Satz 3 das Auskunftsverlangen beantworten, hat der Arbeitgeber diesen auf Verlangen die zur Erfüllung ihrer Aufgaben erforderlichen Informationen bereitzustellen. Diese unterliegen im Rahmen ihrer Aufgaben der Verschwiegenheitspflicht.
+
+> (+++ § 14: Zur Anwendung vgl. § 16 +++) (+++ § 14 Abs. 1 u. 2: Zur Anwendung vgl. § 15 Abs. 2 +++)
 
 ### § 15 — Verfahren bei nicht tarifgebundenen und nicht tarifanwendenden Arbeitgebern
 
@@ -217,6 +221,8 @@ Ergeben sich aus einem betrieblichen Prüfverfahren Benachteiligungen wegen des 
 1. ihre Maßnahmen zur Förderung der Gleichstellung von Frauen und Männern und deren Wirkungen sowie
 
 2. ihre Maßnahmen zur Herstellung von Entgeltgleichheit für Frauen und Männer.
+
+Arbeitgeber, die keine Maßnahmen im Sinne des Satzes 1 Nummer 1 oder 2 durchführen, haben dies in ihrem Bericht zu begründen.
 
 (2) Der Bericht enthält außerdem nach Geschlecht aufgeschlüsselte Angaben
 

@@ -2,7 +2,8 @@
 
 **Abkürzung:** BeamtVÜV
 **Ausfertigungsdatum:** 1991-03-11
-**Stand:** Neugefasst durch Bek. v. 19.3.1993 I 369;
+**Stand:** zuletzt geändert durch Art. 3 V v. 8.1.2020 I 27
+**Hinweis:** Neugefasst durch Bek. v. 19.3.1993 I 369;
 
 ---
 
@@ -52,9 +53,13 @@
 
 ### § 5 — (Inkrafttreten)
 
-### Anlage — (zu § 1 Abs. 1)
+### Anlage — (zu § 1 Abs. 1) Verzeichnis der zum Beamtenversorgungsgesetz erlassenen Rechts- und Verwaltungsvorschriften
+
+(Fundstelle: BGBl. I 1993, 372; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 A. Gesetze
+
+(weggefallen)
 
 B. Rechtsverordnungen
 

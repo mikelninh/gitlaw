@@ -17,8 +17,12 @@ a) nach Nummer 43 Abs. 2 der Anlage zur Verordnung PR Nr. 30/53 über die Preise
 
 b) nach Nummer 35 Abs. 2 der Anlage zur Verordnung PR Nr. 1/72 über die Preise für Bauleistungen bei öffentlichen oder mit öffentlichen Mitteln finanzierten Aufträgen vom 6. März 1972 (Bundesgesetzbl. I S. 293)
 
+beträgt 6 1/2 vom Hundert jährlich.
+
 ### § 2
 
 Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Wirtschaft und Finanzen

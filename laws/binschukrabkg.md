@@ -1,6 +1,4 @@
-# Gesetz zu dem Abkommen vom 14. Juli 1992 zwischen der Regierung der
-Bundesrepublik Deutschland und der Regierung der Ukraine über die
-Binnenschiffahrt
+# Gesetz zu dem Abkommen vom 14. Juli 1992 zwischen der Regierung der Bundesrepublik Deutschland und der Regierung der Ukraine über die Binnenschiffahrt
 
 **Abkürzung:** BinSchUkrAbkG
 **Ausfertigungsdatum:** 1994-02-02

@@ -1,5 +1,4 @@
-# Anordnung des Bundespräsidenten über die Amtstracht bei dem
-Bundespatentgericht
+# Anordnung des Bundespräsidenten über die Amtstracht bei dem Bundespatentgericht
 
 **Abkürzung:** BPräsPatGerKldgAnO
 **Ausfertigungsdatum:** 1961-05-05

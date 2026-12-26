@@ -3,6 +3,7 @@
 **Abkürzung:** IVSG
 **Ausfertigungsdatum:** 2013-06-11
 **Stand:** Zuletzt geändert durch Art. 1 G v. 17.7.2017 I 2640
+**Status:** Seit 2026-05-21 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

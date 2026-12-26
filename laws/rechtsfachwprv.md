@@ -3,6 +3,7 @@
 **Abkürzung:** RechtsfachwPrV
 **Ausfertigungsdatum:** 2001-08-23
 **Stand:** Zuletzt geändert durch Art. 19 V v. 9.12.2019 I 2153
+**Status:** Seit 2026-09-03 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

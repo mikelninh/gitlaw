@@ -15,4 +15,16 @@
 
 ### § 2 — Ergänzung der Anlage zu § 28 des Zwölften Buches Sozialgesetzbuch
 
+Regelbedarfsstufen nach § 28 in Euro
+
+| gültig ab | Regel- bedarfsstufe 1 | Regel- bedarfsstufe 2 | Regel- bedarfsstufe 3 | Regel- bedarfsstufe 4 | Regel- bedarfsstufe 5 | Regel- bedarfsstufe 6 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1. Januar 2026 | 563 | 506 | 451 | 471 | 390 | 357 |
+
 ### § 3 — Ergänzung der Anlage zu § 34 des Zwölften Buches Sozialgesetzbuch
+
+Ausstattung mit persönlichem Schulbedarf in Euro
+
+| gültig im Kalenderjahr | Teilbetrag für das im jeweiligen Kalenderjahr beginnende erste Schulhalbjahr | Teilbetrag für das im jeweiligen Kalenderjahr beginnende zweite Schulhalbjahr |
+| --- | --- | --- |
+| 2026 | 130 | 65 |

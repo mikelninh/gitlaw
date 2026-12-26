@@ -20,9 +20,35 @@ Die Befugnisse des Bundesministeriums für Verkehr und digitale Infrastruktur, d
 
 1. (weggefallen)
 
-2. der öffentlich-rechtlichen Träger von Bau- und Unterhaltungslasten zu Leistungen nach § 11 des Verkehrssicherstellungsgesetzes, soweit diese betreffen:a)Straßen, deren Baulastträger nicht der Bund ist,die höheren oder, wo solche nicht bestehen, die obersten Straßenbaubehörden der Länder oder die von diesen dazu bestimmten Körperschaften des öffentlichen Rechts; in Bayern die Straßenaufsichtsbehörden; b)nichtbundeseigene Häfendie Hafenaufsichtsbehörden der Länder, in Baden-Württemberg, Hessen und Niedersachsen die Hafenbehörden; ist der Baulastträger gleichzeitig Hafenbehörde, wird die Zuständigkeit durch deren Fachaufsichtsbehörde wahrgenommen; in Bayern die Kreisverwaltungsbehörden; c)nichtbundeseigene schiffbare Gewässer (ausgenommen Buchstabe b)die höheren Verwaltungsbehörden der Länder; in Mecklenburg-Vorpommern die oberste Verkehrsbehörde; in Bayern die Kreisverwaltungsbehörden; Straßen, deren Baulastträger nicht der Bund ist, die höheren oder, wo solche nicht bestehen, die obersten Straßenbaubehörden der Länder oder die von diesen dazu bestimmten Körperschaften des öffentlichen Rechts; in Bayern die Straßenaufsichtsbehörden; nichtbundeseigene Häfen die Hafenaufsichtsbehörden der Länder, in Baden-Württemberg, Hessen und Niedersachsen die Hafenbehörden; ist der Baulastträger gleichzeitig Hafenbehörde, wird die Zuständigkeit durch deren Fachaufsichtsbehörde wahrgenommen; in Bayern die Kreisverwaltungsbehörden; nichtbundeseigene schiffbare Gewässer (ausgenommen Buchstabe b) die höheren Verwaltungsbehörden der Länder; in Mecklenburg-Vorpommern die oberste Verkehrsbehörde; in Bayern die Kreisverwaltungsbehörden;
+2. der öffentlich-rechtlichen Träger von Bau- und Unterhaltungslasten zu Leistungen nach § 11 des Verkehrssicherstellungsgesetzes, soweit diese betreffen:
 
-3. der Verkehrsunternehmen, die einer gesetzlichen Betriebs- und Beförderungspflicht unterliegen, zu Leistungen nach § 12 des Verkehrssicherstellungsgesetzes, soweit diese betreffen:a)Kraftfahrzeuge und ihre Anhänger, Straßenbahnen und Oberleitungsbussedie höheren oder, wo solche nicht bestehen, die obersten Verkehrsbehörden der Länder; b)Luftfahrzeuge,die für Flüge nach Instrumentenflugregeln ausgerüstet sind,das Luftfahrt-Bundesamt;die ausschließlich nach Sichtflugregeln betrieben werden,die für den Luftverkehr zuständige oberste Landesbehörde oder die von ihr bestimmte Behörde. Kraftfahrzeuge und ihre Anhänger, Straßenbahnen und Oberleitungsbusse die höheren oder, wo solche nicht bestehen, die obersten Verkehrsbehörden der Länder; Luftfahrzeuge, die für Flüge nach Instrumentenflugregeln ausgerüstet sind, das Luftfahrt-Bundesamt; die ausschließlich nach Sichtflugregeln betrieben werden, die für den Luftverkehr zuständige oberste Landesbehörde oder die von ihr bestimmte Behörde.
+a) Straßen, deren Baulastträger nicht der Bund ist,
+
+die höheren oder, wo solche nicht bestehen, die obersten Straßenbaubehörden der Länder oder die von diesen dazu bestimmten Körperschaften des öffentlichen Rechts; in Bayern die Straßenaufsichtsbehörden;
+
+b) nichtbundeseigene Häfen
+
+die Hafenaufsichtsbehörden der Länder, in Baden-Württemberg, Hessen und Niedersachsen die Hafenbehörden; ist der Baulastträger gleichzeitig Hafenbehörde, wird die Zuständigkeit durch deren Fachaufsichtsbehörde wahrgenommen; in Bayern die Kreisverwaltungsbehörden;
+
+c) nichtbundeseigene schiffbare Gewässer (ausgenommen Buchstabe b)
+
+die höheren Verwaltungsbehörden der Länder; in Mecklenburg-Vorpommern die oberste Verkehrsbehörde; in Bayern die Kreisverwaltungsbehörden;
+
+3. der Verkehrsunternehmen, die einer gesetzlichen Betriebs- und Beförderungspflicht unterliegen, zu Leistungen nach § 12 des Verkehrssicherstellungsgesetzes, soweit diese betreffen:
+
+a) Kraftfahrzeuge und ihre Anhänger, Straßenbahnen und Oberleitungsbusse
+
+die höheren oder, wo solche nicht bestehen, die obersten Verkehrsbehörden der Länder;
+
+b) Luftfahrzeuge,
+
+die für Flüge nach Instrumentenflugregeln ausgerüstet sind,
+
+das Luftfahrt-Bundesamt;
+
+die ausschließlich nach Sichtflugregeln betrieben werden,
+
+die für den Luftverkehr zuständige oberste Landesbehörde oder die von ihr bestimmte Behörde.
 
 (2) Die Befugnisse der in Absatz 1 Nr. 2 Buchstabe a genannten Behörden kann die oberste Straßenbaubehörde selbst wahrnehmen, wenn die Verpflichtung der Sicherstellung des weiträumigen Verkehrs dient.
 
@@ -34,19 +60,55 @@ Die Befugnisse des Bundesministeriums für Verkehr und digitale Infrastruktur, d
 
 2. (weggefallen)
 
-3. Seeschiffe, mit Ausnahme der Seefischereifahrzeuge, die sich im Geltungsbereich des Verkehrssicherstellungsgesetzes befinden, die Generaldirektion Wasserstraßen und Schifffahrt, im übrigen das Bundesministerium für Verkehr und digitale Infrastruktur;
+3. Seeschiffe, mit Ausnahme der Seefischereifahrzeuge,
 
-4. Binnenschiffe, für die eine technische Zulassung zum Verkehr auf Bundeswasserstraßen erforderlich ist, ausgenommen Schiffe, die ausschließlich im Hafenbetrieb verwendet werden, die Generaldirektion Wasserstraßen und Schifffahrt;
+die sich im Geltungsbereich des Verkehrssicherstellungsgesetzes befinden,
 
-5. Luftfahrzeuge, die für Flüge nach Instrumentenflugregeln ausgerüstet sind, das Luftfahrt-Bundesamt; die ausschließlich nach Sichtflugregeln betrieben werden, die für den Luftverkehr zuständige oberste Landesbehörde oder die von ihr bestimmte Behörde;
+die Generaldirektion Wasserstraßen und Schifffahrt,
 
-6. Flughäfen die für die Luftfahrt zuständigen obersten Landesbehörden;
+im übrigen
 
-7. Flugplätze (ausgenommen Nummer 6) die für die Luftfahrt zuständigen obersten Landesbehörden, in Baden-Württemberg, Bayern, Brandenburg, Hessen, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz und Sachsen-Anhalt die für die Luftfahrt zuständigen höheren Verkehrsbehörden;
+das Bundesministerium für Verkehr und digitale Infrastruktur;
 
-8. Kraftfahrzeuge und ihre Anhänger einschließlich der Kraftfahrzeuge der öffentlichen Eisenbahnen sowie die ihnen dienenden Verkehrsanlagen und -einrichtungena)für die von den Ländern durchzuführenden Transportaufgabendie höheren Verkehrsbehörden der Länder, sofern nicht nach Landesrecht andere Verkehrsbehörden allgemein oder im Einzelfall hierzu bestimmt sind;b)für die ihm nach § 19 Abs. 3 des Verkehrssicherstellungsgesetzes übertragenen Aufgabendas Bundesamt für Logistik und Mobilität;c)im übrigendie unteren Verkehrsbehörden der Länder; für die von den Ländern durchzuführenden Transportaufgaben die höheren Verkehrsbehörden der Länder, sofern nicht nach Landesrecht andere Verkehrsbehörden allgemein oder im Einzelfall hierzu bestimmt sind; für die ihm nach § 19 Abs. 3 des Verkehrssicherstellungsgesetzes übertragenen Aufgaben das Bundesamt für Logistik und Mobilität; im übrigen die unteren Verkehrsbehörden der Länder;
+4. Binnenschiffe, für die eine technische Zulassung zum Verkehr auf Bundeswasserstraßen erforderlich ist, ausgenommen Schiffe, die ausschließlich im Hafenbetrieb verwendet werden,
 
-9. sonstige Verkehrsmittel, -anlagen und -einrichtungen, soweit sie nicht in Bundeseigentum stehen, die Behörden der allgemeinen Verwaltung auf der Kreisstufe.
+die Generaldirektion Wasserstraßen und Schifffahrt;
+
+5. Luftfahrzeuge,
+
+die für Flüge nach Instrumentenflugregeln ausgerüstet sind,
+
+das Luftfahrt-Bundesamt;
+
+die ausschließlich nach Sichtflugregeln betrieben werden,
+
+die für den Luftverkehr zuständige oberste Landesbehörde oder die von ihr bestimmte Behörde;
+
+6. Flughäfen
+
+die für die Luftfahrt zuständigen obersten Landesbehörden;
+
+7. Flugplätze (ausgenommen Nummer 6)
+
+die für die Luftfahrt zuständigen obersten Landesbehörden, in Baden-Württemberg, Bayern, Brandenburg, Hessen, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz und Sachsen-Anhalt die für die Luftfahrt zuständigen höheren Verkehrsbehörden;
+
+8. Kraftfahrzeuge und ihre Anhänger einschließlich der Kraftfahrzeuge der öffentlichen Eisenbahnen sowie die ihnen dienenden Verkehrsanlagen und -einrichtungen
+
+a) für die von den Ländern durchzuführenden Transportaufgaben
+
+die höheren Verkehrsbehörden der Länder, sofern nicht nach Landesrecht andere Verkehrsbehörden allgemein oder im Einzelfall hierzu bestimmt sind;
+
+b) für die ihm nach § 19 Abs. 3 des Verkehrssicherstellungsgesetzes übertragenen Aufgaben
+
+das Bundesamt für Logistik und Mobilität;
+
+c) im übrigen
+
+die unteren Verkehrsbehörden der Länder;
+
+9. sonstige Verkehrsmittel, -anlagen und -einrichtungen, soweit sie nicht in Bundeseigentum stehen,
+
+die Behörden der allgemeinen Verwaltung auf der Kreisstufe.
 
 (2) Absatz 1 Nr. 3 und 4 gilt nicht für die Verlegung von See- und Binnenschiffen innerhalb der Häfen; insoweit findet Absatz 1 Nr. 9 Anwendung.
 
@@ -60,13 +122,19 @@ Sind die nach dieser Verordnung zuständigen Behörden aus tatsächlichen Gründ
 
 (1) Örtlich zuständige Behörde ist für Verpflichtungen, die betreffen:
 
-1. Kraftfahrzeuge und ihre Anhänger die Behörde, in deren Bezirk sie zugelassen sind,
+1. Kraftfahrzeuge und ihre Anhänger
+
+die Behörde, in deren Bezirk sie zugelassen sind,
 
 2. (weggefallen)
 
-3. sonstige Verkehrsmittel die Behörde, in deren Bezirk der Eigentümer oder Besitzer seinen gewöhnlichen Aufenthalt hat; ist der Eigentümer oder Besitzer eine juristische Person, so ist die Behörde örtlich zuständig, in deren Bezirk die Verwaltung der juristischen Person geführt wird,
+3. sonstige Verkehrsmittel
 
-4. Verkehrsanlagen und -einrichtungen die Behörde, in deren Bezirk sich die Anlagen und Einrichtungen befinden.
+die Behörde, in deren Bezirk der Eigentümer oder Besitzer seinen gewöhnlichen Aufenthalt hat; ist der Eigentümer oder Besitzer eine juristische Person, so ist die Behörde örtlich zuständig, in deren Bezirk die Verwaltung der juristischen Person geführt wird,
+
+4. Verkehrsanlagen und -einrichtungen
+
+die Behörde, in deren Bezirk sich die Anlagen und Einrichtungen befinden.
 
 (2) Für Verpflichtungen, die Verkehrsmittel betreffen, ist in dringenden Fällen auch die Behörde zuständig, in deren Bezirk sich die Verkehrsmittel befinden.
 

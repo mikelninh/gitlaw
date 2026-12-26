@@ -1,5 +1,4 @@
-# Verordnung über die Gleichstellung von Personen nach § 3 des
-Häftlingshilfegesetzes
+# Verordnung über die Gleichstellung von Personen nach § 3 des Häftlingshilfegesetzes
 
 **Abkürzung:** HHG§3V
 **Ausfertigungsdatum:** 1962-08-01

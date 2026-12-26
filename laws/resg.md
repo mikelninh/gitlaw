@@ -3,6 +3,7 @@
 **Abkürzung:** ResG
 **Ausfertigungsdatum:** 2012-07-21
 **Stand:** Zuletzt geändert durch Art. 7 G v. 9.1.2026 I Nr. 7
+**Hinweis:** Änderung der Inhaltsübersicht durch Art. 2 Nr. 1 G v. 20.8.2021 I 3930 ist nicht ausführbar, da dieses G keine amtliche Inhaltsübersicht hat
 
 ---
 
@@ -35,16 +36,6 @@ Reservistinnen und Reservisten sind
 1. die Anlässe, zu denen die Uniform nicht getragen werden darf, und
 
 2. die Zuständigkeit für die Entscheidung über die Gestattung nach Absatz 1.
-
-### § 3a — Sicherheitsüberprüfung auf Grund einer Beorderung oder bei Heranziehung zu einer Dienstleistung mit oder ohne vorherige Beorderung
-
-(1) Für jede beorderte Reservistin und jeden beorderten Reservisten, die oder der zu einer in § 60 des Soldatengesetzes genannten Dienstleistung bestimmt ist, ist vor Beginn der Dienstleistung eine einfache Sicherheitsüberprüfung durchzuführen.
-
-(2) Für jede Reservistin und jeden Reservisten, mit oder ohne Beorderung, die oder der zu einer in § 60 des Soldatengesetzes genannten Dienstleistung herangezogen wird, ist vor der Heranziehung zur Dienstleistung eine einfache Sicherheitsüberprüfung durchzuführen.
-
-(3) Die einfache Sicherheitsüberprüfung unterbleibt, wenn dies zur Sicherstellung der Erfüllung des Auftrags der Bundeswehr zwingend notwendig ist. Die Entscheidung, ob eine einfache Sicherheitsüberprüfung unterbleibt, trifft das Bundesministerium der Verteidigung oder die von ihm beauftragte Stelle.
-
-(4) Für die Durchführung der einfachen Sicherheitsüberprüfung gilt das Sicherheitsüberprüfungsgesetz.
 
 ## Abschnitt 2: Reservewehrdienstverhältnis
 

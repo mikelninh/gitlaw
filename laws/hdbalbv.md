@@ -15,7 +15,11 @@ Auf Grund des § 33 Absatz 4 Satz 1 und des § 35 des Bundesbesoldungsgesetzes, 
 
 (2) Die Verordnung regelt
 
-1. die Gewährung von Leistungsbezügen einschließlich a)der Teilnahme von Leistungsbezügen an den regelmäßigen Anpassungen der Besoldung nach § 14 Absatz 1 des Bundesbesoldungsgesetzes undb)der Ruhegehaltfähigkeit von Leistungsbezügen sowie der Teilnahme von Leistungsbezügen an den regelmäßigen Anpassungen der Besoldung nach § 14 Absatz 1 des Bundesbesoldungsgesetzes und der Ruhegehaltfähigkeit von Leistungsbezügen sowie
+1. die Gewährung von Leistungsbezügen einschließlich
+
+a) der Teilnahme von Leistungsbezügen an den regelmäßigen Anpassungen der Besoldung nach § 14 Absatz 1 des Bundesbesoldungsgesetzes und
+
+b) der Ruhegehaltfähigkeit von Leistungsbezügen sowie
 
 2. die Gewährung von Forschungs- und Lehrzulagen.
 
@@ -51,7 +55,13 @@ Auf Grund des § 33 Absatz 4 Satz 1 und des § 35 des Bundesbesoldungsgesetzes, 
 
 (4) Kriterien für die Gewährung besonderer Leistungsbezüge sind
 
-1. in der Forschung insbesondere a)Veröffentlichungen von wissenschaftlichen Publikationen,b)Erfolge beim Einwerben von Drittmitteln, soweit hierfür nicht eine Forschungs- und Lehrzulage nach § 5 gewährt wird, sowiec)Tätigkeiten bei Aufbau und Leitung wissenschaftlicher Arbeitsgruppen, Veröffentlichungen von wissenschaftlichen Publikationen, Erfolge beim Einwerben von Drittmitteln, soweit hierfür nicht eine Forschungs- und Lehrzulage nach § 5 gewährt wird, sowie Tätigkeiten bei Aufbau und Leitung wissenschaftlicher Arbeitsgruppen,
+1. in der Forschung insbesondere
+
+a) Veröffentlichungen von wissenschaftlichen Publikationen,
+
+b) Erfolge beim Einwerben von Drittmitteln, soweit hierfür nicht eine Forschungs- und Lehrzulage nach § 5 gewährt wird, sowie
+
+c) Tätigkeiten bei Aufbau und Leitung wissenschaftlicher Arbeitsgruppen,
 
 2. in der Lehre insbesondere eine überdurchschnittliche Wahrnehmung von Lehraufgaben und von Aufgaben, die mit der Lehre zusammenhängen,
 
@@ -66,6 +76,8 @@ Auf Grund des § 33 Absatz 4 Satz 1 und des § 35 des Bundesbesoldungsgesetzes, 
 1. sie zuvor insgesamt mehr als vier Jahre befristet gewährt worden sind und
 
 2. zu erwarten ist, dass dauerhaft besondere Leistungen erbracht werden.
+
+Unbefristet gewährte besondere Leistungsbezüge können widerrufen werden, wenn die Leistung der Professorin oder des Professors nicht mehr über den durchschnittlich zu erwartenden Leistungen liegt.
 
 (7) Für die Anpassung unbefristet gewährter besonderer Leistungsbezüge gilt § 2 Absatz 5 entsprechend.
 

@@ -34,6 +34,8 @@
 
 2. der Beruf des Notfallsanitäters eine oder mehrere reglementierte Tätigkeiten umfasst, die im Herkunftsstaat der antragstellenden Person nicht Bestandteil des Berufs sind, der dem des Notfallsanitäters entspricht, und wenn sich die Ausbildung für diese Tätigkeiten auf Themenbereiche oder Bereiche der praktischen Ausbildung nach diesem Gesetz und nach der Ausbildungs- und Prüfungsverordnung für Notfallsanitäterinnen und Notfallsanitäter bezieht, die sich wesentlich von denen unterscheiden, die von der Ausbildung der antragstellenden Person abgedeckt sind.
 
+Themenbereiche oder Bereiche der praktischen Ausbildung unterscheiden sich wesentlich, wenn die nachgewiesene Ausbildung der antragstellenden Person wesentliche inhaltliche Abweichungen hinsichtlich der Kenntnisse und Fertigkeiten aufweist, die eine wesentliche Voraussetzung für die Ausübung des Notfallsanitäterberufs in Deutschland sind. Wesentliche Unterschiede können ganz oder teilweise durch Kenntnisse und Fertigkeiten ausgeglichen werden, die die antragstellende Person im Rahmen ihrer tatsächlichen und rechtmäßigen Ausübung des Notfallsanitäterberufs in Voll- oder Teilzeit oder durch lebenslanges Lernen erworben hat, wenn diese erworbenen Kenntnisse und Fertigkeiten von einer dafür in dem jeweiligen Staat zuständigen Stelle formell als gültig anerkannt wurden; dabei ist nicht entscheidend, in welchem Staat diese Kenntnisse und Fertigkeiten erworben worden sind. Ist die Gleichwertigkeit des Ausbildungsstandes nicht gegeben oder kann sie nur mit unangemessenem zeitlichen oder sachlichen Aufwand festgestellt werden, weil die erforderlichen Unterlagen und Nachweise aus Gründen, die nicht in der Person der antragstellenden Person liegen, von dieser nicht vorgelegt werden können, ist ein gleichwertiger Kenntnisstand nachzuweisen. Dieser Nachweis wird durch eine Kenntnisprüfung, die sich auf den Inhalt der staatlichen Abschlussprüfung erstreckt, oder einen höchstens dreijährigen Anpassungslehrgang erbracht, der mit einer Prüfung über den Inhalt des Anpassungslehrgangs abschließt. Die antragstellende Person hat das Recht, zwischen der Kenntnisprüfung und dem Anpassungslehrgang zu wählen.
+
 (4) Für eine antragstellende Person, die eine Erlaubnis nach § 1 Absatz 1 anstrebt, gilt die Voraussetzung des Absatzes 1 Nummer 1 als erfüllt, wenn aus einem Europäischen Berufsausweis oder aus einem in einem anderen Vertragsstaat des Europäischen Wirtschaftsraums erworbenen Diplom hervorgeht, dass sie eine Ausbildung erworben hat, die in diesem Staat für den unmittelbaren Zugang zu einem Beruf erforderlich ist, der dem Beruf des Notfallsanitäters entspricht. Diplome im Sinne dieses Gesetzes sind Ausbildungsnachweise gemäß Artikel 3 Absatz 1 Buchstabe c der Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. L 255 vom 30.9.2005, S. 22, L 271 vom 16.10.2007, S. 18) in der jeweils geltenden Fassung, die mindestens dem in Artikel 11 Buchstabe b der Richtlinie 2005/36/EG genannten Niveau entsprechen und denen eine Bescheinigung des Herkunftsmitgliedstaats über das Ausbildungsniveau beigefügt ist. Satz 2 gilt auch für Ausbildungsnachweise oder eine Gesamtheit von Ausbildungsnachweisen, die von einer zuständigen Behörde in einem Mitgliedstaat ausgestellt wurden, sofern sie den erfolgreichen Abschluss einer in der Europäischen Union auf Voll- oder Teilzeitbasis im Rahmen formaler oder nichtformaler Ausbildungsprogramme erworbenen Ausbildung bescheinigen, von diesem Mitgliedstaat als gleichwertig anerkannt wurden und in Bezug auf die Aufnahme oder Ausübung des Berufs des Notfallsanitäters dieselben Rechte verleihen oder auf die Ausübung dieses Berufs vorbereiten. Satz 2 gilt ferner für Berufsqualifikationen, die zwar nicht den Erfordernissen der Rechts- oder Verwaltungsvorschriften des Herkunftsmitgliedstaats für die Aufnahme oder Ausübung des Berufs des Notfallsanitäters entsprechen, ihrer Inhaberin oder ihrem Inhaber jedoch nach dem Recht des Herkunftsmitgliedstaats erworbene Rechte nach den dort maßgeblichen Vorschriften verleihen. Wenn die Ausbildung der antragstellenden Person mit einem Ausbildungsnachweis aus einem Vertragsstaat des Europäischen Wirtschaftsraums wesentliche Unterschiede gegenüber der in diesem Gesetz und in der Ausbildungs- und Prüfungsverordnung für Notfallsanitäterinnen und Notfallsanitäter geregelten Ausbildung aufweist, hat die antragstellende Person einen höchstens dreijährigen Anpassungslehrgang zu absolvieren oder eine Eignungsprüfung abzulegen, die sich auf die festgestellten wesentlichen Unterschiede erstrecken. Absatz 3 Satz 3 bis 5 gilt entsprechend. Die antragstellende Person hat das Recht, zwischen dem Anpassungslehrgang und der Eignungsprüfung zu wählen. Die Sätze 5 bis 7 gelten auch für eine antragstellende Person, die über einen Ausbildungsnachweis als Notfallsanitäter verfügt, der in einem anderen als den in Satz 1 genannten Staaten (Drittstaat) ausgestellt ist und den ein anderer der in Satz 1 genannten Staaten anerkannt hat. Die Regelungen dieses Absatzes gelten entsprechend für den Fall der Einführung eines Europäischen Berufsausweises für den Beruf des Notfallsanitäters.
 
 (4a) Für antragstellende Personen, die über einen Ausbildungsnachweis verfügen, der dem in Artikel 11 Buchstabe a der Richtlinie 2005/36/EG genannten Niveau entspricht, gilt Absatz 4 Satz 5 sowie 9 mit der Maßgabe, dass die erforderliche Ausgleichsmaßnahme abweichend von Absatz 4 Satz 7 aus einer Eignungsprüfung besteht.
@@ -88,6 +90,8 @@ Bis zum Eintreffen der Notärztin oder des Notarztes oder bis zum Beginn einer w
 
 5. Zeitraum, in dem die Entscheidung oder der Verzicht gilt.
 
+Die Warnmitteilung erfolgt unverzüglich, spätestens jedoch drei Tage nach Eintritt der Unanfechtbarkeit einer Entscheidung nach Absatz 1 Nummer 1 oder Nummer 3, nach Bekanntgabe einer Entscheidung nach Absatz 1 Nummer 4 oder nach einem Verzicht nach Absatz 1 Nummer 2. Sie ist über das durch die Verordnung (EU) Nr. 1024/2012 des Europäischen Parlaments und des Rates vom 25. Oktober 2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission (ABl. L 316 vom 14.11.2012, S. 1) eingerichtete Binnenmarkt-Informationssystem (IMI) zu übermitteln. Zeitgleich mit der Warnmitteilung unterrichtet die Stelle, die die Warnmitteilung getätigt hat, die betroffene Person über die Warnmitteilung und deren Inhalt schriftlich unter Beifügung einer Rechtsbehelfsbelehrung. Wird ein Rechtsbehelf gegen die Warnmitteilung eingelegt, ergänzt die Stelle, die die Warnmitteilung getätigt hat, die Warnmitteilung um einen entsprechenden Hinweis.
+
 (3) Im Fall der Aufhebung einer in Absatz 1 genannten Entscheidung oder eines Widerrufs des Verzichts unterrichtet jeweils die zuständige Stelle die zuständigen Behörden der anderen Mitgliedstaaten der Europäischen Union, der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum und der Schweiz unverzüglich unter Angabe des Datums über die Aufhebung der Entscheidung oder den Widerruf des Verzichts. Die zuständige Stelle unterrichtet die zuständigen Behörden der anderen Mitgliedstaaten der Europäischen Union, der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum und der Schweiz ebenfalls unverzüglich über jede Änderung des nach Absatz 2 Satz 1 Nummer 5 angegebenen Zeitraums. Die zuständige Stelle löscht Warnmitteilungen nach Absatz 1 im IMI unverzüglich, spätestens jedoch drei Tage nach Aufhebung der Entscheidung oder Widerruf des Verzichts.
 
 (4) Wird gerichtlich festgestellt, dass eine Person, die die Erteilung der Erlaubnis oder die Feststellung der Gleichwertigkeit ihrer Berufsqualifikation nach diesem Gesetz beantragt hat, dabei gefälschte Berufsqualifikationsnachweise verwendet hat, unterrichtet die zuständige Stelle die zuständigen Behörden der anderen Mitgliedstaaten der Europäischen Union, der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum und der Schweiz über die Identität dieser Person, insbesondere über Name, Vorname, Geburtsdatum und Geburtsort, und den Umstand, dass diese Person gefälschte Berufsqualifikationsnachweise verwendet hat. Die Unterrichtung erfolgt unverzüglich, spätestens jedoch drei Tage nach Unanfechtbarkeit der Feststellung über das IMI. Absatz 2 Satz 4 und 5 gilt für die Unterrichtung nach Satz 1 entsprechend.
@@ -102,9 +106,35 @@ Bis zum Eintreffen der Notärztin oder des Notarztes oder bis zum Beginn einer w
 
 (2) Die Ausbildung nach Absatz 1 soll insbesondere dazu befähigen,
 
-1. die folgenden Aufgaben eigenverantwortlich auszuführen: a)Feststellen und Erfassen der Lage am Einsatzort und unverzügliche Einleitung notwendiger allgemeiner Maßnahmen zur Gefahrenabwehr,b)Beurteilen des Gesundheitszustandes von erkrankten und verletzten Personen, insbesondere Erkennen einer vitalen Bedrohung, Entscheiden über die Notwendigkeit, eine Notärztin oder einen Notarzt, weiteres Personal, weitere Rettungsmittel oder sonstige ärztliche Hilfe nachzufordern, sowie Umsetzen der erforderlichen Maßnahmen,c)Durchführen medizinischer Maßnahmen der Erstversorgung bei Patientinnen und Patienten im Notfalleinsatz und dabei Anwenden von in der Ausbildung erlernten und beherrschten, auch invasiven oder medikamentösen Maßnahmen, um einer Verschlechterung der Situation der Patientinnen und Patienten bis zum Eintreffen der Notärztin oder des Notarztes oder dem Beginn einer weiteren ärztlichen Versorgung vorzubeugen, wenn ein lebensgefährlicher Zustand vorliegt oder wesentliche Folgeschäden zu erwarten sind,d)angemessenes Umgehen mit Menschen in Notfall- und Krisensituationen,e)Herstellen und Sichern der Transportfähigkeit der Patientinnen und Patienten im Notfalleinsatz,f)Auswählen des geeigneten Transportzielortes sowie Überwachen des medizinischen Zustandes der Patientinnen und Patienten und seiner Entwicklung während des Transports,g)sachgerechtes Übergeben der Patientinnen und Patienten in die ärztliche Weiterbehandlung einschließlich Beschreiben und Dokumentieren ihres medizinischen Zustandes und seiner Entwicklung,h)Kommunizieren mit am Einsatz beteiligten oder zu beteiligenden Personen, Institutionen oder Behörden,i)Durchführen von qualitätssichernden und organisatorischen Maßnahmen im Rettungsdienst sowie Dokumentieren der angewendeten notfallmedizinischen und einsatztaktischen Maßnahmen undj)Sicherstellen der Einsatz- und Betriebsfähigkeit der Rettungsmittel einschließlich Beachten sowie Einhalten der Hygienevorschriften und rechtlichen Arbeits- und Unfallschutzvorschriften, Feststellen und Erfassen der Lage am Einsatzort und unverzügliche Einleitung notwendiger allgemeiner Maßnahmen zur Gefahrenabwehr, Beurteilen des Gesundheitszustandes von erkrankten und verletzten Personen, insbesondere Erkennen einer vitalen Bedrohung, Entscheiden über die Notwendigkeit, eine Notärztin oder einen Notarzt, weiteres Personal, weitere Rettungsmittel oder sonstige ärztliche Hilfe nachzufordern, sowie Umsetzen der erforderlichen Maßnahmen, Durchführen medizinischer Maßnahmen der Erstversorgung bei Patientinnen und Patienten im Notfalleinsatz und dabei Anwenden von in der Ausbildung erlernten und beherrschten, auch invasiven oder medikamentösen Maßnahmen, um einer Verschlechterung der Situation der Patientinnen und Patienten bis zum Eintreffen der Notärztin oder des Notarztes oder dem Beginn einer weiteren ärztlichen Versorgung vorzubeugen, wenn ein lebensgefährlicher Zustand vorliegt oder wesentliche Folgeschäden zu erwarten sind, angemessenes Umgehen mit Menschen in Notfall- und Krisensituationen, Herstellen und Sichern der Transportfähigkeit der Patientinnen und Patienten im Notfalleinsatz, Auswählen des geeigneten Transportzielortes sowie Überwachen des medizinischen Zustandes der Patientinnen und Patienten und seiner Entwicklung während des Transports, sachgerechtes Übergeben der Patientinnen und Patienten in die ärztliche Weiterbehandlung einschließlich Beschreiben und Dokumentieren ihres medizinischen Zustandes und seiner Entwicklung, Kommunizieren mit am Einsatz beteiligten oder zu beteiligenden Personen, Institutionen oder Behörden, Durchführen von qualitätssichernden und organisatorischen Maßnahmen im Rettungsdienst sowie Dokumentieren der angewendeten notfallmedizinischen und einsatztaktischen Maßnahmen und Sicherstellen der Einsatz- und Betriebsfähigkeit der Rettungsmittel einschließlich Beachten sowie Einhalten der Hygienevorschriften und rechtlichen Arbeits- und Unfallschutzvorschriften,
+1. die folgenden Aufgaben eigenverantwortlich auszuführen:
 
-2. die folgenden Aufgaben im Rahmen der Mitwirkung auszuführen: a)Assistieren bei der ärztlichen Notfall- und Akutversorgung von Patientinnen und Patienten im Notfalleinsatz,b)eigenständiges Durchführen ärztlich veranlasster Maßnahmen bei Patientinnen und Patienten im Notfalleinsatz undc)eigenständiges Durchführen von heilkundlichen Maßnahmen, die vom Ärztlichen Leiter Rettungsdienst oder entsprechend verantwortlichen Ärztinnen oder Ärzten bei bestimmten notfallmedizinischen Zustandsbildern und -situationen standardmäßig vorgegeben, überprüft und verantwortet werden, Assistieren bei der ärztlichen Notfall- und Akutversorgung von Patientinnen und Patienten im Notfalleinsatz, eigenständiges Durchführen ärztlich veranlasster Maßnahmen bei Patientinnen und Patienten im Notfalleinsatz und eigenständiges Durchführen von heilkundlichen Maßnahmen, die vom Ärztlichen Leiter Rettungsdienst oder entsprechend verantwortlichen Ärztinnen oder Ärzten bei bestimmten notfallmedizinischen Zustandsbildern und -situationen standardmäßig vorgegeben, überprüft und verantwortet werden,
+a) Feststellen und Erfassen der Lage am Einsatzort und unverzügliche Einleitung notwendiger allgemeiner Maßnahmen zur Gefahrenabwehr,
+
+b) Beurteilen des Gesundheitszustandes von erkrankten und verletzten Personen, insbesondere Erkennen einer vitalen Bedrohung, Entscheiden über die Notwendigkeit, eine Notärztin oder einen Notarzt, weiteres Personal, weitere Rettungsmittel oder sonstige ärztliche Hilfe nachzufordern, sowie Umsetzen der erforderlichen Maßnahmen,
+
+c) Durchführen medizinischer Maßnahmen der Erstversorgung bei Patientinnen und Patienten im Notfalleinsatz und dabei Anwenden von in der Ausbildung erlernten und beherrschten, auch invasiven oder medikamentösen Maßnahmen, um einer Verschlechterung der Situation der Patientinnen und Patienten bis zum Eintreffen der Notärztin oder des Notarztes oder dem Beginn einer weiteren ärztlichen Versorgung vorzubeugen, wenn ein lebensgefährlicher Zustand vorliegt oder wesentliche Folgeschäden zu erwarten sind,
+
+d) angemessenes Umgehen mit Menschen in Notfall- und Krisensituationen,
+
+e) Herstellen und Sichern der Transportfähigkeit der Patientinnen und Patienten im Notfalleinsatz,
+
+f) Auswählen des geeigneten Transportzielortes sowie Überwachen des medizinischen Zustandes der Patientinnen und Patienten und seiner Entwicklung während des Transports,
+
+g) sachgerechtes Übergeben der Patientinnen und Patienten in die ärztliche Weiterbehandlung einschließlich Beschreiben und Dokumentieren ihres medizinischen Zustandes und seiner Entwicklung,
+
+h) Kommunizieren mit am Einsatz beteiligten oder zu beteiligenden Personen, Institutionen oder Behörden,
+
+i) Durchführen von qualitätssichernden und organisatorischen Maßnahmen im Rettungsdienst sowie Dokumentieren der angewendeten notfallmedizinischen und einsatztaktischen Maßnahmen und
+
+j) Sicherstellen der Einsatz- und Betriebsfähigkeit der Rettungsmittel einschließlich Beachten sowie Einhalten der Hygienevorschriften und rechtlichen Arbeits- und Unfallschutzvorschriften,
+
+2. die folgenden Aufgaben im Rahmen der Mitwirkung auszuführen:
+
+a) Assistieren bei der ärztlichen Notfall- und Akutversorgung von Patientinnen und Patienten im Notfalleinsatz,
+
+b) eigenständiges Durchführen ärztlich veranlasster Maßnahmen bei Patientinnen und Patienten im Notfalleinsatz und
+
+c) eigenständiges Durchführen von heilkundlichen Maßnahmen, die vom Ärztlichen Leiter Rettungsdienst oder entsprechend verantwortlichen Ärztinnen oder Ärzten bei bestimmten notfallmedizinischen Zustandsbildern und -situationen standardmäßig vorgegeben, überprüft und verantwortet werden,
 
 3. mit anderen Berufsgruppen und Menschen am Einsatzort, beim Transport und bei der Übergabe unter angemessener Berücksichtigung der Gesamtlage vom individual-medizinischen Einzelfall bis zum Großschadens- und Katastrophenfall patientenorientiert zusammenzuarbeiten.
 
@@ -130,6 +160,8 @@ Bis zum Eintreffen der Notärztin oder des Notarztes oder bis zum Beginn einer w
 
 4. Sicherstellung der Durchführung der praktischen Ausbildung nach der Ausbildungs- und Prüfungsverordnung für Notfallsanitäterinnen und Notfallsanitäter durch Vereinbarungen mit Lehrrettungswachen, die von der zuständigen Behörde für die Durchführung von Teilen der praktischen Ausbildung genehmigt worden sind, und mit Krankenhäusern, die von der zuständigen Behörde als geeignet beurteilt werden.
 
+Über Satz 1 hinausgehende landesrechtliche Regelungen bleiben unberührt. Die Länder können durch Landesrecht das Nähere zu den Mindestanforderungen nach Satz 1 bestimmen.
+
 (3) Die Landesregierungen können durch Rechtsverordnung Regelungen zur Beschränkung der Hochschulausbildung nach Absatz 2 Satz 1 Nummer 1 und 2 auf bestimmte Hochschularten und Studiengänge treffen.
 
 ### § 7 — Ausbildung an der Hochschule im Rahmen von Modellvorhaben
@@ -150,7 +182,15 @@ Voraussetzung für den Zugang zu einer Ausbildung nach diesem Gesetz ist,
 
 1. die gesundheitliche Eignung zur Ausübung des Berufs und
 
-2. im Fall einer Ausbildung a)an einer staatlichen Schule (§ 5 Absatz 2 Satz 1) aa)der mittlere Schulabschluss oder eine andere gleichwertige, abgeschlossene Schulbildung oderbb)eine nach einem Hauptschulabschluss oder einer gleichwertigen Schulbildung erfolgreich abgeschlossene Berufsausbildung von mindestens zweijähriger Dauer,b)im Rahmen eines Modellvorhabens an einer Hochschule (§ 7) der Nachweis der Hochschulzugangsberechtigung. an einer staatlichen Schule (§ 5 Absatz 2 Satz 1) aa)der mittlere Schulabschluss oder eine andere gleichwertige, abgeschlossene Schulbildung oderbb)eine nach einem Hauptschulabschluss oder einer gleichwertigen Schulbildung erfolgreich abgeschlossene Berufsausbildung von mindestens zweijähriger Dauer, der mittlere Schulabschluss oder eine andere gleichwertige, abgeschlossene Schulbildung oder eine nach einem Hauptschulabschluss oder einer gleichwertigen Schulbildung erfolgreich abgeschlossene Berufsausbildung von mindestens zweijähriger Dauer, im Rahmen eines Modellvorhabens an einer Hochschule (§ 7) der Nachweis der Hochschulzugangsberechtigung.
+2. im Fall einer Ausbildung
+
+a) an einer staatlichen Schule (§ 5 Absatz 2 Satz 1)
+
+aa) der mittlere Schulabschluss oder eine andere gleichwertige, abgeschlossene Schulbildung oder
+
+bb) eine nach einem Hauptschulabschluss oder einer gleichwertigen Schulbildung erfolgreich abgeschlossene Berufsausbildung von mindestens zweijähriger Dauer,
+
+b) im Rahmen eines Modellvorhabens an einer Hochschule (§ 7) der Nachweis der Hochschulzugangsberechtigung.
 
 ### § 9 — Anrechnung gleichwertiger Ausbildungen
 
@@ -162,7 +202,13 @@ Die zuständige Behörde kann auf Antrag eine andere erfolgreich abgeschlossene 
 
 1. Urlaub, einschließlich Bildungsurlaub, oder Ferien,
 
-2. Unterbrechungen wegen Krankheit oder aus anderen, von der Schülerin oder dem Schüler nicht zu vertretenden Gründen a)bis zu 10 Prozent des theoretischen und praktischen Unterrichts sowieb)bis zu 10 Prozent der Stunden der praktischen Ausbildungnach Maßgabe der nach § 11 erlassenen Ausbildungs- und Prüfungsverordnung für Notfallsanitäterinnen und Notfallsanitäter und bis zu 10 Prozent des theoretischen und praktischen Unterrichts sowie bis zu 10 Prozent der Stunden der praktischen Ausbildung
+2. Unterbrechungen wegen Krankheit oder aus anderen, von der Schülerin oder dem Schüler nicht zu vertretenden Gründen
+
+a) bis zu 10 Prozent des theoretischen und praktischen Unterrichts sowie
+
+b) bis zu 10 Prozent der Stunden der praktischen Ausbildung
+
+nach Maßgabe der nach § 11 erlassenen Ausbildungs- und Prüfungsverordnung für Notfallsanitäterinnen und Notfallsanitäter und
 
 3. Unterbrechungen wegen Schwangerschaft bei Schülerinnen; die Unterbrechung der Ausbildung darf einschließlich der Fehlzeiten nach Nummer 2 eine Gesamtdauer von 14 Wochen nicht überschreiten.
 
@@ -268,7 +314,11 @@ Das Ausbildungsverhältnis beginnt mit der Probezeit. Die Probezeit beträgt vie
 
 (2) Nach der Probezeit kann das Ausbildungsverhältnis nur gekündigt werden
 
-1. von jedem Vertragspartner ohne Einhalten einer Kündigungsfrist, a)wenn die Voraussetzungen des § 2 Absatz 1 Nummer 2 und 3 nicht oder nicht mehr vorliegen oderb)wenn ein sonstiger wichtiger Grund vorliegt, sowie wenn die Voraussetzungen des § 2 Absatz 1 Nummer 2 und 3 nicht oder nicht mehr vorliegen oder wenn ein sonstiger wichtiger Grund vorliegt, sowie
+1. von jedem Vertragspartner ohne Einhalten einer Kündigungsfrist,
+
+a) wenn die Voraussetzungen des § 2 Absatz 1 Nummer 2 und 3 nicht oder nicht mehr vorliegen oder
+
+b) wenn ein sonstiger wichtiger Grund vorliegt, sowie
 
 2. von der Schülerin oder dem Schüler mit einer Kündigungsfrist von vier Wochen.
 
@@ -314,6 +364,8 @@ Die Vorschriften dieses Abschnitts finden keine Anwendung auf Ausbildungsteilneh
 
 2. wenn der Beruf des Notfallsanitäters oder die Ausbildung zu diesem Beruf im Niederlassungsmitgliedstaat nicht reglementiert ist, diesen Beruf während der vorhergehenden zehn Jahre mindestens ein Jahr in einem oder in mehreren Mitgliedstaaten rechtmäßig ausgeübt haben,
 
+dürfen als dienstleistungserbringende Personen im Sinne des Artikels 57 des Vertrages über die Arbeitsweise der Europäischen Union vorübergehend und gelegentlich ihren Beruf im Geltungsbereich dieses Gesetzes ausüben. Der vorübergehende und gelegentliche Charakter der Dienstleistungserbringung wird im Einzelfall beurteilt. In die Beurteilung sind Dauer, Häufigkeit, regelmäßige Wiederkehr und Kontinuität der Dienstleistung einzubeziehen.
+
 (2) Dienstleistungserbringende Personen haben beim Erbringen der Dienstleistung im Geltungsbereich dieses Gesetzes die gleichen Rechte und Pflichten wie Personen mit einer Erlaubnis nach § 1 Absatz 1.
 
 (3) Die Berechtigung nach Absatz 1 besteht nicht, wenn die Voraussetzungen für eine Rücknahme oder einen Widerruf, die sich auf die Tatbestände nach § 2 Absatz 1 Nummer 2 oder Nummer 3 beziehen, zwar vorliegen, die Rücknahme oder der Widerruf jedoch nicht vollzogen werden kann, da die betroffene Person keine deutsche Berufserlaubnis besitzt.
@@ -332,6 +384,8 @@ Die Vorschriften dieses Abschnitts finden keine Anwendung auf Ausbildungsteilneh
 
 3. eine Erklärung der dienstleistungserbringenden Person, dass sie über die zur Erbringung der Dienstleistung erforderlichen Kenntnisse der deutschen Sprache verfügt.
 
+Die für die Ausübung der Dienstleistung erforderlichen Kenntnisse der deutschen Sprache müssen vorhanden sein.
+
 ### § 24 — Prüfen der Angaben durch die zuständige Behörde
 
 (1) Die zuständige Behörde prüft im Fall der erstmaligen Dienstleistungserbringung den nach § 23 Absatz 2 Satz 1 vorgelegten Berufsqualifikationsnachweis.
@@ -347,6 +401,8 @@ Einer oder einem Staatsangehörigen eines Vertragsstaats des Europäischen Wirts
 1. als Notfallsanitäterin oder Notfallsanitäter rechtmäßig niedergelassen ist und ihr oder ihm die Ausübung des Berufs nicht, auch nicht vorübergehend, untersagt ist und keine Vorstrafen vorliegen,
 
 2. über die zur Ausübung der jeweiligen Tätigkeit erforderliche berufliche Qualifikation verfügt.
+
+§ 1 Absatz 2 Satz 3 gilt entsprechend.
 
 ### § 26 — Verwaltungszusammenarbeit, Unterrichtungspflichten
 
@@ -386,6 +442,8 @@ Einer oder einem Staatsangehörigen eines Vertragsstaats des Europäischen Wirts
 
 2. entgegen § 30 Absatz 2 die Berufsbezeichnung „Rettungsassistentin“ oder „Rettungsassistent“
 
+führt.
+
 (2) Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu dreitausend Euro geahndet werden.
 
 ## Abschnitt 7: Anwendungs- und Übergangsvorschriften
@@ -423,3 +481,5 @@ Rettungsassistentinnen und Rettungsassistenten, die eine Erlaubnis nach dem Rett
 1. eine mindestens dreijährige Tätigkeit als Rettungsassistentin oder Rettungsassistent nachweist und zur Vorbereitung auf die Ergänzungsprüfung an einer weiteren Ausbildung von 480 Stunden teilgenommen hat oder
 
 2. eine geringere als eine dreijährige Tätigkeit oder, bei Personen nach Absatz 1, keine Tätigkeit als Rettungsassistentin oder Rettungsassistent nachweist und zur Vorbereitung auf die Ergänzungsprüfung an einer weiteren Ausbildung von 960 Stunden teilgenommen hat.
+
+Die weitere Ausbildung kann in Vollzeitform, Teilzeitform oder berufsbegleitend absolviert werden. Eine Person nach Satz 2 Nummer 1 oder Nummer 2, die an keiner weiteren Ausbildung teilnimmt, erhält bei Vorliegen der Voraussetzungen des § 2 Absatz 1 Nummer 2 und 3 die Erlaubnis nach § 1 Absatz 1, wenn sie innerhalb von zehn Jahren nach Inkrafttreten dieses Gesetzes die staatliche Prüfung besteht.

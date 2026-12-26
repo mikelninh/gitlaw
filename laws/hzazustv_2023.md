@@ -3,6 +3,7 @@
 **Abkürzung:** HZAZustV 2023
 **Ausfertigungsdatum:** 2022-11-22
 **Stand:** Zuletzt geändert durch Art. 2 V v. 1.12.2025 I Nr. 300
+**Hinweis:** Ersetzt V 600-1-3-20 v. 14.2.2022 I 175 (HZAZustV 2022)
 
 ---
 
@@ -60,7 +61,11 @@ Auf Grund des § 12 Absatz 3 des Finanzverwaltungsgesetzes, der durch Artikel 1 
 
 Dem Hauptzollamt Aachen werden die Zuständigkeiten übertragen für
 
-1. die Suchverfahren im Rahmen zollrechtlicher Versandverfahren, einschließlich der Inanspruchnahme von Bürgen in Suchverfahren und der Abgabenerhebung in Suchverfahren, a)der Hauptzollämter Bielefeld, Dortmund, Duisburg, Düsseldorf, Köln, Krefeld und Münster,b)aller Hauptzollämter bundesweit, wenn das Hauptzollamt Aachen als erstes mit dem Suchverfahren befasst ist, der Hauptzollämter Bielefeld, Dortmund, Duisburg, Düsseldorf, Köln, Krefeld und Münster, aller Hauptzollämter bundesweit, wenn das Hauptzollamt Aachen als erstes mit dem Suchverfahren befasst ist,
+1. die Suchverfahren im Rahmen zollrechtlicher Versandverfahren, einschließlich der Inanspruchnahme von Bürgen in Suchverfahren und der Abgabenerhebung in Suchverfahren,
+
+a) der Hauptzollämter Bielefeld, Dortmund, Duisburg, Düsseldorf, Köln, Krefeld und Münster,
+
+b) aller Hauptzollämter bundesweit, wenn das Hauptzollamt Aachen als erstes mit dem Suchverfahren befasst ist,
 
 2. die Straf- und Bußgeldsachen des Hauptzollamts Köln sowie
 
@@ -100,7 +105,11 @@ Dem Hauptzollamt Braunschweig werden die Zuständigkeiten übertragen für
 
 1. die Anmahnung öffentlich-rechtlicher Geldforderungen und die Anforderung von Säumniszuschlägen des Hauptzollamts Hannover, sofern der Zollzahlstelle des Hauptzollamts Hannover die Überwachung des Zahlungseingangs obliegt,
 
-2. die Suchverfahren im Rahmen zollrechtlicher Versandverfahren, einschließlich der Inanspruchnahme von Bürgen in Suchverfahren und der Abgabenerhebung in Suchverfahren, a)der Hauptzollämter Bremen, Hannover, Magdeburg, Oldenburg und Osnabrück,b)aller Hauptzollämter bundesweit, wenn das Hauptzollamt Braunschweig als erstes mit dem Suchverfahren befasst ist, der Hauptzollämter Bremen, Hannover, Magdeburg, Oldenburg und Osnabrück, aller Hauptzollämter bundesweit, wenn das Hauptzollamt Braunschweig als erstes mit dem Suchverfahren befasst ist,
+2. die Suchverfahren im Rahmen zollrechtlicher Versandverfahren, einschließlich der Inanspruchnahme von Bürgen in Suchverfahren und der Abgabenerhebung in Suchverfahren,
+
+a) der Hauptzollämter Bremen, Hannover, Magdeburg, Oldenburg und Osnabrück,
+
+b) aller Hauptzollämter bundesweit, wenn das Hauptzollamt Braunschweig als erstes mit dem Suchverfahren befasst ist,
 
 3. die Festsetzung und die Erhebung der Kraftfahrzeugsteuer des Hauptzollamts Hannover für den Landkreis Gifhorn,
 
@@ -148,7 +157,11 @@ Dem Hauptzollamt Dortmund wird die Zuständigkeit für die Durchführung von Erm
 
 Dem Hauptzollamt Dresden werden die Zuständigkeiten übertragen für
 
-1. die Suchverfahren im Rahmen zollrechtlicher Versandverfahren, einschließlich der Inanspruchnahme von Bürgen in Suchverfahren und der Abgabenerhebung in Suchverfahren, a)des Hauptzollamts Erfurt,b)aller Hauptzollämter bundesweit, wenn das Hauptzollamt Dresden als erstes mit dem Suchverfahren befasst ist, des Hauptzollamts Erfurt, aller Hauptzollämter bundesweit, wenn das Hauptzollamt Dresden als erstes mit dem Suchverfahren befasst ist,
+1. die Suchverfahren im Rahmen zollrechtlicher Versandverfahren, einschließlich der Inanspruchnahme von Bürgen in Suchverfahren und der Abgabenerhebung in Suchverfahren,
+
+a) des Hauptzollamts Erfurt,
+
+b) aller Hauptzollämter bundesweit, wenn das Hauptzollamt Dresden als erstes mit dem Suchverfahren befasst ist,
 
 2. die Entlastung von der Energiesteuer nach § 57 des Energiesteuergesetzes in Verbindung mit § 103 der Energiesteuer-Durchführungsverordnung der Hauptzollämter Darmstadt, Erfurt, Frankfurt am Main, Gießen, Hamburg, Heilbronn, Itzehoe, Karlsruhe, Kiel, Koblenz, Lörrach, Saarbrücken, Singen, Stralsund, Stuttgart und Ulm sowie
 
@@ -208,7 +221,11 @@ Dem Hauptzollamt Frankfurt (Oder) werden die Zuständigkeiten übertragen für
 
 Dem Hauptzollamt Gießen werden die Zuständigkeiten übertragen für
 
-1. die Suchverfahren im Rahmen zollrechtlicher Versandverfahren, einschließlich der Inanspruchnahme von Bürgen in Suchverfahren und der Abgabenerhebung in Suchverfahren, a)der Hauptzollämter Darmstadt, Frankfurt am Main, Koblenz und Saarbrücken,b)aller Hauptzollämter bundesweit, wenn das Hauptzollamt Gießen als erstes mit dem Suchverfahren befasst ist, der Hauptzollämter Darmstadt, Frankfurt am Main, Koblenz und Saarbrücken, aller Hauptzollämter bundesweit, wenn das Hauptzollamt Gießen als erstes mit dem Suchverfahren befasst ist,
+1. die Suchverfahren im Rahmen zollrechtlicher Versandverfahren, einschließlich der Inanspruchnahme von Bürgen in Suchverfahren und der Abgabenerhebung in Suchverfahren,
+
+a) der Hauptzollämter Darmstadt, Frankfurt am Main, Koblenz und Saarbrücken,
+
+b) aller Hauptzollämter bundesweit, wenn das Hauptzollamt Gießen als erstes mit dem Suchverfahren befasst ist,
 
 2. die Festsetzung und die Erhebung der Kraftfahrzeugsteuer des Hauptzollamts Frankfurt am Main und des Hauptzollamts Darmstadt für den Main-Taunus-Kreis,
 
@@ -218,7 +235,11 @@ Dem Hauptzollamt Gießen werden die Zuständigkeiten übertragen für
 
 5. den Aufgabenbereich Vollstreckung der Hauptzollämter Darmstadt und Frankfurt am Main,
 
-6. die Vollstreckung von Geldforderungen nach dem Luftverkehrsteuergesetz gegen ausländische Luftverkehrsunternehmen aller Hauptzollämter bundesweit, wenn a)die Luftverkehrsunternehmen keinen nach § 8 des Luftverkehrsteuergesetzes zugelassenen steuerlichen Beauftragten benannt haben oderb)eine Beitreibung der Forderungen bei ihrem steuerlichen Beauftragten erfolglos war sowie die Luftverkehrsunternehmen keinen nach § 8 des Luftverkehrsteuergesetzes zugelassenen steuerlichen Beauftragten benannt haben oder eine Beitreibung der Forderungen bei ihrem steuerlichen Beauftragten erfolglos war sowie
+6. die Vollstreckung von Geldforderungen nach dem Luftverkehrsteuergesetz gegen ausländische Luftverkehrsunternehmen aller Hauptzollämter bundesweit, wenn
+
+a) die Luftverkehrsunternehmen keinen nach § 8 des Luftverkehrsteuergesetzes zugelassenen steuerlichen Beauftragten benannt haben oder
+
+b) eine Beitreibung der Forderungen bei ihrem steuerlichen Beauftragten erfolglos war sowie
 
 7. die Vollstreckung und die Erzwingung von Sicherheiten wegen öffentlich-rechtlicher Geldforderungen der Bundespolizei gegen ausländische Luftverkehrsgesellschaften aller Hauptzollämter bundesweit.
 
@@ -264,7 +285,11 @@ Dem Hauptzollamt Hannover werden die Zuständigkeiten übertragen für
 
 Dem Hauptzollamt Heilbronn werden die Zuständigkeiten übertragen für
 
-1. die Suchverfahren im Rahmen zollrechtlicher Versandverfahren, einschließlich der Inanspruchnahme von Bürgen in Suchverfahren und der Abgabenerhebung in Suchverfahren, a)der Hauptzollämter Karlsruhe, Lörrach, Singen, Stuttgart und Ulm,b)aller Hauptzollämter bundesweit, wenn das Hauptzollamt Heilbronn als erstes mit dem Suchverfahren befasst ist, der Hauptzollämter Karlsruhe, Lörrach, Singen, Stuttgart und Ulm, aller Hauptzollämter bundesweit, wenn das Hauptzollamt Heilbronn als erstes mit dem Suchverfahren befasst ist,
+1. die Suchverfahren im Rahmen zollrechtlicher Versandverfahren, einschließlich der Inanspruchnahme von Bürgen in Suchverfahren und der Abgabenerhebung in Suchverfahren,
+
+a) der Hauptzollämter Karlsruhe, Lörrach, Singen, Stuttgart und Ulm,
+
+b) aller Hauptzollämter bundesweit, wenn das Hauptzollamt Heilbronn als erstes mit dem Suchverfahren befasst ist,
 
 2. die Festsetzung und die Erhebung der Kraftfahrzeugsteuer des Hauptzollamts Stuttgart für den Landkreis Ludwigsburg,
 
@@ -286,7 +311,11 @@ Dem Hauptzollamt Heilbronn werden die Zuständigkeiten übertragen für
 
 Dem Hauptzollamt Itzehoe werden die Zuständigkeiten übertragen für
 
-1. die Suchverfahren im Rahmen zollrechtlicher Versandverfahren, einschließlich der Inanspruchnahme von Bürgen in Suchverfahren und der Abgabenerhebung in Suchverfahren, a)der Hauptzollämter Hamburg, Kiel und Stralsund,b)aller Hauptzollämter bundesweit, wenn das Hauptzollamt Itzehoe als erstes mit dem Suchverfahren befasst ist, der Hauptzollämter Hamburg, Kiel und Stralsund, aller Hauptzollämter bundesweit, wenn das Hauptzollamt Itzehoe als erstes mit dem Suchverfahren befasst ist,
+1. die Suchverfahren im Rahmen zollrechtlicher Versandverfahren, einschließlich der Inanspruchnahme von Bürgen in Suchverfahren und der Abgabenerhebung in Suchverfahren,
+
+a) der Hauptzollämter Hamburg, Kiel und Stralsund,
+
+b) aller Hauptzollämter bundesweit, wenn das Hauptzollamt Itzehoe als erstes mit dem Suchverfahren befasst ist,
 
 2. die Festsetzung und die Erhebung der Kraftfahrzeugsteuer des Hauptzollamts Kiel für die Kreise Herzogtum Lauenburg, Schleswig-Flensburg, Segeberg und Stormarn, des Hauptzollamts Oldenburg für die kreisfreie Stadt Wilhelmshaven und die Landkreise Ammerland, Cuxhaven, Friesland, Stade, Wesermarsch und des Hauptzollamts Bremen für den Landkreis Cuxhaven sowie
 
@@ -438,7 +467,11 @@ Dem Hauptzollamt Osnabrück werden die Zuständigkeiten übertragen für
 
 Dem Hauptzollamt Potsdam werden die Zuständigkeiten übertragen für
 
-1. die Suchverfahren im Rahmen zollrechtlicher Versandverfahren, einschließlich der Inanspruchnahme von Bürgen in Suchverfahren und der Abgabenerhebung in Suchverfahren, a)der Hauptzollämter Berlin und Frankfurt (Oder),b)aller Hauptzollämter bundesweit, wenn das Hauptzollamt Potsdam als erstes mit dem Suchverfahren befasst ist, der Hauptzollämter Berlin und Frankfurt (Oder), aller Hauptzollämter bundesweit, wenn das Hauptzollamt Potsdam als erstes mit dem Suchverfahren befasst ist,
+1. die Suchverfahren im Rahmen zollrechtlicher Versandverfahren, einschließlich der Inanspruchnahme von Bürgen in Suchverfahren und der Abgabenerhebung in Suchverfahren,
+
+a) der Hauptzollämter Berlin und Frankfurt (Oder),
+
+b) aller Hauptzollämter bundesweit, wenn das Hauptzollamt Potsdam als erstes mit dem Suchverfahren befasst ist,
 
 2. der Bundesfinanzverwaltung obliegende Angelegenheiten auf dem Gebiet der Milchquotenregelung der Europäischen Union der Hauptzollämter Berlin und Frankfurt (Oder),
 
@@ -448,7 +481,19 @@ Dem Hauptzollamt Potsdam werden die Zuständigkeiten übertragen für
 
 5. die Vollstreckung in bewegliche Sachen gegen im Ausland ansässige Schuldner im Inland nach dem Grenzausschreibungsverfahren aller Hauptzollämter bundesweit sowie
 
-6. die Vollstreckung erstmalig übermittelter inländischer öffentlich-rechtlicher Forderungen gegen Schuldner ohne inländische Adresse aller Hauptzollämter bundesweit; hiervon ausgenommen sind die von den Zollzahlstellen übermittelten rückständigen Forderungen und die durch das Bundeszentralamt für Steuern im Zusammenhang mit a)inländischer Versicherungsteuer,b)inländischer Feuerschutzsteuer,c)zu Unrecht erstatteter Kapitalertragssteuer undd)der Durchführung von Steuerabzugsverfahren nach § 50a des Einkommensteuergesetzesübermittelten rückständigen Forderungen. inländischer Versicherungsteuer, inländischer Feuerschutzsteuer, zu Unrecht erstatteter Kapitalertragssteuer und der Durchführung von Steuerabzugsverfahren nach § 50a des Einkommensteuergesetzes
+6. die Vollstreckung erstmalig übermittelter inländischer öffentlich-rechtlicher Forderungen gegen Schuldner ohne inländische Adresse aller Hauptzollämter bundesweit; hiervon ausgenommen sind die von den Zollzahlstellen übermittelten rückständigen Forderungen und die durch das Bundeszentralamt für Steuern im Zusammenhang mit
+
+a) inländischer Versicherungsteuer,
+
+b) inländischer Feuerschutzsteuer,
+
+c) zu Unrecht erstatteter Kapitalertragssteuer und
+
+d) der Durchführung von Steuerabzugsverfahren nach § 50a des Einkommensteuergesetzes
+
+übermittelten rückständigen Forderungen.
+
+Von der Zuständigkeitsübertragung nach Satz 1 Nummer 6 unberührt bleibt die Zuständigkeitsübertragung nach § 16 Nummer 6 und 7.
 
 ### § 35 — Hauptzollamt Regensburg
 
@@ -466,7 +511,11 @@ Dem Hauptzollamt Regensburg werden die Zuständigkeiten übertragen für
 
 Dem Hauptzollamt Rosenheim werden die Zuständigkeiten übertragen für
 
-1. die Suchverfahren im Rahmen zollrechtlicher Versandverfahren, einschließlich der Inanspruchnahme von Bürgen in Suchverfahren und der Abgabenerhebung in Suchverfahren, a)der Hauptzollämter Augsburg, Landshut und München,b)aller Hauptzollämter bundesweit, wenn das Hauptzollamt Rosenheim als erstes mit dem Suchverfahren befasst ist, der Hauptzollämter Augsburg, Landshut und München, aller Hauptzollämter bundesweit, wenn das Hauptzollamt Rosenheim als erstes mit dem Suchverfahren befasst ist,
+1. die Suchverfahren im Rahmen zollrechtlicher Versandverfahren, einschließlich der Inanspruchnahme von Bürgen in Suchverfahren und der Abgabenerhebung in Suchverfahren,
+
+a) der Hauptzollämter Augsburg, Landshut und München,
+
+b) aller Hauptzollämter bundesweit, wenn das Hauptzollamt Rosenheim als erstes mit dem Suchverfahren befasst ist,
 
 2. der Bundesfinanzverwaltung obliegende Angelegenheiten auf dem Gebiet der Milchquotenregelung der Europäischen Union des Hauptzollamts München,
 
@@ -488,7 +537,11 @@ Dem Hauptzollamt Saarbrücken werden die Zuständigkeiten übertragen für
 
 Dem Hauptzollamt Schweinfurt werden die Zuständigkeiten übertragen für
 
-1. die Suchverfahren im Rahmen zollrechtlicher Versandverfahren, einschließlich der Inanspruchnahme von Bürgen in Suchverfahren und der Abgabenerhebung in Suchverfahren, a)der Hauptzollämter Nürnberg und Regensburg,b)aller Hauptzollämter bundesweit, wenn das Hauptzollamt Schweinfurt als erstes mit dem Suchverfahren befasst ist, sowie der Hauptzollämter Nürnberg und Regensburg, aller Hauptzollämter bundesweit, wenn das Hauptzollamt Schweinfurt als erstes mit dem Suchverfahren befasst ist, sowie
+1. die Suchverfahren im Rahmen zollrechtlicher Versandverfahren, einschließlich der Inanspruchnahme von Bürgen in Suchverfahren und der Abgabenerhebung in Suchverfahren,
+
+a) der Hauptzollämter Nürnberg und Regensburg,
+
+b) aller Hauptzollämter bundesweit, wenn das Hauptzollamt Schweinfurt als erstes mit dem Suchverfahren befasst ist, sowie
 
 2. die Straf- und Bußgeldsachen der Hauptzollämter Nürnberg und Regensburg.
 
@@ -528,7 +581,11 @@ Dem Hauptzollamt Ulm werden die Zuständigkeiten übertragen für
 
 1. die Festsetzung und die Erhebung der Kraftfahrzeugsteuer des Hauptzollamts Koblenz und des Hauptzollamts Stuttgart, mit Ausnahme des Landkreises Ludwigsburg,
 
-2. die zollamtliche Abfertigung des Warenverkehrs des Hauptzollamts Augsburg a)für den Landkreis Neu-Ulm, mit Ausnahme der Gemeinden Altenstadt, Kellmünz an der Iller, Oberroth, Osterberg und Unterroth sowieb)für die Städte Burgau, Günzburg und Leipheim sowie die Gemeinden Bibertal, Bubesheim, Burtenbach, Dürrlauingen, Gundremmingen, Haldenwang, Ichenhausen, Jettingen-Scheppach, Kammeltal, Kötz, Landensberg, Offingen, Rettenbach, Röfingen, Waldstetten und Winterbach des Landkreises Günzburg, für den Landkreis Neu-Ulm, mit Ausnahme der Gemeinden Altenstadt, Kellmünz an der Iller, Oberroth, Osterberg und Unterroth sowie für die Städte Burgau, Günzburg und Leipheim sowie die Gemeinden Bibertal, Bubesheim, Burtenbach, Dürrlauingen, Gundremmingen, Haldenwang, Ichenhausen, Jettingen-Scheppach, Kammeltal, Kötz, Landensberg, Offingen, Rettenbach, Röfingen, Waldstetten und Winterbach des Landkreises Günzburg,
+2. die zollamtliche Abfertigung des Warenverkehrs des Hauptzollamts Augsburg
+
+a) für den Landkreis Neu-Ulm, mit Ausnahme der Gemeinden Altenstadt, Kellmünz an der Iller, Oberroth, Osterberg und Unterroth sowie
+
+b) für die Städte Burgau, Günzburg und Leipheim sowie die Gemeinden Bibertal, Bubesheim, Burtenbach, Dürrlauingen, Gundremmingen, Haldenwang, Ichenhausen, Jettingen-Scheppach, Kammeltal, Kötz, Landensberg, Offingen, Rettenbach, Röfingen, Waldstetten und Winterbach des Landkreises Günzburg,
 
 3. die Aufgaben einer Kontrolleinheit Grenznaher Raum für den Bodensee und im grenznahen Raum zur Schweiz des Hauptzollamts Augsburg,
 

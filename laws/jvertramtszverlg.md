@@ -1,5 +1,4 @@
-# Gesetz zur Verlängerung der Amtszeit der Jugendvertretungen in den
-Betrieben
+# Gesetz zur Verlängerung der Amtszeit der Jugendvertretungen in den Betrieben
 
 **Abkürzung:** JVertrAmtszVerlG
 **Ausfertigungsdatum:** 1987-12-18

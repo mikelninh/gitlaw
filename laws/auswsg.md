@@ -2,7 +2,7 @@
 
 **Abkürzung:** AuswSG
 **Ausfertigungsdatum:** 1975-03-26
-**Stand:** Neufassung durch Bek. v. 12.3.2013 I 443
+**Hinweis:** Neufassung durch Bek. v. 12.3.2013 I 443
 
 ---
 

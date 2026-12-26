@@ -20,7 +20,13 @@ Auf Grund des § 19 Abs. 1 Nr. 1 und 2 Buchstabe b des Lebensmittel- und Bedarfs
 
 § 1 gilt nicht für
 
-1. Agrarerzeugnisse, die unmittelbar von einem landwirtschaftlichen Betrieba)an Lager-, Aufmachungs- oder Verpackungsstellen verkauft oder verbracht werden,b)an Erzeugerorganisationen weitergeleitet werden,c)zur sofortigen Verwendung in einem in Betrieb befindlichen Zubereitungs- oder Verarbeitungssystem gesammelt werden; an Lager-, Aufmachungs- oder Verpackungsstellen verkauft oder verbracht werden, an Erzeugerorganisationen weitergeleitet werden, zur sofortigen Verwendung in einem in Betrieb befindlichen Zubereitungs- oder Verarbeitungssystem gesammelt werden;
+1. Agrarerzeugnisse, die unmittelbar von einem landwirtschaftlichen Betrieb
+
+a) an Lager-, Aufmachungs- oder Verpackungsstellen verkauft oder verbracht werden,
+
+b) an Erzeugerorganisationen weitergeleitet werden,
+
+c) zur sofortigen Verwendung in einem in Betrieb befindlichen Zubereitungs- oder Verarbeitungssystem gesammelt werden;
 
 2. Lebensmittel, die erst in der Verkaufsstätte auf Anfrage des Käufers oder im Hinblick auf ihre alsbaldige Abgabe an den Verbraucher, wobei dem Verbraucher Gaststätten, Einrichtungen zur Gemeinschaftsverpflegung sowie Gewerbetreibende, soweit sie Lebensmittel zum Verbrauch innerhalb ihrer Betriebsstätte beziehen, gleichstehen, verpackt und dort abgegeben werden;
 
@@ -30,7 +36,13 @@ Auf Grund des § 19 Abs. 1 Nr. 1 und 2 Buchstabe b des Lebensmittel- und Bedarfs
 
 5. Lebensmittel, bei denen das Mindesthaltbarkeitsdatum oder Verbrauchsdatum unverschlüsselt unter Angabe mindestens des Tages und des Monats in dieser Reihenfolge angegeben ist;
 
-6. Lebensmittel, deren Kennzeichnung mit der Angabe des Losesa)in Verordnungen der Europäischen Union,b)in Rechtsverordnungen auf Grund des Weingesetzes in Verordnungen der Europäischen Union, in Rechtsverordnungen auf Grund des Weingesetzes geregelt ist;
+6. Lebensmittel, deren Kennzeichnung mit der Angabe des Loses
+
+a) in Verordnungen der Europäischen Union,
+
+b) in Rechtsverordnungen auf Grund des Weingesetzes
+
+geregelt ist;
 
 7. Speiseeis-Einzelpackungen.
 

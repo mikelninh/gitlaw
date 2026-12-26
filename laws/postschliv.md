@@ -102,7 +102,13 @@ Parteien des Schlichtungsverfahrens sind der Kunde im Sinne des § 1 Absatz 2 al
 
 3. Ansprüche oder Rechtsverhältnisse, die Gegenstand des Streitbeilegungsverfahrens sind, zu einer Musterfeststellungsklage oder einer Abhilfeklage im Verbandsklageregister angemeldet wurden und die Klage noch rechtshängig ist,
 
-4. der Antrag offensichtlich ohne Aussicht auf Erfolg ist oder mutwillig erscheint, insbesondere weil a)der streitige Anspruch bei Antragstellung bereits verjährt war und der Antragsgegner sich auf Verjährung beruft,b)die Streitigkeit bereits beigelegt ist oderc)zu der Streitigkeit ein Antrag auf Prozesskostenhilfe bereits mit der Begründung zurückgewiesen worden ist, dass die beabsichtigte Rechtsverfolgung keine hinreichende Aussicht auf Erfolg bietet oder mutwillig erscheint, der streitige Anspruch bei Antragstellung bereits verjährt war und der Antragsgegner sich auf Verjährung beruft, die Streitigkeit bereits beigelegt ist oder zu der Streitigkeit ein Antrag auf Prozesskostenhilfe bereits mit der Begründung zurückgewiesen worden ist, dass die beabsichtigte Rechtsverfolgung keine hinreichende Aussicht auf Erfolg bietet oder mutwillig erscheint,
+4. der Antrag offensichtlich ohne Aussicht auf Erfolg ist oder mutwillig erscheint, insbesondere weil
+
+a) der streitige Anspruch bei Antragstellung bereits verjährt war und der Antragsgegner sich auf Verjährung beruft,
+
+b) die Streitigkeit bereits beigelegt ist oder
+
+c) zu der Streitigkeit ein Antrag auf Prozesskostenhilfe bereits mit der Begründung zurückgewiesen worden ist, dass die beabsichtigte Rechtsverfolgung keine hinreichende Aussicht auf Erfolg bietet oder mutwillig erscheint,
 
 5. eine Verbraucherschlichtungsstelle bereits ein Verfahren zur Beilegung der Streitigkeit durchgeführt hat oder die Streitigkeit bei einer anderen Verbraucherschlichtungsstelle anhängig ist,
 
@@ -110,7 +116,11 @@ Parteien des Schlichtungsverfahrens sind der Kunde im Sinne des § 1 Absatz 2 al
 
 7. der Streitwert einen Betrag in Höhe von 10 Euro unterschreitet oder einen Betrag in Höhe von 2 500 Euro überschreitet oder
 
-8. die Behandlung der Streitigkeit den effektiven Betrieb der Schlichtungsstelle ernsthaft beeinträchtigen würde, insbesondere weil a)die Schlichtungsstelle den Sachverhalt oder rechtliche Fragen nur mit einem unangemessenen Aufwand klären kann oderb)eine grundsätzliche Rechtsfrage, die für die Bewertung der Streitigkeit erheblich ist, nicht geklärt ist. die Schlichtungsstelle den Sachverhalt oder rechtliche Fragen nur mit einem unangemessenen Aufwand klären kann oder eine grundsätzliche Rechtsfrage, die für die Bewertung der Streitigkeit erheblich ist, nicht geklärt ist.
+8. die Behandlung der Streitigkeit den effektiven Betrieb der Schlichtungsstelle ernsthaft beeinträchtigen würde, insbesondere weil
+
+a) die Schlichtungsstelle den Sachverhalt oder rechtliche Fragen nur mit einem unangemessenen Aufwand klären kann oder
+
+b) eine grundsätzliche Rechtsfrage, die für die Bewertung der Streitigkeit erheblich ist, nicht geklärt ist.
 
 (2) Die Schlichtungsstelle teilt die Ablehnung des Antrags auf Durchführung eines Schlichtungsverfahrens dem Antragsteller und, sofern der Antrag bereits an ihn übermittelt wurde, dem Antragsgegner unter Angabe von Gründen innerhalb von drei Wochen mit.
 

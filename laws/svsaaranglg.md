@@ -1,5 +1,4 @@
-# Gesetz zur Angleichung des Sozialversicherungsrechts im Saarland an das
-im übrigen Bundesgebiet geltende Recht
+# Gesetz zur Angleichung des Sozialversicherungsrechts im Saarland an das im übrigen Bundesgebiet geltende Recht
 
 **Abkürzung:** SVSaarAnglG
 **Ausfertigungsdatum:** 1963-06-15
@@ -9,14 +8,28 @@ im übrigen Bundesgebiet geltende Recht
 
 ### Inhaltsübersicht
 
+| ERSTER ABSCHNITT |  |  |  |
+| --- | --- | --- | --- |
+|  | Angleichung der Reichsversicherungsordnung und des Reichsknappschaftsgesetzes sowie Änderung des Saarknappschaftsgesetzes |  |  |
+|  |  | Erster Titel: Angleichung der Reichsversicherungsordnung | § 1 |
+|  |  | Zweiter Titel: Angleichung des Reichsknappschaftsgesetzes und Änderung des Saarknappschaftsgesetzes | §§ 2 und 3 |
+|  |  | Dritter Titel: Übergangsvorschriften | §§ 4 bis 17 |
+| ZWEITER ABSCHNITT |  |  |  |
+|  | Angleichung des Fremdrenten- und Auslandsrentenrechts |  |  |
+|  |  | Erster Titel: Einführung des Fremdrentengesetzes | § 18 |
+|  |  | Zweiter Titel: Einführung der Artikel 2 bis 6 des Fremdrenten- und Auslandsrenten-Neuregelungsgesetzes | § 19 |
+|  |  | Dritter Titel: Einführung und Änderung weiterer sozialversicherungsrechtlicher Vorschriften | §§ 20 bis 22 |
+|  |  | Vierter Titel: Übergangsvorschriften | §§ 26 bis 32 |
+| DRITTER ABSCHNITT |  |  |  |
+|  |  | Schlußvorschriften | §§ 34 und 35 |
+
 ## Erster Titel: Angleichung der Reichsversicherungsordnung
 
 ### § 1
 
 Das Fünfte Buch Sozialgesetzbuch, das Zweite und Fünfte Buch der Reichsversicherungsordnung sowie die zu ihrer Änderung, Ergänzung und Durchführung erlassenen Vorschriften gelten im Saarland in der im übrigen Bundesgebiet geltenden Fassung.
 
-## Zweiter Titel: Angleichung des Reichsknappschaftsgesetzes
-und Änderung des Saarknappschaftsgesetzes
+## Zweiter Titel: Angleichung des Reichsknappschaftsgesetzes und Änderung des Saarknappschaftsgesetzes
 
 ### § 2
 
@@ -26,17 +39,25 @@ Der Vierte Abschnitt des Reichsknappschaftsgesetzes mit Ausnahme der §§ 17 und
 
 Das Saarknappschaftsgesetz vom 11. Juli 1951 (Amtsblatt des Saarlandes S. 1099, 1379), zuletzt geändert durch das Gesetz Nr. 749 vom 19. Dezember 1961 (Amtsblatt des Saarlandes 1962 S. 231), wird wie folgt geändert und ergänzt:
 
-1.
+1. §§ 11 bis 15 werden gestrichen.
 
-2.
+2. § 16 wird wie folgt geändert:
 
-3.
+...
 
-4.
+3. In § 19 Abs. 1 werden die Worte "in der in § 16 Abs. 4 festgesetzten Höhe" durch die Worte "in der im übrigen Bundesgebiet außerhalb des Saarlandes jeweils festgesetzten Höhe" ersetzt.
 
-5.
+4. § 20 erhält folgende Fassung:
 
-6.
+"§ 20
+
+Der Rentner erhält die Leistungen der Krankenversicherung nach den Vorschriften des Reichsknappschaftsgesetzes und den Bestimmungen der Satzung; jedoch wird Krankengeld, soweit sich aus § 183 der Reichsversicherungsordnung nichts anderes ergibt, nicht gewährt."
+
+5. § 22 erhält folgende Fassung:
+
+...
+
+6. §§ 24 und 72 bis 76 werden gestrichen.
 
 ## Dritter Titel: Übergangsvorschriften
 
@@ -118,81 +139,109 @@ Personen, die mit dem Inkrafttreten dieses Abschnitts in der Krankenversicherung
 
 Das Fremdrentengesetz in der Fassung des Artikels 1 des Fremdrenten- und Auslandsrenten- Neuregelungsgesetzes vom 25. Februar 1960 (Bundesgesetzbl. I S. 93) wird im Saarland mit der Maßgabe eingeführt, daß in § 16 Satz 2 nach den Worten "am 1. März 1957" und in § 20 Abs. 4 Satz 1 nach den Worten "nach den jeweils" die Worte "außerhalb des Saarlandes" eingefügt werden.
 
-## Zweiter Titel: Einführung der Art 2 bis 6
-des Fremdrenten- und Auslandsrenten-Neuregelungsgesetzes
+## Zweiter Titel: Einführung der Art 2 bis 6 des Fremdrenten- und Auslandsrenten-Neuregelungsgesetzes
 
 ### § 19
 
 Artikel 2 bis 6 des Fremdrenten- und Auslandsrenten-Neuregelungsgesetzes werden im Saarland mit folgenden Abweichungen und Ergänzungen eingeführt:
 
-1.
+1. Artikel 5 gilt nicht.
 
-2.
+2. In Artikel 6 § 2 Satz 3 werden die Worte "31. Dezember 1961" ersetzt durch die Worte "31. Dezember 1964".
 
-3.
+3. In Artikel 6 § 3 werden die Worte "Fremdrenten- und Auslandsrentengesetz" ersetzt durch die Worte "Gesetz Nr. 345 über eine besondere Fürsorge für Versicherte im Zusammenhang mit einer versicherungspflichtigen Beschäftigung außerhalb des Saarlandes in der Fassung der Bekanntmachung vom 29. Juli 1953 (Amtsblatt des Saarlandes S. 520)".
 
-4.
+4. Artikel 6 § 4 gilt in folgender Fassung:
 
-a)
+"§ 4
 
-b)
+(1) Artikel 2 § 1 des Angestelltenversicherungs-Neuregelungsgesetzes und Artikel 2 § 1 des Knappschaftsrentenversicherungs-Neuregelungsgesetzes sind auf Personen, die Beitrags- oder Beschäftigungszeiten der in §§ 15 und 16 des Fremdrentengesetzes genannten Art zurückgelegt haben und vom übrigen Geltungsbereich dieses Gesetzes in das Saarland zugezogen sind, mit der Maßgabe anzuwenden, daß
 
-5.
+a) in Artikel 2 § 1 des Angestelltenversicherungs-Neuregelungsgesetzes an die Stelle des 30. September 1957,
 
-a)
+b) in Artikel 2 § 1 des Knappschaftsrentenversicherungs-Neuregelungsgesetzes an die Stelle des Ablaufs des dritten Monats nach dem Monat der Verkündung des Knappschaftsrentenversicherungs-Neuregelungsgesetzes
 
-b)
+der 31. Dezember 1963 tritt. Der Antrag auf Befreiung ist bis zum 31. März 1964 zu stellen.
 
-aa)
+(2) Absatz 1 findet keine Anwendung, wenn für die genannten Personen die Antragsfrist des Artikels 6 § 4 Satz 2 des Fremdrenten- und Auslandsrenten-Neuregelungsgesetzes in der im Bundesgebiet außerhalb des Saarlandes geltenden Fassung im Zeitpunkt des Zuzugs in das Saarland bereits abgelaufen war."
 
-bb)
+5. Artikel 6 § 6 Abs. 1 bis 3 gilt in folgender Fassung:
 
-6.
+"(1) Renten, die auf Versicherungsfällen beruhen, die vor dem 1. Januar 1959, aber nach dem 31. Dezember 1956 eingetreten sind und vor der Verkündung dieses Gesetzes festgestellt waren, sind für Bezugszeiten vom Rentenbeginn an nach Maßgabe der Vorschriften der §§ 14 bis 31 des Fremdrentengesetzes nach dem für Versicherungsfälle nach dem 31. Dezember 1956 im Saarland geltenden Recht festzustellen; das Gesetz Nr. 345 findet keine Anwendung. Satz 1 gilt auch für Renten aus Versicherungsfällen vor dem 1. Januar 1957, wenn Leistungen oder Leistungsanteile aus der knappschaftlichen Rentenversicherung zu gewähren sind; Artikel 2 § 24 Abs. 1 bis 4 des Knappschaftsrentenversicherungs-Neuregelungsgesetzes in der Fassung des Gesetzes Nr. 635 zur Einführung des Reichsknappschaftsgesetzes und des Knappschaftsrentenversicherungs-Neuregelungsgesetzes im Saarland vom 18. Juni 1958 (Amtsblatt des Saarlandes S. 1099) findet Anwendung.
 
-7.
+(2) Die Umstellung der Renten, die auf Versicherungsfällen vor dem 1. Januar 1957 beruhen, ist unbeschadet des Absatzes 1 Satz 2 erneut vorzunehmen; der Ermittlung des Steigerungsbetrags für die nach §§ 15 und 16 des Fremdrentengesetzes gleichstehenden Zeiten sind in entsprechender Anwendung der §§ 14 bis 31 des Fremdrentengesetzes die Tabellen der Anlagen zum Fremdrentengesetz zugrunde zu legen. § 19 Abs. 2 des Fremdrentengesetzes findet Anwendung. Soweit nach dem Fremdrentengesetz über das bisherige Recht hinaus Zeiten anrechnungsfähig sind, sind diese Zeiten zusätzlich zu berücksichtigen. Artikel 2 § 36 des Arbeiterrentenversicherungs-Neuregelungsgesetzes in der Fassung des Gesetzes Nr. 591 zur Einführung des Arbeiterrentenversicherungs-Neuregelungsgesetzes im Saarland vom 13. Juli 1957 (Amtsblatt des Saarlandes S. 779) und Artikel 2 § 35 des Angestelltenversicherungs-Neuregelungsgesetzes in der Fassung des Gesetzes Nr. 590 zur Einführung des Angestelltenversicherungs-Neuregelungsgesetzes im Saarland vom 13. Juli 1957 (Amtsblatt des Saarlandes S. 789) finden Anwendung; als bisheriger monatlicher Zahlbetrag ist der Betrag zugrunde zu legen, der bei der ersten Umstellung der Ermittlung des Sonderzuschusses zugrunde gelegt worden ist. Eine erneute Umstellung der Waisenrenten findet nicht statt.
 
-8.
+(3) Bei der Anwendung des Absatzes 2 ist
 
-9.
+a) der neue Steigerungsbetrag von Renten, die in Mark festgestellt sind, nach dem vor Einführung des Franken im Jahre 1947 im Saarland geltenden Recht in Mark zu ermitteln und nach dem bis zum 31. Dezember 1956 dort geltenden Recht in Franken umzurechnen. Bei der Ermittlung des neuen Steigerungsbetrags in Mark sind für Zeiten vor dem 1. Januar 1913, die der Rentenversicherung der Angestellten zuzuordnen sind, folgende Steigerungsbeträge zu berücksichtigen:
 
-10.
+| Gehalts- oder Beitragsklasse | Jährlicher Steigerungsbetrag in Mark |
+| --- | --- |
+| A | 0,35 |
+| B | 0,61 |
+| C | 0,87 |
+| D | 1,13 |
+| E | 1,39 |
 
-11.
+b) der neue Steigerungsbetrag von Renten, die in Franken festgestellt sind, in der Weise zu ermitteln, daß
 
-12.
+aa) der in den Tabellen der Anlagen 5 und 7 zum Fremdrentengesetz für Zeiten nach dem 19. November 1947 und der in den Tabellen der Anlagen 9 und 11 zum Fremdrentengesetz für Zeiten nach dem 30. November 1947 in Mark angegebene Entgelt in Franken umzurechnen ist. Die Umrechnung erfolgt dadurch, daß der für das einzelne Kalenderjahr zuzuordnende Entgelt durch den für dasselbe Kalenderjahr bestimmten Wert der Tabelle der Anlage 2a zu § 1255 der Reichsversicherungsordnung in der Fassung des Gesetzes Nr. 591 oder der Tabelle der Anlage 2a zu § 32 des Angestelltenversicherungsgesetzes in der Fassung des Gesetzes Nr. 590 geteilt wird; hierbei sind die für Zeiten vor dem 1. Januar 1957 im Saarland geltenden Beitragsbemessungsgrenzen nicht zu berücksichtigen. Artikel 2 § 54a des Arbeiterrentenversicherungs-Neuregelungsgesetzes in der Fassung des Gesetzes Nr. 591 und Artikel 2 § 53a des Angestelltenversicherungs-Neuregelungsgesetzes in der Fassung des Gesetzes Nr. 590 finden für Fremdrentenzeiten keine Anwendung;
 
-13.
+bb) für die auf Zeiten vor dem 1. Januar 1913 in der Rentenversicherung der Angestellten entfallenden Gehalts- oder Beitragsklassen A bis E an Stelle des Steigerungsbetrags in Mark ein Steigerungsbetrag in Franken zu berücksichtigen ist. Der Steigerungsbetrag in Franken hat dem Steigerungsbetrag zu entsprechen, der nach dem am 31. Dezember 1956 im Saarland geltenden Recht in der Rentenversicherung der Arbeiter für Beiträge in einem Kalendermonat der Lohn- oder Beitragsklassen I bis V für Zeiten vor dem 1. Januar 1913 vorgesehen ist."
 
-14.
+6. Artikel 6 § 7 Satz 1 gilt in folgender Fassung:
 
-15.
+"Eine Rente, bei der die Feststellung nach § 6 Abs. 1 dieses Artikels einen niedrigeren als den bisherigen Zahlbetrag ergibt, ist in Höhe des bisherigen monatlichen Zahlbetrags weiterzugewähren."
 
-16.
+7. Artikel 6 § 8 erhält folgenden Satz 2:
 
-17.
+"An die Stelle des bisherigen monatlichen Zahlbetrags im Sinne des § 7 Satz 1 dieses Artikels tritt der Betrag, der bei der Feststellung der Rente vor Verkündung dieses Gesetzes zu zahlen gewesen wäre."
 
-## Dritter Titel: Einführung und Änderung weiterer
-sozialversicherungsrechtlicher Vorschriften
+8. In Artikel 6 § 9 Abs. 1 werden hinter den Worten "Artikel 2 § 11 des Knappschaftsrentenversicherungs-Neuregelungsgesetzes" die Worte "in der Fassung des Gesetzes Nr. 635" eingefügt.
+
+9. Artikel 6 § 9 Abs. 2 und 3 gilt in folgender Fassung:
+
+"(2) Soweit auf Grund der bisher im Saarland geltenden Vorschriften eine Leistung in das Ausland zuerkannt worden ist, gelten die Voraussetzungen des § 1319 Abs. 2 der Reichsversicherungsordnung, des § 98 Abs. 2 des Angestelltenversicherungsgesetzes und des § 108a Abs. 2 des Reichsknappschaftsgesetzes für den Rentenberechtigten und seine Hinterbliebenen als erfüllt.
+
+(3) Bei Aufenthalt außerhalb des Geltungsbereichs dieses Gesetzes ist die Rente nach Artikel 2 § 42 des Arbeiterrentenversicherungs-Neuregelungsgesetzes, Artikel 2 § 41 des Angestelltenversicherungs-Neuregelungsgesetzes sowie Artikel 2 § 11 des Knappschaftsrentenversicherungs-Neuregelungsgesetzes in der Fassung des Gesetzes Nr. 635 nach den am 31. Dezember 1956 im Saarland geltenden Vorschriften unter Berücksichtigung des Gesetzes Nr. 345 zu berechnen. Artikel 2 § 42 des Arbeiterrentenversicherungs-Neuregelungsgesetzes, Artikel 2 § 41 des Angestelltenversicherungs-Neuregelungsgesetzes sowie Artikel 2 § 11 des Knappschaftsrentenversicherungs-Neuregelungsgesetzes in der Fassung des Gesetzes Nr. 635 finden jedoch nur Anwendung, wenn die Voraussetzungen für die Gewährung einer Rente für Zeiten des Aufenthalts außerhalb des Geltungsbereichs dieses Gesetzes nach den am 31. Dezember 1956 im Saarland geltenden Vorschriften erfüllt wären."
+
+10. In Artikel 6 § 10 fällt der Klammerzusatz weg; die Worte "31. Dezember 1961" werden ersetzt durch die Worte "31. Dezember 1964".
+
+11. Artikel 6 § 12 gilt nicht.
+
+12. In Artikel 6 § 13 Abs. 1 werden hinter den Worten "Artikel 2 § 11 des Knappschaftsrentenversicherungs-Neuregelungsgesetzes" die Worte "in der Fassung des Gesetzes Nr. 635" eingefügt.
+
+13. Artikel 6 § 16 gilt nicht.
+
+14. In Artikel 6 § 18 Abs. 5 werden die Worte "31. Dezember 1961" ersetzt durch die Worte "31. Dezember 1964".
+
+15. Artikel 6 § 20 gilt mit der Maßgabe, daß auch die übrigen Vorschriften des Absatzes 1 sowie die Absätze 2 bis 5 und 9 des § 99 des Allgemeinen Kriegsfolgengesetzes im Saarland anzuwenden sind.
+
+16. In Artikel 6 § 22 Abs. 4 werden die Worte "31. Dezember 1961" ersetzt durch die Worte "31. Dezember 1964".
+
+17. Artikel 6 § 24 Abs. 1 Satz 2 gilt nicht.
+
+## Dritter Titel: Einführung und Änderung weiterer sozialversicherungsrechtlicher Vorschriften
 
 ### § 20
 
 Im Saarland werden folgende Vorschriften eingeführt:
 
-1.
+1. die Verordnung über die Zahlung von Renten aus der gesetzlichen Unfallversicherung und den gesetzlichen Rentenversicherungen an Berechtigte in Israel vom 4. August 1960 (Bundesgesetzbl. I S. 683),
 
-2.
+2. die Verordnung über die Anerkennung von Systemen und Einrichtungen der sozialen Sicherheit als gesetzliche Rentenversicherungen vom 11. November 1960 (Bundesgesetzbl. I S. 849) in der Fassung der Verordnung zur Änderung der Verordnung über die Anerkennung von Systemen und Einrichtungen der sozialen Sicherheit als gesetzliche Rentenversicherungen vom 8. April 1963 (Bundesgesetzbl. I. S. 194),
 
-3.
+3. § 7 der Vierten Verordnung über Änderungen der Bezugsgrößen für die Berechnung von Renten in den Rentenversicherungen der Arbeiter und der Angestellten sowie in der knappschaftlichen Rentenversicherung vom 14. Dezember 1960 (Bundesgesetzbl. I S. 996),
 
-4.
+4. die Verordnung über die Zahlung von Renten in das Ausland vom 21. Juni 1961 (Bundesgesetzbl. I S. 801),
 
-5.
+5. die Verordnung zur Durchführung des Artikels 6 § 21 des Fremdrenten- und Auslandsrenten-Neuregelungsgesetzes vom 27. Juli 1961 (Bundesgesetzbl. I S. 1111) mit der Maßgabe, daß in § 3 Abs. 1 Nr. 1 die Worte "30. Juni 1962" durch die Worte "30. Juni 1964" und in § 3 Abs. 4 die Worte "31. Dezember 1961" durch die Worte "31. Dezember 1963" ersetzt werden,
 
-6.
+6. § 7 der Fünften Verordnung über Änderungen der Bezugsgrößen für die Berechnung von Renten in den Rentenversicherungen der Arbeiter und der Angestellten sowie in der knappschaftlichen Rentenversicherung vom 23. November 1961 (Bundesgesetzbl. I S. 1929),
 
-7.
+7. die Verordnung über die Nachversicherung nach Artikel 6 §§ 18 bis 20 des Fremdrenten- und Auslandsrenten-Neuregelungsgesetzes vom 1. August 1962 (Bundesgesetzbl. I S. 546),
 
-8.
+8. § 7 der Sechsten Verordnung über Änderungen der Bezugsgrößen für die Berechnung von Renten in den Rentenversicherungen der Arbeiter und der Angestellten sowie in der knappschaftlichen Rentenversicherung vom 6. Dezember 1962 (Bundesgesetzbl. I S. 709).
 
 ### § 21
 
@@ -274,22 +323,34 @@ Dieses Gesetz gilt nach Maßgabe des § 13 Abs. 1 des Dritten Überleitungsgeset
 
 (1) Es treten in Kraft
 
-a)
+a) der Erste Abschnitt am ersten Tag des auf die Verkündung folgenden dritten Kalendermonats,
 
-b)
+b) der Zweite Abschnitt mit Wirkung vom 1. Januar 1959, jedoch § 24 mit Wirkung vom 1. Januar 1957, § 20 Nr. 3 mit Wirkung vom 1. Januar 1961, § 20 Nr. 6 und § 25 mit Wirkung vom 1. Januar 1962 und § 20 Nr. 8 mit Wirkung vom 1. Januar 1963.
 
 (2) Zu den in Absatz 1 genannten Zeitpunkten treten unbeschadet des Absatzes 3 jeweils alle entgegenstehenden und alle inhaltsgleichen Vorschriften außer Kraft, insbesondere
 
-a)
+a) am ersten Tag des auf die Verkündung folgenden dritten Kalendermonats
 
-b)
+die Verordnung über die Durchführung der Krankenversicherung der Rentner im Saarland in der Fassung des Gesetzes Nr. 112 vom 30. Juni 1949 (Amtsblatt des Saarlandes S. 721), zuletzt geändert durch Artikel 3 Nr. 2 des Gesetzes Nr. 676 vom 27. Juni 1959 (Amtsblatt des Saarlandes S. 1073),
+
+der Erlaß über die Krankenversicherung der Studenten der Universität des Saarlandes und der Schüler anderer Lehranstalten vom 20. April 1950 (Amtsblatt des Saarlandes S. 343), zuletzt geändert durch Artikel 3 Nr. 1 des Gesetzes Nr. 676,
+
+das Gesetz Nr. 192 über die Krankenversicherung der Studenten der Universität des Saarlandes und der Schüler anderer Lehranstalten vom 30. Juni 1950 (Amtsblatt des Saarlandes S. 853), zuletzt geändert durch Artikel 3 Nr. 1 des Gesetzes Nr. 676,
+
+die §§ 5 und 6 des Auswirkungsgesetzes vom 26. März 1959 (Bundesgesetzbl. I S. 200),
+
+...
+
+b) mit Wirkung vom 1. Januar 1959
+
+das Gesetz Nr. 345 über eine besondere Fürsorge für Versicherte im Zusammenhang mit einer versicherungspflichtigen Beschäftigung außerhalb des Saarlandes in der Fassung der Bekanntmachung vom 29. Juli 1953 (Amtsblatt des Saarlandes S. 520).
 
 (3) Es treten ferner außer Kraft
 
-a)
+a) ...,
 
-b)
+b) am ersten Tag des auf die Verkündung folgenden Kalendermonats § 15 des Gesetzes Nr. 345 ...,
 
-c)
+c) ....
 
 > § 35 Abs. 2 Buchst. a Kursivdruck: Aufhebungsvorschrift, abgedruckt zum Verständnis des § 11 Abs. 1 Satz 2 dieses Gesetzes

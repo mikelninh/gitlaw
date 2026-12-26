@@ -2,7 +2,8 @@
 
 **Abkürzung:** GastG
 **Ausfertigungsdatum:** 1970-05-05
-**Stand:** Neugefasst durch Bek. v. 20.11.1998 I 3418;
+**Stand:** zuletzt geändert durch Art. 14 G v. 10.3.2017 I 420
+**Hinweis:** Neugefasst durch Bek. v. 20.11.1998 I 3418;
 
 ---
 
@@ -15,6 +16,8 @@
 2. zubereitete Speisen zum Verzehr an Ort und Stelle verabreicht (Speisewirtschaft),
 
 3. (weggefallen)
+
+wenn der Betrieb jedermann oder bestimmten Personenkreisen zugänglich ist.
 
 (2) Ein Gaststättengewerbe im Sinne dieses Gesetzes betreibt ferner, wer als selbständiger Gewerbetreibender im Reisegewerbe von einer für die Dauer der Veranstaltung ortsfesten Betriebsstätte aus Getränke oder zubereitete Speisen zum Verzehr an Ort und Stelle verabreicht, wenn der Betrieb jedermann oder bestimmten Personenkreisen zugänglich ist.
 
@@ -31,6 +34,8 @@
 3. zubereitete Speisen oder
 
 4. in Verbindung mit einem Beherbergungsbetrieb Getränke und zubereitete Speisen an Hausgäste
+
+verabreicht.
 
 (3) (weggefallen)
 
@@ -58,6 +63,8 @@
 
 4. der Antragsteller nicht durch eine Bescheinigung einer Industrie- und Handelskammer nachweist, daß er oder sein Stellvertreter (§ 9) über die Grundzüge der für den in Aussicht genommenen Betrieb notwendigen lebensmittelrechtlichen Kenntnisse unterrichtet worden ist und mit ihnen als vertraut gelten kann.
 
+Die Erlaubnis kann entgegen Satz 1 Nr. 2a erteilt werden, wenn eine barrierefreie Gestaltung der Räume nicht möglich ist oder nur mit unzumutbaren Aufwendungen erreicht werden kann.
+
 (2) Wird bei juristischen Personen oder nichtrechtsfähigen Vereinen nach Erteilung der Erlaubnis eine andere Person zur Vertretung nach Gesetz, Satzung oder Gesellschaftsvertrag berufen, so ist dies unverzüglich der Erlaubnisbehörde anzuzeigen.
 
 (3) Die Landesregierungen können zur Durchführung des Absatzes 1 Nr. 2 durch Rechtsverordnung die Mindestanforderungen bestimmen, die an die Lage, Beschaffenheit, Ausstattung und Einteilung der Räume im Hinblick auf die jeweilige Betriebsart und Art der zugelassenen Getränke oder Speisen zu stellen sind. Die Landesregierungen können durch Rechtsverordnung
@@ -65,6 +72,8 @@
 a) zur Durchführung des Absatzes 1 Satz 1 Nr. 2a Mindestanforderungen bestimmen, die mit dem Ziel der Herstellung von Barrierefreiheit an die Lage, Beschaffenheit, Ausstattung und Einteilung der Räume zu stellen sind, und
 
 b) zur Durchführung des Absatzes 1 Satz 2 die Voraussetzungen für das Vorliegen eines Falles der Unzumutbarkeit festlegen.
+
+Die Landesregierungen können durch Rechtsverordnung die Ermächtigung auf oberste Landesbehörden übertragen.
 
 ### § 5 — Auflagen
 
@@ -75,6 +84,8 @@ b) zur Durchführung des Absatzes 1 Satz 2 die Voraussetzungen für das Vorliege
 2. der im Betrieb Beschäftigten gegen Gefahren für Leben, Gesundheit oder Sittlichkeit oder
 
 3. gegen schädliche Umwelteinwirkungen im Sinne des Bundes-Immissionsschutzgesetzes und sonst gegen erhebliche Nachteile, Gefahren oder Belästigungen für die Bewohner des Betriebsgrundstücks oder der Nachbargrundstücke sowie der Allgemeinheit
+
+erteilt werden.
 
 (2) Gegenüber Gewerbetreibenden, die ein erlaubnisfreies Gaststättengewerbe betreiben, können Anordnungen nach Maßgabe des Absatzes 1 erlassen werden.
 
@@ -91,6 +102,8 @@ Ist der Ausschank alkoholischer Getränke gestattet, so sind auf Verlangen auch 
 1. Getränke und zubereitete Speisen, die er in seinem Betrieb verabreicht,
 
 2. Flaschenbier, alkoholfreie Getränke, Tabak- und Süßwaren
+
+an jedermann über die Straße abgeben.
 
 ### § 8 — Erlöschen der Erlaubnis
 
@@ -129,6 +142,8 @@ Die Landesregierungen können durch Rechtsverordnungen zur Erleichterung des Abs
 2. das Verabreichen von Speisen zum Verzehr an Ort und Stelle,
 
 3. die Art der Betriebsführung
+
+erlassen. Die Landesregierungen können durch Rechtsverordnung die Ermächtigung auf oberste Landesbehörden oder andere Behörden übertragen.
 
 ### § 15 — Rücknahme und Widerruf der Erlaubnis
 
@@ -253,6 +268,10 @@ Verboten ist,
 (2) Ordnungswidrig handelt auch, wer
 
 1. entgegen § 6 Satz 1 keine alkoholfreien Getränke verabreicht oder entgegen § 6 Satz 2 nicht mindestens ein alkoholfreies Getränk nicht teurer als das billigste alkoholische Getränk verabreicht,
+
+2. (weggefallen) 3. (weggefallen)
+
+4. als Gast in den Räumen einer Schankwirtschaft, einer Speisewirtschaft oder einer öffentlichen Vergnügungsstätte über den Beginn der Sperrzeit hinaus verweilt, obwohl der Gewerbetreibende, ein in seinem Betrieb Beschäftigter oder ein Beauftragter der zuständigen Behörde ihn ausdrücklich aufgefordert hat, sich zu entfernen.
 
 (3) Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu fünftausend Euro geahndet werden.
 

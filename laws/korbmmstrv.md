@@ -1,6 +1,4 @@
-# Verordnung über das Berufsbild und über die Prüfungsanforderungen im
-praktischen und im fachtheoretischen Teil der Meisterprüfung für das
-Korbmacher-Handwerk
+# Verordnung über das Berufsbild und über die Prüfungsanforderungen im praktischen und im fachtheoretischen Teil der Meisterprüfung für das Korbmacher-Handwerk
 
 **Abkürzung:** KorbmMstrV
 **Ausfertigungsdatum:** 1993-11-07
@@ -68,8 +66,7 @@ Auf Grund des § 45 der Handwerksordnung in der Fassung der Bekanntmachung vom 2
 
 20. Pflegen und Instandhalten der berufsbezogenen Werkzeuge, Geräte und Maschinen.
 
-## 2. Abschnitt: Prüfungsanforderungen in den Teilen I und II der
-Meisterprüfung
+## 2. Abschnitt: Prüfungsanforderungen in den Teilen I und II der Meisterprüfung
 
 ### § 2 — Gliederung, Dauer und Bestehen der praktischen Prüfung (Teil I)
 
@@ -117,15 +114,43 @@ Meisterprüfung
 
 (1) In Teil II sind Kenntnisse in den folgenden fünf Prüfungsfächern nachzuweisen:
 
-1. Fachtechnologie:a)verschiedene Geflechtstechniken und ihre Anwendung, b)Entwurf und Aufbau von Flechtarbeiten, c)Verbände, Wicklungen, Randbildungen, Henkel, Griffe, Deckel und ihre Anwendung, d)Brennen, Biegen und Knicken von Rattan, e)Entwurf und Konstruktion von Rattan- und Korbmöbeln, f)Herstellungstechniken in der Einzel- und Serienfertigung, g)Oberflächenbehandlung bei Möbeln und Flechtarbeiten, h)Funktionsweise, Pflege und Wartung der berufsbezogenen Werkzeuge, Geräte und Maschinen, i)berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes; verschiedene Geflechtstechniken und ihre Anwendung, Entwurf und Aufbau von Flechtarbeiten, Verbände, Wicklungen, Randbildungen, Henkel, Griffe, Deckel und ihre Anwendung, Brennen, Biegen und Knicken von Rattan, Entwurf und Konstruktion von Rattan- und Korbmöbeln, Herstellungstechniken in der Einzel- und Serienfertigung, Oberflächenbehandlung bei Möbeln und Flechtarbeiten, Funktionsweise, Pflege und Wartung der berufsbezogenen Werkzeuge, Geräte und Maschinen, berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes;
+1. Fachtechnologie:
 
-2. Werkstoffkunde: Arten, Eigenschaften, Herstellung, Lagerung, Verwendung und Verarbeitung der Werk- und Hilfsstoffe;
+a) verschiedene Geflechtstechniken und ihre Anwendung,
 
-3. Fachzeichnen: Anfertigen von Entwurfs- und Werkzeichnungen;
+b) Entwurf und Aufbau von Flechtarbeiten,
 
-4. Technische Mathematik:a)Berechnen der Mengen und Maße der Werk- und Hilfsstoffe, b)Berechnen von Flächen und Körpern bei Flechtwerk; Berechnen der Mengen und Maße der Werk- und Hilfsstoffe, Berechnen von Flächen und Körpern bei Flechtwerk;
+c) Verbände, Wicklungen, Randbildungen, Henkel, Griffe, Deckel und ihre Anwendung,
 
-5. Kalkulation: Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren.
+d) Brennen, Biegen und Knicken von Rattan,
+
+e) Entwurf und Konstruktion von Rattan- und Korbmöbeln,
+
+f) Herstellungstechniken in der Einzel- und Serienfertigung,
+
+g) Oberflächenbehandlung bei Möbeln und Flechtarbeiten,
+
+h) Funktionsweise, Pflege und Wartung der berufsbezogenen Werkzeuge, Geräte und Maschinen,
+
+i) berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes;
+
+2. Werkstoffkunde:
+
+Arten, Eigenschaften, Herstellung, Lagerung, Verwendung und Verarbeitung der Werk- und Hilfsstoffe;
+
+3. Fachzeichnen:
+
+Anfertigen von Entwurfs- und Werkzeichnungen;
+
+4. Technische Mathematik:
+
+a) Berechnen der Mengen und Maße der Werk- und Hilfsstoffe,
+
+b) Berechnen von Flächen und Körpern bei Flechtwerk;
+
+5. Kalkulation:
+
+Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren.
 
 (2) Die Prüfung ist schriftlich und mündlich durchzuführen.
 

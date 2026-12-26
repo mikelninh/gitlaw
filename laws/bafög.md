@@ -2,7 +2,8 @@
 
 **Abkürzung:** BAföG
 **Ausfertigungsdatum:** 1971-08-26
-**Stand:** Neugefasst durch Bek. v. 7.12.2010 I 1952; 2012 I 197;
+**Stand:** zuletzt geändert durch Art. 11 Abs. 1 G v. 16.4.2026 I Nr. 107
+**Hinweis:** Neugefasst durch Bek. v. 7.12.2010 I 1952; 2012 I 197;
 
 ---
 
@@ -28,6 +29,8 @@ Auf individuelle Ausbildungsförderung besteht für eine der Neigung, Eignung un
 
 6. Hochschulen sowie von Akademien, die Abschlüsse verleihen, die nach Landesrecht Hochschulabschlüssen gleichgestellt sind.
 
+Maßgebend für die Zuordnung sind Art und Inhalt der Ausbildung. Ausbildungsförderung wird geleistet, wenn die Ausbildung an einer öffentlichen Einrichtung – mit Ausnahme nichtstaatlicher Hochschulen – oder einer genehmigten Ersatzschule durchgeführt wird.
+
 (1a) Für den Besuch der in Absatz 1 Nummer 1 bezeichneten Ausbildungsstätten wird Ausbildungsförderung nur geleistet, wenn der Auszubildende nicht bei seinen Eltern wohnt und
 
 1. von der Wohnung der Eltern aus eine entsprechende zumutbare Ausbildungsstätte nicht erreichbar ist,
@@ -35,6 +38,8 @@ Auf individuelle Ausbildungsförderung besteht für eine der Neigung, Eignung un
 2. einen eigenen Haushalt führt und verheiratet oder in einer Lebenspartnerschaft verbunden ist oder war,
 
 3. einen eigenen Haushalt führt und mit mindestens einem Kind zusammenlebt.
+
+Die Bundesregierung kann durch Rechtsverordnung ohne Zustimmung des Bundesrates bestimmen, dass über Satz 1 hinaus Ausbildungsförderung für den Besuch der in Absatz 1 Nummer 1 bezeichneten Ausbildungsstätten auch in Fällen geleistet wird, in denen die Verweisung des Auszubildenden auf die Wohnung der Eltern aus schwerwiegenden sozialen Gründen unzumutbar ist.
 
 (2) Für den Besuch von Ergänzungsschulen und nichtstaatlichen Hochschulen sowie von nichtstaatlichen Akademien im Sinne des Absatzes 1 Satz 1 Nummer 6 wird Ausbildungsförderung nur geleistet, wenn die zuständige Landesbehörde anerkennt, dass der Besuch der Ausbildungsstätte dem Besuch einer in Absatz 1 bezeichneten Ausbildungsstätte gleichwertig ist. Die Prüfung der Gleichwertigkeit nach Satz 1 erfolgt von Amts wegen im Rahmen des Bewilligungsverfahrens oder auf Antrag der Ausbildungsstätte.
 
@@ -44,6 +49,8 @@ Auf individuelle Ausbildungsförderung besteht für eine der Neigung, Eignung un
 
 2. Ausbildungsstätten, an denen Schulversuche durchgeführt werden,
 
+wenn er dem Besuch der in den Absätzen 1 und 2 bezeichneten Ausbildungsstätten gleichwertig ist.
+
 (4) Ausbildungsförderung wird auch für die Teilnahme an einem Praktikum geleistet, das in Zusammenhang mit dem Besuch einer der in den Absätzen 1 und 2 bezeichneten oder nach Absatz 3 bestimmten Ausbildungsstätten gefordert wird und dessen Inhalt in Ausbildungsbestimmungen geregelt ist. Wird das Praktikum in Zusammenhang mit dem Besuch einer in Absatz 1 Nummer 1 bezeichneten Ausbildungsstätte gefordert, wird Ausbildungsförderung nur geleistet, wenn der Auszubildende nicht bei seinen Eltern wohnt.
 
 (5) Ausbildungsförderung wird nur geleistet, wenn
@@ -51,6 +58,8 @@ Auf individuelle Ausbildungsförderung besteht für eine der Neigung, Eignung un
 1. der Ausbildungsabschnitt mindestens ein Schul- oder Studienhalbjahr dauert und
 
 2. die Ausbildung die Arbeitskraft des Auszubildenden im Allgemeinen voll in Anspruch nimmt.
+
+Ausbildungsabschnitt im Sinne dieses Gesetzes ist die Zeit, die an Ausbildungsstätten einer Ausbildungsstättenart einschließlich der im Zusammenhang hiermit geforderten Praktika bis zu einem Abschluss oder Abbruch verbracht wird. Ein Masterstudiengang nach § 7 Absatz 1a gilt im Verhältnis zu dem Studiengang, auf den er aufbaut, in jedem Fall als eigener Ausbildungsabschnitt.
 
 (6) Ausbildungsförderung wird nicht geleistet, wenn der Auszubildende
 
@@ -74,6 +83,8 @@ Auf individuelle Ausbildungsförderung besteht für eine der Neigung, Eignung un
 
 2. die Teilnahme an dem Lehrgang die Arbeitskraft des Auszubildenden voll in Anspruch nimmt und diese Zeit zumindest drei aufeinanderfolgende Kalendermonate dauert.
 
+Das ist durch eine Bescheinigung des Fernlehrinstituts nachzuweisen.
+
 (4) Die zuständige Landesbehörde entscheidet, den Auszubildenden welcher Ausbildungsstättenart die Teilnehmer an dem jeweiligen Fernunterrichtslehrgang gleichzustellen sind. Auszubildende, die an Lehrgängen teilnehmen, die
 
 1. auf den Hauptschulabschluss vorbereiten, werden nach Vollendung des 17. Lebensjahres den Schülern von Abendhauptschulen,
@@ -83,6 +94,8 @@ Auf individuelle Ausbildungsförderung besteht für eine der Neigung, Eignung un
 3. auf die Fachhochschulreife vorbereiten, werden nach Vollendung des 19. Lebensjahres den Schülern von Fachoberschulklassen, deren Besuch eine abgeschlossene Berufsausbildung voraussetzt,
 
 4. auf die allgemeine oder eine fachgebundene Hochschulreife vorbereiten, werden nach Vollendung des 21. Lebensjahres den Schülern von Abendgymnasien
+
+gleichgestellt.
 
 (5) § 2 Absatz 4 und 6 ist entsprechend anzuwenden.
 
@@ -104,6 +117,8 @@ Ausbildungsförderung wird vorbehaltlich der §§ 5 und 6 für die Ausbildung im
 
 4. die Ausbildung nach einer der Regelstudienzeit nach § 10 Absatz 2 des Hochschulrahmengesetzes vergleichbaren Festsetzung regelmäßig innerhalb eines Jahres abgeschlossen werden kann.
 
+Die Ausbildung muss mindestens sechs Monate oder ein Semester dauern; findet sie im Rahmen einer mit der besuchten Ausbildungsstätte vereinbarten Kooperation statt, muss sie mindestens zwölf Wochen dauern. Satz 2 gilt nicht für die in § 8 Absatz 1 Nummer 1 bis 5 bezeichneten Auszubildenden beim Besuch einer Ausbildungsstätte in Mitgliedstaaten der Europäischen Union, sofern eine vergleichbare Ausbildung im Inland förderungsfähig wäre. Satz 1 ist auf die in § 8 Absatz 1 Nummer 1 bis 5 bezeichneten Auszubildenden auch dann anzuwenden, wenn sie ihren ständigen Wohnsitz nicht im Inland haben, aber nach den besonderen Umständen des Einzelfalls ihre hinreichende Verbundenheit zum Inland anderweitig nachweisen. Satz 1 Nummer 3 gilt für die in § 8 Absatz 1 Nummer 6 und 7, Absatz 2 und 3 bezeichneten Auszubildenden nur, wenn sie die Zugangsvoraussetzungen für die geförderte Ausbildung im Inland erworben haben oder eine Aufenthaltserlaubnis nach § 25 Absatz 1 und 2 des Aufenthaltsgesetzes besitzen.
+
 (3) (weggefallen)
 
 (4) Absatz 2 Nummer 1 und 2 gilt nur für den Besuch von Ausbildungsstätten, der dem Besuch von folgenden im Inland gelegenen Ausbildungsstätten nach § 2 gleichwertig ist:
@@ -117,6 +132,8 @@ Ausbildungsförderung wird vorbehaltlich der §§ 5 und 6 für die Ausbildung im
 4. Fach- und Fachoberschulklassen,
 
 5. Höheren Fachschulen, Akademien oder Hochschulen;
+
+Absatz 2 Nummer 3 gilt nur für den Besuch von Ausbildungsstätten, der dem Besuch der Ausbildungsstätten in den Nummern 3 bis 5 gleichwertig ist, wobei die Fachoberschulklassen ausgenommen sind. Die Prüfung der Gleichwertigkeit erfolgt von Amts wegen im Rahmen des Bewilligungsverfahrens.
 
 (5) Wird im Zusammenhang mit dem Besuch einer im Inland gelegenen Berufsfachschule, einer Fachschulklasse, einer Höheren Fachschule, Akademie oder Hochschule oder mit dem nach Absatz 2 Satz 1 Nummer 3 geförderten Besuch einer in einem Mitgliedstaat der Europäischen Union gelegenen vergleichbaren Ausbildungsstätte ein Praktikum gefordert, so wird für die Teilnahme an einem Praktikum im Ausland Ausbildungsförderung nur geleistet, wenn die Ausbildungsstätte oder die zuständige Prüfungsstelle anerkennt, das diese fachpraktische Ausbildung den Anforderungen der Prüfungsordnung an die Praktikantenstelle genügt. Das Praktikum im Ausland muss der Ausbildung nach dem Ausbildungsstand förderlich sein und mindestens zwölf Wochen dauern. Satz 2 gilt nicht für die in § 8 Absatz 1 Nummer 1 bis 5 bezeichneten Auszubildenden bei einem Praktikum in Mitgliedstaaten der Europäischen Union, sofern ein vergleichbares Praktikum im Inland förderungsfähig wäre.
 
@@ -138,6 +155,8 @@ Deutschen im Sinne des Grundgesetzes, die ihren ständigen Wohnsitz in einem aus
 
 2. der Auszubildende bislang ausschließlich einen Bachelor- oder Bakkalaureusstudiengang abgeschlossen oder im Sinne der Nummer 1 eine Anerkennung des bisherigen Studiums als einem solchen Abschluss entsprechend erreicht hat.
 
+Für nach Satz 1 förderungsfähige Ausbildungen findet Absatz 3 Satz 1 Nummer 1 keine Anwendung. Auszubildenden, die von der Ausbildungsstätte auf Grund vorläufiger Zulassung für einen nach Satz 1 förderungsfähigen Studiengang eingeschrieben worden sind, wird für die Dauer der vorläufigen Zulassung, längstens jedoch für zwölf Monate, Ausbildungsförderung unter dem Vorbehalt der Rückforderung für den Fall geleistet, dass bis dahin keine endgültige Zulassung erfolgt. Der Rückforderungsvorbehalt gilt nur für den Zeitraum nach Ablauf der für den noch nicht abgeschlossenen Bachelor- oder Bakkalaureusstudiengang geltenden Förderungshöchstdauer oder der nach § 15 Absatz 3 oder 4 verlängerten Förderungsdauer.
+
 (1b) Für einen Studiengang, der ganz oder teilweise mit einer staatlichen Prüfung abschließt (Staatsexamensstudiengang), wird Ausbildungsförderung auch geleistet, nachdem Auszubildende einen Bachelor- oder Bakkalaureusstudiengang abgeschlossen haben. Voraussetzung der Leistung ist, dass der Studiengang durch Studien- oder Prüfungsordnung in der Weise vollständig in den Staatsexamensstudiengang integriert ist, dass innerhalb der Regelstudienzeit des Bachelor- oder Bakkalaureusstudiengangs auch sämtliche Ausbildungs- und Prüfungsleistungen zu erbringen sind, die für den Staatsexamensstudiengang in der Studien- oder Prüfungsordnung für denselben Zeitraum vorgesehen sind.
 
 (2) Für eine einzige weitere Ausbildung wird Ausbildungsförderung längstens bis zu einem berufsqualifizierenden Abschluss geleistet,
@@ -148,15 +167,23 @@ Deutschen im Sinne des Grundgesetzes, die ihren ständigen Wohnsitz in einem aus
 
 3. wenn im Zusammenhang mit der vorhergehenden Ausbildung der Zugang zu ihr eröffnet worden ist, sie in sich selbständig ist und in derselben Richtung fachlich weiterführt,
 
-4. wenn der Auszubildende a)eine Fachoberschulklasse, deren Besuch eine abgeschlossene Berufsausbildung voraussetzt, eine Abendhauptschule, eine Berufsaufbauschule, eine Abendrealschule, ein Abendgymnasium oder ein Kolleg besucht oderb)die Zugangsvoraussetzungen für die zu fördernde weitere Ausbildung an einer in Buchstabe a genannten Ausbildungsstätte, durch eine Nichtschülerprüfung oder durch eine Zugangsprüfung zu einer Hochschule oder zu einer Akademie im Sinne des § 2 Absatz 1 Satz 1 Nummer 6 erworben hat oder eine Fachoberschulklasse, deren Besuch eine abgeschlossene Berufsausbildung voraussetzt, eine Abendhauptschule, eine Berufsaufbauschule, eine Abendrealschule, ein Abendgymnasium oder ein Kolleg besucht oder die Zugangsvoraussetzungen für die zu fördernde weitere Ausbildung an einer in Buchstabe a genannten Ausbildungsstätte, durch eine Nichtschülerprüfung oder durch eine Zugangsprüfung zu einer Hochschule oder zu einer Akademie im Sinne des § 2 Absatz 1 Satz 1 Nummer 6 erworben hat oder
+4. wenn der Auszubildende
+
+a) eine Fachoberschulklasse, deren Besuch eine abgeschlossene Berufsausbildung voraussetzt, eine Abendhauptschule, eine Berufsaufbauschule, eine Abendrealschule, ein Abendgymnasium oder ein Kolleg besucht oder
+
+b) die Zugangsvoraussetzungen für die zu fördernde weitere Ausbildung an einer in Buchstabe a genannten Ausbildungsstätte, durch eine Nichtschülerprüfung oder durch eine Zugangsprüfung zu einer Hochschule oder zu einer Akademie im Sinne des § 2 Absatz 1 Satz 1 Nummer 6 erworben hat oder
 
 5. wenn der Auszubildende als erste berufsbildende eine zumindest dreijährige Ausbildung an einer Berufsfachschule oder in einer Fachschulklasse, deren Besuch eine abgeschlossene Berufsausbildung nicht voraussetzt, abgeschlossen hat.
+
+Im Übrigen wird Ausbildungsförderung für eine einzige weitere Ausbildung nur geleistet, wenn die besonderen Umstände des Einzelfalles, insbesondere das angestrebte Ausbildungsziel, dies erfordern.
 
 (3) Hat der Auszubildende
 
 1. aus wichtigem Grund oder
 
 2. aus unabweisbarem Grund
+
+die Ausbildung abgebrochen oder die Fachrichtung gewechselt, so wird Ausbildungsförderung für eine andere Ausbildung geleistet; bei Auszubildenden an Höheren Fachschulen, Akademien und Hochschulen gilt Nummer 1 nur bis zum Beginn des fünften Fachsemesters. Ein Auszubildender bricht die Ausbildung ab, wenn er den Besuch von Ausbildungsstätten einer Ausbildungsstättenart einschließlich der im Zusammenhang hiermit geforderten Praktika endgültig aufgibt. Ein Auszubildender wechselt die Fachrichtung, wenn er einen anderen berufsqualifizierenden Abschluss oder ein anderes bestimmtes Ausbildungsziel eines rechtlich geregelten Ausbildungsganges an einer Ausbildungsstätte derselben Ausbildungsstättenart anstrebt. Beim erstmaligen Fachrichtungswechsel oder Abbruch der Ausbildung wird in der Regel vermutet, dass die Voraussetzungen nach Nummer 1 erfüllt sind; bei Auszubildenden an Höheren Fachschulen, Akademien und Hochschulen gilt dies nur, wenn der Wechsel oder Abbruch bis zum Beginn des vierten Fachsemesters erfolgt. Bei der Bestimmung des nach den Sätzen 1 und 4 maßgeblichen Fachsemesters wird die Zahl der Semester abgezogen, die nach Entscheidung der Ausbildungsstätte aus der ursprünglich betriebenen Fachrichtung auf den neuen Studiengang angerechnet werden.
 
 (4) (weggefallen)
 
@@ -226,6 +253,8 @@ Deutschen im Sinne des Grundgesetzes, die ihren ständigen Wohnsitz in einem aus
 
 4. der Auszubildende infolge einer einschneidenden Veränderung seiner persönlichen Verhältnisse bedürftig geworden ist und noch keine Ausbildung, die nach diesem Gesetz gefördert werden kann, berufsqualifizierend abgeschlossen hat.
 
+Satz 2 Nummer 1, 1b, 3 und 4 gilt nur, wenn der Auszubildende die Ausbildung unverzüglich nach Erreichen der Zugangsvoraussetzungen, dem Wegfall der Hinderungsgründe oder dem Eintritt einer Bedürftigkeit infolge einschneidender Veränderungen seiner persönlichen Verhältnisse aufnimmt.
+
 ## Abschnitt III: Leistungen
 
 ### § 11 — Umfang der Ausbildungsförderung
@@ -245,6 +274,8 @@ Deutschen im Sinne des Grundgesetzes, die ihren ständigen Wohnsitz in einem aus
 3. bei Beginn des Ausbildungsabschnitts nach Vollendung des 18. Lebensjahres fünf Jahre erwerbstätig war oder
 
 4. bei Beginn des Ausbildungsabschnitts nach Abschluss einer vorhergehenden, zumindest dreijährigen berufsqualifizierenden Ausbildung drei Jahre oder im Falle einer kürzeren Ausbildung entsprechend länger erwerbstätig war.
+
+Satz 1 Nummer 3 und 4 gilt nur, wenn der Auszubildende in den Jahren seiner Erwerbstätigkeit in der Lage war, sich aus deren Ertrag selbst zu unterhalten.
 
 (4) Ist Einkommen des Ehegatten oder Lebenspartners, der Eltern oder eines Elternteils außer auf den Bedarf des Antragstellers auch auf den anderer Auszubildender anzurechnen, die in einer Ausbildung stehen, die nach diesem Gesetz oder nach § 56 des Dritten Buches Sozialgesetzbuch gefördert werden kann, so wird es zu gleichen Teilen angerechnet. Dabei sind auch die Kinder des Einkommensbeziehers zu berücksichtigen, die Ausbildungsförderung ohne Anrechnung des Einkommens der Eltern erhalten können und nicht ein Abendgymnasium oder Kolleg besuchen oder bei Beginn der Ausbildung das 30. Lebensjahr vollendet haben. Nicht zu berücksichtigen sind Auszubildende, die eine Universität der Bundeswehr oder Verwaltungsfachhochschule besuchen, sofern diese als Beschäftigte im öffentlichen Dienst Anwärterbezüge oder ähnliche Leistungen aus öffentlichen Mitteln erhalten.
 
@@ -300,6 +331,8 @@ Deutschen im Sinne des Grundgesetzes, die ihren ständigen Wohnsitz in einem aus
 
 2. aus dieser Versicherung Leistungen beanspruchen können, die der Art nach den Leistungen des Fünften Buches Sozialgesetzbuch mit Ausnahme des Kranken- und Mutterschaftsgeldes entsprechen,
 
+erhöht sich der Bedarf um 102 Euro monatlich. Sind die in Satz 1 Nummer 2 genannten Leistungen auf einen bestimmten Anteil der erstattungsfähigen Kosten begrenzt, erhöht sich der Bedarf stattdessen um die nachgewiesenen Krankenversicherungsbeiträge, höchstens aber um den in Satz 1 genannten Betrag. Für Auszubildende, die nach § 23 des Elften Buches Sozialgesetzbuch beitragspflichtig bei einem privaten Versicherungsunternehmen versichert sind, das die in § 61 Absatz 5 des Elften Buches Sozialgesetzbuch genannten Voraussetzungen erfüllt, erhöht sich der Bedarf um weitere 35 Euro monatlich. Abweichend von den Sätzen 1 bis 3 gilt für Auszubildende, die die Altersgrenze des § 5 Absatz 1 Nummer 9 oder Nummer 10 des Fünften Buches Sozialgesetzbuch überschreiten, Absatz 2 entsprechend.
+
 ### § 14 — Bedarf für Praktikanten
 
 Als monatlicher Bedarf für Praktikanten gelten die Beträge, die für Schüler und Studenten der Ausbildungsstätten geleistet werden, mit deren Besuch das Praktikum im Zusammenhang steht. § 13 Absatz 4 ist entsprechend anzuwenden.
@@ -311,6 +344,18 @@ Die Bundesregierung kann durch Rechtsverordnung ohne Zustimmung des Bundesrates 
 1. für seine Ausbildung, wenn sie hiermit in unmittelbarem Zusammenhang stehen und soweit dies zur Erreichung des Ausbildungszieles notwendig ist,
 
 2. für seine Unterkunft, soweit dies zur Vermeidung unbilliger Härten erforderlich ist.
+
+In der Rechtsverordnung können insbesondere Regelungen getroffen werden über
+
+1. die Ausbildungsgänge, für die ein zusätzlicher Bedarf gewährt wird,
+
+2. die Arten der Aufwendungen, die allgemein als bedarfserhöhend berücksichtigt werden,
+
+3. die Arten der Lern- und Arbeitsmittel, deren Anschaffungskosten als zusätzlicher Bedarf anzuerkennen sind,
+
+4. die Verteilung des zusätzlichen Bedarfs auf den Ausbildungsabschnitt,
+
+5. die Höhe oder die Höchstbeträge des zusätzlichen Bedarfs und die Höhe einer Selbstbeteiligung.
 
 ### § 14b — Zusatzleistung für Auszubildende mit Kind (Kinderbetreuungszuschlag)
 
@@ -332,11 +377,21 @@ Die Bundesregierung kann durch Rechtsverordnung ohne Zustimmung des Bundesrates 
 
 2. infolge der in häuslicher Umgebung erfolgenden Pflege eines oder einer pflegebedürftigen nahen Angehörigen im Sinne des § 7 Absatz 3 des Pflegezeitgesetzes, der oder die nach den §§ 14 und 15 des Elften Buches Sozialgesetzbuch – Soziale Pflegeversicherung – mindestens in Pflegegrad 3 eingeordnet ist,
 
-3. infolge einer Mitwirkung in gesetzlich oder satzungsmäßig vorgesehenen Gremien und Organen a)der Hochschulen und der Akademien im Sinne des § 2 Absatz 1 Satz 1 Nummer 6,b)der Selbstverwaltung der Studierenden an Ausbildungsstätten im Sinne des Buchstabens a,c)der Studentenwerke undd)der Länder, der Hochschulen und der Akademien im Sinne des § 2 Absatz 1 Satz 1 Nummer 6, der Selbstverwaltung der Studierenden an Ausbildungsstätten im Sinne des Buchstabens a, der Studentenwerke und der Länder,
+3. infolge einer Mitwirkung in gesetzlich oder satzungsmäßig vorgesehenen Gremien und Organen
+
+a) der Hochschulen und der Akademien im Sinne des § 2 Absatz 1 Satz 1 Nummer 6,
+
+b) der Selbstverwaltung der Studierenden an Ausbildungsstätten im Sinne des Buchstabens a,
+
+c) der Studentenwerke und
+
+d) der Länder,
 
 4. infolge des erstmaligen Nichtbestehens der Abschlussprüfung,
 
 5. infolge einer Behinderung, einer Schwangerschaft oder der Pflege und Erziehung eines Kindes bis zu 14 Jahren
+
+überschritten worden ist. Bei der Bestimmung der angemessenen Zeit, um die die Förderungsdauer über die Förderungshöchstdauer hinaus verlängert wird, bleibt ein Flexibilitätssemester nach Absatz 4 außer Betracht. Eine bereits erfolgte Verlängerung nach Absatz 4 schließt eine Verlängerung der Förderungsdauer nach Satz 1 nicht aus.
 
 (4) Ausbildungsförderung wird Auszubildenden an Hochschulen und an Akademien im Sinne des § 2 Absatz 1 Satz 1 Nummer 6 nach Ablauf der Förderungshöchstdauer oder der Förderungsdauer nach Absatz 3 Satz 1 Nummer 1, 2, 3 oder 5 für ein weiteres sich unmittelbar anschließendes Semester gewährt (Flexibilitätssemester), wenn die Auszubildenden noch kein Flexibilitätssemester für einen früheren Ausbildungsabschnitt in Anspruch genommen haben. Werden während eines Flexibilitätssemesters eingetretene Umstände im Sinne von Absatz 3 Satz 1 geltend gemacht, wird nach Ablauf des Flexibilitätssemesters für eine angemessene Zeit Ausbildungsförderung geleistet.
 
@@ -357,6 +412,8 @@ Die Bundesregierung kann durch Rechtsverordnung ohne Zustimmung des Bundesrates 
 2. Zeiten, die durch die zuständige Stelle auf Grund einer vorangegangenen Ausbildung oder berufspraktischen Tätigkeit oder eines vorangegangenen Praktikums für die zu fördernde Ausbildung anerkannt werden,
 
 3. in Fällen der Förderung eines nach dem 31. Dezember 2007 aufgenommenen Masterstudiengangs nach § 5 Absatz 2 Nummer 1 und 3 Zeiten, die der Auszubildende in einem gemäß § 7 Absatz 1a Nummer 1 als einem Bachelorabschluss entsprechend anerkannten einstufigen Studiengang über das achte Fachsemester hinaus verbracht hat.
+
+Zeiten, in denen der Auszubildende eine Teilzeitausbildung durchgeführt hat, sind in Vollzeitausbildungszeiten umzurechnen. Legt der Auszubildende eine Anerkennungsentscheidung im Sinne des Satzes 1 Nummer 2 nicht vor, setzt das Amt für Ausbildungsförderung die anzurechnenden Zeiten unter Berücksichtigung der jeweiligen Studien- und Prüfungsordnungen sowie der Umstände des Einzelfalles fest. Weicht eine spätere Anerkennungsentscheidung der zuständigen Stelle von der Festsetzung nach Satz 3 ab, so ist sie zu berücksichtigen, wenn der Auszubildende nachweist, dass er den Antrag auf Anerkennung zu dem für ihn frühestmöglichen Zeitpunkt gestellt hat.
 
 (3) Setzt ein Studiengang Sprachkenntnisse über die Sprachen Deutsch, Englisch, Französisch oder Latein hinaus voraus und werden diese Kenntnisse von dem Auszubildenden während des Besuchs der Hochschule erworben, verlängert sich die Förderungshöchstdauer für jede Sprache um ein Semester. Satz 1 gilt für Auszubildende, die die Hochschulzugangsberechtigung vor dem 1. Oktober 2001 in dem in Artikel 3 des Einigungsvertrages genannten Gebiet erworben haben, mit der Maßgabe, dass auch der Erwerb erforderlicher Lateinkenntnisse während des Besuchs der Hochschule zu einer Verlängerung der Förderungshöchstdauer führt.
 
@@ -400,6 +457,8 @@ Die Bundesregierung kann durch Rechtsverordnung ohne Zustimmung des Bundesrates 
 
 3. nach Überschreiten der Förderungshöchstdauer oder der Förderungsdauer nach § 15 Absatz 3 Satz 1 Nummer 1, 2, 3 oder 5 oder Absatz 4 in den Fällen des § 15 Absatz 5.
 
+Nummer 2 gilt nicht, wenn der Auszubildende erstmalig aus wichtigem Grund oder aus unabweisbarem Grund die Ausbildung abgebrochen oder die Fachrichtung gewechselt hat. Satz 1 gilt nicht für den Kinderbetreuungszuschlag nach § 14b. Satz 1 Nummer 2 gilt auch nicht für die Ausbildungsförderung, die nach § 15 Absatz 3 oder 4 über die Förderungshöchstdauer hinaus geleistet wird.
+
 ### § 18 — Darlehensbedingungen
 
 (1) Für
@@ -417,6 +476,8 @@ Die Bundesregierung kann durch Rechtsverordnung ohne Zustimmung des Bundesrates 
 1. bei einer Ausbildung an einer Hochschule oder an einer Akademie im Sinne des § 2 Absatz 1 Satz 1 Nummer 6 fünf Jahre nach dem Ende der Förderungshöchstdauer,
 
 2. bei einer Ausbildung an einer Höheren Fachschule oder an einer Akademie im Sinne des § 2 Absatz 1 Satz 1 Nummer 5 fünf Jahre nach dem Ende der in der Ausbildungs- und Prüfungsordnung vorgesehenen Ausbildungszeit
+
+zu zahlen. Maßgeblich ist jeweils der zuletzt mit Darlehen geförderte Ausbildungs- oder Studiengang. Wurden Darlehensbeträge nach § 17 Absatz 2 Satz 1 in mehreren Ausbildungsabschnitten geleistet, ist jeweils das Ende derjenigen Förderungshöchstdauer oder vorgesehenen Ausbildungszeit maßgeblich, die für den ersten Ausbildungsabschnitt zuletzt gegolten hat. Wurde die Darlehensschuld für den ersten Ausbildungsabschnitt bereits vollständig getilgt und wird nach vollständiger Tilgung für einen neuen Ausbildungsabschnitt eine weitere Förderung nach § 17 Absatz 2 Satz 1 festgesetzt, so ist die erste Rate für den neuen Ausbildungsabschnitt unbeschadet der Regelungen in Absatz 3 Satz 1 und 2 drei Jahre nach dem Ende der Förderungshöchstdauer oder vorgesehenen Ausbildungszeit des neuen Ausbildungsabschnitts zu zahlen.
 
 (5) Wurden ausschließlich nach § 17 Absatz 3 Satz 1 Darlehen geleistet, so ist die erste Rate drei Jahre nach dem Ende der Förderungshöchstdauer oder der vorgesehenen Ausbildungszeit zu zahlen.
 
@@ -464,6 +525,8 @@ Die Bundesregierung kann durch Rechtsverordnung ohne Zustimmung des Bundesrates 
 
 2. jedes Kind der Darlehensnehmenden um 770 Euro,
 
+wenn sie nicht in einer Ausbildung stehen, die nach diesem Gesetz oder nach § 56 des Dritten Buches Sozialgesetzbuch gefördert werden kann. Die Beträge nach Satz 2 mindern sich um das Einkommen der Ehegattinnen, Ehegatten, Lebenspartnerinnen oder Lebenspartner und volljährigen Kinder. Als Kinder gelten insoweit außer eigenen Kindern der Darlehensnehmenden die in § 25 Absatz 5 Nummer 1 bis 3 bezeichneten Personen. § 47 Absatz 4 und 5 gilt entsprechend.
+
 (2) Auf besonderen Antrag erhöht sich der in Absatz 1 Satz 1 bezeichnete Betrag
 
 1. bei behinderten Menschen um den Betrag der behinderungsbedingten Aufwendungen entsprechend § 33b des Einkommensteuergesetzes,
@@ -485,6 +548,14 @@ Die Bundesregierung kann durch Rechtsverordnung ohne Zustimmung des Bundesrates 
 2. 20 vom Hundert, wenn innerhalb von sechs Monaten nach dem Ende der Förderungshöchstdauer,
 
 3. 15 vom Hundert, wenn innerhalb von zwölf Monaten nach dem Ende der Förderungshöchstdauer
+
+die Abschlussprüfung bestanden wurde. Der Antrag ist innerhalb eines Monats nach Bekanntgabe des Bescheids nach § 18 Absatz 9 zu stellen. Abweichend von Satz 1 erhalten Auszubildende, die zu den ersten 30 vom Hundert der Geförderten gehören, unter den dort genannten Voraussetzungen den Erlass
+
+a) in Ausbildungs- und Studiengängen, in denen als Gesamtergebnis der Abschlussprüfung nur das Bestehen festgestellt wird, nach den in dieser Prüfung erbrachten Leistungen,
+
+b) in Ausbildungs- und Studiengängen ohne Abschlussprüfung nach den am Ende der planmäßig abgeschlossenen Ausbildung ausgewiesenen Leistungen; dabei ist eine differenzierte Bewertung über die Zuordnung zu den ersten 30 vom Hundert der Geförderten hinaus nicht erforderlich.
+
+Auszubildende, die ihre Ausbildung an einer im Ausland gelegenen Ausbildungsstätte bestanden haben, erhalten den Teilerlass nicht. Abweichend von Satz 5 wird den Auszubildenden, die eine nach § 5 Absatz 1 oder 3 in der bis zum 31. Dezember 2007 geltenden Fassung des Gesetzes oder eine nach § 6 förderungsfähige Ausbildung vor dem 1. April 2001 aufgenommen haben, die Abschlussprüfung an einer im Ausland gelegenen Ausbildungsstätte bestanden haben und zu den ersten 30 vom Hundert der Geförderten gehören, der Teilerlass nach Satz 1 gewährt, wenn der Besuch der im Ausland gelegenen Ausbildungsstätte dem einer im Inland gelegenen Höheren Fachschule, Akademie oder Hochschule gleichwertig ist. Die Funktion der Prüfungsstelle nimmt in diesen Fällen das nach § 45 zuständige Amt für Ausbildungsförderung wahr.
 
 (2a) Für Auszubildende an Akademien gilt Absatz 2 mit der Maßgabe, dass der Teilerlass unabhängig vom Zeitpunkt des Bestehens der Abschlussprüfung 20 vom Hundert beträgt.
 
@@ -534,6 +605,8 @@ Die Bundesregierung kann durch Rechtsverordnung ohne Zustimmung des Bundesrates 
 
 5. der Aufenthalt des Darlehensnehmers seit mehr als sechs Monaten nicht ermittelt werden konnte.
 
+Mit der Zahlung nach Satz 1 geht der Anspruch aus dem Darlehensvertrag auf den Bund über.
+
 (11) Das Bundesministerium für Bildung und Forschung bestimmt durch Rechtsverordnung ohne Zustimmung des Bundesrates das Nähere über die Anpassung der Höhe der Aufschläge nach den Absätzen 3 und 4 an die tatsächlichen Kosten.
 
 ### § 18d — Kreditanstalt für Wiederaufbau
@@ -566,6 +639,8 @@ Mit einem Anspruch auf Erstattung von Ausbildungsförderung (§ 50 des Zehnten B
 
 4. Ausbildungsförderung unter dem Vorbehalt der Rückforderung geleistet worden ist.
 
+Die Regelung über die Erstattungspflicht gilt nicht für Bankdarlehen nach § 18c.
+
 (2) Der Förderungsbetrag ist für den Kalendermonat oder den Teil eines Kalendermonats zurückzuzahlen, in dem der Auszubildende die Ausbildung aus einem von ihm zu vertretenden Grund unterbrochen hat. Die Regelung über die Erstattungspflicht gilt nicht für Bankdarlehen nach § 18c.
 
 ## Abschnitt IV: Einkommensanrechnung
@@ -584,6 +659,8 @@ Mit einem Anspruch auf Erstattung von Ausbildungsförderung (§ 50 des Zehnten B
 
 5. geförderte Altersvorsorgebeiträge nach § 82 des Einkommensteuergesetzes, soweit sie den Mindesteigenbeitrag nach § 86 des Einkommensteuergesetzes nicht überschreiten.
 
+Leibrenten, einschließlich Unfallrenten, und Versorgungsrenten gelten in vollem Umfang als Einnahmen aus nichtselbständiger Arbeit.
+
 (2) Zur Abgeltung der Abzüge nach Absatz 1 Nummer 4 wird von der – um die Beträge nach Absatz 1 Nummer 1 und Absatz 4 Nummer 4 geminderten – Summe der positiven Einkünfte ein Betrag in Höhe folgender Vomhundertsätze dieses Gesamtbetrages abgesetzt:
 
 1. für rentenversicherungspflichtige Arbeitnehmer und für Auszubildende 22,3 vom Hundert, höchstens jedoch ein Betrag von jährlich 17 200 Euro,
@@ -593,6 +670,8 @@ Mit einem Anspruch auf Erstattung von Ausbildungsförderung (§ 50 des Zehnten B
 3. für Nichtarbeitnehmer und auf Antrag von der Versicherungspflicht befreite oder wegen geringfügiger Beschäftigung versicherungsfreie Arbeitnehmer 38,8 vom Hundert, höchstens jedoch ein Betrag von jährlich 29 500 Euro,
 
 4. für Personen im Ruhestandsalter, soweit sie nicht erwerbstätig sind, und für sonstige Nichterwerbstätige 16,5 vom Hundert, höchstens jedoch ein Betrag von jährlich 10 200 Euro.
+
+Jeder Einkommensbezieher ist nur einer der in den Nummern 1 bis 4 bezeichneten Gruppen zuzuordnen; dies gilt auch, wenn er die Voraussetzungen nur für einen Teil des Berechnungszeitraums erfüllt. Einer Gruppe kann nur zugeordnet werden, wer nicht unter eine in den jeweils vorhergehenden Nummern bezeichnete Gruppe fällt.
 
 (2a) Als Einkommen gelten auch nur ausländischem Steuerrecht unterliegende Einkünfte eines Einkommensbeziehers, der seinen ständigen Wohnsitz im Ausland hat. Von dem Bruttobetrag sind in entsprechender Anwendung des Einkommensteuergesetzes Beträge entsprechend der jeweiligen Einkunftsart, gegebenenfalls mindestens Beträge in Höhe der Pauschbeträge für Werbungskosten nach § 9a des Einkommensteuergesetzes, abzuziehen. Die so ermittelte Summe der positiven Einkünfte vermindert sich um die gezahlten Steuern und den nach Absatz 2 entsprechend zu bestimmenden Pauschbetrag für die soziale Sicherung.
 
@@ -605,6 +684,8 @@ Mit einem Anspruch auf Erstattung von Ausbildungsförderung (§ 50 des Zehnten B
 3. (weggefallen)
 
 4. sonstige Einnahmen, die zur Deckung des Lebensbedarfs bestimmt sind, mit Ausnahme der Unterhaltsleistungen der Eltern des Auszubildenden und seines Ehegatten oder Lebenspartners, soweit sie das Bundesministerium für Bildung und Forschung in einer Rechtsverordnung ohne Zustimmung des Bundesrates bezeichnet hat.
+
+Die Erziehungsbeihilfe, die ein Beschädigter für ein Kind erhält (§ 145 Absatz 1 und 2 Nummer 3 des Vierzehnten Buches Sozialgesetzbuch in Verbindung mit § 27 des Bundesversorgungsgesetzes in der am 31. Dezember 2023 geltenden Fassung), gilt als Einkommen des Kindes. Gleiches gilt für Leistungen nach § 84 Absatz 2 Nummer 3 des Soldatenentschädigungsgesetzes in Verbindung mit § 27 des Bundesversorgungsgesetzes in der am 31. Dezember 2023 geltenden Fassung.
 
 (4) Nicht als Einkommen gelten
 
@@ -641,6 +722,8 @@ Mit einem Anspruch auf Erstattung von Ausbildungsförderung (§ 50 des Zehnten B
 2. für den Ehegatten oder Lebenspartner des Auszubildenden 850 Euro,
 
 3. für jedes Kind des Auszubildenden 770 Euro.
+
+Satz 1 Nummer 2 und 3 findet keine Anwendung auf Ehegatten oder Lebenspartner und Kinder, die in einer Ausbildung stehen, die nach diesem Gesetz oder nach § 56 des Dritten Buches Sozialgesetzbuch gefördert werden kann.
 
 (2) Die Freibeträge nach Absatz 1 Nummer 2 und 3 mindern sich um Einnahmen des Auszubildenden sowie Einkommen des Ehegatten oder Lebenspartners und des volljährigen Kindes, die dazu bestimmt sind oder üblicher- oder zumutbarerweise dazu verwendet werden, den Unterhaltsbedarf des Ehegatten oder Lebenspartners und der volljährigen Kinder des Auszubildenden zu decken.
 
@@ -688,6 +771,8 @@ Mit einem Anspruch auf Erstattung von Ausbildungsförderung (§ 50 des Zehnten B
 
 2. für Kinder des Einkommensbeziehers sowie für weitere dem Einkommensbezieher gegenüber nach dem bürgerlichen Recht Unterhaltsberechtigte um je 770 Euro,
 
+wenn sie nicht in einer Ausbildung stehen, die nach diesem Gesetz oder nach § 56 des Dritten Buches Sozialgesetzbuch gefördert werden kann. Die Freibeträge nach Satz 1 mindern sich um das Einkommen des Ehegatten oder Lebenspartners, des volljährigen Kindes oder des sonstigen volljährigen Unterhaltsberechtigten.
+
 (4) Das die Freibeträge nach den Absätzen 1, 3 und 6 übersteigende Einkommen der Eltern und des Ehegatten oder Lebenspartners bleibt anrechnungsfrei
 
 1. zu 50 vom Hundert und
@@ -717,6 +802,8 @@ Vermögen des Auszubildenden wird nach Maßgabe der §§ 27 bis 30 angerechnet.
 1. beweglichen und unbeweglichen Sachen,
 
 2. Forderungen und sonstige Rechte.
+
+Ausgenommen sind Gegenstände, soweit der Auszubildende sie aus rechtlichen Gründen nicht verwerten kann.
 
 (2) Nicht als Vermögen gelten
 
@@ -751,6 +838,8 @@ Vermögen des Auszubildenden wird nach Maßgabe der §§ 27 bis 30 angerechnet.
 2. für den Ehegatten oder Lebenspartner des Auszubildenden 2 300 Euro,
 
 3. für jedes Kind des Auszubildenden 2 300 Euro.
+
+Maßgebend sind die Verhältnisse im Zeitpunkt der Antragstellung.
 
 (2) (weggefallen)
 
@@ -864,6 +953,8 @@ Die Länder können Landesämter für Ausbildungsförderung errichten. Mehrere L
 
 3. der Berücksichtigung neuer Ausbildungsformen
 
+berät.
+
 (2) In den Beirat sind Vertreter der an der Ausführung des Gesetzes beteiligten Landes- und Gemeindebehörden, des Deutschen Studentenwerkes e. V., der Bundesagentur für Arbeit, der Lehrkörper der Ausbildungsstätten, der Auszubildenden, der Elternschaft, der Rechts-, Wirtschafts- oder Sozialwissenschaften, der Arbeitgeber sowie der Arbeitnehmer zu berufen.
 
 ## Abschnitt IX: Verfahren
@@ -886,11 +977,15 @@ Die Länder können Landesämter für Ausbildungsförderung errichten. Mehrere L
 
 7. der Auszubildende Ausbildungsförderung für die Teilnahme an Fernunterrichtslehrgängen erhält (§ 3).
 
+Hat in den Fällen des Satzes 2 der Auszubildende im Inland keinen ständigen Wohnsitz, so ist das Amt für Ausbildungsförderung zuständig, in dessen Bezirk die Ausbildungsstätte liegt.
+
 (2) Abweichend von Absatz 1 ist für die Auszubildenden an
 
 1. Abendgymnasien und Kollegs,
 
 2. Höheren Fachschulen und Akademien
+
+das Amt für Ausbildungsförderung zuständig, in dessen Bezirk die Ausbildungsstätte gelegen ist, die der Auszubildende besucht.
 
 (3) Abweichend von den Absätzen 1 und 2 ist das bei einer staatlichen Hochschule errichtete Amt für Ausbildungsförderung für die an dieser Hochschule immatrikulierten Auszubildenden zuständig; diese Zuständigkeit gilt auch für Auszubildende, die im Zusammenhang mit dem Hochschulbesuch ein Vor- oder Nachpraktikum ableisten. Die Länder können bestimmen, dass das an einer staatlichen Hochschule errichtete Amt für Ausbildungsförderung auch zuständig ist für Auszubildende, die an anderen Hochschulen immatrikuliert sind, und andere Auszubildende, die Ausbildungsförderung wie Studierende an Hochschulen erhalten. Ist das Amt für Ausbildungsförderung bei einem Studentenwerk errichtet, so wird dessen örtliche Zuständigkeit durch das Land bestimmt.
 
@@ -926,6 +1021,8 @@ Die Länder können Landesämter für Ausbildungsförderung errichten. Mehrere L
 
 5. Ausbildung nach Überschreiten der Altersgrenze nach § 10 Absatz 3
 
+vorliegen. Die Entscheidung nach den Nummern 2 bis 5 ist für den ganzen Ausbildungsabschnitt zu treffen. Das Amt ist an die Entscheidung nicht mehr gebunden, wenn der Auszubildende die Ausbildung nicht binnen eines Jahres nach Antragstellung beginnt.
+
 ### § 47 — Auskunftspflichten
 
 (1) Ausbildungsstätten, Fernlehrinstitute und Prüfungsstellen sind verpflichtet, die nach § 3 Absatz 3, § 15 Absatz 5 sowie den §§ 48 und 49 erforderlichen Bescheinigungen, Bestätigungen und gutachterlichen Stellungnahmen abzugeben. Das jeweils nach Landesrecht zuständige hauptamtliche Mitglied des Lehrkörpers der Ausbildungsstätte stellt die Eignungsbescheinigung nach § 48 Absatz 1 Nummer 2 aus und legt für den Nachweis nach § 48 Absatz 1 Nummer 3 die zum jeweils maßgeblichen Zeitpunkt übliche Zahl an ECTS-Leistungspunkten fest.
@@ -957,6 +1054,8 @@ Haben der Ehegatte oder Lebenspartner oder die Eltern des Auszubildenden die Lei
 2. eine nach Beginn des vierten Fachsemesters ausgestellte Bescheinigung der Ausbildungsstätte darüber, dass er die bei geordnetem Verlauf seiner Ausbildung bis zum Ende des jeweils erreichten Fachsemesters üblichen Leistungen erbracht hat, oder
 
 3. einen nach Beginn des vierten Fachsemesters ausgestellten Nachweis über die bis dahin erworbene Anzahl von Leistungspunkten nach dem Europäischen System zur Anrechnung von Studienleistungen (ECTS), wenn die bei geordnetem Verlauf der Ausbildung bis zum Ende des jeweils erreichten Fachsemesters übliche Zahl an ECTS-Leistungspunkten nicht unterschritten wird.
+
+Die Nachweise gelten als zum Ende des vorhergehenden Semesters vorgelegt, wenn sie innerhalb der ersten vier Monate des folgenden Semesters vorgelegt werden und sich aus ihnen ergibt, dass die darin ausgewiesenen Leistungen bereits in dem vorhergehenden Semester erbracht worden sind.
 
 (2) Liegen Tatsachen vor, die voraussichtlich eine spätere Überschreitung der Förderungshöchstdauer nach § 15 Absatz 3 oder eine Verlängerung der Förderungshöchstdauer nach § 15a Absatz 3 rechtfertigen, kann das Amt für Ausbildungsförderung die Vorlage der Bescheinigung zu einem entsprechend späteren Zeitpunkt zulassen.
 
@@ -994,6 +1093,8 @@ Haben der Ehegatte oder Lebenspartner oder die Eltern des Auszubildenden die Lei
 
 4. eine Ausbildung nach Überschreiten der Altersgrenze nach § 10 Absatz 3
 
+entschieden worden, so gilt diese Entscheidung für den ganzen Ausbildungsabschnitt.
+
 (2) In dem Bescheid sind anzugeben
 
 1. die Höhe und Zusammensetzung des Bedarfs,
@@ -1005,6 +1106,8 @@ Haben der Ehegatte oder Lebenspartner oder die Eltern des Auszubildenden die Lei
 4. die Höhe der gewährten Freibeträge und des nach § 11 Absatz 4 auf den Bedarf anderer Auszubildender angerechneten Einkommens des Ehegatten oder Lebenspartners und der Eltern,
 
 5. die Höhe der auf den Bedarf angerechneten Beträge von Einkommen und Vermögen des Auszubildenden sowie vom Einkommen seines Ehegatten oder Lebenspartners und seiner Eltern.
+
+Satz 1 gilt nicht, wenn der Antrag auf Ausbildungsförderung dem Grunde nach abgelehnt wird. Auf Verlangen eines Elternteils oder des Ehegatten oder Lebenspartners, für das Gründe anzugeben sind, entfallen die Angaben über das Einkommen dieser Personen mit Ausnahme des Betrages des angerechneten Einkommens; dies gilt nicht, soweit der Auszubildende im Zusammenhang mit der Geltendmachung seines Anspruchs auf Leistungen nach diesem Gesetz ein besonderes berechtigtes Interesse an der Kenntnis hat. Besucht der Auszubildende eine Hochschule oder eine Akademie im Sinne des § 2 Absatz 1 Satz 1 Nummer 6, so ist in jedem Bescheid das Ende der Förderungshöchstdauer anzugeben.
 
 (3) Über die Ausbildungsförderung wird in der Regel für ein Jahr (Bewilligungszeitraum) entschieden.
 
@@ -1031,6 +1134,8 @@ Haben der Ehegatte oder Lebenspartner oder die Eltern des Auszubildenden die Lei
 1. zugunsten des Auszubildenden vom Beginn des Monats an, in dem die Änderung eingetreten ist, rückwirkend jedoch höchstens für die drei Monate vor dem Monat, in dem sie dem Amt mitgeteilt wurde,
 
 2. zuungunsten des Auszubildenden vom Beginn des Monats an, der auf den Eintritt der Änderung folgt.
+
+Nicht als Änderung im Sinne des Satzes 1 gelten Regelanpassungen gesetzlicher Renten und Versorgungsbezüge. § 48 des Zehnten Buches Sozialgesetzbuch findet keine Anwendung; Erstattungen richten sich nach § 50 des Zehnten Buches Sozialgesetzbuch. Abweichend von Satz 1 wird der Bescheid vom Beginn des Bewilligungszeitraums an geändert, wenn in den Fällen des § 22 Absatz 1 und des § 24 Absatz 3 eine Änderung des Einkommens oder in den Fällen des § 25 Absatz 6 eine Änderung des Freibetrages eingetreten ist. In den Fällen des § 22 Absatz 3 gilt Satz 1 mit der Maßgabe, dass das Einkommen ab dem Zeitpunkt, ab dem der Bescheid zu ändern ist, durch die Zahl der verbleibenden Kalendermonate des Bewilligungszeitraums geteilt und auf diese angerechnet wird.
 
 ### § 54 — Rechtsweg
 
@@ -1078,6 +1183,8 @@ Für öffentlich-rechtliche Streitigkeiten aus diesem Gesetz ist der Verwaltungs
 
 8. selbst oder als Haushaltsmitglied Wohngeld nach dem Wohngeldgesetz
 
+beziehen. Studienstarthilfe wird auch für den Besuch einer Ausbildungsstätte nach § 5 Absatz 2 Satz 1 Nummer 3 in Verbindung mit § 5 Absatz 4 Satz 1 Nummer 5 und Satz 2 geleistet, mit Ausnahme der Höheren Fachschulen. § 2 Absatz 5 Satz 1 bleibt unberührt. Studienstarthilfe wird auch gewährt, wenn Auszubildenden nach Satz 1 eine in § 91 Absatz 1 des Achten Buches Sozialgesetzbuch genannte Leistung der Kinder- und Jugendhilfe gewährt wird und die Elternteile nicht nach der Verordnung zur Festsetzung der Kostenbeiträge für Leistungen und vorläufige Maßnahmen in der Kinder- und Jugendhilfe aus ihrem Einkommen zu den Kosten herangezogen werden.
+
 (2) § 2 Absatz 6 Nummer 1 und 2, § 8 sowie § 11 Absatz 2 finden keine Anwendung.
 
 (3) Der Antrag kann bis zum Ende des Monats, der auf den Monat des Ausbildungsbeginns folgt, gestellt werden. Der Antrag ist elektronisch über das Portal „BAföG Digital“ zu stellen. Auszubildende, denen eine elektronische Antragstellung nicht möglich ist, werden durch das nach Absatz 4 zuständige Amt für Ausbildungsförderung oder die andere vom Land mit der Durchführung betraute Stelle unterstützt. Dem Antrag ist der Nachweis über den Bezug einer der in Absatz 1 Satz 1 Nummer 1 bis 6 genannten Leistungen, des Kinderzuschlags, von Wohngeld oder einer in Absatz 1 Satz 4 genannten Leistung im Monat vor dem Ausbildungsbeginn sowie der Immatrikulation beizufügen.
@@ -1095,6 +1202,8 @@ Für öffentlich-rechtliche Streitigkeiten aus diesem Gesetz ist der Verwaltungs
 1. Name und Vorname sowie Geburtsname,
 
 2. Geburtsort und Geburtsdatum,
+
+und führt mit den Daten bei Antragstellung den in Satz 1 genannten Abgleich durch. Die für das Antragsportal zuständige Stelle speichert für jeden Antrag auch das nach § 56 Absatz 5 zuständige Amt oder die betraute Stelle. Die nach Satz 2 gespeicherten Daten dürfen außer zu ihrer Übermittlung im Rahmen der Antragstellung ausschließlich für den Zweck des Datenabgleichs nach Satz 1 verwendet werden und sind nach Ablauf von drei Jahren zu löschen. Sofern mit den in Satz 2 genannten Daten bereits ein Antrag auf Studienstarthilfe im Antragsportal gespeichert ist, ist die erneute Antragstellung ausgeschlossen, der Antragsteller ist im Antragsportal darauf hinzuweisen und an das zuständige Amt für Ausbildungsförderung oder die mit der Durchführung der Studienstarthilfe betraute Stelle zu verweisen. Die Möglichkeit der Datenkorrektur durch erneute Eingabe der Antragsdaten bleibt unberührt. Besteht nach Prüfung des Amtes oder der zuständigen Stelle trotz des Ergebnisses des Datenabgleichs ein Anspruch auf Studienstarthilfe, ist dem Antrag stattzugeben.
 
 ### § 56b — Nichtanrechnung
 
@@ -1142,7 +1251,13 @@ Für öffentlich-rechtliche Streitigkeiten aus diesem Gesetz ist der Verwaltungs
 
 (4) In der Rechtsverordnung nach Absatz 1 Satz 1 ist vorzusehen,
 
-1. dass im Einzelfall nur unter der Voraussetzung des Nachweises einer individuellen Betroffenheit von der Notlage a)Ausbildungsförderung nach § 17 Absatz 1 oderb)im Fall des Besuchs höherer Fachschulen, Akademien oder Hochschulen sowie bei Praktika im Zusammenhang mit solchen Ausbildungen Ausbildungsförderung nach § 17 Absatz 2geleistet wird, und Ausbildungsförderung nach § 17 Absatz 1 oder im Fall des Besuchs höherer Fachschulen, Akademien oder Hochschulen sowie bei Praktika im Zusammenhang mit solchen Ausbildungen Ausbildungsförderung nach § 17 Absatz 2
+1. dass im Einzelfall nur unter der Voraussetzung des Nachweises einer individuellen Betroffenheit von der Notlage
+
+a) Ausbildungsförderung nach § 17 Absatz 1 oder
+
+b) im Fall des Besuchs höherer Fachschulen, Akademien oder Hochschulen sowie bei Praktika im Zusammenhang mit solchen Ausbildungen Ausbildungsförderung nach § 17 Absatz 2
+
+geleistet wird, und
 
 2. wie der nach Nummer 1 erforderliche Nachweis zu führen ist.
 
@@ -1176,7 +1291,11 @@ Verfolgten nach § 1 des Beruflichen Rehabilitierungsgesetzes oder verfolgten Sc
 
 1. denen eine Aufenthaltserlaubnis nach § 24 Absatz 1 des Aufenthaltsgesetzes erteilt worden ist oder
 
-2. die eine Aufenthaltserlaubnis nach § 24 Absatz 1 des Aufenthaltsgesetzes beantragt haben und denen ausgestellt worden ist a)eine entsprechende Fiktionsbescheinigung nach § 81 Absatz 5 in Verbindung mit Absatz 3 des Aufenthaltsgesetzes oderb)eine entsprechende Fiktionsbescheinigung nach § 81 Absatz 5 in Verbindung mit Absatz 4 des Aufenthaltsgesetzes. eine entsprechende Fiktionsbescheinigung nach § 81 Absatz 5 in Verbindung mit Absatz 3 des Aufenthaltsgesetzes oder eine entsprechende Fiktionsbescheinigung nach § 81 Absatz 5 in Verbindung mit Absatz 4 des Aufenthaltsgesetzes.
+2. die eine Aufenthaltserlaubnis nach § 24 Absatz 1 des Aufenthaltsgesetzes beantragt haben und denen ausgestellt worden ist
+
+a) eine entsprechende Fiktionsbescheinigung nach § 81 Absatz 5 in Verbindung mit Absatz 3 des Aufenthaltsgesetzes oder
+
+b) eine entsprechende Fiktionsbescheinigung nach § 81 Absatz 5 in Verbindung mit Absatz 4 des Aufenthaltsgesetzes.
 
 (2) § 74 Absatz 3 und 4 des Zweiten Buches Sozialgesetzbuch gilt entsprechend.
 
@@ -1205,6 +1324,8 @@ Verfolgten nach § 1 des Beruflichen Rehabilitierungsgesetzes oder verfolgten Sc
 4. dem Bundesentschädigungsgesetz sowie
 
 5. dem Häftlingshilfegesetz in der Fassung der Bekanntmachung vom 2. Juni 1993 (BGBl. I S. 838), zuletzt geändert durch Artikel 4 des Gesetzes vom 17. Dezember 1999 (BGBl. I S. 2662)
+
+werden durch dieses Gesetz nicht berührt.
 
 (2) Die in Absatz 1 Nummer 2, 4 und 5 bezeichneten Vorschriften haben Vorrang vor diesem Gesetz.
 

@@ -1,5 +1,4 @@
-# Gesetz zu dem Abkommen vom 8. April 2005 zwischen der Bundesrepublik 
-Deutschland und Rumänien über Soziale Sicherheit
+# Gesetz zu dem Abkommen vom 8. April 2005 zwischen der Bundesrepublik Deutschland und Rumänien über Soziale Sicherheit
 
 **Abkürzung:** SozSichAbkROMG
 **Ausfertigungsdatum:** 2006-03-06
@@ -17,6 +16,8 @@ Folgenden in Bukarest am 8. April 2005 unterzeichneten zwischenstaatlichen Über
 1. dem Abkommen zwischen der Bundesrepublik Deutschland und Rumänien über Soziale Sicherheit,
 
 2. der Vereinbarung zur Durchführung des Abkommens vom 8. April 2005 zwischen der Bundesrepublik Deutschland und Rumänien über Soziale Sicherheit.
+
+Das Abkommen und die Durchführungsvereinbarung werden nachstehend veröffentlicht.
 
 ### Art 2
 

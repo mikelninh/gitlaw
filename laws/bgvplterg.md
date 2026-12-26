@@ -40,6 +40,8 @@ Bei der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation 
 
 3. die Geltendmachung eines Schadenersatzanspruchs nach § 76 des Bundesbeamtengesetzes
 
+für die in § 121 Absatz 2 Nummer 3 bis 8 des Siebten Buches Sozialgesetzbuch genannten Unternehmen; die Unternehmen haben die Kosten zu erstatten.
+
 (2) Die Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation nimmt die Befugnisse einer obersten Dienstbehörde für die in Absatz 1 Nummer 1 und 2 genannten Angelegenheiten wahr. Das Bundesministerium der Finanzen kann sich in diesen Angelegenheiten die Entscheidung vorbehalten oder sie von seiner Zustimmung abhängig machen; auch kann es verbindliche Grundsätze für die Genehmigung aufstellen.
 
 (3) Für die in Absatz 1 Nummer 3 genannten Angelegenheiten kann die Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation im Benehmen mit den in Absatz 1 genannten Unternehmen Grundsätze aufstellen.

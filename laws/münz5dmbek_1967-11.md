@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5
-Deutschen Mark (Humboldt-Gedenkmünze)
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5 Deutschen Mark (Humboldt-Gedenkmünze)
 
 **Abkürzung:** Münz5DMBek 1967-11
 **Ausfertigungsdatum:** 1967-11-29
@@ -7,6 +6,8 @@ Deutschen Mark (Humboldt-Gedenkmünze)
 ---
 
 ### (XXXX)
+
+(1) Auf Grund des Gesetzes über die Ausprägung von Scheidemünzen vom 8. Juli 1950 (Bundesgesetzbl. S. 323) und des Änderungsgesetzes vom 18. Januar 1963 (Bundesgesetzbl. I S. 55) wird demnächst zur Erinnerung an Wilhelm von Humboldt (geb. 22.6.1767 Potsdam gest. 8.4.1835 Berlin) und Alexander von Humboldt (geb. 14.9.1769 Berlin gest. 6.5.1859 Berlin) eine Bundesmünze (Gedenkmünze) im Nennwert von 5 Deutschen Mark geprägt und in den Verkehr gebracht. Die Gesamtauflage ist noch nicht festgelegt, sie wird sich im wesentlichen nach dem Bedarf richten.
 
 (2) Die Münze besteht aus einer Legierung von 625 Tausendteilen Feinsilber und 375 Tausendteilen Kupfer. Sie hat einen Durchmesser von 29 mm und ein Gewicht von 11,2 Gramm.
 
@@ -24,4 +25,8 @@ Deutschen Mark (Humboldt-Gedenkmünze)
 
 ### Schlußformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Inhalt: nicht darstellbare Abbildung) Fundstelle: BGBl I 1967, 1162

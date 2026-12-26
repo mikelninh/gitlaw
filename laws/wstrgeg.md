@@ -18,8 +18,7 @@ Ist wegen einer vor Beginn des Wehrdienstes begangenen Straftat die Vollstreckun
 
 3. Von der Überwachung durch einen Bewährungshelfer, der nicht Soldat ist, sind Angelegenheiten ausgeschlossen, für welche die militärischen Vorgesetzten des Verurteilten zu sorgen haben. Maßnahmen des Disziplinarvorgesetzten haben den Vorrang.
 
-### Art 5 — Vollzug von Freiheitsstrafen und Jugendarrest an Soldaten
-der Bundeswehr
+### Art 5 — Vollzug von Freiheitsstrafen und Jugendarrest an Soldaten der Bundeswehr
 
 (1) Strafarrest wird an Soldaten der Bundeswehr von deren Behörden vollzogen.
 
@@ -34,6 +33,8 @@ Die Strafvollstreckungsbehörde unterbricht die Vollstreckung eines Strafarrests
 2. von der Vollstreckung eine nahe Lebensgefahr für den Verurteilten zu besorgen ist oder
 
 3. der Verurteilte in einer Sanitätseinrichtung der Bundeswehr oder in einer anderen Krankenanstalt stationär aufgenommen wird.
+
+§ 458 Abs. 2, Abs. 3 Satz 1 der Strafprozeßordnung ist anzuwenden.
 
 ### Art 7 — Ausführungsvorschriften für den Vollzug
 

@@ -1,6 +1,4 @@
-# Verordnung über die Bestimmung der zuständigen Stelle sowie über die
-fachliche Eignung für die Berufsausbildung zum Tierarzthelfer/zur
-Tierarzthelferin
+# Verordnung über die Bestimmung der zuständigen Stelle sowie über die fachliche Eignung für die Berufsausbildung zum Tierarzthelfer/zur Tierarzthelferin
 
 **Abkürzung:** TArztHAusbZustV
 **Ausfertigungsdatum:** 1986-04-14

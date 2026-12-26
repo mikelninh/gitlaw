@@ -2,7 +2,8 @@
 
 **Abkürzung:** VermG
 **Ausfertigungsdatum:** 1990-09-23
-**Stand:** Neugefasst durch Bek. v. 9.2.2005 I 205;
+**Stand:** zuletzt geändert durch Art. 15 Abs. 33 G v. 4.5.2021 I 882
+**Hinweis:** Neugefasst durch Bek. v. 9.2.2005 I 205;
 
 ---
 
@@ -12,25 +13,27 @@
 
 (1) Dieses Gesetz regelt vermögensrechtliche Ansprüche an Vermögenswerten, die
 
-a)
+a) entschädigungslos enteignet und in Volkseigentum überführt wurden;
 
-b)
+b) gegen eine geringere Entschädigung enteignet wurden, als sie Bürgern der früheren Deutschen Demokratischen Republik zustand;
 
-c)
+c) durch staatliche Verwalter oder nach Überführung in Volkseigentum durch den Verfügungsberechtigten an Dritte veräußert wurden;
 
-d)
+d) auf der Grundlage des Beschlusses des Präsidiums des Ministerrates vom 9. Februar 1972 und im Zusammenhang stehender Regelungen in Volkseigentum übergeleitet wurden.
 
 (2) Dieses Gesetz gilt des weiteren für bebaute Grundstücke und Gebäude, die auf Grund nicht kostendeckender Mieten und infolgedessen eingetretener oder unmittelbar bevorstehender Überschuldung durch Enteignung, Eigentumsverzicht, Schenkung oder Erbausschlagung in Volkseigentum übernommen wurden.
 
 (3) Dieses Gesetz betrifft auch Ansprüche an Vermögenswerten sowie Nutzungsrechte, die auf Grund unlauterer Machenschaften, zum Beispiel durch Machtmißbrauch, Korruption, Nötigung oder Täuschung von seiten des Erwerbers, staatlicher Stellen oder Dritter, erworben wurden.
 
-(4) Dieses Gesetz regelt ferner die Aufhebung der (im folgenden staatliche Verwaltung genannt) und die damit im Zusammenhang stehenden Ansprüche der Eigentümer und Berechtigten.
+(4) Dieses Gesetz regelt ferner die Aufhebung der
 
--
+- staatlichen Treuhandverwaltung über Vermögenswerte von Bürgern, die das Gebiet der Deutschen Demokratischen Republik ohne die zum damaligen Zeitpunkt erforderliche Genehmigung verlassen haben;
 
--
+- vorläufigen Verwaltung über Vermögenswerte von Bürgern der Bundesrepublik Deutschland und Berlin (West) sowie von juristischen Personen mit Sitz in der Bundesrepublik Deutschland oder Berlin (West), die Staatsorganen der Deutschen Demokratischen Republik durch Rechtsvorschrift übertragen wurde;
 
--
+- Verwaltung des ausländischen Vermögens, die der Regierung der Deutschen Demokratischen Republik übertragen wurde
+
+(im folgenden staatliche Verwaltung genannt) und die damit im Zusammenhang stehenden Ansprüche der Eigentümer und Berechtigten.
 
 (5) Dieses Gesetz schließt die Behandlung von Forderungen und anderen Rechten in bezug auf Vermögenswerte gemäß den Absätzen 1 bis 4 ein.
 
@@ -40,13 +43,13 @@ d)
 
 (8) Dieses Gesetz gilt vorbehaltlich seiner Bestimmungen über Zuständigkeiten und Verfahren nicht für
 
-a)
+a) Enteignungen von Vermögenswerten auf besatzungsrechtlicher oder besatzungshoheitlicher Grundlage; Ansprüche nach den Absätzen 6 und 7 bleiben unberührt;
 
-b)
+b) vermögensrechtliche Ansprüche, die seitens der Deutschen Demokratischen Republik durch zwischenstaatliche Vereinbarungen geregelt wurden;
 
-c)
+c) Anteilrechte an der Altguthabenablösungsanleihe;
 
-d)
+d) Ansprüche von Gebietskörperschaften des beitretenden Gebiets gemäß Artikel 3 des Einigungsvertrages, soweit sie vom Kommunalvermögensgesetz vom 6. Juli 1990 (GBl. I Nr. 42 S. 660) erfasst sind.
 
 ### § 2 — Begriffsbestimmung
 
@@ -82,11 +85,13 @@ d)
 
 (2) Werden von mehreren Personen Ansprüche auf Rückübertragung desselben Vermögenswertes geltend gemacht, so gilt derjenige als Berechtigter, der von einer Maßnahme gemäß des § 1 als Erster betroffen war.
 
-(3) Liegt ein Antrag nach § 30 vor, so ist der Verfügungsberechtigte verpflichtet, den Abschluss dinglicher Rechtsgeschäfte oder die Eingehung langfristiger vertraglicher Verpflichtungen ohne Zustimmung des Berechtigten zu unterlassen. Ausgenommen sind solche Rechtsgeschäfte, die erforderlich sind. Ausgenommen sind, soweit sie nicht bereits nach den Sätzen 2 und 5 ohne Zustimmung des Berechtigten zulässig sind, ferner Instandsetzungsmaßnahmen, wenn die hierfür aufzuwendenden Kosten den Verfügungsberechtigten als Vermieter nach Rechtsvorschriften zu einer Erhöhung der jährlichen Miete berechtigen. Der Berechtigte ist verpflichtet, dem Verfügungsberechtigten die aufgewendeten Kosten, soweit diese durch eine instandsetzungsbedingte Mieterhöhung nicht bereits ausgeglichen sind, zu erstatten, sobald über die Rückübertragung des Eigentums bestandskräftig entschieden ist. Satz 2 gilt entsprechend für Maßnahmen der in Satz 2 Buchstabe a bezeichneten Art, die ohne eine Anordnung nach § 177 des Baugesetzbuchs vorgenommen werden, wenn die Kosten der Maßnahmen von der Gemeinde oder einer anderen Stelle nach Maßgabe des § 177 Abs. 4 und 5 des Baugesetzbuchs erstattet werden. Der Verfügungsberechtigte hat diese Rechtsgeschäfte so zu führen, wie das Interesse des Berechtigten mit Rücksicht auf dessen wirklichen oder mutmaßlichen Willen es erfordert, soweit dem nicht das Gesamtinteresse des von dem Verfügungsberechtigten geführten Unternehmens entgegensteht; § 678 des Bürgerlichen Gesetzbuchs ist entsprechend anzuwenden, jedoch bleiben die Befugnisse als gegenwärtig Verfügungsberechtigter in den Fällen des § 177 des Baugesetzbuchs und der Sätze 3 und 5 sowie nach dem Investitionsgesetz von diesem Satz unberührt. Der Verfügungsberechtigte ist zur Liquidation berechtigt und zur Abwendung des Insolvenzverfahrens nicht verpflichtet, wenn der Berechtigte trotz Aufforderung innerhalb eines Monats einen Antrag auf vorläufige Einweisung nach § 6a nicht stellt oder ein solcher Antrag abgelehnt worden ist. Dies gilt auch bei verspäteter Anmeldung. Die Treuhandanstalt ist zur Abwendung des Insolvenzverfahrens nicht verpflichtet, wenn der Berechtigte bis zum 1. September 1992 keinen Antrag nach § 6a zur vorläufigen Einweisung gestellt hat oder wenn über einen gestellten Antrag bis zum 1. Dezember 1992 nicht entschieden worden ist.
+(3) Liegt ein Antrag nach § 30 vor, so ist der Verfügungsberechtigte verpflichtet, den Abschluss dinglicher Rechtsgeschäfte oder die Eingehung langfristiger vertraglicher Verpflichtungen ohne Zustimmung des Berechtigten zu unterlassen. Ausgenommen sind solche Rechtsgeschäfte, die
 
-a)
+a) zur Erfüllung von Rechtspflichten des Eigentümers, insbesondere bei Anordnung eines Modernisierungs- und Instandsetzungsgebots nach § 177 des Baugesetzbuchs zur Beseitigung der Missstände und zur Behebung der Mängel oder
 
-b)
+b) zur Erhaltung und Bewirtschaftung des Vermögenswerts
+
+erforderlich sind. Ausgenommen sind, soweit sie nicht bereits nach den Sätzen 2 und 5 ohne Zustimmung des Berechtigten zulässig sind, ferner Instandsetzungsmaßnahmen, wenn die hierfür aufzuwendenden Kosten den Verfügungsberechtigten als Vermieter nach Rechtsvorschriften zu einer Erhöhung der jährlichen Miete berechtigen. Der Berechtigte ist verpflichtet, dem Verfügungsberechtigten die aufgewendeten Kosten, soweit diese durch eine instandsetzungsbedingte Mieterhöhung nicht bereits ausgeglichen sind, zu erstatten, sobald über die Rückübertragung des Eigentums bestandskräftig entschieden ist. Satz 2 gilt entsprechend für Maßnahmen der in Satz 2 Buchstabe a bezeichneten Art, die ohne eine Anordnung nach § 177 des Baugesetzbuchs vorgenommen werden, wenn die Kosten der Maßnahmen von der Gemeinde oder einer anderen Stelle nach Maßgabe des § 177 Abs. 4 und 5 des Baugesetzbuchs erstattet werden. Der Verfügungsberechtigte hat diese Rechtsgeschäfte so zu führen, wie das Interesse des Berechtigten mit Rücksicht auf dessen wirklichen oder mutmaßlichen Willen es erfordert, soweit dem nicht das Gesamtinteresse des von dem Verfügungsberechtigten geführten Unternehmens entgegensteht; § 678 des Bürgerlichen Gesetzbuchs ist entsprechend anzuwenden, jedoch bleiben die Befugnisse als gegenwärtig Verfügungsberechtigter in den Fällen des § 177 des Baugesetzbuchs und der Sätze 3 und 5 sowie nach dem Investitionsgesetz von diesem Satz unberührt. Der Verfügungsberechtigte ist zur Liquidation berechtigt und zur Abwendung des Insolvenzverfahrens nicht verpflichtet, wenn der Berechtigte trotz Aufforderung innerhalb eines Monats einen Antrag auf vorläufige Einweisung nach § 6a nicht stellt oder ein solcher Antrag abgelehnt worden ist. Dies gilt auch bei verspäteter Anmeldung. Die Treuhandanstalt ist zur Abwendung des Insolvenzverfahrens nicht verpflichtet, wenn der Berechtigte bis zum 1. September 1992 keinen Antrag nach § 6a zur vorläufigen Einweisung gestellt hat oder wenn über einen gestellten Antrag bis zum 1. Dezember 1992 nicht entschieden worden ist.
 
 (4) Wird die Anmeldefrist (§ 3 der Anmeldeverordnung) versäumt und liegt keine verspätete Anmeldung vor, kann der Verfügungsberechtigte über das Eigentum verfügen oder schuldrechtliche oder dingliche Verpflichtungen eingehen. Ist über das Eigentum noch nicht verfügt worden, so kann der Berechtigte den Anspruch auf Rückübertragung noch geltend machen. Anderenfalls steht ihm nur noch ein Anspruch auf den Erlös zu. Übernimmt die Bundesanstalt für vereinigungsbedingte Sonderaufgaben oder die Bundesanstalt für Immobilienaufgaben oder eine sonstige Behörde des Bundes die einem Verfügungsberechtigten obliegende Verpflichtung zur Auszahlung des Erlöses oder zur Zahlung des Verkehrswertes aus einer mit Zustimmung des Berechtigten erfolgten Veräußerung, bedarf es für die Übertragung dieser Verpflichtung der Zustimmung des Gläubigers nach § 415 des Bürgerlichen Gesetzbuches nicht. Dies gilt ebenfalls in den Fällen des Anwendungsbereiches des Satzes 3.
 
@@ -114,44 +119,45 @@ b)
 
 ### § 4 — Ausschluss der Rückübertragung
 
-(1) Eine Rückübertragung des Eigentumsrechtes oder sonstiger Rechte an Vermögenswerten ist ausgeschlossen, wenn dies von der Natur der Sache her nicht mehr möglich ist. Die Rückgabe von Unternehmen ist ausgeschlossen, wenn und soweit der Geschäftsbetrieb eingestellt worden ist und die tatsächlichen Voraussetzungen für die Wiederaufnahme des Geschäftsbetriebs nach vernünftiger kaufmännischer Beurteilung fehlen. Die Rückgabe des Unternehmens ist auch ausgeschlossen, wenn und soweit ein Unternehmen auf Grund folgender Vorschriften veräußert wurde: Dies gilt nicht, wenn die Voraussetzungen des Absatzes 3 vorliegen.
+(1) Eine Rückübertragung des Eigentumsrechtes oder sonstiger Rechte an Vermögenswerten ist ausgeschlossen, wenn dies von der Natur der Sache her nicht mehr möglich ist. Die Rückgabe von Unternehmen ist ausgeschlossen, wenn und soweit der Geschäftsbetrieb eingestellt worden ist und die tatsächlichen Voraussetzungen für die Wiederaufnahme des Geschäftsbetriebs nach vernünftiger kaufmännischer Beurteilung fehlen. Die Rückgabe des Unternehmens ist auch ausgeschlossen, wenn und soweit ein Unternehmen auf Grund folgender Vorschriften veräußert wurde:
 
-a)
+a) Verordnung über die Gründung und Tätigkeit von Unternehmen mit ausländischer Beteiligung in der DDR vom 25. Januar 1990 (GBl. I Nr. 4 S. 16),
 
-b)
+b) Beschluss zur Gründung der Anstalt zur treuhänderischen Verwaltung des Volkseigentums (Treuhandanstalt) vom 1. März 1990 (GBl. I Nr. 14 S. 107),
 
-c)
+c) Treuhandgesetz vom 17. Juni 1990 (GBl. I Nr. 33 S. 300), zuletzt geändert durch Artikel 9 des Gesetzes zur Beseitigung von Hemmnissen bei der Privatisierung von Unternehmen und zur Förderung von Investitionen vom 22. März 1991 (BGBl. I S. 766),
 
-d)
+d) Gesetz über die Gründung und Tätigkeit privater Unternehmen und über Unternehmensbeteiligungen vom 7. März 1990 (GBl. I Nr. 17 S. 141).
+
+Dies gilt nicht, wenn die Voraussetzungen des Absatzes 3 vorliegen.
 
 (2) Die Rückübertragung ist ferner ausgeschlossen, wenn natürliche Personen, Religionsgemeinschaften oder gemeinnützige Stiftungen nach dem 8. Mai 1945 in redlicher Weise an dem Vermögenswert Eigentum oder dingliche Nutzungsrechte erworben haben. Dies gilt bei der Veräußerung von Grundstücken und Gebäuden nicht, sofern das dem Erwerb zugrundeliegende Rechtsgeschäft nach dem 18. Oktober 1989 ohne Zustimmung des Berechtigten geschlossen worden ist, es sei denn, dass
 
-a)
+a) der Erwerb vor dem 19. Oktober 1989 schriftlich beantragt oder sonst aktenkundig angebahnt worden ist,
 
-b)
+b) der Erwerb auf der Grundlage des § 1 des Gesetzes über den Verkauf volkseigener Gebäude vom 7. März 1990 (GBl. I Nr. 18 S. 157) erfolgte oder
 
-c)
+c) der Erwerber vor dem 19. Oktober 1989 in einem wesentlichen Umfang werterhöhende oder substanzerhaltende Investitionen vorgenommen hat.
 
 (3) Als unredlich ist der Rechtserwerb in der Regel dann anzusehen, wenn er
 
-a)
+a) nicht in Einklang mit den zum Zeitpunkt des Erwerbs in der Deutschen Demokratischen Republik geltenden allgemeinen Rechtsvorschriften, Verfahrensgrundsätzen und einer ordnungsgemäßen Verwaltungspraxis stand, und der Erwerber dies wusste oder hätte wissen müssen oder
 
-b)
+b) darauf beruhte, dass der Erwerber durch Korruption oder Ausnutzung einer persönlichen Machtstellung auf den Zeitpunkt oder die Bedingungen des Erwerbs oder auf die Auswahl des Erwerbsgegenstandes eingewirkt hat, oder
 
-c)
+c) davon beeinflusst war, dass sich der Erwerber eine von ihm selbst oder von dritter Seite herbeigeführte Zwangslage oder Täuschung des ehemaligen Eigentümers zu Nutze gemacht hat.
 
-### § 5 — Ausschluss der Rückübertragung von Eigentumsrechten
-an Grundstücken und Gebäuden
+### § 5 — Ausschluss der Rückübertragung von Eigentumsrechten an Grundstücken und Gebäuden
 
 (1) Eine Rückübertragung von Eigentumsrechten an Grundstücken und Gebäuden ist gemäß § 4 Abs. 1 insbesondere auch dann ausgeschlossen, wenn Grundstücke und Gebäude
 
-a)
+a) mit erheblichem baulichen Aufwand in ihrer Nutzungsart oder Zweckbestimmung verändert wurden und ein öffentliches Interesse an dieser Nutzung besteht,
 
-b)
+b) dem Gemeingebrauch gewidmet wurden,
 
-c)
+c) im komplexen Wohnungsbau oder Siedlungsbau verwendet wurden,
 
-d)
+d) der gewerblichen Nutzung zugeführt oder in eine Unternehmenseinheit einbezogen wurden und nicht ohne erhebliche Beeinträchtigung des Unternehmens zurückgegeben werden können.
 
 (2) In den Fällen des Absatzes 1 Buchstabe a und d ist die Rückübertragung von Eigentumsrechten nur dann ausgeschlossen, wenn die maßgeblichen tatsächlichen Umstände am 29. September 1990 vorgelegen haben.
 
@@ -171,13 +177,15 @@ d)
 
 (5) Die Rückgabe der enteigneten Unternehmen an die Berechtigten erfolgt durch Übertragung der Rechte, die dem Eigentümer nach der jeweiligen Rechtsform zustehen. Ist das zurückzugebende Unternehmen mit einem oder mehreren anderen Unternehmen zu einer neuen Unternehmenseinheit zusammengefasst worden, so sind, wenn das Unternehmen nicht entflochten wird, Anteile in dem Wert auf den Berechtigten zu übertragen, der in entsprechender Anwendung der Absätze 1 bis 4 im Falle einer Entflechtung dem Verhältnis des Buchwertes des zurückzugebenden Unternehmens zum Buchwert des Gesamtunternehmens entspricht. Die Entflechtung kann nicht verlangt werden, wenn diese unter Berücksichtigung der Interessen aller Betroffenen einschließlich der Berechtigten wirtschaftlich nicht vertretbar ist; dies ist insbesondere der Fall, wenn durch die Entflechtung Arbeitsplätze in erheblichem Umfang verlorengehen würden. Verbleiben Anteile bei der Treuhandanstalt, insbesondere zum Ausgleich wesentlicher Werterhöhungen, so können diese von den Anteilseignern erworben werden, denen Anteilsrechte nach diesem Gesetz übertragen worden sind.
 
-(5a) Zur Erfüllung des Anspruchs auf Rückgabe kann die Behörde anordnen, dass Wird der Anspruch auf Rückgabe nach Satz 1 Buchstabe c erfüllt, so haftet jeder Gesellschafter oder jedes Mitglied des Berechtigten oder deren Rechtsnachfolger für vor der Rückgabe entstandene Verbindlichkeiten des Berechtigten bis zur Höhe des Wertes seines Anteils oder Mitgliedschaftsrechts; im Verhältnis zueinander sind die Gesellschafter oder Mitglieder zur Ausgleichung nach dem Verhältnis des Umfangs ihrer Anteile oder Mitgliedschaftsrechte verpflichtet.
+(5a) Zur Erfüllung des Anspruchs auf Rückgabe kann die Behörde anordnen, dass
 
-a)
+a) Anteile oder Mitgliedschaftsrechte an dem Verfügungsberechtigten auf den Berechtigten übertragen werden oder
 
-b)
+b) das gesamte Vermögen einschließlich der Verbindlichkeiten oder eine Betriebsstätte des Verfügungsberechtigten auf den Berechtigten einzeln oder im Wege der Gesamtrechtsnachfolge übertragen werden oder
 
-c)
+c) Anteile oder Mitgliedschaftsrechte an dem Verfügungsberechtigten auf die Gesellschafter oder Mitglieder des Berechtigten oder deren Rechtsnachfolger im Verhältnis ihrer Anteile oder Mitgliedschaftsrechte übertragen werden.
+
+Wird der Anspruch auf Rückgabe nach Satz 1 Buchstabe c erfüllt, so haftet jeder Gesellschafter oder jedes Mitglied des Berechtigten oder deren Rechtsnachfolger für vor der Rückgabe entstandene Verbindlichkeiten des Berechtigten bis zur Höhe des Wertes seines Anteils oder Mitgliedschaftsrechts; im Verhältnis zueinander sind die Gesellschafter oder Mitglieder zur Ausgleichung nach dem Verhältnis des Umfangs ihrer Anteile oder Mitgliedschaftsrechte verpflichtet.
 
 (5b) Zur Erfüllung des Anspruchs eines Gesellschafters oder Mitglieds eines Berechtigten oder ihrer Rechtsnachfolger auf Rückgabe entzogener Anteile oder auf Wiederherstellung einer Mitgliedschaft können diese verlangen, dass die Anteile an sie übertragen werden und ihre Mitgliedschaft wiederhergestellt wird; das Handels- oder Genossenschaftsregister ist durch Löschung eines Löschungsvermerks oder Wiederherstellung der Eintragung zu berichtigen. Mit der Rückgabe des Unternehmens in einer der vorbezeichneten Formen sind auch die Ansprüche der Gesellschafter oder Mitglieder des Berechtigten und ihrer Rechtsnachfolger wegen mittelbarer Schädigung erfüllt.
 
@@ -199,9 +207,9 @@ c)
 
 (1) Die Behörde hat Berechtigte nach § 6 auf Antrag vorläufig in den Besitz des zurückzugebenden Unternehmens einzuweisen, wenn die Berechtigung nachgewiesen ist und kein anderer Berechtigter nach § 3 Abs. 2 Vorrang hat. Wird die Berechtigung nur glaubhaft gemacht, erfolgt die vorläufige Einweisung, wenn
 
-1.
+1. keine Anhaltspunkte dafür bestehen, dass die Berechtigten oder die zur Leitung des Unternehmens bestellten Personen die Geschäftsführung nicht ordnungsgemäß ausführen werden, und
 
-2.
+2. im Falle der Sanierungsbedürftigkeit die Berechtigten über einen erfolgversprechenden Plan verfügen.
 
 (2) Die nach § 25 zuständige Behörde entscheidet über die Einweisung durch Bescheid nach § 33 Abs. 4 innerhalb von drei Monaten. In den Fällen des Absatzes 1 Satz 1 gilt die Einweisung nach Ablauf der Genehmigungsfrist als bewilligt. Die Anfechtungsklage gegen eine Entscheidung der Behörde hat keine aufschiebende Wirkung. Auf das Rechtsverhältnis zwischen dem Berechtigten und dem Verfügungsberechtigten sind die Vorschriften über den Pachtvertrag entsprechend anzuwenden, sofern sich der Berechtigte im Falle des Absatzes 1 Satz 1 nicht für einen Kauf entscheidet. Die Behörde hat auf Antrag für den Fall, dass dem Antrag der Berechtigten auf Rückgabe des entzogenen Unternehmens nicht stattgegeben wird, die Pacht oder den Kaufpreis zu bestimmen. Die Pacht oder der Kaufpreis bleiben bis zur bestandskräftigen Entscheidung über die Rückgabe gestundet; sie entfallen, wenn das Unternehmen an den Berechtigten zurückübertragen wird. Der Berechtigte hat dafür einzustehen, dass er und die zur Leitung des Unternehmens bestellten Personen bei der Führung der Geschäfte die Sorgfalt eines ordentlichen und gewissenhaften Geschäftsleiters anwenden.
 
@@ -219,15 +227,15 @@ c)
 
 (4) Das Übergabeprotokoll nach § 33 Abs. 5 muss mindestens folgende Angaben enthalten:
 
-1.
+1. den Namen oder die Firma und den Sitz des zu entflechtenden Unternehmens und der Personen, auf welche die durch die Entflechtung entstehenden Unternehmen, die hinsichtlich ihrer Betriebe und Betriebsteile sowie der Zuordnung der Arbeitsverhältnisse genau zu beschreiben sind, übergehen, sowie deren gesetzliche Vertreter;
 
-2.
+2. den Zeitpunkt, von dem an neu geschaffene Anteile oder eine neu geschaffene Mitgliedschaft einen Anspruch auf einen Anteil an dem Bilanzgewinn gewähren, sowie alle Besonderheiten in bezug auf diesen Anspruch;
 
-3.
+3. den Zeitpunkt, von dem an die Handlungen des übertragenden Unternehmens als für Rechnung jeder der übernehmenden Personen vorgenommen gelten;
 
-4.
+4. die genaue Beschreibung und Aufteilung der Gegenstände des Aktiv- und Passivvermögens des zu entflechtenden Unternehmens auf die verschiedenen Unternehmen oder Vermögensmassen. Soweit für die Übertragung von Gegenständen im Falle der Einzelrechtsnachfolge in den allgemeinen Vorschriften eine besondere Art der Bezeichnung bestimmt ist, sind diese Regelungen auch hier anzuwenden. Bei Grundstücken ist § 28 der Grundbuchordnung zu beachten. Im Übrigen kann auf Urkunden wie Bilanzen und Inventare Bezug genommen werden, deren Inhalt eine Zuweisung des einzelnen Gegenstands ermöglicht;
 
-5.
+5. die Ausgleichsforderung, Ausgleichsverbindlichkeit oder Garantien, die jeder einzelnen Vermögensmasse zugeordnet werden sollen.
 
 (5) Muß für die Zwecke der Rückgabe ein neues Unternehmen errichtet werden, so sind die für die jeweilige Rechtsform maßgeblichen Gründungsvorschriften entsprechend anzuwenden. Einer Gründungsprüfung bedarf es nicht; die Prüfungsaufgaben des Registergerichts obliegen insoweit der zuständigen Behörde. Die D-Markeröffnungsbilanz des zu entflechtenden Unternehmens ist entsprechend der Bildung der neuen Vermögensmassen aufzuteilen; sie gilt mit dem Wirksamwerden der Entflechtung im Sinne der Aufteilung als berichtigt.
 
@@ -253,13 +261,15 @@ c)
 
 (6) Die Absätze 1 bis 5 finden keine Anwendung auf Rückübertragungsansprüche nach § 6 oder wenn es sich um Verwendungen handelt, mit denen gegen die Beschränkungen des § 3 Abs. 3 verstoßen worden ist.
 
-(7) Der Berechtigte hat gegen den Verfügungsberechtigten, sofern nichts anderes vereinbart ist, keinen Anspruch auf Herausgabe der bis zur Rückübertragung des Eigentums gezogenen Nutzungen. Dies gilt nicht für Entgelte, die dem Verfügungsberechtigten ab dem 1. Juli 1994 aus einem Miet-, Pacht- oder sonstigen Nutzungsverhältnis zustehen. Der Herausgabeanspruch nach Satz 2 entsteht mit Bestandskraft des Bescheides über die Rückübertragung des Eigentums. Macht der Berechtigte den Anspruch geltend, so kann der bisherige Verfügungsberechtigte die seit dem 1. Juli 1994 entstandenen aufrechnen. § 16 Abs. 2 Satz 1 und 2 des Investitionsvorranggesetzes bleibt unberührt.
+(7) Der Berechtigte hat gegen den Verfügungsberechtigten, sofern nichts anderes vereinbart ist, keinen Anspruch auf Herausgabe der bis zur Rückübertragung des Eigentums gezogenen Nutzungen. Dies gilt nicht für Entgelte, die dem Verfügungsberechtigten ab dem 1. Juli 1994 aus einem Miet-, Pacht- oder sonstigen Nutzungsverhältnis zustehen. Der Herausgabeanspruch nach Satz 2 entsteht mit Bestandskraft des Bescheides über die Rückübertragung des Eigentums. Macht der Berechtigte den Anspruch geltend, so kann der bisherige Verfügungsberechtigte die seit dem 1. Juli 1994 entstandenen
 
-1.
+1. Betriebskosten im Sinne der Anlage 3 zu § 27 Abs. 1 der Zweiten Berechnungsverordnung in der jeweils geltenden Fassung, soweit ihm diese nicht von den Mietern, Pächtern, sonstigen Nutzungsberechtigten oder Dritten erstattet worden sind;
 
-2.
+2. Kosten auf Grund von Rechtsgeschäften zur Erhaltung des Vermögenswertes im Sinne des § 3 Abs. 3;
 
-3.
+3. Verwaltungskosten in Höhe der in § 26 Abs. 2 und 3 der Zweiten Berechnungsverordnung in der jeweils geltenden Fassung bezeichneten Höchstbeträge je Wohnung, gewerblich genutzte Einheit oder gewerblich genutzte Fläche; bei land- und forstwirtschaftlich genutzten Grundstücken in Höhe von 20 Deutsche Mark je Hektar und Jahr
+
+aufrechnen. § 16 Abs. 2 Satz 1 und 2 des Investitionsvorranggesetzes bleibt unberührt.
 
 (7a) Macht der Berechtigte den Anspruch nach Absatz 7 Satz 2 geltend, ist der nach Absatz 1 oder 2 geschuldete Betrag ab dem 9. Juli 1995 mit vier vom Hundert für das Jahr zu verzinsen, sofern nicht der Anspruch dem Entschädigungsfonds zusteht. Die Summe der Zinsbeträge ist auf die Höhe des nach Absatz 7 Satz 2 und 4 Erlangten beschränkt.
 
@@ -335,8 +345,7 @@ Wurden bewegliche Sachen verkauft und können sie nach § 3 Abs. 4 oder § 4 Abs
 
 Über Vermögenswerte, die Gegenstand der in § 1 Abs. 8 Buchstabe b bezeichneten Vereinbarungen sind, darf nur mit Zustimmung des Bundesamtes für zentrale Dienste und offene Vermögensfragen verfügt werden. Für Grundstücke, Gebäude und Grundpfandrechte gilt dies nur, wenn im Grundbuch ein Zustimmungsvorbehalt unter Angabe dieser Vorschrift eingetragen ist. Das Grundbuchamt trägt den Zustimmungsvorbehalt nur auf Ersuchen des Bundesamtes für zentrale Dienste und offene Vermögensfragen ein. Gegen das Ersuchen können der eingetragene Eigentümer oder seine Erben Widerspruch erheben, der nur darauf gestützt werden kann, dass die Voraussetzungen des Satzes 1 nicht vorliegen. In Fällen, in denen nach Artikel 3 Abs. 9 Satz 2 des Abkommens vom 13. Mai 1992 zwischen der Regierung der Bundesrepublik Deutschland und der Regierung der Vereinigten Staaten von Amerika über die Regelung bestimmter Vermögensansprüche in Verbindung mit Artikel 1 des Gesetzes zu diesem Abkommen vom 21. Dezember 1992 (BGBl. 1992 II S. 1222) der Rechtstitel auf den Bund übergeht und gleichzeitig die staatliche Verwaltung endet, gelten die vorstehenden Vorschriften entsprechend mit der Maßgabe, dass an die Stelle des Bundesamtes für zentrale Dienste und offene Vermögensfragen die für die Verwaltung des betreffenden Vermögensgegenstandes zuständige Bundesbehörde tritt.
 
-### § 12 — Staatlich verwaltete Unternehmen
-und Unternehmensbeteiligungen
+### § 12 — Staatlich verwaltete Unternehmen und Unternehmensbeteiligungen
 
 Die Modalitäten der Rückführung staatlich verwalteter Unternehmen und Unternehmensbeteiligungen richten sich nach § 6. Anstelle des Zeitpunktes der Enteignung gilt der Zeitpunkt der Inverwaltungnahme.
 
@@ -400,7 +409,27 @@ Durch die Rückübertragung von Grundstücken und Gebäuden oder die Aufhebung d
 
 (1) Bei der Rückübertragung von Eigentumsrechten an Grundstücken, die nicht nach § 6 erfolgt, hat der Berechtigte für die bei Überführung des Grundstücks in Volkseigentum untergegangenen dinglichen Rechte vorbehaltlich des Absatzes 7 einen in dem Bescheid über die Rückübertragung festzusetzenden Ablösebetrag zu hinterlegen. Der Ablösebetrag bestimmt sich nach der Summe der für die jeweiligen Rechte nach Maßgabe der Absätze 2 bis 5 zu bestimmenden und danach in Deutsche Mark umzurechnenden Einzelbeträge, die in dem Bescheid gesondert auszuweisen sind. Andere als die in den Absätzen 2 bis 4a genannten Rechte werden bei der Ermittlung des Ablösebetrages nicht berücksichtigt. Im Übrigen können auch solche Rechte unberücksichtigt bleiben, die nachweislich zwischen dem Berechtigten und dem Gläubiger einvernehmlich bereinigt sind.
 
-(2) Aufbauhypotheken und vergleichbare Grundpfandrechte zur Sicherung von Baukrediten, die durch den staatlichen Verwalter bestellt wurden, sind mit folgenden Abschlägen von dem zunächst auf Mark der Deutschen Demokratischen Republik umzurechnenden Nennbetrag des Grundpfandrechts zu berücksichtigen. Der Abschlag beträgt jährlich für ein Grundpfandrecht Als Einheit im Sinne des Satzes 2 gelten zum Zeitpunkt der Entscheidung in dem Gebäude vorhandene in sich abgeschlossene oder selbständig vermietbare Wohnungen oder Geschäftsräume. Von dem so ermittelten Betrag können diejenigen Tilgungsleistungen abgezogen werden, die unstreitig auf das Recht oder eine durch das Recht gesicherte Forderung erbracht worden sind. Soweit der Berechtigte nachweist, dass eine der Kreditaufnahme entsprechende Baumaßnahme an dem Grundstück nicht durchgeführt wurde, ist das Recht nicht zu berücksichtigen. Die Sätze 1 bis 5 gelten für sonstige Grundpfandrechte, die auf staatliche Veranlassung vor dem 8. Mai 1945 oder nach Eintritt des Eigentumsverlustes oder durch den staatlichen Verwalter bestellt wurden, entsprechend, es sei denn, das Grundpfandrecht diente der Sicherung einer Verpflichtung des Berechtigten, die keinen diskriminierenden oder sonst benachteiligenden Charakter hat.
+(2) Aufbauhypotheken und vergleichbare Grundpfandrechte zur Sicherung von Baukrediten, die durch den staatlichen Verwalter bestellt wurden, sind mit folgenden Abschlägen von dem zunächst auf Mark der Deutschen Demokratischen Republik umzurechnenden Nennbetrag des Grundpfandrechts zu berücksichtigen. Der Abschlag beträgt jährlich für ein Grundpfandrecht
+
+| 1. | bei Gebäuden mit ein oder zwei Einheiten |  |
+| --- | --- | --- |
+|  | bis zu 10.000 Mark der DDR | 4,0 vom Hundert, |
+|  | bis zu 30.000 Mark der DDR | 3,0 vom Hundert, |
+|  | über 30.000 Mark der DDR | 2,0 vom Hundert; |
+| 2. | bei Gebäuden mit drei oder vier Einheiten |  |
+|  | bis zu 10.000 Mark der DDR | 4,5 vom Hundert, |
+|  | bis zu 30.000 Mark der DDR | 3,5 vom Hundert, |
+|  | über 30.000 Mark der DDR | 2,5 vom Hundert; |
+| 3. | bei Gebäuden mit fünf bis acht Einheiten |  |
+|  | bis zu 20.000 Mark der DDR | 5,0 vom Hundert, |
+|  | bis zu 50.000 Mark der DDR | 4,0 vom Hundert, |
+|  | über 50.000 Mark der DDR | 2,5 vom Hundert; |
+| 4. | bei Gebäuden mit neun und mehr Einheiten |  |
+|  | bis zu 40.000 Mark der DDR | 5,0 vom Hundert, |
+|  | bis zu 80.000 Mark der DDR | 4,0 vom Hundert, |
+|  | über 80.000 Mark der DDR | 2,5 vom Hundert. |
+
+Als Einheit im Sinne des Satzes 2 gelten zum Zeitpunkt der Entscheidung in dem Gebäude vorhandene in sich abgeschlossene oder selbständig vermietbare Wohnungen oder Geschäftsräume. Von dem so ermittelten Betrag können diejenigen Tilgungsleistungen abgezogen werden, die unstreitig auf das Recht oder eine durch das Recht gesicherte Forderung erbracht worden sind. Soweit der Berechtigte nachweist, dass eine der Kreditaufnahme entsprechende Baumaßnahme an dem Grundstück nicht durchgeführt wurde, ist das Recht nicht zu berücksichtigen. Die Sätze 1 bis 5 gelten für sonstige Grundpfandrechte, die auf staatliche Veranlassung vor dem 8. Mai 1945 oder nach Eintritt des Eigentumsverlustes oder durch den staatlichen Verwalter bestellt wurden, entsprechend, es sei denn, das Grundpfandrecht diente der Sicherung einer Verpflichtung des Berechtigten, die keinen diskriminierenden oder sonst benachteiligenden Charakter hat.
 
 (3) Bei anderen als den in Absatz 2 genannten Grundpfandrechten ist zur Berechnung des Ablösebetrages von dem Nennbetrag des früheren Rechts auszugehen. Absatz 2 Satz 4 gilt entsprechend.
 
@@ -418,11 +447,11 @@ Durch die Rückübertragung von Grundstücken und Gebäuden oder die Aufhebung d
 
 Das Eigentum an dem Grundstück geht auf den Berechtigten über, wenn die Entscheidung über die Rückübertragung unanfechtbar geworden ist und
 
-1.
+1. der Ablösebetrag bei der Hinterlegungsstelle, in deren Bezirk das entscheidende Amt zur Regelung offener Vermögensfragen seinen Sitz hat, unter Verzicht auf die Rücknahme hinterlegt oder
 
-2.
+2. in den Fällen des § 18 Abs. 7 der Begünstigte befriedigt worden ist oder
 
-3.
+3. der Berechtigte für den Ablösebetrag Sicherheit nach den Vorschriften des 2. Abschnitts der Hypothekenablöseverordnung geleistet hat. § 34 Abs. 1 Satz 3 bis 6 gilt mit der Maßgabe entsprechend, dass die Behörde auch Sicherungshypotheken in Höhe der nach § 18 Abs. 1 Satz 2 auszuweisenden Einzelbeträge begründen kann, deren Rangfolge sich nach der ursprünglichen Rangfolge der einzelnen untergegangenen dinglichen Rechte zum Zeitpunkt der Schädigung richtet; daran können sich Sicherungshypotheken für Ansprüche nach § 7 Abs. 1 und § 7a Abs. 2 anschließen.
 
 ### § 18b — Herausgabe des Ablösebetrages
 
@@ -480,19 +509,21 @@ Bei Grundstücken, die nicht zurückübertragen werden können, weil Dritte an i
 
 ### § 22 — Durchführung der Regelung offener Vermögensfragen
 
-Die Vorschriften dieses Gesetzes sowie die Aufgaben in bezug auf den zu bildenden Entschädigungsfonds werden vorbehaltlich des § 29 Abs. 2 von den Ländern Mecklenburg-Vorpommern, Brandenburg, Sachsen, Sachsen-Anhalt, Thüringen und Berlin durchgeführt. Bei Entscheidungen über geschieht dies im Auftrag des Bundes. Für das Verfahren der Abführung von Verkaufserlösen nach § 11 Abs. 4 gilt Satz 2 entsprechend. Die Abwicklung von Vermögensangelegenheiten, die dem früheren Amt für den Rechtsschutz des Vermögens der Deutschen Demokratischen Republik übertragen waren, obliegt dem Bundesamt für zentrale Dienste und offene Vermögensfragen. Dazu gehören insbesondere ausländische Vermögenswerte außer Unternehmen und Betrieben, Gewinnkonten von 1972 verstaatlichten Unternehmen, an die Stelle von staatlich verwalteten Vermögenswerten getretene Einzelschuldbuchforderungen sowie in diesem Zusammenhang erbrachte Entschädigungsleistungen. Das Bundesamt entscheidet insoweit auch über einen etwaigen Widerspruch innerhalb des Verwaltungsverfahrens abschließend.
+Die Vorschriften dieses Gesetzes sowie die Aufgaben in bezug auf den zu bildenden Entschädigungsfonds werden vorbehaltlich des § 29 Abs. 2 von den Ländern Mecklenburg-Vorpommern, Brandenburg, Sachsen, Sachsen-Anhalt, Thüringen und Berlin durchgeführt. Bei Entscheidungen über
 
-1.
+1. die Entschädigung,
 
-2.
+2. (weggefallen)
 
-3.
+3. einen Schadensersatzanspruch nach § 13,
 
-4.
+4. Wertausgleichs- und Erstattungsansprüche nach den § 7, 7a und 14a,
 
-5.
+5. zu übernehmende Grundpfandrechte nach § 16 Abs. 5 bis 9, Ablösebeträge nach § 18 und Sicherheitsleistungen nach § 18a sowie
 
-6.
+6. die dem Entschädigungsfonds zustehenden Anteile bei der Erlösauskehr nach § 16 Abs. 1 des Investitionsvorranggesetzes
+
+geschieht dies im Auftrag des Bundes. Für das Verfahren der Abführung von Verkaufserlösen nach § 11 Abs. 4 gilt Satz 2 entsprechend. Die Abwicklung von Vermögensangelegenheiten, die dem früheren Amt für den Rechtsschutz des Vermögens der Deutschen Demokratischen Republik übertragen waren, obliegt dem Bundesamt für zentrale Dienste und offene Vermögensfragen. Dazu gehören insbesondere ausländische Vermögenswerte außer Unternehmen und Betrieben, Gewinnkonten von 1972 verstaatlichten Unternehmen, an die Stelle von staatlich verwalteten Vermögenswerten getretene Einzelschuldbuchforderungen sowie in diesem Zusammenhang erbrachte Entschädigungsleistungen. Das Bundesamt entscheidet insoweit auch über einen etwaigen Widerspruch innerhalb des Verwaltungsverfahrens abschließend.
 
 ### § 23 — Landesbehörden
 
@@ -504,7 +535,7 @@ Die Vorschriften dieses Gesetzes sowie die Aufgaben in bezug auf den zu bildende
 
 Für jeden Landkreis, jede kreisfreie Stadt und für Berlin wird ein Amt zur Regelung offener Vermögensfragen als untere Landesbehörde eingerichtet. Ein solches Amt kann auch für mehrere Kreise, kreisfreie Städte oder mit landesweiter Zuständigkeit gebildet werden. Die gilt auch dann, wenn die Aufgaben der unteren Landesbehörden nach § 28 Abs. 2 auf die Landkreise oder kreisfreien Städte übertragen wurden.
 
-> § 24 Satz 1 idF d. Bek. v. 9.2.2005 I 205: Sachsen - Abweichung durch § 1 Abs. 2 des Sächsischen Gesetzes zur Ausführung des Vermögensgesetzes (SächsAGVermG) v. 24.8.2000 SächsGVBl.  S. 360, zuletzt geändert durch Art. 6 G v. 29.1.2008, mWv 1.8.2008 (vgl. BGBl.  I 2011, 842)
+> § 24 Satz 1 idF d. Bek. v. 9.2.2005 I 205: Sachsen - Abweichung durch § 1 Abs. 2 des Sächsischen Gesetzes zur Ausführung des Vermögensgesetzes (SächsAGVermG) v. 24.8.2000 SächsGVBl. S. 360, zuletzt geändert durch Art. 6 G v. 29.1.2008, mWv 1.8.2008 (vgl. BGBl. I 2011, 842)
 
 ### § 25 — Landesamt zur Regelung offener Vermögensfragen
 
@@ -642,15 +673,17 @@ Für jeden Landkreis, jede kreisfreie Stadt und für Berlin wird ein Amt zur Reg
 
 ### § 34 — Eigentumsübergang, Grundbuchberichtigung und Löschung von Vermerken über die staatliche Verwaltung
 
-(1) Die Rechte an dem zurückübertragenen Vermögenswert gehen auf den Berechtigten über, wenn § 18a bleibt unberührt. Ist an den Berechtigten ein Grundstück oder Gebäude herauszugeben, so kann die Sicherheit auch durch eine vom Amt zur Regelung offener Vermögensfragen zu begründende Sicherungshypothek in Höhe des festgesetzten Betrages nebst vier Prozent Zinsen hieraus seit dem Tag der Unanfechtbarkeit der Entscheidung über die Rückübertragung des Eigentums an rangbereiter Stelle erbracht werden, wenn nicht der Berechtigte zuvor Sicherheit auf andere Weise leistet. Die Sicherungshypothek kann mit einer Frist von drei Monaten ab Bestandskraft der Entscheidung über den Zahlungsanspruch gekündigt werden. Die Kündigung durch den Entschädigungsfonds erfolgt durch Bescheid. Aus dem Bescheid findet nach Ablauf der Frist die Zwangsvollstreckung in das Grundstück nach den Vorschriften des Achten Buches der Zivilprozessordnung statt. Satz 1 gilt für die Begründung von dinglichen Rechten entsprechend. Ist die Entscheidung für sofort vollziehbar erklärt worden, so gilt die Eintragung eines Widerspruchs oder einer Vormerkung als bewilligt. Der Widerspruch oder die Vormerkung erlischt, wenn die Entscheidung unanfechtbar geworden ist.
+(1) Die Rechte an dem zurückübertragenen Vermögenswert gehen auf den Berechtigten über, wenn
 
-1.
+1. die Entscheidung über die Rückübertragung unanfechtbar geworden ist und
 
-2.
+2. der Berechtigte die nach den §§ 7 und 7a festgesetzten Zahlungsansprüche erfüllt oder
 
-3.
+3. hierfür Sicherheit nach den Vorschriften des 2. Abschnitts der Hypothekenablöseverordnung geleistet sowie
 
-4.
+4. die nach § 349 Abs. 3a oder 3b des Lastenausgleichsgesetzes festgesetzte Sicherheit erbracht hat.
+
+§ 18a bleibt unberührt. Ist an den Berechtigten ein Grundstück oder Gebäude herauszugeben, so kann die Sicherheit auch durch eine vom Amt zur Regelung offener Vermögensfragen zu begründende Sicherungshypothek in Höhe des festgesetzten Betrages nebst vier Prozent Zinsen hieraus seit dem Tag der Unanfechtbarkeit der Entscheidung über die Rückübertragung des Eigentums an rangbereiter Stelle erbracht werden, wenn nicht der Berechtigte zuvor Sicherheit auf andere Weise leistet. Die Sicherungshypothek kann mit einer Frist von drei Monaten ab Bestandskraft der Entscheidung über den Zahlungsanspruch gekündigt werden. Die Kündigung durch den Entschädigungsfonds erfolgt durch Bescheid. Aus dem Bescheid findet nach Ablauf der Frist die Zwangsvollstreckung in das Grundstück nach den Vorschriften des Achten Buches der Zivilprozessordnung statt. Satz 1 gilt für die Begründung von dinglichen Rechten entsprechend. Ist die Entscheidung für sofort vollziehbar erklärt worden, so gilt die Eintragung eines Widerspruchs oder einer Vormerkung als bewilligt. Der Widerspruch oder die Vormerkung erlischt, wenn die Entscheidung unanfechtbar geworden ist.
 
 (2) Bei der Rückübertragung von Eigentums- und sonstigen dinglichen Rechten an Grundstücken und Gebäuden sowie bei der Aufhebung der staatlichen Verwaltung ersucht die Behörde das Grundbuchamt um die erforderlichen Berichtigungen des Grundbuches. Dies gilt auch für die in § 1287 Satz 2 des Bürgerlichen Gesetzbuchs bezeichnete Sicherungshypothek. Gleichzeitig ersucht die Behörde das Grundbuchamt um Löschung des Anmeldevermerks nach § 30b Absatz 1. Gebühren für das Grundbuchverfahren in den durch dieses Gesetz vorgesehenen Fällen werden nicht erhoben.
 

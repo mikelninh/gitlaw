@@ -44,7 +44,13 @@ Im Sinne dieser Verordnung ist
 
 9. „Nachtdienst“ ein Dienst, der zwischen 20 und 6 Uhr zu leisten ist,
 
-10. „Reisezeit“ die Zeit ohne Wartezeit, die die Soldatin oder der Soldat benötigt für den Weg zwischen a)der Wohnung oder der Dienststätte und der Stelle des auswärtigen Dienstgeschäfts oder der auswärtigen Unterkunft,b)der Stelle des auswärtigen Dienstgeschäfts oder der auswärtigen Unterkunft und der Stelle eines weiteren auswärtigen Dienstgeschäfts oder einer weiteren auswärtigen Unterkunft,c)der Stelle des letzten auswärtigen Dienstgeschäfts oder der letzten auswärtigen Unterkunft und der Wohnung oder Dienststätte, der Wohnung oder der Dienststätte und der Stelle des auswärtigen Dienstgeschäfts oder der auswärtigen Unterkunft, der Stelle des auswärtigen Dienstgeschäfts oder der auswärtigen Unterkunft und der Stelle eines weiteren auswärtigen Dienstgeschäfts oder einer weiteren auswärtigen Unterkunft, der Stelle des letzten auswärtigen Dienstgeschäfts oder der letzten auswärtigen Unterkunft und der Wohnung oder Dienststätte,
+10. „Reisezeit“ die Zeit ohne Wartezeit, die die Soldatin oder der Soldat benötigt für den Weg zwischen
+
+a) der Wohnung oder der Dienststätte und der Stelle des auswärtigen Dienstgeschäfts oder der auswärtigen Unterkunft,
+
+b) der Stelle des auswärtigen Dienstgeschäfts oder der auswärtigen Unterkunft und der Stelle eines weiteren auswärtigen Dienstgeschäfts oder einer weiteren auswärtigen Unterkunft,
+
+c) der Stelle des letzten auswärtigen Dienstgeschäfts oder der letzten auswärtigen Unterkunft und der Wohnung oder Dienststätte,
 
 11. „Rufbereitschaft“ die Zeit, in der die Soldatin oder der Soldat verpflichtet ist, sich außerhalb des Arbeitsplatzes bereitzuhalten, um bei Bedarf sofort zur Dienstleistung abgerufen werden zu können,
 
@@ -54,7 +60,13 @@ Im Sinne dieser Verordnung ist
 
 14. „Schichtdienst“ der Dienst nach einem Schichtplan, der den regelmäßigen Wechsel der täglichen Arbeitszeit der Soldatin oder des Soldaten in Zeitabschnitten von längstens drei Monaten festlegt,
 
-15. „Wartezeit“ eine während einer Dienstreise anfallende Zeit ohne Dienstleistung zwischen a)der Ankunft und dem Beginn der dienstlichen Tätigkeit,b)dem Ende der dienstlichen Tätigkeit an einem Tag und dem Beginn der dienstlichen Tätigkeit an einem anderen Tag,c)dem Ende der dienstlichen Tätigkeit und der Abreise, der Ankunft und dem Beginn der dienstlichen Tätigkeit, dem Ende der dienstlichen Tätigkeit an einem Tag und dem Beginn der dienstlichen Tätigkeit an einem anderen Tag, dem Ende der dienstlichen Tätigkeit und der Abreise,
+15. „Wartezeit“ eine während einer Dienstreise anfallende Zeit ohne Dienstleistung zwischen
+
+a) der Ankunft und dem Beginn der dienstlichen Tätigkeit,
+
+b) dem Ende der dienstlichen Tätigkeit an einem Tag und dem Beginn der dienstlichen Tätigkeit an einem anderen Tag,
+
+c) dem Ende der dienstlichen Tätigkeit und der Abreise,
 
 16. „Zeit der Regeneration“ eine Phase einer Erholung nach einer Belastungssituation, in der die Soldatin oder der Soldat zu keiner konkreten Dienstverrichtung eingeteilt ist, aber lageabhängig jederzeit wieder beansprucht werden kann.
 
@@ -94,7 +106,17 @@ Arbeitszeit ist insbesondere nicht:
 
 1. schwerbehinderte Soldatinnen und schwerbehinderte Soldaten sowie
 
-2. Soldatinnen und Soldaten, a)die für ein Kind unter zwölf Jahren Kindergeld erhalten oderb)die eine nahe Angehörige oder einen nahen Angehörigen nach § 7 Absatz 3 des Pflegezeitgesetzes in ihrem eigenen Haushalt oder im eigenen Haushalt der oder des nahen Angehörigen tatsächlich betreuen oder pflegen, die oder der aa)pflegebedürftig ist und die Pflegebedürftigkeit nach § 18 des Elften Buches Sozialgesetzbuch durch eine Bescheinigung der Pflegekasse, des Medizinischen Dienstes, der Krankenversicherung, nach einer entsprechenden Bescheinigung einer privaten Pflegeversicherung oder nach einem ärztlichen Gutachten festgestellt worden ist, oderbb)an einer durch ein ärztliches Zeugnis nachgewiesenen Erkrankung nach § 3 Absatz 6 Satz 1 des Pflegezeitgesetzes leidet. die für ein Kind unter zwölf Jahren Kindergeld erhalten oder die eine nahe Angehörige oder einen nahen Angehörigen nach § 7 Absatz 3 des Pflegezeitgesetzes in ihrem eigenen Haushalt oder im eigenen Haushalt der oder des nahen Angehörigen tatsächlich betreuen oder pflegen, die oder der aa)pflegebedürftig ist und die Pflegebedürftigkeit nach § 18 des Elften Buches Sozialgesetzbuch durch eine Bescheinigung der Pflegekasse, des Medizinischen Dienstes, der Krankenversicherung, nach einer entsprechenden Bescheinigung einer privaten Pflegeversicherung oder nach einem ärztlichen Gutachten festgestellt worden ist, oderbb)an einer durch ein ärztliches Zeugnis nachgewiesenen Erkrankung nach § 3 Absatz 6 Satz 1 des Pflegezeitgesetzes leidet. pflegebedürftig ist und die Pflegebedürftigkeit nach § 18 des Elften Buches Sozialgesetzbuch durch eine Bescheinigung der Pflegekasse, des Medizinischen Dienstes, der Krankenversicherung, nach einer entsprechenden Bescheinigung einer privaten Pflegeversicherung oder nach einem ärztlichen Gutachten festgestellt worden ist, oder an einer durch ein ärztliches Zeugnis nachgewiesenen Erkrankung nach § 3 Absatz 6 Satz 1 des Pflegezeitgesetzes leidet.
+2. Soldatinnen und Soldaten,
+
+a) die für ein Kind unter zwölf Jahren Kindergeld erhalten oder
+
+b) die eine nahe Angehörige oder einen nahen Angehörigen nach § 7 Absatz 3 des Pflegezeitgesetzes in ihrem eigenen Haushalt oder im eigenen Haushalt der oder des nahen Angehörigen tatsächlich betreuen oder pflegen, die oder der
+
+aa) pflegebedürftig ist und die Pflegebedürftigkeit nach § 18 des Elften Buches Sozialgesetzbuch durch eine Bescheinigung der Pflegekasse, des Medizinischen Dienstes, der Krankenversicherung, nach einer entsprechenden Bescheinigung einer privaten Pflegeversicherung oder nach einem ärztlichen Gutachten festgestellt worden ist, oder
+
+bb) an einer durch ein ärztliches Zeugnis nachgewiesenen Erkrankung nach § 3 Absatz 6 Satz 1 des Pflegezeitgesetzes leidet.
+
+Die Verkürzung beginnt mit Beginn des Monats der Antragstellung, sofern die Voraussetzungen vorliegen. Sie endet mit Ablauf des Monats, in dem die Voraussetzungen nicht mehr vorliegen. § 116 Absatz 1 des Neunten Buches Sozialgesetzbuch ist anwendbar. Die Soldatinnen und Soldaten sind verpflichtet, jede Änderung unverzüglich anzuzeigen und auf Verlangen entsprechende Nachweise zu erbringen. Bei Teilzeitbeschäftigung wird die regelmäßige wöchentliche Arbeitszeit entsprechend dem Umfang der bewilligten Teilzeitbeschäftigung verkürzt.
 
 (2) Bei Vollzeitbeschäftigung sowie bei Teilzeitbeschäftigung wird die regelmäßige wöchentliche Arbeitszeit in der Regel auf Montag bis Freitag verteilt. Aus dienstlichen Gründen kann hiervon abgewichen werden. Eine individuelle Verteilung der regelmäßigen wöchentlichen Arbeitszeit auf Montag bis Freitag kann auf Antrag genehmigt werden, soweit dienstliche Gründe nicht entgegenstehen.
 
@@ -110,9 +132,15 @@ Arbeitszeit ist insbesondere nicht:
 
 (2) Für Soldatinnen und Soldaten
 
-1. dürfen die in Absatz 1 Satz 1 genannten Tätigkeitena)zusammenhängend längstens für 168 Stunden angeordnet werden undb)an insgesamt höchstens 70 Tagen im Kalenderjahr angeordnet werden und zusammenhängend längstens für 168 Stunden angeordnet werden und an insgesamt höchstens 70 Tagen im Kalenderjahr angeordnet werden und
+1. dürfen die in Absatz 1 Satz 1 genannten Tätigkeiten
+
+a) zusammenhängend längstens für 168 Stunden angeordnet werden und
+
+b) an insgesamt höchstens 70 Tagen im Kalenderjahr angeordnet werden und
 
 2. darf Mehrarbeit ausschließlich für die in Absatz 1 Satz 1 genannten Tätigkeiten angeordnet werden, wenn die durchschnittliche wöchentliche Arbeitszeit der Soldatinnen und Soldaten zum Zeitpunkt der Mehrarbeit über 48 Stunden liegt.
+
+Wenn nicht voraussehbare und vom Dienstherrn nicht zu vertretende Umstände es erfordern, darf die Höchstgrenze von zusammenhängend 168 Stunden ausnahmsweise um bis zu zwölf Stunden überschritten werden.
 
 (3) Das Kommando Luftwaffe und das Marinekommando übermitteln dem Bundesministerium der Verteidigung im Januar und Juli eines jeden Jahres eine Liste der Soldatinnen und Soldaten, die im Berichtszeitraum die in Absatz 1 Satz 1 genannten Tätigkeiten ausgeübt haben und deren höchstzulässige durchschnittliche wöchentliche Arbeitszeit mehr als 48 Stunden betragen hat. Berichtszeitraum ist jeweils das vorangegangene Halbjahr. Zu jeder Soldatin und zu jedem Soldaten sind anzugeben:
 
@@ -120,7 +148,11 @@ Arbeitszeit ist insbesondere nicht:
 
 2. die Zahl der Tage, an denen eine der in Absatz 1 Satz 1 genannten Tätigkeiten ausgeübt worden ist, und
 
-3. die durchschnittliche wöchentliche Arbeitszeita)am letzten Tag jedes Kalendervierteljahres sowieb)am ersten und letzten Tag der ununterbrochenen Geltung der höchstzulässigen Arbeitszeit von 54 Stunden, wenn der Tag in den Berichtszeitraum fällt. am letzten Tag jedes Kalendervierteljahres sowie am ersten und letzten Tag der ununterbrochenen Geltung der höchstzulässigen Arbeitszeit von 54 Stunden, wenn der Tag in den Berichtszeitraum fällt.
+3. die durchschnittliche wöchentliche Arbeitszeit
+
+a) am letzten Tag jedes Kalendervierteljahres sowie
+
+b) am ersten und letzten Tag der ununterbrochenen Geltung der höchstzulässigen Arbeitszeit von 54 Stunden, wenn der Tag in den Berichtszeitraum fällt.
 
 ### § 6 — Regelmäßige tägliche Arbeitszeit
 
@@ -130,7 +162,25 @@ Arbeitszeit ist insbesondere nicht:
 
 2. außergewöhnlichen Ereignissen sowie im Zusammenhang mit Unfällen, die zu einem übermäßigen, nicht vorhersehbaren Arbeitsanfall führen,
 
-3. Tätigkeiten, in denen die Kontinuität des Dienstes gewährleistet sein muss, insbesondere in folgenden Bereichen: a)Grund- und Basisausbildung,b)Dienstposten- und Laufbahnausbildung,c)eintägige Ausbildungs- und Übungsvorhaben im Rahmen der Einsatzausbildung,d)militärische Flugsicherung,e)Pflege- oder Behandlungsdienste in kurativen Sanitätseinrichtungen und im Rahmen von Rettungsdiensten,f)Betrieb von Flughäfen oder Häfen, einschließlich Brandabwehr,g)eintägige Seefahrten seegehender Einheiten der Marine,h)Durchführung von Langstreckenflügen durch Luftfahrzeugbesatzungen undi)Vorbereitung und Durchführung von Veranstaltungen mit erheblichem Öffentlichkeitsinteresse. Grund- und Basisausbildung, Dienstposten- und Laufbahnausbildung, eintägige Ausbildungs- und Übungsvorhaben im Rahmen der Einsatzausbildung, militärische Flugsicherung, Pflege- oder Behandlungsdienste in kurativen Sanitätseinrichtungen und im Rahmen von Rettungsdiensten, Betrieb von Flughäfen oder Häfen, einschließlich Brandabwehr, eintägige Seefahrten seegehender Einheiten der Marine, Durchführung von Langstreckenflügen durch Luftfahrzeugbesatzungen und Vorbereitung und Durchführung von Veranstaltungen mit erheblichem Öffentlichkeitsinteresse.
+3. Tätigkeiten, in denen die Kontinuität des Dienstes gewährleistet sein muss, insbesondere in folgenden Bereichen:
+
+a) Grund- und Basisausbildung,
+
+b) Dienstposten- und Laufbahnausbildung,
+
+c) eintägige Ausbildungs- und Übungsvorhaben im Rahmen der Einsatzausbildung,
+
+d) militärische Flugsicherung,
+
+e) Pflege- oder Behandlungsdienste in kurativen Sanitätseinrichtungen und im Rahmen von Rettungsdiensten,
+
+f) Betrieb von Flughäfen oder Häfen, einschließlich Brandabwehr,
+
+g) eintägige Seefahrten seegehender Einheiten der Marine,
+
+h) Durchführung von Langstreckenflügen durch Luftfahrzeugbesatzungen und
+
+i) Vorbereitung und Durchführung von Veranstaltungen mit erheblichem Öffentlichkeitsinteresse.
 
 (2) Bei Teilzeitbeschäftigung ist die regelmäßige tägliche Arbeitszeit innerhalb der Grenzen nach Absatz 1 individuell festzulegen.
 
@@ -143,6 +193,8 @@ Arbeitszeit ist insbesondere nicht:
 (3) Pro 24-Stunden-Zeitraum ist eine Mindestruhezeit von 11 zusammenhängenden Stunden zu gewähren. Pro 7-Tage-Zeitraum ist zusätzlich eine Mindestruhezeit von 24 zusammenhängenden Stunden zu gewähren. Die zusätzliche Mindestruhezeit nach Satz 2 kann ausnahmsweise innerhalb eines Bezugszeitraums von 14 Tagen verschoben werden.
 
 (4) Von den Absätzen 1 und 3 kann in entsprechender Anwendung des § 6 Absatz 1 Satz 3 abgewichen werden.
+
+§ 7 dient der Umsetzung der Richtlinie 2003/88/EG des Europäischen Parlaments und des Rates vom 4. November 2003 über bestimmte Aspekte der Arbeitszeitgestaltung (ABl. L 299 vom 18.11.2003, S. 9).
 
 ### § 8 — Dienstfreie Tage
 
@@ -221,6 +273,8 @@ Soldatinnen oder Soldaten kann gestattet werden, den Dienst an einem anderen Ort
 1. Zeitguthaben bis zu 40 Stunden und
 
 2. Zeitschulden in voller Höhe.
+
+Vor einer Versetzung ist das Gleitzeitkonto grundsätzlich auszugleichen.
 
 (5) Bei automatisierter Zeiterfassung können Soldatinnen und Soldaten bis zu zwölf Gleittage in Anspruch nehmen. Wenn es dienstlichen Belangen förderlich ist oder wenn es nach den dienstlichen Verhältnissen zweckmäßig ist, können bis zu 24 Gleittage zugelassen werden. Ist eine Kernarbeitszeit festgelegt, können auch halbe Gleittage zugelassen werden. Gleittage bedürfen der Zustimmung der oder des Vorgesetzten.
 
@@ -318,6 +372,8 @@ Soldatinnen oder Soldaten kann gestattet werden, den Dienst an einem anderen Ort
 
 5. die Leiterinnen und Leiter der Organisationsbereiche.
 
+Bei den in § 30c Absatz 4 Nummer 1 Buchstabe f und g des Soldatengesetzes genannten Tätigkeiten trifft die Anordnung die Inspekteurin oder der Inspekteur der Luftwaffe. Die zuständigen Personen können die Anordnungsbefugnis einer ihnen unterstellten Person übertragen.
+
 (2) Geleisteter Dienst bei Tätigkeiten nach § 30c Absatz 4 des Soldatengesetzes ist einschließlich seiner Anordnung und seines Ausgleichs zu erfassen. Die hierbei erhobenen Daten sind nach Ablauf des Jahres, in dem der Dienst geleistet worden ist, fünf Jahre aufzubewahren und anschließend zu löschen.
 
 ### § 22 — Umgang mit besonderen zeitlichen Belastungen
@@ -347,3 +403,96 @@ Die Vorgesetzten sollen unter Berücksichtigung der militärischen Lage die beso
 > (+++ § 23 Abs. 3: Das Textende wurde abweichend vom Bundesgesetzblatt mit einem Punkt versehen +++)
 
 ### Anlage — (zu § 1 Absatz 2)
+
+(Fundstelle: BGBl. 2025 Nr. 78, S. 4 - 6)
+
+| Nr. | Internationale oder supranationale militärische Stelle | Staat (Kurzform) |
+| --- | --- | --- |
+| 1 | 4th Psychological Operation (Airborne) | Vereinigte Staaten |
+| 2 | Air Operations Coordination Centre Headquarters NATO Rapid Deployable Corps | Türkei |
+| 3 | Air Operations Coordination Centre Multi National Corps Northeast | Polen |
+| 4 | BALTIC Defense College | Estland |
+| 5 | BICES Group Executive | Belgien |
+| 6 | Canadian Forces College | Kanada |
+| 7 | Centre de Formation à l´Appui Aérien Nancy-Ochey | Frankreich |
+| 8 | Centre of Excellence Counter Improvised Explosive Devices | Spanien |
+| 9 | Chemical, Biological, Radiological and Nuclear Centre of Excellence | Tschechien |
+| 10 | Civil-Military Cooperation Centre of Excellence | Niederlande |
+| 11 | Combined Air Operations Centre Torrejon | Spanien |
+| 12 | Combined Joint Operations from the Sea Centre of Excellence | Vereinigte Staaten |
+| 13 | Commander Strike Force Training Atlantic USA | Vereinigte Staaten |
+| 14 | Deployable Air Command and Control Centre Poggio Renatico | Italien |
+| 15 | Deputy Commanding Officer United States Army John F. Kennedy Special Warfare Centre and School | Vereinigte Staaten |
+| 16 | Escadron de Transport Évreux | Frankreich |
+| 17 | EUROCONTROL | Belgien |
+| 18 | European Air Group | Großbritannien |
+| 19 | European Air Transport Command | Niederlande |
+| 20 | European Centre of Excellence for Countering Hybrid Threats | Finnland |
+| 21 | European Commission - Directorate-General for Defence Industry and Space | Belgien |
+| 22 | European Defence Agency | Belgien |
+| 23 | European External Action Service | Belgien |
+| 24 | European Union Military Staff | Belgien |
+| 25 | Headquarters Department of the Army | Vereinigte Staaten |
+| 26 | Headquarters Joint Logistic Support Group Brunssum | Niederlande |
+| 27 | Headquarters Joint Support and Enabling Command | Deutschland |
+| 28 | Headquarters Supreme Allied Command Transformation | Vereinigte Staaten |
+| 29 | Internationales Zentrum für Humanitäres Minenräumen | Schweiz |
+| 30 | Joint Air Power Competence Centre | Deutschland |
+| 31 | Joint Allied Lessons Learned Centre | Portugal |
+| 32 | Joint Deployable Exploitation and Analysis Laboratority | Niederlande |
+| 33 | Joint Electronic Warfare Core Staff | Großbritannien |
+| 34 | Joint Force Command Naples | Italien |
+| 35 | Joint Force Command Norfolk | Vereinigte Staaten |
+| 36 | Joint Forces Training Centre | Polen |
+| 37 | Joint Warfare Centre | Norwegen |
+| 38 | Land Command Headquarters Izmir | Türkei |
+| 39 | Land Warfare Center Amersfoort | Niederlande |
+| 40 | Maritime Command Headquarters Northwood | Großbritannien |
+| 41 | Ministery of Defense | Litauen |
+| 42 | Ministery of Defense | Niederlande |
+| 43 | Movement Coordination Centre Europe | Niederlande |
+| 44 | Multinational Multirole Tanker Transport Fleet | Niederlande |
+| 45 | National Defense Headquarters | Kanada |
+| 46 | NATO Airborne Early Warning and Control Force | Deutschland |
+| 47 | NATO Allied Joint Force Command Brunssum | Niederlande |
+| 48 | NATO Centre of Excellence for Military Medicine | Ungarn |
+| 49 | NATO Communications and Information Agency Lissabon | Portugal |
+| 50 | NATO Communications and Information Agency Brüssel | Belgien |
+| 51 | NATO Communications and Information Agency Brunssum | Niederlande |
+| 52 | NATO Communications and Information Agency Norfolk | Vereinigte Staaten |
+| 53 | NATO Communications and Information Agency Ramstein | Deutschland |
+| 54 | NATO Communications and Information Agency The Hague | Niederlande |
+| 55 | NATO Communications and Information Agency Uedem | Deutschland |
+| 56 | NATO Defence College | Italien |
+| 57 | NATO Force Integration Unit | Estland |
+| 58 | NATO Force Integration Unit | Ungarn |
+| 59 | NATO Force Integration Unit | Litauen |
+| 60 | NATO Force Integration Unit | Lettland |
+| 61 | NATO Force Integration Unit | Polen |
+| 62 | NATO Force Integration Unit | Slowakei |
+| 63 | NATO Intelligence Fusion Centre Molesworth | Großbritannien |
+| 64 | NATO Intelligence, Surveillance & Reconnaissance Force | Italien |
+| 65 | NATO International Military Staff | Belgien |
+| 66 | NATO International Staff | Belgien |
+| 67 | NATO Special Operations Headquarters | Belgien |
+| 68 | NATO Strategic Communications Centre of Excellence | Lettland |
+| 69 | Naval Postgraduate School | Vereinigte Staaten |
+| 70 | Commando Landstrijdkrachten | Niederlande |
+| 71 | Office of the Assistant Secretary of Defense for Health Affairs | Vereinigte Staaten |
+| 72 | Organisation für Sicherheit und Zusammenarbeit in Europa | Österreich |
+| 73 | Special Operations Command | Vereinigte Staaten |
+| 74 | Strategic Airlift Coordination Center | Niederlande |
+| 75 | Strike Forces NATO Headquarters | Portugal |
+| 76 | Supreme Headquarters Allied Powers Europe | Belgien |
+| 77 | Tactical Leadership Programme | Spanien |
+| 78 | U.S. Army Cyber Center of Excellence | Vereinigte Staaten |
+| 79 | U.S. Army Maneuver Support Center of Excellence, Fort Leonard Wood, MO | Vereinigte Staaten |
+| 80 | U.S. Army War College | Vereinigte Staaten |
+| 81 | United States Air Force Academy | Vereinigte Staaten |
+| 82 | UNITED STATES Army Sergeants Major Academy | Vereinigte Staaten |
+| 83 | UNITED STATES Military Academy | Vereinigte Staaten |
+| 84 | UNITED STATES OF AMERICA Combined Arms Center | Vereinigte Staaten |
+| 85 | US Central Command | Vereinigte Staaten |
+| 86 | US Naval War College Newport Senior Enlisted Academy Newport | Vereinigte Staaten |
+| 87 | US-ARMY Combined Arms Center | Vereinigte Staaten |
+| 88 | Zentrum für Sicherheitspolitik | Schweiz |

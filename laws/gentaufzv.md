@@ -2,7 +2,8 @@
 
 **Abkürzung:** GenTAufzV
 **Ausfertigungsdatum:** 1990-10-24
-**Stand:** Neugefasst durch Bek. v. 4.11.1996 I 1644;
+**Stand:** Zuletzt geändert durch Art. 3 V v. 28.4.2008 I 766
+**Hinweis:** Neugefasst durch Bek. v. 4.11.1996 I 1644;
 
 ---
 
@@ -28,7 +29,15 @@ Wer gentechnische Arbeiten oder Freisetzungen durchführt, hat nach Maßgabe die
 
 7. Zeitpunkt des Beginns sowie des Abschlusses der gentechnischen Arbeiten,
 
-8. Art der Ausgangsorganismen und der Ausgangsstoffe:a)Organismen als Spender der genetischen Information,b)Reinigungsgrad der Nukleinsäuren,c)Vektor, soweit benutzt,d)Merkmale des Empfängerorganismus, soweit sie für die Sicherheitsbeurteilung der gentechnischen Arbeiten von Bedeutung sind, Organismen als Spender der genetischen Information, Reinigungsgrad der Nukleinsäuren, Vektor, soweit benutzt, Merkmale des Empfängerorganismus, soweit sie für die Sicherheitsbeurteilung der gentechnischen Arbeiten von Bedeutung sind,
+8. Art der Ausgangsorganismen und der Ausgangsstoffe:
+
+a) Organismen als Spender der genetischen Information,
+
+b) Reinigungsgrad der Nukleinsäuren,
+
+c) Vektor, soweit benutzt,
+
+d) Merkmale des Empfängerorganismus, soweit sie für die Sicherheitsbeurteilung der gentechnischen Arbeiten von Bedeutung sind,
 
 9. für die Sicherheitsstufe bedeutsame Merkmale des gentechnisch veränderten Organismus,
 
@@ -37,6 +46,8 @@ Wer gentechnische Arbeiten oder Freisetzungen durchführt, hat nach Maßgabe die
 11. jedes Vorkommnis, das nicht dem erwarteten Verlauf der gentechnischen Arbeiten entspricht und bei dem der Verdacht einer Gefährdung der in § 1 Nr. 1 des Gentechnikgesetzes bezeichneten Rechtsgüter nicht auszuschließen ist,
 
 12. Informationen über die Abfall- und Abwasserentsorgung.
+
+Die Aufzeichnungen müssen ferner die Angaben über die Risikobewertung nach § 6 Abs. 1 Satz 1 des Gentechnikgesetzes enthalten. Diese Risikobewertung muß nach Maßgabe der in Anhang I zur Gentechnik-Sicherheitsverordnung festgelegten Kriterien erfolgen.
 
 (2) Bei gentechnischen Arbeiten im Laborbereich sind zusätzlich aufzuzeichnen:
 
@@ -100,8 +111,7 @@ Wer gentechnische Arbeiten oder Freisetzungen durchführt, hat nach Maßgabe die
 
 (3) Die Aufzeichnungen sind vom Betreiber, dem von ihm beauftragten Projektleiter oder einer von diesem bestimmten Person zu unterschreiben. Erfolgen Führung und Aufbewahrung nach Absatz 2, ist sicherzustellen, daß die eindeutige Zuordnung zu dem Verantwortlichen gewährleistet ist.
 
-### § 4 — Aufzeichnungs- und Vorlagepflichtiger,
-Aufbewahrungsfrist
+### § 4 — Aufzeichnungs- und Vorlagepflichtiger, Aufbewahrungsfrist
 
 (1) Der Betreiber hat die Aufzeichnungen der zuständigen Behörde auf ihr Ersuchen vorzulegen. Er hat die Aufzeichnungen aufzubewahren; die Aufbewahrungsfristen betragen
 
@@ -110,6 +120,8 @@ Aufbewahrungsfrist
 2. dreißig Jahre bei gentechnischen Arbeiten der Sicherheitsstufen 2 bis 4 und
 
 3. dreißig Jahre bei Freisetzungen,
+
+jeweils nach Beendigung der gentechnischen Arbeiten oder der Freisetzungen.
 
 (2) Der Betreiber kann den Projektleiter mit der Führung der Aufzeichnungen beauftragen.
 

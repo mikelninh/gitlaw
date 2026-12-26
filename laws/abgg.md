@@ -1,21 +1,19 @@
-# Gesetz über die Rechtsverhältnisse der Mitglieder des Deutschen
-Bundestages
+# Gesetz über die Rechtsverhältnisse der Mitglieder des Deutschen Bundestages
 
 **Abkürzung:** AbgG
 **Ausfertigungsdatum:** 1977-02-18
-**Stand:** Neugefasst durch Bek. v. 21.2.1996 I 326;
+**Stand:** zuletzt geändert durch Art. 2 G v. 16.7.2026 I Nr. 211
+**Hinweis:** Neugefasst durch Bek. v. 21.2.1996 I 326;
 
 ---
 
-## Erster Abschnitt: Erwerb und Verlust der
-Mitgliedschaft im Bundestag
+## Erster Abschnitt: Erwerb und Verlust der Mitgliedschaft im Bundestag
 
 ### § 1 — Erwerb und Verlust der Mitgliedschaft im Bundestag
 
 Erwerb und Verlust der Mitgliedschaft im Bundestag regeln sich nach den Vorschriften des Bundeswahlgesetzes.
 
-## Zweiter Abschnitt: Mitgliedschaft im Bundestag
-und Beruf
+## Zweiter Abschnitt: Mitgliedschaft im Bundestag und Beruf
 
 ### § 2 — Schutz der freien Mandatsausübung
 
@@ -35,8 +33,7 @@ Einem Bewerber um einen Sitz im Bundestag ist zur Vorbereitung seiner Wahl inner
 
 (2) Im Rahmen einer bestehenden betrieblichen oder überbetrieblichen Altersversorgung wird die Anrechnung nach Absatz 1 nur im Hinblick auf die Erfüllung der Unverfallbarkeitsfristen des § 1 des Gesetzes zur Verbesserung der betrieblichen Altersversorgung vorgenommen.
 
-## Dritter Abschnitt: Rechtsstellung der in den
-Bundestag gewählten Angehörigen des öffentlichen Dienstes
+## Dritter Abschnitt: Rechtsstellung der in den Bundestag gewählten Angehörigen des öffentlichen Dienstes
 
 ### § 5 — Ruhen der Rechte und Pflichten aus einem öffentlich-rechtlichen Dienstverhältnis
 
@@ -64,8 +61,7 @@ Bundestag gewählten Angehörigen des öffentlichen Dienstes
 
 (5) Nach Beendigung der Mitgliedschaft im Bundestag ist die Zeit der Mitgliedschaft auf Dienst- und Beschäftigungszeiten bei Arbeitnehmern des öffentlichen Dienstes anzurechnen; im Rahmen einer bestehenden zusätzlichen Alters- und Hinterbliebenenversorgung gilt dies nur im Hinblick auf Vorschriften, die die Anwartschaft oder den Anspruch dem Grunde nach regeln.
 
-### § 8 — Beamte auf Zeit, Richter, Soldaten und Angestellte des
-öffentlichen Dienstes
+### § 8 — Beamte auf Zeit, Richter, Soldaten und Angestellte des öffentlichen Dienstes
 
 (1) Die §§ 5 bis 7 gelten für Richter, Berufssoldaten und Soldaten auf Zeit entsprechend.
 
@@ -83,8 +79,7 @@ Bundestag gewählten Angehörigen des öffentlichen Dienstes
 
 Die Länder können durch Gesetz für Wahlbeamte auf Zeit von § 6 abweichende Regelungen treffen.
 
-## Vierter Abschnitt: Leistungen an Mitglieder des
-Bundestages
+## Vierter Abschnitt: Leistungen an Mitglieder des Bundestages
 
 ### § 11 — Abgeordnetenentschädigung
 
@@ -112,6 +107,8 @@ Bundestages
 
 4. sonstigen Kosten für andere mandatsbedingte Kosten (Repräsentation, Einladungen, Wahlkreisbetreuung usw.), die auch sonst nicht aus dem der Lebensführung dienenden beruflichen Einkommen zu bestreiten sind.
 
+Die Kostenpauschale wird zum 1. Januar eines jeden Jahres der Entwicklung der allgemeinen Lebenshaltungsausgaben aller privaten Haushalte im vorvergangenen Kalenderjahr angepaßt. Das Nähere über die Höhe der am tatsächlichen Aufwand orientierten pauschalierten Einzelansätze und die Anpassung regeln das Haushaltsgesetz und Ausführungsbestimmungen, die vom Ältestenrat zu erlassen sind.
+
 (3) Ein Mitglied des Bundestages erhält Aufwendungen für die Beschäftigung von Mitarbeitern zur Unterstützung bei der Erledigung seiner parlamentarischen Arbeit gegen Nachweis ersetzt. Der Ersatzanspruch ist nicht auf ein anderes Mitglied des Bundestages übertragbar. Der Ersatz von Aufwendungen für Arbeitsverträge mit Mitarbeitern, die mit dem Mitglied des Bundestages verwandt, verheiratet oder verschwägert sind oder waren, ist grundsätzlich unzulässig. Entsprechendes gilt für den Ersatz von Aufwendungen für Arbeitsverträge mit Lebenspartnern oder früheren Lebenspartnern eines Mitglieds des Bundestages. Einzelheiten über den Umfang und die Voraussetzungen für den Ersatz von Aufwendungen, über nicht abdingbare Mindestvorschriften für den Arbeitsvertrag und sonstige Fragen regeln das Haushaltsgesetz und die vom Ältestenrat zu erlassenden Ausführungsbestimmungen. Die Abrechnung der Gehälter und anderen Aufwendungen für Mitarbeiter erfolgt durch die Verwaltung des Bundestages. Eine Haftung des Bundestages gegenüber Dritten ist ausgeschlossen. Die Mitarbeiter sind nicht Angehörige des öffentlichen Dienstes. Es bestehen keine arbeitsrechtlichen Beziehungen zwischen den Mitarbeitern und der Verwaltung des Bundestages.
 
 (3a) Ausgeschlossen ist die Erstattung für Tätigkeiten der Mitarbeiter, die nicht der Unterstützung bei der Erledigung der parlamentarischen Arbeit dienen und deshalb nicht in der Arbeitszeit ausgeübt werden dürfen. Das Präsidium kann gegen ein Mitglied des Bundestages, das hiergegen verstößt, ein Ordnungsgeld bis zur Höhe der Hälfte der jährlichen Abgeordnetenentschädigung festsetzen. Der Präsident macht das Ordnungsgeld durch Verwaltungsakt geltend. § 31 bleibt unberührt. Das Nähere bestimmen die Verhaltensregeln des Elften Abschnitts.
@@ -128,6 +125,8 @@ Bundestages
 
 5. sonstige Leistungen des Bundestages.
 
+Das Nähere regeln das Haushaltsgesetz und Ausführungsbestimmungen, die vom Ältestenrat zu erlassen sind.
+
 (5) Der Präsident des Bundestages erhält eine monatliche Amtsaufwandsentschädigung von 1.023 Euro, seine Stellvertreter erhalten eine monatliche Amtsaufwandsentschädigung von 307 Euro.
 
 (6) Ein Mitglied des Bundestages, dem ein Dienstwagen des Bundes zur ausschließlichen Verfügung steht, erhält eine um 25 vom Hundert verminderte Kostenpauschale.
@@ -138,11 +137,11 @@ Ein Mitglied des Bundestages, das im letzten Vierteljahr der Wahlperiode in den 
 
 ### § 14 — Kürzung der Kostenpauschale
 
-(1) An jedem Sitzungstag wird eine Anwesenheitsliste ausgelegt. Der Präsident bestimmt im Benehmen mit dem Ältestenrat, welche Tage als Sitzungstage gelten und in welcher Zeit die Anwesenheitsliste ausgelegt wird.
+(1) Für jeden Sitzungstag wird eine Anwesenheitsliste geführt. Der Präsident bestimmt im Benehmen mit dem Ältestenrat, welche Tage als Sitzungstage gelten und in welcher Zeit die Anwesenheitserfassung möglich ist.
 
-(2) Trägt sich ein Mitglied des Bundestages nicht in die Anwesenheitsliste ein, werden ihm 200 Euro von der Kostenpauschale einbehalten. Der einzubehaltende Betrag erhöht sich auf 300 Euro, wenn ein Mitglied an einem Plenarsitzungstag sich nicht in die Anwesenheitsliste eingetragen hat und nicht entschuldigt war. Der Kürzungsbetrag verringert sich auf 20 Euro, wenn ein Mitglied des Bundestages einen Aufenthalt in einem Krankenhaus oder in einem Sanatorium oder die Arbeitsunfähigkeit ärztlich nachweist. Während der Mutterschutzfristen infolge Schwangerschaft, bis zum Ablauf von sieben Tagen nach der Geburt des Kindes für den anderen Elternteil oder wenn ein Mitglied des Bundestages ein ärztlich nachgewiesen erkranktes, in seinem Haushalt lebendes Kind, das das 14. Lebensjahr noch nicht vollendet hat, mangels anderer im Haushalt dafür zur Verfügung stehender Aufsichtspersonen persönlich betreuen muss, führt die Nichteintragung in die Anwesenheitsliste nicht zu einer Kürzung der Kostenpauschale.
+(2) Erfasst ein Mitglied des Bundestages seine Anwesenheit nicht in der Anwesenheitsliste, werden ihm 200 Euro von der Kostenpauschale einbehalten. Der einzubehaltende Betrag erhöht sich auf 300 Euro, wenn ein Mitglied an einem Plenarsitzungstag seine Anwesenheit nicht erfasst hat und nicht entschuldigt war. Der Kürzungsbetrag verringert sich auf 20 Euro, wenn ein Mitglied des Bundestages einen Aufenthalt in einem Krankenhaus oder in einem Sanatorium oder die Arbeitsunfähigkeit ärztlich nachweist. Während der Mutterschutzfristen infolge Schwangerschaft, bis zum Ablauf von sieben Tagen nach der Geburt des Kindes für den anderen Elternteil oder wenn ein Mitglied des Bundestages ein ärztlich nachgewiesen erkranktes, in seinem Haushalt lebendes Kind, das das 14. Lebensjahr noch nicht vollendet hat, mangels anderer im Haushalt dafür zur Verfügung stehender Aufsichtspersonen persönlich betreuen muss, führt die Nichterfassung der Anwesenheit in der Anwesenheitsliste nicht zu einer Kürzung der Kostenpauschale.
 
-(3) Die Eintragung in die Anwesenheitsliste wird vom Zeitpunkt der Auslegung an ersetzt durch
+(3) Am jeweiligen Sitzungstag wird die Anwesenheitserfassung ersetzt durch
 
 1. das Amtieren als Präsident oder als Schriftführer,
 
@@ -159,6 +158,8 @@ Ein Mitglied des Bundestages, das im letzten Vierteljahr der Wahlperiode in den 
 7. eine für den Sitzungstag genehmigte und durchgeführte Dienstreise oder eine dem Präsidenten angezeigte und für die Bundesregierung durchgeführte Dienstreise.
 
 (4) Einem Mitglied des Bundestages, das an einer namentlichen Abstimmung oder einer Wahl mit Namensaufruf nicht teilnimmt, werden 200 Euro von der monatlichen Kostenpauschale abgezogen. Das gilt nicht in den Fällen des Absatzes 2 und des Absatzes 3 Nummer 7.
+
+(5) Das Nähere regeln Ausführungsbestimmungen des Ältestenrates.
 
 ### § 15 — Bezug anderer Tage- oder Sitzungsgelder
 
@@ -188,8 +189,7 @@ Bezieht ein Mitglied des Bundestages an einem Tag, an dem es sich in die Anwesen
 
 (5) Soweit vom Ältestenrat nichts anderes bestimmt ist, finden im übrigen die Vorschriften des Bundesreisekostengesetzes in der jeweils gültigen Fassung sinngemäß Anwendung.
 
-## Fünfter Abschnitt: Leistungen an ehemalige
-Mitglieder des Bundestages und ihre Hinterbliebenen
+## Fünfter Abschnitt: Leistungen an ehemalige Mitglieder des Bundestages und ihre Hinterbliebenen
 
 ### § 18 — Übergangsgeld
 
@@ -210,6 +210,29 @@ Mitglieder des Bundestages und ihre Hinterbliebenen
 ### § 19 — Anspruch auf Altersentschädigung
 
 (1) Ein Mitglied erhält nach seinem Ausscheiden eine Altersentschädigung, wenn es das 67. Lebensjahr vollendet und dem Bundestag mindestens ein Jahr angehört hat.
+
+(2) Mitglieder des Bundestages, die vor dem 1. Januar 1947 geboren sind, erreichen die Altersgrenze mit Vollendung des 65. Lebensjahres. Für Mitglieder des Bundestages, die nach dem 31. Dezember 1946 geboren sind, wird die Altersgrenze wie folgt angehoben:
+
+| Geburtsjahr | Anhebung um Monate | auf Alter |  |
+| --- | --- | --- | --- |
+| Jahr | Monat |  |  |
+| 1947 | 1 | 65 | 1 |
+| 1948 | 2 | 65 | 2 |
+| 1949 | 3 | 65 | 3 |
+| 1950 | 4 | 65 | 4 |
+| 1951 | 5 | 65 | 5 |
+| 1952 | 6 | 65 | 6 |
+| 1953 | 7 | 65 | 7 |
+| 1954 | 8 | 65 | 8 |
+| 1955 | 9 | 65 | 9 |
+| 1956 | 10 | 65 | 10 |
+| 1957 | 11 | 65 | 11 |
+| 1958 | 12 | 66 | 0 |
+| 1959 | 14 | 66 | 2 |
+| 1960 | 16 | 66 | 4 |
+| 1961 | 18 | 66 | 6 |
+| 1962 | 20 | 66 | 8 |
+| 1963 | 22 | 66 | 10. |
 
 (3) Gehörte ein ausgeschiedenes Mitglied dem Bundestag mehrmals mit Unterbrechung an, so sind die Zeitabschnitte zusammenzurechnen. § 18 Abs. 1 Satz 4 gilt entsprechend.
 
@@ -295,8 +318,7 @@ Die Altersentschädigung bemißt sich nach der monatlichen Abgeordnetenentschäd
 
 Soweit in diesem Gesetz nichts anderes bestimmt ist, sind die für die Bundesbeamten geltenden versorgungsrechtlichen Vorschriften sinngemäß anzuwenden. Für den Begriff der Verwendung im öffentlichen Dienst im Sinne dieses Abschnitts gilt § 53 Abs. 8 des Beamtenversorgungsgesetzes entsprechend.
 
-## Sechster Abschnitt: Zuschuss zu den Kosten in
-Krankheits-, Pflege- und Geburtsfällen, Unterstützungen
+## Sechster Abschnitt: Zuschuss zu den Kosten in Krankheits-, Pflege- und Geburtsfällen, Unterstützungen
 
 ### § 27 — Zuschuss zu den Kosten in Krankheits-, Pflege- und Geburtsfällen
 
@@ -312,8 +334,7 @@ Krankheits-, Pflege- und Geburtsfällen, Unterstützungen
 
 Der Präsident kann in besonderen Fällen einem Mitglied des Bundestages einmalige Unterstützungen, einem ausgeschiedenen Mitglied und seinen Hinterbliebenen einmalige Unterstützungen und laufende Unterhaltszuschüsse gewähren.
 
-## Siebenter Abschnitt: Anrechnung beim
-Zusammentreffen mehrerer Bezüge aus öffentlichen Kassen
+## Siebenter Abschnitt: Anrechnung beim Zusammentreffen mehrerer Bezüge aus öffentlichen Kassen
 
 ### § 29 — Anrechnung beim Zusammentreffen mehrerer Bezüge aus öffentlichen Kassen
 
@@ -407,8 +428,7 @@ Ein Verzicht auf die Abgeordnetenentschädigung nach § 11 und auf die Leistunge
 
 Auf alle bis zum Tag der ersten Sitzung des 19. Deutschen Bundestages entstandenen Ansprüche und Anwartschaften von Mitgliedern des Deutschen Bundestages, ehemaligen Mitgliedern und ihren Hinterbliebenen finden die Regelungen des Fünften und des Neunten Abschnitts in der bis zum Tag der ersten Sitzung des 19. Deutschen Bundestages geltenden Fassung Anwendung. Die §§ 35a und 35b bleiben unberührt.
 
-### § 36 — Übergangsregelung für die Angehörigen des öffentlichen
-Dienstes
+### § 36 — Übergangsregelung für die Angehörigen des öffentlichen Dienstes
 
 (1) Der auf Grund des Gesetzes über die Rechtsstellung der in den ersten Deutschen Bundestag gewählten Angehörigen des öffentlichen Dienstes vom 11. Mai 1951 (BGBl. I S. 297) oder des Gesetzes über die Rechtsstellung der in den Deutschen Bundestag gewählten Angehörigen des öffentlichen Dienstes vom 4. August 1953 (BGBl. I S. 777), zuletzt geändert durch das Gesetz vom 21. August 1961 (BGBl. I S. 1557), sowie einer entsprechenden Regelung eines Landes in den Ruhestand getretene Beamte, der in den achten Bundestag gewählt worden ist oder in einen späteren Bundestag gewählt wird, gilt mit dem Tage der Annahme der Wahl, frühestens jedoch mit dem Inkrafttreten dieses Gesetzes, wieder als in das Beamtenverhältnis unter gleichzeitigem Ruhen der Rechte und Pflichten (§ 5 Abs. 1) berufen, sofern er die allgemeinen Voraussetzungen für die Berufung in das Beamtenverhältnis noch erfüllt. Im übrigen bleiben die bis zum Inkrafttreten dieses Gesetzes nach den §§ 4 und 4a letzter Satz des Gesetzes über die Rechtsstellung der in den Deutschen Bundestag gewählten Angehörigen des öffentlichen Dienstes vom 4. August 1953 begründeten Ansprüche erhalten.
 
@@ -438,8 +458,7 @@ Der Präsident gewährt auf Antrag einem ehemaligen Mitglied, das vor dem 1. Jan
 
 (2) Für ehemalige Mitglieder, die vor dem 1. April 1977 aus dem Bundestag ausgeschieden sind und danach wieder eintreten, gilt § 38 Abs. 4 entsprechend. Der Antrag ist innerhalb von sechs Monaten nach dem Wiedereintritt in den Deutschen Bundestag beim Präsidenten des Bundestages zu stellen. Das gleiche gilt für Hinterbliebene.
 
-### § 38b — Hinterbliebenenversorgung bei Tod während der Mitgliedschaft im
-Bundestag
+### § 38b — Hinterbliebenenversorgung bei Tod während der Mitgliedschaft im Bundestag
 
 Hinterbliebene nach § 25 Abs. 4, deren Versorgungsfall in der Zeit vom 1. April 1977 bis zum Inkrafttreten des Siebten Änderungsgesetzes eingetreten ist, erhalten auf Antrag vom Ersten des Monats der Antragstellung an Versorgung nach § 25 Abs. 4.
 
@@ -489,9 +508,7 @@ Zeiten der Mitgliedschaft im Bundestag, die vor Inkrafttreten dieses Gesetzes li
 
 ### § 44b — (weggefallen)
 
-### § 44c — Überprüfung auf Tätigkeit oder politische Verantwortung
-für das Ministerium für Staatssicherheit/Amt für Nationale
-Sicherheit der ehemaligen Deutschen Demokratischen Republik
+### § 44c — Überprüfung auf Tätigkeit oder politische Verantwortung für das Ministerium für Staatssicherheit/Amt für Nationale Sicherheit der ehemaligen Deutschen Demokratischen Republik
 
 (1) Mitglieder des Bundestages können beim Präsidenten schriftlich die Überprüfung auf eine hauptamtliche oder inoffizielle Tätigkeit oder politische Verantwortung für den Staatssicherheitsdienst der ehemaligen Deutschen Demokratischen Republik beantragen.
 
@@ -551,6 +568,8 @@ Sicherheit der ehemaligen Deutschen Demokratischen Republik
 
 6. Beteiligungen an Kapital- oder Personengesellschaften, wenn der Anteil mehr als 5 vom Hundert beträgt und soweit die Tätigkeit der Personengesellschaften nicht ausschließlich die Vermietung und Verpachtung im Rahmen der privaten Vermögensverwaltung betrifft. Im Falle einer nach Satz 1 anzeigepflichtigen Beteiligung an einer Beteiligungsgesellschaft sind auch die Beteiligungen der Beteiligungsgesellschaft anzuzeigen, soweit diese jeweils mehr als 5 vom Hundert betragen.
 
+Für das Jahr der Bundestagswahl werden die Zeiträume der jeweils endenden Wahlperiode und der neuen Wahlperiode getrennt voneinander behandelt.
+
 (3) Bei einer Tätigkeit und einem Vertrag, die gemäß Absatz 2 Satz 1 Nummer 1 bis 5 anzeigepflichtig sind, ist auch die Höhe der jeweiligen Einkünfte anzugeben, wenn diese den Betrag von 1 000 Euro im Monat oder, wenn dies nicht der Fall ist, den Betrag von 3 000 Euro im Kalenderjahr übersteigen. Einkünften gleichgestellt ist die Zuwendung von Optionen auf Einräumung von Gesellschaftsanteilen oder von vergleichbaren Finanzinstrumenten, die als Gegenleistung für eine Tätigkeit gewährt wird. Bei Beteiligungen an Kapital- oder Personengesellschaften, die gemäß § 45 Absatz 2 Nummer 6 anzeigepflichtig sind, ist auch die Höhe der jeweiligen Einkünfte aus diesen Beteiligungen anzugeben. Zu Grunde zu legen sind hierbei die für eine Tätigkeit zu zahlenden Bruttobeträge unter Einschluss von Entschädigungs-, Ausgleichs- und Sachleistungen. Soweit die Einkünfte aus Umsatzerlösen bestehen, ist statt der Bruttobeträge der Gewinn vor Steuern anzuzeigen. Soweit der Wert nicht bezifferbar ist, ist dies ebenfalls anzugeben. Tatsächlich entstandene Aufwendungen, die zur Durchführung der Tätigkeit durch den Vertragspartner oder Arbeitgeber erstattet werden, gelten nicht als Einkünfte.
 
 (4) Die Anzeigepflicht umfasst nicht die Mitteilung von Tatsachen über Dritte, für die der Abgeordnete gesetzliche Zeugnisverweigerungsrechte oder Verschwiegenheitspflichten geltend machen kann. In diesem Fall ist statt der Angaben zum Auftraggeber eine Branchenbezeichnung anzugeben. Die Pflicht zur Angabe der Branche gilt nicht, wenn der Abgeordnete erklärt, dass die Branchenbezeichnung den Vertragspartner identifizieren würde.
@@ -584,6 +603,8 @@ Die anzeigepflichtigen Angaben gemäß § 45 Absatz 1 Nummer 1 und Absatz 2 bis 
 1. aus Anlass der Wahrnehmung interparlamentarischer oder internationaler Beziehungen,
 
 2. zur Teilnahme an Veranstaltungen zur politischen Information, zur Darstellung der Standpunkte des Deutschen Bundestages oder seiner Fraktionen oder als Repräsentant des Deutschen Bundestages
+
+gelten nicht als Spenden im Sinne dieser Vorschrift; sie sind jedoch entsprechend Absatz 2 anzuzeigen und nach Maßgabe von Absatz 3 zu veröffentlichen.
 
 (6) Geldwerte Zuwendungen, die ein Mitglied des Bundestages als Gastgeschenk in Bezug auf sein Mandat erhält, müssen dem Präsidenten angezeigt und ausgehändigt werden, wenn der materielle Wert des Gastgeschenks 200 Euro übersteigt. Das Mitglied kann beantragen, das Gastgeschenk gegen Bezahlung des Gegenwertes an die Bundeskasse zu behalten.
 
@@ -689,15 +710,53 @@ Für Beteiligungen, die bei Inkrafttreten dieses Gesetzes bereits gehalten werde
 
 (2) Die Rechnung ist wie folgt zu gliedern:
 
-1. Einnahmen:a)Geldleistungen nach § 58 Absatz 1,b)sonstige Einnahmen; Geldleistungen nach § 58 Absatz 1, sonstige Einnahmen;
+1. Einnahmen:
 
-2. Ausgaben:a)Summe der Leistungen an Fraktionsmitglieder für die Wahrnehmung besonderer Funktionen in der Fraktion,b)Summe der Personalausgaben für Fraktionsmitarbeiterinnen und -mitarbeiter,c)Ausgaben für Veranstaltungen,d)Sachverständigen-, Gerichts- und ähnliche Kosten,e)Ausgaben für die Zusammenarbeit mit Fraktionen anderer Parlamente,f)Ausgaben für die Öffentlichkeitsarbeit,g)Ausgaben des laufenden Geschäftsbetriebes,h)Ausgaben für Investitionen sowiei)sonstige Ausgaben. Summe der Leistungen an Fraktionsmitglieder für die Wahrnehmung besonderer Funktionen in der Fraktion, Summe der Personalausgaben für Fraktionsmitarbeiterinnen und -mitarbeiter, Ausgaben für Veranstaltungen, Sachverständigen-, Gerichts- und ähnliche Kosten, Ausgaben für die Zusammenarbeit mit Fraktionen anderer Parlamente, Ausgaben für die Öffentlichkeitsarbeit, Ausgaben des laufenden Geschäftsbetriebes, Ausgaben für Investitionen sowie sonstige Ausgaben.
+a) Geldleistungen nach § 58 Absatz 1,
+
+b) sonstige Einnahmen;
+
+2. Ausgaben:
+
+a) Summe der Leistungen an Fraktionsmitglieder für die Wahrnehmung besonderer Funktionen in der Fraktion,
+
+b) Summe der Personalausgaben für Fraktionsmitarbeiterinnen und -mitarbeiter,
+
+c) Ausgaben für Veranstaltungen,
+
+d) Sachverständigen-, Gerichts- und ähnliche Kosten,
+
+e) Ausgaben für die Zusammenarbeit mit Fraktionen anderer Parlamente,
+
+f) Ausgaben für die Öffentlichkeitsarbeit,
+
+g) Ausgaben des laufenden Geschäftsbetriebes,
+
+h) Ausgaben für Investitionen sowie
+
+i) sonstige Ausgaben.
 
 (3) Die Rechnung muß das Vermögen, das mit Mitteln gemäß § 58 Absatz 1 erworben wurde, die Rücklagen, die aus diesen Mitteln gebildet werden, sowie die Forderungen und die Verbindlichkeiten ausweisen. Die Vermögensrechnung gliedert sich wie folgt:
 
-1. Aktivseite:a)Geldbestände,b)sonstige Vermögensgegenstände,c)Rechnungsabgrenzung; Geldbestände, sonstige Vermögensgegenstände, Rechnungsabgrenzung;
+1. Aktivseite:
 
-2. Passivseite:a)Rücklagen,b)Rückstellungen,c)Verbindlichkeiten gegenüber Kreditinstituten,d)sonstige Verbindlichkeiten,e)Rechnungsabgrenzung. Rücklagen, Rückstellungen, Verbindlichkeiten gegenüber Kreditinstituten, sonstige Verbindlichkeiten, Rechnungsabgrenzung.
+a) Geldbestände,
+
+b) sonstige Vermögensgegenstände,
+
+c) Rechnungsabgrenzung;
+
+2. Passivseite:
+
+a) Rücklagen,
+
+b) Rückstellungen,
+
+c) Verbindlichkeiten gegenüber Kreditinstituten,
+
+d) sonstige Verbindlichkeiten,
+
+e) Rechnungsabgrenzung.
 
 (4) Die Rechnung muß von einem im Benehmen mit dem Bundesrechnungshof bestellten Abschlußprüfer (Wirtschaftsprüfer oder Wirtschaftsprüfungsgesellschaft) auf die Einhaltung der Anforderungen der Absätze 2 und 3 geprüft werden und einen entsprechenden Prüfungsvermerk aufweisen. Die geprüfte Rechnung ist dem Präsidenten oder der Präsidentin des Deutschen Bundestages spätestens bis zum Ende des sechsten Monats nach Ablauf des Kalenderjahres oder des Monats vorzulegen, in dem die Geldleistungen nach § 58 Absatz 1 letztmals gezahlt wurden. Der Präsident oder die Präsidentin des Deutschen Bundestages können die Frist aus besonderen Gründen bis zu drei Monaten verlängern. Die geprüfte Rechnung wird als Bundestags-Drucksache verteilt.
 

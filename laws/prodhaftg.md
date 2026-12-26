@@ -3,6 +3,7 @@
 **Abkürzung:** ProdHaftG
 **Ausfertigungsdatum:** 1989-12-15
 **Stand:** Zuletzt geändert durch Art. 5 G v. 17.7.2017 I 2421
+**Status:** Seit 2026-12-09 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

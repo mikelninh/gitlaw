@@ -1,6 +1,4 @@
-# Gesetz zu dem Abkommen vom 29. Mai 1958 zwischen der Bundesrepublik
-Deutschland und dem Königreich Dänemark über die gemeinsame Fischerei in der
-Flensburger Innenförde
+# Gesetz zu dem Abkommen vom 29. Mai 1958 zwischen der Bundesrepublik Deutschland und dem Königreich Dänemark über die gemeinsame Fischerei in der Flensburger Innenförde
 
 **Abkürzung:** FischDNKVtrG
 **Ausfertigungsdatum:** 1959-10-29

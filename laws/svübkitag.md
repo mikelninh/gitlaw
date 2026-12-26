@@ -1,6 +1,4 @@
-# Gesetz über das Abkommen vom 5. Mai 1953 zwischen der Bundesrepublik
-Deutschland und der Italienischen Republik über Sozialversicherung nebst
-Schlußprotokoll und Zusatzvereinbarung
+# Gesetz über das Abkommen vom 5. Mai 1953 zwischen der Bundesrepublik Deutschland und der Italienischen Republik über Sozialversicherung nebst Schlußprotokoll und Zusatzvereinbarung
 
 **Abkürzung:** SVÜbkITAG
 **Ausfertigungsdatum:** 1956-01-19

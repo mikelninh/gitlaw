@@ -1,5 +1,4 @@
-# Anordnung über die Ernennung und Entlassung von Bundesbeamten im
-Geschäftsbereich des Bundesministers für Jugend, Familie und Gesundheit
+# Anordnung über die Ernennung und Entlassung von Bundesbeamten im Geschäftsbereich des Bundesministers für Jugend, Familie und Gesundheit
 
 **Abkürzung:** BMJFGErnAnO 1976
 **Ausfertigungsdatum:** 1976-08-26
@@ -21,6 +20,8 @@ Aufgrund des Artikels 1 Abs. 1 Satz 2 der Anordnung des Bundespräsidenten über
 
 - dem Direktor des Bundesamtes für den Zivildienst
 
+jeweils für ihren Geschäftsbereich.
+
 ### II.
 
 Für besondere Fälle behalte ich mir die Ernennung und Entlassung der unter Abschnitt I genannten Beamten vor.
@@ -30,3 +31,5 @@ Für besondere Fälle behalte ich mir die Ernennung und Entlassung der unter Abs
 Diese Anordnung tritt am Tage nach der Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Jugend, Familie und Gesundheit

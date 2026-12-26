@@ -3,6 +3,7 @@
 **Abkürzung:** PsychThApprO
 **Ausfertigungsdatum:** 2020-03-04
 **Stand:** Zuletzt geändert durch Art. 1 V v. 16.10.2024 I Nr. 309
+**Hinweis:** Ersetzt V 2122-5-1 v. 18.12.1998 I 3749 (PsychTh-APrV) u. V 2122-5-2 v. 18.12.1998 I 3761 (KJPsychTh-APrV)
 
 ---
 
@@ -88,7 +89,17 @@ Die Hochschulen müssen den studierenden Personen im Rahmen der hochschulischen 
 
 2. Ausübung von Psychotherapie bei Erwachsenen und älteren Menschen und
 
-3. einen oder mehrere der folgenden Wissensbereiche, den die Hochschule wählen kann: a)Verfahren der Grundorientierungen der Psychotherapie,b)wissenschaftlich geprüfte und anerkannte Methoden der Psychotherapie,c)wissenschaftlich fundierte Neuentwicklungen der Psychotherapie,d)Ausübung von Psychotherapie bei Kindern und Jugendlichen odere)Ausübung von Psychotherapie bei Erwachsenen und älteren Menschen. Verfahren der Grundorientierungen der Psychotherapie, wissenschaftlich geprüfte und anerkannte Methoden der Psychotherapie, wissenschaftlich fundierte Neuentwicklungen der Psychotherapie, Ausübung von Psychotherapie bei Kindern und Jugendlichen oder Ausübung von Psychotherapie bei Erwachsenen und älteren Menschen.
+3. einen oder mehrere der folgenden Wissensbereiche, den die Hochschule wählen kann:
+
+a) Verfahren der Grundorientierungen der Psychotherapie,
+
+b) wissenschaftlich geprüfte und anerkannte Methoden der Psychotherapie,
+
+c) wissenschaftlich fundierte Neuentwicklungen der Psychotherapie,
+
+d) Ausübung von Psychotherapie bei Kindern und Jugendlichen oder
+
+e) Ausübung von Psychotherapie bei Erwachsenen und älteren Menschen.
 
 (2) Der Wissensbereich Ausübung von Psychotherapie bei Kindern und Jugendlichen und der Wissensbereich Ausübung von Psychotherapie bei Erwachsenen und älteren Menschen muss jeweils die verschiedenen wissenschaftlich geprüften und anerkannten psychotherapeutischen Verfahren und Methoden beinhalten.
 
@@ -192,6 +203,8 @@ Die Hochschulen müssen den studierenden Personen im Rahmen der hochschulischen 
 
 2. bei der Gestaltung von eigenen wissenschaftlichen Studien Maßnahmen zu berücksichtigen, die dem Erwerb von psychotherapeutischen Kompetenzen bei teilnehmenden Studientherapeutinnen und Studientherapeuten dienen und zur Qualitätssicherung des Therapeutenverhaltens in Therapiestudien beitragen.
 
+Diese Befähigung sollen die studierenden Personen auch durch selbständiges Beobachten menschlichen Erlebens und Verhaltens und der menschlichen Entwicklung einschließlich der sozialen Einflüsse und biologischen Komponenten erwerben. Den studierenden Personen ist in diesem Zusammenhang die Berücksichtigung von Forschungsergebnissen in der patientenindividuellen Versorgung und für die Versorgungsinnovation zu vermitteln.
+
 (2) Für das forschungsorientierte Praktikum II – Psychotherapieforschung sind mindestens 5 ECTS-Punkte zu vergeben.
 
 (3) Das forschungsorientierte Praktikum II – Psychotherapieforschung findet in Forschungseinrichtungen der Hochschule oder an Hochschulambulanzen statt.
@@ -206,7 +219,17 @@ Die Hochschulen müssen den studierenden Personen im Rahmen der hochschulischen 
 
 (2) Die studierenden Personen sind während der berufsqualifizierenden Tätigkeit III – angewandte Praxis der Psychotherapie zu befähigen, die Inhalte, die sie in der hochschulischen Lehre während der berufsqualifizierenden Tätigkeit II – vertiefte Praxis der Psychotherapie erworben haben, in realen Behandlungssettings und im direkten Kontakt mit Patientinnen und Patienten umzusetzen. Hierzu sind sie unter Anwendung der wissenschaftlich geprüften und anerkannten psychotherapeutischen Verfahren und Methoden an der Diagnostik und der Behandlung von Patientinnen und Patienten zu beteiligen, indem sie
 
-1. aufbauend auf wissenschaftlich fundierten Kenntnissen zu psychischen Funktionen, Störungen und diagnostischen Grundlagen mittels wissenschaftlich geprüfter Methoden Anamnesen und psychodiagnostische Untersuchungen bei mindestens zehn Patientinnen und Patienten verschiedener Alters- und Patientengruppen aus mindestens vier verschiedenen Störungsbereichen mit jeweils unterschiedlichen Schwere- und Beeinträchtigungsgraden durchführen, die mindestens die folgenden Leistungen umfassen: a)vier Erstgespräche,b)vier Anamnesen, die von den studierenden Personen schriftlich zu protokollieren sind und per Video aufgezeichnet werden können,c)vier wissenschaftlich fundierte psychodiagnostische Untersuchungen,d)vier Indikationsstellungen oder Risiko- und Prognoseeinschätzungen einschließlich Suizidalitätsabklärung unde)vier Patientenaufklärungen über diagnostische und klassifikatorische Befunde, vier Erstgespräche, vier Anamnesen, die von den studierenden Personen schriftlich zu protokollieren sind und per Video aufgezeichnet werden können, vier wissenschaftlich fundierte psychodiagnostische Untersuchungen, vier Indikationsstellungen oder Risiko- und Prognoseeinschätzungen einschließlich Suizidalitätsabklärung und vier Patientenaufklärungen über diagnostische und klassifikatorische Befunde,
+1. aufbauend auf wissenschaftlich fundierten Kenntnissen zu psychischen Funktionen, Störungen und diagnostischen Grundlagen mittels wissenschaftlich geprüfter Methoden Anamnesen und psychodiagnostische Untersuchungen bei mindestens zehn Patientinnen und Patienten verschiedener Alters- und Patientengruppen aus mindestens vier verschiedenen Störungsbereichen mit jeweils unterschiedlichen Schwere- und Beeinträchtigungsgraden durchführen, die mindestens die folgenden Leistungen umfassen:
+
+a) vier Erstgespräche,
+
+b) vier Anamnesen, die von den studierenden Personen schriftlich zu protokollieren sind und per Video aufgezeichnet werden können,
+
+c) vier wissenschaftlich fundierte psychodiagnostische Untersuchungen,
+
+d) vier Indikationsstellungen oder Risiko- und Prognoseeinschätzungen einschließlich Suizidalitätsabklärung und
+
+e) vier Patientenaufklärungen über diagnostische und klassifikatorische Befunde,
 
 2. an mindestens einer psychotherapeutischen ambulanten Patientenbehandlung im Umfang von mindestens zwölf aufeinanderfolgenden Behandlungsstunden teilnehmen, die unter Verknüpfung von klinisch-praktischen Aspekten mit ihren jeweiligen wissenschaftlichen Grundlagen durchgeführt wird und zu der begleitend diagnostische und therapeutische Handlungen eingeübt werden,
 
@@ -272,6 +295,8 @@ Die Länder richten für die psychotherapeutische Prüfung zuständige Stellen e
 
 7. die Masterurkunde, die den erfolgreichen Abschluss des Masterstudiengangs eines Studiums gemäß den §§ 7 und 9 des Psychotherapeutengesetzes bescheinigt.
 
+Sofern die Leistungsübersicht über die im Masterstudiengang erbrachten Studien- und Prüfungsleistungen oder die Masterurkunde dem Antrag noch nicht beigefügt werden können, sind sie von der jeweiligen Prüfungskandidatin oder dem jeweiligen Prüfungskandidaten in einer von der nach § 20 zuständigen Stelle zu bestimmenden Frist, spätestens aber bis zum Ablauf von drei Monaten nach dem vollständigen Abschluss der psychotherapeutischen Prüfung nachzureichen. Werden die in Satz 2 genannten Unterlagen innerhalb der Frist nicht oder nicht vollständig nachgereicht, gilt die psychotherapeutische Prüfung für die jeweilige Prüfungskandidatin oder den jeweiligen Prüfungskandidaten als nicht unternommen.
+
 (2) Hat die Hochschule die Leistungsübersicht über die im Masterstudiengang erbrachten Studien- und Prüfungsleistungen und die Masterurkunde elektronisch der nach § 20 zuständigen Stelle übermittelt, so braucht die Prüfungskandidatin oder der Prüfungskandidat dieses Dokument dem Antrag nicht selbst beizufügen. Die Hochschule informiert die Prüfungskandidatin oder den Prüfungskandidaten über die elektronische Übermittlung der Unterlagen. Die Übermittlung elektronischer Unterlagen durch die Prüfungskandidatin oder den Prüfungskandidaten ist nicht zulässig.
 
 ### § 23 — Entscheidung über die Zulassung, Versagungsgründe
@@ -312,6 +337,8 @@ Die Länder richten für die psychotherapeutische Prüfung zuständige Stellen e
 
 (4) In der mündlich-praktischen Fallprüfung bestimmt die oder der Vorsitzende der mündlich-praktischen Fallprüfung, in welcher geänderten Form die Prüfungsleistung zu erbringen ist. In der anwendungsorientierten Parcoursprüfung bestimmt dies die oder der Vorsitzende der anwendungsorientierten Parcoursprüfung. Die fachlichen Prüfungsanforderungen dürfen durch den Nachteilsausgleich nicht verändert werden.
 
+> (+++ § 24: Zur Geltung vgl. § 65 Abs. 4 § 24: Zur Geltung vgl. § 69 Abs. 7 +++)
+
 ### § 25 — Prüfungskommission für die psychotherapeutische Prüfung
 
 (1) Die nach § 20 zuständige Stelle richtet die Prüfungskommission für die psychotherapeutische Prüfung ein.
@@ -330,13 +357,25 @@ Die Länder richten für die psychotherapeutische Prüfung zuständige Stellen e
 
 2. andere Lehrkräfte der Hochschule,
 
-3. dem Lehrkörper der Hochschule nicht angehörende a)Psychotherapeutinnen oder Psychotherapeuten mit einer abgeschlossenen Weiterbildung nach § 95c Absatz 1 Satz 1 Nummer 2 des Fünften Buches Sozialgesetzbuch,b)Psychologische Psychotherapeutinnen oder Psychologische Psychotherapeuten,c)Kinder- und Jugendlichenpsychotherapeutinnen oder Kinder- und Jugendlichenpsychotherapeuten oderd)Fachärztinnen oder Fachärzte mit einer Weiterbildung in den Gebieten Psychiatrie und Psychotherapie, psychosomatische Medizin und Psychotherapie oder Kinder- und Jugendpsychiatrie und -psychotherapie. Psychotherapeutinnen oder Psychotherapeuten mit einer abgeschlossenen Weiterbildung nach § 95c Absatz 1 Satz 1 Nummer 2 des Fünften Buches Sozialgesetzbuch, Psychologische Psychotherapeutinnen oder Psychologische Psychotherapeuten, Kinder- und Jugendlichenpsychotherapeutinnen oder Kinder- und Jugendlichenpsychotherapeuten oder Fachärztinnen oder Fachärzte mit einer Weiterbildung in den Gebieten Psychiatrie und Psychotherapie, psychosomatische Medizin und Psychotherapie oder Kinder- und Jugendpsychiatrie und -psychotherapie.
+3. dem Lehrkörper der Hochschule nicht angehörende
+
+a) Psychotherapeutinnen oder Psychotherapeuten mit einer abgeschlossenen Weiterbildung nach § 95c Absatz 1 Satz 1 Nummer 2 des Fünften Buches Sozialgesetzbuch,
+
+b) Psychologische Psychotherapeutinnen oder Psychologische Psychotherapeuten,
+
+c) Kinder- und Jugendlichenpsychotherapeutinnen oder Kinder- und Jugendlichenpsychotherapeuten oder
+
+d) Fachärztinnen oder Fachärzte mit einer Weiterbildung in den Gebieten Psychiatrie und Psychotherapie, psychosomatische Medizin und Psychotherapie oder Kinder- und Jugendpsychiatrie und -psychotherapie.
 
 (5) Die Hochschule schlägt der nach § 20 zuständigen Stelle die weiteren Mitglieder der Prüfungskommission sowie die stellvertretenden Personen vor. Diese werden von der nach § 20 zuständigen Stelle bestellt.
+
+> (+++ § 25: Zur Geltung vgl. § 65 Abs. 4 § 25: Zur Geltung vgl. § 69 Abs. 7 +++)
 
 ### § 26 — Anwesenheit weiterer Personen in der psychotherapeutischen Prüfung
 
 Die nach § 20 zuständige Stelle kann zu beiden Teilen der psychotherapeutischen Prüfung weitere Personen als Beobachterinnen oder Beobachter entsenden. Ebenso sind Vertreterinnen und Vertreter der nach § 22 Absatz 5 des Psychotherapeutengesetzes zuständigen Behörde berechtigt, an beiden Teilen der psychotherapeutischen Prüfung teilzunehmen.
+
+> (+++ § 26: Zur Geltung vgl. § 65 Abs. 4 § 26: Zur Geltung vgl. § 69 Abs. 7 +++)
 
 ### § 27 — Inhalt der psychotherapeutischen Prüfung
 
@@ -358,6 +397,8 @@ Die psychotherapeutische Prüfung ist bestanden, wenn
 
 (3) Bei einem Täuschungsversuch ist eine solche Entscheidung nur innerhalb von drei Jahren nach Abschluss der gesamten psychotherapeutischen Prüfung zulässig.
 
+> (+++ § 29: Zur Geltung vgl. § 65 Abs. 4 § 29: Zur Geltung vgl. § 69 Abs. 7 +++)
+
 ### § 30 — Rücktritt von der psychotherapeutischen Prüfung
 
 (1) Tritt eine Prüfungskandidatin oder ein Prüfungskandidat nach der Zulassung zur psychotherapeutischen Prüfung, aber vor Beginn des jeweiligen Teils der psychotherapeutischen Prüfung von diesem Teil der psychotherapeutischen Prüfung zurück, so hat sie oder er die Gründe für den Rücktritt unverzüglich der nach § 20 zuständigen Stelle schriftlich oder elektronisch mitzuteilen.
@@ -368,11 +409,15 @@ Die psychotherapeutische Prüfung ist bestanden, wenn
 
 (4) Stellt die nach § 20 zuständige Stelle fest, dass kein wichtiger Grund für den Rücktritt vorliegt, so ist der vom Rücktritt betroffene Teil der psychotherapeutischen Prüfung nicht bestanden.
 
+> (+++ § 30: Zur Anwendung vgl. § 31 Abs. 1 § 30: Zur Geltung vgl. § 65 Abs. 4 § 30: Zur Geltung vgl. § 69 Abs. 7 +++)
+
 ### § 31 — Fernbleiben und Abbruch der psychotherapeutischen Prüfung
 
 (1) Bleibt eine Prüfungskandidatin oder ein Prüfungskandidat einem Teil der psychotherapeutischen Prüfung fern, ist § 30 entsprechend anzuwenden.
 
 (2) Bricht eine Prüfungskandidatin oder ein Prüfungskandidat einen Teil der psychotherapeutischen Prüfung nach dessen Beginn ab, so gilt der Abbruch als Fernbleiben.
+
+> (+++ § 31: Zur Geltung vgl. § 65 Abs. 4 § 31: Zur Geltung vgl. § 69 Abs. 7 +++)
 
 ### § 32 — Aufbewahrung von Prüfungsunterlagen und Einsichtnahme
 
@@ -430,6 +475,8 @@ Die psychotherapeutische Prüfung ist bestanden, wenn
 
 4. Fachärztinnen oder Fachärzte mit einer Weiterbildung in den Gebieten Psychiatrie und Psychotherapie, psychosomatische Medizin und Psychotherapie oder Kinder- und Jugendpsychiatrie und -psychotherapie.
 
+Die beiden Prüferinnen oder Prüfer und ihre stellvertretenden Personen müssen in wissenschaftlich geprüften und anerkannten psychotherapeutischen Verfahren qualifiziert sein, die sich voneinander unterscheiden.
+
 (3) Die oder der Vorsitzende der mündlich-praktischen Fallprüfung organisiert die mündlich-praktische Fallprüfung. Sie oder er leitet die Prüfung und prüft selbst. Sie oder er ist in der mündlich-praktischen Fallprüfung für die Aufrechterhaltung der Ordnung zuständig.
 
 > (+++ § 37: Zur Geltung vgl. § 69 Abs. 7 +++)
@@ -453,6 +500,8 @@ Die psychotherapeutische Prüfung ist bestanden, wenn
 (5) Die nach § 20 zuständige Stelle bewahrt die eingereichten Patientenanamnesen der Prüfungskandidatinnen oder Prüfungskandidaten, die nicht Gegenstand der mündlich-praktischen Fallprüfung waren, so lange auf, bis die betreffende Prüfungskandidatin oder der betreffende Prüfungskandidat die mündlich-praktische Fallprüfung nicht mehr wiederholen darf.
 
 (6) Sofern die Hochschule die im Rahmen der berufsqualifzierenden Tätigkeit III – angewandte Praxis der Psychotherapie von Absolventinnen oder Absolventen des Masterstudiengangs erstellten Patientenanamnesen und Videoaufnahmen nicht gemäß Absatz 2 an die nach § 20 zuständige Stelle übermittelt hat, bewahrt sie diese auf, um eine spätere Durchführung der mündlich-praktischen Fallprüfungen als Teil der psychotherapeutischen Prüfung zu ermöglichen.
+
+> (+++ § 38 Abs. 3: Zur Geltung vgl. § § 45 Abs. 3 Satz 3 § 38: Zur Geltung vgl. § 69 Abs. 7 +++)
 
 ### § 39 — Durchführung
 
@@ -572,6 +621,8 @@ Die oder der Vorsitzende der mündlich-praktischen Fallprüfung übermittelt der
 
 5. therapeutische Beziehungsgestaltung.
 
+In jeder Station werden jeweils zwei der in Satz 2 Nummer 1 bis 4 genannten Kompetenzbereiche zusammengefasst geprüft. Der Kompetenzbereich therapeutische Beziehungsgestaltung wird in beiden Stationen geprüft. In einem Parcours müssen alle der in Satz 2 genannten Kompetenzbereiche geprüft werden.
+
 (2) Im Kompetenzbereich Patientensicherheit hat die Prüfungskandidatin oder der Prüfungskandidat zu zeigen, dass sie oder er zu einer umfassenden Risikoeinschätzung in der Lage ist.
 
 (3) Im Kompetenzbereich Diagnostik hat die Prüfungskandidatin oder der Prüfungskandidat zu zeigen, dass sie oder er eine zutreffende psychotherapeutische Diagnose stellt.
@@ -638,6 +689,8 @@ Die oder der Vorsitzende der mündlich-praktischen Fallprüfung übermittelt der
 
 2. an jeder Station der anwendungsorientierten Parcoursprüfung nur die oder der für diese Station eingeteilte Prüfungskandidatin oder Prüfungskandidat anwesend ist.
 
+Die oder der Vorsitzende der anwendungsorientierten Parcoursprüfung ist während der Prüfung zuständig für die Aufrechterhaltung der Ordnung. Sie oder er leitet die Prüfung und prüft selbst.
+
 > (+++ § 50: Zur Geltung vgl. § 65 Abs. 4 +++)
 
 ### § 51 — Durchführung
@@ -689,6 +742,8 @@ Die oder der Vorsitzende der mündlich-praktischen Fallprüfung übermittelt der
 3. „befriedigend“ (3), wenn ihre oder seine Gesamtpunktzahl mindestens 25, aber weniger als 50 Prozent,
 
 4. „ausreichend“ (4), wenn ihre oder seine Gesamtpunktzahl weniger als 25 Prozent
+
+der über die Gesamtpunktzahl, die die Bestehensgrenze bildet, hinaus zu vergebenden Punkte erreicht. Die Gesamtpunktzahl, die die Bestehensgrenze bildet, ist die Summe aus den einzelnen Mindestpunktzahlen, die für das Bestehen der Prüfungsaufgaben in dem jeweiligen Kompetenzbereich erforderlich sind.
 
 (2) Hat die Prüfungskandidatin oder der Prüfungskandidat die anwendungsorientierte Parcoursprüfung nicht bestanden, so lautet die Note für die anwendungsorientierte Parcoursprüfung „nicht bestanden“.
 
@@ -934,6 +989,8 @@ Personen, die die Approbation als Psychotherapeutin oder Psychotherapeut aufgrun
 
 2. sofern sich der Wohnsitz der antragstellenden Person im Ausland befindet, den Nachweis, der im Herkunftsstaat bei Aufnahme des Berufs der Psychotherapeutin und des Psychotherapeuten als Nachweis über die körperliche und geistige Gesundheit der antragstellenden Person gefordert wird.
 
+Wird im Herkunftsstaat ein Nachweis nach Satz 1 Nummer 2 nicht gefordert, so kann eine von einer zuständigen Behörde des Herkunftsstaates ausgestellte andere Bescheinigung über die körperliche und geistige Gesundheit der antragstellenden Person beigefügt werden.
+
 ### § 72 — Aktualität von Nachweisen
 
 Die Nachweise nach den §§ 70 und 71 werden nur anerkannt, wenn sie zum Zeitpunkt ihres Eingangs bei der nach § 22 Absatz 2 des Psychotherapeutengesetzes zuständigen Behörde nicht älter als drei Monate sind.
@@ -1092,60 +1149,516 @@ Diese Verordnung tritt am 1. September 2020 in Kraft. Gleichzeitig treten außer
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage 1 — (zu § 8 Nummer 1)
+### Anlage 1 — (zu § 8 Nummer 1) Inhalte, die im Bachelorstudiengang im Rahmen der hochschulischen Lehre zu vermitteln und bei dem Antrag auf Zulassung zur psychotherapeutischen Prüfung nachzuweisen sind
 
-1. Grundlagen der Psychologie für Psychotherapeutinnen und Psychotherapeuten Die studierenden Personen a)erkennen, beschreiben und erklären regelgerechtes und abweichendes menschliches Erleben und Verhalten sowie die Entwicklung des regelgerechten und abweichenden menschlichen Erlebens und Verhaltens über die gesamte Lebensspanne hinweg und berücksichtigen hierbei die nach dem neuesten Stand der Wissenschaft vorliegenden Erkenntnisse, Modelle und Forschungsparadigmen,b)leiten biologische, psychologische sowie soziale und kulturelle Faktoren, die menschliches Erleben und Verhalten über die gesamte Lebensspanne hinweg beeinflussen, aus allgemeinen Modellen und wissenschaftlichen Erkenntnissen her und nutzen ihre Erkenntnisse für die Beobachtung, Beschreibung und Erklärung individuellen Erlebens und Verhaltens von Menschen und ihren sozialen Bezugssystemen.Zur Vermittlung der Inhalte der Grundlagen der Psychologie für Psychotherapeutinnen und Psychotherapeuten sind bei der Planung der hochschulischen Lehre mindestens 25 ECTS-Punkte vorzusehen und die folgenden Wissensbereiche abzudecken: a)allgemeine Psychologie unter Berücksichtigung von kognitiven Prozessen in den Bereichen Sprache, Lernen, Gedächtnis, Emotion und Motivation,b)differentielle Psychologie und Persönlichkeitspsychologie,c)Entwicklungspsychologie,d)Sozialpsychologie,e)biologische Psychologie,f)kognitiv-affektive Neurowissenschaften. erkennen, beschreiben und erklären regelgerechtes und abweichendes menschliches Erleben und Verhalten sowie die Entwicklung des regelgerechten und abweichenden menschlichen Erlebens und Verhaltens über die gesamte Lebensspanne hinweg und berücksichtigen hierbei die nach dem neuesten Stand der Wissenschaft vorliegenden Erkenntnisse, Modelle und Forschungsparadigmen, leiten biologische, psychologische sowie soziale und kulturelle Faktoren, die menschliches Erleben und Verhalten über die gesamte Lebensspanne hinweg beeinflussen, aus allgemeinen Modellen und wissenschaftlichen Erkenntnissen her und nutzen ihre Erkenntnisse für die Beobachtung, Beschreibung und Erklärung individuellen Erlebens und Verhaltens von Menschen und ihren sozialen Bezugssystemen. allgemeine Psychologie unter Berücksichtigung von kognitiven Prozessen in den Bereichen Sprache, Lernen, Gedächtnis, Emotion und Motivation, differentielle Psychologie und Persönlichkeitspsychologie, Entwicklungspsychologie, Sozialpsychologie, biologische Psychologie, kognitiv-affektive Neurowissenschaften.
+(Fundstelle: BGBl. I 2020, 469 - 472)
 
-2. Grundlagen der Pädagogik für Psychotherapeutinnen und Psychotherapeuten Die studierenden Personen berücksichtigen bei psychotherapeutischen Entscheidungsfindungen die Bedingungen, Prozesse und Konsequenzen der Sozialisation und des Lernens in nicht-institutionellen und institutionellen Bildungs- und Erziehungskontexten bei Menschen über die gesamte Lebensspanne hinweg. Zur Vermittlung der Inhalte der Grundlagen der Pädagogik für Psychotherapeutinnen und Psychotherapeuten sind bei der Planung der hochschulischen Lehre mindestens 4 ECTS-Punkte vorzusehen und die folgenden Wissensbereiche abzudecken: a)Erziehung und Bildung,b)Bedeutung sozialer und kultureller Faktoren für Bildungs- und Erziehungsprozesse,c)pädagogische Interventionen und Interventionssettings,d)rechtliche sowie familien- und sozialpolitische Regelungen mit Auswirkungen auf pädagogische und psychologische Interventionen. Erziehung und Bildung, Bedeutung sozialer und kultureller Faktoren für Bildungs- und Erziehungsprozesse, pädagogische Interventionen und Interventionssettings, rechtliche sowie familien- und sozialpolitische Regelungen mit Auswirkungen auf pädagogische und psychologische Interventionen.
+1. Grundlagen der Psychologie für Psychotherapeutinnen und Psychotherapeuten
 
-3. Grundlagen der Medizin für Psychotherapeutinnen und Psychotherapeuten Die studierenden Personen wenden bei der Ausübung von Psychotherapie grundlegende Kenntnisse über körperliche Prozesse, Krankheiten, Behinderungen und medizinische Behandlungsverfahren an, die im Zusammenhang mit der Ausübung von Psychotherapie von Bedeutung sind. Zur Vermittlung der Inhalte der Grundlagen der Medizin für Psychotherapeutinnen und Psychotherapeuten sind bei der Planung der hochschulischen Lehre mindestens 4 ECTS-Punkte vorzusehen und die folgenden Wissensbereiche abzudecken: a)Anatomie,b)Aufbau und Funktion des Nervensystems,c)ausgewählte Krankheitsbilder, insbesondere internistische, neurologische, orthopädische und pädiatrische Krankheitsbilder,d)biologische Komponenten psychischer Störungen und Symptome,e)Genetik und Verhaltensgenetik,f)Grundlagen der somatischen Differentialdiagnostik. Anatomie, Aufbau und Funktion des Nervensystems, ausgewählte Krankheitsbilder, insbesondere internistische, neurologische, orthopädische und pädiatrische Krankheitsbilder, biologische Komponenten psychischer Störungen und Symptome, Genetik und Verhaltensgenetik, Grundlagen der somatischen Differentialdiagnostik.
+Die studierenden Personen
 
-4. Grundlagen der Pharmakologie für Psychotherapeutinnen und Psychotherapeuten Die studierenden Personen a)wenden bei der Ausübung der Psychotherapie ihre grundlegenden Kenntnisse zu neuropharmakologischen Prozessen der Signalübertragung im Gehirn und zur pharmakologischen Beeinflussung der Signalübertragung durch Medikamente an,b)vollziehen die Indikationsstellung und Wirksamkeit pharmakologischer Behandlungen auf der Grundlage physiologischer Wirkweisen und der möglichen Interaktion mit psychotherapeutischen Prozessen nach und berücksichtigen sie angemessen bei der Entscheidungsfindung,c)informieren Patientinnen und Patienten oder andere beteiligte oder zu beteiligende Personen über die wissenschaftlich fundierten Indikationsgebiete von Psychopharmaka, über deren Wirkungsweise sowie über den zu erwartenden Nutzen und die Nebenwirkungsrisiken.Zur Vermittlung der Inhalte der Grundlagen der Pharmakologie für Psychotherapeutinnen und Psychotherapeuten sind bei der Planung der hochschulischen Lehre mindestens 2 ECTS-Punkte vorzusehen und die folgenden Wissensbereiche abzudecken: a)Pharmakodynamik,b)Pharmakokinetik,c)Psychopharmaka,d)Pharmakotherapie. wenden bei der Ausübung der Psychotherapie ihre grundlegenden Kenntnisse zu neuropharmakologischen Prozessen der Signalübertragung im Gehirn und zur pharmakologischen Beeinflussung der Signalübertragung durch Medikamente an, vollziehen die Indikationsstellung und Wirksamkeit pharmakologischer Behandlungen auf der Grundlage physiologischer Wirkweisen und der möglichen Interaktion mit psychotherapeutischen Prozessen nach und berücksichtigen sie angemessen bei der Entscheidungsfindung, informieren Patientinnen und Patienten oder andere beteiligte oder zu beteiligende Personen über die wissenschaftlich fundierten Indikationsgebiete von Psychopharmaka, über deren Wirkungsweise sowie über den zu erwartenden Nutzen und die Nebenwirkungsrisiken. Pharmakodynamik, Pharmakokinetik, Psychopharmaka, Pharmakotherapie.
+a) erkennen, beschreiben und erklären regelgerechtes und abweichendes menschliches Erleben und Verhalten sowie die Entwicklung des regelgerechten und abweichenden menschlichen Erlebens und Verhaltens über die gesamte Lebensspanne hinweg und berücksichtigen hierbei die nach dem neuesten Stand der Wissenschaft vorliegenden Erkenntnisse, Modelle und Forschungsparadigmen,
 
-5. Störungslehre Die studierenden Personen a)erklären die Erscheinungsformen, Klassifikation und charakterisierenden Merkmale, die Entwicklung und den Verlauf von psychischen Störungen und von psychischen Aspekten bei körperlichen Erkrankungen,b)wenden die verschiedenen Theorien und Modelle einschließlich der Modellannahmen der unterschiedlichen wissenschaftlich geprüften und anerkannten psychotherapeutischen Verfahren und Methoden sowie der ihnen zugeordneten empirischen Befunde zur Erklärung der Entstehung und Aufrechterhaltung von psychischen Störungen sowie von psychischen Aspekten bei körperlichen Erkrankungen an,c)erkennen, diagnostizieren und klassifizieren psychische Erkrankungen unter angemessener Nutzung von ausgewählten standardisierten diagnostischen Beobachtungs-, Mess- und Beurteilungsinstrumenten.Zur Vermittlung der Inhalte der Störungslehre sind bei der Planung der hochschulischen Lehre mindestens 8 ECTS-Punkte vorzusehen und die folgenden Wissensbereiche abzudecken: a)allgemeine und spezielle Krankheitslehre psychischer und psychisch mitbedingter Erkrankungen im Kindes-, Jugend- und Erwachsenenalter einschließlich des Säuglings-, Kleinkind- und höheren Lebensalters,b)Epidemiologie und Komorbidität,c)klinisch-psychologische Diagnostik und Klassifikation,d)Modelle über Entstehung, Aufrechterhaltung und Verlauf psychischer und psychisch mitbedingter Erkrankungen im Kindes-, Jugend- und Erwachsenenalter einschließlich des Säuglings-, Kleinkind- und höheren Lebensalters unter Berücksichtigung der unterschiedlichen Störungsmodelle der wissenschaftlich geprüften und anerkannten psychotherapeutischen Verfahren und Methoden. erklären die Erscheinungsformen, Klassifikation und charakterisierenden Merkmale, die Entwicklung und den Verlauf von psychischen Störungen und von psychischen Aspekten bei körperlichen Erkrankungen, wenden die verschiedenen Theorien und Modelle einschließlich der Modellannahmen der unterschiedlichen wissenschaftlich geprüften und anerkannten psychotherapeutischen Verfahren und Methoden sowie der ihnen zugeordneten empirischen Befunde zur Erklärung der Entstehung und Aufrechterhaltung von psychischen Störungen sowie von psychischen Aspekten bei körperlichen Erkrankungen an, erkennen, diagnostizieren und klassifizieren psychische Erkrankungen unter angemessener Nutzung von ausgewählten standardisierten diagnostischen Beobachtungs-, Mess- und Beurteilungsinstrumenten. allgemeine und spezielle Krankheitslehre psychischer und psychisch mitbedingter Erkrankungen im Kindes-, Jugend- und Erwachsenenalter einschließlich des Säuglings-, Kleinkind- und höheren Lebensalters, Epidemiologie und Komorbidität, klinisch-psychologische Diagnostik und Klassifikation, Modelle über Entstehung, Aufrechterhaltung und Verlauf psychischer und psychisch mitbedingter Erkrankungen im Kindes-, Jugend- und Erwachsenenalter einschließlich des Säuglings-, Kleinkind- und höheren Lebensalters unter Berücksichtigung der unterschiedlichen Störungsmodelle der wissenschaftlich geprüften und anerkannten psychotherapeutischen Verfahren und Methoden.
+b) leiten biologische, psychologische sowie soziale und kulturelle Faktoren, die menschliches Erleben und Verhalten über die gesamte Lebensspanne hinweg beeinflussen, aus allgemeinen Modellen und wissenschaftlichen Erkenntnissen her und nutzen ihre Erkenntnisse für die Beobachtung, Beschreibung und Erklärung individuellen Erlebens und Verhaltens von Menschen und ihren sozialen Bezugssystemen.
 
-6. psychologische Diagnostik Die studierenden Personen a)beurteilen psychodiagnostische Methoden der Persönlichkeits-, Leistungs- und neuropsychologischen Diagnostik bei Personen aller Alters- und Patientengruppen nach wissenschaftlich-methodischen Grundlagen, insbesondere nach solchen der Objektivität, der Zuverlässigkeit und der Gültigkeit,b)setzen psychodiagnostische Methoden der Persönlichkeits-, Leistungs- und neuropsychologischen Diagnostik situations- und patientenangemessen ein und bewerten die Ergebnisse,c)entwickeln psychologische Tests unter Berücksichtigung der Prinzipien der Testtheorien und Testkonstruktion,d)prüfen und beurteilen die Güte diagnostischer Erhebungsmethoden anhand von wissenschaftlichen Kriterien,e)erheben klinische und anamnestisch relevante Befunde,f)erstellen psychische Befunde unter Berücksichtigung der Kriterien der kategorialen Diagnostik psychischer Störungen sowie unter Berücksichtigung der Kennzeichen von Klassifikationssystemen und verwenden hierbei für den Einzelfall wissenschaftlich evaluierte, standardisierte und strukturierte Patientenbefragungen,g)setzen die dimensionale Diagnostik unter Anwendung psychometrischer Verfahren zur Beurteilung der Schwere und der Ausprägung von Symptomen sowie des Therapieverlaufs ein und reagieren angemessen auf Veränderungen der diagnostischen Befunde unter Berücksichtigung der methodischen Voraussetzungen.Zur Vermittlung der Inhalte der psychologischen Diagnostik sind bei der Planung der hochschulischen Lehre mindestens 12 ECTS-Punkte vorzusehen und die folgenden Wissensbereiche abzudecken: a)allgemeine diagnostische Verfahren und Methoden,b)diagnostische Verfahren und Methoden zur Verhaltensbeobachtung einschließlich der Verfahren und Methoden zur Patientenbeobachtung,c)Indikationen und diagnostische Prozesse bei Menschen aller Alters- und Patientengruppen,d)Merkmale von Klassifikationssystemen einschließlich ihrer Fehlerquellen,e)psychometrische Grundlagen des Messens als Voraussetzung für Testtheorien und Testkonstruktionen,f)psychische und psychopathologische Befunderhebung unter Berücksichtigung differentialdiagnostischer Erkenntnisse,g)Sprache und Interaktion im diagnostischen Prozess sowie Gesprächsführungsmethoden. beurteilen psychodiagnostische Methoden der Persönlichkeits-, Leistungs- und neuropsychologischen Diagnostik bei Personen aller Alters- und Patientengruppen nach wissenschaftlich-methodischen Grundlagen, insbesondere nach solchen der Objektivität, der Zuverlässigkeit und der Gültigkeit, setzen psychodiagnostische Methoden der Persönlichkeits-, Leistungs- und neuropsychologischen Diagnostik situations- und patientenangemessen ein und bewerten die Ergebnisse, entwickeln psychologische Tests unter Berücksichtigung der Prinzipien der Testtheorien und Testkonstruktion, prüfen und beurteilen die Güte diagnostischer Erhebungsmethoden anhand von wissenschaftlichen Kriterien, erheben klinische und anamnestisch relevante Befunde, erstellen psychische Befunde unter Berücksichtigung der Kriterien der kategorialen Diagnostik psychischer Störungen sowie unter Berücksichtigung der Kennzeichen von Klassifikationssystemen und verwenden hierbei für den Einzelfall wissenschaftlich evaluierte, standardisierte und strukturierte Patientenbefragungen, setzen die dimensionale Diagnostik unter Anwendung psychometrischer Verfahren zur Beurteilung der Schwere und der Ausprägung von Symptomen sowie des Therapieverlaufs ein und reagieren angemessen auf Veränderungen der diagnostischen Befunde unter Berücksichtigung der methodischen Voraussetzungen. allgemeine diagnostische Verfahren und Methoden, diagnostische Verfahren und Methoden zur Verhaltensbeobachtung einschließlich der Verfahren und Methoden zur Patientenbeobachtung, Indikationen und diagnostische Prozesse bei Menschen aller Alters- und Patientengruppen, Merkmale von Klassifikationssystemen einschließlich ihrer Fehlerquellen, psychometrische Grundlagen des Messens als Voraussetzung für Testtheorien und Testkonstruktionen, psychische und psychopathologische Befunderhebung unter Berücksichtigung differentialdiagnostischer Erkenntnisse, Sprache und Interaktion im diagnostischen Prozess sowie Gesprächsführungsmethoden.
+Zur Vermittlung der Inhalte der Grundlagen der Psychologie für Psychotherapeutinnen und Psychotherapeuten sind bei der Planung der hochschulischen Lehre mindestens 25 ECTS-Punkte vorzusehen und die folgenden Wissensbereiche abzudecken:
 
-7. allgemeine Verfahrenslehre der Psychotherapie Die studierenden Personen a)beurteilen die Wirkungsweise und Einsetzbarkeit der wissenschaftlich geprüften und anerkannten psychotherapeutischen Verfahren und Methoden sowie von evidenzbasierten Neuentwicklungen unter Einbeziehung der jeweiligen historischen Entwicklung, der Indikationsgebiete und der Wirksamkeit, der Ätiologie und Störungsmodelle und der den Verfahren und Methoden zugehörigen psychotherapeutischen Techniken,b)wenden bei der Indikationsstellung und der Behandlungsplanung die der Alters- und Patientengruppe angemessenen anerkannten Behandlungsleitlinien unter Beachtung des üblichen Vorgehens, der Qualitätssicherung sowie von Stärken und Schwächen in der Leitlinienentwicklung an,c)klären Patientinnen und Patienten und andere beteiligte oder zu beteiligende Personen angemessen über anerkannte Behandlungsleitlinien auf.Zur Vermittlung der Inhalte der allgemeinen Verfahrenslehre der Psychotherapie sind bei der Planung der hochschulischen Lehre mindestens 8 ECTS-Punkte vorzusehen und die folgenden Wissensbereiche abzudecken: a)die wissenschaftlich geprüften und anerkannten psychotherapeutischen Verfahren und Methoden,b)anerkannte Merkmale für die Bewertung der wissenschaftlichen Evidenz der wissenschaftlich geprüften und anerkannten psychotherapeutischen Verfahren und Methoden sowie von evidenzbasierten Neuentwicklungen. beurteilen die Wirkungsweise und Einsetzbarkeit der wissenschaftlich geprüften und anerkannten psychotherapeutischen Verfahren und Methoden sowie von evidenzbasierten Neuentwicklungen unter Einbeziehung der jeweiligen historischen Entwicklung, der Indikationsgebiete und der Wirksamkeit, der Ätiologie und Störungsmodelle und der den Verfahren und Methoden zugehörigen psychotherapeutischen Techniken, wenden bei der Indikationsstellung und der Behandlungsplanung die der Alters- und Patientengruppe angemessenen anerkannten Behandlungsleitlinien unter Beachtung des üblichen Vorgehens, der Qualitätssicherung sowie von Stärken und Schwächen in der Leitlinienentwicklung an, klären Patientinnen und Patienten und andere beteiligte oder zu beteiligende Personen angemessen über anerkannte Behandlungsleitlinien auf. die wissenschaftlich geprüften und anerkannten psychotherapeutischen Verfahren und Methoden, anerkannte Merkmale für die Bewertung der wissenschaftlichen Evidenz der wissenschaftlich geprüften und anerkannten psychotherapeutischen Verfahren und Methoden sowie von evidenzbasierten Neuentwicklungen.
+a) allgemeine Psychologie unter Berücksichtigung von kognitiven Prozessen in den Bereichen Sprache, Lernen, Gedächtnis, Emotion und Motivation,
 
-8. präventive und rehabilitative Konzepte psychotherapeutischen Handelns Die studierenden Personen a)beurteilen aufgrund der Wirksamkeit von verhaltens- und verhältnisorientierten Präventions-, Interventions- und Rehabilitationsmerkmalen und -konzepten deren Nutzen zum Erhalt oder zur Wiederherstellung von Gesundheit oder zur Verminderung von Gesundheitsbeeinträchtigungen,b)erkennen gesundheitsrelevante Aspekte verschiedener Lebenswelten einschließlich der vorhandenen Ressourcen und Resilienzfaktoren,c)nutzen die Schnittstellen und Kooperationsmöglichkeiten von Lebens-, Versorgungs- oder Organisationsbereichen und unterstützen den Ausbau von weiteren Schnittstellen und Kooperationsmöglichkeiten,d)verfügen über Grundkenntnisse der sozialrechtlichen, zivilrechtlichen und weiteren einschlägigen Vorschriften zum Kinderschutz sowie der angrenzenden Rechtsgebiete.Zur Vermittlung der Inhalte der präventiven und rehabilitativen Konzepte psychotherapeutischen Handelns sind bei der Planung der hochschulischen Lehre mindestens 2 ECTS-Punkte vorzusehen und die folgenden Wissensbereiche abzudecken: a)Merkmale und Funktion von Prävention und Rehabilitation unter Berücksichtigung der Belange unterschiedlicher Alters- und Patientengruppen,b)Präventionsprogramme und Rehabilitationsansätze unter Berücksichtigung der Belange unterschiedlicher Alters- und Patientengruppen. beurteilen aufgrund der Wirksamkeit von verhaltens- und verhältnisorientierten Präventions-, Interventions- und Rehabilitationsmerkmalen und -konzepten deren Nutzen zum Erhalt oder zur Wiederherstellung von Gesundheit oder zur Verminderung von Gesundheitsbeeinträchtigungen, erkennen gesundheitsrelevante Aspekte verschiedener Lebenswelten einschließlich der vorhandenen Ressourcen und Resilienzfaktoren, nutzen die Schnittstellen und Kooperationsmöglichkeiten von Lebens-, Versorgungs- oder Organisationsbereichen und unterstützen den Ausbau von weiteren Schnittstellen und Kooperationsmöglichkeiten, verfügen über Grundkenntnisse der sozialrechtlichen, zivilrechtlichen und weiteren einschlägigen Vorschriften zum Kinderschutz sowie der angrenzenden Rechtsgebiete. Merkmale und Funktion von Prävention und Rehabilitation unter Berücksichtigung der Belange unterschiedlicher Alters- und Patientengruppen, Präventionsprogramme und Rehabilitationsansätze unter Berücksichtigung der Belange unterschiedlicher Alters- und Patientengruppen.
+b) differentielle Psychologie und Persönlichkeitspsychologie,
 
-9. wissenschaftliche Methodenlehre Die studierenden Personen a)beschreiben die historische Entwicklung der Psychologie und Psychotherapie sowie ihre Beziehung zu benachbarten Gebieten angemessen und bringen die historische Entwicklung der Psychologie und Psychotherapie in Bezug zur heutigen Versorgungslandschaft,b)erläutern die Wissenschaftsgeschichte und Erkenntnistheorie mit Bezug auf die Psychologie und Psychotherapie einschließlich ihrer Hauptströmungen und Forschungsmethoden angemessen,c)wenden Begriffe, Methoden und Ergebnisse der qualitativen und quantitativen Forschung in der psychologischen Grundlagen- und Anwendungsforschung an,d)beurteilen die Auswirkungen von Forschungsmethoden auf Untersuchungspopulationen und wenden deskriptive und inferenzstatistische Methoden sowie weitere statistische Verfahren zur Auswertung von Ergebnissen grundlagen- und anwendungsbezogener Studien in verschiedenen Bereichen der psychologischen und psychotherapeutischen Forschung an,e)planen wissenschaftliche Untersuchungen, führen diese Untersuchungen durch und werten sie aus,f)lassen Projekterfahrungen in die Planung und Durchführung von wissenschaftlichen Studien sowie in die Auswertung und Darstellung von eigenen Forschungsergebnissen einfließen.Zur Vermittlung der Inhalte der wissenschaftlichen Methodenlehre sind bei der Planung der hochschulischen Lehre mindestens 15 ECTS-Punkte vorzusehen und die folgenden Wissensbereiche abzudecken: a)Geschichte der Psychologie und Psychotherapie,b)Methoden und wissenschaftliche Konzepte für die Erforschung menschlichen Verhaltens und Erlebens einschließlich epidemiologischer Forschung,c)deskriptive und Inferenz-Statistik sowie statistische Methoden der Evaluationsforschung,d)Planung und Durchführung wissenschaftlicher Studien,e)Datenerhebung und Datenanalyse unter Nutzung digitaler Technologien. beschreiben die historische Entwicklung der Psychologie und Psychotherapie sowie ihre Beziehung zu benachbarten Gebieten angemessen und bringen die historische Entwicklung der Psychologie und Psychotherapie in Bezug zur heutigen Versorgungslandschaft, erläutern die Wissenschaftsgeschichte und Erkenntnistheorie mit Bezug auf die Psychologie und Psychotherapie einschließlich ihrer Hauptströmungen und Forschungsmethoden angemessen, wenden Begriffe, Methoden und Ergebnisse der qualitativen und quantitativen Forschung in der psychologischen Grundlagen- und Anwendungsforschung an, beurteilen die Auswirkungen von Forschungsmethoden auf Untersuchungspopulationen und wenden deskriptive und inferenzstatistische Methoden sowie weitere statistische Verfahren zur Auswertung von Ergebnissen grundlagen- und anwendungsbezogener Studien in verschiedenen Bereichen der psychologischen und psychotherapeutischen Forschung an, planen wissenschaftliche Untersuchungen, führen diese Untersuchungen durch und werten sie aus, lassen Projekterfahrungen in die Planung und Durchführung von wissenschaftlichen Studien sowie in die Auswertung und Darstellung von eigenen Forschungsergebnissen einfließen. Geschichte der Psychologie und Psychotherapie, Methoden und wissenschaftliche Konzepte für die Erforschung menschlichen Verhaltens und Erlebens einschließlich epidemiologischer Forschung, deskriptive und Inferenz-Statistik sowie statistische Methoden der Evaluationsforschung, Planung und Durchführung wissenschaftlicher Studien, Datenerhebung und Datenanalyse unter Nutzung digitaler Technologien.
+c) Entwicklungspsychologie,
 
-10. Berufsethik und Berufsrecht Die studierenden Personen a)benennen ethische Prinzipien für wissenschaftliches und praktisches Handeln, schätzen diese ein und wenden sie an,b)erkennen Verstöße gegen ethische Prinzipien im wissenschaftlichen und praktischen Handeln und ergreifen Maßnahmen, um diesen Verstößen in geeigneter Weise entgegenzusteuern.Zur Vermittlung der Inhalte der Berufsethik und des Berufsrechts sind bei der Planung der hochschulischen Lehre mindestens 2 ECTS-Punkte vorzusehen und die folgenden Wissensbereiche abzudecken: a)Ethik in Forschung und Praxis,b)berufsrechtliche Vorgaben des psychotherapeutischen Handelns,c)sozialrechtliche Vorgaben der psychotherapeutischen Versorgung. benennen ethische Prinzipien für wissenschaftliches und praktisches Handeln, schätzen diese ein und wenden sie an, erkennen Verstöße gegen ethische Prinzipien im wissenschaftlichen und praktischen Handeln und ergreifen Maßnahmen, um diesen Verstößen in geeigneter Weise entgegenzusteuern. Ethik in Forschung und Praxis, berufsrechtliche Vorgaben des psychotherapeutischen Handelns, sozialrechtliche Vorgaben der psychotherapeutischen Versorgung.
+d) Sozialpsychologie,
 
-### Anlage 2 — (zu § 8 Nummer 2)
+e) biologische Psychologie,
 
-1. wissenschaftliche Vertiefung Die studierenden Personen erfassen und beurteilen selbständig Forschungsparadigmen und aktuelle Forschungsergebnisse in einem vertieften psychologischen Grundlagenbereich, um sie bei der eigenen beruflichen Tätigkeit zu nutzen. Zur Vermittlung der Inhalte der wissenschaftlichen Vertiefung sind bei der Planung der hochschulischen Lehre mindestens 6 ECTS-Punkte vorzusehen und die spezialisierten Wissensbereiche der wissenschaftlich systematisierten und kontrollierten Erfassung vertieften menschlichen Verhaltens und Erlebens bei Gesundheit und Krankheit abzudecken.
+f) kognitiv-affektive Neurowissenschaften.
 
-2. vertiefte Forschungsmethodik Die studierenden Personen a)wenden komplexe und multivariate Erhebungs- und Auswertungsmethoden zur Evaluierung und Qualitätssicherung von Interventionen an,b)nutzen und beurteilen einschlägige Forschungsstudien und deren Ergebnisse für die Psychotherapie,c)planen selbständig Studien zur Neu- oder Weiterentwicklung der Psychotherapieforschung oder der Forschung in angrenzenden Bereichen, führen solche Studien durch, werten sie aus und fassen sie zusammen,d)bewerten wissenschaftliche Befunde sowie Neu- oder Weiterentwicklungen in der Psychotherapie inhaltlich und methodisch in Bezug auf deren Forschungsansatz und deren Aussagekraft, so dass sie daraus fundierte Handlungsentscheidungen für die psychotherapeutische Diagnostik, für psychotherapeutische Interventionen und für die Beratung ableiten können. wenden komplexe und multivariate Erhebungs- und Auswertungsmethoden zur Evaluierung und Qualitätssicherung von Interventionen an, nutzen und beurteilen einschlägige Forschungsstudien und deren Ergebnisse für die Psychotherapie, planen selbständig Studien zur Neu- oder Weiterentwicklung der Psychotherapieforschung oder der Forschung in angrenzenden Bereichen, führen solche Studien durch, werten sie aus und fassen sie zusammen, bewerten wissenschaftliche Befunde sowie Neu- oder Weiterentwicklungen in der Psychotherapie inhaltlich und methodisch in Bezug auf deren Forschungsansatz und deren Aussagekraft, so dass sie daraus fundierte Handlungsentscheidungen für die psychotherapeutische Diagnostik, für psychotherapeutische Interventionen und für die Beratung ableiten können. Zur Vermittlung der Inhalte der vertieften Forschungsmethodik sind bei der Planung der hochschulischen Lehre mindestens 6 ECTS-Punkte vorzusehen und die folgenden Wissensbereiche abzudecken: a)multivariate Verfahren und Messtheorie,b)Evaluierung wissenschaftlicher Befunde und deren Integration in die eigene psychotherapeutische Tätigkeit. multivariate Verfahren und Messtheorie, Evaluierung wissenschaftlicher Befunde und deren Integration in die eigene psychotherapeutische Tätigkeit.
+2. Grundlagen der Pädagogik für Psychotherapeutinnen und Psychotherapeuten
 
-3. spezielle Störungs- und Verfahrenslehre der Psychotherapie Die studierenden Personen a)erfassen psychologische und neuropsychologische Störungsbilder sowie psychische Aspekte bei körperlichen Erkrankungen bei allen Alters- und Patientengruppen unter Berücksichtigung wissenschaftlicher Erkenntnisse,b)schätzen die Chancen, Risiken und Grenzen der unterschiedlichen wissenschaftlich geprüften und anerkannten psychotherapeutischen Verfahren und Methoden wissenschaftlich fundiert und in Abhängigkeit von Lebensalter, Krankheitsbildern, sozialen und Persönlichkeitsmerkmalen, Gewalterfahrungen sowie dem emotionalen und intellektuellen Entwicklungsstand der betroffenen Patientinnen oder Patienten ein,c)erläutern ihre Einschätzung der Chancen, Risiken und Grenzen der unterschiedlichen wissenschaftlich geprüften und anerkannten psychotherapeutischen Verfahren und Methoden den Patientinnen und Patienten, anderen beteiligten oder zu beteiligenden Personen, Institutionen oder Behörden,d)wählen auf der Grundlage vorangegangener Diagnostik, Differentialdiagnostik und Klassifikation die dem Befund sowie der Patientin oder dem Patienten angemessenen wissenschaftlich fundierten Behandlungsleitlinien aus,e)entwickeln selbständig wissenschaftlich fundierte Fallkonzeptionen und die entsprechende Behandlungsplanung und beachten die Besonderheiten der jeweiligen Altersgruppe, der jeweiligen Krankheitsbilder und des jeweiligen Krankheitskontextes sowie des emotionalen und intellektuellen Entwicklungsstandes der betroffenen Patientinnen und Patienten,f)erklären auf dem aktuellen Stand der Wissenschaft psychische und psychisch mitbedingte Erkrankungen im Kindes-, Jugend- und Erwachsenenalter einschließlich des höheren Lebensalters. erfassen psychologische und neuropsychologische Störungsbilder sowie psychische Aspekte bei körperlichen Erkrankungen bei allen Alters- und Patientengruppen unter Berücksichtigung wissenschaftlicher Erkenntnisse, schätzen die Chancen, Risiken und Grenzen der unterschiedlichen wissenschaftlich geprüften und anerkannten psychotherapeutischen Verfahren und Methoden wissenschaftlich fundiert und in Abhängigkeit von Lebensalter, Krankheitsbildern, sozialen und Persönlichkeitsmerkmalen, Gewalterfahrungen sowie dem emotionalen und intellektuellen Entwicklungsstand der betroffenen Patientinnen oder Patienten ein, erläutern ihre Einschätzung der Chancen, Risiken und Grenzen der unterschiedlichen wissenschaftlich geprüften und anerkannten psychotherapeutischen Verfahren und Methoden den Patientinnen und Patienten, anderen beteiligten oder zu beteiligenden Personen, Institutionen oder Behörden, wählen auf der Grundlage vorangegangener Diagnostik, Differentialdiagnostik und Klassifikation die dem Befund sowie der Patientin oder dem Patienten angemessenen wissenschaftlich fundierten Behandlungsleitlinien aus, entwickeln selbständig wissenschaftlich fundierte Fallkonzeptionen und die entsprechende Behandlungsplanung und beachten die Besonderheiten der jeweiligen Altersgruppe, der jeweiligen Krankheitsbilder und des jeweiligen Krankheitskontextes sowie des emotionalen und intellektuellen Entwicklungsstandes der betroffenen Patientinnen und Patienten, erklären auf dem aktuellen Stand der Wissenschaft psychische und psychisch mitbedingte Erkrankungen im Kindes-, Jugend- und Erwachsenenalter einschließlich des höheren Lebensalters. Zur Vermittlung der Inhalte der speziellen Störungs- und Verfahrenslehre der Psychotherapie sind bei der Planung der hochschulischen Lehre mindestens 11 ECTS-Punkte vorzusehen und die folgenden Wissensbereiche abzudecken: a)psychotherapeutische Behandlung nach Zielgruppen (Kinder und Jugendliche, Erwachsene, ältere Menschen, Menschen mit Behinderung, Menschen aus unterschiedlichen Kulturkreisen) und die Besonderheiten der Zielgruppen,b)psychotherapeutische Behandlung nach Störungsbildern und die Besonderheiten der Störungsbilder,c)psychotherapeutische Behandlung nach Setting (Einzeltherapie, Paar- und Familientherapie, Gruppentherapie, Notfall- und Krisenintervention) und die Besonderheiten des Settings,d)psychotherapeutische Behandlung nach wissenschaftlich geprüften und anerkannten Verfahren und Methoden sowie die Besonderheiten der wissenschaftlich geprüften und anerkannten Verfahren und Methoden,e)Fallkonzeption und Behandlungsplanung,f)Weiterentwicklung bestehender und Entwicklung neuer psychotherapeutischer Verfahren und Methoden. psychotherapeutische Behandlung nach Zielgruppen (Kinder und Jugendliche, Erwachsene, ältere Menschen, Menschen mit Behinderung, Menschen aus unterschiedlichen Kulturkreisen) und die Besonderheiten der Zielgruppen, psychotherapeutische Behandlung nach Störungsbildern und die Besonderheiten der Störungsbilder, psychotherapeutische Behandlung nach Setting (Einzeltherapie, Paar- und Familientherapie, Gruppentherapie, Notfall- und Krisenintervention) und die Besonderheiten des Settings, psychotherapeutische Behandlung nach wissenschaftlich geprüften und anerkannten Verfahren und Methoden sowie die Besonderheiten der wissenschaftlich geprüften und anerkannten Verfahren und Methoden, Fallkonzeption und Behandlungsplanung, Weiterentwicklung bestehender und Entwicklung neuer psychotherapeutischer Verfahren und Methoden.
+Die studierenden Personen berücksichtigen bei psychotherapeutischen Entscheidungsfindungen die Bedingungen, Prozesse und Konsequenzen der Sozialisation und des Lernens in nicht-institutionellen und institutionellen Bildungs- und Erziehungskontexten bei Menschen über die gesamte Lebensspanne hinweg.
 
-4. angewandte Psychotherapie Die studierenden Personen a)nehmen die Behandlungsplanung gemäß den unterschiedlichen Settings (Einzeltherapie, Gruppentherapie, Paar- und Familientherapie) und unter Berücksichtigung der Besonderheit von stationärer oder ambulanter Versorgung vor,b)beraten Patientinnen und Patienten sowie andere beteiligte oder zu beteiligende Personen anhand der spezifischen Merkmale und Behandlungsansätze der klinischen Versorgung insbesondere in den Bereichen Psychiatrie, Psychosomatik, Neuropsychologie, Prävention, Rehabilitation oder Forensik und der ambulanten Versorgung angemessen über die spezifischen Indikationen der unterschiedlichen Versorgungseinrichtungen,c)überführen Patientinnen und Patienten bei Bedarf angemessen in die weitere Versorgung an der entsprechenden Einrichtung,d)schätzen die Notwendigkeit einer alternativen oder additiven Versorgung durch psychologische, psychosoziale, pädagogische, sozialpädagogische, rehabilitative oder medizinische Interventionen ein und leiten diese Interventionen, sofern erforderlich, in die Wege,e)beachten die für eine Tätigkeit im Gesundheitswesen notwendigen berufs- und sozialrechtlichen Grundlagen einschließlich institutioneller und struktureller Rahmenbedingungen bei der Ausübung von Psychotherapie. nehmen die Behandlungsplanung gemäß den unterschiedlichen Settings (Einzeltherapie, Gruppentherapie, Paar- und Familientherapie) und unter Berücksichtigung der Besonderheit von stationärer oder ambulanter Versorgung vor, beraten Patientinnen und Patienten sowie andere beteiligte oder zu beteiligende Personen anhand der spezifischen Merkmale und Behandlungsansätze der klinischen Versorgung insbesondere in den Bereichen Psychiatrie, Psychosomatik, Neuropsychologie, Prävention, Rehabilitation oder Forensik und der ambulanten Versorgung angemessen über die spezifischen Indikationen der unterschiedlichen Versorgungseinrichtungen, überführen Patientinnen und Patienten bei Bedarf angemessen in die weitere Versorgung an der entsprechenden Einrichtung, schätzen die Notwendigkeit einer alternativen oder additiven Versorgung durch psychologische, psychosoziale, pädagogische, sozialpädagogische, rehabilitative oder medizinische Interventionen ein und leiten diese Interventionen, sofern erforderlich, in die Wege, beachten die für eine Tätigkeit im Gesundheitswesen notwendigen berufs- und sozialrechtlichen Grundlagen einschließlich institutioneller und struktureller Rahmenbedingungen bei der Ausübung von Psychotherapie. Zur Vermittlung der Inhalte der angewandten Psychotherapie sind unter Einbindung von geeigneten Fallbeispielen bei der Planung der hochschulischen Lehre mindestens 5 ECTS-Punkte vorzusehen und die folgenden Wissensbereiche abzudecken: a)Kennzeichnungen des Versorgungssystems unter besonderer Berücksichtigung von psychischen Störungen mit Krankheitswert, bei denen Psychotherapie indiziert ist,b)ambulante Psychotherapie bei Kindern, Jugendlichen, Erwachsenen, älteren Menschen und Menschen mit Behinderung,c)klinische Versorgung insbesondere in den Bereichen Psychiatrie, Psychosomatik, Neuropsychologie oder Forensik,d)psychosoziale Versorgung insbesondere in den Bereichen Prävention, Rehabilitation oder Beratung. Kennzeichnungen des Versorgungssystems unter besonderer Berücksichtigung von psychischen Störungen mit Krankheitswert, bei denen Psychotherapie indiziert ist, ambulante Psychotherapie bei Kindern, Jugendlichen, Erwachsenen, älteren Menschen und Menschen mit Behinderung, klinische Versorgung insbesondere in den Bereichen Psychiatrie, Psychosomatik, Neuropsychologie oder Forensik, psychosoziale Versorgung insbesondere in den Bereichen Prävention, Rehabilitation oder Beratung.
+Zur Vermittlung der Inhalte der Grundlagen der Pädagogik für Psychotherapeutinnen und Psychotherapeuten sind bei der Planung der hochschulischen Lehre mindestens 4 ECTS-Punkte vorzusehen und die folgenden Wissensbereiche abzudecken:
 
-5. Dokumentation, Evaluierung und Organisation psychotherapeutischer Behandlungen Die studierenden Personen a)dokumentieren ihr psychotherapeutisches Handeln und überprüfen ihr Handeln zur Verbesserung der Behandlungsqualität kontinuierlich,b)beurteilen die Struktur-, Prozess- und Ergebnisqualität psychotherapeutischer und psychosozialer Maßnahmen sowie von Settings,c)evaluieren psychotherapeutisches Handeln sowohl bei Einzelfällen wie auch im Behandlungssetting unter Anwendung wissenschaftsmethodischer Kenntnisse und unter Berücksichtigung qualitätsrelevanter Aspekte,d)beurteilen Maßnahmen des kontinuierlichen Qualitätsmanagements sowie Maßnahmen zur kontinuierlichen Qualitätsverbesserung,e)ergreifen selbständig angemessene Maßnahmen, um die Patientensicherheit zu gewährleisten,f)leiten interdisziplinäre Teams. dokumentieren ihr psychotherapeutisches Handeln und überprüfen ihr Handeln zur Verbesserung der Behandlungsqualität kontinuierlich, beurteilen die Struktur-, Prozess- und Ergebnisqualität psychotherapeutischer und psychosozialer Maßnahmen sowie von Settings, evaluieren psychotherapeutisches Handeln sowohl bei Einzelfällen wie auch im Behandlungssetting unter Anwendung wissenschaftsmethodischer Kenntnisse und unter Berücksichtigung qualitätsrelevanter Aspekte, beurteilen Maßnahmen des kontinuierlichen Qualitätsmanagements sowie Maßnahmen zur kontinuierlichen Qualitätsverbesserung, ergreifen selbständig angemessene Maßnahmen, um die Patientensicherheit zu gewährleisten, leiten interdisziplinäre Teams. Zur Vermittlung der Inhalte der Dokumentation, Evaluierung und Organisation psychotherapeutischer Behandlungen sind bei der Planung der hochschulischen Lehre mindestens 2 ECTS-Punkte vorzusehen und die folgenden Wissensbereiche abzudecken: a)Qualitätssicherung und Qualitätsmanagement,b)Methoden der Prüfung, zur Sicherung und zur weiteren Verbesserung der psychotherapeutischen Versorgung unter Berücksichtigung der Anforderungen und Rahmenbedingungen des Gesundheitssystems,c)Zuständigkeiten und Kompetenzen der Berufsgruppen im Gesundheitswesen sowie Besonderheiten bei Führungsfunktionen. Qualitätssicherung und Qualitätsmanagement, Methoden der Prüfung, zur Sicherung und zur weiteren Verbesserung der psychotherapeutischen Versorgung unter Berücksichtigung der Anforderungen und Rahmenbedingungen des Gesundheitssystems, Zuständigkeiten und Kompetenzen der Berufsgruppen im Gesundheitswesen sowie Besonderheiten bei Führungsfunktionen.
+a) Erziehung und Bildung,
 
-6. vertiefte psychologische Diagnostik und Begutachtung Die studierenden Personen a)entwickeln und bewerten psychodiagnostische Verfahren nach aktuellen testtheoretischen Modellen,b)erstellen Gutachten zu klinisch-psychologischen oder psychotherapeutischen Fragestellungen nach dem allgemeinen Stand der wissenschaftlichen Begutachtung,c)entscheiden nach wissenschaftlichen Kriterien, welche diagnostischen Verfahren unter Berücksichtigung der jeweiligen Fragestellung einschließlich des Lebensalters, der Persönlichkeitsmerkmale, des sozialen Umfeldes sowie des emotionalen und des intellektuellen Entwicklungsstandes von Patientinnen und Patienten situationsangemessen anzuwenden sind, führen diese Verfahren im Einzelfall durch, werten die Ergebnisse aus und interpretieren die Ergebnisse,d)setzen diagnostische Verfahren zur Erkennung von Risikoprofilen, Suizidalität, Anzeichen von Kindeswohlgefährdung sowie von Anzeichen von Gewalterfahrungen körperlicher, psychischer, sexueller Art und ungünstiger Behandlungsverläufe angemessen ein,e)erheben und beurteilen systematisch Verlaufs- und Veränderungsprozesse,f)bearbeiten und bewerten wissenschaftlich gutachterliche Fragestellungen, die die psychotherapeutische Versorgung betreffen, einschließlich von Fragestellungen zu Arbeits-, Berufs- und Erwerbsunfähigkeit sowie zum Grad der Behinderung oder zum Grad der Schädigung,g)erkennen die Grenzen der eigenen diagnostischen Kompetenz und Urteilsfähigkeit und leiten, soweit notwendig, Maßnahmen zur eigenen Unterstützung ein. entwickeln und bewerten psychodiagnostische Verfahren nach aktuellen testtheoretischen Modellen, erstellen Gutachten zu klinisch-psychologischen oder psychotherapeutischen Fragestellungen nach dem allgemeinen Stand der wissenschaftlichen Begutachtung, entscheiden nach wissenschaftlichen Kriterien, welche diagnostischen Verfahren unter Berücksichtigung der jeweiligen Fragestellung einschließlich des Lebensalters, der Persönlichkeitsmerkmale, des sozialen Umfeldes sowie des emotionalen und des intellektuellen Entwicklungsstandes von Patientinnen und Patienten situationsangemessen anzuwenden sind, führen diese Verfahren im Einzelfall durch, werten die Ergebnisse aus und interpretieren die Ergebnisse, setzen diagnostische Verfahren zur Erkennung von Risikoprofilen, Suizidalität, Anzeichen von Kindeswohlgefährdung sowie von Anzeichen von Gewalterfahrungen körperlicher, psychischer, sexueller Art und ungünstiger Behandlungsverläufe angemessen ein, erheben und beurteilen systematisch Verlaufs- und Veränderungsprozesse, bearbeiten und bewerten wissenschaftlich gutachterliche Fragestellungen, die die psychotherapeutische Versorgung betreffen, einschließlich von Fragestellungen zu Arbeits-, Berufs- und Erwerbsunfähigkeit sowie zum Grad der Behinderung oder zum Grad der Schädigung, erkennen die Grenzen der eigenen diagnostischen Kompetenz und Urteilsfähigkeit und leiten, soweit notwendig, Maßnahmen zur eigenen Unterstützung ein. Zur Vermittlung der Inhalte der vertieften psychologischen Diagnostik und Begutachtung sind bei der Planung der hochschulischen Lehre mindestens 7 ECTS-Punkte vorzusehen und die folgenden Wissensbereiche abzudecken: a)diagnostische Modelle und Methoden,b)Methoden der Zielsetzung, des Aufbaus, Verfassens und Präsentierens von psychologischen Gutachten mit Bezug auf die Psychotherapie,c)Beurteilung von Fragestellungen der Arbeits-, Berufs- und Erwerbsunfähigkeit sowie zum Grad der Behinderung oder Schädigung,d)Grundlagen zur Beurteilung von Fragestellungen mit familien- oder strafrechtsrelevanten Inhalten. diagnostische Modelle und Methoden, Methoden der Zielsetzung, des Aufbaus, Verfassens und Präsentierens von psychologischen Gutachten mit Bezug auf die Psychotherapie, Beurteilung von Fragestellungen der Arbeits-, Berufs- und Erwerbsunfähigkeit sowie zum Grad der Behinderung oder Schädigung, Grundlagen zur Beurteilung von Fragestellungen mit familien- oder strafrechtsrelevanten Inhalten.
+b) Bedeutung sozialer und kultureller Faktoren für Bildungs- und Erziehungsprozesse,
 
-7. berufsqualifizierende Tätigkeit II – vertiefte Praxis der Psychotherapie Die studierenden Personen a)führen psychotherapeutische Erstgespräche, Problem- und Zielanalysen sowie die Therapieplanung durch,b)setzen psychotherapeutische Basistechniken als Grundlage der unterschiedlichen wissenschaftlich geprüften und anerkannten psychotherapeutischen Verfahren und Methoden bei Kindern und Jugendlichen sowie bei Erwachsenen unter Berücksichtigung von Besonderheiten der jeweiligen Alters- und Patientengruppe ein,c)führen allgemeine Beratungsgespräche unter Berücksichtigung wissenschaftlich relevanter Erkenntnisse und mittels eines der Situation angemessenen Gesprächsverhaltens durch und berücksichtigen Aspekte der partizipativen Entscheidungsfindung,d)klären Patientinnen und Patienten sowie andere beteiligte oder zu beteiligende Personen individuell angemessen über die wissenschaftlichen Erkenntnisse, Störungsmodelle und wissenschaftlich fundierten Behandlungsleitlinien zu den verschiedenen Krankheitsbildern der unterschiedlichen Alters- und Patientengruppen auf,e)führen psychoedukative Maßnahmen durch,f)erklären Patientinnen und Patienten das Behandlungsrational unterschiedlicher wissenschaftlich geprüfter und anerkannter psychotherapeutischer Verfahren und Methoden individuell angemessen,g)beachten Aspekte der therapeutischen Beziehung, um auftretende Probleme in der Behandlungs- und Veränderungsmotivation von Patientinnen und Patienten sowie von Therapeutinnen und Therapeuten zu erkennen, angemessen zu thematisieren und in geeigneter Weise zu lösen,h)erkennen Notfall- und Krisensituationen einschließlich der Suizidalität oder Anzeichen von Kindeswohlgefährdung, Anzeichen von Gewalterfahrungen körperlicher, psychischer, sexueller Art sowie Fehlentwicklungen im Behandlungsverlauf selbständig und ergreifen geeignete Maßnahmen, um Schaden für Patientinnen und Patienten abzuwenden. führen psychotherapeutische Erstgespräche, Problem- und Zielanalysen sowie die Therapieplanung durch, setzen psychotherapeutische Basistechniken als Grundlage der unterschiedlichen wissenschaftlich geprüften und anerkannten psychotherapeutischen Verfahren und Methoden bei Kindern und Jugendlichen sowie bei Erwachsenen unter Berücksichtigung von Besonderheiten der jeweiligen Alters- und Patientengruppe ein, führen allgemeine Beratungsgespräche unter Berücksichtigung wissenschaftlich relevanter Erkenntnisse und mittels eines der Situation angemessenen Gesprächsverhaltens durch und berücksichtigen Aspekte der partizipativen Entscheidungsfindung, klären Patientinnen und Patienten sowie andere beteiligte oder zu beteiligende Personen individuell angemessen über die wissenschaftlichen Erkenntnisse, Störungsmodelle und wissenschaftlich fundierten Behandlungsleitlinien zu den verschiedenen Krankheitsbildern der unterschiedlichen Alters- und Patientengruppen auf, führen psychoedukative Maßnahmen durch, erklären Patientinnen und Patienten das Behandlungsrational unterschiedlicher wissenschaftlich geprüfter und anerkannter psychotherapeutischer Verfahren und Methoden individuell angemessen, beachten Aspekte der therapeutischen Beziehung, um auftretende Probleme in der Behandlungs- und Veränderungsmotivation von Patientinnen und Patienten sowie von Therapeutinnen und Therapeuten zu erkennen, angemessen zu thematisieren und in geeigneter Weise zu lösen, erkennen Notfall- und Krisensituationen einschließlich der Suizidalität oder Anzeichen von Kindeswohlgefährdung, Anzeichen von Gewalterfahrungen körperlicher, psychischer, sexueller Art sowie Fehlentwicklungen im Behandlungsverlauf selbständig und ergreifen geeignete Maßnahmen, um Schaden für Patientinnen und Patienten abzuwenden. Eine selbständige Arbeit an Patienten wird bei der Vermittlung der Inhalte noch nicht erwartet. Zur Vermittlung der Inhalte der berufsqualifizierenden Tätigkeit II – vertiefte Praxis der Psychotherapie sind bei der Planung der hochschulischen Lehre mindestens 15 ECTS-Punkte vorzusehen.
+c) pädagogische Interventionen und Interventionssettings,
 
-8. Selbstreflexion Die studierenden Personen a)reflektieren das eigene psychotherapeutische Handeln, die Stärken und Schwächen der eigenen Persönlichkeit und ihrer Auswirkungen auf das eigene psychotherapeutische Handeln,b)nehmen Verbesserungsvorschläge an,c)nehmen eigene Emotionen, Kognitionen, Motive und Verhaltensweisen im therapeutischen Prozess wahr und regulieren sie, um sie bei der Optimierung von therapeutischen Prozessen zu berücksichtigen oder die Kompetenzen zur Selbstregulation kontinuierlich zu verbessern,d)erkennen Grenzen des eigenen psychotherapeutischen Handelns und leiten geeignete Maßnahmen daraus ab. reflektieren das eigene psychotherapeutische Handeln, die Stärken und Schwächen der eigenen Persönlichkeit und ihrer Auswirkungen auf das eigene psychotherapeutische Handeln, nehmen Verbesserungsvorschläge an, nehmen eigene Emotionen, Kognitionen, Motive und Verhaltensweisen im therapeutischen Prozess wahr und regulieren sie, um sie bei der Optimierung von therapeutischen Prozessen zu berücksichtigen oder die Kompetenzen zur Selbstregulation kontinuierlich zu verbessern, erkennen Grenzen des eigenen psychotherapeutischen Handelns und leiten geeignete Maßnahmen daraus ab. Zur Vermittlung der Inhalte der Selbstreflexion sind bei der Planung der hochschulischen Lehre mindestens 2 ECTS-Punkte vorzusehen.
+d) rechtliche sowie familien- und sozialpolitische Regelungen mit Auswirkungen auf pädagogische und psychologische Interventionen.
 
-### Anlage 3 — (zu § 33 Absatz 2)
+3. Grundlagen der Medizin für Psychotherapeutinnen und Psychotherapeuten
 
-### Anlage 4 — (zu § 40 Absatz 1)
+Die studierenden Personen wenden bei der Ausübung von Psychotherapie grundlegende Kenntnisse über körperliche Prozesse, Krankheiten, Behinderungen und medizinische Behandlungsverfahren an, die im Zusammenhang mit der Ausübung von Psychotherapie von Bedeutung sind.
 
-### Anlage 5 — (zu § 59 Absatz 1)
+Zur Vermittlung der Inhalte der Grundlagen der Medizin für Psychotherapeutinnen und Psychotherapeuten sind bei der Planung der hochschulischen Lehre mindestens 4 ECTS-Punkte vorzusehen und die folgenden Wissensbereiche abzudecken:
+
+a) Anatomie,
+
+b) Aufbau und Funktion des Nervensystems,
+
+c) ausgewählte Krankheitsbilder, insbesondere internistische, neurologische, orthopädische und pädiatrische Krankheitsbilder,
+
+d) biologische Komponenten psychischer Störungen und Symptome,
+
+e) Genetik und Verhaltensgenetik,
+
+f) Grundlagen der somatischen Differentialdiagnostik.
+
+4. Grundlagen der Pharmakologie für Psychotherapeutinnen und Psychotherapeuten
+
+Die studierenden Personen
+
+a) wenden bei der Ausübung der Psychotherapie ihre grundlegenden Kenntnisse zu neuropharmakologischen Prozessen der Signalübertragung im Gehirn und zur pharmakologischen Beeinflussung der Signalübertragung durch Medikamente an,
+
+b) vollziehen die Indikationsstellung und Wirksamkeit pharmakologischer Behandlungen auf der Grundlage physiologischer Wirkweisen und der möglichen Interaktion mit psychotherapeutischen Prozessen nach und berücksichtigen sie angemessen bei der Entscheidungsfindung,
+
+c) informieren Patientinnen und Patienten oder andere beteiligte oder zu beteiligende Personen über die wissenschaftlich fundierten Indikationsgebiete von Psychopharmaka, über deren Wirkungsweise sowie über den zu erwartenden Nutzen und die Nebenwirkungsrisiken.
+
+Zur Vermittlung der Inhalte der Grundlagen der Pharmakologie für Psychotherapeutinnen und Psychotherapeuten sind bei der Planung der hochschulischen Lehre mindestens 2 ECTS-Punkte vorzusehen und die folgenden Wissensbereiche abzudecken:
+
+a) Pharmakodynamik,
+
+b) Pharmakokinetik,
+
+c) Psychopharmaka,
+
+d) Pharmakotherapie.
+
+5. Störungslehre
+
+Die studierenden Personen
+
+a) erklären die Erscheinungsformen, Klassifikation und charakterisierenden Merkmale, die Entwicklung und den Verlauf von psychischen Störungen und von psychischen Aspekten bei körperlichen Erkrankungen,
+
+b) wenden die verschiedenen Theorien und Modelle einschließlich der Modellannahmen der unterschiedlichen wissenschaftlich geprüften und anerkannten psychotherapeutischen Verfahren und Methoden sowie der ihnen zugeordneten empirischen Befunde zur Erklärung der Entstehung und Aufrechterhaltung von psychischen Störungen sowie von psychischen Aspekten bei körperlichen Erkrankungen an,
+
+c) erkennen, diagnostizieren und klassifizieren psychische Erkrankungen unter angemessener Nutzung von ausgewählten standardisierten diagnostischen Beobachtungs-, Mess- und Beurteilungsinstrumenten.
+
+Zur Vermittlung der Inhalte der Störungslehre sind bei der Planung der hochschulischen Lehre mindestens 8 ECTS-Punkte vorzusehen und die folgenden Wissensbereiche abzudecken:
+
+a) allgemeine und spezielle Krankheitslehre psychischer und psychisch mitbedingter Erkrankungen im Kindes-, Jugend- und Erwachsenenalter einschließlich des Säuglings-, Kleinkind- und höheren Lebensalters,
+
+b) Epidemiologie und Komorbidität,
+
+c) klinisch-psychologische Diagnostik und Klassifikation,
+
+d) Modelle über Entstehung, Aufrechterhaltung und Verlauf psychischer und psychisch mitbedingter Erkrankungen im Kindes-, Jugend- und Erwachsenenalter einschließlich des Säuglings-, Kleinkind- und höheren Lebensalters unter Berücksichtigung der unterschiedlichen Störungsmodelle der wissenschaftlich geprüften und anerkannten psychotherapeutischen Verfahren und Methoden.
+
+6. psychologische Diagnostik
+
+Die studierenden Personen
+
+a) beurteilen psychodiagnostische Methoden der Persönlichkeits-, Leistungs- und neuropsychologischen Diagnostik bei Personen aller Alters- und Patientengruppen nach wissenschaftlich-methodischen Grundlagen, insbesondere nach solchen der Objektivität, der Zuverlässigkeit und der Gültigkeit,
+
+b) setzen psychodiagnostische Methoden der Persönlichkeits-, Leistungs- und neuropsychologischen Diagnostik situations- und patientenangemessen ein und bewerten die Ergebnisse,
+
+c) entwickeln psychologische Tests unter Berücksichtigung der Prinzipien der Testtheorien und Testkonstruktion,
+
+d) prüfen und beurteilen die Güte diagnostischer Erhebungsmethoden anhand von wissenschaftlichen Kriterien,
+
+e) erheben klinische und anamnestisch relevante Befunde,
+
+f) erstellen psychische Befunde unter Berücksichtigung der Kriterien der kategorialen Diagnostik psychischer Störungen sowie unter Berücksichtigung der Kennzeichen von Klassifikationssystemen und verwenden hierbei für den Einzelfall wissenschaftlich evaluierte, standardisierte und strukturierte Patientenbefragungen,
+
+g) setzen die dimensionale Diagnostik unter Anwendung psychometrischer Verfahren zur Beurteilung der Schwere und der Ausprägung von Symptomen sowie des Therapieverlaufs ein und reagieren angemessen auf Veränderungen der diagnostischen Befunde unter Berücksichtigung der methodischen Voraussetzungen.
+
+Zur Vermittlung der Inhalte der psychologischen Diagnostik sind bei der Planung der hochschulischen Lehre mindestens 12 ECTS-Punkte vorzusehen und die folgenden Wissensbereiche abzudecken:
+
+a) allgemeine diagnostische Verfahren und Methoden,
+
+b) diagnostische Verfahren und Methoden zur Verhaltensbeobachtung einschließlich der Verfahren und Methoden zur Patientenbeobachtung,
+
+c) Indikationen und diagnostische Prozesse bei Menschen aller Alters- und Patientengruppen,
+
+d) Merkmale von Klassifikationssystemen einschließlich ihrer Fehlerquellen,
+
+e) psychometrische Grundlagen des Messens als Voraussetzung für Testtheorien und Testkonstruktionen,
+
+f) psychische und psychopathologische Befunderhebung unter Berücksichtigung differentialdiagnostischer Erkenntnisse,
+
+g) Sprache und Interaktion im diagnostischen Prozess sowie Gesprächsführungsmethoden.
+
+7. allgemeine Verfahrenslehre der Psychotherapie
+
+Die studierenden Personen
+
+a) beurteilen die Wirkungsweise und Einsetzbarkeit der wissenschaftlich geprüften und anerkannten psychotherapeutischen Verfahren und Methoden sowie von evidenzbasierten Neuentwicklungen unter Einbeziehung der jeweiligen historischen Entwicklung, der Indikationsgebiete und der Wirksamkeit, der Ätiologie und Störungsmodelle und der den Verfahren und Methoden zugehörigen psychotherapeutischen Techniken,
+
+b) wenden bei der Indikationsstellung und der Behandlungsplanung die der Alters- und Patientengruppe angemessenen anerkannten Behandlungsleitlinien unter Beachtung des üblichen Vorgehens, der Qualitätssicherung sowie von Stärken und Schwächen in der Leitlinienentwicklung an,
+
+c) klären Patientinnen und Patienten und andere beteiligte oder zu beteiligende Personen angemessen über anerkannte Behandlungsleitlinien auf.
+
+Zur Vermittlung der Inhalte der allgemeinen Verfahrenslehre der Psychotherapie sind bei der Planung der hochschulischen Lehre mindestens 8 ECTS-Punkte vorzusehen und die folgenden Wissensbereiche abzudecken:
+
+a) die wissenschaftlich geprüften und anerkannten psychotherapeutischen Verfahren und Methoden,
+
+b) anerkannte Merkmale für die Bewertung der wissenschaftlichen Evidenz der wissenschaftlich geprüften und anerkannten psychotherapeutischen Verfahren und Methoden sowie von evidenzbasierten Neuentwicklungen.
+
+8. präventive und rehabilitative Konzepte psychotherapeutischen Handelns
+
+Die studierenden Personen
+
+a) beurteilen aufgrund der Wirksamkeit von verhaltens- und verhältnisorientierten Präventions-, Interventions- und Rehabilitationsmerkmalen und -konzepten deren Nutzen zum Erhalt oder zur Wiederherstellung von Gesundheit oder zur Verminderung von Gesundheitsbeeinträchtigungen,
+
+b) erkennen gesundheitsrelevante Aspekte verschiedener Lebenswelten einschließlich der vorhandenen Ressourcen und Resilienzfaktoren,
+
+c) nutzen die Schnittstellen und Kooperationsmöglichkeiten von Lebens-, Versorgungs- oder Organisationsbereichen und unterstützen den Ausbau von weiteren Schnittstellen und Kooperationsmöglichkeiten,
+
+d) verfügen über Grundkenntnisse der sozialrechtlichen, zivilrechtlichen und weiteren einschlägigen Vorschriften zum Kinderschutz sowie der angrenzenden Rechtsgebiete.
+
+Zur Vermittlung der Inhalte der präventiven und rehabilitativen Konzepte psychotherapeutischen Handelns sind bei der Planung der hochschulischen Lehre mindestens 2 ECTS-Punkte vorzusehen und die folgenden Wissensbereiche abzudecken:
+
+a) Merkmale und Funktion von Prävention und Rehabilitation unter Berücksichtigung der Belange unterschiedlicher Alters- und Patientengruppen,
+
+b) Präventionsprogramme und Rehabilitationsansätze unter Berücksichtigung der Belange unterschiedlicher Alters- und Patientengruppen.
+
+9. wissenschaftliche Methodenlehre
+
+Die studierenden Personen
+
+a) beschreiben die historische Entwicklung der Psychologie und Psychotherapie sowie ihre Beziehung zu benachbarten Gebieten angemessen und bringen die historische Entwicklung der Psychologie und Psychotherapie in Bezug zur heutigen Versorgungslandschaft,
+
+b) erläutern die Wissenschaftsgeschichte und Erkenntnistheorie mit Bezug auf die Psychologie und Psychotherapie einschließlich ihrer Hauptströmungen und Forschungsmethoden angemessen,
+
+c) wenden Begriffe, Methoden und Ergebnisse der qualitativen und quantitativen Forschung in der psychologischen Grundlagen- und Anwendungsforschung an,
+
+d) beurteilen die Auswirkungen von Forschungsmethoden auf Untersuchungspopulationen und wenden deskriptive und inferenzstatistische Methoden sowie weitere statistische Verfahren zur Auswertung von Ergebnissen grundlagen- und anwendungsbezogener Studien in verschiedenen Bereichen der psychologischen und psychotherapeutischen Forschung an,
+
+e) planen wissenschaftliche Untersuchungen, führen diese Untersuchungen durch und werten sie aus,
+
+f) lassen Projekterfahrungen in die Planung und Durchführung von wissenschaftlichen Studien sowie in die Auswertung und Darstellung von eigenen Forschungsergebnissen einfließen.
+
+Zur Vermittlung der Inhalte der wissenschaftlichen Methodenlehre sind bei der Planung der hochschulischen Lehre mindestens 15 ECTS-Punkte vorzusehen und die folgenden Wissensbereiche abzudecken:
+
+a) Geschichte der Psychologie und Psychotherapie,
+
+b) Methoden und wissenschaftliche Konzepte für die Erforschung menschlichen Verhaltens und Erlebens einschließlich epidemiologischer Forschung,
+
+c) deskriptive und Inferenz-Statistik sowie statistische Methoden der Evaluationsforschung,
+
+d) Planung und Durchführung wissenschaftlicher Studien,
+
+e) Datenerhebung und Datenanalyse unter Nutzung digitaler Technologien.
+
+10. Berufsethik und Berufsrecht
+
+Die studierenden Personen
+
+a) benennen ethische Prinzipien für wissenschaftliches und praktisches Handeln, schätzen diese ein und wenden sie an,
+
+b) erkennen Verstöße gegen ethische Prinzipien im wissenschaftlichen und praktischen Handeln und ergreifen Maßnahmen, um diesen Verstößen in geeigneter Weise entgegenzusteuern.
+
+Zur Vermittlung der Inhalte der Berufsethik und des Berufsrechts sind bei der Planung der hochschulischen Lehre mindestens 2 ECTS-Punkte vorzusehen und die folgenden Wissensbereiche abzudecken:
+
+a) Ethik in Forschung und Praxis,
+
+b) berufsrechtliche Vorgaben des psychotherapeutischen Handelns,
+
+c) sozialrechtliche Vorgaben der psychotherapeutischen Versorgung.
+
+### Anlage 2 — (zu § 8 Nummer 2) Inhalte, die im Masterstudiengang im Rahmen der hochschulischen Lehre zu vermitteln und bei dem Antrag auf Zulassung zur psychotherapeutischen Prüfung nachzuweisen sind
+
+(Fundstelle: BGBl. I 2020, 473 - 475)
+
+1. wissenschaftliche Vertiefung
+
+Die studierenden Personen erfassen und beurteilen selbständig Forschungsparadigmen und aktuelle Forschungsergebnisse in einem vertieften psychologischen Grundlagenbereich, um sie bei der eigenen beruflichen Tätigkeit zu nutzen.
+
+Zur Vermittlung der Inhalte der wissenschaftlichen Vertiefung sind bei der Planung der hochschulischen Lehre mindestens 6 ECTS-Punkte vorzusehen und die spezialisierten Wissensbereiche der wissenschaftlich systematisierten und kontrollierten Erfassung vertieften menschlichen Verhaltens und Erlebens bei Gesundheit und Krankheit abzudecken.
+
+2. vertiefte Forschungsmethodik
+
+Die studierenden Personen
+
+a) wenden komplexe und multivariate Erhebungs- und Auswertungsmethoden zur Evaluierung und Qualitätssicherung von Interventionen an,
+
+b) nutzen und beurteilen einschlägige Forschungsstudien und deren Ergebnisse für die Psychotherapie,
+
+c) planen selbständig Studien zur Neu- oder Weiterentwicklung der Psychotherapieforschung oder der Forschung in angrenzenden Bereichen, führen solche Studien durch, werten sie aus und fassen sie zusammen,
+
+d) bewerten wissenschaftliche Befunde sowie Neu- oder Weiterentwicklungen in der Psychotherapie inhaltlich und methodisch in Bezug auf deren Forschungsansatz und deren Aussagekraft, so dass sie daraus fundierte Handlungsentscheidungen für die psychotherapeutische Diagnostik, für psychotherapeutische Interventionen und für die Beratung ableiten können.
+
+Zur Vermittlung der Inhalte der vertieften Forschungsmethodik sind bei der Planung der hochschulischen Lehre mindestens 6 ECTS-Punkte vorzusehen und die folgenden Wissensbereiche abzudecken:
+
+a) multivariate Verfahren und Messtheorie,
+
+b) Evaluierung wissenschaftlicher Befunde und deren Integration in die eigene psychotherapeutische Tätigkeit.
+
+3. spezielle Störungs- und Verfahrenslehre der Psychotherapie
+
+Die studierenden Personen
+
+a) erfassen psychologische und neuropsychologische Störungsbilder sowie psychische Aspekte bei körperlichen Erkrankungen bei allen Alters- und Patientengruppen unter Berücksichtigung wissenschaftlicher Erkenntnisse,
+
+b) schätzen die Chancen, Risiken und Grenzen der unterschiedlichen wissenschaftlich geprüften und anerkannten psychotherapeutischen Verfahren und Methoden wissenschaftlich fundiert und in Abhängigkeit von Lebensalter, Krankheitsbildern, sozialen und Persönlichkeitsmerkmalen, Gewalterfahrungen sowie dem emotionalen und intellektuellen Entwicklungsstand der betroffenen Patientinnen oder Patienten ein,
+
+c) erläutern ihre Einschätzung der Chancen, Risiken und Grenzen der unterschiedlichen wissenschaftlich geprüften und anerkannten psychotherapeutischen Verfahren und Methoden den Patientinnen und Patienten, anderen beteiligten oder zu beteiligenden Personen, Institutionen oder Behörden,
+
+d) wählen auf der Grundlage vorangegangener Diagnostik, Differentialdiagnostik und Klassifikation die dem Befund sowie der Patientin oder dem Patienten angemessenen wissenschaftlich fundierten Behandlungsleitlinien aus,
+
+e) entwickeln selbständig wissenschaftlich fundierte Fallkonzeptionen und die entsprechende Behandlungsplanung und beachten die Besonderheiten der jeweiligen Altersgruppe, der jeweiligen Krankheitsbilder und des jeweiligen Krankheitskontextes sowie des emotionalen und intellektuellen Entwicklungsstandes der betroffenen Patientinnen und Patienten,
+
+f) erklären auf dem aktuellen Stand der Wissenschaft psychische und psychisch mitbedingte Erkrankungen im Kindes-, Jugend- und Erwachsenenalter einschließlich des höheren Lebensalters.
+
+Zur Vermittlung der Inhalte der speziellen Störungs- und Verfahrenslehre der Psychotherapie sind bei der Planung der hochschulischen Lehre mindestens 11 ECTS-Punkte vorzusehen und die folgenden Wissensbereiche abzudecken:
+
+a) psychotherapeutische Behandlung nach Zielgruppen (Kinder und Jugendliche, Erwachsene, ältere Menschen, Menschen mit Behinderung, Menschen aus unterschiedlichen Kulturkreisen) und die Besonderheiten der Zielgruppen,
+
+b) psychotherapeutische Behandlung nach Störungsbildern und die Besonderheiten der Störungsbilder,
+
+c) psychotherapeutische Behandlung nach Setting (Einzeltherapie, Paar- und Familientherapie, Gruppentherapie, Notfall- und Krisenintervention) und die Besonderheiten des Settings,
+
+d) psychotherapeutische Behandlung nach wissenschaftlich geprüften und anerkannten Verfahren und Methoden sowie die Besonderheiten der wissenschaftlich geprüften und anerkannten Verfahren und Methoden,
+
+e) Fallkonzeption und Behandlungsplanung,
+
+f) Weiterentwicklung bestehender und Entwicklung neuer psychotherapeutischer Verfahren und Methoden.
+
+4. angewandte Psychotherapie
+
+Die studierenden Personen
+
+a) nehmen die Behandlungsplanung gemäß den unterschiedlichen Settings (Einzeltherapie, Gruppentherapie, Paar- und Familientherapie) und unter Berücksichtigung der Besonderheit von stationärer oder ambulanter Versorgung vor,
+
+b) beraten Patientinnen und Patienten sowie andere beteiligte oder zu beteiligende Personen anhand der spezifischen Merkmale und Behandlungsansätze der klinischen Versorgung insbesondere in den Bereichen Psychiatrie, Psychosomatik, Neuropsychologie, Prävention, Rehabilitation oder Forensik und der ambulanten Versorgung angemessen über die spezifischen Indikationen der unterschiedlichen Versorgungseinrichtungen,
+
+c) überführen Patientinnen und Patienten bei Bedarf angemessen in die weitere Versorgung an der entsprechenden Einrichtung,
+
+d) schätzen die Notwendigkeit einer alternativen oder additiven Versorgung durch psychologische, psychosoziale, pädagogische, sozialpädagogische, rehabilitative oder medizinische Interventionen ein und leiten diese Interventionen, sofern erforderlich, in die Wege,
+
+e) beachten die für eine Tätigkeit im Gesundheitswesen notwendigen berufs- und sozialrechtlichen Grundlagen einschließlich institutioneller und struktureller Rahmenbedingungen bei der Ausübung von Psychotherapie.
+
+Zur Vermittlung der Inhalte der angewandten Psychotherapie sind unter Einbindung von geeigneten Fallbeispielen bei der Planung der hochschulischen Lehre mindestens 5 ECTS-Punkte vorzusehen und die folgenden Wissensbereiche abzudecken:
+
+a) Kennzeichnungen des Versorgungssystems unter besonderer Berücksichtigung von psychischen Störungen mit Krankheitswert, bei denen Psychotherapie indiziert ist,
+
+b) ambulante Psychotherapie bei Kindern, Jugendlichen, Erwachsenen, älteren Menschen und Menschen mit Behinderung,
+
+c) klinische Versorgung insbesondere in den Bereichen Psychiatrie, Psychosomatik, Neuropsychologie oder Forensik,
+
+d) psychosoziale Versorgung insbesondere in den Bereichen Prävention, Rehabilitation oder Beratung.
+
+5. Dokumentation, Evaluierung und Organisation psychotherapeutischer Behandlungen
+
+Die studierenden Personen
+
+a) dokumentieren ihr psychotherapeutisches Handeln und überprüfen ihr Handeln zur Verbesserung der Behandlungsqualität kontinuierlich,
+
+b) beurteilen die Struktur-, Prozess- und Ergebnisqualität psychotherapeutischer und psychosozialer Maßnahmen sowie von Settings,
+
+c) evaluieren psychotherapeutisches Handeln sowohl bei Einzelfällen wie auch im Behandlungssetting unter Anwendung wissenschaftsmethodischer Kenntnisse und unter Berücksichtigung qualitätsrelevanter Aspekte,
+
+d) beurteilen Maßnahmen des kontinuierlichen Qualitätsmanagements sowie Maßnahmen zur kontinuierlichen Qualitätsverbesserung,
+
+e) ergreifen selbständig angemessene Maßnahmen, um die Patientensicherheit zu gewährleisten,
+
+f) leiten interdisziplinäre Teams.
+
+Zur Vermittlung der Inhalte der Dokumentation, Evaluierung und Organisation psychotherapeutischer Behandlungen sind bei der Planung der hochschulischen Lehre mindestens 2 ECTS-Punkte vorzusehen und die folgenden Wissensbereiche abzudecken:
+
+a) Qualitätssicherung und Qualitätsmanagement,
+
+b) Methoden der Prüfung, zur Sicherung und zur weiteren Verbesserung der psychotherapeutischen Versorgung unter Berücksichtigung der Anforderungen und Rahmenbedingungen des Gesundheitssystems,
+
+c) Zuständigkeiten und Kompetenzen der Berufsgruppen im Gesundheitswesen sowie Besonderheiten bei Führungsfunktionen.
+
+6. vertiefte psychologische Diagnostik und Begutachtung
+
+Die studierenden Personen
+
+a) entwickeln und bewerten psychodiagnostische Verfahren nach aktuellen testtheoretischen Modellen,
+
+b) erstellen Gutachten zu klinisch-psychologischen oder psychotherapeutischen Fragestellungen nach dem allgemeinen Stand der wissenschaftlichen Begutachtung,
+
+c) entscheiden nach wissenschaftlichen Kriterien, welche diagnostischen Verfahren unter Berücksichtigung der jeweiligen Fragestellung einschließlich des Lebensalters, der Persönlichkeitsmerkmale, des sozialen Umfeldes sowie des emotionalen und des intellektuellen Entwicklungsstandes von Patientinnen und Patienten situationsangemessen anzuwenden sind, führen diese Verfahren im Einzelfall durch, werten die Ergebnisse aus und interpretieren die Ergebnisse,
+
+d) setzen diagnostische Verfahren zur Erkennung von Risikoprofilen, Suizidalität, Anzeichen von Kindeswohlgefährdung sowie von Anzeichen von Gewalterfahrungen körperlicher, psychischer, sexueller Art und ungünstiger Behandlungsverläufe angemessen ein,
+
+e) erheben und beurteilen systematisch Verlaufs- und Veränderungsprozesse,
+
+f) bearbeiten und bewerten wissenschaftlich gutachterliche Fragestellungen, die die psychotherapeutische Versorgung betreffen, einschließlich von Fragestellungen zu Arbeits-, Berufs- und Erwerbsunfähigkeit sowie zum Grad der Behinderung oder zum Grad der Schädigung,
+
+g) erkennen die Grenzen der eigenen diagnostischen Kompetenz und Urteilsfähigkeit und leiten, soweit notwendig, Maßnahmen zur eigenen Unterstützung ein.
+
+Zur Vermittlung der Inhalte der vertieften psychologischen Diagnostik und Begutachtung sind bei der Planung der hochschulischen Lehre mindestens 7 ECTS-Punkte vorzusehen und die folgenden Wissensbereiche abzudecken:
+
+a) diagnostische Modelle und Methoden,
+
+b) Methoden der Zielsetzung, des Aufbaus, Verfassens und Präsentierens von psychologischen Gutachten mit Bezug auf die Psychotherapie,
+
+c) Beurteilung von Fragestellungen der Arbeits-, Berufs- und Erwerbsunfähigkeit sowie zum Grad der Behinderung oder Schädigung,
+
+d) Grundlagen zur Beurteilung von Fragestellungen mit familien- oder strafrechtsrelevanten Inhalten.
+
+7. berufsqualifizierende Tätigkeit II – vertiefte Praxis der Psychotherapie
+
+Die studierenden Personen
+
+a) führen psychotherapeutische Erstgespräche, Problem- und Zielanalysen sowie die Therapieplanung durch,
+
+b) setzen psychotherapeutische Basistechniken als Grundlage der unterschiedlichen wissenschaftlich geprüften und anerkannten psychotherapeutischen Verfahren und Methoden bei Kindern und Jugendlichen sowie bei Erwachsenen unter Berücksichtigung von Besonderheiten der jeweiligen Alters- und Patientengruppe ein,
+
+c) führen allgemeine Beratungsgespräche unter Berücksichtigung wissenschaftlich relevanter Erkenntnisse und mittels eines der Situation angemessenen Gesprächsverhaltens durch und berücksichtigen Aspekte der partizipativen Entscheidungsfindung,
+
+d) klären Patientinnen und Patienten sowie andere beteiligte oder zu beteiligende Personen individuell angemessen über die wissenschaftlichen Erkenntnisse, Störungsmodelle und wissenschaftlich fundierten Behandlungsleitlinien zu den verschiedenen Krankheitsbildern der unterschiedlichen Alters- und Patientengruppen auf,
+
+e) führen psychoedukative Maßnahmen durch,
+
+f) erklären Patientinnen und Patienten das Behandlungsrational unterschiedlicher wissenschaftlich geprüfter und anerkannter psychotherapeutischer Verfahren und Methoden individuell angemessen,
+
+g) beachten Aspekte der therapeutischen Beziehung, um auftretende Probleme in der Behandlungs- und Veränderungsmotivation von Patientinnen und Patienten sowie von Therapeutinnen und Therapeuten zu erkennen, angemessen zu thematisieren und in geeigneter Weise zu lösen,
+
+h) erkennen Notfall- und Krisensituationen einschließlich der Suizidalität oder Anzeichen von Kindeswohlgefährdung, Anzeichen von Gewalterfahrungen körperlicher, psychischer, sexueller Art sowie Fehlentwicklungen im Behandlungsverlauf selbständig und ergreifen geeignete Maßnahmen, um Schaden für Patientinnen und Patienten abzuwenden.
+
+Eine selbständige Arbeit an Patienten wird bei der Vermittlung der Inhalte noch nicht erwartet. Zur Vermittlung der Inhalte der berufsqualifizierenden Tätigkeit II – vertiefte Praxis der Psychotherapie sind bei der Planung der hochschulischen Lehre mindestens 15 ECTS-Punkte vorzusehen.
+
+8. Selbstreflexion
+
+Die studierenden Personen
+
+a) reflektieren das eigene psychotherapeutische Handeln, die Stärken und Schwächen der eigenen Persönlichkeit und ihrer Auswirkungen auf das eigene psychotherapeutische Handeln,
+
+b) nehmen Verbesserungsvorschläge an,
+
+c) nehmen eigene Emotionen, Kognitionen, Motive und Verhaltensweisen im therapeutischen Prozess wahr und regulieren sie, um sie bei der Optimierung von therapeutischen Prozessen zu berücksichtigen oder die Kompetenzen zur Selbstregulation kontinuierlich zu verbessern,
+
+d) erkennen Grenzen des eigenen psychotherapeutischen Handelns und leiten geeignete Maßnahmen daraus ab.
+
+Zur Vermittlung der Inhalte der Selbstreflexion sind bei der Planung der hochschulischen Lehre mindestens 2 ECTS-Punkte vorzusehen.
+
+### Anlage 3 — (zu § 33 Absatz 2) Zeugnis über die psychotherapeutische Prüfung
+
+(Fundstelle: BGBl. I 2020, 476)
+
+(Ausstellende Stelle)
+
+| Frau/Herr ..............................................................................................., |  |  |
+| --- | --- | --- |
+| geboren am ..................................................... | in .............................. , |  |
+| hat die psychotherapeutische Prüfung bestanden. |  |  |
+| Sie/Er hat die mündlich-praktische Fallprüfung am .................. in .................. mit der Note „ ...........................“ bestanden. |  |  |
+| Sie/Er hat die anwendungsorientierte Parcoursprüfung am ............... in ............... mit der Note „ ......................“ bestanden. |  |  |
+| Ort, Datum........................................., ......................................... |  |  |
+| Stempel |  |  |
+| ......................................................................................... (Unterschrift) |  |  |
+
+### Anlage 4 — (zu § 40 Absatz 1) Niederschrift über die mündlich-praktische Fallprüfung nach § 40 der Approbationsordnung für Psychotherapeutinnen und Psychotherapeuten
+
+(Fundstelle: BGBl. I 2020, 477)
+
+| Frau/Herr ..............................................................................................., |  |  |
+| --- | --- | --- |
+| geboren am .............................................. | in ...................................... , |  |
+| hat am .......................................................................... die mündlich-praktische Fallprüfung nach § 38 der Approbationsordnung für Psychotherapeutinnen und Psychotherapeuten abgelegt. |  |  |
+| Beginn und Ende der mündlich-praktischen Fallprüfung: .......................................................................................................................... |  |  |
+| Gegenstand der mündlich-praktischen Fallprüfung: .................................................................................................................................. |  |  |
+| Verlauf der mündlich-praktischen Fallprüfung: ........................................................................................................................................... |  |  |
+| Sonstige Bemerkungen: ............................................................................................................................................................................ |  |  |
+| Sie/Er hat für das Sitzungsprotokoll den Notenwert „ ....................................“, |  |  |
+| für die in der mündlich-praktischen Fallprüfung erbrachte Leistung den Notenwert „ ....................................“ und |  |  |
+| die Gesamtnote „ ....................................................................... “ erhalten. |  |  |
+| Sie/Er hat die mündlich-praktische Fallprüfung bestanden/nicht bestanden. |  |  |
+| Tragende Gründe der Entscheidung: |  |  |
+| Ort, Datum ................................., .................................. |  |  |
+| ........................................................................................ (Unterschrift der/des Vorsitzenden der mündlich-praktischen Fallprüfung) | ............................................................................ (Unterschrift der weiteren Prüferin/des weiteren Prüfers) |  |
+
+### Anlage 5 — (zu § 59 Absatz 1) Approbationsurkunde
+
+(Fundstelle: BGBl. I 2020, 478)
+
+| Frau/Herr ................................................................................., |  |  |
+| --- | --- | --- |
+| (Vorname, Nachname und gegebenenfalls abweichender Geburtsname) |  |  |
+| geboren am .................................... | in ........................................... , | erfüllt |
+| die Voraussetzungen des § 2 Absatz 1 des Psychotherapeutengesetzes. |  |  |
+| Mit Wirkung vom heutigen Tag wird ihr/ihm die |  |  |
+| Approbation als Psychotherapeutin/Psychotherapeut |  |  |
+| erteilt. |  |  |
+| Die Approbation berechtigt zur Ausübung des psychotherapeutischen Berufs. |  |  |
+| Ort, Datum ......................................., ....................................... |  |  |
+| Siegel |  |  |
+| .................................................................................................. (Unterschrift) |  |  |
 
 ___________
 
-### Anlage 6 — (zu § 65 Absatz 5)
+Nicht Zutreffendes streichen.
 
-### Anlage 7 — (zu § 67 Absatz 4)
+### Anlage 6 — (zu § 65 Absatz 5) Bescheinigung über die Kenntnisprüfung nach den §§ 64 und 65 der Approbationsordnung für Psychotherapeutinnen und Psychotherapeuten
 
-### Anlage 8 — (zu § 69 Absatz 6)
+(Fundstelle: BGBl. I 2020, 479)
 
-### Anlage 9 — (zu § 78 Absatz 5)
+| Frau/Herr ............................................................................., |  |  |
+| --- | --- | --- |
+| geboren am ............................. | in ..................................... , |  |
+| ist am ....................................... | in ..................................... | geprüft worden. |
+| Gegenstand der Kenntnisprüfung: ................................................................................................................................... |  |  |
+| Verlauf der Kenntnisprüfung: ........................................................................................................................................... |  |  |
+| Sonstige Bemerkungen: .................................................................................................................................................. |  |  |
+| Sie/Er hat die Kenntnisprüfung bestanden/nicht bestanden. |  |  |
+| Tragende Gründe der Entscheidung: .............................................................................................................................. |  |  |
+| Ort, Datum ....................................., ..................................... |  |  |
+| ............................................................................................. (Unterschrift der/des Vorsitzenden der Kenntnisprüfung) |  |  |
 
-### Anlage 10 — (zu § 80)
+### Anlage 7 — (zu § 67 Absatz 4) Bescheinigung über die Teilnahme am Anpassungslehrgang nach den §§ 66 und 67 der Approbationsordnung für Psychotherapeutinnen und Psychotherapeuten
+
+(Fundstelle: BGBl. I 2020, 480)
+
+| Frau/Herr ............................................................................., |  |  |
+| --- | --- | --- |
+| geboren am .......................... | in ......................................, |  |
+| hat in der Zeit vom ............................. bis............................. regelmäßig und mit Erfolg an dem Anpassungslehrgang nach den §§ 66 und 67 teilgenommen. |  |  |
+| Bezeichnung der Einrichtung: ......................................................................................................................................... |  |  |
+| Sonstige Bemerkungen: ................................................................................................................................................. |  |  |
+| Ort, Datum ............................., ............................. |  |  |
+| .................................................................................... | ......................................................................................... |  |
+| (Unterschrift/en der Vertreterin/des Vertreters der Einrichtung) | (Stempel) |  |
+
+### Anlage 8 — (zu § 69 Absatz 6) Bescheinigung über die Eignungsprüfung nach den §§ 68 und 69 der Approbationsordnung für Psychotherapeutinnen und Psychotherapeuten
+
+(Fundstelle: BGBl. I 2020, 481)
+
+| Frau/Herr ................................................................................., |  |  |
+| --- | --- | --- |
+| geboren am ............................... | in ...................................... , |  |
+| ist am ...................................... | in ...................................... | geprüft worden. |
+| Beginn und Ende der Eignungsprüfung: .................................................................................................................. |  |  |
+| Gegenstand der Eignungsprüfung: .......................................................................................................................... |  |  |
+| Verlauf der Eignungsprüfung: ................................................................................................................................... |  |  |
+| Sonstige Bemerkungen: ........................................................................................................................................... |  |  |
+| Sie/Er hat die Eignungsprüfung bestanden/nicht bestanden. |  |  |
+| Tragende Gründe der Entscheidung: ........................................................................................................................ |  |  |
+| Ort, Datum ......................................, ................................... |  |  |
+| .............................................................................................. (Unterschrift der/des Vorsitzenden der Eignungsprüfung) | ............................................................................ (Unterschrift der weiteren Prüferin/des weiteren Prüfers) |  |
+
+### Anlage 9 — (zu § 78 Absatz 5) Erlaubnis zur vorübergehenden Berufsausübung des psychotherapeutischen Berufs
+
+(Fundstelle: BGBl. I 2020, 482)
+
+| Frau/Herr .........................................................................., |  |  |
+| --- | --- | --- |
+| (Vorname, Nachname und gegebenenfalls abweichender Geburtsname) |  |  |
+| geboren am ........................... | in ................................... , |  |
+| wird nach § 3 Absatz 1 des Psychotherapeutengesetzes die Erlaubnis zur vorübergehenden Ausübung des psycho- therapeutischen Berufs |  |  |
+| in/an ..................................................................... |  |  |
+| für die Zeit vom .............................................. bis ...................................................................... auf Widerruf erteilt. |  |  |
+| Beschränkungen und Nebenbestimmungen: ............................................................................................................ |  |  |
+| Ort, Datum ...................................., .................................... |  |  |
+| Siegel |  |  |
+| ........................................................................ (Unterschrift) |  |  |
+
+### Anlage 10 — (zu § 80) Erlaubnis zur partiellen Berufsausübung des psychotherapeutischen Berufs
+
+(Fundstelle: BGBl. I 2020, 483)
+
+| Frau/Herr ..........................................................................................., |  |  |
+| --- | --- | --- |
+| (Vorname, Nachname und gegebenenfalls abweichender Geburtsname) |  |  |
+| geboren am ............................. | in ................................... , |  |
+| wird nach § 4 Absatz 1 des Psychotherapeutengesetzes die Erlaubnis zur partiellen Berufsausübung erteilt. |  |  |
+| Die Ausübung des psychotherapeutischen Berufs beschränkt sich auf folgende Tätigkeiten und Beschäftigungsstellen: .......................................................................................................................................................................................... |  |  |
+| Ort, Datum ................................., .................................. |  |  |
+| Siegel |  |  |
+| .......................................................................... (Unterschrift) |  |  |

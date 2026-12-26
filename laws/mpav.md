@@ -18,6 +18,8 @@ Diese Rechtsverordnung gilt für Produkte nach § 3 Nummer 1 des Medizinprodukte
 
 2. in Anlage 1 zu dieser Verordnung aufgeführt sind,
 
+dürfen nur bei Vorliegen einer ärztlichen oder zahnärztlichen Verschreibung an andere Personen als Ärzte und Zahnärzte abgegeben werden (verschreibungspflichtige Produkte). Satz 1 gilt nicht, soweit ein verschreibungspflichtiges Produkt an andere Hersteller von Produkten oder deren Bevollmächtigte oder Händler von Produkten abgegeben wird.
+
 (2) Die Verschreibung muss enthalten:
 
 1. Name, Vorname, Berufsbezeichnung und Anschrift der Praxis oder der Klinik der verschreibenden ärztlichen oder zahnärztlichen Person (verschreibende Person) einschließlich einer Telefonnummer zur Kontaktaufnahme,
@@ -60,6 +62,8 @@ Produkte
 
 3. die in Anlage 2 zu dieser Verordnung aufgeführt sind,
 
+dürfen berufs- und gewerbsmäßig für den Endverbrauch nur durch Apotheken in den Verkehr gebracht werden (apothekenpflichtige Produkte).
+
 ### § 4 — Sonstige Abgabebeschränkungen
 
 (1) Die Abgabestelle muss die betrieblichen Voraussetzungen für eine sachgerechte Lagerung der vorrätig gehaltenen Produkte erfüllen. Eine Abgabe von Produkten, die nicht zur Anwendung durch Laien vorgesehen sind, darf nur an Fachkreise nach § 3 Nummer 2 des Medizinprodukterecht-Durchführungsgesetzes erfolgen, es sei denn, eine ärztliche oder zahnärztliche Verschreibung wird vorgelegt. Die Vorschriften der Apothekenbetriebsordnung über das Inverkehrbringen und die Lagerung von Produkten bleiben unberührt.
@@ -71,6 +75,8 @@ Produkte
 2. zur Anwendung durch Laien angeboten werden und nicht der Klasse I nach den Klassifizierungsregeln des Anhangs VIII der Verordnung (EU) 2017/745 angehören oder die
 
 3. In-vitro-Diagnostika zur Eigenanwendung sind.
+
+Dies gilt nicht bei einer Abgabe an Fachkreise nach § 3 Nummer 2 des Medizinprodukterecht-Durchführungsgesetzes.
 
 (3) Die Sachkenntnis zur fachlichen Beratung wird bei Ärzten, Zahnärzten, Medizinprodukteberatern nach § 83 des Medizinprodukterecht-Durchführungsgesetzes, Drogisten, Gesundheitshandwerkern gemäß Anlage A Nummer 33 bis 37 der Handwerksordnung und bei Leistungserbringern, die nachweislich die Anforderungen des § 126 Absatz 1 Satz 2 des Fünften Buches Sozialgesetzbuch erfüllen, für die jeweils von ihrer Ausbildung erfassten Gruppen von Produkten vorausgesetzt.
 
@@ -94,9 +100,13 @@ Produkte
 
 ### Anlage 1 — (zu § 2 Absatz 1 Satz 1 Nummer 2)
 
+(Fundstelle: BGBl. I 2014, 1228, bzgl. der einzelnen Änderungen vgl. Fußnote)
+
 – Oral zu applizierende Sättigungspräparate auf Cellulosebasis mit definiert vorgegebener Geometrie – zur Behandlung des Übergewichts und zur Gewichtskontrolle –
 
 ### Anlage 2 — (zu § 3 Nummer 3)
+
+(Fundstelle: BGBl. I 2014, 1228, bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 – Hämodialysekonzentrate
 

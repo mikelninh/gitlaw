@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung einer Bundesmünze im Nennwert von 10
-Deutschen Mark (2. Motiv der Olympiamünze - Ausgabe 1970)
+# Bekanntmachung über die Ausprägung einer Bundesmünze im Nennwert von 10 Deutschen Mark (2. Motiv der Olympiamünze - Ausgabe 1970)
 
 **Abkürzung:** OlympiaMünz2Bek
 **Ausfertigungsdatum:** 1971-07-02
@@ -24,4 +23,10 @@ Deutschen Mark (2. Motiv der Olympiamünze - Ausgabe 1970)
 
 ### Schlußformel
 
+Der Bundesminister für Wirtschaft und Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Inhalt: nicht darstellbare Abbildung)
+
+Fundstelle: BGBl I 1971, 870

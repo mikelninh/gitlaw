@@ -3,6 +3,7 @@
 **Abkürzung:** DHRV
 **Ausfertigungsdatum:** 2019-05-21
 **Stand:** Geändert durch Art. 7a G v. 9.8.2019 I 1202
+**Hinweis:** Gem. § 33 Abs. 2 dieser V tritt Abschnitt 5 mWv 1.10.2021 außer Kraft
 
 ---
 
@@ -112,6 +113,16 @@ Das Bundesministerium für Gesundheit verordnet
 
 4. die nach § 10 Absatz 1 oder Absatz 2 hinzugezogenen Sachverständigen, beschränkt auf diejenigen Tagesordnungspunkte, zu deren Vorbereitung sie hinzugezogen wurden.
 
+Bei Bedarf können von der Geschäftsstelle in Abstimmung mit dem Vorsitz weitere Personen als zur Teilnahme an der Sitzung Berechtigte geladen werden, insbesondere:
+
+1. die leitende Person des Arbeitskreises Blut nach § 24 des Transfusionsgesetzes,
+
+2. Vertretungen des Paul-Ehrlich-Instituts,
+
+3. Vertretungen des Bundesinstituts für Arzneimittel und Medizinprodukte sowie
+
+4. Vertretungen des Robert Koch-Instituts.
+
 (7) Die nach Absatz 6 Satz 1 Nummer 2 bis 4 und Satz 2 zur Sitzungsteilnahme Berechtigten nehmen mit beratender Stimme an den Sitzungen teil.
 
 (8) Kann ein Mitglied an einer Sitzung nicht teilnehmen, so unterrichtet es hierüber unverzüglich die Geschäftsstelle nach § 18.
@@ -157,6 +168,8 @@ Das Bundesministerium für Gesundheit verordnet
 3. sie die Hinzuziehung eines Sachverständigen betreffen oder
 
 4. eine besondere Dringlichkeit für eine Beschlussfassung vorliegt.
+
+Die Entscheidung, ob eine Beschlussfassung im schriftlichen Verfahren stattfindet, trifft der Vorsitz. Im schriftlichen Verfahren beträgt die Frist zur Abgabe der Stimme zwei Wochen. Die Frist beginnt mit der Zusendung der in § 6 Absatz 4 genannten Unterlagen durch die Geschäftsstelle an die Mitglieder. Bei einer Zusendung der Unterlagen durch die Post im Inland gelten die Unterlagen am dritten Tag nach der Absendung als zugesandt. Die Stimme ist gegenüber der Geschäftsstelle abzugeben. Eine nicht fristgerecht abgegebene Stimme gilt als nicht abgegeben und ist als Enthaltung zu werten. Die Beschlüsse gelten als gefasst, wenn einstimmige zustimmende schriftliche Erklärungen von mindestens sechs Mitgliedern bei der Geschäftsstelle innerhalb der Frist nach Satz 3 eingegangen sind. Die Geschäftsstelle informiert die Mitglieder des Lenkungsausschusses über das Ergebnis der Abstimmung.
 
 ### § 9 — Arbeitsgruppen
 
@@ -388,6 +401,8 @@ Zu Zwecken der Verbesserung der Patientenversorgung übermittelt die Geschäftss
 
 8. die Angabe, ob eine Zusammenführung der beantragten Daten untereinander oder mit externen Datenbeständen vorgesehen ist.
 
+Der Antrag ist in dem von der Geschäftsstelle auf der Internetseite des Registers bekannt gemachten Formular einzureichen.
+
 (2) Die Geschäftsstelle prüft den Antrag auf Vollständigkeit. Sind die Angaben und Unterlagen unvollständig, gibt sie dem Antragsteller Gelegenheit, die fehlenden Angaben und Unterlagen innerhalb einer angemessenen Frist vorzulegen.
 
 (3) Sobald der Geschäftsstelle alle Angaben und Unterlagen nach Absatz 1 vorliegen, erstellt sie den Entwurf eines Entscheidungsvorschlags des Lenkungsausschusses nach Absatz 5. Die Geschäftsstelle übermittelt dem Lenkungsausschuss die Angaben und Unterlagen nach Absatz 1 und den Entwurf Entscheidungsvorschlags.
@@ -482,4 +497,14 @@ Diese Verordnung gilt auch für die Erhebung von Gebühren für individuell zure
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage — (zu § 28)
+### Anlage — (zu § 28) Gebührenverzeichnis
+
+(Fundstelle: BGBl. I 2019, 752)
+
+Das Paul-Ehrlich-Institut erhebt für individuell zurechenbare öffentliche Leistungen folgende Gebühren:
+
+| 1. | allgemeine Auskünfte nach § 21 | 350 Euro, |
+| --- | --- | --- |
+
+| 2. | Genehmigung des Antrags auf Datenverarbeitung einschließlich der Bereitstellung der Daten nach § 25 Absatz 5 und 9 | 3 500 Euro. |
+| --- | --- | --- |

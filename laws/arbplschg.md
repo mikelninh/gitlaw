@@ -2,7 +2,8 @@
 
 **Abkürzung:** ArbPlSchG
 **Ausfertigungsdatum:** 1957-03-30
-**Stand:** Neugefasst durch Bek. v. 16.7.2009 I 2055;
+**Stand:** zuletzt geändert durch Art. 4 G v. 22.12.2025 I Nr. 370
+**Hinweis:** Neugefasst durch Bek. v. 16.7.2009 I 2055;
 
 ---
 
@@ -217,6 +218,8 @@ Wird der Wehrpflichtige zu einer Wehrübung auf Grund freiwilliger Verpflichtung
 1. für die zunächst auf sechs Monate festgesetzte Dienstzeit,
 
 2. für die endgültig auf insgesamt nicht mehr als zwei Jahre festgesetzte Dienstzeit
+
+mit der Maßgabe, dass die für den Grundwehrdienst der Wehrpflichtigen geltenden Vorschriften anzuwenden sind, ausgenommen § 9 Abs. 8 Satz 3, §§ 14a und § 14b.
 
 (2) In den Fällen des Absatzes 1 Nr. 1 und 2 sind § 125 Satz 1 des Beamtenrechtsrahmengesetzes oder § 31 Absatz 1 Satz 1 Nummer 2 des Bundesbeamtengesetzes und § 22 Abs. 2 Satz 1 des Beamtenstatusgesetzes nicht anzuwenden.
 

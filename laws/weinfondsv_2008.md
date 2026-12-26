@@ -14,7 +14,7 @@ Das Bundesministerium für Ernährung, Landwirtschaft und Verbraucherschutz vero
 
 – des § 36 Abs. 3 des Gesetzes über Ordnungswidrigkeiten in der Fassung der Bekanntmachung vom 19. Februar 1987 (BGBl. I S. 602), der zuletzt durch Artikel 1 des Gesetzes vom 26. Januar 1998 (BGBl. I S. 156, 340) geändert worden ist:
 
-### § 1 — Erhebung der Abgabe
+### § 1 — Erhebung der Abgabe (zu § 44 Abs. 2 des Weingesetzes)
 
 (1) Die Abgabeschuld für die Abgabe nach § 43 Abs. 1 Satz 1 Nr. 2 und Satz 2 des Weingesetzes (Abgabe) entsteht vorbehaltlich des Absatzes 6 Satz 1 mit Ablauf des Kalendervierteljahres, in dem die abgefüllten Erzeugnisse erstmals an andere oder die nicht abgefüllten Erzeugnisse erstmals ins Ausland an andere abgegeben werden. Das Datum der vom Abgabeschuldner ausgestellten Rechnung gilt als Zeitpunkt der erstmaligen Abgabe des Erzeugnisses. Bei der Berechnung der Abgabe ist von der Summe der Lieferungen in einem Kalendervierteljahr auszugehen.
 
@@ -34,11 +34,11 @@ Das Bundesministerium für Ernährung, Landwirtschaft und Verbraucherschutz vero
 
 (9) Die Abgabeschuld verjährt am Ende des fünften Jahres nach Ablauf des Jahres, in dem die Zahlung fällig geworden ist.
 
-### § 2 — Sammlung der Belege und Aufbewahrungsfrist
+### § 2 — Sammlung der Belege und Aufbewahrungsfrist (zu § 44 Abs. 2 des Weingesetzes)
 
 Der Abgabeschuldner ist verpflichtet, die Verkaufs- und Abgabebelege vollständig zu sammeln und bis zum Ende des fünften Jahres nach Ablauf des Jahres aufzubewahren, in dem die Zahlung fällig geworden ist.
 
-### § 3 — Mitteilungspflicht
+### § 3 — Mitteilungspflicht (zu § 44 Abs. 2 des Weingesetzes)
 
 Der Abgabeschuldner ist verpflichtet, dem Deutschen Weinfonds auf Verlangen mitzuteilen, in welcher Menge er die in § 43 Abs. 1 Satz 1 Nr. 2 des Weingesetzes genannten Erzeugnisse abgegeben hat, und insoweit seine Bücher und Geschäftspapiere zur Einsicht vorzulegen.
 

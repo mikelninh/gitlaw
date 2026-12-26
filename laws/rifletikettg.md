@@ -34,11 +34,15 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 4. über die Einstufung von Schlachtkörpern in gesetzliche Handelsklassen nach der Verordnung über gesetzliche Handelsklassen für Rindfleisch
 
+zu verarbeiten.
+
 (2) Die Bundesanstalt für Landwirtschaft und Ernährung kann im Rahmen ihrer Überwachungsaufgaben verlangen, dass die zuständigen Landesstellen ihr Daten zu den in Satz 2 genannten Zwecken übermitteln. Die Verpflichtung zur Übermittlung von Daten besteht, soweit diese
 
 1. zur Prüfung der auf einem Etikett nach den Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union im Anwendungsbereich des § 1 Absatz 1 aufgeführten Angaben oder
 
 2. zur Feststellung der Herkunft eines Rindes, des Rindfleisches oder eines Rindfleischerzeugnisses sowie von Fleisch von weniger als zwölf Monate alten Rindern
+
+erforderlich sind.
 
 (3) Das Bundesministerium für Ernährung und Landwirtschaft (Bundesministerium) wird ermächtigt, im Einvernehmen mit den Bundesministerien des Innern, für Bau und Heimat und für Wirtschaft und Energie durch Rechtsverordnung mit Zustimmung des Bundesrates, soweit erforderlich das Verfahren zur Datenverarbeitung nach Absatz 1 oder 2 zu regeln.
 
@@ -59,6 +63,8 @@ Die Bundesanstalt für Landwirtschaft und Ernährung überwacht die Einhaltung d
 3. alle schriftlich oder elektronisch vorliegenden Geschäftsunterlagen einsehen, prüfen und verlangen, dass hieraus Abschriften, Auszüge, Ausdrucke oder Kopien angefertigt und überlassen werden oder
 
 4. die erforderlichen Auskünfte verlangen.
+
+Diese Befugnisse erstrecken sich auch auf Betriebe, die Fleisch, genießbare Schlachtnebenerzeugnisse, Zubereitungen von Fleisch oder Zubereitungen von genießbaren Schlachtnebenerzeugnissen an öffentlichen Orten, insbesondere auf Märkten, Plätzen, Straßen oder im Umherziehen in den Verkehr bringen. Für die Probenahme gilt § 43 Abs. 1 Satz 2 und Abs. 2 bis 4 des Lebensmittel- und Futtermittelgesetzbuches entsprechend.
 
 (3) Inhaber und Leiter der Betriebe nach Absatz 2 sind verpflichtet,
 
@@ -130,7 +136,11 @@ Der Verkehr mit den zuständigen Behörden anderer Mitgliedstaaten und der Europ
 
 (2) Ordnungswidrig handelt, wer gegen die Verordnung (EG) Nr. 1760/2000 des Europäischen Parlaments und des Rates vom 17. Juli 2000 zur Einführung eines Systems zur Kennzeichnung und Registrierung von Rindern und über die Etikettierung von Rindfleisch und Rindfleischerzeugnissen sowie zur Aufhebung der Verordnung (EG) Nr. 820/97 des Rates (ABl. L 204 vom 11.8.2000, S. 1), die zuletzt durch Artikel 278 der Verordnung (EU) 2016/429 vom 9. März 2016 (ABl. L 84 vom 31.3.2016, S. 1; L 57 vom 3.3.2017, S. 65) geändert worden ist, verstößt, indem er vorsätzlich oder fahrlässig
 
-1. entgegen Artikel 13 Absatz 1 Unterabsatz 1 in Verbindung mit a)Absatz 2 Buchstabe a Satz 1 oder Buchstabe b oder c oderb)Absatz 5 Buchstabe a in Verbindung mit Artikel 2 Absatz 2 der Verordnung (EG) Nr. 1825/2000 der Kommission vom 25. August 2000 mit Durchführungsvorschriften zur Verordnung (EG) Nr. 1760/2000 des Europäischen Parlaments und des Rates hinsichtlich der Etikettierung von Rindfleisch und Rindfleischerzeugnissen (ABl. L 216 vom 26.8.2000, S. 8), die zuletzt durch die Verordnung (EG) Nr. 275/2007 vom 15. März 2007 (ABl. L 76 vom 16.3.2007, S. 12) geändert worden ist, Rindfleisch nicht, nicht richtig, nicht in der vorgeschriebenen Weise oder nicht bis zur Bereitstellung der Ware zum Verkauf etikettiert, Absatz 2 Buchstabe a Satz 1 oder Buchstabe b oder c oder Absatz 5 Buchstabe a in Verbindung mit Artikel 2 Absatz 2 der Verordnung (EG) Nr. 1825/2000 der Kommission vom 25. August 2000 mit Durchführungsvorschriften zur Verordnung (EG) Nr. 1760/2000 des Europäischen Parlaments und des Rates hinsichtlich der Etikettierung von Rindfleisch und Rindfleischerzeugnissen (ABl. L 216 vom 26.8.2000, S. 8), die zuletzt durch die Verordnung (EG) Nr. 275/2007 vom 15. März 2007 (ABl. L 76 vom 16.3.2007, S. 12) geändert worden ist, Rindfleisch nicht, nicht richtig, nicht in der vorgeschriebenen Weise oder nicht bis zur Bereitstellung der Ware zum Verkauf etikettiert,
+1. entgegen Artikel 13 Absatz 1 Unterabsatz 1 in Verbindung mit
+
+a) Absatz 2 Buchstabe a Satz 1 oder Buchstabe b oder c oder
+
+b) Absatz 5 Buchstabe a in Verbindung mit Artikel 2 Absatz 2 der Verordnung (EG) Nr. 1825/2000 der Kommission vom 25. August 2000 mit Durchführungsvorschriften zur Verordnung (EG) Nr. 1760/2000 des Europäischen Parlaments und des Rates hinsichtlich der Etikettierung von Rindfleisch und Rindfleischerzeugnissen (ABl. L 216 vom 26.8.2000, S. 8), die zuletzt durch die Verordnung (EG) Nr. 275/2007 vom 15. März 2007 (ABl. L 76 vom 16.3.2007, S. 12) geändert worden ist, Rindfleisch nicht, nicht richtig, nicht in der vorgeschriebenen Weise oder nicht bis zur Bereitstellung der Ware zum Verkauf etikettiert,
 
 2. entgegen Artikel 14 Satz 1 Rinderhackfleisch nicht, nicht richtig, nicht in der vorgeschriebenen Weise oder nicht bis zur Bereitstellung der Ware zum Verkauf etikettiert oder
 
@@ -165,6 +175,8 @@ Ist eine Ordnungswidrigkeit nach § 11 Absatz 1 bis 5 begangen worden, so könne
 1. Gegenstände, auf die sich die Ordnungswidrigkeit bezieht, oder
 
 2. Gegenstände, die zu ihrer Begehung oder Vorbereitung gebraucht worden oder bestimmt gewesen sind,
+
+eingezogen werden. § 23 des Gesetzes über Ordnungswidrigkeiten ist anzuwenden.
 
 ### § 13 — Inkrafttreten
 

@@ -1,7 +1,4 @@
-# Gesetz zur Ausführung des Europäischen Übereinkommens vom 24. November
-1977 über die Zustellung von Schriftstücken in Verwaltungssachen im Ausland und
-des Europäischen Übereinkommens vom 15. März 1978 über die Erlangung von
-Auskünften und Beweisen in Verwaltungssachen im Ausland
+# Gesetz zur Ausführung des Europäischen Übereinkommens vom 24. November 1977 über die Zustellung von Schriftstücken in Verwaltungssachen im Ausland und des Europäischen Übereinkommens vom 15. März 1978 über die Erlangung von Auskünften und Beweisen in Verwaltungssachen im Ausland
 
 **Abkürzung:** EuAuslVwZ/AuskÜbkAG
 **Ausfertigungsdatum:** 1981-07-20
@@ -12,9 +9,7 @@ Auskünften und Beweisen in Verwaltungssachen im Ausland
 
 Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:
 
-## Erster Teil: Vorschriften zur Ausführung des
-Europäischen Übereinkommens vom 24. November 1977 über die
-Zustellung von Schriftstücken in Verwaltungssachen im Ausland
+## Erster Teil: Vorschriften zur Ausführung des Europäischen Übereinkommens vom 24. November 1977 über die Zustellung von Schriftstücken in Verwaltungssachen im Ausland
 
 ### § 1
 
@@ -42,9 +37,7 @@ Das Zustellungszeugnis (Artikel 8 Abs. 1 des Übereinkommens) erteilt im Falle d
 
 Eine Zustellung durch diplomatische oder konsularische Vertreter (Artikel 10 des Übereinkommens) ist nur zulässig, wenn das Schriftstück einem Angehörigen des Absendestaates zuzustellen ist. Eine Zustellung nach Artikel 11 des Übereinkommens findet nicht statt.
 
-## Zweiter Teil: Vorschriften zur Ausführung des
-Europäischen Übereinkommens vom 15. März 1978 über die Erlangung
-von Auskünften und Beweisen in Verwaltungssachen im Ausland
+## Zweiter Teil: Vorschriften zur Ausführung des Europäischen Übereinkommens vom 15. März 1978 über die Erlangung von Auskünften und Beweisen in Verwaltungssachen im Ausland
 
 ### § 7
 

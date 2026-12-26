@@ -2,7 +2,7 @@
 
 **Abkürzung:** InformationsTechMstrV 2024
 **Ausfertigungsdatum:** 2024-02-21
-**Stand:** ersetzt V 7110-3-150 v. 17.6.2002 I 2328 (InformationsTechMstrV)
+**Hinweis:** ersetzt V 7110-3-150 v. 17.6.2002 I 2328 (InformationsTechMstrV)
 
 ---
 
@@ -14,7 +14,25 @@ Diese Verordnung regelt das Meisterprüfungsberufsbild, die in der Prüfung in d
 
 In den Teilen I und II der Meisterprüfung im Informationstechniker-Handwerk hat der Prüfling die beruflichen Handlungskompetenzen nachzuweisen, die sich auf wesentliche Tätigkeiten seines Gewerbes und die erforderlichen fachtheoretischen Kenntnisse beziehen. Grundlage dafür sind folgende Fertigkeiten und Kenntnisse:
 
-1. einen Betrieb im Informationstechniker-Handwerk führen und organisieren und dabei technische, kaufmännische und personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung a)der Kostenstrukturen,b)der Wettbewerbssituation,c)der für den Betrieb wesentlichen Ausbildung, Fort- und Weiterbildung des Personals,d)der Betriebsorganisation,e)des Qualitätsmanagements,f)des Arbeitsschutzrechtes,g)des Datenschutzes, der Datensicherheit und der Datenverarbeitung,h)der ökologischen, ökonomischen sowie sozialen Nachhaltigkeit sowiei)technologischer Entwicklungen sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien, der Kostenstrukturen, der Wettbewerbssituation, der für den Betrieb wesentlichen Ausbildung, Fort- und Weiterbildung des Personals, der Betriebsorganisation, des Qualitätsmanagements, des Arbeitsschutzrechtes, des Datenschutzes, der Datensicherheit und der Datenverarbeitung, der ökologischen, ökonomischen sowie sozialen Nachhaltigkeit sowie technologischer Entwicklungen sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
+1. einen Betrieb im Informationstechniker-Handwerk führen und organisieren und dabei technische, kaufmännische und personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung
+
+a) der Kostenstrukturen,
+
+b) der Wettbewerbssituation,
+
+c) der für den Betrieb wesentlichen Ausbildung, Fort- und Weiterbildung des Personals,
+
+d) der Betriebsorganisation,
+
+e) des Qualitätsmanagements,
+
+f) des Arbeitsschutzrechtes,
+
+g) des Datenschutzes, der Datensicherheit und der Datenverarbeitung,
+
+h) der ökologischen, ökonomischen sowie sozialen Nachhaltigkeit sowie
+
+i) technologischer Entwicklungen sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
 
 2. Konzepte für Betriebsausstattung sowie Lagerausstattung sowie für logistische Geschäfts- und Arbeitsprozesse entwickeln und umsetzen,
 
@@ -28,9 +46,27 @@ In den Teilen I und II der Meisterprüfung im Informationstechniker-Handwerk hat
 
 7. Geschäfts- und Arbeitsprozesse zur Leistungserbringung planen, organisieren und überwachen,
 
-8. Leistungen im Informationstechniker-Handwerk erbringen, insbesondere a)Umsetzung von Konzepten für umfängliche und vernetzte Systeme der Informations- und Kommunikationstechnik, insbesondere durch Installieren, Parametrieren, Programmieren und Inbetriebnehmen,b)Analysieren und Instandhalten von Systemen der Informations- und Kommunikationstechnik sowiec)technische und gewerkeübergreifende Systeme erkennen und in eine vernetzte Gebäudetechnik zusammenführen, Umsetzung von Konzepten für umfängliche und vernetzte Systeme der Informations- und Kommunikationstechnik, insbesondere durch Installieren, Parametrieren, Programmieren und Inbetriebnehmen, Analysieren und Instandhalten von Systemen der Informations- und Kommunikationstechnik sowie technische und gewerkeübergreifende Systeme erkennen und in eine vernetzte Gebäudetechnik zusammenführen,
+8. Leistungen im Informationstechniker-Handwerk erbringen, insbesondere
 
-9. technische Gesichtspunkte, organisatorische Gesichtspunkte sowie rechtliche Gesichtspunkte bei der Leistungserbringung berücksichtigen, insbesondere a)baurechtliche Vorschriften sowie datenschutzrechtliche Vorschriften und damit verbundene Anforderungen,b)Sicherheitsrisiken, Gesundheitsrisiken, Umweltrisiken sowie Haftungsrisiken und damit verbundene Hinweispflichten,c)die berufsbezogenen Rechtsvorschriften und technischen Normen,d)die allgemein anerkannten Regeln der Technik,e)das einzusetzende Personal sowie die Materialien, Arbeitsmittel sowie Betriebsmittel sowief)die Möglichkeiten zum Einsatz von Auszubildenden, baurechtliche Vorschriften sowie datenschutzrechtliche Vorschriften und damit verbundene Anforderungen, Sicherheitsrisiken, Gesundheitsrisiken, Umweltrisiken sowie Haftungsrisiken und damit verbundene Hinweispflichten, die berufsbezogenen Rechtsvorschriften und technischen Normen, die allgemein anerkannten Regeln der Technik, das einzusetzende Personal sowie die Materialien, Arbeitsmittel sowie Betriebsmittel sowie die Möglichkeiten zum Einsatz von Auszubildenden,
+a) Umsetzung von Konzepten für umfängliche und vernetzte Systeme der Informations- und Kommunikationstechnik, insbesondere durch Installieren, Parametrieren, Programmieren und Inbetriebnehmen,
+
+b) Analysieren und Instandhalten von Systemen der Informations- und Kommunikationstechnik sowie
+
+c) technische und gewerkeübergreifende Systeme erkennen und in eine vernetzte Gebäudetechnik zusammenführen,
+
+9. technische Gesichtspunkte, organisatorische Gesichtspunkte sowie rechtliche Gesichtspunkte bei der Leistungserbringung berücksichtigen, insbesondere
+
+a) baurechtliche Vorschriften sowie datenschutzrechtliche Vorschriften und damit verbundene Anforderungen,
+
+b) Sicherheitsrisiken, Gesundheitsrisiken, Umweltrisiken sowie Haftungsrisiken und damit verbundene Hinweispflichten,
+
+c) die berufsbezogenen Rechtsvorschriften und technischen Normen,
+
+d) die allgemein anerkannten Regeln der Technik,
+
+e) das einzusetzende Personal sowie die Materialien, Arbeitsmittel sowie Betriebsmittel sowie
+
+f) die Möglichkeiten zum Einsatz von Auszubildenden,
 
 10. Arten und Eigenschaften von zu bearbeitenden und zu verwendenden Materialien berücksichtigen,
 
@@ -138,11 +174,41 @@ In den Teilen I und II der Meisterprüfung im Informationstechniker-Handwerk hat
 
 (2) Das Handlungsfeld „Anforderungen von Kundinnen und Kunden eines Betriebs im Informationstechniker-Handwerk analysieren, Lösungen erarbeiten und anbieten“ besteht aus folgenden Qualifikationen:
 
-1. Kundenwünsche und die Rahmenbedingungen zu deren Erfüllung analysieren, dokumentieren sowie bewerten und daraus Anforderungen ableiten, hierzu zählen insbesondere: a)Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten,b)Ausschreibungen und Angebotsanfragen öffentlicher oder privater Auftraggeber analysieren und bewerten,c)Messverfahren sowie Analyseverfahren, einschließlich notwendiger Berechnungen zur Feststellung der Rahmenbedingungen an Systemen der Informations- und Kommunikationstechnik, erläutern und bewerten, Messergebnisse erläutern und bewerten, auftragsrelevante Vorleistungen beurteilen,d)Unterlagen, insbesondere zu baurechtlichen Bestimmungen sowie datenschutzrechtlichen Bestimmungen, auswerten und im Hinblick auf Vollständigkeit und Konsequenzen für die Auftragsplanung beurteilen sowiee)Ergebnisse der vorstehenden Handlungsschritte dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten, Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, Ausschreibungen und Angebotsanfragen öffentlicher oder privater Auftraggeber analysieren und bewerten, Messverfahren sowie Analyseverfahren, einschließlich notwendiger Berechnungen zur Feststellung der Rahmenbedingungen an Systemen der Informations- und Kommunikationstechnik, erläutern und bewerten, Messergebnisse erläutern und bewerten, auftragsrelevante Vorleistungen beurteilen, Unterlagen, insbesondere zu baurechtlichen Bestimmungen sowie datenschutzrechtlichen Bestimmungen, auswerten und im Hinblick auf Vollständigkeit und Konsequenzen für die Auftragsplanung beurteilen sowie Ergebnisse der vorstehenden Handlungsschritte dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten,
+1. Kundenwünsche und die Rahmenbedingungen zu deren Erfüllung analysieren, dokumentieren sowie bewerten und daraus Anforderungen ableiten, hierzu zählen insbesondere:
 
-2. Lösungsmöglichkeiten entwickeln, erläutern und begründen, auch unter Berücksichtigung der berufsbezogenen Rechtsvorschriften und technischen Normen sowie der allgemein anerkannten Regeln der Technik, hierzu zählen insbesondere: a)Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Bauteilen, Maschinen, Werkzeugen, Geräten, Personal, auch unter Berücksichtigung einzusetzender Verfahren, darstellen, erläutern und begründen,b)Sicherheitsrisiken, Gesundheitsrisiken, Umweltrisiken sowie Haftungsrisiken bewerten und Konsequenzen ableiten,c)Konzepte, Pläne und technische Informationen für Systeme der Informations- und Kommunikationstechnik, auch unter Einsatz von Informations- und Kommunikationstechnologien, erarbeiten, bewerten und korrigieren,d)Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, darauf aufbauend Ausschreibungen oder Angebotsanfragen erstellen sowie hierauf eingehende Angebote bewerten sowiee)Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostengesichtspunkte, rechtliche Gesichtspunkte sowie sicherheitstechnische Gesichtspunkte erläutern und abwägen sowie daraus eine Lösung auswählen und diese Auswahl begründen sowie Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Bauteilen, Maschinen, Werkzeugen, Geräten, Personal, auch unter Berücksichtigung einzusetzender Verfahren, darstellen, erläutern und begründen, Sicherheitsrisiken, Gesundheitsrisiken, Umweltrisiken sowie Haftungsrisiken bewerten und Konsequenzen ableiten, Konzepte, Pläne und technische Informationen für Systeme der Informations- und Kommunikationstechnik, auch unter Einsatz von Informations- und Kommunikationstechnologien, erarbeiten, bewerten und korrigieren, Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, darauf aufbauend Ausschreibungen oder Angebotsanfragen erstellen sowie hierauf eingehende Angebote bewerten sowie Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostengesichtspunkte, rechtliche Gesichtspunkte sowie sicherheitstechnische Gesichtspunkte erläutern und abwägen sowie daraus eine Lösung auswählen und diese Auswahl begründen sowie
+a) Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten,
 
-3. Angebote kalkulieren, erstellen und erläutern sowie Leistungen vereinbaren, hierzu zählen insbesondere: a)Personalkosten, Materialkosten sowie Gerätekosten auf der Grundlage der Planungen kalkulieren,b)auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Preise kalkulieren,c)Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen,d)Angebotsunterlagen vorbereiten, Angebote erstellen sowiee)Angebotspositionen und Vertragsbedingungen gegenüber Kundinnen und Kunden erläutern und begründen sowie Leistungen vereinbaren. Personalkosten, Materialkosten sowie Gerätekosten auf der Grundlage der Planungen kalkulieren, auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Preise kalkulieren, Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen, Angebotsunterlagen vorbereiten, Angebote erstellen sowie Angebotspositionen und Vertragsbedingungen gegenüber Kundinnen und Kunden erläutern und begründen sowie Leistungen vereinbaren.
+b) Ausschreibungen und Angebotsanfragen öffentlicher oder privater Auftraggeber analysieren und bewerten,
+
+c) Messverfahren sowie Analyseverfahren, einschließlich notwendiger Berechnungen zur Feststellung der Rahmenbedingungen an Systemen der Informations- und Kommunikationstechnik, erläutern und bewerten, Messergebnisse erläutern und bewerten, auftragsrelevante Vorleistungen beurteilen,
+
+d) Unterlagen, insbesondere zu baurechtlichen Bestimmungen sowie datenschutzrechtlichen Bestimmungen, auswerten und im Hinblick auf Vollständigkeit und Konsequenzen für die Auftragsplanung beurteilen sowie
+
+e) Ergebnisse der vorstehenden Handlungsschritte dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten,
+
+2. Lösungsmöglichkeiten entwickeln, erläutern und begründen, auch unter Berücksichtigung der berufsbezogenen Rechtsvorschriften und technischen Normen sowie der allgemein anerkannten Regeln der Technik, hierzu zählen insbesondere:
+
+a) Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Bauteilen, Maschinen, Werkzeugen, Geräten, Personal, auch unter Berücksichtigung einzusetzender Verfahren, darstellen, erläutern und begründen,
+
+b) Sicherheitsrisiken, Gesundheitsrisiken, Umweltrisiken sowie Haftungsrisiken bewerten und Konsequenzen ableiten,
+
+c) Konzepte, Pläne und technische Informationen für Systeme der Informations- und Kommunikationstechnik, auch unter Einsatz von Informations- und Kommunikationstechnologien, erarbeiten, bewerten und korrigieren,
+
+d) Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, darauf aufbauend Ausschreibungen oder Angebotsanfragen erstellen sowie hierauf eingehende Angebote bewerten sowie
+
+e) Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostengesichtspunkte, rechtliche Gesichtspunkte sowie sicherheitstechnische Gesichtspunkte erläutern und abwägen sowie daraus eine Lösung auswählen und diese Auswahl begründen sowie
+
+3. Angebote kalkulieren, erstellen und erläutern sowie Leistungen vereinbaren, hierzu zählen insbesondere:
+
+a) Personalkosten, Materialkosten sowie Gerätekosten auf der Grundlage der Planungen kalkulieren,
+
+b) auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Preise kalkulieren,
+
+c) Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen,
+
+d) Angebotsunterlagen vorbereiten, Angebote erstellen sowie
+
+e) Angebotspositionen und Vertragsbedingungen gegenüber Kundinnen und Kunden erläutern und begründen sowie Leistungen vereinbaren.
 
 ### § 10 — Handlungsfeld „Leistungen eines Betriebs im Informationstechniker-Handwerk erbringen, kontrollieren und übergeben“
 
@@ -150,11 +216,47 @@ In den Teilen I und II der Meisterprüfung im Informationstechniker-Handwerk hat
 
 (2) Das Handlungsfeld „Leistungen eines Betriebs im Informationstechniker-Handwerk erbringen, kontrollieren und übergeben“ besteht aus folgenden Qualifikationen:
 
-1. die Erbringung der Leistungen vorbereiten, hierzu zählen insbesondere: a)Methoden der Arbeitsplanung sowie der Arbeitsorganisation sowie des Projektmanagements erläutern, auswählen und die Auswahl begründen sowie unter Berücksichtigung einzusetzender Herstellungsverfahren sowie einzusetzender Instandhaltungsverfahren den Einsatz von Personal, Material sowie Geräten, Maschinen oder Werkzeugen planen,b)mögliche Störungen und Risiken bei der Leistungserbringung, auch in der Zusammenarbeit mit anderen an der Leistungserbringung Beteiligten, vorhersehen und Auswirkungen bewerten sowie Lösungen zu deren Vermeidung oder Behebung entwickeln sowiec)technische Ausführungsplanungen, Zeichnungen, Montageanweisungen erarbeiten, bewerten und korrigieren, Methoden der Arbeitsplanung sowie der Arbeitsorganisation sowie des Projektmanagements erläutern, auswählen und die Auswahl begründen sowie unter Berücksichtigung einzusetzender Herstellungsverfahren sowie einzusetzender Instandhaltungsverfahren den Einsatz von Personal, Material sowie Geräten, Maschinen oder Werkzeugen planen, mögliche Störungen und Risiken bei der Leistungserbringung, auch in der Zusammenarbeit mit anderen an der Leistungserbringung Beteiligten, vorhersehen und Auswirkungen bewerten sowie Lösungen zu deren Vermeidung oder Behebung entwickeln sowie technische Ausführungsplanungen, Zeichnungen, Montageanweisungen erarbeiten, bewerten und korrigieren,
+1. die Erbringung der Leistungen vorbereiten, hierzu zählen insbesondere:
 
-2. die Leistungen erbringen, hierzu zählen insbesondere: a)berufsbezogene Rechtsvorschriften und technische Normen sowie die allgemein anerkannten Regeln der Technik anwenden,b)Maßnahmen zur Gefahrenvermeidung sowie zur Gefahrenbeseitigung erläutern sowie Folgen ableiten,c)Fehler und Mängel in der Erbringung der Leistungen erläutern sowie Maßnahmen zu deren Beseitigung ableiten,d)Vorgehensweise zur Erbringung von Leistungen unter Berücksichtigung von Herstellungsverfahren sowie von Instandhaltungsverfahren, baurechtlicher Vorschriften sowie datenschutzrechtlicher Vorschriften erläutern und begründen,e)Vorgehensweise zur Umsetzung von Konzepten für umfängliche und vernetzte Systeme der Informations- und Kommunikationstechnik, insbesondere durch Installieren, Parametrieren, Programmieren und Inbetriebnehmen, erläutern und begründen,f)Analysieren von Systemen der Informations- und Kommunikationstechnik und Instandhalten planen sowieg)technische und gewerkeübergreifende Systeme erkennen und in eine vernetzte Gebäudetechnik zusammenführen sowie berufsbezogene Rechtsvorschriften und technische Normen sowie die allgemein anerkannten Regeln der Technik anwenden, Maßnahmen zur Gefahrenvermeidung sowie zur Gefahrenbeseitigung erläutern sowie Folgen ableiten, Fehler und Mängel in der Erbringung der Leistungen erläutern sowie Maßnahmen zu deren Beseitigung ableiten, Vorgehensweise zur Erbringung von Leistungen unter Berücksichtigung von Herstellungsverfahren sowie von Instandhaltungsverfahren, baurechtlicher Vorschriften sowie datenschutzrechtlicher Vorschriften erläutern und begründen, Vorgehensweise zur Umsetzung von Konzepten für umfängliche und vernetzte Systeme der Informations- und Kommunikationstechnik, insbesondere durch Installieren, Parametrieren, Programmieren und Inbetriebnehmen, erläutern und begründen, Analysieren von Systemen der Informations- und Kommunikationstechnik und Instandhalten planen sowie technische und gewerkeübergreifende Systeme erkennen und in eine vernetzte Gebäudetechnik zusammenführen sowie
+a) Methoden der Arbeitsplanung sowie der Arbeitsorganisation sowie des Projektmanagements erläutern, auswählen und die Auswahl begründen sowie unter Berücksichtigung einzusetzender Herstellungsverfahren sowie einzusetzender Instandhaltungsverfahren den Einsatz von Personal, Material sowie Geräten, Maschinen oder Werkzeugen planen,
 
-3. die Leistungen kontrollieren, dokumentieren, übergeben und abrechnen, hierzu zählen insbesondere: a)Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern,b)Leistungen dokumentieren,c)Prüfergebnisse dokumentieren und bewerten, insbesondere sicherheitsrelevante Messungen gemäß Normen und rechtlicher Vorgaben erläutern und Ergänzungen der elektronischen Bauakte vornehmen,d)Vorgehensweise bei Übergabe der Leistungen und Information der Kundinnen und Kunden über Handhabung, Pflege und Wartung erläutern, dabei Überprüfungspflichten sowie Wartungspflichten und Wartungsnotwendigkeiten darstellen,e)Leistungen abrechnen,f)auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten,g)Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen sowieh)Serviceleistungen anlässlich der Übergabe, insbesondere mit Blick auf Überprüfungspflichten sowie Wartungspflichten, erläutern und bewerten. Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern, Leistungen dokumentieren, Prüfergebnisse dokumentieren und bewerten, insbesondere sicherheitsrelevante Messungen gemäß Normen und rechtlicher Vorgaben erläutern und Ergänzungen der elektronischen Bauakte vornehmen, Vorgehensweise bei Übergabe der Leistungen und Information der Kundinnen und Kunden über Handhabung, Pflege und Wartung erläutern, dabei Überprüfungspflichten sowie Wartungspflichten und Wartungsnotwendigkeiten darstellen, Leistungen abrechnen, auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten, Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen sowie Serviceleistungen anlässlich der Übergabe, insbesondere mit Blick auf Überprüfungspflichten sowie Wartungspflichten, erläutern und bewerten.
+b) mögliche Störungen und Risiken bei der Leistungserbringung, auch in der Zusammenarbeit mit anderen an der Leistungserbringung Beteiligten, vorhersehen und Auswirkungen bewerten sowie Lösungen zu deren Vermeidung oder Behebung entwickeln sowie
+
+c) technische Ausführungsplanungen, Zeichnungen, Montageanweisungen erarbeiten, bewerten und korrigieren,
+
+2. die Leistungen erbringen, hierzu zählen insbesondere:
+
+a) berufsbezogene Rechtsvorschriften und technische Normen sowie die allgemein anerkannten Regeln der Technik anwenden,
+
+b) Maßnahmen zur Gefahrenvermeidung sowie zur Gefahrenbeseitigung erläutern sowie Folgen ableiten,
+
+c) Fehler und Mängel in der Erbringung der Leistungen erläutern sowie Maßnahmen zu deren Beseitigung ableiten,
+
+d) Vorgehensweise zur Erbringung von Leistungen unter Berücksichtigung von Herstellungsverfahren sowie von Instandhaltungsverfahren, baurechtlicher Vorschriften sowie datenschutzrechtlicher Vorschriften erläutern und begründen,
+
+e) Vorgehensweise zur Umsetzung von Konzepten für umfängliche und vernetzte Systeme der Informations- und Kommunikationstechnik, insbesondere durch Installieren, Parametrieren, Programmieren und Inbetriebnehmen, erläutern und begründen,
+
+f) Analysieren von Systemen der Informations- und Kommunikationstechnik und Instandhalten planen sowie
+
+g) technische und gewerkeübergreifende Systeme erkennen und in eine vernetzte Gebäudetechnik zusammenführen sowie
+
+3. die Leistungen kontrollieren, dokumentieren, übergeben und abrechnen, hierzu zählen insbesondere:
+
+a) Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern,
+
+b) Leistungen dokumentieren,
+
+c) Prüfergebnisse dokumentieren und bewerten, insbesondere sicherheitsrelevante Messungen gemäß Normen und rechtlicher Vorgaben erläutern und Ergänzungen der elektronischen Bauakte vornehmen,
+
+d) Vorgehensweise bei Übergabe der Leistungen und Information der Kundinnen und Kunden über Handhabung, Pflege und Wartung erläutern, dabei Überprüfungspflichten sowie Wartungspflichten und Wartungsnotwendigkeiten darstellen,
+
+e) Leistungen abrechnen,
+
+f) auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten,
+
+g) Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen sowie
+
+h) Serviceleistungen anlässlich der Übergabe, insbesondere mit Blick auf Überprüfungspflichten sowie Wartungspflichten, erläutern und bewerten.
 
 ### § 11 — Handlungsfeld „Einen Betrieb im Informationstechniker-Handwerk führen und organisieren“
 
@@ -162,15 +264,67 @@ In den Teilen I und II der Meisterprüfung im Informationstechniker-Handwerk hat
 
 (2) Das Handlungsfeld „Einen Betrieb im Informationstechniker-Handwerk führen und organisieren“ besteht aus folgenden Qualifikationen:
 
-1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen, hierzu zählen insbesondere: a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)betriebliche Kostenstrukturen überprüfen,c)betriebliche Kennzahlen ermitteln und vergleichen,d)Maßnahmen zur Effizienzsteigerung ableiten sowiee)Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen, betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, betriebliche Kostenstrukturen überprüfen, betriebliche Kennzahlen ermitteln und vergleichen, Maßnahmen zur Effizienzsteigerung ableiten sowie Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen,
+1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen, hierzu zählen insbesondere:
 
-2. Marketingmaßnahmen zur Kundengewinnung und zur Kundenpflege erarbeiten, hierzu zählen insbesondere: a)Auswirkungen technologischer Entwicklungen, wirtschaftlicher Entwicklungen, rechtlicher Entwicklungen sowie gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,b)Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und Kundenpflege entwickeln,c)Informationen über Produkte und über das Leistungsspektrum des Betriebs erstellen sowied)Vertriebswege ermitteln und bewerten, Auswirkungen technologischer Entwicklungen, wirtschaftlicher Entwicklungen, rechtlicher Entwicklungen sowie gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen, Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und Kundenpflege entwickeln, Informationen über Produkte und über das Leistungsspektrum des Betriebs erstellen sowie Vertriebswege ermitteln und bewerten,
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
 
-3. betriebliches Qualitätsmanagement entwickeln, hierzu zählen insbesondere: a)Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,b)Qualitätsmanagementsysteme unterscheiden und beurteilen,c)Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen,d)Maßnahmen zur kontinuierlichen Verbesserung von Geschäfts- und Arbeitsprozessen festlegen und bewerten,e)Maßnahmen zur Rückverfolgbarkeit der verwendeten Produkte und Materialien, insbesondere zum Nachweis der Nachhaltigkeit, der Schadstofffreiheit sowie der ökologischen und sozialen Verantwortung, festlegen sowief)Maßnahmen zur Dokumentation der verwendeten Produkte zur Erfüllung der Gesetze zu digitalen Märkten und digitalen Diensten, insbesondere der Pflicht zur Aktualisierung von installierten Software-Systemen, festlegen, Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen, Qualitätsmanagementsysteme unterscheiden und beurteilen, Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen, Maßnahmen zur kontinuierlichen Verbesserung von Geschäfts- und Arbeitsprozessen festlegen und bewerten, Maßnahmen zur Rückverfolgbarkeit der verwendeten Produkte und Materialien, insbesondere zum Nachweis der Nachhaltigkeit, der Schadstofffreiheit sowie der ökologischen und sozialen Verantwortung, festlegen sowie Maßnahmen zur Dokumentation der verwendeten Produkte zur Erfüllung der Gesetze zu digitalen Märkten und digitalen Diensten, insbesondere der Pflicht zur Aktualisierung von installierten Software-Systemen, festlegen,
+b) betriebliche Kostenstrukturen überprüfen,
 
-4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen, hierzu zählen insbesondere: a)Einsatz von Personal disponieren,b)Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,c)Methoden zur Anleitung von Personal erläutern,d)Qualifikationsbedarfe ermitteln sowiee)Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung der Weiterentwicklungsmöglichkeiten im Informationstechniker-Handwerk, planen sowie Einsatz von Personal disponieren, Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren, Methoden zur Anleitung von Personal erläutern, Qualifikationsbedarfe ermitteln sowie Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung der Weiterentwicklungsmöglichkeiten im Informationstechniker-Handwerk, planen sowie
+c) betriebliche Kennzahlen ermitteln und vergleichen,
 
-5. Betriebs- und Lagerausstattung sowie Abläufe planen, hierzu zählen insbesondere: a)Durchführung der rechtlich vorgeschriebenen Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten,b)Ausstattung des Betriebes, insbesondere unter Berücksichtigung der betrieblichen Bedarfe des Gewerbes, des Arbeitsschutzes, der Gefahrstoffhandhabung sowie ökologischer Gesichtspunkte, ökonomischer Gesichtspunkte, sozialer Gesichtspunkte sowie logistischer Gesichtspunkte, planen und begründen,c)Maßnahmen zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrstofflagerung, insbesondere unter Berücksichtigung ökologischer Gesichtspunkte, ökonomischer Gesichtspunkte sowie sozialer Gesichtspunkte, planen und begründen,d)Instandhaltung von Werkzeugen, Geräten, Maschinen oder Fahrzeugen planen,e)Betriebsabläufe unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material und Werkzeugen, Geräten, Maschinen oder Fahrzeugen planen und verbessern sowief)Möglichkeiten zur Gewinnung, Nutzung oder Einsparung von Energie darstellen. Durchführung der rechtlich vorgeschriebenen Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten, Ausstattung des Betriebes, insbesondere unter Berücksichtigung der betrieblichen Bedarfe des Gewerbes, des Arbeitsschutzes, der Gefahrstoffhandhabung sowie ökologischer Gesichtspunkte, ökonomischer Gesichtspunkte, sozialer Gesichtspunkte sowie logistischer Gesichtspunkte, planen und begründen, Maßnahmen zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrstofflagerung, insbesondere unter Berücksichtigung ökologischer Gesichtspunkte, ökonomischer Gesichtspunkte sowie sozialer Gesichtspunkte, planen und begründen, Instandhaltung von Werkzeugen, Geräten, Maschinen oder Fahrzeugen planen, Betriebsabläufe unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material und Werkzeugen, Geräten, Maschinen oder Fahrzeugen planen und verbessern sowie Möglichkeiten zur Gewinnung, Nutzung oder Einsparung von Energie darstellen.
+d) Maßnahmen zur Effizienzsteigerung ableiten sowie
+
+e) Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen,
+
+2. Marketingmaßnahmen zur Kundengewinnung und zur Kundenpflege erarbeiten, hierzu zählen insbesondere:
+
+a) Auswirkungen technologischer Entwicklungen, wirtschaftlicher Entwicklungen, rechtlicher Entwicklungen sowie gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,
+
+b) Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und Kundenpflege entwickeln,
+
+c) Informationen über Produkte und über das Leistungsspektrum des Betriebs erstellen sowie
+
+d) Vertriebswege ermitteln und bewerten,
+
+3. betriebliches Qualitätsmanagement entwickeln, hierzu zählen insbesondere:
+
+a) Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,
+
+b) Qualitätsmanagementsysteme unterscheiden und beurteilen,
+
+c) Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen,
+
+d) Maßnahmen zur kontinuierlichen Verbesserung von Geschäfts- und Arbeitsprozessen festlegen und bewerten,
+
+e) Maßnahmen zur Rückverfolgbarkeit der verwendeten Produkte und Materialien, insbesondere zum Nachweis der Nachhaltigkeit, der Schadstofffreiheit sowie der ökologischen und sozialen Verantwortung, festlegen sowie
+
+f) Maßnahmen zur Dokumentation der verwendeten Produkte zur Erfüllung der Gesetze zu digitalen Märkten und digitalen Diensten, insbesondere der Pflicht zur Aktualisierung von installierten Software-Systemen, festlegen,
+
+4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen, hierzu zählen insbesondere:
+
+a) Einsatz von Personal disponieren,
+
+b) Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,
+
+c) Methoden zur Anleitung von Personal erläutern,
+
+d) Qualifikationsbedarfe ermitteln sowie
+
+e) Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung der Weiterentwicklungsmöglichkeiten im Informationstechniker-Handwerk, planen sowie
+
+5. Betriebs- und Lagerausstattung sowie Abläufe planen, hierzu zählen insbesondere:
+
+a) Durchführung der rechtlich vorgeschriebenen Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten,
+
+b) Ausstattung des Betriebes, insbesondere unter Berücksichtigung der betrieblichen Bedarfe des Gewerbes, des Arbeitsschutzes, der Gefahrstoffhandhabung sowie ökologischer Gesichtspunkte, ökonomischer Gesichtspunkte, sozialer Gesichtspunkte sowie logistischer Gesichtspunkte, planen und begründen,
+
+c) Maßnahmen zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrstofflagerung, insbesondere unter Berücksichtigung ökologischer Gesichtspunkte, ökonomischer Gesichtspunkte sowie sozialer Gesichtspunkte, planen und begründen,
+
+d) Instandhaltung von Werkzeugen, Geräten, Maschinen oder Fahrzeugen planen,
+
+e) Betriebsabläufe unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material und Werkzeugen, Geräten, Maschinen oder Fahrzeugen planen und verbessern sowie
+
+f) Möglichkeiten zur Gewinnung, Nutzung oder Einsparung von Energie darstellen.
 
 ### § 12 — Gewichtung, Bestehen der Prüfung in Teil II
 

@@ -2,7 +2,8 @@
 
 **Abkürzung:** ZKBSV
 **Ausfertigungsdatum:** 1990-10-30
-**Stand:** Neugefasst durch Bek. v. 5.8.1996 I 1232;
+**Stand:** zuletzt geändert durch Art. 2 V v. 12.8.2019 I 1235
+**Hinweis:** Neugefasst durch Bek. v. 5.8.1996 I 1232;
 
 ---
 
@@ -15,6 +16,8 @@
 1. zur Sicherheitseinstufung der vorgesehenen gentechnischen Arbeiten und zu den erforderlichen Sicherheitsmaßnahmen gemäß § 7 des Gentechnikgesetzes und
 
 2. zu den möglichen Gefahren für die in § 1 Nr. 1 des Gentechnikgesetzes genannten Rechtsgüter durch eine Freisetzung oder das Inverkehrbringen gentechnisch veränderter Organismen.
+
+Die Kommission veröffentlicht allgemeine Stellungnahmen zu häufig durchgeführten gentechnischen Arbeiten mit den jeweils zugrunde liegenden Kriterien der Vergleichbarkeit im Bundesanzeiger und gibt nach § 7 Absatz 5 Satz 1 der Gentechnik-Sicherheitsverordnung neu anerkannte biologische Sicherheitsmaßnahmen regelmäßig im Bundesanzeiger bekannt.
 
 (3) Die Kommission wird angehört
 
@@ -95,6 +98,8 @@ Zur Erfüllung ihrer Aufgaben kann die Kommission Sachverständige hören, Gutac
 1. Stellungnahmen zur Sicherheitseinstufung einer gentechnischen Arbeit der Sicherheitsstufe 2 oder einer gentechnischen Arbeit der Sicherheitsstufe 3, die einer bereits von der Kommission eingestuften gentechnischen Arbeit vergleichbar ist, oder
 
 2. Empfehlungen zu einem Antrag auf Freisetzung oder Inverkehrbringen, der einem bereits von der Kommission beurteilten Antrag vergleichbar ist,
+
+im schriftlichen Verfahren beschließen. Satz 1 gilt auch für die abschließende Beschlußfassung einer bereits von der Kommission beratenen Stellungnahme. Der Beschluß gilt als angenommen, wenn nicht mehr als zwei Mitglieder der Kommission bei der Geschäftsstelle binnen einer Frist von zehn Tagen nach Zugang der Entscheidungsunterlagen widersprechen. Bei Widerspruch entscheidet die Kommission.
 
 (3) Überstimmte Mitglieder können verlangen, daß ein Minderheitsvotum bei der Veröffentlichung oder Weiterleitung von Stellungnahmen der Kommission zum Ausdruck gebracht wird. Ein Minderheitsvotum ist zulässig, wenn das Mitglied die Stellungnahme als Ganzes ablehnt und der Gegenstand des Minderheitsvotums in Form eines Antrags in die Beratung eingeführt worden ist. Das Minderheitsvotum ist zu begründen. Aus der Begründung muß sich ergeben, auf welchen Einzelerwägungen die Ablehnung der Stellungnahme beruht.
 

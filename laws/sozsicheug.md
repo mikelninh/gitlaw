@@ -50,11 +50,31 @@ Die Generalzolldirektion nimmt im Zusammenwirken mit der Deutschen Rentenversich
 
 (1) Zugangsstellen für den elektronischen Datenaustausch nach Artikel 1 Absatz 2 Buchstabe a der Verordnung (EG) Nr. 987/2009 sind
 
-1. der Spitzenverband Bund der Krankenkassen, Deutsche Verbindungsstelle Krankenversicherung – Ausland, a)für den Bereich der Leistungen bei Krankheit sowie der Leistungen bei Mutterschaft und gleichgestellter Leistungen bei Vaterschaft (Artikel 3 Absatz 1 Buchstabe a und b der Verordnung (EG) Nr. 883/2004),b)für den Bereich des anwendbaren Rechts in den Fällen aa)des Artikels 15 der Verordnung (EG) Nr. 987/2009,bb)des Artikels 16 der Verordnung (EG) Nr. 987/2009, wenn der Wohnort der betreffenden Person in Deutschland liegt,cc)des Artikels 17 der Verordnung (EG) Nr. 987/2009,dd)des Artikels 18 der Verordnung (EG) Nr. 987/2009; für den Bereich der Leistungen bei Krankheit sowie der Leistungen bei Mutterschaft und gleichgestellter Leistungen bei Vaterschaft (Artikel 3 Absatz 1 Buchstabe a und b der Verordnung (EG) Nr. 883/2004), für den Bereich des anwendbaren Rechts in den Fällen aa)des Artikels 15 der Verordnung (EG) Nr. 987/2009,bb)des Artikels 16 der Verordnung (EG) Nr. 987/2009, wenn der Wohnort der betreffenden Person in Deutschland liegt,cc)des Artikels 17 der Verordnung (EG) Nr. 987/2009,dd)des Artikels 18 der Verordnung (EG) Nr. 987/2009; des Artikels 15 der Verordnung (EG) Nr. 987/2009, des Artikels 16 der Verordnung (EG) Nr. 987/2009, wenn der Wohnort der betreffenden Person in Deutschland liegt, des Artikels 17 der Verordnung (EG) Nr. 987/2009, des Artikels 18 der Verordnung (EG) Nr. 987/2009;
+1. der Spitzenverband Bund der Krankenkassen, Deutsche Verbindungsstelle Krankenversicherung – Ausland,
+
+a) für den Bereich der Leistungen bei Krankheit sowie der Leistungen bei Mutterschaft und gleichgestellter Leistungen bei Vaterschaft (Artikel 3 Absatz 1 Buchstabe a und b der Verordnung (EG) Nr. 883/2004),
+
+b) für den Bereich des anwendbaren Rechts in den Fällen
+
+aa) des Artikels 15 der Verordnung (EG) Nr. 987/2009,
+
+bb) des Artikels 16 der Verordnung (EG) Nr. 987/2009, wenn der Wohnort der betreffenden Person in Deutschland liegt,
+
+cc) des Artikels 17 der Verordnung (EG) Nr. 987/2009,
+
+dd) des Artikels 18 der Verordnung (EG) Nr. 987/2009;
 
 2. die Deutsche Gesetzliche Unfallversicherung e. V., Deutsche Verbindungsstelle Unfallversicherung – Ausland, für den Bereich der Leistungen bei Arbeitsunfällen und Berufskrankheiten sowie des Sterbegeldes (Artikel 3 Absatz 1 Buchstabe f und g der Verordnung (EG) Nr. 883/2004);
 
-3. die Datenstelle der Rentenversicherung a)für den Bereich der Leistungen bei Invalidität, bei Alter und an Hinterbliebene sowie der Vorruhestandsleistungen (Artikel 3 Absatz 1 Buchstabe c bis e und i der Verordnung (EG) Nr. 883/2004),b)für den Bereich des anwendbaren Rechts in den Fällen aa)des Artikels 15 der Verordnung (EG) Nr. 987/2009,bb)des Artikels 16 der Verordnung (EG) Nr. 987/2009, wenn der Wohnort der betreffenden Person außerhalb Deutschlands liegt; für den Bereich der Leistungen bei Invalidität, bei Alter und an Hinterbliebene sowie der Vorruhestandsleistungen (Artikel 3 Absatz 1 Buchstabe c bis e und i der Verordnung (EG) Nr. 883/2004), für den Bereich des anwendbaren Rechts in den Fällen aa)des Artikels 15 der Verordnung (EG) Nr. 987/2009,bb)des Artikels 16 der Verordnung (EG) Nr. 987/2009, wenn der Wohnort der betreffenden Person außerhalb Deutschlands liegt; des Artikels 15 der Verordnung (EG) Nr. 987/2009, des Artikels 16 der Verordnung (EG) Nr. 987/2009, wenn der Wohnort der betreffenden Person außerhalb Deutschlands liegt;
+3. die Datenstelle der Rentenversicherung
+
+a) für den Bereich der Leistungen bei Invalidität, bei Alter und an Hinterbliebene sowie der Vorruhestandsleistungen (Artikel 3 Absatz 1 Buchstabe c bis e und i der Verordnung (EG) Nr. 883/2004),
+
+b) für den Bereich des anwendbaren Rechts in den Fällen
+
+aa) des Artikels 15 der Verordnung (EG) Nr. 987/2009,
+
+bb) des Artikels 16 der Verordnung (EG) Nr. 987/2009, wenn der Wohnort der betreffenden Person außerhalb Deutschlands liegt;
 
 4. die Bundesagentur für Arbeit für den Bereich der Leistungen bei Arbeitslosigkeit (Artikel 3 Absatz 1 Buchstabe h der Verordnung (EG) Nr. 883/2004);
 

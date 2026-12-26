@@ -40,6 +40,8 @@ Auf Grund des Artikels 3 des Gesetzes zu den Verträgen vom 5. Oktober 2004, 12.
 
 3. Fachkunde besitzt, wer die Gewähr dafür bietet, dass die bei der Wahrnehmung der Rechte und Pflichten nach § 1 tätigen Personen über die erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten für den nach Absatz 1 Satz 2 beantragten Umfang verfügen werden.
 
+Die Bundesnetzagentur veröffentlicht auf ihrer Internetseite, welche Nachweise und Unterlagen für die Überprüfung der Zuverlässigkeit, Leistungsfähigkeit und Fachkunde vorzulegen sind.
+
 (6) Die wesentlichen Rechte nach § 1 umfassen insbesondere
 
 1. den Zugang zum und die Einbindung in das universelle Postgebiet mit der Folge, grenzüberschreitende Postdienstleistungen anbieten zu können;
@@ -67,6 +69,8 @@ Auf Grund des Artikels 3 des Gesetzes zu den Verträgen vom 5. Oktober 2004, 12.
 2. das zugelassene Unternehmen den von der Bundesnetzagentur zur Abhilfe angeordneten Maßnahmen nach Absatz 1 innerhalb einer ihm gesetzten angemessenen Frist nicht nachkommt oder
 
 3. nachträglich Gründe nach § 2 Absatz 4 eintreten, die zur Versagung der Zulassung geführt hätten.
+
+Eine Zulassung kann auch widerrufen werden, wenn aufgrund von Entscheidungen des Weltpostvereins das zugelassene Unternehmen beim Weltpostverein nicht als „Benannter Betreiber“ benannt werden kann. Dies gilt auch, wenn eine bereits erfolgte Benennung aufgrund von Entscheidungen des Weltpostvereins aufzuheben ist. Für infolge von Entscheidungen nach den Sätzen 1 bis 3 auftretende Vermögensnachteile findet eine Entschädigung durch die Bundesrepublik Deutschland nicht statt.
 
 ### § 4 — Mitteilungspflichten und Veröffentlichung
 

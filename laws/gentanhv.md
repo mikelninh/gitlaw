@@ -2,7 +2,8 @@
 
 **Abkürzung:** GenTAnhV
 **Ausfertigungsdatum:** 1990-10-24
-**Stand:** Neugefasst durch Bek. v. 4.11.1996 I 1649
+**Stand:** Geändert durch Art. 2 V v. 28.4.2008 I 766
+**Hinweis:** Neugefasst durch Bek. v. 4.11.1996 I 1649
 
 ---
 
@@ -19,6 +20,8 @@ Anhörungen nach dieser Verordnung sind durchzuführen vor der Entscheidung übe
 4. von weiteren gentechnischen Arbeiten zu gewerblichen Zwecken, die einer höheren Sicherheitsstufe als die bisher von der Genehmigung oder Anmeldung umfaßten Arbeiten zuzuordnen sind, soweit die Erteilung der erforderlichen Anlagengenehmigung nach Nummer 1 oder 2 eine Anhörung voraussetzt, und
 
 5. einer Freisetzung.
+
+Eine Anhörung wird nicht durchgeführt, wenn nach § 11 Abs. 1 Satz 2 der Gentechnik-Verfahrensverordnung eine Freisetzung nachgemeldet wird.
 
 ### § 2 — Bekanntmachung des Vorhabens
 
@@ -49,6 +52,8 @@ Sind die mit den Genehmigungsanträgen vorzulegenden Unterlagen vollständig, so
 1. der Antrag sowie die beigefügten Unterlagen, die die Angaben über die Auswirkungen der Anlage auf die in § 1 Nr. 1 des Gentechnikgesetzes genannten Rechtsgüter enthalten, sowie bei Freisetzungen die Darlegung der möglichen sicherheitsrelevanten Auswirkungen auf die in § 1 Nr. 1 des Gentechnikgesetzes genannten Rechtsgüter und der vorgesehenen Vorkehrungen nach § 15 Abs. 1 Nr. 4 des Gentechnikgesetzes und
 
 2. die Kurzbeschreibung nach § 4 Abs. 3 oder bei Freisetzungen nach § 5 Abs. 3 der Gentechnik-Verfahrensverordnung.
+
+In den Antrag und die Unterlagen sowie die Kurzbeschreibung ist während der Dienststunden Einsicht zu gewähren.
 
 (2) Auf Anforderung eines Dritten ist diesem eine Ablichtung der Kurzbeschreibung nach Absatz 1 Nr. 2 zu überlassen.
 
@@ -90,8 +95,7 @@ Einwendungen, die auf besonderen privatrechtlichen Titeln beruhen, sind im Erör
 
 (2) Der Antragsteller und diejenigen, die rechtzeitig Einwendungen erhoben haben, sind von der Verlegung des Erörterungstermins zu benachrichtigen. Sie können durch öffentliche Bekanntmachung benachrichtigt werden.
 
-### § 10 — Verlauf des Erörterungstermins,
-Förmliches Verwaltungsverfahren
+### § 10 — Verlauf des Erörterungstermins, Förmliches Verwaltungsverfahren
 
 Der Verhandlungsleiter erteilt das Wort und kann es entziehen, wenn eine von ihm festgesetzte Redezeit für die einzelnen Wortmeldungen überschritten wird oder Ausführungen gemacht werden, die nicht den Gegenstand des Erörterungstermins betreffen oder nicht in sachlichem Zusammenhang mit der zu behandelnden Einwendung stehen. Im übrigen gelten für den Verlauf des Erörterungstermins die §§ 18 und 19 der Neunten Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes in der Fassung der Bekanntmachung vom 29. Mai 1992 (BGBl. I S. 1001) entsprechend.
 

@@ -23,6 +23,8 @@ Diese Verordnung regelt das Verfahren zur Erteilung von Erlaubnissen nach § 5 A
 
 3. die voraussichtlichen Auswirkungen der Maßnahmen auf die Umwelt und die menschliche Gesundheit.
 
+Die frühe Öffentlichkeitsbeteiligung soll bereits vor Stellung eines Antrags auf Erteilung der Erlaubnis stattfinden.
+
 (2) Der Öffentlichkeit soll Gelegenheit zur Äußerung und zur Erörterung gegeben werden.
 
 (3) Der Maßnahmenträger teilt das Ergebnis der frühen Öffentlichkeitsbeteiligung der zuständigen Behörde spätestens mit der Antragstellung mit.
@@ -33,11 +35,29 @@ Diese Verordnung regelt das Verfahren zur Erteilung von Erlaubnissen nach § 5 A
 
 (2) Der Antrag muss enthalten
 
-1. die Beschreibung der Maßnahmen nach § 1, insbesondere eine Beschreibung a)der mit ihnen verfolgten Zwecke,b)der einzelnen Arbeitsphasen,c)der jeweils zur Anwendung kommenden Arbeitsmethoden sowied)des jeweils zu erwartenden Abfallaufkommens, der mit ihnen verfolgten Zwecke, der einzelnen Arbeitsphasen, der jeweils zur Anwendung kommenden Arbeitsmethoden sowie des jeweils zu erwartenden Abfallaufkommens,
+1. die Beschreibung der Maßnahmen nach § 1, insbesondere eine Beschreibung
 
-2. die Beschreibung a)des Standorts der Maßnahmen und ihres räumlichen Umfangs einschließlich der physikalischen, geologischen, chemischen und biologischen Standortgegebenheiten sowieb)der von den Maßnahmen voraussichtlich betroffenen Meeresumwelt, des Standorts der Maßnahmen und ihres räumlichen Umfangs einschließlich der physikalischen, geologischen, chemischen und biologischen Standortgegebenheiten sowie der von den Maßnahmen voraussichtlich betroffenen Meeresumwelt,
+a) der mit ihnen verfolgten Zwecke,
 
-3. die Beschreibung der einzubringenden Stoffe oder Gegenstände, insbesondere im Hinblick auf deren a)Herkunft, Gesamtvolumen, Form und durchschnittliche Zusammensetzung,b)physikalische, chemische, biochemische und biologische Eigenschaften, einschließlich ihrer Giftigkeit,c)Persistenz, Abbauverhalten und Anreicherung in Lebewesen und Sedimenten, Herkunft, Gesamtvolumen, Form und durchschnittliche Zusammensetzung, physikalische, chemische, biochemische und biologische Eigenschaften, einschließlich ihrer Giftigkeit, Persistenz, Abbauverhalten und Anreicherung in Lebewesen und Sedimenten,
+b) der einzelnen Arbeitsphasen,
+
+c) der jeweils zur Anwendung kommenden Arbeitsmethoden sowie
+
+d) des jeweils zu erwartenden Abfallaufkommens,
+
+2. die Beschreibung
+
+a) des Standorts der Maßnahmen und ihres räumlichen Umfangs einschließlich der physikalischen, geologischen, chemischen und biologischen Standortgegebenheiten sowie
+
+b) der von den Maßnahmen voraussichtlich betroffenen Meeresumwelt,
+
+3. die Beschreibung der einzubringenden Stoffe oder Gegenstände, insbesondere im Hinblick auf deren
+
+a) Herkunft, Gesamtvolumen, Form und durchschnittliche Zusammensetzung,
+
+b) physikalische, chemische, biochemische und biologische Eigenschaften, einschließlich ihrer Giftigkeit,
+
+c) Persistenz, Abbauverhalten und Anreicherung in Lebewesen und Sedimenten,
 
 4. die Beschreibung der zu erwartenden, auch grenzüberschreitenden, Verschmutzungen im Sinne von § 3 Absatz 4 des Hohe-See-Einbringungsgesetzes und der Auswirkungen auf die menschliche Gesundheit und die Meeresumwelt, auf die damit verbundenen Ökosysteme und auf die biologische Vielfalt, insbesondere im Hinblick auf die Empfindlichkeit von Habitaten, Populationen und Arten und im Hinblick auf andere rechtmäßige Meeresnutzungen,
 

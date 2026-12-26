@@ -2,13 +2,13 @@
 
 **Abkürzung:** RED-G
 **Ausfertigungsdatum:** 2012-08-20
-**Stand:** Zuletzt geändert durch Art. 2 Abs. 2 G v. 30.3.2021 I 402
+**Stand:** Zuletzt geändert Art. 12 Abs. 5 G v. 22.10.2026 I Nr. 318
 
 ---
 
 ### § 1 — Datei zur Bekämpfung des gewaltbezogenen Rechtsextremismus
 
-(1) Das Bundeskriminalamt, die in der Rechtsverordnung nach § 58 Absatz 1 des Bundespolizeigesetzes bestimmte Bundespolizeibehörde, die Landeskriminalämter, die Verfassungsschutzbehörden des Bundes und der Länder sowie der Militärische Abschirmdienst führen beim Bundeskriminalamt zur Erfüllung ihrer jeweiligen gesetzlichen Aufgaben zur Aufklärung oder Bekämpfung des gewaltbezogenen Rechtsextremismus, insbesondere zur Verhinderung und Verfolgung von Straftaten mit derartigem Hintergrund, eine gemeinsame standardisierte zentrale Datei.
+(1) Das Bundeskriminalamt, die in der Rechtsverordnung nach § 93 Absatz 1 des Bundespolizeigesetzes bestimmte Bundespolizeibehörde, die Landeskriminalämter, die Verfassungsschutzbehörden des Bundes und der Länder sowie der Militärische Abschirmdienst führen beim Bundeskriminalamt zur Erfüllung ihrer jeweiligen gesetzlichen Aufgaben zur Aufklärung oder Bekämpfung des gewaltbezogenen Rechtsextremismus, insbesondere zur Verhinderung und Verfolgung von Straftaten mit derartigem Hintergrund, eine gemeinsame standardisierte zentrale Datei.
 
 (2) Der Bundesminister des Innern, für Bau und Heimat kann, bei Landesbehörden auf Ersuchen des jeweiligen Landes, durch Rechtsverordnung weitere Polizeivollzugsbehörden als beteiligte Behörden zur Teilnahme an der Rechtsextremismus-Datei berechtigen, soweit
 
@@ -20,17 +20,75 @@
 
 Die beteiligten Behörden sind verpflichtet, bereits erhobene Daten nach § 3 Absatz 1 in der Datei nach § 1 zu speichern, wenn sie gemäß den für sie geltenden Rechtsvorschriften über polizeiliche oder nachrichtendienstliche Erkenntnisse (Erkenntnisse) verfügen, dass die Daten sich beziehen auf
 
-1. Personen, a)bei denen Tatsachen die Annahme rechtfertigen, dass sie einer terroristischen Vereinigung nach § 129a des Strafgesetzbuchs mit rechtsextremistischem Hintergrund angehören oder diese unterstützen,b)die als Täter oder Teilnehmer einer rechtsextremistischen Gewalttat Beschuldigte oder rechtskräftig Verurteilte sind; bei denen Tatsachen die Annahme rechtfertigen, dass sie einer terroristischen Vereinigung nach § 129a des Strafgesetzbuchs mit rechtsextremistischem Hintergrund angehören oder diese unterstützen, die als Täter oder Teilnehmer einer rechtsextremistischen Gewalttat Beschuldigte oder rechtskräftig Verurteilte sind;
+1. Personen,
+
+a) bei denen Tatsachen die Annahme rechtfertigen, dass sie einer terroristischen Vereinigung nach § 129a des Strafgesetzbuchs mit rechtsextremistischem Hintergrund angehören oder diese unterstützen,
+
+b) die als Täter oder Teilnehmer einer rechtsextremistischen Gewalttat Beschuldigte oder rechtskräftig Verurteilte sind;
 
 2. Personen, bei denen Tatsachen die Annahme rechtfertigen, dass sie rechtsextremistische Bestrebungen verfolgen und in Verbindung damit zur Gewalt aufrufen, die Anwendung von rechtsextremistisch begründeter Gewalt als Mittel zur Durchsetzung politischer Belange unterstützen, vorbereiten oder durch ihre Tätigkeiten vorsätzlich hervorrufen oder bei denen Schusswaffen ohne die erforderlichen waffenrechtlichen Berechtigungen, Kriegswaffen oder Explosivstoffe aufgefunden wurden, oder
 
-3. a)rechtsextremistische Vereinigungen und Gruppierungen,b)Sachen, Bankverbindungen, Anschriften, Telekommunikationsanschlüsse, Telekommunikationsendgeräte, Internetseiten oder Adressen für elektronische Post, rechtsextremistische Vereinigungen und Gruppierungen, Sachen, Bankverbindungen, Anschriften, Telekommunikationsanschlüsse, Telekommunikationsendgeräte, Internetseiten oder Adressen für elektronische Post, bei denen Tatsachen die Annahme rechtfertigen, dass sie im Zusammenhang mit einer Person nach Nummer 1 oder Nummer 2 stehen und durch sie Hinweise für die Aufklärung oder Bekämpfung des gewaltbezogenen Rechtsextremismus gewonnen werden können,
+3. a) rechtsextremistische Vereinigungen und Gruppierungen,
+
+b) Sachen, Bankverbindungen, Anschriften, Telekommunikationsanschlüsse, Telekommunikationsendgeräte, Internetseiten oder Adressen für elektronische Post,
+
+bei denen Tatsachen die Annahme rechtfertigen, dass sie im Zusammenhang mit einer Person nach Nummer 1 oder Nummer 2 stehen und durch sie Hinweise für die Aufklärung oder Bekämpfung des gewaltbezogenen Rechtsextremismus gewonnen werden können,
+
+und die Kenntnis der Daten für die Aufklärung oder Bekämpfung des gewaltbezogenen Rechtsextremismus erforderlich ist. Satz 1 gilt nur für Daten, die die beteiligten Behörden nach den für sie geltenden Rechtsvorschriften automatisiert verarbeiten dürfen.
 
 ### § 3 — Zu speichernde Datenarten
 
 (1) In der Datei werden, soweit vorhanden, folgende Datenarten gespeichert:
 
-1. zu Personen nach § 2 Satz 1 Nummer 1 und 2a)der Familienname, die Vornamen, frühere Namen, andere Namen, Aliaspersonalien, abweichende Namensschreibweisen, das Geschlecht, das Geburtsdatum, der Geburtsort, der Geburtsstaat, aktuelle und frühere Staatsangehörigkeiten, gegenwärtige und frühere Anschriften, besondere körperliche Merkmale, Lichtbilder, die Bezeichnung der Fallgruppe nach den vorstehend genannten Kriterien zum Personenkreis und, soweit keine anderen gesetzlichen Bestimmungen entgegenstehen und dies zur Identifizierung einer Person erforderlich ist, Angaben zu Identitätspapieren (Grunddaten),b)folgende weitere Datenarten (erweiterte Grunddaten):aa)eigene oder von ihnen genutzte Telekommunikationsanschlüsse und Telekommunikationsendgeräte,bb)Adressen für elektronische Post,cc)Bankverbindungen,dd)Schließfächer,ee)auf die Person zugelassene oder von ihr genutzte Fahrzeuge,ff)Familienstand,gg)besondere Fähigkeiten, die nach den auf bestimmten Tatsachen beruhenden Erkenntnissen der beteiligten Behörden der Vorbereitung und Durchführung terroristischer Straftaten nach § 129a Absatz 1 und 2 des Strafgesetzbuchs dienen können, insbesondere besondere Kenntnisse und Fertigkeiten in der Herstellung oder im Umgang mit Sprengstoffen oder Waffen,hh)Angaben zum Schulabschluss, zur berufsqualifizierenden Ausbildung und zum ausgeübten Beruf,ii)Angaben zu einer gegenwärtigen oder früheren Tätigkeit in einer lebenswichtigen Einrichtung im Sinne des § 1 Absatz 5 des Sicherheitsüberprüfungsgesetzes oder einer Verkehrs- oder Versorgungsanlage oder -einrichtung, einem öffentlichen Verkehrsmittel oder Amtsgebäude,jj)Angaben zur Gefährlichkeit, insbesondere Waffenbesitz, oder zum Gewaltbezug der Person,kk)Fahrlizenzen und Luftfahrtscheine,ll)besuchte Orte oder Gebiete, an oder in denen sich die in § 2 Satz 1 Nummer 1 oder 2 genannten Personen treffen,mm)Kontaktpersonen zu den jeweiligen Personen nach § 2 Satz 1 Nummer 1 oder 2,nn)der Tag, an dem das letzte Ereignis eingetreten ist, das die Speicherung der Erkenntnisse begründet,oo)auf Tatsachen beruhende zusammenfassende besondere Bemerkungen, ergänzende Hinweise und Bewertungen zu Grunddaten und erweiterten Grunddaten, die bereits in Dateisystemen der beteiligten Behörden gespeichert sind, sofern dies im Einzelfall nach pflichtgemäßem Ermessen geboten und zur Aufklärung oder Bekämpfung des gewaltbezogenen Rechtsextremismus unerlässlich ist,pp)aktuelle Haftbefehle mit rechtsextremistischem Hintergrund,qq)besuchte rechtsextremistische Konzerte und sonstige Veranstaltungen,rr)Angaben über den Besitz oder die Erstellung von rechtsextremistischen Druckerzeugnissen, Handschriften, Abbildungen, Trägermedien wie Büchern und Medienträgern, jeweils in nicht geringer Menge,ss)Sprachkenntnisse,tt)aktuelle und frühere Mitgliedschaften sowie Funktionen (Funktionär, Mitglied oder Anhänger) in rechtsextremistischen Vereinen und sonstigen rechtsextremistischen Organisationen,uu)Zugehörigkeit zu rechtsextremistischen Netzwerken und sonstigen rechtsextremistischen Gruppierungen, undvv)von der Person betriebene oder maßgeblich zum Zweck ihrer Aktivitäten nach § 2 Satz 1 Nummer 1 oder Nummer 2 genutzte Internetseiten; der Familienname, die Vornamen, frühere Namen, andere Namen, Aliaspersonalien, abweichende Namensschreibweisen, das Geschlecht, das Geburtsdatum, der Geburtsort, der Geburtsstaat, aktuelle und frühere Staatsangehörigkeiten, gegenwärtige und frühere Anschriften, besondere körperliche Merkmale, Lichtbilder, die Bezeichnung der Fallgruppe nach den vorstehend genannten Kriterien zum Personenkreis und, soweit keine anderen gesetzlichen Bestimmungen entgegenstehen und dies zur Identifizierung einer Person erforderlich ist, Angaben zu Identitätspapieren (Grunddaten), folgende weitere Datenarten (erweiterte Grunddaten):aa)eigene oder von ihnen genutzte Telekommunikationsanschlüsse und Telekommunikationsendgeräte,bb)Adressen für elektronische Post,cc)Bankverbindungen,dd)Schließfächer,ee)auf die Person zugelassene oder von ihr genutzte Fahrzeuge,ff)Familienstand,gg)besondere Fähigkeiten, die nach den auf bestimmten Tatsachen beruhenden Erkenntnissen der beteiligten Behörden der Vorbereitung und Durchführung terroristischer Straftaten nach § 129a Absatz 1 und 2 des Strafgesetzbuchs dienen können, insbesondere besondere Kenntnisse und Fertigkeiten in der Herstellung oder im Umgang mit Sprengstoffen oder Waffen,hh)Angaben zum Schulabschluss, zur berufsqualifizierenden Ausbildung und zum ausgeübten Beruf,ii)Angaben zu einer gegenwärtigen oder früheren Tätigkeit in einer lebenswichtigen Einrichtung im Sinne des § 1 Absatz 5 des Sicherheitsüberprüfungsgesetzes oder einer Verkehrs- oder Versorgungsanlage oder -einrichtung, einem öffentlichen Verkehrsmittel oder Amtsgebäude,jj)Angaben zur Gefährlichkeit, insbesondere Waffenbesitz, oder zum Gewaltbezug der Person,kk)Fahrlizenzen und Luftfahrtscheine,ll)besuchte Orte oder Gebiete, an oder in denen sich die in § 2 Satz 1 Nummer 1 oder 2 genannten Personen treffen,mm)Kontaktpersonen zu den jeweiligen Personen nach § 2 Satz 1 Nummer 1 oder 2,nn)der Tag, an dem das letzte Ereignis eingetreten ist, das die Speicherung der Erkenntnisse begründet,oo)auf Tatsachen beruhende zusammenfassende besondere Bemerkungen, ergänzende Hinweise und Bewertungen zu Grunddaten und erweiterten Grunddaten, die bereits in Dateisystemen der beteiligten Behörden gespeichert sind, sofern dies im Einzelfall nach pflichtgemäßem Ermessen geboten und zur Aufklärung oder Bekämpfung des gewaltbezogenen Rechtsextremismus unerlässlich ist,pp)aktuelle Haftbefehle mit rechtsextremistischem Hintergrund,qq)besuchte rechtsextremistische Konzerte und sonstige Veranstaltungen,rr)Angaben über den Besitz oder die Erstellung von rechtsextremistischen Druckerzeugnissen, Handschriften, Abbildungen, Trägermedien wie Büchern und Medienträgern, jeweils in nicht geringer Menge,ss)Sprachkenntnisse,tt)aktuelle und frühere Mitgliedschaften sowie Funktionen (Funktionär, Mitglied oder Anhänger) in rechtsextremistischen Vereinen und sonstigen rechtsextremistischen Organisationen,uu)Zugehörigkeit zu rechtsextremistischen Netzwerken und sonstigen rechtsextremistischen Gruppierungen, undvv)von der Person betriebene oder maßgeblich zum Zweck ihrer Aktivitäten nach § 2 Satz 1 Nummer 1 oder Nummer 2 genutzte Internetseiten; eigene oder von ihnen genutzte Telekommunikationsanschlüsse und Telekommunikationsendgeräte, Adressen für elektronische Post, Bankverbindungen, Schließfächer, auf die Person zugelassene oder von ihr genutzte Fahrzeuge, Familienstand, besondere Fähigkeiten, die nach den auf bestimmten Tatsachen beruhenden Erkenntnissen der beteiligten Behörden der Vorbereitung und Durchführung terroristischer Straftaten nach § 129a Absatz 1 und 2 des Strafgesetzbuchs dienen können, insbesondere besondere Kenntnisse und Fertigkeiten in der Herstellung oder im Umgang mit Sprengstoffen oder Waffen, Angaben zum Schulabschluss, zur berufsqualifizierenden Ausbildung und zum ausgeübten Beruf, Angaben zu einer gegenwärtigen oder früheren Tätigkeit in einer lebenswichtigen Einrichtung im Sinne des § 1 Absatz 5 des Sicherheitsüberprüfungsgesetzes oder einer Verkehrs- oder Versorgungsanlage oder -einrichtung, einem öffentlichen Verkehrsmittel oder Amtsgebäude, Angaben zur Gefährlichkeit, insbesondere Waffenbesitz, oder zum Gewaltbezug der Person, Fahrlizenzen und Luftfahrtscheine, besuchte Orte oder Gebiete, an oder in denen sich die in § 2 Satz 1 Nummer 1 oder 2 genannten Personen treffen, Kontaktpersonen zu den jeweiligen Personen nach § 2 Satz 1 Nummer 1 oder 2, der Tag, an dem das letzte Ereignis eingetreten ist, das die Speicherung der Erkenntnisse begründet, auf Tatsachen beruhende zusammenfassende besondere Bemerkungen, ergänzende Hinweise und Bewertungen zu Grunddaten und erweiterten Grunddaten, die bereits in Dateisystemen der beteiligten Behörden gespeichert sind, sofern dies im Einzelfall nach pflichtgemäßem Ermessen geboten und zur Aufklärung oder Bekämpfung des gewaltbezogenen Rechtsextremismus unerlässlich ist, aktuelle Haftbefehle mit rechtsextremistischem Hintergrund, besuchte rechtsextremistische Konzerte und sonstige Veranstaltungen, Angaben über den Besitz oder die Erstellung von rechtsextremistischen Druckerzeugnissen, Handschriften, Abbildungen, Trägermedien wie Büchern und Medienträgern, jeweils in nicht geringer Menge, Sprachkenntnisse, aktuelle und frühere Mitgliedschaften sowie Funktionen (Funktionär, Mitglied oder Anhänger) in rechtsextremistischen Vereinen und sonstigen rechtsextremistischen Organisationen, Zugehörigkeit zu rechtsextremistischen Netzwerken und sonstigen rechtsextremistischen Gruppierungen, und von der Person betriebene oder maßgeblich zum Zweck ihrer Aktivitäten nach § 2 Satz 1 Nummer 1 oder Nummer 2 genutzte Internetseiten;
+1. zu Personen nach § 2 Satz 1 Nummer 1 und 2
+
+a) der Familienname, die Vornamen, frühere Namen, andere Namen, Aliaspersonalien, abweichende Namensschreibweisen, das Geschlecht, das Geburtsdatum, der Geburtsort, der Geburtsstaat, aktuelle und frühere Staatsangehörigkeiten, gegenwärtige und frühere Anschriften, besondere körperliche Merkmale, Lichtbilder, die Bezeichnung der Fallgruppe nach den vorstehend genannten Kriterien zum Personenkreis und, soweit keine anderen gesetzlichen Bestimmungen entgegenstehen und dies zur Identifizierung einer Person erforderlich ist, Angaben zu Identitätspapieren (Grunddaten),
+
+b) folgende weitere Datenarten (erweiterte Grunddaten):
+
+aa) eigene oder von ihnen genutzte Telekommunikationsanschlüsse und Telekommunikationsendgeräte,
+
+bb) Adressen für elektronische Post,
+
+cc) Bankverbindungen,
+
+dd) Schließfächer,
+
+ee) auf die Person zugelassene oder von ihr genutzte Fahrzeuge,
+
+ff) Familienstand,
+
+gg) besondere Fähigkeiten, die nach den auf bestimmten Tatsachen beruhenden Erkenntnissen der beteiligten Behörden der Vorbereitung und Durchführung terroristischer Straftaten nach § 129a Absatz 1 und 2 des Strafgesetzbuchs dienen können, insbesondere besondere Kenntnisse und Fertigkeiten in der Herstellung oder im Umgang mit Sprengstoffen oder Waffen,
+
+hh) Angaben zum Schulabschluss, zur berufsqualifizierenden Ausbildung und zum ausgeübten Beruf,
+
+ii) Angaben zu einer gegenwärtigen oder früheren Tätigkeit in einer lebenswichtigen Einrichtung im Sinne des § 1 Absatz 5 des Sicherheitsüberprüfungsgesetzes oder einer Verkehrs- oder Versorgungsanlage oder -einrichtung, einem öffentlichen Verkehrsmittel oder Amtsgebäude,
+
+jj) Angaben zur Gefährlichkeit, insbesondere Waffenbesitz, oder zum Gewaltbezug der Person,
+
+kk) Fahrlizenzen und Luftfahrtscheine,
+
+ll) besuchte Orte oder Gebiete, an oder in denen sich die in § 2 Satz 1 Nummer 1 oder 2 genannten Personen treffen,
+
+mm) Kontaktpersonen zu den jeweiligen Personen nach § 2 Satz 1 Nummer 1 oder 2,
+
+nn) der Tag, an dem das letzte Ereignis eingetreten ist, das die Speicherung der Erkenntnisse begründet,
+
+oo) auf Tatsachen beruhende zusammenfassende besondere Bemerkungen, ergänzende Hinweise und Bewertungen zu Grunddaten und erweiterten Grunddaten, die bereits in Dateisystemen der beteiligten Behörden gespeichert sind, sofern dies im Einzelfall nach pflichtgemäßem Ermessen geboten und zur Aufklärung oder Bekämpfung des gewaltbezogenen Rechtsextremismus unerlässlich ist,
+
+pp) aktuelle Haftbefehle mit rechtsextremistischem Hintergrund,
+
+qq) besuchte rechtsextremistische Konzerte und sonstige Veranstaltungen,
+
+rr) Angaben über den Besitz oder die Erstellung von rechtsextremistischen Druckerzeugnissen, Handschriften, Abbildungen, Trägermedien wie Büchern und Medienträgern, jeweils in nicht geringer Menge,
+
+ss) Sprachkenntnisse,
+
+tt) aktuelle und frühere Mitgliedschaften sowie Funktionen (Funktionär, Mitglied oder Anhänger) in rechtsextremistischen Vereinen und sonstigen rechtsextremistischen Organisationen,
+
+uu) Zugehörigkeit zu rechtsextremistischen Netzwerken und sonstigen rechtsextremistischen Gruppierungen, und
+
+vv) von der Person betriebene oder maßgeblich zum Zweck ihrer Aktivitäten nach § 2 Satz 1 Nummer 1 oder Nummer 2 genutzte Internetseiten;
 
 2. Angaben zur Identifizierung der in § 2 Satz 1 Nummer 3 genannten rechtsextremistischen Vereinigungen und Gruppierungen, Sachen, Bankverbindungen, Anschriften, Telekommunikationsanschlüsse, Telekommunikationsendgeräte, Internetseiten oder Adressen für elektronische Post, mit Ausnahme weiterer personenbezogener Daten, und
 
@@ -68,13 +126,19 @@ Die beteiligten Behörden sind verpflichtet, bereits erhobene Daten nach § 3 Ab
 
 9. Maßnahmen nach § 72 des Zollfahndungsdienstgesetzes oder
 
+durch Maßnahmen nach entsprechenden landesrechtlichen Regelungen erlangt wurden, sind verdeckt zu speichern. Sofern zu einer Person nach § 2 Satz 1 Nummer 1 und 2 oder einer Angabe nach § 2 Satz 1 Nummer 3 sowohl Daten nach Satz 1 als auch andere Daten zu speichern sind, müssen nur die Daten nach Satz 1 verdeckt gespeichert werden oder kann die einstellende Behörde von der Speicherung der Daten nach Satz 1 absehen (beschränkte Speicherung).
+
 ### § 5 — Zugriff auf die Daten
 
 (1) Die beteiligten Behörden dürfen die in der Datei nach § 1 gespeicherten Daten im automatisierten Verfahren nutzen, soweit dies zur Erfüllung der jeweiligen Aufgaben zur Aufklärung oder Bekämpfung des gewaltbezogenen Rechtsextremismus erforderlich ist. Im Falle eines Treffers erhält die abfragende Behörde Zugriff
 
-1. a)bei einer Abfrage zu Personen auf die zu ihnen gespeicherten Grunddaten oderb)bei einer Abfrage zu rechtsextremistischen Vereinigungen und Gruppierungen, Sachen, Bankverbindungen, Anschriften, Telekommunikationsanschlüssen, Telekommunikationsendgeräten, Internetseiten oder Adressen für elektronische Post nach § 2 Satz 1 Nummer 3 auf die dazu gespeicherten Daten und bei einer Abfrage zu Personen auf die zu ihnen gespeicherten Grunddaten oder bei einer Abfrage zu rechtsextremistischen Vereinigungen und Gruppierungen, Sachen, Bankverbindungen, Anschriften, Telekommunikationsanschlüssen, Telekommunikationsendgeräten, Internetseiten oder Adressen für elektronische Post nach § 2 Satz 1 Nummer 3 auf die dazu gespeicherten Daten und
+1. a) bei einer Abfrage zu Personen auf die zu ihnen gespeicherten Grunddaten oder
+
+b) bei einer Abfrage zu rechtsextremistischen Vereinigungen und Gruppierungen, Sachen, Bankverbindungen, Anschriften, Telekommunikationsanschlüssen, Telekommunikationsendgeräten, Internetseiten oder Adressen für elektronische Post nach § 2 Satz 1 Nummer 3 auf die dazu gespeicherten Daten und
 
 2. auf die Daten nach § 3 Absatz 1 Nummer 3.
+
+Auf die zu Personen gespeicherten erweiterten Grunddaten kann die abfragende Behörde im Falle eines Treffers Zugriff erhalten, wenn die Behörde, die die Daten eingegeben hat, dies im Einzelfall auf Ersuchen gewährt. Die Entscheidung hierüber richtet sich nach den jeweils geltenden Übermittlungsvorschriften. Wenn die abfragende Behörde ohne Angabe eines Namens nach § 3 Absatz 1 Nummer 1 Buchstabe a mittels Angaben in den erweiterten Grunddaten sucht, erhält sie im Falle eines Treffers lediglich Zugriff auf die Daten nach § 3 Absatz 1 Nummer 3. Satz 5 gilt entsprechend, wenn die Suche trotz Angabe eines Namens mehrere Treffer erzeugt.
 
 (2) Die abfragende Behörde darf im Falle eines Treffers unmittelbar auf die erweiterten Grunddaten zugreifen, wenn dies aufgrund bestimmter Tatsachen zur Abwehr einer gegenwärtigen Gefahr für den Bestand oder die Sicherheit des Staates oder für Leib, Leben, Gesundheit oder Freiheit einer Person oder für Sachen von erheblichem Wert, deren Erhaltung und Funktion im besonderen öffentlichen Interesse geboten ist, im Zusammenhang mit der Bekämpfung des gewaltbezogenen Rechtsextremismus unerlässlich ist und die Datenübermittlung aufgrund eines Ersuchens nicht rechtzeitig erfolgen kann (Eilfall) und keine Anhaltspunkte vorliegen, dass die Behörde, die die Daten eingegeben hat, den Zugriff nach Absatz 1 Satz 4 verweigern würde. Ob ein Eilfall vorliegt, entscheidet der Behördenleiter oder ein von ihm besonders beauftragter Beamter des höheren Dienstes. Die Entscheidung und ihre Gründe sind zu dokumentieren. Der Zugriff ist unter Hinweis auf die Entscheidung nach Satz 3 zu protokollieren. Die Behörde, die die Daten eingegeben hat, muss unverzüglich um nachträgliche Zustimmung ersucht werden. Wird die nachträgliche Zustimmung verweigert, ist die weitere Verwendung dieser Daten unzulässig. Die abfragende Behörde hat die Daten unverzüglich zu löschen oder nach § 12 Absatz 3 in ihrer Verarbeitung einzuschränken. Sind die Daten einem Dritten übermittelt worden, ist dieser unverzüglich darauf hinzuweisen, dass die weitere Verwendung der Daten unzulässig ist.
 
@@ -115,6 +179,8 @@ Die beteiligten Behörden sind verpflichtet, bereits erhobene Daten nach § 3 Ab
 3. der Verknüpfung von Personen, Institutionen, Organisationen, Sachen oder
 
 4. der zeitlichen Eingrenzung der Suchkriterien
+
+aus der Datei abfragen sowie räumliche und sonstige Beziehungen zwischen Personen und Zusammenhänge zwischen Personen, Personengruppierungen, Institutionen, Objekten und Sachen darstellen sowie die Suchkriterien gewichten.
 
 (6) Die Zugriffsberechtigung ist im Rahmen der projektbezogenen erweiterten Nutzung auf die Personen zu beschränken, die unmittelbar mit Arbeiten auf diesem Anwendungsgebiet betraut sind. Die projektbezogene erweiterte Nutzung der Datei ist auf höchstens zwei Jahre zu befristen. Die Frist kann zweimalig um jeweils bis zu einem Jahr verlängert werden, wenn die Voraussetzungen für die projektbezogene erweiterte Datennutzung fortbestehen und sich aus den mit dem Projekt gewonnenen Erkenntnissen das Bedürfnis für eine Fortführung des Projekts ergibt.
 
@@ -185,6 +251,8 @@ Das Bundeskriminalamt hat für die gemeinsame Datei im Einvernehmen mit den bete
 7. Umfang und Verfahren der erweiterten Datennutzung nach § 7 und
 
 8. der Protokollierung.
+
+Die Festlegungen bedürfen der Zustimmung des Bundesministeriums des Innern, für Bau und Heimat, des Bundesministeriums der Verteidigung und der für die beteiligten Behörden der Länder zuständigen obersten Landesbehörden. Die oder der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit ist vor den Festlegungen anzuhören.
 
 ### § 14 — Einschränkung von Grundrechten
 

@@ -45,6 +45,8 @@ Auf Grund des § 53 Absatz 3 in Verbindung mit Absatz 2 des Berufsbildungsgesetz
 
 3. eine mindestens vierjährige Berufspraxis
 
+nachweist.
+
 (2) Die Berufspraxis nach Absatz 1 muss in Unternehmen der Tierwirtschaft oder der Klauenpflege nachgewiesen werden und in Bezug auf die Durchführung klauenpflegerischer Tätigkeiten einschlägig sein.
 
 (3) Abweichend von den in den Absätzen 1 und 2 genannten Voraussetzungen ist zur Prüfung zuzulassen, wer durch Vorlage von Zeugnissen oder auf andere Weise glaubhaft macht, dass Fertigkeiten, Kenntnisse und Fähigkeiten (berufliche Handlungsfähigkeit) erworben worden sind, die die Zulassung zur Prüfung rechtfertigen.
@@ -122,6 +124,13 @@ Auf Antrag kann die zuständige Stelle den Prüfling von der Prüfung einzelner 
 ### § 8 — Bestehen der Prüfung
 
 (1) Die drei Prüfungsteile sind gesondert zu bewerten.
+
+(2) Über die Gesamtleistung in der Prüfung ist eine Note zu bilden. Dabei sind die Noten der Prüfungsteile wie folgt zu gewichten:
+
+| 1. | Prüfungsteil Tiergesundheit und Tierschutz | 25 Prozent, |
+| --- | --- | --- |
+| 2. | Prüfungsteil Funktionelle Klauenpflege | 60 Prozent, |
+| 3. | Prüfungsteil Rechtsgrundlagen, Wirtschafts- und Sozialkunde | 15 Prozent. |
 
 (3) Die Prüfung ist bestanden, wenn der Prüfling in jedem Prüfungsteil mindestens die Note „ausreichend“ erzielt hat.
 
@@ -249,6 +258,13 @@ Auf Antrag kann die zuständige Stelle den Prüfling von der Prüfung einzelner 
 
 (1) Die drei Prüfungsteile sind gesondert zu bewerten. Für den Prüfungsteil „Betriebs- und Unternehmensführung“ ist eine Note als arithmetisches Mittel aus den Bewertungen der Leistungen in der Prüfung nach § 14 Absatz 4 und in der Prüfung nach § 14 Absatz 5 zu bilden; dabei hat die Note in der Prüfung nach § 14 Absatz 4 das doppelte Gewicht. Für den Prüfungsteil „Mitarbeiterführung und Qualifizierung“ ist eine Note als arithmetisches Mittel aus den Bewertungen der Leistungen in der Prüfung nach § 15 Absatz 4 und in der Prüfung nach § 15 Absatz 5 zu bilden, dabei hat die Note in der Prüfung nach § 15 Absatz 4 das doppelte Gewicht.
 
+(2) Über die Gesamtleistung in der Prüfung ist eine Note zu bilden. Dabei sind die Noten der Prüfungsteile wie folgt zu gewichten:
+
+| 1. | Prüfungsteil Rechtliche Bestimmungen | 20 Prozent, |
+| --- | --- | --- |
+| 2. | Prüfungsteil Betriebs- und Unternehmensführung | 50 Prozent, |
+| 3. | Prüfungsteil Mitarbeiterführung und Qualifizierung | 30 Prozent. |
+
 (3) Die Prüfung ist bestanden, wenn der Prüfling in jedem Prüfungsteil mindestens die Note „ausreichend“ erzielt hat. Sie ist nicht bestanden, wenn in der gesamten Prüfung mindestens eine der Leistungen in den Prüfungen nach Absatz 1 mit „ungenügend“ oder mehr als eine dieser Leistungen mit „mangelhaft“ benotet worden ist.
 
 (4) Auf Antrag des Prüflings ist die Prüfung nach § 13 Absatz 2 und die Prüfung nach § 15 Absatz 5 bei mangelhaften Leistungen jeweils durch eine mündliche Prüfung von etwa 15 Minuten zu ergänzen, wenn dies für das Bestehen der Prüfung den Ausschlag geben kann. Bei der Ermittlung des Ergebnisses sind jeweils das bisherige Ergebnis und das Ergebnis der mündlichen Ergänzungsprüfung im Verhältnis von 2:1 zu gewichten.
@@ -265,14 +281,146 @@ Auf Antrag kann die zuständige Stelle den Prüfling von der Prüfung einzelner 
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
-### Anlage 1 — (zu § 8 Absatz 5)
+### Anlage 1 — (zu § 8 Absatz 5) Muster
+
+(Fundstelle: BGBl. I 2011, 237)
+
+|  | ............................................................................ |  |
+| --- | --- | --- |
+|  | (Bezeichnung der zuständigen Stelle) |  |
+
+Zeugnis
+
+über die Prüfung zum anerkannten Fortbildungsabschluss Geprüfter Klauenpfleger Geprüfte Klauenpflegerin
+
+| Herr/Frau............................................................................... .............................................................................. . ................................ |  |
+| --- | --- |
+| geboren am .................................................................... | in ................................................................... |
+| hat am .................................................................. | die Prüfung zum anerkannten Fortbildungsabschluss |
+
+Geprüfter Klauenpfleger Geprüfte Klauenpflegerin
 
 nach der Klauenpflege-Prüfungsverordnung vom 7. Februar 2011 (BGBl. I S. 232) bestanden.
 
-### Anlage 2 — (zu § 8 Absatz 5)
+Datum ......................................................................... ...
 
-### Anlage 3 — (zu § 17 Absatz 5)
+Unterschrift(en) .............................................................. ..............
+
+(Siegel der zuständigen Stelle)
+
+Im Original die jeweilige geschlechtsspezifische Bezeichnung verwenden.
+
+### Anlage 2 — (zu § 8 Absatz 5) Muster
+
+(Fundstelle: BGBl. I 2011, 238)
+
+|  | ............................................................................ |  |
+| --- | --- | --- |
+|  | (Bezeichnung der zuständigen Stelle) |  |
+
+Zeugnis
+
+über die Prüfung zum anerkannten Fortbildungsabschluss Geprüfter Klauenpfleger Geprüfte Klauenpflegerin
+
+| Herr/Frau............................................................................... ......................................................................... |  |
+| --- | --- |
+| geboren am ............................................................................ | in ............................................................................ |
+| hat am ............................................................................ | die Prüfung zum anerkannten Fortbildungsabschluss |
+
+Geprüfter Klauenpfleger Geprüfte Klauenpflegerin
+
+nach der Klauenpflege-Prüfungsverordnung vom 7. Februar 2011 (BGBl. I S. 232) mit folgenden Ergebnissen „bestanden“/„nicht bestanden“ :
+
+|  | Note |  |
+| --- | --- | --- |
+| Gesamtleistung | .......... |  |
+| Prüfungsteile |  |  |
+| 1. | Tiergesundheit und Tierschutz | .......... |
+| 2. | Funktionelle Klauenpflege | .......... |
+| 3. | Rechtsgrundlagen, Wirtschafts- und Sozialkunde | .......... |
+
+(Im Fall des § 7 ist einzufügen: „ „Der Prüfungsteilnehmer“ oder „Die Prüfungsteilnehmerin“ wurde nach § 7 der oben genannten Verordnung im Hinblick auf die am ........... in ........... vor ........... abgelegte Prüfung ........... in dem Prüfungsteil ........... freigestellt. “)
+
+Datum ......................................................
+
+Unterschrift(en) .........................................
+
+(Siegel der zuständigen Stelle)
+
+Im Original die jeweilige geschlechtsspezifische Bezeichnung verwenden.
+
+Zutreffendes einfügen.
+
+### Anlage 3 — (zu § 17 Absatz 5) Muster
+
+(Fundstelle: BGBl. I 2011, 239)
+
+|  | ......................................... |  |
+| --- | --- | --- |
+|  | (Bezeichnung der zuständigen Stelle) |  |
+
+Zeugnis
+
+über die Prüfung zum anerkannten Fortbildungsabschluss Fachagrarwirt Klauenpflege Fachagrarwirtin Klauenpflege
+
+| Herr/Frau ......................................... ......................................... |  |
+| --- | --- |
+| geboren am ......................................... | in ......................................... |
+| hat am ......................................... | die Prüfung zum anerkannten Fortbildungsabschluss |
+
+Fachagrarwirt Klauenpflege Fachagrarwirtin Klauenpflege
 
 nach der Klauenpflege-Prüfungsverordnung vom 7. Februar 2011 (BGBl. I S. 232) bestanden.
 
-### Anlage 4 — (zu § 17 Absatz 5)
+Datum ......................................................
+
+Unterschrift(en) .........................................
+
+(Siegel der zuständigen Stelle)
+
+Im Original die jeweilige geschlechtsspezifische Bezeichnung verwenden.
+
+### Anlage 4 — (zu § 17 Absatz 5) Muster
+
+(Fundstelle: BGBl. I 2011, 240)
+
+|  | ............................................................................ |  |
+| --- | --- | --- |
+|  | (Bezeichnung der zuständigen Stelle) |  |
+
+Zeugnis
+
+über die Prüfung zum anerkannten Fortbildungsabschluss Fachagrarwirt Klauenpflege Fachagrarwirtin Klauenpflege
+
+| Herr/Frau............................................................................... .............................................................................. . ................................... |  |
+| --- | --- |
+| geboren am ............................................................................ | in ............................................................................ |
+| hat am ............................................................................ | die Prüfung zum anerkannten Fortbildungsabschluss |
+
+Fachagrarwirt Klauenpflege Fachagrarwirtin Klauenpflege
+
+nach der Klauenpflege-Prüfungsverordnung vom 7. Februar 2011 (BGBl. I S. 232) mit folgenden Ergebnissen „bestanden“/„nicht bestanden“ :
+
+|  | Note |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Gesamtleistung |  |  | .......... |  |  |
+| Prüfungsteile |  |  |  |  |  |
+| 1. | Rechtliche Bestimmungen |  |  | .......... |  |
+| 2. | Betriebs- und Unternehmensführung |  |  | .......... |  |
+|  | a) | Betriebswirtschaftliches Arbeitsprojekt | .......... |  |  |
+|  | b) | Schriftliche Prüfung | .......... |  |  |
+| 3. | Mitarbeiterführung und Qualifizierung |  |  | .......... |  |
+|  | a) | Unterweisungsaufgabe | .......... |  |  |
+|  | b) | Schriftliche Prüfung | .......... |  |  |
+
+(Im Fall des § 16 ist einzufügen: „ „Der Prüfungsteilnehmer“ oder „Die Prüfungsteilnehmerin“ wurde nach § 16 der oben genannten Verordnung im Hinblick auf die am .............................. in .............................. vor .............................. abgelegte Prüfung .............................. in dem Prüfungsteil .............................. freigestellt. “)
+
+Datum ..............................
+
+Unterschrift(en) ..............................
+
+(Siegel der zuständigen Stelle)
+
+Im Original die jeweilige geschlechtsspezifische Bezeichnung verwenden.
+
+Zutreffendes einfügen.

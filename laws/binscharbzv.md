@@ -39,7 +39,11 @@ Im Sinne dieser Verordnung ist
 
 8. "Nachtzeit" die Zeit zwischen 23 Uhr und 6 Uhr,
 
-9. "Nachtarbeitnehmer" oder „Nachtarbeitnehmerin“ ein Arbeitnehmer oder eine Arbeitnehmerin, der oder die während der Nachtzeit a)normalerweise mindestens drei Stunden seiner oder ihrer täglichen Arbeitszeit leistet oderb)mindestens 20 Prozent seiner oder ihrer jährlichen Arbeitszeit leistet, normalerweise mindestens drei Stunden seiner oder ihrer täglichen Arbeitszeit leistet oder mindestens 20 Prozent seiner oder ihrer jährlichen Arbeitszeit leistet,
+9. "Nachtarbeitnehmer" oder „Nachtarbeitnehmerin“ ein Arbeitnehmer oder eine Arbeitnehmerin, der oder die während der Nachtzeit
+
+a) normalerweise mindestens drei Stunden seiner oder ihrer täglichen Arbeitszeit leistet oder
+
+b) mindestens 20 Prozent seiner oder ihrer jährlichen Arbeitszeit leistet,
 
 10. "Bordpersonal" die Gesamtheit aller Beschäftigten an Bord eines Fahrgastschiffes, die nicht zur Besatzung (nautisches Personal) gehören,
 
@@ -57,6 +61,8 @@ Im Sinne dieser Verordnung ist
 
 2. 84 Stunden in jedem Zeitraum von sieben Tagen
 
+nicht überschreiten. Wenn es in einem Zeitraum von vier Monaten mehr Arbeits- als Ruhetage gibt, darf die Arbeitszeit eine durchschnittliche wöchentliche Arbeitszeit von 72 Stunden nicht überschreiten.
+
 (3) Die Arbeitszeit während der Nachtzeit darf abweichend von § 6 Absatz 2 und § 11 Absatz 2 des Arbeitszeitgesetzes 42 Stunden in jedem Zeitraum von sieben Tagen nicht überschreiten.
 
 ### § 5 — Ruhepausen
@@ -68,6 +74,8 @@ Im Sinne dieser Verordnung ist
 2. 45 Minuten bei einer täglichen Arbeitszeit von mehr als neun Stunden und
 
 3. 60 Minuten bei einer täglichen Arbeitszeit von mehr als elf Stunden
+
+betragen. Spätestens nach einer ununterbrochenen Arbeitszeit von sechs Stunden hat der Arbeitgeber dem Arbeitnehmer oder der Arbeitnehmerin eine Ruhepause zu gewähren.
 
 (2) Die Ruhepausen können in Zeitabschnitte von jeweils mindestens 15 Minuten aufgeteilt werden.
 
@@ -112,6 +120,8 @@ Im Sinne dieser Verordnung ist
 1. bis zu zwölf Stunden in jedem Zeitraum von 24 Stunden und
 
 2. bis zu 72 Stunden in jedem Zeitraum von sieben Tagen
+
+beschäftigt, darf abweichend von § 7 Absatz 3 und 4 dem Arbeitnehmer oder der Arbeitnehmerin für jeden Arbeitstag 0,2 Ruhetage gewähren.
 
 (2) In jedem Zeitraum von 31 Tagen muss der Arbeitgeber dem Arbeitnehmer oder der Arbeitnehmerin mindestens zwei Ruhetage tatsächlich gewähren. Die restlichen Ruhetage sind entsprechend einer Vereinbarung innerhalb des Bezugszeitraums nach § 4 Absatz 1 zu gewähren. Die Vereinbarung ist in einem Tarifvertrag oder auf Grund eines Tarifvertrags in einer Betriebs- oder Dienstvereinbarung zu treffen. Besteht keine tarifvertragliche Regelung, ist die Vereinbarung zwischen Arbeitgeber und Arbeitnehmer oder Arbeitnehmerin zu treffen.
 

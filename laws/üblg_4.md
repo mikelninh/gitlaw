@@ -1,5 +1,4 @@
-# Gesetz zur Regelung finanzieller Beziehungen zwischen dem Bund und den
-Ländern
+# Gesetz zur Regelung finanzieller Beziehungen zwischen dem Bund und den Ländern
 
 **Abkürzung:** ÜblG 4
 **Ausfertigungsdatum:** 1955-04-27

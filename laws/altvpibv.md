@@ -38,6 +38,8 @@ Die Produktbezeichnung im Sinne des § 7 Absatz 1 Satz 2 Nummer 1 des Gesetzes i
 
 9. Berufsunfähigkeitsversicherung.
 
+Bei Altersvorsorgeverträgen im Sinne des § 1 Absatz 1a Satz 1 Nummer 3 des Gesetzes, die keine vor- oder zwischenfinanzierten Bausparverträge sind, ist das jeweilige Ansparprodukt mit dem Zusatz „mit Darlehen“ zu bezeichnen.
+
 (2) Zusätzlich zur Bezeichnung ist die Förderart durch ein Logo darzustellen. Beim Logo sind als Förderarten zu unterscheiden:
 
 1. Riester-Rente,
@@ -111,6 +113,8 @@ Die Produktbezeichnung im Sinne des § 7 Absatz 1 Satz 2 Nummer 1 des Gesetzes i
 1. der erstmaligen Klassifizierung oder
 
 2. des Ergebnisses der Überprüfung
+
+den Verzicht auf weitere Überprüfungen nach Satz 1 beantragen, wenn er bei Stellung des Verzichtsantrags einen Zeitpunkt innerhalb von zwölf Monaten ab dem Zeitpunkt nach Nummer 1 oder Nummer 2 festlegt, ab dem auf der Basis der Klassifizierung keine neuen zertifizierten Altersvorsorge- und Basisrentenverträge vertrieben werden.
 
 (4) Die für die Klassifizierung anzuwendenden weitergehenden Kriterien sowie der im Produktinformationsblatt zu verwendende Beschreibungstext der Chancen-Risiko-Klassen sind Bestandteil der Festlegung des Simulationsverfahrens. Die Kriterien und der Beschreibungstext werden mindestens auf den Internetseiten der Produktinformationsstelle Altersvorsorge veröffentlicht.
 
@@ -194,6 +198,8 @@ Die Angaben zum Preis-Leistungs-Verhältnis nach § 7 Absatz 1 Satz 2 Nummer 10 
 
 2. als jährliche Wertentwicklung vor Abzug der Kosten im Sinne des Absatzes 1 verwendet werden kann.
 
+Die für die Berechnung verwendete Gesamtwertentwicklung des Vertrags ist auf dem Produktinformationsblatt auszuweisen.
+
 (4) Ist das Erreichen einer nach Absatz 1 oder Absatz 3 vorgegebenen Wertentwicklung aufgrund vertraglicher Regelungen zu Ober- oder Untergrenzen ausgeschlossen, ist die Wertentwicklung zu berücksichtigen, die sich jeweils aus den vertraglichen Ober- oder Untergrenzen ergibt. Ist das Erreichen einer nach Absatz 2 vorgegebenen Wertentwicklung aufgrund vertraglicher Regelungen zu Ober- oder Untergrenzen ausgeschlossen, ist für diese Wertentwicklung keine Berechnung nach § 8 Nummer 5 und 6 vorzunehmen.
 
 (5) Bei der Berechnung der Effektivkosten sind alle für den Vertrag anfallenden Kosten zu berücksichtigen. Die Produktinformationsstelle Altersvorsorge gibt die Methodik für die Berechnung der Effektivkosten vor. Die Methodik beinhaltet insbesondere die zu berücksichtigenden Kosten. Die Berechnungsmethodik wird veröffentlicht. Der Anbieter hat die Effektivkosten im Produktinformationsblatt zu erläutern.
@@ -208,7 +214,13 @@ Die Angaben zum Preis-Leistungs-Verhältnis nach § 7 Absatz 1 Satz 2 Nummer 10 
 
 1. die Wechselkosten,
 
-2. jeweils für eine Vertragsdauer von 1, 5, 12, 20 und 30 Jahren, jedoch längstens bis zum Beginn der Auszahlungsphase a)die Summe der geplanten Beiträge und Zulagen,b)der Übertragungs- oder Auszahlungswert nach Minderung durch Kosten bei einer Wertentwicklung nach § 10 Absatz 1,c)das Verhältnis der unter den Buchstaben b und a genannten Werte zueinander in Prozent, die Summe der geplanten Beiträge und Zulagen, der Übertragungs- oder Auszahlungswert nach Minderung durch Kosten bei einer Wertentwicklung nach § 10 Absatz 1, das Verhältnis der unter den Buchstaben b und a genannten Werte zueinander in Prozent,
+2. jeweils für eine Vertragsdauer von 1, 5, 12, 20 und 30 Jahren, jedoch längstens bis zum Beginn der Auszahlungsphase
+
+a) die Summe der geplanten Beiträge und Zulagen,
+
+b) der Übertragungs- oder Auszahlungswert nach Minderung durch Kosten bei einer Wertentwicklung nach § 10 Absatz 1,
+
+c) das Verhältnis der unter den Buchstaben b und a genannten Werte zueinander in Prozent,
 
 3. ein Hinweis darauf, dass beim neuen Anbieter möglicherweise erneut Abschluss- und Vertriebskosten anfallen,
 
@@ -244,7 +256,25 @@ Die Angaben zum Preis-Leistungs-Verhältnis nach § 7 Absatz 1 Satz 2 Nummer 10 
 
 2. ein Beginn der Auszahlungsphase mit Vollendung des 67. Lebensjahres sowie
 
-3. bei Basisrentenverträgen eine monatliche Beitragszahlung von 100 Euro und bei Altersvorsorgeverträgen folgende Beträge: a)eine monatliche Beitragszahlung oder Tilgungsleistung in Höhe von einem Zwölftel der Differenz aus 1 200 Euro und der Grundzulage nach § 84 Satz 1 des Einkommensteuergesetzes, wobei das Ergebnis auf volle Euro zu runden ist, undb)eine jährliche Grundzulage nach § 84 Satz 1 des Einkommensteuergesetzes, die am 15. Mai nach dem Beitragsjahr gezahlt wird;Zulagen, die nach dem Beginn der Auszahlungsphase zufließen, bleiben unberücksichtigt. eine monatliche Beitragszahlung oder Tilgungsleistung in Höhe von einem Zwölftel der Differenz aus 1 200 Euro und der Grundzulage nach § 84 Satz 1 des Einkommensteuergesetzes, wobei das Ergebnis auf volle Euro zu runden ist, und eine jährliche Grundzulage nach § 84 Satz 1 des Einkommensteuergesetzes, die am 15. Mai nach dem Beitragsjahr gezahlt wird;
+3. bei Basisrentenverträgen eine monatliche Beitragszahlung von 100 Euro und bei Altersvorsorgeverträgen folgende Beträge:
+
+a) eine monatliche Beitragszahlung oder Tilgungsleistung in Höhe von einem Zwölftel der Differenz aus 1 200 Euro und der Grundzulage nach § 84 Satz 1 des Einkommensteuergesetzes, wobei das Ergebnis auf volle Euro zu runden ist, und
+
+b) eine jährliche Grundzulage nach § 84 Satz 1 des Einkommensteuergesetzes, die am 15. Mai nach dem Beitragsjahr gezahlt wird;
+
+Zulagen, die nach dem Beginn der Auszahlungsphase zufließen, bleiben unberücksichtigt.
+
+Lässt der Altersvorsorge- oder Basisrentenvertrag in der Ansparphase ausschließlich eine Einmalbeitragszahlung und keine laufende Zahlung zu, so sind statt der monatlichen Beitragszahlungen nach Satz 1 Nummer 3 folgende Annahmen zugrunde zu legen:
+
+1. bei einer Vertragslaufzeit von 12 Jahren ein Einmalbeitrag von 14 400 Euro,
+
+2. bei einer Vertragslaufzeit von 20 Jahren ein Einmalbeitrag von 24 000 Euro,
+
+3. bei einer Vertragslaufzeit von 30 Jahren ein Einmalbeitrag von 36 000 Euro und
+
+4. bei einer Vertragslaufzeit von 40 Jahren ein Einmalbeitrag von 48 000 Euro.
+
+Bei Altersvorsorgeverträgen ist zusätzlich eine einmalig gezahlte Grundzulage nach § 84 Satz 1 des Einkommensteuergesetzes, die am 15. Mai nach dem Beitragsjahr gezahlt wird, anzunehmen.
 
 (2) Für Laufzeiten unterhalb der Mindestlaufzeit des angebotenen Tarifs muss kein Muster-Produktinformationsblatt erstellt werden. In den verbleibenden Muster-Produktinformationsblättern für diesen Tarif ist auf die Mindestlaufzeit und die dadurch bedingte Nichterstellung des betreffenden Muster-Produktinformationsblatts hinzuweisen.
 
@@ -287,6 +317,8 @@ Der Anbieter hat den Vertragspartner nach Maßgabe des § 7b Absatz 1 Satz 1 Num
 2. höchstrichterlicher Rechtsprechung oder
 
 3. Änderungen, die die Höhe der erwarteten Einzahlungen und Zulagen oder den Beginn der Auszahlungsphase betreffen.
+
+Weicht der tatsächliche Wert zu Beginn der Auszahlungsphase von der Angabe nach § 15 Nummer 6 ab, ist dies nur zulässig, sofern die Abweichung auf Gründen nach Satz 1 beruht oder sofern Wertsteigerungen, Erträge oder Bewertungsreserven von der Höhe abweichen, die zum Zeitpunkt der Erstellung der Information erwartet wurde.
 
 (4) Bei Verträgen, die ab dem in § 14 Absatz 6 Satz 2 des Gesetzes genannten Anwendungszeitpunkt abgeschlossen worden sind, ist für die Angabe der in der Auszahlungsphase anfallenden Kosten nach § 7b Absatz 1 Satz 1 Nummer 2 des Gesetzes eine Aufstellung der Kosten nach § 2a des Gesetzes getrennt für jeden Gliederungspunkt vorzusehen.
 

@@ -31,7 +31,17 @@ Auf gerichtliche Verfahren sind die Vorschriften des Gesetzes über das Verfahre
 
 3. im Fall des Artikels 5 Absatz 1 der Verordnung (EU) 2016/1104 ausschließlich das Gericht, das nach den §§ 122 und 270 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit in der Lebenspartnerschaftssache angerufen worden ist,
 
-4. im Fall des Artikels 6 der Verordnung (EU) 2016/1103 oder des Artikels 6 Buchstabe a bis d der Verordnung (EU) 2016/1104 in dieser Reihenfolge a)das Gericht des Ortes, an dem aa)die Ehegatten oder eingetragenen Partner ihren gewöhnlichen Aufenthalt haben,bb)die Ehegatten oder eingetragenen Partner zuletzt ihren gewöhnlichen Aufenthalt hatten, sofern einer von ihnen zum Zeitpunkt der Anrufung des Gerichts ihn dort noch hat, odercc)der Antragsgegner zum Zeitpunkt der Anrufung des Gerichts seinen gewöhnlichen Aufenthalt hat, oderb)das Amtsgericht Schöneberg in Berlin, das Gericht des Ortes, an dem aa)die Ehegatten oder eingetragenen Partner ihren gewöhnlichen Aufenthalt haben,bb)die Ehegatten oder eingetragenen Partner zuletzt ihren gewöhnlichen Aufenthalt hatten, sofern einer von ihnen zum Zeitpunkt der Anrufung des Gerichts ihn dort noch hat, odercc)der Antragsgegner zum Zeitpunkt der Anrufung des Gerichts seinen gewöhnlichen Aufenthalt hat, oder die Ehegatten oder eingetragenen Partner ihren gewöhnlichen Aufenthalt haben, die Ehegatten oder eingetragenen Partner zuletzt ihren gewöhnlichen Aufenthalt hatten, sofern einer von ihnen zum Zeitpunkt der Anrufung des Gerichts ihn dort noch hat, oder der Antragsgegner zum Zeitpunkt der Anrufung des Gerichts seinen gewöhnlichen Aufenthalt hat, oder das Amtsgericht Schöneberg in Berlin,
+4. im Fall des Artikels 6 der Verordnung (EU) 2016/1103 oder des Artikels 6 Buchstabe a bis d der Verordnung (EU) 2016/1104 in dieser Reihenfolge
+
+a) das Gericht des Ortes, an dem
+
+aa) die Ehegatten oder eingetragenen Partner ihren gewöhnlichen Aufenthalt haben,
+
+bb) die Ehegatten oder eingetragenen Partner zuletzt ihren gewöhnlichen Aufenthalt hatten, sofern einer von ihnen zum Zeitpunkt der Anrufung des Gerichts ihn dort noch hat, oder
+
+cc) der Antragsgegner zum Zeitpunkt der Anrufung des Gerichts seinen gewöhnlichen Aufenthalt hat, oder
+
+b) das Amtsgericht Schöneberg in Berlin,
 
 5. im Fall des Artikels 6 Buchstabe e der Verordnung (EU) 2016/1104 das Gericht, in dessen Bezirk die eingetragene Partnerschaft begründet worden ist,
 
@@ -89,7 +99,23 @@ Hängt die Zwangsvollstreckung nach dem Inhalt des Titels von einer dem Gläubig
 
 (2) Ist der Antrag auf Erteilung der Vollstreckungsklausel nicht zulässig oder nicht begründet, so lehnt ihn das Gericht durch Beschluss ab. Der Beschluss ist zu begründen. Die Kosten sind dem Antragsteller aufzuerlegen.
 
+> (+++ § 8 Abs. 1 Satz 2 bis 4: Zur Anwendung vgl. § 12 Abs. 4 Satz 2 u. § 14 Satz 2 +++) (+++ § 8: Zur Anwendung vgl. § 21 Abs. 1 +++)
+
 ### § 9 — Vollstreckungsklausel
+
+(1) Auf Grund des Beschlusses nach § 8 Absatz 1 erteilt der Urkundsbeamte der Geschäftsstelle die Vollstreckungsklausel in folgender Form:
+
+„Vollstreckungsklausel nach § 5 des Internationalen Güterrechtsverfahrensgesetzes vom 17. Dezember 2018 (BGBl. I S. 2573). Gemäß dem Beschluss des … (Bezeichnung des Gerichts und des Beschlusses) ist die Zwangsvollstreckung aus … (Bezeichnung des Titels) zugunsten … (Bezeichnung des Gläubigers) gegen … (Bezeichnung des Schuldners) zulässig.
+
+Die zu vollstreckende Verpflichtung lautet:
+
+… (Angabe der dem Schuldner aus dem ausländischen Titel obliegenden Verpflichtung in deutscher Sprache; aus dem Beschluss nach § 8 Absatz 1 Satz 2 zu übernehmen).
+
+Die Zwangsvollstreckung darf über Maßregeln zur Sicherung nicht hinausgehen, bis der Gläubiger eine gerichtliche Anordnung oder ein Zeugnis darüber vorlegt, dass die Zwangsvollstreckung unbeschränkt stattfinden darf.“
+
+Lautet der Titel auf Leistung von Geld, so ist der Vollstreckungsklausel folgender Zusatz anzufügen:
+
+„Solange die Zwangsvollstreckung über Maßregeln zur Sicherung nicht hinausgehen darf, kann der Schuldner die Zwangsvollstreckung durch Leistung einer Sicherheit in Höhe von … (Angabe des Betrages, wegen dessen der Gläubiger vollstrecken darf) abwenden.“
 
 (2) Wird die Zwangsvollstreckung nicht für alle der in dem ausländischen Titel niedergelegten Ansprüche oder nur für einen Teil des Gegenstands der Verpflichtung zugelassen, so ist die Vollstreckungsklausel als „Teil-Vollstreckungsklausel nach § 5 des Internationalen Güterrechtsverfahrensgesetzes vom 17. Dezember 2018 (BGBl. I S. 2573)“ zu bezeichnen.
 
@@ -102,6 +128,8 @@ Hängt die Zwangsvollstreckung nach dem Inhalt des Titels von einer dem Gläubig
 (1) Lässt das Gericht die Zwangsvollstreckung aus dem Titel zu, sind dem Antragsgegner eine beglaubigte Abschrift des Beschlusses, des mit der Vollstreckungsklausel versehenen Titels und gegebenenfalls seiner Übersetzung sowie der gemäß § 8 Absatz 1 Satz 3 in Bezug genommenen Urkunden von Amts wegen zuzustellen. Dem Antragsteller sind eine beglaubigte Abschrift des Beschlusses, die mit der Vollstreckungsklausel versehene Ausfertigung des Titels sowie eine Bescheinigung über die bewirkte Zustellung zu übersenden.
 
 (2) Lehnt das Gericht den Antrag auf Erteilung der Vollstreckungsklausel ab, ist der Beschluss dem Antragsteller zuzustellen.
+
+> (+++ § 10 Abs. 1: Zur Anwendung vgl. § 12 Abs. 4 Satz 2 u. § 14 Satz 2 +++) (+++ § 10: Zur Anwendung vgl. § 21 Abs. 1 +++)
 
 ## Unterabschnitt 2: Beschwerde; Rechtsbeschwerde
 
@@ -126,6 +154,8 @@ Hängt die Zwangsvollstreckung nach dem Inhalt des Titels von einer dem Gläubig
 (3) Eine vollständige Ausfertigung des Beschlusses ist dem Antragsteller und dem Antragsgegner auch dann von Amts wegen zuzustellen, wenn der Beschluss verkündet worden ist.
 
 (4) Soweit auf Grund des Beschlusses die Zwangsvollstreckung aus dem Titel erstmals zuzulassen ist, erteilt der Urkundsbeamte der Geschäftsstelle des Beschwerdegerichts die Vollstreckungsklausel. § 8 Absatz 1 Satz 2 bis 4 sowie die §§ 9 und 10 Absatz 1 sind entsprechend anzuwenden. Ein Zusatz, dass die Zwangsvollstreckung über Maßregeln zur Sicherung nicht hinausgehen darf (§ 9 Absatz 1), ist nur aufzunehmen, wenn das Beschwerdegericht eine Anordnung nach § 18 Absatz 2 erlassen hat. Der Inhalt des Zusatzes bestimmt sich nach dem Inhalt der Anordnung.
+
+> (+++ § 12 Abs. 1 bis 3: Zur Anwendung vgl. § 21 Abs. 1 +++) (+++ § 12 Abs. 2 u. 3: Zur Anwendung vgl. § 24 Abs. 3 Satz 5 +++)
 
 ### § 13 — Rechtsbeschwerde
 

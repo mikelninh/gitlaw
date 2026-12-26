@@ -1,5 +1,4 @@
-# Gesetz über den Nachweis der für ein Arbeitsverhältnis geltenden
-wesentlichen Bedingungen
+# Gesetz über den Nachweis der für ein Arbeitsverhältnis geltenden wesentlichen Bedingungen
 
 **Abkürzung:** NachwG
 **Ausfertigungsdatum:** 1995-07-20
@@ -31,7 +30,15 @@ Dieses Gesetz gilt für alle Arbeitnehmer. Praktikanten, die gemäß § 22 Absat
 
 8. die vereinbarte Arbeitszeit, vereinbarte Ruhepausen und Ruhezeiten sowie bei vereinbarter Schichtarbeit das Schichtsystem, der Schichtrhythmus und Voraussetzungen für Schichtänderungen,
 
-9. bei Arbeit auf Abruf nach § 12 des Teilzeit- und Befristungsgesetzes: a)die Vereinbarung, dass der Arbeitnehmer seine Arbeitsleistung entsprechend dem Arbeitsanfall zu erbringen hat,b)die Zahl der mindestens zu vergütenden Stunden,c)der Zeitrahmen, bestimmt durch Referenztage und Referenzstunden, der für die Erbringung der Arbeitsleistung festgelegt ist, undd)die Frist, innerhalb derer der Arbeitgeber die Lage der Arbeitszeit im Voraus mitzuteilen hat, die Vereinbarung, dass der Arbeitnehmer seine Arbeitsleistung entsprechend dem Arbeitsanfall zu erbringen hat, die Zahl der mindestens zu vergütenden Stunden, der Zeitrahmen, bestimmt durch Referenztage und Referenzstunden, der für die Erbringung der Arbeitsleistung festgelegt ist, und die Frist, innerhalb derer der Arbeitgeber die Lage der Arbeitszeit im Voraus mitzuteilen hat,
+9. bei Arbeit auf Abruf nach § 12 des Teilzeit- und Befristungsgesetzes:
+
+a) die Vereinbarung, dass der Arbeitnehmer seine Arbeitsleistung entsprechend dem Arbeitsanfall zu erbringen hat,
+
+b) die Zahl der mindestens zu vergütenden Stunden,
+
+c) der Zeitrahmen, bestimmt durch Referenztage und Referenzstunden, der für die Erbringung der Arbeitsleistung festgelegt ist, und
+
+d) die Frist, innerhalb derer der Arbeitgeber die Lage der Arbeitszeit im Voraus mitzuteilen hat,
 
 10. sofern vereinbart, die Möglichkeit der Anordnung von Überstunden und deren Voraussetzungen,
 
@@ -44,6 +51,8 @@ Dieses Gesetz gilt für alle Arbeitnehmer. Praktikanten, die gemäß § 22 Absat
 14. das bei der Kündigung des Arbeitsverhältnisses von Arbeitgeber und Arbeitnehmer einzuhaltende Verfahren, mindestens das Schriftformerfordernis und die Fristen für die Kündigung des Arbeitsverhältnisses, sowie die Frist zur Erhebung einer Kündigungsschutzklage; § 7 des Kündigungsschutzgesetzes ist auch bei einem nicht ordnungsgemäßen Nachweis der Frist zur Erhebung einer Kündigungsschutzklage anzuwenden,
 
 15. ein in allgemeiner Form gehaltener Hinweis auf die auf das Arbeitsverhältnis anwendbaren Tarifverträge, Betriebs- oder Dienstvereinbarungen sowie Regelungen paritätisch besetzter Kommissionen, die auf der Grundlage kirchlichen Rechts Arbeitsbedingungen für den Bereich kirchlicher Arbeitgeber festlegen.
+
+Der Nachweis der wesentlichen Vertragsbedingungen nach Satz 1 in elektronischer Form ist ausgeschlossen. Dem Arbeitnehmer ist die Niederschrift mit den Angaben nach Satz 7 Nummer 1, 7 und 8 spätestens am ersten Tag der Arbeitsleistung, die Niederschrift mit den Angaben nach Satz 7 Nummer 2 bis 6, 9 und 10 spätestens am siebten Kalendertag nach dem vereinbarten Beginn des Arbeitsverhältnisses und die Niederschrift mit den übrigen Angaben nach Satz 7 spätestens einen Monat nach dem vereinbarten Beginn des Arbeitsverhältnisses auszuhändigen.
 
 (1a) Wer einen Praktikanten einstellt, hat unverzüglich nach Abschluss des Praktikumsvertrages, spätestens vor Aufnahme der Praktikantentätigkeit, die wesentlichen Vertragsbedingungen schriftlich niederzulegen, die Niederschrift zu unterzeichnen und dem Praktikanten auszuhändigen. In die Niederschrift sind mindestens aufzunehmen:
 
@@ -61,6 +70,8 @@ Dieses Gesetz gilt für alle Arbeitnehmer. Praktikanten, die gemäß § 22 Absat
 
 7. ein in allgemeiner Form gehaltener Hinweis auf die Tarifverträge, Betriebs- oder Dienstvereinbarungen, die auf das Praktikumsverhältnis anzuwenden sind.
 
+Absatz 1 Satz 8 gilt entsprechend.
+
 (2) Hat der Arbeitnehmer seine Arbeitsleistung länger als vier aufeinanderfolgende Wochen außerhalb der Bundesrepublik Deutschland zu erbringen, so hat der Arbeitgeber dem Arbeitnehmer vor dessen Abreise die Niederschrift nach Absatz 1 Satz 1 mit allen wesentlichen Angaben nach Absatz 1 Satz 7 und folgenden zusätzlichen Angaben auszuhändigen:
 
 1. das Land oder die Länder, in dem oder in denen die Arbeit im Ausland geleistet werden soll, und die geplante Dauer der Arbeit,
@@ -71,11 +82,23 @@ Dieses Gesetz gilt für alle Arbeitnehmer. Praktikanten, die gemäß § 22 Absat
 
 4. die Angabe, ob eine Rückkehr des Arbeitnehmers vorgesehen ist, und gegebenenfalls die Bedingungen der Rückkehr.
 
+Auf die Verpflichtung nach Satz 1 finden folgende Regelungen entsprechende Anwendung:
+
+1. Absatz 1 Satz 2, 5 und 6 sowie
+
+2. Absatz 1 Satz 3 und 4.
+
 (3) Fällt ein Auslandsaufenthalt nach Absatz 2 in den Anwendungsbereich der Richtlinie 96/71/EG des Europäischen Parlaments und des Rates vom 16. Dezember 1996 über die Entsendung von Arbeitnehmern im Rahmen der Erbringung von Dienstleistungen (ABl. L 18 vom 21.1.1997, S. 1), die durch die Richtlinie (EU) 2018/957 (ABl. L 173 vom 9.7.2018, S. 16) geändert worden ist, muss die Niederschrift nach Absatz 1 Satz 1 neben den Angaben nach Absatz 2 auch folgende zusätzliche Angaben enthalten:
 
 1. die Entlohnung, auf die der Arbeitnehmer nach dem Recht des Mitgliedstaats oder der Mitgliedstaaten, in dem oder in denen der Arbeitnehmer seine Arbeit leisten soll, Anspruch hat,
 
 2. den Link zu der einzigen offiziellen nationalen Website, die der Mitgliedstaat, in dem der Arbeitnehmer seine Arbeit leisten soll, betreibt nach Artikel 5 Absatz 2 Buchstabe a der Richtlinie 2014/67/EU des Europäischen Parlaments und des Rates vom 15. Mai 2014 zur Durchsetzung der Richtlinie 96/71/EG über die Entsendung von Arbeitnehmern im Rahmen der Erbringung von Dienstleistungen und zur Änderung der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems – („IMI-Verordnung“) (ABl. L 159 vom 28.5.2014, S. 11).
+
+Auf die Verpflichtung nach Satz 1 finden folgende Regelungen entsprechende Anwendung:
+
+1. Absatz 1 Satz 2, 5 und 6 sowie
+
+2. Absatz 1 Satz 3 und 4.
 
 (4) Die Angaben nach Absatz 1 Satz 7 Nummer 6 bis 8 und 10 bis 14 können ersetzt werden durch einen Hinweis auf die auf das Arbeitsverhältnis anwendbaren Tarifverträge, Betriebs- oder Dienstvereinbarungen sowie Regelungen paritätisch besetzter Kommissionen, die auf der Grundlage kirchlichen Rechts Arbeitsbedingungen für den Bereich kirchlicher Arbeitgeber festlegen. Ist in den Fällen des Absatzes 1 Satz 7 Nummer 11 und 14 die jeweilige gesetzliche Regelung maßgebend, so kann hierauf verwiesen werden. Die Angaben nach Absatz 2 Satz 1 Nummer 2 und Absatz 3 Satz 1 Nummer 1 können ersetzt werden durch einen Hinweis auf konkrete Bestimmungen der einschlägigen Rechts- und Verwaltungsvorschriften und Satzungen oder Tarifverträge, Betriebs- oder Dienstvereinbarungen sowie Regelungen paritätisch besetzter Kommissionen, die auf der Grundlage kirchlichen Rechts Arbeitsbedingungen für den Bereich kirchlicher Arbeitgeber festlegen.
 
@@ -88,6 +111,8 @@ Dieses Gesetz gilt für alle Arbeitnehmer. Praktikanten, die gemäß § 22 Absat
 1. § 2 Absatz 1 Satz 2, 5 und 6 sowie
 
 2. § 2 Absatz 1 Satz 3 und 4.
+
+Satz 1 gilt nicht bei einer Änderung der auf das Arbeitsverhältnis anwendbaren gesetzlichen Vorschriften, Tarifverträge, Betriebs- oder Dienstvereinbarungen sowie Regelungen paritätisch besetzter Kommissionen, die auf der Grundlage kirchlichen Rechts Arbeitsbedingungen für den Bereich kirchlicher Arbeitgeber festlegen.
 
 (2) Die Verpflichtung nach Absatz 1 Satz 1 entfällt, sofern dem Arbeitnehmer hinsichtlich der Änderung ein schriftlicher Änderungsvertrag ausgehändigt worden ist. Das Gleiche gilt, wenn dem Arbeitnehmer hinsichtlich der Änderung ein Änderungsvertrag in Textform nach Maßgabe des § 2 Absatz 1 Satz 2 übermittelt worden ist; unberührt bleibt der Anspruch nach § 2 Absatz 1 Satz 3. Satz 2 gilt nicht in den Fällen des § 2 Absatz 1 Satz 6.
 

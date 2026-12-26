@@ -1,6 +1,4 @@
-# Gesetz zur Ausführung des Protokolls über Schadstofffreisetzungs- und
--verbringungsregister vom 21. Mai 2003 sowie zur Durchführung der Verordnung
-(EG) Nr. 166/2006
+# Gesetz zur Ausführung des Protokolls über Schadstofffreisetzungs- und -verbringungsregister vom 21. Mai 2003 sowie zur Durchführung der Verordnung (EG) Nr. 166/2006
 
 **Abkürzung:** SchadRegProtAG
 **Ausfertigungsdatum:** 2007-06-06
@@ -25,6 +23,8 @@ Dieses Gesetz gilt für Betriebseinrichtungen im Sinne von Artikel 2 Nr. 4 der V
 3. den Namen des Eigentümers oder Betreibers der Betriebseinrichtung und gegebenenfalls der Muttergesellschaft, zu der Informationen nach Nummer 1, 2 oder 4 in das Register eingestellt werden,
 
 4. über die Freisetzungen von Schadstoffen aus diffusen Quellen, die in angemessener räumlicher Detaillierung bei den zuständigen Bundes- und Landesbehörden vorhanden sind und deren Aufnahme in das Register praktikabel ist.
+
+§ 5 Absatz 2 bis 4 bleibt unberührt. Das Umweltbundesamt gibt in dem Register an, welche Art von Information aus welchem Grund nach § 5 Absatz 2 und 3 nicht in das Register eingestellt wurde.
 
 (3) Das Umweltbundesamt stellt Informationen in zusammengefasster und nicht zusammengefasster Form in das Register ein, so dass Freisetzungen und Verbringungen nach dem Kalenderjahr und weiteren Merkmalen gesucht werden können, insbesondere nach
 
@@ -68,11 +68,15 @@ Dieses Gesetz gilt für Betriebseinrichtungen im Sinne von Artikel 2 Nr. 4 der V
 
 2. die thematischen Informationen nach den Abschnitten 5 bis 10 des Anhangs des Durchführungsbeschlusses (EU) 2019/1741 bis zum 31. Oktober des dem jeweiligen Berichtsjahr folgenden Jahres, wobei die Information nach Abschnitt 4.1 des Anhangs des Durchführungsbeschlusses (EU) 2019/1741 erneut beizufügen ist.
 
+Für die Übermittlung ist das spätestens bis zum 1. Januar des auf das Berichtsjahr folgenden Jahres durch das Umweltbundesamt festgelegte elektronische Format zu verwenden.
+
 (2) Informationen, deren Bekanntgabe nachteilige Auswirkungen hätte auf
 
 1. die internationalen Beziehungen, die Verteidigung oder bedeutsame Schutzgüter der öffentlichen Sicherheit oder
 
 2. die Durchführung eines laufenden Gerichtsverfahrens, den Anspruch einer Person auf ein faires Verfahren oder die Durchführung strafrechtlicher, ordnungswidrigkeitenrechtlicher oder disziplinarrechtlicher Ermittlungen,
+
+werden unter Angabe des jeweiligen Schutzgrundes an das Umweltbundesamt übermittelt. Das Umweltbundesamt stellt eine Information nach Satz 1 nur dann in das Register ein, wenn nach Feststellung der nach Landesrecht zuständigen Behörde das öffentliche Interesse an der Bekanntgabe überwiegt.
 
 (3) Soweit
 
@@ -81,6 +85,14 @@ Dieses Gesetz gilt für Betriebseinrichtungen im Sinne von Artikel 2 Nr. 4 der V
 2. Rechte am geistigen Eigentum, insbesondere Urheberrechte, durch das Zugänglichmachen der Informationen verletzt würden oder
 
 3. durch das Bekanntgeben Betriebs- oder Geschäftsgeheimnisse zugänglich gemacht würden oder die Informationen dem Steuergeheimnis oder dem Statistikgeheimnis unterliegen,
+
+werden diese Informationen unter Angabe des jeweiligen Schutzgrundes an das Umweltbundesamt übermittelt. Das Umweltbundesamt stellt eine Information nach Satz 1 nur dann in das Register ein, wenn
+
+1. der Betroffene zugestimmt hat oder
+
+2. das öffentliche Interesse an der Bekanntgabe der Information überwiegt und die in Satz 5 genannte Entscheidung bestandskräftig geworden ist.
+
+Die Einstellung von Informationen über die Freisetzung von Schadstoffen darf nicht aus den in Satz 1 Nummer 1 und 3 genannten Gründen unterbleiben. Die nach Landesrecht zuständige Behörde hat in der Regel von einer Betroffenheit im Sinne des Satzes 1 Nr. 3 auszugehen, soweit übermittelte Informationen als Betriebs- und Geschäftsgeheimnisse gekennzeichnet sind und die betroffene Person bei der Übermittlung der Informationen im Einzelnen dargelegt hat, warum diese als Betriebs- oder Geschäftsgeheimnis schützenswert sind. Steht das öffentliche Interesse an der Bekanntgabe einer Information nach Satz 1 dem Geheimhaltungsinteresse entgegen, ist die betroffene Person von der nach Landesrecht zuständigen Behörde vor der Entscheidung über die Einstellung der Information in das Register anzuhören. Die nach Landesrecht zuständige Behörde entscheidet, ob das öffentliche Interesse an der Bekanntgabe überwiegt. Die Entscheidung, dass das öffentliche Interesse an der Bekanntgabe einer Information nach Satz 1 das Geheimhaltungsinteresse überwiegt, wird der betroffenen Person bekannt gegeben. Bei der Übermittlung an das Umweltbundesamt gibt die nach Landesrecht zuständige Behörde an, hinsichtlich welcher Informationen das Geheimhaltungsinteresse das öffentliche Interesse an der Bekanntgabe überwiegt und bezeichnet die Gründe, weshalb das Umweltbundesamt diese Informationen nicht in das Register einstellen darf.
 
 (4) Liegt nach Absatz 2 oder 3 ein Grund für die Nichteinstellung einer Information in das Register vor, sind die hiervon nicht betroffenen Informationen in das Register einzustellen.
 

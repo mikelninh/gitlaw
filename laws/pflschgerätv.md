@@ -16,6 +16,8 @@
 
 2. die Einhaltung der besonderen Anforderungen nach § 16 Absatz 3 des Pflanzenschutzgesetzes
 
+geprüft werden sollen.
+
 (2) Der Antragsteller ist verpflichtet, dem Julius Kühn-Institut für die Dauer der Prüfung ein Gerät des zu prüfenden Gerätetyps, für Prüfungen mit Praxiseinsatz zwei Geräte, kostenlos zur Verfügung zu stellen.
 
 (3) Die Prüfung auf Einhaltung der Anforderungen nach § 16 Absatz 1 des Pflanzenschutzgesetzes erfolgt anhand des Anhangs I Abschnitt 2.4 der Richtlinie 2006/42/EG des Europäischen Parlaments und des Rates vom 17. Mai 2006 über Maschinen und zur Änderung der Richtlinie 95/16/EG (Neufassung) (ABl. L 157 vom 9.6.2006, S. 24), die zuletzt durch die Richtlinie 2009/127/EG (ABl. L 310 vom 25.11.2009, S. 29) geändert worden ist.
@@ -41,6 +43,8 @@
 7. Darstellung der für die Durchführung der Prüfungen vorhandenen Räumlichkeiten, Prüfstände, Labor- und Freilandausrüstungen sowie der Freilandversuchsflächen und
 
 8. Nachweis, dass im Rahmen der Durchführung der Prüfungen alle notwendigen Aufzeichnungen erfolgen.
+
+Zu den in Satz 1 Nummer 4 bis 6 genannten Angaben sind jeweils geeignete Nachweise beizufügen.
 
 (2) Die Anerkennung wird erteilt, wenn
 
@@ -100,19 +104,121 @@ Pflanzenschutzgeräte, die keiner vorgeschriebenen Prüfung unterzogen oder nich
 
 Ordnungswidrig im Sinne des § 68 Absatz 1 Nummer 3 Buchstabe a des Pflanzenschutzgesetzes handelt, wer vorsätzlich oder fahrlässig entgegen § 6 ein Pflanzenschutzgerät verwendet.
 
-### Anlage 1 — (zu § 1 Absatz 1)
+### Anlage 1 — (zu § 1 Absatz 1) Muster eines Antragsformulars nach § 1
 
-1. Prüfung auf Einhaltung der Anforderungen nach § 16 PflSchG des nachstehend genannten Pflanzenschutzgerätes ☐ Dokumentenprüfung ☐ Sichtprüfung
+(Fundstelle: BGBl. I 2019, 508)
 
-2. Prüfung auf JKI-Anerkennung ☐ Erneute Anerkennung ☐ Übertragung der Anerkennung
+Antrag
 
-3. Prüfung auf Eintragung in die beschreibende Liste nach § 52 PflSchG ☐ hinsichtlich Abdriftminderung ☐ hinsichtlich Einsparung von Pflanzenschutzmitteln
+| Antragsteller: |  |  |
+| --- | --- | --- |
+| Sachbearbeiter/in: | Ort: | Datum: |
+| Telefon: |  |  |
 
-4. Ich willige ein, dass die Tatsache, dass sich das unten näher bezeichnete Gerät in der Prüfung befindet, öffentlich gemacht werden kann.Hersteller des Gerätes:Bezeichnung des Gerätes:Ausführung:Geräteart:Gerätebauart:Vorgesehener Verwendungsbereich:
+1. Prüfung auf Einhaltung der Anforderungen nach § 16 PflSchG des nachstehend genannten Pflanzenschutzgerätes
 
-### Anlage 2 — (zu § 2 Absatz 4)
+☐ Dokumentenprüfung
 
-### Anlage 3 — (zu § 3 Absatz 1)
+☐ Sichtprüfung
+
+2. Prüfung auf JKI-Anerkennung
+
+☐ Erneute Anerkennung
+
+☐ Übertragung der Anerkennung
+
+3. Prüfung auf Eintragung in die beschreibende Liste nach § 52 PflSchG
+
+☐ hinsichtlich Abdriftminderung
+
+☐ hinsichtlich Einsparung von Pflanzenschutzmitteln
+
+4. Ich willige ein, dass die Tatsache, dass sich das unten näher bezeichnete Gerät in der Prüfung befindet, öffentlich gemacht werden kann.
+
+Hersteller des Gerätes:
+
+Bezeichnung des Gerätes:
+
+Ausführung:
+
+Geräteart:
+
+Gerätebauart:
+
+Vorgesehener Verwendungsbereich:
+
+| Beigefügte Unterlagen: |  |  |
+| --- | --- | --- |
+| ☐ Gebrauchsanleitung (1-fach) |  |  |
+| ☐ Beschreibung des Gerätetyps |  |  |
+| ☐ Bildliche Darstellung des Gesamtgerätes |  |  |
+| ☐ erforderlichenfalls Bestätigung über die unfallschutztechnisch einwandfreie Ausführung des Gerätes |  |  |
+| ☐ erforderlichenfalls Bestätigung über die Einhaltung der Straßenverkehrszulassungsordnung |  |  |
+| ☐ erforderlichenfalls Liste der in das Verzeichnis „Verlustmindernde Geräte“ einzutragenden Ausführungen |  |  |
+| Der Antragsteller ist über die Geräte verfügungsberechtigt. Er übernimmt mit der Bereitstellung der Geräte im Rahmen der gesetzlichen Haftpflicht die Haftung für all die Schäden, die sich aus der Prüfung und dem An- und Abtransport der Geräte ergeben und die nicht von dem JKI oder deren Beauftragten durch Vorsatz oder grobe Fahrlässigkeit verursacht wurden. Die Prüfungsgrundlagen werden zur Kenntnis genommen. Der Antragsteller willigt ein, dass Dokumente, auch Prüfberichte, auf elektronischem Wege zwischen ihm und dem JKI ausgetauscht werden können. Ihm ist ferner bekannt, dass die Vertraulichkeit während der Prüfung im Prüflabor sowie während der praktischen Einsatzprüfung nicht immer gewährleistet werden kann, wenn Dritte anwesend sein sollten. |  |  |
+
+| Firmenstempel | Unterschrift(en) |
+| --- | --- |
+
+### Anlage 2 — (zu § 2 Absatz 4) Anerkennungsbescheinigung im Sinne des § 2
+
+(Fundstelle: BGBl. I 2013, 1965)
+
+Die Prüfeinrichtung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Name)
+
+mit Hauptsitz in . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Adresse)
+
+und organisatorisch zugehörigen Arbeitseinheiten in . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Orte)
+
+des Trägers der Prüfeinrichtung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Name)
+
+ist auf Antrag vom . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Datum)
+
+durch das Julius Kühn-Institut am . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Datum)
+
+als Prüfstelle im Sinne des § 52 des Pflanzenschutzgesetzes anerkannt worden.
+
+(Übersetzung)
+
+Recognition Certificate
+
+The testing facility . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(name)
+
+with headquarters in . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(address)
+
+and subsidiary testing units in . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(location)
+
+supported by . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(name)
+
+has been officially recognized as testing facility by the Julius Kühn-Institute according Article 52 of the Plant Protection Law
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(date)
+
+### Anlage 3 — (zu § 3 Absatz 1) Pflanzenschutzgerätearten, die nicht nach § 3 kontrolliert werden müssen
+
+(Fundstelle: BGBl. I 2013, 1966)
 
 Handgehaltene sowie schulter- und rückentragbare Pflanzenschutzgeräte,
 
@@ -132,7 +238,9 @@ Handgehaltene sowie schulter- und rückentragbare Pflanzenschutzgeräte,
 
 8. Beizgeräte mit einer Chargengröße kleiner als 5 kg.
 
-### Anlage 4 — (zu § 3 Absatz 2)
+### Anlage 4 — (zu § 3 Absatz 2) Beschaffenheit der Pflanzenschutzgeräte
+
+(Fundstelle: BGBl. I 2013, 1967)
 
 Pflanzenschutzgeräte müssen so beschaffen sein, dass
 
@@ -162,7 +270,9 @@ Pflanzenschutzgeräte müssen so beschaffen sein, dass
 
 13. die jeweils zu ihrer Kontrolle erforderlichen Messgeräte einfach angeschlossen werden können.
 
-### Anlage 5 — (zu § 4 Absatz 3)
+### Anlage 5 — (zu § 4 Absatz 3) Pflanzenschutzgeräte mit abweichenden Prüfterminen
+
+(Fundstelle: BGBl. I 2013, 1968)
 
 Pflanzenschutzgeräte, die bis zum 31. Dezember 2020 erstmals und dann nach jeweils sechs Kalenderhalbjahren nach § 3 geprüft werden müssen:
 
@@ -174,4 +284,6 @@ Pflanzenschutzgeräte, die bis zum 31. Dezember 2020 erstmals und dann nach jewe
 
 4. Bodenentseuchungsgeräte.
 
-### Anlage 6 — (zu § 5)
+### Anlage 6 — (zu § 5) Muster der Plakette
+
+(Fundstelle: BGBl. I 2013, 1969)

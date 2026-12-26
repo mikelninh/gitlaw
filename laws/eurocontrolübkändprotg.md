@@ -1,7 +1,4 @@
-# Gesetz zu dem Protokoll vom 12. Februar 1981 zur Änderung des
-Internationalen Übereinkommens über Zusammenarbeit zur Sicherung der Luftfahrt
-"EUROCONTROL" vom 13. Dezember 1960 und zu der Mehrseitigen Vereinbarung vom
-12. Februar 1981 über Flugsicherungs-Streckengebühren
+# Gesetz zu dem Protokoll vom 12. Februar 1981 zur Änderung des Internationalen Übereinkommens über Zusammenarbeit zur Sicherung der Luftfahrt "EUROCONTROL" vom 13. Dezember 1960 und zu der Mehrseitigen Vereinbarung vom 12. Februar 1981 über Flugsicherungs-Streckengebühren
 
 **Abkürzung:** EUROCONTROLÜbkÄndProtG
 **Ausfertigungsdatum:** 1984-02-02

@@ -2,7 +2,8 @@
 
 **Abkürzung:** AbfAEV
 **Ausfertigungsdatum:** 2013-12-05
-**Stand:** Zuletzt geändert durch Art. 2 V v. 28.4.2022 I 700
+**Stand:** Zuletzt geändert durch Art. 3 Abs. 1 G v. 13.7.2026 I Nr. 207
+**Hinweis:** Änderung durch Art. 4 V v. 19.11.2026 I Nr. 352 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 
 ---
 
@@ -36,7 +37,19 @@
 
 (2) Die erforderliche Zuverlässigkeit ist in der Regel nicht gegeben, wenn eine der in Absatz 1 genannten Personen
 
-1. wegen Verletzung von Vorschriften a)des Strafrechts über gemeingefährliche Delikte oder Delikte gegen die Umwelt,b)des Immissionsschutz-, Abfall-, Wasser-, Natur- und Landschaftsschutz-, Chemikalien-, Gentechnik- oder Atom- und Strahlenschutzrechts,c)des Lebensmittel-, Arzneimittel-, Pflanzenschutz- oder Infektionsschutzrechts,d)des Gewerbe-, Arbeitsschutz-, Transport- oder Gefahrgutrechts odere)des Betäubungsmittel-, Waffen- oder Sprengstoffrechtsinnerhalb der letzten fünf Jahre vor Anzeige der Aufnahme der betrieblichen Tätigkeit oder der Beantragung der Erlaubnis mit einer Geldbuße in Höhe von mehr als zweitausendfünfhundert Euro belegt oder zu einer Strafe verurteilt worden ist oder des Strafrechts über gemeingefährliche Delikte oder Delikte gegen die Umwelt, des Immissionsschutz-, Abfall-, Wasser-, Natur- und Landschaftsschutz-, Chemikalien-, Gentechnik- oder Atom- und Strahlenschutzrechts, des Lebensmittel-, Arzneimittel-, Pflanzenschutz- oder Infektionsschutzrechts, des Gewerbe-, Arbeitsschutz-, Transport- oder Gefahrgutrechts oder des Betäubungsmittel-, Waffen- oder Sprengstoffrechts
+1. wegen Verletzung von Vorschriften
+
+a) des Strafrechts über gemeingefährliche Delikte oder Delikte gegen die Umwelt,
+
+b) des Immissionsschutz-, Abfall-, Wasser-, Natur- und Landschaftsschutz-, Chemikalien-, Gentechnik- oder Atom- und Strahlenschutzrechts,
+
+c) des Lebensmittel-, Arzneimittel-, Pflanzenschutz- oder Infektionsschutzrechts,
+
+d) des Gewerbe-, Arbeitsschutz-, Transport- oder Gefahrgutrechts oder
+
+e) des Betäubungsmittel-, Waffen- oder Sprengstoffrechts
+
+innerhalb der letzten fünf Jahre vor Anzeige der Aufnahme der betrieblichen Tätigkeit oder der Beantragung der Erlaubnis mit einer Geldbuße in Höhe von mehr als zweitausendfünfhundert Euro belegt oder zu einer Strafe verurteilt worden ist oder
 
 2. wiederholt oder grob pflichtwidrig gegen die in Nummer 1 genannten Vorschriften verstoßen hat.
 
@@ -71,6 +84,14 @@
 1. während einer zweijährigen praktischen Tätigkeit erworbene Kenntnisse über die Tätigkeit, für die der Betrieb die Erlaubnis beantragt, sowie
 
 2. die Teilnahme an einem oder mehreren von der zuständigen Behörde anerkannten Lehrgängen, in denen Kenntnisse entsprechend der Anlage 1 vermittelt werden.
+
+Abweichend von Satz 1 Nummer 1 reichen während einer einjährigen praktischen Tätigkeit erworbene Kenntnisse über die vom Betrieb beantragte Tätigkeit aus, sofern die betroffene Person auf einem Fachgebiet, dem der Betrieb hinsichtlich seiner Betriebsvorgänge zuzuordnen ist,
+
+1. ein Hochschul- oder Fachhochschulstudium abgeschlossen hat,
+
+2. eine kaufmännische oder technische Fachschul- oder Berufsausbildung besitzt oder
+
+3. eine Qualifikation als Meister vorweisen kann.
 
 (2) Die Voraussetzung des Absatzes 1 Satz 1 Nummer 1 ist auch erfüllt, wenn sich im Falle der Beantragung einer Erlaubnis für die Tätigkeit
 
@@ -114,7 +135,13 @@ Die Sachkunde des sonstigen Personals nach § 53 Absatz 2 Satz 2 und § 54 Absat
 
 1. der Vordruck nach Anlage 2 in elektronischer Form vorgehalten wird; das Feld „Unterschrift” im Vordruck nach Anlage 2 entfällt; und
 
-2. die Möglichkeit geschaffen wird a)für Entsorgungsfachbetriebe, der Anzeige das Zertifikat nach § 56 Absatz 3 des Kreislaufwirtschaftsgesetzes beizufügen undb)für Sammler, Beförderer, Händler und Makler von gefährlichen Abfällen, die einen EMAS-Standort betreiben, der Anzeige die Registrierungsurkunde beizufügen. für Entsorgungsfachbetriebe, der Anzeige das Zertifikat nach § 56 Absatz 3 des Kreislaufwirtschaftsgesetzes beizufügen und für Sammler, Beförderer, Händler und Makler von gefährlichen Abfällen, die einen EMAS-Standort betreiben, der Anzeige die Registrierungsurkunde beizufügen.
+2. die Möglichkeit geschaffen wird
+
+a) für Entsorgungsfachbetriebe, der Anzeige das Zertifikat nach § 56 Absatz 3 des Kreislaufwirtschaftsgesetzes beizufügen und
+
+b) für Sammler, Beförderer, Händler und Makler von gefährlichen Abfällen, die einen EMAS-Standort betreiben, der Anzeige die Registrierungsurkunde beizufügen.
+
+Die Länder sind befugt, Daten zu erheben, zu speichern und zu nutzen, die zur Durchführung des Anzeigeverfahrens erforderlich sind. Im Rahmen des elektronischen Anzeigeverfahrens von den Ländern gespeicherte Daten sind unverzüglich zu löschen, wenn sie zur Durchführung des Anzeigeverfahrens nicht mehr erforderlich sind. § 14 bleibt unberührt.
 
 (2) Für das elektronische Anzeigeverfahren gilt § 7 Absatz 1 Satz 2 bis 4, Absatz 2 bis 5 und Absatz 7 entsprechend, § 7 Absatz 5 jedoch mit der Maßgabe, dass die Bestätigung des Eingangs der vollständigen elektronischen Anzeige durch die zuständige Behörde, sofern sie auf elektronischem Wege erfolgt, den Vorgaben an die elektronische Form nach § 3a Absatz 2 des Verwaltungsverfahrensgesetzes zu entsprechen hat.
 
@@ -142,15 +169,29 @@ Die Sachkunde des sonstigen Personals nach § 53 Absatz 2 Satz 2 und § 54 Absat
 
 3. eine firmenbezogene Auskunft, Belegart 9, aus dem Gewerbezentralregister, sofern es sich bei dem Unternehmen um eine juristische Person oder Personenvereinigung handelt,
 
-4. eine personenbezogene Auskunft, Belegart 9, aus dem Gewerbezentralregister für a)den Inhaber undb)die für die Leitung und Beaufsichtigung des Betriebes verantwortlichen Personen, sofern solche vorhanden sind, den Inhaber und die für die Leitung und Beaufsichtigung des Betriebes verantwortlichen Personen, sofern solche vorhanden sind,
+4. eine personenbezogene Auskunft, Belegart 9, aus dem Gewerbezentralregister für
 
-5. ein Führungszeugnis, Belegart OG, a)des Inhabers undb)der für die Leitung und Beaufsichtigung des Betriebes verantwortlichen Personen, sofern solche vorhanden sind, des Inhabers und der für die Leitung und Beaufsichtigung des Betriebes verantwortlichen Personen, sofern solche vorhanden sind,
+a) den Inhaber und
 
-6. ein Nachweis über die Fachkunde a)des Inhabers, soweit er für die Leitung des Betriebes verantwortlich ist, undb)der für die Leitung und Beaufsichtigung des Betriebes verantwortlichen Personen, sofern solche vorhanden sind, des Inhabers, soweit er für die Leitung des Betriebes verantwortlich ist, und der für die Leitung und Beaufsichtigung des Betriebes verantwortlichen Personen, sofern solche vorhanden sind,
+b) die für die Leitung und Beaufsichtigung des Betriebes verantwortlichen Personen, sofern solche vorhanden sind,
+
+5. ein Führungszeugnis, Belegart OG,
+
+a) des Inhabers und
+
+b) der für die Leitung und Beaufsichtigung des Betriebes verantwortlichen Personen, sofern solche vorhanden sind,
+
+6. ein Nachweis über die Fachkunde
+
+a) des Inhabers, soweit er für die Leitung des Betriebes verantwortlich ist, und
+
+b) der für die Leitung und Beaufsichtigung des Betriebes verantwortlichen Personen, sofern solche vorhanden sind,
 
 7. der Nachweis einer Betriebshaftpflichtversicherung und einer auf die jeweilige Tätigkeit bezogenen Umwelthaftpflichtversicherung, sofern solche Versicherungen vorhanden sind, sowie
 
 8. der Nachweis der Kraftfahrzeug-Haftpflichtversicherung bei Sammlern und Beförderern von Abfällen, die gefährliche Abfälle auf öffentlichen Straßen befördern.
+
+Die Pflicht zur Beifügung von Unterlagen nach Satz 1 entfällt, wenn die jeweiligen Unterlagen auf Veranlassung des Antragstellers von einem Dritten an die zuständige Behörde übersendet werden.
 
 (4) Die dem Antrag beizufügenden Unterlagen nach Absatz 3 Satz 1 Nummer 1, 2, 6, 7 und 8 können als Kopie eingereicht werden. Bestehen Zweifel an der Echtheit der eingereichten Unterlagen, kann die zuständige Behörde die Einreichung von Originalen verlangen.
 
@@ -188,6 +229,8 @@ Die Sachkunde des sonstigen Personals nach § 53 Absatz 2 Satz 2 und § 54 Absat
 
 2. für den Antragsteller die Möglichkeit geschaffen wird, die Unterlagen nach § 9 Absatz 3 Satz 1 beizufügen.
 
+Die Länder sind befugt, Daten zu erheben, zu speichern und zu nutzen, die zur Durchführung des Erlaubnisverfahrens erforderlich sind. Im Rahmen des Erlaubnisverfahrens von den Ländern gespeicherte Daten sind unverzüglich zu löschen, wenn sie zur Durchführung des Erlaubnisverfahrens nicht mehr erforderlich sind. § 14 bleibt unberührt.
+
 (2) Der Erlaubnisantrag hat den Vorgaben an die elektronische Form nach § 3a Absatz 2 des Verwaltungsverfahrensgesetzes zu entsprechen. Für das elektronische Erlaubnisverfahren gelten § 9 Absatz 2 bis 4 sowie § 10 Absatz 1 bis 3 und Absatz 5 bis 8 entsprechend, § 10 Absatz 3 Satz 1 jedoch mit der Maßgabe, dass die Entscheidung über die Erlaubniserteilung, sofern sie auf elektronischem Wege erfolgt, den Vorgaben an die elektronische Form nach § 3a Absatz 2 des Verwaltungsverfahrensgesetzes zu entsprechen hat. § 71e des Verwaltungsverfahrensgesetzes bleibt unberührt.
 
 (3) Die Länder stellen sicher, dass
@@ -200,7 +243,7 @@ Die Sachkunde des sonstigen Personals nach § 53 Absatz 2 Satz 2 und § 54 Absat
 
 ### § 12 — Ausnahmen von der Erlaubnispflicht
 
-(1) Ungeachtet des § 54 Absatz 3 des Kreislaufwirtschaftsgesetzes, des § 2 Absatz 2 Satz 1 des Verpackungsgesetzes, des § 2 Absatz 3 Satz 1 des Elektro- und Elektronikgerätegesetzes und des § 1 Absatz 3 Satz 1 des Batteriegesetzes sind von der Erlaubnispflicht nach § 54 Absatz 1 Satz 1 des Kreislaufwirtschaftsgesetzes auch ausgenommen:
+(1) Ungeachtet des § 54 Absatz 3 des Kreislaufwirtschaftsgesetzes, des § 2 Absatz 1 des Verpackungsrecht-Durchführungsgesetzes, des § 2 Absatz 3 Satz 1 des Elektro- und Elektronikgerätegesetzes und des § 2 Absatz 2 Satz 1 des Batterierecht-Durchführungsgesetzes sind von der Erlaubnispflicht nach § 54 Absatz 1 Satz 1 des Kreislaufwirtschaftsgesetzes auch ausgenommen:
 
 1. Sammler, Beförderer, Händler und Makler von gefährlichen Abfällen, die im Rahmen wirtschaftlicher Unternehmen tätig sind,
 
@@ -220,9 +263,9 @@ Die Sachkunde des sonstigen Personals nach § 53 Absatz 2 Satz 2 und § 54 Absat
 
 ### § 13 — Mitführungspflicht
 
-(1) Soweit die Tätigkeit anzeigepflichtig ist, haben Sammler und Beförderer von Abfällen bei Ausübung ihrer Tätigkeit eine Kopie und im Falle einer elektronischen Anzeige einen Ausdruck der von der Behörde bestätigten Anzeige mitzuführen. Sofern die Behörde die Anzeige noch nicht bestätigt hat, ist dies von dem Anzeigenden auf der Kopie oder dem Ausdruck der Anzeige zu vermerken. In diesem Fall ist die mit dem Vermerk versehene Kopie oder der mit dem Vermerk versehene Ausdruck der Anzeige mitzuführen. Als Entsorgungsfachbetriebe zertifizierte Sammler und Beförderer von gefährlichen Abfällen, die nach § 54 Absatz 3 Nummer 2 von der Erlaubnispflicht nach § 54 Absatz 1 Satz 1 des Kreislaufwirtschaftsgesetzes ausgenommen sind, haben das aktuell gültige Zertifikat nach § 56 Absatz 3 des Kreislaufwirtschaftsgesetzes elektronisch oder als Ausdruck mitzuführen. Sammler und Beförderer von gefährlichen Abfällen, die einen EMAS-Standort betreiben und nach § 12 Absatz 1 Nummer 4 von der Erlaubnispflicht nach § 54 Absatz 1 Satz 1 des Kreislaufwirtschaftsgesetzes ausgenommen sind, haben zudem eine Kopie der aktuell gültigen Registrierungsurkunde mitzuführen.
+(1) Soweit die Tätigkeit anzeigepflichtig ist, haben Sammler und Beförderer von Abfällen bei Ausübung ihrer Tätigkeit eine Kopie und im Falle einer elektronischen Anzeige einen Ausdruck der von der Behörde bestätigten Anzeige mitzuführen. Sofern die Behörde die Anzeige noch nicht bestätigt hat, ist dies von dem Anzeigenden auf der Kopie oder dem Ausdruck der Anzeige zu vermerken. In diesem Fall ist die mit dem Vermerk versehene Kopie oder der mit dem Vermerk versehene Ausdruck der Anzeige mitzuführen. Die Kopie oder der Ausdruck kann statt durch Aushändigen des Dokumentes auch elektronisch zugänglich gemacht werden. Als Entsorgungsfachbetriebe zertifizierte Sammler und Beförderer von gefährlichen Abfällen, die nach § 54 Absatz 3 Nummer 2 von der Erlaubnispflicht nach § 54 Absatz 1 Satz 1 des Kreislaufwirtschaftsgesetzes ausgenommen sind, haben zudem das aktuell gültige Zertifikat nach § 56 Absatz 3 des Kreislaufwirtschaftsgesetzes elektronisch oder als Ausdruck mitzuführen. Sammler und Beförderer von gefährlichen Abfällen, die einen EMAS-Standort betreiben und nach § 12 Absatz 1 Nummer 4 von der Erlaubnispflicht nach § 54 Absatz 1 Satz 1 des Kreislaufwirtschaftsgesetzes ausgenommen sind, haben zudem die aktuell gültige Registrierungsurkunde elektronisch oder als Ausdruck oder als Kopie mitzuführen.
 
-(2) Soweit die Tätigkeit erlaubnispflichtig ist, haben Sammler und Beförderer von gefährlichen Abfällen eine Kopie oder einen Ausdruck der Erlaubnis mitzuführen. Die Mitführungspflicht gilt auch bei der Beförderung von nicht gefährlichen Abfällen. Im Falle des Eintritts der Genehmigungsfiktion nach § 54 Absatz 6 Satz 2 des Kreislaufwirtschaftsgesetzes in Verbindung mit § 42a des Verwaltungsverfahrensgesetzes ist eine Kopie des Antrags nach § 9 Absatz 1 oder ein Ausdruck des Antrags nach § 11 Absatz 1 und sofern die Behörde eine Bestätigung nach § 10 Absatz 1 Satz 2, auch in Verbindung mit § 11 Absatz 2 Satz 2, ausgestellt hat, auch diese als Kopie oder Ausdruck mitzuführen.
+(2) Soweit die Tätigkeit erlaubnispflichtig ist, haben Sammler und Beförderer von gefährlichen Abfällen eine Kopie oder einen Ausdruck der Erlaubnis mitzuführen. Die Mitführungspflicht gilt auch bei der Beförderung von nicht gefährlichen Abfällen. Die Kopie oder der Ausdruck kann statt durch Aushändigen des Dokumentes auch elektronisch zugänglich gemacht werden. Im Falle des Eintritts der Genehmigungsfiktion nach § 54 Absatz 6 Satz 2 des Kreislaufwirtschaftsgesetzes in Verbindung mit § 42a des Verwaltungsverfahrensgesetzes ist eine Kopie des Antrags nach § 9 Absatz 1 oder ein Ausdruck des Antrags nach § 11 Absatz 1 und sofern die Behörde eine Bestätigung nach § 10 Absatz 1 Satz 2, auch in Verbindung mit § 11 Absatz 2 Satz 2, ausgestellt hat, auch diese als Kopie oder Ausdruck mitzuführen.
 
 (3) Die Pflicht, Unterlagen nach den Absätzen 1 und 2 mitzuführen, entfällt, wenn Abfälle mittels schienengebundener Fahrzeuge gesammelt oder befördert werden.
 
@@ -235,6 +278,8 @@ Die zuständige Behörde kann Sammler und Beförderer von der Pflicht nach § 55
 1. eine Anbringung der Warntafeln technisch nicht möglich ist oder
 
 2. eine Kennzeichnung aus Gründen des Wohls der Allgemeinheit nicht erforderlich ist.
+
+Die zuständige Behörde kann eine andere geeignete Kennzeichnung der Fahrzeuge verlangen.
 
 ### § 14 — Behördenregister
 
@@ -262,13 +307,51 @@ Ordnungswidrig im Sinne des § 69 Absatz 2 Nummer 15 des Kreislaufwirtschaftsges
 
 (5) Die behördliche Anerkennung eines Lehrgangs nach § 3 Absatz 1 Satz 2 Nummer 2 der Beförderungserlaubnisverordnung vom 10. September 1996 (BGBl. I S. 1411; 1997 I S. 2861) in der bis zum 1. Juni 2014 geltenden Fassung gilt als Anerkennung eines Lehrgangs nach § 5 Absatz 1 Satz 1 Nummer 2 fort, sofern der Lehrgangsträger die Lehrgangsinhalte an die in der Anlage 1 genannten Inhalte anpasst und bis zum 30. September 2014 der zuständigen Behörde das überarbeitete Lehrgangsprogramm vorlegt.
 
-### Anlage 1 — (zu § 4 Absatz 3 Satz 1 und Absatz 5, § 5 Absatz 1 Satz 1 Nummer 2 und Absatz 3 Satz 2 sowie zu § 16 Absatz 2 und 5)
+### Anlage 1 — (zu § 4 Absatz 3 Satz 1 und Absatz 5, § 5 Absatz 1 Satz 1 Nummer 2 und Absatz 3 Satz 2 sowie zu § 16 Absatz 2 und 5) Lehrgangsinhalte
+
+(Fundstelle: BGBl. I 2013, 4050)
 
 Die Lehrgänge sollen Grundkenntnisse über folgende Bereiche vermitteln:
 
-1. das Kreislaufwirtschaftsgesetz, insbesondere a)den Anwendungsbereich,b)die wichtigsten Begriffsbestimmungen,c)die Abfallhierarchie,d)die Grundpflichten (Vermeiden, Verwerten, Beseitigen),e)die Getrennthaltungspflichten und Vermischungsverbote,f)das Verhältnis des Abfallrechts zum Immissionsschutzrecht,g)das Verhältnis des Abfallrechts zum Chemikalienrecht,h)die Überlassungspflichten,i)das Anzeigeverfahren für gemeinnützige und gewerbliche Sammlungen,j)die Beauftragung Dritter,k)die Register- und Nachweispflichten,l)das Anzeige- und Erlaubnisverfahren für Sammler, Beförderer, Händler und Makler von Abfällen,m)die Kennzeichnung von Fahrzeugen undn)die Bußgeldvorschriften, den Anwendungsbereich, die wichtigsten Begriffsbestimmungen, die Abfallhierarchie, die Grundpflichten (Vermeiden, Verwerten, Beseitigen), die Getrennthaltungspflichten und Vermischungsverbote, das Verhältnis des Abfallrechts zum Immissionsschutzrecht, das Verhältnis des Abfallrechts zum Chemikalienrecht, die Überlassungspflichten, das Anzeigeverfahren für gemeinnützige und gewerbliche Sammlungen, die Beauftragung Dritter, die Register- und Nachweispflichten, das Anzeige- und Erlaubnisverfahren für Sammler, Beförderer, Händler und Makler von Abfällen, die Kennzeichnung von Fahrzeugen und die Bußgeldvorschriften,
+1. das Kreislaufwirtschaftsgesetz, insbesondere
 
-2. die auf Grund des Kreislaufwirtschaftsgesetzes ergangenen Rechtsverordnungen, insbesondere a)diese Verordnung,b)die Nachweisverordnung,c)die Entsorgungsfachbetriebeverordnung undd)die Abfallverzeichnis-Verordnung, diese Verordnung, die Nachweisverordnung, die Entsorgungsfachbetriebeverordnung und die Abfallverzeichnis-Verordnung,
+a) den Anwendungsbereich,
+
+b) die wichtigsten Begriffsbestimmungen,
+
+c) die Abfallhierarchie,
+
+d) die Grundpflichten (Vermeiden, Verwerten, Beseitigen),
+
+e) die Getrennthaltungspflichten und Vermischungsverbote,
+
+f) das Verhältnis des Abfallrechts zum Immissionsschutzrecht,
+
+g) das Verhältnis des Abfallrechts zum Chemikalienrecht,
+
+h) die Überlassungspflichten,
+
+i) das Anzeigeverfahren für gemeinnützige und gewerbliche Sammlungen,
+
+j) die Beauftragung Dritter,
+
+k) die Register- und Nachweispflichten,
+
+l) das Anzeige- und Erlaubnisverfahren für Sammler, Beförderer, Händler und Makler von Abfällen,
+
+m) die Kennzeichnung von Fahrzeugen und
+
+n) die Bußgeldvorschriften,
+
+2. die auf Grund des Kreislaufwirtschaftsgesetzes ergangenen Rechtsverordnungen, insbesondere
+
+a) diese Verordnung,
+
+b) die Nachweisverordnung,
+
+c) die Entsorgungsfachbetriebeverordnung und
+
+d) die Abfallverzeichnis-Verordnung,
 
 3. das Recht der Abfallverbringung,
 
@@ -282,8 +365,14 @@ Die Lehrgänge sollen Grundkenntnisse über folgende Bereiche vermitteln:
 
 8. Vorschriften der betrieblichen Haftung.
 
-### Anlage 2 — (zu § 7 Absatz 1 Satz 1 und Absatz 5, § 8 Absatz 1 Satz 1 Nummer 1 und § 16 Absatz 1 Satz 2)
+### Anlage 2 — (zu § 7 Absatz 1 Satz 1 und Absatz 5, § 8 Absatz 1 Satz 1 Nummer 1 und § 16 Absatz 1 Satz 2) Vordruck für die Anzeige
 
-### Anlage 3 — (zu § 9 Absatz 1, § 11 Absatz 1 Satz 1 Nummer 1 und § 16 Absatz 1 Satz 2)
+(Fundstelle: BGBl. I 2013, 4051 - 4054)
 
-### Anlage 4 — (zu § 10 Absatz 3 Satz 1)
+### Anlage 3 — (zu § 9 Absatz 1, § 11 Absatz 1 Satz 1 Nummer 1 und § 16 Absatz 1 Satz 2) Vordruck für den Antrag auf Erlaubnis
+
+(Fundstelle: BGBl. I 2013, 4055 - 4057)
+
+### Anlage 4 — (zu § 10 Absatz 3 Satz 1) Vordruck für die Erlaubnis
+
+(Fundstelle: BGBl. I 2013, 4058 - 4059)

@@ -2,7 +2,7 @@
 
 **Abkürzung:** PAuswGebV
 **Ausfertigungsdatum:** 2010-11-01
-**Stand:** Zuletzt geändert durch Art. 10 V v. 30.10.2023 I Nr. 290
+**Stand:** Zuletzt geändert durch Art. 4 V v. 30.1.2026 I Nr. 31
 
 ---
 

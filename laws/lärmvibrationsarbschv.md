@@ -8,6 +8,38 @@
 
 ### Inhaltsübersicht
 
+|  | Abschnitt 1 |
+| --- | --- |
+|  | Anwendungsbereich und Begriffsbestimmungen |
+| § 1 | Anwendungsbereich |
+| § 2 | Begriffsbestimmungen |
+|  | Abschnitt 2 |
+|  | Ermittlung und Bewertung der Gefährdung; Messungen |
+| § 3 | Gefährdungsbeurteilung |
+| § 4 | Messungen |
+| § 5 | Fachkunde |
+|  | Abschnitt 3 |
+|  | Auslösewerte und Schutzmaßnahmen bei Lärm |
+| § 6 | Auslösewerte bei Lärm |
+| § 7 | Maßnahmen zur Vermeidung und Verringerung der Lärmexposition |
+| § 8 | Gehörschutz |
+|  | Abschnitt 4 |
+|  | Expositionsgrenzwerte und Auslösewerte sowie Schutzmaßnahmen bei Vibrationen |
+| § 9 | Expositionsgrenzwerte und Auslösewerte für Vibrationen |
+| § 10 | Maßnahmen zur Vermeidung und Verringerung der Exposition durch Vibrationen |
+|  | Abschnitt 5 |
+|  | Unterweisung der Beschäftigten; Beratung durch den Ausschuss für Betriebssicherheit |
+| § 11 | Unterweisung der Beschäftigten |
+| § 12 | Beratung durch den Ausschuss für Betriebssicherheit |
+| § 13 | (weggefallen) |
+| § 14 | (weggefallen) |
+|  | Abschnitt 6 |
+|  | Ausnahmen, Straftaten und Ordnungswidrigkeiten, Übergangsvorschriften |
+| § 15 | Ausnahmen |
+| § 16 | Straftaten und Ordnungswidrigkeiten |
+| § 17 | Übergangsvorschriften |
+| Anhang Vibrationen |  |
+
 ## Abschnitt 1: Anwendungsbereich und Begriffsbestimmungen
 
 ### § 1 — Anwendungsbereich
@@ -19,6 +51,12 @@
 ### § 2 — Begriffsbestimmungen
 
 (1) Lärm im Sinne dieser Verordnung ist jeder Schall, der zu einer Beeinträchtigung des Hörvermögens oder zu einer sonstigen mittelbaren oder unmittelbaren Gefährdung von Sicherheit und Gesundheit der Beschäftigten führen kann.
+
+(2) Der Tages-Lärmexpositionspegel (L (tief) EX,8h ) ist der über die Zeit gemittelte Lärmexpositionspegel bezogen auf eine Achtstundenschicht. Er umfasst alle am Arbeitsplatz auftretenden Schallereignisse.
+
+(3) Der Wochen-Lärmexpositionspegel (L (tief) EX,40h ) ist der über die Zeit gemittelte Tages-Lärmexpositionspegel bezogen auf eine 40-Stundenwoche.
+
+(4) Der Spitzenschalldruckpegel (L (tief) pC,peak ) ist der Höchstwert des momentanen Schalldruckpegels.
 
 (5) Vibrationen sind alle mechanischen Schwingungen, die durch Gegenstände auf den menschlichen Körper übertragen werden und zu einer mittelbaren oder unmittelbaren Gefährdung von Sicherheit und Gesundheit der Beschäftigten führen können. Dazu gehören insbesondere
 
@@ -34,8 +72,7 @@
 
 (9) Den Beschäftigten stehen Schülerinnen und Schüler, Studierende und sonstige in Ausbildungseinrichtungen tätige Personen, die bei ihren Tätigkeiten Lärm und Vibrationen ausgesetzt sind, gleich.
 
-## Abschnitt 2: Ermittlung und Bewertung der Gefährdung;
-Messungen
+## Abschnitt 2: Ermittlung und Bewertung der Gefährdung; Messungen
 
 ### § 3 — Gefährdungsbeurteilung
 
@@ -43,9 +80,39 @@ Messungen
 
 (2) Die Gefährdungsbeurteilung nach Absatz 1 umfasst insbesondere
 
-1. bei Exposition der Beschäftigten durch Lärma)Art, Ausmaß und Dauer der Exposition durch Lärm,b)die Auslösewerte nach § 6 Satz 1 und die Expositionswerte nach § 8 Abs. 2,c)die Verfügbarkeit alternativer Arbeitsmittel und Ausrüstungen, die zu einer geringeren Exposition der Beschäftigten führen (Substitutionsprüfung),d)Erkenntnisse aus der arbeitsmedizinischen Vorsorge sowie allgemein zugängliche, veröffentlichte Informationen hierzu,e)die zeitliche Ausdehnung der beruflichen Exposition über eine Achtstundenschicht hinaus,f)die Verfügbarkeit und Wirksamkeit von Gehörschutzmitteln,g)Auswirkungen auf die Gesundheit und Sicherheit von Beschäftigten, die besonders gefährdeten Gruppen angehören, undh)Herstellerangaben zu Lärmemissionen sowie Art, Ausmaß und Dauer der Exposition durch Lärm, die Auslösewerte nach § 6 Satz 1 und die Expositionswerte nach § 8 Abs. 2, die Verfügbarkeit alternativer Arbeitsmittel und Ausrüstungen, die zu einer geringeren Exposition der Beschäftigten führen (Substitutionsprüfung), Erkenntnisse aus der arbeitsmedizinischen Vorsorge sowie allgemein zugängliche, veröffentlichte Informationen hierzu, die zeitliche Ausdehnung der beruflichen Exposition über eine Achtstundenschicht hinaus, die Verfügbarkeit und Wirksamkeit von Gehörschutzmitteln, Auswirkungen auf die Gesundheit und Sicherheit von Beschäftigten, die besonders gefährdeten Gruppen angehören, und Herstellerangaben zu Lärmemissionen sowie
+1. bei Exposition der Beschäftigten durch Lärm
 
-2. bei Exposition der Beschäftigten durch Vibrationena)Art, Ausmaß und Dauer der Exposition durch Vibrationen, einschließlich besonderer Arbeitsbedingungen, wie zum Beispiel Tätigkeiten bei niedrigen Temperaturen,b)die Expositionsgrenzwerte und Auslösewerte nach § 9 Abs. 1 und 2,c)die Verfügbarkeit und die Möglichkeit des Einsatzes alternativer Arbeitsmittel und Ausrüstungen, die zu einer geringeren Exposition der Beschäftigten führen (Substitutionsprüfung),d)Erkenntnisse aus der arbeitsmedizinischen Vorsorge sowie allgemein zugängliche, veröffentlichte Informationen hierzu,e)die zeitliche Ausdehnung der beruflichen Exposition über eine Achtstundenschicht hinaus,f)Auswirkungen auf die Gesundheit und Sicherheit von Beschäftigten, die besonders gefährdeten Gruppen angehören, undg)Herstellerangaben zu Vibrationsemissionen. Art, Ausmaß und Dauer der Exposition durch Vibrationen, einschließlich besonderer Arbeitsbedingungen, wie zum Beispiel Tätigkeiten bei niedrigen Temperaturen, die Expositionsgrenzwerte und Auslösewerte nach § 9 Abs. 1 und 2, die Verfügbarkeit und die Möglichkeit des Einsatzes alternativer Arbeitsmittel und Ausrüstungen, die zu einer geringeren Exposition der Beschäftigten führen (Substitutionsprüfung), Erkenntnisse aus der arbeitsmedizinischen Vorsorge sowie allgemein zugängliche, veröffentlichte Informationen hierzu, die zeitliche Ausdehnung der beruflichen Exposition über eine Achtstundenschicht hinaus, Auswirkungen auf die Gesundheit und Sicherheit von Beschäftigten, die besonders gefährdeten Gruppen angehören, und Herstellerangaben zu Vibrationsemissionen.
+a) Art, Ausmaß und Dauer der Exposition durch Lärm,
+
+b) die Auslösewerte nach § 6 Satz 1 und die Expositionswerte nach § 8 Abs. 2,
+
+c) die Verfügbarkeit alternativer Arbeitsmittel und Ausrüstungen, die zu einer geringeren Exposition der Beschäftigten führen (Substitutionsprüfung),
+
+d) Erkenntnisse aus der arbeitsmedizinischen Vorsorge sowie allgemein zugängliche, veröffentlichte Informationen hierzu,
+
+e) die zeitliche Ausdehnung der beruflichen Exposition über eine Achtstundenschicht hinaus,
+
+f) die Verfügbarkeit und Wirksamkeit von Gehörschutzmitteln,
+
+g) Auswirkungen auf die Gesundheit und Sicherheit von Beschäftigten, die besonders gefährdeten Gruppen angehören, und
+
+h) Herstellerangaben zu Lärmemissionen sowie
+
+2. bei Exposition der Beschäftigten durch Vibrationen
+
+a) Art, Ausmaß und Dauer der Exposition durch Vibrationen, einschließlich besonderer Arbeitsbedingungen, wie zum Beispiel Tätigkeiten bei niedrigen Temperaturen,
+
+b) die Expositionsgrenzwerte und Auslösewerte nach § 9 Abs. 1 und 2,
+
+c) die Verfügbarkeit und die Möglichkeit des Einsatzes alternativer Arbeitsmittel und Ausrüstungen, die zu einer geringeren Exposition der Beschäftigten führen (Substitutionsprüfung),
+
+d) Erkenntnisse aus der arbeitsmedizinischen Vorsorge sowie allgemein zugängliche, veröffentlichte Informationen hierzu,
+
+e) die zeitliche Ausdehnung der beruflichen Exposition über eine Achtstundenschicht hinaus,
+
+f) Auswirkungen auf die Gesundheit und Sicherheit von Beschäftigten, die besonders gefährdeten Gruppen angehören, und
+
+g) Herstellerangaben zu Vibrationsemissionen.
 
 (3) Die mit der Exposition durch Lärm oder Vibrationen verbundenen Gefährdungen sind unabhängig voneinander zu beurteilen und in der Gefährdungsbeurteilung zusammenzuführen. Mögliche Wechsel- oder Kombinationswirkungen sind bei der Gefährdungsbeurteilung zu berücksichtigen. Dies gilt insbesondere bei Tätigkeiten mit gleichzeitiger Belastung durch Lärm, arbeitsbedingten ototoxischen Substanzen oder Vibrationen, soweit dies technisch durchführbar ist. Zu berücksichtigen sind auch mittelbare Auswirkungen auf die Gesundheit und Sicherheit der Beschäftigten, zum Beispiel durch Wechselwirkungen zwischen Lärm und Warnsignalen oder anderen Geräuschen, deren Wahrnehmung zur Vermeidung von Gefährdungen erforderlich ist. Bei Tätigkeiten, die eine hohe Konzentration und Aufmerksamkeit erfordern, sind störende und negative Einflüsse infolge einer Exposition durch Lärm oder Vibrationen zu berücksichtigen.
 
@@ -58,6 +125,8 @@ Messungen
 1. Messverfahren und -geräte den vorhandenen Arbeitsplatz- und Expositionsbedingungen angepasst sein; dies betrifft insbesondere die Eigenschaften des zu messenden Lärms oder der zu messenden Vibrationen, die Dauer der Einwirkung und die Umgebungsbedingungen und
 
 2. die Messverfahren und -geräte geeignet sein, die jeweiligen physikalischen Größen zu bestimmen, und die Entscheidung erlauben, ob die in den §§ 6 und 9 festgesetzten Auslöse- und Expositionsgrenzwerte eingehalten werden.
+
+Die durchzuführenden Messungen können auch eine Stichprobenerhebung umfassen, die für die persönliche Exposition eines Beschäftigten repräsentativ ist. Der Arbeitgeber hat die Dokumentation über die ermittelten Messergebnisse mindestens 30 Jahre in einer Form aufzubewahren, die eine spätere Einsichtnahme ermöglicht.
 
 (2) Messungen zur Ermittlung der Exposition durch Vibrationen sind zusätzlich zu den Anforderungen nach Absatz 1 entsprechend den Nummern 1.2 und 2.2 des Anhangs durchzuführen.
 
@@ -74,6 +143,8 @@ Die Auslösewerte in Bezug auf den Tages-Lärmexpositionspegel und den Spitzensc
 1. Obere Auslösewerte: L (tief) EX,8h = 85 dB(A) beziehungsweise L (tief) pC,peak = 137 dB(C),
 
 2. Untere Auslösewerte: L (tief) EX,8h = 80 dB(A) beziehungsweise L (tief) pC,peak = 135 dB(C).
+
+Bei der Anwendung der Auslösewerte wird die dämmende Wirkung eines persönlichen Gehörschutzes der Beschäftigten nicht berücksichtigt.
 
 ### § 7 — Maßnahmen zur Vermeidung und Verringerung der Lärmexposition
 
@@ -99,18 +170,21 @@ Die Auslösewerte in Bezug auf den Tages-Lärmexpositionspegel und den Spitzensc
 
 (3) In Ruheräumen ist unter Berücksichtigung ihres Zweckes und ihrer Nutzungsbedingungen die Lärmexposition so weit wie möglich zu verringern.
 
+(4) Der Arbeitgeber hat Arbeitsbereiche, in denen einer der oberen Auslösewerte für Lärm (LEX,8h, LpC,peak) überschritten werden kann, als Lärmbereiche zu kennzeichnen und, falls technisch möglich, abzugrenzen. In diesen Bereichen dürfen sich Beschäftigte nur aufhalten, wenn das Arbeitsverfahren dies erfordert und die Beschäftigten eine geeignete persönliche Schutzausrüstung verwenden; Absatz 1 bleibt unberührt.
+
 (5) Wird einer der oberen Auslösewerte überschritten, hat der Arbeitgeber ein Programm mit technischen und organisatorischen Maßnahmen zur Verringerung der Lärmexposition auszuarbeiten und durchzuführen. Dabei sind insbesondere die Absätze 1 und 2 zu berücksichtigen.
 
 ### § 8 — Gehörschutz
 
 (1) Werden die unteren Auslösewerte nach § 6 Satz 1 Nr. 2 trotz Durchführung der Maßnahmen nach § 7 Abs. 1 nicht eingehalten, hat der Arbeitgeber den Beschäftigten einen geeigneten persönlichen Gehörschutz zur Verfügung zu stellen, der den Anforderungen nach Absatz 2 genügt.
 
+(2) Der persönliche Gehörschutz ist vom Arbeitgeber so auszuwählen, dass durch seine Anwendung die Gefährdung des Gehörs beseitigt oder auf ein Minimum verringert wird. Dabei muss unter Einbeziehung der dämmenden Wirkung des Gehörschutzes sichergestellt werden, dass der auf das Gehör des Beschäftigten einwirkende Lärm die maximal zulässigen Expositionswerte L (tief) EX,8h = 85 dB(A) beziehungsweise L (tief) pC,peak = 137 dB(C) nicht überschreitet.
+
 (3) Erreicht oder überschreitet die Lärmexposition am Arbeitsplatz einen der oberen Auslösewerte nach § 6 Satz 1 Nr. 1, hat der Arbeitgeber dafür Sorge zu tragen, dass die Beschäftigten den persönlichen Gehörschutz bestimmungsgemäß verwenden.
 
 (4) Der Zustand des ausgewählten persönlichen Gehörschutzes ist in regelmäßigen Abständen zu überprüfen. Stellt der Arbeitgeber dabei fest, dass die Anforderungen des Absatzes 2 Satz 2 nicht eingehalten werden, hat er unverzüglich die Gründe für diese Nichteinhaltung zu ermitteln und Maßnahmen zu ergreifen, die für eine dauerhafte Einhaltung der Anforderungen erforderlich sind.
 
-## Abschnitt 4: Expositionsgrenzwerte und Auslösewerte sowie
-Schutzmaßnahmen bei Vibrationen
+## Abschnitt 4: Expositionsgrenzwerte und Auslösewerte sowie Schutzmaßnahmen bei Vibrationen
 
 ### § 9 — Expositionsgrenzwerte und Auslösewerte für Vibrationen
 
@@ -120,14 +194,17 @@ Schutzmaßnahmen bei Vibrationen
 
 2. der Auslösewert A(8) = 2,5 m/s (hoch) 2.
 
+Die Exposition der Beschäftigten gegenüber Hand-Arm-Vibrationen wird nach Nummer 1 des Anhangs ermittelt und bewertet.
+
 (2) Für Ganzkörper-Vibrationen beträgt
 
 1. der Expositionsgrenzwert A(8) = 1,15 m/s (hoch) 2 in X- und Y-Richtung und A(8) = 0,8 m/s (hoch) 2 in Z-Richtung und
 
 2. der Auslösewert A(8) = 0,5 m/s (hoch) 2.
 
-### § 10 — Maßnahmen zur Vermeidung und Verringerung der Exposition durch
-Vibrationen
+Die Exposition der Beschäftigten gegenüber Ganzkörper-Vibrationen wird nach Nummer 2 des Anhangs ermittelt und bewertet.
+
+### § 10 — Maßnahmen zur Vermeidung und Verringerung der Exposition durch Vibrationen
 
 (1) Der Arbeitgeber hat die in § 3 Abs. 1 Satz 6 festgelegten Schutzmaßnahmen nach dem Stand der Technik durchzuführen, um die Gefährdung der Beschäftigten auszuschließen oder so weit wie möglich zu verringern. Dabei müssen Vibrationen am Entstehungsort verhindert oder so weit wie möglich verringert werden. Technische Maßnahmen zur Minderung von Vibrationen haben Vorrang vor organisatorischen Maßnahmen.
 
@@ -191,8 +268,7 @@ Der Ausschuss nach § 21 der Betriebssicherheitsverordnung vom 3. Februar 2015 (
 
 -
 
-## Abschnitt 6: Ausnahmen, Straftaten und Ordnungswidrigkeiten,
-Übergangsvorschriften
+## Abschnitt 6: Ausnahmen, Straftaten und Ordnungswidrigkeiten, Übergangsvorschriften
 
 ### § 15 — Ausnahmen
 
@@ -209,6 +285,8 @@ Der Ausschuss nach § 21 der Betriebssicherheitsverordnung vom 3. Februar 2015 (
 5. Lösungsvorschlägen und einem Zeitplan, wie die Exposition der Beschäftigten reduziert werden kann, um die Expositions- und Auslösewerte einzuhalten.
 
 6. (weggefallen)
+
+Die Ausnahme nach Satz 1 kann auch im Zusammenhang mit Verwaltungsverfahren nach anderen Rechtsvorschriften beantragt werden.
 
 (2) In besonderen Fällen kann die zuständige Behörde auf Antrag des Arbeitgebers zulassen, dass für Tätigkeiten, bei denen die Lärmexposition von einem Arbeitstag zum anderen erheblich schwankt, für die Anwendung der Auslösewerte zur Bewertung der Lärmpegel, denen die Beschäftigten ausgesetzt sind, anstatt des Tages-Lärmexpositionspegels der Wochen-Lärmexpositionspegel verwendet wird, sofern
 
@@ -252,28 +330,60 @@ Der Ausschuss nach § 21 der Betriebssicherheitsverordnung vom 3. Februar 2015 (
 
 (1) Für den Bereich des Musik- und Unterhaltungssektors ist diese Verordnung erst ab dem 15. Februar 2008 anzuwenden.
 
+(2) Für Wehrmaterial der Bundeswehr, das vor dem 1. Juli 2007 erstmals in Betrieb genommen wurde, gilt bis zum 1. Juli 2011 abweichend von § 9 Abs. 2 Nr. 1 für Ganzkörper-Vibrationen in Z-Richtung ein Expositionsgrenzwert von A(8) = 1,15 m/s (hoch) 2.
+
+(3) Abweichend von § 9 Abs. 2 Nr. 1 darf bis zum 31. Dezember 2011 bei Tätigkeiten mit Baumaschinen und Baugeräten, die vor dem Jahr 1997 hergestellt worden sind und bei deren Verwendung trotz Durchführung aller in Betracht kommenden Maßnahmen nach dieser Verordnung die Einhaltung des Expositionsgrenzwertes für Ganzkörper-Vibrationen nach § 9 Abs. 2 Nr. 1 nicht möglich ist, an höchstens 30 Tagen im Jahr der Expositionsgrenzwert für Ganzkörper-Vibrationen in Z-Richtung von A(8) = 0,8 m/s (hoch) 2 bis höchstens 1,15 m/s (hoch) 2 überschritten werden.
+
 ### Anhang — Vibrationen
 
 1. Hand-Arm-Vibrationen
 
-1.1 Ermittlung und Bewertung der Exposition Die Bewertung des Ausmaßes der Exposition gegenüber Hand-Arm-Vibrationen erfolgt nach dem Stand der Technik anhand der Berechnung des auf einen Bezugszeitraum von acht Stunden normierten Tagesexpositionswertes A(8); dieser wird ausgedrückt als die Quadratwurzel aus der Summe der Quadrate (Gesamtwert) der Effektivwerte der frequenzbewerteten Beschleunigung in den drei orthogonalen Richtungen a (tief) hwx, a (tief) hwy, a (tief) hwz. Die Bewertung des Ausmaßes der Exposition kann mittels einer Schätzung anhand der Herstellerangaben zum Ausmaß der von den verwendeten Arbeitsmitteln verursachten Vibrationen und mittels Beobachtung der spezifischen Arbeitsweisen oder durch Messung vorgenommen werden.
+1.1 Ermittlung und Bewertung der Exposition
 
-1.2 Messung Im Falle von Messungen gemäß § 4 Abs. 2a)können Stichprobenverfahren verwendet werden, wenn sie für die fraglichen Vibrationen, denen der einzelne Beschäftigte ausgesetzt ist, repräsentativ sind; die eingesetzten Verfahren und Vorrichtungen müssen hierbei den besonderen Merkmalen der zu messenden Vibrationen, den Umweltfaktoren und den technischen Merkmalen des Messgeräts angepasst sein;b)an Geräten, die beidhändig gehalten oder geführt werden müssen, sind die Messungen an jeder Hand vorzunehmen. Die Exposition wird unter Bezug auf den höheren der beiden Werte ermittelt; der Wert für die andere Hand wird ebenfalls angegeben. können Stichprobenverfahren verwendet werden, wenn sie für die fraglichen Vibrationen, denen der einzelne Beschäftigte ausgesetzt ist, repräsentativ sind; die eingesetzten Verfahren und Vorrichtungen müssen hierbei den besonderen Merkmalen der zu messenden Vibrationen, den Umweltfaktoren und den technischen Merkmalen des Messgeräts angepasst sein; an Geräten, die beidhändig gehalten oder geführt werden müssen, sind die Messungen an jeder Hand vorzunehmen. Die Exposition wird unter Bezug auf den höheren der beiden Werte ermittelt; der Wert für die andere Hand wird ebenfalls angegeben.
+Die Bewertung des Ausmaßes der Exposition gegenüber Hand-Arm-Vibrationen erfolgt nach dem Stand der Technik anhand der Berechnung des auf einen Bezugszeitraum von acht Stunden normierten Tagesexpositionswertes A(8); dieser wird ausgedrückt als die Quadratwurzel aus der Summe der Quadrate (Gesamtwert) der Effektivwerte der frequenzbewerteten Beschleunigung in den drei orthogonalen Richtungen a (tief) hwx, a (tief) hwy, a (tief) hwz.
 
-1.3 Interferenzen § 3 Abs. 3 Satz 2 ist insbesondere dann zu berücksichtigen, wenn sich Vibrationen auf das korrekte Handhaben von Bedienungselementen oder das Ablesen von Anzeigen störend auswirken.
+Die Bewertung des Ausmaßes der Exposition kann mittels einer Schätzung anhand der Herstellerangaben zum Ausmaß der von den verwendeten Arbeitsmitteln verursachten Vibrationen und mittels Beobachtung der spezifischen Arbeitsweisen oder durch Messung vorgenommen werden.
 
-1.4 Indirekte Gefährdung § 3 Abs. 3 Satz 2 ist insbesondere dann zu berücksichtigen, wenn sich Vibrationen auf die Stabilität der Strukturen oder die Festigkeit von Verbindungen nachteilig auswirken.
+1.2 Messung
 
-1.5 Persönliche Schutzausrüstungen Persönliche Schutzausrüstungen gegen Hand-Arm-Vibrationen können Teil des Maßnahmenprogramms gemäß § 10 Abs. 4 sein.
+Im Falle von Messungen gemäß § 4 Abs. 2
+
+a) können Stichprobenverfahren verwendet werden, wenn sie für die fraglichen Vibrationen, denen der einzelne Beschäftigte ausgesetzt ist, repräsentativ sind; die eingesetzten Verfahren und Vorrichtungen müssen hierbei den besonderen Merkmalen der zu messenden Vibrationen, den Umweltfaktoren und den technischen Merkmalen des Messgeräts angepasst sein;
+
+b) an Geräten, die beidhändig gehalten oder geführt werden müssen, sind die Messungen an jeder Hand vorzunehmen. Die Exposition wird unter Bezug auf den höheren der beiden Werte ermittelt; der Wert für die andere Hand wird ebenfalls angegeben.
+
+1.3 Interferenzen
+
+§ 3 Abs. 3 Satz 2 ist insbesondere dann zu berücksichtigen, wenn sich Vibrationen auf das korrekte Handhaben von Bedienungselementen oder das Ablesen von Anzeigen störend auswirken.
+
+1.4 Indirekte Gefährdung
+
+§ 3 Abs. 3 Satz 2 ist insbesondere dann zu berücksichtigen, wenn sich Vibrationen auf die Stabilität der Strukturen oder die Festigkeit von Verbindungen nachteilig auswirken.
+
+1.5 Persönliche Schutzausrüstungen
+
+Persönliche Schutzausrüstungen gegen Hand-Arm-Vibrationen können Teil des Maßnahmenprogramms gemäß § 10 Abs. 4 sein.
 
 2. Ganzkörper-Vibrationen
 
-2.1 Bewertung der Exposition Die Bewertung des Ausmaßes der Exposition gegenüber Ganzkörper-Vibrationen erfolgt nach dem Stand der Technik anhand der Berechnung des auf einen Bezugszeitraum von acht Stunden normierten Tages-Vibrationsexpositionswertes A(8); dieser wird ermittelt aus demjenigen korrigierten Effektivwert der frequenzbewerteten Beschleunigung 1,4 awx, 1,4 awy oder awz der drei zueinander orthogonalen Richtungen x, y oder z, bei dem der Zeitraum, der zu einer Überschreitung des Auslösewertes beziehungsweise des Expositionsgrenzwertes führt, am geringsten ist. Die Bewertung des Ausmaßes der Exposition kann mittels einer Schätzung anhand der Herstellerangaben zum Ausmaß der von den verwendeten Arbeitsmitteln verursachten Vibrationen und mittels Beobachtung der spezifischen Arbeitsweisen oder durch Messung vorgenommen werden.
+2.1 Bewertung der Exposition
 
-2.2 Messung Im Falle von Messungen gemäß § 4 Abs. 2 können Stichprobenverfahren verwendet werden, wenn sie für die betreffenden Vibrationen, denen der einzelne Beschäftigte ausgesetzt ist, repräsentativ sind. Die eingesetzten Verfahren müssen den besonderen Merkmalen der zu messenden Vibrationen, den Umweltfaktoren und den technischen Merkmalen des Messgeräts angepasst sein.
+Die Bewertung des Ausmaßes der Exposition gegenüber Ganzkörper-Vibrationen erfolgt nach dem Stand der Technik anhand der Berechnung des auf einen Bezugszeitraum von acht Stunden normierten Tages-Vibrationsexpositionswertes A(8); dieser wird ermittelt aus demjenigen korrigierten Effektivwert der frequenzbewerteten Beschleunigung 1,4 awx, 1,4 awy oder awz der drei zueinander orthogonalen Richtungen x, y oder z, bei dem der Zeitraum, der zu einer Überschreitung des Auslösewertes beziehungsweise des Expositionsgrenzwertes führt, am geringsten ist.
 
-2.3 Interferenzen § 3 Abs. 3 Satz 2 ist insbesondere dann zu berücksichtigen, wenn sich Vibrationen auf das korrekte Handhaben von Bedienungselementen oder das Ablesen von Anzeigen störend auswirken.
+Die Bewertung des Ausmaßes der Exposition kann mittels einer Schätzung anhand der Herstellerangaben zum Ausmaß der von den verwendeten Arbeitsmitteln verursachten Vibrationen und mittels Beobachtung der spezifischen Arbeitsweisen oder durch Messung vorgenommen werden.
 
-2.4 Indirekte Gefährdungen § 3 Abs. 3 Satz 2 ist insbesondere dann zu berücksichtigen, wenn sich Vibrationen auf die Stabilität der Strukturen oder die Festigkeit von Verbindungen nachteilig auswirken.
+2.2 Messung
 
-2.5 Ausdehnungen der Exposition Wenn die Ausdehnung der beruflichen Exposition über eine Achtstundenschicht hinaus dazu führt, dass Beschäftigte vom Arbeitgeber überwachte Ruheräume benutzen, müssen in diesen die Ganzkörper-Vibrationen auf ein mit dem Zweck und den Nutzungsbedingungen der Räume zu vereinbarendes Niveau gesenkt werden. Fälle höherer Gewalt sind ausgenommen.
+Im Falle von Messungen gemäß § 4 Abs. 2 können Stichprobenverfahren verwendet werden, wenn sie für die betreffenden Vibrationen, denen der einzelne Beschäftigte ausgesetzt ist, repräsentativ sind. Die eingesetzten Verfahren müssen den besonderen Merkmalen der zu messenden Vibrationen, den Umweltfaktoren und den technischen Merkmalen des Messgeräts angepasst sein.
+
+2.3 Interferenzen
+
+§ 3 Abs. 3 Satz 2 ist insbesondere dann zu berücksichtigen, wenn sich Vibrationen auf das korrekte Handhaben von Bedienungselementen oder das Ablesen von Anzeigen störend auswirken.
+
+2.4 Indirekte Gefährdungen
+
+§ 3 Abs. 3 Satz 2 ist insbesondere dann zu berücksichtigen, wenn sich Vibrationen auf die Stabilität der Strukturen oder die Festigkeit von Verbindungen nachteilig auswirken.
+
+2.5 Ausdehnungen der Exposition
+
+Wenn die Ausdehnung der beruflichen Exposition über eine Achtstundenschicht hinaus dazu führt, dass Beschäftigte vom Arbeitgeber überwachte Ruheräume benutzen, müssen in diesen die Ganzkörper-Vibrationen auf ein mit dem Zweck und den Nutzungsbedingungen der Räume zu vereinbarendes Niveau gesenkt werden. Fälle höherer Gewalt sind ausgenommen.

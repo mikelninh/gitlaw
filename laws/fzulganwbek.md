@@ -14,3 +14,5 @@ Die Freistellung der nationalen Beihilferegelung (Forschungszulagengesetz), für
 Die weitere Anwendbarkeit der AGVO auf dieses Gesetz oder der Tag des Wegfalls der Freistellungsvoraussetzungen werden im Bundesgesetzblatt bekannt gemacht.
 
 ### Schlussformel
+
+Bundesministerium der Finanzen

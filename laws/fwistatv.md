@@ -1,5 +1,4 @@
-# Verordnung zur Aussetzung der statistischen Erhebungen im Bereich der
-Filmwirtschaft
+# Verordnung zur Aussetzung der statistischen Erhebungen im Bereich der Filmwirtschaft
 
 **Abkürzung:** FWiStatV
 **Ausfertigungsdatum:** 1986-03-20
@@ -23,3 +22,5 @@ Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes in Verbindung
 Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Wirtschaft

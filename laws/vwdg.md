@@ -24,11 +24,31 @@
 
 (1) Die Speicherung der Warndaten erfolgt bei Personen,
 
-1. die wegen einer Straftat nach a)§ 95 Absatz 1 Nummer 2 oder Nummer 3, Absatz 1a, § 96 oder § 97 des Aufenthaltsgesetzes,b)§ 10 oder § 11 des Schwarzarbeitsbekämpfungsgesetzes,c)den §§ 232 bis 233 oder § 236 Absatz 2 Satz 3 des Strafgesetzbuchs oderd)§ 30a Absatz 1 oder Absatz 2 des Betäubungsmittelgesetzes wegen der Ein- oder Ausfuhr von Betäubungsmittelnrechtskräftig zu Geld- oder Freiheitsstrafe verurteilt worden sind, § 95 Absatz 1 Nummer 2 oder Nummer 3, Absatz 1a, § 96 oder § 97 des Aufenthaltsgesetzes, § 10 oder § 11 des Schwarzarbeitsbekämpfungsgesetzes, den §§ 232 bis 233 oder § 236 Absatz 2 Satz 3 des Strafgesetzbuchs oder § 30a Absatz 1 oder Absatz 2 des Betäubungsmittelgesetzes wegen der Ein- oder Ausfuhr von Betäubungsmitteln
+1. die wegen einer Straftat nach
+
+a) § 95 Absatz 1 Nummer 2 oder Nummer 3, Absatz 1a, § 96 oder § 97 des Aufenthaltsgesetzes,
+
+b) § 10 oder § 11 des Schwarzarbeitsbekämpfungsgesetzes,
+
+c) den §§ 232 bis 233 oder § 236 Absatz 2 Satz 3 des Strafgesetzbuchs oder
+
+d) § 30a Absatz 1 oder Absatz 2 des Betäubungsmittelgesetzes wegen der Ein- oder Ausfuhr von Betäubungsmitteln
+
+rechtskräftig zu Geld- oder Freiheitsstrafe verurteilt worden sind,
 
 2. die als Visumantragsteller im Visumverfahren ge- oder verfälschte Dokumente vorgelegt, beschafft oder hergestellt oder authentische Dokumente durch falsche Angaben erschlichen haben oder falsche Angaben gemacht haben oder durch Verschweigen erheblicher Tatsachen, zu deren Angabe sie verpflichtet waren, ein Visum erschlichen haben,
 
-3. die im eigenen Namen oder für eine Organisation a)eine Einladung des Antragstellers in das Bundesgebiet zur Verwendung im Visumverfahren ausgesprochen haben (Einlader),b)sich nach § 68 Absatz 1 des Aufenthaltsgesetzes oder durch Abgabe einer Erklärung zur Verwendung im Visumverfahren in anderer Weise verpflichtet haben, die Kosten für den Lebensunterhalt des Antragstellers während des Aufenthalts im Bundesgebiet zu tragen oder nach § 66 Absatz 2 des Aufenthaltsgesetzes für die Ausreisekosten des Ausländers aufzukommen (Verpflichtungsgeber),c)den vom Antragsteller angegebenen Zweck des Aufenthalts im Bundesgebiet zur Verwendung im Visumverfahren bestätigt haben (sonstige Referenzperson)und dabei falsche Angaben gemacht haben oder die Verpflichtung, für die Kosten für den Lebensunterhalt eines Ausländers oder für die Kosten der Abschiebung aufzukommen, bei Inanspruchnahme nicht erfüllt haben. eine Einladung des Antragstellers in das Bundesgebiet zur Verwendung im Visumverfahren ausgesprochen haben (Einlader), sich nach § 68 Absatz 1 des Aufenthaltsgesetzes oder durch Abgabe einer Erklärung zur Verwendung im Visumverfahren in anderer Weise verpflichtet haben, die Kosten für den Lebensunterhalt des Antragstellers während des Aufenthalts im Bundesgebiet zu tragen oder nach § 66 Absatz 2 des Aufenthaltsgesetzes für die Ausreisekosten des Ausländers aufzukommen (Verpflichtungsgeber), den vom Antragsteller angegebenen Zweck des Aufenthalts im Bundesgebiet zur Verwendung im Visumverfahren bestätigt haben (sonstige Referenzperson)
+3. die im eigenen Namen oder für eine Organisation
+
+a) eine Einladung des Antragstellers in das Bundesgebiet zur Verwendung im Visumverfahren ausgesprochen haben (Einlader),
+
+b) sich nach § 68 Absatz 1 des Aufenthaltsgesetzes oder durch Abgabe einer Erklärung zur Verwendung im Visumverfahren in anderer Weise verpflichtet haben, die Kosten für den Lebensunterhalt des Antragstellers während des Aufenthalts im Bundesgebiet zu tragen oder nach § 66 Absatz 2 des Aufenthaltsgesetzes für die Ausreisekosten des Ausländers aufzukommen (Verpflichtungsgeber),
+
+c) den vom Antragsteller angegebenen Zweck des Aufenthalts im Bundesgebiet zur Verwendung im Visumverfahren bestätigt haben (sonstige Referenzperson)
+
+und dabei falsche Angaben gemacht haben oder die Verpflichtung, für die Kosten für den Lebensunterhalt eines Ausländers oder für die Kosten der Abschiebung aufzukommen, bei Inanspruchnahme nicht erfüllt haben.
+
+Wurden die falschen Angaben im Rahmen einer nach Satz 1 Nummer 3 für eine Organisation abgegebenen Erklärung gemacht, erfolgt die Eintragung von Warndaten auch für die Organisation.
 
 (2) Die Speicherung von Warndaten einer Person erfolgt ferner mit deren Einwilligung, wenn unter ihrem Namen unbefugt Erklärungen nach Absatz 1 Satz 1 Nummer 3 abgegeben worden sind oder sie dies befürchtet oder sie eine im Visumverfahren nach Absatz 1 Satz 1 Nummer 3 abgegebene Erklärung widerrufen hat. Die Daten sind unverzüglich zu löschen, wenn die Person die Einwilligung widerruft. Die Sätze 1 und 2 gelten entsprechend für die Speicherung und Löschung von Warndaten einer Organisation.
 
@@ -36,13 +56,41 @@
 
 (1) Zu Personen oder Organisationen nach § 2 werden folgende Warndaten gespeichert:
 
-1. als Grundpersonalien zu Personen: a)Vornamen,b)Familienname,c)abweichende Namensschreibweisen,d)andere Namen und frühere Namen,e)Geschlecht,f)Geburtsdatum,g)Geburtsort,h)Staatsangehörigkeit; Vornamen, Familienname, abweichende Namensschreibweisen, andere Namen und frühere Namen, Geschlecht, Geburtsdatum, Geburtsort, Staatsangehörigkeit;
+1. als Grundpersonalien zu Personen:
 
-2. sofern die Eintragung von Warndaten für eine Organisation erfolgt: a)Bezeichnung der Organisation,b)Anschrift der Organisation,c)Sitz der Organisation,d)Aufgabenstellung oder Wirkungsbereich der Organisation,e)Bezeichnung und der Ort des Registers, in das die Organisation eingetragen ist, sowie die Registernummer der Organisation; Bezeichnung der Organisation, Anschrift der Organisation, Sitz der Organisation, Aufgabenstellung oder Wirkungsbereich der Organisation, Bezeichnung und der Ort des Registers, in das die Organisation eingetragen ist, sowie die Registernummer der Organisation;
+a) Vornamen,
+
+b) Familienname,
+
+c) abweichende Namensschreibweisen,
+
+d) andere Namen und frühere Namen,
+
+e) Geschlecht,
+
+f) Geburtsdatum,
+
+g) Geburtsort,
+
+h) Staatsangehörigkeit;
+
+2. sofern die Eintragung von Warndaten für eine Organisation erfolgt:
+
+a) Bezeichnung der Organisation,
+
+b) Anschrift der Organisation,
+
+c) Sitz der Organisation,
+
+d) Aufgabenstellung oder Wirkungsbereich der Organisation,
+
+e) Bezeichnung und der Ort des Registers, in das die Organisation eingetragen ist, sowie die Registernummer der Organisation;
 
 3. die Visa-Warndateinummer des Bundesverwaltungsamtes und
 
 4. die Anlässe nach § 2.
+
+Die Daten nach Satz 1 Nummer 1 Buchstabe a, b, e, f, g und h und Nummer 2 Buchstabe a und b sowie den Nummern 3 und 4 sind in jedem Fall, die übrigen Daten soweit vorhanden zu speichern.
 
 (2) Im Fall des § 2 Absatz 2 werden zusätzlich Angaben zur Einwilligung der Person oder Organisation zur Speicherung der Warndaten und Angaben zum Widerruf einer Einladung, Verpflichtungserklärung oder Bestätigung gespeichert.
 
@@ -53,6 +101,8 @@
 1. das Datum des ersten Urteils,
 
 2. die Angabe, ob auf Freiheitsstrafe bis zu drei Monate oder Geldstrafe bis zu 90 Tagessätzen oder Jugendstrafe erkannt wurde.
+
+Eine Übermittlung dieser Daten ist nur an die Stelle zulässig, die die Daten übermittelt hat.
 
 ### § 4 — Übermittelnde Stellen
 
@@ -86,9 +136,19 @@ Folgende Stellen sind zur Übermittlung der in § 3 bezeichneten Daten an das Bu
 
 Das Bundesverwaltungsamt übermittelt die in § 3 Absatz 1 bis 3 bezeichneten Daten auf Ersuchen an
 
-1. die mit der polizeilichen Kontrolle des grenzüberschreitenden Verkehrs beauftragten Behörden, wenn die Daten erforderlich sind zur Prüfung a)eines Antrages auf Erteilung eines Visums nach § 14 Absatz 2 des Aufenthaltsgesetzes,b)der Zurückweisung oder Zurückschiebung eines Visuminhabers, eines Antrages auf Erteilung eines Visums nach § 14 Absatz 2 des Aufenthaltsgesetzes, der Zurückweisung oder Zurückschiebung eines Visuminhabers,
+1. die mit der polizeilichen Kontrolle des grenzüberschreitenden Verkehrs beauftragten Behörden, wenn die Daten erforderlich sind zur Prüfung
 
-2. die Ausländerbehörden, wenn die Daten erforderlich sind a)zur Prüfung einer Verpflichtungserklärung nach § 66 Absatz 2 des Aufenthaltsgesetzes oder nach § 68 Absatz 1 des Aufenthaltsgesetzes, soweit die Daten auf Grund von § 2 Absatz 1 Satz 1 Nummer 3 gespeichert wurden,b)zur Entscheidung über die Verlängerung eines Visums nach § 6 Absatz 3 des Aufenthaltsgesetzes. zur Prüfung einer Verpflichtungserklärung nach § 66 Absatz 2 des Aufenthaltsgesetzes oder nach § 68 Absatz 1 des Aufenthaltsgesetzes, soweit die Daten auf Grund von § 2 Absatz 1 Satz 1 Nummer 3 gespeichert wurden, zur Entscheidung über die Verlängerung eines Visums nach § 6 Absatz 3 des Aufenthaltsgesetzes.
+a) eines Antrages auf Erteilung eines Visums nach § 14 Absatz 2 des Aufenthaltsgesetzes,
+
+b) der Zurückweisung oder Zurückschiebung eines Visuminhabers,
+
+2. die Ausländerbehörden, wenn die Daten erforderlich sind
+
+a) zur Prüfung einer Verpflichtungserklärung nach § 66 Absatz 2 des Aufenthaltsgesetzes oder nach § 68 Absatz 1 des Aufenthaltsgesetzes, soweit die Daten auf Grund von § 2 Absatz 1 Satz 1 Nummer 3 gespeichert wurden,
+
+b) zur Entscheidung über die Verlängerung eines Visums nach § 6 Absatz 3 des Aufenthaltsgesetzes.
+
+Im Fall der Übermittlung von nach § 2 Absatz 1 Satz 1 Nummer 1 gespeicherten Daten gilt § 6 Absatz 2 entsprechend.
 
 ### § 8 — Voraussetzungen für die Datenübermittlung
 
@@ -156,6 +216,8 @@ Die ersuchende Behörde darf die übermittelten Daten nur zu dem Zweck verarbeit
 
 3. zur Erfüllung des Auskunftsanspruchs nach § 12.
 
+Sie sind durch geeignete Maßnahmen gegen unberechtigten Zugriff zu sichern.
+
 (4) Die Protokolldaten sind nach zwölf Monaten zu löschen, sofern sie nicht für ein bereits eingeleitetes Kontrollverfahren benötigt werden.
 
 ### § 12 — Auskunft an die betroffene Person
@@ -169,6 +231,8 @@ Die ersuchende Behörde darf die übermittelten Daten nur zu dem Zweck verarbeit
 2. die Auskunft die öffentliche Sicherheit gefährden oder sonst dem Wohl des Bundes oder eines Landes Nachteile bereiten würde oder
 
 3. die Daten oder die Tatsache ihrer Speicherung nach einer Rechtsvorschrift oder ihrem Wesen nach, insbesondere wegen der überwiegenden berechtigten Interessen eines Dritten, geheim gehalten werden müssen
+
+und deswegen das Interesse der betroffenen Person an der Auskunftserteilung zurücktreten muss. Die Entscheidung trifft das Bundesverwaltungsamt im Einvernehmen mit der Stelle, die die Daten nach § 4 übermittelt hat.
 
 (3) Die Ablehnung der Auskunftserteilung bedarf keiner Begründung gegenüber der betroffenen Person, wenn durch eine Begründung der mit der Ablehnung verfolgte Zweck gefährdet würde. Die Begründung ist in diesem Fall für eine datenschutzrechtliche Kontrolle schriftlich oder elektronisch niederzulegen und fünf Jahre aufzubewahren. Sie ist durch geeignete Maßnahmen gegen unberechtigten Zugriff zu sichern. Die betroffene Person ist darauf hinzuweisen, dass sie sich die Beauftragte oder an den Bundesbeauftragten für den Datenschutz und die Informationsfreiheit wenden kann.
 
@@ -187,6 +251,8 @@ Die ersuchende Behörde darf die übermittelten Daten nur zu dem Zweck verarbeit
 1. bei einem Strafmaß bis zu drei Monate Freiheitsstrafe oder Geldstrafe bis zu 90 Tagessätzen oder Jugendstrafe spätestens fünf Jahre nach dem Tag des ersten Urteils,
 
 2. in den übrigen Fällen spätestens zehn Jahre nach dem Tag des ersten Urteils.
+
+Ohne Rücksicht auf den Lauf der Frist nach Satz 1 werden diese Daten gelöscht, wenn eine frühere Tilgung im Bundeszentralregister nach § 49 des Bundeszentralregistergesetzes angeordnet wird. § 36 des Bundeszentralregistergesetzes gilt entsprechend.
 
 (4) Warndaten nach § 3 Absatz 1 und die hierzu nach § 3 Absatz 2, 3 und 4 gespeicherten Daten sind im Übrigen spätestens fünf Jahre nach ihrer Speicherung zu löschen.
 

@@ -48,6 +48,8 @@
 
 2. eine beherrschende Beteiligung im Sinne des § 17 des Aktiengesetzes
 
+im Besitz solcher Aktionäre befinden, deren Aktienbesitz der Erfüllung der Anforderungen für die Aufrechterhaltung der luftverkehrsrechtlichen Befugnisse entgegensteht.
+
 ### § 5 — Veräußerungspflicht
 
 (1) Die Hauptversammlung kann durch satzungsändernden Beschluß, der einer Mehrheit von mindestens drei Vierteln des bei der Beschlußfassung vertretenen Grundkapitals bedarf, den Vorstand ermächtigen, unter der Voraussetzung des Absatzes 2 mit Zustimmung des Aufsichtsrats Aktionäre in dem Umfang, wie es zur erneuten Erfüllung der Anforderungen für die Aufrechterhaltung der luftverkehrsrechtlichen Befugnisse erforderlich ist, und in der Reihenfolge des Absatzes 3 unter Setzung einer angemessenen Frist mit Hinweis auf die andernfalls mögliche Rechtsfolge, der Aktien nach Maßgabe des Absatzes 7 verlustig zu gehen, aufzufordern, sämtliche oder einen Teil der von ihnen gehaltenen Aktien zu veräußern und die Veräußerung der Gesellschaft unverzüglich nachzuweisen. Die Satzung kann eine größere Kapitalmehrheit und weitere Erfordernisse bestimmen.
@@ -80,8 +82,7 @@
 
 (2) Der Vorstand hat unverzüglich den Eintritt von Tatsachen, die gemäß § 4 zum Erwerb eigener Aktien oder zur Vornahme der Kapitalmaßnahmen befugen, gemäß Artikel 17 der Verordnung (EU) Nr. 596/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 über Marktmissbrauch (Marktmissbrauchsverordnung) und zur Aufhebung der Richtlinie 2003/6/EG des Europäischen Parlaments und des Rates und der Richtlinien 2003/124/EG, 2003/125/EG und 2004/72/EG der Kommission (ABl. L 173 vom 12.6.2014, S. 1) in der jeweils geltenden Fassung zu veröffentlichen.
 
-### § 7 — Weitergabe von Auskünften durch Kreditinstitute,
-Hinweispflicht
+### § 7 — Weitergabe von Auskünften durch Kreditinstitute, Hinweispflicht
 
 Verwahrt ein Kreditinstitut Aktien von Gesellschaften im Sinne des § 1 Abs. 1 für Aktionäre, so hat es Mitteilungen und Formblätter der Gesellschaft, die der Erfüllung der Verpflichtung der Aktionäre nach den §§ 2 und 3 dienen, unverzüglich an diese Aktionäre weiterzugeben und diese auf die Pflichten nach den Vorschriften dieses Gesetzes hinzuweisen.
 

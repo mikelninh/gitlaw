@@ -26,11 +26,19 @@ Auf Grund des § 11 Absatz 1 Satz 2 des Behindertengleichstellungsgesetzes, das 
 
 3. elektronisch unterstützte Verwaltungsabläufe, einschließlich der Verfahren zur elektronischen Vorgangsbearbeitung und elektronischen Aktenführung,
 
-4. grafische Programmoberflächen, die a)in die Angebote, Anwendungen und Dienste nach den Nummern 1 bis 3 integriert sind oderb)von den öffentlichen Stellen zur Nutzung bereitgestellt werden. in die Angebote, Anwendungen und Dienste nach den Nummern 1 bis 3 integriert sind oder von den öffentlichen Stellen zur Nutzung bereitgestellt werden.
+4. grafische Programmoberflächen, die
+
+a) in die Angebote, Anwendungen und Dienste nach den Nummern 1 bis 3 integriert sind oder
+
+b) von den öffentlichen Stellen zur Nutzung bereitgestellt werden.
 
 (2) Von der Anwendung dieser Verordnung ausgenommen sind folgende Inhalte von Websites und mobilen Anwendungen:
 
-1. Reproduktionen von Stücken aus Kulturerbesammlungen, die nicht vollständig barrierefrei zugänglich gemacht werden können aufgrund a)der Unvereinbarkeit der Barrierefreiheitsanforderungen mit der Erhaltung des betreffenden Gegenstandes oder der Authentizität der Reproduktion oderb)der Nichtverfügbarkeit automatisierter und kosteneffizienter Lösungen, mit denen die betreffenden Stücke aus Kulturerbesammlungen in barrierefreie Inhalte umgewandelt werden können, der Unvereinbarkeit der Barrierefreiheitsanforderungen mit der Erhaltung des betreffenden Gegenstandes oder der Authentizität der Reproduktion oder der Nichtverfügbarkeit automatisierter und kosteneffizienter Lösungen, mit denen die betreffenden Stücke aus Kulturerbesammlungen in barrierefreie Inhalte umgewandelt werden können,
+1. Reproduktionen von Stücken aus Kulturerbesammlungen, die nicht vollständig barrierefrei zugänglich gemacht werden können aufgrund
+
+a) der Unvereinbarkeit der Barrierefreiheitsanforderungen mit der Erhaltung des betreffenden Gegenstandes oder der Authentizität der Reproduktion oder
+
+b) der Nichtverfügbarkeit automatisierter und kosteneffizienter Lösungen, mit denen die betreffenden Stücke aus Kulturerbesammlungen in barrierefreie Inhalte umgewandelt werden können,
 
 2. Archive, die weder Inhalte enthalten, die für aktive Verwaltungsverfahren benötigt werden, noch nach dem 23. September 2019 aktualisiert oder überarbeitet wurden, sowie
 
@@ -47,6 +55,8 @@ Auf Grund des § 11 Absatz 1 Satz 2 des Behindertengleichstellungsgesetzes, das 
 2. über eine individuelle Webadresse erreichbar sind und
 
 3. mit einem Nutzeragenten, beispielsweise Browser, wiedergegeben werden können.
+
+Zum Inhalt von Websites gehören textuelle und nicht textuelle Informationen sowie Interaktionen. Integrierte Inhalte in unterschiedlichen Formaten, beispielsweise Dokumente, Videos, Audiodateien, sowie integrierte Funktionalitäten, beispielsweise Formulare, Authentifizierungs-, Identifizierungs- und Zahlungsprozesse, sind Bestandteile von Websites. Von dieser Verordnung umfasst sind auch solche Websites, die sich ausschließlich an einen abgegrenzten Personenkreis richten, wie Intranets oder Extranets.
 
 (2) Mobile Anwendungen im Sinne dieser Verordnung sind Programme, die auf mobilen Geräten, beispielsweise Smartphones und Tablets, installiert werden. Nicht dazu gehören Betriebssysteme und Hardware, auf denen die mobile Anwendung betrieben wird. Integrierte Inhalte in unterschiedlichen Formaten, beispielsweise Dokumente, Videos, Audiodateien, sind Bestandteile der mobilen Anwendungen.
 
@@ -120,6 +130,8 @@ Auf der Startseite einer Website einer öffentlichen Stelle sind nach Anlage 2 f
 
 3. Empfehlungen zur praktischen Umsetzung der Anforderungen nach § 3 zu erarbeiten.
 
+Veröffentlichungen des Ausschusses in Zusammenhang mit seinen Aufgaben bedürfen der vorherigen Zustimmung des Bundesministeriums für Arbeit und Soziales.
+
 (3) Die Überwachungsstelle beruft die Mitglieder des Ausschusses in Abstimmung mit dem Bundesministerium für Arbeit und Soziales. Die Mitgliedschaft endet mit Ablauf des dritten Kalenderjahres nach der Berufung. Die Wiederberufung nach Beendigung der Mitgliedschaft ist zulässig. Die vorzeitige Abberufung aus wichtigem Grund ist zulässig.
 
 (4) Der Ausschuss gibt sich zur Organisation seiner Arbeit eine Geschäftsordnung, die der Zustimmung des Bundesministeriums für Arbeit und Soziales bedarf.
@@ -143,6 +155,8 @@ Die Bundesfachstelle für Barrierefreiheit als zentrale Anlaufstelle zu Fragen d
 1. Maßnahmen, die über die Mindestanforderungen an die barrierefreie Gestaltung hinausgehen, und
 
 2. Maßnahmen, die zur Beseitigung von Barrieren ergriffen werden sollen.
+
+Die Überwachungsstelle nach § 13 Absatz 3 des Behindertengleichstellungsgesetzes veröffentlicht auf ihrer Website eine Mustererklärung.
 
 (5) Zur Erstellung der Erklärung zur Barrierefreiheit ist eine tatsächliche Bewertung der Vereinbarkeit der Website oder der mobilen Anwendung mit den in § 3 Absatz 1 bis 3 festgelegten Anforderungen vorzunehmen. In der Erklärung ist darzulegen, ob die Bewertung durch einen Dritten, beispielsweise in Form einer Zertifizierung, oder durch die öffentliche Stelle selbst vorgenommen wurde. Die Erklärung kann einen Link zu einem Bewertungsbericht enthalten.
 
@@ -178,6 +192,10 @@ Die Verordnung ist unter Berücksichtigung der technischen Entwicklung regelmä�
 
 ### Anlage 2 — (zu § 3 Absatz 2)
 
+(Fundstelle: BGBl. I 2011, 1859; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Teil 1
+
 Für die Bereitstellung von Informationen in Deutscher Gebärdensprache im Internet oder Intranet gelten die folgenden Vorgaben:
 
 1. Schatten auf dem Körper der Darstellerin oder des Darstellers sind zu vermeiden. Die Mimik und das Mundbild müssen gut sichtbar sein.
@@ -186,13 +204,27 @@ Für die Bereitstellung von Informationen in Deutscher Gebärdensprache im Inter
 
 3. Der Hintergrund sowie die Kleidung und die Hände der Darstellerin oder des Darstellers stehen im Kontrast zueinander. Dabei soll die Kleidung dunkel und einfarbig sein.
 
-4. Das Video ist durch das Logo für die Deutsche Gebärdensprache gekennzeichnet. Die farbliche Gestaltung des Logos kann dem jeweiligen Design des Auftritts angepasst werden. Symbol für Deutsche Gebärdensprache 1 Quelle: http://www.dgs-filme.de/GWHomepage/dgslogo_ls.htm bzw. http://www.dgs-filme.de/GWHomepage/images/dgs_symbol_57.png
+4. Das Video ist durch das Logo für die Deutsche Gebärdensprache gekennzeichnet. Die farbliche Gestaltung des Logos kann dem jeweiligen Design des Auftritts angepasst werden.
+
+[Abbildung: siehe amtliche Fassung]
+
+Symbol für Deutsche Gebärdensprache 1
+
+Quelle:
+
+http://www.dgs-filme.de/GWHomepage/dgslogo_ls.htm
+
+bzw.
+
+http://www.dgs-filme.de/GWHomepage/images/dgs_symbol_57.png
 
 5. Die Auflösung beträgt mindestens 320 x 240 Pixel.
 
 6. Die Bildfolge beträgt mindestens 25 Bilder je Sekunde.
 
 7. Der Gebärdensprach-Film ist darüber hinaus als Datei zum Herunterladen verfügbar. Es sind Angaben zur Größe der Datei sowie zur Abspieldauer verfügbar.
+
+Teil 2
 
 Für die Bereitstellung von Informationen in Leichter Sprache im Internet oder Intranet gelten die folgenden Vorgaben:
 

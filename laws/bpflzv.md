@@ -56,6 +56,14 @@ Auf Grund des § 7 Absatz 2 des Bundesbesoldungsgesetzes, der durch Artikel 2 Nu
 
 5. das Beamtenverhältnis nach § 30 des Bundesbeamtengesetzes endet.
 
+Eine besondere Härte liegt insbesondere vor, wenn der Pflegebedarf über die Familienpflegezeit oder Pflegezeit hinaus besteht, so dass es der Beamtin oder dem Beamten nicht zuzumuten ist, nach Ablauf der Familienpflegezeit oder Pflegezeit den Beschäftigungsumfang einzuhalten, der den Dienstbezügen nach § 1 Absatz 2 Nummer 1 zu Grunde lag. Eine besondere Härte liegt auch vor, wenn
+
+1. sich die Beamtin oder der Beamte wegen unverschuldeter finanzieller Belastungen vorübergehend in ernsthaften Zahlungsschwierigkeiten befindet oder
+
+2. es wahrscheinlich ist, dass die Beamtin oder der Beamte durch die Verrechnung oder Rückzahlung des Vorschusses in der Form, wie sie für die Zeit nach Ablauf der Familienpflegezeit oder Pflegezeit vorgesehen ist, in ernsthafte Zahlungsschwierigkeiten gerät.
+
+Entscheidungen nach Satz 1 bedürfen des Einvernehmens der obersten Dienstbehörde.
+
 (2) Der Vorschuss ist auch in den Fällen des Absatzes 1 vollständig zu verrechnen oder zurückzuzahlen. In den Fällen des Absatzes 1 Satz 1 Nummer 1 bis 3 sind mindestens 5 Prozent der monatlichen Dienst- oder Versorgungsbezüge einzubehalten.
 
 ### § 5 — Vorschussgewährung an Berufssoldatinnen oder Berufssoldaten und Soldatinnen auf Zeit oder Soldaten auf Zeit

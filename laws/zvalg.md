@@ -10,8 +10,7 @@
 
 Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:
 
-## Erster Abschnitt: Zusatzversorgungskasse für
-Arbeitnehmer in der Land- und Forstwirtschaft
+## Erster Abschnitt: Zusatzversorgungskasse für Arbeitnehmer in der Land- und Forstwirtschaft
 
 ### § 1
 
@@ -67,8 +66,7 @@ Durch Verwaltungsvereinbarung kann geregelt werden, dass die Sozialversicherung 
 
 (2) Die Gerichte der Sozialgerichtsbarkeit entscheiden über öffentlich-rechtliche Streitigkeiten in Angelegenheiten dieses Gesetzes.
 
-## Zweiter Abschnitt: Ausgleichsleistungen an
-Arbeitnehmer der Land- und Forstwirtschaft
+## Zweiter Abschnitt: Ausgleichsleistungen an Arbeitnehmer der Land- und Forstwirtschaft
 
 ### § 11
 
@@ -86,11 +84,19 @@ c) am 1. Juli 2010 das 50. Lebensjahr vollendet hatte.
 
 (2) Den Zeiten einer Beschäftigung als landwirtschaftlicher Arbeitnehmer nach Absatz 1 stehen gleich:
 
-a) Ersatzzeiten und Anrechnungszeiten im Sinne der gesetzlichen Rentenversicherung sowie Zeiten, für die wegen des Bezugs von Sozialleistungen Pflichtbeiträgeaa)von der Bundesagentur für Arbeit gezahlt werden oder in der Zeit vom 1. Juli 1978 bis zum 31. Dezember 1982 von der Bundesanstalt für Arbeit gezahlt wurden,bb)von einem anderen Leistungsträger gezahlt werden oder in der Zeit vom 1. Oktober 1974 bis zum 31. Dezember 1983 gezahlt wurden, von der Bundesagentur für Arbeit gezahlt werden oder in der Zeit vom 1. Juli 1978 bis zum 31. Dezember 1982 von der Bundesanstalt für Arbeit gezahlt wurden, von einem anderen Leistungsträger gezahlt werden oder in der Zeit vom 1. Oktober 1974 bis zum 31. Dezember 1983 gezahlt wurden, wenn durch diese Zeiten eine Beschäftigung als landwirtschaftlicher Arbeitnehmer unterbrochen worden ist,
+a) Ersatzzeiten und Anrechnungszeiten im Sinne der gesetzlichen Rentenversicherung sowie Zeiten, für die wegen des Bezugs von Sozialleistungen Pflichtbeiträge
+
+aa) von der Bundesagentur für Arbeit gezahlt werden oder in der Zeit vom 1. Juli 1978 bis zum 31. Dezember 1982 von der Bundesanstalt für Arbeit gezahlt wurden,
+
+bb) von einem anderen Leistungsträger gezahlt werden oder in der Zeit vom 1. Oktober 1974 bis zum 31. Dezember 1983 gezahlt wurden,
+
+wenn durch diese Zeiten eine Beschäftigung als landwirtschaftlicher Arbeitnehmer unterbrochen worden ist,
 
 b) Zeiten, für die auf Grund landesrechtlicher Vorschriften eine Anpassungshilfe für ältere landwirtschaftliche Arbeitnehmer gewährt worden ist,
 
 c) Zeiten mit Anspruch auf Vorruhestandsgeld, wenn diese Zeiten unmittelbar an eine Beschäftigung als landwirtschaftlicher Arbeitnehmer anschließen.
+
+(2a) Bei Personen im Sinne der §§ 1 bis 4 des Bundesvertriebenengesetzes in der Fassung der Bekanntmachung vom 3. September 1971 (Bundesgesetzbl. I S. 1565, 1807), zuletzt geändert durch Artikel 89 des Einführungsgesetzes zum Strafgesetzbuch vom 2. März 1974 (Bundesgesetzbl. I S. 469), stehen Zeiten einer Beschäftigung als landwirtschaftlicher Arbeitnehmer in Gebieten, in denen diese Personen vor der Vertreibung, Flucht oder Aussiedlung ihren Wohnsitz oder ständigen Aufenthalt hatten, bei Anwendung der Absätze 1 und 2 den Zeiten einer Beschäftigung als landwirtschaftlicher Arbeitnehmer im Inland (§ 2 Abs. 2) gleich, wenn im Inland wieder eine Beschäftigung als landwirtschaftlicher Arbeitnehmer ausgeübt worden ist; für Personen aus den in § 3 Abs. 1 des Bundesvertriebenengesetzes genannten Gebieten gilt dies auch, wenn die dort genannten persönlichen Voraussetzungen nicht vorliegen.
 
 (2b) Für Personen, die vor dem 1. Juli 1990 ihren Wohnsitz im Beitrittsgebiet hatten und zu diesem Zeitpunkt in einem Betrieb nach § 2 Abs. 2, einer landwirtschaftlichen Produktionsgenossenschaft, einem volkseigenen Gut oder einer vergleichbaren Einrichtung rentenversicherungspflichtig beschäftigt waren, gilt Absatz 1 mit der Maßgabe, daß Zeiten einer Beschäftigung im Beitrittsgebiet und auf einer Beschäftigung im Beitrittsgebiet beruhende Zeiten im Sinne des Absatzes 2 vor dem 1. Juli 1995 nur berücksichtigt werden, wenn sie nach dem 31. Dezember 1994 für mindestens sechs Monate eine rentenversicherungspflichtige Beschäftigung als landwirtschaftliche Arbeitnehmer ausüben.
 
@@ -142,8 +148,7 @@ Die Kosten der Ausgleichsleistung einschließlich ihrer Verwaltungskosten trägt
 
 (4)
 
-## Dritter Abschnitt: Sonstige Aufgaben der
-Zusatzversorgungskasse
+## Dritter Abschnitt: Sonstige Aufgaben der Zusatzversorgungskasse
 
 ### § 16
 

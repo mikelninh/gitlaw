@@ -40,3 +40,7 @@ Der Staatsvertrag zwischen dem Land Hessen und dem Land Niedersachsen über die 
 (2) Dieser Staatsvertrag tritt am Ersten des auf den Austausch der Ratifikationsurkunden folgenden Monats in Kraft.
 
 ### Schlussformel
+
+Für das Land Hessen Volker Bouffier Ministerpräsident
+
+Für das Land Niedersachsen David McAllister Ministerpräsident

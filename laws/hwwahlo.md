@@ -2,14 +2,28 @@
 
 **Abkürzung:** HwWahlO
 **Ausfertigungsdatum:** 1953-09-17
-**Stand:** Neugefasst durch Bek. v. 24.9.1998 I 3074;
+**Stand:** zuletzt geändert durch Art. 35b G v. 24.12.2003 I 2954
+**Hinweis:** Neugefasst durch Bek. v. 24.9.1998 I 3074;
 
 ---
 
 ### Inhaltsübersicht
 
-## Erster Abschnitt: Zeitpunkt der Wahl, Wahlleiter
-und Wahlausschuß
+| Anlage C: Wahlordnung für die Wahlen der Mitglieder der Vollversammlung der Handwerkskammern |  |  |
+| --- | --- | --- |
+|  | Inhaltsübersicht |  |
+| 1. Abschnitt: | Zeitpunkt der Wahl, Wahlleiter und Wahlausschuß | §§ 1, 2 |
+| 2. Abschnitt: | Wahlbezirk | § 3 |
+| 3. Abschnitt: | Stimmbezirke | § 4 |
+| 4. Abschnitt: | Abstimmungsvorstand (§§ 5 u. 6 weggefallen) |  |
+| 5. Abschnitt: | Wahlvorschläge | §§ 7-11 |
+| 6. Abschnitt: | Wahl | §§ 12 - 18 |
+| 7. Abschnitt: | Engere Wahl (§ 19 weggefallen) |  |
+| 8. Abschnitt: | Wegfall der Wahlhandlung | § 20 |
+| 9. Abschnitt: | Beschwerdeverfahren, Kosten | §§ 21, 22 |
+| Anlage: Muster des Wahlberechtigungsscheins |  |  |
+
+## Erster Abschnitt: Zeitpunkt der Wahl, Wahlleiter und Wahlausschuß
 
 ### § 1
 
@@ -83,9 +97,19 @@ Die Wahlvorschläge müssen spätestens am fünfunddreißigsten Tag vor dem Wahl
 
 1. die Erklärung der Bewerber, daß sie der Aufnahme ihrer Namen in den Wahlvorschlag zustimmen,
 
-2. die Bescheinigung der Handwerkskammer, daß bei den Bewerbern die Voraussetzungena)auf seiten Inhaber eines Betriebs eines Handwerks oder handwerksähnlichen Gewerbes des § 97, b)auf seiten der Gesellen und anderen Arbeitnehmern mit abgeschlossener Berufsausbildung des § 99 auf seiten Inhaber eines Betriebs eines Handwerks oder handwerksähnlichen Gewerbes des § 97, auf seiten der Gesellen und anderen Arbeitnehmern mit abgeschlossener Berufsausbildung des § 99 der Handwerksordnung vorliegen und
+2. die Bescheinigung der Handwerkskammer, daß bei den Bewerbern die Voraussetzungen
 
-3. die Bescheinigung der Handwerkskammer, daß die Unterzeichner des Wahlvorschlagsa)Inhabern eines Betriebs eines Handwerks und eines handwerksähnlichen Gewerbes in die Wählerliste (§ 12 Abs. 1) eingetragen sind, b)bei den Gesellen und anderen Arbeitnehmern mit abgeschlossener Berufsausbildung, die die Voraussetzungen für die Wahlberechtigung (§ 98) erfüllen. Inhabern eines Betriebs eines Handwerks und eines handwerksähnlichen Gewerbes in die Wählerliste (§ 12 Abs. 1) eingetragen sind, bei den Gesellen und anderen Arbeitnehmern mit abgeschlossener Berufsausbildung, die die Voraussetzungen für die Wahlberechtigung (§ 98) erfüllen.
+a) auf seiten Inhaber eines Betriebs eines Handwerks oder handwerksähnlichen Gewerbes des § 97,
+
+b) auf seiten der Gesellen und anderen Arbeitnehmern mit abgeschlossener Berufsausbildung des § 99
+
+der Handwerksordnung vorliegen und
+
+3. die Bescheinigung der Handwerkskammer, daß die Unterzeichner des Wahlvorschlags
+
+a) Inhabern eines Betriebs eines Handwerks und eines handwerksähnlichen Gewerbes in die Wählerliste (§ 12 Abs. 1) eingetragen sind,
+
+b) bei den Gesellen und anderen Arbeitnehmern mit abgeschlossener Berufsausbildung, die die Voraussetzungen für die Wahlberechtigung (§ 98) erfüllen.
 
 (2) Die Bescheinigungen sind gebührenfrei auszustellen.
 
@@ -150,6 +174,8 @@ b) einen Stimmzettel,
 c) einen neutralen Umschlag der Bezeichnung "Handwerkskammer-Wahl" (Wahlumschlag) und
 
 d) einen Umschlag für die Rücksendung der Wahlunterlagen (Rücksendeumschlag).
+
+Die nach § 98 der Handwerksordnung Wahlberechtigten erhalten die Wahlunterlagen vom Wahlleiter nach Vorlage des Wahlberechtigungsscheins (§ 13).
 
 (2) Der Wahlberechtigte kennzeichnet den von ihm gewählten Wahlvorschlag dadurch, dass er dessen Namen auf dem Wahlvorschlag ankreuzt. Er darf nur eine Liste ankreuzen.
 
@@ -220,3 +246,33 @@ Beschwerden über die Ernennung der Beisitzer des Wahlausschusses entscheidet di
 Die Kosten der Wahl trägt die Handwerkskammer.
 
 ### Anlage — zur Wahlordnung für die Wahlen der Mitglieder der Handwerkskammern
+
+(Fundstelle: BGBl. I 1998, 3109; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Anlage zur Wahlordnung für die Wahlen der Mitglieder der Vollversammlung der Handwerkskammer
+
+Wahlberechtigungsschein zur Vornahme der Wahl der Arbeitnehmermitglieder der Vollversammlung der Handwerkskammer (§ 13 Abs. 1 der Wahlordnung für die Wahlen der Mitglieder der Vollversammlung der Handwerkskammer)
+
+Der Inhaber dieses Wahlberechtigungsscheins
+
+Herr/Frau ..................................................Arbeitnehmer(in),
+
+wohnhaft in PLZ ..................Ort ......................................,
+
+Str. ...............................Str.-Nr. ...............................
+
+hat eine abgeschlossene Berufsausbildung und ist/war bis zum ..........................................als Mitarbeiter(in) im Unternehmen (Namen des Unternehmens)
+
+........................., PLZ...................... Ort....................,
+
+Str. ......................Nr. ............, beschäftigt.
+
+Sie/Er ist berechtigt, das Stimmrecht zur Wahl der Arbeitnehmermitglieder der Vollversammlung der Handwerkskammer
+
+........................................ auszuüben.
+
+...................., den ....................
+
+..........................*)
+
+----------- *) Unterschrift des Betriebsrates, soweit dieser in den Betrieben vorhanden ist, in allen übrigen Betrieben des Betriebsinhabers oder seines gesetzlichen Vertreters (§ 13 Abs. 1 der Wahlordnung). Im Falle der Arbeitslosigkeit kann der Wahlberechtigungsschein auch durch die Agentur für Arbeit ausgestellt werden.

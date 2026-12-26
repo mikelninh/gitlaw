@@ -1,5 +1,4 @@
-# Vierte Verordnung zur Änderung der Dritten Verordnung zur Durchführung
-des Bundesentschädigungsgesetzes
+# Vierte Verordnung zur Änderung der Dritten Verordnung zur Durchführung des Bundesentschädigungsgesetzes
 
 **Abkürzung:** BEGDV3ÄndV 4
 **Ausfertigungsdatum:** 1962-06-19

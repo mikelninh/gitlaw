@@ -20,6 +20,16 @@
 
 4. die die Bedingungen des Satzes 2 oder 3 erfüllt.
 
+In dem Fall, dass an der Spitze der Gruppe oder Untergruppe ein beaufsichtigtes Unternehmen eines Finanzkonglomerats steht, muss dieses Unternehmen
+
+1. ein Mutterunternehmen eines Unternehmens der Finanzbranche sein,
+
+2. ein Unternehmen sein, das eine Beteiligung an einem Unternehmen der Finanzbranche hält, oder
+
+3. ein Unternehmen sein, das mit einem Unternehmen der Finanzbranche eine horizontale Unternehmensgruppe bildet.
+
+In dem Fall, dass an der Spitze der Gruppe oder Untergruppe kein beaufsichtigtes Unternehmen eines Finanzkonglomerats steht, muss der Schwerpunkt der Unternehmenstätigkeit der Gruppe oder Untergruppe im Sinne des § 7 in der Finanzbranche liegen.
+
 ### § 2 — Begriffsbestimmungen
 
 (1) Beaufsichtigte Unternehmen eines Finanzkonglomerats sind konglomeratsangehörige
@@ -60,7 +70,33 @@
 
 (3) Finanzbranche sind die folgenden Branchen:
 
-1. die Banken- und Wertpapierdienstleistungsbranche; zu dieser gehören a)Kreditinstitute im Sinne des § 1 Absatz 1 des Kreditwesengesetzes,b)Finanzdienstleistungsinstitute im Sinne des § 1 Absatz 1a des Kreditwesengesetzes,c)Kapitalverwaltungsgesellschaften im Sinne des § 17 des Kapitalanlagesetzbuchs, extern verwaltete Investmentgesellschaften im Sinne des § 1 Absatz 13 des Kapitalanlagegesetzbuchs,d)Finanzunternehmen im Sinne des § 1 Absatz 3 des Kreditwesengesetzes,e)Anbieter von Nebendienstleistungen im Sinne des § 1 Absatz 3c des Kreditwesengesetzes,f)E-Geld-Institute im Sinne des § 1 Absatz 2 Satz 1 Nummer 1 des Zahlungsdiensteaufsichtsgesetzes,g)Zahlungsinstitute im Sinne des § 1 Absatz 1 Satz 2 Nummer 1 des Zahlungsdiensteaufsichtsgesetzes sowieh)den Buchstaben a bis h entsprechende Unternehmen mit Sitz im Ausland; Kreditinstitute im Sinne des § 1 Absatz 1 des Kreditwesengesetzes, Finanzdienstleistungsinstitute im Sinne des § 1 Absatz 1a des Kreditwesengesetzes, Kapitalverwaltungsgesellschaften im Sinne des § 17 des Kapitalanlagesetzbuchs, extern verwaltete Investmentgesellschaften im Sinne des § 1 Absatz 13 des Kapitalanlagegesetzbuchs, Finanzunternehmen im Sinne des § 1 Absatz 3 des Kreditwesengesetzes, Anbieter von Nebendienstleistungen im Sinne des § 1 Absatz 3c des Kreditwesengesetzes, E-Geld-Institute im Sinne des § 1 Absatz 2 Satz 1 Nummer 1 des Zahlungsdiensteaufsichtsgesetzes, Zahlungsinstitute im Sinne des § 1 Absatz 1 Satz 2 Nummer 1 des Zahlungsdiensteaufsichtsgesetzes sowie den Buchstaben a bis h entsprechende Unternehmen mit Sitz im Ausland;
+1. die Banken- und Wertpapierdienstleistungsbranche; zu dieser gehören
+
+a) Kreditinstitute im Sinne des § 1 Absatz 1 des Kreditwesengesetzes,
+
+b) Finanzdienstleistungsinstitute im Sinne des § 1 Absatz 1a des Kreditwesengesetzes,
+
+c) Kapitalverwaltungsgesellschaften im Sinne des § 17 des Kapitalanlagesetzbuchs, extern verwaltete Investmentgesellschaften im Sinne des § 1 Absatz 13 des Kapitalanlagegesetzbuchs,
+
+d) Finanzunternehmen im Sinne des § 1 Absatz 3 des Kreditwesengesetzes,
+
+e) Anbieter von Nebendienstleistungen im Sinne des § 1 Absatz 3c des Kreditwesengesetzes,
+
+f) E-Geld-Institute im Sinne des § 1 Absatz 2 Satz 1 Nummer 1 des Zahlungsdiensteaufsichtsgesetzes,
+
+g) Zahlungsinstitute im Sinne des § 1 Absatz 1 Satz 2 Nummer 1 des Zahlungsdiensteaufsichtsgesetzes sowie
+
+h) den Buchstaben a bis h entsprechende Unternehmen mit Sitz im Ausland;
+
+für die Zwecke der §§ 6 bis 12 gelten Kapitalverwaltungsgesellschaften und extern verwaltete Investmentgesellschaften als nicht der Bank- und Wertpapierdienstleistungsbranche angehörig;
+
+2. die Versicherungsbranche; zu dieser gehören
+
+a) Erst- und Rückversicherungsunternehmen im Sinne des Versicherungsaufsichtsgesetzes mit Ausnahme der Sterbekassen,
+
+b) Versicherungs-Holdinggesellschaften und Versicherungs-Zweckgesellschaften im Sinne des Versicherungsaufsichtsgesetzes sowie
+
+c) den Buchstaben a und b entsprechende Unternehmen mit Sitz im Ausland.
 
 (4) Mutterunternehmen sind: Mutterunternehmen im Sinne des § 290 des Handelsgesetzbuchs oder Unternehmen, die tatsächlich einen beherrschenden Einfluss auf ein anderes Unternehmen ausüben, ohne dass es auf die Rechtsform oder den Sitz ankommt. Abweichend von Satz 1 gelten Unternehmen nach Absatz 3 Nummer 1 als Mutterunternehmen, sofern sie die Voraussetzungen des Artikels 4 Absatz 1 Nummer 15 der Verordnung (EU) Nr. 575/2013 erfüllen.
 
@@ -72,7 +108,11 @@
 
 1. aus einem Mutterunternehmen, seinen Tochterunternehmen und den Unternehmen, an denen das Mutterunternehmen oder ein Tochterunternehmen eine Beteiligung hält, oder
 
-2. aus mindestens zwei Unternehmen, die in der Weise miteinander verbunden sind, dass a)sie gemeinsam auf Grund einer Satzungsbestimmung oder eines Vertrages unter einheitlicher Leitung stehen oderb)sich ihre Verwaltungs-, Leitungs- oder Aufsichtsorgane mehrheitlich aus denselben Personen zusammensetzen, die während des Geschäftsjahres und bis zum Ablauf der in § 290 Absatz 1 des Handelsgesetzbuchs jeweils bestimmten Zeiträume im Amt sind, wenn sie einen konsolidierten Abschluss aufzustellen haben oder hätten (horizontale Unternehmensgruppe). sie gemeinsam auf Grund einer Satzungsbestimmung oder eines Vertrages unter einheitlicher Leitung stehen oder sich ihre Verwaltungs-, Leitungs- oder Aufsichtsorgane mehrheitlich aus denselben Personen zusammensetzen, die während des Geschäftsjahres und bis zum Ablauf der in § 290 Absatz 1 des Handelsgesetzbuchs jeweils bestimmten Zeiträume im Amt sind, wenn sie einen konsolidierten Abschluss aufzustellen haben oder hätten (horizontale Unternehmensgruppe).
+2. aus mindestens zwei Unternehmen, die in der Weise miteinander verbunden sind, dass
+
+a) sie gemeinsam auf Grund einer Satzungsbestimmung oder eines Vertrages unter einheitlicher Leitung stehen oder
+
+b) sich ihre Verwaltungs-, Leitungs- oder Aufsichtsorgane mehrheitlich aus denselben Personen zusammensetzen, die während des Geschäftsjahres und bis zum Ablauf der in § 290 Absatz 1 des Handelsgesetzbuchs jeweils bestimmten Zeiträume im Amt sind, wenn sie einen konsolidierten Abschluss aufzustellen haben oder hätten (horizontale Unternehmensgruppe).
 
 (8) Eine enge Verbindung im Sinne dieses Gesetzes ist
 
@@ -98,6 +138,8 @@
 
 3. sind gegebenenfalls sonstige zuständige Behörden, die nach Ansicht der in den Nummern 1 und 2 genannten Behörden ebenfalls betroffen sind.
 
+Bis zum Erlass der in Artikel 21a Absatz 1 Buchstabe b der Richtlinie 2002/87/EG des Europäischen Parlaments und des Rates vom 16. Dezember 2002 über die zusätzliche Beaufsichtigung der Kreditinstitute, Versicherungsunternehmen und Wertpapierfirmen eines Finanzkonglomerats und zur Änderung der Richtlinien 73/239/EWG, 79/267/EWG, 92/49/EWG, 92/96/EWG, 93/6/EWG und 93/22/EWG des Rates und der Richtlinien 98/78/EG und 2000/12/EG des Europäischen Parlaments und des Rates (ABl. L 35 vom 11.2.2003, S. 1) genannten technischen Regulierungsstandards sind hierbei insbesondere der Marktanteil der beaufsichtigten Unternehmen des Finanzkonglomerats in anderen Staaten des Europäischen Wirtschaftsraums – insbesondere wenn dieser mehr als 5 Prozent beträgt – sowie das Gewicht der in anderen Staaten des Europäischen Wirtschaftsraums niedergelassenen beaufsichtigten Unternehmen innerhalb des Finanzkonglomerats zu berücksichtigen.
+
 (15) Konglomeratsinterne Transaktionen sind alle Transaktionen, bei denen beaufsichtigte Unternehmen eines Finanzkonglomerats sich zur Erfüllung einer Verbindlichkeit direkt oder indirekt auf andere Unternehmen innerhalb derselben Gruppe oder auf natürliche oder juristische Personen, die enge Verbindungen mit Unternehmen der Gruppe haben, stützen, unabhängig davon, ob dies auf vertraglicher oder nicht vertraglicher und auf entgeltlicher oder unentgeltlicher Basis geschieht.
 
 (16) Risikokonzentrationen sind alle mit einem Ausfallrisiko behafteten Engagements der Unternehmen eines Finanzkonglomerats, bei denen das Verlustpotential groß genug ist, um die Solvabilität oder die allgemeine Finanzlage eines beaufsichtigten Unternehmens eines Finanzkonglomerats zu gefährden, unabhängig davon, ob das Ausfallrisiko auf einem Adressenausfallrisiko, Kreditrisiko, Anlagerisiko, Versicherungsrisiko, Marktrisiko, sonstigen Risiko oder einer Kombination von Risiken oder einer Wechselwirkung zwischen Risiken beruht oder beruhen kann.
@@ -113,6 +155,8 @@ Die Bundesanstalt und die Deutsche Bundesbank arbeiten nach Maßgabe dieses Gese
 (1) Bei der Beaufsichtigung von Finanzkonglomeraten, die grenzüberschreitend tätig sind, arbeiten die Bundesanstalt und die Deutsche Bundesbank bei der Ermittlung eines Finanzkonglomerats und bei der Beaufsichtigung auf Konglomeratsebene nach Maßgabe der Richtlinie 2002/87/EG des Europäischen Parlaments und des Rates vom 16. Dezember 2002 über die zusätzliche Beaufsichtigung der Kreditinstitute, Versicherungsunternehmen und Wertpapierfirmen eines Finanzkonglomerats und zur Änderung der Richtlinien 73/239/EWG, 79/267/EWG, 92/49/EWG, 92/96/EWG, 93/6/EWG und 93/22/EWG des Rates und der Richtlinien 98/78/EG und 2000/12/EG des Europäischen Parlaments und des Rates mit den zuständigen Behörden und dem Gemeinsamen Ausschuss zusammen; § 309 Absatz 4 und 8 Satz 4 des Versicherungsaufsichtsgesetzes und § 8 Absatz 5 und § 9 Absatz 1 Satz 8 des Kreditwesengesetzes gelten entsprechend.
 
 (2) Die Bundesanstalt bestimmt mit den zuständigen Behörden der betroffenen Staaten des Europäischen Wirtschaftsraums, einschließlich desjenigen Staates, in dem die gemischte Finanzholding-Gesellschaft ihren Sitz hat, nach Maßgabe des Artikels 10 der Richtlinie 2002/87/EG den Koordinator.
+
+(3) Auf Anfrage einer zuständigen Behörde übermittelt die Bundesanstalt die Informationen, die dazu dienen, die Beaufsichtigung nach der Richtlinie 2002/87/EG zu ermöglichen oder zu erleichtern.
 
 (4) Die Bundesanstalt kann die zuständigen Behörden des Staates des Europäischen Wirtschaftsraums, in dem ein Mutterunternehmen seinen Sitz hat, ersuchen, von dem Mutterunternehmen die Informationen, die für die Wahrnehmung ihrer Aufgaben als Koordinator zweckdienlich sind, zu verlangen und diese an sie weiterzuleiten.
 
@@ -138,11 +182,37 @@ Die Bundesanstalt und die Deutsche Bundesbank arbeiten nach Maßgabe dieses Gese
 
 (2) Darüber hinaus nimmt die Bundesanstalt als Koordinator folgende Aufgaben wahr:
 
-1. Sie unterrichtet über die Bekanntgabe der Feststellung nach § 8 Absatz 1 a)die zuständigen Behörden, die beaufsichtigte Unternehmen der Gruppe zugelassen haben,b)die zuständigen Behörden des Staates des Europäischen Wirtschaftsraums, in dem die gemischte Finanzholding-Gesellschaft ihren Sitz hat, undc)den Gemeinsamen Ausschuss. die zuständigen Behörden, die beaufsichtigte Unternehmen der Gruppe zugelassen haben, die zuständigen Behörden des Staates des Europäischen Wirtschaftsraums, in dem die gemischte Finanzholding-Gesellschaft ihren Sitz hat, und den Gemeinsamen Ausschuss.
+1. Sie unterrichtet über die Bekanntgabe der Feststellung nach § 8 Absatz 1
+
+a) die zuständigen Behörden, die beaufsichtigte Unternehmen der Gruppe zugelassen haben,
+
+b) die zuständigen Behörden des Staates des Europäischen Wirtschaftsraums, in dem die gemischte Finanzholding-Gesellschaft ihren Sitz hat, und
+
+c) den Gemeinsamen Ausschuss.
 
 2. Sie unterrichtet die jeweils zuständigen Behörden und die Europäische Kommission über die gewählte Vorgehensweise in den Fällen des § 15 Absatz 4.
 
-3. Sie hört die jeweils zuständigen Behörden in den betroffenen Staaten des Europäischen Wirtschaftsraums vorab an a)vor Entscheidungen nach § 12 Absatz 2 Satz 3 und § 15 Absatz 4,b)vor Freistellungen nach § 19 Absatz 1 Nummer 3,c)vor Maßnahmen nach den §§ 20, 21 Absatz 1, § 23 Absatz 4 und § 28 Absatz 1, wenn dies für die Aufsichtstätigkeit dieser Behörden von Bedeutung ist. vor Entscheidungen nach § 12 Absatz 2 Satz 3 und § 15 Absatz 4, vor Freistellungen nach § 19 Absatz 1 Nummer 3, vor Maßnahmen nach den §§ 20, 21 Absatz 1, § 23 Absatz 4 und § 28 Absatz 1, wenn dies für die Aufsichtstätigkeit dieser Behörden von Bedeutung ist.
+3. Sie hört die jeweils zuständigen Behörden in den betroffenen Staaten des Europäischen Wirtschaftsraums vorab an
+
+a) vor Entscheidungen nach § 12 Absatz 2 Satz 3 und § 15 Absatz 4,
+
+b) vor Freistellungen nach § 19 Absatz 1 Nummer 3,
+
+c) vor Maßnahmen nach den §§ 20, 21 Absatz 1, § 23 Absatz 4 und § 28 Absatz 1, wenn dies für die Aufsichtstätigkeit dieser Behörden von Bedeutung ist.
+
+In dringenden Fällen oder bei Gefahr im Verzug kann die Bundesanstalt von der vorherigen Anhörung absehen. Sie hat die jeweils zuständigen Behörden von der getroffenen Maßnahme unverzüglich zu unterrichten.
+
+4. Sie unterbreitet den jeweils zuständigen Behörden Vorschläge für Entscheidungen zur
+
+a) Nichtberücksichtigung bestimmter Unternehmen oder Beteiligungen bei der Ermittlung eines Finanzkonglomerats nach § 9 Absatz 1,
+
+b) Aufhebung der Feststellung nach § 11 Absatz 2, dass eine Gruppe ein Finanzkonglomerat ist,
+
+c) Befreiung nach § 13 Absatz 1 Nummer 3.
+
+5. Sie teilt die Ergebnisse unionsweiter Prognoserechnungen dem Gemeinsamen Ausschuss mit.
+
+6. Sie stellt dem Gemeinsamen Ausschuss die in Artikel 9 Absatz 4 und in Artikel 12 Absatz 1 Unterabsatz 2 Buchstabe a der Richtlinie 2002/87/EG genannten Informationen zur Verfügung.
 
 (3) Führt die Bundesanstalt als Koordinator den Vorsitz eines Kollegiums im Sinne des § 4 Absatz 5, entscheidet sie darüber, welche zuständigen Behörden an einer Sitzung oder Tätigkeit des Kollegiums teilnehmen.
 
@@ -177,6 +247,8 @@ Eine Gruppe ist vorwiegend in der Finanzbranche tätig, wenn der Anteil der Bila
 2. das Unternehmen im Hinblick auf die Ziele der zusätzlichen Aufsicht auf Konglomeratsebene von untergeordneter Bedeutung ist;
 
 3. die Einbeziehung des Unternehmens im Hinblick auf die Ziele der zusätzlichen Beaufsichtigung ungeeignet oder irreführend wäre.
+
+Erfüllen mehrere konglomeratsangehörige Unternehmen für sich genommen die Voraussetzungen des Satzes 1 Nummer 2, sind sie zu berücksichtigen, wenn sie insgesamt im Hinblick auf die Ziele der zusätzlichen Beaufsichtigung nicht von untergeordneter Bedeutung sind. Satz 1 gilt nicht, wenn das Unternehmen von einem Staat des Europäischen Wirtschaftsraums in einen Drittstaat umgezogen ist und dieser Umzug nachweislich erfolgt ist, um sich der Beaufsichtigung zu entziehen.
 
 (2) Bei den Berechnungen nach den §§ 7 und 8 kann die Bundesanstalt außerdem im Einzelfall eine oder mehrere Beteiligungen an der schwächer vertretenen Branche ausschließen, wenn und solange diese Beteiligungen ausschlaggebend für eine Einstufung als Finanzkonglomerat, jedoch insgesamt im Hinblick auf die Ziele der zusätzlichen Beaufsichtigung von untergeordneter Bedeutung sind.
 
@@ -214,6 +286,8 @@ Werden bei einer Gruppe, deren beaufsichtigte Unternehmen im Sinne des § 2 Absa
 
 3. im Fall des § 8 Absatz 1 Nummer 2 ein Schwellenwert von 5 Milliarden Euro.
 
+Absatz 1 Satz 2 und 3 gilt entsprechend.
+
 ### § 12 — Übergeordnetes Unternehmen
 
 (1) Übergeordnetes Unternehmen eines Finanzkonglomerats ist ein beaufsichtigtes Unternehmen des Finanzkonglomerats, das an der Spitze des Finanzkonglomerats steht und seinen Sitz im Inland hat.
@@ -248,11 +322,15 @@ Auf Antrag eines übergeordneten Unternehmens eines Finanzkonglomerats kann die 
 
 2. dies unter Berücksichtigung der Struktur des Finanzkonglomerats und des relativen Gewichts seiner Tätigkeiten in verschiedenen Staaten des Europäischen Wirtschaftsraums angemessen ist.
 
+Dem übergeordneten Unternehmen des Finanzkonglomerats ist Gelegenheit zur Äußerung zu geben.
+
 ### § 15 — Erweiterung der zusätzlichen Beaufsichtigung
 
 (1) Die Bundesanstalt kann im Einvernehmen mit den jeweils zuständigen Behörden über die Fälle des § 1 Absatz 2, § 12 Absatz 2 Satz 2 oder des Absatzes 3 hinaus nach Maßgabe des Artikels 2 Nummer 14, der Artikel 3 und 5 der Richtlinie 2002/87/EG eine branchenübergreifend tätige Gruppe als Finanzkonglomerat und ein beaufsichtigtes Unternehmen eines Finanzkonglomerats als übergeordnetes Unternehmen bestimmen. Die Vorschriften dieses Gesetzes sind in diesem Fall entsprechend anzuwenden.
 
 (2) Liegt kein Finanzkonglomerat vor, bestehen jedoch Beteiligungen an mindestens einem beaufsichtigten Unternehmen eines Finanzkonglomerats oder Kapitalbeziehungen zu einem solchen Unternehmen oder kann auf ein solches Unternehmen ein beherrschender Einfluss ausgeübt werden, kann die Bundesanstalt im Einvernehmen mit den jeweils zuständigen Behörden die Vorschriften dieses Gesetzes auf diese Unternehmen ganz oder teilweise entsprechend anwenden, wenn die in § 1 Absatz 2 Satz 1 Nummer 2 und 3 genannten Bedingungen erfüllt sind; in diesem Fall bestimmt die Bundesanstalt eines dieser Unternehmen als übergeordnetes Unternehmen eines Finanzkonglomerats. Die Bundesanstalt trifft ihre Entscheidung unter Berücksichtigung der Ziele der zusätzlichen Beaufsichtigung.
+
+(3) Unterliegen beaufsichtigte Unternehmen eines Finanzkonglomerats mit Sitz im Inland, die Tochterunternehmen eines beaufsichtigten Unternehmens eines Finanzkonglomerats oder einer gemischten Finanzholding-Gesellschaft mit Sitz in einem Drittstaat sind, in dem Drittstaat keiner Beaufsichtigung, die der Beaufsichtigung nach diesem Gesetz gleichwertig ist, kann die Bundesanstalt die Gruppe als Finanzkonglomerat und ein beaufsichtigtes Unternehmen eines Finanzkonglomerats als übergeordnetes Unternehmen bestimmen. Die Vorschriften dieses Gesetzes sind in diesem Fall entsprechend anzuwenden. Ist die Bundesanstalt nicht mit der von einer jeweils zuständigen Behörde im Sinne des Artikels 18 Absatz 1 der Richtlinie 2002/87/EG getroffenen Entscheidung einverstanden, kann sie nach Maßgabe des Artikels 19 der Verordnung (EU) Nr. 1093/2010, der Verordnung (EU) Nr. 1094/2010 oder der Verordnung (EU) Nr. 1095/2010 die Europäische Bankenaufsichtsbehörde, die Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung oder die Europäische Wertpapier- und Marktaufsichtsbehörde um Hilfe ersuchen.
 
 (4) Die Bundesanstalt kann abweichend von Absatz 3 im Einzelfall einer angemessenen Beaufsichtigung auf Konglomeratsebene in anderer Weise Rechnung tragen. Sie kann insbesondere verlangen, dass eine gemischte Finanzholding-Gesellschaft mit Sitz im Inland oder in einem anderen Staat des Europäischen Wirtschaftsraums gegründet wird. Die Vorschriften dieses Gesetzes sind in diesem Fall entsprechend anzuwenden.
 
@@ -322,7 +400,13 @@ Auf Antrag eines übergeordneten Unternehmens eines Finanzkonglomerats kann die 
 
 2. den Umfang der zusätzlichen Eigenmittelanforderung und die Form ihrer Berechnung sowie die sonstigen technischen Grundsätze,
 
-3. die folgenden zulässigen Berechnungsmethoden für die zusätzliche Eigenmittelanforderung: a)Berechnung auf Grundlage des konsolidierten Abschlusses (Methode 1),b)Abzugs- und Aggregationsmethode (Methode 2) oderc)Kombination der Methoden 1 und 2, Berechnung auf Grundlage des konsolidierten Abschlusses (Methode 1), Abzugs- und Aggregationsmethode (Methode 2) oder Kombination der Methoden 1 und 2,
+3. die folgenden zulässigen Berechnungsmethoden für die zusätzliche Eigenmittelanforderung:
+
+a) Berechnung auf Grundlage des konsolidierten Abschlusses (Methode 1),
+
+b) Abzugs- und Aggregationsmethode (Methode 2) oder
+
+c) Kombination der Methoden 1 und 2,
 
 4. Risikomodelle,
 
@@ -386,6 +470,8 @@ Auf Antrag eines übergeordneten Unternehmens eines Finanzkonglomerats kann die 
 
 3. es der Bundesanstalt ermöglicht wird, die Einhaltung der Voraussetzung nach Nummer 2 zu überprüfen.
 
+Das beaufsichtigte Unternehmen eines Finanzkonglomerats hat die Begründung, die Veränderung oder die Aufgabe einer in Absatz 1 genannten Beteiligung oder Unternehmensbeziehung unverzüglich der Bundesanstalt und der Deutschen Bundesbank anzuzeigen.
+
 (3) Die Bundesanstalt kann die Fortführung der Beteiligung oder der Unternehmensbeziehung untersagen, wenn das übergeordnete Unternehmen eines Finanzkonglomerats die für die Erfüllung der Pflichten nach den §§ 17 bis 24 erforderlichen Angaben nicht erhält.
 
 ### § 28 — Gemischte Finanzholding-Gesellschaften
@@ -448,4 +534,18 @@ Bis zum Erlass der Rechtsverordnung nach § 24 Absatz 1 hat das übergeordnete U
 
 3. Risiken unverzüglich anzuzeigen, die sich durch eine Kombination aus und durch Wechselwirkungen zwischen den einzelnen Risikoarten ergeben;
 
-4. sämtliche bedeutende konglomeratsinterne Transaktionen, die während eines Kalenderjahres durchgeführt wurden, bis zum 15. Mai des darauffolgenden Jahres anzuzeigen. Konglomeratsinterne Transaktionen sind insbesondere a)Darlehen,b)Bürgschaften, Garantien und andere außerbilanzielle Geschäfte,c)Geschäfte, die Eigenmittelbestandteile im Sinne der Artikel 11 bis 91 der Verordnung (EU) Nr. 575/2013 sowie der §§ 89 bis 95 und 250 bis 272 des Versicherungsaufsichtsgesetzes betreffen,d)Kapitalanlagen,e)Rückversicherungsgeschäfte,f)Kostenteilungsvereinbarungen. Darlehen, Bürgschaften, Garantien und andere außerbilanzielle Geschäfte, Geschäfte, die Eigenmittelbestandteile im Sinne der Artikel 11 bis 91 der Verordnung (EU) Nr. 575/2013 sowie der §§ 89 bis 95 und 250 bis 272 des Versicherungsaufsichtsgesetzes betreffen, Kapitalanlagen, Rückversicherungsgeschäfte, Kostenteilungsvereinbarungen.
+4. sämtliche bedeutende konglomeratsinterne Transaktionen, die während eines Kalenderjahres durchgeführt wurden, bis zum 15. Mai des darauffolgenden Jahres anzuzeigen. Konglomeratsinterne Transaktionen sind insbesondere
+
+a) Darlehen,
+
+b) Bürgschaften, Garantien und andere außerbilanzielle Geschäfte,
+
+c) Geschäfte, die Eigenmittelbestandteile im Sinne der Artikel 11 bis 91 der Verordnung (EU) Nr. 575/2013 sowie der §§ 89 bis 95 und 250 bis 272 des Versicherungsaufsichtsgesetzes betreffen,
+
+d) Kapitalanlagen,
+
+e) Rückversicherungsgeschäfte,
+
+f) Kostenteilungsvereinbarungen.
+
+Eine konglomeratsinterne Transaktion ist bedeutend, wenn die einzelne Transaktion mindestens 5 Prozent der Eigenkapitalanforderung auf Konglomeratsebene erreicht. Mehrere Transaktionen desselben oder verschiedener konglomeratsangehöriger Unternehmen mit einem anderen konglomeratsangehörigen Unternehmen während eines Geschäftsjahres sind jeweils adressatenbezogen zusammenzufassen, auch wenn die einzelne Transaktion 5 Prozent der Eigenkapitalanforderung auf Konglomeratsebene nicht erreicht.

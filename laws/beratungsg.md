@@ -6,8 +6,7 @@
 
 ---
 
-## Abschnitt 1: Aufklärung, Verhütung, Familienplanung und
-Beratung
+## Abschnitt 1: Aufklärung, Verhütung, Familienplanung und Beratung
 
 ### § 1 — Aufklärung
 
@@ -44,6 +43,8 @@ Beratung
 7. Lösungsmöglichkeiten für psychosoziale Konflikte im Zusammenhang mit einer Schwangerschaft,
 
 8. die rechtlichen und psychologischen Gesichtspunkte im Zusammenhang mit einer Adoption.
+
+Die Schwangere ist darüber hinaus bei der Geltendmachung von Ansprüchen sowie bei der Wohnungssuche, bei der Suche nach einer Betreuungsmöglichkeit für das Kind und bei der Fortsetzung ihrer Ausbildung zu unterstützen. Auf Wunsch der Schwangeren sind Dritte zur Beratung hinzuzuziehen.
 
 (3) Zum Anspruch auf Beratung gehört auch die Nachbetreuung nach einem Schwangerschaftsabbruch oder nach der Geburt des Kindes.
 
@@ -89,6 +90,8 @@ Die Länder stellen ein ausreichendes Angebot wohnortnaher Beratungsstellen für
 
 3. das Angebot, die schwangere Frau bei der Geltendmachung von Ansprüchen, bei der Wohnungssuche, bei der Suche nach einer Betreuungsmöglichkeit für das Kind und bei der Fortsetzung ihrer Ausbildung zu unterstützen, sowie das Angebot einer Nachbetreuung.
 
+Die Beratung unterrichtet auf Wunsch der Schwangeren auch über Möglichkeiten, ungewollte Schwangerschaften zu vermeiden.
+
 ### § 6 — Durchführung der Schwangerschaftskonfliktberatung
 
 (1) Eine ratsuchende Schwangere ist unverzüglich zu beraten.
@@ -102,6 +105,8 @@ Die Länder stellen ein ausreichendes Angebot wohnortnaher Beratungsstellen für
 2. Fachkräfte mit besonderer Erfahrung in der Frühförderung behinderter Kinder und
 
 3. andere Personen, insbesondere der Erzeuger sowie nahe Angehörige,
+
+hinzuzuziehen.
 
 (4) Die Beratung ist für die Schwangere und die nach Absatz 3 Nummer 3 hinzugezogenen Personen unentgeltlich.
 
@@ -125,7 +130,11 @@ Die Länder stellen ein ausreichendes Angebot wohnortnaher Beratungsstellen für
 
 3. die Schwangere zu bedrängen, einzuschüchtern oder auf andere vergleichbare Weise erheblich unter Druck zu setzen, um sie in ihrer Entscheidung über die Fortsetzung der Schwangerschaft zu beeinflussen,
 
-4. der Schwangeren Inhalte im Sinne des § 11 Absatz 3 des Strafgesetzbuches zu Schwangerschaft oder Schwangerschaftsabbruch zur unmittelbaren Wahrnehmung auszuhändigen, zu zeigen, zu Gehör zu bringen oder auf andere vergleichbare Weise zu übermitteln, wenn diese a)unwahre Tatsachenbehauptungen enthalten oderb)offensichtlich geeignet sind, bei einer Schwangeren eine erhebliche unmittelbare emotionale Reaktion wie insbesondere Furcht, Ekel, Scham oder ein Schuldgefühl auszulösen. unwahre Tatsachenbehauptungen enthalten oder offensichtlich geeignet sind, bei einer Schwangeren eine erhebliche unmittelbare emotionale Reaktion wie insbesondere Furcht, Ekel, Scham oder ein Schuldgefühl auszulösen.
+4. der Schwangeren Inhalte im Sinne des § 11 Absatz 3 des Strafgesetzbuches zu Schwangerschaft oder Schwangerschaftsabbruch zur unmittelbaren Wahrnehmung auszuhändigen, zu zeigen, zu Gehör zu bringen oder auf andere vergleichbare Weise zu übermitteln, wenn diese
+
+a) unwahre Tatsachenbehauptungen enthalten oder
+
+b) offensichtlich geeignet sind, bei einer Schwangeren eine erhebliche unmittelbare emotionale Reaktion wie insbesondere Furcht, Ekel, Scham oder ein Schuldgefühl auszulösen.
 
 (3) Es ist untersagt, das Personal der Beratungsstellen bei der Durchführung der Beratung nach § 6 Absatz 1 und 3 und bei der Ausstellung der Beratungsbescheinigung nach § 7 Absatz 1 bewusst zu behindern.
 
@@ -141,8 +150,7 @@ Eine Beratungsstelle darf nur anerkannt werden, wenn sie die Gewähr für eine f
 
 4. mit keiner Einrichtung, in der Schwangerschaftsabbrüche vorgenommen werden, derart organisatorisch oder durch wirtschaftliche Interessen verbunden ist, daß hiernach ein materielles Interesse der Beratungseinrichtung an der Durchführung von Schwangerschaftsabbrüchen nicht auszuschließen ist.
 
-### § 10 — Berichtspflicht und Überprüfung der
-Schwangerschaftskonfliktberatungsstellen
+### § 10 — Berichtspflicht und Überprüfung der Schwangerschaftskonfliktberatungsstellen
 
 (1) Die Beratungsstellen sind verpflichtet, die ihrer Beratungstätigkeit zugrundeliegenden Maßstäbe und die dabei gesammelten Erfahrungen jährlich in einem schriftlichen Bericht niederzulegen.
 
@@ -176,7 +184,11 @@ Die Anerkennung einer Beratungsstelle auf Grund II.4 der Entscheidungsformel des
 
 3. die Schwangere zu bedrängen, einzuschüchtern oder auf andere vergleichbare Weise erheblich unter Druck zu setzen, um sie in ihrer Entscheidung über die Fortsetzung der Schwangerschaft zu beeinflussen,
 
-4. der Schwangeren Inhalte im Sinne des § 11 Absatz 3 des Strafgesetzbuches zu Schwangerschaft oder Schwangerschaftsabbruch zur unmittelbaren Wahrnehmung auszuhändigen, zu zeigen, zu Gehör zu bringen oder auf andere vergleichbare Weise zu übermitteln, wenn diese a)unwahre Tatsachenbehauptungen enthalten oderb)offensichtlich geeignet sind, bei einer Schwangeren eine erhebliche unmittelbare emotionale Reaktion wie insbesondere Furcht, Ekel, Scham oder ein Schuldgefühl auszulösen. unwahre Tatsachenbehauptungen enthalten oder offensichtlich geeignet sind, bei einer Schwangeren eine erhebliche unmittelbare emotionale Reaktion wie insbesondere Furcht, Ekel, Scham oder ein Schuldgefühl auszulösen.
+4. der Schwangeren Inhalte im Sinne des § 11 Absatz 3 des Strafgesetzbuches zu Schwangerschaft oder Schwangerschaftsabbruch zur unmittelbaren Wahrnehmung auszuhändigen, zu zeigen, zu Gehör zu bringen oder auf andere vergleichbare Weise zu übermitteln, wenn diese
+
+a) unwahre Tatsachenbehauptungen enthalten oder
+
+b) offensichtlich geeignet sind, bei einer Schwangeren eine erhebliche unmittelbare emotionale Reaktion wie insbesondere Furcht, Ekel, Scham oder ein Schuldgefühl auszulösen.
 
 (4) Es ist untersagt, das Personal der Einrichtungen zur Vornahme von Schwangerschaftsabbrüchen bei der Aufklärung über Schwangerschaftsabbrüche oder der Vornahme von Schwangerschaftsabbrüchen bewusst zu behindern.
 
@@ -214,6 +226,8 @@ Die Anerkennung einer Beratungsstelle auf Grund II.4 der Entscheidungsformel des
 
 7. Vornahme in Arztpraxis oder Krankenhaus und im Falle der Vornahme des Eingriffs im Krankenhaus die Dauer des Krankenhausaufenthaltes.
 
+Der Name der Schwangeren darf dabei nicht angegeben werden.
+
 (2) Das Statistische Bundesamt veröffentlicht die statistischen Ergebnisse nach Absatz 1
 
 1. Vierteljährlich, aufbereitet nach Ländern und bundesweit,
@@ -248,6 +262,8 @@ Die Anerkennung einer Beratungsstelle auf Grund II.4 der Entscheidungsformel des
 
 4. die Landeskrankenhausgesellschaften die Anschriften der Krankenhäuser, in denen nach ihren Erkenntnissen Schwangerschaftsabbrüche vorgenommen worden sind oder vorgenommen werden sollen.
 
+Die zuständigen obersten Landesbehörden teilen dem Statistischen Bundesamt die Anschriften der nach Satz 1 Nummer 2 zur Übermittlung verpflichteten Gesundheitsbehörden in ihrem Bereich mit.
+
 ## Abschnitt 5: Hilfe für Frauen bei Schwangerschaftsabbrüchen in besonderen Fällen
 
 ### § 19 — Berechtigte
@@ -261,6 +277,8 @@ Die Anerkennung einer Beratungsstelle auf Grund II.4 der Entscheidungsformel des
 1. wenn die Frau laufende Hilfe zum Lebensunterhalt nach dem Zwölften Buch Sozialgesetzbuch, Leistungen zur Sicherung des Lebensunterhalts nach dem Zweiten Buch Sozialgesetzbuch, Ausbildungsförderung im Rahmen der Anordnung der Bundesagentur für Arbeit über die individuelle Förderung der beruflichen Ausbildung oder über die Arbeits- und Berufsförderung Behinderter, Leistungen nach dem Asylbewerberleistungsgesetz oder Ausbildungsförderung nach dem Bundesausbildungsförderungsgesetz erhält oder
 
 2. wenn Kosten für die Unterbringung der Frau in einer Anstalt, einem Heim oder in einer gleichartigen Einrichtung von einem Träger der Sozialhilfe oder der Jugendhilfe getragen werden.
+
+> (+++ Hinweis: Beträge gem. § 19 Abs. 2 für die Zeit ab 1.7.2015 vgl. Bek. v. 3.6.2015 BAnz AT 24.06.2015 B3 (SchKG§19Abs2/§24Bek 2015); für die Zeit ab 1.7.2016 vgl. Bek. v. 1.6.2016 BAnz AT 10.06.2016 B2 (SchKG§19Abs2/§24Bek 2016); für die Zeit ab 1.7.2017 vgl. Bek. v. 8.6.2017 BAnz AT 21.06.2017 B1 (SchKG§19Abs2/§24Bek 2017); für die Zeit ab 1.7.2018 vgl. Bek. v. 1.6.2018 BAnz AT 12.06.2018 B3 (SchKG§19Abs2/§24Bek 2018); für die Zeit ab 1.7.2019 vgl. Bek. v. 5.6.2019 BAnz AT 18.06.2019 B2 (SchKG§19Abs2/§24Bek 2019); für die Zeit ab 1.7.2020 vgl. Bek. v. 2.6.2020 BAnz AT 25.06.2020 B4 (SchKG§19Abs2/§24Bek 2020); für die Zeit ab 1.7.2022 vgl. Bek. v. 1.6.2022 BAnz AT 17.06.2022 B7 (SchKG§19Abs2/§24Bek 2022); für die Zeit ab 1.7.2023 vgl. Bek. v. 1.6.2023 BAnz AT 27.06.2023 B3 (SchKG§19Abs2/§24Bek 2023); für die Zeit ab 1.7.2024 vgl. Bek. v. 6.7.2024 BAnz AT 28.06.2024 B3 (SchKG§19Abs2/§24Bek 2024); für die Zeit ab 1.7.2025 vgl. Bek. v. 27.5.2025 BAnz AT 20.06.2025 B1 (SchKG§19Abs2/§24Bek 2025); für die Zeit ab 1.7.2026 vgl. Bek. v. 8.6.2026 BAnz AT 29.06.2025 B1 (SchKG§19Abs2/§24Bek 2026) +++)
 
 ### § 20 — Leistungen
 
@@ -406,6 +424,8 @@ Die in § 19 Absatz 2 genannten Beträge verändern sich um den Vomhundertsatz, 
 
 3. der nach § 31 Absatz 3 Satz 1 benannte Verfahrensstandschafter.
 
+Das Gericht kann die Mutter persönlich anhören. Hört es die Mutter an, so hat die Anhörung in Abwesenheit der übrigen Beteiligten zu erfolgen. Diese sind unter Wahrung der Anonymität der Mutter über das Ergebnis der Anhörung zu unterrichten. Der Beschluss des Familiengerichts wird erst mit Rechtskraft wirksam. Die Entscheidung wirkt auch für und gegen die Mutter. In dem Verfahren werden keine Kosten erhoben. § 174 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit ist entsprechend anzuwenden.
+
 (4) Erklären sich der Verfahrensstandschafter und die Mutter in dem Verfahren binnen einer vom Gericht zu bestimmenden Frist nicht, wird vermutet, dass schutzwürdige Belange der Mutter nach Absatz 1 Satz 2 nicht vorliegen.
 
 (5) Wird der Antrag des Kindes zurückgewiesen, kann das Kind frühestens drei Jahre nach Rechtskraft des Beschlusses erneut einen Antrag beim Familiengericht stellen.
@@ -419,6 +439,8 @@ Die in § 19 Absatz 2 genannten Beträge verändern sich um den Vomhundertsatz, 
 2. die ordnungsgemäße Datenaufnahme nach § 26 Absatz 2 sowie die Versendung des Herkunftsnachweises nach § 27 Absatz 1 und
 
 3. die Fertigung und Versendung einer Nachricht nach § 26 Absatz 8.
+
+Die Anonymität der Schwangeren ist zu wahren.
 
 (2) Die Beratungsstellen sind verpflichtet, auf der Grundlage der Dokumentation die mit der vertraulichen Geburt gesammelten Erfahrungen jährlich in einem schriftlichen Bericht niederzulegen, der über die zuständige Landesbehörde dem Bundesamt für Familie und zivilgesellschaftliche Aufgaben übermittelt wird.
 

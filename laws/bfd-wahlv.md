@@ -25,11 +25,13 @@ Der Zeitraum für die Wahl der Sprecherinnen und Sprecher beträgt 15 Werktage. 
 
 (1) Wählerverzeichnis ist das Verzeichnis der Freiwilligen, die sich während des Wahlzeitraums im Dienst befinden und sich registriert haben.
 
+(2) Freiwillige können sich auf der Internetseite www.bundesfreiwilligendienst.de als Wählerinnen und Wähler registrieren lassen. Das Bundesamt sendet nach Identifikation als Wahlberechtigte oder Wahlberechtigter jeder registrierten Wählerin und jedem registrierten Wähler durch zwei getrennte E-Mails die Zugangsdaten und einen Transaktionscode für die Stimmabgabe zu.
+
 (3) Die Registrierung beginnt sechs Wochen vor der Wahl und endet zwei Wochen vor der Wahl.
 
 ### § 5 — Wahlbekanntgabe
 
-(1) Der Wahlvorstand veröffentlicht auf einer nur
+(1) Der Wahlvorstand veröffentlicht auf einer nur für registrierte Wählerinnen und Wähler zugänglichen Internetseite unter www.bundesfreiwilligendienst.de folgende Informationen:
 
 1. die Namen seiner Mitglieder,
 
@@ -85,7 +87,7 @@ Der Zeitraum für die Wahl der Sprecherinnen und Sprecher beträgt 15 Werktage. 
 
 ### § 9 — Bekanntgabe des Wahlergebnisses
 
-(1) Der Wahlvorstand gibt die Namen der gewählten Sprecherinnen und der Sprecher sowie der gewählten Stellvertreterinnen und Stellvertreter auf einer nur für registrierte Wählerinnen und Wähler zugänglichen
+(1) Der Wahlvorstand gibt die Namen der gewählten Sprecherinnen und der Sprecher sowie der gewählten Stellvertreterinnen und Stellvertreter auf einer nur für registrierte Wählerinnen und Wähler zugänglichen Internetseite unter www.bundesfreiwilligendienst.de bekannt. Die Bekanntgabe des Wahlergebnisses muss enthalten:
 
 1. die Zahl der registrierten Wählerinnen und Wähler,
 
@@ -100,6 +102,8 @@ Der Zeitraum für die Wahl der Sprecherinnen und Sprecher beträgt 15 Werktage. 
 1. der unterlegenen Kandidatinnen und Kandidaten innerhalb von zwei Wochen nach der Wahl und
 
 2. der gewählten Sprecherinnen und Sprecher sowie der gewählten Stellvertreterinnen und Stellvertreter nach dem Ende ihrer Amtszeit
+
+zu löschen.
 
 ### § 10 — Wahlunterlagen
 

@@ -26,6 +26,8 @@ Auf Grund des § 81 Abs. 4 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 
 3. eine mindestens fünfjährige Berufspraxis
 
+nachweist.
+
 (2) Die Berufspraxis nach Absatz 1 muss im Bereich der Fischwirtschaft nachgewiesen werden.
 
 (3) Abweichend von den in den Absätzen 1 und 2 genannten Voraussetzungen kann zur Prüfung auch zugelassen werden, wer durch Vorlage von Zeugnissen oder auf andere Weise glaubhaft macht, dass er Fertigkeiten, Kenntnisse und Fähigkeiten (berufliche Handlungsfähigkeit) erworben hat, die die Zulassung zur Prüfung rechtfertigen.
@@ -55,6 +57,8 @@ Auf Grund des § 81 Abs. 4 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 2. Seen- und Flußfischerei,
 
 3. Kleine Hochsee- und Küstenfischerei.
+
+Der Prüfungsteilnehmer kann den Produktionsbereich wählen. Er hat die Planung der Arbeiten schriftlich niederzulegen.
 
 ### § 4 — Prüfungsanforderungen im fachtheoretischen Teil
 
@@ -150,9 +154,17 @@ Auf Grund des § 81 Abs. 4 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 
 3. Arbeitsrecht, soweit es nicht nach § 6 Absatz 12 geprüft wird, insbesondere Arbeitsvertrags- und Tarifvertragsrecht, Betriebsverfassungsrecht, Arbeitszeit- und Urlaubsrecht, Arbeitsschutzrecht, Arbeitsgerichtsverfahrensrecht.
 
-4. Versicherungswesen:a)Sozialversicherung: Kranken-, Renten-, Arbeitslosen- und Unfallversicherung,b)Privatversicherung: Lebens-, Sach-, Kranken-, Unfall- und Haftpflichtversicherung. Sozialversicherung: Kranken-, Renten-, Arbeitslosen- und Unfallversicherung, Privatversicherung: Lebens-, Sach-, Kranken-, Unfall- und Haftpflichtversicherung.
+4. Versicherungswesen:
 
-5. Steuerwesen:a)Steuerarten: Grundsteuer, Umsatzsteuer, Einkommensteuer, einschließlich Lohnsteuer, Vermögensteuer, Gewerbesteuer, Erbschaftsteuer, Zollvorschriften,b)Steuerverfahren: Steuertermine, Steuerpflichten, insbesondere Steuererklärung, Steuerstundung und Steuererlaß, Rechtsmittel. Steuerarten: Grundsteuer, Umsatzsteuer, Einkommensteuer, einschließlich Lohnsteuer, Vermögensteuer, Gewerbesteuer, Erbschaftsteuer, Zollvorschriften, Steuerverfahren: Steuertermine, Steuerpflichten, insbesondere Steuererklärung, Steuerstundung und Steuererlaß, Rechtsmittel.
+a) Sozialversicherung: Kranken-, Renten-, Arbeitslosen- und Unfallversicherung,
+
+b) Privatversicherung: Lebens-, Sach-, Kranken-, Unfall- und Haftpflichtversicherung.
+
+5. Steuerwesen:
+
+a) Steuerarten: Grundsteuer, Umsatzsteuer, Einkommensteuer, einschließlich Lohnsteuer, Vermögensteuer, Gewerbesteuer, Erbschaftsteuer, Zollvorschriften,
+
+b) Steuerverfahren: Steuertermine, Steuerpflichten, insbesondere Steuererklärung, Steuerstundung und Steuererlaß, Rechtsmittel.
 
 (5) Im Rahmen der schriftlichen Prüfung ist auch eine Analyse eines Fischereibetriebs durchzuführen und für diesen Betrieb eine Entwicklungsmöglichkeit aufzuzeigen. Dabei sind der wirtschaftliche Erfolg und die Finanzierung der vorgesehenen Maßnahmen darzustellen.
 
@@ -303,3 +315,5 @@ Auf Antrag kann die zuständige Stelle den Prüfungsteilnehmer oder die Prüfung
 Diese Verordnung tritt am 1. März 1979 in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Ernährung, Landwirtschaft und Forsten

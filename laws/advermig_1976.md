@@ -2,7 +2,7 @@
 
 **Abkürzung:** AdVermiG 1976
 **Ausfertigungsdatum:** 1976-07-02
-**Stand:** Neugefasst durch Bek. v. 21.6.2021 I 2010
+**Hinweis:** Neugefasst durch Bek. v. 21.6.2021 I 2010
 
 ---
 
@@ -29,6 +29,8 @@ Adoptionsvermittlung ist das Zusammenführen von Kindern unter 18 Jahren und Per
 4. der Fachverbände, die den in den Nummern 1 bis 3 genannten Verbänden angeschlossen sind, sowie
 
 5. sonstiger Organisationen mit Sitz im Inland.
+
+Die in Satz 1 genannten Stellen müssen von der zentralen Adoptionsstelle des Landesjugendamtes als Adoptionsvermittlungsstelle anerkannt worden sein.
 
 (4) Die Adoptionsvermittlungsstellen der Jugendämter und die zentralen Adoptionsstellen der Landesjugendämter arbeiten im Rahmen ihrer Vermittlungstätigkeit und der Begleitung nach § 9 mit den in Absatz 3 und in § 2a Absatz 4 Nummer 2 genannten Adoptionsvermittlungsstellen partnerschaftlich zusammen.
 
@@ -58,6 +60,8 @@ Adoptionsvermittlung ist das Zusammenführen von Kindern unter 18 Jahren und Per
 
 3. auf deren Ersuchen über einzelne Vermittlungsfälle im Sinne des Absatzes 1 Auskunft zu geben, soweit dies zur Erfüllung der Aufgaben nach Absatz 5 und nach § 2 Absatz 2 Satz 1 des Adoptionsübereinkommens-Ausführungsgesetzes vom 5. November 2001 (BGBl. I S. 2950) in der jeweils geltenden Fassung erforderlich ist.
 
+Die Übermittlungspflicht nach Satz 1 Nummer 1 beschränkt sich auf eine Übermittlung über den Abschluss des Vermittlungsverfahrens, sofern dieses nicht das Verhältnis zu anderen Vertragsstaaten des Adoptionsübereinkommens betrifft.
+
 (7) Die Bundeszentralstelle speichert die nach Absatz 6 Satz 1 Nummer 1 übermittelten Daten in einem zentralen Dateisystem. Die Übermittlung der Daten ist zu protokollieren. Die Daten zu einem einzelnen Vermittlungsfall sind 100 Jahre, gerechnet vom Geburtsdatum des vermittelten Kindes an, aufzubewahren und anschließend zu löschen.
 
 ### § 2b — Unbegleitete Auslandsadoption
@@ -81,6 +85,8 @@ Ein internationales Adoptionsverfahren ist untersagt, wenn es ohne die Vermittlu
 4. unter Berücksichtigung des Alters und der Reife des Kindes das Kind über die Wirkungen der Adoption aufgeklärt wurde, seine Wünsche berücksichtigt wurden und das Kind freiwillig und in der gesetzlich vorgeschriebenen Form der Adoption zugestimmt hat und
 
 5. keine Anhaltspunkte dafür vorliegen, dass die Zustimmung zur Adoption weder der Eltern noch des Kindes durch eine Geldzahlung oder eine andere Gegenleistung herbeigeführt wurde.
+
+Die Adoptionsvermittlungsstelle hat den Kindervorschlag der Fachstelle des Heimatstaats daraufhin zu prüfen, ob die Adoptionsbewerber geeignet sind, für das Kind zu sorgen. In den Fällen des § 2a Absatz 1 Satz 3 gilt Absatz 3 Satz 1 und 2 entsprechend. Das Ergebnis der Prüfung nach den Sätzen 1 und 2 ist zu den Akten zu nehmen.
 
 (4) Die Adoptionsvermittlungsstelle (§ 2a Absatz 4) kann den Vermittlungsvorschlag der Fachstelle des Heimatstaats nur billigen, wenn das Ergebnis der Eignungsprüfung, der länderspezifischen Eignungsprüfung sowie der Prüfung nach Absatz 3 Satz 4 positiv festgestellt ist.
 
@@ -116,6 +122,8 @@ Ein internationales Adoptionsverfahren ist untersagt, wenn es ohne die Vermittlu
 
 3. von einer juristischen Person oder Personenvereinigung unterhalten wird, die steuerbegünstigte Zwecke im Sinne der §§ 51 bis 68 der Abgabenordnung verfolgt.
 
+Die Adoptionsvermittlung darf nicht Gegenstand eines steuerpflichtigen wirtschaftlichen Geschäftsbetriebs sein.
+
 (2) Zur Ausübung der internationalen Adoptionsvermittlung bedarf eine Adoptionsvermittlungsstelle im Sinne des § 2 Absatz 3 der besonderen Zulassung durch die zentrale Adoptionsstelle des Landesjugendamtes, in deren Bereich die Adoptionsvermittlungsstelle ihren Sitz hat. Die Zulassung wird für die Vermittlung von Kindern aus einem oder mehreren bestimmten ausländischen Staaten (Heimatstaaten) erteilt. Die Zulassung berechtigt dazu, die Bezeichnung „anerkannte Auslandsvermittlungsstelle“ zu führen; ohne die Zulassung darf diese Bezeichnung nicht geführt werden. Die Zulassung kann erteilt werden, wenn der Nachweis erbracht wird, dass die Stelle die Anerkennungsvoraussetzungen nach Absatz 1 in dem für die Arbeit auf dem Gebiet der internationalen Adoption erforderlichen besonderen Maße erfüllt; sie ist zu versagen, wenn ihr überwiegende Belange der Zusammenarbeit mit dem betreffenden Heimatstaat entgegenstehen. Die zentrale Adoptionsstelle des Landesjugendamtes und die Bundeszentralstelle unterrichten einander über Erkenntnisse, die die in Absatz 1 genannten Verhältnisse der anerkannten Auslandsvermittlungsstelle betreffen.
 
 (3) Die Anerkennung nach Absatz 1 oder die Zulassung nach Absatz 2 sind zurückzunehmen, wenn die Voraussetzungen für ihre Erteilung nicht vorgelegen haben. Sie sind zu widerrufen, wenn die Voraussetzungen nachträglich weggefallen sind. Nebenbestimmungen zu einer Anerkennung oder Zulassung sowie die Folgen des Verstoßes gegen eine Auflage unterliegen den allgemeinen Vorschriften.
@@ -125,6 +133,8 @@ Ein internationales Adoptionsverfahren ist untersagt, wenn es ohne die Vermittlu
 1. kann die zentrale Adoptionsstelle des Landesjugendamtes Auskünfte, Einsicht in Unterlagen sowie die Vorlage von Nachweisen verlangen;
 
 2. dürfen die mit der Prüfung beauftragten Bediensteten Grundstücke und Geschäftsräume innerhalb der üblichen Geschäftszeiten betreten; das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 des Grundgesetzes) wird insoweit eingeschränkt.
+
+Die Adoptionsvermittlungsstelle (§ 2 Absatz 3, § 2a Absatz 4 Nummer 2) informiert die zentrale Adoptionsstelle des Landesjugendamtes, in deren Bereich die Adoptionsvermittlungsstelle ihren Sitz hat, unverzüglich, sobald ihr Anhaltspunkte dafür vorliegen, dass sie nicht mehr in der Lage sein wird, ihre Aufgaben ordnungsgemäß zu erfüllen. Dies ist insbesondere dann anzunehmen, wenn sie die Voraussetzungen des § 3 und des Absatzes 1 Satz 1 Nummer 2 nicht mehr erfüllt.
 
 (5) Widerspruch und Anfechtungsklage gegen Verfügungen der zentralen Adoptionsstelle des Landesjugendamtes haben keine aufschiebende Wirkung.
 
@@ -206,6 +216,8 @@ Ein internationales Adoptionsverfahren ist untersagt, wenn es ohne die Vermittlu
 
 3. die Bereitschaft der Adoptionsbewerber, sich auf die besonderen Bedürfnisse des Kindes auf Grund seiner Herkunft und auf Grund des Wechsels des Kulturkreises einzulassen.
 
+Hält die von den Adoptionsbewerbern benannte Adoptionsvermittlungsstelle (§ 2a Absatz 4) die länderspezifische Eignung der Adoptionsbewerber für gegeben, so ergänzt sie den Bericht zur Eignungsprüfung um das Ergebnis ihrer länderspezifischen Eignungsprüfung. Das Ergebnis der länderspezifischen Eignungsprüfung ist den Adoptionsbewerbern mitzuteilen. Der Bericht, der die Eignung positiv feststellt, darf den Adoptionsbewerbern nicht ausgehändigt werden.
+
 (3) Ist das Ergebnis der Eignungsprüfung und der länderspezifischen Eignungsprüfung positiv festgestellt, so leitet die von den Adoptionsbewerbern benannte Adoptionsvermittlungsstelle (§ 2a Absatz 4) den Bericht über das Ergebnis der Fachstelle des Heimatstaats des Kindes zu.
 
 ### § 7d — Bescheinigung für im Ausland lebende Adoptionsbewerber
@@ -227,6 +239,8 @@ Den Adoptionsbewerbern obliegt es, die erforderlichen Angaben zu machen und geei
 3. die länderspezifische Eignungsprüfung (§ 7c Absatz 1 und 2),
 
 4. die Prüfung nach § 7d Absatz 1.
+
+Die Vorschriften des Dritten Abschnitts des Dritten Titels des Ersten Buches Sozialgesetzbuch gelten entsprechend.
 
 ### § 8 — Beginn der Adoptionspflege
 
@@ -287,6 +301,8 @@ Das Kind darf erst dann zur Eingewöhnung bei den Adoptionsbewerbern in Pflege g
 1. während eines in der Vereinbarung festzulegenden Zeitraums nach der Adoption die Entwicklung des Kindes beobachtet und
 
 2. der zuständigen Stelle im Heimatstaat über die Entwicklung berichtet.
+
+Mit Zustimmung einer anderen Adoptionsvermittlungsstelle (§ 2 Absatz 1 und 3, § 2a Absatz 4) kann vereinbart werden, dass diese Stelle die Aufgabe nach Satz 1 Nummer 1 wahrnimmt und die Ergebnisse an die in Satz 1 genannte Adoptionsvermittlungsstelle weiterleitet. Im Fall der Schließung einer Adoptionsvermittlungsstelle (§ 2a Absatz 4 Nummer 2) gilt § 4a Absatz 3.
 
 ### § 9a — Verpflichtende Beratung bei Stiefkindadoption
 
@@ -362,6 +378,8 @@ Die Jugendämter haben die Wahrnehmung der Aufgaben nach den §§ 7, 7a, 7b, 8a,
 
 6. für die Durchführung bestimmter wissenschaftlicher Vorhaben zur Erforschung möglicher politisch motivierter Adoptionsvermittlung in der DDR.
 
+In den Fällen des Satzes 1 Nummer 6 dürfen die betroffenen Personen nicht kontaktiert werden. Die Vorschriften über die internationale Rechtshilfe bleiben unberührt.
+
 (2) Die Bundeszentralstelle übermittelt den zuständigen Stellen auf deren Ersuchen die zu den in Absatz 1 genannten Zwecken erforderlichen personenbezogenen Daten. In dem Ersuchen ist anzugeben, zu welchem Zweck die Daten benötigt werden.
 
 (3) Die ersuchende Stelle trägt die Verantwortung für die Zulässigkeit der Übermittlung. Die Bundeszentralstelle prüft nur, ob das Übermittlungsersuchen im Rahmen der Aufgaben der ersuchenden Stelle liegt, es sei denn, dass ein besonderer Anlass zur Prüfung der Zulässigkeit der Übermittlung besteht.
@@ -406,6 +424,8 @@ Ersatzmutter ist eine Frau, die auf Grund einer Vereinbarung bereit ist,
 
 2. einen nicht von ihr stammenden Embryo auf sich übertragen zu lassen oder sonst auszutragen
 
+und das Kind nach der Geburt Dritten zur Adoption oder zur sonstigen Aufnahme auf Dauer zu überlassen.
+
 ### § 13b — Ersatzmuttervermittlung
 
 Ersatzmuttervermittlung ist das Zusammenführen von Personen, die das aus einer Ersatzmutterschaft entstandene Kind annehmen oder in sonstiger Weise auf Dauer bei sich aufnehmen wollen (Bestelleltern), mit einer Frau, die zur Übernahme einer Ersatzmutterschaft bereit ist. Ersatzmuttervermittlung ist auch der Nachweis der Gelegenheit zu einer in § 13a bezeichneten Vereinbarung.
@@ -426,13 +446,25 @@ Es ist untersagt, Ersatzmütter oder Bestelleltern durch öffentliche Erklärung
 
 1. entgegen § 5 Absatz 1 oder 3 Satz 1 eine Vermittlungstätigkeit ausübt oder
 
-2. entgegen § 6 Absatz 1 Satz 1, auch in Verbindung mit Absatz 2 oder 3, oder § 13d durch öffentliche Erklärungen a)Kinder zur Adoption oder Adoptionsbewerber,b)Kinder oder Dritte zu den in § 5 Absatz 3 Satz 1 genannten Zwecken oderc)Ersatzmütter oder Bestellelternsucht oder anbietet. Kinder zur Adoption oder Adoptionsbewerber, Kinder oder Dritte zu den in § 5 Absatz 3 Satz 1 genannten Zwecken oder Ersatzmütter oder Bestelleltern
+2. entgegen § 6 Absatz 1 Satz 1, auch in Verbindung mit Absatz 2 oder 3, oder § 13d durch öffentliche Erklärungen
+
+a) Kinder zur Adoption oder Adoptionsbewerber,
+
+b) Kinder oder Dritte zu den in § 5 Absatz 3 Satz 1 genannten Zwecken oder
+
+c) Ersatzmütter oder Bestelleltern
+
+sucht oder anbietet.
 
 (2) Ordnungswidrig handelt auch, wer
 
 1. entgegen § 5 Absatz 1 oder 3 Satz 1 eine Vermittlungstätigkeit ausübt und dadurch bewirkt, dass das Kind in den Geltungsbereich dieses Gesetzes oder aus dem Geltungsbereich dieses Gesetzes verbracht wird, oder
 
-2. gewerbs- oder geschäftsmäßig a)entgegen § 5 Absatz 2 Nummer 1 eine Schwangere zu der Weggabe ihres Kindes bestimmt oderb)entgegen § 5 Absatz 2 Nummer 2 einer Schwangeren zu der Weggabe ihres Kindes Hilfe leistet. entgegen § 5 Absatz 2 Nummer 1 eine Schwangere zu der Weggabe ihres Kindes bestimmt oder entgegen § 5 Absatz 2 Nummer 2 einer Schwangeren zu der Weggabe ihres Kindes Hilfe leistet.
+2. gewerbs- oder geschäftsmäßig
+
+a) entgegen § 5 Absatz 2 Nummer 1 eine Schwangere zu der Weggabe ihres Kindes bestimmt oder
+
+b) entgegen § 5 Absatz 2 Nummer 2 einer Schwangeren zu der Weggabe ihres Kindes Hilfe leistet.
 
 (3) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 mit einer Geldbuße bis zu fünftausend Euro, in den Fällen des Absatzes 2 mit einer Geldbuße bis zu dreißigtausend Euro geahndet werden.
 

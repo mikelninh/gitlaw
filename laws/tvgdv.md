@@ -2,7 +2,8 @@
 
 **Abkürzung:** TVGDV
 **Ausfertigungsdatum:** 1970-02-20
-**Stand:** Neufassung vom 16.1.1989 I 76;
+**Stand:** Zuletzt geändert durch Art. 1 V v. 25.6.2021 I 2146
+**Hinweis:** Neufassung vom 16.1.1989 I 76;; Änderung durch Art. 15 Abs. 11 G v. 3.7.2026 I Nr. 199 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 
 ---
 
@@ -26,8 +27,7 @@ Das Bundesministerium für Arbeit und Soziales errichtet den in § 5 des Tarifve
 
 (3) Nimmt ein Mitglied mittels Video- oder Telefonkonferenz an der Beratung des Tarifausschusses teil, so übermittelt das Bundesministerium für Arbeit und Soziales ihm den Beschluss auf elektronischem Wege in Textform im Rahmen der Beratung des Tarifausschusses. Das Mitglied bestätigt die Beschlussfassung abweichend von Absatz 2 Satz 1 auf elektronischem Wege in Textform vor Abschluss der Beratung.
 
-## Zweiter Abschnitt: Allgemeinverbindlicherklärung
-und Aufhebung der Allgemeinverbindlichkeit
+## Zweiter Abschnitt: Allgemeinverbindlicherklärung und Aufhebung der Allgemeinverbindlichkeit
 
 ### § 4
 
@@ -49,13 +49,15 @@ Ist ein Antrag auf Allgemeinverbindlicherklärung bekanntgemacht worden, so kön
 
 ### § 6a
 
-(1) Das Bundesministerium für Arbeit und Soziales kann eine Teilnahme der in § 5 Absatz 2 des Tarifvertragsgesetzes Genannten, der Antragsteller, der Mitglieder des Tarifausschusses und weiterer Personen an der Verhandlung mittels Video- oder Telefonkonferenz vorsehen, wenn Das Bundesministerium für Arbeit und Soziales kann die Teilnahme einer Person mittels Video- oder Telefonkonferenz auch auf deren Vorschlag hin zulassen. Der Vorschlag muss dem Bundesministerium für Arbeit und Soziales in der Regel spätestens zwei Werktage vor der Verhandlung mitgeteilt werden.
+(1) Das Bundesministerium für Arbeit und Soziales kann eine Teilnahme der in § 5 Absatz 2 des Tarifvertragsgesetzes Genannten, der Antragsteller, der Mitglieder des Tarifausschusses und weiterer Personen an der Verhandlung mittels Video- oder Telefonkonferenz vorsehen, wenn
 
-1.
+1. die jeweilige Person einwilligt und
 
-2.
+2. die Teilnahme mittels Video- oder Telefonkonferenz für die Durchführung des Verfahrens zweckdienlich ist.
 
-(2) Sofern der Deutsche Bundestag nach § 5 Absatz 1 Satz 1 des Infektionsschutzgesetzes eine epidemische Lage von nationaler Tragweite festgestellt hat, kann das Bundesministerium für Arbeit und Soziales die in Absatz 1 Satz 1 Genannten mit Ausnahme der Mitglieder des Tarifausschusses auf eine Teilnahme an der Verhandlung mittels Video- oder Telefonkonferenz verweisen. Macht das Bundesministerium für Arbeit und Soziales von dieser Möglichkeit Gebrauch, so hat es darauf in der Bekanntmachung nach § 6 Absatz 1 Satz 1 hinzuweisen. In dieser Bekanntmachung fordert das Bundesministerium für Arbeit und Soziales dazu auf, sich spätestens zwei Werktage vor dem Tag, an dem die Verhandlung stattfindet, mit den für die Teilnahme erforderlichen Kontaktdaten anzumelden.
+Das Bundesministerium für Arbeit und Soziales kann die Teilnahme einer Person mittels Video- oder Telefonkonferenz auch auf deren Vorschlag hin zulassen. Der Vorschlag muss dem Bundesministerium für Arbeit und Soziales in der Regel spätestens zwei Werktage vor der Verhandlung mitgeteilt werden.
+
+(2) Sofern der Deutsche Bundestag nach § 5 Absatz 1 Satz 1 des Infektionsschutzgesetzes eine epidemische Lage von nationaler Tragweite festgestellt hat, kann das Bundesministerium für Arbeit und Soziales die in Absatz 1 Satz 1 Genannten mit Ausnahme der Mitglieder des Tarifausschusses auf eine Teilnahme an der Verhandlung mittels Video- oder Telefonkonferenz verweisen. Macht das Bundesministerium für Arbeit und Soziales von dieser Möglichkeit Gebrauch, so hat es darauf in der Bekanntmachung nach § 6 Absatz 1 Satz 1 hinzuweisen. In dieser Bekanntmachung fordert das Bundesministerium für Arbeit und Soziales dazu auf, sich spätestens zwei Werktage vor dem Tag, an dem die Verhandlung stattfindet, mit den für die Teilnahme erforderlichen Kontaktdaten anzumelden.
 
 (3) Das Bundesministerium für Arbeit und Soziales teilt den betreffenden Personen rechtzeitig vor Beginn der Verhandlung mit, dass ihre Teilnahme mittels Video- oder Telefonkonferenz erfolgt. Die betreffenden Personen versichern vor Beginn der Verhandlung in Textform, dass sie nicht angemeldeten Personen keinen Zugang zur Video- oder Telefonkonferenz verschaffen und keine technischen Aufzeichnungen der Verhandlung vornehmen.
 
@@ -85,8 +87,7 @@ Die Allgemeinverbindlicherklärung, die Rücknahme oder Ablehnung des Antrages a
 
 Das Bundesministerium für Arbeit und Soziales kann der obersten Arbeitsbehörde eines Landes für dessen Bereich das Recht zur Allgemeinverbindlicherklärung oder zur Aufhebung der Allgemeinverbindlichkeit eines Tarifvertrages mit regional begrenztem Geltungsbereich übertragen. Die Vorschriften der §§ 1 bis 11 gelten sinngemäß.
 
-## Dritter Abschnitt: Aufhebung von Tarifordnungen
-und Anordnungen
+## Dritter Abschnitt: Aufhebung von Tarifordnungen und Anordnungen
 
 ### § 13
 
@@ -96,7 +97,7 @@ Das Bundesministerium für Arbeit und Soziales soll vor der Aufhebung einer Tari
 
 ### § 14
 
-(1) Beim Bundesministerium für Arbeit und Soziales kann ein Tarifarchiv auch in elektronischer Form geführt werden. Die Pflicht zur Übersendung von Tarifverträgen ist auch erfüllt, wenn ein Tarifvertrag als elektronisches Dokument eingereicht wird. Dem elektronischen Dokument ist eine Erklärung beizufügen, dass das elektronisch eingereichte Dokument mit der Urschrift des Tarifvertrages oder seinen Änderungen übereinstimmt, und die Erklärung ist mit einer qualifizierten elektronischen Signatur zu versehen oder mittels Versandart nach § 5 Absatz 5 des De-Mail-Gesetzes zu übersenden. In Schriftform vorliegende Tarifverträge werden seitens des Bundesministeriums für Arbeit und Soziales in eine elektronische, im Volltext durchsuchbare Form umgewandelt.
+(1) Beim Bundesministerium für Arbeit und Soziales kann ein Tarifarchiv auch in elektronischer Form geführt werden. Die Pflicht zur Übersendung von Tarifverträgen ist auch erfüllt, wenn ein Tarifvertrag als elektronisches Dokument eingereicht wird. Dem elektronischen Dokument ist eine Erklärung beizufügen, dass das elektronisch eingereichte Dokument mit der Urschrift des Tarifvertrages oder seinen Änderungen übereinstimmt, und die Erklärung ist mit einer qualifizierten elektronischen Signatur zu versehen. In Schriftform vorliegende Tarifverträge werden seitens des Bundesministeriums für Arbeit und Soziales in eine elektronische, im Volltext durchsuchbare Form umgewandelt.
 
 (2) Bei der Eintragung des Abschlusses von Tarifverträgen in das Tarifregister werden die Tarifverträge durch die Angabe der Tarifvertragsparteien, des Geltungsbereichs sowie des Zeitpunktes ihres Abschlusses und ihres Inkrafttretens bezeichnet.
 

@@ -36,10 +36,7 @@ Auf Grund des § 12a Abs. 1 Satz 1 des Gesetzes über die Kontrolle von Kriegswa
 
 (2) Der Meldepflicht unterliegen auch nicht zusammengebaute oder zerlegte Kriegswaffen nach Absatz 1. Werden Kriegswaffenteile nach und nach ein- oder ausgeführt, unterliegt die Gesamtwaffe der Meldepflicht, wenn das letzte Teil ein- oder ausgeführt wird.
 
-### § 3 — Meldepflichten nach § 7 des Ausführungsgesetzes zum Übereinkommen
-über das Verbot des Einsatzes, der Lagerung, der Herstellung und der
-Weitergabe von Antipersonenminen und über deren Vernichtung
-vom 3. Dezember 1997
+### § 3 — Meldepflichten nach § 7 des Ausführungsgesetzes zum Übereinkommen über das Verbot des Einsatzes, der Lagerung, der Herstellung und der Weitergabe von Antipersonenminen und über deren Vernichtung vom 3. Dezember 1997
 
 (1) Unternehmen oder Privatpersonen, die Antipersonenminen im Sinne von Absatz 2 in ihrem Eigentum oder Besitz haben oder in sonstiger Weise die tatsächliche Gewalt über sie ausüben, haben dem Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA) Meldungen abzugeben über
 

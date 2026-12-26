@@ -3,6 +3,7 @@
 **Abkürzung:** GDBNDVerfSchVDV
 **Ausfertigungsdatum:** 2018-09-21
 **Stand:** Zuletzt geändert durch Art. 2 Abs. 22 V v. 11.3.2026 I Nr. 67
+**Status:** Seit 2026-10-01 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

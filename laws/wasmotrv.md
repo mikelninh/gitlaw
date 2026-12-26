@@ -1,5 +1,4 @@
-# Verordnung über das Fahren mit Wassermotorrädern auf den
-Binnenschiffahrtsstraßen
+# Verordnung über das Fahren mit Wassermotorrädern auf den Binnenschiffahrtsstraßen
 
 **Abkürzung:** WasMotRV
 **Ausfertigungsdatum:** 1995-05-31
@@ -21,13 +20,31 @@ Auf Grund
 
 Im Sinne dieser Verordnung sind
 
-1. Binnenschiffahrtsstraßen: die Bundeswasserstraßen Rhein, Mosel und Donau sowie diejenigen Bundeswasserstraßen, auf denen die Binnenschiffahrtsstraßen-Ordnung gilt,
+1. Binnenschiffahrtsstraßen:
 
-2. Verkehrsordnungen: a)Binnenschifffahrtsstraßen-OrdnungBinnenschifffahrtsstraßen-Ordnung (Anlage zu § 1 Absatz 1 der Verordnung zur Einführung der Binnenschifffahrtsstraßen-Ordnung vom 16. Dezember 2011 (BGBl. 2012 I S. 2)) in der jeweils geltenden und anzuwendenden Fassung,b)RheinschifffahrtspolizeiverordnungRheinschifffahrtspolizeiverordnung (Anlage zu Artikel 1 Absatz 1 der Verordnung zur Einführung der Rheinschifffahrtspolizeiverordnung vom 19. Dezember 1994 (BGBl. 1994 II S. 3816)), die zuletzt durch Beschluss vom 27. Mai 2011 (BGBl. 2011 II S. 1300) geändert worden ist, in der jeweils geltenden und anzuwenden Fassung,c)MoselschifffahrtspolizeiverordnungMoselschifffahrtspolizeiverordnung (Anlage zu Artikel 1 Absatz 1 der Verordnung zur Einführung der Moselschifffahrtspolizeiverordnung vom 3. September 1997 (BGBl. 1997 II S. 1670)), die zuletzt durch Beschluss vom 3. Dezember 2010 (BGBl. 2011 II S. 1318) geändert worden ist, in der jeweils geltenden und anzuwendenden Fassung. Binnenschifffahrtsstraßen-Ordnung Binnenschifffahrtsstraßen-Ordnung (Anlage zu § 1 Absatz 1 der Verordnung zur Einführung der Binnenschifffahrtsstraßen-Ordnung vom 16. Dezember 2011 (BGBl. 2012 I S. 2)) in der jeweils geltenden und anzuwendenden Fassung, Rheinschifffahrtspolizeiverordnung Rheinschifffahrtspolizeiverordnung (Anlage zu Artikel 1 Absatz 1 der Verordnung zur Einführung der Rheinschifffahrtspolizeiverordnung vom 19. Dezember 1994 (BGBl. 1994 II S. 3816)), die zuletzt durch Beschluss vom 27. Mai 2011 (BGBl. 2011 II S. 1300) geändert worden ist, in der jeweils geltenden und anzuwenden Fassung, Moselschifffahrtspolizeiverordnung Moselschifffahrtspolizeiverordnung (Anlage zu Artikel 1 Absatz 1 der Verordnung zur Einführung der Moselschifffahrtspolizeiverordnung vom 3. September 1997 (BGBl. 1997 II S. 1670)), die zuletzt durch Beschluss vom 3. Dezember 2010 (BGBl. 2011 II S. 1318) geändert worden ist, in der jeweils geltenden und anzuwendenden Fassung. in ihrer jeweils geltenden Fassung,
+die Bundeswasserstraßen Rhein, Mosel und Donau sowie diejenigen Bundeswasserstraßen, auf denen die Binnenschiffahrtsstraßen-Ordnung gilt,
 
-3. Wassermotorräder: Kleinfahrzeuge, die als Personal Water Craft wie "Wasserbob", "Wasserscooter", "Jetbike" oder "Jetski" bezeichnet werden, und sonstige gleichartige Fahrzeuge,
+2. Verkehrsordnungen:
 
-4. Wanderfahrt:eine Fahrt mit einem festen Ausgangspunkt und einem festen Zielpunkt, bei der die einzelnen Wegpunkte des Streckenverlaufs nicht mehr als zweimal passiert werden.
+a) Binnenschifffahrtsstraßen-Ordnung
+
+Binnenschifffahrtsstraßen-Ordnung (Anlage zu § 1 Absatz 1 der Verordnung zur Einführung der Binnenschifffahrtsstraßen-Ordnung vom 16. Dezember 2011 (BGBl. 2012 I S. 2)) in der jeweils geltenden und anzuwendenden Fassung,
+
+b) Rheinschifffahrtspolizeiverordnung
+
+Rheinschifffahrtspolizeiverordnung (Anlage zu Artikel 1 Absatz 1 der Verordnung zur Einführung der Rheinschifffahrtspolizeiverordnung vom 19. Dezember 1994 (BGBl. 1994 II S. 3816)), die zuletzt durch Beschluss vom 27. Mai 2011 (BGBl. 2011 II S. 1300) geändert worden ist, in der jeweils geltenden und anzuwenden Fassung,
+
+c) Moselschifffahrtspolizeiverordnung
+
+Moselschifffahrtspolizeiverordnung (Anlage zu Artikel 1 Absatz 1 der Verordnung zur Einführung der Moselschifffahrtspolizeiverordnung vom 3. September 1997 (BGBl. 1997 II S. 1670)), die zuletzt durch Beschluss vom 3. Dezember 2010 (BGBl. 2011 II S. 1318) geändert worden ist, in der jeweils geltenden und anzuwendenden Fassung.
+
+in ihrer jeweils geltenden Fassung,
+
+3. Wassermotorräder:
+
+Kleinfahrzeuge, die als Personal Water Craft wie "Wasserbob", "Wasserscooter", "Jetbike" oder "Jetski" bezeichnet werden, und sonstige gleichartige Fahrzeuge,
+
+4. Wanderfahrt: eine Fahrt mit einem festen Ausgangspunkt und einem festen Zielpunkt, bei der die einzelnen Wegpunkte des Streckenverlaufs nicht mehr als zweimal passiert werden.
 
 ### § 2 — Sonstige anwendbare Vorschriften
 
@@ -41,6 +58,8 @@ Sofern in dieser Verordnung nichts Abweichendes bestimmt ist, gelten für das Fa
 
 4. die Wasserskiverordnung vom 17. Januar 1990 (BGBl. I S. 107), zuletzt geändert durch Artikel 10 der Verordnung vom 18. Dezember 2002 (BGBl. I S. 4580),
 
+in ihrer jeweils geltenden Fassung.
+
 ### § 3 — Wassermotorradfahren
 
 (1) Auf den Binnenschiffahrtsstraßen (§ 1 Nr. 1) ist das Fahren mit Wassermotorrädern außerhalb der durch das Tafelzeichen E.22 der Anlage 7 der Anlage zu Artikel 1 der Verordnung zur Einführung der Rheinschiffahrtspolizeiverordnung vom 19. Dezember 1994 (BGBl. II S. 3816) freigegebenen Wasserflächen verboten. Satz 1 gilt nicht für
@@ -50,6 +69,14 @@ Sofern in dieser Verordnung nichts Abweichendes bestimmt ist, gelten für das Fa
 2. den Einsatz als ziehendes Fahrzeug im Sinne des § 3 Abs. 3 Satz 2 der Wasserskiverordnung auf den durch das Tafelzeichen E.17 (§ 1 Abs. 1 Satz 1 Nr. 1 der Wasserskiverordnung) freigegebenen Strecken und Wasserflächen,
 
 3. Einsätze mit Dienstfahrzeugen der als gemeinnützig anerkannten Körperschaften und Diensteinsätze mit Dienstfahrzeugen des öffentlichen Dienstes.
+
+Satz 2 Nummer 1 gilt nur, wenn
+
+a) ein klar erkennbarer Geradeauskurs eingehalten wird,
+
+b) eine Wanderfahrt mit demselben oder weit überwiegenden Streckenverlauf der vorangegangenen Wanderfahrt mehr als eine Stunde nach Beendigung der vorangegangenen Wanderfahrt durchgeführt wird.
+
+Bei Einsätzen im Sinne des Satzes 2 Nummer 3 ist § 6 Absatz 1 Satz 1 nicht anzuwenden.
 
 (2) In den Fällen des Absatzes 1 Satz 2 und 3 darf durch die Fahrweise des Wassermotorrads kein anderer gefährdet oder mehr als nach den Umständen unvermeidbar behindert oder belästigt werden.
 
@@ -73,6 +100,8 @@ Wassermotorräder dürfen nur auf befestigten Zugängen, wie Slipanlagen oder Ra
 
 2. wenn Fahrzeugführer und Begleitpersonen Schwimmhilfen tragen, die mindestens den Anforderungen nach DIN EN 393/A1, Ausgabe Juni 1998, oder DIN EN ISO 12402-5, Ausgabe Dezember 2006, entsprechen oder in anderer Weise einen Auftrieb von mindestens 50 Newton gewährleisten.
 
+Die in Satz 2 Nummer 2 genannten DIN-Normen sind beim Deutschen Patent- und Markenamt in München archivmäßig gesichert niedergelegt und durch das Deutsche Institut für Normung, Burggrafenstraße 6, 10787 Berlin, zu beziehen.
+
 (2) Der Eigentümer eines Wassermotorrades darf weder anordnen noch zulassen, daß das Wassermotorrad unter Verletzung der in Absatz 1 genannten Verpflichtungen geführt wird.
 
 > (+++ § 6 Abs. 1 Satz 1: Zur Nichtanwendung vgl. § 3 Abs. 1 +++)
@@ -89,7 +118,15 @@ Die Generaldirektion Wasserstraßen und Schifffahrt wird ermächtigt, durch Rech
 
 Ordnungswidrig im Sinne des § 7 Abs. 1 des Binnenschiffahrtsaufgabengesetzes handelt, wer vorsätzlich oder fahrlässig
 
-1. als Führer eines Wassermotorradesa)entgegen § 3 Abs. 1 Satz 1 außerhalb der freigegebenen Wasserflächen fährt, b)entgegen § 3 Abs. 2 andere gefährdet oder mehr als nach den Umständen unvermeidbar behindert oder belästigt, c)entgegen § 4 Abs. 1 Satz 2 andere gefährdet oder die übrige Schiffahrt behindert oder andere Fahrzeuge, Ufer- oder Regelungsbauwerke, schwimmende oder feste Anlagen, Schiffahrtszeichen oder Ufervegetation beschädigt oder d)entgegen § 5 oder § 6 Abs. 1 ein Wassermotorrad zu Wasser läßt, aus dem Wasser herausnimmt oder führt oder entgegen § 3 Abs. 1 Satz 1 außerhalb der freigegebenen Wasserflächen fährt, entgegen § 3 Abs. 2 andere gefährdet oder mehr als nach den Umständen unvermeidbar behindert oder belästigt, entgegen § 4 Abs. 1 Satz 2 andere gefährdet oder die übrige Schiffahrt behindert oder andere Fahrzeuge, Ufer- oder Regelungsbauwerke, schwimmende oder feste Anlagen, Schiffahrtszeichen oder Ufervegetation beschädigt oder entgegen § 5 oder § 6 Abs. 1 ein Wassermotorrad zu Wasser läßt, aus dem Wasser herausnimmt oder führt oder
+1. als Führer eines Wassermotorrades
+
+a) entgegen § 3 Abs. 1 Satz 1 außerhalb der freigegebenen Wasserflächen fährt,
+
+b) entgegen § 3 Abs. 2 andere gefährdet oder mehr als nach den Umständen unvermeidbar behindert oder belästigt,
+
+c) entgegen § 4 Abs. 1 Satz 2 andere gefährdet oder die übrige Schiffahrt behindert oder andere Fahrzeuge, Ufer- oder Regelungsbauwerke, schwimmende oder feste Anlagen, Schiffahrtszeichen oder Ufervegetation beschädigt oder
+
+d) entgegen § 5 oder § 6 Abs. 1 ein Wassermotorrad zu Wasser läßt, aus dem Wasser herausnimmt oder führt oder
 
 2. als Eigentümer eines Wassermotorrades entgegen § 6 Abs. 2 anordnet oder zuläßt, daß der Fahrzeugführer ein Wassermotorrad führt.
 

@@ -2,7 +2,8 @@
 
 **Abkürzung:** StrRehaG
 **Ausfertigungsdatum:** 1992-10-29
-**Stand:** Neugefasst durch Bek. v. 17.12.1999 I 2664;
+**Stand:** zuletzt geändert durch Art. 3 G v. 25.2.2025 I Nr. 63
+**Hinweis:** Neugefasst durch Bek. v. 17.12.1999 I 2664;
 
 ---
 
@@ -12,7 +13,25 @@
 
 (1) Die strafrechtliche Entscheidung eines staatlichen deutschen Gerichts in dem in Artikel 3 des Einigungsvertrages genannten Gebiet (Beitrittsgebiet) aus der Zeit vom 8. Mai 1945 bis zum 2. Oktober 1990 ist auf Antrag für rechtsstaatswidrig zu erklären und aufzuheben (Rehabilitierung), soweit sie mit wesentlichen Grundsätzen einer freiheitlichen rechtsstaatlichen Ordnung unvereinbar ist, insbesondere weil
 
-1. die Entscheidung politischer Verfolgung gedient hat; dies gilt in der Regel für Verurteilungen nach folgenden Vorschriften:a)Landesverräterische Nachrichtenübermittlung (§ 99 des Strafgesetzbuches der Deutschen Demokratischen Republik vom 12. Januar 1968 in der Fassung der Bekanntmachung vom 14. Dezember 1988, GBl. 1989 I Nr. 3 S. 33);b)Staatsfeindlicher Menschenhandel (§ 105 des Strafgesetzbuches der Deutschen Demokratischen Republik vom 12. Januar 1968 in der Fassung der Bekanntmachung vom 14. Dezember 1988, GBl. 1989 I Nr. 3 S. 33);c)Staatsfeindliche Hetze (§ 106 Abs. 1 Nr. 1 bis 4, Abs. 2 und 3 des Strafgesetzbuches der Deutschen Demokratischen Republik vom 12. Januar 1968 in der Fassung der Bekanntmachung vom 14. Dezember 1988, GBl. 1989 I Nr. 3 S. 33);d)Ungesetzliche Verbindungsaufnahme (§ 219 des Strafgesetzbuches der Deutschen Demokratischen Republik vom 12. Januar 1968 in der Fassung der Bekanntmachung vom 14. Dezember 1988, GBl. 1989 I Nr. 3 S. 33);e)Ungesetzlicher Grenzübertritt (§ 213 Abs. 1, 2, 3 Satz 2 Nr. 3 bis 6, oder Abs. 4 des Strafgesetzbuches der Deutschen Demokratischen Republik vom 12. Januar 1968 in der Fassung der Bekanntmachung vom 14. Dezember 1988, GBl. 1989 I Nr. 3 S. 33);f)Boykotthetze gemäß Artikel 6 Abs. 2 der Verfassung der Deutschen Demokratischen Republik vom 7. Oktober 1949 (GBl. I Nr. 1 S. 5);g)Wehrdienstentziehung und Wehrdienstverweigerung (§ 256 des Strafgesetzbuches der Deutschen Demokratischen Republik vom 12. Januar 1968 in der Fassung der Bekanntmachung vom 14. Dezember 1988, GBl. 1989 I Nr. 3 S. 33) oder § 43 des Gesetzes über den Wehrdienst in der Deutschen Demokratischen Republik vom 25. März 1982 (GBl. I Nr. 12 S. 221);h)nach Vorschriften, die den unter den Buchstaben a bis g genannten Vorschriften inhaltlich entsprechen, sowiei)Hochverrat, Spionage, Anwerbenlassen zum Zwecke der Spionage, Landesverräterische Agententätigkeit, Staatsverbrechen, die gegen einen verbündeten Staat gerichtet sind, Unterlassung der Anzeige einer dieser Straftaten, Geheimnisverrat (§§ 96, 97, 98, 100, 108, 225 Abs. 1 Nr. 2 in Verbindung mit diesen Vorschriften, §§ 245 oder 246 des Strafgesetzbuches der Deutschen Demokratischen Republik vom 12. Januar 1968 in der Fassung der Bekanntmachung vom 14. Dezember 1988, GBl. 1989 I Nr. 3 S. 33) oder nach inhaltlich entsprechenden Vorschriften, wenn die Tat für die Bundesrepublik Deutschland, einen mit ihr verbündeten Staat oder für eine Organisation begangen worden sein soll, die den Grundsätzen einer freiheitlichen rechtsstaatlichen Ordnung verpflichtet ist, oder Landesverräterische Nachrichtenübermittlung (§ 99 des Strafgesetzbuches der Deutschen Demokratischen Republik vom 12. Januar 1968 in der Fassung der Bekanntmachung vom 14. Dezember 1988, GBl. 1989 I Nr. 3 S. 33); Staatsfeindlicher Menschenhandel (§ 105 des Strafgesetzbuches der Deutschen Demokratischen Republik vom 12. Januar 1968 in der Fassung der Bekanntmachung vom 14. Dezember 1988, GBl. 1989 I Nr. 3 S. 33); Staatsfeindliche Hetze (§ 106 Abs. 1 Nr. 1 bis 4, Abs. 2 und 3 des Strafgesetzbuches der Deutschen Demokratischen Republik vom 12. Januar 1968 in der Fassung der Bekanntmachung vom 14. Dezember 1988, GBl. 1989 I Nr. 3 S. 33); Ungesetzliche Verbindungsaufnahme (§ 219 des Strafgesetzbuches der Deutschen Demokratischen Republik vom 12. Januar 1968 in der Fassung der Bekanntmachung vom 14. Dezember 1988, GBl. 1989 I Nr. 3 S. 33); Ungesetzlicher Grenzübertritt (§ 213 Abs. 1, 2, 3 Satz 2 Nr. 3 bis 6, oder Abs. 4 des Strafgesetzbuches der Deutschen Demokratischen Republik vom 12. Januar 1968 in der Fassung der Bekanntmachung vom 14. Dezember 1988, GBl. 1989 I Nr. 3 S. 33); Boykotthetze gemäß Artikel 6 Abs. 2 der Verfassung der Deutschen Demokratischen Republik vom 7. Oktober 1949 (GBl. I Nr. 1 S. 5); Wehrdienstentziehung und Wehrdienstverweigerung (§ 256 des Strafgesetzbuches der Deutschen Demokratischen Republik vom 12. Januar 1968 in der Fassung der Bekanntmachung vom 14. Dezember 1988, GBl. 1989 I Nr. 3 S. 33) oder § 43 des Gesetzes über den Wehrdienst in der Deutschen Demokratischen Republik vom 25. März 1982 (GBl. I Nr. 12 S. 221); nach Vorschriften, die den unter den Buchstaben a bis g genannten Vorschriften inhaltlich entsprechen, sowie Hochverrat, Spionage, Anwerbenlassen zum Zwecke der Spionage, Landesverräterische Agententätigkeit, Staatsverbrechen, die gegen einen verbündeten Staat gerichtet sind, Unterlassung der Anzeige einer dieser Straftaten, Geheimnisverrat (§§ 96, 97, 98, 100, 108, 225 Abs. 1 Nr. 2 in Verbindung mit diesen Vorschriften, §§ 245 oder 246 des Strafgesetzbuches der Deutschen Demokratischen Republik vom 12. Januar 1968 in der Fassung der Bekanntmachung vom 14. Dezember 1988, GBl. 1989 I Nr. 3 S. 33) oder nach inhaltlich entsprechenden Vorschriften, wenn die Tat für die Bundesrepublik Deutschland, einen mit ihr verbündeten Staat oder für eine Organisation begangen worden sein soll, die den Grundsätzen einer freiheitlichen rechtsstaatlichen Ordnung verpflichtet ist, oder
+1. die Entscheidung politischer Verfolgung gedient hat; dies gilt in der Regel für Verurteilungen nach folgenden Vorschriften:
+
+a) Landesverräterische Nachrichtenübermittlung (§ 99 des Strafgesetzbuches der Deutschen Demokratischen Republik vom 12. Januar 1968 in der Fassung der Bekanntmachung vom 14. Dezember 1988, GBl. 1989 I Nr. 3 S. 33);
+
+b) Staatsfeindlicher Menschenhandel (§ 105 des Strafgesetzbuches der Deutschen Demokratischen Republik vom 12. Januar 1968 in der Fassung der Bekanntmachung vom 14. Dezember 1988, GBl. 1989 I Nr. 3 S. 33);
+
+c) Staatsfeindliche Hetze (§ 106 Abs. 1 Nr. 1 bis 4, Abs. 2 und 3 des Strafgesetzbuches der Deutschen Demokratischen Republik vom 12. Januar 1968 in der Fassung der Bekanntmachung vom 14. Dezember 1988, GBl. 1989 I Nr. 3 S. 33);
+
+d) Ungesetzliche Verbindungsaufnahme (§ 219 des Strafgesetzbuches der Deutschen Demokratischen Republik vom 12. Januar 1968 in der Fassung der Bekanntmachung vom 14. Dezember 1988, GBl. 1989 I Nr. 3 S. 33);
+
+e) Ungesetzlicher Grenzübertritt (§ 213 Abs. 1, 2, 3 Satz 2 Nr. 3 bis 6, oder Abs. 4 des Strafgesetzbuches der Deutschen Demokratischen Republik vom 12. Januar 1968 in der Fassung der Bekanntmachung vom 14. Dezember 1988, GBl. 1989 I Nr. 3 S. 33);
+
+f) Boykotthetze gemäß Artikel 6 Abs. 2 der Verfassung der Deutschen Demokratischen Republik vom 7. Oktober 1949 (GBl. I Nr. 1 S. 5);
+
+g) Wehrdienstentziehung und Wehrdienstverweigerung (§ 256 des Strafgesetzbuches der Deutschen Demokratischen Republik vom 12. Januar 1968 in der Fassung der Bekanntmachung vom 14. Dezember 1988, GBl. 1989 I Nr. 3 S. 33) oder § 43 des Gesetzes über den Wehrdienst in der Deutschen Demokratischen Republik vom 25. März 1982 (GBl. I Nr. 12 S. 221);
+
+h) nach Vorschriften, die den unter den Buchstaben a bis g genannten Vorschriften inhaltlich entsprechen, sowie
+
+i) Hochverrat, Spionage, Anwerbenlassen zum Zwecke der Spionage, Landesverräterische Agententätigkeit, Staatsverbrechen, die gegen einen verbündeten Staat gerichtet sind, Unterlassung der Anzeige einer dieser Straftaten, Geheimnisverrat (§§ 96, 97, 98, 100, 108, 225 Abs. 1 Nr. 2 in Verbindung mit diesen Vorschriften, §§ 245 oder 246 des Strafgesetzbuches der Deutschen Demokratischen Republik vom 12. Januar 1968 in der Fassung der Bekanntmachung vom 14. Dezember 1988, GBl. 1989 I Nr. 3 S. 33) oder nach inhaltlich entsprechenden Vorschriften, wenn die Tat für die Bundesrepublik Deutschland, einen mit ihr verbündeten Staat oder für eine Organisation begangen worden sein soll, die den Grundsätzen einer freiheitlichen rechtsstaatlichen Ordnung verpflichtet ist, oder
 
 2. die angeordneten Rechtsfolgen in grobem Missverhältnis zu der zu Grunde liegenden Tat stehen.
 
@@ -76,6 +95,8 @@
 
 3. von der Staatsanwaltschaft, jedoch nicht, soweit der unmittelbar in seinen Rechten Betroffene widersprochen hat,
 
+gestellt werden.
+
 (2) Der Antrag kann bei jedem Gericht schriftlich oder zu Protokoll der Geschäftsstelle erklärt werden. Der Antrag ist zu begründen.
 
 (3) Der Antrag kann auf bestimmte Beschwerdepunkte beschränkt werden.
@@ -90,8 +111,7 @@
 
 (2) Hat sich der Gerichtsbezirk nach Erlass der angegriffenen Entscheidung geändert, bleibt das Gericht örtlich zuständig, das zum Zeitpunkt des Ergehens der angegriffenen Entscheidung nach Absatz 1 zuständig gewesen wäre.
 
-### § 9 — Besetzung der Rehabilitierungssenate oder
-Rehabilitierungskammern
+### § 9 — Besetzung der Rehabilitierungssenate oder Rehabilitierungskammern
 
 (1) Das Bezirksgericht entscheidet durch Rehabilitierungssenate, das Landgericht durch Rehabilitierungskammern, die jeweils mit drei Berufsrichtern besetzt sind.
 
@@ -147,7 +167,13 @@ Rehabilitierungskammern
 
 1. einem Rehabilitierungsantrag stattgegeben worden ist und kein Verfahrensbeteiligter dem Antrag widersprochen hat,
 
-2. das Gericht einstimmig und auf Antrag der Staatsanwaltschaft, der zu begründen ist,a)entschieden hat, dass die Rechtsfolgen der angegriffenen Entscheidung nicht in grobem Missverhältnis zu der zu Grunde liegenden Tat stehen, oder b)einen Antrag nach § 1 Abs. 6 als unzulässig verworfen hat. entschieden hat, dass die Rechtsfolgen der angegriffenen Entscheidung nicht in grobem Missverhältnis zu der zu Grunde liegenden Tat stehen, oder einen Antrag nach § 1 Abs. 6 als unzulässig verworfen hat.
+2. das Gericht einstimmig und auf Antrag der Staatsanwaltschaft, der zu begründen ist,
+
+a) entschieden hat, dass die Rechtsfolgen der angegriffenen Entscheidung nicht in grobem Missverhältnis zu der zu Grunde liegenden Tat stehen, oder
+
+b) einen Antrag nach § 1 Abs. 6 als unzulässig verworfen hat.
+
+Satz 1 Nr. 2 gilt nicht, soweit die erfolgreiche Anfechtung zur Verkürzung einer noch zu vollstreckenden Freiheitsstrafe führen würde.
 
 (3) Über die Beschwerde entscheidet das Bezirksgericht oder das Oberlandesgericht, in dessen Bezirk die Landesregierung ihren Sitz hat, in Berlin das Kammergericht. Das Beschwerdegericht entscheidet durch besondere Beschwerdesenate für Rehabilitierungssachen. § 9 gilt entsprechend.
 
@@ -163,8 +189,7 @@ Rehabilitierungskammern
 
 (4) Für die notwendigen Auslagen des Antragstellers im Beschwerdeverfahren gilt § 473 Abs. 1 bis 4 der Strafprozessordnung entsprechend.
 
-### § 15 — Anwendbarkeit des Gerichtsverfassungsgesetzes und der
-Strafprozessordnung
+### § 15 — Anwendbarkeit des Gerichtsverfassungsgesetzes und der Strafprozessordnung
 
 Soweit in diesem Gesetz nichts anderes bestimmt ist, gelten die Vorschriften des Gerichtsverfassungsgesetzes und der Strafprozessordnung entsprechend.
 
@@ -260,6 +285,8 @@ Der Bund trägt 65 vom Hundert der Ausgaben, die den Ländern durch Leistungen n
 
 4. Leistungen der Sozialen Entschädigung in entsprechender Anwendung des Vierzehnten Buches Sozialgesetzbuch.
 
+§ 21 Absatz 3 dieses Gesetzes und § 148 des Vierzehnten Buches Sozialgesetzbuch sind entsprechend anzuwenden.
+
 (2) Ist ein Todesurteil infolge einer strafrechtlichen Entscheidung nach § 1 am Betroffenen vollstreckt worden, gilt Absatz 1 entsprechend.
 
 ### § 23 — Zusammentreffen von Ansprüchen
@@ -290,6 +317,8 @@ Der Bund trägt 65 vom Hundert der Ausgaben, die den Ländern durch Leistungen n
 
 2. weil sie im Zusammenhang mit der Errichtung oder Aufrechterhaltung der kommunistischen Gewaltherrschaft im Beitrittsgebiet dort ohne Verurteilung durch ein deutsches Gericht oder ohne eine der in § 1 Abs. 5 genannten strafrechtlichen Maßnahmen in Gewahrsam genommen oder in Gewahrsam gehalten wurden.
 
+Für die Gewährung der Leistungen nach den §§ 17, 17a und 19 an Berechtigte nach Satz 1 sind ausschließlich die in § 10 Abs. 2 des Häftlingshilfegesetzes bestimmten Stellen zuständig. Über Streitigkeiten bei der Anwendung der Sätze 1 und 2 entscheidet das Verwaltungsgericht.
+
 (3) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates den Zeitpunkt und die Reihenfolge der Gewährung der Leistung, auf die nach Absatz 2 ein Anspruch besteht, nach den Gesichtspunkten der sozialen Dringlichkeit zu bestimmen.
 
 (4) Für die Gewährung von Leistungen nach den §§ 21 und 22 sind die nach Landesrecht zur Durchführung des Vierzehnten Buches Sozialgesetzbuch bestimmten Behörden zuständig. Das Verfahren für die Gewährung von Leistungen nach den §§ 21 und 22 richtet sich nach dem Ersten und Zehnten Buch Sozialgesetzbuch; die §§ 115 bis 119 des Vierzehnten Buches Sozialgesetzbuch gelten entsprechend.
@@ -300,8 +329,7 @@ Der Bund trägt 65 vom Hundert der Ausgaben, die den Ländern durch Leistungen n
 
 Personenbezogene Daten aus einem strafrechtlichen Rehabilitierungsverfahren dürfen auch für andere Verfahren zur Rehabilitierung, Wiedergutmachung oder Gewährung von Leistungen nach dem Häftlingshilfegesetz soweit erforderlich verarbeitet werden.
 
-## Abschnitt 4: Überleitungs- und
-Schlussvorschriften
+## Abschnitt 4: Überleitungs- und Schlussvorschriften
 
 ### § 26 — Übergangsvorschrift
 

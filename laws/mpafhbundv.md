@@ -58,6 +58,8 @@ Studien- und Prüfungsleistungen, die an anderen staatlichen oder staatlich aner
 
 4. „Finanzielles Verwaltungshandeln – Public Finance“.
 
+Das Modul „Masterarbeit“ besteht aus der Masterarbeit und ihrer mündlichen Verteidigung.
+
 (3) Wahlmodule werden nach dem ermittelten Bedarf der Dienstbehörden angeboten. Aus diesem Angebot haben die Studierenden in Abstimmung mit ihrer Dienstbehörde vier Module zu belegen.
 
 (4) Der Studienverlauf, die Inhalte der Module und die Zahl der zu erwerbenden Leistungspunkte richten sich nach dem für den jeweiligen Jahrgang geltenden Modulhandbuch für das Masterstudium „Master of Public Administration“. Das Modulhandbuch wird auf der Internetseite der Hochschule veröffentlicht.
@@ -132,6 +134,8 @@ Für die Organisation und Durchführung der Masterprüfung richtet die Hochschul
 
 6. Sprachprüfungen.
 
+Eine Modulprüfung kann aus mehreren Prüfungsteilen bestehen. Die zulässigen Prüfungsformen sind im Modulhandbuch festzulegen. Spätestens zu Beginn eines Moduls werden den Studierenden die Prüfungstermine und die Prüfungsformen durch das Prüfungsamt bekannt gegeben.
+
 ### § 13 — Masterarbeit
 
 (1) Durch die Masterarbeit sollen die Studierenden nachweisen, dass sie fähig sind, innerhalb einer vorgegebenen Frist eine für die Studienziele relevante Problemstellung mit wissenschaftlichen Methoden selbständig zu bearbeiten. Die Bearbeitungszeit beträgt vier Monate. § 5 Absatz 2 gilt entsprechend.
@@ -161,6 +165,27 @@ Für die Organisation und Durchführung der Masterprüfung richtet die Hochschul
 ### § 15 — Bewertung der Prüfungen
 
 (1) Prüfungen werden mit Rangpunkten und Noten, Prüfungsteile werden nur mit Rangpunkten bewertet.
+
+(2) Die Rangpunkte und Noten werden dem prozentualen Anteil der erreichten Punktzahl an der erreichbaren Punktzahl wie folgt zugeordnet:
+
+| Prozentualer Anteil der erreichten Punktzahl an der erreichbaren Punktzahl | Rangpunkte | Note |
+| --- | --- | --- |
+| 100,00 bis 93,70 | 15 | sehr gut |
+| 93,69 bis 87,50 | 14 |  |
+| 87,49 bis 83,40 | 13 | gut |
+| 83,39 bis 79,20 | 12 |  |
+| 79,19 bis 75,00 | 11 |  |
+| 74,99 bis 70,90 | 10 | befriedigend |
+| 70,89 bis 66,70 | 9 |  |
+| 66,69 bis 62,50 | 8 |  |
+| 62,49 bis 58,40 | 7 | ausreichend |
+| 58,39 bis 54,20 | 6 |  |
+| 54,19 bis 50,00 | 5 |  |
+| 49,99 bis 41,70 | 4 | nicht ausreichend |
+| 41,69 bis 33,40 | 3 |  |
+| 33,39 bis 25,00 | 2 |  |
+| 24,99 bis 12,50 | 1 |  |
+| 12,49 bis 0,00 | 0 |  |
 
 (3) Rangpunkte werden auf zwei Nachkommastellen ohne Auf- oder Abrundung vergeben. Werden Prüfungen oder Prüfungsteile von zwei Prüfenden bewertet, wird bei abweichenden Bewertungen das arithmetische Mittel gebildet.
 

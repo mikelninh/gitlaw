@@ -2,7 +2,8 @@
 
 **Abkürzung:** BauSparkG
 **Ausfertigungsdatum:** 1972-11-16
-**Stand:** Neugefasst durch Bek. v. 15.2.1991 I 454;
+**Stand:** zuletzt geändert durch Art. 11 G v. 25.3.2019 I 357
+**Hinweis:** Neugefasst durch Bek. v. 15.2.1991 I 454;
 
 ---
 
@@ -27,6 +28,8 @@
 6. die Ablösung von Verbindlichkeiten, die zur Durchführung von Maßnahmen nach den Nummern 1 bis 5 eingegangen worden sind,
 
 7. die Ablösung von Verbindlichkeiten, die auf einem überwiegend Wohnzwecken dienenden Grundstück ruhen.
+
+Als wohnungswirtschaftliche Maßnahmen gelten die Ablösung von Verbindlichkeiten, die zur Leistung von Bauspareinlagen eingegangen worden sind, sowie gewerbliche Bauvorhaben und der Erwerb gewerblicher Bauwerke, wenn sie dazu bestimmt sind, zur Versorgung von Wohngebieten beizutragen.
 
 (4) Die kollektiv bedingte Zinsspanne ist der Quotient aus dem kollektiv bedingten Zinsüberschuss und dem Jahresdurchschnittsbestand an Bauspareinlagen. Der kollektiv bedingte Zinsüberschuss ist die Summe der Erträge aus Bauspardarlehen und der nicht in Bauspardarlehen angelegten Bauspareinlagen abzüglich des Zinsaufwands für Bauspareinlagen.
 
@@ -59,6 +62,8 @@
 6. über den für den regelmäßigen und nachhaltigen Betrieb des Bauspargeschäfts erforderlichen organisatorischen Aufbau verfügt und
 
 7. eine nachhaltige Vertriebstätigkeit sowie deren Kontrolle und Steuerung dauerhaft gewährleistet erscheinen lässt, um durch den ausreichenden Abschluss neuer Bausparverträge (Neugeschäft) eine gleichmäßige und möglichst kurze Wartezeit sicherstellen zu können.
+
+Das Vorliegen dieser Voraussetzungen ist im Erlaubnisantrag darzulegen.
 
 (2) Private Bausparkassen dürfen nur in der Rechtsform der Aktiengesellschaft betrieben werden. Die Rechtsform der öffentlich-rechtlichen Bausparkassen wird von den Ländern bestimmt.
 
@@ -102,6 +107,8 @@ Verträge und Absprachen, durch die die Leitung einer Bausparkasse ganz oder tei
 
 6. die aktuellen Forderungen aus Bauspardarlehen samt ihrer Besicherung
 
+zu berichten (kollektiver Lagebericht). Die Bausparkasse hat im Rahmen des kollektiven Lageberichts gesondert zur Erfüllbarkeit von längerfristigen Verbindlichkeiten Stellung zu nehmen. Der kollektive Lagebericht hat insbesondere Fortschreibungen über die erwartete Entwicklung des Bauspargeschäfts sowie Prognosen weiterer, im Zusammenhang mit dem Bauspargeschäft stehender betriebswirtschaftlicher Größen zu enthalten.
+
 (6) Liegen nach den Ergebnissen der von den Bausparkassen nach den Regelungen des § 8 Absatz 4 zu verwendenden bauspartechnischen Simulationsmodelle die Voraussetzungen des § 2 Absatz 1 Nummer 3 in Verbindung mit § 5 Absatz 4 nicht vor, so hat die Bausparkasse dies unverzüglich der Bundesanstalt anzuzeigen. Die Bausparkasse hat der Bundesanstalt zudem auf Anforderung aktuelle Ergebnisse eines bausparspezifischen Simulationsmodells vorzulegen, sofern dies zur Erfüllung der Aufgaben der Bundesanstalt erforderlich ist.
 
 ### § 4 — Zulässige Geschäfte
@@ -116,7 +123,15 @@ Verträge und Absprachen, durch die die Leitung einer Bausparkasse ganz oder tei
 
 4. nach Maßgabe des Absatzes 2 Gewährleistungen für Gelddarlehen Dritter übernehmen, welche die Bausparkasse selbst zu geben befugt wäre und die in der in § 7 vorgeschriebenen Weise gesichert sind;
 
-5. zur Gewährung von Bauspardarlehen und von Darlehen nach den Nummern 1 und 2, zur Erfüllung von Verpflichtungen aus Verträgen nach § 1 Abs. 2 Satz 2 sowie zur Beschaffung der darüber hinaus für den Geschäftsbetrieb erforderlichen Mittela)fremde Gelder von Kreditinstituten und sonstigen Kapitalsammelstellen aufnehmen,b)fremde Gelder von sonstigen Gläubigern entgegennehmen,c)vorbehaltlich einer Erlaubnis nach § 2 Absatz 1 Satz 1 des Pfandbriefgesetzes Hypothekenpfandbriefe im Sinne des § 1 Absatz 1 Satz 2 Nummer 1 des Pfandbriefgesetzes nach den Bestimmungen des Pfandbriefgesetzes ausgeben,d)sonstige Schuldverschreibungen ausgeben; fremde Gelder von Kreditinstituten und sonstigen Kapitalsammelstellen aufnehmen, fremde Gelder von sonstigen Gläubigern entgegennehmen, vorbehaltlich einer Erlaubnis nach § 2 Absatz 1 Satz 1 des Pfandbriefgesetzes Hypothekenpfandbriefe im Sinne des § 1 Absatz 1 Satz 2 Nummer 1 des Pfandbriefgesetzes nach den Bestimmungen des Pfandbriefgesetzes ausgeben, sonstige Schuldverschreibungen ausgeben;
+5. zur Gewährung von Bauspardarlehen und von Darlehen nach den Nummern 1 und 2, zur Erfüllung von Verpflichtungen aus Verträgen nach § 1 Abs. 2 Satz 2 sowie zur Beschaffung der darüber hinaus für den Geschäftsbetrieb erforderlichen Mittel
+
+a) fremde Gelder von Kreditinstituten und sonstigen Kapitalsammelstellen aufnehmen,
+
+b) fremde Gelder von sonstigen Gläubigern entgegennehmen,
+
+c) vorbehaltlich einer Erlaubnis nach § 2 Absatz 1 Satz 1 des Pfandbriefgesetzes Hypothekenpfandbriefe im Sinne des § 1 Absatz 1 Satz 2 Nummer 1 des Pfandbriefgesetzes nach den Bestimmungen des Pfandbriefgesetzes ausgeben,
+
+d) sonstige Schuldverschreibungen ausgeben;
 
 6. sich an Unternehmen beteiligen, wenn die Beteiligungen dazu dienen, die nach § 1 betriebenen Geschäfte zu fördern, und die Haftung der Bausparkasse aus den Beteiligungen durch die Rechtsform des Unternehmens beschränkt ist, mit der Maßgabe, daß die einzelne Beteiligung insgesamt den dritten Teil des Kapitals (Nennkapital, Summe der Kapitalanteile) des Unternehmens nicht übersteigen darf. Eine höhere Beteiligung ist zulässig, sofern der Geschäftszweck des Unternehmens gesetzlich oder satzungsmäßig im wesentlichen auf solche Geschäfte ausgerichtet ist, welche die Bausparkasse selbst betreiben darf; der Gesamtbetrag dieser Beteiligungen darf zwanzig vom Hundert des haftenden Eigenkapitals der Bausparkasse nicht übersteigen; die Regelungen des Absatzes 3 Satz 1 Nummer 8, Satz 2 und 3 bleiben hiervon unberührt;
 
@@ -142,13 +157,35 @@ Verträge und Absprachen, durch die die Leitung einer Bausparkasse ganz oder tei
 
 4. Schuldbuchforderungen, unverzinslichen Schatzanweisungen und Schatzwechseln des Bundes, seiner Sondervermögen und der Länder sowie vergleichbaren Schuldtiteln der Europäischen Union, ihrer Mitgliedstaaten oder anderer Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum sowie der Schweiz,
 
-5. Schuldverschreibungen, a)die von einer der in Nummer 4 bezeichneten Stellen ausgegeben wurden,b)für deren Verzinsung und Rückzahlung eine der in Nummer 4 bezeichneten Stellen die Gewährleistung übernommen hat oderc)die zum Handel an einem organisierten Markt nach § 2 Absatz 11 des Wertpapierhandelsgesetzes zugelassen sind und bei denen die Erfüllung der Leistungspflichten aus der Schuldverschreibung während der gesamten Laufzeit gewährleistet erscheint, die von einer der in Nummer 4 bezeichneten Stellen ausgegeben wurden, für deren Verzinsung und Rückzahlung eine der in Nummer 4 bezeichneten Stellen die Gewährleistung übernommen hat oder die zum Handel an einem organisierten Markt nach § 2 Absatz 11 des Wertpapierhandelsgesetzes zugelassen sind und bei denen die Erfüllung der Leistungspflichten aus der Schuldverschreibung während der gesamten Laufzeit gewährleistet erscheint,
+5. Schuldverschreibungen,
 
-6. Forderungen aus Gelddarlehen, über die ein Schuldschein ausgestellt wurde, sofern diese Forderungen nach dem Erwerb durch die Bausparkasse mindestens zweimal abgetreten werden können und das Darlehen gewährt wurde, a)einer der in Nummer 4 bezeichneten Stellen, einer anderen regionalen oder lokalen Gebietskörperschaft im Sinne des Artikels 115 der Verordnung (EU) Nr. 575/2013 eines Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz,b)geeigneten sonstigen Körperschaften oder Anstalten des öffentlichen Rechts im Inland oder in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweiz,c)Unternehmen, die Wertpapiere ausgegeben haben, die zum Handel an einem organisierten Markt nach § 2 Absatz 11 des Wertpapierhandelsgesetzes zugelassen sind, oderd)gegen Übernahme der Gewährleistung für die Verzinsung und Rückzahlung durch eine der in Nummer 4 bezeichneten Stellen;der Gesamtbetrag dieser Forderungen der Bausparkasse darf ihr haftendes Eigenkapital nicht übersteigen; einer der in Nummer 4 bezeichneten Stellen, einer anderen regionalen oder lokalen Gebietskörperschaft im Sinne des Artikels 115 der Verordnung (EU) Nr. 575/2013 eines Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz, geeigneten sonstigen Körperschaften oder Anstalten des öffentlichen Rechts im Inland oder in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweiz, Unternehmen, die Wertpapiere ausgegeben haben, die zum Handel an einem organisierten Markt nach § 2 Absatz 11 des Wertpapierhandelsgesetzes zugelassen sind, oder gegen Übernahme der Gewährleistung für die Verzinsung und Rückzahlung durch eine der in Nummer 4 bezeichneten Stellen;
+a) die von einer der in Nummer 4 bezeichneten Stellen ausgegeben wurden,
+
+b) für deren Verzinsung und Rückzahlung eine der in Nummer 4 bezeichneten Stellen die Gewährleistung übernommen hat oder
+
+c) die zum Handel an einem organisierten Markt nach § 2 Absatz 11 des Wertpapierhandelsgesetzes zugelassen sind und bei denen die Erfüllung der Leistungspflichten aus der Schuldverschreibung während der gesamten Laufzeit gewährleistet erscheint,
+
+6. Forderungen aus Gelddarlehen, über die ein Schuldschein ausgestellt wurde, sofern diese Forderungen nach dem Erwerb durch die Bausparkasse mindestens zweimal abgetreten werden können und das Darlehen gewährt wurde,
+
+a) einer der in Nummer 4 bezeichneten Stellen, einer anderen regionalen oder lokalen Gebietskörperschaft im Sinne des Artikels 115 der Verordnung (EU) Nr. 575/2013 eines Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz,
+
+b) geeigneten sonstigen Körperschaften oder Anstalten des öffentlichen Rechts im Inland oder in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweiz,
+
+c) Unternehmen, die Wertpapiere ausgegeben haben, die zum Handel an einem organisierten Markt nach § 2 Absatz 11 des Wertpapierhandelsgesetzes zugelassen sind, oder
+
+d) gegen Übernahme der Gewährleistung für die Verzinsung und Rückzahlung durch eine der in Nummer 4 bezeichneten Stellen;
+
+der Gesamtbetrag dieser Forderungen der Bausparkasse darf ihr haftendes Eigenkapital nicht übersteigen;
 
 7. Investmentanteilen an einem nach dem Grundsatz der Risikomischung angelegten Vermögen, die von einer Kapitalverwaltungsgesellschaft oder von einer ausländischen Investmentgesellschaft, die jeweils zum Schutz der Anteilinhaber einer besonderen öffentlichen Aufsicht unterliegt, ausgegeben wurden, wenn nach den Vertragsbedingungen oder der Satzung der Kapitalverwaltungsgesellschaft oder der Investmentgesellschaft das Vermögen nur in den Schuldtiteln nach den Nummern 1 bis 6 und 8 sowie in Bankguthaben angelegt werden darf,
 
-8. Aktien, a)die voll eingezahlt sind undb)die zum Handel zugelassen oder an einem anderen organisierten Markt zugelassen oder in diesen einbezogen oder an einer Börse in einem Staat außerhalb des Europäischen Wirtschaftsraums zum Handel zugelassen oder dort an einem anderen organisierten Markt zugelassen oder in diesen einbezogen sind. die voll eingezahlt sind und die zum Handel zugelassen oder an einem anderen organisierten Markt zugelassen oder in diesen einbezogen oder an einer Börse in einem Staat außerhalb des Europäischen Wirtschaftsraums zum Handel zugelassen oder dort an einem anderen organisierten Markt zugelassen oder in diesen einbezogen sind.
+8. Aktien,
+
+a) die voll eingezahlt sind und
+
+b) die zum Handel zugelassen oder an einem anderen organisierten Markt zugelassen oder in diesen einbezogen oder an einer Börse in einem Staat außerhalb des Europäischen Wirtschaftsraums zum Handel zugelassen oder dort an einem anderen organisierten Markt zugelassen oder in diesen einbezogen sind.
+
+Die Anlagen nach Satz 1 Nummer 8 dürfen unter Berücksichtigung von Investmentanteilen nach Satz 1 Nummer 7 insgesamt 5 Prozent der Summe der Zuteilungsmasse gemäß § 1 Absatz 6 nicht übersteigen. Die Anlagen nach Satz 1 Nummer 8 bei demselben Unternehmen dürfen unter Berücksichtigung von Investmentanteilen nach Satz 1 Nummer 7 0,2 Prozent der Summe der Zuteilungsmasse gemäß § 1 Absatz 6 nicht übersteigen.
 
 (3a) Soweit eine Bausparkasse im Rahmen der betrieblichen Altersversorgung in zulässiger Art und Weise sowie in zulässigem Umfang zur Erfüllung von Ansprüchen aus betrieblicher Altersversorgung einem Dritten Vermögensgegenstände überlässt, die ausschließlich der Erfüllung von Verbindlichkeiten aus Altersversorgungsverpflichtungen dienen und dem Zugriff aller übrigen Gläubiger entzogen sind, unterliegt der Dritte bei der Anlage dieser Vermögensgegenstände nicht den Beschränkungen des Absatzes 3. Die Vermögensgegenstände sind unter Berücksichtigung der Art und Dauer der Altersversorgungsverpflichtungen so anzulegen, dass möglichst große Sicherheit und Rentabilität unter Wahrung angemessener Mischung und Streuung sowie der Liquidität zur Erfüllung der Verbindlichkeiten erreicht wird.
 
@@ -214,11 +251,23 @@ Verträge und Absprachen, durch die die Leitung einer Bausparkasse ganz oder tei
 
 2. mit Genehmigung der Bundesanstalt zur Gewährung von Darlehen nach § 4 Absatz 1 Nummer 1 und 2 verwenden, wenn die Bausparkasse auf Grund einer nachhaltig gesicherten Liquidität ihrer Zuteilungsmasse ohne die Zuführung von Eigenmitteln und Fremdmitteln und ohne die Mittel des Fonds zur bauspartechnischen Absicherung jederzeit in der Lage ist, Ansprüche auf Auszahlung der Bauspardarlehen und Bauspareinlagen zu befriedigen.
 
+Die Zuteilungsmasse ist mit dem Ziel gleichmäßiger, möglichst kurzer Wartezeiten einzusetzen. Die Bundesanstalt kann eine Genehmigung nach Satz 2 Nummer 2 jederzeit widerrufen, insbesondere wenn die Voraussetzungen des Satzes 2 Nummer 2 nicht mehr vorliegen.
+
 (2) Bausparkassen haben zur Wahrung der Belange der Bausparer einen Sonderposten „Fonds zur bauspartechnischen Absicherung“ zu bilden, der Folgendes absichert:
 
 1. die Gewährleistung gleichmäßiger, möglichst kurzer Wartezeiten und
 
 2. die für den nachhaltigen Betrieb des Bauspargeschäfts erforderliche kollektiv bedingte Zinsspanne.
+
+Hierzu müssen Überschüsse aus einer Anlage der Kollektivmittel dem Sonderposten zugeführt werden, und zwar in Höhe des Unterschiedsbetrages zwischen dem erzielten Ertrag aus der Anlage der Kollektivmittel und dem Zinsertrag, der sich bei Anlage der gesamten Kollektivmittel in Bauspardarlehen ergeben hätte (Mehrerträge). Der Sonderposten ist von der Bausparkasse gemäß Satz 1 zu verwenden. Darüber hinaus kann er mit Genehmigung der Bundesanstalt unter hinreichender Wahrung der Belange der Bausparer verwendet werden, wenn dies geeignet und erforderlich erscheint, um ein bausparspezifisches Risiko für den nachhaltigen Betrieb des Bauspargeschäfts zu beseitigen. Ein bausparspezifisches Risiko für den nachhaltigen Betrieb des Bauspargeschäfts kann insbesondere vorliegen, wenn
+
+1. die Wartezeiten unangemessen lang sind,
+
+2. die Zuteilung nicht gewährleistet erscheint oder
+
+3. die Erfüllung der von der Bausparkasse in den Bausparverträgen übernommenen Verpflichtungen nicht gewährleistet erscheint.
+
+Die Bausparkasse darf am Ende eines Geschäftsjahres diesen Sonderposten auflösen, soweit er zu diesem Zeitpunkt 3 Prozent der Bauspareinlagen übersteigt.
 
 (3) Forderungen aus Bauspardarlehen und die zu ihrer Sicherheit dienenden Grundpfandrechte und sonstigen Sicherheiten dürfen nur für das Bauspargeschäft und für das Geschäft mit Vorfinanzierungs- und Zwischenfinanzierungskrediten veräußert, beliehen oder verpfändet werden. Das Gleiche gilt für Forderungen aus Vorfinanzierungs- und Zwischenfinanzierungskrediten sowie sonstigen Baudarlehen für wohnungswirtschaftliche Maßnahmen und die zu ihrer Sicherheit dienenden Grundpfandrechte und sonstigen Sicherheiten. § 4 Absatz 1 Nummer 5 Buchstabe c bleibt hiervon unberührt.
 
@@ -249,6 +298,8 @@ Verträge und Absprachen, durch die die Leitung einer Bausparkasse ganz oder tei
 1. wegen der geringen Höhe des Darlehensbetrages eine Erklärung des Darlehensnehmers als ausreichend erscheint, in der er sich gegenüber der Bausparkasse verpflichtet, eine mögliche Sicherung durch Grundpfandrechte nicht durch eine Verpfändung des als Pfandobjekt in Betracht kommenden Gegenstandes für eine andere Verbindlichkeit oder durch seine Veräußerung zu verhindern oder
 
 2. eine Sicherung wegen der geringen Höhe des Darlehensbetrages nicht erforderlich erscheint.
+
+Wenn gesicherte Darlehen nach den Absätzen 1 bis 3 und Darlehen nach Nummer 1 oder 2 derselben Finanzierungsmaßnahme dienen sollen, so sind auch die Darlehen nach Nummer 1 oder Nummer 2 gemäß den Absätzen 1 bis 3 zu sichern.
 
 (5) Von einer Sicherung kann abgesehen werden bei der Gewährung von Darlehen an
 
@@ -302,13 +353,45 @@ Im Interesse der Erfüllung der Verpflichtungen der Bausparkassen gegenüber ihr
 
 6a. den Betrag, bis zu dem eine Bausparkasse im Einzelfall Darlehen ohne Sicherheit nach § 7 Absatz 4 Nummer 2 und Darlehen gegen Abgabe einer Verpflichtungserklärung nach § 7 Absatz 4 Nummer 1 gewähren darf, sowie den zulässigen Anteil solcher Darlehen am Gesamtbestand der Forderungen aus Darlehen einer Bausparkasse; der Anteil darf höchstens auf 30 Prozent festgesetzt werden;
 
-7. folgende Voraussetzungen und Anforderungen einschließlich der erforderlichen Begriffsbestimmungen: a)die näheren Voraussetzungen des § 5 Absatz 1 bis 3, insbesondere Festlegung von Mindestanforderungen an Bestimmungen in den Allgemeinen Geschäftsgrundsätzen und den Allgemeinen Bedingungen für Bausparverträge,b)die näheren Voraussetzungen des § 5 Absatz 4 und 5, etwa Bestimmungen zur tariflichen Zinsspanne,c)die Mindestvoraussetzungen für die Zuteilung zur Gewährleistung eines angemessenen individuellen Sparer-Kassen-Leistungsverhältnisses, insbesondere die Mindestansparung und die Bemessung einer Mindestbewertungszahl,d)die Voraussetzungen, unter denen die Bausparkasse ihre Zuteilungsvoraussetzungen anzupassen hat, sowiee)die Anforderungen an das individuelle Sparer-Kassen-Leistungsverhältnis, insbesondere die Festlegung von dessen Ober- und Untergrenzen; die näheren Voraussetzungen des § 5 Absatz 1 bis 3, insbesondere Festlegung von Mindestanforderungen an Bestimmungen in den Allgemeinen Geschäftsgrundsätzen und den Allgemeinen Bedingungen für Bausparverträge, die näheren Voraussetzungen des § 5 Absatz 4 und 5, etwa Bestimmungen zur tariflichen Zinsspanne, die Mindestvoraussetzungen für die Zuteilung zur Gewährleistung eines angemessenen individuellen Sparer-Kassen-Leistungsverhältnisses, insbesondere die Mindestansparung und die Bemessung einer Mindestbewertungszahl, die Voraussetzungen, unter denen die Bausparkasse ihre Zuteilungsvoraussetzungen anzupassen hat, sowie die Anforderungen an das individuelle Sparer-Kassen-Leistungsverhältnis, insbesondere die Festlegung von dessen Ober- und Untergrenzen;
+7. folgende Voraussetzungen und Anforderungen einschließlich der erforderlichen Begriffsbestimmungen:
+
+a) die näheren Voraussetzungen des § 5 Absatz 1 bis 3, insbesondere Festlegung von Mindestanforderungen an Bestimmungen in den Allgemeinen Geschäftsgrundsätzen und den Allgemeinen Bedingungen für Bausparverträge,
+
+b) die näheren Voraussetzungen des § 5 Absatz 4 und 5, etwa Bestimmungen zur tariflichen Zinsspanne,
+
+c) die Mindestvoraussetzungen für die Zuteilung zur Gewährleistung eines angemessenen individuellen Sparer-Kassen-Leistungsverhältnisses, insbesondere die Mindestansparung und die Bemessung einer Mindestbewertungszahl,
+
+d) die Voraussetzungen, unter denen die Bausparkasse ihre Zuteilungsvoraussetzungen anzupassen hat, sowie
+
+e) die Anforderungen an das individuelle Sparer-Kassen-Leistungsverhältnis, insbesondere die Festlegung von dessen Ober- und Untergrenzen;
 
 8. die Einzelheiten der Ermittlung der Mehrerträge nach § 6 Absatz 2 Satz 1 und 2 und ihrer Zuführung zum Sonderposten "Fonds zur bauspartechnischen Absicherung";
 
 9. die näheren Voraussetzungen, unter denen der Sonderposten „Fonds zur bauspartechnischen Absicherung“ gemäß § 6 Absatz 2 Satz 3 bis 5 verwendet werden kann, und wann dieser spätestens zu verwenden ist sowie die näheren Voraussetzungen, unter denen dieser Sonderposten nach § 6 Absatz 2 Satz 6 aufgelöst werden kann, und wann dieser spätestens aufzulösen ist;
 
-10. Verfahren und Methoden der Bausparkassen sowie die erforderlichen technischen Grundsätze der Bausparkassen, die zur Prüfung herangezogen werden können, ob a)im Sinne des § 5 Absatz 4 die Allgemeinen Geschäftsgrundsätze und die Allgemeinen Bedingungen für Bausparverträge die Erfüllbarkeit der von der Bausparkasse übernommenen Verpflichtungen dauerhaft gewährleistet erscheinen lassen und keine Bestimmungen vorsehen, die die Zuteilung unangemessen hinausschieben, zu unangemessen langen Vertragslaufzeiten führen oder sonstige Belange der Bausparer nicht ausreichend wahren würden,b)im Sinne des § 5 Absatz 5 Satz 1 zwischen Bauspartarifen eine weitgehende Ausgewogenheit gewährleistet ist,c)im Sinne des § 6 Absatz 1 Satz 2 Nummer 2 die Bausparkasse auf Grund einer nachhaltig gesicherten Liquidität ihrer Zuteilungsmasse ohne die Zuführung von Eigenmitteln und Fremdmitteln und ohne die Mittel des Fonds zur bauspartechnischen Absicherung jederzeit in der Lage ist, Ansprüche auf Auszahlung der Bauspardarlehen und Bauspareinlagen zu befriedigen,d)im Sinne des § 6 Absatz 2 Satz 4 die Belange der Bausparer hinreichend gewahrt werden,e)im Sinne des § 6 Absatz 2 Satz 4 ein bausparspezifisches Risiko für den nachhaltigen Betrieb des Bauspargeschäfts vorliegt,f)im Sinne des § 6 Absatz 2 Satz 5 Nummer 1 die Wartezeiten unangemessen lang sind,g)im Sinne des § 6 Absatz 2 Satz 5 Nummer 2 die Zuteilung nicht gewährleistet erscheint,h)im Sinne des § 6 Absatz 2 Satz 5 Nummer 3 die Erfüllung der von der Bausparkasse in den Bausparverträgen übernommenen Verpflichtungen nicht gewährleistet erscheint,i)im Sinne des § 9 Absatz 1 Satz 2 und § 14 Absatz 3 die Änderungen und Ergänzungen zur hinreichenden Wahrung der Belange der Bausparer erforderlich erscheinen,j)im Sinne des § 14 Absatz 1 Satz 4 durch die Übertragung die Belange der Bausparer der übertragenden oder der übernehmenden Bausparkasse gefährdet werden undk)im Sinne des § 16 Absatz 3 Satz 2 der Plan für eine geordnete Abwicklung unter Berücksichtigung der Belange der Bausparer keine Gewähr zu bieten scheint; im Sinne des § 5 Absatz 4 die Allgemeinen Geschäftsgrundsätze und die Allgemeinen Bedingungen für Bausparverträge die Erfüllbarkeit der von der Bausparkasse übernommenen Verpflichtungen dauerhaft gewährleistet erscheinen lassen und keine Bestimmungen vorsehen, die die Zuteilung unangemessen hinausschieben, zu unangemessen langen Vertragslaufzeiten führen oder sonstige Belange der Bausparer nicht ausreichend wahren würden, im Sinne des § 5 Absatz 5 Satz 1 zwischen Bauspartarifen eine weitgehende Ausgewogenheit gewährleistet ist, im Sinne des § 6 Absatz 1 Satz 2 Nummer 2 die Bausparkasse auf Grund einer nachhaltig gesicherten Liquidität ihrer Zuteilungsmasse ohne die Zuführung von Eigenmitteln und Fremdmitteln und ohne die Mittel des Fonds zur bauspartechnischen Absicherung jederzeit in der Lage ist, Ansprüche auf Auszahlung der Bauspardarlehen und Bauspareinlagen zu befriedigen, im Sinne des § 6 Absatz 2 Satz 4 die Belange der Bausparer hinreichend gewahrt werden, im Sinne des § 6 Absatz 2 Satz 4 ein bausparspezifisches Risiko für den nachhaltigen Betrieb des Bauspargeschäfts vorliegt, im Sinne des § 6 Absatz 2 Satz 5 Nummer 1 die Wartezeiten unangemessen lang sind, im Sinne des § 6 Absatz 2 Satz 5 Nummer 2 die Zuteilung nicht gewährleistet erscheint, im Sinne des § 6 Absatz 2 Satz 5 Nummer 3 die Erfüllung der von der Bausparkasse in den Bausparverträgen übernommenen Verpflichtungen nicht gewährleistet erscheint, im Sinne des § 9 Absatz 1 Satz 2 und § 14 Absatz 3 die Änderungen und Ergänzungen zur hinreichenden Wahrung der Belange der Bausparer erforderlich erscheinen, im Sinne des § 14 Absatz 1 Satz 4 durch die Übertragung die Belange der Bausparer der übertragenden oder der übernehmenden Bausparkasse gefährdet werden und im Sinne des § 16 Absatz 3 Satz 2 der Plan für eine geordnete Abwicklung unter Berücksichtigung der Belange der Bausparer keine Gewähr zu bieten scheint;
+10. Verfahren und Methoden der Bausparkassen sowie die erforderlichen technischen Grundsätze der Bausparkassen, die zur Prüfung herangezogen werden können, ob
+
+a) im Sinne des § 5 Absatz 4 die Allgemeinen Geschäftsgrundsätze und die Allgemeinen Bedingungen für Bausparverträge die Erfüllbarkeit der von der Bausparkasse übernommenen Verpflichtungen dauerhaft gewährleistet erscheinen lassen und keine Bestimmungen vorsehen, die die Zuteilung unangemessen hinausschieben, zu unangemessen langen Vertragslaufzeiten führen oder sonstige Belange der Bausparer nicht ausreichend wahren würden,
+
+b) im Sinne des § 5 Absatz 5 Satz 1 zwischen Bauspartarifen eine weitgehende Ausgewogenheit gewährleistet ist,
+
+c) im Sinne des § 6 Absatz 1 Satz 2 Nummer 2 die Bausparkasse auf Grund einer nachhaltig gesicherten Liquidität ihrer Zuteilungsmasse ohne die Zuführung von Eigenmitteln und Fremdmitteln und ohne die Mittel des Fonds zur bauspartechnischen Absicherung jederzeit in der Lage ist, Ansprüche auf Auszahlung der Bauspardarlehen und Bauspareinlagen zu befriedigen,
+
+d) im Sinne des § 6 Absatz 2 Satz 4 die Belange der Bausparer hinreichend gewahrt werden,
+
+e) im Sinne des § 6 Absatz 2 Satz 4 ein bausparspezifisches Risiko für den nachhaltigen Betrieb des Bauspargeschäfts vorliegt,
+
+f) im Sinne des § 6 Absatz 2 Satz 5 Nummer 1 die Wartezeiten unangemessen lang sind,
+
+g) im Sinne des § 6 Absatz 2 Satz 5 Nummer 2 die Zuteilung nicht gewährleistet erscheint,
+
+h) im Sinne des § 6 Absatz 2 Satz 5 Nummer 3 die Erfüllung der von der Bausparkasse in den Bausparverträgen übernommenen Verpflichtungen nicht gewährleistet erscheint,
+
+i) im Sinne des § 9 Absatz 1 Satz 2 und § 14 Absatz 3 die Änderungen und Ergänzungen zur hinreichenden Wahrung der Belange der Bausparer erforderlich erscheinen,
+
+j) im Sinne des § 14 Absatz 1 Satz 4 durch die Übertragung die Belange der Bausparer der übertragenden oder der übernehmenden Bausparkasse gefährdet werden und
+
+k) im Sinne des § 16 Absatz 3 Satz 2 der Plan für eine geordnete Abwicklung unter Berücksichtigung der Belange der Bausparer keine Gewähr zu bieten scheint;
 
 11. nähere Bestimmungen über Art, Umfang, Zeitpunkt und Form der Unterlagen und Informationen, die die Bausparkasse nach § 3 Absatz 4 dem Antrag beizufügen hat;
 
@@ -316,7 +399,13 @@ Im Interesse der Erfüllung der Verpflichtungen der Bausparkassen gegenüber ihr
 
 13. nähere Bestimmungen über die Anforderungen an ein bauspartechnisches Simulationsmodell nach § 8 Absatz 4 und dessen Anwendungsbereich sowie über Art, Umfang und Form der Ergebnisse eines bausparspezifischen Simulationsmodells und unbeschadet des § 3 Absatz 6 über den Zeitpunkt, zu dem diese Ergebnisse der Bundesanstalt vorzulegen sind;
 
-14. nähere Bestimmungen über a)den Gegenstand der nach § 8 Absatz 5 vorzunehmenden Prüfung sowie den Zeitpunkt ihrer Durchführung undb)den Inhalt der nach § 8 Absatz 5 zu erstellenden Prüfungsberichte und der Bestätigungsvermerke sowie über den Zeitpunkt, zu dem diese jeweils der Bundesanstalt einzureichen sind. den Gegenstand der nach § 8 Absatz 5 vorzunehmenden Prüfung sowie den Zeitpunkt ihrer Durchführung und den Inhalt der nach § 8 Absatz 5 zu erstellenden Prüfungsberichte und der Bestätigungsvermerke sowie über den Zeitpunkt, zu dem diese jeweils der Bundesanstalt einzureichen sind.
+14. nähere Bestimmungen über
+
+a) den Gegenstand der nach § 8 Absatz 5 vorzunehmenden Prüfung sowie den Zeitpunkt ihrer Durchführung und
+
+b) den Inhalt der nach § 8 Absatz 5 zu erstellenden Prüfungsberichte und der Bestätigungsvermerke sowie über den Zeitpunkt, zu dem diese jeweils der Bundesanstalt einzureichen sind.
+
+Der Bundesminister der Finanzen kann diese Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
 
 ### § 11 — Abberufung von Geschäftsleitern
 
@@ -343,6 +432,8 @@ Bei der Prüfung des Jahresabschlusses einer Bausparkasse hat der Prüfer auch f
 2. die Bausparkasse die in § 5 Abs. 2 Nr. 2 bezeichnete Bestimmung der Allgemeinen Geschäftsgrundsätze und die in § 5 Abs. 3 Nr. 5 bezeichnete Bestimmung der Allgemeinen Bedingungen für Bausparverträge eingehalten hat und
 
 3. die Vorschriften einer nach § 10 erlassenen Rechtsverordnung beachtet worden sind.
+
+Das Ergebnis ist in den Prüfungsbericht aufzunehmen.
 
 ### § 14 — Bestandsübertragung
 

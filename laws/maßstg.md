@@ -3,6 +3,7 @@
 **Abkürzung:** MaßstG
 **Ausfertigungsdatum:** 2001-09-09
 **Stand:** Zuletzt geändert durch Art. 3 G v. 17.12.2018 I 2522
+**Hinweis:** Mittelbare Änderung durch Art. 4 Nr. 1 G v. 17.12.2018 I 2522 ist berücksichtigt; Das G tritt gem. § 15 mit Ablauf des 31.12.2019 außer Kraft; § 15 aufgeh. durch Art. 1 Nr. 17 G v. 14.8.2017 I 3122 mWv 1.1.2020; Art. 1 Nr. 17 aufgeh. durch Art. 4 Nr. 1 G v. 17.12.2018 I 2522; § 15 aufgeh. durch Art. 3 G v. 17.12.2018 I 2522 mWv 21.12.2018; dadurch ist die Geltung dieses G über den 31.12.2019 hinaus verlängert worden
 
 ---
 

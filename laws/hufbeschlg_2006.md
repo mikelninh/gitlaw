@@ -20,9 +20,13 @@
 
 Im Sinne dieses Gesetzes sind
 
-1. Hufbeschlag: die Gesamtheit aller Verrichtungen an einem Huf zum Zweck des Schutzes, der Gesunderhaltung, der Korrektur oder der Behandlung;
+1. Hufbeschlag:
 
-2. Klauenbeschlag: die Gesamtheit aller Verrichtungen bei der Anbringung, Instandsetzung oder Entfernung eines Beschlages an der Klaue eines Tieres, wenn dieses Tier als Zug-, Last- oder Reittier verwendet werden soll.
+die Gesamtheit aller Verrichtungen an einem Huf zum Zweck des Schutzes, der Gesunderhaltung, der Korrektur oder der Behandlung;
+
+2. Klauenbeschlag:
+
+die Gesamtheit aller Verrichtungen bei der Anbringung, Instandsetzung oder Entfernung eines Beschlages an der Klaue eines Tieres, wenn dieses Tier als Zug-, Last- oder Reittier verwendet werden soll.
 
 ### § 3 — Hufbeschlagschmiede/Hufbeschlagschmiedinnen, Hufbeschlaglehrschmiede/Hufbeschlaglehrschmiedinnen
 
@@ -48,6 +52,8 @@ Im Sinne dieses Gesetzes sind
 
 4. die zur Ausübung des Berufes erforderliche Zuverlässigkeit
 
+nachweist.
+
 (2) Die Ausbildung zum Hufbeschlagschmied/zur Hufbeschlagschmiedin hat zum Ziel, die für die Ausübung einer sach-, fach- und tiergerechten Tätigkeit als Hufbeschlagschmied/Hufbeschlagschmiedin notwendigen Fertigkeiten, Kenntnisse und Fähigkeiten (berufliche Handlungsfähigkeit) unter Beachtung der Anforderungen und Belange der Tiergesundheit, des Tierschutzes und des Arbeits- und Unfallschutzes sowie des zeitgemäßen Standes der Technik zu erwerben. Die Ausbildung hat ferner den Erwerb der erforderlichen Berufserfahrungen zu ermöglichen.
 
 (3) Zur Vertiefung der theoretischen und praktischen Ausbildung finden Teile der Ausbildung an staatlich anerkannten Ausbildungsstätten (Hufbeschlagschulen) statt.
@@ -65,6 +71,8 @@ Im Sinne dieses Gesetzes sind
 4. die erforderlichen berufs- und arbeitspädagogischen Kenntnisse und
 
 5. eine erfolgreich bestandene Prüfung zum Hufbeschlaglehrschmied/zur Hufbeschlaglehrschmiedin
+
+nachweist.
 
 (2) Die Fortbildung zum Hufbeschlaglehrschmied/zur Hufbeschlaglehrschmiedin hat zum Ziel, Hufbeschlagschmiede/Hufbeschlagschmiedinnen zu befähigen, als Lehrkraft an Hufbeschlagschulen praktische und theoretische Unterweisungen im Rahmen der Ausbildung von Hufbeschlagschmieden/Hufbeschlagschmiedinnen in pädagogisch geeigneter Art und Weise vorzunehmen sowie besonders anspruchsvolle Arbeiten des Huf- und Klauenbeschlages unter Beachtung der Anforderungen und Belange der Tiergesundheit, des Tierschutzes und des Arbeits- und Unfallschutzes sowie des zeitgemäßen Standes der Technik durchzuführen.
 
@@ -106,6 +114,8 @@ Im Sinne dieses Gesetzes sind
 
 4. das Verfahren in den Fällen der Nummern 1 bis 3
 
+zu erlassen. In Rechtsverordnungen nach Satz 1 können Ausnahmen von Anforderungen nach diesem Gesetz zugelassen werden, soweit es zur Berücksichtigung besonderer Umstände erforderlich ist.
+
 (2) Das Bundesministerium für Ernährung und Landwirtschaft kann im Einvernehmen mit dem Bundesministerium für Wirtschaft und Energie durch Rechtsverordnung mit Zustimmung des Bundesrates außerhalb des Anwendungsbereiches dieses Gesetzes sowie im Ausland erworbene Prüfungszeugnisse den entsprechenden Zeugnissen über das Bestehen der Prüfungen nach diesem Gesetz gleichstellen, wenn die in der jeweiligen Prüfung nachgewiesenen Fertigkeiten, Kenntnisse und Fähigkeiten gleichwertig sind. Die Feststellung der Gleichwertigkeit kann vom Nachweis des Abschlusses eines Anpassungslehrgangs oder einer Eignungsprüfung abhängig gemacht werden.
 
 (3) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung die Durchführung von Anpassungslehrgängen und Eignungsprüfungen im Sinne des Absatzes 2 zu regeln.
@@ -122,7 +132,13 @@ Im Sinne dieses Gesetzes sind
 
 3. entgegen § 6 Abs. 1 eine Hufbeschlagschule betreibt oder
 
-4. einer Rechtsverordnung nacha)§ 8 Abs. 1 Satz 1 Nr. 1 oder 2 oder b)§ 8 Abs. 1 Satz 1 Nr. 3 § 8 Abs. 1 Satz 1 Nr. 1 oder 2 oder § 8 Abs. 1 Satz 1 Nr. 3
+4. einer Rechtsverordnung nach
+
+a) § 8 Abs. 1 Satz 1 Nr. 1 oder 2 oder
+
+b) § 8 Abs. 1 Satz 1 Nr. 3
+
+zuwiderhandelt, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
 
 (2) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nr. 3 und 4 Buchstabe b mit einer Geldbuße bis zu fünftausend Euro, in den übrigen Fällen mit einer Geldbuße bis zu dreitausend Euro geahndet werden.
 

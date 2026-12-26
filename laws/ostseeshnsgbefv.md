@@ -39,6 +39,8 @@ Auf Grund des § 5 Satz 3 des Bundeswasserstraßengesetzes in der Fassung der Be
 
 (11) Die Lagepläne 1 bis 10 werden als Anlage zu dieser Verordnung veröffentlicht.
 
+> (+++ § 1: zur Anwendung vgl. § 2 Abs. 1 +++) (+++ § 1 Abs. 1: zur Anwendung vgl. § 2 Abs. 2 +++) (+++ § 1 Abs. 2 bis 10: zur Anwendung vgl. § 2 Abs. 3 +++) (+++ § 1 Abs. 4 Nr. 1: zur Anwendung vgl. § 2 Abs. 3 +++) (+++ § 1 Abs. 4 Nr. 2: zur Anwendung vgl. § 2 Abs. 3 +++)
+
 ### § 2 — Ausnahmen und Befreiungen
 
 (1) Die Verbote des § 1 gelten nicht für notwendige Dienst- oder Forschungsfahrten im Auftrag oder mit Wasserfahrzeugen des Bundes oder eines Landes.
@@ -57,6 +59,8 @@ Auf Grund des § 5 Satz 3 des Bundeswasserstraßengesetzes in der Fassung der Be
 
 2. überwiegende Gründe des Wohls der Allgemeinheit die Befreiung erfordern.
 
+Befreiungen nach Satz 1 Nummer 1 müssen mit dem Schutzzweck dieser Verordnung vereinbar sein. Befreiungen sind zu gewähren, soweit sie erforderlich sind, um eine nach Maßgabe der jeweiligen Schutzgebietsverordnung zulässige Tätigkeit in einem Naturschutzgebiet auszuüben.
+
 (5) Von den Verboten des § 1 kann abgewichen werden, soweit dies zur Abwehr einer unmittelbar drohenden Gefahr erforderlich ist.
 
 ### § 3 — Ordnungswidrigkeiten
@@ -68,3 +72,5 @@ Ordnungswidrig im Sinne des § 50 Absatz 1 Nummer 2 des Bundeswasserstraßengese
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt die Verordnung über das Befahren der Bundeswasserstraßen in dem Naturschutzgebiet „Dassower See, Inseln Buchhorst und Graswerder (Plönswerder)“ vom 9. Oktober 1991 (BGBl. I S. 1974), die durch Artikel 27 der Verordnung vom 2. Juni 2016 (BGBl. I S. 1257) geändert worden ist, außer Kraft.
 
 ### Anlage — (zu § 1 Absatz 11)
+
+(Fundstelle: BGBl. I 2016, 2182 - 2191)

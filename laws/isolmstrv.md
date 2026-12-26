@@ -1,6 +1,4 @@
-# Verordnung über das Berufsbild und über die Prüfungsanforderungen im
-praktischen und im fachtheoretischen Teil der Meisterprüfung für das Wärme-,
-Kälte- und Schallschutzisolierer-Handwerk
+# Verordnung über das Berufsbild und über die Prüfungsanforderungen im praktischen und im fachtheoretischen Teil der Meisterprüfung für das Wärme-, Kälte- und Schallschutzisolierer-Handwerk
 
 **Abkürzung:** IsolMstrV
 **Ausfertigungsdatum:** 1982-06-03
@@ -18,9 +16,19 @@ Auf Grund des § 45 der Handwerksordnung in der Fassung der Bekanntmachung vom 2
 
 (1) Dem Wärme-, Kälte- und Schallschutzisolierer-Handwerk sind folgende Tätigkeiten zuzurechnen:
 
-1. Entwurf, Herstellung und Instandhaltung vona)Dämmungen gegen Wärme, Kälte und Schall einschließlich Oberflächenschutz, insbesondere als Ummantelung, b)Sperrungen gegen Feuchtigkeit; Dämmungen gegen Wärme, Kälte und Schall einschließlich Oberflächenschutz, insbesondere als Ummantelung, Sperrungen gegen Feuchtigkeit;
+1. Entwurf, Herstellung und Instandhaltung von
 
-2. Herstellung und Instandhaltung vona)Dämpfungen gegen Schwingungen und b)Abschirmungen gegen Strahlen Dämpfungen gegen Schwingungen und Abschirmungen gegen Strahlen
+a) Dämmungen gegen Wärme, Kälte und Schall einschließlich Oberflächenschutz, insbesondere als Ummantelung,
+
+b) Sperrungen gegen Feuchtigkeit;
+
+2. Herstellung und Instandhaltung von
+
+a) Dämpfungen gegen Schwingungen und
+
+b) Abschirmungen gegen Strahlen
+
+einschließlich Akustik-, Trockenbau- und Brandschutzarbeiten an Gebäuden und technischen Anlagen sowie an Fahrzeugen und Schiffen.
 
 (2) Dem Wärme-, Kälte- und Schallschutzisolierer-Handwerk sind folgende Kenntnisse und Fertigkeiten zuzurechnen:
 
@@ -70,8 +78,7 @@ Auf Grund des § 45 der Handwerksordnung in der Fassung der Bekanntmachung vom 2
 
 23. Warten der Maschinen und Geräte sowie Instandhalten der Werkzeuge.
 
-## 2. Abschnitt: Prüfungsanforderungen in den Teilen I und II
-der Meisterprüfung
+## 2. Abschnitt: Prüfungsanforderungen in den Teilen I und II der Meisterprüfung
 
 ### § 2 — Gliederung, Dauer und Bestehen der praktischen Prüfung (Teil I)
 
@@ -125,15 +132,43 @@ der Meisterprüfung
 
 (1) In Teil II sind Kenntnisse in den folgenden fünf Prüfungsfächern nachzuweisen:
 
-1. Technische Mathematik:a)Berechnung der Wärme-, Kälte- und Schalldämmung und Bemessung von Konstruktionen, b)Massenberechnung für Dämmungen gegen Wärme, Kälte und Schall, für Sperrungen gegen Feuchtigkeit, für Dämpfungen gegen Schwingungen und für Abschirmungen gegen Strahlen; Berechnung der Wärme-, Kälte- und Schalldämmung und Bemessung von Konstruktionen, Massenberechnung für Dämmungen gegen Wärme, Kälte und Schall, für Sperrungen gegen Feuchtigkeit, für Dämpfungen gegen Schwingungen und für Abschirmungen gegen Strahlen;
+1. Technische Mathematik:
 
-2. Technisches Zeichnen: Anfertigen von Entwurfsskizzen sowie von Teil- und Sonderzeichnungen;
+a) Berechnung der Wärme-, Kälte- und Schalldämmung und Bemessung von Konstruktionen,
 
-3. Fachtechnologie:a)Bauphysik, insbesondere Wärme- und Schallehre, b)Herstellung von Dämmungen gegen Wärme, Kälte und Schall, von Sperrungen gegen Feuchtigkeit, von Dämpfungen gegen Schwingungen und von Abschirmungen gegen Strahlen, c)Be- und Entlüftungen in Bauteilen sowie Berücksichtigung von Witterungseinflüssen, d)Verwendung von Verbindungs- und Befestigungsmitteln, e)Verfahren für das Messen von Wärme, Kälte, Schall, Dampfdiffusion, Schwingungen und Strahlen, f)Einrichtung und Betrieb von Werkstätten und Baustellen, g)die berufsbezogenen Vorschriften der Unfallverhütung, des Arbeitsschutzes und der Arbeitssicherheit, h)die berufsbezogenen Vorschriften der Bauaufsicht, der Verdingungsordnung für Bauleistungen, der einschlägigen Normen und Richtlinien sowie die Vorschriften des Immissionsschutzes; Bauphysik, insbesondere Wärme- und Schallehre, Herstellung von Dämmungen gegen Wärme, Kälte und Schall, von Sperrungen gegen Feuchtigkeit, von Dämpfungen gegen Schwingungen und von Abschirmungen gegen Strahlen, Be- und Entlüftungen in Bauteilen sowie Berücksichtigung von Witterungseinflüssen, Verwendung von Verbindungs- und Befestigungsmitteln, Verfahren für das Messen von Wärme, Kälte, Schall, Dampfdiffusion, Schwingungen und Strahlen, Einrichtung und Betrieb von Werkstätten und Baustellen, die berufsbezogenen Vorschriften der Unfallverhütung, des Arbeitsschutzes und der Arbeitssicherheit, die berufsbezogenen Vorschriften der Bauaufsicht, der Verdingungsordnung für Bauleistungen, der einschlägigen Normen und Richtlinien sowie die Vorschriften des Immissionsschutzes;
+b) Massenberechnung für Dämmungen gegen Wärme, Kälte und Schall, für Sperrungen gegen Feuchtigkeit, für Dämpfungen gegen Schwingungen und für Abschirmungen gegen Strahlen;
 
-4. Werkstoffkunde:a)Arten, Eigenschaften, Lagerung, Transport, Verwendung und Verarbeitung der Bau- und Hilfsstoffe, insbesondere der Dämmstoffe, b)Verbindungs- und Befestigungsmittel; Arten, Eigenschaften, Lagerung, Transport, Verwendung und Verarbeitung der Bau- und Hilfsstoffe, insbesondere der Dämmstoffe, Verbindungs- und Befestigungsmittel;
+2. Technisches Zeichnen:
 
-5. Kalkulation: Kostenermittlung mit allen für die Preisbildung wesentlichen Faktoren einschließlich der Berechnungen für die Angebots- und die Nachkalkulation sowie Aufstellung der Leistungsbeschreibung und der Abrechnung.
+Anfertigen von Entwurfsskizzen sowie von Teil- und Sonderzeichnungen;
+
+3. Fachtechnologie:
+
+a) Bauphysik, insbesondere Wärme- und Schallehre,
+
+b) Herstellung von Dämmungen gegen Wärme, Kälte und Schall, von Sperrungen gegen Feuchtigkeit, von Dämpfungen gegen Schwingungen und von Abschirmungen gegen Strahlen,
+
+c) Be- und Entlüftungen in Bauteilen sowie Berücksichtigung von Witterungseinflüssen,
+
+d) Verwendung von Verbindungs- und Befestigungsmitteln,
+
+e) Verfahren für das Messen von Wärme, Kälte, Schall, Dampfdiffusion, Schwingungen und Strahlen,
+
+f) Einrichtung und Betrieb von Werkstätten und Baustellen,
+
+g) die berufsbezogenen Vorschriften der Unfallverhütung, des Arbeitsschutzes und der Arbeitssicherheit,
+
+h) die berufsbezogenen Vorschriften der Bauaufsicht, der Verdingungsordnung für Bauleistungen, der einschlägigen Normen und Richtlinien sowie die Vorschriften des Immissionsschutzes;
+
+4. Werkstoffkunde:
+
+a) Arten, Eigenschaften, Lagerung, Transport, Verwendung und Verarbeitung der Bau- und Hilfsstoffe, insbesondere der Dämmstoffe,
+
+b) Verbindungs- und Befestigungsmittel;
+
+5. Kalkulation:
+
+Kostenermittlung mit allen für die Preisbildung wesentlichen Faktoren einschließlich der Berechnungen für die Angebots- und die Nachkalkulation sowie Aufstellung der Leistungsbeschreibung und der Abrechnung.
 
 (2) Die Prüfung ist schriftlich und mündlich durchzuführen.
 
@@ -164,3 +199,5 @@ der Meisterprüfung
 (2) Die auf Grund des § 122 der Handwerksordnung weiter anzuwendenden Vorschriften sind, soweit sie Gegenstände dieser Verordnung regeln, nicht mehr anzuwenden.
 
 ### Schlußformel
+
+Der Bundesminister für Wirtschaft

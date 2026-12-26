@@ -3,6 +3,7 @@
 **Abkürzung:** MBankDVDV
 **Ausfertigungsdatum:** 2017-08-30
 **Stand:** Geändert durch Art. 1 V vom 12.8.2025 I Nr. 199
+**Hinweis:** Ersetzt V 2030-8-3-2 v. 11.8.2011 I 1717 (MBankDAPrV)
 
 ---
 
@@ -29,6 +30,28 @@ Erholungsurlaub wird nur während der berufspraktischen Ausbildung gewährt.
 (2) Über die Gewährung von Erleichterungen im Auswahlverfahren und in der schriftlichen Abschlussprüfung entscheidet die oberste Dienstbehörde oder eine von ihr bestimmte Stelle. Bei Leistungstests entscheidet die Ausbildungsleiterin oder der Ausbildungsleiter. In der mündlichen Abschlussprüfung entscheidet die oder der Vorsitzende der Prüfungskommission.
 
 ### § 5 — Bewertung der Leistungen
+
+(1) Die Leistungen der Anwärterinnen und Anwärter werden, soweit in dieser Verordnung nichts anderes bestimmt ist, wie folgt bewertet:
+
+|  | Prozentualer Anteil der erreichten Punkt- zahl an der erreich- baren Punktzahl | Rangpunkte/ Rangpunktzahl | Note | Notendefinition |
+| --- | --- | --- | --- | --- |
+|  | 1 | 2 | 3 | 4 |
+| 1 | 100,00 bis 93,70 | 15 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 2 | 93,69 bis 87,50 | 14 |  |  |
+| 3 | 87,49 bis 83,40 | 13 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 4 | 83,39 bis 79,20 | 12 |  |  |
+| 5 | 79,19 bis 75,00 | 11 |  |  |
+| 6 | 74,99 bis 70,90 | 10 | befriedigend | eine Leistung, die im Allgemeinen den Anforderungen entspricht |
+| 7 | 70,89 bis 66,70 | 9 |  |  |
+| 8 | 66,69 bis 62,50 | 8 |  |  |
+| 9 | 62,49 bis 58,40 | 7 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 10 | 58,39 bis 54,20 | 6 |  |  |
+| 11 | 54,19 bis 50,00 | 5 |  |  |
+| 12 | 49,99 bis 41,70 | 4 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden können |
+| 13 | 41,69 bis 33,40 | 3 |  |  |
+| 14 | 33,39 bis 25,00 | 2 |  |  |
+| 15 | 24,99 bis 12,50 | 1 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden können |
+| 16 | 12,49 bis 0,00 | 0 |  |  |
 
 (2) Soweit in dieser Verordnung nichts anderes bestimmt ist, werden Rangpunktzahlen auf zwei Nachkommastellen ohne Rundung berechnet.
 
@@ -70,6 +93,8 @@ Der schriftliche Teil des Auswahlverfahrens besteht aus zwei Abschnitten, und zw
 
 2. einem Aufsatz.
 
+Der Test nach Satz 1 Nummer 1 umfasst einen Leistungstest und einen Persönlichkeitstest.
+
 ### § 10 — Mündlicher Teil
 
 (1) Der mündliche Teil des Auswahlverfahrens besteht aus zwei Abschnitten, und zwar aus
@@ -83,6 +108,20 @@ Der schriftliche Teil des Auswahlverfahrens besteht aus zwei Abschnitten, und zw
 (3) Näheres zu den Kompetenzbereichen, ihrer Zuordnung zu den Abschnitten und zur Gewichtung der beiden Abschnitte für die Ermittlung der Teilnoten der Kompetenzbereiche nach § 11 Absatz 3 wird in den Auswahlrichtlinien festgelegt.
 
 ### § 11 — Bewertung der im Auswahlverfahren erbrachten Leistungen
+
+(1) Für die Einzelbewertungen der im Auswahlverfahren erbrachten Leistungen gelten folgende Noten und Notendefinitionen:
+
+|  | Note | Notendefinition |
+| --- | --- | --- |
+|  | 1 | 2 |
+| 1 | 1 | Die Eignung liegt deutlich über den Anforderungen. Mit hoher Wahrscheinlichkeit ist eine sehr gute Bewährung in der Laufbahn zu erwarten. |
+| 2 | 1,5 | Die Eignung liegt über den Anforderungen. Mit hoher Wahrscheinlichkeit ist mindestens eine gute Bewährung in der Laufbahn zu erwarten. |
+| 3 | 2 | Die Eignung entspricht den Anforderungen in vollem Umfang. Mit hoher Wahrscheinlichkeit ist eine gute Bewährung in der Laufbahn zu erwarten. |
+| 4 | 2,5 | Die Eignung entspricht den Anforderungen überwiegend. Die Prognose für eine gute Bewährung in der Laufbahn ist noch günstig und nur mit geringen Risiken behaftet. |
+| 5 | 3 | Die Eignung entspricht den Anforderungen weitgehend. Die Prognose für eine befriedigende Bewährung in der Laufbahn ist günstig und nur mit geringen Risiken behaftet. |
+| 6 | 3,5 | Die Eignung entspricht den Anforderungen nur teilweise. Es liegen mehrere die Eignung einschränkende Abweichungen von den Anforderungen vor. Eine befriedigende Bewährung in der Laufbahn ist mit Einschränkungen noch zu erwarten, jedoch mit gewissen Risiken verbunden. |
+| 7 | 4 | Die Eignung entspricht den Anforderungen nur wenig. Es liegen viele die Eignung einschränkende Abweichungen von den Anforderungen vor. Eine ausreichende Bewährung in der Laufbahn ist mit deutlichen Einschränkungen noch zu erwarten, jedoch mit hohen Risiken verbunden. |
+| 8 | 5 | Die Eignung entspricht nicht den Anforderungen. Die Abweichungen liegen so deutlich unter den Anforderungen, dass die Wahrscheinlichkeit einer Bewährung in der Laufbahn sehr gering ist. |
 
 (2) Jeder Abschnitt des schriftlichen Teils wird gesondert bewertet. Der Test nach § 9 Satz 1 Nummer 2 darf mit Unterstützung durch Informationstechnik ausgewertet werden.
 
@@ -226,6 +265,8 @@ Die oberste Dienstbehörde oder eine von ihr bestimmte Stelle organisiert die La
 
 4. Rechnungswesen.
 
+Für jede Klausur sind die Bearbeitungszeit und die zulässigen Hilfsmittel anzugeben.
+
 (3) Jede Klausur ist von den beiden Prüfenden unabhängig voneinander zu bewerten. Weichen die Bewertungen um höchstens drei Rangpunkte voneinander ab, wird das arithmetische Mittel gebildet. Weichen die Bewertungen um mehr als drei Rangpunkte voneinander ab, setzt die oder der Vorsitzende der Prüfungskommission die Rangpunkte und die Note fest. Die festgesetzten Rangpunkte müssen innerhalb der Spanne liegen, die sich aus den von den beiden Prüfenden abgegebenen Bewertungen ergibt. Hiervon darf nur abgewichen werden, wenn einer der beiden Prüfenden zustimmt.
 
 (4) Hat eine Anwärterin oder ein Anwärter die Klausur nicht oder nicht rechtzeitig abgegeben, gilt diese als mit null Rangpunkten bewertet.
@@ -291,6 +332,8 @@ Die oberste Dienstbehörde oder eine von ihr bestimmte Stelle organisiert die La
 2. die Durchschnittsrangpunktzahl der schriftlichen Abschlussprüfung mit 50 Prozent,
 
 3. die Durchschnittsrangpunktzahl der mündlichen Abschlussprüfung mit 25 Prozent.
+
+Ist die Laufbahnprüfung bestanden, wird die Rangpunktzahl der Laufbahnprüfung für die Ermittlung der Abschlussnote kaufmännisch auf eine ganze Zahl gerundet.
 
 (3) Die oder der Vorsitzende der Prüfungskommission teilt den Anwärterinnen und Anwärtern die Rangpunktzahlen der Laufbahnprüfung und der Einzelleistungen mit und erläutert die Bewertungen auf Wunsch kurz mündlich.
 

@@ -2,7 +2,8 @@
 
 **Abkürzung:** SeeRVertO 1986
 **Ausfertigungsdatum:** 1986-07-25
-**Stand:** Neugefasst durch Bek. v. 23.3.1999 I 530; 2000 I 149;
+**Stand:** zuletzt geändert durch Art. 3 G v. 16.7.2021 I 3079
+**Hinweis:** Neugefasst durch Bek. v. 23.3.1999 I 530; 2000 I 149;; In Kraft gem. Bek. v. 30.7.1987 I 2083 mWv 1.9.1987
 
 ---
 
@@ -14,43 +15,59 @@
 
 (2) Ein Verteilungsverfahren erfaßt jeweils ausschließlich die aus demselben Ereignis enstandenen und zu derselben Anspruchsklasse im Sinne des Absatzes 4 Satz 1 gehörenden Ansprüche gegen alle Personen, die demselben Personenkreis im Sinne des Absatzes 3 Satz 1 angehören. Wird jedoch auf Antrag eines an Bord tätigen Lotsen ein Verteilungsverfahren für Ansprüche der Anspruchsklasse A, B oder C im Sinne des Absatzes 4 Satz 1 eingeleitet, so erfaßt das Verfahren nur die Ansprüche gegen den Antragsteller; ein solches Verteilungsverfahren darf nur eröffnet werden, solange nicht für die aus demselben Ereignis enstandenen und zu derselben Anspruchsklasse gehörenden Ansprüche ein Verteilungsverfahren auf Antrag eines anderen, demselben Personenkreis im Sinne des Absatzes 3 Satz 1 angehörenden Schuldners eröffnet worden ist.
 
-(3) Die Eröffnung eines Verteilungsverfahrens können beantragen: sofern diese Personen ihre Haftung für die aus einem bestimmten Ereignis entstandenen Ansprüche nach § 611 Absatz 1 oder 3, §§ 612 bis 616 des Handelsgesetzbuchs beschränken können und wegen eines solchen Anspruchs ein gerichtliches Verfahren im Geltungsbereich dieses Gesetzes eingeleitet wird; Der Antrag kann auch von einem Versicherer, der die Haftung in bezug auf Ansprüche versichert, für welche die in Satz 1 genannten Personen ihre Haftung beschränken können, sowie von einem sonstigen finanziellen Sicherheitsgeber im Sinne des Artikels V Abs. 11 des Haftungsübereinkommens von 1992 gestellt werden.
+(3) Die Eröffnung eines Verteilungsverfahrens können beantragen:
 
-1.
+1. der Eigentümer, Charterer, Reeder oder Ausrüster eines Seeschiffs sowie jede Person, für deren Handeln, Unterlassen oder Verschulden sie haften,
 
-2.
+2. der Eigentümer, Charterer, Reeder oder Ausrüster eines Seeschiffs, der von diesem Schiff aus Bergungsmaßnahmen durchführt, oder ein von dem Seeschiff aus arbeitender Berger sowie jede Person, für deren Handeln, Unterlassen oder Verschulden der Eigentümer, der Charterer, der Reeder, der Ausrüster oder der Berger haftet,
 
-3.
+3. ein Berger, der weder von einem Seeschiff noch von einem Binnenschiff aus Bergungsmaßnahmen für ein Seeschiff durchführt, oder der ausschließlich auf dem Seeschiff arbeitet, für das Bergungsmaßnahmen durchgeführt werden, sowie jede Person, für deren Handeln, Unterlassen oder Verschulden der Berger haftet,
 
-3a.
+sofern diese Personen ihre Haftung für die aus einem bestimmten Ereignis entstandenen Ansprüche nach § 611 Absatz 1 oder 3, §§ 612 bis 616 des Handelsgesetzbuchs beschränken können und wegen eines solchen Anspruchs ein gerichtliches Verfahren im Geltungsbereich dieses Gesetzes eingeleitet wird;
 
-4.
+3a. ein nicht an Bord des gelotsten Schiffes tätiger Lotse, sofern er seine Haftung für die aus einem bestimmten Ereignis entstandenen Ansprüche nach § 615 des Handelsgesetzbuchs beschränken kann und wegen eines solchen Anspruchs ein gerichtliches Verfahren im Geltungsbereich dieses Gesetzes eingeleitet wird;
 
-(4) Ein Verteilungsverfahren findet statt für Sind aus demselben Ereignis sowohl Ansprüche, für welche die Haftung nach § 486 Abs. 1 des Handelsgesetzbuchs beschränkt werden kann, als auch Ansprüche, für welche die Haftung nach § 486 Abs. 3 Satz 1 des Handelsgesetzbuchs beschränkt werden kann, entstanden, so findet jeweils ein gesondertes Verteilungsverfahren für diese Ansprüche statt.
+4. der Eigentümer eines Schiffes im Sinne des Artikels I Nr. 3 des Haftungsübereinkommens von 1992, sofern er seine Haftung für die aus einem bestimmten Ereignis entstandenen Ansprüche nach § 611 Absatz 2, § 616 des Handelsgesetzbuchs beschränken kann.
 
-1.
+Der Antrag kann auch von einem Versicherer, der die Haftung in bezug auf Ansprüche versichert, für welche die in Satz 1 genannten Personen ihre Haftung beschränken können, sowie von einem sonstigen finanziellen Sicherheitsgeber im Sinne des Artikels V Abs. 11 des Haftungsübereinkommens von 1992 gestellt werden.
 
-2.
+(4) Ein Verteilungsverfahren findet statt für
 
-3.
+1. Ansprüche wegen Tod oder Körperverletzung im Sinne des Artikels 6 Abs. 1 Buchstabe a des Haftungsbeschränkungsübereinkommens (Ansprüche wegen Personenschäden) und sonstige Ansprüche im Sinne des Artikels 6 Abs. 1 Buchstabe b des Haftungsbeschränkungsübereinkommens (Ansprüche wegen Sachschäden)
 
-4.
+- Anspruchsklasse A -,
+
+2. Ansprüche von Reisenden im Sinne des Artikels 7 des Haftungsbeschränkungsübereinkommens
+
+- Anspruchsklasse B -,
+
+3. Ansprüche nach § 487 des Handelsgesetzbuchs
+
+- Anspruchsklasse C -,
+
+4. Ansprüche nach dem Haftungsübereinkommen von 1992
+
+- Anspruchsklasse D -.
+
+Sind aus demselben Ereignis sowohl Ansprüche, für welche die Haftung nach § 486 Abs. 1 des Handelsgesetzbuchs beschränkt werden kann, als auch Ansprüche, für welche die Haftung nach § 486 Abs. 3 Satz 1 des Handelsgesetzbuchs beschränkt werden kann, entstanden, so findet jeweils ein gesondertes Verteilungsverfahren für diese Ansprüche statt.
 
 (5) Für ein Verteilungsverfahren für Ansprüche der Anspruchsklasse A gelten die folgenden besonderen Vorschriften:
 
-1.
+1. Sind aus dem Ereignis Ansprüche wegen Personenschäden, für welche die Haftung beschränkt werden kann, nicht enstanden oder können solche Ansprüche nicht mehr geltend gemacht werden oder übersteigt die Summe der Ansprüche wegen Personenschäden voraussichtlich nicht den in Artikel 6 Abs. 1 Buchstabe a des Haftungsbeschränkungsübereinkommens bestimmten Haftungshöchstbetrag, so findet das Verteilungsverfahren nur mit Wirkung für Ansprüche wegen Sachschäden statt, sofern die Summe dieser Ansprüche den in Artikel 6 Abs. 1 Buchstabe b des Haftungsbeschränkungsübereinkommens bestimmten Haftungshöchstbetrag voraussichtlich übersteigt.
 
-2.
+2. Können aus dem Ereignis Ansprüche wegen Personenschäden, für welche die Haftung beschränkt werden kann, zwar gegen andere Schuldner, die demselben Personenkreis angehören, jedoch nicht gegen den Antragsteller geltend gemacht werden, so findet das Verteilungsverfahren nur mit Wirkung für Ansprüche wegen Sachschäden statt, sofern der Antragsteller dies in seinem Antrag auf Eröffnung des Verteilungsverfahrens beantragt und die Summe der Ansprüche wegen Sachschäden den in Artikel 6 Abs. 1 Buchstabe b des Haftungsbeschränkungsübereinkommens bestimmten Haftungshöchstbetrag voraussichtlich übersteigt.
 
 ### § 2 — Zuständigkeit
 
 (1) Betrifft das Verteilungsverfahren ein Schiff, das in einem Schiffsregister im Geltungsbereich dieses Gesetzes eingetragen ist, so ist das Amtsgericht ausschließlich zuständig, bei dem das Schiffsregister geführt wird.
 
-(2) Betrifft das Verteilungsverfahren so ist das Amtsgericht ausschließlich zuständig, in dessen Bezirk der Antragsteller seine gewerbliche Niederlassung oder in Ermangelung einer solchen seinen gewöhnlichen Aufenthalt hat. Hat der Antragsteller weder eine gewerbliche Niederlassung noch einen gewöhnlichen Aufenthalt im Geltungsbereich dieses Gesetzes, so ist das Amtsgericht ausschließlich zuständig, in dessen Bezirk ein Gericht seinen Sitz hat, das im ersten Rechtszug für eine Klage gegen den Antragsteller wegen eines Anspruchs, für den dieser seine Haftung beschränken kann, zuständig ist, oder in dessen Bezirk die Zwangsvollstreckung gegen den Antragsteller wegen eines solchen Anspruchs betrieben wird. Sind mehrere Gerichte zuständig, so schließt das Gericht, bei welchem zuerst die Eröffnung des Verfahrens beantragt worden ist, die übrigen aus.
+(2) Betrifft das Verteilungsverfahren
 
-1.
+1. ein Schiff, das nicht in einem Schiffsregister im Geltungsbereich dieses Gesetzes eingetragen ist, oder
 
-2.
+2. Ansprüche gegen die in § 1 Abs. 3 Satz 1 Nr. 3, 3a bezeichneten Personen,
+
+so ist das Amtsgericht ausschließlich zuständig, in dessen Bezirk der Antragsteller seine gewerbliche Niederlassung oder in Ermangelung einer solchen seinen gewöhnlichen Aufenthalt hat. Hat der Antragsteller weder eine gewerbliche Niederlassung noch einen gewöhnlichen Aufenthalt im Geltungsbereich dieses Gesetzes, so ist das Amtsgericht ausschließlich zuständig, in dessen Bezirk ein Gericht seinen Sitz hat, das im ersten Rechtszug für eine Klage gegen den Antragsteller wegen eines Anspruchs, für den dieser seine Haftung beschränken kann, zuständig ist, oder in dessen Bezirk die Zwangsvollstreckung gegen den Antragsteller wegen eines solchen Anspruchs betrieben wird. Sind mehrere Gerichte zuständig, so schließt das Gericht, bei welchem zuerst die Eröffnung des Verfahrens beantragt worden ist, die übrigen aus.
 
 (3) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung die Verteilungsverfahren für die Bezirke mehrerer Amtsgerichte einem von ihnen zuzuweisen, sofern die Zusammenfassung für eine sachdienliche Förderung oder schnellere Erledigung der Verfahren zweckmäßig ist. Die Landesregierungen können die Ermächtigung auf die Landesjustizverwaltungen übertragen.
 
@@ -62,26 +79,25 @@
 
 (2) Gegen die Entscheidungen im Verteilungsverfahren findet die sofortige Beschwerde statt, soweit nicht in §§ 12, 33 etwas anderes bestimmt ist. Die Frist zur Einlegung der sofortigen Beschwerde beträgt einen Monat. Gegen Entscheidungen des Beschwerdegerichts findet die Rechtsbeschwerde statt.
 
-## Zweiter Abschnitt: Eröffnungsverfahren und öffentliche
-Aufforderung
+## Zweiter Abschnitt: Eröffnungsverfahren und öffentliche Aufforderung
 
 ### § 4 — Antrag
 
 (1) Der Antrag auf Eröffnung des Verteilungsverfahrens muß enthalten:
 
-1.
+1. die genaue Bezeichnung des Ereignisses, aus dem die Ansprüche entstanden sind, für welche die Haftung durch das Verteilungsverfahren beschränkt werden soll;
 
-2.
+2. die Angabe, für welchen Personenkreis im Sinne des § 1 Abs. 3 Satz 1 das Verfahren eröffnet werden soll, oder, im Falle des § 1 Abs. 2 Satz 2, die Angabe, daß das Verfahren nur für den Antragsteller eröffnet werden soll;
 
-3.
+3. die Angabe, für welche Anspruchsklasse im Sinne des § 1 Abs. 4 das Verfahren eröffnet werden soll, im Falle des § 1 Abs. 5 auch die Angabe, daß das Verfahren nur mit Wirkung für Ansprüche wegen Sachschäden eröffnet werden soll;
 
-4.
+4. Angaben über Namen, ständigen Aufenthalt und gewerbliche Niederlassung des Antragstellers sowie der übrigen dem Antragsteller bekannten Schuldner von Ansprüchen, für welche die Haftung durch das Verteilungsverfahren beschränkt werden soll;
 
-5.
+5. Angaben über Namen, Flagge und Registerort des Schiffes;
 
-6.
+6. die zur Berechnung der Haftungssumme notwendigen Angaben über den Raumgehalt des Schiffes oder, falls die Haftung für Ansprüche der Anspruchsklasse B beschränkt werden soll, über die Anzahl der Reisenden, die das Schiff nach dem Schiffszeugnis befördern darf;
 
-7.
+7. die Angabe des Betrags und des Grundes der dem Antragsteller bekannten Ansprüche, für welche die Haftung durch das Verteilungsverfahren beschränkt werden soll.
 
 (2) Dem Antrag sind eine beglaubigte Abschrift der Eintragung im Schiffsregister sowie eine beglaubigte Abschrift der das Ereignis betreffenden Eintragungen im Schiffstagebuch beizufügen.
 
@@ -89,7 +105,7 @@ Aufforderung
 
 (4) Der Antrag kann bis zum Beginn des allgemeinen Prüfungstermins zurückgenommen werden.
 
-### § 5 — Festsetzung der Haftungssumme.
+### § 5 — Festsetzung der Haftungssumme. Zulassung von Sicherheiten
 
 (1) Das Gericht setzt durch Beschluß die Summe fest, die zur Errichtung des Fonds einzuzahlen ist (Haftungssumme).
 
@@ -103,19 +119,19 @@ Aufforderung
 
 (1) Die Einzahlung der Haftungssumme erfolgt bei der für das Verteilungsgericht zuständigen Gerichtskasse. Gesetzliche und gesetzlich zugelassene Zahlungsmittel gehen in das Eigentum des Fiskus des Landes über, in dessen Gebiet das Verteilungsgericht liegt. Geld, das in das Eigentum des Fiskus übergegangen ist, wird nach folgenden Bestimmungen verzinst:
 
-1.
+1. Die Verzinsung beginnt drei Monate nach Ablauf des Monats, in dem der Betrag eingezahlt worden ist; sie endigt mit dem Ablauf des Monats, der dem Tag der Auszahlungsverfügung vorhergeht.
 
-2.
+2. Der Zinssatz beträgt eins vom Tausend monatlich.
 
-3.
+3. Die Zinsen werden jeweils mit dem Ablauf des Kalenderjahres oder, wenn das Geld vorher herausgegeben wird, mit der Herausgabe fällig.
 
-4.
+4. Beträge unter 50 Euro und Zinsen werden nicht verzinst. Beträge, die 50 Euro übersteigen, werden bei der Zinsberechnung auf volle 50 Euro nach unten abgerundet.
 
 (2) Die Leistung einer vom Gericht nach § 5 Abs. 2 zugelassenen Sicherheit geschieht in der Weise, daß der Schuldner einen Anspruch der Staatskasse gegen ihn auf Zahlung desjenigen Betrags der Haftungssumme, den die Sicherheit ersetzen soll, nebst Zinsen in Höhe von eins vom Tausend für den Monat begründet und die Sicherheit für diesen Anspruch bestellt. Die Verzinsung beginnt drei Monate nach Ablauf des Monats, in dem der Anspruch begründet worden ist; sie endet mit dem Ablauf des Monats, der dem Tag vorhergeht, an dem
 
-1.
+1. der Einstellungsbeschluß unanfechtbar geworden ist oder
 
-2.
+2. der Betrag der Haftungssumme, den die Sicherheit ersetzt, an die Gerichtskasse eingezahlt worden ist; dies gilt auch im Falle der Verwertung von Sicherheiten.
 
 (3) Besteht bereits eine Sicherheit für einen Anspruch, für den die Haftung des Schuldners durch das Verteilungsverfahren beschränkt werden soll, so ist der Gläubiger dieses Anspruchs verpflichtet, auf Kosten des Schuldners die zur Bestellung der Sicherheit nach Absatz 2 seinerseits erforderlichen Erklärungen abzugeben und Handlungen vorzunehmen, wenn das Verteilungsgericht nach § 5 Abs. 2 zugelassen hat, daß die Sicherheit für die festgesetzte Haftungssumme oder für einen Teil derselben geleistet wird. Soll nach § 1 Abs. 2 Satz 2 das Verfahren nur für den Antragsteller eröffnet werden, so gilt Satz 1 nur, soweit die Sicherheit ausschließlich für einen Anspruch gegen den Antragsteller besteht.
 
@@ -131,19 +147,19 @@ Aufforderung
 
 (2) Der Eröffnungsbeschluß enthält insbesondere:
 
-1.
+1. die genaue Bezeichnung des Ereignisses, aus dem die Ansprüche entstanden sind, für welche die Haftung durch das Verteilungsverfahren beschränkt werden soll;
 
-2.
+2. die Feststellung, für welchen Personenkreis im Sinne des § 1 Abs. 3 Satz 1 das Verfahren eröffnet wird, oder, im Falle des § 1 Abs. 2 Satz 2, die Feststellung, daß das Verfahren nur für den Antragsteller eröffnet wird;
 
-3.
+3. die Feststellung, für welche Anspruchsklasse im Sinne des § 1 Abs. 4 das Verfahren eröffnet wird, im Falle des § 1 Abs. 5 auch die Feststellung, daß das Verfahren nur mit Wirkung für Ansprüche wegen Sachschäden eröffnet wird;
 
-4.
+4. Angaben über Namen, ständigen Aufenthalt und gewerbliche Niederlassung des Antragstellers sowie der übrigen dem Gericht bekannten Schuldner von Ansprüchen, für welche die Haftung durch das Verteilungsverfahren beschränkt werden soll;
 
-5.
+5. Angaben über Namen, Flagge und Registerort des Schiffes;
 
-6.
+6. die Feststellung, daß die Haftungssumme eingezahlt worden ist, oder Angaben über Art und Höhe von etwa anstelle der Einzahlung der Haftungssumme geleisteten Sicherheiten einschließlich der Angabe, welchen Betrag der Haftungssumme die Sicherheitsleistung ersetzt; ist über eine Beschwerde nach § 12 Abs. 1 noch nicht entschieden, so enthält der Eröffnungsbeschluß auch den Hinweis, daß der Antragsteller gegen den Beschluß über die Festsetzung der Haftungssumme Beschwerde eingelegt hat;
 
-7.
+7. die Stunde der Eröffnung; § 27 Abs. 3 der Insolvenzordnung gilt entsprechend.
 
 (3) Der Beschluß über die Eröffnung des Verteilungsverfahrens soll mit dem Beschluß über die Festsetzung der Haftungssumme verbunden werden, wenn die festzusetzende Haftungssumme bereits eingezahlt worden ist.
 
@@ -151,13 +167,15 @@ Aufforderung
 
 ### § 8 — Wirkungen der Eröffnung
 
-(1) Mit der Eröffnung des Verteilungsverfahrens gilt der Fonds als errichtet. Unbeschadet des Absatzes 2 Satz 2 beschränkt sich die Haftung der Personen, die zu dem im Eröffnungsbeschluß bezeichneten Personenkreis gehören, für alle Ansprüche, die auf die Haftungssumme. An dem Verteilungsverfahren nehmen alle Gläubiger von Ansprüchen teil, für welche die Haftung nach Satz 2 beschränkt worden ist.
+(1) Mit der Eröffnung des Verteilungsverfahrens gilt der Fonds als errichtet. Unbeschadet des Absatzes 2 Satz 2 beschränkt sich die Haftung der Personen, die zu dem im Eröffnungsbeschluß bezeichneten Personenkreis gehören, für alle Ansprüche, die
 
-1.
+1. aus dem im Eröffnungsbeschluß bezeichneten Ereignis entstanden sind,
 
-2.
+2. der Haftungsbeschränkung nach den §§ 611 bis 616 des Handelsgesetzbuchs unterliegen und
 
-3.
+3. zu der Anspruchsklasse, im Falle des § 1 Abs. 5 zu den Ansprüchen wegen Sachschäden gehören, für die das Verfahren eröffnet worden ist,
+
+auf die Haftungssumme. An dem Verteilungsverfahren nehmen alle Gläubiger von Ansprüchen teil, für welche die Haftung nach Satz 2 beschränkt worden ist.
 
 (2) Ansprüche, für welche die Haftung durch das Verteilungsverfahren beschränkt worden ist, können nur nach den Vorschriften dieses Gesetzes verfolgt werden. Jedoch stehen die Vorschriften dieses Gesetzes der Verfolgung eines Anspruchs, für den der Schuldner seine Haftung beschränken kann, nach Aufhebung des Verteilungsverfahrens nicht entgegen, soweit der Anspruch aus der Haftungssumme nicht berichtigt worden ist und der Schuldner vor Eröffnung des Verfahrens zur Zahlung eines höheren Betrags als des bei der Verteilung der Haftungssumme auf diesen Anspruch entfallenen Anteils rechtskräftig verurteilt worden ist; § 20 Abs. 1 Satz 1, §§ 21, 22 und 24 finden keine Anwendung.
 
@@ -175,13 +193,15 @@ Aufforderung
 
 (1) Bei der Eröffnung des Verteilungsverfahrens bestellt das Gericht einen Sachwalter. § 56 Abs. 2 der Insolvenzordnung gilt entsprechend.
 
-(2) Der Sachwalter hat folgende Aufgaben und Befugnisse: Das Gericht kann den Sachwalter auch mit der Verwaltung von Sicherheiten beauftragen.
+(2) Der Sachwalter hat folgende Aufgaben und Befugnisse:
 
-1.
+1. Er kann gegen angemeldete Ansprüche Widerspruch erheben und Rechtsstreitigkeiten über die Ansprüche und das Recht ihrer Gläubiger auf Teilnahme an dem Verteilungsverfahren führen;
 
-2.
+2. er verwertet etwa geleistete Sicherheiten auf Anordnung des Gerichts;
 
-3.
+3. er treibt vom Antragsteller nach § 31 Abs. 1 zu tragende Kosten zur Haftungssumme bei, wenn deren Zahlung vom Gericht angeordnet worden ist.
+
+Das Gericht kann den Sachwalter auch mit der Verwaltung von Sicherheiten beauftragen.
 
 (3) Verbindlichkeiten, die der Sachwalter im Rahmen seiner Befugnisse begründet, sind auf Anordnung des Verteilungsgerichts aus der Haftungssumme zu begleichen.
 
@@ -199,17 +219,19 @@ Aufforderung
 
 (2) Die öffentliche Aufforderung enthält:
 
-1.
+1. die Aufforderung, alle Ansprüche, die aus dem in dem Eröffnungsbeschluß bezeichneten Ereignis entstanden sind und für welche die Haftung des Schuldners durch das Verteilungsverfahren beschränkt worden ist, innerhalb der in der öffentlichen Aufforderung bestimmten Frist bei dem Gericht anzumelden, auch soweit sie dem Gericht bereits auf andere Weise als durch Anmeldung des Gläubigers bekannt sind;
 
-2.
+2. den Hinweis, daß
 
-a)
+a) Ansprüche, für welche die Haftung des Antragstellers durch das Verteilungsverfahren beschränkt worden ist, sowie
 
-b)
+b) Ansprüche gegen andere Schuldner, die außer dem Antragsteller für einen Anspruch aus dem Ereignis haften und deren Haftung durch die Eröffnung des Verfahrens durch das Verteilungsverfahren beschränkt worden ist,
 
-3.
+nur nach Maßgabe der Vorschriften der Schiffahrtsrechtlichen Verteilungsordnung verfolgt werden können und daß die Gläubiger nicht angemeldeter Ansprüche nach diesen Vorschriften an der Verteilung der Haftungssumme nicht teilnehmen;
 
-4.
+3. die Aufforderung an alle Schuldner, die außer dem Antragsteller für einen Anspruch aus dem Ereignis haften und deren Haftung durch die Eröffnung des Verfahrens durch das Verteilungsverfahren beschränkt worden ist, innerhalb der in der öffentlichen Aufforderung bestimmten Frist dem Gericht ihre ladungsfähige Anschrift mitzuteilen, wenn sie von dem Fortgang des Verfahrens unterrichtet werden wollen;
+
+4. den Hinweis, daß auch die Schuldner, welche dieser Aufforderung nicht nachkommen, das Verfahren gegen sich gelten lassen müssen.
 
 (3) Ist das Verfahren nach § 1 Abs. 5 nur mit Wirkung für Ansprüche wegen Sachschäden eröffnet worden, so enthält die öffentliche Aufforderung außerdem die Aufforderung, nach Maßgabe des Absatzes 2 Nr. 1 alle Ansprüche wegen Personenschäden anzumelden, die aus dem im Eröffnungsbeschluß bezeichneten Ereignis entstanden sind und für welche die Haftung des Schuldners beschränkt worden wäre, wenn das Verfahren auch mit Wirkung für Ansprüche wegen Personenschäden eröffnet worden wäre.
 
@@ -237,8 +259,7 @@ b)
 
 (6) Solange das Gericht nach Absatz 3 Satz 2 oder nach Absatz 4 Satz 2 gehindert ist, der Erinnerung eines Gläubigers alsbald stattzugeben, kann es zur Abwendung eines schwer zu ersetzenden Nachteils zulassen, daß die Zwangsvollstreckung wegen eines Anspruchs, mit dem der Gläubiger an dem Verteilungsverfahren teilnimmt, bis zur Entscheidung über die Erinnerung insoweit betrieben wird, wie dies zur Vollziehung eines Arrests statthaft ist.
 
-## Dritter Abschnitt: Feststellung der Ansprüche. Erlöschen von
-Sicherungsrechten
+## Dritter Abschnitt: Feststellung der Ansprüche. Erlöschen von Sicherungsrechten
 
 ### § 13 — Anmeldung von Ansprüchen
 
@@ -268,8 +289,7 @@ Sicherungsrechten
 
 Der Schuldner eines Anspruchs, mit dem der Gläubiger an dem Verteilungsverfahren hätte teilnehmen können, kann den Anspruch in dem Verfahren geltend machen, soweit er ihn erfüllt hat. Hatte der Gläubiger den Anspruch bereits im Verteilungsverfahren geltend gemacht, so tritt der Schuldner in die Stellung des Gläubigers ein.
 
-### § 16 — Erweiterung des Verfahrens auf Ansprüche wegen
-Personenschäden
+### § 16 — Erweiterung des Verfahrens auf Ansprüche wegen Personenschäden
 
 (1) Ist das Verfahren nach § 1 Abs. 5 nur mit Wirkung für Ansprüche wegen Sachschäden eröffnet worden, so ändert das Gericht die Festsetzung der Haftungssumme ab, wenn gegen den Antragsteller Ansprüche wegen eines aus demselben Ereignis entstandenen Personenschadens angemeldet werden, für die die Haftung beschränkt werden kann und deren Summe den in Artikel 6 Abs. 1 Buchstabe a des Haftungsbeschränkungsübereinkommens bestimmten Haftungshöchstbetrag übersteigt. Nach dem Beginn des allgemeinen Prüfungstermins ist die Erweiterung des Verfahrens ausgeschlossen.
 
@@ -283,11 +303,11 @@ Personenschäden
 
 (1) Das Verteilungsgericht stellt das Verteilungsverfahren durch Beschluß ein, wenn nach der Eröffnung des Verfahrens
 
-1.
+1. die Haftungssumme rechtskräftig auf einen höheren Betrag festgesetzt, der Mehrbetrag jedoch nicht innerhalb der bestimmten Frist eingezahlt wird,
 
-2.
+2. im Falle des § 6 Abs. 5 die Sicherheit nicht in der bestimmten Frist ergänzt oder geleistet wird oder
 
-3.
+3. der Antrag auf Eröffnung des Verfahrens zurückgenommen wird.
 
 (2) Die Einstellung des Verfahrens ist öffentlich bekanntzumachen. § 11 Abs. 2 bis 4 gilt entsprechend. Erfolgt die Einstellung, nachdem in dem Verfahren bereits Ansprüche und das Recht ihrer Gläubiger auf Teilnahme an dem Verfahren festgestellt worden sind, so ist in der Bekanntmachung auf die Rechte der Gläubiger dieser Ansprüche nach § 20 Abs. 3 und 4 hinzuweisen.
 
@@ -311,11 +331,13 @@ Die angemeldeten Ansprüche werden hinsichtlich ihres Betrags und hinsichtlich d
 
 (4) Für Ansprüche, die nach § 14 Abs. 5 ohne Angabe eines Betrags angemeldet worden sind und für die auch bei der Verhandlung im Prüfungstermin ein Schätzungswert noch nicht ermittelt werden kann, gelten diese Vorschriften mit der Maßgabe, daß zunächst nur das Recht der Gläubiger auf Teilnahme an dem Verfahren bis zu dem bei der Anmeldung angegebenen Höchstbetrag für den Fall festgestellt wird, daß ein Anspruch bis zu dieser Höhe später feststellbar wird.
 
-(5) In dem Verfahren über einen nicht vom Schuldner erhobenen Widerspruch gegen einen Anspruch, für welchen ein mit der Vollstreckungsklausel versehener Schuldtitel, ein Endurteil oder ein Vollstreckungsbescheid vorliegt, braucht der Widersprechende den Titel nicht gegen sich gelten zu lassen, Die Verfolgung des Widerspruchs bleibt auch dann dem Widersprechenden überlassen, wenn er den Titel nach Satz 1 nicht gegen sich gelten zu lassen braucht.
+(5) In dem Verfahren über einen nicht vom Schuldner erhobenen Widerspruch gegen einen Anspruch, für welchen ein mit der Vollstreckungsklausel versehener Schuldtitel, ein Endurteil oder ein Vollstreckungsbescheid vorliegt, braucht der Widersprechende den Titel nicht gegen sich gelten zu lassen,
 
-1.
+1. wenn der Schuldner mit dem Gläubiger oder mit dessen Rechtsvorgänger arglistig zusammengewirkt hat, um dem Gläubiger im Verteilungsverfahren einen ungerechtfertigten Vorteil zu verschaffen, oder
 
-2.
+2. wenn der Schuldner den Rechtsstreit nachlässig geführt hat.
+
+Die Verfolgung des Widerspruchs bleibt auch dann dem Widersprechenden überlassen, wenn er den Titel nach Satz 1 nicht gegen sich gelten zu lassen braucht.
 
 (6) Ist die Feststellung eines Anspruchs durch die Aufnahme eines bereits anhängigen Rechtsstreits zu verfolgen, so kann der Widersprechende die Einlassung auf den Rechtsstreit verweigern, wenn die Voraussetzungen des Absatzes 5 Nr. 1 oder des Absatzes 5 Nr. 2 vorliegen. Wird die Weigerung vom Prozeßgericht für begründet erklärt, so hat der Gläubiger seinen Anspruch gegen den Widersprechenden im Wege einer neuen Klage zu verfolgen.
 
@@ -335,9 +357,7 @@ Die angemeldeten Ansprüche werden hinsichtlich ihres Betrags und hinsichtlich d
 
 Werden ein Anspruch und das Recht seines Gläubigers auf Teilnahme an dem Verteilungsverfahren festgestellt, so ordnet das Vollstreckungsgericht auf Antrag des Schuldners die endgültige Einstellung der Zwangsvollstreckung und die Aufhebung von Zwangsvollstreckungsmaßnahmen wegen des Anspruchs an. Die Anordnung darf erst nach Rechtskraft vollzogen werden.
 
-### § 22 — Erlöschen von Sicherungsrechten und endgültige
-Einstellung der Zwangsvollstreckung bei nicht angemeldeten
-Ansprüchen
+### § 22 — Erlöschen von Sicherungsrechten und endgültige Einstellung der Zwangsvollstreckung bei nicht angemeldeten Ansprüchen
 
 (1) Hat der Gläubiger einen Anspruch, für welchen die Haftung durch die Eröffnung des Verteilungsverfahrens durch das Verteilungsverfahren beschränkt worden ist, nicht angemeldet, so treten hinsichtlich der für den Anspruch bestehenden Sicherungsrechte die in § 20 Abs. 1 für den Fall der Feststellung eines angemeldeten Anspruchs bestimmten Rechtsfolgen mit der Beendigung des allgemeinen Prüfungstermins ein. Erfaßt das Verteilungsverfahren nach § 1 Abs. 2 Satz 2 nur Ansprüche gegen den Antragsteller, so gilt Satz 1 nur, soweit das Sicherungsrecht ausschließlich für einen Anspruch gegen den Antragsteller besteht.
 
@@ -375,13 +395,15 @@ Steht zwischen dem Gläubiger und dem Schuldner eines Anspruchs rechtskräftig f
 
 (3) Gläubiger, deren Ansprüche nicht festgestellt sind und für deren Ansprüche ein mit der Vollstreckungsklausel versehener Schuldtitel, ein Endurteil oder ein Vollstreckungsbescheid nicht vorliegt, haben bis zum Ablauf einer Ausschlußfrist von zwei Wochen nach der öffentlichen Bekanntmachung den Nachweis zu führen, daß und für welchen Betrag die Feststellungsklage erhoben oder das Verfahren in dem früher anhängigen Prozeß aufgenommen ist. Wird der Nachweis nicht rechtzeitig geführt, so werden die Ansprüche bei der vorzunehmenden Verteilung nicht berücksichtigt.
 
-(4) Bei der Verteilung werden die Anteile zurückbehalten, die auf entfallen.
+(4) Bei der Verteilung werden die Anteile zurückbehalten, die auf
 
-1.
+1. Ansprüche, die infolge eines bei der Prüfung erhobenen Widerspruchs im Prozeß befangen sind,
 
-2.
+2. Ansprüche, bei denen nur das Recht ihres Gläubigers auf Teilnahme an dem Verfahren, jedoch nicht der Betrag festgestellt ist (§ 19 Abs. 4),
 
-3.
+3. Ansprüche, die in dem Verfahren festgestellt sind, die der Gläubiger jedoch nach § 24 Satz 2 gerichtlich geltend gemacht hat,
+
+entfallen.
 
 (5) Macht der Schuldner eines Anspruchs, für den die Haftung durch das Verteilungsverfahren beschränkt worden ist, glaubhaft, daß wegen dieses Anspruchs die Zwangsvollstreckung im Ausland droht, so kann das Gericht den auf den Anspruch entfallenden Anteil zurückbehalten. Das Gericht kann die Entscheidung wegen veränderter Umstände abändern.
 
@@ -395,15 +417,13 @@ Soweit ein Anspruch, für den nach § 19 Abs. 4 zunächst nur das Recht des Glä
 
 Sobald nach einer ersten Verteilung ein weiterer hinreichender Betrag der Haftungssumme verfügbar wird, soll eine weitere Verteilung erfolgen.
 
-### § 29 — Aufhebung des Verfahrens.
+### § 29 — Aufhebung des Verfahrens. Nachtragsverteilung
 
 (1) Das Gericht beschließt die Aufhebung des Verteilungsverfahrens, wenn die Haftungssumme verteilt ist oder wenn nur noch Anteile nach § 26 Abs. 4 Nr. 1 und Nr. 3, § 33 zurückzubehalten sind. Auf Verlangen hat das Gericht jedem, der ein berechtigtes Interesse nachweist, eine Bescheinigung über die Aufhebung zu erteilen.
 
 (2) Wird nach der Aufhebung des Verteilungsverfahrens für den Gläubiger eines Anspruchs, für den ein Anteil nach § 26 Abs. 4 Nr. 1 oder Nr. 3 zurückbehalten worden ist, das Recht auf Teilnahme an dem Verfahren festgestellt oder ergibt sich, daß ein solcher Anspruch oder eine Zurückbehaltung wegen der Kosten nach § 33 nicht mehr zu berücksichtigen ist, so findet eine Nachtragsverteilung statt.
 
-## Fünfter Abschnitt: Nachträgliche Erweiterung des
-Verfahrens bei Ansprüchen der Anspruchsklasse A auf Antrag
-eines Schuldners
+## Fünfter Abschnitt: Nachträgliche Erweiterung des Verfahrens bei Ansprüchen der Anspruchsklasse A auf Antrag eines Schuldners
 
 ### § 30
 
@@ -417,22 +437,21 @@ eines Schuldners
 
 (5) Hinsichtlich des Verfahrens wegen des Mehrbetrags der Haftungssumme gilt derjenige, der die Erweiterung des Verfahrens nach Absatz 1 beantragt, als Antragsteller im Sinne dieses Gesetzes.
 
-## Sechster Abschnitt: Kosten aus der Bestellung eines
-Sachwalters und aus Rechtsstreitigkeiten über angemeldete Ansprüche
+## Sechster Abschnitt: Kosten aus der Bestellung eines Sachwalters und aus Rechtsstreitigkeiten über angemeldete Ansprüche
 
 ### § 31 — Kostentragung
 
 (1) Der Antragsteller trägt folgende Kosten:
 
-1.
+1. die Vergütung und die Auslagen des Sachwalters;
 
-2.
+2. die von dem Sachwalter aufgewandten Kosten der Verwaltung und Verwertung von Sicherheiten.
 
 (2) Der Haftungssumme fallen folgende Kosten zur Last:
 
-1.
+1. die Kosten von Rechtsstreitigkeiten über im Verteilungsverfahren angemeldete Ansprüche und über das Recht ihrer Gläubiger auf Teilnahme an dem Verfahren, welche aus der Prozeßführung des Sachwalters entstehen;
 
-2.
+2. die Kosten von Rechtsstreitigkeiten, welche nach § 19 Abs. 3 dieses Gesetzes in Verbindung mit § 183 Abs. 3 der Insolvenzordnung der Haftungssumme zur Last fallen.
 
 ### § 32 — Zahlung der vom Antragsteller zu tragenden Kosten
 
@@ -456,31 +475,33 @@ Ist bei dem Beginn der Verteilung ungewiß, ob im Verlauf des Verfahrens noch Ko
 
 ### § 35 — Antragsberechtigung
 
-Die Eröffnung eines Binnenschiffahrtsrechtlichen Verteilungsverfahrens können beantragen: sofern diese Person ihre Haftung für die aus einem bestimmten Ereignis entstandenen Ansprüche nach den §§ 4 bis 5n des Binnenschiffahrtsgesetzes beschränken können und wegen eines solchen Anspruchs ein gerichtliches Verfahren im Geltungsbereich dieses Gesetzes eingeleitet wird oder eingeleitet werden kann. Der Antrag kann auch von einem Versicherer gestellt werden, der die Haftung in bezug auf Ansprüche versichert, für welche die in Satz 1 genannten Personen ihre Haftung beschränken können.
+Die Eröffnung eines Binnenschiffahrtsrechtlichen Verteilungsverfahrens können beantragen:
 
-1.
+1. der Schiffseigner, der Eigentümer oder der Ausrüster eines Binnenschiffs, der Mieter oder Charterer, dem ein Binnenschiff zu dessen Verwendung überlassen wird, sowie jede Person, für deren Handeln, Unterlassen oder Verschulden sie haften,
 
-2.
+2. der Schiffseigner, der Eigentümer oder der Ausrüster eines Binnenschiffs, der von diesem aus Bergungsmaßnahmen durchführt, der Mieter oder Charterer, dem ein Binnenschiff zu dessen Verwendung überlassen wird und der von diesem aus Bergungsmaßnahmen durchführt, oder ein von dem Binnenschiff aus arbeitender Berger sowie jede Person, für deren Handeln, Unterlassen oder Verschulden der Schiffseigner, der Eigentümer, der Mieter oder Charterer, der Ausrüster oder der Berger haftet,
 
-3.
+3. ein Berger im Sinne von § 5c Abs. 1 Nr. 2 des Binnenschiffahrtsgesetzes sowie jede Person, für deren Handeln, Unterlassen oder Verschulden der Berger haftet,
+
+sofern diese Person ihre Haftung für die aus einem bestimmten Ereignis entstandenen Ansprüche nach den §§ 4 bis 5n des Binnenschiffahrtsgesetzes beschränken können und wegen eines solchen Anspruchs ein gerichtliches Verfahren im Geltungsbereich dieses Gesetzes eingeleitet wird oder eingeleitet werden kann. Der Antrag kann auch von einem Versicherer gestellt werden, der die Haftung in bezug auf Ansprüche versichert, für welche die in Satz 1 genannten Personen ihre Haftung beschränken können.
 
 ### § 36 — Anspruchsklassen
 
 (1) Abweichend von § 1 Abs. 4 zählen zu den im Binnenschiffahrtsrechtlichen Verteilungsverfahren zu bildenden Anspruchsklassen folgende Ansprüche:
 
-1.
+1. Anspruchsklasse A: Ansprüche wegen Personen- und Sachschäden nach § 4 Abs. 1, 2 und 3 des Binnenschiffahrtsgesetzes, soweit diese nicht zur Anspruchsklasse D zählen,
 
-2.
+2. Anspruchsklasse B: Ansprüche wegen Tötung oder Verletzung von Reisenden im Sinne von § 5k des Binnenschiffahrtsgesetzes,
 
-3.
+3. Anspruchsklasse C: Ansprüche aus Wrackbeseitigung nach § 4 Abs. 1, 4 des Binnenschiffahrtsgesetzes,
 
-4.
+4. Anspruchsklasse D: Ansprüche wegen Gefahrgutschäden nach § 5h Abs. 1 des Binnenschiffahrtsgesetzes.
 
 (2) Auf ein Binnenschiffahrtsrechtliches Verteilungsverfahren für Ansprüche der Anspruchsklasse A und der Anspruchsklasse D ist § 1 Abs. 5 mit folgenden Abweichungen anzuwenden:
 
-1.
+1. In allen Fällen muß die Summe der Ansprüche wegen Sachschäden, wenn es sich um Ansprüche der Anpruchsklasse A handelt, den in § 5f des Binnenschiffahrtsgesetzes oder, wenn es sich um Ansprüche der Anspruchsklasse D handelt, den in § 5h Abs. 2 Nr. 2 des Binnenschiffahrtsgesetzes bestimmten Haftungshöchstbetrag voraussichtlich übersteigen.
 
-2.
+2. Im Falle des § 1 Abs. 5 Nr. 1 darf, wenn Ansprüche wegen Personenschäden geltend gemacht werden können, die Summe dieser Ansprüche, wenn es sich um solche der Anspruchsklasse A handelt, den in § 5e des Binnenschiffahrtsgesetzes oder, wenn es sich um solche der Anspruchsklasse D handelt, den in § 5h Abs. 2 Nr. 1 des Binnenschiffahrtsgesetzes bestimmten Haftungshöchstbetrag voraussichtlich nicht übersteigen.
 
 (3) Ein Verteilungsverfahren erfaßt jeweils ausschließlich die aus demselben Ereignis entstandenen und zu derselben Anspruchsklasse im Sinne des Absatzes 1 gehörenden Ansprüche gegen alle Personen, die demselben Personenkreis im Sinne des § 35 Satz 1 angehören. Wird jedoch auf Antrag eines an Bord tätigen Lotsen ein Verteilungsverfahren eingeleitet, so erfaßt das Verfahren nur die Ansprüche gegen den Antragsteller; ein solches Verteilungsverfahren darf nur eröffnet werden, solange nicht für die aus demselben Ereignis entstandenen und zu derselben Anspruchsklasse gehörenden Ansprüche ein Verteilungsverfahren auf Antrag eines anderen, demselben Personenkreis im Sinne des § 35 Satz 1 angehörenden Schuldners eröffnet worden ist.
 
@@ -488,11 +509,13 @@ Die Eröffnung eines Binnenschiffahrtsrechtlichen Verteilungsverfahrens können 
 
 (1) Betrifft das Binnenschiffahrtsrechtliche Verteilungsverfahren ein Schiff, das in einem inländischen Schiffsregister eingetragen ist, so ist das Amtsgericht ausschließlich zuständig, bei dem das Schiffsregister geführt wird.
 
-(2) Betrifft das Binnenschifffahrtsrechtliche Verteilungsverfahren so ist das Amtsgericht ausschließlich zuständig, in dessen Bezirk der Antragsteller seine gewerbliche Niederlassung oder in Ermangelung einer solchen seinen gewöhnlichen Aufenthalt hat. Hat der Antragsteller weder eine gewerbliche Niederlassung noch einen gewöhnlichen Aufenthalt im Inland, so ist das Amtsgericht ausschließlich zuständig, in dessen Bezirk das Gericht seinen Sitz hat, das im ersten Rechtszug für eine Klage gegen den Antragsteller wegen eines Anspruchs, für den dieser seine Haftung beschränken kann, zuständig ist, oder in dessen Bezirk die Zwangsvollstreckung gegen den Antragsteller wegen eines solchen Anspruchs betrieben wird. Sind mehrere Gerichte zuständig, so schließt das Gericht, bei welchem zuerst die Eröffnung des Verfahrens beantragt worden ist, die übrigen aus.
+(2) Betrifft das Binnenschifffahrtsrechtliche Verteilungsverfahren
 
-1.
+1. ein Schiff, das nicht in einem inländischen Schiffsregister eingetragen ist, oder
 
-2.
+2. Ansprüche gegen die in § 35 Satz 1 Nr. 3 bezeichneten Personen,
+
+so ist das Amtsgericht ausschließlich zuständig, in dessen Bezirk der Antragsteller seine gewerbliche Niederlassung oder in Ermangelung einer solchen seinen gewöhnlichen Aufenthalt hat. Hat der Antragsteller weder eine gewerbliche Niederlassung noch einen gewöhnlichen Aufenthalt im Inland, so ist das Amtsgericht ausschließlich zuständig, in dessen Bezirk das Gericht seinen Sitz hat, das im ersten Rechtszug für eine Klage gegen den Antragsteller wegen eines Anspruchs, für den dieser seine Haftung beschränken kann, zuständig ist, oder in dessen Bezirk die Zwangsvollstreckung gegen den Antragsteller wegen eines solchen Anspruchs betrieben wird. Sind mehrere Gerichte zuständig, so schließt das Gericht, bei welchem zuerst die Eröffnung des Verfahrens beantragt worden ist, die übrigen aus.
 
 (3) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung die Binnenschiffahrtsrechtlichen Verteilungsverfahren für die Bezirke mehrerer Amtsgerichte einem von ihnen zuzuweisen, sofern die Zusammenfassung für eine sachdienliche Förderung oder schnellere Erledigung der Verfahren zweckmäßig ist. Die Landesregierungen können die Ermächtigung auf die Landesjustizverwaltungen übertragen.
 
@@ -502,21 +525,21 @@ Die Eröffnung eines Binnenschiffahrtsrechtlichen Verteilungsverfahrens können 
 
 (1) Der Antrag auf Eröffnung des Binnenschiffahrtsrechtlichen Verteilungsverfahrens muß enthalten:
 
-1.
+1. die genaue Bezeichnung des Ereignisses, aus dem die Ansprüche entstanden sind, für welche die Haftung durch das Verteilungsverfahren beschränkt werden soll;
 
-2.
+2. die Angabe, für welchen Personenkreis im Sinne des § 35 Satz 1 das Verfahren eröffnet werden soll, oder, im Falle des § 36 Abs. 3 Satz 2, die Angabe, daß das Verfahren nur für den Antragsteller eröffnet werden soll;
 
-3.
+3. die Angabe, für welche Anspruchsklasse im Sinne des § 36 Abs. 1 das Verfahren eröffnet werden soll, im Falle des § 1 Abs. 5 in Verbindung mit § 36 Abs. 2 auch die Angabe, daß das Verfahren nur mit Wirkung für Ansprüche wegen Sachschäden eröffnet werden soll;
 
-4.
+4. Angaben über Namen, ständigen Aufenthalt und gewerbliche Niederlassung des Antragstellers sowie der übrigen dem Antragsteller bekannten Schuldner von Ansprüchen, für welche die Haftung durch das Verteilungsverfahren beschränkt werden soll;
 
-5.
+5. Angaben über den Namen, die Nummer oder das sonstige Merkzeichen sowie den Registerort oder, wenn das Binnenschiff nicht in einem Schiffsregister eingetragen ist, über den Heimatort des Binnenschiffes;
 
-6.
+6. im Falle der Geltendmachung der Haftungsbeschränkung für Ansprüche der Anspruchsklasse A, C oder D die zur Berechnung der Haftungssumme notwendigen Angaben über die Bauart einschließlich Wasserverdrängung, Tragfähigkeit und Leistungsfähigkeit vorhandener Antriebsmaschinen, bei Anlagen und Geräten im Sinne des § 5e Abs. 1 Nr. 4 des Binnenschiffahrtsgesetzes über deren Wert;
 
-7.
+7. im Falle der Geltendmachung der Haftungsbeschränkung für Ansprüche der Anspruchsklasse B die zur Berechnung der Haftungssumme notwendigen Angaben über die Anzahl der Reisenden, die das Binnenschiff nach dem Schiffszeugnis befördern darf oder, wenn eine zulässige Höchstzahl nicht vorgeschrieben ist, zum Zeitpunkt des haftungsbegründenden Ereignisses tatsächlich befördert hat;
 
-8.
+8. die Angabe des Betrags und des Grundes der dem Antragsteller bekannten Ansprüche, für welche die Haftung durch das Verteilungsverfahren beschränkt werden soll.
 
 (2) Betrifft das Verteilungsverfahren ein Binnenschiff, das in einem Schiffsregister eingetragen ist, so ist dem Antrag eine beglaubigte Abschrift der Eintragung in diesem Register beizufügen.
 
@@ -530,22 +553,21 @@ Die vom Gericht festzusetzende Haftungssumme ist vom Zeitpunkt des zur Haftung f
 
 Der Beschluß über die Eröffnung des Binnenschiffahrtsrechtlichen Verteilungsverfahrens enthält außer den nach § 7 Abs. 2 Nr. 1, 4, 6 und 7 erforderlichen Feststellungen und Angaben insbesondere:
 
-1.
+1. die Feststellung, für welchen Personenkreis im Sinne des § 35 Satz 1 das Verfahren eröffnet wird, oder, im Falle des § 36 Abs. 3 Satz 2, die Feststellung, daß das Verfahren nur für den Antragsteller eröffnet wird;
 
-2.
+2. die Feststellung, für welche Anspruchsklasse im Sinne des § 36 Abs. 1 das Verfahren eröffnet wird, im Falle des § 1 Abs. 5 in Verbindung mit § 36 Abs. 2 auch die Feststellung, daß das Verfahren nur mit Wirkung für Ansprüche wegen Sachschäden eröffnet wird;
 
-3.
+3. Angaben über den Namen und Registerort oder, wenn das Binnenschiff nicht in einem Schiffsregister eingetragen ist, über den Heimatort des Binnenschiffes.
 
 ### § 41 — Wirkungen der Eröffnung
 
 Auf die Eröffnung des Binnenschiffahrtsrechtlichen Verteilungsverfahrens ist § 8 mit der Maßgabe anzuwenden, daß an die Stelle
 
-1.
+1. der Ansprüche, die der Haftungsbeschränkung nach den §§ 611 bis 616 des Handelsgesetzbuchs unterliegen, die Ansprüche treten, die der Haftungsbeschränkung nach den §§ 4 bis 5n des Binnenschiffahrtsgesetzes unterliegen, und
 
-2.
+2. der Ansprüche, die im Falle des § 1 Abs. 5 zu den Ansprüchen wegen Sachschäden gehören, die Ansprüche treten, die im Falle des § 1 Abs. 5 in Verbindung mit § 36 Abs. 2 zu den Ansprüchen wegen Sachschäden gehören.
 
-### § 42 — Öffentliche Aufforderung bei Verfahren nur mit Wirkung
-für Ansprüche wegen Sachschäden
+### § 42 — Öffentliche Aufforderung bei Verfahren nur mit Wirkung für Ansprüche wegen Sachschäden
 
 Die öffentliche Aufforderung hat, sofern das Verfahren nach § 1 Abs. 5 in Verbindung mit § 36 Abs. 2 nur mit Wirkung für Ansprüche wegen Sachschäden eröffnet worden ist, auch den in § 10 Abs. 3 genannten Inhalt.
 
@@ -557,9 +579,9 @@ Der Urkundsbeamte der Geschäftsstelle trägt angemeldete Ansprüche wegen Perso
 
 § 16 Abs. 1 Satz 1 ist auf ein Binnenschiffahrtsrechtliches Verteilungsverfahren für Ansprüche der Anspruchsklasse A oder der Anspruchsklasse D nach § 1 Abs. 5 in Verbindung mit § 36 Abs. 2 mit der Maßgabe anzuwenden, daß an die Stelle des in Artikel 6 Abs. 1 Buchstabe a des Haftungsbeschränkungsübereinkommens bestimmten Haftungshöchstbetrages folgender Betrag tritt:
 
-1.
+1. wenn es sich um Ansprüche der Anspruchsklasse A handelt, der in § 5e des Binnenschiffahrtsgesetzes bestimmte Haftungshöchstbetrag,
 
-2.
+2. wenn es sich um Ansprüche der Anspruchsklasse D handelt, der in § 5h Abs. 2 Nr. 1 des Binnenschiffahrtsgesetzes bestimmte Haftungshöchstbetrag.
 
 ### § 45 — Feststellung der Ansprüche
 
@@ -569,34 +591,35 @@ Die Eintragung festgestellter Ansprüche nach § 19 Abs. 2 gilt, wenn das Verfah
 
 (1) In einem Binnenschiffahrtsrechtlichen Verteilungsverfahren für Ansprüche der Anspruchsklasse A oder D haben Ansprüche wegen Beschädigung von Hafenanlagen, Hafenbecken, Wasserstraßen, Schleusen, Wehren, Brücken und Navigationshilfen Vorrang vor sonstigen Ansprüchen wegen Sachschäden.
 
-(2) Hat ein Binnenschiffahrtsrechtliches Verteilungsverfahren für Ansprüche der Anspruchsklasse A oder D Wirkung sowohl für Ansprüche wegen Personenschäden als auch für Ansprüche wegen Sachschäden, so sind gemäß § 23 Abs. 3 aus der Haftungssumme zum Zwecke der Verteilung zwei Teilsummen zu bilden. Die Höhe der Teilsummen berechnet sich abweichend von § 23 Abs. 3 Satz 2 wie folgt: Wird die Verteilung aus diesen Teilsummen vorgenommen, so werden Kosten, die aus einem Rechtsstreit über Ansprüche wegen Personenschäden entstanden sind, aus der für diese Ansprüche bestimmten Teilsumme und Kosten, die aus einem Rechtsstreit über Ansprüche wegen Sachschäden entstanden sind, aus der für diese Ansprüche bestimmten Teilsumme berichtigt.
+(2) Hat ein Binnenschiffahrtsrechtliches Verteilungsverfahren für Ansprüche der Anspruchsklasse A oder D Wirkung sowohl für Ansprüche wegen Personenschäden als auch für Ansprüche wegen Sachschäden, so sind gemäß § 23 Abs. 3 aus der Haftungssumme zum Zwecke der Verteilung zwei Teilsummen zu bilden. Die Höhe der Teilsummen berechnet sich abweichend von § 23 Abs. 3 Satz 2 wie folgt:
 
-1.
+1. Handelt es sich um Ansprüche der Anspruchsklasse A, so bestimmt sich die Höhe der ersten Teilsumme nach § 5e des Binnenschiffahrtsgesetzes und die Höhe der zweiten Teilsumme nach § 5f des Binnenschiffahrtsgesetzes.
 
-2.
+2. Handelt es sich um Ansprüche der Anspruchsklasse D, so bestimmt sich die Höhe der ersten Teilsumme nach § 5h Abs. 2 Nr. 1 des Binnenschiffahrtsgesetzes und die Höhe der zweiten Teilsumme nach § 5h Abs. 2 Nr. 2 des Binnenschiffahrtsgesetzes.
+
+Wird die Verteilung aus diesen Teilsummen vorgenommen, so werden Kosten, die aus einem Rechtsstreit über Ansprüche wegen Personenschäden entstanden sind, aus der für diese Ansprüche bestimmten Teilsumme und Kosten, die aus einem Rechtsstreit über Ansprüche wegen Sachschäden entstanden sind, aus der für diese Ansprüche bestimmten Teilsumme berichtigt.
 
 ### § 47 — Verzeichnis der Ansprüche
 
 Das vom Urkundsbeamten vor der Vornahme einer Verteilung nach § 26 Abs. 2 vorzulegende Verzeichnis ist sowohl bei Ansprüchen der Anspruchsklasse A als auch bei Ansprüchen der Anspruchsklasse D gegliedert nach Ansprüchen wegen Personenschäden und Ansprüchen wegen Sachschäden.
 
-### § 48 — Nachträgliche Erweiterung des Verfahrens bei Ansprüchen
-der Anspruchsklasse A oder D
+### § 48 — Nachträgliche Erweiterung des Verfahrens bei Ansprüchen der Anspruchsklasse A oder D
 
-Auf ein Binnenschiffahrtsrechtliches Verteilungsverfahren für Ansprüche der Anspruchsklasse A und D ist, wenn das Verfahren nach § 1 Abs. 5 in Verbindung mit § 36 Abs. 2 nur mit Wirkung für Ansprüche wegen Sachschäden eröffnet worden ist, § 30 mit der Maßgabe anzuwenden, daß an die Stelle des in Artikel 6 Abs. 1 Buchstabe a des Haftungsbeschränkungsübereinkommens bestimmten Haftungshöchstbetrages folgender Betrag tritt: Antragsberechtigt im Sinne des § 30 ist jedoch nur der Schuldner, der demselben Personenkreis im Sinne des § 35 Satz 1 angehört.
+Auf ein Binnenschiffahrtsrechtliches Verteilungsverfahren für Ansprüche der Anspruchsklasse A und D ist, wenn das Verfahren nach § 1 Abs. 5 in Verbindung mit § 36 Abs. 2 nur mit Wirkung für Ansprüche wegen Sachschäden eröffnet worden ist, § 30 mit der Maßgabe anzuwenden, daß an die Stelle des in Artikel 6 Abs. 1 Buchstabe a des Haftungsbeschränkungsübereinkommens bestimmten Haftungshöchstbetrages folgender Betrag tritt:
 
-1.
+1. wenn es sich um Ansprüche der Anspruchsklasse A handelt, der in § 5e des Binnenschiffahrtsgesetzes bestimmte Haftungshöchstbetrag;
 
-2.
+2. wenn es sich um Ansprüche der Anspruchsklasse D handelt, der in § 5h Abs. 2 Nr. 1 des Binnenschiffahrtsgesetzes bestimmte Haftungshöchstbetrag.
+
+Antragsberechtigt im Sinne des § 30 ist jedoch nur der Schuldner, der demselben Personenkreis im Sinne des § 35 Satz 1 angehört.
 
 ### § 49 — Kosten
 
 Die nach § 32 Abs. 3 der Haftungssumme endgültig zur Last fallenden Kosten sind auch dann mit Vorrang vor den festgestellten Ansprüchen zu berichtigen, wenn aus der Haftungssumme Teilsummen nach § 46 Abs. 2 gebildet werden.
 
-## Dritter Teil: Wirkungen der Errichtung eines Fonds in
-einem anderen Vertragsstaat
+## Dritter Teil: Wirkungen der Errichtung eines Fonds in einem anderen Vertragsstaat
 
-### § 50 — Errichtung eines Fonds nach dem
-Haftungsbeschränkungsübereinkommen
+### § 50 — Errichtung eines Fonds nach dem Haftungsbeschränkungsübereinkommen
 
 (1) Hat ein Gläubiger einen Anspruch gegen einen Fonds geltend gemacht, der entsprechend den Vorschriften des Haftungsbeschränkungsübereinkommens in einem anderen Vertragsstaat errichtet worden ist, so gilt für Zwangsvollstreckungen wegen eines solchen Anspruchs in das Vermögen eines Schuldners, von dem oder für den der Fonds errichtet worden ist, § 8 Abs. 4 und 5 entsprechend. Für eine Klage wegen eines solchen Anspruchs gegen einen Schuldner, von dem oder für den der Fonds errichtet worden ist, gilt § 8 Abs. 2 und 3 entsprechend, sofern das für die Errichtung und Verteilung des Fonds maßgebende Recht der Errichtung des Fonds diese Rechtsfolgen beilegt.
 
@@ -616,14 +639,16 @@ Haftungsbeschränkungsübereinkommen
 
 (3) Die Absätze 1 und 2 sind nur anzuwenden, wenn der Gläubiger einen Anspruch gegen den Fonds vor dem Gericht geltend machen kann, das den Fonds verwaltet, und wenn der Fonds für den Anspruch tatsächlich zur Verfügung steht und frei transferierbar ist.
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel III Sachgebiet D Abschnitt III
+### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel III Sachgebiet D Abschnitt III (BGBl. II 1990, 889, 960)
 
-Abschnitt III
+Abschnitt III Bundesrecht tritt in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft: ...
 
-3.
+3. Seerechtliche Verteilungsordnung vom 25. Juli 1986 (BGBl. I S. 1130), zuletzt geändert durch § 10 Nr. 2 Buchstabe a des Gesetzes vom 30. September 1988 (BGBl. I S. 1770),
 
-a)
+mit folgenden Maßgaben:
 
-b)
+a) Klagen nach § 20 Abs. 4 Satz 4 sind bei dem Kreisgericht des Verteilungsverfahrens zu erheben.
+
+b) (weggefallen)
 
 > Anhang EV Abschn. III Nr. 3 Buchst. a Kursivdruck: Nicht mehr anzuwenden gem. § 17 Nr. 3 u. nach Maßgabe d. § 14 G v. 26.6.1992 I 1147 (RpflAnpG) mWv 1.7.1992

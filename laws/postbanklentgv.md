@@ -2,7 +2,7 @@
 
 **Abkürzung:** PostbankLEntgV
 **Ausfertigungsdatum:** 2007-12-13
-**Stand:** Zuletzt geändert durch Art. 1 V v. 9.9.2024 I Nr. 280
+**Stand:** Zuletzt geändert durch Art. 1 V v. 4.9.2026 I Nr. 258
 
 ---
 
@@ -29,6 +29,26 @@ Den Beamtinnen und Beamten mit Dienstbezügen, die bei der Deutschen Bank AG bes
 (3) Der Gesamtbetriebsrat wird über die Höhe der nach den Absätzen 1 und 2 ermittelten Leistungsbudgets und die Anzahl der Beamtinnen und Beamten je Leistungsbudget unterrichtet.
 
 ### § 4 — Ermittlung des Zahlbetrages
+
+(1) Zur Ermittlung der auf die einzelnen Beamtinnen und Beamten entfallenden Zahlbeträge wird für jede Laufbahngruppe gesondert jede Beamtin und jeder Beamte entsprechend der jeweiligen Zielbewertungsstufe oder der Leistungsbewertungsstufe mit folgenden Faktoren gewichtet:
+
+| Zielbewertungsstufe | Faktor |
+| --- | --- |
+| Ziele sind nicht erreicht (Punktwert 1,00 – 1,49) | 0 |
+| Ziele sind annähernd erreicht (Punktwert 1,50 – 2,49) | 0,5 |
+| Ziele sind erreicht (Punktwert 2,5 – 3,49) | 1,0 |
+| Ziele sind übertroffen (Punktwert 3,5 – 4,49) | 1,25 |
+| Ziele sind deutlich übertroffen (Punktwert 4,50 – 5,00) | 1,5 |
+
+| Leistungsbewertungsstufe | Faktor |
+| --- | --- |
+| Erfüllt die Anforderungen nicht (Punktwert: 1,00 – 1,49) | 0 |
+| Erfüllt die Anforderungen annähernd (Punktwert 1,50 – 2,49) | 0,5 |
+| Erfüllt stets die Anforderungen (Punktwert 2,50 – 3,49) | 1,0 |
+| Übertrifft die Anforderungen (Punktwert 3,50 – 4,49) | 1,25 |
+| Übertrifft die Anforderungen deutlich (Punktwert 4,50 – 5,00) | 1,5 |
+
+Teilzeitbeschäftigte werden auf Vollzeitbeschäftigte umgerechnet.
 
 (2) Der Quotient aus dem auf die jeweilige Laufbahngruppe entfallenden Leistungsbudget nach § 3 Absatz 1 und 2 und dem nach Absatz 1 ermittelten gewichteten Ergebnis dieser Laufbahngruppe ergibt den auf die Beamtinnen und Beamten dieser Laufbahngruppe mit der Zielbewertungsstufe „Ziele sind erreicht“ oder der Leistungsbewertungsstufe „Erfüllt stets die Anforderungen“ jeweils entfallenden Zahlbetrag des Leistungsentgelts. Für die übrigen Beamtinnen und Beamten wird dieser Betrag mit dem Faktor multipliziert, welcher der durch die Beamtinnen und Beamten jeweils erreichten Zielbewertungsstufe oder der Leistungsbeurteilungsstufe entspricht.
 
@@ -68,6 +88,8 @@ Den Beamtinnen und Beamten mit Dienstbezügen, die bei der Deutschen Bank AG bes
 
 5. gegebenenfalls Führungsverhalten.
 
+Die Leistungsbeurteilung ist unter Verwendung eines Formblatts nach den vorgenannten Beurteilungskriterien durch Punktvergabe vorzunehmen. Die sich aus der Leistungsbeurteilung ergebende Gesamtpunktzahl ist einer der Leistungsbeurteilungsstufen nach § 4 Abs. 1 zuzuordnen.
+
 (2) Wer die Dienstvorgesetztenbefugnisse gegenüber der Beamtin oder dem Beamten wahrnimmt, eröffnet ihr oder ihm die Leistungsbeurteilung innerhalb von acht Wochen nach Ablauf des Beurteilungszeitraums im Rahmen eines Gesprächs. Dies kann auch durch eine Beauftragte oder einen Beauftragten geschehen. Zur Vorbereitung auf das Gespräch erhält sie oder er mindestens zwei Wochen vorher den Entwurf der Leistungsbeurteilung. § 6 Abs. 2 Satz 7 und 8 gilt entsprechend.
 
 (3) § 5 Abs. 3 gilt entsprechend.
@@ -100,4 +122,4 @@ Eine Zielbewertung oder Leistungsbeurteilung entfällt, wenn die Beamtin oder de
 
 (3) § 6 Absatz 1 des Bundesbesoldungsgesetzes gilt entsprechend.
 
-(4) Die Filialzulage wird letztmalig für März 2026 gewährt.
+(4) Die Filialzulage wird letztmalig für August 2028 gewährt.

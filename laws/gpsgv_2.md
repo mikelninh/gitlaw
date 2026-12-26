@@ -146,6 +146,8 @@ Im Sinne dieser Verordnung
 
 4. der Hersteller die Anforderungen gemäß § 4 Absatz 1 und 2 erfüllt hat.
 
+Besteht Grund zu der Annahme, dass ein Spielzeug nicht mit den Anforderungen nach § 10 dieser Verordnung und Anhang II der Richtlinie 2009/48/EG übereinstimmt, darf ein Einführer dieses Spielzeug nicht in den Verkehr bringen, bevor die Konformität des Spielzeugs mit diesen Anforderungen hergestellt ist. Wenn mit dem Spielzeug ein Risiko verbunden ist, unterrichtet der Einführer den Hersteller und die zuständigen Marktüberwachungsbehörden der Mitgliedstaaten, in denen sie das Spielzeug auf dem Markt bereitgestellt haben, hierüber.
+
 (3) Solange sich ein Spielzeug in seinem Verantwortungsbereich befindet, ist jeder Einführer dafür verantwortlich, dass die Lagerungs- oder Transportbedingungen nicht die Übereinstimmung des Spielzeugs mit den Anforderungen nach § 10 dieser Verordnung und Anhang II der Richtlinie 2009/48/EG beeinträchtigen.
 
 (4) Die Einführer haben über einen Zeitraum von zehn Jahren nach dem Inverkehrbringen des Spielzeugs eine Abschrift der EG-Konformitätserklärung für die Marktüberwachungsbehörden bereit zu halten und dafür zu sorgen, dass sie den Marktüberwachungsbehörden die technischen Unterlagen auf Verlangen vorlegen können.
@@ -164,6 +166,8 @@ Im Sinne dieser Verordnung
 
 3. der Hersteller und der Einführer die Anforderungen von § 4 Absatz 1 und 2 sowie von § 6 Absatz 5 Satz 2 erfüllt haben.
 
+Besteht Grund zu der Annahme, dass ein Spielzeug nicht mit den Anforderungen nach § 10 dieser Verordnung und Anhang II der Richtlinie 2009/48/EG übereinstimmt, darf der Händler dieses Spielzeug erst auf dem Markt bereit stellen, nachdem es mit diesen Anforderungen in Übereinstimmung gebracht wurde. Wenn mit dem Spielzeug ein Risiko verbunden ist, hat der Händler außerdem den Hersteller oder den Einführer sowie die für den Händler zuständige Marktüberwachungsbehörde darüber zu unterrichten.
+
 (3) Händler, die der Auffassung sind oder Grund zu der Annahme haben, dass ein von ihnen auf dem Markt bereitgestelltes Spielzeug nicht den einschlägigen Harmonisierungsrechtsvorschriften der Gemeinschaft entspricht, stellen sicher, dass die erforderlichen Korrekturmaßnahmen ergriffen werden, um die Übereinstimmung dieses Spielzeugs mit diesen Anforderungen herzustellen, das Spielzeug erforderlichenfalls zurückzunehmen oder es zurückzurufen. § 3 Absatz 5 Satz 2 gilt entsprechend.
 
 (4) Die Händler haben der zuständigen Marktüberwachungsbehörde auf deren begründetes Verlangen alle Informationen und Unterlagen auszuhändigen, die für den Nachweis der Konformität des Spielzeugs erforderlich sind. § 4 Absatz 4 Satz 3 und § 6 Absatz 3 gelten für den Händler entsprechend.
@@ -179,6 +183,8 @@ Die Wirtschaftsakteure benennen den Marktüberwachungsbehörden auf deren Verlan
 1. von denen sie ein Spielzeug bezogen haben und
 
 2. an die sie ein Spielzeug abgegeben haben.
+
+Der Hersteller muss die in Satz 1 genannten Informationen über einen Zeitraum von zehn Jahren ab dem Inverkehrbringen bereithalten. Die übrigen Wirtschaftsakteure müssen die in Satz 1 genannten Informationen über einen Zeitraum von zehn Jahren nach dem Bezug des Spielzeugs bereithalten.
 
 ### § 10 — Wesentliche Sicherheitsanforderungen
 
@@ -211,6 +217,8 @@ Die Wirtschaftsakteure benennen den Marktüberwachungsbehörden auf deren Verlan
 1. Anhang III der Richtlinie 2009/48/EG und
 
 2. den einschlägigen Modulen des Beschlusses Nr. 768/2008/EG des Europäischen Parlaments und des Rates über einen gemeinsamen Rechtsrahmen für die Vermarktung von Produkten und zur Aufhebung des Beschlusses 93/465/EWG des Rates vom 9. Juli 2008 (ABl. L 218 vom 13.8.2008, S. 82).
+
+Sie ist auf dem neuesten Stand zu halten. Die EG-Konformitätserklärung entspricht in ihrem Aufbau dem Muster in Anhang III der Richtlinie 2009/48/EG. Sie ist in deutscher Sprache abzufassen. Sie wird in die Sprache oder die Sprachen übersetzt, die von dem Mitgliedstaat der Europäischen Union vorgeschrieben sind, in dem das Spielzeug in den Verkehr gebracht oder auf dessen Markt es bereitgestellt wird.
 
 (3) Mit der Ausstellung der EG-Konformitätserklärung übernimmt der Hersteller die Verantwortung für die Konformität des Spielzeugs.
 
@@ -292,7 +300,11 @@ Ergreifen die zuständigen Behörden in dieser Verordnung geregelte Maßnahmen o
 
 4. die Art und Dauer der ergriffenen Maßnahmen und
 
-5. die Ursachen der Nichtkonformität, insbesondere ob diese darauf zurückzuführen ist, dass a)das Spielzeug die in dieser Verordnung festgelegten Anforderungen hinsichtlich des Schutzes der Gesundheit von Menschen nicht erfüllt oderb)die angewandten harmonisierten Normen, deren Fundstellen im Amtsblatt der Europäischen Union veröffentlicht worden sind, mangelhaft sind sowie das Spielzeug die in dieser Verordnung festgelegten Anforderungen hinsichtlich des Schutzes der Gesundheit von Menschen nicht erfüllt oder die angewandten harmonisierten Normen, deren Fundstellen im Amtsblatt der Europäischen Union veröffentlicht worden sind, mangelhaft sind sowie
+5. die Ursachen der Nichtkonformität, insbesondere ob diese darauf zurückzuführen ist, dass
+
+a) das Spielzeug die in dieser Verordnung festgelegten Anforderungen hinsichtlich des Schutzes der Gesundheit von Menschen nicht erfüllt oder
+
+b) die angewandten harmonisierten Normen, deren Fundstellen im Amtsblatt der Europäischen Union veröffentlicht worden sind, mangelhaft sind sowie
 
 6. die Argumente des betroffenen Wirtschaftsakteurs.
 

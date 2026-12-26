@@ -1,6 +1,4 @@
-# Vierte Verordnung zur Änderung der Verordnung über die Anerkennung von
-Systemen und Einrichtungen der sozialen Sicherheit als gesetzliche
-Rentenversicherungen
+# Vierte Verordnung zur Änderung der Verordnung über die Anerkennung von Systemen und Einrichtungen der sozialen Sicherheit als gesetzliche Rentenversicherungen
 
 **Abkürzung:** FRG§15VÄndV 4
 **Ausfertigungsdatum:** 1978-04-10
@@ -30,3 +28,5 @@ Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes in Verbindung
 Diese Verordnung tritt mit Wirkung vom 1. April 1978 in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Arbeit und Sozialordnung

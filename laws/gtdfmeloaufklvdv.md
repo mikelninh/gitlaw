@@ -3,6 +3,7 @@
 **Abkürzung:** GtDFmEloAufklVDV
 **Ausfertigungsdatum:** 2021-05-03
 **Stand:** Geändert durch Art. 2 Abs. 28 V v. 11.3.2026 I Nr. 67
+**Hinweis:** Ersetzt V 2030-7-14-2 v. 22.8.2006 I 2057 (LAP-gDFm/EloAufklBundV)
 
 ---
 
@@ -198,13 +199,21 @@ Das Auswahlverfahren besteht aus einem schriftlichen und einem mündlichen Teil.
 
 (1) In den Vorbereitungsdienst für den gehobenen technischen Verwaltungsdienst des Bundes im Verwendungsbereich Fernmelde- und Elektronische Aufklärung kann eingestellt werden, wer
 
-1. über einen der folgenden Abschlüsse verfügt: a)einen Bachelorabschluss in einem Studiengang, der die für die Laufbahnaufgaben erforderlichen wissenschaftlichen und methodischen Kenntnisse vermittelt, oderb)einen mit dem in Buchstabe a genannten Abschluss gleichwertigen Abschluss, insbesondere als Diplom-Ingenieurin oder Diplom-Ingenieur der Elektrotechnik oder Informationstechnik, Diplom-Informatikerin oder Diplom-Informatiker, Diplom-Mathematikerin oder Diplom-Mathematiker, Dolmetscherin oder Dolmetscher oder als Übersetzerin oder Übersetzer, einen Bachelorabschluss in einem Studiengang, der die für die Laufbahnaufgaben erforderlichen wissenschaftlichen und methodischen Kenntnisse vermittelt, oder einen mit dem in Buchstabe a genannten Abschluss gleichwertigen Abschluss, insbesondere als Diplom-Ingenieurin oder Diplom-Ingenieur der Elektrotechnik oder Informationstechnik, Diplom-Informatikerin oder Diplom-Informatiker, Diplom-Mathematikerin oder Diplom-Mathematiker, Dolmetscherin oder Dolmetscher oder als Übersetzerin oder Übersetzer,
+1. über einen der folgenden Abschlüsse verfügt:
+
+a) einen Bachelorabschluss in einem Studiengang, der die für die Laufbahnaufgaben erforderlichen wissenschaftlichen und methodischen Kenntnisse vermittelt, oder
+
+b) einen mit dem in Buchstabe a genannten Abschluss gleichwertigen Abschluss, insbesondere als Diplom-Ingenieurin oder Diplom-Ingenieur der Elektrotechnik oder Informationstechnik, Diplom-Informatikerin oder Diplom-Informatiker, Diplom-Mathematikerin oder Diplom-Mathematiker, Dolmetscherin oder Dolmetscher oder als Übersetzerin oder Übersetzer,
 
 2. erfolgreich am Auswahlverfahren teilgenommen hat,
 
 3. nach amtsärztlichem Gutachten die gesundheitlichen Anforderungen des gehobenen technischen Verwaltungsdienstes des Bundes im Verwendungsbereich Fernmelde- und Elektronische Aufklärung erfüllt,
 
-4. als Bewerberin oder Bewerber für den Geschäftsbereich des Bundesministeriums der Verteidigung a)erklärt, auch für Einsätze und Übungen außerhalb des Bundesgebiets zur Verfügung zu stehen, sowieb)mindestens einer erweiterten Sicherheitsüberprüfung unterzogen worden ist und für wen eine erweiterte Sicherheitsüberprüfung mit Sicherheitsermittlungen mindestens eingeleitet worden ist, erklärt, auch für Einsätze und Übungen außerhalb des Bundesgebiets zur Verfügung zu stehen, sowie mindestens einer erweiterten Sicherheitsüberprüfung unterzogen worden ist und für wen eine erweiterte Sicherheitsüberprüfung mit Sicherheitsermittlungen mindestens eingeleitet worden ist,
+4. als Bewerberin oder Bewerber für den Geschäftsbereich des Bundesministeriums der Verteidigung
+
+a) erklärt, auch für Einsätze und Übungen außerhalb des Bundesgebiets zur Verfügung zu stehen, sowie
+
+b) mindestens einer erweiterten Sicherheitsüberprüfung unterzogen worden ist und für wen eine erweiterte Sicherheitsüberprüfung mit Sicherheitsermittlungen mindestens eingeleitet worden ist,
 
 5. als Bewerberin oder Bewerber für den Bundesnachrichtendienst einer erweiterten Sicherheitsüberprüfung mit Sicherheitsermittlungen unterzogen worden ist.
 
@@ -462,9 +471,17 @@ Die Laufbahnprüfung besteht aus
 
 (1) Mitglieder einer Prüfungskommission für die Bewertung der schriftlichen Prüfung sind
 
-1. im Prüfungsgebiet „Rechtsgrundlagen in der Praxis für den gehobenen technischen Verwaltungsdienst des Bundes im Verwendungsbereich Fernmelde- und Elektronische Aufklärung“ a)eine Beamtin oder ein Beamter des höheren nichttechnischen Verwaltungsdienstes als Vorsitzende oder Vorsitzender undb)mindestens eine Beamtin oder ein Beamter des höheren oder gehobenen nichttechnischen Verwaltungsdienstes als Beisitzende oder Beisitzender, eine Beamtin oder ein Beamter des höheren nichttechnischen Verwaltungsdienstes als Vorsitzende oder Vorsitzender und mindestens eine Beamtin oder ein Beamter des höheren oder gehobenen nichttechnischen Verwaltungsdienstes als Beisitzende oder Beisitzender,
+1. im Prüfungsgebiet „Rechtsgrundlagen in der Praxis für den gehobenen technischen Verwaltungsdienst des Bundes im Verwendungsbereich Fernmelde- und Elektronische Aufklärung“
 
-2. in den nicht in Nummer 1 genannten Prüfungsgebieten a)jeweils eine Beamtin oder ein Beamter des höheren oder des gehobenen technischen Verwaltungsdienstes des Bundes im Verwendungsbereich Fernmelde- und Elektronische Aufklärung als Vorsitzende oder Vorsitzender undb)jeweils mindestens eine Beamtin oder ein Beamter des höheren oder des gehobenen technischen Verwaltungsdienstes des Bundes im Verwendungsbereich Fernmelde- und Elektronische Aufklärung als Beisitzende oder Beisitzender. jeweils eine Beamtin oder ein Beamter des höheren oder des gehobenen technischen Verwaltungsdienstes des Bundes im Verwendungsbereich Fernmelde- und Elektronische Aufklärung als Vorsitzende oder Vorsitzender und jeweils mindestens eine Beamtin oder ein Beamter des höheren oder des gehobenen technischen Verwaltungsdienstes des Bundes im Verwendungsbereich Fernmelde- und Elektronische Aufklärung als Beisitzende oder Beisitzender.
+a) eine Beamtin oder ein Beamter des höheren nichttechnischen Verwaltungsdienstes als Vorsitzende oder Vorsitzender und
+
+b) mindestens eine Beamtin oder ein Beamter des höheren oder gehobenen nichttechnischen Verwaltungsdienstes als Beisitzende oder Beisitzender,
+
+2. in den nicht in Nummer 1 genannten Prüfungsgebieten
+
+a) jeweils eine Beamtin oder ein Beamter des höheren oder des gehobenen technischen Verwaltungsdienstes des Bundes im Verwendungsbereich Fernmelde- und Elektronische Aufklärung als Vorsitzende oder Vorsitzender und
+
+b) jeweils mindestens eine Beamtin oder ein Beamter des höheren oder des gehobenen technischen Verwaltungsdienstes des Bundes im Verwendungsbereich Fernmelde- und Elektronische Aufklärung als Beisitzende oder Beisitzender.
 
 (2) Mitglieder einer Prüfungskommission für die mündliche Prüfung sind
 
@@ -473,6 +490,8 @@ Die Laufbahnprüfung besteht aus
 2. zwei Beamtinnen oder Beamte des gehobenen technischen Verwaltungsdienstes des Bundes im Verwendungsbereich Fernmelde- und Elektronische Aufklärung als Beisitzende und
 
 3. eine Beamtin oder ein Beamter des gehobenen nichttechnischen Verwaltungsdienstes als Beisitzende oder Beisitzender.
+
+Wird mit dem Vorsitz der mündlichen Prüfung eine Beamtin oder ein Beamter des höheren nichttechnischen Verwaltungsdienstes beauftragt, so tritt an die Stelle der oder des Beisitzenden nach Satz 1 Nummer 3 eine weitere Beamtin oder ein weiterer Beamter des gehobenen technischen Verwaltungsdienstes des Bundes im Verwendungsbereich Fernmelde- und Elektronische Aufklärung.
 
 (3) Arbeitnehmerinnen und Arbeitnehmer sowie Soldatinnen und Soldaten können als Mitglieder der Prüfungskommissionen bestellt werden, wenn sie über die erforderlichen Fähigkeiten und Kenntnisse verfügen und nach ihrer Persönlichkeit geeignet sind.
 
@@ -517,6 +536,8 @@ Die Laufbahnprüfung besteht aus
 1. drei Klausuren mit Aufgaben aus den Inhalten der Lehrgänge nach den §§ 24, 25 und 27,
 
 2. einer Klausur mit Aufgaben aus den Inhalten des Lehrgangs nach § 26.
+
+Bei den Klausuren nach Satz 1 Nummer 1 ist die Zusammenfassung von Inhalten aus mehreren Lehrgängen in einer Klausur zulässig.
 
 (3) Die Aufgaben für die Klausuren nach Absatz 2 Satz 1 Nummer 1 bestimmt das Prüfungsamt auf Vorschlag der Schule für Strategische Aufklärung der Bundeswehr und der Schule des Bundesnachrichtendienstes. Die Aufgaben für die Klausur nach Absatz 2 Satz 1 Nummer 2 bestimmt das Prüfungsamt auf Vorschlag des Bildungszentrums der Bundeswehr.
 
@@ -606,11 +627,34 @@ Die Laufbahnprüfung besteht aus
 
 3. die Laufbahnprüfung für nicht bestanden erklären.
 
+Die Entscheidung ist mit einer Rechtsbehelfsbelehrung zu versehen.
+
 (4) Wird eine Täuschung erst nach Abschluss der mündlichen Prüfung bekannt oder kann sie erst nach Abschluss der mündlichen Prüfung nachgewiesen werden, so kann das Prüfungsamt nach Anhörung der Einstellungsbehörde die Laufbahnprüfung innerhalb von fünf Jahren nach dem Tag der mündlichen Prüfung für nicht bestanden erklären. Der Bescheid ist mit einer Rechtsbehelfsbelehrung zu versehen.
 
 (5) Die Betroffenen sind vor der Entscheidung nach den Absätzen 1 bis 4 anzuhören.
 
 ### § 55 — Bewertungen der Leistungen
+
+(1) Die Leistungen werden wie folgt bewertet:
+
+| Prozentualer Anteil der erreichten Leistungspunkte an der erreichbaren Leistungspunktzahl | Rangpunkte/ Rangpunktzahl | Note | Notendefinition |
+| --- | --- | --- | --- |
+| 93,70 bis 100,00 | 15 | sehr gut (1) | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 87,50 bis 93,69 | 14 |  |  |
+| 83,40 bis 87,49 | 13 | gut (2) | eine Leistung, die den Anforderungen voll entspricht |
+| 79,20 bis 83,39 | 12 |  |  |
+| 75,00 bis 79,19 | 11 |  |  |
+| 70,90 bis 74,99 | 10 | befriedigend (3) | eine Leistung, die im Allgemeinen den Anforderungen entspricht |
+| 66,70 bis 70,89 | 9 |  |  |
+| 62,50 bis 66,69 | 8 |  |  |
+| 58,40 bis 62,49 | 7 | ausreichend (4) | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 54,20 bis 58,39 | 6 |  |  |
+| 50,00 bis 54,19 | 5 |  |  |
+| 41,70 bis 49,99 | 4 | mangelhaft (5) | eine Leistung, die den Anforderungen nicht entspricht, die jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden könnten |
+| 33,40 bis 41,69 | 3 |  |  |
+| 25,00 bis 33,39 | 2 |  |  |
+| 12,50 bis 24,99 | 1 | ungenügend (6) | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden könnten |
+| 0,00 bis 12,49 | 0 |  |  |
 
 (2) Schriftliche Leistungen werden mit Leistungspunkten bewertet. Bei der Bewertung sind neben der fachlichen Leistung die Gliederung und die Klarheit der Darstellung sowie das Ausdrucksvermögen angemessen zu berücksichtigen.
 
@@ -643,6 +687,8 @@ Die Laufbahnprüfung besteht aus
 3. die Durchschnittsrangpunktzahl der schriftlichen Prüfung mit 40 Prozent und
 
 4. die Durchschnittsrangpunktzahl der mündlichen Prüfung mit 30 Prozent.
+
+Für die Festsetzung der Abschlussnote wird die Rangpunktzahl der Laufbahnprüfung kaufmännisch auf eine ganze Zahl gerundet, sofern die Rangpunktzahl mehr als fünf beträgt.
 
 (4) Die oder der Vorsitzende der Prüfungskommission teilt den Anwärterinnen und Anwärtern, die die Laufbahnprüfung bestanden haben, die erreichten Rangpunkte mit und erläutert sie auf Wunsch kurz mündlich.
 

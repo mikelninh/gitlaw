@@ -2,14 +2,98 @@
 
 **Abkürzung:** BPersVWO
 **Ausfertigungsdatum:** 1974-09-23
-**Stand:** Neugefasst durch Bek. v. 1.12.1994 I 3653;
+**Stand:** zuletzt geändert durch Art. 23 G v. 9.6.2021 I 1614
+**Hinweis:** Neugefasst durch Bek. v. 1.12.1994 I 3653;
 
 ---
 
 ### Inhaltsübersicht
 
-## Erster Abschnitt: Gemeinsame Vorschriften
-über Vorbereitung und Durchführung der Wahl
+| Erster Teil |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Wahl des Personalrates |  |  |  |  |  |  |
+|  |  | Erster Abschnitt |  |  |  |  |  |
+|  |  |  | Gemeinsame Vorschriften über Vorbereitung und Durchführung der Wahl |  |  |  |  |
+|  |  |  |  |  |  | § 1 | Wahlvorstand, Wahlhelfer |
+|  |  |  |  |  |  | § 2 | Feststellung der Beschäftigtenzahl, Wählerverzeichnis |
+|  |  |  |  |  |  | § 3 | Einsprüche gegen das Wählerverzeichnis |
+|  |  |  |  |  |  | § 4 | Vorabstimmungen |
+|  |  |  |  |  |  | § 5 | Ermittlung der Zahl der zu wählenden Personalratsmitglieder, Verteilung der Sitze auf die Gruppen |
+|  |  |  |  |  |  | § 6 | Wahlausschreiben |
+|  |  |  |  |  |  | § 7 | Wahlvorschläge, Einreichungsfrist |
+|  |  |  |  |  |  | § 8 | Inhalt der Wahlvorschläge |
+|  |  |  |  |  |  | § 9 | Sonstige Erfordernisse |
+|  |  |  |  |  |  | § 10 | Behandlung der Wahlvorschläge durch den Wahlvorstand, ungültige Wahlvorschläge |
+|  |  |  |  |  |  | § 11 | Nachfrist für die Einreichung von Wahlvorschlägen |
+|  |  |  |  |  |  | § 12 | Bezeichnung der Wahlvorschläge |
+|  |  |  |  |  |  | § 13 | Bekanntmachung der Wahlvorschläge |
+|  |  |  |  |  |  | § 14 | Sitzungsniederschriften |
+|  |  |  |  |  |  | § 15 | Ausübung des Wahlrechts, Stimmzettel, ungültige Stimmabgabe |
+|  |  |  |  |  |  | § 16 | Wahlhandlung |
+|  |  |  |  |  |  | § 17 | Schriftliche Stimmabgabe |
+|  |  |  |  |  |  | § 18 | Behandlung der schriftlich abgegebenen Stimmen |
+|  |  |  |  |  |  | § 19 | Stimmabgabe bei Nebenstellen und Teilen von Dienststellen |
+|  |  |  |  |  |  | § 20 | Feststellung des Wahlergebnisses |
+|  |  |  |  |  |  | § 21 | Wahlniederschrift |
+|  |  |  |  |  |  | § 22 | Benachrichtigung der gewählten Bewerber |
+|  |  |  |  |  |  | § 23 | Bekanntmachung des Wahlergebnisses |
+|  |  |  |  |  |  | § 24 | Aufbewahrung der Wahlunterlagen |
+|  |  | Zweiter Abschnitt |  |  |  |  |  |
+|  |  |  | Besondere Vorschriften für die Wahl mehrerer |  |  |  |  |
+|  |  |  | Personalratsmitglieder oder Gruppenvertreter |  |  |  |  |
+|  |  |  |  | Erster Unterabschnitt |  |  |  |
+|  |  |  |  |  | Wahlverfahren bei Vorliegen mehrerer Wahlvorschläge (Verhältniswahl) |  |  |
+|  |  |  |  |  |  | § 25 | Voraussetzungen für Verhältniswahl, Stimmzettel, Stimmabgabe |
+|  |  |  |  |  |  | § 26 | Ermittlung der gewählten Gruppenvertreter bei Gruppenwahl |
+|  |  |  |  |  |  | § 27 | Ermittlung der gewählten Gruppenvertreter bei gemeinsamer Wahl |
+|  |  |  |  | Zweiter Unterabschnitt |  |  |  |
+|  |  |  |  |  | Wahlverfahren bei Vorliegen eines Wahlvorschlages (Personenwahl) |  |  |
+|  |  |  |  |  |  | § 28 | Voraussetzungen für Personenwahl, Stimmzettel, Stimmabgabe |
+|  |  |  |  |  |  | § 29 | Ermittlung der gewählten Bewerber |
+|  |  | Dritter Abschnitt |  |  |  |  |  |
+|  |  |  | Besondere Vorschriften für die Wahl eines Personalratsmitgliedes oder eines Gruppenvertreters (Personenwahl) |  |  |  |  |
+|  |  |  |  |  |  | § 30 | Voraussetzungen für Personenwahl, Stimmzettel, Stimmabgabe, Wahlergebnis |
+|  |  | Vierter Abschnitt |  |  |  |  |  |
+|  |  |  | Wahl der Vertreter der nichtständig Beschäftigten |  |  |  |  |
+|  |  |  |  |  |  | § 31 | (weggefallen) |
+| Zweiter Teil |  |  |  |  |  |  |  |
+|  | Wahl des Bezirkspersonalrates |  |  |  |  |  |  |
+|  |  |  |  |  |  | § 32 | Entsprechende Anwendungen der Vorschriften über die Wahl des Personalrates |
+|  |  |  |  |  |  | § 33 | Leitung der Wahl |
+|  |  |  |  |  |  | § 34 | Feststellung der Beschäftigtenzahl, Wählerverzeichnis |
+|  |  |  |  |  |  | § 35 | Ermittlung der Zahl der zu wählenden Bezirkspersonalratsmitglieder, Verteilung der Sitze auf die Gruppen |
+|  |  |  |  |  |  | § 36 | Gleichzeitige Wahl |
+|  |  |  |  |  |  | § 37 | Wahlausschreiben |
+|  |  |  |  |  |  | § 38 | Bekanntmachungen des Bezirkswahlvorstandes |
+|  |  |  |  |  |  | § 39 | Sitzungsniederschriften |
+|  |  |  |  |  |  | § 40 | Stimmabgabe, Stimmzettel |
+|  |  |  |  |  |  | § 41 | Feststellung und Bekanntmachung des Wahlergebnisses |
+| Dritter Teil |  |  |  |  |  |  |  |
+|  | Wahl des Hauptpersonalrates |  |  |  |  |  |  |
+|  |  |  |  |  |  | § 42 | Entsprechende Anwendung der Vorschriften über die Wahl des Bezirkspersonalrates |
+|  |  |  |  |  |  | § 43 | Leitung der Wahl |
+|  |  |  |  |  |  | § 44 | Durchführung der Wahl nach Bezirken |
+| Vierter Teil |  |  |  |  |  |  |  |
+|  | Wahl des Gesamtpersonalrates |  |  |  |  |  |  |
+|  |  |  |  |  |  | § 45 | Entsprechende Anwendung der Vorschriften über die Wahl des Personalrates |
+| Fünfter Teil |  |  |  |  |  |  |  |
+|  | Wahl der Jugend- und Auszubildendenvertreter |  |  |  |  |  |  |
+|  |  |  |  |  |  | § 46 | Vorbereitung und Durchführung der Wahl der Jugend- und Auszubildendenvertretung |
+|  |  |  |  |  |  | § 47 | Wahl der Jugend- und Auszubildendenstufenvertretungen |
+| Sechster Teil |  |  |  |  |  |  |  |
+|  | Besondere Verwaltungszweige |  |  |  |  |  |  |
+|  |  |  |  |  |  | § 48 | (weggefallen) |
+|  |  |  |  |  |  | § 49 | Personalvertretungen im Bundesnachrichtendienst |
+|  |  |  |  |  |  | § 49a | Personalvertretungen bei der Deutschen Bundespost |
+|  |  |  |  |  |  | § 50 | Wahl einer Personalvertretung im Inland durch Beschäftigte in Dienststellen des Bundes im Ausland |
+|  |  |  |  |  |  | § 51 | Vertrauensperson der lokal Beschäftigten (§ 120 des Gesetzes) |
+| Siebter Teil |  |  |  |  |  |  |  |
+|  | Schlußvorschriften |  |  |  |  |  |  |
+|  |  |  |  |  |  | § 52 | Berechnung von Fristen |
+|  |  |  |  |  |  | § 53 | Übergangsregelung |
+|  |  |  |  |  |  | § 54 | Inkrafttreten |
+
+## Erster Abschnitt: Gemeinsame Vorschriften über Vorbereitung und Durchführung der Wahl
 
 ### § 1 — Wahlvorstand, Wahlhelfer
 
@@ -48,6 +132,8 @@
 2. die Durchführung gemeinsamer Wahl (§ 19 Abs. 2 des Gesetzes) oder
 
 3. die Geltung von Nebenstellen oder Teilen einer Dienststelle als selbständige Dienststelle (§ 7 des Gesetzes)
+
+werden nur berücksichtigt, wenn ihr Ergebnis dem Wahlvorstand binnen sechs Arbeitstagen seit der Bekanntgabe nach § 1 Abs. 3 vorliegt und dem Wahlvorstand glaubhaft gemacht wird, daß das Ergebnis unter Leitung eines aus mindestens drei wahlberechtigten Beschäftigten bestehenden Abstimmungsvorstandes in geheimen und in den Fällen der Nummern 1 und 2 nach Gruppen getrennten Abstimmungen zustande gekommen ist. Dem Abstimmungsvorstand muß ein Mitglied jeder in der Dienststelle, in den Fällen des Satzes 1 Nr. 3 der Nebenstelle oder des Teils der Dienststelle, vertretenen Gruppe angehören.
 
 (2) Der Wahlvorstand hat in der Bekanntgabe nach § 1 Abs. 3 auf die in Absatz 1 bezeichneten Fristen hinzuweisen.
 
@@ -121,6 +207,8 @@
 
 2. bei gemeinsamer Wahl Personalratsmitglieder
 
+zu wählen sind.
+
 (2) Die Namen der einzelnen Bewerber sind auf dem Wahlvorschlag untereinander aufzuführen und mit fortlaufenden Nummern zu versehen. Außer dem Familiennamen sind der Vorname, das Geburtsdatum, die Amts- oder Funktionsbezeichnung, die Gruppenzugehörigkeit und, soweit Sicherheitsbedürfnisse nicht entgegenstehen, die Beschäftigungsstelle anzugeben. Bei gemeinsamer Wahl sind in dem Wahlvorschlag die Bewerber jeweils nach Gruppen zusammenzufassen. Der Wahlvorschlag darf keine Änderungen enthalten; gegebenenfalls ist ein neuer Wahlvorschlag zu fertigen und zu unterzeichnen.
 
 (3) Jeder Wahlvorschlag der Beschäftigten muß nach § 20 Absatz 1 bis 3 des Gesetzes
@@ -130,6 +218,8 @@
 2. bei gemeinsamer Wahl von mindestens einem Zwanzigstel der wahlberechtigten Beschäftigten, jedoch mindestens von drei wahlberechtigten Beschäftigten,
 
 3. bei gemeinsamer Wahl, wenn gruppenfremde Bewerber vorgeschlagen werden, von mindestens einem Zehntel der wahlberechtigten Angehörigen der Gruppe, für die sie vorgeschlagen sind,
+
+unterzeichnet sein. Bruchteile eines Zehntels oder Zwanzigstels werden auf ein volles Zehntel oder Zwanzigstel aufgerundet. In jedem Falle genügen bei Gruppenwahl die Unterschriften von 50 wahlberechtigten Gruppenangehörigen, bei gemeinsamer Wahl die Unterschriften von 50 wahlberechtigten Beschäftigten. Macht eine in der Dienststelle vertretene Gewerkschaft einen Wahlvorschlag, so muß dieser von zwei in der Dienststelle beschäftigten Beauftragten, die einer der in der Dienststelle vertretenen Gewerkschaften angehören, unterzeichnet sein. Hat der Wahlvorstand Zweifel, ob eine Beauftragung durch eine in der Dienststelle vertretene Gewerkschaft tatsächlich vorliegt, kann er verlangen, daß die Gewerkschaft den Auftrag bestätigt; dies soll schriftlich erfolgen. Entsprechendes gilt bei Zweifeln, ob ein Beauftragter einer in der Dienststelle vertretenen Gewerkschaft als Mitglied angehört.
 
 (4) Aus dem Wahlvorschlag der Beschäftigten soll zu ersehen sein, welcher Beschäftigte zur Vertretung des Vorschlages gegenüber dem Wahlvorstand und zur Entgegennahme von Erklärungen und Entscheidungen des Wahlvorstandes berechtigt ist (Listenvertreter). Fehlt eine Angabe hierüber, gilt der Unterzeichner als berechtigt, der an erster Stelle steht. In den Fällen des Absatzes 3 Satz 4 kann die Gewerkschaft einen der von ihr beauftragten Vorschlagsberechtigten oder einen anderen in der Dienststelle Beschäftigten, der Mitglied der Gewerkschaft ist, als Listenvertreter benennen.
 
@@ -145,8 +235,7 @@
 
 (4) Eine Verbindung von Wahlvorschlägen ist unzulässig.
 
-### § 10 — Behandlung der Wahlvorschläge durch den Wahlvorstand,
-ungültige Wahlvorschläge
+### § 10 — Behandlung der Wahlvorschläge durch den Wahlvorstand, ungültige Wahlvorschläge
 
 (1) Der Wahlvorstand vermerkt auf den Wahlvorschlägen den Tag und die Uhrzeit des Eingangs. Im Falle des Absatzes 5 ist auch der Zeitpunkt des Eingangs des berichtigten Wahlvorschlages zu vermerken.
 
@@ -163,6 +252,8 @@ ungültige Wahlvorschläge
 2. ohne die schriftliche Zustimmung der Bewerber eingereicht sind,
 
 3. infolge von Streichungen gemäß Absatz 4 nicht mehr die erforderliche Anzahl von Unterschriften aufweisen,
+
+hat der Wahlvorstand gegen schriftliche Empfangsbestätigung, erforderlichenfalls durch eingeschriebenen Brief, mit der Aufforderung zurückzugeben, die Mängel binnen drei Arbeitstagen seit dem Zugang der Aufforderung zu beseitigen. Werden die Mängel nicht fristgerecht beseitigt, sind diese Wahlvorschläge ungültig.
 
 ### § 11 — Nachfrist für die Einreichung von Wahlvorschlägen
 
@@ -192,8 +283,7 @@ ungültige Wahlvorschläge
 
 Der Wahlvorstand fertigt über jede Sitzung, in der er einen Beschluß gefaßt hat, eine Niederschrift, die mindestens den Wortlaut des Beschlusses enthält. Sie ist von sämtlichen Mitgliedern des Wahlvorstandes zu unterzeichnen.
 
-### § 15 — Ausübung des Wahlrechts, Stimmzettel, ungültige
-Stimmabgabe
+### § 15 — Ausübung des Wahlrechts, Stimmzettel, ungültige Stimmabgabe
 
 (1) Wählen kann nur, wer in das Wählerverzeichnis eingetragen ist.
 
@@ -239,6 +329,8 @@ Stimmabgabe
 
 4. einen größeren Freiumschlag, der die Anschrift des Wahlvorstandes und als Absender den Namen und die Anschrift des Wahlberechtigten sowie den Vermerk "Schriftliche Stimmabgabe" trägt,
 
+auszuhändigen oder zu übersenden. Der Wahlvorstand soll dem Wähler ferner ein Merkblatt über die Art und Weise der schriftlichen Stimmabgabe (Absatz 2) aushändigen oder übersenden. Auf Antrag ist auch ein Abdruck des Wahlausschreibens auszuhändigen oder zu übersenden. Der Wahlvorstand hat die Aushändigung oder Übersendung im Wählerverzeichnis zu vermerken.
+
 (2) Der Wähler gibt seine Stimme in der Weise ab, daß er
 
 1. den Stimmzettel unbeobachtet persönlich kennzeichnet und in den Wahlumschlag legt,
@@ -246,6 +338,8 @@ Stimmabgabe
 2. die vorgedruckte Erklärung unter Angabe des Ortes und des Datums unterschreibt und
 
 3. den Wahlumschlag, in den der Stimmzettel gelegt ist, und die unterschriebene Erklärung (Absatz 1 Satz 1 Nr. 3) in dem Freiumschlag verschließt und diesen so rechtzeitig an den Wahlvorstand absendet oder übergibt, daß er vor Abschluß der Stimmabgabe vorliegt.
+
+Der Wähler kann, soweit unter den Voraussetzungen des § 16 Abs. 2 erforderlich, die in den Nummern 1 bis 3 bezeichneten Tätigkeiten durch eine Person seines Vertrauens verrichten lassen.
 
 ### § 18 — Behandlung der schriftlich abgegebenen Stimmen
 
@@ -261,6 +355,8 @@ Für die Beschäftigten von
 
 2. Nebenstellen oder Teilen einer Dienststelle, die räumlich weit von dieser entfernt liegen und nicht als selbständige Dienststellen nach § 7 des Gesetzes gelten,
 
+kann der Wahlvorstand die Stimmabgabe in diesen Stellen durchführen oder die schriftliche Stimmabgabe anordnen. Wird die schriftliche Stimmabgabe angeordnet, so hat der Wahlvorstand den wahlberechtigten Beschäftigten die in § 17 Abs. 1 bezeichneten Unterlagen zu übersenden.
+
 ### § 20 — Feststellung des Wahlergebnisses
 
 (1) Unverzüglich nach Abschluß der Wahl nimmt der Wahlvorstand öffentlich die Auszählung der Stimmen vor und stellt das Ergebnis fest.
@@ -272,6 +368,8 @@ Für die Beschäftigten von
 1. im Falle der Verhältniswahl die auf jede Vorschlagsliste,
 
 2. im Falle der Personenwahl die auf jeden einzelnen Bewerber
+
+entfallenen gültigen Stimmzettel zusammen.
 
 (4) Stimmzettel, über deren Gültigkeit oder Ungültigkeit der Wahlvorstand beschließt, weil sie zu Zweifeln Anlaß geben, sind mit fortlaufender Nummer zu versehen und von den übrigen Stimmzetteln gesondert bei den Wahlunterlagen aufzubewahren.
 
@@ -305,8 +403,7 @@ Der Wahlvorstand gibt das Wahlergebnis und die Namen der als Personalratsmitglie
 
 Die Wahlunterlagen (Niederschriften, Bekanntmachungen, Stimmzettel, Freiumschläge für die schriftliche Stimmabgabe usw.) werden vom Personalrat mindestens bis zur Durchführung der nächsten Personalratswahl aufbewahrt.
 
-## Erster Unterabschnitt: Wahlverfahren
-bei Vorliegen mehrerer Wahlvorschläge (Verhältniswahl)
+## Erster Unterabschnitt: Wahlverfahren bei Vorliegen mehrerer Wahlvorschläge (Verhältniswahl)
 
 ### § 25 — Voraussetzungen für Verhältniswahl, Stimmzettel, Stimmabgabe
 
@@ -315,6 +412,8 @@ bei Vorliegen mehrerer Wahlvorschläge (Verhältniswahl)
 1. bei Gruppenwahl für die betreffende Gruppe mehrere gültige Wahlvorschläge,
 
 2. bei gemeinsamer Wahl mehrere gültige Wahlvorschläge
+
+eingegangen sind. In diesen Fällen kann jeder Wähler seine Stimme nur für den gesamten Wahlvorschlag (Vorschlagsliste) abgeben.
 
 (2) Auf dem Stimmzettel sind die Vorschlagslisten in der nach § 12 Abs. 1 ermittelten Reihenfolge unter Angabe von Familienname, Vorname, Amts- oder Funktionsbezeichnung und Gruppenzugehörigkeit der an erster und zweiter Stelle benannten Bewerber, bei gemeinsamer Wahl der für die Gruppen an erster Stelle benannten Bewerber untereinander aufzuführen; bei Listen, die mit einem Kennwort versehen sind, ist auch das Kennwort anzugeben.
 
@@ -328,8 +427,7 @@ bei Vorliegen mehrerer Wahlvorschläge (Verhältniswahl)
 
 (3) Innerhalb der Vorschlagslisten sind die Sitze auf die Bewerber in der Reihenfolge ihrer Benennung (§ 8 Abs. 2) zu verteilen.
 
-### § 27 — Ermittlung der gewählten Gruppenvertreter bei gemeinsamer
-Wahl
+### § 27 — Ermittlung der gewählten Gruppenvertreter bei gemeinsamer Wahl
 
 (1) Bei gemeinsamer Wahl werden die Summen der auf die einzelnen Vorschlagslisten entfallenen Stimmen nebeneinandergestellt und der Reihe nach durch 1, 2, 3 usw. geteilt. Die jeder Gruppe zustehenden Sitze werden getrennt, jedoch unter Verwendung derselben Teilzahlen ermittelt. § 26 Abs. 1 Satz 2 und 3 gilt entsprechend.
 
@@ -337,17 +435,17 @@ Wahl
 
 (3) Innerhalb der Vorschlagslisten werden die den einzelnen Gruppen zustehenden Sitze auf die Angehörigen der entsprechenden Gruppe in der Reihenfolge ihrer Benennung verteilt.
 
-## Zweiter Unterabschnitt: Wahlverfahren
-bei Vorliegen eines Wahlvorschlages (Personenwahl)
+## Zweiter Unterabschnitt: Wahlverfahren bei Vorliegen eines Wahlvorschlages (Personenwahl)
 
-### § 28 — Voraussetzungen für Personenwahl, Stimmzettel,
-Stimmabgabe
+### § 28 — Voraussetzungen für Personenwahl, Stimmzettel, Stimmabgabe
 
 (1) Nach den Grundsätzen der Personenwahl ist zu wählen, wenn
 
 1. bei Gruppenwahl für die betreffende Gruppe nur ein gültiger Wahlvorschlag,
 
 2. bei gemeinsamer Wahl nur ein gültiger Wahlvorschlag
+
+eingegangen ist. In diesen Fällen kann jeder Wähler nur solche Bewerber wählen, die in dem Wahlvorschlag aufgeführt sind.
 
 (2) In den Stimmzettel werden die Bewerber aus dem Wahlvorschlag in unveränderter Reihenfolge unter Angabe von Familienname, Vorname, Amts- oder Funktionsbezeichnung und Gruppenzugehörigkeit übernommen. Der Wähler hat auf dem Stimmzettel die Namen der Bewerber anzukreuzen, für die er seine Stimme abgeben will. Der Wähler darf
 
@@ -363,12 +461,9 @@ Stimmabgabe
 
 (3) Bei gleicher Stimmenzahl entscheidet das Los.
 
-## Dritter Abschnitt: Besondere Vorschriften
-für die Wahl eines Personalratsmitgliedes oder eines
-Gruppenvertreters (Personenwahl)
+## Dritter Abschnitt: Besondere Vorschriften für die Wahl eines Personalratsmitgliedes oder eines Gruppenvertreters (Personenwahl)
 
-### § 30 — Voraussetzungen für Personenwahl, Stimmzettel, Stimmabgabe,
-Wahlergebnis
+### § 30 — Voraussetzungen für Personenwahl, Stimmzettel, Stimmabgabe, Wahlergebnis
 
 (1) Nach den Grundsätzen der Personenwahl ist zu wählen, wenn
 
@@ -376,21 +471,21 @@ Wahlergebnis
 
 2. bei gemeinsamer Wahl nur ein Personalratsmitglied
 
+zu wählen ist.
+
 (2) In den Stimmzettel werden die Bewerber aus den Wahlvorschlägen in alphabetischer Reihenfolge unter Angabe von Familienname, Vorname, Amts- oder Funktionsbezeichnung übernommen.
 
 (3) Der Wähler hat auf dem Stimmzettel den Namen des Bewerbers anzukreuzen, für den er seine Stimme abgeben will.
 
 (4) Gewählt ist der Bewerber, der die meisten Stimmen erhalten hat. Bei gleicher Stimmenzahl entscheidet das Los.
 
-## Vierter Abschnitt: Wahl der Vertreter
-der nichtständig Beschäftigten
+## Vierter Abschnitt: Wahl der Vertreter der nichtständig Beschäftigten
 
 ### § 31 — (weggefallen)
 
 ## Zweiter Teil: Wahl des Bezirkspersonalrates
 
-### § 32 — Entsprechende Anwendung der Vorschriften über die Wahl
-des Personalrates
+### § 32 — Entsprechende Anwendung der Vorschriften über die Wahl des Personalrates
 
 Für die Wahl des Bezirkspersonalrates gelten die §§ 1 bis 30 entsprechend, soweit sich aus den §§ 33 bis 41 nichts anderes ergibt.
 
@@ -494,8 +589,7 @@ Findet die Wahl des Bezirkspersonalrates zugleich mit der Wahl der Personalräte
 
 ## Dritter Teil: Wahl des Hauptpersonalrates
 
-### § 42 — Entsprechende Anwendung der Vorschriften über die Wahl des
-Bezirkspersonalrates
+### § 42 — Entsprechende Anwendung der Vorschriften über die Wahl des Bezirkspersonalrates
 
 Für die Wahl des Hauptpersonalrates gelten die §§ 32 bis 41 entsprechend, soweit sich aus den §§ 43 und 44 nichts anderes ergibt.
 
@@ -515,14 +609,15 @@ Der Hauptwahlvorstand leitet die Wahl des Hauptpersonalrates.
 
 4. Bekanntmachungen des Hauptwahlvorstandes an die übrigen örtlichen Wahlvorstände im Bereich der Behörde der Mittelstufe weiterzuleiten.
 
+Die Wahlvorstände bei den Behörden der Mittelstufe unterrichten in diesen Fällen die übrigen örtlichen Wahlvorstände im Bereich der Behörde der Mittelstufe darüber, daß die in den Nummern 1 bis 3 genannten Angaben an sie einzusenden sind.
+
 (2) Die Wahlvorstände bei den Behörden der Mittelstufe fertigen über die Zusammenstellung der Wahlergebnisse (Absatz 1 Satz 1 Nr. 3) eine Niederschrift.
 
 (3) Die Wahlvorstände bei den Behörden der Mittelstufe übersenden dem Hauptwahlvorstand unverzüglich eingeschrieben oder fernschriftlich die in Absatz 1 Satz 1 Nr. 1, 2 genannten Zusammenstellungen und die Niederschrift über die Zusammenstellung der Wahlergebnisse (Absatz 2).
 
 ## Vierter Teil: Wahl des Gesamtpersonalrates
 
-### § 45 — Entsprechende Anwendung der Vorschriften über die Wahl des
-Personalrates
+### § 45 — Entsprechende Anwendung der Vorschriften über die Wahl des Personalrates
 
 Für die Wahl des Gesamtpersonalrates gelten die §§ 32 bis 41 entsprechend.
 
@@ -575,6 +670,8 @@ Für den Bundesnachrichtendienst gilt diese Wahlordnung mit folgenden Abweichung
 (1) Der Personalrat bestellt spätestens drei Wochen vor dem Ablauf der Amtszeit der Vertrauensperson der lokal Beschäftigten drei lokal Beschäftigte als Wahlvorstand und bestimmt einen von ihnen als Vorsitzenden. Hat der Personalrat den Wahlvorstand nicht fristgemäß bestellt oder besteht in der Dienststelle kein Personalrat, so bestellt der Leiter der Dienststelle den Wahlvorstand. Sind lokal Beschäftigte nicht oder nicht in ausreichender Zahl zur Übernahme des Wahlvorstandsamtes bereit, können wahlberechtigte Beschäftigte bestellt werden.
 
 (2) Der Wahlvorstand hat unverzüglich eine Versammlung der lokal Beschäftigten einzuberufen. In dieser Versammlung ist die Wahl der Vertrauensperson und ihrer Stellvertreter durchzuführen.
+
+(3) Ist eine geheime Wahl vorzunehmen (§ 120 Absatz 2 Satz 1 zweiter Halbsatz des Gesetzes), so ist wie folgt zu verfahren: Der Wahlvorstand verteilt unbeschriebene Stimmzettel von gleicher Farbe und Größe. Jeder Wähler schreibt den Namen eines Kandidaten auf seinen Stimmzettel, faltet diesen so, daß der Name verdeckt wird, und übergibt ihn dem Wahlvorstand. Dieser legt den Stimmzettel in Gegenwart des Wählers ungeöffnet in einen dafür bestimmten Behälter und hält den Namen des Wählers in einer Liste fest. Der Wahlvorstand trifft Vorkehrungen, daß die Wähler ihren Stimmzettel unbeobachtet beschreiben können. Hat der Wahlvorstand festgestellt, daß die Wahlhandlung beendet ist, zählt er unverzüglich und ohne Unterbrechung öffentlich die Stimmen aus und stellt das Ergebnis fest.
 
 (4) Zur Vertrauensperson gewählt ist der Kandidat, der die meisten Stimmen erhalten hat. Der Kandidat mit der zweithöchsten Stimmenzahl ist zum ersten Stellvertreter, der mit der dritthöchsten Stimmenzahl zum zweiten Stellvertreter gewählt. Bei gleicher Stimmenzahl entscheidet das Los.
 

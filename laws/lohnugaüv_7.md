@@ -2,7 +2,7 @@
 
 **Abkürzung:** LohnUGAÜV 7
 **Ausfertigungsdatum:** 2026-06-19
-**Stand:** Die V tritt gem. § 3 am 1.10.2027 außer Kraft
+**Hinweis:** Die V tritt gem. § 3 am 1.10.2027 außer Kraft
 
 ---
 
@@ -20,11 +20,20 @@ Diese Verordnung findet Anwendung auf alle Arbeitgeber, die als Verleiher Dritte
 
 (2) Das Mindestentgelt beträgt:
 
-1. vom 1. Juli 2026 bis zum 31. August 2026:14,96 Euro,
+1.
 
-2. vom 1. September 2026 bis zum 31. März 2027:15,33 Euro,
+| vom 1. Juli 2026 bis zum 31. August 2026: | 14,96 Euro, |
+| --- | --- |
 
-3. vom 1. April 2027 bis zum 30. September 2027:15,87 Euro.
+2.
+
+| vom 1. September 2026 bis zum 31. März 2027: | 15,33 Euro, |
+| --- | --- |
+
+3.
+
+| vom 1. April 2027 bis zum 30. September 2027: | 15,87 Euro. |
+| --- | --- |
 
 (3) Höhere Entgeltansprüche aufgrund von anderen Tarifverträgen, betrieblichen oder einzelvertraglichen Vereinbarungen bleiben unberührt.
 

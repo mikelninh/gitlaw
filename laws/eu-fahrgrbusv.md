@@ -26,7 +26,7 @@ Auf Grund des § 8 Absatz 1 Nummer 2 und 3 des EU-Fahrgastrechte-Kraftomnibus-Ge
 
 ### § 2 — Ordnungswidrigkeiten
 
-Ordnungswidrig im Sinne des § 9 Absatz 1 des
+Ordnungswidrig im Sinne des § 9 Absatz 1 des EU-Fahrgastrechte-Kraftomnibus-Gesetzes handelt, wer gegen die Verordnung (EU) Nr. 181/2011 des Europäischen Parlaments und des Rates vom 16. Februar 2011 über die Fahrgastrechte im Kraftomnibusverkehr und zur Änderung der Verordnung (EG) Nr. 2006/2004 (ABl. L 55 vom 28.2.2011, S. 1) verstößt, indem er vorsätzlich oder fahrlässig
 
 1. entgegen Artikel 9 Absatz 1 sich weigert, eine Reservierung vorzunehmen, einen Fahrschein auszustellen oder auf sonstige Weise zur Verfügung zu stellen oder eine Person an Bord des Fahrzeugs zu nehmen,
 

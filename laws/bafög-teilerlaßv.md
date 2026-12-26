@@ -40,6 +40,8 @@ Die Abschlußprüfung ist dem Kalenderjahr zuzurechnen, in dem das Gesamtergebni
 
 2. wenn dies im Hinblick auf die Vergleichbarkeit der Abschlußprüfungen erforderlich ist, für einen Ausbildungs- oder Studiengang mehrere Vergleichsgruppen sowie bei Lehramtsstudiengängen, auch an einzelnen Hochschulen, Vergleichsgruppen für Fachrichtungen oder Fächerkombinationen
 
+bilden. -& (2) In den Magisterstudiengängen wird eine eigene Vergleichsgruppe gebildet für jedes Fach, in dem nach der jeweiligen Prüfungsordnung die Haus- oder Magisterarbeit angefertigt werden konnte; Absatz 1 Satz 2 ist entsprechend anzuwenden.
+
 (3) Abweichend von Absatz 1 ist in den Fällen des § 18b Abs. 2 Satz 4 und 6 des Gesetzes eine Vergleichsgruppe aus allen Geförderten zu bilden, bei denen das Bestehen oder Nichtbestehen der Abschlußprüfung festgestellt worden ist; Absatz 1 Satz 2 und Absatz 2 sind entsprechend anzuwenden.
 
 ### § 6 — Bildung der Rangfolge
@@ -52,8 +54,7 @@ Die Abschlußprüfung ist dem Kalenderjahr zuzurechnen, in dem das Gesamtergebni
 
 (4) Soweit bei der Einordnung nach den Absätzen 2 und 3 nur eine Stelle hinter dem Komma zur Verfügung steht, geht bei Ranggleichheit in der Rangfolge jeweils der Prüfungsabsolvent, der seine Ausbildung in der geringeren Zahl von Fachsemestern abgeschlossen hat, dem Prüfungsabsolventen mit der nächst größeren Zahl von Fachsemestern vor.
 
-### § 7 — Besonderheiten bei der Vergleichsgruppen- und
-Rangfolgenbildung
+### § 7 — Besonderheiten bei der Vergleichsgruppen- und Rangfolgenbildung
 
 (1) In Ausbildungs- oder Studiengängen, in denen als Gesamtergebnis der Abschlußprüfung nur das Bestehen festgestellt wird oder in denen eine Abschlußprüfung nicht vorgesehen oder nicht vorgeschrieben ist, und in Fällen, in denen der Auszubildende die Abschlußprüfung an einer außerhalb des Geltungsbereichs des Gesetzes gelegenen Ausbildungsstätte abgelegt hat, (§ 18b Abs. 2 Satz 4 und 6 des Gesetzes), ist diese Verordnung mit der Maßgabe entsprechend anzuwenden, daß bei der Vergleichsgruppen- und Rangfolgenbildung nach den §§ 5 und 6 nur die geförderten Prüfungsabsolventen zu berücksichtigen sind.
 

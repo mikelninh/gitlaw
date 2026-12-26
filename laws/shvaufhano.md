@@ -1,5 +1,4 @@
-# Anordnung über die Aufhebung von Rechtsvorschriften auf dem Gebiet der
-freiwilligen Sach- und Haftpflichtversicherungen der Bürger
+# Anordnung über die Aufhebung von Rechtsvorschriften auf dem Gebiet der freiwilligen Sach- und Haftpflichtversicherungen der Bürger
 
 **Abkürzung:** SHVAufhAnO
 **Ausfertigungsdatum:** 1990-08-22
@@ -33,3 +32,5 @@ Der Versicherungsnehmer und der Versicherer können den Versicherungsvertrag zum
 -
 
 ### Schlußformel
+
+Geschäftsführender Minister der Finanzen

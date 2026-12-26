@@ -2,7 +2,7 @@
 
 **Abkürzung:** ImmoWertV 2022
 **Ausfertigungsdatum:** 2021-07-14
-**Stand:** Ersetzt V 213-1-7 v. 19.5.2010 I 639 (ImmoWertV)
+**Hinweis:** Ersetzt V 213-1-7 v. 19.5.2010 I 639 (ImmoWertV)
 
 ---
 
@@ -54,7 +54,19 @@ Auf Grund des § 199 Absatz 1 des Baugesetzbuchs in der Fassung der Bekanntmachu
 
 9. die Bodenbeschaffenheit,
 
-10. bei bebauten Grundstücken zusätzlich a)die Art der baulichen Anlagen,b)die Bauweise und die Baugestaltung der baulichen Anlagen,c)die Größe der baulichen Anlagen,d)die Ausstattung und die Qualität der baulichen Anlagen einschließlich ihrer energetischen Eigenschaften und ihrer Barrierefreiheit,e)der bauliche Zustand der baulichen Anlagen,f)das Alter, die Gesamtnutzungsdauer und die Restnutzungsdauer der baulichen Anlagen, die Art der baulichen Anlagen, die Bauweise und die Baugestaltung der baulichen Anlagen, die Größe der baulichen Anlagen, die Ausstattung und die Qualität der baulichen Anlagen einschließlich ihrer energetischen Eigenschaften und ihrer Barrierefreiheit, der bauliche Zustand der baulichen Anlagen, das Alter, die Gesamtnutzungsdauer und die Restnutzungsdauer der baulichen Anlagen,
+10. bei bebauten Grundstücken zusätzlich
+
+a) die Art der baulichen Anlagen,
+
+b) die Bauweise und die Baugestaltung der baulichen Anlagen,
+
+c) die Größe der baulichen Anlagen,
+
+d) die Ausstattung und die Qualität der baulichen Anlagen einschließlich ihrer energetischen Eigenschaften und ihrer Barrierefreiheit,
+
+e) der bauliche Zustand der baulichen Anlagen,
+
+f) das Alter, die Gesamtnutzungsdauer und die Restnutzungsdauer der baulichen Anlagen,
 
 11. bei landwirtschaftlichen Grundstücken Dauerkulturen und bei forstwirtschaftlichen Grundstücken die Bestockung,
 
@@ -118,6 +130,8 @@ Auf Grund des § 199 Absatz 1 des Baugesetzbuchs in der Fassung der Bekanntmachu
 
 3. Ermittlung des Verfahrenswerts.
 
+Bei der Ermittlung des vorläufigen Verfahrenswerts und des marktangepassten vorläufigen Verfahrenswerts sind § 7 und § 8 Absatz 2 zu beachten; bei der Ermittlung des Verfahrenswerts ist § 8 Absatz 3 zu beachten.
+
 (4) Der Verkehrswert ist aus dem Verfahrenswert des oder der angewendeten Wertermittlungsverfahren unter Würdigung seiner oder ihrer Aussagefähigkeit zu ermitteln.
 
 ### § 7 — Berücksichtigung der allgemeinen Wertverhältnisse
@@ -151,6 +165,8 @@ Auf Grund des § 199 Absatz 1 des Baugesetzbuchs in der Fassung der Bekanntmachu
 5. Bodenschätzen sowie
 
 6. grundstücksbezogenen Rechten und Belastungen.
+
+Die besonderen objektspezifischen Grundstücksmerkmale werden, wenn sie nicht bereits anderweitig berücksichtigt worden sind, erst bei der Ermittlung der Verfahrenswerte insbesondere durch marktübliche Zu- oder Abschläge berücksichtigt. Bei paralleler Durchführung mehrerer Wertermittlungsverfahren sind die besonderen objektspezifischen Grundstücksmerkmale, soweit möglich, in allen Verfahren identisch anzusetzen.
 
 ### § 9 — Eignung und Anpassung der Daten; ungewöhnliche oder persönliche Verhältnisse; Herkunft der Daten
 
@@ -192,6 +208,8 @@ Auf Grund des § 199 Absatz 1 des Baugesetzbuchs in der Fassung der Bekanntmachu
 
 7. Erbbaurechts- und Erbbaugrundstückskoeffizienten.
 
+Die sonstigen für die Wertermittlung erforderlichen Daten sind auf einen Stichtag zu beziehen.
+
 (2) Die für die Wertermittlung erforderlichen Daten werden insbesondere aus der Kaufpreissammlung auf der Grundlage einer ausreichenden Anzahl geeigneter Kaufpreise ermittelt.
 
 (3) Geeignet im Sinne des Absatzes 2 sind Kaufpreise, die hinsichtlich der allgemeinen Wertverhältnisse und des jeweiligen Grundstückszustands hinreichend übereinstimmen. Eine hinreichende Übereinstimmung liegt vor, wenn sich etwaige Abweichungen
@@ -199,6 +217,8 @@ Auf Grund des § 199 Absatz 1 des Baugesetzbuchs in der Fassung der Bekanntmachu
 1. bei Vorliegen einer hinreichend großen Anzahl von Kaufpreisen in ihren Auswirkungen auf die Preise ausgleichen oder
 
 2. in entsprechender Anwendung des § 9 Absatz 1 Satz 2 und 3 berücksichtigen lassen.
+
+Die Kaufpreise sind um die Werteinflüsse besonderer objektspezifischer Grundstücksmerkmale zu bereinigen. Hinsichtlich einer Beeinflussung durch ungewöhnliche oder persönliche Verhältnisse gilt § 9 Absatz 2 entsprechend.
 
 (4) Zur Ermittlung der sonstigen für die Wertermittlung erforderlichen Daten sind geeignete statistische Verfahren heranzuziehen.
 
@@ -261,6 +281,8 @@ Auf Grund des § 199 Absatz 1 des Baugesetzbuchs in der Fassung der Bekanntmachu
 4. die Grundstückstiefe und
 
 5. die Bodengüte als Acker- oder Grünlandzahl.
+
+Bei baureifem Land gehört zu den darzustellenden Grundstücksmerkmalen zusätzlich stets der beitragsrechtliche Zustand. Bei förmlich festgelegten Sanierungsgebieten und förmlich festgelegten Entwicklungsbereichen ist zusätzlich darzustellen, ob sich der Bodenrichtwert auf den sanierungs- oder entwicklungsunbeeinflussten Zustand oder auf den sanierungs- oder entwicklungsbeeinflussten Zustand bezieht; dies gilt nicht, wenn nach § 142 Absatz 4 des Baugesetzbuchs ein vereinfachtes Sanierungsverfahren durchgeführt wird.
 
 (3) Die wertbeeinflussenden Grundstücksmerkmale des Bodenrichtwertgrundstücks sind nach Anlage 5 zu spezifizieren.
 
@@ -382,6 +404,8 @@ Im allgemeinen Ertragswertverfahren wird der vorläufige Ertragswert ermittelt d
 
 2. dem Bodenwert.
 
+Der Ermittlung des Bodenwertverzinsungsbetrags und der Kapitalisierung des jährlichen Reinertragsanteils der baulichen Anlagen ist jeweils derselbe objektspezifisch angepasste Liegenschaftszinssatz zugrunde zu legen. Die Kapitalisierungsdauer entspricht der Restnutzungsdauer der baulichen Anlagen.
+
 ### § 29 — Vereinfachtes Ertragswertverfahren
 
 Im vereinfachten Ertragswertverfahren wird der vorläufige Ertragswert ermittelt durch Bildung der Summe aus
@@ -389,6 +413,8 @@ Im vereinfachten Ertragswertverfahren wird der vorläufige Ertragswert ermittelt
 1. dem kapitalisierten jährlichen Reinertrag zum Wertermittlungsstichtag (Barwert des Reinertrags) und
 
 2. dem über die Restnutzungsdauer der baulichen Anlagen abgezinsten Bodenwert.
+
+Der Kapitalisierung des jährlichen Reinertrags und der Abzinsung des Bodenwerts ist jeweils derselbe objektspezifisch angepasste Liegenschaftszinssatz zugrunde zu legen. Die Kapitalisierungs- oder Abzinsungsdauer entspricht der Restnutzungsdauer der baulichen Anlagen.
 
 ### § 30 — Periodisches Ertragswertverfahren
 
@@ -405,6 +431,8 @@ Im vereinfachten Ertragswertverfahren wird der vorläufige Ertragswert ermittelt
 1. dem Barwert des Reinertrags der Restperiode und
 
 2. dem über die Restperiode abgezinsten Bodenwert.
+
+Die Restperiode ist die um den Betrachtungszeitraum reduzierte Restnutzungsdauer. Die Kapitalisierung des Reinertrags der Restperiode erfolgt über die Dauer der Restperiode. Der Kapitalisierung und der Abzinsung ist jeweils derselbe objektspezifisch angepasste Liegenschaftszinssatz zugrunde zu legen.
 
 ## Unterabschnitt 3: Ermittlung des Ertragswerts
 
@@ -445,6 +473,30 @@ Zur Ermittlung des objektspezifisch angepassten Liegenschaftszinssatzes ist der 
 ### § 34 — Barwertfaktor
 
 (1) Der Kapitalisierung und der Abzinsung sind Barwertfaktoren auf der Grundlage der Restnutzungsdauer und des objektspezifisch angepassten Liegenschaftszinssatzes zugrunde zu legen.
+
+(2) Der jährlich nachschüssige Rentenbarwertfaktor für die Kapitalisierung (Kapitalisierungsfaktor) ist nach der folgenden Formel zu ermitteln:
+
+[Abbildung: siehe amtliche Fassung]
+
+| [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| --- | --- |
+
+| LZ | = Liegenschaftszinssatz |
+| --- | --- |
+| p | = Zinsfuß |
+| n | = Restnutzungsdauer |
+
+(3) Der Barwertfaktor für die Abzinsung (Abzinsungsfaktor) ist nach der folgenden Formel zu ermitteln:
+
+[Abbildung: siehe amtliche Fassung]
+
+| [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| --- | --- |
+
+| LZ | = Liegenschaftszinssatz |
+| --- | --- |
+| p | = Zinsfuß |
+| n | = Restnutzungsdauer |
 
 ## Abschnitt 3: Sachwertverfahren
 
@@ -558,6 +610,8 @@ Der Verkehrswert von Wasserflächen hängt in erster Linie von der rechtlich zul
 
 2. ausgehend vom Wert des fiktiv nicht begünstigten oder des fiktiv unbelasteten Grundstücks.
 
+Hierbei sind die allgemeinen Wertverhältnisse im Hinblick auf das Recht oder die Belastung zu berücksichtigen.
+
 (2) In den Fällen nach Absatz 1 Satz 1 Nummer 2 kann der Wert des begünstigten oder des belasteten Grundstücks ermittelt werden
 
 1. durch den Ansatz von Umrechnungskoeffizienten oder
@@ -580,6 +634,8 @@ Der Verkehrswert von Wasserflächen hängt in erster Linie von der rechtlich zul
 
 4. in anderer geeigneter Weise.
 
+Hierbei sind die allgemeinen Wertverhältnisse im Hinblick auf das Recht oder die Belastung zu berücksichtigen.
+
 (5) Wird der Werteinfluss oder der Wert des Rechts oder der Belastung aus wirtschaftlichen Vor- und Nachteilen ermittelt, so sind die jährlichen Vor- und Nachteile über die Restlaufzeit des Rechts oder der Belastung zu kapitalisieren. Sind Rechte oder Belastungen an das Leben gebunden, ist mit Leibrentenbarwertfaktoren zu kapitalisieren. Ist der Berechtigte eine juristische Person, ist von einem angemessenen Zeitrentenbarwertfaktor auszugehen.
 
 ## Unterabschnitt 2: Erbbaurecht und Erbbaugrundstück
@@ -598,6 +654,8 @@ Der Verkehrswert des Erbbaurechts und der Verkehrswert des Erbbaugrundstücks si
 
 3. ausgehend vom Wert des fiktiven Volleigentums im Sinne des Satzes 2.
 
+Der Wert des fiktiven Volleigentums ist der Wert des fiktiv unbelasteten Grundstücks, der dem marktangepassten vorläufigen Vergleichs-, Ertrags- oder Sachwert ohne Berücksichtigung von besonderen objektspezifischen Grundstücksmerkmalen entspricht.
+
 (2) Der vorläufige Vergleichswert des Erbbaurechts kann insbesondere ermittelt werden
 
 1. auf der Grundlage einer statistischen Auswertung einer ausreichenden Anzahl von Vergleichspreisen,
@@ -606,9 +664,13 @@ Der Verkehrswert des Erbbaurechts und der Verkehrswert des Erbbaugrundstücks si
 
 3. durch Multiplikation des Werts des fiktiven Volleigentums mit einem objektspezifisch angepassten Erbbaurechtskoeffizienten.
 
+Zur Ermittlung des objektspezifisch angepassten Erbbaurechtsfaktors und des objektspezifisch angepassten Erbbaurechtskoeffizienten ist das nach dem § 22 oder § 23 ermittelte Datum auf seine Eignung im Sinne des § 9 Absatz 1 Satz 1 zu prüfen und bei etwaigen Abweichungen nach Maßgabe des § 9 Absatz 1 Satz 2 und 3 an die Gegebenheiten des Wertermittlungsobjekts anzupassen.
+
 (3) Der marktangepasste vorläufige Vergleichswert des Erbbaurechts entspricht nach Maßgabe des § 7 dem vorläufigen Vergleichswert des Erbbaurechts.
 
 (4) Der Vergleichswert des Erbbaurechts ergibt sich aus dem marktangepassten vorläufigen Vergleichswert des Erbbaurechts und der Berücksichtigung vorhandener besonderer objektspezifischer Grundstücksmerkmale des Wertermittlungsobjekts.
+
+> § 49 Abs. 2 Satz 2 Kursivdruck: Auf Grund offensichtlicher Unrichtigkeit wurde das Wort "emittelte" durch das Wort "ermittelte" ersetzt. § 49 Abs. 2 Satz 2 Kursivdruck: Auf Grund offensichtlicher Unrichtigkeit wurde das Wort "Abweichnungen" durch das Wort "Abweichungen" ersetzt.
 
 ### § 50 — Finanzmathematischer Wert des Erbbaurechts
 
@@ -619,6 +681,8 @@ Der Verkehrswert des Erbbaurechts und der Verkehrswert des Erbbaugrundstücks si
 1. dem Wert des fiktiven Volleigentums abzüglich des Bodenwerts des fiktiv unbelasteten Grundstücks und
 
 2. der über die Restlaufzeit des Erbbaurechts kapitalisierten Differenz aus dem angemessenen und dem erzielbaren Erbbauzins oder ausnahmsweise der Differenz aus dem jeweils über die Restlaufzeit des Erbbaurechts kapitalisierten angemessenen und erzielbaren Erbbauzins.
+
+Bei einer über die Restlaufzeit des Erbbaurechts hinausgehenden Restnutzungsdauer der baulichen Anlagen ist ergänzend zu Satz 1 der bei Zeitablauf nicht zu entschädigende Wertanteil der baulichen Anlagen abzuzinsen und abzuziehen.
 
 (3) Der angemessene Erbbauzins wird in der Regel auf der Grundlage des angemessenen Erbbauzinssatzes und des Bodenwerts des Grundstücks, an dem das Erbbaurecht bestellt wird, ermittelt. Der angemessene Erbbauzinssatz ist der Zinssatz, der sich bei Neubestellung von Erbbaurechten der betroffenen Grundstücksart am Wertermittlungsstichtag im gewöhnlichen Geschäftsverkehr ergibt oder ein anderer geeigneter Zinssatz.
 
@@ -642,6 +706,8 @@ Der Verkehrswert des Erbbaurechts und der Verkehrswert des Erbbaugrundstücks si
 
 3. durch Multiplikation des Bodenwerts des fiktiv unbelasteten Grundstücks mit einem objektspezifisch angepassten Erbbaugrundstückskoeffizienten.
 
+Für die Ermittlung des objektspezifisch angepassten Erbbaugrundstücksfaktors und des objektspezifisch angepassten Erbbaugrundstückskoeffizienten gilt § 49 Absatz 2 Satz 2 entsprechend.
+
 (3) Der marktangepasste vorläufige Vergleichswert des Erbbaugrundstücks entspricht nach Maßgabe des § 7 dem vorläufigen Vergleichswert des Erbbaugrundstücks.
 
 (4) Der Vergleichswert des Erbbaugrundstücks ergibt sich aus dem marktangepassten vorläufigen Vergleichswert des Erbbaugrundstücks und der Berücksichtigung vorhandener besonderer objektspezifischer Grundstücksmerkmale des Wertermittlungsobjekts.
@@ -655,6 +721,8 @@ Der Verkehrswert des Erbbaurechts und der Verkehrswert des Erbbaugrundstücks si
 1. dem über die Restlaufzeit des Erbbaurechts abgezinsten Bodenwert des fiktiv unbelasteten Grundstücks und
 
 2. dem über die Restlaufzeit des Erbbaurechts kapitalisierten erzielbaren Erbbauzins im Sinne des § 50 Absatz 4.
+
+Bei einer über die Restlaufzeit hinausgehenden Restnutzungsdauer der baulichen Anlagen ist ergänzend zu Satz 1 der bei Zeitablauf nicht zu entschädigende Wertanteil der baulichen und sonstigen Anlagen abzuzinsen und hinzuzuaddieren.
 
 ## Teil 5: Schlussvorschriften
 
@@ -672,51 +740,221 @@ Diese Verordnung tritt am 1. Januar 2022 in Kraft. Gleichzeitig tritt die Immobi
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage 1 — (zu § 12 Absatz 5 Satz 1)
+### Anlage 1 — (zu § 12 Absatz 5 Satz 1) Modellansätze für die Gesamtnutzungsdauer
+
+(Fundstelle: BGBl. I 2021, 2819)
+
+Zur Festlegung der Gesamtnutzungsdauer sind bei Ermittlung der sonstigen für die Wertermittlung erforderlichen Daten die nachfolgenden Modellansätze zugrunde zu legen.
+
+| Art der baulichen Anlage | Gesamtnutzungsdauer |
+| --- | --- |
+| freistehende Ein- und Zweifamilienhäuser, Doppelhäuser, Reihenhäuser | 80 Jahre |
+| Mehrfamilienhäuser | 80 Jahre |
+| Wohnhäuser mit Mischnutzung | 80 Jahre |
+| Geschäftshäuser | 60 Jahre |
+| Bürogebäude, Banken | 60 Jahre |
+| Gemeindezentren, Saalbauten, Veranstaltungsgebäude | 40 Jahre |
+| Kindergärten, Schulen | 50 Jahre |
+| Wohnheime, Alten- und Pflegeheime | 50 Jahre |
+| Krankenhäuser, Tageskliniken | 40 Jahre |
+| Beherbergungsstätten, Verpflegungseinrichtungen | 40 Jahre |
+| Sporthallen, Freizeitbäder, Heilbäder | 40 Jahre |
+| Verbrauchermärkte, Autohäuser | 30 Jahre |
+| Kauf- und Warenhäuser | 50 Jahre |
+| Einzelgaragen | 60 Jahre |
+| Tief- und Hochgaragen als Einzelbauwerk | 40 Jahre |
+| Betriebs- und Werkstätten, Produktionsgebäude | 40 Jahre |
+| Lager- und Versandgebäude | 40 Jahre |
+| Landwirtschaftliche Betriebsgebäude | 30 Jahre |
 
 Für nicht aufgeführte Arten baulicher Anlagen ist die Gesamtnutzungsdauer aus der Gesamtnutzungsdauer vergleichbarer baulicher Anlagen abzuleiten.
 
-### Anlage 2 — (zu § 12 Absatz 5 Satz 1)
+### Anlage 2 — (zu § 12 Absatz 5 Satz 1) Modell zur Ermittlung der Restnutzungsdauer von Wohngebäuden bei Modernisierungen
+
+(Fundstelle: BGBl. I 2021, 2820 - 2821)
 
 Bei Ermittlung der sonstigen für die Wertermittlung erforderlichen Daten ist zur Ermittlung der Restnutzungsdauer von Wohngebäuden im Fall von Modernisierungen das nachfolgend beschriebene Modell zugrunde zu legen.
 
 Die Verwendung des nachfolgenden Modells ersetzt nicht die erforderliche sachverständige Würdigung des Einzelfalls.
 
+I. Ermittlung der Modernisierungspunktzahl
+
 Die Modernisierungspunktzahl kann durch Punktevergabe für einzelne Modernisierungselemente nach Nummer 1 oder durch sachverständige Einschätzung des Modernisierungsgrades nach Nummer 2 ermittelt werden.
+
+1. Punktevergabe für einzelne Modernisierungselemente
 
 Auf der Grundlage der nachfolgenden Tabelle 1 sind unter Berücksichtigung der zum Stichtag oder der kurz vor dem Stichtag durchgeführten Modernisierungsmaßnahmen entsprechende Punkte für Modernisierungselemente zu vergeben. Aus den für die einzelnen Modernisierungselemente vergebenen Punkten ist eine Gesamtpunktzahl für die Modernisierung (Modernisierungspunkte) zu bilden.
 
+Liegen die Maßnahmen weiter zurück, ist zu prüfen, ob nicht weniger als die maximal zu vergebenden Punkte anzusetzen sind. Wenn nicht modernisierte Bauelemente noch zeitgemäßen Ansprüchen genügen, sind mit einer Modernisierung vergleichbare Punkte zu vergeben.
+
+| Modernisierungselemente | Maximal zu vergebende Punkte |
+| --- | --- |
+| Dacherneuerung inklusive Verbesserung der Wärmedämmung | 4 |
+| Modernisierung der Fenster und Außentüren | 2 |
+| Modernisierung der Leitungssysteme (Strom, Gas, Wasser, Abwasser) | 2 |
+| Modernisierung der Heizungsanlage | 2 |
+| Wärmedämmung der Außenwände | 4 |
+| Modernisierung von Bädern | 2 |
+| Modernisierung des Innenausbaus, z. B. Decken, Fußböden, Treppen | 2 |
+| Wesentliche Verbesserung der Grundrissgestaltung | 2 |
+
 Tabelle 1: einzelne Modernisierungselemente mit den maximal zu vergebenden Punkten.
 
+2. Sachverständige Einschätzung des Modernisierungsgrades
+
+Auf der Grundlage einer sachverständigen Einschätzung des Modernisierungsgrades kann aufgrund der Tabelle 2 eine Gesamtpunktzahl für die Modernisierung ermittelt werden.
+
+| Modernisierungsgrad | Modernisierungspunktzahl |
+| --- | --- |
+| nicht modernisiert | 0 bis 1 Punkt |
+| kleine Modernisierungen im Rahmen der Instandhaltung | 2 bis 5 Punkte |
+| mittlerer Modernisierungsgrad | 6 bis 10 Punkte |
+| überwiegend modernisiert | 11 bis 17 Punkte |
+| umfassend modernisiert | 18 bis 20 Punkte |
+
 Tabelle 2: Ermittlung des Modernisierungsgrades.
+
+II. Ermittlung der Restnutzungsdauer bei Modernisierungen
+
+1. Allgemeines
 
 Aus der nach I. ermittelten Modernisierungspunktzahl ergibt sich die Restnutzungsdauer der baulichen Anlage unter Nutzung der Formel unter II.2 auf der Grundlage der zugrunde gelegten Gesamtnutzungsdauer und des Alters der baulichen Anlage.
 
 Davon abweichend kann die Restnutzungsdauer bei kernsanierten Objekten bis zu 90 Prozent der jeweiligen Gesamtnutzungsdauer betragen. Durch eine Kernsanierung wird das Gebäude in einen Zustand versetzt, der nahezu einem neuen Gebäude entspricht. Bei einer Kernsanierung ist als Baujahr das Jahr der fachgerechten Sanierung zugrunde zu legen. Die teilweise noch verbliebene alte Bausubstanz oder der von neuen Gebäuden abweichende Zustand z. B. des Kellers ist durch einen Abschlag zu berücksichtigen.
 
+2. Formel zur Ermittlung der Restnutzungsdauer
+
+Der Ermittlung der Restnutzungsdauer im Fall von Modernisierungen liegt ein theoretischer Modellansatz zugrunde. Das Modell geht davon aus, dass die Restnutzungsdauer (RND) auf maximal 70 Prozent der jeweiligen Gesamtnutzungsdauer (GND) gestreckt und nach der folgenden Formel berechnet wird:
+
+[Abbildung: siehe amtliche Fassung]
+
 Für die Variablen a, b und c sind die Werte der Tabelle 3 zu verwenden. Dabei ist zu beachten, dass Modernisierungen erst ab einem bestimmten Alter der baulichen Anlagen Auswirkungen auf die Restnutzungsdauer haben. Aus diesem Grund ist die Formel in Abhängigkeit von der anzusetzenden Gesamtnutzungsdauer erst ab einem bestimmten Alter (relatives Alter) anwendbar.
+
+Das relative Alter wird nach der folgenden Formel ermittelt:
+
+[Abbildung: siehe amtliche Fassung]
+
+Liegt das relative Alter unterhalb des in der Tabelle 3 angegebenen Wertes, gilt für die Ermittlung der Restnutzungsdauer die Formel:
+
+RND = GND – Alter
+
+| Modernisierungs- punkte | a | b | c | ab einem relativen Alter von |
+| --- | --- | --- | --- | --- |
+| 0 | 1,2500 | 2,6250 | 1,5250 | 60 % |
+| 1 | 1,2500 | 2,6250 | 1,5250 | 60 % |
+| 2 | 1,0767 | 2,2757 | 1,3878 | 55 % |
+| 3 | 0,9033 | 1,9263 | 1,2505 | 55 % |
+| 4 | 0,7300 | 1,5770 | 1,1133 | 40 % |
+| 5 | 0,6725 | 1,4578 | 1,0850 | 35 % |
+| 6 | 0,6150 | 1,3385 | 1,0567 | 30 % |
+| 7 | 0,5575 | 1,2193 | 1,0283 | 25 % |
+| 8 | 0,5000 | 1,1000 | 1,0000 | 20 % |
+| 9 | 0,4660 | 1,0270 | 0,9906 | 19 % |
+| 10 | 0,4320 | 0,9540 | 0,9811 | 18 % |
+| 11 | 0,3980 | 0,8810 | 0,9717 | 17 % |
+| 12 | 0,3640 | 0,8080 | 0,9622 | 16 % |
+| 13 | 0,3300 | 0,7350 | 0,9528 | 15 % |
+| 14 | 0,3040 | 0,6760 | 0,9506 | 14 % |
+| 15 | 0,2780 | 0,6170 | 0,9485 | 13 % |
+| 16 | 0,2520 | 0,5580 | 0,9463 | 12 % |
+| 17 | 0,2260 | 0,4990 | 0,9442 | 11 % |
+| 18 | 0,2000 | 0,4400 | 0,9420 | 10 % |
+| 19 | 0,2000 | 0,4400 | 0,9420 | 10 % |
+| 20 | 0,2000 | 0,4400 | 0,9420 | 10 % |
 
 Tabelle 3: Angabe der Variablen a, b, c und des relativen Alters für die Anwendung der Formel zur Ermittlung der Restnutzungsdauer.
 
-### Anlage 3 — (zu § 12 Absatz 5 Satz 2)
+### Anlage 3 — (zu § 12 Absatz 5 Satz 2) Modellansätze für Bewirtschaftungskosten
+
+(Fundstelle: BGBl. I 2021, 2822 - 2823)
 
 Bei Ermittlung der Liegenschaftszinssätze sind die nachfolgenden Modellansätze zugrunde zu legen.
 
+I. Bewirtschaftungskosten für Wohnnutzung
+
+1. Verwaltungskosten (Stand 1. Januar 2021)
+
+| 298 Euro | jährlich je Wohnung bzw. je Wohngebäude bei Ein- und Zweifamilienhäusern |
+| --- | --- |
+| 357 Euro | jährlich je Eigentumswohnung |
+| 39 Euro | jährlich je Garage oder ähnlichem Einstellplatz |
+
 Die vorstehend genannten Werte gelten für das Jahr 2021. Für Wertermittlungsstichtage in den Folgejahren sind sie wie unter III. dargestellt anzupassen.
+
+2. Instandhaltungskosten (Stand 1. Januar 2021)
+
+| 11,70 Euro | jährlich je Quadratmeter Wohnfläche, wenn die Schönheitsreparaturen von den Mietern getragen werden |
+| --- | --- |
+| 88 Euro | jährlich je Garage oder ähnlichem Einstellplatz einschließlich der Kosten für Schönheitsreparaturen |
 
 Die vorstehend genannten Beträge gelten für das Jahr 2021. Für Wertermittlungsstichtage in den Folgejahren sind die Beträge wie unter III. dargestellt anzupassen.
 
+3. Mietausfallwagnis
+
+| 2 Prozent | des marktüblich erzielbaren Rohertrags bei Wohnnutzung |
+| --- | --- |
+
+II. Bewirtschaftungskosten für gewerbliche Nutzung
+
+1. Verwaltungskosten
+
+| 3 Prozent | des marktüblich erzielbaren Rohertrags bei reiner und gemischter gewerblicher Nutzung |
+| --- | --- |
+
+2. Instandhaltungskosten
+
+Den Instandhaltungskosten für gewerbliche Nutzung wird jeweils ein Prozentsatz der Instandhaltungskosten für Wohnnutzung zugrunde gelegt.
+
+| 100 Prozent | für gewerbliche Nutzung wie z. B. Büros, Praxen, Geschäfte und vergleichbare Nutzungen bzw. gewerblich genutzte Objekte mit vergleichbaren Baukosten, wenn der Vermieter die Instandhaltung für „Dach und Fach“ trägt |
+| --- | --- |
+| 50 Prozent | für gewerbliche Nutzung wie z. B. SB-Verbrauchermärkte und vergleichbare Nutzungen bzw. gewerblich genutzte Objekte mit vergleichbaren Baukosten, wenn der Vermieter die Instandhaltung für „Dach und Fach“ trägt |
+| 30 Prozent | für gewerbliche Nutzung wie z. B. Lager-, Logistik- und Produktionshallen und vergleichbare Nutzungen bzw. gewerblich genutzte Objekte mit vergleichbaren Baukosten, wenn der Vermieter die Instandhaltung für „Dach und Fach“ trägt |
+
+3. Mietausfallwagnis
+
+| 4 Prozent | des marktüblich erzielbaren Rohertrags bei reiner bzw. gemischter gewerblicher Nutzung |
+| --- | --- |
+
+III. Jährliche Anpassung
+
+Die Anpassung der Werte nach den Nummern I.1 und I.2 erfolgt jährlich auf der Grundlage der in Satz 3 genannten Basiswerte mit dem Prozentsatz, um den sich der vom Statistischen Bundesamt festgestellte Verbraucherpreisindex für Deutschland für den Monat Oktober 2001 gegenüber demjenigen für den Monat Oktober des Jahres, das dem Stichtag der Ermittlung des Liegenschaftszinssatzes vorausgeht, erhöht oder verringert hat. Die Werte für die Instandhaltungskosten pro m² sind auf eine Nachkommastelle und bei den Instandhaltungskosten pro Garage oder ähnlichem Einstellplatz sowie bei Verwaltungskosten kaufmännisch auf den vollen Euro zu runden.
+
 Es wird von folgenden Basiswerten für die Verwaltungs- und Instandhaltungskosten ausgegangen:
 
-### Anlage 4 — (zu § 12 Absatz 5 Satz 3)
+1. Verwaltungskosten
+
+| 230 Euro | jährlich je Wohnung bzw. je Wohngebäude bei Ein- und Zweifamilienhäusern |
+| --- | --- |
+| 275 Euro | jährlich je Eigentumswohnung |
+| 30 Euro | jährlich je Garage oder ähnlichem Einstellplatz |
+
+2. Instandhaltungskosten
+
+| 9,00 Euro | jährlich je Quadratmeter Wohnfläche, wenn die Schönheitsreparaturen von den Mietern getragen werden |
+| --- | --- |
+| 68 Euro | jährlich je Garage oder ähnlichem Einstellplatz einschließlich der Kosten für Schönheitsreparaturen |
+
+### Anlage 4 — (zu § 12 Absatz 5 Satz 3) Normalherstellungskosten 2010 (NHK 2010)
+
+(Fundstelle: BGBl. I 2021, 2824 - 2855)
+
+I. Grundlagen
+
+1. Allgemeines
 
 (1) Bei Ermittlung der Sachwertfaktoren sind der Ermittlung der durchschnittlichen Herstellungskosten die Modellkosten dieser Anlage zugrunde zu legen.
 
 (2) Die Kostenkennwerte der Normalherstellungskosten 2010 nach Nummer II beziehen sich auf eine Art der baulichen Anlage (Gebäudeart) unter Berücksichtigung einer Standardstufe. Die Zuordnung des Wertermittlungsobjekts zu einer Gebäudeart erfolgt aufgrund seiner Nutzung. Die Zuordnung zu einer Standardstufe erfolgt nach Nummer III aufgrund seiner Standardmerkmale; dabei sind zur Ermittlung eines zutreffenden Kostenkennwerts alle wertrelevanten Standardmerkmale des Wertermittlungsobjekts sachverständig einzustufen, auch wenn sie nicht in Nummer III beschrieben sind.
 
+(3) Die Normalherstellungskosten 2010 erfassen die Kostengruppen 300 und 400 der DIN 276, die Umsatzsteuer und die üblicherweise entstehenden Baunebenkosten (Kostengruppen 730 und 771 der DIN 276¹), insbesondere Kosten für Planung, Baudurchführung, behördliche Prüfungen und Genehmigungen. Darüber hinaus enthalten sie weitere Angaben zur Höhe der eingerechneten Baunebenkosten, teilweise Korrekturfaktoren zur Anpassung des jeweiligen Kostenkennwerts wegen der speziellen Merkmale des Wertermittlungsobjekts sowie teilweise weitergehende Erläuterungen.
+
 (4) Die Kostenkennwerte der Normalherstellungskosten sind in Euro pro Quadratmeter Grundfläche angegeben. Sie sind bezogen auf den im Jahresdurchschnitt bestehenden Kostenstand des Jahres 2010.
 
-(2) In Anlehnung an die DIN 277
+2. Brutto-Grundfläche
+
+(1) Die Brutto-Grundfläche (BGF) ist die Summe der bezogen auf die jeweilige Gebäudeart marktüblich nutzbaren Grundflächen aller Grundrissebenen eines Bauwerks. Für die Ermittlung der Brutto-Grundfläche ist die DIN 277 anzuwenden, deren Vorgaben für die Anwendung der Normalherstellungskosten durch die nachfolgenden Absätze teilweise ergänzt werden.
+
+(2) In Anlehnung an die DIN 277² sind bei den Grundflächen folgende Bereiche zu unterscheiden:
 
 a) Bereich a: überdeckt und allseitig in voller Höhe umschlossen,
 
@@ -724,11 +962,15 @@ b) Bereich b: überdeckt, jedoch nicht allseitig in voller Höhe umschlossen,
 
 c) Bereich c: nicht überdeckt.
 
+Für die Ermittlung der Brutto-Grundfläche sind nur die Grundflächen der Bereiche a und b zu berücksichtigen. Balkone, einschließlich überdeckter Balkone, sind dem Bereich c zuzuordnen.
+
 (3) Für die Ermittlung der Brutto-Grundfläche sind die äußeren Maße der Baukonstruktionen einschließlich Bekleidung in Höhe der Oberseite der Boden- oder Deckenbeläge anzusetzen.
 
 (4) Nicht zur Brutto-Grundfläche gehören beispielsweise Flächen von neben dem Dachgeschoss bestehenden weiteren untergeordneten Ebenen innerhalb des Dachraums (Spitzböden), Flächen von Kriechkellern, Flächen, die ausschließlich der Wartung, Inspektion und Instandsetzung von Baukonstruktionen und technischen Anlagen dienen, sowie Flächen unter konstruktiven Hohlräumen, zum Beispiel über abgehängten Decken.
 
 (5) Im Dachgeschoss richtet sich die Anrechenbarkeit der Grundflächen nach ihrer Nutzbarkeit. Ausreichend ist, wenn eine untergeordnete Nutzung möglich ist, die beispielsweise als Lager- und Abstellraum der Hauptnutzung dient (eingeschränkte Nutzbarkeit). Die Nutzbarkeit von Dachgeschossen setzt eine lichte Höhe von circa 1,25 Metern und ihre Begehbarkeit voraus; eine Begehbarkeit setzt eine feste Decke und die Zugänglichkeit voraus, wobei sich die Art der Zugänglichkeit nach der Intensität der Nutzung richtet. Nicht nutzbare Dachgeschossebenen sind nicht anzurechnen.
+
+3. Besonderheiten und Grad der wirtschaftlichen Nutzbarkeit bei freistehenden Ein- und Zweifamilienhäusern, Doppelhäusern und Reihenhäusern
 
 (1) Freistehende Ein- und Zweifamilienhäuser, Doppelhäuser und Reihenhäuser mit nicht nutzbaren Grundrissebenen im Dachraum sind der Gebäudeart mit Flachdach oder flach geneigtem Dach zuzuordnen.
 
@@ -740,116 +982,875 @@ a) Gebäuden mit Dachgeschossen, die nicht zu einer Wohnnutzung als Hauptnutzung
 
 b) Gebäuden mit Dachgeschossen, die für eine Wohnnutzung als Hauptnutzung ausbaubar sind.
 
+Bei nicht ausgebauten Dachgeschossen, die nicht im Sinne des Satzes 1 Buchstabe a ausbaufähig sind, ist in der Regel ein Abschlag vom Kostenkennwert anzusetzen.
+
 (4) Bei Gebäuden mit ausgebautem Dachgeschoss bestimmt sich der Grad der wirtschaftlichen Nutzbarkeit des Dachgeschosses insbesondere nach dem Verhältnis der vorhandenen Wohnfläche zur Grundfläche. Die Wohnfläche ist im Wesentlichen abhängig von Dachneigung, Giebelbreite und Drempelhöhe. Ein fehlender Drempel ist in der Regel durch Abschläge zu berücksichtigen. Ein ausgebauter Spitzboden im Sinne von Nummer 2 Absatz 4 ist in der Regel durch Zuschläge zu berücksichtigen.
 
 (5) Ein teilweiser Ausbau des Dachgeschosses oder eine teilweise Unterkellerung können durch anteilige Heranziehung der jeweiligen Kostenkennwerte für die verschiedenen Gebäudearten berücksichtigt werden (Mischkalkulation).
 
-1. Kostenkennwerte für freistehende Ein- und Zweifamilienhäuser, Doppelhäuser, Reihenhäuser1
+II. Kostenkennwerte – Normalherstellungskosten 2010 (NHK 2010)
 
-2. Kostenkennwerte für MehrfamilienhäuserStandardstufe3454.1Mehrfamilienhäuser mit bis zu 6 WE8259851 1904.2Mehrfamilienhäuser4 5 mit 7 bis 20 WE7659151 1054.3Mehrfamilienhäuser4 5 mit mehr als 20 WE7559001 090
+1. Kostenkennwerte für freistehende Ein- und Zweifamilienhäuser, Doppelhäuser, Reihenhäuser¹
 
-3. Kostenkennwerte für Wohnhäuser mit Mischnutzung, Banken und GeschäftshäuserStandardstufe3455.1Wohnhäuser mit Mischnutzung 8601 0851 3755.2Banken und Geschäftshäuser mit Wohnungen8901 3751 7205.3Banken und Geschäftshäuser ohne Wohnungen9301 5201 900
+[Abbildung: siehe amtliche Fassung]
 
-4. Kostenkennwerte für BürogebäudeStandardstufe3456.1Bürogebäude, Massivbau1 0401 6851 9006.2Bürogebäude, Stahlbetonskelettbau1 1751 8402 090
+2. Kostenkennwerte für Mehrfamilienhäuser
 
-5. Kostenkennwerte für Gemeindezentren, Saalbauten, VeranstaltungsgebäudeStandardstufe3457.1Gemeindezentren1 1301 4251 9057.2Saalbauten/Veranstaltungsgebäude1 3551 5952 085
+|  | Standardstufe |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | 3 | 4 | 5 |  |  |
+|  | 4.1 | Mehrfamilienhäuser mit bis zu 6 WE | 825 | 985 | 1 190 |  |
+|  | 4.2 | Mehrfamilienhäuser4 5 mit 7 bis 20 WE | 765 | 915 | 1 105 |  |
+|  | 4.3 | Mehrfamilienhäuser4 5 mit mehr als 20 WE | 755 | 900 | 1 090 |  |
 
-6. Kostenkennwerte für Kindergärten, SchulenStandardstufe3458.1Kindergärten1 3001 4951 9008.2Allgemeinbildende Schulen, Berufsbildende Schulen1 4501 6702 1208.3Sonderschulen1 5851 8202 315
+3. Kostenkennwerte für Wohnhäuser mit Mischnutzung, Banken und Geschäftshäuser
 
-7. Kostenkennwerte für Wohnheime, Alten- oder PflegeheimeStandardstufe3459.1Wohnheime/Internate1 0001 2251 4259.2Alten-/Pflegeheime1 1701 4351 665
+|  | Standardstufe |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | 3 | 4 | 5 |  |  |
+|  | 5.1 | Wohnhäuser mit Mischnutzung | 860 | 1 085 | 1 375 |  |
+|  | 5.2 | Banken und Geschäftshäuser mit Wohnungen | 890 | 1 375 | 1 720 |  |
+|  | 5.3 | Banken und Geschäftshäuser ohne Wohnungen | 930 | 1 520 | 1 900 |  |
 
-8. Kostenkennwerte für Krankenhäuser, TagesklinikenStandardstufe34510.1Krankenhäuser/Kliniken1 7202 0802 76510.2Tageskliniken/Ärztehäuser1 5851 9452 255
+4. Kostenkennwerte für Bürogebäude
 
-9. Kostenkennwerte für Beherbergungsstätten, VerpflegungseinrichtungenStandardstufe34511.1Hotels1 3851 8052 595
+|  | Standardstufe |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | 3 | 4 | 5 |  |  |
+|  | 6.1 | Bürogebäude, Massivbau | 1 040 | 1 685 | 1 900 |  |
+|  | 6.2 | Bürogebäude, Stahlbetonskelettbau | 1 175 | 1 840 | 2 090 |  |
 
-10. Kostenkennwerte für Sporthallen, Freizeitbäder oder HeilbäderStandardstufe34512.1Sporthallen (Einfeldhallen)1 3201 6701 95512.2Sporthallen (Dreifeldhallen/Mehrzweckhallen)1 4901 7752 07012.3Tennishallen1 0101 1901 55512.4Freizeitbäder/Heilbäder2 4502 9853 840
+5. Kostenkennwerte für Gemeindezentren, Saalbauten, Veranstaltungsgebäude
 
-11. Kostenkennwerte für Verbrauchermärkte, Kauf- oder Warenhäuser, AutohäuserStandardstufe34513.1Verbrauchermärkte7208701 02013.2Kauf-/Warenhäuser1 3201 5851 85013.3Autohäuser ohne Werkstatt9401 2401 480
+|  | Standardstufe |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | 3 | 4 | 5 |  |  |
+|  | 7.1 | Gemeindezentren | 1 130 | 1 425 | 1 905 |  |
+|  | 7.2 | Saalbauten/Veranstaltungsgebäude | 1 355 | 1 595 | 2 085 |  |
 
-12. Kostenkennwerte für GaragenStandardstufe34514.1Einzelgaragen/Mehrfachgaragen24548578014.2Hochgaragen48065578014.3Tiefgaragen56071585014.4Nutzfahrzeuggaragen530680810
+6. Kostenkennwerte für Kindergärten, Schulen
 
-13. Kostenkennwerte für Betriebs- oder Werkstätten, ProduktionsgebäudeStandardstufe34515.1Betriebs-/Werkstätten, eingeschossig9701 1651 43015.2Betriebs-/Werkstätten, mehrgeschossig ohne Hallenanteil9101 0901 34015.3Betriebs-/Werkstätten, mehrgeschossig, hoher Hallenanteil6208601 07015.4Industrielle Produktionsgebäude, Massivbauweise9501 1551 44015.5Industrielle Produktionsgebäude, überwiegend Skelettbauweise7009651 260
+|  | Standardstufe |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | 3 | 4 | 5 |  |  |
+|  | 8.1 | Kindergärten | 1 300 | 1 495 | 1 900 |  |
+|  | 8.2 | Allgemeinbildende Schulen, Berufsbildende Schulen | 1 450 | 1 670 | 2 120 |  |
+|  | 8.3 | Sonderschulen | 1 585 | 1 820 | 2 315 |  |
 
-14. Kostenkennwerte für LagergebäudeStandardstufe34516.1Lagergebäude ohne Mischnutzung, Kaltlager35049064016.2Lagergebäude mit bis zu 25 % Mischnutzung55069088016.3Lagergebäude mit mehr als 25 % Mischnutzung238901 0951 340
+7. Kostenkennwerte für Wohnheime, Alten- oder Pflegeheime
 
-15. Kostenkennwerte für sonstige Gebäude (Museen, Theater, Sakralbauten, Friedhofsgebäude)Standardstufe34517.1Museen1 8802 2952 67017.2Theater2 0702 6253 68017.3Sakralbauten1 5102 0602 33517.4Friedhofsgebäude1 3201 4901 720
+|  | Standardstufe |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | 3 | 4 | 5 |  |  |
+|  | 9.1 | Wohnheime/Internate | 1 000 | 1 225 | 1 425 |  |
+|  | 9.2 | Alten-/Pflegeheime | 1 170 | 1 435 | 1 665 |  |
 
-16. Kostenkennwerte für Reithallen 18.1.1 ReithallenStandardstufe345300 Bauwerk – Baukonstruktion215235280400 Bauwerk – Technische Anlagen202530Bauwerk235260310einschließlich Baunebenkosten in Höhe von12 %Traufhöhe5,00 mBGF/Nutzeinheit–KorrekturfaktorenGebäudegröße BGF 500 m2 1,201 000 m2 1,001 500 m2 0,90
+8. Kostenkennwerte für Krankenhäuser, Tageskliniken
 
-17. Kostenkennwerte für Pferdeställe 18.1.2 PferdeställeStandardstufe345300 Bauwerk – Baukonstruktion310450535400 Bauwerk – Technische Anlagen557090Bauwerk365520625einschließlich Baunebenkosten in Höhe von12 %Traufhöhe3,50 mBGF/Nutzeinheit15,00 – 20,00 m2/TierKorrekturfaktorenGebäudegröße BGF 250 m2 1,20 500 m2 1,00 750 m2 0,90
+|  | Standardstufe |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | 3 | 4 | 5 |  |  |
+|  | 10.1 | Krankenhäuser/Kliniken | 1 720 | 2 080 | 2 765 |  |
+|  | 10.2 | Tageskliniken/Ärztehäuser | 1 585 | 1 945 | 2 255 |  |
 
-18. Kostenkennwerte für Kälberställe 18.2.1 KälberställeStandardstufe345300 Bauwerk – Baukonstruktion335375455400 Bauwerk – Technische Anlagen145165195Bauwerk480540650einschließlich Baunebenkosten in Höhe von12 %Traufhöhe3,00 mBGF/Nutzeinheit4,00 – 4,50 m2/TierKorrekturfaktorenGebäudegröße BGFUnterbau 100 m2 1,20Güllekanäle (Tiefe 1,00 m)1,05 150 m2 1,00ohne Güllekanäle1,00 250 m2 0,90
+9. Kostenkennwerte für Beherbergungsstätten, Verpflegungseinrichtungen
 
-19. Kostenkennwerte für Jungvieh-, Mastbullen- oder Milchviehställe ohne Melkstand und Warteraum 18.2.2 Jungvieh-/Mastbullen-/Milchviehställe ohne Melkstand und WarteraumStandardstufe345300 Bauwerk – Baukonstruktion235260310400 Bauwerk – Technische Anlagen556580Bauwerk290325390einschließlich Baunebenkosten in Höhe von12 %Traufhöhe4,00 mBGF/Nutzeinheit6,50 – 10,50 m2/TierKorrekturfaktorenGebäudegröße BGFUnterbau 500 m2 1,20Güllekanäle (Tiefe 1,00 m)1,201 000 m2 1,00ohne Güllekanäle1,001 500 m2 0,90Güllelagerraum (Tiefe 2,00 m)1,40
+|  | Standardstufe |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | 3 | 4 | 5 |  |  |
+|  | 11.1 | Hotels | 1 385 | 1 805 | 2 595 |  |
 
-20. Kostenkennwerte für Milchviehställe mit Melkstand und Milchlager 18.2.3 Milchviehställe mit Melkstand und MilchlagerStandardstufe345300 Bauwerk – Baukonstruktion225255310400 Bauwerk – Technische Anlagen100110130Bauwerk325365440einschließlich Baunebenkosten in Höhe von12 %Traufhöhe4,00 mBGF/Nutzeinheit10,00 – 15,00 m2/TierKorrekturfaktorenGebäudegröße BGFUnterbau1 000 m2 1,20Güllekanäle (Tiefe 1,00 m)1,201 500 m2 1,00ohne Güllekanäle1,002 000 m2 0,90Güllelagerraum (Tiefe 2,00 m)1,40
+10. Kostenkennwerte für Sporthallen, Freizeitbäder oder Heilbäder
 
-21. Kostenkennwerte für Melkhäuser mit Milchlager und Nebenräumen als Einzelgebäude ohne Warteraum und Selektion 18.2.4 Melkhäuser mit Milchlager und Nebenräumen als Einzelgebäude ohne Warteraum und SelektionStandardstufe345300 Bauwerk – Baukonstruktion700780935400 Bauwerk – Technische Anlagen470520625Bauwerk1 1701 3001 560einschließlich Baunebenkosten in Höhe von12 %Traufhöhe3,00 mBGF/Nutzeinheit−KorrekturfaktorenGebäudegröße BGF 100 m2 1,20 150 m2 1,00 250 m2 0,90
+|  | Standardstufe |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | 3 | 4 | 5 |  |  |
+|  | 12.1 | Sporthallen (Einfeldhallen) | 1 320 | 1 670 | 1 955 |  |
+|  | 12.2 | Sporthallen (Dreifeldhallen/Mehrzweckhallen) | 1 490 | 1 775 | 2 070 |  |
+|  | 12.3 | Tennishallen | 1 010 | 1 190 | 1 555 |  |
+|  | 12.4 | Freizeitbäder/Heilbäder | 2 450 | 2 985 | 3 840 |  |
 
-22. Kostenkennwerte für Ferkelaufzuchtställe 18.3.1 FerkelaufzuchtställeStandardstufe345300 Bauwerk – Baukonstruktion300330395400 Bauwerk – Technische Anlagen155175215Bauwerk455505610einschließlich Baunebenkosten in Höhe von12 %Traufhöhe3,00 mBGF/Nutzeinheit0,45 – 0,65 m2/TierKorrekturfaktorenGebäudegröße BGFUnterbau 400 m2 1,20Güllekanäle (Tiefe 0,60 m)1,10 600 m2 1,00ohne Güllekanäle1,00 800 m2 0,90Güllelagerraum (Tiefe 1,50 m)1,20
+11. Kostenkennwerte für Verbrauchermärkte, Kauf- oder Warenhäuser, Autohäuser
 
-23. Kostenkennwerte für Mastschweineställe 18.3.2 MastschweineställeStandardstufe345300 Bauwerk – Baukonstruktion290325400400 Bauwerk – Technische Anlagen125145170Bauwerk415470570einschließlich Baunebenkosten in Höhe von12 %Traufhöhe3,00 mBGF/Nutzeinheit0,90 – 1,30 m2/TierKorrekturfaktorenGebäudegröße BGFUnterbau 750 m2 1,20Güllekanäle (Tiefe 0,60 m)1,101 250 m2 1,00ohne Güllekanäle1,002 000 m2 0,90Güllelagerraum (Tiefe 1,50 m)1,20
+|  | Standardstufe |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | 3 | 4 | 5 |  |  |
+|  | 13.1 | Verbrauchermärkte | 720 | 870 | 1 020 |  |
+|  | 13.2 | Kauf-/Warenhäuser | 1 320 | 1 585 | 1 850 |  |
+|  | 13.3 | Autohäuser ohne Werkstatt | 940 | 1 240 | 1 480 |  |
 
-24. Kostenkennwerte für Zuchtschweineställe, Deck-, Warte- oder Abferkelbereich 18.3.3 Zuchtschweineställe, Deck-/Warte-/AbferkelbereichStandardstufe345300 Bauwerk – Baukonstruktion305340405400 Bauwerk – Technische Anlagen165180220Bauwerk470520625einschließlich Baunebenkosten in Höhe von12 %Traufhöhe3,00 mBGF/Nutzeinheit4,50 – 5,00 m2/TierKorrekturfaktorenGebäudegröße BGFUnterbau 750 m2 1,20Güllekanäle (Tiefe 0,60 m)1,101 250 m2 1,00ohne Güllekanäle1,002 000 m2 0,90Güllelagerraum (Tiefe 1,50 m)1,20
+12. Kostenkennwerte für Garagen
 
-25. Kostenkennwerte für Abferkelstall als Einzelgebäude 18.3.4 Abferkelstall als EinzelgebäudeStandardstufe345300 Bauwerk – Baukonstruktion320350420400 Bauwerk – Technische Anlagen205235280Bauwerk525585700einschließlich Baunebenkosten in Höhe von12 %Traufhöhe3,00 mBGF/Nutzeinheit6,30 – 6,50 m2/TierKorrekturfaktorenGebäudegröße BGFUnterbau 200 m2 1,20Güllekanäle (Tiefe 0,60 m)1,10 400 m2 1,00ohne Güllekanäle1,00 600 m2 0,90
+|  | Standardstufe |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | 3 | 4 | 5 |  |  |
+|  | 14.1 | Einzelgaragen/Mehrfachgaragen | 245 | 485 | 780 |  |
+|  | 14.2 | Hochgaragen | 480 | 655 | 780 |  |
+|  | 14.3 | Tiefgaragen | 560 | 715 | 850 |  |
+|  | 14.4 | Nutzfahrzeuggaragen | 530 | 680 | 810 |  |
 
-26. Kostenkennwerte für Mastgeflügel, Bodenhaltung (Hähnchen, Puten, Gänse) 18.4.1 Mastgeflügel, Bodenhaltung (Hähnchen, Puten, Gänse)Standardstufe345300 Bauwerk – Baukonstruktion210235280400 Bauwerk – Technische Anlagen505570Bauwerk260290350einschließlich Baunebenkosten in Höhe von12 %Traufhöhe3,00 mBGF/Nutzeinheit0,05 – 0,06 m2/TierKorrekturfaktorenGebäudegröße BGF1 000 m2 1,201 900 m2 1,003 800 m2 0,90
+13. Kostenkennwerte für Betriebs- oder Werkstätten, Produktionsgebäude
 
-27. Kostenkennwerte für Legehennen, Bodenhaltung 18.4.2 Legehennen, BodenhaltungStandardstufe345300 Bauwerk - Baukonstruktion290325390400 Bauwerk - Technische Anlagen130145170Bauwerk420470560einschließlich Baunebenkosten in Höhe von12 %Traufhöhe3,00 mBGF/Nutzeinheit0,15 – 0,20 m2/TierKorrekturfaktorenGebäudegröße BGFUnterbau1 000 m2 1,20Kotgrube (Tiefe 1,00 m)1,102 500 m2 1,003 500 m2 0,90
+|  | Standardstufe |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | 3 | 4 | 5 |  |  |
+|  | 15.1 | Betriebs-/Werkstätten, eingeschossig | 970 | 1 165 | 1 430 |  |
+|  | 15.2 | Betriebs-/Werkstätten, mehrgeschossig ohne Hallenanteil | 910 | 1 090 | 1 340 |  |
+|  | 15.3 | Betriebs-/Werkstätten, mehrgeschossig, hoher Hallenanteil | 620 | 860 | 1 070 |  |
+|  | 15.4 | Industrielle Produktionsgebäude, Massivbauweise | 950 | 1 155 | 1 440 |  |
+|  | 15.5 | Industrielle Produktionsgebäude, überwiegend Skelettbauweise | 700 | 965 | 1 260 |  |
 
-28. Kostenkennwerte für Legehennen, Volierenhaltung 18.4.3 Legehennen, VolierenhaltungStandardstufe345300 Bauwerk – Baukonstruktion335370445400 Bauwerk – Technische Anlagen275305365Bauwerk610675810einschließlich Baunebenkosten in Höhe von12 %Traufhöhe3,00 mBGF/Nutzeinheit0,07 – 0,10 m2/TierKorrekturfaktorenGebäudegröße BGF 500 m2 1,201 600 m2 1,002 200 m2 0,90
+14. Kostenkennwerte für Lagergebäude
 
-29. Kostenkennwerte für Legehennen, Kleingruppenhaltung, ausgestalteter Käfig 18.4.4 Legehennen, Kleingruppenhaltung, ausgestalteter KäfigStandardstufe345300 Bauwerk – Baukonstruktion340370450400 Bauwerk – Technische Anlagen335370445Bauwerk675740895einschließlich Baunebenkosten in Höhe von12%Traufhöhe3,00 mBGF/Nutzeinheit0,05 – 0,07 m2/TierKorrekturfaktorenGebäudegröße BGF 500 m2 1,201 200 m2 1,001 500 m2 0,90
+|  | Standardstufe |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | 3 | 4 | 5 |  |  |
+|  | 16.1 | Lagergebäude ohne Mischnutzung, Kaltlager | 350 | 490 | 640 |  |
+|  | 16.2 | Lagergebäude mit bis zu 25 % Mischnutzung | 550 | 690 | 880 |  |
+|  | 16.3 | Lagergebäude mit mehr als 25 % Mischnutzung²³ | 890 | 1 095 | 1 340 |  |
 
-30. Kostenkennwerte für landwirtschaftliche Mehrzweckhallen 18.5 Landwirtschaftliche MehrzweckhallenStandardstufe345300 Bauwerk – Baukonstruktion230255330400 Bauwerk – Technische Anlagen151520Bauwerk245270350einschließlich Baunebenkosten in Höhe von11 %Traufhöhe5,00 mBGF/Nutzeinheit−KorrekturfaktorenGebäudegröße BGFUnterbau 250 m2 1,20Remise (ohne Betonboden)0,80 800 m2 1,001 500 m2 0,90
+15. Kostenkennwerte für sonstige Gebäude (Museen, Theater, Sakralbauten, Friedhofsgebäude)
 
-31. Kostenkennwerte für Außenanlagen zu allen landwirtschaftlichen Betriebsgebäuden Raufutter-Fahrsilo60–100€/m3 NutzraumKraftfutter-Hochsilo170–350€/m3 NutzraumFertigfutter-Hochsilo170–350€/m3 NutzraumMistlager60–100€/m3 NutzraumBeton-Güllebehälter30–60€/m3 NutzraumWaschplatz (4,00 x 5,00 m) mit Kontrollschacht und Ölabscheider4 000–5 000€/Stck.Vordach am Hauptdach angeschleppt80–100€/m2Hofbefestigung aus Beton-Verbundsteinen40–50€/m2Laufhof für Rinder70–100€/m2 NutzflächeAuslauf mit Spaltenboden150–220€/m2 NutzflächeAuslauf, Wintergarten für Geflügel100–120€/m2 NutzflächeSchüttwände bis 3,00 m Höhe100–125€/m2
+|  | Standardstufe |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | 3 | 4 | 5 |  |  |
+|  | 17.1 | Museen | 1 880 | 2 295 | 2 670 |  |
+|  | 17.2 | Theater | 2 070 | 2 625 | 3 680 |  |
+|  | 17.3 | Sakralbauten | 1 510 | 2 060 | 2 335 |  |
+|  | 17.4 | Friedhofsgebäude | 1 320 | 1 490 | 1 720 |  |
 
-1. Beschreibung der Gebäudestandards für freistehende Ein- und Zweifamilienhäuser, Doppelhäuser und Reihenhäuser StandardstufeWägungs-anteil12345AußenwändeHolzfachwerk, Ziegelmauerwerk; Fugenglattstrich, Putz, Verkleidung mit Faserzementplatten, Bitumen-Schindeln oder einfachen Kunststoffplatten; kein oder deutlich nicht zeitgemäßer Wärmeschutz (vor ca. 1980)ein- /zweischaliges Mauerwerk, z. B. Gitterziegel oder Hohlblocksteine; verputzt und gestrichen oder Holzverkleidung; nicht zeitgemäßer Wärmeschutz (vor ca. 1995)ein- /zweischaliges Mauerwerk, z. B. aus Leichtziegeln, Kalksandsteinen, Gasbetonsteinen; Edelputz; Wärmedämmverbundsystem oder Wärmedämmputz (nach ca. 1995)Verblendmauerwerk, zweischalig, hinterlüftet, Vorhangfassade (z. B. Naturschiefer); Wärmedämmung (nach ca. 2005)aufwendig gestaltete Fassaden mit konstruktiver Gliederung (Säulenstellungen, Erker etc.), Sichtbeton-Fertigteile, Natursteinfassade, Elemente aus Kupfer- /Eloxalblech, mehrgeschossige Glasfassaden; Dämmung im Passivhausstandard23DachDachpappe, Faserzementplatten/Wellplatten;keine bis geringe Dachdämmungeinfache Betondachsteine oder Tondachziegel, Bitumenschindeln; nicht zeitgemäße Dachdämmung (vor ca. 1995)Faserzement-Schindeln, beschichtete Betondachsteine und Tondachziegel, Folienabdichtung; Rinnen und Fallrohre aus Zinkblech; Dachdämmung (nach ca. 1995)glasierte Tondachziegel, Flachdachausbildung tlw. als Dachterrassen; Konstruktion in Brettschichtholz, schweres Massivflachdach; besondere Dachformen, z. B. Mansarden-, Walmdach; Aufsparrendämmung, überdurchschnittliche Dämmung (nach ca. 2005)hochwertige Eindeckung z. B. aus Schiefer oder Kupfer, Dachbegrünung, befahrbares Flachdach; aufwendig gegliederte Dachlandschaft, sichtbare Bogendachkonstruktionen; Rinnen und Fallrohre aus Kupfer; Dämmung im Passivhausstandard15Fenster und AußentürenEinfachverglasung; einfache HolztürenZweifachverglasung (vor ca. 1995); Haustür mit nicht zeitgemäßem Wärmeschutz (vor ca. 1995)Zweifachverglasung (nach ca. 1995), Rollläden (manuell); Haustür mit zeitgemäßem Wärmeschutz (nach ca. 1995)Dreifachverglasung, Sonnenschutzglas, aufwendigere Rahmen, Rollläden (elektr.); höherwertige Türanlage z. B. mit Seitenteil, besonderer Einbruchschutzgroße, feststehende Fensterflächen, Spezialverglasung (Schall- und Sonnenschutz); Außentüren in hochwertigen Materialien11Innenwände und -türenFachwerkwände, einfache Putze/Lehmputze, einfache Kalkanstriche; Füllungstüren, gestrichen, mit einfachen Beschlägen ohne Dichtungenmassive tragende Innenwände, nicht tragende Wände in Leichtbauweise (z. B. Holzständerwände mit Gipskarton), Gipsdielen; leichte Türen, Stahlzargennicht tragende Innenwände in massiver Ausführung bzw. mit Dämmmaterial gefüllte Ständerkonstruktionen; schwere Türen, HolzzargenSichtmauerwerk, Wandvertäfelungen (Holzpaneele); Massivholztüren, Schiebetürelemente, Glastüren, strukturierte Türblättergestaltete Wandabläufe (z. B. Pfeilervorlagen, abgesetzte oder geschwungene Wandpartien); Vertäfelungen (Edelholz, Metall), Akustikputz, Brandschutzverkleidung; raumhohe aufwendige Türelemente11Deckenkonstruktion und TreppenHolzbalkendecken ohne Füllung, Spalierputz; Weichholztreppen in einfacher Art und Ausführung; kein TrittschallschutzHolzbalkendecken mit Füllung, Kappendecken; Stahl- oder Hartholztreppen in einfacher Art und AusführungBeton- und Holzbalkendecken mit Tritt- und Luftschallschutz (z. B. schwimmender Estrich); geradläufige Treppen aus Stahlbeton oder Stahl, Harfentreppe, TrittschallschutzDecken mit größerer Spannweite, Deckenverkleidung (Holzpaneele/Kassetten); gewendelte Treppen aus Stahlbeton oder Stahl, Hartholztreppenanlage in besserer Art und AusführungDecken mit großen Spannweiten, gegliedert, Deckenvertäfelungen (Edelholz, Metall); breite Stahlbeton-, Metall- oder Hartholztreppenanlage mit hochwertigem Geländer11Fußbödenohne BelagLinoleum-, Teppich-, Laminat- und PVC-Böden einfacher Art und AusführungLinoleum-, Teppich-, Laminat- und PVC-Böden besserer Art und Ausführung, Fliesen, KunststeinplattenNatursteinplatten, Fertigparkett, hochwertige Fliesen, Terrazzobelag, hochwertige Massivholzböden auf gedämmter Unterkonstruktionhochwertiges Parkett, hochwertige Natursteinplatten, hochwertige Edelholzböden auf gedämmter Unterkonstruktion 5Sanitäreinrichtungeneinfaches Bad mit Stand-WC; Installation auf Putz; Ölfarbenanstrich, einfache PVC-Bodenbeläge1 Bad mit WC, Dusche oder Badewanne; einfache Wand- und Bodenfliesen, teilweise gefliest1 Bad mit WC, Dusche und Badewanne, Gäste-WC; Wand- und Bodenfliesen, raumhoch gefliest1 bis 2 Bäder mit tlw. zwei Waschbecken, tlw. Bidet/Urinal, Gäste-WC, bodengleiche Dusche; Wand- und Bodenfliesen; jeweils in gehobener Qualitätmehrere großzügige, hochwertige Bäder, Gäste-WC; hochwertige Wand- und Bodenplatten (oberflächenstrukturiert, Einzel- und Flächendekors) 9HeizungEinzelöfen, SchwerkraftheizungFern- oder Zentralheizung, einfache Warmluftheizung, einzelne Gasaußenwandthermen, Nachtstromspeicher-, Fußbodenheizung (vor ca. 1995)elektronisch gesteuerte Fern- oder Zentralheizung, Niedertemperatur- oder BrennwertkesselFußbodenheizung, Solarkollektoren für Warmwassererzeugung, zusätzlicher KaminanschlussSolarkollektoren für Warmwassererzeugung und Heizung, Blockheizkraftwerk, Wärmepumpe, Hybrid-Systeme; aufwendige zusätzliche Kaminanlage 9Sonstige technische Ausstattungsehr wenige Steckdosen, Schalter und Sicherungen, kein Fehlerstromschutzschalter (FI-Schalter), Leitungen teilweise auf Putzwenige Steckdosen, Schalter und Sicherungenzeitgemäße Anzahl an Steckdosen und Lichtauslässen, Zählerschrank (ab ca. 1985) mit Unterverteilung und Kippsicherungenzahlreiche Steckdosen und Lichtauslässe, hochwertige Abdeckungen, dezentrale Lüftung mit Wärmetauscher, mehrere LAN- und FernsehanschlüsseVideo- und zentrale Alarmanlage, zentrale Lüftung mit Wärmetauscher, Klimaanlage, Bussystem 6
+16. Kostenkennwerte für Reithallen
 
-2. Beschreibung der Gebäudestandards für Mehrfamilienhäuser, Wohnhäuser mit Mischnutzung Standardstufe345Außenwändeein- /zweischaliges Mauerwerk, z. B. aus Leichtziegeln, Kalksandsteinen, Gasbetonsteinen; Edelputz; Wärmedämmverbundsystem oder Wärmedämmputz (nach ca. 1995)Verblendmauerwerk, zweischalig, hinterlüftet, Vorhangfassade (z. B. Naturschiefer); Wärmedämmung (nach ca. 2005)aufwendig gestaltete Fassaden mit konstruktiver Gliederung (Säulenstellungen, Erker etc.), Sichtbeton-Fertigteile, Natursteinfassade, Elemente aus Kupfer- /Eloxalblech, mehrgeschossige Glasfassaden; hochwertigste DämmungDachFaserzement-Schindeln, beschichtete Betondachsteine und Tondachziegel, Folienabdichtung; Dachdämmung (nach ca. 1995)glasierte Tondachziegel; Flachdachausbildung tlw. als Dachterrasse; Konstruktion in Brettschichtholz, schweres Massivflachdach; besondere Dachform, z. B. Mansarden-, Walmdach; Aufsparrendämmung, überdurchschnittliche Dämmung (nach ca. 2005)hochwertige Eindeckung z. B. aus Schiefer oder Kupfer, Dachbegrünung, befahrbares Flachdach; stark überdurchschnittliche DämmungFenster und AußentürenZweifachverglasung (nach ca. 1995), Rollläden (manuell); Haustür mit zeitgemäßem Wärmeschutz (nach ca. 1995)Dreifachverglasung, Sonnenschutzglas, aufwendigere Rahmen, Rollläden (elektr.); höherwertige Türanlagen z. B. mit Seitenteil, besonderer Einbruchschutzgroße, feststehende Fensterflächen, Spezialverglasung (Schall- und Sonnenschutz); Außentüren in hochwertigen MaterialienInnenwände und -türennicht tragende Innenwände in massiver Ausführung bzw. mit Dämmmaterial gefüllte Ständerkonstruktionen; schwere TürenSichtmauerwerk; Massivholztüren, Schiebetürelemente, Glastüren, strukturierte Türblättergestaltete Wandabläufe (z. B. Pfeilervorlagen, abgesetzte oder geschwungene Wandpartien); Brandschutzverkleidung; raumhohe aufwendige TürelementeDeckenkonstruktionBetondecken mit Tritt- und Luftschallschutz (z. B. schwimmender Estrich); einfacher Putzzusätzlich DeckenverkleidungDeckenvertäfelungen (Edelholz, Metall)FußbödenLinoleum-, Teppich-, Laminat- und PVC-Böden besserer Art und Ausführung, Fliesen, KunststeinplattenNatursteinplatten, Fertigparkett, hochwertige Fliesen, Terrazzobelag, hochwertige Massivholzböden auf gedämmter Unterkonstruktionhochwertiges Parkett, hochwertige Natursteinplatten, hochwertige Edelholzböden auf gedämmter UnterkonstruktionSanitäreinrichtungen1 Bad mit WC je Wohneinheit; Dusche und Badewanne; Wand- und Bodenfliesen, raumhoch gefliest1 bis 2 Bäder je Wohneinheit mit tlw. zwei Waschbecken, tlw. Bidet/Urinal, Gäste-WC, bodengleiche Dusche; Wand- und Bodenfliesen jeweils in gehobener Qualität2 und mehr Bäder je Wohneinheit; hochwertige Wand- und Bodenplatten (oberflächenstrukturiert, Einzel- und Flächendekors)Heizungelektronisch gesteuerte Fern- oder Zentralheizung, Niedertemperatur- oder BrennwertkesselFußbodenheizung, Solarkollektoren für WarmwassererzeugungSolarkollektoren für Warmwassererzeugung und Heizung, Blockheizkraftwerk, Wärmepumpe, Hybrid-SystemeSonstige technische Ausstattungzeitgemäße Anzahl an Steckdosen und Lichtauslässen; Zählerschrank (ab ca. 1985) mit Unterverteilung und Kippsicherungenzahlreiche Steckdosen und Lichtauslässe, hochwertige Abdeckungen, dezentrale Lüftung mit Wärmetauscher, mehrere LAN- und Fernsehanschlüsse, PersonenaufzugsanlagenVideo- und zentrale Alarmanlage, zentrale Lüftung mit Wärmetauscher, Klimaanlage; Bussystem; aufwendige Personenaufzugsanlagen
+| 18.1.1 Reithallen |  |  |  |
+| --- | --- | --- | --- |
+| Standardstufe | 3 | 4 | 5 |
+| 300 Bauwerk – Baukonstruktion | 215 | 235 | 280 |
+| 400 Bauwerk – Technische Anlagen | 20 | 25 | 30 |
+| Bauwerk | 235 | 260 | 310 |
+| einschließlich Baunebenkosten in Höhe von | 12 % |  |  |
+| Traufhöhe | 5,00 m |  |  |
+| BGF/Nutzeinheit | – |  |  |
+| Korrekturfaktoren | Gebäudegröße BGF |  |  |
+| 500 m² 1,20 |  |  |  |
+| 1 000 m² 1,00 |  |  |  |
+| 1 500 m² 0,90 |  |  |  |
 
-3. Beschreibung der Gebäudestandards für Bürogebäude, Banken, Geschäftshäuser Standardstufe345Außenwändeein- /zweischalige Konstruktion; Wärmedämmverbundsystem oder Wärmedämmputz (nach ca. 1995)Verblendmauerwerk, zweischalig, hinterlüftet, Vorhangfassade (z. B. Naturschiefer); Wärmedämmung (nach ca. 2005)aufwendig gestaltete Fassaden mit konstruktiver Gliederung (Säulenstellungen, Erker etc.), Sichtbeton-Fertigteile, Natursteinfassade, Elemente aus Kupfer- /Eloxalblech, mehrgeschossige Glasfassaden; Vorhangfassade aus Glas; stark überdurchschnittliche DämmungDachFaserzement-Schindeln, beschichtete Betondachsteine und Tondachziegel, Folienabdichtung; Dachdämmung (nach ca. 1995)glasierte Tondachziegel; schweres Massivflachdach; besondere Dachform; überdurchschnittliche Dämmung (nach ca. 2005)hochwertige Eindeckung z. B. aus Schiefer oder Kupfer; Dachbegrünung; befahrbares Flachdach; aufwendig gegliederte Dachlandschaft; stark überdurchschnittliche DämmungFenster und AußentürenZweifachverglasung (nach ca. 1995)Dreifachverglasung, Sonnenschutzglas, aufwendigere Rahmen, höherwertige Türanlagengroße, feststehende Fensterflächen, Spezialverglasung (Schall- und Sonnenschutz); Außentüren in hochwertigen Materialien; AutomatiktürenInnenwände und -türennicht tragende Innenwände in massiver Ausführung; schwere TürenSichtmauerwerk, Massivholztüren, Schiebetürelemente, Glastüren, Innenwände für flexible Raumkonzepte (größere statische Spannweiten der Decken)gestaltete Wandabläufe (z. B. Pfeilervorlagen, abgesetzte oder geschwungene Wandpartien); Wände aus großformatigen Glaselementen, Akustikputz, tlw. Automatiktüren; rollstuhlgerechte BedienungDeckenkonstruktionBetondecken mit Tritt- und Luftschallschutz; einfacher Putz; abgehängte Deckenhöherwertige abgehängte DeckenDeckenvertäfelungen (Edelholz, Metall)FußbödenLinoleum- oder Teppich-Böden besserer Art und Ausführung; Fliesen, KunststeinplattenNatursteinplatten, Fertigparkett, hochwertige Fliesen, Terrazzobelag, hochwertige Massivholzböden auf gedämmter Unterkonstruktionhochwertiges Parkett, hochwertige Natursteinplatten, hochwertige Edelholzböden auf gedämmter UnterkonstruktionSanitäreinrichtungenausreichende Anzahl von Toilettenräumen in Standard-AusführungToilettenräume in gehobenem Standardgroßzügige Toilettenanlagen jeweils mit Sanitäreinrichtung in gehobener QualitätHeizungelektronisch gesteuerte Fern- oder Zentralheizung, Niedertemperatur- oder BrennwertkesselFußbodenheizung; Solarkollektoren für WarmwassererzeugungSolarkollektoren für Warmwassererzeugung und Heizung, Blockheizkraftwerk, Wärmepumpe, Hybrid-Systeme; KlimaanlageSonstige technische Ausstattungzeitgemäße Anzahl an Steckdosen und Lichtauslässen; Zählerschrank (ab ca. 1985) mit Unterverteilung und Kippsicherungen; Kabelkanäle; Blitzschutzzahlreiche Steckdosen und Lichtauslässe; hochwertige Abdeckungen, hochwertige Beleuchtung; Doppelboden mit Bodentanks zur Verkabelung; ausreichende Anzahl von LAN-Anschlüssen; dezentrale Lüftung mit Wärmetauscher, Messverfahren von Verbrauch, Regelung von Raumtemperatur und Raumfeuchte, Sonnenschutzsteuerung; elektronische Zugangskontrolle; PersonenaufzugsanlagenVideo- und zentrale Alarmanlage; zentrale Lüftung mit Wärmetauscher, Klimaanlage; Bussystem; aufwendige Personenaufzugsanlagen
+17. Kostenkennwerte für Pferdeställe
 
-4. Beschreibung der Gebäudestandards für Gemeindezentren, Saalbauten, Veranstaltungsgebäude, Kindergärten, Schulen Standardstufe345Außenwändeein- /zweischalige Konstruktion; Wärmedämmverbundsystem oder Wärmedämmputz (nach ca. 1995)Verblendmauerwerk, zweischalig, hinterlüftet; Vorhangfassade (z. B. Naturschiefer); Wärmedämmung (nach ca. 2005)aufwendig gestaltete Fassaden mit konstruktiver Gliederung (Säulenstellungen, Erker etc.), Sichtbeton-Fertigteile, Natursteinfassade, Elemente aus Kupfer- /Eloxalblech, mehrgeschossige Glasfassaden; stark überdurchschnittliche DämmungDachFaserzement-Schindeln, beschichtete Betondachsteine und Tondachziegel, Folienabdichtung; Dachdämmung (nach ca. 1995)glasierte Tondachziegel; besondere Dachform; Dämmung (nach ca. 2005)hochwertige Eindeckung z. B. aus Schiefer oder Kupfer, Dachbegrünung, befahrbares Flachdach; aufwendig gegliederte Dachlandschaft, stark überdurchschnittliche DämmungFenster und AußentürenZweifachverglasung (nach ca. 1995)Dreifachverglasung, Sonnenschutzglas, aufwendigere Rahmen, höherwertige Türanlagengroße, feststehende Fensterflächen, Spezialverglasung (Schall- und Sonnenschutz); Außentüren in hochwertigen MaterialienInnenwände und -türennicht tragende Innenwände in massiver Ausführung bzw. mit Dämmmaterial gefüllte Ständerkonstruktionen; schwere und große TürenSichtmauerwerk, Massivholztüren, Schiebetürelemente, Glastürengestaltete Wandabläufe (z. B. Pfeilervorlagen, abgesetzte oder geschwungene Wandpartien); Vertäfelungen (Edelholz, Metall), Akustikputz, raumhohe aufwendige Türelemente; tlw. Automatiktüren; rollstuhlgerechte BedienungDeckenkonstruktionBetondecken mit Tritt- und Luftschallschutz; einfacher Putz; abgehängte DeckenDecken mit großen Spannweiten , DeckenverkleidungDecken mit größeren SpannweitenFußbödenLinoleum- oder Teppich-Böden besserer Art und Ausführung; Fliesen, KunststeinplattenNatursteinplatten, hochwertige Fliesen, Terrazzobelag, hochwertige Massivholzböden auf gedämmter Unterkonstruktionhochwertiges Parkett, hochwertige Natursteinplatten, hochwertige Edelholzböden auf gedämmter UnterkonstruktionSanitäreinrichtungenausreichende Anzahl von Toilettenräumen in Standard-AusführungToilettenräume in gehobenem Standardgroßzügige Toilettenanlagen mit Sanitäreinrichtung in gehobener QualitätHeizungelektronisch gesteuerte Fern- oder Zentralheizung, Niedertemperatur- oder BrennwertkesselSolarkollektoren für Warmwassererzeugung; FußbodenheizungSolarkollektoren für Warmwassererzeugung und Heizung; Blockheizkraftwerk, Wärmepumpe, Hybrid-Systeme; KlimaanlageSonstige technische Ausstattungzeitgemäße Anzahl an Steckdosen und Lichtauslässen; Zählerschrank (ab 1985) mit Unterverteilung und Kippsicherungen; Kabelkanäle; Blitzschutzzahlreiche Steckdosen und Lichtauslässe; hochwertige Abdeckungen, hochwertige Beleuchtung; Doppelboden mit Bodentanks zur Verkabelung, ausreichende Anzahl von LAN-Anschlüssen; dezentrale Lüftung mit Wärmetauscher, Messverfahren von Raumtemperatur, Raumfeuchte, Verbrauch, Einzelraumregelung, Sonnenschutzsteuerung; elektronische Zugangskontrolle; PersonenaufzugsanlagenVideo- und zentrale Alarmanlage; zentrale Lüftung mit Wärmetauscher, Klimaanlage; Bussystem
+| 18.1.2 Pferdeställe |  |  |  |
+| --- | --- | --- | --- |
+| Standardstufe | 3 | 4 | 5 |
+| 300 Bauwerk – Baukonstruktion | 310 | 450 | 535 |
+| 400 Bauwerk – Technische Anlagen | 55 | 70 | 90 |
+| Bauwerk | 365 | 520 | 625 |
+| einschließlich Baunebenkosten in Höhe von | 12 % |  |  |
+| Traufhöhe | 3,50 m |  |  |
+| BGF/Nutzeinheit | 15,00 – 20,00 m²/Tier |  |  |
+| Korrekturfaktoren | Gebäudegröße BGF |  |  |
+| 250 m² 1,20 |  |  |  |
+| 500 m² 1,00 |  |  |  |
+| 750 m² 0,90 |  |  |  |
 
-5. Beschreibung der Gebäudestandards für Wohnheime, Alten- oder Pflegeheime, Krankenhäuser, Tageskliniken, Beherbergungsstätten, Verpflegungseinrichtungen Standardstufe345Außenwändeein- /zweischalige Konstruktion; Wärmedämmverbundsystem oder Wärmedämmputz (nach ca. 1995)Verblendmauerwerk, zweischalig, hinterlüftet, Vorhangfassade (z. B. Naturschiefer); Wärmedämmung (nach ca. 2005)aufwendig gestaltete Fassaden mit konstruktiver Gliederung (Säulenstellungen, Erker etc.), Sichtbeton-Fertigteile, Natursteinfassade, Elemente aus Kupfer- /Eloxalblech, mehrgeschossige Glasfassaden; hochwertigste DämmungDachFaserzement-Schindeln, beschichtete Betondachsteine und Tondachziegel, Folienabdichtung; Dachdämmung (nach ca. 1995)glasierte Tondachziegel; besondere Dachformen; überdurchschnittliche Dämmung (nach ca. 2005)hochwertige Eindeckung z. B. aus Schiefer oder Kupfer, Dachbegrünung, befahrbares Flachdach; aufwendig gegliederte Dachlandschaft; sichtbare hochwertigste DämmungFenster und AußentürenZweifachverglasung (nach ca. 1995) nur Wohnheime, Altenheime, Pflegeheime, Krankenhäuser und Tageskliniken: Automatik-EingangstürenDreifachverglasung, Sonnenschutzglas, aufwendigere Rahmen; nur Beherbergungsstätten und Verpflegungseinrichtungen: Automatik-Eingangstürengroße, feststehende Fensterflächen, Spezialverglasung (Schall- und Sonnenschutz)Innenwände und -türennicht tragende Innenwände in massiver Ausführung bzw. mit Dämmmaterial gefüllte Ständerkonstruktionen; schwere Türen; nur Wohnheime, Altenheime, Pflegeheime, Krankenhäuser und Tageskliniken: Automatik-Flurzwischentüren; rollstuhlgerechte BedienungSichtmauerwerk; nur Beherbergungsstätten und Verpflegungseinrichtungen: Automatik-Flurzwischentüren; rollstuhlgerechte Bedienunggestaltete Wandabläufe (z. B. Pfeilervorlagen, abgesetzte oder geschwungene Wandpartien); Akustikputz, raumhohe aufwendige TürelementeDeckenkonstruktion und TreppenBetondecken mit Tritt- und Luftschallschutz; Deckenverkleidung, einfacher PutzDecken mit großen SpannweitenDecken mit größeren Spannweiten; hochwertige breite Stahlbeton-, Metalltreppenanlage mit hochwertigem GeländerFußbödenLinoleum- oder PVC-Böden besserer Art und Ausführung; Fliesen, KunststeinplattenNatursteinplatten, hochwertige Fliesen, Terrazzobelag, hochwertige Massivholzböden auf gedämmter Unterkonstruktionhochwertiges Parkett, hochwertige Natursteinplatten, hochwertige Edelholzböden auf gedämmter UnterkonstruktionSanitäreinrichtungenmehrere WCs und Duschbäder je Geschoss; Waschbecken im Raumje Raum ein Duschbad mit WC nur Wohnheime, Altenheime, Pflegeheime, Krankenhäuser und Tageskliniken: behindertengerechtje Raum ein Duschbad mit WC in guter Ausstattung; nur Wohnheime, Altenheime, Pflegeheime, Krankenhäuser und Tageskliniken: behindertengerechtHeizungelektronisch gesteuerte Fern- oder Zentralheizung, Niedertemperatur- oder BrennwertkesselSolarkollektoren für WarmwassererzeugungSolarkollektoren für Warmwassererzeugung und Heizung; Blockheizkraftwerk, Wärmepumpe, Hybrid-Systeme; KlimaanlageSonstige technische Ausstattungzeitgemäße Anzahl an Steckdosen und Lichtauslässen; Blitzschutz, Personenaufzugsanlagenzahlreiche Steckdosen und Lichtauslässe; hochwertige Abdeckungen; dezentrale Lüftung mit Wärmetauscher; mehrere LAN- und FernsehanschlüsseVideo- und zentrale Alarmanlage, zentrale Lüftung mit Wärmetauscher, Klimaanlage, Bussystem; aufwendige Aufzugsanlagen
+18. Kostenkennwerte für Kälberställe
 
-6. Beschreibung der Gebäudestandards für Sporthallen, Freizeitbäder oder Heilbäder Standardstufe345Außenwändeein- /zweischalige Konstruktion; Wärmedämmverbundsystem oder Wärmedämmputz (nach ca. 1995)Verblendmauerwerk, zweischalig, hinterlüftet; Vorhangfassade (z. B. Naturschiefer); Wärmedämmung (nach ca. 2005)aufwendig gestaltete Fassaden mit konstruktiver Gliederung (Säulenstellungen, Erker etc.), Sichtbeton-Fertigteile, Elemente aus Kupfer- /Eloxalblech, mehrgeschossige Glasfassaden; hochwertigste DämmungDachFaserzement-Schindeln, beschichtete Betondachsteine und Tondachziegel, Folienabdichtung; Dachdämmung (nach ca. 1995)glasierte Tondachziegel; besondere Dachformen, überdurchschnittliche Dämmung (nach ca. 2005)hochwertige Eindeckung z. B. aus Schiefer oder Kupfer, Dachbegrünung; aufwendig gegliederte Dachlandschaft, sichtbare Bogendachkonstruktionen; hochwertigste DämmungFenster und AußentürenZweifachverglasung (nach ca. 1995)Dreifachverglasung, Sonnenschutzglas, aufwendigere Rahmen, höherwertige Türanlagengroße, feststehende Fensterflächen, Spezialverglasung (Schall- und Sonnenschutz); Automatik-EingangstürenInnenwände und -türennicht tragende Innenwände in massiver Ausführung bzw. mit Dämmmaterial gefüllte Ständerkonstruktionen; schwere TürenSichtmauerwerk; rollstuhlgerechte Bedienunggestaltete Wandabläufe (z. B. Pfeilervorlagen, abgesetzte oder geschwungene Wandpartien); Akustikputz, raumhohe aufwendige TürelementeDeckenkonstruktion und TreppenBetondeckeDecken mit großen SpannweitenDecken mit größeren Spannweiten; hochwertige breite Stahlbeton-, Metalltreppenanlage mit hochwertigem GeländerFußbödennur Sporthallen: Beton, Asphaltbeton, Estrich oder Gussasphalt auf Beton; Teppichbelag, PVC; nur Freizeitbäder/Heilbäder: Fliesenbelagnur Sporthallen: hochwertigere flächenstatische Fußbodenkonstruktion, Spezialteppich mit Gummigranulatauflage; hochwertigerer Schwingbodennur Sporthallen: hochwertigste flächenstatische Fußbodenkonstruktion, Spezialteppich mit Gummigranulatauflage; hochwertigster Schwingboden; nur Freizeitbäder/Heilbäder: hochwertiger Fliesenbelag und NatursteinbodenSanitäreinrichtungenwenige Toilettenräume und Duschräume bzw. Waschräumeausreichende Anzahl von Toilettenräumen und Duschräumen in besserer Qualitätgroßzügige Toilettenanlagen und Duschräume mit Sanitäreinrichtung in gehobener QualitätHeizungelektronisch gesteuerte Fern- oder Zentralheizung, Niedertemperatur- oder BrennwertkesselFußbodenheizung; Solarkollektoren für WarmwassererzeugungSolarkollektoren für Warmwassererzeugung und Heizung, Blockheizkraftwerk, Wärmepumpe, Hybrid-SystemeSonstige technische Ausstattungzeitgemäße Anzahl an Steckdosen und Lichtauslässen; Blitzschutzzahlreiche Steckdosen und Lichtauslässe, hochwertige Abdeckungen, Lüftung mit WärmetauscherVideo- und zentrale Alarmanlage; Klimaanlage; Bussystem
+| 18.2.1 Kälberställe |  |  |  |
+| --- | --- | --- | --- |
+| Standardstufe | 3 | 4 | 5 |
+| 300 Bauwerk – Baukonstruktion | 335 | 375 | 455 |
+| 400 Bauwerk – Technische Anlagen | 145 | 165 | 195 |
+| Bauwerk | 480 | 540 | 650 |
+| einschließlich Baunebenkosten in Höhe von | 12 % |  |  |
+| Traufhöhe | 3,00 m |  |  |
+| BGF/Nutzeinheit | 4,00 – 4,50 m²/Tier |  |  |
+| Korrekturfaktoren | Gebäudegröße BGF | Unterbau |  |
+| 100 m² 1,20 | / Güllekanäle (Tiefe 1,00 m) / 1,05 /
+/ --- / --- / |  |  |
+| 150 m² 1,00 | / ohne Güllekanäle / 1,00 /
+/ --- / --- / |  |  |
+| 250 m² 0,90 |  |  |  |
 
-7. Beschreibung der Gebäudestandards für Verbrauchermärkte, Kauf- oder Warenhäuser, Autohäuser Standardstufe345Außenwändeein- /zweischalige Konstruktion, Wärmedämmverbundsystem oder Wärmedämmputz (nach ca. 1995)Verblendmauerwerk, zweischalig, hinterlüftet; Vorhangfassade (z. B. Naturschiefer); Wärmedämmung (nach ca. 2005)aufwendig gestaltete Fassaden mit konstruktiver Gliederung (Säulenstellungen, Erker etc.), Sichtbeton-Fertigteile, Natursteinfassade, Elemente aus Kupfer- /Eloxalblech, mehrgeschossige Glasfassaden; hochwertigste DämmungDachFaserzement-Schindeln, beschichtete Betondachsteine und Tondachziegel, Folienabdichtung; Rinnen und Fallrohre aus Zinkblech; Dachdämmung (nach ca. 1995)glasierte Tondachziegel; besondere Dachform; überdurchschnittliche Dämmung (nach ca. 2005)hochwertige Eindeckung z. B. aus Schiefer oder Kupfer, Dachbegrünung; aufwendig gegliederte Dachlandschaft; hochwertigste DämmungFenster und AußentürenZweifachverglasung (nach ca. 1995)Dreifachverglasung, Sonnenschutzglas, aufwendigere Rahmen, höherwertige Türanlagengroße, feststehende Fensterflächen, Spezialverglasung (Schall- und Sonnenschutz); Außentüren in hochwertigen MaterialienInnenwände und -türennicht tragende Innenwände in massiver Ausführung bzw. mit Dämmmaterial gefüllte Ständerkonstruktionen; schwere TürenSichtmauerwerkgestaltete Wandabläufe (z. B. Pfeilervorlagen, abgesetzte oder geschwungene Wandpartien); Akustikputz, raumhohe aufwendige Türelemente; rollstuhlgerechte Bedienung, AutomatiktürenDeckenkonstruktionBetondecken mit Tritt- und Luftschallschutz, einfacher Putz, DeckenverkleidungDecken mit großen SpannweitenDecken mit größeren Spannweiten, Deckenvertäfelungen (Edelholz, Metall)FußbödenLinoleum- oder Teppich-Böden besserer Art und Ausführung; Fliesen, KunststeinplattenNatursteinplatten, Fertigparkett, hochwertige Fliesen, Terrazzobelag, hochwertige Massivholzböden auf gedämmter Unterkonstruktionhochwertiges Parkett, hochwertige Natursteinplatten, hochwertige Edelholzböden auf gedämmter UnterkonstruktionSanitäreinrichtungenToilettenräumeausreichende Anzahl von Toilettenräumen, jeweils in gehobenem Standardgroßzügige Toilettenanlagen mit Sanitäreinrichtung in gehobener QualitätHeizungelektronisch gesteuerte Fern- oder Zentralheizung; Niedertemperatur- oder BrennwertkesselFußbodenheizung; Solarkollektoren für WarmwassererzeugungSolarkollektoren für Warmwassererzeugung und Heizung; Blockheizkraftwerk, Wärmepumpe, Hybrid-Systeme; KlimaanlageSonstige technische Ausstattungzeitgemäße Anzahl an Steckdosen und Lichtauslässen, Zählerschrank (ab 1985) mit Unterverteilung und Kippsicherungen; Kabelkanäle; Blitzschutz; Personenaufzugsanlagenzahlreiche Steckdosen und Lichtauslässe; hochwertige Abdeckungen, hochwertige Beleuchtung; Doppelboden mit Bodentanks zur Verkabelung, ausreichende Anzahl von LAN-Anschlüssen; dezentrale Lüftung mit Wärmetauscher, Messverfahren von Raumtemperatur, Raumfeuchte, Verbrauch, Einzelraumregelung, SonnenschutzsteuerungVideo- und zentrale Alarmanlage; zentrale Lüftung mit Wärmetauscher, Klimaanlage; Bussystem; Doppelboden mit Bodentanks zur Verkabelung; aufwendigere Aufzugsanlagen
+19. Kostenkennwerte für Jungvieh-, Mastbullen- oder Milchviehställe ohne Melkstand und Warteraum
 
-8. Beschreibung der Gebäudestandards für Garagen Standardstufe345Außenwändeoffene KonstruktionEinschalige Konstruktionaufwendig gestaltete Fassaden mit konstruktiver Gliederung (Säulenstellungen, Erker etc.)KonstruktionStahl- und Betonfertigteileüberwiegend Betonfertigteile; große stützenfreie Spannweitengrößere stützenfreie SpannweitenDachFlachdach, FolienabdichtungFlachdachausbildung; Wärmedämmungbefahrbares Flachdach (Parkdeck)Fenster und Außentüreneinfache Metallgitterbegrünte Metallgitter, GlasbausteineAußentüren in hochwertigen MaterialienFußbödenBetonEstrich, Gussasphaltbeschichteter Beton oder EstrichbodenSonstige technische AusstattungStrom- und Wasseranschluss; Löschwasseranlage; Treppenhaus; BrandmelderSprinkleranlage; Rufanlagen; Rauch- und Wärmeabzugsanlagen; mechanische Be- und Entlüftungsanlagen; Parksysteme für zwei PKW übereinander; PersonenaufzugsanlagenVideo- und zentrale Alarmanlage; Beschallung; Parksysteme für drei oder mehr PKW übereinander; aufwendigere Aufzugsanlagen
+| 18.2.2 Jungvieh-/Mastbullen-/Milchviehställe ohne Melkstand und Warteraum |  |  |  |
+| --- | --- | --- | --- |
+| Standardstufe | 3 | 4 | 5 |
+| 300 Bauwerk – Baukonstruktion | 235 | 260 | 310 |
+| 400 Bauwerk – Technische Anlagen | 55 | 65 | 80 |
+| Bauwerk | 290 | 325 | 390 |
+| einschließlich Baunebenkosten in Höhe von | 12 % |  |  |
+| Traufhöhe | 4,00 m |  |  |
+| BGF/Nutzeinheit | 6,50 – 10,50 m²/Tier |  |  |
+| Korrekturfaktoren | Gebäudegröße BGF | Unterbau |  |
+| 500 m² 1,20 | / Güllekanäle (Tiefe 1,00 m) / 1,20 /
+/ --- / --- / |  |  |
+| 1 000 m² 1,00 | / ohne Güllekanäle / 1,00 /
+/ --- / --- / |  |  |
+| 1 500 m² 0,90 | / Güllelagerraum (Tiefe 2,00 m) / 1,40 /
+/ --- / --- / |  |  |
 
-9. Beschreibung der Gebäudestandards für Betriebs- oder Werkstätten, Produktionsgebäude, Lagergebäude Standardstufe345Außenwändeein- /zweischaliges Mauerwerk, z. B. aus Leichtziegeln, Kalksandsteinen, Gasbetonsteinen; Edelputz; gedämmte Metall-Sandwichelemente; Wärmedämmverbundsystem oder Wärmedämmputz (nach ca. 1995)Verblendmauerwerk, zweischalig, hinterlüftet; Vorhangfassade (z. B. Naturschiefer); Wärmedämmung (nach ca. 2005)Sichtbeton-Fertigteile; Natursteinfassade, Elemente aus Kupfer- /Eloxalblech; mehrgeschossige Glasfassaden; hochwertigste DämmungKonstruktionStahl- und Betonfertigteileüberwiegend Betonfertigteile; große stützenfreie Spannweiten; hohe Deckenhöhen; hohe Belastbarkeit der Decken und Bödengrößere stützenfreie Spannweiten; hohe Deckenhöhen; höhere Belastbarkeit der Decken und BödenDachFaserzement-Schindeln, beschichtete Betondachsteine und Tondachziegel; Folienabdichtung; Dachdämmung (nach ca. 1995)schweres Massivflachdach; besondere Dachformen; überdurchschnittliche Dämmung (nach ca. 2005)hochwertige Eindeckung z. B. aus Schiefer oder Kupfer, hochwertigste DämmungFenster und AußentürenZweifachverglasung (nach ca. 1995)Dreifachverglasung, Sonnenschutzglas, aufwendigere Rahmen; höherwertige Türanlagegroße, feststehende Fensterflächen, Spezialverglasung (Schall- und Sonnenschutz); Außentüren in hochwertigen MaterialienInnenwände und -türenAnstrichtlw. gefliest, Sichtmauerwerk; Schiebetürelemente, Glastürenüberwiegend gefliest; Sichtmauerwerk; gestaltete WandabläufeFußbödenBetonEstrich, Gussasphaltbeschichteter Beton oder Estrichboden; Betonwerkstein, VerbundpflasterSanitäreinrichtungeneinfache und wenige Toilettenräumeausreichende Anzahl von Toilettenräumengroßzügige ToilettenanlagenHeizungelektronisch gesteuerte Fern- oder Zentralheizung; Niedertemperatur- oder BrennwertkesselFußbodenheizung; Solarkollektoren für Warmwassererzeugung; zusätzlicher KaminanschlussSolarkollektoren für Warmwassererzeugung und Heizung; Blockheizkraftwerk; Wärmepumpe; Hybrid-Systeme; aufwendige zusätzliche KaminanlageSonstige technische Ausstattungzeitgemäße Anzahl an Steckdosen und Lichtauslässen; Blitzschutz; Teeküchenzahlreiche Steckdosen und Lichtauslässe; hochwertige Abdeckungen; Kabelkanäle; dezentrale Lüftung mit Wärmetauscher; kleinere Einbauküchen mit Kochgelegenheit, Aufenthaltsräume; AufzugsanlagenVideo- und zentrale Alarmanlage; zentrale Lüftung mit Wärmetauscher, Klimaanlage; Bussystem; Küchen, Kantinen; aufwendigere Aufzugsanlagen
+20. Kostenkennwerte für Milchviehställe mit Melkstand und Milchlager
 
-10. Beschreibung der Gebäudestandards für Reithallen Standardstufe345AußenwändeHolzfachwerkwand; Holzstützen, Vollholz; Brettschalung oder Profilblech auf Holz-UnterkonstruktionKalksandstein- oder Ziegel-Mauerwerk; Metallstützen, Profil; Holz-Blockbohlen zwischen Stützen, Wärmedämmverbundsystem, PutzBetonwand, Fertigteile, mehrschichtig; Stahlbetonstützen, Fertigteil; Kalksandstein-Vormauerung oder Klinkerverblendung mit DämmungDachHolzkonstruktionen, Nagelbrettbinder; Bitumenwellplatten, ProfilblechStahlrahmen mit Holzpfetten; Faserzementwellplatten; HartschaumplattenBrettschichtholzbinder; Betondachsteine oder Dachziegel; Dämmung mit Profilholz oder PaneelenFenster und Außentüren bzw. -toreLichtplatten aus Kunststoff, Holz-BrettertürenKunststofffenster, Windnetze aus Kunststoff, Jalousien mit MotorantriebTüren und Tore mehrschichtig mit Wärmedämmung, Holzfenster, hoher FensteranteilInnenwändekeinetragende bzw. nicht tragende Innenwände aus Holz; Anstrichtragende bzw. nicht tragende Innenwände als Mauerwerk; Sperrholz, Gipskarton, FliesenDeckenkonstruktionkeineHolzkonstruktionen über Nebenräumen; HartschaumplattenStahlbetonplatte über Nebenräumen; Dämmung mit Profilholz oder PaneelenFußbödenTragschicht: Schotter, Trennschicht: Vlies, Tretschicht: Sandzusätzlich/alternativ: Tragschicht: Schotter, Trennschicht: Kunststoffgewebe, Tretschicht: Sand und HolzspäneEstrich auf Dämmung, Fliesen oder Linoleum in Nebenräumen; zusätzlich/alternativ: Tragschicht: Schotter, Trennschicht: Kunststoffplatten, Tretschicht: Sand und Textilflocken, Betonplatte im Bereich der Nebenräumebaukonstruktive EinbautenReithallenbande aus Nadelholz zur Abgrenzung der Reitflächezusätzlich/alternativ: Vollholztafeln fest eingebautzusätzlich/alternativ: Vollholztafeln, Fertigteile zum VersetzenAbwasser-, Wasser-, GasanlagenRegenwasserableitungzusätzlich/alternativ: Abwasserleitungen, Sanitärobjekte (einfache Qualität)zusätzlich/alternativ: Sanitärobjekte (gehobene Qualität), GasanschlussWärmeversorgungsanlagenkeineRaumheizflächen in Nebenräumen, Anschluss an Heizsystemzusätzlich/alternativ: Heizkessellufttechnische AnlagenkeineFirstentlüftungBe- und EntlüftungsanlageStarkstrom-AnlageLeitungen, Schalter, Dosen, Langfeldleuchtenzusätzlich/alternativ: Sicherungen und Verteilerschrankzusätzlich/alternativ: Metall-Dampfleuchtennutzungsspezifische AnlagenkeineReitbodenbewässerung (einfache Ausführung)Reitbodenbewässerung (komfortable Ausführung)
+| 18.2.3 Milchviehställe mit Melkstand und Milchlager |  |  |  |
+| --- | --- | --- | --- |
+| Standardstufe | 3 | 4 | 5 |
+| 300 Bauwerk – Baukonstruktion | 225 | 255 | 310 |
+| 400 Bauwerk – Technische Anlagen | 100 | 110 | 130 |
+| Bauwerk | 325 | 365 | 440 |
+| einschließlich Baunebenkosten in Höhe von | 12 % |  |  |
+| Traufhöhe | 4,00 m |  |  |
+| BGF/Nutzeinheit | 10,00 – 15,00 m²/Tier |  |  |
+| Korrekturfaktoren | Gebäudegröße BGF | Unterbau |  |
+| 1 000 m² 1,20 | / Güllekanäle (Tiefe 1,00 m) / 1,20 /
+/ --- / --- / |  |  |
+| 1 500 m² 1,00 | / ohne Güllekanäle / 1,00 /
+/ --- / --- / |  |  |
+| 2 000 m² 0,90 | / Güllelagerraum (Tiefe 2,00 m) / 1,40 /
+/ --- / --- / |  |  |
 
-11. Beschreibung der Gebäudestandards für Pferdeställe Standardstufe345AußenwändeHolzfachwerkwand; Holzstützen, Vollholz; Brettschalung oder Profilblech auf Holz-UnterkonstruktionKalksandstein- oder Ziegel-Mauerwerk; Metallstützen, Profil; Holz-Blockbohlen zwischen Stützen, Wärmedämmverbundsystem, PutzBetonwand, Fertigteile, mehrschichtig; Stahlbetonstützen, Fertigteil; Kalksandstein-Vormauerung oder Klinkerverblendung mit DämmungDachHolzkonstruktionen, Vollholzbalken; Nagelbrettbinder; Bitumenwellplatten, ProfilblechStahlrahmen mit Holzpfetten; Faserzementwellplatten; HartschaumplattenBrettschichtholzbinder; Betondachsteine oder Dachziegel; Dämmung mit Profilholz oder PaneelenFenster und Außentüren bzw. -toreLichtplatten aus Kunststoff, Holz-BrettertürenKunststofffenster, Windnetze aus Kunststoff, Jalousien mit MotorantriebTüren und Tore mehrschichtig mit Wärmedämmung, Holzfenster, hoher FensteranteilInnenwändekeinetragende bzw. nicht tragende Innenwände aus Holz; Anstrichtragende bzw. nicht tragende Innenwände als Mauerwerk; Sperrholz, Putz, FliesenDeckenkonstruktionkeineHolzkonstruktionen über Nebenräumen; HartschaumplattenStahlbetonplatten über Nebenräumen; Dämmung mit Profilholz oder PaneelenFußbödenBeton-Verbundpflaster in Stallgassen, Stahlbetonplatte im Tierbereichzusätzlich/alternativ: Stahlbetonplatte; Anstrich, Gummimatten im Tierbereichzusätzlich/alternativ: Stahlbetonplatte als Stallprofil mit versetzten Ebenen; Nutzestrich auf Dämmung, Anstrich oder Fliesen in Nebenräumen, Kautschuk im Tierbereichbaukonstruktive EinbautenFütterung: Futtertrog PVCFütterung: Krippenschalen aus PolyesterbetonFütterung: Krippenschalen aus SteinzeugAbwasser-, Wasser-, GasanlagenRegenwasserableitung, Wasserleitungzusätzlich/alternativ: Abwasserleitungen, Sanitärobjekte (einfache Qualität) in Nebenräumenzusätzlich/alternativ: Sanitärobjekte (gehobene Qualität), GasanschlussWärmeversorgungsanlagenkeineElektroheizung in Sattelkammerzusätzlich/alternativ: Raumheizflächen, Heizkessellufttechnische AnlagenkeineFirstentlüftungBe- und EntlüftungsanlageStarkstrom-AnlageLeitungen, Schalter, Dosen, Langfeldleuchtenzusätzlich/alternativ: Sicherungen und Verteilerschrankzusätzlich/alternativ: Metall-Dampfleuchtennutzungsspezifische AnlagenAufstallung: Boxentrennwände aus Holz, Anbindevorrichtungen Fütterung: Tränken, FutterraufenAufstallung: zusätzlich/alternativ: Boxentrennwände: Hartholz/Metall Fütterung: zusätzlich/alternativ: Fressgitter, Futterautomaten, Rollraufe mit elektr. SteuerungAufstallung: zusätzlich/alternativ: Komfort-Pferdeboxen, Pferde-Solarium Fütterung: zusätzlich/alternativ: Futter-Abrufstationen für Rau- und Kraftfutter mit elektr. Tiererkennung und Selektion, Automatische Futterzuteilung für Boxenställe
+21. Kostenkennwerte für Melkhäuser mit Milchlager und Nebenräumen als Einzelgebäude ohne Warteraum und Selektion
 
-12. Beschreibung der Gebäudestandards für Rinderställe und Melkhäuser Standardstufe345AußenwändeHolzfachwerkwand; Holzstützen, Vollholz; Brettschalung oder Profilblech auf Holz-UnterkonstruktionKalksandstein- oder Ziegel-Mauerwerk; Metallstützen, Profil; Holz-Blockbohlen zwischen StützenBetonwand, Fertigteile, mehrschichtig; Stahlbetonstützen, Fertigteil; KlinkerverblendungDachHolzkonstruktionen, Vollholzbalken, Nagelbrettbinder; Bitumenwellplatten, ProfilblechStahlrahmen mit Holzpfetten; Faserzementwellplatten; HartschaumplattenBrettschichtholzbinder; Betondachsteine oder Dachziegel; Dämmung mit Profilholz oder PaneelenFenster und Außentüren bzw. -toreLichtplatten aus KunststoffKunststofffenster, Windnetze aus Kunststoff, Jalousien mit MotorantriebTüren und Tore mehrschichtig mit Wärmedämmung, Holzfenster, hoher FensteranteilInnenwändekeinetragende und nicht tragende Innenwand aus Holz; Anstrichtragende und nicht tragende Innenwände aus Mauerwerk; Sperrholz, Putz, FliesenDeckenkonstruktionkeineHolzkonstruktionen über Nebenräumen; HartschaumplattenStahlbetonplatte über Nebenräumen; Dämmung mit Profilholz oder PaneelenFußbödenStahlbetonplattezusätzlich/alternativ: Stahlbetonplatte mit Oberflächenprofil, Rautenmuster; Epoxidharzbeschichtung am Fressplatz, Liegematten im Tierbereichzusätzlich/alternativ: Stahlbetonplatte als Stallprofil mit versetzten Ebenen; Estrich auf dem Futtertisch, Liegematratzen im Tierbereich, Gussasphalt oder Gummiauflagebaukonstruktive EinbautenAufstallung: Beton-Spaltenboden, EinzelbalkenAufstallung: Beton-Spaltenboden, Flächenelemente; Krippenschalen aus Polyesterbeton; Güllerohre vom Stall zum AußenbehälterAufstallung: Spaltenboden mit Gummiauflage, Gussroste über Treibmistkanal; Krippenschalen aus Steinzeug; zusätzlich/alternativ: Spülleitungen für EinzelkanäleAbwasser-, Wasser-, GasanlagenRegenwasserableitung; Wasserleitungzusätzlich/alternativ: Abwasserleitungen, Sanitärobjekte (einfache Qualität) in Nebenräumenzusätzlich/alternativ: Sanitärobjekte (gehobene Qualität); GasanschlussWärme-, VersorgungsanlagenkeineElektroheizung im Melkstandzusätzlich/alternativ: Raumheizflächen, Heizkessellufttechnische AnlagenkeineFirstentlüftungBe- und EntlüftungsanlageStarkstrom-AnlageLeitungen, Schalter, Dosen, Langfeldleuchtenzusätzlich/alternativ: Sicherungen und Verteilerschrankzusätzlich/alternativ: Metall-Dampfleuchtennutzungsspezifische AnlagenAufstallung: Fressgitter, Liegeboxenbügel, Kälberboxen, Abtrennungen aus Holz, Kurzstandanbindung Fütterung: Selbsttränke, Balltränke Entmistung: keine Technik (Schlepper) Tierproduktentnahme: Fischgrätenmelkstand, Melkanlage, Maschinensatz, Milchkühltank, Kühlaggregat, WärmerückgewinnungAufstallung: zusätzlich/alternativ: Einrichtungen aus verz. Stahlrohren Fütterung: Tränkewanne mit Schwimmer, Tränkeautomat für Kälber Entmistung: Faltschieber mit Seilzug und Antrieb, Tauchschneidpumpe, Rührmixer Tierproduktentnahme: zusätzlich/alternativ Milchflussgesteuerte Anrüst- und AbschaltautomatikAufstallung: zusätzlich/alternativ: Komfortboxen Fütterung: Edelstahl-Kipptränke, computergesteuerte Kraftfutteranlage mit Tiererkennung Entmistung: Schubstangenentmistung Tierproduktentnahme: zusätzlich/alternativ: Melkstand-Schnellaustrieb, Tandem oder Karussellmelkstand, Automatisches Melksystem (Roboter)
+| 18.2.4 Melkhäuser mit Milchlager und Nebenräumen als Einzelgebäude ohne Warteraum und Selektion |  |  |  |
+| --- | --- | --- | --- |
+| Standardstufe | 3 | 4 | 5 |
+| 300 Bauwerk – Baukonstruktion | 700 | 780 | 935 |
+| 400 Bauwerk – Technische Anlagen | 470 | 520 | 625 |
+| Bauwerk | 1 170 | 1 300 | 1 560 |
+| einschließlich Baunebenkosten in Höhe von | 12 % |  |  |
+| Traufhöhe | 3,00 m |  |  |
+| BGF/Nutzeinheit | − |  |  |
+| Korrekturfaktoren | Gebäudegröße BGF |  |  |
+| 100 m² 1,20 |  |  |  |
+| 150 m² 1,00 |  |  |  |
+| 250 m² 0,90 |  |  |  |
 
-13. Beschreibung der Gebäudestandards für Schweineställe Standardstufe345AußenwändeHolzfachwerkwand; Holzstützen, Vollholz; Brettschalung oder Profilblech auf Holz-UnterkonstruktionKalksandstein- oder Ziegel-Mauerwerk; Metallstützen, Profil; Holz-Blockbohlen zwischen Stützen, Beton-Schalungssteine mit PutzBetonwand, Fertigteile, mehrschichtig; Stahlbetonstützen, Fertigteil; Kalksandstein-Vormauerung oder Klinkerverblendung mit DämmungDachHolzkonstruktionen, Vollholzbalken; Nagelbrettbinder; Bitumenwellplatten, ProfilblechStahlrahmen mit Holzpfetten; Faserzementwellplatten; HartschaumplattenBrettschichtholzbinder; Betondachsteine oder Dachziegel; Dämmung, Kunststoffplatten, PaneeleFenster und Außentüren bzw. -toreLichtplatten aus Kunststoff, Holz-BrettertürenKunststofffenster, Windnetze aus Kunststoff, Jalousien mit Motorantrieb, MetalltürenTüren und Tore mehrschichtig mit Wärmedämmung, Holzfenster, hoher FensteranteilInnenwändekeine Innenwändetragende Innenwände aus Mauerwerk, Putz und Anstrich; nichttragende Innenwände aus Kunststoff-Paneele mit Anstrichtragende Innenwände als Betonwand, Fertigteile, Anstrich; nichttragende Innenwände aus Mauerwerk, Putz und Anstrich; Sperrholz, Putz, FliesenDeckenkonstruktionkeine DeckeHolzkonstruktionen über Nebenräumen; HartschaumplattenStahlbetonplatten über Nebenräumen; Dämmung, Kunststoffplatten, PaneeleFußbödenStahlbetonplatteStahlbetonplatte; Verbundestrichzusätzlich/alternativ: Stahlbetonplatte als Stallprofil mit versetzten Ebenen; Stallbodenplatten mit Dämmung, Fliesen auf Estrich in Nebenräumenbaukonstruktive EinbautenFütterung: Tröge aus PolyesterbetonAufstallung: Beton-Spaltenboden, Flächenelemente Fütterung: Tröge aus Polyesterbeton Entmistung: Güllerohre vom Stall zum Außenbehälter, Absperrschieber in GüllekanälenAufstallung: Gussroste in Sauenställen, Kunststoffroste in Ferkelställen Fütterung: Tröge aus Steinzeug Entmistung: zusätzlich/alternativ: Spülleitungen für EinzelkanäleAbwasser-, Wasser-, GasanlagenRegenwasserableitung, Wasserleitungzusätzlich/alternativ: Abwasserleitungen, Sanitärobjekte (einfache Qualität) in Nebenräumenzusätzlich/alternativ: Sanitärobjekte (gehobene Qualität), GasanschlussWärmeversorgungsanlagenWarmluftgebläse, Elt.-AnschlussRaumheizflächen oder Twin- bzw. Delta-Heizungsrohren, Anschluss an vorh. Heizsystemzusätzlich/alternativ: Warmwasser-Fußbodenheizung, Heizkessel mit Gasbefeuerung, Wärmerückgewinnung aus Stallluftlufttechnische AnlagenZuluftklappen, LüftungsfirstBe- und Entlüftungsanlage im Unterdruckverfahren; Zuluftkanäle oder Rieseldecke; Einzelabsaugung, Abluftkanäle, Ventilatorenzusätzlich/alternativ: Gleichdrucklüftung, Zentralabsaugung, LuftwäscherStarkstrom-AnlageLeitungen, Schalter, Dosen, Langfeldleuchtenzusätzlich/alternativ: Sicherungen und Verteilerschrankzusätzlich/alternativ: Metall-Dampfleuchtennutzungsspezifische AnlagenAufstallung: Buchtenabtrennungen aus Kunststoff-Paneelen, Pfosten und Beschläge aus verz. Stahl, Abferkelbuchten, Selbstfang-Kastenstände für Sauen Fütterung: Trockenfutterautomaten, TränkenippelAufstallung: zusätzlich/alternativ: Pfosten und Beschläge aus V2A, Ruhekisten, Betteneinrichtungen Fütterung: zusätzlich/alternativ: Transportrohre, Drahtseilförderer, Rohrbreiautomaten mit Dosierung Entmistung: Tauchschneidpumpe, RührmixerAufstallung: zusätzlich/alternativ: Sortierschleuse Fütterung: zusätzlich/alternativ: Flüssigfütterungsanlage mit Mixbehälter, Sensorsteuerung, Fütterungscomputer, Abrufstation, Tiererkennung, Selektion Entmistung: Schubstangenentmistung
+22. Kostenkennwerte für Ferkelaufzuchtställe
 
-14. Beschreibung der Gebäudestandards für Geflügelställe Standardstufe345AußenwändeHolzfachwerkwand, Holzstützen, Vollholz, Brettschalung oder Profilblech auf Holz-UnterkonstruktionKalksandstein- oder Ziegel-Mauerwerk, Metallstützen, Profil, Metall-Sandwichelemente mit HartschaumdämmungBetonwand, Fertigteile, mehrschichtig, Stahlbetonstützen, Fertigteil, KlinkerverblendungDachHolzkonstruktionen, Vollholzbalken, Nagelbrettbinder, Bitumenwellplatten, ProfilblechStahlrahmen mit Holzpfetten, Faserzementwellplatten, HartschaumplattenBrettschichtholzbinder, Betondachsteine oder Dachziegel, Dämmung, Profilholz oder PaneeleFenster und Außentüren bzw. -toreLichtplatten aus Kunststoff; Holz-BrettertürenKunststofffenster; Windnetze aus Kunststoff, Jalousien mit MotorantriebTüren und Tore mehrschichtig mit Wärmedämmung, Holzfenster, hoher FensteranteilInnenwändekeinetragende bzw. nicht tragende Innenwände aus Holz; Anstrichtragende bzw. nicht tragende Innenwände als Mauerwerk; Profilblech, Plantafeln, PutzDeckenkonstruktionkeineHolzkonstruktionen über Nebenräumen; HartschaumplattenStahlbetonplatten über Nebenräumen; Dämmung, Profilblech oder PaneelenFußbödenStahlbetonplattezusätzlich/alternativ: Oberfläche maschinell geglättet; Estrich mit Anstrich (Eierverpackung)zusätzlich/alternativ: Stallprofil mit versetzten Ebenen, Estrich mit Fliesen (Eierverpackung)Abwasser-, Wasser-, GasanlagenRegenwasserableitung, Wasserleitungzusätzlich/alternativ: Abwasserleitungen, Sanitärobjekte (einfache Qualität) in Nebenräumenzusätzlich/alternativ: Sanitärobjekte (gehobene Qualität), GasanschlussWärmeversorgungsanlagenWarmluftgebläse, Elt.-Anschlusszusätzlich/alternativ: Raumheizflächen oder Twin- bzw. Delta-Heizungsrohre, Heizkesselzusätzlich: Wärmerückgewinnung aus der Stallluftlufttechnische AnlagenFirstentlüftungBe- und Entlüftungsanlage im Unterdruckverfahren; Zuluftklappen, Abluftkamine, Ventilatorenzusätzlich/alternativ: Gleichdrucklüftung, Zentralabsaugung, LuftwäscherStarkstrom-AnlageLeitungen, Schalter, Dosen, Langfeldleuchtenzusätzlich/alternativ: Sicherungen und Verteilerschrankzusätzlich/alternativ: Metall-Dampfleuchtennutzungsspezifische AnlagenAufstallung: GeflügelwaageAufstallung: zusätzlich/alternativ: Kotroste, Sitzstangen, Legenester Fütterung: Vollautomatische Kettenfütterung, Strang-Tränkeanlage, Nippeltränken Entmistung: Kotbandentmistung Tierproduktentnahme: Eier-SammelbandAufstallung: zusätzlich/alternativ: Etagensystem (Voliere, Kleingruppe) Entmistung: zusätzlich/alternativ: Entmistungsbänder mit Belüftung Tierproduktentnahme: zusätzlich/alternativ: Sortieranlage, Verpackung
+| 18.3.1 Ferkelaufzuchtställe |  |  |  |
+| --- | --- | --- | --- |
+| Standardstufe | 3 | 4 | 5 |
+| 300 Bauwerk – Baukonstruktion | 300 | 330 | 395 |
+| 400 Bauwerk – Technische Anlagen | 155 | 175 | 215 |
+| Bauwerk | 455 | 505 | 610 |
+| einschließlich Baunebenkosten in Höhe von | 12 % |  |  |
+| Traufhöhe | 3,00 m |  |  |
+| BGF/Nutzeinheit | 0,45 – 0,65 m²/Tier |  |  |
+| Korrekturfaktoren | Gebäudegröße BGF | Unterbau |  |
+| 400 m² 1,20 | / Güllekanäle (Tiefe 0,60 m) / 1,10 /
+/ --- / --- / |  |  |
+| 600 m² 1,00 | / ohne Güllekanäle / 1,00 /
+/ --- / --- / |  |  |
+| 800 m² 0,90 | / Güllelagerraum (Tiefe 1,50 m) / 1,20 /
+/ --- / --- / |  |  |
 
-15. Beschreibung der Gebäudestandards für landwirtschaftliche Mehrzweckhallen Standardstufe345AußenwändeHolzfachwerkwand; Holzstützen, Vollholz; Brettschalung oder Profilblech auf Holz-UnterkonstruktionKalksandstein- oder Ziegel-Mauerwerk; Metallstützen, Profil; Holz-Blockbohlen zwischen Stützen, Wärmedämmverbundsystem, PutzBetonwand, Fertigteile, mehrschichtig; Stahlbetonstützen, Fertigteil; Kalksandstein-Vormauerung oder Klinkerverblendung mit DämmungDachHolzkonstruktionen, Nagelbrettbinder; Bitumenwellplatten, ProfilblechStahlrahmen mit Holzpfetten; Faserzementwellplatten; HartschaumplattenBrettschichtholzbinder; Betondachsteine oder Dachziegel; Dämmung mit Profilholz oder PaneelenFenster und Außentüren bzw. -toreLichtplatten aus Kunststoff, HolztoreKunststofffenster, Metall-SektionaltoreTüren und Tore mehrschichtig mit Wärmedämmung, Holzfenster, hoher FensteranteilInnenwändekeinetragende bzw. nicht tragende Innenwände aus Holz; Anstrichtragende bzw. nicht tragende Innenwände als Mauerwerk; Sperrholz, Gipskarton, FliesenDeckenkonstruktionkeineHolzkonstruktionen über Nebenräumen; HartschaumplattenStahlbetonplatte über Nebenräumen; Dämmung mit Profilholz oder PaneelenFußbödenBeton-Verbundsteinpflasterzusätzlich/alternativ: Stahlbetonplattezusätzlich/alternativ: Oberfläche maschinell geglättet; AnstrichAbwasser-, Wasser-, GasanlagenRegenwasserableitungzusätzlich/alternativ: Abwasserleitungen, Sanitärobjekte (einfache Qualität) in Nebenräumenzusätzlich/alternativ: Sanitärobjekte (gehobene Qualität) in Nebenräumen, GasanschlussWärmeversorgungsanlagenkeineRaumheizflächen in Nebenräumen, Anschluss an Heizsystemzusätzlich/alternativ: Heizkessellufttechnische AnlagenkeineFirstentlüftungBe- und EntlüftungsanlageStarkstrom-AnlageLeitungen, Schalter, Dosen, Langfeldleuchtenzusätzlich/alternativ: Sicherungen und Verteilerschrankzusätzlich/alternativ: Metall-Dampfleuchtennutzungsspezifische AnlagenkeineSchüttwände aus Holz zwischen Stahlstützen, Trocknungsanlage für GetreideSchüttwände aus Beton-Fertigteilen
+23. Kostenkennwerte für Mastschweineställe
 
-### Anlage 5 — (zu § 16 Absatz 3)
+| 18.3.2 Mastschweineställe |  |  |  |
+| --- | --- | --- | --- |
+| Standardstufe | 3 | 4 | 5 |
+| 300 Bauwerk – Baukonstruktion | 290 | 325 | 400 |
+| 400 Bauwerk – Technische Anlagen | 125 | 145 | 170 |
+| Bauwerk | 415 | 470 | 570 |
+| einschließlich Baunebenkosten in Höhe von | 12 % |  |  |
+| Traufhöhe | 3,00 m |  |  |
+| BGF/Nutzeinheit | 0,90 – 1,30 m²/Tier |  |  |
+| Korrekturfaktoren | Gebäudegröße BGF | Unterbau |  |
+| 750 m² 1,20 | / Güllekanäle (Tiefe 0,60 m) / 1,10 /
+/ --- / --- / |  |  |
+| 1 250 m² 1,00 | / ohne Güllekanäle / 1,00 /
+/ --- / --- / |  |  |
+| 2 000 m² 0,90 | / Güllelagerraum (Tiefe 1,50 m) / 1,20 /
+/ --- / --- / |  |  |
+
+24. Kostenkennwerte für Zuchtschweineställe, Deck-, Warte- oder Abferkelbereich
+
+| 18.3.3 Zuchtschweineställe, Deck-/Warte-/Abferkelbereich |  |  |  |
+| --- | --- | --- | --- |
+| Standardstufe | 3 | 4 | 5 |
+| 300 Bauwerk – Baukonstruktion | 305 | 340 | 405 |
+| 400 Bauwerk – Technische Anlagen | 165 | 180 | 220 |
+| Bauwerk | 470 | 520 | 625 |
+| einschließlich Baunebenkosten in Höhe von | 12 % |  |  |
+| Traufhöhe | 3,00 m |  |  |
+| BGF/Nutzeinheit | 4,50 – 5,00 m²/Tier |  |  |
+| Korrekturfaktoren | Gebäudegröße BGF | Unterbau |  |
+| 750 m² 1,20 | / Güllekanäle (Tiefe 0,60 m) / 1,10 /
+/ --- / --- / |  |  |
+| 1 250 m² 1,00 | / ohne Güllekanäle / 1,00 /
+/ --- / --- / |  |  |
+| 2 000 m² 0,90 | / Güllelagerraum (Tiefe 1,50 m) / 1,20 /
+/ --- / --- / |  |  |
+
+25. Kostenkennwerte für Abferkelstall als Einzelgebäude
+
+| 18.3.4 Abferkelstall als Einzelgebäude |  |  |  |
+| --- | --- | --- | --- |
+| Standardstufe | 3 | 4 | 5 |
+| 300 Bauwerk – Baukonstruktion | 320 | 350 | 420 |
+| 400 Bauwerk – Technische Anlagen | 205 | 235 | 280 |
+| Bauwerk | 525 | 585 | 700 |
+| einschließlich Baunebenkosten in Höhe von | 12 % |  |  |
+| Traufhöhe | 3,00 m |  |  |
+| BGF/Nutzeinheit | 6,30 – 6,50 m²/Tier |  |  |
+| Korrekturfaktoren | Gebäudegröße BGF | Unterbau |  |
+| 200 m² 1,20 | / Güllekanäle (Tiefe 0,60 m) / 1,10 /
+/ --- / --- / |  |  |
+| 400 m² 1,00 | / ohne Güllekanäle / 1,00 /
+/ --- / --- / |  |  |
+| 600 m² 0,90 |  |  |  |
+
+26. Kostenkennwerte für Mastgeflügel, Bodenhaltung (Hähnchen, Puten, Gänse)
+
+| 18.4.1 Mastgeflügel, Bodenhaltung (Hähnchen, Puten, Gänse) |  |  |  |
+| --- | --- | --- | --- |
+| Standardstufe | 3 | 4 | 5 |
+| 300 Bauwerk – Baukonstruktion | 210 | 235 | 280 |
+| 400 Bauwerk – Technische Anlagen | 50 | 55 | 70 |
+| Bauwerk | 260 | 290 | 350 |
+| einschließlich Baunebenkosten in Höhe von | 12 % |  |  |
+| Traufhöhe | 3,00 m |  |  |
+| BGF/Nutzeinheit | 0,05 – 0,06 m²/Tier |  |  |
+| Korrekturfaktoren | Gebäudegröße BGF |  |  |
+| 1 000 m² 1,20 |  |  |  |
+| 1 900 m² 1,00 |  |  |  |
+| 3 800 m² 0,90 |  |  |  |
+
+27. Kostenkennwerte für Legehennen, Bodenhaltung
+
+| 18.4.2 Legehennen, Bodenhaltung |  |  |  |
+| --- | --- | --- | --- |
+| Standardstufe | 3 | 4 | 5 |
+| 300 Bauwerk - Baukonstruktion | 290 | 325 | 390 |
+| 400 Bauwerk - Technische Anlagen | 130 | 145 | 170 |
+| Bauwerk | 420 | 470 | 560 |
+| einschließlich Baunebenkosten in Höhe von | 12 % |  |  |
+| Traufhöhe | 3,00 m |  |  |
+| BGF/Nutzeinheit | 0,15 – 0,20 m²/Tier |  |  |
+| Korrekturfaktoren | Gebäudegröße BGF | Unterbau |  |
+| 1 000 m² 1,20 | / Kotgrube (Tiefe 1,00 m) / 1,10 /
+/ --- / --- / |  |  |
+| 2 500 m² 1,00 |  |  |  |
+| 3 500 m² 0,90 |  |  |  |
+
+28. Kostenkennwerte für Legehennen, Volierenhaltung
+
+| 18.4.3 Legehennen, Volierenhaltung |  |  |  |
+| --- | --- | --- | --- |
+| Standardstufe | 3 | 4 | 5 |
+| 300 Bauwerk – Baukonstruktion | 335 | 370 | 445 |
+| 400 Bauwerk – Technische Anlagen | 275 | 305 | 365 |
+| Bauwerk | 610 | 675 | 810 |
+| einschließlich Baunebenkosten in Höhe von | 12 % |  |  |
+| Traufhöhe | 3,00 m |  |  |
+| BGF/Nutzeinheit | 0,07 – 0,10 m²/Tier |  |  |
+| Korrekturfaktoren | Gebäudegröße BGF |  |  |
+| 500 m² 1,20 |  |  |  |
+| 1 600 m² 1,00 |  |  |  |
+| 2 200 m² 0,90 |  |  |  |
+
+29. Kostenkennwerte für Legehennen, Kleingruppenhaltung, ausgestalteter Käfig
+
+| 18.4.4 Legehennen, Kleingruppenhaltung, ausgestalteter Käfig |  |  |  |
+| --- | --- | --- | --- |
+| Standardstufe | 3 | 4 | 5 |
+| 300 Bauwerk – Baukonstruktion | 340 | 370 | 450 |
+| 400 Bauwerk – Technische Anlagen | 335 | 370 | 445 |
+| Bauwerk | 675 | 740 | 895 |
+| einschließlich Baunebenkosten in Höhe von | 12% |  |  |
+| Traufhöhe | 3,00 m |  |  |
+| BGF/Nutzeinheit | 0,05 – 0,07 m²/Tier |  |  |
+| Korrekturfaktoren | Gebäudegröße BGF |  |  |
+| 500 m² 1,20 |  |  |  |
+| 1 200 m² 1,00 |  |  |  |
+| 1 500 m² 0,90 |  |  |  |
+
+30. Kostenkennwerte für landwirtschaftliche Mehrzweckhallen
+
+| 18.5 Landwirtschaftliche Mehrzweckhallen |  |  |  |
+| --- | --- | --- | --- |
+| Standardstufe | 3 | 4 | 5 |
+| 300 Bauwerk – Baukonstruktion | 230 | 255 | 330 |
+| 400 Bauwerk – Technische Anlagen | 15 | 15 | 20 |
+| Bauwerk | 245 | 270 | 350 |
+| einschließlich Baunebenkosten in Höhe von | 11 % |  |  |
+| Traufhöhe | 5,00 m |  |  |
+| BGF/Nutzeinheit | − |  |  |
+| Korrekturfaktoren | Gebäudegröße BGF | Unterbau |  |
+| 250 m² 1,20 | / Remise (ohne Betonboden) / 0,80 /
+/ --- / --- / |  |  |
+| 800 m² 1,00 |  |  |  |
+| 1 500 m² 0,90 |  |  |  |
+
+31. Kostenkennwerte für Außenanlagen zu allen landwirtschaftlichen Betriebsgebäuden
+
+| Raufutter-Fahrsilo | 60–100 | €/m³ Nutzraum |
+| --- | --- | --- |
+| Kraftfutter-Hochsilo | 170–350 | €/m³ Nutzraum |
+| Fertigfutter-Hochsilo | 170–350 | €/m³ Nutzraum |
+| Mistlager | 60–100 | €/m³ Nutzraum |
+| Beton-Güllebehälter | 30–60 | €/m³ Nutzraum |
+| Waschplatz (4,00 x 5,00 m) mit Kontrollschacht und Ölabscheider | 4 000–5 000 | €/Stck. |
+| Vordach am Hauptdach angeschleppt | 80–100 | €/m² |
+| Hofbefestigung aus Beton-Verbundsteinen | 40–50 | €/m² |
+| Laufhof für Rinder | 70–100 | €/m² Nutzfläche |
+| Auslauf mit Spaltenboden | 150–220 | €/m² Nutzfläche |
+| Auslauf, Wintergarten für Geflügel | 100–120 | €/m² Nutzfläche |
+| Schüttwände bis 3,00 m Höhe | 100–125 | €/m² |
+
+III. Beschreibung der Standards der baulichen Anlagen (Gebäudestandards) zur Ermittlung der Kostenkennwerte
+
+1. Beschreibung der Gebäudestandards für freistehende Ein- und Zweifamilienhäuser, Doppelhäuser und Reihenhäuser
+
+|  | Standardstufe | Wägungs- anteil |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2 | 3 | 4 | 5 |  |  |
+| Außenwände | Holzfachwerk, Ziegelmauerwerk; Fugenglattstrich, Putz, Verkleidung mit Faserzementplatten, Bitumen-Schindeln oder einfachen Kunststoffplatten; kein oder deutlich nicht zeitgemäßer Wärmeschutz (vor ca. 1980) | ein- /zweischaliges Mauerwerk, z. B. Gitterziegel oder Hohlblocksteine; verputzt und gestrichen oder Holzverkleidung; nicht zeitgemäßer Wärmeschutz (vor ca. 1995) | ein- /zweischaliges Mauerwerk, z. B. aus Leichtziegeln, Kalksandsteinen, Gasbetonsteinen; Edelputz; Wärmedämmverbundsystem oder Wärmedämmputz (nach ca. 1995) | Verblendmauerwerk, zweischalig, hinterlüftet, Vorhangfassade (z. B. Naturschiefer); Wärmedämmung (nach ca. 2005) | aufwendig gestaltete Fassaden mit konstruktiver Gliederung (Säulenstellungen, Erker etc.), Sichtbeton-Fertigteile, Natursteinfassade, Elemente aus Kupfer- /Eloxalblech, mehrgeschossige Glasfassaden; Dämmung im Passivhausstandard | 23 |
+| Dach | Dachpappe, Faserzementplatten/Wellplatten; keine bis geringe Dachdämmung | einfache Betondachsteine oder Tondachziegel, Bitumenschindeln; nicht zeitgemäße Dachdämmung (vor ca. 1995) | Faserzement-Schindeln, beschichtete Betondachsteine und Tondachziegel, Folienabdichtung; Rinnen und Fallrohre aus Zinkblech; Dachdämmung (nach ca. 1995) | glasierte Tondachziegel, Flachdachausbildung tlw. als Dachterrassen; Konstruktion in Brettschichtholz, schweres Massivflachdach; besondere Dachformen, z. B. Mansarden-, Walmdach; Aufsparrendämmung, überdurchschnittliche Dämmung (nach ca. 2005) | hochwertige Eindeckung z. B. aus Schiefer oder Kupfer, Dachbegrünung, befahrbares Flachdach; aufwendig gegliederte Dachlandschaft, sichtbare Bogendachkonstruktionen; Rinnen und Fallrohre aus Kupfer; Dämmung im Passivhausstandard | 15 |
+| Fenster und Außentüren | Einfachverglasung; einfache Holztüren | Zweifachverglasung (vor ca. 1995); Haustür mit nicht zeitgemäßem Wärmeschutz (vor ca. 1995) | Zweifachverglasung (nach ca. 1995), Rollläden (manuell); Haustür mit zeitgemäßem Wärmeschutz (nach ca. 1995) | Dreifachverglasung, Sonnenschutzglas, aufwendigere Rahmen, Rollläden (elektr.); höherwertige Türanlage z. B. mit Seitenteil, besonderer Einbruchschutz | große, feststehende Fensterflächen, Spezialverglasung (Schall- und Sonnenschutz); Außentüren in hochwertigen Materialien | 11 |
+| Innenwände und -türen | Fachwerkwände, einfache Putze/Lehmputze, einfache Kalkanstriche; Füllungstüren, gestrichen, mit einfachen Beschlägen ohne Dichtungen | massive tragende Innenwände, nicht tragende Wände in Leichtbauweise (z. B. Holzständerwände mit Gipskarton), Gipsdielen; leichte Türen, Stahlzargen | nicht tragende Innenwände in massiver Ausführung bzw. mit Dämmmaterial gefüllte Ständerkonstruktionen; schwere Türen, Holzzargen | Sichtmauerwerk, Wandvertäfelungen (Holzpaneele); Massivholztüren, Schiebetürelemente, Glastüren, strukturierte Türblätter | gestaltete Wandabläufe (z. B. Pfeilervorlagen, abgesetzte oder geschwungene Wandpartien); Vertäfelungen (Edelholz, Metall), Akustikputz, Brandschutzverkleidung; raumhohe aufwendige Türelemente | 11 |
+| Deckenkonstruktion und Treppen | Holzbalkendecken ohne Füllung, Spalierputz; Weichholztreppen in einfacher Art und Ausführung; kein Trittschallschutz | Holzbalkendecken mit Füllung, Kappendecken; Stahl- oder Hartholztreppen in einfacher Art und Ausführung | Beton- und Holzbalkendecken mit Tritt- und Luftschallschutz (z. B. schwimmender Estrich); geradläufige Treppen aus Stahlbeton oder Stahl, Harfentreppe, Trittschallschutz | Decken mit größerer Spannweite, Deckenverkleidung (Holzpaneele/Kassetten); gewendelte Treppen aus Stahlbeton oder Stahl, Hartholztreppenanlage in besserer Art und Ausführung | Decken mit großen Spannweiten, gegliedert, Deckenvertäfelungen (Edelholz, Metall); breite Stahlbeton-, Metall- oder Hartholztreppenanlage mit hochwertigem Geländer | 11 |
+| Fußböden | ohne Belag | Linoleum-, Teppich-, Laminat- und PVC-Böden einfacher Art und Ausführung | Linoleum-, Teppich-, Laminat- und PVC- Böden besserer Art und Ausführung, Fliesen, Kunststeinplatten | Natursteinplatten, Fertigparkett, hochwertige Fliesen, Terrazzobelag, hochwertige Massivholzböden auf gedämmter Unterkonstruktion | hochwertiges Parkett, hochwertige Natursteinplatten, hochwertige Edelholzböden auf gedämmter Unterkonstruktion | 5 |
+| Sanitäreinrichtungen | einfaches Bad mit Stand-WC; Installation auf Putz; Ölfarbenanstrich, einfache PVC-Bodenbeläge | 1 Bad mit WC, Dusche oder Badewanne; einfache Wand- und Bodenfliesen, teilweise gefliest | 1 Bad mit WC, Dusche und Badewanne, Gäste-WC; Wand- und Bodenfliesen, raumhoch gefliest | 1 bis 2 Bäder mit tlw. zwei Waschbecken, tlw. Bidet/Urinal, Gäste-WC, bodengleiche Dusche; Wand- und Bodenfliesen; jeweils in gehobener Qualität | mehrere großzügige, hochwertige Bäder, Gäste-WC; hochwertige Wand- und Bodenplatten (oberflächenstrukturiert, Einzel- und Flächendekors) | 9 |
+| Heizung | Einzelöfen, Schwerkraftheizung | Fern- oder Zentralheizung, einfache Warmluftheizung, einzelne Gasaußenwandthermen, Nachtstromspeicher-, Fußbodenheizung (vor ca. 1995) | elektronisch gesteuerte Fern- oder Zentralheizung, Niedertemperatur- oder Brennwertkessel | Fußbodenheizung, Solarkollektoren für Warmwassererzeugung, zusätzlicher Kaminanschluss | Solarkollektoren für Warmwassererzeugung und Heizung, Blockheizkraftwerk, Wärmepumpe, Hybrid-Systeme; aufwendige zusätzliche Kaminanlage | 9 |
+| Sonstige technische Ausstattung | sehr wenige Steckdosen, Schalter und Sicherungen, kein Fehlerstromschutzschalter (FI-Schalter), Leitungen teilweise auf Putz | wenige Steckdosen, Schalter und Sicherungen | zeitgemäße Anzahl an Steckdosen und Lichtauslässen, Zählerschrank (ab ca. 1985) mit Unterverteilung und Kippsicherungen | zahlreiche Steckdosen und Lichtauslässe, hochwertige Abdeckungen, dezentrale Lüftung mit Wärmetauscher, mehrere LAN- und Fernsehanschlüsse | Video- und zentrale Alarmanlage, zentrale Lüftung mit Wärmetauscher, Klimaanlage, Bussystem | 6 |
+
+2. Beschreibung der Gebäudestandards für Mehrfamilienhäuser, Wohnhäuser mit Mischnutzung
+
+|  | Standardstufe |  |  |
+| --- | --- | --- | --- |
+| 3 | 4 | 5 |  |
+| Außenwände | ein- /zweischaliges Mauerwerk, z. B. aus Leichtziegeln, Kalksandsteinen, Gasbetonsteinen; Edelputz; Wärmedämmverbundsystem oder Wärmedämmputz (nach ca. 1995) | Verblendmauerwerk, zweischalig, hinterlüftet, Vorhangfassade (z. B. Naturschiefer); Wärmedämmung (nach ca. 2005) | aufwendig gestaltete Fassaden mit konstruktiver Gliederung (Säulenstellungen, Erker etc.), Sichtbeton-Fertigteile, Natursteinfassade, Elemente aus Kupfer- /Eloxalblech, mehrgeschossige Glasfassaden; hochwertigste Dämmung |
+| Dach | Faserzement-Schindeln, beschichtete Betondachsteine und Tondachziegel, Folienabdichtung; Dachdämmung (nach ca. 1995) | glasierte Tondachziegel; Flachdachausbildung tlw. als Dachterrasse; Konstruktion in Brettschichtholz, schweres Massivflachdach; besondere Dachform, z. B. Mansarden-, Walmdach; Aufsparrendämmung, überdurchschnittliche Dämmung (nach ca. 2005) | hochwertige Eindeckung z. B. aus Schiefer oder Kupfer, Dachbegrünung, befahrbares Flachdach; stark überdurchschnittliche Dämmung |
+| Fenster und Außentüren | Zweifachverglasung (nach ca. 1995), Rollläden (manuell); Haustür mit zeitgemäßem Wärmeschutz (nach ca. 1995) | Dreifachverglasung, Sonnenschutzglas, aufwendigere Rahmen, Rollläden (elektr.); höherwertige Türanlagen z. B. mit Seitenteil, besonderer Einbruchschutz | große, feststehende Fensterflächen, Spezialverglasung (Schall- und Sonnenschutz); Außentüren in hochwertigen Materialien |
+| Innenwände und -türen | nicht tragende Innenwände in massiver Ausführung bzw. mit Dämmmaterial gefüllte Ständerkonstruktionen; schwere Türen | Sichtmauerwerk; Massivholztüren, Schiebetürelemente, Glastüren, strukturierte Türblätter | gestaltete Wandabläufe (z. B. Pfeilervorlagen, abgesetzte oder geschwungene Wandpartien); Brandschutzverkleidung; raumhohe aufwendige Türelemente |
+| Deckenkonstruktion | Betondecken mit Tritt- und Luftschallschutz (z. B. schwimmender Estrich); einfacher Putz | zusätzlich Deckenverkleidung | Deckenvertäfelungen (Edelholz, Metall) |
+| Fußböden | Linoleum-, Teppich-, Laminat- und PVC-Böden besserer Art und Ausführung, Fliesen, Kunststeinplatten | Natursteinplatten, Fertigparkett, hochwertige Fliesen, Terrazzobelag, hochwertige Massivholzböden auf gedämmter Unterkonstruktion | hochwertiges Parkett, hochwertige Natursteinplatten, hochwertige Edelholzböden auf gedämmter Unterkonstruktion |
+| Sanitäreinrichtungen | 1 Bad mit WC je Wohneinheit; Dusche und Badewanne; Wand- und Bodenfliesen, raumhoch gefliest | 1 bis 2 Bäder je Wohneinheit mit tlw. zwei Waschbecken, tlw. Bidet/Urinal, Gäste-WC, bodengleiche Dusche; Wand- und Bodenfliesen jeweils in gehobener Qualität | 2 und mehr Bäder je Wohneinheit; hochwertige Wand- und Bodenplatten (oberflächenstrukturiert, Einzel- und Flächendekors) |
+| Heizung | elektronisch gesteuerte Fern- oder Zentralheizung, Niedertemperatur- oder Brennwertkessel | Fußbodenheizung, Solarkollektoren für Warmwassererzeugung | Solarkollektoren für Warmwassererzeugung und Heizung, Blockheizkraftwerk, Wärmepumpe, Hybrid-Systeme |
+| Sonstige technische Ausstattung | zeitgemäße Anzahl an Steckdosen und Lichtauslässen; Zählerschrank (ab ca. 1985) mit Unterverteilung und Kippsicherungen | zahlreiche Steckdosen und Lichtauslässe, hochwertige Abdeckungen, dezentrale Lüftung mit Wärmetauscher, mehrere LAN- und Fernsehanschlüsse, Personenaufzugsanlagen | Video- und zentrale Alarmanlage, zentrale Lüftung mit Wärmetauscher, Klimaanlage; Bussystem; aufwendige Personenaufzugsanlagen |
+
+3. Beschreibung der Gebäudestandards für Bürogebäude, Banken, Geschäftshäuser
+
+|  | Standardstufe |  |  |
+| --- | --- | --- | --- |
+| 3 | 4 | 5 |  |
+| Außenwände | ein- /zweischalige Konstruktion; Wärmedämmverbundsystem oder Wärmedämmputz (nach ca. 1995) | Verblendmauerwerk, zweischalig, hinterlüftet, Vorhangfassade (z. B. Naturschiefer); Wärmedämmung (nach ca. 2005) | aufwendig gestaltete Fassaden mit konstruktiver Gliederung (Säulenstellungen, Erker etc.), Sichtbeton-Fertigteile, Natursteinfassade, Elemente aus Kupfer- /Eloxalblech, mehrgeschossige Glasfassaden; Vorhangfassade aus Glas; stark überdurchschnittliche Dämmung |
+| Dach | Faserzement-Schindeln, beschichtete Betondachsteine und Tondachziegel, Folienabdichtung; Dachdämmung (nach ca. 1995) | glasierte Tondachziegel; schweres Massivflachdach; besondere Dachform; überdurchschnittliche Dämmung (nach ca. 2005) | hochwertige Eindeckung z. B. aus Schiefer oder Kupfer; Dachbegrünung; befahrbares Flachdach; aufwendig gegliederte Dachlandschaft; stark überdurchschnittliche Dämmung |
+| Fenster und Außentüren | Zweifachverglasung (nach ca. 1995) | Dreifachverglasung, Sonnenschutzglas, aufwendigere Rahmen, höherwertige Türanlagen | große, feststehende Fensterflächen, Spezialverglasung (Schall- und Sonnenschutz); Außentüren in hochwertigen Materialien; Automatiktüren |
+| Innenwände und -türen | nicht tragende Innenwände in massiver Ausführung; schwere Türen | Sichtmauerwerk, Massivholztüren, Schiebetürelemente, Glastüren, Innenwände für flexible Raumkonzepte (größere statische Spannweiten der Decken) | gestaltete Wandabläufe (z. B. Pfeilervorlagen, abgesetzte oder geschwungene Wandpartien); Wände aus großformatigen Glaselementen, Akustikputz, tlw. Automatiktüren; rollstuhlgerechte Bedienung |
+| Deckenkonstruktion | Betondecken mit Tritt- und Luftschallschutz; einfacher Putz; abgehängte Decken | höherwertige abgehängte Decken | Deckenvertäfelungen (Edelholz, Metall) |
+| Fußböden | Linoleum- oder Teppich-Böden besserer Art und Ausführung; Fliesen, Kunststeinplatten | Natursteinplatten, Fertigparkett, hochwertige Fliesen, Terrazzobelag, hochwertige Massivholzböden auf gedämmter Unterkonstruktion | hochwertiges Parkett, hochwertige Natursteinplatten, hochwertige Edelholzböden auf gedämmter Unterkonstruktion |
+| Sanitäreinrichtungen | ausreichende Anzahl von Toilettenräumen in Standard-Ausführung | Toilettenräume in gehobenem Standard | großzügige Toilettenanlagen jeweils mit Sanitäreinrichtung in gehobener Qualität |
+| Heizung | elektronisch gesteuerte Fern- oder Zentralheizung, Niedertemperatur- oder Brennwertkessel | Fußbodenheizung; Solarkollektoren für Warmwassererzeugung | Solarkollektoren für Warmwassererzeugung und Heizung, Blockheizkraftwerk, Wärmepumpe, Hybrid-Systeme; Klimaanlage |
+| Sonstige technische Ausstattung | zeitgemäße Anzahl an Steckdosen und Lichtauslässen; Zählerschrank (ab ca. 1985) mit Unterverteilung und Kippsicherungen; Kabelkanäle; Blitzschutz | zahlreiche Steckdosen und Lichtauslässe; hochwertige Abdeckungen, hochwertige Beleuchtung; Doppelboden mit Bodentanks zur Verkabelung; ausreichende Anzahl von LAN-Anschlüssen; dezentrale Lüftung mit Wärmetauscher, Messverfahren von Verbrauch, Regelung von Raumtemperatur und Raumfeuchte, Sonnenschutzsteuerung; elektronische Zugangskontrolle; Personenaufzugsanlagen | Video- und zentrale Alarmanlage; zentrale Lüftung mit Wärmetauscher, Klimaanlage; Bussystem; aufwendige Personenaufzugsanlagen |
+
+4. Beschreibung der Gebäudestandards für Gemeindezentren, Saalbauten, Veranstaltungsgebäude, Kindergärten, Schulen
+
+|  | Standardstufe |  |  |
+| --- | --- | --- | --- |
+| 3 | 4 | 5 |  |
+| Außenwände | ein- /zweischalige Konstruktion; Wärmedämmverbundsystem oder Wärmedämmputz (nach ca. 1995) | Verblendmauerwerk, zweischalig, hinterlüftet; Vorhangfassade (z. B. Naturschiefer); Wärmedämmung (nach ca. 2005) | aufwendig gestaltete Fassaden mit konstruktiver Gliederung (Säulenstellungen, Erker etc.), Sichtbeton-Fertigteile, Natursteinfassade, Elemente aus Kupfer- /Eloxalblech, mehrgeschossige Glasfassaden; stark überdurchschnittliche Dämmung |
+| Dach | Faserzement-Schindeln, beschichtete Betondachsteine und Tondachziegel, Folienabdichtung; Dachdämmung (nach ca. 1995) | glasierte Tondachziegel; besondere Dachform; Dämmung (nach ca. 2005) | hochwertige Eindeckung z. B. aus Schiefer oder Kupfer, Dachbegrünung, befahrbares Flachdach; aufwendig gegliederte Dachlandschaft, stark überdurchschnittliche Dämmung |
+| Fenster und Außentüren | Zweifachverglasung (nach ca. 1995) | Dreifachverglasung, Sonnenschutzglas, aufwendigere Rahmen, höherwertige Türanlagen | große, feststehende Fensterflächen, Spezialverglasung (Schall- und Sonnenschutz); Außentüren in hochwertigen Materialien |
+| Innenwände und -türen | nicht tragende Innenwände in massiver Ausführung bzw. mit Dämmmaterial gefüllte Ständerkonstruktionen; schwere und große Türen | Sichtmauerwerk, Massivholztüren, Schiebetürelemente, Glastüren | gestaltete Wandabläufe (z. B. Pfeilervorlagen, abgesetzte oder geschwungene Wandpartien); Vertäfelungen (Edelholz, Metall), Akustikputz, raumhohe aufwendige Türelemente; tlw. Automatiktüren; rollstuhlgerechte Bedienung |
+| Deckenkonstruktion | Betondecken mit Tritt- und Luftschallschutz; einfacher Putz; abgehängte Decken | Decken mit großen Spannweiten , Deckenverkleidung | Decken mit größeren Spannweiten |
+| Fußböden | Linoleum- oder Teppich-Böden besserer Art und Ausführung; Fliesen, Kunststeinplatten | Natursteinplatten, hochwertige Fliesen, Terrazzobelag, hochwertige Massivholzböden auf gedämmter Unterkonstruktion | hochwertiges Parkett, hochwertige Natursteinplatten, hochwertige Edelholzböden auf gedämmter Unterkonstruktion |
+| Sanitäreinrichtungen | ausreichende Anzahl von Toilettenräumen in Standard-Ausführung | Toilettenräume in gehobenem Standard | großzügige Toilettenanlagen mit Sanitäreinrichtung in gehobener Qualität |
+| Heizung | elektronisch gesteuerte Fern- oder Zentralheizung, Niedertemperatur- oder Brennwertkessel | Solarkollektoren für Warmwassererzeugung; Fußbodenheizung | Solarkollektoren für Warmwassererzeugung und Heizung; Blockheizkraftwerk, Wärmepumpe, Hybrid-Systeme; Klimaanlage |
+| Sonstige technische Ausstattung | zeitgemäße Anzahl an Steckdosen und Lichtauslässen; Zählerschrank (ab 1985) mit Unterverteilung und Kippsicherungen; Kabelkanäle; Blitzschutz | zahlreiche Steckdosen und Lichtauslässe; hochwertige Abdeckungen, hochwertige Beleuchtung; Doppelboden mit Bodentanks zur Verkabelung, ausreichende Anzahl von LAN-Anschlüssen; dezentrale Lüftung mit Wärmetauscher, Messverfahren von Raumtemperatur, Raumfeuchte, Verbrauch, Einzelraumregelung, Sonnenschutzsteuerung; elektronische Zugangskontrolle; Personenaufzugsanlagen | Video- und zentrale Alarmanlage; zentrale Lüftung mit Wärmetauscher, Klimaanlage; Bussystem |
+
+5. Beschreibung der Gebäudestandards für Wohnheime, Alten- oder Pflegeheime, Krankenhäuser, Tageskliniken, Beherbergungsstätten, Verpflegungseinrichtungen
+
+|  | Standardstufe |  |  |
+| --- | --- | --- | --- |
+| 3 | 4 | 5 |  |
+| Außenwände | ein- /zweischalige Konstruktion; Wärmedämmverbundsystem oder Wärmedämmputz (nach ca. 1995) | Verblendmauerwerk, zweischalig, hinterlüftet, Vorhangfassade (z. B. Naturschiefer); Wärmedämmung (nach ca. 2005) | aufwendig gestaltete Fassaden mit konstruktiver Gliederung (Säulenstellungen, Erker etc.), Sichtbeton-Fertigteile, Natursteinfassade, Elemente aus Kupfer- /Eloxalblech, mehrgeschossige Glasfassaden; hochwertigste Dämmung |
+| Dach | Faserzement-Schindeln, beschichtete Betondachsteine und Tondachziegel, Folienabdichtung; Dachdämmung (nach ca. 1995) | glasierte Tondachziegel; besondere Dachformen; überdurchschnittliche Dämmung (nach ca. 2005) | hochwertige Eindeckung z. B. aus Schiefer oder Kupfer, Dachbegrünung, befahrbares Flachdach; aufwendig gegliederte Dachlandschaft; sichtbare hochwertigste Dämmung |
+| Fenster und Außentüren | Zweifachverglasung (nach ca. 1995) nur Wohnheime, Altenheime, Pflegeheime, Krankenhäuser und Tageskliniken: Automatik-Eingangstüren | Dreifachverglasung, Sonnenschutzglas, aufwendigere Rahmen; nur Beherbergungsstätten und Verpflegungseinrichtungen: Automatik-Eingangstüren | große, feststehende Fensterflächen, Spezialverglasung (Schall- und Sonnenschutz) |
+| Innenwände und -türen | nicht tragende Innenwände in massiver Ausführung bzw. mit Dämmmaterial gefüllte Ständerkonstruktionen; schwere Türen; nur Wohnheime, Altenheime, Pflegeheime, Krankenhäuser und Tageskliniken: Automatik-Flurzwischentüren; rollstuhlgerechte Bedienung | Sichtmauerwerk; nur Beherbergungsstätten und Verpflegungseinrichtungen: Automatik-Flurzwischentüren; rollstuhlgerechte Bedienung | gestaltete Wandabläufe (z. B. Pfeilervorlagen, abgesetzte oder geschwungene Wandpartien); Akustikputz, raumhohe aufwendige Türelemente |
+| Deckenkonstruktion und Treppen | Betondecken mit Tritt- und Luftschallschutz; Deckenverkleidung, einfacher Putz | Decken mit großen Spannweiten | Decken mit größeren Spannweiten; hochwertige breite Stahlbeton-, Metalltreppenanlage mit hochwertigem Geländer |
+| Fußböden | Linoleum- oder PVC-Böden besserer Art und Ausführung; Fliesen, Kunststeinplatten | Natursteinplatten, hochwertige Fliesen, Terrazzobelag, hochwertige Massivholzböden auf gedämmter Unterkonstruktion | hochwertiges Parkett, hochwertige Natursteinplatten, hochwertige Edelholzböden auf gedämmter Unterkonstruktion |
+| Sanitäreinrichtungen | mehrere WCs und Duschbäder je Geschoss; Waschbecken im Raum | je Raum ein Duschbad mit WC nur Wohnheime, Altenheime, Pflegeheime, Krankenhäuser und Tageskliniken: behindertengerecht | je Raum ein Duschbad mit WC in guter Ausstattung; nur Wohnheime, Altenheime, Pflegeheime, Krankenhäuser und Tageskliniken: behindertengerecht |
+| Heizung | elektronisch gesteuerte Fern- oder Zentralheizung, Niedertemperatur- oder Brennwertkessel | Solarkollektoren für Warmwassererzeugung | Solarkollektoren für Warmwassererzeugung und Heizung; Blockheizkraftwerk, Wärmepumpe, Hybrid-Systeme; Klimaanlage |
+| Sonstige technische Ausstattung | zeitgemäße Anzahl an Steckdosen und Lichtauslässen; Blitzschutz, Personenaufzugsanlagen | zahlreiche Steckdosen und Lichtauslässe; hochwertige Abdeckungen; dezentrale Lüftung mit Wärmetauscher; mehrere LAN- und Fernsehanschlüsse | Video- und zentrale Alarmanlage, zentrale Lüftung mit Wärmetauscher, Klimaanlage, Bussystem; aufwendige Aufzugsanlagen |
+
+6. Beschreibung der Gebäudestandards für Sporthallen, Freizeitbäder oder Heilbäder
+
+|  | Standardstufe |  |  |
+| --- | --- | --- | --- |
+| 3 | 4 | 5 |  |
+| Außenwände | ein- /zweischalige Konstruktion; Wärmedämmverbundsystem oder Wärmedämmputz (nach ca. 1995) | Verblendmauerwerk, zweischalig, hinterlüftet; Vorhangfassade (z. B. Naturschiefer); Wärmedämmung (nach ca. 2005) | aufwendig gestaltete Fassaden mit konstruktiver Gliederung (Säulenstellungen, Erker etc.), Sichtbeton-Fertigteile, Elemente aus Kupfer- /Eloxalblech, mehrgeschossige Glasfassaden; hochwertigste Dämmung |
+| Dach | Faserzement-Schindeln, beschichtete Betondachsteine und Tondachziegel, Folienabdichtung; Dachdämmung (nach ca. 1995) | glasierte Tondachziegel; besondere Dachformen, überdurchschnittliche Dämmung (nach ca. 2005) | hochwertige Eindeckung z. B. aus Schiefer oder Kupfer, Dachbegrünung; aufwendig gegliederte Dachlandschaft, sichtbare Bogendachkonstruktionen; hochwertigste Dämmung |
+| Fenster und Außentüren | Zweifachverglasung (nach ca. 1995) | Dreifachverglasung, Sonnenschutzglas, aufwendigere Rahmen, höherwertige Türanlagen | große, feststehende Fensterflächen, Spezialverglasung (Schall- und Sonnenschutz); Automatik-Eingangstüren |
+| Innenwände und -türen | nicht tragende Innenwände in massiver Ausführung bzw. mit Dämmmaterial gefüllte Ständerkonstruktionen; schwere Türen | Sichtmauerwerk; rollstuhlgerechte Bedienung | gestaltete Wandabläufe (z. B. Pfeilervorlagen, abgesetzte oder geschwungene Wandpartien); Akustikputz, raumhohe aufwendige Türelemente |
+| Deckenkonstruktion und Treppen | Betondecke | Decken mit großen Spannweiten | Decken mit größeren Spannweiten; hochwertige breite Stahlbeton-, Metalltreppenanlage mit hochwertigem Geländer |
+| Fußböden | nur Sporthallen: Beton, Asphaltbeton, Estrich oder Gussasphalt auf Beton; Teppichbelag, PVC; nur Freizeitbäder/Heilbäder: Fliesenbelag | nur Sporthallen: hochwertigere flächenstatische Fußbodenkonstruktion, Spezialteppich mit Gummigranulatauflage; hochwertigerer Schwingboden | nur Sporthallen: hochwertigste flächenstatische Fußbodenkonstruktion, Spezialteppich mit Gummigranulatauflage; hochwertigster Schwingboden; nur Freizeitbäder/Heilbäder: hochwertiger Fliesenbelag und Natursteinboden |
+| Sanitäreinrichtungen | wenige Toilettenräume und Duschräume bzw. Waschräume | ausreichende Anzahl von Toilettenräumen und Duschräumen in besserer Qualität | großzügige Toilettenanlagen und Duschräume mit Sanitäreinrichtung in gehobener Qualität |
+| Heizung | elektronisch gesteuerte Fern- oder Zentralheizung, Niedertemperatur- oder Brennwertkessel | Fußbodenheizung; Solarkollektoren für Warmwassererzeugung | Solarkollektoren für Warmwassererzeugung und Heizung, Blockheizkraftwerk, Wärmepumpe, Hybrid-Systeme |
+| Sonstige technische Ausstattung | zeitgemäße Anzahl an Steckdosen und Lichtauslässen; Blitzschutz | zahlreiche Steckdosen und Lichtauslässe, hochwertige Abdeckungen, Lüftung mit Wärmetauscher | Video- und zentrale Alarmanlage; Klimaanlage; Bussystem |
+
+7. Beschreibung der Gebäudestandards für Verbrauchermärkte, Kauf- oder Warenhäuser, Autohäuser
+
+|  | Standardstufe |  |  |
+| --- | --- | --- | --- |
+| 3 | 4 | 5 |  |
+| Außenwände | ein- /zweischalige Konstruktion, Wärmedämmverbundsystem oder Wärmedämmputz (nach ca. 1995) | Verblendmauerwerk, zweischalig, hinterlüftet; Vorhangfassade (z. B. Naturschiefer); Wärmedämmung (nach ca. 2005) | aufwendig gestaltete Fassaden mit konstruktiver Gliederung (Säulenstellungen, Erker etc.), Sichtbeton-Fertigteile, Natursteinfassade, Elemente aus Kupfer- /Eloxalblech, mehrgeschossige Glasfassaden; hochwertigste Dämmung |
+| Dach | Faserzement-Schindeln, beschichtete Betondachsteine und Tondachziegel, Folienabdichtung; Rinnen und Fallrohre aus Zinkblech; Dachdämmung (nach ca. 1995) | glasierte Tondachziegel; besondere Dachform; überdurchschnittliche Dämmung (nach ca. 2005) | hochwertige Eindeckung z. B. aus Schiefer oder Kupfer, Dachbegrünung; aufwendig gegliederte Dachlandschaft; hochwertigste Dämmung |
+| Fenster und Außentüren | Zweifachverglasung (nach ca. 1995) | Dreifachverglasung, Sonnenschutzglas, aufwendigere Rahmen, höherwertige Türanlagen | große, feststehende Fensterflächen, Spezialverglasung (Schall- und Sonnenschutz); Außentüren in hochwertigen Materialien |
+| Innenwände und -türen | nicht tragende Innenwände in massiver Ausführung bzw. mit Dämmmaterial gefüllte Ständerkonstruktionen; schwere Türen | Sichtmauerwerk | gestaltete Wandabläufe (z. B. Pfeilervorlagen, abgesetzte oder geschwungene Wandpartien); Akustikputz, raumhohe aufwendige Türelemente; rollstuhlgerechte Bedienung, Automatiktüren |
+| Deckenkonstruktion | Betondecken mit Tritt- und Luftschallschutz, einfacher Putz, Deckenverkleidung | Decken mit großen Spannweiten | Decken mit größeren Spannweiten, Deckenvertäfelungen (Edelholz, Metall) |
+| Fußböden | Linoleum- oder Teppich-Böden besserer Art und Ausführung; Fliesen, Kunststeinplatten | Natursteinplatten, Fertigparkett, hochwertige Fliesen, Terrazzobelag, hochwertige Massivholzböden auf gedämmter Unterkonstruktion | hochwertiges Parkett, hochwertige Natursteinplatten, hochwertige Edelholzböden auf gedämmter Unterkonstruktion |
+| Sanitäreinrichtungen | Toilettenräume | ausreichende Anzahl von Toilettenräumen, jeweils in gehobenem Standard | großzügige Toilettenanlagen mit Sanitäreinrichtung in gehobener Qualität |
+| Heizung | elektronisch gesteuerte Fern- oder Zentralheizung; Niedertemperatur- oder Brennwertkessel | Fußbodenheizung; Solarkollektoren für Warmwassererzeugung | Solarkollektoren für Warmwassererzeugung und Heizung; Blockheizkraftwerk, Wärmepumpe, Hybrid-Systeme; Klimaanlage |
+| Sonstige technische Ausstattung | zeitgemäße Anzahl an Steckdosen und Lichtauslässen, Zählerschrank (ab 1985) mit Unterverteilung und Kippsicherungen; Kabelkanäle; Blitzschutz; Personenaufzugsanlagen | zahlreiche Steckdosen und Lichtauslässe; hochwertige Abdeckungen, hochwertige Beleuchtung; Doppelboden mit Bodentanks zur Verkabelung, ausreichende Anzahl von LAN-Anschlüssen; dezentrale Lüftung mit Wärmetauscher, Messverfahren von Raumtemperatur, Raumfeuchte, Verbrauch, Einzelraumregelung, Sonnenschutzsteuerung | Video- und zentrale Alarmanlage; zentrale Lüftung mit Wärmetauscher, Klimaanlage; Bussystem; Doppelboden mit Bodentanks zur Verkabelung; aufwendigere Aufzugsanlagen |
+
+8. Beschreibung der Gebäudestandards für Garagen
+
+|  | Standardstufe |  |  |
+| --- | --- | --- | --- |
+| 3 | 4 | 5 |  |
+| Außenwände | offene Konstruktion | Einschalige Konstruktion | aufwendig gestaltete Fassaden mit konstruktiver Gliederung (Säulenstellungen, Erker etc.) |
+| Konstruktion | Stahl- und Betonfertigteile | überwiegend Betonfertigteile; große stützenfreie Spannweiten | größere stützenfreie Spannweiten |
+| Dach | Flachdach, Folienabdichtung | Flachdachausbildung; Wärmedämmung | befahrbares Flachdach (Parkdeck) |
+| Fenster und Außentüren | einfache Metallgitter | begrünte Metallgitter, Glasbausteine | Außentüren in hochwertigen Materialien |
+| Fußböden | Beton | Estrich, Gussasphalt | beschichteter Beton oder Estrichboden |
+| Sonstige technische Ausstattung | Strom- und Wasseranschluss; Löschwasseranlage; Treppenhaus; Brandmelder | Sprinkleranlage; Rufanlagen; Rauch- und Wärmeabzugsanlagen; mechanische Be- und Entlüftungsanlagen; Parksysteme für zwei PKW übereinander; Personenaufzugsanlagen | Video- und zentrale Alarmanlage; Beschallung; Parksysteme für drei oder mehr PKW übereinander; aufwendigere Aufzugsanlagen |
+
+9. Beschreibung der Gebäudestandards für Betriebs- oder Werkstätten, Produktionsgebäude, Lagergebäude
+
+|  | Standardstufe |  |  |
+| --- | --- | --- | --- |
+| 3 | 4 | 5 |  |
+| Außenwände | ein- /zweischaliges Mauerwerk, z. B. aus Leichtziegeln, Kalksandsteinen, Gasbetonsteinen; Edelputz; gedämmte Metall-Sandwichelemente; Wärmedämmverbundsystem oder Wärmedämmputz (nach ca. 1995) | Verblendmauerwerk, zweischalig, hinterlüftet; Vorhangfassade (z. B. Naturschiefer); Wärmedämmung (nach ca. 2005) | Sichtbeton-Fertigteile; Natursteinfassade, Elemente aus Kupfer- /Eloxalblech; mehrgeschossige Glasfassaden; hochwertigste Dämmung |
+| Konstruktion | Stahl- und Betonfertigteile | überwiegend Betonfertigteile; große stützenfreie Spannweiten; hohe Deckenhöhen; hohe Belastbarkeit der Decken und Böden | größere stützenfreie Spannweiten; hohe Deckenhöhen; höhere Belastbarkeit der Decken und Böden |
+| Dach | Faserzement-Schindeln, beschichtete Betondachsteine und Tondachziegel; Folienabdichtung; Dachdämmung (nach ca. 1995) | schweres Massivflachdach; besondere Dachformen; überdurchschnittliche Dämmung (nach ca. 2005) | hochwertige Eindeckung z. B. aus Schiefer oder Kupfer, hochwertigste Dämmung |
+| Fenster und Außentüren | Zweifachverglasung (nach ca. 1995) | Dreifachverglasung, Sonnenschutzglas, aufwendigere Rahmen; höherwertige Türanlage | große, feststehende Fensterflächen, Spezialverglasung (Schall- und Sonnenschutz); Außentüren in hochwertigen Materialien |
+| Innenwände und -türen | Anstrich | tlw. gefliest, Sichtmauerwerk; Schiebetürelemente, Glastüren | überwiegend gefliest; Sichtmauerwerk; gestaltete Wandabläufe |
+| Fußböden | Beton | Estrich, Gussasphalt | beschichteter Beton oder Estrichboden; Betonwerkstein, Verbundpflaster |
+| Sanitäreinrichtungen | einfache und wenige Toilettenräume | ausreichende Anzahl von Toilettenräumen | großzügige Toilettenanlagen |
+| Heizung | elektronisch gesteuerte Fern- oder Zentralheizung; Niedertemperatur- oder Brennwertkessel | Fußbodenheizung; Solarkollektoren für Warmwassererzeugung; zusätzlicher Kaminanschluss | Solarkollektoren für Warmwassererzeugung und Heizung; Blockheizkraftwerk; Wärmepumpe; Hybrid-Systeme; aufwendige zusätzliche Kaminanlage |
+| Sonstige technische Ausstattung | zeitgemäße Anzahl an Steckdosen und Lichtauslässen; Blitzschutz; Teeküchen | zahlreiche Steckdosen und Lichtauslässe; hochwertige Abdeckungen; Kabelkanäle; dezentrale Lüftung mit Wärmetauscher; kleinere Einbauküchen mit Kochgelegenheit, Aufenthaltsräume; Aufzugsanlagen | Video- und zentrale Alarmanlage; zentrale Lüftung mit Wärmetauscher, Klimaanlage; Bussystem; Küchen, Kantinen; aufwendigere Aufzugsanlagen |
+
+10. Beschreibung der Gebäudestandards für Reithallen
+
+|  | Standardstufe |  |  |
+| --- | --- | --- | --- |
+| 3 | 4 | 5 |  |
+| Außenwände | Holzfachwerkwand; Holzstützen, Vollholz; Brettschalung oder Profilblech auf Holz-Unterkonstruktion | Kalksandstein- oder Ziegel-Mauerwerk; Metallstützen, Profil; Holz-Blockbohlen zwischen Stützen, Wärmedämmverbundsystem, Putz | Betonwand, Fertigteile, mehrschichtig; Stahlbetonstützen, Fertigteil; Kalksandstein-Vormauerung oder Klinkerverblendung mit Dämmung |
+| Dach | Holzkonstruktionen, Nagelbrettbinder; Bitumenwellplatten, Profilblech | Stahlrahmen mit Holzpfetten; Faserzementwellplatten; Hartschaumplatten | Brettschichtholzbinder; Betondachsteine oder Dachziegel; Dämmung mit Profilholz oder Paneelen |
+| Fenster und Außentüren bzw. -tore | Lichtplatten aus Kunststoff, Holz-Brettertüren | Kunststofffenster, Windnetze aus Kunststoff, Jalousien mit Motorantrieb | Türen und Tore mehrschichtig mit Wärmedämmung, Holzfenster, hoher Fensteranteil |
+| Innenwände | keine | tragende bzw. nicht tragende Innenwände aus Holz; Anstrich | tragende bzw. nicht tragende Innenwände als Mauerwerk; Sperrholz, Gipskarton, Fliesen |
+| Deckenkonstruktion | keine | Holzkonstruktionen über Nebenräumen; Hartschaumplatten | Stahlbetonplatte über Nebenräumen; Dämmung mit Profilholz oder Paneelen |
+| Fußböden | Tragschicht: Schotter, Trennschicht: Vlies, Tretschicht: Sand | zusätzlich/alternativ: Tragschicht: Schotter, Trennschicht: Kunststoffgewebe, Tretschicht: Sand und Holzspäne | Estrich auf Dämmung, Fliesen oder Linoleum in Nebenräumen; zusätzlich/alternativ: Tragschicht: Schotter, Trennschicht: Kunststoffplatten, Tretschicht: Sand und Textilflocken, Betonplatte im Bereich der Nebenräume |
+| baukonstruktive Einbauten | Reithallenbande aus Nadelholz zur Abgrenzung der Reitfläche | zusätzlich/alternativ: Vollholztafeln fest eingebaut | zusätzlich/alternativ: Vollholztafeln, Fertigteile zum Versetzen |
+| Abwasser-, Wasser-, Gasanlagen | Regenwasserableitung | zusätzlich/alternativ: Abwasserleitungen, Sanitärobjekte (einfache Qualität) | zusätzlich/alternativ: Sanitärobjekte (gehobene Qualität), Gasanschluss |
+| Wärmeversorgungsanlagen | keine | Raumheizflächen in Nebenräumen, Anschluss an Heizsystem | zusätzlich/alternativ: Heizkessel |
+| lufttechnische Anlagen | keine | Firstentlüftung | Be- und Entlüftungsanlage |
+| Starkstrom-Anlage | Leitungen, Schalter, Dosen, Langfeldleuchten | zusätzlich/alternativ: Sicherungen und Verteilerschrank | zusätzlich/alternativ: Metall-Dampfleuchten |
+| nutzungsspezifische Anlagen | keine | Reitbodenbewässerung (einfache Ausführung) | Reitbodenbewässerung (komfortable Ausführung) |
+
+11. Beschreibung der Gebäudestandards für Pferdeställe
+
+|  | Standardstufe |  |  |
+| --- | --- | --- | --- |
+| 3 | 4 | 5 |  |
+| Außenwände | Holzfachwerkwand; Holzstützen, Vollholz; Brettschalung oder Profilblech auf Holz-Unterkonstruktion | Kalksandstein- oder Ziegel-Mauerwerk; Metallstützen, Profil; Holz-Blockbohlen zwischen Stützen, Wärmedämmverbundsystem, Putz | Betonwand, Fertigteile, mehrschichtig; Stahlbetonstützen, Fertigteil; Kalksandstein-Vormauerung oder Klinkerverblendung mit Dämmung |
+| Dach | Holzkonstruktionen, Vollholzbalken; Nagelbrettbinder; Bitumenwellplatten, Profilblech | Stahlrahmen mit Holzpfetten; Faserzementwellplatten; Hartschaumplatten | Brettschichtholzbinder; Betondachsteine oder Dachziegel; Dämmung mit Profilholz oder Paneelen |
+| Fenster und Außentüren bzw. -tore | Lichtplatten aus Kunststoff, Holz-Brettertüren | Kunststofffenster, Windnetze aus Kunststoff, Jalousien mit Motorantrieb | Türen und Tore mehrschichtig mit Wärmedämmung, Holzfenster, hoher Fensteranteil |
+| Innenwände | keine | tragende bzw. nicht tragende Innenwände aus Holz; Anstrich | tragende bzw. nicht tragende Innenwände als Mauerwerk; Sperrholz, Putz, Fliesen |
+| Deckenkonstruktion | keine | Holzkonstruktionen über Nebenräumen; Hartschaumplatten | Stahlbetonplatten über Nebenräumen; Dämmung mit Profilholz oder Paneelen |
+| Fußböden | Beton-Verbundpflaster in Stallgassen, Stahlbetonplatte im Tierbereich | zusätzlich/alternativ: Stahlbetonplatte; Anstrich, Gummimatten im Tierbereich | zusätzlich/alternativ: Stahlbetonplatte als Stallprofil mit versetzten Ebenen; Nutzestrich auf Dämmung, Anstrich oder Fliesen in Nebenräumen, Kautschuk im Tierbereich |
+| baukonstruktive Einbauten | Fütterung: Futtertrog PVC | Fütterung: Krippenschalen aus Polyesterbeton | Fütterung: Krippenschalen aus Steinzeug |
+| Abwasser-, Wasser-, Gasanlagen | Regenwasserableitung, Wasserleitung | zusätzlich/alternativ: Abwasserleitungen, Sanitärobjekte (einfache Qualität) in Nebenräumen | zusätzlich/alternativ: Sanitärobjekte (gehobene Qualität), Gasanschluss |
+| Wärmeversorgungsanlagen | keine | Elektroheizung in Sattelkammer | zusätzlich/alternativ: Raumheizflächen, Heizkessel |
+| lufttechnische Anlagen | keine | Firstentlüftung | Be- und Entlüftungsanlage |
+| Starkstrom-Anlage | Leitungen, Schalter, Dosen, Langfeldleuchten | zusätzlich/alternativ: Sicherungen und Verteilerschrank | zusätzlich/alternativ: Metall-Dampfleuchten |
+| nutzungsspezifische Anlagen | Aufstallung: Boxentrennwände aus Holz, Anbindevorrichtungen Fütterung: Tränken, Futterraufen | Aufstallung: zusätzlich/alternativ: Boxentrennwände: Hartholz/Metall Fütterung: zusätzlich/alternativ: Fressgitter, Futterautomaten, Rollraufe mit elektr. Steuerung | Aufstallung: zusätzlich/alternativ: Komfort-Pferdeboxen, Pferde-Solarium Fütterung: zusätzlich/alternativ: Futter-Abrufstationen für Rau- und Kraftfutter mit elektr. Tiererkennung und Selektion, Automatische Futterzuteilung für Boxenställe |
+
+12. Beschreibung der Gebäudestandards für Rinderställe und Melkhäuser
+
+|  | Standardstufe |  |  |
+| --- | --- | --- | --- |
+| 3 | 4 | 5 |  |
+| Außenwände | Holzfachwerkwand; Holzstützen, Vollholz; Brettschalung oder Profilblech auf Holz-Unterkonstruktion | Kalksandstein- oder Ziegel-Mauerwerk; Metallstützen, Profil; Holz-Blockbohlen zwischen Stützen | Betonwand, Fertigteile, mehrschichtig; Stahlbetonstützen, Fertigteil; Klinkerverblendung |
+| Dach | Holzkonstruktionen, Vollholzbalken, Nagelbrettbinder; Bitumenwellplatten, Profilblech | Stahlrahmen mit Holzpfetten; Faserzementwellplatten; Hartschaumplatten | Brettschichtholzbinder; Betondachsteine oder Dachziegel; Dämmung mit Profilholz oder Paneelen |
+| Fenster und Außentüren bzw. -tore | Lichtplatten aus Kunststoff | Kunststofffenster, Windnetze aus Kunststoff, Jalousien mit Motorantrieb | Türen und Tore mehrschichtig mit Wärmedämmung, Holzfenster, hoher Fensteranteil |
+| Innenwände | keine | tragende und nicht tragende Innenwand aus Holz; Anstrich | tragende und nicht tragende Innenwände aus Mauerwerk; Sperrholz, Putz, Fliesen |
+| Deckenkonstruktion | keine | Holzkonstruktionen über Nebenräumen; Hartschaumplatten | Stahlbetonplatte über Nebenräumen; Dämmung mit Profilholz oder Paneelen |
+| Fußböden | Stahlbetonplatte | zusätzlich/alternativ: Stahlbetonplatte mit Oberflächenprofil, Rautenmuster; Epoxidharzbeschichtung am Fressplatz, Liegematten im Tierbereich | zusätzlich/alternativ: Stahlbetonplatte als Stallprofil mit versetzten Ebenen; Estrich auf dem Futtertisch, Liegematratzen im Tierbereich, Gussasphalt oder Gummiauflage |
+| baukonstruktive Einbauten | Aufstallung: Beton-Spaltenboden, Einzelbalken | Aufstallung: Beton-Spaltenboden, Flächenelemente; Krippenschalen aus Polyesterbeton; Güllerohre vom Stall zum Außenbehälter | Aufstallung: Spaltenboden mit Gummiauflage, Gussroste über Treibmistkanal; Krippenschalen aus Steinzeug; zusätzlich/alternativ: Spülleitungen für Einzelkanäle |
+| Abwasser-, Wasser-, Gasanlagen | Regenwasserableitung; Wasserleitung | zusätzlich/alternativ: Abwasserleitungen, Sanitärobjekte (einfache Qualität) in Nebenräumen | zusätzlich/alternativ: Sanitärobjekte (gehobene Qualität); Gasanschluss |
+| Wärme-, Versorgungsanlagen | keine | Elektroheizung im Melkstand | zusätzlich/alternativ: Raumheizflächen, Heizkessel |
+| lufttechnische Anlagen | keine | Firstentlüftung | Be- und Entlüftungsanlage |
+| Starkstrom-Anlage | Leitungen, Schalter, Dosen, Langfeldleuchten | zusätzlich/alternativ: Sicherungen und Verteilerschrank | zusätzlich/alternativ: Metall-Dampfleuchten |
+| nutzungsspezifische Anlagen | Aufstallung: Fressgitter, Liegeboxenbügel, Kälberboxen, Abtrennungen aus Holz, Kurzstandanbindung Fütterung: Selbsttränke, Balltränke Entmistung: keine Technik (Schlepper) Tierproduktentnahme: Fischgrätenmelkstand, Melkanlage, Maschinensatz, Milchkühltank, Kühlaggregat, Wärmerückgewinnung | Aufstallung: zusätzlich/alternativ: Einrichtungen aus verz. Stahlrohren Fütterung: Tränkewanne mit Schwimmer, Tränkeautomat für Kälber Entmistung: Faltschieber mit Seilzug und Antrieb, Tauchschneidpumpe, Rührmixer Tierproduktentnahme: zusätzlich/alternativ Milchflussgesteuerte Anrüst- und Abschaltautomatik | Aufstallung: zusätzlich/alternativ: Komfortboxen Fütterung: Edelstahl-Kipptränke, computergesteuerte Kraftfutteranlage mit Tiererkennung Entmistung: Schubstangenentmistung Tierproduktentnahme: zusätzlich/alternativ: Melkstand-Schnellaustrieb, Tandem oder Karussellmelkstand, Automatisches Melksystem (Roboter) |
+
+13. Beschreibung der Gebäudestandards für Schweineställe
+
+|  | Standardstufe |  |  |
+| --- | --- | --- | --- |
+| 3 | 4 | 5 |  |
+| Außenwände | Holzfachwerkwand; Holzstützen, Vollholz; Brettschalung oder Profilblech auf Holz-Unterkonstruktion | Kalksandstein- oder Ziegel-Mauerwerk; Metallstützen, Profil; Holz-Blockbohlen zwischen Stützen, Beton-Schalungssteine mit Putz | Betonwand, Fertigteile, mehrschichtig; Stahlbetonstützen, Fertigteil; Kalksandstein-Vormauerung oder Klinkerverblendung mit Dämmung |
+| Dach | Holzkonstruktionen, Vollholzbalken; Nagelbrettbinder; Bitumenwellplatten, Profilblech | Stahlrahmen mit Holzpfetten; Faserzementwellplatten; Hartschaumplatten | Brettschichtholzbinder; Betondachsteine oder Dachziegel; Dämmung, Kunststoffplatten, Paneele |
+| Fenster und Außentüren bzw. -tore | Lichtplatten aus Kunststoff, Holz-Brettertüren | Kunststofffenster, Windnetze aus Kunststoff, Jalousien mit Motorantrieb, Metalltüren | Türen und Tore mehrschichtig mit Wärmedämmung, Holzfenster, hoher Fensteranteil |
+| Innenwände | keine Innenwände | tragende Innenwände aus Mauerwerk, Putz und Anstrich; nichttragende Innenwände aus Kunststoff-Paneele mit Anstrich | tragende Innenwände als Betonwand, Fertigteile, Anstrich; nichttragende Innenwände aus Mauerwerk, Putz und Anstrich; Sperrholz, Putz, Fliesen |
+| Deckenkonstruktion | keine Decke | Holzkonstruktionen über Nebenräumen; Hartschaumplatten | Stahlbetonplatten über Nebenräumen; Dämmung, Kunststoffplatten, Paneele |
+| Fußböden | Stahlbetonplatte | Stahlbetonplatte; Verbundestrich | zusätzlich/alternativ: Stahlbetonplatte als Stallprofil mit versetzten Ebenen; Stallbodenplatten mit Dämmung, Fliesen auf Estrich in Nebenräumen |
+| baukonstruktive Einbauten | Fütterung: Tröge aus Polyesterbeton | Aufstallung: Beton-Spaltenboden, Flächenelemente Fütterung: Tröge aus Polyesterbeton Entmistung: Güllerohre vom Stall zum Außenbehälter, Absperrschieber in Güllekanälen | Aufstallung: Gussroste in Sauenställen, Kunststoffroste in Ferkelställen Fütterung: Tröge aus Steinzeug Entmistung: zusätzlich/alternativ: Spülleitungen für Einzelkanäle |
+| Abwasser-, Wasser-, Gasanlagen | Regenwasserableitung, Wasserleitung | zusätzlich/alternativ: Abwasserleitungen, Sanitärobjekte (einfache Qualität) in Nebenräumen | zusätzlich/alternativ: Sanitärobjekte (gehobene Qualität), Gasanschluss |
+| Wärmeversorgungsanlagen | Warmluftgebläse, Elt.-Anschluss | Raumheizflächen oder Twin- bzw. Delta-Heizungsrohren, Anschluss an vorh. Heizsystem | zusätzlich/alternativ: Warmwasser-Fußbodenheizung, Heizkessel mit Gasbefeuerung, Wärmerückgewinnung aus Stallluft |
+| lufttechnische Anlagen | Zuluftklappen, Lüftungsfirst | Be- und Entlüftungsanlage im Unterdruckverfahren; Zuluftkanäle oder Rieseldecke; Einzelabsaugung, Abluftkanäle, Ventilatoren | zusätzlich/alternativ: Gleichdrucklüftung, Zentralabsaugung, Luftwäscher |
+| Starkstrom-Anlage | Leitungen, Schalter, Dosen, Langfeldleuchten | zusätzlich/alternativ: Sicherungen und Verteilerschrank | zusätzlich/alternativ: Metall-Dampfleuchten |
+| nutzungsspezifische Anlagen | Aufstallung: Buchtenabtrennungen aus Kunststoff-Paneelen, Pfosten und Beschläge aus verz. Stahl, Abferkelbuchten, Selbstfang-Kastenstände für Sauen Fütterung: Trockenfutterautomaten, Tränkenippel | Aufstallung: zusätzlich/alternativ: Pfosten und Beschläge aus V2A, Ruhekisten, Betteneinrichtungen Fütterung: zusätzlich/alternativ: Transportrohre, Drahtseilförderer, Rohrbreiautomaten mit Dosierung Entmistung: Tauchschneidpumpe, Rührmixer | Aufstallung: zusätzlich/alternativ: Sortierschleuse Fütterung: zusätzlich/alternativ: Flüssigfütterungsanlage mit Mixbehälter, Sensorsteuerung, Fütterungscomputer, Abrufstation, Tiererkennung, Selektion Entmistung: Schubstangenentmistung |
+
+14. Beschreibung der Gebäudestandards für Geflügelställe
+
+|  | Standardstufe |  |  |
+| --- | --- | --- | --- |
+| 3 | 4 | 5 |  |
+| Außenwände | Holzfachwerkwand, Holzstützen, Vollholz, Brettschalung oder Profilblech auf Holz-Unterkonstruktion | Kalksandstein- oder Ziegel-Mauerwerk, Metallstützen, Profil, Metall-Sandwichelemente mit Hartschaumdämmung | Betonwand, Fertigteile, mehrschichtig, Stahlbetonstützen, Fertigteil, Klinkerverblendung |
+| Dach | Holzkonstruktionen, Vollholzbalken, Nagelbrettbinder, Bitumenwellplatten, Profilblech | Stahlrahmen mit Holzpfetten, Faserzementwellplatten, Hartschaumplatten | Brettschichtholzbinder, Betondachsteine oder Dachziegel, Dämmung, Profilholz oder Paneele |
+| Fenster und Außentüren bzw. -tore | Lichtplatten aus Kunststoff; Holz-Brettertüren | Kunststofffenster; Windnetze aus Kunststoff, Jalousien mit Motorantrieb | Türen und Tore mehrschichtig mit Wärmedämmung, Holzfenster, hoher Fensteranteil |
+| Innenwände | keine | tragende bzw. nicht tragende Innenwände aus Holz; Anstrich | tragende bzw. nicht tragende Innenwände als Mauerwerk; Profilblech, Plantafeln, Putz |
+| Deckenkonstruktion | keine | Holzkonstruktionen über Nebenräumen; Hartschaumplatten | Stahlbetonplatten über Nebenräumen; Dämmung, Profilblech oder Paneelen |
+| Fußböden | Stahlbetonplatte | zusätzlich/alternativ: Oberfläche maschinell geglättet; Estrich mit Anstrich (Eierverpackung) | zusätzlich/alternativ: Stallprofil mit versetzten Ebenen, Estrich mit Fliesen (Eierverpackung) |
+| Abwasser-, Wasser-, Gasanlagen | Regenwasserableitung, Wasserleitung | zusätzlich/alternativ: Abwasserleitungen, Sanitärobjekte (einfache Qualität) in Nebenräumen | zusätzlich/alternativ: Sanitärobjekte (gehobene Qualität), Gasanschluss |
+| Wärmeversorgungsanlagen | Warmluftgebläse, Elt.-Anschluss | zusätzlich/alternativ: Raumheizflächen oder Twin- bzw. Delta-Heizungsrohre, Heizkessel | zusätzlich: Wärmerückgewinnung aus der Stallluft |
+| lufttechnische Anlagen | Firstentlüftung | Be- und Entlüftungsanlage im Unterdruckverfahren; Zuluftklappen, Abluftkamine, Ventilatoren | zusätzlich/alternativ: Gleichdrucklüftung, Zentralabsaugung, Luftwäscher |
+| Starkstrom-Anlage | Leitungen, Schalter, Dosen, Langfeldleuchten | zusätzlich/alternativ: Sicherungen und Verteilerschrank | zusätzlich/alternativ: Metall-Dampfleuchten |
+| nutzungsspezifische Anlagen | Aufstallung: Geflügelwaage | Aufstallung: zusätzlich/alternativ: Kotroste, Sitzstangen, Legenester Fütterung: Vollautomatische Kettenfütterung, Strang-Tränkeanlage, Nippeltränken Entmistung: Kotbandentmistung Tierproduktentnahme: Eier-Sammelband | Aufstallung: zusätzlich/alternativ: Etagensystem (Voliere, Kleingruppe) Entmistung: zusätzlich/alternativ: Entmistungsbänder mit Belüftung Tierproduktentnahme: zusätzlich/alternativ: Sortieranlage, Verpackung |
+
+15. Beschreibung der Gebäudestandards für landwirtschaftliche Mehrzweckhallen
+
+|  | Standardstufe |  |  |
+| --- | --- | --- | --- |
+| 3 | 4 | 5 |  |
+| Außenwände | Holzfachwerkwand; Holzstützen, Vollholz; Brettschalung oder Profilblech auf Holz-Unterkonstruktion | Kalksandstein- oder Ziegel-Mauerwerk; Metallstützen, Profil; Holz-Blockbohlen zwischen Stützen, Wärmedämmverbundsystem, Putz | Betonwand, Fertigteile, mehrschichtig; Stahlbetonstützen, Fertigteil; Kalksandstein-Vormauerung oder Klinkerverblendung mit Dämmung |
+| Dach | Holzkonstruktionen, Nagelbrettbinder; Bitumenwellplatten, Profilblech | Stahlrahmen mit Holzpfetten; Faserzementwellplatten; Hartschaumplatten | Brettschichtholzbinder; Betondachsteine oder Dachziegel; Dämmung mit Profilholz oder Paneelen |
+| Fenster und Außentüren bzw. -tore | Lichtplatten aus Kunststoff, Holztore | Kunststofffenster, Metall-Sektionaltore | Türen und Tore mehrschichtig mit Wärmedämmung, Holzfenster, hoher Fensteranteil |
+| Innenwände | keine | tragende bzw. nicht tragende Innenwände aus Holz; Anstrich | tragende bzw. nicht tragende Innenwände als Mauerwerk; Sperrholz, Gipskarton, Fliesen |
+| Deckenkonstruktion | keine | Holzkonstruktionen über Nebenräumen; Hartschaumplatten | Stahlbetonplatte über Nebenräumen; Dämmung mit Profilholz oder Paneelen |
+| Fußböden | Beton-Verbundsteinpflaster | zusätzlich/alternativ: Stahlbetonplatte | zusätzlich/alternativ: Oberfläche maschinell geglättet; Anstrich |
+| Abwasser-, Wasser-, Gasanlagen | Regenwasserableitung | zusätzlich/alternativ: Abwasserleitungen, Sanitärobjekte (einfache Qualität) in Nebenräumen | zusätzlich/alternativ: Sanitärobjekte (gehobene Qualität) in Nebenräumen, Gasanschluss |
+| Wärmeversorgungsanlagen | keine | Raumheizflächen in Nebenräumen, Anschluss an Heizsystem | zusätzlich/alternativ: Heizkessel |
+| lufttechnische Anlagen | keine | Firstentlüftung | Be- und Entlüftungsanlage |
+| Starkstrom-Anlage | Leitungen, Schalter, Dosen, Langfeldleuchten | zusätzlich/alternativ: Sicherungen und Verteilerschrank | zusätzlich/alternativ: Metall-Dampfleuchten |
+| nutzungsspezifische Anlagen | keine | Schüttwände aus Holz zwischen Stahlstützen, Trocknungsanlage für Getreide | Schüttwände aus Beton-Fertigteilen |
+
+DIN 276-1:2006-11, Kosten im Bauwesen - Teil 1: Hochbau. Das Normblatt ist bei der Beuth Verlag GmbH, 10772 Berlin, zu beziehen und ist bei dem Deutschen Patentamt archivmäßig gesichert niedergelegt.
+
+DIN 277-1:2005-02, Grundflächen und Rauminhalte von Bauwerken im Hochbau – Teil 1: Begriffe, Ermittlungsgrundlagen. Das Normblatt ist bei der Beuth Verlag GmbH, 10772 Berlin, zu beziehen und ist bei dem Deutschen Patentamt archivmäßig gesichert niedergelegt.
+
+| einschließlich Baunebenkosten in Höhe von | Gebäudeart | 4.1 – 4.3 | 19 % |
+| --- | --- | --- | --- |
+
+| Korrekturfaktoren für die Wohnungsgröße | ca. 35 m² WF/WE ca. 50 m² WF/WE ca. 135 m² WF/WE | = 1,10 = 1,00 = 0,85 |  |
+| --- | --- | --- | --- |
+
+| Korrekturfaktoren für die Grundrissart | Einspänner Zweispänner Dreispänner Vierspänner | = 1,05 = 1,00 = 0,97 = 0,95 |  |
+| --- | --- | --- | --- |
+
+| einschließlich Baunebenkosten in Höhe von | Gebäudeart Gebäudeart | 5.1 5.2 – 5.3 | 18 % 22 % |
+| --- | --- | --- | --- |
+
+| Korrekturfaktoren für die Wohnungsgröße | ca. 35 m² WF/WE ca. 50 m² WF/WE ca. 135 m² WF/WE | = 1,10 = 1,00 = 0,85 |  |
+| --- | --- | --- | --- |
+
+| Korrekturfaktoren für die Grundrissart | Einspänner Zweispänner Dreispänner Vierspänner | = 1,05 = 1,00 = 0,97 = 0,95 |  |
+| --- | --- | --- | --- |
+
+Wohnhäuser mit Mischnutzung sind Gebäude mit überwiegend Wohnnutzung und einem geringen gewerblichen Anteil. Anteil der Wohnfläche ca. 75 %. Bei deutlich abweichenden Nutzungsanteilen ist eine Ermittlung durch Gebäudemix sinnvoll.
+
+Geschäftshäuser sind Gebäude mit überwiegend gewerblicher Nutzung und einem geringen Wohnanteil. Anteil der Wohnfläche ca. 20 – 25 %.
+
+| einschließlich Baunebenkosten in Höhe von | Gebäudeart | 6.1 – 6.2 | 18 % |
+| --- | --- | --- | --- |
+
+| einschließlich Baunebenkosten in Höhe von | Gebäudeart | 7.1 – 7.2 | 18 % |
+| --- | --- | --- | --- |
+
+| einschließlich Baunebenkosten in Höhe von | Gebäudeart Gebäudeart Gebäudeart | 8.1 8.2 8.3 | 20 % 21 % 17 % |
+| --- | --- | --- | --- |
+
+| einschließlich Baunebenkosten in Höhe von | Gebäudeart | 9.1 – 9.2 | 18 % |
+| --- | --- | --- | --- |
+
+| einschließlich Baunebenkosten in Höhe von | Gebäudeart | 10.1 – 10.2 | 21 % |
+| --- | --- | --- | --- |
+
+| einschließlich Baunebenkosten in Höhe von | Gebäudeart | 11.1 | 21 % |
+| --- | --- | --- | --- |
+
+| einschließlich Baunebenkosten in Höhe von | Gebäudeart Gebäudeart Gebäudeart | 12.1 + 12.3 12.2 12.4 | 17 % 19 % 24 % |
+| --- | --- | --- | --- |
+
+| einschließlich Baunebenkosten in Höhe von | Gebäudeart Gebäudeart Gebäudeart | 13.1 13.2 13.3 | 16 % 22 % 21 % |
+| --- | --- | --- | --- |
+
+| einschließlich Baunebenkosten in Höhe von | Gebäudeart Gebäudeart Gebäudeart | 14.1 14.2 – 14.3 14.4 | 12 % 15 % 13 % |
+| --- | --- | --- | --- |
+
+Standardstufe 3: Fertiggaragen; Standardstufe 4: Garagen in Massivbauweise; Standardstufe 5: individuelle Garagen in Massivbauweise mit besonderen Ausführungen wie Ziegeldach, Gründach, Bodenbeläge, Fliesen o.ä., Wasser, Abwasser und Heizung
+
+| einschließlich Baunebenkosten in Höhe von | Gebäudeart Gebäudeart | 15.1 – 15.4 15.5 | 19 % 18 % |
+| --- | --- | --- | --- |
+
+| einschließlich Baunebenkosten in Höhe von | Gebäudeart Gebäudeart Gebäudeart | 16.1 16.2 16.3 | 16 % 17 % 18 % |
+| --- | --- | --- | --- |
+
+Lagergebäude mit Mischnutzung sind Gebäude mit einem überwiegenden Anteil an Lagernutzung und einem geringeren Anteil an anderen Nutzungen wie Büro, Sozialräume, Ausstellungs- oder Verkaufsflächen etc.
+
+| einschließlich Baunebenkosten in Höhe von | Gebäudeart Gebäudeart Gebäudeart Gebäudeart | 17.1 17.2 17.3 17.4 | 18 % 22 % 16 % 19 % |
+| --- | --- | --- | --- |
+
+> Anlage 4 Abschnitt II Nr 22 und 23 Kursivdruck: Aufgrund offensichtlicher Unrichtigkeit wurde das Wort "Güllekänale" durch das Wort "Güllekanäle" ersetzt. Anlage 4 Abschnitt III Nr 1 Tab Zeile 5 Spalte 5 Kursivdruck: Aufgrund offensichtlicher Unrichtigkeit wurde das Wort "Akkustikputz" durch das Wort "Akustikputz" ersetzt.
+
+### Anlage 5 — (zu § 16 Absatz 3) Katalog der Grundstücksmerkmale des Bodenrichtwertgrundstücks
+
+(Fundstelle: BGBl. I 2021, 2856 - 2859)
 
 Wertbeeinflussende Grundstücksmerkmale, die nicht in dieser Anlage aufgeführt sind, dürfen nur dann berücksichtigt werden, wenn die aufgeführten Grundstücksmerkmale zur marktgerechten Beschreibung des Bodenrichtwertgrundstücks nicht ausreichend sind.
 
+I. Nutzungsartenkatalog
+
+Für jeden Bodenrichtwert ist der Entwicklungszustand und die Art der Nutzung anzugeben. Lässt sich das Bodenrichtwertgrundstück aufgrund seiner rechtlichen und tatsächlichen Merkmale keinem der Entwicklungszustände nach § 3 Absatz 1 bis 4 zuordnen, ist das Bodenrichtwertgrundstück der Kategorie „Sonstige Flächen“ im Sinne des § 3 Absatz 5 zuzuordnen. Zusätzlich zur Art der Nutzung kann eine Ergänzung zur Art der Nutzung angegeben werden.
+
+| Nr. | Art der Nutzung bzw. Ergänzung zur Art der Nutzung | Art der Nutzung | Ergänzung zur Art der Nutzung |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Baureifes Land (B) Rohbauland (R) Bauerwartungsland (E) |  |  |  |  |  |
+| 1 | Wohnbaufläche | W |  |  |  |
+| 1.1 |  | Kleinsiedlungsgebiet | WS |  |  |
+| 1.2 |  | reines Wohngebiet | WR |  |  |
+| 1.3 |  | allgemeines Wohngebiet | WA |  |  |
+| 1.4 |  | besonderes Wohngebiet | WB |  |  |
+| 2 | gemischte Baufläche (auch Baufläche ohne nähere Spezifizierung) | M |  |  |  |
+| 2.1 |  | Dorfgebiet | MD |  |  |
+| 2.2 |  | Dörfliches Wohngebiet | MDW |  |  |
+| 2.3 |  | Mischgebiet | MI |  |  |
+| 2.4 |  | Kerngebiet | MK |  |  |
+| 2.5 |  | Urbanes Gebiet | MU |  |  |
+| 3 | gewerbliche Baufläche | G |  |  |  |
+| 3.1 |  | Gewerbegebiet | GE |  |  |
+| 3.2 |  | Industriegebiet | GI |  |  |
+| 4 | Sonderbaufläche | S |  |  |  |
+| 4.1 |  | Sondergebiet für Erholung | SE |  |  |
+| 4.2 |  | sonstige Sondergebiete | SO |  |  |
+| 5 | Baufläche für Gemeinbedarf | GB |  |  |  |
+| Die Bauflächen (1 bis 5) können zusätzlich durch folgende Ergänzungen zur Art der Nutzung weiter spezifiziert werden in: |  |  |  |  |  |
+|  |  |  | Ein- und Zweifamilienhäuser |  | EFH |
+|  |  |  | Mehrfamilienhäuser |  | MFH |
+|  |  |  | Sozialer Mietwohnungsbau |  | SOW |
+|  |  |  | Geschäftshäuser (mehrgeschossig) |  | GH |
+|  |  |  | Wohn- und Geschäftshäuser |  | WGH |
+|  |  |  | Büro- und Geschäftshäuser |  | BGH |
+|  |  |  | Bürohäuser |  | BH |
+|  |  |  | Produktion und Logistik |  | PL |
+|  |  |  | Wochenendhäuser |  | WO |
+|  |  |  | Handel und dienstleistungsorientiertes Gewerbe |  | GD |
+|  |  |  | Ferienhäuser |  | FEH |
+|  |  |  | Freizeit und Touristik |  | FZT |
+|  |  |  | Läden (eingeschossig), nicht großflächiger Einzelhandel |  | LAD |
+|  |  |  | Einkaufszentren, großflächiger Einzelhandel |  | EKZ |
+|  |  |  | Messen, Ausstellungen, Kongresse, Großveranstaltungen aller Art |  | MES |
+|  |  |  | Bildungseinrichtungen |  | BI |
+|  |  |  | Gesundheitseinrichtungen |  | MED |
+|  |  |  | Hafen |  | HAF |
+|  |  |  | Garagen, Stellplatzanlagen, Parkhäuser |  | GAR |
+|  |  |  | Militär |  | MIL |
+|  |  |  | landwirtschaftliche Produktion |  | LP |
+|  |  |  | Bebaute Flächen im Außenbereich |  | ASB |
+|  |  |  | Bauflächen für Energieerzeugung |  | EE |
+| Flächen der Land- oder Forstwirtschaft (LF) |  |  |  |  |  |
+| 6 | landwirtschaftliche Fläche | L |  |  |  |
+| 6.1 |  | Acker | A |  |  |
+| 6.2 |  | Grünland | GR |  |  |
+| 6.3 |  | Erwerbsgartenanbaufläche | EGA |  |  |
+| 6.3.1 |  |  | Obstanbaufläche | EGA | OG |
+| 6.3.2 |  |  | Gemüseanbaufläche | EGA | GEM |
+| 6.3.3 |  |  | Blumen- und Zierpflanzenanbaufläche | EGA | BLU |
+| 6.3.4 |  |  | Baumschulfläche | EGA | BMS |
+| 6.4 |  | Anbaufläche für Sonderkulturen | SK |  |  |
+| 6.4.1 |  |  | Spargelanbaufläche | SK | SPA |
+| 6.4.2 |  |  | Hopfenanbaufläche | SK | HPF |
+| 6.4.3 |  |  | Tabakanbaufläche | SK | TAB |
+| 6.5 |  | Weingarten | WG |  |  |
+| 6.5.1 |  |  | Weingarten in Flachlage | WG | FL |
+| 6.5.2 |  |  | Weingarten in Hanglage | WG | HL |
+| 6.5.3 |  |  | Weingarten in Steillage | WG | STL |
+| 6.6 |  | Kurzumtriebsplantagen, Agroforst | KUP |  |  |
+| 6.7 |  | Unland, Geringstland, Bergweide, Moor | UN |  |  |
+| 7 | forstwirtschaftliche Fläche | F |  |  |  |
+| Sonstige Flächen (SF) |  |  |  |  |  |
+| 8.1 |  | private Grünfläche | PG |  |  |
+| 8.2 |  | Kleingartenfläche (Bundeskleingartengesetz) | KGA |  |  |
+| 8.3 |  | Freizeitgartenfläche | FGA |  |  |
+| 8.4 |  | Campingplatz | CA |  |  |
+| 8.5 |  | Sportfläche (u.a. Golfplatz) | SPO |  |  |
+| 8.6 |  | sonstige private Fläche | SG |  |  |
+| 8.7 |  | Friedhof | FH |  |  |
+| 8.8 |  | Wasserfläche | WF |  |  |
+| 8.9 |  | Flughäfen, Flugplätze usw. | FP |  |  |
+| 8.10 |  | private Parkplätze, Stellplatzfläche | PP |  |  |
+| 8.11 |  | Lagerfläche | LG |  |  |
+| 8.12 |  | Abbauland | AB |  |  |
+| 8.12.1 |  |  | Abbauland von Sand und Kies | AB | SND |
+| 8.12.2 |  |  | Abbauland von Ton und Mergel | AB | TON |
+| 8.12.3 |  |  | Abbauland von Torf | AB | TOF |
+| 8.12.4 |  |  | Steinbruch | AB | STN |
+| 8.12.5 |  |  | Braunkohletagebau | AB | KOH |
+| 8.13 |  | Gemeinbedarfsfläche (kein Bauland) | GF |  |  |
+| 8.14 |  | Sondernutzungsfläche | SN |  |  |
+
+II. Weitere Grundstücksmerkmale
+
 Bei baureifem Land ist der beitragsrechtliche Zustand anzugeben. Die weiteren Grundstücksmerkmale sind anzugeben, soweit sie wertbeeinflussend sind.
 
-1. Beitragsrechtlicher Zustand freibeitragsfreiebferschließungsbeitrags-/kostenerstattungsbetragsfrei und beitragspflichtig nach Kommunalabgabenrecht,ebperschließungsbeitrags-/kostenerstattungsbetragspflichtig und beitragspflichtig nach Kommunalabgabenrecht
+1. Beitragsrechtlicher Zustand
 
-2. Bauweise oder Gebäudestellung zur Nachbarbebauung ooffene Bauweiseggeschlossene Bauweiseaabweichende BauweiseehEinzelhäuseredEinzel- und DoppelhäuserdhDoppelhaushälftenrhReihenhäuserrmReihenmittelhäuserreReihenendhäuser
+| frei | beitragsfrei |
+| --- | --- |
+| ebf | erschließungsbeitrags-/kostenerstattungsbetragsfrei und beitragspflichtig nach Kommunalabgabenrecht, |
+| ebp | erschließungsbeitrags-/kostenerstattungsbetragspflichtig und beitragspflichtig nach Kommunalabgabenrecht |
 
-3. Maß der baulichen Nutzung ZVGZahl der VollgeschosseZOGZahl der oberirdischen Geschosse (§ 16 Absatz 4)GFZGeschossflächenzahlWGFZwertrelevante Geschossflächenzahl (§ 16 Absatz 4)GRZGrundflächenzahlBMZBaumassenzahl
+2. Bauweise oder Gebäudestellung zur Nachbarbebauung
 
-4. Angaben zum Grundstück tGrundstückstiefe in MeternbGrundstücksbreite in MeternfGrundstücksfläche in Quadratmetern
+| o | offene Bauweise |
+| --- | --- |
+| g | geschlossene Bauweise |
+| a | abweichende Bauweise |
+| eh | Einzelhäuser |
+| ed | Einzel- und Doppelhäuser |
+| dh | Doppelhaushälften |
+| rh | Reihenhäuser |
+| rm | Reihenmittelhäuser |
+| re | Reihenendhäuser |
 
-5. Sanierungs- oder Entwicklungszusatz SUsanierungsunbeeinflusster Zustand, ohne Berücksichtigung der rechtlichen und tatsächlichen NeuordnungSBsanierungsbeeinflusster Zustand, unter Berücksichtigung der rechtlichen und tatsächlichen NeuordnungEUentwicklungsunbeeinflusster Zustand, ohne Berücksichtigung der rechtlichen und tatsächlichen NeuordnungEBentwicklungsbeeinflusster Zustand, unter Berücksichtigung der rechtlichen und tatsächlichen Neuordnung
+3. Maß der baulichen Nutzung
 
-6. Bewertung der Bodenschätzung AZAckerzahlGZGrünlandzahl
+| ZVG | Zahl der Vollgeschosse |
+| --- | --- |
+| ZOG | Zahl der oberirdischen Geschosse (§ 16 Absatz 4) |
+| GFZ | Geschossflächenzahl |
+| WGFZ | wertrelevante Geschossflächenzahl (§ 16 Absatz 4) |
+| GRZ | Grundflächenzahl |
+| BMZ | Baumassenzahl |
+
+4. Angaben zum Grundstück
+
+| t | Grundstückstiefe in Metern |
+| --- | --- |
+| b | Grundstücksbreite in Metern |
+| f | Grundstücksfläche in Quadratmetern |
+
+5. Sanierungs- oder Entwicklungszusatz
+
+| SU | sanierungsunbeeinflusster Zustand, ohne Berücksichtigung der rechtlichen und tatsächlichen Neuordnung |
+| --- | --- |
+| SB | sanierungsbeeinflusster Zustand, unter Berücksichtigung der rechtlichen und tatsächlichen Neuordnung |
+| EU | entwicklungsunbeeinflusster Zustand, ohne Berücksichtigung der rechtlichen und tatsächlichen Neuordnung |
+| EB | entwicklungsbeeinflusster Zustand, unter Berücksichtigung der rechtlichen und tatsächlichen Neuordnung |
+
+6. Bewertung der Bodenschätzung
+
+| AZ | Ackerzahl |
+| --- | --- |
+| GZ | Grünlandzahl |

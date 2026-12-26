@@ -8,6 +8,8 @@
 
 ### Eingangsformel
 
+Auf Grund des § 25 Nr. 1 und 5 in Verbindung mit § 39 Abs. 2 Satz 1 des Sprengstoffgesetzes vom 13. September 1976 (BGBl. I S. 2737) wird vom Bundesminister für Arbeit und Sozialordnung im Einvernehmen mit dem Bundesminister des Innern, auf Grund des § 29 Nr. 2 Buchstaben a und c des Sprengstoffgesetzes wird vom Bundesminister des Innern, auf Grund des § 4 Abs. 1 Nr. 2 in Verbindung mit § 39 Abs. 1 Satz 1 des Sprengstoffgesetzes wird vom Bundesminister des Innern im Einvernehmen mit dem Bundesminister für Wirtschaft und dem Bundesminister für Arbeit und Sozialordnung mit Zustimmung des Bundesrates verordnet:
+
 ### § 1 — Anzeige
 
 (1) Soll mit explosionsgefährlichen Stoffen gesprengt werden, hat die nach § 19 Abs. 1 Nr. 1 oder, im nichtgewerblichen Bereich, die nach § 28 Satz 1 in Verbindung mit § 19 Abs. 1 Nr. 1 des Sprengstoffgesetzes verantwortliche Person dies der zuständigen Behörde schriftlich in doppelter Ausfertigung oder elektronisch anzuzeigen, und zwar
@@ -21,6 +23,26 @@
 1. Ort, Tag und Zeitpunkt der Sprengung; bei mehreren Sprengungen der Zeitraum, in dem sie vorgenommen werden sollen, und
 
 2. Name und Anschrift der für die Sprengung verantwortlichen Personen sowie Nummer und Datum der Erlaubnis nach § 7 oder § 27 des Sprengstoffgesetzes und des Befähigungsscheins nach § 20 des Sprengstoffgesetzes und die Behörden, die die Erlaubnis und den Befähigungsschein erteilt haben.
+
+Ihr sind als Unterlagen beizufügen
+
+1. eine Beschreibung, aus der hervorgeht
+
+a) Art, Verfahren und Umfang der Sprengungen,
+
+b) Art und Höchstmenge der je Sprengung zu verwendenden Sprengstoffe und Zündmittel, bei Verwendung von Sprengzeitzündern der Höchstmenge der Sprengstoffe je Zündzeitstufe,
+
+c) die Entfernung der Sprengstellen von besonders schutzbedürftigen Gebäuden und Anlagen, insbesondere Krankenhäusern, Schulen, Alten- und Kinderheimen, Sportanlagen und Spielplätzen in einem Umkreis von mindestens 1.000 Metern,
+
+d) die Sicherungsmaßnahmen, insbesondere die Deckungsräume für Beschäftigte, Absperrmaßnahmen an Verkehrswegen sowie Vorkehrungen zum Schutz benachbarter Wohn- und Arbeitsstätten gegen Steinflug, Erschütterungen, Sprengschwaden und Lärm, und
+
+2. ein maßstäblicher Lageplan, aus dem ersichtlich sind
+
+a) die Sprengstellen einschließlich ihrer voraussehbaren Lageveränderungen,
+
+b) die Entfernung der Sprengstellen von Verkehrswegen, Wohn- und Arbeitsstätten sowie Einrichtungen der öffentlichen Versorgung in einem Umkreis von mindestens 300 Metern.
+
+Der Anzeige nach Absatz 1 Nr. 2 braucht ein Lageplan nicht beigefügt zu werden, wenn in der Anzeige die Entfernung der Sprengstelle von den nächstgelegenen Verkehrswegen, Wohn- und Arbeitsstätten und Einrichtungen der öffentlichen Versorgung angegeben ist.
 
 ### § 2 — Änderungsanzeige
 

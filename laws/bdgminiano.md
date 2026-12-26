@@ -49,3 +49,5 @@ Die Disziplinarbefugnisse der obersten Dienstbehörde in Verfahren gegen Ruhesta
 Die vorstehenden Regelungen gelten für Verwaltungsbeamtinnen und Verwaltungsbeamte entsprechend.
 
 ### Schlussformel
+
+Der Bundesminister des Innern

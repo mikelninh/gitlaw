@@ -58,9 +58,31 @@ Eine Agrarorganisation muss
 
 2. ihre Gründung auf eine Initiative ihrer Gründungsmitglieder zurückführen können,
 
-3. soweit es sich nicht um einen Branchenverband handelt, ihren Hauptsitz in einem Land haben, in dem sie a)über Mitglieder verfügt undb)eine im Vergleich mit ihrer Gesamttätigkeit nicht nur unbedeutende Tätigkeit entfaltet, über Mitglieder verfügt und eine im Vergleich mit ihrer Gesamttätigkeit nicht nur unbedeutende Tätigkeit entfaltet,
+3. soweit es sich nicht um einen Branchenverband handelt, ihren Hauptsitz in einem Land haben, in dem sie
 
-4. eine Satzung haben, die Bestimmungen enthält a)zu ihrem Namen,b)zu ihrem Hauptsitz,c)zur Erfüllung der Anerkennungsvoraussetzungen,d)zur Ausübung einer demokratischen Kontrolle der Mitglieder über die Agrarorganisation als Ganzes und die Entscheidungen der Agrarorganisation,e)zu Mitgliedschaftsbeiträgen,f)zur sachgerechten Ausübung der Aufgaben,g)zur Aufnahme neuer Mitglieder und der Beendigung der Mitgliedschaft,h)zu Sanktionen bei Verstößen gegen die Mitgliedschaftspflichten undi)zur Einrichtung von Zweigstellen. zu ihrem Namen, zu ihrem Hauptsitz, zur Erfüllung der Anerkennungsvoraussetzungen, zur Ausübung einer demokratischen Kontrolle der Mitglieder über die Agrarorganisation als Ganzes und die Entscheidungen der Agrarorganisation, zu Mitgliedschaftsbeiträgen, zur sachgerechten Ausübung der Aufgaben, zur Aufnahme neuer Mitglieder und der Beendigung der Mitgliedschaft, zu Sanktionen bei Verstößen gegen die Mitgliedschaftspflichten und zur Einrichtung von Zweigstellen.
+a) über Mitglieder verfügt und
+
+b) eine im Vergleich mit ihrer Gesamttätigkeit nicht nur unbedeutende Tätigkeit entfaltet,
+
+4. eine Satzung haben, die Bestimmungen enthält
+
+a) zu ihrem Namen,
+
+b) zu ihrem Hauptsitz,
+
+c) zur Erfüllung der Anerkennungsvoraussetzungen,
+
+d) zur Ausübung einer demokratischen Kontrolle der Mitglieder über die Agrarorganisation als Ganzes und die Entscheidungen der Agrarorganisation,
+
+e) zu Mitgliedschaftsbeiträgen,
+
+f) zur sachgerechten Ausübung der Aufgaben,
+
+g) zur Aufnahme neuer Mitglieder und der Beendigung der Mitgliedschaft,
+
+h) zu Sanktionen bei Verstößen gegen die Mitgliedschaftspflichten und
+
+i) zur Einrichtung von Zweigstellen.
 
 ### § 4 — Anerkennungsverfahren
 
@@ -73,6 +95,8 @@ Eine Agrarorganisation muss
 3. ein Nachweis für jedes in Nummer 2 genannte Mitglied, dass es die Anforderungen des Agrarorganisationenrechts an die Mitgliedschaft erfüllt, sowie
 
 4. ein Nachweis, dass die antragstellende Agrarorganisation die Voraussetzung des § 3 Nummer 1 erfüllt.
+
+Soweit eine nicht in einem amtlichen Register eintragungsfähige Personenvereinigung einen Antrag auf Anerkennung stellt, hat diese abweichend von Satz 2 Nummer 4 eine beglaubigte Abschrift des Gründungsdokuments beizufügen. Die Agrarorganisation hat auf Verlangen der zuständigen Stelle weitere Angaben zu machen und Nachweise vorzulegen, soweit die auf Grund der Sätze 2 und 3 eingereichten Unterlagen für die Prüfung der Anerkennungsvoraussetzungen nicht ausreichend sind und soweit dies für die Prüfung der Anerkennung erforderlich ist.
 
 (2) Über den Antrag ist innerhalb von vier Monaten ab dem Vorliegen der für die Prüfung der Anerkennung erforderlichen Angaben und Unterlagen durch Bescheid zu entscheiden. Fehlen erforderliche Angaben oder Unterlagen, unterrichtet die Behörde die antragstellende Agrarorganisation hiervon.
 
@@ -88,9 +112,15 @@ Eine Agrarorganisation muss
 
 (2) Unbeschadet des Absatzes 1 Satz 2 und des § 49 des Verwaltungsverfahrensgesetzes kann die Anerkennung widerrufen werden, wenn
 
-1. eine Agrarorganisation wiederholt verstößt gegen a)Bestimmungen in den Artikeln 149, 152 bis 165, 166a und 167 der Verordnung (EU) Nr. 1308/2013 und in den auf der Grundlage der Artikel 166, 173 und 174 der Verordnung (EU) Nr. 1308/2013 erlassenen Rechtsakten oderb)Bestimmungen dieser Verordnung, die den in Buchstabe a bezeichneten Bestimmungen entsprechen, oder Bestimmungen in den Artikeln 149, 152 bis 165, 166a und 167 der Verordnung (EU) Nr. 1308/2013 und in den auf der Grundlage der Artikel 166, 173 und 174 der Verordnung (EU) Nr. 1308/2013 erlassenen Rechtsakten oder Bestimmungen dieser Verordnung, die den in Buchstabe a bezeichneten Bestimmungen entsprechen, oder
+1. eine Agrarorganisation wiederholt verstößt gegen
+
+a) Bestimmungen in den Artikeln 149, 152 bis 165, 166a und 167 der Verordnung (EU) Nr. 1308/2013 und in den auf der Grundlage der Artikel 166, 173 und 174 der Verordnung (EU) Nr. 1308/2013 erlassenen Rechtsakten oder
+
+b) Bestimmungen dieser Verordnung, die den in Buchstabe a bezeichneten Bestimmungen entsprechen, oder
 
 2. im Bereich der unter die Anerkennung fallenden Tätigkeiten fortgesetzt ein schwerwiegender Rechtsverstoß begangen wird, der der Agrarorganisation zurechenbar ist und durch den das Erscheinungsbild der Agrarorganisation so erheblich beeinträchtigt wird oder werden kann, dass eine staatliche Anerkennung dazu in Widerspruch steht.
+
+Soweit anderweitiges Fachrecht betroffen ist, hat die erforderliche Anhörung der Agrarorganisation unter Beteiligung der jeweils zuständigen Fachbehörde zu erfolgen. Anstelle des Widerrufs kann entsprechend Absatz 1 Satz 3 das Ruhen der Anerkennung angeordnet werden.
 
 (3) Ändert sich nach der Anerkennung eine Anerkennungsvoraussetzung des Agrarorganisationenrechts, müssen die betroffenen Agrarorganisationen die geänderte Anerkennungsvoraussetzung innerhalb von zwölf Monaten nach dem Wirksamwerden der Änderung erfüllen. Weist die zuständige Stelle die Agrarorganisation auf die Änderung schriftlich hin, muss die Agrarorganisation der zuständigen Stelle auf Verlangen bis zum Ablauf der in Satz 1 genannten Frist mitteilen, dass sie die geänderte Anerkennungsvoraussetzung erfüllt. Erfolgt keine Mitteilung nach Satz 2 oder erfüllt die Agrarorganisation die geänderte Anerkennungsvoraussetzung bis zum Ablauf der in Satz 1 genannten Frist nicht, ordnet die zuständige Stelle das Erlöschen der Anerkennung durch Bescheid an. Anstelle des Erlöschens kann das Ruhen der Anerkennung angeordnet werden, wenn Tatsachen die Annahme rechtfertigen, dass die nicht erfüllte Anerkennungsvoraussetzung innerhalb einer angemessenen Frist erfüllt werden wird.
 
@@ -124,9 +154,15 @@ Jede Erzeugerorganisation hat mindestens eines der folgenden Ziele ganz oder tei
 
 (1) Mitglied in einer Erzeugerorganisation kann nur sein, wer
 
-1. Agrarurerzeugnisse erzeugt, a)die zu dem Erzeugnisbereich gehören, der von der Erzeugerorganisation abgedeckt ist, oderb)aus denen von ihr oder ihm oder der Erzeugerorganisation ein Agrarverarbeitungserzeugnis hergestellt wird, das zu dem von der Erzeugerorganisation abgedeckten Erzeugnisbereich gehört, und die zu dem Erzeugnisbereich gehören, der von der Erzeugerorganisation abgedeckt ist, oder aus denen von ihr oder ihm oder der Erzeugerorganisation ein Agrarverarbeitungserzeugnis hergestellt wird, das zu dem von der Erzeugerorganisation abgedeckten Erzeugnisbereich gehört, und
+1. Agrarurerzeugnisse erzeugt,
+
+a) die zu dem Erzeugnisbereich gehören, der von der Erzeugerorganisation abgedeckt ist, oder
+
+b) aus denen von ihr oder ihm oder der Erzeugerorganisation ein Agrarverarbeitungserzeugnis hergestellt wird, das zu dem von der Erzeugerorganisation abgedeckten Erzeugnisbereich gehört, und
 
 2. vorbehaltlich des Satzes 2 oder des Absatzes 2 nicht Mitglied einer anderen Erzeugerorganisation in diesem Erzeugnisbereich ist.
+
+Satz 1 Nummer 2 gilt nicht im Erzeugnisbereich Milch und Milcherzeugnisse.
 
 (2) Abweichend von Absatz 1 Satz 1 Nummer 2 kann einer Erzeugerorganisation auch eine erzeugende Person, die zugleich Mitglied einer oder mehrerer anderer Erzeugerorganisationen in diesem Erzeugnisbereich ist, nach Maßgabe der Sätze 2 bis 4 angehören. Die betreffende Person muss zwei getrennte Produktionseinheiten in unterschiedlichen geografischen Gebieten besitzen. Soweit eine oder mehrere Produktionseinheiten in einem anderen geografischen Gebiet liegen, darf die erzeugende Person für diese Produktionseinheiten einer anderen Erzeugerorganisation angehören. Unterschiedliche geografische Gebiete liegen vor, wenn die betroffenen Erzeugerorganisationen unterschiedliche räumliche Bereiche abdecken.
 
@@ -149,6 +185,8 @@ Jede Erzeugerorganisation hat mindestens eines der folgenden Ziele ganz oder tei
 (5) Die Anerkennung erstreckt sich nur auf Agrarurerzeugnisse und Agrarverarbeitungserzeugnisse im Sinne des § 9 Absatz 1 Satz 1 Nummer 1.
 
 ### § 11 — Übertragung von Tätigkeiten an Dritte
+
+Sieht die Satzung einer Erzeugerorganisation vor, dass nach Maßgabe des Unionsrechts Tätigkeiten an Dritte übertragen werden dürfen, muss die Satzung sicherstellen, dass die oder der jeweilige Dritte der Aufsicht der Erzeugerorganisation unterliegt. Das nach Satz 1 maßgebliche Unionsrecht gilt für Nicht-Anhang-I-Erzeugnisse im Sinne des § 2 Absatz 2 Nummer 2 des Agrarorganisationen-und-Lieferketten-Gesetzes entsprechend.
 
 ### § 12 — Vereinigungen anerkannter Erzeugerorganisationen
 
@@ -186,7 +224,11 @@ Jede Erzeugerorganisation hat mindestens eines der folgenden Ziele ganz oder tei
 
 3. Wettbewerbsverzerrungen hervorrufen oder
 
-4. Handlungen vornehmen, die a)zur Erreichung der mit der Tätigkeit des Branchenverbandes verfolgten Ziele der gemeinsamen Agrarpolitik nicht unbedingt erforderlich sind oderb)das ordnungsgemäße Funktionieren der gemeinsamen Organisation der Agrarmärkte gefährden. zur Erreichung der mit der Tätigkeit des Branchenverbandes verfolgten Ziele der gemeinsamen Agrarpolitik nicht unbedingt erforderlich sind oder das ordnungsgemäße Funktionieren der gemeinsamen Organisation der Agrarmärkte gefährden.
+4. Handlungen vornehmen, die
+
+a) zur Erreichung der mit der Tätigkeit des Branchenverbandes verfolgten Ziele der gemeinsamen Agrarpolitik nicht unbedingt erforderlich sind oder
+
+b) das ordnungsgemäße Funktionieren der gemeinsamen Organisation der Agrarmärkte gefährden.
 
 ### § 14 — Zusammensetzung der Mitglieder
 
@@ -201,6 +243,8 @@ Jede Erzeugerorganisation hat mindestens eines der folgenden Ziele ganz oder tei
 1. in dem jeweiligen Erzeugnisbereich tätig sein und
 
 2. jeweils in ihrer Gesamtheit für die nach Absatz 1 in dem betreffenden Branchenverband vertretenen Gruppen einen wesentlichen Anteil an der wirtschaftlichen Tätigkeit in dem betreffenden Erzeugnisbereich mindestens auf regionaler Ebene darstellen.
+
+Beschränkt sich der Branchenverband in seiner Satzung auf den Teil eines Erzeugnisbereichs und stellt dieser Teil einen eigenständigen Markt dar, bezieht sich der wesentliche Anteil im Sinne des Satzes 1 Nummer 2 auf diesen Teil des Erzeugnisbereichs.
 
 ## Abschnitt 4: Allgemeinverbindlichkeit
 
@@ -242,6 +286,8 @@ Soweit nach dieser Verordnung für einen Erzeugnisbereich die Möglichkeit eröf
 
 3. die Erfassung der Nichtmitglieder nach überwiegender Wahrscheinlichkeit nicht mehr erforderlich ist, um negative Folgen für den betreffenden Erzeugnisbereich zu vermindern.
 
+Eine Aufhebung nach Satz 1 Nummer 2 oder 3 darf nur nach Anhörung der Betroffenen erfolgen.
+
 ## Abschnitt 5: Vereinbarungen und Beschlüsse bei schweren Ungleichgewichten auf den Märkten
 
 ### § 18 — Mitteilungen zu Vereinbarungen und Beschlüssen bei schweren Ungleichgewichten auf den Märkten
@@ -273,6 +319,8 @@ Soweit nach dieser Verordnung für einen Erzeugnisbereich die Möglichkeit eröf
 ### § 20 — Mitteilungen der Kartellbehörde
 
 (1) Leitet die zuständige Kartellbehörde nach Artikel 149 Absatz 6 oder Artikel 152 Absatz 1c der Verordnung (EU) Nr. 1308/2013 ein Verfahren ein, gilt § 6 Satz 1 entsprechend. Trifft sie in dem Verfahren eine Entscheidung, gilt § 6 Satz 2 und 3 entsprechend.
+
+(2) Erlangt die zuständige Kartellbehörde Kenntnis von einem Beschluss der Europäischen Kommission in einem Verfahren nach Artikel 149 Absatz 6 oder Artikel 152 Absatz 1c der Verordnung (EU) Nr. 1308/2013, teilt sie diesen der zuständigen Stelle mit.
 
 ## Abschnitt 7: Sonderbestimmungen für den Erzeugnisbereich Zucker
 
@@ -330,6 +378,8 @@ Die zuständige Stelle hat jährlich auf der Grundlage einer Risikoanalyse minde
 
 2. bis zum 15. Oktober eines jeden Jahres die Angaben, die in Artikel 5 Absatz 2 Buchstabe a und b der Delegierten Verordnung (EU) 2016/232 genannt sind.
 
+Für die Mitteilungen nach Satz 1 kann die Bundesanstalt elektronische Formulare bereitstellen. Sofern die Bundesanstalt elektronische Formulare bereitstellt, haben die zuständigen Stellen diese zu verwenden.
+
 (2) Eine anerkannte Agrarorganisation hat der zuständigen Stelle alle Informationen, die für die Erfüllung von Mitteilungspflichten nach Absatz 1 erforderlich sind, mindestens einen Monat vor Ablauf der jeweiligen in Absatz 1 genannten Fristen mitzuteilen. Für die Mitteilungen nach Satz 1 kann die zuständige Stelle schriftliche oder elektronische Muster, Vordrucke oder Formulare bereitstellen. Sofern die zuständige Stelle schriftliche oder elektronische Muster, Vordrucke oder Formulare bereitstellt, hat die anerkannte Agrarorganisation diese zu verwenden.
 
 (3) Soweit nach Unionsrecht Angaben bezüglich anerkannter Agrarorganisationen über Absatz 1 hinaus zu erheben sind, hat
@@ -337,6 +387,8 @@ Die zuständige Stelle hat jährlich auf der Grundlage einer Risikoanalyse minde
 1. eine anerkannte Agrarorganisation der zuständigen Stelle solche Angaben mitzuteilen,
 
 2. die zuständige Stelle der Bundesanstalt solche Angaben mitzuteilen.
+
+Ist im Unionsrecht eine Frist für die Erhebung solcher Angaben oder für deren Übermittlung an andere Mitgliedstaaten oder an Organe der Europäischen Union festgelegt, hat die Mitteilung nach Satz 1 Nummer 1 mindestens zwei Monate und die Mitteilung nach Satz 1 Nummer 2 mindestens einen Monat vor Ablauf der betreffenden Frist zu erfolgen, soweit nicht in dieser Verordnung eine andere Frist bestimmt ist.
 
 (4) Soweit Angaben, die im Rahmen dieser Verordnung der Bundesanstalt vorliegen, der Europäischen Union zu übermitteln sind, teilt die Bundesanstalt die Angaben nach den Vorschriften des Unionsrechts der Europäischen Union mit.
 
@@ -375,6 +427,8 @@ Soweit das Unionsrecht nicht anerkannte Erzeugerorganisationen erfasst, gelten d
 4. alle schriftlich oder elektronisch vorliegenden Geschäftsunterlagen einsehen und prüfen sowie aus diesen Unterlagen Abschriften, Auszüge, Ausdrucke oder Kopien anfertigen und
 
 5. erforderliche Auskünfte verlangen.
+
+Die Durchsetzungsbehörde kann Zeugen verpflichten, zur Sache auszusagen, und Sachverständige verpflichten, ein Gutachten zu erstatten, sofern dies zur Überwachung der Vorgaben über Geschäftsbeziehungen in der Agrar-, Fischerei- und Lebensmittellieferkette erforderlich ist.
 
 (2) Die Agrarorganisation, der Käufer und der Lieferant sind verpflichtet,
 
@@ -438,26 +492,90 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt 
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage — (zu § 1 Absatz 1)
+### Anlage — (zu § 1 Absatz 1) Ergänzungen von Erzeugnisbereichen und weitere Erzeugnisbereiche
 
-1. Der Erzeugnisbereich Getreide umfasst auch folgende Erzeugnisse: a)KN-Code ex 0713: getrocknete ausgelöste Hülsenfrüchte, auch geschält oder zerkleinert,b)KN-Code 1201 90 00: Sojabohnen, auch geschrotet, andere als zur Aussaat,c)KN-Code 1204 00 90: Leinsamen, auch geschrotet, andere als zur Aussaat,d)KN-Code 1205 10 90: Raps- oder Rübsensamen, auch geschrotet, andere als zur Aussaat,e)KN-Code 1206 00 91: Sonnenblumenkerne, auch geschrotet, andere als zur Aussaat,f)KN-Code 1207 50 90: Senfsamen, auch geschrotet, andere als zur Aussaat,g)KN-Code ex 1207 99 96: andere Ölsamen und ölhaltige Früchte, auch geschrotet, andere als zur Aussaat,h)KN-Code ex 1214: Steckrüben, Futterrüben, Wurzeln zu Futterzwecken, Heu, Luzerne, Klee, Esparsette, Futterkohl, Lupinen, Wicken und ähnliches Futter, auch in Form von Pellets. KN-Code ex 0713: getrocknete ausgelöste Hülsenfrüchte, auch geschält oder zerkleinert, KN-Code 1201 90 00: Sojabohnen, auch geschrotet, andere als zur Aussaat, KN-Code 1204 00 90: Leinsamen, auch geschrotet, andere als zur Aussaat, KN-Code 1205 10 90: Raps- oder Rübsensamen, auch geschrotet, andere als zur Aussaat, KN-Code 1206 00 91: Sonnenblumenkerne, auch geschrotet, andere als zur Aussaat, KN-Code 1207 50 90: Senfsamen, auch geschrotet, andere als zur Aussaat, KN-Code ex 1207 99 96: andere Ölsamen und ölhaltige Früchte, auch geschrotet, andere als zur Aussaat, KN-Code ex 1214: Steckrüben, Futterrüben, Wurzeln zu Futterzwecken, Heu, Luzerne, Klee, Esparsette, Futterkohl, Lupinen, Wicken und ähnliches Futter, auch in Form von Pellets.
+(Fundstelle: BGBl. I 2021, 4665 - 4666; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Abschnitt I:
+
+Ergänzungen von Erzeugnisbereichen
+
+1. Der Erzeugnisbereich Getreide umfasst auch folgende Erzeugnisse:
+
+a) KN-Code ex 0713: getrocknete ausgelöste Hülsenfrüchte, auch geschält oder zerkleinert,
+
+b) KN-Code 1201 90 00: Sojabohnen, auch geschrotet, andere als zur Aussaat,
+
+c) KN-Code 1204 00 90: Leinsamen, auch geschrotet, andere als zur Aussaat,
+
+d) KN-Code 1205 10 90: Raps- oder Rübsensamen, auch geschrotet, andere als zur Aussaat,
+
+e) KN-Code 1206 00 91: Sonnenblumenkerne, auch geschrotet, andere als zur Aussaat,
+
+f) KN-Code 1207 50 90: Senfsamen, auch geschrotet, andere als zur Aussaat,
+
+g) KN-Code ex 1207 99 96: andere Ölsamen und ölhaltige Früchte, auch geschrotet, andere als zur Aussaat,
+
+h) KN-Code ex 1214: Steckrüben, Futterrüben, Wurzeln zu Futterzwecken, Heu, Luzerne, Klee, Esparsette, Futterkohl, Lupinen, Wicken und ähnliches Futter, auch in Form von Pellets.
 
 2. Der Erzeugnisbereich Wein umfasst auch folgende Erzeugnisse des KN-Codes ex 2307 00 90: Weinstein, roh.
 
 3. Der Erzeugnisbereich Rindfleisch umfasst auch folgende Erzeugnisse des KN-Codes ex 0102: Rinder, lebend.
 
-4. Der Erzeugnisbereich Schweinefleisch umfasst auch folgende Erzeugnisse: a)KN-Codes ex 0103: Schweine, lebend,b)KN-Codes ex 0203: Fleisch von Schweinen, frisch, gekühlt oder gefroren,c)KN-Codes 0210 11, 0210 12 und 0210 19 bezüglich Fleisch von Schweinen: Fleisch und genießbare Schlachtnebenerzeugnisse, gesalzen, in Salzlake, getrocknet oder geräuchert; genießbares Mehl von Fleisch oder von Schlachtnebenerzeugnissen. KN-Codes ex 0103: Schweine, lebend, KN-Codes ex 0203: Fleisch von Schweinen, frisch, gekühlt oder gefroren, KN-Codes 0210 11, 0210 12 und 0210 19 bezüglich Fleisch von Schweinen: Fleisch und genießbare Schlachtnebenerzeugnisse, gesalzen, in Salzlake, getrocknet oder geräuchert; genießbares Mehl von Fleisch oder von Schlachtnebenerzeugnissen.
+4. Der Erzeugnisbereich Schweinefleisch umfasst auch folgende Erzeugnisse:
+
+a) KN-Codes ex 0103: Schweine, lebend,
+
+b) KN-Codes ex 0203: Fleisch von Schweinen, frisch, gekühlt oder gefroren,
+
+c) KN-Codes 0210 11, 0210 12 und 0210 19 bezüglich Fleisch von Schweinen: Fleisch und genießbare Schlachtnebenerzeugnisse, gesalzen, in Salzlake, getrocknet oder geräuchert; genießbares Mehl von Fleisch oder von Schlachtnebenerzeugnissen.
 
 5. Der Erzeugnisbereich Eier umfasst auch Erzeugnisse des KN-Codes 0407: Vogeleier in der Schale, frisch, haltbar gemacht oder gekocht.
 
-6. Der Erzeugnisbereich landwirtschaftlicher Ethylalkohol umfasst auch a)Rohalkohol, soweit er aa)aus Anhang-I-Erzeugnissen gewonnen wird,bb)einen Alkoholgehalt von unter 96 Volumenprozent besitzt,cc)sensorische Eigenschaften der Ausgangserzeugnisse aufweist unddd)zu Ethylalkohol verarbeitet wird,b)Speiseessig, soweit er aa)ein Anhang-I-Erzeugnis darstellt undbb)aus Ethylalkohol gewonnen wird. Rohalkohol, soweit er aa)aus Anhang-I-Erzeugnissen gewonnen wird,bb)einen Alkoholgehalt von unter 96 Volumenprozent besitzt,cc)sensorische Eigenschaften der Ausgangserzeugnisse aufweist unddd)zu Ethylalkohol verarbeitet wird, aus Anhang-I-Erzeugnissen gewonnen wird, einen Alkoholgehalt von unter 96 Volumenprozent besitzt, sensorische Eigenschaften der Ausgangserzeugnisse aufweist und zu Ethylalkohol verarbeitet wird, Speiseessig, soweit er aa)ein Anhang-I-Erzeugnis darstellt undbb)aus Ethylalkohol gewonnen wird. ein Anhang-I-Erzeugnis darstellt und aus Ethylalkohol gewonnen wird.
+6. Der Erzeugnisbereich landwirtschaftlicher Ethylalkohol umfasst auch
 
-7. Der Erzeugnisbereich Verarbeitungserzeugnisse aus Obst und Gemüse umfasst auch folgende Erzeugnisse: a)KN-Code 0909: Anis-, Sternanis-, Fenchel-, Koriander-, Kreuzkümmel- und Kümmelfrüchte, Wacholderbeeren,b)KN-Code ex 0910: Ingwer, Kurkuma, Lorbeerblätter, Curry und andere Gewürze, ausgenommen Thymian, frisch oder gekühlt, und Safran. KN-Code 0909: Anis-, Sternanis-, Fenchel-, Koriander-, Kreuzkümmel- und Kümmelfrüchte, Wacholderbeeren, KN-Code ex 0910: Ingwer, Kurkuma, Lorbeerblätter, Curry und andere Gewürze, ausgenommen Thymian, frisch oder gekühlt, und Safran.
+a) Rohalkohol, soweit er
 
-1. Den Erzeugnisbereich Damtiere und Kaninchen bilden folgende Erzeugnisse: a)KN-Code ex 0106: Damtiere und Hauskaninchen,b)KN-Code ex 0208: Fleisch, frisch, gekühlt oder gefroren, soweit die Erzeugnisse von Erzeugnissen im Sinne des Buchstabens a stammen. KN-Code ex 0106: Damtiere und Hauskaninchen, KN-Code ex 0208: Fleisch, frisch, gekühlt oder gefroren, soweit die Erzeugnisse von Erzeugnissen im Sinne des Buchstabens a stammen.
+aa) aus Anhang-I-Erzeugnissen gewonnen wird,
 
-2. Den Erzeugnisbereich Wolle bilden folgende Erzeugnisse: a)KN-Code 5101: Wolle, weder gekrempelt noch gekämmt,b)KN-Code ex 5105 10 00 bis 5105 29 00: Wolle, gekrempelt oder gekämmt. KN-Code 5101: Wolle, weder gekrempelt noch gekämmt, KN-Code ex 5105 10 00 bis 5105 29 00: Wolle, gekrempelt oder gekämmt.
+bb) einen Alkoholgehalt von unter 96 Volumenprozent besitzt,
 
-3. Den Erzeugnisbereich Arzneipflanzen bilden folgende Erzeugnisse: KN-Code ex 1211: Pflanzen und Pflanzenteile, Samen und Früchte der hauptsächlich zur Herstellung von Riechmitteln oder zu Zwecken der Medizin verwendeten Art, frisch oder getrocknet, auch geschnitten, gemahlen oder ähnlich fein zerkleinert.
+cc) sensorische Eigenschaften der Ausgangserzeugnisse aufweist und
 
-4. Den Erzeugnisbereich Kartoffeln bilden folgende Erzeugnisse: KN-Code 0701: Kartoffeln, frisch oder gekühlt.
+dd) zu Ethylalkohol verarbeitet wird,
+
+b) Speiseessig, soweit er
+
+aa) ein Anhang-I-Erzeugnis darstellt und
+
+bb) aus Ethylalkohol gewonnen wird.
+
+7. Der Erzeugnisbereich Verarbeitungserzeugnisse aus Obst und Gemüse umfasst auch folgende Erzeugnisse:
+
+a) KN-Code 0909: Anis-, Sternanis-, Fenchel-, Koriander-, Kreuzkümmel- und Kümmelfrüchte, Wacholderbeeren,
+
+b) KN-Code ex 0910: Ingwer, Kurkuma, Lorbeerblätter, Curry und andere Gewürze, ausgenommen Thymian, frisch oder gekühlt, und Safran.
+
+Abschnitt II:
+
+Weitere Erzeugnisbereiche
+
+1. Den Erzeugnisbereich Damtiere und Kaninchen bilden folgende Erzeugnisse:
+
+a) KN-Code ex 0106: Damtiere und Hauskaninchen,
+
+b) KN-Code ex 0208: Fleisch, frisch, gekühlt oder gefroren, soweit die Erzeugnisse von Erzeugnissen im Sinne des Buchstabens a stammen.
+
+2. Den Erzeugnisbereich Wolle bilden folgende Erzeugnisse:
+
+a) KN-Code 5101: Wolle, weder gekrempelt noch gekämmt,
+
+b) KN-Code ex 5105 10 00 bis 5105 29 00: Wolle, gekrempelt oder gekämmt.
+
+3. Den Erzeugnisbereich Arzneipflanzen bilden folgende Erzeugnisse:
+
+KN-Code ex 1211: Pflanzen und Pflanzenteile, Samen und Früchte der hauptsächlich zur Herstellung von Riechmitteln oder zu Zwecken der Medizin verwendeten Art, frisch oder getrocknet, auch geschnitten, gemahlen oder ähnlich fein zerkleinert.
+
+4. Den Erzeugnisbereich Kartoffeln bilden folgende Erzeugnisse:
+
+KN-Code 0701: Kartoffeln, frisch oder gekühlt.

@@ -2,7 +2,7 @@
 
 **Abkürzung:** PTA-APrV
 **Ausfertigungsdatum:** 1997-09-23
-**Stand:** Zuletzt geändert durch Art. 14 V v. 7.6.2023 I Nr. 148
+**Stand:** Zuletzt geändert durch Art. 3 V v. 16.9.2026 I Nr. 266
 
 ---
 
@@ -23,6 +23,8 @@ Auf Grund des § 7 des Gesetzes über den Beruf des pharmazeutisch-technischen A
 3. eine Grundausbildung in Erster Hilfe von mindestens neun Unterrichtseinheiten zu je 45 Minuten außerhalb der schulischen Ausbildung,
 
 4. eine praktische Ausbildung von sechs Monaten in der Apotheke, davon mindestens drei Monate in einer öffentlichen Apotheke.
+
+Die Ausbildung schließt mit der staatlichen Prüfung ab.
 
 (2) Die schulische Ausbildung nach Absatz 1 Satz 1 Nr. 1 umfaßt den in der Anlage 1 Teil A aufgeführten theoretischen und praktischen Unterricht von 2 600 Stunden. Die Schule erstellt ein schulinternes Curriculum, das eine den Anforderungen des § 9 des Gesetzes über den Beruf der pharmazeutisch-technischen Assistentin und des pharmazeutisch-technischen Assistenten entsprechende Ausbildung sicherstellt und geeignete Leistungsnachweise vorsehen muss. Die schulische Ausbildung muss insbesondere die in Anlage 1 Teil B aufgeführten Kenntnisse und Handlungskompetenzen vermitteln. Über die regelmäßige und erfolgreiche Teilnahme an den Ausbildungsveranstaltungen der schulischen Ausbildung nach Satz 1 erhalten die Schülerinnen und Schüler eine Bescheinigung nach dem Muster der Anlage 2 und ein Zeugnis der Schule. Das Zeugnis hat für alle Prüfungsfächer der staatlichen Prüfung jeweils eine Note für die während der gesamten schulischen Ausbildung erbrachten Leistungen zu enthalten; dabei darf kein Fach mit „ungenügend“ und höchstens ein Fach mit „mangelhaft“ bewertet sein. § 15a ist entsprechend anzuwenden. Lehrformate, die selbstgesteuertes Lernen oder E-Learning beinhalten, können zielgerichtet bei der Konzeption des theoretischen und praktischen Unterrichts in einem angemessenen Umfang berücksichtigt werden. Die Teilnahme an Lehrformaten nach Satz 7 ist von den Schülerinnen und Schülern gegenüber der Schule nachzuweisen. Das Nähere zu den Sätzen 7 und 8 regeln die Länder.
 
@@ -46,7 +48,13 @@ Auf Grund des § 7 des Gesetzes über den Beruf des pharmazeutisch-technischen A
 
 2. einer beauftragten Person der Schulverwaltung, wenn die Schule nach den Schulgesetzen des Landes der staatlichen Aufsicht durch die Schulverwaltung untersteht,
 
-3. folgenden Fachprüferinnen oder Fachprüfern: a)mindestens einer Apothekerin oder einem Apotheker, die oder der Lehrkraft der Schule ist, sowie weiteren Lehrkräften der Schule entsprechend den zu prüfenden Fächern,b)in Apotheken tätigen Apothekerinnen oder Apothekern, die keine Lehrkräfte der Schule sind. mindestens einer Apothekerin oder einem Apotheker, die oder der Lehrkraft der Schule ist, sowie weiteren Lehrkräften der Schule entsprechend den zu prüfenden Fächern, in Apotheken tätigen Apothekerinnen oder Apothekern, die keine Lehrkräfte der Schule sind.
+3. folgenden Fachprüferinnen oder Fachprüfern:
+
+a) mindestens einer Apothekerin oder einem Apotheker, die oder der Lehrkraft der Schule ist, sowie weiteren Lehrkräften der Schule entsprechend den zu prüfenden Fächern,
+
+b) in Apotheken tätigen Apothekerinnen oder Apothekern, die keine Lehrkräfte der Schule sind.
+
+Dem Prüfungsausschuss sollen diejenigen Lehrkräfte angehören, die die zu prüfende Person in dem jeweiligen Prüfungsfach überwiegend ausgebildet haben. Die in Satz 1 Nr. 3 Buchstabe b genannten Mitglieder des Prüfungsausschusses gehören dem Prüfungsausschuß nur für den zweiten Prüfungsabschnitt als Fachprüfer an.
 
 (2) Die zuständige Behörde kann abweichend von Absatz 1 Satz 1 Nummer 1 eine fachlich geeignete Vertreterin oder einen fachlich geeigneten Vertreter der zuständigen Behörde oder eine fachlich geeignete Person, die von der zuständigen Behörde mit der Wahrnehmung dieser Aufgabe betraut worden ist, oder eine dem Prüfungsausschuss angehörende beauftragte Person der Schulverwaltung zur oder zum Vorsitzenden bestellen. In diesem Fall muß dem Prüfungsausschuß ein bei der zuständigen Behörde beschäftigter Apotheker oder ein von der zuständigen Behörde beauftragter Apotheker angehören.
 
@@ -132,9 +140,7 @@ Der Vorsitzende des Prüfungsausschusses kann bei zu prüfenden Personen, die di
 
 Auf Antrag ist dem Prüfungsteilnehmer nach Abschluß der Prüfung Einsicht in seine Prüfungsunterlagen zu gewähren. Schriftliche Aufsichtsarbeiten sind drei, Anträge auf Zulassung zur Prüfung und Prüfungsniederschriften zehn Jahre aufzubewahren.
 
-## Abschnitt 2: Prüfungsbestimmungen für die
-Ausbildung zu pharmazeutisch-technischen Assistenten
-
+## Abschnitt 2: Prüfungsbestimmungen für die Ausbildung zu pharmazeutisch-technischen Assistenten - Erster Prüfungsabschnitt -
 
 ### § 12 — Schriftlicher Teil der Prüfung
 
@@ -148,6 +154,8 @@ Ausbildung zu pharmazeutisch-technischen Assistenten
 
 4. Botanik, Drogenkunde und Phytopharmaka.
 
+Die zu prüfende Person hat in jedem Fach in jeweils einer Aufsichtsarbeit ein Thema ausführlich abzuhandeln und zusätzlich schriftlich gestellte Einzelfragen zu beantworten. Die Aufsichtsarbeit dauert im Fach 1 180, in den Fächern 2 bis 4 jeweils 120 Minuten. Der schriftliche Teil der Prüfung soll innerhalb einer Woche abgeschlossen werden. Die Aufsichtsführenden werden von der Schulleitung gestellt.
+
 (2) Die Aufgaben für die Aufsichtsarbeiten werden von dem Vorsitzenden des Prüfungsausschusses auf Vorschlag der Fachprüfer gestellt. Jede Aufsichtsarbeit ist von zwei Fachprüferinnen oder Fachprüfern zu benoten. Die oder der Vorsitzende des Prüfungsausschusses bildet aus den Noten der Fachprüferinnen und Fachprüfer als das arithmetische Mittel die Note für die einzelne Aufsichtsarbeit. Dem berechneten Zahlenwert ist die entsprechende Note nach § 15a zuzuordnen. Der schriftliche Teil der Prüfung ist bestanden, wenn die Prüfungsleistung in jedem Fach mit mindestens „ausreichend“ bewertet wird. Anschließend bildet die oder der Vorsitzende des Prüfungsausschusses für jedes Prüfungsfach aus dem berechneten Zahlenwert jeweils unter Berücksichtigung der in Zahlenwerten ausgedrückten Vornote nach § 15b den berechneten Zahlenwert für die Prüfungsnote nach § 15c. Die Berechnung erfolgt auf zwei Stellen nach dem Komma ohne Rundung. Dem berechneten Zahlenwert für die einzelne Prüfungsnote ist die entsprechende Note nach § 15a für den jeweiligen schriftlichen Teil der Prüfung zuzuordnen.
 
 ### § 13 — Mündlicher Teil der Prüfung
@@ -160,25 +168,31 @@ Ausbildung zu pharmazeutisch-technischen Assistenten
 
 3. Medizinproduktekunde, einschließlich Information und Beratung sowie Nutzung digitaler Technologien.
 
+Die zu prüfenden Personen werden einzeln oder in Gruppen bis zu vier geprüft. Die Prüfung soll für die einzelne zu prüfende Person in jedem Fach nicht länger als 15 Minuten dauern.
+
 (2) Jedes einzelne Fach wird von zwei Fachprüferinnen oder Fachprüfern abgenommen und benotet. Die oder der Vorsitzende des Prüfungsausschusses ist berechtigt, am mündlichen Teil der Prüfung teilzunehmen. Ihr oder ihm steht kein Fragerecht zu. Die oder der Prüfungsausschussvorsitzende bildet die Note für die Leistung in dem jeweiligen Prüfungsfach als das arithmetische Mittel der Noten der einzelnen Fachprüferinnen und Fachprüfer. Dem berechneten Zahlenwert ist die entsprechende Note nach § 15a zuzuordnen. Der mündliche Teil der Prüfung ist bestanden, wenn die Prüfungsleistung in jedem Fach mit mindestens „ausreichend“ bewertet wird. Anschließend bildet die oder der Vorsitzende des Prüfungsausschusses für jedes Prüfungsfach aus dem berechneten Zahlenwert jeweils unter Berücksichtigung der in Zahlenwerten ausgedrückten Vornote nach § 15b den berechneten Zahlenwert für die Prüfungsnote nach § 15c. Die Berechnung erfolgt auf zwei Stellen nach dem Komma ohne Rundung. Dem berechneten Zahlenwert für die einzelne Prüfungsnote ist die entsprechende Note nach § 15a für den jeweiligen mündlichen Teil der Prüfung zuzuordnen.
 
 ### § 14 — Praktischer Teil der Prüfung
 
 (1) Der praktische Teil der Prüfung erstreckt sich auf folgende Fächer:
 
-1. Chemisch-pharmazeutische Übungen: im Fach "Chemisch-pharmazeutische Übungen" sind zwei Arzneimittel nach den anerkannten pharmazeutischen Regeln zu prüfen;
+1. Chemisch-pharmazeutische Übungen:
 
-2. Übungen zur Drogenkunde: im Fach "Übungen zur Drogenkunde" ist eine Droge nach den anerkannten pharmazeutischen Regeln zu prüfen und ein Gemisch von Drogen in seinen Bestandteilen zu bestimmen;
+im Fach "Chemisch-pharmazeutische Übungen" sind zwei Arzneimittel nach den anerkannten pharmazeutischen Regeln zu prüfen;
 
-3. Galenische Übungen: im Fach "Galenische Übungen" sind vier galenische Zubereitungen, davon zwei Arzneimittel auf Verschreibung (Rezeptur), nach den anerkannten pharmazeutischen Regeln und den Vorschriften der Apothekenbetriebsordnung herzustellen.
+2. Übungen zur Drogenkunde:
+
+im Fach "Übungen zur Drogenkunde" ist eine Droge nach den anerkannten pharmazeutischen Regeln zu prüfen und ein Gemisch von Drogen in seinen Bestandteilen zu bestimmen;
+
+3. Galenische Übungen:
+
+im Fach "Galenische Übungen" sind vier galenische Zubereitungen, davon zwei Arzneimittel auf Verschreibung (Rezeptur), nach den anerkannten pharmazeutischen Regeln und den Vorschriften der Apothekenbetriebsordnung herzustellen.
 
 (2) Die Aufgaben für den praktischen Teil der Prüfung werden von dem Vorsitzenden des Prüfungsausschusses auf Vorschlag der Fachprüfer gestellt. Der praktische Teil der Prüfung wird in jedem einzelnen Fach von zwei Fachprüferinnen oder Fachprüfern abgenommen und benotet. Die oder der Vorsitzende des Prüfungsausschusses bildet aus den Noten der Fachprüferinnen und Fachprüfer als das arithmetische Mittel die Note in dem jeweiligen Prüfungsfach. Dem berechneten Zahlenwert ist die entsprechende Note nach § 15a zuzuordnen. Der praktische Teil der Prüfung ist bestanden, wenn die Prüfungsleistung in jedem Fach mit mindestens „ausreichend“ bewertet wird. Anschließend bildet die oder der Vorsitzende des Prüfungsausschusses für jedes Prüfungsfach aus dem berechneten Zahlenwert jeweils unter Berücksichtigung der in Zahlenwerten ausgedrückten Vornote nach § 15b den berechneten Zahlenwert für die Prüfungsnote nach § 15c. Die Berechnung erfolgt auf zwei Stellen nach dem Komma ohne Rundung. Dem berechneten Zahlenwert für die einzelne Prüfungsnote ist die entsprechende Note nach § 15a für den jeweiligen praktischen Teil der Prüfung zuzuordnen.
 
 (3) Die Zeit für die praktische Prüfung soll in den Prüfungsfächern nach Absatz 1 Nummer 1 und 3 nicht länger als sechs Stunden, im Prüfungsfach nach Absatz 1 Nummer 2 nicht länger als vier Stunden betragen.
 
-## Abschnitt 3: Prüfungsbestimmungen für die
-Ausbildung zu pharmazeutisch-technischen Assistenten
-
+## Abschnitt 3: Prüfungsbestimmungen für die Ausbildung zu pharmazeutisch-technischen Assistenten - Zweiter Prüfungsabschnitt -
 
 ### § 15 — Apothekenpraxis
 
@@ -189,6 +203,17 @@ Ausbildung zu pharmazeutisch-technischen Assistenten
 ## Abschnitt 4: Grundsätze und Systematik der Notenbildung
 
 ### § 15a — Benotung
+
+Die im ersten und zweiten Prüfungsabschnitt der staatlichen Prüfung erbrachten Leistungen werden wie folgt benotet:
+
+| Berechneter Zahlenwert | Note in Worten (Zahlenwert) | Notendefinition |
+| --- | --- | --- |
+| 1,00 bis 1,49 | sehr gut (1) | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 1,50 bis 2,49 | gut (2) | eine Leistung, die den Anforderungen voll entspricht |
+| 2,50 bis 3,49 | befriedigend (3) | eine Leistung, die im Allgemeinen den Anforderungen entspricht |
+| 3,50 bis 4,49 | ausreichend (4) | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 4,50 bis 5,49 | mangelhaft (5) | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden können |
+| 5,50 bis 6,00 | ungenügend (6) | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden können |
 
 ### § 15b — Vornoten
 
@@ -215,6 +240,8 @@ Ausbildung zu pharmazeutisch-technischen Assistenten
 2. der Durchschnittsnote aus den einzelnen Prüfungsnoten der mündlichen Prüfungen des ersten Prüfungsabschnitts und
 
 3. der Prüfungsnote des zweiten Prüfungsabschnitts.
+
+Die Durchschnittsnote nach Satz 1 Nummer 2 sowie die Gesamtnote der staatlichen Prüfung werden als das arithmetische Mittel gebildet. Die Berechnung der Noten nach Satz 2 erfolgt jeweils auf zwei Stellen nach dem Komma ohne Rundung. Den berechneten Zahlenwerten nach Satz 3 sind die entsprechenden Noten nach § 15a zuzuordnen.
 
 (3) (weggefallen)
 
@@ -286,6 +313,17 @@ Ausbildung zu pharmazeutisch-technischen Assistenten
 
 (2) Hinsichtlich § 1 Absatz 2 der Ausbildungs- und Prüfungsverordnung für pharmazeutisch-technische Assistentinnen und pharmazeutisch-technische Assistenten in der bis zum 31. Dezember 2022 geltenden Fassung gilt, dass Lehrformate, die selbstgesteuertes Lernen oder E-Learning beinhalten, zielgerichtet bei der Konzeption des theoretischen und praktischen Unterrichts in einem angemessenen Umfang berücksichtigt werden können. Die Teilnahme an Lehrformaten nach Satz 1 ist von den Schülerinnen und Schülern gegenüber der Schule nachzuweisen. Das Nähere regeln die Länder.
 
+(3) Hinsichtlich der Benotung nach § 6 der Ausbildungs- und Prüfungsverordnung für pharmazeutisch-technische Assistentinnen und pharmazeutisch-technische Assistenten in der bis zum 31. Dezember 2022 geltenden Fassung gilt, dass, wenn die Prüfung nach dem 30. September 2023 durchgeführt wird, die schriftlichen Aufsichtsarbeiten und die Leistungen in den mündlichen und praktischen Prüfungen des ersten Prüfungsabschnitts sowie der zweite Prüfungsabschnitt wie folgt benotet werden:
+
+| Berechneter Zahlenwert | Note in Worten (Zahlenwert) | Notendefinition |
+| --- | --- | --- |
+| 1,00 bis 1,49 | sehr gut (1) | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 1,50 bis 2,49 | gut (2) | eine Leistung, die den Anforderungen voll entspricht |
+| 2,50 bis 3,49 | befriedigend (3) | eine Leistung, die im Allgemeinen den Anforderungen entspricht |
+| 3,50 bis 4,49 | ausreichend (4) | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 4,50 bis 5,49 | mangelhaft (5) | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden können |
+| 5,50 bis 6,00 | ungenügend (6) | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden können |
+
 Satz 1 gilt für die Bildung der Prüfungsnoten in den einzelnen Teilen des erstens Prüfungsabschnitts entsprechend.
 
 (4) Hinsichtlich der Prüfung nach § 12 der Ausbildungs- und Prüfungsverordnung für pharmazeutisch-technische Assistentinnen und pharmazeutisch-technische Assistenten in der bis zum 31. Dezember 2022 geltenden Fassung gilt, dass, wenn die Prüfung nach dem 30. September 2023 durchgeführt wird, jede einzelne Aufsichtsarbeit von zwei Fachprüferinnen oder Fachprüfern benotet wird. Aus den Noten der Fachprüferinnen und Fachprüfer bildet die oder der Vorsitzende des Prüfungsausschusses als das arithmetische Mittel den berechneten Zahlenwert für die einzelne Aufsichtsarbeit und anschließend aus den berechneten Zahlenwerten der vier Aufsichtsarbeiten die Prüfungsnote für den schriftlichen Teil der Prüfung als das arithmetische Mittel. Die Berechnung erfolgt auf zwei Stellen nach dem Komma ohne Rundung. Dem berechneten Zahlenwert für die Prüfungsnote ist die entsprechende Note nach Absatz 3 für den schriftlichen Teil der Prüfung zuzuordnen.
@@ -310,27 +348,261 @@ Der Bundesrat hat zugestimmt.
 
 ### Anlage 1 — (zu § 1 Absatz 2 Satz 1 und 3 und Absatz 4 Satz 1)
 
-1. Grundlagen des Gesundheitswesens, pharmazeutische Berufs- und Gesetzeskunde Die Schülerinnen und Schüler sind insbesondere zu befähigen, a)die grundlegenden Strukturen und die wichtigsten Institutionen und Organisationen des deutschen Gesundheitswesens sowie die Leistungen der gesetzlichen Krankenversicherung und die Bedeutung des Wirtschaftlichkeitsgebots zu verstehen,b)die zentrale Rolle der Apotheken für die Sicherstellung einer ordnungsgemäßen und wirtschaftlichen Arzneimittelversorgung der Bevölkerung sowie die ordnungspolitischen Rahmenbedingungen des Apothekenwesens zu verstehen,c)den Unterschied zwischen pharmazeutischem und dem übrigen Apothekenpersonal und die unterschiedlichen Aufgaben und Einsatzbereiche zu kennen,d)die Aufgaben und Befugnisse der pharmazeutisch-technischen Assistentinnen und des pharmazeutisch-technischen Assistenten gemäß den rechtlichen Vorgaben und betrieblichen Anweisungen zu kennen und entsprechend zu handeln,e)sich der Risiken, die sich aus Fehlern bei der Arzneimittelversorgung ergeben können, und der sich daraus ergebenden besonderen Sorgfaltspflicht des Apothekenpersonals bewusst zu sein,f)die Fachterminologie anzuwenden und ärztliche Rezepturanweisungen und sonstige fachliche Informationen zu verstehen,g)die Vorschriften des Apotheken-, Arzneimittel-, Betäubungsmittel- und Medizinprodukterechts, die relevant sind für pharmazeutisch-technische Assistentinnen und pharmazeutisch-technische Assistenten, anzuwenden, insbesondere die Vorschriften der Apothekenbetriebsordnung, der Arzneimittelverschreibungsverordnung und der Betäubungsmittelverschreibungsverordnung,h)die sozialrechtlichen Vorschriften und Vereinbarungen zur Verordnung, Abgabe und Abrechnung von Arzneimitteln sowie von Medizinprodukten und Hilfsmitteln anzuwenden undi)sich der besonderen Schweigepflicht, die für das Apothekenpersonal gilt, und der Konsequenzen bei Verletzung dieser Schweigepflicht bewusst zu sein. die grundlegenden Strukturen und die wichtigsten Institutionen und Organisationen des deutschen Gesundheitswesens sowie die Leistungen der gesetzlichen Krankenversicherung und die Bedeutung des Wirtschaftlichkeitsgebots zu verstehen, die zentrale Rolle der Apotheken für die Sicherstellung einer ordnungsgemäßen und wirtschaftlichen Arzneimittelversorgung der Bevölkerung sowie die ordnungspolitischen Rahmenbedingungen des Apothekenwesens zu verstehen, den Unterschied zwischen pharmazeutischem und dem übrigen Apothekenpersonal und die unterschiedlichen Aufgaben und Einsatzbereiche zu kennen, die Aufgaben und Befugnisse der pharmazeutisch-technischen Assistentinnen und des pharmazeutisch-technischen Assistenten gemäß den rechtlichen Vorgaben und betrieblichen Anweisungen zu kennen und entsprechend zu handeln, sich der Risiken, die sich aus Fehlern bei der Arzneimittelversorgung ergeben können, und der sich daraus ergebenden besonderen Sorgfaltspflicht des Apothekenpersonals bewusst zu sein, die Fachterminologie anzuwenden und ärztliche Rezepturanweisungen und sonstige fachliche Informationen zu verstehen, die Vorschriften des Apotheken-, Arzneimittel-, Betäubungsmittel- und Medizinprodukterechts, die relevant sind für pharmazeutisch-technische Assistentinnen und pharmazeutisch-technische Assistenten, anzuwenden, insbesondere die Vorschriften der Apothekenbetriebsordnung, der Arzneimittelverschreibungsverordnung und der Betäubungsmittelverschreibungsverordnung, die sozialrechtlichen Vorschriften und Vereinbarungen zur Verordnung, Abgabe und Abrechnung von Arzneimitteln sowie von Medizinprodukten und Hilfsmitteln anzuwenden und sich der besonderen Schweigepflicht, die für das Apothekenpersonal gilt, und der Konsequenzen bei Verletzung dieser Schweigepflicht bewusst zu sein.
+(Fundstelle: BGBl. I 2020, 86 – 90; bzgl. der einzelnen Änderungen vgl. Fußnoten)
 
-2. Herstellung von Arzneimitteln (Galenik, galenische Übungen) Die Schülerinnen und Schüler sind insbesondere zu befähigen, a)die Hygienevorschriften sowie Arbeits- und Gesundheitsschutzvorschriften bei der Herstellung von Arzneimitteln einzuhalten,b)die erforderlichen theoretischen Grundlagen der Galenik, einschließlich der Herstellung steriler Arzneimittel, zu verstehen,c)den Unterschied zwischen Rezeptur- und Defekturarzneimitteln zu verstehen und die unterschiedlichen rechtlichen Anforderungen anzuwenden,d)Arzneimittel in den in § 4 Absatz 7 der Apothekenbetriebsordnung genannten Darreichungsformen gemäß ärztlicher Anweisung nach den anerkannten pharmazeutischen Regeln herzustellen, einschließlich der Kennzeichnung,e)die für die Herstellungsvorgänge benötigten Geräte zu bedienen,f)die bei der Arzneimittelherstellung erforderlichen Kontrollen und Vorsichtsmaßnahmen durchzuführen,g)die Anforderungen an die Herstellung steriler Arzneimittel, einschließlich parenteral anzuwendender Arzneimittel, zu beachten und die erforderlichen Techniken anzuwenden,h)die den pharmazeutisch-technischen Assistentinnen und pharmazeutisch-technischen Assistenten bei der Dokumentation der Arzneimittelherstellung obliegenden Aufgaben auszuführen undi)das patientenindividuelle Stellen und Verblistern durchzuführen. die Hygienevorschriften sowie Arbeits- und Gesundheitsschutzvorschriften bei der Herstellung von Arzneimitteln einzuhalten, die erforderlichen theoretischen Grundlagen der Galenik, einschließlich der Herstellung steriler Arzneimittel, zu verstehen, den Unterschied zwischen Rezeptur- und Defekturarzneimitteln zu verstehen und die unterschiedlichen rechtlichen Anforderungen anzuwenden, Arzneimittel in den in § 4 Absatz 7 der Apothekenbetriebsordnung genannten Darreichungsformen gemäß ärztlicher Anweisung nach den anerkannten pharmazeutischen Regeln herzustellen, einschließlich der Kennzeichnung, die für die Herstellungsvorgänge benötigten Geräte zu bedienen, die bei der Arzneimittelherstellung erforderlichen Kontrollen und Vorsichtsmaßnahmen durchzuführen, die Anforderungen an die Herstellung steriler Arzneimittel, einschließlich parenteral anzuwendender Arzneimittel, zu beachten und die erforderlichen Techniken anzuwenden, die den pharmazeutisch-technischen Assistentinnen und pharmazeutisch-technischen Assistenten bei der Dokumentation der Arzneimittelherstellung obliegenden Aufgaben auszuführen und das patientenindividuelle Stellen und Verblistern durchzuführen.
+Teil A
 
-3. Prüfung von Arzneimitteln und Ausgangsstoffen (allgemeine und pharmazeutische Chemie, chemisch-pharmazeutische Übungen) Die Schülerinnen und Schüler sind insbesondere zu befähigen, a)die erforderlichen theoretischen Grundlagen der anorganischen und organischen Chemie sowie der pharmazeutischen Analytik zu verstehen,b)die in der Apotheke zur Anwendung kommenden analytischen Methoden anzuwenden und Ausgangsstoffe und Arzneimittel nach den anerkannten pharmazeutischen Regeln zu prüfen, insbesondere die Identität festzustellen,c)die für die Prüfungen benötigten Stamm-, Reagenz- und Maßlösungen herzustellen,d)die für die Prüfungen benötigten Geräte zu bedienen,e)die bei den Prüfungen erforderlichen Kontrollen und Vorsichtsmaßnahmen durchzuführen,f)während der Prüfungen auftretende Unregelmäßigkeiten zu erkennen und bei der Auswertung mögliche Störungen und Fehlerquellen zu berücksichtigen undg)die den pharmazeutisch-technischen Assistentinnen und pharmazeutisch-technischen Assistenten bei der Dokumentation der durchgeführten Prüfungen obliegenden Aufgaben durchzuführen. die erforderlichen theoretischen Grundlagen der anorganischen und organischen Chemie sowie der pharmazeutischen Analytik zu verstehen, die in der Apotheke zur Anwendung kommenden analytischen Methoden anzuwenden und Ausgangsstoffe und Arzneimittel nach den anerkannten pharmazeutischen Regeln zu prüfen, insbesondere die Identität festzustellen, die für die Prüfungen benötigten Stamm-, Reagenz- und Maßlösungen herzustellen, die für die Prüfungen benötigten Geräte zu bedienen, die bei den Prüfungen erforderlichen Kontrollen und Vorsichtsmaßnahmen durchzuführen, während der Prüfungen auftretende Unregelmäßigkeiten zu erkennen und bei der Auswertung mögliche Störungen und Fehlerquellen zu berücksichtigen und die den pharmazeutisch-technischen Assistentinnen und pharmazeutisch-technischen Assistenten bei der Dokumentation der durchgeführten Prüfungen obliegenden Aufgaben durchzuführen.
+Stundenumfang des theoretischen und praktischen Unterrichts in der schulischen Ausbildung
 
-4. Botanik, Drogenkunde und Phytopharmaka Die Schülerinnen und Schüler sind insbesondere zu befähigen, a)die erforderlichen theoretischen Grundlagen der Botanik und Drogenkunde zu verstehen,b)die gebräuchlichen Arzneidrogen sicher zu identifizieren und nach anerkannten pharmazeutischen Regeln zu prüfen,c)die medizinische Verwendung und die hierfür maßgeblichen Inhaltsstoffe der gebräuchlichen Arzneidrogen sowie deren Zubereitungen und Darreichungs- und Anwendungsformen zu kennen und hierüber zu informieren und zu beraten,d)die gebräuchlichen Handelspräparate zu kennen und Empfehlungen zur Anwendung von Phytopharmaka im Rahmen der Selbstmedikation abzugeben,e)den therapeutischen Stellenwert und die Limitationen der Phytopharmaka jeweils in Abhängigkeit von ihrem Zulassungsstatus und der verfügbaren Evidenz zu beurteilen,f)mögliche Risiken von Phytopharmaka darzustellen und entsprechende Hinweise bei der Abgabe zu geben undg)die Phytopharmaka von anderen Arzneimitteln der besonderen Therapierichtungen abzugrenzen. die erforderlichen theoretischen Grundlagen der Botanik und Drogenkunde zu verstehen, die gebräuchlichen Arzneidrogen sicher zu identifizieren und nach anerkannten pharmazeutischen Regeln zu prüfen, die medizinische Verwendung und die hierfür maßgeblichen Inhaltsstoffe der gebräuchlichen Arzneidrogen sowie deren Zubereitungen und Darreichungs- und Anwendungsformen zu kennen und hierüber zu informieren und zu beraten, die gebräuchlichen Handelspräparate zu kennen und Empfehlungen zur Anwendung von Phytopharmaka im Rahmen der Selbstmedikation abzugeben, den therapeutischen Stellenwert und die Limitationen der Phytopharmaka jeweils in Abhängigkeit von ihrem Zulassungsstatus und der verfügbaren Evidenz zu beurteilen, mögliche Risiken von Phytopharmaka darzustellen und entsprechende Hinweise bei der Abgabe zu geben und die Phytopharmaka von anderen Arzneimitteln der besonderen Therapierichtungen abzugrenzen.
+| Fach | Umfang in Stunden |  |
+| --- | --- | --- |
+| 1. | Grundlagen des Gesundheitswesens, pharmazeutische Berufs- und Gesetzeskunde | 120 |
+| 2. | Galenik | 160 |
+| 3. | Galenische Übungen | 480 |
+| 4. | Allgemeine und pharmazeutische Chemie | 160 |
+| 5. | Chemisch-pharmazeutische Übungen | 280 |
+| 6. | Botanik, Drogenkunde und Phytopharmaka | 120 |
+| 7. | Übungen zur Drogenkunde | 80 |
+| 8. | Fachbezogene Mathematik | 80 |
+| 9. | Gefahrstoff- und Umweltschutzkunde | 60 |
+| 10. | Arzneimittelkunde, einschließlich Information und Beratung sowie Nutzung digitaler Technologien | 320 |
+| 11. | Medizinproduktekunde, einschließlich Information und Beratung sowie Nutzung digitaler Technologien | 60 |
+| 12. | Übungen zur Abgabe und Beratung sowie Nutzung digitaler Technologien | 200 |
+| 13. | Ernährungskunde und Diätetik | 40 |
+| 14. | Körperpflegekunde | 40 |
+| 15. | Apothekenpraxis, einschließlich Qualitätsmanagement und Nutzung digitaler Technologien | 160 |
+| 16. | Verfügungsstunden für ergänzende Lehrangebote der Schule | 240 |
+| insgesamt | 2 600 |  |
 
-5. Fachbezogene Mathematik Die Schülerinnen und Schüler sind insbesondere zu befähigen, a)die erforderlichen theoretischen Grundlagen der fachbezogenen Mathematik, insbesondere der Arithmetik und der Stöchiometrie, zu verstehen,b)insbesondere die Dreisatz- und Prozentrechnung sowie die Berechnung von Mischungen durchzuführen und auf die in den Apotheken auftretenden Fragestellungen anzuwenden,c)die für die Herstellungsansätze erforderlichen Berechnungen auszuführen,d)die für die Auswertung der Prüfungen gegebenenfalls erforderlichen Berechnungen auszuführen,e)die Preise für die hergestellten Arzneimittel zu berechnen undf)die Preise für Fertigarzneimittel und Medizinprodukte zu berechnen. die erforderlichen theoretischen Grundlagen der fachbezogenen Mathematik, insbesondere der Arithmetik und der Stöchiometrie, zu verstehen, insbesondere die Dreisatz- und Prozentrechnung sowie die Berechnung von Mischungen durchzuführen und auf die in den Apotheken auftretenden Fragestellungen anzuwenden, die für die Herstellungsansätze erforderlichen Berechnungen auszuführen, die für die Auswertung der Prüfungen gegebenenfalls erforderlichen Berechnungen auszuführen, die Preise für die hergestellten Arzneimittel zu berechnen und die Preise für Fertigarzneimittel und Medizinprodukte zu berechnen.
+Teil B
 
-6. Gefahrstoff- und Umweltschutzkunde Die Schülerinnen und Schüler sind insbesondere zu befähigen, a)die grundlegenden Vorschriften zum Erwerb, zur Lagerung und zur Abgabe der Gefahrstoffe anzuwenden sowie Gefahrstoffe zu kennzeichnen,b)die grundlegenden Vorschriften zum Umgang mit Gefahrstoffen unter Berücksichtigung des Arbeitsschutzes anzuwenden,c)Informationsquellen zu den gefährlichen Eigenschaften von Stoffen und erforderlichen Sicherheitsmaßnahmen zu nutzen,d)bei der Abgabe von Gefahrstoffen einen möglichen Missbrauch zu erkennen und diesem entgegenzuwirken unde)die ordnungsgemäße Entsorgung von Arzneimitteln und Stoffen durchzuführen sowie hierzu zu informieren und zu beraten. die grundlegenden Vorschriften zum Erwerb, zur Lagerung und zur Abgabe der Gefahrstoffe anzuwenden sowie Gefahrstoffe zu kennzeichnen, die grundlegenden Vorschriften zum Umgang mit Gefahrstoffen unter Berücksichtigung des Arbeitsschutzes anzuwenden, Informationsquellen zu den gefährlichen Eigenschaften von Stoffen und erforderlichen Sicherheitsmaßnahmen zu nutzen, bei der Abgabe von Gefahrstoffen einen möglichen Missbrauch zu erkennen und diesem entgegenzuwirken und die ordnungsgemäße Entsorgung von Arzneimitteln und Stoffen durchzuführen sowie hierzu zu informieren und zu beraten.
+In der schulischen Ausbildung zu vermittelnde Kenntnisse und Handlungskompetenzen
 
-7. Arzneimittelkunde, Medizinproduktekunde, einschließlich Information und Beratung sowie Nutzung digitaler Technologien; Übungen zur Abgabe und Beratung sowie Nutzung digitaler Technologien Die Schülerinnen und Schüler sind insbesondere zu befähigen, a)die für das Verständnis der Arzneimittelwirkungen erforderlichen theoretischen Grundlagen der Anatomie, Physiologie und Pathophysiologie zu verstehen,b)die wichtigsten Arzneimittelgruppen und Arzneistoffe zu kennen sowie deren Wirkungen und mögliche Risiken zu verstehen sowie hierzu zu informieren und zu beraten,c)die für Apotheken relevanten Medizinprodukte und Produktgruppen des Hilfsmittelverzeichnisses nach § 139 des Fünften Buches Sozialgesetzbuch zu kennen,d)Verschreibungen für Arzneimittel und Medizinprodukte auf formale Korrektheit, Erstattungsfähigkeit, Zulässigkeit oder Notwendigkeit einer Substitution auf der Grundlage sozialrechtlicher Vorgaben und auf Irrtümer oder sonstige klärungsbedürftige Bedenken zu überprüfen und gegebenenfalls entsprechende Maßnahmen durchzuführen,e)bei der Abgabe über die Anwendung der Arzneimittel oder Medizinprodukte, über deren Aufbewahrung sowie über etwaige Risiken und Vorsichtsmaßnahmen zu informieren und zu beraten,f)die Arzneimittel mit besonderem Missbrauchs- oder Abhängigkeitspotential zu kennen und geeignete Hinweise zu geben, um einem Missbrauch oder einer Abhängigkeit entgegenzuwirken,g)geeignete Kommunikationsstrategien und Fragetechniken anzuwenden, um insbesondere einen etwaigen weiteren Beratungsbedarf festzustellen oder Hinweise auf aufgetretene arzneimittel- oder medizinproduktebezogene Probleme zu erhalten, die Therapietreue zu fördern und besondere Gesprächssituationen, insbesondere mit Menschen mit psychischen, geistigen oder Sinnesbeeinträchtigungen, zu bewältigen,h)digitale Technologien zu nutzen,i)Hinweise auf aufgetretene arzneimittel- oder medizinproduktebezogene Probleme entgegenzunehmen, zu dokumentieren und Maßnahmen einzuleiten,j)bei Maßnahmen zur Verbesserung der Arzneimitteltherapiesicherheit unterstützend mitzuwirken,k)die Eignung der im Rahmen der Selbstmedikation nachgefragten Arzneimittel für den vorgesehenen therapeutischen Zweck zu beurteilen und gegebenenfalls ein geeigneteres Präparat zu empfehlen,l)die Grenzen der Selbstmedikation zu erkennen und gegebenenfalls einen Arztbesuch zu empfehlen undm)arzneimitteltherapiebegleitende Maßnahmen zur Förderung des Gesundheitszustandes zu empfehlen. die für das Verständnis der Arzneimittelwirkungen erforderlichen theoretischen Grundlagen der Anatomie, Physiologie und Pathophysiologie zu verstehen, die wichtigsten Arzneimittelgruppen und Arzneistoffe zu kennen sowie deren Wirkungen und mögliche Risiken zu verstehen sowie hierzu zu informieren und zu beraten, die für Apotheken relevanten Medizinprodukte und Produktgruppen des Hilfsmittelverzeichnisses nach § 139 des Fünften Buches Sozialgesetzbuch zu kennen, Verschreibungen für Arzneimittel und Medizinprodukte auf formale Korrektheit, Erstattungsfähigkeit, Zulässigkeit oder Notwendigkeit einer Substitution auf der Grundlage sozialrechtlicher Vorgaben und auf Irrtümer oder sonstige klärungsbedürftige Bedenken zu überprüfen und gegebenenfalls entsprechende Maßnahmen durchzuführen, bei der Abgabe über die Anwendung der Arzneimittel oder Medizinprodukte, über deren Aufbewahrung sowie über etwaige Risiken und Vorsichtsmaßnahmen zu informieren und zu beraten, die Arzneimittel mit besonderem Missbrauchs- oder Abhängigkeitspotential zu kennen und geeignete Hinweise zu geben, um einem Missbrauch oder einer Abhängigkeit entgegenzuwirken, geeignete Kommunikationsstrategien und Fragetechniken anzuwenden, um insbesondere einen etwaigen weiteren Beratungsbedarf festzustellen oder Hinweise auf aufgetretene arzneimittel- oder medizinproduktebezogene Probleme zu erhalten, die Therapietreue zu fördern und besondere Gesprächssituationen, insbesondere mit Menschen mit psychischen, geistigen oder Sinnesbeeinträchtigungen, zu bewältigen, digitale Technologien zu nutzen, Hinweise auf aufgetretene arzneimittel- oder medizinproduktebezogene Probleme entgegenzunehmen, zu dokumentieren und Maßnahmen einzuleiten, bei Maßnahmen zur Verbesserung der Arzneimitteltherapiesicherheit unterstützend mitzuwirken, die Eignung der im Rahmen der Selbstmedikation nachgefragten Arzneimittel für den vorgesehenen therapeutischen Zweck zu beurteilen und gegebenenfalls ein geeigneteres Präparat zu empfehlen, die Grenzen der Selbstmedikation zu erkennen und gegebenenfalls einen Arztbesuch zu empfehlen und arzneimitteltherapiebegleitende Maßnahmen zur Förderung des Gesundheitszustandes zu empfehlen.
+1. Grundlagen des Gesundheitswesens, pharmazeutische Berufs- und Gesetzeskunde
 
-8. Ernährungskunde und Diätetik Die Schülerinnen und Schüler sind insbesondere zu befähigen, a)die Nahrungsbestandteile und deren physiologische Bedeutung, die grundlegenden Stoffwechselprozesse sowie die Ausprägungen und Folgen von Fehlernährung und Ernährungsstörungen zu verstehen,b)die wichtigsten Genussmittel und deren Missbrauchs- und Schädigungspotential zu kennen,c)die rechtliche Abgrenzung von Nahrungsergänzungsmitteln, diätetischen Lebensmitteln und Arzneimitteln zu kennen,d)allgemeingültige Empfehlungen für eine bedarfsgerechte und gesunde Ernährung abzugeben,e)die besonderen Anforderungen an die Ernährung bei bestimmten Erkrankungen, Altersgruppen oder physiologischen Zuständen zu verstehen sowie hierzu zu informieren und zu beraten undf)geeignete diätetische Maßnahmen und Produkte zu empfehlen. die Nahrungsbestandteile und deren physiologische Bedeutung, die grundlegenden Stoffwechselprozesse sowie die Ausprägungen und Folgen von Fehlernährung und Ernährungsstörungen zu verstehen, die wichtigsten Genussmittel und deren Missbrauchs- und Schädigungspotential zu kennen, die rechtliche Abgrenzung von Nahrungsergänzungsmitteln, diätetischen Lebensmitteln und Arzneimitteln zu kennen, allgemeingültige Empfehlungen für eine bedarfsgerechte und gesunde Ernährung abzugeben, die besonderen Anforderungen an die Ernährung bei bestimmten Erkrankungen, Altersgruppen oder physiologischen Zuständen zu verstehen sowie hierzu zu informieren und zu beraten und geeignete diätetische Maßnahmen und Produkte zu empfehlen.
+Die Schülerinnen und Schüler sind insbesondere zu befähigen,
 
-9. Körperpflegekunde Die Schülerinnen und Schüler sind insbesondere zu befähigen, a)die verschiedenen Maßnahmen der Körperpflege und deren medizinische und soziale Bedeutung sowie die apothekenüblichen Produkte zur Körperpflege zu kennen,b)die Anatomie und die physiologischen Funktionen der Haut und mögliche Schädigungen durch Erkrankungen, Umwelteinflüsse oder unsachgemäße Pflege zu verstehen,c)die verschiedenen Hauttypen und deren Pflegebedarf zu unterscheiden,d)die besonderen Anforderungen an die Hautpflege bei bestimmten Erkrankungen zu verstehen sowie hierzu zu informieren und zu beraten unde)über die Körperpflege zu beraten und geeignete Produkte zu empfehlen. die verschiedenen Maßnahmen der Körperpflege und deren medizinische und soziale Bedeutung sowie die apothekenüblichen Produkte zur Körperpflege zu kennen, die Anatomie und die physiologischen Funktionen der Haut und mögliche Schädigungen durch Erkrankungen, Umwelteinflüsse oder unsachgemäße Pflege zu verstehen, die verschiedenen Hauttypen und deren Pflegebedarf zu unterscheiden, die besonderen Anforderungen an die Hautpflege bei bestimmten Erkrankungen zu verstehen sowie hierzu zu informieren und zu beraten und über die Körperpflege zu beraten und geeignete Produkte zu empfehlen.
+a) die grundlegenden Strukturen und die wichtigsten Institutionen und Organisationen des deutschen Gesundheitswesens sowie die Leistungen der gesetzlichen Krankenversicherung und die Bedeutung des Wirtschaftlichkeitsgebots zu verstehen,
 
-10. Apothekenpraxis, einschließlich Qualitätsmanagement und Nutzung digitaler Technologien Die Schülerinnen und Schüler sind insbesondere zu befähigen, a)die normativen Grundlagen von Qualitätsmanagementsystemen zu verstehen,b)die Philosophie, die Struktur und die Elemente des Qualitätsmanagements auf den Apothekenbetrieb zu übertragen,c)am Betrieb und an der Weiterentwicklung des Qualitätsmanagementsystems mitzuwirken,d)die übliche digitale Ausstattung einschließlich digitaler Anwendungen der Apotheken, insbesondere zur Warenbewirtschaftung, zur Rezeptbearbeitung, zur Arzneimittelverifikation, zur Dokumentation und zur Anbindung an die Telematik-Infrastruktur, anzuwenden,e)die digitalen Technologien zur Unterstützung der Prüfung der Verschreibungen und der Information und Beratung zu nutzen,f)die digitalen Anwendungen zur Weiterentwicklung der Versorgung zu kennen, insbesondere den elektronischen Medikationsplan und die elektronische Verschreibung,g)die Kriterien und Modalitäten der stichprobenweisen Prüfung der nicht in der Apotheke hergestellten Fertigarzneimittel zu kennen und diese Prüfungen durchzuführen und zu dokumentieren,h)sich von der Authentizität und Unversehrtheit der Arzneimittel durch Überprüfung der vorgeschriebenen Sicherheitsmerkmale bei der Abgabe an die Empfängerin oder den Empfänger zu vergewissern,i)die den pharmazeutisch-technischen Assistentinnen und pharmazeutisch-technischen Assistenten bei der Dokumentation obliegenden Aufgaben auszuführen undj)einfache Messungen und Bestimmungen physiologischer Parameter als apothekenübliche Dienstleistungen durchzuführen und zu weiteren die gesundheitliche Versorgung betreffenden Fragen zu informieren und zu beraten. die normativen Grundlagen von Qualitätsmanagementsystemen zu verstehen, die Philosophie, die Struktur und die Elemente des Qualitätsmanagements auf den Apothekenbetrieb zu übertragen, am Betrieb und an der Weiterentwicklung des Qualitätsmanagementsystems mitzuwirken, die übliche digitale Ausstattung einschließlich digitaler Anwendungen der Apotheken, insbesondere zur Warenbewirtschaftung, zur Rezeptbearbeitung, zur Arzneimittelverifikation, zur Dokumentation und zur Anbindung an die Telematik-Infrastruktur, anzuwenden, die digitalen Technologien zur Unterstützung der Prüfung der Verschreibungen und der Information und Beratung zu nutzen, die digitalen Anwendungen zur Weiterentwicklung der Versorgung zu kennen, insbesondere den elektronischen Medikationsplan und die elektronische Verschreibung, die Kriterien und Modalitäten der stichprobenweisen Prüfung der nicht in der Apotheke hergestellten Fertigarzneimittel zu kennen und diese Prüfungen durchzuführen und zu dokumentieren, sich von der Authentizität und Unversehrtheit der Arzneimittel durch Überprüfung der vorgeschriebenen Sicherheitsmerkmale bei der Abgabe an die Empfängerin oder den Empfänger zu vergewissern, die den pharmazeutisch-technischen Assistentinnen und pharmazeutisch-technischen Assistenten bei der Dokumentation obliegenden Aufgaben auszuführen und einfache Messungen und Bestimmungen physiologischer Parameter als apothekenübliche Dienstleistungen durchzuführen und zu weiteren die gesundheitliche Versorgung betreffenden Fragen zu informieren und zu beraten.
+b) die zentrale Rolle der Apotheken für die Sicherstellung einer ordnungsgemäßen und wirtschaftlichen Arzneimittelversorgung der Bevölkerung sowie die ordnungspolitischen Rahmenbedingungen des Apothekenwesens zu verstehen,
 
-11. Personale und soziale Kompetenzen Die Schülerinnen und Schüler sind insbesondere zu befähigen, a)die für die Ausbildung und die Berufstätigkeit erforderlichen Lernkompetenzen sowie die Fähigkeiten zum Wissenstransfer und zur Selbstreflexion zu entwickeln,b)ihre persönliche und fachliche Weiterentwicklung als notwendig anzuerkennen und lebenslanges Lernen als Teil der eigenen beruflichen Biographie zu verstehen,c)ein professionelles, ethisch fundiertes berufliches Selbstverständnis zu entwickeln, das der Bedeutung ihrer zukünftigen Tätigkeit angemessen ist,d)die konkrete Situation der Kundinnen und Kunden in der Apotheke, insbesondere deren Selbständigkeit und Selbstbestimmung sowie kulturellen und religiösen Hintergrund, in ihr Handeln einzubeziehen,e)die Patientenrechte zu beachten,f)die besonderen Belange von Kundinnen und Kunden mit Behinderung zu berücksichtigen undg)die vermittelten methodischen, sozialen und kommunikativen Kompetenzen anzuwenden. die für die Ausbildung und die Berufstätigkeit erforderlichen Lernkompetenzen sowie die Fähigkeiten zum Wissenstransfer und zur Selbstreflexion zu entwickeln, ihre persönliche und fachliche Weiterentwicklung als notwendig anzuerkennen und lebenslanges Lernen als Teil der eigenen beruflichen Biographie zu verstehen, ein professionelles, ethisch fundiertes berufliches Selbstverständnis zu entwickeln, das der Bedeutung ihrer zukünftigen Tätigkeit angemessen ist, die konkrete Situation der Kundinnen und Kunden in der Apotheke, insbesondere deren Selbständigkeit und Selbstbestimmung sowie kulturellen und religiösen Hintergrund, in ihr Handeln einzubeziehen, die Patientenrechte zu beachten, die besonderen Belange von Kundinnen und Kunden mit Behinderung zu berücksichtigen und die vermittelten methodischen, sozialen und kommunikativen Kompetenzen anzuwenden.
+c) den Unterschied zwischen pharmazeutischem und dem übrigen Apothekenpersonal und die unterschiedlichen Aufgaben und Einsatzbereiche zu kennen,
+
+d) die Aufgaben und Befugnisse der pharmazeutisch-technischen Assistentinnen und des pharmazeutisch-technischen Assistenten gemäß den rechtlichen Vorgaben und betrieblichen Anweisungen zu kennen und entsprechend zu handeln,
+
+e) sich der Risiken, die sich aus Fehlern bei der Arzneimittelversorgung ergeben können, und der sich daraus ergebenden besonderen Sorgfaltspflicht des Apothekenpersonals bewusst zu sein,
+
+f) die Fachterminologie anzuwenden und ärztliche Rezepturanweisungen und sonstige fachliche Informationen zu verstehen,
+
+g) die Vorschriften des Apotheken-, Arzneimittel-, Betäubungsmittel- und Medizinprodukterechts, die relevant sind für pharmazeutisch-technische Assistentinnen und pharmazeutisch-technische Assistenten, anzuwenden, insbesondere die Vorschriften der Apothekenbetriebsordnung, der Arzneimittelverschreibungsverordnung und der Betäubungsmittelverschreibungsverordnung,
+
+h) die sozialrechtlichen Vorschriften und Vereinbarungen zur Verordnung, Abgabe und Abrechnung von Arzneimitteln sowie von Medizinprodukten und Hilfsmitteln anzuwenden und
+
+i) sich der besonderen Schweigepflicht, die für das Apothekenpersonal gilt, und der Konsequenzen bei Verletzung dieser Schweigepflicht bewusst zu sein.
+
+2. Herstellung von Arzneimitteln (Galenik, galenische Übungen)
+
+Die Schülerinnen und Schüler sind insbesondere zu befähigen,
+
+a) die Hygienevorschriften sowie Arbeits- und Gesundheitsschutzvorschriften bei der Herstellung von Arzneimitteln einzuhalten,
+
+b) die erforderlichen theoretischen Grundlagen der Galenik, einschließlich der Herstellung steriler Arzneimittel, zu verstehen,
+
+c) den Unterschied zwischen Rezeptur- und Defekturarzneimitteln zu verstehen und die unterschiedlichen rechtlichen Anforderungen anzuwenden,
+
+d) Arzneimittel in den folgenden Darreichungsformen gemäß ärztlicher Anweisung nach den anerkannten pharmazeutischen Regeln herzustellen, einschließlich der Kennzeichnung:
+
+aa) Lösungen, Emulsionen, Suspensionen,
+
+bb) Salben, Cremes, Gele, Pasten,
+
+cc) Kapseln, Pulver,
+
+dd) Drogenmischungen sowie
+
+ee) Zäpfchen und Ovula,
+
+e) die für die Herstellungsvorgänge benötigten Geräte zu bedienen,
+
+f) die bei der Arzneimittelherstellung erforderlichen Kontrollen und Vorsichtsmaßnahmen durchzuführen,
+
+g) die Anforderungen an die Herstellung steriler Arzneimittel, einschließlich parenteral anzuwendender Arzneimittel, zu beachten und die erforderlichen Techniken anzuwenden,
+
+h) die den pharmazeutisch-technischen Assistentinnen und pharmazeutisch-technischen Assistenten bei der Dokumentation der Arzneimittelherstellung obliegenden Aufgaben auszuführen und
+
+i) das patientenindividuelle Stellen und Verblistern durchzuführen.
+
+3. Prüfung von Arzneimitteln und Ausgangsstoffen (allgemeine und pharmazeutische Chemie, chemisch-pharmazeutische Übungen)
+
+Die Schülerinnen und Schüler sind insbesondere zu befähigen,
+
+a) die erforderlichen theoretischen Grundlagen der anorganischen und organischen Chemie sowie der pharmazeutischen Analytik zu verstehen,
+
+b) die in der Apotheke zur Anwendung kommenden analytischen Methoden anzuwenden und Ausgangsstoffe und Arzneimittel nach den anerkannten pharmazeutischen Regeln zu prüfen, insbesondere die Identität festzustellen,
+
+c) die für die Prüfungen benötigten Stamm-, Reagenz- und Maßlösungen herzustellen,
+
+d) die für die Prüfungen benötigten Geräte zu bedienen,
+
+e) die bei den Prüfungen erforderlichen Kontrollen und Vorsichtsmaßnahmen durchzuführen,
+
+f) während der Prüfungen auftretende Unregelmäßigkeiten zu erkennen und bei der Auswertung mögliche Störungen und Fehlerquellen zu berücksichtigen und
+
+g) die den pharmazeutisch-technischen Assistentinnen und pharmazeutisch-technischen Assistenten bei der Dokumentation der durchgeführten Prüfungen obliegenden Aufgaben durchzuführen.
+
+4. Botanik, Drogenkunde und Phytopharmaka
+
+Die Schülerinnen und Schüler sind insbesondere zu befähigen,
+
+a) die erforderlichen theoretischen Grundlagen der Botanik und Drogenkunde zu verstehen,
+
+b) die gebräuchlichen Arzneidrogen sicher zu identifizieren und nach anerkannten pharmazeutischen Regeln zu prüfen,
+
+c) die medizinische Verwendung und die hierfür maßgeblichen Inhaltsstoffe der gebräuchlichen Arzneidrogen sowie deren Zubereitungen und Darreichungs- und Anwendungsformen zu kennen und hierüber zu informieren und zu beraten,
+
+d) die gebräuchlichen Handelspräparate zu kennen und Empfehlungen zur Anwendung von Phytopharmaka im Rahmen der Selbstmedikation abzugeben,
+
+e) den therapeutischen Stellenwert und die Limitationen der Phytopharmaka jeweils in Abhängigkeit von ihrem Zulassungsstatus und der verfügbaren Evidenz zu beurteilen,
+
+f) mögliche Risiken von Phytopharmaka darzustellen und entsprechende Hinweise bei der Abgabe zu geben und
+
+g) die Phytopharmaka von anderen Arzneimitteln der besonderen Therapierichtungen abzugrenzen.
+
+5. Fachbezogene Mathematik
+
+Die Schülerinnen und Schüler sind insbesondere zu befähigen,
+
+a) die erforderlichen theoretischen Grundlagen der fachbezogenen Mathematik, insbesondere der Arithmetik und der Stöchiometrie, zu verstehen,
+
+b) insbesondere die Dreisatz- und Prozentrechnung sowie die Berechnung von Mischungen durchzuführen und auf die in den Apotheken auftretenden Fragestellungen anzuwenden,
+
+c) die für die Herstellungsansätze erforderlichen Berechnungen auszuführen,
+
+d) die für die Auswertung der Prüfungen gegebenenfalls erforderlichen Berechnungen auszuführen,
+
+e) die Preise für die hergestellten Arzneimittel zu berechnen und
+
+f) die Preise für Fertigarzneimittel und Medizinprodukte zu berechnen.
+
+6. Gefahrstoff- und Umweltschutzkunde
+
+Die Schülerinnen und Schüler sind insbesondere zu befähigen,
+
+a) die grundlegenden Vorschriften zum Erwerb, zur Lagerung und zur Abgabe der Gefahrstoffe anzuwenden sowie Gefahrstoffe zu kennzeichnen,
+
+b) die grundlegenden Vorschriften zum Umgang mit Gefahrstoffen unter Berücksichtigung des Arbeitsschutzes anzuwenden,
+
+c) Informationsquellen zu den gefährlichen Eigenschaften von Stoffen und erforderlichen Sicherheitsmaßnahmen zu nutzen,
+
+d) bei der Abgabe von Gefahrstoffen einen möglichen Missbrauch zu erkennen und diesem entgegenzuwirken und
+
+e) die ordnungsgemäße Entsorgung von Arzneimitteln und Stoffen durchzuführen sowie hierzu zu informieren und zu beraten.
+
+7. Arzneimittelkunde, Medizinproduktekunde, einschließlich Information und Beratung sowie Nutzung digitaler Technologien; Übungen zur Abgabe und Beratung sowie Nutzung digitaler Technologien
+
+Die Schülerinnen und Schüler sind insbesondere zu befähigen,
+
+a) die für das Verständnis der Arzneimittelwirkungen erforderlichen theoretischen Grundlagen der Anatomie, Physiologie und Pathophysiologie zu verstehen,
+
+b) die wichtigsten Arzneimittelgruppen und Arzneistoffe zu kennen sowie deren Wirkungen und mögliche Risiken zu verstehen sowie hierzu zu informieren und zu beraten,
+
+c) die für Apotheken relevanten Medizinprodukte und Produktgruppen des Hilfsmittelverzeichnisses nach § 139 des Fünften Buches Sozialgesetzbuch zu kennen,
+
+d) Verschreibungen für Arzneimittel und Medizinprodukte auf formale Korrektheit, Erstattungsfähigkeit, Zulässigkeit oder Notwendigkeit einer Substitution auf der Grundlage sozialrechtlicher Vorgaben und auf Irrtümer oder sonstige klärungsbedürftige Bedenken zu überprüfen und gegebenenfalls entsprechende Maßnahmen durchzuführen,
+
+e) bei der Abgabe über die Anwendung der Arzneimittel oder Medizinprodukte, über deren Aufbewahrung sowie über etwaige Risiken und Vorsichtsmaßnahmen zu informieren und zu beraten,
+
+f) die Arzneimittel mit besonderem Missbrauchs- oder Abhängigkeitspotential zu kennen und geeignete Hinweise zu geben, um einem Missbrauch oder einer Abhängigkeit entgegenzuwirken,
+
+g) geeignete Kommunikationsstrategien und Fragetechniken anzuwenden, um insbesondere einen etwaigen weiteren Beratungsbedarf festzustellen oder Hinweise auf aufgetretene arzneimittel- oder medizinproduktebezogene Probleme zu erhalten, die Therapietreue zu fördern und besondere Gesprächssituationen, insbesondere mit Menschen mit psychischen, geistigen oder Sinnesbeeinträchtigungen, zu bewältigen,
+
+h) digitale Technologien zu nutzen,
+
+i) Hinweise auf aufgetretene arzneimittel- oder medizinproduktebezogene Probleme entgegenzunehmen, zu dokumentieren und Maßnahmen einzuleiten,
+
+j) bei Maßnahmen zur Verbesserung der Arzneimitteltherapiesicherheit unterstützend mitzuwirken,
+
+k) die Eignung der im Rahmen der Selbstmedikation nachgefragten Arzneimittel für den vorgesehenen therapeutischen Zweck zu beurteilen und gegebenenfalls ein geeigneteres Präparat zu empfehlen,
+
+l) die Grenzen der Selbstmedikation zu erkennen und gegebenenfalls einen Arztbesuch zu empfehlen und
+
+m) arzneimitteltherapiebegleitende Maßnahmen zur Förderung des Gesundheitszustandes zu empfehlen.
+
+8. Ernährungskunde und Diätetik
+
+Die Schülerinnen und Schüler sind insbesondere zu befähigen,
+
+a) die Nahrungsbestandteile und deren physiologische Bedeutung, die grundlegenden Stoffwechselprozesse sowie die Ausprägungen und Folgen von Fehlernährung und Ernährungsstörungen zu verstehen,
+
+b) die wichtigsten Genussmittel und deren Missbrauchs- und Schädigungspotential zu kennen,
+
+c) die rechtliche Abgrenzung von Nahrungsergänzungsmitteln, diätetischen Lebensmitteln und Arzneimitteln zu kennen,
+
+d) allgemeingültige Empfehlungen für eine bedarfsgerechte und gesunde Ernährung abzugeben,
+
+e) die besonderen Anforderungen an die Ernährung bei bestimmten Erkrankungen, Altersgruppen oder physiologischen Zuständen zu verstehen sowie hierzu zu informieren und zu beraten und
+
+f) geeignete diätetische Maßnahmen und Produkte zu empfehlen.
+
+9. Körperpflegekunde
+
+Die Schülerinnen und Schüler sind insbesondere zu befähigen,
+
+a) die verschiedenen Maßnahmen der Körperpflege und deren medizinische und soziale Bedeutung sowie die apothekenüblichen Produkte zur Körperpflege zu kennen,
+
+b) die Anatomie und die physiologischen Funktionen der Haut und mögliche Schädigungen durch Erkrankungen, Umwelteinflüsse oder unsachgemäße Pflege zu verstehen,
+
+c) die verschiedenen Hauttypen und deren Pflegebedarf zu unterscheiden,
+
+d) die besonderen Anforderungen an die Hautpflege bei bestimmten Erkrankungen zu verstehen sowie hierzu zu informieren und zu beraten und
+
+e) über die Körperpflege zu beraten und geeignete Produkte zu empfehlen.
+
+10. Apothekenpraxis, einschließlich Qualitätsmanagement und Nutzung digitaler Technologien
+
+Die Schülerinnen und Schüler sind insbesondere zu befähigen,
+
+a) die normativen Grundlagen von Qualitätsmanagementsystemen zu verstehen,
+
+b) die Philosophie, die Struktur und die Elemente des Qualitätsmanagements auf den Apothekenbetrieb zu übertragen,
+
+c) am Betrieb und an der Weiterentwicklung des Qualitätsmanagementsystems mitzuwirken,
+
+d) die übliche digitale Ausstattung einschließlich digitaler Anwendungen der Apotheken, insbesondere zur Warenbewirtschaftung, zur Rezeptbearbeitung, zur Arzneimittelverifikation, zur Dokumentation und zur Anbindung an die Telematik-Infrastruktur, anzuwenden,
+
+e) die digitalen Technologien zur Unterstützung der Prüfung der Verschreibungen und der Information und Beratung zu nutzen,
+
+f) die digitalen Anwendungen zur Weiterentwicklung der Versorgung zu kennen, insbesondere den elektronischen Medikationsplan und die elektronische Verschreibung,
+
+g) die Kriterien und Modalitäten der stichprobenweisen Prüfung der nicht in der Apotheke hergestellten Fertigarzneimittel zu kennen und diese Prüfungen durchzuführen und zu dokumentieren,
+
+h) sich von der Authentizität und Unversehrtheit der Arzneimittel durch Überprüfung der vorgeschriebenen Sicherheitsmerkmale bei der Abgabe an die Empfängerin oder den Empfänger zu vergewissern,
+
+i) die den pharmazeutisch-technischen Assistentinnen und pharmazeutisch-technischen Assistenten bei der Dokumentation obliegenden Aufgaben auszuführen und
+
+j) einfache Messungen und Bestimmungen physiologischer Parameter als apothekenübliche Dienstleistungen durchzuführen und zu weiteren die gesundheitliche Versorgung betreffenden Fragen zu informieren und zu beraten.
+
+11. Personale und soziale Kompetenzen
+
+Die Schülerinnen und Schüler sind insbesondere zu befähigen,
+
+a) die für die Ausbildung und die Berufstätigkeit erforderlichen Lernkompetenzen sowie die Fähigkeiten zum Wissenstransfer und zur Selbstreflexion zu entwickeln,
+
+b) ihre persönliche und fachliche Weiterentwicklung als notwendig anzuerkennen und lebenslanges Lernen als Teil der eigenen beruflichen Biographie zu verstehen,
+
+c) ein professionelles, ethisch fundiertes berufliches Selbstverständnis zu entwickeln, das der Bedeutung ihrer zukünftigen Tätigkeit angemessen ist,
+
+d) die konkrete Situation der Kundinnen und Kunden in der Apotheke, insbesondere deren Selbständigkeit und Selbstbestimmung sowie kulturellen und religiösen Hintergrund, in ihr Handeln einzubeziehen,
+
+e) die Patientenrechte zu beachten,
+
+f) die besonderen Belange von Kundinnen und Kunden mit Behinderung zu berücksichtigen und
+
+g) die vermittelten methodischen, sozialen und kommunikativen Kompetenzen anzuwenden.
+
+Teil C
+
+Lerngebiete der praktischen Ausbildung
 
 1. Rechtsvorschriften über den Apothekenbetrieb sowie über den Verkehr mit Arzneimitteln, Betäubungsmitteln, Medizinprodukten und Gefahrstoffen, soweit sie die Tätigkeit der pharmazeutisch-technischen Assistentin und des pharmazeutisch-technischen Assistenten berühren,
 
@@ -366,28 +638,233 @@ Der Bundesrat hat zugestimmt.
 
 ### Anlage 2 — (zu § 1 Absatz 2 Satz 4)
 
+(Fundstelle des Originaltextes: BGBl. I 1997, 2358)
+
+............................................ (Bezeichnung der Schule)
+
+Bescheinigung über die Teilnahme an der schulischen Ausbildung
+
+............................................................................... Name, Vorname
+
+............................................................................... Geburtsdatum Geburtsort
+
+hat in der Zeit vom ....................... bis ...............................
+
+regelmäßig und mit Erfolg an dem theoretischen und praktischen Unterricht für pharmazeutisch-technische Assistentinnen und pharmazeutisch-technische Assistenten gemäß § 1 Abs. 2 der Ausbildungs- und Prüfungsverordnung für pharmazeutisch-technische Assistentinnen und pharmazeutisch-technische Assistenten teilgenommen.
+
+Die schulische Ausbildung ist - nicht *) - über die nach § 13 des Gesetzes über den Beruf der pharmazeutisch-technischen Assistentin und des pharmazeutisch-technischen Assistenten zulässigen Fehlzeiten hinaus - um ... Tage *) - unterbrochen werden.
+
+Ort, Datum .................., den ................ (Stempel)
+
+........................................ (Unterschriften der Schulleitung)
+
+----- *) Nichtzutreffendes streichen.
+
 ### Anlage 3 — (zu § 1 Abs. 3 Satz 3)
+
+(Fundstelle des Originaltextes: BGBl. I 1997, 2359)
+
+Bescheinigung über die Ableistung des Apothekenpraktikums
+
+..................................... geboren am ....... in ................... (Vor- und Zuname)
+
+hat in der Zeit vom ................. bis .....................................
+
+in der von mir geleiteten ............................................................................... (Name der Apotheke)
+
+ein Praktikum von 160 Stunden abgeleistet und dabei Einblicke in die Betriebsabläufe der Apotheke und in die pharmazeutischen Tätigkeiten erhalten.
+
+Ort, Datum ..............., den .............. (Stempel der Apotheke)
+
+................................... (Unterschrift des Apothekenleiters)
 
 ### Anlage 4 — (zu § 1 Abs. 4 Satz 5)
 
+(Fundstelle des Originaltextes: BGBl. I 1997, 2360)
+
+Bescheinigung über die Ableistung der praktischen Ausbildung in der Apotheke
+
+................................. geboren am ........ in ...................... (Vor- und Zuname)
+
+hat nach Bestehen des ersten Prüfungsabschnitts in der Zeit vom ................. bis .........................................
+
+eine praktische Ausbildung zum Beruf der pharmazeutisch-technischen Assistentin/des pharmazeutisch-technischen Assistenten in der von mir geleiteten
+
+................................. in .......................................... (Name der Apotheke)
+
+regelmäßig abgeleistet.
+
+Die praktische Ausbildung ist - nicht *) - über die nach § 13 des Gesetzes über den Beruf der pharmazeutisch-technischen Assistentin und des pharmazeutisch-technischen Assistenten zulässigen Fehlzeiten hinaus - um ... Tage *) - unterbrochen worden.
+
+Die praktische Ausbildung erstreckte sich auf die pharmazeutischen Tätigkeiten des Apothekenbetriebes, insbesondere auf die in der Anlage 1 Teil C der Ausbildungs- und Prüfungsverordnung für pharmazeutisch-technische Assistentinnen und pharmazeutisch-technische Assistenten vorgeschriebenen Lerngebiete. Die im Tagebuch enthaltenen Arbeiten wurden von der oder dem Auszubildenden selbst ausgeführt und beschrieben.
+
+Ort, Datum
+
+................., den .................. (Stempel der Apotheke)
+
+......................................... (Unterschrift des Apothekenleiters)
+
+----- *) Nichtzutreffendes streichen.
+
 ### Anlage 5 — (zu § 7 Abs. 2 Satz 1)
+
+(Fundstelle des Originaltextes: BGBl. I 1997, 2361)
+
+Der Vorsitzende des Prüfungsausschusses
+
+Zeugnis über den ersten Abschnitt der staatlichen Prüfung
+
+............................................................................... Name, Vorname
+
+............................................................................... Geburtsdatum Geburtsort
+
+hat am .............................. den ersten Abschnitt der staatlichen Prüfung nach § 2 Abs. 1 Satz 2 der Ausbildungs- und Prüfungsverordnung für pharmazeutisch-technische Assistentinnen und pharmazeutisch-technische Assistenten vor dem staatlichen Prüfungsausschuß bei der
+
+..................................... in ...................................... bestanden.
+
+Sie/Er hat folgende Prüfungsnoten erhalten:
+
+Arzneimittelkunde, einschließlich Information und Beratung sowie Nutzung digitaler Technologien "..............." Allgemeine und pharmazeutische Chemie "..............." Galenik "..............." Botanik, Drogenkunde und Phytopharmaka "..............." Gefahrstoff- und Umweltschutzkunde "..............." Grundlagen des Gesundheitswesens, pharmazeutische Berufs- und Gesetzeskunde "..............." Medizinproduktekunde, einschließlich Information und Beratung sowie Nutzung digitaler Technologien "..............." Chemisch-pharmazeutische Übungen "..............." Übungen zur Drogenkunde "..............." Galenische Übungen "..............."
+
+Ort, Datum
+
+..................., den ............................. (Siegel)
+
+...................................................... (Unterschrift des Vorsitzenden des Prüfungsausschusses)
 
 ### Anlage 6 — (zu § 7 Absatz 2 Satz 3)
 
+(Fundstelle des Originaltextes: BGBl. I 1997, 2362 )
+
+Der Vorsitzende des Prüfungsausschusses
+
+Zeugnis über den zweiten Abschnitt der staatlichen Prüfung
+
+............................................................................... Name, Vorname
+
+............................................................................... Geburtsdatum Geburtsort
+
+hat am .............................. den zweiten Abschnitt der staatlichen Prüfung nach § 2 Abs. 1 Satz 4 der Ausbildungs- und Prüfungsverordnung für pharmazeutisch-technische Assistentinnen und pharmazeutisch-technische Assistenten vor dem staatlichen Prüfungsausschuß bei der
+
+..................................... in ......................................
+
+mit der Note ........................ bestanden.
+
+Ort, Datum
+
+..................., den .............................. (Siegel)
+
+....................................................... (Unterschrift des Vorsitzenden des Prüfungsausschusses)
+
 ### Anlage 7 — (zu § 15d Absatz 4)
+
+(Fundstelle des Originaltextes: BGBl. I 1997, 2363)
+
+Der Vorsitzende des Prüfungsausschusses
+
+Zeugnis über die staatliche Prüfung
+
+............................................................................... Name, Vorname
+
+............................................................................... Geburtsdatum Geburtsort
+
+hat am .............................. die staatliche Prüfung nach § 2 Abs. 1 Satz 1 der Ausbildungs- und Prüfungsverordnung für pharmazeutisch-technische Assistentinnen und pharmazeutisch-technische Assistenten vor dem staatlichen Prüfungsausschuß mit der Gesamtnote
+
+"............................ (............)" (Zahlenwert)
+
+abgelegt.
+
+Ort, Datum
+
+...................., den ............................. (Siegel)
+
+....................................................... (Unterschrift des Vorsitzenden des Prüfungsausschusses)
 
 ### Anlage 7a — (zu § 18a Absatz 2)
 
+(Fundstelle: BGBl. I 2016, 902)
+
+.............................. (Bezeichnung der Einrichtung)
+
+Bescheinigung über die Teilnahme am Anpassungslehrgang
+
 Name, Vorname
+
+..............................
 
 Geburtsdatum Geburtsort
 
+..............................
+
+hat in der Zeit vom .............................. bis .............................. regelmäßig an dem nach § 18a Absatz 2 der Ausbildungs- und Prüfungsverordnung für pharmazeutisch-technische Assistentinnen und pharmazeutisch-technische Assistenten von der zuständigen Behörde vorgeschriebenen Anpassungslehrgang teilgenommen.
+
 Ort, Datum
+
+.............................. (Stempel)
+
+.............................. Unterschrift(en) der Einrichtung
 
 ### Anlage 7b — (zu § 18a Absatz 3)
 
+(Fundstelle: BGBl. I 2016, 902)
+
+Die/Der Vorsitzende des Prüfungsausschusses
+
+Bescheinigung über die staatliche Eignungsprüfung für
+
+.............................. Name, Vorname
+
+.............................. Geburtsdatum Geburtsort
+
+..............................
+
+hat am .............................. die staatliche Eignungsprüfung nach § 18a Absatz 3 der Ausbildungs- und Prüfungsverordnung für pharmazeutisch-technische Assistentinnen und pharmazeutisch-technische Assistenten bestanden/nicht bestanden*.
+
+* Nichtzutreffendes streichen.
+
 Ort, Datum
+
+.............................. (Siegel)
+
+.............................. (Unterschrift(en) der/des Vorsitzenden des Prüfungsausschusses).
 
 ### Anlage 8 — (zu § 18b Absatz 2)
 
+| . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |
+| --- | --- |
+| (Bezeichnung der Einrichtung) |  |
+| Bescheinigung über die Teilnahme am Anpassungslehrgang |  |
+| Name, Vorname |  |
+| . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |
+| Geburtsdatum | Geburtsort |
+| . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |
+| hat in der Zeit vom . . . . . . . . . . bis . . . . . . . . . . regelmäßig an dem nach § 18b Absatz 2 der Ausbildungs- und Prüfungsverordnung für pharmazeutisch-technische Assistentinnen und pharmazeutisch-technische Assistenten von der zuständigen Behörde vorgeschriebenen Anpassungslehrgang teilgenommen. |  |
+| Das Abschlussgespräch hat sie/er bestanden/nicht bestanden. |  |
+| Ort, Datum |  |
+| . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | (Stempel) |
+| . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |
+| Unterschrift(en) der Einrichtung |  |
+| Ort, Datum |  |
+| . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | (Stempel) |
+| . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |
+| Unterschrift(en) der Personen nach § 18b Absatz 2 Satz 7 |  |
+
+Nicht Zutreffendes streichen.
+
 ### Anlage 9 — (zu § 18b Absatz 6)
+
+| Die/der Vorsitzende des Prüfungsausschusses |  |
+| --- | --- |
+| Bescheinigung über die staatliche Kenntnisprüfung für |  |
+| . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |
+| Name, Vorname |  |
+| . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |
+| Geburtsdatum | Geburtsort |
+| . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |
+| hat am . . . . . . . . . . die staatliche Kenntnisprüfung nach § 18b Absatz 3 der Ausbildungs- und Prüfungsverordnung für pharmazeutisch-technische Assistentinnen und pharmazeutisch-technische Assistenten bestanden/nicht bestanden. |  |
+| Ort, Datum |  |
+| . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | (Siegel) |
+| . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |
+| (Unterschrift(en) der/des Vorsitzenden des Prüfungsausschusses) |  |
+
+Nicht Zutreffendes streichen.

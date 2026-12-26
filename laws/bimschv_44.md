@@ -3,6 +3,7 @@
 **Abkürzung:** BImSchV 44
 **Ausfertigungsdatum:** 2019-06-13
 **Stand:** Zuletzt geändert durch Art. 1 V v. 12.10.2022 I 1801
+**Hinweis:** Änderung durch Art. 8 Abs. 1 V v. 19.11.2026 I Nr. 352 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 
 ---
 
@@ -56,6 +57,8 @@
 
 ### § 2 — Begriffsbestimmungen
 
+(1) „Abgas“ im Sinne dieser Verordnung ist das Trägergas mit den festen, flüssigen oder gasförmigen Emissionen, angegeben als Volumenstrom in der Einheit Kubikmeter je Stunde (m³/h) und bezogen auf das Abgasvolumen im Normzustand, Temperatur 273,15 Kelvin (K), Druck 101,3 Kilopascal (kPa), nach Abzug des Feuchtegehalts an Wasserdampf.
+
 (2) „Abgasreinigungseinrichtung“ im Sinne dieser Verordnung ist eine der Feuerung nachgeschaltete Einrichtung zur Verminderung von Luftverunreinigungen einschließlich Einrichtungen zur selektiven katalytischen Reduktion oder Einrichtungen zur selektiven nichtkatalytischen Reduktion.
 
 (3) „Abgasverlust“ im Sinne dieser Verordnung ist die Differenz zwischen dem Wärmeinhalt des Abgases und dem Wärmeinhalt der Verbrennungsluft bezogen auf den Heizwert des Brennstoffes.
@@ -74,7 +77,19 @@
 
 1. die Produkte land- oder forstwirtschaftlichen Ursprungs aus pflanzlichem Material oder aus Teilen davon, sofern sie zur Nutzung ihres Energieinhalts verwendet werden, und
 
-2. folgende Abfälle, falls die erzeugte Wärme genutzt wird: a)pflanzliche Abfälle aus der Land- und Forstwirtschaft;b)pflanzliche Abfälle aus der Nahrungsmittelindustrie;c)natürliche, nicht gefährliche Hölzer aus der Landschaftspflege, sofern sie auf Grund ihrer stofflichen Beschaffenheit mit den Hölzern aus der Forstwirtschaft vergleichbar sind;d)faserige pflanzliche Abfälle und Ablaugen aus der Herstellung von natürlichem Zellstoff und aus der Herstellung von Papier aus Zellstoff, sofern sie am Herstellungsort mitverbrannt werden;e)Korkabfälle;f)Holzabfälle mit Ausnahme von Holzabfällen, die infolge einer Behandlung mit Holzschutzmitteln oder infolge einer Beschichtung halogenorganische Verbindungen oder Schwermetalle enthalten können; hierzu gehören insbesondere Holzabfälle aus Bau- und Abbruchabfällen. pflanzliche Abfälle aus der Land- und Forstwirtschaft; pflanzliche Abfälle aus der Nahrungsmittelindustrie; natürliche, nicht gefährliche Hölzer aus der Landschaftspflege, sofern sie auf Grund ihrer stofflichen Beschaffenheit mit den Hölzern aus der Forstwirtschaft vergleichbar sind; faserige pflanzliche Abfälle und Ablaugen aus der Herstellung von natürlichem Zellstoff und aus der Herstellung von Papier aus Zellstoff, sofern sie am Herstellungsort mitverbrannt werden; Korkabfälle; Holzabfälle mit Ausnahme von Holzabfällen, die infolge einer Behandlung mit Holzschutzmitteln oder infolge einer Beschichtung halogenorganische Verbindungen oder Schwermetalle enthalten können; hierzu gehören insbesondere Holzabfälle aus Bau- und Abbruchabfällen.
+2. folgende Abfälle, falls die erzeugte Wärme genutzt wird:
+
+a) pflanzliche Abfälle aus der Land- und Forstwirtschaft;
+
+b) pflanzliche Abfälle aus der Nahrungsmittelindustrie;
+
+c) natürliche, nicht gefährliche Hölzer aus der Landschaftspflege, sofern sie auf Grund ihrer stofflichen Beschaffenheit mit den Hölzern aus der Forstwirtschaft vergleichbar sind;
+
+d) faserige pflanzliche Abfälle und Ablaugen aus der Herstellung von natürlichem Zellstoff und aus der Herstellung von Papier aus Zellstoff, sofern sie am Herstellungsort mitverbrannt werden;
+
+e) Korkabfälle;
+
+f) Holzabfälle mit Ausnahme von Holzabfällen, die infolge einer Behandlung mit Holzschutzmitteln oder infolge einer Beschichtung halogenorganische Verbindungen oder Schwermetalle enthalten können; hierzu gehören insbesondere Holzabfälle aus Bau- und Abbruchabfällen.
 
 (8) „Brennstoffe“ im Sinne dieser Verordnung sind alle festen, flüssigen oder gasförmigen brennbaren Stoffe einschließlich ihrer nicht brennbaren Bestandteile; hiervon ausgenommen sind brennbare Stoffe, die dem Anwendungsbereich der Verordnung über die Verbrennung und die Mitverbrennung von Abfällen unterliegen.
 
@@ -95,6 +110,8 @@
 (10) „Brennwertgerät“ im Sinne dieser Verordnung ist ein Wärmeerzeuger, bei dem die Verdampfungswärme des im Abgas enthaltenen Wasserdampfes konstruktionsbedingt durch Kondensation nutzbar gemacht wird.
 
 (11) „Dieselmotoranlage“ im Sinne dieser Verordnung ist eine nach dem Dieselprinzip arbeitende Verbrennungsmotoranlage mit Selbstzündung des Kraftstoffs.
+
+(12) „Emissionen“ im Sinne dieser Verordnung sind die von einer Anlage ausgehenden Luftverunreinigungen, angegeben als Massenkonzentrationen in der Einheit Gramm je Kubikmeter Abgas (g/m³), Milligramm je Kubikmeter Abgas (mg/m³) oder Nanogramm je Kubikmeter Abgas (ng/m³) oder als Massenstrom in der Einheit Megagramm pro Jahr (Mg/a); Gesamtstaubemissionen können auch als Rußzahl angegeben werden.
 
 (13) „Emissionsgrenzwert“ im Sinne dieser Verordnung ist der Wert, der die Menge der Emission einer Anlage festlegt, die zulässigerweise in die Luft abgeleitet werden darf, angegeben als Massenkonzentration und bezogen auf den jeweiligen Bezugssauerstoffgehalt der Emission, im Fall von Gesamtstaubemissionen alternativ auch angegeben als zulässige Rußzahl.
 
@@ -178,13 +195,19 @@ Emissionsgrenzwerte beziehen sich auf einen Volumengehalt an Sauerstoff im Abgas
 
 2. bei einer elektronischen Anzeige die Unterlagen, die er der Anzeige beizufügen hat, auch in schriftlicher Form übermittelt.
 
+Die zuständige Behörde teilt dem Betreiber nach Eingang der Anzeige unverzüglich mit, welche zusätzlichen Unterlagen sie für die Registrierung benötigt. Sie registriert die Feuerungsanlage innerhalb eines Monats nach dem Eingang der Anzeige und der vollständigen Unterlagen. Die zuständige Behörde unterrichtet den Betreiber über die Registrierung.
+
 (5) Der Betreiber einer nach den Absätzen 1 und 2 anzuzeigenden Feuerungsanlage hat der zuständigen Behörde jede emissionsrelevante Änderung vor ihrer Durchführung sowie den Wechsel des Betreibers und die endgültige Stilllegung der Anlage unverzüglich, spätestens jedoch innerhalb eines Monats, schriftlich oder elektronisch anzuzeigen. Die zuständige Behörde aktualisiert die Registrierung erforderlichenfalls. Die Pflicht zur Durchführung eines Änderungsgenehmigungsverfahrens nach § 16 des Bundes-Immissionsschutzgesetzes oder eines Anzeigeverfahrens nach § 15 des Bundes-Immissionsschutzgesetzes bleibt davon unberührt.
 
 ### § 7 — Aufzeichnungs- und Aufbewahrungspflichten des Betreibers
 
 (1) Der Betreiber einer Feuerungsanlage hat folgende Aufzeichnungen zu führen:
 
-1. Aufzeichnungen über Betriebsstunden, auch bei Inanspruchnahme folgender Regelungen: a)der Regelungen des § 15 Absatz 9, des § 16 Absatz 7 Satz 2 oder des § 29 Absatz 2 oderb)der Regelungen für den Notbetrieb gemäß § 15 Absatz 6, § 16 Absatz 5 Satz 1 oder 7 oder Absatz 10 Nummer 4; der Regelungen des § 15 Absatz 9, des § 16 Absatz 7 Satz 2 oder des § 29 Absatz 2 oder der Regelungen für den Notbetrieb gemäß § 15 Absatz 6, § 16 Absatz 5 Satz 1 oder 7 oder Absatz 10 Nummer 4;
+1. Aufzeichnungen über Betriebsstunden, auch bei Inanspruchnahme folgender Regelungen:
+
+a) der Regelungen des § 15 Absatz 9, des § 16 Absatz 7 Satz 2 oder des § 29 Absatz 2 oder
+
+b) der Regelungen für den Notbetrieb gemäß § 15 Absatz 6, § 16 Absatz 5 Satz 1 oder 7 oder Absatz 10 Nummer 4;
 
 2. Aufzeichnungen über die Art und Menge der in der Feuerungsanlage verwendeten Brennstoffe;
 
@@ -204,6 +227,8 @@ Emissionsgrenzwerte beziehen sich auf einen Volumengehalt an Sauerstoff im Abgas
 
 5. Aufzeichnungen nach Absatz 1 Nummer 4.
 
+Der Betreiber hat die in Satz 1 Nummer 1 genannten Unterlagen ein Jahr nach der Einstellung des gesamten Betriebs der Anlage aufzubewahren. Der Betreiber hat die in Satz 1 Nummer 2 bis 5 genannten Unterlagen mindestens sechs Jahre lang ab dem Zeitpunkt des Vorliegens der Überwachungsergebnisse oder der Aufzeichnungen aufzubewahren.
+
 (3) Der Betreiber hat der zuständigen Behörde die in den Absätzen 1 und 2 genannten Unterlagen auf deren Verlangen vorzulegen. Die zuständige Behörde verlangt die Vorlage insbesondere, um sie der Öffentlichkeit nach den Bestimmungen über den Zugang zu Umweltinformationen zugänglich zu machen.
 
 ### § 8 — An- und Abfahrzeiten
@@ -214,9 +239,88 @@ Der Betreiber hält die An- und Abfahrzeiten von Feuerungsanlagen möglichst kur
 
 ### § 9 — Emissionsgrenzwerte für Ammoniak
 
+Feuerungsanlagen, die selektive katalytische Reduktion oder selektive nichtkatalytische Reduktion einsetzen, sind so zu errichten und zu betreiben, dass die Emissionen an Ammoniak im Abgas eine Massenkonzentration von 30 mg/m³ nicht überschreiten.
+
 ### § 10 — Emissionsgrenzwerte für Feuerungsanlagen bei Einsatz von festen Brennstoffen
 
 (1) Feuerungsanlagen, die feste Brennstoffe einsetzen, sind so zu errichten und zu betreiben, dass die Anforderungen der Absätze 2 bis 6, 7 Satz 1 und der Absätze 8 bis 19 eingehalten werden.
+
+(2) Der Betreiber hat sicherzustellen, dass die Emissionen an Kohlenmonoxid im Abgas bei Einsatz von
+
+| 1. | Stroh oder ähnlichen halmgutartigen pflanzlichen Stoffen eine Massenkonzentration von 0,37 g/m³ nicht überschreiten; |
+| --- | --- |
+| 2. | sonstigen Biobrennstoffen eine Massenkonzentration von 0,22 g/m³ nicht überschreiten und |
+| 3. | sonstigen Brennstoffen eine Massenkonzentration von 0,16 g/m³ nicht überschreiten. |
+
+(3) Der Gesamtstaub im Abgas darf eine Massenkonzentration von 20 mg/m³ nicht überschreiten.
+
+(4) Die Emissionen an Stickstoffmonoxid und Stickstoffdioxid im Abgas dürfen folgende Massenkonzentrationen, angegeben als Stickstoffdioxid, nicht überschreiten:
+
+| 1. | bei Einsatz von Biobrennstoffen |  |  |
+| --- | --- | --- | --- |
+|  | a) | in Anlagen mit einer Feuerungswärmeleistung von 20 Megawatt oder mehr | 0,2 g/m³; |
+|  | b) | in Anlagen mit einer Feuerungswärmeleistung von 5 Megawatt bis weniger als 20 Megawatt | 0,30 g/m³; |
+|  | c) | bei Anlagen mit einer Feuerungswärmeleistung von weniger als 5 Megawatt | 0,37 g/m³; |
+| 2. | bei Einsatz von sonstigen Brennstoffen | 0,2 g/m³. |  |
+
+(5) Die Emissionen an Distickstoffoxid im Abgas dürfen bei Wirbelschichtfeuerungen für den Einsatz von Kohle eine Massenkonzentration von 0,15 g/m³ nicht überschreiten.
+
+(6) Bei Einsatz von fossilen Brennstoffen dürfen die Emissionen an Schwefeldioxid und Schwefeltrioxid im Abgas folgende Massenkonzentrationen, angegeben als Schwefeldioxid, nicht überschreiten:
+
+| 1. | bei Wirbelschichtfeuerungen | 0,375 g/m³; |
+| --- | --- | --- |
+| 2. | bei sonstigen Feuerungen | 0,40 g/m³. |
+
+(7) Bei Einsatz von Biobrennstoffen dürfen die Emissionen an Schwefeldioxid und Schwefeltrioxid im Abgas eine Massenkonzentration, angegeben als Schwefeldioxid, von 0,20 g/m³ nicht überschreiten. Satz 1 gilt nicht bei Einsatz von naturbelassenem Holz oder Holzabfällen.
+
+(8) Bei Einsatz von Biobrennstoffen, ausgenommen naturbelassenem Holz, dürfen die Emissionen an gasförmigen anorganischen Chlorverbindungen im Abgas eine Massenkonzentration von 45 mg/m³, angegeben als Chlorwasserstoff, nicht überschreiten. Satz 1 gilt nicht für Anlagen mit nasser Schwefeldioxid-Abgasreinigung.
+
+(9) Bei Einsatz von Biobrennstoffen dürfen die Emissionen an organischen Stoffen im Abgas eine Massenkonzentration von 10 mg/m³, angegeben als Gesamtkohlenstoff, nicht überschreiten. Abweichend von Satz 1 dürfen bei Einsatz von Biobrennstoffen in bestehenden Anlagen die Emissionen an organischen Stoffen im Abgas eine Massenkonzentration von 15 mg/m³, angegeben als Gesamtkohlenstoff, nicht überschreiten.
+
+(10) Bei Einsatz von fossilen Brennstoffen oder Holzabfällen, ausgenommen Holzabfälle der Altholzkategorie A I nach § 2 Nummer 4 Buchstabe a der Altholzverordnung, dürfen die Emissionen an Quecksilber und seinen Verbindungen im Abgas eine Massenkonzentration von 0,05 mg/m³ nicht überschreiten.
+
+(11) Abweichend von den Absätzen 2, 4 und 9 dürfen bei Einsatz von Biobrennstoffen in genehmigungsbedürftigen Feuerungsanlagen mit einer Feuerungswärmeleistung von weniger als 1 Megawatt
+
+| 1. | die Emissionen an Stickstoffmonoxid und Stickstoffdioxid im Abgas eine Massenkonzentration von 0,75 g/m³, angegeben als Stickstoffdioxid, nicht überschreiten; |
+| --- | --- |
+| 2. | die Emissionen von Kohlenmonoxid im Abgas eine Massenkonzentration von 0,37 g/m³ nicht überschreiten; |
+| 3. | die Emissionen von organischen Stoffen im Abgas eine Massenkonzentration von 50 mg/m³, angegeben als Gesamtkohlenstoff, nicht überschreiten. |
+
+(12) Abweichend von Absatz 3 darf der Gesamtstaub im Abgas bei Anlagen mit einer Feuerungswärmeleistung von weniger als 5 Megawatt, die naturbelassenes Holz verbrennen, eine Massenkonzentration von 35 mg/m³ nicht überschreiten. Abweichend von Absatz 3 und Satz 1 darf der Gesamtstaub im Abgas von bestehenden Anlagen, die am 20. Juni 2019 bereits mit filternden oder elektrostatischen Abscheidern ausgerüstet sind, bei Einsatz von naturbelassenem Holz folgende Massenkonzentration nicht überschreiten:
+
+| 1. | bei einer Feuerungswärmeleistung von weniger als 5 Megawatt | 50 mg/m³; |
+| --- | --- | --- |
+| 2. | bei einer Feuerungswärmeleistung von 5 Megawatt oder mehr | 30 mg/m³. |
+
+(13) Abweichend von Absatz 3 darf der Gesamtstaub im Abgas bei Anlagen mit einer Feuerungswärmeleistung von weniger als 20 Megawatt, die sonstige Biobrennstoffe verbrennen, eine Massenkonzentration von 30 mg/m³ nicht überschreiten. Abweichend von Satz 1 und von Absatz 3 darf der Gesamtstaub im Abgas von bestehenden Anlagen, die sonstige Biobrennstoffe verbrennen, die folgenden Massenkonzentrationen nicht überschreiten:
+
+| 1. | bei einer Feuerungswärmeleistung von weniger als 1 Megawatt | 50 mg/m³; |
+| --- | --- | --- |
+| 2. | bei einer Feuerungswärmeleistung von 1 Megawatt oder mehr | 30 mg/m³. |
+
+Abweichend von Absatz 3 und den Sätzen 1 und 2 darf der Gesamtstaub im Abgas von bestehenden Anlagen mit einer Feuerungswärmeleistung von weniger als 2,5 Megawatt, die am 20. Juni 2019 bereits mit filternden oder elektrostatischen Abscheidern ausgerüstet sind, bei Einsatz von Holzabfällen, ausgenommen Holzabfälle der Altholzkategorie A I nach § 2 Nummer 4 Buchstabe a der Altholzverordnung, eine Massenkonzentration von 50 mg/m³ nicht überschreiten.
+
+(14) Abweichend von Absatz 4 dürfen bei Einsatz von naturbelassenem Holz in bestehenden Anlagen mit einer Feuerungswärmeleistung von 5 Megawatt oder mehr die Emissionen von Stickstoffmonoxid und Stickstoffdioxid im Abgas eine Massenkonzentration von 0,37 g/m³, angegeben als Stickstoffdioxid, nicht überschreiten.
+
+(15) Abweichend von Absatz 4 dürfen bei Einsatz von sonstigen Biobrennstoffen in bestehenden Anlagen die Emissionen von Stickstoffmonoxid und Stickstoffdioxid im Abgas die folgenden Massenkonzentrationen, angegeben als Stickstoffdioxid, nicht überschreiten:
+
+| 1. | bei einer Feuerungswärmeleistung von 20 Megawatt oder mehr | 0,37 g/m³; |
+| --- | --- | --- |
+| 2. | bei einer Feuerungswärmeleistung von weniger als 20 Megawatt | 0,60 g/m³. |
+
+(16) Abweichend von Absatz 4 dürfen bei Einsatz fossiler Brennstoffe die Emissionen an Stickstoffmonoxid und Stickstoffdioxid im Abgas von bestehenden Anlagen die folgenden Massenkonzentrationen, angegeben als Stickstoffdioxid, nicht überschreiten:
+
+| 1. | bei Wirbelschichtfeuerungen | 0,32 g/m³; |  |
+| --- | --- | --- | --- |
+| 2. | bei sonstigen Feuerungen in Anlagen mit einer Feuerungswärmeleistung |  |  |
+|  | a) | von 10 Megawatt bis weniger als 20 Megawatt | 0,43 g/m³; |
+|  | b) | von weniger als 10 Megawatt | 0,54 g/m³. |
+
+(17) Abweichend von Absatz 6 dürfen bei Einsatz fossiler Brennstoffe die Emissionen an Schwefeldioxid und Schwefeltrioxid im Abgas von bestehenden Anlagen mit einer Feuerungswärmeleistung von weniger als 20 Megawatt, ausgenommen Wirbelschichtfeuerungen, eine Massenkonzentration von 1,0 g/m³, angegeben als Schwefeldioxid, nicht überschreiten.
+
+(18) Abweichend von Absatz 7 dürfen bei Einsatz von Biobrennstoffen die Emissionen an Schwefeldioxid und Schwefeltrioxid im Abgas von bestehenden Anlagen mit einer Feuerungswärmeleistung von weniger als 1 Megawatt eine Massenkonzentration von 0,30 g/m³, angegeben als Schwefeldioxid, nicht überschreiten.
+
+(19) Abweichend von Absatz 7 dürfen bei Einsatz von Stroh die Emissionen an Schwefeldioxid und Schwefeltrioxid im Abgas von bestehenden Anlagen mit einer Feuerungswärmeleistung von weniger als 20 Megawatt eine Massenkonzentration von 0,30 g/m³, angegeben als Schwefeldioxid, nicht überschreiten.
 
 ### § 11 — Emissionsgrenzwerte bei Einsatz von flüssigen Brennstoffen in nicht genehmigungsbedürftigen mittelgroßen Feuerungsanlagen mit einer Feuerungswärmeleistung von 10 Megawatt oder mehr oder in genehmigungsbedürftigen mittelgroßen Feuerungsanlagen
 
@@ -226,13 +330,35 @@ Der Betreiber hält die An- und Abfahrzeiten von Feuerungsanlagen möglichst kur
 
 (3) Der Betreiber hat sicherzustellen, dass die Abgase so weit frei von Ölderivaten sind, dass das für die Rußmessung verwendete Filterpapier keine sichtbaren Spuren von Ölderivaten aufweist.
 
+(4) Bei Einsatz von sonstigen flüssigen Brennstoffen dürfen die Gesamtstaubemissionen folgende Massenkonzentrationen nicht überschreiten:
+
+| 1. | bei Feuerungsanlagen mit einer Feuerungswärmeleistung von 20 Megawatt oder mehr | 10 mg/m³; |
+| --- | --- | --- |
+| 2. | bei Feuerungsanlagen mit einer Feuerungswärmeleistung von weniger als 20 Megawatt | 20 mg/m³. |
+
+(5) Die Emissionen an Kohlenmonoxid im Abgas dürfen eine Massenkonzentration von 80 mg/m³ nicht überschreiten.
+
 (6) Die Emissionen an Stickstoffmonoxid und Stickstoffdioxid im Abgas dürfen folgende Massenkonzentrationen, angegeben als Stickstoffdioxid, nicht überschreiten:
 
-1. bei Einsatz von Heizölen nach DIN 51603 Teil 1, Ausgabe März 2017, und von Heizölen nach DIN SPEC 51603 Teil 6, Ausgabe März 2017, bei Kesseln mit einem Einstellwert der Sicherheitseinrichtung, insbesondere durch einen Sicherheitstemperaturbegrenzer oder ein Sicherheitsdruckventil, gegen Überschreitung a)einer Temperatur von weniger als 110 °C oder eines Überdrucks von weniger als 0,05 MPa0,15 g/m3;b)einer Temperatur von 110 °C bis 210 °C oder eines Überdrucks von 0,05 MPa bis 1,8 MPa0,17 g/m3;c)einer Temperatur von mehr als 210 °C oder eines Überdrucks von mehr als 1,8 MPa0,20 g/m3;
+1. bei Einsatz von Heizölen nach DIN 51603 Teil 1, Ausgabe März 2017, und von Heizölen nach DIN SPEC 51603 Teil 6, Ausgabe März 2017, bei Kesseln mit einem Einstellwert der Sicherheitseinrichtung, insbesondere durch einen Sicherheitstemperaturbegrenzer oder ein Sicherheitsdruckventil, gegen Überschreitung
 
-2. bei Einsatz von sonstigen flüssigen Brennstoffen0,20 g/m3.
+| a) | einer Temperatur von weniger als 110 °C oder eines Überdrucks von weniger als 0,05 MPa | 0,15 g/m³; |
+| --- | --- | --- |
+| b) | einer Temperatur von 110 °C bis 210 °C oder eines Überdrucks von 0,05 MPa bis 1,8 MPa | 0,17 g/m³; |
+| c) | einer Temperatur von mehr als 210 °C oder eines Überdrucks von mehr als 1,8 MPa | 0,20 g/m³; |
+
+2.
+
+| bei Einsatz von sonstigen flüssigen Brennstoffen | 0,20 g/m³. |
+| --- | --- |
 
 (7) Andere flüssige Brennstoffe als Heizöle mit einem Massengehalt an Schwefel für leichtes Heizöl nach der Verordnung über die Beschaffenheit und die Auszeichnung der Qualitäten von Kraft- und Brennstoffen vom 8. Dezember 2010 (BGBl. I S. 1849), die zuletzt durch Artikel 1 der Verordnung vom 1. Dezember 2014 (BGBl. I S. 1890) geändert worden ist, dürfen nur eingesetzt werden, wenn sichergestellt wird, insbesondere durch den Schwefelgehalt im Brennstoff oder durch Entschwefelungseinrichtungen, dass keine höheren Emissionen an Schwefeloxiden als bei Einsatz von leichtem Heizöl mit einem Massengehalt an Schwefel nach der genannten Verordnung entstehen.
+
+(8) Abweichend von Absatz 6 dürfen bei Einsatz von leichten Heizölen in bestehenden Anlagen mit einer Feuerungswärmeleistung von 10 Megawatt bis weniger als 20 Megawatt, die im gleitenden Durchschnitt über einen Zeitraum von fünf Jahren höchstens 300 Betriebsstunden jährlich in Betrieb sind, die Emissionen an Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, im Abgas bei allen Betriebstemperaturen die Massenkonzentration von 0,25 mg/m³ nicht überschreiten.
+
+(9) Abweichend von Absatz 7 dürfen bei Einsatz von flüssigen Brennstoffen mit einem höheren Massengehalt an Schwefel als leichtes Heizöl nach der Verordnung über die Beschaffenheit und die Auszeichnung der Qualitäten von Kraft- und Brennstoffen in der jeweils geltenden Fassung, in bestehenden Anlagen mit einer Feuerungswärmeleistung von 5 Megawatt oder mehr die Emissionen an Schwefeldioxid und Schwefeltrioxid im Abgas eine Massenkonzentration von 0,35 g/m³, angegeben als Schwefeldioxid, nicht überschreiten.
+
+> (+++ § 11: Zur Geltung vgl. § 12 Abs. 3 iVm Abs. 1 +++) (+++ § 11 Abs. 4: Zur Geltung vgl. § 16 Abs. 4 Satz 1 +++)
 
 ### § 12 — Emissionsgrenzwerte bei Einsatz von flüssigen Brennstoffen in nicht genehmigungsbedürftigen mittelgroßen Feuerungsanlagen mit einer Feuerungswärmeleistung von weniger als 10 Megawatt
 
@@ -242,9 +368,11 @@ Der Betreiber hält die An- und Abfahrzeiten von Feuerungsanlagen möglichst kur
 
 2. die Abgase frei von Ölderivaten sind;
 
-3. die Emissionen an Kohlenmonoxid im Abgas eine Massenkonzentration von 80 mg/m3 nicht überschreiten und
+3. die Emissionen an Kohlenmonoxid im Abgas eine Massenkonzentration von 80 mg/m³ nicht überschreiten und
 
-4. die Emissionen an Stickstoffoxiden im Abgas eine Massenkonzentration von 200 mg/m3, angegeben als Stickstoffdioxid, nicht überschreiten.
+4. die Emissionen an Stickstoffoxiden im Abgas eine Massenkonzentration von 200 mg/m³, angegeben als Stickstoffdioxid, nicht überschreiten.
+
+(2) Abweichend von Absatz 1 Satz 2 Nummer 3 dürfen bei bestehenden Anlagen die Emissionen an Kohlenmonoxid im Abgas eine Massenkonzentration von 150 mg/m³ nicht überschreiten.
 
 (3) Bei Einsatz von nicht in Absatz 1 genannten flüssigen Brennstoffen gelten die Anforderungen des § 11 entsprechend.
 
@@ -252,7 +380,66 @@ Der Betreiber hält die An- und Abfahrzeiten von Feuerungsanlagen möglichst kur
 
 (1) Nicht genehmigungsbedürftige mittelgroße Feuerungsanlagen mit einer Feuerungswärmeleistung von 10 Megawatt oder mehr und genehmigungsbedürftige mittelgroße Feuerungsanlagen, die gasförmige Brennstoffe einsetzen, sind so zu errichten und zu betreiben, dass die Anforderungen des Absatzes 2 Satz 1 und der Absätze 3 bis 8 und des § 39 Absatz 4 Nummer 3 eingehalten werden.
 
+(2) Der Betreiber hat sicherzustellen, dass der Gesamtstaub im Abgas folgende Massenkonzentrationen nicht überschreitet:
+
+| 1. | bei Einsatz von Raffineriegas, Klärgas oder Biogas | 5 mg/m³; |
+| --- | --- | --- |
+| 2. | bei Einsatz sonstiger Gase | 10 mg/m³. |
+
+Die in Satz 1 genannten Emissionsgrenzwerte gelten nicht für Gase der öffentlichen Gasversorgung, Flüssiggas und Wasserstoffgas.
+
+(3) Die Emissionen an Kohlenmonoxid im Abgas dürfen folgende Massenkonzentrationen nicht überschreiten:
+
+| 1. | bei Einsatz von Gasen der öffentlichen Gasversorgung | 50 mg/m³; |
+| --- | --- | --- |
+| 2. | bei Einsatz anderer als in Nummer 1 genannter Gase | 80 mg/m³. |
+
+(4) Die Emissionen an Stickstoffmonoxid und Stickstoffdioxid im Abgas dürfen folgende Massenkonzentrationen, angegeben als Stickstoffdioxid, nicht überschreiten:
+
+| 1. | bei Einsatz von Gasen der öffentlichen Gasversorgung oder Flüssiggas | 0,10 g/m³; |
+| --- | --- | --- |
+| 2. | bei Einsatz anderer als in Nummer 1 genannter Gase | 0,20 g/m³. |
+
+(5) Die Emissionen an Schwefeldioxid und Schwefeltrioxid im Abgas dürfen folgende Massenkonzentrationen, angegeben als Schwefeldioxid, nicht überschreiten:
+
+| 1. | bei Einsatz von Flüssiggas | 5 mg/m³; |  |
+| --- | --- | --- | --- |
+| 2. | bei Einsatz von Gasen der öffentlichen Gasversorgung | 10 mg/m³; |  |
+| 3. | bei Einsatz von Biogas oder Klärgas | 0,10 g/m³; |  |
+| 4. | bei Einsatz von Erdölgas auf Offshore-Plattformen, das als Brennstoff zur Dampferzeugung bei Tertiärmaßnahmen zur Erdölförderung verwendet wird, | 1,7 g/m³; |  |
+| 5. | bei Einsatz von Brenngasen, die im Verbund zwischen Eisenhüttenwerk und Kokerei verwendet werden: |  |  |
+|  | a) | bei Einsatz von Hochofengas | 0,20 g/m³; |
+|  | b) | bei Einsatz von Koksofengas | 0,35 g/m³; |
+| 6. | bei Einsatz anderer als in den Nummern 1 bis 5 genannter Gase | 35 mg/m³. |  |
+
+(6) Abweichend von Absatz 4 Nummer 1 dürfen die Emissionen an Stickstoffmonoxid und Stickstoffdioxid im Abgas, angegeben als Stickstoffdioxid, in bestehenden Anlagen bei Einsatz von Gasen der öffentlichen Gasversorgung oder bei Einsatz von Flüssiggas bei Kesseln mit einem Einstellwert der Sicherheitseinrichtung gegen Überschreitung
+
+| 1. | einer Temperatur von weniger als 110 °C oder eines Überdrucks von weniger als 0,05 MPa eine Massenkonzentration von | 0,10 g/m³; |
+| --- | --- | --- |
+| 2. | einer Temperatur von 110 °C bis 210 °C oder eines Überdrucks von 0,05 MPa bis 1,8 MPa eine Massenkonzentration von | 0,11 g/m³; |
+| 3. | einer Temperatur von mehr als 210 °C oder eines Überdrucks von mehr als 1,8 MPa eine Massenkonzentration von | 0,15 g/m³ |
+
+nicht überschreiten.
+
+(7) Abweichend von Absatz 3 dürfen bei Einsatz von Gasen der öffentlichen Gasversorgung oder bei Einsatz von Flüssiggas in bestehenden Anlagen mit einer Feuerungswärmeleistung von weniger als 20 Megawatt die Emissionen an Kohlenmonoxid eine Massenkonzentration von 80 mg/m³ nicht überschreiten.
+
+(8) Abweichend von Absatz 5 Nummer 3 dürfen bei Einsatz von Biogas oder Klärgas in bestehenden Anlagen die Emissionen an Schwefeldioxid und Schwefeltrioxid im Abgas folgende Massenkonzentrationen, angegeben als Schwefeldioxid, nicht überschreiten:
+
+| 1. | in Anlagen mit einer Feuerungswärmeleistung von 5 Megawatt oder mehr | 170 mg/m³; |
+| --- | --- | --- |
+| 2. | in Anlagen mit einer Feuerungswärmeleistung von weniger als 5 Megawatt | 200 mg/m³. |
+
+> (+++ § 13: Zur Geltung vgl. § 14 Abs. 3 iVm Abs. 1 Satz 2 +++) (+++ § 13 Abs. 2 Satz 1: Zur Geltung vgl. § 16 Abs. 2 Satz 1 +++) (+++ § 13 Abs. 5: Zur Geltung vgl. § 16 Abs. 9 Satz 1 +++)
+
 ### § 14 — Emissionsgrenzwerte bei Einsatz von gasförmigen Brennstoffen in nicht genehmigungsbedürftigen mittelgroßen Feuerungsanlagen mit einer Feuerungswärmeleistung von weniger als 10 Megawatt
+
+(1) Nicht genehmigungsbedürftige mittelgroße Feuerungsanlagen mit einer Feuerungswärmeleistung von weniger als 10 Megawatt, die gasförmige Brennstoffe einsetzen, sind so zu errichten und zu betreiben, dass die Anforderungen dieses Absatzes, der Absätze 2 und 3 und des § 39 Absatz 4 Nummer 3 eingehalten werden. Der Betreiber hat sicherzustellen, dass Gasfeuerungsanlagen bei Einsatz von Gasen der öffentlichen Gasversorgung und von Flüssiggas so errichtet und betrieben werden, dass
+
+| 1. | die Emissionen an Kohlenmonoxid im Abgas eine Massenkonzentration von 80 mg/m³ nicht überschreiten; |
+| --- | --- |
+| 2. | die Emissionen an Stickstoffmonoxid und Stickstoffdioxid im Abgas eine Massenkonzentration von 0,10 g/m³, angegeben als Stickstoffdioxid, nicht überschreiten. |
+
+(2) Abweichend von Absatz 1 Satz 2 Nummer 1 dürfen bei bestehenden Anlagen die Emissionen an Kohlenmonoxid eine Massenkonzentration von 110 mg/m³ nicht überschreiten. Abweichend von Absatz 1 Satz 2 Nummer 2 dürfen bei bestehenden Anlagen die Emissionen an Stickstoffmonoxid und Stickstoffdioxid im Abgas eine Massenkonzentration von 0,15 g/m³, angegeben als Stickstoffdioxid, bis zum 31. Dezember 2035 nicht überschreiten.
 
 (3) Bei Einsatz von nicht in Absatz 1 Satz 2 genannten Gasen gelten die Anforderungen des § 13 entsprechend.
 
@@ -261,6 +448,12 @@ Der Betreiber hält die An- und Abfahrzeiten von Feuerungsanlagen möglichst kur
 (1) Gasturbinenanlagen sind so zu errichten und zu betreiben, dass die Anforderungen der Absätze 2, 3 Satz 1, des Absatzes 4 Satz 1, der Absätze 5, 7 Satz 1, der Absätze 8, 9, 10 Satz 1 bis 3, des Absatzes 11 und des § 39 Absatz 4 Nummer 5 eingehalten werden.
 
 (2) Der Betreiber hat sicherzustellen, dass die Rußzahl bei Einsatz flüssiger Brennstoffe im Dauerbetrieb den Wert 2 und beim Anfahren den Wert 4 nicht überschreitet.
+
+(3) Die Emissionen an Kohlenmonoxid im Abgas dürfen bei Betrieb mit einer Last von 70 Prozent oder mehr eine Massenkonzentration von 0,10 g/m³ nicht überschreiten. Für den Betrieb bei Lasten unter 70 Prozent legt die zuständige Behörde den zu überwachenden Teillastbereich sowie die in diesem Bereich einzuhaltende Emissionsbegrenzung fest.
+
+(4) Bei Einsatz von Erdgas dürfen die Emissionen an Stickstoffmonoxid und Stickstoffdioxid im Abgas bei Betrieb mit einer Last von 70 Prozent oder mehr eine Massenkonzentration von 50 mg/m³, angegeben als Stickstoffdioxid, nicht überschreiten. Für den Betrieb bei Lasten unter 70 Prozent legt die zuständige Behörde den zu überwachenden Teillastbereich sowie die in diesem Bereich einzuhaltende Emissionsbegrenzung fest.
+
+(5) Bei Einsatz von sonstigen gasförmigen oder von flüssigen Brennstoffen dürfen die Emissionen an Stickstoffmonoxid und Stickstoffdioxid im Abgas eine Massenkonzentration von 75 mg/m³, angegeben als Stickstoffdioxid, nicht überschreiten.
 
 (6) Abweichend von Absatz 4 Satz 1 und Absatz 5 sind bei Gasturbinen, die ausschließlich dem Notbetrieb dienen, die Emissionsgrenzwerte für Stickstoffoxide nicht anzuwenden.
 
@@ -272,13 +465,54 @@ Der Betreiber hält die An- und Abfahrzeiten von Feuerungsanlagen möglichst kur
 
 3. Dieselkraftstoffe mit einem Massengehalt an Schwefel nach der Verordnung über die Beschaffenheit und die Auszeichnung der Qualitäten von Kraft- und Brennstoffen.
 
+Abweichend von Satz 1 dürfen andere Brennstoffe verwendet werden, wenn gleichwertige Maßnahmen zur Emissionsminderung angewendet werden.
+
+(8) Abweichend von Absatz 4 dürfen in bestehenden Anlagen die Emissionen an Stickstoffmonoxid und Stickstoffdioxid im Abgas bei Betrieb mit einer Last von 70 Prozent oder mehr folgende Massenkonzentrationen, angegeben als Stickstoffdioxid, nicht überschreiten:
+
+| 1. | bei Einsatz von Erdgas | 75 mg/m³; |
+| --- | --- | --- |
+| 2. | bei Einsatz von sonstigen gasförmigen oder flüssigen Brennstoffen | 120 mg/m³. |
+
+(9) Abweichend von Absatz 4 Satz 1 und Absatz 5 dürfen bei bestehenden Anlagen, die ausschließlich zur Abdeckung der Spitzenlast bei der Energieversorgung bis zu 300 Stunden jährlich in Betrieb sind, die Emissionen an Stickstoffmonoxid und Stickstoffdioxid folgende Massenkonzentrationen, angegeben als Stickstoffdioxid, nicht überschreiten:
+
+| 1. | bei Einsatz von Erdgas | 0,15 g/m³; |
+| --- | --- | --- |
+| 2. | bei Einsatz von sonstigen gasförmigen Brennstoffen oder flüssigen Brennstoffen | 0,20 g/m³. |
+
+(10) Bei Einsatz gasförmiger Brennstoffe gelten die Anforderungen des § 13 Absatz 5 an die Emissionen von Schwefeloxiden entsprechend. Die Emissionsgrenzwerte sind auf einen Bezugssauerstoffgehalt von 15 Prozent umzurechnen. Abweichend von Satz 1 dürfen in Anlagen, die keine bestehenden Anlagen sind, bei Einsatz von Koksofengas oder Hochofengas die Emissionen an Schwefeldioxid und Schwefeltrioxid im Abgas eine Massenkonzentration von 15 mg/m³, angegeben als Schwefeldioxid, nicht überschreiten. Die Anforderungen nach Satz 1 gelten für Anlagen, die Erdgas einsetzen, als erfüllt, wenn einmalig sowie zusätzlich jeweils nach Anbieterwechsel oder nach einer Änderung der Gasqualität durch den Anbieter nachgewiesen wird, dass der Gesamtschwefelgehalt des eingesetzten Erdgases den Anforderungen an die Gasbeschaffenheit des DVGW-Arbeitsblatts G 260 vom März 2013 für Gase der 2. Gasfamilie entspricht.
+
+(11) Die Emissionen an Formaldehyd im Abgas dürfen bei Betrieb mit einer Last von 70 Prozent oder mehr die Massenkonzentration von 5 mg/m³ nicht überschreiten. Für den Betrieb bei einer Last unter 70 Prozent legt die zuständige Behörde den zu überwachenden Teillastbereich sowie die in diesem Bereich einzuhaltende Emissionsbegrenzung fest.
+
 ### § 16 — Emissionsgrenzwerte für Verbrennungsmotoranlagen
 
 (1) Verbrennungsmotoranlagen sind so zu errichten und zu betreiben, dass die Anforderungen des Absatzes 2 Satz 1, der Absätze 3, 4 Satz 1, des Absatzes 5 Satz 1, 6 und 7, des Absatzes 6 Satz 1, des Absatzes 7 Satz 1, des Absatzes 8 Satz 1, des Absatzes 9 Satz 1, der Absätze 10, 11 Satz 1, der Absätze 12 bis 15, des § 39 Absatz 4 Nummer 5 bis 7 und Absatz 5 bis 8 eingehalten werden.
 
 (2) Bei Einsatz gasförmiger Brennstoffe mit Ausnahme von Gasen der öffentlichen Gasversorgung, Flüssiggas, Biogas, Klärgas und Wasserstoffgas gelten für die Gesamtstaubemissionen die Anforderungen des § 13 Absatz 2 Satz 1 entsprechend. Die in § 13 Absatz 2 Satz 1 genannten Emissionsgrenzwerte sind auf einen Bezugssauerstoffgehalt von 5 Prozent umzurechnen.
 
+(3) Bei Einsatz von Heizöl EL nach DIN 51603 Teil 1, Ausgabe März 2017, von Heizölen nach DIN SPEC 51603 Teil 6, Ausgabe März 2017, von Dieselkraftstoff nach DIN EN 590, Ausgabe April 2014, von Methanol, Ethanol, Pflanzenölen oder Pflanzenölmethylestern darf der Gesamtstaub im Abgas eine Massenkonzentration von 20 mg/m³ nicht überschreiten.
+
 (4) Bei Einsatz sonstiger flüssiger Brennstoffe gelten für die Emissionen von Gesamtstaub die Anforderungen des § 11 Absatz 4 entsprechend. Die in § 11 Absatz 4 genannten Emissionsgrenzwerte sind auf einen Bezugssauerstoffgehalt von 5 Prozent umzurechnen.
+
+(5) Bei Einsatz flüssiger Brennstoffe in Anlagen, die zur Abdeckung der Spitzenlast bei der Energieversorgung bis zu 300 Stunden jährlich in Betrieb sind oder ausschließlich dem Notbetrieb dienen, hat der Betreiber die Anlage mit einem Rußfilter nach dem Stand der Technik auszustatten. Satz 1 gilt nicht für bestehende Anlagen. Der Betreiber hat der zuständigen Behörde innerhalb von vier Monaten nach Inbetriebnahme eine Prüfbescheinigung darüber vorzulegen, dass die Emissionen an Gesamtstaub eine Massenkonzentration von 5 mg/m³ nicht überschreiten. Der Betreiber hat den Rußfilter ordnungsgemäß zu warten. Der Betreiber kann auf den Einbau eines Rußfilters nach Satz 1 verzichten. In diesem Fall darf die Emission an Gesamtstaub eine Massenkonzentration von 50 mg/m³ nicht überschreiten. Bei Einsatz flüssiger Brennstoffe in bestehenden Anlagen, die zur Abdeckung der Spitzenlast bei der Energieversorgung bis zu 300 Stunden jährlich in Betrieb sind oder ausschließlich dem Notbetrieb dienen, darf der Gesamtstaub eine Massenkonzentration von 80 mg/m³ nicht überschreiten.
+
+(6) Die Emissionen an Kohlenmonoxid im Abgas dürfen folgende Massenkonzentrationen nicht überschreiten:
+
+| 1. | bei Motoren, die mit flüssigen Brennstoffen betrieben werden, | 0,30 g/m³; |
+| --- | --- | --- |
+| 2. | bei Motoren, die mit Biogas, Klärgas, Grubengas oder mit Gasen aus der thermochemischen Vergasung von naturbelassenem Holz betrieben werden, | 0,50 g/m³; |
+| 3. | bei Motoren, die mit anderen Brennstoffen, insbesondere mit Gasen der öffentlichen Gasversorgung oder mit Flüssiggas, betrieben werden, | 0,25 g/m³. |
+
+Satz 1 ist nicht anzuwenden bei Verbrennungsmotoranlagen, die zur Abdeckung der Spitzenlast bei der Energieversorgung bis zu 300 Stunden jährlich in Betrieb sind oder ausschließlich dem Notbetrieb dienen. Bei Anlagen nach Satz 2 sind die Möglichkeiten der Emissionsminderung für Kohlenmonoxid durch motorische Maßnahmen nach dem Stand der Technik auszuschöpfen.
+
+(7) Die Emissionen an Stickstoffmonoxid und Stickstoffdioxid im Abgas dürfen folgende Massenkonzentrationen, angegeben als Stickstoffdioxid, nicht überschreiten:
+
+| 1. | bei Motoren, die mit flüssigen Brennstoffen betrieben werden, | 0,1 g/m³; |
+| --- | --- | --- |
+| 2. | bei Motoren, die mit Klärgas, Grubengas oder Gasen aus der thermochemischen Vergasung von naturbelassenem Holz betrieben werden, | 0,50 g/m³; |
+| 3. | bei Motoren, die mit Biogas betrieben werden, | 0,1 g/m³; |
+| 4. | bei Motoren, die mit anderen als in den Nummern 1 bis 3 genannten Brennstoffen, insbesondere mit Gasen der öffentlichen Gasversorgung oder Flüssiggas, betrieben werden, | 0,1 g/m³. |
+
+Die Emissionsgrenzwerte für Stickstoffoxide nach Satz 1 Nummer 1, 3 und 4 sind nicht anzuwenden bei Verbrennungsmotoranlagen, die weniger als 300 Stunden pro Jahr betrieben werden oder ausschließlich dem Notbetrieb dienen. Bei Anlagen nach Satz 1 Nummer 3, die weniger als 300 Stunden pro Jahr betrieben werden, gilt der Emissionsgrenzwert nach Satz 1 Nummer 2. Bei Anlagen nach Satz 2 sind die Möglichkeiten der Emissionsminderung für Stickstoffoxide durch motorische Maßnahmen nach dem Stand der Technik auszuschöpfen.
 
 (8) Bei Einsatz flüssiger mineralischer Brennstoffe dürfen nur folgende Brennstoffe verwendet werden:
 
@@ -287,6 +521,41 @@ Der Betreiber hält die An- und Abfahrzeiten von Feuerungsanlagen möglichst kur
 2. Heizöle nach DIN SPEC 51603 Teil 6, Ausgabe März 2017, mit einem Massengehalt an Schwefel für leichtes Heizöl nach der Verordnung über die Beschaffenheit und die Auszeichnung der Qualitäten von Kraft- und Brennstoffen;
 
 3. Dieselkraftstoffe mit einem Massengehalt an Schwefel nach der Verordnung über die Beschaffenheit und die Auszeichnung der Qualitäten von Kraft- und Brennstoffen.
+
+Abweichend von Satz 1 dürfen andere Brennstoffe verwendet werden, wenn gleichwertige Maßnahmen zur Emissionsminderung angewendet werden.
+
+(9) Bei Einsatz gasförmiger Brennstoffe gelten die Anforderungen des § 13 Absatz 5 an die Emissionen von Schwefeldioxid und Schwefeltrioxid entsprechend. Die Emissionsgrenzwerte sind auf einen Bezugssauerstoffgehalt von 5 Prozent umzurechnen. Abweichend von Satz 1 dürfen die Emissionen von Schwefeldioxid und Schwefeltrioxid im Abgas bei Einsatz von Hochofengas und Koksofengas eine Massenkonzentration von 0,04 g/m³, angegeben als Schwefeldioxid, nicht überschreiten. Die Anforderungen nach Satz 1 gelten für Anlagen, die Erdgas einsetzen, als erfüllt, wenn einmalig sowie zusätzlich jeweils nach Anbieterwechsel oder nach einer Änderung der Gasqualität durch den Anbieter nachgewiesen wird, dass der Gesamtschwefelgehalt des eingesetzten Erdgases den Anforderungen an die Gasbeschaffenheit des DVGW-Arbeitsblatts G 260 vom März 2013 für Gase der 2. Gasfamilie entspricht. Satz 1 ist nicht anzuwenden bei Verbrennungsmotoranlagen, die zur Abdeckung der Spitzenlast bei der Energieversorgung bis zu 300 Stunden jährlich in Betrieb sind oder ausschließlich dem Notbetrieb dienen.
+
+(10) Die Emissionen an Formaldehyd im Abgas dürfen folgende Massenkonzentrationen nicht überschreiten:
+
+| 1. | bei Zündstrahl- oder Magermotoren, die mit Biogas, Erdgas, Klärgas oder Grubengas betrieben werden, | 20 mg/m³; |
+| --- | --- | --- |
+| 2. | bei Motoren, die mit flüssigen Brennstoffen betrieben werden, | 20 mg/m³; |
+| 3. | bei Motoren, die mit sonstigen Brennstoffen, insbesondere mit Gasen aus der thermochemischen Vergasung von naturbelassenem Holz, betrieben werden, | 10 mg/m³; |
+| 4. | bei Motoren, die ausschließlich dem Notbetrieb dienen, | 60 mg/m³; |
+| 5. | bei nicht in den Nummern 1 bis 4 genannten Motoren | 5 mg/m³. |
+
+(11) Die Emissionen an organischen Stoffen im Abgas dürfen ab dem 1. Januar 2025 folgende Massenkonzentrationen, angegeben als Gesamtkohlenstoff, nicht überschreiten:
+
+| 1. | bei Motoren, die mit Biogas, Klärgas oder Grubengas betrieben werden, | 1,3 g/m³; |  |
+| --- | --- | --- | --- |
+| 2. | bei Motoren, die mit Gasen der öffentlichen Gasversorgung oder mit Flüssiggas betrieben werden, |  |  |
+|  | a) | bei Fremdzündungsmotoren im Magerbetrieb und bei Selbstzündungsmotoren | 1,3 g/m³; |
+|  | b) | bei nicht in Buchstabe a genannten Fremdzündungsmotoren | 0,30 g/m³. |
+
+Bis zum 31. Dezember 2024 gelten die Anforderungen der Technischen Anleitung zur Reinhaltung der Luft in der Fassung vom 24. Juli 2002 (GMBI S. 511) fort. Satz 1 ist nicht anzuwenden bei Verbrennungsmotoranlagen, die zur Abdeckung der Spitzenlast bei der Energieversorgung bis zu 300 Stunden jährlich in Betrieb sind oder ausschließlich dem Notbetrieb dienen.
+
+(12) Bei Verbrennungsmotoranlagen, die mit Gasen aus der thermochemischen Vergasung von Holz betrieben werden, dürfen die Emissionen an Benzol eine Massenkonzentration von 1,0 mg/m³ nicht überschreiten.
+
+(13) Abweichend von Absatz 10 dürfen bei bestehenden Zündstrahl- oder Magermotoren, die mit Biogas, Erdgas, Grubengas oder Klärgas betrieben werden, die Emissionen an Formaldehyd im Abgas eine Massenkonzentration von 30 mg/m³ nicht überschreiten.
+
+(14) Bei Einsatz von Deponiegas gelten die Anforderungen des Absatzes 2 für Biogas und Klärgas in Bezug auf die Gesamtstaubemissionen und die Anforderungen des Absatzes 7 Satz 1 Nummer 2 für Klärgas in Bezug auf die Emissionen an Stickstoffmonoxid und Stickstoffdioxid entsprechend. Abweichend von Absatz 6 dürfen bei Einsatz von Deponiegas die Emissionen an Kohlenmonoxid im Abgas eine Massenkonzentration von 0,65 g/m³ nicht überschreiten. Abweichend von Absatz 10 dürfen bei Einsatz von Deponiegas die Emissionen an Formaldehyd im Abgas eine Massenkonzentration von 40 mg/m³ nicht überschreiten.
+
+(15) Abweichend von Absatz 9 dürfen bei Einsatz von Deponiegas die Emissionen an Schwefeldioxid und Schwefeltrioxid im Abgas die folgenden Massenkonzentrationen, angegeben als Schwefeldioxid, nicht überschreiten:
+
+| 1. | bei bestehenden Anlagen mit einer Feuerungswärmeleistung von weniger als 1 Megawatt | 0,31 g/m³; |
+| --- | --- | --- |
+| 2. | bei nicht in Nummer 1 genannten Anlagen | 31 mg/m³. |
 
 > § 16 Abs. 7 Satz 1 Nr. 4 Kursivdruck: Aufgrund offensichtlicher Unrichtigkeit wurde das Wort "Brenstoffen" durch "Brennstoffen" ersetzt
 
@@ -420,6 +689,8 @@ Der Betreiber hält die An- und Abfahrzeiten von Feuerungsanlagen möglichst kur
 
 (6) Bei Verbrennungsmotoranlagen, die mit Oxidationskatalysatoren ausgestattet sind, hat der Betreiber Nachweise über den kontinuierlichen effektiven Betrieb des Katalysators zu führen.
 
+(7) Der Betreiber einer Verbrennungsmotoranlage hat Nachweise über die dauerhafte Einhaltung der Emissionsgrenzwerte für Stickstoffoxide, zum Beispiel über den kontinuierlichen effektiven Betrieb der Abgasreinigungseinrichtung, zu führen. Der Betreiber einer Gasmotoranlage nach dem Magergasprinzip hat die Emissionen an Stickstoffoxiden im Abgas jedes Motors mit geeigneten qualitativen Messeinrichtungen wie beispielsweise NOx-Sensoren als Tagesmittelwert zu überwachen.
+
 (8) Der Betreiber hat bei Verbrennungsmotoranlagen mit einer Feuerungswärmeleistung von 1 Megawatt oder mehr die Emissionen an Stickstoffmonoxid und Stickstoffdioxid, anzugeben als Stickstoffdioxid, jährlich zu ermitteln.
 
 (9) Der Betreiber hat abweichend von Absatz 8 bei Verbrennungsmotoranlagen, die weniger als 300 Stunden pro Jahr betrieben werden oder ausschließlich dem Notbetrieb dienen, die Emissionen an Stickstoffmonoxid und Stickstoffdioxid, anzugeben als Stickstoffdioxid, alle drei Jahre zu ermitteln.
@@ -538,6 +809,8 @@ Der Betreiber hat vor Inbetriebnahme einer Anlage für die Messungen zur Festste
 
 9. des Abgasverlustes nach § 22 Absatz 6 Satz 1.
 
+Der Betreiber hat zudem Messungen nach Satz 1 spätestens vier Monate nach einer emissionsrelevanten Änderung der Feuerungsanlage vornehmen zu lassen.
+
 (2) Der Betreiber einer bestehenden Anlage, für die bei Inkrafttreten dieser Verordnung noch keine Messung nach Absatz 1 durchgeführt wurde, hat die erste regelmäßige Messung nach § 21 Absatz 6, § 22 Absatz 2 und 4, § 23 Absatz 1, 4 Nummer 1, Absatz 5 Nummer 1 und Absatz 9 Nummer 1, § 24 Absatz 1, 4 Satz 1, Absatz 8, 10 bis 13, § 25 Absatz 1, 4 und 5 bis zum 20. Juni 2020 und nach § 21 Absatz 7 bis 9, § 22 Absatz 3, 5 und 6, § 23 Absatz 2, 4 Nummer 2, Absatz 5 Nummer 2, Absatz 9 Nummer 2 und Absatz 10, § 24 Absatz 2, 4 Satz 2, Absatz 9, 10, 12 und 14, § 25 Absatz 2, 4 und 6 bis zum 20. Juni 2022 nach den Vorgaben der Absätze 3 bis 6 und 9 vornehmen zu lassen.
 
 (3) Während jeder Einzelmessung muss die Anlage unter stabilen Bedingungen und bei einer repräsentativen gleichmäßigen Last laufen. Insbesondere An- und Abfahrzeiten sind in diesem Zusammenhang auszunehmen. Abweichend von Satz 1 hat die Einzelmessung zur Überprüfung der Einhaltung der Anforderungen nach § 16 Absatz 11 bei Volllast zu erfolgen, soweit dies bei Einsatz von Biogas, Grubengas, Klärgas oder Deponiegas möglich ist.
@@ -574,7 +847,13 @@ Der Betreiber hat vor Inbetriebnahme einer Anlage für die Messungen zur Festste
 
 3. die Schornsteinhöhe auch für einen als Ausnahme zugelassenen Emissionsgrenzwert ausgelegt ist und
 
-4. die Ausnahmen den Anforderungen aus dem Recht der Europäischen Union nicht entgegenstehen, insbesondere nicht a)der Richtlinie 2010/75/EU des Europäischen Parlaments und des Rates vom 24. November 2010 über Industrieemissionen (integrierte Vermeidung und Verminderung der Umweltverschmutzung) (ABl. L 334 vom 17.12.2010, S. 17; L 158 vom 19.6.2012, S. 25),b)der Richtlinie (EU) 2015/2193 des Europäischen Parlaments und des Rates vom 25. November 2015 zur Begrenzung der Emissionen bestimmter Schadstoffe aus mittelgroßen Feuerungsanlagen in die Luft (ABl. L 313 vom 28.11.2015, S. 1) undc)der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates vom 21. Oktober 2009 zur Schaffung eines Rahmens für die Festlegung von Anforderungen an die umweltgerechte Gestaltung energieverbrauchsrelevanter Produkte (ABl. L 285 vom 31.10.2009, S. 10). der Richtlinie 2010/75/EU des Europäischen Parlaments und des Rates vom 24. November 2010 über Industrieemissionen (integrierte Vermeidung und Verminderung der Umweltverschmutzung) (ABl. L 334 vom 17.12.2010, S. 17; L 158 vom 19.6.2012, S. 25), der Richtlinie (EU) 2015/2193 des Europäischen Parlaments und des Rates vom 25. November 2015 zur Begrenzung der Emissionen bestimmter Schadstoffe aus mittelgroßen Feuerungsanlagen in die Luft (ABl. L 313 vom 28.11.2015, S. 1) und der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates vom 21. Oktober 2009 zur Schaffung eines Rahmens für die Festlegung von Anforderungen an die umweltgerechte Gestaltung energieverbrauchsrelevanter Produkte (ABl. L 285 vom 31.10.2009, S. 10).
+4. die Ausnahmen den Anforderungen aus dem Recht der Europäischen Union nicht entgegenstehen, insbesondere nicht
+
+a) der Richtlinie 2010/75/EU,
+
+b) der Richtlinie (EU) 2015/2193 des Europäischen Parlaments und des Rates vom 25. November 2015 zur Begrenzung der Emissionen bestimmter Schadstoffe aus mittelgroßen Feuerungsanlagen in die Luft (ABl. L 313 vom 28.11.2015, S. 1) und
+
+c) der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates vom 21. Oktober 2009 zur Schaffung eines Rahmens für die Festlegung von Anforderungen an die umweltgerechte Gestaltung energieverbrauchsrelevanter Produkte (ABl. L 285 vom 31.10.2009, S. 10).
 
 (2) Die zuständige Behörde kann eine Abweichung von der Verpflichtung zur Einhaltung der in den §§ 13, 14 und 16 vorgesehenen Emissionsgrenzwerte in den Fällen gewähren, in denen eine mittelgroße Feuerungs- oder Verbrennungsmotoranlage, in der regelmäßig gasförmiger Brennstoff eingesetzt wird, wegen einer plötzlichen Unterbrechung der Gasversorgung ausnahmsweise auf andere Brennstoffe ausweichen muss und aus diesem Grund mit einer sekundären Emissionsminderungsvorrichtung ausgestattet werden müsste. Eine solche Abweichung wird für einen Zeitraum von nicht mehr als zehn Tagen gewährt, es sei denn, der Betreiber weist der zuständigen Behörde nach, dass ein längerer Zeitraum gerechtfertigt ist.
 
@@ -595,6 +874,8 @@ Andere oder weitergehende Anforderungen nach anderen Gesetzen oder Rechtsverordn
 2. der Tierische Nebenprodukte-Beseitigungsverordnung vom 27. Juli 2006 (BGBl. I S. 1735), die zuletzt durch Artikel 3 des Gesetzes vom 4. Dezember 2018 (BGBl. I S. 2254) geändert worden ist, und
 
 3. der Verordnung über Großfeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen.
+
+Satz 1 gilt entsprechend für Anforderungen nach der Technischen Anleitung zur Reinhaltung der Luft.
 
 ### § 35 — Ordnungswidrigkeiten
 
@@ -692,19 +973,41 @@ Die zuständige oberste Landesbehörde oder die nach Landesrecht bestimmte Behö
 
 2. bei Anlagen mit Zerstäubungsbrennern, die bis zum 1. Oktober 1988 sowie in dem in Artikel 3 des Einigungsvertrages genannten Gebiet bis zum 3. Oktober 1990 errichtet worden sind, abweichend von § 12 Absatz 1 Satz 2 Nummer 1 bis zum 31. Dezember 2024 die Rußzahl den Wert 2 nicht überschreiten darf; dies gilt nicht für Anlagen, bei denen seit den dort genannten Zeitpunkten eine emissionsrelevante Änderung vorgenommen worden ist oder bei denen eine emissionsrelevante Änderung vorgenommen wird;
 
-3. bei bestehenden Anlagen zur Verbrennung von Prozessgasen, die Stickstoffverbindungen enthalten, abweichend von § 13 Absatz 4 Nummer 2 und § 14 Absatz 1 Satz 2 Nummer 2 die Emissionen an Stickstoffmonoxid und Stickstoffdioxid im Abgas eine Massenkonzentration von 0,25 g/m3, angegeben als Stickstoffdioxid, nicht überschreiten dürfen; dies gilt für a)Anlagen mit einer Feuerungswärmeleistung von 5 Megawatt oder mehr ab dem 1. Januar 2025 undb)Anlagen mit einer Feuerungswärmeleistung von weniger als 5 Megawatt ab dem 1. Januar 2030;bis zu den genannten Zeitpunkten sind die Emissionen durch Maßnahmen nach dem Stand der Technik zu begrenzen; Anlagen mit einer Feuerungswärmeleistung von 5 Megawatt oder mehr ab dem 1. Januar 2025 und Anlagen mit einer Feuerungswärmeleistung von weniger als 5 Megawatt ab dem 1. Januar 2030;
+3. bei bestehenden Anlagen zur Verbrennung von Prozessgasen, die Stickstoffverbindungen enthalten, abweichend von § 13 Absatz 4 Nummer 2 und § 14 Absatz 1 Satz 2 Nummer 2 die Emissionen an Stickstoffmonoxid und Stickstoffdioxid im Abgas eine Massenkonzentration von 0,25 g/m³, angegeben als Stickstoffdioxid, nicht überschreiten dürfen; dies gilt für
 
-4. bei bestehenden mittelgroßen Feuerungsanlagen mit einer Feuerungswärmeleistung von weniger als 5 Megawatt bei Einsatz von Erdölgas, das als Brennstoff zur Dampferzeugung bei Tertiärmaßnahmen zur Erdölförderung verwendet wird, § 13 Absatz 5 Nummer 4 und 6 ab dem 1. Januar 2030 gilt; bei diesen Anlagen dürfen bis zum 31. Dezember 2029 die Emissionen an Schwefeldioxid und Schwefeltrioxid einen Emissionsgrenzwert von 1,7 g/m3, angegeben als Schwefeldioxid, nicht überschreiten;
+a) Anlagen mit einer Feuerungswärmeleistung von 5 Megawatt oder mehr ab dem 1. Januar 2025 und
+
+b) Anlagen mit einer Feuerungswärmeleistung von weniger als 5 Megawatt ab dem 1. Januar 2030;
+
+bis zu den genannten Zeitpunkten sind die Emissionen durch Maßnahmen nach dem Stand der Technik zu begrenzen;
+
+4. bei bestehenden mittelgroßen Feuerungsanlagen mit einer Feuerungswärmeleistung von weniger als 5 Megawatt bei Einsatz von Erdölgas, das als Brennstoff zur Dampferzeugung bei Tertiärmaßnahmen zur Erdölförderung verwendet wird, § 13 Absatz 5 Nummer 4 und 6 ab dem 1. Januar 2030 gilt; bei diesen Anlagen dürfen bis zum 31. Dezember 2029 die Emissionen an Schwefeldioxid und Schwefeltrioxid einen Emissionsgrenzwert von 1,7 g/m³, angegeben als Schwefeldioxid, nicht überschreiten;
 
 5. bei bestehenden Gasturbinen- und Verbrennungsmotoranlagen mit einer Feuerungswärmeleistung von weniger als 5 Megawatt bei Einsatz von Erdölgas, das als Brennstoff zur Dampferzeugung bei Tertiärmaßnahmen zur Erdölförderung verwendet wird, § 15 Absatz 10 und § 16 Absatz 9 ab dem 1. Januar 2030 gelten; Nummer 4 zweiter Halbsatz gilt entsprechend; der Emissionsgrenzwert nach Nummer 4 zweiter Halbsatz ist für Gasturbinenanlagen auf einen Sauerstoffbezugswert von 15 Prozent und für Verbrennungsmotoranlagen auf einen Sauerstoffbezugswert von 5 Prozent umzurechnen;
 
-6. bestehende Anlagen zur Verbrennung von Deponiegas a)mit einer Feuerungswärmeleistung von 5 Megawatt oder mehr die Anforderungen des § 16 Absatz 15 an die Emissionen an Schwefeloxiden ab dem 1. Januar 2025 erfüllen müssen undb)mit einer Feuerungswärmeleistung von mindestens 1 Megawatt bis weniger als 5 Megawatt die Anforderungen des § 16 Absatz 15 an die Emissionen an Schwefeloxiden ab dem 1. Januar 2030 erfüllen müssen;bis zu den genannten Zeitpunkten dürfen die Emissionen an Schwefeldioxid und Schwefeltrioxid im Abgas eine Massenkonzentration, angegeben als Schwefeldioxid, von 0,31 g/m3 nicht überschreiten; mit einer Feuerungswärmeleistung von 5 Megawatt oder mehr die Anforderungen des § 16 Absatz 15 an die Emissionen an Schwefeloxiden ab dem 1. Januar 2025 erfüllen müssen und mit einer Feuerungswärmeleistung von mindestens 1 Megawatt bis weniger als 5 Megawatt die Anforderungen des § 16 Absatz 15 an die Emissionen an Schwefeloxiden ab dem 1. Januar 2030 erfüllen müssen;
+6. bestehende Anlagen zur Verbrennung von Deponiegas
 
-7. bestehende Zündstrahl- und Magergasmotoren, die mit Biogas, Erdgas, Grubengas oder Klärgas betrieben werden, die Anforderungen des § 16 Absatz 13 ab dem 20. Juni 2019 einhalten müssen. Abweichend gelten für bestehende Zündstrahl- und Magergasmotoren, die mit Biogas, Erdgas, Grubengas oder Klärgas betrieben werden und bei denen bei der letzten Emissionsmessung vor dem 5. Dezember 2016 Emissionen an Formaldehyd im Abgas von bis zu 40 mg/m3 gemessen wurden, die Anforderungen des § 16 Absatz 13 ab dem 5. Februar 2019.
+a) mit einer Feuerungswärmeleistung von 5 Megawatt oder mehr die Anforderungen des § 16 Absatz 15 an die Emissionen an Schwefeloxiden ab dem 1. Januar 2025 erfüllen müssen und
+
+b) mit einer Feuerungswärmeleistung von mindestens 1 Megawatt bis weniger als 5 Megawatt die Anforderungen des § 16 Absatz 15 an die Emissionen an Schwefeloxiden ab dem 1. Januar 2030 erfüllen müssen;
+
+bis zu den genannten Zeitpunkten dürfen die Emissionen an Schwefeldioxid und Schwefeltrioxid im Abgas eine Massenkonzentration, angegeben als Schwefeldioxid, von 0,31 g/m³ nicht überschreiten;
+
+7. bestehende Zündstrahl- und Magergasmotoren, die mit Biogas, Erdgas, Grubengas oder Klärgas betrieben werden, die Anforderungen des § 16 Absatz 13 ab dem 20. Juni 2019 einhalten müssen. Abweichend gelten für bestehende Zündstrahl- und Magergasmotoren, die mit Biogas, Erdgas, Grubengas oder Klärgas betrieben werden und bei denen bei der letzten Emissionsmessung vor dem 5. Dezember 2016 Emissionen an Formaldehyd im Abgas von bis zu 40 mg/m³ gemessen wurden, die Anforderungen des § 16 Absatz 13 ab dem 5. Februar 2019.
+
+(5) Abweichend von § 16 Absatz 7 Satz 1 Nummer 4 dürfen bei Motoren, die mit Gasen der öffentlichen Gasversorgung oder mit Flüssiggas betrieben werden, die Emissionen an Stickstoffmonoxid und Stickstoffdioxid im Abgas bis zum 31. Dezember 2024 die Massenkonzentration, angegeben als Stickstoffdioxid, von 0,25 g/m³ nicht überschreiten. Abweichend von § 16 Absatz 7 Satz 1 Nummer 3 dürfen bei Motoren, die mit Biogas betrieben werden, die Emissionen an Stickstoffmonoxid und Stickstoffdioxid im Abgas bis zum 31. Dezember 2022 die Massenkonzentration, angegeben als Stickstoffdioxid, von 0,50 g/m³ nicht überschreiten. Abweichend von den Sätzen 1 und 2 sowie von § 16 Absatz 7 Satz 1 gelten bei bestehenden Motoren, die mit Biogas oder mit anderen als den in § 16 Absatz 7 Satz 1 Nummer 1 bis 3 genannten Brennstoffen, insbesondere mit Gasen der öffentlichen Gasversorgung oder Flüssiggas, betrieben werden, die Anforderungen der Technischen Anleitung zur Reinhaltung der Luft in der Fassung vom 24. Juli 2002 (GMBl S. 511) bis zum 31. Dezember 2028 fort.
+
+(6) Abweichend von § 16 Absatz 10 Nummer 1 dürfen die Emissionen an Formaldehyd in Zündstrahl- oder Magermotoren, die mit Biogas, Erdgas, Klärgas oder Grubengas betrieben werden, bis zum 31. Dezember 2019 im Abgas eine Massenkonzentration von 30 mg/m³ nicht überschreiten.
+
+(7) Abweichend von § 16 Absatz 11 Satz 1 dürfen bei Einsatz von Biogas die Emissionen an organischen Stoffen im Abgas die Massenkonzentration, angegeben als Gesamtkohlenstoff, von 1,3 g/m³ ab dem 1. Januar 2023 nicht überschreiten. Abweichend von Satz 1 dürfen die Emissionen an organischen Stoffen im Abgas bestehender Motoren die Massenkonzentration, angegeben als Gesamtkohlenstoff, von 1,3 g/m³ ab dem 1. Januar 2029 nicht überschreiten. Bis zu den in den Sätzen 1 und 2 genannten Zeitpunkten gelten die Anforderungen der Technischen Anleitung zur Reinhaltung der Luft in der Fassung vom 24. Juli 2002 (GMBl S. 511) fort.
+
+(8) Abweichend von § 16 Absatz 13 dürfen die Emissionen an Formaldehyd in Zündstrahl- oder Magermotoren, die mit Deponiegas betrieben werden, bis zum 31. Dezember 2024 eine Massenkonzentration im Abgas von 60 mg/m³ nicht überschreiten.
 
 (9) Die in den §§ 21 bis 26 genannten Messungen haben nur ab dem Zeitpunkt zu erfolgen, ab dem Emissionsgrenzwerte für die Anlagen gelten.
 
-### Anlage 1 — (zu § 6)
+### Anlage 1 — (zu § 6) Informationen, die der Betreiber der zuständigen Behörde vorzulegen hat
+
+(Fundstelle: BGBl. I 2019, 825)
 
 1. Feuerungswärmeleistung der Feuerungsanlage (in Megawatt);
 
@@ -726,15 +1029,51 @@ Die zuständige oberste Landesbehörde oder die nach Landesrecht bestimmte Behö
 
 10. Geokoordinaten des Schornsteins und Höhe über Gelände.
 
-### Anlage 2 — (zu § 28)
+### Anlage 2 — (zu § 28) Anforderungen an die Probenahme und Analyse, an die kontinuierlichen Messeinrichtungen und an die Validierung der Messergebnisse
 
-1. Der Wert des Konfidenzintervalls von 95 Prozent eines einzelnen Messergebnisses darf an der für den Tagesmittelwert festgelegten Emissionsbegrenzung die folgenden Prozentsätze dieser Emissionsbegrenzung nicht überschreiten: a)Kohlenmonoxid:10 Prozent; b)Schwefeldioxid:20 Prozent; c)Stickstoffoxide:20 Prozent; d)Gesamtstaub:30 Prozent; e)Ammoniak:40 Prozent. Kohlenmonoxid:10 Prozent; Schwefeldioxid:20 Prozent; Stickstoffoxide:20 Prozent; Gesamtstaub:30 Prozent; Ammoniak:40 Prozent.
+(Fundstelle: BGBl. I 2019, 826)
+
+1. Der Wert des Konfidenzintervalls von 95 Prozent eines einzelnen Messergebnisses darf an der für den Tagesmittelwert festgelegten Emissionsbegrenzung die folgenden Prozentsätze dieser Emissionsbegrenzung nicht überschreiten:
+
+a)
+
+| Kohlenmonoxid: | 10 Prozent; |
+| --- | --- |
+
+b)
+
+| Schwefeldioxid: | 20 Prozent; |
+| --- | --- |
+
+c)
+
+| Stickstoffoxide: | 20 Prozent; |
+| --- | --- |
+
+d)
+
+| Gesamtstaub: | 30 Prozent; |
+| --- | --- |
+
+e)
+
+| Ammoniak: | 40 Prozent. |
+| --- | --- |
 
 2. Die validierten Halbstunden- und Tagesmittelwerte werden auf Grund der gemessenen Halbstundenmittelwerte und nach Abzug der in der Kalibrierung ermittelten Messunsicherheit bestimmt.
 
 3. Die Probenahme und die Analyse aller Schadstoffe sowie die Referenzmessverfahren zur Kalibrierung automatischer Messsysteme sind nach CEN-Normen des Europäischen Komitees für Normung durchzuführen. Sind keine CEN-Normen verfügbar, so werden ISO-Normen, nationale Normen oder sonstige internationale Normen angewandt, die sicherstellen, dass Daten von gleichwertiger wissenschaftlicher Qualität ermittelt werden.
 
-### Anlage 3 — (zu § 30)
+### Anlage 3 — (zu § 30) Umrechnungsformel
+
+(Fundstelle: BGBl. I 2019, 827)
+
+Die gemessenen Emissionen sind nach folgender Gleichung auf den Bezugssauerstoffgehalt umzurechnen:
+
+|  | [Abbildung: siehe amtliche Fassung] |  |
+| --- | --- | --- |
+
+Es bedeuten:
 
 EB = Emissionen, bezogen auf den Bezugssauerstoffgehalt
 

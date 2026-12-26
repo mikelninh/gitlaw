@@ -8,6 +8,94 @@
 
 ### Inhaltsübersicht
 
+| 1. | Abschnitt |  |
+| --- | --- | --- |
+|  | Allgemeine Vorschriften |  |
+| § 1 | Geltungsbereich |  |
+| § 2 | Grundregel |  |
+| 2. | Abschnitt |  |
+|  | Vorschriften über den Betrieb |  |
+|  | 1. | Titel |
+|  |  | Betriebsleitung |
+| § 3 | Pflichten des Unternehmers |  |
+| § 4 | Betriebsleiter |  |
+| § 5 | Auswärtige Unternehmer |  |
+| § 6 | Meldepflicht |  |
+|  | 2. | Titel |
+|  |  | Fahrdienst |
+| § 7 | Grundregel |  |
+| § 8 | Verhalten im Fahrdienst |  |
+| § 9 | Verhalten bei Krankheit |  |
+| § 10 | Mitführen von Vorschriften und Fahrplänen |  |
+| § 11 | Fundsachen |  |
+|  | 3. | Titel |
+|  | Fahrgäste, Beförderungspflicht |  |
+| § 12 | (weggefallen) |  |
+| § 13 | Beförderung von Personen |  |
+| § 14 | Verhalten der Fahrgäste |  |
+| § 15 | Beförderung von Sachen |  |
+| 3. | Abschnitt |  |
+|  | Ausrüstung und Beschaffenheit der Fahrzeuge |  |
+|  | 1. | Titel |
+|  | Bestimmungen für alle Fahrzeuge |  |
+| § 16 | Anzuwendende Vorschriften |  |
+| § 17 | Zulässige Fahrzeuge |  |
+| § 18 | Ausrüstung |  |
+| § 19 | Beschaffenheit und Anbringung von Zeichen und Ausrüstungsgegenständen |  |
+|  | 2. | Titel |
+|  | Obusse und Kraftomnibusse |  |
+| § 20 | Beschriftung |  |
+| § 21 | Verständigung mit dem Fahrzeugführer |  |
+| § 22 | Stehplätze |  |
+| § 23 | Sitze im Gang |  |
+| § 24 | (weggefallen) |  |
+|  | 3. | Titel |
+|  | Taxen, Mietwagen und gebündelter Bedarfsverkehr |  |
+| § 25 | Türen, Alarmanlage und Trennwand |  |
+| § 26 | Kenntlichmachung |  |
+| § 27 | Ordnungsnummer, Unternehmeranschrift |  |
+| § 28 | Fahrpreisanzeiger |  |
+| § 28a | Navigationsgerät |  |
+| § 29 | Gepäck |  |
+| § 30 | Wegstreckenzähler |  |
+| § 31 | Fahrzeuge mit einer Genehmigung für den Taxen-, Mietwagenverkehr und den gebündelten Bedarfsverkehr |  |
+| 4. | Abschnitt |  |
+|  | Sondervorschriften |  |
+|  | 1. | Titel |
+|  | Obusverkehr und Linienverkehr mit Kraftfahrzeugen |  |
+| § 32 | Haltestellen |  |
+| § 33 | Kennzeichnung und Beschilderung |  |
+| § 34 | Sitzplätze für behinderte und andere sitzplatzbedürftige Personen |  |
+| § 35 | Übersicht über Linienverlauf und Haltestellen |  |
+| § 36 | Ausnahmen für Sonderformen des Linienverkehrs |  |
+|  | 2. | Titel |
+|  | Taxenverkehr |  |
+| § 37 | Beförderungsentgelte |  |
+| § 38 | Fahrweg |  |
+| § 39 | Benutzung des Taxischildes |  |
+|  | 3. | Titel |
+|  | Mietwagenverkehr |  |
+| § 40 | Beförderungsentgelte |  |
+| 5. | Abschnitt |  |
+|  | Sondervorschriften |  |
+|  | über die Untersuchungen der Fahrzeuge |  |
+| § 41 | Hauptuntersuchungen |  |
+| § 42 | Außerordentliche Hauptuntersuchungen |  |
+| 6. | Abschnitt |  |
+|  | Schluß- und Übergangsvorschriften |  |
+| § 43 | Ausnahmen |  |
+| § 44 | (weggefallen) |  |
+| § 45 | Ordnungswidrigkeiten |  |
+| § 46 | Berlin-Klausel |  |
+| § 47 | Inkrafttreten, Aufhebung von Rechtsvorschriften |  |
+| Anlage 1 | Abmessungen, Aufschrift und Beleuchtung des Taxischildes |  |
+| Anlage 2 | (weggefallen) |  |
+| Anlage 3 | Abmessungen und Beschriftung des Ordnungsnummern-Schildes |  |
+| Anlage 3a | Abmessungen und Beschriftung des Ordnungsnummern-Schildes für Mietwagen |  |
+| Anlage 3b | Abmessungen und Beschriftung des Ordnungsnummern-Schildes für gebündelten Bedarfsverkehr |  |
+| Anlage 4 | Abmessungen und Beschriftung des Schulbus-Schildes |  |
+| Anlage 5 | Sinnbild zur Kenntlichmachung von Sitzplätzen für behinderte und andere sitzplatzbedürftige Personen |  |
+
 ### Eingangsformel
 
 Auf Grund des § 57 Abs. 1 und 3 sowie des § 58 Abs. 1 Nr. 3 des Personenbeförderungsgesetzes (PBefG) vom 21. März 1961 (Bundesgesetzbl. I S. 241), zuletzt geändert durch das Gesetz zur Änderung der Gewerbeordnung und über die Einrichtung eines Gewerbezentralregisters vom 13. Juni 1974 (Bundesgesetzbl. I S. 1281), wird mit Zustimmung des Bundesrates verordnet:
@@ -204,8 +292,7 @@ Die der Personenbeförderung dienenden Fahrzeuge müssen mindestens zwei Achsen 
 
 Beim Einsatz der Fahrzeuge ist die Ausrüstung den jeweiligen Straßen- und Witterungsverhältnissen anzupassen. Wenn es die Umstände angezeigt erscheinen lassen, sind Winterreifen, Schneeketten, Spaten und Hacke sowie Abschleppseil oder -stange mitzuführen.
 
-### § 19 — Beschaffenheit und Anbringung von Zeichen und
-Ausrüstungsgegenständen
+### § 19 — Beschaffenheit und Anbringung von Zeichen und Ausrüstungsgegenständen
 
 Zeichen und Ausrüstungsgegenstände an oder im Fahrzeug müssen so beschaffen und angebracht sein, daß niemand gefährdet oder behindert wird.
 
@@ -217,7 +304,13 @@ Zeichen und Ausrüstungsgegenstände an oder im Fahrzeug müssen so beschaffen u
 
 1. auf den Längsseiten Name und Betriebssitz des Unternehmers; die Genehmigungsbehörde kann statt dessen Geschäftszeichen oder Wappen zulassen,
 
-2. die Bezeichnung der Türen, wenn im Obusverkehr und im Linienverkehr mit Kraftomnibussena)an diesen Türen nur ein- oder nur ausgestiegen werden darf, b)die Türen nur für bestimmte Fahrgastgruppen vorgesehen sind; an diesen Türen nur ein- oder nur ausgestiegen werden darf, die Türen nur für bestimmte Fahrgastgruppen vorgesehen sind; die Bezeichnung kann auch durch ein Sinnbild erfolgen.
+2. die Bezeichnung der Türen, wenn im Obusverkehr und im Linienverkehr mit Kraftomnibussen
+
+a) an diesen Türen nur ein- oder nur ausgestiegen werden darf,
+
+b) die Türen nur für bestimmte Fahrgastgruppen vorgesehen sind;
+
+die Bezeichnung kann auch durch ein Sinnbild erfolgen.
 
 (2) Die Beschriftungen oder Sinnbilder müssen eindeutig, gut sichtbar und deutlich lesbar sein. Ihre Wirkung darf durch andere Aufschriften oder Bildzeichen nicht beeinträchtigt werden.
 
@@ -228,6 +321,8 @@ Zeichen und Ausrüstungsgegenstände an oder im Fahrzeug müssen so beschaffen u
 1. zur Erteilung von Fahr- oder Halteaufträgen durch das Betriebspersonal,
 
 2. bei Ein-Mann-Betrieb zur Mitteilung des Haltewunschs der Fahrgäste an den Fahrzeugführer.
+
+In Kraftomnibussen, die überwiegend im Gelegenheitsverkehr verwendet werden, sind diese Einrichtungen entbehrlich, wenn sichergestellt ist, daß die Verständigung des Fahrzeugführers in anderer Weise erfolgen kann.
 
 (2) Kraftomnibusse, für die Sicherheitsgurte vorgeschrieben sind, müssen geeignete Informationseinrichtungen haben, die den Fahrgästen anzeigen, wann Sicherheitsgurte anzulegen sind.
 
@@ -263,6 +358,8 @@ Zeichen und Ausrüstungsgegenstände an oder im Fahrzeug müssen so beschaffen u
 
 2. durch ein auf dem Dach der Taxe quer zur Fahrtrichtung angebrachtes, von innen beleuchtbares, auf der Vorderseite und auf der Rückseite mit der Aufschrift "Taxi" versehenes Schild (Taxischild) nach Anlage 1.
 
+Vorbehaltlich des Absatzes 2 ist jede andere als die nach dieser Verordnung vorgeschriebene Kenntlichmachung oder Beschriftung unzulässig.
+
 (2) Nach außen wirkende Werbung an Taxen und Mietwagen ist nur auf den seitlichen Fahrzeugtüren zulässig. Politische und religiöse Werbung an Taxen ist unzulässig.
 
 ### § 27 — Ordnungsnummer, Unternehmeranschrift
@@ -285,6 +382,8 @@ Zeichen und Ausrüstungsgegenstände an oder im Fahrzeug müssen so beschaffen u
 
 2. die gegebenenfalls anzuwendende Tarifstufe.
 
+Die Anzeige muß leicht ablesbar und bei Dunkelheit beleuchtet sein.
+
 ### § 28a — Navigationsgerät
 
 Taxen müssen mit einem dem Stand der Technik entsprechenden Navigationsgerät ausgerüstet sein, welches mindestens nachfolgende Funktionen besitzen muss:
@@ -296,6 +395,8 @@ Taxen müssen mit einem dem Stand der Technik entsprechenden Navigationsgerät a
 3. Stau- und Sperrungsumfahrungen und
 
 4. umfassendes Sonderzieleverzeichnis.
+
+Als ein dem Stand der Technik entsprechendes Navigationsgerät gilt auch ein softwarebasiertes System mit den oben genannten Funktionen auf einem entsprechenden Endgerät.
 
 ### § 29 — Gepäck
 
@@ -313,8 +414,7 @@ Taxen müssen auch bei vollständiger Besetzung im Rahmen ihres zulässigen Gesa
 
 (2) Wird ein Fahrzeug nur in geringem Umfang für den Mietwagenverkehr verwendet, kann die Genehmigungsbehörde gestatten, daß das Fahrzeug nur mit einem Fahrpreisanzeiger ausgerüstet wird; in diesem Falle hat der Fahrzeugführer bei Durchführung von Mietwagenverkehr den Fahrgast auf das Fehlen eines besonderen Wegstreckenzählers und die Art der Berechnung des Beförderungsentgelts hinzuweisen.
 
-## 1. Titel: Obusverkehr und Linienverkehr mit
-Kraftfahrzeugen
+## 1. Titel: Obusverkehr und Linienverkehr mit Kraftfahrzeugen
 
 ### § 32 — Haltestellen
 
@@ -340,8 +440,7 @@ Kraftfahrzeugen
 
 (5) Für Fahrzeuge, die nach ihrer Bauart und Ausrüstung zur Beförderung von nicht mehr als sechs Personen (einschließlich Fahrzeugführer) geeignet und bestimmt sind, gilt Absatz 4 nicht.
 
-### § 34 — Sitzplätze für behinderte und andere sitzplatzbedürftige
-Personen
+### § 34 — Sitzplätze für behinderte und andere sitzplatzbedürftige Personen
 
 Der Unternehmer hat Sitzplätze für Schwerbehinderte, in der Gehfähigkeit Beeinträchtigte, ältere oder gebrechliche Personen, werdende Mütter und für Fahrgäste mit kleinen Kindern vorzusehen. Diese Sitzplätze sind durch das Sinnbild nach Anlage 5 an gut sichtbarer Stelle kenntlich zu machen.
 
@@ -377,8 +476,7 @@ Im Geltungsbereich der festgesetzten Beförderungsentgelte muß das Taxischild (
 
 Im Mietwagenverkehr sind die Beförderungsentgelte nach der Anzeige des Wegstreckenzählers (§ 30 Abs. 1) zu berechnen, wenn nichts anderes vereinbart ist.
 
-## 5. Abschnitt: Sondervorschriften über die
-Untersuchungen der Fahrzeuge
+## 5. Abschnitt: Sondervorschriften über die Untersuchungen der Fahrzeuge
 
 ### § 41 — Hauptuntersuchungen
 
@@ -418,21 +516,103 @@ Untersuchungen der Fahrzeuge
 
 4. der in § 6 Nr. 2 oder 3 genannten Meldepflicht nicht unverzüglich nachkommt,
 
-5. ein Kraftfahrzeug unter Verstoß gegen eine der folgenden Vorschriften einsetzt:a)§ 10 Satz 1 über das Mitführen von Vorschriften oder Fahrplänen,b)§ 18 über das Mitführen der vorgeschriebenen Ausrüstung,c)§ 19 über die Beschaffenheit und Anbringung von Zeichen und Ausrüstungsgegenständen,d)§ 20 über die Beschriftung,e)§ 21 über Verständigungseinrichtungen und Informationseinrichtungen über das Anlegen von Sicherheitsgurten,f)§ 22 über Stehplätze,g)§ 25 Abs. 2 über Alarmanlagen,h)§ 26 Abs. 1 Nr. 1 über Farbanstrich,i)§ 26 Abs. 1 Nr. 2 über das Taxischild,j)§ 26 Abs. 1 Satz 2 oder Abs. 2 Satz 2 über Werbung, Kenntlichmachung oder Beschriftung an Taxen oder Mietwagen,k)§ 27 Abs. 1 über das Führen der Ordnungsnummer,l)§ 28 über Fahrpreisanzeiger,m)§ 30 über Wegstreckenzähler,n)§ 31 über die Benutzung von Fahrzeugen mit einer Genehmigung für den Taxen- und Mietwagenverkehr,o)§ 33 Abs. 1, Abs. 2 Satz 1 und 3, Abs. 3 oder 4 über Kennzeichnung und Beschilderung,p)§ 34 über die Kenntlichmachung von Sitzplätzen für Schwerbehinderte,q)§ 37 Abs. 2 Satz 2 über das Beheben einer Störung des Fahrpreisanzeigers,r)§ 41 Abs. 2 über die Vorlage einer Ausfertigung des Untersuchungsberichts oder des Prüfbuchs,s)§ 42 Abs. 1 über die Vorlage des Nachweises. § 10 Satz 1 über das Mitführen von Vorschriften oder Fahrplänen, § 18 über das Mitführen der vorgeschriebenen Ausrüstung, § 19 über die Beschaffenheit und Anbringung von Zeichen und Ausrüstungsgegenständen, § 20 über die Beschriftung, § 21 über Verständigungseinrichtungen und Informationseinrichtungen über das Anlegen von Sicherheitsgurten, § 22 über Stehplätze, § 25 Abs. 2 über Alarmanlagen, § 26 Abs. 1 Nr. 1 über Farbanstrich, § 26 Abs. 1 Nr. 2 über das Taxischild, § 26 Abs. 1 Satz 2 oder Abs. 2 Satz 2 über Werbung, Kenntlichmachung oder Beschriftung an Taxen oder Mietwagen, § 27 Abs. 1 über das Führen der Ordnungsnummer, § 28 über Fahrpreisanzeiger, § 30 über Wegstreckenzähler, § 31 über die Benutzung von Fahrzeugen mit einer Genehmigung für den Taxen- und Mietwagenverkehr, § 33 Abs. 1, Abs. 2 Satz 1 und 3, Abs. 3 oder 4 über Kennzeichnung und Beschilderung, § 34 über die Kenntlichmachung von Sitzplätzen für Schwerbehinderte, § 37 Abs. 2 Satz 2 über das Beheben einer Störung des Fahrpreisanzeigers, § 41 Abs. 2 über die Vorlage einer Ausfertigung des Untersuchungsberichts oder des Prüfbuchs, § 42 Abs. 1 über die Vorlage des Nachweises.
+5. ein Kraftfahrzeug unter Verstoß gegen eine der folgenden Vorschriften einsetzt:
+
+a) § 10 Satz 1 über das Mitführen von Vorschriften oder Fahrplänen,
+
+b) § 18 über das Mitführen der vorgeschriebenen Ausrüstung,
+
+c) § 19 über die Beschaffenheit und Anbringung von Zeichen und Ausrüstungsgegenständen,
+
+d) § 20 über die Beschriftung,
+
+e) § 21 über Verständigungseinrichtungen und Informationseinrichtungen über das Anlegen von Sicherheitsgurten,
+
+f) § 22 über Stehplätze,
+
+g) § 25 Abs. 2 über Alarmanlagen,
+
+h) § 26 Abs. 1 Nr. 1 über Farbanstrich,
+
+i) § 26 Abs. 1 Nr. 2 über das Taxischild,
+
+j) § 26 Abs. 1 Satz 2 oder Abs. 2 Satz 2 über Werbung, Kenntlichmachung oder Beschriftung an Taxen oder Mietwagen,
+
+k) § 27 Abs. 1 über das Führen der Ordnungsnummer,
+
+l) § 28 über Fahrpreisanzeiger,
+
+m) § 30 über Wegstreckenzähler,
+
+n) § 31 über die Benutzung von Fahrzeugen mit einer Genehmigung für den Taxen- und Mietwagenverkehr,
+
+o) § 33 Abs. 1, Abs. 2 Satz 1 und 3, Abs. 3 oder 4 über Kennzeichnung und Beschilderung,
+
+p) § 34 über die Kenntlichmachung von Sitzplätzen für Schwerbehinderte,
+
+q) § 37 Abs. 2 Satz 2 über das Beheben einer Störung des Fahrpreisanzeigers,
+
+r) § 41 Abs. 2 über die Vorlage einer Ausfertigung des Untersuchungsberichts oder des Prüfbuchs,
+
+s) § 42 Abs. 1 über die Vorlage des Nachweises.
 
 (2) Ordnungswidrig im Sinne des § 61 Abs. 1 Nr. 4 PBefG handelt auch, wer vorsätzlich oder fahrlässig
 
 1. im Verkehr mit Kraftomnibussen als Fahrzeugführer entgegen § 8 Abs. 2a Satz 1 nicht dafür zu sorgt, dass den Fahrgästen durch Informationseinrichtungen (§ 21 Abs. 2) angezeigt wird, wann Sicherheitsgurte anzulegen sind,
 
-2. im Obusverkehr sowie im Linienverkehr mit Kraftfahrzeugen als Mitglied des im Fahrdienst eingesetzten Betriebspersonals entgegen § 8 Abs. 3a)während des Dienstes und der Dienstbereitschaft alkoholische Getränke oder andere die dienstliche Tätigkeit beeinträchtigende Mittel zu sich nimmt oder die Fahrt antritt, obwohl er unter der Wirkung solcher Getränke oder Mittel steht,b)(weggefallen)c)beim Lenken des Fahrzeugs Fernsehrundfunkempfänger benutzt,d)während der Beförderung von Fahrgästen Übertragungsanlagen, Tonrundfunkempfänger oder Tonwiedergabegeräte zu anderen als betrieblichen oder Verkehrsfunk-Hinweisen benutzt odere)sich beim Lenken des Fahrzeugs unterhält, während des Dienstes und der Dienstbereitschaft alkoholische Getränke oder andere die dienstliche Tätigkeit beeinträchtigende Mittel zu sich nimmt oder die Fahrt antritt, obwohl er unter der Wirkung solcher Getränke oder Mittel steht, (weggefallen) beim Lenken des Fahrzeugs Fernsehrundfunkempfänger benutzt, während der Beförderung von Fahrgästen Übertragungsanlagen, Tonrundfunkempfänger oder Tonwiedergabegeräte zu anderen als betrieblichen oder Verkehrsfunk-Hinweisen benutzt oder sich beim Lenken des Fahrzeugs unterhält,
+2. im Obusverkehr sowie im Linienverkehr mit Kraftfahrzeugen als Mitglied des im Fahrdienst eingesetzten Betriebspersonals entgegen § 8 Abs. 3
 
-3. im Gelegenheitsverkehr mit Kraftomnibussen als Mitglied des im Fahrdienst eingesetzten Betriebspersonals entgegen § 8 Abs. 4 in Verbindung mit § 8 Abs. 3a)während des Dienstes und der Dienstbereitschaft alkoholische Getränke oder andere die dienstliche Tätigkeit beeinträchtigende Mittel zu sich nimmt oder die Fahrt antritt, obwohl er unter der Wirkung solcher Getränke oder Mittel steht,b)(weggefallen)c)beim Lenken des Fahrzeugs Fernsehrundfunkempfänger benutzt oderd)sich beim Lenken des Fahrzeugs unterhält, während des Dienstes und der Dienstbereitschaft alkoholische Getränke oder andere die dienstliche Tätigkeit beeinträchtigende Mittel zu sich nimmt oder die Fahrt antritt, obwohl er unter der Wirkung solcher Getränke oder Mittel steht, (weggefallen) beim Lenken des Fahrzeugs Fernsehrundfunkempfänger benutzt oder sich beim Lenken des Fahrzeugs unterhält,
+a) während des Dienstes und der Dienstbereitschaft alkoholische Getränke oder andere die dienstliche Tätigkeit beeinträchtigende Mittel zu sich nimmt oder die Fahrt antritt, obwohl er unter der Wirkung solcher Getränke oder Mittel steht,
 
-4. im Taxen- und Mietwagenverkehr sowie im sonstigen Gelegenheitsverkehr mit Personenkraftwagen als Mitglied des im Fahrdienst eingesetzten Betriebspersonals entgegen § 8 Abs. 5 in Verbindung mit § 8 Abs. 3a)während des Dienstes und der Dienstbereitschaft alkoholische Getränke oder andere die dienstliche Tätigkeit beeinträchtigende Mittel zu sich nimmt oder die Fahrt antritt, obwohl er unter der Wirkung solcher Getränke oder Mittel steht oderb)(weggefallen)c)beim Lenken des Fahrzeugs Fernsehrundfunkempfänger benutzt, während des Dienstes und der Dienstbereitschaft alkoholische Getränke oder andere die dienstliche Tätigkeit beeinträchtigende Mittel zu sich nimmt oder die Fahrt antritt, obwohl er unter der Wirkung solcher Getränke oder Mittel steht oder (weggefallen) beim Lenken des Fahrzeugs Fernsehrundfunkempfänger benutzt,
+b) (weggefallen)
+
+c) beim Lenken des Fahrzeugs Fernsehrundfunkempfänger benutzt,
+
+d) während der Beförderung von Fahrgästen Übertragungsanlagen, Tonrundfunkempfänger oder Tonwiedergabegeräte zu anderen als betrieblichen oder Verkehrsfunk-Hinweisen benutzt oder
+
+e) sich beim Lenken des Fahrzeugs unterhält,
+
+3. im Gelegenheitsverkehr mit Kraftomnibussen als Mitglied des im Fahrdienst eingesetzten Betriebspersonals entgegen § 8 Abs. 4 in Verbindung mit § 8 Abs. 3
+
+a) während des Dienstes und der Dienstbereitschaft alkoholische Getränke oder andere die dienstliche Tätigkeit beeinträchtigende Mittel zu sich nimmt oder die Fahrt antritt, obwohl er unter der Wirkung solcher Getränke oder Mittel steht,
+
+b) (weggefallen)
+
+c) beim Lenken des Fahrzeugs Fernsehrundfunkempfänger benutzt oder
+
+d) sich beim Lenken des Fahrzeugs unterhält,
+
+4. im Taxen- und Mietwagenverkehr sowie im sonstigen Gelegenheitsverkehr mit Personenkraftwagen als Mitglied des im Fahrdienst eingesetzten Betriebspersonals entgegen § 8 Abs. 5 in Verbindung mit § 8 Abs. 3
+
+a) während des Dienstes und der Dienstbereitschaft alkoholische Getränke oder andere die dienstliche Tätigkeit beeinträchtigende Mittel zu sich nimmt oder die Fahrt antritt, obwohl er unter der Wirkung solcher Getränke oder Mittel steht oder
+
+b) (weggefallen)
+
+c) beim Lenken des Fahrzeugs Fernsehrundfunkempfänger benutzt,
 
 5. als Mitglied des im Fahrdienst oder zur Bedienung von Fahrgästen eingesetzten Betriebspersonals trotz einer Krankheit nach § 9 Abs. 1 an Fahrten teilnimmt oder entgegen Abs. 3 eine Erkrankung nicht unverzüglich anzeigt,
 
-6. als Fahrzeugführer entgegena)§ 9 Abs. 2 Fahrten ausführt, obwohl er durch Krankheit in seiner Eignung beeinträchtigt ist, ein Fahrzeug sicher im Verkehr zu führen,b)§ 10 Satz 2 einem Fahrgast auf dessen Verlangen Einsicht in die mitzuführenden Vorschriften und Fahrpläne nicht gewährt,c)§ 31 Abs. 2 den dort vorgeschriebenen Hinweis unterläßt,d)§ 33 Abs. 1, Abs. 2 Satz 1 und 3, Abs. 3 oder 4 ein nicht ordnungsgemäß gekennzeichnetes oder beschildertes Fahrzeug führt,e)§ 37 Abs. 1 oder 2 im Taxenverkehr Beförderungsentgelt fordert oder berechnet,f)§ 37 Abs. 2 Satz 2 eine Störung des Fahrpreisanzeigers nicht nach Beendigung der Fahrt dem Unternehmer unverzüglich anzeigt,g)§ 37 Abs. 2 Satz 1 Halbsatz 2 oder Abs. 3 Satz 1 die dort vorgeschriebenen Hinweise unterläßt,h)§ 38 nicht den kürzesten Weg zum Fahrtziel wählt,i)§ 39 das Taxischild nicht beleuchtet oder bei Ausführung eines Fahrtauftrags die Beleuchtung nicht ausschaltet,j)§ 40 im Mietwagenverkehr Beförderungsentgelt berechnet, § 9 Abs. 2 Fahrten ausführt, obwohl er durch Krankheit in seiner Eignung beeinträchtigt ist, ein Fahrzeug sicher im Verkehr zu führen, § 10 Satz 2 einem Fahrgast auf dessen Verlangen Einsicht in die mitzuführenden Vorschriften und Fahrpläne nicht gewährt, § 31 Abs. 2 den dort vorgeschriebenen Hinweis unterläßt, § 33 Abs. 1, Abs. 2 Satz 1 und 3, Abs. 3 oder 4 ein nicht ordnungsgemäß gekennzeichnetes oder beschildertes Fahrzeug führt, § 37 Abs. 1 oder 2 im Taxenverkehr Beförderungsentgelt fordert oder berechnet, § 37 Abs. 2 Satz 2 eine Störung des Fahrpreisanzeigers nicht nach Beendigung der Fahrt dem Unternehmer unverzüglich anzeigt, § 37 Abs. 2 Satz 1 Halbsatz 2 oder Abs. 3 Satz 1 die dort vorgeschriebenen Hinweise unterläßt, § 38 nicht den kürzesten Weg zum Fahrtziel wählt, § 39 das Taxischild nicht beleuchtet oder bei Ausführung eines Fahrtauftrags die Beleuchtung nicht ausschaltet, § 40 im Mietwagenverkehr Beförderungsentgelt berechnet,
+6. als Fahrzeugführer entgegen
+
+a) § 9 Abs. 2 Fahrten ausführt, obwohl er durch Krankheit in seiner Eignung beeinträchtigt ist, ein Fahrzeug sicher im Verkehr zu führen,
+
+b) § 10 Satz 2 einem Fahrgast auf dessen Verlangen Einsicht in die mitzuführenden Vorschriften und Fahrpläne nicht gewährt,
+
+c) § 31 Abs. 2 den dort vorgeschriebenen Hinweis unterläßt,
+
+d) § 33 Abs. 1, Abs. 2 Satz 1 und 3, Abs. 3 oder 4 ein nicht ordnungsgemäß gekennzeichnetes oder beschildertes Fahrzeug führt,
+
+e) § 37 Abs. 1 oder 2 im Taxenverkehr Beförderungsentgelt fordert oder berechnet,
+
+f) § 37 Abs. 2 Satz 2 eine Störung des Fahrpreisanzeigers nicht nach Beendigung der Fahrt dem Unternehmer unverzüglich anzeigt,
+
+g) § 37 Abs. 2 Satz 1 Halbsatz 2 oder Abs. 3 Satz 1 die dort vorgeschriebenen Hinweise unterläßt,
+
+h) § 38 nicht den kürzesten Weg zum Fahrtziel wählt,
+
+i) § 39 das Taxischild nicht beleuchtet oder bei Ausführung eines Fahrtauftrags die Beleuchtung nicht ausschaltet,
+
+j) § 40 im Mietwagenverkehr Beförderungsentgelt berechnet,
 
 7. als Fahrgast den in § 14 Abs. 1 bis 3 oder § 15 Abs. 1 aufgeführten Verpflichtungen nicht nachkommt.
 
@@ -466,7 +646,26 @@ Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes vom 4. Januar
 
 ### Schlußformel
 
+Der Bundesminister für Verkehr
+
 ### Anlage 1 — (§ 26 Abs. 1)
+
+(Fundstelle: BGBl. I 1975, 1582 - 1583 bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Abmessungen, Aufschrift und Beleuchtung des Taxischildes (siehe Skizze)
+
+| Breite | mindestens | 250 mm, |
+| --- | --- | --- |
+|  | höchstens | 520 mm |
+| Höhe | mindestens | 75 mm, |
+|  | höchstens | 120 mm |
+| Schrifthöhe | mindestens | 50 mm, |
+| Strichstärke | mindestens | 10 mm, |
+|  | höchstens | 15 mm |
+| Farbe der Aufschrift | gelb |  |
+| Farbe des Schriftuntergrundes | schwarz |  |
+
+Abweichungen bei der Schrifthöhe und der Strichstärke sind nicht zulässig. Der Schriftuntergrund muß eine rechteckige Form haben. Das Schild kann an den Ecken abgerundet oder in einen Dachaufsetzer eingearbeitet sein; es darf nicht spiegeln. Die nach vorn und hinten wirkenden Flächen des Schildes (Schriftuntergrund) können innerhalb der zulässigen Abmessungen von einem Randstreifen in der Farbe der Aufschrift bis zu 20 mm Breite umgeben sein. Die Innenbeleuchtung des Schildes darf durch die Aufschrift, durch den Randstreifen sowie nach oben und zur Seite gelbes Dauerlicht abstrahlen, das nicht blenden darf und die lichtdurchlässigen Teile des Schildes gleichmäßig ausleuchten soll. Die Leistungsaufnahme der Innenbeleuchtung darf insgesamt nicht mehr als 30 Watt betragen. (Inhalt: nicht darstellbares Taxischild, Fundstelle: BGBl I 1975, 1583)
 
 ### Anlage 2 — (weggefallen)
 
@@ -474,10 +673,73 @@ Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes vom 4. Januar
 
 ### Anlage 3 — (§ 27 Abs. 1)
 
-### Anlage 3a — (zu § 27 Absatz 3)
+(Fundstelle: BGBl. I 1975, 1585)
 
-### Anlage 3b — (zu § 27 Absatz 4)
+| Abmessungen und Beschriftung des Ordnungsnummern-Schildes |  |
+| --- | --- |
+| Breite | 150 mm |
+| Höhe | 70 mm |
+| Schrifthöhe | 50 mm |
+| Strichstärke | 6 mm |
+| Waagerechter Abstand der Ziffern voneinander | 5 mm |
+| Farbe der Schrift | schwarz |
+| Farbe des Untergrunds | gelb |
+
+(Inhalt: nicht darstellbares Ordnungsnummern-Schild)
+
+### Anlage 3a — (zu § 27 Absatz 3) Abmessungen und Beschriftung des Ordnungsnummern-Schildes für Mietwagen
+
+(Fundstelle: BGBl. I 2021, 831)
+
+| Breite | 150 mm |
+| --- | --- |
+| Höhe | 70 mm |
+| Schrifthöhe | 50 mm |
+| Strichstärke | 6 mm |
+| Waagerechter Abstand der Ziffern voneinander | 5 mm |
+| Farbe der Schrift | weiß |
+| Farbe des Untergrunds | blau |
+| (Inhalt: nicht darstellbares Ordnungsnummern-Schild) |  |
+
+### Anlage 3b — (zu § 27 Absatz 4) Abmessungen und Beschriftung des Ordnungsnummern-Schildes für gebündelte Bedarfsverkehre
+
+(Fundstelle: BGBl. I 2021, 832)
+
+| Breite | 150 mm |
+| --- | --- |
+| Höhe | 70 mm |
+| Schrifthöhe | 50 mm |
+| Strichstärke | 6 mm |
+| Waagerechter Abstand der Ziffern voneinander | 5 mm |
+| Farbe der Schrift | weiß |
+| Farbe des Untergrunds | grün |
+| (Inhalt: nicht darstellbares Ordnungsnummern-Schild) |  |
 
 ### Anlage 4 — (§ 33 Abs. 4)
 
+(Fundstelle: BGBl. I 1975, 1586 - 1587 bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Abmessungen und Beschriftung des Schulbus-Schildes (siehe Skizze)
+
+| Das Schild hat die Form eines Quadrats. Seitenlänge für das an der Rückseite anzubringenden Schild | 600 mm |
+| --- | --- |
+| Stärke der Bildumrandung für das an der Rückseite anzubringende Schild | 50 mm |
+| Seitenlänge für das an der Stirnseite anzubringende Schild | 600 mm, |
+| mindestens jedoch | 400 mm |
+| Stärke der Bildumrandung für das an der Stirnseite anzubringende Schild | 35 mm |
+| Farbe des Sinnbilds und der Bildumrandung | schwarz |
+| Farbe des Untergrunds | Orange |
+
+Die Farbe des Bilduntergrunds ist der Farbreihe F 7 des Ausschusses für Lieferbedingungen und Gütesicherung (RAL) beim Deutschen Normenausschuß zu entnehmen, und zwar ist als Farbton zu wählen die retroflektierende Aufsichtfarbe RAL 2006 "Reflexorange". Die Farbe des Sinnbilds und der Bildumrandung ist der Farbreihe F 81 des Ausschusses für Lieferbedingungen und Gütesicherung (RAL) beim Deutschen Normenausschuß zu entnehmen, und zwar ist als Farbton zu wählen die nicht retroflektierende Aufsichtfarbe RAL 9017 "Verkehrsschwarz". Bei Kraftfahrzeugen, die nach Bauart und Ausstattung zur Beförderung von mehr als sechs, jedoch nicht mehr als neun Personen (einschließlich Fahrzeugführer) geeignet und bestimmt sind, kann auch auf der Rückseite ein Schulbusschild mit einer Seitenlänge von mindestens 400 mm und mit einer Stärke der Bildumrandung von 35 mm verwendet werden. (Inhalt: nicht darstellbares Schulbus-Schild, Fundstelle: BGBl I 1975, 1587)
+
 ### Anlage 5 — (§ 34 Satz 2)
+
+(Fundstelle: BGBl. I 1977, 601 bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Sinnbild zur Kenntlichmachung von Sitzplätzen für behinderte und andere sitzplatzbedürftige Personen (§ 34 Satz 2)
+
+(Inhalt: nicht darstellbares Sinnbild, Fundstelle: BGBl I 1977, 601)
+
+| Farbe des Sinnbilds und der Bildumrandung | schwarz |
+| --- | --- |
+| Farbe des Untergrunds | weiß. |

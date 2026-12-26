@@ -1,7 +1,4 @@
-# Gesetz zu dem Vertrag vom 5. Juni 1996
-zwischen der Bundesrepublik Deutschland und der
-Französischen Republik über den Bau einer Straßenbrücke
-über den Rhein zwischen Altenheim und Eschau
+# Gesetz zu dem Vertrag vom 5. Juni 1996 zwischen der Bundesrepublik Deutschland und der Französischen Republik über den Bau einer Straßenbrücke über den Rhein zwischen Altenheim und Eschau
 
 **Abkürzung:** RheinBrückEschauVtrG
 **Ausfertigungsdatum:** 1998-05-27

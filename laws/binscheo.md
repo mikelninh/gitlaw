@@ -2,7 +2,8 @@
 
 **Abkürzung:** BinSchEO
 **Ausfertigungsdatum:** 1975-06-30
-**Stand:** Neugefasst durch Bek. v. 1.3.2022 I 220, 1384;
+**Stand:** geändert durch Art. 5 V v. 14.10.2025 I Nr. 242
+**Hinweis:** Neugefasst durch Bek. v. 1.3.2022 I 220, 1384;
 
 ---
 
@@ -14,21 +15,37 @@
 
 Im Sinne dieser Verordnung sind:
 
-1. „Eichung“ die Feststellung der von einem Schiff nach Maßgabe seiner Eintauchung verdrängten Wassermenge;
+1. „Eichung“
 
-2. „Übereinkommen“ das Übereinkommen vom 15. Februar 1966 über die Eichung von Binnenschiffen (Bundesgesetzblatt 1973 II S. 1417), das für die Bundesrepublik Deutschland am 19. April 1975 in Kraft getreten ist;
+die Feststellung der von einem Schiff nach Maßgabe seiner Eintauchung verdrängten Wassermenge;
 
-3. „Zentralstelle“ die Generaldirektion Wasserstraßen und Schifffahrt;
+2. „Übereinkommen“
 
-4. „Schiffe“ Binnenschiffe, die zur Beförderung von Gütern bestimmt sind, und andere auf Binnenwasserstraßen verkehrende Fahrzeuge (z. B. Fahrgastschiffe, Fähren, schwimmende Geräte, Schlepper, Schubboote);
+das Übereinkommen vom 15. Februar 1966 über die Eichung von Binnenschiffen (Bundesgesetzblatt 1973 II S. 1417), das für die Bundesrepublik Deutschland am 19. April 1975 in Kraft getreten ist;
 
-5. „Antragsberechtigte“ der Schiffseigentümer, der Schiffseigner oder eine von ihnen beauftragte Person;
+3. „Zentralstelle“
 
-6. „Schiffsregisterordnung“ Schiffsregisterordnung in der Fassung der Bekanntmachung vom 26. Mai 1994 (BGBl. I S. 1133), die zuletzt durch Artikel 2 des Gesetzes vom 20. Dezember 2012 (BGBl. I S. 2792) geändert worden ist, in der jeweils geltenden Fassung;
+die Generaldirektion Wasserstraßen und Schifffahrt;
 
-7. Mess- und Eichgesetz Mess- und Eichgesetz vom 25. Juli 2013 (BGBl. I S. 2722, 2723), das zuletzt durch Artikel 38 des Gesetzes vom 23. Oktober 2024 (BGBl. 2024 I Nr. 323) geändert worden ist, in der jeweils geltenden Fassung;
+4. „Schiffe“
 
-8. „Binnenschiffsuntersuchungsordnung“ Binnenschiffsuntersuchungsordnung vom 21. September 2018 (BGBl. I S. 1398, 2032), die zuletzt durch Artikel 1 der Verordnung vom 5. Januar 2022 (BGBl. I S. 2) geändert worden ist, in der jeweils geltenden und anzuwendenden Fassung.
+Binnenschiffe, die zur Beförderung von Gütern bestimmt sind, und andere auf Binnenwasserstraßen verkehrende Fahrzeuge (z. B. Fahrgastschiffe, Fähren, schwimmende Geräte, Schlepper, Schubboote);
+
+5. „Antragsberechtigte“
+
+der Schiffseigentümer, der Schiffseigner oder eine von ihnen beauftragte Person;
+
+6. „Schiffsregisterordnung“
+
+Schiffsregisterordnung in der Fassung der Bekanntmachung vom 26. Mai 1994 (BGBl. I S. 1133), die zuletzt durch Artikel 2 des Gesetzes vom 20. Dezember 2012 (BGBl. I S. 2792) geändert worden ist, in der jeweils geltenden Fassung;
+
+7. Mess- und Eichgesetz
+
+Mess- und Eichgesetz vom 25. Juli 2013 (BGBl. I S. 2722, 2723), das zuletzt durch Artikel 38 des Gesetzes vom 23. Oktober 2024 (BGBl. 2024 I Nr. 323) geändert worden ist, in der jeweils geltenden Fassung;
+
+8. „Binnenschiffsuntersuchungsordnung“
+
+Binnenschiffsuntersuchungsordnung vom 21. September 2018 (BGBl. I S. 1398, 2032), die zuletzt durch Artikel 1 der Verordnung vom 5. Januar 2022 (BGBl. I S. 2) geändert worden ist, in der jeweils geltenden und anzuwendenden Fassung.
 
 ### § 2 — Anwendungsbereich
 
@@ -96,6 +113,8 @@ Diese Verordnung gilt für die Eichung von Schiffen auf Bundeswasserstraßen.
 
 2. bei Verfahren nach dem dritten Abschnitt entsprechend dem Muster der Anlage 2.
 
+Über jede Eichung ist ein Nachweis zu fertigen.
+
 (2) Das Schiffseichamt trägt jeden von ihm ausgestellten Eichschein unter fortlaufender Nummer in ein Eichverzeichnis nach Anlage 7 ein.
 
 (3) Die Geltungsdauer eines Eichscheins darf auf höchstens 15 Jahre festgesetzt werden. Auf jedem Eichschein ist der Tag anzugeben, an dem er ungültig wird.
@@ -115,6 +134,8 @@ Diese Verordnung gilt für die Eichung von Schiffen auf Bundeswasserstraßen.
 1. Länge, Breite und Leereintauchtiefe an der Stelle jeder Eichmarke kontrolliert und
 
 2. in Fällen, in denen das Schiff bleibende Formänderungen aufweist, die betreffenden Breiten kontrolliert und mit den Berechnungsunterlagen der letzten Eichung verglichen, um festzustellen, ob diese Formänderungen vor oder nach der Eichung eingetreten sind.
+
+Die Angaben des Eichscheins sind nicht mehr als gültig anzusehen, wenn die auf Grund von Veränderungen der Leertauchung oder bleibender Veränderungen der Abmessungen des Schiffskörpers errechnete größte Wasserverdrängung oder größte Tragfähigkeit um mehr als die in § 14 angegebenen Fehlergrenzen von den bei der letzten vollständigen Eichung festgestellten Werten abweichen.
 
 (3) Die Geltungsdauer eines Eichscheins darf für Schiffe, die nicht zur Beförderung von Gütern bestimmt sind, um höchstens 15 Jahre und im übrigen um höchstens 10 Jahre verlängert werden.
 
@@ -136,6 +157,8 @@ Wird der Name oder die Devise des Schiffes geändert, hat der Eigentümer dies d
 
 2. ohne schriftliche Genehmigung dieses Schiffseichamtes für eine Geltungsdauer von höchstens drei Monaten
 
+vorgenommen werden.
+
 ### § 12 — Vorläufige Eichbescheinigung
 
 Auf Antrag kann eine auf höchstens sechs Monate befristete vorläufige Eichbescheinigung über das vorläufige Eichergebnis ausgestellt werden, und zwar
@@ -143,6 +166,8 @@ Auf Antrag kann eine auf höchstens sechs Monate befristete vorläufige Eichbesc
 1. bei Verfahren nach dem zweiten Abschnitt entsprechend dem Muster der Anlage 3;
 
 2. bei Verfahren nach dem dritten Abschnitt entsprechend dem Muster der Anlage 4.
+
+Eine vorläufige Eichbescheinigung verliert mit der Aushändigung des Eichscheins ihre Gültigkeit.
 
 ### § 13 — Messgeräte
 
@@ -162,11 +187,13 @@ Bei der Eichung sind Messgeräte der nachfolgend genannten Art zu verwenden, die
 
 Die Eichung soll so sorgfältig durchgeführt werden, dass eine Genauigkeit im Ergebnis erreicht wird, deren Fehler geringer sind als
 
-– 1 % bei einer Verdrängung von höchstens 500 m3,
+– 1 % bei einer Verdrängung von höchstens 500 m³,
 
-– 5 m3 bei einer Verdrängung von mehr als 500 m3 bis zu 2 000 m3,
+– 5 m³ bei einer Verdrängung von mehr als 500 m³ bis zu 2 000 m³,
 
-– ¼ % bei einer Verdrängung von mehr als 2 000 m3,
+– ¼ % bei einer Verdrängung von mehr als 2 000 m³,
+
+gleichviel, ob es sich um die Höchstverdrängung oder um Verdrängungen handelt, die gegebenen Eintauchungsunterschieden entsprechen.
 
 ### § 15 — Aufnahme der Maße
 
@@ -238,9 +265,13 @@ Der Eichraum ist der auszumessende Teil des Schiffes, der von der Leerebene (§ 
 
 (2) Schiffe bis zu 40 m Länge erhalten 2, alle anderen Schiffe 3 Eichmarkenpaare.
 
-1. Schiffe mit 2 Eichmarkenpaaren: Ihr Abstand voneinander muss etwa die Hälfte der Schiffslänge betragen und ihre Entfernung gleichen Abstand haben von der Querschnittsebene, die durch den aus oberer und unterer Eichebene gemittelten Schwerpunkt verläuft.
+1. Schiffe mit 2 Eichmarkenpaaren:
 
-2. Schiffe mit 3 Eichmarkenpaaren: Das mittlere Eichmarkenpaar ist in der Querschnittsebene, die durch den gemittelten Schwerpunkt verläuft, anzubringen. Die anderen Eichmarkenpaare sollen etwa ⅓ der Länge des Schiffes vor beziehungsweise hinter dem mittleren liegen. Ihre Abstände müssen gleich sein.
+Ihr Abstand voneinander muss etwa die Hälfte der Schiffslänge betragen und ihre Entfernung gleichen Abstand haben von der Querschnittsebene, die durch den aus oberer und unterer Eichebene gemittelten Schwerpunkt verläuft.
+
+2. Schiffe mit 3 Eichmarkenpaaren:
+
+Das mittlere Eichmarkenpaar ist in der Querschnittsebene, die durch den gemittelten Schwerpunkt verläuft, anzubringen. Die anderen Eichmarkenpaare sollen etwa ⅓ der Länge des Schiffes vor beziehungsweise hinter dem mittleren liegen. Ihre Abstände müssen gleich sein.
 
 (3) Jede Eichmarke wird dargestellt durch einen waagerechten Strich von 30 cm Länge, der in der Ebene der Eintauchung liegt, bis zu der das Schiff geeicht wurde, und durch einen senkrechten Strich von 20 cm Länge, der von der Mitte des waagerechten Striches nach unten abgesetzt ist. Die Eichmarke wird durch Striche ergänzt, die mit dem waagerechten Strich ein Rechteck von 4 cm Höhe bilden, bei dem dieser Strich die Unterseite darstellt. Die Striche werden eingemeißelt oder eingeschlagen.
 
@@ -288,7 +319,22 @@ Die Tragfähigkeit in Süßwasser mit der Dichte 1 entspricht der Wasserverdrän
 
 1. durch Berechnung unter Anwendung der I. Simpsonregel nach Maßen, die am Schiff selbst gemessen oder nach Angaben, die technischen Zeichnungen entnommen werden; bei Verwendung von Zeichnungen sind Länge, Breite und Tiefgang am schwimmenden Schiff zu kontrollieren, oder
 
-2. durch Berechnung nach der Formel Vn = L · B · Tn · δ; darin ist Vn–die Wasserverdrängung in m3 bis zur Eintauchtiefe Tn,L–die Länge des Schiffsrumpfes in der Schwimmebene in m,B–die Breite des Schiffsrumpfes in der Schwimmebene an der breitesten Stelle in m,Tn–die Eintauchtiefe des Schiffes bei ½ L bis zur bezogenen Schwimmebene,δ–der Völligkeitsgrad der Verdrängung. Die Maße werden ohne Berücksichtigung von Anhängen oder Einbuchtungen am Schiff selbst oder technischen Zeichnungen entnommen, wobei Tn am schwimmenden Schiff zu kontrollieren ist. Als Völligkeitsgrad δ ist der für die betreffende Schiffsgattung allgemein gebräuchliche Wert anzunehmen; für alle schlanken Schiffe (Fahrgastschiffe, Schlepper usw.) ist δ = 0,7.
+2. durch Berechnung nach der Formel
+
+Vn = L · B · Tn · δ;
+
+darin ist
+
+| Vn | – | die Wasserverdrängung in m³ bis zur Eintauchtiefe Tn, |
+| --- | --- | --- |
+| L | – | die Länge des Schiffsrumpfes in der Schwimmebene in m, |
+| B | – | die Breite des Schiffsrumpfes in der Schwimmebene an der breitesten Stelle in m, |
+| Tn | – | die Eintauchtiefe des Schiffes bei ½ L bis zur bezogenen Schwimmebene, |
+| δ | – | der Völligkeitsgrad der Verdrängung. |
+
+Die Maße werden ohne Berücksichtigung von Anhängen oder Einbuchtungen am Schiff selbst oder technischen Zeichnungen entnommen, wobei Tn am schwimmenden Schiff zu kontrollieren ist.
+
+Als Völligkeitsgrad δ ist der für die betreffende Schiffsgattung allgemein gebräuchliche Wert anzunehmen; für alle schlanken Schiffe (Fahrgastschiffe, Schlepper usw.) ist δ = 0,7.
 
 (2) Für die im Absatz 1 Nummer 1 und 2 genannten technischen Zeichnungen gelten die Bestimmungen des § 15 Absatz 5.
 
@@ -338,6 +384,8 @@ Die Wasserverdrängung ist nach der Formel des § 26 Absatz 1 Nummer 2 festzuste
 
 (1) Ein in Serie hergestelltes Sportboot kann als Baumuster im Sportboot-Eichverfahren geeicht werden, wenn dies als Baumuster-Eichung beantragt wird.
 
+(2) Dem Antrag sind Zeichnungen, Abbildungen und eine umfassende Baubeschreibung beizufügen, aus denen die Beschaffenheit des Bootskörpers, der Antriebsmaschinen – soweit diese fest eingebaut sind –, die Einrichtung und Ausrüstung und die Serien-Ausstattung im Einzelnen hervorgeht.
+
 (3) Der Antragsteller ist verpflichtet, Änderungen der Serie, die Einfluss auf das Gewicht haben, unverzüglich der Zentralstelle mitzuteilen.
 
 (4) Abweichend von § 31 Absatz 1 wird die Ebene der größten Eintauchung bei einem Sportboot, das für den Betrieb mit einem Außenbordmotor gebaut ist, ohne das Gewicht des Motors, der Tanks und der Startbatterie festgelegt.
@@ -357,6 +405,8 @@ Bei einem Sportboot, dessen Baumuster geeicht ist, genügt anstelle der Eichung 
 1. die Eichplakette zerstört oder unleserlich geworden ist oder
 
 2. am Sportboot Änderungen (Umbauten, Einbau eines anderen Motors oder einer Maschinenanlage) vorgenommen worden sind, die erheblichen Einfluss auf das Gewicht haben, so dass die Angaben in der Eichbescheinigung über die Wasserverdrängung bei größter Eintauchung nicht mehr zutreffen.
+
+Eine ungültig gewordene Eichbescheinigung kann nach Änderung wieder in Kraft gesetzt werden.
 
 (3) Die Zentralstelle trägt jede Eichbescheinigung unter fortlaufender Nummer in ein Eichverzeichnis nach Anlage 7 ein.
 
@@ -392,6 +442,8 @@ Ergibt die Eichung des Sportboots eine Wasserverdrängung von weniger als fünf 
 
 2. ein neues Eichzeichen erteilt und die ungültig gewordenen Eichmarken oder -platten sowie die vorherigen Eichzeichen und Eichskalen entfernt oder als ungültig gekennzeichnet.
 
+Eichzeichen, die von einem Schiffseichamt eines Staates angebracht worden sind, der erklärt hat, dass die Eichzeichen nicht lediglich die Feststellung der erfolgten Eichung bezwecken, dürfen weder entfernt noch ausgelöscht werden. Links von ihnen ist lediglich eine unaustilgbare Marke anzubringen, die aus einem kleinen gleicharmigen Kreuz besteht. Um welche Staaten es sich handelt, wird im Verkehrsblatt bekanntgemacht.
+
 ### § 39 — Nachprüfung von Eichungen
 
 Ergibt die Prüfung nach § 4 Absatz 2 Nummer 4, dass eine Angabe im Eichschein auf fehlerhafter Messung oder Berechnung beruht, so dass die in § 14 angegebenen Fehlergrenzen nicht eingehalten werden, so ist die Eichung in dem von der Zentralstelle festzulegenden Umfang zu wiederholen. Die Zentralstelle kann mit der Wiederholung der Eichung den Außendienst eines anderen Sitzes als den ursprünglich damit befassten beauftragen.
@@ -410,20 +462,124 @@ Ergibt die Prüfung nach § 4 Absatz 2 Nummer 4, dass eine Angabe im Eichschein 
 
 ### Anlagen — zur Verordnung über die Eichung von Binnenschiffen (BinSchEO)
 
+| Anlage 1: | Muster des Eichscheins für Binnenschiffe (Güterbeförderer) |
+| --- | --- |
+| Anlage 2: | Muster des Eichscheins für Binnenschiffe (Nichtgüterbeförderer) |
+| Anlage 3: | Muster der Vorläufigen Eichbescheinigung (Güterbeförderer) |
+| Anlage 4: | Muster der Vorläufigen Eichbescheinigung (Nichtgüterbeförderer) |
+| Anlage 5: | Muster der Eichbescheinigung für Sportboote |
+| Anlage 6: | Muster der Eichplakette für Sportboote |
+| Anlage 7: | Muster des Eichverzeichnisses für Eichscheine und Eichbescheinigungen |
+
 ### Anlage 1 — Muster des Eichscheins für Binnenschiffe (Güterbeförderer)
+
+(Fundstelle: BGBl. I 2022, 230 - 240)
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
 
 ### Anlage 2 — Muster des Eichscheins für Binnenschiffe (Nichtgüterbeförderer)
 
+(Fundstelle: BGBl. I 2022, 241 - 248)
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
 ### Anlage 3 — Muster der Vorläufigen Eichbescheinigung (Güterbeförderer)
+
+(Fundstelle: BGBl. I 2022, 249 - 252)
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
 
 ### Anlage 4 — Muster der Vorläufigen Eichbescheinigung (Nichtgüterbeförderer)
 
+(Fundstelle: BGBl. I 2022, 253)
+
+[Abbildung: siehe amtliche Fassung]
+
 ### Anlage 5 — Muster der Eichbescheinigung für Sportboote
+
+(Fundstelle: BGBl. I 2022, 254 - 255)
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
 
 ### Anlage 6 — Muster der Eichplakette für Sportboote
 
+(Fundstelle: BGBl. I 2022, 256)
+
+[Abbildung: siehe amtliche Fassung]
+
 ### Anlage 7 — Muster des Eichverzeichnisses für Eichscheine und Eichbescheinigungen
+
+(Fundstelle: BGBl. 2025 I Nr. 242, S. 53 – 54)
+
+Verzeichnis der Eichscheine und Eichbescheinigungen Zentralstelle – GDWS/Schiffseichamt Jahr …………
 
 Verzeichnis der Eichscheine für Binnenschiffe:
 
+Linke Seite
+
+| Eichschein für Binnenschiffe | Art des Eichvorgangs | Schiffseigner Name Adresse |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Eich- zeichen | vom | Gültig bis | Neu- eichung am | Verlän- gerung am | Nach- eichung am | Änderung Name/ Devise am | Berich- tigung am |
+
+Rechte Seite
+
+| Fahrzeug | Eintragungen über Einziehung von Eichscheinen und sonstige Bemerkungen |  |  |
+| --- | --- | --- | --- |
+| Name | Art | Trag- fähigkeit (t) | Wasser- verdrängung (m³) |
+
 Verzeichnis der Eichbescheinigungen für Sportboote:
+
+Linke Seite
+
+| Eichbescheinigung für Sportboote | Art des Eichvorgangs | Schiffseigner Name Adresse |  |  |
+| --- | --- | --- | --- | --- |
+| Eich- zeichen | vom | Berechnung der Wasserverdrängung nach | Baumuster- Eichung am | Über- prüfung von Nachbauten am |
+| Simpsonregel am | Formel am |  |  |  |
+
+Rechte Seite
+
+| Sportboot | Sonstige Bemerkungen |  |
+| --- | --- | --- |
+| Name | Art | Wasser- verdrängung (m³) |

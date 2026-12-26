@@ -2,7 +2,8 @@
 
 **Abkürzung:** SolZG 1995
 **Ausfertigungsdatum:** 1993-06-23
-**Stand:** Neugefasst durch Bek. v. 15.10.2002 I 4130;
+**Stand:** zuletzt geändert durch Art. 4 G v. 23.12.2024 I Nr. 449
+**Hinweis:** Neugefasst durch Bek. v. 15.10.2002 I 4130;
 
 ---
 
@@ -32,17 +33,31 @@ Abgabepflichtig sind
 
 (1) Der Solidaritätszuschlag bemisst sich vorbehaltlich der Absätze 2 bis 5,
 
-1. soweit eine Veranlagung zur Einkommensteuer oder Körperschaftsteuer vorzunehmen ist: nach der nach Absatz 2 berechneten Einkommensteuer oder der festgesetzten Körperschaftsteuer für Veranlagungszeiträume ab 1998, vermindert um die anzurechnende oder vergütete Körperschaftsteuer, wenn ein positiver Betrag verbleibt;
+1. soweit eine Veranlagung zur Einkommensteuer oder Körperschaftsteuer vorzunehmen ist:
 
-2. soweit Vorauszahlungen zur Einkommensteuer oder Körperschaftsteuer zu leisten sind: nach den Vorauszahlungen auf die Steuer für Veranlagungszeiträume ab 2002;
+nach der nach Absatz 2 berechneten Einkommensteuer oder der festgesetzten Körperschaftsteuer für Veranlagungszeiträume ab 1998, vermindert um die anzurechnende oder vergütete Körperschaftsteuer, wenn ein positiver Betrag verbleibt;
 
-3. soweit Lohnsteuer zu erheben ist: nach der nach Absatz 2a berechneten Lohnsteuer füra)laufenden Arbeitslohn, der für einen nach dem 31. Dezember 1997 endenden Lohnzahlungszeitraum gezahlt wird,b)sonstige Bezüge, die nach dem 31. Dezember 1997 zufließen; laufenden Arbeitslohn, der für einen nach dem 31. Dezember 1997 endenden Lohnzahlungszeitraum gezahlt wird, sonstige Bezüge, die nach dem 31. Dezember 1997 zufließen;
+2. soweit Vorauszahlungen zur Einkommensteuer oder Körperschaftsteuer zu leisten sind:
+
+nach den Vorauszahlungen auf die Steuer für Veranlagungszeiträume ab 2002;
+
+3. soweit Lohnsteuer zu erheben ist:
+
+nach der nach Absatz 2a berechneten Lohnsteuer für
+
+a) laufenden Arbeitslohn, der für einen nach dem 31. Dezember 1997 endenden Lohnzahlungszeitraum gezahlt wird,
+
+b) sonstige Bezüge, die nach dem 31. Dezember 1997 zufließen;
 
 4. soweit ein Lohnsteuer-Jahresausgleich durchzuführen ist, nach der nach Absatz 2a sich ergebenden Jahreslohnsteuer für Ausgleichsjahre ab 1998;
 
-5. soweit Kapitalertragsteuer oder Zinsabschlag zu erheben ist außer in den Fällen des § 43b des Einkommensteuergesetzes: nach der ab 1. Januar 1998 zu erhebenden Kapitalertragsteuer oder dem ab diesem Zeitpunkt zu erhebenden Zinsabschlag;
+5. soweit Kapitalertragsteuer oder Zinsabschlag zu erheben ist außer in den Fällen des § 43b des Einkommensteuergesetzes:
 
-6. soweit bei beschränkt Steuerpflichtigen ein Steuerabzugsbetrag nach § 50a des Einkommensteuergesetzes zu erheben ist: nach dem ab 1. Januar 1998 zu erhebenden Steuerabzugsbetrag.
+nach der ab 1. Januar 1998 zu erhebenden Kapitalertragsteuer oder dem ab diesem Zeitpunkt zu erhebenden Zinsabschlag;
+
+6. soweit bei beschränkt Steuerpflichtigen ein Steuerabzugsbetrag nach § 50a des Einkommensteuergesetzes zu erheben ist:
+
+nach dem ab 1. Januar 1998 zu erhebenden Steuerabzugsbetrag.
 
 (2) Bei der Veranlagung zur Einkommensteuer ist Bemessungsgrundlage für den Solidaritätszuschlag die Einkommensteuer, die abweichend von § 2 Abs. 6 des Einkommensteuergesetzes unter Berücksichtigung von Freibeträgen nach § 32 Abs. 6 des Einkommensteuergesetzes in allen Fällen des § 32 des Einkommensteuergesetzes festzusetzen wäre.
 
@@ -54,19 +69,35 @@ Abgabepflichtig sind
 
 2. in anderen Fällen 20 350 Euro
 
+übersteigt. Auf die Einkommensteuer nach § 32d Absatz 3 und 4 des Einkommensteuergesetzes ist der Solidaritätszuschlag ungeachtet des Satzes 1 zu erheben.
+
 (4) Beim Abzug vom laufenden Arbeitslohn ist der Solidaritätszuschlag nur zu erheben, wenn die Bemessungsgrundlage im jeweiligen Lohnzahlungszeitraum
 
-1. bei monatlicher Lohnzahlung a)in der Steuerklasse III mehr als ein Zwölftel des in Absatz 3 Satz 1 Nummer 1 angegebenen Betrages undb)in den Steuerklassen I, II, IV bis VI mehr als ein Zwölftel des in Absatz 3 Satz 1 Nummer 2 angegebenen Betrages, in der Steuerklasse III mehr als ein Zwölftel des in Absatz 3 Satz 1 Nummer 1 angegebenen Betrages und in den Steuerklassen I, II, IV bis VI mehr als ein Zwölftel des in Absatz 3 Satz 1 Nummer 2 angegebenen Betrages,
+1. bei monatlicher Lohnzahlung
 
-2. bei wöchentlicher Lohnzahlung a)in der Steuerklasse III mehr als sieben Dreihundertsechzigstel des in Absatz 3 Satz 1 Nummer 1 angegebenen Betrages undb)in den Steuerklassen I, II, IV bis VI mehr als sieben Dreihundertsechzigstel des in Absatz 3 Satz 1 Nummer 2 angegebenen Betrages, in der Steuerklasse III mehr als sieben Dreihundertsechzigstel des in Absatz 3 Satz 1 Nummer 1 angegebenen Betrages und in den Steuerklassen I, II, IV bis VI mehr als sieben Dreihundertsechzigstel des in Absatz 3 Satz 1 Nummer 2 angegebenen Betrages,
+a) in der Steuerklasse III mehr als ein Zwölftel des in Absatz 3 Satz 1 Nummer 1 angegebenen Betrages und
 
-3. bei täglicher Lohnzahlung a)in der Steuerklasse III mehr als ein Dreihundertsechzigstel des in Absatz 3 Satz 1 Nummer 1 angegebenen Betrages undb)in den Steuerklassen I, II, IV bis VI mehr als ein Dreihundertsechzigstel des in Absatz 3 Satz 1 Nummer 2 angegebenen Betrages beträgt. in der Steuerklasse III mehr als ein Dreihundertsechzigstel des in Absatz 3 Satz 1 Nummer 1 angegebenen Betrages und in den Steuerklassen I, II, IV bis VI mehr als ein Dreihundertsechzigstel des in Absatz 3 Satz 1 Nummer 2 angegebenen Betrages beträgt.
+b) in den Steuerklassen I, II, IV bis VI mehr als ein Zwölftel des in Absatz 3 Satz 1 Nummer 2 angegebenen Betrages,
+
+2. bei wöchentlicher Lohnzahlung
+
+a) in der Steuerklasse III mehr als sieben Dreihundertsechzigstel des in Absatz 3 Satz 1 Nummer 1 angegebenen Betrages und
+
+b) in den Steuerklassen I, II, IV bis VI mehr als sieben Dreihundertsechzigstel des in Absatz 3 Satz 1 Nummer 2 angegebenen Betrages,
+
+3. bei täglicher Lohnzahlung
+
+a) in der Steuerklasse III mehr als ein Dreihundertsechzigstel des in Absatz 3 Satz 1 Nummer 1 angegebenen Betrages und
+
+b) in den Steuerklassen I, II, IV bis VI mehr als ein Dreihundertsechzigstel des in Absatz 3 Satz 1 Nummer 2 angegebenen Betrages beträgt.
 
 (4a) Beim Abzug von einem sonstigen Bezug ist der Solidaritätszuschlag nur zu erheben, wenn die Jahreslohnsteuer im Sinne des § 39b Absatz 3 Satz 5 des Einkommensteuergesetzes unter Berücksichtigung des Kinderfreibetrags und des Freibetrags für den Betreuungs- und Erziehungs- oder Ausbildungsbedarf für jedes Kind entsprechend den Vorgaben in Absatz 2a folgende Beträge übersteigt:
 
 1. in den Steuerklassen I, II, IV bis VI den Betrag nach Absatz 3 Satz 1 Nummer 2 und
 
 2. in der Steuerklasse III den Betrag nach Absatz 3 Satz 1 Nummer 1.
+
+Die weiteren Berechnungsvorgaben in § 39b Absatz 3 des Einkommensteuergesetzes finden Anwendung.
 
 (5) Beim Lohnsteuer-Jahresausgleich ist der Solidaritätszuschlag nur zu ermitteln, wenn die Bemessungsgrundlage in Steuerklasse III mehr als den Betrag nach Absatz 3 Satz 1 Nummer 1 und in den Steuerklassen I, II oder IV mehr als den Betrag nach Absatz 3 Satz 1 Nummer 2 beträgt.
 

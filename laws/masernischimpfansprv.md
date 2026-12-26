@@ -3,6 +3,7 @@
 **Abkürzung:** MasernISchImpfAnsprV
 **Ausfertigungsdatum:** 2021-03-10
 **Stand:** Zuletzt geändert durch Art. 1 V v. 29.3.2023 I Nr. 91
+**Hinweis:** Die Geltung der V ist durch § 3 idF d. Art. 1 V v. 24.2.2022 BAnz AT 24.02.2022 V1 über den 31.3.2022 hinaus bis zum 31.3.2023 u. durch § 3 idF d. Art. 1 Nr. 2 V v. 29.3.2023 I Nr. 91 über den 31.3.2023 hinaus verlängert worden; § 1 tritt gem. § 3 idF d. Art. 1 Nr. 2 V v. 29.3.2023 I Nr. 91 am 31.3.2023 außer Kraft
 
 ---
 

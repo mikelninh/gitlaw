@@ -1,5 +1,4 @@
-# Verordnung über die Prüfung zum anerkannten Abschluß
-Geprüfte Fachhauswirtschafterin/Geprüfter Fachhauswirtschafter
+# Verordnung über die Prüfung zum anerkannten Abschluß Geprüfte Fachhauswirtschafterin/Geprüfter Fachhauswirtschafter
 
 **Abkürzung:** FachHwirtPrV
 **Ausfertigungsdatum:** 1996-12-09
@@ -33,6 +32,8 @@ Auf Grund des § 46 Abs. 2 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 1. eine mit Erfolg abgelegte Abschlußprüfung zur Hauswirtschafterin/zum Hauswirtschafter und danach eine mindestens zweijährige Berufspraxis, davon eine mindestens halbjährige dem angestrebten Abschluß entsprechende Berufspraxis, oder
 
 2. eine mindestens sechsjährige, dem angestrebten Abschluß entsprechende Berufspraxis
+
+nachweist.
 
 (2) Eine dem angestrebten Abschluß entsprechende Berufspraxis nach Absatz 1 ist anzunehmen, wenn für die Ausübung des Berufs wesentliche Kenntnisse, Fertigkeiten und Erfahrungen erworben werden konnten.
 
@@ -126,6 +127,16 @@ Im Bereich "Berufliche und rechtliche Rahmenbedingungen" soll der Prüfungsteiln
 
 3. Fachgespräch.
 
+(2) Die schriftliche Prüfung erstreckt sich auf die in § 3 genannten Prüfungsbereiche. Die schriftliche Prüfung soll nicht länger als fünf Stunden dauern. Sie besteht je Prüfungsbereich aus einer unter Aufsicht anzufertigenden Arbeit, in der im wesentlichen Kenntnisse und Zusammenhänge aus den genannten Themenbereichen nachgewiesen werden müssen. Die Mindestzeiten betragen im Prüfungsbereich:
+
+| 1. | Hauswirtschaftliche Leistungen | 60 Minuten; |
+| --- | --- | --- |
+| 2. | Betreuung bei alltagsbezogenen Verrichtungen | 60 Minuten; |
+| 3. | Kommunikation | 60 Minuten; |
+| 4. | Berufliche und rechtliche Rahmenbedingungen | 45 Minuten. |
+
+Die schriftliche Prüfung ist auf Antrag des Prüfungsteilnehmers oder nach Ermessen des Prüfungsausschusses durch eine mündliche Prüfung zu ergänzen, wenn sie für das Bestehen der Prüfung oder für die eindeutige Beurteilung der Prüfungsleistung von wesentlicher Bedeutung ist. Die Ergänzungsprüfung soll je Prüfungsbereich und Prüfungsteilnehmer nicht länger als zehn Minuten, im ganzen nicht länger als 30 Minuten dauern.
+
 (3) In der situationsbezogenen praktischen Fachaufgabe soll der Prüfungsteilnehmer anhand eines Fallbeispieles nachweisen, daß er in der Lage ist, eigenständig komplexe Haushaltssituationen zu erfassen, darzustellen, zu beurteilen und auftretende Probleme einzuschätzen und zu lösen. Die situationsbezogene praktische Fachaufgabe ist als Hausarbeit anzufertigen und soll zeitnah nach Durchführung der schriftlichen Prüfung gemäß Absatz 2 als Aufgabe gestellt werden. Die Hausarbeit ist 20 Tage nach Aufgabenstellung vorzulegen. Die situationsbezogene praktische Fachaufgabe soll die praktische Erfahrung des Prüfungsteilnehmers im ambulanten, teilstationären oder stationären Bereich sowie die wesentlichen Qualifikationsanforderungen an eine Fachhauswirtschafterin/einen Fachhauswirtschafter berücksichtigen. Die situationsbezogene praktische Fachaufgabe soll die Analyse einer komplexen Fallsituation einschließlich Rahmenbedingungen und vollständige realisierbare Lösungsvorschläge umfassen. Vorschläge des Prüfungsteilnehmers können berücksichtigt werden.
 
 (4) Im Fachgespräch sind Inhalte und Ergebnisse der situationsbezogenen praktischen Fachaufgabe vor dem Prüfungsausschuß zu erläutern. Außerdem werden im Fachgespräch weitere Fallbeispiele aus dem Aufgabenfeld der Fachhauswirtschafterin/des Fachhauswirtschafters erörtert. Dabei soll der Prüfungsteilnehmer nachweisen, daß er in der Lage ist, sich auf die unterschiedlichsten Haushaltssituationen einzustellen, auftretende Probleme einzuschätzen und zielorientiert zu bearbeiten. Das Fachgespräch soll nicht länger als 30 Minuten dauern und soll zeitnah nach Abgabe der situationsbezogenen praktischen Fachaufgabe durchgeführt werden.
@@ -159,3 +170,25 @@ Prüfungen auf der Grundlage entsprechender Rechtsvorschriften nach § 46 Abs. 1
 Diese Verordnung tritt am 1. Januar 1997 in Kraft.
 
 ### Anlage — (zu § 10 Abs. 4)
+
+(Fundstelle: BGBl. I 1996, 1869)
+
+Muster
+
+........................................................................ (Bezeichnung der zuständigen Stelle)
+
+Zeugnis über die Prüfung zum anerkannten Abschluß Geprüfte Fachhauswirtschafterin/Geprüfter Fachhauswirtschafter
+
+Herr/Frau .............................................................. geboren am ....................... in ................................ hat am ........................... die Prüfung zum anerkannten Abschluß
+
+Geprüfte Fachhauswirtschafterin/Geprüfter Fachhauswirtschafter
+
+gemäß der Verordnung über die Prüfung zum anerkannten Abschluß Geprüfte Fachhauswirtschafterin/Geprüfter Fachhauswirtschafter vom 9. Dezember 1996 (BGBl. I S. 1865) mit folgenden Ergebnissen bestanden: Note 1. Schriftliche Prüfung ................... Prüfungsbereiche Note Hauswirtschaftliche Leistungen ................. Betreuung bei alltagsbezogenen Verrichtungen ................. Kommunikation ................. Berufliche und rechtliche Rahmenbedingungen ................. 2. Situationsbezogene praktische Fachaufgabe ................... 3. Fachgespräch ...................
+
+(Im Fall des § 9: "Der Prüfungsteilnehmer wurde gemäß § 9 im Hinblick auf die am ............... in ..................... vor ..................... abgelegte Prüfung in diesem Prüfungsbereich ................ freigestellt.")
+
+Datum .............................
+
+Unterschrift ......................
+
+(Siegel der zuständigen Stelle)

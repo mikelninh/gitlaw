@@ -1,6 +1,4 @@
-# Anordnung zur Übertragung disziplinarrechtlicher Zuständigkeiten und
-Befugnisse im Geschäftsbereich des Bundesministeriums für Umwelt,
-Naturschutz und Reaktorsicherheit
+# Anordnung zur Übertragung disziplinarrechtlicher Zuständigkeiten und Befugnisse im Geschäftsbereich des Bundesministeriums für Umwelt, Naturschutz und Reaktorsicherheit
 
 **Abkürzung:** BMinUZustAnO
 **Ausfertigungsdatum:** 2005-09-30
@@ -18,6 +16,8 @@ Nach § 33 Abs. 5, § 34 Abs. 2 Satz 2, § 42 Abs. 1 Satz 2 und § 84 Satz 2 des
 3. die Befugnis zur Ausübung der Disziplinarbefugnisse bei Ruhestandsbeamten oder Ruhestandsbeamtinnen gemäß § 84 des Bundesdisziplinargesetzes,
 
 4. die Zuständigkeit zum Erlass von Widerspruchsbescheiden gemäß § 42 Abs. 1 des Bundesdisziplinargesetzes, soweit sie oder er zum Erlass der angefochtenen Entscheidung zuständig war,
+
+übertragen.
 
 ### II.
 

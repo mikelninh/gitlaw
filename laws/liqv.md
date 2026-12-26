@@ -2,7 +2,7 @@
 
 **Abkürzung:** LiqV
 **Ausfertigungsdatum:** 2006-12-14
-**Stand:** Zuletzt geändert durch Art. 7 Abs. 41 G v. 12.5.2021 I 990
+**Stand:** Zuletzt geändert durch Art. 26 Abs. 4 G v. 25.3.2026 I Nr. 81
 
 ---
 
@@ -68,6 +68,8 @@ Diese Verordnung ist anzuwenden auf diejenigen Kreditinstitute, auf die die Vors
 
 9. Ausgleichsforderungen gegen die öffentliche Hand (insbesondere Ausgleichsfonds Währungsumstellung), einschließlich Schuldverschreibungen aus deren Umtausch, soweit sie nicht von Absatz 1 Nr. 5 erfasst werden,
 
+soweit die jeweiligen Restlaufzeiten zum Meldestichtag die Dauer eines Jahres nicht übersteigen.
+
 (3) Keine liquiditätswirksamen Zahlungsmittel im Sinne der Absätze 1 und 2 sind
 
 1. Forderungen und Wechsel, auf die Einzelwertberichtigungen gebildet worden sind, wenn aktuelle Leistungsstörungen vorliegen,
@@ -128,6 +130,8 @@ Diese Verordnung ist anzuwenden auf diejenigen Kreditinstitute, auf die die Vors
 
 12. 20 Prozent des nicht in Anspruch genommenen Teils von Verbriefungs-Liquiditätsfazilitäten im Sinne des Artikels 255 Absatz 1 der Verordnung (EU) Nr. 575/2013, die nicht jederzeit fristlos und bedingungslos vom Institut gekündigt werden können, wenn eine Inanspruchnahme zwischen den Refinanzierungsterminen für die Verbriefungstransaktion ausgeschlossen ist,
 
+wenn die jeweiligen Restlaufzeiten zum Meldestichtag ein Jahr nicht übersteigen.
+
 (3) Die während der auf den Meldestichtag folgenden zwölf Monate erwarteten Inanspruchnahmen unwiderruflich zugesagter Investitionskredite und grundpfandrechtlich gesicherter Darlehen, die nach Baufortschritt ausgezahlt werden, sind zu erfassen in Höhe von
 
 1. 12 Prozent im Laufzeitband 1,
@@ -166,11 +170,15 @@ Diese Verordnung ist anzuwenden auf diejenigen Kreditinstitute, auf die die Vors
 
 6. den übrigen Zahlungsmitteln und Zahlungsverpflichtungen die Buchwerte.
 
+Marktkurse sind die am jeweiligen Meldestichtag amtlich festgestellten Kurse oder, falls nicht verfügbar, die vom Institut ermittelten Marktwerte. Werden die Wertpapiere an mehreren Märkten amtlich notiert, so verwendet das Institut Marktkurse nach einer institutsintern festgelegten Methode, die einheitlich und dauerhaft anzuwenden und zu dokumentieren ist. Die Ermittlung der Marktwerte ist vom Institut für den letzten Meldestichtag, die Meldestichtage der vergangenen 24 Monate sowie für den laufenden Meldezeitraum zu dokumentieren und auf Verlangen der Bundesanstalt vorzulegen. Mit Ausnahme der Zahlungsmittel nach Satz 1 Nr. 2 dürfen Schuldverschreibungen und andere festverzinsliche Wertpapiere im Bestand in Höhe von 90 Prozent des Buchwerts und börsennotierte Aktien und andere nicht festverzinsliche Wertpapiere im Bestand in Höhe von 80 Prozent des Buchwerts angesetzt werden, wenn das Institut keine geschäftstägliche Marktbewertung durchführt. Von den Buchwerten der Aktivposten sind Wertberichtigungen für das Länderrisiko, Pauschalwertberichtigungen und Einzelwertberichtigungen abzusetzen, wenn diese die Anrechnung der Aktivposten nach § 3 Abs. 3 Nr. 1 nicht ausschließen.
+
 (2) Ist ein Institut aus meldetechnischen Gründen nicht im Stande, die Wertberichtigungen von den jeweiligen Aktivposten abzuziehen, kann es ein vereinfachtes Verfahren zur Absetzung der Wertberichtigungen anwenden. Bei diesem Verfahren sind, entsprechend dem Anteil der anrechenbaren Liquiditätsposten an der Gesamtsumme sämtlicher Aktiva, auf die sich die Wertberichtigungen beziehen, die insgesamt gebildeten Wertberichtigungen von den Zahlungsmitteln
 
 a) des Laufzeitbandes 1 (Standardverfahren) oder
 
 b) aus allen Laufzeitbändern (alternatives Verfahren)
+
+abzusetzen. Entscheidet sich ein Institut für das alternative Verfahren, hat es beim Abzug der Wertberichtigungen die den Zahlungsmitteln zugrunde liegende Laufzeitstruktur zu berücksichtigen. Einzelwertberichtigungen, die eine Nichtanrechnung der betreffenden Forderungen und Wechsel bewirken, dürfen unberücksichtigt bleiben. Institute, die beabsichtigen, das vereinfachte Verfahren in Anspruch zu nehmen, müssen dies der Bundesanstalt und der Deutschen Bundesbank vor erstmaliger Anwendung anzeigen. In der Anzeige ist anzugeben, auf welche Wertberichtigungen das Verfahren angewandt wird und welche Aktiva einbezogen werden. Die Bundesanstalt kann die Anwendung des vereinfachten Verfahrens untersagen, wenn begründete Zweifel bestehen, dass die aus Wertberichtigungen resultierenden liquiditätseinschränkenden Effekte nicht ausreichend abgebildet werden.
 
 (3) Eine auf eine fremde Währung lautende Position ist zu dem Referenzkurs, der von der Europäischen Zentralbank am Meldestichtag festgestellt und von der Deutschen Bundesbank veröffentlicht worden ist (Euro-Referenzkurs), in Euro umzurechnen. Bei der Umrechnung von Währungen, für die kein Euro-Referenzkurs veröffentlicht wird, sind die Mittelkurse aus feststellbaren An- und Verkaufskursen des Stichtages zugrunde zu legen.
 
@@ -191,6 +199,8 @@ Als Restlaufzeit gilt
 5. die verbleibende Geschäftsdauer zuzüglich der am Ende des Geschäfts geltenden Restlaufzeiten der Wertpapiere bei Sachforderungen aus echten Pensions- und Leihgeschäften mit anderen als den unter Nummer 4 genannten Wertpapieren und bei daraus resultierenden Sachverbindlichkeiten und Wertpapierposten des Pensionsgebers aus unechten Pensionsgeschäften und
 
 6. die verbleibende Geschäftsdauer bei Geldforderungen und Geldverbindlichkeiten aus echten und unechten Pensionsgeschäften.
+
+Vorzeitige Kündigungsmöglichkeiten sind bei Verbindlichkeiten zu berücksichtigen. Sie sind bei Forderungen und Wertpapieren im Bestand unberücksichtigt zu lassen. Bei Forderungen und Verbindlichkeiten, die regelmäßig in Teilbeträgen getilgt werden, sind die Rückzahlungsbeträge in Höhe der jeweiligen Teilbeträge in die betreffenden Laufzeitbänder einzustellen. Tagesgelder und Gelder mit täglicher Kündigung gelten nicht als täglich fällig. Sie werden wie Festgelder mit eintägiger Laufzeit behandelt.
 
 ### § 8 — (weggefallen)
 
@@ -236,6 +246,10 @@ Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
 -
 
-### Anlage 2 — (zu § 11 Abs. 1 Satz 1)
+### Anlage 2 — (zu § 11 Abs. 1 Satz 1) Meldevordruck LV 1
 
-### Anlage 3 — (zu § 11 Abs. 1 Satz 1)
+(Fundstelle: BGBl. I 2017, 4035 — 4040)
+
+### Anlage 3 — (zu § 11 Abs. 1 Satz 1) Meldevordruck LV 2
+
+(Fundstelle: BGBl. I 2017, 4041)

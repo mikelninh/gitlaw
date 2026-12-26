@@ -1,5 +1,4 @@
-# Vierte Verordnung zur Änderung der Zweiten Verordnung zur Durchführung
-des Bundesentschädigungsgesetzes
+# Vierte Verordnung zur Änderung der Zweiten Verordnung zur Durchführung des Bundesentschädigungsgesetzes
 
 **Abkürzung:** BEGDV2ÄndV 4
 **Ausfertigungsdatum:** 1961-10-02

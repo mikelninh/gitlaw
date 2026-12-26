@@ -3,6 +3,7 @@
 **Abkürzung:** StandAG 2017
 **Ausfertigungsdatum:** 2017-05-05
 **Stand:** Zuletzt geändert durch Art. 8 G v. 22.3.2023 I Nr. 88
+**Hinweis:** Ersetzt V 751-17 v. 23.7.2013 I 2553 (StandAG)
 
 ---
 
@@ -268,15 +269,23 @@ Zur umfassenden Unterrichtung der Öffentlichkeit errichtet das Bundesamt für d
 
 3. das Vorhaben eine dieser Gesteinsformationen berührt, deren Eigenschaften, die nach den Anforderungen und Kriterien nach den §§ 22 bis 24 zu bewerten sind, über große Flächen nur geringen räumlichen Schwankungen unterliegen und deren Fläche auch ohne das von den Auswirkungen dieses und anderer nach dieser Regelung zugelassener Vorhaben möglicherweise beeinträchtigte Gebiet mindestens das Zehnfache des für die Realisierung des Endlagers erforderlichen Flächenbedarfes beträgt, oder
 
-4. das Vorhaben nur Bohrungen von 100 Metern bis 200 Metern Endteufe umfasst und a)durch die Bohrungen oder die mit dieser Bohrung in Verbindung stehenden Maßnahmen keine Gesteinsschichten erheblich geschädigt werden können, die einen langfristigen Schutz darunterliegender, für die Endlagerung geeigneter Schichten bewirken können oder die langfristig im Sinne einer zusätzlichen Barriere für das Endlager wirken können undb)in Fällen, in denen am Ort des beabsichtigten Vorhabens in einer Teufe von 300 bis 1 500 Metern unter Geländeoberkante stratiforme Steinsalzformationen von mindestens 100 Metern Mächtigkeit oder Salzformationen in steiler Lagerung mit einer vertikalen Ausdehnung von mindestens 100 Metern vorhanden sind, der Salzspiegel unterhalb von 400 Metern unter Geländeoberkante liegt oder bei einem höheren Salzspiegel durch die Bohrung und die mit dieser Bohrung in Verbindung stehenden Maßnahmen die Salzformation nicht geschädigt wird und keine wesentliche Beeinflussung des Grundwassers im Bereich von 50 Metern über der höchsten Stelle des Salzspiegels verursacht werden kann, oder durch die Bohrungen oder die mit dieser Bohrung in Verbindung stehenden Maßnahmen keine Gesteinsschichten erheblich geschädigt werden können, die einen langfristigen Schutz darunterliegender, für die Endlagerung geeigneter Schichten bewirken können oder die langfristig im Sinne einer zusätzlichen Barriere für das Endlager wirken können und in Fällen, in denen am Ort des beabsichtigten Vorhabens in einer Teufe von 300 bis 1 500 Metern unter Geländeoberkante stratiforme Steinsalzformationen von mindestens 100 Metern Mächtigkeit oder Salzformationen in steiler Lagerung mit einer vertikalen Ausdehnung von mindestens 100 Metern vorhanden sind, der Salzspiegel unterhalb von 400 Metern unter Geländeoberkante liegt oder bei einem höheren Salzspiegel durch die Bohrung und die mit dieser Bohrung in Verbindung stehenden Maßnahmen die Salzformation nicht geschädigt wird und keine wesentliche Beeinflussung des Grundwassers im Bereich von 50 Metern über der höchsten Stelle des Salzspiegels verursacht werden kann, oder
+4. das Vorhaben nur Bohrungen von 100 Metern bis 200 Metern Endteufe umfasst und
+
+a) durch die Bohrungen oder die mit dieser Bohrung in Verbindung stehenden Maßnahmen keine Gesteinsschichten erheblich geschädigt werden können, die einen langfristigen Schutz darunterliegender, für die Endlagerung geeigneter Schichten bewirken können oder die langfristig im Sinne einer zusätzlichen Barriere für das Endlager wirken können und
+
+b) in Fällen, in denen am Ort des beabsichtigten Vorhabens in einer Teufe von 300 bis 1 500 Metern unter Geländeoberkante stratiforme Steinsalzformationen von mindestens 100 Metern Mächtigkeit oder Salzformationen in steiler Lagerung mit einer vertikalen Ausdehnung von mindestens 100 Metern vorhanden sind, der Salzspiegel unterhalb von 400 Metern unter Geländeoberkante liegt oder bei einem höheren Salzspiegel durch die Bohrung und die mit dieser Bohrung in Verbindung stehenden Maßnahmen die Salzformation nicht geschädigt wird und keine wesentliche Beeinflussung des Grundwassers im Bereich von 50 Metern über der höchsten Stelle des Salzspiegels verursacht werden kann, oder
 
 5. die Nichtzulassung des Antrags im Einzelfall zu einer offenbar nicht beabsichtigten Härte führen würde und überwiegende öffentliche Belange nicht entgegenstehen.
+
+Bei der Zulassung von Betriebsplänen für Vorhaben, die die bereits laufende Gewinnung von Bodenschätzen auf Grundlage eines nach dem Bundesberggesetz zugelassenen Betriebsplans betreffen, ist in der Regel davon auszugehen, dass die Voraussetzungen für eine Zulassung nach Satz 1 erfüllt sind. Über die Zulassung eines Vorhabens aufgrund des Satzes 1 der Nummer 1 bis 5 entscheidet die zuständige Behörde im Einvernehmen mit dem Bundesamt für die Sicherheit der nuklearen Entsorgung. Die Erklärung des Bundesamtes für die Sicherheit der nuklearen Entsorgung ist öffentlich zu machen. Das Einvernehmen gilt für die Zulassung von Bohrungen bis 200 Metern Endteufe aufgrund des Satzes 1 Nummer 2 oder 4 als erteilt, wenn das Bundesamt für die Sicherheit der nuklearen Entsorgung innerhalb von acht Wochen nach Anzeige des Vorhabens durch die zuständige Behörde keine Erklärung über das Einvernehmen abgegeben hat.
 
 (3) Nach Veröffentlichung des Zwischenberichts nach § 13 Absatz 2 Satz 3 ist Absatz 2 nur noch auf solche Vorhaben in Teufen von mehr als 100 Metern anzuwenden, die in den folgenden Gebieten durchgeführt werden sollen oder sich auf solche Gebiete auswirken können:
 
 1. identifizierte Gebiete nach § 13 Absatz 2 Satz 1 oder
 
 2. Gebiete im Sinne des § 13 Absatz 2 Satz 4 Halbsatz 2, die aufgrund nicht hinreichender geologischer Daten nicht eingeordnet werden können.
+
+Ab diesem Zeitpunkt entfällt die vorherige Prüfung auf das Vorhandensein der in Absatz 2 Satz 1 genannten Gesteinsformationen durch die zuständige Behörde. Absatz 2 ist nicht mehr anzuwenden, wenn das Bundesamt für die Sicherheit der nuklearen Entsorgung zur Sicherung einer zukünftigen Erkundung oder Fortsetzung einer begonnenen Erkundung das Gebiet als zu schützendes Gebiet nach Absatz 5 bekannt gemacht hat, spätestens jedoch sechs Monate nach Inkrafttreten des Gesetzes nach § 15 Absatz 3.
 
 (4) Wird der Beginn von Bohrarbeiten, die in den in Absatz 3 Satz 1 Nummer 1 oder 2 genannten Gebieten durchgeführt werden oder sich auf solche Gebiete auswirken können, nach § 127 Absatz 1 Nummer 1 des Bundesberggesetzes der zuständigen Behörde angezeigt, so hat diese die Anzeige dem Bundesamt für die Sicherheit der nuklearen Entsorgung unverzüglich nach deren Eingang zu übermitteln.
 
@@ -296,7 +305,9 @@ Zur umfassenden Unterrichtung der Öffentlichkeit errichtet das Bundesamt für d
 
 1. großräumige Vertikalbewegungen es ist eine großräumige geogene Hebung von im Mittel mehr als 1 mm pro Jahr über den Nachweiszeitraum von einer Million Jahren zu erwarten;
 
-2. aktive Störungszonen in den Gebirgsbereichen, die als Endlagerbereich in Betracht kommen, einschließlich eines abdeckenden Sicherheitsabstands, sind geologisch aktive Störungszonen vorhanden, die das Endlagersystem und seine Barrieren beeinträchtigen können; Unter einer „aktiven Störungszone“ werden Brüche in den Gesteinsschichten der oberen Erdkruste wie Verwerfungen mit deutlichem Gesteinsversatz sowie ausgedehnte Zerrüttungszonen mit tektonischer Entstehung, an denen nachweislich oder mit großer Wahrscheinlichkeit im Zeitraum Rupel bis heute, also innerhalb der letzten 34 Millionen Jahre, Bewegungen stattgefunden haben. Atektonische beziehungsweise aseismische Vorgänge, also Vorgänge, die nicht aus tektonischen Abläufen abgeleitet werden können oder nicht auf seismische Aktivitäten zurückzuführen sind und die zu ähnlichen Konsequenzen für die Sicherheit eines Endlagers wie tektonische Störungen führen können, sind wie diese zu behandeln.
+2. aktive Störungszonen in den Gebirgsbereichen, die als Endlagerbereich in Betracht kommen, einschließlich eines abdeckenden Sicherheitsabstands, sind geologisch aktive Störungszonen vorhanden, die das Endlagersystem und seine Barrieren beeinträchtigen können;
+
+Unter einer „aktiven Störungszone“ werden Brüche in den Gesteinsschichten der oberen Erdkruste wie Verwerfungen mit deutlichem Gesteinsversatz sowie ausgedehnte Zerrüttungszonen mit tektonischer Entstehung, an denen nachweislich oder mit großer Wahrscheinlichkeit im Zeitraum Rupel bis heute, also innerhalb der letzten 34 Millionen Jahre, Bewegungen stattgefunden haben. Atektonische beziehungsweise aseismische Vorgänge, also Vorgänge, die nicht aus tektonischen Abläufen abgeleitet werden können oder nicht auf seismische Aktivitäten zurückzuführen sind und die zu ähnlichen Konsequenzen für die Sicherheit eines Endlagers wie tektonische Störungen führen können, sind wie diese zu behandeln.
 
 3. Einflüsse aus gegenwärtiger oder früherer bergbaulicher Tätigkeit das Gebirge ist durch gegenwärtige oder frühere bergbauliche Tätigkeit so geschädigt, dass daraus negative Einflüsse auf den Spannungszustand und die Permeabilität des Gebirges im Bereich eines vorgesehenen einschlusswirksamen Gebirgsbereichs oder vorgesehenen Endlagerbereichs zu besorgen sind; vorhandene alte Bohrungen dürfen die Barrieren eines Endlagers, die den sicheren Einschluss gewährleisten, in ihrer Einschlussfunktion nachweislich nicht beeinträchtigen;
 
@@ -320,7 +331,7 @@ Zur umfassenden Unterrichtung der Öffentlichkeit errichtet das Bundesamt für d
 
 (5) Die Mindestanforderungen sind:
 
-1. Gebirgsdurchlässigkeit in einem einschlusswirksamen Gebirgsbereich muss die Gebirgsdurchlässigkeit kf weniger als 10-10 m/s betragen; sofern ein direkter Nachweis in den Begründungen für die Vorschläge nach den §§ 14 und 16 noch nicht möglich ist, muss nachgewiesen werden, dass der einschlusswirksame Gebirgsbereich aus Gesteinstypen besteht, denen eine Gebirgsdurchlässigkeit kleiner als 10-10 m/s zugeordnet werden kann; die Erfüllung des Kriteriums kann auch durch den Einlagerungsbereich überlagernde Schichten nachgewiesen werden;
+1. Gebirgsdurchlässigkeit in einem einschlusswirksamen Gebirgsbereich muss die Gebirgsdurchlässigkeit kf weniger als 10⁻¹⁰ m/s betragen; sofern ein direkter Nachweis in den Begründungen für die Vorschläge nach den §§ 14 und 16 noch nicht möglich ist, muss nachgewiesen werden, dass der einschlusswirksame Gebirgsbereich aus Gesteinstypen besteht, denen eine Gebirgsdurchlässigkeit kleiner als 10⁻¹⁰ m/s zugeordnet werden kann; die Erfüllung des Kriteriums kann auch durch den Einlagerungsbereich überlagernde Schichten nachgewiesen werden;
 
 2. Mächtigkeit des einschlusswirksamen Gebirgsbereichs der Gebirgsbereich, der den einschlusswirksamen Gebirgsbereich aufnehmen soll, muss mindestens 100 Meter mächtig sein; bei Gesteinskörpern des Wirtsgesteins Kristallin mit geringerer Mächtigkeit kann der Nachweis des sicheren Einschlusses für den betroffenen Gebirgsbereich bei Vorliegen geringer Gebirgsdurchlässigkeit auch über das Zusammenwirken des Wirtsgesteins mit geotechnischen und technischen Barrieren geführt werden; eine Unterteilung in mehrere solcher Gebirgsbereiche innerhalb eines Endlagersystems ist zulässig;
 
@@ -369,6 +380,8 @@ Die planungswissenschaftlichen Abwägungskriterien dienen vorrangig der Einengun
 2. Anforderungen an die Rückholbarkeit und zur Ermöglichung einer Bergung;
 
 3. Anforderungen zum Sicherheitskonzept des Endlagers für die Betriebs- und die Nachverschlussphase einschließlich dessen schrittweiser Optimierung.
+
+Die Verordnung muss spätestens zum Zeitpunkt der Durchführung repräsentativer vorläufiger Sicherheitsuntersuchungen nach § 14 Absatz 1 Satz 2 vorliegen. Sie ist spätestens alle zehn Jahre zu überprüfen und, soweit erforderlich, an den Stand von Wissenschaft und Technik anzupassen.
 
 (4) Die Rechtsverordnung nach Absatz 3 ist dem Bundestag zuzuleiten. Die Rechtsverordnung kann durch Beschluss des Bundestages geändert oder abgelehnt werden. Der Beschluss des Bundestages wird dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit zugeleitet. Hat sich der Bundestag nach Ablauf von vier Sitzungswochen seit Eingang der Rechtsverordnung nicht mit ihr befasst, wird die unveränderte Rechtsverordnung dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit zugeleitet.
 
@@ -504,19 +517,55 @@ Für die bis zum 27. Juli 2013 nach § 21b des Atomgesetzes gezahlten Vorausleis
 
 (2) Das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit wird ermächtigt, durch Rechtsverordnung, die der Zustimmung des Bundesrates bedarf, Einzelheiten zu den Speicherdaten und zu ihrem Inhalt, Verwendungszweck, Umfang, ihrer Übermittlung, Speicherung und Nutzung zu bestimmen. Die Rechtsverordnung soll insbesondere Regelungen enthalten, nach denen die Inhaber von Speicherdaten diese vollständig und kostenfrei dem Bundesamt für die Sicherheit der nuklearen Entsorgung oder einer von diesem bestimmten Stelle zur Verfügung stellen. Sie kann eine Regelung enthalten, nach der die Inhaber von Speicherdaten diese über die zuständigen Behörden der Länder der in Satz 2 genannten Behörde oder von dieser bestimmten Stelle zur Verfügung stellen. Zudem soll sie festlegen, wie die dauerhafte Unversehrtheit der Daten gesichert wird.
 
-### Anlage 1 — (zu § 24 Absatz 3)
+### Anlage 1 — (zu § 24 Absatz 3) Kriterium zur Bewertung des Transportes radioaktiver Stoffe durch Grundwasserbewegungen im einschlusswirksamen Gebirgsbereich
+
+(Fundstelle: BGBl. I 2017, 1088)
 
 Der Transport radioaktiver Stoffe durch Grundwasserbewegungen und Diffusion im einschlusswirksamen Gebirgsbereich soll so gering wie möglich sein. Bewertungsrelevante Eigenschaften dieses Kriteriums sind die im einschlusswirksamen Gebirgsbereich vorherrschende Grundwasserströmung, das Grundwasserangebot und die Diffusionsgeschwindigkeit entsprechend der unten stehenden Tabelle. Solange die entsprechenden Indikatoren nicht standortspezifisch erhoben sind, kann für die Abwägung das jeweilige Wirtsgestein als Indikator verwendet werden.
 
-### Anlage 2 — (zu § 24 Absatz 3)
+| Bewertungsrelevante Eigenschaft des Kriteriums | Bewertungsgröße beziehungsweise Indikator des Kriteriums | Wertungsgruppe |  |  |
+| --- | --- | --- | --- | --- |
+| günstig | bedingt günstig | weniger günstig |  |  |
+| Grundwasserströmung | Abstandsgeschwindigkeit des Grundwassers [mm/a] | < 0,1 | 0,1 – 1 | > 1 |
+| Grundwasserangebot | Charakteristische Gebirgsdurchlässigkeit des Gesteinstyps [m/s] | < 10–12 | 10–12 – 10–10 | > 10–10 |
+| Diffusionsgeschwindigkeit | Charakteristischer effektiver Diffusionskoeffizient des Gesteinstyps für tritiiertes Wasser (HTO) bei 25 °C [m²/s] | < 10–11 | 10–11 – 10–10 | > 10–10 |
+| Diffusionsgeschwindigkeit bei Tonstein | Absolute Porosität | < 20 % | 20 % – 40 % | > 40 % |
+| Verfestigungsgrad | Tonstein | fester Ton | halbfester Ton |  |
+
+Für Endlagersysteme, die wesentlich auf geologischen Barrieren beruhen, sind Standorte mit einer Gebirgsdurchlässigkeit von mehr als 10–10 m/s gemäß § 23 Absatz 4 Nummer 1 als nicht geeignet aus dem Verfahren auszuschließen.
+
+### Anlage 2 — (zu § 24 Absatz 3) Kriterium zur Bewertung der Konfiguration der Gesteinskörper
+
+(Fundstelle: BGBl. I 2017, 1089)
 
 Die barrierewirksamen Gesteine eines einschlusswirksamen Gebirgsbereichs müssen mindestens über eine Mächtigkeit verfügen, die den sicheren Einschluss der Radionuklide über einen Zeitraum von einer Million Jahren bewirkt. Das voraussichtliche Einschlussvermögen soll möglichst hoch und zuverlässig prognostizierbar sein. Es ist unter Berücksichtigung der Barrierewirkung der unversehrten Barriere mittels Modellrechnungen abzuleiten, sobald die hierfür erforderlichen geowissenschaftlichen Daten vorliegen, spätestens für den Standortvorschlag nach § 18 Absatz 3. Solange die für die rechnerische Ableitung notwendigen Daten noch nicht vorliegen, können die Lage, Ausdehnung und Mächtigkeit der barrierewirksamen Gesteinsformation, der Grad der Umschließung durch einen einschlusswirksamen Gebirgsbereich sowie für das Wirtsgestein Tonstein deren Isolation von wasserleitenden Schichten und hydraulischen Potenzialbringern entsprechend der unten stehenden Tabelle als Indikatoren herangezogen werden.
 
-### Anlage 3 — (zu § 24 Absatz 3)
+| Bewertungsrelevante Eigenschaft des Kriteriums | Bewertungsgröße beziehungsweise Indikator des Kriteriums | Wertungsgruppe |  |  |
+| --- | --- | --- | --- | --- |
+| günstig | bedingt günstig | weniger günstig |  |  |
+| Barrierewirksamkeit | Barrierenmächtigkeit [m] | > 150 | 100 – 150 | 50 – 100 |
+| Grad der Umschließung des Einlagerungsbereichs durch einen einschlusswirksamen Gebirgsbereich | vollständig | unvollständig, kleinere Fehlstellen in unkritischer Position | unvollständig; größere Fehlstellen, in kritischer Position |  |
+| Robustheit und Sicherheitsreserven | Teufe der oberen Begrenzung des erforderlichen einschlusswirksamen Gebirgsbereichs [m unter Geländeoberfläche] | > 500 | 300 – 500 |  |
+| Volumen des einschlusswirksamen Gebirgsbereichs | flächenhafte Ausdehnung bei gegebener Mächtigkeit (Vielfaches des Mindestflächenbedarfs) | >> 2-fach | etwa 2-fach | << 2-fach |
+| Indikator „Potenzialbringer“ bei Tonstein Anschluss von wasserleitenden Schichten in unmittelbarer Nähe des einschlusswirksamen Gebirgsbereichs/ Wirtsgesteinkörpers an ein hohes hydraulisches Potenzial verursachendes Gebiet | Vorhandensein von Gesteinsschichten mit hydraulischen Eigenschaften und hydraulischem Potenzial, die die Induzierung beziehungsweise Verstärkung der Grundwasserbewegung im einschlusswirksamen Gebirgsbereich ermöglichen können. | keine Grundwasserleiter als mögliche Potenzialbringer in unmittelbarer Nachbarschaft zum Wirtsgestein/einschlusswirksamen Gebirgsbereich vorhanden |  | Grundwasserleiter in Nachbarschaft zum Wirtsgestein/ einschlusswirksamen Gebirgsbereich vorhanden |
+
+### Anlage 3 — (zu § 24 Absatz 3) Kriterium zur Bewertung der räumlichen Charakterisierbarkeit
+
+(Fundstelle: BGBl. I 2017, 1090)
 
 Die räumliche Charakterisierung der wesentlichen geologischen Barrieren, die direkt oder indirekt den sicheren Einschluss der radioaktiven Abfälle gewährleisten, insbesondere des vorgesehenen einschlusswirksamen Gebirgsbereichs oder des Einlagerungsbereichs, soll möglichst zuverlässig möglich sein. Bewertungsrelevante Eigenschaften hierfür sind die Ermittelbarkeit der relevanten Gesteinstypen und ihrer Eigenschaften sowie die Übertragbarkeit dieser Eigenschaften nach der unten stehenden Tabelle.
 
-### Anlage 4 — (zu § 24 Absatz 3)
+| Bewertungsrelevante Eigenschaft des Kriteriums | Bewertungsgröße beziehungsweise Indikator des Kriteriums | Wertungsgruppe |  |  |
+| --- | --- | --- | --- | --- |
+| günstig | bedingt günstig | ungünstig |  |  |
+| Ermittelbarkeit der Gesteinstypen und ihrer charakteristischen Eigenschaften im vorgesehenen Endlagerbereich, insbesondere im vorgesehenen einschlusswirksamen Gebirgsbereich | Variationsbreite der Eigenschaften der Gesteinstypen im Endlagerbereich | gering | deutlich, aber bekannt beziehungsweise zuverlässig erhebbar | erheblich und/oder nicht zuverlässig erhebbar |
+| Räumliche Verteilung der Gesteinstypen im Endlagerbereich und ihrer Eigenschaften | gleichmäßig | kontinuierliche, bekannte räumliche Veränderungen | diskontinuierliche, nicht ausreichend genau vorhersagbare räumliche Veränderungen |  |
+| Ausmaß der tektonischen Überprägung der geologischen Einheit | weitgehend ungestört (Störungen im Abstand > 3 km vom Rand des einschlusswirksamen Gebirgsbereichs), flache Lagerung | wenig gestört (weitständige Störungen, Abstand 100 m bis 3 km vom Rand des einschlusswirksamen Gebirgsbereichs), Flexuren | gestört (engständig zerblockt, Abstand < 100 m), gefaltet |  |
+| Übertragbarkeit der Eigenschaften im vorgesehenen einschlusswirksamen Gebirgsbereich | Gesteinsausbildung (Gesteinsfazies) | Fazies regional einheitlich | Fazies nach bekanntem Muster wechselnd | Fazies nach nicht bekanntem Muster wechselnd |
+
+### Anlage 4 — (zu § 24 Absatz 3) Kriterium zur Bewertung der langfristigen Stabilität der günstigen Verhältnisse
+
+(Fundstelle: BGBl. I 2017, 1091)
 
 Die für die langfristige Stabilität der günstigen Verhältnisse wichtigen sicherheitsgerichteten geologischen Merkmale sollen sich in der Vergangenheit über möglichst lange Zeiträume nicht wesentlich verändert haben. Indikatoren hierfür sind insbesondere die Zeitspannen, über die sich die Betrachtungsmerkmale „Mächtigkeit“, flächenhafte beziehungsweise räumliche „Ausdehnung“ und „Gebirgsdurchlässigkeit“ des einschlusswirksamen Gebirgsbereichs nicht wesentlich verändert haben. Sie sind wie folgt zu bewerten:
 
@@ -526,7 +575,9 @@ Die für die langfristige Stabilität der günstigen Verhältnisse wichtigen sic
 
 3. als ungünstig, wenn innerhalb der letzten eine Million Jahre eine solche Änderung aufgetreten ist.
 
-### Anlage 5 — (zu § 24 Absatz 4)
+### Anlage 5 — (zu § 24 Absatz 4) Kriterium zur Bewertung der günstigen gebirgsmechanischen Eigenschaften
+
+(Fundstelle: BGBl. I 2017, 1092)
 
 Die Neigung zur Ausbildung mechanisch induzierter Sekundärpermeabilitäten im einschlusswirksamen Gebirgsbereich soll außerhalb einer konturnahen entfestigten Auflockerungszone um die Endlagerhohlräume möglichst gering sein. Indikatoren hierfür sind:
 
@@ -534,23 +585,53 @@ Die Neigung zur Ausbildung mechanisch induzierter Sekundärpermeabilitäten im e
 
 2. um Endlagerhohlräume sind keine mechanisch bedingten Sekundärpermeabilitäten außerhalb einer unvermeidbaren konturnah entfestigten Auflockerungszone zu erwarten.
 
-### Anlage 6 — (zu § 24 Absatz 4)
+### Anlage 6 — (zu § 24 Absatz 4) Kriterium zur Bewertung der Neigung zur Bildung von Fluidwegsamkeiten
+
+(Fundstelle: BGBl. I 2017, 1093 - 1094)
 
 Die Neigung des einschlusswirksamen Gebirgsbereichs zur Ausbildung von Wegsamkeiten soll möglichst gering sein. Bewertungsrelevante Eigenschaften hierfür sind die Veränderbarkeit der Gebirgsdurchlässigkeit, Erfahrungen über die Barrierewirksamkeit der Gebirgsformationen, die Rückbildbarkeit von Rissen und für den Vergleich von Gebieten die Duktilität des Gesteins nach der unten stehenden Tabelle.
 
-### Anlage 7 — (zu § 24 Absatz 5)
+| Bewertungsrelevante Eigenschaft des Kriteriums | Bewertungsgröße beziehungsweise Indikator des Kriteriums | Wertungsgruppe |  |  |
+| --- | --- | --- | --- | --- |
+| günstig | bedingt günstig | weniger günstig |  |  |
+| Veränderbarkeit der vorhandenen Gebirgsdurchlässigkeit | Verhältnis repräsentative Gebirgsdurchlässigkeit/repräsentative Gesteinsdurchlässigkeit | < 10 | 10 – 100 | > 100 |
+| Erfahrungen über die Barrierewirksamkeit der Gebirgsformationen in folgenden Erfahrungsbereichen – rezente Existenz als wasserlösliches Gestein – fossile Fluideinschlüsse – unterlagernde wasserlösliche Gesteine – unterlagernde Vorkommen flüssiger oder gasförmiger Kohlenwasserstoffe – Heranziehung als hydro- geologische Schutzschicht bei Gewinnungsbergwerken – Aufrechterhaltung der Abdichtungsfunktion auch bei dynamischer Bean- spruchung – Nutzung von Hohlräumen zur behälterlosen Speicherung von gasförmigen und flüssigen Medien | Die Gebirgsformation/der Gesteinstyp wird unmittelbar oder mittelbar anhand eines oder mehrerer Erfahrungsbereiche als gering durchlässig bis geologisch dicht identifiziert, auch unter geogener oder technogener Beanspruchung. | Die Gebirgsformation/der Gesteinstyp ist mangels Erfahrung nicht unmittelbar/ mittelbar als gering durchlässig bis geologisch dicht zu charakterisieren. | Die Gebirgsformation/der Gesteinstyp wird unmittelbar oder mittelbar anhand eines Erfahrungsbereichs als nicht hinreichend gering durchlässig identifiziert. |  |
+| Duktilität des Gesteins (da es keine festgelegten Grenzen gibt, ab welcher Bruchverformung ein Gestein duktil oder spröde ist, soll dieses Kriterium nur bei einem Vergleich von Standorten angewandt werden) | Duktil/plastisch-viskos ausgeprägt | Spröde-duktil bis elastoviskoplastisch wenig ausgeprägt | Spröde, linear-elastisch |  |
+| Rückbildbarkeit von Rissen | Rückbildung der Sekundärpermeabilität durch Rissschließung | Die Rissschließung erfolgt aufgrund duktilen Materialverhaltens unter Ausgleich von Oberflächenrauhigkeiten im Grundsatz vollständig. | Die Rissschließung erfolgt durch mechanische Rissweitenverringerung in Verbindung mit sekundären Mechanismen, zum Beispiel Quelldeformationen. | Die Rissschließung erfolgt nur in beschränktem Maße (zum Beispiel bei sprödem Materialverhalten, Oberflächenrauhigkeiten, Brückenbildung). |
+|  | Rückbildung der mechanischen Eigenschaften durch Rissverheilung | Rissverheilung durch geochemisch geprägte Prozesse mit erneuter Aktivierung atomarer Bindungskräfte im Rissflächenbereich |  | Rissverheilung nur durch geogene Zuführung und Auskristallisation von Sekundärmineralen (mineralisierte Poren- und Kluftwässer, Sekundärmineralisation) |
+| Zusammenfassende Beurteilung der Neigung zur Bildung von Fluidwegsamkeiten aufgrund der Bewertung der einzelnen Indikatoren | Bewertung überwiegend „günstig“: Keine bis marginale Neigung zur Bildung von Fluidwegsamkeiten | Bewertung überwiegend „bedingt günstig“: Geringe Neigung zur Bildung von dauerhaften Fluidwegsamkeiten | Bewertung überwiegend „weniger günstig“: Bildung von dauerhaften sekundären Fluidwegsamkeiten zu erwarten |  |
+
+### Anlage 7 — (zu § 24 Absatz 5) Kriterium zur Bewertung der Gasbildung
+
+(Fundstelle: BGBl. I 2017, 1095)
 
 Die Gasbildung soll unter Endlagerbedingungen möglichst gering sein. Indikator hierfür ist das Wasserangebot im Einlagerungsbereich nach der unten stehenden Tabelle.
 
-### Anlage 8 — (zu § 24 Absatz 5)
+| Bewertungsrelevante Eigenschaft des Kriteriums | Bewertungsgröße beziehungsweise Indikator des Kriteriums | Wertungsgruppe |  |  |
+| --- | --- | --- | --- | --- |
+| günstig | bedingt günstig | weniger günstig |  |  |
+| Gasbildung | Wasserangebot im Einlagerungsbereich | trocken | feucht und dicht (Gebirgsdurchlässigkeit < 10–11 m/s) | feucht |
+
+### Anlage 8 — (zu § 24 Absatz 5) Kriterium zur Bewertung der Temperaturverträglichkeit
+
+(Fundstelle: BGBl. I 2017, 1096)
 
 Die von Temperaturänderungen infolge der Einlagerung der radioaktiven Abfälle betroffenen Gesteinsformationen sollen so beschaffen sein, dass dadurch bedingte Änderungen der Gesteinseigenschaften sowie thermomechanische Gebirgsspannungen nicht zu einem Festigkeitsverlust und der Bildung von Sekundärpermeabilitäten im Endlagerbereich führen. Indikatoren hierfür sind die Neigung zur Bildung wärmeinduzierter Sekundärpermeabilitäten und ihre Ausdehnung sowie die Temperaturstabilität des Wirtsgesteins hinsichtlich Mineralumwandlungen.
 
-### Anlage 9 — (zu § 24 Absatz 5)
+### Anlage 9 — (zu § 24 Absatz 5) Kriterium zur Bewertung des Rückhaltevermögens im einschlusswirksamen Gebirgsbereich
+
+(Fundstelle: BGBl. I 2017, 1097)
 
 Die barrierewirksamen Gesteine eines einschlusswirksamen Gebirgsbereichs sollen ein möglichst hohes Rückhaltevermögen gegenüber den langzeitrelevanten Radionukliden besitzen. Indikatoren hierfür sind die Sorptionsfähigkeit der Gesteine beziehungsweise die Sorptionskoeffizienten für die betreffenden Radionuklide nach der unten stehenden Tabelle, ein möglichst hoher Gehalt an Mineralphasen mit großer reaktiver Oberfläche wie Tonminerale sowie Eisen- und Mangan-Hydroxide und -Oxihydrate, eine möglichst hohe Ionenstärke des Grundwassers in der geologischen Barriere sowie Öffnungsweiten der Gesteinsporen im Nanometerbereich.
 
-### Anlage 10 — (zu § 24 Absatz 5)
+| Bewertungsrelevante Eigenschaft des Kriteriums | Bewertungsgröße beziehungsweise Indikator des Kriteriums | Wertungsgruppe |  |  |
+| --- | --- | --- | --- | --- |
+| günstig | bedingt günstig | weniger günstig |  |  |
+| Sorptionsfähigkeit der Gesteine des einschlusswirksamen Gebirgsbereichs | Kd-Wert für folgende langzeitrelevante Radionuklide ≥ 0,001 m³/kg | Uran, Protactinium, Thorium, Plutonium, Neptunium, Zirkonium, Technetium, Palladium, Jod, Cäsium, Chlor | Uran, Plutonium, Neptunium, Zirkonium, Technetium, Cäsium | – |
+
+### Anlage 10 — (zu § 24 Absatz 5) Kriterium zur Bewertung der hydrochemischen Verhältnisse
+
+(Fundstelle: BGBl. I 2017, 1098)
 
 Die chemische Zusammensetzung der Tiefenwässer und die festen Mineralphasen des einschlusswirksamen Gebirgsbereichs sollen sich auch nach dem Einbringen von Behälter- und Ausbaumaterial positiv auf die Rückhaltung der Radionuklide auswirken und das Material technischer und geotechnischer Barrieren chemisch möglichst nicht angreifen. Indikatoren hierfür sind:
 
@@ -564,8 +645,48 @@ Die chemische Zusammensetzung der Tiefenwässer und die festen Mineralphasen des
 
 5. eine geringe Karbonatkonzentration im Tiefenwasser.
 
-### Anlage 11 — (zu § 24 Absatz 5)
+### Anlage 11 — (zu § 24 Absatz 5) Kriterium zur Bewertung des Schutzes des einschlusswirksamen Gebirgsbereichs durch das Deckgebirge
+
+(Fundstelle: BGBl. I 2017, 1099)
 
 Das Deckgebirge soll durch seine Mächtigkeit sowie seinen strukturellen Aufbau und seine Zusammensetzung möglichst langfristig zum Schutz des einschlusswirksamen Gebirgsbereichs gegen direkte oder indirekte Auswirkungen exogener Vorgänge beitragen. Indikatoren hierfür sind die Überdeckung des einschlusswirksamen Gebirgsbereichs mit grundwasser- und erosionshemmenden Gesteinen und deren Verbreitung und Mächtigkeit im Deckgebirge sowie das Fehlen von strukturellen Komplikationen im Deckgebirge, aus denen sich Beeinträchtigungen des einschlusswirksamen Gebirgsbereichs ergeben können, nach der unten stehenden Tabelle.
 
-### Anlage 12 — (zu § 25)
+| Bewertungsrelevante Eigenschaft des Kriterium | Bewertungsgröße des Kriteriums beziehungsweise Indikators | Wertungsgruppe |  |  |
+| --- | --- | --- | --- | --- |
+| günstig | bedingt günstig | ungünstig |  |  |
+| Schutz des einschlusswirksamen Gebirgsbereichs durch günstigen Aufbau des Deckgebirges gegen Erosion und Subrosion sowie ihre Folgen (insbesondere Dekompaktion) | Überdeckung des einschlusswirksamen Gebirgsbereichs mit grundwasserhemmenden Gesteinen, Verbreitung und Mächtigkeit grundwasserhemmender Gesteine im Deckgebirge | mächtige vollständige Überdeckung, geschlossene Verbreitung grundwasserhemmender Gesteine im Deckgebirge | flächenhafte, aber lückenhafte beziehungsweise unvollständige Überdeckung, flächenhafte, aber lückenhafte beziehungsweise unvollständige Verbreitung grundwasserhemmender Gesteine im Deckgebirge | fehlende Überdeckung, Fehlen grundwasserhemmender Gesteine im Deckgebirge |
+| Verbreitung und Mächtigkeit erosionshemmender Gesteine im Deckgebirge des einschlusswirksamen Gebirgsbereichs | mächtige vollständige Überdeckung, weiträumige geschlossene Verbreitung besonders erosionshemmender Gesteine im Deckgebirge | flächenhafte, aber lückenhafte beziehungsweise unvollständige Überdeckung, flächenhafte, aber lückenhafte beziehungsweise unvollständige Verbreitung erosionshemmender Gesteine im Deckgebirge | fehlende Überdeckung, Fehlen erosionshemmender Gesteine im Deckgebirge |  |
+| keine Ausprägung struktureller Komplikationen (zum Beispiel Störungen, Scheitelgräben, Karststrukturen) im Deckgebirge, aus denen sich subrosive, hydraulische oder mechanische Beeinträchtigungen für den einschlusswirksamen Gebirgsbereich ergeben könnten | Deckgebirge mit ungestörtem Aufbau | strukturelle Komplikationen, aber ohne erkennbare hydraulische Wirksamkeit (zum Beispiel verheilte Klüfte/Störungen) | strukturelle Komplikationen mit potenzieller hydraulischer Wirksamkeit |  |
+
+### Anlage 12 — (zu § 25) Planungswissenschaftliche Abwägungskriterien
+
+(Fundstelle: BGBl. I 2017, 1100)
+
+Gewichtungsgruppe 1
+
+| Kriterium | Wertungsgruppe |  |  |
+| --- | --- | --- | --- |
+| günstig | bedingt günstig | weniger günstig |  |
+| Abstand zu vorhandener bebauter Fläche von Wohngebieten und Mischgebieten | Abstand > 1 000 m | Abstand 500 – 1 000 m | Abstand < 500 m |
+| Emissionen (zum Beispiel Lärm, Schadstoffe) | Unterschreitung der Vorsorgewerte | Überschreitung der Vorsorgewerte in bestimmten Phasen bei Einhaltung der Grenzwerte | Überschreitung der Vorsorgewerte in bestimmten Phasen |
+| oberflächennahe Grundwasservorkommen zur Trinkwasser- gewinnung | keine | Nutzung potenziell möglich oder Ausweichpotenzial gut erschließbar | Bestehende oder geplante Nutzung und Ausweichpotenzial nur aufwändig erschließbar |
+| Überschwemmungsgebiete | keine |  |  |
+
+Gewichtungsgruppe 2
+
+| Kriterium | Wertungsgruppe |  |  |
+| --- | --- | --- | --- |
+| günstig | bedingt günstig | weniger günstig |  |
+| Naturschutz- und Schutzgebiete nach §§ 23 und 32 Bundesnaturschutzgesetz | keine |  |  |
+| bedeutende Kulturgüter | keine |  |  |
+| tiefe Grundwasservorkommen zur Trinkwassergewinnung | keine | Nutzung potenziell möglich oder Ausweichpotenzial gut erschließbar | Bestehende oder geplante Nutzung und Ausweichpotenzial nur aufwändig erschließbar |
+
+Gewichtungsgruppe 3
+
+| Kriterium | Wertungsgruppe |  |  |
+| --- | --- | --- | --- |
+| günstig | bedingt günstig | weniger günstig |  |
+| Anlagen, die der zwölften Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes unterliegen | keine Anlagen mit Störfallrisiko | vorhandene Anlagen mit Störfallrisiko sind verlegbar | vorhandene Anlagen mit Störfallrisiko sind nicht verlegbar |
+| Abbau von Bodenschätzen, einschließlich Fracking | keine Vorkommen | keine Nutzung bestehender Vorkommen/ungünstige Abbaubedingungen | bestehende oder geplante Nutzungen/günstige Abbaubedingungen |
+| geothermische Nutzung des Untergrundes | kein Potenzial |  | bestehende oder geplante Nutzung |
+| Nutzung des geologischen Untergrundes als Erdspeicher (Druckluft, CO₂-Verpressung, Gas) | kein Potenzial |  | bestehende oder geplante Nutzung |

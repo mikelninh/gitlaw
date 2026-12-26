@@ -22,6 +22,8 @@ Das Bundesministerium für Verbraucherschutz, Ernährung und Landwirtschaft vero
 
 2. andere als in Nummer 1 genannte Zutaten einschließlich tierischer Fette und Zubereitungen hieraus, sofern die Fette und Zubereitungen ausschließlich aus Milch gewonnen wurden; der Anteil dieser Zutaten darf, bezogen auf das Gesamtgewicht des Erzeugnisses, 40 Prozent insgesamt nicht überschreiten.
 
+Im Falle des Satzes 1 Nr. 1 darf der Anteil der dort genannten pflanzlichen Fette unter Beibehaltung der Mindestgehalte an Kakaobutter oder Gesamtkakaotrockenmasse nach Abzug des Gesamtgewichts der verwendeten Aromen und der nach Satz 1 Nummer 2 verwendeten Zutaten höchstens 5 Prozent des Enderzeugnisses betragen.
+
 (2) Getreidemahlerzeugnisse und Stärken dürfen nur bei den in Anlage 1 Nr. 8 und 9 aufgeführten Erzeugnissen verwendet werden.
 
 (3) Aromen, die bei der Herstellung von Erzeugnissen nach Anlage 1 Nummer 2 bis 6, 8 und 9 verwendet werden, dürfen den Geschmack von Schokolade oder Milchfett nicht nachahmen.
@@ -45,6 +47,8 @@ Das Bundesministerium für Verbraucherschutz, Ernährung und Landwirtschaft vero
 2. die Milchschokolade mindestens 30 Prozent Gesamtkakaotrockenmasse und mindestens 18 Prozent Milchtrockenmasse, davon mindestens 4,5 Prozent Milchfett, aus teilweise oder vollständig dehydratisierter Vollmilch, teil- oder vollentrahmter Milch, teilweise oder vollständig dehydratisiert, Sahne, teilweise oder vollständig dehydratisierter Sahne, Butter oder Milchfett,
 
 3. die Schokoladenkuvertüre mindestens 16 Prozent fettfreie Kakaotrockenmasse enthält,
+
+dürfen die Bezeichnungen der Lebensmittel "Schokolade", "Milchschokolade" und "Schokoladenkuvertüre" durch Angaben, die sich auf die Qualität nach Maßgabe jeweils der Nummern 1, 2 oder 3 beziehen, ergänzt werden.
 
 (4) Zusätzlich zu den nach der Verordnung (EU) Nr. 1169/2011 vorgeschriebenen Angaben muss die Kennzeichnung folgende Angaben enthalten, die nach Maßgabe des Artikels 12 Absatz 1 und 2 und des Artikels 13 Absatz 1 bis 3 der Verordnung (EU) Nr. 1169/2011 sowie des § 2 der Lebensmittelinformations-Durchführungsverordnung anzubringen sind:
 
@@ -96,12 +100,138 @@ Der Bundesrat hat zugestimmt.
 
 Begriffsbestimmungen
 
-1. Kakaobutter Das aus Kakaobohnen oder Teilen von Kakaobohnen gewonnene Fett mit folgenden Merkmalen:
+1. Kakaobutter
+
+Das aus Kakaobohnen oder Teilen von Kakaobohnen gewonnene Fett mit folgenden Merkmalen:
+
+| - | Gehalt an freien Fettsäuren |  |
+| --- | --- | --- |
+|  | (in Ölsäure ausgedrückt): | höchstens 1,75 Prozent |
+| - | Gehalt an unverseifbaren Stoffen |  |
+|  | (mittels Petroläther bestimmt): | höchstens 0,5 Prozent (bei Kakaopressbutter höchstens 0,35 Prozent) |
+
+2. a) Kakaopulver, Kakao
+
+Erzeugnisse aus zu Pulver verarbeiteten, gereinigten, geschälten und gerösteten Kakaobohnen, das mindestens 20 Prozent Kakaobutter, auf das Gewicht der Trockenmasse bezogen, und höchstens 9 Prozent Wasser enthält.
+
+b) fettarmes oder mageres Kakaopulver, fettarmer oder magerer Kakao, stark entöltes Kakaopulver, stark entölter Kakao
+
+Kakaopulver mit weniger als 20 Prozent Kakaobutter, auf das Gewicht der Trockenmasse bezogen.
+
+c) Schokoladenpulver
+
+Erzeugnis aus einer Mischung von Kakaopulver und Zuckerarten, die mindestens 32 Prozent Kakaopulver enthält.
+
+d) Trinkschokoladenpulver, gezuckerter Kakao, gezuckertes Kakaopulver
+
+Erzeugnis aus einer Mischung von Kakaopulver und Zuckerarten, die mindestens 25 Prozent Kakaopulver enthält.
+
+3. Schokolade
+
+a) Erzeugnis aus Kakaoerzeugnissen und Zuckerarten, das vorbehaltlich Buchstabe b mindestens 35 Prozent Gesamtkakaotrockenmasse, davon mindestens 18 Prozent Kakaobutter und mindestens 14 Prozent fettfreie Kakaotrockenmasse, enthält.
+
+b) Wird diese Bezeichnung ergänzt durch
+
+- die Ausdrücke "-streusel" oder "-flocken", so muss das Erzeugnis in Form von Streuseln oder Flocken mindestens 32 Prozent Gesamtkakaotrockenmasse, davon mindestens 12 Prozent Kakaobutter und mindestens 14 Prozent fettfreie Kakaotrockenmasse, enthalten,
+
+- den Ausdruck "-kuvertüre", so muss das Erzeugnis mindestens 35 Prozent Gesamtkakaotrockenmasse, davon mindestens 31 Prozent Kakaobutter und mindestens 2,5 Prozent fettfreie Kakaotrockenmasse, enthalten,
+
+- den Ausdruck "Gianduja-Haselnuss-" oder eine von "Gianduja" abgeleitete Bezeichnung, so muss das Erzeugnis aus Schokolade mit einem Mindestgehalt an Gesamtkakaotrockenmasse von 32 Prozent und an fettfreier Kakaotrockenmasse von 8 Prozent hergestellt sein und darf ferner je 100 Gramm Erzeugnis nicht weniger als 20 Gramm und nicht mehr als 40 Gramm fein gemahlene Haselnüsse enthalten. Folgende Zusätze sind zulässig:
+
+a) Milch oder aus eingedickter Milch stammende Milchtrockenmasse in einem solchen Verhältnis, dass das Enderzeugnis nicht mehr als 5 Prozent Milchtrockenmasse enthält,
+
+b) Mandeln, Haselnüsse und andere Nüsse, ganz oder in Stücken, wenn das Gewicht dieser Zusätze, einschließlich der gemahlenen Haselnüsse, 60 Prozent des Gesamtgewichts des Erzeugnisses nicht übersteigt.
+
+4. Milchschokolade
+
+a) Erzeugnis aus Kakaoerzeugnissen, Zuckerarten und Milch bzw. Milcherzeugnissen, das vorbehaltlich Buchstabe b
+
+- mindestens 25 Prozent Gesamtkakaotrockenmasse enthält,
+
+- mindestens 14 Prozent Milchtrockenmasse aus teilweise oder vollständig dehydratisierter Vollmilch, teil- oder vollentrahmter Milch, teilweise oder vollständig dehydratisiert, Sahne, teilweise oder vollständig dehydratisierter Sahne, Butter oder Milchfett enthält,
+
+- mindestens 2,5 Prozent fettfreie Kakaotrockenmasse enthält,
+
+- mindestens 3,5 Prozent Milchfett enthält,
+
+- einen Gesamtfettgehalt aus Kakaobutter und Milchfett von mindestens 25 Prozent aufweist.
+
+b) Wird diese Bezeichnung ergänzt durch
+
+- die Ausdrücke "-streusel" oder "-flocken", so muss das Erzeugnis in Form von Streuseln oder Flocken mindestens 20 Prozent Gesamtkakaotrockenmasse und mindestens 12 Prozent Milchtrockenmasse aus teilweise oder vollständig dehydratisierter Vollmilch, teil- oder vollentrahmter Milch, teilweise oder vollständig dehydratisiert, Sahne, teilweise oder vollständig dehydratisierter Sahne, Butter oder Milchfett enthalten und einen Gesamtfettgehalt aus Kakaobutter und Milchfett von mindestens 12 Prozent aufweisen,
+
+- den Ausdruck "-kuvertüre", so muss das Erzeugnis einen Gesamtfettgehalt aus Kakaobutter und Milchfett von mindestens 31 Prozent aufweisen,
+
+- den Ausdruck "Gianduja-Haselnuss-" oder eine von "Gianduja" abgeleitete Bezeichnung, so muss das Erzeugnis aus Milchschokolade mit einem Mindestgehalt an Milchtrockenmasse von 10 Prozent aus teilweise oder vollständig dehydratisierter Vollmilch, teil- oder vollentrahmter Milch, teilweise oder vollständig dehydratisiert, Sahne, teilweise oder vollständig dehydratisierter Sahne, Butter oder Milchfett hergestellt sein und darf ferner je 100 Gramm Erzeugnis nicht weniger als 15 Gramm und nicht mehr als 40 Gramm fein gemahlene Haselnüsse enthalten. Außerdem ist der Zusatz von Mandeln, Haselnüssen und anderen Nüssen, ganz oder in Stücken, zulässig, wenn das Gewicht dieser Zusätze, einschließlich der gemahlenen Haselnüsse, 60 Prozent des Gesamtgewichts des Erzeugnisses nicht übersteigt.
+
+c) Wird in dieser Bezeichnung das Wort "Milch-" durch das Wort
+
+- "Sahne-" ersetzt, so muss das Erzeugnis mindestens 5,5 Prozent Milchfett enthalten,
+
+- "Magermilch-" ersetzt, so darf das Erzeugnis nicht mehr als 1 Prozent Milchfett enthalten.
+
+5. Haushaltsmilchschokolade
+
+Erzeugnis aus Kakaoerzeugnissen, Zuckerarten und Milch oder Milcherzeugnissen, das
+
+- mindestens 20 Prozent Gesamtkakaotrockenmasse enthält,
+
+- mindestens 20 Prozent Milchtrockenmasse aus teilweise oder vollständig dehydratisierter Vollmilch, teil- oder vollentrahmter Milch, teilweise oder vollständig dehydratisiert, Sahne, teilweise oder vollständig dehydratisierter Sahne, Butter oder Milchfett enthält,
+
+- mindestens 2,5 Prozent fettfreie Kakaotrockenmasse enthält,
+
+- mindestens 5 Prozent Milchfett enthält,
+
+- einen Gesamtfettgehalt (aus Kakaobutter und Milchfett) von mindestens 25 Prozent aufweist.
+
+6. Weiße Schokolade
+
+Erzeugnis aus Kakaobutter, Milch oder Milcherzeugnissen und Zuckerarten, das mindestens 20 Prozent Kakaobutter und mindestens 14 Prozent Milchtrockenmasse aus teilweise oder vollständig dehydratisierter Vollmilch, teil- oder vollentrahmter Milch, teilweise oder vollständig dehydratisiert, Sahne, teilweise oder vollständig dehydratisierter Sahne, Butter oder Milchfett, davon mindestens 3,5 Prozent Milchfett, enthält.
+
+7. Gefüllte Schokolade, Schokolade mit ...füllung
+
+Gefülltes Erzeugnis, dessen Außenschicht aus einem der unter den Nummern 3, 4, 5 oder 6 beschriebenen Erzeugnisse besteht. Die Bezeichnung gilt nicht für Erzeugnisse, deren Inneres aus Backwaren, Feinen Backwaren oder Speiseeis besteht.
+
+Der Anteil der Außenschicht aus einer der in Satz 1 genannten Schokoladenarten beträgt bei Erzeugnissen mit dieser Bezeichnung mindestens 25 Prozent des Gesamtgewichts des Erzeugnisses einschließlich Füllung und wird entsprechend berechnet.
+
+8. Chocolate a la taza
+
+Erzeugnis aus Kakaoerzeugnissen, Zuckerarten und Mehl oder Weizen-, Reis- oder Maisstärke, das mindestens 35 Prozent Gesamtkakaotrockenmasse enthält, davon mindestens 18 Prozent Kakaobutter und mindestens 14 Prozent fettfreie Kakaotrockenmasse, und höchstens 8 Prozent Mehl oder Stärke.
+
+9. Chocolate familiar a la taza
+
+Erzeugnis aus Kakaoerzeugnissen, Zuckerarten und Mehl oder Weizen-, Reis- oder Maisstärke, das mindestens 30 Prozent Gesamtkakaotrockenmasse enthält, davon mindestens 18 Prozent Kakaobutter und mindestens 12 Prozent fettfreie Kakaotrockenmasse, sowie höchstens 18 Prozent Mehl oder Stärke.
+
+10. Praline
+
+Erzeugnis in mundgerechter Größe
+
+- aus gefüllter Schokolade gemäß Nummer 7 oder
+
+- aus einer einzigen Schokoladenart oder aus zusammengesetzten Schichten oder einer Mischung von Schokoladenarten gemäß den Begriffsbestimmungen der Nummern 3, 4, 5 oder 6 und anderen Lebensmitteln, sofern der Schokoladenanteil mindestens 25 Prozent des Gesamtgewichts des Erzeugnisses entspricht.
 
 ### Anlage 2 — (zu § 2 Abs. 1 Nr. 1)
 
 Pflanzliche Fette
 
-1. Die in Nummer 2 aufgeführten pflanzlichen Fette, einzeln oder als Mischung, dürfen verwendet werden, wenna)sie nicht-laurinsäurehaltige pflanzliche Fette darstellen, die reich an symmetrischen, einfach ungesättigten Triglyceriden vom Typ POP, POSt und StOSt sind (P: Palmitinsäure, O: Ölsäure, St: Stearinsäure),b)sie mit Kakaobutter in jedem Verhältnis mischbar und mit deren physikalischen Eigenschaften (Schmelzpunkt und Kristallisationstemperatur, Schmelzgeschwindigkeit, Notwendigkeit einer Temperierung) kompatibel sind undc)sie durch die Verfahren der Raffination oder Fraktionierung gewonnen werden; enzymatische Veränderung der Triglyceridstruktur ist ausgeschlossen. sie nicht-laurinsäurehaltige pflanzliche Fette darstellen, die reich an symmetrischen, einfach ungesättigten Triglyceriden vom Typ POP, POSt und StOSt sind (P: Palmitinsäure, O: Ölsäure, St: Stearinsäure), sie mit Kakaobutter in jedem Verhältnis mischbar und mit deren physikalischen Eigenschaften (Schmelzpunkt und Kristallisationstemperatur, Schmelzgeschwindigkeit, Notwendigkeit einer Temperierung) kompatibel sind und sie durch die Verfahren der Raffination oder Fraktionierung gewonnen werden; enzymatische Veränderung der Triglyceridstruktur ist ausgeschlossen.
+1. Die in Nummer 2 aufgeführten pflanzlichen Fette, einzeln oder als Mischung, dürfen verwendet werden, wenn
+
+a) sie nicht-laurinsäurehaltige pflanzliche Fette darstellen, die reich an symmetrischen, einfach ungesättigten Triglyceriden vom Typ POP, POSt und StOSt sind (P: Palmitinsäure, O: Ölsäure, St: Stearinsäure),
+
+b) sie mit Kakaobutter in jedem Verhältnis mischbar und mit deren physikalischen Eigenschaften (Schmelzpunkt und Kristallisationstemperatur, Schmelzgeschwindigkeit, Notwendigkeit einer Temperierung) kompatibel sind und
+
+c) sie durch die Verfahren der Raffination oder Fraktionierung gewonnen werden; enzymatische Veränderung der Triglyceridstruktur ist ausgeschlossen.
 
 2. Nach Maßgabe der Nummer 1 dürfen außer Kakaobutter nur die folgenden pflanzlichen Fette verwendet werden:
+
+| Übliche Bezeichnung der pflanzlichen Fette | Wissenschaftliche Bezeichnung der Pflanzen, aus denen die nebenstehenden Fette gewonnen werden können |  |
+| --- | --- | --- |
+| 1. | Illipe, Borneo-Talg oder Tengkawang | Shorea spp. |
+| 2. | Palmöl | Elaeis guineensis |
+|  |  | Elaeis olifera |
+| 3. | Sal | Shorea robusta |
+| 4. | Shea | Butyrospermum parkii |
+| 5. | Kokum gurgi | Garcinia indica |
+| 6. | Mangokern | Mangifera indica |
+
+Die Verwendung von Kokosnussöl ist auf Schokoladenarten beschränkt, die für die Herstellung von Eiskrem und ähnlichen gefrorenen Erzeugnissen verwendet wird.

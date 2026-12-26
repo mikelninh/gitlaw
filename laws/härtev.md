@@ -1,5 +1,4 @@
-# Verordnung über Zusatzleistungen in Härtefällen nach dem
-Bundesausbildungsförderungsgesetz
+# Verordnung über Zusatzleistungen in Härtefällen nach dem Bundesausbildungsförderungsgesetz
 
 **Abkürzung:** HärteV
 **Ausfertigungsdatum:** 1974-07-15

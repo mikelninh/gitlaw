@@ -8,6 +8,79 @@
 
 ### Inhaltsübersicht
 
+| Erster Abschnitt |  |  |  |
+| --- | --- | --- | --- |
+|  | Allgemeine Vorschriften |  |  |
+| § 1 | Anwendungsbereich |  |  |
+| § 2 | Verantwortlichkeit |  |  |
+| § 3 | Grundregel für den Betrieb |  |  |
+| § 3a | Sprachkenntnisse der Flugbesatzung im gewerblichen Luftverkehr |  |  |
+| Zweiter Abschnitt |  |  |  |
+|  | Technische Betriebsvorschriften |  |  |
+| § 4 | Zulässige Betriebszeiten |  |  |
+| §§ 5 bis 9 | (weggefallen) |  |  |
+| § 10 | Wägung der Luftfahrzeuge |  |  |
+| §§ 11 bis 13 | (weggefallen) |  |  |
+| § 14 | Lufttüchtigkeitsanweisungen |  |  |
+| § 15 | (weggefallen) |  |  |
+| Dritter Abschnitt |  |  |  |
+| §§ 16 bis 17 | (weggefallen) |  |  |
+| Vierter Abschnitt |  |  |  |
+|  | Ausrüstung der Luftfahrzeuge |  |  |
+| § 18 | Ausrüstung |  |  |
+| § 19 | Ergänzungsausrüstung, die durch den Verwendungszweck erforderlich ist |  |  |
+| § 20 | Ergänzungsausrüstung, die durch die Betriebsart erforderlich ist |  |  |
+| § 21 | Ergänzungsausrüstung, die durch äußere Betriebsbedingungen erforderlich ist |  |  |
+| § 22 | Zusätzliche Ergänzungsausrüstung |  |  |
+| Fünfter Abschnitt |  |  |  |
+|  | Allgemeine Flugbetriebsvorschriften |  |  |
+| 1. | Flugbetrieb |  |  |
+|  |  | § 23 | Verwendung des Luftfahrzeugs |
+|  |  | § 24 | Betriebsgrenzen für Luftfahrzeuge |
+|  |  | § 24a | Besondere betriebliche Genehmigungen |
+|  |  | § 25 | Verlust der Lufttüchtigkeit |
+|  |  | § 26 | Ausfall von Ausrüstungsteilen |
+|  |  | § 27 | Kontrollen nach Klarlisten |
+|  |  | § 28 | Anzeigepflicht |
+|  |  | § 29 | Betriebsstoffmengen |
+|  |  | § 30 | Bordbuch |
+|  |  | § 31 | Flugdurchführungsplan |
+| 2. | Flugbesatzung |  |  |
+|  |  | § 32 | Zusammensetzung der Flugbesatzung |
+|  |  | § 33 | Verhalten der Besatzung im Flugbetrieb |
+|  |  | § 34 | Betriebsmindestbedingungen und Mindestflughöhen |
+|  |  | § 35 | Wettermindestbedingungen |
+| Sechster Abschnitt |  |  |  |
+|  | Besondere Flugbetriebsvorschriften |  |  |
+| 1. | Betrieb von Luftfahrzeugen in Luftfahrtunternehmen |  |  |
+|  |  | § 36 | Überwachung |
+|  |  | § 37 | Flugbetriebshandbuch |
+|  |  | § 38 | Betriebsleiter |
+|  |  | § 39 | Anzeigepflicht |
+|  |  | § 40 | Flugbetriebspersonal |
+|  |  | § 41 | Zusammensetzung der Besatzung |
+|  |  | § 42 | Anforderungen an die Besatzungsmitglieder |
+|  |  | § 43 | Aufenthalt im Führerraum |
+|  |  | § 44 | Aufgaben des Flugdienstberaters |
+|  |  | § 45 | Flugdurchführungsplan |
+|  |  | § 46 | Betriebsstoffvorräte |
+|  |  | § 47 | Mindestausrüstungsliste |
+|  |  | § 48 | Klarlisten |
+|  |  | § 49 | (weggefallen) |
+|  |  | § 50 | (weggefallen) |
+|  |  | § 51 | Such- und Rettungsdienst |
+|  |  | § 52 | Fluggäste |
+|  |  | § 53 | Einmotorige Luftfahrzeuge |
+| 2. | Arbeitsflüge |  |  |
+|  |  | § 54 | Arbeitsflüge |
+| 3. | Flugzeiten, Flugdienstzeiten und Ruhezeiten berufsmäßig tätiger Besatzungen von Luftfahrzeugen innerhalb und außerhalb von Luftfahrtunternehmen |  |  |
+|  |  | § 55 | Flugzeiten, Flugdienstzeiten und Ruhezeiten berufsmäßig tätiger Besatzungen von Luftfahrzeugen innerhalb und außerhalb von Luftfahrtunternehmen |
+| Siebter Abschnitt |  |  |  |
+|  | Schlußvorschriften |  |  |
+| § 56 | Durchführungsvorschriften |  |  |
+| § 57 | Ordnungswidrigkeiten |  |  |
+| § 58 | Inkrafttreten |  |  |
+
 ### Eingangsformel
 
 Auf Grund des § 32 Abs. 1 Satz 1 Nr. 1, 2, 8, 10 und Abs. 3 Satz 3 des Luftverkehrsgesetzes in der Fassung der Bekanntmachung vom 4. November 1968 (Bundesgesetzbl. I S. 1113) wird mit Zustimmung des Bundesrates verordnet:
@@ -88,8 +161,7 @@ Gewicht und Schwerpunkt der Luftfahrzeuge sind in bestimmten Zeitabständen durc
 
 Zur Ausrüstung der Luftfahrzeuge gehören die Grundausrüstung, die in den Bauvorschriften geregelt ist, die Flugsicherungsausrüstung, die in der Verordnung über die Flugsicherungsausrüstung der Luftfahrzeuge geregelt ist, und die Ergänzungsausrüstung nach den folgenden Vorschriften (§§ 19 bis 22).
 
-### § 19 — Ergänzungsausrüstung, die durch den Verwendungszweck erforderlich
-ist
+### § 19 — Ergänzungsausrüstung, die durch den Verwendungszweck erforderlich ist
 
 (1) Luftfahrzeuge, die für die Beförderung von Personen oder Sachen verwendet werden, müssen ausgerüstet sein mit:
 
@@ -193,7 +265,19 @@ Motorgetriebene Luftfahrzeuge müssen eine ausreichende Betriebsstoffmenge mitf�
 
 2. Art, Muster, Geräte- und Werknummer des Luftfahrzeugs;
 
-3. für die durchgeführten Flügea)Ort, Tag, Zeit (GMT) des Abflugs und der Landung sowie die Betriebszeit; die an einem Tage während des Flugbetriebs auf einem Flugplatz und in dessen Umgebung durchgeführten Flüge können unter Angabe der Anzahl der Flüge und der gesamten Betriebszeit eingetragen werden,b)Name des verantwortlichen Luftfahrzeugführers,c)Anzahl der zur Besatzung gehörenden Personen,d)Anzahl der Fluggäste,e)technische Störungen und besondere Vorkommnisse während des Fluges,f)Gesamtbetriebszeit und Betriebszeit nach der letzten Grundüberholung; Ort, Tag, Zeit (GMT) des Abflugs und der Landung sowie die Betriebszeit; die an einem Tage während des Flugbetriebs auf einem Flugplatz und in dessen Umgebung durchgeführten Flüge können unter Angabe der Anzahl der Flüge und der gesamten Betriebszeit eingetragen werden, Name des verantwortlichen Luftfahrzeugführers, Anzahl der zur Besatzung gehörenden Personen, Anzahl der Fluggäste, technische Störungen und besondere Vorkommnisse während des Fluges, Gesamtbetriebszeit und Betriebszeit nach der letzten Grundüberholung;
+3. für die durchgeführten Flüge
+
+a) Ort, Tag, Zeit (GMT) des Abflugs und der Landung sowie die Betriebszeit; die an einem Tage während des Flugbetriebs auf einem Flugplatz und in dessen Umgebung durchgeführten Flüge können unter Angabe der Anzahl der Flüge und der gesamten Betriebszeit eingetragen werden,
+
+b) Name des verantwortlichen Luftfahrzeugführers,
+
+c) Anzahl der zur Besatzung gehörenden Personen,
+
+d) Anzahl der Fluggäste,
+
+e) technische Störungen und besondere Vorkommnisse während des Fluges,
+
+f) Gesamtbetriebszeit und Betriebszeit nach der letzten Grundüberholung;
 
 4. Angaben über die Instandhaltung und Nachprüfung des Luftfahrzeugs.
 
@@ -245,8 +329,7 @@ Die Besatzungsmitglieder müssen sich während des Starts und der Landung auf ih
 
 (3) Ein Flug unter Wetterbedingungen, bei denen Vereisung zu erwarten ist, darf nur dann angetreten oder zum Bestimmungs- oder Ausweichflugplatz fortgesetzt werden, wenn das Luftfahrzeug mit betriebsbereiten Einrichtungen zur Verhütung oder zur Beobachtung und Beseitigung von Eisansatz ausgerüstet ist.
 
-## 1.: Betrieb von Luftfahrzeugen in
-Luftfahrtunternehmen
+## 1.: Betrieb von Luftfahrzeugen in Luftfahrtunternehmen
 
 ### § 36 — Überwachung
 
@@ -366,13 +449,9 @@ Der Unternehmer muß Aufzeichnungen führen, nach denen er jederzeit in der Lage
 
 Der Halter des Luftfahrzeugs hat dafür zu sorgen, daß bei der Durchführung von Arbeitsflügen die Besatzungsmitglieder die Sicherheitsvorschriften kennen und alle Sicherheitsvorkehrungen eingehalten werden, die zur Abwendung der von dem Arbeitsflug ausgehenden besonderen Gefahren erforderlich sind.
 
-## 3.: Flugzeiten, Flugdienstzeiten und Ruhezeiten
-berufsmäßig tätiger Besatzungen von Luftfahrzeugen innerhalb und
-außerhalb von Luftfahrtunternehmen
+## 3.: Flugzeiten, Flugdienstzeiten und Ruhezeiten berufsmäßig tätiger Besatzungen von Luftfahrzeugen innerhalb und außerhalb von Luftfahrtunternehmen
 
-### § 55 — Flugzeiten, Flugdienstzeiten und Ruhezeiten berufsmäßig tätiger
-Besatzungen von Luftfahrzeugen innerhalb und außerhalb von
-Luftfahrtunternehmen
+### § 55 — Flugzeiten, Flugdienstzeiten und Ruhezeiten berufsmäßig tätiger Besatzungen von Luftfahrzeugen innerhalb und außerhalb von Luftfahrtunternehmen
 
 (1) Der Luftfahrtunternehmer hat für die Mitglieder der Besatzung von Luftfahrzeugen die höchstzulässigen Flugzeiten und Flugdienstzeiten sowie angemessene Ruhezeiten festzulegen. Die Regelung muß den hierzu erlassenen Vorschriften des Luftfahrt-Bundesamtes entsprechen und gewährleisten, daß die sichere Flugdurchführung nicht gefährdet wird. Die Regelung bedarf der Zustimmung durch die Aufsichtsbehörde. Der Luftfahrtunternehmer hat für die Einhaltung der höchstzulässigen Flugzeiten und Flugdienstzeiten sowie Ruhezeiten zu sorgen. Der Luftfahrtunternehmer hat über die von den Besatzungen geleisteten Flug-, Flugdienst- und Ruhezeiten fortlaufende Aufzeichnungen zu führen.
 
@@ -388,15 +467,65 @@ Das Luftfahrt-Bundesamt wird ermächtigt, soweit dies zur Gewährleistung der Si
 
 2. der Bau-, Prüf- und Betriebsvorschriften dieser Verordnung
 
+erforderlich sind. Das Luftfahrt-Bundesamt hat dabei die Grundsätze internationaler Regelungen, insbesondere die Richtlinien und Empfehlungen der internationalen Zivilluftfahrt-Organisation, zu berücksichtigen.
+
 ### § 57 — Ordnungswidrigkeiten
 
 Ordnungswidrig im Sinne des § 58 Abs. 1 Nr. 10 des Luftverkehrsgesetzes handelt, wer vorsätzlich oder fahrlässig
 
-1. als Halter von Luftfahrtgerät oder Betriebsleiter entgegena)§ 3 Abs. 1 Luftfahrtgerät nicht in einem solchen Zustand erhält oder nicht so betreibt, daß kein anderer gefährdet, geschädigt oder mehr als nach den Umständen unvermeidbar behindert oder belästigt wird oder entgegen § 3 Abs. 3 ein Luftfahrtgerät betreibt, bei dem die Lufttüchtigkeit nicht oder nicht vollständig nachgewiesen ist,b)§ 4 Abs. 2 Satz 3 einer ihm erteilten Auflage zuwiderhandelt;c)§ 14 Absatz 2 Satz 1 Luftfahrtgerät betreibt, ohne die in der Lufttüchtigkeitsanweisung angeordneten Maßnahmen ordnungsgemäß durchgeführt zu haben;d)§ 32 den Betrieb eines Luftfahrzeugs ohne die vorgeschriebene Besatzung zuläßt; § 3 Abs. 1 Luftfahrtgerät nicht in einem solchen Zustand erhält oder nicht so betreibt, daß kein anderer gefährdet, geschädigt oder mehr als nach den Umständen unvermeidbar behindert oder belästigt wird oder entgegen § 3 Abs. 3 ein Luftfahrtgerät betreibt, bei dem die Lufttüchtigkeit nicht oder nicht vollständig nachgewiesen ist, § 4 Abs. 2 Satz 3 einer ihm erteilten Auflage zuwiderhandelt; § 14 Absatz 2 Satz 1 Luftfahrtgerät betreibt, ohne die in der Lufttüchtigkeitsanweisung angeordneten Maßnahmen ordnungsgemäß durchgeführt zu haben; § 32 den Betrieb eines Luftfahrzeugs ohne die vorgeschriebene Besatzung zuläßt;
+1. als Halter von Luftfahrtgerät oder Betriebsleiter entgegen
 
-2. als Halter von Luftfahrtgerät, Betriebsleiter oder Luftfahrzeugführer entgegena)entgegen § 3 Abs. 2 Satz 1 ein Luftsportgerät ohne zugelassenes Rettungsgerät betreibt oder entgegen § 3 Abs. 2 Satz 2 keinen geeigneten Kopfschutz trägt;b)§ 4 Abs. 1 oder Abs. 2 Satz 1 Luftfahrtgerät oder Teile von Luftfahrtgerät über die zulässigen Betriebszeiten hinaus betreibt oder führt;c)§ 23 ein Luftfahrzeug nicht in Übereinstimmung mit dem im Lufttüchtigkeitszeugnis eingetragenen Verwendungszweck betreibt;d)§ 24 Abs. 1 Satz 1 ein Luftfahrzeug nicht in Übereinstimmung mit den im zugehörigen Flughandbuch oder in anderen Betriebsanweisungen angegebenen Leistungsdaten oder festgelegten Betriebsgrenzen betreibt;e)§ 25 Abs. 2 ein luftuntüchtiges oder für luftuntüchtig erklärtes Luftfahrtgerät in Betrieb nimmt;f)§ 25 Abs. 3 Satz 2 bei einem Überführungsflug Auflagen der zuständigen Stelle nicht beachtet;g)§ 30 das vorgeschriebene Bordbuch nicht, nicht richtig oder nicht vollständig führt, nicht mindestens zwei Jahre aufbewahrt, nicht an Bord mitführt oder der zuständigen Luftfahrtbehörde die Einsicht in das Bordbuch verweigert; entgegen § 3 Abs. 2 Satz 1 ein Luftsportgerät ohne zugelassenes Rettungsgerät betreibt oder entgegen § 3 Abs. 2 Satz 2 keinen geeigneten Kopfschutz trägt; § 4 Abs. 1 oder Abs. 2 Satz 1 Luftfahrtgerät oder Teile von Luftfahrtgerät über die zulässigen Betriebszeiten hinaus betreibt oder führt; § 23 ein Luftfahrzeug nicht in Übereinstimmung mit dem im Lufttüchtigkeitszeugnis eingetragenen Verwendungszweck betreibt; § 24 Abs. 1 Satz 1 ein Luftfahrzeug nicht in Übereinstimmung mit den im zugehörigen Flughandbuch oder in anderen Betriebsanweisungen angegebenen Leistungsdaten oder festgelegten Betriebsgrenzen betreibt; § 25 Abs. 2 ein luftuntüchtiges oder für luftuntüchtig erklärtes Luftfahrtgerät in Betrieb nimmt; § 25 Abs. 3 Satz 2 bei einem Überführungsflug Auflagen der zuständigen Stelle nicht beachtet; § 30 das vorgeschriebene Bordbuch nicht, nicht richtig oder nicht vollständig führt, nicht mindestens zwei Jahre aufbewahrt, nicht an Bord mitführt oder der zuständigen Luftfahrtbehörde die Einsicht in das Bordbuch verweigert;
+a) § 3 Abs. 1 Luftfahrtgerät nicht in einem solchen Zustand erhält oder nicht so betreibt, daß kein anderer gefährdet, geschädigt oder mehr als nach den Umständen unvermeidbar behindert oder belästigt wird oder entgegen § 3 Abs. 3 ein Luftfahrtgerät betreibt, bei dem die Lufttüchtigkeit nicht oder nicht vollständig nachgewiesen ist,
 
-3. als Luftfahrzeugführer entgegena)§ 24 Abs. 1 Satz 2 das Flughandbuch nicht an Bord mitführt;b)§ 24 Abs. 3 ein Luftfahrzeug mit Eis-, Reif- oder Schneebelag startet;c)§ 26 Abs. 1 trotz des Ausfalls von Ausrüstungsteilen einen Flug durchführt;d)§ 27 die Kontrollen nach der Klarliste nicht, nicht richtig oder nicht vollständig durchführt;e)§ 28 dem Halter Mängel des Luftfahrzeugs nicht unverzüglich anzeigt;f)§ 29 im Luftfahrzeug nicht genügend Betriebsstoff einschließlich der Betriebsstoffreserve mitführt;g)§ 32 ein Luftfahrzeug ohne die vorgeschriebene Besatzung führt;h)§ 34 Abs. 1 Betriebsmindestbedingungen oder Mindestflughöhen nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig ermittelt;i)§ 35 einen Flug antritt oder zum Bestimmungs- oder Ausweichflugplatz fortsetzt, obwohl die Wettermindestbedingungen nicht erfüllt sind;j)§ 37 Abs. 1 Satz 3 die zur Durchführung des Fluges notwendigen Teile des Flugbetriebshandbuches nicht an Bord mitführt;k)§ 31 einen Flugdurchführungsplan nicht, nicht richtig oder nicht vollständig erstellt;l)§ 43 Abs. 1 Satz 2 anderen Personen den Aufenthalt im Führerraum gestattet, ohne selbst im Führerraum zu sein;m)§ 43 Abs. 2 einem Angehörigen der zuständigen Luftfahrtbehörde einen Sitz im Führerraum nicht zuweist; § 24 Abs. 1 Satz 2 das Flughandbuch nicht an Bord mitführt; § 24 Abs. 3 ein Luftfahrzeug mit Eis-, Reif- oder Schneebelag startet; § 26 Abs. 1 trotz des Ausfalls von Ausrüstungsteilen einen Flug durchführt; § 27 die Kontrollen nach der Klarliste nicht, nicht richtig oder nicht vollständig durchführt; § 28 dem Halter Mängel des Luftfahrzeugs nicht unverzüglich anzeigt; § 29 im Luftfahrzeug nicht genügend Betriebsstoff einschließlich der Betriebsstoffreserve mitführt; § 32 ein Luftfahrzeug ohne die vorgeschriebene Besatzung führt; § 34 Abs. 1 Betriebsmindestbedingungen oder Mindestflughöhen nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig ermittelt; § 35 einen Flug antritt oder zum Bestimmungs- oder Ausweichflugplatz fortsetzt, obwohl die Wettermindestbedingungen nicht erfüllt sind; § 37 Abs. 1 Satz 3 die zur Durchführung des Fluges notwendigen Teile des Flugbetriebshandbuches nicht an Bord mitführt; § 31 einen Flugdurchführungsplan nicht, nicht richtig oder nicht vollständig erstellt; § 43 Abs. 1 Satz 2 anderen Personen den Aufenthalt im Führerraum gestattet, ohne selbst im Führerraum zu sein; § 43 Abs. 2 einem Angehörigen der zuständigen Luftfahrtbehörde einen Sitz im Führerraum nicht zuweist;
+b) § 4 Abs. 2 Satz 3 einer ihm erteilten Auflage zuwiderhandelt;
+
+c) § 14 Absatz 2 Satz 1 Luftfahrtgerät betreibt, ohne die in der Lufttüchtigkeitsanweisung angeordneten Maßnahmen ordnungsgemäß durchgeführt zu haben;
+
+d) § 32 den Betrieb eines Luftfahrzeugs ohne die vorgeschriebene Besatzung zuläßt;
+
+2. als Halter von Luftfahrtgerät, Betriebsleiter oder Luftfahrzeugführer entgegen
+
+a) entgegen § 3 Abs. 2 Satz 1 ein Luftsportgerät ohne zugelassenes Rettungsgerät betreibt oder entgegen § 3 Abs. 2 Satz 2 keinen geeigneten Kopfschutz trägt;
+
+b) § 4 Abs. 1 oder Abs. 2 Satz 1 Luftfahrtgerät oder Teile von Luftfahrtgerät über die zulässigen Betriebszeiten hinaus betreibt oder führt;
+
+c) § 23 ein Luftfahrzeug nicht in Übereinstimmung mit dem im Lufttüchtigkeitszeugnis eingetragenen Verwendungszweck betreibt;
+
+d) § 24 Abs. 1 Satz 1 ein Luftfahrzeug nicht in Übereinstimmung mit den im zugehörigen Flughandbuch oder in anderen Betriebsanweisungen angegebenen Leistungsdaten oder festgelegten Betriebsgrenzen betreibt;
+
+e) § 25 Abs. 2 ein luftuntüchtiges oder für luftuntüchtig erklärtes Luftfahrtgerät in Betrieb nimmt;
+
+f) § 25 Abs. 3 Satz 2 bei einem Überführungsflug Auflagen der zuständigen Stelle nicht beachtet;
+
+g) § 30 das vorgeschriebene Bordbuch nicht, nicht richtig oder nicht vollständig führt, nicht mindestens zwei Jahre aufbewahrt, nicht an Bord mitführt oder der zuständigen Luftfahrtbehörde die Einsicht in das Bordbuch verweigert;
+
+3. als Luftfahrzeugführer entgegen
+
+a) § 24 Abs. 1 Satz 2 das Flughandbuch nicht an Bord mitführt;
+
+b) § 24 Abs. 3 ein Luftfahrzeug mit Eis-, Reif- oder Schneebelag startet;
+
+c) § 26 Abs. 1 trotz des Ausfalls von Ausrüstungsteilen einen Flug durchführt;
+
+d) § 27 die Kontrollen nach der Klarliste nicht, nicht richtig oder nicht vollständig durchführt;
+
+e) § 28 dem Halter Mängel des Luftfahrzeugs nicht unverzüglich anzeigt;
+
+f) § 29 im Luftfahrzeug nicht genügend Betriebsstoff einschließlich der Betriebsstoffreserve mitführt;
+
+g) § 32 ein Luftfahrzeug ohne die vorgeschriebene Besatzung führt;
+
+h) § 34 Abs. 1 Betriebsmindestbedingungen oder Mindestflughöhen nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig ermittelt;
+
+i) § 35 einen Flug antritt oder zum Bestimmungs- oder Ausweichflugplatz fortsetzt, obwohl die Wettermindestbedingungen nicht erfüllt sind;
+
+j) § 37 Abs. 1 Satz 3 die zur Durchführung des Fluges notwendigen Teile des Flugbetriebshandbuches nicht an Bord mitführt;
+
+k) § 31 einen Flugdurchführungsplan nicht, nicht richtig oder nicht vollständig erstellt;
+
+l) § 43 Abs. 1 Satz 2 anderen Personen den Aufenthalt im Führerraum gestattet, ohne selbst im Führerraum zu sein;
+
+m) § 43 Abs. 2 einem Angehörigen der zuständigen Luftfahrtbehörde einen Sitz im Führerraum nicht zuweist;
 
 3a. ohne Genehmigung nach § 24a Absatz 1 einen dort genannten Flug durchführt;
 
@@ -404,7 +533,33 @@ Ordnungswidrig im Sinne des § 58 Abs. 1 Nr. 10 des Luftverkehrsgesetzes handelt
 
 5. (weggefallen)
 
-6. als Luftfahrtunternehmer oder Betriebsleiter entgegena)§ 37 ein Flugbetriebshandbuch nicht, nicht richtig oder nicht vollständig erstellt oder es auf Verlangen der Aufsichtsbehörde nicht vorlegt, ändert oder ergänzt;b)§ 40 Abs. 1 die Ausübung einer erlaubnispflichtigen Tätigkeit ohne gültige Erlaubnis zuläßt;c)§ 40 Abs. 2 das Flugbetriebspersonal nicht oder nicht ausreichend einweist;d)§ 41 Abs. 1 Satz 1, Abs. 2 bis 5 die Flugbesatzung nicht, nicht richtig oder nicht vollständig zusammensetzt;e)§ 42 Abs. 1 Satz 1, Abs. 3 oder 4 einen Luftfahrzeugführer bestimmt oder einsetzt;f)§ 42 Abs. 1 Satz 2 keine oder keine ausreichenden Aufzeichnungen über die verantwortlichen Luftfahrzeugführer führt;g)§ 45 einen Flugdurchführungsplan nicht, nicht richtig oder nicht vollständig erstellt oder ihn oder die Unterlagen nicht aufbewahrt;h)§ 46 Aufzeichnungen nicht, nicht richtig oder nicht vollständig führt oder nicht aufbewahrt;i)§ 47 die Mindestausrüstungslisten oder entgegen § 48 die Klarlisten nicht, nicht richtig oder nicht vollständig erstellt;j)(weggefallen)k)§ 51 Aufzeichnungen für den Such- und Rettungsdienst nicht, nicht richtig oder nicht vollständig führt;l)§ 52 die darin bezeichneten Pflichten zum Schutz der Fluggäste nicht erfüllt;m)§ 53 ein- oder zweimotorige Luftfahrzeuge einsetzt; § 37 ein Flugbetriebshandbuch nicht, nicht richtig oder nicht vollständig erstellt oder es auf Verlangen der Aufsichtsbehörde nicht vorlegt, ändert oder ergänzt; § 40 Abs. 1 die Ausübung einer erlaubnispflichtigen Tätigkeit ohne gültige Erlaubnis zuläßt; § 40 Abs. 2 das Flugbetriebspersonal nicht oder nicht ausreichend einweist; § 41 Abs. 1 Satz 1, Abs. 2 bis 5 die Flugbesatzung nicht, nicht richtig oder nicht vollständig zusammensetzt; § 42 Abs. 1 Satz 1, Abs. 3 oder 4 einen Luftfahrzeugführer bestimmt oder einsetzt; § 42 Abs. 1 Satz 2 keine oder keine ausreichenden Aufzeichnungen über die verantwortlichen Luftfahrzeugführer führt; § 45 einen Flugdurchführungsplan nicht, nicht richtig oder nicht vollständig erstellt oder ihn oder die Unterlagen nicht aufbewahrt; § 46 Aufzeichnungen nicht, nicht richtig oder nicht vollständig führt oder nicht aufbewahrt; § 47 die Mindestausrüstungslisten oder entgegen § 48 die Klarlisten nicht, nicht richtig oder nicht vollständig erstellt; (weggefallen) § 51 Aufzeichnungen für den Such- und Rettungsdienst nicht, nicht richtig oder nicht vollständig führt; § 52 die darin bezeichneten Pflichten zum Schutz der Fluggäste nicht erfüllt; § 53 ein- oder zweimotorige Luftfahrzeuge einsetzt;
+6. als Luftfahrtunternehmer oder Betriebsleiter entgegen
+
+a) § 37 ein Flugbetriebshandbuch nicht, nicht richtig oder nicht vollständig erstellt oder es auf Verlangen der Aufsichtsbehörde nicht vorlegt, ändert oder ergänzt;
+
+b) § 40 Abs. 1 die Ausübung einer erlaubnispflichtigen Tätigkeit ohne gültige Erlaubnis zuläßt;
+
+c) § 40 Abs. 2 das Flugbetriebspersonal nicht oder nicht ausreichend einweist;
+
+d) § 41 Abs. 1 Satz 1, Abs. 2 bis 5 die Flugbesatzung nicht, nicht richtig oder nicht vollständig zusammensetzt;
+
+e) § 42 Abs. 1 Satz 1, Abs. 3 oder 4 einen Luftfahrzeugführer bestimmt oder einsetzt;
+
+f) § 42 Abs. 1 Satz 2 keine oder keine ausreichenden Aufzeichnungen über die verantwortlichen Luftfahrzeugführer führt;
+
+g) § 45 einen Flugdurchführungsplan nicht, nicht richtig oder nicht vollständig erstellt oder ihn oder die Unterlagen nicht aufbewahrt;
+
+h) § 46 Aufzeichnungen nicht, nicht richtig oder nicht vollständig führt oder nicht aufbewahrt;
+
+i) § 47 die Mindestausrüstungslisten oder entgegen § 48 die Klarlisten nicht, nicht richtig oder nicht vollständig erstellt;
+
+j) (weggefallen)
+
+k) § 51 Aufzeichnungen für den Such- und Rettungsdienst nicht, nicht richtig oder nicht vollständig führt;
+
+l) § 52 die darin bezeichneten Pflichten zum Schutz der Fluggäste nicht erfüllt;
+
+m) § 53 ein- oder zweimotorige Luftfahrzeuge einsetzt;
 
 7. als Besatzungsmitglied eines Luftfahrzeugs entgegen § 33 sich nicht durch Anschnallgurte sichert oder seinen Platz verläßt;
 
@@ -425,3 +580,5 @@ Ordnungswidrig im Sinne des § 58 Abs. 1 Nr. 10 des Luftverkehrsgesetzes handelt
 Diese Verordnung tritt am 1. April 1970 in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Verkehr

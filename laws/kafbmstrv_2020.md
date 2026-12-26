@@ -3,6 +3,7 @@
 **Abkürzung:** KaFbMstrV 2020
 **Ausfertigungsdatum:** 2019-12-17
 **Stand:** Zuletzt geändert durch Art. 1 V v. 11.3.2025 I Nr. 79
+**Hinweis:** Ersetzt V 7110-3-153 v. 8.5.2003 I 668 (KaFbMstrV 2003)
 
 ---
 
@@ -18,7 +19,29 @@ Diese Verordnung regelt das Meisterprüfungsberufsbild sowie die in der Prüfung
 
 In den Teilen I und II der Meisterprüfung im Karosserie- und Fahrzeugbauer-Handwerk hat der Prüfling den Teil seiner beruflichen Handlungskompetenz nachzuweisen, der sich auf wesentliche Tätigkeiten seines Gewerbes und die erforderlichen fachtheoretischen Kenntnisse bezieht. Grundlage dafür sind folgende Fertigkeiten und Kenntnisse:
 
-1. einen Karosserie- und Fahrzeugbauerbetrieb führen und organisieren und dabei technische, kaufmännische sowie personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung a)der Kostenstrukturen,b)der Wettbewerbssituation,c)der betrieblichen Aus- und Weiterbildung,d)der Betriebsorganisation,e)des Qualitätsmanagements,f)des Arbeitsschutzrechtes,g)des Datenschutzes,h)der Datenverarbeitung,i)des Umweltschutzes,j)der Ressourceneffizienz undk)technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien, der Kostenstrukturen, der Wettbewerbssituation, der betrieblichen Aus- und Weiterbildung, der Betriebsorganisation, des Qualitätsmanagements, des Arbeitsschutzrechtes, des Datenschutzes, der Datenverarbeitung, des Umweltschutzes, der Ressourceneffizienz und technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
+1. einen Karosserie- und Fahrzeugbauerbetrieb führen und organisieren und dabei technische, kaufmännische sowie personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung
+
+a) der Kostenstrukturen,
+
+b) der Wettbewerbssituation,
+
+c) der betrieblichen Aus- und Weiterbildung,
+
+d) der Betriebsorganisation,
+
+e) des Qualitätsmanagements,
+
+f) des Arbeitsschutzrechtes,
+
+g) des Datenschutzes,
+
+h) der Datenverarbeitung,
+
+i) des Umweltschutzes,
+
+j) der Ressourceneffizienz und
+
+k) technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
 
 2. Konzepte für Betriebsstätten einschließlich Betriebs- und Lagerausstattung sowie für logistische Geschäfts- und Arbeitsprozesse entwickeln und umsetzen,
 
@@ -26,9 +49,35 @@ In den Teilen I und II der Meisterprüfung im Karosserie- und Fahrzeugbauer-Hand
 
 4. Geschäfts- und Arbeitsprozesse zur Leistungserbringung planen, organisieren und überwachen,
 
-5. Leistungen erbringen, insbesondere a)Fahrzeuge, Baugruppen sowie deren Systeme und Bauteile identifizieren und prüfen,b)Schäden und Mängel an Baugruppen, Bauteilen, Antrieben und Fahrzeugaufbauten ermitteln, Instandhaltungsmaßnahmen beurteilen, Instandhaltungsalternativen vorschlagen, Instandhaltungsmaßnahmen festlegen und Instandhaltungen durchführen,c)elektrische, elektronische, mechanische, hydraulische, pneumatische und optoelektronische Systeme, insbesondere Assistenz-, Komfort- und Sicherheitssysteme, prüfen, einstellen und instand halten,d)Prüf-, Steuerungs-, Regelungs- und Messtechniken anwenden,e)Fahrzeuge, Karosserien, Fahrzeugaufbauten und deren Baugruppen sowie Bauteile unter Beachtung statischer und dynamischer Anforderungen entwerfen, planen, konstruieren, gestalten, herstellen, wiederherstellen und instand halten, einschließlich der Beschichtung und des Korrosionsschutzes,f)Ausbau-, Umbau- und Nachrüstarbeiten durchführen, überprüfen und dokumentieren sowieg)Softwarestände ermitteln, aktualisieren sowie elektronische Systeme und Bauteile codieren und kalibrieren, Fahrzeuge, Baugruppen sowie deren Systeme und Bauteile identifizieren und prüfen, Schäden und Mängel an Baugruppen, Bauteilen, Antrieben und Fahrzeugaufbauten ermitteln, Instandhaltungsmaßnahmen beurteilen, Instandhaltungsalternativen vorschlagen, Instandhaltungsmaßnahmen festlegen und Instandhaltungen durchführen, elektrische, elektronische, mechanische, hydraulische, pneumatische und optoelektronische Systeme, insbesondere Assistenz-, Komfort- und Sicherheitssysteme, prüfen, einstellen und instand halten, Prüf-, Steuerungs-, Regelungs- und Messtechniken anwenden, Fahrzeuge, Karosserien, Fahrzeugaufbauten und deren Baugruppen sowie Bauteile unter Beachtung statischer und dynamischer Anforderungen entwerfen, planen, konstruieren, gestalten, herstellen, wiederherstellen und instand halten, einschließlich der Beschichtung und des Korrosionsschutzes, Ausbau-, Umbau- und Nachrüstarbeiten durchführen, überprüfen und dokumentieren sowie Softwarestände ermitteln, aktualisieren sowie elektronische Systeme und Bauteile codieren und kalibrieren,
+5. Leistungen erbringen, insbesondere
 
-6. technische, organisatorische und rechtliche Gesichtspunkte bei der Leistungserbringung berücksichtigen, insbesondere a)Verfahren zur Oberflächenbehandlung, einschließlich der Verwendung lösemittelarmer und lösemittelfreier Produkte,b)manuelle, maschinelle und programmgesteuerte Bearbeitungs- und Verarbeitungsverfahren, insbesondere Techniken zum Richten, Ausbeulen, Rückverformen, Urformen, Umformen, Trennen, Fügen und Beschichten, sowie deren Wechselwirkungen mit den Eigenschaften der zu bearbeitenden und verarbeitenden Werkstoffe,c)die berufsbezogenen Rechtsvorschriften, technischen Normen, fachlichen Vorschriften und die Vorgaben der Fahrzeughersteller,d)die allgemein anerkannten Regeln der Technik,e)das einzusetzende Personal sowie die Materialien, die Geräte, Maschinen und Werkzeuge sowief)die Möglichkeiten zum Einsatz von Auszubildenden, Verfahren zur Oberflächenbehandlung, einschließlich der Verwendung lösemittelarmer und lösemittelfreier Produkte, manuelle, maschinelle und programmgesteuerte Bearbeitungs- und Verarbeitungsverfahren, insbesondere Techniken zum Richten, Ausbeulen, Rückverformen, Urformen, Umformen, Trennen, Fügen und Beschichten, sowie deren Wechselwirkungen mit den Eigenschaften der zu bearbeitenden und verarbeitenden Werkstoffe, die berufsbezogenen Rechtsvorschriften, technischen Normen, fachlichen Vorschriften und die Vorgaben der Fahrzeughersteller, die allgemein anerkannten Regeln der Technik, das einzusetzende Personal sowie die Materialien, die Geräte, Maschinen und Werkzeuge sowie die Möglichkeiten zum Einsatz von Auszubildenden,
+a) Fahrzeuge, Baugruppen sowie deren Systeme und Bauteile identifizieren und prüfen,
+
+b) Schäden und Mängel an Baugruppen, Bauteilen, Antrieben und Fahrzeugaufbauten ermitteln, Instandhaltungsmaßnahmen beurteilen, Instandhaltungsalternativen vorschlagen, Instandhaltungsmaßnahmen festlegen und Instandhaltungen durchführen,
+
+c) elektrische, elektronische, mechanische, hydraulische, pneumatische und optoelektronische Systeme, insbesondere Assistenz-, Komfort- und Sicherheitssysteme, prüfen, einstellen und instand halten,
+
+d) Prüf-, Steuerungs-, Regelungs- und Messtechniken anwenden,
+
+e) Fahrzeuge, Karosserien, Fahrzeugaufbauten und deren Baugruppen sowie Bauteile unter Beachtung statischer und dynamischer Anforderungen entwerfen, planen, konstruieren, gestalten, herstellen, wiederherstellen und instand halten, einschließlich der Beschichtung und des Korrosionsschutzes,
+
+f) Ausbau-, Umbau- und Nachrüstarbeiten durchführen, überprüfen und dokumentieren sowie
+
+g) Softwarestände ermitteln, aktualisieren sowie elektronische Systeme und Bauteile codieren und kalibrieren,
+
+6. technische, organisatorische und rechtliche Gesichtspunkte bei der Leistungserbringung berücksichtigen, insbesondere
+
+a) Verfahren zur Oberflächenbehandlung, einschließlich der Verwendung lösemittelarmer und lösemittelfreier Produkte,
+
+b) manuelle, maschinelle und programmgesteuerte Bearbeitungs- und Verarbeitungsverfahren, insbesondere Techniken zum Richten, Ausbeulen, Rückverformen, Urformen, Umformen, Trennen, Fügen und Beschichten, sowie deren Wechselwirkungen mit den Eigenschaften der zu bearbeitenden und verarbeitenden Werkstoffe,
+
+c) die berufsbezogenen Rechtsvorschriften, technischen Normen, fachlichen Vorschriften und die Vorgaben der Fahrzeughersteller,
+
+d) die allgemein anerkannten Regeln der Technik,
+
+e) das einzusetzende Personal sowie die Materialien, die Geräte, Maschinen und Werkzeuge sowie
+
+f) die Möglichkeiten zum Einsatz von Auszubildenden,
 
 7. Arbeitspläne und Ablaufplanungen, Skizzen, Konstruktionen, technische Zeichnungen, insbesondere mit rechnergestützten Systemen, erstellen sowie rechnergestützte Simulationen durchführen,
 
@@ -60,11 +109,75 @@ In den Teilen I und II der Meisterprüfung im Karosserie- und Fahrzeugbauer-Hand
 
 (2) Als Meisterprüfungsprojekt ist nach Wahl des Prüflings eine der folgenden Aufgaben zu erledigen:
 
-1. eine Aufgabe im Bereich der Karosserieinstandhaltungstechnik, bestehend aus folgenden Arbeiten: a)Planungsarbeiten: aa)Schäden an Karosserie und Fahrwerk analysieren,bb)eine rechnergestützte Schadenskalkulation erstellen, Instandsetzungsalternativen beurteilen und den Instandsetzungsweg unter Beachtung des Schadensumfangs bestimmen und begründen sowiecc)einen Arbeitsplan erstellen,b)im Rahmen der Durchführungsarbeiten auf der Grundlage der Planungsarbeiten nach Buchstabe a aa)eine Karosserie und ein Fahrwerk vermessen,bb)eine Karosserie oder Teile davon instand setzen,cc)das vermessene Fahrwerk instand setzen sowiedd)einen Teilersatz anfertigen undc)im Rahmen der Kontroll- und Dokumentationsarbeiten auf der Grundlage der Durchführungsarbeiten nach Buchstabe b aa)Prüfergebnisse protokollieren und auswerten sowiebb)abschließende Kontrollen durchführen und Ergebnisse bewerten, Planungsarbeiten: aa)Schäden an Karosserie und Fahrwerk analysieren,bb)eine rechnergestützte Schadenskalkulation erstellen, Instandsetzungsalternativen beurteilen und den Instandsetzungsweg unter Beachtung des Schadensumfangs bestimmen und begründen sowiecc)einen Arbeitsplan erstellen, Schäden an Karosserie und Fahrwerk analysieren, eine rechnergestützte Schadenskalkulation erstellen, Instandsetzungsalternativen beurteilen und den Instandsetzungsweg unter Beachtung des Schadensumfangs bestimmen und begründen sowie einen Arbeitsplan erstellen, im Rahmen der Durchführungsarbeiten auf der Grundlage der Planungsarbeiten nach Buchstabe a aa)eine Karosserie und ein Fahrwerk vermessen,bb)eine Karosserie oder Teile davon instand setzen,cc)das vermessene Fahrwerk instand setzen sowiedd)einen Teilersatz anfertigen und eine Karosserie und ein Fahrwerk vermessen, eine Karosserie oder Teile davon instand setzen, das vermessene Fahrwerk instand setzen sowie einen Teilersatz anfertigen und im Rahmen der Kontroll- und Dokumentationsarbeiten auf der Grundlage der Durchführungsarbeiten nach Buchstabe b aa)Prüfergebnisse protokollieren und auswerten sowiebb)abschließende Kontrollen durchführen und Ergebnisse bewerten, Prüfergebnisse protokollieren und auswerten sowie abschließende Kontrollen durchführen und Ergebnisse bewerten,
+1. eine Aufgabe im Bereich der Karosserieinstandhaltungstechnik, bestehend aus folgenden Arbeiten:
 
-2. eine Aufgabe im Bereich der Karosserie- und Fahrzeugbautechnik, bestehend aus folgenden Arbeiten: a)Planungsarbeiten: aa)ein Bauteil einer Fahrwerksbaugruppe, einer Karosseriebaugruppe oder einer Fahrzeugbaugruppe rechnergestützt entwerfen, planen, konstruieren und gestalten,bb)eine rechnergestützte Angebotskalkulation erarbeiten sowiecc)einen Arbeitsplan erarbeiten,b)im Rahmen der Durchführungsarbeiten auf der Grundlage der Planungsarbeiten nach Buchstabe a ein Fahrwerkbauteil, ein Karosseriebauteil oder ein Fahrzeugbauteil herstellen undc)im Rahmen der Kontroll- und Dokumentationsarbeiten auf der Grundlage der Durchführungsarbeiten nach Buchstabe b aa)Kontrollen am hergestellten Fahrwerkbauteil, Karosseriebauteil oder Fahrzeugbauteil durchführen,bb)Prüfprotokolle erstellen sowiecc)Ergebnisse bewerten oder Planungsarbeiten: aa)ein Bauteil einer Fahrwerksbaugruppe, einer Karosseriebaugruppe oder einer Fahrzeugbaugruppe rechnergestützt entwerfen, planen, konstruieren und gestalten,bb)eine rechnergestützte Angebotskalkulation erarbeiten sowiecc)einen Arbeitsplan erarbeiten, ein Bauteil einer Fahrwerksbaugruppe, einer Karosseriebaugruppe oder einer Fahrzeugbaugruppe rechnergestützt entwerfen, planen, konstruieren und gestalten, eine rechnergestützte Angebotskalkulation erarbeiten sowie einen Arbeitsplan erarbeiten, im Rahmen der Durchführungsarbeiten auf der Grundlage der Planungsarbeiten nach Buchstabe a ein Fahrwerkbauteil, ein Karosseriebauteil oder ein Fahrzeugbauteil herstellen und im Rahmen der Kontroll- und Dokumentationsarbeiten auf der Grundlage der Durchführungsarbeiten nach Buchstabe b aa)Kontrollen am hergestellten Fahrwerkbauteil, Karosseriebauteil oder Fahrzeugbauteil durchführen,bb)Prüfprotokolle erstellen sowiecc)Ergebnisse bewerten oder Kontrollen am hergestellten Fahrwerkbauteil, Karosseriebauteil oder Fahrzeugbauteil durchführen, Prüfprotokolle erstellen sowie Ergebnisse bewerten oder
+a) Planungsarbeiten:
 
-3. eine Aufgabe im Bereich der Caravan- und Reisemobiltechnik, bestehend aus folgenden Arbeiten: a)Planungsarbeiten: aa)Schäden an einem Caravan oder an einem Reisemobil, jeweils mit Sandwichplattenaufbau, analysieren,bb)eine rechnergestützte Schadenskalkulation erstellen, Instandsetzungsalternativen beurteilen und den Instandsetzungsweg unter Beachtung des Schadensumfangs bestimmen und begründen sowiecc)einen Arbeitsplan erstellen,b)im Rahmen der Durchführungsarbeiten auf der Grundlage der Planungsarbeiten nach Buchstabe a aa)ein Caravan oder ein Reisemobil, jeweils mit Sandwichplattenaufbau, oder Teile davon instand setzen sowiebb)eine Flüssiggasanlage oder Teile davon außerbetrieb nehmen, instand setzen, prüfen und wieder in Betrieb nehmen undc)im Rahmen der Kontroll- und Dokumentationsarbeiten auf der Grundlage der Durchführungsarbeiten nach Buchstabe b aa)Kontrollen durchführen,bb)Prüfprotokolle erstellen undcc)Ergebnisse bewerten. Planungsarbeiten: aa)Schäden an einem Caravan oder an einem Reisemobil, jeweils mit Sandwichplattenaufbau, analysieren,bb)eine rechnergestützte Schadenskalkulation erstellen, Instandsetzungsalternativen beurteilen und den Instandsetzungsweg unter Beachtung des Schadensumfangs bestimmen und begründen sowiecc)einen Arbeitsplan erstellen, Schäden an einem Caravan oder an einem Reisemobil, jeweils mit Sandwichplattenaufbau, analysieren, eine rechnergestützte Schadenskalkulation erstellen, Instandsetzungsalternativen beurteilen und den Instandsetzungsweg unter Beachtung des Schadensumfangs bestimmen und begründen sowie einen Arbeitsplan erstellen, im Rahmen der Durchführungsarbeiten auf der Grundlage der Planungsarbeiten nach Buchstabe a aa)ein Caravan oder ein Reisemobil, jeweils mit Sandwichplattenaufbau, oder Teile davon instand setzen sowiebb)eine Flüssiggasanlage oder Teile davon außerbetrieb nehmen, instand setzen, prüfen und wieder in Betrieb nehmen und ein Caravan oder ein Reisemobil, jeweils mit Sandwichplattenaufbau, oder Teile davon instand setzen sowie eine Flüssiggasanlage oder Teile davon außerbetrieb nehmen, instand setzen, prüfen und wieder in Betrieb nehmen und im Rahmen der Kontroll- und Dokumentationsarbeiten auf der Grundlage der Durchführungsarbeiten nach Buchstabe b aa)Kontrollen durchführen,bb)Prüfprotokolle erstellen undcc)Ergebnisse bewerten. Kontrollen durchführen, Prüfprotokolle erstellen und Ergebnisse bewerten.
+aa) Schäden an Karosserie und Fahrwerk analysieren,
+
+bb) eine rechnergestützte Schadenskalkulation erstellen, Instandsetzungsalternativen beurteilen und den Instandsetzungsweg unter Beachtung des Schadensumfangs bestimmen und begründen sowie
+
+cc) einen Arbeitsplan erstellen,
+
+b) im Rahmen der Durchführungsarbeiten auf der Grundlage der Planungsarbeiten nach Buchstabe a
+
+aa) eine Karosserie und ein Fahrwerk vermessen,
+
+bb) eine Karosserie oder Teile davon instand setzen,
+
+cc) das vermessene Fahrwerk instand setzen sowie
+
+dd) einen Teilersatz anfertigen und
+
+c) im Rahmen der Kontroll- und Dokumentationsarbeiten auf der Grundlage der Durchführungsarbeiten nach Buchstabe b
+
+aa) Prüfergebnisse protokollieren und auswerten sowie
+
+bb) abschließende Kontrollen durchführen und Ergebnisse bewerten,
+
+2. eine Aufgabe im Bereich der Karosserie- und Fahrzeugbautechnik, bestehend aus folgenden Arbeiten:
+
+a) Planungsarbeiten:
+
+aa) ein Bauteil einer Fahrwerksbaugruppe, einer Karosseriebaugruppe oder einer Fahrzeugbaugruppe rechnergestützt entwerfen, planen, konstruieren und gestalten,
+
+bb) eine rechnergestützte Angebotskalkulation erarbeiten sowie
+
+cc) einen Arbeitsplan erarbeiten,
+
+b) im Rahmen der Durchführungsarbeiten auf der Grundlage der Planungsarbeiten nach Buchstabe a ein Fahrwerkbauteil, ein Karosseriebauteil oder ein Fahrzeugbauteil herstellen und
+
+c) im Rahmen der Kontroll- und Dokumentationsarbeiten auf der Grundlage der Durchführungsarbeiten nach Buchstabe b
+
+aa) Kontrollen am hergestellten Fahrwerkbauteil, Karosseriebauteil oder Fahrzeugbauteil durchführen,
+
+bb) Prüfprotokolle erstellen sowie
+
+cc) Ergebnisse bewerten oder
+
+3. eine Aufgabe im Bereich der Caravan- und Reisemobiltechnik, bestehend aus folgenden Arbeiten:
+
+a) Planungsarbeiten:
+
+aa) Schäden an einem Caravan oder an einem Reisemobil, jeweils mit Sandwichplattenaufbau, analysieren,
+
+bb) eine rechnergestützte Schadenskalkulation erstellen, Instandsetzungsalternativen beurteilen und den Instandsetzungsweg unter Beachtung des Schadensumfangs bestimmen und begründen sowie
+
+cc) einen Arbeitsplan erstellen,
+
+b) im Rahmen der Durchführungsarbeiten auf der Grundlage der Planungsarbeiten nach Buchstabe a
+
+aa) ein Caravan oder ein Reisemobil, jeweils mit Sandwichplattenaufbau, oder Teile davon instand setzen sowie
+
+bb) eine Flüssiggasanlage oder Teile davon außerbetrieb nehmen, instand setzen, prüfen und wieder in Betrieb nehmen und
+
+c) im Rahmen der Kontroll- und Dokumentationsarbeiten auf der Grundlage der Durchführungsarbeiten nach Buchstabe b
+
+aa) Kontrollen durchführen,
+
+bb) Prüfprotokolle erstellen und
+
+cc) Ergebnisse bewerten.
 
 (3) Die auftragsbezogenen Anforderungen an das Meisterprüfungsprojekt im Einzelnen werden vom Meisterprüfungsausschuss festgelegt.
 
@@ -116,9 +229,35 @@ In den Teilen I und II der Meisterprüfung im Karosserie- und Fahrzeugbauer-Hand
 
 (2) Die Situationsaufgabe wird vom Meisterprüfungsausschuss festgelegt. Der Meisterprüfungsausschuss wählt für die Situationsaufgabe vier der folgenden Arbeiten aus, die nicht Bestandteil des Meisterprüfungsprojekts waren. Dabei hat er mindestens drei der Arbeiten nach Nummer 1 Buchstabe a bis k sowie höchstens eine der Arbeiten nach Nummer 2 Buchstabe a oder Buchstabe b auszuwählen:
 
-1. Fehler und Störungen an folgenden Systemen feststellen und beheben: a)Bordnetzsystemen,b)Beleuchtungssystemen,c)hydraulisch oder pneumatisch gesteuerten Systemen sowie Betätigungseinrichtungen,d)Fahrzeugsicherheitssystemen,e)Bremssystemen,f)Lenkungssystemen,g)Komfortsystemen,h)Hochvoltsystemen,i)Assistenzsystemen,j)Niedervoltsystemen in Fahrzeugen oderk)Photovoltaiksystemen in Fahrzeugen, Bordnetzsystemen, Beleuchtungssystemen, hydraulisch oder pneumatisch gesteuerten Systemen sowie Betätigungseinrichtungen, Fahrzeugsicherheitssystemen, Bremssystemen, Lenkungssystemen, Komfortsystemen, Hochvoltsystemen, Assistenzsystemen, Niedervoltsystemen in Fahrzeugen oder Photovoltaiksystemen in Fahrzeugen,
+1. Fehler und Störungen an folgenden Systemen feststellen und beheben:
 
-2. im Rahmen von Lackarbeiten: a)die vorhandene Beschichtung eines Bauteils beurteilen und bewerten, den Lack aufbereiten und mit einer Konservierung versehen oderb)ein Bauteil mit einer Beschichtung versehen. die vorhandene Beschichtung eines Bauteils beurteilen und bewerten, den Lack aufbereiten und mit einer Konservierung versehen oder ein Bauteil mit einer Beschichtung versehen.
+a) Bordnetzsystemen,
+
+b) Beleuchtungssystemen,
+
+c) hydraulisch oder pneumatisch gesteuerten Systemen sowie Betätigungseinrichtungen,
+
+d) Fahrzeugsicherheitssystemen,
+
+e) Bremssystemen,
+
+f) Lenkungssystemen,
+
+g) Komfortsystemen,
+
+h) Hochvoltsystemen,
+
+i) Assistenzsystemen,
+
+j) Niedervoltsystemen in Fahrzeugen oder
+
+k) Photovoltaiksystemen in Fahrzeugen,
+
+2. im Rahmen von Lackarbeiten:
+
+a) die vorhandene Beschichtung eines Bauteils beurteilen und bewerten, den Lack aufbereiten und mit einer Konservierung versehen oder
+
+b) ein Bauteil mit einer Beschichtung versehen.
 
 (3) Für die Bearbeitung der Situationsaufgabe stehen dem Prüfling sechs Stunden zur Verfügung.
 
@@ -156,11 +295,51 @@ In den Teilen I und II der Meisterprüfung im Karosserie- und Fahrzeugbauer-Hand
 
 (2) Das Handlungsfeld „Anforderungen von Kunden eines Karosserie- und Fahrzeugbauerbetriebs analysieren, Lösungen erarbeiten und anbieten“ besteht aus folgenden Qualifikationen:
 
-1. Kundenwünsche und auftragsbezogene Rahmenbedingungen zu deren Erfüllung analysieren und bewerten und daraus Anforderungen ableiten; hierzu zählen insbesondere a)Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen auftragsbezogenen Rahmenbedingungen erläutern und bewerten,b)Kundenwünsche analysieren und strukturieren,c)Prüfverfahren zur Feststellung von Eigenschaften an Fahrzeugen und Baugruppen erläutern und bewerten,d)Schadensaufnahme an unfallbeschädigten Komponenten oder Fahrzeugen darstellen unde)Ergebnisse dokumentieren und bewerten sowie daraus Anforderungen für die Umsetzung ableiten, Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen auftragsbezogenen Rahmenbedingungen erläutern und bewerten, Kundenwünsche analysieren und strukturieren, Prüfverfahren zur Feststellung von Eigenschaften an Fahrzeugen und Baugruppen erläutern und bewerten, Schadensaufnahme an unfallbeschädigten Komponenten oder Fahrzeugen darstellen und Ergebnisse dokumentieren und bewerten sowie daraus Anforderungen für die Umsetzung ableiten,
+1. Kundenwünsche und auftragsbezogene Rahmenbedingungen zu deren Erfüllung analysieren und bewerten und daraus Anforderungen ableiten; hierzu zählen insbesondere
 
-2. Lösungsmöglichkeiten entwickeln, erläutern und begründen; hierzu zählen insbesondere a)Möglichkeiten und Notwendigkeiten des Einsatzes von Material, Maschinen, Werkzeugen, Geräten und Personal entwickeln, erläutern und begründen,b)Sicherheits-, Gesundheits- und Haftungsrisiken bewerten und Folgen ableiten,c)Technische Dokumentationen und Berechnungen unter Berücksichtigung von karosserie- und fahrzeugbauphysikalischen Anforderungen erstellen, bewerten und korrigieren,d)Kriterien für die Vergabe von Aufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, sowie Angebote bewerten,e)Aufbau und Funktion von Fahrzeugaufbauten und Anbauteilen beschreiben und beurteilen,f)Technische Lösungen von Karosserien und Fahrzeugen sowie für Umbauten und Neubauten erarbeiten, bewerten und korrigieren,g)Verfahren zur Oberflächenbehandlung und Stoffeigenschaftsänderung dem jeweiligen Verwendungszweck zuordnen,h)Vorteile und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen und Kostengesichtspunkte erläutern und abwägen, eine Lösung auswählen, die Auswahl begründen und dabei Funktionen und Eigenschaften von Bauteilen und Baugruppen aus den Bereichen Exterieur, Interieur, Antriebssysteme, Fahrwerk, Sicherheitseinrichtungen, Elektrik, Elektronik, Komforttechnik, Klimatechnik und Flüssiggastechnik sowie Oberflächenbeschichtung erläutern undi)Instandsetzungsalternativen vorschlagen und die erforderliche Schadensabwicklung festlegen sowie Möglichkeiten und Notwendigkeiten des Einsatzes von Material, Maschinen, Werkzeugen, Geräten und Personal entwickeln, erläutern und begründen, Sicherheits-, Gesundheits- und Haftungsrisiken bewerten und Folgen ableiten, Technische Dokumentationen und Berechnungen unter Berücksichtigung von karosserie- und fahrzeugbauphysikalischen Anforderungen erstellen, bewerten und korrigieren, Kriterien für die Vergabe von Aufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, sowie Angebote bewerten, Aufbau und Funktion von Fahrzeugaufbauten und Anbauteilen beschreiben und beurteilen, Technische Lösungen von Karosserien und Fahrzeugen sowie für Umbauten und Neubauten erarbeiten, bewerten und korrigieren, Verfahren zur Oberflächenbehandlung und Stoffeigenschaftsänderung dem jeweiligen Verwendungszweck zuordnen, Vorteile und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen und Kostengesichtspunkte erläutern und abwägen, eine Lösung auswählen, die Auswahl begründen und dabei Funktionen und Eigenschaften von Bauteilen und Baugruppen aus den Bereichen Exterieur, Interieur, Antriebssysteme, Fahrwerk, Sicherheitseinrichtungen, Elektrik, Elektronik, Komforttechnik, Klimatechnik und Flüssiggastechnik sowie Oberflächenbeschichtung erläutern und Instandsetzungsalternativen vorschlagen und die erforderliche Schadensabwicklung festlegen sowie
+a) Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen auftragsbezogenen Rahmenbedingungen erläutern und bewerten,
 
-3. Angebote kalkulieren, erstellen und erläutern sowie Leistungen vereinbaren; hierzu zählen insbesondere a)Personal-, Material- und Geräteaufwand auf der Grundlage der Planungen kalkulieren,b)auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen, Preise kalkulieren,c)Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen,d)Angebotsunterlagen und Auftragsbestätigungen vorbereiten, Angebote erstellen,e)Angebotspositionen und Vertragsbedingungen gegenüber Kunden erläutern und begründen sowie Leistungen vereinbaren undf)zusätzliche Serviceleistungen erläutern. Personal-, Material- und Geräteaufwand auf der Grundlage der Planungen kalkulieren, auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen, Preise kalkulieren, Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen, Angebotsunterlagen und Auftragsbestätigungen vorbereiten, Angebote erstellen, Angebotspositionen und Vertragsbedingungen gegenüber Kunden erläutern und begründen sowie Leistungen vereinbaren und zusätzliche Serviceleistungen erläutern.
+b) Kundenwünsche analysieren und strukturieren,
+
+c) Prüfverfahren zur Feststellung von Eigenschaften an Fahrzeugen und Baugruppen erläutern und bewerten,
+
+d) Schadensaufnahme an unfallbeschädigten Komponenten oder Fahrzeugen darstellen und
+
+e) Ergebnisse dokumentieren und bewerten sowie daraus Anforderungen für die Umsetzung ableiten,
+
+2. Lösungsmöglichkeiten entwickeln, erläutern und begründen; hierzu zählen insbesondere
+
+a) Möglichkeiten und Notwendigkeiten des Einsatzes von Material, Maschinen, Werkzeugen, Geräten und Personal entwickeln, erläutern und begründen,
+
+b) Sicherheits-, Gesundheits- und Haftungsrisiken bewerten und Folgen ableiten,
+
+c) Technische Dokumentationen und Berechnungen unter Berücksichtigung von karosserie- und fahrzeugbauphysikalischen Anforderungen erstellen, bewerten und korrigieren,
+
+d) Kriterien für die Vergabe von Aufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, sowie Angebote bewerten,
+
+e) Aufbau und Funktion von Fahrzeugaufbauten und Anbauteilen beschreiben und beurteilen,
+
+f) Technische Lösungen von Karosserien und Fahrzeugen sowie für Umbauten und Neubauten erarbeiten, bewerten und korrigieren,
+
+g) Verfahren zur Oberflächenbehandlung und Stoffeigenschaftsänderung dem jeweiligen Verwendungszweck zuordnen,
+
+h) Vorteile und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen und Kostengesichtspunkte erläutern und abwägen, eine Lösung auswählen, die Auswahl begründen und dabei Funktionen und Eigenschaften von Bauteilen und Baugruppen aus den Bereichen Exterieur, Interieur, Antriebssysteme, Fahrwerk, Sicherheitseinrichtungen, Elektrik, Elektronik, Komforttechnik, Klimatechnik und Flüssiggastechnik sowie Oberflächenbeschichtung erläutern und
+
+i) Instandsetzungsalternativen vorschlagen und die erforderliche Schadensabwicklung festlegen sowie
+
+3. Angebote kalkulieren, erstellen und erläutern sowie Leistungen vereinbaren; hierzu zählen insbesondere
+
+a) Personal-, Material- und Geräteaufwand auf der Grundlage der Planungen kalkulieren,
+
+b) auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen, Preise kalkulieren,
+
+c) Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen,
+
+d) Angebotsunterlagen und Auftragsbestätigungen vorbereiten, Angebote erstellen,
+
+e) Angebotspositionen und Vertragsbedingungen gegenüber Kunden erläutern und begründen sowie Leistungen vereinbaren und
+
+f) zusätzliche Serviceleistungen erläutern.
 
 ### § 10 — Handlungsfeld „Leistungen eines Karosserie- und Fahrzeugbauerbetriebs erbringen, kontrollieren und übergeben“
 
@@ -168,11 +347,51 @@ In den Teilen I und II der Meisterprüfung im Karosserie- und Fahrzeugbauer-Hand
 
 (2) Das Handlungsfeld „Leistungen eines Karosserie- und Fahrzeugbauerbetriebs erbringen, kontrollieren und übergeben“ besteht aus folgenden Qualifikationen:
 
-1. die Erbringung der Leistungen vorbereiten; hierzu zählen insbesondere a)Methoden der Arbeitsplanung und -organisation erläutern, auswählen und Auswahl begründen; dabei unter Berücksichtigung einzusetzender Fertigungs- und Instandsetzungsverfahren den Einsatz von Personal, Material, Geräten, Maschinen und Werkzeugen planen,b)mögliche Störungen im Arbeitsablauf vorhersehen und Auswirkungen bewerten sowie Lösungen entwickeln,c)Handhabungshinweise und Produktinformationen auswerten und erläutern,d)Arbeitspläne erarbeiten, bewerten und korrigieren,e)Konstruktionen erstellen, bewerten und anpassen undf)Werkstattaufträge erstellen, Methoden der Arbeitsplanung und -organisation erläutern, auswählen und Auswahl begründen; dabei unter Berücksichtigung einzusetzender Fertigungs- und Instandsetzungsverfahren den Einsatz von Personal, Material, Geräten, Maschinen und Werkzeugen planen, mögliche Störungen im Arbeitsablauf vorhersehen und Auswirkungen bewerten sowie Lösungen entwickeln, Handhabungshinweise und Produktinformationen auswerten und erläutern, Arbeitspläne erarbeiten, bewerten und korrigieren, Konstruktionen erstellen, bewerten und anpassen und Werkstattaufträge erstellen,
+1. die Erbringung der Leistungen vorbereiten; hierzu zählen insbesondere
 
-2. die Leistungen erbringen; hierzu zählen insbesondere a)berufsbezogene Rechtsvorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden und beurteilen,b)Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern und Folgen ableiten,c)Fehler und Mängel in der Erbringung der Leistungen erläutern sowie Maßnahmen zur Beseitigung ableiten,d)Vorgehensweise zur Erbringung von Leistungen unter Berücksichtigung von Fertigungs-, Herstellungs- und Instandhaltungsverfahren erläutern und begründen,e)Verfahren zur Oberflächenbehandlung, einschließlich der Verwendung lösemittelarmer und lösemittelfreier Produkte auswählen und Auswahl begründen,f)manuelle, maschinelle und programmgesteuerte Bearbeitungs- und Verarbeitungsverfahren, insbesondere Techniken zum Richten, Ausbeulen, Rückverformen, Urformen, Umformen, Trennen, Fügen und Beschichten sowie deren Wechselwirkungen mit den Eigenschaften der zu bearbeitenden und verarbeitenden Werkstoffe beschreiben undg)gesetzliche Prüf- und Anerkennungsverfahren sowie wiederkehrende Prüfungen beschreiben und vorbereiten sowie berufsbezogene Rechtsvorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden und beurteilen, Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern und Folgen ableiten, Fehler und Mängel in der Erbringung der Leistungen erläutern sowie Maßnahmen zur Beseitigung ableiten, Vorgehensweise zur Erbringung von Leistungen unter Berücksichtigung von Fertigungs-, Herstellungs- und Instandhaltungsverfahren erläutern und begründen, Verfahren zur Oberflächenbehandlung, einschließlich der Verwendung lösemittelarmer und lösemittelfreier Produkte auswählen und Auswahl begründen, manuelle, maschinelle und programmgesteuerte Bearbeitungs- und Verarbeitungsverfahren, insbesondere Techniken zum Richten, Ausbeulen, Rückverformen, Urformen, Umformen, Trennen, Fügen und Beschichten sowie deren Wechselwirkungen mit den Eigenschaften der zu bearbeitenden und verarbeitenden Werkstoffe beschreiben und gesetzliche Prüf- und Anerkennungsverfahren sowie wiederkehrende Prüfungen beschreiben und vorbereiten sowie
+a) Methoden der Arbeitsplanung und -organisation erläutern, auswählen und Auswahl begründen; dabei unter Berücksichtigung einzusetzender Fertigungs- und Instandsetzungsverfahren den Einsatz von Personal, Material, Geräten, Maschinen und Werkzeugen planen,
 
-3. die Leistungen kontrollieren, dokumentieren, übergeben und abrechnen; hierzu zählen insbesondere a)Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern,b)Leistungen dokumentieren,c)Prüfergebnisse dokumentieren und bewerten und Folgen ableiten,d)Vorgehensweise zur Übergabe der Leistungen erläutern und Kunden über Handhabung, Wartung und Pflege informieren,e)Leistungen abrechnen,f)auftragsbezogene Nachkalkulationen durchführen und Folgen ableiten sowieg)Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen. Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern, Leistungen dokumentieren, Prüfergebnisse dokumentieren und bewerten und Folgen ableiten, Vorgehensweise zur Übergabe der Leistungen erläutern und Kunden über Handhabung, Wartung und Pflege informieren, Leistungen abrechnen, auftragsbezogene Nachkalkulationen durchführen und Folgen ableiten sowie Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen.
+b) mögliche Störungen im Arbeitsablauf vorhersehen und Auswirkungen bewerten sowie Lösungen entwickeln,
+
+c) Handhabungshinweise und Produktinformationen auswerten und erläutern,
+
+d) Arbeitspläne erarbeiten, bewerten und korrigieren,
+
+e) Konstruktionen erstellen, bewerten und anpassen und
+
+f) Werkstattaufträge erstellen,
+
+2. die Leistungen erbringen; hierzu zählen insbesondere
+
+a) berufsbezogene Rechtsvorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden und beurteilen,
+
+b) Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern und Folgen ableiten,
+
+c) Fehler und Mängel in der Erbringung der Leistungen erläutern sowie Maßnahmen zur Beseitigung ableiten,
+
+d) Vorgehensweise zur Erbringung von Leistungen unter Berücksichtigung von Fertigungs-, Herstellungs- und Instandhaltungsverfahren erläutern und begründen,
+
+e) Verfahren zur Oberflächenbehandlung, einschließlich der Verwendung lösemittelarmer und lösemittelfreier Produkte auswählen und Auswahl begründen,
+
+f) manuelle, maschinelle und programmgesteuerte Bearbeitungs- und Verarbeitungsverfahren, insbesondere Techniken zum Richten, Ausbeulen, Rückverformen, Urformen, Umformen, Trennen, Fügen und Beschichten sowie deren Wechselwirkungen mit den Eigenschaften der zu bearbeitenden und verarbeitenden Werkstoffe beschreiben und
+
+g) gesetzliche Prüf- und Anerkennungsverfahren sowie wiederkehrende Prüfungen beschreiben und vorbereiten sowie
+
+3. die Leistungen kontrollieren, dokumentieren, übergeben und abrechnen; hierzu zählen insbesondere
+
+a) Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern,
+
+b) Leistungen dokumentieren,
+
+c) Prüfergebnisse dokumentieren und bewerten und Folgen ableiten,
+
+d) Vorgehensweise zur Übergabe der Leistungen erläutern und Kunden über Handhabung, Wartung und Pflege informieren,
+
+e) Leistungen abrechnen,
+
+f) auftragsbezogene Nachkalkulationen durchführen und Folgen ableiten sowie
+
+g) Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen.
 
 ### § 11 — Handlungsfeld „Einen Karosserie- und Fahrzeugbauerbetrieb führen und organisieren“
 
@@ -180,15 +399,63 @@ In den Teilen I und II der Meisterprüfung im Karosserie- und Fahrzeugbauer-Hand
 
 (2) Das Handlungsfeld „Einen Karosserie- und Fahrzeugbauerbetrieb führen und organisieren“ besteht aus folgenden Qualifikationen:
 
-1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen; hierzu zählen insbesondere a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)betriebliche Kostenstrukturen überprüfen,c)betriebliche Kennzahlen ermitteln und vergleichen,d)Maßnahmen zur Effizienzsteigerung ableiten unde)Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen, betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, betriebliche Kostenstrukturen überprüfen, betriebliche Kennzahlen ermitteln und vergleichen, Maßnahmen zur Effizienzsteigerung ableiten und Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen,
+1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen; hierzu zählen insbesondere
 
-2. Marketingmaßnahmen zur Kundengewinnung und -pflege erarbeiten; hierzu zählen insbesondere a)Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,b)Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und -pflege entwickeln sowiec)informations- und kommunikationsgestützte Vertriebswege ermitteln und bewerten, Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen, Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und -pflege entwickeln sowie informations- und kommunikationsgestützte Vertriebswege ermitteln und bewerten,
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
 
-3. betriebliches Qualitätsmanagement entwickeln; hierzu zählen insbesondere a)Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,b)Qualitätsmanagementsysteme unterscheiden und beurteilen,c)Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen,d)Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten sowiee)Maßnahmen zur Rückverfolgbarkeit von Produkten erläutern, Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen, Qualitätsmanagementsysteme unterscheiden und beurteilen, Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen, Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten sowie Maßnahmen zur Rückverfolgbarkeit von Produkten erläutern,
+b) betriebliche Kostenstrukturen überprüfen,
 
-4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen; hierzu zählen insbesondere a)Einsatz von Personal disponieren,b)Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,c)Methoden zur Anleitung von Personal erläutern,d)Qualifikationsbedarfe ermitteln unde)Maßnahmen zur fortlaufenden Qualifizierung im Karosserie- und Fahrzeugbauer-Handwerk planen, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts und Einsatz von Personal disponieren, Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren, Methoden zur Anleitung von Personal erläutern, Qualifikationsbedarfe ermitteln und Maßnahmen zur fortlaufenden Qualifizierung im Karosserie- und Fahrzeugbauer-Handwerk planen, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts und
+c) betriebliche Kennzahlen ermitteln und vergleichen,
 
-5. Betriebs- und Lagerausstattung sowie Abläufe planen; hierzu zählen insbesondere a)Durchführung einer Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten,b)Ausstattung insbesondere unter Berücksichtigung der Vorschriften der Unfallverhütung, des Arbeitsschutzes, der Gefahrgutlagerung, des Gefahrguttransports, der Gefahrgutentsorgung, der Ressourceneffizienz sowie des Umweltschutzes planen und begründen,c)Betriebs-, Lager-, Fahrzeug- und Werkstattausstattung unter Berücksichtigung logistischer Gesichtspunkte planen und begründen,d)Maßnahmen, insbesondere zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrgutlagerung, zum Transport und zur Entsorgung sowie zur Ressourceneffizienz sowie zum Umweltschutz, planen und begründen,e)Instandhaltung von Werkzeugen, Geräten, Maschinen und Fahrzeugen planen sowief)Betriebsabläufe planen und verbessern unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material und Werkzeugen, Geräten, Maschinen und Fahrzeugen. Durchführung einer Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten, Ausstattung insbesondere unter Berücksichtigung der Vorschriften der Unfallverhütung, des Arbeitsschutzes, der Gefahrgutlagerung, des Gefahrguttransports, der Gefahrgutentsorgung, der Ressourceneffizienz sowie des Umweltschutzes planen und begründen, Betriebs-, Lager-, Fahrzeug- und Werkstattausstattung unter Berücksichtigung logistischer Gesichtspunkte planen und begründen, Maßnahmen, insbesondere zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrgutlagerung, zum Transport und zur Entsorgung sowie zur Ressourceneffizienz sowie zum Umweltschutz, planen und begründen, Instandhaltung von Werkzeugen, Geräten, Maschinen und Fahrzeugen planen sowie Betriebsabläufe planen und verbessern unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material und Werkzeugen, Geräten, Maschinen und Fahrzeugen.
+d) Maßnahmen zur Effizienzsteigerung ableiten und
+
+e) Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen,
+
+2. Marketingmaßnahmen zur Kundengewinnung und -pflege erarbeiten; hierzu zählen insbesondere
+
+a) Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,
+
+b) Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und -pflege entwickeln sowie
+
+c) informations- und kommunikationsgestützte Vertriebswege ermitteln und bewerten,
+
+3. betriebliches Qualitätsmanagement entwickeln; hierzu zählen insbesondere
+
+a) Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,
+
+b) Qualitätsmanagementsysteme unterscheiden und beurteilen,
+
+c) Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen,
+
+d) Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten sowie
+
+e) Maßnahmen zur Rückverfolgbarkeit von Produkten erläutern,
+
+4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen; hierzu zählen insbesondere
+
+a) Einsatz von Personal disponieren,
+
+b) Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,
+
+c) Methoden zur Anleitung von Personal erläutern,
+
+d) Qualifikationsbedarfe ermitteln und
+
+e) Maßnahmen zur fortlaufenden Qualifizierung im Karosserie- und Fahrzeugbauer-Handwerk planen, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts und
+
+5. Betriebs- und Lagerausstattung sowie Abläufe planen; hierzu zählen insbesondere
+
+a) Durchführung einer Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten,
+
+b) Ausstattung insbesondere unter Berücksichtigung der Vorschriften der Unfallverhütung, des Arbeitsschutzes, der Gefahrgutlagerung, des Gefahrguttransports, der Gefahrgutentsorgung, der Ressourceneffizienz sowie des Umweltschutzes planen und begründen,
+
+c) Betriebs-, Lager-, Fahrzeug- und Werkstattausstattung unter Berücksichtigung logistischer Gesichtspunkte planen und begründen,
+
+d) Maßnahmen, insbesondere zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrgutlagerung, zum Transport und zur Entsorgung sowie zur Ressourceneffizienz sowie zum Umweltschutz, planen und begründen,
+
+e) Instandhaltung von Werkzeugen, Geräten, Maschinen und Fahrzeugen planen sowie
+
+f) Betriebsabläufe planen und verbessern unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material und Werkzeugen, Geräten, Maschinen und Fahrzeugen.
 
 ### § 12 — Gewichtung; Bestehen der Prüfung in Teil II
 

@@ -30,6 +30,8 @@ b) ein angemessenes Entgelt für die Tätigkeit des Betriebsleiters (Betriebslei
 
 c) eine angemessene Verzinsung des betriebsnotwendigen Kapitals
 
+erzielt sind; dabei ist im wesentlichen von Betrieben mit durchschnittlichen Produktionsbedingungen auszugehen, die bei ordnungsmäßiger Führung die wirtschaftliche Existenz einer bäuerlichen Familie nachhaltig gewährleisten.
+
 ### § 5
 
 Mit ihrem Bericht äußert sich die Bundesregierung, welche Maßnahmen sie zur Durchführung des § 1 - insbesondere im Hinblick auf ein etwaiges Mißverhältnis zwischen Ertrag und Aufwand unter Einschluß der Aufwandsposten gemäß § 4 - getroffen hat oder zu treffen beabsichtigt; hierbei ist auf eine Betriebsführung abzustellen, die auf eine nachhaltige Ertragssteigerung gerichtet ist.

@@ -38,7 +38,11 @@ Als Versorgungsausgaben im Sinne der Artikel I und II des Zweiten Überleitungsg
 
 4. Ausgleichsbeträge an die Versorgungsanstalt des Bundes und der Länder (VBL) auf Grund des Erlasses des Reichsministers der Finanzen vom 10. Dezember 1943 (Reichshaushalts- und Besoldungsblatt S. 215) zur Durchführung der GDO-ReichVers. für überversichert gewesene Angestellte;
 
-5. a)Ersatzzusatzrenten nach dem Abkommen über zusätzliche Alters- und Hinterbliebenenversorgung vom 23. Februar 1932 (Reichshaushalts- und Besoldungsblatt S. 45) an Angestellte oder angestelltenversicherungspflichtige Arbeitnehmer, b)Zusatzrenten nach dem Abkommen betreffend zusätzliche Alters- und Hinterbliebenenversorgung vom 17. September 1928 (Reichshaushalts- und Besoldungsblatt S. 173) an Arbeiter, c)laufende Unterstützungen als Ersatz für Renten zu a und b nach dem Einführungserlaß des Reichsministers der Finanzen vom 2. Mai 1938 (Reichshaushalts- und Besoldungsblatt S. 117). Ersatzzusatzrenten nach dem Abkommen über zusätzliche Alters- und Hinterbliebenenversorgung vom 23. Februar 1932 (Reichshaushalts- und Besoldungsblatt S. 45) an Angestellte oder angestelltenversicherungspflichtige Arbeitnehmer, Zusatzrenten nach dem Abkommen betreffend zusätzliche Alters- und Hinterbliebenenversorgung vom 17. September 1928 (Reichshaushalts- und Besoldungsblatt S. 173) an Arbeiter, laufende Unterstützungen als Ersatz für Renten zu a und b nach dem Einführungserlaß des Reichsministers der Finanzen vom 2. Mai 1938 (Reichshaushalts- und Besoldungsblatt S. 117).
+5. a) Ersatzzusatzrenten nach dem Abkommen über zusätzliche Alters- und Hinterbliebenenversorgung vom 23. Februar 1932 (Reichshaushalts- und Besoldungsblatt S. 45) an Angestellte oder angestelltenversicherungspflichtige Arbeitnehmer,
+
+b) Zusatzrenten nach dem Abkommen betreffend zusätzliche Alters- und Hinterbliebenenversorgung vom 17. September 1928 (Reichshaushalts- und Besoldungsblatt S. 173) an Arbeiter,
+
+c) laufende Unterstützungen als Ersatz für Renten zu a und b nach dem Einführungserlaß des Reichsministers der Finanzen vom 2. Mai 1938 (Reichshaushalts- und Besoldungsblatt S. 117).
 
 ### § 3
 

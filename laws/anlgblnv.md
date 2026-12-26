@@ -1,5 +1,4 @@
-# Verordnung zur Erstreckung des Anleihe-Gesetzes von 1950 auf das Land
-Berlin
+# Verordnung zur Erstreckung des Anleihe-Gesetzes von 1950 auf das Land Berlin
 
 **Abkürzung:** AnlGBlnV
 **Ausfertigungsdatum:** 1955-07-01

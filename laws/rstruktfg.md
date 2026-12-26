@@ -22,6 +22,8 @@ Beitragspflichtige Institute sind alle vom Anwendungsbereich gemäß § 1 des Sa
 
 3. inländische Unionszweigstellen im Sinne des § 2 Absatz 3 Nummer 31 des Sanierungs- und Abwicklungsgesetzes (Unionszweigstellen),
 
+für die im Beitragsjahr eine Erlaubnis nach dem Kreditwesengesetz oder nach dem Wertpapierinstitutsgesetz bestand. Die Beitragspflicht eines Instituts endet mit Ablauf des Kalenderjahres, in dem die Erlaubnis des Instituts erlischt oder aufgehoben wird.
+
 ### § 2a — Begriffsbestimmungen
 
 (1) Wertpapierinstitut unter Einzelaufsicht ist ein Wertpapierinstitut im Sinne des § 2 Absatz 1 des Wertpapierinstitutsgesetzes, das
@@ -106,6 +108,8 @@ Die Mittel des Restrukturierungsfonds aus den Beitragsjahren 2011, 2012, 2013 un
 
 (4) In Instituten oder gruppenangehörigen Unternehmen oder sonstigen Rechtsträgern, an denen der Restrukturierungsfonds aufgrund einer Restrukturierungsmaßnahme nach § 7 Absatz 1 Satz 3, § 7a Absatz 1 Nummer 2 dieses Gesetzes oder nach § 61 des Sanierungs- und Abwicklungsgesetzes beteiligt ist und bei denen der Restrukturierungsfonds unmittelbar oder mittelbar über ein oder mehrere Tochterunternehmen weniger als 75 Prozent der Anteile hält, darf die monetäre Vergütung der Organmitglieder und Angestellten vorbehaltlich der Regelung in Satz 3 jeweils 500 000 Euro pro Jahr nicht übersteigen. Variable Vergütungen sind nicht zulässig, es sei denn, die Summe aus fixer und variabler Vergütung überschreitet nicht die Obergrenze von 500 000 Euro pro Jahr. Die Obergrenze von 500 000 Euro darf überschritten werden, sofern das Institut oder gruppenangehörige Unternehmen oder der sonstige Rechtsträger mindestens die Hälfte der geleisteten Rekapitalisierungen zurückgezahlt hat oder soweit die geleistete Kapitalzuführung voll verzinst wird.
 
+(5) Nicht umfasst von den Absätzen 3 und 4 sind Vergütungen, die durch Tarifvertrag oder in seinem Geltungsbereich durch Vereinbarung der Arbeitsvertragsparteien über die Anwendung der tarifvertraglichen Regelungen oder aufgrund eines Tarifvertrages in einer Betriebs- oder Dienstvereinbarung vereinbart sind. Die Vorgaben der Absätze 3 und 4 sind bei Vertragsänderungen und -neuabschlüssen mit Organmitgliedern und Angestellten zu berücksichtigen. Die Verlängerung eines Vertrages gilt als Neuabschluss im Sinne des Satzes 2. Soweit Verträge den Vorgaben der Absätze 3 und 4 nicht entsprechen, können Organmitglieder und Angestellte aus ihnen keine Rechte herleiten. Dies gilt nicht für Ansprüche, die vor dem 1. Januar 2011 entstanden sind.
+
 (6) Die Vereinbarung von Abfindungs- oder Entschädigungsansprüchen in Anstellungsverträgen von Organmitgliedern oder in sonstigen Dienstverträgen des übernehmenden Rechtsträgers ist unwirksam, soweit die Vereinbarung Ansprüche auch für den Fall einer Vertragsbeendigung aus Anlass der Übernahme einer Beteiligung des Restrukturierungsfonds, aus Anlass einer Veränderung der Höhe dieser Beteiligung oder aus Anlass der Wahrnehmung von Rechten aus dieser Beteiligung gewähren würde.
 
 (7) Bei einem Rechtsträger, dem Maßnahmen gemäß den §§ 6 bis 7a gewährt werden, sollen Vertreter der Abwicklungsbehörde als Sachverständige oder Auskunftspersonen im Sinne des § 109 Absatz 1 Satz 2 des Aktiengesetzes zu den Sitzungen des Aufsichtsrats und seiner Ausschüsse hinzugezogen werden, soweit über Gegenstände beraten wird, bei denen eine Beteiligung von Vertretern der Abwicklungsbehörde als Sachverständige oder als Vertreter der Eigentümerinteressen des Bundes zweckdienlich erscheint. Die Abwicklungsbehörde kann die Teilnahme ihrer Vertreter an solchen Sitzungen verlangen, soweit über Gegenstände beraten wird, die Auswirkungen auf die gewährten Maßnahmen haben können. Die Sätze 1 und 2 gelten auch für die Sitzungen des Aufsichtsrats und seiner Ausschüsse des in Abwicklung befindlichen Instituts oder gruppenangehörigen Unternehmens, wenn die Maßnahmen gemäß den §§ 6 bis 7a im Rahmen seiner Abwicklung einem anderem Rechtsträger gewährt werden.
@@ -115,6 +119,8 @@ Die Mittel des Restrukturierungsfonds aus den Beitragsjahren 2011, 2012, 2013 un
 ### § 6 — Garantien für Verbindlichkeiten; Verordnungsermächtigung
 
 (1) Der Restrukturierungsfonds kann Garantien zur Besicherung von Verbindlichkeiten eines in Abwicklung befindlichen Wertpapierinstituts unter Einzelaufsicht, ihrer Tochterunternehmen, eines Brückeninstituts oder einer Vermögensverwaltungsgesellschaft gewähren. Im Rahmen einer Unternehmensveräußerung nach § 107 Absatz 1 Nummer 1 Buchstabe a des Sanierungs- und Abwicklungsgesetzes in Bezug auf ein Wertpapierinstitut unter Einzelaufsicht oder eine Unionszweigstelle kann der Restrukturierungsfonds auch Garantien zur Besicherung von Verbindlichkeiten des Erwerbers gewähren. § 39 Absatz 2 und 3 der Bundeshaushaltsordnung ist nicht anzuwenden.
+
+(2) Im Rahmen einer Übertragung nach § 107 Absatz 1 des Sanierungs- und Abwicklungsgesetzes in Bezug auf ein Wertpapierinstitut unter Einzelaufsicht oder eine Unionszweigstelle kann der Restrukturierungsfonds zum Zweck der Refinanzierung des übernehmenden Rechtsträgers Garantien für die von dem übernehmenden Rechtsträger begebenen Schuldverschreibungen gewähren. Die Laufzeit der abzusichernden Verbindlichkeiten darf 60 Monate nicht überschreiten.
 
 (3) Das Gesamtvolumen der nach den Absätzen 1 und 2 gewährten Garantien darf die Summe der für die Beitragsjahre ab 2015 aus den Beiträgen der Wertpapierinstitute unter Einzelaufsicht und der Unionszweigstellen angesammelten Mittel des Restrukturierungsfonds gemäß § 12 nicht überschreiten. Eine Garantie ist auf den Höchstbetrag der entsprechenden Ermächtigung in der Höhe anzurechnen, in der der Restrukturierungsfonds daraus in Anspruch genommen werden kann. Zinsen und Kosten sind auf den jeweiligen Ermächtigungsrahmen nur anzurechnen, soweit das gesetzlich bestimmt ist oder bei der Übernahme ein gemeinsamer Haftungsbetrag für die Hauptverpflichtung, Zinsen und Kosten festgelegt wird. Soweit der Restrukturierungsfonds in den Fällen der Gewährung einer Garantie nach Absatz 1 ohne Inanspruchnahme von seiner Haftung frei wird oder Ersatz für erbrachte Leistungen erlangt hat, ist eine Garantie auf den Höchstbetrag nicht mehr anzurechnen.
 
@@ -129,6 +135,8 @@ Die Mittel des Restrukturierungsfonds aus den Beitragsjahren 2011, 2012, 2013 un
 3. Obergrenzen für die Gewährung von Garantien bezogen auf einzelne Abwicklungsfälle sowie für bestimmte Arten von Verbindlichkeiten,
 
 4. sonstige Bedingungen, die dem Zweck dieses Gesetzes im Rahmen der Gewährung von Garantien nach Absatz 1 dienen.
+
+Die Bundesregierung kann die Ermächtigung durch Rechtsverordnung auf die Abwicklungsbehörde übertragen.
 
 > § 6 Abs. 2 Satz 1 Kursivdruck: Aufgrund offensichtlicher Unrichtigkeit wurde das Wort "Wertpapierinsitut" durch "Wertpapierinstitut" ersetzt.
 
@@ -150,6 +158,8 @@ Die Mittel des Restrukturierungsfonds aus den Beitragsjahren 2011, 2012, 2013 un
 
 5. sonstige Bedingungen, die dem Zweck dieses Gesetzes im Rahmen der Besicherung und des Erwerbs von Vermögenswerten nach den Absätzen 1 und 2 dienen.
 
+Die Bundesregierung kann die Ermächtigung durch Rechtsverordnung auf die Abwicklungsbehörde übertragen.
+
 (4) (weggefallen)
 
 ### § 6b — Darlehen; Verordnungsermächtigung
@@ -163,6 +173,8 @@ Die Mittel des Restrukturierungsfonds aus den Beitragsjahren 2011, 2012, 2013 un
 2. Obergrenzen für die Gewährung von Darlehen bezogen auf einzelne Abwicklungsfälle,
 
 3. sonstige Bedingungen, die dem Zweck dieses Gesetzes im Rahmen der Gewährung von Darlehen nach Absatz 1 dienen.
+
+Die Bundesregierung kann die Ermächtigung durch Rechtsverordnung auf die Abwicklungsbehörde übertragen.
 
 (3) (weggefallen)
 
@@ -181,6 +193,8 @@ Die Mittel des Restrukturierungsfonds aus den Beitragsjahren 2011, 2012, 2013 un
 3. die Bedingungen, unter denen der Restrukturierungsfonds übernommene Kapitalinstrumente wieder veräußern darf, und
 
 4. sonstige Bedingungen, die dem Zweck dieses Gesetzes im Rahmen der Rekapitalisierung nach Absatz 1 dienen.
+
+Die Bundesregierung kann die Ermächtigung durch Rechtsverordnung auf die Abwicklungsbehörde übertragen.
 
 (4) Soweit sich aus den Vorschriften dieses Gesetzes nichts anderes ergibt, sind die Vorschriften des Wirtschaftsstabilisierungsbeschleunigungsgesetzes auf Rekapitalisierungsmaßnahmen im Sinne dieser Vorschrift und auf die Veräußerung nach dieser Vorschrift erworbener Kapitalinstrumente entsprechend anzuwenden.
 
@@ -247,6 +261,8 @@ Der Restrukturierungsfonds ist von dem übrigen Vermögen des Bundes, seinen Rec
 3. das Ersuchen um Rückübertragung von Mitteln, die von der deutschen Kammer auf eine andere nationale Kammer übertragen wurden, nach Artikel 7 Absatz 5 des Übereinkommens und
 
 4. das Stellen von Anträgen nach Artikel 10 Absatz 2 des Übereinkommens mit dem Ziel, durch den Ausschuss überprüfen zu lassen, ob eine andere Vertragspartei des Übereinkommens ihre Verpflichtung zur Übertragung von Beiträgen auf den einheitlichen Abwicklungsfonds nicht erfüllt hat.
+
+Mit dem Ersuchen um vorübergehende Übertragung von Finanzmitteln nach Satz 1 Nummer 1 treffen das Bundesministerium der Finanzen und die Abwicklungsbehörde Vorkehrungen, um für den Fall des Artikels 7 Absatz 5 des Übereinkommens die Rückzahlung der Mittel sicherzustellen.
 
 (2) Für die Ausübung der in Absatz 1 Satz 1 genannten Befugnisse bedarf die Abwicklungsbehörde jeweils der Zustimmung des Bundesministeriums der Finanzen. Die Abwicklungsbehörde informiert das Bundesministerium der Finanzen unverzüglich über
 
@@ -378,6 +394,8 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung, die der Zustimmung
 
 9. einen Zeitrahmen für die Inanspruchnahme der Finanzierungsmechanismen der Mitgliedstaaten, in denen die betroffenen Unternehmen der Gruppe ansässig sind, der gegebenenfalls verlängert werden kann.
 
+Die Grundlage für die Berechnung des Beitrags jedes Finanzierungsmechanismus gemäß Nummer 6 muss im Einklang mit den Grundsätzen des Gruppenabwicklungsplans gemäß § 46 Absatz 3 Nummer 8 des Sanierungs- und Abwicklungsgesetzes stehen, es sei denn, im Finanzierungsplan wurde etwas anderes vereinbart.
+
 (4) Sofern im Finanzierungsplan nichts anderes vereinbart wird, wird bei der Grundlage für die Berechnung des Beitrags jedes Finanzierungsmechanismus insbesondere Folgendes berücksichtigt:
 
 1. der Anteil der risikogewichteten Vermögenswerte der Gruppe, der von den in Abwicklung befindlichen Instituten oder gruppenangehörigen Unternehmen, die in dem Mitgliedstaat des betreffenden Finanzierungsmechanismus ansässig sind, gehalten wird;
@@ -407,6 +425,8 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung, die der Zustimmung
 1. die Verzinsung und die sonstigen Bedingungen eines Darlehens nach den Absätzen 1 bis 1b;
 
 2. sonstige Bedingungen, die dem Zweck dieses Gesetzes im Rahmen eines Darlehens nach den Absätzen 1 bis 1b dienen.
+
+Die Bundesregierung kann die Ermächtigung durch Rechtsverordnung auf die Abwicklungsbehörde übertragen.
 
 (3) Der Haushaltsausschuss und der Finanzausschuss des Deutschen Bundestages sind über Erlass und Änderungen der Rechtsverordnung nach Absatz 2 unverzüglich zu unterrichten.
 

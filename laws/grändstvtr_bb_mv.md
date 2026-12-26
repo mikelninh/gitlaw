@@ -1,5 +1,4 @@
-# Staatsvertrag zwischen den Ländern Brandenburg und Mecklenburg-Vorpommern
-über die Änderung der gemeinsamen Landesgrenze
+# Staatsvertrag zwischen den Ländern Brandenburg und Mecklenburg-Vorpommern über die Änderung der gemeinsamen Landesgrenze
 
 **Abkürzung:** GrÄndStVtr BB/MV
 **Ausfertigungsdatum:** 1992-05-09
@@ -74,28 +73,45 @@ Das in den übergehenden Gebieten belegene Verwaltungsvermögen von Körperschaf
 
 ### Schlußformel
 
-### Anlage 1a — zum Staatsvertrag über die Umgliederung von Gemeinden
-aus dem Landkreis Ludwigslust
+| für das Land Brandenburg | für das Land Mecklenburg-Vorpommern |
+| --- | --- |
+| Der Ministerpräsident | Der Ministerpräsident |
+| des Landes Brandenburg | des Landes Mecklenburg-Vorpommern |
 
-### Anlage 1b — zum Staatsvertrag über die Umgliederung von Gemeinden
-und Ortsteilen aus dem Landkreis Perleberg
+### Anlage 1a — zum Staatsvertrag über die Umgliederung von Gemeinden aus dem Landkreis Ludwigslust
 
-### Anlage 1c — zum Staatsvertrag über die Umgliederung von Gemeinden
-aus den Landkreisen Strasburg und Pasewalk
+(Inhalt: nicht darstellbare topographische Karte, Fundstelle: BGBl. I 1993, 208 - 209)
 
-### Anlage 1d — zum Staatsvertrag über die Umgliederung von Gemeinden
-aus dem Landkreis Pasewalk
+### Anlage 1b — zum Staatsvertrag über die Umgliederung von Gemeinden und Ortsteilen aus dem Landkreis Perleberg
 
-### (XXXX) — Protokollnotiz zum Vertrag zwischen den Ländern Brandenburg und Mecklenburg-Vorpommern über die Änderung der gemeinsamen Landesgrenze vom 9. Mai 1992
+(Inhalt: nicht darstellbare topographische Karte, Fundstelle: BGBl. I 1993, 210)
+
+### Anlage 1c — zum Staatsvertrag über die Umgliederung von Gemeinden aus den Landkreisen Strasburg und Pasewalk
+
+(Inhalt: nicht darstellbare topographische Karte, Fundstelle: BGBl. I 1993, 211)
+
+### Anlage 1d — zum Staatsvertrag über die Umgliederung von Gemeinden aus dem Landkreis Pasewalk
+
+(Inhalt: nicht darstellbare topographische Karte, Fundstelle: BGBl. I 1993, 212)
+
+### (XXXX) — Protokollnotiz zum Vertrag zwischen den Ländern Brandenburg und Mecklenburg-Vorpommern über die Änderung der gemeinsamen Landesgrenze vom 9. Mai 1992 Zu Artikel 2
 
 1. Die vertragschließenden Seiten sind sich einig darüber, daß die Verpflichtung besteht, bis zur Neufeststellung der einwohnerbezogenen Anteile der neuen Bundesländer am Fonds "Deutsche Einheit" sowie am Länderanteil des Umsatzsteueraufkommens der jeweils anderen Seite die für die auszugliedernden Gemeinden bzw. Ortsteile bestimmten einwohnerbezogenen Anteile zu überweisen. Die technische Abwicklung der Überweisung regelt eine Vereinbarung zwischen dem Ministerium der Finanzen des Landes Brandenburg und dem Ministerium der Finanzen des Landes Mecklenburg-Vorpommern.
 
-2. Die vertragschließenden Seiten sind sich darüber einig, daß die Verpflichtung besteht, soziale Leistungsgesetze im bisherigen Umfang und in bisheriger Höhe bis zum Auslaufen der jeweiligen Leistungsbescheide durch den bisherigen Leistungsträger zu gewährleisten. Die Verrechnung der Leistungen zwischen den beiden vertragschließenden Parteien erfolgt abweichend von den Regelungen der SGB I-X zwischen den jeweiligen Landesressorts der beteiligten Länder. Soweit zur Finanzierung von Sozialleistungen aus gesetzlicher Verpflichtung Mittel aus dem Bundeshaushalt zum Einsatz kommen, ist das jeweils erst bewilligende Land berechtigt, den jeweiligen Bundesanteil einzufordern.
+2. Die vertragschließenden Seiten sind sich darüber einig, daß die Verpflichtung besteht, soziale Leistungsgesetze im bisherigen Umfang und in bisheriger Höhe bis zum Auslaufen der jeweiligen Leistungsbescheide durch den bisherigen Leistungsträger zu gewährleisten.
 
-### (XXXX) — Protokollnotiz zum Vertrag zwischen den Ländern Brandenburg und Mecklenburg-Vorpommern über die Änderung der gemeinsamen Landesgrenze vom 9. Mai 1992
+Die Verrechnung der Leistungen zwischen den beiden vertragschließenden Parteien erfolgt abweichend von den Regelungen der SGB I-X zwischen den jeweiligen Landesressorts der beteiligten Länder.
+
+Soweit zur Finanzierung von Sozialleistungen aus gesetzlicher Verpflichtung Mittel aus dem Bundeshaushalt zum Einsatz kommen, ist das jeweils erst bewilligende Land berechtigt, den jeweiligen Bundesanteil einzufordern.
+
+### (XXXX) — Protokollnotiz zum Vertrag zwischen den Ländern Brandenburg und Mecklenburg-Vorpommern über die Änderung der gemeinsamen Landesgrenze vom 9. Mai 1992 Zu Artikel 3
 
 Die vertragschließenden Parteien sind sich einig darüber, daß die Worte "gegen Entschädigung" ausschließlich die vom Lande Mecklenburg-Vorpommern vorgenommenen Investitionen im Bereich des Stützpunktes Lenzen des Staatlichen Amtes für Umwelt und Naturschutz betreffen. Weitere entschädigungspflichtige Tatbestände bestehen nicht.
 
-### (XXXX) — Protokollnotiz zum Vertrag zwischen den Ländern Brandenburg und Mecklenburg-Vorpommern über die Änderung der gemeinsamen Landesgrenze vom 9. Mai 1992
+### (XXXX) — Protokollnotiz zum Vertrag zwischen den Ländern Brandenburg und Mecklenburg-Vorpommern über die Änderung der gemeinsamen Landesgrenze vom 9. Mai 1992 Zu Artikel 4
 
-### (XXXX) — Protokollnotiz zum Vertrag zwischen den Ländern Brandenburg und Mecklenburg-Vorpommern über die Änderung der gemeinsamen Landesgrenze vom 9. Mai 1992
+Die vertragschließenden Parteien sind sich einig, daß die Eintrittspflicht in die bestehenden Arbeitsverhältnisse gemäß Artikel 4 zwischen den einzelnen Fachressorts des Landes Brandenburg und den Fachressorts des Landes Mecklenburg-Vorpommern geregelt wird. Eine Übernahme von Bediensteten aus dem Polizeibereich findet grundsätzlich nicht statt.
+
+### (XXXX) — Protokollnotiz zum Vertrag zwischen den Ländern Brandenburg und Mecklenburg-Vorpommern über die Änderung der gemeinsamen Landesgrenze vom 9. Mai 1992 Zu Artikel 7 Abs. 1
+
+Die vertragschließenden Parteien sind sich darüber einig, daß weiterhin die Beschulung über die Ländergrenzen hinaus auf Wunsch der Eltern möglich sein soll. Die zuständigen Fachressorts, das Kulturministerium des Landes Mecklenburg-Vorpommern und das Ministerium für Bildung, Jugend und Sport des Landes Brandenburg, werden zur Gewährleistung der länderübergreifenden Beschulung eine Vereinbarung schließen, die näheres regelt.

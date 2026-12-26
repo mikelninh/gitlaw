@@ -2,7 +2,8 @@
 
 **Abkürzung:** FamFG
 **Ausfertigungsdatum:** 2008-12-17
-**Stand:** Zuletzt geändert durch Art. 21 G v. 8.12.2025 I Nr. 319
+**Stand:** Zuletzt geändert durch Art. 10 G v. 22.10.2026 I Nr. 321
+**Hinweis:** Mittelbare Änderung durch Art. 15 Nr. 7 G v. 22.10.2026 I Nr. 321 ist berücksichtigt; Mittelbare Änderung durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten war
 
 ---
 
@@ -160,11 +161,11 @@ Im Termin können die Beteiligten mit Beiständen erscheinen. Beistand kann sein
 
 (4) Akten, die in Papierform angelegt wurden, können in Papierform weitergeführt werden. Sie können ab einem bestimmten Stichtag oder Ereignis in elektronischer Form weitergeführt werden. Der Beginn der Weiterführung der Akten in elektronischer Form ist aktenkundig zu machen.
 
-(4a) Die Bundesregierung und die Landesregierungen können jeweils für ihren Bereich durch Rechtsverordnung bestimmen, dass Akten abweichend von § 14 Absatz 1 bis einschließlich 31. Dezember 2026 in Papierform angelegt sowie von anderer Stelle bis einschließlich 31. Dezember 2026 übermittelte elektronische Akten in Papierform geführt oder weitergeführt werden. Die Bestimmung kann auf einzelne Gerichte oder Verfahren beschränkt werden; wird von dieser Möglichkeit Gebrauch gemacht, so kann in der Rechtsverordnung bestimmt werden, dass durch Verwaltungsvorschrift, die öffentlich bekanntzumachen ist, geregelt wird, in welchen Verfahren Akten in Papierform angelegt oder elektronisch übermittelte Akten in Papierform geführt oder weitergeführt werden. Die Rechtsverordnung der Bundesregierung bedarf nicht der Zustimmung des Bundesrates. Die Landesregierungen können die in Satz 1 genannte Ermächtigung durch Rechtsverordnung auf die zuständigen obersten Landesbehörden übertragen.
+(4a) Die Landesregierungen können durch Rechtsverordnung bestimmen, dass Akten abweichend von Absatz 1 bis einschließlich 31. Dezember 2029 in Papierform angelegt sowie von anderer Stelle bis einschließlich 31. Dezember 2029 übermittelte elektronische Akten in Papierform geführt oder weitergeführt werden. Die Bestimmung kann auf einzelne Gerichte oder Verfahren beschränkt werden; wird von dieser Möglichkeit Gebrauch gemacht, so kann in der Rechtsverordnung bestimmt werden, dass durch Verwaltungsvorschrift, die öffentlich bekanntzumachen ist, geregelt wird, in welchen Verfahren Akten in Papierform angelegt oder elektronisch übermittelte Akten in Papierform geführt oder weitergeführt werden. Die Landesregierungen können die in Satz 1 genannte Ermächtigung durch Rechtsverordnung auf die zuständigen obersten Landesbehörden übertragen.
 
 (5) Sind die Gerichtsakten nach ordnungsgemäßen Grundsätzen zur Ersetzung der Urschrift auf einen Bild- oder anderen Datenträger übertragen worden und liegt der schriftliche Nachweis darüber vor, dass die Wiedergabe mit der Urschrift übereinstimmt, so können Ausfertigungen, Auszüge und Abschriften von dem Bild- oder dem Datenträger erteilt werden. Auf der Urschrift anzubringende Vermerke werden in diesem Fall bei dem Nachweis angebracht.
 
-(6) Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache höher als VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 in Papierform erstellt, geführt und übermittelt werden. Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 in Papierform übermittelt werden. Die für die Handhabung von Verschlusssachen geltenden Geheimschutzvorschriften bleiben unberührt.
+(6) Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache höher als VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 in Papierform erstellt, geführt und übermittelt werden. Akten, in denen Dokumente und Aktenteile enthalten sind, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache höher als VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis einschließlich 31. Dezember 2035 in Papierform erstellt, geführt und übermittelt werden, wenn eine teilweise elektronische Aktenführung nur mit unverhältnismäßigem Aufwand möglich wäre. Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 in Papierform übermittelt werden. Die für die Handhabung von Verschlusssachen geltenden Geheimschutzvorschriften bleiben unberührt.
 
 (7) Die Bundesregierung kann durch Rechtsverordnung mit Zustimmung des Bundesrates die für die Übermittlung elektronischer Akten zwischen Behörden und Gerichten geltenden Standards bestimmen.
 
@@ -440,6 +441,18 @@ Jeder Beschluss hat eine Belehrung über das statthafte Rechtsmittel, den Einspr
 
 (3) Ein Beschluss, der die Genehmigung eines Rechtsgeschäfts zum Gegenstand hat, ist auch demjenigen, für den das Rechtsgeschäft genehmigt wird, bekannt zu geben.
 
+### § 41a — Elektronische Bekanntgabe; Übermittlung; Verordnungsermächtigungen
+
+(1) Einem Notar ist ein Beschluss, der die Genehmigung eines Rechtsgeschäfts zum Gegenstand hat, als gerichtliches elektronisches Dokument bekanntzugeben. Das qualifizierte Zertifikat, das einer bei der Erstellung des Dokuments verwendeten Signatur zugrunde liegt, oder ein zugehöriges qualifiziertes Attributzertifikat muss das Gericht erkennen lassen.
+
+(2) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates
+
+1. Einzelheiten der Datenübermittlung und Datenspeicherung zu regeln sowie Dateiformate und Anforderungen an die Barrierefreiheit für die zu übermittelnden gerichtlichen elektronischen Dokumente festzulegen,
+
+2. zu bestimmen, dass Gerichte neben dem gerichtlichen elektronischen Dokument bestimmte Angaben in strukturierter maschinenlesbarer Form übermitteln müssen, und
+
+3. Regelungen für den Fall des Auftretens technischer Störungen anzuordnen.
+
 ### § 42 — Berichtigung des Beschlusses
 
 (1) Schreibfehler, Rechenfehler und ähnliche offenbare Unrichtigkeiten im Beschluss sind jederzeit vom Gericht auch von Amts wegen zu berichtigen.
@@ -462,6 +475,8 @@ Jeder Beschluss hat eine Belehrung über das statthafte Rechtsmittel, den Einspr
 
 2. das Gericht den Anspruch dieses Beteiligten auf rechtliches Gehör in entscheidungserheblicher Weise verletzt hat.
 
+Gegen eine der Endentscheidung vorausgehende Entscheidung findet die Rüge nicht statt.
+
 (2) Die Rüge ist innerhalb von zwei Wochen nach Kenntnis von der Verletzung des rechtlichen Gehörs zu erheben; der Zeitpunkt der Kenntniserlangung ist glaubhaft zu machen. Nach Ablauf eines Jahres seit der Bekanntgabe der angegriffenen Entscheidung an diesen Beteiligten kann die Rüge nicht mehr erhoben werden. Die Rüge ist schriftlich oder zur Niederschrift bei dem Gericht zu erheben, dessen Entscheidung angegriffen wird. Die Rüge muss die angegriffene Entscheidung bezeichnen und das Vorliegen der in Absatz 1 Satz 1 Nr. 2 genannten Voraussetzungen darlegen.
 
 (3) Den übrigen Beteiligten ist, soweit erforderlich, Gelegenheit zur Stellungnahme zu geben.
@@ -476,7 +491,9 @@ Die Rechtskraft eines Beschlusses tritt nicht ein, bevor die Frist für die Einl
 
 ### § 46 — Rechtskraftzeugnis
 
-Das Zeugnis über die Rechtskraft eines Beschlusses ist auf Grund der Verfahrensakten von der Geschäftsstelle des Gerichts des ersten Rechtszugs zu erteilen. Solange das Verfahren in einem höheren Rechtszug anhängig ist, erteilt die Geschäftsstelle des Gerichts dieses Rechtszugs das Zeugnis. In Ehe- und Abstammungssachen wird den Beteiligten von Amts wegen ein Rechtskraftzeugnis auf einer Ausfertigung ohne Begründung erteilt. Die Entscheidung der Geschäftsstelle ist mit der Erinnerung in entsprechender Anwendung des § 573 der Zivilprozessordnung anfechtbar.
+(1) Das Zeugnis über die Rechtskraft eines Beschlusses ist auf Grund der Verfahrensakten von der Geschäftsstelle des Gerichts des ersten Rechtszugs zu erteilen. Solange das Verfahren in einem höheren Rechtszug anhängig ist, erteilt die Geschäftsstelle des Gerichts dieses Rechtszugs das Zeugnis. In Ehe- und in Abstammungssachen wird den Beteiligten von Amts wegen ein Rechtskraftzeugnis auf einer Ausfertigung ohne Begründung erteilt. Die Entscheidung der Geschäftsstelle ist mit der Erinnerung in entsprechender Anwendung des § 573 der Zivilprozessordnung anfechtbar.
+
+(2) Einem Notar muss das Zeugnis über die Rechtskraft eines Beschlusses, der die Genehmigung eines Rechtsgeschäfts zum Gegenstand hat, als gerichtliches elektronisches Dokument erteilt werden. § 41a Absatz 1 Satz 2 gilt entsprechend. Die Ermächtigung nach § 41a Absatz 2 gilt entsprechend für das Zeugnis über die Rechtskraft eines Beschlusses nach Satz 1.
 
 ### § 47 — Wirksam bleibende Rechtsgeschäfte
 
@@ -572,6 +589,8 @@ Entscheidungen in Verfahren der einstweiligen Anordnung in Familiensachen sind n
 
 5. in einer Ehewohnungssache über einen Antrag auf Zuweisung der Wohnung
 
+entschieden hat.
+
 ## Unterabschnitt 1: Beschwerde
 
 ### § 58 — Statthaftigkeit der Beschwerde
@@ -603,6 +622,8 @@ Ein Kind, für das die elterliche Sorge besteht, oder ein unter Vormundschaft st
 1. die Rechtssache grundsätzliche Bedeutung hat oder die Fortbildung des Rechts oder die Sicherung einer einheitlichen Rechtsprechung eine Entscheidung des Beschwerdegerichts erfordert und
 
 2. der Beteiligte durch den Beschluss mit nicht mehr als 1 000 Euro beschwert ist.
+
+Das Beschwerdegericht ist an die Zulassung gebunden.
 
 ### § 62 — Statthaftigkeit der Beschwerde nach Erledigung der Hauptsache
 
@@ -700,6 +721,8 @@ Ein Beteiligter kann sich der Beschwerde anschließen, selbst wenn er auf die Be
 
 2. die Fortbildung des Rechts oder die Sicherung einer einheitlichen Rechtsprechung eine Entscheidung des Rechtsbeschwerdegerichts erfordert.
 
+Das Rechtsbeschwerdegericht ist an die Zulassung gebunden.
+
 (3) Die Rechtsbeschwerde gegen einen Beschluss des Beschwerdegerichts ist ohne Zulassung statthaft in
 
 1. Betreuungssachen zur Bestellung eines Betreuers, zur Aufhebung einer Betreuung, zur Anordnung oder Aufhebung eines Einwilligungsvorbehalts,
@@ -707,6 +730,8 @@ Ein Beteiligter kann sich der Beschwerde anschließen, selbst wenn er auf die Be
 2. Unterbringungssachen und Verfahren nach § 151 Nr. 6 und 7 sowie
 
 3. Freiheitsentziehungssachen.
+
+In den Fällen des Satzes 1 Nr. 2 und 3 gilt dies nur, wenn sich die Rechtsbeschwerde gegen den Beschluss richtet, der die Unterbringungsmaßnahme oder die Freiheitsentziehung anordnet. In den Fällen des Satzes 1 Nummer 3 ist die Rechtsbeschwerde abweichend von Satz 2 auch dann ohne Zulassung statthaft, wenn sie sich gegen den eine freiheitsentziehende Maßnahme ablehnenden oder zurückweisenden Beschluss in den in § 417 Absatz 2 Satz 2 Nummer 5 genannten Verfahren richtet.
 
 (4) Gegen einen Beschluss im Verfahren über die Anordnung, Abänderung oder Aufhebung einer einstweiligen Anordnung oder eines Arrests findet die Rechtsbeschwerde nicht statt.
 
@@ -718,13 +743,19 @@ Ein Beteiligter kann sich der Beschwerde anschließen, selbst wenn er auf die Be
 
 2. die Erklärung, dass gegen diesen Beschluss Rechtsbeschwerde eingelegt werde.
 
+Die Rechtsbeschwerdeschrift ist zu unterschreiben. Mit der Rechtsbeschwerdeschrift soll eine Ausfertigung oder beglaubigte Abschrift des angefochtenen Beschlusses vorgelegt werden.
+
 (2) Die Rechtsbeschwerde ist, sofern die Beschwerdeschrift keine Begründung enthält, binnen einer Frist von einem Monat zu begründen. Die Frist beginnt mit der schriftlichen Bekanntgabe des angefochtenen Beschlusses. § 551 Abs. 2 Satz 5 und 6 der Zivilprozessordnung gilt entsprechend.
 
 (3) Die Begründung der Rechtsbeschwerde muss enthalten:
 
 1. die Erklärung, inwieweit der Beschluss angefochten und dessen Aufhebung beantragt werde (Rechtsbeschwerdeanträge);
 
-2. die Angabe der Rechtsbeschwerdegründe, und zwar a)die bestimmte Bezeichnung der Umstände, aus denen sich die Rechtsverletzung ergibt;b)soweit die Rechtsbeschwerde darauf gestützt wird, dass das Gesetz in Bezug auf das Verfahren verletzt sei, die Bezeichnung der Tatsachen, die den Mangel ergeben. die bestimmte Bezeichnung der Umstände, aus denen sich die Rechtsverletzung ergibt; soweit die Rechtsbeschwerde darauf gestützt wird, dass das Gesetz in Bezug auf das Verfahren verletzt sei, die Bezeichnung der Tatsachen, die den Mangel ergeben.
+2. die Angabe der Rechtsbeschwerdegründe, und zwar
+
+a) die bestimmte Bezeichnung der Umstände, aus denen sich die Rechtsverletzung ergibt;
+
+b) soweit die Rechtsbeschwerde darauf gestützt wird, dass das Gesetz in Bezug auf das Verfahren verletzt sei, die Bezeichnung der Tatsachen, die den Mangel ergeben.
 
 (4) Die Rechtsbeschwerde- und die Begründungsschrift sind den anderen Beteiligten bekannt zu geben.
 
@@ -771,6 +802,8 @@ Ein Beteiligter kann sich bis zum Ablauf einer Frist von einem Monat nach der Be
 1. die Beteiligten in die Übergehung der Beschwerdeinstanz einwilligen und
 
 2. das Rechtsbeschwerdegericht die Sprungrechtsbeschwerde zulässt.
+
+Der Antrag auf Zulassung der Sprungrechtsbeschwerde und die Erklärung der Einwilligung gelten als Verzicht auf das Rechtsmittel der Beschwerde.
 
 (2) Die Sprungrechtsbeschwerde ist in der in § 63 bestimmten Frist einzulegen. Für das weitere Verfahren gilt § 566 Abs. 2 bis 8 der Zivilprozessordnung entsprechend.
 
@@ -845,6 +878,24 @@ Ergeht eine Entscheidung über die Kosten, hat das Gericht hierüber in der Ende
 ### § 84 — Rechtsmittelkosten
 
 Das Gericht soll die Kosten eines ohne Erfolg eingelegten Rechtsmittels dem Beteiligten auferlegen, der es eingelegt hat.
+
+### § 84a — Änderung der Kostenentscheidung
+
+(1) Wird die Wertfestsetzung für die Gerichtsgebühren
+
+1. nach § 55 Absatz 3 des Gesetzes über Gerichtskosten in Familiensachen,
+
+2. nach § 79 Absatz 2 des Gerichts- und Notarkostengesetzes,
+
+3. infolge einer Beschwerde gegen die Festsetzung des Verfahrenswerts nach § 59 des Gesetzes über Gerichtskosten in Familiensachen oder
+
+4. infolge einer Beschwerde gegen die Festsetzung des Geschäftswerts nach § 83 des Gerichts- und Notarkostengesetzes
+
+geändert, so kann das Gericht seine getroffene Kostenentscheidung von Amts wegen ändern. Wird die Kostenentscheidung nach Satz 1 geändert, ist auch eine bereits erfolgte Kostenfestsetzung von Amts wegen zu ändern.
+
+(2) Für die Entscheidung nach Absatz 1 Satz 1 gilt § 42 Absatz 2 entsprechend. Vor der Entscheidung sind die Beteiligten zu hören. Die Änderung der Kostenentscheidung ist nur innerhalb von sechs Monaten zulässig, nachdem die Änderung der Wertfestsetzung Rechtskraft erlangt hat. Die Änderung der Kostenentscheidung hat keine Änderung der übrigen Teile des Beschlusses zur Folge.
+
+(3) Entscheidungen nach Absatz 1 Satz 1 sind unanfechtbar. Auf Entscheidungen nach Absatz 1 Satz 2 ist § 85 anzuwenden.
 
 ### § 85 — Kostenfestsetzung
 
@@ -942,6 +993,8 @@ Die §§ 103 bis 107 der Zivilprozessordnung über die Festsetzung des zu erstat
 
 5. die Durchführung eines Vermittlungsverfahrens (§ 165) beantragt wird.
 
+In der Beschwerdeinstanz ist über die einstweilige Einstellung der Vollstreckung vorab zu entscheiden. Der Beschluss ist nicht anfechtbar.
+
 (2) Für die Einstellung oder Beschränkung der Vollstreckung und die Aufhebung von Vollstreckungsmaßregeln gelten § 775 Nr. 1 und 2 und § 776 der Zivilprozessordnung entsprechend.
 
 ### § 94 — Eidesstattliche Versicherung
@@ -964,11 +1017,15 @@ Wird eine herauszugebende Person nicht vorgefunden, kann das Gericht anordnen, d
 
 5. zur Abgabe einer Willenserklärung
 
+die Vorschriften der Zivilprozessordnung über die Zwangsvollstreckung entsprechend anzuwenden.
+
 (2) An die Stelle des Urteils tritt der Beschluss nach den Vorschriften dieses Gesetzes.
 
 (3) Macht der aus einem Titel wegen einer Geldforderung Verpflichtete glaubhaft, dass die Vollstreckung ihm einen nicht zu ersetzenden Nachteil bringen würde, hat das Gericht auf seinen Antrag die Vollstreckung vor Eintritt der Rechtskraft in der Entscheidung auszuschließen. In den Fällen des § 707 Abs. 1 und des § 719 Abs. 1 der Zivilprozessordnung kann die Vollstreckung nur unter derselben Voraussetzung eingestellt werden.
 
 (4) Ist die Verpflichtung zur Herausgabe oder Vorlage einer Sache oder zur Vornahme einer vertretbaren Handlung zu vollstrecken, so kann das Gericht durch Beschluss neben oder anstelle einer Maßnahme nach den §§ 883, 885 bis 887 der Zivilprozessordnung die in § 888 der Zivilprozessordnung vorgesehenen Maßnahmen anordnen, soweit ein Gesetz nicht etwas anderes bestimmt.
+
+(5) Die §§ 752a und 753a der Zivilprozessordnung sind mit der Maßgabe anzuwenden, dass an die Stelle der in § 79 Absatz 2 Satz 1 und 2 Nummer 3 und 4 der Zivilprozessordnung Genannten die in § 10 Absatz 2 Satz 1 und 2 Nummer 3 Genannten treten.
 
 ### § 96 — Vollstreckung in Verfahren nach dem Gewaltschutzgesetz und in Ehewohnungssachen
 
@@ -1015,6 +1072,8 @@ Wird eine herauszugebende Person nicht vorgefunden, kann das Gericht anordnen, d
 1. Deutscher ist oder
 
 2. seinen gewöhnlichen Aufenthalt im Inland hat.
+
+Die deutschen Gerichte sind ferner zuständig, soweit das Kind der Fürsorge durch ein deutsches Gericht bedarf.
 
 (2) Sind für die Anordnung einer Vormundschaft sowohl die deutschen Gerichte als auch die Gerichte eines anderen Staates zuständig und ist die Vormundschaft in dem anderen Staat anhängig, kann die Anordnung der Vormundschaft im Inland unterbleiben, wenn dies im Interesse des Mündels liegt.
 
@@ -1070,6 +1129,8 @@ Die deutschen Gerichte sind zuständig, wenn
 
 2. seinen gewöhnlichen Aufenthalt im Inland hat.
 
+Die deutschen Gerichte sind ferner zuständig, soweit der Betroffene oder der volljährige Pflegling der Fürsorge durch ein deutsches Gericht bedarf.
+
 (2) § 99 Abs. 2 und 3 gilt entsprechend.
 
 (3) Die Absätze 1 und 2 sind in Verfahren nach § 312 Nummer 4 nicht anzuwenden.
@@ -1118,6 +1179,8 @@ Die Zuständigkeiten in diesem Unterabschnitt sind nicht ausschließlich.
 
 2. bei Fehlen einer Zuständigkeit nach Nummer 1 das Interesse an der Feststellung bekannt wird oder das Bedürfnis der Fürsorge besteht.
 
+Diese Zuständigkeiten sind ausschließlich.
+
 ### § 109 — Anerkennungshindernisse
 
 (1) Die Anerkennung einer ausländischen Entscheidung ist ausgeschlossen,
@@ -1145,6 +1208,8 @@ Die Zuständigkeiten in diesem Unterabschnitt sind nicht ausschließlich.
 4. Entscheidungen nach § 6 Satz 2 des Lebenspartnerschaftsgesetzes in Verbindung mit den §§ 1382 und 1383 des Bürgerlichen Gesetzbuchs oder
 
 5. Entscheidungen nach § 7 Satz 2 des Lebenspartnerschaftsgesetzes in Verbindung mit den §§ 1426, 1430 und 1452 des Bürgerlichen Gesetzbuchs
+
+betrifft, ist auch dann ausgeschlossen, wenn die Gegenseitigkeit nicht verbürgt ist.
 
 (5) Eine Überprüfung der Gesetzmäßigkeit der ausländischen Entscheidung findet nicht statt.
 
@@ -1196,7 +1261,7 @@ Familienstreitsachen sind folgende Familiensachen:
 
 ### § 113 — Anwendung von Vorschriften der Zivilprozessordnung
 
-(1) In Ehesachen und Familienstreitsachen sind die §§ 2 bis 22, 23 bis 37, 40 bis 45, 46 Satz 1 und 2 sowie die §§ 47 und 48 sowie 76 bis 96 nicht anzuwenden. Es gelten die Allgemeinen Vorschriften der Zivilprozessordnung und die Vorschriften der Zivilprozessordnung über das Verfahren vor den Landgerichten entsprechend.
+(1) In Ehesachen und Familienstreitsachen sind die §§ 2 bis 22, 23 bis 37, 40 bis 45, 46 Absatz 1 Satz 1 und 2 und Absatz 2 sowie die §§ 47 und 48 sowie 76 bis 96 nicht anzuwenden. Es gelten die Allgemeinen Vorschriften der Zivilprozessordnung und die Vorschriften der Zivilprozessordnung über das Verfahren vor den Landgerichten entsprechend.
 
 (2) In Familienstreitsachen gelten die Vorschriften der Zivilprozessordnung über den Urkunden- und Wechselprozess und über das Mahnverfahren entsprechend.
 
@@ -1219,6 +1284,8 @@ Familienstreitsachen sind folgende Familiensachen:
 7. die Folgen der unterbliebenen oder verweigerten Erklärung über die Echtheit von Urkunden,
 
 8. den Verzicht auf die Beeidigung des Gegners sowie von Zeugen oder Sachverständigen
+
+nicht anzuwenden.
 
 (5) Bei der Anwendung der Zivilprozessordnung tritt an die Stelle der Bezeichnung
 
@@ -1446,6 +1513,8 @@ Das Gericht kann anordnen, dass die Ehegatten einzeln oder gemeinsam an einem ko
 
 4. Güterrechtssachen,
 
+wenn eine Entscheidung für den Fall der Scheidung zu treffen ist und die Familiensache spätestens zwei Wochen vor der mündlichen Verhandlung im ersten Rechtszug in der Scheidungssache von einem Ehegatten anhängig gemacht wird. Für den Versorgungsausgleich ist in den Fällen der §§ 6 bis 19 und 28 des Versorgungsausgleichsgesetzes kein Antrag notwendig.
+
 (3) Folgesachen sind auch Kindschaftssachen, die die Übertragung oder Entziehung der elterlichen Sorge, das Umgangsrecht oder die Herausgabe eines gemeinschaftlichen Kindes der Ehegatten oder das Umgangsrecht eines Ehegatten mit dem Kind des anderen Ehegatten betreffen, wenn ein Ehegatte vor Schluss der mündlichen Verhandlung im ersten Rechtszug in der Scheidungssache die Einbeziehung in den Verbund beantragt, es sei denn, das Gericht hält die Einbeziehung aus Gründen des Kindeswohls nicht für sachgerecht.
 
 (4) Im Fall der Verweisung oder Abgabe werden Verfahren, die die Voraussetzungen des Absatzes 2 oder des Absatzes 3 erfüllen, mit Anhängigkeit bei dem Gericht der Scheidungssache zu Folgesachen.
@@ -1568,6 +1637,8 @@ Kindschaftssachen sind die dem Familiengericht zugewiesenen Verfahren, die
 
 8. die Aufgaben nach dem Jugendgerichtsgesetz
 
+betreffen.
+
 ### § 152 — Örtliche Zuständigkeit
 
 (1) Während der Anhängigkeit einer Ehesache ist unter den deutschen Gerichten das Gericht, bei dem die Ehesache im ersten Rechtszug anhängig ist oder war, ausschließlich zuständig für Kindschaftssachen, sofern sie gemeinschaftliche Kinder der Ehegatten betreffen.
@@ -1664,6 +1735,8 @@ Das nach § 152 Abs. 2 zuständige Gericht kann ein Verfahren an das Gericht des
 
 4. eine wesentliche Beschränkung des Umgangsrechts in Betracht kommt.
 
+Sieht das Gericht in den genannten Fällen von der Bestellung eines Verfahrensbeistands ab, ist dies in der Endentscheidung zu begründen.
+
 (4) Die Bestellung endet mit der Aufhebung der Bestellung, mit Rechtskraft der das Verfahren abschließenden Entscheidung oder mit dem sonstigen Abschluss des Verfahrens. Das Gericht hebt die Bestellung auf, wenn
 
 1. der Verfahrensbeistand dies beantragt und einer Entlassung keine erheblichen Gründe entgegenstehen oder
@@ -1685,6 +1758,8 @@ Das nach § 152 Abs. 2 zuständige Gericht kann ein Verfahren an das Gericht des
 1. Gespräche mit den Eltern und weiteren Bezugspersonen des Kindes führen, soweit dies erforderlich ist, und
 
 2. in geeigneten Fällen am Zustandekommen einer einvernehmlichen Regelung über den Verfahrensgegenstand mitwirken.
+
+Endet das Verfahren durch Endentscheidung, soll der Verfahrensbeistand den gerichtlichen Beschluss mit dem Kind erörtern.
 
 (2) Ist es zur Verständigung mit dem Kind, seinen Eltern oder weiteren Bezugspersonen erforderlich, so gestattet das Gericht dem Verfahrensbeistand die Hinzuziehung eines Dolmetschers oder Übersetzers oder eines anderen geeigneten Sprachmittlers, insbesondere eines Gebärdensprachendolmetschers. Die Gestattung soll zum frühestmöglichen Zeitpunkt erfolgen. Sie ergeht durch nicht selbständig anfechtbaren Beschluss.
 
@@ -1713,6 +1788,8 @@ Das nach § 152 Abs. 2 zuständige Gericht kann ein Verfahren an das Gericht des
 3. die Neigungen, Bindungen und der Wille des Kindes für die Entscheidung nicht von Bedeutung sind und eine persönliche Anhörung auch nicht aus anderen Gründen angezeigt ist oder
 
 4. das Verfahren ausschließlich das Vermögen des Kindes betrifft und eine persönliche Anhörung nach der Art der Angelegenheit nicht angezeigt ist.
+
+Satz 1 Nummer 3 ist in Verfahren nach den §§ 1666 und 1666a des Bürgerlichen Gesetzbuchs, die die Person des Kindes betreffen, nicht anzuwenden. Das Gericht hat sich in diesen Verfahren einen persönlichen Eindruck von dem Kind auch dann zu verschaffen, wenn das Kind offensichtlich nicht in der Lage ist, seine Neigungen und seinen Willen kundzutun.
 
 (3) Sieht das Gericht davon ab, das Kind persönlich anzuhören oder sich einen persönlichen Eindruck von dem Kind zu verschaffen, ist dies in der Endentscheidung zu begründen. Unterbleibt eine Anhörung oder die Verschaffung eines persönlichen Eindrucks allein wegen Gefahr im Verzug, ist sie unverzüglich nachzuholen.
 
@@ -2002,6 +2079,8 @@ Hat ein Antrag auf Anfechtung der Vaterschaft Erfolg, tragen die Beteiligten, mi
 
 3. zwei Jahre, wenn das Kind bei Eintritt der Rechtskraft des Beschlusses das sechste Lebensjahr noch nicht vollendet hatte.
 
+Wurde ein Restitutionsantrag nach Absatz 1 rechtskräftig als unzulässig verworfen oder hat das Familiengericht auf Grund eines Restitutionsantrags nach Absatz 1 den Antrag auf Anfechtung der Vaterschaft nach § 1600 Absatz 2 oder 3 des Bürgerlichen Gesetzbuchs erneut abgewiesen, gelten die Sätze 1 bis 3 entsprechend.
+
 (3) § 185 Absatz 3 und 4 ist anzuwenden.
 
 ## Abschnitt 5: Verfahren in Adoptionssachen
@@ -2017,6 +2096,8 @@ Adoptionssachen sind Verfahren, die
 3. die Aufhebung des Annahmeverhältnisses oder
 
 4. die Befreiung vom Eheverbot des § 1308 Abs. 1 des Bürgerlichen Gesetzbuchs
+
+betreffen.
 
 ### § 187 — Örtliche Zuständigkeit
 
@@ -2038,11 +2119,21 @@ Adoptionssachen sind Verfahren, die
 
 (1) Zu beteiligen sind
 
-1. in Verfahren nach § 186 Nr. 1 a)der Annehmende und der Anzunehmende,b)die Eltern des Anzunehmenden, wenn dieser entweder minderjährig ist und ein Fall des § 1747 Abs. 2 Satz 2 oder Abs. 4 des Bürgerlichen Gesetzbuchs nicht vorliegt oder im Fall des § 1772 des Bürgerlichen Gesetzbuchs,c)der Ehegatte oder Lebenspartner des Annehmenden und der Ehegatte oder Lebenspartner des Anzunehmenden, sofern nicht ein Fall des § 1749 Absatz 2 des Bürgerlichen Gesetzbuchs vorliegt; der Annehmende und der Anzunehmende, die Eltern des Anzunehmenden, wenn dieser entweder minderjährig ist und ein Fall des § 1747 Abs. 2 Satz 2 oder Abs. 4 des Bürgerlichen Gesetzbuchs nicht vorliegt oder im Fall des § 1772 des Bürgerlichen Gesetzbuchs, der Ehegatte oder Lebenspartner des Annehmenden und der Ehegatte oder Lebenspartner des Anzunehmenden, sofern nicht ein Fall des § 1749 Absatz 2 des Bürgerlichen Gesetzbuchs vorliegt;
+1. in Verfahren nach § 186 Nr. 1
+
+a) der Annehmende und der Anzunehmende,
+
+b) die Eltern des Anzunehmenden, wenn dieser entweder minderjährig ist und ein Fall des § 1747 Abs. 2 Satz 2 oder Abs. 4 des Bürgerlichen Gesetzbuchs nicht vorliegt oder im Fall des § 1772 des Bürgerlichen Gesetzbuchs,
+
+c) der Ehegatte oder Lebenspartner des Annehmenden und der Ehegatte oder Lebenspartner des Anzunehmenden, sofern nicht ein Fall des § 1749 Absatz 2 des Bürgerlichen Gesetzbuchs vorliegt;
 
 2. in Verfahren nach § 186 Nr. 2 derjenige, dessen Einwilligung ersetzt werden soll;
 
-3. in Verfahren nach § 186 Nr. 3 a)der Annehmende und der Angenommene,b)die leiblichen Eltern des minderjährigen Angenommenen; der Annehmende und der Angenommene, die leiblichen Eltern des minderjährigen Angenommenen;
+3. in Verfahren nach § 186 Nr. 3
+
+a) der Annehmende und der Angenommene,
+
+b) die leiblichen Eltern des minderjährigen Angenommenen;
 
 4. in Verfahren nach § 186 Nr. 4 die Verlobten.
 
@@ -2180,6 +2271,8 @@ Wird eine Ehesache rechtshängig, während eine Ehewohnungs- oder Haushaltssache
 
 4. bestimmte Belege vorzulegen
 
+und ihm hierzu eine angemessene Frist setzen.
+
 (2) Umstände, die erst nach Ablauf einer Frist nach Absatz 1 vorgebracht werden, können nur berücksichtigt werden, wenn dadurch nach der freien Überzeugung des Gerichts die Erledigung des Verfahrens nicht verzögert wird oder wenn der Ehegatte die Verspätung genügend entschuldigt.
 
 (3) Kommt ein Ehegatte einer Auflage nach Absatz 1 nicht nach oder sind nach Absatz 2 Umstände nicht zu berücksichtigen, ist das Gericht insoweit zur weiteren Aufklärung des Sachverhalts nicht verpflichtet.
@@ -2230,7 +2323,7 @@ In Verfahren nach § 2 des Gewaltschutzgesetzes ist das Jugendamt auf seinen Ant
 
 (1) Auf Antrag kann das Gericht durch einstweilige Anordnung eine vorläufige Regelung nach § 1 oder § 2 des Gewaltschutzgesetzes treffen. Ein dringendes Bedürfnis für ein sofortiges Tätigwerden liegt in der Regel vor, wenn eine Tat nach § 1 des Gewaltschutzgesetzes begangen wurde oder auf Grund konkreter Umstände mit einer Begehung zu rechnen ist.
 
-(2) Der Beschluss nach Absatz 1 ist von Amts wegen zuzustellen. Die Geschäftsstelle beauftragt den Gerichtsvollzieher mit der Zustellung. Der Antrag auf Erlass der einstweiligen Anordnung gilt im Fall des Erlasses ohne mündliche Erörterung zugleich als Auftrag zur Vollstreckung; auf Verlangen des Antragstellers darf die Zustellung nicht vor der Vollstreckung erfolgen.
+(2) Der Beschluss nach Absatz 1 ist von Amts wegen zuzustellen. Die Geschäftsstelle beauftragt den Gerichtsvollzieher mit der Zustellung. Ist diese Art der Zustellung nicht erforderlich oder verspricht sie keinen Erfolg, kann das Gericht die Beauftragung der Zustellung entsprechend den §§ 168 und 172 bis 183 der Zivilprozessordnung anordnen. Der Antrag auf Erlass der einstweiligen Anordnung gilt im Fall des Erlasses ohne mündliche Erörterung zugleich als Auftrag zur Vollstreckung; auf Verlangen des Antragstellers darf die Zustellung nicht vor der Vollstreckung erfolgen.
 
 ### § 214a — Bestätigung des Vergleichs
 
@@ -2390,7 +2483,13 @@ In Versorgungsausgleichssachen gilt § 61 nur für die Anfechtung einer Kostenen
 
 2. die durch Ehe begründete gesetzliche Unterhaltspflicht oder
 
-3. die Ansprüche nach a)§ 1305 Absatz 1 des Bürgerlichen Gesetzbuchs oderb)§ 1615l oder § 1615m des Bürgerlichen Gesetzbuchs § 1305 Absatz 1 des Bürgerlichen Gesetzbuchs oder § 1615l oder § 1615m des Bürgerlichen Gesetzbuchs
+3. die Ansprüche nach
+
+a) § 1305 Absatz 1 des Bürgerlichen Gesetzbuchs oder
+
+b) § 1615l oder § 1615m des Bürgerlichen Gesetzbuchs
+
+betreffen.
 
 (2) Unterhaltssachen sind auch Verfahren nach § 3 Abs. 2 Satz 3 des Bundeskindergeldgesetzes und § 64 Abs. 2 Satz 3 des Einkommensteuergesetzes. Die §§ 235 bis 245 sind nicht anzuwenden.
 
@@ -2576,7 +2675,7 @@ Wenn der Verpflichtete dem Kind nach Vollendung des 18. Lebensjahres Unterhalt z
 
 11. eine Erklärung darüber, ob der Anspruch aus eigenem, aus übergegangenem oder rückabgetretenem Recht geltend gemacht wird;
 
-12. die Erklärung, dass Unterhalt nicht für Zeiträume verlangt wird, für die das Kind Hilfe nach dem Zwölften Buch Sozialgesetzbuch, Bürgergeld nach § 19 Absatz 1 Satz 2 des Zweiten Buches Sozialgesetzbuch, Hilfe zur Erziehung oder Eingliederungshilfe nach dem Achten Buch Sozialgesetzbuch, Leistungen nach dem Unterhaltsvorschussgesetz oder Unterhalt nach § 1607 Abs. 2 oder Abs. 3 des Bürgerlichen Gesetzbuchs erhalten hat, oder, soweit Unterhalt aus übergegangenem Recht oder nach § 94 Abs. 4 Satz 2 des Zwölften Buches Sozialgesetzbuch, § 33 Abs. 2 Satz 4 des Zweiten Buches Sozialgesetzbuch oder § 7 Abs. 4 Satz 1 des Unterhaltsvorschussgesetzes verlangt wird, die Erklärung, dass der beantragte Unterhalt die Leistung an oder für das Kind nicht übersteigt;
+12. die Erklärung, dass Unterhalt nicht für Zeiträume verlangt wird, für die das Kind Hilfe nach dem Zwölften Buch Sozialgesetzbuch, Grundsicherungsgeld nach § 19 Absatz 1 Satz 2 des Zweiten Buches Sozialgesetzbuch, Hilfe zur Erziehung oder Eingliederungshilfe nach dem Achten Buch Sozialgesetzbuch, Leistungen nach dem Unterhaltsvorschussgesetz oder Unterhalt nach § 1607 Abs. 2 oder Abs. 3 des Bürgerlichen Gesetzbuchs erhalten hat, oder, soweit Unterhalt aus übergegangenem Recht oder nach § 94 Abs. 4 Satz 2 des Zwölften Buches Sozialgesetzbuch, § 33 Abs. 2 Satz 4 des Zweiten Buches Sozialgesetzbuch oder § 7 Abs. 4 Satz 1 des Unterhaltsvorschussgesetzes verlangt wird, die Erklärung, dass der beantragte Unterhalt die Leistung an oder für das Kind nicht übersteigt;
 
 13. die Erklärung, dass die Festsetzung im vereinfachten Verfahren nicht nach § 249 Abs. 2 ausgeschlossen ist.
 
@@ -2588,13 +2687,21 @@ Wenn der Verpflichtete dem Kind nach Vollendung des 18. Lebensjahres Unterhalt z
 
 (1) Erscheint nach dem Vorbringen des Antragstellers das vereinfachte Verfahren zulässig, verfügt das Gericht die Zustellung des Antrags oder einer Mitteilung über seinen Inhalt an den Antragsgegner. Zugleich weist es ihn darauf hin,
 
-1. ab welchem Zeitpunkt und in welcher Höhe der Unterhalt festgesetzt werden kann; hierbei sind zu bezeichnen: a)die Zeiträume nach dem Alter des Kindes, für das die Festsetzung des Unterhalts nach dem Mindestunterhalt der ersten, zweiten und dritten Altersstufe in Betracht kommt;b)im Fall des § 1612a des Bürgerlichen Gesetzbuchs auch der Prozentsatz des jeweiligen Mindestunterhalts;c)die nach § 1612b oder § 1612c des Bürgerlichen Gesetzbuchs zu berücksichtigenden Leistungen; die Zeiträume nach dem Alter des Kindes, für das die Festsetzung des Unterhalts nach dem Mindestunterhalt der ersten, zweiten und dritten Altersstufe in Betracht kommt; im Fall des § 1612a des Bürgerlichen Gesetzbuchs auch der Prozentsatz des jeweiligen Mindestunterhalts; die nach § 1612b oder § 1612c des Bürgerlichen Gesetzbuchs zu berücksichtigenden Leistungen;
+1. ab welchem Zeitpunkt und in welcher Höhe der Unterhalt festgesetzt werden kann; hierbei sind zu bezeichnen:
+
+a) die Zeiträume nach dem Alter des Kindes, für das die Festsetzung des Unterhalts nach dem Mindestunterhalt der ersten, zweiten und dritten Altersstufe in Betracht kommt;
+
+b) im Fall des § 1612a des Bürgerlichen Gesetzbuchs auch der Prozentsatz des jeweiligen Mindestunterhalts;
+
+c) die nach § 1612b oder § 1612c des Bürgerlichen Gesetzbuchs zu berücksichtigenden Leistungen;
 
 2. dass das Gericht nicht geprüft hat, ob der verlangte Unterhalt das im Antrag angegebene Kindeseinkommen berücksichtigt;
 
 3. dass über den Unterhalt ein Festsetzungsbeschluss ergehen kann, aus dem der Antragsteller die Zwangsvollstreckung betreiben kann, wenn er nicht innerhalb eines Monats Einwendungen erhebt;
 
 4. welche Einwendungen nach § 252 erhoben werden können, insbesondere, dass der Einwand eingeschränkter oder fehlender Leistungsfähigkeit nur erhoben werden kann, wenn die Auskunft nach § 252 Absatz 4 erteilt wird und Belege über die Einkünfte beigefügt werden.
+
+Ist der Antrag im Ausland zuzustellen, bestimmt das Gericht die Frist nach Satz 2 Nummer 3.
 
 (2) § 167 der Zivilprozessordnung gilt entsprechend.
 
@@ -2704,6 +2811,8 @@ Wird in einem Verfahren über eine güterrechtliche Ausgleichsforderung ein Antr
 
 5. aus dem Umgangsrecht herrührende Ansprüche
 
+betreffen, sofern nicht die Zuständigkeit der Arbeitsgerichte gegeben ist oder das Verfahren eines der in § 348 Abs. 1 Satz 2 Nr. 2 Buchstabe a bis k der Zivilprozessordnung genannten Sachgebiete, das Wohnungseigentumsrecht oder das Erbrecht betrifft und sofern es sich nicht bereits nach anderen Vorschriften um eine Familiensache handelt.
+
 (2) Sonstige Familiensachen sind auch Verfahren über einen Antrag nach § 1357 Abs. 2 Satz 1 des Bürgerlichen Gesetzbuchs.
 
 ### § 267 — Örtliche Zuständigkeit
@@ -2753,6 +2862,8 @@ Wird eine Ehesache rechtshängig, während eine sonstige Familiensache bei einem
 2. Ansprüche aus der Lebenspartnerschaft,
 
 3. Ansprüche zwischen Personen, die miteinander eine Lebenspartnerschaft führen oder geführt haben, oder zwischen einer solchen Person und einem Elternteil im Zusammenhang mit der Trennung oder Aufhebung der Lebenspartnerschaft,
+
+sofern nicht die Zuständigkeit der Arbeitsgerichte gegeben ist oder das Verfahren eines der in § 348 Abs. 1 Satz 2 Nr. 2 Buchstabe a bis k der Zivilprozessordnung genannten Sachgebiete, das Wohnungseigentumsrecht oder das Erbrecht betrifft und sofern es sich nicht bereits nach anderen Vorschriften um eine Lebenspartnerschaftssache handelt.
 
 (3) Sonstige Lebenspartnerschaftssachen sind auch Verfahren über einen Antrag nach § 8 Abs. 2 des Lebenspartnerschaftsgesetzes in Verbindung mit § 1357 Abs. 2 Satz 1 des Bürgerlichen Gesetzbuchs.
 
@@ -2809,6 +2920,8 @@ Als wichtiger Grund für eine Abgabe im Sinne des § 4 Satz 1 ist es in der Rege
 1. die Bestellung eines Betreuers oder die Anordnung eines Einwilligungsvorbehalts,
 
 2. Umfang, Inhalt oder Bestand von Entscheidungen der in Nummer 1 genannten Art
+
+hinzuzuziehen.
 
 (4) Beteiligt werden können
 
@@ -2970,6 +3083,8 @@ Als wichtiger Grund für eine Abgabe im Sinne des § 4 Satz 1 ist es in der Rege
 
 2. der Geschäftsstelle zum Zweck der Bekanntgabe nach Nummer 1 übergeben werden.
 
+Der Zeitpunkt der sofortigen Wirksamkeit ist auf dem Beschluss zu vermerken.
+
 (3) Ein Beschluss, der die Genehmigung nach § 1829 Absatz 2 des Bürgerlichen Gesetzbuchs zum Gegenstand hat, wird erst zwei Wochen nach Bekanntgabe an den Betreuer oder Bevollmächtigten sowie an den Verfahrenspfleger wirksam.
 
 ### § 288 — Bekanntgabe
@@ -3042,6 +3157,8 @@ Der Betroffene kann verlangen, dass die Auswahl der Person, der ein Verein oder 
 
 2. die beabsichtigte Erweiterung nach Absatz 1 nicht wesentlich ist.
 
+Eine wesentliche Erweiterung des Aufgabenkreises des Betreuers liegt insbesondere vor, wenn erstmals ganz oder teilweise die Personensorge oder eine der in § 1815 Absatz 2 oder in den §§ 1829 bis 1832 des Bürgerlichen Gesetzbuchs genannten Aufgaben einbezogen wird.
+
 (3) Unbeschadet des Absatzes 2 kann das Gericht von der Einholung eines Gutachtens oder eines ärztlichen Zeugnisses absehen, wenn der Aufgabenkreis des Betreuers nicht aufgrund einer Änderung des Krankheits- oder Behinderungsbildes des Betroffenen, sondern aufgrund der Änderung seiner Lebensumstände oder einer unzureichenden Wirkung anderer Hilfen erweitert werden soll.
 
 (4) Ist mit der Bestellung eines weiteren Betreuers nach § 1817 des Bürgerlichen Gesetzbuchs eine Erweiterung des Aufgabenkreises verbunden, gelten die Absätze 1 bis 3 entsprechend.
@@ -3112,6 +3229,8 @@ Das Gericht hat den Betroffenen vor einer Entscheidung nach § 1833 Absatz 3, §
 
 4. der Betroffene persönlich angehört worden ist.
 
+Eine Anhörung des Betroffenen im Wege der Rechtshilfe ist abweichend von § 278 Abs. 3 zulässig.
+
 (2) Das Gericht kann durch einstweilige Anordnung einen Betreuer entlassen, wenn dringende Gründe für die Annahme bestehen, dass die Voraussetzungen für die Entlassung vorliegen und ein dringendes Bedürfnis für ein sofortiges Tätigwerden besteht.
 
 ### § 301 — Einstweilige Anordnung bei gesteigerter Dringlichkeit
@@ -3132,11 +3251,15 @@ Eine einstweilige Anordnung tritt, sofern das Gericht keinen früheren Zeitpunkt
 
 2. Umfang, Inhalt oder Bestand einer in Nummer 1 genannten Maßnahme
 
+zu.
+
 (2) Das Recht der Beschwerde gegen eine von Amts wegen ergangene Entscheidung steht im Interesse des Betroffenen
 
 1. dessen Ehegatten oder Lebenspartner, wenn die Ehegatten oder Lebenspartner nicht dauernd getrennt leben, sowie den Eltern, Großeltern, Pflegeeltern, Abkömmlingen und Geschwistern des Betroffenen sowie
 
 2. einer Person seines Vertrauens
+
+zu, wenn sie im ersten Rechtszug beteiligt worden sind.
 
 (3) Das Recht der Beschwerde steht dem Verfahrenspfleger zu.
 
@@ -3174,6 +3297,8 @@ In Betreuungssachen kann das Gericht die Auslagen des Betroffenen, soweit sie zu
 
 3. der Betroffene nach dem unmittelbaren Eindruck des Gerichts offensichtlich nicht in der Lage ist, den Inhalt der Unterrichtung zu verstehen.
 
+Sobald die Gründe nach Satz 2 entfallen, ist die Unterrichtung nachzuholen.
+
 (4) Der Inhalt der Mitteilung, die Art und Weise ihrer Übermittlung, ihr Empfänger, die Unterrichtung des Betroffenen oder im Fall ihres Unterbleibens deren Gründe sowie die Unterrichtung des Verfahrenspflegers und des Betreuers sind aktenkundig zu machen.
 
 ### § 309 — Mitteilungen an die Meldebehörde
@@ -3207,6 +3332,8 @@ Unterbringungssachen sind Verfahren, die die Genehmigung oder Anordnung einer
 3. ärztlichen Zwangsmaßnahme, auch einschließlich einer Verbringung zu einem stationären Aufenthalt, nach § 1832 Absatz 1, 2 und 4 auch in Verbindung mit Absatz 5 des Bürgerlichen Gesetzbuchs oder
 
 4. freiheitsentziehenden Unterbringung, freiheitsentziehenden Maßnahme oder ärztlichen Zwangsmaßnahme bei Volljährigen nach den Landesgesetzen über die Unterbringung psychisch Kranker
+
+betreffen (Unterbringungsmaßnahme).
 
 ### § 313 — Örtliche Zuständigkeit
 
@@ -3251,6 +3378,8 @@ Das Gericht kann die Unterbringungssache abgeben, wenn der Betroffene sich im Be
 2. eine von ihm benannte Person seines Vertrauens,
 
 3. der Leiter der Einrichtung, in der der Betroffene lebt.
+
+Das Landesrecht kann vorsehen, dass weitere Personen und Stellen beteiligt werden können.
 
 ### § 316 — Verfahrensfähigkeit
 
@@ -3330,13 +3459,15 @@ Für die Vorführung zur Untersuchung und die Unterbringung zur Begutachtung gel
 
 3. der Geschäftsstelle des Gerichts zum Zweck der Bekanntgabe übergeben werden.
 
+Der Zeitpunkt der sofortigen Wirksamkeit ist auf dem Beschluss zu vermerken.
+
 ### § 325 — Bekanntgabe
 
 (1) Von der Bekanntgabe der Gründe eines Beschlusses an den Betroffenen kann abgesehen werden, wenn dies nach ärztlichem Zeugnis erforderlich ist, um erhebliche Nachteile für seine Gesundheit zu vermeiden.
 
 (2) Der Beschluss, durch den eine Unterbringungsmaßnahme genehmigt oder angeordnet wird, ist auch dem Leiter der Einrichtung, in der der Betroffene untergebracht werden soll, bekannt zu geben. Das Gericht hat der zuständigen Behörde die Entscheidung, durch die eine Unterbringungsmaßnahme genehmigt, angeordnet oder aufgehoben wird, bekannt zu geben.
 
-### § 326 — Zuführung zur Unterbringung;
+### § 326 — Zuführung zur Unterbringung; Verbringung zu einem stationären Aufenthalt
 
 (1) Die zuständige Behörde hat den Betreuer oder den Bevollmächtigten im Sinne des § 1814 Absatz 3 Satz 2 Nummer 1 des Bürgerlichen Gesetzbuchs auf deren Wunsch bei der Zuführung zur Unterbringung nach § 312 Nr. 1 oder bei der Verbringung nach § 312 Nummer 3 zu unterstützen.
 
@@ -3384,6 +3515,8 @@ Das Gericht kann durch einstweilige Anordnung eine vorläufige Unterbringungsma�
 
 4. der Betroffene persönlich angehört worden ist.
 
+Eine Anhörung des Betroffenen im Wege der Rechtshilfe ist abweichend von § 319 Abs. 4 zulässig.
+
 ### § 332 — Einstweilige Anordnung bei gesteigerter Dringlichkeit
 
 Bei Gefahr im Verzug kann das Gericht eine einstweilige Anordnung nach § 331 bereits vor der persönlichen Anhörung des Betroffenen sowie vor Anhörung und Bestellung des Verfahrenspflegers erlassen. Diese Verfahrenshandlungen sind unverzüglich nachzuholen.
@@ -3407,6 +3540,8 @@ Die §§ 331, 332 und 333 gelten entsprechend, wenn nach § 1867 des Bürgerlich
 2. einer von dem Betroffenen benannten Person seines Vertrauens sowie
 
 3. dem Leiter der Einrichtung, in der der Betroffene lebt,
+
+zu, wenn sie im ersten Rechtszug beteiligt worden sind.
 
 (2) Das Recht der Beschwerde steht dem Verfahrenspfleger zu.
 
@@ -3444,6 +3579,8 @@ Betreuungsgerichtliche Zuweisungssachen sind
 
 3. sonstige dem Betreuungsgericht zugewiesene Verfahren,
 
+soweit es sich nicht um Betreuungssachen oder Unterbringungssachen handelt.
+
 ### § 341 — Örtliche Zuständigkeit
 
 Die Zuständigkeit des Gerichts bestimmt sich in betreuungsgerichtlichen Zuweisungssachen nach § 272.
@@ -3472,6 +3609,8 @@ Die Zuständigkeit des Gerichts bestimmt sich in betreuungsgerichtlichen Zuweisu
 
 9. sonstige den Nachlassgerichten durch Gesetz zugewiesene Aufgaben
 
+betreffen.
+
 (2) Teilungssachen sind
 
 1. die Aufgaben, die Gerichte nach diesem Buch bei der Auseinandersetzung eines Nachlasses und des Gesamtguts zu erledigen haben, nachdem eine eheliche, lebenspartnerschaftliche oder fortgesetzte Gütergemeinschaft beendet wurde, und
@@ -3495,6 +3634,8 @@ Die Zuständigkeit des Gerichts bestimmt sich in betreuungsgerichtlichen Zuweisu
 2. wenn das Testament vor dem Bürgermeister einer Gemeinde errichtet ist, das Gericht, zu dessen Bezirk die Gemeinde gehört;
 
 3. wenn das Testament nach § 2247 des Bürgerlichen Gesetzbuchs errichtet ist, jedes Gericht.
+
+Der Erblasser kann jederzeit die Verwahrung bei einem nach Satz 1 örtlich nicht zuständigen Gericht verlangen.
 
 (2) Die erneute besondere amtliche Verwahrung eines gemeinschaftlichen Testaments nach § 349 Abs. 2 Satz 2 erfolgt bei dem für den Nachlass des Erstverstorbenen zuständigen Gericht, es sei denn, dass der überlebende Ehegatte oder Lebenspartner die Verwahrung bei einem anderen Amtsgericht verlangt.
 
@@ -3526,6 +3667,8 @@ Die Zuständigkeit des Gerichts bestimmt sich in betreuungsgerichtlichen Zuweisu
 
 5. alle Übrigen, deren Recht am Nachlass durch das Verfahren unmittelbar betroffen wird.
 
+Auf ihren Antrag sind sie hinzuzuziehen.
+
 (2) Absatz 1 gilt entsprechend für die Erteilung eines Zeugnisses nach § 1507 des Bürgerlichen Gesetzbuchs oder nach den §§ 36 und 37 der Grundbuchordnung sowie den §§ 42 und 74 der Schiffsregisterordnung.
 
 (3) Im Verfahren zur Ernennung eines Testamentsvollstreckers und zur Erteilung eines Testamentsvollstreckerzeugnisses ist Beteiligter der Testamentsvollstrecker. Das Gericht kann als Beteiligte hinzuziehen:
@@ -3533,6 +3676,8 @@ Die Zuständigkeit des Gerichts bestimmt sich in betreuungsgerichtlichen Zuweisu
 1. die Erben,
 
 2. den Mitvollstrecker.
+
+Auf ihren Antrag sind sie hinzuzuziehen.
 
 (4) In den sonstigen auf Antrag durchzuführenden Nachlassverfahren sind als Beteiligte hinzuzuziehen in Verfahren betreffend
 
@@ -3545,6 +3690,8 @@ Die Zuständigkeit des Gerichts bestimmt sich in betreuungsgerichtlichen Zuweisu
 4. die Bestimmung oder Verlängerung einer Inventarfrist der Erbe, dem die Frist bestimmt wird, sowie im Fall des § 2008 des Bürgerlichen Gesetzbuchs dessen Ehegatte oder Lebenspartner;
 
 5. die Abnahme einer eidesstattlichen Versicherung derjenige, der die eidesstattliche Versicherung abzugeben hat, sowie im Fall des § 2008 des Bürgerlichen Gesetzbuchs dessen Ehegatte oder Lebenspartner.
+
+Das Gericht kann alle Übrigen, deren Recht durch das Verfahren unmittelbar betroffen wird, als Beteiligte hinzuziehen. Auf ihren Antrag sind sie hinzuzuziehen.
 
 ## Unterabschnitt 2: Verwahrung von Verfügungen von Todes wegen
 
@@ -3613,6 +3760,8 @@ Befindet sich ein Testament, ein gemeinschaftliches Testament oder ein Erbvertra
 7. dass er die Erbschaft angenommen hat,
 
 8. die Größe seines Erbteils.
+
+Ist eine Person weggefallen, durch die der Antragsteller von der Erbfolge ausgeschlossen oder sein Erbteil gemindert werden würde, so hat der Antragsteller anzugeben, in welcher Weise die Person weggefallen ist.
 
 (2) Wer die Erteilung des Erbscheins auf Grund einer Verfügung von Todes wegen beantragt, hat
 
@@ -3848,6 +3997,8 @@ Unternehmensrechtliche Verfahren sind die nach
 
 17. § 736a Absatz 1 und 3 des Bürgerlichen Gesetzbuchs
 
+vom Gericht zu erledigenden Angelegenheiten.
+
 ## Abschnitt 2: Zuständigkeit
 
 ### § 376 — Besondere Zuständigkeitsregelungen; Verordnungsermächtigung
@@ -3893,6 +4044,8 @@ Unternehmensrechtliche Verfahren sind die nach
 3. den Organen des land- und forstwirtschaftlichen Berufsstandes, soweit es sich um die Eintragung von Land- oder Forstwirten handelt,
 
 4. den berufsständischen Organen der freien Berufe, soweit es sich um die Eintragung von Angehörigen dieser Berufe handelt,
+
+(berufsständische Organe) unterstützt.
 
 (2) Das Gericht kann in zweifelhaften Fällen die berufsständischen Organe anhören, soweit dies zur Vornahme der gesetzlich vorgeschriebenen Eintragungen sowie zur Vermeidung unrichtiger Eintragungen in das Register erforderlich ist. Auf ihren Antrag sind die berufsständischen Organe als Beteiligte hinzuzuziehen.
 
@@ -4204,6 +4357,8 @@ Zuständig ist das Gericht, in dessen Bezirk die Person, der die Freiheit entzog
 
 5. in Verfahren der Abschiebungs-, Zurückschiebungs- und Zurückweisungshaft die Verlassenspflicht des Betroffenen sowie die Voraussetzungen und die Durchführbarkeit der Abschiebung, Zurückschiebung und Zurückweisung.
 
+Die Behörde soll in Verfahren der Abschiebungshaft mit der Antragstellung die Akte des Betroffenen vorlegen.
+
 (3) Tatsachen nach Absatz 2 Satz 2 können bis zum Ende der letzten Tatsacheninstanz ergänzt werden.
 
 ### § 418 — Beteiligte
@@ -4260,9 +4415,9 @@ Die Beschlussformel zur Anordnung einer Freiheitsentziehung enthält auch
 
 2. der Geschäftsstelle des Gerichts zum Zweck der Bekanntgabe übergeben werden.
 
-(3) Der Beschluss, durch den eine Freiheitsentziehung angeordnet wird, wird von der zuständigen Verwaltungsbehörde vollzogen.
+Der Zeitpunkt der sofortigen Wirksamkeit ist auf dem Beschluss zu vermerken.
 
-(4) Wird Zurückweisungshaft (§ 15 des Aufenthaltsgesetzes) oder Abschiebungshaft (§ 62 des Aufenthaltsgesetzes) im Wege der Amtshilfe in Justizvollzugsanstalten vollzogen, gelten die §§ 171, 173 bis 175 und 178 Abs. 3 des Strafvollzugsgesetzes entsprechend, soweit in § 62a des Aufenthaltsgesetzes für die Abschiebungshaft nichts Abweichendes bestimmt ist.
+(3) Der Beschluss, durch den eine Freiheitsentziehung angeordnet wird, wird von der zuständigen Verwaltungsbehörde vollzogen.
 
 ### § 423 — Absehen von der Bekanntgabe
 
@@ -4311,6 +4466,8 @@ Von der Bekanntgabe der Gründe eines Beschlusses an den Betroffenen kann abgese
 1. dessen Ehegatten oder Lebenspartner, wenn die Ehegatten oder Lebenspartner nicht dauernd getrennt leben, sowie dessen Eltern und Kindern, wenn der Betroffene bei diesen lebt oder bei Einleitung des Verfahrens gelebt hat, den Pflegeeltern sowie
 
 2. einer von ihm benannten Person seines Vertrauens
+
+zu, wenn sie im ersten Rechtszug beteiligt worden sind.
 
 (3) Das Recht der Beschwerde steht dem Verfahrenspfleger zu.
 
@@ -4733,3 +4890,5 @@ Unberührt bleiben die landesgesetzlichen Vorschriften, durch die für das Aufge
 1. die anzufechtende Entscheidung bis einschließlich 31. Dezember 2025 erlassen worden ist, oder
 
 2. bei Entscheidungen in Familienstreitsachen oder bei Entscheidungen im Verbund nach § 137 Absatz 1 die mündliche Verhandlung, auf die die anzufechtende Entscheidung ergeht, bis einschließlich 31. Dezember 2025 geschlossen worden ist.
+
+Ergeht eine Entscheidung nach Satz 1 Nummer 2 im schriftlichen Verfahren, tritt an die Stelle des Schlusses der mündlichen Verhandlung der Zeitpunkt, bis zu dem Schriftsätze eingereicht werden konnten.

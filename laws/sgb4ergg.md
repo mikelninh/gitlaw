@@ -1,8 +1,4 @@
-# Gesetz zur Einordnung der Vorschriften über die Meldepflichten des
-Arbeitgebers in der Kranken- und Rentenversicherung sowie im
-Arbeitsförderungsrecht und über den Einzug des
-Gesamtsozialversicherungsbeitrags in das Vierte Buch Sozialgesetzbuch -
-Gemeinsame Vorschriften für die Sozialversicherung -
+# Gesetz zur Einordnung der Vorschriften über die Meldepflichten des Arbeitgebers in der Kranken- und Rentenversicherung sowie im Arbeitsförderungsrecht und über den Einzug des Gesamtsozialversicherungsbeitrags in das Vierte Buch Sozialgesetzbuch - Gemeinsame Vorschriften für die Sozialversicherung -
 
 **Abkürzung:** SGB4ErgG
 **Ausfertigungsdatum:** 1988-12-20
@@ -14,6 +10,8 @@ Gemeinsame Vorschriften für die Sozialversicherung -
 Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:
 
 ### Art 1 — Änderung des Vierten Buches Sozialgesetzbuch
+
+... § 28m Sonderregelungen für bestimmte Personengruppen (1) Der Beschäftigte hat den Gesamtsozialversicherungsbeitrag zu zahlen, wenn sein Arbeitgeber ein ausländischer Staat, eine über- oder zwischenstaatliche Organisation oder eine Person ist, die nicht der inländischen Gerichtsbarkeit untersteht und die Zahlungspflicht nach § 28e Abs. 1 nicht erfüllt. ...
 
 > Art. 1: Kursivdruck vgl. Art. 17
 

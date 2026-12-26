@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im
-Nennwert von 5 Deutschen Mark (Kopernikus-Gedenkmünze)
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5 Deutschen Mark (Kopernikus-Gedenkmünze)
 
 **Abkürzung:** Münz5DMBek 1973-04
 **Ausfertigungsdatum:** 1973-04-18
@@ -24,12 +23,30 @@ Nennwert von 5 Deutschen Mark (Kopernikus-Gedenkmünze)
 
 (8) Im Einklang mit der Bildseite ist die Wertseite gestaltet. Sie zeigt den Bundesadler und die Umschrift
 
+"BUNDESREPUBLIK DEUTSCHLAND
+
+5 DEUTSCHE MARK"
+
+Zwischen den Worten "DEUTSCHLAND" und "MARK" ist ein kleiner Punkt eingeprägt.
+
 (9) Die in 19 und 73 geteilte Jahreszahl ist beiderseits der Wertziffer 5 angebracht. Das Münzzeichen "J" der Hamburgischen Münze befindet sich in dem freien Feld rechts neben dem Kopf des Adlers.
 
 (10) Der glatte Münzrand trägt die vertiefte Inschrift
+
+"IN MEDIO OMNIUM RESIDET SOL"
+
+(In der Mitte des Alls ruht die Sonne)
+
+Zwischen Ende und Anfang der Randschrift befinden sich drei kleine Sternchen.
 
 (11) Dies wird namens der Bundesregierung bekanntgemacht.
 
 ### Schlußformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Inhalt: nicht darstellbare Abbildung)
+
+Fundstelle: BGBl I 1973, 307

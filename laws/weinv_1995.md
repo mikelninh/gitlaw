@@ -2,11 +2,97 @@
 
 **Abkürzung:** WeinV 1995
 **Ausfertigungsdatum:** 1995-05-09
-**Stand:** Neugefasst durch Bek. v. 21.4.2009 I 827;
+**Stand:** zuletzt geändert durch Art. 2 V v. 24.8.2026 I Nr. 243
+**Hinweis:** Neugefasst durch Bek. v. 21.4.2009 I 827;
 
 ---
 
 ### Inhaltsübersicht
+
+| Abschnitt 1 |  |
+| --- | --- |
+| Weinanbaugebiet |  |
+| § 1 | (weggefallen) |
+| § 2 | Landweingebiete |
+| § 2a | (weggefallen) |
+| Abschnitt 2 |  |
+| Anbauregeln |  |
+| § 3 | Formular für Anträge auf Genehmigung einer Neuanpflanzung |
+| § 4 | Nachweis des Vorliegens von Prioritätskriterien |
+| § 5 | Härtefallregelung für Neuanpflanzungen |
+| § 6 | Erzeugnisse aus Versuchsanbau |
+| § 7 | (weggefallen) |
+| § 7a | (weggefallen) |
+| § 8 | (weggefallen) |
+| § 9 | (weggefallen) |
+| § 10 | Hektarertragsregelung |
+| § 10a | Destillation |
+| Abschnitt 3 |  |
+| Verarbeitung |  |
+| § 11 | Behandlungsverfahren und Behandlungsstoffe |
+| § 12 | (weggefallen) |
+| § 13 | Behandlungsverfahren und Gehalt an Stoffen |
+| § 13a | (weggefallen) |
+| § 14 | Hygienische Anforderungen |
+| § 15 | Erhöhung des natürlichen Alkoholgehalts |
+| § 16 | Süßung |
+| § 16a | (weggefallen) |
+| § 17 | (weggefallen) |
+| § 18 | Weitere Verarbeitungsregeln |
+| Abschnitt 4 |  |
+| Qualitätswein, Prädikatswein, Sekt b.A., Qualitätsperlwein b.A., Qualitätslikörwein b.A. oder Landwein |  |
+| § 19 | Herstellen von Qualitätswein, Prädikatswein, Sekt b.A., Qualitätsperlwein b.A. oder Qualitätslikörwein b.A. außerhalb des bestimmten Anbaugebietes |
+| § 20 | Herstellen von Landwein außerhalb des Landweingebiets (zu § 22 Absatz 2 Nummer 2 des Weingesetzes) |
+| § 20a | Vorübergehende Änderung einer Produktspezifikation |
+| § 21 | Qualitätsprüfung |
+| § 22 | Antrag auf Erteilung einer Prüfungsnummer |
+| § 23 | Untersuchungsbefund |
+| § 24 | Prüfungsverfahren |
+| § 25 | Zuständige Stelle |
+| § 26 | Prüfungsbescheid |
+| § 27 | Rücknahme der Prüfungsnummer |
+| § 28 | Ausnahmen |
+| § 28a | Qualitätsprüfung bestimmter Qualitätsschaumweine |
+| Abschnitt 5 |  |
+| Bezeichnung und Aufmachung |  |
+| § 29 | Eintragung von Lagen und Bereichen |
+| § 30 | Auszeichnungen und ähnliche Angaben |
+| § 31 | Weine für religiöse Zwecke |
+| § 32 | Angabe von Weinarten; Reifeangaben |
+| § 32a | Classic |
+| § 33 | Liebfrau(en)milch; Hock |
+| § 33a | Verwendung bestimmter Behältnisse |
+| § 34 | Riesling-Hochgewächs; Der Neue; primeur |
+| § 34a | Crémant, Winzersekt |
+| § 34b | Steillage; Terrassenlage |
+| § 34c | Teilweise gegorener Traubenmost |
+| § 35 | (weggefallen) |
+| § 36 | Vorgeschriebene Angaben |
+| § 37 | Zugelassene und verbotene Angaben |
+| § 38 | Angaben zum Betrieb und zur Abfüllung |
+| § 39 | Geografische Angaben |
+| § 39a | Geografische Bezeichnungen mit EU-Schutz |
+| § 40 | Angabe kleinerer geografischer Einheiten |
+| § 41 | Geschmacksangaben |
+| § 42 | Rebsortenangaben |
+| § 43 | Jahrgangsangaben |
+| § 44 | Kumulierungsverbot |
+| § 45 | Verwendung von Kennziffern |
+| § 46 | Angabe des Alkoholgehalts bei weinhaltigen Getränken, aromatisiertem Wein, aromatisierten weinhaltigen Getränken und aromatisierten weinhaltigen Cocktails |
+| § 46a | Zusatzstoffangaben; Angabe bei erhöhtem Koffeingehalt |
+| § 46b | Zutaten, die allergische oder andere Unverträglichkeitsreaktionen auslösen können |
+| § 47 | (weggefallen) |
+| § 48 | (weggefallen) |
+| § 49 | Art der Aufmachung |
+| § 50 | Angabe des Loses |
+| § 51 | (weggefallen) |
+| Abschnitt 6 |  |
+| Straftaten und Ordnungswidrigkeiten |  |
+| § 52 | Straftaten |
+| § 53 | Ordnungswidrigkeiten |
+| Abschnitt 7 |  |
+| Schlussbestimmungen |  |
+| § 54 | Übergangsregelungen |
 
 ## Abschnitt 1: Weinanbaugebiet
 
@@ -14,7 +100,7 @@
 
 -
 
-### § 2 — Landweingebiete
+### § 2 — Landweingebiete (zu § 3 Absatz 2 Satz 1 Nummer 2 des Weingesetzes)
 
 Für die Bezeichnung von Landwein werden folgende Gebiete festgelegt:
 
@@ -76,11 +162,11 @@ Für die Bezeichnung von Landwein werden folgende Gebiete festgelegt:
 
 ## Abschnitt 2: Anbauregeln
 
-### § 3 — Formular für Anträge auf Genehmigung einer Neuanpflanzung
+### § 3 — Formular für Anträge auf Genehmigung einer Neuanpflanzung (zu § 7c Absatz 2 des Weingesetzes)
 
 Anträge nach § 7c Absatz 1 Satz 1 des Weingesetzes sind auf dem von der Bundesanstalt für Landwirtschaft und Ernährung bereitgestellten Formular zu stellen. Das Formular kann auch elektronisch bereitgestellt sein.
 
-### § 4 — Nachweis des Vorliegens von Prioritätskriterien
+### § 4 — Nachweis des Vorliegens von Prioritätskriterien (zu § 7c Absatz 2 des Weingesetzes)
 
 (1) Der Nachweis, dass das in § 7b Absatz 1 Satz 1 des Weingesetzes festgelegte Prioritätskriterium erfüllt ist, ist durch Vorlage
 
@@ -92,9 +178,11 @@ Anträge nach § 7c Absatz 1 Satz 1 des Weingesetzes sind auf dem von der Bundes
 
 4. einer Bescheinigung einer für die Landvermessung oder die Führung des Liegenschaftskatasters zuständigen Landesbehörde
 
+zu erbringen.
+
 (2) Es ist die durchschnittliche Hangneigung des Flurstücks der zur Bepflanzung beantragten Fläche zu ermitteln.
 
-### § 5 — Härtefallregelung für Neuanpflanzungen
+### § 5 — Härtefallregelung für Neuanpflanzungen (zu § 7c Absatz 3 des Weingesetzes)
 
 (1) Einem Erzeuger, dem eine Genehmigung nach § 7c Absatz 1 Satz 1 des Weingesetzes erteilt worden ist, kann auf Antrag gestattet werden, die neu anzupflanzenden Reben auf einer anderen Fläche des Betriebes als der in der Genehmigung bezeichneten Fläche zu pflanzen, wenn er nachweist, dass
 
@@ -106,7 +194,7 @@ Anträge nach § 7c Absatz 1 Satz 1 des Weingesetzes sind auf dem von der Bundes
 
 (2) Eine unbillige Härte im Sinne von Absatz 1 Nummer 3 liegt insbesondere dann vor, wenn die in der Genehmigung nach § 7c Absatz 1 bezeichnete Fläche infolge einer Naturkatastrophe, einer Enteignung im öffentlichen Interesse oder einer Betriebsaufteilung wegen Erbfalles der in der Genehmigung bezeichneten Person nicht mehr zur Verfügung steht.
 
-### § 6 — Erzeugnisse aus Versuchsanbau
+### § 6 — Erzeugnisse aus Versuchsanbau (zu § 7e Absatz 2 Satz 2 und § 7f des Weingesetzes)
 
 (1) Die Anpflanzung oder Wiederbepflanzung von Flächen im Sinne von Artikel 3 Absatz 2 Unterabsatz 1 der Delegierten Verordnung (EU) 2018/273 der Kommission vom 11. Dezember 2017 zur Ergänzung der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates hinsichtlich des Genehmigungssystems für Rebpflanzungen, der Weinbaukartei, der Begleitdokumente und der Zertifizierung, der Ein- und Ausgangsregister, der obligatorischen Meldungen, Mitteilungen und Veröffentlichung der mitgeteilten Informationen und zur Ergänzung der Verordnung (EU) Nr. 1306/2013 des Europäischen Parlaments und des Rates in Bezug auf die diesbezüglichen Kontrollen und Sanktionen sowie zur Änderung der Verordnungen (EG) Nr. 555/2008, (EG) Nr. 606/2009 und (EG) Nr. 607/2009 der Kommission und zur Aufhebung der Verordnung (EG) Nr. 436/2009 und der Delegierten Verordnung (EU) 2015/560 der Kommission (ABl. L 58 vom 28.2.2018, S. 1; L 120 vom 8.5.2019, S. 34), die durch die Delegierte Verordnung (EU) 2019/840 (ABl. L 138 vom 24.5.2019, S. 74) geändert worden ist, ist auf 0,5 Hektar pro Betrieb begrenzt und den zuständigen Landesbehörden vorab mitzuteilen. Die Landesregierungen können durch Rechtsverordnung Vorschriften über Form und Inhalt der Mitteilung erlassen.
 
@@ -122,7 +210,7 @@ Anträge nach § 7c Absatz 1 Satz 1 des Weingesetzes sind auf dem von der Bundes
 
 ### § 9 — (weggefallen)
 
-### § 10 — Hektarertragsregelung
+### § 10 — Hektarertragsregelung (zu § 12 Absatz 1 Nummer 1, 2 und 5 und Absatz 2 und § 33 Nummer 2 i.V.m. § 54 Absatz 1 des Weingesetzes)
 
 (1) Für die Umrechnung der Mengen nach § 9 Absatz 2 Satz 2 in Verbindung mit § 2 Nummer 8 und nach § 9a Absatz 1 Satz 2 des Weingesetzes entsprechen
 
@@ -140,7 +228,7 @@ Anträge nach § 7c Absatz 1 Satz 1 des Weingesetzes sind auf dem von der Bundes
 
 (3) Die Landesregierungen können ferner, abweichend von § 9 Absatz 2 Satz 1 in Verbindung mit § 2 Nummer 8 des Weingesetzes, durch Rechtsverordnung Vorschriften über die Berechnung der für den Gesamthektarertrag maßgeblichen Fläche im Falle von Flurbereinigungen erlassen. Soweit die Landesregierungen von der Ermächtigung des Satzes 1 Gebrauch machen, haben sie vorzuschreiben, dass die vorübergehend nicht zur Ertragsrebfläche gehörenden Rebflächen, die zulässigerweise mit Reben bestockt werden dürfen oder bestockt sind, längstens bis zum Ablauf des Weinwirtschaftsjahres, das der Besitzeinweisung oder dem Abschluss der Arbeiten zur wertgleichen Abfindung folgt, als Ertragsrebfläche im Sinne des § 2 Nummer 7 des Weingesetzes gelten.
 
-### § 10a — Destillation
+### § 10a — Destillation (zu § 12 Absatz 1 Nummer 6 und § 30 Satz 1 Nummer 2 des Weingesetzes)
 
 (1) Die Destillation von Wein, der nach § 11 Absatz 1 Satz 1 des Weingesetzes zu destillieren ist, darf nur in einer zugelassenen Verschlussbrennerei im Sinne des § 4 Absatz 2 des Alkoholsteuergesetzes durchgeführt werden.
 
@@ -156,7 +244,7 @@ Anträge nach § 7c Absatz 1 Satz 1 des Weingesetzes sind auf dem von der Bundes
 
 ## Abschnitt 3: Verarbeitung
 
-### § 11 — Behandlungsverfahren und Behandlungsstoffe
+### § 11 — Behandlungsverfahren und Behandlungsstoffe (zu § 13 Absatz 3 Nummer 1 und 3 des Weingesetzes)
 
 (1) Bei den zur Herstellung von weinhaltigen Getränken bestimmten Erzeugnissen dürfen nur die nach Artikel 80 Absatz 1 der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 922/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007 (ABl. L 347 vom 20.12.2013, S. 671) in der jeweils geltenden Fassung zugelassenen önologischen Verfahren angewendet und die dort aufgeführten Stoffe zugesetzt worden sein.
 
@@ -194,17 +282,27 @@ Anträge nach § 7c Absatz 1 Satz 1 des Weingesetzes sind auf dem von der Bundes
 
 5. bei der Behandlung von anderen als inländischen weinhaltigen Getränken, aromatisierten weinhaltigen Getränken, aromatisierten weinhaltigen Cocktails und aromatisierten Weinen im Inland
 
+nur Behandlungsverfahren angewendet werden, wenn durch sie kein Stoff zugesetzt wird. Bei der Herstellung der in Satz 1 genannten Getränke dürfen Ionenaustauscher oder ultraviolette oder energiereiche Strahlen nicht angewendet werden.
+
 (9) (weggefallen)
 
 ### § 12 — (weggefallen)
 
-### § 13 — Behandlungsverfahren und Gehalt an Stoffen
+### § 13 — Behandlungsverfahren und Gehalt an Stoffen (zu § 13 Absatz 3 Nummer 1 und 3 des Weingesetzes)
 
 (1) Solange und soweit nicht auf Grund anderer Rechtsvorschriften etwas Abweichendes bestimmt ist, dürfen Erzeugnisse, wenn sie in den Verkehr gebracht werden, keinen Gehalt an in Anlage 7 aufgeführten Stoffen aufweisen, der die dort jeweils angegebenen Höchstmengen überschreitet.
 
 (2) Soweit nicht nach Artikel 49 Absatz 1 der Verordnung (EG) Nr. 396/2005 des Europäischen Parlaments und des Rates vom 23. Februar 2005 über Höchstgehalte an Pestizidrückständen in oder auf Lebens- und Futtermitteln pflanzlichen und tierischen Ursprungs und zur Änderung der Richtlinie 91/414/EWG des Rates (ABl. L 70 vom 16.3.2005, S. 1) in der jeweils geltenden Fassung die Anforderungen des Kapitels III des vorstehend bezeichneten Rechtsaktes gelten und nicht nach Absatz 1 Nummer 2 in Verbindung mit der Anlage 7 etwas anderes bestimmt ist, gilt für
 
-1. Erzeugnisse, wenn sie in den Verkehr gebracht werden, vorbehaltlich der Nummer 2 als Gehalt an einem in Anlage 7a genannten Stoff, dessen Höchstmenge nicht überschritten werden darf, der in Anwendung des § 13 Absatz 5 des Weingesetzes für Weintrauben festgesetzte Gehalta)bei in Anlage 7a Abschnitt 1 genannten Stoffenaa)zuzüglich der durch die Herstellung eingetretenen Erhöhung oderbb)abzüglich der durch die Herstellung eingetretenen Verringerung,b)bei in Anlage 7a Abschnitt 2 genannten Stoffen unverändert, bei in Anlage 7a Abschnitt 1 genannten Stoffenaa)zuzüglich der durch die Herstellung eingetretenen Erhöhung oderbb)abzüglich der durch die Herstellung eingetretenen Verringerung, zuzüglich der durch die Herstellung eingetretenen Erhöhung oder abzüglich der durch die Herstellung eingetretenen Verringerung, bei in Anlage 7a Abschnitt 2 genannten Stoffen unverändert,
+1. Erzeugnisse, wenn sie in den Verkehr gebracht werden, vorbehaltlich der Nummer 2 als Gehalt an einem in Anlage 7a genannten Stoff, dessen Höchstmenge nicht überschritten werden darf, der in Anwendung des § 13 Absatz 5 des Weingesetzes für Weintrauben festgesetzte Gehalt
+
+a) bei in Anlage 7a Abschnitt 1 genannten Stoffen
+
+aa) zuzüglich der durch die Herstellung eingetretenen Erhöhung oder
+
+bb) abzüglich der durch die Herstellung eingetretenen Verringerung,
+
+b) bei in Anlage 7a Abschnitt 2 genannten Stoffen unverändert,
 
 2. Erzeugnisse, soweit sie aus mehreren, aus Weintrauben hergestellten Zutaten bestehen, wenn diese Erzeugnisse in den Verkehr gebracht werden, als Gehalt an einem in Anlage 7a genannten Stoff, dessen Höchstmenge nicht überschritten werden darf, der Gehalt, der sich aus der Summe der für die einzelnen Zutaten geltenden Gehalte für den Stoff entsprechend dem Anteil der Zutaten an dem jeweiligen Erzeugnis ergibt.
 
@@ -215,6 +313,8 @@ Anträge nach § 7c Absatz 1 Satz 1 des Weingesetzes sind auf dem von der Bundes
 1. bei inländischem Wein aus im Jahr 2000 geernteten Trauben,
 
 2. bei Wein aus Trauben, die im Jahr 2006 in den Weinanbaugebieten der Länder Baden-Württemberg, Bayern, Hessen und Rheinland-Pfalz geerntet worden sind,
+
+um jeweils 40 mg/l überschritten werden.
 
 (4a) Die in Anhang I Teil B Abschnitt A Nummer 1 und 2 Buchstabe a und b der Delegierten Verordnung (EU) 2019/934 der Kommission vom 12. März 2019 zur Ergänzung der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates hinsichtlich der Anbauflächen, auf denen der Alkoholgehalt der Weine erhöht werden darf, der zugelassenen önologischen Verfahren und der Einschränkungen für die Erzeugung und Haltbarmachung von Weinbauerzeugnissen, des Mindestalkoholgehalts von Nebenerzeugnissen und deren Beseitigung sowie der Veröffentlichung von OIV-Dossiers (ABl. L 149 vom 17.6.2019, S. 1; L 289 vom 8.11.2019, S. 59), die zuletzt durch die Delegierte Verordnung (EU) 2020/565 (ABl. L 129 vom 24.4.2020, S. 1) geändert worden ist, genannten Grenzwerte des Gesamtgehaltes an Schwefeldioxid dürfen bei in den Verkehr gebrachten Wein um jeweils höchstens 50 mg/l überschritten werden, soweit der Wein aus Trauben stammt, die im Jahr 2013 auf den Weinbauflächen
 
@@ -227,6 +327,8 @@ Anträge nach § 7c Absatz 1 Satz 1 des Weingesetzes sind auf dem von der Bundes
 4. des Landweingebietes „Landwein der Saar“ oder
 
 5. des Landweingebietes „Saarländischer Landwein“
+
+geerntet worden sind.
 
 (4b) Die in Anhang I B Abschnitt A Nummer 1 und 2 Buchstabe a und b der Verordnung (EG) Nr. 606/2009 der Kommission vom 10. Juli 2009 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 479/2008 des Rates hinsichtlich der Weinbauerzeugniskategorien, der önologischen Verfahren und der diesbezüglichen Einschränkungen (ABl. L 193 vom 24.7.2009, S. 1), die zuletzt durch die Durchführungsverordnung (EU) 2015/596 (ABl. L 99 vom 16.4.2015, S. 21) geändert worden ist, genannten Grenzwerte des Gesamtgehaltes an Schwefeldioxid dürfen bei in den Verkehr gebrachten Wein um jeweils höchstens 50 mg/l überschritten werden, soweit der Wein aus Trauben stammt, die im Jahr 2014 auf den Weinbauflächen in Baden-Württemberg, Bayern, Hessen und Rheinland-Pfalz geerntet worden sind.
 
@@ -254,7 +356,7 @@ Anträge nach § 7c Absatz 1 Satz 1 des Weingesetzes sind auf dem von der Bundes
 
 Erzeugnisse dürfen nur unter Beachtung der Anforderungen des § 3 der Lebensmittelhygiene-Verordnung gewerbsmäßig verarbeitet, befördert, gelagert, verwertet oder in den Verkehr gebracht werden.
 
-### § 15 — Erhöhung des natürlichen Alkoholgehaltes
+### § 15 — Erhöhung des natürlichen Alkoholgehaltes (zu § 15 Nummer 1, 3 bis 5 des Weingesetzes)
 
 (1) Der im gärfähig befüllten Behältnis festgestellte natürliche Alkoholgehalt von gemaischten Rotweintrauben, Traubenmost, teilweise gegorenem Traubenmost und Jungwein, soweit diese Erzeugnisse aus nach § 8 des Weingesetzes klassifizierten Rebsorten hergestellt worden sind, sowie Wein darf nach Maßgabe des Anhangs VIII Teil I Abschnitt A und B der Verordnung (EU) Nr. 1308/2013 erhöht werden. Abweichend von Anhang VIII Teil I Abschnitt B Nummer 6 der Verordnung (EU) Nr. 1308/2013 darf, soweit der natürliche Alkoholgehalt nach Satz 1 erhöht worden ist, der Gesamtalkoholgehalt bei Rotwein 12 Volumenprozent in der Weinbauzone A und 12,5 Volumenprozent in der Weinbauzone B nicht übersteigen.
 
@@ -268,21 +370,25 @@ Erzeugnisse dürfen nur unter Beachtung der Anforderungen des § 3 der Lebensmit
 
 2. den in Absatz 2 genannten Erzeugnissen nicht mit konzentriertem Traubenmost oder durch Konzentrierung durch Kälte
 
+vorgenommen werden.
+
 (3a) Vor der nach Anhang VIII Teil I Abschnitt A Nummer 3 der Verordnung (EU) Nr. 1308/2013 in Jahren mit außergewöhnlich ungünstigen Witterungsverhältnissen zulässigen Entscheidung über die Erhöhung der Grenzwerte für die Erhöhung des natürlichen Alkoholgehalts (erhöhte Anreicherung) um bis zu 0,5 Volumenprozentpunkte übersendet die für die betroffene Region oder im Falle mehrerer Länder die für den größeren Teil der betroffenen Region zuständige Landesstelle der Bundesanstalt für Landwirtschaft und Ernährung einen Antrag auf erhöhte Anreicherung mit den nach Anlage 1 erforderlichen Grundsätzen. Die Bundesanstalt für Landwirtschaft und Ernährung unterrichtet die Europäische Kommission nach Abstimmung mit dem Bundesministerium für Ernährung und Landwirtschaft vor einer positiven Entscheidung über den Antrag auf erhöhte Anreicherung. Spätestens eine Woche nach der Unterrichtung nach Satz 2 wird die getroffene Entscheidung im Bundesanzeiger veröffentlicht.
 
 (4) Die Anreicherung der Cuvée am Herstellungsort der Schaumweine wird nach Maßgabe des Anhangs II Abschnitt A Nummer 4 der Delegierten Verordnung (EU) 2019/934 zugelassen.
 
-### § 16 — Süßung
+### § 16 — Süßung (zu § 15 Nummer 2 und 3, § 22 Absatz 2 Nummer 1 des Weingesetzes)
 
 (1) Qualitätswein oder Prädikatswein darf nach Maßgabe des Anhangs I Teil D Nummer 1 und 3 der Delegierten Verordnung (EU) 2019/934 nur mit Traubenmost gesüßt werden.
 
 (1a) Landwein darf nach Maßgabe des Anhang I Teil D Nummer 1 der Delegierten Verordnung (EU) 2019/934 nur mit inländischem Traubenmost gesüßt werden.
 
+(2) Bei Qualitätswein und Prädikatswein sowie bei Landwein darf zur Süßung von Weißwein nur Traubenmost aus Weißweintrauben, zur Süßung von Rotwein und Roséwein nur Traubenmost aus Rotweintrauben und zur Süßung von Rotling Traubenmost derselben Art, Traubenmost aus Weißweintrauben oder Traubenmost aus Rotweintrauben verwendet werden.
+
 ### § 16a — (weggefallen)
 
 ### § 17 — (weggefallen)
 
-### § 18 — Weitere Verarbeitungsregeln
+### § 18 — Weitere Verarbeitungsregeln (zu § 15 Nummer 3 und § 16 Absatz 2 des Weingesetzes)
 
 (1) Soweit in Rechtsakten der Europäischen Gemeinschaft oder Europäischen Union nichts anderes bestimmt ist, dürfen Weißweintrauben und die aus ihnen hergestellten Maischen, Moste und Weine nicht mit Rotweintrauben und den aus ihnen hergestellten Maischen, Mosten und Weinen verschnitten werden.
 
@@ -299,6 +405,8 @@ Erzeugnisse dürfen nur unter Beachtung der Anforderungen des § 3 der Lebensmit
 5. Schaumwein mit zugesetzter Kohlensäure oder
 
 6. Likörwein
+
+verwendet und miteinander verschnitten werden.
 
 (3) Bei der Herstellung von inländischen weinhaltigen Getränken dürfen vorbehaltlich des § 11 Absatz 4 Satz 2, Absatz 5 und 7 Satz 1 und 2 nur Zucker, konzentrierter Traubenmost und in § 47 genannte Getränke, die den dort für die Herstellung und das Inverkehrbringen festgelegten Anforderungen entsprechen, sowie Wasser und kohlensäurehaltiges Wasser zugesetzt werden. Wasser darf nur zugesetzt werden, wenn es den Anforderungen der Trinkwasser-Verordnung entspricht und nicht geeignet ist, das Erzeugnis geschmacklich, geruchlich oder farblich nachteilig zu beeinflussen.
 
@@ -319,6 +427,8 @@ Erzeugnisse dürfen nur unter Beachtung der Anforderungen des § 3 der Lebensmit
 7. aromatisierten weinhaltigen Getränken und
 
 8. aromatisierten weinhaltigen Cocktails
+
+darf, soweit es sich um inländische Erzeugnisse handelt, erst begonnen werden, nachdem die zu ihrer Herstellung bestimmten Erzeugnisse als solche gekennzeichnet und unter Angabe dieser Bestimmung in die zu führenden Bücher eingetragen sind.
 
 (5) Nicht im Inland hergestellter Likörwein wird durch Behandeln oder Verschneiden im Inland nicht zu inländischem Likörwein. Nicht im Inland hergestellte weinhaltige Getränke werden durch Behandeln im Inland nicht zu inländischen weinhaltigen Getränken.
 
@@ -348,11 +458,13 @@ Erzeugnisse dürfen nur unter Beachtung der Anforderungen des § 3 der Lebensmit
 
 3. die Säuerung, sofern diese Behandlung zugelassen ist,
 
+in mehreren Arbeitsgängen erfolgen.
+
 (16) Die Gesamtmenge des in den Trestern, dem Mosttrub und dem Weintrub enthaltenen natürlichen Alkohols darf 5 vom Hundert der in dem Wein enthaltenen Menge natürlichen Alkohols, die unter Zugrundelegung eines pauschalen natürlichen Alkoholgehaltes von 8,0 Volumenprozent in der Weinbauzone A und von 8,5 Volumenprozent in der Weinbauzone B zu ermitteln ist, nicht unterschreiten.
 
 ## Abschnitt 4: Qualitätswein, Prädikatswein, Sekt b.A., Qualitätsperlwein b.A., Qualitätslikörwein b.A. oder Landwein
 
-### § 19 — Herstellen von Qualitätswein, Prädikatswein, Sekt b. A., Qualitätsperlwein b. A. oder Qualitätslikörwein b. A. außerhalb des bestimmten Anbaugebietes
+### § 19 — Herstellen von Qualitätswein, Prädikatswein, Sekt b. A., Qualitätsperlwein b. A. oder Qualitätslikörwein b. A. außerhalb des bestimmten Anbaugebietes (zu § 17 Absatz 2 Nummer 1 des Weingesetzes)
 
 Qualitätswein, Prädikatswein, Sekt b. A., Qualitätsperlwein b. A. oder Qualitätslikörwein b. A. darf in einem anderen Gebiet hergestellt werden als in dem bestimmten Anbaugebiet, in dem die Trauben geerntet worden sind und das in der Kennzeichnung angegeben wird, sofern
 
@@ -360,11 +472,11 @@ Qualitätswein, Prädikatswein, Sekt b. A., Qualitätsperlwein b. A. oder Qualit
 
 2. die Maßgaben des Artikels 5 Absatz 1 Buchstabe b der Delegierten Verordnung (EU) 2019/33 der Kommission vom 17. Oktober 2018 zur Ergänzung der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates in Bezug auf Anträge auf Schutz von Ursprungsbezeichnungen, geografischen Angaben und traditionellen Begriffen im Weinsektor, das Einspruchsverfahren, Einschränkungen der Verwendung, Änderungen der Produktspezifikationen, die Löschung des Schutzes sowie die Kennzeichnung und Aufmachung (ABl. L 9 vom 11.1.2019, S. 2; L 269 vom 23.10.2019, S. 13) in der jeweils geltenden Fassung eingehalten werden.
 
-### § 20 — Herstellen von Landwein außerhalb des Landweingebietes
+### § 20 — Herstellen von Landwein außerhalb des Landweingebietes (zu § 22 Absatz 2 Nummer 2 des Weingesetzes)
 
 Landwein darf nach Maßgabe des Artikels 5 Absatz 1 Buchstabe b der Delegierten Verordnung (EU) 2019/33 der Kommission vom 17. Oktober 2018 zur Ergänzung der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates in Bezug auf Anträge auf Schutz von Ursprungsbezeichnungen, geografischen Angaben und traditionellen Begriffen im Weinsektor, das Einspruchsverfahren, Einschränkungen der Verwendung, Änderungen der Produktspezifikationen, die Löschung des Schutzes sowie die Kennzeichnung und Aufmachung (ABl. L 9 vom 11.1.2019, S. 2; L 269 vom 23.10.2019, S. 13) in einem anderen Gebiet hergestellt werden als dem Landweingebiet, in dem die Trauben geerntet worden sind und das in der Kennzeichnung angegeben wird, sofern das Gebiet der Herstellung in demselben Land oder in einem benachbarten Land liegt.
 
-### § 20a — Vorübergehende Änderung einer Produktspezifikation
+### § 20a — Vorübergehende Änderung einer Produktspezifikation (zu § 22c Absatz 9 Satz 3 des Weingesetzes)
 
 (1) Anträge auf vorübergehende Änderung einer Produktspezifikation sind schriftlich oder elektronisch bei der Bundesanstalt für Landwirtschaft und Ernährung zu stellen.
 
@@ -388,13 +500,15 @@ Sofern für den betroffenen geschützten Weinnamen eine Organisation zur Verwalt
 
 (7) Ferner benachrichtigt die Bundesanstalt für Landwirtschaft und Ernährung die für die durchzuführenden Kontrollen zuständige Landesbehörde über die geänderte Produktspezifikation und leitet gemäß Artikel 18 Absatz 1 Satz 1 der Delegierten Verordnung (EU) 2019/33 die vorübergehende Änderung der Produktspezifikation zusammen mit der Begründung innerhalb eines Monats nach Veröffentlichung des Bewilligungsbescheides nach Absatz 6 an die Kommission weiter.
 
-### § 21 — Qualitätsprüfung
+### § 21 — Qualitätsprüfung (zu § 21 Absatz 1 Nummer 1 i.V.m. § 54 Absatz 1 des Weingesetzes)
 
 (1) Eine Prüfungsnummer wird einem Qualitätswein, Prädikatswein, Sekt b.A., Sekt, Qualitätsperlwein b.A. oder Qualitätslikörwein b.A. zugeteilt, wenn
 
 1. der Traubenmost oder die Maische im gärfähig befüllten Behältnis mindestens den für den jeweiligen Wein vorgeschriebenen natürlichen Mindestalkoholgehalt aufgewiesen hat und
 
 2. er in Aussehen, Geruch und Geschmack frei von Fehlern ist.
+
+Die amtliche Prüfungsnummer ist auf den Behältnissen anzugeben.
 
 (2) Abweichend von Absatz 1 Nummer 1 und § 18 Absatz 9 Satz 1 und 2 ist, soweit es sich um Qualitätswein, Prädikatswein, Qualitätsperlwein b.A. und Sekt b.A. handelt, bei Verschnitten im gärfähig befüllten Behältnis der für den namengebenden Verschnittanteil vorgeschriebene natürliche Mindestalkoholgehalt und, soweit ein namengebender Verschnittanteil nicht vorhanden ist, der natürliche Mindestalkoholgehalt maßgebend, der sich aus dem gewogenen Mittel der jeweils vorgeschriebenen natürlichen Mindestalkoholgehalte der Verschnittanteile ergibt.
 
@@ -406,13 +520,15 @@ Sofern für den betroffenen geschützten Weinnamen eine Organisation zur Verwalt
 
 (4) Die Landesregierungen können durch Rechtsverordnung zur Erhaltung der Eigenart der Erzeugnisse vorschreiben, dass eine Prüfungsnummer einem Qualitätswein nur zugeteilt werden darf, wenn sein Gesamtalkoholgehalt, sofern der festgestellte natürliche Alkoholgehalt nach § 15 Absatz 2 erhöht worden ist, einen bestimmten Wert nicht übersteigt.
 
-### § 22 — Antrag auf Erteilung einer Prüfungsnummer
+### § 22 — Antrag auf Erteilung einer Prüfungsnummer (zu § 21 Absatz 1 Nummer 1 und 3 des Weingesetzes)
 
 (1) Eine Prüfungsnummer kann beantragen:
 
 1. für Qualitätswein oder Prädikatswein der Abfüller, im Falle des Absatzes 5 der Hersteller,
 
 2. für Sekt, Sekt b.A., Qualitätslikörwein b.A. und Qualitätsperlwein b.A. der Hersteller.
+
+Der Antrag ist der zuständigen Stelle auf einem Formblatt, das die in Anlage 9 Abschnitt I aufgeführten Angaben enthält, oder, sofern die zuständige Stelle dies ermöglicht, elektronisch mit diesen Angaben einzureichen. Dem Antrag ist unentgeltlich eine Probe von drei Flaschen beizufügen. Die zuständige Stelle kann, soweit die Probe von drei Flaschen zur Beurteilung des Weines nicht ausreicht, weitere unentgeltliche Proben anfordern oder entnehmen lassen. Der Antrag ist mit einer fortlaufenden Nummer zu versehen (Antragsnummer). Die fortlaufende Zählung der Antragsnummern endet mit dem Kalenderjahr. Auf Antrag kann die zuständige Stelle von der fortlaufenden Zählung der Antragsnummern absehen, wenn hierfür ein dringendes Bedürfnis nachgewiesen wird und eine ausreichende Kontrolle gewährleistet ist.
 
 (2) Der Antrag auf Zuteilung einer Prüfungsnummer kann zurückgewiesen werden, wenn für das Erzeugnis die vorgeschriebenen Eintragungen in der Weinbuchführung oder den Begleitpapieren nicht, nicht vollständig oder nicht richtig vorgenommen worden sind, es sei denn, der Antragsteller weist auf andere Weise nach, dass das Erzeugnis den für die Zuteilung der Prüfungsnummer vorgeschriebenen Voraussetzungen entspricht.
 
@@ -424,7 +540,7 @@ Sofern für den betroffenen geschützten Weinnamen eine Organisation zur Verwalt
 
 (6) Wird der Antrag zurückgenommen oder abgelehnt, oder wird der Prüfungsbescheid aufgehoben, so ist dem Antragsteller die Probe unverzüglich zur Verfügung zu stellen, soweit der von der zuständigen Stelle erlassene Verwaltungsakt nicht angefochten wird. Absatz 4 Satz 3 gilt entsprechend. Die zuständige Stelle kann jedoch die weitere Aufbewahrung der Probe anordnen, wenn sie eine erneute Untersuchung des Erzeugnisses eingeleitet hat.
 
-### § 23 — Untersuchungsbefund
+### § 23 — Untersuchungsbefund (zu § 21 Absatz 1 Nummer 3 i.V.m. § 54 Absatz 1 des Weingesetzes)
 
 (1) Mit dem Antrag auf Erteilung einer Prüfungsnummer ist unbeschadet des § 22 Absatz 5 von dem abgefüllten Erzeugnis ein Untersuchungsbefund eines von der zuständigen Stelle zugelassenen Labors vorzulegen. Einer Zulassung bedarf es nicht für Labors, die über hinreichend qualifiziertes Personal verfügen und eine Akkreditierung durch eine hierfür allgemein anerkannte Stelle erhalten haben; sie sind der zuständigen Stelle anzuzeigen. Der Untersuchungsbefund muss die in Anlage 10 genannten Angaben enthalten.
 
@@ -432,7 +548,7 @@ Sofern für den betroffenen geschützten Weinnamen eine Organisation zur Verwalt
 
 (3) Die Zulassung des in Absatz 1 Satz 1 genannten Labors setzt eine fachliche Ausbildung der die Untersuchung ausführenden Personen und eine ausreichende Laboreinrichtung voraus. Eine allgemeine Zulassung kann für Labors erfolgen, die gewerblich weinchemische Untersuchungen ausführen. Die Zulassung kann, auch nachträglich, inhaltlich beschränkt oder mit Auflagen verbunden werden. Sie kann versagt, zurückgenommen oder widerrufen werden, wenn das Labor
 
-1. gegen die Weinbuch- oder Analysenbuchführung verstoßen,
+1. gegen die Analysenbuchführung verstoßen,
 
 2. an der Erschleichung einer Prüfungsnummer mitgewirkt,
 
@@ -440,7 +556,9 @@ Sofern für den betroffenen geschützten Weinnamen eine Organisation zur Verwalt
 
 4. die Fertigung ordnungsgemäßer Analysen gröblich oder wiederholt vernachlässigt
 
-### § 24 — Prüfungsverfahren
+hat.
+
+### § 24 — Prüfungsverfahren (zu § 16 Absatz 2 Satz 1, § 17 Absatz 2 Nummer 2 und § 21 Absatz 1 Nummer 3 und 6 des Weingesetzes)
 
 (1) Die zuständige Stelle hat eine Sinnenprüfung zu veranlassen, sofern nicht bereits auf Grund der vorliegenden Unterlagen der Antrag zurückzuweisen oder abzulehnen ist. Sie trifft ihre Entscheidung nach Überprüfung der eingereichten Unterlagen und dem Ergebnis der Sinnenprüfung. Sie kann
 
@@ -450,11 +568,15 @@ Sofern für den betroffenen geschützten Weinnamen eine Organisation zur Verwalt
 
 3. die Vorlage weiterer sachdienlicher Unterlagen verlangen.
 
+Für die Sinnenprüfung und ihre Bewertung gilt das in Anlage 9 Abschnitt II angegebene Schema. Eine weitergehende Untersuchung im Sinne des Satzes 3 Nummer 2 kann in einer Analyse des Gehalts an flüchtiger Säure bestehen. Die zuständige Stelle veranlasst stichprobenweise oder unter Anwendung des Zufallsprinzips Analysen zur Feststellung des Gehalts an flüchtiger Säure zur Durchführung der Bestimmungen des Artikels 19 in Verbindung mit Artikel 20 der Durchführungsverordnung (EU) 2019/34 der Kommission vom 17. Oktober 2018 mit Durchführungsbestimmungen zur Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates in Bezug auf Anträge auf Schutz von Ursprungsbezeichnungen, geografischen Angaben und traditionellen Begriffen im Weinsektor, das Einspruchsverfahren, Änderungen der Produktspezifikationen, das Register der geschützten Bezeichnungen, die Löschung des Schutzes und die Verwendung von Zeichen sowie zur Verordnung (EU) Nr. 1306/2013 des Europäischen Parlaments und des Rates in Bezug auf ein geeignetes Kontrollsystem (ABl. L 9 vom 11.1.2019, S. 46).
+
 (2) Lehnt die zuständige Stelle einen Antrag auf Erteilung einer Prüfungsnummer für einen Qualitätswein oder einen Prädikatswein ab, hat sie zusammen mit der Ablehnung über die Herabstufung des Weines zu entscheiden. Ein Wein ist dabei zu Landwein, zu Wein, der zur Herstellung von Landwein geeignet ist, oder zu Wein, der weder Landwein ist noch zur Herstellung von Landwein geeignet ist, herabzustufen, wenn er
 
 1. die für ihn typischen Bewertungsmerkmale nicht aufweist oder
 
 2. in Aussehen, Geruch oder Geschmack nicht frei von Fehlern ist
+
+und dies auch künftig nicht zu erwarten ist.
 
 (3) Wird einem im Inland hergestellten Qualitätsschaumwein oder Sekt, der mit einer Rebsortenangabe versehen werden soll, eine amtliche Prüfungsnummer deshalb nicht zugeteilt, weil das Erzeugnis für die angegebene Rebsorte nicht typisch ist, darf es mit einer Rebsortenangabe nicht in den Verkehr gebracht werden. Die für das Verfahren nach § 24 Absatz 5 des Weingesetzes zuständige Stelle wird über die Versagung der amtlichen Prüfungsnummer unterrichtet.
 
@@ -462,13 +584,13 @@ Sofern für den betroffenen geschützten Weinnamen eine Organisation zur Verwalt
 
 (5) Wird derselbe nach Maßgabe des Artikels 53 Absatz 4 der Durchführungsverordnung (EU) 2019/33 hergestellte Sekt b.A. oder Sekt in mehreren Teilmengen degorgiert, ist Absatz 4 entsprechend anzuwenden.
 
-### § 25 — Zuständige Stelle
+### § 25 — Zuständige Stelle (zu § 21 Absatz 1 Nummer 3 des Weingesetzes)
 
 (1) Die zuständige Stelle des Landes, in dem die bei der Herstellung des Erzeugnisses verwendeten Weintrauben geerntet worden sind, trifft die nach § 19 Absatz 1 und § 20 Absatz 1 des Weingesetzes erforderlichen Entscheidungen. Sind Weintrauben aus den Gebieten mehrerer Länder verwendet worden, obliegt die Entscheidung der zuständigen Stelle des Landes, aus dem der größte Anteil stammt.
 
 (2) Bei den nach Absatz 1 zuständigen Stellen können zur Mitwirkung an den Prüfungen Kommissionen bestellt werden.
 
-### § 26 — Prüfungsbescheid
+### § 26 — Prüfungsbescheid (zu § 21 Absatz 1 Nummer 3 und § 24 Absatz 2 Nummer 1 des Weingesetzes)
 
 (1) Die zuständige Stelle erteilt dem Antragsteller über das Ergebnis der Prüfung einen Prüfungsbescheid mit einer Prüfungsnummer für die beantragte Menge, soweit sie sich zu diesem Zeitpunkt in seiner Verfügungsgewalt befindet. Die Prüfungsnummer setzt sich zusammen aus:
 
@@ -478,9 +600,11 @@ Sofern für den betroffenen geschützten Weinnamen eine Organisation zur Verwalt
 
 3. den beiden letzten Ziffern der Jahreszahl der Antragstellung.
 
+Der Prüfungsbescheid und die Prüfungsnummer sind dem Antragsteller innerhalb von zehn Tagen nach der Prüfung schriftlich oder elektronisch bekannt zu geben. Der Prüfungsbescheid ist mit einer Rechtsbehelfsbelehrung zu versehen. Soweit sich aus § 21 Absatz 4 nichts anderes ergibt, soll die Bekanntgabe innerhalb von drei Wochen nach dem Eingang des Antrags bei der zuständigen Stelle erfolgen.
+
 (2) Bei Qualitätsschaumwein oder Sekt, dem auf Grund des § 19 Absatz 2 des Weingesetzes eine amtliche Prüfungsnummer zugeteilt worden ist, ist der amtlichen Prüfungsnummer der gemäß Anlage 11 abgekürzte Name des Landes voranzustellen, in dem die für die Erteilung der Prüfungsnummer zuständige Stelle ihren Sitz hat.
 
-### § 27 — Rücknahme der Prüfungsnummer
+### § 27 — Rücknahme der Prüfungsnummer (zu § 17 Absatz 2 Nummer 2 und § 21 Absatz 1 Nummer 3 und 5 des Weingesetzes)
 
 (1) Die Entscheidung über die Erteilung der Prüfungsnummer kann insbesondere zurückgenommen werden, wenn
 
@@ -490,53 +614,99 @@ Sofern für den betroffenen geschützten Weinnamen eine Organisation zur Verwalt
 
 3. der Antragsteller unrichtige Angaben im Sinne des § 22 Absatz 1 Satz 2 in Verbindung mit Anlage 9 Abschnitt I gemacht hat.
 
+Im Übrigen bleiben die Vorschriften über die Rücknahme und den Widerruf von Verwaltungsakten unberührt.
+
 (2) Wird die Entscheidung über die Erteilung einer amtlichen Prüfungsnummer für Qualitätswein oder Prädikatswein widerrufen, weil nachträglich ein Umstand eintritt, der der Erteilung einer Prüfungsnummer entgegenstehen würde, so hat die zuständige Stelle zusammen mit dem Widerruf der Prüfungsnummer über die Herabstufung des Weines zu entscheiden. Soweit der Wein die Erzeugungsstufe noch nicht verlassen hat, ist § 24 Absatz 2 Satz 2 entsprechend anzuwenden.
 
-### § 28 — Ausnahmen
+### § 28 — Ausnahmen (zu § 16 Absatz 2 Satz 1, § 21 Absatz 2, § 24 Absatz 2, § 29 Absatz 1 Satz 1 Nummer 1 und § 30 Satz 1 Nummer 2 des Weingesetzes)
 
 Abweichend von § 19 Absatz 1 und § 20 Absatz 1 des Weingesetzes dürfen die beantragte Prüfungsnummer und die Bezeichnung, Qualitätswein, Prädikatswein in Verbindung mit dem beantragten Prädikatsbegriff, Qualitätslikörwein b.A., Qualitätsperlwein b.A. oder Sekt b.A. vom Antragsteller schon vor der Zuteilung einer Prüfungsnummer auf dem Behältnis des abgefüllten Erzeugnisses und bei Preisangeboten angegeben werden. Darüber hinaus darf ein in Satz 1 genanntes, nicht zum Verkauf bestimmtes abgefülltes Erzeugnis, dessen Behältnisse mit der beantragten Prüfungsnummer versehen sind, in geringer Menge in den Verkehr gebracht werden. Als gering gilt dabei eine Menge, die insgesamt 3 vom Hundert der Menge, für die ein Antrag auf Erteilung einer amtlichen Prüfungsnummer nach Satz 1 gestellt worden ist, und, soweit diese Menge größer als 100 Liter sein würde, 100 Liter nicht übersteigt. Wer ein in Satz 2 genanntes Erzeugnis in den Verkehr bringt, hat dies unter Angabe der in den Verkehr gebrachten Menge und des Empfängers in die Weinbuchführung einzutragen und auf dem Behältnis deutlich sichtbar und gut lesbar die Angabe "Muster, nicht zum Verkauf bestimmt" anzugeben. Im Übrigen darf ein so gekennzeichnetes Erzeugnis erst nach der Zuteilung der Prüfungsnummer und, soweit es sich um Prädikatswein handelt, erst nach der Zuerkennung des Prädikats in den Verkehr gebracht werden.
 
-### § 28a — Qualitätsprüfung bestimmter Qualitätsschaumweine
+### § 28a — Qualitätsprüfung bestimmter Qualitätsschaumweine (zu § 21 Absatz 1 Nummer 1, 3, 5 und 6 des Weingesetzes)
 
 Wird für einen in § 19 Absatz 2 des Weingesetzes genannten Qualitätsschaumwein ein Antrag auf Zuteilung einer amtlichen Prüfungsnummer gestellt, sind § 21 Absatz 1 Satz 1 Nummer 1 und 2 und Absatz 2, § 22 Absatz 1, 2 Satz 1 und Absatz 3 bis 6, § 23 Absatz 1 und 3, § 24 Absatz 1 Satz 1, 2, 3 Nummer 2 und 3 und Absatz 5, §§ 25, 26 Absatz 1 und § 27 Absatz 1 anzuwenden.
 
 ## Abschnitt 5: Bezeichnung und Aufmachung
 
-### § 29 — Eintragung von Lagen und Bereichen
+### § 29 — Eintragung von Lagen und Bereichen (zu § 23 Absatz 3 des Weingesetzes)
 
 (1) Eine Lage darf in die Weinbergsrolle nur eingetragen werden, wenn sie insgesamt mindestens fünf Hektar groß ist. Abweichend davon kann die zuständige Behörde eine kleinere Fläche als Lage eintragen, wenn
 
-1. die Bildung einer größeren Lagea)wegen der örtlichen Nutzungsverhältnisse oderb)wegen der Besonderheit der auf der Fläche gewonnenen Weine wegen der örtlichen Nutzungsverhältnisse oder wegen der Besonderheit der auf der Fläche gewonnenen Weine nicht möglich ist oder
+1. die Bildung einer größeren Lage
 
-2. der Lagenamea)durch eine vor dem 19. Juli 1971 eingetragene Marke oderb)durch ein vor diesem Zeitpunkt auf Grund markenrechtlicher Vorschriften erworbenes Ausstattungsrecht durch eine vor dem 19. Juli 1971 eingetragene Marke oder durch ein vor diesem Zeitpunkt auf Grund markenrechtlicher Vorschriften erworbenes Ausstattungsrecht geschützt ist.
+a) wegen der örtlichen Nutzungsverhältnisse oder
+
+b) wegen der Besonderheit der auf der Fläche gewonnenen Weine
+
+nicht möglich ist oder
+
+2. der Lagename
+
+a) durch eine vor dem 19. Juli 1971 eingetragene Marke oder
+
+b) durch ein vor diesem Zeitpunkt auf Grund markenrechtlicher Vorschriften erworbenes Ausstattungsrecht
+
+geschützt ist.
 
 (2) Als Lagename darf nur ein Name eingetragen werden, der für eine zur Lage gehörende Rebfläche herkömmlich oder in das Flurkataster eingetragen ist oder der sich an einen solchen Namen anlehnt. Abweichend von Satz 1 darf im begründeten Einzelfall, insbesondere wenn bestehende Lagen zusammengefasst werden sollen, auch ein anderer Name eingetragen werden, wenn hierfür ein wirtschaftliches Bedürfnis besteht und Interessen des Verbrauchers nicht entgegenstehen; der Name muss einen geografischen Bezug aufweisen.
 
 (3) Eine Rebfläche, die keiner Lage angehört, kann in einen Bereich einbezogen werden, wenn die Voraussetzungen nach § 2 Nummer 23 des Weingesetzes erfüllt sind.
 
-### § 30 — Auszeichnungen und ähnliche Angaben
+### § 30 — Auszeichnungen und ähnliche Angaben (zu § 24 Absatz 2 in Verbindung mit § 54 Absatz 1 des Weingesetzes)
 
-(1) Eine bei einem im Inland durchgeführten Wettbewerb erhaltene Auszeichnung oder ein Gütezeichen darf in der Kennzeichnung inländischer Erzeugnisse nur nach Maßgabe der folgenden Bestimmungen angegeben werden.
+(1) Eine bei einem im Inland durchgeführten Wettbewerb erhaltene Auszeichnung oder ein Gütezeichen darf in der Kennzeichnung inländischer Erzeugnisse nur nach Maßgabe der Absätze 2 bis 8 angegeben werden.
 
-(2) Es muss sich
+(2) Es muss sich handeln
 
-1. um a)eine Auszeichnung der Deutschen Landwirtschaftsgesellschaft e. V. oderb)eine von einer Landesregierung anerkannte Auszeichnung, eine Auszeichnung der Deutschen Landwirtschaftsgesellschaft e. V. oder eine von einer Landesregierung anerkannte Auszeichnung,
+1. im Falle einer Auszeichnung um
 
-2. um folgende Gütezeichen: a)„Deutsches Weinsiegel“ der Deutschen Landwirtschaftsgesellschaft e. V. oderb)ein von der Landesregierung anerkanntes Gütezeichen „Deutsches Weinsiegel“ der Deutschen Landwirtschaftsgesellschaft e. V. oder ein von der Landesregierung anerkanntes Gütezeichen
+a) eine Auszeichnung der Deutschen Landwirtschaftsgesellschaft e. V. oder
 
-(3) Eine Auszeichnung oder ein Gütezeichen darf nur für Wein einer homogenen Partie vergeben werden, der aus demselben Behältnis stammt. Nach der Abfüllung müssen die Behältnisse entsprechend den Vorschriften der Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union, des Weingesetzes und der auf Grund des Weingesetzes erlassenen Rechtsverordnungen gekennzeichnet sein und mit einem nicht wiederverwendbaren Verschluss versehen sein.
+b) eine von einer Landesregierung anerkannte Auszeichnung,
 
-(4) (weggefallen)
+2. im Falle eines Gütezeichens um eines der folgenden Gütezeichen:
 
-(5) Eine Anerkennung nach Absatz 2 Satz 1 Nummer 1 Buchstabe b oder Nummer 2 Buchstabe b setzt voraus, dass ein Wein bei dem Wettbewerb unter objektiven, nicht diskriminierenden Bedingungen im Vergleich mit anderen Weinen, die der gleichen Kategorie angehören und unter vergleichbaren Produktionsbedingungen hergestellt worden sind, unter Anwendung des Bewertungsschemas nach Anlage 9 Abschnitt II oder eines abweichenden Bewertungsschemas im Sinne des Absatzes 2 Satz 3 geprüft wird.
+a) „Erstes Gewächs“ des Komitee – Klassifikation Erster und Großer Lagen in Deutschland e. V.,
 
-(6) Die Landesregierung unterrichtet das Bundesministerium für Ernährung und Landwirtschaft über eine Anerkennung einer Auszeichnung oder eines Gütezeichens. Das Bundesministerium für Ernährung und Landwirtschaft veröffentlicht zu Beginn eines Weinwirtschaftsjahres ein Verzeichnis der Auszeichnungen und Gütezeichen der Deutschen Landwirtschaftsgesellschaft e. V. sowie der von den Landesregierungen anerkannten Auszeichnungen und Gütezeichen auf seiner Homepage.
+b) „Großes Gewächs“ des Komitee – Klassifikation Erster und Großer Lagen in Deutschland e. V.,
 
-### § 31 — Wein für religiöse Zwecke
+c) „Deutsches Weinsiegel“ der Deutschen Landwirtschaftsgesellschaft e. V. oder
+
+d) ein von einer Landesregierung anerkanntes Gütezeichen.
+
+(3) Für eine Auszeichnung, das „Deutsche Weinsiegel“ oder ein von einer Landesregierung anerkanntes Gütezeichen muss der Wein bei einer im Rahmen eines Wettbewerbs in entsprechender Anwendung der Anlage 9 Abschnitt II durchgeführten Sinnenprüfung mindestens die folgende Qualitätszahl erhalten haben:
+
+1. im Falle des Absatzes 2 Nummer 1 die Qualitätszahl 3,50 und
+
+2. im Falle des Absatzes 2 Nummer 2 Buchstabe c und d die Qualitätszahl 2,50.
+
+Anstelle einer Bewertung nach Anlage 9 Abschnitt II kann ein an internationalen Normen für Weinwettbewerbe orientiertes Bewertungsschema angewendet werden. Die Anerkennung einer Auszeichnung nach Absatz 2 Nummer 1 Buchstabe b oder eines Gütezeichens nach Absatz 2 Nummer 2 Buchstabe d durch eine Landesregierung setzt zusätzlich voraus, dass der Wein bei einem Wettbewerb unter objektiven, nichtdiskriminierenden Bedingungen im Vergleich mit anderen Weinen, die der gleichen Kategorie angehören und unter vergleichbaren Produktionsbedingungen hergestellt worden sind, geprüft wird.
+
+(4) Im Falle des Absatzes 2 Nummer 2 Buchstabe a und b muss es sich um einen Wein mit geschützter Ursprungsbezeichnung handeln, der den von dem Komitee – Klassifikation Erster und Großer Lagen in Deutschland e. V. festgelegten Vergabeanforderungen für das jeweilige Gütezeichen entspricht. Die Vergabeanforderungen nach Satz 1
+
+1. müssen objektiv und dürfen nicht diskriminierend sein,
+
+2. müssen insbesondere eine Bewertung und Klassifikation von Lagen vorsehen,
+
+3. müssen besonderen regionalen Gegebenheiten Rechnung tragen, insbesondere hinsichtlich der Abgrenzung von Lagen, lagenspezifisch festgelegter Rebsorten, Anbaumethoden oder Herstellungsverfahren,
+
+4. können zusätzliche Vorgaben für die Kennzeichnung und Aufmachung in Verbindung mit dem jeweiligen Gütezeichen enthalten.
+
+Besteht für Gebiete einer Region, für die Vergabeanforderungen unter Beachtung von Satz 2 Nummer 3 festgelegt werden, eine anerkannte Erzeugervereinigung, werden diejenigen Vergabeanforderungen, die den besonderen regionalen Gegebenheiten für diese Region Rechnung tragen, im Benehmen mit der anerkannten Erzeugervereinigung festgelegt.
+
+(5) Für das Verfahren zur Vergabe der Gütezeichen nach Absatz 2 Nummer 2 Buchstabe a und b und zur Festlegung der Vergabeanforderungen nach Absatz 4 entwirft und aktualisiert der Komitee – Klassifikation Erster und Großer Lagen in Deutschland e. V. eine Geschäfts- und Prüfungsordnung. Die Geschäfts- und Prüfungsordnung einschließlich der Vergabeanforderungen bedürfen zu ihrer Wirksamkeit der vorherigen Zustimmung des Bundesministeriums für Landwirtschaft, Ernährung und Heimat. Vor Erteilung der Zustimmung sind die zuständigen obersten Landesbehörden anzuhören. Die Zustimmung nach Satz 2 ist vor wesentlichen Änderungen an der Geschäfts- und Prüfungsordnung oder an den Vergabeanforderungen zu erneuern. Zur Einholung der erforderlichen Zustimmung leitet der Komitee – Klassifikation Erster und Großer Lagen in Deutschland e. V. dem Bundesministerium für Landwirtschaft, Ernährung und Heimat die jeweiligen Entwürfe zu. Nach Erteilung der Zustimmung durch das Bundesministerium für Landwirtschaft, Ernährung und Heimat veröffentlicht der Komitee – Klassifikation Erster und Großer Lagen in Deutschland e. V. die Geschäfts- und Prüfungsordnung einschließlich der Vergabeanforderungen auf seiner Internetseite.
+
+(6) Eine Auszeichnung oder ein Gütezeichen darf nur für Wein einer homogenen Partie vergeben werden, der, außer bei den Gütezeichen nach Absatz 2 Nummer 2 Buchstabe a und b, aus demselben Behältnis stammen muss. Nach der Abfüllung müssen die Behältnisse entsprechend den Vorschriften der Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union, des Weingesetzes und der auf Grund des Weingesetzes erlassenen Rechtsverordnungen gekennzeichnet sein und mit einem nicht wiederverwendbaren Verschluss versehen sein.
+
+(7) Inländische Erzeugnisse, bei denen in der Kennzeichnung oder Aufmachung eine Angabe verwendet wird, die mit einer Auszeichnung oder einem Gütezeichen nach Absatz 2 verwechselt werden kann, ohne die Auszeichnung oder das Gütezeichen zu sein, dürfen nicht in Verkehr gebracht werden.
+
+(8) Die zuständige oberste Landesbehörde unterrichtet das Bundesministerium für Landwirtschaft, Ernährung und Heimat über die Anerkennung einer Auszeichnung nach Absatz 2 Nummer 1 Buchstabe b oder eines Gütezeichens nach Absatz 2 Nummer 2 Buchstabe d. Das Bundesministerium für Landwirtschaft, Ernährung und Heimat veröffentlicht zu Beginn eines Weinwirtschaftsjahres ein Verzeichnis der Auszeichnungen und Gütezeichen der Deutschen Landwirtschaftsgesellschaft e. V. sowie der von den Landesregierungen anerkannten Auszeichnungen und Gütezeichen auf seiner Internetseite.
+
+### § 31 — Wein für religiöse Zwecke (zu § 24 Absatz 2 des Weingesetzes)
 
 Die Bezeichnungen "Abendmahlswein", "Messwein", "Koscherer Wein" oder "Koscherer Passahwein" dürfen nur im geschäftlichen Verkehr mit der jeweiligen Kirche oder Religionsgemeinschaft und nach deren besonderen Vorschriften gebraucht werden.
 
-### § 32 — Angabe von Weinarten; Reifeangaben
+### § 32 — Angabe von Weinarten; Reifeangaben (zu § 16 Absatz 2 Satz 1 und § 24 Absatz 2 und 3 Nummer 5 des Weingesetzes)
 
 (1) Bei inländischem Qualitätswein oder Prädikatswein darf die Bezeichnung
 
@@ -546,15 +716,23 @@ Die Bezeichnungen "Abendmahlswein", "Messwein", "Koscherer Wein" oder "Koscherer
 
 3. Roséwein nur für einen ausschließlich aus Rotweintrauben hergestellten Wein von blass- bis hellroter Farbe
 
+verwendet werden.
+
 (2) Die Bezeichnung Rotling darf nur verwendet werden für einen inländischen Wein von blass- bis hellroter Farbe, der abweichend von § 18 Absatz 1 durch Verschneiden von Weißweintrauben, auch gemaischt, mit Rotweintrauben, auch gemaischt, hergestellt ist. Ein inländischer Schaumwein, Perlwein oder Perlwein mit zugesetzter Kohlensäure darf als Rotling nur bezeichnet werden, wenn er ausschließlich aus Wein hergestellt worden ist, der nach Satz 1 die Bezeichnung Rotling führen darf.
 
 (3) Die Bezeichnungen „Blanc de Noirs“ und „Blanc de Noir“ dürfen für inländische Erzeugnisse nur verwendet werden, wenn es sich um Wein mit geschützter Ursprungsbezeichnung, geschützte geografische Angabe, Likörwein mit geschützter Ursprungsbezeichnung, Schaumwein, Qualitätsschaumwein oder Perlwein handelt, der aus frischen Rotweintrauben wie ein Weißwein gekeltert wurde und die für Weißwein typische Farbe aufweist.
+
+(4) Bei inländischem Wein müssen die Bezeichnungen Roséwein, Rosé oder Rotling angegeben werden.
 
 (5) Bei inländischem Qualitätswein und Prädikatswein darf die Bezeichnung Weißherbst nur gebraucht werden, wenn er
 
 1. aus einer einzigen roten Rebsorte und
 
 2. zu mindestens 95 vom Hundert aus hell gekeltertem Most
+
+hergestellt worden ist. Die Rebsorte muss in Verbindung mit der Bezeichnung Weißherbst in Schriftzeichen gleicher Art, Größe und Farbe angegeben werden. Bei inländischem Sekt b.A. oder Qualitätsperlwein b.A. darf die Bezeichnung "Weißherbst" nur verwendet werden, wenn der Sekt b.A. oder Qualitätsperlwein b.A. nur aus Wein hergestellt worden ist, der nach Satz 1 die Bezeichnung "Weißherbst" führen darf.
+
+(6) Wird die Bezeichnung Weißherbst gebraucht, darf die Bezeichnung Roséwein nicht verwendet werden.
 
 (7) Bei inländischem Qualitätswein und Prädikatswein darf statt der Bezeichnung Rotling die Bezeichnung
 
@@ -564,129 +742,61 @@ Die Bezeichnungen "Abendmahlswein", "Messwein", "Koscherer Wein" oder "Koscherer
 
 3. "Schieler" nur gebraucht werden, wenn die zur Herstellung des Weines verwendeten Weintrauben ausschließlich in dem bestimmten Anbaugebiet Sachsen geerntet worden sind.
 
+Wird aus einem Qualitätswein oder einem Prädikatswein, der eine der in Satz 1 Nummer 1 bis 3 genannten Bezeichnungen tragen darf, ein Sekt b.A. oder ein Qualitätsperlwein b.A. hergestellt, darf für diesen Sekt b.A. oder Qualitätsperlwein b.A. im Falle der Nummer 1 die Bezeichnung "Schiller", im Falle der Nummer 2 die Bezeichnung "Badisch-Rotgold" und im Falle der Nummer 3 die Bezeichnung "Schieler" verwendet werden.
+
 (8) Bei inländischen Qualitätsweinen oder Prädikatsweinen, die in Holzbehältnissen gegoren, ausgebaut oder gereift wurden, ist die Verwendung einer Angabe nach Anhang V in Verbindung mit Artikel 53 Absatz 2 Unterabsatz 1 Satz 1, Unterabsatz 2 und 3 der Delegierten Verordnung 2019/33 nur zulässig, wenn
 
 1. mindestens 75 vom Hundert des Weines oder der zu seiner Herstellung verwendeten Erzeugnisse in dem Holzbehältnis der angegebenen Art gegoren, ausgebaut oder gereift worden sind,
 
-2. die Dauer der Gärung, des Ausbaus oder der Reifung in dem Holzbehältnisaa)mindestens sechs Monate bei Rotwein,bb)mindestens vier Monate bei anderem als Rotweinbetragen hat und mindestens sechs Monate bei Rotwein, mindestens vier Monate bei anderem als Rotwein
+2. die Dauer der Gärung, des Ausbaus oder der Reifung in dem Holzbehältnis
+
+aa) mindestens sechs Monate bei Rotwein,
+
+bb) mindestens vier Monate bei anderem als Rotwein
+
+betragen hat und
 
 3. sofern die Angabe „im Barrique gegoren“, „im Barrique ausgebaut“ oder „im Barrique gereift“ verwendet wird, das Barrique-Fass ein Fassungsvermögen von nicht mehr als 350 Litern hat.
 
-### § 32a — Classic
+Eine Kennzeichnung mit mehreren Angaben nach Anhang V der genannten Verordnung ist nicht zulässig.
 
-Die Bezeichnung "Classic" darf nur verwendet werden, wenn es sich um Qualitätswein der Weinart Weißwein oder Rotwein handelt und
+### § 32a — Classic (§ 24 Absatz 2 Nummer 1 bis 3 des Weingesetzes)
 
-1. eine einzige Rebsorte angegeben wird; die Rebsorte muss in Verbindung mit der Bezeichnung "Classic" angegeben werden,
+(1) Die Bezeichnung „Classic“ darf nur verwendet werden, wenn
 
-2. er mit Ausnahme der zur Süßung verwendeten Erzeugnisse ausschließlich aus Weintrauben von gebietstypischen klassischen Rebsorten hergestellt worden ist,
+1. es sich um einen Wein mit geschützter Ursprungsbezeichnung der Weinart Weißwein oder Rotwein handelt,
 
-3. der zur Herstellung verwendete Most einen natürlichen Mindestalkoholgehalt aufgewiesen hat, der mindestens 1 Volumenprozent über dem natürlichen Mindestalkoholgehalt liegt, der für das bestimmte Anbaugebiet oder dessen Teil vorgeschrieben ist, in dem die Weintrauben geerntet worden sind,
+2. eine einzige Rebsorte in Verbindung mit der Bezeichnung „Classic“ angegeben wird,
 
-4. der Gesamtalkoholgehalt mindestensa)11,5 Volumenprozent, sofern die zur Herstellung des Weines verwendeten Weintrauben im bestimmten Anbaugebiet Mosel geerntet worden sind,b)12 Volumenprozent, sofern die zur Herstellung des Weines verwendeten Weintrauben in einem anderen bestimmten Anbaugebiet geerntet worden sind, 11,5 Volumenprozent, sofern die zur Herstellung des Weines verwendeten Weintrauben im bestimmten Anbaugebiet Mosel geerntet worden sind, 12 Volumenprozent, sofern die zur Herstellung des Weines verwendeten Weintrauben in einem anderen bestimmten Anbaugebiet geerntet worden sind, beträgt,
+3. der Wein ausschließlich aus Weintrauben von dafür in der jeweiligen Produktspezifikation festgelegten gebietstypischen klassischen Rebsorten hergestellt worden ist, ausgenommen die zur Süßung verwendeten Erzeugnisse,
 
-5. zur Angabe der Herkunft ein in § 23 Absatz 1 des Weingesetzes genannter Name nicht angegeben wird,
+4. der zur Herstellung verwendete Most einen natürlichen Mindestalkoholgehalt aufgewiesen hat, der mindestens 1 Volumenprozent über dem natürlichen Mindestalkoholgehalt liegt, der für die bestimmte Ursprungsbezeichnung oder dessen Teil vorgeschrieben ist, in dem die Weintrauben geerntet worden sind,
 
-6. der Jahrgang angegeben wird,
+5. der Gesamtalkoholgehalt mindestens
 
-7. der Restzuckergehalt nicht mehr als 15 Gramm je Liter beträgt und den Gesamtsäuregehalt um nicht mehr als das Doppelte übersteigt und
+a) 11,5 Volumenprozent beträgt, sofern die zur Herstellung des Weines verwendeten Weintrauben im abgegrenzten geografischen Gebiet der geschützten Ursprungsbezeichnung „Mosel“ geerntet worden sind, oder
 
-8. eine Geschmacksangabe nicht verwendet wird.
+b) 12 Volumenprozent beträgt, sofern die zur Herstellung des Weines verwendeten Weintrauben in einem abgegrenzten geografischen Gebiet einer anderen geschützten Ursprungsbezeichnung geerntet worden sind,
 
-### § 32b — Erstes Gewächs und Großes Gewächs
-
-(1) Die Bezeichnung „Erstes Gewächs“ darf nur verwendet werden, wenn es sich um Wein mit geschützter Ursprungsbezeichnung der Weinart Weißwein oder Rotwein handelt und
-
-1. eine einzige Rebsorte angegeben wird,
-
-2. er ausschließlich aus Weintrauben von zum Gebietsprofil passenden und in der jeweiligen Produktspezifikation festgelegten Rebsorten hergestellt worden ist, ausgenommen die zur Süßung verwendeten Erzeugnisse,
-
-3. die zur Herstellung verwendeten Weintrauben von Flächen stammen, deren Ertrag a)60 Hektoliter je Hektar oderb)70 Hektoliter je Hektar, soweit die verwendeten Weintrauben von Steillagenflächen im Sinne des § 34b Absatz 1 stammen,an Traubenmost nicht überschritten hat, 60 Hektoliter je Hektar oder 70 Hektoliter je Hektar, soweit die verwendeten Weintrauben von Steillagenflächen im Sinne des § 34b Absatz 1 stammen,
-
-4. die zur Herstellung verwendeten Weintrauben unter Berücksichtigung ihres Gesundheits- und Reifezustands selektiv gelesen worden sind,
-
-5. der zur Herstellung verwendete Traubenmost in den Anbaugebieten Mosel, Saale-Unstrut und Sachsen einen natürlichen Mindestalkoholgehalt von mindestens 10,5 Volumenprozent sowie in allen übrigen Anbaugebieten von mindestens 11,0 Volumenprozent aufweist,
-
-6. eine Einzellage oder eine kleinere geografische Einheit nach § 23 Absatz 1 Nummer 2 des Weingesetzes angegeben wird,
+6. in der Bezeichnung keine kleinere geografische Einheit gemäß § 23 Absatz 1 des Weingesetzes angegeben wird,
 
 7. der Jahrgang angegeben wird,
 
-8. er die nach den Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union bei Wein geltenden Anforderungen für die Verwendung der Geschmacksangabe „trocken“ einhält,
+8. der Restzuckergehalt nicht mehr als 15 Gramm je Liter beträgt und den Gesamtsäuregehalt um nicht mehr als das Doppelte übersteigt,
 
-9. eine Geschmacksangabe nicht verwendet wird,
+9. eine Geschmacksangabe nicht verwendet wird und
 
-10. er nicht vor dem 1. März des auf das Erntejahr der verwendeten Trauben folgenden Jahres an Endverbraucher abgegeben wird,
+10. eine Prädikatsangabe in der Kennzeichnung nicht verwendet wird.
 
-11. eine Prädikatsangabe in der Kennzeichnung nicht verwendet wird.
+(2) In der jeweiligen Produktspezifikation kann festgelegt werden, dass
 
-(2) Die Bezeichnung „Großes Gewächs“ darf nur verwendet werden, wenn es sich um Wein mit geschützter Ursprungsbezeichnung der Weinart Weißwein oder Rotwein handelt und
+1. für die Angabe nach Absatz 1 Nummer 2 nur bestimmte Rebsortennamen oder synonyme Bezeichnungen verwendet werden dürfen,
 
-1. die Anforderungen nach Absatz 1 Nummer 1, 2, 5 bis 9 und 11 erfüllt sind,
+2. abweichend von Absatz 1 Nummer 6 der Name eines Bereiches anzugeben ist.
 
-2. die zur Herstellung verwendeten Weintrauben von Flächen stammen, deren Ertrag a)50 Hektoliter je Hektar oderb)60 Hektoliter je Hektar, soweit die verwendeten Weintrauben von Steillagenflächen im Sinne des § 34b Absatz 1 stammen,an Traubenmost nicht überschritten hat, 50 Hektoliter je Hektar oder 60 Hektoliter je Hektar, soweit die verwendeten Weintrauben von Steillagenflächen im Sinne des § 34b Absatz 1 stammen,
+(3) Abweichend von Absatz 1 Nummer 2 dürfen bei einem als „Classic“ bezeichneten Wein aus im abgegrenzten geografischen Gebiet der geschützten Ursprungsbezeichnung „Württemberg“ geernteten Weintrauben die Rebsorten Trollinger und Lemberger angegeben werden, sofern diese Rebsorten in der Produktspezifikation festgelegt worden sind. Diese Rebsorten müssen in Verbindung mit der Bezeichnung „Classic“ angegeben werden.
 
-3. die zur Herstellung verwendeten Weintrauben von Hand gelesen worden sind,
-
-4. er zum Zeitpunkt einer in der jeweiligen Produktspezifikation festgelegten gesonderten Prüfung, die nicht später als sechs Monate nach Zuteilung einer amtlichen Prüfungsnummer erfolgen darf, die besonderen gebiets- und rebsortentypischen sensorischen Merkmale aufweist und
-
-5. er nicht vor dem 1. September des auf das Erntejahr der verwendeten Trauben folgenden Jahres an Endverbraucher abgegeben wird. Für Rotweine verlängert sich diese Frist um neun Monate.
-
-(3) In der jeweiligen Produktspezifikation können zusätzliche und strengere Anforderungen für die Verwendung der Bezeichnung „Erstes Gewächs“ und „Großes Gewächs“ festgelegt werden, soweit dies erforderlich ist, um regionalen Gegebenheiten Rechnung zu tragen, insbesondere hinsichtlich
-
-1. der erforderlichen natürlichen Mindestalkoholgehalte der verwendeten Traubenmoste,
-
-2. der maximalen Erträge je Hektar,
-
-3. der Abgrenzung oder Anmeldung besonderer Anbauflächen.
-
-(4) Bestehende Bezeichnungen, die die Begriffe „Erstes Gewächs“ oder „Großes Gewächs“ enthalten, dürfen weiterverwendet werden, wenn sie die in den Absätzen 1 bis 3 genannten Mindestanforderungen erfüllen. Soweit die nach Absatz 1 Nummer 2 und Absatz 2 Nummer 4 vorgesehenen Festlegungen in den Produktspezifikationen noch nicht getroffen sind, sind die entsprechenden verbandsinternen oder betrieblich festgelegten Anforderungen an die bestehenden Bezeichnungen weiter anzuwenden.
-
-### § 32c — Weitere Bestimmungen für Classic
-
-(1) Die in § 32a genannte Bezeichnung darf ferner nur verwendet werden, wenn
-
-1. der Wein abgefüllt in den Verkehr gebracht wird, der Abfüller, soweit die zur Herstellung des Weines verwendeten Trauben nicht in seinem Weinbaubetrieb geerntet und dort zu Wein bereitet worden sind, der nach Landesrecht zuständigen Stelle bis zum 1. September eines jeden Jahres den Abschluss einer zwischen ihm und einem Weinbaubetrieb oder einem Zusammenschluss von Weinbaubetrieben (Betrieb) getroffenen Vereinbarung angezeigt hat, die mindestens Folgendes enthält:a)Name und Anschrift der Vertragsparteien,b)Laufzeit des Vertrages,c)Verpflichtung des Betriebs zur Lieferung einer bestimmten Mindestmenge an Trauben, Maische, Traubenmost oder Wein aus der Ernte des jeweiligen Jahres,d)Verpflichtung des Abfüllers zur Abnahme einer bestimmten Mindestmenge an Trauben, Maische, Traubenmost oder Wein aus der Ernte des jeweiligen Jahres, Name und Anschrift der Vertragsparteien, Laufzeit des Vertrages, Verpflichtung des Betriebs zur Lieferung einer bestimmten Mindestmenge an Trauben, Maische, Traubenmost oder Wein aus der Ernte des jeweiligen Jahres, Verpflichtung des Abfüllers zur Abnahme einer bestimmten Mindestmenge an Trauben, Maische, Traubenmost oder Wein aus der Ernte des jeweiligen Jahres,
-
-2. der in Nummer 1 genannte Abfüller die dort in Buchstabe d genannten Erzeugnisse entsprechend der eingegangenen Verpflichtung abgenommen hat,
-
-3. der Wein von einem in Nummer 1 genannten Abfüller abgefüllt in den Verkehr gebracht wird, die zu seiner Herstellung verwendeten Erzeugnisse mit Ausnahme der zur Süßung verwendeten Erzeugnisse Gegenstand einer Vereinbarung nach Nummer 1 gewesen sind.
-
-(1a) Abweichend von Absatz 1 Nummer 1 bis 3 darf die in § 32a genannte Bezeichnung in dem Fall, dass der Abfüller die zur Herstellung des Weines verwendeten Trauben nicht in seinem Betrieb geerntet und zu Wein bereitet hat, verwendet werden, wenn der Abfüller den Wein oder die zu seiner Herstellung verwendeten Erzeugnisse als Erzeugnisse, die in der Weinbuchführung und den Begleitpapieren als zur Verwendung der Bezeichnung „Classic“ geeignet bezeichnet werden, erworben hat von
-
-1. einem Betrieb, der eine den Anforderungen nach Absatz 1 entsprechende Vereinbarung mit einem Weinbaubetrieb oder einem Zusammenschluss von Weinbaubetrieben abgeschlossen hat, den Abschluss der zuständigen Behörde innerhalb der in Absatz 1 bestimmten Frist angezeigt und die in der Vereinbarung genannten Erzeugnisse entsprechend der eingegangenen Verpflichtung abgenommen hat,
-
-2. einer Erzeugergemeinschaft, die nach dem Marktstrukturgesetz anerkannt ist und das jeweilige Erzeugnis ausschließlich aus Trauben ihrer Mitgliedsbetriebe hergestellt hat, oder
-
-3. – soweit sonstige Betriebe beteiligt sind und mehrere Erwerbsgeschäfte vorliegen – einem sonstigen Betrieb, sofern es sich beim ersten Erwerbsgeschäft, an dem ein sonstiger Betrieb beteiligt ist, um eine Abgabe durch einen unter Nummer 1 oder 2 genannten Betrieb handelt.
-
-(2) Um sicherzustellen, dass für die Herstellung von Wein mit der Angabe "Classic" nur für das jeweilige bestimmte Anbaugebiet typische klassische Rebsorten verwandt werden, legen die Landesregierungen durch Rechtsverordnung die jeweils zulässigen Rebsorten fest. Dabei kann vorgeschrieben werden, dass ausschließlich bestimmte Rebsortennamen oder synonyme Bezeichnungen verwendet werden dürfen.
-
-(3) Die Landesregierungen können durch Rechtsverordnung vorschreiben, dass
-
-1. die in Absatz 1 Nummer 1 genannte Vereinbarung weitere Bestandteile enthalten muss,
-
-2. abweichend von § 32a Nummer 5 zur Angabe der Herkunft der Name eines Bereiches zu verwenden ist.
-
-(4) (weggefallen)
-
-(5) (weggefallen)
-
-### § 32d — Abweichungen; Ausnahmen
-
-(1) Abweichend von
-
-1. § 32a Nummer 1 dürfen bei einem als „Classic“ bezeichneten Qualitätswein aus im bestimmten Anbaugebiet Württemberg geernteten Weintrauben die Rebsorten Trollinger und Lemberger angegeben werden, soweit diese Rebsorten durch Rechtsverordnung nach § 32c Absatz 2 festgelegt worden sind; diese Rebsorten müssen in Verbindung mit der Bezeichnung „Classic“ angegeben werden,
-
-2. den §§ 32a bis 32c Absatz 1 darf die Bezeichnung „Classic“ von einem Abfüller für andere als die dort genannten Qualitätsweine und für Prädikatsweine bis zum Ablauf des 31. Dezember 2020 weiterverwendet werden, wenn er sie vor dem 6. Dezember 2000 in Übereinstimmung mit den maßgeblichen Rechtsakten der Europäischen Gemeinschaft verwendet hat.
-
-(2) (weggefallen)
-
-(3) Die Bezeichnung „Classic“ darf von einem Hersteller oder Verkäufer für Qualitätsschaumwein, bei dem nach den Rechtsakten der Europäischen Gemeinschaft die Angabe Deutschland oder deutsch oder der Name einer kleineren geografischen Einheit als Deutschland verwendet wird, oder für deutschen Sekt b.A., deren zur Bereitung der Cuvée verwendete Erzeugnisse die Anforderungen nach den §§ 32a bis 32c nicht erfüllen, bis zum 31. Dezember 2015 weiterverwendet werden, wenn er sie vor dem 6. Dezember 2000 in Übereinstimmung mit den maßgeblichen Rechtsakten der Europäischen Gemeinschaft verwendet hat.
-
-(4) (weggefallen)
-
-(5) Qualitätswein, der nach den bis zum 8. Juli 2002 geltenden Vorschriften als „Classic“ gekennzeichnet ist, darf noch bis zum Aufbrauchen der Bestände in den Verkehr gebracht werden.
-
-### § 33 — Liebfrau(en)milch; Hock
+### § 33 — Liebfrau(en)milch; Hock (zu § 24 Absatz 2 des Weingesetzes)
 
 (1) Weißer Qualitätswein der bestimmten Anbaugebiete Nahe, Pfalz, Rheingau und Rheinhessen darf als "Liebfrauenmilch" oder "Liebfraumilch" nur bezeichnet werden, wenn
 
@@ -702,15 +812,15 @@ Die Bezeichnung "Classic" darf nur verwendet werden, wenn es sich um Qualitätsw
 
 (5) (weggefallen)
 
-### § 33a — Verwendung bestimmter Behältnisse
+### § 33a — Verwendung bestimmter Behältnisse (zu § 24 Absatz 2 Nummer 4 i. V. m. § 54 Absatz 1 des Weingesetzes)
 
 (1) Die Landesregierungen von Baden-Württemberg und Bayern können für in ihrem Gebiet hergestellte Qualitätsweine, Prädikatsweine und Sekte b.A., die in Flaschen der Art Bocksbeutel nach Anhang VII Nummer 2 Buchstabe b Ziffer i der Delegierten Verordnung (EU) 2019/33 vermarktet werden dürfen, durch Rechtsverordnung vorschreiben, dass nur Qualitätsweine, Prädikatsweine und Sekte b.A., die bestimmte Anforderungen erfüllen, insbesondere in der amtlichen Qualitätsprüfung eine bestimmte Qualitätszahl erreicht haben, in Bocksbeuteln abgefüllt werden dürfen.
 
-(2) Ein Sekt b.A. darf ausschließlich in einer Schaumwein-Glasflasche – auch in der Form des Bocksbeutels nach Maßgabe des Absatzes 1 – in Verkehr gebracht werden, die vorbehaltlich des Satzes 2 mit einem pilzförmigen Stopfen aus Kork oder einem anderen für den Kontakt mit Lebensmitteln zugelassenen Stoff mit einer Haltevorrichtung verschlossen ist, wobei der Stopfen ganz und der Flaschenhals ganz oder teilweise mit Folie umkleidet sein muss und die Haltevorrichtung mit einem Plättchen unterlegt sein kann. Bei Glasflaschen mit einem Nennvolumen von nicht mehr als 0,20 Liter kann ein sonstiger geeigneter Verschluss verwendet werden.
+(2) Ein Sekt b.A. darf ausschließlich in einer Schaumwein-Glasflasche – auch in der Form des Bocksbeutels nach Maßgabe des Absatzes 1 – in Verkehr gebracht werden, die vorbehaltlich des Satzes 2 mit einem pilzförmigen Stopfen aus Kork oder einem anderen für den Kontakt mit Lebensmitteln zugelassenen Stoff mit einer Haltevorrichtung verschlossen ist, wobei der Stopfen ganz und der Flaschenhals ganz oder teilweise mit Folie umkleidet sein muss und die Haltevorrichtung mit einem Plättchen unterlegt sein kann. Bei Glasflaschen mit einem Nennvolumen von nicht mehr als 0,20 Liter kann ein sonstiger geeigneter Verschluss verwendet werden. Abweichend von Satz 1 und in Übereinstimmung mit Artikel 57 Absatz 1 Unterabsatz 3 der Delegierten Verordnung (EU) 2019/33 in der Fassung vom 30. Oktober 2024 können Erzeuger entscheiden, die Haltevorrichtung nicht mit einer Folie zu umkleiden.
 
-(3) Schaumwein mit zugesetzter Kohlensäure und unter Verwendung von Likör, der Goldflitter enthält, hergestellte aromatisierte schaumweinhaltige Getränke dürfen in der in Artikel 57 Absatz 1 der Delegierten Verordnung (EU) 2019/33 bezeichneten Aufmachung in Verkehr gebracht werden.
+(3) Schaumwein mit zugesetzter Kohlensäure und unter Verwendung von Goldflitter hergestellte Getränke mit mindestens 95 Prozent Schaumweinanteil dürfen in der in Artikel 57 Absatz 1 der Delegierten Verordnung (EU) 2019/33 in der Fassung vom 30. Oktober 2024 bezeichneten Aufmachung in den Verkehr gebracht werden.
 
-### § 34 — Riesling-Hochgewächs; Der Neue; primeur
+### § 34 — Riesling-Hochgewächs; Der Neue; primeur (zu § 24 Absatz 2 des Weingesetzes)
 
 (1) Weißer Qualitätswein darf als "Riesling-Hochgewächs" nur bezeichnet werden, wenn
 
@@ -724,29 +834,39 @@ Die Bezeichnung "Classic" darf nur verwendet werden, wenn es sich um Qualitätsw
 
 (3) Für einen Wein der geschützten Ursprungsbezeichnung Beaujolais, für den die geltenden Vorschriften des Herstellungslandes eingehalten worden sind und der nach diesen Vorschriften als primeur bezeichnet werden soll, darf die Bezeichnung primeur nur verwendet werden, wenn er nicht vor dem dritten Donnerstag des Monats November des Erntejahres an Endverbraucher abgegeben wird.
 
-### § 34a — Crémant, Winzersekt
+### § 34a — Crémant, Winzersekt (zu § 24 Absatz 2, auch i. V. m. § 54 Absatz 1 des Weingesetzes)
 
 (1) Bei einem Sekt b.A. darf die Angabe „Crémant“ nur gebraucht werden, wenn
 
 1. die Voraussetzungen nach Artikel 53 Absatz 5 der Delegierten Verordnung (EU) 2019/33 erfüllt sind,
 
-2. der Name des bestimmten Anbaugebietes angegeben ist und
+2. der Name der geschützten Ursprungsbezeichnung angegeben ist und
 
 3. die Vermarktung in der in § 33a Absatz 2 vorgeschriebenen Aufmachung erfolgt.
 
-(2) Die Landesregierungen können durch Rechtsverordnung zusätzliche Voraussetzungen für die Verwendung der Bezeichnung „Crémant“ festlegen, soweit dies erforderlich ist, um regionalen Gegebenheiten Rechnung zu tragen.
+(2) In der jeweiligen Produktspezifikation können zusätzliche und strengere Anforderungen für die Verwendung der Bezeichnung „Crémant“ festgelegt werden, soweit dies erforderlich ist, um regionalen Gegebenheiten Rechnung zu tragen.
 
 (3) Ein Sekt b.A. darf unter der Bezeichnung „Winzersekt“ nur in Verkehr gebracht werden, wenn folgende Anforderungen erfüllt sind:
 
-1. Herstellung aus einem Qualitätswein geeigneten Wein, der aus Trauben hergestellt ist, die a)in demselben Weinbaubetrieb geerntet wurden, in dem der Hersteller im Sinne des Artikels 46 Absatz 1 Buchstabe c der Delegierten Verordnung (EU) 2019/33 die Verarbeitung der Trauben zu Wein durchführt, oderb)sofern eine Erzeugergemeinschaft der Hersteller des Sektes b.A. ist, der Wein aus Trauben gewonnen worden ist, die in den zusammengeschlossenen Weinbaubetrieben erzeugt worden sind, in demselben Weinbaubetrieb geerntet wurden, in dem der Hersteller im Sinne des Artikels 46 Absatz 1 Buchstabe c der Delegierten Verordnung (EU) 2019/33 die Verarbeitung der Trauben zu Wein durchführt, oder sofern eine Erzeugergemeinschaft der Hersteller des Sektes b.A. ist, der Wein aus Trauben gewonnen worden ist, die in den zusammengeschlossenen Weinbaubetrieben erzeugt worden sind,
+1. Herstellung aus einem Qualitätswein geeigneten Wein, der aus Trauben hergestellt ist, die
 
-2. Herstellung unter Anwendung des Verfahrens traditioneller, klassischer Flaschengärung: a)durch eine zweite alkoholische Gärung in der Flasche,b)vom Zeitpunkt der Bereitung der Cuvée an mindestens neun Monate lang ununterbrochen in demselben Betrieb auf seinem Trub gelagert sowiec)durch Degorgieren von seinem Trub getrennt, durch eine zweite alkoholische Gärung in der Flasche, vom Zeitpunkt der Bereitung der Cuvée an mindestens neun Monate lang ununterbrochen in demselben Betrieb auf seinem Trub gelagert sowie durch Degorgieren von seinem Trub getrennt,
+a) in demselben Weinbaubetrieb geerntet wurden, in dem der Hersteller im Sinne des Artikels 46 Absatz 1 Buchstabe c der Delegierten Verordnung (EU) 2019/33 die Verarbeitung der Trauben zu Wein durchführt, oder
+
+b) sofern eine Erzeugergemeinschaft der Hersteller des Sektes b.A. ist, der Wein aus Trauben gewonnen worden ist, die in den zusammengeschlossenen Weinbaubetrieben erzeugt worden sind,
+
+2. Herstellung unter Anwendung des Verfahrens traditioneller, klassischer Flaschengärung:
+
+a) durch eine zweite alkoholische Gärung in der Flasche,
+
+b) vom Zeitpunkt der Bereitung der Cuvée an mindestens neun Monate lang ununterbrochen in demselben Betrieb auf seinem Trub gelagert sowie
+
+c) durch Degorgieren von seinem Trub getrennt,
 
 3. Kennzeichnung unter Angabe des Weinbaubetriebes oder der Erzeugergemeinschaft, der Rebsorte und des Jahrgangs sowie
 
 4. Vermarktung durch den Hersteller in der in § 33a Absatz 2 vorgeschriebenen Aufmachung.
 
-### § 34b — Steillage; Terrassenlage
+### § 34b — Steillage; Terrassenlage (zu § 24 Absatz 2 Nummer 1, 2 und 3 des Weingesetzes)
 
 (1) Bei inländischem Landwein, Qualitätswein und Prädikatswein sowie bei Qualitätslikörwein b.A., Qualitätsperlwein b.A. und Sekt b.A. darf die Angabe „Steillage“ oder „Steillagenwein“ in Anwendung des Artikels 53 Absatz 1 der Delegierten Verordnung (EU) 2019/33 nur verwendet werden, wenn der Wein ausschließlich aus Weintrauben hergestellt worden ist, die von einer Rebfläche stammen, deren Neigung mindestens 30 vom Hundert beträgt.
 
@@ -756,23 +876,29 @@ Die Bezeichnung "Classic" darf nur verwendet werden, wenn es sich um Qualitätsw
 
 2. durch Stützmauern oder Böschungen nicht unterbrochenen, in einem als Terrassenlage bewirtschafteten Gebiet belegenen
 
+Rebfläche stammen, die
+
+3. in einem Gelände belegen ist, dessen Neigung mindestens 30 vom Hundert beträgt, oder,
+
+4. sofern die Neigung des Geländes, in der die Rebfläche belegen ist, weniger als 30 vom Hundert beträgt, eine eigene Geländeneigung von mindestens 30 vom Hundert aufweist.
+
 (3) Die Bezeichnungen nach den Absätzen 1 und 2 dürfen nicht gleichzeitig verwendet werden.
 
-### § 34c — Teilweise gegorener Traubenmost
+### § 34c — Teilweise gegorener Traubenmost (zu § 24 Absatz 2 Nummer 1, 2 und 3 des Weingesetzes)
 
-(1) Nur bei einem teilweise gegorenen Traubenmost mit geschützter geografischer Angabe oder geschützter Ursprungsbezeichnung, der zum unmittelbaren Verbrauch bestimmt ist, ist die Verwendung des Begriffs „Federweißer“ zulässig. Bei der ausschließlichen Verwendung von Rotweintrauben ist die Voranstellung des Wortes „Roter“ oder an Stelle des Begriffs „Federweißer“ die Verwendung des Begriffs „Federroter“ zulässig. Die Bezeichnung „Federrotling“ ist nur bei einem teilweise gegorenen Traubenmost im Sinne von Satz 1 von blass- bis hellroter Farbe zulässig, der abweichend von § 18 Absatz 1 durch Verschneiden von Weißweintrauben, auch gemaischt, mit Rotweintrauben, auch gemaischt, hergestellt ist. Nur bei einem inländischen teilweise gegorenen Traubenmost ohne geschützte geografische Angabe und geschützte Ursprungsbezeichnung im Sinne von Artikel 93 Absatz 1 Buchstabe a und b der Verordnung (EU) Nr. 1308/2013, der zum unmittelbaren Verbrauch bestimmt ist, darf ergänzend zur Bezeichnung nach Anhang VII Teil II Nummer 11 der Verordnung (EU) Nr. 1308/2013 einer der folgenden Begriffe „Süßer“, „Neuer Süßer“, „Bremser“, „Bitzler“, „Suser“, „Sauser“, „Neuer“ oder „Rauscher“ angegeben werden. Weitere Ergänzungen sind nicht zulässig.
+(1) Nur bei einem teilweise gegorenen Traubenmost aus frischem Traubenmost mit geschützter geografischer Angabe oder geschützter Ursprungsbezeichnung, der zum unmittelbaren Verbrauch bestimmt ist, ist die Verwendung des Begriffs „Federweißer“ zulässig. Bei der ausschließlichen Verwendung von Rotweintrauben ist die Voranstellung des Wortes „Roter“ oder an Stelle des Begriffs „Federweißer“ die Verwendung des Begriffs „Federroter“ zulässig. Die Bezeichnung „Federrotling“ ist nur bei einem teilweise gegorenen Traubenmost im Sinne von Satz 1 von blass- bis hellroter Farbe zulässig, der abweichend von § 18 Absatz 1 durch Verschneiden von Weißweintrauben, auch gemaischt, mit Rotweintrauben, auch gemaischt, hergestellt ist. Nur bei einem inländischen teilweise gegorenen Traubenmost aus frischem Traubenmost ohne geschützte geografische Angabe und geschützte Ursprungsbezeichnung im Sinne von Artikel 93 Absatz 1 Buchstabe a und b der Verordnung (EU) Nr. 1308/2013, der zum unmittelbaren Verbrauch bestimmt ist, darf ergänzend zur Bezeichnung nach Anhang VII Teil II Nummer 11 der Verordnung (EU) Nr. 1308/2013 einer der folgenden Begriffe „Süßer“, „Neuer Süßer“, „Bremser“, „Bitzler“, „Suser“, „Sauser“, „Neuer“ oder „Rauscher“ angegeben werden. Weitere Ergänzungen sind nicht zulässig.
 
-(2) Bei einem teilweise gegorenen Traubenmost, der zum unmittelbaren Verbrauch bestimmt ist und in einem anderen Mitgliedstaat der Europäischen Union hergestellt worden ist, ist der Begriff „Federweißer“ nur zulässig, wenn in der Kennzeichnung eine für den jeweiligen Mitgliedstaat geschützte geografische Angabe oder geschützte Ursprungsbezeichnung im Sinne des Artikels 93 Absatz 1 Buchstabe a oder b der Verordnung (EU) Nr. 1308/2013 verwendet wird.
+(2) Bei einem teilweise gegorenen Traubenmost, der zum unmittelbaren Verbrauch bestimmt ist und in einem anderen Mitgliedstaat der Europäischen Union hergestellt worden ist, ist der Begriff „Federweißer“ nur zulässig, wenn er aus frischem Traubenmost hergestellt worden ist und in der Kennzeichnung eine für den jeweiligen Mitgliedstaat geschützte geografische Angabe oder geschützte Ursprungsbezeichnung im Sinne des Artikels 93 Absatz 1 Buchstabe a oder b der Verordnung (EU) Nr. 1308/2013 verwendet wird.
 
 ### § 35 — (weggefallen)
 
 -
 
-### § 36 — Vorgeschriebene Angaben
+### § 36 — Vorgeschriebene Angaben (zu § 24 Absatz 2 des Weingesetzes)
 
-Weinhaltige Getränke müssen als weinhaltiges Getränk bezeichnet werden. Abweichend von Satz 1 darf ein weinhaltiges Getränk, das durch Vermischen von Wein, Perlwein oder Perlwein mit zugesetzter Kohlensäure mit kohlensäurehaltigem Wasser hergestellt wird, als Schorle oder bei Verwendung von Wein als Weinschorle bezeichnet werden.
+Weinhaltige Getränke müssen als weinhaltiges Getränk bezeichnet werden. Abweichend von Satz 1 darf ein weinhaltiges Getränk, das durch Vermischen von Wein, Perlwein oder Perlwein mit zugesetzter Kohlensäure mit kohlensäurehaltigem Wasser hergestellt wird, als Schorle oder bei Verwendung von Wein als Weinschorle bezeichnet werden. Satz 2 gilt entsprechend für alkoholfreie Getränke, die durch Vermischen von entalkoholisiertem Wein, Perlwein oder Perlwein mit zugesetzter Kohlensäure mit kohlensäurehaltigem Wasser hergestellt werden.
 
-### § 37 — Zugelassene und verbotene Angaben
+### § 37 — Zugelassene und verbotene Angaben (zu § 24 Absatz 2 Nummer 1 bis 3 des Weingesetzes)
 
 (1) Die Worte Kabinett, Spätlese, Auslese, Beerenauslese, Trockenbeerenauslese und Eiswein dürfen im geschäftlichen Verkehr allein oder in Verbindung mit anderen Worten für andere Erzeugnisse als Wein nicht gebraucht werden.
 
@@ -784,7 +910,7 @@ Weinhaltige Getränke müssen als weinhaltiges Getränk bezeichnet werden. Abwei
 
 (5) Erzeugnisse, in deren Kennzeichnung und Aufmachung der Begriff „teilweise entalkoholisierter“ im Sinne des Artikels 119 Absatz 1 Buchstabe a Satz 1 Nummer ii der Verordnung (EU) Nr. 1308/2013 zu verwenden ist, dürfen zusätzlich die Angabe „alkoholreduziert“ in Kennzeichnung und Aufmachung tragen.
 
-### § 38 — Angaben zum Betrieb und zur Abfüllung
+### § 38 — Angaben zum Betrieb und zur Abfüllung (zu § 24 Absatz 2 des Weingesetzes)
 
 (1) Eine Angabe zum Betrieb ist bei Federweißer, Landwein, Qualitätswein, Prädikatswein, Sekt b.A., Qualitätsperlwein b.A. oder Qualitätslikörwein b.A. nur nach Maßgabe des Artikels 54 Absatz 1 in Verbindung mit Anhang VI der Delegierten Verordnung (EU) 2019/33 zulässig.
 
@@ -793,6 +919,8 @@ Weinhaltige Getränke müssen als weinhaltiges Getränk bezeichnet werden. Abwei
 1. der aromatisierte Wein, das aromatisierte weinhaltige Getränk oder der aromatisierte weinhaltige Cocktail bezogen auf den Weinanteil des jeweiligen Getränkes aus Trauben gewonnen wurde, die von den Rebflächen des kennzeichnenden Betriebes stammen und
 
 2. die Weinbereitung oder Herstellung des aromatisierten Weines, des aromatisierten weinhaltigen Getränkes und des aromatisierten weinhaltigen Cocktails vollständig in dem kennzeichnenden Betrieb erfolgt ist.
+
+Unbeschadet des Absatzes 1 in Verbindung des Artikels 54 Absatz 1 der Delegierten Verordnung (EU) 2019/33 darf ein in Satz 1 genannter Begriff bei der Kennzeichnung anderer als der in Satz 1 genannten Erzeugnisse im Sinne des § 2 Nummer 1 des Weingesetzes nicht verwendet werden. Satz 2 gilt nicht für die Kennzeichnung weinhaltiger Getränke, soweit Teil der Kennzeichnung ein in Satz 1 genannter Begriff ist, der am 27. Juni 2014 eine geschützte Marke oder ein Bestandteil einer geschützten Marke ist.
 
 (2) Die in Artikel 54 Absatz 1 der Verordnung (EU) 2019/33 genannten Voraussetzungen gelten für die in Anhang VI der Delegierten Verordnung (EU) 2019/33 genannten Begriffe „Schloss“, „Domäne“, „Burg“, „Stift“ oder „Kloster“ nur, soweit diese Begriffe bei der Angabe des Namens eines Weinbaubetriebes verwendet werden.
 
@@ -805,6 +933,8 @@ Weinhaltige Getränke müssen als weinhaltiges Getränk bezeichnet werden. Abwei
 2. von einem Zusammenschluss von Weinbaubetrieben, sofern der betreffende Wein von dem Zusammenschluss selbst aus Trauben, auch eingemaischt, oder Traubenmosten bereitet worden ist, die in den zusammengeschlossenen Weinbaubetrieben erzeugt worden sind, und
 
 3. von einem in dem angegebenen bestimmten Anbaugebiet oder in unmittelbarer Nähe dieses Gebietes gelegenen Betrieb, mit dem die Weinbaubetriebe, die die verwendeten Trauben geerntet haben, im Rahmen eines Zusammenschlusses von Weinbaubetrieben verbunden sind und der diese Trauben zu Wein bereitet hat,
+
+verwendet werden.
 
 (5) Der Begriff "Gutsabfüllung" darf bei Vorliegen der Voraussetzungen nach Absatz 4 Satz 1 Nummer 1 nur gebraucht werden, wenn
 
@@ -830,19 +960,33 @@ Weinhaltige Getränke müssen als weinhaltiges Getränk bezeichnet werden. Abwei
 
 (11) Die Verwendung der in Anhang II der Delegierten Verordnung (EU) 2019/33 genannten Bezeichnungen wird an Stelle der Bezeichnung „Hersteller“ oder „hergestellt von“ zugelassen.
 
-### § 39 — Geografische Angaben
+### § 39 — Geografische Angaben (zu § 24 Absatz 2 und 3 Nummer 4 und 5 in Verbindung mit § 54 Absatz 1 des Weingesetzes)
 
 (1) Wird zur Bezeichnung eines Qualitätsweines, Prädikatsweines, Sekts b.A., Qualitätslikörweines b.A. oder Qualitätsperlweines b.A. durch den nach Artikel 8 Absatz 1 der Verordnung (EU) Nr. 1169/2011 verantwortlichen Lebensmittelunternehmer beim Inverkehrbringen der Name
 
 1. eines Bereichs oder einer Großlage verwendet, ist diesem deutlich lesbar und unverwischbar in gleicher Farbe, Schriftart und Schriftgröße stets die Bezeichnung „Region“ unmittelbar voranzustellen,
 
-2. einer Gemeinde oder eines Ortsteils verwendet, a)muss der Traubenmost oder die Maische im gärfähig befüllten Behältnis mindestens den für das Prädikat Kabinett vorgeschriebenen natürlichen Mindestalkoholgehalt aufgewiesen haben undb)darf das Erzeugnis nicht vor dem 15. Dezember des Erntejahrgangs der verwendeten Trauben an Endverbraucher abgegeben werden, muss der Traubenmost oder die Maische im gärfähig befüllten Behältnis mindestens den für das Prädikat Kabinett vorgeschriebenen natürlichen Mindestalkoholgehalt aufgewiesen haben und darf das Erzeugnis nicht vor dem 15. Dezember des Erntejahrgangs der verwendeten Trauben an Endverbraucher abgegeben werden,
+2. einer Gemeinde oder eines Ortsteils verwendet,
 
-3. einer Einzellage oder einer kleineren geografischen Einheit nach § 23 Absatz 1 Nummer 2 des Weingesetzes verwendet, a)ist diesem deutlich lesbar und unverwischbar in gleicher Farbe und in einer Schriftgröße, bei der die Buchstaben unabhängig von der verwendeten Schriftart mindestens 1,2 Millimeter groß sind, stets der Gemeinde- oder Ortsteilname unmittelbar voranzustellen oder anzufügen,b)darf das Erzeugnis nicht vor dem 1. März des auf den Erntejahrgang der verwendeten Trauben folgenden Kalenderjahres an Endverbraucher abgegeben werden,c)darf das Erzeugnis mit Ausnahme der zur Süßung verwendeten Erzeugnisse nur aus einer in der jeweiligen Produktspezifikation dafür festgelegten Rebsorte oder mehreren solcher Rebsorten hergestellt worden sein,d)muss der Traubenmost oder die Maische im gärfähig befüllten Behältnis mindestens den für das Prädikat Kabinett vorgeschriebenen natürlichen Mindestalkoholgehalt aufgewiesen haben. ist diesem deutlich lesbar und unverwischbar in gleicher Farbe und in einer Schriftgröße, bei der die Buchstaben unabhängig von der verwendeten Schriftart mindestens 1,2 Millimeter groß sind, stets der Gemeinde- oder Ortsteilname unmittelbar voranzustellen oder anzufügen, darf das Erzeugnis nicht vor dem 1. März des auf den Erntejahrgang der verwendeten Trauben folgenden Kalenderjahres an Endverbraucher abgegeben werden, darf das Erzeugnis mit Ausnahme der zur Süßung verwendeten Erzeugnisse nur aus einer in der jeweiligen Produktspezifikation dafür festgelegten Rebsorte oder mehreren solcher Rebsorten hergestellt worden sein, muss der Traubenmost oder die Maische im gärfähig befüllten Behältnis mindestens den für das Prädikat Kabinett vorgeschriebenen natürlichen Mindestalkoholgehalt aufgewiesen haben.
+a) muss der Traubenmost oder die Maische im gärfähig befüllten Behältnis mindestens den für das Prädikat Kabinett vorgeschriebenen natürlichen Mindestalkoholgehalt aufgewiesen haben und
+
+b) darf das Erzeugnis nicht vor dem 15. Dezember des Erntejahrgangs der verwendeten Trauben an Endverbraucher abgegeben werden,
+
+3. einer Einzellage oder einer kleineren geografischen Einheit nach § 23 Absatz 1 Nummer 2 des Weingesetzes verwendet,
+
+a) ist diesem deutlich lesbar und unverwischbar in gleicher Farbe und in einer Schriftgröße, bei der die Buchstaben unabhängig von der verwendeten Schriftart mindestens 1,2 Millimeter groß sind, der Gemeinde- oder Ortsteilname unmittelbar voranzustellen oder anzufügen,
+
+b) darf das Erzeugnis nicht vor dem 1. März des auf den Erntejahrgang der verwendeten Trauben folgenden Kalenderjahres an Endverbraucher abgegeben werden,
+
+c) darf das Erzeugnis mit Ausnahme der zur Süßung verwendeten Erzeugnisse nur aus einer in der jeweiligen Produktspezifikation dafür festgelegten Rebsorte oder mehreren solcher Rebsorten hergestellt worden sein,
+
+d) muss der Traubenmost oder die Maische im gärfähig befüllten Behältnis mindestens den für das Prädikat Kabinett vorgeschriebenen natürlichen Mindestalkoholgehalt aufgewiesen haben.
+
+In den jeweiligen Produktspezifikationen können strengere und insbesondere hinsichtlich des Hektarertrages weitere Anforderungen als die in Satz 1 vorgesehenen festgelegt werden.
 
 (2) (weggefallen)
 
-### § 39a — Geografische Bezeichnungen mit EU-Schutz
+### § 39a — Geografische Bezeichnungen mit EU-Schutz (zu § 22c Absatz 8 Nummer 3, den §§ 22d und 24 Absatz 2 Nummer 1 und 2 des Weingesetzes)
 
 (1) Für einen Wein oder eine Gesamtheit von Weinen kann ein Antrag auf den Schutz einer Ursprungsbezeichnung oder einer geografischen Angabe nur gestellt werden, wenn der Wein oder die Gesamtheit der Weine die Anforderungen nach den Absätzen 2 und 3 erfüllt.
 
@@ -854,6 +998,8 @@ Weinhaltige Getränke müssen als weinhaltiges Getränk bezeichnet werden. Abwei
 
 3. dem Wein muss eine amtliche Prüfungsnummer im Sinne des § 19 oder § 20 des Weingesetzes zugeteilt sein.
 
+Absatz 2 Satz 1 Nummer 1 gilt entsprechend, wenn im Rahmen eines Antrags nach Artikel 24 der Verordnung (EU) 2024/1143 des Europäischen Parlaments und des Rates vom 11. April 2024 über geografische Angaben für Wein, Spirituosen und landwirtschaftliche Erzeugnisse und über garantiert traditionelle Spezialitäten und fakultative Qualitätsangaben für landwirtschaftliche Erzeugnisse sowie zur Änderung der Verordnungen (EU) Nr. 1308/2013, (EU) 2019/787 und (EU) 2019/1753 und zur Aufhebung der Verordnung (EU) Nr. 1151/2012 (ABl. L, 2024/1143, 23.4.2024) in der jeweils geltenden Fassung die Produktspezifikation der jeweiligen geschützten Ursprungsbezeichnung im Hinblick auf den Hektarertrag geändert werden soll.
+
 (3) Für den Schutz einer geografischen Angabe im Sinne des Artikels 93 Absatz 1 Buchstabe b der Verordnung (EU) Nr. 1308/2013 müssen folgende Anforderungen erfüllt sein:
 
 1. bei der Festsetzung des Hektarertrages werden die Erträge der fünf vorhergehenden Jahre berücksichtigt; übersteigt in einem Betrieb die Erntemenge den Gesamthektarertrag, gelten die §§ 10 und 11 des Weingesetzes entsprechend;
@@ -862,11 +1008,13 @@ Weinhaltige Getränke müssen als weinhaltiges Getränk bezeichnet werden. Abwei
 
 3. die Anforderungen des § 22 Absatz 1 Nummer 2 und 3 des Weingesetzes sowie des § 15 Absatz 3 Nummer 1 und des § 16 Absatz 1a und 2 sind einzuhalten.
 
-### § 40 — Angabe kleinerer geografischer Einheiten
+Absatz 3 Satz 1 Nummer 1 gilt entsprechend, wenn im Rahmen eines Antrags nach Artikel 24 der Verordnung (EU) 2024/1143 die Produktspezifikation der jeweiligen geschützten geografischen Angabe im Hinblick auf den Hektarertrag geändert werden soll.
+
+### § 40 — Angabe kleinerer geografischer Einheiten (zu § 24 Absatz 2 des Weingesetzes)
 
 Bei Qualitätswein, Prädikatswein, Qualitätsperlwein b.A. oder Qualitätslikörwein b.A., der gesüßt worden ist, darf der Name einer Lage, eines Bereichs, einer Gemeinde, eines Ortsteils oder kleinerer geografischer Einheiten, die in der Liegenschaftskarte abgegrenzt sind, soweit deren Namen in die Weinbergrolle eingetragen sind, nach Artikel 55 Absatz 2 Unterabsatz 1 der Delegierten Verordnung (EU) 2019/33 angegeben werden, wenn unter Einhaltung der Bestimmungen des genannten Artikels einschließlich der zu seiner Herstellung verwendeten Erzeugnisse nicht mehr als 25 vom Hundert der zu seiner Herstellung verwendeten Erzeugnisse aus anderen kleineren geografischen Einheiten und alle zur Herstellung verwendeten Trauben aus dem bestimmten Anbaugebiet stammen.
 
-### § 41 — Geschmacksangaben
+### § 41 — Geschmacksangaben (zu § 24 Absatz 2 des Weingesetzes)
 
 Bei Perlwein und Perlwein mit zugesetzter Kohlensäure dürfen nur die Geschmacksangaben
 
@@ -876,7 +1024,9 @@ Bei Perlwein und Perlwein mit zugesetzter Kohlensäure dürfen nur die Geschmack
 
 3. mild bei einem Restzuckergehalt von mehr als 50 Gramm je Liter
 
-### § 42 — Rebsortenangaben
+verwendet werden.
+
+### § 42 — Rebsortenangaben (zu § 24 Absatz 2 des Weingesetzes)
 
 (1) Bei Landwein, Qualitätswein, Prädikatswein, Qualitätsperlwein b.A. oder Qualitätslikörwein b.A., der gesüßt worden ist, darf der Name einer Rebsorte nach Maßgabe des Artikels 50 Absatz 1 Buchstabe a der Delegierten Verordnung (EU) 2019/33 angegeben werden, wenn unter Einhaltung der Bestimmungen des genannten Artikels einschließlich der zur Süßung verwendeten Erzeugnisse nicht mehr als 25 vom Hundert der zu ihrer Herstellung verwendeten Erzeugnisse von anderen Rebsorten stammen.
 
@@ -920,31 +1070,49 @@ Bei Perlwein und Perlwein mit zugesetzter Kohlensäure dürfen nur die Geschmack
 
 19. Weißer Riesling.
 
-### § 43 — Jahrgangsangaben
+Dies gilt auch für Synonyme der unter den in Satz 1 Nummer 1 bis 19 aufgeführten Bezeichnungen von Rebsorten.
+
+### § 43 — Jahrgangsangaben (zu § 24 Absatz 2 des Weingesetzes)
 
 Bei Landwein, Qualitätswein, Prädikatswein, Qualitätsperlwein b.A. oder Qualitätslikörwein b.A., der gesüßt worden ist, darf der Name des Jahrgangs nach Maßgabe des Artikels 49 Absatz 1 der Delegierten Verordnung (EU) 2019/33 angegeben werden, wenn unter Einhaltung der Bestimmungen des genannten Artikels einschließlich der zur Süßung verwendeten Erzeugnisse nicht mehr als 25 vom Hundert der zu ihrer Herstellung verwendeten Erzeugnisse aus anderen Jahrgängen stammen.
 
-### § 44 — Kumulierungsverbot
+### § 44 — Kumulierungsverbot (zu § 24 Absatz 2 des Weingesetzes)
 
 (1) Artikel 49 Absatz 1 und Artikel 50 Absatz 1 Buchstabe a Ziffer i der Delegierten Verordnung (EU) 2019/33 dürfen bei Landwein, Qualitätswein, Prädikatswein, Sekt b.A., Qualitätsperlwein b.A. oder Qualitätslikörwein b.A. nur dann gleichzeitig angewendet werden, wenn mindestens 85 vom Hundert des aus der Mischung hervorgegangenen Erzeugnisses von der Rebsorte und aus dem Jahrgang stammen, mit denen das Erzeugnis bezeichnet wird.
 
 (2) Artikel 49 Absatz 1, Artikel 50 Absatz 1 Buchstabe a Ziffer i und Artikel 55 Absatz 1, 2 Unterabsatz 1 der Delegierten Verordnung (EU) 2019/33 dürfen bei Qualitätswein, Prädikatswein, Sekt b.A., Qualitätsperlwein b.A. oder Qualitätslikörwein b.A. nur dann gleichzeitig angewendet werden, wenn mindestens 85 vom Hundert des aus der Mischung hervorgegangenen Erzeugnisses aus der kleineren geografischen Einheit als dem bestimmten Anbaugebiet, von der Rebsorte und aus dem Jahrgang stammen, mit denen das Erzeugnis bezeichnet wird.
 
-### § 45 — Verwendung von Kennziffern
+### § 45 — Verwendung von Kennziffern (zu § 24 Absatz 2 des Weingesetzes)
 
 (1) Eine nach Artikel 46 Absatz 2, 3 oder 4 der Verordnung (EU) 2019/33 erforderliche Angabe kann nach Maßgabe des Artikels 46 Absatz 5 Unterabsatz 2 durch einen Code nur ersetzt werden, wenn in der Etikettierung die Angabe eines anderen an der Vermarktung beteiligten Betriebes mit Name und Anschrift in der Europäischen Union enthalten ist.
 
 (2) Der Code besteht aus einer von der zuständigen Behörde zugeteilten Kennziffer unter Voranstellung des Buchstabens „D“ und der Angabe des Landes mit der Abkürzung gemäß Anlage 11.
 
-### § 46 — Verkehrsverbote bei vorverpackten aromatisierten Weinerzeugnissen und vorverpackten weinhaltigen Getränken
+### § 46 — Verkehrsverbote bei vorverpackten aromatisierten Weinerzeugnissen und vorverpackten weinhaltigen Getränken (zu § 24 Absatz 2 und 3 Nummer 4 und 5 des Weingesetzes)
 
 Es ist verboten,
 
-1. vorverpackte aromatisierte Weinerzeugnisse oder vorverpackte weinhaltige Getränke in den Verkehr zu bringen, die den Anforderungen an die Kennzeichnung a)nach Artikel 9 Absatz 1 Buchstabe c in Verbindung mit Artikel 21 Absatz 1 Unterabsatz 2 oder Unterabsatz 3 der Verordnung (EU) Nr. 1169/2011 des Europäischen Parlaments und des Rates vom 25. Oktober 2011 betreffend die Information der Verbraucher über Lebensmittel und zur Änderung der Verordnungen (EG) Nr. 1924/2006 und (EG) Nr. 1925/2006 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 87/250/EWG der Kommission, der Richtlinie 90/496/EWG des Rates, der Richtlinie 1999/10/EG der Kommission, der Richtlinie 2000/13/EG des Europäischen Parlaments und des Rates, der Richtlinien 2002/67/EG und 2008/5/EG der Kommission und der Verordnung (EG) Nr. 608/2004 der Kommission (ABl. L 304 vom 22.11.2011, S. 18; L 331 vom 18.11.2014, S. 41; L 50 vom 21.2.2015, S. 48; L 266 vom 30.9.2016, S. 7) in der jeweils geltenden Fassung,b)nach Artikel 9 Absatz 1 Buchstabe e in Verbindung mit Artikel 23 Absatz 1 der Verordnung (EU) Nr. 1169/2011,c)nach Artikel 9 Absatz 1 Buchstabe h der Verordnung (EU) Nr. 1169/2011,d)nach Artikel 9 Absatz 1 Buchstabe k in Verbindung mit Artikel 28 Absatz 2, dieser in Verbindung mit Anhang XII Satz 1 oder 2 erster Halbsatz und Satz 4 der Verordnung (EU) Nr. 1169/2011,e)nach Artikel 9 Absatz 2 Satz 1, Artikel 12 Absatz 2 oder Artikel 13 Absatz 1 bis 3 der Verordnung (EU) Nr. 1169/2011 oderf)nach Artikel 10 Absatz 1 in Verbindung mit Anhang III Nummer 4.1. der Verordnung (EU) Nr. 1169/2011nicht entsprechen, nach Artikel 9 Absatz 1 Buchstabe c in Verbindung mit Artikel 21 Absatz 1 Unterabsatz 2 oder Unterabsatz 3 der Verordnung (EU) Nr. 1169/2011 des Europäischen Parlaments und des Rates vom 25. Oktober 2011 betreffend die Information der Verbraucher über Lebensmittel und zur Änderung der Verordnungen (EG) Nr. 1924/2006 und (EG) Nr. 1925/2006 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 87/250/EWG der Kommission, der Richtlinie 90/496/EWG des Rates, der Richtlinie 1999/10/EG der Kommission, der Richtlinie 2000/13/EG des Europäischen Parlaments und des Rates, der Richtlinien 2002/67/EG und 2008/5/EG der Kommission und der Verordnung (EG) Nr. 608/2004 der Kommission (ABl. L 304 vom 22.11.2011, S. 18; L 331 vom 18.11.2014, S. 41; L 50 vom 21.2.2015, S. 48; L 266 vom 30.9.2016, S. 7) in der jeweils geltenden Fassung, nach Artikel 9 Absatz 1 Buchstabe e in Verbindung mit Artikel 23 Absatz 1 der Verordnung (EU) Nr. 1169/2011, nach Artikel 9 Absatz 1 Buchstabe h der Verordnung (EU) Nr. 1169/2011, nach Artikel 9 Absatz 1 Buchstabe k in Verbindung mit Artikel 28 Absatz 2, dieser in Verbindung mit Anhang XII Satz 1 oder 2 erster Halbsatz und Satz 4 der Verordnung (EU) Nr. 1169/2011, nach Artikel 9 Absatz 2 Satz 1, Artikel 12 Absatz 2 oder Artikel 13 Absatz 1 bis 3 der Verordnung (EU) Nr. 1169/2011 oder nach Artikel 10 Absatz 1 in Verbindung mit Anhang III Nummer 4.1. der Verordnung (EU) Nr. 1169/2011
+1. vorverpackte aromatisierte Weinerzeugnisse oder vorverpackte weinhaltige Getränke in den Verkehr zu bringen, die den Anforderungen an die Kennzeichnung
+
+a) nach Artikel 9 Absatz 1 Buchstabe c in Verbindung mit Artikel 21 Absatz 1 Unterabsatz 2 oder Unterabsatz 3 der Verordnung (EU) Nr. 1169/2011 des Europäischen Parlaments und des Rates vom 25. Oktober 2011 betreffend die Information der Verbraucher über Lebensmittel und zur Änderung der Verordnungen (EG) Nr. 1924/2006 und (EG) Nr. 1925/2006 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 87/250/EWG der Kommission, der Richtlinie 90/496/EWG des Rates, der Richtlinie 1999/10/EG der Kommission, der Richtlinie 2000/13/EG des Europäischen Parlaments und des Rates, der Richtlinien 2002/67/EG und 2008/5/EG der Kommission und der Verordnung (EG) Nr. 608/2004 der Kommission (ABl. L 304 vom 22.11.2011, S. 18; L 331 vom 18.11.2014, S. 41; L 50 vom 21.2.2015, S. 48; L 266 vom 30.9.2016, S. 7) in der jeweils geltenden Fassung,
+
+b) nach Artikel 9 Absatz 1 Buchstabe e in Verbindung mit Artikel 23 Absatz 1 der Verordnung (EU) Nr. 1169/2011,
+
+c) nach Artikel 9 Absatz 1 Buchstabe h der Verordnung (EU) Nr. 1169/2011,
+
+d) nach Artikel 9 Absatz 1 Buchstabe k in Verbindung mit Artikel 28 Absatz 2, dieser in Verbindung mit Anhang XII Satz 1 oder 2 erster Halbsatz und Satz 4 der Verordnung (EU) Nr. 1169/2011,
+
+e) nach Artikel 9 Absatz 2 Satz 1, Artikel 12 Absatz 2 oder Artikel 13 Absatz 1 bis 3 der Verordnung (EU) Nr. 1169/2011 oder
+
+f) nach Artikel 10 Absatz 1 in Verbindung mit Anhang III Nummer 4.1. der Verordnung (EU) Nr. 1169/2011
+
+nicht entsprechen,
 
 2. vorverpackte aromatisierte Weinerzeugnisse oder vorverpackte weinhaltige Getränke in den Verkehr zu bringen, für die die Angaben nach Artikel 14 Absatz 1 der Verordnung (EU) Nr. 1169/2011 nicht oder nicht in der vorgeschriebenen Art und Weise bereitgestellt werden.
 
-### § 46a — Kennzeichnung in deutscher Sprache
+Satz 1 gilt auch, wenn die Angaben nach Satz 1 oder ein Zutatenverzeichnis nach Artikel 18 Absatz 1 Satz 2 der Verordnung (EU) Nr. 1169/2011 freiwillig bereitgestellt werden.
+
+### § 46a — Kennzeichnung in deutscher Sprache (zu § 24 Absatz 2 Nummer 1 und 2 des Weingesetzes)
 
 (1) Aromatisierte Weinerzeugnisse und weinhaltige Getränke sind in deutscher Sprache zu kennzeichnen, wenn die Kennzeichnung verpflichtend ist nach
 
@@ -954,7 +1122,7 @@ Es ist verboten,
 
 (2) In Absatz 1 bezeichnete Erzeugnisse, die im Flugverkehr in den Verkehr gebracht werden, können abweichend von Absatz 1 in einer anderen leicht verständlichen Sprache gekennzeichnet werden, wobei die Information über Zutaten und Verarbeitungshilfsstoffe nach Artikel 9 Absatz 1 Buchstabe c der Verordnung (EU) Nr. 1169/2011 stets auch in deutscher Sprache erfolgen muss.
 
-### § 46b — Zutaten und Verarbeitungshilfsstoffe, die Allergien oder Unverträglichkeiten auslösen
+### § 46b — Zutaten und Verarbeitungshilfsstoffe, die Allergien oder Unverträglichkeiten auslösen (zu § 24 Absatz 2 Nummer 1 und 2 und Absatz 3 Nummer 4 und 5 des Weingesetzes)
 
 (1) Vorverpackte Erzeugnisse, ausgenommen vorverpackte aromatisierte Weinerzeugnisse und vorverpackte weinhaltige Getränke, dürfen nur in den Verkehr gebracht werden, wenn die in Artikel 41 Absatz 1 der Delegierten Verordnung (EU) 2019/33 bezeichneten Zutaten nach Maßgabe des Anhangs I Teil A der Delegierten Verordnung (EU) 2019/33 in deutscher Sprache angegeben sind.
 
@@ -963,6 +1131,8 @@ Es ist verboten,
 1. an Endverbraucher im Sinne des Artikels 3 Nummer 18 der Verordnung (EG) Nr. 178/2002 des Europäischen Parlaments und des Rates vom 28. Januar 2002 zur Festlegung der allgemeinen Grundsätze und Anforderungen des Lebensmittelrechts, zur Errichtung der Europäischen Behörde für Lebensmittelsicherheit und zur Festlegung von Verfahren zur Lebensmittelsicherheit (ABl. L 31 vom 1.2.2002, S. 1) in der jeweils geltenden Fassung oder
 
 2. an Anbieter von Gemeinschaftsverpflegung im Sinne des Artikels 2 Absatz 2 Buchstabe d der Verordnung (EU) Nr. 1169/2011,
+
+nur in den Verkehr gebracht werden, wenn die in Artikel 9 Absatz 1 Buchstabe c der Verordnung (EU) Nr. 1169/2011 bezeichneten Zutaten und Verarbeitungshilfsstoffe nach Maßgabe der nachfolgenden Bestimmungen angegeben sind.
 
 (3) Die nach Absatz 2 erforderlichen Angaben sind bezogen auf das jeweilige Erzeugnis gut sichtbar, deutlich und gut lesbar bereitzustellen. Die Angaben können erfolgen
 
@@ -974,6 +1144,8 @@ Es ist verboten,
 
 4. durch sonstige schriftliche oder vom Lebensmittelunternehmer bereitgestellte elektronische Informationsangebote, sofern die Angaben für Endverbraucher und Anbieter von Gemeinschaftsverpflegung unmittelbar und leicht zugänglich sind.
 
+Die Angaben sind so bereitzustellen, dass der Endverbraucher oder der Anbieter von Gemeinschaftsverpflegung vor Kaufabschluss und vor Übergabe des Erzeugnisses davon Kenntnis nehmen kann. Im Fall des Satzes 2 Nummer 2 können Angaben auch in leicht verständlichen Fußnoten oder Endnoten bereitgestellt werden, wenn auf diese bei der Bezeichnung des Erzeugnisses in hervorgehobener Weise hingewiesen wird. Im Fall des Satzes 2 Nummer 4 muss bei dem Erzeugnis oder in einem Aushang in der Verkaufsstätte darauf hingewiesen werden, wie die nach Absatz 2 erforderlichen Angaben bereitgestellt werden. Die nach Absatz 2 erforderlichen Angaben und der nach Satz 3 bezeichnete Hinweis dürfen in keiner Weise durch andere Angaben oder Bildzeichen oder sonstiges eingefügtes Material verdeckt oder undeutlich gemacht werden.
+
 (4) Abweichend von Absatz 3 Satz 1 kann über die nach Absatz 2 erforderlichen Angaben auch der Lebensmittelunternehmer oder das Personal, das über die Verwendung der betreffenden Zutaten oder Verarbeitungshilfsstoffe hinreichend unterrichtet ist, mündlich informieren. Voraussetzung ist, dass
 
 1. die nach Absatz 2 erforderlichen Angaben den Endverbrauchern auf deren Nachfrage unverzüglich vor Kaufabschluss und vor Übergabe des Erzeugnisses mitgeteilt werden,
@@ -982,33 +1154,15 @@ Es ist verboten,
 
 3. die schriftliche Aufzeichnung für die zuständige Behörde und auf Nachfrage auch für die Endverbraucher leicht zugänglich ist.
 
-### § 47 — Schäumende Getränke aus entalkoholisiertem Wein, teilweise entalkoholisiertem Wein und Wein
+Bei den betreffenden Lebensmitteln oder in einem Aushang in der Verkaufsstätte muss an gut sichtbarer Stelle, deutlich und gut lesbar darauf hingewiesen werden, dass die nach Absatz 2 erforderlichen Angaben mündlich bereitgestellt werden und eine schriftliche Aufzeichnung auf Nachfrage zugänglich ist. Absatz 3 Satz 4 gilt entsprechend.
 
-(1) Schäumende Getränke, die unter Zusatz von Kohlensäure aus entalkoholisiertem Wein hergestellt sind, dürfen, auch soweit sie nach Artikel 57 der Delegierten Verordnung (EU) 2019/33 aufgemacht sind, in den Verkehr gebracht werden, wenn sie
-
-1. weniger als 0,5 Volumenprozent Alkohol enthalten und
-
-2. als „Schäumendes Getränk aus entalkoholisiertem Wein“ auf den Flaschen, Behältnissen, Verpackungen, Getränkekarten und Preislisten bezeichnet sind.
-
-(2) Schäumende Getränke, die durch Vergärung oder unter Zusatz von Kohlensäure aus teilweise entalkoholisiertem Wein oder dem Vermischen aus entalkoholisiertem oder teilweise entalkoholisiertem Wein und Wein hergestellt sind, dürfen, auch soweit sie nach Artikel 57 der Delegierten Verordnung (EU) 2019/33 aufgemacht sind, in den Verkehr gebracht werden, wenn sie
-
-1. mehr als 0,5 Volumenprozent und weniger als 4 Volumenprozent Alkohol enthalten und
-
-2. als „Schäumendes Getränk aus alkoholreduziertem Wein“ auf den Flaschen, Behältnissen, Verpackungen, Getränkekarten und Preislisten bezeichnet sind.
-
-(3) In den Fällen des Absatzes 1 Satz 1 Nummer 2 und des Absatzes 2 Satz 1 Nummer 2 darf der Name einer einzigen Rebsorte angegeben werden, wenn mindestens 85 Prozent des Erzeugnisses aus dieser Rebsorte hergestellt worden sind.
-
-(4) Die in den Absätzen 1 und 2 genannten Getränke dürfen nur in den Verkehr gebracht werden, wenn bei ihrer Herstellung
-
-1. kein Wasser zugesetzt worden ist und
-
-2. zur Süßung, sofern sie gesüßt worden sind, ausschließlich Saccharose Traubenmost oder rektifiziertes Traubenmostkonzentrat zugesetzt worden sind.
+### § 47 — (weggefallen)
 
 ### § 48 — (weggefallen)
 
 -
 
-### § 49 — Art der Aufmachung
+### § 49 — Art der Aufmachung (zu § 21 Absatz 1 Nummer 4 und § 24 Absatz 3 Nummer 5 des Weingesetzes)
 
 (1) (weggefallen)
 
@@ -1020,7 +1174,7 @@ Es ist verboten,
 
 (5) Bei der Flaschenausstattung, auf Preisangeboten oder in der Werbung darf eine Marke (Wort- oder Bildzeichen) neben der Weinbezeichnung nur verwendet werden, wenn sie von der Weinbezeichnung deutlich abgehoben ist.
 
-### § 50 — Angabe des Loses
+### § 50 — Angabe des Loses (zu § 24 Absatz 2 Nummer 1 und 2 und Absatz 3 Nummer 5 des Weingesetzes)
 
 (1) Erzeugnisse dürfen nur in den Verkehr gebracht werden, wenn sie mit einer gut sichtbaren, deutlich lesbaren sowie unverwischbar angebrachten Angabe gekennzeichnet sind, aus der das Los zu ersehen ist, zu dem sie gehören. Die Angabe muss aus einer Buchstaben-Kombination, Ziffern-Kombination oder Buchstaben-/Ziffern-Kombination bestehen. Der Angabe ist der Buchstabe "L" voranzustellen, soweit sie sich nicht deutlich von den anderen Angaben der Kennzeichnung unterscheidet.
 
@@ -1028,7 +1182,13 @@ Es ist verboten,
 
 (3) Absatz 1 gilt, mit Ausnahme weinhaltiger Getränke, aromatisierter Weine, aromatisierter weinhaltiger Getränke und aromatisierter weinhaltiger Cocktails, nicht für Erzeugnisse, soweit diese
 
-1. unmittelbar von einem landwirtschaftlichen Betrieba)an Lager-, Aufmachungs-, Abfüll- oder Verpackungsstellen verkauft oder verbracht werden,b)an Erzeugerorganisationen weitergeleitet werden oderc)zur sofortigen Verwendung in einem in Betrieb befindlichen Zubereitungs- oder Verarbeitungssystem gesammelt werden, an Lager-, Aufmachungs-, Abfüll- oder Verpackungsstellen verkauft oder verbracht werden, an Erzeugerorganisationen weitergeleitet werden oder zur sofortigen Verwendung in einem in Betrieb befindlichen Zubereitungs- oder Verarbeitungssystem gesammelt werden,
+1. unmittelbar von einem landwirtschaftlichen Betrieb
+
+a) an Lager-, Aufmachungs-, Abfüll- oder Verpackungsstellen verkauft oder verbracht werden,
+
+b) an Erzeugerorganisationen weitergeleitet werden oder
+
+c) zur sofortigen Verwendung in einem in Betrieb befindlichen Zubereitungs- oder Verarbeitungssystem gesammelt werden,
 
 2. erst in der Verkaufsstätte auf Anfrage des Käufers oder im Hinblick auf ihre alsbaldige Abgabe an den Verbraucher abgefüllt oder verpackt und dort abgegeben werden.
 
@@ -1046,7 +1206,7 @@ Es ist verboten,
 
 ### § 52 — Straftaten
 
-(1) Nach § 48 Absatz 1 Nummer 2, Absatz 2, 3 des Weingesetzes wird bestraft, wer vorsätzlich oder fahrlässig
+(1) Nach § 48 Absatz 1 Nummer 2 des Weingesetzes wird bestraft, wer
 
 1. entgegen § 11 Absatz 1 ein anderes Behandlungsverfahren anwendet oder einen anderen Stoff zusetzt,
 
@@ -1086,9 +1246,7 @@ Es ist verboten,
 
 ### § 53 — Ordnungswidrigkeiten
 
-(1) Wer eine in § 52 Absatz 2 bezeichnete Handlung fahrlässig begeht, handelt nach § 50 Absatz 1 des Weingesetzes ordnungswidrig.
-
-(2) Ordnungswidrig im Sinne des § 50 Absatz 2 Nummer 4 des Weingesetzes handelt, wer vorsätzlich oder fahrlässig
+Ordnungswidrig im Sinne des § 50 Absatz 2 Nummer 4 des Weingesetzes handelt, wer vorsätzlich oder fahrlässig
 
 1. entgegen § 14 ein Erzeugnis gewerbsmäßig verarbeitet, befördert, lagert, verwertet oder in den Verkehr bringt,
 
@@ -1104,7 +1262,11 @@ Es ist verboten,
 
 8. entgegen § 28 Satz 4 eine Eintragung oder eine Angabe nicht, nicht richtig oder nicht in der vorgeschriebenen Weise macht,
 
-9. a)entgegen § 30 Absatz 1 eine Auszeichnung oder ein Gütezeichen angibt,b)entgegen § 31, § 32 Absatz 1, 5 Satz 1 oder 3, Absatz 7 oder 8, § 33 Absatz 1 oder 4, § 34, § 34a Absatz 1, oder § 41 Angaben oder Bezeichnungen verwendet oder gebraucht,ohne dass die dort bezeichneten Erzeugnisse den festgelegten Anforderungen entsprechen, entgegen § 30 Absatz 1 eine Auszeichnung oder ein Gütezeichen angibt, entgegen § 31, § 32 Absatz 1, 5 Satz 1 oder 3, Absatz 7 oder 8, § 33 Absatz 1 oder 4, § 34, § 34a Absatz 1, oder § 41 Angaben oder Bezeichnungen verwendet oder gebraucht,
+9. a) entgegen § 30 Absatz 1 eine Auszeichnung oder ein Gütezeichen angibt,
+
+b) entgegen § 31, § 32 Absatz 1, 5 Satz 1 oder 3, Absatz 7 oder 8, § 33 Absatz 1 oder 4, § 34, § 34a Absatz 1, oder § 41 Angaben oder Bezeichnungen verwendet oder gebraucht,
+
+ohne dass die dort bezeichneten Erzeugnisse den festgelegten Anforderungen entsprechen,
 
 10. entgegen § 32 Absatz 4 eine Bezeichnung nicht angibt,
 
@@ -1112,7 +1274,7 @@ Es ist verboten,
 
 12. entgegen § 32a eine dort genannte Bezeichnung verwendet,
 
-13. entgegen § 32c Absatz 1 eine dort genannte Bezeichnung verwendet,
+13. (weggefallen)
 
 14. (weggefallen)
 
@@ -1149,6 +1311,8 @@ Es ist verboten,
 1. in den Verkehr gebracht worden sind, weiter ohne die Angabe nach § 50 Absatz 1,
 
 2. etikettiert worden sind, ohne die Angabe nach § 50 Absatz 1
+
+in den Verkehr gebracht werden.
 
 (3) Soweit in Rechtsakten der Europäischen Gemeinschaft nichts anderes bestimmt ist, dürfen
 
@@ -1188,6 +1352,8 @@ Es ist verboten,
 
 2. bis zum Aufbrauchen der Bestände in den Verkehr gebracht
 
+werden.
+
 (16) Erzeugnisse aus Trauben bis einschließlich des Erntejahrgangs 2025 dürfen nach der bis zum Ablauf des 7. Mai 2021 geltenden Fassung des § 39 gekennzeichnet und bis zum Aufbrauchen der Bestände in den Verkehr gebracht werden.
 
 (17) Erzeugnisse aus Trauben bis einschließlich des Erntejahrgangs 2025 dürfen nach der bis zum 7. Mai 2021 geltenden Fassung des § 42 Absatz 2 gekennzeichnet und bis zum Aufbrauchen der Bestände in den Verkehr gebracht werden. Abweichend von § 42 Absatz 2 dürfen Erzeugnisse aus Trauben bis einschließlich des Erntejahrgangs 2020 nach den bis zum Ablauf des 7. Mai 2021 geltenden Vorschriften gekennzeichnet und bis zum Aufbrauchen der Bestände in den Verkehr gebracht werden.
@@ -1202,13 +1368,49 @@ Es ist verboten,
 
 (22) Soweit nach den in den Artikeln 90 und 91 der Verordnung (EU) 2024/1143 enthaltenen Übergangsbestimmungen durch die Verordnung (EU) 2024/1143 aufgehobene oder geänderte Vorschriften der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 922/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007 (ABl. L 347 vom 20.12.2013, S. 671) in ihrer jeweils in Bezug genommenen Fassung weiterhin Anwendung finden, ist § 39a Absatz 2 Satz 2 und Absatz 3 Satz 2 in der bis zum 27. Juni 2024 geltenden Fassung weiter anzuwenden.
 
-### Anlage 1 — Grundsätze zur Anerkennung von Witterungsverhältnissen als für den Weinanbau außergewöhnlich ungünstige Witterungsverhältnisse
+(23) Abweichend von § 30 dürfen für Erzeugnisse aus Trauben die Bezeichnungen „Erstes Gewächs“ und „Großes Gewächs“ bis einschließlich des Erntejahrgangs 2030, spätestens aber bis zur Wirksamkeit der Geschäfts- und Prüfungsordnung einschließlich der Vergabeanforderungen gemäß § 30 Absatz 5, nach den bis zum Ablauf des 1. September 2026 geltenden Vorschriften verwendet und bis zum Aufbrauchen der Bestände in den Verkehr gebracht werden.
+
+(24) Abweichend von § 32a darf für Erzeugnisse aus Trauben die Bezeichnung „Classic“ bis einschließlich des Erntejahrgangs 2028 nach den bis zum Ablauf des 1. September 2026 geltenden Vorschriften verwendet und bis zum Aufbrauchen der Bestände in den Verkehr gebracht werden.
+
+(25) Abweichend von § 34a darf für Erzeugnisse aus Trauben die Bezeichnung „Crémant“ bis einschließlich des Erntejahrgangs 2028 nach den bis zum Ablauf des 1. September 2026 geltenden Vorschriften verwendet und bis zum Aufbrauchen der Bestände in den Verkehr gebracht werden.
+
+### Anlage 1 — Grundsätze zur Anerkennung von Witterungsverhältnissen als für den Weinanbau außergewöhnlich ungünstige Witterungsverhältnisse (zu § 15 Absatz 3a Weinverordnung)
+
+(Fundstelle: BGBl. I 2018, 2481)
 
 Den Weinanbau betreffend werden Witterungsverhältnisse als außergewöhnlich ungünstig angesehen, wenn entweder die unter Nummer 1 oder Nummer 2 dargestellten Bedingungen anhand der Berechnungen des Deutschen Wetterdienstes (DWD) erfüllt sind:
 
-1. Niederschlag, Temperatur, Sonnenscheindauer/Globalstrahlung –Für die Monate Mai bis September werden die Niederschlags-, Temperatur- und Sonnenschein-/Globalstrahlungswerte erfasst.–Die monatlichen Abweichungen von Niederschlägen, Temperatur und Sonnenscheindauer/Globalstrahlung vom langjährigen Mittel der Monate Mai bis September werden mit den langjährigen Standardabweichungen dieser Monate normiert.–Die normierten Monatswerte werden folgend gewichtet:o 0,50:Mai, Junio 0,75:Julio 1,00:August, September.–Die normierten, gewichteten Werte der Monate, die überdurchschnittliche Niederschläge, unterdurchschnittliche Temperaturen und unterdurchschnittliche Sonnenscheindauer/Globalstrahlung hatten, erhalten ein negatives Vorzeichen.–Für jedes der drei Elemente werden die normierten, gewichteten Werte über die Monate Mai bis September zu einer Gesamtsumme aufaddiert.–Bei einer mittleren Monatsverteilung wird eine Gesamtsumme von 0 erzielt. Wenn ungünstige Bedingungen im Jahr geherrscht haben, wird die Gesamtsumme negativ sein. Wird eine Gesamtsumme von –4 unterschritten, ist von ungünstigen Witterungsbedingungen auszugehen. Für die Monate Mai bis September werden die Niederschlags-, Temperatur- und Sonnenschein-/Globalstrahlungswerte erfasst. Die monatlichen Abweichungen von Niederschlägen, Temperatur und Sonnenscheindauer/Globalstrahlung vom langjährigen Mittel der Monate Mai bis September werden mit den langjährigen Standardabweichungen dieser Monate normiert. Die normierten Monatswerte werden folgend gewichtet:o 0,50:Mai, Junio 0,75:Julio 1,00:August, September. Mai, Juni Juli August, September. Die normierten, gewichteten Werte der Monate, die überdurchschnittliche Niederschläge, unterdurchschnittliche Temperaturen und unterdurchschnittliche Sonnenscheindauer/Globalstrahlung hatten, erhalten ein negatives Vorzeichen. Für jedes der drei Elemente werden die normierten, gewichteten Werte über die Monate Mai bis September zu einer Gesamtsumme aufaddiert. Bei einer mittleren Monatsverteilung wird eine Gesamtsumme von 0 erzielt. Wenn ungünstige Bedingungen im Jahr geherrscht haben, wird die Gesamtsumme negativ sein. Wird eine Gesamtsumme von –4 unterschritten, ist von ungünstigen Witterungsbedingungen auszugehen.
+1. Niederschlag, Temperatur, Sonnenscheindauer/Globalstrahlung
 
-2. Niederschläge, relative Feuchte, Benetzungsstunden, die in der Reifephase zu Fäulnis an den Trauben führen können –Für die Monate August und September werden die Niederschläge, die relative Feuchte und die Benetzungsstunden erfasst.–Die monatlichen Abweichungen von Niederschlägen, relativer Feuchte und von Benetzungsstunden vom langjährigen Mittel der Monate August und September werden mit den jeweiligen langjährigen Standardabweichungen dieser Monate normiert.–Die normierten Werte der Monate August und September, die überdurchschnittliche Niederschläge, relative Feuchte und überdurchschnittliche Benetzungsstunden hatten, erhalten ein negatives Vorzeichen.–Für jedes der drei Elemente (überdurchschnittliche Niederschläge, relative Feuchte und überdurchschnittliche Benetzungsstunden) werden die normierten Werte für die Monate August und September zu einer Gesamtsumme aufaddiert.–Bei der mittleren Monatsverteilung wird eine Gesamtsumme von 0 erzielt. Wenn ungünstige Bedingungen im Jahr geherrscht haben, wird die Gesamtsumme negativ sein. Wird eine Gesamtsumme von –3 unterschritten, ist von ungünstigen Witterungsbedingungen auszugehen. Für die Monate August und September werden die Niederschläge, die relative Feuchte und die Benetzungsstunden erfasst. Die monatlichen Abweichungen von Niederschlägen, relativer Feuchte und von Benetzungsstunden vom langjährigen Mittel der Monate August und September werden mit den jeweiligen langjährigen Standardabweichungen dieser Monate normiert. Die normierten Werte der Monate August und September, die überdurchschnittliche Niederschläge, relative Feuchte und überdurchschnittliche Benetzungsstunden hatten, erhalten ein negatives Vorzeichen. Für jedes der drei Elemente (überdurchschnittliche Niederschläge, relative Feuchte und überdurchschnittliche Benetzungsstunden) werden die normierten Werte für die Monate August und September zu einer Gesamtsumme aufaddiert. Bei der mittleren Monatsverteilung wird eine Gesamtsumme von 0 erzielt. Wenn ungünstige Bedingungen im Jahr geherrscht haben, wird die Gesamtsumme negativ sein. Wird eine Gesamtsumme von –3 unterschritten, ist von ungünstigen Witterungsbedingungen auszugehen.
+– Für die Monate Mai bis September werden die Niederschlags-, Temperatur- und Sonnenschein-/Globalstrahlungswerte erfasst.
+
+– Die monatlichen Abweichungen von Niederschlägen, Temperatur und Sonnenscheindauer/Globalstrahlung vom langjährigen Mittel der Monate Mai bis September werden mit den langjährigen Standardabweichungen dieser Monate normiert.
+
+– Die normierten Monatswerte werden folgend gewichtet:
+
+o 0,50: Mai, Juni
+
+o 0,75: Juli
+
+o 1,00: August, September.
+
+– Die normierten, gewichteten Werte der Monate, die überdurchschnittliche Niederschläge, unterdurchschnittliche Temperaturen und unterdurchschnittliche Sonnenscheindauer/Globalstrahlung hatten, erhalten ein negatives Vorzeichen.
+
+– Für jedes der drei Elemente werden die normierten, gewichteten Werte über die Monate Mai bis September zu einer Gesamtsumme aufaddiert.
+
+– Bei einer mittleren Monatsverteilung wird eine Gesamtsumme von 0 erzielt. Wenn ungünstige Bedingungen im Jahr geherrscht haben, wird die Gesamtsumme negativ sein. Wird eine Gesamtsumme von –4 unterschritten, ist von ungünstigen Witterungsbedingungen auszugehen.
+
+2. Niederschläge, relative Feuchte, Benetzungsstunden, die in der Reifephase zu Fäulnis an den Trauben führen können
+
+– Für die Monate August und September werden die Niederschläge, die relative Feuchte und die Benetzungsstunden erfasst.
+
+– Die monatlichen Abweichungen von Niederschlägen, relativer Feuchte und von Benetzungsstunden vom langjährigen Mittel der Monate August und September werden mit den jeweiligen langjährigen Standardabweichungen dieser Monate normiert.
+
+– Die normierten Werte der Monate August und September, die überdurchschnittliche Niederschläge, relative Feuchte und überdurchschnittliche Benetzungsstunden hatten, erhalten ein negatives Vorzeichen.
+
+– Für jedes der drei Elemente (überdurchschnittliche Niederschläge, relative Feuchte und überdurchschnittliche Benetzungsstunden) werden die normierten Werte für die Monate August und September zu einer Gesamtsumme aufaddiert.
+
+– Bei der mittleren Monatsverteilung wird eine Gesamtsumme von 0 erzielt. Wenn ungünstige Bedingungen im Jahr geherrscht haben, wird die Gesamtsumme negativ sein. Wird eine Gesamtsumme von –3 unterschritten, ist von ungünstigen Witterungsbedingungen auszugehen.
 
 Als außergewöhnlich ungünstige Witterungsverhältnisse werden ebenfalls anerkannt, Witterungsverhältnisse, die eine Anhebung des natürlichen Alkoholgehaltes um 0,5 Volumenprozent im Weinbau erforderlich machen und durch das Verfahren nach Nummer 1 und Nummer 2 nicht erfasst werden, insbesondere Extremwetterereignisse wie Hagel, Dürre/extreme Trockenheit und Frostereignisse.
 
@@ -1224,7 +1426,9 @@ Das massenweise witterungsbedingte Auftreten von Schadinsekten, wie z. B. der Ki
 
 ### Anlage 6 — (weggefallen)
 
-### Anlage 7 — (zu § 13 Absatz 1)
+### Anlage 7 — (zu § 13 Absatz 1) Gehalt an Stoffen
+
+(Fundstelle des Originaltextes: BGBl. I 2009, 862)
 
 1. Wein,
 
@@ -1250,11 +1454,274 @@ Das massenweise witterungsbedingte Auftreten von Schadinsekten, wie z. B. der Ki
 
 12. aromatisierte weinhaltige Cocktails
 
-### Anlage 7a — (zu § 13 Absatz 2)
+dürfen, wenn sie in den Verkehr gebracht werden, keinen Gehalt an Stoffen aufweisen, der, mit Ausnahme des in Buchstabe h genannten Gehalts bei den in Nummer 2 und 3 aufgeführten Erzeugnissen, folgende Werte übersteigt:
+
+|  |  |  | Milligramm in einem Liter |
+| --- | --- | --- | --- |
+| a) | Aluminium | 8,00 |  |
+| b) | Arsen | 0,10 |  |
+| c) | Blei | 0,25 |  |
+| d) | Bor, berechnet als Borsäure | 80 |  |
+| e) | Brom, gesamtes | 1,00 |  |
+| f) | Fluor |  |  |
+|  | a) | nicht aus Kryolith behandelten Rebpflanzungen | 1 |
+|  | b) | aus Kryolith behandelten Rebpflanzungen | 3 |
+| g) | Cadmium | 0,01 |  |
+| h) | Kupfer | 2,00 |  |
+| i) | Zink | 5,00 |  |
+| j) | Zinn | 1,00 |  |
+| k) | Trichlormethan | 0,10 |  |
+| l) | Trichlorethen | 0,10 |  |
+| m) | Tetrachlorethen | 0,10 |  |
+| n) | Trichlormethan, Trichlorethen und Tetrachlorethen zusammen | 0,20. |  |
+
+Der in Satz 1 genannte Wert für Blei gilt für Wein, Schaumwein, aromatisierten Wein, aromatisierte weinhaltige Getränke und aromatisierte weinhaltige Cocktails, soweit die zu ihrer Herstellung verwendeten Erzeugnisse aus der Ernte 2000 oder früheren Ernten stammen.
+
+### Anlage 7a — (zu § 13 Absatz 2) Stoffe
+
+(Fundstelle des Originaltextes: BGBl. I 2009, 863 - 865)
+
+Stoffe
+
+| Abschnitt 1 |  |
+| --- | --- |
+| 1. | 1,1-Dichlor-2,2- bis (4-ethylphenyl) ethan |
+| 2. | 2,4-D (Summe von 2,4-D und seiner Ester, ausgedrückt als 2,4-D) |
+| 3. | 2,4-DB |
+| 4. | 2,4,5-T einschließlich Salze und Ester |
+| 5. | Abamectin (Summe von Avermectin B 1a, Avermectin B 1b und Delta-8,9-Isomer von Avermectin B 1a) |
+| 6. | Acephat |
+| 7. | Acetamiprid |
+| 8. | Acibenzolar-S-methyl |
+| 9. | Aldicarb, Aldicarb-sulfoxid, Aldoxycarb (insgesamt berechnet als Aldicarb) |
+| 10. | Amitraz, einschließlich aller Metaboliten, die die 2,4-Dimethylanilingruppe enthalten (insgesamt bezeichnet als Amitraz) |
+| 11. | Amitrol |
+| 12. | Aramite |
+| 13. | Atrazin |
+| 14. | Azimsulfuron |
+| 15. | Azinphos-ethyl |
+| 16. | Azinphos-methyl |
+| 17. | Azocyclotin und Cyhexatin (Summe von Azocyclotin und Cyhexatin, berechnet als Cyhexatin) |
+| 18. | Azoxystrobin |
+| 19. | Barban, Chlorbufam (insgesamt einschließlich Abbau- und Reaktionsprodukte, soweit sie noch die 3-Chloranilin-Gruppe enthalten, berechnet als 3-Chloranilin) |
+| 20. | Benalaxyl |
+| 21. | Benfuracarb |
+| 22. | Benomyl, Carbendazim, Thiophanat-methyl (insgesamt berechnet als Carbendazim) |
+| 23. | Bentazon (Summe von Bentazon und den 6-OH- und 8-OH-Bentazon-Konjugaten, ausgedrückt als Bentazon) |
+| 24. | Bifenazat |
+| 25. | Bifenthrin |
+| 26. | Binapacryl |
+| 27. | Bitertanol |
+| 28. | Bromophos-ethyl |
+| 29. | Bromoxynil |
+| 30. | Brompropylat |
+| 31. | Camphechlor (Toxaphen) |
+| 32. | Captafol |
+| 33. | Captan, Folpet (insgesamt) |
+| 34. | Carbaryl |
+| 35. | Carbofuran, 3-Hydroxycarbofuran (insgesamt berechnet als Carbofuran) |
+| 36. | Carbosulfan |
+| 37. | Carfentrazone-ethyl |
+| 38. | Chinomethionat |
+| 39. | Chlorbensid |
+| 40. | Chlorbenzilat |
+| 41. | Chlorfenapyr |
+| 42. | Chlorfenson |
+| 43. | Chlorfenvinphos (Summe der E- und Z-Isomere) |
+| 44. | Chlormequat (berechnet als Chlormequat-Kation) |
+| 45. | Chloroxuron |
+| 46. | Chlorpropham |
+| 47. | Chlorpyrifos |
+| 48. | Chlorpyrifos-methyl |
+| 49. | Chlorthalonil |
+| 50. | Chlozolinat |
+| 51. | Cinidon-ethyl |
+| 52. | Clofentezin |
+| 53. | Cyazofamid |
+| 54. | Cyclanilid |
+| 55. | Cyfluthrin einschließlich anderer verwandter Isomerengemische (Summe der Isomeren) |
+| 56. | Cyhalofop-butyl |
+| 57. | Cypermethrin einschließlich anderer verwandter Isomerengemische (Summe der Isomeren) |
+| 58. | Cyromazin |
+| 59. | Daminozid, 1,1-Dimethylhydrazin (insgesamt berechnet als Daminozid) |
+| 60. | DDT (Summe aus p,p‘-DDT, o,p‘-DDT, p,p‘-DDE und p,p‘-TDE (DDD), berechnet als DDT) |
+| 61. | Deiquat einschließlich Salze (insgesamt berechnet als Deiquat) |
+| 62. | Deltamethrin |
+| 63. | Demeton-S-methyl, Oxydemeton-methyl, Demeton-S-methyl-sulfon (insgesamt berechnet als Demeton-S-methyl) |
+| 64. | Desmedipham |
+| 65. | Diallat, Triallat (insgesamt berechnet als Triallat) |
+| 66. | Diazinon |
+| 67. | Dibromethan |
+| 68. | Dichlorfluanid |
+| 69. | Dichlorprop, Dichlorprop-P einschließlich Salze und Ester (insgesamt berechnet als Dichlorprop) |
+| 70. | Dichlorvos |
+| 71. | Dicofol (insgesamt) |
+| 72. | Dimethenamid-p |
+| 73. | Dimethoat |
+| 74. | Dinoseb, Dinosebsalze (insgesamt berechnet als Dinoseb) |
+| 75. | Dinoterb |
+| 76. | Dioxathion |
+| 77. | Diphenylamin |
+| 78. | Diquat |
+| 79. | Disulfoton, Disulfoton-sulfoxid, Disulfoton-sulfon, Disulfoton-oxon, Disulfoton-oxon-sulfoxid, Disulfoton-oxon-sulfon (insgesamt berechnet als Disulfoton) |
+| 80. | Dithiocarbamate, ausgedrückt als CS₂, einschließlich Maneb, Mancozeb, Metiram, Propineb, Thiram und Ziram |
+| 81. | DNOC |
+| 82. | Dodin |
+| 83. | Endosulfan (α- und β-Isomer), Endosulfansulfat (insgesamt berechnet als Endosulfan) |
+| 84. | Endrin |
+| 85. | Ethephon |
+| 86. | Ethion |
+| 87. | Ethofumesat |
+| 88. | Ethoxysulfuron |
+| 89. | Etoxazol |
+| 90. | Famoxadon |
+| 91. | Fenamidon |
+| 92. | Fenarimol |
+| 93. | Fenbutatinoxid |
+| 94. | Fenchlorphos einschließlich Fenchlorphos-oxon (insgesamt berechnet als Fenchlorphos) |
+| 95. | Fenamiphos (Summe von Fenamiphos und seinem Sulfoxid sowie Sulfon, ausgedrückt als Fenamiphos) |
+| 96. | Fenhexamid |
+| 97. | Fenitrothion |
+| 98. | Fenpropimorph |
+| 99. | Fenthion |
+| 100. | Fentin-acetat, Fentin-hydroxid (insgesamt berechnet als Fentin) |
+| 101. | Fenvalerat und Esfenvalerat (Summe der RR- und SS- sowie der RS- und SR-Isomeren) |
+| 102. | Flazasulfuron |
+| 103. | Florasulam |
+| 104. | Flucythrinat (Summe der Isomeren, berechnet als Flucythrinat) |
+| 105. | Flufenacet |
+| 106. | Flumioxazin |
+| 107. | Flupyrsulfuron-methyl |
+| 108. | Fluroxypyr einschließlich Ester |
+| 109. | Flurtamone |
+| 110. | Foramsulfuron |
+| 111. | Formothion |
+| 112. | Fosthiazat |
+| 113. | Furathiocarb |
+| 114. | Glyphosat |
+| 115. | Heptachlor, Heptachlorepoxid (insgesamt berechnet als Heptachlor) |
+| 116. | Hexachlorobenzol |
+| 117. | Hexaconazol |
+| 118. | Imazalil |
+| 119. | Imazamox |
+| 120. | Imazosulfuron |
+| 121. | Iodsulfuron-Methyl-Natrium |
+| 122. | Indoxacarb |
+| 123. | Ioxynil |
+| 124. | Iprodion |
+| 125. | Iprovalicarb |
+| 126. | Isoproturon |
+| 127. | Isoxaflutol |
+| 128. | Kresoxim-methyl |
+| 129. | Kupferverbindungen (insgesamt berechnet als Kupfer) |
+| 130. | Lambda-Cyhalothrin |
+| 131. | Lindan |
+| 132. | Linuron |
+| 133. | Malathion, Malaoxon (insgesamt) |
+| 134. | Maleinsäurehydrazid und seine Konjugate (berechnet als Maleinsäurehydrazid) |
+| 135. | MCPA, MCPB |
+| 136. | Mecarbam |
+| 137. | Mecoprop (Summe von Mecoprop-P und Mecoprop, ausgedrückt als Mecoprop) |
+| 138. | Mepanipyrim |
+| 139. | Mesotrion |
+| 140. | Mesosulfuron-methyl |
+| 141. | Metalaxyl |
+| 142. | Metalaxyl-M |
+| 143. | Methacrifos |
+| 144. | Methamidophos |
+| 145. | Methidathion |
+| 146. | Metholachlor |
+| 147. | Methomyl, Thiodicarb (insgesamt berechnet als Methomyl) |
+| 148. | Methoxychlor |
+| 149. | Methoxyfenozid |
+| 150. | 1-Methylcyclopropen |
+| 151. | Methylbromid |
+| 152. | Metsulfuron-methyl |
+| 153. | Mevinphos |
+| 154. | Milbemectin (Summe aus MA 4 + 8,9Z-MA 4) |
+| 155. | Molinat |
+| 156. | Monolinuron |
+| 157. | Myclobutanil |
+| 158. | Omethoat |
+| 159. | Oxadiargyl |
+| 160. | Oxamyl |
+| 161. | Oxasulfuron |
+| 162. | Oxydemeton-methyl |
+| 163. | Paraquat einschließlich Salze |
+| 164. | Parathion, Paraoxon (insgesamt) |
+| 165. | Parathion-methyl, Paraoxon-methyl (insgesamt) |
+| 166. | Pendimethalin |
+| 167. | Penconazol |
+| 168. | Permethrin (Summe der Isomeren) |
+| 169. | Pethoxamid |
+| 170. | Phenmedipham |
+| 171. | Phorat, Phorat-sulfoxid, Phorat-sulfon, Phorat-oxon, Phorat-oxon-sulfoxid, Phorat-oxon-sulfon (insgesamt berechnet als Phorat) |
+| 172. | Phosalon |
+| 173. | Phosphamidon |
+| 174. | Picolinafen |
+| 175. | Picoxystrobin |
+| 176. | Pirimiphosmethyl |
+| 177. | Prochloraz (Summe von Prochloraz und seiner Metaboliten, die die 2, 4, 6-Trichlorphenol-Gruppe enthalten, berechnet als Prochloraz) |
+| 178. | Procymidon |
+| 179. | Profenofos |
+| 180. | Prohexadion |
+| 181. | Propham |
+| 182. | Propiconazol |
+| 183. | Propoxur |
+| 184. | Propoxycarbazone |
+| 185. | Propyzamid |
+| 186. | Prosulfuron |
+| 187. | Pymetrozin |
+| 188. | Pyraclostrobin |
+| 189. | Pyraflufen-ethyl |
+| 190. | Pyrazophos |
+| 191. | Pyrethrine (Summe der Pyrethrine I und II, Cinerine I und II, Allethrin, Barthrin, Cyclethrin, Furethrin) |
+| 192. | Pyridat (Summe von Pyridat, seinem Hydrolyseprodukt CL 9673 und der hydrolysierbaren CL-9673-Konjugate, ausgedrückt als Pyridat) |
+| 193. | Pyrimethanil |
+| 194. | Quinalphos |
+| 195. | Quinoxyfen |
+| 196. | Quintozen (Summe von Quintozen und Pentachloranilin, ausgedrückt als Quintozen) |
+| 197. | Resmethrin einschließlich anderer verwandter Isomerengemische (Summe aller Isomere) |
+| 198. | Rimsulfuron |
+| 199. | Spiroxamin |
+| 200. | Silthiofam |
+| 201. | Sulfosulfuron |
+| 202. | Tecnazen |
+| 203. | TEPP |
+| 204. | Thiabendazol |
+| 205. | Thiacloprid |
+| 206. | Thifensulfuron-methyl |
+| 207. | Thiram |
+| 208. | Tolylfluanid (Summe von Tolylfluanid und Dimethylaminosulfotoluidid) |
+| 209. | Triadimefon und Triadimenol (Summe von Triadimefon und Triadimenol) |
+| 210. | Triasulfuron |
+| 211. | Triazophos |
+| 212. | Tribenuron-methyl |
+| 213. | Trichorfon |
+| 214. | Tridemorph |
+| 215. | Trifloxystrobin |
+| 216. | Triforin |
+| 217. | Trimethylsulfonium-Kation |
+| 218. | Triticonazol |
+| 219. | Vamidothion, Vamidothion-Sulfoxid (insgesamt berechnet als Vamidothion) |
+| 220. | Vinclozolin einschließlich Abbau- und Reaktionsprodukte, soweit sie noch die 3,5-Dichloranilingruppe enthalten (insgesamt berechnet als Vinclozolin) |
+| 221. | Zoxamide |
+| Abschnitt 2 |  |
+| 1. 1,2-Dichlorethan |  |
+| 2. Aldrin und Dieldrin insgesamt, ausgedrückt als Dieldrin |  |
+| 3. Chlordan (Summe von cis- und trans-Chlordan) |  |
+| 4. Ethylenoxyd (Summe von Ethylenoxyd und 2-Chlorethanol, ausgedrückt als Ethylenoxyd) |  |
+| 5. HCH, Summe der Isomere, ausgenommen das Gamma-Isomer |  |
+| 6. Nitrofen |  |
+| 7. Summe der Quecksilberverbindungen, ausgedrückt als Quecksilber |  |
 
 ### Anlage 8 — (weggefallen)
 
-### Anlage 9 — (zu § 22 Absatz 1 und § 24 Absatz 1)
+### Anlage 9 — (zu § 22 Absatz 1 und § 24 Absatz 1) Prüfungsantrag/Sinnenprüfung
+
+(Fundstelle des Originaltextes: BGBl. I 2009, 867 - 868; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Abschnitt I. Erforderliche Angaben
 
 Der Antrag auf Zuteilung einer Prüfungsnummer nach den §§ 19 und 20 des Weingesetzes muss mindestens folgende Angaben enthalten:
 
@@ -1272,11 +1739,54 @@ Der Antrag auf Zuteilung einer Prüfungsnummer nach den §§ 19 und 20 des Weing
 
 7. (weggefallen)
 
-1. Sensorische Vorbedingungen Die nachfolgenden Vorbedingungen werden auf JA/NEIN-Entscheidung geprüft (zu den Buchstaben a bis e, ob „typisch für“); dabei bedeutet NEIN den Ausschluss von der weiteren Prüfung: a)bestimmtes Anbaugebiet bzw. Bereich,b)Prädikat; wenn nicht für das beantragte aber für ein anderes Prädikat typisch, kann der Wein für dieses zugelassen werden,c)Rebsorte; wenn angegeben aber nicht typisch, kann das Erzeugnis ohne Rebsortenangabe zugelassen werden,d)Farbe,e)Klarheit,f)Mousseux im Falle von Schaumwein und Perlwein. bestimmtes Anbaugebiet bzw. Bereich, Prädikat; wenn nicht für das beantragte aber für ein anderes Prädikat typisch, kann der Wein für dieses zugelassen werden, Rebsorte; wenn angegeben aber nicht typisch, kann das Erzeugnis ohne Rebsortenangabe zugelassen werden, Farbe, Klarheit, Mousseux im Falle von Schaumwein und Perlwein.
+Abschnitt II. Bewertung der Sinnenprüfung
 
-2. Sensorische Prüfmerkmale und Qualitätszahl a)Punkteskala PunkteIntervalleQualitätsbeschreibung54,50 – 5,00hervorragend43,50 – 4,49sehr gut32,50 – 3,49gut21,50 – 2,49zufriedenstellend10,50 – 1,49nicht zufriedenstellend0keine Bewertung, das heißt Ausschluss des Erzeugnissesb)Sensorische Prüfmerkmale und Möglichkeiten der Punktvergabe PrüfmerkmalMöglichkeiten der PunktvergabeGeruch5,04,54,03,53,02,52,01,51,00,50Geschmack5,04,54,03,53,02,52,01,51,00,50Harmonie5,04,54,03,53,02,52,01,51,00,50Harmonie ist das Zusammenwirken von Geruch, Geschmack und sensorischen Vorbedingungen. Ihre Bewertung darf gegenüber Geruch und Geschmack um höchstens 1,0 Punkt nach oben abweichen. Sind Geruch und Geschmack unterschiedlich bewertet, so gilt jeweils die höhere Punktzahl. Jedes Prüfmerkmal ist einzeln zu bewerten und seine Punktzahl niederzuschreiben. Nach Bewertung aller Prüfmerkmale dürfen die niedergeschriebenen Punktzahlen noch korrigiert werden. Alle Prüfmerkmale sind gleich wichtig (jeweils Gewichtungsfaktor 1).c)Mindestpunktzahlen und QualitätszahlDie Mindestpunktzahl für jedes einzelne Prüfmerkmal ist 1,5. Die durch 3 geteilte Summe der für Geruch, Geschmack und Harmonie erteilten Punkte ergibt die Qualitätszahl. Die Qualitätszahl muss für alle Erzeugnisse mindestens 1,50 betragen. Punkteskala PunkteIntervalleQualitätsbeschreibung54,50 – 5,00hervorragend43,50 – 4,49sehr gut32,50 – 3,49gut21,50 – 2,49zufriedenstellend10,50 – 1,49nicht zufriedenstellend0keine Bewertung, das heißt Ausschluss des Erzeugnisses Sensorische Prüfmerkmale und Möglichkeiten der Punktvergabe PrüfmerkmalMöglichkeiten der PunktvergabeGeruch5,04,54,03,53,02,52,01,51,00,50Geschmack5,04,54,03,53,02,52,01,51,00,50Harmonie5,04,54,03,53,02,52,01,51,00,50 Harmonie ist das Zusammenwirken von Geruch, Geschmack und sensorischen Vorbedingungen. Ihre Bewertung darf gegenüber Geruch und Geschmack um höchstens 1,0 Punkt nach oben abweichen. Sind Geruch und Geschmack unterschiedlich bewertet, so gilt jeweils die höhere Punktzahl. Jedes Prüfmerkmal ist einzeln zu bewerten und seine Punktzahl niederzuschreiben. Nach Bewertung aller Prüfmerkmale dürfen die niedergeschriebenen Punktzahlen noch korrigiert werden. Alle Prüfmerkmale sind gleich wichtig (jeweils Gewichtungsfaktor 1). Mindestpunktzahlen und Qualitätszahl Die Mindestpunktzahl für jedes einzelne Prüfmerkmal ist 1,5. Die durch 3 geteilte Summe der für Geruch, Geschmack und Harmonie erteilten Punkte ergibt die Qualitätszahl. Die Qualitätszahl muss für alle Erzeugnisse mindestens 1,50 betragen.
+1. Sensorische Vorbedingungen
 
-### Anlage 10 — (zu § 22 Absatz 5 und § 23 Absatz 1)
+Die nachfolgenden Vorbedingungen werden auf JA/NEIN-Entscheidung geprüft (zu den Buchstaben a bis e, ob „typisch für“); dabei bedeutet NEIN den Ausschluss von der weiteren Prüfung:
+
+a) bestimmtes Anbaugebiet bzw. Bereich,
+
+b) Prädikat; wenn nicht für das beantragte aber für ein anderes Prädikat typisch, kann der Wein für dieses zugelassen werden,
+
+c) Rebsorte; wenn angegeben aber nicht typisch, kann das Erzeugnis ohne Rebsortenangabe zugelassen werden,
+
+d) Farbe,
+
+e) Klarheit,
+
+f) Mousseux im Falle von Schaumwein und Perlwein.
+
+2. Sensorische Prüfmerkmale und Qualitätszahl
+
+a) Punkteskala
+
+| Punkte | Intervalle | Qualitätsbeschreibung |
+| --- | --- | --- |
+| 5 | 4,50 – 5,00 | hervorragend |
+| 4 | 3,50 – 4,49 | sehr gut |
+| 3 | 2,50 – 3,49 | gut |
+| 2 | 1,50 – 2,49 | zufriedenstellend |
+| 1 | 0,50 – 1,49 | nicht zufriedenstellend |
+| 0 |  | keine Bewertung, das heißt Ausschluss des Erzeugnisses |
+
+b) Sensorische Prüfmerkmale und Möglichkeiten der Punktvergabe
+
+| Prüfmerkmal | Möglichkeiten der Punktvergabe |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Geruch | 5,0 | 4,5 | 4,0 | 3,5 | 3,0 | 2,5 | 2,0 | 1,5 | 1,0 | 0,5 | 0 |
+| Geschmack | 5,0 | 4,5 | 4,0 | 3,5 | 3,0 | 2,5 | 2,0 | 1,5 | 1,0 | 0,5 | 0 |
+| Harmonie | 5,0 | 4,5 | 4,0 | 3,5 | 3,0 | 2,5 | 2,0 | 1,5 | 1,0 | 0,5 | 0 |
+
+Harmonie ist das Zusammenwirken von Geruch, Geschmack und sensorischen Vorbedingungen. Ihre Bewertung darf gegenüber Geruch und Geschmack um höchstens 1,0 Punkt nach oben abweichen. Sind Geruch und Geschmack unterschiedlich bewertet, so gilt jeweils die höhere Punktzahl. Jedes Prüfmerkmal ist einzeln zu bewerten und seine Punktzahl niederzuschreiben. Nach Bewertung aller Prüfmerkmale dürfen die niedergeschriebenen Punktzahlen noch korrigiert werden. Alle Prüfmerkmale sind gleich wichtig (jeweils Gewichtungsfaktor 1).
+
+c) Mindestpunktzahlen und Qualitätszahl
+
+Die Mindestpunktzahl für jedes einzelne Prüfmerkmal ist 1,5. Die durch 3 geteilte Summe der für Geruch, Geschmack und Harmonie erteilten Punkte ergibt die Qualitätszahl. Die Qualitätszahl muss für alle Erzeugnisse mindestens 1,50 betragen.
+
+### Anlage 10 — (zu § 22 Absatz 5 und § 23 Absatz 1) Untersuchungsbefund
+
+(Fundstelle des Originaltextes: BGBl. I 2009, 869)
 
 Der Untersuchungsbefund muss folgende Angaben enthalten:
 
@@ -1286,8 +1796,58 @@ Der Untersuchungsbefund muss folgende Angaben enthalten:
 
 3. vorgesehene Bezeichnung,
 
-4. sensorischer Befund a)bei Wein und Likörwein über Farbe, Klarheit, Geruch und Geschmack,b)bei Schaumwein und Perlwein über Farbe, Klarheit, Geruch, Geschmack sowie über die Schaumbildungs- und Perlfähigkeit (Mousseux), bei Wein und Likörwein über Farbe, Klarheit, Geruch und Geschmack, bei Schaumwein und Perlwein über Farbe, Klarheit, Geruch, Geschmack sowie über die Schaumbildungs- und Perlfähigkeit (Mousseux),
+4. sensorischer Befund
 
-5. die festgestellten analytischen Werte für a)Gesamtalkoholgehalt: Gramm im Liter und Volumenprozent,b)vorhandenen Alkoholgehalt: Gramm im Liter und Volumenprozent,c)zuckerfreier Extrakt (indirekt): Gramm im Liter,d)vergärbarer Zucker aa)vor Inversion bei Wein, Likörwein und Perlwein,bb)nach Inversion bei Schaumwein,berechnet als Invertzucker: Gramm im Liter,e)Alkohol-Restzucker-Verhältnis, sofern eine Regelung getroffen ist,f)Gesamtsäure, berechnet als Weinsäure: Gramm im Liter,g)freie schweflige Säure: Milligramm im Liter,h)gesamte schweflige Säure: Milligramm im Liter,i)relative Dichte d 20/20 bei Wein,j)Kohlensäuredruck bei Schaumwein und Perlwein: Atmosphärenüberdruck bei 20 Grad Celsius. Gesamtalkoholgehalt: Gramm im Liter und Volumenprozent, vorhandenen Alkoholgehalt: Gramm im Liter und Volumenprozent, zuckerfreier Extrakt (indirekt): Gramm im Liter, vergärbarer Zucker aa)vor Inversion bei Wein, Likörwein und Perlwein,bb)nach Inversion bei Schaumwein,berechnet als Invertzucker: Gramm im Liter, vor Inversion bei Wein, Likörwein und Perlwein, nach Inversion bei Schaumwein, Alkohol-Restzucker-Verhältnis, sofern eine Regelung getroffen ist, Gesamtsäure, berechnet als Weinsäure: Gramm im Liter, freie schweflige Säure: Milligramm im Liter, gesamte schweflige Säure: Milligramm im Liter, relative Dichte d 20/20 bei Wein, Kohlensäuredruck bei Schaumwein und Perlwein: Atmosphärenüberdruck bei 20 Grad Celsius.
+a) bei Wein und Likörwein über Farbe, Klarheit, Geruch und Geschmack,
 
-### Anlage 11 — (zu § 26 Absatz 2 und § 45 Absatz 2)
+b) bei Schaumwein und Perlwein über Farbe, Klarheit, Geruch, Geschmack sowie über die Schaumbildungs- und Perlfähigkeit (Mousseux),
+
+5. die festgestellten analytischen Werte für
+
+a) Gesamtalkoholgehalt: Gramm im Liter und Volumenprozent,
+
+b) vorhandenen Alkoholgehalt: Gramm im Liter und Volumenprozent,
+
+c) zuckerfreier Extrakt (indirekt): Gramm im Liter,
+
+d) vergärbarer Zucker
+
+aa) vor Inversion bei Wein, Likörwein und Perlwein,
+
+bb) nach Inversion bei Schaumwein,
+
+berechnet als Invertzucker: Gramm im Liter,
+
+e) Alkohol-Restzucker-Verhältnis, sofern eine Regelung getroffen ist,
+
+f) Gesamtsäure, berechnet als Weinsäure: Gramm im Liter,
+
+g) freie schweflige Säure: Milligramm im Liter,
+
+h) gesamte schweflige Säure: Milligramm im Liter,
+
+i) relative Dichte d 20/20 bei Wein,
+
+j) Kohlensäuredruck bei Schaumwein und Perlwein: Atmosphärenüberdruck bei 20 Grad Celsius.
+
+### Anlage 11 — (zu § 26 Absatz 2 und § 45 Absatz 2) Abkürzungen der Bundesländer bei der Angabe von Kennziffern
+
+(Fundstelle des Originaltextes: BGBl. I 2009, 870)
+
+| Baden-Württemberg: | BW-, |
+| --- | --- |
+| Bayern: | BY-, |
+| Berlin: | BE-, |
+| Brandenburg: | BB-, |
+| Bremen: | HB-, |
+| Hamburg: | HH-, |
+| Hessen: | HE-, |
+| Mecklenburg-Vorpommern: | MV-, |
+| Niedersachsen: | NI-, |
+| Nordrhein-Westfalen: | NW-, |
+| Rheinland-Pfalz: | RP-, |
+| Saarland: | SL-, |
+| Sachsen: | SN-, |
+| Sachsen-Anhalt: | ST-, |
+| Schleswig-Holstein: | SH-, |
+| Thüringen: | TH-. |

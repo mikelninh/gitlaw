@@ -22,6 +22,36 @@ Folgende von der Zentralkommission für die Rheinschifffahrt (ZKR) in Straßburg
 
 1. Beschluss vom 2. Juni 2010 über die Annahme der Schiffspersonalverordnung-Rhein – Anlage 1 zu Protokoll 8;
 
+2. Beschluss vom 8. und 9. Dezember 2010 zur Anerkennung der österreichischen, bulgarischen, rumänischen, polnischen, slowakischen und ungarischen Schifferdienstbücher – Protokoll 3;
+
+3. Beschluss vom 8. und 9. Dezember 2010 zur Anerkennung des polnischen Schiffsführerzeugnisses – Protokoll 5;
+
+4. Beschluss vom 27. Mai 2011 zur Anerkennung der slowakischen Schiffsführerzeugnisse und Radarzeugnisse – Protokoll 8;
+
+5. Beschluss vom 27. Mai 2011 zur Anerkennung der österreichischen Schiffsführerzeugnisse und Radarzeugnisse – Protokoll 10;
+
+6. Beschluss vom 6. Dezember 2007 zur Änderung der Rheinschifffahrtspolizeiverordnung (BGBl. 1994 II S. 3816), die zuletzt durch Beschluss vom 31. Mai 2006 (BGBl. 2007 II S. 874, 875) geändert worden ist – Anlage 1 zu Protokoll 21 –, hinsichtlich der angenommenen Änderungen zu § 1.10 Nummer 1 Buchstabe a und z der Rheinschifffahrtspolizeiverordnung;
+
+7. Beschluss vom 29. Mai 2008 zur Änderung der Rheinschifffahrtspolizeiverordnung – Protokoll 21;
+
+8. Beschluss vom 27. November 2008 zur Änderung der Rheinschifffahrtspolizeiverordnung – Protokoll 9;
+
+9. Beschluss vom 27. November 2008 zur Änderung der Rheinschifffahrtspolizeiverordnung – Anlage 1 zu Protokoll 10 –, hinsichtlich der angenommenen Änderungen zu § 1.01 Buchstabe t, u und v der Rheinschifffahrtspolizeiverordnung mit der Maßgabe, dass Bezug genommen wird auf die Europäische Norm EN 14744 : 2005;
+
+10. Beschluss vom 27. November 2008 zur Änderung der Rheinschifffahrtspolizeiverordnung – Anlage 1 zu Protokoll 11 –, hinsichtlich der angenommenen Änderung zu § 4.06 Satz 1 der Rheinschifffahrtspolizeiverordnung mit der Maßgabe, dass diese als § 4.06 Nummer 1 Buchstabe a Satzteil vor Satz 2 der Rheinschifffahrtspolizeiverordnung umgesetzt wird;
+
+11. Beschluss vom 3. Dezember 2009 zur Änderung der Rheinschifffahrtspolizeiverordnung – Protokoll 18;
+
+12. Beschluss vom 3. Dezember 2009 zur Änderung der Rheinschifffahrtspolizeiverordnung – Anlage 2 Abschnitt A zu Protokoll 20 –, mit Ausnahme der Änderungen zu § 11.02 Nummer 3 Tabelle Nummer 3.5 Buchstabe e Doppelbuchstabe bb und § 12.01 Nummer 1 Satzteil vor Buchstabe a und Buchstabe l, Nummer 3 zweiter Spiegelstrich und Nummer 6 Buchstabe c erster und zweiter Spiegelstrich;
+
+13. Beschluss vom 2. Juni 2010 zur Änderung der Rheinschifffahrtspolizeiverordnung – Anlage 2 zu Protokoll 8 –, hinsichtlich der mit dem Beschluss angenommenen Änderung zu § 1.08 Nummer 3 der Rheinschifffahrtspolizeiverordnung mit der Maßgabe, dass nach dem Wort „Rheinschiffsuntersuchungsordnung“ die Wörter „im Sinne des § 1 Absatz 8 der Binnenschiffsuntersuchungsordnung (Rheinschiffsuntersuchungsordnung)“ eingefügt werden;
+
+14. Beschluss vom 8. und 9. Dezember 2010 zur Änderung der Rheinschifffahrtspolizeiverordnung – Protokoll 24;
+
+15. Beschluss vom 8. und 9. Dezember 2010 zur Änderung der Rheinschifffahrtspolizeiverordnung – Protokoll 25.
+
+Die Beschlüsse werden als Anlagen 1 bis 15 zu dieser Verordnung veröffentlicht.
+
 ### Art 2 — Ausnahmen von der Schifferpatentpflicht
 
 (1) Zur Führung von Fahrzeugen der Streitkräfte ist ein Rheinpatent nicht erforderlich.
@@ -48,17 +78,23 @@ Folgende von der Zentralkommission für die Rheinschifffahrt (ZKR) in Straßburg
 
 2. die Anerkennung von Ausbildungsstätten für die Durchführung von Lehrgängen und Auffrischungslehrgängen zur Sachkunde im Umgang mit Flüssigerdgas (LNG) als Brennstoff im Sinne der §§ 4a.03 und 4a.04 Nummer 2 Buchstabe b Satz 2, jeweils in Verbindung mit § 4a.05 Satz 2, § 4a.04 Nummer 2 Buchstabe b Satz 2 auch in Verbindung mit § 4a.03, der Schiffspersonalverordnung-Rhein
 
+ist die Generaldirektion Wasserstraßen und Schifffahrt. Die Anerkennung eines Lehrgangs oder Auffrischungslehrgangs nach Satz 1 Nummer 1 oder einer Ausbildungsstätte nach Satz 1 Nummer 2 darf widerrufen werden, wenn die Ausbildungsstätte die Inhalte eines anerkannten Lehrgangs oder Auffrischungslehrgangs ohne Zustimmung der zuständigen Behörde ändert, einen anerkannten Lehrgang oder Auffrischungslehrgang nicht mehr ordnungsgemäß durchführt oder eine stichprobenartige Kontrolle eines anerkannten Lehrgangs oder Auffrischungslehrgangs verweigert.
+
 (8) Zuständig für
 
 1. die aufgrund eines Lehrgangs im Sinne des § 4a.03 der Schiffspersonalverordnung-Rhein erfolgende erstmalige Ausstellung einer Sachkundebescheinigung für die Nutzung von Flüssigerdgas (LNG) als Brennstoff im Sinne des § 4a.02 Satz 1 in Verbindung mit § 4a.05 Satz 1 der Schiffspersonalverordnung-Rhein und
 
 2. die aufgrund eines Lehrgangs im Sinne des § 4a.03 der Schiffspersonalverordnung-Rhein erfolgende erstmalige Ausstellung einer Sachkundebescheinigung für die Nutzung von Flüssigerdgas (LNG) als Brennstoff im Sinne des § 4a.02 Satz 1 in Verbindung mit § 4a.05 Satz 1 der Schiffspersonalverordnung-Rhein und
 
+ist die von der Generaldirektion Wasserstraßen und Schifffahrt anerkannte Ausbildungsstätte.
+
 (9) Zuständige Behörden für
 
 1. die aufgrund einer von der Zentralkommission für die Rheinschifffahrt nach Anhang II § 2.19 der Binnenschiffsuntersuchungsordnung empfohlenen Schulung und erbrachter Fahrzeiten erfolgende erstmalige Ausstellung einer Sachkundebescheinigung für die Nutzung von Flüssigerdgas (LNG) als Brennstoff im Sinne des § 4a.02 Satz 1 in Verbindung mit § 9.05 der Schiffspersonalverordnung-Rhein und
 
 2. die aufgrund erbrachter Fahrzeiten erfolgende Verlängerung einer Sachkundebescheinigung für die Nutzung von Flüssigerdgas (LNG) als Brennstoff im Sinne des § 4a.02 Satz 1 in Verbindung mit § 4a.04 Nummer 2 Buchstabe a und § 4a.05 Satz 4 der Schiffspersonalverordnung-Rhein
+
+sind das Wasserstraßen- und Schifffahrtsamt Duisburg-Rhein und das Wasserstraßen- und Schifffahrtsamt Mannheim.
 
 (10) Zuständige Behörde für die Anerkennung von Basislehrgängen für Sachkundige für Fahrgastschifffahrt im Sinne des § 5.02 Satz 2 Buchstabe a und § 5.03 Satz 2 sowie von Auffrischungslehrgängen nach § 5.04 Nummer 1 der Schiffspersonalverordnung-Rhein ist die Generaldirektion Wasserstraßen und Schifffahrt. Die Anerkennung darf widerrufen werden, wenn die Ausbildungsstelle die Inhalte des anerkannten Lehrgangs ohne Zustimmung der zuständigen Behörde ändert, anerkannte Lehrgänge nicht mehr ordnungsgemäß durchführt oder eine stichprobenartige Kontrolle der Lehrgänge verweigert.
 
@@ -246,6 +282,24 @@ Es werden aufgehoben:
 
 1. Verordnung zur Einführung der Rheinpatentverordnung vom 15. Dezember 1997 (BGBl. 1997 II S. 2174), die zuletzt durch Artikel 3 § 8 der Verordnung vom 19. Dezember 2008 (BGBl. I S. 2868; 2010 I S. 380) geändert worden ist,
 
+2. Rheinpatentverordnung (BGBl. 1997 II S. 2174, 2176), die zuletzt durch Beschluss vom 23. November 2006 (BGBl. 2007 II S. 874, 893) geändert worden ist,
+
+3. Verordnung zur Einführung der Verordnung über Sicherheitspersonal in der Fahrgastschifffahrt vom 19. September 2005 (BGBl. 2005 II S. 1090), die zuletzt durch Artikel 3 § 1 der Verordnung vom 19. Dezember 2008 (BGBl. I S. 2868; 2010 I S. 380) geändert worden ist,
+
+4. Verordnung vom 25. November 2004 über Sicherheitspersonal in der Fahrgastschifffahrt (BGBl. 2005 II S. 1090, 1093),
+
+5. Verordnung zur Inkraftsetzung der Verordnung über die Erteilung von Radarpatenten vom 26. Juni 2000 (BGBl. 2000 II S. 818), die zuletzt durch Artikel 509 der Verordnung vom 31. Oktober 2006 (BGBl. I S. 2407) geändert worden ist,
+
+6. Verordnung über die Erteilung von Radarpatenten (BGBl. 2000 II S. 818, 821), die durch Beschluss vom 27./28. November 2002 (BGBl. 2003 II S. 2132, 2155) geändert worden ist,
+
+7. Verordnung über die Farbe und Lichtstärke der Bordlichter sowie die Zulassung von Signalleuchten in der Binnenschifffahrt auf Rhein und Mosel vom 16. März 1992 (BGBl. I S. 531), die zuletzt durch Artikel 3 der Verordnung vom 20. Januar 2006 (BGBl. I S. 220) geändert worden ist,
+
+8. Verordnung über die Farbe und Lichtstärke der Bordlichter sowie die Zulassung von Signalleuchten in der Binnenschifffahrt vom 28. November 2000 (BGBl. I S. 1680),
+
+9. Dreiunddreißigste Verordnung zur vorübergehenden Abweichung von der Rheinschifffahrtspolizeiverordnung vom 3. Dezember 2009 (VkBl. 2009 S. 813), die zuletzt durch Artikel 1 der Verordnung vom 24. Februar 2011 (VkBl. 2011 S. 240) geändert worden ist,
+
+10. § 1 Absatz 2, § 2 Absatz 1 Nummer 2, Absatz 3 Nummer 2, Nummer II.1 des Anhangs 1, soweit die vorübergehende Regelung zu § 1.01 Buchstabe aa der Rheinschifffahrtspolizeiverordnung betroffen ist, und Nummer II.4 des Anhangs 1, soweit die vorübergehende Regelung zu § 4.06 Nummer 1 betroffen ist, der Fünfunddreißigsten Verordnung zur vorübergehenden Abweichung von der Rheinschifffahrtspolizeiverordnung vom 14. Januar 2011 (VkBl. 2011 S. 60), die durch Artikel 2 der Verordnung vom 24. Februar 2011 (VkBl. 2011 S. 240) geändert worden ist.
+
 ### (XXXX) Art 9 bis 17
 
 ### Art 18 — Inkrafttreten, Außerkrafttreten
@@ -256,4 +310,10 @@ Es werden aufgehoben:
 
 ### Anlage 1
 
+(Fundstelle: BGBl. II 2011, Anlageband zu Nr. 33, S. 3 - 105)
+
+Text siehe: RheinSchPersV
+
 ### (XXXX) Anlage 2 bis 15
+
+(Fundstelle: BGBl. II 2011, Anlageband zu Nr. 33, S. 106 - 142)

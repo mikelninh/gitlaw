@@ -6,7 +6,7 @@
 
 ---
 
-## Kapitel 1: Investitionsprogramm
+## Kapitel 1: Investitionsprogramm „Kinderbetreuungsfinanzierung“ 2008–2013
 
 ### § 1 — Anwendungsbereich
 
@@ -52,7 +52,7 @@ Die Verwendung der Mittel wird jährlich überprüft. Zu diesem Zweck berichten 
 
 (4) Nach Prüfung des Verwendungsnachweises der verausgabten Finanzhilfen haben die Länder dem Bundesministerium für Familie, Senioren, Frauen und Jugend zu den in Absatz 3 genannten Nummern bis zum 28. Februar 2016 einen zusammenfassenden Abschlussbericht vorzulegen.
 
-## Kapitel 2: Investitionsprogramm
+## Kapitel 2: Investitionsprogramm „Kinderbetreuungsfinanzierung“ 2013–2014
 
 ### § 5 — Zweck der Finanzhilfen
 
@@ -65,6 +65,29 @@ Die Verwendung der Mittel wird jährlich überprüft. Zu diesem Zweck berichten 
 (4) Für Investitionen, die nach anderen Gesetzen und Verwaltungsvereinbarungen im Wege der Anteilsfinanzierung nach Artikel 104b des Grundgesetzes durch den Bund gefördert werden, können nicht gleichzeitig Finanzhilfen nach diesem Gesetz gewährt werden.
 
 ### § 6 — Höhe und Aufteilung der Programmkosten
+
+(1) Die Mittel des Bundessondervermögens in Höhe von 580,5 Millionen Euro werden gemäß Artikel 104b Absatz 2 Satz 3 des Grundgesetzes im Zeitablauf mit fallenden Jahresbeträgen entsprechend der Anzahl der Kinder unter drei Jahren wie folgt bereitgestellt:
+
+| Land | Verfügungsrahmen (Angaben in Euro) |  |  |
+| --- | --- | --- | --- |
+| gesamt | im Jahr 2013 | im Jahr 2014 |  |
+| Baden-Württemberg | 78 158 734 | 42 987 304 | 35 171 430 |
+| Bayern | 90 874 152 | 49 980 784 | 40 893 368 |
+| Berlin | 27 670 595 | 15 218 827 | 12 451 768 |
+| Brandenburg | 16 508 519 | 9 079 686 | 7 428 833 |
+| Bremen | 4 646 357 | 2 555 496 | 2 090 861 |
+| Hamburg | 14 111 602 | 7 761 381 | 6 350 221 |
+| Hessen | 44 134 416 | 24 273 929 | 19 860 487 |
+| Mecklenburg-Vorpommern | 11 256 883 | 6 191 286 | 5 065 597 |
+| Niedersachsen | 54 678 686 | 30 073 277 | 24 605 409 |
+| Nordrhein-Westfalen | 126 434 159 | 69 538 787 | 56 895 372 |
+| Rheinland-Pfalz | 27 191 155 | 14 955 135 | 12 236 020 |
+| Saarland | 6 045 959 | 3 325 278 | 2 720 681 |
+| Sachsen | 29 574 122 | 16 265 767 | 13 308 355 |
+| Sachsen-Anhalt | 14 876 315 | 8 181 973 | 6 694 342 |
+| Schleswig-Holstein | 19 533 207 | 10 743 264 | 8 789 943 |
+| Thüringen | 14 805 139 | 8 142 826 | 6 662 313 |
+| (Summe: Deutschland) | 580 500 000 | 319 275 000 | 261 225 000 |
 
 Auf Grund der Regelungen in § 7 können sich die Verfügungsrahmen ändern.
 
@@ -82,11 +105,15 @@ Auf Grund der Regelungen in § 7 können sich die Verfügungsrahmen ändern.
 
 3. 100 Prozent des gesamten Verfügungsrahmens des Landes bis zum 31. März 2014.
 
+Mittel, die den Ländern nach dem 31. März 2014 im Rahmen der Umverteilung bereitgestellt werden, müssen bis zum 30. Juni 2014 vollständig bewilligt werden.
+
 (3) Die Bundesmittel sind im Wege der parallelen Gemeinschaftsfinanzierung als Zusatzfinanzierung zu den Eigenaufwendungen in den Ländern einzusetzen. Jedes Land hat zu den Stichtagen 30. Juni 2013, 31. Dezember 2013 und 31. März 2014 nachzuweisen, dass
 
 1. der Anteil der im Rahmen dieses Investitionsprogramms in dem Land bewilligten Bundesmittel höchstens 54 Prozent der investiven Gesamtkosten zu den vorgenannten Stichtagen beträgt; hierzu weist das Land die Bewilligung von Landesmitteln sowie die Bereitstellung kommunaler Mittel und gegebenenfalls die Bereitstellung von investiven Mitteln sonstiger Träger in Höhe von mindestens 46 Prozent der investiven Gesamtkosten nach, oder
 
 2. der Anteil der Bundeszuschüsse für Betriebskosten und Investitionen bis einschließlich des jeweiligen Stichtages höchstens ein Drittel der Gesamtkosten der Kindertagesbetreuung, wie sie in der Begründung des Entwurfs eines Gesetzes zur Förderung von Kindern unter drei Jahren in Tageseinrichtungen und in der Kindertagespflege (Kinderförderungsgesetz – KiföG) der Fraktionen der CDU/CSU und SPD (Bundestagsdrucksache 16/9299, S. 21 bis 23) zugrunde gelegt worden sind, beträgt; hierzu weist das Land zum jeweiligen Stichtag die Aufbringung von Landesmitteln, kommunalen Mitteln und sonstigen Mitteln für zusätzliche Betriebskosten und Investitionen entsprechend den jeweiligen Durchschnittswerten auf Landesebene mindestens in Höhe von zwei Dritteln der bis zu diesem Stichtag angefallenen Gesamtkosten für Plätze, die über die Verpflichtung des § 24a Absatz 3 des Achten Buches Sozialgesetzbuch hinausgehen, nach.
+
+Eine Unterschreitung des Anteils der nachzuweisenden Mittel führt zu einer entsprechenden Kürzung der nach § 6 Absatz 1 dem Land zur Verfügung stehenden Bundesmittel; der Verfügungsrahmen der Länder, die die nach Satz 2 erforderlichen Anteile nachgewiesen haben, erhöht sich im Verhältnis der Zahl der Kinder unter drei Jahren zum folgenden Stichtag.
 
 (4) Übersteigt der Mittelabruf eines Landes den nach § 6 Absatz 1 für das Jahr 2013 bereitgestellten Verfügungsrahmen, so verringert sich der Verfügungsrahmen für das Jahr 2014 entsprechend.
 
@@ -99,6 +126,8 @@ Auf Grund der Regelungen in § 7 können sich die Verfügungsrahmen ändern.
 (3) Die Länder sind ermächtigt, die zuständigen Bundeskassen zur Auszahlung der Mittel an die zuständigen Landeskassen anzuweisen, sobald die Bundesmittel zur Begleichung fälliger Zahlungen durch den Träger des Investitionsvorhabens benötigt werden. Die Länder leiten die Finanzhilfen des Bundes unverzüglich an die Empfänger weiter und verpflichten diese, auf die Bundesförderung angemessen hinzuweisen.
 
 ### § 9 — Qualifiziertes Monitoring; Berichtspflichten
+
+(1) Die Länder berichten dem Bundesministerium für Familie, Senioren, Frauen und Jugend zum 31. März 2013, 30. Juni 2013, 31. Dezember 2013, 31. März 2014, 30. Juni 2014, 31. Dezember 2014 und 31. März 2015 über die Anzahl der bewilligten und der neu eingerichteten zusätzlichen Betreuungsplätze in Tageseinrichtungen und in der Kindertagespflege sowie über die hierfür aufgewendeten Bundes- und Landesmittel, getrennt nach Landesmitteln, kommunalen Mitteln und sonstigen Mitteln.
 
 (2) Jährlich, erstmalig 2013, übermitteln die statistischen Landesämter dem Statistischen Bundesamt bis zum 30. Juni die Ergebnisse der Erhebungen nach § 98 Absatz 1 Nummer 1 bis 3 des Achten Buches Sozialgesetzbuch.
 
@@ -134,6 +163,30 @@ Im Übrigen sind die Regelungen der Grundvereinbarung zwischen dem Bund und den 
 
 ### § 13 — Höhe und Aufteilung der Programmkosten
 
+(1) Die Mittel des Bundessondervermögens in Höhe von 550 Millionen Euro werden entsprechend der Anzahl der Kinder unter drei Jahren wie folgt bereitgestellt:
+
+| Land | Verfügungsrahmen (Angaben in Euro) |
+| --- | --- |
+| Baden-Württemberg | 73 762 468 |
+| Bayern | 86 968 023 |
+| Berlin | 27 161 398 |
+| Brandenburg | 15 597 452 |
+| Bremen | 4 397 979 |
+| Hamburg | 13 599 476 |
+| Hessen | 42 262 801 |
+| Mecklenburg-Vorpommern | 10 538 885 |
+| Niedersachsen | 50 994 727 |
+| Nordrhein-Westfalen | 118 631 959 |
+| Rheinland-Pfalz | 25 861 025 |
+| Saarland | 5 701 054 |
+| Sachsen | 28 322 629 |
+| Sachsen-Anhalt | 13 843 178 |
+| Schleswig-Holstein | 18 194 686 |
+| Thüringen | 14 162 260 |
+| (Summe: Deutschland) | 550 000 000 |
+
+Die diesbezüglichen Jahresbeträge gemäß § 4a Absatz 2 des Kinderbetreuungsfinanzierungsgesetzes verteilen sich entsprechend.
+
 (2) Der Bundesanteil ist bis zu 90 Prozent der zuwendungsfähigen Kosten für Investitionen zulässig.
 
 ### § 14 — Gemeinschaftsfinanzierung
@@ -147,6 +200,8 @@ Im Übrigen sind die Regelungen der Grundvereinbarung zwischen dem Bund und den 
 2. der Anteil der Bundeszuschüsse für Betriebskosten und Investitionen bis einschließlich des genannten Stichtags höchstens ein Drittel der Gesamtkosten der Kindertagesbetreuung, wie sie in der Begründung des Entwurfs eines Gesetzes zur Förderung von Kindern unter drei Jahren in Tageseinrichtungen und in der Kindertagespflege (Kinderförderungsgesetz – KiföG) der Fraktionen der CDU/CSU und SPD (Bundestagsdrucksache 16/9299, S. 21 bis 23) zugrunde gelegt worden sind, beträgt; hierzu weist das Land zum genannten Stichtag die Aufbringung von Landesmitteln, kommunalen Mitteln und sonstigen Mitteln für zusätzliche Betriebskosten und Investitionen entsprechend den jeweiligen Durchschnittswerten auf Landesebene mindestens in Höhe von zwei Dritteln der bis zu diesem Stichtag angefallenen Gesamtkosten für Plätze, die über das Ziel des Tagesbetreuungsausbaugesetzes hinausgehen, nach, oder
 
 3. der Anteil der im Rahmen dieses und der vorangegangenen Investitionsprogramme „Kinderbetreuungsfinanzierung“ 2008 – 2013 und 2013 – 2014 in dem Land bewilligten Bundesmittel höchstens 54 Prozent der investiven Gesamtkosten zum vorgenannten Stichtag beträgt; hierzu weist das Land die Bewilligung von Landesmitteln sowie die Bereitstellung kommunaler Mittel und gegebenenfalls die Bereitstellung von investiven Mitteln sonstiger Träger in Höhe von mindestens 46 Prozent der investiven Gesamtkosten nach.
+
+Eine Unterschreitung des Anteils der nachzuweisenden Mittel führt zu einer entsprechenden Kürzung der nach § 13 Absatz 1 dem Land zur Verfügung stehenden Bundesmittel; der Verfügungsrahmen der Länder, die die nach Satz 2 erforderlichen Anteile nachgewiesen haben, erhöht sich im Verhältnis der Zahl der Kinder unter drei Jahren.
 
 ### § 15 — Verfahren und Durchführung
 
@@ -196,6 +251,30 @@ Im Übrigen sind die Regelungen der Grundvereinbarung zwischen dem Bund und den 
 
 ### § 20 — Höhe und Aufteilung der Programmkosten
 
+(1) Die Mittel des Bundessondervermögens in Höhe von 1 126 Millionen Euro werden entsprechend der Anzahl der Kinder unter sechs Jahren wie folgt bereitgestellt:
+
+| Land | Verfügungsrahmen (Angaben in Euro) |
+| --- | --- |
+| Baden-Württemberg | 152 172 558 |
+| Bayern | 178 245 888 |
+| Berlin | 54 933 698 |
+| Brandenburg | 32 367 096 |
+| Bremen | 9 053 831 |
+| Hamburg | 27 184 423 |
+| Hessen | 86 355 327 |
+| Mecklenburg-Vorpommern | 21 249 151 |
+| Niedersachsen | 105 640 980 |
+| Nordrhein-Westfalen | 242 969 021 |
+| Rheinland-Pfalz | 53 377 790 |
+| Saarland | 11 527 423 |
+| Sachsen | 57 155 884 |
+| Sachsen-Anhalt | 27 828 851 |
+| Schleswig-Holstein | 37 370 657 |
+| Thüringen | 28 567 422 |
+| (Summe: Deutschland) | 1 126 000 000 |
+
+Die Mittel, die dem Bundessondervermögen gemäß § 4a Absatz 3 des Kinderbetreuungsfinanzierungsgesetzes jährlich zur Verfügung stehen, verteilen sich entsprechend anteilig auf die Verfügungsrahmen der Länder. Das Bundesministerium für Familie, Senioren, Frauen und Jugend wird ermächtigt, nach Abstimmung unter den Ländern einer Umverteilung der Länderanteile innerhalb der jährlich zur Auszahlung zur Verfügung stehenden Mittel zuzustimmen. Auf Grund der Regelung des § 21 Absatz 1 können sich die Verfügungsrahmen ändern.
+
 (2) Die Bundesförderung kann für eine Einzelmaßnahme bis zu 90 Prozent der zuwendungsfähigen Kosten für Investitionen betragen.
 
 ### § 21 — Gemeinschaftsfinanzierung
@@ -209,6 +288,8 @@ Im Übrigen sind die Regelungen der Grundvereinbarung zwischen dem Bund und den 
 2. der Anteil der Bundeszuschüsse für Betriebskosten und Investitionen bis einschließlich des genannten Stichtags höchstens ein Drittel der Gesamtkosten der Kindertagesbetreuung, wie sie in der Begründung des Entwurfs eines Gesetzes zur Förderung von Kindern unter drei Jahren in Tageseinrichtungen und in Kindertagespflege (Kinderförderungsgesetz – KiföG) der Fraktionen der CDU/CSU und SPD (Bundestagsdrucksache 16/9299, S. 21 bis 23) zugrunde gelegt worden sind, beträgt; hierzu weist das Land zum genannten Stichtag die Aufbringung von Landesmitteln, kommunalen Mitteln und sonstigen Mitteln für zusätzliche Betriebskosten und Investitionen entsprechend den jeweiligen Durchschnittswerten auf Landesebene mindestens in Höhe von zwei Dritteln der bis zum Stichtag angefallenen Gesamtkosten für Plätze, die über das Ziel des Tagesbetreuungsausbaugesetzes hinausgehen, nach, oder
 
 3. der Anteil der im Rahmen dieses und der vorangegangenen Investitionsprogramme „Kinderbetreuungsfinanzierung“ 2008 – 2013, 2013 – 2014 und 2015 – 2018 in dem Land bewilligten Bundesmittel höchstens 54 Prozent der investiven Gesamtkosten zum vorgenannten Stichtag beträgt; hierzu weist das Land die Bewilligung von Landesmitteln, die Bereitstellung kommunaler Mittel und gegebenenfalls die Bereitstellung von investiven Mitteln sonstiger Träger in Höhe von mindestens 46 Prozent der investiven Gesamtkosten nach.
+
+Eine Unterschreitung des Anteils der nachzuweisenden Mittel führt zu einer entsprechenden Kürzung der nach § 20 Absatz 1 dem Land zur Verfügung stehenden Bundesmittel; der Verfügungsrahmen der Länder, die die nach Satz 2 erforderlichen Anteile nachgewiesen haben, erhöht sich im Verhältnis der Zahl der Kinder unter sechs Jahren.
 
 ### § 22 — Verfahren und Durchführung
 
@@ -238,6 +319,8 @@ Im Übrigen sind die Regelungen der Grundvereinbarung zwischen dem Bund und den 
 
 ### § 25 — Grundvereinbarung
 
+Im Übrigen sind die Regelungen der Grundvereinbarung zwischen dem Bund und den Ländern über die Gewährung von Finanzhilfen des Bundes an die Länder nach Artikel 104a Absatz 4 des Grundgesetzes vom 19. September 1986 (Ministerialblatt des Bundesministers der Finanzen und des Bundesministers für Wirtschaft 1986, S. 238) entsprechend anzuwenden.
+
 ## Kapitel 5: Investitionsprogramm „Kinderbetreuungsfinanzierung“ 2020 – 2021
 
 ### § 26 — Zweck der Finanzhilfen
@@ -254,6 +337,28 @@ Im Übrigen sind die Regelungen der Grundvereinbarung zwischen dem Bund und den 
 
 ### § 27 — Höhe und Aufteilung der Programmkosten
 
+(1) Die Mittel des Bundessondervermögens in Höhe von 1 000 Millionen Euro werden entsprechend der Anzahl der Kinder unter sechs Jahren wie folgt bereitgestellt:
+
+| Land | Verfügungsrahmen (Angaben in Euro) |
+| --- | --- |
+| Baden-Württemberg | 136 474 883 |
+| Bayern | 159 807 943 |
+| Berlin | 48 860 661 |
+| Brandenburg | 27 988 743 |
+| Bremen | 8 480 054 |
+| Hamburg | 24 996 539 |
+| Hessen | 76 931 913 |
+| Mecklenburg-Vorpommern | 17 545 604 |
+| Niedersachsen | 94 405 509 |
+| Nordrhein-Westfalen | 217 914 390 |
+| Rheinland-Pfalz | 48 201 870 |
+| Saarland | 10 374 559 |
+| Sachsen | 47 975 344 |
+| Sachsen-Anhalt | 23 429 714 |
+| Schleswig-Holstein | 32 832 161 |
+| Thüringen | 23 780 112 |
+| Summe (Deutschland) | 1 000 000 000 |
+
 Die Mittel, die dem Bundessondervermögen gemäß § 4a Absatz 4 des Kinderbetreuungsfinanzierungsgesetzes zur Verfügung stehen, verteilen sich entsprechend anteilig auf die Verfügungsrahmen der Länder. Das Bundesministerium für Familie, Senioren, Frauen und Jugend wird ermächtigt, nach Abstimmung unter den Ländern einer Umverteilung der Länderanteile innerhalb der jährlich zur Auszahlung zur Verfügung stehenden Mittel zuzustimmen. Auf Grund der Regelung des § 28 Absatz 1 können sich die Verfügungsrahmen ändern.
 
 (2) Die Bundesförderung kann für eine Einzelmaßnahme bis zu 90 Prozent der zuwendungsfähigen Kosten für Investitionen betragen.
@@ -269,6 +374,8 @@ Die Mittel, die dem Bundessondervermögen gemäß § 4a Absatz 4 des Kinderbetre
 2. der Anteil der Bundeszuschüsse für Betriebskosten und Investitionen bis einschließlich des genannten Stichtags höchstens ein Drittel der Gesamtkosten der Kindertagesbetreuung, wie sie in der Begründung des Entwurfs eines Gesetzes zur Förderung von Kindern unter drei Jahren in Tageseinrichtungen und in Kindertagespflege (Kinderförderungsgesetz – KiföG) der Fraktionen der CDU/CSU und SPD (Bundestagsdrucksache 16/9299, S. 21 bis 23) zugrunde gelegt worden sind, beträgt; hierzu weist das Land zum genannten Stichtag die Aufbringung von Landesmitteln, kommunalen Mitteln und sonstigen Mitteln für zusätzliche Betriebskosten und Investitionen entsprechend den jeweiligen Durchschnittswerten auf Landesebene mindestens in Höhe von zwei Dritteln der bis zum Stichtag angefallenen Gesamtkosten für Plätze, die über das Ziel des Tagesbetreuungsausbaugesetzes hinausgehen, nach, oder
 
 3. der Anteil der im Rahmen dieses und der vorangegangenen Investitionsprogramme „Kinderbetreuungsfinanzierung“ 2008 – 2013, 2013 – 2014, 2015 – 2018 und 2017 – 2020 in dem Land bewilligten Bundesmittel höchstens 54 Prozent der investiven Gesamtkosten zum vorgenannten Stichtag beträgt; hierzu weist das Land die Bewilligung von Landesmitteln, die Bereitstellung kommunaler Mittel und gegebenenfalls die Bereitstellung von investiven Mitteln sonstiger Träger in Höhe von mindestens 46 Prozent der investiven Gesamtkosten nach.
+
+Eine Unterschreitung des Anteils der nachzuweisenden Mittel führt zu einer entsprechenden Kürzung der nach § 27 Absatz 1 dem Land zur Verfügung stehenden Bundesmittel; der Verfügungsrahmen der Länder, die die nach Satz 2 erforderlichen Anteile nachgewiesen haben, erhöht sich im Verhältnis der Zahl der Kinder unter sechs Jahren.
 
 ### § 29 — Verfahren und Durchführung
 

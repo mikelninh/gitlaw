@@ -1,5 +1,4 @@
-# Gesetz über die parlamentarische Beteiligung bei der Entscheidung über
-den Einsatz bewaffneter Streitkräfte im Ausland
+# Gesetz über die parlamentarische Beteiligung bei der Entscheidung über den Einsatz bewaffneter Streitkräfte im Ausland
 
 **Abkürzung:** ParlBG
 **Ausfertigungsdatum:** 2005-03-18

@@ -41,14 +41,15 @@ Der Sonderungsplan ist nach den in §§ 3 bis 5 bestimmten Grundsätzen zu gesta
 
 3. sofern diese festgestellt werden sollen, dingliche Nutzungsrechte und Gebäudeeigentum sowie deren Inhaber
 
+aus. In einer Übersicht über den neuen Bestand weist die Grundstücksliste die Eigentümer oder Nutzer aus, denen die in der Grundstückskarte bezeichneten Grundstücke und dinglichen Nutzungs- sowie Gebäudeeigentumsrechte zustehen oder übertragen werden. Soweit ehemaliges Volkseigentum noch nicht zugeordnet ist oder durch den Sonderungsbescheid übertragen wird, ist es als Eigentum des Volkes unter Angabe des Rechtsträgers zu bezeichnen.
+
 (2) Die Bezeichnung der Flurstücke und deren Flächengröße sind im alten Bestand aus dem Liegenschaftskataster zu entnehmen. Außerdem sind im neuen Bestand die Nutzungsart und die Lagebezeichnung nach den Vorschriften zur Führung des Liegenschaftskatasters aufzuführen.
 
 (3) Werden mit dem Sonderungsbescheid nur einzelne beschränkte dingliche Rechte oder Baulasten begründet, geändert oder aufgehoben, sind diese in ein besonderes Lastenverzeichnis gemäß Anlage 7, das Teil der Grundstücksliste ist, unter genauer Beschreibung des Inhalts aufzunehmen, soweit nicht auf eine Bewilligung oder eine Verwaltungsakte Bezug genommen werden kann. Hierbei ist kenntlich zu machen, ob das Recht eine Gesamtbelastung darstellt und auf welchen weiteren Grundstücken es lastet. Die Sätze 1 und 2 gelten nicht, wenn alle an Grundstücken im Sonderungsgebiet bestehenden Rechte aufgehoben werden; in diesem Fall genügt eine entsprechende Anordnung im Sonderungsbescheid.
 
 (4) Die Grundstücksliste kann für jedes Grundstück gesondert aufgestellt werden.
 
-### § 5 — Entschädigungs- und Ausgleichsliste, unübersichtliche
-Belastungsverhältnisse
+### § 5 — Entschädigungs- und Ausgleichsliste, unübersichtliche Belastungsverhältnisse
 
 (1) In den Fällen der ergänzenden oder komplexen Bodenneuordnung umfaßt der Bescheid unbeschadet des § 15 Abs. 6 des Bodensonderungsgesetzes auch eine Entschädigungs- und Ausgleichsliste.
 
@@ -71,6 +72,8 @@ Der Sonderungsbescheid besteht aus der Angabe der Beteiligten oder einer Kurzbez
 (5) Eine steuerliche Unbedenklichkeitsbescheinigung, Teilungsgenehmigungen, Grundstücksverkehrsgenehmigungen und sonstige für Eintragungen in das Grundbuch erforderliche Genehmigungen, Erlaubnisse und Zustimmungen sind nicht beizubringen. Die Eintragung des Eigentümers eines Grundstücks oder Gebäudes oder eines Erbbauberechtigten ist dem Finanzamt, in dessen Bezirk das Grundstück oder Gebäude liegt, mitzuteilen.
 
 ### § 8 — Sonderungsvermerk
+
+(1) Ersucht die Sonderungsbehörde gemäß § 6 Abs. 4 des Bodensonderungsgesetzes um Eintragung eines Zustimmungsvorbehalts, so trägt das Grundbuchamt in der zweiten Abteilung folgenden Sonderungsvermerk ein: "Zustimmungsvorbehalt gemäß § 6 Abs. 4 BoSoG. Eingetragen auf Grund des Ersuchens der (Namen der Sonderungsbehörde) vom (Datum des Ersuchens, Geschäftszeichen) am (Datum der Eintragung)."
 
 (2) Solange ein Sonderungsvermerk im Grundbuch eingetragen ist, erhält die Sonderungsbehörde von sämtlichen Eintragungen eine Mitteilung.
 
@@ -104,16 +107,614 @@ Der Bundesrat hat zugestimmt.
 
 ### Anlagen — (Übersicht)
 
+| Anlage 1 | Sonderungsplan für unvermessenes Eigentum |
+| --- | --- |
+| Anlage 2 | Sonderungsplan für unvermessene Nutzungsrechte und Gebäudeeigentum ohne Nutzungsrecht |
+| Anlage 3 | Sonderungsplan für unvermessene Nutzungsrechte in Verbindung mit Sachenrechtsbereinigung |
+| Anlage 4 | Sonderungsplan für ergänzende Bodenneuordnung |
+| Anlage 5 | Sonderungsplan für eine komplexe Bodenneuordnung |
+| Anlage 6 | Sonderungsplan für eine komplexe Bodenneuordnung in Verbindung mit unvermessenem Eigentum |
+| Anlage 7 | Lastenverzeichnis |
+
 ### Anlage 1
+
+(Fundstelle: BGBl. I 1994, 3705 - 3707)
+
+Sonderungsbehörde: Kataster-(Vermessungs-)amt: Hoyerswerda
+
+Sonderungsplan
+
+auf Grund des Bodensonderungsgesetzes – BoSoG
+
+Nr. 1/1994 unvermessenes Eigentum
+
+| Amtsgericht (Grundbuchamt): Hoyerswerda |  |  |
+| --- | --- | --- |
+| Grundbuchbezirk: Wittichenau |  |  |
+| Finanzamt: Hoyerswerda |  |  |
+| Gemeinde: Wittichenau | Gemarkung: Wittichenau | Flur: 5 |
+
+| Grundstücksliste: |  |  |
+| --- | --- | --- |
+| Aufgestellt | am 28.03.94 | durch Muster |
+| Geändert | am | durch |
+
+| Grundstückskarte: |  |  |
+| --- | --- | --- |
+| Aufgestellt | am 28.03.94 | durch Muster |
+| Geändert | am | durch |
+
+Der Sonderungsplan ist Bestandteil des Bescheides vom31. März 1994
+
+Sonderungsplan
+
+auf Grund des Bodensonderungsgesetzes – BoSoG
+
+Nr. 1/1994 unvermessenes Eigentum
+
+Grundstücksliste
+
+| Alter Bestand |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| lfd. Nr. | Flur | Flurstück (Ant.-Nr.) | Fläche m² | Grundbuchblatt | Eigentürmer(in) |  |  |
+| 1 | 2 | 3 | 4 | 5 |  |  |  |
+| 1 | 5 | 5000 | 5000 | 574 |  | unvermessene Hofräume |  |
+| 189 |  |  |  |  |  |  |  |
+| 2 | 5 | (5333) |  | 1782 |  | Müller, Max |  |
+| 3 | 5 | (5334) |  | 1845 |  | Mustermann, Erich |  |
+| 4 | 5 | (5335) |  | 1740 |  | Schneider, Paul |  |
+| 5 | 5 | (5336) |  | 1647 |  | Schuster, Gerhard |  |
+| 6 | 5 | (5337) |  | 2031 |  | Meier, Gustav |  |
+| 7 | 5 | (5338) |  | 1097 |  | Schulze, Horst |  |
+| 8 | 5 | (5372) |  | 1043 |  | Scholze, Heinz |  |
+| 9 | 5 | (5373) |  | 2014 |  | Lehmann, Anna |  |
+| 10 | 5 | (5374) |  | 1810 |  | Kindermann, Paul |  |
+| Neuer Bestand |  |  |  |  |  |  |  |
+| zu lfd. Nr. | Flur | Flurstück | Fläche m² | Nutzungsart | Lage | Grundbuchblatt | Eigentürmer(in) |
+| 6 | 7 | 8 | 9 | 10 | 11 | 12 |  |
+| 1,2 | 5 | 414 | 123 | Gebäude- und Freifläche Einzelhaus | Kamenzer Str. 26 | 1782 | Müller, Max |
+| 1,3 | 5 | 415 | 178 | Gebäude- und Freifläche Einzelhaus | Kamenzer Str. 24 | 1845 | Mustermann, Erich |
+| 1,4 | 5 | 416 | 308 | Gebäude- und Freifläche Einzelhaus | Kamenzer Str. 22 | 1740 | Schneider, Paul |
+| 1,5 | 5 | 417 | 578 | Gebäude- und Freifläche Einzelhaus | Amselweg 1 | 1647 | Schuster, Gerhard |
+| 1,6 | 5 | 418 | 822 | Gebäude- und Freifläche Einzelhaus | Kamenzer Str. 20 | 2031 | Meier, Gustav |
+| 1,7 | 5 | 419 | 180 | Gebäude- und Freifläche Einzelhaus Gewerbe und Industrie | Amselweg 7 | 1097 | Schulze, Horst |
+| 1 | 5 | 420 | 656 | Straße | Kurze Straße | 4518 | Stadt Wittichenau |
+| 1,8 | 5 | 421 | 837 | Gebäude- und Freifläche Einzelhaus | Kamenzer Str. 16 | 1043 | Scholze, Heinz |
+| 1,9 | 5 | 422 | 650 | Gebäude- und Freifläche Einzelhaus | Kamenzer Str. 14 | 2014 | Lehmann, Anna |
+| 1,10 | 5 | 423 | 668 | Gebäude- und Freifläche Einzelhaus | Kamenzer Str. 12 | 1810 | Kindermann, Paul |
+| 5000 |  |  |  |  |  |  |  |
+
+Sonderungsplan
+
+auf Grund des Bodensonderungsgesetzes – BoSoG
+
+Nr. 1/1994 unvermessenes Eigentum
+
+| Gemeinde: Wittichenau | Gemarkung: Wittichenau | Flur: 5 |
+| --- | --- | --- |
+
+Grundstückskarte
+
+Maßstab 1 : 1000
+
+(Grafik in Bearbeitung)
+
+Zerlegung gemäß §§ 1, 13 BoSoG.
 
 ### Anlage 2
 
+(Fundstelle: BGBl. I 1994, 3708 - 3710)
+
+Sonderungsbehörde: Kataster-(Vermessungs-)amt: Teltow-Fläming
+
+Sonderungsplan
+
+auf Grund des Bodensonderungsgesetzes – BoSoG
+
+Nr. 2/1994 unvermessene Nutzungsrechte
+
+| Amtsgericht (Grundbuchamt): Luckenwalde |  |  |
+| --- | --- | --- |
+| Grundbuchbezirk: Luckenwalde |  |  |
+| Finanzamt: Luckenwalde |  |  |
+| Gemeinde: Luckenwalde | Gemarkung: Luckenwalde | Flur: 5 |
+
+| Grundstücksliste: |  |  |
+| --- | --- | --- |
+| Aufgestellt | am 02.03.94 | durch Paar |
+| Geändert | am | durch |
+
+| Grundstückskarte: |  |  |
+| --- | --- | --- |
+| Aufgestellt | am 02.03.94 | durch Paar |
+| Geändert | am | durch |
+
+Der Sonderungsplan ist Bestandteil des Bescheides vom9. März 1994
+
+Sonderungsplan
+
+auf Grund des Bodensonderungsgesetzes – BoSoG
+
+Nr. 2/1994 unvermessene Nutzungsrechte
+
+Grundstücksliste
+
+| Alter Bestand |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| lfd. Nr. | Flur | Flurstück (Ant.-Nr.) | Fläche m² | Grundbuchblatt | Gebäudegrundbuchblatt | Eigentürmer(in) | Nutzungsberechtigte(r) |  |  |
+| 1 | 2 | 3 | 4 | 5 | 6 |  |  |  |  |
+| 1 | 5 | 64 | 2110 | 9874 | - | Eigentum des Volkes - Gebäudewirtschaft |  |  |  |
+|  |  |  |  |  | 2552 |  | Hoffmann, Heinz Hoffmann, Heidi |  |  |
+| 2 | 5 | 65 | 3414 | 5467 | - | Sonnenschein, Maria |  |  |  |
+|  |  |  |  |  | 2552 |  | Hoffmann, Heinz Hoffmann, Heidi |  |  |
+|  |  |  |  |  | 2554 |  | Johannson, Johann Johannson, Janna |  |  |
+| Neuer Bestand |  |  |  |  |  |  |  |  |  |
+| zu lfd. Nr. | Flur | Flurstück | Fläche m² | Nutzungsart | Lage | Grundbuchblatt | Gebäudegrundbuchblatt | Eigentürmer(in) | Nutzungsberechtigte(r) |
+| 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 |  |  |
+| 1 | 5 | 231 | 1940 | Landwirtschaftsfläche Ackerland | Am Bahnhof | 9874 | - | Eigentum des Volkes |  |
+|  | 5 | 232 | 170 | Gebäude- und Freifläche Einzelhaus | Am Bahnhof 10 |  | 2552 |  |  |
+| 2110 |  | Hoffmann, Heinz Hoffmann, Heidi |  |  |  |  |  |  |  |
+| 2 | 5 | 235 | 2584 | Landwirtschaftsfläche Ackerland | Am Bahnhof | 5467 | - | Sonnenschein, Maria |  |
+| 3414 |  |  |  |  |  |  |  |  |  |
+|  | 5 | 234 | 500 | Gebäude- und Freifläche Einzelhaus | Am Bahnhof 12 |  | 2554 |  | Johannson, Johann Johannson, Janna |
+|  | 5 | 233 | 330 | Gebäude- und Freifläche Einzelhaus | Am Bahnhof 10 |  | 2552 |  | Hoffmann, Heinz Hoffmann, Heidi |
+
+Sonderungsplan
+
+auf Grund des Bodensonderungsgesetzes – BoSoG
+
+Nr. 2/1994 unvermessene Nutzungsrechte
+
+| Gemeinde: Luckenwalde | Gemarkung: Luckenwalde | Flur: 5 |
+| --- | --- | --- |
+
+Grundstückskarte
+
+Maßstab 1 : 1000
+
+(Grafik in Bearbeitung)
+
+Zerlegung gemäß §§ 1, 13 BoSoG.
+
+Ein einheitliches Nutzungsrecht.
+
 ### Anlage 3
+
+(Fundstelle: BGBl. I 1994, 3711 - 3713)
+
+Sonderungsbehörde: Kataster-(Vermessungs-)amt: Frankfurt/Oder
+
+Sonderungsplan
+
+auf Grund des Bodensonderungsgesetzes - BoSoG
+
+Nr. 3/1994
+
+unvermessene Nutzungsrechte
+
+in Verbindung mit Sachenrechtsbereinigung
+
+Amtsgericht (Grundbuchamt): Frankfurt/Oder
+
+Grundbuchbezirk: Frankfurt/Oder
+
+Finanzamt: Frankfurt/Oder
+
+| Gemeinde: Frankfurt/Oder | Gemarkung: Frankfurt/Oder | Flur: 9 |
+| --- | --- | --- |
+
+Grundstücksliste:
+
+| Aufgestellt | am | 02.03.94 | durch | Paar |
+| --- | --- | --- | --- | --- |
+| Geändert | am |  | durch |  |
+
+Grundstückskarte:
+
+| Aufgestellt | am | 02.03.94 | durch | Paar |
+| --- | --- | --- | --- | --- |
+| Geändert | am |  | durch |  |
+
+Der Sonderungsplan ist Bestandteil des Bescheides vom 9. März 1994
+
+Sonderungsplan
+
+auf Grund des Bodensonderungsgesetzes - BoSoG
+
+Nr. 3/1994
+
+unvermessene Nutzungsrechte
+
+in Verbindung mit Sachenrechtsbereinigung
+
+Grundstücksliste
+
+| Alter Bestand |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| lfd. Nr. | Flur | Flurstück | Fläche m² | Grund- buchblatt | Gebäude- grund- buchblatt | Eigentümer(in) | Nutzungsberechtigte(r) |
+| 1 | 2 | 3 | 4 | 5 | 6 |  |  |
+| 1 | 9 | 144 | 5309 | 4711 | - | Eigentum des Volkes - |  |
+|  |  |  |  |  |  | Gebäudewirtschaft |  |
+|  |  |  |  |  | 5712 |  | Müller, Michael |
+|  |  |  |  |  |  |  | Müller, Martina |
+|  |  |  |  |  | 5713 |  | Lehmann, Ludwig |
+|  |  |  |  |  |  |  | Lehmann, Lena |
+|  |  |  |  |  | 5714 |  | Konrad, Karl |
+|  |  |  |  |  |  |  | Konrad, Karin |
+
+| Neuer Bestand |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| lfd. Nr. | Flur | Flurstück | Fläche m² | Nutzungsart | Lage | Grund- buchblatt | Eigentümer(in) Erbbauberechtigte(r) |
+| 7 | 8 | 9 | 10 | 11 | 12 | 13 |  |
+| 1 | 9 | 210 | 500 | Gebäude- und Frei- fläche Einzelhaus | Buchenweg 1 | (neu) | Müller, Michael Müller, Martina |
+|  |  |  | 240 740 | Gebäude- und Frei- fläche Einzelhaus |  |  |  |
+|  | 9 | 211 | 500 | Gebäude- und Frei- fläche Einzelhaus | Buchenweg 3 | (neu) | Lehmann, Ludwig Lehmann, Lena |
+|  |  |  | 320 820 | Gebäude- und Frei- fläche Einzelhaus |  |  |  |
+|  | 9 | 212 | 500 | Gebäude- und Frei- fläche Einzelhaus | Buchenweg 5 | 4711 | Eigentum des Volkes - Gebäudewirtschaft |
+|  |  |  |  |  |  | (neu) | Konrad, Karl Konrad, Karin |
+|  | 9 | 213 | 600 | Gebäude- und Frei- fläche Einzelhaus | Buchenweg 5 | 4711 | Eigentum des Volkes - Gebäudewirtschaft |
+|  | 9 | 214 | 2649 5309 | Land- wirtschafts- fläche Grünland | Buchenweg 1/5 | 4711 | Eigentum des Volkes - Gebäudewirtschaft |
+
+Sonderungsplan
+
+auf Grund des Bodensonderungsgesetzes - BoSoG
+
+Nr. 3/1994
+
+unvermessene Nutzungsrechte
+
+in Verbindung mit Sachenrechtsbereinigung
+
+| Gemeinde: Frankfurt/Oder | Gemarkung: Frankfurt/Oder | Flur: 9 |
+| --- | --- | --- |
+
+Grundstückskarte
+
+Maßstab 1 : 1000
+
+(Grafik in Bearbeitung)
+
+Bei Flurstücken 210 und 211: Teilung gemäß §§ 1, 13 BoSoG, bei Flurstücken 212 bis 214: Zerlegung gemäß §§ 4, 13 BoSoG, jeweils in Verbindung mit § 10 SPV.
 
 ### Anlage 4
 
+(Fundstelle: BGBl. I 1994, 3714 - 3717)
+
+Sonderungsbehörde: Stadt (Gemeinde) Erfurt
+
+Sonderungsplan
+
+auf Grund des Bodensonderungsgesetzes - BoSoG
+
+Nr. 4/1994
+
+ergänzende Bodenneuordnung
+
+Kataster-(Vermessungs-)amt: Erfurt
+
+Amtsgericht (Grundbuchamt): Erfurt
+
+Grundbuchbezirk: Erfurt
+
+Finanzamt: Erfurt
+
+| Gemeinde: Erfurt | Gemarkung: Gispersleben/Kiliani | Flur: 4 |
+| --- | --- | --- |
+
+Grundstücksliste:
+
+| Aufgestellt | am | 20.03.94 | durch | Meier |
+| --- | --- | --- | --- | --- |
+| Geändert | am |  | durch |  |
+
+Grundstückskarte:
+
+| Aufgestellt | am | 20.03.94 | durch | Meier |
+| --- | --- | --- | --- | --- |
+| Geändert | am |  | durch |  |
+
+Der Sonderungsplan ist Bestandteil des Bescheides vom 28. März 1994
+
+Sonderungsplan
+
+auf Grund des Bodensonderungsgesetzes - BoSoG
+
+Nr. 4/1994
+
+ergänzende Bodenneuordnung
+
+Grundstücksliste
+
+| Alter Bestand |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| lfd. Nr. | Flur | Flurstück (Ant.-Nr.) | Fläche m² | Grund- buchblatt | Eigentümer(in) |  |
+| 1 | 2 | 3 | 4 | 5 |  |  |
+| 1 | 5 | 161 51 | 3242 | 257 |  | Lehmann, Gustav Lehmann, Margarete |
+
+| Neuer Bestand |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| zu lfd. Nr. | Flur | Flurstück | Fläche m² | Nutzungsart | Lage | Grund- buchblatt | Eigentümer(in) |
+| 6 | 7 | 8 | 9 | 10 | 11 | 12 |  |
+| 1 | 4 | 51 1 | 452 | Gebäude- und Frei- fläche freistehender Wohnblock | Berliner Platz 33 | (neu) | KOWO m.b.H. mit dem Sitz in Erfurt |
+|  | 4 | 51 2 | 3 | Gebäude- und Frei- fläche freistehender Wohnblock | Berliner Platz | (neu) | KOWO m.b.H. mit dem Sitz in Erfurt |
+|  | 4 | 51 3 | 315 | Verkehrsfl. Straße, einbahnig | Berliner Platz | (neu) | Stadt Erfurt |
+|  | 4 | 51 4 | 315 | Gebäude- und Frei- fläche freistehender Wohnblock | Berliner Platz | (neu) | KOWO m.b.H. mit dem Sitz in Erfurt |
+|  | 4 | 51 5 | 162 | Gebäude- und Frei- fläche freistehender Wohnblock | Berliner Platz | (neu) | KOWO m.b.H. mit dem Sitz in Erfurt |
+|  | 4 | 51 6 | 987 | Gebäude- und Frei- fläche freistehender Wohnblock | Prager Straße 5 | (neu) | Wohnungsgenossenschaft Erfurt mit dem Sitz in Erfurt |
+|  | 4 | 51 7 | 126 | Verkehrsfl. Straße, einbahnig | Prager Straße | (neu) | Stadt Erfurt |
+|  | 4 | 51 8 | 756 | Erholungsfl. Spielplatz, Bolzplatz | Prager Straße | (neu) | Stadt Erfurt |
+|  | 4 | 51 9 | 126 3242 | Verkehrsfl. Straße, einbahnig | Nordhäuser Straße | (neu) | Stadt Erfurt |
+
+Sonderungsplan
+
+auf Grund des Bodensonderungsgesetzes - BoSoG
+
+Nr. 4/1994
+
+ergänzende Bodenneuordnung
+
+| Gemeinde: Erfurt | Gemarkung: Gisperlsleben/Kiliani | Flur: 4 |
+| --- | --- | --- |
+
+Bestandskarte
+
+Maßstab 1 : 1000
+
+(Grafik in Bearbeitung)
+
+Sonderungsplan
+
+auf Grund des Bodensonderungsgesetzes - BoSoG
+
+Nr. 4/1994
+
+ergänzende Bodenneuordnung
+
+| Gemeinde: Erfurt | Gemarkung: Gisperlsleben/Kiliani | Flur: 4 |
+| --- | --- | --- |
+
+Grundstückskarte
+
+Maßstab 1 : 1000
+
+(Grafik in Bearbeitung)
+
+Verschmelzung und Teilung (gleichzeitig) gemäß § 5 BoSoG.
+
+Der alte Bestand erlischt.
+
 ### Anlage 5
+
+(Fundstelle: BGBl. I 1994, 3718 - 3721)
+
+Sonderungsbehörde: Stadt (Gemeinde): Wittichenau
+
+Sonderungsplan
+
+auf Grund des Bodensonderungsgesetzes – BoSoG
+
+Nr. 5/1994 komplexe Bodenneuordnung
+
+in Verbindung mit unvermessenem Eigentum
+
+| Kataster-(Vermessungs-)amt: Hoyerswerda |  |  |
+| --- | --- | --- |
+| Amtsgericht (Grundbuchamt): Hoyerswerda |  |  |
+| Grundbuchbezirk: Wittichenau |  |  |
+| Finanzamt: Hoyerswerda |  |  |
+| Gemeinde: Wittichenau | Gemarkung: Wittichenau | Flur: 5 |
+
+| Grundstücksliste: |  |  |
+| --- | --- | --- |
+| Aufgestellt | am 25.03.94 | durch Muster |
+| Geändert | am | durch |
+
+| Grundstückskarte: |  |  |
+| --- | --- | --- |
+| Aufgestellt | am 25.03.94 | durch Muster |
+| Geändert | am | durch |
+
+Der Sonderungsplan ist Bestandteil des Bescheides vom31. März 1994
+
+Sonderungsplan
+
+auf Grund des Bodensonderungsgesetzes – BoSoG
+
+Nr. 5/1994 komplexe Bodenneuordnung
+
+in Verbindung mit unvermessenem Eigentum
+
+Grundstücksliste
+
+| Alter Bestand |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| lfd. Nr. | Flur | Flurstück (Ant.-Nr.) | Fläche m² | Grundbuchblatt | Eigentümer(in) |  |  |
+| 1 | 2 | 3 | 4 | 5 |  |  |  |
+| 1 | 5 | 5000 | 4548 | 576 |  | ungetrennte Hofräume |  |
+| 189 |  |  |  |  |  |  |  |
+| 2 | 5 | (5118) |  | 1038 |  | Köperich, Karl |  |
+| 3 | 5 | (5119) |  | 1057 |  | Schulz, Karl |  |
+| 4 | 5 | (5120) |  | 2118 |  | Hörold, Max |  |
+| 5 | 5 | (5121) |  | 2214 |  | Junge, Edwin |  |
+| 6 | 5 | (5122) |  | 1487 |  | Schroda, Arno |  |
+| 7 | 5 | (5123) |  | 1423 |  | Männich, Horst |  |
+|  |  |  |  |  |  | (Zu gleichen Anteilen, § 2 Abs. 3 BoSoG) |  |
+| Neuer Bestand |  |  |  |  |  |  |  |
+| zu lfd. Nr. | Flur | Flurstück | Fläche m² | Nutzungsart | Lage | Grundbuchblatt | Eigentümer(in) |
+| 6 | 7 | 8 | 9 | 10 | 11 | 12 |  |
+| 1 | 5 | 487 | 1164 | Gebäude- und Freifläche Gruppenhaus | Meisenweg 2 | (neu) | Wohungsges. mbH Wittichenau mit Sitz in Wittichenau |
+|  | 5 | 488 | 890 | Gebäude- und Freifläche Gruppenhaus | Kamenzer Str. 17 | (neu) | Wohungsges. mbH Wittichenau mit Sitz in Wittichenau |
+|  | 5 | 489 | 525 | Verkehrsfl. Straße, mehrbahnig | Meisenweg | (neu) | Stadt Wittichenau |
+|  | 5 | 490 | 1084 | Gebäude- und Freifläche Gruppenhaus | Meisenweg 3 | (neu) | Wohungsges. mbH Wittichenau mit Sitz in Wittichenau |
+|  | 5 | 491 | 885 | Gebäude- und Freifläche Gruppenhaus | Kamenzer Str. 19 | (neu) | Wohungsges. mbH Wittichenau mit Sitz in Wittichenau |
+| 4548 |  |  |  |  |  |  |  |
+
+Sonderungsplan
+
+auf Grund des Bodensonderungsgesetzes – BoSoG
+
+Nr. 5/1994 komplexe Bodenneuordnung
+
+in Verbindung mit unvermessenem Eigentum
+
+| Gemeinde: Wittichenau | Gemarkung: Wittichenau | Flur: 5 |
+| --- | --- | --- |
+
+Bestandskarte
+
+Maßstab 1 : 1000
+
+(Grafik in Bearbeitung)
+
+Sonderungsplan
+
+auf Grund des Bodensonderungsgesetzes – BoSoG
+
+Nr. 5/1994 komplexe Bodenneuordnung
+
+in Verbindung mit unvermessenem Eigentum
+
+| Gemeinde: Wittichenau | Gemarkung: Wittichenau | Flur: 5 |
+| --- | --- | --- |
+
+Grundstückskarte
+
+Maßstab 1 : 1000
+
+(Grafik in Bearbeitung)
+
+Teilung gemäß § 5 BoSoG.
+
+Der alte Bestand erlischt.
 
 ### Anlage 6
 
+(Fundstelle: BGBl. I 1994, 3722 - 3725)
+
+Sonderungsbehörde: Stadt (Gemeinde): Astadt
+
+Sonderungsplan
+
+auf Grund des Bodensonderungsgesetzes – BoSoG
+
+Nr. 6/1994 komplexe Bodenneuordnung
+
+| Kataster-(Vermessungs-)amt: Astadt |  |  |
+| --- | --- | --- |
+| Amtsgericht (Grundbuchamt): Astadt |  |  |
+| Grundbuchbezirk: Astadt |  |  |
+| Finanzamt: Astadt |  |  |
+| Gemeinde: Astadt | Gemarkung: Musterhausen | Flur: 2 |
+
+| Grundstücksliste: |  |  |
+| --- | --- | --- |
+| Aufgestellt | am 16.03.94 | durch Schulze |
+| Geändert | am | durch |
+
+| Grundstückskarte: |  |  |
+| --- | --- | --- |
+| Aufgestellt | am 16.03.94 | durch Schulze |
+| Geändert | am | durch |
+
+Der Sonderungsplan ist Bestandteil des Bescheides vom22.04.1994
+
+Sonderungsplan
+
+auf Grund des Bodensonderungsgesetzes – BoSoG
+
+Nr. 6/1994 komplexe Bodenneuordnung
+
+Grundstücksliste
+
+| Alter Bestand |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| lfd. Nr. | Flur | Flurstück (Ant.-Nr.) | Fläche m² | Grundbuchblatt | Eigentümer(in) |  |  |
+| 1 | 2 | 3 | 4 | 5 |  |  |  |
+| 1 | 2 | 352 | 3411 | 34 |  | Reichmann, Hermine |  |
+| 2 | 2 | 353 | 1944 | 35 |  | Müller, Emil |  |
+| 3 | 2 | 354 | 1094 | 74 |  | Schmidt, Gustav |  |
+|  |  |  | 6449 |  |  |  |  |
+| Neuer Bestand |  |  |  |  |  |  |  |
+| zu lfd. Nr. | Flur | Flurstück | Fläche m² | Nutzungsart | Lage | Grundbuchblatt | Eigentümer(in) |
+| 6 | 7 | 8 | 9 | 10 | 11 | 12 |  |
+| 1 | 2 | 352 | 604 | Gebäude- und Freifläche Reihenhaus | Narzissenweg 8 | (neu) | Wohnungsbaugesellschaft "Heim u. Herd" GmbH mit Sitz in Musterhausen |
+| 1 |  |  |  |  |  |  |  |
+| 1 | 2 | 352 | 459 | Gebäude- und Freifläche Reihenhaus | Narzissenweg 10 | (neu) | Wohnungsbaugesellschaft "Heim u. Herd" GmbH mit Sitz in Musterhausen |
+| 2 |  |  |  |  |  |  |  |
+| 1 | 2 | 352 | 440 | Gebäude- und Freifläche Reihenhaus | Narzissenweg 12 | (neu) | Wohnungsbaugesellschaft "Heim u. Herd" GmbH mit Sitz in Musterhausen |
+| 3 |  |  |  |  |  |  |  |
+| 1 | 2 | 352 | 485 | Gebäude- und Freifläche Reihenhaus | Narzissenweg 14 | (neu) | Wohnungsbaugesellschaft "Heim u. Herd" GmbH mit Sitz in Musterhausen |
+| 4 |  |  |  |  |  |  |  |
+| 1 | 2 | 352 | 506 | Gebäude- und Freifläche Reihenhaus | Narzissenweg 16 | (neu) | Wohnungsbaugesellschaft "Heim u. Herd" GmbH mit Sitz in Musterhausen |
+| 5 |  |  |  |  |  |  |  |
+| 1 | 2 | 352 | 719 | Gebäude- und Freifläche Reihenhaus | Narzissenweg 18 | (neu) | Wohnungsbaugesellschaft "Heim u. Herd" GmbH mit Sitz in Musterhausen |
+| 6 |  |  |  |  |  |  |  |
+| 1,2 | 2 | 352 | 451 | Verkehrsfl. Straße, einbahnig | Narzissenweg | (neu) | Gemeinde Musterhausen |
+| 7 |  |  |  |  |  |  |  |
+| 2,3 | 2 | 353 | 2785 | Gebäude- und Freifläche Reihenhaus | Narzissenweg 7-15 | (neu) | Wohnungsbaugesellschaft "Heim u. Herd" GmbH mit Sitz in Musterhausen |
+| 1 |  |  |  |  |  |  |  |
+| 6449 |  |  |  |  |  |  |  |
+
+Sonderungsplan
+
+auf Grund des Bodensonderungsgesetzes – BoSoG
+
+Nr. 6/1994 komplexe Bodenneuordnung
+
+| Gemeinde: Astadt | Gemarkung: Musterhausen | Flur: 2 |
+| --- | --- | --- |
+
+Bestandskarte
+
+Maßstab 1 : 1000
+
+(Grafik in Bearbeitung)
+
+Sonderungsplan
+
+auf Grund des Bodensonderungsgesetzes – BoSoG
+
+Nr. 6/1994 komplexe Bodenneuordnung
+
+| Gemeinde: Astadt | Gemarkung: Musterhausen | Flur: 2 |
+| --- | --- | --- |
+
+Grundstückskarte
+
+Maßstab 1 : 1000
+
+(Grafik in Bearbeitung)
+
 ### Anlage 7
+
+(Fundstelle: BGBl. I 1994, 3726)
+
+Sonderungsbehörde: Stadt (Gemeinde) Astadt
+
+Sonderungsplan
+
+auf Grund des Bodensonderungsgesetzes — BoSoG
+
+Nr. 7/1994
+
+komplexe (ergänzende) Bodenneuordnung
+
+Lastenverzeichnis
+
+An den Grundstücken des neuen Bestandes werden folgende beschränkten dinglichen Rechte oder Baulasten geändert, aufgehoben oder neu begründet:
+
+1. Aufhebung, Änderung:
+
+| lfd. Nr. des alten Bestandes | Flur | Flurstück | beschränkte dingliche Rechte | Baulasten |
+| --- | --- | --- | --- | --- |
+
+2. Begründung:
+
+| lfd. Nr. des neuen Bestandes | Flur | Flurstück | beschränkte dingliche Rechte | Baulasten |
+| --- | --- | --- | --- | --- |
+
+Zutreffendes angeben.
+
+Diese Tabelle ist nur für die Aufhebung oder Änderung einzelner Rechte oder Baulasten bestimmt. Bei der Aufhebung aller Rechte genügt eine allgemeine Anordnung im Tenor des Bescheids.
+
+Diese Tabelle ist für den Fall bestimmt, daß einzelne Rechte oder Baulasten neu begründet werden sollen.

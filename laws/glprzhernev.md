@@ -6,6 +6,7 @@ Ausbildungsberufen
 **Abkürzung:** GlPrZHerneV
 **Ausfertigungsdatum:** 2007-07-19
 **Stand:** Zuletzt geändert durch Art. 1 V v. 18.7.2016 I 1720
+**Status:** Seit 2026-10-01 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

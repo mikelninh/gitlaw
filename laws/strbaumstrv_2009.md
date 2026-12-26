@@ -32,6 +32,8 @@ Die Meisterprüfung im zulassungspflichtigen Straßenbauer-Handwerk umfasst folg
 
 3. die Ausbildung durchzuführen und
 
+seine berufliche Handlungskompetenz eigenverantwortlich umzusetzen und an neue Bedarfslagen in diesen Bereichen anzupassen.
+
 (2) Im Straßenbauer-Handwerk sind zum Zwecke der Meisterprüfung folgende Fertigkeiten und Kenntnisse als Qualifikationen zu berücksichtigen:
 
 1. auftragsbezogene Kundenanforderungen ermitteln, Kunden beraten, Serviceleistungen anbieten, Auftragsverhandlungen führen und Auftragsziele festlegen, Leistungen kalkulieren und Angebote erstellen, Verträge schließen,
@@ -100,6 +102,8 @@ Der Teil I der Meisterprüfung umfasst folgende Prüfungsbereiche:
 
 3. eines Parkplatzes
 
+einschließlich der Entwässerungsmaßnahme zu entwerfen, zu planen und zu kalkulieren. Auf dieser Grundlage ist die Durchführungsplanung für einen Teilbereich des Bauprojektes vorzunehmen sowie eine Leistungsbeschreibung zur Vergabe von Fremdleistungen zu erstellen. Die Ergebnisse sind zu dokumentieren.
+
 (4) Die Entwurfs-, Planungs- und Kalkulationsunterlagen werden mit 30 Prozent, die Durchführungsplanung und die Leistungsbeschreibung mit 60 Prozent und die Dokumentationsunterlagen mit 10 Prozent gewichtet.
 
 ### § 5 — Fachgespräch
@@ -130,6 +134,14 @@ Nach Durchführung des Meisterprüfungsprojekts ist hierüber das Fachgespräch 
 
 5. Baustellensicherungen,
 
+als Bau- und Bauhilfskonstruktionen kommen insbesondere
+
+1. Bauwerke aus Beton, Stahlbeton und Mauerwerk sowie
+
+2. Baugrubensicherungen
+
+in Betracht.
+
 (4) Die Gesamtbewertung der Situationsaufgabe wird aus dem arithmetischen Mittel der Einzelbewertungen nach Absatz 2 gebildet.
 
 ### § 7 — Prüfungsdauer und Bestehen des Teils I
@@ -146,11 +158,69 @@ Nach Durchführung des Meisterprüfungsprojekts ist hierüber das Fachgespräch 
 
 (2) In jedem der folgenden Handlungsfelder ist mindestens eine Aufgabe zu bearbeiten, die fallorientiert sein muss:
 
-1. Baukonstruktion Der Prüfling soll nachweisen, dass er in der Lage ist, konstruktionstechnische Aufgaben unter Berücksichtigung wirtschaftlicher, bauphysikalischer und ökologischer Aspekte in einem Straßenbaubetrieb zu bearbeiten. Dabei soll er berufsbezogene Sachverhalte analysieren und bewerten. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis i aufgeführten Qualifikationen verknüpft werden: a)Erdbauwerke, Baugruben und Gräben, Gründungen und Gebäudesicherungen planen, berechnen und bemessen,b)Konstruktionen für Bauteile und Bauwerke, insbesondere aus wasser-, bitumen-, zement- und kunststoffgebundenen Materialien und Baustoffen, künstlichen und natürlichen Steinen und Platten, planen, berechnen und bemessen,c)Konstruktionen für Bauteile und Bauwerke von Ver- und Entsorgungsleitungen und -anlagen sowie Entwässerungseinrichtungen für Verkehrsflächen planen, berechnen und bemessen; Lösungen für Bauwerks- und Grundstücksentwässerungen erarbeiten, bewerten und korrigieren,d)Verfahren für Dichtheitsprüfungen auswählen und Auswahl begründen, insbesondere für Entwässerungsleitungen und -kanäle,e)Gestaltungsmöglichkeiten von Straßen, Wegen und Plätzen unter Berücksichtigung konstruktiver Bedingungen aufzeigen, festlegen und Festlegung begründen,f)Skizzen, technische Zeichnungen und Konstruktionsunterlagen erstellen, bewerten und korrigieren,g)Vorleistungen und Toleranzen von Vorgewerken bewerten,h)Arten und Eigenschaften von Materialien und Baustoffen unter Berücksichtigung konstruktiver Merkmale beurteilen, Verwendungszwecken zuordnen und Zuordnung begründen,i)Bodenarten unterscheiden, bodenphysikalische Prüfverfahren und bodenmechanische Zusammenhänge beurteilen; Erdbauwerke, Baugruben und Gräben, Gründungen und Gebäudesicherungen planen, berechnen und bemessen, Konstruktionen für Bauteile und Bauwerke, insbesondere aus wasser-, bitumen-, zement- und kunststoffgebundenen Materialien und Baustoffen, künstlichen und natürlichen Steinen und Platten, planen, berechnen und bemessen, Konstruktionen für Bauteile und Bauwerke von Ver- und Entsorgungsleitungen und -anlagen sowie Entwässerungseinrichtungen für Verkehrsflächen planen, berechnen und bemessen; Lösungen für Bauwerks- und Grundstücksentwässerungen erarbeiten, bewerten und korrigieren, Verfahren für Dichtheitsprüfungen auswählen und Auswahl begründen, insbesondere für Entwässerungsleitungen und -kanäle, Gestaltungsmöglichkeiten von Straßen, Wegen und Plätzen unter Berücksichtigung konstruktiver Bedingungen aufzeigen, festlegen und Festlegung begründen, Skizzen, technische Zeichnungen und Konstruktionsunterlagen erstellen, bewerten und korrigieren, Vorleistungen und Toleranzen von Vorgewerken bewerten, Arten und Eigenschaften von Materialien und Baustoffen unter Berücksichtigung konstruktiver Merkmale beurteilen, Verwendungszwecken zuordnen und Zuordnung begründen, Bodenarten unterscheiden, bodenphysikalische Prüfverfahren und bodenmechanische Zusammenhänge beurteilen;
+1. Baukonstruktion
 
-2. Auftragsabwicklung Der Prüfling soll nachweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse, auch unter Anwendung branchenüblicher Software, erfolgs-, kunden- und qualitätsorientiert zu planen, deren Durchführung zu kontrollieren und sie abzuschließen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis i aufgeführten Qualifikationen verknüpft werden: a)Möglichkeiten der Auftragsbeschaffung darstellen,b)Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen,c)Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Fertigungs- und Instandsetzungstechniken sowie behördlicher Genehmigungsvorgaben, des Einsatzes von Personal, Material und Geräten bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen und Gewerken berücksichtigen,d)berufsbezogene rechtliche Vorschriften und technische Normen sowie anerkannte Regeln der Technik anwenden, insbesondere Haftung bei der Herstellung, Instandsetzung und Sanierung beurteilen,e)auftragsbezogenen Einsatz von Baustoffen, Maschinen und Geräten festlegen und begründen,f)Arbeitspläne und Ausführungsanweisungen erstellen sowie vorgegebene Arbeitspläne und Ausführungsanweisungen bewerten und korrigieren,g)Baustellenberichte erstellen, prüfen und auswerten,h)Verfahren für Lage- und Höhenmessungen beschreiben und Messprotokolle auswerten,i)Aufmaß und Rechnungslegung unter Beachtung von Vertragsgrundlagen sowie Nachkalkulation durchführen; Möglichkeiten der Auftragsbeschaffung darstellen, Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen, Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Fertigungs- und Instandsetzungstechniken sowie behördlicher Genehmigungsvorgaben, des Einsatzes von Personal, Material und Geräten bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen und Gewerken berücksichtigen, berufsbezogene rechtliche Vorschriften und technische Normen sowie anerkannte Regeln der Technik anwenden, insbesondere Haftung bei der Herstellung, Instandsetzung und Sanierung beurteilen, auftragsbezogenen Einsatz von Baustoffen, Maschinen und Geräten festlegen und begründen, Arbeitspläne und Ausführungsanweisungen erstellen sowie vorgegebene Arbeitspläne und Ausführungsanweisungen bewerten und korrigieren, Baustellenberichte erstellen, prüfen und auswerten, Verfahren für Lage- und Höhenmessungen beschreiben und Messprotokolle auswerten, Aufmaß und Rechnungslegung unter Beachtung von Vertragsgrundlagen sowie Nachkalkulation durchführen;
+Der Prüfling soll nachweisen, dass er in der Lage ist, konstruktionstechnische Aufgaben unter Berücksichtigung wirtschaftlicher, bauphysikalischer und ökologischer Aspekte in einem Straßenbaubetrieb zu bearbeiten. Dabei soll er berufsbezogene Sachverhalte analysieren und bewerten. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis i aufgeführten Qualifikationen verknüpft werden:
 
-3. Betriebsführung und Betriebsorganisation Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation unter Berücksichtigung der rechtlichen Vorschriften, auch unter Anwendung von Informations- und Kommunikationssystemen, wahrzunehmen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis h aufgeführten Qualifikationen verknüpft werden: a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)betriebliche Kostenstrukturen überprüfen, betriebliche Kennzahlen ermitteln,c)Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten,d)betriebliches Qualitätsmanagement planen und darstellen,e)personalwirtschaftliche Aufgaben darstellen; den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung aufzeigen,f)betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,g)Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen,h)Chancen und Risiken betrieblicher Kooperation darstellen und beurteilen. betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, betriebliche Kostenstrukturen überprüfen, betriebliche Kennzahlen ermitteln, Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten, betriebliches Qualitätsmanagement planen und darstellen, personalwirtschaftliche Aufgaben darstellen; den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung aufzeigen, betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen, Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen, Chancen und Risiken betrieblicher Kooperation darstellen und beurteilen.
+a) Erdbauwerke, Baugruben und Gräben, Gründungen und Gebäudesicherungen planen, berechnen und bemessen,
+
+b) Konstruktionen für Bauteile und Bauwerke, insbesondere aus wasser-, bitumen-, zement- und kunststoffgebundenen Materialien und Baustoffen, künstlichen und natürlichen Steinen und Platten, planen, berechnen und bemessen,
+
+c) Konstruktionen für Bauteile und Bauwerke von Ver- und Entsorgungsleitungen und -anlagen sowie Entwässerungseinrichtungen für Verkehrsflächen planen, berechnen und bemessen; Lösungen für Bauwerks- und Grundstücksentwässerungen erarbeiten, bewerten und korrigieren,
+
+d) Verfahren für Dichtheitsprüfungen auswählen und Auswahl begründen, insbesondere für Entwässerungsleitungen und -kanäle,
+
+e) Gestaltungsmöglichkeiten von Straßen, Wegen und Plätzen unter Berücksichtigung konstruktiver Bedingungen aufzeigen, festlegen und Festlegung begründen,
+
+f) Skizzen, technische Zeichnungen und Konstruktionsunterlagen erstellen, bewerten und korrigieren,
+
+g) Vorleistungen und Toleranzen von Vorgewerken bewerten,
+
+h) Arten und Eigenschaften von Materialien und Baustoffen unter Berücksichtigung konstruktiver Merkmale beurteilen, Verwendungszwecken zuordnen und Zuordnung begründen,
+
+i) Bodenarten unterscheiden, bodenphysikalische Prüfverfahren und bodenmechanische Zusammenhänge beurteilen;
+
+2. Auftragsabwicklung
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse, auch unter Anwendung branchenüblicher Software, erfolgs-, kunden- und qualitätsorientiert zu planen, deren Durchführung zu kontrollieren und sie abzuschließen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis i aufgeführten Qualifikationen verknüpft werden:
+
+a) Möglichkeiten der Auftragsbeschaffung darstellen,
+
+b) Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen,
+
+c) Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Fertigungs- und Instandsetzungstechniken sowie behördlicher Genehmigungsvorgaben, des Einsatzes von Personal, Material und Geräten bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen und Gewerken berücksichtigen,
+
+d) berufsbezogene rechtliche Vorschriften und technische Normen sowie anerkannte Regeln der Technik anwenden, insbesondere Haftung bei der Herstellung, Instandsetzung und Sanierung beurteilen,
+
+e) auftragsbezogenen Einsatz von Baustoffen, Maschinen und Geräten festlegen und begründen,
+
+f) Arbeitspläne und Ausführungsanweisungen erstellen sowie vorgegebene Arbeitspläne und Ausführungsanweisungen bewerten und korrigieren,
+
+g) Baustellenberichte erstellen, prüfen und auswerten,
+
+h) Verfahren für Lage- und Höhenmessungen beschreiben und Messprotokolle auswerten,
+
+i) Aufmaß und Rechnungslegung unter Beachtung von Vertragsgrundlagen sowie Nachkalkulation durchführen;
+
+3. Betriebsführung und Betriebsorganisation
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation unter Berücksichtigung der rechtlichen Vorschriften, auch unter Anwendung von Informations- und Kommunikationssystemen, wahrzunehmen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis h aufgeführten Qualifikationen verknüpft werden:
+
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
+
+b) betriebliche Kostenstrukturen überprüfen, betriebliche Kennzahlen ermitteln,
+
+c) Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten,
+
+d) betriebliches Qualitätsmanagement planen und darstellen,
+
+e) personalwirtschaftliche Aufgaben darstellen; den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung aufzeigen,
+
+f) betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,
+
+g) Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen,
+
+h) Chancen und Risiken betrieblicher Kooperation darstellen und beurteilen.
 
 (3) Die Prüfung in Teil II ist schriftlich durchzuführen. Sie soll in jedem Handlungsfeld nicht länger als drei Stunden dauern. Eine Prüfungsdauer von sechs Stunden täglich darf nicht überschritten werden.
 

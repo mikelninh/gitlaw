@@ -2,7 +2,8 @@
 
 **Abkürzung:** GemFinRefG
 **Ausfertigungsdatum:** 1969-09-08
-**Stand:** Neugefasst durch Bek. v. 10.3.2009 I 502;
+**Stand:** zuletzt geändert durch Art. 1 G v. 26.4.2024 I Nr. 140
+**Hinweis:** Neugefasst durch Bek. v. 10.3.2009 I 502;
 
 ---
 
@@ -52,6 +53,8 @@ Die Landesregierungen regeln durch Rechtsverordnung die Termine und das Verfahre
 
 3. zu 25 Prozent aus dem Anteil der einzelnen Gemeinde an der Summe der sozialversicherungspflichtigen Entgelte am Arbeitsort ohne Entgelte von Beschäftigten von Gebietskörperschaften und Sozialversicherungen sowie deren Einrichtungen, die als Summe für die Jahre 2012 bis 2014 der Beschäftigten- und Entgeltstatistik ermittelt wurde.
 
+Die Merkmale nach Satz 2 Nummer 2 und 3 werden mit dem gewogenen durchschnittlichen örtlichen Gewerbesteuer-Hebesatz der jeweiligen Erfassungszeiträume gewichtet. Nach erfolgter erstmaliger Festsetzung des Verteilungsschlüssels wird der Schlüssel unter Beibehaltung der in Satz 2 Nummer 1, 2 und 3 festgelegten Anzahl von Jahren alle drei Jahre, erstmals zum 1. Januar 2021, aktualisiert. Die Aktualisierung erfolgt auf der Grundlage der Datenbasis, die beim Statistischen Bundesamt zum 1. April des dem Jahr der Aktualisierung vorangehenden Jahres verfügbar ist.
+
 (3) Die sich aus den Verteilungsschlüsseln nach Absatz 2 ergebenden Anteile an der Umsatzsteuer werden auf die einzelnen Länder jeweils nach Schlüsseln verteilt, die vom Bundesministerium der Finanzen durch Rechtsverordnung mit Zustimmung des Bundesrates festgesetzt werden. Die Länder stellen dem Bundesministerium der Finanzen die für die Ermittlung der Schlüssel notwendigen Daten zur Verfügung. Die Anteile an der Umsatzsteuer nach Absatz 2 werden jeweils nach Schlüsseln auf die Gemeinden aufgeteilt, die von den Ländern nach Absatz 2 ermittelt und durch Rechtsverordnung der jeweiligen Landesregierung festgesetzt werden. Die Länder ermitteln die Schlüsselzahlen ihrer Gemeinden auf der Grundlage von Schlüsselzahlen, die aus Bundessummen abgeleitet und durch die Länder auf Eins normiert werden.
 
 ### § 5b — Übermittlung statistischer Ergebnisse
@@ -87,6 +90,8 @@ Das Bundesministerium der Finanzen wird ermächtigt, nähere Bestimmungen über 
 (7) Die Umlage ist jährlich bis zum 1. Februar des auf das Erhebungsjahr folgenden Jahres an das Finanzamt abzuführen. Bis zum 1. Mai, 1. August und 1. November des Erhebungsjahres sind Abschlagszahlungen für das vorhergehende Kalendervierteljahr nach dem Istaufkommen in dem Vierteljahr zu leisten. Absatz 6 gilt für die Abschlagszahlungen entsprechend.
 
 (8) Die Landesregierungen können durch Rechtsverordnung nähere Bestimmungen über die Festsetzung und Abführung der Umlage einschließlich der Festlegung des zuständigen Finanzamts oder sonstiger zuständiger Landesbehörden treffen.
+
+> (+++ § 6: Zur Anwengung vgl. § 7 +++) (+++ § 6 Abs. 6: Zur Anwendung vgl. § 2 Satz 3 GewStUEZV 2017 +++)
 
 ### § 7 — Sondervorschriften für Berlin und Hamburg
 

@@ -6,8 +6,7 @@
 
 ---
 
-## Erster Abschnitt: Vollstreckbarerklärung ausländischer
-Entscheidungen
+## Erster Abschnitt: Vollstreckbarerklärung ausländischer Entscheidungen
 
 ### § 1
 
@@ -41,6 +40,8 @@ Hängt die Vollstreckung nach dem Inhalt der Entscheidung von einer dem Gläubig
 
 2. falls die Beschwerde eingelegt worden ist, nach Beendigung dieses Verfahrens
 
+entstanden sind.
+
 ### § 5
 
 (1) Ist die Entscheidung, deren Vollstreckbarerklärung beantragt wird, nach dem Recht des Staates, in dem sie ergangen ist, noch nicht rechtskräftig, so kann das Verfahren der Vollstreckbarerklärung ausgesetzt werden, wenn der Schuldner nachweist, daß er gegen die Entscheidung einen Rechtsbehelf eingelegt hat, der den Eintritt der Rechtskraft hemmt.
@@ -55,8 +56,7 @@ Hängt die Vollstreckung nach dem Inhalt der Entscheidung von einer dem Gläubig
 
 Aus den für vollstreckbar erklärten Entscheidungen (§ 1 Abs. 1) findet die Zwangsvollstreckung statt, sofern die Entscheidung über die Vollstreckbarkeit rechtskräftig oder für vorläufig vollstreckbar erklärt ist.
 
-## Zweiter Abschnitt: Aufhebung oder Abänderung der
-Vollstreckbarerklärung
+## Zweiter Abschnitt: Aufhebung oder Abänderung der Vollstreckbarerklärung
 
 ### § 7
 
@@ -66,8 +66,7 @@ Vollstreckbarerklärung
 
 (3) Für die Einstellung der Zwangsvollstreckung und die Aufhebung bereits getroffener Vollstreckungsmaßregeln gelten §§ 769, 770 der Zivilprozeßordnung entsprechend. Die Aufhebung einer Vollstreckungsmaßregel ist auch ohne Sicherheitsleistung zulässig.
 
-## Dritter Abschnitt: Besondere Vorschriften für
-deutsche gerichtliche Entscheidungen
+## Dritter Abschnitt: Besondere Vorschriften für deutsche gerichtliche Entscheidungen
 
 ### § 8
 

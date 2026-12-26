@@ -9,7 +9,7 @@
 
 ### § 1 — Anwendungsbereich
 
-(1) Dieses Gesetz gilt mit Ausnahme des § 14 ab einem geschätzten Auftragswert oder Vertragswert von
+(1) Dieses Gesetz gilt mit Ausnahme des § 14 ab einem geschätzten Auftragswert oder Vertragswert von 50 000 Euro ohne Umsatzsteuer für die Vergabe und Ausführung öffentlicher Bau- und Dienstleistungsaufträge im Sinne von § 103 Absatz 1, 3 und 4 des Gesetzes gegen Wettbewerbsbeschränkungen sowie für die Vergabe und Ausführung von Konzessionen im Sinne von § 105 Absatz 1 des Gesetzes gegen Wettbewerbsbeschränkungen, wenn diese öffentlichen Aufträge oder Konzessionen vergeben werden
 
 1. durch den Bund;
 
@@ -22,6 +22,8 @@
 5. im Rahmen der Organleihe für den Bund;
 
 6. durch Auftraggeber im Sinne von § 98 des Gesetzes gegen Wettbewerbsbeschränkungen, die nach den Nummern 2 bis 5 dem Bund zuzurechnen und bei entsprechender Anwendung der Nummern 2 bis 5 gleichzeitig einem Land zuzurechnen sind.
+
+Die Rechtsvorschriften zur Schätzung des Auftragswertes in den aufgrund des § 113 Satz 2 Nummer 1 des Gesetzes gegen Wettbewerbsbeschränkungen jeweils erlassenen Rechtsverordnungen sind entsprechend anzuwenden.
 
 (2) Dieses Gesetz gilt nicht
 
@@ -70,6 +72,8 @@
 2. der bezahlte Mindestjahresurlaub im Sinne des § 2 Absatz 1 Nummer 2 des Arbeitnehmer-Entsendegesetzes sowie
 
 3. die Höchstarbeitszeiten, Mindestruhezeiten und Ruhepausenzeiten im Sinne des § 2 Absatz 1 Nummer 3 des Arbeitnehmer-Entsendegesetzes.
+
+Soweit eine tarifliche Arbeitsbedingung gemäß Satz 2 in eine Rechtsverordnung übernommen wird, bleibt die Arbeitsbedingung unverändert. Die Arbeitsbedingungen nach Satz 2 Nummer 2 und 3 dürfen nicht für Aufträge oder Konzessionen festgesetzt werden, für die eine Auftragsdauer von nicht mehr als zwei Monaten vereinbart oder geschätzt worden ist. Satz 4 gilt bei Einsatz von Nachunternehmern oder Verleihern entsprechend für die vereinbarte oder geschätzte Dauer des Unterauftrags und bei losweiser Vergabe entsprechend für die vereinbarte oder geschätzte Dauer des Loses. Das Bundesministerium für Arbeit und Soziales hat bei seiner Entscheidung im Rahmen einer Gesamtabwägung die Stellungnahmen nach Absatz 4 und die Empfehlungen nach § 6 Absatz 2 zu berücksichtigen. Das Bundesministerium für Arbeit und Soziales bestimmt unter Beachtung des Grundsatzes der Gleichbehandlung in der Rechtsverordnung, die Arbeitsbedingungen welcher Tarifverträge für Auftragnehmer, Nachunternehmer und Verleiher mit Sitz im Ausland räumlich einschlägig sind.
 
 (1a) Wird in einer Branche erstmals ein Antrag nach Absatz 1 Satz 1 gestellt, erlässt das Bundesministerium für Arbeit und Soziales die Rechtsverordnung im Benehmen mit dem Bundesministerium für Wirtschaft und Energie.
 
@@ -151,7 +155,11 @@ Ein Auftragnehmer, der zur Ausführung des Bau- oder Dienstleistungsauftrags ode
 
 1. ein Arbeitgeber in erheblichem Maße gegen seine Pflichten nach § 4 Absatz 1 oder 3 verstoßen hat,
 
-2. ein Auftragnehmer in erheblichem Maße a)gegen seine Pflicht gemäß § 3 Absatz 2 verstoßen hat oderb)gegen eine in § 9 genannte Pflicht verstoßen hat. gegen seine Pflicht gemäß § 3 Absatz 2 verstoßen hat oder gegen eine in § 9 genannte Pflicht verstoßen hat.
+2. ein Auftragnehmer in erheblichem Maße
+
+a) gegen seine Pflicht gemäß § 3 Absatz 2 verstoßen hat oder
+
+b) gegen eine in § 9 genannte Pflicht verstoßen hat.
 
 (2) Die Feststellung eines Verstoßes nach Absatz 1 erfolgt nur, wenn der Verstoß durch vorsätzliches oder fahrlässiges Verhalten einer natürlichen Person verursacht wurde, das dem Arbeitgeber oder dem Auftragnehmer zuzurechnen ist. Ein Zurechnungszusammenhang im Sinne des Satzes 1 besteht, wenn die natürliche Person als Verantwortliche für die Leitung des Unternehmens des Arbeitgebers oder Auftragnehmers gehandelt hat, wozu auch die Überwachung der Geschäftsführung oder die sonstige Ausübung von Kontrollbefugnissen in leitender Stellung gehört.
 

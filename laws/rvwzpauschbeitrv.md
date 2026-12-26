@@ -22,7 +22,11 @@ Diese Verordnung findet Anwendung auf Personen, die auf Grund gesetzlicher Pflic
 
 1. für Dienstleistende, die Leistungen nach § 5 oder § 8 Absatz 1 Satz 1 in Verbindung mit Anlage 1 des Unterhaltssicherungsgesetzes erhalten und deren beitragspflichtige Einnahme nach § 166 Absatz 1 Nummer 1a des Sechsten Buches Sozialgesetzbuch das Arbeitsentgelt ist, das dieser Leistung vor Abzug von Steuern und Beiträgen zugrunde liegt oder zugrunde läge, oder die Dienstbezüge auf Grund eines versicherten Wehrdienstverhältnisses besonderer Art nach § 6 des Einsatz-Weiterverwendungsgesetzes erhalten:
 
-2. für Dienstleistende, die Leistungen nach § 5 oder § 8 Absatz 1 Satz 1 in Verbindung mit Anlage 1 des Unterhaltssicherungsgesetzes erhalten und deren beitragspflichtige Einnahme nach § 166 Absatz 1 Nummer 1 des Sechsten Buches Sozialgesetzbuch der dort festgesetzte Prozentsatz der Bezugsgröße ist: .
+[Abbildung: siehe amtliche Fassung]
+
+2. für Dienstleistende, die Leistungen nach § 5 oder § 8 Absatz 1 Satz 1 in Verbindung mit Anlage 1 des Unterhaltssicherungsgesetzes erhalten und deren beitragspflichtige Einnahme nach § 166 Absatz 1 Nummer 1 des Sechsten Buches Sozialgesetzbuch der dort festgesetzte Prozentsatz der Bezugsgröße ist:
+
+[Abbildung: siehe amtliche Fassung] .
 
 ### § 3 — Berechnungsgrundlagen
 
@@ -55,6 +59,8 @@ Die Berechnung und die Zahlung der Beiträge nehmen vor für
 1. die Träger der allgemeinen Rentenversicherung,
 
 2. die Deutsche Rentenversicherung Knappschaft-Bahn-See als Träger der knappschaftlichen Rentenversicherung
+
+zu zahlen.
 
 (2) Auf die Beiträge sind bis zum 15. des zweiten Monats eines jeden Kalendervierteljahres Vorschüsse zu zahlen. Für die Berechnung der Vorschüsse sind die Diensttage im vergangenen Kalendervierteljahr zugrunde zu legen. Die Vorschüsse für die allgemeinen Rentenversicherung werden nach dem Verhältnis der auf sie im vergangenen Kalendervierteljahr entfallenden Diensttage verteilt.
 

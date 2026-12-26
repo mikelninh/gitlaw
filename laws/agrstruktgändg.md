@@ -1,5 +1,4 @@
-# Gesetz zur Änderung des Gesetzes über die Gemeinschaftsaufgabe
-"Verbesserung der Agrarstruktur und des Küstenschutzes"
+# Gesetz zur Änderung des Gesetzes über die Gemeinschaftsaufgabe "Verbesserung der Agrarstruktur und des Küstenschutzes"
 
 **Abkürzung:** AgrStruktGÄndG
 **Ausfertigungsdatum:** 1988-07-21

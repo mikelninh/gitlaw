@@ -1,5 +1,4 @@
-# Gesetz zur Änderung des Beamtenversorgungsgesetzes, des
-Soldatenversorgungsgesetzes sowie sonstiger versorgungsrechtlicher Vorschriften
+# Gesetz zur Änderung des Beamtenversorgungsgesetzes, des Soldatenversorgungsgesetzes sowie sonstiger versorgungsrechtlicher Vorschriften
 
 **Abkürzung:** BeamtVGÄndG 1993
 **Ausfertigungsdatum:** 1994-09-20
@@ -26,8 +25,7 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 Die auf Artikel 7 beruhenden Teile der dort geänderten Rechtsverordnung können auf Grund der Ermächtigung des Beamtenversorgungsgesetzes durch Rechtsverordnung geändert werden.
 
-### Art 9 — Neufassung des Beamtenversorgungsgesetzes, des
-Soldatenversorgungsgesetzes und des Kindererziehungszuschlagsgesetzes
+### Art 9 — Neufassung des Beamtenversorgungsgesetzes, des Soldatenversorgungsgesetzes und des Kindererziehungszuschlagsgesetzes
 
 (1) Das Bundesministerium des Innern kann den Wortlaut des Beamtenversorgungsgesetzes und des Kindererziehungszuschlagsgesetzes in der vom Inkrafttreten dieses Gesetzes an geltenden Fassung im Bundesgesetzblatt bekanntmachen.
 
@@ -45,6 +43,8 @@ Artikel 1 Nr. 3, 7, 9, 10 Buchstabe b, Nr. 16 Buchstabe a, Nr. 17 und 24 sowie A
 
 (1) Dieses Gesetz tritt am ersten Tage des auf die Verkündung folgenden Kalendermonats in Kraft.
 
-(2) Abweichend von Absatz 1 treten in Kraft:
+(2) Abweichend von Absatz 1 treten in Kraft: 1. 2.
 
 3. mit Wirkung vom 1. Mai 1992 Artikel 10,
+
+4. 5.

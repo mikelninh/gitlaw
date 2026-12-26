@@ -34,6 +34,8 @@ Einwirkungsbereiche von untertägigen Bergbaubetrieben, von Bergbaubetrieben mit
 
 3. die Grenze des Einwirkungsbereichs nicht mit Hilfe eines Einwirkungswinkels zu bestimmen ist.
 
+Die Festlegung ist insbesondere durch Messungen, die ein anerkannter Markscheider nach dem Stand der Technik durchzuführen hat, nachzuweisen.
+
 (2) Bei der Ermittlung der Grenze des Einwirkungsbereichs nach Absatz 1 sollen die Vorgaben zum Betrag der Bodensenkung oder Bodenhebung nach § 2 grundsätzlich beachtet werden.
 
 (3) Einen nach Absatz 1 ermittelten Einwirkungsbereich hat der Unternehmer der zuständigen Behörde anzuzeigen; diese prüft den Einwirkungsbereich und gibt ihn dem Unternehmer und öffentlich bekannt.
@@ -67,3 +69,30 @@ Wenn nach Festsetzung der Grenze eines Einwirkungsbereichs Tatsachen die Annahme
 Dem Betriebsplan hat der Unternehmer in den Fällen des § 2 Absatz 1 und 4 zeichnerische Darstellungen beizufügen, in denen der Einwirkungsbereich der im Betriebsplan vorgesehenen Maßnahmen einzutragen ist.
 
 ### Anlage — Liste der Einwirkungswinkel nach § 2 Absatz 1
+
+(Fundstelle: BGBl. I 2016, 1964)
+
+| Bergbauzweig | Bergbaubezirk | Weitere Einschränkungen | Einwirkungswinkel (Gon) |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| allseitig | im Streichen | im Hangenden/ unterer Stoß | im Liegenden/ oberer Stoß |  |  |  |
+| Eisenerzbergbau | Auerbach/ Leonie | flächendeckender Abbau innerhalb Kreideerzformation | 51 |  |  |  |
+| Flußspatbergbau | Schwarzwald |  |  |  | 80 | 75 |
+| Schwerspatbergbau | Dreislar (Sauerland) |  |  |  | 80 | 75 |
+| Schwarzwald |  |  |  | 80 | 75 |  |
+| Südwestharz |  |  |  | 80 | 75 |  |
+| Steinkohlenbergbau |  | bei Flözeinfallen von: |  |  |  |  |
+| Nordrhein-Westfalen | 0 – 10° |  | 70 | 70 | 70 |  |
+| > 10 – 20° |  | 70 | 70 | 70 |  |  |
+| > 20 – 30° |  | 70 | 68 | 72 |  |  |
+| > 30 – 40° |  | 70 | 65 | 77 |  |  |
+| > 40 – 50° |  | 70 | 60 | 80 |  |  |
+| > 50 – 60° |  | 70 | 60 | 80 |  |  |
+| > 60° |  | 70 | 55 | 85 |  |  |
+| Saarland | 0 – 10° |  | 73 | 73 | 73 |  |
+| > 10 – 20° |  | 73 | 68 | 76 |  |  |
+| > 20 – 30° |  | 73 | 64 | 78 |  |  |
+| > 30 – 40° |  | 73 | 61 | 82 |  |  |
+| > 40 – 50° |  | 73 | 58 | 84 |  |  |
+| > 50° |  | 73 | 56 | 85 |  |  |
+| Steinsalzbergbau | Niederrhein |  | 65 |  |  |  |
+| Tonbergbau | alle Bezirke |  | 55 |  |  |  |

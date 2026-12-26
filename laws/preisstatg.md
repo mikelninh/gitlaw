@@ -34,11 +34,25 @@ Die Statistik erstreckt sich auf
 
 (3) Zur Erstellung der Statistik nach Absatz 1 Satz 2 übermittelt
 
-1. die Bundesnetzagentur jährlich den durchschnittlichen relativen Anteil a)der Übertragungs- und Verteilungskosten von Stromnetzen, jeweils für Haushaltskunden und Endkunden des Nichthaushaltssektors undb)der Fernleitungs- und Verteilungskosten von Erdgasnetzen, jeweils für Haushaltskunden und Endkunden des Nichthaushaltssektors, der Übertragungs- und Verteilungskosten von Stromnetzen, jeweils für Haushaltskunden und Endkunden des Nichthaushaltssektors und der Fernleitungs- und Verteilungskosten von Erdgasnetzen, jeweils für Haushaltskunden und Endkunden des Nichthaushaltssektors,
+1. die Bundesnetzagentur jährlich den durchschnittlichen relativen Anteil
 
-2. die Generalzolldirektion jährlich Angaben, jeweils getrennt nach Entlastungsmenge und Entlastungsbetrag, über a)Stromsteuerentlastungen nach den §§ 9a, 9b und 10 des Stromsteuergesetzes undb)Energiesteuerentlastungen nach den §§ 51, 54 und 55 des Energiesteuergesetzes und Stromsteuerentlastungen nach den §§ 9a, 9b und 10 des Stromsteuergesetzes und Energiesteuerentlastungen nach den §§ 51, 54 und 55 des Energiesteuergesetzes und
+a) der Übertragungs- und Verteilungskosten von Stromnetzen, jeweils für Haushaltskunden und Endkunden des Nichthaushaltssektors und
 
-3. das Bundesamt für Wirtschaft und Ausfuhrkontrolle jährlich Angaben, jeweils gegliedert nach Verbrauchsbändern, über a)die Höhe der Umlage nach dem Erneuerbare-Energien-Gesetz unter Berücksichtigung der besonderen Ausgleichsregelung nach diesem Gesetz,b)die Höhe der Umlage nach dem Kraft-Wärme-Kopplungsgesetz undc)die Höhe der Umlage nach § 17f des Energiewirtschaftsgesetzes. die Höhe der Umlage nach dem Erneuerbare-Energien-Gesetz unter Berücksichtigung der besonderen Ausgleichsregelung nach diesem Gesetz, die Höhe der Umlage nach dem Kraft-Wärme-Kopplungsgesetz und die Höhe der Umlage nach § 17f des Energiewirtschaftsgesetzes.
+b) der Fernleitungs- und Verteilungskosten von Erdgasnetzen, jeweils für Haushaltskunden und Endkunden des Nichthaushaltssektors,
+
+2. die Generalzolldirektion jährlich Angaben, jeweils getrennt nach Entlastungsmenge und Entlastungsbetrag, über
+
+a) Stromsteuerentlastungen nach den §§ 9a, 9b und 10 des Stromsteuergesetzes und
+
+b) Energiesteuerentlastungen nach den §§ 51, 54 und 55 des Energiesteuergesetzes und
+
+3. das Bundesamt für Wirtschaft und Ausfuhrkontrolle jährlich Angaben, jeweils gegliedert nach Verbrauchsbändern, über
+
+a) die Höhe der Umlage nach dem Erneuerbare-Energien-Gesetz unter Berücksichtigung der besonderen Ausgleichsregelung nach diesem Gesetz,
+
+b) die Höhe der Umlage nach dem Kraft-Wärme-Kopplungsgesetz und
+
+c) die Höhe der Umlage nach § 17f des Energiewirtschaftsgesetzes.
 
 (4) Soweit Angaben nach Absatz 3 übermittelt werden, sieht das Statistische Bundesamt von einer Erhebung bei den landwirtschaftlichen, forstwirtschaftlichen und gewerblichen Unternehmen, Behörden und Einrichtungen ab.
 
@@ -86,19 +100,47 @@ Die Statistik erstreckt sich auf
 
 3. für die Erhebung nach § 6 Absatz 1 Nummer 1 zusätzlich Name und Anschrift der Verwaltungseinheit, Gebäude- und Wohnungsnummer sowie Lage der Wohnung im Gebäude sowie
 
-4. für die Erhebung der Preise für Grundstücke, Gebäude und Wohnungen zusätzlicha)das Datum des Abschlusses des Kaufvertrages,b)die Kennnummer des Kauffalls,c)die Berichtsstellen-Identnummer,d)die Finanzamtsnummer sowiee)die Geokoordinaten oder das Kennzeichen des Flurstücks oder die Anschrift des Grundstücks, des Gebäudes oder der Wohnung. das Datum des Abschlusses des Kaufvertrages, die Kennnummer des Kauffalls, die Berichtsstellen-Identnummer, die Finanzamtsnummer sowie die Geokoordinaten oder das Kennzeichen des Flurstücks oder die Anschrift des Grundstücks, des Gebäudes oder der Wohnung.
+4. für die Erhebung der Preise für Grundstücke, Gebäude und Wohnungen zusätzlich
+
+a) das Datum des Abschlusses des Kaufvertrages,
+
+b) die Kennnummer des Kauffalls,
+
+c) die Berichtsstellen-Identnummer,
+
+d) die Finanzamtsnummer sowie
+
+e) die Geokoordinaten oder das Kennzeichen des Flurstücks oder die Anschrift des Grundstücks, des Gebäudes oder der Wohnung.
+
+Die nach Nummer 4 Buchstabe e erhobenen oder aus den Anschriften oder den Kennzeichen des Flurstücks ermittelten Geokoordinaten dürfen für die Qualitätsbereinigung für bis zu vier Jahre nach Abschluss der Prüfung, ob die Angaben zu den Hilfs- und Erhebungsmerkmalen schlüssig und vollständig sind, gespeichert werden.
 
 (2) Die Angaben zu den Hilfsmerkmalen nach Absatz 1 Satz 1 Nummer 2 dürfen bis zur Beendigung des Zeitraumes der wiederkehrenden Erhebungen gespeichert werden. Diese Angaben sind unverzüglich zu löschen
 
 1. mit dem Ende der Erhebungen sowie
 
-2. auf Verlangen a)der Auskunftspflichtigen,b)der Leitung der Betriebe, bei denen die Erhebungen vorgenommen werden, oderc)der für Rückfragen zur Verfügung stehenden Person. der Auskunftspflichtigen, der Leitung der Betriebe, bei denen die Erhebungen vorgenommen werden, oder der für Rückfragen zur Verfügung stehenden Person.
+2. auf Verlangen
+
+a) der Auskunftspflichtigen,
+
+b) der Leitung der Betriebe, bei denen die Erhebungen vorgenommen werden, oder
+
+c) der für Rückfragen zur Verfügung stehenden Person.
 
 (3) Die Angaben zu den Hilfsmerkmalen nach Absatz 1 Satz 1 Nummer 3 dürfen mit Ausnahme der Angaben zum Namen der Verwaltungseinheit bis zur Beendigung des Zeitraumes, in welchem die Einheit in die Erhebung einbezogen ist, gespeichert werden. Diese Angaben sind unverzüglich zu löschen mit dem Ende des Erhebungszeitraums. Sie dürfen ausschließlich zu folgenden Zwecken verwendet werden:
 
 1. um einen Verlauf der Preisentwicklung darzustellen sowie
 
-2. zur Zuordnung der Angaben zu den Erhebungsmerkmalen zu a)der Mietwohnung,b)dem Gewerberaum,c)dem Grundstück,d)der Garage odere)dem Stellplatz. der Mietwohnung, dem Gewerberaum, dem Grundstück, der Garage oder dem Stellplatz.
+2. zur Zuordnung der Angaben zu den Erhebungsmerkmalen zu
+
+a) der Mietwohnung,
+
+b) dem Gewerberaum,
+
+c) dem Grundstück,
+
+d) der Garage oder
+
+e) dem Stellplatz.
 
 (4) Folgende Angaben dürfen nach Beendigung des Zeitraumes der wiederkehrenden Erhebungen für Zwecke der Stichprobenziehung für bis zu zehn Jahre gespeichert werden:
 
@@ -156,6 +198,8 @@ Die nach § 7b Absatz 2 abgerufenen Daten sowie die nach § 7b Absatz 3 übermit
 
 2. der Mieten und Pachten von Gewerberaum und Gewerbeflächen vierteljährlich
 
+durchgeführt.
+
 (6) Die Erhebungen der Kaufwerte und Preise für Grundstücke, Gebäude und Wohnungen werden in folgenden Zeitabständen durchgeführt: Hinsichtlich
 
 1. der Kaufwerte für Bauland vierteljährlich,
@@ -178,6 +222,8 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung, die der Zustimmung
 
 3. die Erhebung von Merkmalen anzuordnen, soweit dies zur Umsetzung oder Durchführung von unmittelbar geltenden Rechtsakten der Europäischen Union erforderlich ist.
 
+Wird die betroffene Bundesstatistik zentral vom Statistischen Bundesamt durchgeführt, bedarf die Rechtsverordnung nicht der Zustimmung des Bundesrates.
+
 ### § 9
 
 Folgende Statistiken werden zentral vom Statistischen Bundesamt durchgeführt:
@@ -192,7 +238,29 @@ Folgende Statistiken werden zentral vom Statistischen Bundesamt durchgeführt:
 
 5. Preise für Wohnimmobilien,
 
-6. Erzeugerpreise für a)landwirtschaftliche Produkte,b)Produkte des Holzeinschlags,c)gewerbliche Produkte,d)Güterbeförderung im Straßenverkehr,e)Personenbeförderung in der See- und Küstenschifffahrt,f)Güterbeförderung in der See- und Küstenschifffahrt,g)Vercharterung von Schiffen,h)Lagerei,i)sonstige Dienstleistungen für den Verkehr,j)Post-, Kurier- und Expressdienste,k)Dienstleistungen einschließlich der für die Erstellung des Index der Erzeugerpreise für Dienstleistungen erforderlichen Mieten und Pachten für Gewerberäume und -flächen, landwirtschaftliche Produkte, Produkte des Holzeinschlags, gewerbliche Produkte, Güterbeförderung im Straßenverkehr, Personenbeförderung in der See- und Küstenschifffahrt, Güterbeförderung in der See- und Küstenschifffahrt, Vercharterung von Schiffen, Lagerei, sonstige Dienstleistungen für den Verkehr, Post-, Kurier- und Expressdienste, Dienstleistungen einschließlich der für die Erstellung des Index der Erzeugerpreise für Dienstleistungen erforderlichen Mieten und Pachten für Gewerberäume und -flächen,
+6. Erzeugerpreise für
+
+a) landwirtschaftliche Produkte,
+
+b) Produkte des Holzeinschlags,
+
+c) gewerbliche Produkte,
+
+d) Güterbeförderung im Straßenverkehr,
+
+e) Personenbeförderung in der See- und Küstenschifffahrt,
+
+f) Güterbeförderung in der See- und Küstenschifffahrt,
+
+g) Vercharterung von Schiffen,
+
+h) Lagerei,
+
+i) sonstige Dienstleistungen für den Verkehr,
+
+j) Post-, Kurier- und Expressdienste,
+
+k) Dienstleistungen einschließlich der für die Erstellung des Index der Erzeugerpreise für Dienstleistungen erforderlichen Mieten und Pachten für Gewerberäume und -flächen,
 
 7. Einkaufspreise landwirtschaftlicher Betriebsmittel,
 

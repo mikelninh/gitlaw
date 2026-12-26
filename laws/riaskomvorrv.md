@@ -1,5 +1,4 @@
-# Verordnung über die Gewährung von Vorrechten und Befreiungen an die RIAS
-BERLIN-Kommission
+# Verordnung über die Gewährung von Vorrechten und Befreiungen an die RIAS BERLIN-Kommission
 
 **Abkürzung:** RIASKomVorRV
 **Ausfertigungsdatum:** 1992-09-01

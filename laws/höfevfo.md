@@ -42,6 +42,8 @@ Das Finanzamt teilt dem Landwirtschaftsgericht den Grundsteuerwert für einen Be
 
 3. erstmals ermittelt worden ist und mindestens 54 000 Euro beträgt.
 
+Die Mitteilungen erfolgen mindestens einmal jährlich.
+
 ### § 4 — Erklärungen nach den höferechtlichen Vorschriften
 
 (1) Die in den höferechtlichen Vorschriften vorgesehenen Erklärungen, daß eine Besitzung Hof oder Ehegattenhof sein soll oder nicht sein soll, sind gegenüber dem Landwirtschaftsgericht abzugeben.
@@ -58,11 +60,25 @@ Die Eintragung des Hofvermerks begründet die Vermutung, daß die Besitzung die 
 
 (1) Der Hofvermerk wird in der Aufschrift des Grundbuchs des Hofes eingetragen und lautet:
 
+"Hof gemäß der Höfeordnung. Eingetragen am ..."
+
 (2) Beim Ehegattenhof lautet der Hofvermerk:
+
+"Ehegattenhof gemäß der Höfeordnung. Eingetragen am ..."
 
 (3) Ist bei einem Ehegattenhof der Grundbesitz der Ehegatten nicht auf demselben Grundbuchblatt eingetragen, so ist im Hofvermerk wechselseitig auf den Grundbesitz des anderen Ehegatten hinzuweisen. Der Hofvermerk lautet dementsprechend:
 
+"Dieser Grundbesitz bildet mit dem im Grundbuch von ... Bd. ... Bl. ... eingetragenen Grundbesitz einen Ehegattenhof gemäß der Höfeordnung. Eingetragen am ..."
+
 (4) Gehört zum Hof ein Miteigentumsanteil, der auf einem anderen Grundbuchblatt eingetragen ist, so ist im Grundbuch des Hofs folgender Vermerk:
+
+"Zum Hof gehört der im Grundbuch von ... Bd. ... Bl. ... eingetragene Miteigentumsanteil. Eingetragen am ..."
+
+und im Grundbuch des Miteigentumsanteils folgender Vermerk:
+
+"Der Miteigentumsanteil des ... gehört zu dem im Grundbuch von ... Bd. ... Bl. ... eingetragenen Hof. Eingetragen am ..."
+
+einzutragen.
 
 ### § 7 — Besonderes Grundbuchblatt
 

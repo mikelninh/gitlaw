@@ -2,14 +2,14 @@
 
 **Abkürzung:** HwO
 **Ausfertigungsdatum:** 1953-09-17
-**Stand:** Neugefasst durch Bek. v. 24.9.1998 I 3074; 2006, 2095;
+**Stand:** Zuletzt geändert durch Art. 8 G v. 20.7.2026 I Nr. 215
+**Hinweis:** Neugefasst durch Bek. v. 24.9.1998 I 3074; 2006, 2095;
 
 ---
 
 ### Inhaltsübersicht
 
-## Erster Abschnitt: Berechtigung zum selbständigen
-Betrieb eines zulassungspflichtigen Handwerks
+## Erster Abschnitt: Berechtigung zum selbständigen Betrieb eines zulassungspflichtigen Handwerks
 
 ### § 1
 
@@ -22,6 +22,8 @@ Betrieb eines zulassungspflichtigen Handwerks
 2. zwar eine längere Anlernzeit verlangen, aber für das Gesamtbild des betreffenden zulassungspflichtigen Handwerks nebensächlich sind und deswegen nicht die Fertigkeiten und Kenntnisse erfordern, auf die die Ausbildung in diesem Handwerk hauptsächlich ausgerichtet ist, oder
 
 3. nicht aus einem zulassungspflichtigen Handwerk entstanden sind.
+
+Die Ausübung mehrerer Tätigkeiten im Sinne des Satzes 2 Nr. 1 und 2 ist zulässig, es sei denn, die Gesamtbetrachtung ergibt, dass sie für ein bestimmtes zulassungspflichtiges Handwerk wesentlich sind.
 
 (3) Das Bundesministerium für Wirtschaft und Klimaschutz wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates die Anlage A zu diesem Gesetz dadurch zu ändern, daß es darin aufgeführte Gewerbe streicht, ganz oder teilweise zusammenfaßt oder trennt oder Bezeichnungen für sie festsetzt, soweit es die technische und wirtschaftliche Entwicklung erfordert.
 
@@ -47,7 +49,13 @@ Die Vorschriften dieses Gesetzes für den selbständigen Betrieb eines zulassung
 
 1. Arbeiten für den Hauptbetrieb oder für andere dem Inhaber des Hauptbetriebs ganz oder überwiegend gehörende Betriebe ausführen oder
 
-2. Leistungen an Dritte bewirken, diea)als handwerkliche Arbeiten untergeordneter Art zur gebrauchsfertigen Überlassung üblich sind oder b)in unentgeltlichen Pflege-, Installations-, Instandhaltungs- oder Instandsetzungsarbeiten bestehen oder c)in entgeltlichen Pflege-, Installations-, Instandhaltungs- oder Instandsetzungsarbeiten an solchen Gegenständen bestehen, die in einem Hauptbetrieb selbst hergestellt worden sind oder für die der Hauptbetrieb als Hersteller im Sinne des Produkthaftungsgesetzes gilt. als handwerkliche Arbeiten untergeordneter Art zur gebrauchsfertigen Überlassung üblich sind oder in unentgeltlichen Pflege-, Installations-, Instandhaltungs- oder Instandsetzungsarbeiten bestehen oder in entgeltlichen Pflege-, Installations-, Instandhaltungs- oder Instandsetzungsarbeiten an solchen Gegenständen bestehen, die in einem Hauptbetrieb selbst hergestellt worden sind oder für die der Hauptbetrieb als Hersteller im Sinne des Produkthaftungsgesetzes gilt.
+2. Leistungen an Dritte bewirken, die
+
+a) als handwerkliche Arbeiten untergeordneter Art zur gebrauchsfertigen Überlassung üblich sind oder
+
+b) in unentgeltlichen Pflege-, Installations-, Instandhaltungs- oder Instandsetzungsarbeiten bestehen oder
+
+c) in entgeltlichen Pflege-, Installations-, Instandhaltungs- oder Instandsetzungsarbeiten an solchen Gegenständen bestehen, die in einem Hauptbetrieb selbst hergestellt worden sind oder für die der Hauptbetrieb als Hersteller im Sinne des Produkthaftungsgesetzes gilt.
 
 ### § 4
 
@@ -147,6 +155,8 @@ Verwaltungsverfahren nach diesem Gesetz oder nach einer auf Grund dieses Gesetze
 
 3. wie die Verfahren zur Ausstellung des Europäischen Berufsausweises und zur Anerkennung von Berufsqualifikationen in den in den Nummern 1 und 2 genannten Fällen unter Verwendung von Europäischen Berufsausweisen sowie die Anwendung des Vorwarnmechanismus gemäß der Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. L 255 vom 30.9.2005, S. 22), die zuletzt durch den Delegierten Beschluss (EU) 2016/790 (ABl. L 134 vom 24.5.2016, S. 135) geändert worden ist, ausgestaltet sind.
 
+In den in Satz 1 Nr. 1 genannten Fällen bleibt § 8 Abs. 1 unberührt; § 8 Abs. 2 bis 4 gilt entsprechend. In den in Satz 1 Nr. 2 genannten Fällen ist § 1 Abs. 1 nicht anzuwenden.
+
 (2) In den Fällen des § 7 Abs. 2a und des § 50b findet § 1 Abs. 1 keine Anwendung, wenn der selbständige Betrieb im Inland keine Niederlassung unterhält.
 
 ### § 10
@@ -217,8 +227,7 @@ Ist einem Gewerbetreibenden die Eintragung in die Handwerksrolle abgelehnt worde
 
 > (+++ § 17: Zur Anwendung vgl. § 40a Satz 3 +++)
 
-## Dritter Abschnitt: Zulassungsfreie Handwerke
-und handwerksähnliche Gewerbe
+## Dritter Abschnitt: Zulassungsfreie Handwerke und handwerksähnliche Gewerbe
 
 ### § 18
 
@@ -260,6 +269,8 @@ Auf zulassungsfreie Handwerke und handwerksähnliche Gewerbe finden § 10 Abs. 1
 
 3. die Qualität der Vermittlung derjenigen bei gleichzeitiger Anwesenheit der Lehrlinge (Auszubildenden) und ihrer Ausbilder am gleichen Ort gleichwertig ist; dies ist insbesondere der Fall, wenn der Ausbilder jederzeit zu den betriebsüblichen Zeiten für den Lehrling (Auszubildenden) erreichbar ist, den Lernprozess steuert und begleitet sowie die Lernfortschritte kontrolliert.
 
+Für die Ausgestaltung digitalen mobilen Ausbildens kann der Hauptausschuss des Bundesinstituts für Berufsbildung Empfehlungen beschließen.
+
 (3) Unter der Verantwortung des Ausbilders kann bei der Berufsausbildung mitwirken, wer selbst nicht Ausbilder ist, aber abweichend von den besonderen Voraussetzungen des § 22b die für die Vermittlung von Ausbildungsinhalten erforderlichen beruflichen Fertigkeiten, Kenntnisse und Fähigkeiten besitzt und persönlich geeignet ist.
 
 ### § 22a
@@ -278,7 +289,15 @@ Persönlich nicht geeignet ist insbesondere, wer
 
 1. die Meisterprüfung in dem zulassungspflichtigen Handwerk, in dem ausgebildet werden soll, oder in einem mit diesem verwandten Handwerk bestanden hat oder
 
-2. in dem zulassungspflichtigen Handwerk, in dem ausgebildet werden soll, oder in einem mit diesem verwandten Handwerka)die Voraussetzungen zur Eintragung in die Handwerksrolle nach § 7 erfüllt oderb)eine Ausübungsberechtigung nach § 7a oder § 7b erhalten hat oderc)eine Ausnahmebewilligung nach § 8 oder nach § 9 Abs. 1 Satz 1 Nr. 1 erhalten hat die Voraussetzungen zur Eintragung in die Handwerksrolle nach § 7 erfüllt oder eine Ausübungsberechtigung nach § 7a oder § 7b erhalten hat oder eine Ausnahmebewilligung nach § 8 oder nach § 9 Abs. 1 Satz 1 Nr. 1 erhalten hat
+2. in dem zulassungspflichtigen Handwerk, in dem ausgebildet werden soll, oder in einem mit diesem verwandten Handwerk
+
+a) die Voraussetzungen zur Eintragung in die Handwerksrolle nach § 7 erfüllt oder
+
+b) eine Ausübungsberechtigung nach § 7a oder § 7b erhalten hat oder
+
+c) eine Ausnahmebewilligung nach § 8 oder nach § 9 Abs. 1 Satz 1 Nr. 1 erhalten hat
+
+und den Teil IV der Meisterprüfung oder eine gleichwertige andere Prüfung, insbesondere eine Ausbildereignungsprüfung auf der Grundlage einer nach § 30 Abs. 5 des Berufsbildungsgesetzes erlassenen Rechtsverordnung, bestanden hat.
 
 (3) In einem zulassungsfreien Handwerk oder einem handwerksähnlichen Gewerbe besitzt die für die fachliche Eignung erforderlichen beruflichen Fertigkeiten, Kenntnisse und Fähigkeiten, wer
 
@@ -293,6 +312,8 @@ Persönlich nicht geeignet ist insbesondere, wer
 5. eine Abschlussprüfung an einer deutschen Hochschule in einer dem Ausbildungsberuf entsprechenden Fachrichtung bestanden hat oder
 
 6. eine Gleichwertigkeitsfeststellung nach § 51g oder einen Bildungsabschluss besitzt, dessen Gleichwertigkeit nach anderen rechtlichen Regelungen festgestellt worden ist
+
+und eine angemessene Zeit in seinem Beruf praktisch tätig gewesen ist. Der Abschlussprüfung an einer deutschen Hochschule gemäß Satz 1 Nummer 5 gleichgestellt sind Diplome nach § 7 Abs. 2 Satz 4. Für den Nachweis der berufs- und arbeitspädagogischen Fertigkeiten, Kenntnisse und Fähigkeiten finden die auf der Grundlage des § 30 Abs. 5 des Berufsbildungsgesetzes erlassenen Rechtsverordnungen Anwendung.
 
 (4) Das Bundesministerium für Wirtschaft und Klimaschutz kann nach Anhörung des Hauptausschusses des Bundesinstituts für Berufsbildung durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, bestimmen, dass der Erwerb berufs- und arbeitspädagogischer Fertigkeiten, Kenntnisse und Fähigkeiten gesondert nachzuweisen ist. Dabei können Inhalt, Umfang und Abschluss der Maßnahmen für den Nachweis geregelt werden. Das Bestehen des Teils IV der Meisterprüfung gilt als Nachweis.
 
@@ -322,8 +343,7 @@ Persönlich nicht geeignet ist insbesondere, wer
 
 (3) Vor der Untersagung sind die Beteiligten und die Handwerkskammer zu hören. Dies gilt nicht in den Fällen des § 22a Nr. 1.
 
-## Zweiter Abschnitt: Ausbildungsordnung, Änderung der
-Ausbildungszeit
+## Zweiter Abschnitt: Ausbildungsordnung, Änderung der Ausbildungszeit
 
 ### § 25
 
@@ -351,6 +371,8 @@ Ausbildungszeit
 
 5. die Prüfungsanforderungen.
 
+Bei der Festlegung der Fertigkeiten, Kenntnisse und Fähigkeiten nach Satz 1 Nummer 3 ist insbesondere die technologische und digitale Entwicklung zu beachten.
+
 (2) Die Ausbildungsordnung kann vorsehen,
 
 1. dass die Gesellenprüfung in zwei zeitlich auseinander fallenden Teilen durchgeführt wird,
@@ -366,6 +388,8 @@ Ausbildungszeit
 6. dass über das in Absatz 1 Satz 1 Nummer 3 beschriebene Ausbildungsberufsbild hinaus zusätzliche berufliche Fertigkeiten, Kenntnisse und Fähigkeiten vermittelt werden können, die die berufliche Handlungsfähigkeit ergänzen oder erweitern,
 
 7. dass Teile der Berufsausbildung in geeigneten Einrichtungen außerhalb der Ausbildungsstätte durchgeführt werden, wenn und soweit es die Berufsausbildung erfordert (überbetriebliche Berufsausbildung).
+
+Im Fall des Satzes 1 Nummer 2 bedarf es eines Antrags der Lehrlinge (Auszubildenden). Im Fall des Satzes 1 Nummer 5 bedarf es der Vereinbarung der Vertragsparteien. Im Rahmen der Ordnungsverfahren soll stets geprüft werden, ob Regelungen nach Satz 1 Nummer 1 bis 3 und 5 sinnvoll und möglich sind.
 
 > (+++ § 26 Abs. 2: Zur Anwendung vgl. § 125 F bis 5.4.2017 +++)
 
@@ -405,8 +429,7 @@ Zur Entwicklung und Erprobung neuer Ausbildungs- und Prüfungsformen kann das Bu
 
 Werden in einem Betrieb zwei verwandte Handwerke ausgeübt, so kann in beiden Handwerken in einer verkürzten Gesamtausbildungszeit gleichzeitig ausgebildet werden. Das Bundesministerium für Wirtschaft und Klimaschutz bestimmt im Einvernehmen mit dem Bundesministerium für Bildung und Forschung durch Rechtsverordnung für welche verwandte Handwerke eine Gesamtausbildungszeit vereinbart werden kann und die Dauer der Gesamtausbildungszeit.
 
-## Dritter Abschnitt: Verzeichnis der
-Berufsausbildungsverhältnisse
+## Dritter Abschnitt: Verzeichnis der Berufsausbildungsverhältnisse
 
 ### § 28
 
@@ -431,6 +454,18 @@ Berufsausbildungsverhältnisse
 3. Verkürzung der Ausbildungsdauer,
 
 4. Art der Förderung bei überwiegend öffentlich, insbesondere auf Grund des Dritten Buches Sozialgesetzbuch geförderten Berufsausbildungsverhältnissen.
+
+An die Bundesagentur für Arbeit werden zur Verbesserung der Ausbildungsvermittlung, zur Verbesserung der Zuverlässigkeit und Aktualität der Ausbildungsvermittlungsstatistik sowie zur Verbesserung der Feststellung von Angebot und Nachfrage auf dem Ausbildungsmarkt folgende Daten übermittelt:
+
+1. Name, Vorname, Geburtsdatum, Geschlecht und Anschrift der Lehrlinge (Auszubildenden),
+
+2. Ausbildungsberuf einschließlich Fachrichtung,
+
+3. Tag, Monat und Jahr des vertraglich vereinbarten Beginns und Endes der Berufsausbildung sowie Tag, Monat und Jahr einer vorzeitigen Auflösung des Ausbildungsverhältnisses,
+
+4. Name und Anschrift der Ausbildenden, Anschrift und amtlicher Gemeindeschlüssel der Ausbildungsstätte, Wirtschaftszweig, Betriebsnummer der Ausbildungsstätte nach § 18i Absatz 1 oder § 18k Absatz 1 des Vierten Buches Sozialgesetzbuch, Zugehörigkeit zum öffentlichen Dienst.
+
+Übermittelt werden die nach diesem Gesetz eingetragenen Daten zu den Ausbildungsverhältnissen, die ab dem 1. Oktober des vorangegangenen Kalenderjahres abgeschlossen wurden und am 30. September des laufendenden Kalenderjahres noch bestanden. Bei der Datenübermittlung sind dem jeweiligen Stand der Technik entsprechende Maßnahmen zur Sicherstellung von Datenschutz und Datensicherheit, insbesondere nach den Artikeln 24, 25 und 32 der Verordnung (EU) 2016/679 zu treffen, die insbesondere die Vertraulichkeit, Unversehrtheit und Zurechenbarkeit der Daten gewährleisten.
 
 (8) Im Übrigen darf die Handwerkskammer Daten aus dem Berufsausbildungsvertrag, die nicht nach Absatz 1 oder Absatz 6 gespeichert sind, nur für die in Absatz 1 genannten Zwecke sowie in den Fällen des § 88 Abs. 2 des Berufsbildungsgesetzes übermitteln.
 
@@ -512,6 +547,8 @@ Durch die Gesellenprüfung ist festzustellen, ob der Prüfling die berufliche Ha
 
 (10) Von Absatz 2 darf nur abgewichen werden, wenn anderenfalls die erforderliche Zahl von Mitgliedern des Prüfungsausschusses nicht berufen werden kann.
 
+> (+++ § 34 Abs. 2 Satz 3, Abs. 6 Satz 1, Abs. 7, 9 u. 9a: Zur Anwendung vgl. § 41c Abs. 1 Satz 6 +++) (+++ § 34 Abs. 6 Satz 1, Abs. 9 u. 9a: Zur Anwendung vgl. § 48 Abs. 6 u. § 51b Abs. 7 +++) (+++ § 34 Abs. 6 Satz 1, Abs. 9 u. 9a: Zur Geltung vgl. § 48a Abs. 3 Satz 2 u. § 51c Abs. 3 Satz 2 +++) (+++ § 34 Abs. 9: Zur Geltung vgl. § 41a Abs. 1 Satz 5 +++)
+
 ### § 35
 
 Der Prüfungsausschuß wählt aus seiner Mitte einen Vorsitzenden und dessen Stellvertreter. Der Vorsitzende und sein Stellvertreter sollen nicht derselben Mitgliedergruppe angehören. Der Prüfungsausschuß ist beschlußfähig, wenn zwei Drittel der Mitglieder, mindestens drei, mitwirken. Er beschließt mit der Mehrheit der abgegebenen Stimmen. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag.
@@ -560,6 +597,8 @@ Der Prüfungsausschuß wählt aus seiner Mitte einen Vorsitzenden und dessen Ste
 
 9. keine Aufzeichnung der Videokonferenz erfolgt.
 
+Auf Antrag einzelner Prüfender bei der Handwerkskammer oder bei der nach § 33 Absatz 1 Satz 3 von der Handwerkammer zur Errichtung von Prüfungsausschüssen ermächtigten Handwerksinnung gilt Satz 1 nur für einzelne Prüfungsleistungen und diese Prüfenden mit der Maßgabe, dass die übrigen Prüfenden des jeweiligen Prüfungsausschusses oder der jeweiligen Prüferdelegation dem Antrag zustimmen.
+
 (2) Die Handwerkskammer oder die nach § 33 Absatz 1 Satz 3 von der Handwerkskammer zur Errichtung von Prüfungsausschüssen ermächtigte Handwerksinnung kann bestimmen, dass die Prüfenden an Sitzungen von Prüfungsausschüssen oder Prüferdelegationen auch ohne Anwesenheit an einem Ort teilnehmen und sämtliche oder einzelne ihrer Rechte ganz oder teilweise im Wege elektronischer Kommunikation ausüben können.
 
 ### § 36
@@ -596,6 +635,8 @@ Der Prüfungsausschuß wählt aus seiner Mitte einen Vorsitzenden und dessen Ste
 
 3. aus Gründen, die er nicht zu vertreten hat, am ersten Teil der Gesellenprüfung nicht teilgenommen hat.
 
+Im Fall des Satzes 1 Nummer 3 ist der erste Teil der Gesellenprüfung zusammen mit dem zweiten Teil abzulegen.
+
 ### § 37
 
 (1) Der Lehrling (Auszubildende) kann nach Anhörung des Ausbildenden und der Berufsschule vor Ablauf seiner Ausbildungszeit zur Gesellenprüfung zugelassen werden, wenn seine Leistungen dies rechtfertigen.
@@ -605,6 +646,8 @@ Der Prüfungsausschuß wählt aus seiner Mitte einen Vorsitzenden und dessen Ste
 (3) Zur Gesellenprüfung ist auch zuzulassen, wer im Rahmen eines Verfahrens nach § 1 Absatz 6 des Berufsbildungsgesetzes das Zeugnis der vollständigen Vergleichbarkeit seiner individuellen beruflichen Handlungsfähigkeit mit der für die Ausübung des im Antrag bestimmten anerkannten Ausbildungsberufs erforderlichen beruflichen Handlungsfähigkeit erhalten hat.
 
 (4) Soldaten auf Zeit und ehemalige Soldaten sind nach Absatz 2 Satz 3 zur Gesellenprüfung zuzulassen, wenn das Bundesministerium der Verteidigung oder die von ihm bestimmte Stelle bescheinigt, dass der Bewerber berufliche Fertigkeiten, Kenntnisse und Fähigkeiten erworben hat, welche die Zulassung zur Prüfung rechtfertigen.
+
+> (+++ § 37 Abs. 2 Satz 2 bis 4: Zur Anwendung vgl. § 41b Abs. 2 Satz 2 +++) (+++ § 37 Abs. 3: Zur erstmaligen Anwendung ab 1.1.2025 vgl. § 123a Satz 1 +++)
 
 ### § 37a
 
@@ -650,8 +693,7 @@ Der Prüfungsausschuß wählt aus seiner Mitte einen Vorsitzenden und dessen Ste
 
 Ausländische Ausbildungsnachweise stehen der Gesellenprüfung im Sinne dieses Gesetzes und der auf ihm beruhenden Rechtsverordnungen gleich, wenn ihre Gleichwertigkeit festgestellt wurde. § 50c Absatz 4 gilt entsprechend. Die Vorschriften des Berufsqualifikationsfeststellungsgesetzes für nicht reglementierte Berufe sowie § 17 sind anzuwenden.
 
-## Fünfter Abschnitt: Regelung und Überwachung der
-Berufsausbildung
+## Fünfter Abschnitt: Regelung und Überwachung der Berufsausbildung
 
 ### § 41
 
@@ -666,6 +708,8 @@ Soweit Vorschriften nicht bestehen, regelt die Handwerkskammer die Durchführung
 2. der Berufsausbildung und
 
 3. der beruflichen Umschulung
+
+und fördert diese durch Beratung der an der Berufsbildung beteiligten Personen. Sie hat zu diesem Zweck Berater zu bestellen. § 111 ist anzuwenden. Die Bestellung von Beratern und Beraterinnen ist hauptberuflich, nebenberuflich oder ehrenamtlich möglich. Erfolgt die Bestellung ehrenamtlich, gilt § 34 Absatz 9 entsprechend.
 
 (2) Ausbildende, Umschulende und Anbieter von Maßnahmen der Berufsausbildungsvorbereitung sind auf Verlangen verpflichtet, die für die Überwachung notwendigen Auskünfte zu erteilen und Unterlagen vorzulegen sowie die Besichtigung der Ausbildungsstätten zu gestatten.
 
@@ -695,9 +739,13 @@ Soweit Vorschriften nicht bestehen, regelt die Handwerkskammer die Durchführung
 
 2. glaubhaft macht, bei seiner Tätigkeit nach Nummer 1 oder in sonstiger Weise eine berufliche Handlungsfähigkeit erworben zu haben, die derjenigen, die für die Ausübung des Referenzberufs erforderlich ist, überwiegend oder vollständig vergleichbar ist.
 
+§ 37 Absatz 2 Satz 2 bis 4 ist entsprechend mit der Maßgabe anzuwenden, dass, falls ein Berufsausbildungsverhältnis im Referenzberuf bestand und die Gesellenprüfung nicht bestanden wurde, die Dauer der Berufsausbildung bis höchstens zur Hälfte der festgelegten Ausbildungsdauer berücksichtigt werden kann. Gelingt dem Antragsteller oder der Antragstellerin der Nachweis nach Satz 1 Nummer 1 oder die Glaubhaftmachung nach Satz 1 Nummer 2 aus von ihm oder ihr selbst nicht zu vertretenden Gründen nicht oder nur teilweise, kann insoweit die Abgabe einer eidesstattlichen Versicherung gefordert werden.
+
 (4) Richtet sich der Antrag auf die Feststellung der überwiegenden Vergleichbarkeit, ist Absatz 3 Satz 1 Nummer 1 mit der Maßgabe entsprechend anzuwenden, dass eine Tätigkeit im Tätigkeitsbereich des Referenzberufs genügt, die die im Antrag bezeichneten für die Ausübung des Referenzberufs erforderlichen Fertigkeiten, Kenntnisse und Fähigkeiten umfasst.
 
 (5) Wer bereits ein Feststellungsverfahren nach diesem Abschnitt durchlaufen hat, in dem die überwiegende, aber nicht vollständige Vergleichbarkeit mit der für die Ausübung des Referenzberufs erforderlichen beruflichen Handlungsfähigkeit festgestellt und bescheinigt worden ist, hat Anspruch auf Durchführung eines Ergänzungsverfahrens, wenn er glaubhaft macht, dass er den Teil der beruflichen Handlungsfähigkeit, der für eine vollständige Vergleichbarkeit gefehlt hat, nach der Zulassung zum Feststellungsverfahren erworben hat. Absatz 3 Satz 3 ist mit der Maßgabe anzuwenden, dass es eines erneuten Nachweises nach Absatz 3 Satz 1 Nummer 1 nicht bedarf. Das Ergänzungsverfahren beschränkt sich auf diesen Teil der beruflichen Handlungsfähigkeit. Wird die vollständige Vergleichbarkeit im Ergänzungsverfahren festgestellt, so bescheinigt die Handwerkskammer die vollständige Vergleichbarkeit.
+
+> (+++ §§ 41b u. 41c: Zur Anwendung vgl. § 41d Abs. 1 +++) (+++ § 41b: Zur erstmaligen Anwendung ab 1.1.2025 vgl. § 123a Satz 1 +++)
 
 ### § 41c
 
@@ -727,13 +775,23 @@ Soweit Vorschriften nicht bestehen, regelt die Handwerkskammer die Durchführung
 
 9. den Rücktritt vom Feststellungsverfahren und die Nichtteilnahme am Feststellungsverfahren.
 
+§ 38 Absatz 3 gilt entsprechend.
+
+> (+++ § 41c Abs. 1 bis 3: Zur erstmaligen Anwendung ab 1.1.2025 vgl. § 123a Satz 1 +++) (+++ § 41c Abs. 3 Satz 1: Zur Geltung vgl. § 41d Abs. 1 Nr. 1 +++)
+
 ### § 41d
 
 (1) Für Menschen mit Behinderungen nach § 2 Absatz 1 Satz 1 des Neunten Buches Sozialgesetzbuch, für die auf Grund von Art und Schwere der Behinderung die Feststellung der überwiegenden oder vollständigen, für die Ausübung des Referenzberufs erforderlichen beruflichen Handlungsfähigkeit nicht möglich ist, sind die §§ 41b und 41c mit der Maßgabe anzuwenden, dass
 
 1. eine individuelle berufliche Handlungsfähigkeit am Maßstab eines Referenzberufs auch dann festgestellt und bescheinigt wird, wenn diese nicht überwiegend oder vollständig, sondern nur teilweise vergleichbar ist mit der für die Ausübung des Referenzberufs erforderlichen beruflichen Handlungsfähigkeit; in diesen Fällen weist der Bescheid eine teilweise Vergleichbarkeit aus; § 41c Absatz 3 Satz 1 gilt entsprechend,
 
-2. bei einem Antrag, der sich auf die Feststellung der teilweisen Vergleichbarkeit richtet, a)für § 41b Absatz 3 Satz 1 Nummer 1 eine Tätigkeit im Tätigkeitsbereich des Referenzberufs genügt, die die im Antrag bezeichneten, für die Ausübung des Referenzberufs erforderlichen Fertigkeiten, Kenntnisse und Fähigkeiten umfasst,b)für § 41b Absatz 3 Satz 1 Nummer 2 sich die Glaubhaftmachung auf die im Antrag bezeichneten, für die Ausübung des Referenzberufs erforderlichen Fertigkeiten, Kenntnisse und Fähigkeiten beschränkt,c)der Bescheid nach § 41c Absatz 3 auf Antrag zusätzlich zur Vergleichbarkeit mit dem Referenzberuf auch eine überwiegende oder vollständige Vergleichbarkeit mit einer Referenzausbildungsregelung nach § 42r ausweist, sofern sich die Ausbildungsregelung am gewählten Referenzberuf orientiert und entsprechend einer berufsspezifischen Musterregelung des Hauptausschusses des Bundesinstituts für Berufsbildung getroffen wurde, für § 41b Absatz 3 Satz 1 Nummer 1 eine Tätigkeit im Tätigkeitsbereich des Referenzberufs genügt, die die im Antrag bezeichneten, für die Ausübung des Referenzberufs erforderlichen Fertigkeiten, Kenntnisse und Fähigkeiten umfasst, für § 41b Absatz 3 Satz 1 Nummer 2 sich die Glaubhaftmachung auf die im Antrag bezeichneten, für die Ausübung des Referenzberufs erforderlichen Fertigkeiten, Kenntnisse und Fähigkeiten beschränkt, der Bescheid nach § 41c Absatz 3 auf Antrag zusätzlich zur Vergleichbarkeit mit dem Referenzberuf auch eine überwiegende oder vollständige Vergleichbarkeit mit einer Referenzausbildungsregelung nach § 42r ausweist, sofern sich die Ausbildungsregelung am gewählten Referenzberuf orientiert und entsprechend einer berufsspezifischen Musterregelung des Hauptausschusses des Bundesinstituts für Berufsbildung getroffen wurde,
+2. bei einem Antrag, der sich auf die Feststellung der teilweisen Vergleichbarkeit richtet,
+
+a) für § 41b Absatz 3 Satz 1 Nummer 1 eine Tätigkeit im Tätigkeitsbereich des Referenzberufs genügt, die die im Antrag bezeichneten, für die Ausübung des Referenzberufs erforderlichen Fertigkeiten, Kenntnisse und Fähigkeiten umfasst,
+
+b) für § 41b Absatz 3 Satz 1 Nummer 2 sich die Glaubhaftmachung auf die im Antrag bezeichneten, für die Ausübung des Referenzberufs erforderlichen Fertigkeiten, Kenntnisse und Fähigkeiten beschränkt,
+
+c) der Bescheid nach § 41c Absatz 3 auf Antrag zusätzlich zur Vergleichbarkeit mit dem Referenzberuf auch eine überwiegende oder vollständige Vergleichbarkeit mit einer Referenzausbildungsregelung nach § 42r ausweist, sofern sich die Ausbildungsregelung am gewählten Referenzberuf orientiert und entsprechend einer berufsspezifischen Musterregelung des Hauptausschusses des Bundesinstituts für Berufsbildung getroffen wurde,
 
 3. abweichend von § 41b Absatz 2 Nummer 4 antragsberechtigt auch ist, wer das 25. Lebensjahr noch nicht vollendet hat.
 
@@ -758,6 +816,8 @@ Als Grundlage für ein geordnetes und einheitliches Verfahren wird das Bundesmin
 3. die Möglichkeit von Wiederholungsversuchen sowie
 
 4. Maßgaben zur Ausgestaltung des Bescheids bei Feststellung der überwiegenden oder im Fall des § 41d Absatz 1 Nummer 1 teilweisen Vergleichbarkeit und des Zeugnisses bei Feststellung der vollständigen Vergleichbarkeit
+
+zu regeln.
 
 ## Siebenter Abschnitt: Berufliche Fortbildung, berufliche Umschulung
 
@@ -799,6 +859,8 @@ Als Grundlage für ein geordnetes und einheitliches Verfahren wird das Bundesmin
 
 2. die in der Regel im Rahmen der Berufsausbildung erworbene berufliche Handlungsfähigkeit um neue Fertigkeiten, Kenntnisse und Fähigkeiten ergänzt hat.
 
+Der Lernumfang für den Erwerb dieser Fertigkeiten, Kenntnisse und Fähigkeiten soll mindestens 400 Stunden betragen.
+
 (3) Als Voraussetzung zur Zulassung für eine Prüfung der ersten beruflichen Fortbildungsstufe ist als Regelzugang vorzusehen:
 
 1. der Abschluss in einem anerkannten Ausbildungsberuf oder
@@ -833,6 +895,8 @@ Als Grundlage für ein geordnetes und einheitliches Verfahren wird das Bundesmin
 
 2. die Prüfung einer gleichwertigen beruflichen Fortbildung auf der Grundlage bundes- oder landesrechtlicher Regelungen, die diese Abschlussbezeichnung vorsehen, bestanden hat.
 
+Die §§ 51 und 51d bleiben unberührt.
+
 > (+++ § 42c Abs. 3: Zur erstmaligen Anwendung ab 1.1.2025 vgl. § 123a Satz 1 +++)
 
 ### § 42d
@@ -844,6 +908,8 @@ Als Grundlage für ein geordnetes und einheitliches Verfahren wird das Bundesmin
 1. die Fertigkeiten, Kenntnisse und Fähigkeiten, die er in der Regel mit der Vorbereitung auf eine Fortbildungsprüfung der zweiten Fortbildungsstufe erworben hat, vertieft hat und
 
 2. neue Fertigkeiten, Kenntnisse und Fähigkeiten erworben hat, die erforderlich sind für die verantwortliche Führung von Organisationen oder zur Bearbeitung von neuen, komplexen Aufgaben- und Problemstellungen wie der Entwicklung von Verfahren und Produkten.
+
+Der Lernumfang für den Erwerb dieser Fertigkeiten, Kenntnisse und Fähigkeiten soll mindestens 1 600 Stunden betragen.
 
 (3) Als Voraussetzung zur Zulassung für eine Prüfung der dritten beruflichen Fortbildungsstufe ist als Regelzugang ein Abschluss auf der zweiten beruflichen Fortbildungsstufe oder eine bestandene Meisterprüfung vorzusehen.
 
@@ -889,6 +955,8 @@ Als Grundlage für ein geordnetes und einheitliches Verfahren wird das Bundesmin
 
 3. dass die Fortbildungsprüfungsregelungen die Voraussetzungen des § 42d Absatz 2 und 3 erfüllen, so beginnt die Bezeichnung des Fortbildungsabschlusses mit den Wörtern „Master Professional in“.
 
+Der Abschlussbezeichnung nach Satz 1 ist in Klammern ein Zusatz beizufügen, aus dem sich zweifelsfrei die Handwerkskammer ergibt, die die Fortbildungsprüfungsregelungen erlassen hat. Die Fortbildungsprüfungsregelungen können vorsehen, dass dieser Abschlussbezeichnung eine weitere Abschlussbezeichnung vorangestellt wird. Ist für die Bestätigung nach Satz 1 ein Gutachten erforderlich, wird dieses auf Antrag und auf Kosten der Handwerkskammer vom Bundesinstitut für Berufsbildung nach § 90 Absatz 4 Satz 2 des Berufsbildungsgesetzes erstellt.
+
 (4) Eine Abschlussbezeichnung, die in einer von der zuständigen obersten Landesbehörde bestätigten Fortbildungsprüfungsregelung enthalten ist, darf nur führen, wer die Prüfung bestanden hat. § 42c Absatz 4 Satz 2 und 3 sowie § 42d Absatz 4 Satz 2 und 3 bleiben unberührt.
 
 ### § 42g
@@ -920,6 +988,8 @@ Als Grundlage für eine geordnete und einheitliche berufliche Umschulung kann da
 3. die Anforderungen der Umschulungsprüfung und ihre Zulassungsvoraussetzungen sowie
 
 4. das Prüfungsverfahren der Umschulung
+
+unter Berücksichtigung der besonderen Erfordernisse der beruflichen Erwachsenenbildung bestimmen (Umschulungsordnung).
 
 ### § 42k
 
@@ -1055,8 +1125,7 @@ Für die berufliche Fortbildung und die berufliche Umschulung behinderter Mensch
 
 Der Berufsbildungsausschuß gibt sich eine Geschäftsordnung. Sie kann die Bildung von Unterausschüssen vorsehen und bestimmen, daß ihnen nicht nur Mitglieder des Ausschusses angehören. Für die Unterausschüsse gelten § 43 Abs. 2 bis 6 und § 44a entsprechend.
 
-## Erster Abschnitt: Meisterprüfung in einem
-zulassungspflichtigen Handwerk
+## Erster Abschnitt: Meisterprüfung in einem zulassungspflichtigen Handwerk
 
 ### § 45
 
@@ -1073,6 +1142,8 @@ zulassungspflichtigen Handwerk
 (3) Der Prüfling hat in vier selbständigen Prüfungsteilen nachzuweisen, dass er wesentliche Tätigkeiten seines Handwerks meisterhaft verrichten kann (Teil I), die erforderlichen fachtheoretischen Kenntnisse (Teil II), die erforderlichen betriebswirtschaftlichen, kaufmännischen und rechtlichen Kenntnisse (Teil III) sowie die erforderlichen berufs- und arbeitspädagogischen Kenntnisse (Teil IV) besitzt.
 
 (4) Bei der Prüfung in Teil I können in der Rechtsverordnung Schwerpunkte gebildet werden. In dem schwerpunktspezifischen Bereich hat der Prüfling nachzuweisen, dass er wesentliche Tätigkeiten in dem von ihm gewählten Schwerpunkt meisterhaft verrichten kann. Für den schwerpunktübergreifenden Bereich sind die Grundfertigkeiten und Grundkenntnisse nachzuweisen, die die fachgerechte Ausübung auch dieser Tätigkeiten ermöglichen.
+
+> (+++ Dritter Teil (§§ 45 bis 51g): Zur Weiteranwendung vgl. § 122a Abs. 1 Satz 1 +++) (+++ § 45 Abs. 2 Satz 2 u. Abs. 4: Zur Anwendung vgl. § 51a Abs. 3 Satz 3 +++)
 
 ### § 46
 
@@ -1096,6 +1167,8 @@ zulassungspflichtigen Handwerk
 
 (5) Nähere Einzelheiten können in Rechtsverordnungen nach § 50a Absatz 1 Satz 1 in Verbindung mit Satz 2 Nummer 7 geregelt werden.
 
+> (+++ Dritter Teil (§§ 45 bis 51g): Zur Weiteranwendung vgl. § 122a Abs. 1 Satz 1 +++) (+++ § 46: Zur Geltung vgl. § 51a Abs. 6 +++)
+
 ### § 47
 
 (1) Für die Handwerke werden zur Durchführung der Meisterprüfungen Meisterprüfungsausschüsse als staatliche Prüfungsbehörden am Sitz der Handwerkskammer für ihren Bezirk errichtet. Die oberste Landesbehörde kann in besonderen Fällen die Errichtung eines Meisterprüfungsausschusses für mehrere Handwerkskammerbezirke anordnen und mit der Errichtung die für den Sitz des Meisterprüfungsausschusses zuständige höhere Verwaltungsbehörde beauftragen. Soll der Meisterprüfungsausschuß für Handwerkskammerbezirke mehrerer Länder zuständig sein, so bedarf es hierfür des Einvernehmens der beteiligten obersten Landesbehörden. Die Landesregierungen werden ermächtigt, durch Rechtsverordnung zu bestimmen, daß abweichend von Satz 2 an Stelle der obersten Landesbehörde die höhere Verwaltungsbehörde zuständig ist. Die Landesregierungen können diese Ermächtigung auf oberste Landesbehörden übertragen.
@@ -1110,6 +1183,8 @@ zulassungspflichtigen Handwerk
 
 (3) Die Handwerkskammer unterstützt die Meisterprüfungsausschüsse durch das Führen der laufenden Geschäfte.
 
+> (+++ Dritter Teil (§§ 45 bis 51g): Zur Weiteranwendung vgl. § 122a Abs. 1 Satz 1 +++) (+++ § 47 Abs. 2 Satz 2 u. 3: Zur Geltung vgl. § 48a Abs. 2 Satz 2 Halbsatz 2 u. § 51c Abs. 2 Satz 2 Halbsatz 2 +++) (+++ § 47 Abs. 2 Satz 3: Zur Geltung vgl. § 51b Abs. 2 Satz 3 Halbsatz 2 +++)
+
 ### § 48
 
 (1) Der Meisterprüfungsausschuss besteht aus vier Mitgliedern. Die Mitglieder sollen das vierundzwanzigste Lebensjahr vollendet haben.
@@ -1118,7 +1193,11 @@ zulassungspflichtigen Handwerk
 
 (3) Ein Beisitzer muss
 
-1. das Handwerk, für das der Meisterprüfungsausschuss errichtet ist, mindestens seit einem Jahr selbständig als stehendes Gewerbe betreiben und in diesem Handwerk a)die Meisterprüfung erfolgreich abgelegt haben oderb)das Recht zum Ausbilden von Lehrlingen besitzen oder die Meisterprüfung erfolgreich abgelegt haben oder das Recht zum Ausbilden von Lehrlingen besitzen oder
+1. das Handwerk, für das der Meisterprüfungsausschuss errichtet ist, mindestens seit einem Jahr selbständig als stehendes Gewerbe betreiben und in diesem Handwerk
+
+a) die Meisterprüfung erfolgreich abgelegt haben oder
+
+b) das Recht zum Ausbilden von Lehrlingen besitzen oder
 
 2. in dem zulassungspflichtigen Handwerk mindestens seit einem Jahr als Betriebsleiter tätig sein und in seiner Person die Voraussetzungen für die Eintragung in die Handwerksrolle erfüllen.
 
@@ -1148,9 +1227,19 @@ zulassungspflichtigen Handwerk
 
 (2) Zur Meisterprüfung ist auch zuzulassen,
 
-1. wer a)eine andere Gesellenprüfung oder eine andere Abschlussprüfung in einem anerkannten Ausbildungsberuf bestanden hat undb)in dem zulassungspflichtigen Handwerk, in dem er die Meisterprüfung ablegen will, eine mehrjährige Berufstätigkeit ausgeübt hat; eine andere Gesellenprüfung oder eine andere Abschlussprüfung in einem anerkannten Ausbildungsberuf bestanden hat und in dem zulassungspflichtigen Handwerk, in dem er die Meisterprüfung ablegen will, eine mehrjährige Berufstätigkeit ausgeübt hat;
+1. wer
 
-2. wer a)ein Zeugnis der vollständigen Vergleichbarkeit der individuellen beruflichen Handlungsfähigkeit mit der für die Ausübung eines Ausbildungsberufs erforderlichen beruflichen Handlungsfähigkeit nach § 1 Absatz 6 des Berufsbildungsgesetzes erhalten hat undb)in dem zulassungspflichtigen Handwerk, in dem er die Meisterprüfung ablegen will, eine mehrjährige Berufstätigkeit ausgeübt hat, davon mindestens ein Jahr nach Erhalt des Zeugnisses im Sinne des Buchstabens a.Für die Zeit der Berufstätigkeit dürfen jeweils nicht mehr als drei Jahre gefordert werden. Ferner ist der erfolgreiche Abschluss einer Fachschule bei einjährigen Fachschulen mit einem Jahr, bei mehrjährigen Fachschulen mit zwei Jahren auf die Berufstätigkeit anzurechnen. ein Zeugnis der vollständigen Vergleichbarkeit der individuellen beruflichen Handlungsfähigkeit mit der für die Ausübung eines Ausbildungsberufs erforderlichen beruflichen Handlungsfähigkeit nach § 1 Absatz 6 des Berufsbildungsgesetzes erhalten hat und in dem zulassungspflichtigen Handwerk, in dem er die Meisterprüfung ablegen will, eine mehrjährige Berufstätigkeit ausgeübt hat, davon mindestens ein Jahr nach Erhalt des Zeugnisses im Sinne des Buchstabens a.
+a) eine andere Gesellenprüfung oder eine andere Abschlussprüfung in einem anerkannten Ausbildungsberuf bestanden hat und
+
+b) in dem zulassungspflichtigen Handwerk, in dem er die Meisterprüfung ablegen will, eine mehrjährige Berufstätigkeit ausgeübt hat;
+
+2. wer
+
+a) ein Zeugnis der vollständigen Vergleichbarkeit der individuellen beruflichen Handlungsfähigkeit mit der für die Ausübung eines Ausbildungsberufs erforderlichen beruflichen Handlungsfähigkeit nach § 1 Absatz 6 des Berufsbildungsgesetzes erhalten hat und
+
+b) in dem zulassungspflichtigen Handwerk, in dem er die Meisterprüfung ablegen will, eine mehrjährige Berufstätigkeit ausgeübt hat, davon mindestens ein Jahr nach Erhalt des Zeugnisses im Sinne des Buchstabens a.
+
+Für die Zeit der Berufstätigkeit dürfen jeweils nicht mehr als drei Jahre gefordert werden. Ferner ist der erfolgreiche Abschluss einer Fachschule bei einjährigen Fachschulen mit einem Jahr, bei mehrjährigen Fachschulen mit zwei Jahren auf die Berufstätigkeit anzurechnen.
 
 (3) Ist der Prüfling in dem zulassungspflichtigen Handwerk, in dem er die Meisterprüfung ablegen will, selbständig, als Werkmeister oder in ähnlicher Stellung tätig gewesen, oder weist er eine der Gesellentätigkeit gleichwertige praktische Tätigkeit nach, so ist die Zeit dieser Tätigkeit anzurechnen.
 
@@ -1162,11 +1251,17 @@ zulassungspflichtigen Handwerk
 
 3. unter Berücksichtigung ausländischer Bildungsabschlüsse und Zeiten der Berufstätigkeit im Ausland von den Voraussetzungen der Absätze 1 bis 4 ganz oder teilweise befreien.
 
+Die Handwerkskammer kann eine Stellungnahme des Meisterprüfungsausschusses einholen.
+
 (5) Die Zulassung wird vom Vorsitzenden des Meisterprüfungsausschusses ausgesprochen. Hält der Vorsitzende die Zulassungsvoraussetzungen nicht für gegeben, so entscheidet der Prüfungsausschuß.
+
+> (+++ Dritter Teil (§§ 45 bis 51g): Zur Weiteranwendung vgl. § 122a Abs. 1 Satz 1 +++) (+++ §§ 49 u. 50: Zur Geltung vgl. § 123 Abs. 1 +++) (+++ § 49 Abs. 1 Satz 2: Zur Nichtanwendung vgl. § 123 Abs. 3 +++) (+++ § 49 Abs. 2: Zur erstmaligen Anwendung ab 1.1.2025 vgl. § 123a Satz 1 +++)
 
 ### § 50
 
 Die durch die Durchführung der Meisterprüfung entstehenden Kosten trägt die Handwerkskammer.
+
+> (+++ Dritter Teil (§§ 45 bis 51g): Zur Weiteranwendung vgl. § 122a Abs. 1 Satz 1 +++) (+++ §§ 49 u. 50: Zur Geltung vgl. § 123 Abs. 1 +++)
 
 ### § 50a
 
@@ -1220,6 +1315,8 @@ Das Bundesministerium für Wirtschaft und Klimaschutz kann im Einvernehmen mit d
 
 2. dieser Ausbildungsnachweis – soweit erforderlich – unter Berücksichtigung sonstiger Befähigungsnachweise der Meisterprüfung in dem zu betreibenden zulassungspflichtigen Handwerk gleichwertig ist.
 
+Ausbildungsnachweise sind Prüfungszeugnisse und sonstige Befähigungsnachweise, die von verantwortlichen Stellen für den Abschluss einer erfolgreich absolvierten Berufsbildung ausgestellt werden.
+
 (2) Ein Ausbildungsnachweis – soweit erforderlich – unter Berücksichtigung sonstiger Befähigungsnachweise ist als gleichwertig anzusehen, sofern
 
 1. der im Ausland erworbene Ausbildungsnachweis, bezogen auf die Meisterprüfung, in dem zu betreibenden zulassungspflichtigen Handwerk die Befähigung zu vergleichbaren beruflichen Tätigkeiten belegt,
@@ -1242,11 +1339,15 @@ Das Bundesministerium für Wirtschaft und Klimaschutz kann im Einvernehmen mit d
 
 (6) § 8 Absatz 2 und 3 Satz 2 und 3 gilt entsprechend. Im Übrigen sind die Vorschriften des Berufsqualifikationsfeststellungsgesetzes über reglementierte Berufe sowie § 17 anzuwenden.
 
+> (+++ Dritter Teil (§§ 45 bis 51g): Zur Weiteranwendung vgl. § 122a Abs. 1 Satz 1 +++) (+++ § 50c: Zur Geltung vgl. § 51g Satz 2 +++) (+++ § 50c Abs. 4: Zur Geltung vgl. § 40a Satz 2 +++)
+
 ### § 51
 
 (1) Die Ausbildungsbezeichnung Meister/Meisterin in Verbindung mit einem zulassungspflichtigen Handwerk oder in Verbindung mit einer anderen Ausbildungsbezeichnung, die auf eine Tätigkeit in einem oder mehreren zulassungspflichtigen Handwerken hinweist, darf nur führen, wer für dieses zulassungspflichtige Handwerk oder für diese zulassungspflichtigen Handwerke die Meisterprüfung bestanden hat.
 
 (2) Wer eine Ausbildungsbezeichnung nach Absatz 1 führen darf, darf zusätzlich die Bezeichnung „Bachelor Professional in“ unter Angabe des Handwerks führen, für das er eine Ausbildungsbezeichnung nach Absatz 1 zu führen berechtigt ist.
+
+> (+++ Dritter Teil (§§ 45 bis 51g): Zur Weiteranwendung vgl. § 122a Abs. 1 Satz 1 +++) (+++ § 51 Abs. 2: Zur Anwendung vgl. § 51f Satz 2 +++)
 
 ## Zweiter Abschnitt: Meisterprüfung in einem zulassungsfreien Handwerk oder in einem handwerksähnlichen Gewerbe
 
@@ -1262,7 +1363,7 @@ Das Bundesministerium für Wirtschaft und Klimaschutz kann im Einvernehmen mit d
 
 3. welche handwerks- und gewerbespezifischen Verfahrensregelungen in der Meisterprüfung gelten.
 
-(3) Durch die Meisterprüfung ist festzustellen, ob der Prüfling eine besondere Befähigung in einem zulassungsfreien Handwerk oder in einem handwerksähnlichen Gewerbe erworben hat und Lehrlinge ordnungsgemäß ausbilden kann. Zu diesem Zweck hat der Prüfling in vier selbständigen Prüfungsteilen nachzuweisen, dass er Tätigkeiten seines zulassungsfreien Handwerks oder seines handwerksähnlichen Gewerbes meisterhaft verrichten kann (Teil I), besondere fachtheoretische Kenntnisse (Teil II), besondere betriebswirtschaftliche, kaufmännische und rechtliche Kenntnisse (Teil III) sowie die erforderlichen berufs- und arbeitspädagogischen Kenntnisse (Teil IV) besitzt. § 45 Absatz 2 Satz 2 ist entsprechend anzuwenden.
+(3) Durch die Meisterprüfung ist festzustellen, ob der Prüfling eine besondere Befähigung in einem zulassungsfreien Handwerk oder in einem handwerksähnlichen Gewerbe erworben hat und Lehrlinge ordnungsgemäß ausbilden kann. Zu diesem Zweck hat der Prüfling in vier selbständigen Prüfungsteilen nachzuweisen, dass er Tätigkeiten seines zulassungsfreien Handwerks oder seines handwerksähnlichen Gewerbes meisterhaft verrichten kann (Teil I), besondere fachtheoretische Kenntnisse (Teil II), besondere betriebswirtschaftliche, kaufmännische und rechtliche Kenntnisse (Teil III) sowie die erforderlichen berufs- und arbeitspädagogischen Kenntnisse (Teil IV) besitzt. § 45 Absatz 2 Satz 2 und Absatz 4 ist entsprechend anzuwenden.
 
 (4) Zum Nachweis der Fertigkeiten und Kenntnisse führt die Handwerkskammer Prüfungen nach Maßgabe der folgenden Vorschriften durch. Die durch die Durchführung der Meisterprüfung entstehenden Kosten trägt die Handwerkskammer.
 
@@ -1274,7 +1375,11 @@ Das Bundesministerium für Wirtschaft und Klimaschutz kann im Einvernehmen mit d
 
 3. eine Gleichwertigkeitsfeststellung nach § 40a besitzt.
 
+Die Handwerkskammer kann auf Antrag in Ausnahmefällen von der Zulassungsvoraussetzung befreien. Für das Ablegen des Teils III der Meisterprüfung entfällt die Zulassungsvoraussetzung.
+
 (6) Für Befreiungen gilt § 46 mit der Maßgabe entsprechend, dass im Fall des § 46 Absatz 5 an die Stelle des § 50a Absatz 1 Satz 1 in Verbindung mit Satz 2 Nummer 7 der § 51d Absatz 1 Satz 1 in Verbindung mit Satz 2 Nummer 7 tritt.
+
+> (+++ Dritter Teil (§§ 45 bis 51g): Zur Weiteranwendung vgl. § 122a Abs. 1 Satz 1 +++) (+++ § 51a Abs. 5: Zur erstmaligen Anwendung ab 1.1.2025 vgl. § 123a Satz 1 +++)
 
 ### § 51b
 
@@ -1510,7 +1615,17 @@ Die Organe der Handwerksinnung sind
 
 6. der Erlaß von Vorschriften über die Lehrlingsausbildung (§ 54 Abs. 1 Nr. 3);
 
-7. die Beschlußfassung übera)den Erwerb, die Veräußerung oder die dingliche Belastung von Grundeigentum, b)die Veräußerung von Gegenständen, die einen geschichtlichen, wissenschaftlichen oder Kunstwert haben, c)die Ermächtigung zur Aufnahme von Krediten, d)den Abschluß von Verträgen, durch welche der Handwerksinnung fortlaufende Verpflichtungen auferlegt werden, mit Ausnahme der laufenden Geschäfte der Verwaltung, e)die Anlegung des Innungsvermögens; den Erwerb, die Veräußerung oder die dingliche Belastung von Grundeigentum, die Veräußerung von Gegenständen, die einen geschichtlichen, wissenschaftlichen oder Kunstwert haben, die Ermächtigung zur Aufnahme von Krediten, den Abschluß von Verträgen, durch welche der Handwerksinnung fortlaufende Verpflichtungen auferlegt werden, mit Ausnahme der laufenden Geschäfte der Verwaltung, die Anlegung des Innungsvermögens;
+7. die Beschlußfassung über
+
+a) den Erwerb, die Veräußerung oder die dingliche Belastung von Grundeigentum,
+
+b) die Veräußerung von Gegenständen, die einen geschichtlichen, wissenschaftlichen oder Kunstwert haben,
+
+c) die Ermächtigung zur Aufnahme von Krediten,
+
+d) den Abschluß von Verträgen, durch welche der Handwerksinnung fortlaufende Verpflichtungen auferlegt werden, mit Ausnahme der laufenden Geschäfte der Verwaltung,
+
+e) die Anlegung des Innungsvermögens;
 
 8. die Beschlußfassung über die Änderung der Satzung und die Auflösung der Handwerksinnung;
 
@@ -1788,6 +1903,8 @@ Die Mitgliederversammlung der Kreishandwerkerschaft besteht aus Vertretern der H
 
 3. die Tätigkeit den überwiegenden Teil der gewerblichen Tätigkeit ausmacht.
 
+Satz 1 gilt entsprechend auch für Personen, die ausbildungsvorbereitende Maßnahmen erfolgreich absolviert haben, wenn diese Maßnahmen überwiegend Ausbildungsinhalte in Ausbildungsordnungen vermitteln, die nach § 25 erlassen worden sind und insgesamt einer abgeschlossenen Gesellenausbildung im Wesentlichen entsprechen.
+
 (4) Absatz 3 findet nur unter der Voraussetzung Anwendung, dass die Tätigkeit in einer dem Handwerk entsprechenden Betriebsform erbracht wird. Satz 1 und Absatz 3 gelten nur für Gewerbetreibende, die erstmalig nach dem 30. Dezember 2003 eine gewerbliche Tätigkeit anmelden. Die Handwerkskammer hat ein Verzeichnis zu führen, in welches die Personen nach § 90 Abs. 3 und 4 ihres Bezirks nach Maßgabe der Anlage D Abschnitt IV zu diesem Gesetz mit dem von ihnen betriebenen Gewerbe einzutragen sind (Verzeichnis der Personen nach § 90 Abs. 3 und 4 der Handwerksordnung).
 
 (5) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung Handwerkskammern zu errichten und die Bezirke der Handwerkskammern zu bestimmen; die Bezirke sollen sich in der Regel mit denen der höheren Verwaltungsbehörde decken. Wird der Bezirk einer Handwerkskammer nach Satz 1 geändert, muss eine Vermögensauseinandersetzung erfolgen, welche der Genehmigung durch die oberste Landesbehörde bedarf. Können sich die beteiligten Handwerkskammern hierüber nicht einigen, so entscheidet die oberste Landesbehörde.
@@ -1892,9 +2009,21 @@ Die Mitglieder der Vollversammlung sind Vertreter des gesamten Handwerks und des
 
 (1) Wählbar als Vertreter der zulassungspflichtigen Handwerke sind
 
-1. die wahlberechtigten natürlichen Personen, sofern siea)im Bezirk der Handwerkskammer seit mindestens einem Jahr ohne Unterbrechung ein Handwerk selbständig betreiben,b)die Befugnis zum Ausbilden von Lehrlingen besitzen,c)am Wahltag volljährig sind im Bezirk der Handwerkskammer seit mindestens einem Jahr ohne Unterbrechung ein Handwerk selbständig betreiben, die Befugnis zum Ausbilden von Lehrlingen besitzen, am Wahltag volljährig sind
+1. die wahlberechtigten natürlichen Personen, sofern sie
 
-2. die gesetzlichen Vertreter der wahlberechtigten juristischen Personen und die vertretungsberechtigten Gesellschafter der wahlberechtigten Personengesellschaften, soferna)die von ihnen vertretene juristische Person oder Personengesellschaft im Bezirk der Handwerkskammer seit mindestens einem Jahr ein Handwerk selbständig betreibt undb)sie im Bezirk der Handwerkskammer seit mindestens einem Jahr ohne Unterbrechung gesetzliche Vertreter oder vertretungsberechtigte Gesellschafter einer in der Handwerksrolle eingetragenen juristischen Person oder Personengesellschaft sind, am Wahltag volljährig sind. die von ihnen vertretene juristische Person oder Personengesellschaft im Bezirk der Handwerkskammer seit mindestens einem Jahr ein Handwerk selbständig betreibt und sie im Bezirk der Handwerkskammer seit mindestens einem Jahr ohne Unterbrechung gesetzliche Vertreter oder vertretungsberechtigte Gesellschafter einer in der Handwerksrolle eingetragenen juristischen Person oder Personengesellschaft sind, am Wahltag volljährig sind.
+a) im Bezirk der Handwerkskammer seit mindestens einem Jahr ohne Unterbrechung ein Handwerk selbständig betreiben,
+
+b) die Befugnis zum Ausbilden von Lehrlingen besitzen,
+
+c) am Wahltag volljährig sind
+
+2. die gesetzlichen Vertreter der wahlberechtigten juristischen Personen und die vertretungsberechtigten Gesellschafter der wahlberechtigten Personengesellschaften, sofern
+
+a) die von ihnen vertretene juristische Person oder Personengesellschaft im Bezirk der Handwerkskammer seit mindestens einem Jahr ein Handwerk selbständig betreibt und
+
+b) sie im Bezirk der Handwerkskammer seit mindestens einem Jahr ohne Unterbrechung gesetzliche Vertreter oder vertretungsberechtigte Gesellschafter einer in der Handwerksrolle eingetragenen juristischen Person oder Personengesellschaft sind, am Wahltag volljährig sind.
+
+Nicht wählbar ist, wer infolge Richterspruchs die Fähigkeit zur Bekleidung öffentlicher Ämter oder infolge strafgerichtlicher Verurteilung die Fähigkeit, Rechte aus öffentlichen Wahlen zu erlangen, nicht besitzt.
 
 (2) Bei der Berechnung der Fristen in Absatz 1 Nr. 1 Buchstabe a und Nr. 2 Buchstabe b sind die Tätigkeiten als selbständiger Handwerker in einem zulassungspflichtigen Handwerk und als gesetzlicher Vertreter oder vertretungsberechtigter Gesellschafter einer in der Handwerksrolle eingetragenen juristischen Person oder Personengesellschaft gegenseitig anzurechnen.
 
@@ -2228,15 +2357,25 @@ Die Landesregierungen werden ermächtigt, durch Rechtsverordnung die nach diesem
 
 2. ohne Teilnahme an einer Sitzung ihre Stimmen vor der Durchführung oder ohne Durchführung der Sitzung in Textform gegenüber dem Vorstand abzugeben.
 
+Zu einer Sitzung oder Beschlussfassung eines Organs darf abweichend von anderslautenden gesetzlichen oder satzungsrechtlichen Bestimmungen in Textform eingeladen werden. In der Einladung ist der Beschluss nach Satz 1 bekannt zu geben.
+
 (2) Der Präsident einer Handwerkskammer kann auch ohne Ermächtigung in der Satzung durch Beschluss den Mitgliedern des Vorstandes ermöglichen,
 
 1. an einer Sitzung ohne Anwesenheit am Versammlungsort teilzunehmen und Mitgliederrechte im Wege der elektronischen Kommunikation auszuüben oder
 
 2. ohne Teilnahme an einer Sitzung ihre Stimmen vor der Durchführung oder ohne Durchführung der Sitzung in Textform gegenüber dem Präsidenten abzugeben.
 
+In der Einladung zur Sitzung oder zur Beschlussfassung ist der Beschluss nach Satz 1 bekannt zu geben. Die Sätze 1 und 2 gelten für die übrigen Handwerksorganisationen nach dem Vierten Teil entsprechend.
+
 (3) In den Fällen des Absatzes 1 Satz 1 Nummer 2 oder des Absatzes 2 Satz 1 Nummer 2
 
-1. ist ein Beschluss gültig, wenn a)alle Mitglieder beteiligt wurden,b)mindestens die Hälfte der Mitglieder ihre Stimmen bis zu dem gesetzten Termin in Textform oder ihre Stimme in der Sitzung abgegeben haben undc)der Beschluss mit der nach Gesetz oder der jeweiligen Satzung erforderlichen Mehrheit gefasst wurde, alle Mitglieder beteiligt wurden, mindestens die Hälfte der Mitglieder ihre Stimmen bis zu dem gesetzten Termin in Textform oder ihre Stimme in der Sitzung abgegeben haben und der Beschluss mit der nach Gesetz oder der jeweiligen Satzung erforderlichen Mehrheit gefasst wurde,
+1. ist ein Beschluss gültig, wenn
+
+a) alle Mitglieder beteiligt wurden,
+
+b) mindestens die Hälfte der Mitglieder ihre Stimmen bis zu dem gesetzten Termin in Textform oder ihre Stimme in der Sitzung abgegeben haben und
+
+c) der Beschluss mit der nach Gesetz oder der jeweiligen Satzung erforderlichen Mehrheit gefasst wurde,
 
 2. sind die Vorschriften über die Öffentlichkeit von Sitzungen nicht anzuwenden.
 
@@ -2264,26 +2403,302 @@ Die Landesregierungen werden ermächtigt, durch Rechtsverordnung die nach diesem
 
 ### Anlage A — Verzeichnis der Gewerbe, die als zulassungspflichtige Handwerke betrieben werden können (§ 1 Absatz 2)
 
+(Fundstelle: BGBl. I 2020, 142 – 143, bezüglich der einzelnen Änderungen vgl. Fußnote)
+
+| Nummer |  |
+| --- | --- |
+| 1 | Maurer und Betonbauer |
+| 2 | Ofen- und Luftheizungsbauer |
+| 3 | Zimmerer |
+| 4 | Dachdecker |
+| 5 | Straßenbauer |
+| 6 | Wärme-, Kälte- und Schallschutzisolierer |
+| 7 | Brunnenbauer |
+| 8 | Steinmetzen und Steinbildhauer |
+| 9 | Stuckateure |
+| 10 | Maler und Lackierer |
+| 11 | Gerüstbauer |
+| 12 | Schornsteinfeger |
+| 13 | Metallbauer |
+| 14 | Chirurgiemechaniker |
+| 15 | Karosserie- und Fahrzeugbauer |
+| 16 | Feinwerkmechaniker |
+| 17 | Zweiradmechaniker |
+| 18 | Kälteanlagenbauer |
+| 19 | Informationstechniker |
+| 20 | Kraftfahrzeugtechniker |
+| 21 | Land- und Baumaschinenmechatroniker |
+| 22 | Büchsenmacher |
+| 23 | Klempner |
+| 24 | Installateur und Heizungsbauer |
+| 25 | Elektrotechniker |
+| 26 | Elektromaschinenbauer |
+| 27 | Tischler |
+| 28 | Boots- und Schiffbauer |
+| 29 | Seiler |
+| 30 | Bäcker |
+| 31 | Konditoren |
+| 32 | Fleischer |
+| 33 | Augenoptiker |
+| 34 | Hörakustiker |
+| 35 | Orthopädietechniker |
+| 36 | Orthopädieschuhmacher |
+| 37 | Zahntechniker |
+| 38 | Friseure |
+| 39 | Glaser |
+| 40 | Glasbläser und Glasapparatebauer |
+| 41 | Mechaniker für Reifen- und Vulkanisationstechnik |
+| 42 | Fliesen-, Platten- und Mosaikleger |
+| 43 | Werkstein- und Terrazzohersteller |
+| 44 | Estrichleger |
+| 45 | Behälter- und Apparatebauer |
+| 46 | Parkettleger |
+| 47 | Rollladen- und Sonnenschutztechniker |
+| 48 | Drechsler (Elfenbeinschnitzer) und Holzspielzeugmacher |
+| 49 | Böttcher |
+| 50 | Glasveredler |
+| 51 | Schilder- und Lichtreklamehersteller |
+| 52 | Raumausstatter |
+| 53 | Orgel- und Harmoniumbauer |
+
 ### Anlage B — Verzeichnis der Gewerbe, die als zulassungsfreie Handwerke oder handwerksähnliche Gewerbe betrieben werden können (§ 18 Absatz 2)
 
-### Anlage C — zu dem Gesetz zur Ordnung des Handwerks
-(Handwerksordnung)
+(Fundstelle: BGBl. I 2020, 143 – 144, bezüglich der einzelnen Änderungen vgl. Fußnote)
+
+| Abschnitt 1 Zulassungsfreie Handwerke |  |
+| --- | --- |
+| Nummer |  |
+| 1 | entfällt |
+| 2 | entfällt |
+| 3 | entfällt |
+| 4 | entfällt |
+| 5 | Uhrmacher |
+| 6 | Graveure |
+| 7 | Metallbildner |
+| 8 | Galvaniseure |
+| 9 | Metall- und Glockengießer |
+| 10 | Präzisionswerkzeugmechaniker |
+| 11 | Gold- und Silberschmiede |
+| 12 | entfällt |
+| 13 | entfällt |
+| 14 | Modellbauer |
+| 15 | entfällt |
+| 16 | Holzbildhauer |
+| 17 | entfällt |
+| 18 | Korb- und Flechtwerkgestalter |
+| 19 | Maßschneider |
+| 20 | Textilgestalter (Sticker, Weber, Klöppler, Posamentierer, Stricker) |
+| 21 | Modisten |
+| 22 | (weggefallen) |
+| 23 | Segelmacher |
+| 24 | Kürschner |
+| 25 | Schuhmacher |
+| 26 | Sattler und Feintäschner |
+| 27 | entfällt |
+| 28 | Müller |
+| 29 | Brauer und Mälzer |
+| 30 | Weinküfer |
+| 31 | Textilreiniger |
+| 32 | Wachszieher |
+| 33 | Gebäudereiniger |
+| 34 | entfällt |
+| 35 | Feinoptiker |
+| 36 | Glas- und Porzellanmaler |
+| 37 | Edelsteinschleifer und -graveure |
+| 38 | Fotografen |
+| 39 | Buchbinder |
+| 40 | Print- und Medientechnologen (Drucker, Siebdrucker, Flexografen) |
+| 41 | entfällt |
+| 42 | entfällt |
+| 43 | Keramiker |
+| 44 | entfällt |
+| 45 | Klavier- und Cembalobauer |
+| 46 | Handzuginstrumentenmacher |
+| 47 | Geigenbauer |
+| 48 | Bogenmacher |
+| 49 | Metallblasinstrumentenmacher |
+| 50 | Holzblasinstrumentenmacher |
+| 51 | Zupfinstrumentenmacher |
+| 52 | Vergolder |
+| 53 | entfällt |
+| 54 | Holz- und Bautenschützer (Mauerschutz und Holzimprägnierung in Gebäuden) |
+| 55 | Bestatter |
+| 56 | Kosmetiker |
+
+| Abschnitt 2 Handwerksähnliche Gewerbe |  |
+| --- | --- |
+| Nummer |  |
+| 1 | Eisenflechter |
+| 2 | Bautentrocknungsgewerbe |
+| 3 | Bodenleger |
+| 4 | Asphaltierer (ohne Straßenbau) |
+| 5 | Fuger (im Hochbau) |
+| 6 | entfällt |
+| 7 | Rammgewerbe (Einrammen von Pfählen im Wasserbau) |
+| 8 | Betonbohrer und -schneider |
+| 9 | Theater- und Ausstattungsmaler |
+| 10 | Herstellung von Drahtgestellen für Dekorationszwecke in Sonderanfertigung |
+| 11 | Metallschleifer und Metallpolierer |
+| 12 | Metallsägen-Schärfer |
+| 13 | Tankschutzbetriebe (Korrosionsschutz von Öltanks für Feuerungsanlagen ohne chemische Verfahren) |
+| 14 | Fahrzeugverwerter |
+| 15 | Rohr- und Kanalreiniger |
+| 16 | Kabelverleger im Hochbau (ohne Anschlussarbeiten) |
+| 17 | Holzschuhmacher |
+| 18 | Holzblockmacher |
+| 19 | Daubenhauer |
+| 20 | Holz-Leitermacher (Sonderanfertigung) |
+| 21 | Muldenhauer |
+| 22 | Holzreifenmacher |
+| 23 | Holzschindelmacher |
+| 24 | Einbau von genormten Baufertigteilen (zum Beispiel Fenster, Türen, Zargen, Regale) |
+| 25 | Bürsten- und Pinselmacher |
+| 26 | Bügelanstalten für Herren-Oberbekleidung |
+| 27 | Dekorationsnäher (ohne Schaufensterdekoration) |
+| 28 | Fleckteppichhersteller |
+| 29 | (weggefallen) |
+| 30 | Theaterkostümnäher |
+| 31 | Plisseebrenner |
+| 32 | (weggefallen) |
+| 33 | Stoffmaler |
+| 34 | (weggefallen) |
+| 35 | Textil-Handdrucker |
+| 36 | Kunststopfer |
+| 37 | Änderungsschneider |
+| 38 | Handschuhmacher |
+| 39 | Ausführung einfacher Schuhreparaturen |
+| 40 | Gerber |
+| 41 | Innerei-Fleischer (Kuttler) |
+| 42 | Speiseeishersteller (mit Vertrieb von Speiseeis mit üblichem Zubehör) |
+| 43 | Fleischzerleger, Ausbeiner |
+| 44 | Appreteure, Dekateure |
+| 45 | Schnellreiniger |
+| 46 | Teppichreiniger |
+| 47 | Getränkeleitungsreiniger |
+| 48 | entfällt |
+| 49 | Maskenbildner |
+| 50 | entfällt |
+| 51 | Lampenschirmhersteller (Sonderanfertigung) |
+| 52 | Klavierstimmer |
+| 53 | Theaterplastiker |
+| 54 | Requisiteure |
+| 55 | Schirmmacher |
+| 56 | Steindrucker |
+| 57 | Schlagzeugmacher |
+
+### Anlage C — zu dem Gesetz zur Ordnung des Handwerks (Handwerksordnung)
 
 Text siehe: HwWahlO
 
-### Anlage D — zu dem Gesetz zur Ordnung des Handwerks (Handwerksordnung)
+### Anlage D — zu dem Gesetz zur Ordnung des Handwerks (Handwerksordnung) Art der personenbezogenen Daten in der Handwerksrolle, in dem Verzeichnis der Inhaber eines zulassungsfreien Handwerks oder handwerksähnlichen Gewerbes, in der Lehrlingsrolle sowie im Sachverständigenwesen
 
-I. In der Handwerksrolle sind folgende Daten zu speichern:1.bei natürlichen Personena)Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Wohnanschrift, Identifikationsnummer nach Identifikationsnummerngesetz und elektronische Kontaktdaten, beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer oder Festnetz- oder Mobilfunktelefonnummer, des Betriebsinhabers, bei nicht voll geschäftsfähigen Personen auch der Name, Geburtsname, Vorname, Geschlecht des gesetzlichen Vertreters; im Falle des § 4 Absatz 2 oder im Falle des § 7 Absatz 1 Satz 1 der Handwerksordnung sind auch der Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Wohnanschrift und elektronische Kontaktdaten, beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer, oder Festnetz- oder Mobilfunktelefonnummer, des Betriebsleiters sowie die für ihn in Betracht kommenden Angaben nach Buchstabe e einzutragen;b)die Firma, wenn der selbständige Handwerker eine Firma führt, die sich auf den Handwerksbetrieb bezieht, die Internetpräsenz des Handwerksbetriebes sowie dessen Etablissementbezeichnung;c)Ort und Straße der gewerblichen Niederlassung;d)das zu betreibende Handwerk oder bei Ausübung mehrerer Handwerke diese Handwerke;e)die Bezeichnung der Rechtsvorschriften, nach denen der selbständige Handwerker die Voraussetzungen für die Eintragung in die Handwerksrolle erfüllt und in dem zu betreibenden Handwerk zur Ausbildung von Lehrlingen befugt ist; hat der selbständige Handwerker die zur Ausübung des zu betreibenden Handwerks notwendigen Kenntnisse und Fertigkeiten durch eine Prüfung nachgewiesen, so sind auch Art, Ort und Zeitpunkt dieser Prüfung sowie die Stelle, vor der die Prüfung abgelegt wurde, einzutragen;f)der Zeitpunkt der Eintragung in die Handwerksrolle;2.bei juristischen Personena)die Firma oder der Name der juristischen Person, deren Internetseite und Firmierung sowie Ort und Straße der gewerblichen Niederlassung;b)Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Wohnanschrift, Identifikationsnummer nach Identifikationsnummerngesetz und elektronische Kontaktdaten, beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer oder Festnetz-oder Mobilfunktelefonnummer, der gesetzlichen Vertreter;c)das zu betreibende Handwerk oder bei Ausübung mehrerer Handwerke diese Handwerke;d)Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Wohnanschrift, Identifikationsnummer nach Identifikationsnummerngesetz und elektronische Kontaktdaten, beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer oder Festnetz- oder Mobilfunktelefonnummer, des Betriebsleiters sowie die für ihn in Betracht kommenden Angaben nach Nummer 1 Buchstabe e;e)der Zeitpunkt der Eintragung in die Handwerksrolle;f)Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Wohnanschrift, Identifikationsnummer nach Identifikationsnummerngesetz und elektronische Kontaktdaten, beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer oder Festnetz- oder Mobilfunktelefonnummer, der Gesellschafter, Angaben über eine Vertretungsbefugnis und die für sie in Betracht kommenden Angaben nach Nummer 1 Buchstabe e;3.bei Personengesellschaftena)bei Personenhandelsgesellschaften die Firma, bei Gesellschaften des Bürgerlichen Rechts die Bezeichnung, unter der sie das Handwerk betreiben, deren Internetpräsenz und Firmierung sowie der Ort und die Straße der gewerblichen Niederlassung;b)Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Wohnanschrift und elektronische Kontaktdaten, beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer oder Festnetz- oder Mobilfunktelefonnummer, des für die technische Leitung des Betriebes verantwortlichen persönlich haftenden Gesellschafters oder im Falle des § 7 Absatz 1 Satz 1 des Betriebsleiters Angaben über eine Vertretungsbefugnis und die für ihn in Betracht kommenden Angaben nach Nummer 1 Buchstabe e;c)Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Wohnanschrift und elektronische Kontaktdaten, beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer oder Festnetz- oder Mobilfunktelefonnummer, der übrigen Gesellschafter, Angaben über eine Vertretungsbefugnis und die für ihn in Betracht kommenden Angaben nach Nummer 1 Buchstabe e;d)das zu betreibende Handwerk oder bei Ausübung mehrerer Handwerke diese Handwerke;e)der Zeitpunkt der Eintragung in die Handwerksrolle;4.bei handwerklichen Nebenbetriebena)Angaben über den Inhaber des Nebenbetriebes in entsprechender Anwendung der Nummer 1 Buchstabe a bis c, Nummer 2 Buchstabe a und b und Nummer 3 Buchstabe a und c;b)das zu betreibende Handwerk oder bei Ausübung mehrerer Handwerke diese Handwerke;c)Bezeichnung oder Firma und Gegenstand sowie Ort und Straße der gewerblichen Niederlassung des Unternehmens, mit dem der Nebenbetrieb verbunden ist;d)Bezeichnung oder Firma, deren Internetseite und Firmierung sowie Ort und Straße der gewerblichen Niederlassung des Nebenbetriebs;e)Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Wohnanschrift, Identifikationsnummer nach Identifikationsnummerngesetz und elektronische Kontaktdaten, beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer oder Festnetz- oder Mobilfunktelefonnummer, des Leiters des Nebenbetriebes und die für ihn in Betracht kommenden Angaben nach Nummer 1 Buchstabe e;f)der Zeitpunkt der Eintragung in die Handwerksrolle. bei natürlichen Personena)Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Wohnanschrift, Identifikationsnummer nach Identifikationsnummerngesetz und elektronische Kontaktdaten, beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer oder Festnetz- oder Mobilfunktelefonnummer, des Betriebsinhabers, bei nicht voll geschäftsfähigen Personen auch der Name, Geburtsname, Vorname, Geschlecht des gesetzlichen Vertreters; im Falle des § 4 Absatz 2 oder im Falle des § 7 Absatz 1 Satz 1 der Handwerksordnung sind auch der Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Wohnanschrift und elektronische Kontaktdaten, beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer, oder Festnetz- oder Mobilfunktelefonnummer, des Betriebsleiters sowie die für ihn in Betracht kommenden Angaben nach Buchstabe e einzutragen;b)die Firma, wenn der selbständige Handwerker eine Firma führt, die sich auf den Handwerksbetrieb bezieht, die Internetpräsenz des Handwerksbetriebes sowie dessen Etablissementbezeichnung;c)Ort und Straße der gewerblichen Niederlassung;d)das zu betreibende Handwerk oder bei Ausübung mehrerer Handwerke diese Handwerke;e)die Bezeichnung der Rechtsvorschriften, nach denen der selbständige Handwerker die Voraussetzungen für die Eintragung in die Handwerksrolle erfüllt und in dem zu betreibenden Handwerk zur Ausbildung von Lehrlingen befugt ist; hat der selbständige Handwerker die zur Ausübung des zu betreibenden Handwerks notwendigen Kenntnisse und Fertigkeiten durch eine Prüfung nachgewiesen, so sind auch Art, Ort und Zeitpunkt dieser Prüfung sowie die Stelle, vor der die Prüfung abgelegt wurde, einzutragen;f)der Zeitpunkt der Eintragung in die Handwerksrolle; Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Wohnanschrift, Identifikationsnummer nach Identifikationsnummerngesetz und elektronische Kontaktdaten, beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer oder Festnetz- oder Mobilfunktelefonnummer, des Betriebsinhabers, bei nicht voll geschäftsfähigen Personen auch der Name, Geburtsname, Vorname, Geschlecht des gesetzlichen Vertreters; im Falle des § 4 Absatz 2 oder im Falle des § 7 Absatz 1 Satz 1 der Handwerksordnung sind auch der Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Wohnanschrift und elektronische Kontaktdaten, beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer, oder Festnetz- oder Mobilfunktelefonnummer, des Betriebsleiters sowie die für ihn in Betracht kommenden Angaben nach Buchstabe e einzutragen; die Firma, wenn der selbständige Handwerker eine Firma führt, die sich auf den Handwerksbetrieb bezieht, die Internetpräsenz des Handwerksbetriebes sowie dessen Etablissementbezeichnung; Ort und Straße der gewerblichen Niederlassung; das zu betreibende Handwerk oder bei Ausübung mehrerer Handwerke diese Handwerke; die Bezeichnung der Rechtsvorschriften, nach denen der selbständige Handwerker die Voraussetzungen für die Eintragung in die Handwerksrolle erfüllt und in dem zu betreibenden Handwerk zur Ausbildung von Lehrlingen befugt ist; hat der selbständige Handwerker die zur Ausübung des zu betreibenden Handwerks notwendigen Kenntnisse und Fertigkeiten durch eine Prüfung nachgewiesen, so sind auch Art, Ort und Zeitpunkt dieser Prüfung sowie die Stelle, vor der die Prüfung abgelegt wurde, einzutragen; der Zeitpunkt der Eintragung in die Handwerksrolle; bei juristischen Personena)die Firma oder der Name der juristischen Person, deren Internetseite und Firmierung sowie Ort und Straße der gewerblichen Niederlassung;b)Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Wohnanschrift, Identifikationsnummer nach Identifikationsnummerngesetz und elektronische Kontaktdaten, beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer oder Festnetz-oder Mobilfunktelefonnummer, der gesetzlichen Vertreter;c)das zu betreibende Handwerk oder bei Ausübung mehrerer Handwerke diese Handwerke;d)Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Wohnanschrift, Identifikationsnummer nach Identifikationsnummerngesetz und elektronische Kontaktdaten, beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer oder Festnetz- oder Mobilfunktelefonnummer, des Betriebsleiters sowie die für ihn in Betracht kommenden Angaben nach Nummer 1 Buchstabe e;e)der Zeitpunkt der Eintragung in die Handwerksrolle;f)Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Wohnanschrift, Identifikationsnummer nach Identifikationsnummerngesetz und elektronische Kontaktdaten, beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer oder Festnetz- oder Mobilfunktelefonnummer, der Gesellschafter, Angaben über eine Vertretungsbefugnis und die für sie in Betracht kommenden Angaben nach Nummer 1 Buchstabe e; die Firma oder der Name der juristischen Person, deren Internetseite und Firmierung sowie Ort und Straße der gewerblichen Niederlassung; Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Wohnanschrift, Identifikationsnummer nach Identifikationsnummerngesetz und elektronische Kontaktdaten, beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer oder Festnetz-oder Mobilfunktelefonnummer, der gesetzlichen Vertreter; das zu betreibende Handwerk oder bei Ausübung mehrerer Handwerke diese Handwerke; Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Wohnanschrift, Identifikationsnummer nach Identifikationsnummerngesetz und elektronische Kontaktdaten, beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer oder Festnetz- oder Mobilfunktelefonnummer, des Betriebsleiters sowie die für ihn in Betracht kommenden Angaben nach Nummer 1 Buchstabe e; der Zeitpunkt der Eintragung in die Handwerksrolle; Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Wohnanschrift, Identifikationsnummer nach Identifikationsnummerngesetz und elektronische Kontaktdaten, beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer oder Festnetz- oder Mobilfunktelefonnummer, der Gesellschafter, Angaben über eine Vertretungsbefugnis und die für sie in Betracht kommenden Angaben nach Nummer 1 Buchstabe e; bei Personengesellschaftena)bei Personenhandelsgesellschaften die Firma, bei Gesellschaften des Bürgerlichen Rechts die Bezeichnung, unter der sie das Handwerk betreiben, deren Internetpräsenz und Firmierung sowie der Ort und die Straße der gewerblichen Niederlassung;b)Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Wohnanschrift und elektronische Kontaktdaten, beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer oder Festnetz- oder Mobilfunktelefonnummer, des für die technische Leitung des Betriebes verantwortlichen persönlich haftenden Gesellschafters oder im Falle des § 7 Absatz 1 Satz 1 des Betriebsleiters Angaben über eine Vertretungsbefugnis und die für ihn in Betracht kommenden Angaben nach Nummer 1 Buchstabe e;c)Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Wohnanschrift und elektronische Kontaktdaten, beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer oder Festnetz- oder Mobilfunktelefonnummer, der übrigen Gesellschafter, Angaben über eine Vertretungsbefugnis und die für ihn in Betracht kommenden Angaben nach Nummer 1 Buchstabe e;d)das zu betreibende Handwerk oder bei Ausübung mehrerer Handwerke diese Handwerke;e)der Zeitpunkt der Eintragung in die Handwerksrolle; bei Personenhandelsgesellschaften die Firma, bei Gesellschaften des Bürgerlichen Rechts die Bezeichnung, unter der sie das Handwerk betreiben, deren Internetpräsenz und Firmierung sowie der Ort und die Straße der gewerblichen Niederlassung; Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Wohnanschrift und elektronische Kontaktdaten, beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer oder Festnetz- oder Mobilfunktelefonnummer, des für die technische Leitung des Betriebes verantwortlichen persönlich haftenden Gesellschafters oder im Falle des § 7 Absatz 1 Satz 1 des Betriebsleiters Angaben über eine Vertretungsbefugnis und die für ihn in Betracht kommenden Angaben nach Nummer 1 Buchstabe e; Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Wohnanschrift und elektronische Kontaktdaten, beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer oder Festnetz- oder Mobilfunktelefonnummer, der übrigen Gesellschafter, Angaben über eine Vertretungsbefugnis und die für ihn in Betracht kommenden Angaben nach Nummer 1 Buchstabe e; das zu betreibende Handwerk oder bei Ausübung mehrerer Handwerke diese Handwerke; der Zeitpunkt der Eintragung in die Handwerksrolle; bei handwerklichen Nebenbetriebena)Angaben über den Inhaber des Nebenbetriebes in entsprechender Anwendung der Nummer 1 Buchstabe a bis c, Nummer 2 Buchstabe a und b und Nummer 3 Buchstabe a und c;b)das zu betreibende Handwerk oder bei Ausübung mehrerer Handwerke diese Handwerke;c)Bezeichnung oder Firma und Gegenstand sowie Ort und Straße der gewerblichen Niederlassung des Unternehmens, mit dem der Nebenbetrieb verbunden ist;d)Bezeichnung oder Firma, deren Internetseite und Firmierung sowie Ort und Straße der gewerblichen Niederlassung des Nebenbetriebs;e)Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Wohnanschrift, Identifikationsnummer nach Identifikationsnummerngesetz und elektronische Kontaktdaten, beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer oder Festnetz- oder Mobilfunktelefonnummer, des Leiters des Nebenbetriebes und die für ihn in Betracht kommenden Angaben nach Nummer 1 Buchstabe e;f)der Zeitpunkt der Eintragung in die Handwerksrolle. Angaben über den Inhaber des Nebenbetriebes in entsprechender Anwendung der Nummer 1 Buchstabe a bis c, Nummer 2 Buchstabe a und b und Nummer 3 Buchstabe a und c; das zu betreibende Handwerk oder bei Ausübung mehrerer Handwerke diese Handwerke; Bezeichnung oder Firma und Gegenstand sowie Ort und Straße der gewerblichen Niederlassung des Unternehmens, mit dem der Nebenbetrieb verbunden ist; Bezeichnung oder Firma, deren Internetseite und Firmierung sowie Ort und Straße der gewerblichen Niederlassung des Nebenbetriebs; Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Wohnanschrift, Identifikationsnummer nach Identifikationsnummerngesetz und elektronische Kontaktdaten, beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer oder Festnetz- oder Mobilfunktelefonnummer, des Leiters des Nebenbetriebes und die für ihn in Betracht kommenden Angaben nach Nummer 1 Buchstabe e; der Zeitpunkt der Eintragung in die Handwerksrolle.
+(Fundstelle: BGBl. I 1998, 3110 - 3111; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+I. In der Handwerksrolle sind folgende Daten zu speichern:
+
+1. bei natürlichen Personen
+
+a) Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Wohnanschrift, Identifikationsnummer nach Identifikationsnummerngesetz und elektronische Kontaktdaten, beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer oder Festnetz- oder Mobilfunktelefonnummer, des Betriebsinhabers, bei nicht voll geschäftsfähigen Personen auch der Name, Geburtsname, Vorname, Geschlecht des gesetzlichen Vertreters; im Falle des § 4 Absatz 2 oder im Falle des § 7 Absatz 1 Satz 1 der Handwerksordnung sind auch der Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Wohnanschrift und elektronische Kontaktdaten, beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer, oder Festnetz- oder Mobilfunktelefonnummer, des Betriebsleiters sowie die für ihn in Betracht kommenden Angaben nach Buchstabe e einzutragen;
+
+b) die Firma, wenn der selbständige Handwerker eine Firma führt, die sich auf den Handwerksbetrieb bezieht, die Internetpräsenz des Handwerksbetriebes sowie dessen Etablissementbezeichnung;
+
+c) Ort und Straße der gewerblichen Niederlassung;
+
+d) das zu betreibende Handwerk oder bei Ausübung mehrerer Handwerke diese Handwerke;
+
+e) die Bezeichnung der Rechtsvorschriften, nach denen der selbständige Handwerker die Voraussetzungen für die Eintragung in die Handwerksrolle erfüllt und in dem zu betreibenden Handwerk zur Ausbildung von Lehrlingen befugt ist; hat der selbständige Handwerker die zur Ausübung des zu betreibenden Handwerks notwendigen Kenntnisse und Fertigkeiten durch eine Prüfung nachgewiesen, so sind auch Art, Ort und Zeitpunkt dieser Prüfung sowie die Stelle, vor der die Prüfung abgelegt wurde, einzutragen;
+
+f) der Zeitpunkt der Eintragung in die Handwerksrolle;
+
+2. bei juristischen Personen
+
+a) die Firma oder der Name der juristischen Person, deren Internetseite und Firmierung sowie Ort und Straße der gewerblichen Niederlassung;
+
+b) Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Wohnanschrift, Identifikationsnummer nach Identifikationsnummerngesetz und elektronische Kontaktdaten, beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer oder Festnetz-oder Mobilfunktelefonnummer, der gesetzlichen Vertreter;
+
+c) das zu betreibende Handwerk oder bei Ausübung mehrerer Handwerke diese Handwerke;
+
+d) Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Wohnanschrift, Identifikationsnummer nach Identifikationsnummerngesetz und elektronische Kontaktdaten, beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer oder Festnetz- oder Mobilfunktelefonnummer, des Betriebsleiters sowie die für ihn in Betracht kommenden Angaben nach Nummer 1 Buchstabe e;
+
+e) der Zeitpunkt der Eintragung in die Handwerksrolle;
+
+f) Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Wohnanschrift, Identifikationsnummer nach Identifikationsnummerngesetz und elektronische Kontaktdaten, beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer oder Festnetz- oder Mobilfunktelefonnummer, der Gesellschafter, Angaben über eine Vertretungsbefugnis und die für sie in Betracht kommenden Angaben nach Nummer 1 Buchstabe e;
+
+3. bei Personengesellschaften
+
+a) bei Personenhandelsgesellschaften die Firma, bei Gesellschaften des Bürgerlichen Rechts die Bezeichnung, unter der sie das Handwerk betreiben, deren Internetpräsenz und Firmierung sowie der Ort und die Straße der gewerblichen Niederlassung;
+
+b) Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Wohnanschrift und elektronische Kontaktdaten, beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer oder Festnetz- oder Mobilfunktelefonnummer, des für die technische Leitung des Betriebes verantwortlichen persönlich haftenden Gesellschafters oder im Falle des § 7 Absatz 1 Satz 1 des Betriebsleiters Angaben über eine Vertretungsbefugnis und die für ihn in Betracht kommenden Angaben nach Nummer 1 Buchstabe e;
+
+c) Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Wohnanschrift und elektronische Kontaktdaten, beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer oder Festnetz- oder Mobilfunktelefonnummer, der übrigen Gesellschafter, Angaben über eine Vertretungsbefugnis und die für ihn in Betracht kommenden Angaben nach Nummer 1 Buchstabe e;
+
+d) das zu betreibende Handwerk oder bei Ausübung mehrerer Handwerke diese Handwerke;
+
+e) der Zeitpunkt der Eintragung in die Handwerksrolle;
+
+4. bei handwerklichen Nebenbetrieben
+
+a) Angaben über den Inhaber des Nebenbetriebes in entsprechender Anwendung der Nummer 1 Buchstabe a bis c, Nummer 2 Buchstabe a und b und Nummer 3 Buchstabe a und c;
+
+b) das zu betreibende Handwerk oder bei Ausübung mehrerer Handwerke diese Handwerke;
+
+c) Bezeichnung oder Firma und Gegenstand sowie Ort und Straße der gewerblichen Niederlassung des Unternehmens, mit dem der Nebenbetrieb verbunden ist;
+
+d) Bezeichnung oder Firma, deren Internetseite und Firmierung sowie Ort und Straße der gewerblichen Niederlassung des Nebenbetriebs;
+
+e) Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Wohnanschrift, Identifikationsnummer nach Identifikationsnummerngesetz und elektronische Kontaktdaten, beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer oder Festnetz- oder Mobilfunktelefonnummer, des Leiters des Nebenbetriebes und die für ihn in Betracht kommenden Angaben nach Nummer 1 Buchstabe e;
+
+f) der Zeitpunkt der Eintragung in die Handwerksrolle.
 
 II. Abschnitt I gilt entsprechend für das Verzeichnis der Inhaber von Betrieben in zulassungsfreien Handwerken oder handwerksähnlichen Gewerben.
 
-III. In der Lehrlingsrolle sind folgende personenbezogene Daten zu speichern: 1.bei den Ausbildenden, a)die in der Handwerksrolle eingetragen sind:die Eintragungen in der Handwerksrolle, soweit sie für die Zwecke der Führung der Lehrlingsrolle erforderlich sind;b)die nicht in der Handwerksrolle eingetragen sind:die der Eintragung nach Abschnitt I Nummer 1 Buchstabe a entsprechenden Daten mit Ausnahme der Daten zum Betriebsleiter zum Zeitpunkt der Eintragung in die Handwerksrolle und die Angaben zu Abschnitt I Nummer 1 Buchstabe e, soweit sie für die Zwecke der Lehrlingsrolle erforderlich sind;2.bei den Ausbildern:Name, Vorname, Geschlecht, Geburtsdatum, Anschrift, elektronische Kontaktdaten und Art der fachlichen Eignung;3.bei den Auszubildenden a)beim Lehrling:Name, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, allgemeinbildender Schulabschluss, vorausgegangene Teilnahme an berufsvorbereitender Qualifizierung oder beruflicher Grundbildung, vorherige Berufsausbildung sowie vorheriges Studium, Anschlussvertrag bei Anrechnung einer zuvor absolvierten dualen Berufsausbildung nach dem Berufsbildungsgesetz oder der Handwerksordnung einschließlich Ausbildungsberuf, Anschrift des Lehrlings und dessen elektronische Kontaktdaten;b)bei gesetzlichen Vertretern:Name, Vorname, Anschrift und elektronische Kontaktdaten der gesetzlichen Vertreter;4.beim Ausbildungsverhältnis:Ausbildungsberuf einschließlich Fachrichtung, ausbildungsintegrierendes duales Studium, Tag, Monat und Jahr des Abschlusses des Ausbildungsvertrages, Ausbildungsdauer, Tag, Monat und Jahr des vertraglich vereinbarten Beginns und Endes der Berufsausbildung, Tag, Monat und Jahr einer vorzeitigen Auflösung des Ausbildungsverhältnisses, Dauer der Probezeit, Verkürzung der Ausbildungsdauer, Teilzeitberufsausbildung, die bei Vertragsabschluss vereinbarte Vergütung für jedes Ausbildungsjahr, Art der Förderung bei überwiegend öffentlich, insbesondere auf Grund des Dritten Buches Sozialgesetzbuch geförderten Berufsausbildungsverhältnissen, Anschrift und Amtlicher Gemeindeschlüssel der Ausbildungsstätte, Wirtschaftszweig, Betriebsnummer der Ausbildungsstätte nach § 18i Absatz 1 oder § 18k Absatz 1 des Vierten Buches Sozialgesetzbuch, Zugehörigkeit zum öffentlichen Dienst. bei den Ausbildenden, a)die in der Handwerksrolle eingetragen sind:die Eintragungen in der Handwerksrolle, soweit sie für die Zwecke der Führung der Lehrlingsrolle erforderlich sind;b)die nicht in der Handwerksrolle eingetragen sind:die der Eintragung nach Abschnitt I Nummer 1 Buchstabe a entsprechenden Daten mit Ausnahme der Daten zum Betriebsleiter zum Zeitpunkt der Eintragung in die Handwerksrolle und die Angaben zu Abschnitt I Nummer 1 Buchstabe e, soweit sie für die Zwecke der Lehrlingsrolle erforderlich sind; die in der Handwerksrolle eingetragen sind: die Eintragungen in der Handwerksrolle, soweit sie für die Zwecke der Führung der Lehrlingsrolle erforderlich sind; die nicht in der Handwerksrolle eingetragen sind: die der Eintragung nach Abschnitt I Nummer 1 Buchstabe a entsprechenden Daten mit Ausnahme der Daten zum Betriebsleiter zum Zeitpunkt der Eintragung in die Handwerksrolle und die Angaben zu Abschnitt I Nummer 1 Buchstabe e, soweit sie für die Zwecke der Lehrlingsrolle erforderlich sind; bei den Ausbildern: Name, Vorname, Geschlecht, Geburtsdatum, Anschrift, elektronische Kontaktdaten und Art der fachlichen Eignung; bei den Auszubildenden a)beim Lehrling:Name, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, allgemeinbildender Schulabschluss, vorausgegangene Teilnahme an berufsvorbereitender Qualifizierung oder beruflicher Grundbildung, vorherige Berufsausbildung sowie vorheriges Studium, Anschlussvertrag bei Anrechnung einer zuvor absolvierten dualen Berufsausbildung nach dem Berufsbildungsgesetz oder der Handwerksordnung einschließlich Ausbildungsberuf, Anschrift des Lehrlings und dessen elektronische Kontaktdaten;b)bei gesetzlichen Vertretern:Name, Vorname, Anschrift und elektronische Kontaktdaten der gesetzlichen Vertreter; beim Lehrling: Name, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, allgemeinbildender Schulabschluss, vorausgegangene Teilnahme an berufsvorbereitender Qualifizierung oder beruflicher Grundbildung, vorherige Berufsausbildung sowie vorheriges Studium, Anschlussvertrag bei Anrechnung einer zuvor absolvierten dualen Berufsausbildung nach dem Berufsbildungsgesetz oder der Handwerksordnung einschließlich Ausbildungsberuf, Anschrift des Lehrlings und dessen elektronische Kontaktdaten; bei gesetzlichen Vertretern: Name, Vorname, Anschrift und elektronische Kontaktdaten der gesetzlichen Vertreter; beim Ausbildungsverhältnis: Ausbildungsberuf einschließlich Fachrichtung, ausbildungsintegrierendes duales Studium, Tag, Monat und Jahr des Abschlusses des Ausbildungsvertrages, Ausbildungsdauer, Tag, Monat und Jahr des vertraglich vereinbarten Beginns und Endes der Berufsausbildung, Tag, Monat und Jahr einer vorzeitigen Auflösung des Ausbildungsverhältnisses, Dauer der Probezeit, Verkürzung der Ausbildungsdauer, Teilzeitberufsausbildung, die bei Vertragsabschluss vereinbarte Vergütung für jedes Ausbildungsjahr, Art der Förderung bei überwiegend öffentlich, insbesondere auf Grund des Dritten Buches Sozialgesetzbuch geförderten Berufsausbildungsverhältnissen, Anschrift und Amtlicher Gemeindeschlüssel der Ausbildungsstätte, Wirtschaftszweig, Betriebsnummer der Ausbildungsstätte nach § 18i Absatz 1 oder § 18k Absatz 1 des Vierten Buches Sozialgesetzbuch, Zugehörigkeit zum öffentlichen Dienst.
+III. In der Lehrlingsrolle sind folgende personenbezogene Daten zu speichern:
+
+1. bei den Ausbildenden,
+
+a) die in der Handwerksrolle eingetragen sind:
+
+die Eintragungen in der Handwerksrolle, soweit sie für die Zwecke der Führung der Lehrlingsrolle erforderlich sind;
+
+b) die nicht in der Handwerksrolle eingetragen sind:
+
+die der Eintragung nach Abschnitt I Nummer 1 Buchstabe a entsprechenden Daten mit Ausnahme der Daten zum Betriebsleiter zum Zeitpunkt der Eintragung in die Handwerksrolle und die Angaben zu Abschnitt I Nummer 1 Buchstabe e, soweit sie für die Zwecke der Lehrlingsrolle erforderlich sind;
+
+2. bei den Ausbildern:
+
+Name, Vorname, Geschlecht, Geburtsdatum, Anschrift, elektronische Kontaktdaten und Art der fachlichen Eignung;
+
+3. bei den Auszubildenden
+
+a) beim Lehrling:
+
+Name, Vorname, Geschlecht, Geburtsdatum, Staatsangehörigkeit, allgemeinbildender Schulabschluss, vorausgegangene Teilnahme an berufsvorbereitender Qualifizierung oder beruflicher Grundbildung, vorherige Berufsausbildung sowie vorheriges Studium, Anschlussvertrag bei Anrechnung einer zuvor absolvierten dualen Berufsausbildung nach dem Berufsbildungsgesetz oder der Handwerksordnung einschließlich Ausbildungsberuf, Anschrift des Lehrlings und dessen elektronische Kontaktdaten;
+
+b) bei gesetzlichen Vertretern:
+
+Name, Vorname, Anschrift und elektronische Kontaktdaten der gesetzlichen Vertreter;
+
+4. beim Ausbildungsverhältnis:
+
+Ausbildungsberuf einschließlich Fachrichtung, ausbildungsintegrierendes duales Studium, Tag, Monat und Jahr des Abschlusses des Ausbildungsvertrages, Ausbildungsdauer, Tag, Monat und Jahr des vertraglich vereinbarten Beginns und Endes der Berufsausbildung, Tag, Monat und Jahr einer vorzeitigen Auflösung des Ausbildungsverhältnisses, Dauer der Probezeit, Verkürzung der Ausbildungsdauer, Teilzeitberufsausbildung, die bei Vertragsabschluss vereinbarte Vergütung für jedes Ausbildungsjahr, Art der Förderung bei überwiegend öffentlich, insbesondere auf Grund des Dritten Buches Sozialgesetzbuch geförderten Berufsausbildungsverhältnissen, Anschrift und Amtlicher Gemeindeschlüssel der Ausbildungsstätte, Wirtschaftszweig, Betriebsnummer der Ausbildungsstätte nach § 18i Absatz 1 oder § 18k Absatz 1 des Vierten Buches Sozialgesetzbuch, Zugehörigkeit zum öffentlichen Dienst.
 
 IV. In das Verzeichnis der Unternehmer nach § 90 Abs. 3 und 4 der Handwerksordnung werden die Personen nach § 90 Abs. 3 und 4 der Handwerksordnung mit den nach Abschnitt I Nr. 1 Buchstabe a und c geforderten Angaben für natürliche Personen sowie der Zeitpunkt der Gewerbeanmeldung eingetragen.
 
-V. Über Personen, die von der Handwerkskammer als Sachverständige nach § 91 Absatz 1 Nummer 8 der Handwerksordnung öffentlich bestellt und vereidigt sind, sind folgende Daten zu verarbeiten, um sie insbesondere zum Zweck der Bekanntmachung und Vermittlung an Dritte zu nutzen: a)Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Wohnanschrift und elektronische Kontaktdaten – beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer oder Festnetz- oder Mobilfunktelefonnummer;b)das Handwerk oder die Handwerke sowie das handwerksähnliche Gewerbe oder die handwerksähnlichen Gewerbe, für die eine öffentliche Bestellung und Vereidigung zum Sachverständigen besteht;c)die Stelle, die den Sachverständigen hinsichtlich seiner besonderen Sachkunde überprüft hat sowie Art, Ort und Zeitpunkt der Sachkundeprüfung;d)der Zeitpunkt der Bestellung. Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Wohnanschrift und elektronische Kontaktdaten – beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer oder Festnetz- oder Mobilfunktelefonnummer; das Handwerk oder die Handwerke sowie das handwerksähnliche Gewerbe oder die handwerksähnlichen Gewerbe, für die eine öffentliche Bestellung und Vereidigung zum Sachverständigen besteht; die Stelle, die den Sachverständigen hinsichtlich seiner besonderen Sachkunde überprüft hat sowie Art, Ort und Zeitpunkt der Sachkundeprüfung; der Zeitpunkt der Bestellung.
+V. Über Personen, die von der Handwerkskammer als Sachverständige nach § 91 Absatz 1 Nummer 8 der Handwerksordnung öffentlich bestellt und vereidigt sind, sind folgende Daten zu verarbeiten, um sie insbesondere zum Zweck der Bekanntmachung und Vermittlung an Dritte zu nutzen:
 
-### Anlage E — Verhältnismäßigkeitsprüfung vor Erlass neuer Berufsreglementierungen
+a) Name, Geburtsname, Vorname, Geschlecht, Geburtsdatum, Wohnanschrift und elektronische Kontaktdaten – beispielsweise E-Mail-Adresse, Internetpräsenz, Telefaxnummer oder Festnetz- oder Mobilfunktelefonnummer;
+
+b) das Handwerk oder die Handwerke sowie das handwerksähnliche Gewerbe oder die handwerksähnlichen Gewerbe, für die eine öffentliche Bestellung und Vereidigung zum Sachverständigen besteht;
+
+c) die Stelle, die den Sachverständigen hinsichtlich seiner besonderen Sachkunde überprüft hat sowie Art, Ort und Zeitpunkt der Sachkundeprüfung;
+
+d) der Zeitpunkt der Bestellung.
+
+### Anlage E — Verhältnismäßigkeitsprüfung vor Erlass neuer Berufsreglementierungen (§ 106 Absatz 4 Satz 1)
+
+(Fundstelle: BGBl. 2024 I Nr. 12, S. 14 – 16)
+
+I. Begriffsbestimmungen
 
 Im Rahmen dieser Anlage bezeichnen die Begriffe
 
@@ -2295,21 +2710,149 @@ Im Rahmen dieser Anlage bezeichnen die Begriffe
 
 4. „vorbehaltene Tätigkeit“ eine Form der Reglementierung eines Berufs, bei der der Zugang zu einer beruflichen Tätigkeit oder einer Gruppe von beruflichen Tätigkeiten auf Grund von Rechts- oder Verwaltungsvorschriften unmittelbar oder mittelbar Angehörigen eines reglementierten Berufs vorbehalten wird, die eine bestimmte Berufsqualifikation besitzen, und zwar auch dann, wenn diese Tätigkeit mit anderen reglementierten Berufen geteilt wird.
 
+II. Zu prüfende Kriterien
+
 Eine Vorschrift im Sinne des § 106 Absatz 3 Satz 2
 
 1. darf weder eine direkte noch eine indirekte Diskriminierung auf Grund der Staatsangehörigkeit oder des Wohnsitzes darstellen;
 
-2. muss durch zwingende Ziele des Allgemeininteresses objektiv gerechtfertigt sein; während Gründe, die rein wirtschaftlicher oder verwaltungstechnischer Natur sind, hierbei ausscheiden, kommen insbesondere in Betracht a)die öffentliche Sicherheit und Ordnung,b)die öffentliche Gesundheit,c)die geordnete Rechtspflege,d)der Schutz der Verbraucher und der sonstigen Dienstleistungsempfänger,e)der Schutz der Arbeitnehmer,f)die Lauterkeit des Handelsverkehrs,g)die Betrugsbekämpfung,h)die Verhinderung von Steuerhinterziehung und Steuervermeidung einschließlich der wirksamen Steueraufsicht,i)der Schutz des geistigen Eigentums,j)der Umweltschutz,k)die Sozialpolitik einschließlich des finanziellen Gleichgewichts der sozialen Sicherungssysteme undl)die Kulturpolitik einschließlich des Schutzes des Kulturerbes; die öffentliche Sicherheit und Ordnung, die öffentliche Gesundheit, die geordnete Rechtspflege, der Schutz der Verbraucher und der sonstigen Dienstleistungsempfänger, der Schutz der Arbeitnehmer, die Lauterkeit des Handelsverkehrs, die Betrugsbekämpfung, die Verhinderung von Steuerhinterziehung und Steuervermeidung einschließlich der wirksamen Steueraufsicht, der Schutz des geistigen Eigentums, der Umweltschutz, die Sozialpolitik einschließlich des finanziellen Gleichgewichts der sozialen Sicherungssysteme und die Kulturpolitik einschließlich des Schutzes des Kulturerbes;
+2. muss durch zwingende Ziele des Allgemeininteresses objektiv gerechtfertigt sein; während Gründe, die rein wirtschaftlicher oder verwaltungstechnischer Natur sind, hierbei ausscheiden, kommen insbesondere in Betracht
 
-3. muss zur Erreichung des angestrebten Ziels des Allgemeininteresses geeignet sein und darf nicht über das zur Erreichung dieses Ziels erforderliche Maß hinausgehen; hierbei sind zu berücksichtigen a)die Eigenarten der mit dem angestrebten Ziel verbundenen Risiken, insbesondere der Risiken für Verbraucher und sonstige Dienstleistungsempfänger, für Berufsangehörige und für Dritte;b)die Eignung bereits bestehender spezifischer oder allgemeiner Regelungen, etwa solcher auf dem Gebiet der Produktsicherheit oder des Verbraucherschutzes, das angestrebte Ziel zu erreichen;c)die Eignung der Vorschrift, das angestrebte Ziel angemessen, kohärent und systematisch zu erreichen, wobei insbesondere zu beachten ist, wie solchen Risiken entgegengewirkt werden soll, die bei vergleichbaren Tätigkeiten in ähnlicher Weise identifiziert wurden;d)die Auswirkungen auf den freien Personen- und Dienstleistungsverkehr innerhalb der Europäischen Union, den anderen Vertragsstaaten des Europäischen Wirtschaftsraums und der Schweiz;e)die Auswirkungen auf die Wahlmöglichkeiten der Verbraucher;f)die Auswirkungen auf die Qualität der bereitgestellten Dienstleistungen;g)die Möglichkeit, das angestrebte Ziel mit milderen Mitteln zu erreichen; hierbei ist in dem Fall, in dem die Vorschrift nur durch den Verbraucherschutz gerechtfertigt ist und sich die identifizierten Risiken auf das Verhältnis zwischen den Berufsangehörigen und den Verbrauchern beschränken und sich deshalb nicht negativ auf Dritte auswirken, insbesondere zu prüfen, ob mildere Mittel in Betracht kommen, als eine Tätigkeit einem reglementierten Beruf vorzubehalten;h)die positiven oder negativen Auswirkungen der Vorschrift, wenn sie mit anderen Vorschriften kombiniert wird, die den Zugang zu reglementierten Berufen oder deren Ausübung beschränken; hierbei ist insbesondere zu prüfen, wie die Vorschrift in der Kombination mit anderen Anforderungen zur Erreichung desselben im Allgemeininteresse liegenden Ziels beiträgt und ob sie hierfür notwendig ist; dies gilt insbesondere für folgende Anforderungen: aa)Tätigkeitsvorbehalte, geschützte Berufsbezeichnungen und sonstige Formen der Reglementierung im Sinne des Artikels 3 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG;bb)Verpflichtungen zur kontinuierlichen beruflichen Weiterbildung;cc)Vorgaben zur Berufsorganisation, zu Standesregeln und zur Aufsicht;dd)Pflichtmitgliedschaften in einer Berufsorganisation sowie Registrierungs- und Genehmigungsregelungen, und zwar insbesondere dann, wenn diese den Besitz einer bestimmten Berufsqualifikation implizieren;ee)quantitative Beschränkungen, insbesondere Anforderungen, die die Zahl der Zulassungen zur Ausübung eines Berufs begrenzen oder eine Mindest- oder Höchstzahl derjenigen Arbeitnehmer, Geschäftsführer oder Vertreter festsetzen, die bestimmte Berufsqualifikationen besitzen müssen oder dürfen;ff)Anforderungen an bestimmte Rechtsformen, an Beteiligungsstrukturen oder an die Geschäftsleitung eines Unternehmens, soweit diese Anforderungen unmittelbar mit der Ausübung des reglementierten Berufs zusammenhängen;gg)geografische Beschränkungen, einschließlich solcher Bestimmungen, die den Beruf in einigen Teilen der Bundesrepublik Deutschland in anderer Weise reglementieren als in anderen Teilen;hh)Anforderungen, die die gemeinschaftliche oder partnerschaftliche Ausübung eines reglementierten Berufs beschränken;ii)Unvereinbarkeitsregeln;jj)Anforderungen an den Versicherungsschutz oder andere Mittel des persönlichen oder kollektiven Schutzes in Bezug auf die Berufshaftpflicht;kk)Anforderungen an Sprachkenntnisse, die für die Ausübung des Berufs erforderlich sind;ll)Festlegungen zu Mindest- oder Höchstpreisen;mm)Anforderungen an die Werbung;i)die folgenden Kriterien, sofern sie für die Art oder den Inhalt der neuen oder geänderten Vorschrift relevant sind: aa)der Zusammenhang zwischen dem Umfang der von einem reglementierten Beruf erfassten oder ihm vorbehaltenen Tätigkeiten und der erforderlichen Berufsqualifikation;bb)der Zusammenhang zwischen der Komplexität der betroffenen Aufgaben und der Notwendigkeit einer bestimmten Berufsqualifikation der sie wahrnehmenden Personen, insbesondere in Bezug auf das Niveau, die Eigenart und die Dauer der erforderlichen Ausbildung oder Erfahrung;cc)die Möglichkeit, die berufliche Qualifikation auf alternativen Wegen zu erlangen;dd)die Eignung der einem bestimmten Beruf vorbehaltenen Tätigkeiten, mit anderen Berufen geteilt zu werden;ee)der Grad an Autonomie bei der Ausübung eines reglementierten Berufs und die Auswirkungen von Organisations- und Überwachungsmodalitäten auf die Erreichung des angestrebten Ziels, insbesondere wenn die mit dem Beruf zusammenhängenden Tätigkeiten unter der Kontrolle und Verantwortung einer ordnungsgemäß qualifizierten Fachkraft stehen;ff)die wissenschaftlichen und technologischen Entwicklungen, die die Informationsasymmetrie zwischen Berufsangehörigen und Verbrauchern verringern oder verstärken können; die Eigenarten der mit dem angestrebten Ziel verbundenen Risiken, insbesondere der Risiken für Verbraucher und sonstige Dienstleistungsempfänger, für Berufsangehörige und für Dritte; die Eignung bereits bestehender spezifischer oder allgemeiner Regelungen, etwa solcher auf dem Gebiet der Produktsicherheit oder des Verbraucherschutzes, das angestrebte Ziel zu erreichen; die Eignung der Vorschrift, das angestrebte Ziel angemessen, kohärent und systematisch zu erreichen, wobei insbesondere zu beachten ist, wie solchen Risiken entgegengewirkt werden soll, die bei vergleichbaren Tätigkeiten in ähnlicher Weise identifiziert wurden; die Auswirkungen auf den freien Personen- und Dienstleistungsverkehr innerhalb der Europäischen Union, den anderen Vertragsstaaten des Europäischen Wirtschaftsraums und der Schweiz; die Auswirkungen auf die Wahlmöglichkeiten der Verbraucher; die Auswirkungen auf die Qualität der bereitgestellten Dienstleistungen; die Möglichkeit, das angestrebte Ziel mit milderen Mitteln zu erreichen; hierbei ist in dem Fall, in dem die Vorschrift nur durch den Verbraucherschutz gerechtfertigt ist und sich die identifizierten Risiken auf das Verhältnis zwischen den Berufsangehörigen und den Verbrauchern beschränken und sich deshalb nicht negativ auf Dritte auswirken, insbesondere zu prüfen, ob mildere Mittel in Betracht kommen, als eine Tätigkeit einem reglementierten Beruf vorzubehalten; die positiven oder negativen Auswirkungen der Vorschrift, wenn sie mit anderen Vorschriften kombiniert wird, die den Zugang zu reglementierten Berufen oder deren Ausübung beschränken; hierbei ist insbesondere zu prüfen, wie die Vorschrift in der Kombination mit anderen Anforderungen zur Erreichung desselben im Allgemeininteresse liegenden Ziels beiträgt und ob sie hierfür notwendig ist; dies gilt insbesondere für folgende Anforderungen: aa)Tätigkeitsvorbehalte, geschützte Berufsbezeichnungen und sonstige Formen der Reglementierung im Sinne des Artikels 3 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG;bb)Verpflichtungen zur kontinuierlichen beruflichen Weiterbildung;cc)Vorgaben zur Berufsorganisation, zu Standesregeln und zur Aufsicht;dd)Pflichtmitgliedschaften in einer Berufsorganisation sowie Registrierungs- und Genehmigungsregelungen, und zwar insbesondere dann, wenn diese den Besitz einer bestimmten Berufsqualifikation implizieren;ee)quantitative Beschränkungen, insbesondere Anforderungen, die die Zahl der Zulassungen zur Ausübung eines Berufs begrenzen oder eine Mindest- oder Höchstzahl derjenigen Arbeitnehmer, Geschäftsführer oder Vertreter festsetzen, die bestimmte Berufsqualifikationen besitzen müssen oder dürfen;ff)Anforderungen an bestimmte Rechtsformen, an Beteiligungsstrukturen oder an die Geschäftsleitung eines Unternehmens, soweit diese Anforderungen unmittelbar mit der Ausübung des reglementierten Berufs zusammenhängen;gg)geografische Beschränkungen, einschließlich solcher Bestimmungen, die den Beruf in einigen Teilen der Bundesrepublik Deutschland in anderer Weise reglementieren als in anderen Teilen;hh)Anforderungen, die die gemeinschaftliche oder partnerschaftliche Ausübung eines reglementierten Berufs beschränken;ii)Unvereinbarkeitsregeln;jj)Anforderungen an den Versicherungsschutz oder andere Mittel des persönlichen oder kollektiven Schutzes in Bezug auf die Berufshaftpflicht;kk)Anforderungen an Sprachkenntnisse, die für die Ausübung des Berufs erforderlich sind;ll)Festlegungen zu Mindest- oder Höchstpreisen;mm)Anforderungen an die Werbung; Tätigkeitsvorbehalte, geschützte Berufsbezeichnungen und sonstige Formen der Reglementierung im Sinne des Artikels 3 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG; Verpflichtungen zur kontinuierlichen beruflichen Weiterbildung; Vorgaben zur Berufsorganisation, zu Standesregeln und zur Aufsicht; Pflichtmitgliedschaften in einer Berufsorganisation sowie Registrierungs- und Genehmigungsregelungen, und zwar insbesondere dann, wenn diese den Besitz einer bestimmten Berufsqualifikation implizieren; quantitative Beschränkungen, insbesondere Anforderungen, die die Zahl der Zulassungen zur Ausübung eines Berufs begrenzen oder eine Mindest- oder Höchstzahl derjenigen Arbeitnehmer, Geschäftsführer oder Vertreter festsetzen, die bestimmte Berufsqualifikationen besitzen müssen oder dürfen; Anforderungen an bestimmte Rechtsformen, an Beteiligungsstrukturen oder an die Geschäftsleitung eines Unternehmens, soweit diese Anforderungen unmittelbar mit der Ausübung des reglementierten Berufs zusammenhängen; geografische Beschränkungen, einschließlich solcher Bestimmungen, die den Beruf in einigen Teilen der Bundesrepublik Deutschland in anderer Weise reglementieren als in anderen Teilen; Anforderungen, die die gemeinschaftliche oder partnerschaftliche Ausübung eines reglementierten Berufs beschränken; Unvereinbarkeitsregeln; Anforderungen an den Versicherungsschutz oder andere Mittel des persönlichen oder kollektiven Schutzes in Bezug auf die Berufshaftpflicht; Anforderungen an Sprachkenntnisse, die für die Ausübung des Berufs erforderlich sind; Festlegungen zu Mindest- oder Höchstpreisen; Anforderungen an die Werbung; die folgenden Kriterien, sofern sie für die Art oder den Inhalt der neuen oder geänderten Vorschrift relevant sind: aa)der Zusammenhang zwischen dem Umfang der von einem reglementierten Beruf erfassten oder ihm vorbehaltenen Tätigkeiten und der erforderlichen Berufsqualifikation;bb)der Zusammenhang zwischen der Komplexität der betroffenen Aufgaben und der Notwendigkeit einer bestimmten Berufsqualifikation der sie wahrnehmenden Personen, insbesondere in Bezug auf das Niveau, die Eigenart und die Dauer der erforderlichen Ausbildung oder Erfahrung;cc)die Möglichkeit, die berufliche Qualifikation auf alternativen Wegen zu erlangen;dd)die Eignung der einem bestimmten Beruf vorbehaltenen Tätigkeiten, mit anderen Berufen geteilt zu werden;ee)der Grad an Autonomie bei der Ausübung eines reglementierten Berufs und die Auswirkungen von Organisations- und Überwachungsmodalitäten auf die Erreichung des angestrebten Ziels, insbesondere wenn die mit dem Beruf zusammenhängenden Tätigkeiten unter der Kontrolle und Verantwortung einer ordnungsgemäß qualifizierten Fachkraft stehen;ff)die wissenschaftlichen und technologischen Entwicklungen, die die Informationsasymmetrie zwischen Berufsangehörigen und Verbrauchern verringern oder verstärken können; der Zusammenhang zwischen dem Umfang der von einem reglementierten Beruf erfassten oder ihm vorbehaltenen Tätigkeiten und der erforderlichen Berufsqualifikation; der Zusammenhang zwischen der Komplexität der betroffenen Aufgaben und der Notwendigkeit einer bestimmten Berufsqualifikation der sie wahrnehmenden Personen, insbesondere in Bezug auf das Niveau, die Eigenart und die Dauer der erforderlichen Ausbildung oder Erfahrung; die Möglichkeit, die berufliche Qualifikation auf alternativen Wegen zu erlangen; die Eignung der einem bestimmten Beruf vorbehaltenen Tätigkeiten, mit anderen Berufen geteilt zu werden; der Grad an Autonomie bei der Ausübung eines reglementierten Berufs und die Auswirkungen von Organisations- und Überwachungsmodalitäten auf die Erreichung des angestrebten Ziels, insbesondere wenn die mit dem Beruf zusammenhängenden Tätigkeiten unter der Kontrolle und Verantwortung einer ordnungsgemäß qualifizierten Fachkraft stehen; die wissenschaftlichen und technologischen Entwicklungen, die die Informationsasymmetrie zwischen Berufsangehörigen und Verbrauchern verringern oder verstärken können;
+a) die öffentliche Sicherheit und Ordnung,
 
-4. muss, soweit sie spezifische Anforderungen im Zusammenhang mit der vorübergehenden oder gelegentlichen Erbringung von Dienstleistungen gemäß Titel II der Richtlinie 2005/36/EG enthält, insbesondere auch im Hinblick auf diese Anforderungen verhältnismäßig sein, es sei denn, dass es sich um Maßnahmen handelt, durch die die Einhaltung geltender Arbeits- und Beschäftigungsbedingungen gewährleistet werden soll und die im Einklang mit dem Recht der Europäischen Union angewendet werden; die Verhältnismäßigkeitsprüfung umfasst vor allem a)automatische vorübergehende Eintragungen oder Pro-forma-Mitgliedschaften bei einer Berufsorganisation im Sinne des Artikels 6 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG;b)vorherige Meldungen im Sinne des Artikels 7 Absatz 1 der Richtlinie 2005/36/EG, erforderliche Dokumente im Sinne des Artikels 7 Absatz 2 der Richtlinie 2005/36/EG und sonstige gleichwertige Anforderungen;c)Gebühren und Entgelte, die vom Dienstleistungserbringer für Verwaltungsverfahren im Zusammenhang mit dem Zugang zu einem reglementierten Beruf oder dessen Ausübung gefordert werden; automatische vorübergehende Eintragungen oder Pro-forma-Mitgliedschaften bei einer Berufsorganisation im Sinne des Artikels 6 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG; vorherige Meldungen im Sinne des Artikels 7 Absatz 1 der Richtlinie 2005/36/EG, erforderliche Dokumente im Sinne des Artikels 7 Absatz 2 der Richtlinie 2005/36/EG und sonstige gleichwertige Anforderungen; Gebühren und Entgelte, die vom Dienstleistungserbringer für Verwaltungsverfahren im Zusammenhang mit dem Zugang zu einem reglementierten Beruf oder dessen Ausübung gefordert werden;
+b) die öffentliche Gesundheit,
+
+c) die geordnete Rechtspflege,
+
+d) der Schutz der Verbraucher und der sonstigen Dienstleistungsempfänger,
+
+e) der Schutz der Arbeitnehmer,
+
+f) die Lauterkeit des Handelsverkehrs,
+
+g) die Betrugsbekämpfung,
+
+h) die Verhinderung von Steuerhinterziehung und Steuervermeidung einschließlich der wirksamen Steueraufsicht,
+
+i) der Schutz des geistigen Eigentums,
+
+j) der Umweltschutz,
+
+k) die Sozialpolitik einschließlich des finanziellen Gleichgewichts der sozialen Sicherungssysteme und
+
+l) die Kulturpolitik einschließlich des Schutzes des Kulturerbes;
+
+3. muss zur Erreichung des angestrebten Ziels des Allgemeininteresses geeignet sein und darf nicht über das zur Erreichung dieses Ziels erforderliche Maß hinausgehen; hierbei sind zu berücksichtigen
+
+a) die Eigenarten der mit dem angestrebten Ziel verbundenen Risiken, insbesondere der Risiken für Verbraucher und sonstige Dienstleistungsempfänger, für Berufsangehörige und für Dritte;
+
+b) die Eignung bereits bestehender spezifischer oder allgemeiner Regelungen, etwa solcher auf dem Gebiet der Produktsicherheit oder des Verbraucherschutzes, das angestrebte Ziel zu erreichen;
+
+c) die Eignung der Vorschrift, das angestrebte Ziel angemessen, kohärent und systematisch zu erreichen, wobei insbesondere zu beachten ist, wie solchen Risiken entgegengewirkt werden soll, die bei vergleichbaren Tätigkeiten in ähnlicher Weise identifiziert wurden;
+
+d) die Auswirkungen auf den freien Personen- und Dienstleistungsverkehr innerhalb der Europäischen Union, den anderen Vertragsstaaten des Europäischen Wirtschaftsraums und der Schweiz;
+
+e) die Auswirkungen auf die Wahlmöglichkeiten der Verbraucher;
+
+f) die Auswirkungen auf die Qualität der bereitgestellten Dienstleistungen;
+
+g) die Möglichkeit, das angestrebte Ziel mit milderen Mitteln zu erreichen; hierbei ist in dem Fall, in dem die Vorschrift nur durch den Verbraucherschutz gerechtfertigt ist und sich die identifizierten Risiken auf das Verhältnis zwischen den Berufsangehörigen und den Verbrauchern beschränken und sich deshalb nicht negativ auf Dritte auswirken, insbesondere zu prüfen, ob mildere Mittel in Betracht kommen, als eine Tätigkeit einem reglementierten Beruf vorzubehalten;
+
+h) die positiven oder negativen Auswirkungen der Vorschrift, wenn sie mit anderen Vorschriften kombiniert wird, die den Zugang zu reglementierten Berufen oder deren Ausübung beschränken; hierbei ist insbesondere zu prüfen, wie die Vorschrift in der Kombination mit anderen Anforderungen zur Erreichung desselben im Allgemeininteresse liegenden Ziels beiträgt und ob sie hierfür notwendig ist; dies gilt insbesondere für folgende Anforderungen:
+
+aa) Tätigkeitsvorbehalte, geschützte Berufsbezeichnungen und sonstige Formen der Reglementierung im Sinne des Artikels 3 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG;
+
+bb) Verpflichtungen zur kontinuierlichen beruflichen Weiterbildung;
+
+cc) Vorgaben zur Berufsorganisation, zu Standesregeln und zur Aufsicht;
+
+dd) Pflichtmitgliedschaften in einer Berufsorganisation sowie Registrierungs- und Genehmigungsregelungen, und zwar insbesondere dann, wenn diese den Besitz einer bestimmten Berufsqualifikation implizieren;
+
+ee) quantitative Beschränkungen, insbesondere Anforderungen, die die Zahl der Zulassungen zur Ausübung eines Berufs begrenzen oder eine Mindest- oder Höchstzahl derjenigen Arbeitnehmer, Geschäftsführer oder Vertreter festsetzen, die bestimmte Berufsqualifikationen besitzen müssen oder dürfen;
+
+ff) Anforderungen an bestimmte Rechtsformen, an Beteiligungsstrukturen oder an die Geschäftsleitung eines Unternehmens, soweit diese Anforderungen unmittelbar mit der Ausübung des reglementierten Berufs zusammenhängen;
+
+gg) geografische Beschränkungen, einschließlich solcher Bestimmungen, die den Beruf in einigen Teilen der Bundesrepublik Deutschland in anderer Weise reglementieren als in anderen Teilen;
+
+hh) Anforderungen, die die gemeinschaftliche oder partnerschaftliche Ausübung eines reglementierten Berufs beschränken;
+
+ii) Unvereinbarkeitsregeln;
+
+jj) Anforderungen an den Versicherungsschutz oder andere Mittel des persönlichen oder kollektiven Schutzes in Bezug auf die Berufshaftpflicht;
+
+kk) Anforderungen an Sprachkenntnisse, die für die Ausübung des Berufs erforderlich sind;
+
+ll) Festlegungen zu Mindest- oder Höchstpreisen;
+
+mm) Anforderungen an die Werbung;
+
+i) die folgenden Kriterien, sofern sie für die Art oder den Inhalt der neuen oder geänderten Vorschrift relevant sind:
+
+aa) der Zusammenhang zwischen dem Umfang der von einem reglementierten Beruf erfassten oder ihm vorbehaltenen Tätigkeiten und der erforderlichen Berufsqualifikation;
+
+bb) der Zusammenhang zwischen der Komplexität der betroffenen Aufgaben und der Notwendigkeit einer bestimmten Berufsqualifikation der sie wahrnehmenden Personen, insbesondere in Bezug auf das Niveau, die Eigenart und die Dauer der erforderlichen Ausbildung oder Erfahrung;
+
+cc) die Möglichkeit, die berufliche Qualifikation auf alternativen Wegen zu erlangen;
+
+dd) die Eignung der einem bestimmten Beruf vorbehaltenen Tätigkeiten, mit anderen Berufen geteilt zu werden;
+
+ee) der Grad an Autonomie bei der Ausübung eines reglementierten Berufs und die Auswirkungen von Organisations- und Überwachungsmodalitäten auf die Erreichung des angestrebten Ziels, insbesondere wenn die mit dem Beruf zusammenhängenden Tätigkeiten unter der Kontrolle und Verantwortung einer ordnungsgemäß qualifizierten Fachkraft stehen;
+
+ff) die wissenschaftlichen und technologischen Entwicklungen, die die Informationsasymmetrie zwischen Berufsangehörigen und Verbrauchern verringern oder verstärken können;
+
+4. muss, soweit sie spezifische Anforderungen im Zusammenhang mit der vorübergehenden oder gelegentlichen Erbringung von Dienstleistungen gemäß Titel II der Richtlinie 2005/36/EG enthält, insbesondere auch im Hinblick auf diese Anforderungen verhältnismäßig sein, es sei denn, dass es sich um Maßnahmen handelt, durch die die Einhaltung geltender Arbeits- und Beschäftigungsbedingungen gewährleistet werden soll und die im Einklang mit dem Recht der Europäischen Union angewendet werden; die Verhältnismäßigkeitsprüfung umfasst vor allem
+
+a) automatische vorübergehende Eintragungen oder Pro-forma-Mitgliedschaften bei einer Berufsorganisation im Sinne des Artikels 6 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG;
+
+b) vorherige Meldungen im Sinne des Artikels 7 Absatz 1 der Richtlinie 2005/36/EG, erforderliche Dokumente im Sinne des Artikels 7 Absatz 2 der Richtlinie 2005/36/EG und sonstige gleichwertige Anforderungen;
+
+c) Gebühren und Entgelte, die vom Dienstleistungserbringer für Verwaltungsverfahren im Zusammenhang mit dem Zugang zu einem reglementierten Beruf oder dessen Ausübung gefordert werden;
 
 5. muss, soweit sie die Reglementierung eines Berufs des Gesundheitswesens betrifft und Auswirkungen auf die Patientensicherheit hat, insbesondere das Ziel der Sicherstellung eines hohen Gesundheitsschutzniveaus berücksichtigen.
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel V Sachgebiet B Abschnitt III
+### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel V Sachgebiet B Abschnitt III (BGBl. II 1990, 889, 998)
 
-1. Handwerksordnung in der Fassung der Bekanntmachung vom 28. Dezember 1965 (BGBl. 1966 I S. 1), zuletzt geändert durch Artikel 43 des Gesetzes vom 28. Juni 1990 (BGBl. I S. 1221), sowie die nach § 7 Abs. 2, §§ 25, 27a Abs. 1, § 40 und § 46 Abs. 3 Satz 3 der Handwerksordnung erlassenen Rechtsverordnungen mit folgenden Maßgaben:a)Eine am Tage des Wirksamwerdens des Beitritts in dem in Artikel 3 des Vertrages genannten Gebiet bestehende Berechtigung,aa)ein Handwerk als stehendes Gewerbe selbständig zu betreiben,bb)zum Einstellen oder zur Ausbildung von Lehrlingen in Handwerksbetrieben odercc)zur Führung des Meistertitelsbleibt bestehen.b)Einkaufs- und Liefergenossenschaften und Arbeitsgemeinschaften der Produktionsgenossenschaften des Handwerks bleiben Mitglied der Handwerkskammer, soweit sie Mitglied der Handwerkskammer sind.c)Gewerbetreibende, die am Tage des Wirksamwerdens des Beitritts in dem in Artikel 3 des Vertrages genannten Gebiet berechtigt sind, ein Handwerk als stehendes Gewerbe selbständig zu betreiben, werden auf Antrag oder von Amts wegen mit dem Handwerk der Anlage A der Handwerksordnung in die Handwerksrolle eingetragen, das dem bisherigen Handwerk zugeordnet werden kann. Führen solche Gewerbetreibende rechtmäßig den Titel Meister des Handwerks, sind sie berechtigt, den Meistertitel des Handwerks der Anlage A der Handwerksordnung zu führen.d)Gewerbetreibende, die am Tage des Wirksamwerdens des Beitritts in dem in Artikel 3 des Vertrages genannten Gebiet selbständig ein stehendes Gewerbe betreiben, das dort nicht als Handwerk eingestuft, jedoch in der Anlage A der Handwerksordnung als Handwerk aufgeführt ist, werden auf Antrag oder von Amts wegen mit diesem Handwerk in die Handwerksrolle eingetragen.e)Buchstabe c) Satz 1 findet auf Gewerbetreibende, die ein handwerksähnliches Gewerbe betreiben, entsprechende Anwendung.f)Die am Tage des Wirksamwerdens des Beitritts in dem in Artikel 3 des Vertrages genannten Gebiet bestehenden Organisationen des Handwerks sind bis 31. Dezember 1991 den Bestimmungen der Handwerksordnung entsprechend anzupassen; bis dahin gelten sie als Organisationen im Sinne der Handwerksordnung. Dasselbe gilt für die bestehenden Facharbeiter- und Meisterprüfungskommissionen; bis zum 31. Dezember 1991 gelten sie als Prüfungsausschüsse im Sinne der Handwerksordnung. Die Handwerkskammern haben unverzüglich, spätestens jedoch bis zum 31. Dezember 1991, die Voraussetzungen für die Beteiligung der Gesellen entsprechend den Bestimmungen der Handwerksordnung zu schaffen.g)Am Tage des Wirksamwerdens des Beitritts bestehende Lehrverhältnisse werden nach den bisherigen Vorschriften zu Ende geführt, es sei denn, die Parteien des Lehrvertrages vereinbaren die Fortsetzung der Berufsausbildung in einem Handwerk der Anlage A der Handwerksordnung.h)Lehrlinge, die ihre Berufsausbildung nach bisherigem Recht durchlaufen, werden nach den bisherigen Rechtsvorschriften geprüft, soweit nicht der Bundesminister für Wirtschaft im Einvernehmen mit dem Bundesminister für Bildung und Wissenschaft durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, Übergangsvorschriften für Verfahren und Zuständigkeit erläßt.i)Die am Tage des Wirksamwerdens des Beitritts laufenden Prüfungsverfahren werden nach den bisherigen Vorschriften zu Ende geführt.k)Die Handwerkskammern können bis zum 1. Dezember 1995 Ausnahmen von den nach § 25 der Handwerksordnung erlassenen Rechtsverordnungen zulassen, wenn die gesetzten Anforderungen noch nicht erfüllt werden können. Die Ausnahmen sind zu befristen. Der Bundesminister für Wirtschaft kann im Einvernehmen mit dem Bundesminister für Bildung und Wissenschaft durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, die Befugnis nach Satz 1 einschränken oder aufheben.l)Die Rechtsverordnungen nach § 27a Abs. 1 und § 40 der Handwerksordnung bedürfen der gesonderten Inkraftsetzung durch den Bundesminister für Wirtschaft im Einvernehmen mit dem Bundesminister für Bildung und Wissenschaft durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf.m)Der Bundesminister für Wirtschaft bestimmt durch Rechtsverordnung nach § 46 Abs. 3 der Handwerksordnung, welche Prüfungen an Ausbildungseinrichtungen der Nationalen Volksarmee nach Maßgabe des § 3 Abs. 2 der Verordnung über die Anerkennung von Prüfungen bei der Eintragung in die Handwerksrolle und bei der Ablegung der Meisterprüfung im Handwerk vom 2. November 1982 (BGBl. I S. 1475) als Voraussetzung für die Befreiung von Teil II der Meisterprüfung im Handwerk anerkannt werden.n)Der Bundesminister für Wirtschaft kann durch Rechtsverordnung nach § 7 Abs. 2 der Handwerksordnung bestimmen, welche Prüfungen von Meistern der volkseigenen Industrie, die bis zum 31. Dezember 1991 abgelegt worden sind, mit welcher Maßgabe als ausreichende Voraussetzung für die Eintragung in die Handwerksrolle anerkannt werden.o)Prüfungszeugnisse nach der Systematik der Ausbildungsberufe sowie der Systematik der Facharbeiterberufe in Handwerksberufen aus dem in Artikel 3 des Vertrages genannten Gebiet stehen Gesellenprüfungszeugnisse nach § 31 Abs. 2 der Handwerksordnung gleich. Eine am Tage des Wirksamwerdens des Beitritts in dem in Artikel 3 des Vertrages genannten Gebiet bestehende Berechtigung,aa)ein Handwerk als stehendes Gewerbe selbständig zu betreiben,bb)zum Einstellen oder zur Ausbildung von Lehrlingen in Handwerksbetrieben odercc)zur Führung des Meistertitels ein Handwerk als stehendes Gewerbe selbständig zu betreiben, zum Einstellen oder zur Ausbildung von Lehrlingen in Handwerksbetrieben oder zur Führung des Meistertitels bleibt bestehen. Einkaufs- und Liefergenossenschaften und Arbeitsgemeinschaften der Produktionsgenossenschaften des Handwerks bleiben Mitglied der Handwerkskammer, soweit sie Mitglied der Handwerkskammer sind. Gewerbetreibende, die am Tage des Wirksamwerdens des Beitritts in dem in Artikel 3 des Vertrages genannten Gebiet berechtigt sind, ein Handwerk als stehendes Gewerbe selbständig zu betreiben, werden auf Antrag oder von Amts wegen mit dem Handwerk der Anlage A der Handwerksordnung in die Handwerksrolle eingetragen, das dem bisherigen Handwerk zugeordnet werden kann. Führen solche Gewerbetreibende rechtmäßig den Titel Meister des Handwerks, sind sie berechtigt, den Meistertitel des Handwerks der Anlage A der Handwerksordnung zu führen. Gewerbetreibende, die am Tage des Wirksamwerdens des Beitritts in dem in Artikel 3 des Vertrages genannten Gebiet selbständig ein stehendes Gewerbe betreiben, das dort nicht als Handwerk eingestuft, jedoch in der Anlage A der Handwerksordnung als Handwerk aufgeführt ist, werden auf Antrag oder von Amts wegen mit diesem Handwerk in die Handwerksrolle eingetragen. Buchstabe c) Satz 1 findet auf Gewerbetreibende, die ein handwerksähnliches Gewerbe betreiben, entsprechende Anwendung. Die am Tage des Wirksamwerdens des Beitritts in dem in Artikel 3 des Vertrages genannten Gebiet bestehenden Organisationen des Handwerks sind bis 31. Dezember 1991 den Bestimmungen der Handwerksordnung entsprechend anzupassen; bis dahin gelten sie als Organisationen im Sinne der Handwerksordnung. Dasselbe gilt für die bestehenden Facharbeiter- und Meisterprüfungskommissionen; bis zum 31. Dezember 1991 gelten sie als Prüfungsausschüsse im Sinne der Handwerksordnung. Die Handwerkskammern haben unverzüglich, spätestens jedoch bis zum 31. Dezember 1991, die Voraussetzungen für die Beteiligung der Gesellen entsprechend den Bestimmungen der Handwerksordnung zu schaffen. Am Tage des Wirksamwerdens des Beitritts bestehende Lehrverhältnisse werden nach den bisherigen Vorschriften zu Ende geführt, es sei denn, die Parteien des Lehrvertrages vereinbaren die Fortsetzung der Berufsausbildung in einem Handwerk der Anlage A der Handwerksordnung. Lehrlinge, die ihre Berufsausbildung nach bisherigem Recht durchlaufen, werden nach den bisherigen Rechtsvorschriften geprüft, soweit nicht der Bundesminister für Wirtschaft im Einvernehmen mit dem Bundesminister für Bildung und Wissenschaft durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, Übergangsvorschriften für Verfahren und Zuständigkeit erläßt. Die am Tage des Wirksamwerdens des Beitritts laufenden Prüfungsverfahren werden nach den bisherigen Vorschriften zu Ende geführt. Die Handwerkskammern können bis zum 1. Dezember 1995 Ausnahmen von den nach § 25 der Handwerksordnung erlassenen Rechtsverordnungen zulassen, wenn die gesetzten Anforderungen noch nicht erfüllt werden können. Die Ausnahmen sind zu befristen. Der Bundesminister für Wirtschaft kann im Einvernehmen mit dem Bundesminister für Bildung und Wissenschaft durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, die Befugnis nach Satz 1 einschränken oder aufheben. Die Rechtsverordnungen nach § 27a Abs. 1 und § 40 der Handwerksordnung bedürfen der gesonderten Inkraftsetzung durch den Bundesminister für Wirtschaft im Einvernehmen mit dem Bundesminister für Bildung und Wissenschaft durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf. Der Bundesminister für Wirtschaft bestimmt durch Rechtsverordnung nach § 46 Abs. 3 der Handwerksordnung, welche Prüfungen an Ausbildungseinrichtungen der Nationalen Volksarmee nach Maßgabe des § 3 Abs. 2 der Verordnung über die Anerkennung von Prüfungen bei der Eintragung in die Handwerksrolle und bei der Ablegung der Meisterprüfung im Handwerk vom 2. November 1982 (BGBl. I S. 1475) als Voraussetzung für die Befreiung von Teil II der Meisterprüfung im Handwerk anerkannt werden. Der Bundesminister für Wirtschaft kann durch Rechtsverordnung nach § 7 Abs. 2 der Handwerksordnung bestimmen, welche Prüfungen von Meistern der volkseigenen Industrie, die bis zum 31. Dezember 1991 abgelegt worden sind, mit welcher Maßgabe als ausreichende Voraussetzung für die Eintragung in die Handwerksrolle anerkannt werden. Prüfungszeugnisse nach der Systematik der Ausbildungsberufe sowie der Systematik der Facharbeiterberufe in Handwerksberufen aus dem in Artikel 3 des Vertrages genannten Gebiet stehen Gesellenprüfungszeugnisse nach § 31 Abs. 2 der Handwerksordnung gleich.
+Bundesrecht tritt in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft:
+
+1. Handwerksordnung in der Fassung der Bekanntmachung vom 28. Dezember 1965 (BGBl. 1966 I S. 1), zuletzt geändert durch Artikel 43 des Gesetzes vom 28. Juni 1990 (BGBl. I S. 1221), sowie die nach § 7 Abs. 2, §§ 25, 27a Abs. 1, § 40 und § 46 Abs. 3 Satz 3 der Handwerksordnung erlassenen Rechtsverordnungen
+
+mit folgenden Maßgaben:
+
+a) Eine am Tage des Wirksamwerdens des Beitritts in dem in Artikel 3 des Vertrages genannten Gebiet bestehende Berechtigung,
+
+aa) ein Handwerk als stehendes Gewerbe selbständig zu betreiben,
+
+bb) zum Einstellen oder zur Ausbildung von Lehrlingen in Handwerksbetrieben oder
+
+cc) zur Führung des Meistertitels
+
+bleibt bestehen.
+
+b) Einkaufs- und Liefergenossenschaften und Arbeitsgemeinschaften der Produktionsgenossenschaften des Handwerks bleiben Mitglied der Handwerkskammer, soweit sie Mitglied der Handwerkskammer sind.
+
+c) Gewerbetreibende, die am Tage des Wirksamwerdens des Beitritts in dem in Artikel 3 des Vertrages genannten Gebiet berechtigt sind, ein Handwerk als stehendes Gewerbe selbständig zu betreiben, werden auf Antrag oder von Amts wegen mit dem Handwerk der Anlage A der Handwerksordnung in die Handwerksrolle eingetragen, das dem bisherigen Handwerk zugeordnet werden kann. Führen solche Gewerbetreibende rechtmäßig den Titel Meister des Handwerks, sind sie berechtigt, den Meistertitel des Handwerks der Anlage A der Handwerksordnung zu führen.
+
+d) Gewerbetreibende, die am Tage des Wirksamwerdens des Beitritts in dem in Artikel 3 des Vertrages genannten Gebiet selbständig ein stehendes Gewerbe betreiben, das dort nicht als Handwerk eingestuft, jedoch in der Anlage A der Handwerksordnung als Handwerk aufgeführt ist, werden auf Antrag oder von Amts wegen mit diesem Handwerk in die Handwerksrolle eingetragen.
+
+e) Buchstabe c) Satz 1 findet auf Gewerbetreibende, die ein handwerksähnliches Gewerbe betreiben, entsprechende Anwendung.
+
+f) Die am Tage des Wirksamwerdens des Beitritts in dem in Artikel 3 des Vertrages genannten Gebiet bestehenden Organisationen des Handwerks sind bis 31. Dezember 1991 den Bestimmungen der Handwerksordnung entsprechend anzupassen; bis dahin gelten sie als Organisationen im Sinne der Handwerksordnung. Dasselbe gilt für die bestehenden Facharbeiter- und Meisterprüfungskommissionen; bis zum 31. Dezember 1991 gelten sie als Prüfungsausschüsse im Sinne der Handwerksordnung. Die Handwerkskammern haben unverzüglich, spätestens jedoch bis zum 31. Dezember 1991, die Voraussetzungen für die Beteiligung der Gesellen entsprechend den Bestimmungen der Handwerksordnung zu schaffen.
+
+g) Am Tage des Wirksamwerdens des Beitritts bestehende Lehrverhältnisse werden nach den bisherigen Vorschriften zu Ende geführt, es sei denn, die Parteien des Lehrvertrages vereinbaren die Fortsetzung der Berufsausbildung in einem Handwerk der Anlage A der Handwerksordnung.
+
+h) Lehrlinge, die ihre Berufsausbildung nach bisherigem Recht durchlaufen, werden nach den bisherigen Rechtsvorschriften geprüft, soweit nicht der Bundesminister für Wirtschaft im Einvernehmen mit dem Bundesminister für Bildung und Wissenschaft durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, Übergangsvorschriften für Verfahren und Zuständigkeit erläßt.
+
+i) Die am Tage des Wirksamwerdens des Beitritts laufenden Prüfungsverfahren werden nach den bisherigen Vorschriften zu Ende geführt.
+
+k) Die Handwerkskammern können bis zum 1. Dezember 1995 Ausnahmen von den nach § 25 der Handwerksordnung erlassenen Rechtsverordnungen zulassen, wenn die gesetzten Anforderungen noch nicht erfüllt werden können. Die Ausnahmen sind zu befristen. Der Bundesminister für Wirtschaft kann im Einvernehmen mit dem Bundesminister für Bildung und Wissenschaft durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, die Befugnis nach Satz 1 einschränken oder aufheben.
+
+l) Die Rechtsverordnungen nach § 27a Abs. 1 und § 40 der Handwerksordnung bedürfen der gesonderten Inkraftsetzung durch den Bundesminister für Wirtschaft im Einvernehmen mit dem Bundesminister für Bildung und Wissenschaft durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf.
+
+m) Der Bundesminister für Wirtschaft bestimmt durch Rechtsverordnung nach § 46 Abs. 3 der Handwerksordnung, welche Prüfungen an Ausbildungseinrichtungen der Nationalen Volksarmee nach Maßgabe des § 3 Abs. 2 der Verordnung über die Anerkennung von Prüfungen bei der Eintragung in die Handwerksrolle und bei der Ablegung der Meisterprüfung im Handwerk vom 2. November 1982 (BGBl. I S. 1475) als Voraussetzung für die Befreiung von Teil II der Meisterprüfung im Handwerk anerkannt werden.
+
+n) Der Bundesminister für Wirtschaft kann durch Rechtsverordnung nach § 7 Abs. 2 der Handwerksordnung bestimmen, welche Prüfungen von Meistern der volkseigenen Industrie, die bis zum 31. Dezember 1991 abgelegt worden sind, mit welcher Maßgabe als ausreichende Voraussetzung für die Eintragung in die Handwerksrolle anerkannt werden.
+
+o) Prüfungszeugnisse nach der Systematik der Ausbildungsberufe sowie der Systematik der Facharbeiterberufe in Handwerksberufen aus dem in Artikel 3 des Vertrages genannten Gebiet stehen Gesellenprüfungszeugnisse nach § 31 Abs. 2 der Handwerksordnung gleich.
 
 2. bis 4. ...
 

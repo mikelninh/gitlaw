@@ -26,7 +26,13 @@
 
 1. die in § 1 Abs. 1 des Mitbestimmungsgesetzes, die in § 1 des Montan-Mitbestimmungsgesetzes und die in den §§ 1 und 3 Abs. 1 des Montan-Mitbestimmungsergänzungsgesetzes bezeichneten Unternehmen;
 
-2. Unternehmen, die unmittelbar und überwiegenda)politischen, koalitionspolitischen, konfessionellen, karitativen, erzieherischen, wissenschaftlichen oder künstlerischen Bestimmungen oderb)Zwecken der Berichterstattung oder Meinungsäußerung, auf die Artikel 5 Abs. 1 Satz 2 des Grundgesetzes anzuwenden ist, politischen, koalitionspolitischen, konfessionellen, karitativen, erzieherischen, wissenschaftlichen oder künstlerischen Bestimmungen oder Zwecken der Berichterstattung oder Meinungsäußerung, auf die Artikel 5 Abs. 1 Satz 2 des Grundgesetzes anzuwenden ist,
+2. Unternehmen, die unmittelbar und überwiegend
+
+a) politischen, koalitionspolitischen, konfessionellen, karitativen, erzieherischen, wissenschaftlichen oder künstlerischen Bestimmungen oder
+
+b) Zwecken der Berichterstattung oder Meinungsäußerung, auf die Artikel 5 Abs. 1 Satz 2 des Grundgesetzes anzuwenden ist,
+
+dienen. Dieses Gesetz ist nicht anzuwenden auf Religionsgemeinschaften und ihre karitativen und erzieherischen Einrichtungen unbeschadet deren Rechtsform.
 
 (3) Die Vorschriften des Genossenschaftsgesetzes über die Zusammensetzung des Aufsichtsrats sowie über die Wahl und die Abberufung von Aufsichtsratsmitgliedern gelten insoweit nicht, als sie den Vorschriften dieses Gesetzes widersprechen.
 
@@ -113,6 +119,8 @@ Aufsichtsratsmitglieder der Arbeitnehmer dürfen in der Ausübung ihrer Tätigke
 2. die Betriebsräte,
 
 3. das zur gesetzlichen Vertretung des Unternehmens befugte Organ.
+
+Die Anfechtung ist nur binnen einer Frist von zwei Wochen, vom Tag der Veröffentlichung im Bundesanzeiger an gerechnet, zulässig.
 
 ### § 12 — Abberufung von Aufsichtsratsmitgliedern der Arbeitnehmer
 

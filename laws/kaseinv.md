@@ -31,7 +31,15 @@
 
 2. bei Nährkaseinaten die Angabe der Art oder der Arten der aus den verwendeten Lebensmittelzusatzstoffen stammenden Kationen Natrium, Kalium, Calcium, Ammonium und Magnesium;
 
-3. wenn Kaseine und Kaseinate als Mischungen in Verkehr gebracht werden, a)die Bezeichnung „Mischung aus“, gefolgt von den Bezeichnungen der Kaseine und Kaseinate, aus denen die Mischung besteht, in absteigender Reihenfolge ihres Gewichtsanteils, undb)wenn die Mischung Nährkaseinate enthält, bezogen auf die Nährkaseinate aa)die Angabe nach Nummer 2 sowiebb)der Proteingehalt; die Bezeichnung „Mischung aus“, gefolgt von den Bezeichnungen der Kaseine und Kaseinate, aus denen die Mischung besteht, in absteigender Reihenfolge ihres Gewichtsanteils, und wenn die Mischung Nährkaseinate enthält, bezogen auf die Nährkaseinate aa)die Angabe nach Nummer 2 sowiebb)der Proteingehalt; die Angabe nach Nummer 2 sowie der Proteingehalt;
+3. wenn Kaseine und Kaseinate als Mischungen in Verkehr gebracht werden,
+
+a) die Bezeichnung „Mischung aus“, gefolgt von den Bezeichnungen der Kaseine und Kaseinate, aus denen die Mischung besteht, in absteigender Reihenfolge ihres Gewichtsanteils, und
+
+b) wenn die Mischung Nährkaseinate enthält, bezogen auf die Nährkaseinate
+
+aa) die Angabe nach Nummer 2 sowie
+
+bb) der Proteingehalt;
 
 4. die Nettofüllmenge in Kilogramm oder Gramm;
 

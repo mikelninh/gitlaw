@@ -32,7 +32,11 @@ Zweck dieses Gesetzes ist insbesondere,
 
 4. in der Flur oder im bebauten Gebiet gelegene kleinere Flächen, die mit einzelnen Baumgruppen, Baumreihen oder mit Hecken bestockt sind oder als Baumschulen verwendet werden, und
 
-5. mit Forstpflanzen bestockte Grundflächen a)auf Schienenwegen, auch auf solchen in Serviceeinrichtungen, sowieb)beidseits der Schienenwege in einer Breite von 6,80 Meter, gemessen von der Gleismitte des außen liegenden Gleises, oder, wenn die Schienenwege im Bereich von Böschungen oder Einschnitten liegen, bei denen die Böschungsschulter oder der Böschungsfuß weiter als 6,80 Meter von der Gleismitte aus liegt, in einer Breite von der Gleismitte bis zum Böschungsfuß oder zur Böschungsschulter. auf Schienenwegen, auch auf solchen in Serviceeinrichtungen, sowie beidseits der Schienenwege in einer Breite von 6,80 Meter, gemessen von der Gleismitte des außen liegenden Gleises, oder, wenn die Schienenwege im Bereich von Böschungen oder Einschnitten liegen, bei denen die Böschungsschulter oder der Böschungsfuß weiter als 6,80 Meter von der Gleismitte aus liegt, in einer Breite von der Gleismitte bis zum Böschungsfuß oder zur Böschungsschulter.
+5. mit Forstpflanzen bestockte Grundflächen
+
+a) auf Schienenwegen, auch auf solchen in Serviceeinrichtungen, sowie
+
+b) beidseits der Schienenwege in einer Breite von 6,80 Meter, gemessen von der Gleismitte des außen liegenden Gleises, oder, wenn die Schienenwege im Bereich von Böschungen oder Einschnitten liegen, bei denen die Böschungsschulter oder der Böschungsfuß weiter als 6,80 Meter von der Gleismitte aus liegt, in einer Breite von der Gleismitte bis zum Böschungsfuß oder zur Böschungsschulter.
 
 (3) Die Länder können andere Grundflächen dem Wald zurechnen und Weihnachtsbaum- und Schmuckreisigkulturen sowie zum Wohnbereich gehörende Parkanlagen vom Waldbegriff ausnehmen.
 
@@ -54,14 +58,11 @@ Waldbesitzer im Sinne dieses Gesetzes sind der Waldeigentümer und der Nutzungsb
 
 Die Vorschriften dieses Kapitels sind Rahmenvorschriften für die Landesgesetzgebung. Die Länder sollen innerhalb von zwei Jahren nach dem Inkrafttreten dieses Gesetzes den Bestimmungen dieses Kapitels entsprechende Vorschriften einschließlich geeigneter Entschädigungsregelungen erlassen oder bestehende Vorschriften anpassen.
 
-## Abschnitt I: Forstliche Rahmenplanung und
-Sicherung der Funktionen des Waldes bei Planungen und Maßnahmen
-von Trägern öffentlicher Vorhaben
+## Abschnitt I: Forstliche Rahmenplanung und Sicherung der Funktionen des Waldes bei Planungen und Maßnahmen von Trägern öffentlicher Vorhaben
 
 ### (XXXX) §§ 6 und 7 — (weggefallen)
 
-### § 8 — Sicherung der Funktionen des Waldes bei Planungen und Maßnahmen von
-Trägern öffentlicher Vorhaben
+### § 8 — Sicherung der Funktionen des Waldes bei Planungen und Maßnahmen von Trägern öffentlicher Vorhaben
 
 Die Träger öffentlicher Vorhaben haben bei Planungen und Maßnahmen, die eine Inanspruchnahme von Waldflächen vorsehen oder die in ihren Auswirkungen Waldflächen betreffen können,
 
@@ -69,8 +70,7 @@ Die Träger öffentlicher Vorhaben haben bei Planungen und Maßnahmen, die eine 
 
 2. die für die Forstwirtschaft zuständigen Behörden bereits bei der Vorbereitung der Planungen und Maßnahmen zu unterrichten und anzuhören, soweit nicht nach diesem Gesetz und sonstigen Vorschriften eine andere Form der Beteiligung vorgeschrieben ist.
 
-## Abschnitt II: Erhaltung und Bewirtschaftung
-des Waldes, Erstaufforstung
+## Abschnitt II: Erhaltung und Bewirtschaftung des Waldes, Erstaufforstung
 
 ### § 9 — Erhaltung des Waldes
 
@@ -102,11 +102,15 @@ des Waldes, Erstaufforstung
 
 2. zu ergänzen, soweit die natürliche Wiederbestockung unvollständig bleibt,
 
+falls nicht die Umwandlung in eine andere Nutzungsart genehmigt worden oder sonst zulässig ist.
+
 (2) Bei der Bewirtschaftung sollen
 
 1. die Funktion des Waldes als Archiv der Natur- und Kulturgeschichte sowie
 
 2. im Falle von Parkanlagen, Gartenanlagen und Friedhofsanlagen die denkmalpflegerischen Belange
+
+angemessen berücksichtigt werden.
 
 ### § 12 — Schutzwald
 
@@ -174,9 +178,23 @@ Die Forstbetriebsgemeinschaft muß mindestens eine der folgenden Maßnahmen zur 
 
 2. sie muß nach Größe, Lage und Zusammenhang aller angeschlossenen Grundstücke eine wesentliche Verbesserung der Bewirtschaftung ermöglichen;
 
-3. die Satzung oder der Gesellschaftsvertrag muß Bestimmungen enthalten übera)die Aufgabe; b)die Finanzierung der Aufgabe; c)das Recht und die Pflicht der Forstbetriebsgemeinschaft, über die Erfüllung der Aufgabe zu wachen; d)Ordnungsmittel oder Vertragsstrafen bei schuldhaftem Verstoß gegen wesentliche Mitgliedschaftspflichten; e)die Verpflichtung der Mitglieder, das zur Veräußerung bestimmte Holz ganz oder teilweise durch die Forstbetriebsgemeinschaft zum Verkauf anbieten zu lassen, sofern sie den Absatz des Holzes zur Aufgabe hat. die Aufgabe; die Finanzierung der Aufgabe; das Recht und die Pflicht der Forstbetriebsgemeinschaft, über die Erfüllung der Aufgabe zu wachen; Ordnungsmittel oder Vertragsstrafen bei schuldhaftem Verstoß gegen wesentliche Mitgliedschaftspflichten; die Verpflichtung der Mitglieder, das zur Veräußerung bestimmte Holz ganz oder teilweise durch die Forstbetriebsgemeinschaft zum Verkauf anbieten zu lassen, sofern sie den Absatz des Holzes zur Aufgabe hat.
+3. die Satzung oder der Gesellschaftsvertrag muß Bestimmungen enthalten über
 
-4. Wird die Rechtsform der Genossenschaft oder des rechtsfähigen Vereins mit wirtschaftlichem Geschäftsbetrieb gewählt, so muß die Satzung ferner bestimmen:a)die Voraussetzungen für Erwerb und Verlust der Mitgliedschaft, wobei die Mitgliedschaft frühestens zum Schluß des dritten vollen Geschäftsjahres gekündigt werden kann und die Kündigungsfrist mindestens ein Jahr betragen muß; b)die Organe, ihre Aufgaben und die Art der Beschlußfassung. Dabei muß bestimmt sein, daß Beschlüsse über Art und Umfang der durchzuführenden forstlichen Maßnahmen sowie über gemeinsame Verkaufsregeln, soweit nicht die Beschlußfassung darüber nach der Satzung dem Vorstand zusteht, durch die General- oder Mitgliederversammlung zu fassen sind und einer Mehrheit von zwei Dritteln der Stimmen bedürfen; die Voraussetzungen für Erwerb und Verlust der Mitgliedschaft, wobei die Mitgliedschaft frühestens zum Schluß des dritten vollen Geschäftsjahres gekündigt werden kann und die Kündigungsfrist mindestens ein Jahr betragen muß; die Organe, ihre Aufgaben und die Art der Beschlußfassung. Dabei muß bestimmt sein, daß Beschlüsse über Art und Umfang der durchzuführenden forstlichen Maßnahmen sowie über gemeinsame Verkaufsregeln, soweit nicht die Beschlußfassung darüber nach der Satzung dem Vorstand zusteht, durch die General- oder Mitgliederversammlung zu fassen sind und einer Mehrheit von zwei Dritteln der Stimmen bedürfen;
+a) die Aufgabe;
+
+b) die Finanzierung der Aufgabe;
+
+c) das Recht und die Pflicht der Forstbetriebsgemeinschaft, über die Erfüllung der Aufgabe zu wachen;
+
+d) Ordnungsmittel oder Vertragsstrafen bei schuldhaftem Verstoß gegen wesentliche Mitgliedschaftspflichten;
+
+e) die Verpflichtung der Mitglieder, das zur Veräußerung bestimmte Holz ganz oder teilweise durch die Forstbetriebsgemeinschaft zum Verkauf anbieten zu lassen, sofern sie den Absatz des Holzes zur Aufgabe hat.
+
+4. Wird die Rechtsform der Genossenschaft oder des rechtsfähigen Vereins mit wirtschaftlichem Geschäftsbetrieb gewählt, so muß die Satzung ferner bestimmen:
+
+a) die Voraussetzungen für Erwerb und Verlust der Mitgliedschaft, wobei die Mitgliedschaft frühestens zum Schluß des dritten vollen Geschäftsjahres gekündigt werden kann und die Kündigungsfrist mindestens ein Jahr betragen muß;
+
+b) die Organe, ihre Aufgaben und die Art der Beschlußfassung. Dabei muß bestimmt sein, daß Beschlüsse über Art und Umfang der durchzuführenden forstlichen Maßnahmen sowie über gemeinsame Verkaufsregeln, soweit nicht die Beschlußfassung darüber nach der Satzung dem Vorstand zusteht, durch die General- oder Mitgliederversammlung zu fassen sind und einer Mehrheit von zwei Dritteln der Stimmen bedürfen;
 
 5. wird die Rechtsform einer Kapitalgesellschaft gewählt, so muß gewährleistet sein, daß die Gesellschafter die Aufgabe mindestens drei volle Geschäftsjahre lang gemeinsam verfolgen;
 
@@ -284,8 +302,7 @@ Die Verbandsversammlung wählt den Vorstand und dessen Vorsitzenden. Sie beschli
 
 7. die ihr in der Satzung zugewiesenen Angelegenheiten.
 
-### § 28 — Vorsitz in der Verbandsversammlung, Einberufung und
-Stimmenverhältnis
+### § 28 — Vorsitz in der Verbandsversammlung, Einberufung und Stimmenverhältnis
 
 (1) Den Vorsitz in der Verbandsversammlung führt der Vorsitzende des Vorstands.
 
@@ -345,6 +362,8 @@ Der Forstbetriebsverband führt ein Verzeichnis der beteiligten Grundstücke, de
 
 ### § 37 — Begriff und Aufgabe
 
+(1) Forstwirtschaftliche Vereinigungen sind privatrechtliche Zusammenschlüsse von anerkannten Forstbetriebsgemeinschaften, Forstbetriebsverbänden oder nach Landesrecht gebildeten Waldwirtschaftsgenossenschaften oder ähnlichen Zusammenschlüssen einschließlich der Gemeinschaftsforsten zu dem ausschließlichen Zweck, auf die Anpassung der forstwirtschaftlichen Erzeugung und des Absatzes von Forsterzeugnissen an die Erfordernisse des Marktes hinzuwirken.
+
 (2) Forstwirtschaftliche Vereinigungen dürfen nur folgende Maßnahmen zur Aufgabe haben:
 
 1. Unterrichtung und Beratung der Mitglieder sowie Beteiligung an der forstlichen Rahmenplanung;
@@ -365,7 +384,11 @@ Der Forstbetriebsverband führt ein Verzeichnis der beteiligten Grundstücke, de
 
 2. sie muß geeignet sein, auf die Anpassung der forstwirtschaftlichen Erzeugung und des Absatzes von Forsterzeugnissen nachhaltig hinzuwirken;
 
-3. ihre Satzung oder ihr Gesellschaftsvertrag muß Bestimmungen enthalten übera)ihre Aufgabe; b)die Finanzierung der Aufgabe; ihre Aufgabe; die Finanzierung der Aufgabe;
+3. ihre Satzung oder ihr Gesellschaftsvertrag muß Bestimmungen enthalten über
+
+a) ihre Aufgabe;
+
+b) die Finanzierung der Aufgabe;
 
 4. sie muß einen wesentlichen Wettbewerb auf dem Holzmarkt bestehen lassen.
 
@@ -395,8 +418,7 @@ Der Forstbetriebsverband führt ein Verzeichnis der beteiligten Grundstücke, de
 
 (4) Als Vereinigungen forstwirtschaftlicher Erzeugerbetriebe sind Waldwirtschaftsgemeinschaften, Waldwirtschaftsgenossenschaften, Forstverbände, Eigentumsgenossenschaften und ähnliche Vereinigungen anzusehen, deren Wirkungskreis nicht wesentlich über das Gebiet einer Gemarkung oder einer Gemeinde hinausgeht und die zur gemeinschaftlichen Durchführung forstbetrieblicher Maßnahmen gebildet werden oder gebildet worden sind.
 
-## Viertes Kapitel: Förderung der Forstwirtschaft,
-Auskunftspflicht
+## Viertes Kapitel: Förderung der Forstwirtschaft, Auskunftspflicht
 
 ### § 41 — Förderung
 
@@ -434,6 +456,8 @@ Auskunftspflicht
 
 3. zu Wirkungszusammenhängen in Waldökosystemen
 
+erhoben werden können und dabei nähere Vorschriften über den Zeitpunkt, die anzuwendenden Verfahren und die zu ermittelnden Grunddaten erlassen. Im Falle einer Rechtsverordnung nach Satz 1 gilt Absatz 2 entsprechend.
+
 ### § 42 — Auskunftspflicht
 
 (1) Natürliche und juristische Personen und sonstige Personenvereinigungen haben den zuständigen Behörden auf Verlangen die Auskünfte zu erteilen, die zur Durchführung der den Behörden durch dieses Gesetz oder auf Grund dieses Gesetzes übertragenen Aufgaben erforderlich sind.
@@ -461,6 +485,8 @@ Das Bundesministerium für Ernährung und Landwirtschaft erläßt mit Zustimmung
 2. der Bundespolizei oder
 
 3. des zivilen Luftverkehrs
+
+dienen, sind die nach den §§ 6, 7 und 9 bis 13 dieses Gesetzes erlassenen Landesvorschriften nur anzuwenden, soweit dadurch die bestimmungsgemäße Nutzung nicht beeinträchtigt wird.
 
 (2) Soll bei Vorhaben, die den in Absatz 1 Nr. 1 und 2 genannten Zwecken dienen, Wald in eine andere Nutzungsart umgewandelt werden (§ 9), eine Fläche erstmals aufgeforstet (§ 10), Schutzwald (§ 12) oder Erholungswald (§ 13) für die in Absatz 1 Nr. 1 und 2 genannten Zwecke verwendet werden, so ist die höhere Forstbehörde zu hören. Ist es erforderlich, von der Stellungnahme dieser Behörde abzuweichen, so entscheidet hierüber das zuständige Bundesministerium im Einvernehmen mit den beteiligten Bundesministerien und im Benehmen mit der nach Landesrecht zuständigen obersten Landesbehörde. Findet ein Anhörungsverfahren nach § 1 Landbeschaffungsgesetz, § 1 Schutzbereichsgesetz oder § 30 Abs. 3 Luftverkehrsgesetz statt, so sind die forstlichen Erfordernisse in diesem Verfahren abschließend zu erörtern.
 

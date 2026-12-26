@@ -3,6 +3,7 @@
 **Abkürzung:** AlkStG
 **Ausfertigungsdatum:** 2013-06-21
 **Stand:** Zuletzt geändert durch Art. 5 G v. 24.10.2022 I 1838
+**Hinweis:** Mittelbare Änderung durch Art. 15 G v. 24.10.2022 I 1838 ist berücksichtigt
 
 ---
 
@@ -14,9 +15,15 @@
 
 (2) Alkoholerzeugnisse im Sinn dieses Gesetzes sind
 
-1. Alkohol: a)Waren der Positionen 2207 und 2208 der Kombinierten Nomenklatur mit einem Alkoholgehalt von über 1,2 Volumenprozent,b)Waren der Positionen 2204, 2205 und 2206 der Kombinierten Nomenklatur mit einem Alkoholgehalt von über 22 Volumenprozent; Waren der Positionen 2207 und 2208 der Kombinierten Nomenklatur mit einem Alkoholgehalt von über 1,2 Volumenprozent, Waren der Positionen 2204, 2205 und 2206 der Kombinierten Nomenklatur mit einem Alkoholgehalt von über 22 Volumenprozent;
+1. Alkohol:
 
-2. alkoholhaltige Waren: andere Waren als die des Kapitels 22 der Kombinierten Nomenklatur, die unter Verwendung von Alkohol hergestellt werden oder Alkohol enthalten und deren Alkoholgehalt bei flüssigen Waren höher als 1,2 Volumenprozent, bei nicht flüssigen Waren höher als 1 Masseprozent ist.
+a) Waren der Positionen 2207 und 2208 der Kombinierten Nomenklatur mit einem Alkoholgehalt von über 1,2 Volumenprozent,
+
+b) Waren der Positionen 2204, 2205 und 2206 der Kombinierten Nomenklatur mit einem Alkoholgehalt von über 22 Volumenprozent;
+
+2. alkoholhaltige Waren:
+
+andere Waren als die des Kapitels 22 der Kombinierten Nomenklatur, die unter Verwendung von Alkohol hergestellt werden oder Alkohol enthalten und deren Alkoholgehalt bei flüssigen Waren höher als 1,2 Volumenprozent, bei nicht flüssigen Waren höher als 1 Masseprozent ist.
 
 (3) Der Einordnung als Alkohol nach Absatz 2 Nummer 1 steht nicht entgegen, dass dieser feste Stoffe, auch zum Teil in der Flüssigkeit gelöst, enthält.
 
@@ -31,6 +38,8 @@
 1. in einer Abfindungsbrennerei (§ 9) oder von einem Stoffbesitzer (§ 11) innerhalb der zulässigen Jahreserzeugung gewonnen worden ist, auf 1 022 Euro je hl A,
 
 2. in einer Verschlussbrennerei mit einer Jahreserzeugung von bis zu 4 hl A gewonnen worden ist, zum Ausgleich der in einer Abfindungsbrennerei zulässigen steuerfreien Überausbeute, auf 730 Euro je hl A.
+
+Die Steuerermäßigungen sind auf den Erzeuger des Alkohols beschränkt und setzen voraus, dass die Brennerei rechtlich und wirtschaftlich unabhängig von einer anderen Brennerei und kein Lizenznehmer ist.
 
 (3) Der ermäßigte Steuersatz nach Absatz 2 Satz 1 Nummer 2 gilt auch für Alkohol, der von einer in einem anderen Mitgliedstaat ansässigen kleinen unabhängigen Brennerei mit einer Gesamtjahreserzeugung von bis zu 5 hl A stammt. Für die Inanspruchnahme des ermäßigten Steuersatzes nach Satz 1 ist die Vorlage einer amtlichen Bescheinigung des anderen Mitgliedstaats erforderlich, aus der die Gesamtjahreserzeugung der Kleinbrennerei hervorgeht und die bestätigt, dass die Voraussetzungen nach Absatz 2 Satz 2 erfüllt sind.
 
@@ -54,7 +63,21 @@ Im Sinn dieses Gesetzes ist oder sind
 
 2. Verfahren der Steueraussetzung: steuerliches Verfahren, das auf die Herstellung, die Bearbeitung, die Verarbeitung, die Lagerung in Steuerlagern sowie die Beförderung von Alkoholerzeugnissen unter Aussetzung der Alkoholsteuer anzuwenden ist;
 
-3. steuerrechtlich freier Verkehr: Verkehr, der Alkoholerzeugnisse erfasst, die a)sich in keinem der folgenden Verfahren befinden: aa)in dem Verfahren der Steueraussetzung nach Nummer 2,bb)in dem externen Versandverfahren nach Artikel 226 des Unionszollkodex,cc)in dem Verfahren der Lagerung nach Titel VII Kapitel 3 des Unionszollkodex,dd)in dem Verfahren der vorübergehenden Verwendung nach Artikel 250 des Unionszollkodex,ee)in dem Verfahren der aktiven Veredelung nach Artikel 256 des Unionszollkodex undb)nicht der zollamtlichen Überwachung nach Artikel 134 des Unionszollkodex oder dem Verfahren der Truppenverwendung nach dem Truppenzollgesetz vom 19. Mai 2009 (BGBl. I S. 1090), das durch Artikel 8 des Gesetzes vom 15. Juli 2009 (BGBl. I S. 1870) geändert worden ist, in der jeweils geltenden Fassung unterliegen; sich in keinem der folgenden Verfahren befinden: aa)in dem Verfahren der Steueraussetzung nach Nummer 2,bb)in dem externen Versandverfahren nach Artikel 226 des Unionszollkodex,cc)in dem Verfahren der Lagerung nach Titel VII Kapitel 3 des Unionszollkodex,dd)in dem Verfahren der vorübergehenden Verwendung nach Artikel 250 des Unionszollkodex,ee)in dem Verfahren der aktiven Veredelung nach Artikel 256 des Unionszollkodex und in dem Verfahren der Steueraussetzung nach Nummer 2, in dem externen Versandverfahren nach Artikel 226 des Unionszollkodex, in dem Verfahren der Lagerung nach Titel VII Kapitel 3 des Unionszollkodex, in dem Verfahren der vorübergehenden Verwendung nach Artikel 250 des Unionszollkodex, in dem Verfahren der aktiven Veredelung nach Artikel 256 des Unionszollkodex und nicht der zollamtlichen Überwachung nach Artikel 134 des Unionszollkodex oder dem Verfahren der Truppenverwendung nach dem Truppenzollgesetz vom 19. Mai 2009 (BGBl. I S. 1090), das durch Artikel 8 des Gesetzes vom 15. Juli 2009 (BGBl. I S. 1870) geändert worden ist, in der jeweils geltenden Fassung unterliegen;
+3. steuerrechtlich freier Verkehr: Verkehr, der Alkoholerzeugnisse erfasst, die
+
+a) sich in keinem der folgenden Verfahren befinden:
+
+aa) in dem Verfahren der Steueraussetzung nach Nummer 2,
+
+bb) in dem externen Versandverfahren nach Artikel 226 des Unionszollkodex,
+
+cc) in dem Verfahren der Lagerung nach Titel VII Kapitel 3 des Unionszollkodex,
+
+dd) in dem Verfahren der vorübergehenden Verwendung nach Artikel 250 des Unionszollkodex,
+
+ee) in dem Verfahren der aktiven Veredelung nach Artikel 256 des Unionszollkodex und
+
+b) nicht der zollamtlichen Überwachung nach Artikel 134 des Unionszollkodex oder dem Verfahren der Truppenverwendung nach dem Truppenzollgesetz vom 19. Mai 2009 (BGBl. I S. 1090), das durch Artikel 8 des Gesetzes vom 15. Juli 2009 (BGBl. I S. 1870) geändert worden ist, in der jeweils geltenden Fassung unterliegen;
 
 4. Verbrauchsteuergebiet der Europäischen Union: das Gebiet, in dem die Systemrichtlinie gilt;
 
@@ -110,7 +133,19 @@ Im Sinn dieses Gesetzes ist oder sind
 
 (5) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates
 
-1. Vorschriften zu den Absätzen 1 bis 4 zu erlassen und dabei insbesondere zur Sicherung des Steueraufkommens sowie zur Wahrung der Gleichmäßigkeit der Besteuerung a)das Erlaubnis- und Steuerlagerverfahren einschließlich der Sicherheitsleistung zu regeln und dabei insbesondere vorzusehen, in der Erlaubnis bestimmte Handlungen zuzulassen und die Handlungen näher zu umschreiben,b)eine Mindestumschlagsmenge und eine Mindestlagerdauer vorzusehen,c)bei Gefährdung der Steuerbelange Sicherheit bis zur Höhe des Steuerwerts des tatsächlichen Lagerbestands zu verlangen oder das Steuerlager unter amtlichen Verschluss zu nehmen,d)Richtwerte für Lagerungs- und Verarbeitungsverlust festzulegen, hierüber Erklärungen des Steuerlagerinhabers zu verlangen und anzuordnen, dass für den die Richtwerte überschreitenden Verlust widerleglich vermutet wird, dass bezüglich dieser Mengen eine Überführung in den steuerrechtlich freien Verkehr erfolgt ist,e)vorzusehen, in welcher Art und Weise der zur Gewinnung von Alkohol dienende Teil des Steuerlagers verschlusssicher einzurichten ist,f)festzulegen, dass Alkoholerzeugnisse als im Steuerlager hergestellt gelten, wenn diese in einem betriebswirtschaftlich nicht auf die Herstellung von Alkoholerzeugnissen abgestellten Verfahren anfallen (Zwangsanfall), und hierzu das Verfahren festzulegen, das Erlaubnis- und Steuerlagerverfahren einschließlich der Sicherheitsleistung zu regeln und dabei insbesondere vorzusehen, in der Erlaubnis bestimmte Handlungen zuzulassen und die Handlungen näher zu umschreiben, eine Mindestumschlagsmenge und eine Mindestlagerdauer vorzusehen, bei Gefährdung der Steuerbelange Sicherheit bis zur Höhe des Steuerwerts des tatsächlichen Lagerbestands zu verlangen oder das Steuerlager unter amtlichen Verschluss zu nehmen, Richtwerte für Lagerungs- und Verarbeitungsverlust festzulegen, hierüber Erklärungen des Steuerlagerinhabers zu verlangen und anzuordnen, dass für den die Richtwerte überschreitenden Verlust widerleglich vermutet wird, dass bezüglich dieser Mengen eine Überführung in den steuerrechtlich freien Verkehr erfolgt ist, vorzusehen, in welcher Art und Weise der zur Gewinnung von Alkohol dienende Teil des Steuerlagers verschlusssicher einzurichten ist, festzulegen, dass Alkoholerzeugnisse als im Steuerlager hergestellt gelten, wenn diese in einem betriebswirtschaftlich nicht auf die Herstellung von Alkoholerzeugnissen abgestellten Verfahren anfallen (Zwangsanfall), und hierzu das Verfahren festzulegen,
+1. Vorschriften zu den Absätzen 1 bis 4 zu erlassen und dabei insbesondere zur Sicherung des Steueraufkommens sowie zur Wahrung der Gleichmäßigkeit der Besteuerung
+
+a) das Erlaubnis- und Steuerlagerverfahren einschließlich der Sicherheitsleistung zu regeln und dabei insbesondere vorzusehen, in der Erlaubnis bestimmte Handlungen zuzulassen und die Handlungen näher zu umschreiben,
+
+b) eine Mindestumschlagsmenge und eine Mindestlagerdauer vorzusehen,
+
+c) bei Gefährdung der Steuerbelange Sicherheit bis zur Höhe des Steuerwerts des tatsächlichen Lagerbestands zu verlangen oder das Steuerlager unter amtlichen Verschluss zu nehmen,
+
+d) Richtwerte für Lagerungs- und Verarbeitungsverlust festzulegen, hierüber Erklärungen des Steuerlagerinhabers zu verlangen und anzuordnen, dass für den die Richtwerte überschreitenden Verlust widerleglich vermutet wird, dass bezüglich dieser Mengen eine Überführung in den steuerrechtlich freien Verkehr erfolgt ist,
+
+e) vorzusehen, in welcher Art und Weise der zur Gewinnung von Alkohol dienende Teil des Steuerlagers verschlusssicher einzurichten ist,
+
+f) festzulegen, dass Alkoholerzeugnisse als im Steuerlager hergestellt gelten, wenn diese in einem betriebswirtschaftlich nicht auf die Herstellung von Alkoholerzeugnissen abgestellten Verfahren anfallen (Zwangsanfall), und hierzu das Verfahren festzulegen,
 
 2. zur Erleichterung der Herstellung trinkfertiger Alkohole bei wirtschaftlichem Bedürfnis zuzulassen, dass Alkohol, ausgenommen der aus Traubenwein, der nachweislich in einer Abfindungsbrennerei erzeugt wurde, in ein Steuerlager aufgenommen werden kann, dessen Inhaber eine Verschlussbrennerei regelmäßig betreibt, und dass für diesen Alkohol eine um 1 Prozent gekürzte gleiche Alkoholmenge steuerfrei in den freien Verkehr überführt werden kann, sowie die notwendigen steuerlichen Sicherungsmaßnahmen anzuordnen.
 
@@ -121,6 +156,8 @@ Im Sinn dieses Gesetzes ist oder sind
 1. nicht nur gelegentlich oder
 
 2. im Einzelfall
+
+empfangen dürfen, wenn die Alkoholerzeugnisse aus einem Steuerlager in einem anderen Mitgliedstaat oder von einem Ort der Einfuhr in einem anderen Mitgliedstaat versandt wurden. Der Empfang durch Einrichtungen des öffentlichen Rechts steht dem Empfang zu gewerblichen Zwecken gleich.
 
 (2) Registrierte Empfänger bedürfen einer Erlaubnis. Sie wird auf Antrag unter Widerrufsvorbehalt Personen erteilt, gegen deren steuerliche Zuverlässigkeit keine Bedenken bestehen und die, soweit sie nach dem Handelsgesetzbuch oder der Abgabenordnung dazu verpflichtet sind, ordnungsmäßig kaufmännische Bücher führen und rechtzeitig Jahresabschlüsse aufstellen. In den Fällen des Absatzes 1 Satz 1 Nummer 1 ist die Erlaubnis davon abhängig, dass eine Sicherheit in Höhe der während eines Monats entstehenden Steuer geleistet wird. In den Fällen des Absatzes 1 Satz 1 Nummer 2 ist die Erlaubnis von einer Sicherheit in Höhe der im Einzelfall entstehenden Steuer abhängig und ist auf eine bestimmte Menge, einen einzigen Versender und einen bestimmten Zeitraum zu beschränken. Die Voraussetzungen der Sätze 2, 3 und 4 erster Halbsatz gelten nicht für die Erlaubnis, die einer Einrichtung des öffentlichen Rechts erteilt wird.
 
@@ -167,6 +204,8 @@ Im Sinn dieses Gesetzes ist oder sind
 5. im Fall des Absatzes 1 Nummer 5 nach den internationalen Übereinkommen für die internationalen Einrichtungen;
 
 6. im Fall des Absatzes 1 Nummer 6 im Zusammenhang mit der Gemeinsamen Sicherheits- und Verteidigungspolitik der Union
+
+und eine Freistellungsbescheinigung (Artikel 12 der Systemrichtlinie) vorliegen.
 
 (3) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates das Verfahren für den Empfang unter Steueraussetzung mit Freistellungsbescheinigung für Begünstigte nach Absatz 1 näher zu regeln und zur Verfahrensvereinfachung bei Beförderungen unter Steueraussetzung im Steuergebiet anstelle einer Freistellungsbescheinigung andere geeignete Dokumente zuzulassen.
 
@@ -220,7 +259,13 @@ Im Sinn dieses Gesetzes ist oder sind
 
 (5) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates, zur Sicherung des Steueraufkommens und zur Wahrung der Gleichmäßigkeit der Besteuerung, Vorschriften zu den Absätzen 1 bis 4 zu erlassen und dabei insbesondere
 
-1. im Einvernehmen mit dem Bundesministerium für Ernährung und Landwirtschaft a)näher zu bestimmen, in welchen Fällen ein landwirtschaftlicher Betrieb über ausreichend zulässige Rohstoffe verfügt,b)festzulegen, in welchen Fällen und unter welchen Voraussetzungen die Erlaubnis nicht erlischt, wenn die Mindestgröße nach Absatz 2 Satz 2 bis auf maximal ein Viertel unterschritten wird,c)für landwirtschaftliche Betriebe mit Sonderkulturen Obstbau eine von Absatz 2 Satz 2 abweichende Mindestgröße festzulegen, näher zu bestimmen, in welchen Fällen ein landwirtschaftlicher Betrieb über ausreichend zulässige Rohstoffe verfügt, festzulegen, in welchen Fällen und unter welchen Voraussetzungen die Erlaubnis nicht erlischt, wenn die Mindestgröße nach Absatz 2 Satz 2 bis auf maximal ein Viertel unterschritten wird, für landwirtschaftliche Betriebe mit Sonderkulturen Obstbau eine von Absatz 2 Satz 2 abweichende Mindestgröße festzulegen,
+1. im Einvernehmen mit dem Bundesministerium für Ernährung und Landwirtschaft
+
+a) näher zu bestimmen, in welchen Fällen ein landwirtschaftlicher Betrieb über ausreichend zulässige Rohstoffe verfügt,
+
+b) festzulegen, in welchen Fällen und unter welchen Voraussetzungen die Erlaubnis nicht erlischt, wenn die Mindestgröße nach Absatz 2 Satz 2 bis auf maximal ein Viertel unterschritten wird,
+
+c) für landwirtschaftliche Betriebe mit Sonderkulturen Obstbau eine von Absatz 2 Satz 2 abweichende Mindestgröße festzulegen,
 
 2. das Erlaubnisverfahren zu regeln,
 
@@ -237,6 +282,8 @@ Im Sinn dieses Gesetzes ist oder sind
 2. Alkohol aus ausschließlich aus den im Steuergebiet selbst gewonnenen Rohstoffen Obst, einschließlich Obstmost und Obsttrester, Beeren, Wein, einschließlich Weinhefe und Weintrester, Wurzeln, einschließlich deren Knollen, Topinambur oder den jeweiligen Rückständen davon in einer Abfindungsbrennerei gewinnen und
 
 3. den nach Nummer 2 gewonnenen Alkohol anschließend reinigen dürfen.
+
+Satz 1 gilt bis zu einer Jahreserzeugung von 0,5 hl A pro Kalenderjahr.
 
 (2) Die Gewinnung von Alkohol nach Absatz 1 ist pro Haushalt auf eine Person beschränkt. Steuerlagerinhaber, Abfindungsbrenner sowie die jeweils in ihrem Haushalt lebenden Personen sind von der Eigenschaft als Stoffbesitzer ausgeschlossen.
 
@@ -274,6 +321,8 @@ Im Sinn dieses Gesetzes ist oder sind
 
 2. Stoffbesitzer insgesamt 1,5 hl A
 
+gewinnen und reinigen. Dieser Alkohol gilt abweichend von § 9 Absatz 1 Satz 2 und § 11 Absatz 1 Satz 2 als innerhalb der jeweils zulässigen Jahreserzeugung gewonnen.
+
 (2) Ein Abschnitt umfasst drei Jahre. Der erste Abschnitt beginnt am 1. Januar 2018 und endet am 31. Dezember 2020. Die weiteren Abschnitte schließen sich entsprechend an.
 
 (3) Abfindungsbrenner und Stoffbesitzer, die im Abschnitt brennen wollen, haben dies dem Hauptzollamt rechtzeitig vorher anzuzeigen.
@@ -306,6 +355,8 @@ Im Sinn dieses Gesetzes ist oder sind
 
 3. zu Begünstigten (§ 8)
 
+im Steuergebiet.
+
 (2) Wenn Steuerbelange gefährdet erscheinen, hat der Steuerlagerinhaber als Versender oder der registrierte Versender Sicherheit für die Beförderung zu leisten. Das Hauptzollamt kann auf Antrag zulassen, dass die Sicherheit durch den Eigentümer, den Beförderer oder den Empfänger der Alkoholerzeugnisse geleistet wird.
 
 (3) Die Alkoholerzeugnisse sind unverzüglich
@@ -328,9 +379,25 @@ Im Sinn dieses Gesetzes ist oder sind
 
 (1) Alkoholerzeugnisse dürfen unter Steueraussetzung, auch über Drittländer oder Drittgebiete, befördert werden
 
-1. aus Steuerlagern im Steuergebiet oder von registrierten Versendern vom Ort der Einfuhr im Steuergebiet a)in Steuerlager,b)in Betriebe von registrierten Empfängern oderc)zu Begünstigten im Sinn des Artikels 11 Absatz 1 der Systemrichtliniein anderen Mitgliedstaaten; in Steuerlager, in Betriebe von registrierten Empfängern oder zu Begünstigten im Sinn des Artikels 11 Absatz 1 der Systemrichtlinie
+1. aus Steuerlagern im Steuergebiet oder von registrierten Versendern vom Ort der Einfuhr im Steuergebiet
 
-2. aus Steuerlagern in anderen Mitgliedstaaten oder von registrierten Versendern vom Ort der Einfuhr in anderen Mitgliedstaaten a)in Steuerlager,b)in Betriebe von registrierten Empfängern oderc)zu Begünstigten (§ 8)im Steuergebiet; in Steuerlager, in Betriebe von registrierten Empfängern oder zu Begünstigten (§ 8)
+a) in Steuerlager,
+
+b) in Betriebe von registrierten Empfängern oder
+
+c) zu Begünstigten im Sinn des Artikels 11 Absatz 1 der Systemrichtlinie
+
+in anderen Mitgliedstaaten;
+
+2. aus Steuerlagern in anderen Mitgliedstaaten oder von registrierten Versendern vom Ort der Einfuhr in anderen Mitgliedstaaten
+
+a) in Steuerlager,
+
+b) in Betriebe von registrierten Empfängern oder
+
+c) zu Begünstigten (§ 8)
+
+im Steuergebiet;
 
 3. durch das Steuergebiet.
 
@@ -368,6 +435,8 @@ Im Sinn dieses Gesetzes ist oder sind
 
 2. in das externe Versandverfahren nach Artikel 226 des Unionszollkodex überführt werden, sofern dies vorgesehen ist nach Artikel 189 Absatz 4 der Delegierten Verordnung (EU) 2015/2446 der Kommission vom 28. Juli 2015 zur Ergänzung der Verordnung (EU) Nr. 952/2013 des Europäischen Parlaments und des Rates mit Einzelheiten zur Präzisierung von Bestimmungen des Zollkodex der Union (ABl. L 343 vom 29.12.2015, S. 1; L 264 vom 30.9.2016, S. 44; L 192 vom 30.7.2018, S. 62), die zuletzt durch die Delegierte Verordnung (EU) 2020/877 (ABl. L 203 vom 26.6.2020, S. 1) geändert worden ist, in der jeweils geltenden Fassung.
 
+Satz 1 gilt auch, wenn Alkoholerzeugnisse über Drittländer oder Drittgebiete befördert werden.
+
 (2) Der Steuerlagerinhaber, der registrierte Versender oder der Empfänger, wenn dieser im Steuergebiet Besitz an den Alkoholerzeugnissen erlangt hat, hat die Alkoholerzeugnisse unverzüglich auszuführen.
 
 (3) In den Fällen des Absatzes 1 beginnt die Beförderung unter Steueraussetzung, wenn die Alkoholerzeugnisse das Steuerlager verlassen oder am Ort der Einfuhr in den zollrechtlich freien Verkehr überführt worden sind. Die Beförderung unter Steueraussetzung endet
@@ -393,6 +462,8 @@ Im Sinn dieses Gesetzes ist oder sind
 1. am Bestimmungsort eingetroffen sind und die Beförderung ordnungsgemäß beendet wurde oder
 
 2. auf Grund einer außerhalb des Steuergebiets eingetretenen Unregelmäßigkeit nicht am Bestimmungsort eingetroffen sind.
+
+Hatte die Person, die für die Beförderung Sicherheit geleistet hat (§ 15 Absatz 2 und § 16 Absatz 4), keine Kenntnis davon, dass die Alkoholerzeugnisse nicht an ihrem Bestimmungsort eingetroffen sind, und konnte sie auch keine Kenntnis davon haben, so hat sie innerhalb einer Frist von einem Monat ab Übermittlung dieser Information durch das Hauptzollamt die Möglichkeit, den Nachweis nach Satz 1 zu führen.
 
 (5) Wird in den Fällen der Absätze 3 und 4 vor Ablauf einer Frist von drei Jahren ab dem Tag, an dem die Beförderung begonnen hat, festgestellt, dass die Unregelmäßigkeit in einem anderen Mitgliedstaat eingetreten und die Steuer in diesem Mitgliedstaat nachweislich erhoben worden ist, wird die im Steuergebiet entrichtete Steuer auf Antrag erstattet.
 
@@ -422,11 +493,15 @@ Im Sinn dieses Gesetzes ist oder sind
 
 2. vollständig oder teilweise unwiederbringlich verloren gegangen sind.
 
+Dies gilt auch für die Fälle, in denen eine Zerstörung vorher angezeigt wurde. Alkoholerzeugnisse gelten dann als vollständig zerstört oder vollständig oder teilweise unwiederbringlich verloren gegangen, wenn sie nicht mehr als Alkoholerzeugnisse genutzt werden können. Die vollständige Zerstörung sowie der unwiederbringliche Gesamt- oder Teilverlust der Alkoholerzeugnisse sind hinreichend nachzuweisen. Eine Überführung in den steuerrechtlich freien Verkehr findet nicht statt, wenn die Alkoholerzeugnisse auf Grund ihrer Beschaffenheit während des Verfahrens der Steueraussetzung teilweise verloren gegangen sind.
+
 (4) In den Fällen des Absatzes 2 Nummer 5 entsteht die Steuer nicht, wenn der Versender innerhalb einer Frist von vier Monaten nach Beginn der Beförderung im Sinn des § 13 nachweist, dass die Alkoholerzeugnisse
 
 1. zu Personen befördert worden sind, die zum Empfang von Alkoholerzeugnissen unter Steueraussetzung berechtigt sind, oder
 
 2. ordnungsgemäß ausgeführt worden sind.
+
+Die Steuer entsteht auch dann nicht, wenn die Alkoholerzeugnisse das Steuergebiet auf Grund unvorhersehbarer Umstände nur kurzzeitig verlassen haben und im Anschluss daran wieder zu Personen im Sinn des Satzes 1 Nummer 1 im Steuergebiet befördert worden sind oder die Alkoholerzeugnisse zu einem anderen zugelassenen Ort befördert worden sind als zu Beginn der Beförderung vorgesehen. Die Unregelmäßigkeit darf nicht vorsätzlich oder leichtfertig durch den Steuerschuldner verursacht worden sein und die Steueraufsicht muss gewahrt gewesen sein. Abweichend von Satz 1 beginnt die Frist von vier Monaten für die Vorlage des Nachweises an dem Tag, an dem durch eine Steueraufsichtsmaßnahme oder Außenprüfung festgestellt wurde, dass eine Unregelmäßigkeit eingetreten ist.
 
 (5) Die Steuer entsteht auch, wenn Alkoholerzeugnisse außerhalb eines Verfahrens der Steueraussetzung zu gewerblichen Zwecken hergestellt werden und der hierfür verwendete Alkohol zuvor nicht oder nicht vollständig nach § 2 versteuert wurde. Die Steuer entsteht jedoch nicht, wenn die nicht versteuerte Alkoholmenge aus der Verwendung anderer Alkoholerzeugnisse stammt und 1 Prozent der Gesamtalkoholmenge nicht übersteigt. In den übrigen Fällen vermindert sich die Steuer um die nachgewiesene Alkoholsteuervorbelastung.
 
@@ -447,6 +522,8 @@ Im Sinn dieses Gesetzes ist oder sind
 6. des Absatzes 5: der Hersteller sowie jede an der Herstellung beteiligte Person;
 
 7. des Absatzes 6: die Person, die den Alkohol gewinnt.
+
+Werden Alkoholerzeugnisse aus einem Steuerlager an Personen abgegeben, die keine gültige Erlaubnis nach § 28 Absatz 1 haben, entsteht die Steuer nach Absatz 1. Steuerschuldner werden neben dem Steuerlagerinhaber mit Inbesitznahme der Alkoholerzeugnisse die Personen nach Satz 2.
 
 (8) Schulden mehrere Personen die Steuer, so sind diese gesamtschuldnerisch zur Erfüllung dieser Schuld verpflichtet.
 
@@ -488,6 +565,8 @@ Im Sinn dieses Gesetzes ist oder sind
 
 2. jede andere Person, die an einem unrechtmäßigen Eingang beteiligt ist.
 
+§ 18 Absatz 8 gilt entsprechend.
+
 (3) Für die Fälligkeit, den Zahlungsaufschub, das Erlöschen in anderen Fällen als denen des Absatzes 1 Satz 2 Nummer 3 sowie die Nacherhebung, den Erlass und die Erstattung in anderen Fällen als nach den Artikeln 119 und 120 des Unionszollkodex und das Steuerverfahren gelten die Zollvorschriften sinngemäß. Abweichend von Satz 1 bleiben die §§ 163 und 227 der Abgabenordnung unberührt.
 
 (4) Abweichend von den Absätzen 1 bis 3 sind für Alkoholerzeugnisse in der Truppenverwendung, die zweckwidrig verwendet werden, die Vorschriften des Truppenzollgesetzes anzuwenden.
@@ -524,6 +603,8 @@ Im Sinn dieses Gesetzes ist oder sind
 
 2. an eine Privatperson geliefert werden, sofern die Beförderung nicht unter § 23 oder § 25 fällt.
 
+Bei Lieferungen zu gewerblichen Zwecken dürfen Alkoholerzeugnisse nur von einem zertifizierten Versender zu einem zertifizierten Empfänger befördert werden. Davon unbeschadet können zertifizierte Empfänger außerhalb des Steuergebiets in Empfang genommene Alkoholerzeugnisse in das Steuergebiet verbringen oder verbringen lassen.
+
 (2) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates zur Sicherung des Steueraufkommens Vorschriften zu Absatz 1 zu erlassen.
 
 ### § 24a — Zertifizierte Empfänger
@@ -533,6 +614,12 @@ Im Sinn dieses Gesetzes ist oder sind
 1. nicht nur gelegentlich oder
 
 2. im Einzelfall
+
+empfangen dürfen. Satz 1 gilt auch für
+
+1. den Empfang von Alkoholerzeugnissen aus dem Steuergebiet, die über einen anderen Mitgliedstaat befördert wurden, oder
+
+2. den Empfang durch Einrichtungen des öffentlichen Rechts.
 
 (2) Wer Alkoholerzeugnisse als zertifizierter Empfänger empfangen will, bedarf einer Erlaubnis. Die Erlaubnis wird auf Antrag unter Widerrufsvorbehalt Personen erteilt,
 
@@ -570,11 +657,27 @@ Im Sinn dieses Gesetzes ist oder sind
 
 2. im Einzelfall
 
+liefern dürfen. Satz 1 gilt auch für
+
+1. Lieferungen über einen anderen Mitgliedstaat zu einem zertifizierten Empfänger im Steuergebiet oder
+
+2. Lieferungen durch Einrichtungen des öffentlichen Rechts.
+
 (2) Wer Alkoholerzeugnisse nach Absatz 1 Satz 1 liefern will, bedarf einer Erlaubnis. Die Erlaubnis wird auf Antrag unter Widerrufsvorbehalt Personen erteilt,
 
 1. gegen deren steuerliche Zuverlässigkeit keine Bedenken bestehen und
 
 2. die, soweit sie nach dem Handelsgesetzbuch oder der Abgabenordnung dazu verpflichtet sind, ordnungsmäßig kaufmännische Bücher führen und rechtzeitig Jahresabschlüsse aufstellen.
+
+In den Fällen des Absatzes 1 Satz 1 Nummer 2 ist die Erlaubnis zu beschränken auf
+
+1. eine bestimmte Menge,
+
+2. einen einzigen zertifizierten Empfänger und
+
+3. einen bestimmten Zeitraum.
+
+Die Sätze 2 und 3 gelten nicht für die Erlaubnis, die einer Einrichtung des öffentlichen Rechts erteilt wird. Unbeschadet des Absatzes 1 Satz 1 kann eine Erlaubnis nach Absatz 1 Satz 1 Nummer 2 auch Privatpersonen erteilt werden.
 
 (3) Die Erlaubnis ist zu widerrufen, wenn eine der in Absatz 2 Satz 2 genannten Voraussetzungen nicht mehr erfüllt ist.
 
@@ -609,6 +712,14 @@ Im Sinn dieses Gesetzes ist oder sind
 1. das Verfahren der Beförderung von Alkoholerzeugnissen des steuerrechtlich freien Verkehrs entsprechend den Artikeln 35 bis 42 der Systemrichtlinie und den dazu ergangenen Verordnungen sowie
 
 2. das Verfahren der Übermittlung des vereinfachten elektronischen Verwaltungsdokuments und den dazu erforderlichen Datenaustausch.
+
+Dabei kann das Bundesministerium der Finanzen
+
+1. das Verfahren nach Absatz 1 abweichend bestimmen;
+
+2. zur Sicherung des Steueraufkommens Vorschriften zu den Absätzen 1 bis 5 erlassen;
+
+3. durch Vereinbarungen mit anderen Mitgliedstaaten ein vom Regelverfahren abweichendes vereinfachtes Verfahren zulassen. Dabei können auch Ausnahmen von der verpflichtenden Verwendung eines vereinfachten elektronischen Verwaltungsdokuments vorgesehen werden.
 
 ### § 25 — Versandhandel
 
@@ -662,6 +773,8 @@ Im Sinn dieses Gesetzes ist oder sind
 
 4. wenn sich Alkoholerzeugnisse an Bord eines Wasser- oder Luftfahrzeugs, das zwischen dem Steuergebiet und einem anderen Mitgliedstaat verkehrt, befinden, aber nicht im Steuergebiet zum Verkauf stehen.
 
+Für Satz 1 Nummer 2 gilt § 18 Absatz 3 entsprechend.
+
 (3) Steuerschuldner ist oder sind in den Fällen
 
 1. des Absatzes 1 Nummer 1 und 2: der zertifizierte Empfänger;
@@ -673,6 +786,8 @@ Im Sinn dieses Gesetzes ist oder sind
 4. des Absatzes 1 Nummer 4 in Verbindung mit § 26 Absatz 1 Nummer 3: der Empfänger der Alkoholerzeugnisse;
 
 5. des Absatzes 1 Nummer 5: derjenige, der die Alkoholerzeugnisse in Besitz hält.
+
+§ 18 Absatz 8 gilt entsprechend.
 
 (4) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates Vorschriften zu den Absätzen 1 bis 3 zu erlassen.
 
@@ -702,7 +817,11 @@ Im Sinn dieses Gesetzes ist oder sind
 
 4. vergällt zu Heiz- oder Reinigungszwecken oder anderen Zwecken, die nicht der Herstellung von Waren dienen,
 
-5. unvergällt zur Herstellung von Aromen zur Aromatisierung von a)Getränken mit einem Alkoholgehalt von nicht mehr als 1,2 Volumenprozent,b)anderen Lebensmitteln, ausgenommen Alkohol und andere alkoholhaltige Getränke, Getränken mit einem Alkoholgehalt von nicht mehr als 1,2 Volumenprozent, anderen Lebensmitteln, ausgenommen Alkohol und andere alkoholhaltige Getränke,
+5. unvergällt zur Herstellung von Aromen zur Aromatisierung von
+
+a) Getränken mit einem Alkoholgehalt von nicht mehr als 1,2 Volumenprozent,
+
+b) anderen Lebensmitteln, ausgenommen Alkohol und andere alkoholhaltige Getränke,
 
 6. unvergällt zur Herstellung von Pralinen mit einem Alkoholgehalt von nicht mehr als 8,5 Litern Alkohol je 100 Kilogramm oder anderen Lebensmitteln, ausgenommen Alkohol und alkoholhaltige Getränke, mit einem Alkoholgehalt von nicht mehr als 5 Litern Alkohol je 100 Kilogramm oder
 
@@ -724,7 +843,15 @@ Im Sinn dieses Gesetzes ist oder sind
 
 (3) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates
 
-1. zur Sicherung des Steueraufkommens und zur Wahrung der Gleichmäßigkeit der Besteuerung a)Vorschriften zu den Absätzen 1 und 2 zu erlassen,b)die Vergällungsmittel und die Art und Weise der Vergällung zu bestimmen und dabei zuzulassen, dass bei der Herstellung von Waren, die keinen Alkohol mehr enthalten, ausnahmsweise von der Vergällung abgesehen werden kann, soweit Steuerbelange nicht gefährdet sind,c)anzuordnen, dass Alkohol zur Herstellung von Arzneimitteln zum äußerlichen Gebrauch und zur Herstellung von Essig zu vergällen ist oder dass besondere Überwachungsmaßnahmen getroffen werden,d)anzuordnen, dass Vergällungsmittel von den Betrieben auf ihre Kosten bereitzuhalten sind und dass davon und von dem vergällten Alkohol unentgeltlich Proben entnommen werden dürfen; Vorschriften zu den Absätzen 1 und 2 zu erlassen, die Vergällungsmittel und die Art und Weise der Vergällung zu bestimmen und dabei zuzulassen, dass bei der Herstellung von Waren, die keinen Alkohol mehr enthalten, ausnahmsweise von der Vergällung abgesehen werden kann, soweit Steuerbelange nicht gefährdet sind, anzuordnen, dass Alkohol zur Herstellung von Arzneimitteln zum äußerlichen Gebrauch und zur Herstellung von Essig zu vergällen ist oder dass besondere Überwachungsmaßnahmen getroffen werden, anzuordnen, dass Vergällungsmittel von den Betrieben auf ihre Kosten bereitzuhalten sind und dass davon und von dem vergällten Alkohol unentgeltlich Proben entnommen werden dürfen;
+1. zur Sicherung des Steueraufkommens und zur Wahrung der Gleichmäßigkeit der Besteuerung
+
+a) Vorschriften zu den Absätzen 1 und 2 zu erlassen,
+
+b) die Vergällungsmittel und die Art und Weise der Vergällung zu bestimmen und dabei zuzulassen, dass bei der Herstellung von Waren, die keinen Alkohol mehr enthalten, ausnahmsweise von der Vergällung abgesehen werden kann, soweit Steuerbelange nicht gefährdet sind,
+
+c) anzuordnen, dass Alkohol zur Herstellung von Arzneimitteln zum äußerlichen Gebrauch und zur Herstellung von Essig zu vergällen ist oder dass besondere Überwachungsmaßnahmen getroffen werden,
+
+d) anzuordnen, dass Vergällungsmittel von den Betrieben auf ihre Kosten bereitzuhalten sind und dass davon und von dem vergällten Alkohol unentgeltlich Proben entnommen werden dürfen;
 
 2. zur Sicherung des Steueraufkommens und zur Verhinderung von Missbräuchen anzuordnen, dass die Steuerfreiheit für solche Arzneimittel versagt wird, die nach ihrer Aufmachung und Beschaffenheit zu Trinkzwecken geeignet sind;
 
@@ -742,9 +869,21 @@ Im Sinn dieses Gesetzes ist oder sind
 
 (4) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates
 
-1. zur Sicherung des Steueraufkommens und zur Wahrung der Gleichmäßigkeit der Besteuerung a)das Erlaubnis-, das Verwendungs- und das Steueranmeldungsverfahren zu regeln,b)für Betriebe, die Alkohol zu Trinkzwecken verwenden und zugleich Ausschank und Kleinhandel betreiben, eine besondere Überwachung vorzuschreiben,c)für Betriebe, die Alkohol unvergällt zur steuerfreien Verwendung beziehen oder einsetzen, die Leistung einer Sicherheit zu verlangen,d)zu bestimmen, dass Personen, die steuerbegünstigte alkoholhaltige Aromen oder Lebensmittel zu nicht begünstigten Zwecken gewerblich verwenden oder abgeben, entsprechend Absatz 3 besteuert werden; das Erlaubnis-, das Verwendungs- und das Steueranmeldungsverfahren zu regeln, für Betriebe, die Alkohol zu Trinkzwecken verwenden und zugleich Ausschank und Kleinhandel betreiben, eine besondere Überwachung vorzuschreiben, für Betriebe, die Alkohol unvergällt zur steuerfreien Verwendung beziehen oder einsetzen, die Leistung einer Sicherheit zu verlangen, zu bestimmen, dass Personen, die steuerbegünstigte alkoholhaltige Aromen oder Lebensmittel zu nicht begünstigten Zwecken gewerblich verwenden oder abgeben, entsprechend Absatz 3 besteuert werden;
+1. zur Sicherung des Steueraufkommens und zur Wahrung der Gleichmäßigkeit der Besteuerung
 
-2. zur Verwaltungs- und Verfahrensvereinfachung a)Mindestmengen für die Verwendung von Alkoholerzeugnissen vorzuschreiben,b)die steuerbefreite Verwendung unter Verzicht auf Einzelerlaubnisse allgemein zuzulassen. Mindestmengen für die Verwendung von Alkoholerzeugnissen vorzuschreiben, die steuerbefreite Verwendung unter Verzicht auf Einzelerlaubnisse allgemein zuzulassen.
+a) das Erlaubnis-, das Verwendungs- und das Steueranmeldungsverfahren zu regeln,
+
+b) für Betriebe, die Alkohol zu Trinkzwecken verwenden und zugleich Ausschank und Kleinhandel betreiben, eine besondere Überwachung vorzuschreiben,
+
+c) für Betriebe, die Alkohol unvergällt zur steuerfreien Verwendung beziehen oder einsetzen, die Leistung einer Sicherheit zu verlangen,
+
+d) zu bestimmen, dass Personen, die steuerbegünstigte alkoholhaltige Aromen oder Lebensmittel zu nicht begünstigten Zwecken gewerblich verwenden oder abgeben, entsprechend Absatz 3 besteuert werden;
+
+2. zur Verwaltungs- und Verfahrensvereinfachung
+
+a) Mindestmengen für die Verwendung von Alkoholerzeugnissen vorzuschreiben,
+
+b) die steuerbefreite Verwendung unter Verzicht auf Einzelerlaubnisse allgemein zuzulassen.
 
 ### § 29 — Steuerentlastung im Steuergebiet
 
@@ -756,6 +895,8 @@ Im Sinn dieses Gesetzes ist oder sind
 
 2. ordnungsgemäß ausgeführt worden sind.
 
+Die Unwirksamkeit des Steueraussetzungsverfahrens darf nicht vorsätzlich oder leichtfertig durch den Steuerschuldner verursacht worden sein und die Steueraufsicht muss gewahrt gewesen sein. Abweichend von Satz 1 beginnt die Frist für die Vorlage des Nachweises an dem Tag, an dem durch eine Steueraufsichtsmaßnahme oder Außenprüfung festgestellt wird, dass das Steueraussetzungsverfahren nach den §§ 14 bis 16 unwirksam war. Die Steuer wird nur erlassen oder erstattet, sofern der Betrag 500 Euro je Beförderung übersteigt.
+
 (3) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates zur Sicherung des Steueraufkommens und zur Wahrung der Gleichmäßigkeit der Besteuerung Vorschriften zu den Absätzen 1 und 2 zu erlassen und insbesondere eine für den Entlastungsberechtigten ausgestellte Versteuerungsbestätigung des Steuerschuldners für den Antrag nach Absatz 1 Satz 1 vorzuschreiben.
 
 ### § 30 — Steuerentlastung bei der Beförderung von Alkoholerzeugnissen des steuerrechtlich freien Verkehrs
@@ -764,7 +905,13 @@ Im Sinn dieses Gesetzes ist oder sind
 
 (2) Die Entlastung wird nur gewährt, wenn der Entlastungsberechtigte
 
-1. durch eine Eingangsmeldung zum vereinfachten elektronischen Verwaltungsdokument nachweist oder im Einzelfall auf andere Weise nachweisen kann, dass im anderen Mitgliedstaat a)die Alkoholerzeugnisse von der Steuer befreit sind,b)die Alkoholerzeugnisse in ein Steuerlager aufgenommen wurden oderc)die fällige Steuer entrichtet worden ist, die Alkoholerzeugnisse von der Steuer befreit sind, die Alkoholerzeugnisse in ein Steuerlager aufgenommen wurden oder die fällige Steuer entrichtet worden ist,
+1. durch eine Eingangsmeldung zum vereinfachten elektronischen Verwaltungsdokument nachweist oder im Einzelfall auf andere Weise nachweisen kann, dass im anderen Mitgliedstaat
+
+a) die Alkoholerzeugnisse von der Steuer befreit sind,
+
+b) die Alkoholerzeugnisse in ein Steuerlager aufgenommen wurden oder
+
+c) die fällige Steuer entrichtet worden ist,
 
 2. im Fall des Versandhandels das Verfahren nach § 25 eingehalten hat und den Nachweis erbringt, dass die Steuer in dem anderen Mitgliedstaat entrichtet worden ist, oder
 
@@ -784,7 +931,13 @@ Im Sinn dieses Gesetzes ist oder sind
 
 (1) Unbeschadet des § 209 Absatz 1 und 2 der Abgabenordnung unterliegen im Steuergebiet der Steueraufsicht:
 
-1. Betriebe, Unternehmen oder Personen, die a)Stoffe, die für die Herstellung von Alkoholerzeugnissen geeignet sind, herstellen, befördern, lagern, weiterverarbeiten oder vertreiben,b)Brenngeräte oder sonstige zur Gewinnung, Herstellung, Reinigung oder Entgällung von Alkohol geeignete Vorrichtungen oder Stoffe herstellen, besitzen, erwerben, befördern, abgeben oderc)im alkoholhaltigen Gärungsverfahren Hefe oder andere Stoffe ohne gleichzeitige Alkoholgewinnung herstellen; Stoffe, die für die Herstellung von Alkoholerzeugnissen geeignet sind, herstellen, befördern, lagern, weiterverarbeiten oder vertreiben, Brenngeräte oder sonstige zur Gewinnung, Herstellung, Reinigung oder Entgällung von Alkohol geeignete Vorrichtungen oder Stoffe herstellen, besitzen, erwerben, befördern, abgeben oder im alkoholhaltigen Gärungsverfahren Hefe oder andere Stoffe ohne gleichzeitige Alkoholgewinnung herstellen;
+1. Betriebe, Unternehmen oder Personen, die
+
+a) Stoffe, die für die Herstellung von Alkoholerzeugnissen geeignet sind, herstellen, befördern, lagern, weiterverarbeiten oder vertreiben,
+
+b) Brenngeräte oder sonstige zur Gewinnung, Herstellung, Reinigung oder Entgällung von Alkohol geeignete Vorrichtungen oder Stoffe herstellen, besitzen, erwerben, befördern, abgeben oder
+
+c) im alkoholhaltigen Gärungsverfahren Hefe oder andere Stoffe ohne gleichzeitige Alkoholgewinnung herstellen;
 
 2. die Tätigkeit eines Steuervertreters nach § 25 Absatz 2 Satz 6 im Steuergebiet.
 
@@ -797,6 +950,8 @@ Im Sinn dieses Gesetzes ist oder sind
 2. außerhalb des Steuerlagers Großhandel mit Alkoholerzeugnissen treiben oder
 
 3. Alkohol, der in einer Abfindungsbrennerei gewonnen wurde, aufkaufen wollen,
+
+sich vorher beim Hauptzollamt anzumelden und über die Herstellung, die Bearbeitung oder Verarbeitung und den Handel Aufzeichnungen zu führen haben, sowie hierzu die Einzelheiten und das Verfahren festzulegen.
 
 ### § 32 — Überwachung von Brenn- und Reinigungsgeräten
 
@@ -832,7 +987,13 @@ Im Sinn dieses Gesetzes ist oder sind
 
 3. bewegliche Sachen, hinsichtlich derer gegen § 32 Absatz 1 oder Absatz 2 verstoßen worden ist; als bewegliche Sachen gelten auch Geräte, die mit dem Grund und Boden fest verbunden sind;
 
-4. Alkoholerzeugnisse, wenn ein Amtsträger diese im Steuergebiet in Mengen und unter Umständen vorfindet, die auf eine Verwendung für gewerbliche Zwecke hinweisen und für die der Nachweis nicht geführt werden kann, dass a)die Alkoholerzeugnisse sich in einem in § 3 Nummer 3 genannten Verfahren befinden,b)die Alkoholerzeugnisse im Steuergebiet ordnungsgemäß versteuert wurden oder ordnungsgemäß zur Versteuerung anstehen oderc)es sich um eine Durchfuhr von Alkoholerzeugnissen des steuerrechtlich freien Verkehrs oder um Alkoholerzeugnisse handelt, die sich an Bord eines zwischen dem Steuergebiet und einem anderen Mitgliedstaat verkehrenden Wasser- oder Luftfahrzeugs befinden, aber nicht im Steuergebiet zum Verkauf stehen. die Alkoholerzeugnisse sich in einem in § 3 Nummer 3 genannten Verfahren befinden, die Alkoholerzeugnisse im Steuergebiet ordnungsgemäß versteuert wurden oder ordnungsgemäß zur Versteuerung anstehen oder es sich um eine Durchfuhr von Alkoholerzeugnissen des steuerrechtlich freien Verkehrs oder um Alkoholerzeugnisse handelt, die sich an Bord eines zwischen dem Steuergebiet und einem anderen Mitgliedstaat verkehrenden Wasser- oder Luftfahrzeugs befinden, aber nicht im Steuergebiet zum Verkauf stehen.
+4. Alkoholerzeugnisse, wenn ein Amtsträger diese im Steuergebiet in Mengen und unter Umständen vorfindet, die auf eine Verwendung für gewerbliche Zwecke hinweisen und für die der Nachweis nicht geführt werden kann, dass
+
+a) die Alkoholerzeugnisse sich in einem in § 3 Nummer 3 genannten Verfahren befinden,
+
+b) die Alkoholerzeugnisse im Steuergebiet ordnungsgemäß versteuert wurden oder ordnungsgemäß zur Versteuerung anstehen oder
+
+c) es sich um eine Durchfuhr von Alkoholerzeugnissen des steuerrechtlich freien Verkehrs oder um Alkoholerzeugnisse handelt, die sich an Bord eines zwischen dem Steuergebiet und einem anderen Mitgliedstaat verkehrenden Wasser- oder Luftfahrzeugs befinden, aber nicht im Steuergebiet zum Verkauf stehen.
 
 (2) § 216 der Abgabenordnung findet entsprechende Anwendung.
 
@@ -868,17 +1029,53 @@ Im Sinn dieses Gesetzes ist oder sind
 
 Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates
 
-1. in Durchführung völkerrechtlicher Übereinkünfte a)zum Zweck der Umsetzung der aa)einer Truppe sowie deren zivilem Gefolge oder den Mitgliedern einer Truppe oder deren zivilem Gefolge sowie den Angehörigen dieser Personen nach Artikel XI des NATO-Truppenstatuts und den Artikeln 65 bis 67 des Zusatzabkommens,bb)nach Artikel XI des NATO-Truppenstatuts und Artikel 15 des Ergänzungsabkommens odercc)nach den Artikeln III bis VI des in § 8 Absatz 1 Nummer 3 genannten Abkommens vom 15. Oktober 1954gewährten Steuerentlastungen Vorschriften, insbesondere zum Verfahren, zu erlassen,b)Alkoholerzeugnisse, die zur Verwendung durch diplomatische Missionen und konsularische Vertretungen, durch deren Mitglieder einschließlich der im Haushalt lebenden Familienmitglieder sowie durch sonstige Begünstigte bestimmt sind, von der Steuer zu befreien oder eine entrichtete Steuer zu vergüten und die notwendigen Vorschriften zu erlassen,c)Steuerbefreiungen, die durch internationale Übereinkommen für internationale Einrichtungen und deren Mitglieder vorgesehen sind, näher zu regeln und insbesondere das Steuerverfahren zu bestimmen,d)zur Sicherung des Steueraufkommens anzuordnen, dass bei einem Missbrauch der nach den Buchstaben a bis c gewährten Steuerbefreiungen für alle daran Beteiligten die Steuer entsteht; zum Zweck der Umsetzung der aa)einer Truppe sowie deren zivilem Gefolge oder den Mitgliedern einer Truppe oder deren zivilem Gefolge sowie den Angehörigen dieser Personen nach Artikel XI des NATO-Truppenstatuts und den Artikeln 65 bis 67 des Zusatzabkommens,bb)nach Artikel XI des NATO-Truppenstatuts und Artikel 15 des Ergänzungsabkommens odercc)nach den Artikeln III bis VI des in § 8 Absatz 1 Nummer 3 genannten Abkommens vom 15. Oktober 1954gewährten Steuerentlastungen Vorschriften, insbesondere zum Verfahren, zu erlassen, einer Truppe sowie deren zivilem Gefolge oder den Mitgliedern einer Truppe oder deren zivilem Gefolge sowie den Angehörigen dieser Personen nach Artikel XI des NATO-Truppenstatuts und den Artikeln 65 bis 67 des Zusatzabkommens, nach Artikel XI des NATO-Truppenstatuts und Artikel 15 des Ergänzungsabkommens oder nach den Artikeln III bis VI des in § 8 Absatz 1 Nummer 3 genannten Abkommens vom 15. Oktober 1954 Alkoholerzeugnisse, die zur Verwendung durch diplomatische Missionen und konsularische Vertretungen, durch deren Mitglieder einschließlich der im Haushalt lebenden Familienmitglieder sowie durch sonstige Begünstigte bestimmt sind, von der Steuer zu befreien oder eine entrichtete Steuer zu vergüten und die notwendigen Vorschriften zu erlassen, Steuerbefreiungen, die durch internationale Übereinkommen für internationale Einrichtungen und deren Mitglieder vorgesehen sind, näher zu regeln und insbesondere das Steuerverfahren zu bestimmen, zur Sicherung des Steueraufkommens anzuordnen, dass bei einem Missbrauch der nach den Buchstaben a bis c gewährten Steuerbefreiungen für alle daran Beteiligten die Steuer entsteht;
+1. in Durchführung völkerrechtlicher Übereinkünfte
+
+a) zum Zweck der Umsetzung der
+
+aa) einer Truppe sowie deren zivilem Gefolge oder den Mitgliedern einer Truppe oder deren zivilem Gefolge sowie den Angehörigen dieser Personen nach Artikel XI des NATO-Truppenstatuts und den Artikeln 65 bis 67 des Zusatzabkommens,
+
+bb) nach Artikel XI des NATO-Truppenstatuts und Artikel 15 des Ergänzungsabkommens oder
+
+cc) nach den Artikeln III bis VI des in § 8 Absatz 1 Nummer 3 genannten Abkommens vom 15. Oktober 1954
+
+gewährten Steuerentlastungen Vorschriften, insbesondere zum Verfahren, zu erlassen,
+
+b) Alkoholerzeugnisse, die zur Verwendung durch diplomatische Missionen und konsularische Vertretungen, durch deren Mitglieder einschließlich der im Haushalt lebenden Familienmitglieder sowie durch sonstige Begünstigte bestimmt sind, von der Steuer zu befreien oder eine entrichtete Steuer zu vergüten und die notwendigen Vorschriften zu erlassen,
+
+c) Steuerbefreiungen, die durch internationale Übereinkommen für internationale Einrichtungen und deren Mitglieder vorgesehen sind, näher zu regeln und insbesondere das Steuerverfahren zu bestimmen,
+
+d) zur Sicherung des Steueraufkommens anzuordnen, dass bei einem Missbrauch der nach den Buchstaben a bis c gewährten Steuerbefreiungen für alle daran Beteiligten die Steuer entsteht;
 
 2. in Durchführung des Artikels 11 der Systemrichtlinie die Steuerbefreiungen, die für Tätigkeiten der Union im Zusammenhang mit der Gemeinsamen Sicherheits- und Verteidigungspolitik vorgesehen sind, näher zu regeln sowie das Steuerverfahren zu bestimmen und zur Sicherung des Steueraufkommens anzuordnen, dass bei einem Missbrauch der gewährten Steuerbefreiung für alle daran Beteiligten die Steuer entsteht;
 
 3. im Fall der zollrechtlichen Einfuhr Steuerfreiheit für Alkoholerzeugnisse, soweit dadurch nicht unangemessene Steuervorteile entstehen, unter den Voraussetzungen anzuordnen, unter denen sie nach der Verordnung (EG) Nr. 1186/2009 des Rates vom 16. November 2009 über das gemeinschaftliche System der Zollbefreiungen (ABl. L 324 vom 10.12.2009, S. 23) in der jeweils geltenden Fassung und anderen von der Europäischen Gemeinschaft oder der Europäischen Union erlassenen Rechtsvorschriften vom Zoll befreit werden können, und die notwendigen Verfahrensvorschriften zu erlassen sowie zur Sicherung des Steueraufkommens anzuordnen, dass bei einem Missbrauch für alle daran Beteiligten die Steuer entsteht;
 
-4. zur Durchführung a)der Artikel 33 bis 46 der Richtlinie (EU) 2020/262 des Rates vom 19. Dezember 2019 zur Festlegung des allgemeinen Verbrauchsteuersystems (Neufassung) (ABl. L 58 vom 27.2.2020, S. 4) das Verfahren bei der Beförderung von Alkoholerzeugnissen des steuerrechtlich freien Verkehrs und des Versandhandels näher zu regeln und dabei auch zuzulassen, dass durch bilaterale Vereinbarungen mit den jeweiligen Mitgliedstaaten ein vom Regelverfahren abweichendes vereinfachtes Verfahren zugelassen werden kann,b)der Artikel 13 und 49 der Systemrichtlinie Alkoholerzeugnisse, die zum unmittelbaren Verbrauch an Bord als Schiffs- und Flugzeugbedarf an die Besatzung und an Reisende abgegeben wird, von der Steuer zu befreien und die notwendigen Vorschriften zu erlassen und zur Sicherung des Steueraufkommens anzuordnen, dass bei einem Missbrauch für alle daran Beteiligten die Steuer entsteht; der Artikel 33 bis 46 der Richtlinie (EU) 2020/262 des Rates vom 19. Dezember 2019 zur Festlegung des allgemeinen Verbrauchsteuersystems (Neufassung) (ABl. L 58 vom 27.2.2020, S. 4) das Verfahren bei der Beförderung von Alkoholerzeugnissen des steuerrechtlich freien Verkehrs und des Versandhandels näher zu regeln und dabei auch zuzulassen, dass durch bilaterale Vereinbarungen mit den jeweiligen Mitgliedstaaten ein vom Regelverfahren abweichendes vereinfachtes Verfahren zugelassen werden kann, der Artikel 13 und 49 der Systemrichtlinie Alkoholerzeugnisse, die zum unmittelbaren Verbrauch an Bord als Schiffs- und Flugzeugbedarf an die Besatzung und an Reisende abgegeben wird, von der Steuer zu befreien und die notwendigen Vorschriften zu erlassen und zur Sicherung des Steueraufkommens anzuordnen, dass bei einem Missbrauch für alle daran Beteiligten die Steuer entsteht;
+4. zur Durchführung
+
+a) der Artikel 33 bis 46 der Richtlinie (EU) 2020/262 des Rates vom 19. Dezember 2019 zur Festlegung des allgemeinen Verbrauchsteuersystems (Neufassung) (ABl. L 58 vom 27.2.2020, S. 4) das Verfahren bei der Beförderung von Alkoholerzeugnissen des steuerrechtlich freien Verkehrs und des Versandhandels näher zu regeln und dabei auch zuzulassen, dass durch bilaterale Vereinbarungen mit den jeweiligen Mitgliedstaaten ein vom Regelverfahren abweichendes vereinfachtes Verfahren zugelassen werden kann,
+
+b) der Artikel 13 und 49 der Systemrichtlinie Alkoholerzeugnisse, die zum unmittelbaren Verbrauch an Bord als Schiffs- und Flugzeugbedarf an die Besatzung und an Reisende abgegeben wird, von der Steuer zu befreien und die notwendigen Vorschriften zu erlassen und zur Sicherung des Steueraufkommens anzuordnen, dass bei einem Missbrauch für alle daran Beteiligten die Steuer entsteht;
 
 5. im Benehmen mit dem Bundesministerium des Innern, für Bau und Heimat alternativ zur qualifizierten elektronischen Signatur ein anderes sicheres Verfahren zuzulassen, das den Datenübermittler authentifiziert und die Vertraulichkeit und Integrität des elektronisch übermittelten Datensatzes gewährleistet. § 87a Absatz 6 Satz 2 der Abgabenordnung gilt entsprechend. In der Rechtsverordnung können auch Ausnahmen von der Pflicht zur Verwendung des nach Satz 1 zugelassenen Verfahrens vorgesehen werden. Die Datenübermittlung kann in der Rechtsverordnung auch durch Verweis auf Veröffentlichungen sachverständiger Stellen geregelt werden. Hierbei sind das Datum der Veröffentlichung, die Bezugsquelle und eine Stelle zu bezeichnen, bei der die Veröffentlichung archivmäßig gesichert niedergelegt ist;
 
-6. zur Verfahrensvereinfachung zu bestimmen, dass in diesem Gesetz oder einer auf Grund dieses Gesetzes erlassenen Verordnung vorgesehene Steuererklärungen oder sonstige Erklärungen, Steueranmeldungen, Anträge, Anzeigen, Mitteilungen, Nachweise oder sonstige Daten, die für das Verfahren erforderlich sind, ganz oder teilweise durch Datenfernübertragung zu übermitteln sind oder übermittelt werden können, und dabei insbesondere Folgendes zu regeln: a)die Voraussetzungen für die Anwendung des Verfahrens der Datenfernübertragung,b)das Nähere über Form, Verarbeitung und Sicherung der zu übermittelnden Daten,c)die Art und Weise der Übermittlung der Daten,d)die Zuständigkeit für die Entgegennahme der zu übermittelnden Daten,e)die Mitwirkungspflichten Dritter und deren Haftung, wenn auf Grund unrichtiger Erhebung, Verarbeitung oder Übermittlung der Daten Steuern verkürzt oder Steuervorteile erlangt werden,f)die Haftung des Datenübermittlers für verkürzte Steuern oder für zu Unrecht erlangte Steuervorteile, wenn der Datenübermittler sich keine Gewissheit über die Identität des Auftraggebers verschafft hat,g)den Umfang und die Form der für dieses Verfahren erforderlichen besonderen Erklärungspflichten des Steuerpflichtigen oder Antragstellers.Bei der Datenübermittlung ist ein sicheres Verfahren zu verwenden, das den Datenübermittler authentifiziert und die Vertraulichkeit und Integrität des elektronisch übermittelten Datensatzes gewährleistet. Die Datenübermittlung kann in der Rechtsverordnung auch durch Verweis auf Veröffentlichungen sachverständiger Stellen geregelt werden. Hierbei sind das Datum der Veröffentlichung, die Bezugsquelle und eine Stelle zu bezeichnen, bei der die Veröffentlichung archivmäßig gesichert niedergelegt ist; die Voraussetzungen für die Anwendung des Verfahrens der Datenfernübertragung, das Nähere über Form, Verarbeitung und Sicherung der zu übermittelnden Daten, die Art und Weise der Übermittlung der Daten, die Zuständigkeit für die Entgegennahme der zu übermittelnden Daten, die Mitwirkungspflichten Dritter und deren Haftung, wenn auf Grund unrichtiger Erhebung, Verarbeitung oder Übermittlung der Daten Steuern verkürzt oder Steuervorteile erlangt werden, die Haftung des Datenübermittlers für verkürzte Steuern oder für zu Unrecht erlangte Steuervorteile, wenn der Datenübermittler sich keine Gewissheit über die Identität des Auftraggebers verschafft hat, den Umfang und die Form der für dieses Verfahren erforderlichen besonderen Erklärungspflichten des Steuerpflichtigen oder Antragstellers.
+6. zur Verfahrensvereinfachung zu bestimmen, dass in diesem Gesetz oder einer auf Grund dieses Gesetzes erlassenen Verordnung vorgesehene Steuererklärungen oder sonstige Erklärungen, Steueranmeldungen, Anträge, Anzeigen, Mitteilungen, Nachweise oder sonstige Daten, die für das Verfahren erforderlich sind, ganz oder teilweise durch Datenfernübertragung zu übermitteln sind oder übermittelt werden können, und dabei insbesondere Folgendes zu regeln:
+
+a) die Voraussetzungen für die Anwendung des Verfahrens der Datenfernübertragung,
+
+b) das Nähere über Form, Verarbeitung und Sicherung der zu übermittelnden Daten,
+
+c) die Art und Weise der Übermittlung der Daten,
+
+d) die Zuständigkeit für die Entgegennahme der zu übermittelnden Daten,
+
+e) die Mitwirkungspflichten Dritter und deren Haftung, wenn auf Grund unrichtiger Erhebung, Verarbeitung oder Übermittlung der Daten Steuern verkürzt oder Steuervorteile erlangt werden,
+
+f) die Haftung des Datenübermittlers für verkürzte Steuern oder für zu Unrecht erlangte Steuervorteile, wenn der Datenübermittler sich keine Gewissheit über die Identität des Auftraggebers verschafft hat,
+
+g) den Umfang und die Form der für dieses Verfahren erforderlichen besonderen Erklärungspflichten des Steuerpflichtigen oder Antragstellers.
+
+Bei der Datenübermittlung ist ein sicheres Verfahren zu verwenden, das den Datenübermittler authentifiziert und die Vertraulichkeit und Integrität des elektronisch übermittelten Datensatzes gewährleistet. Die Datenübermittlung kann in der Rechtsverordnung auch durch Verweis auf Veröffentlichungen sachverständiger Stellen geregelt werden. Hierbei sind das Datum der Veröffentlichung, die Bezugsquelle und eine Stelle zu bezeichnen, bei der die Veröffentlichung archivmäßig gesichert niedergelegt ist;
 
 7. den Wortlaut des Gesetzes an geänderte Fassungen oder Neufassungen des Unionszollkodex anzupassen, soweit sich hieraus steuerliche Änderungen nicht ergeben;
 
@@ -887,6 +1084,16 @@ Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung ohne
 9. zur Verfahrensvereinfachung, zur Vermeidung unangemessener wirtschaftlicher Belastungen sowie zur Sicherung der Gleichmäßigkeit der Besteuerung und des Steueraufkommens Bestimmungen zu den §§ 18 und 29 zu erlassen.
 
 ### § 38 — Übergangsbestimmungen
+
+(1) Die am 31. Dezember 2017 nach dem Branntweinmonopolgesetz in der im Bundesgesetzblatt Teil III, Gliederungsnummer 612-7, veröffentlichten bereinigten Fassung, das zuletzt durch Artikel 1 des Gesetzes vom 21. Juni 2013 (BGBl. I S. 1650) geändert worden ist, geltenden Erlaubnisse gelten ab dem 1. Januar 2018 entsprechend der nachfolgenden Überleitungstabelle als widerruflich erteilt:
+
+| Branntweinmonopolgesetz | Alkoholsteuergesetz |
+| --- | --- |
+| § 134 Absatz 1 Satz 2 und 3 sowie Absatz 2 Satz 3 (Steuerlagerinhaber) | § 5 Absatz 1 Satz 2 und 3 |
+| § 135 Absatz 2 Satz 1 und 2 (Registrierte Empfänger) | § 6 Absatz 2 Satz 1 und 2 |
+| § 136 Absatz 2 Satz 1 und 2 (Registrierte Versender) | § 7 Absatz 2 Satz 1 und 2 |
+| § 150 Absatz 4 Satz 3 und 4 (Beauftragter eines Versandhändlers) | § 25 Absatz 3 Satz 2 und 3 |
+| § 153 Absatz 1 (Verwender) | § 28 Absatz 1 |
 
 (2) Für am 31. Dezember 2017 nach § 57 des Branntweinmonopolgesetzes zur Abfindung zugelassene Brennereien gilt die Erlaubnis nach § 10 Absatz 1 ab dem 1. Januar 2018 als widerruflich erteilt.
 

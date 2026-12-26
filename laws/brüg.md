@@ -1,5 +1,4 @@
-# Bundesgesetz zur Regelung der rückerstattungsrechtlichen
-Geldverbindlichkeiten des Deutschen Reichs und gleichgestellter Rechtsträger
+# Bundesgesetz zur Regelung der rückerstattungsrechtlichen Geldverbindlichkeiten des Deutschen Reichs und gleichgestellter Rechtsträger
 
 **Abkürzung:** BRüG
 **Ausfertigungsdatum:** 1957-07-19
@@ -9,8 +8,33 @@ Geldverbindlichkeiten des Deutschen Reichs und gleichgestellter Rechtsträger
 
 ### Inhaltsübersicht
 
-## Erster Abschnitt: Allgemeine Vorschriften und
-Begriffsbestimmungen
+| Erster Abschnitt |  |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | Allgemeine Vorschriften und Begriffsbestimmungen | §§ 1 bis 11 |  |  |
+| Zweiter Abschnitt |  |  |  |  |
+|  | Neubegründete rückerstattungsrechtliche Ansprüche | §§ 12 bis 13 |  |  |
+| Dritter Abschnitt |  |  |  |  |
+|  | Behandlung der nach diesem Gesetz zu erfüllenden rückerstattungsrechtlichen Ansprüche | §§ 14 bis 26 |  |  |
+| Vierter Abschnitt |  |  |  |  |
+|  | Anmeldung von rückerstattungsrechtlichen Ansprüchen und weiteres Verfahren |  |  |  |
+|  |  | Erster Titel |  |  |
+|  |  |  | Neubegründete Ansprüche | §§ 27 bis 28 |
+|  |  | Zweiter Titel |  |  |
+|  |  |  | Neueröffnung der Anmeldefristen | § 29 |
+|  |  | Dritter Titel |  |  |
+|  |  |  | Gemeinsame Vorschriften | § 30 |
+| Fünfter Abschnitt |  |  |  |  |
+|  | Zahlungspflicht der Bundesrepublik Deutschland |  |  |  |
+|  |  | Erster Titel |  |  |
+|  |  |  | Lastentragung und Rangfolge der Ansprüche | §§ 31 bis 37 |
+|  |  | Zweiter Titel |  |  |
+|  |  |  | Verfahren | §§ 38 bis 43 |
+| Sechster Abschnitt |  |  |  |  |
+|  | Härteausgleich | § 44 |  |  |
+| Siebenter Abschnitt |  |  |  |  |
+|  | Schlußvorschriften | §§ 45 bis 48 |  |  |
+
+## Erster Abschnitt: Allgemeine Vorschriften und Begriffsbestimmungen
 
 ### § 1
 
@@ -96,22 +120,51 @@ Soweit in einem Verfahren über rückerstattungsrechtliche Ansprüche (§§ 1, 3
 
 In diesem Gesetz werden bezeichnet
 
-1. als Rechtsvorschriften zur Rückerstattung feststellbarer Vermögensgegenständea)das Gesetz Nr. 59 vom 10. November 1947 (Rückerstattung feststellbarer Vermögensgegenstände) der Militärregierung Deutschland - Amerikanisches Kontrollgebiet - (Amtsblatt der Militärregierung Deutschland - Amerikanisches Kontrollgebiet - Ausgabe G vom 10. November 1947 S. 1) in der bei Inkrafttreten dieses Gesetzes geltenden Fassung und seine Durchführungsbestimmungen, b)das Gesetz Nr. 59 vom 12. Mai 1949 (Rückerstattung feststellbarer Vermögensgegenstände an Opfer der nationalsozialistischen Unterdrückungsmaßnahmen) der Militärregierung Deutschland - Britisches Kontrollgebiet - (Amtsblatt der Militärregierung Deutschland - Britisches Kontrollgebiet - Nr. 28 S. 1169) in der bei Inkrafttreten dieses Gesetzes geltenden Fassung und seine Durchführungsbestimmungen, c)die Verordnung Nr. 120 vom 10. November 1947 (Rückerstattung geraubter Vermögensobjekte) der Militärregierung Deutschland - Französisches Kontrollgebiet - (Amtsblatt des französischen Oberkommandos in Deutschland Nr. 119 vom 14. November 1947 S. 1219) in der bei Inkrafttreten dieses Gesetzes geltenden Fassung und ihre Durchführungsbestimmungen, d)die Anordnung BK/O (49) 180 vom 26. Juli 1949 (Rückerstattung feststellbarer Vermögensgegenstände an Opfer der nationalsozialistischen Unterdrückungsmaßnahmen) der Alliierten Kommandantur Berlin (Verordnungsblatt für Groß-Berlin Teil I 1949 S. 221) in der bei Inkrafttreten dieses Gesetzes geltenden Fassung und ihre Durchführungsbestimmungen; das Gesetz Nr. 59 vom 10. November 1947 (Rückerstattung feststellbarer Vermögensgegenstände) der Militärregierung Deutschland - Amerikanisches Kontrollgebiet - (Amtsblatt der Militärregierung Deutschland - Amerikanisches Kontrollgebiet - Ausgabe G vom 10. November 1947 S. 1) in der bei Inkrafttreten dieses Gesetzes geltenden Fassung und seine Durchführungsbestimmungen, das Gesetz Nr. 59 vom 12. Mai 1949 (Rückerstattung feststellbarer Vermögensgegenstände an Opfer der nationalsozialistischen Unterdrückungsmaßnahmen) der Militärregierung Deutschland - Britisches Kontrollgebiet - (Amtsblatt der Militärregierung Deutschland - Britisches Kontrollgebiet - Nr. 28 S. 1169) in der bei Inkrafttreten dieses Gesetzes geltenden Fassung und seine Durchführungsbestimmungen, die Verordnung Nr. 120 vom 10. November 1947 (Rückerstattung geraubter Vermögensobjekte) der Militärregierung Deutschland - Französisches Kontrollgebiet - (Amtsblatt des französischen Oberkommandos in Deutschland Nr. 119 vom 14. November 1947 S. 1219) in der bei Inkrafttreten dieses Gesetzes geltenden Fassung und ihre Durchführungsbestimmungen, die Anordnung BK/O (49) 180 vom 26. Juli 1949 (Rückerstattung feststellbarer Vermögensgegenstände an Opfer der nationalsozialistischen Unterdrückungsmaßnahmen) der Alliierten Kommandantur Berlin (Verordnungsblatt für Groß-Berlin Teil I 1949 S. 221) in der bei Inkrafttreten dieses Gesetzes geltenden Fassung und ihre Durchführungsbestimmungen;
+1. als Rechtsvorschriften zur Rückerstattung feststellbarer Vermögensgegenstände
 
-2. als Nachfolgeorganisationena)die gemäß Artikel 13 des Gesetzes Nr. 59 vom 10. November 1947 der Militärregierung Deutschland - Amerikanisches Kontrollgebiet - durch Ausführungsverordnung Nr. 3 bestimmte, ferner gemäß Artikel 9 der Anordnung BK/O (49) 180 vom 26. Juli 1949 der Alliierten Kommandantur Berlin durch die Anordnung vom 1. Oktober 1949 des Amerikanischen Kommandanten von Berlin und die Anordnung Nr. 58 vom 8. Juni 1950 der französischen Militärregierung von Berlin ernannte Jewish Restitution Successor Organization (IRSO), b)die gemäß Artikel 8 des Gesetzes Nr. 59 vom 12. Mai 1949 der Militärregierung Deutschland - Britisches Kontrollgebiet - durch die Siebente Durchführungsverordnung vom 1. August 1950, ferner gemäß Artikel 9 der Anordnung BK/O (49) 180 vom 26. Juli 1949 der Alliierten Kommandantur Berlin durch die Durchführungsverordnung Nr. 2 bestellte Jewish Trust Corporation for Germany (ITC) unddie durch die Achte Durchführungsverordnung vom 15. November 1950 und die Elfte Durchführungsverordnung vom 12. März 1951 zu dem vorgenannten Gesetz Nr. 59 der britischen Militärregierung und gemäß Durchführungsverordnung Nr. 4 vom 29. März 1951 zu Artikel 9 der Anordnung BK/O (49) 180 errichtete Allgemeine Treuhandorganisation (ATO), c)die gemäß Artikel 9 Abs. 2 und Artikel 14 Abs. 1 der Verordnung Nr. 120 vom 10. November 1947 der Militärregierung Deutschland - Französisches Kontrollgebiet - (in der Fassung der Verordnung Nr. 268 vom 29. September 1951) von den Ländern errichteten Gemeinschaftsfondsunddie gemäß der Anordnung Nr. 177 in Durchführung des Artikels 21a der Verordnung Nr. 120 (in der Fassung der Verordnung Nr. 268) benannte französische Abteilung der Jewish Trust Corporation for Germany; die gemäß Artikel 13 des Gesetzes Nr. 59 vom 10. November 1947 der Militärregierung Deutschland - Amerikanisches Kontrollgebiet - durch Ausführungsverordnung Nr. 3 bestimmte, ferner gemäß Artikel 9 der Anordnung BK/O (49) 180 vom 26. Juli 1949 der Alliierten Kommandantur Berlin durch die Anordnung vom 1. Oktober 1949 des Amerikanischen Kommandanten von Berlin und die Anordnung Nr. 58 vom 8. Juni 1950 der französischen Militärregierung von Berlin ernannte Jewish Restitution Successor Organization (IRSO), die gemäß Artikel 8 des Gesetzes Nr. 59 vom 12. Mai 1949 der Militärregierung Deutschland - Britisches Kontrollgebiet - durch die Siebente Durchführungsverordnung vom 1. August 1950, ferner gemäß Artikel 9 der Anordnung BK/O (49) 180 vom 26. Juli 1949 der Alliierten Kommandantur Berlin durch die Durchführungsverordnung Nr. 2 bestellte Jewish Trust Corporation for Germany (ITC) und die durch die Achte Durchführungsverordnung vom 15. November 1950 und die Elfte Durchführungsverordnung vom 12. März 1951 zu dem vorgenannten Gesetz Nr. 59 der britischen Militärregierung und gemäß Durchführungsverordnung Nr. 4 vom 29. März 1951 zu Artikel 9 der Anordnung BK/O (49) 180 errichtete Allgemeine Treuhandorganisation (ATO), die gemäß Artikel 9 Abs. 2 und Artikel 14 Abs. 1 der Verordnung Nr. 120 vom 10. November 1947 der Militärregierung Deutschland - Französisches Kontrollgebiet - (in der Fassung der Verordnung Nr. 268 vom 29. September 1951) von den Ländern errichteten Gemeinschaftsfonds und die gemäß der Anordnung Nr. 177 in Durchführung des Artikels 21a der Verordnung Nr. 120 (in der Fassung der Verordnung Nr. 268) benannte französische Abteilung der Jewish Trust Corporation for Germany;
+a) das Gesetz Nr. 59 vom 10. November 1947 (Rückerstattung feststellbarer Vermögensgegenstände) der Militärregierung Deutschland - Amerikanisches Kontrollgebiet - (Amtsblatt der Militärregierung Deutschland - Amerikanisches Kontrollgebiet - Ausgabe G vom 10. November 1947 S. 1) in der bei Inkrafttreten dieses Gesetzes geltenden Fassung und seine Durchführungsbestimmungen,
 
-3. als Bundesentschädigungsgesetz das Bundesgesetz zur Entschädigung für Opfer der nationalsozialistischen Verfolgung (Bundesentschädigungsgesetz - BEG) in der Fassung des Gesetzes vom 29. Juni 1956 (Bundesgesetzbl. I S. 559);
+b) das Gesetz Nr. 59 vom 12. Mai 1949 (Rückerstattung feststellbarer Vermögensgegenstände an Opfer der nationalsozialistischen Unterdrückungsmaßnahmen) der Militärregierung Deutschland - Britisches Kontrollgebiet - (Amtsblatt der Militärregierung Deutschland - Britisches Kontrollgebiet - Nr. 28 S. 1169) in der bei Inkrafttreten dieses Gesetzes geltenden Fassung und seine Durchführungsbestimmungen,
 
-4. als Umstellungsgesetz das Dritte Gesetz zur Neuordnung des Geldwesens (Umstellungsgesetz) - Gesetz Nr. 63 der amerikanischen und der britischen Militärregierung (Amtsblatt der Militärregierung Deutschland - Amerikanisches Kontrollgebiet - Ausgabe J S. 21 und Amtsblatt der Militärregierung Deutschland - Britisches Kontrollgebiet - S. 862) und Verordnung Nr. 160 des französischen Oberkommandos (Amtsblatt des französischen Oberkommandos in Deutschland S. 1537);
+c) die Verordnung Nr. 120 vom 10. November 1947 (Rückerstattung geraubter Vermögensobjekte) der Militärregierung Deutschland - Französisches Kontrollgebiet - (Amtsblatt des französischen Oberkommandos in Deutschland Nr. 119 vom 14. November 1947 S. 1219) in der bei Inkrafttreten dieses Gesetzes geltenden Fassung und ihre Durchführungsbestimmungen,
 
-5. als Umstellungsergänzungsgesetz das Gesetz über die Ergänzung von Vorschriften des Umstellungsrechts und über die Ausstattung der Berliner Altbanken mit Ausgleichsforderungen (Umstellungsergänzungsgesetz) vom 21. September 1953 (Bundesgesetzbl. I S. 1439);
+d) die Anordnung BK/O (49) 180 vom 26. Juli 1949 (Rückerstattung feststellbarer Vermögensgegenstände an Opfer der nationalsozialistischen Unterdrückungsmaßnahmen) der Alliierten Kommandantur Berlin (Verordnungsblatt für Groß-Berlin Teil I 1949 S. 221) in der bei Inkrafttreten dieses Gesetzes geltenden Fassung und ihre Durchführungsbestimmungen;
 
-6. als Altsparergesetz das Gesetz zur Milderung von Härten der Währungsreform (Altsparergesetz) in der Fassung vom 1. April 1959 (Bundesgesetzbl. I S. 169) in Verbindung mit dem Gesetz zu § 4 Abs. 4 des Altsparergesetzes vom 10. Dezember 1954 (Bundesgesetzblatt I S. 438);
+2. als Nachfolgeorganisationen
 
-7. als Reichsbewertungsgesetz das Reichsbewertungsgesetz vom 16. Oktober 1934 (Reichsgesetzbl. I S. 1035) in der Fassung des Gesetzes zur Bewertung des Vermögens für die Kalenderjahre 1949 bis 1951 (Hauptveranlagung 1949) vom 16. Januar 1952 (Bundesgesetzbl. I S. 22).
+a) die gemäß Artikel 13 des Gesetzes Nr. 59 vom 10. November 1947 der Militärregierung Deutschland - Amerikanisches Kontrollgebiet - durch Ausführungsverordnung Nr. 3 bestimmte, ferner gemäß Artikel 9 der Anordnung BK/O (49) 180 vom 26. Juli 1949 der Alliierten Kommandantur Berlin durch die Anordnung vom 1. Oktober 1949 des Amerikanischen Kommandanten von Berlin und die Anordnung Nr. 58 vom 8. Juni 1950 der französischen Militärregierung von Berlin ernannte Jewish Restitution Successor Organization (IRSO),
 
-## Zweiter Abschnitt: Neubegründete rückerstattungsrechtliche
-Ansprüche
+b) die gemäß Artikel 8 des Gesetzes Nr. 59 vom 12. Mai 1949 der Militärregierung Deutschland - Britisches Kontrollgebiet - durch die Siebente Durchführungsverordnung vom 1. August 1950, ferner gemäß Artikel 9 der Anordnung BK/O (49) 180 vom 26. Juli 1949 der Alliierten Kommandantur Berlin durch die Durchführungsverordnung Nr. 2 bestellte Jewish Trust Corporation for Germany (ITC) und
+
+die durch die Achte Durchführungsverordnung vom 15. November 1950 und die Elfte Durchführungsverordnung vom 12. März 1951 zu dem vorgenannten Gesetz Nr. 59 der britischen Militärregierung und gemäß Durchführungsverordnung Nr. 4 vom 29. März 1951 zu Artikel 9 der Anordnung BK/O (49) 180 errichtete Allgemeine Treuhandorganisation (ATO),
+
+c) die gemäß Artikel 9 Abs. 2 und Artikel 14 Abs. 1 der Verordnung Nr. 120 vom 10. November 1947 der Militärregierung Deutschland - Französisches Kontrollgebiet - (in der Fassung der Verordnung Nr. 268 vom 29. September 1951) von den Ländern errichteten Gemeinschaftsfonds
+
+und
+
+die gemäß der Anordnung Nr. 177 in Durchführung des Artikels 21a der Verordnung Nr. 120 (in der Fassung der Verordnung Nr. 268) benannte französische Abteilung der Jewish Trust Corporation for Germany;
+
+3. als Bundesentschädigungsgesetz
+
+das Bundesgesetz zur Entschädigung für Opfer der nationalsozialistischen Verfolgung (Bundesentschädigungsgesetz - BEG) in der Fassung des Gesetzes vom 29. Juni 1956 (Bundesgesetzbl. I S. 559);
+
+4. als Umstellungsgesetz
+
+das Dritte Gesetz zur Neuordnung des Geldwesens (Umstellungsgesetz) - Gesetz Nr. 63 der amerikanischen und der britischen Militärregierung (Amtsblatt der Militärregierung Deutschland - Amerikanisches Kontrollgebiet - Ausgabe J S. 21 und Amtsblatt der Militärregierung Deutschland - Britisches Kontrollgebiet - S. 862) und Verordnung Nr. 160 des französischen Oberkommandos (Amtsblatt des französischen Oberkommandos in Deutschland S. 1537);
+
+5. als Umstellungsergänzungsgesetz
+
+das Gesetz über die Ergänzung von Vorschriften des Umstellungsrechts und über die Ausstattung der Berliner Altbanken mit Ausgleichsforderungen (Umstellungsergänzungsgesetz) vom 21. September 1953 (Bundesgesetzbl. I S. 1439);
+
+6. als Altsparergesetz
+
+das Gesetz zur Milderung von Härten der Währungsreform (Altsparergesetz) in der Fassung vom 1. April 1959 (Bundesgesetzbl. I S. 169) in Verbindung mit dem Gesetz zu § 4 Abs. 4 des Altsparergesetzes vom 10. Dezember 1954 (Bundesgesetzblatt I S. 438);
+
+7. als Reichsbewertungsgesetz
+
+das Reichsbewertungsgesetz vom 16. Oktober 1934 (Reichsgesetzbl. I S. 1035) in der Fassung des Gesetzes zur Bewertung des Vermögens für die Kalenderjahre 1949 bis 1951 (Hauptveranlagung 1949) vom 16. Januar 1952 (Bundesgesetzbl. I S. 22).
+
+## Zweiter Abschnitt: Neubegründete rückerstattungsrechtliche Ansprüche
 
 ### § 12
 
@@ -137,8 +190,7 @@ Ansprüche
 
 (4) Die Schadensersatzpflicht des Deutschen Reichs entfällt in dem Umfange, als der Berechtigte Entschädigung von einem anderen Staat erhalten hat. Soweit diese Entschädigung in fremder Währung geleistet wurde, ist sie zu dem am 1. April 1956 gültigen Kurs auf den Schadensersatzbetrag anzurechnen.
 
-## Dritter Abschnitt: Behandlung der nach diesem Gesetz
-zu erfüllenden rückerstattungsrechtlichen Ansprüche
+## Dritter Abschnitt: Behandlung der nach diesem Gesetz zu erfüllenden rückerstattungsrechtlichen Ansprüche
 
 ### § 14
 
@@ -282,6 +334,10 @@ Ist ein rückerstattungsrechtlicher Anspruch (§§ 1, 3) teilweise auf einen Dri
 
 ### § 30
 
+(1) Ist im Geltungsbereich der in § 11 Nr. 1 Buchstaben a, b und d genannten Rechtsvorschriften ein seiner Rechtsnatur nach rückerstattungsrechtlicher Anspruch (§§ 1, 3) irrtümlich nach §§ 189, 231 des Bundesentschädigungsgesetzes bis zum 1. April 1958 angemeldet worden, so gilt diese Anmeldung als fristgemäße Anmeldung nach §§ 27, 29, wenn aus der Anmeldung die feststellbaren Vermögensgegenstände erkennbar sind, für die Ersatz verlangt wird; das gleiche gilt auch, wenn die Anmeldung nach Ablauf der Frist des § 189 des Bundesentschädigungsgesetzes bis zum 1. April 1959 erfolgt ist. Durch die Anmeldung gilt auch die Klagefrist des § 28 Abs. 2 als gewahrt.
+
+(2) Ist im Geltungsbereich der in § 11 Nr. 1 Buchstabe c genannten Rechtsvorschriften ein seiner Rechtsnatur nach rückerstattungsrechtlicher Anspruch (§§ 1, 3) irrtümlich nach §§ 189, 231 des Bundesentschädigungsgesetzes bis zum 1. April 1958 angemeldet worden, so gilt die Klagefrist als gewahrt, wenn aus der Anmeldung die feststellbaren Vermögensgegenstände erkennbar sind, für die Ersatz verlangt wird; das gleiche gilt auch, wenn die Anmeldung nach Ablauf der Frist des § 189 des Bundesentschädigungsgesetzes bis zum 1. April 1959 erfolgt ist. Die Anmeldung gilt auch als fristgemäße Anmeldung nach §§ 27, 29.
+
 (3) Es wird vermutet, daß die Anmeldung irrtümlich im Sinne der Absätze 1 und 2 erfolgt ist, wenn sie eine den rückerstattungsrechtlichen Anmeldevorschriften genügende Beschreibung der in Verlust geratenen Vermögensgegenstände enthält oder wenn der angemeldete Schaden innerhalb des Reichsgebiets nach dem Stande vom 31. Dezember 1937 eingetreten ist. Die gleiche Vermutung gilt, wenn die Anmeldung vor dem 23. Juli 1957 oder, wenn sie nicht aus dem Geltungsbereich des Gesetzes eingereicht wurde, vor dem 23. Oktober 1957 vorgenommen worden ist. Fehlt es an diesen Voraussetzungen, so liegt eine irrtümliche Anmeldung im Sinne der Absätze 1 und 2 nur vor, wenn der Antragsteller nachweist, daß derjenige, der die Anmeldung vorgenommen hat, im Zeitpunkt der Anmeldung die Tatsachen kannte, deren Angabe für eine ordnungsgemäße Anmeldung nach den rückerstattungsrechtlichen Vorschriften erforderlich gewesen wäre; ist die Anmeldung durch einen Vertreter vorgenommen worden, findet § 166 des Bürgerlichen Gesetzbuches entsprechend Anwendung.
 
 (4) Ist ein Entschädigungsverfahren anhängig, hat das Entschädigungsorgan die Sache auf Antrag über das zuständige Zentralanmeldeamt an die zuständige Wiedergutmachungsbehörde zu verweisen. Der Antrag kann nur bis zum 5. September 1970 gestellt werden.
@@ -289,6 +345,8 @@ Ist ein rückerstattungsrechtlicher Anspruch (§§ 1, 3) teilweise auf einen Dri
 (5) Ist über den Anspruch im Entschädigungsverfahren ganz oder teilweise unanfechtbar oder rechtskräftig entschieden worden oder eine gütliche Einigung rechtsgültig zustande gekommen, wird eine Anmeldung nach den Absätzen 1 und 2 unwirksam, wenn der Anspruch nicht innerhalb eines Jahres nach Unanfechtbarkeit oder Rechtskraft der Entscheidung oder Rechtsgültigkeit der gütlichen Einigung im Rückerstattungsverfahren geltend gemacht wird. Diese Frist endet jedoch nicht vor dem 8. Oktober 1965. § 27 Abs. 4 und § 28 Abs. 4 finden entsprechende Anwendung.
 
 (6) Ist im Saarland ein seiner Rechtsnatur nach rückerstattungsrechtlicher Anspruch (§§ 1, 3) irrtümlich nach den §§ 189, 231 des Bundesentschädigungsgesetzes in der Fassung des Gesetzes Nr. 658 zur Einführung des Bundesentschädigungsgesetzes vom 6. Februar 1959 (Amtsblatt des Saarlandes S. 759) bis zum 31. Dezember 1959 angemeldet worden, so gilt die Klagefrist des § 28 Abs. 2 als gewahrt, wenn aus der Anmeldung die feststellbaren Vermögensgegenstände erkennbar sind, für die Ersatz verlangt wird; die Anmeldung gilt auch als fristgemäße Anmeldung nach den §§ 27, 29. Die Frist des Absatzes 4 Satz 2 endet in diesem Falle nicht vor dem 31. März 1968.
+
+> § 30 Abs. 1 Satz 1 u. Abs. 2 Satz 1: IdF d. Art. I Nr. 9 G v. 2.10.1964 I 809, 930 gem. BVerfGE v. 24.7.1968 I 967 nichtig, soweit er die Einschränkung enthält "wenn aus der Anmeldung die feststellbaren Gegenstände erkennbar sind, für die Ersatz verlangt wird" - 1 BvR 537/65 -
 
 ### § 30a
 
@@ -316,7 +374,13 @@ Ist ein rückerstattungsrechtlicher Anspruch (§§ 1, 3) rechtswirksam nach den 
 
 1. Ansprüche bis zur Höhe von 40.000 Deutsche Mark und in Höhe von 75 vom Hundert des 40.000 Deutsche Mark übersteigenden Betrags;
 
-2. Ansprüche in Höhe der restlichen 25 vom Hundert des 40.000 Deutsche Mark übersteigenden Betragsa)ab 1. Januar 1965, wenn der Anspruch einer natürlichen Person zusteht, die das 65. Lebensjahr vollendet hat, b)ab 1. Januar 1966, wenn der Anspruch einer juristischen Person zusteht, die nach ihrer Satzung oder sonstigen Verfassung und nach ihrer tatsächlichen Geschäftsführung ausschließlich und unmittelbar kirchlichen, gemeinnützigen oder mildtätigen Zwecken dient, c)ab 1. Januar 1967, wenn der Anspruch anderen als den in Buchstaben a und b genannten Personen zusteht. ab 1. Januar 1965, wenn der Anspruch einer natürlichen Person zusteht, die das 65. Lebensjahr vollendet hat, ab 1. Januar 1966, wenn der Anspruch einer juristischen Person zusteht, die nach ihrer Satzung oder sonstigen Verfassung und nach ihrer tatsächlichen Geschäftsführung ausschließlich und unmittelbar kirchlichen, gemeinnützigen oder mildtätigen Zwecken dient, ab 1. Januar 1967, wenn der Anspruch anderen als den in Buchstaben a und b genannten Personen zusteht.
+2. Ansprüche in Höhe der restlichen 25 vom Hundert des 40.000 Deutsche Mark übersteigenden Betrags
+
+a) ab 1. Januar 1965, wenn der Anspruch einer natürlichen Person zusteht, die das 65. Lebensjahr vollendet hat,
+
+b) ab 1. Januar 1966, wenn der Anspruch einer juristischen Person zusteht, die nach ihrer Satzung oder sonstigen Verfassung und nach ihrer tatsächlichen Geschäftsführung ausschließlich und unmittelbar kirchlichen, gemeinnützigen oder mildtätigen Zwecken dient,
+
+c) ab 1. Januar 1967, wenn der Anspruch anderen als den in Buchstaben a und b genannten Personen zusteht.
 
 ### § 33
 
@@ -475,6 +539,8 @@ Die Zahlung erfolgt unverzüglich nach Zustellung des Bescheids in Höhe der nac
 (2) Soweit in den §§ 11, 20 und 21 auf die Vorschriften über die Neuordnung des Geldwesens Bezug genommen ist, treten an die Stelle dieser Vorschriften in Berlin die dort geltenden entsprechenden Vorschriften.
 
 ### § 47
+
+Dieses Gesetz gilt nicht im Saarland.
 
 ### § 48
 

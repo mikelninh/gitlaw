@@ -18,7 +18,13 @@ Die nach den §§ 23a, 23d und 24 des Atomgesetzes zuständigen Behörden erhebe
 
 (1) Die Gebühr beträgt
 
-1. für Entscheidungen über Anträge auf Errichtung und Betrieb einer Anlage nach § 7 des Atomgesetzes zura)Spaltung von Kernbrennstoffen 2 vom Tausend der Kosten der Errichtung,b)Erzeugung oder Bearbeitung oder Verarbeitung von Kernbrennstoffen 4 vom Tausend der Kosten der Errichtung,c)Aufarbeitung bestrahlter Kernbrennstoffe 0,3 bis 1,7 vom Hundert der Kosten der Errichtung; Spaltung von Kernbrennstoffen 2 vom Tausend der Kosten der Errichtung, Erzeugung oder Bearbeitung oder Verarbeitung von Kernbrennstoffen 4 vom Tausend der Kosten der Errichtung, Aufarbeitung bestrahlter Kernbrennstoffe 0,3 bis 1,7 vom Hundert der Kosten der Errichtung;
+1. für Entscheidungen über Anträge auf Errichtung und Betrieb einer Anlage nach § 7 des Atomgesetzes zur
+
+a) Spaltung von Kernbrennstoffen 2 vom Tausend der Kosten der Errichtung,
+
+b) Erzeugung oder Bearbeitung oder Verarbeitung von Kernbrennstoffen 4 vom Tausend der Kosten der Errichtung,
+
+c) Aufarbeitung bestrahlter Kernbrennstoffe 0,3 bis 1,7 vom Hundert der Kosten der Errichtung;
 
 2. für Entscheidungen über Anträge auf andere Genehmigungen nach § 7 des Atomgesetzes und über Anträge nach § 7a des Atomgesetzes 500 bis eine Million Euro;
 
@@ -31,6 +37,8 @@ Die nach den §§ 23a, 23d und 24 des Atomgesetzes zuständigen Behörden erhebe
 6. für Entscheidungen über Anträge nach § 4 des Atomgesetzes und für sonstige Amtshandlungen einschließlich Prüfungen und Untersuchungen des Bundesamtes für die Sicherheit der nuklearen Entsorgung, soweit es nach § 23d des Atomgesetzes zuständig ist, 50 bis 2 Millionen Euro;
 
 7. für Planfeststellungsbeschlüsse nach § 9b des Atomgesetzes 1,5 bis 2 vom Hundert der Kosten der Errichtung.
+
+In den Fällen des Satzes 1 Nummer 1 und 7 kann für eine Teilgenehmigung bzw. einen Teilplanfeststellungsbeschluss eine anteilige Gebühr, orientiert an den Kosten der Teilerrichtung, erhoben werden.
 
 (2) Die Gebühr beträgt
 
@@ -66,7 +74,15 @@ Die nach den §§ 23a, 23d und 24 des Atomgesetzes zuständigen Behörden erhebe
 
 (1) Für Maßnahmen der staatlichen Aufsicht nach § 19 des Atomgesetzes werden Kosten für folgende Tatbestände erhoben:
 
-1. Bei Anlagen nach § 7 des Atomgesetzes und Tätigkeiten nach den §§ 6 und 9 des Atomgesetzes Messungen und Untersuchungen zur Überwachunga)der Ableitung und Ausbreitung radioaktiver Stoffeb)der für die Erkennung eines Störfalls bedeutsamen Betriebszuständec)der Radioaktivität in der Umgebung einschließlich der meteorologischen Ausbreitungsverhältnisse der Ableitung und Ausbreitung radioaktiver Stoffe der für die Erkennung eines Störfalls bedeutsamen Betriebszustände der Radioaktivität in der Umgebung einschließlich der meteorologischen Ausbreitungsverhältnisse durch behördlich beauftragte Meßstellen oder durch behördeneigene Überwachungseinrichtungen; die Kostenpflicht erstreckt sich auch auf die Übermittlung und Auswertung von Meß- und Untersuchungsergebnissen;
+1. Bei Anlagen nach § 7 des Atomgesetzes und Tätigkeiten nach den §§ 6 und 9 des Atomgesetzes Messungen und Untersuchungen zur Überwachung
+
+a) der Ableitung und Ausbreitung radioaktiver Stoffe
+
+b) der für die Erkennung eines Störfalls bedeutsamen Betriebszustände
+
+c) der Radioaktivität in der Umgebung einschließlich der meteorologischen Ausbreitungsverhältnisse
+
+durch behördlich beauftragte Meßstellen oder durch behördeneigene Überwachungseinrichtungen; die Kostenpflicht erstreckt sich auch auf die Übermittlung und Auswertung von Meß- und Untersuchungsergebnissen;
 
 2. Prüfung nicht genehmigungsbedürftiger Änderungen von Anlagen nach § 7 des Atomgesetzes oder von Tätigkeiten nach den §§ 4, 6 und 9 des Atomgesetzes;
 
@@ -95,6 +111,8 @@ Die nach den §§ 23a, 23d und 24 des Atomgesetzes zuständigen Behörden erhebe
 1. bei Kernbrennstoffen, die nicht in einem Zustand oder Behälter abgeliefert worden sind, der eine dauerhaft sichere und weitgehend wartungsfreie Verwahrung ermöglicht, für jeden angefangenen Monat 100 bis 7.500 Euro,
 
 2. bei Kernbrennstoffen, die in einem Zustand oder Behälter abgeliefert worden sind, der eine dauerhaft sichere und weitgehend wartungsfreie Verwahrung ermöglicht, für jeden angefangenen Monat 100 bis 3.000 Euro,
+
+je Quadratmeter der Fläche, die für die Lagerung der Kernbrennstoffe eines Ablieferers in Anspruch genommen wird. Die im Einzelfall in Anspruch genommene Fläche ist unter Berücksichtigung der Verpackung des Behälters, in dem sich die aufbewahrten Kernbrennstoffe befinden, und unter Hinzurechnung eines gegebenenfalls zur Vorsorge gegen Schäden erforderlichen Sicherheitsabstands zu ermitteln; sie ist auf volle Quadratdezimeter aufzurunden. Die vom einzelnen Ablieferer zu erhebende Gebühr ist nach dem Verhältnis der in Anspruch genommenen Fläche zu der insgesamt für die staatliche Verwahrung vorgehaltenen Fläche zu berechnen.
 
 (2) Können Kernbrennstoffe oder Behälter mit Kernbrennstoffen in gestapelter Form aufbewahrt werden, gilt für die nicht auf dem Boden gelagerten Kernbrennstoffe oder Behälter diejenige Fläche als in Anspruch genommen, die benötigt würde, wenn die Kernbrennstoffe oder Behälter auf dem Boden gelagert wären. Werden von verschiedenen Ablieferern abgegebene Kernbrennstoffe in einem Behälter gemeinsam verwahrt, ist die von dem einzelnen Ablieferer zu erhebende Gebühr anteilig nach dem Verhältnis des von ihm in Anspruch genommenen Rauminhalts zu dem Rauminhalt des gesamten Behälters zu berechnen.
 

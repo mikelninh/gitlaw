@@ -35,7 +35,11 @@ Dieses Gesetz gilt nur für Fahrzeuge, die ihren gewöhnlichen Standort nicht im
 
 1. durch eine Grenzversicherung nach § 5 Absatz 1,
 
-2. durch eine Haftpflichtversicherung, die ein anderer Staat des Europäischen Wirtschaftsraums vorgeschrieben hat a)im Falle eines Fahrzeugs mit gewöhnlichem Standort in einem Staat des Europäischen Wirtschaftsraums nach Artikel 3 Absatz 1 der Richtlinie 2009/103/EG oderb)im Falle eines Fahrzeugs mit gewöhnlichem Standort in einem Drittstaat nach Artikel 7 der Richtlinie 2009/103/EG oder im Falle eines Fahrzeugs mit gewöhnlichem Standort in einem Staat des Europäischen Wirtschaftsraums nach Artikel 3 Absatz 1 der Richtlinie 2009/103/EG oder im Falle eines Fahrzeugs mit gewöhnlichem Standort in einem Drittstaat nach Artikel 7 der Richtlinie 2009/103/EG oder
+2. durch eine Haftpflichtversicherung, die ein anderer Staat des Europäischen Wirtschaftsraums vorgeschrieben hat
+
+a) im Falle eines Fahrzeugs mit gewöhnlichem Standort in einem Staat des Europäischen Wirtschaftsraums nach Artikel 3 Absatz 1 der Richtlinie 2009/103/EG oder
+
+b) im Falle eines Fahrzeugs mit gewöhnlichem Standort in einem Drittstaat nach Artikel 7 der Richtlinie 2009/103/EG oder
 
 3. durch eine sonstige ausländische Haftpflichtversicherung, wenn auch eine Schadenregulierung durch die jeweiligen nationalen Versicherungsbüros in allen Staaten des Europäischen Wirtschaftsraums gemäß § 9 Absatz 1 gewährleistet ist.
 
@@ -126,6 +130,8 @@ Der Versicherer einer in § 3 Absatz 1 Nummer 2 und 3 sowie § 3 Absatz 2 Nummer
 2. gegebenenfalls das amtliche Kennzeichen des Fahrzeugs,
 
 3. soweit möglich, die normalerweise in der Grünen Karte enthaltenen, im Besitz des Fahrzeughalters befindlichen Angaben über die Versicherung des Fahrzeugs, soweit diese von dem Staat, in dessen Gebiet das Fahrzeug seinen gewöhnlichen Standort hat, verlangt werden.
+
+Das Deutsche Büro Grüne Karte teilt die Informationen nach Satz 1 dem nationalen Versicherungsbüro des Staates des Europäischen Wirtschaftsraums mit, in dem das Fahrzeug seinen gewöhnlichen Standort hat.
 
 ### § 11 — Fortbestehen der Leistungspflicht des Deutschen Büros Grüne Karte
 

@@ -1,5 +1,4 @@
-# Gesetz betreffend das Internationale Übereinkommen über die Gewährung
-einer Entschädigung für Arbeitslosigkeit infolge von Schiffbruch
+# Gesetz betreffend das Internationale Übereinkommen über die Gewährung einer Entschädigung für Arbeitslosigkeit infolge von Schiffbruch
 
 **Abkürzung:** SchBrÜbkG
 **Ausfertigungsdatum:** 1929-12-24
@@ -9,6 +8,8 @@ einer Entschädigung für Arbeitslosigkeit infolge von Schiffbruch
 ### (XXXX) §§ 1 und 2
 
 ### § 3
+
+(1) ... Für die Durchführung des Übereinkommens sind die Seemannsordnung und das Handelsgesetzbuch maßgebend.
 
 (2)
 

@@ -26,6 +26,8 @@ Die Anteilsinhaber der Deutschen Siedlungs- und Landesrentenbank übernehmen das
 
 3. Freistaat Bayern: 178.141.
 
+Ferner steht der Bundesrepublik Deutschland und dem Freistaat Bayern eine Aktie in Bruchteilsgemeinschaft jeweils zur Hälfte zu.
+
 ### § 3 — Satzung
 
 Die Satzung der Aktiengesellschaft wird im Anhang zu diesem Gesetz festgestellt. Sie kann nach Maßgabe des Aktiengesetzes geändert werden.
@@ -76,9 +78,7 @@ Der Vorstand beruft die erste Hauptversammlung spätestens bis zum 31. März 200
 
 > (+++ § 9: Zur Anwendung vgl. § 14 Abs. 2 Satz 2 F. vom 14.07.2018 +++)
 
-### § 10 — Übergangsregelung für Schuldverschreibungen und
-Geschäfte der Deutschen Siedlungs- und Landesrentenbank
-sowie ihr gewährte Darlehen
+### § 10 — Übergangsregelung für Schuldverschreibungen und Geschäfte der Deutschen Siedlungs- und Landesrentenbank sowie ihr gewährte Darlehen
 
 (1) Die von der Deutschen Siedlungs- und Landesrentenbank begebenen Pfandbriefe, Kommunalobligationen, Genussscheine, nachrangigen Verbindlichkeiten und sonstigen Schuldverschreibungen gelten nach der Umwandlung als von der Aktiengesellschaft begeben. Die Aktiengesellschaft unterliegt hinsichtlich der von der Deutschen Siedlungs- und Landesrentenbank abgeschlossenen Geschäfte auch nach der Umwandlung den für öffentlich-rechtliche Kreditanstalten geltenden bankrechtlichen Vorschriften.
 
@@ -94,8 +94,7 @@ sowie ihr gewährte Darlehen
 
 Der Bund haftet für die Erfüllung der Verbindlichkeiten der Deutschen Siedlungs- und Landesrentenbank, soweit diese vor Eintragung der Aktiengesellschaft in das Handelsregister begründet worden sind. Die Gläubiger der Aktiengesellschaft können den Bund nur in Anspruch nehmen, soweit sie aus dem Vermögen der Aktiengesellschaft nicht befriedigt werden können.
 
-### § 12 — Regelungen für betriebliche Interessenvertretungen
-sowie sonstige Übergangsregelungen
+### § 12 — Regelungen für betriebliche Interessenvertretungen sowie sonstige Übergangsregelungen
 
 (1) Die Aufgaben des Betriebsrates in den Betrieben und Betriebsteilen der Aktiengesellschaft nimmt der bisherige Personalrat übergangsweise wahr. Das Übergangsmandat endet, sobald ein Betriebsrat gewählt und das Wahlergebnis bekannt gegeben ist, spätestens jedoch am 30. Juni 2000. Die vorstehenden Sätze gelten für die Jugend- und Auszubildendenvertretungen und die Schwerbehindertenvertretung der Deutschen Siedlungs- und Landesrentenbank entsprechend.
 

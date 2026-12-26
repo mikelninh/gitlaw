@@ -21,6 +21,8 @@ Im Rahmen des vom Bundesministerium für Gesundheit und Soziale Sicherung auf de
 
 4. nach § 84 Satz 1 des Bundesdisziplinargesetzes gegenüber Ruhestandsbeamtinnen und Ruhestandsbeamten die Disziplinarbefugnisse auszuüben, soweit die Geschäftsführung entsprechend der Nummer 1 zum Zeitpunkt des Eintritts in den Ruhestand zuständig war.
 
+Die Befugnisse des Vorstandes nach den §§ 35 und 43 des Bundesdisziplinargesetzes bleiben hiervon unberührt.
+
 ### II. — Vorbehaltsklausel
 
 Der Vorstand der Unfallkasse des Bundes behält sich vor, die nach Abschnitt I erteilten Befugnisse im Einzelfall und in jedem Stadium des Verfahrens selbst wahrzunehmen.

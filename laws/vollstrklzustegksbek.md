@@ -1,6 +1,4 @@
-# Bekanntmachung über die Zuständigkeit für die Erteilung der
-Vollstreckungsklausel zu Entscheidungen der Hohen Behörde und des Gerichtshofes
-der Europäischen Gemeinschaft für Kohle und Stahl
+# Bekanntmachung über die Zuständigkeit für die Erteilung der Vollstreckungsklausel zu Entscheidungen der Hohen Behörde und des Gerichtshofes der Europäischen Gemeinschaft für Kohle und Stahl
 
 **Abkürzung:** VollstrKlZustEGKSBek
 **Ausfertigungsdatum:** 1954-08-25

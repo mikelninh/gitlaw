@@ -12,7 +12,13 @@
 
 Diese Verordnung gilt für
 
-1. die Genehmigung der Errichtung oder erheblichen Modernisierung a)einer Feuerungsanlage zur Erzeugung von Strom mit einer Feuerungswärmeleistung von mehr als 20 MW,b)einer sonstigen Anlage, bei der Abwärme mit einem nutzbaren Temperaturniveau entsteht, mit einer Feuerungswärmeleistung von mehr als 20 MW,c)einer Feuerungsanlage zur Erzeugung von Wärme mit einer Feuerungswärmeleistung von mehr als 20 MW in einem bestehenden Fernwärme- oder Fernkältenetz, einer Feuerungsanlage zur Erzeugung von Strom mit einer Feuerungswärmeleistung von mehr als 20 MW, einer sonstigen Anlage, bei der Abwärme mit einem nutzbaren Temperaturniveau entsteht, mit einer Feuerungswärmeleistung von mehr als 20 MW, einer Feuerungsanlage zur Erzeugung von Wärme mit einer Feuerungswärmeleistung von mehr als 20 MW in einem bestehenden Fernwärme- oder Fernkältenetz,
+1. die Genehmigung der Errichtung oder erheblichen Modernisierung
+
+a) einer Feuerungsanlage zur Erzeugung von Strom mit einer Feuerungswärmeleistung von mehr als 20 MW,
+
+b) einer sonstigen Anlage, bei der Abwärme mit einem nutzbaren Temperaturniveau entsteht, mit einer Feuerungswärmeleistung von mehr als 20 MW,
+
+c) einer Feuerungsanlage zur Erzeugung von Wärme mit einer Feuerungswärmeleistung von mehr als 20 MW in einem bestehenden Fernwärme- oder Fernkältenetz,
 
 2. die Planfeststellung für ein neues Fernwärme- oder Fernkältenetz.
 
@@ -20,21 +26,45 @@ Diese Verordnung gilt für
 
 Im Sinne dieser Verordnung sind:
 
-1. „Kraft-Wärme-Kopplung“: Kraft-Wärme-Kopplung im Sinne des § 2 Nummer 13 des Kraft-Wärme-Kopplungsgesetzes;
+1. „Kraft-Wärme-Kopplung“:
 
-2. „wirtschaftlich vertretbarer Bedarf“: Bedarf, der die benötigte Wärme- oder Kühlungsleistung nicht überschreitet und der sonst durch andere Energieerzeugungsprozesse als Kraft-Wärme-Kopplung zu Marktbedingungen gedeckt würde;
+Kraft-Wärme-Kopplung im Sinne des § 2 Nummer 13 des Kraft-Wärme-Kopplungsgesetzes;
 
-3. „hocheffiziente Kraft-Wärme-Kopplung“: Kraft-Wärme-Kopplung, die den in Anhang II der Richtlinie 2012/27/EU des Europäischen Parlaments und des Rates vom 25. Oktober 2012 zur Energieeffizienz, zur Änderung der Richtlinien 2009/125/EG und 2010/30/EU und zur Aufhebung der Richtlinien 2004/8/EG und 2006/32/EG (ABl. L 315 vom 14.11.2012, S. 1) festgelegten Kriterien entspricht;
+2. „wirtschaftlich vertretbarer Bedarf“:
 
-4. „Fernwärmenetz“: Wärmenetz im Sinne des § 2 Nummer 32 des Kraft-Wärme-Kopplungsgesetzes;
+Bedarf, der die benötigte Wärme- oder Kühlungsleistung nicht überschreitet und der sonst durch andere Energieerzeugungsprozesse als Kraft-Wärme-Kopplung zu Marktbedingungen gedeckt würde;
 
-5. „Fernkältenetz“: Kältenetz im Sinne des § 2 Nummer 10 des Kraft-Wärme-Kopplungsgesetzes;
+3. „hocheffiziente Kraft-Wärme-Kopplung“:
 
-6. „Trasse“: Trasse im Sinne des § 2 Nummer 29 des Kraft-Wärme-Kopplungsgesetzes;
+Kraft-Wärme-Kopplung, die den in Anhang II der Richtlinie 2012/27/EU des Europäischen Parlaments und des Rates vom 25. Oktober 2012 zur Energieeffizienz, zur Änderung der Richtlinien 2009/125/EG und 2010/30/EU und zur Aufhebung der Richtlinien 2004/8/EG und 2006/32/EG (ABl. L 315 vom 14.11.2012, S. 1) festgelegten Kriterien entspricht;
 
-7. „erhebliche Modernisierung“: wesentliche Änderung, deren Kosten mehr als 50 Prozent der Investitionskosten für eine neue vergleichbare Anlage betragen; der Einbau von Ausrüstungen für die Abscheidung des von einer Anlage gemäß § 1 Nummer 1 erzeugten Kohlendioxid im Hinblick auf seine geologische Speicherung gemäß dem Kohlendioxid-Speicherung-und-Transport-Gesetz gilt nicht als erhebliche Modernisierung;
+4. „Fernwärmenetz“:
 
-8. „effiziente Fernwärme- oder Fernkälteversorgung“: Versorgung über ein Fernwärme- oder Fernkältesystem mit einer Nutzung von mindestens a)50 Prozent erneuerbare Energien,b)50 Prozent Abwärme,c)75 Prozent Wärme aus Kraft-Wärme-Kopplung oderd)50 Prozent einer Kombination dieser Energien und dieser Wärme. 50 Prozent erneuerbare Energien, 50 Prozent Abwärme, 75 Prozent Wärme aus Kraft-Wärme-Kopplung oder 50 Prozent einer Kombination dieser Energien und dieser Wärme.
+Wärmenetz im Sinne des § 2 Nummer 32 des Kraft-Wärme-Kopplungsgesetzes;
+
+5. „Fernkältenetz“:
+
+Kältenetz im Sinne des § 2 Nummer 10 des Kraft-Wärme-Kopplungsgesetzes;
+
+6. „Trasse“:
+
+Trasse im Sinne des § 2 Nummer 29 des Kraft-Wärme-Kopplungsgesetzes;
+
+7. „erhebliche Modernisierung“:
+
+wesentliche Änderung, deren Kosten mehr als 50 Prozent der Investitionskosten für eine neue vergleichbare Anlage betragen; der Einbau von Ausrüstungen für die Abscheidung des von einer Anlage gemäß § 1 Nummer 1 erzeugten Kohlendioxid im Hinblick auf seine geologische Speicherung gemäß dem Kohlendioxid-Speicherung-und-Transport-Gesetz gilt nicht als erhebliche Modernisierung;
+
+8. „effiziente Fernwärme- oder Fernkälteversorgung“:
+
+Versorgung über ein Fernwärme- oder Fernkältesystem mit einer Nutzung von mindestens
+
+a) 50 Prozent erneuerbare Energien,
+
+b) 50 Prozent Abwärme,
+
+c) 75 Prozent Wärme aus Kraft-Wärme-Kopplung oder
+
+d) 50 Prozent einer Kombination dieser Energien und dieser Wärme.
 
 ## Abschnitt 2: Kosten-Nutzen-Vergleich
 
@@ -51,6 +81,8 @@ Im Sinne dieser Verordnung sind:
 1. Anlagen, die in der Nähe einer nach § 11 des Kohlendioxid-Speicherung-und-Transport-Gesetzes zugelassenen geologischen Speicherstätte angesiedelt werden müssen und
 
 2. Feuerungsanlagen zur Erzeugung von Strom, die im gleitenden Durchschnitt über einen Zeitraum von fünf Jahren unter 1 500 Betriebsstunden jährlich in Betrieb sind.
+
+Die zuständige Behörde prüft bei der Genehmigung der Errichtung oder erheblichen Modernisierung einer Anlage nach Satz 1, ob die in Satz 1 genannten Voraussetzungen vorliegen. Bei Anlagen nach Satz 1 Nummer 2 ist bei der Genehmigung durch den Anlagenbetreiber ein geeigneter Nachweis insbesondere in Form eines Sachverständigengutachtens oder eines Testats eines Wirtschaftsprüfers darüber zu erbringen, dass die betriebswirtschaftliche Kalkulation der Anlage im Hinblick auf die Betriebsstunden auf Szenarien basiert, die unter der genannten Schwelle liegen. Der Anlagenbetreiber muss der zuständigen Behörde auf Verlangen Belege darüber vorlegen, dass die Grenze von 1 500 Betriebsstunden jährlich im gleitenden Durchschnitt über einen Zeitraum von fünf Jahren unterschritten wird.
 
 (5) Die Vorlage der in den Absätzen 1 bis 3 genannten Unterlagen entfällt bei Anlagen nach § 1 Nummer 1 Buchstabe b und c, wenn
 

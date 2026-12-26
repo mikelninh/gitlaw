@@ -2,7 +2,7 @@
 
 **Abkürzung:** GAPInVeKoSV
 **Ausfertigungsdatum:** 2022-12-19
-**Stand:** Zuletzt geändert durch Art. 1 V v. 30.4.2025 I Nr. 128
+**Stand:** Zuletzt geändert durch Art. 2 V v. 12.8.2026 I Nr. 237
 
 ---
 
@@ -38,7 +38,17 @@ Diese Verordnung dient der Durchführung
 
 3. des GAP-Integriertes Verwaltungs- und Kontrollsystem-Gesetzes,
 
-4. des GAP-Direktzahlungen-Gesetzes und der GAP-Direktzahlungen-Verordnung hinsichtlich der Direktzahlungen für a)die Einkommensgrundstützung,b)die Umverteilungseinkommensstützung,c)die Junglandwirte-Einkommensstützung,d)alle Öko-Regelungen,e)alle gekoppelten Einkommensstützungen, die Einkommensgrundstützung, die Umverteilungseinkommensstützung, die Junglandwirte-Einkommensstützung, alle Öko-Regelungen, alle gekoppelten Einkommensstützungen,
+4. des GAP-Direktzahlungen-Gesetzes und der GAP-Direktzahlungen-Verordnung hinsichtlich der Direktzahlungen für
+
+a) die Einkommensgrundstützung,
+
+b) die Umverteilungseinkommensstützung,
+
+c) die Junglandwirte-Einkommensstützung,
+
+d) alle Öko-Regelungen,
+
+e) alle gekoppelten Einkommensstützungen,
 
 5. des GAP-Konditionalitäten-Gesetzes und der zu seiner Durchführung erlassenen Rechtsverordnung.
 
@@ -90,6 +100,8 @@ Sofern ein Betrieb nach dem Einreichen des Sammelantrags und vor Erfüllung alle
 
 4. ein Flurstück als eine im Kataster abgegrenzte Fläche.
 
+Ackerland, Dauergrünland und Dauerkulturflächen sind als Hauptbodennutzungen geografisch getrennt zu erfassen durch Bildung gesonderter Polygone innerhalb der bestehenden Referenzparzellen oder durch Bildung gesonderter Referenzparzellen. Gesonderte Referenzparzellen sind auch zu bilden für förderfähige Flächen im Sinne des § 11 Absatz 1 Nummer 3 der GAP-Direktzahlungen-Verordnung.
+
 (2) Zur Kennzeichnung der Referenzparzellen durch die zuständige Behörde ist der in der Anlage bezeichnete Flächenidentifikator zu verwenden.
 
 (3) Für jede Referenzparzelle ist jeweils die förderfähige Höchstfläche für die in § 1 Nummer 4 Buchstabe a bis c bezeichneten Direktzahlungen zu verzeichnen.
@@ -122,6 +134,8 @@ Das Flächenüberwachungssystem ist bei allen Direktzahlungen nach § 1 Nummer 4
 
 2. die entsprechenden geografischen Unterlagen zur Identifizierung seiner landwirtschaftlichen Flächen, seiner Landschaftselemente und seiner Flächen nach § 11 Absatz 1 Nummer 3 der GAP-Direktzahlungen-Verordnung (geodatenbasiertes Antragssystem).
 
+Die zuständige Behörde hat die geografischen Unterlagen über eine auf einem geografischen Informationssystem basierende Anwendung, über die die geografischen und alphanumerischen Daten der betreffenden Flächen verarbeitet werden können, zu übermitteln.
+
 (2) Die zuständige Behörde hat dem Betriebsinhaber für den Sammelantrag, sofern er die Zahlung für Mutterschafe und -ziegen oder die Zahlung für Mutterkühe (gekoppelte Einkommensstützungen) beantragt, ein elektronisches Formular zur Identifizierung aller für diese Direktzahlungen relevanten Tiere bereitzustellen (tierbezogenes Antragssystem) und dieses soweit vorauszufüllen, wie es ihr technisch und anhand der vorliegenden Informationen möglich ist.
 
 (3) Der Betriebsinhaber hat im Sammelantrag insbesondere anzugeben
@@ -129,6 +143,8 @@ Das Flächenüberwachungssystem ist bei allen Direktzahlungen nach § 1 Nummer 4
 1. alle Flächen, für die der Betriebsinhaber Direktzahlungen beantragt (angemeldete Flächen), und
 
 2. alle Tiere, für die der Betriebsinhaber Direktzahlungen beantragt (angemeldete Tiere).
+
+Der Betriebsinhaber hat in den Antragssystemen nach Absatz 1 Satz 1 Nummer 2 in Verbindung mit Satz 2 und nach Absatz 2 für den Sammelantrag unzutreffende oder nicht mehr zutreffende Angaben zu berichtigen, unvollständige Angaben zu vervollständigen und die übrigen Angaben zu bestätigen.
 
 (4) Sofern der Betriebsinhaber den Sammelantrag nicht unter Verwendung der Antragssysteme nach Absatz 1 Satz 1 Nummer 2 in Verbindung mit Satz 2 und Absatz 2 einreichen kann, kann die zuständige Behörde zur Vermeidung einer unbilligen Härte die zur Verwendung der Antragssysteme nach Absatz 1 Satz 1 Nummer 2 in Verbindung mit Satz 2 und Absatz 2 erforderliche technische Hilfe zur Verfügung stellen. Eine unbillige Härte liegt insbesondere vor, wenn der Antragssteller glaubhaft darlegt, dass ihm die Verwendung der Antragssysteme nach Absatz 1 Satz 1 Nummer 2 in Verbindung mit Satz 2 und Absatz 2 unter keinen Umständen zumutbar ist, wobei die Gründe für die unbillige Härte abschließend darzulegen sind.
 
@@ -158,7 +174,7 @@ Der Betriebsinhaber hat im Sammelantrag anzugeben:
 
 11. im Falle mehrerer Betriebsstätten den Namen, die Anschrift und die nach der Viehverkehrsverordnung vergebenen Registriernummern dieser Betriebsstätten,
 
-12. im Falle einer Bevollmächtigung den Namen und die Anschrift sowie die E-Mail-Adresse des Bevollmächtigten.
+12. im Falle einer Bevollmächtigung den Namen und die Anschrift, die E-Mail-Adresse des Bevollmächtigten sowie die Bankverbindung des Bevollmächtigten, sofern diese für die Abwicklung erforderlich sind.
 
 ### § 10 — Angaben zum aktiven Betriebsinhaber
 
@@ -172,6 +188,8 @@ Der Betriebsinhaber hat im Sammelantrag anzugeben:
 
 3. bei Angabe eines Falls nach § 8 Nummer 5 der GAP-Direktzahlungen-Verordnung eine Erklärung, dass er aufgrund seines Antrags für das Jahr vor dem Jahr der Antragstellung vor Anwendung von Sanktionen keinen Anspruch auf Direktzahlungen von über 5 000 Euro hatte.
 
+In den Fällen nach § 8 Nummer 1 bis 5 und Nummer 7 der GAP-Direktzahlungen-Verordnung ist ein geeigneter Nachweis über das Vorliegen des jeweiligen Falls zum Zeitpunkt der Antragstellung vorzulegen, sofern dieser Nachweis der zuständigen Behörde nicht bereits vorliegt. Ein geeigneter Nachweis ist in den Fällen nach § 8 Nummer 1 bis 3 der GAP-Direktzahlungen-Verordnung der Beleg über die Beitragszahlung oder, soweit dieser noch nicht vorliegt, ein Beleg über den Beginn der Zuständigkeit der jeweiligen Unfallversicherung.
+
 ### § 11 — Flächenbezogene Angaben
 
 (1) Der Betriebsinhaber hat unter Angabe der von der zuständigen Behörde vorgesehenen Nutzungscodes folgende Informationen im Sammelantrag anzugeben:
@@ -179,6 +197,30 @@ Der Betriebsinhaber hat im Sammelantrag anzugeben:
 1. alle landwirtschaftlichen Parzellen des Betriebes,
 
 2. sämtliche Flächen des Betriebes nach § 11 Absatz 1 Nummer 3 der GAP-Direktzahlungen-Verordnung.
+
+Er hat dabei besonders zu bezeichnen:
+
+1. Flächen, die für den Anbau von Hanf genutzt werden, unter Angabe der Saatgutsorte und der verwendeten Saatgutmengen in Kilogramm je Hektar,
+
+2. Dauergrünlandflächen,
+
+3. nicht unter Nummer 2 erfasste Flächen, die für den Anbau von Gras oder anderen Grünfutterpflanzen genutzt werden,
+
+4. landwirtschaftliche Flächen, die nicht für eine landwirtschaftliche Tätigkeit nach § 3 Absatz 1 Nummer 1 und 2 der GAP-Direktzahlungen-Verordnung genutzt werden,
+
+5. Flächen nach § 11 Absatz 1 Nummer 3 der GAP-Direktzahlungen-Verordnung, getrennt nach den Buchstaben a, b, c und d,
+
+6. Flächen, für die ein Antrag auf Einkommensgrundstützung gestellt wird,
+
+7. landwirtschaftliche Flächen mit ökologischem Landbau nach der Verordnung (EU) 2018/848
+
+8. landwirtschaftliche Flächen mit Agri-Photovoltaik-Anlagen im Sinne des § 12 Absatz 5 der GAP-Direktzahlungen-Verordnung,
+
+9. mit anderen Betriebsinhabern gemeinsam genutzte Flächen unter Angabe seines Anteils an der Nutzung,
+
+10. Flächen, die voraussichtlich nicht jederzeit während des Kalenderjahres die Voraussetzungen einer förderfähigen Fläche gemäß § 11 GAPDZV erfüllen werden.
+
+Sofern eine Fläche, die für den Anbau von Hanf genutzt werden soll, nicht bereits nach den Bestimmungen des Satzes 2 besonders zu bezeichnen ist, ist diese zusätzlich besonders zu bezeichnen und die für die Aussaat vorgesehene Sorte anzugeben.
 
 (2) Im Falle der Nutzung einer landwirtschaftlichen Fläche, für die ein Antrag auf Direktzahlungen gestellt wird, auch für eine nichtlandwirtschaftliche Tätigkeit, die vor dem Zeitpunkt der Antragstellung im Antragsjahr begonnen oder stattgefunden hat, hat der Betriebsinhaber im Sammelantrag Folgendes anzugeben:
 
@@ -191,6 +233,12 @@ Der Betriebsinhaber hat im Sammelantrag anzugeben:
 1. Dauergrünlandflächen für die Lagerung von Holz,
 
 2. landwirtschaftliche Flächen für Wintersport.
+
+Ausgenommen von der Pflicht zur Angabe nach Absatz 2 ist ferner
+
+1. die Nutzung landwirtschaftlicher Flächen zur Lagerung von Erzeugnissen aus der landwirtschaftlichen Tätigkeit des Betriebsinhabers oder von Betriebsmitteln für die landwirtschaftliche Tätigkeit des Betriebsinhabers, sofern die Erzeugnisse oder Betriebsmittel nicht länger als 90 aufeinanderfolgende Tage im Kalenderjahr gelagert werden,
+
+2. die Nutzung landwirtschaftlicher Flächen im Rahmen von Pflegearbeiten an angrenzenden Gehölzen oder Gewässern einschließlich der Lagerung des dabei anfallenden Schnittgutes oder des Aushubs für nicht länger als 90 aufeinanderfolgende Tage.
 
 (4) Im Falle der Nutzung einer landwirtschaftlichen Fläche, für die ein Antrag auf Direktzahlungen gestellt wird, mit einer Anlage zur Nutzung solarer Strahlungsenergie, ist ein geeigneter Nachweis vorzulegen, sofern geltend gemacht wird, dass es sich bei dieser Anlage um eine Agri-Photovoltaik-Anlage nach § 12 Absatz 5 der GAP-Direktzahlungen-Verordnung handelt. Von dem Nachweis nach Satz 1 ist abzusehen, sofern ein weiterhin zutreffender Nachweis bereits früher vorgelegt wurde.
 
@@ -206,7 +254,7 @@ Sofern der Betriebsinhaber im Sammelantrag eine landwirtschaftliche Fläche mit 
 
 3. anzugeben, ob der Anbau der Gehölzpflanzen in Streifen erfolgt und, sofern dies der Fall ist, die Anzahl und Lage der Streifen, sowie zu bestätigen, dass der Anteil der Fläche der Streifen an der landwirtschaftlichen Fläche nicht über 40 Prozent liegt, und
 
-4. Erläuterungen dazu zu machen, dass die Gehölzpflanzen mit dem vorrangigen Ziel der Rohstoffgewinnung oder Nahrungsmittelproduktion angebaut werden,
+4. anzugeben, dass die Gehölzpflanzen mit dem vorrangigen Ziel der Rohstoffgewinnung oder Nahrungsmittelproduktion angebaut werden,
 
 5. zu erklären, dass die Angaben nach den Nummern 2 und 3 keine Gehölzflächen betreffen, die am 31. Dezember 2022 einem Beseitigungsverbot nach den in § 4 Absatz 3 der GAP-Direktzahlungen-Verordnung genannten Verordnungen unterlagen.
 
@@ -216,7 +264,27 @@ Sofern der Betriebsinhaber Zahlungen für eine Öko-Regelung oder mehrere Öko-R
 
 1. eine Erklärung, zur Einhaltung welcher Öko-Regelung oder Öko-Regelungen er sich verpflichtet,
 
-2. bei einem Antrag auf Zahlungen für eine Öko-Regelung nach a)§ 20 Absatz 1 Nummer 1 Buchstabe a des GAP-Direktzahlungen-Gesetzes: Flächen nach Lage und Größe,b)§ 20 Absatz 1 Nummer 1 Buchstabe b des GAP-Direktzahlungen-Gesetzes: Blühflächen und -streifen nach Lage und Größe und Angabe des Jahres der Aussaat sowie der Kategorie der Saatgutmischung nach Nummer 1.2.5 der Anlage 5 zur GAP-Direktzahlungen-Verordnung,c)§ 20 Absatz 1 Nummer 1 Buchstabe c des GAP-Direktzahlungen-Gesetzes: die Angaben nach Buchstabe b,d)§ 20 Absatz 1 Nummer 1 Buchstabe d des GAP-Direktzahlungen-Gesetzes: Altgrasstreifen und -flächen nach Lage und Größe,e)§ 20 Absatz 1 Nummer 2 des GAP-Direktzahlungen-Gesetzes: für das gesamte Ackerland mit Ausnahme des brachliegenden Ackerlandes die Kulturarten nach Nutzungscode, die im Zeitraum vom 1. Juni bis zum 15. Juli des Antragsjahres am längsten auf der jeweiligen Fläche stehen als Hauptfruchtart im Sinne der Anlage 5 Nummer 2 zur GAP-Direktzahlungen-Verordnung sowie die Flächen nach Lage und Größe,f)§ 20 Absatz 1 Nummer 3 des GAP-Direktzahlungen-Gesetzes: Flächen der Gehölzstreifen nach Lage und Größe, Anzahl der Gehölzstreifen,g)§ 20 Absatz 1 Nummer 4 des GAP-Direktzahlungen-Gesetzes: voraussichtliche durchschnittliche Tierzahl je raufutterfressender Tierart gemäß dem in Anlage 5 Nummer 4.2 der GAP-Direktzahlungen-Verordnung aufgeführten Berechnungsschlüssel im Antragsjahr im Gesamtbetrieb und die Dauergrünlandflächen nach Lage und Größe,h)§ 20 Absatz 1 Nummer 5 des GAP-Direktzahlungen-Gesetzes: Flächen nach Lage und Größe und die Erklärung, dass mindestens vier der zulässigen Pflanzenarten oder Artengruppen aus der vom Belegenheitsland der Fläche durch Rechtsverordnung auf Grund von § 17 Absatz 3 der GAP-Direktzahlungen-Verordnung geregelten Liste der Kennarten oder Kennartengruppen des artenreichen Grünlands auf diesen Flächen vorkommen,i)§ 20 Absatz 1 Nummer 6 des GAP-Direktzahlungen-Gesetzes: Flächen nach Lage und Größe,j)§ 20 Absatz 1 Nummer 7 des GAP-Direktzahlungen-Gesetzes: Flächen nach Lage und Größe. § 20 Absatz 1 Nummer 1 Buchstabe a des GAP-Direktzahlungen-Gesetzes: Flächen nach Lage und Größe, § 20 Absatz 1 Nummer 1 Buchstabe b des GAP-Direktzahlungen-Gesetzes: Blühflächen und -streifen nach Lage und Größe und Angabe des Jahres der Aussaat sowie der Kategorie der Saatgutmischung nach Nummer 1.2.5 der Anlage 5 zur GAP-Direktzahlungen-Verordnung, § 20 Absatz 1 Nummer 1 Buchstabe c des GAP-Direktzahlungen-Gesetzes: die Angaben nach Buchstabe b, § 20 Absatz 1 Nummer 1 Buchstabe d des GAP-Direktzahlungen-Gesetzes: Altgrasstreifen und -flächen nach Lage und Größe, § 20 Absatz 1 Nummer 2 des GAP-Direktzahlungen-Gesetzes: für das gesamte Ackerland mit Ausnahme des brachliegenden Ackerlandes die Kulturarten nach Nutzungscode, die im Zeitraum vom 1. Juni bis zum 15. Juli des Antragsjahres am längsten auf der jeweiligen Fläche stehen als Hauptfruchtart im Sinne der Anlage 5 Nummer 2 zur GAP-Direktzahlungen-Verordnung sowie die Flächen nach Lage und Größe, § 20 Absatz 1 Nummer 3 des GAP-Direktzahlungen-Gesetzes: Flächen der Gehölzstreifen nach Lage und Größe, Anzahl der Gehölzstreifen, § 20 Absatz 1 Nummer 4 des GAP-Direktzahlungen-Gesetzes: voraussichtliche durchschnittliche Tierzahl je raufutterfressender Tierart gemäß dem in Anlage 5 Nummer 4.2 der GAP-Direktzahlungen-Verordnung aufgeführten Berechnungsschlüssel im Antragsjahr im Gesamtbetrieb und die Dauergrünlandflächen nach Lage und Größe, § 20 Absatz 1 Nummer 5 des GAP-Direktzahlungen-Gesetzes: Flächen nach Lage und Größe und die Erklärung, dass mindestens vier der zulässigen Pflanzenarten oder Artengruppen aus der vom Belegenheitsland der Fläche durch Rechtsverordnung auf Grund von § 17 Absatz 3 der GAP-Direktzahlungen-Verordnung geregelten Liste der Kennarten oder Kennartengruppen des artenreichen Grünlands auf diesen Flächen vorkommen, § 20 Absatz 1 Nummer 6 des GAP-Direktzahlungen-Gesetzes: Flächen nach Lage und Größe, § 20 Absatz 1 Nummer 7 des GAP-Direktzahlungen-Gesetzes: Flächen nach Lage und Größe.
+2. bei einem Antrag auf Zahlungen für eine Öko-Regelung nach
+
+a) § 20 Absatz 1 Nummer 1 Buchstabe a des GAP-Direktzahlungen-Gesetzes: Flächen nach Lage und Größe und, sofern diese Flächen mehr als 8 Prozent des förderfähigen Ackerlandes des Betriebes, aber nicht mehr als 1 Hektar, ausmachen und kein Fall der Anlage 5 Nummer 1.1.1 Satz 3 Buchstabe a oder b der GAP-Direktzahlungen-Verordnung vorliegt, die Erklärung, dass dem Betriebsinhaber für mindestens eine Fläche, die er im Sammelantrag nach § 5 des GAP-Integriertes Verwaltungs- und Kontrollsystem-Gesetzes für das Antragsjahr angegeben hat, eine im Antragsjahr gültige Wiederbepflanzungsgenehmigung gemäß § 6 Absatz 1 Satz 1 des Weingesetzes erteilt worden ist,
+
+b) § 20 Absatz 1 Nummer 1 Buchstabe b des GAP-Direktzahlungen-Gesetzes: Blühflächen und -streifen nach Lage und Größe und Angabe des Jahres der Aussaat sowie der Kategorie der Saatgutmischung nach Nummer 1.2.5 der Anlage 5 zur GAP-Direktzahlungen-Verordnung,
+
+c) § 20 Absatz 1 Nummer 1 Buchstabe c des GAP-Direktzahlungen-Gesetzes: die Angaben nach Buchstabe b,
+
+d) § 20 Absatz 1 Nummer 1 Buchstabe d des GAP-Direktzahlungen-Gesetzes: Altgrasstreifen und -flächen nach Lage und Größe,
+
+e) § 20 Absatz 1 Nummer 2 des GAP-Direktzahlungen-Gesetzes: für das gesamte Ackerland mit Ausnahme des brachliegenden Ackerlandes die Kulturarten nach Nutzungscode, die im Zeitraum vom 1. Juni bis zum 15. Juli des Antragsjahres am längsten auf der jeweiligen Fläche stehen als Hauptfruchtart im Sinne der Anlage 5 Nummer 2 zur GAP-Direktzahlungen-Verordnung sowie die Flächen nach Lage und Größe,
+
+f) § 20 Absatz 1 Nummer 3 des GAP-Direktzahlungen-Gesetzes: Flächen der Gehölzstreifen nach Lage und Größe, Anzahl der Gehölzstreifen,
+
+g) § 20 Absatz 1 Nummer 4 des GAP-Direktzahlungen-Gesetzes: voraussichtliche durchschnittliche Tierzahl je raufutterfressender Tierart gemäß dem in Anlage 5 Nummer 4.2 der GAP-Direktzahlungen-Verordnung aufgeführten Berechnungsschlüssel im Antragsjahr im Gesamtbetrieb und die Dauergrünlandflächen nach Lage und Größe,
+
+h) § 20 Absatz 1 Nummer 5 des GAP-Direktzahlungen-Gesetzes: Flächen nach Lage und Größe und die Erklärung, dass mindestens vier der zulässigen Pflanzenarten oder Artengruppen aus der vom Belegenheitsland der Fläche durch Rechtsverordnung auf Grund von § 17 Absatz 3 der GAP-Direktzahlungen-Verordnung geregelten Liste der Kennarten oder Kennartengruppen des artenreichen Grünlands auf diesen Flächen vorkommen,
+
+i) § 20 Absatz 1 Nummer 6 des GAP-Direktzahlungen-Gesetzes: Flächen nach Lage und Größe,
+
+j) § 20 Absatz 1 Nummer 7 des GAP-Direktzahlungen-Gesetzes: Flächen nach Lage und Größe.
 
 > § 13 Nr. 2 Buchstabe d Kursivdruck: Auf Grund offensichtlicher Unrichtigkeit wird das Wort "Altgrastreifen" durch das Wort "Altgrasstreifen" ersetzt
 
@@ -240,7 +308,7 @@ Sofern der Betriebsinhaber Zahlungen für eine Öko-Regelung oder mehrere Öko-R
 
 ### § 15 — Besondere Angaben und Unterlagen bei Anbau von Nutzhanf
 
-(1) Sofern der Betriebsinhaber Direktzahlungen für Flächen beantragt, auf denen Hanf angebaut werden soll, hat er mit dem Sammelantrag elektronisch einzureichen:
+(1) Sofern der Betriebsinhaber Direktzahlungen für Flächen beantragt, auf denen Hanf angebaut werden soll, hat er einzureichen:
 
 1. das amtliche Etikett des Saatguts nach § 29 Absatz 2 der Saatgutverordnung oder
 
@@ -272,6 +340,8 @@ Sofern der Betriebsinhaber Flächen mit Niederwald mit Kurzumtrieb im Sinne des 
 
 3. die Arten der angebauten Gehölzpflanzen.
 
+Satz 1 findet keine Anwendung, soweit der Antragsteller diese Angaben in einem nach dem 1. Januar 2023 eingereichten Sammelantrag bereits gemacht hat und diese weiterhin zutreffen.
+
 ### § 18 — Erklärung bei Beantragung der Umverteilungseinkommensstützung
 
 Sofern der Betriebsinhaber die Umverteilungseinkommensstützung beantragt, hat er im Sammelantrag für den Fall, dass er seinen Betrieb nach dem 1. Juni 2018 aufgespalten hat oder sein Betrieb aus einer solchen Aufspaltung hervorgegangen ist, zusätzlich zu erklären, dass diese Aufspaltung nicht einzig den Zweck verfolgt, die Umverteilungseinkommensstützung zu erhalten.
@@ -280,7 +350,11 @@ Sofern der Betriebsinhaber die Umverteilungseinkommensstützung beantragt, hat e
 
 (1) Sofern der Betriebsinhaber eine natürliche Person ist und kein Fall des § 16 Absatz 4 Satz 1 des GAP-Direktzahlungen-Gesetzes vorliegt, hat er bei erstmaliger Beantragung der Junglandwirte-Einkommensstützung
 
-1. im Sammelantrag zu erklären, dass er a)für keines der Jahre, für die die Verordnung (EU) Nr. 1307/2013 angewendet worden ist, Unterstützung nach deren Artikel 50 erhalten hat,b)nicht als natürliche Person für einen anderen Betriebsinhaber für die Gewährung der Junglandwirte-Einkommensstützung berücksichtigt wird oder in früheren Jahren worden ist, für keines der Jahre, für die die Verordnung (EU) Nr. 1307/2013 angewendet worden ist, Unterstützung nach deren Artikel 50 erhalten hat, nicht als natürliche Person für einen anderen Betriebsinhaber für die Gewährung der Junglandwirte-Einkommensstützung berücksichtigt wird oder in früheren Jahren worden ist,
+1. im Sammelantrag zu erklären, dass er
+
+a) für keines der Jahre, für die die Verordnung (EU) Nr. 1307/2013 angewendet worden ist, Unterstützung nach deren Artikel 50 erhalten hat,
+
+b) nicht als natürliche Person für einen anderen Betriebsinhaber für die Gewährung der Junglandwirte-Einkommensstützung berücksichtigt wird oder in früheren Jahren worden ist,
 
 2. im Sammelantrag den Zeitpunkt anzugeben, zu dem er sich erstmals in einem landwirtschaftlichen Betrieb als Betriebsleiter niedergelassen hat,
 
@@ -294,13 +368,21 @@ Sofern der Betriebsinhaber die Umverteilungseinkommensstützung beantragt, hat e
 
 2. im Sammelantrag zu erklären, dass er seit der Gründung seines Betriebes erstmalig von einer oder mehreren natürlichen Personen kontrolliert wird, die zum Zeitpunkt der Antragstellung die Voraussetzungen des § 12 Absatz 2 des GAP-Direktzahlungen-Gesetzes und des § 9 der GAP-Direktzahlungen-Verordnung erfüllen,
 
-3. im Sammelantrag für jede natürliche Person, für die die Voraussetzungen des § 12 Absatz 2 des GAP-Direktzahlungen-Gesetzes und des § 9 der GAP-Direktzahlungen-Verordnung vorliegen, a)den Namen, das Geburtsdatum und den Zeitpunkt anzugeben, zu dem die Person die Kontrolle im Sinne des § 12 Absatz 2 Satz 1 des GAP-Direktzahlungen-Gesetzes übernommen hat,b)zu erklären, dass die natürliche Person sich nicht zuvor in einem landwirtschaftlichen Betrieb als Betriebsleiter niedergelassen hat und nicht zuvor einen Betriebsinhaber in einer anderen Rechtsform als der einer natürlichen Person kontrolliert hat,c)anzugeben, welche nach § 9 der GAP-Direktzahlungen-Verordnung erforderliche Ausbildung oder Qualifikation vorliegt,d)zu erklären, dass diese nicht als natürliche Person für einen anderen Betriebsinhaber für die Gewährung der Junglandwirte-Einkommensstützung berücksichtigt wird oder in früheren Jahren berücksichtigt worden ist, den Namen, das Geburtsdatum und den Zeitpunkt anzugeben, zu dem die Person die Kontrolle im Sinne des § 12 Absatz 2 Satz 1 des GAP-Direktzahlungen-Gesetzes übernommen hat, zu erklären, dass die natürliche Person sich nicht zuvor in einem landwirtschaftlichen Betrieb als Betriebsleiter niedergelassen hat und nicht zuvor einen Betriebsinhaber in einer anderen Rechtsform als der einer natürlichen Person kontrolliert hat, anzugeben, welche nach § 9 der GAP-Direktzahlungen-Verordnung erforderliche Ausbildung oder Qualifikation vorliegt, zu erklären, dass diese nicht als natürliche Person für einen anderen Betriebsinhaber für die Gewährung der Junglandwirte-Einkommensstützung berücksichtigt wird oder in früheren Jahren berücksichtigt worden ist,
+3. im Sammelantrag für jede natürliche Person, für die die Voraussetzungen des § 12 Absatz 2 des GAP-Direktzahlungen-Gesetzes und des § 9 der GAP-Direktzahlungen-Verordnung vorliegen,
+
+a) den Namen, das Geburtsdatum und den Zeitpunkt anzugeben, zu dem die Person die Kontrolle im Sinne des § 12 Absatz 2 Satz 1 des GAP-Direktzahlungen-Gesetzes übernommen hat,
+
+b) zu erklären, dass die natürliche Person sich nicht zuvor in einem landwirtschaftlichen Betrieb als Betriebsleiter niedergelassen hat und nicht zuvor einen Betriebsinhaber in einer anderen Rechtsform als der einer natürlichen Person kontrolliert hat,
+
+c) anzugeben, welche nach § 9 der GAP-Direktzahlungen-Verordnung erforderliche Ausbildung oder Qualifikation vorliegt,
+
+d) zu erklären, dass diese nicht als natürliche Person für einen anderen Betriebsinhaber für die Gewährung der Junglandwirte-Einkommensstützung berücksichtigt wird oder in früheren Jahren berücksichtigt worden ist,
 
 4. im Sammelantrag die rechtlichen und tatsächlichen Verhältnisse darzulegen, aus denen sich ergibt, dass die Voraussetzungen für die Gewährung der Junglandwirte-Einkommensstützung zum Zeitpunkt der Antragstellung vorliegen,
 
 5. das Vorliegen der nach § 9 der GAP-Direktzahlungen-Verordnung erforderlichen Ausbildung oder Qualifikation zum Zeitpunkt der Antragstellung nachzuweisen, insbesondere durch Vorlage von Abschlusszeugnissen, Teilnahmebescheinigungen, Arbeitsverträgen, Gesellschaftsverträgen oder Belegen über die krankenversicherungspflichtige Tätigkeit als mithelfender Familienangehöriger, und
 
-6. die Erklärungen und Darlegungen nach Nummer 2 und 4 durch geeignete Nachweise zu belegen, im Fall der Nummer 4 insbesondere durch eine Kopie des Gesellschaftsvertrags, der Satzung oder einer mit dieser vergleichbaren Urkunde, die dem Betriebsinhaber zugrunde liegt, sowie sonstiger Beschlüsse oder Auszüge aus amtlichen Registern.
+6. die Erklärungen und Darlegungen nach den Nummern 2 und 4 durch geeignete Nachweise zu belegen, im Fall der Nummer 4 insbesondere durch eine Kopie des Gesellschaftsvertrags, der Satzung oder einer mit dieser vergleichbaren Urkunde, die dem Betriebsinhaber zugrunde liegt, sowie sonstiger Beschlüsse oder Auszüge aus amtlichen Registern, es sei denn, dass diese Nachweise der zuständigen Behörde bereits vorliegen und sich die tatsächlichen oder rechtlichen Verhältnisse seit ihrer Einreichung nicht geändert haben.
 
 ### § 20 — Angaben bei einem Antrag auf Junglandwirte-Einkommensstützung im Fall des § 16 Absatz 4 Satz 1 des GAP-Direktzahlungen-Gesetzes
 
@@ -308,7 +390,11 @@ Sofern der Betriebsinhaber die Umverteilungseinkommensstützung beantragt, hat e
 
 (2) Sofern der Betriebsinhaber keine natürliche Person ist und er die Zahlung für Junglandwirte nach Artikel 50 der Verordnung (EU) 2013/1307 erhalten hat, hat er bei Beantragung der Junglandwirte-Einkommensstützung zusätzlich
 
-1. im Sammelantrag a)anzugeben, welche natürliche Person oder natürliche Personen, für die die Voraussetzungen des Artikels 49 Absatz 1 Buchstabe b, auch in Verbindung mit Unterabsatz 2, oder Artikel 50 der Delegierten Verordnung (EU) Nr. 639/2014 in der Fassung vom 31. Dezember 2022 bei der erstmaligen Beantragung der Junglandwirte-Einkommensstützung nach Artikel 50 der Verordnung (EU) Nr. 1307/2013 vorlagen, weiterhin den Betriebsinhaber kontrolliert oder kontrollieren,b)zu bestätigen, dass keine Personen nach Buchstabe a als natürliche Person für einen anderen Betriebsinhaber für die Gewährung der Junglandwirte-Einkommensstützung berücksichtigt wird oder in früheren Jahren berücksichtigt worden ist, und anzugeben, welche natürliche Person oder natürliche Personen, für die die Voraussetzungen des Artikels 49 Absatz 1 Buchstabe b, auch in Verbindung mit Unterabsatz 2, oder Artikel 50 der Delegierten Verordnung (EU) Nr. 639/2014 in der Fassung vom 31. Dezember 2022 bei der erstmaligen Beantragung der Junglandwirte-Einkommensstützung nach Artikel 50 der Verordnung (EU) Nr. 1307/2013 vorlagen, weiterhin den Betriebsinhaber kontrolliert oder kontrollieren, zu bestätigen, dass keine Personen nach Buchstabe a als natürliche Person für einen anderen Betriebsinhaber für die Gewährung der Junglandwirte-Einkommensstützung berücksichtigt wird oder in früheren Jahren berücksichtigt worden ist, und
+1. im Sammelantrag
+
+a) anzugeben, welche natürliche Person oder natürliche Personen, für die die Voraussetzungen des Artikels 49 Absatz 1 Buchstabe b, auch in Verbindung mit Unterabsatz 2, oder Artikel 50 der Delegierten Verordnung (EU) Nr. 639/2014 in der Fassung vom 31. Dezember 2022 bei der erstmaligen Beantragung der Junglandwirte-Einkommensstützung nach Artikel 50 der Verordnung (EU) Nr. 1307/2013 vorlagen, weiterhin den Betriebsinhaber kontrolliert oder kontrollieren,
+
+b) zu bestätigen, dass keine Personen nach Buchstabe a als natürliche Person für einen anderen Betriebsinhaber für die Gewährung der Junglandwirte-Einkommensstützung berücksichtigt wird oder in früheren Jahren berücksichtigt worden ist, und
 
 2. für die in Nummer 1 Buchstabe a bezeichneten Angaben geeignete Nachweise vorzulegen.
 
@@ -368,7 +454,7 @@ Die Bundesanstalt hat die Hanfsorten, im Falle deren Anbaus eine Fläche nach §
 
 ### § 27 — Mitteilungspflichten der Länder und der Bundesstellen
 
-(1) Die Länder haben, soweit der Anbau von Hopfen und Hanf betroffen ist, dem Bundesministerium für Ernährung und Landwirtschaft die zur Erfüllung der der Bundesrepublik Deutschland gegenüber den Organen der Europäischen Union nach den in § 1 Nummer 1 und 2 genannten Rechtsakten obliegenden Mitteilungspflichten erforderlichen Angaben mitzuteilen.
+(1) Die Länder haben, soweit der Anbau von Hopfen und Hanf betroffen ist, dem Bundesministerium für Landwirtschaft, Ernährung und Heimat die zur Erfüllung der der Bundesrepublik Deutschland gegenüber den Organen der Europäischen Union nach den in § 1 Nummer 1 und 2 genannten Rechtsakten obliegenden Mitteilungspflichten erforderlichen Angaben mitzuteilen.
 
 (2) Die zuständigen Behörden der Länder haben der Bundesanstalt bis zum 1. Juli des Jahres, in dem die Antragstellung erfolgt, mitzuteilen:
 
@@ -403,6 +489,8 @@ Die Bundesanstalt hat die Hanfsorten, im Falle deren Anbaus eine Fläche nach §
 2. der im Sammelantrag angemeldeten Flächen mit den Angaben im System zur Identifizierung landwirtschaftlicher Parzellen je Referenzparzelle im Hinblick auf die Lage und Größe der angemeldeten Flächen und
 
 3. der im Sammelantrag für die angemeldeten Flächen angegebenen Nutzungen im Hinblick auf die im System zur Identifizierung landwirtschaftlicher Parzellen verzeichneten Hauptbodennutzungen.
+
+Die Überprüfungen für die Zwecke von Satz 1 Nummer 2 sind durch grafische Verschneidung der angemeldeten Flächen mit dem System zur Identifizierung landwirtschaftlicher Parzellen vorzunehmen.
 
 (3) Sofern sich im Sammelantrag angemeldete Flächen eines oder mehrerer Betriebsinhaber überlappen und ein Betriebsinhaber nicht nachweist, dass sie ihm nach § 11 Absatz 1 der GAP-Direktzahlungen-Verordnung zur Verfügung stehen, haben diese überlappenden Flächen unberücksichtigt zu bleiben.
 
@@ -440,6 +528,8 @@ Die zuständige Behörde hat den Betriebsinhaber zu unterrichten, sofern nach du
 
 4. Feststellungen der vorgenommenen Kontrolle.
 
+Dem Betriebsinhaber ist eine Kopie des Kontrollberichts bereitzustellen.
+
 (2) Über die mittels Flächenüberwachungssystem ermittelten Ergebnisse ist der Betriebsinhaber zu informieren.
 
 ## Unterabschnitt 2: Ergänzende Kontrollen durch das Flächenüberwachungssystem
@@ -455,6 +545,8 @@ Die zuständige Behörde hat den Betriebsinhaber zu unterrichten, sofern nach du
 2. die Einbindung des Betriebsinhabers unter Nutzung spezieller Technik, insbesondere georeferenzierter Fotos, oder auf andere Weise,
 
 3. die Durchführung einer Vor-Ort-Kontrolle, soweit nicht bereits eine Klärung durch Maßnahmen nach Nummer 1 oder 2 erfolgt ist.
+
+Erfolgt eine betriebsbezogene Auswahl, kann die Kontrolle auf eine nach dem Zufallsprinzip ausgewählte Stichprobe von mindestens 50 Prozent der relevanten landwirtschaftlichen Parzellen begrenzt werden.
 
 (3) Informationen aus den Qualitätsbewertungen nach den Artikeln 4 und 5 der Delegierten Verordnung (EU) 2022/1172 dürfen für die Kontrolle bei flächenbezogenen Direktzahlungen herangezogen werden.
 
@@ -478,6 +570,8 @@ Die zuständige Behörde hat den Betriebsinhaber zu unterrichten, sofern nach du
 
 2. fünf Prozent der im Rahmen der Zufallsauswahl vor Ort kontrollierten Tiere.
 
+Tiere, bei denen im Rahmen einer Verwaltungskontrolle ein Verstoß festgestellt wurde, bleiben bei der Berechnung nach Satz 4 Nummer 2 unberücksichtigt.
+
 ### § 35 — Gegenstand der Vor-Ort-Kontrollen bei gekoppelten Einkommensstützungen
 
 (1) Die Vor-Ort-Kontrollen bei den gekoppelten Einkommensstützungen haben bei mindestens 50 Prozent der nach § 34 ausgewählten Betriebsinhaber im Haltungszeitraum nach § 19 Absatz 3 Nummer 2 oder § 21 Absatz 2 Nummer 2 der GAP-Direktzahlungen-Verordnung zu erfolgen.
@@ -486,7 +580,7 @@ Die zuständige Behörde hat den Betriebsinhaber zu unterrichten, sofern nach du
 
 (3) Sofern gekoppelte Einkommensstützungen für weniger als 30 Tiere beantragt werden, sind alle beantragten Tiere zu kontrollieren.
 
-(4) Vor-Ort-Kontrollen dürfen nur angekündigt werden, wenn dies ihrem Zweck oder ihrer Wirksamkeit nicht zuwiderläuft. Außer in hinreichend begründeten Ausnahmefällen dürfen Vor-Ort-Kontrollen im Rahmen von gekoppelten Einkommensstützungen nicht mehr als 48 Stunden im Voraus angekündigt werden.
+(4) Vor-Ort-Kontrollen dürfen nur angekündigt werden, wenn dies ihrem Zweck oder ihrer Wirksamkeit nicht zuwiderläuft. Außer in hinreichend begründeten Ausnahmefällen dürfen Vor-Ort-Kontrollen im Rahmen von gekoppelten Einkommensstützungen nicht mehr als zwei Kalendertage im Voraus angekündigt werden.
 
 ## Unterabschnitt 4: Ergänzende Kontrollen von flächenbezogenen Direktzahlungen, die nicht durch das Flächenüberwachungssystem kontrolliert werden
 
@@ -530,7 +624,7 @@ Bei flächenbezogenen Direktzahlungen hat sich die Kontrolle nach diesem Unterab
 
 2. drei Prozent aller Betriebsinhaber, die die Junglandwirte-Einkommensstützung beantragt haben,
 
-3. 30 Prozent der für den Hanfanbau angemeldeten Flächen,
+3. 15 Prozent der für den Hanfanbau angemeldeten Flächen,
 
 4. drei Prozent der für den Hopfenanbau angemeldeten Flächen,
 
@@ -578,7 +672,7 @@ Die Auswahl der Betriebsinhaber und Flächen nach § 38 für eine Kontrollstichp
 
 6. durch aktive Mitwirkung seitens des Betriebsinhabers oder einer von ihm beauftragten Person die erforderliche Unterstützung bei Vor-Ort-Kontrollen im Zusammenhang mit Tierhaltungen, speziell im Umgang mit den beantragten Tieren, zu gewährleisten. Dabei ist besonders das Ablesen von Identifizierungsmitteln so zu gestalten, dass eine Gefährdung des Kontrollpersonals vermieden und die Unterscheidung bereits kontrollierter Tiere ermöglicht wird.
 
-(3) Soweit nach anderen Rechtsvorschriften keine längeren Aufbewahrungsfristen bestehen, ist der Betriebsinhaber verpflichtet, für die Antragstellung und Kontrollen erhebliche Unterlagen und Belege nach dieser Verordnung für die Dauer von sechs Jahren ab der Antragsbewilligung aufzubewahren. Für Rückstellproben endet die Aufbewahrungsfrist mit dem Ende des auf das Antragsjahr folgenden Jahres. Nach Handelsrecht vorgeschriebene Aufzeichnungen und Buchführungen können anstelle der nach Satz 1 vorgeschriebenen Verpflichtungen zum Zwecke der Überwachung nach dieser Verordnung verwendet werden.
+(3) Soweit nach anderen Rechtsvorschriften keine längeren Aufbewahrungsfristen bestehen, ist der Betriebsinhaber verpflichtet, für die Antragstellung und Kontrollen erhebliche Unterlagen und Belege nach dieser Verordnung für die Dauer von sechs Jahren ab der Antragsbewilligung aufzubewahren. Für Rückstellproben und georeferenzierte Fotos endet die Aufbewahrungsfrist mit dem Ende des auf das Antragsjahr folgenden Jahres. Nach Handelsrecht vorgeschriebene Aufzeichnungen und Buchführungen können anstelle der nach Satz 1 vorgeschriebenen Verpflichtungen zum Zwecke der Überwachung nach dieser Verordnung verwendet werden.
 
 (4) Wird ein Betrieb ganz oder teilweise nach dem Einreichen des Sammelantrags an einen anderen übertragen, so gelten die Vorschriften der Absätze 1 bis 3 auch für den Rechtsnachfolger.
 
@@ -588,6 +682,12 @@ Die Auswahl der Betriebsinhaber und Flächen nach § 38 für eine Kontrollstichp
 
 2. des Beginns und des Endes der nichtlandwirtschaftlichen Tätigkeit.
 
+Ausgenommen von der Pflicht zur Angabe nach Satz 1 ist die Nutzung außerhalb der Vegetationsperiode
+
+1. von Dauergrünlandflächen für die Lagerung von Holz,
+
+2. von landwirtschaftlichen Flächen für den Wintersport.
+
 (6) Ausgenommen von der Pflicht zur Angabe nach Absatz 5 ist ferner
 
 1. die Nutzung von landwirtschaftlichen Flächen zur Lagerung von Erzeugnissen aus der landwirtschaftlichen Tätigkeit des Betriebsinhabers oder von Betriebsmitteln für die landwirtschaftliche Tätigkeit des Betriebsinhabers, wenn die Erzeugnisse oder Betriebsmittel nicht länger als 90 aufeinanderfolgende Tage im Kalenderjahr gelagert werden,
@@ -595,6 +695,8 @@ Die Auswahl der Betriebsinhaber und Flächen nach § 38 für eine Kontrollstichp
 2. die Nutzung landwirtschaftlicher Flächen im Rahmen von Pflegearbeiten an angrenzenden Gehölzen oder Gewässern einschließlich der Lagerung des dabei anfallenden Schnittgutes oder des Aushubs für nicht länger als 90 aufeinanderfolgende Tage.
 
 (7) Für die Mitteilung und den Nachweis eines Falles höherer Gewalt oder außergewöhnlicher Umstände gilt § 14 Absatz 4 des GAP-InVeKoS-Gesetzes entsprechend, soweit er nicht unmittelbar gilt.
+
+(8) Der Betriebsinhaber ist verpflichtet, das Pflügen einer Fläche, die mit Gras oder anderen Grünfutterpflanzen bewachsen ist, aber weder Dauergrünland ist noch als solches gilt, mit dem Ziel, die Fläche wieder mit Gras oder anderen Grünfutterpflanzen anzulegen, unter Angabe der Lage und Größe der Fläche und des Datums des Umpflügens spätestens einen Monat nach dem Pflügen bei der zuständigen Behörde nach dem von dieser vorgegebenen Verfahren anzuzeigen. Unterbleibt eine Anzeige nach Satz 1 oder erfolgt sie nach Ablauf der in Satz 1 genannten Frist, darf die zuständige Behörde außer in Fällen höherer Gewalt oder außergewöhnlicher Umstände das Pflügen nicht für die Bewertung einer Fläche im Hinblick auf die mögliche Entstehung oder Nichtentstehung von Dauergrünland berücksichtigen.
 
 ## Abschnitt 7: Berechnung der Direktzahlungen, Kürzungen und Sanktionen
 
@@ -610,31 +712,13 @@ Die Auswahl der Betriebsinhaber und Flächen nach § 38 für eine Kontrollstichp
 
 4. die alle Fördervoraussetzungen der jeweiligen Direktzahlung, im Fall der Öko-Regelung nach § 20 Absatz 1 Nummer 1 des GAP-Direktzahlungen-Gesetzes der jeweiligen Maßnahme nach dessen Buchstaben a bis d erfüllen.
 
+Kann das Vorliegen einer Fördervoraussetzung mangels Mitwirkung des Betriebsinhabers nicht festgestellt werden, so gilt diese als nicht erfüllt.
+
 (2) Jede zu gewährende Direktzahlung, im Fall der Öko-Regelung nach § 20 Absatz 1 Nummer 1 des GAP-Direktzahlungen-Gesetzes die zu gewährende Direktzahlung für jede dort bezeichnete Maßnahme, ist auf Grundlage der im Sammelantrag gemachten Angaben zu Flächen und Tieren zu berechnen. Bei jeder nach Satz 1 zu berechnenden Direktzahlung sind abweichend von Satz 1 die ermittelten Flächen und ermittelten Tiere maßgeblich, sofern bei Kontrollen festgestellt wird, dass die im Sammelantrag angemeldeten Flächen und Tiere größer sind als die ermittelten Flächen und ermittelten Tiere nach Absatz 1 nach Größe oder Anzahl.
 
 (3) Im Fall der Öko-Regelung nach § 20 Absatz 1 Nummer 4 des GAP-Direktzahlungen-Gesetzes gilt das gesamte förderfähige Dauergrünland auch dann als ermittelt, wenn im Antragsjahr Dauergrünland des Betriebsinhabers im Umfang von höchstens 500 Quadratmetern je Region im Sinne des § 4 Absatz 2 des GAP-Konditionalitäten-Gesetzes gepflügt wird.
 
-### § 42a — Verstöße gegen die Vorschriften des Systems zur Kennzeichnung und Registrierung von Rindern, Mutterschafen und Mutterziegen
-
-(1) Ein im Betrieb vorhandenes Rind, das eines der beiden Kennzeichnungsmittel verloren hat, gilt insoweit auch als ermittelt, sofern es durch die übrigen Elemente des Systems zur Kennzeichnung und Registrierung von Rindern nach Teil IV Titel 1 der Verordnung (EU) 2016/429 eindeutig identifiziert werden kann und das verlorene Kennzeichnungsmittel vor Ablauf des 15. August des Antragsjahres ersetzt wurde.
-
-(2) Ein im Betrieb vorhandenes Mutterschaf oder eine im Betrieb vorhandene Mutterziege, das oder die eines der beiden Kennzeichnungsmittel verloren hat, gilt insoweit auch als ermittelt, sofern
-
-1. das Tier durch ein Kennzeichen nach Artikel 108 Absatz 3 der Verordnung (EU) 2016/429 weiterhin identifiziert werden kann,
-
-2. alle sonstigen Anforderungen des Systems zur Kennzeichnung und Registrierung von Schafen und Ziegen erfüllt sind oder als erfüllt gelten und
-
-3. das verlorene Kennzeichnungsmittel vor Ablauf des 15. August des Antragsjahres ersetzt wurde.
-
-(3) Ein einzelnes Rind, ein einzelnes Mutterschaf oder eine einzelne Mutterziege im Betrieb, das oder die beide Kennzeichnungsmittel verloren hat, gilt insoweit auch als ermittelt, sofern
-
-1. dieses Tier durch das Register, einen Tierpass, die Datenbank oder ein sonstiges Mittel nach der Verordnung (EU) 2016/429 weiterhin eindeutig identifiziert werden kann,
-
-2. der Tierhalter nachweist, dass er bereits vor Ankündigung der Vor-Ort-Kontrolle Abhilfemaßnahmen getroffen hat und
-
-3. die verlorenen Kennzeichnungsmittel vor Ablauf des 15. August des Antragsjahres ersetzt wurden.
-
-(4) Im Fall eines Rindes, eines Mutterschafes oder einer Mutterziege, das oder die im Betrieb vorhanden ist, gilt die Verpflichtung zur Registrierung von Rindern, Schafen und Ziegen als erfüllt und das Tier insoweit als ermittelt, sofern der Betriebsinhaber die Vollständigkeit und Richtigkeit der Registrierung vor Ablauf des 15. August des Antragsjahres nachweist.
+### § 42a — (weggefallen)
 
 ### § 43 — Sanktion bei der Nichtanmeldung aller Flächen
 
@@ -642,7 +726,13 @@ Der Gesamtbetrag der dem Betriebsinhaber für ein bestimmtes Jahr im Rahmen von 
 
 1. ein Betriebsinhaber für dieses Jahr nicht alle landwirtschaftlichen Parzellen im Sammelantrag angibt und
 
-2. der Unterschied zwischen der im Sammelantrag angemeldeten Gesamtfläche der angegebenen Parzellen und der angemeldeten Fläche zuzüglich der Gesamtfläche der nicht angegebenen Parzellen mehr als a)drei Prozent der angemeldeten Fläche oderb)zehn Hektar der angemeldeten Flächebeträgt. drei Prozent der angemeldeten Fläche oder zehn Hektar der angemeldeten Fläche
+2. der Unterschied zwischen der im Sammelantrag angemeldeten Gesamtfläche der angegebenen Parzellen und der angemeldeten Fläche zuzüglich der Gesamtfläche der nicht angegebenen Parzellen mehr als
+
+a) drei Prozent der angemeldeten Fläche oder
+
+b) zehn Hektar der angemeldeten Fläche
+
+beträgt.
 
 ### § 44 — Sanktionen bei Übererklärungen bei flächenbezogenen Direktzahlungen
 
@@ -651,6 +741,8 @@ Der Gesamtbetrag der dem Betriebsinhaber für ein bestimmtes Jahr im Rahmen von 
 1. drei Prozent der ermittelten Fläche oder
 
 2. zwei Hektar,
+
+wird die ermittelte Fläche um eine Sanktionsfläche in Höhe der Flächenabweichung reduziert (Übererklärungssanktion).
 
 (2) Beträgt der Unterschied mehr als 20 Prozent der ermittelten Fläche, ist die betroffene Direktzahlung auf Null zu kürzen.
 
@@ -665,6 +757,8 @@ Der Gesamtbetrag der dem Betriebsinhaber für ein bestimmtes Jahr im Rahmen von 
 1. drei Prozent der ermittelten Tiere oder
 
 2. drei Tiere,
+
+so wird die ermittelte Anzahl im Umfang der Differenz zwischen den angemeldeten und den ermittelten Tieren reduziert (Tiersanktion). Im Falle des Unterschieds von mehr als 20 Prozent der ermittelten Tiere ist die Tiersanktion zu verdoppeln.
 
 (2) Beträgt der Unterschied mehr als 30 Prozent der ermittelten Tiere, ist die betroffene Direktzahlung auf Null zu kürzen.
 
@@ -700,9 +794,11 @@ Der Gesamtbetrag der dem Betriebsinhaber für ein bestimmtes Jahr im Rahmen von 
 
 ### § 48 — Grenzwerte und Ausnahmen
 
+(1) Der Schwellenwert nach § 14 Absatz 1 Nummer 2 des GAP-Integriertes Verwaltungs- und Kontrollsystem-Gesetzes beträgt 25 Euro je Direktzahlung nach § 1 Nummer 4 Buchstabe a bis c und e bzw. im Falle der Öko-Regelung nach § 1 Nummer 4 Buchstabe d je Maßnahme nach § 20 Absatz 1 des GAP-Direktzahlungen-Gesetzes. Im Fall der Öko-Regelung nach § 20 Absatz 1 Nummer 1 des GAP-Direktzahlungen-Gesetzes gilt abweichend von Satz 1 ein Schwellenwert von 0,1 Hektar.
+
 (2) Sind mehrere Betriebsinhaber von einem Fall höherer Gewalt oder außergewöhnlicher Umstände betroffen, kann die zuständige Behörde die von dem Fall höherer Gewalt oder außergewöhnlicher Umstände betroffenen Gebiete ortsüblich bekanntmachen mit der Folge, dass für alle Betriebsinhaber dieses Gebietes ein Fall höherer Gewalt oder außergewöhnlicher Umstände angenommen wird. Die Bekanntmachung ersetzt die Anzeige des Betriebsinhabers nach § 14 Absatz 4 des GAP-Integriertes Verwaltungs- und Kontrollsystem-Gesetzes.
 
-(3) Mit Ausnahme der §§ 47 und 49 sind die Vorschriften dieses Abschnittes nicht bei Verstößen anzuwenden, bei denen Kapitel 3 Abschnitt 3 der GAP-Konditionalitäten-Verordnung anzuwenden ist.
+(3) Mit Ausnahme der §§ 47 und 49 sind die Vorschriften dieses Abschnittes nicht bei Verstößen anzuwenden, bei denen Kapitel 4 Abschnitt 4 der GAP-Konditionalitäten-Verordnung anzuwenden ist.
 
 > Abs. 1 Satz 1 Kursivdruck: Auf Grund offensichtlicher Unrichtigkeit wird die Angabe "§14" durch die Angabe "§ 14" ersetzt
 
@@ -720,4 +816,10 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage — (zu § 5 Absatz 2)
+### Anlage — (zu § 5 Absatz 2) Flächenidentifikator (16 Stellen)
+
+(Fundstelle: BAnz AT 19.12.2022 V1)
+
+| Ländercode | Code Bundesland | Landwirtschaft/ InVeKoS | länderspezifisch vorgegeben (10 Stellen) |
+| --- | --- | --- | --- |
+| DE | BB, BW, BY, HB, HE, HH, MV, NI, NW, RP, SH, SL, SN, ST, TH | LI |  |

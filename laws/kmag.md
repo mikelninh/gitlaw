@@ -2,7 +2,7 @@
 
 **Abkürzung:** KMAG
 **Ausfertigungsdatum:** 2024-12-27
-**Stand:** Zuletzt geändert durch Art. 49 G v. 4.2.2026 I Nr. 33
+**Stand:** Zuletzt geändert durch Art. 21 G v. 25.3.2026 I Nr. 81
 
 ---
 
@@ -66,6 +66,8 @@
 
 2. über den Handel an Handelsplätzen für Kryptowerte nach den Vorschriften der Verordnung (EU) 2023/1114 sowie dieses Gesetzes.
 
+Die Deutsche Bundesbank ist zuständige Stelle im Rahmen der ihr nach § 6 zugewiesenen Aufgaben. Die Bundesanstalt hat Missständen in Kryptomärkten entgegenzuwirken, welche die Sicherheit der anvertrauten Vermögenswerte gefährden können oder das ordnungsgemäße öffentliche Angebot, die ordnungsgemäße Zulassung von Kryptowerten zum Handel, den ordnungsgemäßen Handel auf einer Handelsplattform für Kryptowerte oder das ordnungsgemäße Angebot von Kryptowerte-Dienstleistungen beeinträchtigen können oder erhebliche Nachteile für die Gesamtwirtschaft oder den Finanzmarkt herbeiführen können.
+
 (2) Für Institute, die in den Anwendungsbereich der Verordnung (EU) 2022/2554 des Europäischen Parlaments und des Rates vom 14. Dezember 2022 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011 (ABl. L 333 vom 27.12.2022, S. 1) fallen, ist die Bundesanstalt zuständige Behörde nach Artikel 46 der Verordnung (EU) 2022/2554. Bei der Durchführung der Aufgaben nach den Artikeln 26 und 27 der Verordnung (EU) 2022/2554 wirkt die Bundesanstalt mit der Deutschen Bundesbank zusammen. Die Deutsche Bundesbank nimmt die operativen Aufgaben nach den Artikeln 26 und 27 der Verordnung (EU) 2022/2554 wahr. § 6 Absatz 3 und 4 gilt entsprechend.
 
 (3) Die Bundesanstalt überwacht die Einhaltung der in der Verordnung (EU) 2023/1113, in der Verordnung (EU) Nr. 2021/1230 des Europäischen Parlaments und des Rates vom 14. Juli 2021 über grenzüberschreitende Zahlungen in der Union (ABl. L 274 vom 30.7.2021, S. 20), in der Verordnung (EU) Nr. 260/2012 des Europäischen Parlaments und des Rates vom 14. März 2012 zur Festlegung der technischen Vorschriften und der Geschäftsanforderungen für Überweisungen und Lastschriften in Euro und zur Änderung der Verordnung (EG) Nr. 924/2009 (ABl. L 94 vom 30.3.2012, S. 22), die zuletzt durch die Verordnung (EU) Nr. 248/2014 (ABl. L 84 vom 20.3.2014, S. 1) geändert worden ist, und in der Verordnung (EU) 2015/751 des Europäischen Parlaments und des Rates vom 29. April 2015 über Interbankenentgelte für kartengebundene Zahlungsvorgänge (ABl. L 123 vom 19.5.2015, S. 1) enthaltenen Pflichten durch die Institute. Sie kann gegenüber einem Institut und den Mitgliedern seines Leitungsorgans Anordnungen treffen, die geeignet und erforderlich sind, um Verstöße gegen die Pflichten nach den Verordnungen nach Satz 1 zu verhindern oder zu unterbinden. Satz 2 gilt nicht für CRR-Kreditinstitute, E-Geld-Institute und Anbieter von Kryptowerte-Dienstleistungen nach Artikel 59 Absatz 1 Buchstabe b der Verordnung (EU) 2023/1114.
@@ -84,6 +86,8 @@
 
 3. zu prüfen, ob die Voraussetzungen für Maßnahmen nach diesem Gesetz oder der Verordnung (EU) 2023/1114, insbesondere nach Artikel 105 der Verordnung (EU) 2023/1114 vorliegen.
 
+Gesetzliche Auskunfts- oder Aussageverweigerungsrechte sowie gesetzliche Verschwiegenheitspflichten bleiben unberührt. Der zur Erteilung einer Auskunft Verpflichtete kann die Auskunft auf solche Fragen verweigern, deren Beantwortung ihn selbst oder einen der in § 383 Absatz 1 Nummer 1 bis 3 der Zivilprozessordnung bezeichneten Angehörigen der Gefahr strafgerichtlicher Verfolgung oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde.
+
 (4) Die Bundesanstalt kann auf ihrer Internetseite öffentlich bekannt machen, dass ein Institut oder ein Unternehmen, das Kryptowerte öffentlich anbietet oder deren Zulassung zum Handel beantragt, seinen aufsichtsrechtlichen Verpflichtungen gegenüber seinen Kunden, den aufsichtsrechtlichen Bestimmungen oder den Anordnungen der Bundesanstalt nach den Vorschriften der Verordnung (EU) 2023/1114 oder dieses Gesetzes nicht oder nur unvollständig nachkommt oder diesbezüglich ein hinreichend begründeter Verdacht besteht. Artikel 114 Absatz 2 bis 4 der Verordnung (EU) 2023/1114 ist entsprechend anzuwenden. In einem Auskunfts- und Vorlegungsersuchen nach Absatz 3 ist auf die Befugnis nach Satz 1 hinzuweisen. Die Bekanntmachung darf nur diejenigen personenbezogenen Daten enthalten, die zur Identifizierung des Instituts erforderlich sind. Bei nicht bestandskräftigen Maßnahmen ist folgender Hinweis hinzuzufügen: „Diese Maßnahme ist noch nicht bestandskräftig. “ Ist gegen die Maßnahme ein Rechtsbehelf eingelegt worden, sind zudem der Stand und der Ausgang des Rechtsbehelfsverfahrens bekannt zu machen. Die Bekanntmachung ist spätestens nach fünf Jahren zu löschen. Abweichend von Satz 7 sind personenbezogene Daten zu löschen, sobald sie nicht mehr erforderlich sind. Die Bundesanstalt sieht von einer Bekanntmachung ab, wenn die Bekanntmachung die Finanzmärkte der Bundesrepublik Deutschland oder eines oder mehrerer Staaten des Europäischen Wirtschaftsraums erheblich gefährden würden. Sie kann von einer Bekanntmachung absehen, wenn die Bekanntmachung nachteilige Auswirkungen auf die Durchführung strafrechtlicher, bußgeldrechtlicher oder disziplinarischer Ermittlungen haben kann.
 
 (5) Die Bundesanstalt macht unter Berücksichtigung möglicher Einschränkungen nach Artikel 54 Absatz 3 der Verordnung (EU) 2022/2554 Entscheidungen über Sanktionen, die wegen Verstößen gegen die Verordnung (EU) 2022/2554 oder gegen die jeweils darauf basierenden delegierten Rechtsakte erlassen wurden, auf ihrer Internetseite unverzüglich bekannt, nachdem die Entscheidung bestandskräftig geworden ist. In der Bekanntmachung benennt die Bundesanstalt die Vorschrift, gegen die verstoßen wurde, und die für den Verstoß verantwortliche natürliche oder juristische Person oder Personenvereinigung. Die Bekanntmachung ist spätestens fünf Jahre nach ihrer Bekanntmachung zu löschen. Personenbezogene Daten sind zu löschen, sobald ihre Bekanntmachung nicht mehr erforderlich ist.
@@ -92,9 +96,17 @@
 
 (7) Die Bundesanstalt kann, um eine schwerwiegende Schädigung der Interessen von Kunden oder von Inhabern von Kryptowerten zu verhindern,
 
-1. Anbieter von Telekommunikationsdiensten, insbesondere Anbieter von Internetzugangsdiensten, und Diensten, die Inhalte über Telekommunikationsnetze oder -dienste anbieten oder eine redaktionelle Kontrolle über sie ausüben, im Rahmen ihrer Zugriffsmöglichkeiten anweisen, a)Inhalte zu entfernen,b)den Zugang zu einer Online-Schnittstelle zu beschränken, zu entfernen oder zu sperren undc)sicherzustellen, dass bei einem Zugriff auf eine Online-Schnittstelle ein ausdrücklicher Warnhinweis angezeigt wird, der an die Kunden und Inhaber von Kryptowerten gerichtet ist, sowie Inhalte zu entfernen, den Zugang zu einer Online-Schnittstelle zu beschränken, zu entfernen oder zu sperren und sicherzustellen, dass bei einem Zugriff auf eine Online-Schnittstelle ein ausdrücklicher Warnhinweis angezeigt wird, der an die Kunden und Inhaber von Kryptowerten gerichtet ist, sowie
+1. Anbieter von Telekommunikationsdiensten, insbesondere Anbieter von Internetzugangsdiensten, und Diensten, die Inhalte über Telekommunikationsnetze oder -dienste anbieten oder eine redaktionelle Kontrolle über sie ausüben, im Rahmen ihrer Zugriffsmöglichkeiten anweisen,
+
+a) Inhalte zu entfernen,
+
+b) den Zugang zu einer Online-Schnittstelle zu beschränken, zu entfernen oder zu sperren und
+
+c) sicherzustellen, dass bei einem Zugriff auf eine Online-Schnittstelle ein ausdrücklicher Warnhinweis angezeigt wird, der an die Kunden und Inhaber von Kryptowerten gerichtet ist, sowie
 
 2. Register oder Registrierungsstellen für Domänennamen anweisen, einen vollständigen Domänennamen zu entfernen und der Bundesanstalt die Registrierung des Domänennamens zu ermöglichen.
+
+Sie kann auch Dritte oder Behörden anweisen, Maßnahmen nach Satz 1 durchzuführen. Die Sätze 1 und 2 sind auf sonstige Dienstleister, die in die Stellung des Angebots einbezogen sind, entsprechend anwendbar. Das Grundrecht des Brief- und Fernmeldegeheimnisses nach Artikel 10 Absatz 1 des Grundgesetzes wird insoweit eingeschränkt.
 
 (8) Die Bundesanstalt kann von jedem verlangen, den Umfang der Positionen oder Risikopositionen in Bezug auf Kryptowerte zu verringern, soweit dies zur Wahrnehmung der in § 3 Absatz 1 Satz 2 und 4 genannten Aufgaben erforderlich ist.
 
@@ -119,6 +131,8 @@
 1. die Auswertung der von den Instituten eingereichten Unterlagen, der Prüfungsberichte nach Artikel 36 Absatz 10 der Verordnung (EU) 2023/1114 und der Rechnungslegungsunterlagen sowie
 
 2. die Durchführung und Auswertung der Prüfungen zur Beurteilung der angemessenen Eigenmittelausstattung und Risikosteuerungsverfahren der Institute und das Bewerten von Prüfungsfeststellungen.
+
+Die laufende Überwachung durch die Deutsche Bundesbank erfolgt in der Regel durch ihre Hauptverwaltungen.
 
 (2) Die Deutsche Bundesbank hat die Richtlinien der Bundesanstalt zu beachten. Die Richtlinien der Bundesanstalt zur laufenden Aufsicht ergehen im Einvernehmen mit der Deutschen Bundesbank. Kann innerhalb einer angemessenen Frist kein Einvernehmen hergestellt werden, erlässt das Bundesministerium der Finanzen solche Richtlinien im Benehmen mit der Deutschen Bundesbank. Die aufsichtsrechtlichen Maßnahmen, insbesondere Allgemeinverfügungen und Verwaltungsakte einschließlich der Prüfungsanordnungen nach § 20, trifft die Bundesanstalt gegenüber den Instituten oder Auslagerungsunternehmen. Die Bundesanstalt legt die von der Deutschen Bundesbank getroffenen Prüfungsfeststellungen und Bewertungen in der Regel ihren aufsichtsrechtlichen Maßnahmen zugrunde.
 
@@ -182,6 +196,20 @@
 
 21. natürliche oder juristische Personen, die als Sonderbeauftragte nach § 23 Absatz 6, als Abwickler nach § 9 Absatz 1 Satz 2 Nummer 2, § 13 Absatz 2 Satz 2 oder § 28 Absatz 3, als Treuhänder nach § 25 Absatz 7 Satz 2 oder in einem vergleichbaren Verhältnis tätig werden; das Gleiche gilt für die Informationsweitergabe an diesen Personenkreis, die im Rahmen der Anbahnung einer Beauftragung oder Bestellung notwendig ist,
 
+soweit diese Stellen die Informationen zur Erfüllung ihrer Aufgaben benötigen. Für die in Satz 5 genannten Stellen beschäftigten oder von diesen Stellen beauftragten Personen sowie für Mitglieder der genannten Ausschüsse gilt die Verschwiegenheitspflicht nach Satz 1 entsprechend. Befindet sich eine in Satz 5 Nummer 1 bis 6 oder Nummer 11 bis 12, 15 bis 17 und 20 genannte Stelle in einem anderen Staat, so dürfen die Tatsachen nur weitergegeben werden, wenn die bei dieser Stelle beschäftigten oder die von dieser Stelle beauftragten Personen einer dem Satz 1 weitgehend entsprechenden Verschwiegenheitspflicht unterliegen. Die ausländische Stelle ist darauf hinzuweisen, dass sie Informationen nur zu dem Zweck verarbeiten darf, zu deren Erfüllung sie ihr übermittelt werden. Eine Weitergabe an die in Satz 5 Nummer 15 und 16 genannten Stellen darf nur erfolgen, wenn
+
+1. die Anfrage unter Berücksichtigung der übertragenen spezifischen Aufgaben hinreichend begründet und hinreichend genau in Bezug auf Art, Umfang und Format der angeforderten Informationen und in Bezug auf die Mittel für deren Übermittlung ist,
+
+2. die angeforderten Informationen
+
+a) unbedingt erforderlich sind, damit die anfragende Stelle ihre spezifischen Aufgaben wahrnehmen kann, und
+
+b) nicht über die der anfragenden Stelle übertragenen gesetzlichen Aufgaben hinausgehen und
+
+3. die Informationen ausschließlich den Personen übermittelt werden, die bei der anfragenden Stelle unmittelbar mit der Wahrnehmung der spezifischen Aufgabe befasst sind, für deren Erfüllung die angeforderten Informationen unbedingt erforderlich sind.
+
+Andere Informationen als aggregierte und anonymisierte Informationen dürfen mit den in Satz 5 Nummer 15 und 16 genannten Stellen nur in den Räumlichkeiten der Aufsichtsbehörde und der Deutschen Bundesbank ausgetauscht werden. Informationen, die aus einem anderen Staat stammen, dürfen nur mit ausdrücklicher Zustimmung der zuständigen Stellen, die diese Informationen mitgeteilt haben, und nur für solche Zwecke weitergegeben werden, denen diese Stellen zugestimmt haben.
+
 (2) Die §§ 93, 97, 105 Absatz 1 und § 111 Absatz 5 in Verbindung mit § 105 Absatz 1 sowie § 116 Absatz 1 der Abgabenordnung gelten für die in Absatz 1 Satz 1 bezeichneten Personen nur, soweit die Finanzbehörden die Kenntnisse für die Durchführung eines Verfahrens wegen einer Steuerstraftat oder eines Besteuerungsverfahrens benötigen, es sei denn, der Weitergabe der Informationen stehen andere Vorschriften entgegen. Die in Satz 1 genannten Vorschriften sind jedoch nicht anzuwenden, soweit Tatsachen betroffen sind,
 
 1. die den in Absatz 1 Satz 1 oder Satz 2 bezeichneten Personen durch eine Stelle eines anderen Staates nach Absatz 1 Satz 5 Nummer 2 oder durch von dieser Stelle beauftragte Personen mitgeteilt worden sind oder
@@ -199,6 +227,14 @@
 2. ohne die nach Artikel 48 Absatz 1 Unterabsatz 1 Buchstabe a der Verordnung (EU) 2023/1114 erforderliche Zulassung als E-Geld-Institut oder CRR-Kreditinstitut oder ohne die vorherige schriftliche Zustimmung nach Artikel 48 Absatz 1 Unterabsatz 2 Satz 1 der Verordnung (EU) 2023/1114 des nach Artikel 48 Absatz 1 Unterabsatz 1 Buchstabe a der Verordnung (EU) 2023/1114 zugelassenen Emittenten E-Geld-Token öffentlich angeboten werden oder deren Zulassung zum Handel beantragt wird oder
 
 3. ohne die nach Artikel 59 Absatz 1 Buchstabe a der Verordnung (EU) 2023/1114 erforderliche Zulassung Kryptowerte-Dienstleistungen angeboten werden.
+
+Sie kann
+
+1. für die Abwicklung Weisungen erlassen und
+
+2. eine geeignete Person als Abwickler bestellen.
+
+Sie kann ihre Maßnahmen nach den Sätzen 1 und 2 bekannt machen; personenbezogene Daten dürfen nur veröffentlicht werden, soweit dies zur Gefahrenabwehr erforderlich ist. Die Bundesanstalt kann die sofortige Einstellung nach Satz 1 auch anordnen, wenn Tatsachen die Annahme unerlaubter Geschäfte rechtfertigen. Die Befugnisse der Bundesanstalt nach den Sätzen 1 und 2 bestehen auch gegenüber dem Unternehmen, das in die Anbahnung, den Abschluss oder die Abwicklung dieser Geschäfte einbezogen ist, sowie gegenüber seinen Gesellschaftern und den Mitgliedern seiner Organe.
 
 (2) Ordnet die Bundesanstalt die Einstellung des Geschäftsbetriebs oder die Abwicklung der unerlaubten Geschäfte an, so stehen ihr bei juristischen Personen und Personenhandelsgesellschaften auch die in § 38 Absatz 1 und 2 des Kreditwesengesetzes genannten Rechte zu. Absatz 1 Satz 2 gilt entsprechend.
 
@@ -228,9 +264,17 @@
 
 (8) Soweit und solange Tatsachen die Annahme rechtfertigen oder feststeht, dass ein Unternehmen unerlaubte Geschäfte nach § 9 Absatz 1 Satz 1 erbringt, kann die Bundesanstalt das Geschäft bis zu einer anderweitigen Klärung des Sachverhalts vorläufig untersagen. Sie kann vorläufige Maßnahmen zur Sicherung von Kundengeldern, Kryptowerten, Daten und Vermögenswerten anordnen und auf die entsprechenden Daten zugreifen, auch soweit sie bei Dritten vorgehalten werden. Das schließt das Recht ein,
 
-1. Anbieter von Telekommunikationsdiensten, insbesondere die Anbieter von Internetzugangsdiensten, und die Dienste, die Inhalte über Telekommunikationsnetze oder -dienste anbieten oder eine redaktionelle Kontrolle über sie ausüben, im Rahmen ihrer Zugriffsmöglichkeiten anzuweisen, a)Inhalte zu entfernen,b)den Zugang zu einer Online-Schnittstelle zu beschränken, zu entfernen oder zu sperren undc)sicherzustellen, dass bei einem Zugriff auf eine Online-Schnittstelle ein ausdrücklicher Warnhinweis angezeigt wird, der an die Kunden und Inhaber von Kryptowerten gerichtet ist, sowie Inhalte zu entfernen, den Zugang zu einer Online-Schnittstelle zu beschränken, zu entfernen oder zu sperren und sicherzustellen, dass bei einem Zugriff auf eine Online-Schnittstelle ein ausdrücklicher Warnhinweis angezeigt wird, der an die Kunden und Inhaber von Kryptowerten gerichtet ist, sowie
+1. Anbieter von Telekommunikationsdiensten, insbesondere die Anbieter von Internetzugangsdiensten, und die Dienste, die Inhalte über Telekommunikationsnetze oder -dienste anbieten oder eine redaktionelle Kontrolle über sie ausüben, im Rahmen ihrer Zugriffsmöglichkeiten anzuweisen,
+
+a) Inhalte zu entfernen,
+
+b) den Zugang zu einer Online-Schnittstelle zu beschränken, zu entfernen oder zu sperren und
+
+c) sicherzustellen, dass bei einem Zugriff auf eine Online-Schnittstelle ein ausdrücklicher Warnhinweis angezeigt wird, der an die Kunden und Inhaber von Kryptowerten gerichtet ist, sowie
 
 2. Register oder eine Registrierungsstellen für Domänennamen anzuweisen, einen vollständigen Domänennamen zu entfernen und der Bundesanstalt die Registrierung des Domänennamens zu ermöglichen.
+
+Die Bundesanstalt kann auch Dritte oder Behörden anweisen, Maßnahmen nach den Sätzen 2 und 3 durchzuführen. Die Sätze 1 bis 4 sind auf sonstige Dienstleister, die in die Stellung des Angebots einbezogen sind, entsprechend anwendbar; auch diese sonstigen Dienstleister gelten als einbezogene Unternehmen nach Absatz 1 Satz 1. Das Grundrecht des Brief- und Fernmeldegeheimnisses nach Artikel 10 Absatz 1 des Grundgesetzes wird insoweit eingeschränkt.
 
 ## Abschnitt 2: Erteilung und Entzug der Zulassung
 
@@ -249,6 +293,8 @@
 (4) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, im Benehmen mit der Deutschen Bundesbank nähere Bestimmungen über die Übermittlung der Informationen nach den Artikeln 17 und 60 der Verordnung (EU) 2023/1114 zu erlassen, soweit dies nach Erlass der technischen Regulierungsstandards nach Artikel 17 Absatz 8 und Artikel 60 Absatz 13 der Verordnung (EU) 2023/1114 aufgrund nationaler Besonderheiten oder der Effizienz des Verwaltungsverfahrens erforderlich ist. Das Bundesministerium der Finanzen kann diese Ermächtigung durch Rechtsverordnung auf die Bundesanstalt mit der Maßgabe übertragen, dass die Rechtsverordnung im Einvernehmen mit der Deutschen Bundesbank ergeht.
 
 ### § 12 — Ergänzende Bestimmungen zum Entzug der Zulassung
+
+(1) Die Bundesanstalt kann zusätzlich zu den Fällen des Artikels 24 Absatz 1 und 2 und des Artikels 64 Absatz 1 und 2 der Verordnung (EU) 2023/1114 und zu den Vorschriften des Verwaltungsverfahrensgesetzes eine nach der Verordnung (EU) 2023/1114 erteilte Zulassung entziehen, wenn das Institut gegen die in Artikel 111 Absatz 1 Satz 1 Buchstabe b bis e der Verordnung (EU) 2023/1114 genannten Vorschriften oder gegen diesbezügliche Anordnungen der Bundesanstalt verstoßen hat.
 
 (2) Die Bundesanstalt soll die Zulassung entziehen, wenn über das Vermögen des Instituts das Insolvenzverfahren eröffnet wurde oder die Einstellung des Geschäftsbetriebs beschlossen wurde. Der Wegfall der Zulassung hindert die für die Insolvenz zuständigen Personen nicht daran, bestimmte Tätigkeiten des Instituts weiter zu betreiben, soweit dies für Zwecke des Insolvenzverfahrens erforderlich oder angezeigt ist.
 
@@ -348,9 +394,13 @@ Die Bundesanstalt kann zur Gewährleistung des Schutzes der Interessen der Inhab
 
 2. Unterlagen nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vorlegt.
 
+Die Durchsuchungen sind, außer bei Gefahr im Verzug, durch den Richter anzuordnen. Bei Gefahr im Verzug kann die Einsatzleitung der Bundesanstalt die Anordnung treffen, soweit nicht lediglich mit einer nur unerheblichen Verzögerung zu rechnen ist. Durchsuchungen von Räumen, die als Wohnung dienen, sind immer durch den Richter anzuordnen. Das Grundrecht auf Unverletzlichkeit der Wohnung (Artikel 13 Absatz 1 des Grundgesetzes) wird insoweit eingeschränkt. Zuständig ist das Amtsgericht, in dessen Bezirk sich die Räume befinden. Gegen die richterliche Entscheidung ist die Beschwerde zulässig; die §§ 306 bis 310 und 311a der Strafprozessordnung gelten entsprechend. Über die Durchsuchung ist eine Niederschrift zu fertigen. Sie muss die verantwortliche Dienststelle, Grund, Zeit und Ort der Durchsuchung und ihr Ergebnis und, falls keine richterliche Anordnung ergangen ist, auch die Tatsachen, welche die Annahme einer Gefahr im Verzug begründet haben, enthalten.
+
 (4) Die Bediensteten der Bundesanstalt und der Deutschen Bundesbank dürfen Gegenstände sicherstellen, die als Beweismittel für die Ermittlung des Sachverhalts von Bedeutung sein können. Werden die Gegenstände für das Verwaltungsverfahren nicht mehr benötigt, so werden diese an den letzten Gewahrsamsinhaber herausgegeben.
 
 (5) Die Betroffenen haben Maßnahmen nach den Absätzen 1 bis 4 zu dulden. Wer zur Auskunft verpflichtet ist, kann die Auskunft auf solche Fragen verweigern, deren Beantwortung ihn selbst oder einen der in § 383 Absatz 1 Nummer 1 bis 3 der Zivilprozessordnung bezeichneten Angehörigen der Gefahr strafgerichtlicher Verfolgung oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde. Die betroffene Person ist auf das Recht, die Auskunft zu verweigern, hinzuweisen.
+
+> (+++ § 20 Abs. 3: Zur Geltung vgl. § 25 Abs. 1 und 2 +++) (+++ § 20 Abs. 3: Zur Geltung vgl. § 26 Abs. 2 +++)
 
 ### § 21 — Anzeige- und Meldewesen; Verordnungsermächtigung
 
@@ -398,6 +448,8 @@ Die Bundesanstalt kann zur Gewährleistung des Schutzes der Interessen der Inhab
 
 2. die Übernahme und die Aufgabe einer unmittelbaren Beteiligung an einem Unternehmen sowie Veränderungen in der Höhe der Beteiligung.
 
+Als unmittelbare Beteiligung gilt das Halten von mindestens 25 Prozent der Anteile am Kapital des Unternehmens.
+
 (4) Ein Institut hat unverzüglich nach Ablauf eines jeden Quartals der Deutschen Bundesbank Informationen zu seiner finanziellen Situation (Finanzinformationen) einzureichen.
 
 (5) Die Bundesanstalt und die Deutsche Bundesbank können Instituten oder Arten von Instituten zusätzliche Anzeige- und Meldepflichten auferlegen, insbesondere um vertieften Einblick in die Entwicklung der wirtschaftlichen Verhältnisse der Institute, deren Grundsätze einer ordnungsgemäßen Geschäftsführung und in die Fähigkeiten der Mitglieder der Leitungsorgane des Instituts zu erhalten, soweit dies zur Erfüllung der Aufgaben der Bundesanstalt und der Deutschen Bundesbank erforderlich ist. Zusätzliche Anzeige- und Meldepflichten nach Satz 1 dürfen nur auferlegt werden, wenn die Anordnung für den Zweck, für den die Angaben erforderlich sind, verhältnismäßig ist und die verlangten Angaben nicht schon vorhanden sind.
@@ -411,6 +463,8 @@ Die Bundesanstalt kann zur Gewährleistung des Schutzes der Interessen der Inhab
 2. Art und Umfang der in Absatz 5 genannten Finanzinformationen, insbesondere, um Einblick in die Entwicklung der Vermögens- und Ertragslage der Institute sowie die Entwicklung der Risikolage und die Verfahren der Risikosteuerung der Institute einschließlich Liquiditätssteuerung zu erhalten, sowie die zulässigen Datenträger, Übertragungswege und Datenformate für die Übermittlung und
 
 3. eine Verkürzung des Berichtszeitraums nach Absatz 2 für bestimmte Arten von Instituten,
+
+soweit dies zur Erfüllung der Aufgaben nach § 3 Absatz 1 Satz 2 und 4 erforderlich ist. Das Bundesministerium der Finanzen kann diese Ermächtigung nach Satz 1 durch Rechtsverordnung auf die Bundesanstalt mit der Maßgabe übertragen, dass Rechtsverordnungen im Einvernehmen mit der Deutschen Bundesbank ergehen.
 
 ### § 22 — Maßnahmen hinsichtlich Organversammlungen von Instituten
 
@@ -466,7 +520,9 @@ Die Bundesanstalt kann zur Gewährleistung des Schutzes der Interessen der Inhab
 
 3. Personen und Unternehmen, bei denen Tatsachen die Annahme rechtfertigen, dass es sich um Personen oder Unternehmen nach Nummer 2 handelt und
 
-4. Personen und Unternehmen, die mit einer Person oder einem Unternehmen nach den Nummern 1 bis 3 nach § 15 des Aktiengesetzes verbunden sind. Die Auskunfts- und Vorlegungspflichten nach Satz 1 bestehen auch für die bei nach Satz 1 auskunfts- und vorlegungspflichtigen Personen oder Unternehmen, Beschäftigten sowie für die Mitglieder eines Organs, jeweils auch nach ihrem Ausscheiden aus dem Organ oder Unternehmen.
+4. Personen und Unternehmen, die mit einer Person oder einem Unternehmen nach den Nummern 1 bis 3 nach § 15 des Aktiengesetzes verbunden sind.
+
+Die Auskunfts- und Vorlegungspflichten nach Satz 1 bestehen auch für die bei nach Satz 1 auskunfts- und vorlegungspflichtigen Personen oder Unternehmen, Beschäftigten sowie für die Mitglieder eines Organs, jeweils auch nach ihrem Ausscheiden aus dem Organ oder Unternehmen.Auf Verlangen der Bundesanstalt hat der Vorlagepflichtige die einzureichenden Unterlagen nach Artikel 41 oder Artikel 83 der Verordnung (EU) 2023/1114 in Verbindung mit den technischen Regulierungsstandards nach Artikel 42 Absatz 4 und Artikel 84 Absatz 4 der Verordnung (EU) 2023/1114 auf seine Kosten durch einen von der Bundesanstalt zu bestimmenden Wirtschaftsprüfer prüfen zu lassen. § 20 Absatz 5 gilt entsprechend.
 
 (2) Die Bundesanstalt und die Deutsche Bundesbank können Maßnahmen nach § 20 Absatz 2 gegenüber den in Absatz 1 genannten Personen und Unternehmen ergreifen, wenn Anhaltspunkte dafür vorliegen, dass sie aufgrund der Kriterien nach Artikel 42 Absatz 1 oder Artikel 84 Absatz 1 der Verordnung (EU) 2023/1114 nicht geeignet sind. § 20 Absatz 5 gilt entsprechend.
 
@@ -493,6 +549,8 @@ Die Bundesanstalt kann zur Gewährleistung des Schutzes der Interessen der Inhab
 4. der Inhaber der qualifizierten Beteiligung den Erwerb oder die Erhöhung der Beteiligung innerhalb des Beurteilungszeitraumes nach Artikel 41 Absatz 4 und 5 oder Artikel 83 Absatz 4 der Verordnung (EU) 2023/1114 vollzogen hat oder
 
 5. der Inhaber der qualifizierten Beteiligung eine vollziehbare Anordnung nach Absatz 2 bis 4 nicht erfüllt.
+
+Im Falle einer Untersagung nach Satz 1 bestellt das Gericht am Sitz des Instituts auf Antrag der Bundesanstalt, des Instituts oder eines an ihm Beteiligten einen Treuhänder, auf den es die Ausübung der Stimmrechte überträgt. Der Treuhänder hat bei der Ausübung der Stimmrechte den Interessen einer soliden und umsichtigen Führung des Instituts Rechnung zu tragen. Über die Maßnahmen nach Satz 1 hinaus kann die Bundesanstalt den Treuhänder mit der Veräußerung der Anteile, soweit sie eine qualifizierte Beteiligung begründen, beauftragen, wenn der Inhaber der qualifizierten Beteiligung ihr nicht innerhalb einer von ihr bestimmten angemessenen Frist einen zuverlässigen Erwerber nachweist; die Inhaber der Anteile haben bei der Veräußerung in dem erforderlichen Umfang mitzuwirken. Sind die Voraussetzungen des Satzes 1 entfallen, hat die Bundesanstalt den Widerruf der Bestellung des Treuhänders zu beantragen. Der Treuhänder hat Anspruch auf Ersatz angemessener Auslagen und auf Vergütung für seine Tätigkeit. Das Gericht setzt auf Antrag des Treuhänders die Auslagen und die Vergütung fest; die Rechtsbeschwerde gegen die Vergütungsfestsetzung ist ausgeschlossen. Für die Kosten, die durch die Bestellung des Treuhänders entstehen, die diesem zu gewährenden Auslagen sowie die Vergütung haften das Institut und der betroffene Inhaber der qualifizierten Beteiligung als Gesamtschuldner. Die Bundesanstalt schießt die Auslagen und die Vergütung vor. Bei fahrlässigem Handeln beschränkt sich die Ersatzpflicht des Treuhänders auf 1 Million Euro. Handelt es sich um eine Aktiengesellschaft, deren Aktien zum Handel im regulierten Markt zugelassen sind, beschränkt sich die Ersatzpflicht auf 50 Millionen Euro.
 
 (10) Die Bundesanstalt kann in den Fällen des Absatzes 9 auch gegenüber einem die qualifizierte Beteiligung begründenden Unternehmen anordnen, Weisungen des Inhabers einer qualifizierten Beteiligung, der an dem begründenden Unternehmen beteiligt ist, nicht zu befolgen.
 
@@ -554,6 +612,8 @@ Die Bundesanstalt kann zur Gewährleistung des Schutzes der Interessen der Inhab
 
 3. Tatsachen die Annahme rechtfertigen, dass die Erbringung der Kryptowerte-Dienstleistungen angesichts der Lage des Anbieters der Kryptowerte-Dienstleistungen den Interessen der Kunden, insbesondere der Kleinanleger, abträglich wäre.
 
+Im Falle des Satzes 1 Nummer 1 darf die Aussetzung 30 Tage nicht überschreiten.
+
 (2) Die Bundesanstalt kann die Erbringung von Kryptowerte-Dienstleistungen untersagen, wenn sie feststellt, dass gegen die Verordnung (EU) 2023/1114 oder dieses Gesetz verstoßen worden ist.
 
 (3) Erbringen ein CRR-Kreditinstitut, ein Zentralverwahrer, ein Wertpapierinstitut, ein Finanzdienstleistungsinstitut, ein E-Geld-Institut, eine OGAW-Verwaltungsgesellschaft oder ein Verwalter alternativer Investmentfonds nach Artikel 59 Absatz 1 Buchstabe b der Verordnung (EU) 2023/1114 Kryptowerte-Dienstleistungen, ohne der Bundesanstalt 40 Tage vor der erstmaligen Erbringung dieser Kryptowerte-Dienstleistungen die nach Artikel 60 Absatz 7 der Verordnung (EU) 2023/1114 erforderlichen Informationen übermittelt zu haben, kann die Bundesanstalt die Einstellung der Erbringung dieser Kryptowerte-Dienstleistungen anordnen.
@@ -572,9 +632,15 @@ Die Bundesanstalt kann zur Gewährleistung des Schutzes der Interessen der Kunde
 
 2. erforderlichenfalls zum Erhalt von Informationen eine Person vorladen und befragen.
 
+Gesetzliche Auskunfts- und Aussageverweigerungsrechte sowie gesetzliche Verschwiegenheitspflichten bleiben unberührt.
+
 (2) Bedienstete der Bundesanstalt dürfen Geschäfts- und Wohnräume durchsuchen, soweit dies zur Durchsetzung der Verbote und Gebote des Titels VI der Verordnung (EU) 2023/1114 geboten ist. Das Grundrecht auf Unverletzlichkeit der Wohnung nach Artikel 13 Absatz 1 des Grundgesetzes wird insoweit eingeschränkt. Im Rahmen der Durchsuchung dürfen Bedienstete der Bundesanstalt Gegenstände sicherstellen, die als Beweismittel für die Ermittlung des Sachverhalts von Bedeutung sein können. Befinden sich die Gegenstände im Gewahrsam einer Person und werden sie nicht freiwillig herausgegeben, so können Bedienstete der Bundesanstalt die Gegenstände beschlagnahmen. Durchsuchungen und Beschlagnahmen sind, außer bei Gefahr im Verzug, durch das Gericht anzuordnen. Zuständig ist das Amtsgericht Frankfurt am Main. Gegen die richterliche Entscheidung ist die Beschwerde zulässig. Die §§ 306 bis 310 und 311a der Strafprozessordnung gelten entsprechend. Bei Beschlagnahmen ohne richterliche Anordnung gilt § 98 Absatz 2 der Strafprozessordnung entsprechend. Zuständiges Gericht für die nachträglich eingeholte richterliche Entscheidung ist das Amtsgericht Frankfurt am Main. Über die Durchsuchung ist eine Niederschrift zu fertigen. Sie muss die verantwortliche Dienststelle, Grund, Zeit und Ort der Durchsuchung und ihr Ergebnis enthalten.
 
 (3) Die Bundesanstalt kann die Beschlagnahme von Vermögenswerten beantragen, soweit dies zur Durchsetzung der Verbote und Gebote des Titels VI der Verordnung (EU) 2023/1114 geboten ist. Maßnahmen nach Satz 1 sind durch das Gericht anzuordnen. Zuständig ist das Amtsgericht Frankfurt am Main. Gegen eine richterliche Entscheidung ist die Beschwerde zulässig; die §§ 306 bis 310 und 311a der Strafprozessordnung gelten entsprechend.
+
+(4) Die Bundesanstalt kann von einem Telekommunikationsbetreiber die Herausgabe von in dessen Besitz befindlichen bereits existierenden Verkehrsdaten nach den §§ 9 und 12 des Telekommunikation-Digitale-Dienste-Datenschutz-Gesetzes verlangen, wenn bestimmte Tatsachen den Verdacht begründen, dass jemand gegen Titel VI der Verordnung (EU) 2023/1114 verstoßen hat, soweit dies zur Erforschung des Sachverhalts erforderlich ist. § 100a Absatz 3 und 4 und § 100e Absatz 1, 3 und 5 Satz 1 der Strafprozessordnung gelten entsprechend mit der Maßgabe, dass die Bundesanstalt antragsberechtigt ist. Zuständig ist das Amtsgericht Frankfurt am Main. Gegen die richterliche Entscheidung ist die Beschwerde zulässig; die §§ 306 bis 310 und 311a der Strafprozessordnung gelten entsprechend. Das Grundrecht des Brief- und Fernmeldegeheimnisses nach Artikel 10 des Grundgesetzes wird insoweit eingeschränkt.
+
+(5) Die Bundesanstalt kann von Instituten die Herausgabe von bereits existierenden Aufzeichnungen von Telefongesprächen, elektronischen Mitteilungen oder Verkehrsdaten nach den §§ 9 und 12 des Telekommunikation-Digitale-Dienste-Datenschutz-Gesetzes , die sich im Besitz dieser Unternehmen befinden, verlangen, soweit dies aufgrund von Anhaltspunkten für die Überwachung der Einhaltung eines Verbots nach den Artikeln 89 und 91 der Verordnung (EU) 2023/1114 erforderlich ist. Das Grundrecht des Brief- und Fernmeldegeheimnisses nach Artikel 10 Absatz 1 des Grundgesetzes wird insoweit eingeschränkt.
 
 (6) Soweit und solange Tatsachen die Annahme rechtfertigen oder feststeht, dass eine Person gegen die Artikel 89 bis 91 der Verordnung (EU) 2023/1114 verstoßen hat, kann die Bundesanstalt ihr vorübergehend die Ausübung ihrer beruflichen Tätigkeit untersagen.
 
@@ -602,6 +668,8 @@ Die Bundesanstalt hat Tatsachen, die den Verdacht einer Straftat nach § 46 Absa
 
 4. ein Übernahmeangebot in Bezug auf den Emittenten des Kryptowertes veröffentlicht wurde.
 
+Eine Maßnahme nach Satz 1 unterbleibt, wenn sie die Interessen der betroffenen Inhaber der Kryptowerte oder das ordnungsgemäße Funktionieren des Marktes erheblich beeinträchtigen könnte. Der Betreiber veröffentlicht die Entscheidungen nach Satz 1 und teilt sie unverzüglich der Bundesanstalt mit. Die Befugnisse der Bundesanstalt nach § 15 bleiben unberührt.
+
 (2) Wird ein Kryptowert, der in den in Absatz 1 Satz 1 Nummer 3 oder Nummer 4 genannten Fällen Gegenstand einer Maßnahme nach Absatz 1 Satz 1 ist, an einer anderen Handelsplattform für Kryptowerte gehandelt, so ordnet die Bundesanstalt Maßnahmen nach Absatz 1 Satz 1 an. Absatz 1 Satz 2 gilt entsprechend.
 
 (3) Wird ein Derivat, das mit einem Kryptowert nach Absatz 1 Satz 1 Nummer 3 oder Nummer 4 verbunden ist oder sich auf einen solchen bezieht, an einem inländischen multilateralen oder organisierten Handelssystem im Sinne des § 2 Absatz 8 Satz 1 Nummer 8 und 9 des Wertpapierhandelsgesetzes oder durch einen inländischen systematischen Internalisierer im Sinne des § 2 Absatz 8 Satz 1 Nummer 2 Buchstabe b des Wertpapierhandelsgesetzes gehandelt, so ordnet die Bundesanstalt Maßnahmen nach § 73 Absatz 1 Satz 1 des Wertpapierhandelsgesetzes an. § 73 Absatz 1 Satz 3 des Wertpapierhandelsgesetzes gilt entsprechend.
@@ -611,6 +679,8 @@ Die Bundesanstalt hat Tatsachen, die den Verdacht einer Straftat nach § 46 Absa
 1. dass gegen die Vorgaben der Verordnung (EU) 2023/1114 oder dieses Gesetzes verstoßen wurde oder
 
 2. dass die Lage des Emittenten oder des Antragstellers den Interessen der Inhaber der Kryptowerte, insbesondere der Kleinanleger, abträglich wäre.
+
+Unter den Voraussetzungen des Satzes 1 kann die Bundesanstalt den Handel mit einem Kryptowert an einer Handelsplattform für Kryptowerte auch untersagen. Die Bundesanstalt kann eine Anordnung nach den Sätzen 1 und 2 durch Allgemeinverfügung treffen.
 
 ### § 35 — Bekanntmachung marktrelevanter Informationen zum Handel zugelassener Kryptowerte
 
@@ -652,6 +722,8 @@ Das Bundesministerium der Finanzen kann diese Ermächtigung durch Rechtsverordnu
 
 3. ergänzende Vorschriften für den Inhalt des Anhangs, des Konzernanhangs, des Lageberichts oder des Konzernlageberichts von Instituten nach Absatz 1 Satz 1 zu erlassen, wobei diese Vorschriften nicht für Institute nach Absatz 1 Satz 1 gelten dürfen, die klein nach § 267 Absatz 1 des Handelsgesetzbuches und nicht kapitalmarktorientiert im Sinne des § 264d des Handelsgesetzbuches sind, soweit dies jeweils zur Erfüllung der Aufgaben der Bundesanstalt erforderlich ist, insbesondere, um einheitliche Unterlagen zur Beurteilung der von den Instituten nach Absatz 1 Satz 1 nach der Verordnung (EU) 2023/1114 durchgeführten Geschäfte und erbrachten Dienstleistungen zu erhalten.
 
+Das Bundesministerium der Finanzen kann diese Ermächtigung im Einvernehmen mit dem Bundesministerium der Justiz durch Rechtsverordnung auf die Bundesanstalt mit der Maßgabe übertragen, dass die Rechtsverordnung im Einvernehmen mit der Deutschen Bundesbank ergeht.
+
 > (+++ § 37: Zur erstmaligen Anwendung vgl. § 51 Satz 1 +++)
 
 ### § 38 — Pflicht zur Vorlage von Jahresabschluss, Lagebericht und Abschlussprüfungsberichten
@@ -676,6 +748,8 @@ Das Bundesministerium der Finanzen kann diese Ermächtigung durch Rechtsverordnu
 
 3. der gewählte Abschlussprüfer die Annahme des Prüfungsauftrags abgelehnt hat, weggefallen ist oder am rechtzeitigen Abschluss der Prüfung gehindert ist und das Institut nicht unverzüglich einen anderen Abschlussprüfer bestellt hat.
 
+Die Bestellung durch das Gericht ist endgültig. § 318 Absatz 5 des Handelsgesetzbuches gilt entsprechend. Das Gericht kann auf Antrag der Bundesanstalt einen nach Satz 1 bestellten Abschlussprüfer abberufen.
+
 ### § 40 — Besondere Pflichten des Abschlussprüfers; Verordnungsermächtigung
 
 (1) Als Teil der Prüfung des Jahresabschlusses hat der Abschlussprüfer auch die wirtschaftlichen Verhältnisse des Instituts zu prüfen. Bei der Prüfung des Jahresabschlusses hat er insbesondere festzustellen, ob das Institut die Anzeigepflichten nach der Verordnung (EU) 2023/1114 auch in Verbindung mit den entsprechenden technischen Regulierungsstandards erfüllt hat. Der Abschlussprüfer hat auch zu prüfen, ob das Institut seinen Verpflichtungen
@@ -690,6 +764,8 @@ Das Bundesministerium der Finanzen kann diese Ermächtigung durch Rechtsverordnu
 
 5. nach den Artikeln 5 bis 14, 16 bis 19, 23 bis 25, 28 bis 30 und 45 Absatz 3 der Verordnung (EU) 2022/2554, auch in Verbindung mit einer Delegierten Verordnung nach den Artikeln 15, 16, 20, 28 oder Artikel 30 der Verordnung (EU) 2022/2554
 
+nachgekommen ist, soweit diese Verpflichtungen auf das Institut anzuwenden sind.
+
 (2) Der Abschlussprüfer hat es unverzüglich der Bundesanstalt und der Deutschen Bundesbank anzuzeigen, wenn ihm bei der Prüfung Tatsachen bekannt werden,
 
 1. die die Einschränkung oder Versagung des Bestätigungsvermerkes rechtfertigen,
@@ -699,6 +775,8 @@ Das Bundesministerium der Finanzen kann diese Ermächtigung durch Rechtsverordnu
 3. die einen erheblichen Verstoß gegen die Vorschriften über die Zulassungsvoraussetzungen des Instituts oder über die Ausübung einer Tätigkeit nach der Verordnung (EU) 2023/1114 oder dieses Gesetzes darstellen oder
 
 4. die schwerwiegende Verstöße der Mitglieder des Leitungsorgans gegen Gesetz, Satzung oder Gesellschaftsvertrag erkennen lassen.
+
+Auf Verlangen der Bundesanstalt oder der Deutschen Bundesbank hat der Prüfer ihnen den Prüfungsbericht zu erläutern und sonstige bei der Prüfung bekannt gewordene Tatsachen mitzuteilen, die gegen eine ordnungsmäßige Durchführung der Geschäfte des Instituts sprechen. Die Anzeige-, Erläuterungs- und Mitteilungspflichten nach den Sätzen 1 und 2 bestehen auch in Bezug auf ein Unternehmen, das mit dem Institut in enger Verbindung steht, sofern dem Abschlussprüfer die Tatsachen im Rahmen der Abschlussprüfung des Instituts bekannt werden. Der Abschlussprüfer haftet nicht für die Richtigkeit von Tatsachen, die er nach diesem Absatz in gutem Glauben anzeigt.
 
 (3) Unbeschadet der Absätze 1 und 2 kann die Bundesanstalt gegenüber dem Institut auch Bestimmungen über den Inhalt der Prüfung treffen, die vom Prüfer im Rahmen der Jahresabschlussprüfung zu berücksichtigen sind. Sie kann insbesondere Schwerpunkte für die Prüfungen festlegen.
 
@@ -766,6 +844,8 @@ Das Bundesministerium der Finanzen kann diese Ermächtigung durch Rechtsverordnu
 
 3. der Bestellung eines Sachwalters oder vorläufigen Sachwalters.
 
+Es soll die Bundesanstalt vor Anordnung von Sicherungsmaßnahmen im Rahmen des Insolvenzverfahrens oder vorläufigen Insolvenzverfahrens anhören.
+
 (3) Der Eröffnungsbeschluss ist der Bundesanstalt gesondert zuzustellen. Das Insolvenzgericht übersendet der Bundesanstalt alle weiteren, das Verfahren betreffenden Beschlüsse und erteilt auf Anfrage Auskunft zum Stand und Fortgang des Verfahrens. Die Bundesanstalt kann Einsicht in die Insolvenzakten nehmen. Das Insolvenzgericht informiert die Bundesanstalt laufend über Stand und Fortgang des Insolvenzverfahrens, insbesondere durch Überlassung der Berichte für das Insolvenzgericht, die Gläubigerversammlung oder einen Gläubigerausschuss. Die Bundesanstalt kann darüber hinaus weitere Auskünfte und Unterlagen zum Insolvenzverfahren verlangen.
 
 (4) Im Übrigen gelten die §§ 46c, 46e und 46g des Kreditwesengesetzes entsprechend.
@@ -784,7 +864,7 @@ Das Bundesministerium der Finanzen kann diese Ermächtigung durch Rechtsverordnu
 
 ### § 46 — Strafvorschriften
 
-(1) Mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe wird bestraft, wer gegen die Verordnung (EU)
+(1) Mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe wird bestraft, wer gegen die Verordnung (EU) 2023/1114 des Europäischen Parlaments und des Rates vom 31. Mai 2023 über Märkte für Kryptowerte und zur Änderung der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 1095/2010 sowie der Richtlinien 2013/36/EU und (EU) 2019/1937 (ABl. L 150 vom 9.6.2023, S. 40) verstößt, indem er
 
 1. entgegen Artikel 16 Absatz 1 Unterabsatz 1 Buchstabe a einen vermögenswertreferenzierten Token öffentlich anbietet,
 
@@ -824,6 +904,8 @@ Das Bundesministerium der Finanzen kann diese Ermächtigung durch Rechtsverordnu
 
 3. bei einer Personenhandelsgesellschaft, die nicht in Nummer 2 genannt ist, für die vertretungsberechtigten Gesellschafter.
 
+Soweit die Strafvorschriften Mitglieder des Aufsichtsrats einer Kapitalgesellschaft betreffen, gelten sie bei einer anderen juristischen Person für die Mitglieder eines gesetzlichen Überwachungsorgans.
+
 ### § 47 — Bußgeldvorschriften
 
 (1) Ordnungswidrig handelt, wer eine in § 46 Absatz 1 Nummer 4 bis 6 bezeichnete Handlung fahrlässig begeht.
@@ -842,21 +924,63 @@ Das Bundesministerium der Finanzen kann diese Ermächtigung durch Rechtsverordnu
 
 1. entgegen Artikel 4 Absatz 1 einen anderen Kryptowert als einen vermögenswertreferenzierten Token oder einen E-Geld-Token öffentlich anbietet,
 
-2. einer vollziehbaren Anordnung nach a)Artikel 4 Absatz 3 Unterabsatz 4 oder Artikel 12 Absatz 3,b)Artikel 17 Absatz 5 Unterabsatz 3, Artikel 22 Absatz 2, Artikel 23 Absatz 4 Satz 2, Artikel 25 Absatz 4 Unterabsatz 1 oder Unterabsatz 2, Artikel 35 Absatz 3, 4 oder Absatz 5 Satz 2, Artikel 36 Absatz 10 Satz 3, Artikel 46 Absatz 2 Unterabsatz 1 Satz 2, Absatz 3 oder Absatz 4, Artikel 47 Absatz 3 Satz 2 oderc)Artikel 24 Absatz 3, Artikel 58 Absatz 2, Artikel 102 Absatz 2 Satz 2 oder Artikel 105 Absatz 1 oder Absatz 4 Satz 1zuwiderhandelt, Artikel 4 Absatz 3 Unterabsatz 4 oder Artikel 12 Absatz 3, Artikel 17 Absatz 5 Unterabsatz 3, Artikel 22 Absatz 2, Artikel 23 Absatz 4 Satz 2, Artikel 25 Absatz 4 Unterabsatz 1 oder Unterabsatz 2, Artikel 35 Absatz 3, 4 oder Absatz 5 Satz 2, Artikel 36 Absatz 10 Satz 3, Artikel 46 Absatz 2 Unterabsatz 1 Satz 2, Absatz 3 oder Absatz 4, Artikel 47 Absatz 3 Satz 2 oder Artikel 24 Absatz 3, Artikel 58 Absatz 2, Artikel 102 Absatz 2 Satz 2 oder Artikel 105 Absatz 1 oder Absatz 4 Satz 1
+2. einer vollziehbaren Anordnung nach
 
-3. entgegen a)Artikel 7 Absatz 2 Satz 1 oderb)Artikel 29 Absatz 6 Satz 1 oder Artikel 53 Absatz 6 Satz 1eine Marketingmitteilung verbreitet, Artikel 7 Absatz 2 Satz 1 oder Artikel 29 Absatz 6 Satz 1 oder Artikel 53 Absatz 6 Satz 1
+a) Artikel 4 Absatz 3 Unterabsatz 4 oder Artikel 12 Absatz 3,
 
-4. entgegen a)Artikel 8 Absatz 5 oder Absatz 6 Unterabsatz 1 Satz 1 oder Artikel 12 Absatz 2,b)Artikel 29 Absatz 5, Artikel 41 Absatz 2, Artikel 46 Absatz 2 Satz 1, auch in Verbindung mit Artikel 55 Unterabsatz 2, entgegen Artikel 47 Absatz 3 Satz 1, auch in Verbindung mit Artikel 55 Unterabsatz 3, entgegen Artikel 51 Absatz 11 Satz 1, Artikel 53 Absatz 5 oderc)Artikel 79 Absatz 1 Unterabsatz 1eine Übermittlung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vornimmt, Artikel 8 Absatz 5 oder Absatz 6 Unterabsatz 1 Satz 1 oder Artikel 12 Absatz 2, Artikel 29 Absatz 5, Artikel 41 Absatz 2, Artikel 46 Absatz 2 Satz 1, auch in Verbindung mit Artikel 55 Unterabsatz 2, entgegen Artikel 47 Absatz 3 Satz 1, auch in Verbindung mit Artikel 55 Unterabsatz 3, entgegen Artikel 51 Absatz 11 Satz 1, Artikel 53 Absatz 5 oder Artikel 79 Absatz 1 Unterabsatz 1
+b) Artikel 17 Absatz 5 Unterabsatz 3, Artikel 22 Absatz 2, Artikel 23 Absatz 4 Satz 2, Artikel 25 Absatz 4 Unterabsatz 1 oder Unterabsatz 2, Artikel 35 Absatz 3, 4 oder Absatz 5 Satz 2, Artikel 36 Absatz 10 Satz 3, Artikel 46 Absatz 2 Unterabsatz 1 Satz 2, Absatz 3 oder Absatz 4, Artikel 47 Absatz 3 Satz 2 oder
 
-5. entgegen a)Artikel 8 Absatz 6 Unterabsatz 1 Satz 2 oderb)Artikel 70 Absatz 4 Unterabsatz 2, Artikel 76 Absatz 8 oder Artikel 83 Absatz 2 Satz 1eine Unterrichtung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vornimmt, Artikel 8 Absatz 6 Unterabsatz 1 Satz 2 oder Artikel 70 Absatz 4 Unterabsatz 2, Artikel 76 Absatz 8 oder Artikel 83 Absatz 2 Satz 1
+c) Artikel 24 Absatz 3, Artikel 58 Absatz 2, Artikel 102 Absatz 2 Satz 2 oder Artikel 105 Absatz 1 oder Absatz 4 Satz 1
 
-6. entgegen a)Artikel 9 Absatz 1 Satz 1, Artikel 10 Absatz 1 oder Absatz 2 oder Artikel 12 Absatz 6 oderb)Artikel 51 Absatz 13eine Veröffentlichung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vornimmt, Artikel 9 Absatz 1 Satz 1, Artikel 10 Absatz 1 oder Absatz 2 oder Artikel 12 Absatz 6 oder Artikel 51 Absatz 13
+zuwiderhandelt,
+
+3. entgegen
+
+a) Artikel 7 Absatz 2 Satz 1 oder
+
+b) Artikel 29 Absatz 6 Satz 1 oder Artikel 53 Absatz 6 Satz 1
+
+eine Marketingmitteilung verbreitet,
+
+4. entgegen
+
+a) Artikel 8 Absatz 5 oder Absatz 6 Unterabsatz 1 Satz 1 oder Artikel 12 Absatz 2,
+
+b) Artikel 29 Absatz 5, Artikel 41 Absatz 2, Artikel 46 Absatz 2 Satz 1, auch in Verbindung mit Artikel 55 Unterabsatz 2, entgegen Artikel 47 Absatz 3 Satz 1, auch in Verbindung mit Artikel 55 Unterabsatz 3, entgegen Artikel 51 Absatz 11 Satz 1, Artikel 53 Absatz 5 oder
+
+c) Artikel 79 Absatz 1 Unterabsatz 1
+
+eine Übermittlung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vornimmt,
+
+5. entgegen
+
+a) Artikel 8 Absatz 6 Unterabsatz 1 Satz 2 oder
+
+b) Artikel 70 Absatz 4 Unterabsatz 2, Artikel 76 Absatz 8 oder Artikel 83 Absatz 2 Satz 1
+
+eine Unterrichtung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vornimmt,
+
+6. entgegen
+
+a) Artikel 9 Absatz 1 Satz 1, Artikel 10 Absatz 1 oder Absatz 2 oder Artikel 12 Absatz 6 oder
+
+b) Artikel 51 Absatz 13
+
+eine Veröffentlichung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vornimmt,
 
 7. entgegen Artikel 9 Absatz 1 Satz 2 ein Kryptowerte-Whitepaper oder eine Marketingmitteilung nicht oder nicht für die vorgeschriebene Dauer verfügbar hält,
 
 8. entgegen Artikel 10 Absatz 3 Satz 2 eine Verwahrung nicht oder nicht richtig sicherstellt,
 
-9. entgegen a)Artikel 12 Absatz 3 oder Absatz 4,b)Artikel 81 Absatz 2 oderc)Artikel 88 Absatz 3 Satz 1eine Information nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig gibt, Artikel 12 Absatz 3 oder Absatz 4, Artikel 81 Absatz 2 oder Artikel 88 Absatz 3 Satz 1
+9. entgegen
+
+a) Artikel 12 Absatz 3 oder Absatz 4,
+
+b) Artikel 81 Absatz 2 oder
+
+c) Artikel 88 Absatz 3 Satz 1
+
+eine Information nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig gibt,
 
 10. entgegen Artikel 13 Absatz 3 bis zum öffentlichen Angebot eines Kryptowertes eine Information nicht oder nicht richtig gibt,
 
@@ -888,7 +1012,13 @@ Das Bundesministerium der Finanzen kann diese Ermächtigung durch Rechtsverordnu
 
 24. entgegen Artikel 32 Absatz 1 oder Absatz 2 bis zum öffentlichen Angebot eines vermögenswertreferenzierten Tokens eine dort genannte Strategie, ein dort genanntes Verfahren oder eine dort genannte Maßnahme nicht oder nicht richtig einführt oder nicht oder nicht richtig ergreift oder ab dem öffentlichen Angebot nicht, nicht richtig oder nicht vollständig aufrechterhält,
 
-25. entgegen a)Artikel 33 oderb)Artikel 73 Absatz 4eine Information nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig zur Verfügung stellt, Artikel 33 oder Artikel 73 Absatz 4
+25. entgegen
+
+a) Artikel 33 oder
+
+b) Artikel 73 Absatz 4
+
+eine Information nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig zur Verfügung stellt,
 
 26. entgegen Artikel 34 Absatz 1 bis zum öffentlichen Angebot eines vermögenswertreferenzierten Tokens eine dort genannte Regelung nicht, nicht richtig oder nicht vollständig festlegt,
 
@@ -926,7 +1056,13 @@ Das Bundesministerium der Finanzen kann diese Ermächtigung durch Rechtsverordnu
 
 43. entgegen Artikel 40 Absatz 1 oder Absatz 2 oder Artikel 50 Absatz 1 oder Absatz 2 Zinsen gewährt,
 
-44. entgegen a)Artikel 41 Absatz 1 oder Artikel 55 Unterabsatz 2 oder Unterabsatz 3 oderb)Artikel 83 Absatz 1 oder Absatz 2 Satz 2eine Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht, Artikel 41 Absatz 1 oder Artikel 55 Unterabsatz 2 oder Unterabsatz 3 oder Artikel 83 Absatz 1 oder Absatz 2 Satz 2
+44. entgegen
+
+a) Artikel 41 Absatz 1 oder Artikel 55 Unterabsatz 2 oder Unterabsatz 3 oder
+
+b) Artikel 83 Absatz 1 oder Absatz 2 Satz 2
+
+eine Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
 
 45. entgegen Artikel 48 Absatz 1 Unterabsatz 1 Buchstabe b einen E-Geld-Token ohne vorherige Übermittlung eines Kryptowerte-Whitepapers öffentlich anbietet,
 
@@ -1080,9 +1216,21 @@ Das Bundesministerium der Finanzen kann diese Ermächtigung durch Rechtsverordnu
 
 5. nicht sicherstellt, dass ein in Artikel 31 Absatz 4 der Verordnung (EU) 2023/1114 genanntes Ergebnis mitgeteilt wird,
 
-6. nicht sicherstellt, dass er ab dem öffentlichen Angebot eines vermögenswertreferenzierten Tokens a)über Eigenmittel nach Artikel 35 Absatz 1 Unterabsatz 1 der Verordnung (EU) 2023/1114 verfügt,b)eine in Artikel 36 Absatz 1 Unterabsatz 1 der Verordnung (EU) 2023/1114 genannte Vermögenswertreserve hält,c)über eine Strategie nach Artikel 36 Absatz 8 Satz 1 der Verordnung (EU) 2023/1114 verfügt oderd)nach Artikel 38 Absatz 4 der Verordnung (EU) 2023/1114 einen dort genannten Gewinn oder einen dort genannten Verlust oder ein dort genanntes Risiko trägt, über Eigenmittel nach Artikel 35 Absatz 1 Unterabsatz 1 der Verordnung (EU) 2023/1114 verfügt, eine in Artikel 36 Absatz 1 Unterabsatz 1 der Verordnung (EU) 2023/1114 genannte Vermögenswertreserve hält, über eine Strategie nach Artikel 36 Absatz 8 Satz 1 der Verordnung (EU) 2023/1114 verfügt oder nach Artikel 38 Absatz 4 der Verordnung (EU) 2023/1114 einen dort genannten Gewinn oder einen dort genannten Verlust oder ein dort genanntes Risiko trägt,
+6. nicht sicherstellt, dass er ab dem öffentlichen Angebot eines vermögenswertreferenzierten Tokens
 
-7. nicht sicherstellt, dass ab der erstmaligen Ausgabe des vermögenswertreferenzierten Tokens a)eine in Artikel 36 Absatz 5 Unterabsatz 1 der Verordnung (EU) 2023/1114 genannte Vermögenswertreserve getrennt gebildet, gehalten und verwaltet wird oderb)eine in Artikel 36 Absatz 7 Satz 2 der Verordnung (EU) 2023/1114 genannte Vermögenswertreserve dem dort genannten Wert entspricht, eine in Artikel 36 Absatz 5 Unterabsatz 1 der Verordnung (EU) 2023/1114 genannte Vermögenswertreserve getrennt gebildet, gehalten und verwaltet wird oder eine in Artikel 36 Absatz 7 Satz 2 der Verordnung (EU) 2023/1114 genannte Vermögenswertreserve dem dort genannten Wert entspricht,
+a) über Eigenmittel nach Artikel 35 Absatz 1 Unterabsatz 1 der Verordnung (EU) 2023/1114 verfügt,
+
+b) eine in Artikel 36 Absatz 1 Unterabsatz 1 der Verordnung (EU) 2023/1114 genannte Vermögenswertreserve hält,
+
+c) über eine Strategie nach Artikel 36 Absatz 8 Satz 1 der Verordnung (EU) 2023/1114 verfügt oder
+
+d) nach Artikel 38 Absatz 4 der Verordnung (EU) 2023/1114 einen dort genannten Gewinn oder einen dort genannten Verlust oder ein dort genanntes Risiko trägt,
+
+7. nicht sicherstellt, dass ab der erstmaligen Ausgabe des vermögenswertreferenzierten Tokens
+
+a) eine in Artikel 36 Absatz 5 Unterabsatz 1 der Verordnung (EU) 2023/1114 genannte Vermögenswertreserve getrennt gebildet, gehalten und verwaltet wird oder
+
+b) eine in Artikel 36 Absatz 7 Satz 2 der Verordnung (EU) 2023/1114 genannte Vermögenswertreserve dem dort genannten Wert entspricht,
 
 8. für einen in Artikel 39 Absatz 3 oder Artikel 49 Absatz 6 der Verordnung (EU) 2023/1114 genannten Rücktausch Gebühren verlangt,
 
@@ -1094,7 +1242,19 @@ Das Bundesministerium der Finanzen kann diese Ermächtigung durch Rechtsverordnu
 
 12. mit der Erbringung einer Kryptowerte-Dienstleistung vor dem in Artikel 65 Absatz 4 der Verordnung (EU) 2023/1114 genannten Zeitpunkt beginnt,
 
-13. nicht sicherstellt, dass er ab dem Angebot einer Kryptowerte-Dienstleistung a)über eine in Artikel 67 Absatz 1 der Verordnung (EU) 2023/1114 genannte Sicherheitsvorkehrung verfügt,b)für Kundenbeschwerden nach Artikel 71 Absatz 1 der Verordnung (EU) 2023/1114 über ein dort genanntes Verfahren für die Bearbeitung verfügt,c)über eine in Artikel 72 Absatz 1 der Verordnung (EU) 2023/1114 genannte Strategie und ein dort genanntes Verfahren verfügt oder eine in Artikel 72 Absatz 2 der Verordnung (EU) 2023/1114 genannte Offenlegung vornimmt,d)über ein in Artikel 76 Absatz 7 der Verordnung (EU) 2023/1114 genanntes System oder Verfahren oder eine dort genannte Vorkehrung verfügt,e)nach Artikel 76 Absatz 14 der Verordnung (EU) 2023/1114 über eine dort genannte Ressource oder Backup-Einrichtung verfügt oderf)einen in Artikel 78 Absatz 4 der Verordnung (EU) 2023/1114 genannten Nachweis erbringen kann, über eine in Artikel 67 Absatz 1 der Verordnung (EU) 2023/1114 genannte Sicherheitsvorkehrung verfügt, für Kundenbeschwerden nach Artikel 71 Absatz 1 der Verordnung (EU) 2023/1114 über ein dort genanntes Verfahren für die Bearbeitung verfügt, über eine in Artikel 72 Absatz 1 der Verordnung (EU) 2023/1114 genannte Strategie und ein dort genanntes Verfahren verfügt oder eine in Artikel 72 Absatz 2 der Verordnung (EU) 2023/1114 genannte Offenlegung vornimmt, über ein in Artikel 76 Absatz 7 der Verordnung (EU) 2023/1114 genanntes System oder Verfahren oder eine dort genannte Vorkehrung verfügt, nach Artikel 76 Absatz 14 der Verordnung (EU) 2023/1114 über eine dort genannte Ressource oder Backup-Einrichtung verfügt oder einen in Artikel 78 Absatz 4 der Verordnung (EU) 2023/1114 genannten Nachweis erbringen kann,
+13. nicht sicherstellt, dass er ab dem Angebot einer Kryptowerte-Dienstleistung
+
+a) über eine in Artikel 67 Absatz 1 der Verordnung (EU) 2023/1114 genannte Sicherheitsvorkehrung verfügt,
+
+b) für Kundenbeschwerden nach Artikel 71 Absatz 1 der Verordnung (EU) 2023/1114 über ein dort genanntes Verfahren für die Bearbeitung verfügt,
+
+c) über eine in Artikel 72 Absatz 1 der Verordnung (EU) 2023/1114 genannte Strategie und ein dort genanntes Verfahren verfügt oder eine in Artikel 72 Absatz 2 der Verordnung (EU) 2023/1114 genannte Offenlegung vornimmt,
+
+d) über ein in Artikel 76 Absatz 7 der Verordnung (EU) 2023/1114 genanntes System oder Verfahren oder eine dort genannte Vorkehrung verfügt,
+
+e) nach Artikel 76 Absatz 14 der Verordnung (EU) 2023/1114 über eine dort genannte Ressource oder Backup-Einrichtung verfügt oder
+
+f) einen in Artikel 78 Absatz 4 der Verordnung (EU) 2023/1114 genannten Nachweis erbringen kann,
 
 14. nicht sicherstellt, dass bei einer Auslagerung nach Artikel 73 Absatz 1 Unterabsatz 1 Satz 2 der Verordnung (EU) 2023/1114 eine dort genannte Bedingung erfüllt ist,
 
@@ -1122,11 +1282,23 @@ Das Bundesministerium der Finanzen kann diese Ermächtigung durch Rechtsverordnu
 
 2. in den Fällen des Absatzes 3 Nummer 9 Buchstabe c und Nummer 110 bis 112 mit einer Geldbuße bis zu zweieinhalb Millionen Euro,
 
-3. in den Fällen des a)Absatzes 3 Nummer 1, 2 Buchstabe a, Nummer 3 Buchstabe a, Nummer 4 Buchstabe a, Nummer 5 Buchstabe a, Nummer 6 Buchstabe a, Nummer 7, 8 und 9 Buchstabe a, Nummer 10 bis 12 und des Absatzes 4 Nummer 1 und 2,b)Absatzes 3 Nummer 2 Buchstabe b, Nummer 3 Buchstabe b, Nummer 4 Buchstabe b, Nummer 6 Buchstabe b, Nummer 13 bis 25 Buchstabe a, Nummer 26 bis 44 Buchstabe a und Nummer 45 bis 47 und des Absatzes 4 Nummer 3 bis 10,c)Absatzes 3 Nummer 2 Buchstabe c, Nummer 4 Buchstabe c, Nummer 5 Buchstabe b, Nummer 9 Buchstabe b, Nummer 25 Buchstabe b, Nummer 44 Buchstabe b und Nummer 48 bis 109 und des Absatzes 4 Nummer 11 bis 16mit einer Geldbuße bis zu fünf Millionen Euro. Absatzes 3 Nummer 1, 2 Buchstabe a, Nummer 3 Buchstabe a, Nummer 4 Buchstabe a, Nummer 5 Buchstabe a, Nummer 6 Buchstabe a, Nummer 7, 8 und 9 Buchstabe a, Nummer 10 bis 12 und des Absatzes 4 Nummer 1 und 2, Absatzes 3 Nummer 2 Buchstabe b, Nummer 3 Buchstabe b, Nummer 4 Buchstabe b, Nummer 6 Buchstabe b, Nummer 13 bis 25 Buchstabe a, Nummer 26 bis 44 Buchstabe a und Nummer 45 bis 47 und des Absatzes 4 Nummer 3 bis 10, Absatzes 3 Nummer 2 Buchstabe c, Nummer 4 Buchstabe c, Nummer 5 Buchstabe b, Nummer 9 Buchstabe b, Nummer 25 Buchstabe b, Nummer 44 Buchstabe b und Nummer 48 bis 109 und des Absatzes 4 Nummer 11 bis 16
+3. in den Fällen des
+
+a) Absatzes 3 Nummer 1, 2 Buchstabe a, Nummer 3 Buchstabe a, Nummer 4 Buchstabe a, Nummer 5 Buchstabe a, Nummer 6 Buchstabe a, Nummer 7, 8 und 9 Buchstabe a, Nummer 10 bis 12 und des Absatzes 4 Nummer 1 und 2,
+
+b) Absatzes 3 Nummer 2 Buchstabe b, Nummer 3 Buchstabe b, Nummer 4 Buchstabe b, Nummer 6 Buchstabe b, Nummer 13 bis 25 Buchstabe a, Nummer 26 bis 44 Buchstabe a und Nummer 45 bis 47 und des Absatzes 4 Nummer 3 bis 10,
+
+c) Absatzes 3 Nummer 2 Buchstabe c, Nummer 4 Buchstabe c, Nummer 5 Buchstabe b, Nummer 9 Buchstabe b, Nummer 25 Buchstabe b, Nummer 44 Buchstabe b und Nummer 48 bis 109 und des Absatzes 4 Nummer 11 bis 16
+
+mit einer Geldbuße bis zu fünf Millionen Euro.
 
 (7) Bei einer juristischen Person oder Personenvereinigung mit einem jährlichen Gesamtumsatz von mehr als
 
-1. 100 Millionen Euro kann a)abweichend von Absatz 6 Nummer 1 eine Ordnungswidrigkeit in den Fällen des Absatzes 1, Absatzes 3 Nummer 113 und 114 und des Absatzes 4 Nummer 17 mit einer Geldbuße bis zu 15 Prozent,b)abweichend von Absatz 6 Nummer 3 Buchstabe c eine Ordnungswidrigkeit in den Fällen des Absatzes 3 Nummer 2 Buchstabe c, Nummer 4 Buchstabe c, Nummer 5 Buchstabe b, Nummer 9 Buchstabe b, Nummer 25 Buchstabe b, Nummer 44 Buchstabe b und Nummer 48 bis 109 und des Absatzes 4 Nummer 11 bis 16 mit einer Geldbuße bis zu 5 Prozent, abweichend von Absatz 6 Nummer 1 eine Ordnungswidrigkeit in den Fällen des Absatzes 1, Absatzes 3 Nummer 113 und 114 und des Absatzes 4 Nummer 17 mit einer Geldbuße bis zu 15 Prozent, abweichend von Absatz 6 Nummer 3 Buchstabe c eine Ordnungswidrigkeit in den Fällen des Absatzes 3 Nummer 2 Buchstabe c, Nummer 4 Buchstabe c, Nummer 5 Buchstabe b, Nummer 9 Buchstabe b, Nummer 25 Buchstabe b, Nummer 44 Buchstabe b und Nummer 48 bis 109 und des Absatzes 4 Nummer 11 bis 16 mit einer Geldbuße bis zu 5 Prozent,
+1. 100 Millionen Euro kann
+
+a) abweichend von Absatz 6 Nummer 1 eine Ordnungswidrigkeit in den Fällen des Absatzes 1, Absatzes 3 Nummer 113 und 114 und des Absatzes 4 Nummer 17 mit einer Geldbuße bis zu 15 Prozent,
+
+b) abweichend von Absatz 6 Nummer 3 Buchstabe c eine Ordnungswidrigkeit in den Fällen des Absatzes 3 Nummer 2 Buchstabe c, Nummer 4 Buchstabe c, Nummer 5 Buchstabe b, Nummer 9 Buchstabe b, Nummer 25 Buchstabe b, Nummer 44 Buchstabe b und Nummer 48 bis 109 und des Absatzes 4 Nummer 11 bis 16 mit einer Geldbuße bis zu 5 Prozent,
 
 2. 125 Millionen Euro kann abweichend von Absatz 6 Nummer 2 eine Ordnungswidrigkeit in den Fällen des Absatzes 3 Nummer 9 Buchstabe c und Nummer 110 bis 112 mit einer Geldbuße bis zu 2 Prozent,
 
@@ -1134,11 +1306,15 @@ Das Bundesministerium der Finanzen kann diese Ermächtigung durch Rechtsverordnu
 
 4. 40 Millionen Euro kann abweichend von Absatz 6 Nummer 3 Buchstabe b eine Ordnungswidrigkeit in den Fällen des Absatzes 3 Nummer 2 Buchstabe b, Nummer 3 Buchstabe b, Nummer 4 Buchstabe b, Nummer 6 Buchstabe b, Nummer 13 bis 25 Buchstabe a, Nummer 26 bis 44 Buchstabe a und Nummer 45 bis 47 und des Absatzes 4 Nummer 3 bis 10 mit einer Geldbuße bis zu 12,5 Prozent
 
+des jährlichen Gesamtumsatzes der juristischen Person oder Personenvereinigung gemäß dem letzten verfügbaren vom Leitungsorgan gebilligten Abschluss geahndet werden.
+
 (8) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1, Absatzes 3 Nummer 9 Buchstabe c und Nummer 110 bis 114 und des Absatzes 4 Nummer 17
 
 1. bei einer natürlichen Person über Absatz 5 Nummer 1 oder Nummer 2 hinaus und
 
 2. bei einer juristischen Person über Absatz 6 Nummer 1 oder Nummer 2 oder Absatz 7 Nummer 1 Buchstabe a oder Nummer 2 hinaus
+
+mit einer Geldbuße bis zur dreifachen Höhe der infolge des Verstoßes erzielten Gewinne oder vermiedenen Verluste, soweit sich diese Gewinne oder vermiedenen Verluste beziffern lassen, geahndet werden.
 
 (9) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 3 Nummer 1 bis 9 Buchstabe a und b und Nummer 10 bis 109 und des Absatzes 4 Nummer 1 bis 16
 
@@ -1146,17 +1322,31 @@ Das Bundesministerium der Finanzen kann diese Ermächtigung durch Rechtsverordnu
 
 2. bei einer juristischen Person über Absatz 6 Nummer 3 oder Absatz 7 Nummer 1 Buchstabe b, Nummer 3 oder Nummer 4 hinaus
 
+mit einer Geldbuße bis zur zweifachen Höhe der infolge des Verstoßes erzielten Gewinne oder vermiedenen Verluste, soweit sich diese Gewinne oder vermiedenen Verluste beziffern lassen, geahndet werden.
+
 (10) Gesamtumsatz nach Absatz 7 ist
 
 1. im Falle von Kreditinstituten, Zahlungsinstituten, Wertpapierinstituten und Finanzdienstleistungsinstituten im Sinne des § 340 des Handelsgesetzbuches der sich aus dem auf das Institut anwendbaren nationalen Recht im Einklang mit Artikel 27 Nummer 1, 3, 4, 6 und 7 oder Artikel 28 Buchstabe B Nummer 1 bis 4 und 7 der Richtlinie 86/635/EWG des Rates vom 8. Dezember 1986 über den Jahresabschluss und den konsolidierten Abschluss von Banken und anderen Finanzinstituten (ABl. L 372 vom 31.12.1986, S. 1; L 316 vom 23.11.1988, S. 51), die zuletzt durch die Richtlinie 2006/46/EG (ABl. L 224 vom 16.8.2006, S. 1) geändert worden ist, ergebende Gesamtbetrag, abzüglich der Umsatzsteuer und sonstiger direkt auf diese Erträge erhobener Steuern,
 
 2. im Übrigen der Betrag der Nettoumsatzerlöse nach Maßgabe des auf das Unternehmen anwendbaren nationalen Rechts im Einklang mit Artikel 2 Nummer 5 der Richtlinie 2013/34/EU des Europäischen Parlaments und des Rates vom 26. Juni 2013 über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG des Rates (ABl. L 182 vom 29.6.2013, S. 19), die zuletzt durch die Richtlinie (EU) 2022/2464 (ABl. L 322 vom 16.12.2022, S. 15) geändert worden ist.
 
+Handelt es sich bei der juristischen Person oder der Personenvereinigung um das Mutterunternehmen oder um eine Tochtergesellschaft, so ist anstelle des Gesamtumsatzes der juristischen Person oder der Personenvereinigung der jeweilige Gesamtbetrag in dem Konzernabschluss des Mutterunternehmens maßgeblich, der für den größten Kreis von Unternehmen aufgestellt wird. Wird der Konzernabschluss für den größten Kreis von Unternehmen nicht nach den in Satz 1 genannten Vorschriften aufgestellt, ist der Gesamtumsatz nach Maßgabe der den in den Nummern 1 und 2 vergleichbaren Posten des Konzernabschlusses zu ermitteln.
+
 (11) Die Bußgeldvorschriften des
 
 1. § 334 Absatz 1 Satz 1 Nummer 1 Buchstabe a, b und d, Nummer 2 bis 4 und 5,
 
 2. § 334 Absatz 1 Satz 1 Nummer 1 Buchstabe c in Verbindung mit § 265 Absatz 2, 3, 4 oder Absatz 6, § 266 Absatz 1 Satz 1 oder Satz 2, Absatz 2 oder Absatz 3, § 265 Absatz 3 bis 6 oder Absatz 7, den §§ 272, 274, 275 oder § 277
+
+des Handelsgesetzbuches sind auch auf nicht in der Rechtsform einer Kapitalgesellschaft betriebene Institute nach § 37 Absatz 1 Satz 1, Absatz 2 Satz 1 oder Absatz 4 Satz 1 anzuwenden. Soweit die Bußgeldvorschriften Mitglieder des vertretungsberechtigten Organs einer Kapitalgesellschaft betreffen, gelten sie
+
+1. bei einer anderen juristischen Person für die Mitglieder des vertretungsberechtigten Organs der juristischen Person,
+
+2. bei einer Personenhandelsgesellschaft nach § 264a Absatz 1 des Handelsgesetzbuches für die Mitglieder der vertretungsberechtigten Organe der persönlich haftenden Gesellschafter und
+
+3. bei einer Personenhandelsgesellschaft, die nicht in Nummer 2 genannt ist, für die vertretungsberechtigten Gesellschafter.
+
+Soweit die Bußgeldvorschriften Mitglieder des Aufsichtsrats einer Kapitalgesellschaft betreffen, gelten sie bei einer anderen juristischen Person für die Mitglieder eines gesetzlichen Überwachungsorgans.
 
 (12) Zuwiderhandlungen gegen die Verordnung (EU) 2022/2554 des Europäischen Parlaments und des Rates vom 14. Dezember 2022 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011 (ABl. L 333 vom 27.12.2022, S. 1) durch Personen im Anwendungsbereich dieses Gesetzes können nach § 56 Absatz 5e und 6 Nummer 1 und 2 des Kreditwesengesetzes geahndet werden.
 
@@ -1172,6 +1362,8 @@ Das Bundesministerium der Finanzen kann diese Ermächtigung durch Rechtsverordnu
 
 3. bei einer Personenhandelsgesellschaft, die nicht in Nummer 2 genannt ist, gegen die Personenhandelsgesellschaft oder den oder die vertretungsberechtigten Gesellschafter.
 
+§ 329 des Handelsgesetzbuches ist entsprechend anzuwenden.
+
 (2) Die Bundesanstalt übermittelt der das Unternehmensregister führenden Stelle einmal pro Kalenderjahr Name und Anschrift der zur Offenlegung nach § 37 Absatz 4 Satz 1 verpflichteten Institute.
 
 ### § 49 — Mitteilungen in Strafsachen
@@ -1183,6 +1375,8 @@ Das Bundesministerium der Finanzen kann diese Ermächtigung durch Rechtsverordnu
 2. den Antrag auf Erlass eines Strafbefehls und
 
 3. die das Verfahren abschließende Entscheidung mit Begründung
+
+zu übermitteln; ist gegen die Entscheidung ein Rechtsmittel eingelegt worden, ist die Entscheidung unter Hinweis auf das eingelegte Rechtsmittel zu übermitteln. In Verfahren wegen fahrlässig begangener Straftaten werden die in Satz 1 Nummer 1 und 2 bestimmten Übermittlungen nur vorgenommen, wenn aus der Sicht der übermittelnden Stelle unverzüglich Entscheidungen oder andere Maßnahmen der Bundesanstalt geboten sind.
 
 (2) In Strafverfahren, die Straftaten nach § 46 zum Gegenstand haben, hat die Staatsanwaltschaft die Bundesanstalt bereits über die Einleitung des Ermittlungsverfahrens zu unterrichten, soweit dadurch eine Gefährdung des Ermittlungszwecks nicht zu erwarten ist. Erwägt die Staatsanwaltschaft, das Verfahren einzustellen, so hat sie die Bundesanstalt zu hören.
 
@@ -1207,6 +1401,8 @@ Das Bundesministerium der Finanzen kann diese Ermächtigung durch Rechtsverordnu
 5. als OGAW-Kapitalverwaltungsgesellschaft nach § 20 Absatz 1 des Kapitalanlagegesetzbuches in den Fällen der Dienstleistungen und Nebendienstleistungen nach § 20 Absatz 2 des Kapitalanlagegesetzbuches oder
 
 6. als AIF-Kapitalverwaltungsgesellschaft nach § 20 Absatz 1 des Kapitalanlagegesetzbuches in den Fällen der Dienstleistungen und Nebendienstleistungen nach § 20 Absatz 3 des Kapitalanlagegesetzbuches,
+
+die am 29. Dezember 2024 im Einklang mit geltendem Recht Tätigkeiten in Bezug auf Kryptowerte im Sinne des § 1 Absatz 11 Satz 4 des Kreditwesengesetzes in der Fassung vom 22. Februar 2023 erbringen dürfen, dürfen diese Tätigkeit unter Fortgeltung der aufsichtlichen Rechtslage vom 29. Dezember 2024 weiter erbringen; die Erlaubnis gilt insoweit als fortbestehend.
 
 (2) Die nach Absatz 1 als fortbestehend geltende Erlaubnis erlischt
 

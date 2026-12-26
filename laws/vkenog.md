@@ -3,6 +3,7 @@
 **Abkürzung:** VkENOG
 **Ausfertigungsdatum:** 2017-01-27
 **Stand:** Geändert durch Art. 244 V v. 19.6.2020 I 1328
+**Hinweis:** Das G ist gem. Art. 10 iVm Bek. v. 16.6.2017 I 1676 am 16.6.2017 in Kraft getreten
 
 ---
 

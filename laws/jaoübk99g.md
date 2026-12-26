@@ -1,6 +1,4 @@
-# Gesetz betreffend das Übereinkommen der Internationalen
-Arbeitsorganisation vom 28. Juni 1951 (Nr. 99) über die Verfahren zur
-Festsetzung von Mindestlöhnen in der Landwirtschaft
+# Gesetz betreffend das Übereinkommen der Internationalen Arbeitsorganisation vom 28. Juni 1951 (Nr. 99) über die Verfahren zur Festsetzung von Mindestlöhnen in der Landwirtschaft
 
 **Abkürzung:** JAOÜbk99G
 **Ausfertigungsdatum:** 1953-08-07
@@ -12,6 +10,8 @@ Festsetzung von Mindestlöhnen in der Landwirtschaft
 -
 
 ### Art 2
+
+Das Übereinkommen wird nachstehend veröffentlicht. Es wird durch die gesetzlichen Vorschriften über den Tarifvertrag sowie durch die Vorschriften des Gesetzes über die Festsetzung von Mindestarbeitsbedingungen vom 11. Januar 1952 (Bundesgesetzbl. I S. 17) durchgeführt.
 
 ### Art 3
 

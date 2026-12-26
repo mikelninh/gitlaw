@@ -2,7 +2,8 @@
 
 **Abkürzung:** NamÄndG
 **Ausfertigungsdatum:** 1938-01-05
-**Stand:** Neugefasst durch Bek. v. 26.3.2021 I 738;
+**Stand:** Geändert durch Art. 15 Abs. 17 G v. 4.5.2021 I 882
+**Hinweis:** Neugefasst durch Bek. v. 26.3.2021 I 738;
 
 ---
 

@@ -2,7 +2,8 @@
 
 **Abkürzung:** GBO
 **Ausfertigungsdatum:** 1897-03-24
-**Stand:** Neugefasst durch Bek. v. 26.5.1994 I 1114;
+**Stand:** zuletzt geändert durch Art. 3 G v. 22.6.2026 I Nr. 192
+**Hinweis:** Neugefasst durch Bek. v. 26.5.1994 I 1114;
 
 ---
 
@@ -63,6 +64,10 @@
 1. mit unterschiedlichen Grundpfandrechten oder Reallasten oder
 
 2. mit denselben Grundpfandrechten oder Reallasten in unterschiedlicher Rangfolge.
+
+Werden die Grundbücher von verschiedenen Grundbuchämtern geführt, so ist das zuständige Grundbuchamt nach § 5 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit zu bestimmen.
+
+(2) Die an der Vereinigung beteiligten Grundstücke sollen im Bezirk desselben Grundbuchamts und derselben für die Führung des amtlichen Verzeichnisses nach § 2 Abs. 2 zuständigen Stelle liegen und unmittelbar aneinandergrenzen. Von diesen Erfordernissen soll nur abgewichen werden, wenn hierfür, insbesondere wegen der Zusammengehörigkeit baulicher Anlagen und Nebenanlagen, ein erhebliches Bedürfnis entsteht. Die Lage der Grundstücke zueinander kann durch Bezugnahme auf das amtliche Verzeichnis nachgewiesen werden. Das erhebliche Bedürfnis ist glaubhaft zu machen; § 29 gilt hierfür nicht.
 
 > § 5 Abs. 2 Satz 2 Kursivdruck: Müsste richtig „besteht“ lauten
 
@@ -192,6 +197,8 @@ Eine Eintragung in das Grundbuch ist nicht aus dem Grunde unwirksam, weil derjen
 
 2. in die nach § 12a Absatz 1 Satz 1 geführten weiteren Verzeichnisse Einsicht nehmen kann.
 
+Eine Information über Empfänger, gegenüber denen die im Grundbuch oder in den Grundakten enthaltenen personenbezogenen Daten offengelegt werden, erfolgt nur zu Gunsten der Eigentümer des betroffenen Grundstücks oder dem Inhaber eines grundstücksgleichen Rechts innerhalb der von § 12 Absatz 4 Satz 2 bis 4 und der Grundbuchverfügung gesetzten Grenzen.
+
 (2) Hinsichtlich der im Grundbuch enthaltenen personenbezogenen Daten kann das Recht auf Berichtigung nach Artikel 16 der Verordnung (EU) 2016/679 nur unter den Voraussetzungen ausgeübt werden, die in den §§ 894 bis 896 des Bürgerlichen Gesetzbuchs sowie in den §§ 22 bis 25 und 27 dieses Gesetzes für eine Berichtigung oder Löschung vorgesehen sind.
 
 (3) Das Widerspruchsrecht gemäß Artikel 21 der Verordnung (EU) 2016/679 findet in Bezug auf die im Grundbuch und in den Grundakten enthaltenen personenbezogenen Daten keine Anwendung.
@@ -287,6 +294,8 @@ In der Eintragungsbewilligung oder, wenn eine solche nicht erforderlich ist, in 
 (2) (weggefallen)
 
 (3) Erklärungen oder Ersuchen einer Behörde, auf Grund deren eine Eintragung vorgenommen werden soll, sind zu unterschreiben und mit Siegel oder Stempel zu versehen. Anstelle der Siegelung kann maschinell ein Abdruck des Dienstsiegels eingedruckt oder aufgedruckt werden.
+
+(4) Der Form des Absatzes 1 genügt auch der beglaubigte Ausdruck oder die beglaubigte Abschrift eines elektronischen Dokuments, das den Voraussetzungen des § 137 Absatz 1 entspricht. Der Form des Absatzes 3 Satz 1 genügt auch der beglaubigte Ausdruck oder die beglaubigte Abschrift eines elektronischen Dokuments, das den Voraussetzungen des § 137 Absatz 2 entspricht.
 
 ### § 29a
 
@@ -466,8 +475,7 @@ Die auf einem Grundstück ruhenden öffentlichen Lasten als solche sind von der 
 
 Soweit das Grundbuchamt auf Grund von Rechtsvorschriften im Zusammenhang mit Grundbucheintragungen Mitteilungen an Gerichte oder Behörden oder sonstige Stellen zu machen hat, muß der Betroffene nicht unterrichtet werden. Das gleiche gilt im Falle des § 55a.
 
-## Dritter Abschnitt: Hypotheken-, Grundschuld-,
-Rentenschuldbrief
+## Dritter Abschnitt: Hypotheken-, Grundschuld-, Rentenschuldbrief
 
 ### § 56
 
@@ -606,6 +614,8 @@ Die Entscheidung des Beschwerdegerichts ist mit Gründen zu versehen und dem Bes
 1. die Rechtssache grundsätzliche Bedeutung hat oder
 
 2. die Fortbildung des Rechts oder die Sicherung einer einheitlichen Rechtsprechung eine Entscheidung des Rechtsbeschwerdegerichts erfordert.
+
+Das Rechtsbeschwerdegericht ist an die Zulassung gebunden.
 
 (3) Auf das weitere Verfahren finden § 73 Absatz 2 Satz 2 dieses Gesetzes sowie die §§ 71 bis 74a des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit entsprechende Anwendung.
 
@@ -915,6 +925,8 @@ Die Beschwerde gegen die Anlegung des Grundbuchblatts ist unzulässig. Im Wege d
 
 3. die nach den Artikeln 24, 25 und 32 der Verordnung (EU) 2016/679 erforderlichen Anforderungen erfüllt sind.
 
+Die Landesregierungen können durch Rechtsverordnung die Ermächtigung nach Satz 1 auf die Landesjustizverwaltungen übertragen.
+
 (2) Die Führung des Grundbuchs in maschineller Form umfaßt auch die Einrichtung und Führung eines Verzeichnisses der Eigentümer und der Grundstücke sowie weitere, für die Führung des Grundbuchs in maschineller Form erforderliche Verzeichnisse. Das Grundbuchamt kann für die Führung des Grundbuchs auch Verzeichnisse der in Satz 1 bezeichneten Art nutzen, die bei den für die Führung des Liegenschaftskatasters zuständigen Stellen eingerichtet sind; diese dürfen die in Satz 1 bezeichneten Verzeichnisse insoweit nutzen, als dies für die Führung des Liegenschaftskatasters erforderlich ist.
 
 (3) Die Datenverarbeitung kann im Auftrag des nach § 1 zuständigen Grundbuchamts auf den Anlagen einer anderen staatlichen Stelle oder auf den Anlagen einer juristischen Person des öffentlichen Rechts vorgenommen werden, wenn die ordnungsgemäße Erledigung der Grundbuchsachen sichergestellt ist.
@@ -930,6 +942,8 @@ Die Beschwerde gegen die Anlegung des Grundbuchblatts ist unzulässig. Im Wege d
 3. Grundbuchämter, die die Richtigstellung der Bezeichnung eines Berechtigten in von ihnen geführten Grundbüchern vollziehen, diese Richtigstellung auch in Grundbüchern vollziehen dürfen, die von anderen Grundbuchämtern des jeweiligen Landes geführt werden;
 
 4. in Bezug auf Gesamtrechte ein nach den allgemeinen Vorschriften zuständiges Grundbuchamt auch zuständig ist, soweit Grundbücher betroffen sind, die von anderen Grundbuchämtern des jeweiligen Landes geführt werden.
+
+Die Anordnungen können auf einzelne Grundbuchämter beschränkt werden. In den Fällen des Satzes 1 Nummer 3 und 4 können auch Regelungen zur Bestimmung des zuständigen Grundbuchamts getroffen und die Einzelheiten des jeweiligen Verfahrens geregelt werden. Die Landesregierungen können die Ermächtigungen durch Rechtsverordnung auf die Landesjustizverwaltungen übertragen.
 
 (2) Soweit das Grundbuchamt nach bundesrechtlicher Vorschrift verpflichtet ist, einem Gericht oder einer Behörde über eine Eintragung Mitteilung zu machen, besteht diese Verpflichtung nicht bezüglich der Angaben, die nach Maßgabe des Absatzes 1 Satz 1 Nummer 1 aus dem Liegenschaftskataster in das Grundbuch übernommen wurden.
 
@@ -963,6 +977,8 @@ Die Beschwerde gegen die Anlegung des Grundbuchblatts ist unzulässig. Im Wege d
 
 2. Einzelheiten des Verfahrens zur Auskunftserteilung zu regeln.
 
+Sie können diese Ermächtigungen durch Rechtsverordnung auf die Landesjustizverwaltungen übertragen.
+
 ### § 132
 
 Die Einsicht in das maschinell geführte Grundbuch kann auch bei einem anderen als dem Grundbuchamt gewährt werden, das dieses Grundbuch führt. Über die Gestattung der Einsicht entscheidet das Grundbuchamt, bei dem die Einsicht begehrt wird.
@@ -982,6 +998,8 @@ Die Einsicht in das maschinell geführte Grundbuch kann auch bei einem anderen a
 2. auf seiten des Empfängers die Grundsätze einer ordnungsgemäßen Datenverarbeitung eingehalten werden und
 
 3. auf seiten der grundbuchführenden Stelle die technischen Möglichkeiten der Einrichtung und Abwicklung des Verfahrens gegeben sind und eine Störung des Geschäftsbetriebs des Grundbuchamts nicht zu erwarten ist.
+
+Satz 3 Nummer 1 gilt nicht für die Erteilung der Genehmigung für Notare.
 
 (3) Die Genehmigung ist zu widerrufen, wenn eine der in Absatz 2 genannten Voraussetzungen weggefallen ist. Sie kann widerrufen werden, wenn die Anlage mißbräuchlich benutzt worden ist. Ein öffentlich-rechtlicher Vertrag oder eine Verwaltungsvereinbarung kann in den Fällen der Sätze 1 und 2 gekündigt werden. In den Fällen des Satzes 1 ist die Kündigung zu erklären.
 
@@ -1017,6 +1035,8 @@ Das Bundesministerium der Justiz und für Verbraucherschutz wird ermächtigt, du
 
 3. die Einzelheiten der Einrichtung automatisierter Verfahren zur Übermittlung von Daten aus dem Grundbuch auch durch Abruf und der Genehmigung hierfür.
 
+Das Bundesministerium der Justiz und für Verbraucherschutz kann im Rahmen seiner Ermächtigung nach Satz 1 die Regelung weiterer Einzelheiten durch Rechtsverordnung den Landesregierungen übertragen und hierbei auch vorsehen, daß diese ihre Ermächtigung durch Rechtsverordnung auf die Landesjustizverwaltungen übertragen können.
+
 ### § 134a — Datenübermittlung bei der Entwicklung von Verfahren zur Anlegung des Datenbankgrundbuchs
 
 (1) Die Landesjustizverwaltungen können dem Entwickler eines automatisierten optischen Zeichen- und Inhaltserkennungsverfahrens (Migrationsprogramm) nach Maßgabe der Absätze 2 bis 5 Grundbuchdaten zur Verfügung stellen. Das Migrationsprogramm soll bei der Einführung eines Datenbankgrundbuchs die Umwandlung der Grundbuchdaten in voll strukturierte Eintragungen sowie deren Speicherung unterstützen.
@@ -1043,9 +1063,17 @@ Das Bundesministerium der Justiz und für Verbraucherschutz wird ermächtigt, du
 
 3. die ausschließlich für den Empfang von in elektronischer Form gestellten Eintragungsanträgen und sonstigen elektronischen Dokumenten in Grundbuchsachen vorgesehene direkt adressierbare Einrichtung des Grundbuchamts zu bestimmen;
 
-4. zu bestimmen, dass Notare a)Dokumente elektronisch zu übermitteln haben undb)neben den elektronischen Dokumenten bestimmte darin enthaltene Angaben in strukturierter maschinenlesbarer Form zu übermitteln haben;die Verpflichtung kann auf die Einreichung bei einzelnen Grundbuchämtern, auf einzelne Arten von Eintragungsvorgängen oder auf Dokumente bestimmten Inhalts beschränkt werden; Dokumente elektronisch zu übermitteln haben und neben den elektronischen Dokumenten bestimmte darin enthaltene Angaben in strukturierter maschinenlesbarer Form zu übermitteln haben;
+4. zu bestimmen, dass Notare
+
+a) Dokumente elektronisch zu übermitteln haben und
+
+b) neben den elektronischen Dokumenten bestimmte darin enthaltene Angaben in strukturierter maschinenlesbarer Form zu übermitteln haben;
+
+die Verpflichtung kann auf die Einreichung bei einzelnen Grundbuchämtern, auf einzelne Arten von Eintragungsvorgängen oder auf Dokumente bestimmten Inhalts beschränkt werden;
 
 5. Maßnahmen für den Fall des Auftretens technischer Störungen anzuordnen.
+
+Ein Verstoß gegen eine nach Satz 2 Nummer 4 begründete Verpflichtung steht dem rechtswirksamen Eingang von Dokumenten beim Grundbuchamt nicht entgegen.
 
 (2) Die Grundakten können elektronisch geführt werden. Die Landesregierungen werden ermächtigt, durch Rechtsverordnung den Zeitpunkt zu bestimmen, von dem an die Grundakten elektronisch geführt werden; die Anordnung kann auf einzelne Grundbuchämter oder auf Teile des bei einem Grundbuchamt geführten Grundaktenbestands beschränkt werden.
 
@@ -1068,6 +1096,8 @@ Das Bundesministerium der Justiz und für Verbraucherschutz wird ermächtigt, du
 1. das Dokument mit einer qualifizierten elektronischen Signatur versehen ist und
 
 2. das der Signatur zugrunde liegende qualifizierte Zertifikat oder ein zugehöriges qualifiziertes Attributzertifikat die Behörde oder die Eigenschaft als mit öffentlichem Glauben versehene Person erkennen lässt.
+
+Ein etwaiges Erfordernis, dem Grundbuchamt den Besitz der Urschrift oder einer Ausfertigung einer Urkunde nachzuweisen, bleibt unberührt.
 
 (2) Werden Erklärungen oder Ersuchen einer Behörde, auf Grund deren eine Eintragung vorgenommen werden soll, als elektronisches Dokument übermittelt, muss
 
@@ -1121,6 +1151,8 @@ Das Bundesministerium der Justiz und für Verbraucherschutz wird ermächtigt, du
 
 5. die Einzelheiten der Einrichtung automatisierter Verfahren zur Übermittlung von Daten aus den elektronischen Grundakten auch durch Abruf und der Genehmigung hierfür.
 
+Das Bundesministerium der Justiz und für Verbraucherschutz kann im Rahmen seiner Ermächtigung nach Satz 1 die Regelung weiterer Einzelheiten durch Rechtsverordnung den Landesregierungen übertragen und hierbei auch vorsehen, dass diese ihre Ermächtigung durch Rechtsverordnung auf die Landesjustizverwaltungen übertragen können.
+
 ## Neunter Abschnitt: Übergangs- und Schlußbestimmungen
 
 ### § 142
@@ -1140,6 +1172,10 @@ Das Bundesministerium der Justiz und für Verbraucherschutz wird ermächtigt, du
 (4) § 15 Absatz 3 gilt nicht, soweit die zu einer Eintragung erforderlichen Erklärungen von einer gemäß § 68 des Beurkundungsgesetzes nach Landesrecht zuständigen Person oder Stelle öffentlich beglaubigt worden sind.
 
 ### § 144
+
+(1) Die Vorschriften des § 20 und des § 22 Abs. 2 über das Erbbaurecht sowie die Vorschrift des § 49 sind auf die in den Artikeln 63, 68 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche bezeichneten Rechte entsprechend anzuwenden.
+
+(2) Ist auf dem Blatt eines Grundstücks ein Recht der in den Artikeln 63 und 68 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche bezeichneten Art eingetragen, so ist auf Antrag für dieses Recht ein besonderes Grundbuchblatt anzulegen. Dies geschieht von Amts wegen, wenn das Recht veräußert oder belastet werden soll. Die Anlegung wird auf dem Blatt des Grundstücks vermerkt.
 
 (3) Die Landesgesetze können bestimmen, daß statt der Vorschriften des Absatzes 2 die Vorschriften der §§ 14 bis 17 des Erbbaurechtsgesetzes entsprechend anzuwenden sind.
 
@@ -1170,6 +1206,8 @@ Sind in einem Buch, das nach § 145 als Grundbuch gilt, die Grundstücke nicht n
 2. der elektronische Rechtsverkehr eingestellt wird oder
 
 3. die bis dahin elektronisch geführten Grundakten wieder in Papierform geführt werden.
+
+Die Rechtsverordnung soll nur erlassen werden, wenn die Voraussetzungen des § 126, auch in Verbindung mit § 135 Absatz 4 Satz 1, nicht nur vorübergehend entfallen sind und in absehbarer Zeit nicht wiederhergestellt werden können. Satz 2 gilt nicht, soweit durch Rechtsverordnung nach § 135 Absatz 1 und 2 bestimmt wurde, dass der elektronische Rechtsverkehr und die elektronische Führung der Grundakten lediglich befristet zu Erprobungszwecken zugelassen oder angeordnet wurden. § 44 gilt sinngemäß. Die Wiederanordnung der maschinellen Grundbuchführung nach dem Siebenten Abschnitt sowie die Wiedereinführung des elektronischen Rechtsverkehrs und die Wiederanordnung der elektronischen Führung der Grundakte nach dem Achten Abschnitt bleiben unberührt.
 
 ### § 149
 
@@ -1206,6 +1244,8 @@ In Baden-Württemberg können die Gewährung von Einsicht in das maschinell gef�
 2. Vormerkungen oder
 
 3. sonstige im Grundbuch eingetragene Lasten und Beschränkungen
+
+zu verfügen, deren Eintragung vor dem 1. Juli 1990 in dem in Artikel 3 des Einigungsvertrages genannten Gebiet beantragt worden ist. Dabei kann bestimmt werden, dass § 39 nicht anzuwenden ist und dass es der Vorlage eines Hypotheken-, Grundschuld- oder Rentenschuldbriefes nicht bedarf.
 
 (6) § 134a tritt am 31. Dezember 2029 außer Kraft.
 

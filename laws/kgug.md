@@ -1,6 +1,4 @@
-# Gesetz über die nachträgliche Umstellung von Mark der Deutschen
-Demokratischen Republik auf Deutsche Mark für Kontoguthaben natürlicher
-Personen
+# Gesetz über die nachträgliche Umstellung von Mark der Deutschen Demokratischen Republik auf Deutsche Mark für Kontoguthaben natürlicher Personen
 
 **Abkürzung:** KGUG
 **Ausfertigungsdatum:** 1992-07-24

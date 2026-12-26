@@ -2,7 +2,8 @@
 
 **Abkürzung:** ELV
 **Ausfertigungsdatum:** 1991-11-08
-**Stand:** Neugefasst durch Bek. v. 7.3.2018 I 366;
+**Stand:** geändert durch Art. 1 V v. 16.10.2024 I Nr. 315
+**Hinweis:** Neugefasst durch Bek. v. 7.3.2018 I 366;
 
 ---
 
@@ -18,7 +19,13 @@
 
 (2) Als Extraktionslösungsmittel werden zugelassen:
 
-1. a)destilliertes und demineralisiertes Wasser,b)Wasser, dem Lebensmittelzusatzstoffe zur Regulierung der Azidität oder Alkalität zugesetzt wurden,c)die in Anlage 1 aufgeführten Stoffezur allgemeinen Verwendung unter Einhaltung der nach redlichem Herstellerbrauch üblichen Verfahren; diese gelten als eingehalten, wenn die Stoffe aus dem Lebensmittel vollständig oder soweit entfernt werden, dass Rückstände oder Umwandlungsprodukte nur in technisch unvermeidbaren Resten vorhanden sind, die keine Gefahr für die menschliche Gesundheit darstellen, destilliertes und demineralisiertes Wasser, Wasser, dem Lebensmittelzusatzstoffe zur Regulierung der Azidität oder Alkalität zugesetzt wurden, die in Anlage 1 aufgeführten Stoffe
+1. a) destilliertes und demineralisiertes Wasser,
+
+b) Wasser, dem Lebensmittelzusatzstoffe zur Regulierung der Azidität oder Alkalität zugesetzt wurden,
+
+c) die in Anlage 1 aufgeführten Stoffe
+
+zur allgemeinen Verwendung unter Einhaltung der nach redlichem Herstellerbrauch üblichen Verfahren; diese gelten als eingehalten, wenn die Stoffe aus dem Lebensmittel vollständig oder soweit entfernt werden, dass Rückstände oder Umwandlungsprodukte nur in technisch unvermeidbaren Resten vorhanden sind, die keine Gefahr für die menschliche Gesundheit darstellen,
 
 2. die in Anlage 2 aufgeführten Stoffe für die dort genannten Verwendungszwecke,
 
@@ -60,7 +67,9 @@ Ordnungswidrig im Sinne des § 60 Absatz 2 Nummer 26 Buchstabe a des Lebensmitte
 
 ### § 7 — (Inkrafttreten)
 
-### Anlage 1 — (zu § 2 Absatz 2 Nummer 1 Buchstabe c)
+### Anlage 1 — (zu § 2 Absatz 2 Nummer 1 Buchstabe c) Allgemein verwendbare Extraktionslösungsmittel
+
+(Fundstelle: BGBl. I 2018, 369)
 
 Propan
 
@@ -74,12 +83,82 @@ Aceton; darf nicht bei der Raffinierung von Oliventresteröl verwendet werden
 
 Distickstoffmonoxid
 
-### Anlage 2 — (zu § 2 Absatz 2 Nummer 2 und § 3)
+### Anlage 2 — (zu § 2 Absatz 2 Nummer 2 und § 3) Beschränkt verwendbare Extraktionslösungsmittel
 
-### Anlage 3 — (zu § 2 Absatz 2 Nummer 3 und § 3)
+(Fundstelle: BGBl. I 2018, 370 bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-### Anlage 4 — (zu § 4 Absatz 1)
+| Nr. | Stoff | verwendbar für | Restgehalt in extrahierten Lebensmitteln höchstens |
+| --- | --- | --- | --- |
+| 1 | 2 | 3 | 4 |
+| 1. | Hexan | Herstellung oder Fraktionierung von Fetten und Ölen und Herstellung von Kakaobutter | 1 mg/kg im Fett oder Öl oder in der Kakaobutter |
+| Herstellung von entfetteten Proteinerzeugnissen und entfettetem Mehl | 10 mg/kg im Lebensmittel, das die entfetteten Proteinerzeugnisse und das entfettete Mehl enthält |  |  |
+| 30 mg/kg in entfetteten Sojaerzeugnissen, wie sie an den Verbraucher verkauft werden |  |  |  |
+| Herstellung von entfetteten Getreidekeimen | 5 mg/kg in entfetteten Getreidekeimen |  |  |
+| 2. | 2-Methyloxolan | Herstellung oder Fraktionierung von Fetten und Ölen und Herstellung von Kakaobutter | 1 mg/kg im Fett oder Öl oder in der Kakaobutter |
+| Herstellung von entfetteten Proteinerzeugnissen und entfettetem Mehl | 10 mg/kg im Lebensmittel, das die entfetteten Proteinerzeugnisse und das entfettete Mehl enthält |  |  |
+| 30 mg/kg in entfetteten Sojaerzeugnissen, wie sie an den Endverbraucher verkauft werden |  |  |  |
+| Herstellung von entfetteten Getreidekeimen | 5 mg/kg in entfetteten Getreidekeimen |  |  |
+| 3. | Methylacetat | Extraktion von Koffein, Reizstoffen und Bitterstoffen aus Kaffee und Tee | 20 mg/kg in Kaffee oder Tee |
+| Herstellung von Zucker aus Melasse | 1 mg/kg in Zucker |  |  |
+| 4. | Ethylmethylketon | Fraktionierung von Fetten und Ölen | 5 mg/kg in Fett und Öl |
+| Extraktion von Koffein, Reizstoffen und Bitterstoffen aus Kaffee und Tee | 20 mg/kg in Kaffee und Tee |  |  |
+| 5. | Dichlormethan | Extraktion von Koffein, Reizstoffen und Bitterstoffen aus Kaffee und Tee | 2 mg/kg in geröstetem Kaffee und 5 mg/kg in Tee |
+| 6. | Methanol | Lebensmittel allgemein | 10 mg/kg |
+| 7. | Propan-2-ol | Lebensmittel allgemein | 10 mg/kg |
+| 8. | Dimethylether | Herstellung von entfetteten Proteinerzeugnissen, einschließlich Gelatine | 0,009 mg/kg in entfetteten tierischen Proteinerzeugnissen, einschließlich Gelatine |
+| Herstellung von Kollagen und Kollagenderivaten, ausgenommen Gelatine | 3 mg/kg in Kollagen und Kollagenderivaten, ausgenommen Gelatine |  |  |
+
+Erzeugnis, das hauptsächlich aus aliphatischen gesättigten Kohlenwasserstoffen mit 6 Kohlenstoffatomen besteht und zwischen 64 °C und 70 °C destilliert. Die gleichzeitige Verwendung mit Ethylmethylketon ist nicht zulässig.
+
+Die gleichzeitige Verwendung mit Hexan ist nicht zulässig.
+
+Erzeugnisse im Sinne des Artikels 2 Nummer 3 in Verbindung mit Anhang I Nummer 7.7. der Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 mit spezifischen Hygienevorschriften für Lebensmittel tierischen Ursprungs (ABl. L 139 vom 30.4.2004, S. 55).
+
+Erzeugnisse im Sinne des Artikels 2 Nummer 3 in Verbindung mit Anhang I Nummer 7.8. der Verordnung (EG) Nr. 853/2004.
+
+### Anlage 3 — (zu § 2 Absatz 2 Nummer 3 und § 3) Extraktionslösungsmittel für die Herstellung von Aromen aus natürlichen Aromaträgern
+
+(Fundstelle: BGBl. I 2018, 371; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Für den vorgenannten Zweck dürfen außer den in § 2 Absatz 2 Nummer 1 und Absatz 3 bezeichneten Stoffen die nachgenannten Stoffe verwendet werden.
+
+| Stoff | Restgehalt im verzehrfertigen aromatisierten Lebensmittel höchstens |  |
+| --- | --- | --- |
+| Diethylether |  | 2 mg/kg |
+| Hexan |  | 1 mg/kg |
+| 2-Methyloxolan |  | 1 mg/kg |
+| Methylacetat |  | 1 mg/kg |
+| Butan-1-ol |  | 1 mg/kg |
+| Butan-2-ol |  | 1 mg/kg |
+| Ethylmethylketon¹ |  | 1 mg/kg |
+| Dichlormethan |  | 0,02 mg/kg |
+| 1,1,1,2-Tetrafluorethan |  | 0,02 mg/kg |
+| Methanol |  | 1,5 mg/kg |
+| n-Propanol |  | 1 mg/kg |
+| Propan-2-ol |  | 1 mg/kg |
+| Cyclohexan |  | 1 mg/kg |
+
+Die gleichzeitige Verwendung von Hexan und Ethylmethylketon ist nicht zulässig.
+
+### Anlage 4 — (zu § 4 Absatz 1) Reinheitskriterien für Extraktionslösungsmittel
+
+(Fundstelle: BGBl. I 2018, 372 bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| Stoff | höchstzulässiger Gehalt im Extraktionslösungsmittel |
+| --- | --- |
+| Arsen Blei | 1 mg/kg 1 mg/kg |
 
 Extraktionslösungsmittel dürfen auch keine toxikologisch bedenklichen Mengen anderer Stoffe enthalten. In einem Kilogramm Ethylmethylketon darf der Gehalt an n-Hexan nicht mehr als 50 Milligramm betragen.
 
-### Anlage 5 — (zu § 4 Absatz 2)
+### Anlage 5 — (zu § 4 Absatz 2) Spezifische Reinheitskriterien für die in Anlage 2 bis 3 aufgeführten Extraktionslösungsmittel
+
+(Fundstelle: BGBl. 2024 I Nr. 315, S. 2)
+
+| 2-Methyloxolan |  |
+| --- | --- |
+| CAS-Nummer | 96-47-9 |
+| Gehalt | mindestens 99,9 % in der Trockenmasse |
+| Reinheit |  |
+| Furan | Höchstens 50 mg/kg (in der Trockenmasse) |
+| 2-Methylfuran | Höchstens 500 mg/kg (in der Trockenmasse) |
+| Ethanol | Höchstens 450 mg/kg (in der Trockenmasse) |

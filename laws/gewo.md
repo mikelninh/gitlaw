@@ -2,11 +2,210 @@
 
 **Abkürzung:** GewO
 **Ausfertigungsdatum:** 1869-06-21
-**Stand:** Neugefasst durch Bek. v. 22.2.1999 I 202
+**Stand:** Zuletzt geändert durch Art. 1 G v. 20.7.2026 I Nr. 215
+**Hinweis:** Neugefasst durch Bek. v. 22.2.1999 I 202
 
 ---
 
 ### Inhaltsübersicht
+
+| Titel I |  |
+| --- | --- |
+| Allgemeine Bestimmungen |  |
+| § 1 | Grundsatz der Gewerbefreiheit |
+| § 2 | (weggefallen) |
+| § 3 | Betrieb verschiedener Gewerbe |
+| § 4 | Grenzüberschreitende Dienstleistungserbringung, Niederlassung |
+| § 5 | Zulassungsbeschränkungen |
+| § 6 | Anwendungsbereich |
+| § 6a | Entscheidungsfrist, Genehmigungsfiktion |
+| § 6b | Verfahren über eine einheitliche Stelle, Europäischer Berufsausweis, Verordnungsermächtigung |
+| § 6c | Informationspflichten für Dienstleistungserbringer |
+| § 7 | Mitteilungspflicht bei Gewerben mit Zuverlässigkeitsüberprüfung |
+| §§ 8 bis 10 | (weggefallen) |
+| § 11 | Verarbeitung personenbezogener Daten; Verordnungsermächtigung |
+| § 11a | Vermittlerregister |
+| § 11b | Bewacherregister; Verordnungsermächtigung |
+| § 11c | Übermittlung personenbezogener Daten innerhalb der Europäischen Union und des Europäischen Wirtschaftsraums bei reglementierten Berufen |
+| § 11d | Zusammenarbeit der Behörden |
+| § 12 | Insolvenzverfahren und Restrukturierungssachen |
+| § 13 | Erprobungsklausel |
+| § 13a | Anzeige der grenzüberschreitenden Erbringung von Dienstleistungen in reglementierten Berufen |
+| § 13b | Anerkennung ausländischer Unterlagen und Bescheinigungen |
+| § 13c | Anerkennung von ausländischen Befähigungsnachweisen |
+| Titel II |  |
+| Stehendes Gewerbe |  |
+| I. Allgemeine Erfordernisse |  |
+| § 14 | Anzeigepflicht; Verordnungsermächtigung |
+| § 15 | Empfangsbescheinigung, Betrieb ohne Zulassung |
+| §§ 15a und 15b | (weggefallen) |
+| II. Erfordernis besonderer Überwachung oder Genehmigung |  |
+|  | A. Anlagen, die einer besonderen Überwachung bedürfen |
+| §§ 16 bis 28 | (weggefallen) |
+|  | B. Gewerbetreibende, die einer besonderen Genehmigung bedürfen |
+| § 29 | Auskunft und Nachschau |
+| § 30 | Privatkrankenanstalten |
+| §§ 30a bis 30c | (weggefallen) |
+| § 31 | Bewachungsgewerbe auf Seeschiffen; Verordnungsermächtigung |
+| § 32 | Regelung der Sachkundeprüfung, Aufgabenauswahlausschüsse |
+| § 33 | (weggefallen) |
+| § 33a | Schaustellungen von Personen |
+| § 33b | (weggefallen) |
+| § 33c | Spielgeräte mit Gewinnmöglichkeit |
+| § 33d | Andere Spiele mit Gewinnmöglichkeit |
+| § 33e | Bauartzulassung und Unbedenklichkeitsbescheinigung |
+| § 33f | Ermächtigung zum Erlaß von Durchführungsvorschriften |
+| § 33g | Einschränkung und Ausdehnung der Erlaubnispflicht |
+| § 33h | Spielbanken, Lotterien, Glücksspiele |
+| § 33i | Spielhallen und ähnliche Unternehmen |
+| § 34 | Pfandleihgewerbe |
+| § 34a | Bewachungsgewerbe; Verordnungsermächtigung |
+| § 34b | Versteigerergewerbe |
+| § 34c | Immobilienmakler, Bauträger, Baubetreuer, Wohnimmobilienverwalter, Verordnungsermächtigung |
+| § 34d | Versicherungsvermittler, Versicherungsberater |
+| § 34e | Verordnungsermächtigung |
+| § 34f | Finanzanlagenvermittler |
+| § 34g | Verordnungsermächtigung |
+| § 34h | Honorar-Finanzanlagenberater |
+| § 34i | Immobiliardarlehensvermittler |
+| § 34j | Verordnungsermächtigung |
+| § 34k | Darlehensvermittler |
+| § 34l | Verordnungsermächtigung |
+| § 35 | Gewerbeuntersagung wegen Unzuverlässigkeit |
+| §§ 35a und 35b | (weggefallen) |
+| § 36 | Öffentliche Bestellung von Sachverständigen |
+| § 36a | Öffentliche Bestellung von Sachverständigen mit Qualifikationen aus einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum |
+| § 37 | (weggefallen) |
+| § 38 | Überwachungsbedürftige Gewerbe |
+| §§ 39 bis 40 | (weggefallen) |
+| III. Umfang, Ausübung und Verlust der Gewerbebefugnisse |  |
+| § 41 | (weggefallen) |
+| §§ 41a bis 44a | (weggefallen) |
+| § 45 | Stellvertreter |
+| § 46 | Fortführung des Gewerbes |
+| § 47 | Stellvertretung in besonderen Fällen |
+| § 48 | (weggefallen) |
+| § 49 | Erlöschen von Erlaubnissen |
+| § 50 | (weggefallen) |
+| § 51 | Untersagung wegen überwiegender Nachteile und Gefahren |
+| §§ 52 bis 54 | (weggefallen) |
+| Titel III |  |
+| Reisegewerbe |  |
+| § 55 | Reisegewerbekarte |
+| § 55a | Reisegewerbekartenfreie Tätigkeiten |
+| § 55b | Weitere reisegewerbekartenfreie Tätigkeiten, Gewerbelegitimationskarte |
+| § 55c | Anzeigepflicht |
+| § 55d | (weggefallen) |
+| § 55e | Sonn- und Feiertagsruhe |
+| § 55f | Haftpflichtversicherung |
+| § 56 | Im Reisegewerbe verbotene Tätigkeiten |
+| § 56a | Wanderlager |
+| § 57 | Versagung der Reisegewerbekarte |
+| §§ 57a und 58 | (weggefallen) |
+| § 59 | Untersagung reisegewerbekartenfreier Tätigkeiten |
+| § 60 | Beschäftigte Personen |
+| § 60a | Veranstaltung von Spielen |
+| § 60b | Volksfest |
+| § 60c | Mitführen und Vorzeigen der Reisegewerbekarte |
+| § 60d | Verhinderung der Gewerbeausübung |
+| § 61 | Örtliche Zuständigkeit |
+| § 61a | Anwendbarkeit von Vorschriften des stehenden Gewerbes |
+| §§ 62 und 63 | (weggefallen) |
+| Titel IV |  |
+| Messen, Ausstellungen, Märkte |  |
+| § 64 | Messe |
+| § 65 | Ausstellung |
+| § 66 | Großmarkt |
+| § 67 | Wochenmarkt |
+| § 68 | Spezialmarkt und Jahrmarkt |
+| § 68a | Verabreichen von Getränken und Speisen |
+| § 69 | Festsetzung |
+| § 69a | Ablehnung der Festsetzung, Auflagen |
+| § 69b | Änderung und Aufhebung der Festsetzung |
+| § 70 | Recht zur Teilnahme an einer Veranstaltung |
+| § 70a | Untersagung der Teilnahme an einer Veranstaltung |
+| § 70b | (weggefallen) |
+| § 71 | Vergütung |
+| § 71a | Öffentliche Sicherheit oder Ordnung |
+| § 71b | Anwendbarkeit von Vorschriften des stehenden Gewerbes |
+| Titel V |  |
+| Taxen |  |
+| §§ 72 bis 80 | (weggefallen) |
+| Titel VI |  |
+| Innungen, Innungsausschüsse, Handwerkskammern, Innungsverbände |  |
+| §§ 81 bis 104n | (weggefallen) |
+| Titel VIa |  |
+| Handwerksrolle |  |
+| §§ 104o bis 104u | (weggefallen) |
+| Titel VII |  |
+| Arbeitnehmer |  |
+| I. Allgemeine arbeitsrechtliche Grundsätze |  |
+| § 105 | Freie Gestaltung des Arbeitsvertrages |
+| § 106 | Weisungsrecht des Arbeitgebers |
+| § 107 | Berechnung und Zahlung des Arbeitsentgelts |
+| § 108 | Abrechnung des Arbeitsentgelts |
+| § 109 | Zeugnis |
+| § 110 | Wettbewerbsverbot |
+| § 111 | Pflichtfortbildungen |
+| §§ 112 bis 132a | (weggefallen) |
+| II. Meistertitel |  |
+| § 133 | Befugnis zur Führung des Baumeistertitels |
+| §§ 133a bis 139aa | (weggefallen) |
+| III. Aufsicht |  |
+| § 139b | Gewerbeaufsichtsbehörde |
+| §§ 139c bis 139m | (weggefallen) |
+| Titel VIII |  |
+| Gewerbliche Hilfskassen |  |
+| §§ 140 bis 141f | (weggefallen) |
+| Titel IX |  |
+| Statutarische Bestimmungen |  |
+| § 142 | (weggefallen) |
+| Titel X |  |
+| Straf- und Bußgeldvorschriften |  |
+| § 143 | (weggefallen) |
+| § 144 | Verletzung von Vorschriften über erlaubnisbedürftige stehende Gewerbe |
+| § 145 | Verletzung von Vorschriften über das Reisegewerbe |
+| § 146 | Verletzung sonstiger Vorschriften über die Ausübung eines Gewerbes |
+| § 147 | Verletzung von Arbeitsschutzvorschriften |
+| § 147a | Verbotener Erwerb von Edelmetallen und Edelsteinen |
+| § 147b | Verletzung von Vorschriften über die Insolvenzsicherung bei Pauschalreisen und verbundenen Reiseleistungen |
+| § 147c | Verstoß gegen Wohlverhaltenspflichten bei der Vermittlung von Versicherungsanlageprodukten |
+| § 147d | Verletzung von Vorschriften über die digitale operationale Resilienz durch Versicherungsvermittler nach § 34d Absatz 1, Versicherungsberater nach § 34d Absatz 2 und Versicherungsvermittler in Nebentätigkeit nach § 34d Absatz 6 |
+| § 148 | Strafbare Verletzung gewerberechtlicher Vorschriften |
+| § 148a | Strafbare Verletzung von Prüferpflichten |
+| § 148b | Fahrlässige Hehlerei von Edelmetallen und Edelsteinen |
+| § 148c | Einziehung |
+| Titel XI |  |
+| Gewerbezentralregister |  |
+| § 149 | Einrichtung eines Gewerbezentralregisters |
+| § 150 | Auskunft auf Antrag der betroffenen Person |
+| § 150a | Auskunft an Behörden |
+| § 150b | Auskunft für die wissenschaftliche Forschung |
+| § 150c | Auskunft an ausländische sowie über- und zwischenstaatliche Stellen |
+| § 150d | Protokollierungen |
+| § 150e | Elektronische Antragstellung |
+| § 150f | Automatisiertes Auskunftsverfahren |
+| § 151 | Eintragungen in besonderen Fällen |
+| § 152 | Entfernung von Eintragungen |
+| § 153 | Tilgung von Eintragungen |
+| § 153a | Mitteilungen zum Gewerbezentralregister |
+| § 153b | Identifizierungsverfahren |
+| § 153c | Verwaltungsvorschriften |
+| Schlußbestimmungen |  |
+| § 154 | (weggefallen) |
+| § 154a | (weggefallen) |
+| § 155 | Landesrecht, Zuständigkeiten |
+| § 155a | Maßnahmen zu Zwecken des Zeugenschutzes |
+| § 156 | Übergangsregelungen zu den §§ 34d und 34e |
+| § 157 | Übergangsregelungen zu den §§ 34c und 34f |
+| § 158 | Übergangsregelung zu § 11b; Probebetrieb |
+| § 159 | Übergangsregelung zu § 34a |
+| § 160 | Übergangsregelungen zu den §§ 34c und 34i |
+| § 161 | Übergangsregelung zu § 14 Absatz 4 |
+| § 162 | Übergangsregelungen zu § 34k |
+
+| Anlage (zu § 36 Absatz 4a Satz 1) | Verhältnismäßigkeitsprüfung vor Erlass neuer Berufsreglementierungen |
+| --- | --- |
 
 ## Titel I: Allgemeine Bestimmungen
 
@@ -48,7 +247,7 @@ In den Beschränkungen des Betriebs einzelner Gewerbe, welche auf den Zoll-, Ste
 
 ### § 6a — Entscheidungsfrist, Genehmigungsfiktion
 
-(1) Hat die Behörde über einen Antrag auf Erlaubnis zur Ausübung eines Gewerbes nach § 34b Absatz 1, 3, 4, § 34c Absatz 1 Satz 1 Nummer 1, 3 und 4 oder § 55 Absatz 2 nicht innerhalb einer Frist von drei Monaten entschieden, gilt die Erlaubnis als erteilt.
+(1) Hat die Behörde über einen Antrag auf Erlaubnis zur Ausübung eines Gewerbes nicht innerhalb einer Frist von drei Monaten entschieden, gilt die Erlaubnis als erteilt. Satz 1 gilt nicht für Verfahren nach § 31 Absatz 1 und § 34a Absatz 1.
 
 (2) Absatz 1 gilt auch für Verfahren nach § 33a Absatz 1 und § 69 Absatz 1 und für Verfahren nach dem Gaststättengesetz, solange keine landesrechtlichen Regelungen bestehen.
 
@@ -84,6 +283,8 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 7. Meldeanschriften der letzten fünf Jahre bestehend aus Straße, Hausnummer, Postleitzahl, Ort, wenn vorhanden Zusatz, Land, Staat.
 
+Weitergehende Anforderungen bleiben unberührt.
+
 ### § 8 — (weggefallen)
 
 ### § 9 — (weggefallen)
@@ -102,11 +303,15 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 4. ausländer- und arbeitserlaubnisrechtlichen Verfahren.
 
+Die Datenerhebung unterbleibt, soweit besondere gesetzliche Verarbeitungsregelungen entgegenstehen. Gewerberechtliche Anzeigepflichten bleiben unberührt.
+
 (2) Die für Zwecke des Absatzes 1 erforderlichen Daten sind bei der betroffenen Person zu erheben. Ohne ihre Mitwirkung dürfen sie nur erhoben werden, wenn
 
 1. die Entscheidung eine Erhebung bei anderen Personen oder Stellen erforderlich macht oder
 
 2. die Erhebung bei der betroffenen Person einen unverhältnismäßigen Aufwand erfordern würde
+
+und keine Anhaltspunkte dafür bestehen, daß überwiegende schutzwürdige Interessen der betroffenen Person beeinträchtigt werden. In den Fällen des Satzes 2 sind nicht-öffentliche Stellen verpflichtet, die Daten zu übermitteln, es sei denn, daß besondere gesetzliche Regelungen der Übermittlung entgegenstehen; die Verpflichtung zur Wahrung gesetzlicher Geheimhaltungspflichten oder von Berufs- oder besonderen Amtsgeheimnissen, die nicht auf gesetzlicher Vorschrift beruhen, bleibt unberührt.
 
 (3) Die Einholung von Auskünften nach § 150a, den §§ 31 und 41 des Bundeszentralregistergesetzes und § 882b der Zivilprozeßordnung bleibt unberührt.
 
@@ -122,7 +327,7 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 ### § 11a — Vermittlerregister
 
-(1) Jede Industrie- und Handelskammer (Registerbehörde) führt ein Register der nach § 34d Absatz 10 Satz 1, § 34f Absatz 5, § 34h Absatz 1 Satz 4 und § 34i Absatz 8 Eintragungspflichtigen. Die örtliche Zuständigkeit richtet sich nach dem Landesrecht. Zweck des Registers ist es insbesondere, der Allgemeinheit, vor allem Anlegern und Versicherungsunternehmen sowie Darlehensnehmern und Darlehensgebern, die Überprüfung der Zulassung sowie des Umfangs der zugelassenen Tätigkeit der Eintragungspflichtigen zu ermöglichen. Die Registerbehörden bedienen sich bei der Führung des Registers der in § 32 Abs. 2 des Umweltauditgesetzes bezeichneten gemeinsamen Stelle (gemeinsame Stelle). Die Registerbehörde unterliegt der Aufsicht der obersten Landesbehörde.
+(1) Jede Industrie- und Handelskammer (Registerbehörde) führt ein Register der nach § 34d Absatz 10 Satz 1, § 34f Absatz 5, § 34h Absatz 1 Satz 4, § 34i Absatz 8 und § 34k Absatz 8 Eintragungspflichtigen. Die örtliche Zuständigkeit richtet sich nach dem Landesrecht. Zweck des Registers ist es insbesondere, der Allgemeinheit, vor allem Anlegern und Versicherungsunternehmen sowie Darlehensnehmern und Darlehensgebern, die Überprüfung der Zulassung sowie des Umfangs der zugelassenen Tätigkeit der Eintragungspflichtigen zu ermöglichen. Die Registerbehörden bedienen sich bei der Führung des Registers der in § 32 Abs. 2 des Umweltauditgesetzes bezeichneten gemeinsamen Stelle (gemeinsame Stelle). Die Registerbehörde unterliegt der Aufsicht der obersten Landesbehörde.
 
 (1a) In das Register sind auch die Daten zu den nach § 34i Absatz 4 von der Erlaubnispflicht befreiten Gewerbetreibenden einzutragen, die von den zuständigen Behörden eines anderen Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum übermittelt werden. Erhält die Registerbehörde die Mitteilung, dass ein nach § 34i Absatz 4 von der Erlaubnispflicht befreiter Gewerbetreibender nicht mehr im Anwendungsbereich dieser Vorschrift tätig ist oder nicht mehr im Besitz der Erlaubnis eines anderen Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum ist, so hat die Registerbehörde unverzüglich die gespeicherten Daten der betroffenen Person zu löschen.
 
@@ -134,6 +339,8 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 (3b) Die für die Erlaubniserteilung nach § 34i Absatz 1 zuständige Behörde teilt der Registerbehörde unverzüglich die für die Eintragung nach § 34i Absatz 8 Nummer 1 erforderlichen Angaben, die Aufhebung der Erlaubnis nach § 34i Absatz 1 sowie die für die Eintragung nach § 34i Absatz 9 erforderlichen Angaben mit. Bei Erhalt der Mitteilung über die Aufhebung der Erlaubnis nach § 34i Absatz 1 hat die Registerbehörde die gespeicherten Daten der betroffenen Person unverzüglich zu löschen. Bei Erhalt der Mitteilung, dass die Bekanntmachung nach § 34i Absatz 9 nicht mehr erforderlich ist, hat die Registerbehörde die gespeicherten Daten unverzüglich zu löschen; unabhängig von dieser Mitteilung hat die Registerbehörde die Daten aber spätestens nach fünf Jahren zu löschen.
 
+(3c) Die für die Erlaubniserteilung nach § 34k Absatz 1 zuständige Behörde teilt der Registerbehörde unverzüglich die für die Eintragung nach § 34k Absatz 8 Nummer 1 erforderlichen Angaben sowie die Aufhebung der Erlaubnis nach § 34k Absatz 1 mit. Bei Erhalt der Mitteilung über die Aufhebung der Erlaubnis nach § 34k Absatz 1 hat die Registerbehörde unverzüglich die gespeicherten Daten der betroffenen Person zu löschen.
+
 (4) Beabsichtigt ein nach § 34d Absatz 10 Satz 1 und nach § 34i Absatz 8 Nummer 1 Eintragungspflichtiger, in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum tätig zu werden, hat er dies zuvor der Registerbehörde mitzuteilen. Wenn die Registerbehörde nicht zugleich Erlaubnisbehörde ist, hat der nach Satz 1 Eintragungspflichtige die Mitteilung an die Erlaubnisbehörde zu richten.
 
 (5) Das Bundesministerium für Wirtschaft und Klimaschutz kann durch Rechtsverordnung mit Zustimmung des Bundesrates Vorschriften erlassen über die Einzelheiten der Registerführung, insbesondere über
@@ -144,9 +351,9 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 (6) (weggefallen)
 
-(7) Die Registerbehörde, die Bundesanstalt für Finanzdienstleistungsaufsicht und die Behörden, die für die Erlaubniserteilung nach § 34d Absatz 1 Satz 1, Absatz 2 Satz 1, § 34f Absatz 1 Satz 1, auch in Verbindung mit § 34h Absatz 1 Satz 4, und nach § 34i Absatz 1 Satz 1, für die Untersagung nach § 35, für die Entgegennahme der Gewerbeanzeige nach § 14 oder für die Verfolgung von Ordnungswidrigkeiten zuständig sind, dürfen einander auch ohne Ersuchen Informationen einschließlich personenbezogener Daten übermitteln. Die Registerbehörde richtet eine elektronische Zugriffsmöglichkeit für die Bundesanstalt für Finanzdienstleistungsaufsicht ein, die dieser eine unmittelbare Einsicht in die über Versicherungsvermittler gespeicherten Daten ermöglicht. Satz 1 gilt nur, soweit dies zur Erfüllung der jeweiligen Aufgaben erforderlich ist, die jeweils mit der Tätigkeit von Versicherungsvermittlern, Versicherungsberatern, Finanzanlagenvermittlern, Honorar-Finanzanlagenberatern und Immobiliardarlehensvermittlern zusammenhängen. Die in Satz 1 genannten Stellen stellen der Europäischen Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung nach Maßgabe des Artikels 35 der Verordnung (EU) Nr. 1094/2010 des Europäischen Parlaments und des Rates vom 24. November 2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/79/EG der Kommission (ABl. L 331 vom 15.12.2010, S. 48) auf Verlangen alle Informationen zur Verfügung, die zur Erfüllung von deren Aufgaben auf Grund der Verordnung (EU) Nr. 1094/2010 erforderlich sind.
+(7) Die Registerbehörde, die Bundesanstalt für Finanzdienstleistungsaufsicht und die Behörden, die für die Erlaubniserteilung nach § 34d Absatz 1 Satz 1, Absatz 2 Satz 1, § 34f Absatz 1 Satz 1, auch in Verbindung mit § 34h Absatz 1 Satz 4, § 34i Absatz 1 Satz 1 und § 34k Absatz 1, für die Untersagung nach § 35, für die Entgegennahme der Gewerbeanzeige nach § 14 oder für die Verfolgung von Ordnungswidrigkeiten zuständig sind, dürfen einander auch ohne Ersuchen Informationen einschließlich personenbezogener Daten übermitteln. Die Registerbehörde richtet eine elektronische Zugriffsmöglichkeit für die Bundesanstalt für Finanzdienstleistungsaufsicht ein, die dieser eine unmittelbare Einsicht in die über Versicherungsvermittler gespeicherten Daten ermöglicht. Satz 1 gilt nur, soweit dies zur Erfüllung der jeweiligen Aufgaben erforderlich ist, die jeweils mit der Tätigkeit von Versicherungsvermittlern, Versicherungsberatern, Finanzanlagenvermittlern, Honorar-Finanzanlagenberatern, Immobiliardarlehensvermittlern und Darlehensvermittlern zusammenhängen. Die in Satz 1 genannten Stellen stellen der Europäischen Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung nach Maßgabe des Artikels 35 der Verordnung (EU) Nr. 1094/2010 des Europäischen Parlaments und des Rates vom 24. November 2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/79/EG der Kommission (ABl. L 331 vom 15.12.2010, S. 48) auf Verlangen alle Informationen zur Verfügung, die zur Erfüllung von deren Aufgaben auf Grund der Verordnung (EU) Nr. 1094/2010 erforderlich sind.
 
-(8) In Bezug auf Versicherungsvermittler, Versicherungsberater, Finanzanlagenvermittler, Honorar-Finanzanlagenberater und Immobiliardarlehensvermittler unterliegen alle Personen, die im Rahmen des Registrierungsverfahrens oder im Rahmen der Überprüfung der Einhaltung der Voraussetzungen für die Tätigkeit zur Entgegennahme oder Erteilung von Informationen verpflichtet sind, dem Berufsgeheimnis. § 309 des Versicherungsaufsichtsgesetzes gilt entsprechend.
+(8) In Bezug auf Versicherungsvermittler, Versicherungsberater, Finanzanlagenvermittler, Honorar-Finanzanlagenberater, Immobiliardarlehensvermittler und Darlehensvermittler unterliegen alle Personen, die im Rahmen des Registrierungsverfahrens oder im Rahmen der Überprüfung der Einhaltung der Voraussetzungen für die Tätigkeit zur Entgegennahme oder Erteilung von Informationen verpflichtet sind, dem Berufsgeheimnis. § 309 des Versicherungsaufsichtsgesetzes gilt entsprechend.
 
 > (+++ § 11a Abs. 4: Zur Nichtanwendung vgl. § 160 Abs. 6 iVm Abs. 1 +++)
 
@@ -156,11 +363,57 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 (2) Die Registerbehörde darf folgende Daten verarbeiten:
 
-1. Daten zur Identifizierung und Erreichbarkeit des Gewerbetreibenden nach § 34a Absatz 1 Satz 1, bei juristischen Personen der nach Gesetz, Satzung oder Gesellschaftsvertrag jeweils allein oder mit anderen zur Vertretung berufenen Personen, sowie der mit der Leitung des Betriebes oder einer Zweigniederlassung beauftragten Personen: a)Familienname, Geburtsname, Vornamen,b)Geschlecht,c)Geburtsdatum, Geburtsort, Staat,d)Staatsangehörigkeiten,e)Telefonnummer, E-Mail-Adresse,f)Meldeanschrift bestehend aus Straße, Hausnummer, Postleitzahl, Ort, Zusatz, Land, Staat und Regionalschlüssel,g)Wohnorte der letzten fünf Jahre bestehend aus Straße, Hausnummer, Postleitzahl, Land und Staat,h)Art des Ausweisdokuments mit ausstellender Behörde, ausstellendem Staat, Datum der Ausstellung, Ausweisnummer, Ablaufdatum, soweit vorhanden maschinenlesbarem Namen sowie Inhalt der maschinenlesbaren Zone,i)sofern der Gewerbetreibende eine juristische Person ist: aa)Rechtsform, Registerart, soweit vorhanden im Register eingetragener Name nebst Registernummer, Registergericht oder ausländische Registernummer und Registerbehörde,bb)Betriebliche Anschrift des Sitzes der juristischen Person,cc)Telefonnummer und E-Mail-Adresse der juristischen Person, Familienname, Geburtsname, Vornamen, Geschlecht, Geburtsdatum, Geburtsort, Staat, Staatsangehörigkeiten, Telefonnummer, E-Mail-Adresse, Meldeanschrift bestehend aus Straße, Hausnummer, Postleitzahl, Ort, Zusatz, Land, Staat und Regionalschlüssel, Wohnorte der letzten fünf Jahre bestehend aus Straße, Hausnummer, Postleitzahl, Land und Staat, Art des Ausweisdokuments mit ausstellender Behörde, ausstellendem Staat, Datum der Ausstellung, Ausweisnummer, Ablaufdatum, soweit vorhanden maschinenlesbarem Namen sowie Inhalt der maschinenlesbaren Zone, sofern der Gewerbetreibende eine juristische Person ist: aa)Rechtsform, Registerart, soweit vorhanden im Register eingetragener Name nebst Registernummer, Registergericht oder ausländische Registernummer und Registerbehörde,bb)Betriebliche Anschrift des Sitzes der juristischen Person,cc)Telefonnummer und E-Mail-Adresse der juristischen Person, Rechtsform, Registerart, soweit vorhanden im Register eingetragener Name nebst Registernummer, Registergericht oder ausländische Registernummer und Registerbehörde, Betriebliche Anschrift des Sitzes der juristischen Person, Telefonnummer und E-Mail-Adresse der juristischen Person,
+1. Daten zur Identifizierung und Erreichbarkeit des Gewerbetreibenden nach § 34a Absatz 1 Satz 1, bei juristischen Personen der nach Gesetz, Satzung oder Gesellschaftsvertrag jeweils allein oder mit anderen zur Vertretung berufenen Personen, sowie der mit der Leitung des Betriebes oder einer Zweigniederlassung beauftragten Personen:
 
-2. Daten zur Identifizierung und Erreichbarkeit des Gewerbebetriebes: a)Geschäftsbezeichnung,b)Rechtsform, Registerart, soweit vorhanden im Register eingetragener Name nebst Registernummer, Registergericht oder ausländische Registernummer und Registerbehörde,c)Betriebliche Anschrift von Hauptniederlassung und sonstigen Betriebsstätten,d)Telefonnummer, E-Mail-Adresse, Geschäftsbezeichnung, Rechtsform, Registerart, soweit vorhanden im Register eingetragener Name nebst Registernummer, Registergericht oder ausländische Registernummer und Registerbehörde, Betriebliche Anschrift von Hauptniederlassung und sonstigen Betriebsstätten, Telefonnummer, E-Mail-Adresse,
+a) Familienname, Geburtsname, Vornamen,
 
-3. Daten zur Identifizierung und Erreichbarkeit von Wachpersonen nach § 34a Absatz 1a Satz 1: a)Familienname, Geburtsname, Vornamen,b)Geschlecht,c)Geburtsdatum, Geburtsort, Geburtsland,d)Staatsangehörigkeiten,e)Meldeanschrift bestehend aus Straße, Hausnummer, Postleitzahl, Ort, Zusatz, Land, Staat und Regionalschlüssel,f)Wohnorte der letzten fünf Jahre bestehend aus Straße, Hausnummer, Postleitzahl, Land und Staat,g)Art des Ausweisdokuments mit ausstellender Behörde, ausstellendem Staat, Datum der Ausstellung, Ausweisnummer, Ablaufdatum, soweit vorhanden maschinenlesbarem Namen sowie Inhalt der maschinenlesbaren Zone, Familienname, Geburtsname, Vornamen, Geschlecht, Geburtsdatum, Geburtsort, Geburtsland, Staatsangehörigkeiten, Meldeanschrift bestehend aus Straße, Hausnummer, Postleitzahl, Ort, Zusatz, Land, Staat und Regionalschlüssel, Wohnorte der letzten fünf Jahre bestehend aus Straße, Hausnummer, Postleitzahl, Land und Staat, Art des Ausweisdokuments mit ausstellender Behörde, ausstellendem Staat, Datum der Ausstellung, Ausweisnummer, Ablaufdatum, soweit vorhanden maschinenlesbarem Namen sowie Inhalt der maschinenlesbaren Zone,
+b) Geschlecht,
+
+c) Geburtsdatum, Geburtsort, Staat,
+
+d) Staatsangehörigkeiten,
+
+e) Telefonnummer, E-Mail-Adresse,
+
+f) Meldeanschrift bestehend aus Straße, Hausnummer, Postleitzahl, Ort, Zusatz, Land, Staat und Regionalschlüssel,
+
+g) Wohnorte der letzten fünf Jahre bestehend aus Straße, Hausnummer, Postleitzahl, Land und Staat,
+
+h) Art des Ausweisdokuments mit ausstellender Behörde, ausstellendem Staat, Datum der Ausstellung, Ausweisnummer, Ablaufdatum, soweit vorhanden maschinenlesbarem Namen sowie Inhalt der maschinenlesbaren Zone,
+
+i) sofern der Gewerbetreibende eine juristische Person ist:
+
+aa) Rechtsform, Registerart, soweit vorhanden im Register eingetragener Name nebst Registernummer, Registergericht oder ausländische Registernummer und Registerbehörde,
+
+bb) Betriebliche Anschrift des Sitzes der juristischen Person,
+
+cc) Telefonnummer und E-Mail-Adresse der juristischen Person,
+
+2. Daten zur Identifizierung und Erreichbarkeit des Gewerbebetriebes:
+
+a) Geschäftsbezeichnung,
+
+b) Rechtsform, Registerart, soweit vorhanden im Register eingetragener Name nebst Registernummer, Registergericht oder ausländische Registernummer und Registerbehörde,
+
+c) Betriebliche Anschrift von Hauptniederlassung und sonstigen Betriebsstätten,
+
+d) Telefonnummer, E-Mail-Adresse,
+
+3. Daten zur Identifizierung und Erreichbarkeit von Wachpersonen nach § 34a Absatz 1a Satz 1:
+
+a) Familienname, Geburtsname, Vornamen,
+
+b) Geschlecht,
+
+c) Geburtsdatum, Geburtsort, Geburtsland,
+
+d) Staatsangehörigkeiten,
+
+e) Meldeanschrift bestehend aus Straße, Hausnummer, Postleitzahl, Ort, Zusatz, Land, Staat und Regionalschlüssel,
+
+f) Wohnorte der letzten fünf Jahre bestehend aus Straße, Hausnummer, Postleitzahl, Land und Staat,
+
+g) Art des Ausweisdokuments mit ausstellender Behörde, ausstellendem Staat, Datum der Ausstellung, Ausweisnummer, Ablaufdatum, soweit vorhanden maschinenlesbarem Namen sowie Inhalt der maschinenlesbaren Zone,
 
 4. den Umfang und das Erlöschen der Erlaubnis nach § 34a Absatz 1 Satz 1 einschließlich des Datums der Erlaubniserteilung und des Erlöschens, der Angabe der Kontaktdaten der zuständigen Erlaubnisbehörde sowie den Stand des Erlaubnisverfahrens,
 
@@ -170,17 +423,59 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 7. Untersagung der Beschäftigung nach § 34a Absatz 4,
 
-8. Daten zur Überprüfung der Zuverlässigkeit nach § 34a Absatz 1 Satz 3 Nummer 1, auch in Verbindung mit § 34a Absatz 1a Satz 1 Nummer 1: a)Datum, Art und Ergebnis der Überprüfung,b)Stand des Überprüfungsprozesses der Zuverlässigkeit,c)Datum der Bestands- oder Rechtskraft der Entscheidung, Datum, Art und Ergebnis der Überprüfung, Stand des Überprüfungsprozesses der Zuverlässigkeit, Datum der Bestands- oder Rechtskraft der Entscheidung,
+8. Daten zur Überprüfung der Zuverlässigkeit nach § 34a Absatz 1 Satz 3 Nummer 1, auch in Verbindung mit § 34a Absatz 1a Satz 1 Nummer 1:
+
+a) Datum, Art und Ergebnis der Überprüfung,
+
+b) Stand des Überprüfungsprozesses der Zuverlässigkeit,
+
+c) Datum der Bestands- oder Rechtskraft der Entscheidung,
 
 9. die in Nummer 1 genannten Daten des Gewerbetreibenden, der eine Wachperson zur Überprüfung der Zuverlässigkeit anmeldet,
 
-10. Daten zu Sachkunde- und Unterrichtungsnachweisen der Industrie- und Handelskammern: a)Art der erworbenen Qualifikation,b)bei Unterrichtungsnachweisen der Unterrichtungszeitraum, bei Sachkundenachweisen das Datum der Sachkundeprüfung,c)Ausstellungsdatum des Qualifikationsnachweises, Angabe der Identifikationsnummer der ausstellenden Industrie- und Handelskammer, auf dem Qualifikationsnachweis angegebener Familienname, Vornamen, Geburtsdatum und Geburtsort,d)soweit vorhanden ein Validierungscode der Industrie- und Handelskammer,e)Datum und Inhalt der Rückmeldung aus der elektronischen Abfrage über die Schnittstelle zu der in § 32 des Umweltauditgesetzes bezeichneten gemeinsamen Stelle, Art der erworbenen Qualifikation, bei Unterrichtungsnachweisen der Unterrichtungszeitraum, bei Sachkundenachweisen das Datum der Sachkundeprüfung, Ausstellungsdatum des Qualifikationsnachweises, Angabe der Identifikationsnummer der ausstellenden Industrie- und Handelskammer, auf dem Qualifikationsnachweis angegebener Familienname, Vornamen, Geburtsdatum und Geburtsort, soweit vorhanden ein Validierungscode der Industrie- und Handelskammer, Datum und Inhalt der Rückmeldung aus der elektronischen Abfrage über die Schnittstelle zu der in § 32 des Umweltauditgesetzes bezeichneten gemeinsamen Stelle,
+10. Daten zu Sachkunde- und Unterrichtungsnachweisen der Industrie- und Handelskammern:
 
-11. Daten zu Qualifikationsnachweisen von Gewerbetreibenden, bei juristischen Personen der nach Gesetz, Satzung oder Gesellschaftsvertrag jeweils allein oder mit anderen zur Vertretung berufenen Personen, der mit der Leitung des Betriebes oder einer Zweigniederlassung beauftragten Personen sowie Wachpersonen, die dem Sachkunde- oder Unterrichtungsnachweis gleichgestellt wurden: a)Art der erworbenen Qualifikation,b)Unterrichtungszeitraum,c)Ausstellungsdatum des Qualifikationsnachweises, Angabe der Kontaktdaten der ausstellenden Stelle, auf dem Qualifikationsnachweis angegebener Familienname, Vornamen, Geburtsdatum und Geburtsort,d)Bescheinigungen des Gewerbetreibenden nach § 23 Absatz 1 Satz 2 und Absatz 2 Satz 2 der Bewachungsverordnung, Art der erworbenen Qualifikation, Unterrichtungszeitraum, Ausstellungsdatum des Qualifikationsnachweises, Angabe der Kontaktdaten der ausstellenden Stelle, auf dem Qualifikationsnachweis angegebener Familienname, Vornamen, Geburtsdatum und Geburtsort, Bescheinigungen des Gewerbetreibenden nach § 23 Absatz 1 Satz 2 und Absatz 2 Satz 2 der Bewachungsverordnung,
+a) Art der erworbenen Qualifikation,
 
-12. Daten aus der Schnittstelle des Bewacherregisters zum Bundesamt für Verfassungsschutz nach § 34a Absatz 1 Satz 5 Nummer 4: a)meldendes Landesamt für Verfassungsschutz,b)Datum der Meldung sowiec)Angabe, ob Erkenntnisse vorliegen, meldendes Landesamt für Verfassungsschutz, Datum der Meldung sowie Angabe, ob Erkenntnisse vorliegen,
+b) bei Unterrichtungsnachweisen der Unterrichtungszeitraum, bei Sachkundenachweisen das Datum der Sachkundeprüfung,
 
-13. Daten zur Identifikation und Erreichbarkeit der für den Vollzug des § 34a zuständigen Behörden: a)Name,b)Anschrift,c)Kurzbezeichnung,d)Land,e)Telefonnummer, E-Mail-Adresse,f)Regionalschlüssel. Name, Anschrift, Kurzbezeichnung, Land, Telefonnummer, E-Mail-Adresse, Regionalschlüssel.
+c) Ausstellungsdatum des Qualifikationsnachweises, Angabe der Identifikationsnummer der ausstellenden Industrie- und Handelskammer, auf dem Qualifikationsnachweis angegebener Familienname, Vornamen, Geburtsdatum und Geburtsort,
+
+d) soweit vorhanden ein Validierungscode der Industrie- und Handelskammer,
+
+e) Datum und Inhalt der Rückmeldung aus der elektronischen Abfrage über die Schnittstelle zu der in § 32 des Umweltauditgesetzes bezeichneten gemeinsamen Stelle,
+
+11. Daten zu Qualifikationsnachweisen von Gewerbetreibenden, bei juristischen Personen der nach Gesetz, Satzung oder Gesellschaftsvertrag jeweils allein oder mit anderen zur Vertretung berufenen Personen, der mit der Leitung des Betriebes oder einer Zweigniederlassung beauftragten Personen sowie Wachpersonen, die dem Sachkunde- oder Unterrichtungsnachweis gleichgestellt wurden:
+
+a) Art der erworbenen Qualifikation,
+
+b) Unterrichtungszeitraum,
+
+c) Ausstellungsdatum des Qualifikationsnachweises, Angabe der Kontaktdaten der ausstellenden Stelle, auf dem Qualifikationsnachweis angegebener Familienname, Vornamen, Geburtsdatum und Geburtsort,
+
+d) Bescheinigungen des Gewerbetreibenden nach § 23 Absatz 1 Satz 2 und Absatz 2 Satz 2 der Bewachungsverordnung,
+
+12. Daten aus der Schnittstelle des Bewacherregisters zum Bundesamt für Verfassungsschutz nach § 34a Absatz 1 Satz 5 Nummer 4:
+
+a) meldendes Landesamt für Verfassungsschutz,
+
+b) Datum der Meldung sowie
+
+c) Angabe, ob Erkenntnisse vorliegen,
+
+13. Daten zur Identifikation und Erreichbarkeit der für den Vollzug des § 34a zuständigen Behörden:
+
+a) Name,
+
+b) Anschrift,
+
+c) Kurzbezeichnung,
+
+d) Land,
+
+e) Telefonnummer, E-Mail-Adresse,
+
+f) Regionalschlüssel.
 
 (3) Die Registerbehörde darf Statusangaben zum Ablauf der Verfahren sowie die für den Vollzug des § 34a notwendigen Verknüpfungen aus den Daten nach Absatz 2 und die durch das Register vergebenen Identifikationsnummern für die Datenobjekte speichern. Die Identifikationsnummern enthalten keine personenbezogenen Angaben und werden den Datensätzen zugeordnet.
 
@@ -193,6 +488,8 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 1. im Falle des Satzes 2 an die für den Vollzug des § 34a zuständige Behörde und
 
 2. im Falle des Satzes 3 an die Registerbehörde
+
+zum Zwecke der Speicherung zu übermitteln.
 
 Der Gewerbetreibende hat Wachpersonen und mit der Leitung eines Betriebes oder einer Zweigniederlassung beauftragte Personen sechs Wochen nach Beendigung des Beschäftigungsverhältnisses über das Bewacherregister bei der für den Vollzug des § 34a zuständigen Behörde abzumelden.
 
@@ -256,6 +553,8 @@ Der Gewerbetreibende hat Wachpersonen und mit der Leitung eines Betriebes oder e
 
 3. im Fall eines Beschwerdeverfahrens eines Dienstleistungsempfängers gegen einen Gewerbetreibenden für ein ordnungsgemäßes Beschwerdeverfahren erforderlich sind.
 
+Die zuständige inländische öffentliche Stelle übermittelt Daten nach Satz 1 auch ohne Ersuchen, wenn tatsächliche Anhaltspunkte dafür vorliegen, dass deren Kenntnis zur Wahrnehmung der Aufgaben der zuständigen ausländischen Stelle erforderlich ist. Sie kann ihrerseits bei der zuständigen Stelle des betreffenden Staates Daten nach Satz 1 erheben, soweit die Kenntnis der Daten für die Wahrnehmung ihrer Aufgaben erforderlich ist, und die hierfür erforderlichen personenbezogenen Daten an die zuständige ausländische Stelle übermitteln.
+
 (2) Absatz 1 gilt entsprechend
 
 1. für Arbeitnehmer eines Gewerbebetriebs,
@@ -298,6 +597,8 @@ Vorschriften, welche die Untersagung eines Gewerbes oder die Rücknahme oder den
 
 4. in der in einem Stabilisierungs- und Restrukturierungsrahmen ein Restrukturierungsbeauftragter bestellt ist, eine Stabilisierungsanordnung wirksam ist oder dem Restrukturierungsgericht ein Restrukturierungsplan zur Vorprüfung, zur Anberaumung eines gerichtlichen Erörterungs- und Abstimmungstermins oder zur Bestätigung vorliegt,
 
+nicht anzuwenden in Bezug auf das Gewerbe, das zur Zeit des Antrags auf Eröffnung des Insolvenzverfahrens oder des Antrags auf Anordnung des Restrukturierungs- oder Stabilisierungsinstruments ausgeübt wurde. Dies gilt nicht für eine nach § 35 Absatz 2 Satz 1 oder Absatz 3 der Insolvenzordnung freigegebene selbstständige Tätigkeit des Gewerbetreibenden, wenn dessen Unzuverlässigkeit mit Tatsachen begründet wird, die nach der Freigabe eingetreten sind.
+
 ### § 13 — Erprobungsklausel
 
 Die Landesregierungen werden ermächtigt, durch Rechtsverordnung zur Erprobung vereinfachender Maßnahmen, insbesondere zur Erleichterung von Existenzgründungen und Betriebsübernahmen, für einen Zeitraum von bis zu fünf Jahren Ausnahmen von Berufsausübungsregelungen nach diesem Gesetz und den darauf beruhenden Rechtsverordnungen zuzulassen, soweit diese Berufsausübungsregelungen nicht auf bindenden Vorgaben des Europäischen Gemeinschaftsrechts beruhen und sich die Auswirkungen der Ausnahmen auf das Gebiet des jeweiligen Landes beschränken.
@@ -320,9 +621,13 @@ Die Landesregierungen werden ermächtigt, durch Rechtsverordnung zur Erprobung v
 
 3. im Fall von gewerblichen Tätigkeiten im Anwendungsbereich des Waffengesetzes, des Sprengstoffgesetzes, des Bundesjagdgesetzes, des Beschussgesetzes und des § 34a der Gewerbeordnung ein Nachweis, dass keine Vorstrafen vorliegen;
 
-4. a)sofern der Beruf im Niederlassungsstaat durch Rechts- und Verwaltungsvorschriften an den Besitz bestimmter beruflicher Qualifikationen gebunden ist, ein Nachweis der Berufsqualifikation, anderenfallsb)ein Nachweis, dass die Tätigkeit im Niederlassungsstaat während der vorhergehenden zehn Jahre mindestens ein Jahr lang ausgeübt worden ist; sofern der Beruf im Niederlassungsstaat durch Rechts- und Verwaltungsvorschriften an den Besitz bestimmter beruflicher Qualifikationen gebunden ist, ein Nachweis der Berufsqualifikation, anderenfalls ein Nachweis, dass die Tätigkeit im Niederlassungsstaat während der vorhergehenden zehn Jahre mindestens ein Jahr lang ausgeübt worden ist;
+4. a) sofern der Beruf im Niederlassungsstaat durch Rechts- und Verwaltungsvorschriften an den Besitz bestimmter beruflicher Qualifikationen gebunden ist, ein Nachweis der Berufsqualifikation, anderenfalls
+
+b) ein Nachweis, dass die Tätigkeit im Niederlassungsstaat während der vorhergehenden zehn Jahre mindestens ein Jahr lang ausgeübt worden ist;
 
 5. ein Nachweis eines Versicherungsschutzes oder einer anderen Art des individuellen oder kollektiven Schutzes in Bezug auf die Berufshaftpflicht, sofern ein solcher für die betreffende Tätigkeit auch von Inländern gefordert wird.
+
+Die Unterlagen können elektronisch übermittelt werden. Die zuständige Stelle kann den Dienstleistungserbringer im Fall begründeter Zweifel an der Echtheit der vorgelegten Unterlagen auffordern, beglaubigte Kopien vorzulegen. Eine solche Aufforderung hemmt den Lauf der Fristen nach Absatz 2 Satz 3 und 5 nicht.
 
 (6) Tritt eine wesentliche Änderung von Umständen ein, die die Voraussetzungen für die Dienstleistungserbringung betreffen, ist die Änderung anzuzeigen und durch Unterlagen nachzuweisen. Ansonsten ist die Anzeige formlos alle zwölf Monate seit der letzten Anzeige zu wiederholen, solange die weitere Erbringung von Dienstleistungen beabsichtigt ist.
 
@@ -334,7 +639,7 @@ Die Landesregierungen werden ermächtigt, durch Rechtsverordnung zur Erprobung v
 
 (2) Soweit in diesem Gesetz oder einer auf Grund dieses Gesetzes erlassenen Rechtsverordnung ein Nachweis darüber verlangt wird, dass ein Gewerbetreibender gegen die finanziellen Risiken seiner beruflichen Tätigkeit haftpflichtversichert ist, ist von Gewerbetreibenden aus einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum als Nachweis eine Bescheinigung über den Abschluss einer Berufshaftpflichtversicherung als hinreichend anzuerkennen, die von einem Kreditinstitut oder einem Versicherungsunternehmen in einem anderen Mitgliedstaat oder Vertragsstaat ausgestellt wurde, sofern die in diesem Staat abgeschlossene Berufshaftpflichtversicherung im Wesentlichen vergleichbar ist zu der, die von Inländern verlangt wird, und zwar hinsichtlich der Zweckbestimmung, der vorgesehenen Deckung bezüglich des versicherten Risikos, der Versicherungssumme und möglicher Ausnahmen von der Deckung. Bei nur teilweiser Gleichwertigkeit kann eine zusätzliche Sicherheit verlangt werden, die die nicht gedeckten Risiken absichert.
 
-(3) Absatz 2 gilt nicht, soweit Tätigkeiten nach den §§ 30, 31, 33c, 33d, 34, 34a, 34c Absatz 1 Satz 1 Nummer 2, den §§ 34d, 34f, 34h, 34i oder nach § 60a ausgeübt werden.
+(3) Absatz 2 gilt nicht, soweit Tätigkeiten nach den §§ 30, 31, 33c, 33d, 34, 34a, 34d, 34f, 34i, 34k oder nach § 60a ausgeübt werden.
 
 ### § 13c — Anerkennung von ausländischen Befähigungsnachweisen
 
@@ -358,6 +663,8 @@ Die Landesregierungen werden ermächtigt, durch Rechtsverordnung zur Erprobung v
 
 3. das Niveau der im Geltungsbereich dieses Gesetzes erforderlichen Berufsqualifikation gemäß der Klassifizierung in Artikel 11 der Richtlinie 2005/36/EG.
 
+Die zuständige Stelle muss der den Antrag stellenden Person die Möglichkeit geben, die spezifische Sachkundeprüfung oder die ergänzende Unterrichtung innerhalb von sechs Monaten ab dem Zugang der Entscheidung nach Absatz 2 Satz 1 zu absolvieren.
+
 (4) Der Antrag auf Anerkennung sowie die gemäß Satz 2 beizufügenden Unterlagen können elektronisch übermittelt werden. Dem Antrag sind folgende Unterlagen beizufügen:
 
 1. eine tabellarische Aufstellung der absolvierten Ausbildungsgänge und der ausgeübten Erwerbstätigkeiten,
@@ -369,6 +676,8 @@ Die Landesregierungen werden ermächtigt, durch Rechtsverordnung zur Erprobung v
 4. Nachweise über einschlägige Berufserfahrungen und sonstige Befähigungsnachweise,
 
 5. eine Bescheinigung darüber, dass die den Antrag stellende Person zur Ausübung des Berufs berechtigt ist, sofern der Beruf im Ausbildungsstaat reglementiert ist,
+
+soweit dies für die Beurteilung erforderlich ist. Die Aufnahme und Ausübung der Tätigkeit erfolgen im Übrigen unter den im Inland geltenden Voraussetzungen. Insbesondere können von der den Antrag stellenden Person Nachweise verlangt werden, die Rückschlüsse auf ihre Zuverlässigkeit, das Vorliegen geordneter Vermögensverhältnisse sowie auf erforderliche Mittel oder Sicherheiten erlauben, sofern dies in den jeweiligen gewerberechtlichen Verordnungen bestimmt ist. Die zuständige Stelle kann die den Antrag stellende Person auffordern, innerhalb einer angemessenen Frist Informationen zu Inhalt und Dauer der im Ausland absolvierten Berufsbildung sowie zu sonstigen Berufsqualifikationen vorzulegen, soweit dies zur Bewertung der Gleichwertigkeit erforderlich ist. § 13b Absatz 1 Satz 2 gilt entsprechend. Werden Unterlagen nach Satz 1 elektronisch übermittelt, kann die zuständige Behörde bei begründeten Zweifeln an der Echtheit der Unterlagen die den Antrag stellende Person auffordern, beglaubigte Kopien vorzulegen. Eine solche Aufforderung hemmt den Lauf der Fristen nach Absatz 5 Satz 1 bis 3 nicht.
 
 (5) Die zuständige Stelle bestätigt der den Antrag stellenden Person binnen eines Monats den Empfang der Unterlagen und teilt gegebenenfalls dabei mit, dass Unterlagen fehlen. Die Prüfung des Antrags auf Anerkennung muss spätestens drei Monate nach Einreichen der vollständigen Unterlagen abgeschlossen sein. Diese Frist kann in begründeten Fällen um einen Monat verlängert werden. Die Fristverlängerung ist der den Antrag stellenden Person rechtzeitig und unter Angabe der Gründe mitzuteilen. Bestehen begründete Zweifel an der Echtheit oder der inhaltlichen Richtigkeit der vorgelegten Unterlagen oder an den dadurch verliehenen Rechten oder benötigt die zuständige Stelle weitere Informationen, kann sie die den Antrag stellende Person auffordern, innerhalb einer angemessenen Frist weitere geeignete Unterlagen vorzulegen. Soweit die Unterlagen in einem Mitgliedstaat der Europäischen Union oder einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ausgestellt wurden, kann sich die zuständige Stelle auch an die zuständige Stelle des Ausbildungsstaats wenden. Der Fristablauf ist solange gehemmt.
 
@@ -388,6 +697,8 @@ Die Landesregierungen werden ermächtigt, durch Rechtsverordnung zur Erprobung v
 
 3. der Betrieb aufgegeben wird.
 
+Erfolgt die Aufgabe des Betriebes im Zusammenhang mit dessen Verlegung in einen anderen Meldebezirk, ist dies ausschließlich gegenüber der für die Gewerbeanmeldung nach Satz 1 zuständigen Behörde anzuzeigen; diese übermittelt die Daten aus der Gewerbeanzeige unverzüglich an die für die Gewerbeabmeldung nach Satz 2 Nummer 3 zuständige Behörde; Absatz 8 bleibt unberührt. Steht die Aufgabe des Betriebes eindeutig fest und ist die Abmeldung nicht innerhalb eines angemessenen Zeitraums erfolgt, kann die Behörde die Abmeldung von Amts wegen vornehmen.
+
 (2) Absatz 1 gilt auch für den Handel mit Arzneimitteln, mit Losen von Lotterien und Ausspielungen sowie mit Bezugs- und Anteilscheinen auf solche Lose und für den Betrieb von Wettannahmestellen aller Art.
 
 (3) Wer die Aufstellung von Automaten jeder Art als selbständiges Gewerbe betreibt, muss die Anzeige bei der zuständigen Behörde seiner Hauptniederlassung erstatten. Der Gewerbetreibende ist verpflichtet, zum Zeitpunkt der Aufstellung des Automaten den Familiennamen mit mindestens einem ausgeschriebenen Vornamen, seine ladungsfähige Anschrift sowie die Anschrift seiner Hauptniederlassung an dem Automaten sichtbar anzubringen. Gewerbetreibende, für die eine Firma im Handelsregister eingetragen ist, haben außerdem ihre Firma in der in Satz 2 bezeichneten Weise anzubringen. Ist aus der Firma der Familienname des Gewerbetreibenden mit einem ausgeschriebenen Vornamen zu ersehen, so genügt die Anbringung der Firma.
@@ -406,6 +717,8 @@ Die Landesregierungen werden ermächtigt, durch Rechtsverordnung zur Erprobung v
 
 6. der Tag, an dem die Steuerpflicht endete.
 
+Absatz 5 Satz 1 gilt entsprechend.
+
 (5) Die erhobenen Daten dürfen nur für die Überwachung der Gewerbeausübung sowie statistische Erhebungen verarbeitet werden. Der Name, der Name des Geschäfts (Geschäftsbezeichnung), die betriebliche Anschrift und die angezeigte Tätigkeit des Gewerbetreibenden dürfen allgemein zugänglich gemacht werden.
 
 (6) Öffentlichen Stellen, soweit sie nicht als öffentlich-rechtliche Unternehmen am Wettbewerb teilnehmen, dürfen der Zweckbindung nach Absatz 5 Satz 1 unterliegende Daten übermittelt werden, soweit
@@ -415,6 +728,8 @@ Die Landesregierungen werden ermächtigt, durch Rechtsverordnung zur Erprobung v
 2. die Kenntnis der Daten zur Abwehr einer gegenwärtigen Gefahr für die öffentliche Sicherheit oder erheblicher Nachteile für das Gemeinwohl erforderlich ist oder
 
 3. der Empfänger die Daten beim Gewerbetreibenden nur mit unverhältnismäßigem Aufwand erheben könnte oder von einer solchen Datenerhebung nach der Art der Aufgabe, für deren Erfüllung die Kenntnis der Daten erforderlich ist, abgesehen werden muss und kein Grund zu der Annahme besteht, dass das schutzwürdige Interesse des Gewerbetreibenden überwiegt.
+
+Für die Weitergabe von Daten innerhalb der Verwaltungseinheiten, denen die für die Entgegennahme der Anzeige und die Überwachung der Gewerbeausübung zuständigen Behörden angehören, gilt Satz 1 entsprechend.
 
 (7) Öffentlichen Stellen, soweit sie als öffentlich-rechtliche Unternehmen am Wettbewerb teilnehmen, und nichtöffentlichen Stellen dürfen der Zweckbindung nach Absatz 5 Satz 1 unterliegende Daten übermittelt werden, wenn der Empfänger ein rechtliches Interesse an der Kenntnis der zu übermittelnden Daten glaubhaft macht und kein Grund zu der Annahme besteht, dass das schutzwürdige Interesse des Gewerbetreibenden überwiegt.
 
@@ -450,6 +765,8 @@ Die Landesregierungen werden ermächtigt, durch Rechtsverordnung zur Erprobung v
 
 14. die für die Erlaubnisverfahren nach diesem Gesetz zuständigen Behörden.
 
+Die Übermittlung der Daten ist auf das zur Wahrnehmung der in Satz 1 bezeichneten Aufgaben Erforderliche zu beschränken. Sind die Daten derart verbunden, dass ihre Trennung nach erforderlichen und nicht erforderlichen Daten nicht oder nur mit unverhältnismäßigem Aufwand möglich ist, sind auch die Kenntnisnahme, die Weitergabe innerhalb der datenverarbeitenden Stelle und die Übermittlung der Daten, die nicht zur Erfüllung der jeweiligen Aufgaben erforderlich sind, zulässig, soweit nicht schutzwürdige Belange der betroffenen Personen oder Dritter überwiegen. Die nicht erforderlichen Daten unterliegen insoweit einem Verwertungsverbot.
+
 (9) Darüber hinaus sind Übermittlungen der nach den Absätzen 1 bis 4 erhobenen Daten nur zulässig, soweit die Kenntnis der Daten zur Verfolgung von Straftaten erforderlich ist oder eine besondere Rechtsvorschrift dies vorsieht.
 
 (10) Die Einrichtung eines automatisierten Verfahrens, das den Abruf von Daten aus der Gewerbeanzeige ermöglicht, ist nur zulässig, wenn technisch sichergestellt ist, dass
@@ -465,6 +782,8 @@ Die Landesregierungen werden ermächtigt, durch Rechtsverordnung zur Erprobung v
 2. die zum Abruf bereitgehaltenen Daten ihrer Art nach für die Aufgaben oder Geschäftszwecke des Empfängers erforderlich sein können und
 
 3. technisch sichergestellt ist, dass Daten durch andere als die in Absatz 8 genannten Stellen nur abgerufen werden können, wenn dabei der Verarbeitungszweck, für den der Abruf erfolgt, sowie das Aktenzeichen oder eine andere Bezeichnung des Vorgangs, für den der Abruf erfolgt, angegeben wird.
+
+Die Datenempfänger sowie die Verarbeitungszwecke, für die Abrufe zugelassen werden, sind vom Leiter der Verwaltungseinheit festzulegen. Die zuständige Stelle protokolliert die Abrufe einschließlich der angegebenen Verarbeitungszwecke und Vorgangsbezeichnungen. Die Protokolle müssen die Feststellung der für die einzelnen Abrufe verantwortlichen Personen ermöglichen. Eine mindestens stichprobenweise Protokollauswertung ist durch die speichernde Stelle zu gewährleisten. Die Protokolldaten dürfen nur zur Kontrolle der Zulässigkeit der Abrufe verarbeitet werden und sind nach sechs Monaten zu löschen.
 
 (12) Daten, die der Zweckbindung nach Absatz 5 Satz 1 unterliegen, darf der Empfänger nur für den Zweck verarbeiten, zu dessen Erfüllung sie ihm übermittelt werden.
 
@@ -482,6 +801,8 @@ Die Landesregierungen werden ermächtigt, durch Rechtsverordnung zur Erprobung v
 
 5. bestimmt, welche Daten als Erhebungs- und Hilfsmerkmale für die Statistik nach Absatz 13 Satz 1 an die statistischen Ämter der Länder zu übermitteln sind.
 
+> (+++ § 14: Zur Nichtanwendung vgl. § 4 Abs. 1 Satz 2 +++) (+++ § 14: Zur Anwendung vgl. § 158 in der bis zum 22.6.2022 geltenden Fassung +++) (+++ § 14 Abs. 1 Satz 2 bis 4, Abs. 4 bis 12: Zur Geltung vgl. § 55c Satz 2 +++)
+
 ### § 15 — Empfangsbescheinigung, Betrieb ohne Zulassung
 
 (1) Die Behörde bescheinigt innerhalb dreier Tage den Empfang der Anzeige.
@@ -490,19 +811,17 @@ Die Landesregierungen werden ermächtigt, durch Rechtsverordnung zur Erprobung v
 
 > (+++ § 15 Abs. 1: Zur Geltung vgl. § 55c Satz 2 +++)
 
-## A.: Anlagen, die einer besonderen Überwachung
-bedürfen
+## A.: Anlagen, die einer besonderen Überwachung bedürfen
 
 ### (XXXX) §§ 16 bis 28 — (weggefallen)
 
-## B.: Gewerbetreibende, die einer besonderen
-Genehmigung bedürfen
+## B.: Gewerbetreibende, die einer besonderen Genehmigung bedürfen
 
 ### § 29 — Auskunft und Nachschau
 
 (1) Gewerbetreibende oder sonstige Personen,
 
-1. die einer Erlaubnis nach den §§ 30, 31, 33a, 33c, 33d, 33i, 34, 34a, 34b, 34c, 34d, 34f, 34h oder 34i bedürfen oder nach § 34i Absatz 4 von der Erlaubnispflicht befreit sind,
+1. die einer Erlaubnis nach den §§ 30, 31, 33a, 33c, 33d, 33i, 34, 34a, 34b, 34c, 34d, 34f, 34h, 34i oder 34k bedürfen oder nach § 34i Absatz 4 von der Erlaubnispflicht befreit sind,
 
 2. die nach § 34b Abs. 5 oder § 36 öffentlich bestellt sind,
 
@@ -511,6 +830,8 @@ Genehmigung bedürfen
 4. gegen die ein Untersagungsverfahren nach § 35 oder § 59 eröffnet oder abgeschlossen wurde oder
 
 5. soweit diese einer gewerblichen Tätigkeit nach § 42 Absatz 1 des Kulturgutschutzgesetzes nachgehen,
+
+(Betroffene), haben den Beauftragten der zuständigen öffentlichen Stelle auf Verlangen die für die Überwachung des Geschäftsbetriebs erforderlichen mündlichen und schriftlichen Auskünfte unentgeltlich zu erteilen.
 
 (2) Die Beauftragten sind befugt, zum Zwecke der Überwachung Grundstücke und Geschäftsräume des Betroffenen während der üblichen Geschäftszeit zu betreten, dort Prüfungen und Besichtigungen vorzunehmen, sich die geschäftlichen Unterlagen vorlegen zu lassen und in diese Einsicht zu nehmen. Zur Verhütung dringender Gefahren für die öffentliche Sicherheit oder Ordnung können die Grundstücke und Geschäftsräume tagsüber auch außerhalb der in Satz 1 genannten Zeit sowie tagsüber auch dann betreten werden, wenn sie zugleich Wohnzwecken des Betroffenen dienen; das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 des Grundgesetzes) wird insoweit eingeschränkt.
 
@@ -558,6 +879,8 @@ Genehmigung bedürfen
 
 3. den Nachweis einer Betriebshaftpflichtversicherung nicht erbringt.
 
+§ 34a Absatz 1 bis 4 ist nicht anzuwenden; § 34a Absatz 5 ist entsprechend anzuwenden.
+
 (3) Für Amtshandlungen des Bundesamtes für Wirtschaft und Ausfuhrkontrolle im Zusammenhang mit der Zulassung von Bewachungsunternehmen auf Seeschiffen gemäß den Absätzen 1, 2 und 7 werden Gebühren und Auslagen erhoben. Durch Rechtsverordnung kann das Bundesministerium für Wirtschaft und Klimaschutz im Einvernehmen mit dem Bundesministerium des Innern und für Heimat ohne Zustimmung des Bundesrates die Gebührentatbestände und die Gebührenhöhe für die Amtshandlungen bestimmen und dabei feste Sätze, auch in Form von Zeitgebühren, oder Rahmensätze vorsehen. Die Gebührensätze sind so zu bemessen, dass der mit den Amtshandlungen verbundene gesamte Personal- und Sachaufwand gedeckt wird. Zu dem durch die Gebühren zu deckenden Personal- und Sachaufwand gehören auch die Kosten der Bundespolizei, die ihr durch die Beteiligung an dem Zulassungsverfahren nach Absatz 2 entstehen. Zusätzlich zu dem Verwaltungsaufwand kann der in Geld berechenbare wirtschaftliche Wert für den Gebührenschuldner angemessen berücksichtigt werden. Die Gebührenhöhe darf zu der Amtshandlung nicht außer Verhältnis stehen. Aus Gründen des öffentlichen Interesses oder der Billigkeit kann eine niedrigere Gebühr als die in den Sätzen 3 bis 5 vorgesehene Gebühr oder eine Gebührenbefreiung bestimmt werden. In der Verordnung können Auslagen auch abweichend von § 10 des Verwaltungskostengesetzes bestimmt werden.
 
 (4) Das Bundesministerium für Wirtschaft und Klimaschutz kann im Einvernehmen mit dem Bundesministerium des Innern und für Heimat und dem Bundesministerium für Digitales und Verkehr durch Rechtsverordnung ohne Zustimmung des Bundesrates
@@ -566,11 +889,23 @@ Genehmigung bedürfen
 
 2. die Anforderungen an das Bewachungsunternehmen festlegen hinsichtlich der betrieblichen Organisation und der Verfahrensabläufe, der technischen Ausrüstung und der Maßnahmen, die die Einhaltung der waffenrechtlichen Vorschriften des Flaggenstaates sowie der Hafen- und Küstenstaaten gewährleisten,
 
-3. zum Schutz der Allgemeinheit und der Auftraggeber Vorschriften über den Umfang der Befugnisse und Verpflichtungen bei der Ausübung der Bewachungstätigkeit nach Absatz 1 erlassen, insbesondere über a)die Pflichten des Bewachungsunternehmens bei der Auswahl und Einstellung, der Beschäftigung und Einweisung in die Tätigkeit der mit der Durchführung von Bewachungsaufgaben nach Absatz 1 eingesetzten Personen; über die Anforderungen, denen diese Personen genügen müssen, insbesondere in Bezug auf die Ausbildung, die beruflichen Kenntnisse und Fähigkeiten, die Berufserfahrung, Eignung und Zuverlässigkeit dieser Personen; sowie über die erforderlichen organisatorischen Maßnahmen, die die Einhaltung dieser Anforderungen durch das Bewachungsunternehmen sicherstellen,b)die Pflicht des Bewachungsunternehmens, Bücher zu führen, die notwendigen Daten über einzelne Geschäftsvorgänge sowie die Auftraggeber aufzuzeichnen, die Bücher und Aufzeichnungen aufzubewahren und auf Anforderung an das Bundesamt für Wirtschaft und Ausfuhrkontrolle zu übersenden,c)die Pflicht des Bewachungsunternehmens, Bewachungseinsätze beim Bundesamt für Wirtschaft und Ausfuhrkontrolle anzuzeigen, Protokolle über die Einsätze zu führen und Einsatzberichte zu erstellen und diese dem Bundesamt für Wirtschaft und Ausfuhrkontrolle sowie dem Auftraggeber zu übersenden sowie Meldungen über Vorkommnisse, insbesondere den Einsatz, Verlust oder Ersatz von Waffen, an das Bundesamt für Wirtschaft und Ausfuhrkontrolle, die Bundespolizei und den Auftraggeber zu erstatten,d)die Pflicht des Bewachungsunternehmens, dem Bundesamt für Wirtschaft und Ausfuhrkontrolle einen Wechsel der mit der Leitung des Betriebes oder einer Zweigniederlassung beauftragten Personen anzuzeigen und hierbei Angaben über diese zu machen sowie Änderungen in der betrieblichen Organisation und den Verfahrensabläufen anzuzeigen, unde)die Unterrichtung des Bundesamtes für Wirtschaft und Ausfuhrkontrolle durch Gerichte und Staatsanwaltschaften über rechtliche Maßnahmen gegen Bewachungsunternehmen und ihre Beschäftigten, die mit Bewachungsaufgaben nach Absatz 1 betraut sind, die Pflichten des Bewachungsunternehmens bei der Auswahl und Einstellung, der Beschäftigung und Einweisung in die Tätigkeit der mit der Durchführung von Bewachungsaufgaben nach Absatz 1 eingesetzten Personen; über die Anforderungen, denen diese Personen genügen müssen, insbesondere in Bezug auf die Ausbildung, die beruflichen Kenntnisse und Fähigkeiten, die Berufserfahrung, Eignung und Zuverlässigkeit dieser Personen; sowie über die erforderlichen organisatorischen Maßnahmen, die die Einhaltung dieser Anforderungen durch das Bewachungsunternehmen sicherstellen, die Pflicht des Bewachungsunternehmens, Bücher zu führen, die notwendigen Daten über einzelne Geschäftsvorgänge sowie die Auftraggeber aufzuzeichnen, die Bücher und Aufzeichnungen aufzubewahren und auf Anforderung an das Bundesamt für Wirtschaft und Ausfuhrkontrolle zu übersenden, die Pflicht des Bewachungsunternehmens, Bewachungseinsätze beim Bundesamt für Wirtschaft und Ausfuhrkontrolle anzuzeigen, Protokolle über die Einsätze zu führen und Einsatzberichte zu erstellen und diese dem Bundesamt für Wirtschaft und Ausfuhrkontrolle sowie dem Auftraggeber zu übersenden sowie Meldungen über Vorkommnisse, insbesondere den Einsatz, Verlust oder Ersatz von Waffen, an das Bundesamt für Wirtschaft und Ausfuhrkontrolle, die Bundespolizei und den Auftraggeber zu erstatten, die Pflicht des Bewachungsunternehmens, dem Bundesamt für Wirtschaft und Ausfuhrkontrolle einen Wechsel der mit der Leitung des Betriebes oder einer Zweigniederlassung beauftragten Personen anzuzeigen und hierbei Angaben über diese zu machen sowie Änderungen in der betrieblichen Organisation und den Verfahrensabläufen anzuzeigen, und die Unterrichtung des Bundesamtes für Wirtschaft und Ausfuhrkontrolle durch Gerichte und Staatsanwaltschaften über rechtliche Maßnahmen gegen Bewachungsunternehmen und ihre Beschäftigten, die mit Bewachungsaufgaben nach Absatz 1 betraut sind,
+3. zum Schutz der Allgemeinheit und der Auftraggeber Vorschriften über den Umfang der Befugnisse und Verpflichtungen bei der Ausübung der Bewachungstätigkeit nach Absatz 1 erlassen, insbesondere über
+
+a) die Pflichten des Bewachungsunternehmens bei der Auswahl und Einstellung, der Beschäftigung und Einweisung in die Tätigkeit der mit der Durchführung von Bewachungsaufgaben nach Absatz 1 eingesetzten Personen; über die Anforderungen, denen diese Personen genügen müssen, insbesondere in Bezug auf die Ausbildung, die beruflichen Kenntnisse und Fähigkeiten, die Berufserfahrung, Eignung und Zuverlässigkeit dieser Personen; sowie über die erforderlichen organisatorischen Maßnahmen, die die Einhaltung dieser Anforderungen durch das Bewachungsunternehmen sicherstellen,
+
+b) die Pflicht des Bewachungsunternehmens, Bücher zu führen, die notwendigen Daten über einzelne Geschäftsvorgänge sowie die Auftraggeber aufzuzeichnen, die Bücher und Aufzeichnungen aufzubewahren und auf Anforderung an das Bundesamt für Wirtschaft und Ausfuhrkontrolle zu übersenden,
+
+c) die Pflicht des Bewachungsunternehmens, Bewachungseinsätze beim Bundesamt für Wirtschaft und Ausfuhrkontrolle anzuzeigen, Protokolle über die Einsätze zu führen und Einsatzberichte zu erstellen und diese dem Bundesamt für Wirtschaft und Ausfuhrkontrolle sowie dem Auftraggeber zu übersenden sowie Meldungen über Vorkommnisse, insbesondere den Einsatz, Verlust oder Ersatz von Waffen, an das Bundesamt für Wirtschaft und Ausfuhrkontrolle, die Bundespolizei und den Auftraggeber zu erstatten,
+
+d) die Pflicht des Bewachungsunternehmens, dem Bundesamt für Wirtschaft und Ausfuhrkontrolle einen Wechsel der mit der Leitung des Betriebes oder einer Zweigniederlassung beauftragten Personen anzuzeigen und hierbei Angaben über diese zu machen sowie Änderungen in der betrieblichen Organisation und den Verfahrensabläufen anzuzeigen, und
+
+e) die Unterrichtung des Bundesamtes für Wirtschaft und Ausfuhrkontrolle durch Gerichte und Staatsanwaltschaften über rechtliche Maßnahmen gegen Bewachungsunternehmen und ihre Beschäftigten, die mit Bewachungsaufgaben nach Absatz 1 betraut sind,
 
 4. den Umfang und die inhaltlichen Anforderungen an die nach Absatz 2 Satz 3 Nummer 3 erforderliche Betriebshaftpflichtversicherung, insbesondere die Höhe der Mindestversicherungssummen, die Bestimmung der zuständigen Stelle im Sinne des § 117 Absatz 2 Satz 1 des Versicherungsvertragsgesetzes vom 23. November 2007 (BGBl. I S. 2631), das zuletzt durch Artikel 2 Absatz 79 des Gesetzes vom 22. Dezember 2011 (BGBl. I S. 3044) geändert worden ist, über den Nachweis des Bestehens einer Haftpflichtversicherung, die Anzeigepflichten des Versicherungsunternehmens gegenüber dem Bundesamt für Wirtschaft und Ausfuhrkontrolle und den Versicherungsnehmern sowie die Anerkennung von Haftpflichtversicherungen, die bei Versicherern abgeschlossen wurden, die außerhalb des Geltungsbereichs dieses Gesetzes zum Geschäftsbetrieb befugt sind, festlegen und
 
 5. die Anforderungen und Verfahren zur Anerkennung von Zulassungen aus anderen Staaten festlegen.
+
+Das Bundesministerium für Wirtschaft und Klimaschutz kann die Ermächtigung nach Satz 1 ganz oder teilweise durch Rechtsverordnung unter Sicherstellung der Einvernehmensregelung auf das Bundesamt für Wirtschaft und Ausfuhrkontrolle übertragen; Rechtsverordnungen des Bundesamtes für Wirtschaft und Ausfuhrkontrolle bedürfen in Abweichung von der Einvernehmensregelung nach Satz 1 nur des Einvernehmens des Bundespolizeipräsidiums und des Bundesamtes für Seeschifffahrt und Hydrographie. Rechtsverordnungen nach den Sätzen 1 und 2 bedürfen der Zustimmung des Bundestages. Hat sich der Bundestag nach Ablauf von drei Sitzungswochen seit Eingang der Rechtsverordnung nicht mit ihr befasst, so gilt die Zustimmung als erteilt.
 
 (5) Das Bundesamt für Wirtschaft und Ausfuhrkontrolle und die Bundespolizei dürfen einander auch ohne Ersuchen Informationen einschließlich personenbezogener Daten übermitteln, soweit dies zur Erfüllung der Aufgaben nach Absatz 2 erforderlich ist. Das Bundesamt für Wirtschaft und Ausfuhrkontrolle und die Bundespolizei dürfen die übermittelten Informationen nur im Rahmen der gesetzlichen Aufgabenerfüllung nach Absatz 1 verarbeiten. Das Bundesamt für Wirtschaft und Ausfuhrkontrolle unterrichtet das Bundesamt für Seeschifffahrt und Hydrographie oder die auf Grund einer Rechtsverordnung nach § 3 Absatz 2 oder § 9 Absatz 1 Nummer 7 des Seeaufgabengesetzes in der Fassung der Bekanntmachung vom 26. Juli 2002 (BGBl. I S. 2876), das zuletzt durch Artikel 2 des Gesetzes vom 22. Dezember 2011 (BGBl. I S. 3069) geändert worden ist, bestimmte Behörde unverzüglich über die Zulassung von Bewachungsunternehmen, über Änderungen, ihre Beendigung sowie über sonstige das Zulassungsverfahren betreffende Tatsachen, soweit dies für die Erfüllung der Aufgaben nach § 1 Nummer 13 des Seeaufgabengesetzes erforderlich ist.
 
@@ -676,7 +1011,25 @@ Genehmigung bedürfen
 
 2. Vorschriften über den Umfang der Befugnisse und Verpflichtungen bei der Ausübung des Gewerbes erlassen,
 
-3. für die Zulassung oder die Erteilung der Unbedenklichkeitsbescheinigung bestimmte Anforderungen stellen an a)die Art und Weise des Spielvorgangs,b)die Art des Gewinns,c)den Höchsteinsatz und den Höchstgewinn,d)das Verhältnis der Anzahl der gewonnenen Spiele zur Anzahl der verlorenen Spiele,e)das Verhältnis des Einsatzes zum Gewinn bei einer bestimmten Anzahl von Spielen,f)die Mindestdauer eines Spiels,g)die technische Konstruktion und die Kennzeichnung der Spielgeräte,h)personenungebundene Identifikationsmittel, die der Spieler einsetzen muss, um den Spielbetrieb an einem Spielgerät zu ermöglichen, insbesondere an deren Ausgabe, Aktivierung, Gültigkeit und Sicherheitsmerkmale,i)die Bekanntgabe der Spielregeln und des Gewinnplans sowie die Bereithaltung des Zulassungsscheines oder des Abdruckes des Zulassungsscheines, des Zulassungsbeleges, der Unbedenklichkeitsbescheinigung oder des Abdruckes der Unbedenklichkeitsbescheinigung, die Art und Weise des Spielvorgangs, die Art des Gewinns, den Höchsteinsatz und den Höchstgewinn, das Verhältnis der Anzahl der gewonnenen Spiele zur Anzahl der verlorenen Spiele, das Verhältnis des Einsatzes zum Gewinn bei einer bestimmten Anzahl von Spielen, die Mindestdauer eines Spiels, die technische Konstruktion und die Kennzeichnung der Spielgeräte, personenungebundene Identifikationsmittel, die der Spieler einsetzen muss, um den Spielbetrieb an einem Spielgerät zu ermöglichen, insbesondere an deren Ausgabe, Aktivierung, Gültigkeit und Sicherheitsmerkmale, die Bekanntgabe der Spielregeln und des Gewinnplans sowie die Bereithaltung des Zulassungsscheines oder des Abdruckes des Zulassungsscheines, des Zulassungsbeleges, der Unbedenklichkeitsbescheinigung oder des Abdruckes der Unbedenklichkeitsbescheinigung,
+3. für die Zulassung oder die Erteilung der Unbedenklichkeitsbescheinigung bestimmte Anforderungen stellen an
+
+a) die Art und Weise des Spielvorgangs,
+
+b) die Art des Gewinns,
+
+c) den Höchsteinsatz und den Höchstgewinn,
+
+d) das Verhältnis der Anzahl der gewonnenen Spiele zur Anzahl der verlorenen Spiele,
+
+e) das Verhältnis des Einsatzes zum Gewinn bei einer bestimmten Anzahl von Spielen,
+
+f) die Mindestdauer eines Spiels,
+
+g) die technische Konstruktion und die Kennzeichnung der Spielgeräte,
+
+h) personenungebundene Identifikationsmittel, die der Spieler einsetzen muss, um den Spielbetrieb an einem Spielgerät zu ermöglichen, insbesondere an deren Ausgabe, Aktivierung, Gültigkeit und Sicherheitsmerkmale,
+
+i) die Bekanntgabe der Spielregeln und des Gewinnplans sowie die Bereithaltung des Zulassungsscheines oder des Abdruckes des Zulassungsscheines, des Zulassungsbeleges, der Unbedenklichkeitsbescheinigung oder des Abdruckes der Unbedenklichkeitsbescheinigung,
 
 4. Vorschriften über den Umfang der Verpflichtungen des Gewerbetreibenden erlassen, in dessen Betrieb das Spielgerät aufgestellt oder das Spiel veranstaltet werden soll,
 
@@ -736,6 +1089,8 @@ Die §§ 33c bis 33g finden keine Anwendung auf
 
 4. die Verpflichtung zur Buchführung einschließlich der Aufzeichnung von Daten über einzelne Geschäftsvorgänge sowie über die Verpfänder.
 
+Es kann ferner bestimmen, daß diese Vorschriften ganz oder teilweise auch auf nichtgewerblich betriebene Pfandleihanstalten Anwendung finden.
+
 (3) Sind nach Ablauf des Jahres, in dem das Pfand verwertet worden ist, drei Jahre verstrichen, so verfällt der Erlös zugunsten des Fiskus des Landes, in dem die Verpfändung erfolgt ist, wenn nicht ein Empfangsberechtigter sein Recht angemeldet hat.
 
 (4) Der gewerbsmäßige Ankauf beweglicher Sachen mit Gewährung des Rückkaufsrechts ist verboten.
@@ -752,11 +1107,61 @@ Die §§ 33c bis 33g finden keine Anwendung auf
 
 4. der Antragsteller den Nachweis einer Haftpflichtversicherung nicht erbringt.
 
+Die erforderliche Zuverlässigkeit liegt in der Regel nicht vor, wenn der Antragsteller oder eine der mit der Leitung des Betriebes oder einer Zweigniederlassung beauftragten Person
+
+1. Mitglied in einem Verein, der nach dem Vereinsgesetz als Organisation unanfechtbar verboten wurde oder der einem unanfechtbaren Betätigungsverbot nach dem Vereinsgesetz unterliegt, war und seit der Beendigung der Mitgliedschaft zehn Jahre noch nicht verstrichen sind,
+
+2. Mitglied in einer Partei, deren Verfassungswidrigkeit das Bundesverfassungsgericht nach § 46 des Bundesverfassungsgerichtsgesetzes in der Fassung der Bekanntmachung vom 11. August 1993 (BGBl. I S. 1473), das zuletzt durch Artikel 8 der Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist, festgestellt hat, war und seit der Beendigung der Mitgliedschaft zehn Jahre noch nicht verstrichen sind,
+
+3. einzeln oder als Mitglied einer Vereinigung Bestrebungen und Tätigkeiten im Sinne des § 3 Absatz 1 des Bundesverfassungsschutzgesetzes vom 20. Dezember 1990 (BGBl. I S. 2954, 2970), das zuletzt durch Artikel 1 des Gesetzes vom 26. Juli 2016 (BGBl. I S. 1818) geändert worden ist, verfolgt oder unterstützt oder in den letzten fünf Jahren verfolgt oder unterstützt hat,
+
+4. in den letzten fünf Jahren vor Stellung des Antrags wegen Versuchs oder Vollendung einer der nachstehend aufgeführten Straftaten zu einer Freiheitsstrafe, Jugendstrafe, Geldstrafe von mindestens 90 Tagessätzen oder mindestens zweimal zu einer geringeren Geldstrafe rechtskräftig verurteilt worden ist oder bei dem die Verhängung von Jugendstrafe ausgesetzt worden ist, wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung fünf Jahre noch nicht verstrichen sind:
+
+a) Verbrechen im Sinne von § 12 Absatz 1 des Strafgesetzbuches,
+
+b) Straftat gegen die sexuelle Selbstbestimmung, des Menschenhandels oder der Förderung des Menschenhandels, der vorsätzlichen Körperverletzung, Freiheitsberaubung, des Diebstahls, der Unterschlagung, Erpressung, des Betrugs, der Untreue, Hehlerei, Urkundenfälschung, des Landfriedensbruchs oder Hausfriedensbruchs oder des Widerstands gegen oder des tätlichen Angriffs auf Vollstreckungsbeamte oder gegen oder auf Personen, die Vollstreckungsbeamten gleichstehen,
+
+c) Vergehen gegen das Betäubungsmittelgesetz, Arzneimittelgesetz, Waffengesetz, Sprengstoffgesetz, Aufenthaltsgesetz, Arbeitnehmerüberlassungsgesetz oder das Schwarzarbeitsbekämpfungsgesetz oder
+
+d) staatsschutzgefährdende oder gemeingefährliche Straftat.
+
+Zur Überprüfung der Zuverlässigkeit hat die Behörde mindestens einzuholen:
+
+1. eine Auskunft aus dem Gewerbezentralregister nach § 150 Absatz 1,
+
+2. eine unbeschränkte Auskunft nach § 41 Absatz 1 Nummer 9 des Bundeszentralregistergesetzes,
+
+3. eine Stellungnahme der für den Wohnort zuständigen Behörde der Landespolizei, einer zentralen Polizeidienststelle oder des jeweils zuständigen Landeskriminalamts, ob und welche tatsächlichen Anhaltspunkte bekannt sind, die Bedenken gegen die Zuverlässigkeit begründen können, soweit Zwecke der Strafverfolgung oder Gefahrenabwehr einer Übermittlung der tatsächlichen Anhaltspunkte nicht entgegenstehen und
+
+4. über die Schnittstelle des Bewacherregisters zum Bundesamt für Verfassungsschutz nach § 11b eine Stellungnahme der für den Sitz der zuständigen Behörde zuständigen Landesbehörde für Verfassungsschutz zu Erkenntnissen, die für die Beurteilung der Zuverlässigkeit von Bedeutung sein können.
+
+Die zuständige Behörde darf die übermittelten Daten verarbeiten, soweit dies zur Erfüllung ihrer gesetzlichen Aufgaben der Überwachung der Gewerbetreibenden erforderlich ist. Übermittlungsregelungen nach anderen Gesetzen bleiben unberührt. § 1 des Sicherheitsüberprüfungsgesetzes vom 20. April 1994 (BGBl. I S. 867), das zuletzt durch Artikel 4 des Gesetzes vom 18. Juli 2017 (BGBl. I S. 2732) geändert worden ist, bleibt unberührt. Haben sich der Antragsteller oder eine der mit der Leitung des Betriebes oder einer Zweigniederlassung beauftragten Personen während der letzten drei Jahre vor der Überprüfung der Zuverlässigkeit nicht im Inland oder einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum aufgehalten und kann ihre Zuverlässigkeit deshalb nicht oder nicht ausreichend nach Satz 5 festgestellt werden, so ist die Erlaubnis nach Absatz 1 zu versagen. Die zuständige Behörde hat den Gewerbetreibenden und die mit der Leitung des Betriebes oder einer Zweigniederlassung beauftragten Personen in regelmäßigen Abständen, spätestens jedoch nach Ablauf von fünf Jahren, auf ihre Zuverlässigkeit zu überprüfen.
+
 (1a) Der Gewerbetreibende darf mit der Durchführung von Bewachungsaufgaben nur Personen (Wachpersonen) beschäftigen, die
 
 1. die erforderliche Zuverlässigkeit besitzen und
 
 2. durch eine Bescheinigung der Industrie- und Handelskammer nachweisen, dass sie über die für die Ausübung des Gewerbes notwendigen rechtlichen und fachlichen Grundlagen unterrichtet worden sind und mit ihnen vertraut sind.
+
+Für die Durchführung folgender Tätigkeiten ist zusätzlich zu den Anforderungen des Satzes 1 Nummer 1 der Nachweis einer vor der Industrie- und Handelskammer erfolgreich abgelegten Sachkundeprüfung erforderlich:
+
+1. Kontrollgänge im öffentlichen Verkehrsraum oder in Hausrechtsbereichen mit tatsächlich öffentlichem Verkehr,
+
+2. Schutz vor Ladendieben,
+
+3. Bewachungen im Einlassbereich von gastgewerblichen Diskotheken,
+
+4. Bewachungen von Aufnahmeeinrichtungen nach § 44 des Asylgesetzes in der Fassung der Bekanntmachung vom 2. September 2008 (BGBl. I S. 1798), das zuletzt durch Artikel 6 des Gesetzes vom 31. Juli 2016 (BGBl. I S. 1939) geändert worden ist, von Gemeinschaftsunterkünften nach § 53 des Asylgesetzes oder anderen Immobilien und Einrichtungen, die der auch vorübergehenden amtlichen Unterbringung von Asylsuchenden oder Flüchtlingen dienen, in leitender Funktion,
+
+5. Bewachungen von zugangsgeschützten Großveranstaltungen in leitender Funktion.
+
+Zur Überprüfung der Zuverlässigkeit einer Wachperson und einer mit der Leitung des Betriebes oder einer Zweigniederlassung beauftragten Person hat die am Hauptwohnsitz der natürlichen Person für den Vollzug nach Landesrecht zuständige Behörde mindestens eine unbeschränkte Auskunft nach § 41 Absatz 1 Nummer 9 des Bundeszentralregistergesetzes sowie eine Stellungnahme der für den Wohnort zuständigen Behörde der Landespolizei, einer zentralen Polizeidienststelle oder dem jeweils zuständigen Landeskriminalamt einzuholen, ob und welche tatsächlichen Anhaltspunkte bekannt sind, die Bedenken gegen die Zuverlässigkeit begründen können, soweit Zwecke der Strafverfolgung oder Gefahrenabwehr einer Übermittlung der tatsächlichen Anhaltspunkte nicht entgegen stehen. Bei Wachpersonen und mit der Leitung des Betriebes oder einer Zweigniederlassung beauftragten Personen ohne einen Hauptwohnsitz in der Bundesrepublik Deutschland ist die Zuverlässigkeit durch die für den Vollzug zuständige Behörde am Betriebssitz des Gewerbetreibenden, welcher die natürliche Person als erster anmeldet, zu überprüfen. Absatz 1 Satz 5 Nummer 4 ist entsprechend anzuwenden bei Wachpersonen, die eine der folgenden Aufgaben wahrnehmen sollen:
+
+1. Bewachungen nach Satz 2 Nummer 4 und 5, auch in nicht leitender Funktion, oder
+
+2. Schutzaufgaben im befriedeten Besitztum bei Objekten, von denen im Fall eines kriminellen Eingriffs eine besondere Gefahr für die Allgemeinheit ausgehen kann.
+
+Satz 5 gilt auch nach Aufnahme der Tätigkeit einer Wachperson. Absatz 1 Satz 4, 6 bis 10 ist entsprechend anzuwenden.
 
 (1b) Werden der zuständigen Landesbehörde für Verfassungsschutz im Nachhinein Informationen bekannt, die für die Beurteilung der Zuverlässigkeit einer der in Absatz 1 und Absatz 1a Satz 5 Nummer 1 und 2 genannten Personen von Bedeutung sind, übermittelt sie diese der zuständigen Behörde nach den für die Informationsübermittlung geltenden Regelungen der Verfassungsschutzgesetze (Nachbericht). Zu diesem Zweck darf die Verfassungsschutzbehörde Name, Vornamen, Geburtsname, Geburtsdatum, Geschlecht, Geburtsort, Geburtsland, Wohnort und gegenwärtige Staatsangehörigkeit und Doppel- oder frühere Staatsangehörigkeiten der betroffenen Person sowie die Aktenfundstelle verarbeiten, einschließlich einer Verarbeitung mit ihrer Aktenfundstelle in den gemeinsamen Dateien nach § 6 Absatz 2 des Bundesverfassungsschutzgesetzes. Die im Rahmen der Überprüfung der Zuverlässigkeit verarbeiteten personenbezogenen Daten der in Absatz 1 und Absatz 1a Satz 5 Nummer 1 und 2 genannten Personen sind spätestens nach fünf Jahren von der Verfassungsschutzbehörde zu löschen. Sollte die Verfassungsschutzbehörde vorher von einer Versagung, Rücknahme, einem Erlöschen oder Widerruf der Erlaubnis durch die zuständige Behörde Kenntnis erlangen, hat sie die im Rahmen der Überprüfung der Zuverlässigkeit gespeicherten personenbezogenen Daten der in Absatz 1 genannten Personen spätestens sechs Monate nach Kenntniserlangung zu löschen. Die Sätze 1 bis 4 sind entsprechend anzuwenden für die nach Absatz 1 Satz 5 Nummer 3 und Absatz 1a Satz 3 beteiligten Polizeibehörden.
 
@@ -768,7 +1173,15 @@ Die §§ 33c bis 33g finden keine Anwendung auf
 
 3. die Anforderungen und das Verfahren für eine Sachkundeprüfung nach Absatz 1 Satz 3 Nummer 3 und Absatz 1a Satz 2 sowie Ausnahmen von der Erforderlichkeit der Sachkundeprüfung festlegen und
 
-4. zum Schutze der Allgemeinheit und der Auftraggeber Vorschriften erlassen über den Umfang der Befugnisse und Verpflichtungen bei der Ausübung des Bewachungsgewerbes, insbesondere übera)den Geltungsbereich der Erlaubnis,b)die Pflichten des Gewerbetreibenden bei der Einstellung und Entlassung der im Bewachungsgewerbe beschäftigten Personen, über die Aufzeichnung von Daten dieser Personen durch den Gewerbetreibenden und ihre Übermittlung an die für den Vollzug des § 34a zuständigen Behörden, über die Anforderungen, denen diese Personen genügen müssen, sowie über die Durchführung des Wachdienstes,c)die Verpflichtung zum Abschluß einer Haftpflichtversicherung, zur Buchführung einschließlich der Aufzeichnung von Daten über einzelne Geschäftsvorgänge sowie über die Auftraggeber,d)(weggefallen) den Geltungsbereich der Erlaubnis, die Pflichten des Gewerbetreibenden bei der Einstellung und Entlassung der im Bewachungsgewerbe beschäftigten Personen, über die Aufzeichnung von Daten dieser Personen durch den Gewerbetreibenden und ihre Übermittlung an die für den Vollzug des § 34a zuständigen Behörden, über die Anforderungen, denen diese Personen genügen müssen, sowie über die Durchführung des Wachdienstes, die Verpflichtung zum Abschluß einer Haftpflichtversicherung, zur Buchführung einschließlich der Aufzeichnung von Daten über einzelne Geschäftsvorgänge sowie über die Auftraggeber, (weggefallen)
+4. zum Schutze der Allgemeinheit und der Auftraggeber Vorschriften erlassen über den Umfang der Befugnisse und Verpflichtungen bei der Ausübung des Bewachungsgewerbes, insbesondere über
+
+a) den Geltungsbereich der Erlaubnis,
+
+b) die Pflichten des Gewerbetreibenden bei der Einstellung und Entlassung der im Bewachungsgewerbe beschäftigten Personen, über die Aufzeichnung von Daten dieser Personen durch den Gewerbetreibenden und ihre Übermittlung an die für den Vollzug des § 34a zuständigen Behörden, über die Anforderungen, denen diese Personen genügen müssen, sowie über die Durchführung des Wachdienstes,
+
+c) die Verpflichtung zum Abschluß einer Haftpflichtversicherung, zur Buchführung einschließlich der Aufzeichnung von Daten über einzelne Geschäftsvorgänge sowie über die Auftraggeber,
+
+d) (weggefallen)
 
 5. zum Schutz der Allgemeinheit und der Auftraggeber Vorschriften erlassen über die Unterrichtung der für den Vollzug des § 34a zuständigen Behörden durch Gerichte und Staatsanwaltschaften über rechtliche Maßnahmen gegen Gewerbetreibende und ihre Wachpersonen
 
@@ -812,13 +1225,27 @@ Die §§ 33c bis 33g finden keine Anwendung auf
 
 4. bewegliche Sachen aus dem Kreis der Waren zu versteigern, die er in seinem Handelsgeschäft führt, soweit dies nicht üblich ist,
 
-5. Sachen zu versteigern,a)an denen er ein Pfandrecht besitzt oderb)soweit sie zu den Waren gehören, die in offenen Verkaufsstellen feilgeboten werden und die ungebraucht sind oder deren bestimmungsmäßiger Gebrauch in ihrem Verbrauch besteht. an denen er ein Pfandrecht besitzt oder soweit sie zu den Waren gehören, die in offenen Verkaufsstellen feilgeboten werden und die ungebraucht sind oder deren bestimmungsmäßiger Gebrauch in ihrem Verbrauch besteht.
+5. Sachen zu versteigern,
+
+a) an denen er ein Pfandrecht besitzt oder
+
+b) soweit sie zu den Waren gehören, die in offenen Verkaufsstellen feilgeboten werden und die ungebraucht sind oder deren bestimmungsmäßiger Gebrauch in ihrem Verbrauch besteht.
 
 (7) Einzelhändler und Hersteller von Waren dürfen im Einzelverkauf an den Letztverbraucher Waren, die sie in ihrem Geschäftsbetrieb führen, im Wege der Versteigerung nur als Inhaber einer Versteigerererlaubnis nach Maßgabe der für Versteigerer geltenden Vorschriften oder durch einen von ihnen beauftragten Versteigerer absetzen.
 
 (8) Das Bundesministerium für Wirtschaft und Klimaschutz kann durch Rechtsverordnung mit Zustimmung des Bundesrates unter Berücksichtigung des Schutzes der Allgemeinheit sowie der Auftraggeber und der Bieter Vorschriften erlassen über
 
-1. den Umfang der Befugnisse und Verpflichtungen bei der Ausübung des Versteigerergewerbes, insbesondere übera)Ort und Zeit der Versteigerung,b)den Geschäftsbetrieb, insbesondere über die Übernahme, Ablehnung und Durchführung der Versteigerung,c)die Genehmigung von Versteigerungen, die Verpflichtung zur Erstattung von Anzeigen und die dabei den Gewerbebehörden und Industrie- und Handelskammern zu übermittelnden Daten über den Auftraggeber und das der Versteigerung zugrundeliegende Rechtsverhältnis, zur Buchführung einschließlich der Aufzeichnung von Daten über einzelne Geschäftsvorgänge sowie über die Auftraggeber,d)die Untersagung, Aufhebung und Unterbrechung der Versteigerung bei Verstößen gegen die für das Versteigerergewerbe erlassenen Vorschriften,e)Ausnahmen für die Tätigkeit des Erlaubnisinhabers von den Vorschriften des Titels III; Ort und Zeit der Versteigerung, den Geschäftsbetrieb, insbesondere über die Übernahme, Ablehnung und Durchführung der Versteigerung, die Genehmigung von Versteigerungen, die Verpflichtung zur Erstattung von Anzeigen und die dabei den Gewerbebehörden und Industrie- und Handelskammern zu übermittelnden Daten über den Auftraggeber und das der Versteigerung zugrundeliegende Rechtsverhältnis, zur Buchführung einschließlich der Aufzeichnung von Daten über einzelne Geschäftsvorgänge sowie über die Auftraggeber, die Untersagung, Aufhebung und Unterbrechung der Versteigerung bei Verstößen gegen die für das Versteigerergewerbe erlassenen Vorschriften, Ausnahmen für die Tätigkeit des Erlaubnisinhabers von den Vorschriften des Titels III;
+1. den Umfang der Befugnisse und Verpflichtungen bei der Ausübung des Versteigerergewerbes, insbesondere über
+
+a) Ort und Zeit der Versteigerung,
+
+b) den Geschäftsbetrieb, insbesondere über die Übernahme, Ablehnung und Durchführung der Versteigerung,
+
+c) die Genehmigung von Versteigerungen, die Verpflichtung zur Erstattung von Anzeigen und die dabei den Gewerbebehörden und Industrie- und Handelskammern zu übermittelnden Daten über den Auftraggeber und das der Versteigerung zugrundeliegende Rechtsverhältnis, zur Buchführung einschließlich der Aufzeichnung von Daten über einzelne Geschäftsvorgänge sowie über die Auftraggeber,
+
+d) die Untersagung, Aufhebung und Unterbrechung der Versteigerung bei Verstößen gegen die für das Versteigerergewerbe erlassenen Vorschriften,
+
+e) Ausnahmen für die Tätigkeit des Erlaubnisinhabers von den Vorschriften des Titels III;
 
 2. Ausnahmen von den Verboten des Absatzes 6.
 
@@ -834,17 +1261,23 @@ Die §§ 33c bis 33g finden keine Anwendung auf
 
 > (+++ § 34b Abs. 1, 3, 4, 6 u. 7: Zur Nichtanwendung vgl. § 4 Abs. 1 Satz 1 +++)
 
-### § 34c — Immobilienmakler, Darlehensvermittler, Bauträger, Baubetreuer, Wohnimmobilienverwalter, Verordnungsermächtigung
+### § 34c — Immobilienmakler, Bauträger, Baubetreuer, Wohnimmobilienverwalter, Verordnungsermächtigung
 
 (1) Wer gewerbsmäßig
 
 1. den Abschluss von Verträgen über Grundstücke, grundstücksgleiche Rechte, gewerbliche Räume oder Wohnräume vermitteln oder die Gelegenheit zum Abschluss solcher Verträge nachweisen,
 
-2. den Abschluss von Darlehensverträgen, mit Ausnahme von Verträgen im Sinne des § 34i Absatz 1 Satz 1, vermitteln oder die Gelegenheit zum Abschluss solcher Verträge nachweisen,
+2. (weggefallen)
 
-3. Bauvorhabena)als Bauherr im eigenen Namen für eigene oder fremde Rechnung vorbereiten oder durchführen und dazu Vermögenswerte von Erwerbern, Mietern, Pächtern oder sonstigen Nutzungsberechtigten oder von Bewerbern um Erwerbs- oder Nutzungsrechte verwenden,b)als Baubetreuer im fremden Namen für fremde Rechnung wirtschaftlich vorbereiten oder durchführen, als Bauherr im eigenen Namen für eigene oder fremde Rechnung vorbereiten oder durchführen und dazu Vermögenswerte von Erwerbern, Mietern, Pächtern oder sonstigen Nutzungsberechtigten oder von Bewerbern um Erwerbs- oder Nutzungsrechte verwenden, als Baubetreuer im fremden Namen für fremde Rechnung wirtschaftlich vorbereiten oder durchführen,
+3. Bauvorhaben
+
+a) als Bauherr im eigenen Namen für eigene oder fremde Rechnung vorbereiten oder durchführen und dazu Vermögenswerte von Erwerbern, Mietern, Pächtern oder sonstigen Nutzungsberechtigten oder von Bewerbern um Erwerbs- oder Nutzungsrechte verwenden,
+
+b) als Baubetreuer im fremden Namen für fremde Rechnung wirtschaftlich vorbereiten oder durchführen,
 
 4. das gemeinschaftliche Eigentum von Wohnungseigentümern im Sinne des § 1 Absatz 2, 3, 5 und 6 des Wohnungseigentumsgesetzes oder für Dritte Mietverhältnisse über Wohnräume im Sinne des § 549 des Bürgerlichen Gesetzbuchs verwalten (Wohnimmobilienverwalter)
+
+will, bedarf der Erlaubnis der zuständigen Behörde. Die Erlaubnis kann inhaltlich beschränkt und mit Auflagen verbunden werden, soweit dies zum Schutze der Allgemeinheit oder der Auftraggeber erforderlich ist; unter denselben Voraussetzungen ist auch die nachträgliche Aufnahme, Änderung und Ergänzung von Auflagen zulässig.
 
 (2) Die Erlaubnis ist zu versagen, wenn
 
@@ -854,19 +1287,41 @@ Die §§ 33c bis 33g finden keine Anwendung auf
 
 3. der Antragsteller, der ein Gewerbe nach Absatz 1 Satz 1 Nummer 4 betreiben will, den Nachweis einer Berufshaftpflichtversicherung nicht erbringen kann.
 
-(2a) Gewerbetreibende nach Absatz 1 Satz 1 Nummer 1 und 4 sind verpflichtet, sich in einem Umfang von 20 Stunden innerhalb eines Zeitraums von drei Kalenderjahren weiterzubilden; das Gleiche gilt entsprechend für unmittelbar bei der erlaubnispflichtigen Tätigkeit mitwirkende beschäftigte Personen. Der erste Weiterbildungszeitraum beginnt am 1. Januar des Kalenderjahres, in dem
+(2a) Gewerbetreibende nach Absatz 1 Satz 1 Nummer 4 sind verpflichtet, sich in einem Umfang von 20 Stunden innerhalb eines Zeitraums von drei Kalenderjahren weiterzubilden; das Gleiche gilt entsprechend für unmittelbar bei der erlaubnispflichtigen Tätigkeit mitwirkende beschäftigte Personen. Der erste Weiterbildungszeitraum beginnt am 1. Januar des Kalenderjahres, in dem
 
-1. eine Erlaubnis nach Absatz 1 Satz 1 Nummer 1 oder 4 erteilt wurde oder
+1. eine Erlaubnis nach Absatz 1 Satz 1 Nummer 4 erteilt wurde oder
 
 2. eine weiterbildungspflichtige Tätigkeit durch eine unmittelbar bei dem Gewerbetreibenden beschäftigte Person aufgenommen wurde.
 
+Für den Gewerbetreibenden ist es ausreichend, wenn der Weiterbildungsnachweis durch eine im Hinblick auf eine ordnungsgemäße Wahrnehmung der erlaubnispflichtigen Tätigkeit angemessene Zahl von beim Gewerbetreibenden beschäftigten natürlichen Personen erbracht wird, denen die Aufsicht über die direkt bei der Verwaltung nach Absatz 1 Satz 1 Nummer 4 mitwirkenden Personen übertragen ist und die den Gewerbetreibenden vertreten dürfen.
+
 (3) Das Bundesministerium für Wirtschaft und Klimaschutz kann durch Rechtsverordnung mit Zustimmung des Bundesrates, soweit zum Schutz der Allgemeinheit und der Auftraggeber erforderlich, Vorschriften erlassen
 
-1. über den Umfang der Verpflichtungen des Gewerbetreibenden bei der Ausübung des Gewerbes, insbesondere die Pflicht, a)ausreichende Sicherheiten zu leisten oder eine zu diesem Zweck geeignete Versicherung abzuschließen, sofern der Gewerbetreibende Vermögenswerte des Auftraggebers erhält oder verwendet,b)die erhaltenen Vermögenswerte des Auftraggebers getrennt zu verwalten,c)nach der Ausführung des Auftrages dem Auftraggeber Rechnung zu legen,d)der zuständigen Behörde Anzeige beim Wechsel der mit der Leitung des Betriebes oder einer Zweigniederlassung beauftragten Personen zu erstatten und hierbei bestimmte Angaben zu machen,e)dem Auftraggeber die für die Beurteilung des Auftrages und des zu vermittelnden oder nachzuweisenden Vertrages jeweils notwendigen Informationen schriftlich oder mündlich zu geben,f)Bücher zu führen einschließlich der Aufzeichnung von Daten über einzelne Geschäftsvorgänge sowie über die Auftraggeber; ausreichende Sicherheiten zu leisten oder eine zu diesem Zweck geeignete Versicherung abzuschließen, sofern der Gewerbetreibende Vermögenswerte des Auftraggebers erhält oder verwendet, die erhaltenen Vermögenswerte des Auftraggebers getrennt zu verwalten, nach der Ausführung des Auftrages dem Auftraggeber Rechnung zu legen, der zuständigen Behörde Anzeige beim Wechsel der mit der Leitung des Betriebes oder einer Zweigniederlassung beauftragten Personen zu erstatten und hierbei bestimmte Angaben zu machen, dem Auftraggeber die für die Beurteilung des Auftrages und des zu vermittelnden oder nachzuweisenden Vertrages jeweils notwendigen Informationen schriftlich oder mündlich zu geben, Bücher zu führen einschließlich der Aufzeichnung von Daten über einzelne Geschäftsvorgänge sowie über die Auftraggeber;
+1. über den Umfang der Verpflichtungen des Gewerbetreibenden bei der Ausübung des Gewerbes, insbesondere die Pflicht,
+
+a) ausreichende Sicherheiten zu leisten oder eine zu diesem Zweck geeignete Versicherung abzuschließen, sofern der Gewerbetreibende Vermögenswerte des Auftraggebers erhält oder verwendet,
+
+b) die erhaltenen Vermögenswerte des Auftraggebers getrennt zu verwalten,
+
+c) nach der Ausführung des Auftrages dem Auftraggeber Rechnung zu legen,
+
+d) der zuständigen Behörde Anzeige beim Wechsel der mit der Leitung des Betriebes oder einer Zweigniederlassung beauftragten Personen zu erstatten und hierbei bestimmte Angaben zu machen,
+
+e) dem Auftraggeber die für die Beurteilung des Auftrages und des zu vermittelnden oder nachzuweisenden Vertrages jeweils notwendigen Informationen schriftlich oder mündlich zu geben,
+
+f) Bücher zu führen einschließlich der Aufzeichnung von Daten über einzelne Geschäftsvorgänge sowie über die Auftraggeber;
 
 2. zum Umfang an die nach Absatz 2 Nummer 3 erforderliche Haftpflichtversicherung und zu ihren inhaltlichen Anforderungen, insbesondere über die Höhe der Mindestversicherungssummen, die Bestimmung der zuständigen Behörde im Sinne des § 117 Absatz 2 des Versicherungsvertragsgesetzes, über den Nachweis über das Bestehen der Haftpflichtversicherung und Anzeigepflichten des Versicherungsunternehmens gegenüber den Behörden;
 
-3. über die Verpflichtung des Gewerbetreibenden und der beschäftigten Personen nach Absatz 2a zu einer regelmäßigen Weiterbildung, einschließlich a)der Befreiung von der Weiterbildungsverpflichtung,b)der gegenüber der zuständigen Behörde zu erbringenden Nachweise undc)der Informationspflichten gegenüber dem Auftraggeber über die berufliche Qualifikation und absolvierten Weiterbildungsmaßnahmen des Gewerbetreibenden und der unmittelbar bei der erlaubnispflichtigen Tätigkeit mitwirkenden beschäftigten Personen. der Befreiung von der Weiterbildungsverpflichtung, der gegenüber der zuständigen Behörde zu erbringenden Nachweise und der Informationspflichten gegenüber dem Auftraggeber über die berufliche Qualifikation und absolvierten Weiterbildungsmaßnahmen des Gewerbetreibenden und der unmittelbar bei der erlaubnispflichtigen Tätigkeit mitwirkenden beschäftigten Personen.
+3. über die Verpflichtung des Gewerbetreibenden und der beschäftigten Personen nach Absatz 2a zu einer regelmäßigen Weiterbildung, einschließlich
+
+a) der Befreiung von der Weiterbildungsverpflichtung,
+
+b) der gegenüber der zuständigen Behörde zu erbringenden Nachweise und
+
+c) der Informationspflichten gegenüber dem Auftraggeber über die berufliche Qualifikation und absolvierten Weiterbildungsmaßnahmen des Gewerbetreibenden und der unmittelbar bei der erlaubnispflichtigen Tätigkeit mitwirkenden beschäftigten Personen.
+
+In der Rechtsverordnung nach Satz 1 kann ferner die Befugnis des Gewerbetreibenden zur Entgegennahme und zur Verwendung von Vermögenswerten des Auftraggebers beschränkt werden, soweit dies zum Schutze des Auftraggebers erforderlich ist. Außerdem kann in der Rechtsverordnung der Gewerbetreibende verpflichtet werden, die Einhaltung der nach Satz 1 Nummer 1 und 3 und Satz 2 erlassenen Vorschriften auf seine Kosten regelmäßig sowie aus besonderem Anlaß prüfen zu lassen und den Prüfungsbericht der zuständigen Behörde vorzulegen, soweit es zur wirksamen Überwachung erforderlich ist; hierbei können die Einzelheiten der Prüfung, insbesondere deren Anlaß, Zeitpunkt und Häufigkeit, die Auswahl, Bestellung und Abberufung der Prüfer, deren Rechte, Pflichten und Verantwortlichkeit, der Inhalt des Prüfungsberichts, die Verpflichtungen des Gewerbetreibenden gegenüber dem Prüfer sowie das Verfahren bei Meinungsverschiedenheiten zwischen dem Prüfer und dem Gewerbetreibenden, geregelt werden.
 
 (4) (weggefallen)
 
@@ -876,11 +1331,7 @@ Die §§ 33c bis 33g finden keine Anwendung auf
 
 1a. Kapitalverwaltungsgesellschaften, für die eine Erlaubnis nach § 20 Absatz 1 des Kapitalanlagegesetzbuchs erteilt wurde,
 
-2. Gewerbetreibende, die lediglich zur Finanzierung der von ihnen abgeschlossenen Warenverkäufe oder zu erbringenden Dienstleistungen den Abschluß von Verträgen über Darlehen vermitteln oder die Gelegenheit zum Abschluß solcher Verträge nachweisen,
-
-3. Zweigstellen von Unternehmen mit Sitz in einem anderen Mitgliedstaat der Europäischen Union, die nach § 53b Abs. 7 des Kreditwesengesetzes Darlehen zwischen Kreditinstituten vermitteln dürfen, soweit sich ihre Tätigkeit nach Absatz 1 auf die Vermittlung von Darlehen zwischen Kreditinstituten beschränkt,
-
-4. Verträge, soweit Teilzeitnutzung von Wohngebäuden im Sinne des § 481 des Bürgerlichen Gesetzesbuchs gemäß Absatz 1 Satz 1 Nr. 1 nachgewiesen oder vermittelt wird.
+2. Verträge, soweit Teilzeitnutzung von Wohngebäuden im Sinne des § 481 des Bürgerlichen Gesetzesbuchs gemäß Absatz 1 Satz 1 Nr. 1 nachgewiesen oder vermittelt wird.
 
 > (+++ § 34c Abs. 1 Satz 1 Nr. 1, 3 und 4: Zur Nichtanwendung vgl. § 4 Abs. 1 Satz 1 +++)
 
@@ -892,6 +1343,18 @@ Die §§ 33c bis 33g finden keine Anwendung auf
 
 2. als Versicherungsmakler für den Auftraggeber die Vermittlung oder den Abschluss von Versicherungsverträgen übernimmt, ohne von einem Versicherungsunternehmen oder einem Versicherungsvertreter damit betraut zu sein.
 
+Als Versicherungsmakler gilt, wer gegenüber dem Versicherungsnehmer den Anschein erweckt, er erbringe seine Leistungen als Versicherungsmakler. Die Tätigkeit als Versicherungsvermittler umfasst auch
+
+1. das Mitwirken bei der Verwaltung und Erfüllung von Versicherungsverträgen, insbesondere im Schadensfall,
+
+2. wenn der Versicherungsnehmer einen Versicherungsvertrag unmittelbar oder mittelbar über die Website oder das andere Medium abschließen kann,
+
+a) die Bereitstellung von Informationen über einen oder mehrere Versicherungsverträge auf Grund von Kriterien, die ein Versicherungsnehmer über eine Website oder andere Medien wählt, sowie
+
+b) die Erstellung einer Rangliste von Versicherungsprodukten, einschließlich eines Preis- und Produktvergleichs oder eines Rabatts auf den Preis eines Versicherungsvertrags.
+
+In der Erlaubnis nach Satz 1 ist anzugeben, ob sie einem Versicherungsvertreter oder einem Versicherungsmakler erteilt wird. Einem Versicherungsvermittler ist es untersagt, Versicherungsnehmern, versicherten Personen oder Bezugsberechtigten aus einem Versicherungsvertrag Sondervergütungen zu gewähren oder zu versprechen. Die §§ 48b und 50a Absatz 1, 2 und 4 des Versicherungsaufsichtsgesetzes sind entsprechend anzuwenden. Die einem Versicherungsmakler erteilte Erlaubnis umfasst die Befugnis, Dritte, die nicht Verbraucher sind, bei der Vereinbarung, Änderung oder Prüfung von Versicherungsverträgen gegen gesondertes Entgelt rechtlich zu beraten; diese Befugnis zur Beratung erstreckt sich auch auf Beschäftigte von Unternehmen in den Fällen, in denen der Versicherungsmakler das Unternehmen berät.
+
 (2) Wer gewerbsmäßig über Versicherungen oder Rückversicherungen beraten will (Versicherungsberater), bedarf nach Maßgabe der folgenden Bestimmungen der Erlaubnis der zuständigen Industrie- und Handelskammer. Versicherungsberater ist, wer ohne von einem Versicherungsunternehmen einen wirtschaftlichen Vorteil zu erhalten oder in anderer Weise von ihm abhängig zu sein
 
 1. den Auftraggeber bei der Vereinbarung, Änderung oder Prüfung von Versicherungsverträgen oder bei der Wahrnehmung von Ansprüchen aus Versicherungsverträgen im Versicherungsfall auch rechtlich berät,
@@ -899,6 +1362,8 @@ Die §§ 33c bis 33g finden keine Anwendung auf
 2. den Auftraggeber gegenüber dem Versicherungsunternehmen außergerichtlich vertritt oder
 
 3. für den Auftraggeber die Vermittlung oder den Abschluss von Versicherungsverträgen übernimmt.
+
+Der Versicherungsberater darf sich seine Tätigkeit nur durch den Auftraggeber vergüten lassen. Zuwendungen eines Versicherungsunternehmens im Zusammenhang mit der Beratung, insbesondere auf Grund einer Vermittlung als Folge der Beratung, darf er nicht annehmen. Sind mehrere Versicherungen für den Versicherungsnehmer in gleicher Weise geeignet, hat der Versicherungsberater dem Versicherungsnehmer vorrangig die Versicherung anzubieten, die ohne das Angebot einer Zuwendung seitens des Versicherungsunternehmens erhältlich ist. Wenn der Versicherungsberater dem Versicherungsnehmer eine Versicherung vermittelt, deren Vertragsbestandteil auch Zuwendungen zugunsten desjenigen enthält, der die Versicherung vermittelt, hat er unverzüglich die Auskehrung der Zuwendungen durch das Versicherungsunternehmen an den Versicherungsnehmer nach § 48c Absatz 1 des Versicherungsaufsichtsgesetzes zu veranlassen.
 
 (3) Gewerbetreibende nach Absatz 1 Satz 1 dürfen kein Gewerbe nach Absatz 2 Satz 1 und Gewerbetreibende nach Absatz 2 Satz 1 dürfen kein Gewerbe nach Absatz 1 Satz 1 ausüben.
 
@@ -914,6 +1379,12 @@ Die §§ 33c bis 33g finden keine Anwendung auf
 
 4. der Antragsteller nicht durch eine vor der Industrie- und Handelskammer erfolgreich abgelegte Prüfung nachweist, dass er die für die Versicherungsvermittlung oder Versicherungsberatung notwendige Sachkunde über die versicherungsfachlichen, insbesondere hinsichtlich Bedarf, Angebotsformen und Leistungsumfang, und die rechtlichen Grundlagen sowie die Kundenberatung besitzt.
 
+Die erforderliche Zuverlässigkeit nach Satz 1 Nummer 1 besitzt in der Regel nicht, wer in den letzten fünf Jahren vor Stellung des Antrages wegen eines Verbrechens oder wegen Diebstahls, Unterschlagung, Erpressung, Betruges, Untreue, Geldwäsche, Urkundenfälschung, Hehlerei, Wuchers oder einer Insolvenzstraftat rechtskräftig verurteilt worden ist. Ungeordnete Vermögensverhältnisse im Sinne des Satzes 1 Nummer 2 liegen in der Regel vor, wenn über das Vermögen des Antragstellers das Insolvenzverfahren eröffnet worden oder er in das Schuldnerverzeichnis nach § 882b der Zivilprozessordnung eingetragen ist. Im Fall des Satzes 1 Nummer 4 ist es ausreichend, wenn der Nachweis für eine im Hinblick auf eine ordnungsgemäße Wahrnehmung der erlaubnispflichtigen Tätigkeit angemessene Zahl von beim Antragsteller beschäftigten natürlichen Personen erbracht wird, denen die Aufsicht über die unmittelbar mit der Vermittlung von oder der Beratung über Versicherungen befassten Personen übertragen ist und die den Antragsteller vertreten dürfen. Satz 4 ist nicht anzuwenden, wenn der Antragsteller eine natürliche Person ist und
+
+1. selbst Versicherungen vermittelt oder über Versicherungen berät oder
+
+2. für diese Tätigkeiten in der Leitung des Gewerbebetriebs verantwortlich ist.
+
 (6) Auf Antrag hat die zuständige Industrie- und Handelskammer einen Gewerbetreibenden, der die Versicherung als Ergänzung der im Rahmen seiner Haupttätigkeit gelieferten Waren oder Dienstleistungen vermittelt, von der Erlaubnispflicht nach Absatz 1 Satz 1 auszunehmen, wenn er nachweist, dass
 
 1. er seine Tätigkeit als Versicherungsvermittler unmittelbar im Auftrag eines oder mehrerer Versicherungsvermittler, die Inhaber einer Erlaubnis nach Absatz 1 Satz 1 sind, oder eines oder mehrerer Versicherungsunternehmen ausübt,
@@ -922,15 +1393,29 @@ Die §§ 33c bis 33g finden keine Anwendung auf
 
 3. er zuverlässig sowie angemessen qualifiziert ist und nicht in ungeordneten Vermögensverhältnissen lebt.
 
+Im Fall des Satzes 1 Nummer 3 ist als Nachweis eine Erklärung der in Satz 1 Nummer 1 bezeichneten Auftraggeber ausreichend, mit dem Inhalt, dass sie sich verpflichten, die Anforderungen entsprechend § 48 Absatz 2 des Versicherungsaufsichtsgesetzes zu beachten und die für die Vermittlung der jeweiligen Versicherung angemessene Qualifikation des Antragstellers sicherzustellen, und dass ihnen derzeit nichts Gegenteiliges bekannt ist. Absatz 4 Satz 1 ist entsprechend anzuwenden.
+
 (7) Abweichend von Absatz 1 bedarf ein Versicherungsvermittler keiner Erlaubnis, wenn er
 
 1. seine Tätigkeit als Versicherungsvermittler ausschließlich im Auftrag eines oder, wenn die Versicherungsprodukte nicht in Konkurrenz stehen, mehrerer Versicherungsunternehmen ausübt, die im Inland zum Geschäftsbetrieb befugt sind, und durch das oder die Versicherungsunternehmen für ihn die uneingeschränkte Haftung aus seiner Vermittlertätigkeit übernommen wird oder
 
 2. in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum niedergelassen ist und die Eintragung in ein Register nach Artikel 3 der Richtlinie (EU) 2016/97 des Europäischen Parlaments und des Rates vom 20. Januar 2016 über Versicherungsvertrieb (ABl. L 26 vom 2.2.2016, S. 19) nachweisen kann.
 
+Satz 1 Nummer 2 ist für Versicherungsberater entsprechend anzuwenden.
+
 (8) Keiner Erlaubnis bedarf ferner ein Gewerbetreibender,
 
-1. wenn er als Versicherungsvermittler in Nebentätigkeit a)nicht hauptberuflich Versicherungen vermittelt,b)diese Versicherungen eine Zusatzleistung zur Lieferung einer Ware oder zur Erbringung einer Dienstleistung darstellen undc)diese Versicherungen das Risiko eines Defekts, eines Verlusts oder einer Beschädigung der Ware oder der Nichtinanspruchnahme der Dienstleistung oder die Beschädigung, den Verlust von Gepäck oder andere Risiken im Zusammenhang mit einer bei dem Gewerbetreibenden gebuchten Reise abdecken und aa)die Prämie bei zeitanteiliger Berechnung auf Jahresbasis einen Betrag von 600 Euro nicht übersteigt oderbb)die Prämie je Person abweichend von Doppelbuchstabe aa einen Betrag von 200 Euro nicht übersteigt, wenn die Versicherung eine Zusatzleistung zu einer einleitend genannten Dienstleistung mit einer Dauer von höchstens drei Monaten darstellt; nicht hauptberuflich Versicherungen vermittelt, diese Versicherungen eine Zusatzleistung zur Lieferung einer Ware oder zur Erbringung einer Dienstleistung darstellen und diese Versicherungen das Risiko eines Defekts, eines Verlusts oder einer Beschädigung der Ware oder der Nichtinanspruchnahme der Dienstleistung oder die Beschädigung, den Verlust von Gepäck oder andere Risiken im Zusammenhang mit einer bei dem Gewerbetreibenden gebuchten Reise abdecken und aa)die Prämie bei zeitanteiliger Berechnung auf Jahresbasis einen Betrag von 600 Euro nicht übersteigt oderbb)die Prämie je Person abweichend von Doppelbuchstabe aa einen Betrag von 200 Euro nicht übersteigt, wenn die Versicherung eine Zusatzleistung zu einer einleitend genannten Dienstleistung mit einer Dauer von höchstens drei Monaten darstellt; die Prämie bei zeitanteiliger Berechnung auf Jahresbasis einen Betrag von 600 Euro nicht übersteigt oder die Prämie je Person abweichend von Doppelbuchstabe aa einen Betrag von 200 Euro nicht übersteigt, wenn die Versicherung eine Zusatzleistung zu einer einleitend genannten Dienstleistung mit einer Dauer von höchstens drei Monaten darstellt;
+1. wenn er als Versicherungsvermittler in Nebentätigkeit
+
+a) nicht hauptberuflich Versicherungen vermittelt,
+
+b) diese Versicherungen eine Zusatzleistung zur Lieferung einer Ware oder zur Erbringung einer Dienstleistung darstellen und
+
+c) diese Versicherungen das Risiko eines Defekts, eines Verlusts oder einer Beschädigung der Ware oder der Nichtinanspruchnahme der Dienstleistung oder die Beschädigung, den Verlust von Gepäck oder andere Risiken im Zusammenhang mit einer bei dem Gewerbetreibenden gebuchten Reise abdecken und
+
+aa) die Prämie bei zeitanteiliger Berechnung auf Jahresbasis einen Betrag von 600 Euro nicht übersteigt oder
+
+bb) die Prämie je Person abweichend von Doppelbuchstabe aa einen Betrag von 200 Euro nicht übersteigt, wenn die Versicherung eine Zusatzleistung zu einer einleitend genannten Dienstleistung mit einer Dauer von höchstens drei Monaten darstellt;
 
 2. wenn er als Bausparkasse oder als von einer Bausparkasse beauftragter Vermittler für Bausparer Versicherungen im Rahmen eines Kollektivvertrages vermittelt, die Bestandteile der Bausparverträge sind, und die ausschließlich dazu bestimmt sind, die Rückzahlungsforderungen der Bausparkasse aus gewährten Darlehen abzusichern oder
 
@@ -942,6 +1427,8 @@ Die §§ 33c bis 33g finden keine Anwendung auf
 
 2. in der Leitung des Gewerbebetriebs für diese Tätigkeiten verantwortlich ist.
 
+Die Beschäftigung einer unmittelbar bei der Vermittlung oder Beratung mitwirkenden Person kann dem Gewerbetreibenden untersagt werden, wenn Tatsachen die Annahme rechtfertigen, dass die Person die für ihre Tätigkeit erforderliche Sachkunde oder Zuverlässigkeit nicht besitzt.
+
 (10) Gewerbetreibende nach Absatz 1 Satz 2, Absatz 2 Satz 2, Absatz 6 Satz 1 und Absatz 7 Satz 1 Nummer 1 sind verpflichtet, sich und die Personen, die für die Vermittlung oder Beratung in leitender Position verantwortlich sind, unverzüglich nach Aufnahme ihrer Tätigkeit in das Register nach § 11a Absatz 1 Satz 1 nach Maßgabe einer Rechtsverordnung nach § 11a Absatz 5 eintragen zu lassen. Änderungen der im Register gespeicherten Angaben sind der Registerbehörde unverzüglich mitzuteilen. Im Falle des § 48 Absatz 4 des Versicherungsaufsichtsgesetzes wird mit der Mitteilung an die Registerbehörde zugleich die uneingeschränkte Haftung nach Absatz 7 Satz 1 Nummer 1 durch das Versicherungsunternehmen übernommen. Diese Haftung besteht nicht für Vermittlertätigkeiten, wenn die Angaben zu dem Gewerbetreibenden aus dem Register gelöscht sind wegen einer Mitteilung nach § 48 Absatz 5 des Versicherungsaufsichtsgesetzes.
 
 (11) Die zuständige Behörde kann jede in das Gewerbezentralregister nach § 149 Absatz 2 einzutragende, nicht mehr anfechtbare Entscheidung wegen Verstoßes gegen Bestimmungen dieses Gesetzes oder einer Rechtsverordnung nach § 34e öffentlich bekannt machen. Die Bekanntmachung erfolgt durch Eintragung in das Register nach § 11a Absatz 1. Die zuständige Behörde kann von einer Bekanntmachung nach Satz 1 absehen, diese verschieben oder eine Bekanntmachung auf anonymer Basis vornehmen, wenn eine Bekanntmachung personenbezogener Daten unverhältnismäßig wäre oder die Bekanntmachung nach Satz 1 die Stabilität der Finanzmärkte oder laufende Ermittlungen gefährden würde. Eine Bekanntmachung nach Satz 1 ist fünf Jahre nach ihrer Bekanntmachung zu löschen. Abweichend von Satz 4 sind personenbezogene Daten zu löschen, sobald ihre Bekanntmachung nicht mehr erforderlich ist.
@@ -950,13 +1437,29 @@ Die §§ 33c bis 33g finden keine Anwendung auf
 
 (12) Die Industrie- und Handelskammern richten Verfahren ein zur Annahme von Meldungen über mögliche oder tatsächliche Verstöße gegen die zur Umsetzung der Richtlinie (EU) 2016/97 ergangenen Vorschriften, bei denen es ihre Aufgabe ist, deren Einhaltung zu überwachen. Die Meldungen können auch anonym abgegeben werden. § 4 Absatz 2 sowie die §§ 5 bis 11, 24, 25 und 27 bis 31 des Hinweisgeberschutzgesetzes vom 31. Mai 2023 (BGBl. 2023 I Nr. 140) sind entsprechend anzuwenden. Die Schutzmaßnahmen für hinweisgebende Personen im Sinne des § 1 des Hinweisgeberschutzgesetzes richten sich nach dessen Abschnitten 3 und 4.
 
+(13) Die zuständige Industrie- und Handelskammer überwacht die Einhaltung der Verordnung (EU) 2022/2554 durch Gewerbetreibende nach den Absätzen 1, 2 und 6, die 250 oder mehr Personen beschäftigen und einen Jahresumsatz von mehr als 50 Millionen Euro oder eine Jahresbilanzsumme von mehr als 43 Millionen Euro aufweisen. Sie kann im Einzelfall Anordnungen treffen, die geeignet und erforderlich sind, um die Einhaltung der Vorgaben der Verordnung (EU) 2022/2554 sicherzustellen; § 29 ist auf Gewerbetreibende nach Satz 1 in Verbindung mit Absatz 6 entsprechend anzuwenden. Bei der Durchführung ihrer Aufgaben kann sich die zuständige Industrie- und Handelskammer anderer Personen und Einrichtungen bedienen. Die zuständige Industrie- und Handelskammer ist außerdem befugt, Gewerbetreibende im Sinne des Satzes 1 und Gewerbetreibende, bei denen Tatsachen die Annahme rechtfertigen, dass ein Gewerbe im Sinne des Satzes 1 ausgeübt wird, auf deren Kosten durch einen von ihr bestimmten geeigneten Prüfer überprüfen zu lassen. Der Prüfungsbericht muss einen Vermerk darüber enthalten, ob Verstöße des Gewerbetreibenden festgestellt worden sind. Verstöße sind in dem Vermerk aufzuzeigen. Der Prüfer hat den Vermerk mit Angabe von Ort und Datum zu unterzeichnen, wobei die elektronische Namenswiedergabe genügt. Geeignete Prüfer sind Personen, die auf Grund ihrer Vorbildung und Erfahrung in der Lage sind, eine ordnungsgemäße Prüfung in dem jeweiligen Gewerbebetrieb durchzuführen, sowie deren Zusammenschlüsse. Ungeeignet für eine Prüfung sind Personen, bei denen die Besorgnis der Befangenheit besteht. Soweit Gewerbetreibende nach Satz 1 über eine Erlaubnis nach § 32 Absatz 1 des Kreditwesengesetzes verfügen, ist für Aufgaben nach der Verordnung (EU) 2022/2554 ausschließlich die Bundesanstalt für Finanzdienstleistungsaufsicht zuständig.
+
 ### § 34e — Verordnungsermächtigung
 
 (1) Das Bundesministerium für Wirtschaft und Klimaschutz kann im Einvernehmen mit dem Bundesministerium der Justiz, dem Bundesministerium für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz und dem Bundesministerium der Finanzen durch Rechtsverordnung, die der Zustimmung des Bundesrates bedarf, zur Umsetzung der Richtlinie (EU) 2016/97, zur Umsetzung der Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. L 255 vom 30.9.2005, S. 22; L 271 vom 16.10.2007, S. 18), die zuletzt durch die Verordnung (EG) Nr. 1430/2007 (ABl. L 320 vom 6.12.2007, S. 3) geändert worden ist, zur Umsetzung der Verordnung (EU) Nr. 1286/2014 des Europäischen Parlaments und des Rates vom 26. November 2014 über Basisinformationsblätter für verpackte Anlageprodukte für Kleinanleger und Versicherungsanlageprodukte (PRIIP) (ABl. L 352 vom 9.12.2014, S. 1; L 358 vom 13.12.2014, S. 50) oder zum Schutz der Allgemeinheit und der Versicherungsnehmer Vorschriften erlassen über
 
 1. das Erlaubnisverfahren einschließlich der vom Antragsteller mitzuteilenden Angaben,
 
-2. den Umfang der Verpflichtungen des Gewerbetreibenden bei der Ausübung des Gewerbes, insbesondere über a)die Informationspflichten gegenüber dem Versicherungsnehmer,b)die Verpflichtung, ausreichende Sicherheiten zu leisten oder eine zu diesem Zweck geeignete Versicherung abzuschließen, sofern der Versicherungsvermittler Vermögenswerte des Versicherungsnehmers oder für diesen bestimmte Vermögenswerte erhält oder verwendet,c)die Verpflichtung des Gewerbetreibenden und der beschäftigten Personen nach § 34d Absatz 9 Satz 2 zu einer regelmäßigen Weiterbildung, die Inhalte der Weiterbildung sowie die Überwachung der Weiterbildungsverpflichtung,d)allgemeine Anforderungen an die Geschäftsorganisation,e)die Verpflichtung, Bücher zu führen und die notwendigen Daten über einzelne Geschäftsvorgänge sowie über die Versicherungsnehmer aufzuzeichnen,f)die Verpflichtung, Beschwerden zu behandeln und an einem Verfahren zur unparteiischen und unabhängigen außergerichtlichen Beilegung von Streitigkeiten teilzunehmen,g)die Verpflichtung, Interessenkonflikte zu vermeiden und gegebenenfalls offenzulegen, die Informationspflichten gegenüber dem Versicherungsnehmer, die Verpflichtung, ausreichende Sicherheiten zu leisten oder eine zu diesem Zweck geeignete Versicherung abzuschließen, sofern der Versicherungsvermittler Vermögenswerte des Versicherungsnehmers oder für diesen bestimmte Vermögenswerte erhält oder verwendet, die Verpflichtung des Gewerbetreibenden und der beschäftigten Personen nach § 34d Absatz 9 Satz 2 zu einer regelmäßigen Weiterbildung, die Inhalte der Weiterbildung sowie die Überwachung der Weiterbildungsverpflichtung, allgemeine Anforderungen an die Geschäftsorganisation, die Verpflichtung, Bücher zu führen und die notwendigen Daten über einzelne Geschäftsvorgänge sowie über die Versicherungsnehmer aufzuzeichnen, die Verpflichtung, Beschwerden zu behandeln und an einem Verfahren zur unparteiischen und unabhängigen außergerichtlichen Beilegung von Streitigkeiten teilzunehmen, die Verpflichtung, Interessenkonflikte zu vermeiden und gegebenenfalls offenzulegen,
+2. den Umfang der Verpflichtungen des Gewerbetreibenden bei der Ausübung des Gewerbes, insbesondere über
+
+a) die Informationspflichten gegenüber dem Versicherungsnehmer,
+
+b) die Verpflichtung, ausreichende Sicherheiten zu leisten oder eine zu diesem Zweck geeignete Versicherung abzuschließen, sofern der Versicherungsvermittler Vermögenswerte des Versicherungsnehmers oder für diesen bestimmte Vermögenswerte erhält oder verwendet,
+
+c) die Verpflichtung des Gewerbetreibenden und der beschäftigten Personen nach § 34d Absatz 9 Satz 2 zu einer regelmäßigen Weiterbildung, die Inhalte der Weiterbildung sowie die Überwachung der Weiterbildungsverpflichtung,
+
+d) allgemeine Anforderungen an die Geschäftsorganisation,
+
+e) die Verpflichtung, Bücher zu führen und die notwendigen Daten über einzelne Geschäftsvorgänge sowie über die Versicherungsnehmer aufzuzeichnen,
+
+f) die Verpflichtung, Beschwerden zu behandeln und an einem Verfahren zur unparteiischen und unabhängigen außergerichtlichen Beilegung von Streitigkeiten teilzunehmen,
+
+g) die Verpflichtung, Interessenkonflikte zu vermeiden und gegebenenfalls offenzulegen,
 
 3. die wirtschaftliche Unabhängigkeit des Versicherungsberaters,
 
@@ -967,6 +1470,8 @@ Die §§ 33c bis 33g finden keine Anwendung auf
 6. die Anforderungen und Verfahren, die zur Durchführung der Richtlinie 2005/36/EG anzuwenden sind auf Inhaber von Berufsqualifikationen, die in einem Mitgliedstaat der Europäischen Union oder in einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum erworben wurden, und die im Inland vorübergehend oder dauerhaft als Versicherungsvermittler oder Versicherungsberater tätig werden wollen und die nicht die Voraussetzungen des § 34d Absatz 7 Satz 1 Nummer 2 erfüllen,
 
 7. Sanktionen und Maßnahmen nach Artikel 24 Absatz 2 der Verordnung (EU) Nr. 1286/2014, einschließlich des Verfahrens, soweit es sich nicht um Straftaten oder Ordnungswidrigkeiten handelt.
+
+Die Rechtsverordnung nach Satz 1 ist dem Bundestag zuzuleiten. Die Zuleitung erfolgt vor der Zuleitung an den Bundesrat. Die Rechtsverordnung kann durch Beschluss des Bundestages geändert oder abgelehnt werden. Der Beschluss des Bundestages wird der Bundesregierung zugeleitet. Hat sich der Bundestag nach Ablauf von drei Sitzungswochen seit Eingang der Rechtsverordnung nicht mit ihr befasst, so wird die unveränderte Rechtsverordnung dem Bundesrat zugeleitet.
 
 (2) In der Rechtsverordnung nach Absatz 1 Satz 1 kann die Befugnis des Versicherungsvermittlers zur Entgegennahme und zur Verwendung von Vermögenswerten des Versicherungsnehmers oder für diesen bestimmten Vermögenswerten beschränkt werden, soweit dies zum Schutz des Versicherungsnehmers erforderlich ist. In der Rechtsverordnung nach Absatz 1 Satz 1 kann ferner bestimmt werden, dass über die Erfüllung der Verpflichtungen im Sinne des Absatzes 1 Satz 1 Nummer 2 Buchstabe b Aufzeichnungen zu führen sind und die Einhaltung der Verpflichtungen im Sinne des Absatzes 1 Satz 1 Nummer 2 Buchstabe b auf Kosten des Versicherungsvermittlers regelmäßig oder aus besonderem Anlass zu überprüfen und der zuständigen Behörde der Prüfungsbericht vorzulegen ist, soweit es zur wirksamen Überwachung erforderlich ist; hierbei können die Einzelheiten der Prüfung, insbesondere deren Anlass, Zeitpunkt und Häufigkeit, die Auswahl, Bestellung und Abberufung der Prüfer, deren Rechte, Pflichten und Verantwortlichkeit, der Inhalt des Prüfberichts, die Verpflichtungen des Versicherungsvermittlers gegenüber dem Prüfer sowie das Verfahren bei Meinungsverschiedenheiten zwischen dem Prüfer und dem Versicherungsvermittler, geregelt werden.
 
@@ -981,6 +1486,8 @@ Die §§ 33c bis 33g finden keine Anwendung auf
 2. Anteilen oder Aktien an inländischen geschlossenen Investmentvermögen, geschlossenen EU-Investmentvermögen oder ausländischen geschlossenen Investmentvermögen, die nach dem Kapitalanlagegesetzbuch vertrieben werden dürfen,
 
 3. Vermögensanlagen im Sinne des § 1 Absatz 2 des Vermögensanlagengesetzes
+
+Anlagevermittlung im Sinne des § 1 Absatz 1a Nummer 1 des Kreditwesengesetzes oder des § 2 Absatz 2 Nummer 3 des Wertpapierinstitutsgesetzes oder Anlageberatung im Sinne des § 1 Absatz 1a Nummer 1a des Kreditwesengesetzes oder des § 2 Absatz 2 Nummer 4 des Wertpapierinstitutsgesetzes erbringen will (Finanzanlagenvermittler), bedarf der Erlaubnis der zuständigen Behörde. Die Erlaubnis kann inhaltlich beschränkt oder mit Auflagen verbunden werden, soweit dies zum Schutz der Allgemeinheit oder der Anleger erforderlich ist; unter denselben Voraussetzungen sind auch die nachträgliche Aufnahme, Änderung und Ergänzung von Auflagen zulässig. Die Erlaubnis nach Satz 1 kann auf die Anlageberatung zu und die Vermittlung von Verträgen über den Erwerb von einzelnen Kategorien von Finanzanlagen nach Nummer 1, 2 oder 3 beschränkt werden.
 
 (2) Die Erlaubnis ist zu versagen, wenn
 
@@ -1028,6 +1535,8 @@ Die §§ 33c bis 33g finden keine Anwendung auf
 
 7. die Pflicht, sich die erforderlichen Informationen über die jeweilige Finanzanlage einschließlich des für diese bestimmten Zielmarktes im Sinne des § 63 Absatz 4 in Verbindung mit § 80 Absatz 12 des Wertpapierhandelsgesetzes zu beschaffen und diese bei der Anlageberatung und Anlagevermittlung zu berücksichtigen.
 
+Hinsichtlich der Informations-, Beratungs- und Dokumentationspflichten ist hierbei ein dem Abschnitt 11 des Wertpapierhandelsgesetzes vergleichbares Anlegerschutzniveau herzustellen.
+
 (2) Die Rechtsverordnung kann auch Vorschriften enthalten
 
 1. zur Pflicht, Bücher zu führen und die notwendigen Daten über einzelne Geschäftsvorgänge sowie über die Anleger aufzuzeichnen,
@@ -1043,6 +1552,8 @@ Die §§ 33c bis 33g finden keine Anwendung auf
 6. zu der Anforderung nach § 34h Absatz 2 Satz 2, der Empfehlung eine hinreichende Anzahl von auf dem Markt angebotenen Finanzanlagen zu Grunde zu legen,
 
 7. zur Pflicht, die Einhaltung der in § 2a Absatz 3 des Vermögensanlagengesetzes genannten Betragsgrenzen zu prüfen.
+
+Außerdem kann der Gewerbetreibende in der Verordnung verpflichtet werden, die Einhaltung der nach Absatz 1 Satz 2 und Absatz 2 Satz 1 Nummer 1, 2 und 4 erlassenen Vorschriften auf seine Kosten regelmäßig sowie aus besonderem Anlass prüfen zu lassen und den Prüfungsbericht der zuständigen Behörde vorzulegen, soweit dies zur wirksamen Überwachung erforderlich ist. Hierbei können die Einzelheiten der Prüfung, insbesondere deren Anlass, Zeitpunkt und Häufigkeit, die Auswahl, Bestellung und Abberufung der Prüfer, deren Rechte, Pflichten und Verantwortlichkeit, der Inhalt des Prüfungsberichts, die Verpflichtungen der Gewerbetreibenden gegenüber dem Prüfer sowie das Verfahren bei Meinungsverschiedenheiten zwischen dem Prüfer und dem Gewerbetreibenden geregelt werden.
 
 ### § 34h — Honorar-Finanzanlagenberater
 
@@ -1078,6 +1589,8 @@ Die §§ 33c bis 33g finden keine Anwendung auf
 
 2. dürfen vom Darlehensgeber keine Zuwendungen annehmen und von ihm in keiner Weise abhängig sein.
 
+Honorar-Immobiliardarlehensberater dürfen keine Tätigkeit als Immobiliardarlehensvermittler und Immobiliardarlehensvermittler dürfen keine Tätigkeit als Honorar-Immobiliardarlehensberater ausüben.
+
 (6) Gewerbetreibende nach Absatz 1 dürfen Personen, die bei der Vermittlung oder Beratung mitwirken oder in leitender Position für diese Tätigkeit verantwortlich sind, nur beschäftigen, wenn sie sicherstellen, dass diese Personen über einen Sachkundenachweis nach Absatz 2 Nummer 4 verfügen und wenn sie überprüft haben, dass diese Personen zuverlässig sind. Die Beschäftigung einer bei der Vermittlung oder Beratung mitwirkenden Person kann dem Gewerbetreibenden untersagt werden, wenn Tatsachen die Annahme rechtfertigen, dass die Person die für ihre Tätigkeit erforderliche Sachkunde oder Zuverlässigkeit nicht besitzt. Die Sätze 1 und 2 sind auf Gewerbetreibende nach Absatz 4, die ihre Tätigkeit im Inland über eine Zweigniederlassung ausüben, entsprechend anzuwenden.
 
 (7) Bei Gewerbetreibenden nach Absatz 1 darf die Struktur der Vergütung der in dem Gewerbebetrieb beschäftigten Personen deren Fähigkeit nicht beeinträchtigen, im besten Interesse des Darlehensnehmers zu handeln; insbesondere darf die Vergütungsstruktur nicht an Absatzziele gekoppelt sein.
@@ -1098,7 +1611,19 @@ Die §§ 33c bis 33g finden keine Anwendung auf
 
 (1) Das Bundesministerium für Wirtschaft und Klimaschutz kann durch Rechtsverordnung mit Zustimmung des Bundesrates zur Umsetzung der Richtlinie 2014/17/EU, zur Umsetzung der Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. L 255 vom 30.9.2005, S. 22), die zuletzt durch die Richtlinie 2013/55/EU (ABl. L 354 vom 28.12.2013, S. 132) geändert worden ist, oder zum Schutz der Allgemeinheit und der Darlehensnehmer Vorschriften erlassen über
 
-1. den Umfang der Verpflichtungen des Immobiliardarlehensvermittlers bei der Ausübung des Gewerbes, insbesondere über a)die Pflicht, die erhaltenen Vermögenswerte des Darlehensnehmers getrennt zu verwalten,b)die Pflicht, nach der Ausführung des Auftrags dem Darlehensnehmer Rechnung zu legen,c)die Pflicht, der zuständigen Behörde Anzeige beim Wechsel der mit der Leitung des Betriebes oder einer Zweigniederlassung beauftragten Personen zu erstatten und hierbei bestimmte Angaben zu machen,d)die Verhaltens- und Informationspflichten gegenüber dem Darlehensnehmer, einschließlich der Pflicht, Provisionen und andere Zuwendungen offenzulegen,e)die Pflicht, Bücher zu führen und die notwendigen Daten über einzelne Geschäftsvorgänge sowie über die Darlehensnehmer aufzuzeichnen,f)die Pflicht, Beschwerden zu behandeln, die Pflicht, die erhaltenen Vermögenswerte des Darlehensnehmers getrennt zu verwalten, die Pflicht, nach der Ausführung des Auftrags dem Darlehensnehmer Rechnung zu legen, die Pflicht, der zuständigen Behörde Anzeige beim Wechsel der mit der Leitung des Betriebes oder einer Zweigniederlassung beauftragten Personen zu erstatten und hierbei bestimmte Angaben zu machen, die Verhaltens- und Informationspflichten gegenüber dem Darlehensnehmer, einschließlich der Pflicht, Provisionen und andere Zuwendungen offenzulegen, die Pflicht, Bücher zu führen und die notwendigen Daten über einzelne Geschäftsvorgänge sowie über die Darlehensnehmer aufzuzeichnen, die Pflicht, Beschwerden zu behandeln,
+1. den Umfang der Verpflichtungen des Immobiliardarlehensvermittlers bei der Ausübung des Gewerbes, insbesondere über
+
+a) die Pflicht, die erhaltenen Vermögenswerte des Darlehensnehmers getrennt zu verwalten,
+
+b) die Pflicht, nach der Ausführung des Auftrags dem Darlehensnehmer Rechnung zu legen,
+
+c) die Pflicht, der zuständigen Behörde Anzeige beim Wechsel der mit der Leitung des Betriebes oder einer Zweigniederlassung beauftragten Personen zu erstatten und hierbei bestimmte Angaben zu machen,
+
+d) die Verhaltens- und Informationspflichten gegenüber dem Darlehensnehmer, einschließlich der Pflicht, Provisionen und andere Zuwendungen offenzulegen,
+
+e) die Pflicht, Bücher zu führen und die notwendigen Daten über einzelne Geschäftsvorgänge sowie über die Darlehensnehmer aufzuzeichnen,
+
+f) die Pflicht, Beschwerden zu behandeln,
 
 2. die Inhalte und das Verfahren für eine Sachkundeprüfung nach § 34i Absatz 2 Nummer 4, über die Ausnahmen von der Erforderlichkeit der Sachkundeprüfung, über die Gleichstellung anderer Berufsqualifikationen mit dem Nachweis der Sachkunde, über die örtliche Zuständigkeit der Industrie- und Handelskammern sowie über die Berufung eines Aufgabenauswahlausschusses,
 
@@ -1106,9 +1631,93 @@ Die §§ 33c bis 33g finden keine Anwendung auf
 
 4. die Anforderungen und Verfahren, die zur Durchführung der Richtlinie 2005/36/EG Anwendung finden sollen auf Inhaber von Berufsqualifikationen, die in einem anderen Mitgliedstaat der Europäischen Union oder in einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum erworben worden sind und deren Inhaber im Inland vorübergehend oder dauerhaft als Immobiliardarlehensvermittler tätig werden wollen und nicht die Voraussetzungen des § 34i Absatz 4 erfüllen,
 
-5. die Anforderungen und Verfahren für die grenzüberschreitende Verwaltungszusammenarbeit mit den zuständigen Behörden eines anderen Mitgliedstaates der Europäischen Union, mit den zuständigen Behörden eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum sowie der Europäischen Bankenaufsichtsbehörde im Sinne von Artikel 32 Absatz 3, Artikel 34 Absatz 2 bis 5, Artikel 36 und 37 der Richtlinie 2014/17/EU, insbesondere über a)Einzelheiten des in § 11a Absatz 4 festgelegten Verfahrens,b)Einzelheiten der Zusammenarbeit und des Informationsaustauschs mit den zuständigen Behörden eines anderen Mitgliedstaates der Europäischen Union, mit den zuständigen Behörden eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum sowie mit der Europäischen Bankenaufsichtsbehörde, einschließlich Einzelheiten der Befugnis der zuständigen Behörden des Herkunftsmitgliedstaates eines Gewerbetreibenden nach § 34i Absatz 4, in den Geschäftsräumen der Zweigniederlassung in Begleitung der für die Ausführung dieses Gesetzes zuständigen Behörden Prüfungen des Betriebs vorzunehmen, soweit es zum Zwecke der Überwachung erforderlich ist. Einzelheiten des in § 11a Absatz 4 festgelegten Verfahrens, Einzelheiten der Zusammenarbeit und des Informationsaustauschs mit den zuständigen Behörden eines anderen Mitgliedstaates der Europäischen Union, mit den zuständigen Behörden eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum sowie mit der Europäischen Bankenaufsichtsbehörde, einschließlich Einzelheiten der Befugnis der zuständigen Behörden des Herkunftsmitgliedstaates eines Gewerbetreibenden nach § 34i Absatz 4, in den Geschäftsräumen der Zweigniederlassung in Begleitung der für die Ausführung dieses Gesetzes zuständigen Behörden Prüfungen des Betriebs vorzunehmen, soweit es zum Zwecke der Überwachung erforderlich ist.
+5. die Anforderungen und Verfahren für die grenzüberschreitende Verwaltungszusammenarbeit mit den zuständigen Behörden eines anderen Mitgliedstaates der Europäischen Union, mit den zuständigen Behörden eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum sowie der Europäischen Bankenaufsichtsbehörde im Sinne von Artikel 32 Absatz 3, Artikel 34 Absatz 2 bis 5, Artikel 36 und 37 der Richtlinie 2014/17/EU, insbesondere über
+
+a) Einzelheiten des in § 11a Absatz 4 festgelegten Verfahrens,
+
+b) Einzelheiten der Zusammenarbeit und des Informationsaustauschs mit den zuständigen Behörden eines anderen Mitgliedstaates der Europäischen Union, mit den zuständigen Behörden eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum sowie mit der Europäischen Bankenaufsichtsbehörde, einschließlich Einzelheiten der Befugnis der zuständigen Behörden des Herkunftsmitgliedstaates eines Gewerbetreibenden nach § 34i Absatz 4, in den Geschäftsräumen der Zweigniederlassung in Begleitung der für die Ausführung dieses Gesetzes zuständigen Behörden Prüfungen des Betriebs vorzunehmen, soweit es zum Zwecke der Überwachung erforderlich ist.
 
 (2) Gewerbetreibende nach § 34i Absatz 1 und 5 können in der Verordnung verpflichtet werden, die Einhaltung der nach Absatz 1 Nummer 1 erlassenen Vorschriften auf eigene Kosten aus besonderem Anlass prüfen zu lassen und den Prüfungsbericht der zuständigen Behörde vorzulegen, soweit dies zur wirksamen Überwachung erforderlich ist. Hierbei können die Einzelheiten der Prüfung, insbesondere deren Anlass, Zeitpunkt und Häufigkeit, die Auswahl, Bestellung und Abberufung der Prüfer, deren Rechte, Pflichten und Verantwortlichkeit, der Inhalt des Prüfungsberichts, die Verpflichtungen der Gewerbetreibenden gegenüber dem Prüfer sowie das Verfahren bei Meinungsverschiedenheiten zwischen dem Prüfer und dem Gewerbetreibenden geregelt werden.
+
+### § 34k — Darlehensvermittler
+
+(1) Wer gewerbsmäßig gegen eine Vergütung, die aus einer Geldzahlung oder einem sonstigen vereinbarten wirtschaftlichen Vorteil bestehen kann, den Abschluss von Allgemein-Verbraucherdarlehensverträgen nach § 491 Absatz 2 des Bürgerlichen Gesetzbuchs oder von Finanzierungshilfen nach § 506 Absatz 1 des Bürgerlichen Gesetzbuchs, mit Ausnahme von Verträgen im Sinne des § 34i Absatz 1 Satz 1, vermitteln oder die Gelegenheit zum Abschluss solcher Verträge nachweisen oder Dritte zu solchen Verträgen beraten oder in anderer Weise beim Abschluss eines solchen Vertrages behilflich sein will (Darlehensvermittler), bedarf nach Maßgabe der folgenden Bestimmungen der Erlaubnis der zuständigen Behörde.
+
+(2) Die Erlaubnis nach Absatz 1 kann inhaltlich beschränkt und mit Nebenbestimmungen verbunden werden, soweit dies zum Schutz der Allgemeinheit oder der Darlehensnehmer erforderlich ist; unter denselben Voraussetzungen sind auch die nachträgliche Aufnahme, Änderung und Ergänzung von Nebenbestimmungen zulässig.
+
+(3) Die Erlaubnis nach Absatz 1 ist zu versagen, wenn
+
+1. Tatsachen die Annahme rechtfertigen, dass der Antragsteller oder eine der mit der Leitung des Betriebs oder einer Zweigniederlassung beauftragten Personen die für den Gewerbebetrieb erforderliche Zuverlässigkeit nicht besitzt; die erforderliche Zuverlässigkeit besitzt in der Regel nicht, wer in den letzten fünf Jahren vor Stellung des Antrages wegen eines Verbrechens oder wegen Diebstahls, Unterschlagung, Erpressung, Betruges, Untreue, Geldwäsche, Urkundenfälschung, Hehlerei, Wuchers oder einer Insolvenzstraftat rechtskräftig verurteilt worden ist,
+
+2. der Antragsteller in ungeordneten Vermögensverhältnissen lebt, was in der Regel der Fall ist, wenn über das Vermögen des Antragstellers das Insolvenzverfahren eröffnet worden oder er in das Schuldnerverzeichnis nach § 882b der Zivilprozessordnung eingetragen ist, oder
+
+3. der Antragsteller nicht durch eine vor der Industrie- und Handelskammer erfolgreich abgelegte Prüfung nachweist, dass er die für die Vermittlung von oder Beratung zu Allgemein-Verbraucherdarlehensverträgen und Finanzierungshilfen im Sinne des Absatzes 1 notwendige Sachkunde über die fachlichen und rechtlichen Grundlagen sowie über die Kundenberatung besitzt.
+
+In Bezug auf den Sachkundenachweis gemäß Satz 1 Nummer 3 ist es ausreichend, wenn der Nachweis für eine im Hinblick auf eine ordnungsgemäße Wahrnehmung der erlaubnispflichtigen Tätigkeit angemessene Zahl von beim Antragsteller beschäftigten natürlichen Personen erbracht wird, denen die Aufsicht über die unmittelbar mit Tätigkeiten nach Absatz 1 befassten Personen übertragen ist und die den Antragsteller vertreten dürfen. Satz 2 ist nicht anzuwenden, wenn der Antragsteller eine natürliche Person ist und
+
+1. selbst Tätigkeiten nach Absatz 1 ausübt oder
+
+2. für diese Tätigkeiten in der Leitung des Gewerbebetriebs verantwortlich ist.
+
+(4) Einer Erlaubnis nach Absatz 1 bedürfen nicht:
+
+1. Kreditinstitute, für die eine Erlaubnis nach § 32 Absatz 1 des Kreditwesengesetzes erteilt wurde, Wertpapierinstitute, für die eine Erlaubnis nach § 15 Absatz 1 des Wertpapierinstitutsgesetzes erteilt wurde oder für die eine Erlaubnis nach § 86 Absatz 1 des Wertpapierinstitutsgesetzes als erteilt gilt, Zweigstellen von Unternehmen im Sinne des § 53b Absatz 1 Satz 1 des Kreditwesengesetzes sowie Zweigniederlassungen und vertraglich gebundene Vermittler von Wertpapierinstituten im Sinne des § 73 Absatz 1 Satz 1 des Wertpapierinstitutsgesetzes,
+
+2. Kapitalverwaltungsgesellschaften, für die eine Erlaubnis nach § 20 Absatz 1 des Kapitalanlagegesetzbuchs erteilt wurde,
+
+3. Gewerbetreibende, die als Kleinstunternehmen oder kleine oder mittlere Unternehmen im Sinne der Empfehlung 2003/361/EG gelten und die lediglich zur Finanzierung der von ihnen abgeschlossenen Warenverkäufe oder zu erbringenden Dienstleistungen eine Tätigkeit nach Absatz 1 ausüben.
+
+(5) Gewerbetreibende nach Absatz 1, die eine unabhängige Beratung anbieten oder als unabhängige Berater auftreten (Honorar-Darlehensberater),
+
+1. müssen für ihre Empfehlung für oder gegen einen Allgemein-Verbraucherdarlehensvertrag oder eine Finanzierungshilfe im Sinne des Absatzes 1 eine ausreichende Zahl von auf dem Markt verfügbaren Verträgen einbeziehen und
+
+2. dürfen vom Darlehensgeber für ihre Beratungsleistung keine Zuwendungen annehmen und von ihm in keiner Weise abhängig sein.
+
+Honorar-Darlehensberater dürfen keine Tätigkeit als Darlehensvermittler und Darlehensvermittler dürfen keine Tätigkeit als Darlehensberater ausüben.
+
+(6) Gewerbetreibende, die eine Erlaubnis nach Absatz 1 besitzen, dürfen unmittelbar bei der Vermittlung oder Beratung mitwirkende Personen nur beschäftigen, wenn sie sicherstellen, dass diese Personen in ihrem Geschäftsbereich über angemessene Kenntnisse und Fähigkeiten in Bezug auf die Gestaltung, das Angebot und den Abschluss von Allgemein-Verbraucherdarlehensverträgen und Finanzierungshilfen, die Vermittlungs- und Beratungstätigkeit und die Verbraucherrechte verfügen. Gewerbetreibende, die eine Erlaubnis nach Absatz 1 besitzen, und die unmittelbar bei der Vermittlung und Beratung mitwirkenden Beschäftigten sind verpflichtet, sich nach Maßgabe einer Rechtsverordnung nach § 34l Absatz 1 Nummer 4 weiterzubilden. Hinsichtlich der Weiterbildungspflicht des Gewerbetreibenden nach Satz 2 ist es für den Gewerbetreibenden ausreichend, wenn die Weiterbildung durch eine im Hinblick auf die ordnungsgemäße Wahrnehmung der erlaubnispflichtigen Tätigkeit nach Absatz 1 angemessene Zahl von bei dem Gewerbetreibenden beschäftigten natürlichen Personen erbracht wird, denen die Aufsicht über die direkt bei der erlaubnispflichtigen Tätigkeit nach Absatz 1 mitwirkenden Personen übertragen ist und die den Gewerbetreibenden vertreten dürfen. Satz 3 ist nicht anzuwenden, wenn der Gewerbetreibende eine natürliche Person ist und
+
+1. selbst Tätigkeiten nach Absatz 1 ausübt oder
+
+2. in der Leitung des Gewerbebetriebs für diese Tätigkeiten verantwortlich ist.
+
+Sofern der Nachweis der Sachkunde nach Absatz 3 Satz 2 delegiert wurde, gilt die Weiterbildungspflicht nach Satz 3 als auf dieselben natürlichen Personen delegiert. Die Beschäftigung einer bei der Vermittlung oder Beratung mitwirkenden Person kann dem Gewerbetreibenden untersagt werden, wenn Tatsachen die Annahme rechtfertigen, dass die Person die für ihre Tätigkeit erforderlichen Kenntnisse und Fähigkeiten nicht besitzt.
+
+(7) Bei Gewerbetreibenden nach Absatz 1 darf die Struktur der Vergütung der in dem Gewerbebetrieb beschäftigten Personen nicht deren Fähigkeit beeinträchtigen, im besten Interesse des Darlehensnehmers zu handeln; insbesondere darf die Vergütungsstruktur nicht an Absatzziele gekoppelt sein.
+
+(8) Gewerbetreibende, die eine Erlaubnis nach Absatz 1 besitzen, sind verpflichtet,
+
+1. sich und die Personen, die für die Vermittlung und Beratung in der leitenden Position verantwortlich sind, unverzüglich nach Aufnahme ihrer Tätigkeit in das Register nach § 11a Absatz 1 Satz 1 eintragen zu lassen,
+
+2. Änderungen gegenüber den im Register gespeicherten Daten der Registerbehörde unverzüglich mitzuteilen.
+
+### § 34l — Verordnungsermächtigung
+
+(1) Das Bundesministerium für Wirtschaft und Energie kann zur Umsetzung der Richtlinie (EU) 2023/2225 in der Fassung vom 18. Oktober 2023, zur Umsetzung der Richtlinie 2005/36/EG in der Fassung vom 4. März 2024 oder zum Schutz der Allgemeinheit und der Darlehensnehmer durch Rechtsverordnung mit Zustimmung des Bundesrates Vorschriften erlassen über
+
+1. das Erlaubnisverfahren nach § 34k Absatz 1, einschließlich der vom Antragsteller mitzuteilenden Angaben,
+
+2. den Umfang der Verpflichtungen des Gewerbetreibenden bei der Ausübung des Gewerbes nach § 34k Absatz 1, insbesondere über
+
+a) die Pflicht, die erhaltenen Vermögenswerte des Darlehensnehmers getrennt zu verwalten,
+
+b) die Pflicht, nach der Ausführung des Auftrags dem Darlehensnehmer Rechnung zu legen,
+
+c) die Verhaltens- und Informationspflichten gegenüber dem Darlehensnehmer, einschließlich der Pflicht, Provisionen und andere Zuwendungen offenzulegen,
+
+d) die Pflicht, Bücher zu führen und die notwendigen Daten über einzelne Geschäftsvorgänge sowie über die Darlehensnehmer aufzuzeichnen,
+
+e) die Pflicht, Beschwerden zu behandeln,
+
+3. die Inhalte und das Verfahren für eine Sachkundeprüfung nach § 34k Absatz 3 Satz 1 Nummer 3, über die Ausnahmen von der Erforderlichkeit der Sachkundeprüfung, über die Gleichstellung anderer Berufsqualifikationen mit dem Sachkundenachweis, über die örtliche Zuständigkeit der Industrie- und Handelskammern sowie über die Berufung eines Aufgabenauswahlausschusses,
+
+4. die Verpflichtung des Gewerbetreibenden und der bei ihm beschäftigten weiterbildungspflichtigen Personen nach § 34k Absatz 6 Satz 2 zu einer Weiterbildung, einschließlich
+
+a) des Umfangs, der Inhalte der Weiterbildung, der Überwachung der Weiterbildungsverpflichtung und der Befreiung von der Weiterbildungsverpflichtung und
+
+b) der gegenüber der zuständigen Behörde zu erbringenden Nachweise.
+
+(2) In der Rechtsverordnung nach Absatz 1 können ferner die Anforderungen und Verfahren geregelt werden, die zur Durchführung der Richtlinie 2005/36/EG in der Fassung vom 4. März 2024 Anwendung finden sollen auf Inhaber von Berufsqualifikationen, die in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum erworben worden sind und deren Inhaber im Inland vorübergehend oder dauerhaft als Darlehensvermittler tätig werden wollen.
 
 ### § 35 — Gewerbeuntersagung wegen Unzuverlässigkeit
 
@@ -1123,6 +1732,8 @@ Die §§ 33c bis 33g finden keine Anwendung auf
 2. die Beurteilung der Schuldfrage oder
 
 3. die Beurteilung der Frage, ob er bei weiterer Ausübung des Gewerbes erhebliche rechtswidrige Taten im Sinne des § 70 des Strafgesetzbuches begehen wird und ob zur Abwehr dieser Gefahren die Untersagung des Gewerbes angebracht ist.
+
+Absatz 1 Satz 2 bleibt unberührt. Die Entscheidung über ein vorläufiges Berufsverbot (§ 132a der Strafprozeßordnung), der Strafbefehl und die gerichtliche Entscheidung, durch welche die Eröffnung des Hauptverfahrens abgelehnt wird, stehen einem Urteil gleich; dies gilt auch für Bußgeldentscheidungen, soweit sie sich auf die Feststellung des Sachverhalts und die Beurteilung der Schuldfrage beziehen.
 
 (3a) (weggefallen)
 
@@ -1158,7 +1769,21 @@ Die §§ 33c bis 33g finden keine Anwendung auf
 
 2. die in Betracht kommenden Sachgebiete einschließlich der Bestellungsvoraussetzungen,
 
-3. den Umfang der Verpflichtungen des Sachverständigen bei der Ausübung seiner Tätigkeit, insbesondere über die Verpflichtungena)zur unabhängigen, weisungsfreien, persönlichen, gewissenhaften und unparteiischen Leistungserbringung,b)zum Abschluß einer Berufshaftpflichtversicherung und zum Umfang der Haftung,c)zur Fortbildung und zum Erfahrungsaustausch,d)zur Einhaltung von Mindestanforderungen bei der Erstellung von Gutachten,e)zur Anzeige bei der zuständigen Behörde hinsichtlich aller Niederlassungen, die zur Ausübung der in Absatz 1 genannten Sachverständigentätigkeiten genutzt werden,f)zur Aufzeichnung von Daten über einzelne Geschäftsvorgänge sowie über die Auftraggeber, zur unabhängigen, weisungsfreien, persönlichen, gewissenhaften und unparteiischen Leistungserbringung, zum Abschluß einer Berufshaftpflichtversicherung und zum Umfang der Haftung, zur Fortbildung und zum Erfahrungsaustausch, zur Einhaltung von Mindestanforderungen bei der Erstellung von Gutachten, zur Anzeige bei der zuständigen Behörde hinsichtlich aller Niederlassungen, die zur Ausübung der in Absatz 1 genannten Sachverständigentätigkeiten genutzt werden, zur Aufzeichnung von Daten über einzelne Geschäftsvorgänge sowie über die Auftraggeber,
+3. den Umfang der Verpflichtungen des Sachverständigen bei der Ausübung seiner Tätigkeit, insbesondere über die Verpflichtungen
+
+a) zur unabhängigen, weisungsfreien, persönlichen, gewissenhaften und unparteiischen Leistungserbringung,
+
+b) zum Abschluß einer Berufshaftpflichtversicherung und zum Umfang der Haftung,
+
+c) zur Fortbildung und zum Erfahrungsaustausch,
+
+d) zur Einhaltung von Mindestanforderungen bei der Erstellung von Gutachten,
+
+e) zur Anzeige bei der zuständigen Behörde hinsichtlich aller Niederlassungen, die zur Ausübung der in Absatz 1 genannten Sachverständigentätigkeiten genutzt werden,
+
+f) zur Aufzeichnung von Daten über einzelne Geschäftsvorgänge sowie über die Auftraggeber,
+
+und hierbei auch die Stellung des hauptberuflich tätigen Sachverständigen regeln.
 
 (4) Soweit die Landesregierung weder von ihrer Ermächtigung nach Absatz 3 noch nach § 155 Abs. 3 Gebrauch gemacht hat, können Körperschaften des öffentlichen Rechts, die für die öffentliche Bestellung und Vereidigung von Sachverständigen zuständig sind, durch Satzung die in Absatz 3 genannten Vorschriften erlassen. Die Satzung nach Satz 1 und deren Änderungen müssen im Einklang mit den Vorgaben des auf sie anzuwendenden europäischen Rechts stehen. Insbesondere sind bei neuen oder zu ändernden Vorschriften, die dem Anwendungsbereich der Richtlinie 2005/36/EG in der jeweils geltenden Fassung unterfallen, die Vorgaben der Richtlinie (EU) 2018/958 des Europäischen Parlaments und des Rates vom 28. Juni 2018 über eine Verhältnismäßigkeitsprüfung vor Erlass neuer Berufsreglementierungen (ABl. L 173 vom 9.7.2018, S. 25) in der jeweils geltenden Fassung einzuhalten.
 
@@ -1174,6 +1799,8 @@ Die §§ 33c bis 33g finden keine Anwendung auf
 
 2. in zwei der letzten zehn Jahre vollzeitig als Sachverständiger tätig gewesen ist und sich aus den vorgelegten Nachweisen ergibt, dass der Antragsteller über eine überdurchschnittliche Sachkunde verfügt, die im Wesentlichen der besonderen Sachkunde im Sinne des § 36 Absatz 1 entspricht,
 
+ist seine Sachkunde bezüglich dieses Sachgebiets vorbehaltlich des Absatzes 2 als ausreichend anzuerkennen.
+
 (2) Soweit sich die Inhalte der bisherigen Ausbildung oder Tätigkeit eines Antragstellers auf dem Sachgebiet, für das die öffentliche Bestellung beantragt wird, wesentlich von den Inhalten unterscheiden, die nach § 36 Voraussetzung für die öffentliche Bestellung als Sachverständiger für das betreffende Sachgebiet sind, kann dem Antragsteller nach seiner Wahl eine Eignungsprüfung oder ein Anpassungslehrgang auferlegt werden. Diese Maßnahme kann insbesondere auch die Kenntnis des deutschen Rechts und die Fähigkeit zur verständlichen Erläuterung fachlicher Feststellungen betreffen.
 
 (3) Soweit an den Antragsteller nach Absatz 1 Satz 2 in seinem Herkunftsstaat außerhalb der Sachkunde liegende Anforderungen gestellt wurden, die den nach § 36 Absatz 1 geltenden vergleichbar sind, sind diese nicht nochmals nachzuprüfen. § 13b gilt entsprechend.
@@ -1188,7 +1815,31 @@ Die §§ 33c bis 33g finden keine Anwendung auf
 
 (1) Bei den Gewerbezweigen
 
-1. An- und Verkauf vona)hochwertigen Konsumgütern, insbesondere Unterhaltungselektronik, Computern, optischen Erzeugnissen, Fotoapparaten, Videokameras, Teppichen, Pelz- und Lederbekleidung,b)Kraftfahrzeugen und Fahrrädern,c)Edelmetallen und edelmetallhaltigen Legierungen sowie Waren aus Edelmetall oder edelmetallhaltigen Legierungen,d)Edelsteinen, Perlen und Schmuck,e)Altmetallen, soweit sie nicht unter Buchstabe c fallen, hochwertigen Konsumgütern, insbesondere Unterhaltungselektronik, Computern, optischen Erzeugnissen, Fotoapparaten, Videokameras, Teppichen, Pelz- und Lederbekleidung, Kraftfahrzeugen und Fahrrädern, Edelmetallen und edelmetallhaltigen Legierungen sowie Waren aus Edelmetall oder edelmetallhaltigen Legierungen, Edelsteinen, Perlen und Schmuck, Altmetallen, soweit sie nicht unter Buchstabe c fallen,
+1. An- und Verkauf von
+
+a) hochwertigen Konsumgütern, insbesondere Unterhaltungselektronik, Computern, optischen Erzeugnissen, Fotoapparaten, Videokameras, Teppichen, Pelz- und Lederbekleidung,
+
+b) Kraftfahrzeugen und Fahrrädern,
+
+c) Edelmetallen und edelmetallhaltigen Legierungen sowie Waren aus Edelmetall oder edelmetallhaltigen Legierungen,
+
+d) Edelsteinen, Perlen und Schmuck,
+
+e) Altmetallen, soweit sie nicht unter Buchstabe c fallen,
+
+durch auf den Handel mit Gebrauchtwaren spezialisierte Betriebe,
+
+2. Auskunftserteilung über Vermögensverhältnisse und persönliche Angelegenheiten (Auskunfteien, Detekteien),
+
+3. Vermittlung von Eheschließungen, Partnerschaften und Bekanntschaften,
+
+4. Betrieb von Reisebüros und Vermittlung von Unterkünften,
+
+5. Vertrieb und Einbau von Gebäudesicherungseinrichtungen einschließlich der Schlüsseldienste,
+
+6. Herstellen und Vertreiben spezieller diebstahlsbezogener Öffnungswerkzeuge
+
+hat die zuständige Behörde unverzüglich nach Erstattung der Gewerbeanmeldung oder der Gewerbeummeldung nach § 14 die Zuverlässigkeit des Gewerbetreibenden zu überprüfen. Zu diesem Zweck hat der Gewerbetreibende unverzüglich ein Führungszeugnis nach § 30 Abs. 5 Bundeszentralregistergesetz und eine Auskunft aus dem Gewerbezentralregister nach § 150 Abs. 5 zur Vorlage bei der Behörde zu beantragen. Kommt er dieser Verpflichtung nicht nach, hat die Behörde diese Auskünfte von Amts wegen einzuholen.
 
 (2) Bei begründeter Besorgnis der Gefahr der Verletzung wichtiger Gemeinschaftsgüter kann ein Führungszeugnis oder eine Auskunft aus dem Gewerbezentralregister auch bei anderen als den in Absatz 1 genannten gewerblichen Tätigkeiten angefordert oder eingeholt werden.
 
@@ -1210,8 +1861,7 @@ Die §§ 33c bis 33g finden keine Anwendung auf
 
 (weggefallen)
 
-## III.: Umfang, Ausübung und Verlust der
-Gewerbebefugnisse
+## III.: Umfang, Ausübung und Verlust der Gewerbebefugnisse
 
 ### § 41 — (weggefallen)
 
@@ -1227,6 +1877,8 @@ Gewerbebefugnisse
 
 Die Befugnisse zum stehenden Gewerbebetrieb können durch Stellvertreter ausgeübt werden; diese müssen jedoch den für das in Rede stehende Gewerbe insbesondere vorgeschriebenen Erfordernissen genügen.
 
+> (+++ § 45: Zur Nichtanwendung vgl. § 34 Abs. 1 KredWG +++) (+++ § 45: Zur Nichtanwendung vgl. § 20 Abs. 7 WpIG +++)
+
 ### § 46 — Fortführung des Gewerbes
 
 (1) Nach dem Tode eines Gewerbetreibenden darf das Gewerbe für Rechnung des überlebenden Ehegatten oder Lebenspartners durch einen nach § 45 befähigten Stellvertreter betrieben werden, wenn die für den Betrieb einzelner Gewerbe bestehenden besonderen Vorschriften nicht etwas anderes bestimmen.
@@ -1237,7 +1889,7 @@ Die Befugnisse zum stehenden Gewerbebetrieb können durch Stellvertreter ausgeü
 
 ### § 47 — Stellvertretung in besonderen Fällen
 
-Inwiefern für die nach den §§ 31, 33i, 34, 34a, 34b, 34c, 34d, 34f, 34h, 34i und 36 konzessionierten oder angestellten Personen eine Stellvertretung zulässig ist, hat in jedem einzelnen Falle die Behörde zu bestimmen, welcher die Konzessionierung oder Anstellung zusteht.
+Inwiefern für die nach den §§ 31, 33i, 34, 34a, 34b, 34c, 34d, 34f, 34h, 34i, 34k und 36 konzessionierten oder angestellten Personen eine Stellvertretung zulässig ist, hat in jedem einzelnen Falle die Behörde zu bestimmen, welcher die Konzessionierung oder Anstellung zusteht.
 
 ### § 48 — (weggefallen)
 
@@ -1315,6 +1967,8 @@ Wegen überwiegender Nachteile und Gefahren für das Gemeinwohl kann die fernere
 
 Wer als Gewerbetreibender auf Grund des § 55a Abs. 1 Nr. 3, 9 oder 10 einer Reisegewerbekarte nicht bedarf, hat den Beginn des Gewerbes der zuständigen Behörde anzuzeigen, soweit er sein Gewerbe nicht bereits nach § 14 Abs. 1 bis 3 anzumelden hat. § 14 Absatz 1 Satz 2 bis 4, Absatz 4 bis 12, § 15 Absatz 1 und die Rechtsverordnung nach § 14 Absatz 14 gelten entsprechend.
 
+> (+++ § 55c: Zur Nichtanwendung vgl. § 4 Abs. 1 Satz 2 +++) (+++ § 55c: Zur Anwendung vgl. § 158 in der bis zum 22.6.2022 geltenden Fassung +++)
+
 ### § 55d
 
 -
@@ -1333,11 +1987,49 @@ Das Bundesministerium für Wirtschaft und Klimaschutz wird ermächtigt, durch Re
 
 (1) Im Reisegewerbe sind verboten
 
-1. der Vertrieb vona)(weggefallen),b)Giften und gifthaltigen Waren; zugelassen ist das Aufsuchen von Bestellungen auf Pflanzenschutzmittel, Schädlingsbekämpfungsmittel sowie auf Holzschutzmittel, für die nach baurechtlichen Vorschriften ein Prüfbescheid mit Prüfzeichen erteilt worden ist,c)(weggefallen),d)Bruchbändern, medizinischen Leibbinden, medizinischen Stützapparaten und Bandagen, orthopädischen Fußstützen, Brillen und Augengläsern; zugelassen sind Schutzbrillen und Fertiglesebrillen,e)(weggefallen),f)elektromedizinischen Geräten einschließlich elektronischer Hörgeräte; zugelassen sind Geräte mit unmittelbarer Wärmeeinwirkung,g)(weggefallen),h)Wertpapieren, Lotterielosen, Bezugs- und Anteilscheinen auf Wertpapiere und Lotterielose; zugelassen ist der Verkauf von Lotterielosen im Rahmen genehmigter Lotterien zu gemeinnützigen Zwecken auf öffentlichen Wegen, Straßen oder Plätzen oder anderen öffentlichen Orten,i)Schriften, die unter Zusicherung von Prämien oder Gewinnen vertrieben werden; (weggefallen), Giften und gifthaltigen Waren; zugelassen ist das Aufsuchen von Bestellungen auf Pflanzenschutzmittel, Schädlingsbekämpfungsmittel sowie auf Holzschutzmittel, für die nach baurechtlichen Vorschriften ein Prüfbescheid mit Prüfzeichen erteilt worden ist, (weggefallen), Bruchbändern, medizinischen Leibbinden, medizinischen Stützapparaten und Bandagen, orthopädischen Fußstützen, Brillen und Augengläsern; zugelassen sind Schutzbrillen und Fertiglesebrillen, (weggefallen), elektromedizinischen Geräten einschließlich elektronischer Hörgeräte; zugelassen sind Geräte mit unmittelbarer Wärmeeinwirkung, (weggefallen), Wertpapieren, Lotterielosen, Bezugs- und Anteilscheinen auf Wertpapiere und Lotterielose; zugelassen ist der Verkauf von Lotterielosen im Rahmen genehmigter Lotterien zu gemeinnützigen Zwecken auf öffentlichen Wegen, Straßen oder Plätzen oder anderen öffentlichen Orten, Schriften, die unter Zusicherung von Prämien oder Gewinnen vertrieben werden;
+1. der Vertrieb von
 
-2. das Feilbieten und der Ankauf vona)Edelmetallen (Gold, Silber, Platin und Platinbeimetallen) und edelmetallhaltigen Legierungen in jeder Form sowie Waren mit Edelmetallauflagen; zugelassen sind Silberschmuck bis zu einem Verkaufspreis von 40 Euro und Waren mit Silberauflagen,b)Edelsteinen, Schmucksteinen und synthetischen Steinen sowie von Perlen;c)(weggefallen) Edelmetallen (Gold, Silber, Platin und Platinbeimetallen) und edelmetallhaltigen Legierungen in jeder Form sowie Waren mit Edelmetallauflagen; zugelassen sind Silberschmuck bis zu einem Verkaufspreis von 40 Euro und Waren mit Silberauflagen, Edelsteinen, Schmucksteinen und synthetischen Steinen sowie von Perlen; (weggefallen)
+a) (weggefallen),
 
-3. das Feilbieten vona)(weggefallen),b)alkoholischen Getränken; zugelassen sind Bier und Wein in fest verschlossenen Behältnissen, alkoholische Getränke im Sinne von § 67 Abs. 1 Nr. 1 zweiter und dritter Halbsatz und alkoholische Getränke, die im Rahmen und für die Dauer einer Veranstaltung von einer ortsfesten Betriebsstätte zum Verzehr an Ort und Stelle verabreicht werden;c)(weggefallen)d)(weggefallen)e)(weggefallen)f)(weggefallen) (weggefallen), alkoholischen Getränken; zugelassen sind Bier und Wein in fest verschlossenen Behältnissen, alkoholische Getränke im Sinne von § 67 Abs. 1 Nr. 1 zweiter und dritter Halbsatz und alkoholische Getränke, die im Rahmen und für die Dauer einer Veranstaltung von einer ortsfesten Betriebsstätte zum Verzehr an Ort und Stelle verabreicht werden; (weggefallen) (weggefallen) (weggefallen) (weggefallen) 4. u. 5. (weggefallen)
+b) Giften und gifthaltigen Waren; zugelassen ist das Aufsuchen von Bestellungen auf Pflanzenschutzmittel, Schädlingsbekämpfungsmittel sowie auf Holzschutzmittel, für die nach baurechtlichen Vorschriften ein Prüfbescheid mit Prüfzeichen erteilt worden ist,
+
+c) (weggefallen),
+
+d) Bruchbändern, medizinischen Leibbinden, medizinischen Stützapparaten und Bandagen, orthopädischen Fußstützen, Brillen und Augengläsern; zugelassen sind Schutzbrillen und Fertiglesebrillen,
+
+e) (weggefallen),
+
+f) elektromedizinischen Geräten einschließlich elektronischer Hörgeräte; zugelassen sind Geräte mit unmittelbarer Wärmeeinwirkung,
+
+g) (weggefallen),
+
+h) Wertpapieren, Lotterielosen, Bezugs- und Anteilscheinen auf Wertpapiere und Lotterielose; zugelassen ist der Verkauf von Lotterielosen im Rahmen genehmigter Lotterien zu gemeinnützigen Zwecken auf öffentlichen Wegen, Straßen oder Plätzen oder anderen öffentlichen Orten,
+
+i) Schriften, die unter Zusicherung von Prämien oder Gewinnen vertrieben werden;
+
+2. das Feilbieten und der Ankauf von
+
+a) Edelmetallen (Gold, Silber, Platin und Platinbeimetallen) und edelmetallhaltigen Legierungen in jeder Form sowie Waren mit Edelmetallauflagen; zugelassen sind Silberschmuck bis zu einem Verkaufspreis von 40 Euro und Waren mit Silberauflagen,
+
+b) Edelsteinen, Schmucksteinen und synthetischen Steinen sowie von Perlen;
+
+c) (weggefallen)
+
+3. das Feilbieten von
+
+a) (weggefallen),
+
+b) alkoholischen Getränken; zugelassen sind Bier und Wein in fest verschlossenen Behältnissen, alkoholische Getränke im Sinne von § 67 Abs. 1 Nr. 1 zweiter und dritter Halbsatz und alkoholische Getränke, die im Rahmen und für die Dauer einer Veranstaltung von einer ortsfesten Betriebsstätte zum Verzehr an Ort und Stelle verabreicht werden;
+
+c) (weggefallen)
+
+d) (weggefallen)
+
+e) (weggefallen)
+
+f) (weggefallen)
+
+4. u. 5. (weggefallen)
 
 6. der Abschluß sowie die Vermittlung von Rückkaufgeschäften (§ 34 Abs. 4) und die für den Darlehensnehmer entgeltliche Vermittlung von Darlehensgeschäften.
 
@@ -1360,6 +2052,8 @@ Das Bundesministerium für Wirtschaft und Klimaschutz wird ermächtigt, durch Re
 1. auf das Wanderlager durch öffentliche Ankündigung hingewiesen werden soll und
 
 2. die An- und Abreise der Teilnehmer zum und vom Ort des Wanderlagers durch die geschäftsmäßig erbrachte Beförderung durch den Veranstalter oder von Personen im Zusammenwirken mit dem Veranstalter erfolgen soll.
+
+Sofern das Wanderlager im Ausland veranstaltet werden soll, ist die Anzeige nach Satz 1 bei der für den Ort der Niederlassung des Veranstalters zuständigen Behörde abzugeben.
 
 (3) Die Anzeige nach Absatz 2 Satz 1 muss enthalten:
 
@@ -1385,6 +2079,8 @@ Das Bundesministerium für Wirtschaft und Klimaschutz wird ermächtigt, durch Re
 
 4. in leicht erkennbarer und deutlich lesbarer oder sonst gut wahrnehmbarer Form Informationen darüber, unter welchen Bedingungen dem Verbraucher bei Verträgen, die im Rahmen des Wanderlagers abgeschlossen werden, ein Widerrufsrecht zusteht.
 
+In der öffentlichen Ankündigung eines Wanderlagers dürfen unentgeltliche Zuwendungen in Form von Waren oder Leistungen einschließlich Preisausschreiben, Verlosungen und Ausspielungen nicht angekündigt werden.
+
 (5) Wenn das Wanderlager nach Absatz 2 Satz 1 anzuzeigen ist, so darf es vorbehaltlich des Satzes 2 an Ort und Stelle nur durch den in der Anzeige genannten Veranstalter geleitet werden. Der Veranstalter darf sich durch eine von ihm schriftlich bevollmächtigte Person vertreten lassen.
 
 (6) Es ist verboten, anlässlich eines Wanderlagers im Sinne des Absatzes 2 Satz 1 folgende Leistungen oder Waren zu vertreiben oder zu vermitteln:
@@ -1394,6 +2090,8 @@ Das Bundesministerium für Wirtschaft und Klimaschutz wird ermächtigt, durch Re
 2. Medizinprodukte im Sinne von Artikel 2 Nummer 1 der Verordnung (EU) 2017/745 des Europäischen Parlaments und des Rates vom 5. April 2017 über Medizinprodukte, zur Änderung der Richtlinie 2001/83/EG, der Verordnung (EG)Nr. 178/2002 und der Verordnung (EG) Nr. 1223/2009 und zur Aufhebung der Richtlinien 90/385/EWG und 93/42/EWG des Rates (ABl. L 117 vom 5.5.2017, S. 1; L 117 vom 3.5.2019, S. 9; L 334 vom 27.12.2019, S. 165), die durch die Verordnung (EU) 2020/561 (ABl. L 130 vom 24.4.2020, S. 18) geändert worden ist, in der jeweils geltenden Fassung;
 
 3. Nahrungsergänzungsmittel im Sinne von § 1 Absatz 1 der Nahrungsergänzungsmittelverordnung.
+
+Satz 1 gilt nicht, wenn sich das Wanderlager ausschließlich an Personen richtet, die das Wanderlager im Rahmen ihres Geschäftsbetriebes aufsuchen. § 56 bleibt unberührt.
 
 (7) Die zuständige Behörde kann die Veranstaltung eines Wanderlagers untersagen, wenn
 
@@ -1407,7 +2105,7 @@ Das Bundesministerium für Wirtschaft und Klimaschutz wird ermächtigt, durch Re
 
 (1) Die Reisegewerbekarte ist zu versagen, wenn Tatsachen die Annahme rechtfertigen, daß der Antragsteller die für die beabsichtigte Tätigkeit erforderliche Zuverlässigkeit nicht besitzt.
 
-(2) Im Falle der Ausübung des Bewachungsgewerbes, des Gewerbes der Makler, Bauträger und Baubetreuer, Wohnimmobilienverwalter, des Versicherungsvermittlergewerbes, des Versicherungsberatergewerbes, des Gewerbes des Finanzanlagenvermittlers und Honorar-Finanzanlagenberaters sowie des Gewerbes des Immobiliardarlehensvermittlers gelten die Versagungsgründe der §§ 34a, 34c, 34d, 34f, 34h oder 34i entsprechend.
+(2) Im Falle der Ausübung des Bewachungsgewerbes, des Gewerbes der Makler, Bauträger und Baubetreuer, Wohnimmobilienverwalter, des Versicherungsvermittlergewerbes, des Versicherungsberatergewerbes, des Gewerbes des Finanzanlagenvermittlers und Honorar-Finanzanlagenberaters, des Gewerbes des Immobiliardarlehensvermittlers oder des Gewerbes des Darlehensvermittlers gelten die Versagungsgründe der §§ 34a, 34c, 34d, 34f, 34h, 34i oder 34k entsprechend.
 
 (3) Die Ausübung des Versteigerergewerbes als Reisegewerbe ist nur zulässig, wenn der Gewerbetreibende die nach § 34b Abs. 1 erforderliche Erlaubnis besitzt.
 
@@ -1460,6 +2158,8 @@ Für die Erteilung, die Versagung, die Rücknahme und den Widerruf der Reisegewe
 ### § 61a — Anwendbarkeit von Vorschriften des stehenden Gewerbes für die Ausübung als Reisegewerbe
 
 (1) Für die Ausübung des Reisegewerbes gilt § 29 entsprechend.
+
+(2) Für die Ausübung des Bewachungsgewerbes, des Versteigerergewerbes, des Gewerbes der Makler, Bauträger und Baubetreuer, Wohnimmobilienverwalter, des Versicherungsvermittlergewerbes, des Versicherungsberatergewerbes, des Gewerbes des Finanzanlagenvermittlers oder Honorar-Finanzanlagenberaters, des Gewerbes des Immobiliardarlehensvermittlers sowie des Gewerbes des Darlehensvermittlers gelten § 34a Absatz 1a Satz 1 und Absatz 2 bis 5, § 34b Absatz 5 bis 8 und 10, § 34c Absatz 2a, 3 und 5, § 34d Absatz 1 Satz 6 und 7, Absatz 2 Satz 3 bis 6, Absatz 3 und 8 bis 10, § 34f Absatz 4 bis 6, auch in Verbindung mit § 34h Absatz 1 Satz 4 und Absatz 2 und 3, die §§ 34g, 34i Absatz 5 bis 8, die §§ 34j und 34k Absatz 5 bis 8 sowie die auf Grund des § 34a Absatz 2, des § 34b Absatz 8, des § 34c Absatz 3, des § 34e sowie der §§ 34g, 34j und 34l erlassenen Rechtsvorschriften entsprechend. Die zuständige Behörde kann für die Versteigerung leicht verderblicher Waren für ihren Bezirk Ausnahmen zulassen.
 
 ### (XXXX) §§ 62 und 63 — (weggefallen)
 
@@ -1545,7 +2245,7 @@ Auf Märkten dürfen alkoholfreie Getränke und zubereitete Speisen, auf anderen
 
 (1) Die zuständige Behörde kann einem Aussteller oder Anbieter die Teilnahme an einer bestimmten Veranstaltung oder einer oder mehreren Arten von Veranstaltungen im Sinne der §§ 64 bis 68 untersagen, wenn Tatsachen die Annahme rechtfertigen, daß er die hierfür erforderliche Zuverlässigkeit nicht besitzt.
 
-(2) Im Falle der selbständigen Ausübung des Bewachungsgewerbes, des Gewerbes der Makler, Bauträger und Baubetreuer, Wohnimmobilienverwalter, des Gewerbes des Versicherungsvermittlers und Versicherungsberaters, des Gewerbes des Finanzanlagenvermittlers und Honorar-Finanzanlagenberaters sowie des Gewerbes des Immobiliardarlehensvermittlers auf einer Veranstaltung im Sinne der §§ 64 bis 68 gelten die Versagungsgründe der §§ 34a, 34c, 34d, 34f, 34h oder 34i entsprechend.
+(2) Im Falle der selbständigen Ausübung des Bewachungsgewerbes, des Gewerbes der Makler, Bauträger und Baubetreuer, Wohnimmobilienverwalter, des Gewerbes des Versicherungsvermittlers und Versicherungsberaters, des Gewerbes des Finanzanlagenvermittlers und Honorar-Finanzanlagenberaters, des Gewerbes des Immobiliardarlehensvermittlers oder des Gewerbes des Darlehensvermittlers auf einer Veranstaltung im Sinne der §§ 64 bis 68 gelten die Versagungsgründe der §§ 34a, 34c, 34d, 34f, 34h, 34i oder 34k entsprechend.
 
 (3) Die selbständige Ausübung des Versteigerergewerbes auf einer Veranstaltung im Sinne der §§ 64 bis 68 ist nur zulässig, wenn der Gewerbetreibende die nach § 34b Abs. 1 erforderliche Erlaubnis besitzt.
 
@@ -1565,14 +2265,13 @@ Den Ländern bleibt es vorbehalten, Vorschriften zur Aufrechterhaltung der öffe
 
 (1) Für die Ausübung des Messe-, Ausstellungs- und Marktgewerbes gilt § 29 entsprechend.
 
-(2) Für die Ausübung des Bewachungsgewerbes, des Versteigerergewerbes, des Gewerbes der Makler, Bauträger und Baubetreuer, Wohnimmobilienverwalter, des Versicherungsvermittlergewerbes, des Versicherungsberatergewerbes, des Gewerbes des Finanzanlagenvermittlers und Honorar-Finanzanlagenberaters sowie des Gewerbes des Immobiliardarlehensvermittlers gelten § 34a Absatz 1a Satz 1 und Absatz 2 bis 5, § 34b Absatz 5 bis 8 und 10, § 34c Absatz 2a, 3 und 5, § 34d Absatz 1 Satz 6 und 7, Absatz 2 Satz 3 bis 6, Absatz 3 und 8 bis 10, § 34f Absatz 4 bis 6, § 34h Absatz 1 Satz 4 und Absatz 2 und 3, § 34i Absatz 5 bis 8 sowie die auf Grund des § 34a Absatz 2, des § 34b Absatz 8, des § 34c Absatz 3, des § 34e sowie der §§ 34g und 34j erlassenen Rechtsvorschriften entsprechend. Die zuständige Behörde kann für die Versteigerung leicht verderblicher Waren für ihren Bezirk Ausnahmen zulassen.
+(2) Für die Ausübung des Bewachungsgewerbes, des Versteigerergewerbes, des Gewerbes der Makler, Bauträger und Baubetreuer, Wohnimmobilienverwalter, des Versicherungsvermittlergewerbes, des Versicherungsberatergewerbes, des Gewerbes des Finanzanlagenvermittlers und Honorar-Finanzanlagenberaters, des Gewerbes des Immobiliardarlehensvermittlers oder des Gewerbes des Darlehensvermittlers gelten § 34a Absatz 1a Satz 1 und Absatz 2 bis 5, § 34b Absatz 5 bis 8 und 10, § 34c Absatz 2a, 3 und 5, § 34d Absatz 1 Satz 6 und 7, Absatz 2 Satz 3 bis 6, Absatz 3 und 8 bis 10, § 34f Absatz 4 bis 6, § 34h Absatz 1 Satz 4 und Absatz 2 und 3, § 34i Absatz 5 bis 8, § 34k Absatz 5 bis 8 sowie die auf Grund des § 34a Absatz 2, des § 34b Absatz 8, des § 34c Absatz 3, des § 34e sowie der §§ 34g, 34j und 34l erlassenen Rechtsvorschriften entsprechend. Die zuständige Behörde kann für die Versteigerung leicht verderblicher Waren für ihren Bezirk Ausnahmen zulassen.
 
 ## Titel V: Taxen
 
 ### (XXXX) §§ 72 bis 80 — (weggefallen)
 
-## Titel VI: Innungen, Innungsausschüsse,
-Handwerkskammern, Innungsverbände
+## Titel VI: Innungen, Innungsausschüsse, Handwerkskammern, Innungsverbände
 
 ### (XXXX) §§ 81 bis 104n — (weggefallen)
 
@@ -1630,7 +2329,7 @@ Arbeitgeber und Arbeitnehmer können die berufliche Tätigkeit des Arbeitnehmers
 
 ### § 133 — Befugnis zur Führung des Baumeistertitels
 
-Die Befugnis zur Führung des Meistertitels in Verbindung mit einer anderen Bezeichnung, die auf eine Tätigkeit im Baugewerbe hinweist, insbesondere des Titels Baumeister und Baugewerksmeister, wird durch Rechtsverordnung der Bundesregierung*) mit Zustimmung des Bundesrates geregelt.
+Die Befugnis zur Führung des Meistertitels in Verbindung mit einer anderen Bezeichnung, die auf eine Tätigkeit im Baugewerbe hinweist, insbesondere des Titels Baumeister und Baugewerksmeister, wird durch Rechtsverordnung der Bundesregierung*) mit Zustimmung des Bundesrates geregelt. -----
 
 *) Zuständige Stelle gemäß Artikel 129 Abs. 1 Satz 1 des Grundgesetzes.
 
@@ -1645,6 +2344,8 @@ Die Befugnis zur Führung des Meistertitels in Verbindung mit einer anderen Beze
 (1) Die Aufsicht über die Ausführung der Bestimmungen der auf Grund des § 120e oder des § 139h erlassenen Rechtsverordnungen ist ausschließlich oder neben den ordentlichen Polizeibehörden besonderen von den Landesregierungen zu ernennenden Beamten zu übertragen. Denselben stehen bei Ausübung dieser Aufsicht alle amtlichen Befugnisse der Ortspolizeibehörden, insbesondere das Recht zur jederzeitigen Besichtigung und Prüfung der Anlagen zu. Die amtlich zu ihrer Kenntnis gelangenden Geschäfts- und Betriebsverhältnisse der ihrer Besichtigung und Prüfung unterliegenden Anlagen dürfen sie nur zur Verfolgung von Gesetzwidrigkeiten und zur Erfüllung von gesetzlich geregelten Aufgaben zum Schutz der Umwelt den dafür zuständigen Behörden offenbaren. Soweit es sich bei Geschäfts- und Betriebsverhältnissen um Informationen über die Umwelt im Sinne des Umweltinformationsgesetzes handelt, richtet sich die Befugnis zu ihrer Offenbarung nach dem Umweltinformationsgesetz.
 
 (2) Die Ordnung der Zuständigkeitsverhältnisse zwischen diesen Beamten und den ordentlichen Polizeibehörden bleibt der verfassungsmäßigen Regelung in den einzelnen Ländern vorbehalten.
+
+(3) Die erwähnten Beamten haben Jahresberichte über ihre amtliche Tätigkeit zu erstatten. Diese Jahresberichte oder Auszüge aus denselben sind dem Bundesrat und dem Deutschen Bundestag vorzulegen.
 
 (4) Die auf Grund der Bestimmungen der auf Grund des § 120e oder des § 139h erlassenen Rechtsverordnungen auszuführenden amtlichen Besichtigungen und Prüfungen müssen die Arbeitgeber zu jeder Zeit, namentlich auch in der Nacht, während des Betriebs gestatten.
 
@@ -1676,6 +2377,8 @@ Die Befugnis zur Führung des Meistertitels in Verbindung mit einer anderen Beze
 
 10. Verstöße gegen das Arbeitnehmer-Entsendegesetz,
 
+unterrichten sie die für die Verfolgung und Ahndung der Verstöße jeweils zuständigen Behörden und, soweit erforderlich, die Träger der Sozialhilfe sowie die Behörden nach § 71 des Aufenthaltsgesetzes.
+
 (8) In den Fällen des Absatzes 7 arbeiten die für den Arbeitsschutz zuständigen Landesbehörden insbesondere mit folgenden Behörden zusammen:
 
 1. den Agenturen für Arbeit,
@@ -1695,6 +2398,10 @@ Die Befugnis zur Führung des Meistertitels in Verbindung mit einer anderen Beze
 8. den Rentenversicherungsträgern,
 
 9. den Trägern der Sozialhilfe.
+
+-----
+
+*) Kl Zuständige Stelle gemäß Artikel 129 Abs. 1 Satz 1 des Grundgesetzes.
 
 ### (XXXX) §§ 139c bis 139h — (weggefallen)
 
@@ -1728,7 +2435,39 @@ Die Befugnis zur Führung des Meistertitels in Verbindung mit einer anderen Beze
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1. ohne die erforderliche Erlaubnisa)(weggefallen),b)nach § 30 Abs. 1 eine dort bezeichnete Anstalt betreibt,c)nach § 33a Abs. 1 Satz 1 Schaustellungen von Personen in seinen Geschäftsräumen veranstaltet oder für deren Veranstaltung seine Geschäftsräume zur Verfügung stellt,d)nach § 33c Abs. 1 Satz 1 ein Spielgerät aufstellt, nach § 33d Abs. 1 Satz 1 ein anderes Spiel veranstaltet oder nach § 33i Abs. 1 Satz 1 eine Spielhalle oder ein ähnliches Unternehmen betreibt,e)nach § 34 Abs. 1 Satz 1 das Geschäft eines Pfandleihers oder Pfandvermittlers betreibt,f)nach § 34a Abs. 1 Satz 1 Leben oder Eigentum fremder Personen bewacht,g)nach § 34b Abs. 1 fremde bewegliche Sachen, fremde Grundstücke oder fremde Rechte versteigert,h)nach § 34c Absatz 1 Satz 1 Nummer 1 oder Nummer 2 den Abschluß von Verträgen der dort bezeichneten Art vermittelt oder die Gelegenheit hierzu nachweist,i)nach § 34c Absatz 1 Satz 1 Nummer 3 ein Bauvorhaben vorbereitet oder durchführt,j)nach § 34c Absatz 1 Satz 1 Nummer 4 Wohnimmobilien verwaltet,k)nach § 34d Absatz 1 Satz 1 den Abschluss eines dort genannten Vertrages vermittelt,l)nach § 34d Absatz 2 Satz 1 über eine Versicherung oder Rückversicherung berät,m)nach § 34f Absatz 1 Satz 1 Anlageberatung oder Anlagevermittlung erbringt,n)nach § 34h Absatz 1 Satz 1 Anlageberatung erbringt odero)nach § 34i Absatz 1 Satz 1 den Abschluss von Verträgen der dort bezeichneten Art vermittelt oder Dritte zu solchen Verträgen berät, (weggefallen), nach § 30 Abs. 1 eine dort bezeichnete Anstalt betreibt, nach § 33a Abs. 1 Satz 1 Schaustellungen von Personen in seinen Geschäftsräumen veranstaltet oder für deren Veranstaltung seine Geschäftsräume zur Verfügung stellt, nach § 33c Abs. 1 Satz 1 ein Spielgerät aufstellt, nach § 33d Abs. 1 Satz 1 ein anderes Spiel veranstaltet oder nach § 33i Abs. 1 Satz 1 eine Spielhalle oder ein ähnliches Unternehmen betreibt, nach § 34 Abs. 1 Satz 1 das Geschäft eines Pfandleihers oder Pfandvermittlers betreibt, nach § 34a Abs. 1 Satz 1 Leben oder Eigentum fremder Personen bewacht, nach § 34b Abs. 1 fremde bewegliche Sachen, fremde Grundstücke oder fremde Rechte versteigert, nach § 34c Absatz 1 Satz 1 Nummer 1 oder Nummer 2 den Abschluß von Verträgen der dort bezeichneten Art vermittelt oder die Gelegenheit hierzu nachweist, nach § 34c Absatz 1 Satz 1 Nummer 3 ein Bauvorhaben vorbereitet oder durchführt, nach § 34c Absatz 1 Satz 1 Nummer 4 Wohnimmobilien verwaltet, nach § 34d Absatz 1 Satz 1 den Abschluss eines dort genannten Vertrages vermittelt, nach § 34d Absatz 2 Satz 1 über eine Versicherung oder Rückversicherung berät, nach § 34f Absatz 1 Satz 1 Anlageberatung oder Anlagevermittlung erbringt, nach § 34h Absatz 1 Satz 1 Anlageberatung erbringt oder nach § 34i Absatz 1 Satz 1 den Abschluss von Verträgen der dort bezeichneten Art vermittelt oder Dritte zu solchen Verträgen berät,
+1. ohne die erforderliche Erlaubnis
+
+a) (weggefallen),
+
+b) nach § 30 Abs. 1 eine dort bezeichnete Anstalt betreibt,
+
+c) nach § 33a Abs. 1 Satz 1 Schaustellungen von Personen in seinen Geschäftsräumen veranstaltet oder für deren Veranstaltung seine Geschäftsräume zur Verfügung stellt,
+
+d) nach § 33c Abs. 1 Satz 1 ein Spielgerät aufstellt, nach § 33d Abs. 1 Satz 1 ein anderes Spiel veranstaltet oder nach § 33i Abs. 1 Satz 1 eine Spielhalle oder ein ähnliches Unternehmen betreibt,
+
+e) nach § 34 Abs. 1 Satz 1 das Geschäft eines Pfandleihers oder Pfandvermittlers betreibt,
+
+f) nach § 34a Abs. 1 Satz 1 Leben oder Eigentum fremder Personen bewacht,
+
+g) nach § 34b Abs. 1 fremde bewegliche Sachen, fremde Grundstücke oder fremde Rechte versteigert,
+
+h) nach § 34c Absatz 1 Satz 1 Nummer 1 den Abschluß von Verträgen der dort bezeichneten Art vermittelt oder die Gelegenheit hierzu nachweist,
+
+i) nach § 34c Absatz 1 Satz 1 Nummer 3 ein Bauvorhaben vorbereitet oder durchführt,
+
+j) nach § 34c Absatz 1 Satz 1 Nummer 4 Wohnimmobilien verwaltet,
+
+k) nach § 34d Absatz 1 Satz 1 den Abschluss eines dort genannten Vertrages vermittelt,
+
+l) nach § 34d Absatz 2 Satz 1 über eine Versicherung oder Rückversicherung berät,
+
+m) nach § 34f Absatz 1 Satz 1 Anlageberatung oder Anlagevermittlung erbringt,
+
+n) nach § 34h Absatz 1 Satz 1 Anlageberatung erbringt,
+
+o) nach § 34i Absatz 1 Satz 1 den Abschluss von Verträgen der dort bezeichneten Art vermittelt oder Dritte zu solchen Verträgen berät oder
+
+p) nach § 34k Absatz 1 den Abschluss eines Allgemein-Verbraucherdarlehensvertrages oder einer Finanzierungshilfe vermittelt, die Gelegenheit zum Abschluss eines solchen Vertrages nachweist oder Dritte zu solchen Verträgen berät,
 
 2. ohne Zulassung nach § 31 Absatz 1 Leben oder Eigentum fremder Personen auf einem Seeschiff bewacht,
 
@@ -1752,11 +2491,11 @@ Die Befugnis zur Führung des Meistertitels in Verbindung mit einer anderen Beze
 
 4a. entgegen § 33c Absatz 3 Satz 4 eine Person beschäftigt,
 
-5. einer vollziehbaren Auflage nach § 34c Abs. 1 Satz 2, § 34f Absatz 1 Satz 2, § 34h Absatz 1 Satz 2 oder § 34i Absatz 1 Satz 2 zuwiderhandelt,
+5. einer vollziehbaren Auflage nach § 34c Abs. 1 Satz 2, § 34f Absatz 1 Satz 2, § 34h Absatz 1 Satz 2, § 34i Absatz 1 Satz 2 oder § 34k Absatz 2 zuwiderhandelt,
 
 5a. entgegen § 34c Absatz 2a Satz 1 in Verbindung mit einer Rechtsverordnung nach § 34c Absatz 3 Nummer 3 sich nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig weiterbildet,
 
-6. einer Rechtsverordnung nach § 34c Abs. 3 oder § 34g Absatz 1 Satz 1 oder Absatz 2 Satz 1 Nummer 1, 2 oder 4 oder Satz 2 oder § 34j oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
+6. einer Rechtsverordnung nach § 34c Abs. 3 oder § 34g Absatz 1 Satz 1 oder Absatz 2 Satz 1 Nummer 1, 2 oder 4 oder Satz 2, § 34j oder § 34l Absatz 1 Nummer 1, 2 oder 4 Buchstabe b oder Absatz 2 oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
 
 7. entgegen § 34d Absatz 1 Satz 7 eine Sondervergütung gewährt oder verspricht,
 
@@ -1768,17 +2507,19 @@ Die Befugnis zur Führung des Meistertitels in Verbindung mit einer anderen Beze
 
 7d. entgegen § 34d Absatz 9 Satz 2 in Verbindung mit einer Rechtsverordnung nach § 34e Absatz 1 Satz 1 Nummer 2 Buchstabe c sich nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig weiterbildet,
 
-8. entgegen § 34d Absatz 10 Satz 1 oder § 34f Absatz 5 oder 6 Satz 1 eine Eintragung nicht, nicht richtig oder nicht rechtzeitig vornehmen lässt,
+8. entgegen § 34d Absatz 10 Satz 1, § 34f Absatz 5 oder 6 Satz 1, § 34i Absatz 8 Nummer 1 oder 2 oder § 34k Absatz 8 Nummer 1 eine Eintragung nicht, nicht richtig oder nicht rechtzeitig vornehmen lässt,
 
-9. entgegen § 34d Absatz 10 Satz 2, § 34f Absatz 5 oder Absatz 6 Satz 2 oder § 34i Absatz 8 Nummer 3 eine Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
+9. entgegen § 34d Absatz 10 Satz 2, § 34f Absatz 5 oder Absatz 6 Satz 2, § 34i Absatz 8 Nummer 3 oder § 34k Absatz 8 Nummer 2 eine Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
 
-10. entgegen § 34h Absatz 3 Satz 2 oder § 34i Absatz 5 eine Zuwendung annimmt oder
+10. entgegen § 34h Absatz 3 Satz 2, § 34i Absatz 5 Nummer 2 oder § 34k Absatz 5 Satz 1 Nummer 2 eine Zuwendung annimmt,
 
-11. entgegen § 34h Absatz 3 Satz 3 eine Zuwendung nicht, nicht vollständig oder nicht rechtzeitig auskehrt.
+11. entgegen § 34h Absatz 3 Satz 3 eine Zuwendung nicht, nicht vollständig oder nicht rechtzeitig auskehrt oder
+
+12. entgegen § 34k Absatz 6 Satz 2 in Verbindung mit einer Rechtsverordnung nach § 34l Absatz 1 Nummer 4 Buchstabe a sich nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig weiterbildet.
 
 (3) Ordnungswidrig handelt ferner, wer vorsätzlich oder fahrlässig bei einer Versteigerung einer Vorschrift des § 34b Abs. 6 oder 7 zuwiderhandelt.
 
-(4) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nummer 1 Buchstabe m und n und Nummer 2 mit einer Geldbuße bis zu fünfzigtausend Euro, in den Fällen des Absatzes 1 Nummer 1 Buchstabe a bis l und o, Nummer 3 und 4 und des Absatzes 2 Nummer 1, 1a und 5 bis 11 mit einer Geldbuße bis zu fünftausend Euro, in den Fällen des Absatzes 2 Nummer 1b und 2 bis 4a mit einer Geldbuße bis zu dreitausend Euro und in den Fällen des Absatzes 3 mit einer Geldbuße bis zu eintausend Euro geahndet werden.
+(4) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nummer 1 Buchstabe m und n und Nummer 2 mit einer Geldbuße bis zu fünfzigtausend Euro, in den Fällen des Absatzes 1 Nummer 1 Buchstabe a bis l, o und p, Nummer 3 und 4 und des Absatzes 2 Nummer 1, 1a, 5 bis 11 und 12 mit einer Geldbuße bis zu fünftausend Euro, in den Fällen des Absatzes 2 Nummer 1b und 2 bis 4a mit einer Geldbuße bis zu dreitausend Euro und in den Fällen des Absatzes 3 mit einer Geldbuße bis zu eintausend Euro geahndet werden.
 
 (5) Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten ist in den Fällen des Absatzes 1 Nummer 2 und 3 und des Absatzes 2 Nummer 1 das Bundesamt für Wirtschaft und Ausfuhrkontrolle.
 
@@ -1786,13 +2527,21 @@ Die Befugnis zur Führung des Meistertitels in Verbindung mit einer anderen Beze
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1. ohne Erlaubnis nach § 55 Abs. 2a)eine Tätigkeit nach § 34f Absatz 1 Satz 1 oder § 34h Absatz 1 Satz 1 oderb)eine sonstige Tätigkeit als Reisegewerbe betreibt, eine Tätigkeit nach § 34f Absatz 1 Satz 1 oder § 34h Absatz 1 Satz 1 oder eine sonstige Tätigkeit als Reisegewerbe betreibt,
+1. ohne Erlaubnis nach § 55 Abs. 2
+
+a) eine Tätigkeit nach § 34f Absatz 1 Satz 1 oder § 34h Absatz 1 Satz 1 oder
+
+b) eine sonstige Tätigkeit als Reisegewerbe betreibt,
 
 2. einer auf Grund des § 55f erlassenen Rechtsverordnung zuwiderhandelt, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
 
 2a. entgegen § 57 Abs. 3 das Versteigerergewerbe als Reisegewerbe ausübt,
 
-3. einer vollziehbaren Anordnung nach § 59 Satz 1, durch diea)eine reisegewerbliche Tätigkeit nach § 34f Absatz 1 Satz 1 oder § 34h Absatz 1 Satz 1 oderb)eine sonstige reisegewerbliche Tätigkeit untersagt wird, zuwiderhandelt oder eine reisegewerbliche Tätigkeit nach § 34f Absatz 1 Satz 1 oder § 34h Absatz 1 Satz 1 oder eine sonstige reisegewerbliche Tätigkeit untersagt wird, zuwiderhandelt oder
+3. einer vollziehbaren Anordnung nach § 59 Satz 1, durch die
+
+a) eine reisegewerbliche Tätigkeit nach § 34f Absatz 1 Satz 1 oder § 34h Absatz 1 Satz 1 oder
+
+b) eine sonstige reisegewerbliche Tätigkeit untersagt wird, zuwiderhandelt oder
 
 4. ohne die nach § 60a Abs. 2 Satz 2 oder Abs. 3 Satz 1 erforderliche Erlaubnis ein dort bezeichnetes Reisegewerbe betreibt.
 
@@ -1800,15 +2549,31 @@ Die Befugnis zur Führung des Meistertitels in Verbindung mit einer anderen Beze
 
 1. einer auf Grund des § 60a Abs. 2 Satz 4 in Verbindung mit § 33f Abs. 1 oder § 33g Nr. 2 erlassenen Rechtsverordnung zuwiderhandelt, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
 
-2. Waren im Reisegewerbea)entgegen § 56 Abs. 1 Nr. 1 vertreibt,b)entgegen § 56 Abs. 1 Nr. 2 feilbietet oder ankauft oderc)entgegen § 56 Abs. 1 Nr. 3 feilbietet, entgegen § 56 Abs. 1 Nr. 1 vertreibt, entgegen § 56 Abs. 1 Nr. 2 feilbietet oder ankauft oder entgegen § 56 Abs. 1 Nr. 3 feilbietet, 3. bis 5. (weggefallen)
+2. Waren im Reisegewerbe
+
+a) entgegen § 56 Abs. 1 Nr. 1 vertreibt,
+
+b) entgegen § 56 Abs. 1 Nr. 2 feilbietet oder ankauft oder
+
+c) entgegen § 56 Abs. 1 Nr. 3 feilbietet,
+
+3. bis 5. (weggefallen)
 
 6. entgegen § 56 Abs. 1 Nr. 6 Rückkauf- oder Darlehensgeschäfte abschließt oder vermittelt,
 
-7. einer vollziehbaren Auflage nacha)§ 55 Abs. 3, auch in Verbindung mit § 56 Abs. 2 Satz 3 zweiter Halbsatz,b)§ 60a Abs. 2 Satz 4 in Verbindung mit § 33d Abs. 1 Satz 2 oderc)§ 60a Abs. 3 Satz 2 in Verbindung mit § 33i Abs. 1 Satz 2zuwiderhandelt, § 55 Abs. 3, auch in Verbindung mit § 56 Abs. 2 Satz 3 zweiter Halbsatz, § 60a Abs. 2 Satz 4 in Verbindung mit § 33d Abs. 1 Satz 2 oder § 60a Abs. 3 Satz 2 in Verbindung mit § 33i Abs. 1 Satz 2
+7. einer vollziehbaren Auflage nach
+
+a) § 55 Abs. 3, auch in Verbindung mit § 56 Abs. 2 Satz 3 zweiter Halbsatz,
+
+b) § 60a Abs. 2 Satz 4 in Verbindung mit § 33d Abs. 1 Satz 2 oder
+
+c) § 60a Abs. 3 Satz 2 in Verbindung mit § 33i Abs. 1 Satz 2
+
+zuwiderhandelt,
 
 8. einer Rechtsverordnung nach § 61a Abs. 2 Satz 1 in Verbindung mit § 34a Abs. 2, § 34b Abs. 8, § 34e Absatz 1 Satz 1 Nummer 2, 4 oder 7, Absatz 2 oder 3 oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist oder
 
-9. einer Rechtsverordnung nach § 61a Absatz 2 Satz 1 in Verbindung mit § 34c Absatz 3, mit § 34g Absatz 1 Satz 1 oder Absatz 2 Satz 1 Nummer 1, 2 oder 4 oder Satz 2, mit § 34j Absatz 1 Nummer 1 oder 3 oder Absatz 2 oder einer vollziehbaren Anordnung auf Grund dieser Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
+9. einer Rechtsverordnung nach § 61a Absatz 2 Satz 1 in Verbindung mit § 34c Absatz 3, mit § 34g Absatz 1 Satz 1 oder Absatz 2 Satz 1 Nummer 1, 2 oder 4 oder Satz 2, mit § 34j Absatz 1 Nummer 1 oder 3 oder Absatz 2 oder mit § 34l Absatz 1 Nummer 2 oder einer vollziehbaren Anordnung auf Grund dieser Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
 
 (3) Ordnungswidrig handelt ferner, wer vorsätzlich oder fahrlässig
 
@@ -1840,7 +2605,15 @@ Die Befugnis zur Führung des Meistertitels in Verbindung mit einer anderen Beze
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1. einer vollziehbaren Anordnunga)nach § 35 Abs. 1 Satz 1 oder 2,b)nach § 35 Abs. 7a Satz 1, 3 in Verbindung mit Abs. 1 Satz 1 oder 2 oderc)nach § 35 Abs. 9 in Verbindung mit den in den Buchstaben a oder b genannten Vorschriftenzuwiderhandelt, nach § 35 Abs. 1 Satz 1 oder 2, nach § 35 Abs. 7a Satz 1, 3 in Verbindung mit Abs. 1 Satz 1 oder 2 oder nach § 35 Abs. 9 in Verbindung mit den in den Buchstaben a oder b genannten Vorschriften
+1. einer vollziehbaren Anordnung
+
+a) nach § 35 Abs. 1 Satz 1 oder 2,
+
+b) nach § 35 Abs. 7a Satz 1, 3 in Verbindung mit Abs. 1 Satz 1 oder 2 oder
+
+c) nach § 35 Abs. 9 in Verbindung mit den in den Buchstaben a oder b genannten Vorschriften
+
+zuwiderhandelt,
 
 1a. einer mit einer Erlaubnis nach § 35 Abs. 2, auch in Verbindung mit Abs. 9, verbundenen vollziehbaren Auflage zuwiderhandelt oder
 
@@ -1852,7 +2625,15 @@ Die Befugnis zur Führung des Meistertitels in Verbindung mit einer anderen Beze
 
 1a. entgegen § 7 Absatz 1 Satz 1, auch in Verbindung mit Satz 2, oder § 11b Absatz 6 Satz 2 oder 3 eine Mitteilung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig macht,
 
-2. entgegen a)§ 13a Absatz 1 Satz 1 oder Absatz 6 Satz 2,b)§ 14 Absatz 1 Satz 1, auch in Verbindung mit Satz 2, Absatz 2 oder einer Rechtsverordnung nach § 14 Absatz 14 Satz 2 Nummer 1, oderc)§ 14 Absatz 3 Satz 1eine Anzeige nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet, § 13a Absatz 1 Satz 1 oder Absatz 6 Satz 2, § 14 Absatz 1 Satz 1, auch in Verbindung mit Satz 2, Absatz 2 oder einer Rechtsverordnung nach § 14 Absatz 14 Satz 2 Nummer 1, oder § 14 Absatz 3 Satz 1
+2. entgegen
+
+a) § 13a Absatz 1 Satz 1 oder Absatz 6 Satz 2,
+
+b) § 14 Absatz 1 Satz 1, auch in Verbindung mit Satz 2, Absatz 2 oder einer Rechtsverordnung nach § 14 Absatz 14 Satz 2 Nummer 1, oder
+
+c) § 14 Absatz 3 Satz 1
+
+eine Anzeige nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet,
 
 3. entgegen § 14 Absatz 3 Satz 2 oder Satz 3 eine dort genannte Angabe nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig anbringt,
 
@@ -1864,7 +2645,11 @@ Die Befugnis zur Führung des Meistertitels in Verbindung mit einer anderen Beze
 
 7. einer vollziehbaren Auflage nach § 69a Abs. 2, auch in Verbindung mit § 60b Abs. 2 erster Halbsatz, zuwiderhandelt,
 
-8. einer vollziehbaren Anordnung nach § 70a Abs. 1, auch in Verbindung mit § 60b Abs. 2, zuwiderhandelt, durch die die Teilnahme an einer dort genannten Veranstaltunga)zum Zwecke der Ausübung einer Tätigkeit nach § 34f Absatz 1 Satz 1 oder § 34h Absatz 1 Satz 1 oderb)zum Zwecke der Ausübung einer sonstigen gewerbsmäßigen Tätigkeit untersagt wird, zum Zwecke der Ausübung einer Tätigkeit nach § 34f Absatz 1 Satz 1 oder § 34h Absatz 1 Satz 1 oder zum Zwecke der Ausübung einer sonstigen gewerbsmäßigen Tätigkeit untersagt wird,
+8. einer vollziehbaren Anordnung nach § 70a Abs. 1, auch in Verbindung mit § 60b Abs. 2, zuwiderhandelt, durch die die Teilnahme an einer dort genannten Veranstaltung
+
+a) zum Zwecke der Ausübung einer Tätigkeit nach § 34f Absatz 1 Satz 1 oder § 34h Absatz 1 Satz 1 oder
+
+b) zum Zwecke der Ausübung einer sonstigen gewerbsmäßigen Tätigkeit untersagt wird,
 
 9. entgegen § 70a Abs. 3 das Versteigerergewerbe auf einer Veranstaltung im Sinne der §§ 64 bis 68 ausübt,
 
@@ -1872,7 +2657,7 @@ Die Befugnis zur Führung des Meistertitels in Verbindung mit einer anderen Beze
 
 11. einer Rechtsverordnung nach § 71b Abs. 2 Satz 1 in Verbindung mit § 34a Abs. 2, § 34b Abs. 8, § 34e Absatz 1 Satz 1 Nummer 2, 4 oder 7, Absatz 2 oder 3 oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
 
-11a. einer Rechtsverordnung nach § 71b Abs. 2 Satz 1 in Verbindung mit § 34c Abs. 3, § 34g Absatz 1 Satz 1 oder Absatz 2 Satz 1 Nummer 1, 2 oder Nummer 4 oder Satz 2 oder § 34j oder einer vollziehbaren Anordnung auf Grund dieser Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist oder
+11a. einer Rechtsverordnung nach § 71b Abs. 2 Satz 1 in Verbindung mit § 34c Abs. 3, § 34g Absatz 1 Satz 1 oder Absatz 2 Satz 1 Nummer 1, 2 oder Nummer 4 oder Satz 2, § 34j oder § 34l Absatz 1 Nummer 1, 2 oder 4 Buchstabe b oder Absatz 2 oder einer vollziehbaren Anordnung auf Grund dieser Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist oder
 
 12. entgegen einer nach § 133 Abs. 2 Satz 1 ergangenen Rechtsverordnung die Berufsbezeichnung "Baumeister" oder eine Berufsbezeichnung führt, die das Wort "Baumeister" enthält und auf eine Tätigkeit im Baugewerbe hinweist.
 
@@ -1898,6 +2683,8 @@ Die Befugnis zur Führung des Meistertitels in Verbindung mit einer anderen Beze
 
 2. Edelsteine, Schmucksteine, synthetische Steine oder Perlen
 
+zu erwerben.
+
 (2) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig Gegenstände der in Absatz 1 bezeichneten Art von Minderjährigen gewerbsmäßig erwirbt. Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu fünftausend Euro geahndet werden.
 
 ### § 147b — Verletzung von Vorschriften über die Insolvenzsicherung bei Pauschalreisen und verbundenen Reiseleistungen
@@ -1907,6 +2694,8 @@ Die Befugnis zur Führung des Meistertitels in Verbindung mit einer anderen Beze
 1. entgegen § 651t Nummer 1, auch in Verbindung mit § 651u Absatz 1 Satz 1 oder § 651w Absatz 3 Satz 4, oder
 
 2. entgegen § 651t Nummer 2, auch in Verbindung mit § 651u Absatz 1 Satz 1, § 651v Absatz 2 Satz 1 oder § 651w Absatz 3 Satz 4,
+
+des Bürgerlichen Gesetzbuchs eine Rückbeförderung vereinbart oder eine Zahlung fordert oder annimmt.
 
 (2) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nummer 1 mit einer Geldbuße bis zu dreißigtausend Euro, in den Fällen des Absatzes 1 Nummer 2 mit einer Geldbuße bis zu fünftausend Euro geahndet werden.
 
@@ -1922,7 +2711,7 @@ Die Befugnis zur Führung des Meistertitels in Verbindung mit einer anderen Beze
 
 ### § 147d — Verletzung von Vorschriften über die digitale operationale Resilienz durch Versicherungsvermittler nach § 34d Absatz 1, Versicherungsberater nach § 34d Absatz 2 und Versicherungsvermittler in Nebentätigkeit nach § 34d Absatz 6
 
-(1) Ordnungswidrig handelt, wer als Person im Anwendungsbereich dieses Gesetzes gegen die Verordnung (EU) 2022/2554 des Europäischen Parlaments und des Rates vom 14. Dezember 2022 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU)
+(1) Ordnungswidrig handelt, wer als Person im Anwendungsbereich dieses Gesetzes gegen die Verordnung (EU) 2022/2554 des Europäischen Parlaments und des Rates vom 14. Dezember 2022 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011 (ABl. L 333 vom 27.12.2022, S. 1) verstößt, indem er vorsätzlich oder fahrlässig,
 
 1. einer vollziehbaren Anordnung nach Artikel 6 Absatz 5 Satz 3, Artikel 28 Absatz 3 Unterabsatz 4 oder Artikel 42 Absatz 6 Satz 1 zuwiderhandelt,
 
@@ -1962,6 +2751,8 @@ Ist eine Ordnungswidrigkeit nach § 144 Absatz 1 Nummer 1 Buchstabe d oder Absat
 
 2. Gegenstände, die zu ihrer Begehung oder Vorbereitung gebraucht worden oder bestimmt gewesen sind,
 
+eingezogen werden. § 23 des Gesetzes über Ordnungswidrigkeiten ist anzuwenden.
+
 ## Titel XI: Gewerbezentralregister
 
 ### § 149 — Einrichtung eines Gewerbezentralregisters
@@ -1970,13 +2761,33 @@ Ist eine Ordnungswidrigkeit nach § 144 Absatz 1 Nummer 1 Buchstabe d oder Absat
 
 (2) In das Register sind einzutragen
 
-1. die vollziehbaren und die nicht mehr anfechtbaren Entscheidungen einer Verwaltungsbehörde, durch die wegen Unzuverlässigkeit oder Ungeeignetheita)ein Antrag auf Zulassung (Erlaubnis, Genehmigung, Konzession, Bewilligung) zu einem Gewerbe oder einer sonstigen wirtschaftlichen Unternehmung abgelehnt oder eine erteilte Zulassung zurückgenommen oder widerrufen,b)die Ausübung eines Gewerbes, die Tätigkeit als Vertretungsberechtigter einer Gewerbetreibenden oder als mit der Leitung eines Gewerbebetriebes beauftragte Person oder der Betrieb oder die Leitung einer sonstigen wirtschaftlichen Unternehmung untersagt,c)ein Antrag auf Erteilung eines Befähigungsscheines nach § 20 des Sprengstoffgesetzes abgelehnt oder ein erteilter Befähigungsschein entzogen,d)im Rahmen eines Gewerbebetriebes oder einer sonstigen wirtschaftlichen Unternehmung die Befugnis zur Einstellung oder Ausbildung von Auszubildenden entzogen oder die Beschäftigung, Beaufsichtigung, Anweisung oder Ausbildung von Kindern und Jugendlichen verboten odere)die Führung von Kraftverkehrsgeschäften untersagt ein Antrag auf Zulassung (Erlaubnis, Genehmigung, Konzession, Bewilligung) zu einem Gewerbe oder einer sonstigen wirtschaftlichen Unternehmung abgelehnt oder eine erteilte Zulassung zurückgenommen oder widerrufen, die Ausübung eines Gewerbes, die Tätigkeit als Vertretungsberechtigter einer Gewerbetreibenden oder als mit der Leitung eines Gewerbebetriebes beauftragte Person oder der Betrieb oder die Leitung einer sonstigen wirtschaftlichen Unternehmung untersagt, ein Antrag auf Erteilung eines Befähigungsscheines nach § 20 des Sprengstoffgesetzes abgelehnt oder ein erteilter Befähigungsschein entzogen, im Rahmen eines Gewerbebetriebes oder einer sonstigen wirtschaftlichen Unternehmung die Befugnis zur Einstellung oder Ausbildung von Auszubildenden entzogen oder die Beschäftigung, Beaufsichtigung, Anweisung oder Ausbildung von Kindern und Jugendlichen verboten oder die Führung von Kraftverkehrsgeschäften untersagt wird,
+1. die vollziehbaren und die nicht mehr anfechtbaren Entscheidungen einer Verwaltungsbehörde, durch die wegen Unzuverlässigkeit oder Ungeeignetheit
+
+a) ein Antrag auf Zulassung (Erlaubnis, Genehmigung, Konzession, Bewilligung) zu einem Gewerbe oder einer sonstigen wirtschaftlichen Unternehmung abgelehnt oder eine erteilte Zulassung zurückgenommen oder widerrufen,
+
+b) die Ausübung eines Gewerbes, die Tätigkeit als Vertretungsberechtigter einer Gewerbetreibenden oder als mit der Leitung eines Gewerbebetriebes beauftragte Person oder der Betrieb oder die Leitung einer sonstigen wirtschaftlichen Unternehmung untersagt,
+
+c) ein Antrag auf Erteilung eines Befähigungsscheines nach § 20 des Sprengstoffgesetzes abgelehnt oder ein erteilter Befähigungsschein entzogen,
+
+d) im Rahmen eines Gewerbebetriebes oder einer sonstigen wirtschaftlichen Unternehmung die Befugnis zur Einstellung oder Ausbildung von Auszubildenden entzogen oder die Beschäftigung, Beaufsichtigung, Anweisung oder Ausbildung von Kindern und Jugendlichen verboten oder
+
+e) die Führung von Kraftverkehrsgeschäften untersagt
+
+wird,
 
 2. Verzichte auf eine Zulassung zu einem Gewerbe oder einer sonstigen wirtschaftlichen Unternehmung während eines Rücknahme- oder Widerrufsverfahrens wegen Unzuverlässigkeit oder Ungeeignetheit,
 
-3. rechtskräftige Bußgeldentscheidungen, insbesondere auch solche wegen einer Steuerordnungswidrigkeit, die aufgrund von Taten ergangen sind, diea)bei oder in Zusammenhang mit der Ausübung eines Gewerbes oder dem Betrieb einer sonstigen wirtschaftlichen Unternehmung oderb)bei der Tätigkeit in einem Gewerbe oder einer sonstigen wirtschaftlichen Unternehmung von einem Vertreter oder Beauftragten im Sinne des § 9 des Gesetzes über Ordnungswidrigkeiten oder von einer Person, die in einer Rechtsvorschrift ausdrücklich als Verantwortlicher bezeichnet ist, bei oder in Zusammenhang mit der Ausübung eines Gewerbes oder dem Betrieb einer sonstigen wirtschaftlichen Unternehmung oder bei der Tätigkeit in einem Gewerbe oder einer sonstigen wirtschaftlichen Unternehmung von einem Vertreter oder Beauftragten im Sinne des § 9 des Gesetzes über Ordnungswidrigkeiten oder von einer Person, die in einer Rechtsvorschrift ausdrücklich als Verantwortlicher bezeichnet ist, begangen worden sind, wenn die Geldbuße mehr als 200 Euro beträgt,
+3. rechtskräftige Bußgeldentscheidungen, insbesondere auch solche wegen einer Steuerordnungswidrigkeit, die aufgrund von Taten ergangen sind, die
+
+a) bei oder in Zusammenhang mit der Ausübung eines Gewerbes oder dem Betrieb einer sonstigen wirtschaftlichen Unternehmung oder
+
+b) bei der Tätigkeit in einem Gewerbe oder einer sonstigen wirtschaftlichen Unternehmung von einem Vertreter oder Beauftragten im Sinne des § 9 des Gesetzes über Ordnungswidrigkeiten oder von einer Person, die in einer Rechtsvorschrift ausdrücklich als Verantwortlicher bezeichnet ist,
+
+begangen worden sind, wenn die Geldbuße mehr als 200 Euro beträgt,
 
 4. rechtskräftige strafgerichtliche Verurteilungen wegen einer Straftat nach den §§ 10 und 11 des Schwarzarbeitsbekämpfungsgesetzes, nach den §§ 15 und 15a des Arbeitnehmerüberlassungsgesetzes oder nach § 266a Abs. 1, 2 und 4 des Strafgesetzbuches, die bei oder im Zusammenhang mit der Ausübung eines Gewerbes oder dem Betrieb einer sonstigen wirtschaftlichen Unternehmung begangen worden ist, wenn auf Freiheitsstrafe von mehr als drei Monaten oder Geldstrafe von mehr als 90 Tagessätzen erkannt worden ist.
+
+Von der Eintragung sind Entscheidungen und Verzichte ausgenommen, die nach § 28 des Straßenverkehrsgesetzes in das Fahreignungsregister einzutragen sind.
 
 (3) Gerichte und Behörden teilen der Registerbehörde die in Absatz 2 genannten Entscheidungen und Tatsachen mit. Stellen sie fest, dass die mitgeteilten Daten unrichtig sind, haben sie der Registerbehörde dies und, soweit und sobald sie bekannt sind, die richtigen Daten unverzüglich anzugeben. Stellt die Registerbehörde eine Unrichtigkeit fest, hat sie die richtigen Daten der mitteilenden Stelle zu übermitteln oder die mitteilende Stelle zu ersuchen, die richtigen Daten mitzuteilen. In beiden Fällen hat die Registerbehörde die unrichtige Eintragung zu berichtigen. Die mitteilende Stelle sowie Stellen, denen nachweisbar eine unrichtige Auskunft erteilt worden ist, sind hiervon zu unterrichten, sofern es sich nicht um eine offenbare Unrichtigkeit handelt. Die Unterrichtung der mitteilenden Stelle unterbleibt, wenn seit Eingang der Mitteilung nach Satz 1 mehr als fünf Jahre verstrichen sind. Die Frist verlängert sich bei Verurteilungen zu Freiheitsstrafe um deren Dauer.
 
@@ -1994,17 +2805,31 @@ Ist eine Ordnungswidrigkeit nach § 144 Absatz 1 Nummer 1 Buchstabe d oder Absat
 
 (5) Für die Vorbereitung der Entscheidung über einen Antrag auf Zulassung zu einem Gewerbe oder einer sonstigen wirtschaftlichen Unternehmung, auf öffentliche Bestellung und Vereidigung nach § 36, auf Erteilung eines Befähigungsscheins nach § 20 des Sprengstoffgesetzes oder zur Überprüfung der Zuverlässigkeit nach § 38 Abs. 1 kann die Auskunft auch zur Vorlage bei einer Behörde beantragt werden. Dies gilt auch für Zwecke einer Zuverlässigkeitsüberprüfung durch die Bundesanstalt für Finanzdienstleistungsaufsicht. Wird die Auskunft zur Vorlage bei einer Behörde beantragt, ist sie der Behörde unmittelbar zu übersenden.
 
-### § 150a — Auskunft an Behörden oder öffentliche Auftraggeber
+### § 150a — Auskunft an Behörden
 
 (1) Auskünfte aus dem Register werden für
 
-1. die Verfolgung wegen einera)in § 148 Nr. 1,b)in § 404 Abs. 1, 2 Nr. 3 des Dritten Buches Sozialgesetzbuch, in § 8 Abs. 1 des Schwarzarbeitsbekämpfungsgesetzes, § 21 Absatz 1 Nummer 1 bis 10, 12 und 13 sowie Absatz 2 des Mindestlohngesetzes, in § 23 Absatz 1 Nummer 1 bis 11 und 13 sowie Absatz 2 des Arbeitnehmer-Entsendegesetzes und in § 16 Abs. 1 bis 2 des Arbeitnehmerüberlassungsgesetzes in § 148 Nr. 1, in § 404 Abs. 1, 2 Nr. 3 des Dritten Buches Sozialgesetzbuch, in § 8 Abs. 1 des Schwarzarbeitsbekämpfungsgesetzes, § 21 Absatz 1 Nummer 1 bis 10, 12 und 13 sowie Absatz 2 des Mindestlohngesetzes, in § 23 Absatz 1 Nummer 1 bis 11 und 13 sowie Absatz 2 des Arbeitnehmer-Entsendegesetzes und in § 16 Abs. 1 bis 2 des Arbeitnehmerüberlassungsgesetzes bezeichneten Ordnungswidrigkeit,
+1. die Verfolgung wegen einer
 
-2. die Vorbereitunga)der Entscheidung über die in § 149 Absatz 2 Satz 1 Nr. 1 Buchstabe a und c bezeichneten Anträge,b)der übrigen in § 149 Absatz 2 Satz 1 Nr. 1 Buchstabe a bis e bezeichneten Entscheidungen,c)von Verwaltungsentscheidungen auf Grund des Straßenverkehrsgesetzes, des Fahrlehrergesetzes, des Fahrpersonalgesetzes, des Binnenschiffahrtsaufgabengesetzes oder der auf Grund dieser Gesetze erlassenen Rechtsvorschriften über Eintragungen, die das Personenbeförderungsgesetz oder das Güterkraftverkehrsgesetz betreffen, der Entscheidung über die in § 149 Absatz 2 Satz 1 Nr. 1 Buchstabe a und c bezeichneten Anträge, der übrigen in § 149 Absatz 2 Satz 1 Nr. 1 Buchstabe a bis e bezeichneten Entscheidungen, von Verwaltungsentscheidungen auf Grund des Straßenverkehrsgesetzes, des Fahrlehrergesetzes, des Fahrpersonalgesetzes, des Binnenschiffahrtsaufgabengesetzes oder der auf Grund dieser Gesetze erlassenen Rechtsvorschriften über Eintragungen, die das Personenbeförderungsgesetz oder das Güterkraftverkehrsgesetz betreffen,
+a) in § 148 Nr. 1,
+
+b) in § 404 Abs. 1, 2 Nr. 3 des Dritten Buches Sozialgesetzbuch, in § 8 Abs. 1 des Schwarzarbeitsbekämpfungsgesetzes, § 21 Absatz 1 Nummer 1 bis 10, 12 und 13 sowie Absatz 2 des Mindestlohngesetzes, in § 23 Absatz 1 Nummer 1 bis 11 und 13 sowie Absatz 2 des Arbeitnehmer-Entsendegesetzes und in § 16 Abs. 1 bis 2 des Arbeitnehmerüberlassungsgesetzes
+
+bezeichneten Ordnungswidrigkeit,
+
+2. die Vorbereitung
+
+a) der Entscheidung über die in § 149 Absatz 2 Satz 1 Nr. 1 Buchstabe a und c bezeichneten Anträge,
+
+b) der übrigen in § 149 Absatz 2 Satz 1 Nr. 1 Buchstabe a bis e bezeichneten Entscheidungen,
+
+c) von Verwaltungsentscheidungen auf Grund des Straßenverkehrsgesetzes, des Fahrlehrergesetzes, des Fahrpersonalgesetzes, des Binnenschiffahrtsaufgabengesetzes oder der auf Grund dieser Gesetze erlassenen Rechtsvorschriften über Eintragungen, die das Personenbeförderungsgesetz oder das Güterkraftverkehrsgesetz betreffen,
 
 3. die Vorbereitung von Rechtsvorschriften und allgemeinen Verwaltungsvorschriften, insoweit nur in anonymisierter Form,
 
 4. (weggefallen)
+
+erteilt. Auskunftsberechtigt sind die Behörden, denen die in Satz 1 bezeichneten Aufgaben obliegen.
 
 (2) Auskünfte aus dem Register werden ferner
 
@@ -2023,6 +2848,8 @@ Ist eine Ordnungswidrigkeit nach § 144 Absatz 1 Nummer 1 Buchstabe d oder Absat
 7. der Zentralstelle für Sanktionsdurchsetzung,
 
 8. der Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen zur Wahrnehmung ihrer Aufgaben nach Kapitel 2 des Postgesetzes über die in § 149 Absatz 2 Satz 1 Nummer 3 bezeichneten Eintragungen
+
+erteilt.
 
 (3) Auskünfte über Bußgeldentscheidungen wegen einer Steuerordnungswidrigkeit dürfen nur in den in Absatz 1 Satz 1 Nr. 1 und 2 genannten Fällen erteilt werden.
 
@@ -2054,7 +2881,7 @@ Ist eine Ordnungswidrigkeit nach § 144 Absatz 1 Nummer 1 Buchstabe d oder Absat
 
 ### § 150c — Auskunft an ausländische sowie über- und zwischenstaatliche Stellen
 
-(1) Ersuchen von Stellen eines anderen Staates sowie von über- und zwischenstaatlichen Stellen um Erteilung einer Auskunft aus dem Register werden nach den hierfür geltenden völkerrechtlichen Verträgen, soweit an ihnen nach Artikel 59 Absatz 2 Satz 1 des Grundgesetzes die gesetzgebenden Körperschaften mitgewirkt haben, von der Registerbehörde ausgeführt und mit Zustimmung des Bundesministeriums der Justiz bewilligt. Die Übermittlung personenbezogener Daten muss im Einklang mit Kapitel V der Verordnung (EU) 2016/679 und den sonstigen allgemeinen datenschutzrechtlichen Vorschriften stehen.
+(1) Ersuchen von Stellen eines anderen Staates sowie von über- und zwischenstaatlichen Stellen um Erteilung einer Auskunft aus dem Register werden nach den hierfür geltenden völkerrechtlichen Verträgen, soweit an ihnen nach Artikel 59 Absatz 2 Satz 1 des Grundgesetzes die gesetzgebenden Körperschaften mitgewirkt haben, von der Registerbehörde ausgeführt und mit Zustimmung des Bundesministeriums der Justiz und für Verbraucherschutz bewilligt. Die Übermittlung personenbezogener Daten muss im Einklang mit Kapitel V der Verordnung (EU) 2016/679 und den sonstigen allgemeinen datenschutzrechtlichen Vorschriften stehen.
 
 (2) Ersuchen eines anderen Mitgliedstaates der Europäischen Union um Erteilung einer Auskunft werden von der Registerbehörde ausgeführt und bewilligt. Die Auskunft kann, soweit kein völkerrechtlicher Vertrag im Sinne des Absatzes 1 vorliegt, dem ersuchenden Mitgliedstaat für die gleichen Zwecke und in gleichem Umfang wie gegenüber vergleichbaren deutschen Stellen erteilt werden. Der ausländische Empfänger ist darauf hinzuweisen, dass er die Auskunft nur zu dem Zweck verwenden darf, für den sie erteilt worden ist. Die Auskunftserteilung unterbleibt, wenn sie in Widerspruch zur Charta der Grundrechte der Europäischen Union steht.
 
@@ -2092,6 +2919,8 @@ Ist eine Ordnungswidrigkeit nach § 144 Absatz 1 Nummer 1 Buchstabe d oder Absat
 
 2. Familienname, Geburtsname, Vornamen, Geburtsort sowie Geburtsdatum, Staatsangehörigkeit und Anschrift.
 
+Lässt das elektronische Speicher- und Verarbeitungsmedium die Übermittlung des Geburtsnamens nicht zu, ist der Geburtsname im Antrag anzugeben und nachzuweisen. Bei der Datenübermittlung ist ein dem jeweiligen Stand der Technik entsprechendes sicheres Verfahren zu verwenden, das die Vertraulichkeit und Integrität des elektronisch übermittelten Datensatzes gewährleistet.
+
 (3) Vorzulegende Nachweise sind gleichzeitig mit dem Antrag elektronisch einzureichen und ihre Echtheit sowie inhaltliche Richtigkeit sind an Eides statt zu versichern. Bei vorzulegenden Schriftstücken kann die Registerbehörde im Einzelfall die Vorlage des Originals verlangen.
 
 (4) Die näheren Einzelheiten des elektronischen Verfahrens regelt die Registerbehörde. Im Übrigen gilt § 150 entsprechend.
@@ -2109,6 +2938,8 @@ Die Einrichtung eines automatisierten Anfrage- und Auskunftsverfahrens für die 
 1. dem Vertretungsberechtigten einer juristischen Person,
 
 2. der mit der Leitung des Betriebs oder einer Zweigniederlassung beauftragten Person,
+
+die unzuverlässig oder ungeeignet sind, vorzunehmen, in den Fällen des § 149 Absatz 2 Satz 1 Nr. 1 Buchstabe b jedoch nur, sofern der betroffenen Person die Ausübung eines Gewerbes oder die Tätigkeit als Vertretungsberechtigter eines Gewerbetreibenden oder als mit der Leitung eines Gewerbebetriebes beauftragte Person nicht selbst untersagt worden ist.
 
 (2) Wird eine nach § 149 Absatz 2 Satz 1 Nr. 1 eingetragene vollziehbare Entscheidung unanfechtbar, so ist dies in das Register einzutragen.
 
@@ -2142,6 +2973,8 @@ Die Einrichtung eines automatisierten Anfrage- und Auskunftsverfahrens für die 
 
 2. von fünf Jahren in den übrigen Fällen
 
+zu tilgen.
+
 (2) Eintragungen nach § 149 Absatz 2 Satz 1 Nr. 4 sind nach Ablauf einer Frist von fünf Jahren zu tilgen. Ohne Rücksicht auf den Lauf der Frist nach Satz 1 wird eine Eintragung getilgt, wenn die Eintragung im Zentralregister getilgt ist.
 
 (3) Der Lauf der Frist beginnt bei Eintragungen nach Absatz 1 mit der Rechtskraft der Entscheidung, bei Eintragungen nach Absatz 2 mit dem Tag des ersten Urteils. Dieser Zeitpunkt bleibt auch maßgebend, wenn eine Entscheidung im Wiederaufnahmeverfahren rechtskräftig abgeändert worden ist.
@@ -2170,9 +3003,11 @@ Soweit dies zur Durchführung der Aufgaben der Registerbehörde, insbesondere na
 
 3. von Ausländerbehörden und Standesämtern.
 
+Im Rahmen eines solchen Auskunftsersuchens darf die Registerbehörde den ersuchten öffentlichen Stellen die hierzu erforderlichen personenbezogenen Daten übermitteln. Die ersuchten öffentlichen Stellen haben die von der Registerbehörde übermittelten personenbezogenen Daten spätestens nach Erteilung der Auskunft unverzüglich zu löschen.
+
 ### § 153c — Verwaltungsvorschriften
 
-Die näheren Bestimmungen über den Aufbau des Registers trifft das Bundesministerium der Justiz im Einvernehmen mit dem Bundesministerium für Wirtschaft und Klimaschutz. Soweit die Bestimmungen die Erfassung und Aufbereitung der Daten sowie die Auskunftserteilung betreffen, werden sie von der Bundesregierung mit Zustimmung des Bundesrates getroffen.
+Die näheren Bestimmungen über den Aufbau des Registers trifft das Bundesministerium der Justiz und für Verbraucherschutz im Einvernehmen mit dem Bundesministerium für Wirtschaft und Energie. Soweit die Bestimmungen die Erfassung und Aufbereitung der Daten sowie die Auskunftserteilung betreffen, werden sie von der Bundesregierung mit Zustimmung des Bundesrates getroffen.
 
 ## -: Schlußbestimmungen
 
@@ -2196,9 +3031,9 @@ Die näheren Bestimmungen über den Aufbau des Registers trifft das Bundesminist
 
 (5) Die Senate der Länder Berlin, Bremen und Hamburg werden ermächtigt, zuständige öffentliche Stellen oder zuständige Behörden von mehreren Verwaltungseinheiten für Zwecke der Datenverarbeitung als einheitliche Stelle oder Behörde zu bestimmen.
 
-### § 155a — Versagung der Auskunft zu Zwecken des Zeugenschutzes
+### § 155a — Maßnahmen zu Zwecken des Zeugenschutzes
 
-Für die Versagung der Auskunft zu Zwecken des Zeugenschutzes gilt § 44a des Bundeszentralregistergesetzes entsprechend.
+§ 44a des Bundeszentralregistergesetzes gilt entsprechend.
 
 ### § 156 — Übergangsregelungen zu den §§ 34d und 34e
 
@@ -2266,7 +3101,21 @@ Für die Versagung der Auskunft zu Zwecken des Zeugenschutzes gilt § 44a des Bu
 
 (2) § 14 Absatz 4 Satz 2 ist bis zu dem Tag, an dem das Bundesministerium für Wirtschaft und Klimaschutz im Bundesgesetzblatt bekannt gibt, dass die technischen und organisatorischen Voraussetzungen für die automatisierte und medienbruchfreie Übermittlung der Daten aus der steuerlichen Abmeldung von den Finanzbehörden an die Gewerbebehörden bundesweit vorliegen, in der bis zum 31. Dezember 2022 geltenden Fassung anzuwenden.
 
-### Anlage — (zu § 36 Absatz 4a Satz 1)
+### § 162 — Übergangsregelungen zu § 34k
+
+(1) Gewerbetreibende, die vor dem 20. November 2026 eine Erlaubnis nach § 34c Absatz 1 Satz 1 in der bis zum 19. November 2026 geltenden Fassung haben, welche zur Vermittlung des Abschlusses von Darlehensverträgen berechtigt, und die Verbraucherdarlehensverträge oder Finanzierungshilfen im Sinne des § 34k Absatz 1 weiterhin vermitteln wollen, müssen bis zum Ablauf des 31. Mai 2027 eine Erlaubnis als Darlehensvermittler nach § 34k Absatz 1 beantragen und sich selbst sowie die nach § 34k Absatz 8 Nummer 1 einzutragenden Personen unverzüglich nach Erlaubniserteilung in dem Register nach § 11a Absatz 1 Satz 1 registrieren lassen.
+
+(2) Bei Gewerbetreibenden nach Absatz 1 erfolgt in der Regel keine Prüfung der Zuverlässigkeit und der Vermögensverhältnisse nach § 34k Absatz 3 Satz 1 Nummer 1 und 2. Die bisherige Erlaubnis nach § 34c Absatz 1 Satz 1 für die Vermittlung von Darlehensverträgen ist der Erlaubnisbehörde auf Anforderung vorzulegen. Die Erlaubnis nach § 34c Absatz 1 Satz 1, soweit sie zur Vermittlung von Darlehensverträgen berechtigt, erlischt mit der bestandskräftigen Entscheidung über den Erlaubnisantrag nach § 34k Absatz 1, spätestens aber mit Ablauf des 19. November 2027. Bis zu diesem Zeitpunkt gilt die Erlaubnis nach § 34c Absatz 1 Satz 1, soweit sie zur Vermittlung von Darlehensverträgen berechtigt, als Erlaubnis nach § 34k Absatz 1 fort. Sofern Gewerbetreibende, die am 20. November 2026 über eine Erlaubnis nach § 34c Absatz 1 Satz 1 als Darlehensvermittler verfügen, bis zum Ablauf des 31. Mai 2027 keine Erlaubnis nach § 34k Absatz 1 beantragt haben, erlischt die bestehende Erlaubnis nach § 34c Absatz 1 Satz 1, soweit sie zur Vermittlung von Darlehensverträgen berechtigt, mit Ablauf des 19. November 2027.
+
+(3) Gewerbetreibende nach Absatz 1, die seit dem 1. Januar 2021 ununterbrochen selbständig oder unselbständig als Darlehensvermittler im Sinne des § 34c Absatz 1 Satz 1 tätig waren, bedürfen keiner Sachkundeprüfung nach § 34k Absatz 3 Satz 1 Nummer 3, wenn sie die Erlaubnis nach § 34k Absatz 1 bis zum Ablauf des 31. Mai 2027 beantragen und die ununterbrochene Tätigkeit nachweisen.
+
+(4) Gewerbetreibende nach § 34k Absatz 1, die lediglich zur Finanzierung der von ihnen abgeschlossenen Warenverkäufe oder zu erbringenden Dienstleistungen den Abschluss von Darlehensverträgen vermitteln oder die Gelegenheit zum Abschluss solcher Verträge nachweisen und die nicht als Kleinstunternehmen oder kleine oder mittlere Unternehmen im Sinne der Empfehlung 2003/361/EG gelten, müssen bis zum Ablauf des 31. Mai 2027 eine Erlaubnis als Darlehensvermittler nach § 34k Absatz 1 beantragen und sich selbst sowie die nach § 34k Absatz 8 Nummer 1 einzutragenden Personen unverzüglich nach Erlaubniserteilung in dem Register nach § 11a Absatz 1 Satz 1 registrieren lassen. Bei Antragstellung bis zum Ablauf des 31. Mai 2027 dürfen Gewerbetreibende nach Satz 1 die Tätigkeit nach § 34k Absatz 1 bis zum Abschluss des Erlaubnisverfahrens auch ohne die Erlaubnis nach § 34k Absatz 1 ausüben. Absatz 3 gilt entsprechend.
+
+### Anlage — (zu § 36 Absatz 4a Satz 1) Verhältnismäßigkeitsprüfung vor Erlass neuer Berufsreglementierungen
+
+(Fundstelle: BGBl. 2024 I Nr. 12, S. 11 – 13)
+
+I. Begriffsbestimmungen
 
 Im Rahmen dieser Anlage bezeichnen die Begriffe
 
@@ -2278,14 +3127,102 @@ Im Rahmen dieser Anlage bezeichnen die Begriffe
 
 4. „vorbehaltene Tätigkeit“ eine Form der Reglementierung eines Berufs, bei der der Zugang zu einer beruflichen Tätigkeit oder einer Gruppe von beruflichen Tätigkeiten auf Grund von Rechts- oder Verwaltungsvorschriften unmittelbar oder mittelbar Angehörigen eines reglementierten Berufs vorbehalten wird, die eine bestimmte Berufsqualifikation besitzen, und zwar auch dann, wenn diese Tätigkeit mit anderen reglementierten Berufen geteilt wird.
 
+II. Zu prüfende Kriterien
+
 Eine Vorschrift im Sinne des § 36 Absatz 4 Satz 3
 
 1. darf weder eine direkte noch eine indirekte Diskriminierung auf Grund der Staatsangehörigkeit oder des Wohnsitzes darstellen;
 
-2. muss durch zwingende Ziele des Allgemeininteresses objektiv gerechtfertigt sein; während Gründe, die rein wirtschaftlicher oder verwaltungstechnischer Natur sind, hierbei ausscheiden, kommen insbesondere in Betracht a)die öffentliche Sicherheit und Ordnung,b)die öffentliche Gesundheit,c)die geordnete Rechtspflege,d)der Schutz der Verbraucher und der sonstigen Dienstleistungsempfänger,e)der Schutz der Arbeitnehmer,f)die Lauterkeit des Handelsverkehrs,g)die Betrugsbekämpfung,h)die Verhinderung von Steuerhinterziehung und Steuervermeidung einschließlich der wirksamen Steueraufsicht,i)der Schutz des geistigen Eigentums,j)der Umweltschutz,k)die Sozialpolitik einschließlich des finanziellen Gleichgewichts der sozialen Sicherungssysteme undl)die Kulturpolitik einschließlich des Schutzes des Kulturerbes; die öffentliche Sicherheit und Ordnung, die öffentliche Gesundheit, die geordnete Rechtspflege, der Schutz der Verbraucher und der sonstigen Dienstleistungsempfänger, der Schutz der Arbeitnehmer, die Lauterkeit des Handelsverkehrs, die Betrugsbekämpfung, die Verhinderung von Steuerhinterziehung und Steuervermeidung einschließlich der wirksamen Steueraufsicht, der Schutz des geistigen Eigentums, der Umweltschutz, die Sozialpolitik einschließlich des finanziellen Gleichgewichts der sozialen Sicherungssysteme und die Kulturpolitik einschließlich des Schutzes des Kulturerbes;
+2. muss durch zwingende Ziele des Allgemeininteresses objektiv gerechtfertigt sein; während Gründe, die rein wirtschaftlicher oder verwaltungstechnischer Natur sind, hierbei ausscheiden, kommen insbesondere in Betracht
 
-3. muss zur Erreichung des angestrebten Ziels des Allgemeininteresses geeignet sein und darf nicht über das zur Erreichung dieses Ziels erforderliche Maß hinausgehen; hierbei sind zu berücksichtigen a)die Eigenarten der mit dem angestrebten Ziel verbundenen Risiken, insbesondere der Risiken für Verbraucher und sonstige Dienstleistungsempfänger, für Berufsangehörige und für Dritte;b)die Eignung bereits bestehender spezifischer oder allgemeiner Regelungen, etwa solcher auf dem Gebiet der Produktsicherheit oder des Verbraucherschutzes, das angestrebte Ziel zu erreichen;c)die Eignung der Vorschrift, das angestrebte Ziel angemessen, kohärent und systematisch zu erreichen, wobei insbesondere zu beachten ist, wie solchen Risiken entgegengewirkt werden soll, die bei vergleichbaren Tätigkeiten in ähnlicher Weise identifiziert wurden;d)die Auswirkungen auf den freien Personen- und Dienstleistungsverkehr innerhalb der Europäischen Union, den anderen Vertragsstaaten des Europäischen Wirtschaftsraums und der Schweiz;e)die Auswirkungen auf die Wahlmöglichkeiten der Verbraucher;f)die Auswirkungen auf die Qualität der bereitgestellten Dienstleistungen;g)die Möglichkeit, das angestrebte Ziel mit milderen Mitteln zu erreichen; hierbei ist in dem Fall, in dem die Vorschrift nur durch den Verbraucherschutz gerechtfertigt ist und sich die identifizierten Risiken auf das Verhältnis zwischen den Berufsangehörigen und den Verbrauchern beschränken und sich deshalb nicht negativ auf Dritte auswirken, insbesondere zu prüfen, ob mildere Mittel in Betracht kommen, als eine Tätigkeit einem reglementierten Beruf vorzubehalten;h)die positiven oder negativen Auswirkungen der Vorschrift, wenn sie mit anderen Vorschriften kombiniert wird, die den Zugang zu reglementierten Berufen oder deren Ausübung beschränken; hierbei ist insbesondere zu prüfen, wie die Vorschrift in der Kombination mit anderen Anforderungen zur Erreichung desselben im Allgemeininteresse liegenden Ziels beiträgt und ob sie hierfür notwendig ist; dies gilt insbesondere für folgende Anforderungen: aa)Tätigkeitsvorbehalte, geschützte Berufsbezeichnungen und sonstige Formen der Reglementierung im Sinne des Artikels 3 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG;bb)Verpflichtungen zur kontinuierlichen beruflichen Weiterbildung;cc)Vorgaben zur Berufsorganisation, zu Standesregeln und zur Aufsicht;dd)Pflichtmitgliedschaften in einer Berufsorganisation sowie Registrierungs- und Genehmigungsregelungen, und zwar insbesondere dann, wenn diese den Besitz einer bestimmten Berufsqualifikation implizieren;ee)quantitative Beschränkungen, insbesondere Anforderungen, die die Zahl der Zulassungen zur Ausübung eines Berufs begrenzen oder eine Mindest- oder Höchstzahl derjenigen Arbeitnehmer, Geschäftsführer oder Vertreter festsetzen, die bestimmte Berufsqualifikationen besitzen müssen oder dürfen;ff)Anforderungen an bestimmte Rechtsformen, an Beteiligungsstrukturen oder an die Geschäftsleitung eines Unternehmens, soweit diese Anforderungen unmittelbar mit der Ausübung des reglementierten Berufs zusammenhängen;gg)geografische Beschränkungen, einschließlich solcher Bestimmungen, die den Beruf in einigen Teilen der Bundesrepublik Deutschland in anderer Weise reglementieren als in anderen Teilen;hh)Anforderungen, die die gemeinschaftliche oder partnerschaftliche Ausübung eines reglementierten Berufs beschränken;ii)Unvereinbarkeitsregeln;jj)Anforderungen an den Versicherungsschutz oder andere Mittel des persönlichen oder kollektiven Schutzes in Bezug auf die Berufshaftpflicht;kk)Anforderungen an Sprachkenntnisse, die für die Ausübung des Berufs erforderlich sind;ll)Festlegungen zu Mindest- oder Höchstpreisen;mm)Anforderungen an die Werbung;i)die folgenden Kriterien, sofern sie für die Art oder den Inhalt der neuen oder geänderten Vorschrift relevant sind: aa)der Zusammenhang zwischen dem Umfang der von einem reglementierten Beruf erfassten oder ihm vorbehaltenen Tätigkeiten und der erforderlichen Berufsqualifikation;bb)der Zusammenhang zwischen der Komplexität der betroffenen Aufgaben und der Notwendigkeit einer bestimmten Berufsqualifikation der sie wahrnehmenden Personen, insbesondere in Bezug auf das Niveau, die Eigenart und die Dauer der erforderlichen Ausbildung oder Erfahrung;cc)die Möglichkeit, die berufliche Qualifikation auf alternativen Wegen zu erlangen;dd)die Eignung der einem bestimmten Beruf vorbehaltenen Tätigkeiten, mit anderen Berufen geteilt zu werden;ee)der Grad an Autonomie bei der Ausübung eines reglementierten Berufs und die Auswirkungen von Organisations- und Überwachungsmodalitäten auf die Erreichung des angestrebten Ziels, insbesondere wenn die mit dem Beruf zusammenhängenden Tätigkeiten unter der Kontrolle und Verantwortung einer ordnungsgemäß qualifizierten Fachkraft stehen;ff)die wissenschaftlichen und technologischen Entwicklungen, die die Informationsasymmetrie zwischen Berufsangehörigen und Verbrauchern verringern oder verstärken können; die Eigenarten der mit dem angestrebten Ziel verbundenen Risiken, insbesondere der Risiken für Verbraucher und sonstige Dienstleistungsempfänger, für Berufsangehörige und für Dritte; die Eignung bereits bestehender spezifischer oder allgemeiner Regelungen, etwa solcher auf dem Gebiet der Produktsicherheit oder des Verbraucherschutzes, das angestrebte Ziel zu erreichen; die Eignung der Vorschrift, das angestrebte Ziel angemessen, kohärent und systematisch zu erreichen, wobei insbesondere zu beachten ist, wie solchen Risiken entgegengewirkt werden soll, die bei vergleichbaren Tätigkeiten in ähnlicher Weise identifiziert wurden; die Auswirkungen auf den freien Personen- und Dienstleistungsverkehr innerhalb der Europäischen Union, den anderen Vertragsstaaten des Europäischen Wirtschaftsraums und der Schweiz; die Auswirkungen auf die Wahlmöglichkeiten der Verbraucher; die Auswirkungen auf die Qualität der bereitgestellten Dienstleistungen; die Möglichkeit, das angestrebte Ziel mit milderen Mitteln zu erreichen; hierbei ist in dem Fall, in dem die Vorschrift nur durch den Verbraucherschutz gerechtfertigt ist und sich die identifizierten Risiken auf das Verhältnis zwischen den Berufsangehörigen und den Verbrauchern beschränken und sich deshalb nicht negativ auf Dritte auswirken, insbesondere zu prüfen, ob mildere Mittel in Betracht kommen, als eine Tätigkeit einem reglementierten Beruf vorzubehalten; die positiven oder negativen Auswirkungen der Vorschrift, wenn sie mit anderen Vorschriften kombiniert wird, die den Zugang zu reglementierten Berufen oder deren Ausübung beschränken; hierbei ist insbesondere zu prüfen, wie die Vorschrift in der Kombination mit anderen Anforderungen zur Erreichung desselben im Allgemeininteresse liegenden Ziels beiträgt und ob sie hierfür notwendig ist; dies gilt insbesondere für folgende Anforderungen: aa)Tätigkeitsvorbehalte, geschützte Berufsbezeichnungen und sonstige Formen der Reglementierung im Sinne des Artikels 3 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG;bb)Verpflichtungen zur kontinuierlichen beruflichen Weiterbildung;cc)Vorgaben zur Berufsorganisation, zu Standesregeln und zur Aufsicht;dd)Pflichtmitgliedschaften in einer Berufsorganisation sowie Registrierungs- und Genehmigungsregelungen, und zwar insbesondere dann, wenn diese den Besitz einer bestimmten Berufsqualifikation implizieren;ee)quantitative Beschränkungen, insbesondere Anforderungen, die die Zahl der Zulassungen zur Ausübung eines Berufs begrenzen oder eine Mindest- oder Höchstzahl derjenigen Arbeitnehmer, Geschäftsführer oder Vertreter festsetzen, die bestimmte Berufsqualifikationen besitzen müssen oder dürfen;ff)Anforderungen an bestimmte Rechtsformen, an Beteiligungsstrukturen oder an die Geschäftsleitung eines Unternehmens, soweit diese Anforderungen unmittelbar mit der Ausübung des reglementierten Berufs zusammenhängen;gg)geografische Beschränkungen, einschließlich solcher Bestimmungen, die den Beruf in einigen Teilen der Bundesrepublik Deutschland in anderer Weise reglementieren als in anderen Teilen;hh)Anforderungen, die die gemeinschaftliche oder partnerschaftliche Ausübung eines reglementierten Berufs beschränken;ii)Unvereinbarkeitsregeln;jj)Anforderungen an den Versicherungsschutz oder andere Mittel des persönlichen oder kollektiven Schutzes in Bezug auf die Berufshaftpflicht;kk)Anforderungen an Sprachkenntnisse, die für die Ausübung des Berufs erforderlich sind;ll)Festlegungen zu Mindest- oder Höchstpreisen;mm)Anforderungen an die Werbung; Tätigkeitsvorbehalte, geschützte Berufsbezeichnungen und sonstige Formen der Reglementierung im Sinne des Artikels 3 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG; Verpflichtungen zur kontinuierlichen beruflichen Weiterbildung; Vorgaben zur Berufsorganisation, zu Standesregeln und zur Aufsicht; Pflichtmitgliedschaften in einer Berufsorganisation sowie Registrierungs- und Genehmigungsregelungen, und zwar insbesondere dann, wenn diese den Besitz einer bestimmten Berufsqualifikation implizieren; quantitative Beschränkungen, insbesondere Anforderungen, die die Zahl der Zulassungen zur Ausübung eines Berufs begrenzen oder eine Mindest- oder Höchstzahl derjenigen Arbeitnehmer, Geschäftsführer oder Vertreter festsetzen, die bestimmte Berufsqualifikationen besitzen müssen oder dürfen; Anforderungen an bestimmte Rechtsformen, an Beteiligungsstrukturen oder an die Geschäftsleitung eines Unternehmens, soweit diese Anforderungen unmittelbar mit der Ausübung des reglementierten Berufs zusammenhängen; geografische Beschränkungen, einschließlich solcher Bestimmungen, die den Beruf in einigen Teilen der Bundesrepublik Deutschland in anderer Weise reglementieren als in anderen Teilen; Anforderungen, die die gemeinschaftliche oder partnerschaftliche Ausübung eines reglementierten Berufs beschränken; Unvereinbarkeitsregeln; Anforderungen an den Versicherungsschutz oder andere Mittel des persönlichen oder kollektiven Schutzes in Bezug auf die Berufshaftpflicht; Anforderungen an Sprachkenntnisse, die für die Ausübung des Berufs erforderlich sind; Festlegungen zu Mindest- oder Höchstpreisen; Anforderungen an die Werbung; die folgenden Kriterien, sofern sie für die Art oder den Inhalt der neuen oder geänderten Vorschrift relevant sind: aa)der Zusammenhang zwischen dem Umfang der von einem reglementierten Beruf erfassten oder ihm vorbehaltenen Tätigkeiten und der erforderlichen Berufsqualifikation;bb)der Zusammenhang zwischen der Komplexität der betroffenen Aufgaben und der Notwendigkeit einer bestimmten Berufsqualifikation der sie wahrnehmenden Personen, insbesondere in Bezug auf das Niveau, die Eigenart und die Dauer der erforderlichen Ausbildung oder Erfahrung;cc)die Möglichkeit, die berufliche Qualifikation auf alternativen Wegen zu erlangen;dd)die Eignung der einem bestimmten Beruf vorbehaltenen Tätigkeiten, mit anderen Berufen geteilt zu werden;ee)der Grad an Autonomie bei der Ausübung eines reglementierten Berufs und die Auswirkungen von Organisations- und Überwachungsmodalitäten auf die Erreichung des angestrebten Ziels, insbesondere wenn die mit dem Beruf zusammenhängenden Tätigkeiten unter der Kontrolle und Verantwortung einer ordnungsgemäß qualifizierten Fachkraft stehen;ff)die wissenschaftlichen und technologischen Entwicklungen, die die Informationsasymmetrie zwischen Berufsangehörigen und Verbrauchern verringern oder verstärken können; der Zusammenhang zwischen dem Umfang der von einem reglementierten Beruf erfassten oder ihm vorbehaltenen Tätigkeiten und der erforderlichen Berufsqualifikation; der Zusammenhang zwischen der Komplexität der betroffenen Aufgaben und der Notwendigkeit einer bestimmten Berufsqualifikation der sie wahrnehmenden Personen, insbesondere in Bezug auf das Niveau, die Eigenart und die Dauer der erforderlichen Ausbildung oder Erfahrung; die Möglichkeit, die berufliche Qualifikation auf alternativen Wegen zu erlangen; die Eignung der einem bestimmten Beruf vorbehaltenen Tätigkeiten, mit anderen Berufen geteilt zu werden; der Grad an Autonomie bei der Ausübung eines reglementierten Berufs und die Auswirkungen von Organisations- und Überwachungsmodalitäten auf die Erreichung des angestrebten Ziels, insbesondere wenn die mit dem Beruf zusammenhängenden Tätigkeiten unter der Kontrolle und Verantwortung einer ordnungsgemäß qualifizierten Fachkraft stehen; die wissenschaftlichen und technologischen Entwicklungen, die die Informationsasymmetrie zwischen Berufsangehörigen und Verbrauchern verringern oder verstärken können;
+a) die öffentliche Sicherheit und Ordnung,
 
-4. muss, soweit sie spezifische Anforderungen im Zusammenhang mit der vorübergehenden oder gelegentlichen Erbringung von Dienstleistungen gemäß Titel II der Richtlinie 2005/36/EG enthält, insbesondere auch im Hinblick auf diese Anforderungen verhältnismäßig sein, es sei denn, dass es sich um Maßnahmen handelt, durch die die Einhaltung geltender Arbeits- und Beschäftigungsbedingungen gewährleistet werden soll und die im Einklang mit dem Recht der Europäischen Union angewendet werden; die Verhältnismäßigkeitsprüfung umfasst vor allem a)automatische vorübergehende Eintragungen oder Pro-forma-Mitgliedschaften bei einer Berufsorganisation im Sinne des Artikels 6 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG;b)vorherige Meldungen im Sinne des Artikels 7 Absatz 1 der Richtlinie 2005/36/EG, erforderliche Dokumente im Sinne des Artikels 7 Absatz 2 der Richtlinie 2005/36/EG und sonstige gleichwertige Anforderungen;c)Gebühren und Entgelte, die vom Dienstleistungserbringer für Verwaltungsverfahren im Zusammenhang mit dem Zugang zu einem reglementierten Beruf oder dessen Ausübung gefordert werden; automatische vorübergehende Eintragungen oder Pro-forma-Mitgliedschaften bei einer Berufsorganisation im Sinne des Artikels 6 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG; vorherige Meldungen im Sinne des Artikels 7 Absatz 1 der Richtlinie 2005/36/EG, erforderliche Dokumente im Sinne des Artikels 7 Absatz 2 der Richtlinie 2005/36/EG und sonstige gleichwertige Anforderungen; Gebühren und Entgelte, die vom Dienstleistungserbringer für Verwaltungsverfahren im Zusammenhang mit dem Zugang zu einem reglementierten Beruf oder dessen Ausübung gefordert werden;
+b) die öffentliche Gesundheit,
+
+c) die geordnete Rechtspflege,
+
+d) der Schutz der Verbraucher und der sonstigen Dienstleistungsempfänger,
+
+e) der Schutz der Arbeitnehmer,
+
+f) die Lauterkeit des Handelsverkehrs,
+
+g) die Betrugsbekämpfung,
+
+h) die Verhinderung von Steuerhinterziehung und Steuervermeidung einschließlich der wirksamen Steueraufsicht,
+
+i) der Schutz des geistigen Eigentums,
+
+j) der Umweltschutz,
+
+k) die Sozialpolitik einschließlich des finanziellen Gleichgewichts der sozialen Sicherungssysteme und
+
+l) die Kulturpolitik einschließlich des Schutzes des Kulturerbes;
+
+3. muss zur Erreichung des angestrebten Ziels des Allgemeininteresses geeignet sein und darf nicht über das zur Erreichung dieses Ziels erforderliche Maß hinausgehen; hierbei sind zu berücksichtigen
+
+a) die Eigenarten der mit dem angestrebten Ziel verbundenen Risiken, insbesondere der Risiken für Verbraucher und sonstige Dienstleistungsempfänger, für Berufsangehörige und für Dritte;
+
+b) die Eignung bereits bestehender spezifischer oder allgemeiner Regelungen, etwa solcher auf dem Gebiet der Produktsicherheit oder des Verbraucherschutzes, das angestrebte Ziel zu erreichen;
+
+c) die Eignung der Vorschrift, das angestrebte Ziel angemessen, kohärent und systematisch zu erreichen, wobei insbesondere zu beachten ist, wie solchen Risiken entgegengewirkt werden soll, die bei vergleichbaren Tätigkeiten in ähnlicher Weise identifiziert wurden;
+
+d) die Auswirkungen auf den freien Personen- und Dienstleistungsverkehr innerhalb der Europäischen Union, den anderen Vertragsstaaten des Europäischen Wirtschaftsraums und der Schweiz;
+
+e) die Auswirkungen auf die Wahlmöglichkeiten der Verbraucher;
+
+f) die Auswirkungen auf die Qualität der bereitgestellten Dienstleistungen;
+
+g) die Möglichkeit, das angestrebte Ziel mit milderen Mitteln zu erreichen; hierbei ist in dem Fall, in dem die Vorschrift nur durch den Verbraucherschutz gerechtfertigt ist und sich die identifizierten Risiken auf das Verhältnis zwischen den Berufsangehörigen und den Verbrauchern beschränken und sich deshalb nicht negativ auf Dritte auswirken, insbesondere zu prüfen, ob mildere Mittel in Betracht kommen, als eine Tätigkeit einem reglementierten Beruf vorzubehalten;
+
+h) die positiven oder negativen Auswirkungen der Vorschrift, wenn sie mit anderen Vorschriften kombiniert wird, die den Zugang zu reglementierten Berufen oder deren Ausübung beschränken; hierbei ist insbesondere zu prüfen, wie die Vorschrift in der Kombination mit anderen Anforderungen zur Erreichung desselben im Allgemeininteresse liegenden Ziels beiträgt und ob sie hierfür notwendig ist; dies gilt insbesondere für folgende Anforderungen:
+
+aa) Tätigkeitsvorbehalte, geschützte Berufsbezeichnungen und sonstige Formen der Reglementierung im Sinne des Artikels 3 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG;
+
+bb) Verpflichtungen zur kontinuierlichen beruflichen Weiterbildung;
+
+cc) Vorgaben zur Berufsorganisation, zu Standesregeln und zur Aufsicht;
+
+dd) Pflichtmitgliedschaften in einer Berufsorganisation sowie Registrierungs- und Genehmigungsregelungen, und zwar insbesondere dann, wenn diese den Besitz einer bestimmten Berufsqualifikation implizieren;
+
+ee) quantitative Beschränkungen, insbesondere Anforderungen, die die Zahl der Zulassungen zur Ausübung eines Berufs begrenzen oder eine Mindest- oder Höchstzahl derjenigen Arbeitnehmer, Geschäftsführer oder Vertreter festsetzen, die bestimmte Berufsqualifikationen besitzen müssen oder dürfen;
+
+ff) Anforderungen an bestimmte Rechtsformen, an Beteiligungsstrukturen oder an die Geschäftsleitung eines Unternehmens, soweit diese Anforderungen unmittelbar mit der Ausübung des reglementierten Berufs zusammenhängen;
+
+gg) geografische Beschränkungen, einschließlich solcher Bestimmungen, die den Beruf in einigen Teilen der Bundesrepublik Deutschland in anderer Weise reglementieren als in anderen Teilen;
+
+hh) Anforderungen, die die gemeinschaftliche oder partnerschaftliche Ausübung eines reglementierten Berufs beschränken;
+
+ii) Unvereinbarkeitsregeln;
+
+jj) Anforderungen an den Versicherungsschutz oder andere Mittel des persönlichen oder kollektiven Schutzes in Bezug auf die Berufshaftpflicht;
+
+kk) Anforderungen an Sprachkenntnisse, die für die Ausübung des Berufs erforderlich sind;
+
+ll) Festlegungen zu Mindest- oder Höchstpreisen;
+
+mm) Anforderungen an die Werbung;
+
+i) die folgenden Kriterien, sofern sie für die Art oder den Inhalt der neuen oder geänderten Vorschrift relevant sind:
+
+aa) der Zusammenhang zwischen dem Umfang der von einem reglementierten Beruf erfassten oder ihm vorbehaltenen Tätigkeiten und der erforderlichen Berufsqualifikation;
+
+bb) der Zusammenhang zwischen der Komplexität der betroffenen Aufgaben und der Notwendigkeit einer bestimmten Berufsqualifikation der sie wahrnehmenden Personen, insbesondere in Bezug auf das Niveau, die Eigenart und die Dauer der erforderlichen Ausbildung oder Erfahrung;
+
+cc) die Möglichkeit, die berufliche Qualifikation auf alternativen Wegen zu erlangen;
+
+dd) die Eignung der einem bestimmten Beruf vorbehaltenen Tätigkeiten, mit anderen Berufen geteilt zu werden;
+
+ee) der Grad an Autonomie bei der Ausübung eines reglementierten Berufs und die Auswirkungen von Organisations- und Überwachungsmodalitäten auf die Erreichung des angestrebten Ziels, insbesondere wenn die mit dem Beruf zusammenhängenden Tätigkeiten unter der Kontrolle und Verantwortung einer ordnungsgemäß qualifizierten Fachkraft stehen;
+
+ff) die wissenschaftlichen und technologischen Entwicklungen, die die Informationsasymmetrie zwischen Berufsangehörigen und Verbrauchern verringern oder verstärken können;
+
+4. muss, soweit sie spezifische Anforderungen im Zusammenhang mit der vorübergehenden oder gelegentlichen Erbringung von Dienstleistungen gemäß Titel II der Richtlinie 2005/36/EG enthält, insbesondere auch im Hinblick auf diese Anforderungen verhältnismäßig sein, es sei denn, dass es sich um Maßnahmen handelt, durch die die Einhaltung geltender Arbeits- und Beschäftigungsbedingungen gewährleistet werden soll und die im Einklang mit dem Recht der Europäischen Union angewendet werden; die Verhältnismäßigkeitsprüfung umfasst vor allem
+
+a) automatische vorübergehende Eintragungen oder Pro-forma-Mitgliedschaften bei einer Berufsorganisation im Sinne des Artikels 6 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG;
+
+b) vorherige Meldungen im Sinne des Artikels 7 Absatz 1 der Richtlinie 2005/36/EG, erforderliche Dokumente im Sinne des Artikels 7 Absatz 2 der Richtlinie 2005/36/EG und sonstige gleichwertige Anforderungen;
+
+c) Gebühren und Entgelte, die vom Dienstleistungserbringer für Verwaltungsverfahren im Zusammenhang mit dem Zugang zu einem reglementierten Beruf oder dessen Ausübung gefordert werden;
 
 5. muss, soweit sie die Reglementierung eines Berufs des Gesundheitswesens betrifft und Auswirkungen auf die Patientensicherheit hat, insbesondere das Ziel der Sicherstellung eines hohen Gesundheitsschutzniveaus berücksichtigen.

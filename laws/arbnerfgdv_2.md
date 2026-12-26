@@ -113,3 +113,5 @@ Für den öffentlichen Dienst sind, soweit es sich um Beamte und Soldaten handel
 Diese Verordnung tritt am Tage nach ihrer Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister der Justiz

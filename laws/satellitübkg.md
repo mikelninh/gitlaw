@@ -21,6 +21,8 @@ a) der Berichterstattung über Tagesfragen dienen oder
 
 b) in eine selbständige Sendung zur Erläuterung des Inhalts aufgenommen werden
 
+und den durch den Zweck gebotenen Umfang nicht überschreiten.
+
 (4) Wird das ausschließliche Recht verletzt, so sind die Vorschriften des Zweiten Abschnitts des Vierten Teils des Urheberrechtsgesetzes, die die Verletzung des Rechts zur Weitersendung von Funksendungen (§ 87 Abs. 1 Nr. 1 des Urheberrechtsgesetzes) betreffen, entsprechend anzuwenden.
 
 (5) Die Vorschriften der Absätze 1 bis 4 sind nicht anzuwenden, wenn die Übertragung über Satelliten vor dem Inkrafttreten des Übereinkommens für die Bundesrepublik Deutschland stattgefunden hat.

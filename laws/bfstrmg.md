@@ -2,7 +2,7 @@
 
 **Abkürzung:** BFStrMG
 **Ausfertigungsdatum:** 2011-07-12
-**Stand:** Zuletzt geändert durch Art. 2 G v. 1.12.2025 I Nr. 295
+**Stand:** Zuletzt geändert durch Art. 3 Abs. 3 G v. 15.5.2026 I Nr. 148
 
 ---
 
@@ -13,6 +13,8 @@
 1. die für den Güterkraftverkehr bestimmt sind oder verwendet werden und
 
 2. deren technisch zulässige Gesamtmasse mehr als 3,5 Tonnen beträgt.
+
+Im Fall von Fahrzeugkombinationen besteht eine Pflicht zur Entrichtung der Maut nur, wenn das Motorfahrzeug eine technisch zulässige Gesamtmasse von mehr als 3,5 Tonnen aufweist. Die technisch zulässige Gesamtmasse einer Fahrzeugkombination im Rahmen dieses Gesetzes wird aus der Summe der technisch zulässigen Gesamtmasse der Einzelfahrzeuge berechnet.
 
 (2) Die Maut nach Absatz 1 ist nicht zu entrichten, wenn folgende Fahrzeuge verwendet werden:
 
@@ -35,6 +37,8 @@
 9. emissionsfreie Fahrzeuge im Sinne der Nummer 7 mit einer technisch zulässigen Gesamtmasse von bis zu 4,25 Tonnen,
 
 10. Fahrzeuge nach § 1 Absatz 1 Satz 2 mit einer technisch zulässigen Gesamtmasse von weniger als 7,5 Tonnen, die zur Beförderung von Material, Ausrüstungen oder Maschinen, die der Fahrer zur Ausübung seines Handwerks oder seines mit dem Handwerk vergleichbaren Berufs benötigt, oder zur Auslieferung von handwerklich hergestellten Gütern, wenn die Beförderung nicht gewerblich erfolgt, benutzt werden.
+
+Voraussetzung für die Mautbefreiung nach Satz 1 Nummer 2 bis 4 ist, dass die Fahrzeuge als für die dort genannten Zwecke bestimmt erkennbar sind. Im Fall von Fahrzeugkombinationen ist das Motorfahrzeug für die Mautbefreiung der Kombination maßgebend.
 
 (3) Die Maut nach Absatz 1 ist nicht zu entrichten auf:
 
@@ -80,6 +84,8 @@ Maßgeblich ist der Zeitpunkt, zu dem die Benutzung einer mautpflichtigen Straß
 
 4. die Kosten der verkehrsbedingten Kohlenstoffdioxid-Emissionen
 
+besteht.
+
 (2) Die zurückgelegte Strecke wird für jeden benutzten Abschnitt des mautpflichtigen Streckennetzes (Mautabschnitt) gesondert ermittelt. Ein Abschnitt ist die Strecke zwischen zwei Knotenpunkten im Sinne des § 3a Absatz 1 oder einer Rechtsverordnung auf Grund des § 3a Absatz 2. Die Länge jedes Abschnittes bezieht sich auf den Schnittpunkt der verknüpften Straßenachsen oder in Ermangelung einer Straßenachse auf den Beginn oder das Ende der mautpflichtigen Strecke und ist kaufmännisch auf volle 100 Meter zu runden. Die so ermittelten Streckenlängen werden nachrichtlich im Internet unter www.mauttabelle.de veröffentlicht. Wird ein Mautabschnitt nicht vollständig befahren, so ist dieser gleichwohl mit seiner ermittelten Streckenlänge der Mauterhebung zu Grunde zu legen.
 
 (3) Die Höhe des Mautsatzes wird als Summe der Mautteilsätze nach Maßgabe der Anlage 1 berechnet.
@@ -106,9 +112,17 @@ Maßgeblich ist der Zeitpunkt, zu dem die Benutzung einer mautpflichtigen Straß
 
 (1) Ein Knotenpunkt im Sinne dieses Gesetzes ist
 
-1. für Bundesautobahnen a)eine Anschlussstelle einschließlich Bundesautobahnkreuz und Bundesautobahndreieck,b)eine Rastanlage mit einer straßenverkehrsrechtlich zulässigen Wendemöglichkeit,c)die Bundesgrenze; eine Anschlussstelle einschließlich Bundesautobahnkreuz und Bundesautobahndreieck, eine Rastanlage mit einer straßenverkehrsrechtlich zulässigen Wendemöglichkeit, die Bundesgrenze;
+1. für Bundesautobahnen
+
+a) eine Anschlussstelle einschließlich Bundesautobahnkreuz und Bundesautobahndreieck,
+
+b) eine Rastanlage mit einer straßenverkehrsrechtlich zulässigen Wendemöglichkeit,
+
+c) die Bundesgrenze;
 
 2. für Bundesstraßen jede Einmündung öffentlicher Straßen sowie Kreuzungen.
+
+Ergibt sich im Falle des Satzes 1 Nummer 2 eine Abschnittslänge von weniger als 100 Metern, werden Knotenpunkte zusammengelegt. Die Zusammenlegung erfolgt so, dass der Knotenpunkt bei der höherrangigen Straße gesetzt wird. Bei gleichrangigen Straßen erfolgt die Zusammenlegung so, dass der Knotenpunkt bei der Straße mit der höheren Nummer nach der Nummerierung des Bundesinformationssystems Straße gesetzt wird.
 
 (2) Das Bundesministerium für Verkehr wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates abweichend von Absatz 1 Satz 1 Nummer 2 und Satz 2 bis 4 Knotenpunkte für Bundesstraßen festzulegen, um den örtlichen Gegebenheiten und dem üblichen Verkehrsverhalten Rechnung zu tragen. Das Bundesministerium für Verkehr wird ferner ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates seine Befugnis nach Satz 1 ganz oder teilweise auf das Bundesamt für Logistik und Mobilität zu übertragen.
 
@@ -121,6 +135,8 @@ Maßgeblich ist der Zeitpunkt, zu dem die Benutzung einer mautpflichtigen Straß
 1. der 5 Prozentpunkte über dem Basiszinssatz des rückständigen Betrages jährlich beträgt und
 
 2. der mit Ablauf des fünften Tages nach dem Tag der Fälligkeit der Maut zu entrichten ist.
+
+Erstattungen nach § 21 des Bundesgebührengesetzes sind schriftlich beim Bundesamt für Logistik und Mobilität zu beantragen. Auf Verlangen des Bundesamtes für Logistik und Mobilität sind geeignete Unterlagen zur Aufklärung des Anspruchs vorzulegen. Über den Erstattungsantrag wird durch Bescheid entschieden. Absatz 5 Satz 3 gilt entsprechend.
 
 (3) Das Bundesamt für Logistik und Mobilität kann einem Privaten die Errichtung und den Betrieb eines Systems zur Erhebung der Maut übertragen oder diesen beauftragen, an der Erhebung der Maut mitzuwirken (Betreiber). Die Übertragung oder die Beauftragung ist vom Bundesamt für Logistik und Mobilität im Bundesanzeiger bekannt zu geben. Zum Zweck des Betriebs des Mauterhebungssystems darf der Betreiber nachfolgende Daten verarbeiten:
 
@@ -136,13 +152,19 @@ Maßgeblich ist der Zeitpunkt, zu dem die Benutzung einer mautpflichtigen Straß
 
 6. für die Mauthöhe maßgebliche Merkmale des Fahrzeugs oder der Fahrzeugkombination,
 
-7. Identifikationsnummer a)des Betreibers oderb)des Anbieters nach § 10 Absatz 1 oder § 11 Absatz 1 des Mautsystemgesetzes vom 5. Dezember 2014 (BGBl. I S. 1980), des Betreibers oder des Anbieters nach § 10 Absatz 1 oder § 11 Absatz 1 des Mautsystemgesetzes vom 5. Dezember 2014 (BGBl. I S. 1980),
+7. Identifikationsnummer
+
+a) des Betreibers oder
+
+b) des Anbieters nach § 10 Absatz 1 oder § 11 Absatz 1 des Mautsystemgesetzes vom 5. Dezember 2014 (BGBl. I S. 1980),
 
 8. Identifikationsnummer des zum Zweck der Mauterhebung im Fahrzeug befindlichen Fahrzeuggeräts,
 
 9. Vertragsnummer des Nutzers und einer Fahrt zugeordnete Kostenstelle,
 
 10. Positionsdaten des zum Zweck der Mauterhebung im Fahrzeug befindlichen Fahrzeuggeräts.
+
+Diese Daten dürfen ausschließlich für die Zwecke dieses Gesetzes verarbeitet werden. Eine Übermittlung, Verwendung oder Beschlagnahme dieser Daten nach anderen Rechtsvorschriften ist unzulässig. Für Anbieter im Sinne des § 10 Absatz 1 und des § 11 Absatz 1 des Mautsystemgesetzes gelten die Sätze 3 bis 5 entsprechend.
 
 (3a) Erfolgt die Berechnung der Maut für die Nutzer von Anbietern nach § 10 Absatz 1 und § 11 Absatz 1 des Mautsystemgesetzes, einschließlich des Erkennungsprozesses zur Unterscheidung mautpflichtiger von nicht mautpflichtigen Streckenabschnitten und der Ermittlung der abschnittsbezogenen Erhebungsdaten und der Erstellung der Mautbuchungsnachweise, durch das Bundesamt für Logistik und Mobilität, muss ein Anbieter dem Bundesamt für Logistik und Mobilität zu diesem Zweck die in Absatz 3 Satz 3 Nummer 5, 6 und 7 Buchstabe b sowie Nummer 8 bis 10 genannten Daten übermitteln. Das Bundesamt für Logistik und Mobilität darf die in Absatz 3 Satz 3 Nummer 5, 6 und 7 Buchstabe b sowie Nummer 8 bis 10 genannten Daten zu dem in Satz 1 genannten Zweck erheben, speichern und verwenden. Nach Abschluss des Erkennungsprozesses übermittelt das Bundesamt für Logistik und Mobilität den Anbietern nach § 10 Absatz 1 und § 11 Absatz 1 des Mautsystemgesetzes die Mautbuchungsnachweise. Die Berechnung der Maut für die Nutzer von Anbietern nach § 10 Absatz 1 und § 11 Absatz 1 des Mautsystemgesetzes erfolgt ab dem 1. Januar 2026 ausschließlich durch das Bundesamt für Logistik und Mobilität. Das Bundesamt für Logistik und Mobilität kann den Betreiber mit der Berechnung der Maut beauftragen. Die Beauftragung ist vom Bundesamt für Logistik und Mobilität im Bundesanzeiger bekannt zu geben. § 4 Absatz 3 Satz 4 und 5 gilt entsprechend.
 
@@ -157,6 +179,8 @@ Maßgeblich ist der Zeitpunkt, zu dem die Benutzung einer mautpflichtigen Straß
 1. nachweist, dass zwischen ihm und dem Betreiber oder dem jeweiligen Anbieter ein Rechtsverhältnis besteht, auf Grund dessen der Mautschuldner für jede mautpflichtige Benutzung einer mautpflichtigen Straße im Sinne des § 1 ein Entgelt in Höhe der zu entrichtenden Maut an den Betreiber oder den jeweiligen Anbieter zahlen muss oder gezahlt hat, und
 
 2. sicherstellt, dass seine Verpflichtungen aus dem Rechtsverhältnis erfüllt werden.
+
+Der Nachweis nach Satz 1 ist auf geeignete Weise zu erbringen, insbesondere gelten Absatz 4 Satz 1 und 2 und die auf Grund des Absatzes 4 Satz 3 und des § 5 Satz 2 erlassenen Vorschriften sowie § 7 Absatz 5 und 6 entsprechend.
 
 ### § 4a — Europäischer elektronischer Mautdienst
 
@@ -206,6 +230,8 @@ Vorbehaltlich abweichender Regelungen in diesem Gesetz ist das Bundesamt für Lo
 
 9. zu den Pflichten des Anbieters nach Beendigung der Prüfvereinbarung.
 
+In die Prüfvereinbarung können ferner solche Regelungen aufgenommen werden, die keinen unmittelbaren Bezug zu der Leistungserbringung haben, jedoch zur Gestaltung sonstiger Beziehungen der Vertragsparteien erforderlich sind.
+
 (3) Nach Abschluss der Prüfvereinbarung nach Absatz 1 stellt das Bundesamt für Logistik und Mobilität fest, ob der jeweilige Anbieter, der die Zulassung zur Erbringung mautdienstbezogener Leistungen auf den nach § 1 mautpflichtigen Straßen beantragt hat, die Vorgaben nach § 4f Absatz 1 Nummer 1 bis 3 erfüllt, soweit dies vor Durchführung des Pilotbetriebs nach § 4e Absatz 2 möglich ist.
 
 ### § 4e — Beschränkte Zulassung und Pilotbetrieb
@@ -253,6 +279,8 @@ Vorbehaltlich abweichender Regelungen in diesem Gesetz ist das Bundesamt für Lo
 13. zu den Pflichten des Anbieters nach Beendigung des Zulassungsvertrages sowie
 
 14. zu der Vergütung des Anbieters.
+
+In den Zulassungsvertrag können ferner solche Regelungen aufgenommen werden, die keinen unmittelbaren Bezug zu der Leistungserbringung haben, jedoch zur Gestaltung sonstiger Beziehungen der Vertragsparteien erforderlich sind.
 
 ### § 4g — Überwachung
 
@@ -338,7 +366,33 @@ Der Betreiber hat die Einrichtungen für den Betrieb des Mauterhebungssystems un
 
 5. für die Mauthöhe maßgebliche Merkmale des Fahrzeugs oder der Fahrzeugkombinationen sowie
 
-6. folgende im Fahrzeuggerät gespeicherte Daten: a)die Vertragsnummer des Nutzers und die Identifikationsnummer des Fahrzeuggeräts,b)die Identifikationsnummer des Betreibers oder des Anbieters nach den §§ 4e und 4f,c)den Zeitpunkt der Aktivierung,d)den Ort, den Zeitpunkt und die Qualität der letzten Positionsermittlung sowie,e)wenn ein Fahrzeuggerät verwendet wird, das auf Mikrowellentechnik im Sinne des § 2 Nummer 3 des Mautsystemgesetzes basiert, folgende Daten: aa)den aktuellen Betriebszustand, die letzten drei vorangegangenen Betriebszustände sowie den Zeitpunkt und den Ort des jeweiligen Wechsels des Betriebszustandes,bb)die Fahrzeugklasse, die aktuell gültige und die zuvor gespeicherte technisch zulässige Gesamtmasse und die aktuell gültige und die zuvor gespeicherte Anzahl der Achsen des Fahrzeugs sowiecc)die letzte bestätigte Systembenachrichtigung sowie den Ort und den Zeitpunkt der Bestätigung des Empfangs dieser Systembenachrichtigung durch den Fahrzeugführer,f)wenn ein Fahrzeuggerät verwendet wird, das nicht auf Mikrowellentechnik im Sinne des § 2 Nummer 3 des Mautsystemgesetzes basiert, folgende Daten: aa)alle Betriebszustände, die zum Zeitpunkt der Kontrolle nicht älter als zehn Stunden sind, sowie den Zeitpunkt und den Ort des jeweiligen Wechsels des Betriebszustandes,bb)alle Daten zur Fahrzeugklasse, zur technisch zulässigen Gesamtmasse und zur Anzahl der Achsen des Fahrzeugs, die jeweils zum Zeitpunkt der Kontrolle nicht älter als zehn Stunden sind, sowiecc)die letzten drei bestätigten Systembenachrichtigungen sowie den Ort und den Zeitpunkt der Bestätigung des Empfangs der jeweiligen Systembenachrichtigung durch den Fahrzeugführer. die Vertragsnummer des Nutzers und die Identifikationsnummer des Fahrzeuggeräts, die Identifikationsnummer des Betreibers oder des Anbieters nach den §§ 4e und 4f, den Zeitpunkt der Aktivierung, den Ort, den Zeitpunkt und die Qualität der letzten Positionsermittlung sowie, wenn ein Fahrzeuggerät verwendet wird, das auf Mikrowellentechnik im Sinne des § 2 Nummer 3 des Mautsystemgesetzes basiert, folgende Daten: aa)den aktuellen Betriebszustand, die letzten drei vorangegangenen Betriebszustände sowie den Zeitpunkt und den Ort des jeweiligen Wechsels des Betriebszustandes,bb)die Fahrzeugklasse, die aktuell gültige und die zuvor gespeicherte technisch zulässige Gesamtmasse und die aktuell gültige und die zuvor gespeicherte Anzahl der Achsen des Fahrzeugs sowiecc)die letzte bestätigte Systembenachrichtigung sowie den Ort und den Zeitpunkt der Bestätigung des Empfangs dieser Systembenachrichtigung durch den Fahrzeugführer, den aktuellen Betriebszustand, die letzten drei vorangegangenen Betriebszustände sowie den Zeitpunkt und den Ort des jeweiligen Wechsels des Betriebszustandes, die Fahrzeugklasse, die aktuell gültige und die zuvor gespeicherte technisch zulässige Gesamtmasse und die aktuell gültige und die zuvor gespeicherte Anzahl der Achsen des Fahrzeugs sowie die letzte bestätigte Systembenachrichtigung sowie den Ort und den Zeitpunkt der Bestätigung des Empfangs dieser Systembenachrichtigung durch den Fahrzeugführer, wenn ein Fahrzeuggerät verwendet wird, das nicht auf Mikrowellentechnik im Sinne des § 2 Nummer 3 des Mautsystemgesetzes basiert, folgende Daten: aa)alle Betriebszustände, die zum Zeitpunkt der Kontrolle nicht älter als zehn Stunden sind, sowie den Zeitpunkt und den Ort des jeweiligen Wechsels des Betriebszustandes,bb)alle Daten zur Fahrzeugklasse, zur technisch zulässigen Gesamtmasse und zur Anzahl der Achsen des Fahrzeugs, die jeweils zum Zeitpunkt der Kontrolle nicht älter als zehn Stunden sind, sowiecc)die letzten drei bestätigten Systembenachrichtigungen sowie den Ort und den Zeitpunkt der Bestätigung des Empfangs der jeweiligen Systembenachrichtigung durch den Fahrzeugführer. alle Betriebszustände, die zum Zeitpunkt der Kontrolle nicht älter als zehn Stunden sind, sowie den Zeitpunkt und den Ort des jeweiligen Wechsels des Betriebszustandes, alle Daten zur Fahrzeugklasse, zur technisch zulässigen Gesamtmasse und zur Anzahl der Achsen des Fahrzeugs, die jeweils zum Zeitpunkt der Kontrolle nicht älter als zehn Stunden sind, sowie die letzten drei bestätigten Systembenachrichtigungen sowie den Ort und den Zeitpunkt der Bestätigung des Empfangs der jeweiligen Systembenachrichtigung durch den Fahrzeugführer.
+6. folgende im Fahrzeuggerät gespeicherte Daten:
+
+a) die Vertragsnummer des Nutzers und die Identifikationsnummer des Fahrzeuggeräts,
+
+b) die Identifikationsnummer des Betreibers oder des Anbieters nach den §§ 4e und 4f,
+
+c) den Zeitpunkt der Aktivierung,
+
+d) den Ort, den Zeitpunkt und die Qualität der letzten Positionsermittlung sowie,
+
+e) wenn ein Fahrzeuggerät verwendet wird, das auf Mikrowellentechnik im Sinne des § 2 Nummer 3 des Mautsystemgesetzes basiert, folgende Daten:
+
+aa) den aktuellen Betriebszustand, die letzten drei vorangegangenen Betriebszustände sowie den Zeitpunkt und den Ort des jeweiligen Wechsels des Betriebszustandes,
+
+bb) die Fahrzeugklasse, die aktuell gültige und die zuvor gespeicherte technisch zulässige Gesamtmasse und die aktuell gültige und die zuvor gespeicherte Anzahl der Achsen des Fahrzeugs sowie
+
+cc) die letzte bestätigte Systembenachrichtigung sowie den Ort und den Zeitpunkt der Bestätigung des Empfangs dieser Systembenachrichtigung durch den Fahrzeugführer,
+
+f) wenn ein Fahrzeuggerät verwendet wird, das nicht auf Mikrowellentechnik im Sinne des § 2 Nummer 3 des Mautsystemgesetzes basiert, folgende Daten:
+
+aa) alle Betriebszustände, die zum Zeitpunkt der Kontrolle nicht älter als zehn Stunden sind, sowie den Zeitpunkt und den Ort des jeweiligen Wechsels des Betriebszustandes,
+
+bb) alle Daten zur Fahrzeugklasse, zur technisch zulässigen Gesamtmasse und zur Anzahl der Achsen des Fahrzeugs, die jeweils zum Zeitpunkt der Kontrolle nicht älter als zehn Stunden sind, sowie
+
+cc) die letzten drei bestätigten Systembenachrichtigungen sowie den Ort und den Zeitpunkt der Bestätigung des Empfangs der jeweiligen Systembenachrichtigung durch den Fahrzeugführer.
+
+Diese Daten dürfen ausschließlich zum Zweck der Überwachung der Einhaltung der Vorschriften dieses Gesetzes verarbeitet werden. Eine Übermittlung, Verwendung oder Beschlagnahme dieser Daten nach anderen Rechtsvorschriften ist unzulässig.
 
 (3) Der Betreiber übermittelt darüber hinaus für die Durchführung der Kontrolle nach Absatz 1 dem Bundesamt für Logistik und Mobilität die Daten über die Mautentrichtung nach § 4 Absatz 3 Satz 3 Nummer 1 bis 9 sowie im Fall der Verwendung eines Fahrzeuggeräts, das nicht auf Mikrowellentechnik im Sinne des § 2 Nummer 3 des Mautsystemgesetzes basiert, die Daten nach Absatz 2 Satz 1 Nummer 6 Buchstabe a bis d und f für einen Zeitraum von der Kontrolle bis zum Ende der Fahrt, längstens jedoch für einen Zeitraum von 90 Minuten ab dem Zeitpunkt der Kontrolle. Das Bundesamt für Logistik und Mobilität darf die ihm übermittelten Daten auch zur Überwachung des Betreibers verarbeiten. Für Anbieter nach den §§ 4e und 4f gelten die Sätze 1 und 2 entsprechend. Erfolgt die Berechnung der Maut für die Nutzer der Anbieter nach den §§ 4e und 4f durch das Bundesamt für Logistik und Mobilität nach § 4 Absatz 3a, darf das Bundesamt für Logistik und Mobilität die Daten nach § 4 Absatz 3 Satz 3 Nummer 1 bis 9 auch zur Überwachung der Anbieter nach den §§ 4e und 4f verarbeiten.
 
@@ -353,6 +407,8 @@ Der Betreiber hat die Einrichtungen für den Betrieb des Mauterhebungssystems un
 1. den in Absatz 5 Satz 1 genannten Beleg über die Mautentrichtung oder
 
 2. ein sonstiges in Absatz 5 Satz 2 und 3 genanntes Dokument
+
+nicht mitführt oder den zur Kontrolle befugten Personen nicht aushändigt.
 
 (7) Die zur Kontrolle befugten Personen sind berechtigt, die geschuldete Maut am Ort der Kontrolle zu erheben. § 8 Absatz 2 gilt entsprechend. Sie können die Weiterfahrt bis zur Entrichtung der Maut untersagen, wenn die Maut trotz Aufforderung am Ort der Kontrolle nicht entrichtet wird und Tatsachen vorliegen, die Zweifel an der späteren Einbringlichkeit der Maut begründen.
 
@@ -392,13 +448,15 @@ Gegen Mautforderungen, die durch Verwaltungsakt nach § 7 Absatz 7 Satz 1 und §
 
 2. vom Bundesamt für Logistik und Mobilität zwei Jahre, nachdem die Daten erstmalig gespeichert worden sind.
 
+Werden die Daten nach § 7 Absatz 2 Satz 1 im Rahmen eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten oder im Rahmen eines Nacherhebungsverfahrens verarbeitet, gelten über Satz 1 hinaus die allgemeinen datenschutzrechtlichen Vorschriften für das Bußgeldverfahren oder für das Verwaltungsverfahren.
+
 (5) Bilder und Daten, die im Rahmen der Kontrolle nach § 7 Absatz 2 erhoben und gespeichert wurden, sind unmittelbar nach dem Kontrollvorgang zu löschen, wenn das Kraftfahrzeug nicht der Mautpflicht unterliegt.
 
 (5a) Das Bundesamt für Logistik und Mobilität hat die Daten nach § 7 Absatz 3a Satz 1 drei Monate nach Aufzeichnung zu löschen. Abweichend von Satz 1 hat es die Daten sechs Jahre nach Ende des Kalenderjahres, in dem sie erhoben wurden, zu löschen, wenn sich ein mit dieser Datenerhebung dokumentierter Messfall ursächlich auf die Höhe der Vergütung des Betreibers auswirkt.
 
 (6) Nach diesem Gesetz gespeicherte Daten dürfen in anonymisierter Form für statistische Zwecke und für Zwecke des Verkehrsmanagements verwendet werden. Die nach § 4 Absatz 3 Satz 3 Nummer 2, 6, 8 und 10 gespeicherten Daten dürfen unmittelbar nach ihrer Erhebung in pseudonymisierter Form für statistische Auswertungen zum Zwecke der Verkehrslenkung sowie der Verbesserung des Verkehrsflusses und der Verkehrssicherheit verwendet werden, soweit die Verwendung für diese Zwecke in pseudonymisierter Form erforderlich ist und kein Grund zu der Annahme besteht, dass die schutzwürdigen Interessen der betroffenen Personen an dem Ausschluss der Verwendung überwiegen. Die nach Satz 2 verwendeten Daten nach § 4 Absatz 3 Satz 3 Nummer 2, 6 und 8 sind unverzüglich nach Erreichung des Zwecks, zu dem sie pseudonymisiert wurden, spätestens aber nach 120 Tagen automatisiert zu löschen oder für die Zwecke des Satzes 1 zu anonymisieren. Die nach Satz 2 verwendeten Daten nach § 4 Absatz 3 Satz 3 Nummer 10 sind nach ihrer statistischen Auswertung unverzüglich automatisiert zu löschen.
 
-(7) Die Mautdaten nach § 4 Absatz 3 Satz 3 Nummer 1, 2 und 6 werden in anonymisierter Form in regelmäßigen Abständen durch das Bundesamt für Logistik und Mobilität über den Nationalen Zugangspunkt nach § 2 Nummer 11 des Intelligente Verkehrssysteme Gesetzes vom 11. Juni 2013 (BGBl. I S. 1553), das zuletzt durch Artikel 1 des Gesetzes vom 17. Juni 2017 (BGBl. I S. 2690) geändert worden ist, allen Interessierten gebührenfrei und in standardisierter Form bereitgestellt.
+(7) Die Mautdaten nach § 4 Absatz 3 Satz 3 Nummer 1, 2 und 6 werden in anonymisierter Form in regelmäßigen Abständen durch das Bundesamt für Logistik und Mobilität über den Nationalen Zugangspunkt nach § 2 Nummer 11 des Intelligente-Verkehrssysteme-Gesetzes allen Interessierten gebührenfrei und in standardisierter Form bereitgestellt.
 
 ### § 10 — Bußgeldvorschriften
 
@@ -435,6 +493,8 @@ Gegen Mautforderungen, die durch Verwaltungsakt nach § 7 Absatz 7 Satz 1 und §
 2. von jährlich bis zu 450 Millionen Euro für die Durchführung von Programmen des Bundes zur Umsetzung der Ziele Beschäftigung, Qualifizierung, Umwelt und Sicherheit in Unternehmen des mautpflichtigen Güterkraftverkehrs sowie
 
 3. im Zusammenhang mit der Durchführung des Mautsystemgesetzes
+
+geleistet.
 
 (3) Den Trägern der Straßenbaulast einer mautpflichtigen Straße oder eines Abschnittes einer mautpflichtigen Straße steht das auf den in ihrer Baulast befindlichen Strecken angefallene Mautaufkommen aus den Mautteilsätzen nach § 3 Absatz 1 Nummer 1 bis 3 nach anteiliger Berücksichtigung der in den Absätzen 1 und 2 genannten Abzüge zu. Das angefallene Mautaufkommen aus dem Mautteilsatz nach § 3 Absatz 1 Nummer 4 steht dem Bund zu. Das dem Bund zustehende Mautaufkommen ist zur Hälfte zweckgebunden für die Verbesserung der Verkehrsinfrastruktur für die Bundesfernstraßen einschließlich der Ausgaben für Betrieb, Planungsleistungen und Verwaltung der Gesellschaft privaten Rechts im Sinne des Infrastrukturgesellschaftserrichtungsgesetzes und im Übrigen für Maßnahmen aus dem Bereich Mobilität und dabei ganz überwiegend für Maßnahmen aus dem Bereich Bundesschienenwege zu verwenden. Ist der Träger der Straßenbaulast nicht der Bund, wird das dem Träger nach Satz 1 zustehende Mautaufkommen über den Bundeshaushalt zweckgebunden zur Verbesserung der Verkehrsinfrastruktur für die Bundesfernstraßen zugewiesen. Ist der Bund Träger der Straßenbaulast, stellt er das ihm nach Satz 1 zustehende Mautaufkommen der Gesellschaft privaten Rechts im Sinne des Infrastrukturgesellschaftserrichtungsgesetzes anteilig für das in ihrer Zuständigkeit befindliche Streckennetz im Rahmen der Maßgaben des Satzes 3 zur Verfügung.
 
@@ -502,92 +562,501 @@ Der Beginn der Erhebung der Maut auf mautpflichtigen Bundesautobahnen richtet si
 
 ### Anlage 1 — (zu § 3 Absatz 3) Berechnung der Höhe des Mautsatzes
 
-1. Mautteilsatz für die Infrastrukturkosten je Kilometer nach § 3 Absatz 1 Nummer 1 beträgt für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen a)mit einer technisch zulässigen Gesamtmasse von mehr als 3,5 Tonnen bis weniger als 7,5 Tonnen unabhängig von der Anzahl der Achsen 0,052 Euro,b)mit einer technisch zulässigen Gesamtmasse ab 7,5 Tonnen bis weniger als 12 Tonnen unabhängig von der Anzahl der Achsen 0,066 Euro,c)mit einer technisch zulässigen Gesamtmasse ab 12 Tonnen bis einschließlich 18 Tonnen unabhängig von der Anzahl der Achsen 0,107 Euro,d)mit einer technisch zulässigen Gesamtmasse von mehr als 18 Tonnen und bis zu drei Achsen 0,141 Euro,e)mit einer technisch zulässigen Gesamtmasse von mehr als 18 Tonnen und mit vier oder mehr Achsen 0,155 Euro. mit einer technisch zulässigen Gesamtmasse von mehr als 3,5 Tonnen bis weniger als 7,5 Tonnen unabhängig von der Anzahl der Achsen 0,052 Euro, mit einer technisch zulässigen Gesamtmasse ab 7,5 Tonnen bis weniger als 12 Tonnen unabhängig von der Anzahl der Achsen 0,066 Euro, mit einer technisch zulässigen Gesamtmasse ab 12 Tonnen bis einschließlich 18 Tonnen unabhängig von der Anzahl der Achsen 0,107 Euro, mit einer technisch zulässigen Gesamtmasse von mehr als 18 Tonnen und bis zu drei Achsen 0,141 Euro, mit einer technisch zulässigen Gesamtmasse von mehr als 18 Tonnen und mit vier oder mehr Achsen 0,155 Euro.
+(Fundstelle: BGBl. 2023 I Nr. 315, S. 8 – 9)
 
-2. Mautteilsatz für die verursachten Luftverschmutzungskosten je Kilometer nach § 3 Absatz 1 Nummer 2 a)für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen je Kilometer differenziert nach technisch zulässiger Gesamtmasse und Achsanzahl in Euro: Kategorie> 3,5 bis < 7,5 t7,5 bis < 12 t12 bis 18 t> 18 t mitbis zu 3 Achsen> 18 t mit 4 oder mehr AchsenA0,0110,0150,0150,0220,023B0,0430,0430,0520,0620,062C0,0550,0590,0630,0800,087D0,0790,0880,1010,1340,149E0,0980,1130,1210,1640,182F0,1020,1140,1230,1690,187G0,0010,0010,0010,0010,001b)Zuordnung der Fahrzeuge nach § 1 Absatz 1 zu den in Buchstabe a aufgeführten Kategorien A bis F auf Grund ihrer Schadstoffklasse sowie zur Kategorie G: aa)Kategorie AFahrzeuge der Schadstoffklasse EURO VI,bb)Kategorie BFahrzeuge der EEV Klasse 1 und der Schadstoffklasse EURO V,cc)Kategorie CFahrzeuge der Schadstoffklasse EURO IV,dd)Kategorie DFahrzeuge der Schadstoffklasse EURO III,ee)Kategorie EFahrzeuge der Schadstoffklasse EURO II,ff)Kategorie FFahrzeuge der Schadstoffklasse EURO I sowie Fahrzeuge, die keiner EURO-Schadstoffklasse oder EEV Klasse angehören,gg)Kategorie GUmweltfreundlichere Fahrzeuge als Kategorie A. für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen je Kilometer differenziert nach technisch zulässiger Gesamtmasse und Achsanzahl in Euro: Kategorie> 3,5 bis < 7,5 t7,5 bis < 12 t12 bis 18 t> 18 t mitbis zu 3 Achsen> 18 t mit 4 oder mehr AchsenA0,0110,0150,0150,0220,023B0,0430,0430,0520,0620,062C0,0550,0590,0630,0800,087D0,0790,0880,1010,1340,149E0,0980,1130,1210,1640,182F0,1020,1140,1230,1690,187G0,0010,0010,0010,0010,001 Zuordnung der Fahrzeuge nach § 1 Absatz 1 zu den in Buchstabe a aufgeführten Kategorien A bis F auf Grund ihrer Schadstoffklasse sowie zur Kategorie G: aa)Kategorie AFahrzeuge der Schadstoffklasse EURO VI,bb)Kategorie BFahrzeuge der EEV Klasse 1 und der Schadstoffklasse EURO V,cc)Kategorie CFahrzeuge der Schadstoffklasse EURO IV,dd)Kategorie DFahrzeuge der Schadstoffklasse EURO III,ee)Kategorie EFahrzeuge der Schadstoffklasse EURO II,ff)Kategorie FFahrzeuge der Schadstoffklasse EURO I sowie Fahrzeuge, die keiner EURO-Schadstoffklasse oder EEV Klasse angehören,gg)Kategorie GUmweltfreundlichere Fahrzeuge als Kategorie A. Kategorie AFahrzeuge der Schadstoffklasse EURO VI, Fahrzeuge der Schadstoffklasse EURO VI, Kategorie BFahrzeuge der EEV Klasse 1 und der Schadstoffklasse EURO V, Fahrzeuge der EEV Klasse 1 und der Schadstoffklasse EURO V, Kategorie CFahrzeuge der Schadstoffklasse EURO IV, Fahrzeuge der Schadstoffklasse EURO IV, Kategorie DFahrzeuge der Schadstoffklasse EURO III, Fahrzeuge der Schadstoffklasse EURO III, Kategorie EFahrzeuge der Schadstoffklasse EURO II, Fahrzeuge der Schadstoffklasse EURO II, Kategorie FFahrzeuge der Schadstoffklasse EURO I sowie Fahrzeuge, die keiner EURO-Schadstoffklasse oder EEV Klasse angehören, Fahrzeuge der Schadstoffklasse EURO I sowie Fahrzeuge, die keiner EURO-Schadstoffklasse oder EEV Klasse angehören, Kategorie GUmweltfreundlichere Fahrzeuge als Kategorie A. Umweltfreundlichere Fahrzeuge als Kategorie A.
+1. Mautteilsatz für die Infrastrukturkosten je Kilometer nach § 3 Absatz 1 Nummer 1 beträgt für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen
 
-3. Mautteilsatz für die verursachten Lärmbelastungskosten je Kilometer differenziert nach technisch zulässiger Gesamtmasse und Achsanzahl für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen nach § 3 Absatz 1 Nummer 3 in Euro: > 3,5 bis < 7,5 t7,5 bis < 12 t12 bis 18 t> 18 t mitbis zu 3 Achsen> 18 t mit4 Achsen oder mehr0,0140,0160,0160,0160,012
+a) mit einer technisch zulässigen Gesamtmasse von mehr als 3,5 Tonnen bis weniger als 7,5 Tonnen unabhängig von der Anzahl der Achsen 0,052 Euro,
 
-4. Mautteilsatz für Kosten für verkehrsbedingte Kohlenstoffdioxid-Emissionen je Kilometer nach § 3 Absatz 1 Nummer 4 a)für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen differenziert nach Kohlenstoffdioxid-Emissionsklasse, Schadstoffklasse, technisch zulässiger Gesamtmasse und Achsanzahl je Kilometer nach § 3 Absatz 1 Nummer 4 in Euro: Kohlenstoffdioxid-Emissionsklasse> 3,5 bis< 7,5 t7,5 bis < 12 t12 bis 18 t> 18 t mitbis zu3 Achsen> 18 t und4 Achsen> 18 t mit5 oder mehr Achsen1EURO I und schlechter0,0800,0800,1040,1580,1580,162EURO II EURO III0,0800,0800,1040,1380,1380,162EURO IV EURO V EEV Klasse 10,0800,0800,1000,1340,1340,160EURO VI0,0740,0800,1000,1240,1340,15820,0700,0760,0960,1180,1280,15030,0670,0720,0900,1110,1200,14240,0370,0400,0500,0630,0680,0795000000b)Die Zuordnung der Fahrzeuge nach § 1 Absatz 1 Satz 2 zu den in Buchstabe a aufgeführten Kohlenstoffdioxid-Emissionsklassen erfolgt nach Artikel 7ga Absatz 2 Satz 1 in Verbindung mit Artikel 2 Absatz 1 Nummer 28, 30, 34 bis 38 der Richtlinie 1999/62/EG. Im Sinne des Artikels 7ga Absatz 2 Satz 2 der Richtlinie 1999/62/EG wird die Einstufung eines Fahrzeugs der Kohlenstoffdioxid-Emissionsklassen 2 und 3 alle sechs Jahre, gerechnet vom Tag seiner Erstzulassung, auf Basis der zum Überprüfungszeitpunkt geltenden Grenzwerte neu ermittelt. Die gegebenenfalls neu ermittelte Kohlenstoffdioxid-Emissionsklasse wird am Tag nach der Neuermittlung der Einstufung wirksam. für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen differenziert nach Kohlenstoffdioxid-Emissionsklasse, Schadstoffklasse, technisch zulässiger Gesamtmasse und Achsanzahl je Kilometer nach § 3 Absatz 1 Nummer 4 in Euro: Kohlenstoffdioxid-Emissionsklasse> 3,5 bis< 7,5 t7,5 bis < 12 t12 bis 18 t> 18 t mitbis zu3 Achsen> 18 t und4 Achsen> 18 t mit5 oder mehr Achsen1EURO I und schlechter0,0800,0800,1040,1580,1580,162EURO II EURO III0,0800,0800,1040,1380,1380,162EURO IV EURO V EEV Klasse 10,0800,0800,1000,1340,1340,160EURO VI0,0740,0800,1000,1240,1340,15820,0700,0760,0960,1180,1280,15030,0670,0720,0900,1110,1200,14240,0370,0400,0500,0630,0680,0795000000 Die Zuordnung der Fahrzeuge nach § 1 Absatz 1 Satz 2 zu den in Buchstabe a aufgeführten Kohlenstoffdioxid-Emissionsklassen erfolgt nach Artikel 7ga Absatz 2 Satz 1 in Verbindung mit Artikel 2 Absatz 1 Nummer 28, 30, 34 bis 38 der Richtlinie 1999/62/EG. Im Sinne des Artikels 7ga Absatz 2 Satz 2 der Richtlinie 1999/62/EG wird die Einstufung eines Fahrzeugs der Kohlenstoffdioxid-Emissionsklassen 2 und 3 alle sechs Jahre, gerechnet vom Tag seiner Erstzulassung, auf Basis der zum Überprüfungszeitpunkt geltenden Grenzwerte neu ermittelt. Die gegebenenfalls neu ermittelte Kohlenstoffdioxid-Emissionsklasse wird am Tag nach der Neuermittlung der Einstufung wirksam.
+b) mit einer technisch zulässigen Gesamtmasse ab 7,5 Tonnen bis weniger als 12 Tonnen unabhängig von der Anzahl der Achsen 0,066 Euro,
+
+c) mit einer technisch zulässigen Gesamtmasse ab 12 Tonnen bis einschließlich 18 Tonnen unabhängig von der Anzahl der Achsen 0,107 Euro,
+
+d) mit einer technisch zulässigen Gesamtmasse von mehr als 18 Tonnen und bis zu drei Achsen 0,141 Euro,
+
+e) mit einer technisch zulässigen Gesamtmasse von mehr als 18 Tonnen und mit vier oder mehr Achsen 0,155 Euro.
+
+2. Mautteilsatz für die verursachten Luftverschmutzungskosten je Kilometer nach § 3 Absatz 1 Nummer 2
+
+a) für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen je Kilometer differenziert nach technisch zulässiger Gesamtmasse und Achsanzahl in Euro:
+
+| Kategorie | > 3,5 bis < 7,5 t | 7,5 bis < 12 t | 12 bis 18 t | > 18 t mit bis zu 3 Achsen | > 18 t mit 4 oder mehr Achsen |
+| --- | --- | --- | --- | --- | --- |
+| A | 0,011 | 0,015 | 0,015 | 0,022 | 0,023 |
+| B | 0,043 | 0,043 | 0,052 | 0,062 | 0,062 |
+| C | 0,055 | 0,059 | 0,063 | 0,080 | 0,087 |
+| D | 0,079 | 0,088 | 0,101 | 0,134 | 0,149 |
+| E | 0,098 | 0,113 | 0,121 | 0,164 | 0,182 |
+| F | 0,102 | 0,114 | 0,123 | 0,169 | 0,187 |
+| G | 0,001 | 0,001 | 0,001 | 0,001 | 0,001 |
+
+b) Zuordnung der Fahrzeuge nach § 1 Absatz 1 zu den in Buchstabe a aufgeführten Kategorien A bis F auf Grund ihrer Schadstoffklasse sowie zur Kategorie G:
+
+aa) Kategorie A Fahrzeuge der Schadstoffklasse EURO VI,
+
+bb) Kategorie B Fahrzeuge der EEV Klasse 1 und der Schadstoffklasse EURO V,
+
+cc) Kategorie C Fahrzeuge der Schadstoffklasse EURO IV,
+
+dd) Kategorie D Fahrzeuge der Schadstoffklasse EURO III,
+
+ee) Kategorie E Fahrzeuge der Schadstoffklasse EURO II,
+
+ff) Kategorie F Fahrzeuge der Schadstoffklasse EURO I sowie Fahrzeuge, die keiner EURO-Schadstoffklasse oder EEV Klasse angehören,
+
+gg) Kategorie G Umweltfreundlichere Fahrzeuge als Kategorie A.
+
+3. Mautteilsatz für die verursachten Lärmbelastungskosten je Kilometer differenziert nach technisch zulässiger Gesamtmasse und Achsanzahl für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen nach § 3 Absatz 1 Nummer 3 in Euro:
+
+| > 3,5 bis < 7,5 t | 7,5 bis < 12 t | 12 bis 18 t | > 18 t mit bis zu 3 Achsen | > 18 t mit 4 Achsen oder mehr |
+| --- | --- | --- | --- | --- |
+| 0,014 | 0,016 | 0,016 | 0,016 | 0,012 |
+
+4. Mautteilsatz für Kosten für verkehrsbedingte Kohlenstoffdioxid-Emissionen je Kilometer nach § 3 Absatz 1 Nummer 4
+
+a) für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen differenziert nach Kohlenstoffdioxid-Emissionsklasse, Schadstoffklasse, technisch zulässiger Gesamtmasse und Achsanzahl je Kilometer nach § 3 Absatz 1 Nummer 4 in Euro:
+
+| Kohlenstoffdioxid- Emissionsklasse | > 3,5 bis < 7,5 t | 7,5 bis < 12 t | 12 bis 18 t | > 18 t mit bis zu 3 Achsen | > 18 t und 4 Achsen | > 18 t mit 5 oder mehr Achsen |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | EURO I und schlechter | 0,080 | 0,080 | 0,104 | 0,158 | 0,158 | 0,162 |
+| EURO II EURO III | 0,080 | 0,080 | 0,104 | 0,138 | 0,138 | 0,162 |  |
+| EURO IV EURO V EEV Klasse 1 | 0,080 | 0,080 | 0,100 | 0,134 | 0,134 | 0,160 |  |
+| EURO VI | 0,074 | 0,080 | 0,100 | 0,124 | 0,134 | 0,158 |  |
+| 2 | 0,070 | 0,076 | 0,096 | 0,118 | 0,128 | 0,150 |  |
+| 3 | 0,067 | 0,072 | 0,090 | 0,111 | 0,120 | 0,142 |  |
+| 4 | 0,037 | 0,040 | 0,050 | 0,063 | 0,068 | 0,079 |  |
+| 5 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+
+b) Die Zuordnung der Fahrzeuge nach § 1 Absatz 1 Satz 2 zu den in Buchstabe a aufgeführten Kohlenstoffdioxid-Emissionsklassen erfolgt nach Artikel 7ga Absatz 2 Satz 1 in Verbindung mit Artikel 2 Absatz 1 Nummer 28, 30, 34 bis 38 der Richtlinie 1999/62/EG. Im Sinne des Artikels 7ga Absatz 2 Satz 2 der Richtlinie 1999/62/EG wird die Einstufung eines Fahrzeugs der Kohlenstoffdioxid-Emissionsklassen 2 und 3 alle sechs Jahre, gerechnet vom Tag seiner Erstzulassung, auf Basis der zum Überprüfungszeitpunkt geltenden Grenzwerte neu ermittelt. Die gegebenenfalls neu ermittelte Kohlenstoffdioxid-Emissionsklasse wird am Tag nach der Neuermittlung der Einstufung wirksam.
 
 ### Anlage 2 — (zu § 14 Absatz 1)
 
+(Fundstelle: BGBl. I 2013, 2551)
+
 Mautsätze im Zeitraum vom 1. Juli 2003 bis zum Ablauf des 31. August 2007
 
-1. Die Maut pro Kilometer beträgt für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen mit bis zu drei Achsen a)0,09 Euro in der Kategorie A,b)0,11 Euro in der Kategorie B,c)0,13 Euro in der Kategorie C. 0,09 Euro in der Kategorie A, 0,11 Euro in der Kategorie B, 0,13 Euro in der Kategorie C.
+1. Die Maut pro Kilometer beträgt für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen mit bis zu drei Achsen
 
-2. Die Maut pro Kilometer beträgt für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen mit vier oder mehr Achsen a)0,10 Euro in der Kategorie A,b)0,12 Euro in der Kategorie B,c)0,14 Euro in der Kategorie C. 0,10 Euro in der Kategorie A, 0,12 Euro in der Kategorie B, 0,14 Euro in der Kategorie C.
+a) 0,09 Euro in der Kategorie A,
 
-3. Fahrzeuge nach § 1 Absatz 1 werden den in den Nummern 1 und 2 aufgeführten Kategorien auf Grund ihrer Emissionsklasse nach § 48 in Verbindung mit Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung wie folgt zugeordnet: a)im Zeitraum vom 1. Juli 2003 bis zum Ablauf des 30. September 2006 Kategorie A Fahrzeuge der Schadstoffklassen S 4, S 5 und der EEV Klasse 1,Kategorie B Fahrzeuge der Schadstoffklassen S 3 und S 2,Kategorie C Fahrzeuge der Schadstoffklasse S 1 und Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören;b)im Zeitraum vom 1. Oktober 2006 bis zum Ablauf des 31. August 2007 Kategorie A Fahrzeuge der Schadstoffklasse S 5 und der EEV Klasse 1,Kategorie B Fahrzeuge der Schadstoffklassen S 4 und 3,Kategorie C Fahrzeuge der Schadstoffklassen S 2, S 1 und Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören. im Zeitraum vom 1. Juli 2003 bis zum Ablauf des 30. September 2006 Kategorie A Fahrzeuge der Schadstoffklassen S 4, S 5 und der EEV Klasse 1,Kategorie B Fahrzeuge der Schadstoffklassen S 3 und S 2,Kategorie C Fahrzeuge der Schadstoffklasse S 1 und Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören; Fahrzeuge der Schadstoffklassen S 4, S 5 und der EEV Klasse 1, Fahrzeuge der Schadstoffklassen S 3 und S 2, Fahrzeuge der Schadstoffklasse S 1 und Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören; im Zeitraum vom 1. Oktober 2006 bis zum Ablauf des 31. August 2007 Kategorie A Fahrzeuge der Schadstoffklasse S 5 und der EEV Klasse 1,Kategorie B Fahrzeuge der Schadstoffklassen S 4 und 3,Kategorie C Fahrzeuge der Schadstoffklassen S 2, S 1 und Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören. Fahrzeuge der Schadstoffklasse S 5 und der EEV Klasse 1, Fahrzeuge der Schadstoffklassen S 4 und 3, Fahrzeuge der Schadstoffklassen S 2, S 1 und Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören.
+b) 0,11 Euro in der Kategorie B,
+
+c) 0,13 Euro in der Kategorie C.
+
+2. Die Maut pro Kilometer beträgt für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen mit vier oder mehr Achsen
+
+a) 0,10 Euro in der Kategorie A,
+
+b) 0,12 Euro in der Kategorie B,
+
+c) 0,14 Euro in der Kategorie C.
+
+3. Fahrzeuge nach § 1 Absatz 1 werden den in den Nummern 1 und 2 aufgeführten Kategorien auf Grund ihrer Emissionsklasse nach § 48 in Verbindung mit Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung wie folgt zugeordnet:
+
+a) im Zeitraum vom 1. Juli 2003 bis zum Ablauf des 30. September 2006
+
+Kategorie A Fahrzeuge der Schadstoffklassen S 4, S 5 und der EEV Klasse 1,
+
+Kategorie B Fahrzeuge der Schadstoffklassen S 3 und S 2,
+
+Kategorie C Fahrzeuge der Schadstoffklasse S 1 und Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören;
+
+b) im Zeitraum vom 1. Oktober 2006 bis zum Ablauf des 31. August 2007
+
+Kategorie A Fahrzeuge der Schadstoffklasse S 5 und der EEV Klasse 1,
+
+Kategorie B Fahrzeuge der Schadstoffklassen S 4 und 3,
+
+Kategorie C Fahrzeuge der Schadstoffklassen S 2, S 1 und Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören.
 
 ### Anlage 3 — (zu § 14 Absatz 2)
 
+(Fundstelle: BGBl. I 2013, 2552)
+
 Mautsätze im Zeitraum vom 1. September 2007 bis zum Ablauf des 31. Dezember 2008
 
-1. Die Maut pro Kilometer beträgt für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen mit bis zu drei Achsen a)0,10 Euro in der Kategorie A,b)0,12 Euro in der Kategorie B,c)0,145 Euro in der Kategorie C. 0,10 Euro in der Kategorie A, 0,12 Euro in der Kategorie B, 0,145 Euro in der Kategorie C.
+1. Die Maut pro Kilometer beträgt für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen mit bis zu drei Achsen
 
-2. Die Maut pro Kilometer beträgt für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen mit vier oder mehr Achsen a)0,11 Euro in der Kategorie A,b)0,13 Euro in der Kategorie B,c)0,155 Euro in der Kategorie C. 0,11 Euro in der Kategorie A, 0,13 Euro in der Kategorie B, 0,155 Euro in der Kategorie C.
+a) 0,10 Euro in der Kategorie A,
 
-3. Fahrzeuge nach § 1 Absatz 1 werden den in den Nummern 1 und 2 aufgeführten Kategorien auf Grund ihrer Emissionsklasse nach § 48 in Verbindung mit Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung wie folgt zugeordnet: Kategorie A Fahrzeuge der Schadstoffklasse S 5 und der EEV Klasse 1,Kategorie B Fahrzeuge der Schadstoffklassen S 4 und 3,Kategorie C Fahrzeuge der Schadstoffklassen S 2, S 1 und Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören. Fahrzeuge der Schadstoffklasse S 5 und der EEV Klasse 1, Fahrzeuge der Schadstoffklassen S 4 und 3, Fahrzeuge der Schadstoffklassen S 2, S 1 und Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören.
+b) 0,12 Euro in der Kategorie B,
 
-### Anlage 4 — (zu § 14 Absatz 3)
+c) 0,145 Euro in der Kategorie C.
 
-1. Die Maut pro Kilometer beträgt für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen mit bis zu drei Achsen a)0,141 Euro in der Kategorie A,b)0,169 Euro in der Kategorie B,c)0,190 Euro in der Kategorie C,d)0,274 Euro in der Kategorie D. 0,141 Euro in der Kategorie A, 0,169 Euro in der Kategorie B, 0,190 Euro in der Kategorie C, 0,274 Euro in der Kategorie D.
+2. Die Maut pro Kilometer beträgt für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen mit vier oder mehr Achsen
 
-2. Die Maut pro Kilometer beträgt für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen mit vier oder mehr Achsen a)0,155 Euro in der Kategorie A,b)0,183 Euro in der Kategorie B,c)0,204 Euro in der Kategorie C,d)0,288 Euro in der Kategorie D. 0,155 Euro in der Kategorie A, 0,183 Euro in der Kategorie B, 0,204 Euro in der Kategorie C, 0,288 Euro in der Kategorie D.
+a) 0,11 Euro in der Kategorie A,
 
-3. Fahrzeuge nach § 1 Absatz 1 werden den in den Nummern 1 und 2 aufgeführten Kategorien auf Grund ihrer Emissionsklasse nach § 48 in Verbindung mit Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung wie folgt zugeordnet: Kategorie AFahrzeuge der EEV Klasse 1 und der Schadstoffklasse S 5,Kategorie BFahrzeuge der Schadstoffklasse S 4 sowie Fahrzeuge der Schadstoffklasse S 3, die der Partikelminderungsklasse PMK 2 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören,Kategorie CFahrzeuge der Schadstoffklasse S 3 sowie Fahrzeuge der Schadstoffklasse S 2, die der Partikelminderungsklasse PMK 1 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören,Kategorie DFahrzeuge der Schadstoffklassen S 2, S 1 sowie Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören.
+b) 0,13 Euro in der Kategorie B,
 
-### Anlage 5 — (zu § 14 Absatz 4)
+c) 0,155 Euro in der Kategorie C.
 
-1. Mautteilsatz für die Infrastrukturkosten je Kilometer nach § 3 Absatz 1 Nummer 1: mautpflichtige Fahrzeuge oder Fahrzeugkombinationen a)mit bis zu drei Achsen 0,125 Euro,b)mit vier oder mehr Achsen 0,131 Euro. mit bis zu drei Achsen 0,125 Euro, mit vier oder mehr Achsen 0,131 Euro.
+3. Fahrzeuge nach § 1 Absatz 1 werden den in den Nummern 1 und 2 aufgeführten Kategorien auf Grund ihrer Emissionsklasse nach § 48 in Verbindung mit Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung wie folgt zugeordnet:
 
-2. Mautteilsatz für die verursachten Luftverschmutzungskosten je Kilometer nach § 3 Absatz 1 Nummer 2: a)mautpflichtige Fahrzeuge oder Fahrzeugkombinationen unbeschadet der Zahl der Achsen und der benutzten Straßen aa)0,000 Euro in der Kategorie A,bb)0,021 Euro in der Kategorie B,cc)0,032 Euro in der Kategorie C,dd)0,063 Euro in der Kategorie D,ee)0,073 Euro in der Kategorie E,ff)0,083 Euro in der Kategorie F.b)Zuordnung der Fahrzeuge nach § 1 Absatz 1 zu den in Buchstabe a aufgeführten Kategorien auf Grund ihrer Emissionsklasse nach § 48 in Verbindung mit Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung: aa)Kategorie AFahrzeuge der Schadstoffklasse S 6,bb)Kategorie BFahrzeuge der EEV Klasse 1 und der Schadstoffklasse S 5,cc)Kategorie CFahrzeuge der Schadstoffklasse S 4 sowie Fahrzeuge der Schadstoffklasse S 3, die der Partikelminderungsklasse PMK 2 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören,dd)Kategorie DFahrzeuge der Schadstoffklasse S 3 sowie Fahrzeuge der Schadstoffklasse S 2, die der Partikelminderungsklasse PMK 1 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören,ee)Kategorie EFahrzeuge der Schadstoffklasse S 2,ff)Kategorie FFahrzeuge der Schadstoffklasse S 1 sowie Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören. mautpflichtige Fahrzeuge oder Fahrzeugkombinationen unbeschadet der Zahl der Achsen und der benutzten Straßen aa)0,000 Euro in der Kategorie A,bb)0,021 Euro in der Kategorie B,cc)0,032 Euro in der Kategorie C,dd)0,063 Euro in der Kategorie D,ee)0,073 Euro in der Kategorie E,ff)0,083 Euro in der Kategorie F. 0,000 Euro in der Kategorie A, 0,021 Euro in der Kategorie B, 0,032 Euro in der Kategorie C, 0,063 Euro in der Kategorie D, 0,073 Euro in der Kategorie E, 0,083 Euro in der Kategorie F. Zuordnung der Fahrzeuge nach § 1 Absatz 1 zu den in Buchstabe a aufgeführten Kategorien auf Grund ihrer Emissionsklasse nach § 48 in Verbindung mit Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung: aa)Kategorie AFahrzeuge der Schadstoffklasse S 6,bb)Kategorie BFahrzeuge der EEV Klasse 1 und der Schadstoffklasse S 5,cc)Kategorie CFahrzeuge der Schadstoffklasse S 4 sowie Fahrzeuge der Schadstoffklasse S 3, die der Partikelminderungsklasse PMK 2 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören,dd)Kategorie DFahrzeuge der Schadstoffklasse S 3 sowie Fahrzeuge der Schadstoffklasse S 2, die der Partikelminderungsklasse PMK 1 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören,ee)Kategorie EFahrzeuge der Schadstoffklasse S 2,ff)Kategorie FFahrzeuge der Schadstoffklasse S 1 sowie Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören.
+Kategorie A Fahrzeuge der Schadstoffklasse S 5 und der EEV Klasse 1,
+
+Kategorie B Fahrzeuge der Schadstoffklassen S 4 und 3,
+
+Kategorie C Fahrzeuge der Schadstoffklassen S 2, S 1 und Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören.
+
+### Anlage 4 — (zu § 14 Absatz 3) Mautsätze im Zeitraum vom 1. Januar 2009 bis zum Ablauf des 31. Dezember 2014
+
+(Fundstelle: BGBl. I 2011, 1383) bzgl. der einzelnen Änderungen vgl. Fußnote
+
+1. Die Maut pro Kilometer beträgt für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen mit bis zu drei Achsen
+
+a) 0,141 Euro in der Kategorie A,
+
+b) 0,169 Euro in der Kategorie B,
+
+c) 0,190 Euro in der Kategorie C,
+
+d) 0,274 Euro in der Kategorie D.
+
+2. Die Maut pro Kilometer beträgt für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen mit vier oder mehr Achsen
+
+a) 0,155 Euro in der Kategorie A,
+
+b) 0,183 Euro in der Kategorie B,
+
+c) 0,204 Euro in der Kategorie C,
+
+d) 0,288 Euro in der Kategorie D.
+
+3. Fahrzeuge nach § 1 Absatz 1 werden den in den Nummern 1 und 2 aufgeführten Kategorien auf Grund ihrer Emissionsklasse nach § 48 in Verbindung mit Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung wie folgt zugeordnet:
+
+| Kategorie A | Fahrzeuge der EEV Klasse 1 und der Schadstoffklasse S 5, |
+| --- | --- |
+| Kategorie B | Fahrzeuge der Schadstoffklasse S 4 sowie Fahrzeuge der Schadstoffklasse S 3, die der Partikelminderungsklasse PMK 2 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören, |
+| Kategorie C | Fahrzeuge der Schadstoffklasse S 3 sowie Fahrzeuge der Schadstoffklasse S 2, die der Partikelminderungsklasse PMK 1 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören, |
+| Kategorie D | Fahrzeuge der Schadstoffklassen S 2, S 1 sowie Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören. |
+
+### Anlage 5 — (zu § 14 Absatz 4) Mautsätze im Zeitraum vom 1. Januar 2015 bis zum Ablauf des 30. September 2015
+
+(Fundstelle: BGBl. I 2014, 2473 - 2474)
+
+1. Mautteilsatz für die Infrastrukturkosten je Kilometer nach § 3 Absatz 1 Nummer 1:
+
+mautpflichtige Fahrzeuge oder Fahrzeugkombinationen
+
+a) mit bis zu drei Achsen 0,125 Euro,
+
+b) mit vier oder mehr Achsen 0,131 Euro.
+
+2. Mautteilsatz für die verursachten Luftverschmutzungskosten je Kilometer nach § 3 Absatz 1 Nummer 2:
+
+a) mautpflichtige Fahrzeuge oder Fahrzeugkombinationen unbeschadet der Zahl der Achsen und der benutzten Straßen
+
+aa) 0,000 Euro in der Kategorie A,
+
+bb) 0,021 Euro in der Kategorie B,
+
+cc) 0,032 Euro in der Kategorie C,
+
+dd) 0,063 Euro in der Kategorie D,
+
+ee) 0,073 Euro in der Kategorie E,
+
+ff) 0,083 Euro in der Kategorie F.
+
+b) Zuordnung der Fahrzeuge nach § 1 Absatz 1 zu den in Buchstabe a aufgeführten Kategorien auf Grund ihrer Emissionsklasse nach § 48 in Verbindung mit Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung:
+
+| aa) | Kategorie A | Fahrzeuge der Schadstoffklasse S 6, |
+| --- | --- | --- |
+| bb) | Kategorie B | Fahrzeuge der EEV Klasse 1 und der Schadstoffklasse S 5, |
+| cc) | Kategorie C | Fahrzeuge der Schadstoffklasse S 4 sowie Fahrzeuge der Schadstoffklasse S 3, die der Partikelminderungsklasse PMK 2 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören, |
+| dd) | Kategorie D | Fahrzeuge der Schadstoffklasse S 3 sowie Fahrzeuge der Schadstoffklasse S 2, die der Partikelminderungsklasse PMK 1 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören, |
+| ee) | Kategorie E | Fahrzeuge der Schadstoffklasse S 2, |
+| ff) | Kategorie F | Fahrzeuge der Schadstoffklasse S 1 sowie Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören. |
 
 ### Anlage 6 — (zu § 14 Absatz 5) Mautsätze im Zeitraum vom 1. Oktober 2015 bis zum Ablauf des 31. Dezember 2018
 
-1. Mautteilsatz für die Infrastrukturkosten je Kilometer nach § 3 Absatz 1 Nummer 1: mautpflichtige Fahrzeuge oder Fahrzeugkombinationen: a)mit zwei Achsen 0,081 Euro,b)mit drei Achsen 0,113 Euro,c)mit vier Achsen 0,117 Euro,d)mit fünf oder mehr Achsen 0,135 Euro. mit zwei Achsen 0,081 Euro, mit drei Achsen 0,113 Euro, mit vier Achsen 0,117 Euro, mit fünf oder mehr Achsen 0,135 Euro.
+(Fundstelle: BGBl. I 2015, 923)
 
-2. Mautteilsatz für die verursachten Luftverschmutzungskosten je Kilometer nach § 3 Absatz 1 Nummer 2: a)mautpflichtige Fahrzeuge oder Fahrzeugkombinationen unbeschadet der Zahl der Achsen und der benutzten Straßen: aa)0,000 Euro in der Kategorie A,bb)0,021 Euro in der Kategorie B,cc)0,032 Euro in der Kategorie C,dd)0,063 Euro in der Kategorie D,ee)0,073 Euro in der Kategorie E,ff)0,083 Euro in der Kategorie F.b)Zuordnung der Fahrzeuge nach § 1 Absatz 1 zu den in Buchstabe a aufgeführten Kategorien auf Grund ihrer Emissionsklasse nach § 48 in Verbindung mit der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung: aa)Kategorie AFahrzeuge der Schadstoffklasse S 6,bb)Kategorie BFahrzeuge der EEV Klasse 1 und der Schadstoffklasse S 5,cc)Kategorie CFahrzeuge der Schadstoffklasse S 4 sowie Fahrzeuge der Schadstoffklasse S 3, die der Partikelminderungsklasse PMK 2 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören,dd)Kategorie DFahrzeuge der Schadstoffklasse S 3 sowie Fahrzeuge der Schadstoffklasse S 2, die der Partikelminderungsklasse PMK 1 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören,ee)Kategorie EFahrzeuge der Schadstoffklasse S 2,ff)Kategorie FFahrzeuge der Schadstoffklasse S 1 sowie Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören. mautpflichtige Fahrzeuge oder Fahrzeugkombinationen unbeschadet der Zahl der Achsen und der benutzten Straßen: aa)0,000 Euro in der Kategorie A,bb)0,021 Euro in der Kategorie B,cc)0,032 Euro in der Kategorie C,dd)0,063 Euro in der Kategorie D,ee)0,073 Euro in der Kategorie E,ff)0,083 Euro in der Kategorie F. 0,000 Euro in der Kategorie A, 0,021 Euro in der Kategorie B, 0,032 Euro in der Kategorie C, 0,063 Euro in der Kategorie D, 0,073 Euro in der Kategorie E, 0,083 Euro in der Kategorie F. Zuordnung der Fahrzeuge nach § 1 Absatz 1 zu den in Buchstabe a aufgeführten Kategorien auf Grund ihrer Emissionsklasse nach § 48 in Verbindung mit der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung: aa)Kategorie AFahrzeuge der Schadstoffklasse S 6,bb)Kategorie BFahrzeuge der EEV Klasse 1 und der Schadstoffklasse S 5,cc)Kategorie CFahrzeuge der Schadstoffklasse S 4 sowie Fahrzeuge der Schadstoffklasse S 3, die der Partikelminderungsklasse PMK 2 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören,dd)Kategorie DFahrzeuge der Schadstoffklasse S 3 sowie Fahrzeuge der Schadstoffklasse S 2, die der Partikelminderungsklasse PMK 1 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören,ee)Kategorie EFahrzeuge der Schadstoffklasse S 2,ff)Kategorie FFahrzeuge der Schadstoffklasse S 1 sowie Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören.
+1. Mautteilsatz für die Infrastrukturkosten je Kilometer nach § 3 Absatz 1 Nummer 1:
 
-### Anlage 7 — (zu § 14 Absatz 6)
+mautpflichtige Fahrzeuge oder Fahrzeugkombinationen:
 
-1. Mautteilsatz für die Infrastrukturkosten je Kilometer nach § 3 Absatz 1 Nummer 1: mautpflichtige Fahrzeuge oder Fahrzeugkombinationen: a)mit einem zulässigen Gesamtgewicht von 7,5 bis unter 12 Tonnen unabhängig von der Anzahl der Achsen 0,08 Euro,b)mit einem zulässigen Gesamtgewicht von 12 Tonnen bis 18 Tonnen unabhängig von der Anzahl der Achsen 0,115 Euro,c)mit einem zulässigen Gesamtgewicht von mehr als 18 Tonnen sowie bis zu drei Achsen 0,16 Euro,d)mit einem zulässigen Gesamtgewicht von mehr als 18 Tonnen sowie vier oder mehr Achsen 0,174 Euro. mit einem zulässigen Gesamtgewicht von 7,5 bis unter 12 Tonnen unabhängig von der Anzahl der Achsen 0,08 Euro, mit einem zulässigen Gesamtgewicht von 12 Tonnen bis 18 Tonnen unabhängig von der Anzahl der Achsen 0,115 Euro, mit einem zulässigen Gesamtgewicht von mehr als 18 Tonnen sowie bis zu drei Achsen 0,16 Euro, mit einem zulässigen Gesamtgewicht von mehr als 18 Tonnen sowie vier oder mehr Achsen 0,174 Euro.
+a) mit zwei Achsen 0,081 Euro,
 
-2. Mautteilsatz für die verursachten Luftverschmutzungskosten je Kilometer nach § 3 Absatz 1 Nummer 2: a)mautpflichtige Fahrzeuge oder Fahrzeugkombinationen unbeschadet der Zahl der Achsen, des zulässigen Gesamtgewichts und der benutzten Straßen: aa)0,011 Euro in der Kategorie A,bb)0,022 Euro in der Kategorie B,cc)0,032 Euro in der Kategorie C,dd)0,064 Euro in der Kategorie D,ee)0,074 Euro in der Kategorie E,ff)0,085 Euro in der Kategorie F.b)Zuordnung der Fahrzeuge nach § 1 Absatz 1 zu den in Buchstabe a aufgeführten Kategorien aufgrund ihrer Emissionsklasse nach § 48 in Verbindung mit Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung:aa)Kategorie AFahrzeuge der Schadstoffklasse S 6,bb)Kategorie BFahrzeuge der EEV Klasse 1 und der Schadstoffklasse S 5,cc)Kategorie CFahrzeuge der Schadstoffklasse S 4 sowie Fahrzeuge der Schadstoffklasse S 3, die der Partikelminderungsklasse PMK 2 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören,dd)Kategorie DFahrzeuge der Schadstoffklasse S 3 sowie Fahrzeuge der Schadstoffklasse S 2, die der Partikelminderungsklasse PMK 1 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören,ee)Kategorie EFahrzeuge der Schadstoffklasse S 2,ff)Kategorie FFahrzeuge der Schadstoffklasse S 1 sowie Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören. mautpflichtige Fahrzeuge oder Fahrzeugkombinationen unbeschadet der Zahl der Achsen, des zulässigen Gesamtgewichts und der benutzten Straßen: aa)0,011 Euro in der Kategorie A,bb)0,022 Euro in der Kategorie B,cc)0,032 Euro in der Kategorie C,dd)0,064 Euro in der Kategorie D,ee)0,074 Euro in der Kategorie E,ff)0,085 Euro in der Kategorie F. 0,011 Euro in der Kategorie A, 0,022 Euro in der Kategorie B, 0,032 Euro in der Kategorie C, 0,064 Euro in der Kategorie D, 0,074 Euro in der Kategorie E, 0,085 Euro in der Kategorie F. Zuordnung der Fahrzeuge nach § 1 Absatz 1 zu den in Buchstabe a aufgeführten Kategorien aufgrund ihrer Emissionsklasse nach § 48 in Verbindung mit Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung:aa)Kategorie AFahrzeuge der Schadstoffklasse S 6,bb)Kategorie BFahrzeuge der EEV Klasse 1 und der Schadstoffklasse S 5,cc)Kategorie CFahrzeuge der Schadstoffklasse S 4 sowie Fahrzeuge der Schadstoffklasse S 3, die der Partikelminderungsklasse PMK 2 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören,dd)Kategorie DFahrzeuge der Schadstoffklasse S 3 sowie Fahrzeuge der Schadstoffklasse S 2, die der Partikelminderungsklasse PMK 1 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören,ee)Kategorie EFahrzeuge der Schadstoffklasse S 2,ff)Kategorie FFahrzeuge der Schadstoffklasse S 1 sowie Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören.
+b) mit drei Achsen 0,113 Euro,
+
+c) mit vier Achsen 0,117 Euro,
+
+d) mit fünf oder mehr Achsen 0,135 Euro.
+
+2. Mautteilsatz für die verursachten Luftverschmutzungskosten je Kilometer nach § 3 Absatz 1 Nummer 2:
+
+a) mautpflichtige Fahrzeuge oder Fahrzeugkombinationen unbeschadet der Zahl der Achsen und der benutzten Straßen:
+
+aa) 0,000 Euro in der Kategorie A,
+
+bb) 0,021 Euro in der Kategorie B,
+
+cc) 0,032 Euro in der Kategorie C,
+
+dd) 0,063 Euro in der Kategorie D,
+
+ee) 0,073 Euro in der Kategorie E,
+
+ff) 0,083 Euro in der Kategorie F.
+
+b) Zuordnung der Fahrzeuge nach § 1 Absatz 1 zu den in Buchstabe a aufgeführten Kategorien auf Grund ihrer Emissionsklasse nach § 48 in Verbindung mit der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung:
+
+| aa) | Kategorie A | Fahrzeuge der Schadstoffklasse S 6, |
+| --- | --- | --- |
+| bb) | Kategorie B | Fahrzeuge der EEV Klasse 1 und der Schadstoffklasse S 5, |
+| cc) | Kategorie C | Fahrzeuge der Schadstoffklasse S 4 sowie Fahrzeuge der Schadstoffklasse S 3, die der Partikelminderungsklasse PMK 2 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören, |
+| dd) | Kategorie D | Fahrzeuge der Schadstoffklasse S 3 sowie Fahrzeuge der Schadstoffklasse S 2, die der Partikelminderungsklasse PMK 1 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören, |
+| ee) | Kategorie E | Fahrzeuge der Schadstoffklasse S 2, |
+| ff) | Kategorie F | Fahrzeuge der Schadstoffklasse S 1 sowie Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören. |
+
+Elektrisch betriebene Fahrzeuge im Sinne des § 2 Nummer 1 des Elektromobilitätsgesetzes in der jeweils geltenden Fassung werden der Kategorie A zugeordnet, wenn sie über eine Kennzeichnung im Sinne des § 4 des Elektromobilitätsgesetzes verfügen.
+
+### Anlage 7 — (zu § 14 Absatz 6) Mautsätze im Zeitraum vom 1. Januar 2019 bis zum Ablauf des 27. Oktober 2020
+
+(Fundstelle: BGBl. I 2021, 1611 - 1612)
+
+1. Mautteilsatz für die Infrastrukturkosten je Kilometer nach § 3 Absatz 1 Nummer 1:
+
+mautpflichtige Fahrzeuge oder Fahrzeugkombinationen:
+
+a) mit einem zulässigen Gesamtgewicht von 7,5 bis unter 12 Tonnen unabhängig von der Anzahl der Achsen 0,08 Euro,
+
+b) mit einem zulässigen Gesamtgewicht von 12 Tonnen bis 18 Tonnen unabhängig von der Anzahl der Achsen 0,115 Euro,
+
+c) mit einem zulässigen Gesamtgewicht von mehr als 18 Tonnen sowie bis zu drei Achsen 0,16 Euro,
+
+d) mit einem zulässigen Gesamtgewicht von mehr als 18 Tonnen sowie vier oder mehr Achsen 0,174 Euro.
+
+2. Mautteilsatz für die verursachten Luftverschmutzungskosten je Kilometer nach § 3 Absatz 1 Nummer 2:
+
+a) mautpflichtige Fahrzeuge oder Fahrzeugkombinationen unbeschadet der Zahl der Achsen, des zulässigen Gesamtgewichts und der benutzten Straßen:
+
+aa) 0,011 Euro in der Kategorie A,
+
+bb) 0,022 Euro in der Kategorie B,
+
+cc) 0,032 Euro in der Kategorie C,
+
+dd) 0,064 Euro in der Kategorie D,
+
+ee) 0,074 Euro in der Kategorie E,
+
+ff) 0,085 Euro in der Kategorie F.
+
+b) Zuordnung der Fahrzeuge nach § 1 Absatz 1 zu den in Buchstabe a aufgeführten Kategorien aufgrund ihrer Emissionsklasse nach § 48 in Verbindung mit Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung:
+
+| aa) | Kategorie A | Fahrzeuge der Schadstoffklasse S 6, |
+| --- | --- | --- |
+| bb) | Kategorie B | Fahrzeuge der EEV Klasse 1 und der Schadstoffklasse S 5, |
+| cc) | Kategorie C | Fahrzeuge der Schadstoffklasse S 4 sowie Fahrzeuge der Schadstoffklasse S 3, die der Partikelminderungsklasse PMK 2 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören, |
+| dd) | Kategorie D | Fahrzeuge der Schadstoffklasse S 3 sowie Fahrzeuge der Schadstoffklasse S 2, die der Partikelminderungsklasse PMK 1 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören, |
+| ee) | Kategorie E | Fahrzeuge der Schadstoffklasse S 2, |
+| ff) | Kategorie F | Fahrzeuge der Schadstoffklasse S 1 sowie Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören. |
 
 3. Mautteilsatz für die verursachten Lärmbelastungskosten je Kilometer nach § 3 Absatz 1 Nummer 3: 0,002 Euro.
 
-### Anlage 8 — (zu § 14 Absatz 7)
+### Anlage 8 — (zu § 14 Absatz 7) Mautsätze im Zeitraum vom 28. Oktober 2020 bis zum Ablauf des 30. September 2021
 
-1. Mautteilsatz für die Infrastrukturkosten je Kilometer nach § 3 Absatz 1 Nummer 1: mautpflichtige Fahrzeuge oder Fahrzeugkombinationen: a)mit einem zulässigen Gesamtgewicht von 7,5 bis unter 12 Tonnen unabhängig von der Anzahl der Achsen 0,065 Euro,b)mit einem zulässigen Gesamtgewicht von 12 Tonnen bis 18 Tonnen unabhängig von der Anzahl der Achsen 0,112 Euro,c)mit einem zulässigen Gesamtgewicht von mehr als 18 Tonnen sowie bis zu drei Achsen 0,155 Euro,d)mit einem zulässigen Gesamtgewicht von mehr als 18 Tonnen sowie vier oder mehr Achsen 0,169 Euro. mit einem zulässigen Gesamtgewicht von 7,5 bis unter 12 Tonnen unabhängig von der Anzahl der Achsen 0,065 Euro, mit einem zulässigen Gesamtgewicht von 12 Tonnen bis 18 Tonnen unabhängig von der Anzahl der Achsen 0,112 Euro, mit einem zulässigen Gesamtgewicht von mehr als 18 Tonnen sowie bis zu drei Achsen 0,155 Euro, mit einem zulässigen Gesamtgewicht von mehr als 18 Tonnen sowie vier oder mehr Achsen 0,169 Euro.
+Fundstelle: BGBl. I 2021, 1612)
 
-2. Mautteilsatz für die verursachten Luftverschmutzungskosten je Kilometer nach § 3 Absatz 1 Nummer 2: a)mautpflichtige Fahrzeuge oder Fahrzeugkombinationen unbeschadet der Zahl der Achsen, des zulässigen Gesamtgewichts und der benutzten Straßen: aa)0,011 Euro in der Kategorie A,bb)0,022 Euro in der Kategorie B,cc)0,032 Euro in der Kategorie C,dd)0,064 Euro in der Kategorie D,ee)0,074 Euro in der Kategorie E,ff)0,085 Euro in der Kategorie F.b)Zuordnung der Fahrzeuge nach § 1 Absatz 1 zu den in Buchstabe a aufgeführten Kategorien aufgrund ihrer Emissionsklasse nach § 48 in Verbindung mit Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung:aa)Kategorie AFahrzeuge der Schadstoffklasse S 6,bb)Kategorie BFahrzeuge der EEV Klasse 1 und der Schadstoffklasse S 5,cc)Kategorie CFahrzeuge der Schadstoffklasse S 4 sowie Fahrzeuge der Schadstoffklasse S 3, die der Partikelminderungsklasse PMK 2 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören,dd)Kategorie DFahrzeuge der Schadstoffklasse S 3 sowie Fahrzeuge der Schadstoffklasse S 2, die der Partikelminderungsklasse PMK 1 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören,ee)Kategorie EFahrzeuge der Schadstoffklasse S 2,ff)Kategorie FFahrzeuge der Schadstoffklasse S 1 sowie Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören. mautpflichtige Fahrzeuge oder Fahrzeugkombinationen unbeschadet der Zahl der Achsen, des zulässigen Gesamtgewichts und der benutzten Straßen: aa)0,011 Euro in der Kategorie A,bb)0,022 Euro in der Kategorie B,cc)0,032 Euro in der Kategorie C,dd)0,064 Euro in der Kategorie D,ee)0,074 Euro in der Kategorie E,ff)0,085 Euro in der Kategorie F. 0,011 Euro in der Kategorie A, 0,022 Euro in der Kategorie B, 0,032 Euro in der Kategorie C, 0,064 Euro in der Kategorie D, 0,074 Euro in der Kategorie E, 0,085 Euro in der Kategorie F. Zuordnung der Fahrzeuge nach § 1 Absatz 1 zu den in Buchstabe a aufgeführten Kategorien aufgrund ihrer Emissionsklasse nach § 48 in Verbindung mit Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung:aa)Kategorie AFahrzeuge der Schadstoffklasse S 6,bb)Kategorie BFahrzeuge der EEV Klasse 1 und der Schadstoffklasse S 5,cc)Kategorie CFahrzeuge der Schadstoffklasse S 4 sowie Fahrzeuge der Schadstoffklasse S 3, die der Partikelminderungsklasse PMK 2 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören,dd)Kategorie DFahrzeuge der Schadstoffklasse S 3 sowie Fahrzeuge der Schadstoffklasse S 2, die der Partikelminderungsklasse PMK 1 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören,ee)Kategorie EFahrzeuge der Schadstoffklasse S 2,ff)Kategorie FFahrzeuge der Schadstoffklasse S 1 sowie Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören.
+1. Mautteilsatz für die Infrastrukturkosten je Kilometer nach § 3 Absatz 1 Nummer 1:
+
+mautpflichtige Fahrzeuge oder Fahrzeugkombinationen:
+
+a) mit einem zulässigen Gesamtgewicht von 7,5 bis unter 12 Tonnen unabhängig von der Anzahl der Achsen 0,065 Euro,
+
+b) mit einem zulässigen Gesamtgewicht von 12 Tonnen bis 18 Tonnen unabhängig von der Anzahl der Achsen 0,112 Euro,
+
+c) mit einem zulässigen Gesamtgewicht von mehr als 18 Tonnen sowie bis zu drei Achsen 0,155 Euro,
+
+d) mit einem zulässigen Gesamtgewicht von mehr als 18 Tonnen sowie vier oder mehr Achsen 0,169 Euro.
+
+2. Mautteilsatz für die verursachten Luftverschmutzungskosten je Kilometer nach § 3 Absatz 1 Nummer 2:
+
+a) mautpflichtige Fahrzeuge oder Fahrzeugkombinationen unbeschadet der Zahl der Achsen, des zulässigen Gesamtgewichts und der benutzten Straßen:
+
+aa) 0,011 Euro in der Kategorie A,
+
+bb) 0,022 Euro in der Kategorie B,
+
+cc) 0,032 Euro in der Kategorie C,
+
+dd) 0,064 Euro in der Kategorie D,
+
+ee) 0,074 Euro in der Kategorie E,
+
+ff) 0,085 Euro in der Kategorie F.
+
+b) Zuordnung der Fahrzeuge nach § 1 Absatz 1 zu den in Buchstabe a aufgeführten Kategorien aufgrund ihrer Emissionsklasse nach § 48 in Verbindung mit Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung:
+
+| aa) | Kategorie A | Fahrzeuge der Schadstoffklasse S 6, |
+| --- | --- | --- |
+| bb) | Kategorie B | Fahrzeuge der EEV Klasse 1 und der Schadstoffklasse S 5, |
+| cc) | Kategorie C | Fahrzeuge der Schadstoffklasse S 4 sowie Fahrzeuge der Schadstoffklasse S 3, die der Partikelminderungsklasse PMK 2 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören, |
+| dd) | Kategorie D | Fahrzeuge der Schadstoffklasse S 3 sowie Fahrzeuge der Schadstoffklasse S 2, die der Partikelminderungsklasse PMK 1 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören, |
+| ee) | Kategorie E | Fahrzeuge der Schadstoffklasse S 2, |
+| ff) | Kategorie F | Fahrzeuge der Schadstoffklasse S 1 sowie Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören. |
 
 3. Mautteilsatz für die verursachten Lärmbelastungskosten je Kilometer nach § 3 Absatz 1 Nummer 3: 0,002 Euro.
 
 ### Anlage 9 — (zu § 14 Absatz 8) Mautsätze im Zeitraum vom 1. Oktober 2021 bis zum Ablauf des 31. Dezember 2022
 
-1. Mautteilsatz für die Infrastrukturkosten je Kilometer nach § 3 Absatz 1 Nummer 1 für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen a)mit einem zulässigen Gesamtgewicht von 7,5 bis unter 12 Tonnen unabhängig von der Anzahl der Achsen 0,065 Euro,b)mit einem zulässigen Gesamtgewicht von 12 Tonnen bis 18 Tonnen unabhängig von der Anzahl der Achsen 0,112 Euro,c)mit einem zulässigen Gesamtgewicht von mehr als 18 Tonnen sowie bis zu drei Achsen 0,155 Euro,d)mit einem zulässigen Gesamtgewicht von mehr als 18 Tonnen sowie vier oder mehr Achsen 0,169 Euro. mit einem zulässigen Gesamtgewicht von 7,5 bis unter 12 Tonnen unabhängig von der Anzahl der Achsen 0,065 Euro, mit einem zulässigen Gesamtgewicht von 12 Tonnen bis 18 Tonnen unabhängig von der Anzahl der Achsen 0,112 Euro, mit einem zulässigen Gesamtgewicht von mehr als 18 Tonnen sowie bis zu drei Achsen 0,155 Euro, mit einem zulässigen Gesamtgewicht von mehr als 18 Tonnen sowie vier oder mehr Achsen 0,169 Euro.
+(Fundstelle: BGBl. I 2022, 2238)
 
-2. Mautteilsatz für die verursachten Luftverschmutzungskosten je Kilometer nach § 3 Absatz 1 Nummer 2: a)für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen unbeschadet der Zahl der Achsen, des zulässigen Gesamtgewichts und der benutzten Straßen aa)0,012 Euro in der Kategorie A,bb)0,023 Euro in der Kategorie B,cc)0,034 Euro in der Kategorie C,dd)0,067 Euro in der Kategorie D,ee)0,078 Euro in der Kategorie E,ff)0,089 Euro in der Kategorie F;b)Zuordnung der Fahrzeuge nach § 1 Absatz 1 zu den in Buchstabe a aufgeführten Kategorien auf Grund ihrer Emissionsklasse nach § 48 in Verbindung mit Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung: aa)Kategorie AFahrzeuge der Schadstoffklasse S 6,bb)Kategorie BFahrzeuge der EEV-Klasse 1 und der Schadstoffklasse S 5,cc)Kategorie CFahrzeuge der Schadstoffklasse S 4 sowie Fahrzeuge der Schadstoffklasse S 3, die der Partikelminderungsklasse PMK 2 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören,dd)Kategorie DFahrzeuge der Schadstoffklasse S 3 sowie Fahrzeuge der Schadstoffklasse S 2, die der Partikelminderungsklasse PMK 1 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören,ee)Kategorie EFahrzeuge der Schadstoffklasse S 2,ff)Kategorie FFahrzeuge der Schadstoffklasse S 1 sowie Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören. für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen unbeschadet der Zahl der Achsen, des zulässigen Gesamtgewichts und der benutzten Straßen aa)0,012 Euro in der Kategorie A,bb)0,023 Euro in der Kategorie B,cc)0,034 Euro in der Kategorie C,dd)0,067 Euro in der Kategorie D,ee)0,078 Euro in der Kategorie E,ff)0,089 Euro in der Kategorie F; 0,012 Euro in der Kategorie A, 0,023 Euro in der Kategorie B, 0,034 Euro in der Kategorie C, 0,067 Euro in der Kategorie D, 0,078 Euro in der Kategorie E, 0,089 Euro in der Kategorie F; Zuordnung der Fahrzeuge nach § 1 Absatz 1 zu den in Buchstabe a aufgeführten Kategorien auf Grund ihrer Emissionsklasse nach § 48 in Verbindung mit Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung: aa)Kategorie AFahrzeuge der Schadstoffklasse S 6,bb)Kategorie BFahrzeuge der EEV-Klasse 1 und der Schadstoffklasse S 5,cc)Kategorie CFahrzeuge der Schadstoffklasse S 4 sowie Fahrzeuge der Schadstoffklasse S 3, die der Partikelminderungsklasse PMK 2 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören,dd)Kategorie DFahrzeuge der Schadstoffklasse S 3 sowie Fahrzeuge der Schadstoffklasse S 2, die der Partikelminderungsklasse PMK 1 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören,ee)Kategorie EFahrzeuge der Schadstoffklasse S 2,ff)Kategorie FFahrzeuge der Schadstoffklasse S 1 sowie Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören. Kategorie AFahrzeuge der Schadstoffklasse S 6, Fahrzeuge der Schadstoffklasse S 6, Kategorie BFahrzeuge der EEV-Klasse 1 und der Schadstoffklasse S 5, Fahrzeuge der EEV-Klasse 1 und der Schadstoffklasse S 5, Kategorie CFahrzeuge der Schadstoffklasse S 4 sowie Fahrzeuge der Schadstoffklasse S 3, die der Partikelminderungsklasse PMK 2 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören, Fahrzeuge der Schadstoffklasse S 4 sowie Fahrzeuge der Schadstoffklasse S 3, die der Partikelminderungsklasse PMK 2 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören, Kategorie DFahrzeuge der Schadstoffklasse S 3 sowie Fahrzeuge der Schadstoffklasse S 2, die der Partikelminderungsklasse PMK 1 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören, Fahrzeuge der Schadstoffklasse S 3 sowie Fahrzeuge der Schadstoffklasse S 2, die der Partikelminderungsklasse PMK 1 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören, Kategorie EFahrzeuge der Schadstoffklasse S 2, Fahrzeuge der Schadstoffklasse S 2, Kategorie FFahrzeuge der Schadstoffklasse S 1 sowie Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören. Fahrzeuge der Schadstoffklasse S 1 sowie Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören.
+1. Mautteilsatz für die Infrastrukturkosten je Kilometer nach § 3 Absatz 1 Nummer 1 für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen
+
+a) mit einem zulässigen Gesamtgewicht von 7,5 bis unter 12 Tonnen unabhängig von der Anzahl der Achsen 0,065 Euro,
+
+b) mit einem zulässigen Gesamtgewicht von 12 Tonnen bis 18 Tonnen unabhängig von der Anzahl der Achsen 0,112 Euro,
+
+c) mit einem zulässigen Gesamtgewicht von mehr als 18 Tonnen sowie bis zu drei Achsen 0,155 Euro,
+
+d) mit einem zulässigen Gesamtgewicht von mehr als 18 Tonnen sowie vier oder mehr Achsen 0,169 Euro.
+
+2. Mautteilsatz für die verursachten Luftverschmutzungskosten je Kilometer nach § 3 Absatz 1 Nummer 2:
+
+a) für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen unbeschadet der Zahl der Achsen, des zulässigen Gesamtgewichts und der benutzten Straßen
+
+aa) 0,012 Euro in der Kategorie A,
+
+bb) 0,023 Euro in der Kategorie B,
+
+cc) 0,034 Euro in der Kategorie C,
+
+dd) 0,067 Euro in der Kategorie D,
+
+ee) 0,078 Euro in der Kategorie E,
+
+ff) 0,089 Euro in der Kategorie F;
+
+b) Zuordnung der Fahrzeuge nach § 1 Absatz 1 zu den in Buchstabe a aufgeführten Kategorien auf Grund ihrer Emissionsklasse nach § 48 in Verbindung mit Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung:
+
+aa) Kategorie A Fahrzeuge der Schadstoffklasse S 6,
+
+bb) Kategorie B Fahrzeuge der EEV-Klasse 1 und der Schadstoffklasse S 5,
+
+cc) Kategorie C Fahrzeuge der Schadstoffklasse S 4 sowie Fahrzeuge der Schadstoffklasse S 3, die der Partikelminderungsklasse PMK 2 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören,
+
+dd) Kategorie D Fahrzeuge der Schadstoffklasse S 3 sowie Fahrzeuge der Schadstoffklasse S 2, die der Partikelminderungsklasse PMK 1 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören,
+
+ee) Kategorie E Fahrzeuge der Schadstoffklasse S 2,
+
+ff) Kategorie F Fahrzeuge der Schadstoffklasse S 1 sowie Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören.
 
 3. Mautteilsatz für die verursachten Lärmbelastungskosten je Kilometer nach § 3 Absatz 1 Nummer 3: 0,002 Euro.
 
 ### Anlage 10 — (zu § 14 Absatz 9) Mautsätze im Zeitraum vom 1. Januar 2023 bis zum 30. November 2023
 
-1. Mautteilsatz für die Infrastrukturkosten je Kilometer nach § 3 Absatz 1 Nummer 1 für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen a)mit einem zulässigen Gesamtgewicht von 7,5 Tonnen bis unter 12 Tonnen unabhängig von der Anzahl der Achsen 0,067 Euro,b)mit einem zulässigen Gesamtgewicht von 12 Tonnen bis 18 Tonnen unabhängig von der Anzahl der Achsen 0,109 Euro,c)mit einem zulässigen Gesamtgewicht von mehr als 18 Tonnen sowie bis zu drei Achsen 0,143 Euro,d)mit einem zulässigen Gesamtgewicht von mehr als 18 Tonnen sowie vier oder mehr Achsen 0,155 Euro. mit einem zulässigen Gesamtgewicht von 7,5 Tonnen bis unter 12 Tonnen unabhängig von der Anzahl der Achsen 0,067 Euro, mit einem zulässigen Gesamtgewicht von 12 Tonnen bis 18 Tonnen unabhängig von der Anzahl der Achsen 0,109 Euro, mit einem zulässigen Gesamtgewicht von mehr als 18 Tonnen sowie bis zu drei Achsen 0,143 Euro, mit einem zulässigen Gesamtgewicht von mehr als 18 Tonnen sowie vier oder mehr Achsen 0,155 Euro.
+(Fundstelle: BGBl. 2023 I Nr. 315, S. 6 – 7)
 
-2. Mautteilsatz für die verursachten Luftverschmutzungskosten je Kilometer nach § 3 Absatz 1 Nummer 2 a)für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen differenziert nach zulässigem Gesamtgewicht und Achsanzahl in Euro: Kategorie7,5 bis < 12 t12 bis 18 t> 18 t mitbis zu 3 Achsen> 18 t mit4 Achsen oder mehrA0,0150,0150,0220,023B0,0430,0520,0620,062C0,0590,0630,0800,087D0,0880,1010,1340,149E0,1130,1210,1640,182F0,1140,1230,1690,187b)Zuordnung der Fahrzeuge nach § 1 Absatz 1 zu den in Buchstabe a aufgeführten Kategorien auf Grund ihrer Emissionsklasse nach § 48 in Verbindung mit Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung: aa)Kategorie AFahrzeuge der Schadstoffklasse S 6,bb)Kategorie BFahrzeuge der EEV Klasse 1 und der Schadstoffklasse S 5,cc)Kategorie CFahrzeuge der Schadstoffklasse S 4 sowie Fahrzeuge der Schadstoffklasse S 3, die der Partikelminderungsklasse PMK 2 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören,dd)Kategorie DFahrzeuge der Schadstoffklasse S 3 sowie Fahrzeuge der Schadstoffklasse S 2, die der Partikelminderungsklasse PMK 1 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören,ee)Kategorie EFahrzeuge der Schadstoffklasse S 2,ff)Kategorie FFahrzeuge der Schadstoffklasse S 1 sowie Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören. für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen differenziert nach zulässigem Gesamtgewicht und Achsanzahl in Euro: Kategorie7,5 bis < 12 t12 bis 18 t> 18 t mitbis zu 3 Achsen> 18 t mit4 Achsen oder mehrA0,0150,0150,0220,023B0,0430,0520,0620,062C0,0590,0630,0800,087D0,0880,1010,1340,149E0,1130,1210,1640,182F0,1140,1230,1690,187 Zuordnung der Fahrzeuge nach § 1 Absatz 1 zu den in Buchstabe a aufgeführten Kategorien auf Grund ihrer Emissionsklasse nach § 48 in Verbindung mit Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung: aa)Kategorie AFahrzeuge der Schadstoffklasse S 6,bb)Kategorie BFahrzeuge der EEV Klasse 1 und der Schadstoffklasse S 5,cc)Kategorie CFahrzeuge der Schadstoffklasse S 4 sowie Fahrzeuge der Schadstoffklasse S 3, die der Partikelminderungsklasse PMK 2 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören,dd)Kategorie DFahrzeuge der Schadstoffklasse S 3 sowie Fahrzeuge der Schadstoffklasse S 2, die der Partikelminderungsklasse PMK 1 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören,ee)Kategorie EFahrzeuge der Schadstoffklasse S 2,ff)Kategorie FFahrzeuge der Schadstoffklasse S 1 sowie Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören. Kategorie AFahrzeuge der Schadstoffklasse S 6, Fahrzeuge der Schadstoffklasse S 6, Kategorie BFahrzeuge der EEV Klasse 1 und der Schadstoffklasse S 5, Fahrzeuge der EEV Klasse 1 und der Schadstoffklasse S 5, Kategorie CFahrzeuge der Schadstoffklasse S 4 sowie Fahrzeuge der Schadstoffklasse S 3, die der Partikelminderungsklasse PMK 2 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören, Fahrzeuge der Schadstoffklasse S 4 sowie Fahrzeuge der Schadstoffklasse S 3, die der Partikelminderungsklasse PMK 2 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören, Kategorie DFahrzeuge der Schadstoffklasse S 3 sowie Fahrzeuge der Schadstoffklasse S 2, die der Partikelminderungsklasse PMK 1 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören, Fahrzeuge der Schadstoffklasse S 3 sowie Fahrzeuge der Schadstoffklasse S 2, die der Partikelminderungsklasse PMK 1 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören, Kategorie EFahrzeuge der Schadstoffklasse S 2, Fahrzeuge der Schadstoffklasse S 2, Kategorie FFahrzeuge der Schadstoffklasse S 1 sowie Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören. Fahrzeuge der Schadstoffklasse S 1 sowie Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören.
+1. Mautteilsatz für die Infrastrukturkosten je Kilometer nach § 3 Absatz 1 Nummer 1 für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen
 
-3. Mautteilsatz für die verursachten Lärmbelastungskosten differenziert nach zulässigem Gesamtgewicht und Achsanzahl je Kilometer nach § 3 Absatz 1 Nummer 3 in Euro 7,5 bis < 12 t12 bis 18 t> 18 t mitbis zu 3 Achsen> 18 t mit4 Achsen oder mehr0,0160,0160,0160,012
+a) mit einem zulässigen Gesamtgewicht von 7,5 Tonnen bis unter 12 Tonnen unabhängig von der Anzahl der Achsen 0,067 Euro,
+
+b) mit einem zulässigen Gesamtgewicht von 12 Tonnen bis 18 Tonnen unabhängig von der Anzahl der Achsen 0,109 Euro,
+
+c) mit einem zulässigen Gesamtgewicht von mehr als 18 Tonnen sowie bis zu drei Achsen 0,143 Euro,
+
+d) mit einem zulässigen Gesamtgewicht von mehr als 18 Tonnen sowie vier oder mehr Achsen 0,155 Euro.
+
+2. Mautteilsatz für die verursachten Luftverschmutzungskosten je Kilometer nach § 3 Absatz 1 Nummer 2
+
+a) für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen differenziert nach zulässigem Gesamtgewicht und Achsanzahl in Euro:
+
+| Kategorie | 7,5 bis < 12 t | 12 bis 18 t | > 18 t mit bis zu 3 Achsen | > 18 t mit 4 Achsen oder mehr |
+| --- | --- | --- | --- | --- |
+| A | 0,015 | 0,015 | 0,022 | 0,023 |
+| B | 0,043 | 0,052 | 0,062 | 0,062 |
+| C | 0,059 | 0,063 | 0,080 | 0,087 |
+| D | 0,088 | 0,101 | 0,134 | 0,149 |
+| E | 0,113 | 0,121 | 0,164 | 0,182 |
+| F | 0,114 | 0,123 | 0,169 | 0,187 |
+
+b) Zuordnung der Fahrzeuge nach § 1 Absatz 1 zu den in Buchstabe a aufgeführten Kategorien auf Grund ihrer Emissionsklasse nach § 48 in Verbindung mit Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung:
+
+aa) Kategorie A Fahrzeuge der Schadstoffklasse S 6,
+
+bb) Kategorie B Fahrzeuge der EEV Klasse 1 und der Schadstoffklasse S 5,
+
+cc) Kategorie C Fahrzeuge der Schadstoffklasse S 4 sowie Fahrzeuge der Schadstoffklasse S 3, die der Partikelminderungsklasse PMK 2 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören,
+
+dd) Kategorie D Fahrzeuge der Schadstoffklasse S 3 sowie Fahrzeuge der Schadstoffklasse S 2, die der Partikelminderungsklasse PMK 1 oder höher im Sinne der Anlage XXVII der Straßenverkehrs-Zulassungs-Ordnung angehören,
+
+ee) Kategorie E Fahrzeuge der Schadstoffklasse S 2,
+
+ff) Kategorie F Fahrzeuge der Schadstoffklasse S 1 sowie Fahrzeuge, die keiner Schadstoffklasse der Anlage XIV der Straßenverkehrs-Zulassungs-Ordnung angehören.
+
+3. Mautteilsatz für die verursachten Lärmbelastungskosten differenziert nach zulässigem Gesamtgewicht und Achsanzahl je Kilometer nach § 3 Absatz 1 Nummer 3 in Euro
+
+| 7,5 bis < 12 t | 12 bis 18 t | > 18 t mit bis zu 3 Achsen | > 18 t mit 4 Achsen oder mehr |
+| --- | --- | --- | --- |
+| 0,016 | 0,016 | 0,016 | 0,012 |
 
 ### Anlage 11 — (zu § 14 Absatz 10) Mautsätze im Zeitraum vom 1. Dezember 2023 bis zum 30. Juni 2024
 
-1. Mautteilsatz für die Infrastrukturkosten je Kilometer nach § 3 Absatz 1 Nummer 1 für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen a)mit einer technisch zulässigen Gesamtmasse von 7,5 Tonnen bis unter 12 Tonnen unabhängig von der Anzahl der Achsen 0,067 Euro,b)mit einer technisch zulässigen Gesamtmasse von 12 Tonnen bis 18 Tonnen unabhängig von der Anzahl der Achsen 0,109 Euro,c)mit einer technisch zulässigen Gesamtmasse von mehr als 18 Tonnen sowie bis zu drei Achsen 0,143 Euro,d)mit einer technisch zulässigen Gesamtmasse von mehr als 18 Tonnen sowie vier oder mehr Achsen 0,155 Euro. mit einer technisch zulässigen Gesamtmasse von 7,5 Tonnen bis unter 12 Tonnen unabhängig von der Anzahl der Achsen 0,067 Euro, mit einer technisch zulässigen Gesamtmasse von 12 Tonnen bis 18 Tonnen unabhängig von der Anzahl der Achsen 0,109 Euro, mit einer technisch zulässigen Gesamtmasse von mehr als 18 Tonnen sowie bis zu drei Achsen 0,143 Euro, mit einer technisch zulässigen Gesamtmasse von mehr als 18 Tonnen sowie vier oder mehr Achsen 0,155 Euro.
+(Fundstelle: BGBl. 2023 I Nr. 315, S. 9 – 11)
 
-2. Mautteilsatz für die verursachten Luftverschmutzungskosten je Kilometer nach § 3 Absatz 1 Nummer 2 a)für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen je Kilometer differenziert nach technisch zulässiger Gesamtmasse und Achsanzahl in Euro: Kategorie7,5 bis < 12 t12 bis 18 t> 18 t mitbis zu 3 Achsen> 18 t mit4 oder mehr AchsenA0,0150,0150,0220,023B0,0430,0520,0620,062C0,0590,0630,0800,087D0,0880,1010,1340,149E0,1130,1210,1640,182F0,1140,1230,1690,187G0,0010,0010,0010,001b)Zuordnung der Fahrzeuge nach § 1 Absatz 1 zu den in Buchstabe a aufgeführten Kategorien A bis F auf Grund ihrer Schadstoffklasse sowie zur Kategorie G: aa)Kategorie AFahrzeuge der Schadstoffklasse EURO VI,bb)Kategorie BFahrzeuge der EEV Klasse 1 und der Schadstoffklasse EURO V,cc)Kategorie CFahrzeuge der Schadstoffklasse EURO IV,dd)Kategorie DFahrzeuge der Schadstoffklasse EURO III,ee)Kategorie EFahrzeuge der Schadstoffklasse EURO II,ff)Kategorie FFahrzeuge der Schadstoffklasse EURO I sowie Fahrzeuge, die keiner EURO-Schadstoffklasse oder EEV Klasse angehören,gg)Kategorie GUmweltfreundlichere Fahrzeuge als Kategorie A (inklusive emissionsfreie Fahrzeuge ab dem 1. Januar 2026). für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen je Kilometer differenziert nach technisch zulässiger Gesamtmasse und Achsanzahl in Euro: Kategorie7,5 bis < 12 t12 bis 18 t> 18 t mitbis zu 3 Achsen> 18 t mit4 oder mehr AchsenA0,0150,0150,0220,023B0,0430,0520,0620,062C0,0590,0630,0800,087D0,0880,1010,1340,149E0,1130,1210,1640,182F0,1140,1230,1690,187G0,0010,0010,0010,001 Zuordnung der Fahrzeuge nach § 1 Absatz 1 zu den in Buchstabe a aufgeführten Kategorien A bis F auf Grund ihrer Schadstoffklasse sowie zur Kategorie G: aa)Kategorie AFahrzeuge der Schadstoffklasse EURO VI,bb)Kategorie BFahrzeuge der EEV Klasse 1 und der Schadstoffklasse EURO V,cc)Kategorie CFahrzeuge der Schadstoffklasse EURO IV,dd)Kategorie DFahrzeuge der Schadstoffklasse EURO III,ee)Kategorie EFahrzeuge der Schadstoffklasse EURO II,ff)Kategorie FFahrzeuge der Schadstoffklasse EURO I sowie Fahrzeuge, die keiner EURO-Schadstoffklasse oder EEV Klasse angehören,gg)Kategorie GUmweltfreundlichere Fahrzeuge als Kategorie A (inklusive emissionsfreie Fahrzeuge ab dem 1. Januar 2026). Kategorie AFahrzeuge der Schadstoffklasse EURO VI, Fahrzeuge der Schadstoffklasse EURO VI, Kategorie BFahrzeuge der EEV Klasse 1 und der Schadstoffklasse EURO V, Fahrzeuge der EEV Klasse 1 und der Schadstoffklasse EURO V, Kategorie CFahrzeuge der Schadstoffklasse EURO IV, Fahrzeuge der Schadstoffklasse EURO IV, Kategorie DFahrzeuge der Schadstoffklasse EURO III, Fahrzeuge der Schadstoffklasse EURO III, Kategorie EFahrzeuge der Schadstoffklasse EURO II, Fahrzeuge der Schadstoffklasse EURO II, Kategorie FFahrzeuge der Schadstoffklasse EURO I sowie Fahrzeuge, die keiner EURO-Schadstoffklasse oder EEV Klasse angehören, Fahrzeuge der Schadstoffklasse EURO I sowie Fahrzeuge, die keiner EURO-Schadstoffklasse oder EEV Klasse angehören, Kategorie GUmweltfreundlichere Fahrzeuge als Kategorie A (inklusive emissionsfreie Fahrzeuge ab dem 1. Januar 2026). Umweltfreundlichere Fahrzeuge als Kategorie A (inklusive emissionsfreie Fahrzeuge ab dem 1. Januar 2026).
+1. Mautteilsatz für die Infrastrukturkosten je Kilometer nach § 3 Absatz 1 Nummer 1 für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen
 
-3. Mautteilsatz für die verursachten Lärmbelastungskosten je Kilometer differenziert nach technisch zulässiger Gesamtmasse und Achsanzahl für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen nach § 3 Absatz 1 Nummer 3 in Euro: 7,5 bis < 12 t12 bis 18 t> 18 t mitbis zu 3 Achsen> 18 t mit4 Achsen oder mehr0,0160,0160,0160,012
+a) mit einer technisch zulässigen Gesamtmasse von 7,5 Tonnen bis unter 12 Tonnen unabhängig von der Anzahl der Achsen 0,067 Euro,
 
-4. Mautteilsatz für Kosten für verkehrsbedingte Kohlenstoffdioxid-Emissionen je Kilometer nach § 3 Absatz 1 Nummer 4 a)für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen differenziert nach Kohlenstoffdioxid-Emissionsklasse, Schadstoffklasse, technisch zulässiger Gesamtmasse und Achsanzahl in Euro: Kohlenstoffdioxid-Emissionsklasse7,5 bis < 12 t12 bis 18 t> 18 t mitbis zu 3 Achsen> 18 t mit4 Achsen> 18 t mit5 und mehr Achsen1EURO I und schlechter0,0800,1040,1580,1580,162EURO II EURO III0,0800,1040,1380,1380,162EURO IV EURO V EEV Klasse 10,0800,1000,1340,1340,160EURO VI0,0800,1000,1240,1340,15820,0760,0960,1180,1280,15030,0720,0900,1110,1200,14240,0400,0500,0630,0680,079500000b)Die Zuordnung der Fahrzeuge nach § 1 Absatz 1 Satz 2 zu den in Buchstabe a aufgeführten Kohlenstoffdioxid-Emissionsklassen erfolgt nach Artikel 7ga Absatz 2 Satz 1 in Verbindung mit Artikel 2 Absatz 1 Nummer 28, 30, 34 bis 38 der Richtlinie 1999/62/EG des Europäischen Parlaments und des Rates vom 17. Juni 1999 über die Erhebung von Gebühren für die Benutzung von Straßeninfrastrukturen durch Fahrzeuge (ABl. L 187 vom 20.7.1999, S. 42), zuletzt geändert durch die Richtlinie (EU) 2022/362 des Europäischen Parlaments und des Rates vom 24. Februar 2022. Im Sinne des Artikels 7ga Absatz 2 Satz 2 wird die Einstufung eines Fahrzeugs der Kohlenstoffdioxid-Emissionsklassen 2 und 3 sechs Jahre nach seiner Erstzulassung auf Basis der zum Überprüfungszeitpunkt geltenden Grenzwerte neu ermittelt. Die gegebenenfalls neu ermittelte Kohlenstoffdioxid-Emissionsklasse wird spätestens nach sechs Jahren und einem Tag nach dem Tag der Erstzulassung des betroffenen Fahrzeugs wirksam. für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen differenziert nach Kohlenstoffdioxid-Emissionsklasse, Schadstoffklasse, technisch zulässiger Gesamtmasse und Achsanzahl in Euro: Kohlenstoffdioxid-Emissionsklasse7,5 bis < 12 t12 bis 18 t> 18 t mitbis zu 3 Achsen> 18 t mit4 Achsen> 18 t mit5 und mehr Achsen1EURO I und schlechter0,0800,1040,1580,1580,162EURO II EURO III0,0800,1040,1380,1380,162EURO IV EURO V EEV Klasse 10,0800,1000,1340,1340,160EURO VI0,0800,1000,1240,1340,15820,0760,0960,1180,1280,15030,0720,0900,1110,1200,14240,0400,0500,0630,0680,079500000 Die Zuordnung der Fahrzeuge nach § 1 Absatz 1 Satz 2 zu den in Buchstabe a aufgeführten Kohlenstoffdioxid-Emissionsklassen erfolgt nach Artikel 7ga Absatz 2 Satz 1 in Verbindung mit Artikel 2 Absatz 1 Nummer 28, 30, 34 bis 38 der Richtlinie 1999/62/EG des Europäischen Parlaments und des Rates vom 17. Juni 1999 über die Erhebung von Gebühren für die Benutzung von Straßeninfrastrukturen durch Fahrzeuge (ABl. L 187 vom 20.7.1999, S. 42), zuletzt geändert durch die Richtlinie (EU) 2022/362 des Europäischen Parlaments und des Rates vom 24. Februar 2022. Im Sinne des Artikels 7ga Absatz 2 Satz 2 wird die Einstufung eines Fahrzeugs der Kohlenstoffdioxid-Emissionsklassen 2 und 3 sechs Jahre nach seiner Erstzulassung auf Basis der zum Überprüfungszeitpunkt geltenden Grenzwerte neu ermittelt. Die gegebenenfalls neu ermittelte Kohlenstoffdioxid-Emissionsklasse wird spätestens nach sechs Jahren und einem Tag nach dem Tag der Erstzulassung des betroffenen Fahrzeugs wirksam.
+b) mit einer technisch zulässigen Gesamtmasse von 12 Tonnen bis 18 Tonnen unabhängig von der Anzahl der Achsen 0,109 Euro,
+
+c) mit einer technisch zulässigen Gesamtmasse von mehr als 18 Tonnen sowie bis zu drei Achsen 0,143 Euro,
+
+d) mit einer technisch zulässigen Gesamtmasse von mehr als 18 Tonnen sowie vier oder mehr Achsen 0,155 Euro.
+
+2. Mautteilsatz für die verursachten Luftverschmutzungskosten je Kilometer nach § 3 Absatz 1 Nummer 2
+
+a) für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen je Kilometer differenziert nach technisch zulässiger Gesamtmasse und Achsanzahl in Euro:
+
+| Kategorie | 7,5 bis < 12 t | 12 bis 18 t | > 18 t mit bis zu 3 Achsen | > 18 t mit 4 oder mehr Achsen |
+| --- | --- | --- | --- | --- |
+| A | 0,015 | 0,015 | 0,022 | 0,023 |
+| B | 0,043 | 0,052 | 0,062 | 0,062 |
+| C | 0,059 | 0,063 | 0,080 | 0,087 |
+| D | 0,088 | 0,101 | 0,134 | 0,149 |
+| E | 0,113 | 0,121 | 0,164 | 0,182 |
+| F | 0,114 | 0,123 | 0,169 | 0,187 |
+| G | 0,001 | 0,001 | 0,001 | 0,001 |
+
+b) Zuordnung der Fahrzeuge nach § 1 Absatz 1 zu den in Buchstabe a aufgeführten Kategorien A bis F auf Grund ihrer Schadstoffklasse sowie zur Kategorie G:
+
+aa) Kategorie A Fahrzeuge der Schadstoffklasse EURO VI,
+
+bb) Kategorie B Fahrzeuge der EEV Klasse 1 und der Schadstoffklasse EURO V,
+
+cc) Kategorie C Fahrzeuge der Schadstoffklasse EURO IV,
+
+dd) Kategorie D Fahrzeuge der Schadstoffklasse EURO III,
+
+ee) Kategorie E Fahrzeuge der Schadstoffklasse EURO II,
+
+ff) Kategorie F Fahrzeuge der Schadstoffklasse EURO I sowie Fahrzeuge, die keiner EURO-Schadstoffklasse oder EEV Klasse angehören,
+
+gg) Kategorie G Umweltfreundlichere Fahrzeuge als Kategorie A (inklusive emissionsfreie Fahrzeuge ab dem 1. Januar 2026).
+
+3. Mautteilsatz für die verursachten Lärmbelastungskosten je Kilometer differenziert nach technisch zulässiger Gesamtmasse und Achsanzahl für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen nach § 3 Absatz 1 Nummer 3 in Euro:
+
+| 7,5 bis < 12 t | 12 bis 18 t | > 18 t mit bis zu 3 Achsen | > 18 t mit 4 Achsen oder mehr |
+| --- | --- | --- | --- |
+| 0,016 | 0,016 | 0,016 | 0,012 |
+
+4. Mautteilsatz für Kosten für verkehrsbedingte Kohlenstoffdioxid-Emissionen je Kilometer nach § 3 Absatz 1 Nummer 4
+
+a) für mautpflichtige Fahrzeuge oder Fahrzeugkombinationen differenziert nach Kohlenstoffdioxid-Emissionsklasse, Schadstoffklasse, technisch zulässiger Gesamtmasse und Achsanzahl in Euro:
+
+| Kohlenstoffdioxid- Emissionsklasse | 7,5 bis < 12 t | 12 bis 18 t | > 18 t mit bis zu 3 Achsen | > 18 t mit 4 Achsen | > 18 t mit 5 und mehr Achsen |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | EURO I und schlechter | 0,080 | 0,104 | 0,158 | 0,158 | 0,162 |
+| EURO II EURO III | 0,080 | 0,104 | 0,138 | 0,138 | 0,162 |  |
+| EURO IV EURO V EEV Klasse 1 | 0,080 | 0,100 | 0,134 | 0,134 | 0,160 |  |
+| EURO VI | 0,080 | 0,100 | 0,124 | 0,134 | 0,158 |  |
+| 2 | 0,076 | 0,096 | 0,118 | 0,128 | 0,150 |  |
+| 3 | 0,072 | 0,090 | 0,111 | 0,120 | 0,142 |  |
+| 4 | 0,040 | 0,050 | 0,063 | 0,068 | 0,079 |  |
+| 5 | 0 | 0 | 0 | 0 | 0 |  |
+
+b) Die Zuordnung der Fahrzeuge nach § 1 Absatz 1 Satz 2 zu den in Buchstabe a aufgeführten Kohlenstoffdioxid-Emissionsklassen erfolgt nach Artikel 7ga Absatz 2 Satz 1 in Verbindung mit Artikel 2 Absatz 1 Nummer 28, 30, 34 bis 38 der Richtlinie 1999/62/EG des Europäischen Parlaments und des Rates vom 17. Juni 1999 über die Erhebung von Gebühren für die Benutzung von Straßeninfrastrukturen durch Fahrzeuge (ABl. L 187 vom 20.7.1999, S. 42), zuletzt geändert durch die Richtlinie (EU) 2022/362 des Europäischen Parlaments und des Rates vom 24. Februar 2022. Im Sinne des Artikels 7ga Absatz 2 Satz 2 wird die Einstufung eines Fahrzeugs der Kohlenstoffdioxid-Emissionsklassen 2 und 3 sechs Jahre nach seiner Erstzulassung auf Basis der zum Überprüfungszeitpunkt geltenden Grenzwerte neu ermittelt. Die gegebenenfalls neu ermittelte Kohlenstoffdioxid-Emissionsklasse wird spätestens nach sechs Jahren und einem Tag nach dem Tag der Erstzulassung des betroffenen Fahrzeugs wirksam.

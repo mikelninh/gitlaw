@@ -1,5 +1,4 @@
-# Gesetz zu dem Übereinkommen vom 15. Februar 1966 über die Eichung von
-Binnenschiffen
+# Gesetz zu dem Übereinkommen vom 15. Februar 1966 über die Eichung von Binnenschiffen
 
 **Abkürzung:** BinSchEÜbkG
 **Ausfertigungsdatum:** 1973-09-11

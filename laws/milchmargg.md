@@ -24,6 +24,8 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 4. mit Milch oder Milcherzeugnissen verwechselbare Erzeugnisse,
 
+soweit sie für den menschlichen Verzehr bestimmt sind.
+
 (1a) Dieses Gesetz dient auch der Durchführung von Rechtsakten der Europäischen Union und Europäischen Gemeinschaft im Anwendungsbereich des Absatzes 1.
 
 (2) Die Vorschriften dieses Gesetzes und der nach diesem Gesetz erlassenen Rechtsverordnungen gelten nicht für Erzeugnisse im Sinne dieses Gesetzes, die zur Lieferung in Gebiete außerhalb des Geltungsbereichs dieses Gesetzes oder für die Ausrüstung von Seeschiffen bestimmt sind. Zu diesem Zweck bestimmte Erzeugnisse müssen, wenn sie nicht den Vorschriften dieses Gesetzes entsprechen, von den für den Geltungsbereich dieses Gesetzes bestimmten Erzeugnissen getrennt gehalten und kenntlich gemacht werden.
@@ -36,9 +38,17 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 2. Milcherzeugnis: ein ausschließlich aus Milch hergestelltes Erzeugnis, auch unter Zusatz anderer Stoffe, sofern diese nicht verwendet werden, um einen Milchbestandteil vollständig oder teilweise zu ersetzen;
 
-3. Margarineerzeugnis:a)ein Erzeugnis im Sinne des Teils B der Anlage II zu Anhang VII der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 922/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007 (ABl. L 347 vom 20.12.2013, S. 671) in der jeweils geltenden Fassung oderb)Margarineschmalz; ein Erzeugnis im Sinne des Teils B der Anlage II zu Anhang VII der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 922/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007 (ABl. L 347 vom 20.12.2013, S. 671) in der jeweils geltenden Fassung oder Margarineschmalz;
+3. Margarineerzeugnis:
 
-4. Mischfetterzeugnis:a)ein Erzeugnis im Sinne des Teils C der Anlage II zu Anhang VII der Verordnung (EU) Nr. 1308/2013 oderb)Mischfettschmalz; ein Erzeugnis im Sinne des Teils C der Anlage II zu Anhang VII der Verordnung (EU) Nr. 1308/2013 oder Mischfettschmalz;
+a) ein Erzeugnis im Sinne des Teils B der Anlage II zu Anhang VII der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 922/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007 (ABl. L 347 vom 20.12.2013, S. 671) in der jeweils geltenden Fassung oder
+
+b) Margarineschmalz;
+
+4. Mischfetterzeugnis:
+
+a) ein Erzeugnis im Sinne des Teils C der Anlage II zu Anhang VII der Verordnung (EU) Nr. 1308/2013 oder
+
+b) Mischfettschmalz;
 
 5. mit Milch oder Milcherzeugnissen verwechselbares Erzeugnis: ein Erzeugnis, das wegen übereinstimmender charakteristischer Eigenschaften mit Milch oder Milcherzeugnissen verwechselt werden kann;
 
@@ -62,11 +72,15 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 2. zu bestimmen, wie die Einhaltung solcher Anforderungen zu gewährleisten ist.
 
+In Rechtsverordnungen nach Satz 1 kann auch bestimmt werden, daß bestimmte geographische Bezeichnungen Erzeugnissen aus bestimmten Gebieten vorbehalten sind.
+
 (2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Wirtschaft und Energie durch Rechtsverordnung mit Zustimmung des Bundesrates zum Erhalt und zur Förderung der Qualität von Erzeugnissen im Sinne des § 1 Abs. 1
 
 1. Anforderungen an die Sachkunde für die in einem milchwirtschaftlichen Unternehmen für den milchwirtschaftlichen Betrieb Verantwortlichen zu bestimmen sowie
 
 2. Art und Weise des Nachweises der Sachkunde zu regeln.
+
+In der Rechtsverordnung nach Satz 1 kann vorgeschrieben werden, dass im Falle des Nichterfüllens bestimmter Anforderungen oder des nicht ausreichenden Nachweises der Sachkunde dem Verantwortlichen das Führen eines milchwirtschaftlichen Betriebes ganz oder teilweise untersagt oder nur unter Auflagen gestattet werden kann.
 
 (3) Das Bundesministerium für Ernährung und Landwirtschaft kann das Max Rubner-Institut, Bundesforschungsinstitut für Ernährung und Lebensmittel, mit der Durchführung von Aufgaben im Bereich dieses Gesetzes beauftragen. Zu diesen Aufgaben gehören insbesondere die Schaffung einheitlicher Sorten von Milch und Milcherzeugnissen sowie die Erhaltung und Förderung der Qualität von Milch und Milcherzeugnissen.
 
@@ -76,7 +90,15 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 1. für das Herstellen, Behandeln und Inverkehrbringen von Erzeugnissen im Sinne dieses Gesetzes unter amtlicher Beobachtung, sofern Ergebnisse zu erwarten sind, die für die Änderung oder Ergänzung der Rechtsverordnungen von Bedeutung sein können; dabei sollen die schutzwürdigen Interessen des einzelnen sowie alle Umstände, die die allgemeine Wettbewerbslage der be- und verarbeitenden Wirtschaft beeinflussen können, angemessen berücksichtigt werden;
 
-2. für das Herstellen, Behandeln und Inverkehrbringen als Sonderverpflegung für Angehörigea)der Bundeswehr und verbündeter Streitkräfte,b)der Bundespolizei und der Polizei,c)des Katastrophenschutzes, des Warn- und Alarmdienstes und der sonstigen Hilfs- und Notdienste der Bundeswehr und verbündeter Streitkräfte, der Bundespolizei und der Polizei, des Katastrophenschutzes, des Warn- und Alarmdienstes und der sonstigen Hilfs- und Notdienste von bestimmten Lebensmitteln einschließlich der hierfür erforderlichen Versuche sowie der Abgabe solcher Lebensmittel an andere, wenn dies zur ordnungsgemäßen Vorratshaltung erforderlich ist.
+2. für das Herstellen, Behandeln und Inverkehrbringen als Sonderverpflegung für Angehörige
+
+a) der Bundeswehr und verbündeter Streitkräfte,
+
+b) der Bundespolizei und der Polizei,
+
+c) des Katastrophenschutzes, des Warn- und Alarmdienstes und der sonstigen Hilfs- und Notdienste
+
+von bestimmten Lebensmitteln einschließlich der hierfür erforderlichen Versuche sowie der Abgabe solcher Lebensmittel an andere, wenn dies zur ordnungsgemäßen Vorratshaltung erforderlich ist.
 
 (2) Zuständig für die Zulassung von Ausnahmen nach Absatz 1 Nr. 1 ist das Bundesministerium für Ernährung und Landwirtschaft. In den Fällen des Absatzes 1 Nr. 2 ist hinsichtlich der Organisationen des Bundes und der verbündeten Streitkräfte das Bundesministerium für Ernährung und Landwirtschaft im Einvernehmen mit den für diese fachlich zuständigen Bundesministerien zuständig. In den übrigen Fällen des Absatzes 1 Nr. 2 sind die von den Landesregierungen bestimmten Behörden zuständig.
 
@@ -93,6 +115,8 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 2. in nach § 4 Absatz 1 ergangenen Ausnahmen und
 
 3. in dem in § 1 Absatz 1a genannten Unionsrecht
+
+enthalten sind.
 
 (2) Ein Erzeugnis, das kein Erzeugnis im Sinne des § 1 Absatz 1 Nummer 1 ist und entgegen den Vorgaben des Anhangs VII Teil III Nummer 6 der Verordnung (EU) Nr. 1308/2013 gekennzeichnet ist, darf nicht in Verkehr gebracht werden.
 

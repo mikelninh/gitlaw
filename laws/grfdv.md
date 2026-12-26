@@ -21,7 +21,15 @@ Auf Grund des § 30 Absatz 1 Satz 2 und des § 31 Absatz 1 Satz 2 des Bundespoli
 
 4. digitalisierte Dokumente wie insbesondere Ausweisdokumente, Haftbefehle, Personenstandsurkunden, familiengerichtliche Beschlüsse und Verfügungen zu Einreise- und Aufenthaltsverboten sowie die personenbezogenen Informationen aus diesen Dokumenten, soweit diese Erkenntnisse über die Hintergründe enthalten, die zur Fahndung geführt haben,
 
-5. Informationen zur Konkretisierung des Ausschreibungszwecks, insbesondere a)Angaben zum Modus Operandi,b)Ergänzungen zur angestrebten Maßnahme,c)Hinweise zu Benachrichtigungspflichten,d)Hinweise zu bereits getroffenen Maßnahmen. Angaben zum Modus Operandi, Ergänzungen zur angestrebten Maßnahme, Hinweise zu Benachrichtigungspflichten, Hinweise zu bereits getroffenen Maßnahmen.
+5. Informationen zur Konkretisierung des Ausschreibungszwecks, insbesondere
+
+a) Angaben zum Modus Operandi,
+
+b) Ergänzungen zur angestrebten Maßnahme,
+
+c) Hinweise zu Benachrichtigungspflichten,
+
+d) Hinweise zu bereits getroffenen Maßnahmen.
 
 (2) Personalien im Sinne von Absatz 1 Nummer 1 sind
 
@@ -85,7 +93,37 @@ Auf Grund des § 30 Absatz 1 Satz 2 und des § 31 Absatz 1 Satz 2 des Bundespoli
 
 1. Lichtbilder,
 
-2. Personenbeschreibungen wie a)Gestalt,b)Größe unter Angabe der Art ihrer Feststellung,c)Gewicht,d)scheinbares Alter,e)Hautfarbe,f)Augenfarbe,g)Haarfarbe,h)scheinbares Geschlecht,i)Erscheinungsbild,j)besondere körperliche Merkmale,k)äußerliche Körpermodifikationen, insbesondere Tätowierungen und Brandings,l)besondere Eigenschaften,m)Accessoires,n)Schuhgröße,o)Phantomzeichnung, Gestalt, Größe unter Angabe der Art ihrer Feststellung, Gewicht, scheinbares Alter, Hautfarbe, Augenfarbe, Haarfarbe, scheinbares Geschlecht, Erscheinungsbild, besondere körperliche Merkmale, äußerliche Körpermodifikationen, insbesondere Tätowierungen und Brandings, besondere Eigenschaften, Accessoires, Schuhgröße, Phantomzeichnung,
+2. Personenbeschreibungen wie
+
+a) Gestalt,
+
+b) Größe unter Angabe der Art ihrer Feststellung,
+
+c) Gewicht,
+
+d) scheinbares Alter,
+
+e) Hautfarbe,
+
+f) Augenfarbe,
+
+g) Haarfarbe,
+
+h) scheinbares Geschlecht,
+
+i) Erscheinungsbild,
+
+j) besondere körperliche Merkmale,
+
+k) äußerliche Körpermodifikationen, insbesondere Tätowierungen und Brandings,
+
+l) besondere Eigenschaften,
+
+m) Accessoires,
+
+n) Schuhgröße,
+
+o) Phantomzeichnung,
 
 3. Hautleistenbilder, Ohrmuschelbilder, DNA-Identifizierungsmuster, Zahnstatus,
 
@@ -109,7 +147,15 @@ Personenbezogene Daten im Sinne von § 30 Absatz 1 Satz 1 und § 31 Absatz 1 Sat
 
 1. Sachbeschreibungsdaten wie amtliches Kennzeichen eines Kraftfahrzeugs, Identifizierungsnummer, äußere Kennzeichnung und besondere Merkmale,
 
-2. Angaben nach § 1 Absatz 1 Nummer 1 bis 3 zu a)Eigentümern einer ausgeschriebenen Sache,b)Besitzern einer ausgeschriebenen Sache,c)Geschädigten undd)anderen Personen, die in einer rechtlichen oder tatsächlichen Beziehung zur ausgeschriebenen Sache stehen, wie Leasingnehmern, Verwaltern oder Nutzern, Eigentümern einer ausgeschriebenen Sache, Besitzern einer ausgeschriebenen Sache, Geschädigten und anderen Personen, die in einer rechtlichen oder tatsächlichen Beziehung zur ausgeschriebenen Sache stehen, wie Leasingnehmern, Verwaltern oder Nutzern,
+2. Angaben nach § 1 Absatz 1 Nummer 1 bis 3 zu
+
+a) Eigentümern einer ausgeschriebenen Sache,
+
+b) Besitzern einer ausgeschriebenen Sache,
+
+c) Geschädigten und
+
+d) anderen Personen, die in einer rechtlichen oder tatsächlichen Beziehung zur ausgeschriebenen Sache stehen, wie Leasingnehmern, Verwaltern oder Nutzern,
 
 3. digitalisierte Dokumente wie insbesondere Ausweisdokumente, Haftbefehle, Personenstandsurkunden, familiengerichtliche Beschlüsse und Verfügungen zu Einreise- und Aufenthaltsverboten sowie die personenbezogenen Informationen aus diesen Dokumenten, soweit diese Erkenntnisse über die Hintergründe enthalten, die zur Fahndung geführt haben,
 

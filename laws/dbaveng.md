@@ -1,8 +1,4 @@
-# Gesetz zu dem Abkommen vom 8. Februar 1995
-zwischen der Bundesrepublik Deutschland und der
-Republik Venezuela zur Vermeidung der
-Doppelbesteuerung auf dem Gebiet der Steuern
-vom Einkommen und vom Vermögen
+# Gesetz zu dem Abkommen vom 8. Februar 1995 zwischen der Bundesrepublik Deutschland und der Republik Venezuela zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen
 
 **Abkürzung:** DBAVENG
 **Ausfertigungsdatum:** 1996-04-25

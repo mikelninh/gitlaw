@@ -1,6 +1,4 @@
-# Verordnung über das Berufsbild und über die Prüfungsanforderungen im
-praktischen und im fachtheoretischen Teil der Meisterprüfung für das
-Textilreiniger-Handwerk
+# Verordnung über das Berufsbild und über die Prüfungsanforderungen im praktischen und im fachtheoretischen Teil der Meisterprüfung für das Textilreiniger-Handwerk
 
 **Abkürzung:** TextRMstrV
 **Ausfertigungsdatum:** 1983-09-16
@@ -18,76 +16,75 @@ Auf Grund des § 45 der Handwerksordnung in der Fassung der Bekanntmachung vom 2
 
 (1) Dem Textilreiniger-Handwerk sind folgende Tätigkeiten zuzurechnen: Behandlung, Pflege und Veredlung von Textilien und Bekleidung insbesondere durch
 
-1.
+1. Reinigen,
 
-2.
+2. Waschen,
 
-3.
+3. Detachieren,
 
-4.
+4. Bügeln,
 
-5.
+5. Pressen,
 
-6.
+6. Mangeln,
 
-7.
+7. Färben,
 
-8.
+8. Ausrüsten.
 
 (2) Dem Textilreiniger-Handwerk sind folgende Kenntnisse und Fertigkeiten zuzurechnen:
 
-1.
+1. Kenntnisse über fachbezogene Physik und Chemie,
 
-2.
+2. Kenntnisse über Gewinnung, Ausrüstung und Verarbeitung von Natur- und Chemiefasern,
 
-3.
+3. Kenntnisse über Veredlung von Garnen und Rohtextilien,
 
-4.
+4. Kenntnisse der Funktionsweise und Bedienung der Anlagen, Maschinen und Geräte sowie der Berücksichtigung energiesparender Maßnahmen,
 
-5.
+5. Kenntnisse der Lösungs- und Hilfsmittel und deren Einsatzmöglichkeiten,
 
-6.
+6. Kenntnisse der Wasch- und Waschhilfsmittel und deren Einsatzmöglichkeiten,
 
-7.
+7. Kenntnisse der Ausrüstungsmittel und deren Einsatzmöglichkeiten,
 
-8.
+8. Kenntnisse der Reaktionen von Lösungs-, Wasch- und Ausrüstungsmitteln und deren Auswirkungen auf die Gesundheit,
 
-9.
+9. Kenntnisse der berufsbezogenen Vorschriften der Unfallverhütung, des Arbeitsschutzes und der Arbeitssicherheit,
 
-10.
+10. Kenntnisse des Umweltschutzes, insbesondere des Immissionsschutzes,
 
-11.
+11. Kenntnisse der berufsbezogenen Normen und Richtlinien,
 
-12.
+12. Aufstellen von Reinigungs-, Wasch- und Ausrüstungsplänen,
 
-13.
+13. Kennzeichnen; Vorsortieren der Textilien und der Bekleidung nach Farben, Fasern und Pflegekennzeichen,
 
-14.
+14. Vorbehandeln der Textilien und der Bekleidung nach der Art ihrer Verschmutzung,
 
-15.
+15. Zusammenstellen der Textilien und der Bekleidung entsprechend ihrer Behandlung und Ausrüstung,
 
-16.
+16. Durchführen der maschinellen Reinigung und Ausrüstung,
 
-17.
+17. Bestimmen des Belade- und Flottenverhältnisses,
 
-18.
+18. Bestimmen der Menge des Waschmittels und der Zusätze für die Ausrüstung,
 
-19.
+19. Durchführen und Kontrollieren des Waschgangs,
 
-20.
+20. Nachbehandeln der Textilien und der Bekleidung zur Beseitigung von Restverfleckungen,
 
-21.
+21. Formbügeln, Pressen und Zusammenlegen,
 
-22.
+22. Handbügeln, insbesondere von Hemden, Blusen und Oberbekleidung,
 
-23.
+23. Eingeben, Mangeln und Falten der Flachwäsche,
 
-24.
+24. Durchführen der Endkontrolle,
 
-25.
+25. Warten und Pflegen der Anlagen, Maschinen und Geräte.
 
-## 2. Abschnitt: Prüfungsanforderungen in den Teilen
-I und II der Meisterprüfung
+## 2. Abschnitt: Prüfungsanforderungen in den Teilen I und II der Meisterprüfung
 
 ### § 2 — Gliederung, Dauer und Bestehen der praktischen Prüfung (Teil I)
 
@@ -101,57 +98,57 @@ I und II der Meisterprüfung
 
 Als Meisterprüfungsarbeit ist eine der beiden nachstehend genannten Arbeiten auszuführen:
 
-1.
+1. Behandeln unterschiedlicher Reinigungsteile durch
 
-a)
+a) Kennzeichnen; Vorsortieren nach Farben, Fasern und Pflegekennzeichen,
 
-b)
+b) Vorbehandeln nach Art der Verschmutzung,
 
-c)
+c) Zusammenstellen der Maschinenbeladung und Aufstellen eines Bearbeitungsplans entsprechend der Behandlung und Ausrüstung,
 
-d)
+d) Durchführen der maschinellen Reinigung und Ausrüstung,
 
-e)
+e) Nachbehandeln zur Beseitigung von Restverfleckungen,
 
-f)
+f) Formbügeln, Pressen und Zusammenlegen,
 
-g)
+g) Handbügeln,
 
-h)
+h) Durchführen der Endkontrolle.
 
-2.
+2. Behandeln unterschiedlicher Waschteile durch
 
-a)
+a) Kennzeichnen; Vorsortieren nach Farben, Fasern und Pflegekennzeichen,
 
-b)
+b) Aufstellen eines Bearbeitungsplans einschließlich Bestimmen des Belade- und Flottenverhältnisses sowie der Menge des Waschmittels und der Zusätze für die Ausrüstung,
 
-c)
+c) Durchführen und Kontrollieren des Waschgangs,
 
-d)
+d) Pressen der Kittel und Oberhemden,
 
-e)
+e) Handbügeln,
 
-f)
+f) Mangeln und Falten der Flachwäsche,
 
-g)
+g) Durchführen der Endkontrolle.
 
 ### § 4 — Arbeitsprobe
 
 (1) Wird die Meisterprüfungsarbeit nach § 3 Abs. 1 Nr. 1 gewählt, sind als Arbeitsprobe folgende Arbeiten auszuführen:
 
-a)
+a) Durchführen eines 2-Bad-Waschverfahrens,
 
-b)
+b) Titrieren der Waschlauge,
 
-c)
+c) Handbügeln.
 
 (2) Wird die Meisterprüfungsarbeit nach § 3 Abs. 1 Nr. 2 gewählt, sind als Arbeitsprobe folgende Arbeiten auszuführen:
 
-a)
+a) Durchführen eines zweistufigen Reinigungsverfahrens,
 
-b)
+b) Beseitigen von Verfleckungen,
 
-c)
+c) Handbügeln.
 
 (3) In der Arbeitsprobe sind die wichtigsten Fertigkeiten und Kenntnisse zu prüfen, die in der Meisterprüfungsarbeit nicht oder nur unzureichend nachgewiesen werden konnten.
 
@@ -159,35 +156,37 @@ c)
 
 (1) In Teil II sind Kenntnisse in den folgenden vier Prüfungsfächern nachzuweisen:
 
-1.
+1. Fachtechnologie:
 
-a)
+a) fachbezogene Physik und Chemie,
 
-b)
+b) Funktionsweise und Bedienung der Anlagen, Maschinen und Geräte sowie Berücksichtigung energiesparender Maßnahmen,
 
-c)
+c) berufsbezogene Normen und Richtlinien,
 
-d)
+d) berufsbezogene Vorschriften der Unfallverhütung, des Arbeitsschutzes und der Arbeitssicherheit,
 
-e)
+e) Umweltschutz, insbesondere Immissionsschutz;
 
-2.
+2. Reinigungs-, Wasch- und Ausrüstungsmittelkunde:
 
-a)
+a) Lösungs- und Hilfsmittel und ihre Einsatzmöglichkeiten,
 
-b)
+b) Wasch- und Waschhilfsmittel und ihre Einsatzmöglichkeiten,
 
-c)
+c) Ausrüstungsmittel und ihre Einsatzmöglichkeiten,
 
-d)
+d) Reaktionen von Lösungs-, Wasch- und Ausrüstungsmitteln und deren Auswirkungen auf die Gesundheit;
 
-3.
+3. Textilkunde:
 
-a)
+a) Gewinnung, Ausrüstung und Verarbeitung von Natur- und Chemiefasern,
 
-b)
+b) Veredlung von Garnen und Rohtextilien;
 
-4.
+4. Kalkulation:
+
+Kostenermittlung mit allen für die Preisbildung wesentlichen Faktoren.
 
 (2) Die Prüfung ist schriftlich und mündlich durchzuführen.
 

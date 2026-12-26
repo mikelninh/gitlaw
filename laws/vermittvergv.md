@@ -1,5 +1,4 @@
-# Verordnung über die Zulässigkeit der Vereinbarung von Vergütungen
-von privaten Vermittlern mit Angehörigen bestimmter Berufe und Personengruppen
+# Verordnung über die Zulässigkeit der Vereinbarung von Vergütungen von privaten Vermittlern mit Angehörigen bestimmter Berufe und Personengruppen
 
 **Abkürzung:** VermittVergV
 **Ausfertigungsdatum:** 2002-06-27
@@ -12,15 +11,17 @@ Auf Grund des § 301 des Dritten Buches Sozialgesetzbuch - Arbeitsförderung - (
 
 ### § 1 — Berufe und Personengruppen
 
-Für die Vermittlung in eine Tätigkeit als dürfen mit dem Arbeitnehmer Vergütungen vereinbart werden, die sich nach dem ihm zustehenden Arbeitsentgelt bemessen.
+Für die Vermittlung in eine Tätigkeit als
 
-1.
+1. Künstler, Artist,
 
-2.
+2. Fotomodell, Werbetyp, Mannequin und Dressman,
 
-3.
+3. Doppelgänger, Stuntman, Discjockey,
 
-4.
+4. Berufssportler
+
+dürfen mit dem Arbeitnehmer Vergütungen vereinbart werden, die sich nach dem ihm zustehenden Arbeitsentgelt bemessen.
 
 ### § 2 — Höhe der Vergütungen
 

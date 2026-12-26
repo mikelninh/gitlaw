@@ -1,5 +1,4 @@
-# Gesetz zur Regelung der Rechtsverhältnisse des Reichsvermögens und der
-preußischen Beteiligungen
+# Gesetz zur Regelung der Rechtsverhältnisse des Reichsvermögens und der preußischen Beteiligungen
 
 **Abkürzung:** RVermG
 **Ausfertigungsdatum:** 1961-05-16
@@ -7,6 +6,31 @@ preußischen Beteiligungen
 ---
 
 ### Inhaltsübersicht
+
+| Bundesvermögen | § 1 |
+| --- | --- |
+| Den Aufgabennachfolgern zustehendes Reichsvermögen | § 2 |
+| Für Aufgaben eines Landes benutztes Reichsvermögen | § 3 |
+| Oberfinanzdirektionen | § 4 |
+| Rückfallvermögen | § 5 |
+| Sonderregelung bei vereinbarter Verwaltungszuständigkeit | § 6 |
+| Übertragung der Rechte | § 7 |
+| Unübertragbare Vermögensrechte | § 8 |
+| Feststellung der vom Bund auf andere Rechtsträger zu übertragenden Rechte an Grundstücken | § 9 |
+| Formvorschriften für die Übertragung von Rechten | § 10 |
+| Formvorschriften für eine Berichtigung des Grundbuchs | § 11 |
+| Übergang von Beteiligungsrechten auf die Länder | § 12 |
+| Übertragung von Beteiligungsrechten auf die Länder | § 13 |
+| Ausgleich zwischen Bund, Ländern und sonstigen Verwaltungsträgern | § 14 |
+| Bundesgesetzliche Vorabregelungen | § 15 |
+| Besatzungs- und Stationierungsschäden | § 16 |
+| Kosten anhängiger Gerichtsverfahren | § 17 |
+| Kosten der Durchführung des Gesetzes | § 18 |
+| Sondervorschriften für Berlin | § 19 |
+| Sondervorschriften für das Saarland | § 20 |
+| Berlin-Klausel | § 21 |
+| Inkrafttreten | § 22 |
+| Anlage zu § 12 Abs. 1 |  |
 
 ### § 1 — Bundesvermögen
 
@@ -62,8 +86,7 @@ Vermögensrechte des Deutschen Reichs (§ 1), die nach den §§ 2 bis 6 dieses G
 
 Unter die §§ 1 bis 6 fallen auch Vermögensrechte, die durch Gesetz für unübertragbar oder nur auf Grund besonderer Vereinbarung für übertragbar erklärt worden sind.
 
-### § 9 — Feststellung der vom Bund auf andere Rechtsträger zu
-übertragenden Rechte an Grundstücken
+### § 9 — Feststellung der vom Bund auf andere Rechtsträger zu übertragenden Rechte an Grundstücken
 
 (1) Die Länder übergeben dem Bund innerhalb von sechs Monaten nach Inkrafttreten dieses Gesetzes Verzeichnisse der Grundstücke, der grundstücksgleichen Rechte sowie der sonstigen dinglichen Rechte an Grundstücken und grundstücksgleichen Rechten, die als Verwaltungs- oder Rückfallvermögen für die Länder, Gemeinden (Gemeindeverbände) oder andere Rechtsträger in Anspruch genommen werden. Der Bund wird sich innerhalb von sechs Monaten nach Übergabe der Verzeichnisse zu den Verzeichnissen erklären.
 
@@ -101,14 +124,15 @@ Ist als Eigentümer eines Grundstücks oder als Berechtigter eines sonstigen Rec
 
 3. Schleswig-Holsteinischen Landgesellschaft mbH, Kiel,
 
+im Zeitpunkt des Inkrafttretens dieses Gesetzes insgesamt 26 vom Hundert des Stammkapitals der einzelnen Gesellschaft übersteigen, hat der Bund die diesen Anteil übersteigenden Beteiligungen unentgeltlich auf dasjenige Land zu übertragen, in dem sich der Sitz der Gesellschaft befindet. Bei Errechnung der zu übertragenden Teile von Geschäftsanteilen ist die dem Bund verbleibende Beteiligung auf volle einhundert Deutsche Mark aufzurunden.
+
 (2) Der Bund hat die Hälfte der Beteiligung, die dem ehemaligen Land Preußen an der Duisburg-Ruhrorter Häfen AG, Duisburg-Ruhrort, zustand, unentgeltlich auf das Land Nordrhein-Westfalen zu übertragen.
 
 (3) Der Bund hat die Beteiligung, die dem Deutschen Reich an der Nürburgring GmbH, Adenau (Eifel), zustand, unentgeltlich auf das Land Rheinland-Pfalz zu übertragen, soweit diese Beteiligung im Zeitpunkt des Inkrafttretens dieses Gesetzes die Hälfte des Stammkapitals der Gesellschaft übersteigt.
 
 (4) Die nach dem Gesetz betreffend die Gesellschaften mit beschränkter Haftung oder nach dem Gesellschaftsvertrag erforderlichen Genehmigungen zur Übertragung von Geschäftsanteilen oder von Teilen von Geschäftsanteilen der in den Absätzen 1 bis 3 bezeichneten Gesellschaften gelten als erteilt.
 
-### § 14 — Ausgleich zwischen Bund, Ländern und sonstigen
-Verwaltungsträgern
+### § 14 — Ausgleich zwischen Bund, Ländern und sonstigen Verwaltungsträgern
 
 (1) Soweit nichts anderes vereinbart ist, gehen im Zusammenhang mit der Verwaltung von Vermögensrechten (§ 1) bis zum Inkrafttreten dieses Gesetzes vom Bund, einem Land oder einer Gemeinde (Gemeindeverband) vereinnahmte oder verausgabte Beträge unter Ausschluß etwa bestehender Erstattungsansprüche für Rechnung dessen, dem sie zugeflossen oder von dem sie geleistet worden sind. § 5 Abs. 4 bleibt unberührt.
 
@@ -133,6 +157,8 @@ Verwaltungsträgern
 5. der §§ 1, 3 bis 9 des Gesetzes über die vermögensrechtlichen Verhältnisse der Deutschen Bundespost vom 21. Mai 1953 (Bundesgesetzbl. I S. 225) und des § 12 Abs. 1 und 3 des Gesetzes über die Eingliederung des Saarlandes vom 23. Dezember 1956 (Bundesgesetzbl. I S. 1011),
 
 6. des Gesetzes zur Abwicklung und Entflechtung des ehemaligen reichseigenen Filmvermögens vom 5. Juni 1953 (Bundesgesetzblatt I S. 276)
+
+fallen.
 
 (2) Dieses Gesetz gilt ferner nicht für Vermögensrechte (§ 1), die unter die Vorschriften des Gesetzes über den Deutschen Wetterdienst vom 11. November 1952 (Bundesgesetzbl. I S. 738) in der Fassung des Zweiten Gesetzes zur Änderung des Gesetzes über den deutschen Wetterdienst vom 23. Dezember 1959 (Bundesgesetzbl. I S. 796) fallen, es sei denn, daß es sich um Vermögensrechte im Sinne des § 10 Satz 2 des bezeichneten Gesetzes handelt und daß diese Vermögensrechte nach den §§ 2, 3, 5 oder 6 einem Land zustehen.
 
@@ -183,3 +209,75 @@ Dieses Gesetz gilt nach Maßgabe des § 12 Abs. 1 und des § 13 Abs. 1 des Dritt
 (2) Im Saarland tritt dieses Gesetz am ersten Tage des auf die Verkündung folgenden zwölften Kalendermonats in Kraft.
 
 ### Anlage — (zu § 12 Abs. 1)
+
+Fundstelle des Originaltextes: BGBl. I 1961, 602
+
+|  |  | I. Baden-Württemberg |
+| --- | --- | --- |
+| 1. | Badisch-Pfälzische Flugbetrieb AG, Mannheim |  |
+| 2. | Doggererz AG, Blumberg |  |
+| 3. | Flughafen Friedrichshafen GmbH, Friedrichshafen |  |
+| 4. | Hohenzollerische Landesbahn AG, Hechingen |  |
+| 5. | Karlsruher Flughafen GmbH, Karlsruhe |  |
+| 6. | Siedlungsgesellschaft für das Doggererzgebiet Oberbaden mbH, Karlsruhe |  |
+| 7. | Württembergische Heimstätte GmbH, Stuttgart |  |
+|  |  | II. Bayern |
+| 1. | Bayerische Bauvereinsbank eGmbH, München |  |
+| 2. | Beamtenwohnungsverein eGmbH, München |  |
+| 3. | Landeswohnungsfürsorge Bayern GmbH, München |  |
+|  |  | III. Berlin |
+| 1. | Eisenbahn-Betriebs-Gesellschaft Tegel-Borsigwalde mbH, Berlin |  |
+| 2. | Reichsanstalt für Film und Bild in Wissenschaft und Unterricht GmbH i.L., Berlin |  |
+| 3. | Tempelhofer Feld AG für Grundstücksverwertung, Berlin |  |
+|  |  | IV. Bremen |
+| 1. | Beamten-Baugesellschaft Bremen GmbH, Bremen |  |
+| 2. | Fischereihafen-Betriebsgesellschaft mbH, Bremerhaven |  |
+|  |  | V. Hessen |
+| 1. | Bad Wildunger Heilquelle AG Königsquelle i.L., Bad Wildungen |  |
+| 2. | Kleinbahn-Aktiengesellschaft Frankfurt am Main-Königstein, Frankfurt (Main) |  |
+| 3. | Kleinbahn Kassel-Naumburg AG, Frankfurt (Main) |  |
+| 4. | Nassauische Heimstätte GmbH, Frankfurt (Main) |  |
+| 5. | Reinhardsquelle GmbH, Bad Wildungen West |  |
+|  |  | VI. Niedersachsen |
+| 1. | Ankum-Bersenbrücker Eisenbahn GmbH, Ankum |  |
+| 2. | Beamten-Baugesellschaft Hannover mbH, Hannover |  |
+| 3. | Bremervörde-Osterholzer Eisenbahn GmbH, Bremervörde |  |
+| 4. | Buxtehude-Harsefelder Eisenbahn GmbH, Buxtehude |  |
+| 5. | Delmenhorst-Harpstedter Eisenbahn GmbH, Harpstedt |  |
+| 6. | Eisenbahn Gittelde-Bad Grund GmbH, Bad Grund |  |
+| 7. | Emder Hafenumschlagsgesellschaft mbH, Emden |  |
+| 8. | Hafen-Dampfschiffahrt AG, Hamburg |  |
+| 9. | Hoya-Syke-Asendorf Eisenbahn GmbH, Hoya |  |
+| 10. | Kleinbahn Ihrhove-Westrhauderfehn GmbH, Leer |  |
+| 11. | Kleinbahn Leer-Aurich-Wittmund GmbH, Aurich |  |
+| 12. | Kleinbahn Neuhaus-Brahlstorf GmbH, Lüneburg |  |
+| 13. | Lüchow-Schmarsauer Eisenbahn GmbH, Lüchow |  |
+| 14. | Niedersächsische Heimstätte GmbH, Hannover |  |
+| 15. | Niederweserbahn GmbH, Bremerhaven |  |
+| 16. | Seefischmarkt Cuxhaven GmbH, Cuxhaven |  |
+| 17. | St.Andreasberger Eisenbahn GmbH, St.Andreasberg |  |
+| 18. | Steinhuder Meer-Bahn GmbH, Wunstorf |  |
+| 19. | Verden-Walsroder Eisenbahn GmbH, Verden (Aller) |  |
+| 20. | Wilstedt-Zeven-Tostedter Eisenbahn GmbH, Zeven |  |
+| 21. | Wittlager Kreisbahn AG, Bohmte (Holst.) |  |
+|  |  | VII. Nordrhein-Westfalen |
+| 1. | Extertalbahn AG, Barntrup |  |
+| 2. | Flughafen GmbH Essen-Mülheim, Mülheim (Ruhr) |  |
+| 3. | Gemeinnützige Wohnungsgenossenschaft Duisburg-Hamborn eGmbH, Duisburg-Hamborn |  |
+| 4. | Kleinbahn Steinhelle-Medebach GmbH, Brilon |  |
+| 5. | Kleinbahn "Tecklenburger Nordbahn" - Rheine-Recke-Osnabrück-AG, Rheine (Westf.) |  |
+| 6. | Kleinbahn Weidenau-Deuz GmbH, Siegen |  |
+| 7. | Kreis-Altenaer-Eisenbahn AG, Lüdenscheid |  |
+| 8. | Wohnungsgesellschaft "Ruhr-Niederrhein" mbH, Essen |  |
+|  |  | VIII. Rheinland-Pfalz |
+| 1. | Kaolinwerk Oberwinter GmbH, Oberwinter |  |
+| 2. | Heimstätte Rheinland-Pfalz GmbH, Mainz |  |
+|  |  | IX. Saarland |
+| 1. | Flughafengesellschaft Saarbrücken-Ensheim mbH, Saarbrücken |  |
+| 2. | Merzig-Büschfelder Eisenbahn GmbH, Merzig (Saar) |  |
+|  |  | X. Schleswig-Holstein |
+| 1. | Elmshorn-Barmstedt-Oldesloer Eisenbahn AG, Elmshorn |  |
+| 2. | Kieler Flughafen GmbH, Kiel |  |
+| 3. | Kleinbahn Niebüll-Dagebüll AG, Niebüll |  |
+| 4. | Koloniale Frauenschule Rendsburg GmbH, Rendsburg |  |
+| 5. | Wohnungsbaugesellschaft Nordmark mbH, Kiel |  |

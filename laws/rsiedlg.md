@@ -10,9 +10,13 @@
 
 ### § 1
 
+(1) Die Bundesstaaten sind verpflichtet, wo gemeinnützige Siedlungsunternehmungen nicht vorhanden sind, solche zu begründen zur Schaffung neuer Ansiedlungen sowie zur Hebung bestehender Kleinbetriebe, doch höchstens auf die Größe einer selbständigen Ackernahrung, soweit das dazu erforderliche Land auf Grund der Bestimmungen dieses Gesetzes beschafft werden kann. Der Geschäftsbezirk der Unternehmungen (Ansiedlungsbezirk) wird durch die Landeszentralbehörden bestimmt. Die Landesregierung kann durch Rechtsverordnung auch Behörden, Anstalten des öffentlichen Rechts, Teilnehmergemeinschaften und Verbände der Teilnehmergemeinschaften nach dem Flurbereinigungsgesetz oder juristische Personen, die sich satzungsgemäß mit Aufgaben der Verbesserung der Agrarstruktur befassen, als Siedlungsunternehmen bezeichnen.
+
 (1a) Ein Siedlungsunternehmen im Sinne des Absatzes 1 kann auch als Beauftragter der Gemeinde bei der Vorbereitung oder Durchführung einer städtebaulichen Sanierungs- oder Entwicklungsmaßnahme, insbesondere als Sanierungs- oder Entwicklungsträger, sowie als Betreuer von Eigentümern bei der Durchführung von Sanierungs- oder Entwicklungsmaßnahmen tätig werden.
 
 (1b) Zu den Aufgaben des Siedlungsunternehmens im Sinne dieses Gesetzes gehört es auch, für die Gemeinde geeignete Grundstücke zu beschaffen oder zur Verfügung zu stellen, wenn im Zusammenhang mit einer städtebaulichen Maßnahme einem Land- oder Forstwirt Ersatzland gewährt werden soll. Die Siedlungsunternehmen können von der Gemeinde auch mit der Durchführung von Umsiedlungen beauftragt werden.
+
+(2) An der Aufsicht über das Siedlungswesen sind Vertrauensleute der Ansiedler und der alten Besitzer mit beschließender Stimme nach näherer Bestimmung der Bundesstaaten zu beteiligen. Dieser Beteiligung an der Aufsicht bedarf es nicht, soweit solche Vertrauensleute in den Aufsichtsrat der einzelnen Siedlungsunternehmungen berufen werden.
 
 ## a): von Staatsdomänen
 
@@ -25,6 +29,8 @@ Staatsdomänen sind bei Ablauf des Pachtvertrags dem gemeinnützigen Siedlungsun
 ### § 3
 
 (1) Das gemeinnützige Siedlungsunternehmen ist berechtigt, unbewirtschaftetes oder im Wege der dauernden Brennkultur oder zur Torfnutzung verwendetes Moorland oder anderes Ödland für Besiedlungszwecke im Enteignungsweg in Anspruch zu nehmen.
+
+(2) Als Entschädigung ist der kapitalisierte Reinertrag zu gewähren, den das Land im unverbesserten Zustand hat. Die Enteignungsbehörde kann dann eine höhere Entschädigung festsetzen, wenn besondere Verhältnisse dies als angemessen erscheinen lassen. ... Im übrigen bleibt die Regelung der Enteignung, einschließlich der Rechtsbehelfe gegen die Festsetzung der Entschädigung, den Bundesstaaten vorbehalten.
 
 ## -: Vorkaufsrecht des Siedlungsunternehmens
 
@@ -88,6 +94,8 @@ Soweit Berufslandwirte, die enteignet sind, sich innerhalb dreier Jahre nach erf
 
 ### § 12
 
+(1) In den Ansiedlungsbezirken, deren landwirtschaftliche Nutzfläche nach der landwirtschaftlichen Betriebszählung von 1907 zu mehr als 10 vom Hundert auf die Güter von 100 und mehr Hektar landwirtschaftlicher Nutzfläche (große Güter) entfällt, sind die Eigentümer dieser großen Güter zu Landlieferungsverbänden zusammenzuschließen; die Landlieferungsverbände sind rechtsfähig. Die landwirtschaftliche Nutzfläche der Staatsdomänen wird nur für die Ermittlung des Hundertsatzes mitgezählt. Die näheren Bestimmungen erlassen die Bundesstaaten.
+
 (2) Die Landeszentralbehörden können die Aufgaben der Landlieferungsverbände auch auf andere Stellen, insbesondere auf bestehende gemeinnützige Siedlungsgesellschaften oder auf landwirtschaftliche Organisationen (Landschaften usw.), übertragen. Das hat namentlich dann, und zwar auf Kosten des Landlieferungsverbandes, zu geschehen, wenn dieser in der Erfüllung seiner Lieferungspflicht säumig ist.
 
 ### § 13
@@ -112,6 +120,8 @@ Soweit Berufslandwirte, die enteignet sind, sich innerhalb dreier Jahre nach erf
 
 (3) Über die Enteignung, ihre wirtschaftliche Zweckmäßigkeit und die Höhe der Entschädigung entscheidet ein ständiger Ausschuß, der aus einem von der Landeszentralbehörde zu bestimmenden Vorsitzenden und je zwei Vertreter des Landlieferungsverbandes und des Siedlungsunternehmens besteht. Vor der Beschlußfassung über die Enteignung ist der Eigentümer und der Betriebsrat des Gutes zu hören.
 
+(4) Im übrigen bleibt die Regelung der Enteignung einschließlich der Rechtsbehelfe gegen die Festsetzung der Entschädigung den Bundesstaaten vorbehalten.
+
 ### § 16
 
 (1) Von den besiedlungsfähigen großen Gütern sollen die Landlieferungsverbände, namentlich auch mit Hilfe der Enteignung, in erster Linie erwerben: Güter, die während des Krieges von Personen erworben sind, welche die Landwirtschaft nicht im Hauptberuf betreiben oder betrieben haben; Güter, die im Laufe der letzten zwanzig Jahre, abgesehen von den Fällen des § 6 Abs. 2, durch entgeltliches Rechtsgeschäft mehrfach den Besitzer gewechselt haben; Güter, die besonders schlecht bewirtschaftet werden; Güter, deren Besitzer sich während des größeren Teiles des Jahres nicht auf der Begüterung aufhalten und sie nicht selbst bewirtschaften, sofern nicht berechtigte Gründe für die Abwesenheit des Besitzers oder dafür vorliegen, daß er die Bewirtschaftung nicht selbst ausführt; Güter, die zu Besitzungen von ungewöhnlich großem Umfang gehören. Auch sollen die Landlieferungsverbände vorzugsweise solche Teile der großen Güter, und zwar in sachgemäßer Abgrenzung und mit den dazugehörigen Gebäuden, erwerben, die früher selbständige Bauerngüter oder Landstellen waren und in den letzten dreißig Jahren vor dem Inkrafttreten dieses Gesetzes von Eigentümern der großen Güter aufgekauft worden sind.
@@ -122,8 +132,7 @@ Soweit Berufslandwirte, die enteignet sind, sich innerhalb dreier Jahre nach erf
 
 -
 
-## -: Verhältnis zwischen Landlieferungsverband und
-Siedlungsunternehmen
+## -: Verhältnis zwischen Landlieferungsverband und Siedlungsunternehmen
 
 ### § 18
 
@@ -134,6 +143,8 @@ Siedlungsunternehmen
 2. wenn das Siedlungsunternehmen sich sonst mit dem Erwerb und dem Erwerbspreis einverstanden erklärt hat;
 
 3. wenn der Landlieferungsverband das Grundstück durch Enteignung erworben hat und das Enteignungsverfahren mit Zustimmung des Siedlungsunternehmens eingeleitet worden ist.
+
+(2) Der Reichsarbeitsminister bestimmt, inwieweit dem Erwerbspreis Kosten zugerechnet werden dürfen.
 
 (3) Aufwendungen des Landlieferungsverbandes, die nicht gemäß Absatz 2 dem von dem Siedlungsunternehmen zu zahlenden Preise zugerechnet werden, sollen durch Umlagen auf die Verbandsmitglieder aufgebracht werden. Den Umlagemaßstab bestimmt der Landlieferungsverband. Sind die Aufgaben des Landlieferungsverbandes einer anderen Stelle übertragen (§ 12 Abs. 2), so bestimmt die Landeszentralbehörde über die Deckung dieser Aufwendungen.
 
@@ -173,6 +184,8 @@ Die Pachtverträge, die auf Grund dieses Gesetzes zwischen Arbeitgebern und den 
 
 (3) Für die Entschädigung gelten die Vorschriften des § 15 Abs. 1 entsprechend.
 
+(4) Im übrigen bleibt die Regelung der Zwangspachtung und Enteignung den Bundesstaaten vorbehalten.
+
 ### § 25
 
 Ist in einzelnen Gegenden die Beschaffung von Land für die Hebung bestehender Kleinbetriebe nicht möglich, so ist die Landeszentralbehörde verpflichtet, bis zehn vom Hundert der landwirtschaftlichen Fläche benachbarter Staatsdomänen auch vor Ablauf der Pachtverträge zur Verfügung zu stellen, soweit nicht ihre Erhaltung im Staatsbesitz für Unterrichts-, Versuchs- oder andere Zwecke öffentlicher oder volkswirtschaftlicher Art notwendig ist.
@@ -195,13 +208,19 @@ Bei der Ansetzung soll nachbarlicher Zusammenhang mit einer Bevölkerung gleicha
 
 ### § 26
 
+Der Reichsarbeitsminister ist ermächtigt, soweit nichts anderes bestimmt ist, nähere Vorschriften, insbesondere zur Ausführung dieses Gesetzes, zu erlassen. Soweit er von dieser Befugnis keinen Gebrauch macht, können die Landeszentralbehörden die erforderlichen Vorschriften erlassen.
+
 ### § 27
 
 Landesrechtliche Vorschriften zur weitergehenden Förderung des Siedlungswesens einschließlich der Beschaffung von Pachtland für landwirtschaftliche Arbeiter bleiben unberührt. Landwirtschaftlich genutzter Grundbesitz im Eigentume von Personen, deren gesamtes Eigentum dieser Art 100 Hektar nicht erreicht, darf zu Siedlungszwecken jedoch nicht enteignet werden.
 
 ### § 28
 
+Soweit durch landesrechtliche Regelung die Beschaffung von landwirtschaftlichem Siedlungslande bereits in ausreichender Weise gesichert ist, kann der Reichsarbeitsminister Ausnahmen von diesem Gesetze zulassen.
+
 ### § 29
+
+(1) Alle Geschäfte und Verhandlungen, die zur Durchführung von Siedlungsverfahren im Sinne dieses Gesetzes dienen, sind, soweit sie nicht im Wege des ordentlichen Rechtsstreits vorgenommen werden, von allen Gebühren, ... und Steuern des Reichs, der Bundesstaaten und sonstigen öffentlichen Körperschaften befreit. Die Befreiung erstreckt sich insbesondere auch auf Umsatz- und Wertzuwachssteuern jeder Art, auf letztere insbesondere auch dann, wenn sie von dem Erwerbe von Land oder Inventar durch das gemeinnützige Siedlungsunternehmen erhoben werden.
 
 (2) Die Gebühren-, ... und Steuerfreiheit ist durch die zuständigen Behörden ohne weitere Nachprüfung zuzugestehen, wenn das gemeinnützige Siedlungsunternehmen (§ 1) versichert, daß ein Siedlungsverfahren im Sinne des Reichssiedlungsgesetzes vorliegt und daß der Antrag oder die Handlung zur Durchführung eines solchen Verfahrens erfolgt. Die Versicherung unterliegt nicht der Nachprüfung durch die Finanzbehörden.
 
@@ -219,6 +238,14 @@ Landesrechtliche Vorschriften zur weitergehenden Förderung des Siedlungswesens 
 
 Dieses Gesetz tritt mit dem Tage der Verkündung in Kraft.
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kap. VI Sachgebiet E Abschnitt III
+### Anhang EV — Auszug aus EinigVtr Anlage I Kap. VI Sachgebiet E Abschnitt III (BGBl. II 1990, 889, 1017)
 
-1. Reichssiedlungsgesetz in der im Bundesgesetzblatt Teil III, Gliederungsnummer 2331-1, veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 2 Nr. 24 des Gesetzes vom 8. Dezember 1986 (BGBl. I S. 2191), mit folgenden Maßgaben:a)Nach § 1 Abs. 1 Satz 1 können gemeinnützige Siedlungsunternehmen geschaffen werden; eine entsprechende Verpflichtung besteht nicht. b)Die Ausübung des Vorkaufsrechts nach § 4 setzt voraus, daß eine Genehmigung nach § 2 der Grundstücksverkehrsverordnung vom 15. Dezember 1977 (GBl. I Nr. 5 S. 73) erteilt worden ist. Nach § 1 Abs. 1 Satz 1 können gemeinnützige Siedlungsunternehmen geschaffen werden; eine entsprechende Verpflichtung besteht nicht. Die Ausübung des Vorkaufsrechts nach § 4 setzt voraus, daß eine Genehmigung nach § 2 der Grundstücksverkehrsverordnung vom 15. Dezember 1977 (GBl. I Nr. 5 S. 73) erteilt worden ist.
+Bundesrecht tritt in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft:
+
+1. Reichssiedlungsgesetz in der im Bundesgesetzblatt Teil III, Gliederungsnummer 2331-1, veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 2 Nr. 24 des Gesetzes vom 8. Dezember 1986 (BGBl. I S. 2191),
+
+mit folgenden Maßgaben:
+
+a) Nach § 1 Abs. 1 Satz 1 können gemeinnützige Siedlungsunternehmen geschaffen werden; eine entsprechende Verpflichtung besteht nicht.
+
+b) Die Ausübung des Vorkaufsrechts nach § 4 setzt voraus, daß eine Genehmigung nach § 2 der Grundstücksverkehrsverordnung vom 15. Dezember 1977 (GBl. I Nr. 5 S. 73) erteilt worden ist.

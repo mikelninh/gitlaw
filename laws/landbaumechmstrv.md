@@ -2,7 +2,7 @@
 
 **Abkürzung:** LandBauMechMstrV
 **Ausfertigungsdatum:** 2024-09-09
-**Stand:** Ersetzt V 7110-3-143 v. 5.4.2001 I 490 (LandmMechMstrV)
+**Hinweis:** Ersetzt V 7110-3-143 v. 5.4.2001 I 490 (LandmMechMstrV)
 
 ---
 
@@ -34,7 +34,25 @@ Geräte, Maschinen sowie Anlagen im Sinne dieser Verordnung umfassen in den Bere
 
 In den Teilen I und II der Meisterprüfung im Land- und Baumaschinenmechatroniker-Handwerk hat der Prüfling die beruflichen Handlungskompetenzen nachzuweisen, die sich auf wesentliche Tätigkeiten seines Gewerbes und die erforderlichen fachtheoretischen Kenntnisse beziehen. Grundlage dafür sind folgende Fertigkeiten und Kenntnisse:
 
-1. einen Betrieb im Land- und Baumaschinenmechatroniker-Handwerk führen und organisieren und dabei technische Entscheidungen, kaufmännische Entscheidungen und personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung a)der Kostenstrukturen,b)der Wettbewerbssituation,c)der für den Betrieb wesentlichen Ausbildung, Fort- und Weiterbildung des Personals,d)der Betriebsorganisation,e)des Qualitätsmanagements,f)des Arbeitsschutzrechtes,g)des Datenschutzes, der Datensicherheit und der Datenverarbeitung,h)der ökologischen Nachhaltigkeit, der ökonomischen Nachhaltigkeit sowie der sozialen Nachhaltigkeit sowiei)technologischer Entwicklungen sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien, der Kostenstrukturen, der Wettbewerbssituation, der für den Betrieb wesentlichen Ausbildung, Fort- und Weiterbildung des Personals, der Betriebsorganisation, des Qualitätsmanagements, des Arbeitsschutzrechtes, des Datenschutzes, der Datensicherheit und der Datenverarbeitung, der ökologischen Nachhaltigkeit, der ökonomischen Nachhaltigkeit sowie der sozialen Nachhaltigkeit sowie technologischer Entwicklungen sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
+1. einen Betrieb im Land- und Baumaschinenmechatroniker-Handwerk führen und organisieren und dabei technische Entscheidungen, kaufmännische Entscheidungen und personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung
+
+a) der Kostenstrukturen,
+
+b) der Wettbewerbssituation,
+
+c) der für den Betrieb wesentlichen Ausbildung, Fort- und Weiterbildung des Personals,
+
+d) der Betriebsorganisation,
+
+e) des Qualitätsmanagements,
+
+f) des Arbeitsschutzrechtes,
+
+g) des Datenschutzes, der Datensicherheit und der Datenverarbeitung,
+
+h) der ökologischen Nachhaltigkeit, der ökonomischen Nachhaltigkeit sowie der sozialen Nachhaltigkeit sowie
+
+i) technologischer Entwicklungen sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
 
 2. Konzepte für Betriebs- und Lagerausstattung sowie für logistische Arbeits- und Geschäftsprozesse entwickeln und umsetzen,
 
@@ -42,9 +60,49 @@ In den Teilen I und II der Meisterprüfung im Land- und Baumaschinenmechatronike
 
 4. Arbeits- und Geschäftsprozesse zur Leistungserbringung planen, organisieren und überwachen,
 
-5. Leistungen an Geräten, an Maschinen sowie an Anlagen bei Kundinnen und Kunden oder in der Werkstatt erbringen, insbesondere a)Instandhaltung von Geräten, von Maschinen sowie von Anlagen sowie von deren Bauteilen, deren Baugruppen sowie deren Systemen,b)technische Beurteilung sowie Problem- und Fehlerdiagnose von Geräten, von Maschinen sowie von Anlagen sowie von deren Bauteilen, deren Baugruppen sowie deren Systemen,c)Instandsetzung von Geräten, von Maschinen sowie von Anlagen sowie von deren Bauteilen, deren Baugruppen sowie deren Systemen,d)Herstellung von Bauteilen und Baugruppen sowie Systemen,e)Installation von Bauteilen, von Baugruppen und von Systemen an Geräten, an Maschinen sowie an Anlagen,f)Installation von Maschinen,g)Inbetriebnahme von Geräten, von Maschinen sowie von Anlagen,h)Dokumentation durchgeführter Leistungen nach den Buchstaben a bis g sowiei)fachliche Unterstützung von Werkstattpersonal, insbesondere bei komplexen Diagnosen, Instandhaltung von Geräten, von Maschinen sowie von Anlagen sowie von deren Bauteilen, deren Baugruppen sowie deren Systemen, technische Beurteilung sowie Problem- und Fehlerdiagnose von Geräten, von Maschinen sowie von Anlagen sowie von deren Bauteilen, deren Baugruppen sowie deren Systemen, Instandsetzung von Geräten, von Maschinen sowie von Anlagen sowie von deren Bauteilen, deren Baugruppen sowie deren Systemen, Herstellung von Bauteilen und Baugruppen sowie Systemen, Installation von Bauteilen, von Baugruppen und von Systemen an Geräten, an Maschinen sowie an Anlagen, Installation von Maschinen, Inbetriebnahme von Geräten, von Maschinen sowie von Anlagen, Dokumentation durchgeführter Leistungen nach den Buchstaben a bis g sowie fachliche Unterstützung von Werkstattpersonal, insbesondere bei komplexen Diagnosen,
+5. Leistungen an Geräten, an Maschinen sowie an Anlagen bei Kundinnen und Kunden oder in der Werkstatt erbringen, insbesondere
 
-6. technische Gesichtspunkte, organisatorische Gesichtspunkte sowie rechtliche Gesichtspunkte bei der Leistungserbringung berücksichtigen, insbesondere a)die Maschinentechnologien und deren mechatronische Informations- und Kommunikationssysteme sowie vernetzte Informations- und Kommunikationssysteme,b)die Diagnosetechnik, die Messtechnik, die Prüftechnik sowie die Instandhaltungstechnik,c)die Regelungen für aa)amtliche Prüfungen,bb)Emissionsprüfungen undcc)sonstige Sicherheitsprüfungen,d)die Vorschriften für Haftung, Arbeits- und Gesundheitsschutz, Unfallverhütung und Umweltschutz,e)die berufsbezogenen Rechtsvorschriften und technischen Normen,f)die allgemein anerkannten Regeln der Technik,g)das benötigte Personal sowie die Materialien, Geräte, Maschinen sowie Werkzeuge,h)die Möglichkeiten zum Einsatz von Auszubildenden, die Maschinentechnologien und deren mechatronische Informations- und Kommunikationssysteme sowie vernetzte Informations- und Kommunikationssysteme, die Diagnosetechnik, die Messtechnik, die Prüftechnik sowie die Instandhaltungstechnik, die Regelungen für aa)amtliche Prüfungen,bb)Emissionsprüfungen undcc)sonstige Sicherheitsprüfungen, amtliche Prüfungen, Emissionsprüfungen und sonstige Sicherheitsprüfungen, die Vorschriften für Haftung, Arbeits- und Gesundheitsschutz, Unfallverhütung und Umweltschutz, die berufsbezogenen Rechtsvorschriften und technischen Normen, die allgemein anerkannten Regeln der Technik, das benötigte Personal sowie die Materialien, Geräte, Maschinen sowie Werkzeuge, die Möglichkeiten zum Einsatz von Auszubildenden,
+a) Instandhaltung von Geräten, von Maschinen sowie von Anlagen sowie von deren Bauteilen, deren Baugruppen sowie deren Systemen,
+
+b) technische Beurteilung sowie Problem- und Fehlerdiagnose von Geräten, von Maschinen sowie von Anlagen sowie von deren Bauteilen, deren Baugruppen sowie deren Systemen,
+
+c) Instandsetzung von Geräten, von Maschinen sowie von Anlagen sowie von deren Bauteilen, deren Baugruppen sowie deren Systemen,
+
+d) Herstellung von Bauteilen und Baugruppen sowie Systemen,
+
+e) Installation von Bauteilen, von Baugruppen und von Systemen an Geräten, an Maschinen sowie an Anlagen,
+
+f) Installation von Maschinen,
+
+g) Inbetriebnahme von Geräten, von Maschinen sowie von Anlagen,
+
+h) Dokumentation durchgeführter Leistungen nach den Buchstaben a bis g sowie
+
+i) fachliche Unterstützung von Werkstattpersonal, insbesondere bei komplexen Diagnosen,
+
+6. technische Gesichtspunkte, organisatorische Gesichtspunkte sowie rechtliche Gesichtspunkte bei der Leistungserbringung berücksichtigen, insbesondere
+
+a) die Maschinentechnologien und deren mechatronische Informations- und Kommunikationssysteme sowie vernetzte Informations- und Kommunikationssysteme,
+
+b) die Diagnosetechnik, die Messtechnik, die Prüftechnik sowie die Instandhaltungstechnik,
+
+c) die Regelungen für
+
+aa) amtliche Prüfungen,
+
+bb) Emissionsprüfungen und
+
+cc) sonstige Sicherheitsprüfungen,
+
+d) die Vorschriften für Haftung, Arbeits- und Gesundheitsschutz, Unfallverhütung und Umweltschutz,
+
+e) die berufsbezogenen Rechtsvorschriften und technischen Normen,
+
+f) die allgemein anerkannten Regeln der Technik,
+
+g) das benötigte Personal sowie die Materialien, Geräte, Maschinen sowie Werkzeuge,
+
+h) die Möglichkeiten zum Einsatz von Auszubildenden,
 
 7. maschinenbezogene Dokumente, insbesondere Pläne, Zeichnungen, Protokolle identifizieren, auswerten und anwenden,
 
@@ -88,6 +146,30 @@ In den Teilen I und II der Meisterprüfung im Land- und Baumaschinenmechatronike
 
 7. automatisiertes System oder autonomes System.
 
+Als Planungsarbeiten sind folgende Arbeitsschritte durchzuführen:
+
+1. das Anliegen einer Kundin oder eines Kunden aufnehmen und analysieren, das Gerät, die Maschine oder die Anlage annehmen, eine Bewertung der vorgefundenen Ausgangsbedingungen durchführen, die Kundin oder den Kunden beraten sowie eine Kostenkalkulation erstellen und erläutern sowie
+
+2. Außeneinsätze sowie Werkstattdurchläufe planen und koordinieren, Auftragsabwicklung und effiziente Lösungswege unter Berücksichtigung der Kundenanforderungen festlegen.
+
+Als Durchführungsarbeiten sind folgende Arbeitsschritte durchzuführen:
+
+1. Fehler und Schäden an einem Gerät, einer Maschine oder einer Anlage diagnostizieren und beurteilen sowie Störungsursachen identifizieren und technisch begründen oder Detailplanung für Erweiterungen nach Absatz 2 Satz 1 durchführen sowie den Kundenauftrag auf notwendige Anpassungen prüfen und erläutern,
+
+2. Instandsetzungsarbeiten oder Erweiterungen an Geräten, Maschinen oder Anlagen durchführen sowie
+
+3. Systeme einstellen, parametrieren und aktualisieren und Geräte, Maschinen oder Anlagen wieder in Betrieb nehmen sowie Leistungen dokumentieren.
+
+Als Kontrollarbeiten sind folgende Arbeitsschritte durchzuführen:
+
+1. Mess- und Prüfprotokolle erstellen, bewerten und erläutern,
+
+2. eine Qualitätskontrolle durchführen und kriterienorientiert bewerten,
+
+3. eine Nachkalkulation durchführen und erläutern sowie
+
+4. die Geräte, Maschinen oder Anlagen übergeben.
+
 (3) Die Anforderungen an das jeweilige Meisterprüfungsprojekt werden nach Maßgabe der Vorschriften der Meisterprüfungsverfahrensverordnung festgelegt.
 
 (4) Für die Bearbeitung des Meisterprüfungsprojekts stehen dem Prüfling 16 Stunden zur Verfügung.
@@ -122,7 +204,11 @@ In den Teilen I und II der Meisterprüfung im Land- und Baumaschinenmechatronike
 
 1. Fehler und Störungen an einem vernetzten mechatronischen System von Geräten, Maschinen oder Anlagen diagnostizieren, Reparaturen effizient umsetzen sowie Funktionen und Störungsmöglichkeiten von Funktionsgruppen anhand der Herstellerdokumentationen erläutern,
 
-2. Planen, Durchführen, Inbetriebnehmen sowie Dokumentieren a)mechatronischer Installationen von Bauteilen, von Baugruppen und Systemen an Geräten, an Maschinen oder an Anlagen sowieb)mechatronischer Erweiterungen von Bauteilen, von Baugruppen und Systemen an Geräten, an Maschinen oder an Anlagen oder mechatronischer Installationen von Bauteilen, von Baugruppen und Systemen an Geräten, an Maschinen oder an Anlagen sowie mechatronischer Erweiterungen von Bauteilen, von Baugruppen und Systemen an Geräten, an Maschinen oder an Anlagen oder
+2. Planen, Durchführen, Inbetriebnehmen sowie Dokumentieren
+
+a) mechatronischer Installationen von Bauteilen, von Baugruppen und Systemen an Geräten, an Maschinen oder an Anlagen sowie
+
+b) mechatronischer Erweiterungen von Bauteilen, von Baugruppen und Systemen an Geräten, an Maschinen oder an Anlagen oder
 
 3. eine vernetzte mechatronische Baugruppe an einem Gerät, einer Maschine oder einer Anlage und deren System einstellen.
 
@@ -162,11 +248,67 @@ In den Teilen I und II der Meisterprüfung im Land- und Baumaschinenmechatronike
 
 (2) Das Handlungsfeld „Anforderungen von Kundinnen und Kunden eines Betriebs im Land- und Baumaschinenmechatroniker-Handwerk analysieren, Lösungen erarbeiten und anbieten“ besteht aus folgenden Qualifikationen:
 
-1. Kundenwünsche und die Rahmenbedingungen zu deren Erfüllung analysieren, dokumentieren sowie bewerten und daraus Anforderungen ableiten, hierzu zählen insbesondere: a)Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, insbesondere unter Berücksichtigung zielorientierter Gesprächsführung, der zeitlichen Anforderungen sowie wirtschaftlichen Anforderungen der Kundinnen und Kunden und rechtlicher Regelungen des Auftrags,b)Ausschreibungen oder Angebotsanfragen öffentlicher Auftraggeber oder privater Auftraggeber analysieren und bewerten,c)Überprüfen und Analysieren folgender Systeme von Geräten, von Maschinen oder von Anlagen sowie deren Zusatzsysteme: aa)mechanische Systeme,bb)pneumatische Systeme,cc)hydraulische Systeme,dd)elektrische Systeme,ee)elektronische Systeme,ff)mechatronische Systeme,gg)automatisierte Systeme,hh)vernetzte Systeme,ii)smarte Systeme sowiejj)autonome Systeme,d)Prüfverfahren zur Feststellung der Rahmenbedingungen an Fahrzeugen, an Bauteilen, an Baugruppen sowie an Systemen erläutern und bewerten, Bedienfehler sowie Störungen erkennen, dazu die Fehleranalyse erläutern und bewerten,e)Antriebskonzepte für Fahrfunktionen und Arbeitsfunktionen sowie Energiespeicherformen erläutern und überprüfen,f)Funktionen der Kommunikationstechnik sowie der Regelungstechnik vernetzter Systeme erläutern und überprüfen,g)Grundzüge der Datensicherheit, des Datenschutzes sowie der Datennutzung erläutern und überprüfen sowieh)Ergebnisse der vorstehenden Handlungsschritte dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten, Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, insbesondere unter Berücksichtigung zielorientierter Gesprächsführung, der zeitlichen Anforderungen sowie wirtschaftlichen Anforderungen der Kundinnen und Kunden und rechtlicher Regelungen des Auftrags, Ausschreibungen oder Angebotsanfragen öffentlicher Auftraggeber oder privater Auftraggeber analysieren und bewerten, Überprüfen und Analysieren folgender Systeme von Geräten, von Maschinen oder von Anlagen sowie deren Zusatzsysteme: aa)mechanische Systeme,bb)pneumatische Systeme,cc)hydraulische Systeme,dd)elektrische Systeme,ee)elektronische Systeme,ff)mechatronische Systeme,gg)automatisierte Systeme,hh)vernetzte Systeme,ii)smarte Systeme sowiejj)autonome Systeme, mechanische Systeme, pneumatische Systeme, hydraulische Systeme, elektrische Systeme, elektronische Systeme, mechatronische Systeme, automatisierte Systeme, vernetzte Systeme, smarte Systeme sowie autonome Systeme, Prüfverfahren zur Feststellung der Rahmenbedingungen an Fahrzeugen, an Bauteilen, an Baugruppen sowie an Systemen erläutern und bewerten, Bedienfehler sowie Störungen erkennen, dazu die Fehleranalyse erläutern und bewerten, Antriebskonzepte für Fahrfunktionen und Arbeitsfunktionen sowie Energiespeicherformen erläutern und überprüfen, Funktionen der Kommunikationstechnik sowie der Regelungstechnik vernetzter Systeme erläutern und überprüfen, Grundzüge der Datensicherheit, des Datenschutzes sowie der Datennutzung erläutern und überprüfen sowie Ergebnisse der vorstehenden Handlungsschritte dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten,
+1. Kundenwünsche und die Rahmenbedingungen zu deren Erfüllung analysieren, dokumentieren sowie bewerten und daraus Anforderungen ableiten, hierzu zählen insbesondere:
 
-2. Lösungsmöglichkeiten entwickeln, erläutern und begründen, auch unter Berücksichtigung der berufsbezogenen Rechtsvorschriften und technischen Normen sowie der allgemein anerkannten Regeln der Technik, hierzu zählen insbesondere: a)Möglichkeiten und Notwendigkeiten des Einsatzes von Bauteilen, von Baugruppen, von Geräten, von Maschinen, von Materialien, von Systemen, von Werkzeugen und von Personal, auch unter Berücksichtigung einzusetzender Verfahren, darstellen, erläutern und begründen,b)Sicherheitsrisiken, Gesundheitsrisiken sowie Haftungsrisiken bewerten und Konsequenzen ableiten,c)technische Zeichnungen, Schaltpläne, Stromlaufpläne sowie Hydraulikpläne, Herstellerinformationen und Produktinformationen sowie weitere relevante technische Dokumentationen anfertigen, bewerten und korrigieren,d)Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und von Rechtsvorschriften, darauf aufbauend Angebotsanfragen erstellen sowie hierauf eingehende Angebote bewerten sowiee)Vorteile und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostengesichtspunkte, der Prioritäten von Kundinnen und Kunden sowie sicherheitstechnische Gesichtspunkte und haftungsrechtlicher Gesichtspunkte erläutern und abwägen sowie daraus eine Lösung auswählen und diese Auswahl begründen und Möglichkeiten und Notwendigkeiten des Einsatzes von Bauteilen, von Baugruppen, von Geräten, von Maschinen, von Materialien, von Systemen, von Werkzeugen und von Personal, auch unter Berücksichtigung einzusetzender Verfahren, darstellen, erläutern und begründen, Sicherheitsrisiken, Gesundheitsrisiken sowie Haftungsrisiken bewerten und Konsequenzen ableiten, technische Zeichnungen, Schaltpläne, Stromlaufpläne sowie Hydraulikpläne, Herstellerinformationen und Produktinformationen sowie weitere relevante technische Dokumentationen anfertigen, bewerten und korrigieren, Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und von Rechtsvorschriften, darauf aufbauend Angebotsanfragen erstellen sowie hierauf eingehende Angebote bewerten sowie Vorteile und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostengesichtspunkte, der Prioritäten von Kundinnen und Kunden sowie sicherheitstechnische Gesichtspunkte und haftungsrechtlicher Gesichtspunkte erläutern und abwägen sowie daraus eine Lösung auswählen und diese Auswahl begründen und
+a) Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, insbesondere unter Berücksichtigung zielorientierter Gesprächsführung, der zeitlichen Anforderungen sowie wirtschaftlichen Anforderungen der Kundinnen und Kunden und rechtlicher Regelungen des Auftrags,
 
-3. Angebote kalkulieren, erstellen und erläutern sowie Leistungen vereinbaren, hierzu zählen insbesondere: a)Personalkosten, Materialkosten sowie Gerätekosten auf der Grundlage der Planungen kalkulieren,b)auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Preise kalkulieren,c)Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen,d)Angebotsunterlagen vorbereiten, Angebote erstellen sowiee)Angebotspositionen sowie Vertragsbedingungen gegenüber Kundinnen und Kunden erläutern und begründen sowie Leistungen vereinbaren. Personalkosten, Materialkosten sowie Gerätekosten auf der Grundlage der Planungen kalkulieren, auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Preise kalkulieren, Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen, Angebotsunterlagen vorbereiten, Angebote erstellen sowie Angebotspositionen sowie Vertragsbedingungen gegenüber Kundinnen und Kunden erläutern und begründen sowie Leistungen vereinbaren.
+b) Ausschreibungen oder Angebotsanfragen öffentlicher Auftraggeber oder privater Auftraggeber analysieren und bewerten,
+
+c) Überprüfen und Analysieren folgender Systeme von Geräten, von Maschinen oder von Anlagen sowie deren Zusatzsysteme:
+
+aa) mechanische Systeme,
+
+bb) pneumatische Systeme,
+
+cc) hydraulische Systeme,
+
+dd) elektrische Systeme,
+
+ee) elektronische Systeme,
+
+ff) mechatronische Systeme,
+
+gg) automatisierte Systeme,
+
+hh) vernetzte Systeme,
+
+ii) smarte Systeme sowie
+
+jj) autonome Systeme,
+
+d) Prüfverfahren zur Feststellung der Rahmenbedingungen an Fahrzeugen, an Bauteilen, an Baugruppen sowie an Systemen erläutern und bewerten, Bedienfehler sowie Störungen erkennen, dazu die Fehleranalyse erläutern und bewerten,
+
+e) Antriebskonzepte für Fahrfunktionen und Arbeitsfunktionen sowie Energiespeicherformen erläutern und überprüfen,
+
+f) Funktionen der Kommunikationstechnik sowie der Regelungstechnik vernetzter Systeme erläutern und überprüfen,
+
+g) Grundzüge der Datensicherheit, des Datenschutzes sowie der Datennutzung erläutern und überprüfen sowie
+
+h) Ergebnisse der vorstehenden Handlungsschritte dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten,
+
+2. Lösungsmöglichkeiten entwickeln, erläutern und begründen, auch unter Berücksichtigung der berufsbezogenen Rechtsvorschriften und technischen Normen sowie der allgemein anerkannten Regeln der Technik, hierzu zählen insbesondere:
+
+a) Möglichkeiten und Notwendigkeiten des Einsatzes von Bauteilen, von Baugruppen, von Geräten, von Maschinen, von Materialien, von Systemen, von Werkzeugen und von Personal, auch unter Berücksichtigung einzusetzender Verfahren, darstellen, erläutern und begründen,
+
+b) Sicherheitsrisiken, Gesundheitsrisiken sowie Haftungsrisiken bewerten und Konsequenzen ableiten,
+
+c) technische Zeichnungen, Schaltpläne, Stromlaufpläne sowie Hydraulikpläne, Herstellerinformationen und Produktinformationen sowie weitere relevante technische Dokumentationen anfertigen, bewerten und korrigieren,
+
+d) Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und von Rechtsvorschriften, darauf aufbauend Angebotsanfragen erstellen sowie hierauf eingehende Angebote bewerten sowie
+
+e) Vorteile und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostengesichtspunkte, der Prioritäten von Kundinnen und Kunden sowie sicherheitstechnische Gesichtspunkte und haftungsrechtlicher Gesichtspunkte erläutern und abwägen sowie daraus eine Lösung auswählen und diese Auswahl begründen und
+
+3. Angebote kalkulieren, erstellen und erläutern sowie Leistungen vereinbaren, hierzu zählen insbesondere:
+
+a) Personalkosten, Materialkosten sowie Gerätekosten auf der Grundlage der Planungen kalkulieren,
+
+b) auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Preise kalkulieren,
+
+c) Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen,
+
+d) Angebotsunterlagen vorbereiten, Angebote erstellen sowie
+
+e) Angebotspositionen sowie Vertragsbedingungen gegenüber Kundinnen und Kunden erläutern und begründen sowie Leistungen vereinbaren.
 
 ### § 11 — Handlungsfeld „Leistungen eines Betriebs im Land- und Baumaschinenmechatroniker-Handwerk erbringen, kontrollieren und übergeben“
 
@@ -174,11 +316,45 @@ In den Teilen I und II der Meisterprüfung im Land- und Baumaschinenmechatronike
 
 (2) Das Handlungsfeld „Leistungen eines Betriebs im Land- und Baumaschinenmechatroniker-Handwerk erbringen, kontrollieren und übergeben“ besteht aus folgenden Qualifikationen:
 
-1. die Erbringung der Leistungen vorbereiten, hierzu zählen insbesondere: a)Methoden der Arbeitsplanung und Arbeitsorganisation erläutern, auswählen und Auswahl begründen sowie unter Berücksichtigung einzusetzender Instandhaltungsverfahren, von Außeneinsätzen und Werkstattdurchläufen den Einsatz von Personal, Material, Geräten, Maschinen sowie Werkzeugen planen,b)mögliche Störungen bei der Leistungserbringung, auch in der Zusammenarbeit mit anderen an der Leistungserbringung Beteiligten, vorhersehen und Auswirkungen bewerten sowie Lösungen zu deren Vermeidung oder Behebung entwickeln,c)Handhabungshinweise, Herstellerinformationen und Produktinformationen für Bauteile, für Baugruppen, für Systeme, für Betriebsstoffe, für Hilfsstoffe sowie für Gefahrstoffe leistungsbezogen auswerten und erläutern,d)Messverfahren sowie Prüfverfahren zur Feststellung und Dokumentation der Rahmenbedingungen an Fahrzeugen, an Bauteilen, an Baugruppen und an Systemen erläutern und bewerten, dazu die Fehleranalyse erläutern und bewerten sowiee)elektrische Schaltpläne sowie hydraulische Schaltpläne und technische Zeichnungen für Systeme erstellen, bewerten, korrigieren und erweitern, Methoden der Arbeitsplanung und Arbeitsorganisation erläutern, auswählen und Auswahl begründen sowie unter Berücksichtigung einzusetzender Instandhaltungsverfahren, von Außeneinsätzen und Werkstattdurchläufen den Einsatz von Personal, Material, Geräten, Maschinen sowie Werkzeugen planen, mögliche Störungen bei der Leistungserbringung, auch in der Zusammenarbeit mit anderen an der Leistungserbringung Beteiligten, vorhersehen und Auswirkungen bewerten sowie Lösungen zu deren Vermeidung oder Behebung entwickeln, Handhabungshinweise, Herstellerinformationen und Produktinformationen für Bauteile, für Baugruppen, für Systeme, für Betriebsstoffe, für Hilfsstoffe sowie für Gefahrstoffe leistungsbezogen auswerten und erläutern, Messverfahren sowie Prüfverfahren zur Feststellung und Dokumentation der Rahmenbedingungen an Fahrzeugen, an Bauteilen, an Baugruppen und an Systemen erläutern und bewerten, dazu die Fehleranalyse erläutern und bewerten sowie elektrische Schaltpläne sowie hydraulische Schaltpläne und technische Zeichnungen für Systeme erstellen, bewerten, korrigieren und erweitern,
+1. die Erbringung der Leistungen vorbereiten, hierzu zählen insbesondere:
 
-2. die Leistungen erbringen, hierzu zählen insbesondere: a)berufsbezogene Rechtsvorschriften und technische Normen sowie die allgemein anerkannten Regeln der Technik anwenden,b)Maßnahmen zur Gefahrenvermeidung und Gefahrenbeseitigung erläutern sowie Folgen ableiten,c)Fehler und Mängel in der Erbringung der Leistungen erläutern sowie Maßnahmen zu deren Beseitigung ableiten undd)Vorgehensweise zur Erbringung von Leistungen unter Berücksichtigung von Herstellerinformationen und Produktinformationen gegenüber Kundinnen und Kunden sowie dem Werkstattpersonal erläutern und begründen sowie berufsbezogene Rechtsvorschriften und technische Normen sowie die allgemein anerkannten Regeln der Technik anwenden, Maßnahmen zur Gefahrenvermeidung und Gefahrenbeseitigung erläutern sowie Folgen ableiten, Fehler und Mängel in der Erbringung der Leistungen erläutern sowie Maßnahmen zu deren Beseitigung ableiten und Vorgehensweise zur Erbringung von Leistungen unter Berücksichtigung von Herstellerinformationen und Produktinformationen gegenüber Kundinnen und Kunden sowie dem Werkstattpersonal erläutern und begründen sowie
+a) Methoden der Arbeitsplanung und Arbeitsorganisation erläutern, auswählen und Auswahl begründen sowie unter Berücksichtigung einzusetzender Instandhaltungsverfahren, von Außeneinsätzen und Werkstattdurchläufen den Einsatz von Personal, Material, Geräten, Maschinen sowie Werkzeugen planen,
 
-3. die Leistungen kontrollieren, dokumentieren, übergeben und abrechnen, hierzu zählen insbesondere: a)Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern,b)Leistungen dokumentieren,c)Messergebnisse sowie Prüfergebnisse dokumentieren und bewerten,d)Vorgehensweise bei Übergabe der Leistungen und Information der Kundinnen und Kunden über Handhabung, Pflege und Wartung erläutern,e)Leistungen abrechnen,f)auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten,g)Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen sowieh)Serviceleistungen anlässlich der Übergabe, insbesondere Auftragserweiterungen, erläutern und bewerten. Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern, Leistungen dokumentieren, Messergebnisse sowie Prüfergebnisse dokumentieren und bewerten, Vorgehensweise bei Übergabe der Leistungen und Information der Kundinnen und Kunden über Handhabung, Pflege und Wartung erläutern, Leistungen abrechnen, auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten, Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen sowie Serviceleistungen anlässlich der Übergabe, insbesondere Auftragserweiterungen, erläutern und bewerten.
+b) mögliche Störungen bei der Leistungserbringung, auch in der Zusammenarbeit mit anderen an der Leistungserbringung Beteiligten, vorhersehen und Auswirkungen bewerten sowie Lösungen zu deren Vermeidung oder Behebung entwickeln,
+
+c) Handhabungshinweise, Herstellerinformationen und Produktinformationen für Bauteile, für Baugruppen, für Systeme, für Betriebsstoffe, für Hilfsstoffe sowie für Gefahrstoffe leistungsbezogen auswerten und erläutern,
+
+d) Messverfahren sowie Prüfverfahren zur Feststellung und Dokumentation der Rahmenbedingungen an Fahrzeugen, an Bauteilen, an Baugruppen und an Systemen erläutern und bewerten, dazu die Fehleranalyse erläutern und bewerten sowie
+
+e) elektrische Schaltpläne sowie hydraulische Schaltpläne und technische Zeichnungen für Systeme erstellen, bewerten, korrigieren und erweitern,
+
+2. die Leistungen erbringen, hierzu zählen insbesondere:
+
+a) berufsbezogene Rechtsvorschriften und technische Normen sowie die allgemein anerkannten Regeln der Technik anwenden,
+
+b) Maßnahmen zur Gefahrenvermeidung und Gefahrenbeseitigung erläutern sowie Folgen ableiten,
+
+c) Fehler und Mängel in der Erbringung der Leistungen erläutern sowie Maßnahmen zu deren Beseitigung ableiten und
+
+d) Vorgehensweise zur Erbringung von Leistungen unter Berücksichtigung von Herstellerinformationen und Produktinformationen gegenüber Kundinnen und Kunden sowie dem Werkstattpersonal erläutern und begründen sowie
+
+3. die Leistungen kontrollieren, dokumentieren, übergeben und abrechnen, hierzu zählen insbesondere:
+
+a) Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern,
+
+b) Leistungen dokumentieren,
+
+c) Messergebnisse sowie Prüfergebnisse dokumentieren und bewerten,
+
+d) Vorgehensweise bei Übergabe der Leistungen und Information der Kundinnen und Kunden über Handhabung, Pflege und Wartung erläutern,
+
+e) Leistungen abrechnen,
+
+f) auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten,
+
+g) Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen sowie
+
+h) Serviceleistungen anlässlich der Übergabe, insbesondere Auftragserweiterungen, erläutern und bewerten.
 
 ### § 12 — Handlungsfeld „Einen Betrieb im Land- und Baumaschinenmechatroniker-Handwerk führen und organisieren“
 
@@ -186,15 +362,67 @@ In den Teilen I und II der Meisterprüfung im Land- und Baumaschinenmechatronike
 
 (2) Das Handlungsfeld „Einen Betrieb im Land- und Baumaschinenmechatroniker-Handwerk führen und organisieren“ besteht aus folgenden Qualifikationen:
 
-1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen, hierzu zählen insbesondere: a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)betriebliche Kostenstrukturen überprüfen,c)betriebliche Kennzahlen ermitteln sowie vergleichen,d)Maßnahmen zur Effizienzsteigerung ableiten sowiee)Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen, betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, betriebliche Kostenstrukturen überprüfen, betriebliche Kennzahlen ermitteln sowie vergleichen, Maßnahmen zur Effizienzsteigerung ableiten sowie Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen,
+1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen, hierzu zählen insbesondere:
 
-2. Marketingmaßnahmen zur Kundengewinnung und -pflege erarbeiten, hierzu zählen insbesondere: a)Auswirkungen technologischer Entwicklungen, wirtschaftlicher Entwicklungen, rechtlicher Entwicklungen sowie gesellschaftlicher Entwicklungen und veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,b)Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung sowie zur Kundenpflege entwickeln,c)Informationen über Produkte und über das Leistungsspektrum des Betriebs erstellen sowied)Vertriebswege, auch informations- und kommunikationsgestützte, ermitteln und bewerten, Auswirkungen technologischer Entwicklungen, wirtschaftlicher Entwicklungen, rechtlicher Entwicklungen sowie gesellschaftlicher Entwicklungen und veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen, Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung sowie zur Kundenpflege entwickeln, Informationen über Produkte und über das Leistungsspektrum des Betriebs erstellen sowie Vertriebswege, auch informations- und kommunikationsgestützte, ermitteln und bewerten,
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
 
-3. betriebliches Qualitätsmanagement entwickeln, hierzu zählen insbesondere: a)Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,b)Qualitätsmanagementsysteme unterscheiden und beurteilen,c)Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen,d)Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten sowiee)Maßnahmen zur Rückverfolgbarkeit der verwendeten Produkte und Materialien, insbesondere unter Gesichtspunkten der sozialen Nachhaltigkeit, der ökologischen Nachhaltigkeit sowie der Produkthaftung, erläutern, Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen, Qualitätsmanagementsysteme unterscheiden und beurteilen, Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen, Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten sowie Maßnahmen zur Rückverfolgbarkeit der verwendeten Produkte und Materialien, insbesondere unter Gesichtspunkten der sozialen Nachhaltigkeit, der ökologischen Nachhaltigkeit sowie der Produkthaftung, erläutern,
+b) betriebliche Kostenstrukturen überprüfen,
 
-4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen, hierzu zählen insbesondere: a)Einsatz von Personal disponieren,b)Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,c)Methoden zur Anleitung von Personal erläutern,d)Qualifikationsbedarfe ermitteln,e)Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Land- und Baumaschinenmechatroniker-Handwerk, planen sowief)Personal, auch unter Nutzung von Informations- und Kommunikationstechnologien gewinnen und binden sowie Einsatz von Personal disponieren, Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren, Methoden zur Anleitung von Personal erläutern, Qualifikationsbedarfe ermitteln, Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Land- und Baumaschinenmechatroniker-Handwerk, planen sowie Personal, auch unter Nutzung von Informations- und Kommunikationstechnologien gewinnen und binden sowie
+c) betriebliche Kennzahlen ermitteln sowie vergleichen,
 
-5. Betriebsausstattung sowie Lagerausstattung sowie Abläufe planen, hierzu zählen insbesondere: a)Durchführung der rechtlich vorgeschriebenen Gefährdungsbeurteilung erläutern, dazu die Folgen aus dem Ergebnis ableiten,b)Ausstattung des Betriebs, der Werkstatt, des Lagers und der Maschinen, insbesondere unter Berücksichtigung der betrieblichen Bedarfe des Gewerbes, des Arbeitsschutzes, der Gefahrstofflagerung sowie ökologischen Gesichtspunkten, ökonomischen Gesichtspunkten, sozialen Gesichtspunkten sowie logistischen Gesichtspunkten, planen und begründen,c)Maßnahmen zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrstofflagerung, insbesondere unter Berücksichtigung ökologischer Gesichtspunkte, ökonomischer Gesichtspunkte sowie sozialer Gesichtspunkte, planen und begründen,d)Instandhaltung von Diagnosesystemen, informationstechnischen Systemen, mobilen Endgeräten, Werkzeugen, Geräten, Maschinen und Fahrzeugen planen,e)Betriebsabläufe planen und verbessern, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material, Diagnosesystemen, informationstechnischen Systemen, mobilen Endgeräten, Werkzeugen, Geräten, Maschinen und Fahrzeugen sowief)betriebliches Datenmanagement und betriebliche Datensicherheit sowie Informations- und Kommunikationssysteme planen und verbessern. Durchführung der rechtlich vorgeschriebenen Gefährdungsbeurteilung erläutern, dazu die Folgen aus dem Ergebnis ableiten, Ausstattung des Betriebs, der Werkstatt, des Lagers und der Maschinen, insbesondere unter Berücksichtigung der betrieblichen Bedarfe des Gewerbes, des Arbeitsschutzes, der Gefahrstofflagerung sowie ökologischen Gesichtspunkten, ökonomischen Gesichtspunkten, sozialen Gesichtspunkten sowie logistischen Gesichtspunkten, planen und begründen, Maßnahmen zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrstofflagerung, insbesondere unter Berücksichtigung ökologischer Gesichtspunkte, ökonomischer Gesichtspunkte sowie sozialer Gesichtspunkte, planen und begründen, Instandhaltung von Diagnosesystemen, informationstechnischen Systemen, mobilen Endgeräten, Werkzeugen, Geräten, Maschinen und Fahrzeugen planen, Betriebsabläufe planen und verbessern, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material, Diagnosesystemen, informationstechnischen Systemen, mobilen Endgeräten, Werkzeugen, Geräten, Maschinen und Fahrzeugen sowie betriebliches Datenmanagement und betriebliche Datensicherheit sowie Informations- und Kommunikationssysteme planen und verbessern.
+d) Maßnahmen zur Effizienzsteigerung ableiten sowie
+
+e) Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen,
+
+2. Marketingmaßnahmen zur Kundengewinnung und -pflege erarbeiten, hierzu zählen insbesondere:
+
+a) Auswirkungen technologischer Entwicklungen, wirtschaftlicher Entwicklungen, rechtlicher Entwicklungen sowie gesellschaftlicher Entwicklungen und veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,
+
+b) Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung sowie zur Kundenpflege entwickeln,
+
+c) Informationen über Produkte und über das Leistungsspektrum des Betriebs erstellen sowie
+
+d) Vertriebswege, auch informations- und kommunikationsgestützte, ermitteln und bewerten,
+
+3. betriebliches Qualitätsmanagement entwickeln, hierzu zählen insbesondere:
+
+a) Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,
+
+b) Qualitätsmanagementsysteme unterscheiden und beurteilen,
+
+c) Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen,
+
+d) Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten sowie
+
+e) Maßnahmen zur Rückverfolgbarkeit der verwendeten Produkte und Materialien, insbesondere unter Gesichtspunkten der sozialen Nachhaltigkeit, der ökologischen Nachhaltigkeit sowie der Produkthaftung, erläutern,
+
+4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen, hierzu zählen insbesondere:
+
+a) Einsatz von Personal disponieren,
+
+b) Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,
+
+c) Methoden zur Anleitung von Personal erläutern,
+
+d) Qualifikationsbedarfe ermitteln,
+
+e) Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Land- und Baumaschinenmechatroniker-Handwerk, planen sowie
+
+f) Personal, auch unter Nutzung von Informations- und Kommunikationstechnologien gewinnen und binden sowie
+
+5. Betriebsausstattung sowie Lagerausstattung sowie Abläufe planen, hierzu zählen insbesondere:
+
+a) Durchführung der rechtlich vorgeschriebenen Gefährdungsbeurteilung erläutern, dazu die Folgen aus dem Ergebnis ableiten,
+
+b) Ausstattung des Betriebs, der Werkstatt, des Lagers und der Maschinen, insbesondere unter Berücksichtigung der betrieblichen Bedarfe des Gewerbes, des Arbeitsschutzes, der Gefahrstofflagerung sowie ökologischen Gesichtspunkten, ökonomischen Gesichtspunkten, sozialen Gesichtspunkten sowie logistischen Gesichtspunkten, planen und begründen,
+
+c) Maßnahmen zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrstofflagerung, insbesondere unter Berücksichtigung ökologischer Gesichtspunkte, ökonomischer Gesichtspunkte sowie sozialer Gesichtspunkte, planen und begründen,
+
+d) Instandhaltung von Diagnosesystemen, informationstechnischen Systemen, mobilen Endgeräten, Werkzeugen, Geräten, Maschinen und Fahrzeugen planen,
+
+e) Betriebsabläufe planen und verbessern, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material, Diagnosesystemen, informationstechnischen Systemen, mobilen Endgeräten, Werkzeugen, Geräten, Maschinen und Fahrzeugen sowie
+
+f) betriebliches Datenmanagement und betriebliche Datensicherheit sowie Informations- und Kommunikationssysteme planen und verbessern.
 
 ### § 13 — Gewichtung, Bestehen der Prüfung in Teil II
 

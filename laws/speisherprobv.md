@@ -3,6 +3,7 @@
 **Abkürzung:** SpEisHErprobV
 **Ausfertigungsdatum:** 2008-05-13
 **Stand:** Geändert durch Art. 1 V v. 19.6.2013 I 1611
+**Hinweis:** Die V tritt mit Ausnahme des § 10 nach ihrem § 11 am 31. Juli 2013 außer Kraft; Die Geltung dieser V ist durch § 11 idF d. Art. 1 V v. 19.6.2013 I 1611 über den 31.7.2013 hinaus bis zum 31.7.2014 verlängert worden.
 
 ---
 

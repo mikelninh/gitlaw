@@ -2,7 +2,7 @@
 
 **Abkürzung:** FischwAusbStEignV
 **Ausfertigungsdatum:** 2017-11-27
-**Stand:** Ersetzt V 806-21-8-5 v. 21.12.1978 I 2072 (FischWiAusbStEignV)
+**Hinweis:** Ersetzt V 806-21-8-5 v. 21.12.1978 I 2072 (FischWiAusbStEignV)
 
 ---
 
@@ -23,6 +23,8 @@ Auf Grund des § 27 Absatz 3 Satz 2 in Verbindung mit Absatz 1 und 2 des Berufsb
 3. fischwirtschaftliche Untersuchungsanstalt oder
 
 4. Einrichtung der öffentlichen Hand.
+
+Die Wirtschaftsergebnisse der Ausbildungsstätte müssen buchführungsgemäß erfasst sein.
 
 (3) Die Gebäude, baulichen Anlagen, Maschinen, Anlagen und Geräte der Ausbildungsstätte müssen den im Hinblick auf die Ausbildungsziele zu stellenden Anforderungen entsprechen, in ordnungsgemäßem Zustand sein und dem Stand der Technik entsprechen. Es muss gewährleistet sein, dass die erforderlichen Betriebsmittel, insbesondere die Geräte, Maschinen und technischen Einrichtungen, für die Ausbildung zur Verfügung stehen und in ordnungsgemäßem Zustand sind. Die Ausbildungsstätte muss über geeignete Sozialräume und Sanitärräume verfügen.
 

@@ -2,7 +2,8 @@
 
 **Abkürzung:** BVG§31Abs5DV
 **Ausfertigungsdatum:** 1961-04-17
-**Stand:** Neugefasst durch Bek. v. 20.4.1970 I 410;
+**Stand:** geändert durch Art. 16 G v. 13.12.2007 I 2904
+**Hinweis:** Neugefasst durch Bek. v. 20.4.1970 I 410;
 
 ---
 
@@ -24,6 +25,20 @@ Schwerstbeschädigtenzulage erhalten Beschädigte, deren Schädigungsfolgen alle
 
 ### § 3
 
+(1) Die nach § 2 ermittelte Punktzahl ist,
+
+| 1. | wenn Schädigungsfolgen an beiden Beinen zusammentreffen, | um 10 Punkte, |
+| --- | --- | --- |
+|  | wenn jedoch beide Füße fehlen oder gebrauchsunfähig sind, | um 20 Punkte, |
+| 2. | wenn Schädigungsfolgen an beiden Armen zusammentreffen, | um 20 Punkte, |
+|  | wenn jedoch beide Hände fehlen oder gebrauchsunfähig sind, | um 40 Punkte, |
+| 3. | wenn eine Hand und ein ganzer Fuß fehlen oder gebrauchsunfähig sind, | um 20 Punkte, |
+| 4. | wenn Schädigungsfolgen an zwei oder mehreren inneren Organsystemen zusammentreffen, | um 20 Punkte, |
+| 5. | wenn Blindheit mit weiteren Schädigungsfolgen zusammentrifft, | um 30 Punkte, |
+| 6. | wenn Blindheit mit Ausfall oder nahezu völligem Ausfall eines oder mehrerer weiterer Sinnesorgane zusammentrifft, | um 30 Punkte |
+
+zu erhöhen. Das gilt, mit Ausnahme der Nummer 6, nur, wenn die zusammentreffenden Schädigungsfolgen nach § 2 zu berücksichtigen sind.
+
 (2) Innere Organsysteme im Sinne des Absatzes 1 sind Atmung, Herz-Kreislauf, Verdauung, Harnapparat, Geschlechtsapparat, Blut einschließlich blutbildendem Gewebe und Immunsystem, die innere Sekretion sowie das Gehirn in seiner gesamten Funktion (ohne Aufteilung in Funktionsbereiche).
 
 ### § 4
@@ -31,6 +46,30 @@ Schwerstbeschädigtenzulage erhalten Beschädigte, deren Schädigungsfolgen alle
 Ist für die Zuerkennung der Schwerstbeschädigtenzulage der Anspruch auf Pflegezulage von Bedeutung, bleibt eine Höherstufung der Pflegezulage außer Betracht, wenn sie wegen besonderer wirtschaftlicher Mehraufwendungen und Zusammentreffens mit einer nicht schädigungsbedingten Gesundheitsstörung vorgenommen worden ist.
 
 ### § 5
+
+(1) Schwerstbeschädigtenzulage wird
+
+| bei mindestens 130 Punkten | nach Stufe I, |
+| --- | --- |
+| bei mindestens 160 Punkten | nach Stufe II, |
+| bei mindestens 190 Punkten | nach Stufe III, |
+| bei mindestens 220 Punkten | nach Stufe IV, |
+| bei mindestens 250 Punkten | nach Stufe V, |
+| bei mindestens 280 Punkten | nach Stufe VI |
+
+erbracht.
+
+(2) Schwerstbeschädigtenzulage auf Grund des Anspruchs auf eine Pflegezulage wird
+
+| bei Pflegezulage nach Stufe III |  |
+| --- | --- |
+|  | mindestens nach Stufe I, |
+| bei Pflegezulage nach Stufe IV |  |
+|  | mindestens nach Stufe II, |
+| bei Pflegezulage nach Stufe V |  |
+|  | mindestens nach Stufe III, |
+
+erbracht.
 
 ### § 6
 

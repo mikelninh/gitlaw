@@ -2,7 +2,8 @@
 
 **Abkürzung:** BUZAV
 **Ausfertigungsdatum:** 1990-10-29
-**Stand:** Neufassung durch Bek. v. 7.12.1994 I 3738;
+**Stand:** geändert durch Art. 1 V v. 26.9.1995 I 1194
+**Hinweis:** Neufassung durch Bek. v. 7.12.1994 I 3738;
 
 ---
 
@@ -26,14 +27,15 @@ Im Sinne dieser Verordnung sind
 
 4. den Bericht über die Prüfung der Eröffnungsbilanz
 
+einzureichen. Geldinstitute haben ferner den zum Stichtag 1. Juli 1990 ausgefüllten Vordruck 10410/07.90 der Deutschen Bundesbank (Berechnung der Kennziffern der Grundsätze gemäß §§ 10 und 11 des Gesetzes über das Kreditwesen - Grundsatz I -) (Anlage) einzureichen.
+
 (2) Haben Außenhandelsbetriebe oder Geldinstitute nach §§ 21, 22 des D-Markbilanzgesetzes eine Konzerneröffnungsbilanz und einen Konzernanhang aufzustellen, so sind diese Unterlagen sowie der Bericht über die Prüfung der Konzerneröffnungsbilanz und des Konzernanhangs bis zum 15. März 1991 dem Bundesaufsichtsamt und der Deutschen Bundesbank einzureichen.
 
 ### § 3 — Bestätigung der Umstellungsrechnung
 
 Das Bundesaufsichtsamt prüft anhand der in § 2 genannten Unterlagen, ob die Vermögenswerte und Verbindlichkeiten in Mark der Deutschen Demokratischen Republik nach dem D-Markbilanzgesetz umgestellt worden sind und bestätigt die Umstellungsrechnung. Es ist nicht an den Bestätigungsvermerk des Prüfers gebunden.
 
-### § 4 — Zuteilung von Ausgleichsforderungen der
-Geldinstitute und Außenhandelsbetriebe
+### § 4 — Zuteilung von Ausgleichsforderungen der Geldinstitute und Außenhandelsbetriebe
 
 (1) Das Bundesaufsichtsamt teilt Geldinstituten Forderungen gegen den Ausgleichsfonds Währungsumstellung als Ausgleichsforderungen so zu, daß die Vermögenswerte ausreichen, um die aus der Einführung der Währung der Deutschen Mark und der Währungsumstellung in der Deutschen Demokratischen Republik hervorgehenden Verbindlichkeiten einschließlich der Rückstellungen zu decken und ferner ein Eigenkapital in der Höhe auszuweisen, daß es mindestens 4 vom Hundert der Bilanzsumme und die Auslastung des nach § 10 des Gesetzes über das Kreditwesen vom Bundesaufsichtsamt erlassenen Grundsatzes I in der Fassung der Bekanntmachung vom 19. Dezember 1985 (BAnz. S. 15302) höchstens das 13fache beträgt.
 
@@ -43,8 +45,7 @@ Geldinstitute und Außenhandelsbetriebe
 
 (4) Die Ausgleichsforderungen werden auf volle einhundert Deutsche Mark abgerundet zugeteilt.
 
-### § 5 — Zuteilung von Forderungen des Ausgleichsfonds
-Währungsumstellung
+### § 5 — Zuteilung von Forderungen des Ausgleichsfonds Währungsumstellung
 
 (1) Das Bundesaufsichtsamt teilt dem Ausgleichsfonds Währungsumstellung Forderungen gegen Geldinstitute zu, soweit deren Vermögenswerte die aus der Einführung der Währung der Deutschen Mark und der Währungsumstellung in der Deutschen Demokratischen Republik hervorgehenden Verbindlichkeiten einschließlich der Rückstellungen sowie das Eigenkapital gemäß § 4 Abs. 1 überschreiten.
 
@@ -78,8 +79,7 @@ Währungsumstellung
 
 (2) Das Bundesaufsichtsamt kann dem Ausgleichsfonds Währungsumstellung vorab vorläufig Forderungen gegen Geldinstitute gemäß § 5 Abs. 1 und gegen Außenhandelsbetriebe gemäß § 5 Abs. 2 nach Vorliegen von deren in § 2 genannten Unterlagen bis zur Höhe von 80 vom Hundert der sich aus den geprüften und festgestellten DM-Eröffnungsbilanzen zum 1. Juli 1990 ergebenden Ausgleichsverbindlichkeiten, auf Antrag der Gesellschafter der Außenhandelsbetriebe auch bis zur Höhe von 100 vom Hundert zuteilen. Absatz 1 Satz 2 und § 7 Abs. 4 sind entsprechend anzuwenden.
 
-### § 8 — Abtretung, Verpfändung und Umwandlung von
-Ausgleichsforderungen in Inhaberschuldverschreibungen
+### § 8 — Abtretung, Verpfändung und Umwandlung von Ausgleichsforderungen in Inhaberschuldverschreibungen
 
 (1) Zugeteilte Ausgleichsforderungen nach § 4 Abs. 1 und 2 können abgetreten, beliehen und verpfändet werden.
 
@@ -87,8 +87,7 @@ Ausgleichsforderungen in Inhaberschuldverschreibungen
 
 (3) Sind vorläufig zugeteilte Ausgleichsforderungen in Inhaberschuldverschreibungen umgewandelt worden und ergibt sich auf Grund der Berichtigung von Wertansätzen und einer Änderung der Eröffnungsbilanz, daß sie zu hoch bemessen waren, so sind dem Ausgleichsfonds Währungsumstellung nicht umgewandelte Ausgleichsforderungen oder Inhaberschuldverschreibungen in entsprechendem Umfang zu übertragen. Soweit eine Übertragung nicht möglich ist, ist der Betrag, um den die Ausgleichsforderungen zu hoch bemessen waren, in Geld zu erstatten.
 
-### § 9 — Prüfungen und Eingriffsbefugnisse des
-Bundesaufsichtsamtes
+### § 9 — Prüfungen und Eingriffsbefugnisse des Bundesaufsichtsamtes
 
 (1) Das Bundesaufsichtsamt kann Auskünfte über alle mit der Währungsumstellung und der Zuteilung von Ausgleichsforderungen zusammenhängenden Geschäftsangelegenheiten sowie die Vorlegung der Bücher und Schriften, auch soweit sie Vorgänge vor dem 1. Juli 1990 betreffen, und die Vorlage eines Sachverständigengutachtens für die Bewertung bestimmter Vermögensgegenstände und Schulden verlangen. Es kann insbesondere prüfen, ob Ansprüche gegen frühere Anteilseigner vollständig erfaßt sind. Es kann sich bei der Durchführung seiner Aufgaben anderer Personen und Einrichtungen bedienen.
 
@@ -100,4 +99,6 @@ Bundesaufsichtsamtes
 
 (Inkrafttreten)
 
-### Anlage — (zu § 2 Abs. 1)
+### Anlage — (zu § 2 Abs. 1) Berechnung der Kennziffern der Grundsätze gemäß §§ 10 und 11 des Gesetzes über das Kreditwesen - Bekanntmachung Nr. 1/69 des Bundesaufsichtsamtes für das Kreditwesen, zuletzt geändert mit Bekanntmachung vom 23. September 1988 -
+
+(Inhalt: Nicht darstellbarer Vordruck, Fundstelle: BGBl. I 1994, 3742)

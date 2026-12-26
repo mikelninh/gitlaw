@@ -2,7 +2,7 @@
 
 **Abkürzung:** TrEinV 2023
 **Ausfertigungsdatum:** 2023-03-16
-**Stand:** Ersetzt V 7613-3-4 v. 19.12.2017 I 3984 (TrEinV)
+**Hinweis:** Ersetzt V 7613-3-4 v. 19.12.2017 I 3984 (TrEinV)
 
 ---
 
@@ -14,17 +14,17 @@ Auf Grund des § 23 Absatz 7 des Geldwäschegesetzes, der zuletzt durch Artikel 
 
 (1) Die Einsichtnahme in das Transparenzregister ist
 
-1.
+1. in den Fällen des § 23 Absatz 1 des Geldwäschegesetzes ausschließlich über die Internetseite des Transparenzregisters www.transparenzregister.de möglich und
 
-2.
+2. in den Fällen des § 23 Absatz 3 des Geldwäschegesetzes ausschließlich über die von der registerführenden Stelle vorgegebenen Schnittstellen möglich.
 
 (2) Die registerführende Stelle hat zu gewährleisten, dass die im Transparenzregister zugänglichen Daten so dargestellt werden, dass deutlich wird, dass es sich um einen Datenabruf aus dem Originalbestand des Transparenzregisters selbst oder aus den Registern, die über das Transparenzregister zugänglich sind, handelt.
 
 (3) Die registerführende Stelle hat zu gewährleisten, dass die im Transparenzregister zugänglichen Daten nach § 22 Absatz 1 des Geldwäschegesetzes sowie Bestätigungen nach § 18 Absatz 4 des Geldwäschegesetzes vom Nutzer ausgedruckt oder als elektronische Datei bezogen werden können. Sie hat weiterhin zu gewährleisten, dass derartige Vervielfältigungen
 
-1.
+1. mit einem Vermerk versehen sind, der die Herkunft aus dem Transparenzregister erkennen lässt, und
 
-2.
+2. mit dem Tag der Erstellung gekennzeichnet sind.
 
 (4) Bei einer nach § 23 Absatz 2 des Geldwäschegesetzes beschränkten Einsichtnahme hat die registerführende Stelle auf einem Auszug des Transparenzregisters für eine Vereinigung nach § 20 Absatz 1 des Geldwäschegesetzes oder eine Rechtsgestaltung nach § 21 des Geldwäschegesetzes darauf hinzuweisen, dass Angaben zum wirtschaftlich Berechtigten aufgrund einer Beschränkung ganz oder teilweise nicht eingesehen werden dürfen.
 
@@ -38,23 +38,23 @@ Auf Grund des § 23 Absatz 7 des Geldwäschegesetzes, der zuletzt durch Artikel 
 
 (4) Wenn das Nutzerkonto freigeschaltet ist, hat der Nutzer oder eine Person im Auftrag des Nutzers der registerführenden Stelle mindestens die folgenden Registrierungsdaten zu übermitteln:
 
-1.
+1. für den Fall, dass der Nutzer eine natürliche Person ist,
 
-a)
+a) den Vor- und Nachnamen,
 
-b)
+b) die E-Mail-Adresse und die Telefonnummer sowie
 
-c)
+c) die Anschrift und, falls abweichend, die Rechnungsanschrift sowie
 
-2.
+2. für den Fall, dass der Nutzer keine natürliche Person ist,
 
-a)
+a) die Firma oder den Namen der nicht natürlichen Person,
 
-b)
+b) die Anschrift des Sitzes der nicht natürlichen Person und, falls abweichend, die Rechnungsanschrift,
 
-c)
+c) den Vor- und Nachnamen der mit der Registrierung beauftragten natürlichen Person sowie
 
-d)
+d) die E-Mail-Adresse und die Telefonnummer der mit der Registrierung beauftragten natürlichen Person.
 
 (5) Für die Übermittlung der Registrierungsdaten stellt die registerführende Stelle auf der Internetseite des Transparenzregisters elektronische Formulare zur Verfügung. Diese Formulare sind bei der Übermittlung zu verwenden.
 
@@ -68,23 +68,23 @@ d)
 
 (2) Als Identitätsnachweis geeignet gelten
 
-1.
+1. bei natürlichen Personen
 
-a)
+a) eine Kopie eines gültigen amtlichen Ausweises, der ein Lichtbild des Inhabers enthält und mit dem die Pass- und Ausweispflicht im Inland erfüllt wird, insbesondere
 
-aa)
+aa) eine Kopie eines inländischen Passes, Personalausweises oder Pass- oder Ausweisersatzes oder
 
-bb)
+bb) eine Kopie eines nach ausländerrechtlichen Bestimmungen anerkannten oder zugelassenen Passes, Personalausweises oder Pass- oder Ausweisersatzes,
 
-b)
+b) eine Kopie der Dokumente nach § 1 Absatz 1 der Zahlungskonto-Identitätsprüfungsverordnung und
 
-c)
+c) einer der in § 12 Absatz 1 Satz 1 Nummer 2 bis 4 des Geldwäschegesetzes vorgesehenen Nachweise sowie
 
-2.
+2. bei nicht natürlichen Personen
 
-a)
+a) eine Kopie eines der in § 12 Absatz 2 Nummer 1 und 2 des Geldwäschegesetzes genannten Nachweise und
 
-b)
+b) die gültige Kennung für Rechtsträger.
 
 (3) In den Fällen des Absatzes 2 Nummer 1 Buchstabe a und b übersendet die registerführende Stelle dem Nutzer eine Verifizierungsnummer an die im Nachweisdokument angegebene Anschrift und, wenn kein Personalausweis vorhanden ist, auch an die nach § 2 Absatz 4 Nummer 1 Buchstabe c angegebene Anschrift. Die Verifizierungsnummer berechtigt nur den Antragsteller. Sie darf nicht an Dritte weitergegeben werden.
 
@@ -110,11 +110,13 @@ Stellt eine Behörde, ein Gericht oder eine Stelle nach § 2 Absatz 4 des Geldw�
 
 ### § 7 — Berechtigung zur Einsichtnahme bei Antragstellung durch Verpflichtete
 
-(1) Stellt ein Verpflichteter nach § 23 Absatz 1 Satz 1 Nummer 2 des Geldwäschegesetzes einen Antrag auf Einsichtnahme in das Transparenzregister, so hat er darzulegen, Die Pflichten nach Satz 1 gelten nicht bei einem automatisierten Abruf nach § 23 Absatz 3 Satz 1 des Geldwäschegesetzes.
+(1) Stellt ein Verpflichteter nach § 23 Absatz 1 Satz 1 Nummer 2 des Geldwäschegesetzes einen Antrag auf Einsichtnahme in das Transparenzregister, so hat er darzulegen,
 
-1.
+1. dass er Verpflichteter nach § 2 des Geldwäschegesetzes ist und
 
-2.
+2. dass die Einsichtnahme zur Erfüllung seiner Sorgfaltspflichten in einem der in § 10 Absatz 3 und Absatz 3a des Geldwäschegesetzes genannten Fälle erfolgen soll.
+
+Die Pflichten nach Satz 1 gelten nicht bei einem automatisierten Abruf nach § 23 Absatz 3 Satz 1 des Geldwäschegesetzes.
 
 (2) Stellt ein Verpflichteter wiederholt einen Antrag auf Einsichtnahme in das Transparenzregister, so genügt die Darlegung der Berechtigung zur Einsichtnahme nach Absatz 1 Nummer 1 bei der ersten Einsichtnahme.
 
@@ -132,9 +134,9 @@ Stellt eine Behörde, ein Gericht oder eine Stelle nach § 2 Absatz 4 des Geldw�
 
 (2) Nimmt ein Nutzer Einsicht in das Transparenzregister, so protokolliert die registerführende Stelle folgende Daten:
 
-1.
+1. die Nutzerkennung sowie
 
-2.
+2. den Abruf der im oder über das Transparenzregister zugänglichen Informationen zu einer Vereinigung nach § 20 Absatz 1 des Geldwäschegesetzes oder zu einer Rechtsgestaltung nach § 21 Absatz 1 und 2 des Geldwäschegesetzes mit Datum und Uhrzeit.
 
 (3) Die protokollierten Daten sind zwei Jahre nach dem Abruf der Informationen unverzüglich von der registerführenden Stelle zu löschen. Andere gesetzliche Bestimmungen über Aufzeichnungs- und Aufbewahrungspflichten bleiben unberührt.
 
@@ -142,9 +144,9 @@ Stellt eine Behörde, ein Gericht oder eine Stelle nach § 2 Absatz 4 des Geldw�
 
 (1) Die registerführende Stelle darf für die Abrechnung von Gebühren, soweit es dafür erforderlich ist, folgende Daten verarbeiten:
 
-1.
+1. die übermittelten Registrierungsdaten und
 
-2.
+2. den Abruf der im oder über das Transparenzregister zugänglichen Informationen zu einer Vereinigung nach § 20 Absatz 1 des Geldwäschegesetzes oder zu einer Rechtsgestaltung nach § 21 Absatz 1 und 2 des Geldwäschegesetzes mit Datum und Uhrzeit.
 
 (2) Die Daten sind zwei Jahre nach dem Abschluss des Abrechnungsvorgangs von der registerführenden Stelle zu löschen. Andere gesetzliche Bestimmungen über Aufzeichnungs- und Aufbewahrungspflichten bleiben unberührt.
 
@@ -154,13 +156,13 @@ Stellt eine Behörde, ein Gericht oder eine Stelle nach § 2 Absatz 4 des Geldw�
 
 (2) Bei der Antragstellung sind folgende Daten erforderlich:
 
-1.
+1. der Vor- und Nachname des wirtschaftlich Berechtigten,
 
-2.
+2. die Bezeichnung derjenigen Vereinigung nach § 20 des Geldwäschegesetzes oder der Rechtsgestaltung nach § 21 des Geldwäschegesetzes, für die die Beschränkung der Einsichtnahme beantragt wird,
 
-3.
+3. die Darlegung der überwiegenden schutzwürdigen Interessen nach § 23 Absatz 2 des Geldwäschegesetzes und
 
-4.
+4. die Anschrift, Telefonnummer und E-Mail-Adresse des wirtschaftlich Berechtigten oder, sofern der wirtschaftlich Berechtigte einen Bevollmächtigten mit Empfangsvollmacht beauftragt, dessen Vor- und Nachname sowie dessen Anschrift, Telefonnummer und E-Mail-Adresse.
 
 (3) Macht der wirtschaftlich Berechtigte Minderjährigkeit als schutzwürdiges Interesse nach § 23 Absatz 2 Satz 2 Nummer 2 des Geldwäschegesetzes geltend, so muss er eine Kopie der Geburtsurkunde oder eines gültigen amtlichen Ausweises nach § 3 Absatz 2 Nummer 1 Buchstabe a, der das Geburtsdatum erkennen lässt, einreichen.
 

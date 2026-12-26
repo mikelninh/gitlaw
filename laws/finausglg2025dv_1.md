@@ -13,6 +13,24 @@ Auf Grund der §§ 14 und 17 des Finanzausgleichsgesetzes, von denen § 14 zulet
 
 (1) Zum vorläufigen Vollzug der Umsatzsteuerverteilung und des Finanzkraftausgleichs im Ausgleichsjahr 2025 wird der Zahlungsverkehr nach § 14 Absatz 1 des Finanzausgleichsgesetzes in der Weise durchgeführt, dass die Ablieferung des in § 1 Absatz 1 des Finanzausgleichsgesetzes festgelegten Bundesanteils an der durch die Landesfinanzbehörden verwalteten Umsatzsteuer auf die folgenden Prozentsätze festgelegt wird:
 
+| Baden-Württemberg | 55,8 % |
+| --- | --- |
+| Bayern | 80,0 % |
+| Berlin | 25,2 % |
+| Brandenburg | – |
+| Bremen | 23,8 % |
+| Hamburg | 86,8 % |
+| Hessen | 76,7 % |
+| Mecklenburg-Vorpommern | – |
+| Niedersachsen | 8,2 % |
+| Nordrhein-Westfalen | 60,7 % |
+| Rheinland-Pfalz | 22,9 % |
+| Saarland | 71,8 % |
+| Sachsen | – |
+| Sachsen-Anhalt | – |
+| Schleswig-Holstein | 43,5 % |
+| Thüringen | – . |
+
 (2) Die zuständigen Landeskassen überweisen die vorläufigen Einnahmen des Bundes nach Absatz 1 telegrafisch an die zuständigen Bundeskassen spätestens einen Arbeitstag nach dem Zugang der Steuerzahlungen. Soweit aus zwingenden Gründen eine solche Ablieferung nach dem tatsächlichen Aufkommen nicht möglich ist, sind die Bundesanteile täglich nach Schätzwerten abzuliefern, wobei auch die in Verwahrung gebuchten Steuereinnahmen zu berücksichtigen sind; der Ausgleich mit dem tatsächlichen Aufkommen ist unverzüglich durchzuführen.
 
 (3) Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen leisten im Zahlungsverkehr nach den Absätzen 1 und 2 keine Zahlungen auf den Bundesanteil nach § 1 Absatz 1 des Finanzausgleichsgesetzes an der durch die Landesfinanzbehörden verwalteten Umsatzsteuer. Auf den durch diesen Bundesanteil nicht gedeckten Teil ihrer Ansprüche aus der vorläufigen Umsatzsteuerverteilung und dem Finanzkraftausgleich überweist das Bundesministerium der Finanzen an monatlichen Vorauszahlungen an Brandenburg 41 941 000 Euro, an Mecklenburg-Vorpommern 142 147 000 Euro, an Sachsen 98 895 000 Euro, an Sachsen-Anhalt 133 880 000 Euro und an Thüringen 160 453 000 Euro. Die Zahlungen werden am 15. eines jeden Monats fällig.

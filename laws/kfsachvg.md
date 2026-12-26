@@ -3,6 +3,7 @@
 **Abkürzung:** KfSachvG
 **Ausfertigungsdatum:** 1971-12-22
 **Stand:** Zuletzt geändert durch Art. 6 G v. 12.7.2021 I 3091
+**Hinweis:** Änderung durch Art. 2 G v. 20.11.2026 I Nr. 356 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 
 ---
 
@@ -22,6 +23,8 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 3. für die Erteilung von Betriebserlaubnissen für Fahrzeugteile, die nicht zu einem genehmigten Typ gehören.
 
+Die Anerkennung als Prüfer mit Teilbefugnissen berechtigt nur, Untersuchungen im Rahmen der amtlich vorgeschriebenen technischen Überwachung der Kraftfahrzeuge und ihrer Anhänger durchzuführen.
+
 ### § 2 — Voraussetzung für die Anerkennung
 
 (1) Die Anerkennung wird erteilt, wenn der Bewerber
@@ -40,6 +43,8 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 7. fachlich geeignet ist; die fachliche Eignung ist in einer Prüfung (§ 4) nachzuweisen.
 
+Die Fahrerlaubnis der Klasse D ist nicht erforderlich, es sei denn, der Sachverständige oder Prüfer nimmt Fahrerlaubnisprüfungen für die Klasse D ab; in diesem Fall genügt, daß er mindestens einmal die Fahrerlaubnis der Klasse D oder die Fahrerlaubnis zur Fahrgastbeförderung für Kraftomnibusse nach der Straßenverkehrs-Zulassungs-Ordnung erworben hat; im übrigen berechtigt die Fahrerlaubnis der Klasse C den Sachverständigen oder Prüfer im Geltungsbereich dieses Gesetzes auch zum Führen von Kraftomnibussen ohne Fahrgäste bei Fahrten zur Überprüfung des Fahrzeugs sowie bei Übungs- und Prüfungsfahrten im Rahmen von § 4.
+
 (2) Außerdem muß ein Bewerber um die Anerkennung als
 
 1. Sachverständiger ein Studium des Maschinenbaufachs, des Kraftfahrzeugbaufachs oder der Elektrotechnik an einer deutschen Universität oder Technischen Hochschule,
@@ -49,6 +54,8 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 3. Prüfer ein Studium des Maschinenbaufachs, des Kraftfahrzeugbaufachs oder der Elektrotechnik an einer öffentlichen oder staatlich anerkannten deutschen Fachhochschule oder Ingenieurschule,
 
 4. Prüfer mit Teilbefugnissen eine Ausbildung als Kraftfahrzeugmechaniker- oder Kraftfahrzeugelektrikermeister oder eine Ausbildung als Kraftfahrzeugtechniker an einer staatlich anerkannten Fachschule
+
+erfolgreich abgeschlossen haben. Über die Anerkennung der Gleichwertigkeit von ausländischen Zeugnissen entscheiden die zuständigen Behörden der Länder. Die §§ 9 bis 17 des Berufsqualifikationsfeststellungsgesetzes sind entsprechend anzuwenden.
 
 ### § 3 — Antragsverfahren
 
@@ -154,6 +161,8 @@ Wird nach Erlöschen (§ 7 Abs. 2 und 3), Rücknahme oder Widerruf (§ 8) innerh
 
 2. durchzuführender Befähigungsprüfungen (§ 2 Abs. 2 Satz 1 Nr. 5 des Straßenverkehrsgesetzes)
 
+Qualitätssicherungssysteme zu unterhalten und dies der Aufsichtsbehörde (§ 13) nachzuweisen. Das Bundesministerium für Verkehr und digitale Infrastruktur wird ermächtigt, Rechtsverordnungen und allgemeine Verwaltungsvorschriften mit Zustimmung des Bundesrates über den Inhalt der Maßnahmen zur Qualitätssicherung einschließlich der hierfür erforderlichen Verarbeitung personenbezogener Daten zu erlassen. Für die Aufgaben nach Satz 1 Nr. 1 ist das Kraftfahrt-Bundesamt (§ 2 Abs. 1 Nr. 1 Buchstabe e des Gesetzes über die Errichtung eines Kraftfahrt-Bundesamtes), für die Aufgaben nach Satz 1 Nr. 2 ist die Bundesanstalt für Straßenwesen (§ 6 Absatz 1 Satz 1 Nummer 1 Buchstabe d in Verbindung mit Absatz 3 Nummer 3 und 6 des Straßenverkehrsgesetzes) zuständig.
+
 (2) Die Technische Prüfstelle hat die laufende Weiterbildung der Sachverständigen und Prüfer sowie einen ständigen Erfahrungsaustausch unter ihnen sicherzustellen. Sie hat die Erfahrungen im kraftfahrtechnischen Prüf- und Überwachungswesen zu sammeln, auszuwerten und der Aufsichtsbehörde sowie dem Kraftfahrt-Bundesamt mitzuteilen.
 
 (3) Fachliche Weisungen an die Sachverständigen und Prüfer der Technischen Prüfstelle dürfen nur der Leiter oder sein Stellvertreter geben.
@@ -248,6 +257,8 @@ Zur Durchführung dieses Gesetzes und der auf ihm beruhenden Rechtsverordnungen 
 
 2. amtliche Anerkennung von Überwachungsorganisationen zur Durchführung von Untersuchungen einschließlich Ein- und Anbauabnahmen an Fahrzeugen nach der Straßenverkehrs-Zulassungs-Ordnung
 
+zuständigen Behörden dürfen ein Register (örtliches Kraftfahrsachverständigenregister) führen, in welchem die nach Absatz 2 aufgeführten Personen erfaßt sind. Das gleiche gilt für die nach Landesrecht für die Aufsicht über die Technischen Prüfstellen und Überwachungsorganisationen sowie die nach § 16 zuständigen Behörden.
+
 (2) In dem Register werden
 
 1. die den Technischen Prüfstellen für den Kraftfahrzeugverkehr angehörenden amtlich anerkannten Sachverständigen und Prüfer für den Kraftfahrzeugverkehr, die Leiter der Technischen Prüfstellen und deren Stellvertreter sowie die Leiter und Stellvertreter der unmittelbar nachgeordneten Dienststellen,
@@ -255,6 +266,8 @@ Zur Durchführung dieses Gesetzes und der auf ihm beruhenden Rechtsverordnungen 
 2. die von amtlich anerkannten Überwachungsorganisationen mit der Durchführung von Fahrzeuguntersuchungen sowie von Ein- und Anbauabnahmen an Fahrzeugen betrauten Personen (Prüfingenieure) sowie die technischen Leiter der Organisationen und deren Vertreter und
 
 3. Personen, die von den Technischen Prüfstellen für den Kraftfahrzeugverkehr oder den amtlich anerkannten Überwachungsorganisationen zwecks Feststellung ihrer Eignung zu einer Prüfung angemeldet worden sind und diese Prüfung nicht bestanden haben,
+
+erfaßt.
 
 (3) Folgende Daten dürfen zu jeder eingetragenen Person gespeichert werden:
 
@@ -288,6 +301,8 @@ Zur Durchführung dieses Gesetzes und der auf ihm beruhenden Rechtsverordnungen 
 
 4. bei den zur Prüfung angemeldeten Personen (§ 22 Abs. 2 Nr. 3), die Anzahl der nicht bestandenen Prüfungen, wenn keine Anerkennung oder Zustimmung zur Betrauung erfolgt, weil die Prüfung nicht bestanden worden ist,
 
+erfaßt. Unberührt bleiben die Eintragungen nach § 28 Abs. 3 des Straßenverkehrsgesetzes.
+
 ### § 24 — Zweck der Registrierung
 
 Die Registrierung wird vorgenommen:
@@ -317,6 +332,8 @@ Die in den Registern nach den §§ 22 und 23 zu erfassenden Personen haben die f
 2. in die für die Verfolgung von Ordnungswidrigkeiten sowie die Vollstreckung von Bußgeldbescheiden und ihren Nebenfolgen nach diesem Gesetz oder
 
 3. die für Verwaltungsmaßnahmen auf Grund dieses Gesetzes oder des Straßenverkehrsgesetzes oder nach den auf Grund dieser Gesetze erlassenen Rechtsvorschriften
+
+zuständig sind, übermittelt werden, soweit dies zur Erfüllung der diesen Stellen obliegenden Aufgaben zu den in § 24 genannten Zwecken jeweils erforderlich ist.
 
 (2) Für die Verarbeitung der Daten durch den Empfänger gilt § 43 des Straßenverkehrsgesetzes.
 
@@ -348,6 +365,8 @@ Die nach den §§ 22 und 23 gespeicherten Daten sind
 
 5. sonst nach der amtlichen Mitteilung über den Tod der betroffenen Person
 
+zu löschen. Die Daten über die nicht bestandenen Prüfungen (§ 22 Abs. 3 Nr. 5) werden nach Anerkennung oder Zustimmung zur Betrauung der betroffenen Person gelöscht. Für die Löschung der nach § 28 übermittelten Daten gilt § 29 des Straßenverkehrsgesetzes entsprechend.
+
 ### § 31 — Register über die Sachverständigen der Bundeswehr
 
 (1) Die durch das Bundesministerium der Verteidigung bestimmte Dienststelle führt ein Register über die von der Bundeswehr anerkannten Sachverständigen oder Prüfer für den Kraftfahrzeugverkehr. Im Zentralen Fahrerlaubnisregister dürfen Daten über Sachverständige und Prüfer nach Maßgabe des § 23 gespeichert werden.
@@ -374,6 +393,14 @@ Die nach den §§ 22 und 23 gespeicherten Daten sind
 
 (2)
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel XI Sachgebiet B Abschnitt III
+### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel XI Sachgebiet B Abschnitt III (BGBl. II 1990, 889, 1103) - Maßgaben für das beigetretene Gebiet (Art. 3 EinigVtr) -
 
-7. Kraftfahrsachverständigengesetz vom 22. Dezember 1971 (BGBl. I S. 2086), zuletzt geändert durch Gesetz vom 8. Juni 1989 (BGBl. I S. 1026), mit folgender Maßgabe: Die bis 31. März 1991 nach dem bisherigen Recht der Deutschen Demokratischen Republik erfolgten oder noch vorzunehmenden amtlichen Anerkennungen als Sachverständiger behalten ihre Gültigkeit und gelten als vorschriftsmäßige Anerkennungen im Sinne des Kraftfahrsachverständigengesetzes.
+Abschnitt III Bundesrecht tritt in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft: ...
+
+7. Kraftfahrsachverständigengesetz vom 22. Dezember 1971 (BGBl. I S. 2086), zuletzt geändert durch Gesetz vom 8. Juni 1989 (BGBl. I S. 1026),
+
+mit folgender Maßgabe:
+
+Die bis 31. März 1991 nach dem bisherigen Recht der Deutschen Demokratischen Republik erfolgten oder noch vorzunehmenden amtlichen Anerkennungen als Sachverständiger behalten ihre Gültigkeit und gelten als vorschriftsmäßige Anerkennungen im Sinne des Kraftfahrsachverständigengesetzes.
+
+...

@@ -1,6 +1,4 @@
-# Gesetz zu dem Vertrag vom 7. Mai 1963 zwischen der Bundesrepublik
-Deutschland und der Republik Österreich über Kriegsopferversorgung und
-Beschäftigung Schwerbeschädigter
+# Gesetz zu dem Vertrag vom 7. Mai 1963 zwischen der Bundesrepublik Deutschland und der Republik Österreich über Kriegsopferversorgung und Beschäftigung Schwerbeschädigter
 
 **Abkürzung:** KOVAUTVtrG
 **Ausfertigungsdatum:** 1964-03-10
@@ -13,6 +11,10 @@ Beschäftigung Schwerbeschädigter
 Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetze beschlossen:
 
 ### Art 1
+
+Dem in Bonn am 7. Mai 1963 unterzeichneten Vertrag zwischen der Bundesrepublik Deutschland und der Republik Österreich über Kriegsopferversorgung und Beschäftigung Schwerbeschädigter wird zugestimmt. Der Vertrag wird nachstehend veröffentlicht.
+
+> Überschrift u. Art. 1 Satz 1 Kursivdruck: "Schwerbeschädigter" jetzt "Schwerbehinderter" gem. Art. III § 4 G v. 24.4.1974 I 981
 
 ### Art 2
 

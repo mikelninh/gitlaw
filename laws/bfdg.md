@@ -3,6 +3,7 @@
 **Abkürzung:** BFDG
 **Ausfertigungsdatum:** 2011-04-28
 **Stand:** Zuletzt geändert durch Art. 4 G v. 23.5.2024 I Nr. 170
+**Hinweis:** Änderung der Inhaltsübersicht durch Art. 50 Nr. 1 G v. 12.12.2019 I 2652 ist nicht ausführbar, da dieses G keine amtliche Inhaltsübersicht hat
 
 ---
 
@@ -16,11 +17,23 @@ Freiwillige im Sinne dieses Gesetzes sind Personen, die
 
 1. die Vollzeitschulpflicht erfüllt haben,
 
-2. einen freiwilligen Dienst leisten ohne Erwerbsabsicht, außerhalb einer Berufsausbildung und vergleichbar a)einer Vollzeitbeschäftigung oderb)einer Teilzeitbeschäftigung von mehr als 20 Stunden pro Woche, einer Vollzeitbeschäftigung oder einer Teilzeitbeschäftigung von mehr als 20 Stunden pro Woche,
+2. einen freiwilligen Dienst leisten ohne Erwerbsabsicht, außerhalb einer Berufsausbildung und vergleichbar
+
+a) einer Vollzeitbeschäftigung oder
+
+b) einer Teilzeitbeschäftigung von mehr als 20 Stunden pro Woche,
 
 3. sich auf Grund einer Vereinbarung nach § 8 zur Leistung eines Bundesfreiwilligendienstes für eine Zeit von mindestens sechs Monaten und höchstens 24 Monaten verpflichtet haben und
 
-4. für den Dienst nur folgende Geld- und Sachleistungen erhalten dürfen: a)ein angemessenes Taschengeld,b)unentgeltliche Unterkunft, Verpflegung und Arbeitskleidung oder entsprechende Geldersatzleistungen sowiec)Mobilitätszuschläge oder entsprechende Sachleistungen. ein angemessenes Taschengeld, unentgeltliche Unterkunft, Verpflegung und Arbeitskleidung oder entsprechende Geldersatzleistungen sowie Mobilitätszuschläge oder entsprechende Sachleistungen.
+4. für den Dienst nur folgende Geld- und Sachleistungen erhalten dürfen:
+
+a) ein angemessenes Taschengeld,
+
+b) unentgeltliche Unterkunft, Verpflegung und Arbeitskleidung oder entsprechende Geldersatzleistungen sowie
+
+c) Mobilitätszuschläge oder entsprechende Sachleistungen.
+
+Angemessen ist ein monatliches Taschengeld, das 8 Prozent der in der allgemeinen Rentenversicherung monatlich geltenden Beitragsbemessungsgrenze nicht übersteigt und dem Taschengeld anderer Personen entspricht, die einen Jugendfreiwilligendienst nach dem Jugendfreiwilligendienstegesetz leisten und eine vergleichbare Tätigkeit in derselben Einsatzstelle ausüben. Bei einem freiwilligen Dienst vergleichbar einer Teilzeitbeschäftigung ist das Taschengeld zu kürzen.
 
 ### § 3 — Einsatzbereiche, Dauer
 
@@ -55,6 +68,8 @@ Die bestehenden Anerkennungen sowie die Möglichkeit neuer Anerkennungen von Tr�
 2. die Gewähr bietet, dass Beschäftigung, Leitung und Betreuung der Freiwilligen den Bestimmungen dieses Gesetzes entsprechen sowie
 
 3. die Freiwilligen persönlich und fachlich begleitet und für deren Leitung und Betreuung qualifiziertes Personal einsetzt.
+
+Die Anerkennung wird für bestimmte Plätze ausgesprochen. Sie kann mit Auflagen verbunden werden.
 
 (3) Die am 1. April 2011 nach § 4 des Zivildienstgesetzes anerkannten Beschäftigungsstellen und Dienstplätze des Zivildienstes gelten als anerkannte Einsatzstellen und -plätze nach Absatz 2.
 

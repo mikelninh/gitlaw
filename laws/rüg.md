@@ -1,5 +1,4 @@
-# Gesetz zur Herstellung der Rechtseinheit in der gesetzlichen Renten- und
-Unfallversicherung
+# Gesetz zur Herstellung der Rechtseinheit in der gesetzlichen Renten- und Unfallversicherung
 
 **Abkürzung:** RÜG
 **Ausfertigungsdatum:** 1991-07-25
@@ -13,6 +12,90 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 ### Inhaltsverzeichnis
 
+| Erstes Kapitel |  |
+| --- | --- |
+| Allgemeines |  |
+| § 1 | Allgemeines |
+| Zweites Kapitel |  |
+| Rentenanspruch |  |
+| Erster Abschnitt |  |
+| Rentenarten und Voraussetzungen für einen Rentenanspruch |  |
+| § 2 | Rentenarten |
+| § 3 | Voraussetzungen für einen Rentenanspruch |
+| Zweiter Abschnitt |  |
+| Anspruchsvoraussetzungen für einzelne Renten |  |
+| Erster Unterabschnitt |  |
+| Renten wegen Alters |  |
+| § 4 | Altersrente |
+| § 5 | Bergmannsaltersrente |
+| § 6 | Bergmannsvollrente |
+| Zweiter Unterabschnitt |  |
+| Renten wegen verminderter Erwerbsfähigkeit |  |
+| § 7 | Invalidenrente |
+| § 8 | Bergmannsinvalidenrente |
+| § 9 | Bergmannsrente |
+| § 10 | Invalidenrente für Behinderte |
+| Dritter Unterabschnitt |  |
+| Renten wegen Todes |  |
+| § 11 | Witwenrente und Witwerrente |
+| § 12 | Bergmannswitwenrente und Bergmannswitwerrente |
+| § 13 | Übergangshinterbliebenenrente |
+| § 14 | Unterhaltsrente |
+| § 15 | Waisenrente |
+| Vierter Unterabschnitt |  |
+| Wartezeiterfüllung |  |
+| § 16 | Wartezeiten |
+| § 17 | Anrechenbare Zeiten |
+| Fünfter Unterabschnitt |  |
+| Rentenrechtliche Zeiten |  |
+| § 18 | Begriffsbestimmung |
+| § 19 | Zeiten einer versicherungspflichtigen Tätigkeit |
+| § 20 | Zurechnungszeiten |
+| § 21 | Zeiten der freiwilligen Versicherung |
+| § 22 | Zuordnung von Zeiten zur bergbaulichen Versicherung |
+| § 23 | Bergmännische Tätigkeiten |
+| § 24 | Beitragszeiten zur FZR |
+| § 25 | Zurechnungszeiten zur FZR |
+| § 26 | Ermittlung von rentenrechtlichen Zeiten |
+| Drittes Kapitel |  |
+| Rentenhöhe |  |
+| Erster Abschnitt |  |
+| Grundsatz |  |
+| § 27 | Grundsatz |
+| Zweiter Abschnitt |  |
+| Renten aus der Sozialpflichtversicherung |  |
+| Erster Unterabschnitt |  |
+| Berechnung der Renten |  |
+| § 28 | Rentenformel für Monatsbetrag der Renten |
+| § 29 | Festbetrag |
+| § 30 | Steigerungsbetrag |
+| § 31 | Beitragspflichtiges Durchschnittseinkommen |
+| § 32 | Steigerungssatz |
+| § 33 | Zuschlag für Untertagetätigkeiten |
+| § 34 | Mindestrenten und Mindestbeträge |
+| Zweiter Unterabschnitt |  |
+| Sonderbestimmungen |  |
+| § 35 | Besonderer Steigerungssatz |
+| § 36 | Zusätzlicher Steigerungsbetrag |
+| Dritter Abschnitt |  |
+| Renten aus der freiwilligen Zusatzrentenversicherung |  |
+| § 37 | Rentenformel für Monatsbetrag der Zusatzrenten |
+| § 38 | Durchschnittseinkommen für Zusatzrenten |
+| Vierter Abschnitt |  |
+| Erhöhung auf den Stand 31. Dezember 1991 |  |
+| § 39 | Erhöhung auf den Stand 31. Dezember 1991 |
+| Fünfter Abschnitt |  |
+| Berechnung von Geldleistungen |  |
+| § 40 | Berechnung von Geldleistungen |
+| Viertes Kapitel |  |
+| Zusammentreffen von Renten |  |
+| § 41 | Mehrere Rentenansprüche |
+| § 42 | Mehrere Renten wegen Todes |
+| § 43 | Rente und Leistungen aus der Unfallversicherung |
+| Fünftes Kapitel |  |
+| Beginn, Änderung und Ende von Renten |  |
+| § 44 | Beginn, Änderung und Ende von Renten |
+
 ## Erstes Kapitel: Allgemeines
 
 ### § 1 — Allgemeines
@@ -25,12 +108,13 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 3. deren Rente in der Zeit vom 1. Januar 1992 bis zum 31. Dezember 1996 beginnt,
 
+solange sie ihren gewöhnlichen Aufenthalt im Gebiet der Bundesrepublik Deutschland haben.
+
 (2) Versicherte im Sinne dieses Artikels sind Personen, die vor Rentenbeginn rentenrechtliche Zeiten haben.
 
 (3) Die Vorschriften des Ersten und Zehnten Buches Sozialgesetzbuch sind entsprechend anzuwenden.
 
-## Erster Abschnitt: Rentenarten und
-Voraussetzungen für einen Rentenanspruch
+## Erster Abschnitt: Rentenarten und Voraussetzungen für einen Rentenanspruch
 
 ### § 2 — Rentenarten
 
@@ -70,8 +154,7 @@ Voraussetzungen für einen Rentenanspruch
 
 Personen haben Anspruch auf Rente, wenn die für die jeweilige Rente erforderliche Mindestversicherungszeit (Wartezeit) erfüllt ist und die jeweiligen besonderen versicherungsrechtlichen und persönlichen Voraussetzungen vorliegen.
 
-## Erster Unterabschnitt: Renten
-wegen Alters
+## Erster Unterabschnitt: Renten wegen Alters
 
 ### § 4 — Altersrente
 
@@ -81,11 +164,15 @@ wegen Alters
 
 2. die allgemeine Wartezeit erfüllt
 
+haben. Die Regelaltersgrenze liegt für Frauen bei Vollendung des 60., für Männer bei Vollendung des 65. Lebensjahres.
+
 (2) Versicherte haben Anspruch auf Zusatzaltersrente, wenn sie
 
 1. die Altersgrenze für die Altersrente erreicht und
 
 2. rentenrechtliche Zeiten zur Freiwilligen Zusatzrentenversicherung (FZR)
+
+haben.
 
 ### § 5 — Bergmannsaltersrente
 
@@ -103,6 +190,8 @@ wegen Alters
 
 2. die allgemeine Wartezeit erfüllt haben.
 
+Der Anspruch entsteht für das sechste und jedes weitere Jahr der bergmännischen Tätigkeit jeweils sechs Monate vor Erreichen der Regelaltersgrenze.
+
 (3) Versicherte haben fünf Jahre vor Erreichen der Regelaltersgrenze Anspruch auf Bergmannsaltersrente, wenn sie mindestens fünf Jahre ununterbrochen bergmännisch tätig waren und infolge einer Krankheit oder eines Unfalls diese Tätigkeit oder eine andere im wesentlichen gleichartige und wirtschaftlich gleichwertige Tätigkeit in Bergwerksbetrieben nicht mehr ausüben können.
 
 (4) Versicherte haben neben dem Anspruch auf Bergmannsaltersrente Anspruch auf Zusatzaltersrente, wenn sie rentenrechtliche Zeiten zur FZR haben.
@@ -119,8 +208,7 @@ wegen Alters
 
 (2) Für Versicherte, die mindestens zehn Jahre Untertagetätigkeit ausgeübt haben und diese Tätigkeit aus den in § 17 Abs. 3 Nr. 4 Buchstabe b genannten Gründen aufgeben mußten, entsteht der Anspruch auf Bergmannsvollrente um die Anzahl der Monate später, die an einer 15jährigen Untertagetätigkeit fehlen.
 
-## Zweiter Unterabschnitt: Renten
-wegen verminderter Erwerbsfähigkeit
+## Zweiter Unterabschnitt: Renten wegen verminderter Erwerbsfähigkeit
 
 ### § 7 — Invalidenrente
 
@@ -130,9 +218,31 @@ wegen verminderter Erwerbsfähigkeit
 
 2. die allgemeine Wartezeit mit Zeiten einer versicherungspflichtigen Tätigkeit erfüllt haben oder
 
-3. mindestens fünf Jahre ununterbrochene Zeiten einer versicherungspflichtigen Tätigkeit oder einer freiwilligen Rentenversicherung haben unda)während dieser Zeit oder b)entweder innerhalb von zwei Jahrenaa)danach oder bb)nach Ende einer Invalidenrente (Schutzfrist) während dieser Zeit oder entweder innerhalb von zwei Jahrenaa)danach oder bb)nach Ende einer Invalidenrente danach oder nach Ende einer Invalidenrente (Schutzfrist) Invalidität eintritt oder
+3. mindestens fünf Jahre ununterbrochene Zeiten einer versicherungspflichtigen Tätigkeit oder einer freiwilligen Rentenversicherung haben und
+
+a) während dieser Zeit oder
+
+b) entweder innerhalb von zwei Jahren
+
+aa) danach oder
+
+bb) nach Ende einer Invalidenrente
+
+(Schutzfrist)
+
+Invalidität eintritt oder
 
 4. mindestens für die Hälfte der Zeit ab Vollendung des 16. Lebensjahres bis zum Eintritt der Invalidität Zeiten einer versicherungspflichtigen Tätigkeit haben.
+
+Der Fünfjahreszeitraum wird nicht unterbrochen durch
+
+1. Zeiten, in denen eine Frau ein Kind unter drei Jahren oder zwei Kinder unter acht Jahren (§ 11 Abs. 1 Satz 2) hat,
+
+2. Zeiten des Bezugs einer Rente wegen Invalidität, einer Kriegsbeschädigtenrente, einer Unfallrente aufgrund eines Körperschadens von mindestens zwei Dritteln,
+
+3. Zeiten der Schutzfrist von zwei Jahren nach Wegfall der Zahlung der Invalidenrente,
+
+4. Zeiten, für die durch ärztliches Gutachten festgestellt wurde, daß Invalidität vorliegt.
 
 (2) Die Schutzfrist nach Absatz 1 verlängert sich für Frauen, die bei Ablauf der Schutzfrist
 
@@ -140,9 +250,15 @@ wegen verminderter Erwerbsfähigkeit
 
 2. zwei Kinder unter acht Jahren (§ 11 Abs. 1 Satz 2) haben, bis zur Vollendung des achten Lebensjahres eines Kindes.
 
+Erfolgt während dieser Schutzfrist die Geburt eines weiteren Kindes, beginnt vom Zeitpunkt der Geburt an eine erneute Schutzfrist. Zeiten des Strafvollzugs, die während der Schutzfrist begannen und nicht als Zeiten einer versicherungspflichtigen Tätigkeit gelten, führen zu einer Verlängerung der Schutzfrist.
+
 (3) Invalidität liegt vor, wenn
 
-1. durch Krankheit, Unfall oder eine sonstige geistige oder körperliche Schädigunga)das Leistungsvermögen und das Einkommen um mindestens zwei Drittel desjenigen von geistig und körperlich gesunden Versicherten im Beitrittsgebiet gemindert sind und b)die Minderung des Leistungsvermögens in absehbarer Zeit durch Heilbehandlung nicht behoben werden kann oder das Leistungsvermögen und das Einkommen um mindestens zwei Drittel desjenigen von geistig und körperlich gesunden Versicherten im Beitrittsgebiet gemindert sind und die Minderung des Leistungsvermögens in absehbarer Zeit durch Heilbehandlung nicht behoben werden kann oder
+1. durch Krankheit, Unfall oder eine sonstige geistige oder körperliche Schädigung
+
+a) das Leistungsvermögen und das Einkommen um mindestens zwei Drittel desjenigen von geistig und körperlich gesunden Versicherten im Beitrittsgebiet gemindert sind und
+
+b) die Minderung des Leistungsvermögens in absehbarer Zeit durch Heilbehandlung nicht behoben werden kann oder
 
 2. die persönlichen Voraussetzungen für den Bezug von Blindengeld oder Sonderpflegegeld nach den am 31. Dezember 1991 geltenden Vorschriften des Beitrittsgebiets vorliegen.
 
@@ -150,7 +266,15 @@ wegen verminderter Erwerbsfähigkeit
 
 1. der Versicherte vor Eintritt der Invalidität erzielt hat oder
 
-2. ein Beschäftigter mit vollem Leistungsvermögen in dem vom Versichertena)vor Eintritt der Invalidität oder b)während der Invalidität vor Eintritt der Invalidität oder während der Invalidität ausgeübten Beruf erzielt.
+2. ein Beschäftigter mit vollem Leistungsvermögen in dem vom Versicherten
+
+a) vor Eintritt der Invalidität oder
+
+b) während der Invalidität
+
+ausgeübten Beruf erzielt.
+
+Bei selbständig Tätigen ist zum Vergleich das Arbeitsentgelt eines gleichartig Beschäftigten zugrunde zu legen. Eine Minderung des Einkommens um mindestens zwei Drittel liegt vor, wenn das erzielte Einkommen 205 Euro nicht übersteigt.
 
 (5) Anspruch auf Invalidenrente besteht frühestens ab Beendigung der Schulausbildung oder des Direktstudiums (§ 15 Abs. 3 Nr. 4). Blinde Versicherte haben bereits vor Vollendung des 16. Lebensjahres Anspruch auf Invalidenrente, wenn Zeiten einer versicherungspflichtigen Tätigkeit vorliegen.
 
@@ -159,6 +283,8 @@ wegen verminderter Erwerbsfähigkeit
 1. invalide sind und
 
 2. rentenrechtliche Zeiten zur FZR haben.
+
+Für Versicherte, die während des Bezugs von Blindengeld und Sonderpflegegeld der FZR beigetreten sind, besteht der Anspruch auf Zusatzinvalidenrente erst nach dem endgültigen Ausscheiden aus einer versicherungspflichtigen Tätigkeit.
 
 ### § 8 — Bergmannsinvalidenrente
 
@@ -186,22 +312,61 @@ Anspruch auf Invalidenrente für Behinderte haben Personen, die
 
 2. wegen Invalidität eine Erwerbstätigkeit nicht aufnehmen konnten,
 
-## Dritter Unterabschnitt: Renten
-wegen Todes
+wenn berufsfördernde Leistungen zur Rehabilitation ständig oder vorübergehend nicht möglich sind oder angebotene berufsfördernde Leistungen zur Rehabilitation genutzt werden und das dabei erzielte Einkommen 205 Euro nicht übersteigt.
+
+## Dritter Unterabschnitt: Renten wegen Todes
 
 ### § 11 — Witwenrente und Witwerrente
 
 (1) Witwen oder Witwer, die nicht wieder geheiratet haben, haben nach dem Tod des versicherten Ehegatten Anspruch auf eine Witwenrente oder Witwerrente, wenn
 
-1. siea)die Altersgrenze für den Anspruch auf Altersrente erreicht haben, b)Anspruch auf Bergmannsaltersrente haben, c)invalide sind oder d)ein Kind unter drei Jahren oder zwei Kinder unter acht Jahren haben die Altersgrenze für den Anspruch auf Altersrente erreicht haben, Anspruch auf Bergmannsaltersrente haben, invalide sind oder ein Kind unter drei Jahren oder zwei Kinder unter acht Jahren haben und
+1. sie
 
-2. der Verstorbenea)die finanziellen Aufwendungen für die Familie überwiegend erbracht und b)zum Zeitpunkt seines Todes die versicherungsrechtlichen Voraussetzungen zum Bezug einer Rente erfüllt die finanziellen Aufwendungen für die Familie überwiegend erbracht und zum Zeitpunkt seines Todes die versicherungsrechtlichen Voraussetzungen zum Bezug einer Rente erfüllt hatte.
+a) die Altersgrenze für den Anspruch auf Altersrente erreicht haben,
+
+b) Anspruch auf Bergmannsaltersrente haben,
+
+c) invalide sind oder
+
+d) ein Kind unter drei Jahren oder zwei Kinder unter acht Jahren haben
+
+und
+
+2. der Verstorbene
+
+a) die finanziellen Aufwendungen für die Familie überwiegend erbracht und
+
+b) zum Zeitpunkt seines Todes die versicherungsrechtlichen Voraussetzungen zum Bezug einer Rente erfüllt
+
+hatte.
+
+Als Kinder werden zum Haushalt des Berechtigten gehörende
+
+1. eigene Kinder,
+
+2. Kinder des Verstorbenen,
+
+3. Enkelkinder und
+
+4. Kinder, die sich zur Durchführung von Maßnahmen der Jugendhilfe im Haushalt des Berechtigten befinden, wenn sie vor Beginn der Rente von dem Verstorbenen unterhalten worden sind und nachweisbar dauernd keine Möglichkeit besteht, von der Mutter oder dem Vater Unterhalt zu erhalten
+
+berücksichtigt.
 
 (2) Die finanziellen Aufwendungen gelten als überwiegend durch den Verstorbenen erbracht, wenn das durchschnittliche monatliche Einkommen
 
 1. des verstorbenen Ehegatten höher war als das durchschnittliche monatliche Einkommen des überlebenden Ehegatten oder
 
 2. des überlebenden Ehegatten das durchschnittliche monatliche Einkommen des verstorbenen Ehegatten um nicht mehr als 50 vom Hundert der für Miete, Heizung, Strom und Gas anfallenden Kosten der gemeinsamen Haushaltsführung überstiegen hat.
+
+Sofern es für den überlebenden Ehegatten günstiger ist, sind anstelle der Bruttoarbeitseinkommen die Nettoarbeitseinkommen gegenüberzustellen. Als Vergleichszeitraum ist zugrunde zu legen
+
+1. das letzte Jahr oder
+
+2. die letzten zehn Jahre oder
+
+3. die letzten 20 Jahre
+
+vor dem Tode oder vor Bezug einer Rente oder Versorgung, frühestens Zeiten ab 1. Januar 1946.
 
 (3) Witwen oder Witwer haben Anspruch auf Zusatzwitwenrente oder Zusatzwitwerrente, wenn sie die persönlichen Voraussetzungen für den Anspruch auf eine Witwenrente oder Witwerrente erfüllen und der Verstorbene rentenrechtliche Zeiten zur FZR hat.
 
@@ -221,6 +386,8 @@ wegen Todes
 
 3. mindestens 15 Jahre
 
+bergmännisch tätig war und die Voraussetzungen für den Bezug einer Bergmannsaltersrente, Bergmannsvollrente, Bergmannsinvalidenrente oder Bergmannsrente erfüllt hatte.
+
 (3) Neben dem Anspruch auf Bergmannswitwenrente oder Bergmannswitwerrente besteht Anspruch auf Zusatzwitwenrente oder Zusatzwitwerrente, wenn der Verstorbene rentenrechtliche Zeiten zur FZR hatte. Anspruch auf Zusatzwitwenrente oder Zusatzwitwerrente besteht auch, wenn der Anspruch auf Bergmannswitwenrente oder Bergmannswitwerrente allein deshalb nicht besteht, weil der Verstorbene die finanziellen Aufwendungen für die Familie nicht überwiegend erbracht hatte.
 
 ### § 13 — Übergangshinterbliebenenrente
@@ -233,7 +400,15 @@ wegen Todes
 
 Anspruch auf Unterhaltsrente haben Personen bei Tod des zur Unterhaltszahlung verurteilten geschiedenen Ehegatten für die Dauer der gerichtlich festgelegten Unterhaltszahlung, wenn
 
-1. der Unterhaltsberechtigtea)bei entsprechender Anwendung des § 11 die Voraussetzungen für den Bezug einer Witwenrente oder Witwerrente erfüllt und b)eine Rente der Rentenversicherung oder Kriegsopferversorgung nicht erhält oder c)eine Rente der Unfallversicherung von weniger als 330 Deutsche Mark erhält bei entsprechender Anwendung des § 11 die Voraussetzungen für den Bezug einer Witwenrente oder Witwerrente erfüllt und eine Rente der Rentenversicherung oder Kriegsopferversorgung nicht erhält oder eine Rente der Unfallversicherung von weniger als 330 Deutsche Mark erhält und
+1. der Unterhaltsberechtigte
+
+a) bei entsprechender Anwendung des § 11 die Voraussetzungen für den Bezug einer Witwenrente oder Witwerrente erfüllt und
+
+b) eine Rente der Rentenversicherung oder Kriegsopferversorgung nicht erhält oder
+
+c) eine Rente der Unfallversicherung von weniger als 330 Deutsche Mark erhält
+
+und
 
 2. der Verstorbene zum Zeitpunkt seines Todes die Voraussetzungen für den Bezug einer Rente erfüllt hatte.
 
@@ -259,7 +434,13 @@ Anspruch auf Unterhaltsrente haben Personen bei Tod des zur Unterhaltszahlung ve
 
 3. bis zur Vollendung des 25. Lebensjahres, wenn eine Schulausbildung oder eine unmittelbar anschließende Lehrausbildung durchgeführt wird,
 
-4. längstens für die Dauer von 12 Semestern eines Studiums an einer Universität, Hoch- oder Fachschule (Direktstudium), wenn diesesa)unmittelbar im Anschluß an eine Schulausbildung, eine Lehrausbildung, ein Vorpraktikum, einen gesetzlichen Wehr- oder Zivildienst, einen auf höchstens vier Jahre befristeten Wehrdienst oder b)vor Vollendung des 25. Lebensjahres aufgenommen wird, unmittelbar im Anschluß an eine Schulausbildung, eine Lehrausbildung, ein Vorpraktikum, einen gesetzlichen Wehr- oder Zivildienst, einen auf höchstens vier Jahre befristeten Wehrdienst oder vor Vollendung des 25. Lebensjahres aufgenommen wird, soweit nicht für die Dauer des Studiums Anspruch auf Besoldung besteht.
+4. längstens für die Dauer von 12 Semestern eines Studiums an einer Universität, Hoch- oder Fachschule (Direktstudium), wenn dieses
+
+a) unmittelbar im Anschluß an eine Schulausbildung, eine Lehrausbildung, ein Vorpraktikum, einen gesetzlichen Wehr- oder Zivildienst, einen auf höchstens vier Jahre befristeten Wehrdienst oder
+
+b) vor Vollendung des 25. Lebensjahres aufgenommen wird,
+
+soweit nicht für die Dauer des Studiums Anspruch auf Besoldung besteht.
 
 (4) Neben dem Anspruch auf Waisenrente besteht Anspruch auf Zusatzwaisenrente, wenn der verstorbene Elternteil rentenrechtliche Zeiten zur FZR hatte. Anspruch auf Zusatzwaisenrente besteht auch, wenn der Anspruch auf Waisenrente allein deshalb nicht besteht, weil der verstorbene Elternteil zum Zeitpunkt seines Todes die Voraussetzungen für den Bezug einer Rente aus der Sozialpflichtversicherung nicht erfüllt hatte.
 
@@ -297,7 +478,21 @@ Anspruch auf Unterhaltsrente haben Personen bei Tod des zur Unterhaltszahlung ve
 
 3. Zeiten des Direktstudiums, zu denen Bergleute entsandt worden sind,
 
-4. Zeiten einer versicherungspflichtigen Tätigkeit außerhalb der bergbaulichen Versicherung, wenna)mindestens 15 Jahre Untertagetätigkeiten ausgeübt wurden undaa)diese Tätigkeit oder eine andere im wesentlichen gleichartige und wirtschaftlich gleichwertige Tätigkeit in Bergwerksbetrieben infolge einer Krankheit oder eines Unfalls nicht mehr ausgeübt werden kann, bb)eine die bergbauliche Versicherung begründende Tätigkeit im Zusammenhang mit Rationalisierungsmaßnahmen, infolge eines Arbeitsunfalls oder einer Berufskrankheit oder infolge der Übernahme einer Wahl- oder Berufungsfunktion aufgegeben werden mußte, b)mindestens zehn Jahre Untertagetätigkeiten ausgeübt wurden undaa)diese Tätigkeit im Zusammenhang mit Rationalisierungsmaßnahmen, infolge eines Arbeitsunfalls oder einer Berufskrankheit aufgegebenen werden mußte und vereinbarungsgemäß eine versicherungspflichtige Tätigkeit außerhalb des Bergbaus aufgenommen wurde oder bb)infolge der Übernahme einer Wahl- oder Berufungsfunktion aufgegeben werden mußte. mindestens 15 Jahre Untertagetätigkeiten ausgeübt wurden undaa)diese Tätigkeit oder eine andere im wesentlichen gleichartige und wirtschaftlich gleichwertige Tätigkeit in Bergwerksbetrieben infolge einer Krankheit oder eines Unfalls nicht mehr ausgeübt werden kann, bb)eine die bergbauliche Versicherung begründende Tätigkeit im Zusammenhang mit Rationalisierungsmaßnahmen, infolge eines Arbeitsunfalls oder einer Berufskrankheit oder infolge der Übernahme einer Wahl- oder Berufungsfunktion aufgegeben werden mußte, diese Tätigkeit oder eine andere im wesentlichen gleichartige und wirtschaftlich gleichwertige Tätigkeit in Bergwerksbetrieben infolge einer Krankheit oder eines Unfalls nicht mehr ausgeübt werden kann, eine die bergbauliche Versicherung begründende Tätigkeit im Zusammenhang mit Rationalisierungsmaßnahmen, infolge eines Arbeitsunfalls oder einer Berufskrankheit oder infolge der Übernahme einer Wahl- oder Berufungsfunktion aufgegeben werden mußte, mindestens zehn Jahre Untertagetätigkeiten ausgeübt wurden undaa)diese Tätigkeit im Zusammenhang mit Rationalisierungsmaßnahmen, infolge eines Arbeitsunfalls oder einer Berufskrankheit aufgegebenen werden mußte und vereinbarungsgemäß eine versicherungspflichtige Tätigkeit außerhalb des Bergbaus aufgenommen wurde oder bb)infolge der Übernahme einer Wahl- oder Berufungsfunktion aufgegeben werden mußte. diese Tätigkeit im Zusammenhang mit Rationalisierungsmaßnahmen, infolge eines Arbeitsunfalls oder einer Berufskrankheit aufgegebenen werden mußte und vereinbarungsgemäß eine versicherungspflichtige Tätigkeit außerhalb des Bergbaus aufgenommen wurde oder infolge der Übernahme einer Wahl- oder Berufungsfunktion aufgegeben werden mußte.
+4. Zeiten einer versicherungspflichtigen Tätigkeit außerhalb der bergbaulichen Versicherung, wenn
+
+a) mindestens 15 Jahre Untertagetätigkeiten ausgeübt wurden und
+
+aa) diese Tätigkeit oder eine andere im wesentlichen gleichartige und wirtschaftlich gleichwertige Tätigkeit in Bergwerksbetrieben infolge einer Krankheit oder eines Unfalls nicht mehr ausgeübt werden kann,
+
+bb) eine die bergbauliche Versicherung begründende Tätigkeit im Zusammenhang mit Rationalisierungsmaßnahmen, infolge eines Arbeitsunfalls oder einer Berufskrankheit oder infolge der Übernahme einer Wahl- oder Berufungsfunktion aufgegeben werden mußte,
+
+b) mindestens zehn Jahre Untertagetätigkeiten ausgeübt wurden und
+
+aa) diese Tätigkeit im Zusammenhang mit Rationalisierungsmaßnahmen, infolge eines Arbeitsunfalls oder einer Berufskrankheit aufgegebenen werden mußte und vereinbarungsgemäß eine versicherungspflichtige Tätigkeit außerhalb des Bergbaus aufgenommen wurde oder
+
+bb) infolge der Übernahme einer Wahl- oder Berufungsfunktion aufgegeben werden mußte.
+
+Auf die Wartezeit einer bergbaulichen Versicherung von fünf Jahren werden die Zeiten nach Nummer 1 und 2 angerechnet.
 
 ## Fünfter Unterabschnitt: Rentenrechtliche Zeiten
 
@@ -305,9 +500,21 @@ Anspruch auf Unterhaltsrente haben Personen bei Tod des zur Unterhaltszahlung ve
 
 Rentenrechtliche Zeiten sind
 
-1. in der Sozialpflichtversicherunga)Arbeitsjahre alsaa)Zeiten einer versicherungspflichtigen Tätigkeit, bb)Zurechnungszeiten und b)Zeiten der freiwilligen Rentenversicherung, Arbeitsjahre alsaa)Zeiten einer versicherungspflichtigen Tätigkeit, bb)Zurechnungszeiten und Zeiten einer versicherungspflichtigen Tätigkeit, Zurechnungszeiten und Zeiten der freiwilligen Rentenversicherung,
+1. in der Sozialpflichtversicherung
 
-2. in der FZRa)Beitragszeiten zur FZR und b)Zurechnungszeiten zur FZR. Beitragszeiten zur FZR und Zurechnungszeiten zur FZR.
+a) Arbeitsjahre als
+
+aa) Zeiten einer versicherungspflichtigen Tätigkeit,
+
+bb) Zurechnungszeiten und
+
+b) Zeiten der freiwilligen Rentenversicherung,
+
+2. in der FZR
+
+a) Beitragszeiten zur FZR und
+
+b) Zurechnungszeiten zur FZR.
 
 ### § 19 — Zeiten einer versicherungspflichtigen Tätigkeit
 
@@ -315,7 +522,11 @@ Rentenrechtliche Zeiten sind
 
 (2) Als Zeiten einer versicherungspflichtigen Tätigkeit gelten auch Zeiten, in denen Versicherte weder pflichtversichert noch beitragspflichtig waren und
 
-1. Dienstzeiten geleistet habena)zur Erfüllung einer gesetzlichen Wehr- oder Zivildienstpflicht, b)während der Zeit der Zugehörigkeit zu einem Sonderversorgungssystem nach Anlage 2 des Anspruchs- und Anwartschaftsüberführungsgesetzes, zur Erfüllung einer gesetzlichen Wehr- oder Zivildienstpflicht, während der Zeit der Zugehörigkeit zu einem Sonderversorgungssystem nach Anlage 2 des Anspruchs- und Anwartschaftsüberführungsgesetzes,
+1. Dienstzeiten geleistet haben
+
+a) zur Erfüllung einer gesetzlichen Wehr- oder Zivildienstpflicht,
+
+b) während der Zeit der Zugehörigkeit zu einem Sonderversorgungssystem nach Anlage 2 des Anspruchs- und Anwartschaftsüberführungsgesetzes,
 
 2. vor dem 1. März 1959 Mitglied einer landwirtschaftlichen Produktionsgenossenschaft waren,
 
@@ -347,15 +558,39 @@ Rentenrechtliche Zeiten sind
 
 16. in der Zeit vom 8. Mai 1945 bis zum 30. Juni 1990 eine Strafe mit Freiheitsentzug verbüßt haben, für die sie rehabilitiert worden sind,
 
-17. Zeiten einer Tätigkeit haben, die nach den Vereinbarungen zwischen dem Staatssekretariat für Arbeit und Löhne beim Ministerrat der Deutschen Demokratischen Republik und-dem Bund Evangelischer Kirchen in der Deutschen Demokratischen Republik über die Rentenversorgung für auf Lebenszeit angestellte Mitarbeiter der Evangelischen Kirche und deren Hinterbliebene vom 28. März 1980, -der Evangelisch-Lutherischen Freikirche sowie der Evangelisch-lutherischen (altlutherischen) Kirche über die Rentenversorgung für auf Lebenszeit angestellte Mitarbeiter der selbständigen Evangelisch-Lutherischen Kirchen in der Deutschen Demokratischen Republik und deren Hinterbliebene vom 9. Januar 1985, -dem Bund Evangelischer Kirchen in der Deutschen Demokratischen Republik über die Rentenversorgung der Diakonissen der evangelischen Mutterhäuser und Diakoniewerke in der Deutschen Demokratischen Republik vom 1. März 1985, -der Gemeinschaft der Sieben-Tags-Adventisten über die Rentenversorgung für auf Lebenszeit angestellte Mitarbeiter der Gemeinschaft der Sieben-Tags-Adventisten und deren Hinterbliebene vom 8. Januar 1985, -der Evangelisch-methodistischen Kirche der Deutschen Demokratischen Republik über die Rentenversorgung für auf Lebenszeit angestellte Mitarbeiter der Evangelisch-methodistischen Kirche in der Deutschen Demokratischen Republik und deren Hinterbliebene vom 13. Mai 1986, dem Bund Evangelischer Kirchen in der Deutschen Demokratischen Republik über die Rentenversorgung für auf Lebenszeit angestellte Mitarbeiter der Evangelischen Kirche und deren Hinterbliebene vom 28. März 1980, der Evangelisch-Lutherischen Freikirche sowie der Evangelisch-lutherischen (altlutherischen) Kirche über die Rentenversorgung für auf Lebenszeit angestellte Mitarbeiter der selbständigen Evangelisch-Lutherischen Kirchen in der Deutschen Demokratischen Republik und deren Hinterbliebene vom 9. Januar 1985, dem Bund Evangelischer Kirchen in der Deutschen Demokratischen Republik über die Rentenversorgung der Diakonissen der evangelischen Mutterhäuser und Diakoniewerke in der Deutschen Demokratischen Republik vom 1. März 1985, der Gemeinschaft der Sieben-Tags-Adventisten über die Rentenversorgung für auf Lebenszeit angestellte Mitarbeiter der Gemeinschaft der Sieben-Tags-Adventisten und deren Hinterbliebene vom 8. Januar 1985, der Evangelisch-methodistischen Kirche der Deutschen Demokratischen Republik über die Rentenversorgung für auf Lebenszeit angestellte Mitarbeiter der Evangelisch-methodistischen Kirche in der Deutschen Demokratischen Republik und deren Hinterbliebene vom 13. Mai 1986, einer versicherungspflichtigen Tätigkeit gleichgestellt sind,
+17. Zeiten einer Tätigkeit haben, die nach den Vereinbarungen zwischen dem Staatssekretariat für Arbeit und Löhne beim Ministerrat der Deutschen Demokratischen Republik und
+
+- dem Bund Evangelischer Kirchen in der Deutschen Demokratischen Republik über die Rentenversorgung für auf Lebenszeit angestellte Mitarbeiter der Evangelischen Kirche und deren Hinterbliebene vom 28. März 1980,
+
+- der Evangelisch-Lutherischen Freikirche sowie der Evangelisch-lutherischen (altlutherischen) Kirche über die Rentenversorgung für auf Lebenszeit angestellte Mitarbeiter der selbständigen Evangelisch-Lutherischen Kirchen in der Deutschen Demokratischen Republik und deren Hinterbliebene vom 9. Januar 1985,
+
+- dem Bund Evangelischer Kirchen in der Deutschen Demokratischen Republik über die Rentenversorgung der Diakonissen der evangelischen Mutterhäuser und Diakoniewerke in der Deutschen Demokratischen Republik vom 1. März 1985,
+
+- der Gemeinschaft der Sieben-Tags-Adventisten über die Rentenversorgung für auf Lebenszeit angestellte Mitarbeiter der Gemeinschaft der Sieben-Tags-Adventisten und deren Hinterbliebene vom 8. Januar 1985,
+
+- der Evangelisch-methodistischen Kirche der Deutschen Demokratischen Republik über die Rentenversorgung für auf Lebenszeit angestellte Mitarbeiter der Evangelisch-methodistischen Kirche in der Deutschen Demokratischen Republik und deren Hinterbliebene vom 13. Mai 1986,
+
+einer versicherungspflichtigen Tätigkeit gleichgestellt sind,
 
 18. Zeiten des Gewahrsams und einer anschließenden Krankheit oder unverschuldeten Arbeitslosigkeit bei Personen, die zum Personenkreis des § 1 des Häftlingshilfegesetzes gehören oder nur deshalb nicht gehören, weil sie vor dem 3. Oktober 1990 ihren gewöhnlichen Aufenthalt im Beitrittsgebiet genommen haben,
+
+die Zeiten nach Nummer 10 und 11 bei Personen, die nicht Deutsche sind, jedoch nur, wenn im Beitrittsgebiet für mindestens fünf Jahre eine versicherungspflichtige Tätigkeit ausgeübt worden ist.
 
 (3) Als Zeiten einer versicherungspflichtigen Tätigkeit gelten auch Zeiten vor dem 1. Januar 1997, in denen Versicherte zeitweise durch die Betreuung eines ständig pflegebedürftigen Familienangehörigen an der Ausübung einer die Pflichtversicherung begründenden Tätigkeit dadurch gehindert waren, daß sie
 
 1. wegen der Pflege eine Tätigkeit, für die Pflichtversicherung bestand, beenden mußten oder
 
 2. die Pflege während oder unmittelbar im Anschluß an eine Freistellung von der Arbeit zur Betreuung von Kindern bis zur Bereitstellung eines Krippenplatzes, längstens bis zur Vollendung des dritten Lebensjahres des Kindes aufgenommen haben.
+
+Als ständig pflegebedürftige Familienangehörige gelten
+
+1. der Ehegatte,
+
+2. Kinder (§ 11 Abs. 1 Satz 2),
+
+3. Eltern und Geschwister beider Ehepartner,
+
+sofern die Voraussetzungen für den Bezug von Pflegegeld der Stufen III oder IV, Blindengeld der Stufen III bis VI oder Sonderpflegegeld erfüllt sind.
 
 (4) Als Zeiten einer versicherungspflichtigen Tätigkeit gelten auch Zeiten der freiwilligen Rentenversicherung nach den Bestimmungen des § 21 des Gesetzes über die Sozialversicherung vom 28. Juni 1990 (GBl. I Nr. 38 S. 486).
 
@@ -365,9 +600,25 @@ Rentenrechtliche Zeiten sind
 
 1. Zeiten der Arbeitslosigkeit im Beitrittsgebiet, für die Pflichtbeiträge nicht entrichtet worden sind,
 
-2. für Frauena)ein Jahr, wenn 20 bis unter 25 Jahre, b)zwei Jahre, wenn 25 bis unter 30 Jahre, c)drei Jahre, wenn 30 bis unter 35 Jahre, d)vier Jahre, wenn 35 bis unter 40 Jahre, e)fünf Jahre, wenn 40 und mehr Jahre ein Jahr, wenn 20 bis unter 25 Jahre, zwei Jahre, wenn 25 bis unter 30 Jahre, drei Jahre, wenn 30 bis unter 35 Jahre, vier Jahre, wenn 35 bis unter 40 Jahre, fünf Jahre, wenn 40 und mehr Jahre einer versicherungspflichtigen Tätigkeit vorliegen, bei der Berechnung von Renten wegen Alters,
+2. für Frauen
 
-3. für Frauena)ein Jahr für jedes geborene Kind und Kinder nach § 11 Abs. 1 Satz 2, die vor Vollendung des 8. Lebensjahres im Haushalt aufgenommen worden sind, b)drei Jahre für jedes Kind, wenn sie drei und mehr Kinder geboren oder Kinder (§ 11 Abs. 1 Satz 2) vor Vollendung des achten Lebensjahres in den Haushalt aufgenommen haben und der Anspruch auf Rente allein aufgrund von Zeiten einer versicherungspflichtigen Tätigkeit besteht, ein Jahr für jedes geborene Kind und Kinder nach § 11 Abs. 1 Satz 2, die vor Vollendung des 8. Lebensjahres im Haushalt aufgenommen worden sind, drei Jahre für jedes Kind, wenn sie drei und mehr Kinder geboren oder Kinder (§ 11 Abs. 1 Satz 2) vor Vollendung des achten Lebensjahres in den Haushalt aufgenommen haben und der Anspruch auf Rente allein aufgrund von Zeiten einer versicherungspflichtigen Tätigkeit besteht,
+a) ein Jahr, wenn 20 bis unter 25 Jahre,
+
+b) zwei Jahre, wenn 25 bis unter 30 Jahre,
+
+c) drei Jahre, wenn 30 bis unter 35 Jahre,
+
+d) vier Jahre, wenn 35 bis unter 40 Jahre,
+
+e) fünf Jahre, wenn 40 und mehr Jahre
+
+einer versicherungspflichtigen Tätigkeit vorliegen, bei der Berechnung von Renten wegen Alters,
+
+3. für Frauen
+
+a) ein Jahr für jedes geborene Kind und Kinder nach § 11 Abs. 1 Satz 2, die vor Vollendung des 8. Lebensjahres im Haushalt aufgenommen worden sind,
+
+b) drei Jahre für jedes Kind, wenn sie drei und mehr Kinder geboren oder Kinder (§ 11 Abs. 1 Satz 2) vor Vollendung des achten Lebensjahres in den Haushalt aufgenommen haben und der Anspruch auf Rente allein aufgrund von Zeiten einer versicherungspflichtigen Tätigkeit besteht,
 
 4. Zeiten vom Eintritt der Invalidität bis zur Vollendung des 65. Lebensjahres bei der Berechnung von Invalidenrenten und Bergmannsinvalidenrenten, wenn der Anspruch allein aufgrund von Zeiten einer versicherungspflichtigen Tätigkeit besteht,
 
@@ -383,6 +634,8 @@ Rentenrechtliche Zeiten sind
 
 2. Rentenversicherung bei der Staatlichen Versicherung der Deutschen Demokratischen Republik, die von dieser laut Verordnung vom 25. Juni 1953 (GBl. Nr. 80 S. 823) übernommen wurden,
 
+gezahlt worden sind.
+
 (2) Als Zeiten der freiwilligen Rentenversicherung gelten auch Zeiten einer gleichartigen freiwilligen Versicherung außerhalb des Beitrittsgebiets.
 
 ### § 22 — Zuordnung von Zeiten zur bergbaulichen Versicherung
@@ -393,6 +646,8 @@ Den Zeiten der bergbaulichen Versicherung werden Dienstzeiten
 
 2. während der Zeit der Zugehörigkeit zu einem Sonderversorgungssystem nach Anlage 2 des Anspruchs- und Anwartschaftsüberführungsgesetzes
 
+zugeordnet, wenn unmittelbar vor oder nach diesen Dienstzeiten eine bergbauliche Versicherung bestanden hat. Zeiten des militärischen oder militärähnlichen Dienstes und der sich anschließenden Kriegsgefangenschaft gelten als Zeiten einer bergbaulichen Versicherung, wenn unmittelbar vorher eine bergbauliche Versicherung bestanden hat.
+
 ### § 23 — Bergmännische Tätigkeiten
 
 (1) Bergmännische Tätigkeiten sind Zeiten einer versicherungspflichtigen Tätigkeit, in denen Versicherte
@@ -400,6 +655,8 @@ Den Zeiten der bergbaulichen Versicherung werden Dienstzeiten
 1. Untertagetätigkeiten und
 
 2. Tätigkeiten, die in unmittelbarem Zusammenhang mit Aufschluß, Gewinnung, Aufbereitung und Verarbeitung der in Bergbaubetrieben gewonnenen Rohstoffe stehen und in der Anordnung Nummer 1 über den Katalog der bergmännischen Tätigkeiten vom 29. Mai 1972, geändert durch die Ergänzungen vom 12. Juni 1975, genannt sind,
+
+ausgeübt haben.
 
 (2) Untertagetätigkeiten sind
 
@@ -425,6 +682,8 @@ Den Zeiten der bergbaulichen Versicherung werden Dienstzeiten
 
 3. der Freistellung von der Arbeit zur Pflege erkrankter Kinder,
 
+wenn sie sich unmittelbar an solche Zeiten anschließen.
+
 ### § 24 — Beitragszeiten zur FZR
 
 (1) Beitragszeiten zur FZR sind Zeiten, in denen neben einer bestehenden Pflichtversicherung Beiträge für ein Einkommen über 600 Mark monatlich zur FZR entrichtet worden sind.
@@ -433,7 +692,11 @@ Den Zeiten der bergbaulichen Versicherung werden Dienstzeiten
 
 1. sozialpflichtversichert waren,
 
-2. Dienstzeiten geleistet habena)zur Erfüllung einer gesetzlichen Wehr- oder Zivildienstpflicht, b)während der Zeit der Zugehörigkeit zu einem Sonderversorgungssystem nach Anlage 2 des Anspruchs- und Anwartschaftsüberführungsgesetzes, zur Erfüllung einer gesetzlichen Wehr- oder Zivildienstpflicht, während der Zeit der Zugehörigkeit zu einem Sonderversorgungssystem nach Anlage 2 des Anspruchs- und Anwartschaftsüberführungsgesetzes,
+2. Dienstzeiten geleistet haben
+
+a) zur Erfüllung einer gesetzlichen Wehr- oder Zivildienstpflicht,
+
+b) während der Zeit der Zugehörigkeit zu einem Sonderversorgungssystem nach Anlage 2 des Anspruchs- und Anwartschaftsüberführungsgesetzes,
 
 3. ein Direktstudium absolviert haben,
 
@@ -442,6 +705,8 @@ Den Zeiten der bergbaulichen Versicherung werden Dienstzeiten
 5. im Rahmen der dienstlichen Entsendung von Ehepaaren außerhalb des Beitrittsgebiets aufgehalten haben, ohne selbst eine berufliche Tätigkeit auszuüben, wenn unmittelbar vor der Entsendung eine Pflichtversicherung bestanden hat,
 
 6. Zeiten der Betreuung eines ständig pflegebedürftigen Familienangehörigen nach § 19 Abs. 3,
+
+soweit die Zugehörigkeit zur FZR nicht durch Austritt beendet worden ist.
 
 (3) Als Beitragszeiten zur FZR gelten auch Zeiten, in denen Versicherte in der Zeit vom 1. März 1971 bis zum 30. Juni 1990 eine Strafe mit Freiheitsentzug verbüßt haben, für die sie rehabilitiert worden sind, wenn sie vor Beginn des Freiheitsentzugs der FZR angehört haben oder nach Beendigung des Freiheitsentzugs der FZR beigetreten waren.
 
@@ -465,6 +730,8 @@ Bei der Berechnung von Zusatzrenten aus der FZR werden als Zurechnungszeiten ang
 
 2. der Zeiten einer versicherungspflichtigen Tätigkeit nach § 7 Abs. 1 Satz 1 Nr. 3 und 4
 
+zählt ein Kalendermonat, der nur zum Teil mit rentenrechtlichen Zeiten belegt ist, als voller Monat.
+
 (2) Bei der Ermittlung
 
 1. der Anzahl der Arbeitsjahre nach § 30 Nr. 2,
@@ -474,6 +741,8 @@ Bei der Berechnung von Zusatzrenten aus der FZR werden als Zurechnungszeiten ang
 3. der Zeiten der bergmännischen Tätigkeit nach § 5 und
 
 4. der Zeiten von Untertagetätigkeiten
+
+zählen je zwölf Kalendermonate als ein Jahr, ein verbleibender Rest von mehr als sechs Kalendermonaten als ein weiteres Jahr.
 
 (3) Machen Versicherte glaubhaft, daß sie im Beitrittsgebiet in der Zeit vom 9. Mai 1945 bis 31. Dezember 1991 ein beitragspflichtiges Einkommen erzielt haben und von diesem entsprechende Beiträge zur FZR oder zur gesetzlichen Rentenversicherung gezahlt worden sind, sind die dem Einkommen zugrunde liegenden Zeiträume als Zeiten einer versicherungspflichtigen Tätigkeit oder Beitragszeiten zur FZR anzuerkennen. Satz 1 ist für die Anerkennung von Zeiten der freiwilligen Rentenversicherung entsprechend anzuwenden. Als Mittel der Glaubhaftmachung können auch Versicherungen an Eides Statt zugelassen werden. Der Träger der Rentenversicherung ist für die Abnahme eidesstattlicher Versicherungen zuständig.
 
@@ -485,8 +754,7 @@ Bei der Berechnung von Zusatzrenten aus der FZR werden als Zurechnungszeiten ang
 
 (2) Liegt eine nach dem durch Beiträge versicherten Arbeitsentgelt und Arbeitseinkommen errechnete Rente unter der Mindestrente oder einem Mindestbetrag, wird an Stelle der errechneten Rente die jeweilige Mindestrente oder der jeweilige Mindestbetrag geleistet.
 
-## Erster Unterabschnitt: Berechnung
-der Renten
+## Erster Unterabschnitt: Berechnung der Renten
 
 ### § 28 — Rentenformel für Monatsbetrag der Renten
 
@@ -510,7 +778,18 @@ der Renten
 
 4. Vollwaisenrenten 40 vom Hundert
 
+der Rente des Verstorbenen, auf die dieser Anspruch hatte oder bei Invalidität gehabt hätte. Bei einer Vollwaisenrente ist die Rente des Verstorbenen mit der höchsten Rente maßgebend. Die Übergangshinterbliebenenrente beträgt 270 Deutsche Mark. Die Unterhaltsrente wird in Höhe des gerichtlich festgelegten Unterhaltsbetrags, höchstens in Höhe von 330 Deutsche Mark gezahlt; eine Rente der Unfallversicherung ist darauf anzurechnen.
+
 ### § 29 — Festbetrag
+
+Der Festbetrag beträgt bei
+
+| 1. | weniger als 25 Arbeitsjahren | 170 Deutsche Mark, |
+| --- | --- | --- |
+| 2. | 25 bis weniger als 30 Arbeitsjahren | 180 Deutsche Mark, |
+| 3. | 30 bis weniger als 35 Arbeitsjahren | 190 Deutsche Mark, |
+| 4. | 35 bis weniger als 40 Arbeitsjahren | 200 Deutsche Mark und |
+| 5. | 40 und mehr Arbeitsjahren | 210 Deutsche Mark. |
 
 ### § 30 — Steigerungsbetrag
 
@@ -570,6 +849,8 @@ Der Steigerungsbetrag ergibt sich aus der Vervielfältigung von
 
 18. in denen Versicherte in der Zeit vom 8. Mai 1945 bis zum 30. Juni 1990 eine Strafe mit Freiheitsentzug verbüßt haben, für die sie rehabilitiert worden sind,
 
+insgesamt unberücksichtigt, wenn es für den Versicherten günstiger ist.
+
 (4) Liegt ein beitragspflichtiges Durchschnittseinkommen nicht vor, wird ein Betrag von 600 Deutsche Mark zugrunde gelegt.
 
 (5) Für Zeiten der Zugehörigkeit zu einem Zusatz- oder Sonderversorgungssystem im Sinne des Anspruchs- und Anwartschaftsüberführungsgesetzes wird bei der Ermittlung des beitragspflichtigen Durchschnittseinkommens nach den Absätzen 1 bis 4 der nach dem Anspruchs- und Anwartschaftsüberführungsgesetz ermittelte Verdienst zugrunde gelegt; für Zeiten bis zum 30. Juni 1990 wird höchstens das beitragspflichtige Einkommen bis 600 Mark monatlich berücksichtigt.
@@ -584,6 +865,8 @@ Der Steigerungsbetrag ergibt sich aus der Vervielfältigung von
 
 3. Bergmannsinvalidenrenten
 
+eins vom Hundert.
+
 (2) Der Steigerungssatz für jedes Jahr der bergbaulichen Versicherung beträgt bei
 
 1. Bergmannsaltersrenten,
@@ -592,7 +875,18 @@ Der Steigerungsbetrag ergibt sich aus der Vervielfältigung von
 
 3. Bergmannsvollrenten
 
+zwei vom Hundert.
+
 ### § 33 — Zuschlag für Untertagetätigkeiten
+
+Bergleute, die mehr als zehn Jahre Untertagetätigkeiten ausgeübt haben, erhalten für jedes Jahr mit solchen Tätigkeiten
+
+| 1. | vom 11. bis 15. Jahr | 1,00 Deutsche Mark, |
+| --- | --- | --- |
+| 2. | vom 16. bis 25. Jahr | 2,50 Deutsche Mark und |
+| 3. | für jedes weitere Jahr | 3,50 Deutsche Mark |
+
+als Zuschlag zu ihrer Rente. Dies gilt nicht für Zeiten des Bezugs einer solchen Rente.
 
 ### § 34 — Mindestrenten und Mindestbeträge
 
@@ -602,29 +896,55 @@ Der Steigerungsbetrag ergibt sich aus der Vervielfältigung von
 
 2. nur aufgrund der Wartezeiterfüllung durch Geburt von fünf und mehr Kindern
 
+besteht. Die Mindestrente beträgt 330 Deutsche Mark.
+
 (2) Für Versicherte, die Anspruch auf eine Rente wegen Alters, eine Invalidenrente oder eine Bergmannsinvalidenrente haben, ist der Mindestbetrag
 
-1. 340 Deutsche Mark bei 15 bis unter 20 Arbeitsjahren,
+1. 340 Deutsche Mark
 
-2. 350 Deutsche Mark bei 20 bis unter 25 Arbeitsjahren,
+bei 15 bis unter 20 Arbeitsjahren,
 
-3. 370 Deutsche Mark bei 25 bis unter 30 Arbeitsjahren,
+2. 350 Deutsche Mark
 
-4. 390 Deutsche Mark bei 30 bis unter 35 Arbeitsjahren,
+bei 20 bis unter 25 Arbeitsjahren,
 
-5. 410 Deutsche Mark bei 35 bis unter 40 Arbeitsjahren,
+3. 370 Deutsche Mark
 
-6. 430 Deutsche Mark bei 40 bis unter 45 Arbeitsjahren,
+bei 25 bis unter 30 Arbeitsjahren,
 
-7. 470 Deutsche Mark bei 45 und mehr Arbeitsjahren.
+4. 390 Deutsche Mark
+
+bei 30 bis unter 35 Arbeitsjahren,
+
+5. 410 Deutsche Mark
+
+bei 35 bis unter 40 Arbeitsjahren,
+
+6. 430 Deutsche Mark
+
+bei 40 bis unter 45 Arbeitsjahren,
+
+7. 470 Deutsche Mark
+
+bei 45 und mehr Arbeitsjahren.
+
+Anspruch auf den Mindestbetrag von 470 Deutsche Mark haben auch Frauen, die die allgemeine Wartezeit durch Zeiten einer versicherungspflichtigen Tätigkeit erfüllt und fünf oder mehr Kinder (§ 11 Abs. 1 Satz 2) geboren oder vor Vollendung des achten Lebensjahres in den Haushalt aufgenommen haben.
 
 (3) Renten wegen Todes werden mindestens in Höhe von
 
-1. 330 Deutsche Mark bei Anspruch auf Witwenrente oder Witwerrente,
+1. 330 Deutsche Mark
 
-2. 165 Deutsche Mark bei Anspruch auf Halbwaisenrente,
+bei Anspruch auf Witwenrente oder Witwerrente,
 
-3. 220 Deutsche Mark bei Anspruch auf Vollwaisenrente
+2. 165 Deutsche Mark
+
+bei Anspruch auf Halbwaisenrente,
+
+3. 220 Deutsche Mark
+
+bei Anspruch auf Vollwaisenrente
+
+geleistet.
 
 ## Zweiter Unterabschnitt: Sonderbestimmungen
 
@@ -640,6 +960,8 @@ Der Steigerungssatz beträgt für jedes Jahr der Beschäftigung
 
 4. vor dem 3. Oktober 1990 in Einrichtungen nach der Anordnung über die Berechnung von Renten der Sozialversicherung für bestimmte Gruppen von Werktätigen vom 12. April 1976
 
+1,5 vom Hundert, wenn die Beschäftigung in dieser Einrichtung mindestens zehn Jahre oder bei Eintritt von Invalidität in den Fällen der Nummer 2 oder 3 mindestens fünf Jahre ununterbrochen ausgeübt worden ist.
+
 ### § 36 — Zusätzlicher Steigerungsbetrag
 
 (1) Versicherte haben zusätzlich zur errechneten
@@ -652,14 +974,17 @@ Der Steigerungssatz beträgt für jedes Jahr der Beschäftigung
 
 4. Bergmannsinvalidenrente
 
+Anspruch auf einen Steigerungsbetrag in Höhe von 0,85 vom Hundert der insgesamt zur freiwilligen Rentenversicherung (§ 21) gezahlten Beiträge.
+
 (2) Hinterbliebene haben Anspruch auf einen zusätzlichen Steigerungsbetrag, wenn
 
 1. der Verstorbene die versicherungsrechtlichen Voraussetzungen für einen zusätzlichen Steigerungsbetrag erfüllt hatte und
 
 2. Anspruch auf eine Rente wegen Todes besteht.
 
-## Dritter Abschnitt: Renten aus der
-freiwilligen Zusatzrentenversicherung
+Der zusätzliche Steigerungsbetrag ergibt sich, indem der Vomhundertsatz nach § 28 Abs. 4 auf den zusätzlichen Steigerungsbetrag angewandt wird. Der von einem zusätzlichen Steigerungsbetrag für Beiträge nach Absatz 1 abzuleitende Steigerungsbetrag wird zusätzlich zur errechneten Hinterbliebenenrente geleistet.
+
+## Dritter Abschnitt: Renten aus der freiwilligen Zusatzrentenversicherung
 
 ### § 37 — Rentenformel für Monatsbetrag der Zusatzrenten
 
@@ -669,11 +994,19 @@ freiwilligen Zusatzrentenversicherung
 
 2. für jedes Jahr der Zurechnungszeit 1,0 vom Hundert
 
+des durch Beiträge zur FZR versicherten Durchschnittseinkommens.
+
 (2) Der Monatsbetrag beträgt
 
 1. bei Zusatzwitwenrente, Zusatzwitwerrente und Zusatzübergangshinterbliebenenrente 60 vom Hundert,
 
-2. bei Zusatzwaisenrente füra)Halbwaisen 30 vom Hundert, b)Vollwaisen 40 vom Hundert Halbwaisen 30 vom Hundert, Vollwaisen 40 vom Hundert
+2. bei Zusatzwaisenrente für
+
+a) Halbwaisen 30 vom Hundert,
+
+b) Vollwaisen 40 vom Hundert
+
+der nach Absatz 1 ermittelten Zusatzrente des Verstorbenen.
 
 ### § 38 — Durchschnittseinkommen für Zusatzrenten
 
@@ -695,6 +1028,8 @@ freiwilligen Zusatzrentenversicherung
 
 7. der vereinbarten unbezahlten Freistellung von der Arbeit bis zur Dauer von drei Wochen
 
+insgesamt unberücksichtigt, wenn Beitragspflicht zur Sozialversicherung nicht bestanden hat und bis zum Beginn dieser Zeit oder im gleichen Kalenderjahr Beiträge zur FZR gezahlt worden sind.
+
 (3) Bei der Ermittlung des Durchschnittseinkommens bleiben nach Beitritt zur FZR liegende Zeiten
 
 1. des Direktstudiums,
@@ -709,14 +1044,15 @@ freiwilligen Zusatzrentenversicherung
 
 6. in denen Versicherte in der Zeit vom 1. März 1971 bis zum 30. Juni 1990 eine Strafe mit Freiheitsentzug verbüßt haben, für die sie rehabilitiert worden sind,
 
+insgesamt unberücksichtigt, wenn es für den Versicherten günstiger ist.
+
 (4) Für Zeiten der Zugehörigkeit zu einem Zusatz- oder Sonderversorgungssystem im Sinne des Anspruchs- und Anwartschaftsüberführungsgesetzes vor dem 1. Juli 1990 wird bei der Ermittlung des Durchschnittseinkommens nach den Absätzen 1 bis 3 der nach dem Anspruchs- und Anwartschaftsüberführungsgesetz ermittelte Verdienst über 600 Mark monatlich zugrunde gelegt.
 
 (5) Für glaubhaft gemachte Beitragszeiten zur FZR wird für ein Kalenderjahr einer Vollzeitbeschäftigung der Verdienst über 600 Mark monatlich zugrunde gelegt, der sich aus den Durchschnittsverdiensten der Anlagen 13 und 14, geteilt durch die Werte der Anlage 10 zum Sechsten Buch Sozialgesetzbuch ergibt, höchstens jedoch fünf Sechstel der im Beitrittsgebiet jeweils geltenden Beitragsbemessungsgrenzen. Für jeden Teilzeitraum und jede Teilzeitbeschäftigung wird der entsprechende Anteil zugrunde gelegt. Die Sätze 1 und 2 sind für selbständig Tätige entsprechend anzuwenden.
 
 (6) § 31 Abs. 2 ist entsprechend anzuwenden.
 
-## Vierter Abschnitt: Erhöhung auf
-den Stand 31. Dezember 1991
+## Vierter Abschnitt: Erhöhung auf den Stand 31. Dezember 1991
 
 ### § 39 — Erhöhung auf den Stand 31. Dezember 1991
 
@@ -725,6 +1061,8 @@ den Stand 31. Dezember 1991
 1. um den nach der Anlage ermittelten Vomhundertsatz für das zweite Halbjahr 1991 erhöht und
 
 2. mit dem Faktor 1,3225 vervielfältigt
+
+werden.
 
 (2) Nach den Vorschriften des Ersten bis Dritten Abschnitts ermittelte Witwenrenten und Witwerrenten, Bergmannswitwenrenten und Bergmannswitwerrenten, Zusatzwitwenrenten und Zusatzwitwerrenten, Zusatzübergangshinterbliebenenrenten sowie Waisenrenten und Zusatzwaisenrenten werden auf den Stand 31. Dezember 1991 erhöht, indem sie
 
@@ -736,8 +1074,7 @@ den Stand 31. Dezember 1991
 
 (3) Zu den nach Absatz 1 oder 2 ermittelten Renten werden um 6,84 vom Hundert erhöhte Zusatzrenten nach der Verordnung über die freiwillige Versicherung auf Zusatzrente bei der Sozialversicherung vom 15. März 1968 (GBl. II Nr. 29 S. 154) geleistet.
 
-## Fünfter Abschnitt: Berechnung von
-Geldleistungen
+## Fünfter Abschnitt: Berechnung von Geldleistungen
 
 ### § 40 — Berechnung von Geldleistungen
 
@@ -753,24 +1090,47 @@ Bei der Berechnung des
 
 5. Monatsbetrags der Zusatzrenten
 
-## Viertes Kapitel: Zusammentreffen
-von Renten
+ist auf volle Deutsche Mark aufzurunden.
+
+## Viertes Kapitel: Zusammentreffen von Renten
 
 ### § 41 — Mehrere Rentenansprüche
 
 (1) Besteht für denselben Zeitraum Anspruch auf mehrere Renten gleicher Art, wird nur die höhere Rente gezahlt. Renten gleicher Art sind:
 
-1. Renten aus eigener Versicherung alsa)Altersrente, b)Bergmannsaltersrente, c)Bergmannsvollrente, d)Invalidenrente, e)Bergmannsinvalidenrente, f)Bergmannsrente, Altersrente, Bergmannsaltersrente, Bergmannsvollrente, Invalidenrente, Bergmannsinvalidenrente, Bergmannsrente,
+1. Renten aus eigener Versicherung als
 
-2. Renten aus der Versicherung des Verstorbenen alsa)Witwenrente und Witwerrente, b)Bergmannswitwenrente und Bergmannswitwerrente, Witwenrente und Witwerrente, Bergmannswitwenrente und Bergmannswitwerrente,
+a) Altersrente,
 
-3. Renten aus eigener FZR alsa)Zusatzaltersrente, b)Zusatzinvalidenrente. Zusatzaltersrente, Zusatzinvalidenrente.
+b) Bergmannsaltersrente,
+
+c) Bergmannsvollrente,
+
+d) Invalidenrente,
+
+e) Bergmannsinvalidenrente,
+
+f) Bergmannsrente,
+
+2. Renten aus der Versicherung des Verstorbenen als
+
+a) Witwenrente und Witwerrente,
+
+b) Bergmannswitwenrente und Bergmannswitwerrente,
+
+3. Renten aus eigener FZR als
+
+a) Zusatzaltersrente,
+
+b) Zusatzinvalidenrente.
 
 (2) Besteht für denselben Zeitraum Anspruch auf mehrere nicht gleichartige Renten aus der Sozialpflichtversicherung, wird die höhere Rente voll, die niedrigere in Höhe von 25 vom Hundert der errechneten Rente gezahlt. Sind die Renten nach Satz 1 gleich hoch, ist
 
 1. bei zwei Renten aus eigener Versicherung die Alters- oder Invalidenrente,
 
 2. beim Zusammentreffen einer Rente aus eigener Versicherung und einer Hinterbliebenenrente die Rente aus eigener Versicherung
+
+in voller Höhe zu zahlen. Der Mindestbetrag der als zweite Leistung gezahlten Rente beträgt 128 Deutsche Mark; dies gilt nicht für eine Bergmannsrente.
 
 (3) Besteht neben dem Anspruch auf Rente der Sozialpflichtversicherung Anspruch auf eine nicht gleichartige Rente aus der in die Sozialversicherung übernommenen Rente aus freiwilliger Versicherung bei der Staatlichen Versicherung der Deutschen Demokratischen Republik, sind die Bestimmungen des Absatzes 2 anzuwenden.
 
@@ -784,16 +1144,31 @@ Besteht aus der Versicherung eines Verstorbenen für mehrere Hinterbliebene Ansp
 
 (1) Besteht für denselben Zeitraum Anspruch auf eine Rente und eine Rente aus der Unfallversicherung gleicher Art, wird die Rente nur geleistet, wenn sie höher ist als die Rente aus der Unfallversicherung. Auf die Rente wird die für den gleichen Zeitraum zu leistende Rente aus der Unfallversicherung angerechnet. Renten gleicher Art sind:
 
-1. Verletztenrente aus der Unfallversicherung unda)Invalidenrente oder Bergmannsinvalidenrente, wenn nur unter Berücksichtigung der Unfallfolgen Invalidität, b)Bergmannsrente, wenn nur unter Berücksichtigung der Unfallfolgen Berufsunfähigkeit Invalidenrente oder Bergmannsinvalidenrente, wenn nur unter Berücksichtigung der Unfallfolgen Invalidität, Bergmannsrente, wenn nur unter Berücksichtigung der Unfallfolgen Berufsunfähigkeit vorliegt,
+1. Verletztenrente aus der Unfallversicherung und
 
-2. Unfallwitwenrente oder Unfallwitwerrente unda)Witwenrente oder Witwerrente, b)Bergmannswitwenrente oder Bergmannswitwerrente, c)Übergangshinterbliebenenrente, Witwenrente oder Witwerrente, Bergmannswitwenrente oder Bergmannswitwerrente, Übergangshinterbliebenenrente,
+a) Invalidenrente oder Bergmannsinvalidenrente, wenn nur unter Berücksichtigung der Unfallfolgen Invalidität,
 
-3. Unfallwaisenrente unda)Waisenrente, b)Bergmannswaisenrente. Waisenrente, Bergmannswaisenrente.
+b) Bergmannsrente, wenn nur unter Berücksichtigung der Unfallfolgen Berufsunfähigkeit
+
+vorliegt,
+
+2. Unfallwitwenrente oder Unfallwitwerrente und
+
+a) Witwenrente oder Witwerrente,
+
+b) Bergmannswitwenrente oder Bergmannswitwerrente,
+
+c) Übergangshinterbliebenenrente,
+
+3. Unfallwaisenrente und
+
+a) Waisenrente,
+
+b) Bergmannswaisenrente.
 
 (2) Besteht für denselben Zeitraum Anspruch auf mehrere nicht gleichartige Renten und ist eine der Renten eine Rente aus der Unfallversicherung, werden 50 vom Hundert der Rente aus der Unfallversicherung auf die höchste Rente angerechnet, wenn dieser höher als die Rente aus der Unfallversicherung ist. Ist sie die niedrigere Rente, wird sie in Höhe von 50 vom Hundert geleistet. Die übrigen Renten werden nicht geleistet. Die Bestimmungen des § 41 Abs. 2 Satz 2 sind entsprechend anzuwenden.
 
-## Fünftes Kapitel: Beginn, Änderung und
-Ende von Renten
+## Fünftes Kapitel: Beginn, Änderung und Ende von Renten
 
 ### § 44 — Beginn, Änderung und Ende von Renten
 
@@ -807,18 +1182,190 @@ Ende von Renten
 
 2. die neue Ehe aufgrund eines innerhalb eines Jahres nach der Wiederverheiratung gestellten Antrags auf Ehescheidung geschieden wird und eine Unterhaltszahlung durch das Gericht nicht festgelegt worden ist,
 
+wenn im übrigen die Voraussetzungen des § 11 Abs. 1 Nr. 1 erfüllt sind.
+
 ### § 45
 
 -
 
-### Anlage — (zu § 39)
+### Anlage — (zu § 39) Tabelle zur Erhöhung auf den Stand 31. Dezember 1991
 
-*) und früher
+(Fundstelle: BGBl. I 1991, 1675)
 
-++) und mehr
+| Arbeitsjahre | 2. Halbjahr 1991 | 1. Halbjahr 1991 | Erhöhung für das Jahr in vom Hundert |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1990 | 1989 | 1988 | 1987 | 1986 |  |  |  |
+| 51 ++) | 14,18 | 16,45 | 19,37 | 21,86 | 24,04 | 26,30 | 28,65 |
+| 50 | 13,13 | 15,23 | 18,14 | 20,62 | 22,81 | 25,07 | 27,42 |
+| 49 | 11,89 | 13,98 | 16,89 | 19,37 | 21,55 | 23,81 | 25,94 |
+| 48 | 10,79 | 12,88 | 15,61 | 18,09 | 20,27 | 22,53 | 24,66 |
+| 47 | 9,50 | 11,58 | 14,31 | 16,78 | 18,96 | 21,22 | 23,35 |
+| 46 | 8,35 | 10,26 | 12,98 | 15,45 | 17,63 | 19,88 | 22,01 |
+| 45 | 7,01 | 8,91 | 11,63 | 14,09 | 16,26 | 18,52 | 20,65 |
+| 44 | 5,81 | 7,72 | 10,25 | 12,70 | 14,87 | 17,12 | 19,25 |
+| 43 | 4,41 | 6,31 | 8,84 | 11,29 | 13,45 | 15,70 | 17,82 |
+| 42 | 3,16 | 4,88 | 7,40 | 9,84 | 12,00 | 14,24 | 16,36 |
+| 41 | 1,71 | 3,60 | 5,93 | 8,37 | 10,52 | 12,76 | 14,87 |
+| 40 | 0,39 | 3,11 | 4,43 | 6,86 | 9,00 | 11,24 | 13,35 |
+| 39 | 0,59 | 2,35 | 4,75 | 7,26 | 9,47 | 11,78 | 13,97 |
+| 38 | 0,00 | 0,79 | 3,18 | 5,67 | 7,88 | 10,19 | 12,37 |
+| 37 | 0,00 | 0,00 | 1,57 | 4,06 | 6,26 | 8,55 | 10,73 |
+| 36 | 0,00 | 0,00 | 0,00 | 2,40 | 4,59 | 6,88 | 9,05 |
+| 35 | 0,00 | 0,00 | 0,00 | 0,71 | 2,89 | 5,16 | 7,10 |
+| 34 | 0,00 | 0,00 | 0,00 | 0,94 | 3,20 | 5,56 | 7,80 |
+| 33 | 0,00 | 0,00 | 0,00 | 0,00 | 0,98 | 3,31 | 5,30 |
+| 32 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,18 | 2,11 |
+| 31 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 30 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 29 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 28 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 27 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 26 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 25 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 24 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 23 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 22 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 21 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 20 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| Arbeitsjahre | 2. Halbjahr 1991 | 1. Halbjahr 1991 | Erhöhung für das Jahr in vom Hundert |  |  |  |  |
+| 1985 | 1984 | 1983 | 1982 | 1981 |  |  |  |
+| 51 ++) | 14,18 | 16,45 | 30,63 | 32,45 | 34,80 | 37,23 | 39,49 |
+| 50 | 13,13 | 15,23 | 29,40 | 31,22 | 33,57 | 36,00 | 38,27 |
+| 49 | 11,89 | 13,98 | 27,93 | 29,97 | 32,32 | 34,51 | 36,77 |
+| 48 | 10,79 | 12,88 | 26,64 | 28,69 | 31,04 | 33,23 | 35,50 |
+| 47 | 9,50 | 11,58 | 25,33 | 27,38 | 29,73 | 31,93 | 34,20 |
+| 46 | 8,35 | 10,26 | 24,00 | 26,04 | 28,16 | 30,60 | 32,87 |
+| 45 | 7,01 | 8,91 | 22,63 | 24,68 | 26,79 | 29,23 | 31,25 |
+| 44 | 5,81 | 7,72 | 21,23 | 23,05 | 25,39 | 27,59 | 29,85 |
+| 43 | 4,41 | 6,31 | 19,80 | 21,62 | 23,96 | 26,16 | 28,43 |
+| 42 | 3,16 | 4,88 | 18,34 | 20,15 | 22,50 | 24,69 | 26,96 |
+| 41 | 1,71 | 3,60 | 16,84 | 18,66 | 21,00 | 23,19 | 25,46 |
+| 40 | 0,39 | 3,11 | 15,32 | 17,12 | 19,47 | 21,66 | 23,67 |
+| 39 | 0,59 | 2,35 | 16,02 | 17,89 | 20,33 | 22,61 | 24,71 |
+| 38 | 0,00 | 0,79 | 14,41 | 16,28 | 18,47 | 20,74 | 23,09 |
+| 37 | 0,00 | 0,00 | 12,76 | 14,63 | 16,81 | 19,08 | 21,44 |
+| 36 | 0,00 | 0,00 | 11,07 | 12,94 | 15,12 | 17,38 | 19,20 |
+| 35 | 0,00 | 0,00 | 8,89 | 10,50 | 12,40 | 14,12 | 15,89 |
+| 34 | 0,00 | 0,00 | 9,90 | 11,84 | 14,10 | 15,92 | 17,80 |
+| 33 | 0,00 | 0,00 | 7,13 | 8,79 | 10,74 | 12,51 | 14,34 |
+| 32 | 0,00 | 0,00 | 3,88 | 5,49 | 7,39 | 9,10 | 10,87 |
+| 31 | 0,00 | 0,00 | 0,64 | 2,19 | 4,03 | 5,69 | 7,41 |
+| 30 | 0,00 | 0,00 | 0,00 | 0,00 | 0,67 | 2,28 | 3,94 |
+| 29 | 0,00 | 0,00 | 0,00 | 0,00 | 1,90 | 3,60 | 5,37 |
+| 28 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 1,74 |
+| 27 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 26 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 25 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 24 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 23 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 22 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 21 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 20 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| Arbeitsjahre | 2. Halbjahr 1991 | 1. Halbjahr 1991 | Erhöhung für das Jahr in vom Hundert |  |  |  |  |
+| 1980 | 1979 | 1978 | 1977 | 1976 |  |  |  |
+| 51 ++) | 14,18 | 16,45 | 41,82 | 44,24 | 46,74 | 49,33 | 52,02 |
+| 50 | 13,13 | 15,23 | 40,62 | 43,04 | 45,55 | 47,85 | 50,84 |
+| 49 | 11,89 | 13,98 | 39,11 | 41,53 | 44,04 | 46,64 | 49,33 |
+| 48 | 10,79 | 12,88 | 37,85 | 40,27 | 42,79 | 45,10 | 47,79 |
+| 47 | 9,50 | 11,58 | 36,55 | 38,71 | 41,22 | 43,24 | 44,71 |
+| 46 | 8,35 | 10,26 | 34,96 | 37,39 | 39,06 | 40,19 | 41,64 |
+| 45 | 7,01 | 8,91 | 33,07 | 34,67 | 36,03 | 37,14 | 38,56 |
+| 44 | 5,81 | 7,72 | 32,21 | 34,37 | 36,89 | 39,21 | 41,91 |
+| 43 | 4,41 | 6,31 | 30,78 | 32,95 | 35,47 | 37,50 | 40,20 |
+| 42 | 3,16 | 4,88 | 29,05 | 31,49 | 33,73 | 36,05 | 38,76 |
+| 41 | 1,71 | 3,60 | 27,56 | 29,72 | 32,24 | 34,27 | 36,97 |
+| 40 | 0,39 | 3,11 | 26,02 | 28,18 | 30,42 | 32,74 | 34,23 |
+| 39 | 0,59 | 2,35 | 26,88 | 29,42 | 31,76 | 33,88 | 36,71 |
+| 38 | 0,00 | 0,79 | 25,27 | 27,52 | 29,85 | 31,97 | 33,52 |
+| 37 | 0,00 | 0,00 | 23,61 | 25,86 | 27,31 | 28,50 | 30,01 |
+| 36 | 0,00 | 0,00 | 20,81 | 22,46 | 23,87 | 25,02 | 26,49 |
+| 35 | 0,00 | 0,00 | 17,45 | 19,06 | 20,43 | 21,55 | 22,98 |
+| 34 | 0,00 | 0,00 | 19,47 | 21,18 | 22,64 | 23,84 | 25,37 |
+| 33 | 0,00 | 0,00 | 15,95 | 17,61 | 19,03 | 20,20 | 21,68 |
+| 32 | 0,00 | 0,00 | 12,44 | 14,05 | 15,43 | 16,55 | 17,99 |
+| 31 | 0,00 | 0,00 | 8,93 | 10,49 | 11,82 | 12,91 | 14,30 |
+| 30 | 0,00 | 0,00 | 5,41 | 6,92 | 8,21 | 9,27 | 10,62 |
+| 29 | 0,00 | 0,00 | 6,93 | 8,54 | 9,92 | 11,04 | 12,48 |
+| 28 | 0,00 | 0,00 | 3,24 | 4,80 | 6,13 | 7,21 | 8,61 |
+| 27 | 0,00 | 0,00 | 0,00 | 1,05 | 2,33 | 3,38 | 4,73 |
+| 26 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,85 |
+| 25 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 24 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 23 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 22 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 21 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 20 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| Arbeitsjahre | 2. Halbjahr 1991 | 1. Halbjahr 1991 | Erhöhung für das Jahr in vom Hundert |  |  |  |  |
+| 1975 | 1974 | 1973 | 1972 | 1971 |  |  |  |
+| 51 ++) | 14,18 | 16,45 | 54,48 | 57,36 | 60,00 | 60,34 | 60,34 |
+| 50 | 13,13 | 15,23 | 53,32 | 55,88 | 56,86 | 57,19 | 57,19 |
+| 49 | 11,89 | 13,98 | 51,81 | 52,76 | 53,73 | 54,05 | 54,05 |
+| 48 | 10,79 | 12,88 | 48,71 | 49,64 | 50,59 | 50,91 | 50,91 |
+| 47 | 9,50 | 11,58 | 45,62 | 46,53 | 47,45 | 47,76 | 47,76 |
+| 46 | 8,35 | 10,26 | 42,52 | 43,41 | 44,31 | 44,62 | 44,62 |
+| 45 | 7,01 | 8,91 | 39,42 | 40,29 | 41,18 | 41,47 | 41,47 |
+| 44 | 5,81 | 7,72 | 44,09 | 46,67 | 49,67 | 51,05 | 51,05 |
+| 43 | 4,41 | 6,31 | 42,70 | 44,95 | 47,28 | 47,62 | 47,62 |
+| 42 | 3,16 | 4,88 | 40,94 | 42,87 | 43,85 | 44,18 | 44,18 |
+| 41 | 1,71 | 3,60 | 38,52 | 39,47 | 40,43 | 40,75 | 40,75 |
+| 40 | 0,39 | 3,11 | 35,14 | 36,07 | 37,00 | 37,32 | 37,32 |
+| 39 | 0,59 | 2,35 | 38,01 | 39,00 | 40,00 | 40,34 | 40,34 |
+| 38 | 0,00 | 0,79 | 34,47 | 35,43 | 36,41 | 36,74 | 36,74 |
+| 37 | 0,00 | 0,00 | 30,93 | 31,87 | 32,82 | 33,14 | 33,14 |
+| 36 | 0,00 | 0,00 | 27,39 | 28,31 | 29,23 | 29,54 | 29,54 |
+| 35 | 0,00 | 0,00 | 23,85 | 24,74 | 25,64 | 25,94 | 25,94 |
+| 34 | 0,00 | 0,00 | 26,30 | 27,25 | 28,22 | 28,54 | 28,54 |
+| 33 | 0,00 | 0,00 | 22,59 | 23,51 | 24,44 | 24,76 | 24,76 |
+| 32 | 0,00 | 0,00 | 18,87 | 19,77 | 20,67 | 20,98 | 20,98 |
+| 31 | 0,00 | 0,00 | 15,16 | 16,02 | 16,90 | 17,20 | 17,20 |
+| 30 | 0,00 | 0,00 | 11,44 | 12,28 | 13,13 | 13,42 | 13,42 |
+| 29 | 0,00 | 0,00 | 13,37 | 14,27 | 15,18 | 15,48 | 15,48 |
+| 28 | 0,00 | 0,00 | 9,46 | 10,33 | 11,21 | 11,50 | 11,50 |
+| 27 | 0,00 | 0,00 | 5,55 | 6,39 | 7,23 | 7,52 | 7,52 |
+| 26 | 0,00 | 0,00 | 1,64 | 2,44 | 3,26 | 3,54 | 3,54 |
+| 25 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 24 | 0,00 | 0,00 | 0,00 | 0,00 | 0,67 | 0,96 | 0,96 |
+| 23 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 22 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 21 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 20 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| Arbeitsjahre | 2. Halbjahr 1991 | 1. Halbjahr 1991 | Erhöhung für das Jahr in vom Hundert |  |  |  |  |
+| 1970 *) |  |  |  |  |  |  |  |
+| 51 ++) | 14,18 | 16,45 | 62,04 |  |  |  |  |
+| 50 | 13,13 | 15,23 | 58,87 |  |  |  |  |
+| 49 | 11,89 | 13,98 | 55,69 |  |  |  |  |
+| 48 | 10,79 | 12,88 | 52,51 |  |  |  |  |
+| 47 | 9,50 | 11,58 | 49,33 |  |  |  |  |
+| 46 | 8,35 | 10,26 | 46,16 |  |  |  |  |
+| 45 | 7,01 | 8,91 | 42,98 |  |  |  |  |
+| 44 | 5,81 | 7,72 | 52,81 |  |  |  |  |
+| 43 | 4,41 | 6,31 | 49,33 |  |  |  |  |
+| 42 | 3,16 | 4,88 | 45,86 |  |  |  |  |
+| 41 | 1,71 | 3,60 | 42,39 |  |  |  |  |
+| 40 | 0,39 | 3,11 | 38,91 |  |  |  |  |
+| 39 | 0,59 | 2,35 | 42,05 |  |  |  |  |
+| 38 | 0,00 | 0,79 | 38,41 |  |  |  |  |
+| 37 | 0,00 | 0,00 | 34,76 |  |  |  |  |
+| 36 | 0,00 | 0,00 | 31,12 |  |  |  |  |
+| 35 | 0,00 | 0,00 | 27,48 |  |  |  |  |
+| 34 | 0,00 | 0,00 | 30,19 |  |  |  |  |
+| 33 | 0,00 | 0,00 | 26,36 |  |  |  |  |
+| 32 | 0,00 | 0,00 | 22,53 |  |  |  |  |
+| 31 | 0,00 | 0,00 | 18,70 |  |  |  |  |
+| 30 | 0,00 | 0,00 | 14,87 |  |  |  |  |
+| 29 | 0,00 | 0,00 | 17,04 |  |  |  |  |
+| 28 | 0,00 | 0,00 | 13,01 |  |  |  |  |
+| 27 | 0,00 | 0,00 | 8,97 |  |  |  |  |
+| 26 | 0,00 | 0,00 | 4,94 |  |  |  |  |
+| 25 | 0,00 | 0,00 | 0,90 |  |  |  |  |
+| 24 | 0,00 | 0,00 | 2,40 |  |  |  |  |
+| 23 | 0,00 | 0,00 | 0,00 |  |  |  |  |
+| 22 | 0,00 | 0,00 | 0,00 |  |  |  |  |
+| 21 | 0,00 | 0,00 | 0,00 |  |  |  |  |
+| 20 | 0,00 | 0,00 | 0,00 |  |  |  |  |
+| *) und früher ++) und mehr |  |  |  |  |  |  |  |
 
-## Art 39: Rückkehr zum einheitlichen
-Verordnungsrang
+## Art 39: Rückkehr zum einheitlichen Verordnungsrang
 
 
 Die auf den Artikeln 32 bis 34 beruhenden Teile der dort geänderten Verordnungen können aufgrund der jeweils einschlägigen Ermächtigung in Verbindung mit diesem Artikel durch Rechtsverordnung geändert oder aufgehoben werden.
@@ -832,11 +1379,15 @@ Die auf den Artikeln 32 bis 34 beruhenden Teile der dort geänderten Verordnunge
 
 (3)
 
+(4) Mit Wirkung vom 1. Januar 1991 treten in Kraft: Artikel 8 Nr. 14 §§ 1151, 1154 Abs. 4 Satz 3, § 1156 Abs. 4, §§ 1157, 1159 und 1160, Artikel 35 Abs. 1 Nr. 1 sowie Artikel 37 Nr. 1, soweit in Absatz 10 nicht etwas anderes bestimmt ist.
+
 (5)
 
 (6)
 
 (7)
+
+(8) Am Tage nach der Verkündung treten in Kraft: Artikel 1 Nr. 40, 43, 69, 77, 95, 103, 122 und 123, Artikel 3, 4, 5 Nr. 2, Artikel 6, 7, 8 Nr. 15, Artikel 9 Nr. 1, Artikel 10 bis 13, 14 Nr. 6, 7, 20 Buchstabe a und Nr. 21, Artikel 15 Nr. 1 Buchstabe a, Nr. 2 Buchstaben c und e und Nr. 3, Artikel 19 Nr. 8 Buchstaben b bis d, Artikel 23 Nr. 3, Artikel 24, Artikel 35 Abs. 1 Nr. 5 und Abs. 3, Artikel 37 Nr. 2, soweit in Absatz 10 nicht etwas anderes bestimmt ist, Artikel 38, 39 und 40 § 3 Abs. 2.
 
 (9) Am ersten Tag des auf die Verkündung folgenden Kalendermonats tritt Artikel 35 Abs. 1 Nr. 6 in Kraft.
 
@@ -845,3 +1396,7 @@ Die auf den Artikeln 32 bis 34 beruhenden Teile der dort geänderten Verordnunge
 (10a) Am 1. Dezember 1991 tritt Artikel 1 Nr. 134 in Kraft.
 
 (11)
+
+(12) Artikel 16 Nr. 1 und 3, der in Artikel 17 neugefaßte § 6 Abs. 2 des Gesetzes zur Neuregelung der Altershilfe für Landwirte und Artikel 18 treten nur in dem Gebiet der Bundesrepublik Deutschland nach dem Stand vom 2. Oktober 1990 in Kraft.
+
+> Art. 42 Abs. 4 Kursivdruck: Betr. Art. 8 Art. 42 Abs. 8 Kursivdruck: Betr. Art. 1, 3, 6, 7, 8, 9, 10 bis 13, 14, 20, 15, 19, 23, 24 u. 40

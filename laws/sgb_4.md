@@ -2,7 +2,8 @@
 
 **Abkürzung:** SGB 4
 **Ausfertigungsdatum:** 1976-12-23
-**Stand:** Neugefasst durch Bek. v. 12.11.2009 I 3710, 3973; 2011 I 363;
+**Stand:** zuletzt geändert durch Art. 2 G v. 24.7.2026 I Nr. 228
+**Hinweis:** Neugefasst durch Bek. v. 12.11.2009 I 3710, 3973; 2011 I 363;
 
 ---
 
@@ -39,6 +40,8 @@
 1. in der gesetzlichen Kranken-,Renten- und Pflegeversicherung versichert und in die Versicherungspflicht nach dem Dritten Buch einbezogen,
 
 2. in der gesetzlichen Unfallversicherung versichert, wenn der Reeder das Seeschiff der Unfallverhütung und Schiffssicherheitsüberwachung durch die Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation unterstellt hat und der Staat, dessen Flagge das Seeschiff führt, dem nicht widerspricht.
+
+Für deutsche Seeleute, die ihren Wohnsitz oder gewöhnlichen Aufenthalt im Inland haben und auf einem Seeschiff beschäftigt sind, das im überwiegenden wirtschaftlichen Eigentum eines deutschen Reeders mit Sitz im Inland steht, ist der Reeder verpflichtet, einen Antrag nach Satz 1 Nummer 1 und unter den Voraussetzungen des Satzes 1 Nummer 2 einen Antrag nach Satz 1 Nummer 2 zu stellen. Der Reeder hat auf Grund der Antragstellung gegenüber den Versicherungsträgern die Pflichten eines Arbeitgebers. Ein Reeder mit Sitz im Ausland hat für die Erfüllung seiner Verbindlichkeiten gegenüber den Versicherungsträgern einen Bevollmächtigten im Inland zu bestellen. Der Reeder und der Bevollmächtigte haften gegenüber den Versicherungsträgern als Gesamtschuldner; sie haben auf Verlangen entsprechende Sicherheit zu leisten.
 
 (4) Die Versicherung weiterer Personengruppen in einzelnen Versicherungszweigen ergibt sich aus den für sie geltenden besonderen Vorschriften.
 
@@ -78,6 +81,8 @@ Regelungen des über- und zwischenstaatlichen Rechts bleiben unberührt.
 
 2. das monatlich fällige Arbeitsentgelt in der Zeit der Freistellung nicht unangemessen von dem für die vorausgegangenen zwölf Kalendermonate abweicht, in denen Arbeitsentgelt bezogen wurde.
 
+Satz 1 gilt entsprechend, wenn während einer bis zu dreimonatigen Freistellung Arbeitsentgelt aus einer Vereinbarung zur flexiblen Gestaltung der werktäglichen oder wöchentlichen Arbeitszeit oder dem Ausgleich betrieblicher Produktions- und Arbeitszeitzyklen fällig ist. Beginnt ein Beschäftigungsverhältnis mit einer Zeit der Freistellung, gilt Satz 1 Nummer 2 mit der Maßgabe, dass das monatlich fällige Arbeitsentgelt in der Zeit der Freistellung nicht unangemessen von dem für die Zeit der Arbeitsleistung abweichen darf, mit der das Arbeitsentgelt später erzielt werden soll. Eine Beschäftigung gegen Arbeitsentgelt besteht während der Zeit der Freistellung auch, wenn die Arbeitsleistung, mit der das Arbeitsentgelt später erzielt werden soll, wegen einer im Zeitpunkt der Vereinbarung nicht vorhersehbaren vorzeitigen Beendigung des Beschäftigungsverhältnisses nicht mehr erbracht werden kann. Die Vertragsparteien können beim Abschluss der Vereinbarung nur für den Fall, dass Wertguthaben wegen der Beendigung der Beschäftigung auf Grund verminderter Erwerbsfähigkeit, des Erreichens einer Altersgrenze, zu der eine Rente wegen Alters beansprucht werden kann, oder des Todes des Beschäftigten nicht mehr für Zeiten einer Freistellung von der Arbeitsleistung verwendet werden können, einen anderen Verwendungszweck vereinbaren. Die Sätze 1 bis 4 gelten nicht für Beschäftigte, auf die Wertguthaben übertragen werden.
+
 (1b) Die Möglichkeit eines Arbeitnehmers zur Vereinbarung flexibler Arbeitszeiten gilt nicht als eine die Kündigung des Arbeitsverhältnisses durch den Arbeitgeber begründende Tatsache im Sinne des § 1 Absatz 2 Satz 1 des Kündigungsschutzgesetzes.
 
 (2) Als Beschäftigung gilt auch der Erwerb beruflicher Kenntnisse, Fertigkeiten oder Erfahrungen im Rahmen betrieblicher Berufsbildung.
@@ -108,6 +113,8 @@ Regelungen des über- und zwischenstaatlichen Rechts bleiben unberührt.
 
 2. er für den Zeitraum zwischen Aufnahme der Beschäftigung und der Entscheidung eine Absicherung gegen das finanzielle Risiko von Krankheit und zur Altersvorsorge vorgenommen hat, die der Art nach den Leistungen der gesetzlichen Krankenversicherung und der gesetzlichen Rentenversicherung entspricht.
 
+Die Deutsche Rentenversicherung Bund stellt den Zeitpunkt fest, der als Tag des Eintritts in das Beschäftigungsverhältnis gilt. Der Gesamtsozialversicherungsbeitrag wird erst zu dem Zeitpunkt fällig, zu dem die Entscheidung, dass eine Beschäftigung vorliegt, unanfechtbar geworden ist.
+
 (6) Widerspruch und Klage gegen Entscheidungen nach den Absätzen 2 und 4a haben aufschiebende Wirkung. Im Widerspruchsverfahren können die Beteiligten nach Begründung des Widerspruchs eine mündliche Anhörung beantragen, die gemeinsam mit den anderen Beteiligten erfolgen soll. Eine Klage auf Erlass der Entscheidung ist abweichend von § 88 Absatz 1 des Sozialgerichtsgesetzes nach Ablauf von drei Monaten zulässig.
 
 (7) Absatz 2 Satz 2 und 3, Absätze 4a bis 4c und Absatz 6 Satz 2 treten mit Ablauf des 30. Juni 2027 außer Kraft. Die Deutsche Rentenversicherung Bund legt dem Bundesministerium für Arbeit und Soziales bis zum 31. Dezember 2025 einen Bericht über die Erfahrungen bei der Anwendung des Absatzes 2 Satz 2 und 3, der Absätze 4a bis 4c und des Absatzes 6 Satz 2 vor.
@@ -130,9 +137,19 @@ Eine Wertguthabenvereinbarung liegt vor, wenn
 
 (1) Das Wertguthaben auf Grund einer Vereinbarung nach § 7b kann bis zum Ablauf des Kalendermonats des Erreichens der Regelaltersgrenze nach dem Sechsten Buch in Anspruch genommen werden
 
-1. für gesetzlich geregelte vollständige oder teilweise Freistellungen von der Arbeitsleistung oder gesetzlich geregelte Verringerungen der Arbeitszeit, insbesondere für Zeiten, a)in denen der Beschäftigte eine Freistellung nach § 3 des Pflegezeitgesetzes oder nach § 2 des Familienpflegezeitgesetzes verlangen kann,b)in denen der Beschäftigte nach § 15 des Bundeselterngeld- und Elternzeitgesetzes ein Kind selbst betreut und erzieht,c)für die der Beschäftigte eine Verringerung seiner vertraglich vereinbarten Arbeitszeit nach § 8 oder § 9a des Teilzeit- und Befristungsgesetzes verlangen kann; § 8 des Teilzeit- und Befristungsgesetzes gilt mit der Maßgabe, dass die Verringerung der Arbeitszeit auf die Dauer der Entnahme aus dem Wertguthaben befristet werden kann, in denen der Beschäftigte eine Freistellung nach § 3 des Pflegezeitgesetzes oder nach § 2 des Familienpflegezeitgesetzes verlangen kann, in denen der Beschäftigte nach § 15 des Bundeselterngeld- und Elternzeitgesetzes ein Kind selbst betreut und erzieht, für die der Beschäftigte eine Verringerung seiner vertraglich vereinbarten Arbeitszeit nach § 8 oder § 9a des Teilzeit- und Befristungsgesetzes verlangen kann; § 8 des Teilzeit- und Befristungsgesetzes gilt mit der Maßgabe, dass die Verringerung der Arbeitszeit auf die Dauer der Entnahme aus dem Wertguthaben befristet werden kann,
+1. für gesetzlich geregelte vollständige oder teilweise Freistellungen von der Arbeitsleistung oder gesetzlich geregelte Verringerungen der Arbeitszeit, insbesondere für Zeiten,
 
-2. für vertraglich vereinbarte vollständige oder teilweise Freistellungen von der Arbeitsleistung oder vertraglich vereinbarte Verringerungen der Arbeitszeit, insbesondere für Zeiten, a)die unmittelbar vor dem Zeitpunkt liegen, zu dem der Beschäftigte eine Rente wegen Alters nach dem Sechsten Buch bezieht oder beziehen könnte oder die darüber hinaus längstens bis zum Ablauf des Kalendermonats des Erreichens der Regelaltersgrenze nach dem Sechsten Buch reichen oderb)in denen der Beschäftigte an beruflichen Qualifizierungsmaßnahmen teilnimmt. die unmittelbar vor dem Zeitpunkt liegen, zu dem der Beschäftigte eine Rente wegen Alters nach dem Sechsten Buch bezieht oder beziehen könnte oder die darüber hinaus längstens bis zum Ablauf des Kalendermonats des Erreichens der Regelaltersgrenze nach dem Sechsten Buch reichen oder in denen der Beschäftigte an beruflichen Qualifizierungsmaßnahmen teilnimmt.
+a) in denen der Beschäftigte eine Freistellung nach § 3 des Pflegezeitgesetzes oder nach § 2 des Familienpflegezeitgesetzes verlangen kann,
+
+b) in denen der Beschäftigte nach § 15 des Bundeselterngeld- und Elternzeitgesetzes ein Kind selbst betreut und erzieht,
+
+c) für die der Beschäftigte eine Verringerung seiner vertraglich vereinbarten Arbeitszeit nach § 8 oder § 9a des Teilzeit- und Befristungsgesetzes verlangen kann; § 8 des Teilzeit- und Befristungsgesetzes gilt mit der Maßgabe, dass die Verringerung der Arbeitszeit auf die Dauer der Entnahme aus dem Wertguthaben befristet werden kann,
+
+2. für vertraglich vereinbarte vollständige oder teilweise Freistellungen von der Arbeitsleistung oder vertraglich vereinbarte Verringerungen der Arbeitszeit, insbesondere für Zeiten,
+
+a) die unmittelbar vor dem Zeitpunkt liegen, zu dem der Beschäftigte eine Rente wegen Alters nach dem Sechsten Buch bezieht oder beziehen könnte oder die darüber hinaus längstens bis zum Ablauf des Kalendermonats des Erreichens der Regelaltersgrenze nach dem Sechsten Buch reichen oder
+
+b) in denen der Beschäftigte an beruflichen Qualifizierungsmaßnahmen teilnimmt.
 
 (2) Die Vertragsparteien können die Zwecke, für die das Wertguthaben in Anspruch genommen werden kann, in der Vereinbarung nach § 7b abweichend von Absatz 1 auf bestimmte Zwecke beschränken.
 
@@ -156,6 +173,8 @@ Eine Wertguthabenvereinbarung liegt vor, wenn
 
 2. das Wertguthaben des Beschäftigten einschließlich des darin enthaltenen Gesamtsozialversicherungsbeitrages einen Betrag in Höhe der monatlichen Bezugsgröße übersteigt.
 
+In einem Tarifvertrag oder auf Grund eines Tarifvertrages in einer Betriebsvereinbarung kann ein von Satz 1 Nummer 2 abweichender Betrag vereinbart werden.
+
 (2) Zur Erfüllung der Verpflichtung nach Absatz 1 sind Wertguthaben unter Ausschluss der Rückführung durch einen Dritten zu führen, der im Fall der Insolvenz des Arbeitgebers für die Erfüllung der Ansprüche aus dem Wertguthaben für den Arbeitgeber einsteht, insbesondere in einem Treuhandverhältnis, das die unmittelbare Übertragung des Wertguthabens in das Vermögen des Dritten und die Anlage des Wertguthabens auf einem offenen Treuhandkonto oder in anderer geeigneter Weise sicherstellt. Die Vertragsparteien können in der Vereinbarung nach § 7b ein anderes, einem Treuhandverhältnis im Sinne des Satzes 1 gleichwertiges Sicherungsmittel vereinbaren, insbesondere ein Versicherungsmodell oder ein schuldrechtliches Verpfändungs- oder Bürgschaftsmodell mit ausreichender Sicherung gegen Kündigung.
 
 (3) Keine geeigneten Vorkehrungen sind bilanzielle Rückstellungen sowie zwischen Konzernunternehmen (§ 18 des Aktiengesetzes) begründete Einstandspflichten, insbesondere Bürgschaften, Patronatserklärungen oder Schuldbeitritte.
@@ -174,6 +193,8 @@ Eine Wertguthabenvereinbarung liegt vor, wenn
 
 4. die Sicherungsmittel den im Wertguthaben enthaltenen Gesamtsozialversicherungsbeitrag nicht umfassen,
 
+weist er in dem Verwaltungsakt nach § 28p Absatz 1 Satz 5 den in dem Wertguthaben enthaltenen und vom Arbeitgeber zu zahlenden Gesamtsozialversicherungsbeitrag aus. Weist der Arbeitgeber dem Träger der Rentenversicherung innerhalb von zwei Monaten nach der Feststellung nach Satz 1 nach, dass er seiner Verpflichtung nach Absatz 1 nachgekommen ist, entfällt die Verpflichtung zur sofortigen Zahlung des Gesamtsozialversicherungsbeitrages. Hat der Arbeitgeber den Nachweis nach Satz 2 nicht innerhalb der dort vorgesehenen Frist erbracht, ist die Vereinbarung nach § 7b als von Anfang an unwirksam anzusehen; das Wertguthaben ist aufzulösen.
+
 (7) Kommt es wegen eines nicht geeigneten oder nicht ausreichenden Insolvenzschutzes zu einer Verringerung oder einem Verlust des Wertguthabens, haftet der Arbeitgeber für den entstandenen Schaden. Ist der Arbeitgeber eine juristische Person oder eine Gesellschaft ohne Rechtspersönlichkeit haften auch die organschaftlichen Vertreter gesamtschuldnerisch für den Schaden. Der Arbeitgeber oder ein organschaftlicher Vertreter haften nicht, wenn sie den Schaden nicht zu vertreten haben.
 
 (8) Eine Beendigung, Auflösung oder Kündigung der Vorkehrungen zum Insolvenzschutz vor der bestimmungsgemäßen Auflösung des Wertguthabens ist unzulässig, es sei denn, die Vorkehrungen werden mit Zustimmung des Beschäftigten durch einen mindestens gleichwertigen Insolvenzschutz abgelöst.
@@ -187,6 +208,8 @@ Eine Wertguthabenvereinbarung liegt vor, wenn
 1. auf den neuen Arbeitgeber übertragen wird, wenn dieser mit dem Beschäftigten eine Wertguthabenvereinbarung nach § 7b abgeschlossen und der Übertragung zugestimmt hat,
 
 2. auf die Deutsche Rentenversicherung Bund übertragen wird, wenn das Wertguthaben einschließlich des Gesamtsozialversicherungsbeitrages einen Betrag in Höhe des Sechsfachen der monatlichen Bezugsgröße übersteigt; die Rückübertragung ist ausgeschlossen.
+
+Nach der Übertragung sind die mit dem Wertguthaben verbundenen Arbeitgeberpflichten vom neuen Arbeitgeber oder von der Deutschen Rentenversicherung Bund zu erfüllen.
 
 (2) Im Fall der Übertragung auf die Deutsche Rentenversicherung Bund kann der Beschäftigte das Wertguthaben für Zeiten der Freistellung von der Arbeitsleistung und Zeiten der Verringerung der vertraglich vereinbarten Arbeitszeit nach § 7c Absatz 1 sowie auch außerhalb eines Arbeitsverhältnisses für die in § 7c Absatz 1 Nummer 2 Buchstabe a genannten Zeiten in Anspruch nehmen. Der Antrag ist spätestens einen Monat vor der begehrten Freistellung schriftlich bei der Deutschen Rentenversicherung Bund zu stellen; in dem Antrag ist auch anzugeben, in welcher Höhe Arbeitsentgelt aus dem Wertguthaben entnommen werden soll; dabei ist § 7 Absatz 1a Satz 1 Nummer 2 zu berücksichtigen.
 
@@ -298,6 +321,8 @@ Gesamteinkommen ist die Summe der Einkünfte im Sinne des Einkommensteuerrechts;
 
 4. den Wert der Sachbezüge nach dem tatsächlichen Verkehrswert im Voraus für jedes Kalenderjahr.
 
+Dabei ist eine möglichst weitgehende Übereinstimmung mit den Regelungen des Steuerrechts sicherzustellen.
+
 (2) Das Bundesministerium für Arbeit und Soziales bestimmt im Voraus für jedes Kalenderjahr durch Rechtsverordnung mit Zustimmung des Bundesrates die Bezugsgröße (§ 18). Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates auch sonstige aus der Bezugsgröße abzuleitende Beträge zu bestimmen.
 
 ### § 17a — Umrechnung von ausländischem Einkommen
@@ -314,11 +339,15 @@ Gesamteinkommen ist die Summe der Einkünfte im Sinne des Einkommensteuerrechts;
 
 3. eine Kursveränderung von mehr als 10 vom Hundert gegenüber der letzten Umrechnung eintritt, jedoch nicht vor Ablauf von drei Kalendermonaten.
 
+Die Kursveränderung nach Nummer 3 sowie der neue Umrechnungskurs werden in entsprechender Anwendung von Absatz 2 ermittelt.
+
 (4) Die Absätze 1 bis 3 finden entsprechende Anwendung auf
 
 1. Unterhaltsleistungen,
 
 2. Prämien für eine Krankenversicherung.
+
+Sie finden keine Anwendung bei der Ermittlung von Bemessungsgrundlagen von Sozialleistungen.
 
 (5) Die Absätze 1 bis 4 sind auch anzuwenden, wenn der Versicherungsfall vor dem 1. Juli 1985 eingetreten ist.
 
@@ -343,6 +372,18 @@ Bezugsgröße im Sinne der Vorschriften für die Sozialversicherung ist, soweit 
 4. Elterngeld und
 
 5. Aufstockungsbeträge und Zuschläge nach § 3 Nummer 28 des Einkommensteuergesetzes.
+
+Nicht zu berücksichtigen sind
+
+1. Arbeitsentgelt, das eine Pflegeperson von dem Pflegebedürftigen erhält, wenn das Entgelt das dem Umfang der Pflegetätigkeit entsprechende Pflegegeld nach § 37 des Elften Buches nicht übersteigt,
+
+2. Einnahmen aus Altersvorsorgeverträgen, soweit sie nach § 10a oder Abschnitt XI des Einkommensteuergesetzes gefördert worden sind,
+
+3. Renten nach § 3 Nummer 8a des Einkommensteuergesetzes und
+
+4. Arbeitsentgelt, das ein behinderter Mensch von einem Träger einer in § 1 Satz 1 Nummer 2 des Sechsten Buches genannten Einrichtung erhält.
+
+Die Sätze 1 und 2 gelten auch für vergleichbare ausländische Einkommen.
 
 (2) Erwerbseinkommen im Sinne des Absatzes 1 Satz 1 Nummer 1 sind Arbeitsentgelt, Arbeitseinkommen und vergleichbares Einkommen.
 
@@ -376,9 +417,15 @@ Bezugsgröße im Sinne der Vorschriften für die Sozialversicherung ist, soweit 
 
 10. Renten wegen Alters oder verminderter Erwerbsfähigkeit aus privaten Lebens- und Rentenversicherungen, allgemeinen Unfallversicherungen sowie sonstige private Versorgungsrenten.
 
+Kinderzuschuss, Kinderzulage und vergleichbare kindbezogene Leistungen bleiben außer Betracht. Wird eine Kapitalleistung oder anstelle einer wiederkehrenden Leistung eine Abfindung gezahlt, ist der Betrag als Einkommen zu berücksichtigen, der bei einer Verrentung der Kapitalleistung oder als Rente ohne die Abfindung zu zahlen wäre.
+
 (4) Vermögenseinkommen im Sinne des Absatzes 1 Satz 1 Nummer 3 ist die positive Summe der positiven oder negativen Überschüsse, Gewinne oder Verluste aus folgenden Vermögenseinkommensarten:
 
-1. a)Einnahmen aus Kapitalvermögen im Sinne des § 20 des Einkommensteuergesetzes; Einnahmen im Sinne des § 20 Absatz 1 Nummer 6 des Einkommensteuergesetzes in der ab dem 1. Januar 2005 geltenden Fassung sind auch bei einer nur teilweisen Steuerpflicht jeweils die vollen Unterschiedsbeträge zwischen den Versicherungsleistungen einerseits und den auf sie entrichteten Beiträgen oder den Anschaffungskosten bei entgeltlichem Erwerb des Anspruchs auf die Versicherungsleistung andererseits,b)Einnahmen aus Versicherungen auf den Erlebens- oder Todesfall im Sinne des § 10 Absatz 1 Nummer 2 Buchstabe b Doppelbuchstabe cc und dd des Einkommensteuergesetzes in der am 1. Januar 2004 geltenden Fassung, wenn die Laufzeit dieser Versicherungen vor dem 1. Januar 2005 begonnen hat und ein Versicherungsbeitrag bis zum 31. Dezember 2004 entrichtet wurde, es sei denn, sie werden wegen Todes geleistet; zu den Einnahmen gehören außerrechnungsmäßige und rechnungsmäßige Zinsen aus den Sparanteilen, die in den Beiträgen zu diesen Versicherungen enthalten sind, im Sinne des § 20 Absatz 1 Nummer 6 des Einkommensteuergesetzes in der am 21. September 2002 geltenden Fassung.Bei der Ermittlung der Einnahmen ist als Werbungskostenpauschale der Sparer-Pauschbetrag abzuziehen, Einnahmen aus Kapitalvermögen im Sinne des § 20 des Einkommensteuergesetzes; Einnahmen im Sinne des § 20 Absatz 1 Nummer 6 des Einkommensteuergesetzes in der ab dem 1. Januar 2005 geltenden Fassung sind auch bei einer nur teilweisen Steuerpflicht jeweils die vollen Unterschiedsbeträge zwischen den Versicherungsleistungen einerseits und den auf sie entrichteten Beiträgen oder den Anschaffungskosten bei entgeltlichem Erwerb des Anspruchs auf die Versicherungsleistung andererseits, Einnahmen aus Versicherungen auf den Erlebens- oder Todesfall im Sinne des § 10 Absatz 1 Nummer 2 Buchstabe b Doppelbuchstabe cc und dd des Einkommensteuergesetzes in der am 1. Januar 2004 geltenden Fassung, wenn die Laufzeit dieser Versicherungen vor dem 1. Januar 2005 begonnen hat und ein Versicherungsbeitrag bis zum 31. Dezember 2004 entrichtet wurde, es sei denn, sie werden wegen Todes geleistet; zu den Einnahmen gehören außerrechnungsmäßige und rechnungsmäßige Zinsen aus den Sparanteilen, die in den Beiträgen zu diesen Versicherungen enthalten sind, im Sinne des § 20 Absatz 1 Nummer 6 des Einkommensteuergesetzes in der am 21. September 2002 geltenden Fassung.
+1. a) Einnahmen aus Kapitalvermögen im Sinne des § 20 des Einkommensteuergesetzes; Einnahmen im Sinne des § 20 Absatz 1 Nummer 6 des Einkommensteuergesetzes in der ab dem 1. Januar 2005 geltenden Fassung sind auch bei einer nur teilweisen Steuerpflicht jeweils die vollen Unterschiedsbeträge zwischen den Versicherungsleistungen einerseits und den auf sie entrichteten Beiträgen oder den Anschaffungskosten bei entgeltlichem Erwerb des Anspruchs auf die Versicherungsleistung andererseits,
+
+b) Einnahmen aus Versicherungen auf den Erlebens- oder Todesfall im Sinne des § 10 Absatz 1 Nummer 2 Buchstabe b Doppelbuchstabe cc und dd des Einkommensteuergesetzes in der am 1. Januar 2004 geltenden Fassung, wenn die Laufzeit dieser Versicherungen vor dem 1. Januar 2005 begonnen hat und ein Versicherungsbeitrag bis zum 31. Dezember 2004 entrichtet wurde, es sei denn, sie werden wegen Todes geleistet; zu den Einnahmen gehören außerrechnungsmäßige und rechnungsmäßige Zinsen aus den Sparanteilen, die in den Beiträgen zu diesen Versicherungen enthalten sind, im Sinne des § 20 Absatz 1 Nummer 6 des Einkommensteuergesetzes in der am 21. September 2002 geltenden Fassung.
+
+Bei der Ermittlung der Einnahmen ist als Werbungskostenpauschale der Sparer-Pauschbetrag abzuziehen,
 
 2. Einnahmen aus Vermietung und Verpachtung im Sinne des § 21 des Einkommensteuergesetzes nach Abzug der Werbungskosten und
 
@@ -396,7 +443,13 @@ Bezugsgröße im Sinne der Vorschriften für die Sozialversicherung ist, soweit 
 
 (5) Das monatliche Einkommen ist zu kürzen
 
-1. bei Arbeitsentgelt um 40 vom Hundert, jedoch bei a)Bezügen aus einem öffentlich-rechtlichen Dienst- oder Amtsverhältnis oder aus einem versicherungsfreien Arbeitsverhältnis mit Anwartschaft auf Versorgung nach beamtenrechtlichen Vorschriften oder Grundsätzen und bei Einkommen, das solchen Bezügen vergleichbar ist, um 27,5 vom Hundert,b)Beschäftigten, die die Voraussetzungen des § 172 Absatz 1 des Sechsten Buches erfüllen, um 30,5 vom Hundert;das Arbeitsentgelt von Beschäftigten, die die Voraussetzungen des § 172 Absatz 3 oder § 276a des Sechsten Buches erfüllen, und Aufstockungsbeträge nach § 3 Absatz 1 Satz 1 Nummer 1 Buchstabe a des Altersteilzeitgesetzes werden nicht gekürzt, Zuschläge nach § 6 Absatz 2 des Bundesbesoldungsgesetzes werden um 7,65 vom Hundert gekürzt, Bezügen aus einem öffentlich-rechtlichen Dienst- oder Amtsverhältnis oder aus einem versicherungsfreien Arbeitsverhältnis mit Anwartschaft auf Versorgung nach beamtenrechtlichen Vorschriften oder Grundsätzen und bei Einkommen, das solchen Bezügen vergleichbar ist, um 27,5 vom Hundert, Beschäftigten, die die Voraussetzungen des § 172 Absatz 1 des Sechsten Buches erfüllen, um 30,5 vom Hundert;
+1. bei Arbeitsentgelt um 40 vom Hundert, jedoch bei
+
+a) Bezügen aus einem öffentlich-rechtlichen Dienst- oder Amtsverhältnis oder aus einem versicherungsfreien Arbeitsverhältnis mit Anwartschaft auf Versorgung nach beamtenrechtlichen Vorschriften oder Grundsätzen und bei Einkommen, das solchen Bezügen vergleichbar ist, um 27,5 vom Hundert,
+
+b) Beschäftigten, die die Voraussetzungen des § 172 Absatz 1 des Sechsten Buches erfüllen, um 30,5 vom Hundert;
+
+das Arbeitsentgelt von Beschäftigten, die die Voraussetzungen des § 172 Absatz 3 oder § 276a des Sechsten Buches erfüllen, und Aufstockungsbeträge nach § 3 Absatz 1 Satz 1 Nummer 1 Buchstabe a des Altersteilzeitgesetzes werden nicht gekürzt, Zuschläge nach § 6 Absatz 2 des Bundesbesoldungsgesetzes werden um 7,65 vom Hundert gekürzt,
 
 2. bei Arbeitseinkommen um 39,8 vom Hundert, bei steuerfreien Einnahmen im Rahmen des Halbeinkünfteverfahrens oder des Teileinkünfteverfahrens um 24,8 vom Hundert,
 
@@ -411,6 +464,8 @@ Bezugsgröße im Sinne der Vorschriften für die Sozialversicherung ist, soweit 
 7. bei Vermögenseinkommen um 25 vom Hundert; bei steuerfreien Einnahmen nach dem Halbeinkünfteverfahren um 5 vom Hundert; bei Besteuerung nach dem gesonderten Steuertarif für Einkünfte aus Kapitalvermögen um 30 vom Hundert; Einnahmen aus Versicherungen nach § 18a Absatz 4 Nummer 1 werden nur gekürzt, soweit es sich um steuerpflichtige Kapitalerträge handelt,
 
 8. bei Leistungen nach § 18a Absatz 3 Satz 1 Nummer 2 und 3 um 13 vom Hundert bei Leistungsbeginn vor dem Jahre 2011 und um 14 vom Hundert bei Leistungsbeginn nach dem Jahre 2010.
+
+Die Leistungen nach § 18a Absatz 3 Satz 1 Nummer 1 und 4 sind um den Anteil der vom Berechtigten zu tragenden Beiträge zur Bundesagentur für Arbeit und, soweit Beiträge zur sonstigen Sozialversicherung oder zu einem Krankenversicherungsunternehmen gezahlt werden, zusätzlich um 10 vom Hundert zu kürzen.
 
 (5a) Elterngeld wird um den anrechnungsfreien Betrag nach § 10 des Bundeselterngeld- und Elternzeitgesetzes gekürzt.
 
@@ -472,6 +527,8 @@ Bezugsgröße im Sinne der Vorschriften für die Sozialversicherung ist, soweit 
 
 3. bei der Leistungserbringung einschließlich Abrechnung und Erstattung.
 
+Ist anderen Behörden, Gerichten, Arbeitgebern oder Dritten die Versicherungsnummer vom Versicherten oder seinen Hinterbliebenen oder nach dem Zweiten Kapitel des Zehnten Buches befugt übermittelt worden, darf die Versicherungsnummer, soweit die Übermittlung von Daten gegenüber den in Absatz 1 und den in § 69 Absatz 2 des Zehnten Buches genannten Stellen erforderlich ist, gespeichert, verändert, genutzt, übermittelt oder in der Verarbeitung eingeschränkt werden.
+
 (3a) (weggefallen)
 
 (4) Die Versicherungsnummer darf auch bei der Verarbeitung von Sozialdaten im Auftrag gemäß § 80 des Zehnten Buches genutzt werden.
@@ -501,6 +558,8 @@ Vertragsbestimmungen, durch die der einzelne zur Angabe der Versicherungsnummer 
 4. in der beschäftigte oder versicherte Personen regelmäßig vor Ort tätig sind und
 
 5. die für mindestens sechs Monate besteht.
+
+Betriebsstätten sind eindeutig einem Unternehmen nach Absatz 1 zugeordnet. Beschäftigungsbetriebe nach Absatz 2 sind unabhängig von den Kriterien nach Satz 1 Betriebsstätten.
 
 ## Siebter Titel: Betriebsnummer
 
@@ -570,11 +629,25 @@ Bei der Inanspruchnahme von Leistungen, die den Zugang zu allen Formen und allen
 
 (2) Der Übergangsbereich im Sinne dieses Gesetzbuches umfasst Arbeitsentgelte aus mehr als geringfügigen Beschäftigungen nach § 8 Absatz 1 Nummer 1, die regelmäßig 2 000 Euro im Monat nicht übersteigen; bei mehreren Beschäftigungsverhältnissen ist das insgesamt erzielte Arbeitsentgelt maßgebend.
 
+(2a) Bei Beschäftigten, deren monatliches Arbeitsentgelt aus einer mehr als geringfügigen Beschäftigung den oberen Grenzbetrag des Übergangsbereichs nach Absatz 2 nicht übersteigt, ist die beitragspflichtige Einnahme BE der Betrag in Euro, der sich nach folgender Formel berechnet:
+
+|  | [Abbildung: siehe amtliche Fassung] |  |
+| --- | --- | --- |
+
+Dabei ist AE das Arbeitsentgelt in Euro, G die Geringfügigkeitsgrenze und F der Faktor, der sich berechnet, indem der Wert 28 Prozent geteilt wird durch den Gesamtsozialversicherungsbeitragssatz des Kalenderjahres, in dem der Anspruch auf das Arbeitsentgelt entstanden ist. Der Gesamtsozialversicherungsbeitragssatz eines Kalenderjahres ist die Summe der zum 1. Januar desselben Kalenderjahres geltenden Beitragssätze in der allgemeinen Rentenversicherung, in der sozialen Pflegeversicherung sowie zur Arbeitsförderung und des um den durchschnittlichen Zusatzbeitragssatz erhöhten allgemeinen Beitragssatzes in der gesetzlichen Krankenversicherung. Für die Zeit vom 1. Oktober 2022 bis zum 31. Dezember 2022 beträgt der Faktor F 0,7009. Der Gesamtsozialversicherungsbeitragssatz und der Faktor F sind vom Bundesministerium für Arbeit und Soziales bis zum 31. Dezember eines Jahres für das folgende Kalenderjahr im Bundesanzeiger bekannt zu geben. Zur Bestimmung des vom Arbeitnehmer zu tragenden Anteils am Sozialversicherungsbeitrag wird als beitragspflichtige Einnahme der Betrag zu Grunde gelegt, der sich nach folgender Formel berechnet:
+
+|  | [Abbildung: siehe amtliche Fassung] |  |
+| --- | --- | --- |
+
+Dabei ist BE die beitragspflichtige Einnahme in Euro, AE das Arbeitsentgelt in Euro und G die Geringfügigkeitsgrenze. Die §§ 121 und 123 des Sechsten Buches sind anzuwenden. Die Sätze 1 und 6 gelten nicht für Personen, die zu ihrer Berufsausbildung beschäftigt sind.
+
 (3) Der Arbeitgeber trägt abweichend von den besonderen Vorschriften für Beschäftigte für die einzelnen Versicherungszweige den Gesamtsozialversicherungsbeitrag allein, wenn
 
 1. Versicherte, die zu ihrer Berufsausbildung beschäftigt sind, ein Arbeitsentgelt erzielen, das auf den Monat bezogen 325 Euro nicht übersteigt, oder
 
 2. Versicherte ein freiwilliges soziales Jahr oder ein freiwilliges ökologisches Jahr im Sinne des Jugendfreiwilligendienstegesetzes oder einen Bundesfreiwilligendienst nach dem Bundesfreiwilligendienstgesetz leisten.
+
+Wird infolge einmalig gezahlten Arbeitsentgelts die in Satz 1 genannte Grenze überschritten, tragen die Versicherten und die Arbeitgeber den Gesamtsozialversicherungsbeitrag von dem diese Grenze übersteigenden Teil des Arbeitsentgelts jeweils zur Hälfte; in der gesetzlichen Krankenversicherung gilt dies nur für den um den Beitragsanteil, der allein vom Arbeitnehmer zu tragen ist, reduzierten Beitrag.
 
 ### § 21 — Bemessung der Beiträge
 
@@ -594,7 +667,7 @@ Die Versicherungsträger haben die Beiträge, soweit diese von ihnen festzusetze
 
 (1) Laufende Beiträge, die geschuldet werden, werden entsprechend den Regelungen der Satzung der Krankenkasse und den Entscheidungen des Spitzenverbandes Bund der Krankenkassen fällig. Beiträge, die nach dem Arbeitsentgelt oder dem Arbeitseinkommen zu bemessen sind, sind in voraussichtlicher Höhe der Beitragsschuld spätestens am drittletzten Bankarbeitstag des Monats fällig, in dem die Beschäftigung oder Tätigkeit, mit der das Arbeitsentgelt oder Arbeitseinkommen erzielt wird, ausgeübt worden ist oder als ausgeübt gilt; ein verbleibender Restbeitrag wird zum drittletzten Bankarbeitstag des Folgemonats fällig. Der Arbeitgeber kann abweichend von Satz 2 den Betrag in Höhe der Beiträge des Vormonats zahlen; für einen verbleibenden Restbetrag bleibt es bei der Fälligkeit zum drittletzten Bankarbeitstag des Folgemonats. In den Fällen des Satzes 3 sind Beiträge, die auf eine Einmalzahlung im Vormonat entfallen, nicht zu berücksichtigen. Sonstige Beiträge werden spätestens am Fünfzehnten des Monats fällig, der auf den Monat folgt, für den sie zu entrichten sind. Die erstmalige Fälligkeit der Beiträge für die nach § 26 Absatz 2b des Dritten Buches sowie für die nach § 3 Satz 1 Nummer 1a des Sechsten Buches versicherten Pflegepersonen ist abhängig von dem Zeitpunkt, zu dem die Pflegekasse, das private Versicherungsunternehmen, die Festsetzungsstelle für die Beihilfe oder der Dienstherr bei Heilfürsorgeberechtigten die Versicherungspflicht der Pflegeperson festgestellt hat oder ohne Verschulden hätte feststellen können. Wird die Feststellung in der Zeit vom Ersten bis zum Fünfzehnten eines Monats getroffen, werden die Beiträge erstmals spätestens am Fünfzehnten des folgenden Monats fällig; wird die Feststellung in der Zeit vom Sechzehnten bis zum Ende eines Monats getroffen, werden die Beiträge erstmals am Fünfzehnten des zweiten darauffolgenden Monats fällig; das Nähere vereinbaren die Spitzenverbände der beteiligten Träger der Sozialversicherung, der Verband der privaten Krankenversicherung e. V. und die Festsetzungsstellen für die Beihilfe.
 
-(2) Die Beiträge für eine Sozialleistung im Sinne des § 3 Satz 1 Nummer 3 des Sechsten Buches einschließlich Sozialleistungen, auf die die Vorschriften des Fünften und des Sechsten Buches über die Kranken- und Rentenversicherung der Bezieher von Arbeitslosengeld oder die Krankenversicherung der Bezieher von Bürgergeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches entsprechend anzuwenden sind, werden am Achten des auf die Zahlung der Sozialleistung folgenden Monats fällig. Die Träger der Rentenversicherung und die Bundesagentur für Arbeit können unbeschadet des Satzes 1 vereinbaren, dass die Beiträge zur Rentenversicherung aus Sozialleistungen der Bundesagentur für Arbeit zu den vom Bundesamt für Soziale Sicherung festgelegten Fälligkeitsterminen für die Rentenzahlungen im Inland gezahlt werden. Die Träger der Rentenversicherung mit Ausnahme der Deutschen Rentenversicherung Knappschaft-Bahn-See als Träger der knappschaftlichen Rentenversicherung, die Bundesagentur für Arbeit und die Behörden des sozialen Entschädigungsrechts können unbeschadet des Satzes 1 vereinbaren, dass die Beiträge zur Rentenversicherung und nach dem Recht der Arbeitsförderung aus Sozialleistungen nach dem sozialen Entschädigungsrecht in voraussichtlicher Höhe der Beitragsschuld spätestens zum 30. Juni des laufenden Jahres und ein verbleibender Restbetrag zum nächsten Fälligkeitstermin gezahlt werden.
+(2) Die Beiträge für eine Sozialleistung im Sinne des § 3 Satz 1 Nummer 3 des Sechsten Buches einschließlich Sozialleistungen, auf die die Vorschriften des Fünften und des Sechsten Buches über die Kranken- und Rentenversicherung der Bezieher von Arbeitslosengeld oder die Krankenversicherung der Bezieher von Grundsicherungsgeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches entsprechend anzuwenden sind, werden am Achten des auf die Zahlung der Sozialleistung folgenden Monats fällig. Die Träger der Rentenversicherung und die Bundesagentur für Arbeit können unbeschadet des Satzes 1 vereinbaren, dass die Beiträge zur Rentenversicherung aus Sozialleistungen der Bundesagentur für Arbeit zu den vom Bundesamt für Soziale Sicherung festgelegten Fälligkeitsterminen für die Rentenzahlungen im Inland gezahlt werden. Die Träger der Rentenversicherung mit Ausnahme der Deutschen Rentenversicherung Knappschaft-Bahn-See als Träger der knappschaftlichen Rentenversicherung, die Bundesagentur für Arbeit und die Behörden des sozialen Entschädigungsrechts können unbeschadet des Satzes 1 vereinbaren, dass die Beiträge zur Rentenversicherung und nach dem Recht der Arbeitsförderung aus Sozialleistungen nach dem sozialen Entschädigungsrecht in voraussichtlicher Höhe der Beitragsschuld spätestens zum 30. Juni des laufenden Jahres und ein verbleibender Restbetrag zum nächsten Fälligkeitstermin gezahlt werden.
 
 (2a) Bei Verwendung eines Haushaltsschecks (§ 28a Absatz 7) sind die Beiträge für das in den Monaten Januar bis Juni erzielte Arbeitsentgelt am 31. Juli des laufenden Jahres und für das in den Monaten Juli bis Dezember erzielte Arbeitsentgelt am 31. Januar des folgenden Jahres fällig.
 
@@ -613,6 +686,8 @@ Die Versicherungsträger haben die Beiträge, soweit diese von ihnen festzusetze
 3. als sonstige Sachbezüge, die monatlich gewährt werden, oder
 
 4. als vermögenswirksame Leistungen
+
+vom Arbeitgeber erbracht werden. Einmalig gezahltes Arbeitsentgelt ist dem Entgeltabrechnungszeitraum zuzuordnen, in dem es gezahlt wird, soweit die Absätze 2 und 4 nichts Abweichendes bestimmen.
 
 (2) Einmalig gezahltes Arbeitsentgelt, das nach Beendigung oder bei Ruhen des Beschäftigungsverhältnisses gezahlt wird, ist dem letzten Entgeltabrechnungszeitraum des laufenden Kalenderjahres zuzuordnen, auch wenn dieser nicht mit Arbeitsentgelt belegt ist.
 
@@ -634,6 +709,14 @@ Die Versicherungsträger haben die Beiträge, soweit diese von ihnen festzusetze
 
 2. nicht mehr für solche Zeiten gezahlt werden kann, da das Beschäftigungsverhältnis vorzeitig beendet wurde,
 
+ist als Arbeitsentgelt im Sinne des § 23 Absatz 1 ohne Berücksichtigung einer Beitragsbemessungsgrenze die Summe der Arbeitsentgelte maßgebend, die zum Zeitpunkt der tatsächlichen Arbeitsleistung ohne Berücksichtigung der Vereinbarung nach § 7b beitragspflichtig gewesen wäre. Maßgebend ist jedoch höchstens der Betrag des Wertguthabens aus diesen Arbeitsentgelten zum Zeitpunkt der nicht zweckentsprechenden Verwendung des Arbeitsentgelts. Zugrunde zu legen ist der Zeitraum ab dem Abrechnungsmonat der ersten Gutschrift auf einem Wertguthaben bis zum Zeitpunkt der nicht zweckentsprechenden Verwendung des Arbeitsentgelts. Bei einem nach § 7f Absatz 1 Satz 1 Nummer 2 übertragenen Wertguthaben gelten die Sätze 1 bis 3 entsprechend, soweit das Wertguthaben wegen der Inanspruchnahme einer Rente wegen verminderter Erwerbsfähigkeit, wegen Ablaufs des Kalendermonats des Erreichens der Regelaltersgrenze nach dem Sechsten Buch oder wegen des Todes des Versicherten nicht mehr in Anspruch genommen werden kann. Wird das Wertguthaben vereinbarungsgemäß an einen bestimmten Wertmaßstab gebunden, ist der im Zeitpunkt der nicht zweckentsprechenden Verwendung des Arbeitsentgelts maßgebende angepasste Betrag als Höchstbetrag der Berechnung zugrunde zu legen. Im Falle der Insolvenz des Arbeitgebers gilt auch als beitragspflichtiges Arbeitsentgelt höchstens der Betrag, der als Arbeitsentgelt den gezahlten Beiträgen zugrunde liegt. Für die Berechnung der Beiträge sind der für den Entgeltabrechnungszeitraum nach den Sätzen 8 und 9 für den einzelnen Versicherungszweig geltende Beitragssatz und die für diesen Zeitraum für den Einzug des Gesamtsozialversicherungsbeitrags zuständige Einzugsstelle maßgebend; für Beschäftigte, die bei keiner Krankenkasse versichert sind, gilt § 28i Satz 2 entsprechend. Die Beiträge sind mit den Beiträgen der Entgeltabrechnung für den Kalendermonat fällig, der dem Kalendermonat folgt, in dem
+
+1. im Fall der Insolvenz die Mittel für die Beitragszahlung verfügbar sind,
+
+2. das Arbeitsentgelt nicht zweckentsprechend verwendet wird.
+
+Wird durch einen Bescheid eines Trägers der Rentenversicherung der Eintritt von verminderter Erwerbsfähigkeit festgestellt, gilt der Zeitpunkt des Eintritts der verminderten Erwerbsfähigkeit als Zeitpunkt der nicht zweckentsprechenden Verwendung des bis dahin erzielten Wertguthabens; in diesem Fall sind die Beiträge mit den Beiträgen der auf das Ende des Beschäftigungsverhältnisses folgenden Entgeltabrechnung fällig. Wird eine Rente wegen verminderter Erwerbsfähigkeit in Anspruch genommen und besteht ein nach § 7f Absatz 1 Satz 1 Nummer 2 übertragenes Wertguthaben, kann der Versicherte der Auflösung dieses Wertguthabens widersprechen. Ist für den Fall der Insolvenz des Arbeitgebers ein Dritter Schuldner des Arbeitsentgelts, erfüllt dieser insoweit die Pflichten des Arbeitgebers.
+
 (2a) Als Arbeitsentgelt im Sinne des § 23 Absatz 1 gilt im Falle des Absatzes 2 auch der positive Betrag, der sich ergibt, wenn die Summe der ab dem Abrechnungsmonat der ersten Gutschrift auf einem Wertguthaben für die Zeit der Arbeitsleistung maßgebenden Beträge der jeweiligen Beitragsbemessungsgrenze um die Summe der in dieser Zeit der Arbeitsleistung abgerechneten beitragspflichtigen Arbeitsentgelte gemindert wird, höchstens der Betrag des Wertguthabens im Zeitpunkt der nicht zweckentsprechenden Verwendung des Arbeitsentgelts. Absatz 2 Satz 5 bis 11 findet Anwendung, Absatz 1 Satz 2 findet keine Anwendung.
 
 (3) Kann das Wertguthaben wegen Beendigung des Beschäftigungsverhältnisses nicht mehr nach § 7c oder § 7f Absatz 2 Satz 1 verwendet werden und ist der Versicherte unmittelbar anschließend wegen Arbeitslosigkeit bei einer deutschen Agentur für Arbeit als Arbeitsuchender gemeldet und bezieht eine öffentlich-rechtliche Leistung oder nur wegen des zu berücksichtigenden Einkommens oder Vermögens nicht, sind die Beiträge spätestens sieben Kalendermonate nach dem Kalendermonat, in dem das Arbeitsentgelt nicht zweckentsprechend verwendet worden ist, oder bei Aufnahme einer Beschäftigung in diesem Zeitraum zum Zeitpunkt des Beschäftigungsbeginns fällig, es sei denn, eine zweckentsprechende Verwendung wird vereinbart; erreicht der Versicherte in diesem Zeitraum die Regelaltersgrenze nach dem Sechsten Buch, tritt verminderte Erwerbsfähigkeit oder der Tod des Versicherten ein, gelten diese Zeitpunkte als Zeitpunkt der nicht zweckentsprechenden Verwendung.
@@ -643,6 +726,8 @@ Die Versicherungsträger haben die Beiträge, soweit diese von ihnen festzusetze
 1. wenn die Vereinbarung über die betriebliche Altersversorgung eine Abfindung vorsieht oder zulässt oder Leistungen im Fall des Todes, der Invalidität und des Erreichens einer Altersgrenze, zu der eine Rente wegen Alters beansprucht werden kann, nicht gewährleistet sind oder
 
 2. soweit bereits im Zeitpunkt der Ansammlung des Wertguthabens vorhersehbar ist, dass es nicht für Zwecke nach § 7c oder § 7f Absatz 2 Satz 1 verwendet werden kann.
+
+Die Bestimmungen dieses Absatzes finden keine Anwendung auf Vereinbarungen, die nach dem 13. November 2008 geschlossen worden sind.
 
 (4) Werden Wertguthaben auf Dritte übertragen, gelten die Absätze 2 bis 3a nur für den Übertragenden, der die Arbeitsleistung tatsächlich erbringt.
 
@@ -655,6 +740,8 @@ Die Versicherungsträger haben die Beiträge, soweit diese von ihnen festzusetze
 1. einer Beschäftigung mit einem Umfang von regelmäßig mindestens 15 Stunden wöchentlich außerhalb des Rettungsdienstes oder
 
 2. einer Tätigkeit als zugelassener Vertragsarzt oder als Arzt in privater Niederlassung
+
+ausgeübt werden. Für Tätigkeiten, bei denen die Einnahmen nach Satz 1 nicht beitragspflichtig sind, bestehen keine Meldepflichten nach diesem Buch.
 
 ### § 23d — Abgeltung von abgeleiteten Entgeltguthaben
 
@@ -752,6 +839,8 @@ Der für die Erstattung zuständige Leistungsträger kann
 
 20. bei Wechsel im Zeitraum bis zum 31. Dezember 2024 von einem Wertguthaben, das im Beitrittsgebiet und einem Wertguthaben, das im übrigen Bundesgebiet erzielt wurde,
 
+eine Meldung zu erstatten. Jede Meldung sowie die darin enthaltenen Datensätze sind mit einem eindeutigen Kennzeichen zur Identifizierung zu versehen.
+
 (1a) (weggefallen)
 
 (2) Der Arbeitgeber hat jeden am 31. Dezember des Vorjahres Beschäftigten nach Absatz 1 zu melden (Jahresmeldung).
@@ -763,6 +852,8 @@ Der für die Erstattung zuständige Leistungsträger kann
 2. die Betriebsnummer des zuständigen Unfallversicherungsträgers;
 
 3. das in der Unfallversicherung beitragspflichtige Arbeitsentgelt in Euro und seine Zuordnung zur jeweilig anzuwendenden Gefahrtarifstelle.
+
+Arbeitgeber, die Mitglied der landwirtschaftlichen Berufsgenossenschaft sind und für deren Beitragsberechnung der Arbeitswert keine Anwendung findet, haben Meldungen nach Satz 2 Nummer 1 bis 3 nicht zu erstatten. Abweichend von Satz 1 ist die Meldung bei Eintritt eines Insolvenzereignisses, bei einer endgültigen Einstellung des Unternehmens oder bei der Beendigung aller Beschäftigungsverhältnisse mit der nächsten Entgeltabrechnung, spätestens innerhalb von sechs Wochen, abzugeben.
 
 (3) Die Meldungen enthalten für jeden Versicherten insbesondere
 
@@ -785,6 +876,48 @@ Der für die Erstattung zuständige Leistungsträger kann
 8. die zuständige Einzugsstelle und
 
 9. den Arbeitgeber.
+
+Zusätzlich sind anzugeben
+
+1. bei der Anmeldung
+
+a) die Anschrift,
+
+b) der Beginn der Beschäftigung,
+
+c) sonstige für die Vergabe der Versicherungsnummer erforderliche Angaben,
+
+d) nach Absatz 1 Satz 1 Nummer 1 die Angabe, ob zum Arbeitgeber eine Beziehung als Ehegatte, Lebenspartner oder Abkömmling besteht,
+
+e) nach Absatz 1 Satz 1 Nummer 1 die Angabe, ob es sich um eine Tätigkeit als geschäftsführender Gesellschafter einer Gesellschaft mit beschränkter Haftung handelt,
+
+f) die Angabe der Staatsangehörigkeit,
+
+2. bei allen Entgeltmeldungen
+
+a) eine Namens-, Anschriften- oder Staatsangehörigkeitsänderung, soweit diese Änderung nicht schon anderweitig gemeldet ist,
+
+b) das in der Rentenversicherung oder nach dem Recht der Arbeitsförderung beitragspflichtige Arbeitsentgelt in Euro, in den Fällen, in denen kein beitragspflichtiges Arbeitsentgelt in der Rentenversicherung oder nach dem Recht der Arbeitsförderung vorliegt, das beitragspflichtige Arbeitsentgelt in der Krankenversicherung,
+
+c) in Fällen, in denen die beitragspflichtige Einnahme in der gesetzlichen Rentenversicherung nach § 20 Absatz 2a oder § 134 bemessen wird, das Arbeitsentgelt, das ohne Anwendung dieser Regelung zu berücksichtigen wäre,
+
+d) der Zeitraum, in dem das angegebene Arbeitsentgelt erzielt wurde,
+
+e) Wertguthaben, die auf die Zeit nach Eintritt der Erwerbsminderung entfallen,
+
+f) für geringfügig Beschäftigte zusätzlich die Steuernummer des Arbeitgebers, die Identifikationsnummer nach § 139b der Abgabenordnung des Beschäftigten und die Art der Besteuerung.
+
+g) (weggefallen)
+
+h) (weggefallen)
+
+3. (weggefallen)
+
+4. bei der Meldung nach Absatz 1 Satz 1 Nummer 19
+
+a) das Arbeitsentgelt in Euro, für das Beiträge gezahlt worden sind,
+
+b) im Falle des § 23b Absatz 2 der Kalendermonat und das Jahr der nicht zweckentsprechenden Verwendung des Arbeitsentgelts, im Falle der Zahlungsunfähigkeit des Arbeitgebers jedoch der Kalendermonat und das Jahr der Beitragszahlung.
 
 (3a) Der Arbeitgeber oder eine Zahlstelle nach § 202 Absatz 2 des Fünften Buches hat in den Fällen, in denen für eine Meldung keine Versicherungsnummer des Beschäftigten oder Versorgungsempfängers vorliegt, im Verfahren nach Absatz 1 eine Meldung zur Abfrage der Versicherungsnummer an die Datenstelle der Rentenversicherung zu übermitteln; die weiteren Meldepflichten bleiben davon unberührt. Satz 1 gilt für Arbeitgeber und Zahlstellen in den Fällen, in denen vor der Anmeldung einer Beschäftigung oder vor der Abgabe der ersten Meldung für einen Versorgungsempfänger programmseitig keine Versicherungsnummer vorliegt. Dies gilt nicht für eine Meldung nach Absatz 4. Die Datenstelle der Rentenversicherung übermittelt dem Arbeitgeber oder der Zahlstelle unverzüglich durch Datenübertragung die Versicherungsnummer oder den Hinweis, dass die Vergabe der Versicherungsnummer mit der Anmeldung erfolgt.
 
@@ -820,6 +953,18 @@ Der für die Erstattung zuständige Leistungsträger kann
 
 11. im Friseur- und Kosmetikgewerbe.
 
+Die Meldung enthält folgende Angaben über den Beschäftigten:
+
+1. den Familien- und die Vornamen,
+
+2. die Versicherungsnummer, soweit bekannt, ansonsten die zur Vergabe einer Versicherungsnummer notwendigen Angaben (Tag und Ort der Geburt, Anschrift),
+
+3. die Betriebsnummer des Arbeitgebers und
+
+4. den Tag der Beschäftigungsaufnahme.
+
+Die Meldung wird in der Stammsatzdatei nach § 150 Absatz 1 und 2 des Sechsten Buches gespeichert. Die Meldung gilt nicht als Meldung nach Absatz 1 Satz 1 Nummer 1.
+
 (4a) Der Meldepflichtige erstattet die Meldungen nach Absatz 1 Satz 1 Nummer 10 an die zuständige Einzugsstelle. In der Meldung sind insbesondere anzugeben:
 
 1. die Versicherungsnummer des Beschäftigten,
@@ -838,6 +983,8 @@ Der für die Erstattung zuständige Leistungsträger kann
 
 2. mildtätige, kirchliche, religiöse, wissenschaftliche oder gemeinnützige Zwecke im Sinne des § 10b des Einkommensteuergesetzes
 
+verfolgt, Personen geringfügig nach § 8, kann er auf Antrag abweichend von Absatz 1 Meldungen auf Vordrucken erstatten, wenn er glaubhaft macht, dass ihm eine Meldung auf maschinell verwertbaren Datenträgern oder durch Datenübertragung nicht möglich ist.
+
 (7) Der Arbeitgeber hat der Einzugsstelle für einen im privaten Haushalt Beschäftigten anstelle einer Meldung nach Absatz 1 unverzüglich eine vereinfachte Meldung (Haushaltsscheck) mit den Angaben nach Absatz 8 Satz 1 zu erstatten, wenn das Arbeitsentgelt nach § 14 Absatz 3 aus dieser Beschäftigung regelmäßig die Geringfügigkeitsgrenze nicht übersteigt. Der Arbeitgeber kann die Meldung nach Satz 1 auch durch Datenübertragung aus systemgeprüften Programmen oder mit maschinell erstellten Ausfüllhilfen übermitteln. Der Arbeitgeber hat der Einzugsstelle gesondert ein Lastschriftmandat zum Einzug des Gesamtsozialversicherungsbeitrags zu erteilen. Die Absätze 2 bis 5 gelten nicht.
 
 (8) Der Haushaltsscheck enthält
@@ -848,7 +995,19 @@ Der für die Erstattung zuständige Leistungsträger kann
 
 3. die Angabe, ob der Beschäftigte im Zeitraum der Beschäftigung bei mehreren Arbeitgebern beschäftigt ist, und
 
-4. a)bei einer Meldung bei jeder Lohn- oder Gehaltszahlung den Zeitraum der Beschäftigung, das Arbeitsentgelt nach § 14 Absatz 3 für diesen Zeitraum sowie am Ende der Beschäftigung den Zeitpunkt der Beendigung,b)bei einer Meldung zu Beginn der Beschäftigung deren Beginn und das monatliche Arbeitsentgelt nach § 14 Absatz 3, die Steuernummer des Arbeitgebers, die Identifikationsnummer nach § 139b der Abgabenordnung des Beschäftigten und die Art der Besteuerung,c)bei einer Meldung wegen Änderung des Arbeitsentgelts nach § 14 Absatz 3 den neuen Betrag und den Zeitpunkt der Änderung,d)bei einer Meldung am Ende der Beschäftigung den Zeitpunkt der Beendigung,e)bei Erklärung des Verzichts auf Versicherungsfreiheit nach § 230 Absatz 8 Satz 2 des Sechsten Buches den Zeitpunkt des Verzichts,f)bei Antrag auf Befreiung von der Versicherungspflicht nach § 6 Absatz 1b des Sechsten Buches den Tag des Zugangs des Antrags beim Arbeitgeber. bei einer Meldung bei jeder Lohn- oder Gehaltszahlung den Zeitraum der Beschäftigung, das Arbeitsentgelt nach § 14 Absatz 3 für diesen Zeitraum sowie am Ende der Beschäftigung den Zeitpunkt der Beendigung, bei einer Meldung zu Beginn der Beschäftigung deren Beginn und das monatliche Arbeitsentgelt nach § 14 Absatz 3, die Steuernummer des Arbeitgebers, die Identifikationsnummer nach § 139b der Abgabenordnung des Beschäftigten und die Art der Besteuerung, bei einer Meldung wegen Änderung des Arbeitsentgelts nach § 14 Absatz 3 den neuen Betrag und den Zeitpunkt der Änderung, bei einer Meldung am Ende der Beschäftigung den Zeitpunkt der Beendigung, bei Erklärung des Verzichts auf Versicherungsfreiheit nach § 230 Absatz 8 Satz 2 des Sechsten Buches den Zeitpunkt des Verzichts, bei Antrag auf Befreiung von der Versicherungspflicht nach § 6 Absatz 1b des Sechsten Buches den Tag des Zugangs des Antrags beim Arbeitgeber.
+4. a) bei einer Meldung bei jeder Lohn- oder Gehaltszahlung den Zeitraum der Beschäftigung, das Arbeitsentgelt nach § 14 Absatz 3 für diesen Zeitraum sowie am Ende der Beschäftigung den Zeitpunkt der Beendigung,
+
+b) bei einer Meldung zu Beginn der Beschäftigung deren Beginn und das monatliche Arbeitsentgelt nach § 14 Absatz 3, die Steuernummer des Arbeitgebers, die Identifikationsnummer nach § 139b der Abgabenordnung des Beschäftigten und die Art der Besteuerung,
+
+c) bei einer Meldung wegen Änderung des Arbeitsentgelts nach § 14 Absatz 3 den neuen Betrag und den Zeitpunkt der Änderung,
+
+d) bei einer Meldung am Ende der Beschäftigung den Zeitpunkt der Beendigung,
+
+e) bei Erklärung des Verzichts auf Versicherungsfreiheit nach § 230 Absatz 8 Satz 2 des Sechsten Buches den Zeitpunkt des Verzichts,
+
+f) bei Antrag auf Befreiung von der Versicherungspflicht nach § 6 Absatz 1b des Sechsten Buches den Tag des Zugangs des Antrags beim Arbeitgeber.
+
+Bei sich anschließenden Meldungen kann von der Angabe der Anschrift des Arbeitgebers und des Beschäftigten abgesehen werden.
 
 (9) Soweit nicht anders geregelt, gelten für versicherungsfrei oder von der Versicherungspflicht befreite geringfügig Beschäftigte die Absätze 1 bis 6 entsprechend. Eine Jahresmeldung nach Absatz 2 ist für geringfügig Beschäftigte nach § 8 Absatz 1 Nummer 2 nicht zu erstatten. Meldungen nach Absatz 1 Satz 1 Nummer 4 und 4a sind für geringfügig Beschäftigte nicht zu erstatten.
 
@@ -880,6 +1039,8 @@ Der für die Erstattung zuständige Leistungsträger kann
 
 11. den Monat der Abrechnung.
 
+Soweit nicht aus der Entgeltbescheinigung des Beschäftigten zu entnehmen ist, dass die Meldung erfolgt ist und welchen Inhalt sie hatte, gilt Absatz 5.
+
 (12) Der Arbeitgeber hat auch für ausschließlich nach § 2 Absatz 1 Nummer 1 des Siebten Buches versicherte Beschäftigte mit beitragspflichtigem Entgelt Meldungen nach den Absätzen 1 und 3 Satz 2 Nummer 2 abzugeben.
 
 (13) Der Arbeitgeber hat bei Beginn einer in der sozialen Pflegeversicherung versicherungspflichtigen Beschäftigung eine Meldung nach § 55a Absatz 3 des Elften Buches an die Datenstelle der Rentenversicherung nach § 145 Absatz 1 Satz 1 des Sechsten Buches zu erstatten. Bei Ende der versicherungspflichtigen Beschäftigung hat er eine Meldung nach § 55a Absatz 6 des Elften Buches zu erstatten. Bei Beschäftigungsaufnahme hat dies innerhalb von sieben Tagen zu erfolgen; die Meldung zur Beendigung einer Beschäftigung wird zeitgleich mit der Meldung nach Absatz 1 Nummer 2 erstattet. Bei Beendigung der Versicherungspflicht in der sozialen Pflegeversicherung ist eine Abmeldung mit der nächsten Entgeltabrechnung vorzunehmen. In der Meldung sind insbesondere anzugeben:
@@ -892,6 +1053,8 @@ Der für die Erstattung zuständige Leistungsträger kann
 
 4. die Betriebsnummer des Arbeitgebers.
 
+Bei Meldung einer Beschäftigungsaufnahme hat die Datenstelle der Rentenversicherung nach § 145 Absatz 1 Satz 1 des Sechsten Buches dem Arbeitgeber unverzüglich die zum Zeitpunkt der Beschäftigungsaufnahme zum Nachweis der Elterneigenschaft sowie die zur Ermittlung der Anzahl der berücksichtigungsfähigen Kinder erforderlichen Daten nach Maßgabe des § 55a Absatz 4 Satz 1 und 3 des Elften Buches weiterzuleiten. Änderungen bei der Elterneigenschaft oder der Anzahl der berücksichtigungsfähigen Kinder während eines laufenden Beschäftigungsverhältnisses werden dem Arbeitgeber nach Maßgabe des § 55a Absatz 5 des Elften Buches mitgeteilt. Die Deutsche Rentenversicherung Bund, der Spitzenverband Bund der Pflegekassen und das Bundeszentralamt für Steuern regeln das Nähere zum Verfahren sowie den Aufbau und den Inhalt der Datensätze für die Meldungen nach den Sätzen 1 bis 4 in Gemeinsamen Grundsätzen, die vom Bundesministerium für Arbeit und Soziales im Einvernehmen mit dem Bundesministerium der Finanzen und dem Bundesministerium für Gesundheit zu genehmigen sind; die Bundesvereinigung der Deutschen Arbeitgeberverbände ist vorher anzuhören.
+
 ### § 28b — Inhalte und Verfahren für die Gemeinsamen Grundsätze und die Datenfeldbeschreibung
 
 (1) Der Spitzenverband Bund der Krankenkassen, die Deutsche Rentenversicherung Bund, die Deutsche Rentenversicherung Knappschaft-Bahn-See, die Bundesagentur für Arbeit und die Deutsche Gesetzliche Unfallversicherung e.V. bestimmen in Gemeinsamen Grundsätzen bundeseinheitlich:
@@ -903,6 +1066,8 @@ Der für die Erstattung zuständige Leistungsträger kann
 3. den Aufbau und den Inhalt der einzelnen Datensätze für die Übermittlung von Eingangs- und Weiterleitungsbestätigungen, Fehlermeldungen und sonstigen Meldungen der Sozialversicherungsträger und anderer am Meldeverfahren beteiligter Stellen an die Arbeitgeber in den Verfahren nach Nummer 2,
 
 4. gesondert den Aufbau und den Inhalt der Datensätze für die Kommunikationsdaten, die einheitlich am Beginn und am Ende jedes Dateisystems in den Verfahren nach Nummer 2 bei jeder Datenübertragung vom Arbeitgeber an die Sozialversicherung und bei Meldungen an den Arbeitgeber zu übermitteln sind.
+
+Satz 1 Nummer 3 und 4 gilt auch für das Zahlstellenmeldeverfahren nach § 202 des Fünften Buches und für das Antragsverfahren nach § 2 Absatz 3 des Aufwendungsausgleichsgesetzes. Die Gemeinsamen Grundsätze bedürfen der Genehmigung des Bundesministeriums für Arbeit und Soziales, das vorher die Bundesvereinigung der Deutschen Arbeitgeberverbände anzuhören hat.
 
 (2) Der Spitzenverband Bund der Krankenkassen, die Deutsche Rentenversicherung Bund, die Deutsche Rentenversicherung Knappschaft-Bahn-See und die Deutsche Gesetzliche Unfallversicherung e. V. bestimmen bundeseinheitlich das Verfahren, die Gestaltung des Haushaltsschecks nach § 28a Absatz 7 und das der Einzugsstelle in diesem Verfahren zu erteilende Lastschriftmandat durch Gemeinsame Grundsätze. Die Grundsätze bedürfen der Genehmigung des Bundesministeriums für Arbeit und Soziales, das vorher in Bezug auf die steuerrechtlichen Angaben das Bundesministerium der Finanzen anzuhören hat.
 
@@ -962,6 +1127,8 @@ b) wenn der unmittelbare Nachunternehmer weder technisches noch planerisches ode
 
 c) wenn der unmittelbare Nachunternehmer in einem gesellschaftsrechtlichen Abhängigkeitsverhältnis zum Hauptunternehmer steht.
 
+Besonderer Prüfung bedürfen die Umstände des Einzelfalles vor allem in den Fällen, in denen der unmittelbare Nachunternehmer seinen handelsrechtlichen Sitz außerhalb des Europäischen Wirtschaftsraums hat.
+
 (3f) Der Unternehmer kann den Nachweis nach Absatz 3b Satz 2 anstelle der Präqualifikation auch für den Zeitraum des Auftragsverhältnisses durch Vorlage von lückenlosen Unbedenklichkeitsbescheinigungen der zuständigen Einzugsstellen für den Nachunternehmer oder den von diesem beauftragten Verleiher erbringen. Die Unbedenklichkeitsbescheinigung enthält Angaben über die ordnungsgemäße Zahlung der Sozialversicherungsbeiträge und die Zahl der gemeldeten Beschäftigten.
 
 (3g) Für einen Unternehmer im Speditions-, Transport- und damit verbundenen Logistikgewerbe, der im Bereich der Kurier-, Express- und Paketdienste tätig ist und der einen anderen Unternehmer mit der Beförderung von Paketen beauftragt, gelten die Absätze 3a, 3b Satz 1, 3e und 3f entsprechend. Absatz 3b Satz 2 gilt entsprechend mit der Maßgabe, dass die Präqualifikation die Voraussetzung erfüllt, dass der Nachunternehmer in einem amtlichen Verzeichnis eingetragen ist oder über eine Zertifizierung verfügt, die jeweils den Anforderungen des Artikels 64 der Richtlinie 2014/24/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 über die öffentliche Auftragsvergabe und zur Aufhebung der Richtlinie 2004/18/EG (ABl. L 94 vom 28.3.2014, S. 65), die zuletzt durch die Delegierte Verordnung (EU) 2017/2365 (ABl. L 337 vom 19.12.2017, S. 19) geändert worden ist, entsprechen. Für einen Unternehmer, der im Auftrag eines anderen Unternehmers Pakete befördert, gilt Absatz 3c entsprechend. Beförderung von Paketen im Sinne dieses Buches ist
@@ -1018,7 +1185,11 @@ Zuständige Einzugsstelle für den Gesamtsozialversicherungsbeitrag ist die Kran
 
 (1) Die Einzugsstelle leitet dem zuständigen Träger der Pflegeversicherung, der Rentenversicherung und der Bundesagentur für Arbeit die für diese gezahlten Beiträge einschließlich der Zinsen auf Beiträge und Säumniszuschläge arbeitstäglich weiter; dies gilt entsprechend für die Weiterleitung der Beiträge zur gesetzlichen Krankenversicherung an den Gesundheitsfonds. Die Deutsche Rentenversicherung Bund teilt den Einzugsstellen die zuständigen Träger der Rentenversicherung und deren Beitragsanteil spätestens bis zum 31. Oktober eines jeden Jahres für das folgende Kalenderjahr mit. Die Deutsche Rentenversicherung Bund legt den Verteilungsschlüssel für die Aufteilung der Beitragseinnahmen der allgemeinen Rentenversicherung auf die einzelnen Träger unter Berücksichtigung der folgenden Parameter fest:
 
-1. Für die Aufteilung zwischen Deutsche Rentenversicherung Bund und Regionalträgern: a)Für 2005 die prozentuale Aufteilung der gezahlten Pflichtbeiträge zur Rentenversicherung der Arbeiter und der Rentenversicherung der Angestellten im Jahr 2003,b)Fortschreibung dieser Anteile in den folgenden Jahren unter Berücksichtigung der Veränderung des Anteils der bei den Regionalträgern Pflichtversicherten gegenüber dem jeweiligen vorvergangenen Kalenderjahr. Für 2005 die prozentuale Aufteilung der gezahlten Pflichtbeiträge zur Rentenversicherung der Arbeiter und der Rentenversicherung der Angestellten im Jahr 2003, Fortschreibung dieser Anteile in den folgenden Jahren unter Berücksichtigung der Veränderung des Anteils der bei den Regionalträgern Pflichtversicherten gegenüber dem jeweiligen vorvergangenen Kalenderjahr.
+1. Für die Aufteilung zwischen Deutsche Rentenversicherung Bund und Regionalträgern:
+
+a) Für 2005 die prozentuale Aufteilung der gezahlten Pflichtbeiträge zur Rentenversicherung der Arbeiter und der Rentenversicherung der Angestellten im Jahr 2003,
+
+b) Fortschreibung dieser Anteile in den folgenden Jahren unter Berücksichtigung der Veränderung des Anteils der bei den Regionalträgern Pflichtversicherten gegenüber dem jeweiligen vorvergangenen Kalenderjahr.
 
 2. Für die Aufteilung der Beiträge unter den Regionalträgern: Das Verhältnis der Pflichtversicherten dieser Träger untereinander.
 
@@ -1043,6 +1214,8 @@ Zuständige Einzugsstelle für den Gesamtsozialversicherungsbeitrag ist die Kran
 6. die Durchführung des Haushaltsscheckverfahrens, soweit es über die Verfahren nach den Nummern 1 bis 5 hinausgeht und Aufgaben der Sozialversicherung betrifft und
 
 7. die Beratung der Arbeitgeber zu versicherungs-, beitrags- und melderechtlichen Fragen
+
+eine pauschale Vergütung, mit der alle dadurch entstehenden Kosten abgegolten werden, dies gilt entsprechend für die Künstlersozialkasse. Die Höhe und die Verteilung der Vergütung werden durch Vereinbarung zwischen dem Spitzenverband Bund der Krankenkassen, der Deutschen Rentenversicherung Bund, der Deutschen Rentenversicherung Knappschaft-Bahn-See, der Bundesagentur für Arbeit und der Künstlersozialkasse geregelt; vor dem Abschluss und vor Änderungen der Vereinbarung ist die Sozialversicherung für Landwirtschaft, Forsten und Gartenbau anzuhören. In der Vereinbarung ist auch für den Fall, dass eine Einzugsstelle ihre Pflichten nicht ordnungsgemäß erfüllt und dadurch erhebliche Beitragsrückstände entstehen, festzulegen, dass sich die Vergütung für diesen Zeitraum angemessen mindert. Die Deutsche Rentenversicherung Knappschaft-Bahn-See wird ermächtigt, die ihr von den Krankenkassen nach Satz 1 zustehende Vergütung mit den nach § 28k Absatz 2 Satz 1 an den Gesundheitsfonds weiterzuleitenden Beiträgen zur Krankenversicherung für geringfügige Beschäftigungen aufzurechnen.
 
 (1a) (weggefallen)
 
@@ -1089,6 +1262,8 @@ Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durch Rechtsver
 2. mindestens alle vier Jahre bei den Arbeitgebern mit mehr als 19 Beschäftigten und
 
 3. bei mindestens 40 Prozent der im jeweiligen Kalenderjahr zur Prüfung nach Absatz 1 anstehenden Arbeitgeber mit weniger als 20 Beschäftigten.
+
+Hat ein Arbeitgeber mehrere Beschäftigungsbetriebe, wird er insgesamt geprüft. Das Prüfverfahren kann mit der Aufforderung zur Meldung eingeleitet werden. Die Träger der Deutschen Rentenversicherung erlassen die erforderlichen Verwaltungsakte zur Künstlersozialabgabepflicht, zur Höhe der Künstlersozialabgabe und zur Höhe der Vorauszahlungen nach dem Künstlersozialversicherungsgesetz einschließlich der Widerspruchsbescheide. Die Träger der Rentenversicherung unterrichten die Künstlersozialkasse über Sachverhalte, welche die Melde- und Abgabepflichten der Arbeitgeber nach dem Künstlersozialversicherungsgesetz betreffen. Für die Prüfung der Arbeitgeber durch die Künstlersozialkasse gilt § 35 des Künstlersozialversicherungsgesetzes.
 
 (1b) Die Träger der Rentenversicherung legen im Benehmen mit der Künstlersozialkasse die Kriterien zur Auswahl der nach Absatz 1a Satz 2 Nummer 3 zu prüfenden Arbeitgeber fest. Die Auswahl dient dem Ziel, alle abgabepflichtigen Arbeitgeber zu erfassen. Arbeitgeber mit weniger als 20 Beschäftigten, die nicht nach Absatz 1a Satz 2 Nummer 3 zu prüfen sind, werden durch die Träger der Rentenversicherung im Rahmen der Prüfung nach Absatz 1 im Hinblick auf die Künstlersozialabgabe beraten. Dazu erhalten sie mit der Prüfankündigung Hinweise zur Künstlersozialabgabe. Im Rahmen der Prüfung nach Absatz 1 lässt sich der zuständige Träger der Rentenversicherung durch den Arbeitgeber schriftlich oder elektronisch bestätigen, dass der Arbeitgeber über die Künstlersozialabgabe unterrichtet wurde und abgabepflichtige Sachverhalte melden wird. Bestätigt der Arbeitgeber dies nicht, wird die Prüfung nach Absatz 1a Satz 1 unverzüglich durchgeführt. Erlangt ein Träger der Rentenversicherung im Rahmen einer Prüfung nach Absatz 1 bei Arbeitgebern mit weniger als 20 Beschäftigten, die nicht nach Absatz 1a Satz 2 Nummer 3 geprüft werden, Hinweise auf einen künstlersozialabgabepflichtigen Sachverhalt, muss er diesen nachgehen.
 
@@ -1140,6 +1315,30 @@ Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durch Rechtsver
 
 14. bei Stornierung einer Meldung zusätzlich das Identifikationskennzeichen der ursprünglichen Meldung.
 
+Sie darf die Daten der Stammsatzdatei nach § 150 Absatz 1 und 2 des Sechsten Buches sowie die Daten des Dateisystems nach § 150 Absatz 3 des Sechsten Buches und der Stammdatendatei nach § 101 für die Prüfung bei den Arbeitgebern speichern, verändern, nutzen, übermitteln oder in der Verarbeitung einschränken; dies gilt für die Daten der Stammsatzdatei auch für Prüfungen nach § 212a des Sechsten Buches. Sie ist verpflichtet, auf Anforderung des prüfenden Trägers der Rentenversicherung
+
+1. die in den Dateisystemen nach den Sätzen 1 und 3 gespeicherten Daten,
+
+2. die in den Versicherungskonten der Träger der Rentenversicherung gespeicherten, auf den Prüfungszeitraum entfallenden Daten der bei dem zu prüfenden Arbeitgeber Beschäftigten,
+
+3. die bei den für den Arbeitgeber zuständigen Einzugsstellen gespeicherten Daten aus den Beitragsnachweisen (§ 28f Absatz 3) für die Zeit nach dem Zeitpunkt, bis zu dem der Arbeitgeber zuletzt geprüft wurde,
+
+4. die bei der Künstlersozialkasse über den Arbeitgeber gespeicherten Daten zur Melde- und Abgabepflicht für den Zeitraum seit der letzten Prüfung,
+
+5. die bei den Trägern der Unfallversicherung gespeicherten Daten zur Melde- und Beitragspflicht sowie zur Gefahrtarifstelle für den Zeitraum seit der letzten Prüfung sowie
+
+6. die im Verfahren nach Absatz 6a Satz 1 übermittelten Daten
+
+zu verarbeiten, soweit dies für die Prüfung, ob die Arbeitgeber ihre Meldepflichten und ihre sonstigen Pflichten nach diesem Gesetzbuch, die im Zusammenhang mit dem Gesamtsozialversicherungsbeitrag stehen, sowie ihre Pflichten als zur Abgabe Verpflichtete nach dem Künstlersozialversicherungsgesetz und ihre Pflichten nach dem Siebten Buch zur Meldung und Beitragszahlung ordnungsgemäß erfüllen, erforderlich ist. Die dem prüfenden Träger der Rentenversicherung übermittelten Daten sind unverzüglich nach Abschluss der Prüfung bei der Datenstelle und beim prüfenden Träger der Rentenversicherung zu löschen. Die Träger der Rentenversicherung, die Einzugsstellen, die Künstlersozialkasse und die Bundesagentur für Arbeit sind verpflichtet, der Deutschen Rentenversicherung Bund und der Datenstelle die für die Prüfung bei den Arbeitgebern erforderlichen Daten zu übermitteln. Sind für die Prüfung bei den Arbeitgebern Daten zu übermitteln, so dürfen sie auch durch Abruf im automatisierten Verfahren übermittelt werden, ohne dass es einer Genehmigung nach § 79 Absatz 1 des Zehnten Buches bedarf. Die Datenstelle der Rentenversicherung darf zur Erkennung von Risikofällen in den Wirtschaftsbereichen oder Wirtschaftszweigen nach § 26 Absatz 1 Satz 3 des Schwarzarbeitsbekämpfungsgesetzes in Vorbereitung der automationsgestützten Analyse und Bewertung durch die Zentralstelle nach § 26 Absatz 1 Satz 1 des Schwarzarbeitsbekämpfungsgesetzes nach Maßgabe von Satz 10 und 11 eine Datenselektion durchführen. Zu diesem Zweck darf die Datenstelle der Rentenversicherung die Daten nach Satz 3 sowie die ihr nach § 18m Absatz 1 von der Bundesagentur für Arbeit übermittelten Betriebsnummern und Angaben nach § 18i Absatz 2 und 4 aus dem Dateisystem der Beschäftigungsbetriebe verarbeiten. Für die Datenselektion verwendet die Datenstelle der Rentenversicherung die nach § 26 Absatz 1 Satz 1 und 2 des Schwarzarbeitsbekämpfungsgesetzes von ihr und der Zentralstelle im Einvernehmen sowie im Einvernehmen mit der oder dem Bundesbeauftragten für den Datenschutz und die Informationsfreiheit festgelegten Risikoindikatoren und Risikoparametern. Sie darf der Zentralstelle die hierdurch ermittelten Risikofälle einschließlich der einschlägigen Risikoindikatoren und Risikoparameter sowie zur eindeutigen Identifikation des Arbeitgebers die ihr von der Bundesagentur für Arbeit für die betroffenen Arbeitgeber übermittelten Daten nach § 18m Absatz 1 der betroffenen Arbeitgeber übermitteln. Soweit die festgelegten Risikoindikatoren und Risikoparameter zur Erstellung von Risikofällen einen Datenabgleich bei der Zentralstelle mit weiteren nach § 26 des Schwarzarbeitsbekämpfungsgesetzes vorliegenden Daten erfordern, darf die Datenstelle der Rentenversicherung zu diesem Zweck und unabhängig von der Datenselektion nach den Sätzen 9 bis 11 neben den Daten nach Satz 12 auch folgende Daten an die Zentralstelle übermitteln:
+
+1. die Anzahl der bei dem Arbeitgeber Beschäftigten,
+
+2. die monatsbezogene Anzahl der An- und Abmeldungen von Beschäftigten,
+
+3. die Kennzeichnung, in wie vielen Fällen es sich bei den zu den Nummern 1 und 2 genannten um geringfügige Beschäftigungen handelt,
+
+4. das in der Unfallversicherung beitragspflichtige Entgelt der bei dem Arbeitgeber Beschäftigten als Gesamtsumme.
+
 (8a) Die Deutsche Rentenversicherung Bund führt für die Vorbereitung der Prüfung bei einem Arbeitgeber nach Absatz 1 eine automatisierte Datenanalyse mittels eines KI-Systems im Sinne von Artikel 3 Nummer 1 der Verordnung (EU) 2024/1689 durch. Die Datenanalyse dient dem Zweck, den prüfenden Träger der Rentenversicherung bei der Erfüllung seiner Aufgaben nach den Absätzen 1, 1a und 1c zu unterstützen, indem durch das Aufzeigen von Wahrscheinlichkeiten Hinweise zur Verfügung gestellt werden, die auf mögliche Verstöße gegen Pflichten nach diesem Gesetz durch den Arbeitgeber, insbesondere auf unrichtige Beitragszahlungen oder Meldungen, hindeuten. Zum Zwecke der Datenanalyse nach Satz 1 verarbeitet die Deutsche Rentenversicherung Bund Daten nach den Absätzen 4, 6a und 8 Satz 5. Sie ist dabei Verantwortlicher im Sinne von Artikel 4 Nummer 7 der Verordnung (EU) 2016/679. Die Datenstelle der Rentenversicherung übermittelt die Daten nach den Absätzen 6a und 8 Satz 5 an die Deutsche Rentenversicherung Bund für die Verarbeitung nach Satz 3. Die Deutsche Rentenversicherung Bund übermittelt dem prüfenden Träger der Rentenversicherung die Ergebnisse der Datenanalyse nach Satz 1 für die Durchführung der Prüfung bei dem Arbeitgeber. Absatz 8 Satz 6 gilt entsprechend.
 
 (9) Das Bundesministerium für Arbeit und Soziales bestimmt im Einvernehmen mit dem Bundesministerium für Gesundheit durch Rechtsverordnung mit Zustimmung des Bundesrates das Nähere über
@@ -1163,6 +1362,8 @@ Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durch Rechtsver
 2. die in dem Dateisystem nach § 212a Absatz 5 Satz 3 des Sechsten Buches gespeicherten Daten und
 
 3. die in den Versicherungskonten der Rentenversicherung gespeicherten Daten der sonstigen Versicherten, für die Pflichtbeiträge zu zahlen waren oder zu zahlen sind.
+
+Die Übermittlung darf auch durch Abruf im automatisierten Verfahren erfolgen, ohne dass es einer Genehmigung nach § 79 Absatz 1 des Zehnten Buches bedarf.
 
 (1a) Die Träger der Rentenversicherung und die Bundesagentur für Arbeit prüfen bei den Einzugsstellen für das Bundesamt für Soziale Sicherung als Verwalter des Gesundheitsfonds im Hinblick auf die Krankenversicherungsbeiträge im Sinne des § 28d Absatz 1 Satz 1 die Geltendmachung der Beitragsansprüche, den Einzug, die Verwaltung, die Weiterleitung und die Abrechnung der Beiträge entsprechend § 28l Absatz 1 Satz 1 Nummer 1 und 2. Absatz 1 Satz 3 und 4 gilt entsprechend. Die mit der Prüfung nach Satz 1 befassten Stellen übermitteln dem Bundesamt für Soziale Sicherung als Verwalter des Gesundheitsfonds die zur Geltendmachung der in § 28r Absatz 1 und 2 bezeichneten Rechte erforderlichen Prüfungsergebnisse. Die durch die Aufgabenübertragung und -wahrnehmung entstehenden Kosten sind den Trägern der Rentenversicherung und der Bundesagentur für Arbeit aus den Einnahmen des Gesundheitsfonds zu erstatten. Die Einzelheiten des Verfahrens und der Vergütung vereinbaren die Träger der Rentenversicherung und die Bundesagentur für Arbeit mit dem Bundesamt für Soziale Sicherung als Verwalter des Gesundheitsfonds.
 
@@ -1252,6 +1453,8 @@ Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durch Rechtsver
 
 2. die finanzielle Situation und die voraussichtliche Entwicklung.
 
+Außerdem ist dem Vorsitzenden des Verwaltungsrates aus sonstigen wichtigen Anlässen zu berichten.
+
 (3) Die Mitglieder des Vorstandes üben ihre Tätigkeit hauptamtlich aus. Die Amtszeit beträgt bis zu sechs Jahre; die Wiederwahl ist möglich.
 
 (4) Der Vorstand besteht bei Krankenkassen mit bis zu 500 000 Mitgliedern aus höchstens zwei Personen, bei mehr als 500 000 Mitgliedern aus höchstens drei Personen. Ein mehrköpfiger Vorstand muss mit mindestens einer Frau und mit mindestens einem Mann besetzt sein. Die Mitglieder des Vorstandes vertreten sich gegenseitig. § 37 Absatz 2 gilt entsprechend. Besteht der Vorstand nur aus einer Person, hat der Verwaltungsrat einen leitenden Beschäftigten der Krankenkasse mit dessen Stellvertretung zu beauftragen.
@@ -1260,7 +1463,7 @@ Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durch Rechtsver
 
 (6) Der Verwaltungsrat hat bei seiner Wahl darauf zu achten, dass die Mitglieder des Vorstands die erforderliche fachliche Eignung zur Führung der Verwaltungsgeschäfte besitzen auf Grund einer Fort- oder Weiterbildung im Krankenkassendienst oder einer Fachhochschul- oder Hochschulausbildung sowie in beiden Fällen zusätzlich auf Grund mehrjähriger Berufserfahrung in herausgehobenen Führungsfunktionen. Die Höhe der jährlichen Vergütungen der einzelnen Vorstandsmitglieder einschließlich aller Nebenleistungen sowie sämtliche Versorgungsregelungen sind betragsmäßig in einer Übersicht jährlich am 1. März im Bundesanzeiger und gleichzeitig, begrenzt auf die jeweilige Krankenkasse und ihre Verbände, in der Mitgliederzeitschrift sowie auf der Internetseite der jeweiligen Krankenkasse zu veröffentlichen. Die Art und die Höhe finanzieller Zuwendungen, die den Vorstandsmitgliedern in Zusammenhang mit ihrer Vorstandstätigkeit von Dritten gewährt werden, sind dem Vorsitzenden und dem stellvertretenden Vorsitzenden des Verwaltungsrates mitzuteilen.
 
-(6a) Der Abschluss, die Verlängerung oder die Änderung eines Vorstandsdienstvertrags bedürfen zu ihrer Wirksamkeit der vorherigen Zustimmung der Aufsichtsbehörde. Die Vergütung der Mitglieder des Vorstandes einschließlich aller Nebenleistungen und Versorgungsregelungen hat in angemessenem Verhältnis zur Bedeutung der Körperschaft zu stehen, die sich nach der Zahl der Versicherten bemisst. Darüber hinaus ist die Größe des Vorstandes zu berücksichtigen. Finanzielle Zuwendungen nach Absatz 6 Satz 3 sind auf die Vergütung der Vorstandsmitglieder anzurechnen oder an die Körperschaft abzuführen. Vereinbarungen der Körperschaft für die Zukunftssicherung der Vorstandsmitglieder sind nur auf Grundlage von beitragsorientierten Zusagen zulässig.
+(6a) Der Abschluss, die Verlängerung oder die Änderung eines Vorstandsdienstvertrages bedürfen zu ihrer Wirksamkeit der vorherigen Zustimmung der Aufsichtsbehörde. Die Vergütung der Mitglieder des Vorstandes einschließlich aller Nebenleistungen und Versorgungsregelungen hat in angemessenem Verhältnis zur Bedeutung der Körperschaft zu stehen, die sich nach der Zahl der Versicherten bemisst. Darüber hinaus ist die Größe des Vorstandes zu berücksichtigen. Die Aufsichtsbehörde kann vor ihrer Entscheidung nach Satz 1 verlangen, dass ihr eine unabhängige rechtliche und wirtschaftliche Bewertung der Vorstandsdienstverträge vorgelegt wird. Vergütungserhöhungen sind während der Dauer einer Amtszeit der Vorstandsmitglieder unzulässig. Zu Beginn einer neuen Amtszeit eines Vorstandsmitgliedes kann eine über die zuletzt nach Satz 1 gebilligte Vergütung der letzten Amtsperiode oder des Vorgängers im Amt hinausgehende höhere Vergütung nur durch einen prozentualen Zuschlag auf die Grundvergütung in Höhe des Mittelwerts der nach § 71 Absatz 3 Satz 5 des Fünften Buches seit dem Beginn der vorherigen Amtsperiode veröffentlichten durchschnittlichen Veränderungsraten vereinbart werden. Die Sätze 5 und 6 gelten auch für Verträge, denen die Aufsichtsbehörde bis zum Ablauf des 30. März 2026 zugestimmt hat, sofern diesen Verträgen nicht bereits eine Zusage über konkrete Vergütungserhöhungen zu entnehmen ist. Ab dem 31. März 2026 geschlossene Verträge dürfen keine Vereinbarungen über Vergütungserhöhungen enthalten, die den Sätzen 5 und 6 widersprechen. Die Aufsichtsbehörde kann zu Beginn einer neuen Amtszeit eines Vorstandsmitgliedes eine niedrigere Vergütung anordnen. Finanzielle Zuwendungen nach Absatz 6 Satz 3 sind auf die Vergütung der Vorstandsmitglieder anzurechnen oder an die Körperschaft abzuführen. Vereinbarungen der Körperschaft für die Zukunftssicherung der Vorstandsmitglieder sind nur auf der Grundlage von beitragsorientierten Zusagen zulässig.
 
 (7) Für eine Amtsenthebung und eine Amtsentbindung eines Mitglieds des Vorstands durch den Verwaltungsrat gilt § 59 Absatz 2 und 3 entsprechend. Gründe für eine Amtsenthebung oder eine Amtsentbindung sind auch Unfähigkeit zur ordnungsgemäßen Geschäftsführung oder Vertrauensentzug durch den Verwaltungsrat, es sei denn, dass das Vertrauen aus offenbar unsachlichen Gründen entzogen worden ist. Verstößt ein Mitglied des Vorstandes in grober Weise gegen seine Amtspflichten und kommt ein Beschluss des Verwaltungsrates nach § 59 Absatz 3 Satz 1 nicht innerhalb einer angemessenen Frist zustande, hat die Aufsichtsbehörde dieses Mitglied seines Amtes zu entheben; Rechtsbehelfe gegen die Amtsenthebung haben keine aufschiebende Wirkung.
 
@@ -1290,7 +1493,13 @@ Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durch Rechtsver
 
 1. der Erlass von Widerspruchsbescheiden und
 
-2. in der Unfallversicherung ferner a)die erstmalige Entscheidung über Renten, Entscheidungen über Rentenerhöhungen, Rentenherabsetzungen und Rentenentziehungen wegen Änderung der gesundheitlichen Verhältnisse,b)Entscheidungen über Abfindungen mit Gesamtvergütungen, Renten als vorläufige Entschädigungen, laufende Beihilfen und Leistungen bei Pflegebedürftigkeit die erstmalige Entscheidung über Renten, Entscheidungen über Rentenerhöhungen, Rentenherabsetzungen und Rentenentziehungen wegen Änderung der gesundheitlichen Verhältnisse, Entscheidungen über Abfindungen mit Gesamtvergütungen, Renten als vorläufige Entschädigungen, laufende Beihilfen und Leistungen bei Pflegebedürftigkeit
+2. in der Unfallversicherung ferner
+
+a) die erstmalige Entscheidung über Renten, Entscheidungen über Rentenerhöhungen, Rentenherabsetzungen und Rentenentziehungen wegen Änderung der gesundheitlichen Verhältnisse,
+
+b) Entscheidungen über Abfindungen mit Gesamtvergütungen, Renten als vorläufige Entschädigungen, laufende Beihilfen und Leistungen bei Pflegebedürftigkeit
+
+besonderen Ausschüssen übertragen werden. § 35 Absatz 2 gilt entsprechend. Die Sozialversicherung für Landwirtschaft, Forsten und Gartenbau richtet insbesondere für die in der landwirtschaftlichen Sozialversicherung vertretenen Sparten (Landwirtschaft, Forsten und Gartenbau) fachbezogene besondere Ausschüsse ein, die Vorschlagsrechte haben; das Nähere wird durch die Satzung bestimmt.
 
 (2) Die Satzung regelt das Nähere, insbesondere die Zusammensetzung der besonderen Ausschüsse und die Bestellung ihrer Mitglieder. Zu Mitgliedern der besonderen Ausschüsse können nur Personen bestellt werden, die die Voraussetzungen der Wählbarkeit als Organmitglied erfüllen und, wenn die Satzung deren Mitwirkung vorsieht, Bedienstete des Versicherungsträgers. In Angelegenheiten der Künstlersozialversicherung können auf Vorschlag der Künstlersozialkasse zu Mitgliedern der besonderen Ausschüsse Personen aus den Kreisen der nach dem Künstlersozialversicherungsgesetz Versicherten und der zur Künstlersozialabgabe Verpflichteten und Bedienstete der Deutschen Rentenversicherung Bund, der Deutschen Rentenversicherung Knappschaft-Bahn-See und der Regionalträger der gesetzlichen Rentenversicherung bestellt werden.
 
@@ -1380,7 +1589,13 @@ Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durch Rechtsver
 
 2. bei den Unfallkassen der Gemeinden von der nach der Ortssatzung zuständigen Stelle,
 
-3. bei den gemeinsamen Unfallkassen für den Landes- und kommunalen Bereich a)für den Landesbereich von der nach Landesrecht zuständigen Stelle,b)für den kommunalen Bereich, wenn in den Unfallkassen nur eine Gemeinde einbezogen ist, von der nach der Ortssatzung zuständigen Stelle. für den Landesbereich von der nach Landesrecht zuständigen Stelle, für den kommunalen Bereich, wenn in den Unfallkassen nur eine Gemeinde einbezogen ist, von der nach der Ortssatzung zuständigen Stelle.
+3. bei den gemeinsamen Unfallkassen für den Landes- und kommunalen Bereich
+
+a) für den Landesbereich von der nach Landesrecht zuständigen Stelle,
+
+b) für den kommunalen Bereich, wenn in den Unfallkassen nur eine Gemeinde einbezogen ist, von der nach der Ortssatzung zuständigen Stelle.
+
+Gehört dem Selbstverwaltungsorgan nur ein Arbeitgebervertreter an, hat er die gleiche Zahl der Stimmen wie die Vertreter der Versicherten; bei einer Abstimmung kann er jedoch nicht mehr Stimmen abgeben, als den anwesenden Vertretern der Versicherten zustehen. Das Verhältnis der Zahl der Stimmen der Vertreter aus dem Landesbereich zu der Zahl der Stimmen der Vertreter aus dem kommunalen Bereich bei den Unfallkassen im Sinne der Nummer 3 entspricht dem Verhältnis der auf diese beiden Bereiche entfallenden nach § 2 Absatz 1 Nummer 1, 2 und 8 des Siebten Buches versicherten Personen im vorletzten Kalenderjahr vor der Wahl; das Nähere bestimmt die Satzung.
 
 (3) In den Selbstverwaltungsorganen der Sozialversicherung für Landwirtschaft, Forsten und Gartenbau wirken in Angelegenheiten der Krankenversicherung der Landwirte und der Alterssicherung der Landwirte die Vertreter der Selbständigen, die in der betreffenden Versicherung nicht versichert sind und die nicht zu den in § 51 Absatz 4 genannten Beauftragten gehören, sowie die Vertreter der Arbeitnehmer nicht mit. An die Stelle der nicht mitwirkenden Vertreter der Selbständigen treten die Stellvertreter, die in der betreffenden Versicherung versichert sind; sind solche Stellvertreter nicht in genügender Zahl vorhanden, ist die Liste der Stellvertreter nach § 60 zu ergänzen.
 
@@ -1448,6 +1663,20 @@ Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durch Rechtsver
 
 4. Versicherte, Selbständige ohne fremde Arbeitskräfte und Arbeitgeber (freie Listen).
 
+Verbände der vorschlagsberechtigten Organisationen haben nur dann das Recht, Vorschlagslisten einzureichen, wenn alle oder mindestens drei ihrer vorschlagsberechtigten Mitgliedsorganisationen darauf verzichten, eine Vorschlagsliste einzureichen.
+
+(2) Vorschlagslisten der Versicherten und der Selbständigen ohne fremde Arbeitskräfte müssen bei einem Versicherungsträger mit
+
+| bis zu | 10 000 Versicherten von | 10 Personen, |
+| --- | --- | --- |
+| 10 001 bis | 50 000 Versicherten von | 25 Personen, |
+| 50 001 bis | 100 000 Versicherten von | 50 Personen, |
+| 100 001 bis | 500 000 Versicherten von | 100 Personen, |
+| 500 001 bis | 3 000 000 Versicherten von | 300 Personen, |
+| mehr als | 3 000 000 Versicherten von | 1 000 Personen |
+
+unterzeichnet sein. Für die in Satz 1 genannte Anzahl von Versicherten ist der 31. Dezember des zweiten Kalenderjahres vor dem Kalenderjahr der Wahlausschreibung maßgebend.
+
 (3) Berechtigt zur Unterzeichnung einer Vorschlagsliste nach Absatz 2 sind Personen, die am Tag der Wahlausschreibung die Voraussetzungen des Wahlrechts nach § 50 oder der Wählbarkeit nach § 51 Absatz 1 Satz 2 erfüllen. Von der nach Absatz 2 Satz 1 erforderlichen Anzahl der Unterzeichner dürfen höchstens fünfundzwanzig vom Hundert dem Personenkreis angehören, der nach § 51 Absatz 6 Nummer 5 und 6 nicht wählbar ist.
 
 (4) Die Absätze 2 und 3 gelten für Vorschlagslisten der in Absatz 1 Satz 1 Nummer 1 genannten Arbeitnehmervereinigungen sowie deren Verbände entsprechend. Das gilt nicht, wenn diese
@@ -1457,6 +1686,8 @@ Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durch Rechtsver
 2. bei der vorangegangenen Wahl einer Gemeinschaftsliste angehörten und mindestens ein Vertreter dieser Gemeinschaftsliste seitdem ununterbrochen der Vertreterversammlung angehört oder
 
 3. bei der vorangegangenen Wahl eine Vorschlagsliste eingereicht oder einer Gemeinschaftsliste angehört hatten und nur deshalb nicht mit mindestens einem Vertreter ununterbrochen der Vertreterversammlung angehören, weil der oder die Vertreter nach einer Vereinigung nicht als Mitglied berufen worden waren.
+
+Schließen sich zwei oder mehrere Arbeitnehmervereinigungen zu einer neuen Arbeitnehmervereinigung zusammen, gelten die Absätze 2 und 3 nicht, wenn seit der letzten Wahl auch nur eine der bisherigen Arbeitnehmervereinigungen ununterbrochen in der Vertreterversammlung vertreten war.
 
 (5) Für Vorschlagslisten der Arbeitgeber gelten die Absätze 2 und 3, für Vorschlagslisten von Arbeitgebervereinigungen sowie deren Verbände Absatz 4 entsprechend. Die Unterzeichner einer Vorschlagsliste müssen zusammen über die den Mindestzahlen entsprechende Stimmenzahl (§ 49 Absatz 2) verfügen.
 
@@ -1514,6 +1745,16 @@ Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durch Rechtsver
 
 (1) Jeder Versicherte hat eine Stimme.
 
+(2) Das Stimmrecht eines Wahlberechtigten, der zur Gruppe der Arbeitgeber gehört, bemisst sich nach der Zahl der am Stichtag für das Wahlrecht (§ 50 Absatz 1) bei ihm beschäftigten, beim Versicherungsträger versicherungspflichtigen und wahlberechtigten Personen. Er hat bei
+
+0 bis 20 Versicherten eine Stimme,
+
+21 bis 50 Versicherten zwei Stimmen,
+
+51 bis 100 Versicherten drei Stimmen und
+
+je weiteren 1 bis 100 Versicherten eine weitere Stimme bis zur Höchstzahl von zwanzig Stimmen. Für das Stimmrecht des Arbeitgebers bei einem Regionalträger der gesetzlichen Rentenversicherung ist unerheblich, bei welchem Regionalträger der gesetzlichen Rentenversicherung die Versicherten wahlberechtigt sind.
+
 (3) Bei den Gemeindeunfallversicherungsverbänden, den gemeinsamen Unfallkassen und den Feuerwehr-Unfallkassen haben Gemeinden eine Stimme je angefangene 1 000 Einwohner, Landkreise eine Stimme je angefangene 10 000 Einwohner, Bezirksverbände und Landschaftsverbände eine Stimme je angefangene 100 000 Einwohner. Hierbei ist die letzte vor dem Stichtag für das Wahlrecht (§ 50 Absatz 1) von der für die Statistik zuständigen Landesbehörde veröffentlichte und fortgeschriebene Einwohnerzahl zugrunde zu legen.
 
 (4) Die Satzung kann für Abstufung und Höchstzahl der Stimmen von den Absätzen 2 und 3 Abweichendes bestimmen.
@@ -1527,6 +1768,8 @@ Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durch Rechtsver
 2. das sechzehnte Lebensjahr vollendet hat,
 
 3. eine Wohnung in einem Mitgliedstaat der Europäischen Union, einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz innehat oder sich gewöhnlich dort aufhält oder regelmäßig dort beschäftigt oder tätig ist.
+
+Wahlberechtigte, die ihren Wohnsitz oder gewöhnlichen Aufenthalt außerhalb des Geltungsbereichs dieses Gesetzbuchs haben, können in der Renten- und Unfallversicherung an der Wahl nur teilnehmen, wenn sie in der Zeit zwischen dem 107. und dem 37. Tag vor dem Wahltag bei dem Versicherungsträger einen Antrag auf Teilnahme an der Wahl stellen. In der Rentenversicherung ist ein Versicherter bei dem Träger wahlberechtigt, der sein Versicherungskonto führt, ein Rentenbezieher bei dem Träger, der die Rente leistet.
 
 (2) Wahlberechtigt ist nicht, wer aus den in § 13 des Bundeswahlgesetzes genannten Gründen vom Wahlrecht ausgeschlossen ist.
 
@@ -1545,6 +1788,8 @@ Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durch Rechtsver
 3. das Wahlrecht zum Deutschen Bundestag besitzt oder im Gebiet der Bundesrepublik Deutschland seit mindestens sechs Jahren eine Wohnung innehat, sich sonst gewöhnlich aufhält oder regelmäßig beschäftigt oder tätig ist,
 
 4. eine Wohnung in dem Bezirk des Versicherungsträgers oder in einem nicht weiter als einhundert Kilometer von dessen Grenze entfernten Ort im Geltungsbereich dieses Gesetzbuchs innehat oder sich gewöhnlich dort aufhält oder in dem Bezirk des Versicherungsträgers regelmäßig beschäftigt oder tätig ist.
+
+In der Rentenversicherung gilt § 50 Absatz 1 Satz 3 entsprechend; wer bei einem hiernach zuständigen Regionalträger der gesetzlichen Rentenversicherung nach Satz 1 Nummer 4 nicht wählbar ist, ist wählbar bei dem Regionalträger der gesetzlichen Rentenversicherung, in dessen Zuständigkeitsbereich er seine Wohnung oder seinen gewöhnlichen Aufenthalt hat. Satz 1 Nummer 2 und 4 gilt auch in den Fällen der Absätze 2 bis 5, Satz 1 Nummer 3 auch in den Fällen der Absätze 2, 4 und 5.
 
 (2) Wählbar als Vertreter der Arbeitgeber ist auch ein gesetzlicher Vertreter, Geschäftsführer oder bevollmächtigter Betriebsleiter eines Arbeitgebers.
 
@@ -1566,9 +1811,19 @@ Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durch Rechtsver
 
 4. seit den letzten Wahlen wegen grober Verletzung seiner Pflichten nach § 59 Absatz 3 seines Amtes enthoben worden ist,
 
-5. a)als Beamter, Angestellter oder Arbeiter bei dem Versicherungsträger oder dessen Verbänden,b)als leitender Beamter oder Angestellter bei einer Behörde, die Aufsichtsrechte gegenüber dem Versicherungsträger hat, oderc)als anderer Beamter oder Angestellter bei einer solchen Behörde im Fachgebiet Sozialversicherungbeschäftigt ist oder innerhalb von zwölf Monaten vor dem Wahltag beschäftigt war, als Beamter, Angestellter oder Arbeiter bei dem Versicherungsträger oder dessen Verbänden, als leitender Beamter oder Angestellter bei einer Behörde, die Aufsichtsrechte gegenüber dem Versicherungsträger hat, oder als anderer Beamter oder Angestellter bei einer solchen Behörde im Fachgebiet Sozialversicherung
+5. a) als Beamter, Angestellter oder Arbeiter bei dem Versicherungsträger oder dessen Verbänden,
 
-6. a)regelmäßig für den Versicherungsträger oder im Rahmen eines mit ihm abgeschlossenen Vertrags freiberuflich oderb)in Geschäftsstellen der Deutschen Rentenversicherung Knappschaft-Bahn-See in knappschaftlich versicherten Betriebentätig ist. regelmäßig für den Versicherungsträger oder im Rahmen eines mit ihm abgeschlossenen Vertrags freiberuflich oder in Geschäftsstellen der Deutschen Rentenversicherung Knappschaft-Bahn-See in knappschaftlich versicherten Betrieben
+b) als leitender Beamter oder Angestellter bei einer Behörde, die Aufsichtsrechte gegenüber dem Versicherungsträger hat, oder
+
+c) als anderer Beamter oder Angestellter bei einer solchen Behörde im Fachgebiet Sozialversicherung
+
+beschäftigt ist oder innerhalb von zwölf Monaten vor dem Wahltag beschäftigt war,
+
+6. a) regelmäßig für den Versicherungsträger oder im Rahmen eines mit ihm abgeschlossenen Vertrags freiberuflich oder
+
+b) in Geschäftsstellen der Deutschen Rentenversicherung Knappschaft-Bahn-See in knappschaftlich versicherten Betrieben
+
+tätig ist.
 
 (7) Die Satzung kann bestimmen, dass nicht wählbar ist, wer am Tag der Wahlausschreibung fällige Beiträge nicht bezahlt hat.
 
@@ -1613,6 +1868,8 @@ Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durch Rechtsver
 ### § 55 — Wahlunterlagen und Mitwirkung der Arbeitgeber
 
 (1) Die Wahlberechtigten wählen mit den ihnen ausgehändigten Wahlunterlagen.
+
+(2) Verpflichtet, Wahlunterlagen auszustellen und sie den Wahlberechtigten auszuhändigen, sind die Versicherungsträger, die Arbeitgeber im Einvernehmen mit dem Betriebsrat, die Gemeindeverwaltungen, die Dienststellen des Bundes und der Länder sowie die Bundesagentur für Arbeit.
 
 (3) Ist in der Verordnung nach § 56 vorgesehen, dass an Stelle der Arbeitgeber die Unfallversicherungsträger die Wahlausweise ausstellen, haben die Arbeitgeber den Unfallversicherungsträgern die hierfür notwendigen Angaben zu machen.
 
@@ -1842,6 +2099,8 @@ Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durch Rechtsver
 
 2. der Haushaltsplan spätestens am 1. September vorzulegen ist und innerhalb von zwei Monaten beanstandet werden kann.
 
+Im Haushaltsplan der Deutschen Rentenversicherung Bund werden die Einnahmen und Ausgaben für Grundsatz- und Querschnittsaufgaben und für gemeinsame Angelegenheiten der Träger der Rentenversicherung in einer gesonderten Anlage zum Haushalt ausgewiesen. Die Anlage wird vom Bundesvorstand gemäß § 64 Absatz 4 aufgestellt und von der Bundesvertreterversammlung der Deutschen Rentenversicherung Bund gemäß § 64 Absatz 4 festgestellt.
+
 (5) Die Träger der Krankenversicherung und die Träger der Pflegeversicherung haben den vom Vorstand aufgestellten Haushaltsplan spätestens am 1. November vor Beginn des Kalenderjahrs, für das er gelten soll, der Aufsichtsbehörde vorzulegen, wenn diese es verlangt. Auf Verlangen der Aufsichtsbehörde ist der Haushaltsplan zusätzlich in einer maschinell auswertbaren Form zu übermitteln. Näheres hierzu, insbesondere zur Form und Struktur der Datenmeldung, wird von den Aufsichtsbehörden mit dem Spitzenverband Bund der Krankenkassen vereinbart. Die Aufsichtsbehörde kann den Haushaltsplan oder einzelne Ansätze innerhalb von einem Monat nach Vorlage beanstanden, soweit gegen Gesetz oder sonstiges für den Träger maßgebendes Recht verstoßen wird, insbesondere soweit dadurch die wirtschaftliche Leistungsfähigkeit des Versicherungsträgers zur Erfüllung seiner Verpflichtungen gefährdet wird.
 
 ### § 71 — Haushaltsplan der Deutschen Rentenversicherung Knappschaft-Bahn-See
@@ -1879,6 +2138,8 @@ Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durch Rechtsver
 6. (weggefallen)
 
 7. (weggefallen)
+
+sind im Haushalt der Bundesagentur für Arbeit in einen Eingliederungstitel einzustellen.
 
 (2) Die in dem Eingliederungstitel veranschlagten Mittel sind den Agenturen für Arbeit zur Bewirtschaftung zuzuweisen, soweit nicht andere Dienststellen die Aufgaben wahrnehmen. Bei der Zuweisung der Mittel sind insbesondere die regionale Entwicklung der Beschäftigung, die Nachfrage nach Arbeitskräften, Art und Umfang der Arbeitslosigkeit sowie die jeweilige Ausgabenentwicklung im abgelaufenen Haushaltsjahr zu berücksichtigen. Agenturen für Arbeit, die im Vergleich zu anderen Agenturen für Arbeit schneller und wirtschaftlicher Arbeitslose eingliedern, sind bei der Mittelzuweisung nicht ungünstiger zu stellen.
 
@@ -1956,6 +2217,8 @@ Willigt der Vorstand, bei der Bundesagentur für Arbeit der Verwaltungsrat, in �
 
 3. erlassen, wenn deren Einziehung nach Lage des einzelnen Falles unbillig wäre; unter den gleichen Voraussetzungen können bereits entrichtete Beiträge erstattet oder angerechnet werden.
 
+Die Stundung soll gegen angemessene Verzinsung und in der Regel nur gegen Sicherheitsleistung gewährt werden. Im Falle des Satzes 1 Nummer 2 dürfen Beitragsansprüche auch niedergeschlagen werden, wenn der Arbeitgeber mehr als sechs Monate meldepflichtige Beschäftigte nicht mehr gemeldet hat und die Ansprüche die von den Spitzenverbänden der Sozialversicherung und der Bundesagentur für Arbeit gemeinsam und einheitlich festgelegten Beträge nicht überschreiten; die Grenzbeträge sollen auch an eine vorherige Vollstreckungsmaßnahme gebunden werden, wenn die Kosten der Maßnahme in einem wirtschaftlich vertretbaren Verhältnis zur Höhe der Forderung stehen. Die Vereinbarung nach Satz 3 bedarf der Genehmigung des Bundesministeriums für Arbeit und Soziales. Kommt eine Vereinbarung nach Satz 3 nicht innerhalb einer vom Bundesministerium für Arbeit und Soziales festgesetzten Frist zustande, bestimmt dieses nach Anhörung der Beteiligten die Beträge durch Rechtsverordnung mit Zustimmung des Bundesrates.
+
 (3) Für Ansprüche auf den Gesamtsozialversicherungsbeitrag trifft die Entscheidung nach Absatz 2 die zuständige Einzugsstelle. Hat die Einzugsstelle einem Schuldner für länger als zwei Monate Beitragsansprüche gestundet, deren Höhe die Bezugsgröße übersteigt, ist sie verpflichtet, bei der nächsten Monatsabrechnung die zuständigen Träger der Rentenversicherung und die Bundesagentur für Arbeit über die Höhe der auf sie entfallenden Beitragsansprüche und über den Zeitraum, für den die Beitragsansprüche gestundet sind, zu unterrichten. Die Einzugsstelle darf
 
 1. eine weitere Stundung der Beitragsansprüche sowie
@@ -1963,6 +2226,8 @@ Willigt der Vorstand, bei der Bundesagentur für Arbeit der Verwaltungsrat, in �
 2. die Niederschlagung von Beitragsansprüchen, deren Höhe insgesamt die Bezugsgröße übersteigt, und
 
 3. den Erlass von Beitragsansprüchen, deren Höhe insgesamt den Betrag von einem Sechstel der Bezugsgröße übersteigt,
+
+nur im Einvernehmen mit den beteiligten Trägern der Rentenversicherung und der Bundesagentur für Arbeit vornehmen.
 
 (4) Die Einzugsstelle kann einen Vergleich über rückständige Beitragsansprüche schließen, wenn dies für die Einzugsstelle, die beteiligten Träger der Rentenversicherung und die Bundesagentur für Arbeit wirtschaftlich und zweckmäßig ist. Die Einzugsstelle darf den Vergleich über rückständige Beitragsansprüche, deren Höhe die Bezugsgröße insgesamt übersteigt, nur im Einvernehmen mit den beteiligten Trägern der Rentenversicherung und der Bundesagentur für Arbeit schließen. Der Träger der Unfallversicherung kann einen Vergleich über rückständige Beitragsansprüche schließen, wenn dies wirtschaftlich und zweckmäßig ist. Für die Träger der Rentenversicherung gilt Satz 3, soweit es sich nicht um Ansprüche aus dem Gesamtsozialversicherungsbeitrag handelt.
 
@@ -1976,7 +2241,11 @@ Willigt der Vorstand, bei der Bundesagentur für Arbeit der Verwaltungsrat, in �
 
 1. Die Saldenvorträge zu Beginn des Rechnungsjahres müssen mit den entsprechenden Schlusssalden der Jahresrechnungen des vorhergehenden Rechnungsjahres übereinstimmen.
 
-2. Die Jahresrechnung muss klar und übersichtlich sein: Insbesondere dürfen keine Veränderungen vorgenommen werden, die a)dazu führen, dass der ursprüngliche Inhalt einer Eintragung oder Aufzeichnung nicht mehr feststellbar ist, oderb)es ungewiss lassen, ob sie ursprünglich oder erst später gemacht worden sind. dazu führen, dass der ursprüngliche Inhalt einer Eintragung oder Aufzeichnung nicht mehr feststellbar ist, oder es ungewiss lassen, ob sie ursprünglich oder erst später gemacht worden sind.
+2. Die Jahresrechnung muss klar und übersichtlich sein: Insbesondere dürfen keine Veränderungen vorgenommen werden, die
+
+a) dazu führen, dass der ursprüngliche Inhalt einer Eintragung oder Aufzeichnung nicht mehr feststellbar ist, oder
+
+b) es ungewiss lassen, ob sie ursprünglich oder erst später gemacht worden sind.
 
 3. Die Vermögensgegenstände und Verbindlichkeiten müssen zum Abschlussstichtag einzeln bewertet sein.
 
@@ -1985,6 +2254,8 @@ Willigt der Vorstand, bei der Bundesagentur für Arbeit der Verwaltungsrat, in �
 5. Aufwendungen und Erträge des Rechnungsjahres sind unabhängig von den Zeitpunkten der entsprechenden Zahlungen in der Jahresrechnung zu berücksichtigen.
 
 6. Die auf die vorhergehende Jahresrechnung angewandten Bewertungsmethoden sollen beibehalten werden.
+
+Ausführungsbestimmungen über die Grundsätze nach Satz 3 können daneben in die Rechtsverordnung nach § 78 Satz 1 aufgenommen werden, soweit dies erforderlich ist, um eine nach einheitlichen Kriterien und Strukturen gestaltete Jahresrechnung zu schaffen und um eine einheitliche Bewertung der von den Krankenkassen aufgestellten Unterlagen zu ihrer Finanzlage zu erhalten. Die Jahresrechnung ist von einem Wirtschaftsprüfer oder einem vereidigten Buchprüfer zu prüfen und zu testieren. Ein Wirtschaftsprüfer oder ein vereidigter Buchprüfer ist von der Prüfung ausgeschlossen, wenn er in den letzten fünf aufeinanderfolgenden Jahren ohne Unterbrechung die Prüfung durchgeführt hat.
 
 (2) Bei der Deutschen Rentenversicherung Knappschaft-Bahn-See sind die Buchführung, die Rechnungslegung und die Rechnungsprüfung für die knappschaftliche Krankenversicherung, knappschaftliche Pflegeversicherung und die allgemeine sowie die knappschaftliche Rentenversicherung getrennt durchzuführen.
 
@@ -2050,11 +2321,23 @@ Das Verwaltungsvermögen umfasst alle Vermögensgegenstände der Versicherungstr
 
 1. Schuldverschreibungen von Ausstellern mit Sitz in einem Mitgliedstaat der Europäischen Union, die an einem organisierten Markt in der Europäischen Union zum Handel zugelassen sind oder in diesen einbezogen sind; Schuldverschreibungen von Ausstellern mit Sitz in einem Mitgliedstaat der Europäischen Union, deren Zulassung zum Handel an einem organisierten Markt in der Europäischen Union oder deren Einbeziehung in diesen nach den Ausgabebedingungen zu beantragen ist, dürfen ebenfalls erworben werden, sofern die Zulassung oder Einbeziehung innerhalb eines Jahres nach ihrer Ausgabe erfolgt,
 
-2. Schuldverschreibungen und sonstige Gläubigerrechte verbriefenden Wertpapieren von Ausstellern mit Sitz in einem Mitgliedstaat der Europäischen Union, a)wenn für die Forderungen eine öffentlich-rechtliche Einrichtung die Gewährleistung für Rückzahlung und Verzinsung übernimmt oder kraft Gesetzes eine besondere Deckungsmasse besteht,b)bei Kreditinstituten, die einer für die Anlage ausreichenden Sicherungseinrichtung der Kreditwirtschaft angehören oderc)soweit der Schutzumfang der Sicherungseinrichtung der Kreditwirtschaft nach der Höhe, der Laufzeit oder der Anlageart begrenzt ist, auch bei Kreditinstituten, die die geltenden Vorschriften über das Eigenkapital und die Liquidität einhalten; der Versicherungsträger hat die Einhaltung der Vorschriften über das Eigenkapital und die Liquidität regelmäßig, mindestens jährlich, zu überprüfen; sofern der Schutzumfang der Sicherungseinrichtung der Kreditwirtschaft nur der Höhe nach begrenzt ist, muss der Schutz zumindest bis zu der jeweiligen Sicherungsgrenze gewährleistet sein, wenn für die Forderungen eine öffentlich-rechtliche Einrichtung die Gewährleistung für Rückzahlung und Verzinsung übernimmt oder kraft Gesetzes eine besondere Deckungsmasse besteht, bei Kreditinstituten, die einer für die Anlage ausreichenden Sicherungseinrichtung der Kreditwirtschaft angehören oder soweit der Schutzumfang der Sicherungseinrichtung der Kreditwirtschaft nach der Höhe, der Laufzeit oder der Anlageart begrenzt ist, auch bei Kreditinstituten, die die geltenden Vorschriften über das Eigenkapital und die Liquidität einhalten; der Versicherungsträger hat die Einhaltung der Vorschriften über das Eigenkapital und die Liquidität regelmäßig, mindestens jährlich, zu überprüfen; sofern der Schutzumfang der Sicherungseinrichtung der Kreditwirtschaft nur der Höhe nach begrenzt ist, muss der Schutz zumindest bis zu der jeweiligen Sicherungsgrenze gewährleistet sein,
+2. Schuldverschreibungen und sonstige Gläubigerrechte verbriefenden Wertpapieren von Ausstellern mit Sitz in einem Mitgliedstaat der Europäischen Union,
+
+a) wenn für die Forderungen eine öffentlich-rechtliche Einrichtung die Gewährleistung für Rückzahlung und Verzinsung übernimmt oder kraft Gesetzes eine besondere Deckungsmasse besteht,
+
+b) bei Kreditinstituten, die einer für die Anlage ausreichenden Sicherungseinrichtung der Kreditwirtschaft angehören oder
+
+c) soweit der Schutzumfang der Sicherungseinrichtung der Kreditwirtschaft nach der Höhe, der Laufzeit oder der Anlageart begrenzt ist, auch bei Kreditinstituten, die die geltenden Vorschriften über das Eigenkapital und die Liquidität einhalten; der Versicherungsträger hat die Einhaltung der Vorschriften über das Eigenkapital und die Liquidität regelmäßig, mindestens jährlich, zu überprüfen; sofern der Schutzumfang der Sicherungseinrichtung der Kreditwirtschaft nur der Höhe nach begrenzt ist, muss der Schutz zumindest bis zu der jeweiligen Sicherungsgrenze gewährleistet sein,
 
 3. Schuldbuchforderungen gegen öffentlich-rechtliche Stellen aus dem Gebiet der Europäischen Union,
 
-4. Forderungen aus Darlehen und Einlagen gegen a)öffentlich-rechtliche Gebiets- oder Personenkörperschaften oder Sondervermögen aus dem Gebiet der Europäischen Union,b)Personen und Gesellschaften des privaten Rechts aus dem Gebiet der Europäischen Union, wenn für die Forderungen eine öffentlich-rechtliche Einrichtung die Gewährleistung für Rückzahlung und Verzinsung übernimmt oderc)Kreditinstitute unter den Voraussetzungen der Nummer 2 Buchstabe b und c, öffentlich-rechtliche Gebiets- oder Personenkörperschaften oder Sondervermögen aus dem Gebiet der Europäischen Union, Personen und Gesellschaften des privaten Rechts aus dem Gebiet der Europäischen Union, wenn für die Forderungen eine öffentlich-rechtliche Einrichtung die Gewährleistung für Rückzahlung und Verzinsung übernimmt oder Kreditinstitute unter den Voraussetzungen der Nummer 2 Buchstabe b und c,
+4. Forderungen aus Darlehen und Einlagen gegen
+
+a) öffentlich-rechtliche Gebiets- oder Personenkörperschaften oder Sondervermögen aus dem Gebiet der Europäischen Union,
+
+b) Personen und Gesellschaften des privaten Rechts aus dem Gebiet der Europäischen Union, wenn für die Forderungen eine öffentlich-rechtliche Einrichtung die Gewährleistung für Rückzahlung und Verzinsung übernimmt oder
+
+c) Kreditinstitute unter den Voraussetzungen der Nummer 2 Buchstabe b und c,
 
 5. Anteilen an Sondervermögen nach dem Kapitalanlagegesetzbuch, wenn sichergestellt ist, dass für das Sondervermögen nur Vermögensgegenstände gemäß den Nummern 1 bis 4 und 6 dieser Vorschrift erworben werden dürfen; soweit danach eine Sicherungseinrichtung der Kreditwirtschaft vorausgesetzt ist, ist dies für die Vermögensgegenstände des Sondervermögens nicht erforderlich; das Sondervermögen muss von einer Kapitalverwaltungsgesellschaft verwaltet werden, die über eine Erlaubnis nach dem Kapitalanlagegesetzbuch verfügt, oder von einer Kapitalverwaltungsgesellschaft mit Sitz in einem Mitgliedstaat der Europäischen Union, die zum Schutz der Anleger einer öffentlichen Aufsicht unterliegt und über eine vergleichbare Erlaubnis verfügt; eine damit verbundene Aufnahme von kurzfristigen Krediten durch die Kapitalverwaltungsgesellschaft für Rechnung des Sondervermögens ist bis zur Höhe von 10 Prozent des Wertes des Sondervermögens zulässig,
 
@@ -2109,6 +2392,8 @@ Eine Hypothek, Grundschuld oder Rentenschuld ist als sicher anzusehen, wenn die 
 2. eine Einrichtung zu gründen oder zu erwerben, sich an einer Einrichtung zu beteiligen oder eine Beteiligung an einer Einrichtung zu erhöhen,
 
 3. eine Einrichtung zu veräußern oder aufzulösen oder eine Beteiligung an einer Einrichtung ganz oder teilweise zu veräußern oder zu übertragen.
+
+Jede Anzeige hat so umfassend und rechtzeitig zu erfolgen, dass vor Abschluss verbindlicher Vereinbarungen ausreichend Zeit zur Prüfung und Beratung des Versicherungsträgers bleibt. Die Aufsichtsbehörde kann auf eine Anzeige verzichten.
 
 (3c) Eine Einrichtung kann sich zur Aufgabenerfüllung an einer weiteren Einrichtung beteiligen, die sich ihrerseits an einer Einrichtung beteiligen kann. Weitere Beteiligungsebenen sind unzulässig.
 
@@ -2234,6 +2519,8 @@ Versicherungsamt ist die untere Verwaltungsbehörde. Die Landesregierungen werde
 
 3. 10 Prozent die Deutsche Gesetzliche Unfallversicherung e. V.
 
+Die Aufteilung der Kosten innerhalb der gesetzlichen Krankenversicherung und der sozialen Pflegeversicherung, der gesetzlichen Rentenversicherung und der gesetzlichen Unfallversicherung regeln die Träger in ihrem jeweiligen Bereich im Rahmen ihrer Selbstverwaltung.
+
 ### § 95b — Systemprüfung
 
 (1) Meldepflichtige haben Meldungen und Beitragsnachweise durch Datenübertragung aus systemgeprüften Programmen oder systemgeprüften elektronischen Ausfüllhilfen zu erstatten. Dies gilt auch für Anträge und Bescheinigungen, soweit dies nach diesem Gesetzbuch oder dem Aufwendungsausgleichsgesetz geregelt ist. Die Daten der Datei nach § 98a sind dabei zu verwenden.
@@ -2285,6 +2572,8 @@ Versicherungsamt ist die untere Verwaltungsbehörde. Die Landesregierungen werde
 6. die berufsständischen Versorgungseinrichtungen bei der Arbeitsgemeinschaft berufsständischer Versorgungseinrichtungen e. V. und
 
 7. die gemeinsamen Einrichtungen im Sinne des § 4 Absatz 2 des Tarifvertragsgesetzes.
+
+(2) Abweichend von Absatz 1 kann ein Sozialversicherungsträger oder eine gemeinsame Einrichtung im Sinne des § 4 Absatz 2 des Tarifvertragsgesetzes durch schriftliche Vereinbarung einen anderen Sozialversicherungsträger oder eine gemeinsame Einrichtung im Sinne des § 4 Absatz 2 des Tarifvertragsgesetzes mit dem Betrieb der Annahmestelle beauftragen.
 
 (3) Die erstannehmende Annahmestelle hat nach der Entschlüsselung der Daten und der technischen Prüfung die technisch fehlerfreien Daten innerhalb eines Arbeitstages an den Adressaten der Datenübermittlung weiterzuleiten. Die meldende Stelle erhält mit der Weiterleitung eine Weiterleitungsbestätigung; die Meldungen gelten damit als dem Adressaten zugegangen.
 
@@ -2382,6 +2671,8 @@ Arbeitgeber und Beschäftigte haben einen Anspruch, von den an den Meldeverfahre
 
 4. 10 Prozent die Deutsche Gesetzliche Unfallversicherung e. V.
 
+Die Aufteilung der Kosten innerhalb der gesetzlichen Krankenversicherung und der sozialen Pflegeversicherung, der gesetzlichen Rentenversicherung und der gesetzlichen Unfallversicherung regeln die Träger in ihrem jeweiligen Bereich im Rahmen ihrer Selbstverwaltung.
+
 (5) Die Ausfüllhilfe nach § 95a Absatz 6 ist zur Übermittlung von Meldedaten mit dem Informationsportal zu verknüpfen. Dabei hat die Übermittlung der Meldedaten jeweils nach dem neuesten technischen Stand zu erfolgen. Meldedaten, die zur Identifizierung von Personen, Arbeitgebern oder Unternehmen dienen könnten, dürfen ausschließlich in der Ausfüllhilfe verarbeitet werden.
 
 ## Achter Abschnitt: Elektronisches Antrags- und Bescheinigungsverfahren
@@ -2427,6 +2718,8 @@ Arbeitgeber und Beschäftigte haben einen Anspruch, von den an den Meldeverfahre
 3. gewöhnlich in verschiedenen Mitglied- oder Vertragsstaaten eine Beschäftigung und eine selbständige Erwerbstätigkeit gemäß Artikel 13 Absatz 3 der Verordnung (EG) Nr. 883/2004 oder gemäß Artikel KSS.12 Absatz 3 des Abkommens über Handel und Zusammenarbeit zwischen der Europäischen Union und der Europäischen Atomgemeinschaft einerseits und dem Vereinigten Königreich Großbritannien und Nordirland andererseits ausüben oder
 
 4. in einem Mitglied- oder Vertragsstaat als Beamte oder diesen nach Artikel 1 Buchstabe d der Verordnung (EG) Nr. 883/2004 gleichgestellte Personen beschäftigt sind und in einem oder mehreren anderen Mitglied- oder Vertragsstaat eine Beschäftigung oder eine selbständige Erwerbstätigkeit oder eine Beschäftigung und eine selbständige Erwerbstätigkeit gemäß Artikel 13 Absatz 4 der Verordnung (EG) Nr. 883/2004 oder gemäß Artikel KSS.12 Absatz 4 des Abkommens über Handel und Zusammenarbeit zwischen der Europäischen Union und der Europäischen Atomgemeinschaft einerseits und dem Vereinigten Königreich Großbritannien und Nordirland andererseits ausüben.
+
+Der Antrag erfolgt elektronisch durch eine Ausfüllhilfe nach § 95a Absatz 1. Absatz 1 Satz 2 und 3 gilt entsprechend mit der Maßgabe, dass die A1-Bescheinigung der antragstellenden Person elektronisch zugänglich zu machen ist. § 106 Absatz 1 gilt entsprechend, wenn der Arbeitgeber die Feststellung der anzuwendenden Rechtsvorschriften beantragt.
 
 (4) In den Fällen, in denen die deutschen Rechtsvorschriften über soziale Sicherheit auf Grund einer Vereinbarung nach Artikel 16 Absatz 1 der Verordnung (EG) Nr. 883/2004 gelten sollen, gilt Absatz 1 entsprechend.
 
@@ -2490,15 +2783,17 @@ Arbeitgeber, insbesondere Nachunternehmer oder die beauftragten Verleiher nach �
 
 1. den Namen des Beschäftigten,
 
-2. den Beginn und das Ende der Arbeitsunfähigkeit,
+2. den Beginn und das Ende der Arbeitsunfähigkeit oder der Teilarbeitsunfähigkeit,
 
-3. das Datum der ärztlichen Feststellung der Arbeitsunfähigkeit,
+3. das Datum der ärztlichen Feststellung der Arbeitsunfähigkeit oder der Teilarbeitsunfähigkeit,
 
 4. die Kennzeichnung als Erst- oder Folgemeldung und
 
 5. die Angabe, ob Anhaltspunkte dafür vorliegen, dass die Arbeitsunfähigkeit auf einem Arbeitsunfall oder sonstigen Unfall oder auf den Folgen eines Arbeitsunfalls oder sonstigen Unfalls beruht.
 
-(2) (weggefallen)
+In den Fällen, in denen die Krankenkasse die Arbeitsunfähigkeitsdaten nach § 295 Absatz 1 Satz 1 Nummer 1 des Fünften Buches für einen geringfügig beschäftigten Versicherten erhält, hat sie die Daten nach Satz 1 für die nach § 2 Absatz 1 Satz 2 des Gesetzes über den Ausgleich der Arbeitgeberaufwendungen für Entgeltfortzahlung zuständige Deutsche Rentenversicherung Knappschaft-Bahn-See ausschließlich für die Zwecke des Erstattungsverfahrens nach dem Aufwendungsausgleichsgesetz zum Abruf bereitzustellen. Arbeitgeber haben die Daten nach Satz 1 in den nach Satz 2 genannten Fällen bei der zuständigen Krankenkasse durch ein nach § 95b systemgeprüftes Programm oder eine Ausfüllhilfe abzurufen. Beauftragt der Arbeitgeber einen Dritten mit dem Abruf, darf dieser die Daten verarbeiten. Unberührt bleibt die Verpflichtung des behandelnden Arztes, dem Versicherten eine ärztliche Bescheinigung über das Bestehen der Arbeitsunfähigkeit nach § 73 Absatz 2 Satz 1 Nummer 9 des Fünften Buches in Verbindung mit § 5 Absatz 1a Satz 2 des Entgeltfortzahlungsgesetzes auszuhändigen.
+
+(2) Der Arbeitgeber ruft ab dem 1. Juli 2028 die Daten nach Absatz 1 zu einer ärztlich festgestellten Teilarbeitsunfähigkeit nach § 44c des Fünften Buches ab und teilt seine Zustimmung zur teilweisen Arbeitsleistung des Beschäftigten und den Zeitpunkt der Arbeitsaufnahme elektronisch der Krankenkasse mit. Eine vorzeitige Beendigung der Teilarbeitsunfähigkeit durch Arbeitnehmer oder Arbeitgeber ist der Krankenkasse unverzüglich durch den Arbeitgeber zu melden. Der Beendigungszeitpunkt ist anzugeben.
 
 (3) Die Absätze 1 und 2 gelten nicht für Beschäftigte nach den §§ 8a und 12.
 
@@ -2506,7 +2801,7 @@ Arbeitgeber, insbesondere Nachunternehmer oder die beauftragten Verleiher nach �
 
 (3b) Die Absätze 1 bis 3 und 3a Satz 2 gelten entsprechend bei Eingang von Arbeitsunfähigkeitsdaten, wenn sie nach § 201 Absatz 2 des Siebten Buches an die Krankenkassen übermittelt werden.
 
-(4) Das Nähere zu den Datensätzen und zum Verfahren regelt der Spitzenverband Bund der Krankenkassen in Grundsätzen. Die Grundsätze bedürfen der Genehmigung durch das Bundesministerium für Arbeit und Soziales im Einvernehmen mit dem Bundesministerium für Gesundheit und dem Bundesministerium für Ernährung und Landwirtschaft; die Bundesvereinigung der Deutschen Arbeitgeberverbände ist vor der Genehmigung anzuhören.
+(4) Das Nähere zu den Datensätzen, zum Verfahren nach den Absätzen 1 und 2 sowie zu den Fristen und den Einzelheiten der elektronischen Kommunikation regelt der Spitzenverband Bund der Krankenkassen in Grundsätzen. Die Grundsätze bedürfen der Genehmigung durch das Bundesministerium für Arbeit und Soziales im Einvernehmen mit dem Bundesministerium für Gesundheit. Die Bundesvereinigung der Deutschen Arbeitgeberverbände ist vor der Genehmigung anzuhören.
 
 > § 109 Abs. 1 Satz 2 Kursivdruck: Der Zitiername des "Gesetzes über den Ausgleich der Arbeitgeberzuwendungen für Entgeltfortzahlung" wurde aufgrund offensichtlicher Unrichtigkeit durch den des "Gesetzes über den Ausgleich der Arbeitgeberaufwendungen für Entgeltfortzahlung" ersetzt
 
@@ -2546,6 +2841,8 @@ Arbeitgeber, insbesondere Nachunternehmer oder die beauftragten Verleiher nach �
 
 5. die für die Beitragserhebung tarifvertraglich vorgesehene Beitragsbemessungsgrundlage.
 
+Soweit weitere Daten auf Grund der jeweiligen Tarifverträge erhoben werden, sind diese in den Grundsätzen nach Absatz 4 für das jeweilige Verfahren festzulegen. Dies gilt auch für Daten, die nicht zu erheben sind.
+
 (3) Liegt die Arbeitnehmer-Nummer noch nicht vor, kann diese vorab elektronisch im Meldeverfahren nach Absatz 1 bei der zuständigen gemeinsamen Einrichtung abgefragt werden. Anzugeben sind dafür der Name, das Geburtsdatum und die Adresse des Beschäftigten. Die gemeinsame Einrichtung meldet die Arbeitnehmer-Nummer unverzüglich elektronisch dem Arbeitgeber zurück. § 28a Absatz 5 gilt für die Meldungen nach Satz 1 entsprechend.
 
 (4) Das Nähere zum Verfahren, welche Tarifverträge, auf denen die Meldeverpflichtung nach Absatz 1 Satz 1 beruht, zugrunde liegen sowie die weiteren Daten auf Grund tarifvertraglicher Vorgaben nach Absatz 2, den Datensätzen und Datenbausteinen und den Schlüsselzahlen regeln Grundsätze, für die die jeweilige gemeinsame Einrichtung einen Entwurf erstellt. Die Grundsätze sind vom Bundesministerium für Arbeit und Soziales zu genehmigen, der Spitzenverband Bund der Krankenkassen ist vorher anzuhören.
@@ -2566,11 +2863,17 @@ Arbeitgeber, insbesondere Nachunternehmer oder die beauftragten Verleiher nach �
 
 (2) Die Behörde kann an Stelle der schriftlichen Unterlagen diese als Wiedergabe auf einem Bildträger oder auf anderen dauerhaften Datenträgern aufbewahren, soweit dies unter Beachtung der Grundsätze der Wirtschaftlichkeit und Sparsamkeit den Grundsätzen ordnungsmäßiger Aufbewahrung entspricht. Nach den Grundsätzen ordnungsmäßiger Aufbewahrung von auf Datenträgern aufbewahrten Unterlagen ist insbesondere sicherzustellen, dass
 
-1. die Wiedergabe auf einem Bildträger oder die Daten auf einem anderen dauerhaften Datenträger a)mit der diesen zugrunde gelegten schriftlichen Unterlage bildlich und inhaltlich vollständig übereinstimmen, wenn sie lesbar gemacht werden,b)während der Dauer der Aufbewahrungsfrist jederzeit verfügbar sind und unverzüglich bildlich und inhaltlich unverändert lesbar gemacht werden können, mit der diesen zugrunde gelegten schriftlichen Unterlage bildlich und inhaltlich vollständig übereinstimmen, wenn sie lesbar gemacht werden, während der Dauer der Aufbewahrungsfrist jederzeit verfügbar sind und unverzüglich bildlich und inhaltlich unverändert lesbar gemacht werden können,
+1. die Wiedergabe auf einem Bildträger oder die Daten auf einem anderen dauerhaften Datenträger
+
+a) mit der diesen zugrunde gelegten schriftlichen Unterlage bildlich und inhaltlich vollständig übereinstimmen, wenn sie lesbar gemacht werden,
+
+b) während der Dauer der Aufbewahrungsfrist jederzeit verfügbar sind und unverzüglich bildlich und inhaltlich unverändert lesbar gemacht werden können,
 
 2. die Ausdrucke oder sonstigen Reproduktionen mit der schriftlichen Unterlage bildlich und inhaltlich übereinstimmen und
 
 3. als Unterlage für die Herstellung der Wiedergabe nur dann der Abdruck einer Unterlage verwendet werden darf, wenn die dem Abdruck zugrunde liegende Unterlage bei der Behörde nicht mehr vorhanden ist.
+
+Die Sätze 1 und 2 gelten auch für die Aufbewahrung von Unterlagen, die nur mit Hilfe einer Datenverarbeitungsanlage erstellt worden sind, mit der Maßgabe, dass eine bildliche Übereinstimmung der Wiedergabe auf dem dauerhaften Datenträger mit der erstmals erstellten Unterlage nicht sichergestellt sein muss.
 
 (3) Können aufzubewahrende Unterlagen nur in der Form einer Wiedergabe auf einem Bildträger oder als Daten auf anderen dauerhaften Datenträgern vorgelegt werden, sind, soweit die Akteneinsicht zu gestatten ist, bei der Behörde auf ihre Kosten diejenigen Hilfsmittel zur Verfügung zu stellen, die erforderlich sind, die Unterlagen lesbar zu machen. Soweit erforderlich, ist die Behörde verpflichtet, die Unterlagen ganz oder teilweise auszudrucken oder ohne Hilfsmittel lesbare Reproduktionen beizubringen; die Behörde kann Ersatz ihrer Aufwendungen in angemessenem Umfang verlangen.
 
@@ -2596,7 +2899,11 @@ Arbeitgeber, insbesondere Nachunternehmer oder die beauftragten Verleiher nach �
 
 (2) Soweit Vereinbarungen nicht getroffen sind, wird die Bundesregierung ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates unter besonderer Berücksichtigung der schutzwürdigen Interessen der Betroffenen
 
-1. das Nähere zu bestimmen über a)die Grundsätze ordnungsmäßiger Aufbewahrung im Sinne des § 110a,b)die Rückgabe und Vernichtung von Unterlagen, die Grundsätze ordnungsmäßiger Aufbewahrung im Sinne des § 110a, die Rückgabe und Vernichtung von Unterlagen,
+1. das Nähere zu bestimmen über
+
+a) die Grundsätze ordnungsmäßiger Aufbewahrung im Sinne des § 110a,
+
+b) die Rückgabe und Vernichtung von Unterlagen,
 
 2. für bestimmte Unterlagen allgemeine Aufbewahrungsfristen festzulegen.
 
@@ -2610,7 +2917,13 @@ Arbeitgeber, insbesondere Nachunternehmer oder die beauftragten Verleiher nach �
 
 1a. entgegen § 18i Absatz 4 eine Änderung oder Meldung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig übermittelt,
 
-2. entgegen a)§ 28a Absatz 1 bis 3 oder 9, oderb)§ 28a Absatz 4 Satz 1, § 28a Absatz 1 bis 3 oder 9, oder § 28a Absatz 4 Satz 1, jeweils in Verbindung mit einer Rechtsverordnung nach § 28c Nummer 1, eine Meldung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig erstattet,
+2. entgegen
+
+a) § 28a Absatz 1 bis 3 oder 9, oder
+
+b) § 28a Absatz 4 Satz 1,
+
+jeweils in Verbindung mit einer Rechtsverordnung nach § 28c Nummer 1, eine Meldung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig erstattet,
 
 2a. entgegen § 28a Absatz 7 Satz 1 oder 2 oder Absatz 13 Satz 1 oder § 124 Satz 1 eine Meldung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet,
 
@@ -2626,7 +2939,11 @@ Arbeitgeber, insbesondere Nachunternehmer oder die beauftragten Verleiher nach �
 
 3b. (weggefallen)
 
-4. entgegen § 28o a)eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt oderb)die erforderlichen Unterlagen nicht, nicht vollständig oder nicht rechtzeitig vorlegt, eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt oder die erforderlichen Unterlagen nicht, nicht vollständig oder nicht rechtzeitig vorlegt,
+4. entgegen § 28o
+
+a) eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt oder
+
+b) die erforderlichen Unterlagen nicht, nicht vollständig oder nicht rechtzeitig vorlegt,
 
 5. entgegen § 99 Absatz 1 Satz 1 einen Lohnnachweis nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig übermittelt,
 
@@ -2635,6 +2952,8 @@ Arbeitgeber, insbesondere Nachunternehmer oder die beauftragten Verleiher nach �
 7. (weggefallen)
 
 8. einer Rechtsverordnung nach § 28c Nummer 3 bis 5 oder 7, § 28n Nummer 4 oder § 28p Absatz 9 oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
+
+In den Fällen der Nummer 2a findet § 266a Absatz 2 des Strafgesetzbuches keine Anwendung.
 
 (2) Ordnungswidrig handelt, wer als Arbeitgeber einem Beschäftigten oder Hausgewerbetreibenden einen höheren Betrag von dessen Arbeitsentgelt abzieht, als den Teil, den der Beschäftigte oder Hausgewerbetreibende vom Gesamtsozialversicherungsbeitrag zu tragen hat.
 
@@ -2662,7 +2981,11 @@ Arbeitgeber, insbesondere Nachunternehmer oder die beauftragten Verleiher nach �
 
 2. (weggefallen)
 
-3. die Behörden der Zollverwaltung bei Ordnungswidrigkeiten a)nach § 111 Absatz 1 Satz 1 Nummer 2 Buchstabe a, soweit sie einen Verstoß im Rahmen der ihnen zugewiesenen Tätigkeiten feststellen,b)nach § 111 Absatz 1 Satz 1 Nummer 2 Buchstabe b, soweit sie einen Verstoß im Rahmen ihrer Prüfungstätigkeit nach § 2 des Schwarzarbeitsbekämpfungsgesetzes feststellen, nach § 111 Absatz 1 Satz 1 Nummer 2 Buchstabe a, soweit sie einen Verstoß im Rahmen der ihnen zugewiesenen Tätigkeiten feststellen, nach § 111 Absatz 1 Satz 1 Nummer 2 Buchstabe b, soweit sie einen Verstoß im Rahmen ihrer Prüfungstätigkeit nach § 2 des Schwarzarbeitsbekämpfungsgesetzes feststellen,
+3. die Behörden der Zollverwaltung bei Ordnungswidrigkeiten
+
+a) nach § 111 Absatz 1 Satz 1 Nummer 2 Buchstabe a, soweit sie einen Verstoß im Rahmen der ihnen zugewiesenen Tätigkeiten feststellen,
+
+b) nach § 111 Absatz 1 Satz 1 Nummer 2 Buchstabe b, soweit sie einen Verstoß im Rahmen ihrer Prüfungstätigkeit nach § 2 des Schwarzarbeitsbekämpfungsgesetzes feststellen,
 
 4. die Einzugsstelle bei Ordnungswidrigkeiten nach § 111 Absatz 1 Satz 1 Nummer 2 Buchstabe a und b, soweit nicht die Zuständigkeit der Behörden der Zollverwaltung nach Nummer 3 gegeben ist, sowie bei Ordnungswidrigkeiten nach § 111 Absatz 1 Satz 1 Nummer 2a, 4, 8 und Absatz 2,
 
@@ -2704,6 +3027,8 @@ Zur Verfolgung und Ahndung der Ordnungswidrigkeiten nach § 111 arbeiten die Beh
 
 3. bei Leistungen nach § 18a Absatz 3 Satz 1 Nummer 7 um 29 vom Hundert bei Leistungsbeginn vor dem Jahre 2011 und um 31 vom Hundert bei Leistungsbeginn nach dem Jahre 2010.
 
+Dies gilt auch für Erziehungsrenten, wenn der geschiedene Ehegatte vor dem 1. Januar 2002 verstorben ist oder die geschiedene Ehe vor diesem Tag geschlossen wurde und mindestens einer der geschiedenen Ehegatten vor dem 2. Januar 1962 geboren ist.
+
 (5) Bestand am 31. Dezember 2001 Anspruch auf eine Rente wegen Todes, ist das monatliche Einkommen bis zum 30. Juni 2002 zu kürzen
 
 1. bei Arbeitsentgelt um 35 vom Hundert, bei Arbeitseinkommen um 30 vom Hundert, bei Bezügen aus einem öffentlich-rechtlichen Dienst- oder Amtsverhältnis oder aus einem versicherungsfreien Arbeitsverhältnis mit Anwartschaften auf Versorgung nach beamtenrechtlichen Vorschriften oder Grundsätzen und bei Einkommen, das solchen Bezügen vergleichbar ist, jedoch nur um 27,5 vom Hundert,
@@ -2718,7 +3043,17 @@ Zur Verfolgung und Ahndung der Ordnungswidrigkeiten nach § 111 arbeiten die Beh
 
 ### § 116 — Übergangsregelungen für bestehende Wertguthaben
 
+(1) Wertguthaben für Beschäftigte, die am 1. Januar 2009 abweichend von § 7d Absatz 1 als Zeitguthaben geführt werden, können als Zeitguthaben oder als Entgeltguthaben geführt werden; dies gilt auch für neu vereinbarte Wertguthabenvereinbarungen auf der Grundlage früherer Vereinbarungen.
+
 (2) § 7c Absatz 1 findet nur auf Wertguthabenvereinbarungen Anwendung, die nach dem 1. Januar 2009 geschlossen worden sind. Wertguthaben aufgrund einer vor dem 1. Januar 2009 geschlossenen Vereinbarung können neben einer Inanspruchnahme einer Rente wegen Alters bis zum Ablauf des Kalendermonats des Erreichens der Regelaltersgrenze nach dem Sechsten Buch in Anspruch genommen werden.
+
+Gemäß Artikel 1 Nummer 22 in Verbindung mit Artikel 10 Absatz 8 des Gesetzes vom 15. Juli 2009 (BGBl. I S. 1939) wird am 1. Oktober 2009 nach § 116 folgender § 116a eingefügt:
+
+„§ 116a
+
+Übergangsregelung zur Beitragshaftung
+
+§ 28e Absatz 3b und 3d Satz 1 in der am 30. September 2009 geltenden Fassung finden weiter Anwendung, wenn der Unternehmer mit der Erbringung der Bauleistungen vor dem 1. Oktober 2009 beauftragt worden ist.“
 
 ### § 116a — (weggefallen)
 
@@ -2750,15 +3085,9 @@ Bei der Anwendung von § 7 Absatz 3 Satz 3, § 18a Absatz 3 Satz 1 Nummer 1 und 
 
 (3) Vermögensgenstände, die dem Verwaltungsvermögen zuzuordnen sind und die der Versicherungsträger am 31. August 2022 der Rücklage zugeordnet hat, müssen spätestens bis zum 31. Dezember 2025 dem Verwaltungsvermögen zugewiesen werden.
 
-### § 124 — Bestandsabfrage zur Erhebung der Elterneigenschaft und der Anzahl der berücksichtigungsfähigen Kinder nach § 55 Absatz 3 des Elften Buches
+### § 124 — (weggefallen)
 
-Arbeitgeber müssen ab dem 1. Juli 2025 für die in der sozialen Pflegeversicherung versicherungspflichtigen Beschäftigten eine Meldung entsprechend § 28a Absatz 13 erstatten. Die Meldung hat spätestens bis zur Entgeltabrechnung Dezember 2025 zu erfolgen. Die Datenstelle der Rentenversicherung nach § 145 Absatz 1 Satz 1 des Sechsten Buches hat dem Arbeitgeber unverzüglich die ab dem 1. Juli 2025 zum Nachweis der Elterneigenschaft oder der Anzahl der berücksichtigungsfähigen Kinder erforderlichen Daten nach Maßgabe des § 55a Absatz 4 Satz 1 und 3 des Elften Buches weiterzuleiten. Bei Arbeitgebern, die im Zeitraum vom 1. Juli 2023 bis zum 30. Juni 2025 sich weder die Elterneigenschaft sowie die Anzahl der Kinder nach § 55 Absatz 3a Satz 1 haben nachweisen lassen noch an dem Nachweisverfahren nach § 55 Absatz 3d Satz 2 des Elften Buches teilgenommen haben, erstreckt sich die Meldung auf den gesamten genannten Zeitraum. Das Nähere zum Verfahren sowie zum Aufbau und zum Inhalt der Datensätze für die Meldung wird in den Grundsätzen nach § 28a Absatz 13 Satz 5 geregelt.
-
-### § 125 — Übergangsregelung zum Erstattungsanspruch nach § 55 Absatz 3d Satz 1 des Elften Buches und zur Verzinsung dieses Erstattungsanspruchs
-
-(1) Der Erstattungsanspruch nach § 55 Absatz 3d Satz 1 des Elften Buches ist nach Ablauf des Kalendermonats der Beitragszahlung bis zum Ablauf des Kalendermonats vor der Erstattung mit 4 Prozent pro Jahr zu verzinsen. Ein gesonderter Antrag ist nicht zu stellen.
-
-(2) Der Erstattungsanspruch und der sich nach Absatz 1 Satz 1 ergebende Zinsbetrag sind durch die beitragsabführenden Stellen und die Pflegekassen bei Selbstzahlern auszuzahlen oder mit künftigen Beitragsansprüchen aufzurechnen. Die Aufrechnung bedarf keiner Zustimmung des Berechtigten.
+### § 125 — (weggefallen)
 
 ### § 126 — Verzicht auf die elektronisch unterstützte Prüfung bei den Arbeitgebern
 
@@ -2766,17 +3095,19 @@ Auf Antrag des Arbeitgebers bei dem für die Prüfung nach § 28p Absatz 1 Satz 
 
 ### § 127 — Übergangsregelung für Lehrtätigkeiten
 
-(1) Stellt ein Versicherungsträger in einem Verfahren zur Feststellung des Erwerbsstatus nach § 7a oder im Rahmen der Feststellung der Versicherungspflicht und Beitragshöhe in der Kranken-, Pflege- und Rentenversicherung sowie nach dem Recht der Arbeitsförderung nach § 28h Absatz 2 oder § 28p Absatz 1 Satz 5 fest, dass bei einer Lehrtätigkeit eine Beschäftigung vorliegt, so tritt Versicherungspflicht aufgrund dieser Beschäftigung erst ab dem 1. Januar 2027 ein, wenn
+(1) Stellt ein Versicherungsträger in einem Verfahren zur Feststellung des Erwerbsstatus nach § 7a oder im Rahmen der Feststellung der Versicherungspflicht und Beitragshöhe in der Kranken-, Pflege- und Rentenversicherung sowie nach dem Recht der Arbeitsförderung nach § 28h Absatz 2 oder § 28p Absatz 1 Satz 5 fest, dass bei einer Lehrtätigkeit eine Beschäftigung vorliegt, so tritt Versicherungspflicht aufgrund dieser Beschäftigung erst ab dem 1. Januar 2028 ein, wenn
 
 1. die Vertragsparteien bei Vertragsschluss übereinstimmend von einer selbständigen Tätigkeit ausgegangen sind und
 
 2. die Person, die die Lehrtätigkeit ausübt, zustimmt.
 
-(2) Sofern die Voraussetzungen des Absatzes 1 erfüllt sind, gelten ab dem 1. März 2025 bis zum 31. Dezember 2026 die betroffenen Personen als Selbständige im Sinne der Regelungen zur Versicherungs- und Beitragspflicht für selbständig tätige Lehrer nach dem Sechsten Buch. Abweichend von Satz 1 gelten für Personen, bei denen die Voraussetzungen nach Absatz 1 erfüllt sind und die mit der Lehrtätigkeit nach Absatz 1 die Voraussetzungen des § 1 des Künstlersozialversicherungsgesetzes erfüllen würden, wenn diese als selbständige Tätigkeit ausgeübt würde, die Regelungen zur Versicherungs-und Beitragspflicht nach dem Künstlersozialversicherungsgesetz bis zum 31. Dezember 2026 entsprechend.
+Sofern keine solche Feststellung vorliegt und die Vertragsparteien bei Vertragsschluss übereinstimmend von einer selbständigen Tätigkeit ausgegangen sind und die Person, die die Lehrtätigkeit ausübt, gegenüber dem Vertragspartner zustimmt, tritt bis zum 31. Dezember 2027 keine Versicherungs- und Beitragspflicht aufgrund einer Beschäftigung ein.
+
+(2) Sofern die Voraussetzungen des Absatzes 1 erfüllt sind, gelten ab dem 1. März 2025 bis zum 31. Dezember 2027 die betroffenen Personen als Selbständige im Sinne der Regelungen zur Versicherungs- und Beitragspflicht für selbständig tätige Lehrer nach dem Sechsten Buch. Abweichend von Satz 1 gelten für Personen, bei denen die Voraussetzungen nach Absatz 1 erfüllt sind und die mit der Lehrtätigkeit nach Absatz 1 die Voraussetzungen des § 1 des Künstlersozialversicherungsgesetzes erfüllen würden, wenn diese als selbständige Tätigkeit ausgeübt würde, die Regelungen zur Versicherungs-und Beitragspflicht nach dem Künstlersozialversicherungsgesetz bis zum 31. Dezember 2027 entsprechend.
 
 (3) Sofern die Voraussetzungen des Absatzes 1 erfüllt sind, gelten Pflichtbeiträge, die aufgrund der Lehrtätigkeit nach den Vorschriften für selbständig tätige Lehrer nach dem Sechsten Buch vor dem 1. März 2025 entrichtet wurden, als zu Recht entrichtet.
 
-(4) Sofern die Voraussetzungen nach Absatz 1 erfüllt sind, gilt für die betroffenen Personen, die zum Zeitpunkt der Feststellung nach Absatz 1 Satz 1 oder der Zustimmung nach Absatz 1 Satz 2 nach § 28a des Dritten Buches versichert waren, § 28a des Dritten Buches ab Beginn der Beschäftigung bis zum 31. Dezember 2026 entsprechend.
+(4) Sofern die Voraussetzungen nach Absatz 1 erfüllt sind, gilt für die betroffenen Personen, die zum Zeitpunkt der Feststellung nach Absatz 1 Satz 1 oder der Zustimmung nach Absatz 1 Satz 2 nach § 28a des Dritten Buches versichert waren, § 28a des Dritten Buches ab Beginn der Beschäftigung bis zum 31. Dezember 2027 entsprechend.
 
 ### § 128 — Außerordentliche Hemmung der Verjährung
 
@@ -2806,8 +3137,46 @@ Einnahmen aus Tätigkeiten als Ärztin oder Arzt in einem Testzentrum im Sinne d
 
 Die Deutsche Gesetzliche Unfallversicherung e. V. hat dem Bundesministerium für Arbeit und Soziales bis zum 31. Dezember 2023 einen Bericht zur möglichen Konzeption eines Verzeichnisses zur bundeseinheitlichen Erfassung von Betriebsstätten für Zwecke der Prävention und der Kontrolle durch den Arbeitsschutz vorzulegen. Die Arbeitsschutzbehörden der Länder, die Bundesagentur für Arbeit und die Bundesvereinigung der Deutschen Arbeitgeberverbände sind an der Erarbeitung des Berichtes in geeigneter Weise zu beteiligen.
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel VIII Sachgebiet F Abschnitt III
+### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel VIII Sachgebiet F Abschnitt III (BGBl. II 1990, 889, 1046) - Maßgaben für das beigetretene Gebiet (Art. 3 EinigVtr) -
 
-1. Sozialgesetzbuch - Gemeinsame Vorschriften für die Sozialversicherung - vom 23. Dezember 1976 (BGBl. I S. 3845), zuletzt geändert durch Gesetz vom 23. März 1990 (BGBl. I S. 582), mit folgenden Maßgaben:a)Artikel I §§ 4 und 5 gilt auch entsprechend im Verhältnis der in Artikel 1 Abs. 1 des Vertrages genannten Länder sowie des Teils des Landes Berlin, in dem das Grundgesetz bisher nicht galt, zu den übrigen Ländern, solange unterschiedliche Bezugsgrößen in der Sozialversicherung bestehen.b)Artikel I § 17 Abs. 1 Nr. 3 ist von dem Wirksamwerden des Beitritts an anzuwenden; der Bundesminister für Arbeit und Sozialordnung wird ermächtigt, im Einvernehmen mit dem Bundesminister der Finanzen durch Rechtsverordnung mit Zustimmung des Bundesrates für das Kalenderjahr 1991 den Wert der Sachbezüge in dem in Artikel 3 des Vertrages genannten Gebiet nach dem dortigen tatsächlichen Verkehrswert zu bestimmen.c)Die Bezugsgröße (Artikel I § 18) beträgt in dem in Artikel 3 des Vertrages genannten Gebiet 1.400 DM monatlich. Der Bundesminister für Arbeit und Sozialordnung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates diesen Betrag unter Berücksichtigung der Entwicklung der Arbeitsentgelte in dem in Artikel 3 des Vertrages genannten Gebiet fortzuschreiben. Bei der Bestimmung der Bezugsgröße in den übrigen Ländern werden die Versicherten in dem in Artikel 3 des Vertrages genannten Gebiet nicht berücksichtigt. Die Sätze 1 bis 3 sind mit dem Wirksamwerden des Beitritts anzuwenden.d)Artikel I §§ 18a bis 18e ist ab 1. Januar 1992 anzuwenden.e)Artikel I §§ 28a bis 28r gilt ab der Übernahme des Beitragseinzugs durch die Krankenkassen. Bis zur Übernahme des Beitragseinzugs durch die Krankenkassen bleiben die Finanzämter weiterhin für den Beitragseinzug und die Weiterleitung zuständig. Sie haben die Rechte und Pflichten der Einzugsstellen. Der Einzug umfaßt den Gesamtsozialversicherungsbeitrag zuzüglich des Beitrags zur Unfallversicherung. Die Krankenkassen haben auch die Beiträge zur Unfallversicherung, einschließlich der Beiträge der Selbständigen, monatlich bis zum Einzug des Beitrags durch die Unfallversicherungsträger einzuziehen und an die Überleitungsanstalt weiterzuleiten.Auf Anlage II Kapitel VIII Sachgebiet F Abschnitt III Nr. 2 Buchstabe e und Nr. 9 wird verwiesen.f)Artikel I § 28k Abs. 2 findet erst Anwendung, wenn er durch Rechtsverordnung in Kraft gesetzt wird. Der Bundesminister für Arbeit und Sozialordnung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates den Zeitpunkt des Inkrafttretens zu bestimmen.g)Bei neu errichteten Versicherungsträgern wird die Wahl zur Vertreterversammlung für die laufende Amtsperiode ohne Wahlhandlung durchgeführt. Werden aus einer Gruppe mehrere gültige Vorschlagslisten eingereicht und in ihnen insgesamt mehr Bewerber benannt, als Mitglieder zu wählen sind, beruft die Aufsichtsbehörde die Mitglieder der Vertreterversammlung nach Anhörung der Listenvertreter. Die Aufsichtsbehörde hat die Sitze anteilsmäßig, jedoch unter billiger Berücksichtigung der Minderheiten zu verteilen. Artikel I §§ 48a bis 48c findet keine Anwendung.h)Bei Versicherungsträgern, deren Zuständigkeit auf das in Artikel 3 des Vertrages genannte Gebiet erstreckt wird, werden die Selbstverwaltungsorgane für die laufende Amtsperiode durch die Hinzuwahl weiterer Organmitglieder entsprechend der Zunahme der Zahl der zur Gruppe der Versicherten gehörenden Personen, jedoch höchstens um die Anzahl der bereits vorhandenen Organmitglieder, ergänzt; Artikel I § 43 Abs. 1 findet keine Anwendung. Die Aufsichtsbehörde bestimmt die Anzahl der weiteren Organmitglieder nach Anhörung des Versicherungsträgers. Für die Wahl der weiteren Mitglieder der Vertreterversammlung gelten § 128 der Wahlordnung für die Sozialversicherung und Buchstabe g) entsprechend. Die weiteren Mitglieder des Vorstandes werden nach Ergänzung der Vertreterversammlung von den hinzugewählten Mitgliedern der Vertreterversammlung gewählt. Das Ergänzungsverfahren für die Vertreterversammlung ist bis zum 31. März 1991 abzuschließen.i)Bei den achten allgemeinen Sozialversicherungswahlen brauchen die Voraussetzungen des Artikel I § 48a Abs. 4 Satz 1 bei Arbeitnehmervereinigungen in dem in Artikel 3 des Vertrages genannten Gebiet erst am 31. Juli 1991 vorzuliegen; in Artikel I § 48b Abs. 1 tritt in diesen Fällen anstelle des 28. Februar der 31. August.k)Artikel I §§ 56, 87 bis 90 und § 94 tritt mit dem Wirksamwerden des Beitritts in Kraft.l)Artikel I § 107 Abs. 1 Satz 1 ist mit der Maßgabe anzuwenden, daß in der Zeit bis zum 31. Dezember 1991 die Bundesanstalt für Arbeit nur die Erfüllung der Pflichten nach § 99 prüft.m)Artikel I §§ 102 bis 105, § 108, § 110 tritt am 1. Januar 1992 in Kraft.n)Artikel II § 18b tritt am 1. Januar 1992 in Kraft.o)Soweit in den vorgenannten Buchstaben nichts anderes bestimmt ist, treten die Vorschriften des Sozialgesetzbuches - Gemeinsame Vorschriften für die Sozialversicherung - am 1. Januar 1991 in Kraft.Soweit Vorschriften des Sozialgesetzbuches - Gemeinsame Vorschriften für die Sozialversicherung - nicht vor dem 1. Januar 1991 in Kraft treten, kann bis zum 31. Dezember 1990 nach den am Tag des Wirksamwerdens des Beitritts in dem in Artikel 3 des Vertrages genannten Gebiet geltenden Regeln verfahren werden. Artikel I §§ 4 und 5 gilt auch entsprechend im Verhältnis der in Artikel 1 Abs. 1 des Vertrages genannten Länder sowie des Teils des Landes Berlin, in dem das Grundgesetz bisher nicht galt, zu den übrigen Ländern, solange unterschiedliche Bezugsgrößen in der Sozialversicherung bestehen. Artikel I § 17 Abs. 1 Nr. 3 ist von dem Wirksamwerden des Beitritts an anzuwenden; der Bundesminister für Arbeit und Sozialordnung wird ermächtigt, im Einvernehmen mit dem Bundesminister der Finanzen durch Rechtsverordnung mit Zustimmung des Bundesrates für das Kalenderjahr 1991 den Wert der Sachbezüge in dem in Artikel 3 des Vertrages genannten Gebiet nach dem dortigen tatsächlichen Verkehrswert zu bestimmen. Die Bezugsgröße (Artikel I § 18) beträgt in dem in Artikel 3 des Vertrages genannten Gebiet 1.400 DM monatlich. Der Bundesminister für Arbeit und Sozialordnung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates diesen Betrag unter Berücksichtigung der Entwicklung der Arbeitsentgelte in dem in Artikel 3 des Vertrages genannten Gebiet fortzuschreiben. Bei der Bestimmung der Bezugsgröße in den übrigen Ländern werden die Versicherten in dem in Artikel 3 des Vertrages genannten Gebiet nicht berücksichtigt. Die Sätze 1 bis 3 sind mit dem Wirksamwerden des Beitritts anzuwenden. Artikel I §§ 18a bis 18e ist ab 1. Januar 1992 anzuwenden. Artikel I §§ 28a bis 28r gilt ab der Übernahme des Beitragseinzugs durch die Krankenkassen. Bis zur Übernahme des Beitragseinzugs durch die Krankenkassen bleiben die Finanzämter weiterhin für den Beitragseinzug und die Weiterleitung zuständig. Sie haben die Rechte und Pflichten der Einzugsstellen. Der Einzug umfaßt den Gesamtsozialversicherungsbeitrag zuzüglich des Beitrags zur Unfallversicherung. Die Krankenkassen haben auch die Beiträge zur Unfallversicherung, einschließlich der Beiträge der Selbständigen, monatlich bis zum Einzug des Beitrags durch die Unfallversicherungsträger einzuziehen und an die Überleitungsanstalt weiterzuleiten. Auf Anlage II Kapitel VIII Sachgebiet F Abschnitt III Nr. 2 Buchstabe e und Nr. 9 wird verwiesen. Artikel I § 28k Abs. 2 findet erst Anwendung, wenn er durch Rechtsverordnung in Kraft gesetzt wird. Der Bundesminister für Arbeit und Sozialordnung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates den Zeitpunkt des Inkrafttretens zu bestimmen. Bei neu errichteten Versicherungsträgern wird die Wahl zur Vertreterversammlung für die laufende Amtsperiode ohne Wahlhandlung durchgeführt. Werden aus einer Gruppe mehrere gültige Vorschlagslisten eingereicht und in ihnen insgesamt mehr Bewerber benannt, als Mitglieder zu wählen sind, beruft die Aufsichtsbehörde die Mitglieder der Vertreterversammlung nach Anhörung der Listenvertreter. Die Aufsichtsbehörde hat die Sitze anteilsmäßig, jedoch unter billiger Berücksichtigung der Minderheiten zu verteilen. Artikel I §§ 48a bis 48c findet keine Anwendung. Bei Versicherungsträgern, deren Zuständigkeit auf das in Artikel 3 des Vertrages genannte Gebiet erstreckt wird, werden die Selbstverwaltungsorgane für die laufende Amtsperiode durch die Hinzuwahl weiterer Organmitglieder entsprechend der Zunahme der Zahl der zur Gruppe der Versicherten gehörenden Personen, jedoch höchstens um die Anzahl der bereits vorhandenen Organmitglieder, ergänzt; Artikel I § 43 Abs. 1 findet keine Anwendung. Die Aufsichtsbehörde bestimmt die Anzahl der weiteren Organmitglieder nach Anhörung des Versicherungsträgers. Für die Wahl der weiteren Mitglieder der Vertreterversammlung gelten § 128 der Wahlordnung für die Sozialversicherung und Buchstabe g) entsprechend. Die weiteren Mitglieder des Vorstandes werden nach Ergänzung der Vertreterversammlung von den hinzugewählten Mitgliedern der Vertreterversammlung gewählt. Das Ergänzungsverfahren für die Vertreterversammlung ist bis zum 31. März 1991 abzuschließen. Bei den achten allgemeinen Sozialversicherungswahlen brauchen die Voraussetzungen des Artikel I § 48a Abs. 4 Satz 1 bei Arbeitnehmervereinigungen in dem in Artikel 3 des Vertrages genannten Gebiet erst am 31. Juli 1991 vorzuliegen; in Artikel I § 48b Abs. 1 tritt in diesen Fällen anstelle des 28. Februar der 31. August. Artikel I §§ 56, 87 bis 90 und § 94 tritt mit dem Wirksamwerden des Beitritts in Kraft. Artikel I § 107 Abs. 1 Satz 1 ist mit der Maßgabe anzuwenden, daß in der Zeit bis zum 31. Dezember 1991 die Bundesanstalt für Arbeit nur die Erfüllung der Pflichten nach § 99 prüft. Artikel I §§ 102 bis 105, § 108, § 110 tritt am 1. Januar 1992 in Kraft. Artikel II § 18b tritt am 1. Januar 1992 in Kraft. Soweit in den vorgenannten Buchstaben nichts anderes bestimmt ist, treten die Vorschriften des Sozialgesetzbuches - Gemeinsame Vorschriften für die Sozialversicherung - am 1. Januar 1991 in Kraft. Soweit Vorschriften des Sozialgesetzbuches - Gemeinsame Vorschriften für die Sozialversicherung - nicht vor dem 1. Januar 1991 in Kraft treten, kann bis zum 31. Dezember 1990 nach den am Tag des Wirksamwerdens des Beitritts in dem in Artikel 3 des Vertrages genannten Gebiet geltenden Regeln verfahren werden.
+Abschnitt III Bundesrecht tritt in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft:
+
+1. Sozialgesetzbuch - Gemeinsame Vorschriften für die Sozialversicherung - vom 23. Dezember 1976 (BGBl. I S. 3845), zuletzt geändert durch Gesetz vom 23. März 1990 (BGBl. I S. 582),
+
+mit folgenden Maßgaben:
+
+a) Artikel I §§ 4 und 5 gilt auch entsprechend im Verhältnis der in Artikel 1 Abs. 1 des Vertrages genannten Länder sowie des Teils des Landes Berlin, in dem das Grundgesetz bisher nicht galt, zu den übrigen Ländern, solange unterschiedliche Bezugsgrößen in der Sozialversicherung bestehen.
+
+b) Artikel I § 17 Abs. 1 Nr. 3 ist von dem Wirksamwerden des Beitritts an anzuwenden; der Bundesminister für Arbeit und Sozialordnung wird ermächtigt, im Einvernehmen mit dem Bundesminister der Finanzen durch Rechtsverordnung mit Zustimmung des Bundesrates für das Kalenderjahr 1991 den Wert der Sachbezüge in dem in Artikel 3 des Vertrages genannten Gebiet nach dem dortigen tatsächlichen Verkehrswert zu bestimmen.
+
+c) Die Bezugsgröße (Artikel I § 18) beträgt in dem in Artikel 3 des Vertrages genannten Gebiet 1.400 DM monatlich. Der Bundesminister für Arbeit und Sozialordnung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates diesen Betrag unter Berücksichtigung der Entwicklung der Arbeitsentgelte in dem in Artikel 3 des Vertrages genannten Gebiet fortzuschreiben. Bei der Bestimmung der Bezugsgröße in den übrigen Ländern werden die Versicherten in dem in Artikel 3 des Vertrages genannten Gebiet nicht berücksichtigt. Die Sätze 1 bis 3 sind mit dem Wirksamwerden des Beitritts anzuwenden.
+
+d) Artikel I §§ 18a bis 18e ist ab 1. Januar 1992 anzuwenden.
+
+e) Artikel I §§ 28a bis 28r gilt ab der Übernahme des Beitragseinzugs durch die Krankenkassen. Bis zur Übernahme des Beitragseinzugs durch die Krankenkassen bleiben die Finanzämter weiterhin für den Beitragseinzug und die Weiterleitung zuständig. Sie haben die Rechte und Pflichten der Einzugsstellen. Der Einzug umfaßt den Gesamtsozialversicherungsbeitrag zuzüglich des Beitrags zur Unfallversicherung. Die Krankenkassen haben auch die Beiträge zur Unfallversicherung, einschließlich der Beiträge der Selbständigen, monatlich bis zum Einzug des Beitrags durch die Unfallversicherungsträger einzuziehen und an die Überleitungsanstalt weiterzuleiten.
+
+Auf Anlage II Kapitel VIII Sachgebiet F Abschnitt III Nr. 2 Buchstabe e und Nr. 9 wird verwiesen.
+
+f) Artikel I § 28k Abs. 2 findet erst Anwendung, wenn er durch Rechtsverordnung in Kraft gesetzt wird. Der Bundesminister für Arbeit und Sozialordnung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates den Zeitpunkt des Inkrafttretens zu bestimmen.
+
+g) Bei neu errichteten Versicherungsträgern wird die Wahl zur Vertreterversammlung für die laufende Amtsperiode ohne Wahlhandlung durchgeführt. Werden aus einer Gruppe mehrere gültige Vorschlagslisten eingereicht und in ihnen insgesamt mehr Bewerber benannt, als Mitglieder zu wählen sind, beruft die Aufsichtsbehörde die Mitglieder der Vertreterversammlung nach Anhörung der Listenvertreter. Die Aufsichtsbehörde hat die Sitze anteilsmäßig, jedoch unter billiger Berücksichtigung der Minderheiten zu verteilen. Artikel I §§ 48a bis 48c findet keine Anwendung.
+
+h) Bei Versicherungsträgern, deren Zuständigkeit auf das in Artikel 3 des Vertrages genannte Gebiet erstreckt wird, werden die Selbstverwaltungsorgane für die laufende Amtsperiode durch die Hinzuwahl weiterer Organmitglieder entsprechend der Zunahme der Zahl der zur Gruppe der Versicherten gehörenden Personen, jedoch höchstens um die Anzahl der bereits vorhandenen Organmitglieder, ergänzt; Artikel I § 43 Abs. 1 findet keine Anwendung. Die Aufsichtsbehörde bestimmt die Anzahl der weiteren Organmitglieder nach Anhörung des Versicherungsträgers. Für die Wahl der weiteren Mitglieder der Vertreterversammlung gelten § 128 der Wahlordnung für die Sozialversicherung und Buchstabe g) entsprechend. Die weiteren Mitglieder des Vorstandes werden nach Ergänzung der Vertreterversammlung von den hinzugewählten Mitgliedern der Vertreterversammlung gewählt. Das Ergänzungsverfahren für die Vertreterversammlung ist bis zum 31. März 1991 abzuschließen.
+
+i) Bei den achten allgemeinen Sozialversicherungswahlen brauchen die Voraussetzungen des Artikel I § 48a Abs. 4 Satz 1 bei Arbeitnehmervereinigungen in dem in Artikel 3 des Vertrages genannten Gebiet erst am 31. Juli 1991 vorzuliegen; in Artikel I § 48b Abs. 1 tritt in diesen Fällen anstelle des 28. Februar der 31. August.
+
+k) Artikel I §§ 56, 87 bis 90 und § 94 tritt mit dem Wirksamwerden des Beitritts in Kraft.
+
+l) Artikel I § 107 Abs. 1 Satz 1 ist mit der Maßgabe anzuwenden, daß in der Zeit bis zum 31. Dezember 1991 die Bundesanstalt für Arbeit nur die Erfüllung der Pflichten nach § 99 prüft.
+
+m) Artikel I §§ 102 bis 105, § 108, § 110 tritt am 1. Januar 1992 in Kraft.
+
+n) Artikel II § 18b tritt am 1. Januar 1992 in Kraft.
+
+o) Soweit in den vorgenannten Buchstaben nichts anderes bestimmt ist, treten die Vorschriften des Sozialgesetzbuches - Gemeinsame Vorschriften für die Sozialversicherung - am 1. Januar 1991 in Kraft.
+
+Soweit Vorschriften des Sozialgesetzbuches - Gemeinsame Vorschriften für die Sozialversicherung - nicht vor dem 1. Januar 1991 in Kraft treten, kann bis zum 31. Dezember 1990 nach den am Tag des Wirksamwerdens des Beitritts in dem in Artikel 3 des Vertrages genannten Gebiet geltenden Regeln verfahren werden.
+
+...
 
 > Anhang EV Abschn. III Nr. 1 Buchst. b, c und d bis o Kursivdruck: Maßgaben nicht mehr anzuwenden gem. Art. 1 Nr. 6 Buchst. c DBuchst. aa G v. 21.1.2013 I 91 mWv 29.1.2013

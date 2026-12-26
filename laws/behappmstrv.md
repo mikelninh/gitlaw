@@ -74,6 +74,8 @@ Im Behälter- und Apparatebauer-Handwerk sind zum Zwecke der Meisterprüfung fol
 
 3. eine Kupferschmiedearbeit unter Berücksichtigung kreativer Gestaltungsaspekte entwerfen, planen und anfertigen.
 
+Die durchgeführten Arbeiten sind zu kontrollieren und zu dokumentieren.
+
 (4) Die Planungsunterlagen, bestehend aus Entwurf, Berechnung und Kalkulation, werden mit 35 Prozent, die durchgeführten Arbeiten mit 50 Prozent und die Kontroll- und Dokumentationsunterlagen, bestehend aus Messprotokollen und Prüfberichten, mit 15 Prozent gewichtet.
 
 ### § 5 — Fachgespräch
@@ -110,13 +112,89 @@ Im Behälter- und Apparatebauer-Handwerk sind zum Zwecke der Meisterprüfung fol
 
 (2) In jedem der nachfolgend aufgeführten Handlungsfelder ist mindestens eine komplexe fallbezogene Aufgabe zu bearbeiten. Die fallbezogenen Aufgaben sind handwerksspezifisch, wobei die in den Handlungsfeldern nach den Nummern 1 bis 4 aufgeführten Qualifikationen auch handlungsfeldübergreifend verknüpft werden können:
 
-1. Konstruktion, Fertigung, Gestaltung Der Prüfling hat nachzuweisen, dass er in der Lage ist, konstruktions- und fertigungstechnische Aufgaben unter Berücksichtigung gestalterischer, wirtschaftlicher und ökologischer Aspekte in einem Behälter- und Apparatebauer-Betrieb zu bearbeiten. Dabei soll er berufsbezogene Sachverhalte analysieren und bewerten. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis j aufgeführten Qualifikationen verknüpft werden: a)Behälter und Apparate sowie Kupferschmiedearbeiten, auch unter gestalterischen Aspekten, entwerfen,b)Konstruktionsunterlagen, insbesondere Funktionspläne, Stücklisten und Schweißpläne, unter Berücksichtigung eines Auftrags und einer Angebotskalkulation erstellen, analysieren, bewerten und korrigieren,c)Aufbau, Wirkungsweisen und Funktionen von Behältern und Apparaten beschreiben und bewerten,d)Konstruktionen und Abwicklungen für Behälter und Apparate beschreiben, auswählen, entwerfen und berechnen,e)Werkstoffe bestimmen und die Auswahl begründen; Materialbedarf berechnen sowie Materialzuschnitte zeichnerisch darstellen und rechnerisch ermitteln,f)Materialbe- und -verarbeitung im Fertigungsprozess unter Berücksichtigung des Werkstoffs und des Verwendungszwecks auswählen und die Auswahl begründen,g)Füge- und Umformtechniken, insbesondere von Metallen, Metall-Verbundstoffen und Kunststoffen, beschreiben und bewerten,h)Arten und Aufbringen von metallischen und nichtmetallischen Schutzüberzügen beschreiben, den jeweiligen Verwendungszwecken zuordnen und Zuordnung begründen,i)Verfahren der Oberflächen- und Wärmebehandlung sowie des Korrosionsschutzes beschreiben, den jeweiligen Verwendungszwecken zuordnen und Zuordnung begründen,j)Verfahren zur Bauteilprüfung beschreiben, auswählen und die Auswahl begründen; Behälter und Apparate sowie Kupferschmiedearbeiten, auch unter gestalterischen Aspekten, entwerfen, Konstruktionsunterlagen, insbesondere Funktionspläne, Stücklisten und Schweißpläne, unter Berücksichtigung eines Auftrags und einer Angebotskalkulation erstellen, analysieren, bewerten und korrigieren, Aufbau, Wirkungsweisen und Funktionen von Behältern und Apparaten beschreiben und bewerten, Konstruktionen und Abwicklungen für Behälter und Apparate beschreiben, auswählen, entwerfen und berechnen, Werkstoffe bestimmen und die Auswahl begründen; Materialbedarf berechnen sowie Materialzuschnitte zeichnerisch darstellen und rechnerisch ermitteln, Materialbe- und -verarbeitung im Fertigungsprozess unter Berücksichtigung des Werkstoffs und des Verwendungszwecks auswählen und die Auswahl begründen, Füge- und Umformtechniken, insbesondere von Metallen, Metall-Verbundstoffen und Kunststoffen, beschreiben und bewerten, Arten und Aufbringen von metallischen und nichtmetallischen Schutzüberzügen beschreiben, den jeweiligen Verwendungszwecken zuordnen und Zuordnung begründen, Verfahren der Oberflächen- und Wärmebehandlung sowie des Korrosionsschutzes beschreiben, den jeweiligen Verwendungszwecken zuordnen und Zuordnung begründen, Verfahren zur Bauteilprüfung beschreiben, auswählen und die Auswahl begründen;
+1. Konstruktion, Fertigung, Gestaltung
 
-2. Montage und Instandhaltung Der Prüfling hat nachzuweisen, dass er in der Lage ist, montage- und instandhaltungstechnische Aufgaben unter Berücksichtigung wirtschaftlicher und ökologischer Aspekte in einem Behälter- und Apparatebauer-Betrieb zu bearbeiten. Dabei soll er berufsbezogene Sachverhalte analysieren und bewerten. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis f aufgeführten Qualifikationen verknüpft werden: a)Montageverfahren unter Berücksichtigung eines Auftrags, einer Angebotskalkulation sowie von Funktionsplänen und Zeichnungen darstellen, auswählen und die Auswahl begründen,b)Fehler- und Störungssuche durchführen, Maßnahmen, Methoden und Alternativen für die Instandhaltung auswählen, Lösungen erarbeiten, korrigieren und begründen,c)Material bestimmen und Materialbedarf für Instandhaltung berechnen sowie Materialzuschnitte rechnerisch ermitteln,d)Maßnahmen zur Instandsetzung an Behältern und Apparaten unter Berücksichtigung von Besonderheiten bei bestehenden Anlagen, insbesondere von Werkstoffen und Materialien, beschreiben und bewerten,e)Maßnahmen zur Instandsetzung an Kupferschmiedearbeiten, insbesondere unter Beachtung des Denkmalschutzes, auswählen und die Auswahl begründen,f)Prüf- und Messverfahren sowie Prüf- und Messtechniken für Funktionsprüfungen, einschließlich Fehlersuchverfahren, auswählen und beurteilen; Prüf- und Messergebnisse bewerten und dokumentieren; Montageverfahren unter Berücksichtigung eines Auftrags, einer Angebotskalkulation sowie von Funktionsplänen und Zeichnungen darstellen, auswählen und die Auswahl begründen, Fehler- und Störungssuche durchführen, Maßnahmen, Methoden und Alternativen für die Instandhaltung auswählen, Lösungen erarbeiten, korrigieren und begründen, Material bestimmen und Materialbedarf für Instandhaltung berechnen sowie Materialzuschnitte rechnerisch ermitteln, Maßnahmen zur Instandsetzung an Behältern und Apparaten unter Berücksichtigung von Besonderheiten bei bestehenden Anlagen, insbesondere von Werkstoffen und Materialien, beschreiben und bewerten, Maßnahmen zur Instandsetzung an Kupferschmiedearbeiten, insbesondere unter Beachtung des Denkmalschutzes, auswählen und die Auswahl begründen, Prüf- und Messverfahren sowie Prüf- und Messtechniken für Funktionsprüfungen, einschließlich Fehlersuchverfahren, auswählen und beurteilen; Prüf- und Messergebnisse bewerten und dokumentieren;
+Der Prüfling hat nachzuweisen, dass er in der Lage ist, konstruktions- und fertigungstechnische Aufgaben unter Berücksichtigung gestalterischer, wirtschaftlicher und ökologischer Aspekte in einem Behälter- und Apparatebauer-Betrieb zu bearbeiten. Dabei soll er berufsbezogene Sachverhalte analysieren und bewerten. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis j aufgeführten Qualifikationen verknüpft werden:
 
-3. Auftragsabwicklung Der Prüfling hat nachzuweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse in einem Behälter- und Apparatebauer-Betrieb, auch unter Anwendung branchenüblicher Software, erfolgs-, kunden- und qualitätsorientiert zu planen, deren Durchführung zu kontrollieren und sie abzuschließen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis i aufgeführten Qualifikationen verknüpft werden: a)Möglichkeiten der Auftragsbeschaffung darstellen,b)Angebotsunterlagen erstellen und Angebote auswerten, auch unter Berücksichtigung von energie- und ressourceneffizienten Aspekten; Angebotskalkulationen für unterschiedliche Auftragstypen durchführen,c)Unteraufträge vergeben und kontrollieren,d)Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Fertigungs-, Montage- und Instandhaltungstechnik, des Einsatzes von Personal, Material und Geräten bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen,e)berufsbezogene rechtliche Vorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden, insbesondere die Haftung bei der Herstellung, der Montage und bei Dienstleistungen beurteilen,f)technische Arbeitspläne, Skizzen und Zeichnungen zur Arbeitsprozessplanung- und -überwachung, auch unter Anwendung branchenüblicher Software, erstellen, bewerten und korrigieren,g)den auftragsbezogenen Einsatz von Personal, Material, Werkstoffen, Maschinen und Geräten bestimmen und begründen,h)qualitätssichernde Aspekte bei der Auftragsannahme und der Durchführung von Aufträgen beschreiben,i)eine Nachkalkulation durchführen; Möglichkeiten der Auftragsbeschaffung darstellen, Angebotsunterlagen erstellen und Angebote auswerten, auch unter Berücksichtigung von energie- und ressourceneffizienten Aspekten; Angebotskalkulationen für unterschiedliche Auftragstypen durchführen, Unteraufträge vergeben und kontrollieren, Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Fertigungs-, Montage- und Instandhaltungstechnik, des Einsatzes von Personal, Material und Geräten bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen, berufsbezogene rechtliche Vorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden, insbesondere die Haftung bei der Herstellung, der Montage und bei Dienstleistungen beurteilen, technische Arbeitspläne, Skizzen und Zeichnungen zur Arbeitsprozessplanung- und -überwachung, auch unter Anwendung branchenüblicher Software, erstellen, bewerten und korrigieren, den auftragsbezogenen Einsatz von Personal, Material, Werkstoffen, Maschinen und Geräten bestimmen und begründen, qualitätssichernde Aspekte bei der Auftragsannahme und der Durchführung von Aufträgen beschreiben, eine Nachkalkulation durchführen;
+a) Behälter und Apparate sowie Kupferschmiedearbeiten, auch unter gestalterischen Aspekten, entwerfen,
 
-4. Betriebsführung und Betriebsorganisation Der Prüfling hat nachzuweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation in einem Behälter- und Apparatebauer-Betrieb unter Berücksichtigung der rechtlichen Vorschriften, auch unter Anwendung von Informations- und Kommunikationssystemen, wahrzunehmen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis i aufgeführten Qualifikationen verknüpft werden: a)betriebliche Kosten ermitteln; dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln,c)Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten,d)Bedeutung des betrieblichen Qualitätsmanagements für den Unternehmenserfolg darstellen, Maßnahmen des Qualitätsmanagements festlegen; Dokumentationen bewerten,e)Aufgaben der Personalverwaltung wahrnehmen; Notwendigkeit der Personalentwicklung, insbesondere in Abhängigkeit von Auftragslage und Auftragsabwicklung, begründen,f)betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,g)gewerkspezifische Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen,h)den Nutzen des Einsatzes von Informations- und Kommunikationssystemen, insbesondere für Kundenbindung und -pflege sowie Warenwirtschaft, begründen,i)den Nutzen zwischenbetrieblicher Kooperationen auftragsbezogen prüfen, Konsequenzen, insbesondere für die betriebsinterne Organisation sowie das betriebliche Personalwesen, aufzeigen und bewerten. betriebliche Kosten ermitteln; dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln, Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten, Bedeutung des betrieblichen Qualitätsmanagements für den Unternehmenserfolg darstellen, Maßnahmen des Qualitätsmanagements festlegen; Dokumentationen bewerten, Aufgaben der Personalverwaltung wahrnehmen; Notwendigkeit der Personalentwicklung, insbesondere in Abhängigkeit von Auftragslage und Auftragsabwicklung, begründen, betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen, gewerkspezifische Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen, den Nutzen des Einsatzes von Informations- und Kommunikationssystemen, insbesondere für Kundenbindung und -pflege sowie Warenwirtschaft, begründen, den Nutzen zwischenbetrieblicher Kooperationen auftragsbezogen prüfen, Konsequenzen, insbesondere für die betriebsinterne Organisation sowie das betriebliche Personalwesen, aufzeigen und bewerten.
+b) Konstruktionsunterlagen, insbesondere Funktionspläne, Stücklisten und Schweißpläne, unter Berücksichtigung eines Auftrags und einer Angebotskalkulation erstellen, analysieren, bewerten und korrigieren,
+
+c) Aufbau, Wirkungsweisen und Funktionen von Behältern und Apparaten beschreiben und bewerten,
+
+d) Konstruktionen und Abwicklungen für Behälter und Apparate beschreiben, auswählen, entwerfen und berechnen,
+
+e) Werkstoffe bestimmen und die Auswahl begründen; Materialbedarf berechnen sowie Materialzuschnitte zeichnerisch darstellen und rechnerisch ermitteln,
+
+f) Materialbe- und -verarbeitung im Fertigungsprozess unter Berücksichtigung des Werkstoffs und des Verwendungszwecks auswählen und die Auswahl begründen,
+
+g) Füge- und Umformtechniken, insbesondere von Metallen, Metall-Verbundstoffen und Kunststoffen, beschreiben und bewerten,
+
+h) Arten und Aufbringen von metallischen und nichtmetallischen Schutzüberzügen beschreiben, den jeweiligen Verwendungszwecken zuordnen und Zuordnung begründen,
+
+i) Verfahren der Oberflächen- und Wärmebehandlung sowie des Korrosionsschutzes beschreiben, den jeweiligen Verwendungszwecken zuordnen und Zuordnung begründen,
+
+j) Verfahren zur Bauteilprüfung beschreiben, auswählen und die Auswahl begründen;
+
+2. Montage und Instandhaltung
+
+Der Prüfling hat nachzuweisen, dass er in der Lage ist, montage- und instandhaltungstechnische Aufgaben unter Berücksichtigung wirtschaftlicher und ökologischer Aspekte in einem Behälter- und Apparatebauer-Betrieb zu bearbeiten. Dabei soll er berufsbezogene Sachverhalte analysieren und bewerten. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis f aufgeführten Qualifikationen verknüpft werden:
+
+a) Montageverfahren unter Berücksichtigung eines Auftrags, einer Angebotskalkulation sowie von Funktionsplänen und Zeichnungen darstellen, auswählen und die Auswahl begründen,
+
+b) Fehler- und Störungssuche durchführen, Maßnahmen, Methoden und Alternativen für die Instandhaltung auswählen, Lösungen erarbeiten, korrigieren und begründen,
+
+c) Material bestimmen und Materialbedarf für Instandhaltung berechnen sowie Materialzuschnitte rechnerisch ermitteln,
+
+d) Maßnahmen zur Instandsetzung an Behältern und Apparaten unter Berücksichtigung von Besonderheiten bei bestehenden Anlagen, insbesondere von Werkstoffen und Materialien, beschreiben und bewerten,
+
+e) Maßnahmen zur Instandsetzung an Kupferschmiedearbeiten, insbesondere unter Beachtung des Denkmalschutzes, auswählen und die Auswahl begründen,
+
+f) Prüf- und Messverfahren sowie Prüf- und Messtechniken für Funktionsprüfungen, einschließlich Fehlersuchverfahren, auswählen und beurteilen; Prüf- und Messergebnisse bewerten und dokumentieren;
+
+3. Auftragsabwicklung
+
+Der Prüfling hat nachzuweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse in einem Behälter- und Apparatebauer-Betrieb, auch unter Anwendung branchenüblicher Software, erfolgs-, kunden- und qualitätsorientiert zu planen, deren Durchführung zu kontrollieren und sie abzuschließen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis i aufgeführten Qualifikationen verknüpft werden:
+
+a) Möglichkeiten der Auftragsbeschaffung darstellen,
+
+b) Angebotsunterlagen erstellen und Angebote auswerten, auch unter Berücksichtigung von energie- und ressourceneffizienten Aspekten; Angebotskalkulationen für unterschiedliche Auftragstypen durchführen,
+
+c) Unteraufträge vergeben und kontrollieren,
+
+d) Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Fertigungs-, Montage- und Instandhaltungstechnik, des Einsatzes von Personal, Material und Geräten bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen,
+
+e) berufsbezogene rechtliche Vorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden, insbesondere die Haftung bei der Herstellung, der Montage und bei Dienstleistungen beurteilen,
+
+f) technische Arbeitspläne, Skizzen und Zeichnungen zur Arbeitsprozessplanung- und -überwachung, auch unter Anwendung branchenüblicher Software, erstellen, bewerten und korrigieren,
+
+g) den auftragsbezogenen Einsatz von Personal, Material, Werkstoffen, Maschinen und Geräten bestimmen und begründen,
+
+h) qualitätssichernde Aspekte bei der Auftragsannahme und der Durchführung von Aufträgen beschreiben,
+
+i) eine Nachkalkulation durchführen;
+
+4. Betriebsführung und Betriebsorganisation
+
+Der Prüfling hat nachzuweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation in einem Behälter- und Apparatebauer-Betrieb unter Berücksichtigung der rechtlichen Vorschriften, auch unter Anwendung von Informations- und Kommunikationssystemen, wahrzunehmen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis i aufgeführten Qualifikationen verknüpft werden:
+
+a) betriebliche Kosten ermitteln; dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
+
+b) betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln,
+
+c) Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten,
+
+d) Bedeutung des betrieblichen Qualitätsmanagements für den Unternehmenserfolg darstellen, Maßnahmen des Qualitätsmanagements festlegen; Dokumentationen bewerten,
+
+e) Aufgaben der Personalverwaltung wahrnehmen; Notwendigkeit der Personalentwicklung, insbesondere in Abhängigkeit von Auftragslage und Auftragsabwicklung, begründen,
+
+f) betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,
+
+g) gewerkspezifische Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen,
+
+h) den Nutzen des Einsatzes von Informations- und Kommunikationssystemen, insbesondere für Kundenbindung und -pflege sowie Warenwirtschaft, begründen,
+
+i) den Nutzen zwischenbetrieblicher Kooperationen auftragsbezogen prüfen, Konsequenzen, insbesondere für die betriebsinterne Organisation sowie das betriebliche Personalwesen, aufzeigen und bewerten.
 
 > § 8 Abs. 2 Nr. 3 Buchst. f Kursivdruck: Müsste richtig lauten "Arbeitsprozessplanung"
 

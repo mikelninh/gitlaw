@@ -13,9 +13,9 @@ Auf Grund des § 39 Absatz 1 Satz 1 Nummer 7 in Verbindung mit Satz 2 und 4 des 
 
 Die Regelungen dieser Verordnung gelten für
 
-1.
+1. Versicherungsunternehmen im Sinne des § 7 Nummer 33 des Versicherungsaufsichtsgesetzes, die unter Bundesaufsicht stehen und die der Bundesanstalt für Finanzdienstleistungsaufsicht (Bundesanstalt) nach Artikel 304 Absatz 1 der Delegierten Verordnung (EU) 2015/35 der Kommission vom 10. Oktober 2014 zur Ergänzung der Richtlinie 2009/138/EG des Europäischen Parlaments und des Rates betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) (ABl. L 12 vom 17.1.2015, S. 1) zur regelmäßigen Berichterstattung verpflichtet sind,
 
-2.
+2. beteiligte Versicherungsunternehmen, Versicherungs-Holdinggesellschaften und gemischte Finanzholdinggesellschaften, die der Bundesanstalt als zuständiger Gruppenaufsichtsbehörde nach Artikel 372 der Delegierten Verordnung (EU) 2015/35 zur regelmäßigen Berichterstattung auf Gruppenebene verpflichtet sind.
 
 ### § 2 — Art und Weise der Datenübermittlung
 
@@ -23,7 +23,7 @@ Die Regelungen dieser Verordnung gelten für
 
 (2) Die in § 1 Nummer 2 genannten Unternehmen müssen die Daten nach den Artikeln 372 und 375 der Delegierten Verordnung (EU) Nr. 2015/35 in elektronischer Form an die Bundesanstalt übermitteln. Bei der Übermittlung sind die in Artikel 373 der Delegierten Verordnung (EU) Nr. 2015/35 festgelegten Fristen einzuhalten.
 
-(3) Bei der Übermittlung sind die technischen Durchführungsstandards zu verwenden, die von der Kommission erlassen worden sind nach Artikel 35 Absatz 10 der Richtlinie 2009/138/EG des Europäischen Parlaments und des Rates vom 25. November 2009 betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) (ABl. L 335 vom 17.12.2009, S. 1), die zuletzt durch die Richtlinie 2014/51/EU (ABl. L 153 vom 22.5.2014, S. 1) geändert worden ist.
+(3) Bei der Übermittlung sind die technischen Durchführungsstandards zu verwenden, die von der Kommission erlassen worden sind nach Artikel 35 Absatz 10 der Richtlinie 2009/138/EG des Europäischen Parlaments und des Rates vom 25. November 2009 betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) (ABl. L 335 vom 17.12.2009, S. 1), die zuletzt durch die Richtlinie 2014/51/EU (ABl. L 153 vom 22.5.2014, S. 1) geändert worden ist.
 
 (4) Die Datenübermittlung erfolgt an die Melde- und Veröffentlichungsplattform (MVP-Portal) der Bundesanstalt. Unternehmen haben über das Internet Zugang zum MVP-Portal, nachdem sie sich bei der Bundesanstalt hierfür registriert haben.
 
@@ -41,17 +41,21 @@ Die Regelungen dieser Verordnung gelten für
 
 (2) Quantitative Vorlagen müssen im vollen Umfang die zwingenden Regeln innerhalb der Ausfüllungsregelungen einhalten, die sich aus den technischen Durchführungsstandards der Europäischen Kommission ergeben. Außerdem müssen die Unternehmen die von der Europäischen Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung auf ihrer Internetseite veröffentlichten Anforderungen an die Formate einschließlich anzuwendender Prüfregeln sowie die Einreichungsregeln einhalten.
 
-(3) Ein Datensatz gilt als vollständig im Sinne des Absatzes 1, wenn lediglich Angaben fehlen, zu deren Vorlage das Unternehmen nicht verpflichtet ist, weil Ein Datensatz gilt auch als vollständig, wenn ausschließlich Angaben fehlen, die im Rahmen der Berichtspflichten nach der Verordnung (EU) Nr. 1374/2014 der Europäischen Zentralbank vom 28. November 2014 über die statistischen Berichtspflichten der Versicherungsgesellschaften (EZB/2014/50) (ABl. L 366 vom 20.12.2014, S. 36) an die Deutsche Bundesbank zu melden sind.
+(3) Ein Datensatz gilt als vollständig im Sinne des Absatzes 1, wenn lediglich Angaben fehlen, zu deren Vorlage das Unternehmen nicht verpflichtet ist, weil
 
-1.
+1. es von der Bundesanstalt nach § 45 Absatz 1 oder 2 des Versicherungsaufsichtsgesetzes von der Vorlage befreit ist oder
 
-2.
+2. es den zu meldenden Tatbestand nicht erfüllt, insbesondere Materialitätsschwellen nicht überschreitet, die betreffenden Geschäfte oder Aktivitäten nicht betreibt oder von im Gesetz enthaltenen Wahlrechten keinen Gebrauch macht.
 
-(4) Den Anforderungen des § 43 Absatz 2 des Versicherungsaufsichtsgesetzes müssen genügen Berichte, für die gleiche Vorlagefristen gelten, können einzeln oder zusammen übermittelt werden.
+Ein Datensatz gilt auch als vollständig, wenn ausschließlich Angaben fehlen, die im Rahmen der Berichtspflichten nach der Verordnung (EU) Nr. 1374/2014 der Europäischen Zentralbank vom 28. November 2014 über die statistischen Berichtspflichten der Versicherungsgesellschaften (EZB/2014/50) (ABl. L 366 vom 20.12.2014, S. 36) an die Deutsche Bundesbank zu melden sind.
 
-1.
+(4) Den Anforderungen des § 43 Absatz 2 des Versicherungsaufsichtsgesetzes müssen genügen
 
-2.
+1. die Berichte, die genannt sind in Artikel 304 Absatz 1 Buchstabe a bis c und Artikel 372 Absatz 1 in Verbindung mit Artikel 304 Absatz 1 Buchstabe a bis c der Delegierten Verordnung (EU) 2015/35, und
+
+2. die qualitative Information nach Artikel 314 der Delegierten Verordnung (EU) 2015/35.
+
+Berichte, für die gleiche Vorlagefristen gelten, können einzeln oder zusammen übermittelt werden.
 
 ### § 5 — Unternehmenskennung
 
@@ -63,13 +67,15 @@ Die Regelungen dieser Verordnung gelten für
 
 ### § 6 — Zurückweisung von Daten
 
-Die Bundesanstalt weist Datensätze zurück, die Zurückgewiesene Datensätze gelten als nicht eingegangen. Die Zurückweisungsnachricht im Fall des Satzes 1 Nummer 1 und die Nachricht über das negative Validierungsergebnis im Fall des Satzes 1 Nummer 2 und 3 sind beim MVP-Portal abrufbar.
+Die Bundesanstalt weist Datensätze zurück, die
 
-1.
+1. nicht die nach § 3 vorgeschriebenen Formate einhalten oder
 
-2.
+2. nicht die erforderliche Datenqualität nach § 4 Absatz 1 und 2 aufweisen oder
 
-3.
+3. keine korrekte Unternehmenskennung nach § 5 angeben.
+
+Zurückgewiesene Datensätze gelten als nicht eingegangen. Die Zurückweisungsnachricht im Fall des Satzes 1 Nummer 1 und die Nachricht über das negative Validierungsergebnis im Fall des Satzes 1 Nummer 2 und 3 sind beim MVP-Portal abrufbar.
 
 ### § 7 — Berichtspflichten nach der Verordnung (EU) 1374/2014
 

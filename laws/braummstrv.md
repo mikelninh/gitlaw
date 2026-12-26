@@ -1,7 +1,4 @@
-# Verordnung über das Berufsbild und über die
-Prüfungsanforderungen im praktischen und im
-fachtheoretischen Teil der Meisterprüfung für
-das Brauer- und Mälzer-Handwerk
+# Verordnung über das Berufsbild und über die Prüfungsanforderungen im praktischen und im fachtheoretischen Teil der Meisterprüfung für das Brauer- und Mälzer-Handwerk
 
 **Abkürzung:** BrauMMstrV
 **Ausfertigungsdatum:** 1996-08-15
@@ -87,8 +84,7 @@ Auf Grund des § 45 der Handwerksordnung in der Fassung der Bekanntmachung vom 2
 
 31. Instandhalten der Brauerei- und Mälzereieinrichtungen sowie von Schankanlagen.
 
-## 2. Abschnitt: Prüfungsanforderungen in den Teilen I
-und II der Meisterprüfung
+## 2. Abschnitt: Prüfungsanforderungen in den Teilen I und II der Meisterprüfung
 
 ### § 2 — Gliederung, Dauer und Bestehen der praktischen Prüfung (Teil I)
 
@@ -128,13 +124,47 @@ Als Meisterprüfungsarbeit sind zwei der nachstehend genannten Arbeiten anzufert
 
 (1) In Teil II sind Kenntnisse in den folgenden vier Prüfungsfächern nachzuweisen:
 
-1. Fachtechnologie:a)Herstellung von Malz, insbesondere Aufbereitung und Lagerung der Rohstoffe, Weichen, Keimen und Darren, b)Herstellung und Abfüllung von Bier, insbesondere Würzebereitung, Gärung, Lagerung und Filtration, c)Herstellung und Abfüllung alkoholfreier Getränke, d)berufsbezogene Hygienevorschriften und Reinigungstechniken, e)Mälzereianlagen, insbesondere Aufbereitung der Rohstoffe, Weich-, Keim- und Darranlagen, f)Brauereianlagen, insbesondere Schroterei, Würzeherstellung, Gärung, Lagerung, Filtration und Abfüllung, g)berufsbezogene Energieversorgungs- und Umweltschutzanlagen, h)Etikettierung, Ausstattung, Verpackung, Logistik und Vermarktung, i)berufsbezogene Prozeßautomation, k)berufsbezogene Vorschriften des Umweltschutzes und der rationellen Energieverwendung, l)berufsbezogene Vorschriften, insbesondere des Lebensmittelrechts und der Vorschriften über den Betrieb von Schankanlagen, m)berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes, n)berufsbezogene Ernährungslehre; Herstellung von Malz, insbesondere Aufbereitung und Lagerung der Rohstoffe, Weichen, Keimen und Darren, Herstellung und Abfüllung von Bier, insbesondere Würzebereitung, Gärung, Lagerung und Filtration, Herstellung und Abfüllung alkoholfreier Getränke, berufsbezogene Hygienevorschriften und Reinigungstechniken, Mälzereianlagen, insbesondere Aufbereitung der Rohstoffe, Weich-, Keim- und Darranlagen, Brauereianlagen, insbesondere Schroterei, Würzeherstellung, Gärung, Lagerung, Filtration und Abfüllung, berufsbezogene Energieversorgungs- und Umweltschutzanlagen, Etikettierung, Ausstattung, Verpackung, Logistik und Vermarktung, berufsbezogene Prozeßautomation, berufsbezogene Vorschriften des Umweltschutzes und der rationellen Energieverwendung, berufsbezogene Vorschriften, insbesondere des Lebensmittelrechts und der Vorschriften über den Betrieb von Schankanlagen, berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes, berufsbezogene Ernährungslehre;
+1. Fachtechnologie:
+
+a) Herstellung von Malz, insbesondere Aufbereitung und Lagerung der Rohstoffe, Weichen, Keimen und Darren,
+
+b) Herstellung und Abfüllung von Bier, insbesondere Würzebereitung, Gärung, Lagerung und Filtration,
+
+c) Herstellung und Abfüllung alkoholfreier Getränke,
+
+d) berufsbezogene Hygienevorschriften und Reinigungstechniken,
+
+e) Mälzereianlagen, insbesondere Aufbereitung der Rohstoffe, Weich-, Keim- und Darranlagen,
+
+f) Brauereianlagen, insbesondere Schroterei, Würzeherstellung, Gärung, Lagerung, Filtration und Abfüllung,
+
+g) berufsbezogene Energieversorgungs- und Umweltschutzanlagen,
+
+h) Etikettierung, Ausstattung, Verpackung, Logistik und Vermarktung,
+
+i) berufsbezogene Prozeßautomation,
+
+k) berufsbezogene Vorschriften des Umweltschutzes und der rationellen Energieverwendung,
+
+l) berufsbezogene Vorschriften, insbesondere des Lebensmittelrechts und der Vorschriften über den Betrieb von Schankanlagen,
+
+m) berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes,
+
+n) berufsbezogene Ernährungslehre;
 
 2. Biologische und chemisch-technische Betriebs- und Qualitätskontrolle;
 
-3. Technische Mathematik und Kalkulation:a)Flächen-, Körper-, Material- und Gewichtsberechnungen, b)Ausbeute-, Schwand- und Verschnittberechnungen, c)Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren; Flächen-, Körper-, Material- und Gewichtsberechnungen, Ausbeute-, Schwand- und Verschnittberechnungen, Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren;
+3. Technische Mathematik und Kalkulation:
 
-4. Roh-, Hilfs-, und Betriebsstoffkunde: Arten, Eigenschaften, Bezeichnungen, Verwendung Verarbeitung, Lagerung und Entsorgung der berufsbezogenen Roh-, Hilfs- und Betriebsstoffe.
+a) Flächen-, Körper-, Material- und Gewichtsberechnungen,
+
+b) Ausbeute-, Schwand- und Verschnittberechnungen,
+
+c) Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren;
+
+4. Roh-, Hilfs-, und Betriebsstoffkunde:
+
+Arten, Eigenschaften, Bezeichnungen, Verwendung Verarbeitung, Lagerung und Entsorgung der berufsbezogenen Roh-, Hilfs- und Betriebsstoffe.
 
 (2) Die Prüfung ist schriftlich und mündlich durchzuführen.
 

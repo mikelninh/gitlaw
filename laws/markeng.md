@@ -2,11 +2,265 @@
 
 **Abkürzung:** MarkenG
 **Ausfertigungsdatum:** 1994-10-25
-**Stand:** Zuletzt geändert durch Art. 5 G v. 11.1.2026 I Nr. 9
+**Stand:** Zuletzt geändert durch Art. 2 G v. 22.10.2026 I Nr. 322
+**Hinweis:** Die §§ 119 bis 125 sind gem. Bek. v. 24.4.1996 I 682 mWv 20.3.1996 in Kraft getreten
 
 ---
 
 ### Inhaltsübersicht
+
+| Teil 1 |  |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | Anwendungsbereich |  |  |  |
+| § 1 | Geschützte Marken und sonstige Kennzeichen |  |  |  |
+| § 2 | Anwendung anderer Vorschriften |  |  |  |
+| Teil 2 |  |  |  |  |
+|  | Voraussetzungen; Inhalt und Schranken des Schutzes von Marken und geschäftlichen Bezeichnungen; weitere Zeichen; Übertragung und Lizenz |  |  |  |
+|  |  | Abschnitt 1 |  |  |
+|  |  |  | Marken und geschäftliche Bezeichnungen; Vorrang und Zeitrang |  |
+| § 3 | Als Marke schutzfähige Zeichen |  |  |  |
+| § 4 | Entstehung des Markenschutzes |  |  |  |
+| § 5 | Geschäftliche Bezeichnungen |  |  |  |
+| § 6 | Vorrang und Zeitrang |  |  |  |
+|  |  | Abschnitt 1a |  |  |
+|  |  |  | Wappen, Flaggen, Hoheitszeichen, amtliche Prüf- und Gewährzeichen, Kennzeichen, Siegel und Bezeichnungen internationaler zwischenstaatlicher Organisationen |  |
+| § 6a | Verbot des Gebrauchs |  |  |  |
+|  |  | Abschnitt 2 |  |  |
+|  |  |  | Voraussetzungen für den Schutz von Marken durch Eintragung |  |
+| § 7 | Inhaberschaft |  |  |  |
+| § 8 | Absolute Schutzhindernisse |  |  |  |
+| § 9 | Angemeldete oder eingetragene Marken als relative Schutzhindernisse |  |  |  |
+| § 10 | Notorisch bekannte Marken |  |  |  |
+| § 11 | Agentenmarken |  |  |  |
+| § 12 | Durch Benutzung erworbene Marken und geschäftliche Bezeichnungen mit älterem Zeitrang |  |  |  |
+| § 13 | Sonstige ältere Rechte |  |  |  |
+|  |  | Abschnitt 3 |  |  |
+|  |  |  | Schutzinhalt; Rechtsverletzungen |  |
+| § 14 | Ausschließliches Recht des Inhabers einer Marke; Unterlassungsanspruch; Schadensersatzanspruch |  |  |  |
+| § 14a | Waren unter zollamtlicher Überwachung |  |  |  |
+| § 15 | Ausschließliches Recht des Inhabers einer geschäftlichen Bezeichnung; Unterlassungsanspruch; Schadensersatzanspruch |  |  |  |
+| § 16 | Wiedergabe einer eingetragenen Marke in Nachschlagewerken |  |  |  |
+| § 17 | Ansprüche gegen Agenten oder Vertreter |  |  |  |
+| § 18 | Vernichtungs- und Rückrufansprüche |  |  |  |
+| § 19 | Auskunftsanspruch |  |  |  |
+| § 19a | Vorlage- und Besichtigungsansprüche |  |  |  |
+| § 19b | Sicherung von Schadensersatzansprüchen |  |  |  |
+| § 19c | Urteilsbekanntmachung |  |  |  |
+| § 19d | Ansprüche aus anderen gesetzlichen Vorschriften |  |  |  |
+|  |  | Abschnitt 4 |  |  |
+|  |  |  | Schranken des Schutzes |  |
+| § 20 | Verjährung |  |  |  |
+| § 21 | Verwirkung von Ansprüchen |  |  |  |
+| § 22 | Ausschluß von Ansprüchen bei Bestandskraft der Eintragung einer Marke mit jüngerem Zeitrang |  |  |  |
+| § 23 | Benutzung von Namen und beschreibenden Angaben; Ersatzteilgeschäft |  |  |  |
+| § 24 | Erschöpfung |  |  |  |
+| § 25 | Ausschluß von Ansprüchen bei mangelnder Benutzung |  |  |  |
+| § 26 | Benutzung der Marke |  |  |  |
+|  |  | Abschnitt 5 |  |  |
+|  |  |  | Marken als Gegenstand des Vermögens |  |
+| § 27 | Rechtsübergang |  |  |  |
+| § 28 | Vermutung der Rechtsinhaberschaft; Zustellungen an den Inhaber |  |  |  |
+| § 29 | Dingliche Rechte; Zwangsvollstreckung; Insolvenzverfahren |  |  |  |
+| § 30 | Lizenzen |  |  |  |
+| § 31 | Angemeldete Marken |  |  |  |
+| Teil 3 |  |  |  |  |
+|  | Verfahren in Markenangelegenheiten |  |  |  |
+|  |  | Abschnitt 1 |  |  |
+|  |  |  | Eintragungsverfahren |  |
+| § 32 | Erfordernisse der Anmeldung |  |  |  |
+| § 33 | Anmeldetag; Anspruch auf Eintragung; Veröffentlichung der Anmeldung |  |  |  |
+| § 34 | Ausländische Priorität |  |  |  |
+| § 35 | Ausstellungspriorität |  |  |  |
+| § 36 | Prüfung der Anmeldungserfordernisse |  |  |  |
+| § 37 | Prüfung auf absolute Schutzhindernisse; Bemerkungen Dritter |  |  |  |
+| § 38 | Beschleunigte Prüfung |  |  |  |
+| § 39 | Zurücknahme, Einschränkung und Berichtigung der Anmeldung |  |  |  |
+| § 40 | Teilung der Anmeldung |  |  |  |
+| § 41 | Eintragung, Veröffentlichung und Markeninformation |  |  |  |
+| § 42 | Widerspruch |  |  |  |
+| § 43 | Einrede mangelnder Benutzung; Entscheidung über den Widerspruch |  |  |  |
+| § 44 | Eintragungsbewilligungsklage |  |  |  |
+|  |  | Abschnitt 2 |  |  |
+|  |  |  | Berichtigung; Teilung; Schutzdauer und Verlängerung |  |
+| § 45 | Berichtigung des Registers und von Veröffentlichungen |  |  |  |
+| § 46 | Teilung der Eintragung |  |  |  |
+| § 47 | Schutzdauer und Verlängerung |  |  |  |
+|  |  | Abschnitt 3 |  |  |
+|  |  |  | Verzicht; Verfalls- und Nichtigkeitsverfahren |  |
+| § 48 | Verzicht |  |  |  |
+| § 49 | Verfall |  |  |  |
+| § 50 | Nichtigkeit wegen absoluter Schutzhindernisse |  |  |  |
+| § 51 | Nichtigkeit wegen des Bestehens älterer Rechte |  |  |  |
+| § 52 | Wirkungen des Verfalls und der Nichtigkeit |  |  |  |
+| § 53 | Verfalls- und Nichtigkeitsverfahren vor dem Deutschen Patent- und Markenamt |  |  |  |
+| § 54 | Beitritt zum Verfalls- und Nichtigkeitsverfahren |  |  |  |
+| § 55 | Verfalls- und Nichtigkeitsverfahren vor den ordentlichen Gerichten |  |  |  |
+|  |  | Abschnitt 4 |  |  |
+|  |  |  | Allgemeine Vorschriften für das Verfahren vor dem Deutschen Patent- und Markenamt |  |
+| § 56 | Zuständigkeiten im Deutschen Patent- und Markenamt |  |  |  |
+| § 57 | Ausschließung und Ablehnung |  |  |  |
+| § 58 | Gutachten |  |  |  |
+| § 59 | Ermittlung des Sachverhalts; rechtliches Gehör |  |  |  |
+| § 60 | Ermittlungen; Anhörungen; Niederschrift |  |  |  |
+| § 61 | Beschlüsse; Rechtsmittelbelehrung |  |  |  |
+| § 62 | Akteneinsicht; Registereinsicht |  |  |  |
+| § 62a | Datenschutz |  |  |  |
+| § 63 | Kosten der Verfahren |  |  |  |
+| § 64 | Erinnerung |  |  |  |
+| § 64a | Kostenregelungen im Verfahren vor dem Deutschen Patent- und Markenamt |  |  |  |
+| § 65 | Rechtsverordnungsermächtigung |  |  |  |
+| § 65a | Verwaltungszusammenarbeit |  |  |  |
+|  |  | Abschnitt 5 |  |  |
+|  |  |  | Verfahren vor dem Bundespatentgericht |  |
+| § 66 | Beschwerde |  |  |  |
+| § 67 | Beschwerdesenate; Öffentlichkeit der Verhandlung |  |  |  |
+| § 68 | Beteiligung des Präsidenten oder der Präsidentin des Deutschen Patent- und Markenamts |  |  |  |
+| § 69 | Mündliche Verhandlung |  |  |  |
+| § 70 | Entscheidung über die Beschwerde |  |  |  |
+| § 71 | Kosten des Beschwerdeverfahrens |  |  |  |
+| § 72 | Ausschließung und Ablehnung |  |  |  |
+| § 73 | Ermittlung des Sachverhalts; Vorbereitung der mündlichen Verhandlung |  |  |  |
+| § 74 | Beweiserhebung |  |  |  |
+| § 75 | Ladungen |  |  |  |
+| § 76 | Gang der Verhandlung |  |  |  |
+| § 77 | Niederschrift |  |  |  |
+| § 78 | Beweiswürdigung; rechtliches Gehör |  |  |  |
+| § 79 | Verkündung; Zustellung; Begründung |  |  |  |
+| § 80 | Berichtigungen |  |  |  |
+| § 81 | Vertretung; Vollmacht |  |  |  |
+| § 81a | Verfahrenskostenhilfe |  |  |  |
+| § 82 | Anwendung weiterer Vorschriften; Anfechtbarkeit; Akteneinsicht |  |  |  |
+|  |  | Abschnitt 6 |  |  |
+|  |  |  | Verfahren vor dem Bundesgerichtshof |  |
+| § 83 | Zugelassene und zulassungsfreie Rechtsbeschwerde |  |  |  |
+| § 84 | Beschwerdeberechtigung; Beschwerdegründe |  |  |  |
+| § 85 | Förmliche Voraussetzungen |  |  |  |
+| § 86 | Prüfung der Zulässigkeit |  |  |  |
+| § 87 | Mehrere Beteiligte |  |  |  |
+| § 88 | Anwendung weiterer Vorschriften |  |  |  |
+| § 89 | Entscheidung über die Rechtsbeschwerde |  |  |  |
+| § 89a | Abhilfe bei Verletzung des Anspruchs auf rechtliches Gehör |  |  |  |
+| § 90 | Kostenentscheidung |  |  |  |
+|  |  | Abschnitt 7 |  |  |
+|  |  |  | Gemeinsame Vorschriften |  |
+| § 91 | Wiedereinsetzung |  |  |  |
+| § 91a | Weiterbehandlung der Anmeldung |  |  |  |
+| § 92 | Wahrheitspflicht |  |  |  |
+| § 93 | Amtssprache und Gerichtssprache |  |  |  |
+| § 93a | Entschädigung von Zeugen, Vergütung von Sachverständigen |  |  |  |
+| § 94 | Zustellungen; Verordnungsermächtigung |  |  |  |
+| § 95 | Rechtshilfe |  |  |  |
+| § 95a | Elektronische Verfahrensführung, Verordnungsermächtigung |  |  |  |
+| § 96 | Inlandsvertreter |  |  |  |
+| § 96a | Rechtsschutz bei überlangen Gerichtsverfahren |  |  |  |
+| Teil 4 |  |  |  |  |
+|  | Kollektivmarken |  |  |  |
+| § 97 | Kollektivmarken |  |  |  |
+| § 98 | Inhaberschaft |  |  |  |
+| § 99 | Geografische Herkunftsangaben als Kollektivmarken |  |  |  |
+| § 100 | Benutzung |  |  |  |
+| § 101 | Klagebefugnis; Schadensersatz |  |  |  |
+| § 102 | Kollektivmarkensatzung |  |  |  |
+| § 103 | Prüfung der Anmeldung |  |  |  |
+| § 104 | Änderung der Kollektivmarkensatzung |  |  |  |
+| § 105 | Verfall |  |  |  |
+| § 106 | Nichtigkeit wegen absoluter Schutzhindernisse |  |  |  |
+| Teil 5 |  |  |  |  |
+|  | Gewährleistungsmarken |  |  |  |
+| § 106a | Gewährleistungsmarken |  |  |  |
+| § 106b | Inhaberschaft und ernsthafte Benutzung |  |  |  |
+| § 106c | Klagebefugnis; Schadensersatz |  |  |  |
+| § 106d | Gewährleistungsmarkensatzung |  |  |  |
+| § 106e | Prüfung der Anmeldung |  |  |  |
+| § 106f | Änderung der Gewährleistungsmarkensatzung |  |  |  |
+| § 106g | Verfall |  |  |  |
+| § 106h | Nichtigkeit wegen absoluter Schutzhindernisse |  |  |  |
+| Teil 6 |  |  |  |  |
+|  | Schutz von Marken nach dem Protokoll zum Madrider Markenabkommen; Unionsmarken |  |  |  |
+|  |  | Abschnitt 1 |  |  |
+|  |  |  | Schutz von Marken nach dem Protokoll zum Madrider Markenabkommen |  |
+| § 107 | Anwendung der Vorschriften dieses Gesetzes; Sprachen |  |  |  |
+| § 108 | Antrag auf internationale Registrierung |  |  |  |
+| § 109 | Gebühren |  |  |  |
+| § 110 | Vermerk in den Akten, Eintragung im Register |  |  |  |
+| § 111 | Nachträgliche Schutzerstreckung |  |  |  |
+| § 112 | Wirkung der internationalen Registrierung und der nachträglichen Schutzerstreckung |  |  |  |
+| § 113 | Prüfung auf absolute Schutzhindernisse |  |  |  |
+| § 114 | Widerspruch gegen eine international registrierte Marke |  |  |  |
+| § 115 | Schutzentziehung |  |  |  |
+| § 116 | Widerspruch aufgrund einer international registrierten Marke und Antrag oder Klage auf Erklärung der Nichtigkeit aufgrund einer international registrierten Marke |  |  |  |
+| § 117 | Ausschluss von Ansprüchen wegen mangelnder Benutzung |  |  |  |
+| § 118 | Umwandlung einer internationalen Registrierung |  |  |  |
+|  |  | Abschnitt 2 |  |  |
+|  |  |  | Unionsmarken |  |
+| § 119 | Anwendung der Vorschriften dieses Gesetzes |  |  |  |
+| § 120 | Nachträgliche Feststellung der Ungültigkeit einer Marke |  |  |  |
+| § 121 | Umwandlung von Unionsmarken |  |  |  |
+| § 122 | Unionsmarkenstreitsachen; Unionsmarkengerichte |  |  |  |
+| § 123 | Unterrichtung der Kommission |  |  |  |
+| § 124 | Örtliche Zuständigkeit der Unionsmarkengerichte |  |  |  |
+| § 125 | Insolvenzverfahren |  |  |  |
+| § 125a | Erteilung der Vollstreckungsklausel |  |  |  |
+| Teil 7 |  |  |  |  |
+|  | Geographische Herkunftsangaben |  |  |  |
+|  |  | Abschnitt 1 |  |  |
+|  |  |  | Schutz geographischer Herkunftsangaben |  |
+| § 126 | Als geographische Herkunftsangaben geschützte Namen, Angaben oder Zeichen |  |  |  |
+| § 127 | Schutzinhalt |  |  |  |
+| § 128 | Ansprüche wegen Verletzung |  |  |  |
+| § 129 | Verjährung |  |  |  |
+|  |  | Abschnitt 2 |  |  |
+|  |  |  | Schutz von geografischen Angaben gemäß der Verordnung (EU) 2023/2411 |  |
+| § 129a | Geltungsbereich |  |  |  |
+| § 130 | Verfahren vor dem Deutschen Patent- und Markenamt; nationales Einspruchsverfahren |  |  |  |
+| § 131 | Unionsphase |  |  |  |
+| § 132 | Antrag auf Änderung der Produktspezifikation, Löschungsverfahren |  |  |  |
+| § 132a | Internationale Registrierung |  |  |  |
+| § 133 | Rechtsmittel |  |  |  |
+| § 134 | Kontrolle |  |  |  |
+| § 134a | Datenverarbeitung im Zusammenhang mit Kontrollen |  |  |  |
+| § 134b | Amtshilfe für Behörden anderer Mitgliedstaaten |  |  |  |
+| § 135 | Ansprüche wegen Verletzung |  |  |  |
+| § 136 | Verjährung |  |  |  |
+|  |  | Abschnitt 3 |  |  |
+|  |  |  | Schutz von geografischen Angaben für handwerkliche und industrielle Erzeugnisse auf der Grundlage internationaler Übereinkünfte |  |
+| § 137 | Schutzumfang, Kontrolle und Durchsetzung |  |  |  |
+|  |  | Abschnitt 4 |  |  |
+|  |  |  | Ermächtigungen zum Erlass von Rechtsverordnungen |  |
+| § 138 | Sonstige Vorschriften für das Verfahren bei Anträgen und Einsprüchen nach der Verordnung (EU) 2023/2411; Verordnungsermächtigung |  |  |  |
+| § 139 | Durchführungsbestimmungen zur Verordnung (EU) 2023/2411; Verordnungsermächtigung |  |  |  |
+| Teil 8 |  |  |  |  |
+|  | Verfahren in Kennzeichenstreitsachen |  |  |  |
+| § 140 | Kennzeichenstreitsachen |  |  |  |
+| § 141 | Gerichtsstand bei Ansprüchen nach diesem Gesetz und dem Gesetz gegen den unlauteren Wettbewerb |  |  |  |
+| § 142 | Streitwertbegünstigung |  |  |  |
+| Teil 9 |  |  |  |  |
+|  | Straf- und Bußgeldvorschriften; Beschlagnahme bei der Einfuhr und Ausfuhr |  |  |  |
+|  |  | Abschnitt 1 |  |  |
+|  |  |  | Straf- und Bußgeldvorschriften |  |
+| § 143 | Strafbare Kennzeichenverletzung |  |  |  |
+| § 144 | Strafbare Verletzung der Unionsmarke |  |  |  |
+| § 145 | Bußgeldvorschriften |  |  |  |
+| § 145a | Beseitigung von Kennzeichnungen und Vernichtung von Gegenständen im Bußgeldverfahren |  |  |  |
+|  |  | Abschnitt 2 |  |  |
+|  |  |  | Beschlagnahme von Waren bei der Einfuhr und Ausfuhr |  |
+| § 146 | Beschlagnahme bei der Verletzung von Kennzeichenrechten |  |  |  |
+| § 147 | Einziehung; Widerspruch; Aufhebung der Beschlagnahme |  |  |  |
+| § 148 | Zuständigkeiten; Rechtsmittel |  |  |  |
+| § 149 | Schadensersatz bei ungerechtfertigter Beschlagnahme |  |  |  |
+| § 150 | Verfahren nach der Verordnung (EU) Nr. 608/2013 |  |  |  |
+| § 151 | Verfahren nach deutschem Recht bei geographischen Herkunftsangaben |  |  |  |
+| Teil 10 |  |  |  |  |
+|  | Übergangsvorschriften |  |  |  |
+| § 152 | Anwendung dieses Gesetzes |  |  |  |
+| § 153 | Schranken für die Geltendmachung von Verletzungsansprüchen |  |  |  |
+| § 154 | Dingliche Rechte; Zwangsvollstreckung; Konkursverfahren |  |  |  |
+| § 155 | Lizenzen |  |  |  |
+| § 156 | Löschung einer eingetragenen Marke wegen absoluter Schutzhindernisse |  |  |  |
+| § 157 | Löschung einer eingetragenen Marke wegen des Bestehens älterer Rechte |  |  |  |
+| § 158 | Übergangsvorschriften |  |  |  |
+| § 159 | Schutzdauer und Verlängerung |  |  |  |
+| § 160 |  |  |  | Geändertes Unionsrecht |
 
 ## Teil 1: Anwendungsbereich
 
@@ -24,8 +278,7 @@ Nach diesem Gesetz werden geschützt:
 
 Der Schutz von Marken, geschäftlichen Bezeichnungen und geographischen Herkunftsangaben nach diesem Gesetz schließt die Anwendung anderer Vorschriften zum Schutz dieser Kennzeichen nicht aus.
 
-## Abschnitt 1: Marken und geschäftliche Bezeichnungen, Vorrang
-und Zeitrang
+## Abschnitt 1: Marken und geschäftliche Bezeichnungen, Vorrang und Zeitrang
 
 ### § 3 — Als Marke schutzfähige Zeichen
 
@@ -71,7 +324,7 @@ Der Markenschutz entsteht
 
 ### § 6a — Verbot des Gebrauchs
 
-Es ist verboten, im geschäftlichen Verkehr zur Kennzeichnung von Waren oder Dienstleistungen widerrechtlich in identischer oder nachgeahmter Form folgende Zeichen nach Artikel 6
+Es ist verboten, im geschäftlichen Verkehr zur Kennzeichnung von Waren oder Dienstleistungen widerrechtlich in identischer oder nachgeahmter Form folgende Zeichen nach Artikel 6ter Absatz 1 Buchstabe a und b der Pariser Verbandsübereinkunft zu benutzen:
 
 1. ein Wappen, eine Flagge oder ein anderes staatliches Hoheitszeichen,
 
@@ -79,8 +332,7 @@ Es ist verboten, im geschäftlichen Verkehr zur Kennzeichnung von Waren oder Die
 
 3. ein Kennzeichen, ein Siegel oder eine Bezeichnung einer internationalen zwischenstaatlichen Organisation.
 
-## Abschnitt 2: Voraussetzungen für den Schutz von Marken durch
-Eintragung
+## Abschnitt 2: Voraussetzungen für den Schutz von Marken durch Eintragung
 
 ### § 7 — Inhaberschaft
 
@@ -130,6 +382,8 @@ Inhaber von eingetragenen und angemeldeten Marken können sein:
 
 (4) Absatz 2 Nr. 6, 7 und 8 ist auch anzuwenden, wenn die Marke die Nachahmung eines dort aufgeführten Zeichens enthält. Absatz 2 Nr. 6, 7 und 8 ist nicht anzuwenden, wenn der Anmelder befugt ist, in der Marke eines der dort aufgeführten Zeichen zu führen, selbst wenn es mit einem anderen der dort aufgeführten Zeichen verwechselt werden kann. Absatz 2 Nr. 7 ist ferner nicht anzuwenden, wenn die Waren oder Dienstleistungen, für die die Marke angemeldet worden ist, mit denen, für die das Prüf- oder Gewährzeichen eingeführt ist, weder identisch noch diesen ähnlich sind. Absatz 2 Nr. 8 ist ferner nicht anzuwenden, wenn die angemeldete Marke nicht geeignet ist, beim Publikum den unzutreffenden Eindruck einer Verbindung mit der internationalen zwischenstaatlichen Organisation hervorzurufen.
 
+> (+++ § 8 Abs. 2 Nr. 7: Vgl. Bek. v. 21.11.1995 I 1587, Bek. v. 13.5.1996 I 747 u. Bek. v. 27.8.1996 I 1358 +++) (+++ § 8 Abs. 2 Nr. 8: Vgl. Bek. v. 13.5.1996 I 747, Bek. v. 27.8.1996 I 1358, Bek. v. 10.3.1997 I 551, Bek. v. 23.9.1997 I 2462, Bek. v. 23.3.1998 I 632, Bek. v. 20.5.1998 I 1216, Bek. v. 10.7.1998 I 1870, Bek. v. 23.9.1998 I 3156, Bek. v. 27.11.1998 I 3538, Bek. v. 14.4.1999 I 767, Bek. v. 20.7.1999 I 1723, Bek. v. 27.3.2000 I 445, Bek. v. 28.4.2000 I 737, Bek. v. 12.9.2002 I 3754 u. Bek. v. 14.10.2009 I 3671 +++)
+
 ### § 9 — Angemeldete oder eingetragene Marken als relative Schutzhindernisse
 
 (1) Die Eintragung einer Marke kann gelöscht werden,
@@ -146,14 +400,15 @@ Inhaber von eingetragenen und angemeldeten Marken können sein:
 
 ### § 10 — Notorisch bekannte Marken
 
+(1) Von der Eintragung ausgeschlossen ist eine Marke, wenn sie mit einer im Inland im Sinne des Artikels 6bis der Pariser Verbandsübereinkunft notorisch bekannten Marke mit älterem Zeitrang identisch oder dieser ähnlich ist und die weiteren Voraussetzungen des § 9 Abs. 1 Nr. 1, 2 oder 3 gegeben sind.
+
 (2) Absatz 1 findet keine Anwendung, wenn der Anmelder von dem Inhaber der notorisch bekannten Marke zur Anmeldung ermächtigt worden ist.
 
 ### § 11 — Agentenmarken
 
 Die Eintragung einer Marke kann gelöscht werden, wenn die Marke ohne die Zustimmung des Inhabers der Marke für dessen Agenten oder Vertreter eingetragen worden ist, es sei denn, es liegt ein Rechtfertigungsgrund für die Handlungsweise des Agenten oder des Vertreters vor.
 
-### § 12 — Durch Benutzung erworbene Marken und geschäftliche
-Bezeichnungen mit älterem Zeitrang
+### § 12 — Durch Benutzung erworbene Marken und geschäftliche Bezeichnungen mit älterem Zeitrang
 
 Die Eintragung einer Marke kann gelöscht werden, wenn ein anderer vor dem für den Zeitrang der eingetragenen Marke maßgeblichen Tag Rechte an einer Marke im Sinne des § 4 Nr. 2 oder an einer geschäftlichen Bezeichnung im Sinne des § 5 erworben hat und diese ihn berechtigen, die Benutzung der eingetragenen Marke im gesamten Gebiet der Bundesrepublik Deutschland zu untersagen.
 
@@ -189,6 +444,8 @@ Die Eintragung einer Marke kann gelöscht werden, wenn ein anderer vor dem für 
 
 3. ein mit der Marke identisches Zeichen oder ein ähnliches Zeichen für Waren oder Dienstleistungen zu benutzen, wenn es sich bei der Marke um eine im Inland bekannte Marke handelt und die Benutzung des Zeichens die Unterscheidungskraft oder die Wertschätzung der bekannten Marke ohne rechtfertigenden Grund in unlauterer Weise ausnutzt oder beeinträchtigt.
 
+Waren und Dienstleistungen werden nicht schon deswegen als ähnlich angesehen, weil sie in derselben Klasse gemäß dem in der Nizza-Klassifikation festgelegten Klassifikationssystem erscheinen. Waren und Dienstleistungen werden nicht schon deswegen als unähnlich angesehen, weil sie in verschiedenen Klassen der Nizza-Klassifikation erscheinen.
+
 (3) Sind die Voraussetzungen des Absatzes 2 erfüllt, so ist es insbesondere untersagt,
 
 1. das Zeichen auf Waren oder ihrer Aufmachung oder Verpackung anzubringen,
@@ -212,6 +469,8 @@ Die Eintragung einer Marke kann gelöscht werden, wenn ein anderer vor dem für 
 2. Aufmachungen, Verpackungen oder Kennzeichnungsmittel, die mit einem mit der Marke identischen Zeichen oder einem ähnlichen Zeichen versehen sind, anzubieten, in den Verkehr zu bringen oder zu den genannten Zwecken zu besitzen oder
 
 3. Aufmachungen, Verpackungen oder Kennzeichnungsmittel, die mit einem mit der Marke identischen Zeichen oder einem ähnlichen Zeichen versehen sind, einzuführen oder auszuführen,
+
+wenn die Gefahr besteht, daß die Aufmachungen oder Verpackungen zur Aufmachung oder Verpackung oder die Kennzeichnungsmittel zur Kennzeichnung von Waren oder Dienstleistungen benutzt werden, hinsichtlich deren Dritten die Benutzung des Zeichens nach den Absätzen 2 und 3 untersagt wäre.
 
 (5) Wer ein Zeichen entgegen den Absätzen 2 bis 4 benutzt, kann von dem Inhaber der Marke bei Wiederholungsgefahr auf Unterlassung in Anspruch genommen werden. Der Anspruch besteht auch dann, wenn eine Zuwiderhandlung erstmalig droht.
 
@@ -276,6 +535,8 @@ Die Eintragung einer Marke kann gelöscht werden, wenn ein anderer vor dem für 
 3. für rechtsverletzende Tätigkeiten genutzte Dienstleistungen erbrachte oder
 
 4. nach den Angaben einer in Nummer 1, 2 oder Nummer 3 genannten Person an der Herstellung, Erzeugung oder am Vertrieb solcher Waren oder an der Erbringung solcher Dienstleistungen beteiligt war,
+
+es sei denn, die Person wäre nach den §§ 383 bis 385 der Zivilprozessordnung im Prozess gegen den Verletzer zur Zeugnisverweigerung berechtigt. Im Fall der gerichtlichen Geltendmachung des Anspruchs nach Satz 1 kann das Gericht den gegen den Verletzer anhängigen Rechtsstreit auf Antrag bis zur Erledigung des wegen des Auskunftsanspruchs geführten Rechtsstreits aussetzen. Der zur Auskunft Verpflichtete kann von dem Verletzten den Ersatz der für die Auskunftserteilung erforderlichen Aufwendungen verlangen.
 
 (3) Der zur Auskunft Verpflichtete hat Angaben zu machen über
 
@@ -439,6 +700,8 @@ Auf die Verjährung der in den §§ 14 bis 19c genannten Ansprüche finden die V
 
 5. der Qualität der von ihm hergestellten Waren oder der von ihm erbrachten Dienstleistungen
 
+gegen eine Bestimmung des Lizenzvertrages verstößt.
+
 (3) Der Lizenznehmer kann Klage wegen Verletzung einer Marke nur mit Zustimmung ihres Inhabers erheben. Abweichend von Satz 1 kann der Inhaber einer ausschließlichen Lizenz Klage wegen Verletzung einer Marke erheben, wenn der Inhaber der Marke nach förmlicher Aufforderung nicht selbst innerhalb einer angemessenen Frist Klage wegen Verletzung einer Marke erhoben hat.
 
 (4) Jeder Lizenznehmer kann einer vom Inhaber der Marke erhobenen Verletzungsklage beitreten, um den Ersatz seines Schadens geltend zu machen.
@@ -495,6 +758,8 @@ Die §§ 27 bis 30 gelten entsprechend für durch Anmeldung von Marken begründe
 
 2. auf einer sonstigen inländischen oder ausländischen Ausstellung
 
+zur Schau gestellt, kann er, wenn er die Anmeldung innerhalb einer Frist von sechs Monaten seit der erstmaligen Zurschaustellung der Waren oder Dienstleistungen unter der angemeldeten Marke einreicht, von diesem Tag an ein Prioritätsrecht im Sinne des § 34 in Anspruch nehmen.
+
 (2) Die in Absatz 1 Nr. 1 bezeichneten Ausstellungen werden vom Bundesministerium der Justiz und für Verbraucherschutz im Bundesanzeiger bekanntgemacht.
 
 (3) Die Ausstellungen nach Absatz 1 Nummer 2 werden im Einzelfall vom Bundesministerium der Justiz und für Verbraucherschutz bestimmt und im Bundesanzeiger bekanntgemacht.
@@ -541,8 +806,7 @@ Die §§ 27 bis 30 gelten entsprechend für durch Anmeldung von Marken begründe
 
 Auf Antrag des Anmelders wird die Prüfung nach den §§ 36 und 37 beschleunigt durchgeführt.
 
-### § 39 — Zurücknahme, Einschränkung und Berichtigung der
-Anmeldung
+### § 39 — Zurücknahme, Einschränkung und Berichtigung der Anmeldung
 
 (1) Der Anmelder kann die Anmeldung jederzeit zurücknehmen oder das in der Anmeldung enthaltene Verzeichnis der Waren und Dienstleistungen einschränken.
 
@@ -577,6 +841,8 @@ Anmeldung
 4. wegen einer nicht eingetragenen Marke mit älterem Zeitrang nach § 4 Nr. 2 oder einer geschäftlichen Bezeichnung mit älterem Zeitrang nach § 5 in Verbindung mit § 12 oder
 
 5. wegen einer Ursprungsbezeichnung oder geografischen Angabe mit älterem Zeitrang in Verbindung mit § 13
+
+gelöscht werden kann.
 
 (3) Ein Widerspruch kann auf der Grundlage eines älteren Rechts oder mehrerer älterer Rechte erhoben werden, wenn diese Rechte derselben Person als Inhaber oder Berechtigtem nach Absatz 1 zustehen.
 
@@ -686,6 +952,8 @@ Anmeldung
 
 2. absolute Schutzhindernisse nach § 50.
 
+Für die Prüfung der Verwechslungsgefahr nach § 9 Absatz 1 Nummer 2 ist auf die Kennzeichnungskraft der älteren Marke am Anmelde- oder Prioritätstag der jüngeren Marke abzustellen.
+
 (5) Liegt ein Nichtigkeitsgrund nur für einen Teil der Waren oder Dienstleistungen vor, für die die Marke eingetragen ist, so wird die Eintragung nur für diese Waren oder Dienstleistungen für nichtig erklärt und gelöscht.
 
 ### § 52 — Wirkungen des Verfalls und der Nichtigkeit
@@ -724,6 +992,8 @@ Anmeldung
 
 2. er aufgefordert wurde, eine behauptete Verletzung derselben eingetragenen Marke zu unterlassen.
 
+Der Beitritt kann innerhalb von drei Monaten ab Einleitung des Verfahrens nach Satz 1 Nummer 1 oder ab Zugang der Unterlassungsaufforderung nach Satz 1 Nummer 2 beantragt werden.
+
 (2) Für die Antragstellung gilt § 53 Absatz 1 bis 3 entsprechend. Erfolgt der Beitritt im Beschwerdeverfahren vor dem Bundespatentgericht, erhält der Beitretende die Stellung eines Beschwerdebeteiligten.
 
 ### § 55 — Verfalls- und Nichtigkeitsverfahren vor den ordentlichen Gerichten
@@ -733,6 +1003,8 @@ Anmeldung
 1. bereits gemäß § 53 entschieden wurde,
 
 2. ein Antrag gemäß § 53 beim Deutschen Patent- und Markenamt anhängig ist.
+
+§ 325 Absatz 1 der Zivilprozessordnung gilt entsprechend.
 
 (2) Zur Erhebung der Klage sind befugt:
 
@@ -817,6 +1089,8 @@ Soweit personenbezogene Daten im Register oder in öffentlich zugänglichen elek
 2. die Mitteilungspflicht gemäß Artikel 19 Satz 2 der Verordnung (EU) 2016/679 und
 
 3. das Recht auf Widerspruch gemäß Artikel 21 Absatz 1 der Verordnung (EU) 2016/679.
+
+Das Recht auf Erhalt einer Kopie nach Artikel 15 Absatz 3 der Verordnung (EU) 2016/679 wird dadurch erfüllt, dass die betroffene Person Einsicht in das Register oder in öffentlich zugängliche elektronische Informationsdienste des Deutschen Patent- und Markenamtes nehmen kann.
 
 ### § 63 — Kosten der Verfahren
 
@@ -1044,13 +1318,15 @@ Eine mündliche Verhandlung findet statt, wenn
 
 2. volljährige Familienangehörige (§ 15 der Abgabenordnung, § 11 des Lebenspartnerschaftsgesetzes), Personen mit Befähigung zum Richteramt und Streitgenossen, wenn die Vertretung nicht im Zusammenhang mit einer entgeltlichen Tätigkeit steht.
 
+Bevollmächtigte, die keine natürlichen Personen sind, handeln durch ihre Organe und mit der Prozessvertretung beauftragten Vertreter.
+
 (3) Das Gericht weist Bevollmächtigte, die nicht nach Maßgabe des Absatzes 2 vertretungsbefugt sind, durch unanfechtbaren Beschluss zurück. Prozesshandlungen eines nicht vertretungsbefugten Bevollmächtigten und Zustellungen oder Mitteilungen an diesen Bevollmächtigten sind bis zu seiner Zurückweisung wirksam. Das Gericht kann den in Absatz 2 Satz 2 bezeichneten Bevollmächtigten durch unanfechtbaren Beschluss die weitere Vertretung untersagen, wenn sie nicht in der Lage sind, das Sach- und Streitverhältnis sachgerecht darzustellen.
 
 (4) Richter dürfen nicht als Bevollmächtigte vor dem Gericht auftreten, dem sie angehören.
 
 (5) Die Vollmacht ist schriftlich zu den Gerichtsakten einzureichen. Sie kann nachgereicht werden. Das Bundespatentgericht kann hierfür eine Frist bestimmen.
 
-(6) Der Mangel der Vollmacht kann in jeder Lage des Verfahrens geltend gemacht werden. Das Bundespatentgericht hat den Mangel der Vollmacht von Amts wegen zu berücksichtigen, wenn nicht als Bevollmächtigter ein Rechtsanwalt oder ein Patentanwalt auftritt.
+(6) Der Mangel der Vollmacht kann in jeder Lage des Verfahrens geltend gemacht werden. Das Bundespatentgericht hat den Mangel der Vollmacht von Amts wegen zu berücksichtigen, wenn nicht als Bevollmächtigter ein Rechtsanwalt oder ein Patentanwalt auftritt. Satz 2 gilt entsprechend für das jeweils zuständige Vollstreckungsorgan in Verfahren über die Vollstreckung von Entscheidungen des Bundespatentgerichts.
 
 ### § 81a — Verfahrenskostenhilfe
 
@@ -1065,6 +1341,8 @@ Eine mündliche Verhandlung findet statt, wenn
 (2) Eine Anfechtung der Entscheidungen des Bundespatentgerichts findet nur statt, soweit dieses Gesetz sie zuläßt.
 
 (3) Für die Gewährung der Akteneinsicht an dritte Personen ist § 62 Absatz 1 bis 4 entsprechend anzuwenden. Über den Antrag entscheidet das Bundespatentgericht.
+
+(4) Die §§ 752a und 753a der Zivilprozessordnung sind mit der Maßgabe anzuwenden, dass an die Stelle der in § 79 Absatz 2 Satz 1 und 2 Nummer 3 und 4 der Zivilprozessordnung Genannten die in § 81 Absatz 2 Satz 1 Genannten treten.
 
 ## Abschnitt 6: Verfahren vor dem Bundesgerichtshof
 
@@ -1348,6 +1626,8 @@ Die ernsthafte Benutzung einer Kollektivmarke durch mindestens eine hierzu befug
 
 3. die Qualität, die Genauigkeit oder andere Eigenschaften mit Ausnahme der geografischen Herkunft.
 
+Die Marke muss geeignet sein, Waren und Dienstleistungen, für die die Gewährleistung besteht, von solchen Waren und Dienstleistungen zu unterscheiden, für die keine derartige Gewährleistung besteht. Eine Gewährleistungsmarke muss bei der Anmeldung als solche bezeichnet werden.
+
 (2) Auf Gewährleistungsmarken sind die Vorschriften dieses Gesetzes anzuwenden, soweit in diesem Teil nicht etwas anderes bestimmt ist.
 
 ### § 106b — Inhaberschaft und ernsthafte Benutzung
@@ -1528,7 +1808,11 @@ Die Vorschriften dieses Gesetzes sind auf Marken, die nach der Verordnung (EU) 2
 
 4. wird ein Widerspruch gegen die Eintragung einer Marke (§ 42) auf eine eingetragene Unionsmarke mit älterem Zeitrang gestützt, so ist § 43 Absatz 1 mit der Maßgabe entsprechend anzuwenden, dass an die Stelle der Benutzung der Marke mit älterem Zeitrang gemäß § 26 die Benutzung der Unionsmarke mit älterem Zeitrang nach Artikel 18 der Verordnung (EU) 2017/1001 tritt;
 
-5. wird ein Antrag (§ 53 Absatz 1) oder eine Klage (§ 55 Absatz 1) auf Erklärung des Verfalls oder der Nichtigkeit der Eintragung einer Marke auf eine eingetragene Unionsmarke mit älterem Zeitrang gestützt, so a)ist § 51 Absatz 2 Satz 1 entsprechend anzuwenden;b)sind § 53 Absatz 6 und § 55 Absatz 3 mit der Maßgabe entsprechend anzuwenden, dass an die Stelle der Benutzung der Marke mit älterem Zeitrang gemäß § 26 die Benutzung der Unionsmarke nach Artikel 18 der Verordnung (EU) 2017/1001 tritt; ist § 51 Absatz 2 Satz 1 entsprechend anzuwenden; sind § 53 Absatz 6 und § 55 Absatz 3 mit der Maßgabe entsprechend anzuwenden, dass an die Stelle der Benutzung der Marke mit älterem Zeitrang gemäß § 26 die Benutzung der Unionsmarke nach Artikel 18 der Verordnung (EU) 2017/1001 tritt;
+5. wird ein Antrag (§ 53 Absatz 1) oder eine Klage (§ 55 Absatz 1) auf Erklärung des Verfalls oder der Nichtigkeit der Eintragung einer Marke auf eine eingetragene Unionsmarke mit älterem Zeitrang gestützt, so
+
+a) ist § 51 Absatz 2 Satz 1 entsprechend anzuwenden;
+
+b) sind § 53 Absatz 6 und § 55 Absatz 3 mit der Maßgabe entsprechend anzuwenden, dass an die Stelle der Benutzung der Marke mit älterem Zeitrang gemäß § 26 die Benutzung der Unionsmarke nach Artikel 18 der Verordnung (EU) 2017/1001 tritt;
 
 6. Anträge auf Beschlagnahme bei der Einfuhr und Ausfuhr können von Inhabern eingetragener Unionsmarken in gleicher Weise gestellt werden wie von Inhabern von nach diesem Gesetz eingetragenen Marken; die §§ 146 bis 149 sind entsprechend anzuwenden.
 
@@ -1582,6 +1866,8 @@ Sind nach Artikel 125 der Verordnung (EU) 2017/1001 deutsche Unionsmarkengericht
 
 4. die rechtskräftige Aufhebung des Verfahrens, im Falle einer Überwachung des Schuldners jedoch erst nach Beendigung dieser Überwachung, und einer Verfügungsbeschränkung
 
+in das Register für Unionsmarken oder, wenn es sich um eine Anmeldung handelt, in die Akten der Anmeldung einzutragen.
+
 (2) Die Eintragung in das Register für Unionsmarken oder in die Akten der Anmeldung kann auch vom Insolvenzverwalter beantragt werden. Im Falle der Eigenverwaltung (§ 270 der Insolvenzordnung) tritt der Sachwalter an die Stelle des Insolvenzverwalters.
 
 ### § 125a — Erteilung der Vollstreckungsklausel
@@ -1590,8 +1876,7 @@ Für die Erteilung der Vollstreckungsklausel nach Artikel 110 Absatz 2 Satz 3 de
 
 ## Abschnitt 1: Schutz geographischer Herkunftsangaben
 
-### § 126 — Als geographische Herkunftsangaben geschützte Namen,
-Angaben oder Zeichen
+### § 126 — Als geographische Herkunftsangaben geschützte Namen, Angaben oder Zeichen
 
 (1) Geographische Herkunftsangaben im Sinne dieses Gesetzes sind die Namen von Orten, Gegenden, Gebieten oder Ländern sowie sonstige Angaben oder Zeichen, die im geschäftlichen Verkehr zur Kennzeichnung der geographischen Herkunft von Waren oder Dienstleistungen benutzt werden.
 
@@ -1610,6 +1895,12 @@ Angaben oder Zeichen
 1. in den Fällen des Absatzes 1 trotz der Abweichung oder der Zusätze eine Gefahr der Irreführung über die geographische Herkunft besteht oder
 
 2. in den Fällen des Absatzes 3 trotz der Abweichung oder der Zusätze die Eignung zur unlauteren Ausnutzung oder Beeinträchtigung des Rufs oder der Unterscheidungskraft der geographischen Herkunftsangabe besteht.
+
+(5) Die Absätze 2 und 3 finden keine Anwendung auf geografische Herkunftsangaben
+
+1. für Wein, Spirituosen und landwirtschaftliche Erzeugnisse, einschließlich Lebensmitteln, nach Artikel 5 Absatz 1 der Verordnung (EU) 2024/1143 und
+
+2. für handwerkliche und industrielle Erzeugnisse nach Artikel 1 Buchstabe a der Verordnung (EU) 2023/2411.
 
 (6) Absatz 5 Nummer 1 findet keine Anwendung auf geografische Angaben, für die ein Antrag auf Eintragung nach Artikel 14 Absatz 1 bis 3 der Verordnung (EU) 2024/1143 bei der Europäischen Kommission eingereicht wurde, solange über diesen Antrag noch nicht entschieden oder das Eintragungsverfahren noch nicht auf andere Weise beendet wurde. Absatz 5 Nummer 2 findet keine Anwendung auf geografische Angaben, für die ein Antrag auf Eintragung nach Artikel 22 Absatz 1 der Verordnung (EU) 2023/2411 beim Amt der Europäischen Union für geistiges Eigentum eingereicht wurde, solange über diesen Antrag noch nicht entschieden oder das Eintragungsverfahren noch nicht auf andere Weise beendet wurde.
 
@@ -1648,6 +1939,8 @@ Die Vorschriften dieses Abschnitts gelten für geografische Angaben gemäß der 
 4. der zuständigen Institutionen und Verbände von Sprachgemeinschaften, sofern der Antrag eine geografische Angabe in einer Regional- oder Minderheitensprache im Sinne der Europäischen Charta der Regional- oder Minderheitensprachen betrifft, sowie
 
 5. sonstiger öffentlicher Körperschaften, Verbände und Wirtschaftsorganisationen des betroffenen Industriebereichs oder Handwerks.
+
+Hierzu kann das Deutsche Patent- und Markenamt diesen Ministerien, Körperschaften, Verbänden und Organisationen den Antrag übermitteln.
 
 (3a) Die ablehnende Entscheidung nach Artikel 14 Absatz 3 Satz 1 der Verordnung (EU) 2023/2411 ergeht durch Beschluss.
 
@@ -1717,6 +2010,8 @@ Für Anträge nach Artikel 2 Absatz 2 und für Anträge nach Artikel 3 Absatz 1 
 
 5. Auskunft verlangen.
 
+Die Befugnisse erstrecken sich auch auf handwerkliche oder industrielle Erzeugnisse, die an öffentlichen Orten, insbesondere auf Märkten, Plätzen, Straßen oder im elektronischen Handel, in den Verkehr gebracht werden.
+
 (3) In den Fällen des Absatzes 2 Satz 1 Nummer 2 und 3 sind die handwerklichen und industriellen Erzeugnisse nach erfolgter Prüfung an die Betriebe zurückzugeben. Für Stichproben nach Absatz 2 Satz 1 Nummer 2 ist im Einzelfall eine Entschädigung bis zur Höhe des Verkaufspreises zu leisten, sofern andernfalls eine unbillige Härte eintreten würde. Im Fall eines Erwerbs nach Absatz 2 Satz 1 Nummer 3 unterrichtet die Kontrollbehörde den Verkäufer nach Erhalt der Ware hierüber. Sie kann vom Verkäufer die Erstattung des Kaufpreises sowie die Versandkosten verlangen, sofern dadurch nicht eine unbillige Härte eintreten würde.
 
 (4) Inhaber und Leiter der Betriebe sind verpflichtet,
@@ -1759,15 +2054,23 @@ Für Anträge nach Artikel 2 Absatz 2 und für Anträge nach Artikel 3 Absatz 1 
 
 4. im Rahmen der gegenseitigen Amtshilfe und Zusammenarbeit nach Artikel 62 der Verordnung (EU) 2023/2411 von den in Artikel 62 Absatz 3 der Verordnung (EU) 2023/2411 genannten Behörden und Stellen.
 
+Die in Satz 2 genannten inländischen Behörden und Stellen übermitteln die nach Satz 1 erforderlichen Daten an die Kontrollbehörden. Jede öffentliche Stelle kann den Kontrollbehörden von Amts wegen Hinweise auf Handlungen, gegen die eingetragene geografische Angaben nach Titel III der Verordnung (EU) 2023/2411 geschützt sind, mitteilen und dazugehörige personenbezogene Daten übermitteln.
+
 (2) Die Kontrollbehörden löschen die in Absatz 1 genannten Daten drei Jahre nach Ablauf des Kalenderjahres, in dem die Daten erhoben wurden.
 
 (3) Die Kontrollbehörden übermitteln personenbezogene Daten
 
 1. an die nach Landesrecht zuständigen Stellen für die Einleitung und Durchführung von Bußgeldverfahren nach § 145 Absatz 2, 3 und 4,
 
-2. an die Behörden und Stellen nach Absatz 1 Satz 2 Nummer 4 a)zur Abwehr von Verstößen gegen die Verordnung (EU) 2023/2411 im Rahmen ihrer Befugnisse sowieb)im Rahmen der nach Artikel 62 der Verordnung (EU) 2023/2411 vorgesehenen gegenseitigen Amtshilfe und Zusammenarbeit und zur Abwehr von Verstößen gegen die Verordnung (EU) 2023/2411 im Rahmen ihrer Befugnisse sowie im Rahmen der nach Artikel 62 der Verordnung (EU) 2023/2411 vorgesehenen gegenseitigen Amtshilfe und Zusammenarbeit und
+2. an die Behörden und Stellen nach Absatz 1 Satz 2 Nummer 4
+
+a) zur Abwehr von Verstößen gegen die Verordnung (EU) 2023/2411 im Rahmen ihrer Befugnisse sowie
+
+b) im Rahmen der nach Artikel 62 der Verordnung (EU) 2023/2411 vorgesehenen gegenseitigen Amtshilfe und Zusammenarbeit und
 
 3. im Rahmen ihrer Befugnisse an die Bundesnetzagentur in ihrer Funktion als Koordinierungsstelle für digitale Dienste im Sinne des § 14 des Digitale-Dienste-Gesetzes für die Durchsetzung und Überwachung der Verordnung (EU) 2022/2065 in Bezug auf rechtswidrige Online-Inhalte im Sinne des Artikels 60 Absatz 1 der Verordnung (EU) 2023/2411.
+
+Die Behörden und Stellen dürfen die ihnen nach Satz 1 Nummer 2 und 3 übermittelten Daten im Rahmen der Wahrnehmung ihrer Befugnisse zu den jeweils genannten Zwecken erheben und weiterverarbeiten.
 
 ### § 134b — Amtshilfe für Behörden anderer Mitgliedstaaten
 
@@ -1786,6 +2089,8 @@ Für Anträge nach Artikel 2 Absatz 2 und für Anträge nach Artikel 3 Absatz 1 
 3. den nach der Handwerksordnung errichteten Organisationen,
 
 4. den Industrie- und Handelskammern.
+
+§ 14a Absatz 2 und die §§ 18 bis 19a und 19c gelten entsprechend.
 
 (2) § 128 Absatz 2 und 3 gilt für Zuwiderhandlungen gegen Artikel 40 der Verordnung (EU) 2023/2411 entsprechend. Die berechtigte Erzeugervereinigung nach Absatz 1 Satz 3 Nummer 1, in deren Namen die geografische Angabe eingetragen ist, kann die Ansprüche nach Satz 1 mit Zustimmung der berechtigten Erzeuger in deren Namen geltend machen.
 
@@ -1817,11 +2122,25 @@ Die §§ 134 bis 136 und 139 sind auf geografische Angaben für handwerkliche un
 
 2. geografischer Angaben, die auf der Grundlage internationaler Übereinkünfte geschützt sind.
 
+In Rechtsverordnungen nach Satz 1 können insbesondere Vorschriften über
+
+1. die Kennzeichnung der handwerklichen oder industriellen Erzeugnisse,
+
+2. die Berechtigung zum Verwenden der geschützten Bezeichnungen,
+
+3. die Voraussetzungen und das Verfahren bei der Kontrolle im Sinne des Artikels 49 Absatz 2 der Verordnung (EU) 2023/2411 beim innergemeinschaftlichen Verbringen oder bei der Einfuhr oder Ausfuhr oder
+
+4. das Verfahren bei der Kontrolle im Sinne des Artikels 49 Absatz 2 Buchstabe a der Verordnung (EU) 2023/2411 vor und nach Inverkehrbringen
+
+erlassen werden. Rechtsverordnungen nach Satz 1 können auch erlassen werden, wenn die Mitgliedstaaten nach den dort genannten unionsrechtlichen Vorschriften befugt sind, ergänzende Vorschriften zu erlassen.
+
 (2) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung
 
 1. nach Maßgabe des Artikels 45 Absatz 1 Unterabsatz 2 der Verordnung (EU) 2023/2411 vorzusehen, dass und gegebenenfalls welche öffentlichen Stellen und anderen Interessenträger in die Tätigkeit von Erzeugergemeinschaften eingebunden werden, und
 
 2. die Übertragung der Kontrollaufgaben auf eine oder mehrere Produktzertifizierungsstellen oder natürliche Personen nach Artikel 55 der Verordnung (EU) 2023/2411 sowie die Voraussetzungen und das Verfahren der Zulassung dieser Produktzertifizierungsstellen oder natürlichen Personen zu regeln.
+
+Sie sind befugt, die Ermächtigung nach Satz 1 durch Rechtsverordnung ganz oder teilweise auf andere Behörden zu übertragen. Sie teilen dem Deutschen Patent- und Markenamt aktuelle Namen und Kontaktdaten der Kontrollbehörden nach § 134 Absatz 1 und der Produktzertifizierungsstellen und natürlichen Personen nach Artikel 55 Absatz 1 der Verordnung (EU) 2023/2411 mit.
 
 ## Teil 8: Verfahren in Kennzeichenstreitsachen
 
@@ -1835,8 +2154,7 @@ Die §§ 134 bis 136 und 139 sind auf geografische Angaben für handwerkliche un
 
 (4) Von den Kosten, die durch die Mitwirkung eines Patentanwalts in einer Kennzeichenstreitsache entstehen, sind die Gebühren nach § 13 des Rechtsanwaltsvergütungsgesetzes und außerdem die notwendigen Auslagen des Patentanwalts zu erstatten.
 
-### § 141 — Gerichtsstand bei Ansprüchen nach diesem Gesetz
-und dem Gesetz gegen den unlauteren Wettbewerb
+### § 141 — Gerichtsstand bei Ansprüchen nach diesem Gesetz und dem Gesetz gegen den unlauteren Wettbewerb
 
 Ansprüche, welche die in diesem Gesetz geregelten Rechtsverhältnisse betreffen und auf Vorschriften des Gesetzes gegen den unlauteren Wettbewerb gegründet werden, brauchen nicht im Gerichtsstand des § 14 des Gesetzes gegen den unlauteren Wettbewerb geltend gemacht zu werden.
 
@@ -1858,11 +2176,17 @@ Ansprüche, welche die in diesem Gesetz geregelten Rechtsverhältnisse betreffen
 
 2. entgegen § 14 Abs. 2 Satz 1 Nr. 3 ein Zeichen in der Absicht benutzt, die Unterscheidungskraft oder die Wertschätzung einer bekannten Marke auszunutzen oder zu beeinträchtigen,
 
-3. entgegen § 14 Abs. 4 Nr. 1 ein Zeichen anbringt oder entgegen § 14 Abs. 4 Nr. 2 oder 3 eine Aufmachung oder Verpackung oder ein Kennzeichnungsmittel anbietet, in den Verkehr bringt, besitzt, einführt oder ausführt, soweit Dritten die Benutzung des Zeichensa)nach § 14 Abs. 2 Satz 1 Nr. 1 oder 2 untersagt wäre oderb)nach § 14 Abs. 2 Satz 1 Nr. 3 untersagt wäre und die Handlung in der Absicht vorgenommen wird, die Ausnutzung oder Beeinträchtigung der Unterscheidungskraft oder der Wertschätzung einer bekannten Marke zu ermöglichen, nach § 14 Abs. 2 Satz 1 Nr. 1 oder 2 untersagt wäre oder nach § 14 Abs. 2 Satz 1 Nr. 3 untersagt wäre und die Handlung in der Absicht vorgenommen wird, die Ausnutzung oder Beeinträchtigung der Unterscheidungskraft oder der Wertschätzung einer bekannten Marke zu ermöglichen,
+3. entgegen § 14 Abs. 4 Nr. 1 ein Zeichen anbringt oder entgegen § 14 Abs. 4 Nr. 2 oder 3 eine Aufmachung oder Verpackung oder ein Kennzeichnungsmittel anbietet, in den Verkehr bringt, besitzt, einführt oder ausführt, soweit Dritten die Benutzung des Zeichens
+
+a) nach § 14 Abs. 2 Satz 1 Nr. 1 oder 2 untersagt wäre oder
+
+b) nach § 14 Abs. 2 Satz 1 Nr. 3 untersagt wäre und die Handlung in der Absicht vorgenommen wird, die Ausnutzung oder Beeinträchtigung der Unterscheidungskraft oder der Wertschätzung einer bekannten Marke zu ermöglichen,
 
 4. entgegen § 15 Abs. 2 eine Bezeichnung oder ein Zeichen benutzt oder
 
 5. entgegen § 15 Abs. 3 eine Bezeichnung oder ein Zeichen in der Absicht benutzt, die Unterscheidungskraft oder die Wertschätzung einer bekannten geschäftlichen Bezeichnung auszunutzen oder zu beeinträchtigen,
+
+wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
 
 (1a) (weggefallen)
 
@@ -1887,6 +2211,8 @@ Ansprüche, welche die in diesem Gesetz geregelten Rechtsverhältnisse betreffen
 2. ein Zeichen benutzt, wenn wegen der Identität oder Ähnlichkeit des Zeichens mit der Unionsmarke und der Identität oder Ähnlichkeit der durch die Unionsmarke und das Zeichen erfassten Waren oder Dienstleistungen für das Publikum die Gefahr von Verwechslungen besteht, einschließlich der Gefahr, dass das Zeichen mit der Marke gedanklich in Verbindung gebracht wird, oder
 
 3. ein mit der Unionsmarke identisches Zeichen oder ein ähnliches Zeichen für Waren oder Dienstleistungen benutzt, die nicht denen ähnlich sind, für die die Unionsmarke eingetragen ist, wenn diese in der Gemeinschaft bekannt ist und das Zeichen in der Absicht benutzt wird, die Unterscheidungskraft oder die Wertschätzung der Unionsmarke ohne rechtfertigenden Grund in unlauterer Weise auszunutzen oder zu beeinträchtigen,
+
+wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
 
 (2) § 143 Abs. 2 bis 6 gilt entsprechend.
 

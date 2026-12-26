@@ -2,7 +2,8 @@
 
 **Abkürzung:** StromNEV
 **Ausfertigungsdatum:** 2005-07-25
-**Stand:** Die V tritt gem. Art. 15 Abs. 3 G v. 22.12.2023 I Nr. 405 mit Ablauf des 31.12.2028 außer Kraft
+**Stand:** Zuletzt geändert durch Art. 3 G v. 22.12.2023 I Nr. 405
+**Hinweis:** Die V tritt gem. Art. 15 Abs. 3 G v. 22.12.2023 I Nr. 405 mit Ablauf des 31.12.2028 außer Kraft
 
 ---
 
@@ -11,6 +12,69 @@
 Auf Grund des § 24 Satz 1 Nr. 1 bis 3 in Verbindung mit Satz 2 Nr. 1, 2, 4, 6 und 7 sowie Satz 3 und 5 und des § 29 Abs. 3 des Energiewirtschaftsgesetzes vom 7. Juli 2005 (BGBl. I S. 1970) verordnet die Bundesregierung:
 
 ### Inhaltsübersicht
+
+| Teil 1 |  |  |  |
+| --- | --- | --- | --- |
+|  | Allgemeine Bestimmungen |  |  |
+| § 1 | Anwendungsbereich |  |  |
+| § 2 | Begriffsbestimmungen |  |  |
+| § 3 | Grundsätze der Entgeltbestimmung |  |  |
+| § 3a | Ermittlung der umlagefähigen Netzkosten von Offshore-Anbindungsleitungen |  |  |
+| § 3b | Ermittlung der Netzkosten von grenzüberschreitenden Elektrizitätsverbindungsleitungen |  |  |
+| Teil 2 |  |  |  |
+|  | Methode zur Ermittlung der Netzentgelte |  |  |
+|  |  | Abschnitt 1 |  |
+|  |  |  | Kostenartenrechnung |
+| § 4 | Grundsätze der Netzkostenermittlung |  |  |
+| § 5 | Aufwandsgleiche Kostenpositionen |  |  |
+| § 5a | Kostenanerkennung von Zahlungen an Grundstückseigentümer und Nutzungsberechtigte |  |  |
+| § 6 | Kalkulatorische Abschreibungen |  |  |
+| § 6a | Preisindizes zur Ermittlung der Tagesneuwerte |  |  |
+| § 7 | Kalkulatorische Eigenkapitalverzinsung |  |  |
+| § 8 | Kalkulatorische Steuern |  |  |
+| § 9 | Kostenmindernde Erlöse und Erträge |  |  |
+| § 10 | Behandlung von Netzverlusten |  |  |
+| § 11 | Periodenübergreifende Saldierung |  |  |
+|  |  | Abschnitt 2 |  |
+|  |  |  | Kostenstellenrechnung |
+| § 12 | Grundsätze der Kostenverteilung |  |  |
+| § 13 | Kostenstellen |  |  |
+| § 14 | Kostenwälzung |  |  |
+|  |  | Abschnitt 2a |  |
+|  |  |  | Bundeseinheitliche Übertragungsnetzentgelte |
+| § 14a | Bildung bundeseinheitlicher Übertragungsnetzentgelte |  |  |
+| § 14b | Ermittlung der bundeseinheitlichen Übertragungsnetzentgelte |  |  |
+| § 14c | Ausgleich der Mehr- und Mindereinnahmen auf Grund bundeseinheitlicher Übertragungsnetzentgelte |  |  |
+| § 14d | Datenaustausch zur Bildung bundeseinheitlicher Übertragungsnetzentgelte |  |  |
+|  |  | Abschnitt 3 |  |
+|  |  |  | Kostenträgerrechnung |
+| § 15 | Grundsätze der Entgeltermittlung |  |  |
+| § 16 | Gleichzeitigkeitsgrad |  |  |
+| § 17 | Ermittlung der Netzentgelte |  |  |
+| § 18 | Entgelt für dezentrale Einspeisung |  |  |
+| § 19 | Sonderformen der Netznutzung |  |  |
+| § 20 | Verprobung |  |  |
+| § 21 | Netzentgeltbildung bei Anreizregulierung |  |  |
+| Teil 3 |  |  |  |
+|  | (weggefallen) |  |  |
+| § 22 | (weggefallen) |  |  |
+| § 23 | (weggefallen) |  |  |
+| § 24 | (weggefallen) |  |  |
+| § 25 | (weggefallen) |  |  |
+| § 26 | (weggefallen) |  |  |
+| Teil 4 |  |  |  |
+|  | Pflichten der Netzbetreiber |  |  |
+| § 27 | (weggefallen) |  |  |
+| § 28 | Dokumentation |  |  |
+| § 29 | Mitteilungen gegenüber der Regulierungsbehörde |  |  |
+| Teil 5 |  |  |  |
+|  | Sonstige Bestimmungen |  |  |
+| § 30 | Festlegungen der Regulierungsbehörde |  |  |
+| § 31 | Ordnungswidrigkeiten |  |  |
+| § 32 | Übergangsregelungen |  |  |
+| § 32a | (weggefallen) |  |  |
+| § 32b | Übergangsregelung für Kapitalkosten der Offshore-Anbindungsleitungen |  |  |
+| § 33 | Inkrafttreten |  |  |
 
 ## Teil 1: Allgemeine Bestimmungen
 
@@ -26,35 +90,69 @@ Diese Verordnung regelt die Festlegung der Methode zur Bestimmung der Entgelte f
 
 Im Sinne dieser Verordnung ist:
 
-1. Abnahmestelle die Summe aller räumlich und physikalisch zusammenhängenden elektrischen Einrichtungen eines Letztverbrauchers, die sich auf einem in sich abgeschlossenen Betriebsgelände befinden und über einen oder mehrere Entnahmepunkte mit dem Netz des Netzbetreibers verbunden sind;
+1. Abnahmestelle
 
-2. Absatzstruktur die Struktur und Menge der aus einer Netz- oder Umspannebene entnommenen elektrischen Leistung und Arbeit;
+die Summe aller räumlich und physikalisch zusammenhängenden elektrischen Einrichtungen eines Letztverbrauchers, die sich auf einem in sich abgeschlossenen Betriebsgelände befinden und über einen oder mehrere Entnahmepunkte mit dem Netz des Netzbetreibers verbunden sind;
 
-3. Benutzungsdauer der Quotient aus pro Jahr entnommener oder eingespeister elektrischer Arbeit und der in diesem Jahr höchsten Last der Entnahme oder Einspeisung;
+2. Absatzstruktur
+
+die Struktur und Menge der aus einer Netz- oder Umspannebene entnommenen elektrischen Leistung und Arbeit;
+
+3. Benutzungsdauer
+
+der Quotient aus pro Jahr entnommener oder eingespeister elektrischer Arbeit und der in diesem Jahr höchsten Last der Entnahme oder Einspeisung;
 
 3a. (weggefallen)
 
-4. Bezugszeitreihe die Zeitreihe einer Lastgangzählung in Form einer viertelstündlichen registrierenden Leistungsmessung, durch die die gemessenen Ausspeisungen an einer Entnahmestelle ausgewiesen werden;
+4. Bezugszeitreihe
 
-5. Einspeisezeitreihe die Zeitreihe einer Lastgangzählung in Form einer viertelstündlichen registrierenden Lastgangmessung, durch die die gemessenen Einspeisungen an einer Entnahmestelle ausgewiesen werden;
+die Zeitreihe einer Lastgangzählung in Form einer viertelstündlichen registrierenden Leistungsmessung, durch die die gemessenen Ausspeisungen an einer Entnahmestelle ausgewiesen werden;
 
-6. Entnahmestelle der Ort der Entnahme elektrischer Energie aus einer Netz- oder Umspannebene durch Letztverbraucher, Weiterverteiler oder die jeweils nachgelagerte Netz- oder Umspannebene;
+5. Einspeisezeitreihe
 
-7. Jahreshöchstlast der höchste Leistungswert einer oder mehrerer Entnahmen aus einer Netz- oder Umspannebene oder einer oder mehrerer Einspeisungen im Verlauf eines Jahres;
+die Zeitreihe einer Lastgangzählung in Form einer viertelstündlichen registrierenden Lastgangmessung, durch die die gemessenen Einspeisungen an einer Entnahmestelle ausgewiesen werden;
 
-8. Kalkulationsperiode das Geschäftsjahr des Betreibers eines Elektrizitätsübertragungs- oder Elektrizitätsverteilernetzes;
+6. Entnahmestelle
 
-9. Lastgangzeitreihe die Zeitreihe einer Lastgangzählung in Form einer viertelstündlichen registrierenden Leistungsmessung einer Entnahmestelle, bestehend aus den zwei Zeitreihen für beide Energieflussrichtungen (Bezugszeitreihe und Einspeisezeitreihe);
+der Ort der Entnahme elektrischer Energie aus einer Netz- oder Umspannebene durch Letztverbraucher, Weiterverteiler oder die jeweils nachgelagerte Netz- oder Umspannebene;
 
-10. Netzebene die Bereiche von Elektrizitätsversorgungsnetzen, in welchen elektrische Energie in Höchst-, Hoch-, Mittel- oder Niederspannung übertragen oder verteilt wird;
+7. Jahreshöchstlast
 
-11. Netzknoten der räumlich eng begrenzte Teil eines Elektrizitätsversorgungsnetzes, der sich auf einem baulich zusammengehörenden Gebiet befindet und aus a)einem Umspannwerk, einer Umspannanlage, einer Umspannstation, einer Ortsnetzstation oder einer Schaltanlage oderb)einer sonstigen Übergabestelle bei Vorliegen einer den in Buchstabe a genannten Fällen vergleichbaren galvanischen Verbindungbesteht, mit der eine oder mehrere Entnahmestellen verbunden sind; einem Umspannwerk, einer Umspannanlage, einer Umspannstation, einer Ortsnetzstation oder einer Schaltanlage oder einer sonstigen Übergabestelle bei Vorliegen einer den in Buchstabe a genannten Fällen vergleichbaren galvanischen Verbindung
+der höchste Leistungswert einer oder mehrerer Entnahmen aus einer Netz- oder Umspannebene oder einer oder mehrerer Einspeisungen im Verlauf eines Jahres;
 
-12. Umspannebene die Bereiche von Elektrizitätsversorgungsnetzen, in welchen die Spannung elektrischer Energie von Höchst- zu Hochspannung, Hoch- zu Mittelspannung oder Mittel- zu Niederspannung geändert wird;
+8. Kalkulationsperiode
 
-12a. versorgte Fläche in Niederspannung die aus der amtlichen Statistik zur Bodenfläche nach Art der tatsächlichen Nutzung der Statistischen Landesämter ermittelbare Fläche sowie in Mittel- und Hochspannung die geografische Fläche des Netzgebietes;
+das Geschäftsjahr des Betreibers eines Elektrizitätsübertragungs- oder Elektrizitätsverteilernetzes;
 
-13. zeitgleiche Jahreshöchstlast die höchste zeitgleiche Summe der Leistungswerte einer Anzahl von Entnahmen aus einer Netz- oder Umspannebene oder einer Anzahl von Einspeisungen in eine Netz- oder Umspannebene im Verlauf eines Jahres.
+9. Lastgangzeitreihe
+
+die Zeitreihe einer Lastgangzählung in Form einer viertelstündlichen registrierenden Leistungsmessung einer Entnahmestelle, bestehend aus den zwei Zeitreihen für beide Energieflussrichtungen (Bezugszeitreihe und Einspeisezeitreihe);
+
+10. Netzebene
+
+die Bereiche von Elektrizitätsversorgungsnetzen, in welchen elektrische Energie in Höchst-, Hoch-, Mittel- oder Niederspannung übertragen oder verteilt wird;
+
+11. Netzknoten
+
+der räumlich eng begrenzte Teil eines Elektrizitätsversorgungsnetzes, der sich auf einem baulich zusammengehörenden Gebiet befindet und aus
+
+a) einem Umspannwerk, einer Umspannanlage, einer Umspannstation, einer Ortsnetzstation oder einer Schaltanlage oder
+
+b) einer sonstigen Übergabestelle bei Vorliegen einer den in Buchstabe a genannten Fällen vergleichbaren galvanischen Verbindung
+
+besteht, mit der eine oder mehrere Entnahmestellen verbunden sind;
+
+12. Umspannebene
+
+die Bereiche von Elektrizitätsversorgungsnetzen, in welchen die Spannung elektrischer Energie von Höchst- zu Hochspannung, Hoch- zu Mittelspannung oder Mittel- zu Niederspannung geändert wird;
+
+12a. versorgte Fläche
+
+in Niederspannung die aus der amtlichen Statistik zur Bodenfläche nach Art der tatsächlichen Nutzung der Statistischen Landesämter ermittelbare Fläche sowie in Mittel- und Hochspannung die geografische Fläche des Netzgebietes;
+
+13. zeitgleiche Jahreshöchstlast
+
+die höchste zeitgleiche Summe der Leistungswerte einer Anzahl von Entnahmen aus einer Netz- oder Umspannebene oder einer Anzahl von Einspeisungen in eine Netz- oder Umspannebene im Verlauf eines Jahres.
 
 ### § 3 — Grundsätze der Entgeltbestimmung
 
@@ -124,11 +222,19 @@ Die Ermittlung des Umfangs der Netzkosten, die nach § 28e des Energiewirtschaft
 
 3. Aufwandsentschädigungen nach Absatz 5
 
+entrichtet, sind die Zahlungen als Anschaffungs- und Herstellungskosten der Freileitung oder des Erdkabels bei der Bestimmung der Netzkosten zu berücksichtigen, soweit sie im Jahresabschluss aktiviert sind.
+
 (2) Dienstbarkeitsentschädigungen nach Absatz 1 Nummer 1 können nur berücksichtigt werden, wenn
 
 1. in das Grundbuch eine beschränkte persönliche Dienstbarkeit zugunsten des Betreibers von Übertragungsnetzen eingetragen worden ist oder eine vergleichbare Sicherung vorliegt und
 
 2. sie auf Grund einer nach dem 16. Mai 2019 geschlossenen Vereinbarung des Betreibers von Übertragungsnetzen mit dem Grundstückseigentümer entrichtet worden sind; dies ist auch für Zahlungen auf Grund von Vereinbarungen, die vor diesem Zeitpunkt geschlossen wurden, anzuwenden, soweit eine Öffnungsklausel oder Meistbegünstigungsklausel einen rechtlichen Anspruch begründet.
+
+Sie dürfen nur bis zu der folgenden Höhe berücksichtigt werden:
+
+1. bei Höchstspannungsfreileitungen und Gleichstrom-Hochspannungsfreileitungen bis zu 25 Prozent des Verkehrswertes der in Anspruch genommenen Schutzstreifenfläche und
+
+2. bei Höchstspannungserdkabeln und Gleichstrom-Hochspannungserdkabeln bis zu 35 Prozent des Verkehrswertes der in Anspruch genommenen Schutzstreifenfläche.
 
 (3) Zuschläge für eine gütliche Einigung nach Absatz 1 Nummer 2 können nur berücksichtigt werden, wenn die Voraussetzungen nach Absatz 2 Satz 1 erfüllt sind und der Grundstückseigentümer innerhalb von acht Wochen nach erstmaligem Zugang der schriftlichen Angebotsunterlagen durch den Betreiber von Übertragungsnetzen die Dienstbarkeitsbewilligung notariell beglaubigen lässt. Sie dürfen nur bis zu einer Höhe von 75 Prozent der Dienstbarkeitsentschädigung berücksichtigt werden, wobei sie einen Wert von 0,5 Euro pro Quadratmeter der in Anspruch genommenen Schutzstreifenfläche nicht unterschreiten und einen Wert von 2 Euro pro Quadratmeter der in Anspruch genommenen Schutzstreifenfläche nicht übersteigen dürfen.
 
@@ -146,6 +252,8 @@ Die Ermittlung des Umfangs der Netzkosten, die nach § 28e des Energiewirtschaft
 
 2. des fremdfinanzierten Anteils der Altanlagen ist die Summe aller anlagenspezifisch und ausgehend von den jeweiligen, im Zeitpunkt ihrer Errichtung erstmalig aktivierten Anschaffungs- und Herstellungskosten (historische Anschaffungs- und Herstellungskosten) ermittelten Abschreibungsbeträge aller Altanlagen zu bilden und anschließend mit der Fremdkapitalquote zu multiplizieren.
 
+Die Eigenkapitalquote ergibt sich rechnerisch als Quotient aus dem betriebsnotwendigen Eigenkapital und den kalkulatorisch ermittelten Restwerten des betriebsnotwendigen Vermögens zu historischen Anschaffungs- und Herstellungskosten. Die anzusetzende Eigenkapitalquote wird kalkulatorisch für die Berechnung der Netzentgelte auf höchstens 40 Prozent begrenzt. Die Fremdkapitalquote ist die Differenz zwischen 100 Prozent und der Eigenkapitalquote.
+
 (3) Der Tagesneuwert ist der unter Berücksichtigung der technischen Entwicklung maßgebliche Anschaffungswert zum jeweiligen Bewertungszeitpunkt. Die Umrechnung der historischen Anschaffungs- und Herstellungskosten der betriebsnotwendigen Anlagegüter auf Tagesneuwerte zum jeweiligen Stichtag erfolgt unter Verwendung von Indexreihen des Statistischen Bundesamtes nach Maßgabe des § 6a. Im Falle der Elektrizitätsversorgungsnetze in Berlin, Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen können für jene Anlagegüter, deren Errichtung zeitlich vor ihrer erstmaligen Bewertung in Deutscher Mark liegt, die Anschaffungs- und Herstellungskosten unter Verwendung zeitnaher üblicher Anschaffungs- und Herstellungskosten und einer Rückrechnung mittels der anwendbaren Preisindizes ermittelt werden.
 
 (4) Die kalkulatorischen Abschreibungen der Neuanlagen sind ausgehend von den jeweiligen historischen Anschaffungs- und Herstellungskosten nach der linearen Abschreibungsmethode zu ermitteln.
@@ -158,31 +266,59 @@ Die Ermittlung des Umfangs der Netzkosten, die nach § 28e des Energiewirtschaft
 
 ### § 6a — Preisindizes zur Ermittlung der Tagesneuwerte
 
-(1) Bei der Ermittlung der Tagesneuwerte nach § 6 Absatz 3 Satz 2 sind folgende Indexreihen des Statistischen Bundesamtes
+(1) Bei der Ermittlung der Tagesneuwerte nach § 6 Absatz 3 Satz 2 sind folgende Indexreihen des Statistischen Bundesamtes heranzuziehen:
 
 1. für die Anlagengruppe der Grundstücksanlagen und Gebäude der Anlage 1 die Indexreihe Gewerbliche Betriebsgebäude, Bauleistungen am Bauwerk, ohne Umsatzsteuer (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft);
 
-2. für die Anlagengruppe der Kabel der Anlage 1 a)die Indexreihe Ortskanäle, Bauleistungen am Bauwerk (Tiefbau), ohne Umsatzsteuer (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft) mit einem Anteil von 70 Prozent undb)der Index Andere elektrische Leiter für eine Spannung von mehr als 1 000 Volt (Statistisches Bundesamt, Fachserie 17, Index der Erzeugerpreise gewerblicher Produkte) mit einem Anteil von 30 Prozent; die Indexreihe Ortskanäle, Bauleistungen am Bauwerk (Tiefbau), ohne Umsatzsteuer (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft) mit einem Anteil von 70 Prozent und der Index Andere elektrische Leiter für eine Spannung von mehr als 1 000 Volt (Statistisches Bundesamt, Fachserie 17, Index der Erzeugerpreise gewerblicher Produkte) mit einem Anteil von 30 Prozent;
+2. für die Anlagengruppe der Kabel der Anlage 1
 
-3. für die Anlagengruppe der Freileitungen der Anlage 1 a)die Indexreihe Ortskanäle, Bauleistungen am Bauwerk (Tiefbau), ohne Umsatzsteuer (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft) mit einem Anteil von 50 Prozent,b)der Index Andere elektrische Leiter für eine Spannung von mehr als 1 000 Volt (Statistisches Bundesamt, Fachserie 17, Index der Erzeugerpreise gewerblicher Produkte) mit einem Anteil von 15 Prozent undc)der Index Türme und Gittermaste, aus Eisen oder Stahl (Statistisches Bundesamt, Fachserie 17, Index der Erzeugerpreise gewerblicher Produkte) mit einem Anteil von 35 Prozent; die Indexreihe Ortskanäle, Bauleistungen am Bauwerk (Tiefbau), ohne Umsatzsteuer (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft) mit einem Anteil von 50 Prozent, der Index Andere elektrische Leiter für eine Spannung von mehr als 1 000 Volt (Statistisches Bundesamt, Fachserie 17, Index der Erzeugerpreise gewerblicher Produkte) mit einem Anteil von 15 Prozent und der Index Türme und Gittermaste, aus Eisen oder Stahl (Statistisches Bundesamt, Fachserie 17, Index der Erzeugerpreise gewerblicher Produkte) mit einem Anteil von 35 Prozent;
+a) die Indexreihe Ortskanäle, Bauleistungen am Bauwerk (Tiefbau), ohne Umsatzsteuer (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft) mit einem Anteil von 70 Prozent und
 
-4. für die Anlagengruppe der Stationen der Anlage 1 a)die Indexreihe Ortskanäle, Bauleistungen am Bauwerk (Tiefbau), ohne Umsatzsteuer (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft) mit einem Anteil von 35 Prozent undb)der Index für Erzeugerpreise gewerblicher Produkte gesamt (ohne Mineralölerzeugnisse) (Statistisches Bundesamt, Fachserie 17, Index der Erzeugerpreise gewerblicher Produkte) mit einem Anteil von 65 Prozent; die Indexreihe Ortskanäle, Bauleistungen am Bauwerk (Tiefbau), ohne Umsatzsteuer (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft) mit einem Anteil von 35 Prozent und der Index für Erzeugerpreise gewerblicher Produkte gesamt (ohne Mineralölerzeugnisse) (Statistisches Bundesamt, Fachserie 17, Index der Erzeugerpreise gewerblicher Produkte) mit einem Anteil von 65 Prozent;
+b) der Index Andere elektrische Leiter für eine Spannung von mehr als 1 000 Volt (Statistisches Bundesamt, Fachserie 17, Index der Erzeugerpreise gewerblicher Produkte) mit einem Anteil von 30 Prozent;
+
+3. für die Anlagengruppe der Freileitungen der Anlage 1
+
+a) die Indexreihe Ortskanäle, Bauleistungen am Bauwerk (Tiefbau), ohne Umsatzsteuer (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft) mit einem Anteil von 50 Prozent,
+
+b) der Index Andere elektrische Leiter für eine Spannung von mehr als 1 000 Volt (Statistisches Bundesamt, Fachserie 17, Index der Erzeugerpreise gewerblicher Produkte) mit einem Anteil von 15 Prozent und
+
+c) der Index Türme und Gittermaste, aus Eisen oder Stahl (Statistisches Bundesamt, Fachserie 17, Index der Erzeugerpreise gewerblicher Produkte) mit einem Anteil von 35 Prozent;
+
+4. für die Anlagengruppe der Stationen der Anlage 1
+
+a) die Indexreihe Ortskanäle, Bauleistungen am Bauwerk (Tiefbau), ohne Umsatzsteuer (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft) mit einem Anteil von 35 Prozent und
+
+b) der Index für Erzeugerpreise gewerblicher Produkte gesamt (ohne Mineralölerzeugnisse) (Statistisches Bundesamt, Fachserie 17, Index der Erzeugerpreise gewerblicher Produkte) mit einem Anteil von 65 Prozent;
 
 5. für alle übrigen Anlagengruppen, mit Ausnahme der Anlagengruppe I.1. Grundstücke der Anlage 1, die Indexreihe für Erzeugerpreise gewerblicher Produkte gesamt (ohne Mineralölerzeugnisse) (Statistisches Bundesamt, Fachserie 17, Index der Erzeugerpreise gewerblicher Produkte).
 
 (2) Sofern die in Absatz 1 genannten Indexreihen des Statistischen Bundesamtes nicht für den notwendigen Zeitraum der Vergangenheit verfügbar sind, sind der Ermittlung der Tagesneuwerte Ersatzindexreihen zu Grunde zu legen, die mit den in Absatz 1 genannten Indexreihen zu verketten sind. Die Verkettungsfaktoren ergeben sich jeweils aus der Division des am weitesten in der Vergangenheit liegenden Indexwertes der Indexreihe nach Absatz 1 durch den Indexwert der Ersatzindexreihe für dasselbe Beobachtungsjahr. Es sind folgende Ersatzindexreihen heranzuziehen:
 
-1. für die Indexreihe Gewerbliche Betriebsgebäude, Bauleistungen am Bauwerk, ohne Umsatzsteuer a)für den Zeitraum von 1958 bis 1968 die Indexreihe Gewerbliche Betriebsgebäude, Bauleistungen am Bauwerk, mit Umsatzsteuer (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft) undb)für den Zeitraum vor 1958 die Indexreihe Wiederherstellungswerte für 1913/1914 erstellte Wohngebäude (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft); für den Zeitraum von 1958 bis 1968 die Indexreihe Gewerbliche Betriebsgebäude, Bauleistungen am Bauwerk, mit Umsatzsteuer (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft) und für den Zeitraum vor 1958 die Indexreihe Wiederherstellungswerte für 1913/1914 erstellte Wohngebäude (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft);
+1. für die Indexreihe Gewerbliche Betriebsgebäude, Bauleistungen am Bauwerk, ohne Umsatzsteuer
 
-2. für die Indexreihe Ortskanäle, Bauleistungen am Bauwerk (Tiefbau) ohne Umsatzsteuer a)für den Zeitraum von 1958 bis 1968 die Indexreihe Ortskanäle, Bauleistungen am Bauwerk (Tiefbau), mit Umsatzsteuer (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft) undb)für den Zeitraum vor 1958 die Indexreihe Wiederherstellungswerte für 1913/1914 erstellte Wohngebäude (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft); für den Zeitraum von 1958 bis 1968 die Indexreihe Ortskanäle, Bauleistungen am Bauwerk (Tiefbau), mit Umsatzsteuer (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft) und für den Zeitraum vor 1958 die Indexreihe Wiederherstellungswerte für 1913/1914 erstellte Wohngebäude (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft);
+a) für den Zeitraum von 1958 bis 1968 die Indexreihe Gewerbliche Betriebsgebäude, Bauleistungen am Bauwerk, mit Umsatzsteuer (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft) und
+
+b) für den Zeitraum vor 1958 die Indexreihe Wiederherstellungswerte für 1913/1914 erstellte Wohngebäude (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft);
+
+2. für die Indexreihe Ortskanäle, Bauleistungen am Bauwerk (Tiefbau) ohne Umsatzsteuer
+
+a) für den Zeitraum von 1958 bis 1968 die Indexreihe Ortskanäle, Bauleistungen am Bauwerk (Tiefbau), mit Umsatzsteuer (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft) und
+
+b) für den Zeitraum vor 1958 die Indexreihe Wiederherstellungswerte für 1913/1914 erstellte Wohngebäude (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft);
 
 3. für die Indexreihe Erzeugerpreise gewerblicher Produkte gesamt (ohne Mineralölerzeugnisse) für den Zeitraum vor 1976 die Indexreihe Erzeugerpreise gewerblicher Produkte gesamt (Statistisches Bundesamt, Fachserie 17, Index der Erzeugerpreise gewerblicher Produkte);
 
-4. für die Indexreihe Andere elektrische Leiter für eine Spannung von mehr als 1 000 Volt für den Zeitraum vor 1995 a)die Indexreihe Kabel für die Anlagengruppe Kabel (Statistisches Bundesamt, Fachserie 17, Index der Erzeugnisse gewerblicher Produkte) undb)für die Anlagengruppe Freileitungen die Indexreihe Isolierte Drähte und Leitungen (Statistisches Bundesamt, Fachserie 17, Index der Erzeugerpreise gewerblicher Produkte); die Indexreihe Kabel für die Anlagengruppe Kabel (Statistisches Bundesamt, Fachserie 17, Index der Erzeugnisse gewerblicher Produkte) und für die Anlagengruppe Freileitungen die Indexreihe Isolierte Drähte und Leitungen (Statistisches Bundesamt, Fachserie 17, Index der Erzeugerpreise gewerblicher Produkte);
+4. für die Indexreihe Andere elektrische Leiter für eine Spannung von mehr als 1 000 Volt für den Zeitraum vor 1995
+
+a) die Indexreihe Kabel für die Anlagengruppe Kabel (Statistisches Bundesamt, Fachserie 17, Index der Erzeugnisse gewerblicher Produkte) und
+
+b) für die Anlagengruppe Freileitungen die Indexreihe Isolierte Drähte und Leitungen (Statistisches Bundesamt, Fachserie 17, Index der Erzeugerpreise gewerblicher Produkte);
 
 5. für die Indexreihe Türme und Gittermaste, aus Eisen oder Stahl, für den Zeitraum vor 1976 die Indexreihe Fertigteilbauten überwiegend aus Metall, Konstruktionen aus Stahl und Aluminium (Statistisches Bundesamt, Fachserie 17, Index der Erzeugerpreise gewerblicher Produkte).
 
 (3) Der Tagesneuwert im Basisjahr eines im Jahr t angeschafften Anlagegutes ergibt sich durch die Multiplikation des Indexfaktors des Jahres t mit den historischen Anschaffungs- und Herstellungskosten. Der Indexfaktor des Jahres t ergibt sich aus dem Quotienten des Indexwertes des Basisjahrs und dem Indexwert des Jahres t und ist auf vier Nachkommastellen zu runden.
+
+Amtlicher Hinweis: Zu beziehen beim Statistischen Bundesamt, Gustav-Stresemann-Ring 11, 65189 Wiesbaden; auch zu beziehen über www.destatis.de.
 
 ### § 7 — Kalkulatorische Eigenkapitalverzinsung
 
@@ -195,6 +331,8 @@ Die Ermittlung des Umfangs der Netzkosten, die nach § 28e des Energiewirtschaft
 3. kalkulatorischen Restwerte des Sachanlagevermögens der betriebsnotwendigen Neuanlagen bewertet zu historischen Anschaffungs- und Herstellungskosten und
 
 4. Bilanzwerte der betriebsnotwendigen Finanzanlagen und Bilanzwerte des betriebsnotwendigen Umlaufvermögens unter Abzug des Steueranteils der Sonderposten mit Rücklageanteil
+
+und unter Abzug des Abzugskapitals und des verzinslichen Fremdkapitals. Grundstücke sind zu Anschaffungskosten anzusetzen. Es ist jeweils der Mittelwert aus Jahresanfangs- und Jahresendbestand anzusetzen. Soweit das nach Satz 2 ermittelte betriebsnotwendige Eigenkapital einen Anteil von 40 Prozent des sich aus der Summe der Werte nach Satz 2 Nr. 1 bis 4 ergebenden betriebsnotwendigen Vermögens übersteigt, ist der übersteigende Anteil dieses Eigenkapitals gemäß Absatz 7 zu verzinsen.
 
 (2) Als Abzugskapital ist das zinslos zur Verfügung stehende Kapital zu behandeln. Es ist jeweils der Mittelwert aus Jahresanfangs- und Jahresendbestand der folgenden Positionen anzusetzen:
 
@@ -228,6 +366,8 @@ Die Ermittlung des Umfangs der Netzkosten, die nach § 28e des Energiewirtschaft
 
 2. Umlaufsrenditen inländischer Inhaberschuldverschreibungen – Anleihen von Unternehmen (Nicht-MFIs).
 
+Bei der Bestimmung des gewichteten Durchschnitts wird der Durchschnitt der Umlaufsrenditen nach Satz 1 Nummer 1 einfach gewichtet und der Durchschnitt der Umlaufsrenditen nach Satz 1 Nummer 2 zweifach gewichtet. Weitere Zuschläge sind unzulässig.
+
 ### § 8 — Kalkulatorische Steuern
 
 Im Rahmen der Ermittlung der Netzkosten kann die dem Netzbereich sachgerecht zuzuordnende Gewerbesteuer als kalkulatorische Kostenposition in Ansatz gebracht werden.
@@ -246,6 +386,8 @@ Im Rahmen der Ermittlung der Netzkosten kann die dem Netzbereich sachgerecht zuz
 
 5. sonstige Erträge und Erlöse
 
+der netzbezogenen Gewinn- und Verlustrechnung zu entnehmen sind, von den Netzkosten in Abzug zu bringen. Einnahmen nach § 140 des Telekommunikationsgesetzes sind sachlich nicht dem Netzbetrieb zuzurechnen. Die von stromverbrauchenden Anschlussnehmern entrichteten Baukostenzuschüsse sind über eine Dauer von 20 Jahren linear aufzulösen und jährlich netzkostenmindernd anzusetzen.
+
 (2) Baukostenzuschüsse, die im Zusammenhang mit der Errichtung eines Anschlusses für die Einspeisung elektrischer Energie entrichtet wurden, sind anschlussindividuell über die Dauer von 20 Jahren linear aufzulösen.
 
 (3) Einnahmen aus der Zuweisung der auf den Verbindungsleitungen zwischen nationalen Übertragungsnetzen verfügbaren Kapazitäten sowie die Verwendung dieser Einnahmen sind durch den jeweiligen Übertragungsnetzbetreiber schriftlich zu dokumentieren.
@@ -263,6 +405,8 @@ Sofern die Netzentgelte nicht im Wege der Anreizregulierung nach § 21a des Ener
 1. den in dieser Kalkulationsperiode aus Netzentgelten erzielten Erlösen und
 
 2. den für diese Kalkulationsperiode nach Abschnitt 1 des Teils 2 zu Grunde gelegten Netzkosten
+
+zu ermitteln. Liegen die Erlöse nach Satz 1 Nr. 1 über den Kosten nach Satz 1 Nr. 2, ist der Differenzbetrag zuzüglich einer Verzinsung des durchschnittlich gebundenen Betrages mit einem angemessenen Zinssatz kostenmindernd in Ansatz zu bringen. Liegen die Erlöse nach Satz 1 Nr. 1 unter den Kosten nach Satz 1 Nr. 2, kann der Differenzbetrag zuzüglich einer Verzinsung des durchschnittlichen Differenzbetrages mit einem angemessenen Zinssatz kostenerhöhend in Ansatz gebracht werden. Eine Saldierung erfolgt jeweils über die drei folgenden Kalkulationsperioden. Der durchschnittlich gebundene Betrag nach Satz 2 ist die Hälfte der Differenz aus den erzielten Erlösen nach Satz 1 Nr. 1 und den zu deckenden Kosten nach Satz 1 Nr. 2. Der durchschnittliche Differenzbetrag nach Satz 3 ist die Hälfte der Differenz aus den zu deckenden Kosten nach Satz 1 Nr. 2 und den erzielten Erlösen nach Satz 1 Nr. 1.
 
 ## Abschnitt 2: Kostenstellenrechnung
 
@@ -342,6 +486,12 @@ Die Betreiber von Übertragungsnetzen mit Regelzonenverantwortung haben zur Ermi
 
 4. entweder Bestandteil desselben Netzknotens sind oder bei Vorliegen einer kundenseitigen galvanischen Verbindung an das Elektrizitätsversorgungsnetz angeschlossen sind.
 
+Im Übrigen ist ein Pooling mehrerer Entnahmestellen unzulässig. Das Vorliegen der in Satz 1 genannten Voraussetzungen hat der Netznutzer nachzuweisen. Das Pooling erfolgt
+
+1. im Falle des Satzes 1 Nummer 4 erste Alternative durch eine zeitgleiche und vorzeichengerechte Addition (Saldierung) der Lastgangzeitreihen der Entnahmestellen innerhalb des zeitgleichen Messintervalls der Lastgangzählung oder
+
+2. im Falle des Satzes 1 Nummer 4 zweite Alternative durch eine zeitgleiche Addition der richtungsgleichen Lastgangzeitreihen der einzelnen Entnahmestellen innerhalb des zeitgleichen Messintervalls der Lastgangzählung.
+
 Abweichend von Satz 4 Nummer 2 erfolgt ein Pooling durch Saldierung nach Satz 4 Nummer 1 auch im Falle des Satzes 1 Nummer 4 zweite Alternative, wenn ein Transit vorliegt. Ein Transit ist gegeben, wenn innerhalb des zeitgleichen Messintervalls der Lastgangzählung dieselbe Energiemenge aus einer Entnahmestelle entnommen und zumindest teilweise über eine andere, galvanisch verbundene Entnahmestelle abgegeben wird.
 
 (3) Zur Ermittlung der jeweiligen Netzentgelte einer Netz- oder Umspannebene in Form von Leistungs- und Arbeitspreisen werden die nach § 16 Abs. 1 ermittelten leistungsbezogenen Gesamtjahreskosten mit den Parametern der nach Anlage 4 ermittelten Geradengleichungen des Gleichzeitigkeitsgrades nach § 16 Absatz 2 Satz 1 oder im Fall der bundeseinheitlichen Übertragungsnetzentgelte nach § 16 Absatz 2 Satz 2 multipliziert.
@@ -374,6 +524,8 @@ Abweichend von Satz 4 Nummer 2 erfolgt ein Pooling durch Saldierung nach Satz 4 
 
 3. aus KWK-Anlagen nach § 8a Absatz 1 des Kraft-Wärme-Kopplungsgesetzes gefördert wird.
 
+Netzbetreiber sind den Betreibern dezentraler Erzeugungsanlagen gleichzustellen, sofern sie in ein vorgelagertes Netz einspeisen und dort Netzentgelte in weiter vorgelagerten Netzebenen vermeiden.
+
 (2) Die dem Entgelt für dezentrale Einspeisung zu Grunde liegenden vermiedenen gewälzten Kosten der vorgelagerten Netz- oder Umspannebenen werden für jede Netz- und Umspannebene einzeln ermittelt. Maßgeblich sind die tatsächliche Vermeidungsarbeit in Kilowattstunden, die tatsächliche Vermeidungsleistung in Kilowatt und die Netzentgelte der vorgelagerten Netz- oder Umspannebene nach Maßgabe des § 120 Absatz 2 bis 6 des Energiewirtschaftsgesetzes. Bei der Ermittlung nach den Sätzen 1 und 2 sind die für die einzelnen Übertragungsnetzbetreiber in Anlage 4a angegebenen Werte zugrunde zu legen. Die Vermeidungsarbeit ist unter Berücksichtigung der Netzverluste der jeweiligen Netz- oder Umspannebene die Differenz zwischen der durch Letztverbraucher, Weiterverteiler und nachgelagerte Netz- oder Umspannebene entnommenen elektrischen Energie in Kilowattstunden und der aus der vorgelagerten Netz- oder Umspannebene entnommenen elektrischen Energie in Kilowattstunden. Die Vermeidungsleistung ist die Differenz zwischen der zeitgleichen Jahreshöchstlast aller Entnahmen aus der Netz- oder Umspannebene und der maximalen Bezugslast dieses Jahres aus der vorgelagerten Netz- oder Umspannebene in Kilowatt.
 
 (3) Die Aufteilung der nach Absatz 2 ermittelten vermiedenen Kosten der jeweils vorgelagerten Netz- oder Umspannebenen auf die einzelnen dezentralen Einspeisungen hat sachgerecht nach individueller Vermeidungsarbeit und Vermeidungsleistung zu erfolgen. Betreiber, die aus dezentralen Erzeugungsanlagen einspeisen, welche keinen überwiegenden Anteil an der Vermeidungsleistung haben, können zwischen einer Berechnung auf Basis ihrer tatsächlichen Vermeidungsleistung und einem alternativen Verfahren, welches ihre Vermeidungsleistung verstetigt, wählen. Bei dezentralen Einspeisungen ohne Lastgangmessung ist grundsätzlich nur die Vermeidungsarbeit zu berücksichtigen.
@@ -393,6 +545,8 @@ Abweichend von Satz 4 Nummer 2 erfolgt ein Pooling durch Saldierung nach Satz 4 
 2. 15 Prozent des veröffentlichten Netzentgeltes, im Falle einer Benutzungsstundenzahl von mindestens 7 500 Stunden im Jahr oder
 
 3. 10 Prozent des veröffentlichten Netzentgeltes, im Falle einer Benutzungsstundenzahl von mindestens 8 000 Stunden im Jahr.
+
+Die Bemessung des nach den Sätzen 2 und 3 gebildeten individuellen Netzentgeltes hat den Beitrag des Letztverbrauchers zu einer Senkung oder zu einer Vermeidung der Erhöhung der Kosten der Netz- oder Umspannebene, an die der Letztverbraucher angeschlossen ist, widerzuspiegeln. Die Vereinbarung individueller Netzentgelte nach den Sätzen 1 bis 4 bedarf der Genehmigung der Regulierungsbehörde. Die Genehmigung ist in der Regel bis zum Ende einer Regulierungsperiode im Sinne des § 3 der Anreizregulierungsverordnung vom 29. Oktober 2007 (BGBl. I S. 2529), die zuletzt durch Artikel 4 der Verordnung vom 14. August 2013 (BGBl. I S. 3250) geändert worden ist, in der jeweils geltenden Fassung, zu befristen. Hat die Regulierungsbehörde durch Festlegung nach § 29 Absatz 1 des Energiewirtschaftsgesetzes die Kriterien der sachgerechten Ermittlung individueller Netzentgelte nach den Sätzen 1 bis 4 konkretisiert, genügt eine schriftliche Anzeige der getroffenen Vereinbarung eines individuellen Netzentgeltes gegenüber der Regulierungsbehörde. Ist im Falle von Satz 7 die gegenüber der Regulierungsbehörde angezeigte getroffene Vereinbarung individueller Netzentgelte rechtswidrig, insbesondere da sie nicht die Voraussetzungen der Sätze 1 bis 4 sowie der Festlegung der Regulierungsbehörde nach Satz 7 erfüllt oder im Hinblick auf ihre Rechtsfolgen von den Regelungen der Sätze 1 bis 4 abweicht, so kann die Regulierungsbehörde die angezeigte getroffene Vereinbarung individueller Netzentgelte untersagen. Die Regulierungsbehörde kann den Vertragsparteien alle Maßnahmen aufgeben, die erforderlich sind, um die festgestellten Zuwiderhandlungen wirksam abzustellen. § 33 des Energiewirtschaftsgesetzes ist anzuwenden. Die Antragstellung für die Erteilung der Genehmigung nach Satz 5 sowie die Anzeigeerstattung nach Satz 7 haben durch den Letztverbraucher zu erfolgen. Der Letztverbraucher hat der Regulierungsbehörde mit dem Antrag oder der Anzeige alle zur Beurteilung der Voraussetzungen der Sätze 1 bis 3 erforderlichen Unterlagen vorzulegen; der Netzbetreiber hat diese dem Letztverbraucher unverzüglich zur Verfügung zu stellen. Die Betreiber von Übertragungsnetzen haben entgangene Erlöse, die aus individuellen Netzentgelten nach den Sätzen 1 und 2 resultieren, nachgelagerten Betreibern von Elektrizitätsverteilnetzen zu erstatten. Sie haben diese Zahlungen sowie eigene entgangene Erlöse aus individuellen Netzentgelten nach den Sätzen 1 und 2 durch Verrechnung untereinander auszugleichen. Die Kosten nach den Sätzen 13 und 14 können als Aufschlag auf die Netzentgelte anteilig auf die Letztverbraucher umgelegt werden; die §§ 26, 28 und 30 des Kraft-Wärme-Kopplungsgesetzes vom 21. Dezember 2015 (BGBl. I S. 2498), das durch Artikel 14 des Gesetzes vom 29. August 2016 (BGBl. I S. 2034) geändert worden ist, sind entsprechend anzuwenden mit der Maßgabe, dass sich das Netzentgelt für selbstverbrauchte Strombezüge, die über 1 Gigawattstunde hinausgehen, an dieser Abnahmestelle höchstens um 0,05 Cent je Kilowattstunde und für Unternehmen des produzierenden Gewerbes, deren Stromkosten für selbstverbrauchten Strom im vorangegangenen Geschäftsjahr 4 Prozent des Umsatzes im Sinne von § 277 Absatz 1 des Handelsgesetzbuches übersteigen, für die über 1 Gigawattstunde hinausgehenden selbstverbrauchten Strombezüge um höchstens 0,025 Cent je Kilowattstunde erhöhen. Die §§ 21, 45 und 46 des Energiefinanzierungsgesetzes sind im Rahmen der Erhebung des Aufschlags nach Satz 15 entsprechend anzuwenden. Der Umlagemechanismus nach Satz 15 ist erstmalig zum 1. Januar 2012 anzuwenden. Die Vereinbarung eines individuellen Netzentgeltes erfolgt unter dem Vorbehalt, dass die jeweiligen Voraussetzungen nach den Sätzen 1 bis 4 tatsächlich erfüllt werden. Ist dies nicht der Fall, erfolgt die Abrechnung der Netznutzung nach den angesichts der tatsächlich eingetretenen Verhältnisse zulässigen Netzentgelten.
 
 (3) Sofern ein Netznutzer sämtliche in einer Netz- oder Umspannebene oberhalb der Umspannung von Mittel- zu Niederspannung von ihm genutzten Betriebsmittel ausschließlich selbst nutzt, ist zwischen dem Betreiber dieser Netz- oder Umspannebene und dem Netznutzer für diese singulär genutzten Betriebsmittel gesondert ein angemessenes Entgelt festzulegen. Das Entgelt orientiert sich an den individuell zurechenbaren Kosten der singulär genutzten Betriebsmittel dieser Netz- oder Umspannebene unter Beachtung der in § 4 dargelegten Grundsätze. Diese Kosten sind auf Verlangen des Netznutzers durch den Netzbetreiber nachzuweisen. Der Letztverbraucher ist bezüglich seines Entgelts im Übrigen so zu stellen, als sei er direkt an die vorgelagerte Netz- oder Umspannebene angeschlossen.
 
@@ -447,6 +601,8 @@ Abweichend von Satz 4 Nummer 2 erfolgt ein Pooling durch Saldierung nach Satz 4 
 4. einen Anhang und
 
 5. den vollständigen Prüfungsbericht des Wirtschaftsprüfers zum Jahresabschluss nebst allen zugehörigen Ergänzungsbänden.
+
+Die Angaben nach Satz 2 Nr. 1 und 2 müssen einen sachkundigen Dritten in die Lage versetzen, ohne weitere Informationen die Ermittlung der Netzentgelte vollständig nachzuvollziehen. Der Bericht ist zehn Jahre aufzubewahren.
 
 (2) Der zu dem Bericht nach Absatz 1 Satz 2 Nr. 4 zu erstellende Anhang muss enthalten:
 
@@ -576,25 +732,116 @@ Die Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage 1 — (zu § 6 Abs. 5 Satz 1)
+### Anlage 1 — (zu § 6 Abs. 5 Satz 1) Betriebsgewöhnliche Nutzungsdauern
 
-### Anlage 2 — (zu § 13)
+(Fundstelle: BGBl. I 2005, 2236 - 2237; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-1. Hauptkostenstelle "Systemdienstleistungen"1.1Nebenkostenstelle "Regelenergie": Kosten für Primärregelleistung und -arbeit sowie für die Vorhaltung von Sekundärregelleistung und Minutenreserveleistung;1.2Nebenkostenstelle "Systemführung": Kosten der Betriebsführung der Regelzone (einschließlich Messstellenbetrieb zwischen Betreibern von Elektrizitätsversorgungsnetzen), soweit sie nicht direkt den Bilanzkreisverantwortlichen in Rechnung gestellt werden können. Nebenkostenstelle "Regelenergie": Kosten für Primärregelleistung und -arbeit sowie für die Vorhaltung von Sekundärregelleistung und Minutenreserveleistung; Nebenkostenstelle "Systemführung": Kosten der Betriebsführung der Regelzone (einschließlich Messstellenbetrieb zwischen Betreibern von Elektrizitätsversorgungsnetzen), soweit sie nicht direkt den Bilanzkreisverantwortlichen in Rechnung gestellt werden können.
+| Anlagengruppen | Spanne (Jahre) |  |  |
+| --- | --- | --- | --- |
+| I. | Allgemeine Anlagen |  |  |
+|  | 1. | Grundstücke | 0 |
+| 2. | Grundstücksanlagen, Bauten für Transportwesen | 25-35 |  |
+| 3. | Betriebsgebäude | 50-60 |  |
+| 4. | Verwaltungsgebäude | 60-70 |  |
+| 5. | Gleisanlagen, Eisenbahnwagen | 23-27 |  |
+| 6. | Geschäftsausstattung (ohne EDV, Werkzeuge/Geräte); Vermittlungseinrichtungen | 8-10 |  |
+| 7. | Werkzeuge/Geräte | 14-18 |  |
+| 8. | Lagereinrichtung | 14-25 |  |
+| 9. | EDV-Anlagen |  |  |
+| - Hardware | 4-8 |  |  |
+| - Software | 3-5 |  |  |
+| 10. | Fahrzeuge |  |  |
+| - Leichtfahrzeuge | 5 |  |  |
+| - Schwerfahrzeuge | 8 |  |  |
+| II. | Erzeugungsanlagen |  |  |
+|  | 1. | Dampfkraftwerksanlagen | 20-25 |
+| 2. | Kernkraftwerksanlagen | 20-25 |  |
+| 3. | Wasserkraftwerksanlagen |  |  |
+| - Staustrecken | 50-70 |  |  |
+| - Wehranlagen, Einlaufbecken | 40-50 |  |  |
+| - Bauten für Transportwesen | 30-35 |  |  |
+| - Maschinen und Generatoren | 20-25 |  |  |
+| - Kraftwerksnetzanlagen | 20-25 |  |  |
+| - sonstige Anlagen der Wasserbauten | 25-30 |  |  |
+| 4. | Notstromaggregate | 13-17 |  |
+| 5. | andere Kraftwerksanlagen | 20-25 |  |
+| 6. | nachträglich eingebaute Umweltschutzanlagen | 10-15 |  |
+| III. | Fortleitungs- und Verteilungsanlagen |  |  |
+|  | 1. | Netzanlagen für Hochspannungsübertragung |  |
+| 1.1 | Leitungsnetze |  |  |
+| - Freileitung 110-380 kV | 40-50 |  |  |
+| - Kabel 220 kV | 40-50 |  |  |
+| - Kabel 110 kV | 40-50 |  |  |
+| 1.2 | Stationseinrichtungen und Hilfsanlagen inklusive Trafo und Schalter | 35-45 |  |
+| 1.3 | Schutz-, Mess- und Überspannungsschutzeinrichtungen, Fernsteuer-, Fernmelde-, *P Fernmess- *PE und Automatikanlagen sowie Rundsteueranlagen einschließlich Kopplungs-,Trafo- und Schaltanlagen | 25-30 |  |
+| 1.4 | Anlagen zur Offshore-Netzanbindung | 20 |  |
+| 1.5 | Sonstiges | 20-30 |  |
+| 2. | Netzanlagen des Verteilungsbetriebs |  |  |
+| 2.1 | Mittelspannungsnetz |  |  |
+| - Kabel | 40-45 |  |  |
+| - Freileitungen | 30-40 |  |  |
+| 2.2 | Niederspannungsnetz |  |  |
+| - Kabel 1 kV | 40-45 |  |  |
+| - Freileitungen 1 kV | 30-40 |  |  |
+| 2.3 | Stationen mit elektrischen Einrichtungen: |  |  |
+| - 380/220/110/30/10 kV-Stationen | 25-35 |  |  |
+| - Hauptverteilerstationen | 25-35 |  |  |
+| - Ortsnetzstationen | 30-40 |  |  |
+| - Kundenstationen | 30-40 |  |  |
+| - Stationsgebäude | 30-50 |  |  |
+| - Allgemeine Stationseinrichtungen, Hilfsanlagen | 25-30 |  |  |
+| - ortsfeste Hebezeuge und Lastenaufzüge einschließlich Laufschienen, Außenbeleuchtung in Umspann- und Schaltanlagen | 25-30 |  |  |
+| - Schalteinrichtungen | 30-35 |  |  |
+| - Rundsteuer-, Fernsteuer-, Fernmelde-, Fernmess-, Automatikanlagen, Strom- und Spannungswandler, Netzschutzeinrichtungen | 25-30 |  |  |
+| 2.4 | Abnehmeranschlüsse |  |  |
+| - Kabel | 35-45 |  |  |
+| - Freileitungen | 30-35 |  |  |
+| 2.5 | Ortsnetz-Transformatoren, Kabelverteilerschränke | 30-35 |  |
+| 2.6 | Zähler, Messeinrichtungen, Uhren, TFR-Empfänger | 20-25 |  |
+| 2.7 | Telefonleitungen | 30-40 |  |
+| 2.8 | fahrbare Stromaggregate | 15-25 |  |
+| 2.9 | moderne Messeinrichtungen | 13-18 |  |
+| 2.10 | Smart-Meter-Gateway | 8-13 |  |
 
-2. Hauptkostenstelle "Höchstspannungsnetz 380 und 220 Kilovolt"2.1Nebenkostenstelle "Höchstspannungsleitungsnetz": Kosten der Höchstspannungsleitungen;2.2Nebenkostenstelle "Höchstspannungsanlagen": Kosten der Schaltanlagen der Höchstspannung in den Umspannwerken; Kosten der 380/220-Kilovolt-Umspannung; anteilige Berücksichtigung der zu den Schaltanlagen gehörigen Sekundärtechnik, Gebäude und Grundstücke. Nebenkostenstelle "Höchstspannungsleitungsnetz": Kosten der Höchstspannungsleitungen; Nebenkostenstelle "Höchstspannungsanlagen": Kosten der Schaltanlagen der Höchstspannung in den Umspannwerken; Kosten der 380/220-Kilovolt-Umspannung; anteilige Berücksichtigung der zu den Schaltanlagen gehörigen Sekundärtechnik, Gebäude und Grundstücke.
+### Anlage 2 — (zu § 13) Haupt- und Nebenkostenstellen
+
+Fundstelle des Originaltextes: BGBl. I 2005, 2238 - 2239
+
+1. Hauptkostenstelle "Systemdienstleistungen"
+
+1.1 Nebenkostenstelle "Regelenergie": Kosten für Primärregelleistung und -arbeit sowie für die Vorhaltung von Sekundärregelleistung und Minutenreserveleistung;
+
+1.2 Nebenkostenstelle "Systemführung": Kosten der Betriebsführung der Regelzone (einschließlich Messstellenbetrieb zwischen Betreibern von Elektrizitätsversorgungsnetzen), soweit sie nicht direkt den Bilanzkreisverantwortlichen in Rechnung gestellt werden können.
+
+2. Hauptkostenstelle "Höchstspannungsnetz 380 und 220 Kilovolt"
+
+2.1 Nebenkostenstelle "Höchstspannungsleitungsnetz": Kosten der Höchstspannungsleitungen;
+
+2.2 Nebenkostenstelle "Höchstspannungsanlagen": Kosten der Schaltanlagen der Höchstspannung in den Umspannwerken; Kosten der 380/220-Kilovolt-Umspannung; anteilige Berücksichtigung der zu den Schaltanlagen gehörigen Sekundärtechnik, Gebäude und Grundstücke.
 
 3. Hauptkostenstelle "Umspannung 380/110 Kilovolt bzw. 220/110 Kilovolt": Kosten der Umspanner 380/110 Kilovolt bzw. 220/110 Kilovolt einschließlich der ober- und unterspannungsseitigen Transformatorschaltfelder in den Schaltanlagen; anteilige Berücksichtigung der zu den Schaltanlagen gehörigen Sekundärtechnik, Gebäude und Grundstücke.
 
-4. Hauptkostenstelle "Hochspannungsnetz 110 Kilovolt"4.1Nebenkostenstelle "Hochspannungsleitungen": Kosten der Hochspannungsleitungen;4.2Nebenkostenstelle "Hochspannungsanlagen": Kosten der Schaltanlagen der Hochspannung in den Umspannwerken; anteilige Berücksichtigung der zu den Schaltanlagen gehörigen Sekundärtechnik, Gebäude und Grundstücke; Kosten aus dem Betrieb von Ladestrom-, Erdschlussspulen oder Strombegrenzungsdrosseln. Nebenkostenstelle "Hochspannungsleitungen": Kosten der Hochspannungsleitungen; Nebenkostenstelle "Hochspannungsanlagen": Kosten der Schaltanlagen der Hochspannung in den Umspannwerken; anteilige Berücksichtigung der zu den Schaltanlagen gehörigen Sekundärtechnik, Gebäude und Grundstücke; Kosten aus dem Betrieb von Ladestrom-, Erdschlussspulen oder Strombegrenzungsdrosseln.
+4. Hauptkostenstelle "Hochspannungsnetz 110 Kilovolt"
+
+4.1 Nebenkostenstelle "Hochspannungsleitungen": Kosten der Hochspannungsleitungen;
+
+4.2 Nebenkostenstelle "Hochspannungsanlagen": Kosten der Schaltanlagen der Hochspannung in den Umspannwerken; anteilige Berücksichtigung der zu den Schaltanlagen gehörigen Sekundärtechnik, Gebäude und Grundstücke; Kosten aus dem Betrieb von Ladestrom-, Erdschlussspulen oder Strombegrenzungsdrosseln.
 
 5. Hauptkostenstelle "Umspannung 110 Kilovolt/Mittelspannung": Kosten der Umspanner 110 Kilovolt/Mittelspannung einschließlich der Transformatorschaltfelder in den Schaltanlagen; anteilige Berücksichtigung der zu den Schaltanlagen gehörigen Sekundärtechnik, Gebäude und Grundstücke.
 
-6. Hauptkostenstelle "Mittelspannungsnetz"6.1Nebenkostenstelle "Mittelspannungsleitungen": Kosten der Mittelspannungsleitungen;6.2Nebenkostenstelle "Mittelspannungsanlagen": Kosten der Schaltanlagen in Schwerpunktstationen der Mittelspannung; anteilige Berücksichtigung der zu den Schaltanlagen gehörigen Sekundärtechnik, Gebäude und Grundstücke; Kosten des Betriebs von Erdschlussspulen; Kosten der Schalt- bzw. Schwerpunktstationen. Nebenkostenstelle "Mittelspannungsleitungen": Kosten der Mittelspannungsleitungen; Nebenkostenstelle "Mittelspannungsanlagen": Kosten der Schaltanlagen in Schwerpunktstationen der Mittelspannung; anteilige Berücksichtigung der zu den Schaltanlagen gehörigen Sekundärtechnik, Gebäude und Grundstücke; Kosten des Betriebs von Erdschlussspulen; Kosten der Schalt- bzw. Schwerpunktstationen.
+6. Hauptkostenstelle "Mittelspannungsnetz"
+
+6.1 Nebenkostenstelle "Mittelspannungsleitungen": Kosten der Mittelspannungsleitungen;
+
+6.2 Nebenkostenstelle "Mittelspannungsanlagen": Kosten der Schaltanlagen in Schwerpunktstationen der Mittelspannung; anteilige Berücksichtigung der zu den Schaltanlagen gehörigen Sekundärtechnik, Gebäude und Grundstücke; Kosten des Betriebs von Erdschlussspulen; Kosten der Schalt- bzw. Schwerpunktstationen.
 
 7. Hauptkostenstelle "Umspannung Mittel-/Niederspannung": Kosten der Ortsnetzstationen und - soweit in der Kostensphäre des Betreibers von Elektrizitätsversorgungsnetzen - der Kundenstationen inklusive der Kosten der in den Stationen installierten Mittelspannungs- bzw. Niederspannungsschaltgeräte; Kosten der in Ortsnetzstationen installierten Niederspannungsanlagen.
 
-8. Hauptkostenstelle "Niederspannungsnetz"8.1Nebenkostenstelle "Niederspannungsleitungen": Kosten der Niederspannungsleitungen ohne Anlagen der Straßenbeleuchtung;8.2Nebenkostenstelle "Anlagen der Straßenbeleuchtung": Kosten der Anlagen der Straßenbeleuchtung. Nebenkostenstelle "Niederspannungsleitungen": Kosten der Niederspannungsleitungen ohne Anlagen der Straßenbeleuchtung; Nebenkostenstelle "Anlagen der Straßenbeleuchtung": Kosten der Anlagen der Straßenbeleuchtung.
+8. Hauptkostenstelle "Niederspannungsnetz"
+
+8.1 Nebenkostenstelle "Niederspannungsleitungen": Kosten der Niederspannungsleitungen ohne Anlagen der Straßenbeleuchtung;
+
+8.2 Nebenkostenstelle "Anlagen der Straßenbeleuchtung": Kosten der Anlagen der Straßenbeleuchtung.
 
 9. Hauptkostenstelle "Hausanschlussleitungen und Hausanschlüsse": Kosten der Erstellung von Hausanschlüssen und Hausanschlussleitungen.
 
@@ -614,7 +861,11 @@ Der Bundesrat hat zugestimmt.
 
 10.7 Nebenkostenstelle „Messstellenbetrieb Niederspannung“.
 
-### Anlage 3 — (zu § 14 Abs. 3)
+Soweit eine Umspannung von 380 Kilovolt oder 220 Kilovolt auf eine andere nachgelagerte Netzebene als 110 Kilovolt erfolgt, wird dies für die Zwecke dieser Verordnung regulatorisch wie eine Umspannung auf 110 Kilovolt behandelt.
+
+### Anlage 3 — (zu § 14 Abs. 3) Kostenträger
+
+(Fundstelle des Originaltextes: BGBl. I 2005, 2240)
 
 1. Die Kosten der Höchstspannungsebene umfassen die Kosten der Hauptkostenstellen "Systemdienstleistungen" und "Höchstspannungsnetz 380 und 220 Kilovolt".
 
@@ -634,7 +885,11 @@ Der Bundesrat hat zugestimmt.
 
 7. Die Kosten der Niederspannungsebene umfassen die gewälzten anteiligen Kosten der Umspannung Mittel- zu Niederspannungsebene sowie die Kosten der Hauptkostenstellen "Niederspannungsnetz" und "Hausanschlussleitungen und Hausanschlüsse" abzüglich der Kosten der Nebenkostenstelle "Anlagen der Straßenbeleuchtung".
 
-### Anlage 4 — (zu § 16 Abs. 2)
+Soweit eine Umspannung von 380 Kilovolt oder 220 Kilovolt auf eine andere nachgelagerte Netzebene als 110 Kilovolt erfolgt, wird dies für die Zwecke dieser Verordnung regulatorisch wie eine Umspannung auf 110 Kilovolt behandelt.
+
+### Anlage 4 — (zu § 16 Abs. 2) Gleichzeitigkeitsfunktion und -grad
+
+Fundstelle des Originaltextes: BGBl. I 2005, 2241
 
 1. Die Gleichzeitigkeitsfunktion ordnet jeder Einzelentnahme (i) exakt einen Gleichzeitigkeitsgrad (g(tief)i), welcher zwischen 0 und 1 liegen muss, zu. Dabei ist die Gleichzeitigkeitsfunktion so zu gestalten, dass der individuelle Gleichzeitigkeitsgrad einer Einzelentnahme mit der Wahrscheinlichkeit, dass diese Einzelentnahme einen hohen Beitrag zur Jahreshöchstlast der Netz- oder Umspannebene leistet, steigt. Solchen Einzelentnahmen, die mit einer hohen Wahrscheinlichkeit einen geringen Beitrag zur Jahreshöchstlast der Netzebene leisten, wird ein niedriger Gleichzeitigkeitsgrad zugeordnet. Damit ist dem Umstand Rechnung getragen, dass die Einzelentnahmen die von einem Betreiber von Elektrizitätsversorgungsnetzen vorzuhaltende Netzkapazität in unterschiedlicher Weise beeinflussen.
 
@@ -642,12 +897,70 @@ Der Bundesrat hat zugestimmt.
 
 3. Zur Bestimmung des Gleichzeitigkeitsgrades einer Entnahme aus einer Netz- oder Umspannebene ist ein abschnittsweise linearer Zusammenhang zwischen dem Gleichzeitigkeitsgrad und der Jahresbenutzungsdauer der Entnahme zu unterstellen. Die Jahresbenutzungsdauer ist der Quotient aus der in einem Abrechnungsjahr aus dem Netz entnommenen Arbeit und der in diesem Abrechnungsjahr in Anspruch genommenen Jahreshöchstleistung. Der abschnittsweise lineare Zusammenhang zwischen dem Gleichzeitigkeitsgrad und der Jahresbenutzungsdauer der Entnahme ist durch jeweils eine Geradengleichung für Jahresbenutzungsdauern unterhalb und oberhalb einer gegebenen Grenze (Knickpunkt) zu beschreiben.
 
-4. Der untere Benutzungsdauerbereich der Gleichzeitigkeitsfunktion liegt zwischen 0 und 2 500 Jahresbenutzungsstunden. Der obere Benutzungsdauerbereich beginnt bei 2 500 Jahresbenutzungsstunden und endet bei 8 760 Jahresbenutzungsstunden. Der Betreiber von Elektrizitätsversorgungsnetzen legt die Koeffizienten der Geradengleichungen für die beiden Benutzungsdauerbereiche auf Basis der Entnahmeverhältnisse in seinem Netz sachgerecht fest. Dabei sind folgende Randbedingungen einzuhalten:-der Gleichzeitigkeitsgrad bei einer Jahresbenutzungsdauer von null Stunden beträgt maximal 0,2;-die beiden Geraden, die den Gleichzeitigkeitsgrad beschreiben, schneiden sich in einem Punkt, der durch die Jahresbenutzungsdauer 2 500 Stunden definiert ist;-der Gleichzeitigkeitsgrad bei einer Jahresbenutzungsdauer von 8 760 Stunden beträgt 1.Satz 4 ist für Betreiber von Übertragungsnetzen mit Regelzonenverantwortung mit der Maßgabe anzuwenden, dass der Gleichzeitigkeitsgrad bei einer Jahresbenutzungsdauer von null Stunden in der Höchstspannung 0,1 und in der Umspannung von Höchst- zu Hochspannung 0,15 beträgt. der Gleichzeitigkeitsgrad bei einer Jahresbenutzungsdauer von null Stunden beträgt maximal 0,2; die beiden Geraden, die den Gleichzeitigkeitsgrad beschreiben, schneiden sich in einem Punkt, der durch die Jahresbenutzungsdauer 2 500 Stunden definiert ist; der Gleichzeitigkeitsgrad bei einer Jahresbenutzungsdauer von 8 760 Stunden beträgt 1.
+4. Der untere Benutzungsdauerbereich der Gleichzeitigkeitsfunktion liegt zwischen 0 und 2 500 Jahresbenutzungsstunden. Der obere Benutzungsdauerbereich beginnt bei 2 500 Jahresbenutzungsstunden und endet bei 8 760 Jahresbenutzungsstunden. Der Betreiber von Elektrizitätsversorgungsnetzen legt die Koeffizienten der Geradengleichungen für die beiden Benutzungsdauerbereiche auf Basis der Entnahmeverhältnisse in seinem Netz sachgerecht fest. Dabei sind folgende Randbedingungen einzuhalten:
 
-### Anlage 4a — (zu § 18 Absatz 2)
+- der Gleichzeitigkeitsgrad bei einer Jahresbenutzungsdauer von null Stunden beträgt maximal 0,2;
+
+- die beiden Geraden, die den Gleichzeitigkeitsgrad beschreiben, schneiden sich in einem Punkt, der durch die Jahresbenutzungsdauer 2 500 Stunden definiert ist;
+
+- der Gleichzeitigkeitsgrad bei einer Jahresbenutzungsdauer von 8 760 Stunden beträgt 1.
+
+Satz 4 ist für Betreiber von Übertragungsnetzen mit Regelzonenverantwortung mit der Maßgabe anzuwenden, dass der Gleichzeitigkeitsgrad bei einer Jahresbenutzungsdauer von null Stunden in der Höchstspannung 0,1 und in der Umspannung von Höchst- zu Hochspannung 0,15 beträgt.
+
+### Anlage 4a — (zu § 18 Absatz 2) Referenzpreisblatt für die Netzentgelte von Übertragungsnetzbetreibern zur Ermittlung vermiedener Netzentgelte nach § 18 Absatz 2
+
+(Fundstelle: BGBl. I 2017, 2507)
+
+Nach § 120 Absatz 4 Satz 1 des Energiewirtschaftsgesetzes sind zur Ermittlung vermiedener Netzentgelte für das Jahr 2018 jeweils die Preisblätter des Jahres 2016 zugrunde zu legen.
 
 Im Jahr 2018 werden auf der Basis der Preisblätter des Jahres 2016 die Kosten nach § 120 Absatz 5 des Energiewirtschaftsgesetzes vollständig herausgerechnet, soweit sie in den Erlösobergrenzen des Jahres 2016 enthalten waren und damit in die Preisblätter des Jahres 2016 eingeflossen sind. Diese Kosten werden ab dem Jahr 2018 nicht mehr bei der Ermittlung der vermiedenen Netzentgelte berücksichtigt.
 
 Daraus ergeben sich die Werte, die als Netzentgelte für die Übertragungsnetze der Berechnung der vermiedenen Netzentgelte im jeweiligen Jahr zugrunde zu legen sind. Sie sind bezogen auf die Netzentgelte für den Strombezug aus dem Höchstspannungsnetz, die in den Preisblättern der Übertragungsnetzbetreiber für einen Bezug von mehr als 2 500 Benutzungsstunden gelten. Ab dem Jahr 2018 bleiben die Werte für die Berechnungsgrundlage konstant. Sie sind die Obergrenzen im Sinne des § 120 Absatz 4 Satz 1 des Energiewirtschaftsgesetzes.
 
-### Anlage 5 — (zu § 28 Abs. 2 Nr. 6)
+### Anlage 5 — (zu § 28 Abs. 2 Nr. 6) Absatzstruktur
+
+(Fundstelle: BGBl. I 2005, 2242)
+
+|  | < 2.500 h/a |  |  |
+| --- | --- | --- | --- |
+|  | Summe der zeitungleichen Jahreshöchstleistungen über alle Entnahmen (Letztverbraucher und Weiterverteiler) | Anzahl der Entnahmestellen | Gesamtabgabe an Letztverbraucher und Weiterverteiler |
+| Netz- oder Umspannebene | kW |  | kWh |
+| HöS |  |  |  |
+| HöS/HS |  |  |  |
+| HS |  |  |  |
+| HS/MS |  |  |  |
+| MS |  |  |  |
+| MS/NS |  |  |  |
+| NS mit LM |  |  |  |
+| NS ohne LM |  |  |  |
+| NS (mit und ohne LM) |  |  |  |
+|  | > 2.500 h/a |  |  |
+|  | Summe der zeitungleichen Jahreshöchstleistungen über alle Entnahmen (Letztverbraucher und Weiterverteiler) | Anzahl der Entnahmestellen | Gesamtabgabe an Letztverbraucher und Weiterverteiler |
+| Netz- oder Umspannebene | kW |  | kWh |
+| HöS |  |  |  |
+| HöS/HS |  |  |  |
+| HS |  |  |  |
+| HS/MS |  |  |  |
+| MS |  |  |  |
+| MS/NS |  |  |  |
+| NS mit LM |  |  |  |
+| NS ohne LM |  |  |  |
+| NS (mit und ohne LM) |  |  |  |
+
+|  | nachgelagerte Netz- bzw. Umspannebenen | Gesamtabgabe und -last |  |  |
+| --- | --- | --- | --- | --- |
+|  | Abgabe an eigene nachgelagerte Netz- oder Umspannebene | zeitgleiche Jahreshöchstlast | Gesamtabgabe aus der Netz- oder Umspannebene | zeitgleiche Jahres höchstlast |
+| Netz- oder Umspannebene | kWh | kW | kWh | kW |
+| HöS |  |  |  |  |
+| HöS/HS |  |  |  |  |
+| HS |  |  |  |  |
+| HS/MS |  |  |  |  |
+| MS |  |  |  |  |
+| MS/NS |  |  |  |  |
+| NS mit LM |  |  |  |  |
+| NS ohne LM |  |  |  |  |
+| NS (mit und ohne LM) |  |  |  |  |
+
+| eigene Entnahme aus vorgelagertem Netz | zeitgleiche Jahreshöchstlast |
+| --- | --- |
+| kWh | kW |

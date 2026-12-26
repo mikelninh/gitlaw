@@ -1,5 +1,4 @@
-# Verordnung zur Übertragung von Aufgaben der Oberfinanzdirektion
-Saarbrücken
+# Verordnung zur Übertragung von Aufgaben der Oberfinanzdirektion Saarbrücken
 
 **Abkürzung:** OFDSaarbrAufgV
 **Ausfertigungsdatum:** 1977-05-09
@@ -23,3 +22,5 @@ Diese Verordnung gilt nach Maßgabe des § 14 des Dritten Überleitungsgesetzes 
 Diese Verordnung tritt am 1. Juli 1977 in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister der Finanzen

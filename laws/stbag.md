@@ -2,11 +2,24 @@
 
 **Abkürzung:** StBAG
 **Ausfertigungsdatum:** 1961-05-16
-**Stand:** Neugefasst durch Bek. v. 29.10.1996 I 1577;
+**Stand:** Zuletzt geändert durch Art. 1 G v. 9.7.2021 I 2442
+**Hinweis:** Neugefasst durch Bek. v. 29.10.1996 I 1577;
 
 ---
 
 ### Inhaltsübersicht
+
+| § 1 | Geltungsbereich |
+| --- | --- |
+| § 2 | Einfacher Dienst |
+| § 3 | Mittlerer Dienst |
+| § 4 | Gehobener Dienst |
+| § 5 | Höherer Dienst |
+| § 6 | Aufstieg in höhere Laufbahnen |
+| § 7 | Bundesfinanzakademie |
+| § 8 | Ausbildungs- und Prüfungsordnung |
+| § 9 | (weggefallen) |
+| § 10 | Übergangsvorschrift zu § 9 |
 
 ### § 1 — Geltungsbereich
 
@@ -42,6 +55,8 @@
 
 2. eine förderliche abgeschlossene Berufsausbildung oder eine abgeschlossene Ausbildung in einem öffentlich-rechtlichen Ausbildungsverhältnis
 
+nachweist.
+
 (2) Der Vorbereitungsdienst dauert zwei Jahre; § 2 Absatz 2 Satz 2 gilt entsprechend. Der Vorbereitungsdienst umfasst eine achtmonatige fachtheoretische Ausbildung an einer Bildungsstätte für Steuerbeamte und eine 16-monatige berufspraktische Ausbildung. Während der berufspraktischen Ausbildung kann die regelmäßige Arbeitszeit nach Maßgabe landesrechtlicher Vorschriften um bis zu 50 Prozent verkürzt werden; erfolgt eine solche Verkürzung, so kann der Vorbereitungsdienst angemessen verlängert werden. Der Vorbereitungsdienst schließt mit der Laufbahnprüfung ab. Wer die Laufbahnprüfung nicht besteht, kann sie einmal wiederholen. Die Laufbahnbefähigung berechtigt dazu, die Berufsbezeichnung Finanzwirtin oder Finanzwirt zu führen.
 
 (3) Auf den Vorbereitungsdienst können bis zu sechs Monate angerechnet werden
@@ -49,6 +64,8 @@
 1. Zeiten einer beruflichen Tätigkeit bei Angestellten, wenn sie mindestens fünf Jahre in der Steuerverwaltung mit Aufgaben beschäftigt waren, die denen von Beamten des mittleren Dienstes entsprechen,
 
 2. Zeiten einer anderen fünf Jahre übersteigenden beruflichen Tätigkeit, bei der für die Ausbildung förderliche praktische und theoretische Kenntnisse erworben worden sind.
+
+Eine Anrechnung auf die fachtheoretische Ausbildung ist ausgeschlossen.
 
 ### § 4 — Gehobener Dienst
 
@@ -67,6 +84,8 @@
 2. einen Vorbereitungsdienst von mindestens zwei Jahren und
 
 3. die Ablegung einer die Befähigung für die Laufbahn vermittelnden zweiten Prüfung
+
+nachweist. Abweichend von Satz 1 kann die Befähigung für die Laufbahn des höheren Dienstes auch durch einen erfolgreich abgeschlossenen Ausbildungsgang nach § 5b des Deutschen Richtergesetzes erworben werden. Auf die Ausbildung nach Satz 1 oder Satz 2 kann nach Maßgabe des § 5c des Deutschen Richtergesetzes eine erfolgreich abgeschlossene Ausbildung für den gehobenen Justizdienst oder für den gehobenen nichttechnischen Verwaltungsdienst angerechnet werden.
 
 (2) Die Beamten sind in die Aufgaben des höheren Dienstes der Steuerverwaltung einzuführen. Die Einführungszeit beträgt zwölf Monate. Sie besteht aus ergänzenden Studien an der Bundesfinanzakademie von insgesamt dreimonatiger Dauer und einer praktischen Einweisung. Bei Nachweis von zusätzlichen, die Einstellungsvoraussetzungen nach Absatz 1 ergänzenden, steuerfachlichen Qualifikationen kann die praktische Einweisung im Einvernehmen mit dem Bundesministerium der Finanzen angemessen verkürzt werden. Eine Verkürzung der ergänzenden Studien an der Bundesfinanzakademie kann bei Vorliegen der Voraussetzung nach Satz 4 mit Zustimmung des Bundesministeriums der Finanzen vorgenommen werden. Während der praktischen Einweisung kann die regelmäßige Arbeitszeit nach Maßgabe landesrechtlicher Vorschriften um bis zu 50 Prozent verkürzt werden; erfolgt eine solche Verkürzung, so kann die praktische Einweisungszeit angemessen verlängert werden. Die oberste Landesbehörde oder die von ihr bestimmte Stelle stellt den erfolgreichen Abschluß der Einführung fest.
 

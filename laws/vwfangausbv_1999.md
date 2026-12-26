@@ -1,5 +1,4 @@
-# Verordnung über die Berufsausbildung zum Verwaltungsfachangestellten/zur
-Verwaltungsfachangestellten
+# Verordnung über die Berufsausbildung zum Verwaltungsfachangestellten/zur Verwaltungsfachangestellten
 
 **Abkürzung:** VwFAngAusbV 1999
 **Ausfertigungsdatum:** 1999-05-19
@@ -29,6 +28,8 @@ Der Ausbildungsberuf Verwaltungsfachangestellter/Verwaltungsfachangestellte wird
 4. Handwerksorganisation und Industrie- und Handelskammern und
 
 5. Kirchenverwaltung in den Gliedkirchen der Evangelischen Kirche in Deutschland
+
+gewählt werden.
 
 ### § 3 — Ausbildungsberufsbild
 
@@ -144,17 +145,39 @@ c) Wirtschafts- und Sozialkunde.
 
 (1) Die Abschlußprüfung erstreckt sich auf die in Anlage 1 Abschnitt I aufgeführten Fertigkeiten und Kenntnisse und für die Fachrichtung Bundesverwaltung auf die in Abschnitt II aufgeführten Fertigkeiten und Kenntnisse sowie für die übrigen Fachrichtungen auf die in den jeweiligen Vorschriften der Länder oder Kirchen nach § 4 Abs. 2 aufgeführten Fertigkeiten und Kenntnisse sowie auf den im Berufsschulunterricht vermittelten Lehrstoff, soweit er für die Berufsausbildung wesentlich ist.
 
+(2) Die Abschlußprüfung ist schriftlich in den Prüfungsbereichen Verwaltungsbetriebswirtschaft, Personalwesen, Verwaltungsrecht und Verwaltungsverfahren, Wirtschafts- und Sozialkunde und praktisch im Prüfungsbereich Fallbezogene Rechtsanwendung durchzuführen.
+
 (3) Die Anforderungen in den Prüfungsbereichen sind:
 
-1. Prüfungsbereich Verwaltungsbetriebswirtschaft: In höchstens 135 Minuten soll der Prüfling praxisbezogene Aufgaben oder Fälle bearbeiten. Er soll dabei zeigen, daß er haushaltsrechtliche, betriebswirtschaftliche und organisatorische Zusammenhänge versteht und Fertigkeiten und Kenntnisse dieser Gebiete im Rahmen der betrieblichen Leistungserstellung praktisch anwenden kann;
+1. Prüfungsbereich Verwaltungsbetriebswirtschaft:
 
-2. Prüfungsbereich Personalwesen: In höchstens 120 Minuten soll der Prüfling praxisbezogene Aufgaben oder Fälle bearbeiten. Er soll dabei zeigen, daß er rechtliche Zusammenhänge versteht und Personalangelegenheiten bearbeiten kann;
+In höchstens 135 Minuten soll der Prüfling praxisbezogene Aufgaben oder Fälle bearbeiten. Er soll dabei zeigen, daß er haushaltsrechtliche, betriebswirtschaftliche und organisatorische Zusammenhänge versteht und Fertigkeiten und Kenntnisse dieser Gebiete im Rahmen der betrieblichen Leistungserstellung praktisch anwenden kann;
 
-3. Prüfungsbereich Verwaltungsrecht und Verwaltungsverfahren: In höchstens 120 Minuten soll der Prüfling praxisbezogene Aufgaben oder Fälle bearbeiten. Er soll dabei zeigen, daß er Sachverhalte rechtlich beurteilen und verfahrensmäßig bearbeiten kann. Die jeweilige Fachrichtung ist dabei zu berücksichtigen;
+2. Prüfungsbereich Personalwesen:
 
-4. Prüfungsbereich Wirtschafts- und Sozialkunde: In höchstens 90 Minuten soll der Prüfling praxisbezogene Aufgaben oder Fälle, insbesondere aus folgenden Gebietena)staats- und verfassungsrechtliche Zusammenhänge, b)Vertragsrecht, c)Wirtschaftskreislauf und Wirtschaftspolitik staats- und verfassungsrechtliche Zusammenhänge, Vertragsrecht, Wirtschaftskreislauf und Wirtschaftspolitik bearbeiten. Er soll dabei zeigen, daß er wirtschaftliche, rechtliche und gesellschaftliche Zusammenhänge der Berufs- und Arbeitswelt darstellen und beurteilen kann;
+In höchstens 120 Minuten soll der Prüfling praxisbezogene Aufgaben oder Fälle bearbeiten. Er soll dabei zeigen, daß er rechtliche Zusammenhänge versteht und Personalangelegenheiten bearbeiten kann;
 
-5. Prüfungsbereich Fallbezogene Rechtsanwendung: Der Prüfling soll eine praktische Aufgabe bearbeiten und dabei Sachverhalte aus seiner Fachrichtung beurteilen und Lösungen aufzeigen. Die Aufgabe soll Ausgangspunkt für das folgende Prüfungsgespräch sein. Hierbei soll der Prüfling zeigen, daß er Arbeitsergebnisse bürgerorientiert darstellen sowie in berufstypischen Situationen kommunizieren und kooperieren kann. Das Prüfungsgespräch einschließlich der Bearbeitungszeit für die Aufgabe soll für den einzelnen Prüfling nicht länger als 45 Minuten dauern.
+3. Prüfungsbereich Verwaltungsrecht und Verwaltungsverfahren:
+
+In höchstens 120 Minuten soll der Prüfling praxisbezogene Aufgaben oder Fälle bearbeiten. Er soll dabei zeigen, daß er Sachverhalte rechtlich beurteilen und verfahrensmäßig bearbeiten kann. Die jeweilige Fachrichtung ist dabei zu berücksichtigen;
+
+4. Prüfungsbereich Wirtschafts- und Sozialkunde:
+
+In höchstens 90 Minuten soll der Prüfling praxisbezogene Aufgaben oder Fälle, insbesondere aus folgenden Gebieten
+
+a) staats- und verfassungsrechtliche Zusammenhänge,
+
+b) Vertragsrecht,
+
+c) Wirtschaftskreislauf und Wirtschaftspolitik
+
+bearbeiten.
+
+Er soll dabei zeigen, daß er wirtschaftliche, rechtliche und gesellschaftliche Zusammenhänge der Berufs- und Arbeitswelt darstellen und beurteilen kann;
+
+5. Prüfungsbereich Fallbezogene Rechtsanwendung:
+
+Der Prüfling soll eine praktische Aufgabe bearbeiten und dabei Sachverhalte aus seiner Fachrichtung beurteilen und Lösungen aufzeigen. Die Aufgabe soll Ausgangspunkt für das folgende Prüfungsgespräch sein. Hierbei soll der Prüfling zeigen, daß er Arbeitsergebnisse bürgerorientiert darstellen sowie in berufstypischen Situationen kommunizieren und kooperieren kann. Das Prüfungsgespräch einschließlich der Bearbeitungszeit für die Aufgabe soll für den einzelnen Prüfling nicht länger als 45 Minuten dauern.
 
 (4) Sind in der schriftlichen Prüfung die Prüfungsleistungen in bis zu zwei Prüfungsbereichen mit mangelhaft und in den übrigen Prüfungsbereichen mit mindestens ausreichend bewertet worden, so ist auf Antrag des Prüflings oder nach Ermessen des Prüfungsausschusses in einem der mit mangelhaft bewerteten Prüfungsbereiche die schriftliche Prüfung durch eine mündliche Prüfung von etwa 15 Minuten zu ergänzen, wenn diese für das Bestehen der Prüfung den Ausschlag geben kann. Der Prüfungsbereich ist vom Prüfling zu bestimmen. Bei der Ermittlung des Ergebnisses für diesen Prüfungsbereich sind die Ergebnisse der schriftlichen Arbeit und der mündlichen Ergänzungsprüfung im Verhältnis zwei zu eins zu gewichten.
 
@@ -170,9 +193,108 @@ Auf Berufsausbildungsverhältnisse, die bei Inkrafttreten dieser Verordnung best
 
 Diese Verordnung tritt am 1. August 1999 in Kraft.
 
-### Anlage 1 — (zu § 4)
+### Anlage 1 — (zu § 4) Ausbildungsrahmenplan für die Berufsausbildung zum Verwaltungsfachangestellten/zur Verwaltungsfachangestellten - Sachliche Gliederung -
 
-### Anlage 2 — (zu § 4)
+(Fundstelle: BGBl. I 1999, S. 1032 - 1035)
+
+| Abschnitt I: Gemeinsame Fertigkeiten und Kenntnisse |  |  |  |
+| --- | --- | --- | --- |
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten und Kenntnisse |  |
+| 1 | 2 | 3 |  |
+| 1 | Der Ausbildungsbetrieb (§ 3 Abs. 1 Nr. 1) |  |  |
+| 1.1 | Struktur, Stellung und Aufgaben des Ausbildungsbetriebes (§ 3 Abs. 1 Nr. 1.1) | a) | Stellung und Aufgaben des Ausbildungsbetriebes im Gesamtsystem der öffentlichen Verwaltung beschreiben |
+| b) | Rechtsform und Aufbau des Ausbildungsbetriebes erläutern |  |  |
+| c) | Zusammenarbeit des Ausbildungsbetriebes mit Behörden, Wirtschaftsorganisationen und Organisationen der Arbeitgeber und Arbeitnehmer darstellen |  |  |
+| 1.2 | Berufsbildung (§ 3 Abs. 1 Nr. 1.2) | a) | Rechte und Pflichten aus dem Ausbildungsverhältnis feststellen und Aufgaben der Beteiligten im dualen System beschreiben |
+| b) | Zusammenhänge zwischen der Ausbildungsordnung und dem betrieblichen Ausbildungsplan darstellen |  |  |
+| c) | Notwendigkeit und Möglichkeiten beruflicher Fortbildung sowie deren Nutzen für die persönliche und berufliche Entwicklung aufzeigen |  |  |
+| d) | Bedeutung, Zusammensetzung und Aufgabenstellung der Personalvertretung im Ausbildungsbetrieb darstellen |  |  |
+| e) | Mitbestimmungs- und Mitwirkungsrechte betriebsverfassungsrechtlicher oder personalvertretungsrechtlicher Organe erläutern |  |  |
+| 1.3 | Sicherheit und Gesundheitsschutz bei der Arbeit (§ 3 Abs. 1 Nr. 1.3) | a) | Gefährdung von Sicherheit und Gesundheit am Arbeitsplatz feststellen und Maßnahmen zu ihrer Vermeidung ergreifen |
+| b) | berufsbezogene Arbeitsschutz- und Unfallverhütungsvorschriften anwenden |  |  |
+| c) | Verhaltensweisen bei Unfällen beschreiben sowie erste Maßnahmen einleiten |  |  |
+| d) | Vorschriften des vorbeugenden Brandschutzes anwenden; Verhaltensweisen bei Bränden beschreiben und Maßnahmen zur Brandbekämpfung ergreifen |  |  |
+| 1.4 | Umweltschutz (§ 3 Abs. 1 Nr. 1.4) | Zur Vermeidung betriebsbedingter Umweltbelastungen im beruflichen Einwirkungsbereich beitragen, insbesondere |  |
+| a) | mögliche Umweltbelastungen durch den Ausbildungsbetrieb und seinen Beitrag zum Umweltschutz an Beispielen erklären |  |  |
+| b) | für den Ausbildungsbetrieb geltende Regelungen des Umweltschutzes anwenden |  |  |
+| c) | Möglichkeiten der wirtschaftlichen und umweltschonenden Energie- und Materialverwendung nutzen |  |  |
+| d) | Abfälle vermeiden; Stoffe und Materialien einer umweltschonenden Entsorgung zuführen |  |  |
+| 2 | Arbeitsorganisation und bürowirtschaftliche Abläufe (§ 3 Abs. 1 Nr. 2) | a) | Dienst- und Geschäftsordnungen sowie ergänzende Vorschriften anwenden |
+| b) | Schriftgut verfassen und verwalten, Posteingang und -ausgang bearbeiten |  |  |
+| c) | betriebliche Arbeits- und Organisationsmittel wirtschaftlich einsetzen |  |  |
+| d) | persönliche Arbeitsorganisation rationell und zweckmäßig gestalten |  |  |
+| e) | Fachliteratur und andere Informationsmittel nutzen |  |  |
+| f) | Lern- und Arbeitsmethoden aufgabenorientiert einsetzen |  |  |
+| g) | Daten beschaffen, aufbereiten und auswerten |  |  |
+| h) | Termine planen, Fristen überwachen und erforderliche Maßnahmen einleiten |  |  |
+| 3 | Informations- und Kommunikationssysteme (§ 3 Abs. 1 Nr. 3) | a) | Organisation der Informations- und Kommunikationssysteme des Ausbildungsbetriebes beschreiben |
+| b) | Informations- und Kommunikationssysteme aufgabenorientiert einsetzen |  |  |
+| c) | Auswirkungen der im Ausbildungsbetrieb eingesetzten Informations- und Kommunikationssysteme auf Arbeitsabläufe, -bedingungen und -anforderungen aufzeigen |  |  |
+| d) | Regelungen zur Datensicherheit anwenden, Daten sichern und pflegen |  |  |
+| e) | Regelungen zum Datenschutz anwenden |  |  |
+| 4 | Kommunikation und Kooperation (§ 3 Abs. 1 Nr. 4) | a) | externe und interne Dienstleistungen auf der Grundlage des Qualitätsmerkmals der Bürger- und Kundenorientierung erbringen |
+| b) | Grundsätze und Formen der Kommunikation und Kooperation in unterschiedlichen Situationen anwenden |  |  |
+| c) | Kommunikation unter Beachtung rechtlicher, wirtschaftlicher und formaler Anforderungen ziel-, adressaten- und situationsgerecht gestalten |  |  |
+| d) | zur Vermeidung von Kommunikationsstörungen beitragen |  |  |
+| e) | Lösungsmöglichkeiten für Konfliktsituationen aufzeigen |  |  |
+| f) | Wirkungen des eigenen Handelns auf Betroffene und auf die Öffentlichkeit bewerten |  |  |
+| 5 | Verwaltungsbetriebswirtschaft (§ 3 Abs. 1 Nr. 5) |  |  |
+| 5.1 | Betriebliche Organisation (§ 3 Abs. 1 Nr. 5.1) | a) | Zusammenhänge zwischen Aufgaben, Aufbauorganisation, Entscheidungsstrukturen und Ablaufplanung des Ausbildungsbetriebes darstellen |
+| b) | betriebliche Organisationsvorgaben in Arbeitsabläufen umsetzen |  |  |
+| 5.2 | Haushaltswesen(§ 3 Abs. 1 Nr. 5.2) | a) | Ziele und Notwendigkeit der Haushalts- und Wirtschaftsplanung begründen |
+| b) | bei der Aufstellung des Haushalts- oder Wirtschaftsplanes mitwirken |  |  |
+| c) | Haushaltsmittel unter Berücksichtigung von Möglichkeiten des flexiblen Mitteleinsatzes bewirtschaften |  |  |
+| d) | Haushaltsgrundsätze anwenden |  |  |
+| e) | Rechnungen prüfen, Kassenanordnungen fertigen |  |  |
+| f) | Voraussetzungen für Stundung, Niederschlagung und Erlaß von Forderungen prüfen |  |  |
+| g) | Zahlungsvorgänge bearbeiten |  |  |
+| 5.3 | Rechnungswesen (§ 3 Abs. 1 Nr. 5.3) | a) | Zweck und Aufbau der Kosten- und Leistungsrechnung im Ausbildungsbetrieb erläutern |
+| b) | Kosten und Leistungen erfassen und berechnen |  |  |
+| c) | doppelte und kameralistische Buchführung unterscheiden, Buchungsvorgänge bearbeiten |  |  |
+| d) | betriebstypische Wirtschaftlichkeitsberechnungen durchführen |  |  |
+| e) | Aufgaben des Controllings als Informations- und Steuerungsinstrument am Beispiel des Ausbildungsbetriebes beschreiben |  |  |
+| 5.4 | Beschaffung (§ 3 Abs. 1 Nr. 5.4) | a) | Beschaffungsgrundsätze anwenden |
+| b) | Sachgüter beschaffen und bewirtschaften |  |  |
+| 6 | Personalwesen (§ 3 Abs. 1 Nr. 6) | a) | Ausbildungs-, Arbeits- und Dienstverhältnisse hinsichtlich Rechtsgrundlagen, Art, Begründung und Beendigung unterscheiden |
+| b) | Vorgänge im Zusammenhang mit der Einstellung und dem Ausscheiden von Beschäftigten bearbeiten |  |  |
+| c) | Vorgänge im Zusammenhang mit Arbeits- und Fehlzeiten bearbeiten |  |  |
+| d) | Vorgänge im Zusammenhang mit personellen Veränderungen, insbesondere Höhergruppierungen und Umsetzungen bearbeiten |  |  |
+| e) | Vergütungen berechnen |  |  |
+| f) | Arbeitnehmerschutzgesetze anwenden |  |  |
+| g) | Beteiligungsrechte bei der Personalsachbearbeitung berücksichtigen |  |  |
+| h) | Ziele und Instrumente der Personalentwicklung beschreiben |  |  |
+| 7 | Allgemeines Verwaltungsrecht und Verwaltungsverfahren (§ 3 Abs. 1 Nr. 7) | a) | Rangordnung von Rechtsquellen beachten |
+| b) | Rechtsgrundsätze des Verwaltungshandelns anwenden |  |  |
+| c) | Grundsätze des Verwaltungsverfahrens anwenden |  |  |
+| d) | Verwaltungsakte vorbereiten und entwerfen |  |  |
+| e) | Rücknahme und Widerruf von Verwaltungsakten prüfen |  |  |
+| f) | Widersprüche auf Form und Fristeinhaltung prüfen |  |  |
+| g) | förmliche Zustellung veranlassen |  |  |
+| Abschnitt II: Fertigkeiten und Kenntnisse in der Fachrichtung Bundesverwaltung |  |  |  |
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten und Kenntnisse |  |
+| 1 | 2 | 3 |  |
+| 1.1 | Fallbezogene Rechtsanwendung (§ 3 Abs. 2 Nr. 1.1) | a) | Sachverhalte ermitteln, unter Tatbestandsmerkmale subsumieren und Rechtsfolgen feststellen |
+| b) | bestimmte und unbestimmte Rechtsbegriffe unterscheiden |  |  |
+| c) | Ermessensentscheidungen unter Berücksichtigung von Ermessensspielräumen vorbereiten |  |  |
+| d) | Entscheidungen begründen |  |  |
+| 1.2 | Verwaltungshandeln in Arbeitsgebieten des Ausbildungsbetriebes (§ 3 Abs. 2 Nr. 1.2) | a) | Zuständigkeiten und Leistungen erläutern |
+| b) | Arbeitsabläufe einhalten und Verfahrensregelungen anwenden |  |  |
+| c) | bereichsbezogene Arbeitsaufgaben kostenbewußt planen und ausführen |  |  |
+| d) | Richtigkeit und Vollständigkeit der Arbeitsergebnisse prüfen |  |  |
+| e) | Informationen und Daten des Arbeitsgebietes unter Berücksichtigung fachspezifischer Materialien beschaffen, auswerten und verwenden |  |  |
+| f) | Fachauskünfte erteilen |  |  |
+| 1.3 | Personalwirtschaft (§ 3 Abs. 2 Nr. 1.3) | a) | die Notwendigkeit von Personalbedarfsplanungen erläutern |
+| b) | Stellenausschreibungen nach betrieblichen Vorgaben bearbeiten |  |  |
+| c) | Bewerbungen nach betrieblichen Kriterien auswerten und bearbeiten |  |  |
+| d) | Vorschriften, Verfahren und Auswirkungen der Planstellen- und Stellenbewirtschaftung erläutern |  |  |
+| e) | Auswirkungen unterschiedlicher Arbeitsformen und flexibler Arbeitszeiten auf die Personalwirtschaft an Beispielen des Ausbildungsbetriebes aufzeigen |  |  |
+| f) | bei der Personaleinsatzplanung und deren Umsetzung mitwirken, insbesondere Dienstpläne erstellen |  |  |
+| g) | Vorgänge im Zusammenhang mit Abordnungen und Versetzungen bearbeiten; Reisekosten berechnen |  |  |
+| h) | bei der Ermittlung des Fortbildungsbedarfs mitwirken, Bildungsmaßnahmen ausschreiben, Entscheidungen über die Bewerberauswahl vorbereiten und umsetzen |  |  |
+
+### Anlage 2 — (zu § 4) Ausbildungsrahmenplan für die Berufsausbildung zum Verwaltungsfachangestellten/zur Verwaltungsfachangestellten - Zeitliche Gliederung -
+
+(Fundstelle: BGBl. I 1999, S. 1036 - 1037)
 
 Erstes Ausbildungsjahr
 
@@ -188,6 +310,8 @@ Erstes Ausbildungsjahr
 
 4 Kommunikation und Kooperation, Lernziele b bis d,
 
+zu vermitteln.
+
 (2) In einem Zeitraum von insgesamt drei bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Anlage 1 Abschnitt I der Berufsbildpositionen
 
 2 Arbeitsorganisation und bürowirtschaftliche Abläufe, Lernziele e und f,
@@ -195,6 +319,12 @@ Erstes Ausbildungsjahr
 3 Informations- und Kommunikationssysteme,
 
 5.2 Haushaltswesen
+
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildposition
+
+2 Arbeitsorganisation und bürowirtschaftliche Abläufe, Lernziele c und d,
+
+fortzuführen.
 
 (3) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Anlage 1 Abschnitt I der Berufsbildpositionen
 
@@ -204,11 +334,31 @@ Erstes Ausbildungsjahr
 
 5.4 Beschaffung
 
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
+
+1.3 Sicherheit und Gesundheitsschutz bei der Arbeit,
+
+2 Arbeitsorganisation und bürowirtschaftliche Abläufe, Lernziele c bis f,
+
+3 Informations- und Kommunikationssysteme
+
+fortzuführen.
+
 Zweites Ausbildungsjahr
 
 (1) In einem Zeitraum von insgesamt zwei bis vier Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Anlage 1 Abschnitt I der Berufsbildpositionen
 
 5.3 Rechnungswesen, Lernziele a, c und d,
+
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
+
+2 Arbeitsorganisation und bürowirtschaftliche Abläufe,
+
+3 Informations- und Kommunikationssysteme,
+
+5.4 Beschaffung
+
+fortzuführen.
 
 (2) In einem Zeitraum von insgesamt vier bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Anlage 1 Abschnitt I der Berufsbildpositionen
 
@@ -216,22 +366,102 @@ Zweites Ausbildungsjahr
 
 6 Personalwesen
 
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildposition
+
+3 Informations- und Kommunikationssysteme
+
+fortzuführen.
+
 (3) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Anlage 1 Abschnitt I der Berufsbildposition
 
 7 Allgemeines Verwaltungsrecht und Verwaltungsverfahren
 
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
+
+1.3 Sicherheit und Gesundheitsschutz bei der Arbeit,
+
+1.4 Umweltschutz,
+
+2 Arbeitsorganisation und bürowirtschaftliche Abläufe,
+
+3 Informations- und Kommunikationssysteme
+
+fortzuführen.
+
+Fachrichtung Bundesverwaltung Drittes Ausbildungsjahr
+
 (1) In einem Zeitraum von insgesamt zwei bis vier Monaten ist schwerpunktmäßig die Vermittlung der Fertigkeiten und Kenntnisse gemäß Anlage 1 der Berufsbildpositionen
 
-I.1) 5.1Betriebliche Organisation, Betriebliche Organisation,
+I.1) 5.1
 
-I. 5.3Rechnungswesen, Lernziele b und e, Rechnungswesen, Lernziele b und e,
+Betriebliche Organisation,
+
+I. 5.3 Rechnungswesen, Lernziele b und e,
+
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
+
+I. 1.4
+
+Umweltschutz,
+
+I. 2
+
+Arbeitsorganisation und bürowirtschaftliche Abläufe,
+
+I. 3
+
+Informations- und Kommunikationssysteme,
+
+I. 5.3 Rechnungswesen, Lernziele a, c und d,
+
+fortzuführen.
 
 (2) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Anlage 1 der Berufsbildpositionen
 
-II.2) 1.3Personalwirtschaft Personalwirtschaft
+II.2) 1.3
+
+Personalwirtschaft
+
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
+
+I. 1.3
+
+Sicherheit und Gesundheitsschutz bei der Arbeit,
+
+I. 2
+
+Arbeitsorganisation und bürowirtschaftliche Abläufe,
+
+I. 3
+
+Informations- und Kommunikationssysteme,
+
+I. 6
+
+Personalwesen
+
+fortzuführen.
 
 (3) In einem Zeitraum von insgesamt vier bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Anlage 1 der Berufsbildpositionen
 
-II. 1.1Fallbezogene Rechtsanwendung, Fallbezogene Rechtsanwendung,
+II. 1.1
 
-II. 1.2Verwaltungshandeln in Arbeitsgebieten des Ausbildungsbetriebes Verwaltungshandeln in Arbeitsgebieten des Ausbildungsbetriebes
+Fallbezogene Rechtsanwendung,
+
+II. 1.2 Verwaltungshandeln in Arbeitsgebieten des Ausbildungsbetriebes
+
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
+
+I. 3
+
+Informations- und Kommunikationssysteme,
+
+I. 4
+
+Kommunikation und Kooperation,
+
+I. 7
+
+Allgemeines Verwaltungsrecht und Verwaltungsverfahren
+
+fortzuführen. ----- 1) Abschnitt I 2) Abschnitt II

@@ -1,5 +1,4 @@
-# Anordnung zur Ergänzung der Anordnung über die Ernennung und Entlassung
-von Beamten und Beamtinnen im Bereich der Deutschen Bundespost Telekom
+# Anordnung zur Ergänzung der Anordnung über die Ernennung und Entlassung von Beamten und Beamtinnen im Bereich der Deutschen Bundespost Telekom
 
 **Abkürzung:** TELEKOMErnAnOErgAnO
 **Ausfertigungsdatum:** 1992-04-05

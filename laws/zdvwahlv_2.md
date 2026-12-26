@@ -1,5 +1,4 @@
-# Zweite Verordnung über die Wahl der Vertrauensmänner
-der Zivildienstleistenden
+# Zweite Verordnung über die Wahl der Vertrauensmänner der Zivildienstleistenden
 
 **Abkürzung:** ZDVWahlV 2
 **Ausfertigungsdatum:** 2002-02-26

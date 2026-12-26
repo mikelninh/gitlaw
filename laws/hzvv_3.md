@@ -1,5 +1,4 @@
-# Dritte Verordnung über die Versicherung von Arbeitnehmern in der
-hüttenknappschaftlichen Zusatzversicherung
+# Dritte Verordnung über die Versicherung von Arbeitnehmern in der hüttenknappschaftlichen Zusatzversicherung
 
 **Abkürzung:** HZvV 3
 **Ausfertigungsdatum:** 1979-04-03
@@ -20,6 +19,8 @@ In der hüttenknappschaftlichen Zusatzversicherung sind pflichtversichert die in
 
 3. der Firma Röchling-Burbach Wohnungs- und Baubetreuungs-GmbH, Völklingen/Saar.
 
+Dies gilt nicht für Personen, die von der Versicherungspflicht in dieser Versicherung befreit sind.
+
 ### § 2
 
 Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes in Verbindung mit § 23 des Hüttenknappschaftlichen Zusatzversicherungs-Gesetzes auch im Land Berlin.
@@ -29,3 +30,5 @@ Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes in Verbindung
 Diese Verordnung tritt, soweit Satz 2 nichts anderes bestimmt, mit Wirkung vom 31. Dezember 1972 in Kraft. § 1 Satz 1 Nr. 3 tritt mit Wirkung vom 22. Dezember 1977 in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Arbeit und Sozialordnung

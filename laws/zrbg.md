@@ -10,9 +10,15 @@
 
 (1) Dieses Gesetz gilt für Zeiten der Beschäftigung von Verfolgten in einem Ghetto, die sich dort zwangsweise aufgehalten haben, wenn
 
-1. die Beschäftigunga)aus eigenem Willensentschluss zustande gekommen ist,b)gegen Entgelt ausgeübt wurde und aus eigenem Willensentschluss zustande gekommen ist, gegen Entgelt ausgeübt wurde und
+1. die Beschäftigung
+
+a) aus eigenem Willensentschluss zustande gekommen ist,
+
+b) gegen Entgelt ausgeübt wurde und
 
 2. das Ghetto in einem Gebiet des nationalsozialistischen Einflussbereichs lag,
+
+soweit für diese Zeiten nicht bereits eine Leistung aus einem System der sozialen Sicherheit erbracht wird. Als System der sozialen Sicherheit ist jedes System anzusehen, in das in abhängiger Beschäftigung stehende Personen durch öffentlich-rechtlichen Zwang einbezogen wurden, um sie und ihre Hinterbliebenen für den Fall der Minderung der Erwerbsfähigkeit, des Alters und des Todes oder für einen oder mehrere dieser Fälle durch regelmäßig wiederkehrende Geldleistungen zu sichern.
 
 (2) Dieses Gesetz ergänzt die rentenrechtlichen Vorschriften des Gesetzes zur Regelung der Wiedergutmachung nationalsozialistischen Unrechts in der Sozialversicherung.
 
@@ -27,6 +33,8 @@
 1. für die Berechnung der Rente als Beiträge nach den Reichsversicherungsgesetzen für eine Beschäftigung außerhalb des Bundesgebiets sowie
 
 2. für die Erbringung von Leistungen ins Ausland als Beiträge für eine Beschäftigung im Bundesgebiet
+
+(Ghetto-Beitragszeiten).
 
 (2) Zusätzliche Entgeltpunkte für Beitragszeiten außerhalb des Bundesgebiets sind auf Grund von Ghetto-Beitragszeiten nicht zu ermitteln.
 

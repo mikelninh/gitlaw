@@ -15,6 +15,8 @@ Die Münze wird ab dem 27. April 2017 in den Verkehr gebracht. Sie besteht aus d
 
 Die Bildseite zeigt – aus einer besonderen Vogelperspektive – Baumriesen, an denen entlang der Betrachter in die tropische Zone eintaucht sowie einen Papagei als Symbol für die Biodiversität der Tropen. Diese realistischen Bildelemente abstrahieren die tropische Zone mit dem immerfeuchten Regenwald. Der rote Ring definiert den Übergang in eine luftige Freifläche, die die Ausdruckskraft des Entwurfes besonders zur Geltung kommen lässt.
 
+Die Wertseite zeigt einen Adler, den Schriftzug „BUNDESREPUBLIK DEUTSCHLAND“, Wertziffer und Wertbezeichnung, die Jahreszahl 2017, die zwölf Europasterne sowie – je nach Prägestätte – das Münzzeichen „A“ (Berlin), „D“ (München), „F“ (Stuttgart), „G“ (Karlsruhe) oder „J“ (Hamburg).
+
 Der glatte Münzrand enthält in vertiefter Prägung die Inschrift:
 
 „KLIMAZONEN DER ERDE •“.
@@ -23,4 +25,11 @@ Der Entwurf der Münze stammt von der Künstlerin Stefanie Radtke aus Leipzig.
 
 ### Schlussformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX)
+
+(Fundstelle: BGBl. I 2017, 862)
+
+| [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| --- | --- |

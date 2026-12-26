@@ -47,11 +47,47 @@ Das Bundesministerium der Finanzen verordnet aufgrund des § 68 Absatz 5 des Ein
 
 (2) Die datenliefernde Stelle ergänzt den Datensatz nach Absatz 1 um die Daten, die für die abrufberechtigte Stelle zur Anspruchsprüfung und Bemessung der jeweiligen Leistung erforderlich sind. Der Datenabruf ist zu beschränken
 
-1. auf folgende Daten des Kindes: a)die Identifikationsnummer nach § 139b der Abgabenordnung,b)die Vornamen und den Nachnamen sowie frühere Namen,c)den Tag der Geburt,d)das Geschlecht,e)die gegenwärtige oder die letzte bekannte Anschrift undf)die Vornamen und den oder die Nachnamen sowie frühere Namen der Eltern; die Identifikationsnummer nach § 139b der Abgabenordnung, die Vornamen und den Nachnamen sowie frühere Namen, den Tag der Geburt, das Geschlecht, die gegenwärtige oder die letzte bekannte Anschrift und die Vornamen und den oder die Nachnamen sowie frühere Namen der Eltern;
+1. auf folgende Daten des Kindes:
 
-2. auf folgende Daten der Personen, denen Kindergeld zusteht oder ohne Berücksichtigung des § 64 des Einkommensteuergesetzes zustehen würde: a)die Identifikationsnummer nach § 139b der Abgabenordnung,b)die Vornamen und den Nachnamen sowie frühere Namen,c)den Tag der Geburt,d)das Geschlecht,e)die gegenwärtige oder die letzte bekannte Anschrift undf)die Staatsangehörigkeit, soweit der Datenabruf durch eine Stelle nach § 1 Absatz 1 Nummer 3 erfolgt; die Identifikationsnummer nach § 139b der Abgabenordnung, die Vornamen und den Nachnamen sowie frühere Namen, den Tag der Geburt, das Geschlecht, die gegenwärtige oder die letzte bekannte Anschrift und die Staatsangehörigkeit, soweit der Datenabruf durch eine Stelle nach § 1 Absatz 1 Nummer 3 erfolgt;
+a) die Identifikationsnummer nach § 139b der Abgabenordnung,
 
-3. auf folgende Daten zur Kindergeldfestsetzung und -erhebung: a)den Tag der Antragstellung,b)den Tag des Bescheides der Kindergeldfestsetzung,c)den Tag des Bescheides der Aufhebung der Kindergeldfestsetzung,d)den Zeitraum der Kindergeldfestsetzung und den Zeitraum, für den die Kindergeldfestsetzung aufgehoben wurde,e)den Tag der Auszahlung undf)die Höhe des ausgezahlten Kindergeldes, soweit der Datenabruf durch eine abrufberechtigte Stelle nach § 1 Absatz 1 Nummer 1, 2, 5 oder 6 erfolgt. den Tag der Antragstellung, den Tag des Bescheides der Kindergeldfestsetzung, den Tag des Bescheides der Aufhebung der Kindergeldfestsetzung, den Zeitraum der Kindergeldfestsetzung und den Zeitraum, für den die Kindergeldfestsetzung aufgehoben wurde, den Tag der Auszahlung und die Höhe des ausgezahlten Kindergeldes, soweit der Datenabruf durch eine abrufberechtigte Stelle nach § 1 Absatz 1 Nummer 1, 2, 5 oder 6 erfolgt.
+b) die Vornamen und den Nachnamen sowie frühere Namen,
+
+c) den Tag der Geburt,
+
+d) das Geschlecht,
+
+e) die gegenwärtige oder die letzte bekannte Anschrift und
+
+f) die Vornamen und den oder die Nachnamen sowie frühere Namen der Eltern;
+
+2. auf folgende Daten der Personen, denen Kindergeld zusteht oder ohne Berücksichtigung des § 64 des Einkommensteuergesetzes zustehen würde:
+
+a) die Identifikationsnummer nach § 139b der Abgabenordnung,
+
+b) die Vornamen und den Nachnamen sowie frühere Namen,
+
+c) den Tag der Geburt,
+
+d) das Geschlecht,
+
+e) die gegenwärtige oder die letzte bekannte Anschrift und
+
+f) die Staatsangehörigkeit, soweit der Datenabruf durch eine Stelle nach § 1 Absatz 1 Nummer 3 erfolgt;
+
+3. auf folgende Daten zur Kindergeldfestsetzung und -erhebung:
+
+a) den Tag der Antragstellung,
+
+b) den Tag des Bescheides der Kindergeldfestsetzung,
+
+c) den Tag des Bescheides der Aufhebung der Kindergeldfestsetzung,
+
+d) den Zeitraum der Kindergeldfestsetzung und den Zeitraum, für den die Kindergeldfestsetzung aufgehoben wurde,
+
+e) den Tag der Auszahlung und
+
+f) die Höhe des ausgezahlten Kindergeldes, soweit der Datenabruf durch eine abrufberechtigte Stelle nach § 1 Absatz 1 Nummer 1, 2, 5 oder 6 erfolgt.
 
 (3) Die datenliefernde Stelle setzt geeignete technische und organisatorische Maßnahmen um zum Schutz der personenbezogenen Daten und zum Nachweis, dass die Verarbeitung dieser Daten im Einklang mit der Verordnung (EU) 2016/679 steht.
 

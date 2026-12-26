@@ -70,7 +70,13 @@ Die nach Artikel 11 Absatz 6 Satz 3, Absatz 7 Satz 1 und Absatz 9 Satz 1, Artike
 
 20. entgegen Artikel 21 Absatz 2 in Verbindung mit Artikel 11 Absatz 2 Unterabsatz 2 eine CE-Kennzeichnung nicht, nicht richtig oder nicht rechtzeitig anbringt oder
 
-21. einer vollziehbaren Anordnung nach a)Artikel 40 Absatz 1 Unterabsatz 2, Absatz 4 Unterabsatz 1 oder Artikel 42 Absatz 1 oderb)Artikel 43 Artikel 40 Absatz 1 Unterabsatz 2, Absatz 4 Unterabsatz 1 oder Artikel 42 Absatz 1 oder Artikel 43
+21. einer vollziehbaren Anordnung nach
+
+a) Artikel 40 Absatz 1 Unterabsatz 2, Absatz 4 Unterabsatz 1 oder Artikel 42 Absatz 1 oder
+
+b) Artikel 43
+
+zuwiderhandelt.
 
 (2) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nummer 2, 4, 8, 9, 12 bis 18, 20 und 21 Buchstabe a mit einer Geldbuße bis zu fünfzigtausend Euro, in den übrigen Fällen mit einer Geldbuße bis zu zehntausend Euro geahndet werden.
 

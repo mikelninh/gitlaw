@@ -2,7 +2,7 @@
 
 **Abkürzung:** KAEAAnO
 **Ausfertigungsdatum:** 1943-02-27
-**Stand:** AnO für Strom u. Gas aufgeh. durch § 9 Satz 2 V v. 9.1.1992 I 12 mWv 1.1.1992
+**Hinweis:** AnO für Strom u. Gas aufgeh. durch § 9 Satz 2 V v. 9.1.1992 I 12 mWv 1.1.1992
 
 ---
 
@@ -14,7 +14,11 @@ Auf Grund des § 2 des Gesetzes zur Durchführung des Vierjahresplans - Bestellu
 
 (1) Konzessionsabgaben im Sinne der Konzessionsabgabenanordnung sind alle Entgelte, die ein Versorgungsunternehmen an eine Gemeinde, einen Gemeindeverband oder einen Zweckverband für die Gestattung der Benutzung der Verkehrsräume zur Verlegung von Versorgungsleitungen oder den Verzicht auf eine anderweite Regelung der Versorgung im Gebiet der Gemeinde, des Gemeindeverbands oder des Zweckverbands entrichtet, die Empfänger der Abgabe sind. Das Recht der Gemeinden am Wegeeigentum bleibt unberührt.
 
+(2) Den Gemeindeverbänden stehen die Reichsgaue als Selbstverwaltungskörperschaften und die Länder, den Zweckverbänden die Zusammenschlüsse des öffentlichen und privaten Rechts gleich, an denen ausschließlich Länder, Reichsgaue, Gemeindeverbände, Gemeinden, Zweckverbände oder sonstige Zusammenschlüsse von Körperschaften oder Vereinigungen der genannten Art beteiligt sind. Ausgenommen sind die Zweckverbände und Zusammenschlüsse, die Energieversorgungsunternehmen im Sinne des § 2 des Energiewirtschaftsgesetzes vom 13. Dezember 1935 (Reichsgesetzbl. I S. 1451) sind oder andere mit Wasser versorgen.
+
 ### § 2
+
+(1) Abgrenzungsentschädigungen fallen nicht unter den Begriff der Konzessionsabgaben. Sie dürfen aber nicht erhöht, in Konzessionsabgaben umgewandelt oder neu eingeführt werden, es sei denn, daß der Generalinspektor für Wasser und Energie einer Neueinführung zustimmt.
 
 (2) Diese Entgelte dürfen 1,5 vom Hundert der Roheinnahmen aus Großabnehmerlieferungen nicht überschreiten (§ 2 Abs. 1 Buchstabe a KAE). Diese Regelung gilt sowohl im Verhältnis zwischen Gemeinde und Versorgungsunternehmen als auch für Versorgungsunternehmen untereinander.
 
@@ -37,6 +41,16 @@ a) alle Lieferungen, die ausdrücklich als Lieferungen nach Sonderverträgen ode
 b) alle Lieferungen, die nicht zu öffentlich bekanntgemachten Preisen erfolgen,
 
 c) alle Lieferungen an Einzelabnehmer, die in Gemeinden von
+
+| 3.001 bis 25.000 Einwohnern |  |
+| --- | --- |
+|  | 6.000 Kubikmeter, |
+| 25.001 bis 100.000 Einwohnern |  |
+|  | 15.000 Kubikmeter |
+
+und in Gemeinden mit mehr als 100.000 Einwohnern 60.000 Kubikmeter im Jahr übersteigen ohne Rücksicht darauf, ob die Preise für diese Lieferungen öffentlich bekanntgemacht sind oder nicht.
+
+(2) Für Wasserlieferungen wird der Durchschnittspreis je Kubikmeter, der nicht mit einer Konzessionsabgabe belastet werden darf (§ 2 Abs. 1 Buchstabe a KAE), auf Antrag eines Vertragsteils durch den Reichskommissar für die Preisbildung festgesetzt, es sei denn, daß sich die Parteien darüber einigen, welche Lieferungen abgabenfrei bleiben.
 
 > § 5 Abs. 1 Buchst. c Kursivdruck: Sachlich überholt durch G v. 24.12.1956 I 1076
 
@@ -82,6 +96,8 @@ c) von dem nach allgemeinen Tarifpreisen ermittelten Rechnungsbetrag sichtbar in
 
 ### § 13
 
+Als verbilligte Sachleistungen gelten auch Heimfallverpflichtungen. Über das Verfahren ihrer Ablösung im Einzelfall entscheidet der Reichskommissar für die Preisbildung.
+
 ### § 14
 
 Vom 1. April 1943 ab ist der Elektrizitäts-, Gas- und Wasserverbrauch von Kirchen, mildtätigen Anstalten und ähnlichen Stellen, denen in Konzessionsverträgen oder mit Rücksicht auf die Gewährung verbilligter Sachleistungen an entsprechende gemeindliche Stellen Preisnachlässe eingeräumt worden sind, zu den Preisen abzurechnen, die anderen Abnehmern mit gleichen Abnahmeverhältnissen üblicherweise berechnet werden.
@@ -102,6 +118,8 @@ Pacht- oder Kaufverträge über gemeindliche Versorgungsunternehmen, die nach de
 
 (1) Ist die Umrechnung von verbilligten Sachleistungen, Gewinnausschüttungen gemäß § 8 dieser Anordnung oder eine Auseinanderrechnung nach § 7 KAE mit besonderen Schwierigkeiten verbunden, können die Vertragsparteien die Hinausschiebung der Um- oder Auseinanderrechnung und die Fortgewähr der bisherigen Leistungen längstens bis zum Schluß des Rechnungsjahrs, in dem der Krieg beendet wird, vereinbaren.
 
+(2) Straßenbeleuchtungskosten werden bis zur reichseinheitlichen Neuregelung der Vergütung von Leistungen der Versorgungsunternehmen zur Beleuchtung der öffentlichen Verkehrsräume nach den geltenden Vereinbarungen für die Zeit der Verdunklungsmaßnahmen nach der Anordnung über die Einwirkung der Verdunklungsmaßnahmen auf die Entgelte für Straßenbeleuchtung vom 17. Juli 1940 (Reichsanzeiger Nr. 167 vom 19. Juli 1940) und den zu ihrer Ergänzung und Ausführung erlassenen Vorschriften abgerechnet. Die Vorschriften der Konzessionsabgabenanordnung finden insoweit keine Anwendung.
+
 ### § 19
 
 -
@@ -121,3 +139,5 @@ Durchführungsbestimmungen zur Konzessionsabgabenanordnung und zu dieser Anordnu
 (2)
 
 ### Schlußformel
+
+Der Reichskommissar für die Preisbildung

@@ -2,11 +2,30 @@
 
 **Abkürzung:** FeuerschStG 1979
 **Ausfertigungsdatum:** 1979-12-21
-**Stand:** Neugefasst durch Bek. v. 10.1.1996 I 18;
+**Stand:** zuletzt geändert durch Art. 12 G v. 25.6.2021 I 2056
+**Hinweis:** Neugefasst durch Bek. v. 10.1.1996 I 18;
 
 ---
 
 ### Inhaltsübersicht
+
+| Gegenstand der Steuer | § 1 |
+| --- | --- |
+| Versicherungsentgelt | § 2 |
+| Bemessungsgrundlage | § 3 |
+| Ausnahme von der Besteuerung | § 3a |
+| Steuersatz | § 4 |
+| Steuerschuldner | § 5 |
+| Rückversicherung | § 6 |
+| Entstehung der Steuer | § 7 |
+| Anmeldung, Fälligkeit | § 8 |
+| Aufzeichnungspflichten und Außenprüfung | § 9 |
+| Zuständigkeit | § 10 |
+| Zerlegung | § 11 |
+| Mitteilungspflicht | § 12 |
+| Anwendungsvorschrift | § 13 |
+| Evaluation | § 14 |
+| Ermächtigungen | § 15 |
 
 ### § 1 — Gegenstand der Steuer
 
@@ -17,6 +36,8 @@
 2. Wohngebäudeversicherungen, bei denen die Versicherung teilweise auf Gefahren entfällt, die Gegenstand einer Feuerversicherung sein können,
 
 3. Hausratversicherungen, bei denen die Versicherung teilweise auf Gefahren entfällt, die Gegenstand einer Feuerversicherung sein können.
+
+Das Versicherungsentgelt aus Versicherungen, die nicht in Satz 1 Nummer 1 bis 3 genannt werden, die jedoch teilweise auf Gefahren entfallen, die Gegenstand einer Feuerversicherung sein können, unterliegt nicht der Feuerschutzsteuer.
 
 (2) Eine Versicherung im Sinne des Absatzes 1 wird auch begründet, wenn zwischen mehreren Personen oder Personenvereinigungen vereinbart wird, solche Schäden gemeinsam zu tragen, die den Gegenstand einer Versicherung im Sinne des Absatzes 1 bilden können.
 
@@ -100,6 +121,8 @@ Die Steuer entsteht mit Ablauf des Monats, in dem das Versicherungsentgelt entge
 
 5. den Steuerbetrag.
 
+Ist das im Geltungsbereich dieses Gesetzes belegene Risiko von einem nicht in dessen Geltungsbereich niedergelassenen Versicherer gedeckt, so hat dieser dem Bundeszentralamt für Steuern auf Anforderung ein vollständiges Verzeichnis der sich auf diese Risiken beziehenden Versicherungsverhältnisse mit den in Satz 2 genannten Angaben schriftlich zu übermitteln. Diese Verpflichtung besteht auch dann, wenn der Versicherer die Voraussetzungen für die Steuerpflicht oder für die Steuerentrichtung nicht für gegeben hält.
+
 (2) Bei Personen und Personenvereinigungen, die Versicherungen vermitteln oder ermächtigt sind, für einen Versicherer Zahlungen entgegenzunehmen, ist zur Ermittlung oder Aufklärung von Vorgängen, die nach diesem Gesetz der Steuer unterliegen, eine Außenprüfung (§§ 193 bis 203 der Abgabenordnung) auch insoweit zulässig, als sie der Feststellung der steuerlichen Verhältnisse anderer Personen dient, die als Versicherungsnehmer nach § 5 Abs. 2 zur Entrichtung der Steuer verpflichtet sind.
 
 (3) Eine Außenprüfung ist auch bei Personen und Personenvereinigungen zulässig, die eine Versicherung im Sinne des § 1 Abs. 2 vereinbart haben.
@@ -123,6 +146,8 @@ Zuständig ist das Bundeszentralamt für Steuern.
 3. zu 45 vom Hundert entsprechend den Anteilen an der Wohnbevölkerung zu 40 vom Hundert und den Anteilen am Bestand an Wohngebäuden zu 60 vom Hundert;
 
 4. zu 20 vom Hundert entsprechend den Anteilen an den Privathaushalten.
+
+Dabei sind jeweils die am 1. Mai des dem Zerlegungsjahr folgenden Jahres beim Statistischen Bundesamt verfügbaren neuesten Daten zugrunde zu legen.
 
 (3) Die Zerlegung wird von der Finanzbehörde der Freien und Hansestadt Hamburg durchgeführt. Dabei sind unter Berücksichtigung des jeweiligen Vorjahresergebnisses Zerlegungsanteile festzulegen. Nach diesen Zerlegungsanteilen wird die durch das Bundeszentralamt für Steuern verwaltete Feuerschutzsteuer auf die Länder verteilt und entsprechend dem monatlichen Aufkommen in Teilbeträgen bis zum 15. des folgenden Monats an die Länder überwiesen. Bis zur Ermittlung der endgültigen Zerlegungsanteile für das Vorjahr sind die bisherigen Zerlegungsanteile vorläufig zu Grunde zu legen.
 

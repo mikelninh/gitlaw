@@ -48,6 +48,8 @@ Der Mediator und die in die Durchführung des Mediationsverfahrens eingebundenen
 
 3. es sich um Tatsachen handelt, die offenkundig sind oder ihrer Bedeutung nach keiner Geheimhaltung bedürfen.
 
+Der Mediator hat die Parteien über den Umfang seiner Verschwiegenheitspflicht zu informieren.
+
 ### § 5 — Aus- und Fortbildung des Mediators; zertifizierter Mediator
 
 (1) Der Mediator stellt in eigener Verantwortung durch eine geeignete Ausbildung und eine regelmäßige Fortbildung sicher, dass er über theoretische Kenntnisse sowie praktische Erfahrungen verfügt, um die Parteien in sachkundiger Weise durch die Mediation führen zu können. Eine geeignete Ausbildung soll insbesondere vermitteln:

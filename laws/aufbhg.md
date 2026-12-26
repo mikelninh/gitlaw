@@ -20,6 +20,8 @@ Es wird ein nationaler Fonds „Aufbauhilfe“ als Sondervermögen des Bundes er
 
 2. Maßnahmen zur Wiederherstellung der Infrastruktur der betroffenen Länder und Gemeinden und weiterer öffentlich-rechtlicher Körperschaften sowie des Bundes einschließlich der Gebäude und Einrichtungen von Religionsgemeinschaften, soweit sie Körperschaften des öffentlichen Rechts sind.
 
+Aus den Mitteln des Fonds werden Soforthilfen, über die im Jahr 2013 Verwaltungsvereinbarungen zwischen dem Bund und den Ländern geschlossen wurden, erstattet.
+
 (3) Bei der Verteilung der Mittel auf Bund, Länder und Gemeinden sowie bei der Gewährung der Hilfen sind die unterschiedlichen Schadensbelastungen der Betroffenen zu berücksichtigen.
 
 (4) Die Bundesregierung erlässt mit Zustimmung des Bundesrates eine Rechtsverordnung über die Verteilung und Verwendung der Mittel des Fonds und die Einzelheiten der näheren Durchführung.

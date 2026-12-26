@@ -25,4 +25,9 @@ Der Entwurf stammt vom Künstler Erich Ott aus München.
 
 ### Schlussformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX)
+
+| [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| --- | --- |

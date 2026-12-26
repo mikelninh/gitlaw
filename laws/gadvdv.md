@@ -2,7 +2,7 @@
 
 **Abkürzung:** GADVDV
 **Ausfertigungsdatum:** 2025-03-18
-**Stand:** Ersetzt V 2030-7-6-5 v. 8.7.2004 I 1591 (LAP-gehDAAV 2004)
+**Hinweis:** Ersetzt V 2030-7-6-5 v. 8.7.2004 I 1591 (LAP-gehDAAV 2004)
 
 ---
 
@@ -104,6 +104,8 @@
 
 5. höchstens sechs definierte Schlüsselkompetenzen, die im mündlichen Teil bewertet werden.
 
+Das Auswärtige Amt kann in der Bewertungs- und Gewichtungssystematik festlegen, unter welchen Voraussetzungen eine geringfügige Unterschreitung einer Mindestpunktzahl nach Nummer 4 durch eine besonders gute Leistung in einem oder mehreren anderen Abschnitten des schriftlichen Teils ausgeglichen werden kann. Es muss eine Mindestpunktzahl für den Gesamtwert aller Schlüsselkompetenzen nach Nummer 5 festlegen. Es kann außerdem eine für eine Einstellungszusage erforderliche Mindestpunktzahl für jede Schlüsselkompetenz gesondert festlegen.
+
 (3) Das Auswärtige Amt unterrichtet die Bewerberinnen und Bewerber mit einer Einladung jeweils zum mündlichen und zum schriftlichen Teil des Auswahlverfahrens über die Dauer und den Ablauf des jeweiligen Teils.
 
 ### § 8 — Schriftlicher Teil des Auswahlverfahrens
@@ -119,6 +121,8 @@
 3. Tests zu berufsbezogenen Persönlichkeitsmerkmalen und
 
 4. Sprachprüfungen in der englischen und einer weiteren Sprache eines vom Auswärtigen Amt festgelegten Sprachenkanons.
+
+Bei Bedarf kann der schriftliche Teil durch weitere Auswahlinstrumente ergänzt werden.
 
 (3) Der schriftliche Teil ist bestanden, wenn die Bewerberin oder der Bewerber die nach der Bewertungs- und Gewichtungssystematik festgelegte Mindestpunktzahl für jeden Abschnitt erreicht hat oder, soweit vorgesehen, die Unterschreitung einer Mindestpunktzahl ausgleichen konnte.
 
@@ -150,6 +154,8 @@
 
 5. Gruppenaufgabe.
 
+Bei Bedarf kann der mündliche Teil des Auswahlverfahrens durch weitere Auswahlinstrumente ergänzt werden.
+
 ### § 11 — Auswahlkommission
 
 (1) Für die Durchführung eines Auswahlverfahrens richtet das Auswärtige Amt jeweils eine Auswahlkommission ein. Bei Bedarf können mehrere Auswahlkommissionen eingerichtet werden. In diesem Fall ist sicherzustellen, dass alle Auswahlkommissionen den gleichen Bewertungs- und Auswahlmaßstab anlegen.
@@ -158,9 +164,31 @@
 
 (3) Eine Auswahlkommission besteht
 
-1. aus einer der folgenden Personen als Vorsitzender oder Vorsitzendem: a)der Leiterin oder dem Leiter der Akademie Auswärtiger Dienst,b)der stellvertretenden Leiterin oder dem stellvertretenden Leiter der Akademie Auswärtiger Dienst,c)der Leiterin oder dem Leiter der Zentralabteilung des Auswärtigen Amts,d)der oder dem Beauftragten für Personal im Auswärtigen Amt,e)der Leiterin oder dem Leiter eines Personalreferats des Auswärtigen Amts oder der Stellvertreterin oder dem Stellvertreter,f)der Ausbildungsleiterin oder dem Ausbildungsleiter für den höheren Auswärtigen Dienst oderg)der Ausbildungsleiterin oder dem Ausbildungsleiter für den gehobenen Auswärtigen Dienst und der Leiterin oder dem Leiter der Akademie Auswärtiger Dienst, der stellvertretenden Leiterin oder dem stellvertretenden Leiter der Akademie Auswärtiger Dienst, der Leiterin oder dem Leiter der Zentralabteilung des Auswärtigen Amts, der oder dem Beauftragten für Personal im Auswärtigen Amt, der Leiterin oder dem Leiter eines Personalreferats des Auswärtigen Amts oder der Stellvertreterin oder dem Stellvertreter, der Ausbildungsleiterin oder dem Ausbildungsleiter für den höheren Auswärtigen Dienst oder der Ausbildungsleiterin oder dem Ausbildungsleiter für den gehobenen Auswärtigen Dienst und
+1. aus einer der folgenden Personen als Vorsitzender oder Vorsitzendem:
 
-2. aus mindestens zwei und höchstens vier der folgenden Personen als Beisitzerinnen und Beisitzer: a)der Leiterin oder dem Leiter des Personalreferats für den gehobenen Auswärtigen Dienst; vertreten wird sie oder er durch Beschäftigte der Personalreferate für den gehobenen oder höheren Dienst, die dem gehobenen oder höheren Auswärtigen Dienst angehören oder vergleichbare Tarifbeschäftigte sind,b)der Ausbildungsleiterin oder dem Ausbildungsleiter für den gehobenen Auswärtigen Dienst; vertreten wird sie oder er durch Beschäftigte der Ausbildungsleitungen für den mittleren, gehobenen oder höheren Dienst, die dem gehobenen oder höheren Auswärtigen Dienst angehören oder vergleichbare Tarifbeschäftigte sind,c)Bediensteten des gehobenen oder höheren Auswärtigen Dienstes oder vergleichbare Tarifbeschäftigte, die mindestens eine Inlands- und eine Auslandsstandzeit absolviert haben. der Leiterin oder dem Leiter des Personalreferats für den gehobenen Auswärtigen Dienst; vertreten wird sie oder er durch Beschäftigte der Personalreferate für den gehobenen oder höheren Dienst, die dem gehobenen oder höheren Auswärtigen Dienst angehören oder vergleichbare Tarifbeschäftigte sind, der Ausbildungsleiterin oder dem Ausbildungsleiter für den gehobenen Auswärtigen Dienst; vertreten wird sie oder er durch Beschäftigte der Ausbildungsleitungen für den mittleren, gehobenen oder höheren Dienst, die dem gehobenen oder höheren Auswärtigen Dienst angehören oder vergleichbare Tarifbeschäftigte sind, Bediensteten des gehobenen oder höheren Auswärtigen Dienstes oder vergleichbare Tarifbeschäftigte, die mindestens eine Inlands- und eine Auslandsstandzeit absolviert haben.
+a) der Leiterin oder dem Leiter der Akademie Auswärtiger Dienst,
+
+b) der stellvertretenden Leiterin oder dem stellvertretenden Leiter der Akademie Auswärtiger Dienst,
+
+c) der Leiterin oder dem Leiter der Zentralabteilung des Auswärtigen Amts,
+
+d) der oder dem Beauftragten für Personal im Auswärtigen Amt,
+
+e) der Leiterin oder dem Leiter eines Personalreferats des Auswärtigen Amts oder der Stellvertreterin oder dem Stellvertreter,
+
+f) der Ausbildungsleiterin oder dem Ausbildungsleiter für den höheren Auswärtigen Dienst oder
+
+g) der Ausbildungsleiterin oder dem Ausbildungsleiter für den gehobenen Auswärtigen Dienst und
+
+2. aus mindestens zwei und höchstens vier der folgenden Personen als Beisitzerinnen und Beisitzer:
+
+a) der Leiterin oder dem Leiter des Personalreferats für den gehobenen Auswärtigen Dienst; vertreten wird sie oder er durch Beschäftigte der Personalreferate für den gehobenen oder höheren Dienst, die dem gehobenen oder höheren Auswärtigen Dienst angehören oder vergleichbare Tarifbeschäftigte sind,
+
+b) der Ausbildungsleiterin oder dem Ausbildungsleiter für den gehobenen Auswärtigen Dienst; vertreten wird sie oder er durch Beschäftigte der Ausbildungsleitungen für den mittleren, gehobenen oder höheren Dienst, die dem gehobenen oder höheren Auswärtigen Dienst angehören oder vergleichbare Tarifbeschäftigte sind,
+
+c) Bediensteten des gehobenen oder höheren Auswärtigen Dienstes oder vergleichbare Tarifbeschäftigte, die mindestens eine Inlands- und eine Auslandsstandzeit absolviert haben.
+
+Soweit erforderlich, können abweichend von Satz 1 Nummer 1 auch sonstige Beamtinnen oder Beamte des höheren Auswärtigen Dienstes, die mindestens eine Inlands- und eine Auslandsstandzeit absolviert haben, Vorsitzende oder Vorsitzender sein. Die Auswahlkommission soll mit mindestens einem Beisitzer oder einer Beisitzerin nach Satz 1 Nummer 2 Buchstabe c besetzt sein. Ist eine solche Besetzung aus wichtigem Grund nicht möglich, ist dieser Grund aktenkundig zu machen.
 
 (4) Eine Auswahlkommission soll geschlechterparitätisch besetzt sein. Ist eine geschlechterparitätische Besetzung aus wichtigem Grund nicht möglich, ist dieser Grund aktenkundig zu machen.
 
@@ -194,6 +222,15 @@
 
 (2) Das Studium gliedert sich in vier fachtheoretische und zwei praxisintegrierende Studienabschnitte. Die Studienabschnitte verteilen sich wie folgt auf die Semester:
 
+| Semester | Studienabschnitt |
+| --- | --- |
+| 1. Semester | Fachtheoretischer Studienabschnitt I |
+| 2. Semester | Praxisintegrierender Studienabschnitt I |
+| 3. Semester | Fachtheoretischer Studienabschnitt II |
+| 4. Semester | Fachtheoretischer Studienabschnitt III |
+| 5. Semester | Praxisintegrierender Studienabschnitt II |
+| 6. Semester | Fachtheoretischer Studienabschnitt IV |
+
 (3) Die Dekanin oder der Dekan des Fachbereichs Auswärtige Angelegenheiten kann eine andere geeignete Hochschule mit der Durchführung des fachtheoretischen Studienabschnittes II beauftragen.
 
 (4) Das Studium hat einen Gesamtumfang von 180 Leistungspunkten nach dem Europäischen System zur Übertragung und Akkumulierung von Studienleistungen (ECTS-Leistungspunkte). Ein ECTS-Leistungspunkt entspricht einem Arbeitsaufwand von 30 Zeitstunden.
@@ -203,6 +240,8 @@
 1. ein verwaltungsnahes duales Hochschulstudium mit einem Bachelor oder einem Diplomgrad mit dem Zusatz „Fachhochschule“ abgeschlossen hat oder
 
 2. über einen Abschluss verfügt, der dem Abschluss nach Nummer 1 gleichwertig ist.
+
+Die Entscheidung über das Vorliegen der Voraussetzungen für eine Verkürzung trifft das Auswärtige Amt.
 
 ### § 15 — Studieninhalte
 
@@ -380,6 +419,26 @@ Das Prüfungsamt ist beim Auswärtigen Amt eingerichtet. Es hat die förmliche Z
 
 (1) Die Prüfungsleistungen werden, soweit sich aus § 29 Absatz 5 bis 7, § 35 Absatz 4 und § 53 Absatz 2 nichts anderes ergibt, wie folgt bewertet:
 
+|  | Prozentualer Anteil der erreichten Leistungspunktzahl an der erreichbaren Leistungspunktzahl | Rangpunkte | Note | Erläuterung |
+| --- | --- | --- | --- | --- |
+|  | 1 | 2 | 3 | 4 |
+| 1 | 100,00 bis 93,70 | 15 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maße entspricht |
+| 2 | 93,69 bis 87,50 | 14 |  |  |
+| 3 | 87,49 bis 83,40 | 13 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 4 | 83,39 bis 79,20 | 12 |  |  |
+| 5 | 79,19 bis 75,00 | 11 |  |  |
+| 6 | 74,99 bis 70,90 | 10 | befriedigend | eine Leistung, die im Allgemeinen den Anforderungen entspricht |
+| 7 | 70,89 bis 66,70 | 9 |  |  |
+| 8 | 66,69 bis 62,50 | 8 |  |  |
+| 9 | 62,49 bis 58,40 | 7 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 10 | 58,39 bis 54,20 | 6 |  |  |
+| 11 | 54,19 bis 50,00 | 5 |  |  |
+| 12 | 49,99 bis 41,70 | 4 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden können |
+| 13 | 41,69 bis 33,40 | 3 |  |  |
+| 14 | 33,39 bis 25,00 | 2 |  |  |
+| 15 | 24,99 bis 12,50 | 1 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden können |
+| 16 | 12,49 bis 0,00 | 0 |  |  |
+
 (2) Die Rangpunkte einzelner Prüfungsformen sind entsprechend den im Modulhandbuch ausgewiesenen Prozentsätzen zu gewichten, wobei nur zwei Dezimalstellen berechnet und anschließend die Rangpunkte kaufmännisch auf volle Rangpunkte gerundet werden.
 
 (3) Wird eine Prüfungsleistung von mehreren Prüferinnen und Prüfern bewertet, ist bei abweichenden Bewertungen das arithmetische Mittel aus den insgesamt vergebenen Rangpunkten zu bilden und kaufmännisch auf volle Rangpunkte zu runden.
@@ -410,7 +469,31 @@ Das Prüfungsamt ist beim Auswärtigen Amt eingerichtet. Es hat die förmliche Z
 
 (6) Überschreitet die erreichte Punktzahl die Mindestpunktzahl, werden die Rangpunkte wie folgt vergeben:
 
+|  | Überschreiten der Mindestpunktzahl um … Prozent der Differenz zwischen erreichbarer Punktzahl und Mindestpunktzahl | Rangpunkte |
+| --- | --- | --- |
+|  | 1 | 2 |
+| 1 | 87,50 | 15 |
+| 2 | 75,00 | 14 |
+| 3 | 66,67 | 13 |
+| 4 | 58,33 | 12 |
+| 5 | 50,00 | 11 |
+| 6 | 41,67 | 10 |
+| 7 | 33,33 | 9 |
+| 8 | 25,00 | 8 |
+| 9 | 16,67 | 7 |
+| 10 | 8,33 | 6 |
+| 11 | 0 | 5 |
+
 (7) Unterschreitet die erreichte Punktzahl die Mindestpunktzahl, werden die Rangpunkte wie folgt vergeben:
+
+|  | Unterschreiten der Mindestpunktzahl um bis zu … Prozent | Rangpunkte |
+| --- | --- | --- |
+|  | 1 | 2 |
+| 1 | 16,67 | 4 |
+| 2 | 33,33 | 3 |
+| 3 | 50,00 | 2 |
+| 4 | 75,00 | 1 |
+| 5 | 100,00 | 0 |
 
 (8) Multiple-Choice-Aufgaben können elektronisch gestellt, beantwortet und ausgewertet werden. Die Integrität der Daten und die automatisierte Protokollierung der Prüfung sind zu gewährleisten.
 
@@ -458,17 +541,53 @@ Das Prüfungsamt ist beim Auswärtigen Amt eingerichtet. Es hat die förmliche Z
 
 (2) In den fachtheoretischen Studienabschnitten können die Modulprüfungen in den folgenden Prüfungsformen durchgeführt werden:
 
-1. schriftliche Prüfungen in Form von: a)Klausuren,b)Hausarbeiten undc)andere Ausarbeitungen, Klausuren, Hausarbeiten und andere Ausarbeitungen,
+1. schriftliche Prüfungen in Form von:
 
-2. mündliche Prüfungen in Form von: a)Einzel- oder Gruppenprüfungen,b)Präsentationen undc)Kolloquien, Einzel- oder Gruppenprüfungen, Präsentationen und Kolloquien,
+a) Klausuren,
 
-3. kombinierte Prüfungen in Form von: a)Projektarbeiten,b)Referaten,c)Portfolios,d)semesterbegleitenden Aufgaben unde)sonstigen kombinierten Prüfungsformen. Projektarbeiten, Referaten, Portfolios, semesterbegleitenden Aufgaben und sonstigen kombinierten Prüfungsformen.
+b) Hausarbeiten und
+
+c) andere Ausarbeitungen,
+
+2. mündliche Prüfungen in Form von:
+
+a) Einzel- oder Gruppenprüfungen,
+
+b) Präsentationen und
+
+c) Kolloquien,
+
+3. kombinierte Prüfungen in Form von:
+
+a) Projektarbeiten,
+
+b) Referaten,
+
+c) Portfolios,
+
+d) semesterbegleitenden Aufgaben und
+
+e) sonstigen kombinierten Prüfungsformen.
 
 (3) In den praxisintegrierenden Studienabschnitten können die Modulprüfungen in den folgenden Prüfungsformen durchgeführt werden:
 
-1. schriftliche Prüfungsformen in Form von: a)Hausarbeiten,b)Praxisbewertungen durch den in § 25 Absatz 3 Satz 1 genannten Personenkreis, Hausarbeiten, Praxisbewertungen durch den in § 25 Absatz 3 Satz 1 genannten Personenkreis,
+1. schriftliche Prüfungsformen in Form von:
 
-2. kombinierte Prüfungsformen in Form von: a)Projektarbeiten,b)Referaten,c)Portfolios,d)semesterbegleitenden Aufgaben sowiee)sonstigen kombinierten Prüfungsformen. Projektarbeiten, Referaten, Portfolios, semesterbegleitenden Aufgaben sowie sonstigen kombinierten Prüfungsformen.
+a) Hausarbeiten,
+
+b) Praxisbewertungen durch den in § 25 Absatz 3 Satz 1 genannten Personenkreis,
+
+2. kombinierte Prüfungsformen in Form von:
+
+a) Projektarbeiten,
+
+b) Referaten,
+
+c) Portfolios,
+
+d) semesterbegleitenden Aufgaben sowie
+
+e) sonstigen kombinierten Prüfungsformen.
 
 (4) Gruppenprüfungen sind zulässig, soweit die Einzelleistungen der Studierenden eindeutig voneinander abgrenzbar und einzeln bewertbar sind.
 
@@ -536,7 +655,11 @@ Die Diplomarbeit ist beim Prüfungsamt nach den Vorgaben der Ausbildungsrichtlin
 
 1. die in Absatz 2 genannten Lehrenden und Lehrbeauftragten und
 
-2. Beamtinnen und Beamte des höheren oder des gehobenen Auswärtigen Dienstes oder vergleichbare Tarifbeschäftigte, die a)einen Diplom- oder Bachelorabschluss oder eine gleichwertige Qualifikation haben oderb)mindestens vier Jahre auf dem Gebiet beruflich tätig sind, dem das Thema entnommen ist. einen Diplom- oder Bachelorabschluss oder eine gleichwertige Qualifikation haben oder mindestens vier Jahre auf dem Gebiet beruflich tätig sind, dem das Thema entnommen ist.
+2. Beamtinnen und Beamte des höheren oder des gehobenen Auswärtigen Dienstes oder vergleichbare Tarifbeschäftigte, die
+
+a) einen Diplom- oder Bachelorabschluss oder eine gleichwertige Qualifikation haben oder
+
+b) mindestens vier Jahre auf dem Gebiet beruflich tätig sind, dem das Thema entnommen ist.
 
 ### § 44 — Begutachtung der Diplomarbeit
 
@@ -604,6 +727,8 @@ Für das Diplomkolloquium werden zwei Prüferinnen und Prüfer bestellt, in der 
 
 3. das Ergebnis von Diplomarbeit und Diplomkolloquium mit insgesamt 20 Prozent.
 
+Die Rangpunkte, die in den Modulprüfungen in den fachtheoretischen und in den praxisintegrierenden Studienabschnitten erworben wurden, werden entsprechend dem Verhältnis der erworbenen ECTS-Leistungspunkte gewichtet.
+
 (3) Ist die Diplomprüfung bestanden, so werden die Rangpunkte kaufmännisch auf eine ganze Zahl gerundet. Den gerundeten Rangpunkten wird die entsprechende Note zugeordnet und als Abschlussnote festgesetzt.
 
 ### § 54 — Diplomurkunde, Abschlusszeugnis, ergänzende Dokumente
@@ -648,7 +773,11 @@ Wer die Diplomprüfung endgültig nicht bestanden hat, erhält vom Prüfungsamt
 
 (3) Liegt ein wichtiger Grund der Verhinderung vor, so entscheidet der Prüfungsausschuss
 
-1. bei der Diplomarbeit oder bei anderen Prüfungen oder Prüfungsteilen mit mindestens zweitägiger Bearbeitungszeit a)bei Verhinderung von weniger als der Hälfte der Bearbeitungszeit, dass die Bearbeitungszeit entsprechend der Dauer der Abwesenheit verlängert wird,b)bei Verhinderung von mindestens der Hälfte der Bearbeitungszeit, dass die Prüfung oder der Prüfungsteil als nicht begonnen gilt und ein neues Thema auszugeben ist, bei Verhinderung von weniger als der Hälfte der Bearbeitungszeit, dass die Bearbeitungszeit entsprechend der Dauer der Abwesenheit verlängert wird, bei Verhinderung von mindestens der Hälfte der Bearbeitungszeit, dass die Prüfung oder der Prüfungsteil als nicht begonnen gilt und ein neues Thema auszugeben ist,
+1. bei der Diplomarbeit oder bei anderen Prüfungen oder Prüfungsteilen mit mindestens zweitägiger Bearbeitungszeit
+
+a) bei Verhinderung von weniger als der Hälfte der Bearbeitungszeit, dass die Bearbeitungszeit entsprechend der Dauer der Abwesenheit verlängert wird,
+
+b) bei Verhinderung von mindestens der Hälfte der Bearbeitungszeit, dass die Prüfung oder der Prüfungsteil als nicht begonnen gilt und ein neues Thema auszugeben ist,
 
 2. bei sonstigen Prüfungen oder Prüfungsteilen, dass die Prüfung oder der Prüfungsteil als nicht begonnen gilt und zum nächstmöglichen Prüfungstermin nachzuholen ist.
 

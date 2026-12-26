@@ -1,6 +1,4 @@
-# Verordnung über die Ausbildungsförderung für den
-Besuch von Ausbildungsstätten für Psychotherapie und
-Kinder- und Jugendlichenpsychotherapie
+# Verordnung über die Ausbildungsförderung für den Besuch von Ausbildungsstätten für Psychotherapie und Kinder- und Jugendlichenpsychotherapie
 
 **Abkürzung:** PsychThV
 **Ausfertigungsdatum:** 2000-07-27

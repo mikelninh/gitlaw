@@ -2,7 +2,7 @@
 
 **Abkürzung:** IHKG
 **Ausfertigungsdatum:** 1956-12-18
-**Stand:** Zuletzt geändert durch Art. 1 G v. 7.8.2021 I 3306
+**Stand:** Zuletzt geändert durch Art. 6 G v. 20.7.2026 I Nr. 215
 
 ---
 
@@ -15,6 +15,18 @@
 2. für die Förderung der gewerblichen Wirtschaft ihres Bezirks zu wirken,
 
 3. für die Wahrung von Anstand und Sitte der ehrbaren Kaufleute, einschließlich deren sozialer und gesellschaftlicher Verantwortung, zu wirken
+
+und dabei stets die wirtschaftlichen Interessen einzelner Gewerbezweige oder Betriebe abwägend und ausgleichend zu berücksichtigen. Im Rahmen ihrer Aufgaben haben die Industrie- und Handelskammern insbesondere
+
+1. durch Vorschläge, Gutachten und Berichte die Behörden zu unterstützen und zu beraten,
+
+2. das Recht, zu den im Gesamtinteresse der ihnen zugehörigen Gewerbetreibenden liegenden wirtschaftspolitischen Angelegenheiten ihres Bezirks in behördlichen oder gerichtlichen Verfahren sowie gegenüber der Öffentlichkeit Stellung zu nehmen.
+
+Bei der Wahrnehmung ihrer Aufgaben haben die Industrie- und Handelskammern den angemessenen Minderheitenschutz zu gewährleisten,
+
+1. indem im Rahmen der Kommunikation auf abweichende Positionen hingewiesen wird und
+
+2. abweichende Stellungnahmen in zumutbarer Form öffentlich zugänglich gemacht werden.
 
 (2) Die Industrie- und Handelskammern können Anlagen und Einrichtungen, die der Förderung der gewerblichen Wirtschaft oder einzelner Gewerbezweige dienen, begründen, unterhalten und unterstützen sowie Maßnahmen zur Förderung und Durchführung der kaufmännischen und gewerblichen Berufsbildung unter Beachtung der geltenden Rechtsvorschriften, insbesondere des Berufsbildungsgesetzes, treffen.
 
@@ -68,6 +80,16 @@ c) Zusammenschlüsse der unter Buchstabe b genannten Genossenschaften bis zu ein
 
 (8) Hinsichtlich der Beiträge, Sonderbeiträge, Gebühren und Auslagen sind
 
+für die Verjährung
+
+die Vorschriften der Abgabenordnung über die Verjährung der Steuern vom Einkommen und Vermögen,
+
+für die Einziehung und Beitreibung
+
+die für Gemeindeabgaben geltenden landesrechtlichen Vorschriften
+
+entsprechend anzuwenden. Durch Landesrecht kann Verfahren und Zuständigkeit für Einziehung und Beitreibung abweichend geregelt werden.
+
 ### § 4
 
 (1) Die Organe der Industrie- und Handelskammer sind
@@ -101,6 +123,8 @@ c) Zusammenschlüsse der unter Buchstabe b genannten Genossenschaften bis zu ein
 8. die Satzung gemäß § 3 Abs. 7a (Finanzstatut) und
 
 9. Fragen, die für die gewerbliche Wirtschaft ihres Bezirks oder die Arbeit der Industrie- und Handelskammer von grundsätzlicher Bedeutung sind.
+
+Soweit nach Satz 2 Nr. 7 die elektronische Verkündung von Satzungsrecht vorgesehen ist, hat diese im Bundesanzeiger zu erfolgen.
 
 ### § 5
 
@@ -138,6 +162,8 @@ Werden bei den Industrie- und Handelskammern zur Durchführung anderer als der i
 
 3. es sich um Daten aus allgemein zugänglichen Quellen handelt.
 
+Die Sätze 1 und 2 gelten für Daten über angebotene Waren und Dienstleistungen sowie über die Betriebsgrößen entsprechend. Werden die Daten bei den Kammerzugehörigen erhoben, sind auskunftspflichtig die Inhaber oder diejenigen, die allein oder zusammen mit anderen zur gesetzlichen Vertretung einer kammerzugehörigen juristischen Person, Handelsgesellschaft oder Personenmehrheit befugt sind. Auskunftspflichtig sind auch besonders bestellte Bevollmächtigte und in das Handelsregister eingetragene Prokuristen von Kammerzugehörigen.
+
 (2) Die Industrie- und Handelskammern und ihre Gemeinschaftseinrichtungen, die öffentliche Stellen im Sinne des § 2 Absatz 2 des Bundesdatenschutzgesetzes sind, erheben zur Feststellung der Kammerzugehörigkeit und zur Festsetzung der Beiträge der Kammerzugehörigen Angaben zur Gewerbesteuerveranlagung, wie sie auch zur Feststellung der Kammerzugehörigkeit im Sinne des § 2 Absatz 1 erforderlich sind, sowie die nach § 3 Absatz 3 erforderlichen Bemessungsgrundlagen bei den Finanzbehörden.
 
 (3) Die Industrie- und Handelskammern und ihre Gemeinschaftseinrichtungen, die öffentliche Stellen im Sinne des § 2 Absatz 2 des Bundesdatenschutzgesetzes sind, verarbeiten die in den Absätzen 1 und 2 genannten Daten, soweit dies zur Erfüllung der ihnen nach diesem Gesetz übertragenen Aufgaben erforderlich ist. Andere als die in Satz 1 genannten Daten verarbeiten sie nur, soweit eine andere Rechtsvorschrift dies erlaubt oder anordnet.
@@ -151,6 +177,8 @@ Werden bei den Industrie- und Handelskammern zur Durchführung anderer als der i
 3. die Art der zu übermittelnden Daten,
 
 4. die erforderlichen technischen und organisatorischen Maßnahmen nach Maßgabe der datenschutzrechtlichen Vorschriften.
+
+Die Verantwortung für die Zulässigkeit des einzelnen Abrufs trägt die Stelle, an die übermittelt wird. Die speichernde Stelle prüft die Zulässigkeit der Abrufe nur, wenn dazu Anlass besteht. Sie hat zu gewährleisten, dass die Übermittlung personenbezogener und sonstiger Daten zumindest durch geeignete Stichprobenverfahren festgestellt und überprüft werden kann. Wird ein Gesamtbestand dieser Daten abgerufen oder übermittelt (Stapelverarbeitung), so bezieht sich die Gewährleistung der Feststellung und Überprüfung nur auf die Zulässigkeit des Abrufes oder der Übermittlung des Gesamtbestandes.
 
 (5) Die Industrie- und Handelskammern dürfen zur Förderung von Geschäftsabschlüssen und zu anderen dem Wirtschaftsverkehr dienenden Zwecken die in Absatz 1 genannten Daten an nicht-öffentliche Stellen übermitteln, sofern der betroffene Kammerzugehörige der Übermittlung nicht widersprochen hat und der Empfänger der Daten sich gegenüber der übermittelnden öffentlichen Stelle verpflichtet hat, die Daten nur für den Zweck zu verarbeiten, zu dessen Erfüllung sie ihm übermittelt werden. Auf die Möglichkeit, der Übermittlung der Daten an nicht-öffentliche Stellen zu widersprechen, sind die Kammerzugehörigen unbeschadet der weiteren Vorgaben der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2) in der jeweils geltenden Fassung vor der ersten Übermittlung schriftlich oder elektronisch hinzuweisen. Daten über Zugehörige anderer Kammern hat die Industrie- und Handelskammer nach Übermittlung an die nicht-öffentliche Stelle unverzüglich zu löschen, soweit sie nicht zur Erfüllung der ihr nach diesem Gesetz übertragenen Aufgaben erforderlich sind.
 
@@ -176,6 +204,8 @@ Werden bei den Industrie- und Handelskammern zur Durchführung anderer als der i
 
 2. für die Förderung der gewerblichen Wirtschaft zu wirken
 
+und dabei stets die wirtschaftlichen Interessen der einzelnen Regionen, Gewerbezweige oder Betriebe abwägend und ausgleichend zu berücksichtigen. § 1 Absatz 1 und 5 gilt entsprechend.
+
 (2) Die Deutsche Industrie- und Handelskammer koordiniert und fördert das Netzwerk der deutschen Auslandshandelskammern, Delegiertenbüros und Repräsentanzen der deutschen Wirtschaft als Instrument der Außenwirtschaftsförderung der Bundesrepublik Deutschland. Sie kann Vertretungen in anderen Staaten gründen und unterhalten, soweit dies zur Wahrnehmung ihrer Aufgaben erforderlich ist.
 
 (3) Die Deutsche Industrie- und Handelskammer unterstützt und fördert die Zusammenarbeit und den regelmäßigen Erfahrungsaustausch der Industrie- und Handelskammern zur Wahrnehmung deren Aufgaben, insbesondere insoweit Aufgaben ganz oder teilweise einer bundeseinheitlichen Umsetzung oder zentralen Erledigung bedürfen oder der Umsetzung von Unionsrecht dienen. Hoheitliche Aufgaben, die der Industrie- und Handelskammer als zuständiger Stelle nach dem Berufsbildungsgesetz zugewiesen sind, gehören nicht zu den Aufgaben der Deutschen Industrie- und Handelskammer.
@@ -190,7 +220,7 @@ Werden bei den Industrie- und Handelskammern zur Durchführung anderer als der i
 
 (5) Innerhalb ihrer Verbandskompetenz kann die Deutsche Industrie- und Handelskammer zur Erfüllung ihrer Aufgaben Gesellschaften oder sonstige Vereinigungen gründen sowie sich an Gesellschaften, sonstigen Vereinigungen, Zusammenschlüssen oder Einrichtungen beteiligen oder diese unterstützen. Entstehende Gewinne sind zur Aufgabenerfüllung einzusetzen. Die Deutsche Industrie- und Handelskammer kann Kooperationen im Bereich der gewerblichen Wirtschaft unterstützen, koordinieren und für die Industrie- und Handelskammern Projekte von bundespolitischer Bedeutung durchführen. Zur Förderung und Durchführung der kaufmännischen und gewerblichen Berufsbildung unterstützt sie die Umsetzung der Empfehlungen des Hauptausschusses beim Bundesinstitut für Berufsbildung und die Industrie- und Handelskammern beim Erfüllen der ihnen durch Gesetz übertragenen Aufgaben im Rahmen des Berufsbildungsgesetzes.
 
-(6) Die Deutsche Industrie- und Handelskammer und das Bundesministerium für Wirtschaft und Energie berichten dem Bundestag jeweils zur Mitte einer Legislaturperiode des Bundestages über die wesentlichen Entwicklungen und Perspektiven der Deutschen Industrie- und Handelskammer, der Industrie- und Handelskammern und des Netzwerkes der deutschen Auslandshandelskammern.
+(6) Die Deutsche Industrie- und Handelskammer berichtet dem Bundestag jeweils zur Mitte einer Legislaturperiode des Bundestages über die wesentlichen Entwicklungen und Perspektiven der Deutschen Industrie- und Handelskammer, der Industrie- und Handelskammern und des Netzwerkes der deutschen Auslandshandelskammern.
 
 (7) Der Deutschen Industrie- und Handelskammer können durch Gesetz oder auf Grund eines Gesetzes weitere Aufgaben übertragen werden.
 
@@ -264,9 +294,13 @@ Werden bei den Industrie- und Handelskammern zur Durchführung anderer als der i
 
 6. einen 0,8 vom Hundert der Bemessungsgrundlagen nach § 3 Abs. 3 Satz 6 übersteigenden Umlagesatz
 
+bedürfen der Genehmigung durch die Aufsichtsbehörde des Landes.
+
 (2a) Die Satzung nach § 10 Abs. 2 sowie Änderungen der Satzung bedürfen der Genehmigung durch die Aufsichtsbehörde des Landes, in dem der Zusammenschluss seinen Sitz hat, sowie durch die Aufsichtsbehörden der beteiligten Kammern.
 
 (2b) Die Aufgabenübertragung durch eine Industrie- und Handelskammer auf andere Industrie- und Handelskammern oder auf öffentlich-rechtliche Zusammenschlüsse mit Sitz in einem anderen Bundesland sowie die Beteiligung an solchen Zusammenschlüssen bedürfen der Genehmigung der Aufsichtsbehörden der übertragenden und der übernehmenden Kammer; im Falle der Übertragung auf einen öffentlich-rechtlichen Zusammenschluss ist zusätzlich die Genehmigung der für diesen zuständigen Aufsichtsbehörde erforderlich.
+
+(3) Rechtsvorschriften, die diesem Gesetz widersprechen, werden aufgehoben; Abschnitt I des Gesetzes zur Erhaltung und Hebung der Kaufkraft vom 24. März 1934 (Reichsgesetzbl. I S. 235) und die Verordnung über die Rechnungslegung und Rechnungsprüfung während des Krieges vom 5. Juli 1940 (Reichsgesetzbl. II S. 139) finden auf die Industrie- und Handelskammern keine Anwendung.
 
 > § 11 Abs. 3 Kursivdruck: G v. 24.3.1934 I S. 235 u. V v. 5.7.1940 II S. 139 aufgeh. durch § 119 Abs. 2 Satz 1 Nr. 2 u. 7 Bundeshaushaltsordnung (BHO) v. 19.8.1969 I 1284 mWv 1.1.1970
 
@@ -334,15 +368,25 @@ Die Handelskammern Bremen und Hamburg sind berechtigt, ihre bisherige Bezeichnun
 
 2. ohne Teilnahme an der Vollversammlung oder Ausschusssitzung ihre Stimmen vor der Durchführung oder ohne Durchführung der Sitzung in Textform gegenüber dem Präsidium abzugeben.
 
+Zu einer Sitzung oder Beschlussfassung der Vollversammlung darf abweichend von anderslautenden gesetzlichen oder satzungsrechtlichen Bestimmungen in Textform eingeladen werden. In der Einladung ist der Beschluss nach Satz 1 bekannt zu geben.
+
 (3) Der Präsident einer Industrie- und Handelskammer kann auch ohne Ermächtigung in der Satzung durch Beschluss den Mitgliedern des Präsidiums ermöglichen,
 
 1. an der Präsidiumssitzung ohne Anwesenheit am Versammlungsort teilzunehmen und Mitgliederrechte im Wege der elektronischen Kommunikation auszuüben oder
 
 2. ohne Teilnahme an der Präsidiumssitzung ihre Stimmen vor der Durchführung oder ohne Durchführung der Sitzung in Textform gegenüber dem Präsidenten abzugeben.
 
+In der Einladung zur Sitzung oder Beschlussfassung ist der Beschluss nach Satz 1 bekannt zu geben.
+
 (4) In den Fällen des Absatzes 2 Satz 1 Nummer 2 oder des Absatzes 3 Satz 1 Nummer 2
 
-1. ist der jeweilige Beschluss gültig, wenn a)alle Mitglieder beteiligt wurden,b)mindestens die Hälfte der Mitglieder ihre Stimmen bis zu dem gesetzten Termin in Textform oder ihre Stimme in der Sitzung abgegeben haben undc)der Beschluss mit der nach der jeweiligen Satzung erforderlichen Mehrheit gefasst wurde, alle Mitglieder beteiligt wurden, mindestens die Hälfte der Mitglieder ihre Stimmen bis zu dem gesetzten Termin in Textform oder ihre Stimme in der Sitzung abgegeben haben und der Beschluss mit der nach der jeweiligen Satzung erforderlichen Mehrheit gefasst wurde,
+1. ist der jeweilige Beschluss gültig, wenn
+
+a) alle Mitglieder beteiligt wurden,
+
+b) mindestens die Hälfte der Mitglieder ihre Stimmen bis zu dem gesetzten Termin in Textform oder ihre Stimme in der Sitzung abgegeben haben und
+
+c) der Beschluss mit der nach der jeweiligen Satzung erforderlichen Mehrheit gefasst wurde,
 
 2. sind die Vorschriften über die Öffentlichkeit von Sitzungen nicht anzuwenden.
 
@@ -369,6 +413,8 @@ Die Handelskammern Bremen und Hamburg sind berechtigt, ihre bisherige Bezeichnun
 3. die amtierenden Vizepräsidenten des Deutschen Industrie- und Handelskammertags e. V. bis zur Wahl der Vizepräsidenten der Deutschen Industrie- und Handelskammer deren Vizepräsidenten und
 
 4. der amtierende Hauptgeschäftsführer des Deutschen Industrie- und Handelskammertags e. V. bis zur Bestellung eines Hauptgeschäftsführers der Deutschen Industrie- und Handelskammer deren bestellter Hauptgeschäftsführer.
+
+Die erste Wahl des Präsidenten und der Vizepräsidenten sowie die erste Bestellung des Hauptgeschäftsführers sollen in der ersten Sitzung der Vollversammlung der Deutschen Industrie- und Handelskammer stattfinden.
 
 (6) Der bei dem Deutschen Industrie- und Handelskammertag e. V. bestehende Betriebsrat nimmt ab dem nach Absatz 1 Satz 1 bestimmten Zeitpunkt übergangsweise die Aufgaben eines Personalrats nach dem Personalvertretungsrecht des Bundes wahr. Im Rahmen seines Übergangsmandats hat der Betriebsrat insbesondere die Aufgabe, unverzüglich den Wahlvorstand zur Einleitung der Personalratswahl zu bestellen. Das Übergangsmandat des Betriebsrates endet, sobald ein Personalrat gewählt und das Wahlergebnis bekannt gegeben worden ist, spätestens jedoch zwölf Monate nach dem in Absatz 1 Satz 1 bestimmten Zeitpunkt. Die in dem nach Absatz 1 Satz 1 bestimmten Zeitpunkt bestehenden Betriebsvereinbarungen gelten längstens für die Dauer von zwölf Monaten als Dienstvereinbarungen fort, soweit sie nicht durch eine andere Regelung ersetzt werden. Auf die bis zum nach Absatz 1 Satz 1 bestimmten Datum förmlich eingeleiteten Beteiligungsverfahren finden bis zu deren Abschluss die Bestimmungen des Betriebsverfassungsgesetzes sinngemäß Anwendung. Gleiches gilt für Verfahren vor der Einigungsstelle und den Arbeitsgerichten. Die Sätze 1 bis 3 gelten für die Jugend- und Auszubildendenvertretung entsprechend mit der Maßgabe, dass der das Übergangsmandat innehabende Betriebsrat unverzüglich nach dem in Absatz 1 Satz 1 bestimmten Zeitpunkt einen Wahlvorstand und seine vorsitzende Person zur Wahl einer Jugend- und Auszubildendenvertretung zu bestimmen hat.
 

@@ -2,7 +2,8 @@
 
 **Abkürzung:** TFG
 **Ausfertigungsdatum:** 1998-07-01
-**Stand:** Neugefasst durch Bek. v. 28.8.2007 I 2169;
+**Stand:** zuletzt geändert durch Art. 1a G v. 11.5.2023 I Nr. 123
+**Hinweis:** Neugefasst durch Bek. v. 28.8.2007 I 2169;
 
 ---
 
@@ -16,11 +17,11 @@ Zweck dieses Gesetzes ist es, nach Maßgabe der nachfolgenden Vorschriften zur G
 
 Im Sinne dieses Gesetzes
 
-1.
+1. ist Spende die bei Menschen entnommene Menge an Blut oder Blutbestandteilen, die Wirkstoff oder Arzneimittel ist oder zur Herstellung von Wirkstoffen oder Arzneimitteln und anderen Produkten zur Anwendung bei Menschen bestimmt ist,
 
-2.
+2. ist Spendeeinrichtung eine Einrichtung, die Spenden entnimmt oder deren Tätigkeit auf die Entnahme von Spenden und, soweit diese zur Anwendung bestimmt sind, auf deren Testung, Verarbeitung, Lagerung und das Inverkehrbringen gerichtet ist,
 
-3.
+3. sind Blutprodukte Blutzubereitungen im Sinne von § 4 Abs. 2 des Arzneimittelgesetzes, Sera aus menschlichem Blut im Sinne des § 4 Abs. 3 des Arzneimittelgesetzes und Blutbestandteile, die zur Herstellung von Wirkstoffen oder Arzneimitteln bestimmt sind.
 
 ## Zweiter Abschnitt: Gewinnung von Blut und Blutbestandteilen
 
@@ -36,13 +37,15 @@ Im Sinne dieses Gesetzes
 
 ### § 4 — Anforderungen an die Spendeeinrichtungen
 
-Eine Spendeeinrichtung darf nur betrieben werden, wenn Die leitende ärztliche Person nach Satz 1 Nr. 2 kann zugleich die ärztliche Person nach Satz 1 Nr. 3 sein. Der Schutz der Persönlichkeitssphäre der spendenden Personen, eine ordnungsgemäße Spendeentnahme und die Voraussetzungen für eine notfallmedizinische Versorgung der spendenden Personen sind sicherzustellen.
+Eine Spendeeinrichtung darf nur betrieben werden, wenn
 
-1.
+1. eine ausreichende personelle, bauliche, räumliche und technische Ausstattung vorhanden ist,
 
-2.
+2. die Spendeeinrichtung oder der Träger von Spendeeinrichtungen eine leitende ärztliche Person bestellt hat, die die erforderliche Sachkunde nach dem Stand der medizinischen Wissenschaft besitzt, und
 
-3.
+3. bei der Durchführung der Spendeentnahmen von einem Menschen eine ärztliche Person vorhanden ist; der Einsatz telemedizinischer Verfahren ist zulässig.
+
+Die leitende ärztliche Person nach Satz 1 Nr. 2 kann zugleich die ärztliche Person nach Satz 1 Nr. 3 sein. Der Schutz der Persönlichkeitssphäre der spendenden Personen, eine ordnungsgemäße Spendeentnahme und die Voraussetzungen für eine notfallmedizinische Versorgung der spendenden Personen sind sicherzustellen.
 
 ### § 5 — Auswahl der spendenden Personen
 
@@ -68,21 +71,23 @@ Eine Spendeeinrichtung darf nur betrieben werden, wenn Die leitende ärztliche P
 
 (1) Eine für die Gewinnung von Plasma zur Herstellung von speziellen Immunglobulinen erforderliche Spenderimmunisierung darf nur durchgeführt werden, wenn und solange sie im Interesse einer ausreichenden Versorgung der Bevölkerung mit diesen Arzneimitteln geboten ist. Sie ist nach dem Stand der medizinischen Wissenschaft und Technik durchzuführen.
 
-(2) Ein Immunisierungsprogramm darf nur durchgeführt werden, wenn und solange Mit der Anzeige an die zuständige Behörde und der Einholung des Votums der Ethik-Kommission nach Nummern 6 und 7 dürfen keine personenbezogenen Daten übermittelt werden. Zur Immunisierung sollen zugelassene Arzneimittel angewendet werden.
+(2) Ein Immunisierungsprogramm darf nur durchgeführt werden, wenn und solange
 
-1.
+1. die Risiken, die mit ihm für die Personen verbunden sind, bei denen es durchgeführt werden soll, ärztlich vertretbar sind,
 
-2.
+2. die Personen, bei denen es durchgeführt werden soll, ihre schriftliche Einwilligung hierzu erteilt haben, nachdem sie durch eine ärztliche Person über Wesen, Bedeutung und Risiken der Immunisierung sowie die damit verbundene Verarbeitung personenbezogener Daten aufgeklärt worden sind und dies schriftlich oder elektronisch bestätigt haben,
 
-3.
+3. seine Durchführung von einer ärztlichen Person, die nach dem Stand der medizinischen Wissenschaft sachkundig ist, geleitet wird,
 
-4.
+4. ein dem Stand der medizinischen Wissenschaft entsprechender Immunisierungsplan vorliegt,
 
-5.
+5. die ärztliche Kontrolle des Gesundheitszustandes der spendenden Personen während der Immunisierungsphase gewährleistet ist,
 
-6.
+6. der zuständigen Behörde die Durchführung des Immunisierungsprogramms angezeigt worden ist und
 
-7.
+7. das zustimmende Votum einer nach Landesrecht gebildeten und für die ärztliche Person nach Satz 1 Nr. 3 zuständigen und unabhängigen Ethik-Kommission vorliegt.
+
+Mit der Anzeige an die zuständige Behörde und der Einholung des Votums der Ethik-Kommission nach Nummern 6 und 7 dürfen keine personenbezogenen Daten übermittelt werden. Zur Immunisierung sollen zugelassene Arzneimittel angewendet werden.
 
 (3) Von der Durchführung des Immunisierungsprogramms ist auf der Grundlage des Immunisierungsplanes ein Protokoll anzufertigen (Immunisierungsprotokoll). Für das Immunisierungsprotokoll gilt § 11 entsprechend. Dies muss Aufzeichnungen über alle Ereignisse enthalten, die im Zusammenhang mit der Durchführung des Immunisierungsprogramms auftreten und die Gesundheit der spendenden Person oder den gewünschten Erfolg des Immunisierungsprogramms beeinträchtigen können. Zur Immunisierung angewendete Erythrozytenpräparate sind zu dokumentieren und der immunisierten Person zu bescheinigen.
 
@@ -110,19 +115,21 @@ Für Blutdepots der Einrichtungen der Krankenversorgung, die ausschließlich fü
 
 ### § 12 — Verordnungsermächtigung
 
-Das Bundesministerium für Gesundheit kann durch Rechtsverordnung mit Zustimmung des Bundesrates nach Anhörung der Bundesärztekammer und weiterer Sachverständiger die fachlichen Anforderungen nach diesem Abschnitt regeln, sofern dies zur Abwehr von Gefahren für die Gesundheit von Menschen, zur Risikovorsorge, zur Vermeidung von Diskriminierungen oder zur Sicherstellung der Versorgung mit Blutprodukten erforderlich ist. In der Rechtsverordnung kann insbesondere das Nähere zu den Anforderungen an geregelt werden. Das Bundesministerium für Gesundheit kann die Ermächtigung nach Satz 1 durch Rechtsverordnung ohne Zustimmung des Bundesrates auf die zuständige Bundesoberbehörde übertragen.
+Das Bundesministerium für Gesundheit kann durch Rechtsverordnung mit Zustimmung des Bundesrates nach Anhörung der Bundesärztekammer und weiterer Sachverständiger die fachlichen Anforderungen nach diesem Abschnitt regeln, sofern dies zur Abwehr von Gefahren für die Gesundheit von Menschen, zur Risikovorsorge, zur Vermeidung von Diskriminierungen oder zur Sicherstellung der Versorgung mit Blutprodukten erforderlich ist. In der Rechtsverordnung kann insbesondere das Nähere zu den Anforderungen an
 
-1.
+1. die Spendeeinrichtungen,
 
-2.
+2. die Auswahl und Untersuchung der spendenden Personen,
 
-3.
+3. die Aufklärung und Einwilligung der spendenden Personen,
 
-4.
+4. die Spendeentnahme,
 
-5.
+5. die Spenderimmunisierung und die Vorbehandlung zur Blutstammzellentnahme und
 
-6.
+6. die Dokumentation der Spendeentnahme und den Schutz der dokumentierten Daten
+
+geregelt werden. Das Bundesministerium für Gesundheit kann die Ermächtigung nach Satz 1 durch Rechtsverordnung ohne Zustimmung des Bundesrates auf die zuständige Bundesoberbehörde übertragen.
 
 ### § 12a — Richtlinien zum Stand der Erkenntnisse der medizinischen und zahnmedizinischen Wissenschaft und Technik zur Gewinnung von Blut und Blutbestandteilen
 
@@ -134,9 +141,9 @@ Das Bundesministerium für Gesundheit kann durch Rechtsverordnung mit Zustimmung
 
 (4) Die Bundesärztekammer hat bis zum 1. Oktober 2023
 
-1.
+1. abweichend von Absatz 1 Satz 2 eine Neubewertung der Risiken, die zu einem Ausschluss oder einer Rückstellung führen, vorzunehmen, soweit sie aufgrund der Änderung dieses Gesetzes durch das Gesetz zur Änderung des Fünften Buches Sozialgesetzbuch – Stiftung Unabhängige Patientenberatung Deutschland – und zur Änderung weiterer Gesetze vom 11. Mai 2023 (BGBl. 2023 I Nr. 123) erforderlich ist und
 
-2.
+2. die Feststellungen der Höchstaltersgrenzen für Erst- und Wiederholungsspender aufzuheben unter Verweis auf eine individuelle Feststellung der Spendetauglichkeit nach ärztlicher Beurteilung.
 
 (5) Das Bundesministerium für Gesundheit evaluiert die Auswirkungen der Regelungen des Absatzes 1 Satz 2 und 3 auf die Blutproduktesicherheit und das Blutspendeaufkommen bis zum 1. Oktober 2025.
 
@@ -152,21 +159,23 @@ Das Bundesministerium für Gesundheit kann durch Rechtsverordnung mit Zustimmung
 
 (1) Die behandelnde ärztliche Person hat jede Anwendung von Blutprodukten und von Arzneimitteln zur spezifischen Therapie von Gerinnungsstörungen bei Hämophilie für die in diesem Gesetz geregelten Zwecke, für Zwecke der ärztlichen Behandlung der von der Anwendung betroffenen Personen und für Zwecke der Risikoerfassung nach dem Arzneimittelgesetz zu dokumentieren oder dokumentieren zu lassen. Die Dokumentation hat die Aufklärung und die Einwilligungserklärungen, das Ergebnis der Blutgruppenbestimmung, soweit die Blutprodukte blutgruppenspezifisch angewendet werden, die durchgeführten Untersuchungen sowie die Darstellung von Wirkungen und unerwünschten Ereignissen zu umfassen.
 
-(2) Angewendete Blutprodukte und Arzneimittel zur spezifischen Therapie von Gerinnungsstörungen bei Hämophilie sind von der behandelnden ärztlichen Person oder unter ihrer Verantwortung mit folgenden Angaben unverzüglich zu dokumentieren: Bei hämatopoetischen Stammzellzubereitungen aus dem peripheren Blut oder aus dem Nabelschnurblut sind mindestens die Angaben nach Anhang VI Teil B der Richtlinie 2006/86/EG der Kommission vom 24. Oktober 2006 zur Umsetzung der Richtlinie 2004/23/EG des Europäischen Parlaments und des Rates hinsichtlich der Anforderungen an die Rückverfolgbarkeit, der Meldung schwerwiegender Zwischenfälle und unerwünschter Reaktionen sowie bestimmter technischer Anforderungen an die Kodierung, Verarbeitung, Konservierung, Lagerung und Verteilung von menschlichen Geweben und Zellen (ABl. L 294 vom 25.10.2006, S. 32), die zuletzt durch die Richtlinie (EU) 2015/565 (ABl. L 93 vom 9.4.2015, S. 43) geändert worden ist, in der jeweils geltenden Fassung zu dokumentieren. Bei Eigenblut sind diese Vorschriften sinngemäß anzuwenden. Die Einrichtung der Krankenversorgung (Krankenhaus, andere ärztliche Einrichtung, die Personen behandelt) hat sicherzustellen, dass die Daten der Dokumentation patienten- und produktbezogen genutzt werden können.
+(2) Angewendete Blutprodukte und Arzneimittel zur spezifischen Therapie von Gerinnungsstörungen bei Hämophilie sind von der behandelnden ärztlichen Person oder unter ihrer Verantwortung mit folgenden Angaben unverzüglich zu dokumentieren:
 
-1.
+1. Patientenidentifikationsnummer oder entsprechende eindeutige Angaben zu der zu behandelnden Person, wie Name, Vorname, Geburtsdatum und Adresse,
 
-2.
+2. Chargenbezeichnung,
 
-3.
+3. Pharmazentralnummer oder
 
--
+- Bezeichnung des Präparates
 
--
+- Name oder Firma des pharmazeutischen Unternehmers
 
--
+- Menge und Stärke,
 
-4.
+4. Datum und Uhrzeit der Anwendung.
+
+Bei hämatopoetischen Stammzellzubereitungen aus dem peripheren Blut oder aus dem Nabelschnurblut sind mindestens die Angaben nach Anhang VI Teil B der Richtlinie 2006/86/EG der Kommission vom 24. Oktober 2006 zur Umsetzung der Richtlinie 2004/23/EG des Europäischen Parlaments und des Rates hinsichtlich der Anforderungen an die Rückverfolgbarkeit, der Meldung schwerwiegender Zwischenfälle und unerwünschter Reaktionen sowie bestimmter technischer Anforderungen an die Kodierung, Verarbeitung, Konservierung, Lagerung und Verteilung von menschlichen Geweben und Zellen (ABl. L 294 vom 25.10.2006, S. 32), die zuletzt durch die Richtlinie (EU) 2015/565 (ABl. L 93 vom 9.4.2015, S. 43) geändert worden ist, in der jeweils geltenden Fassung zu dokumentieren. Bei Eigenblut sind diese Vorschriften sinngemäß anzuwenden. Die Einrichtung der Krankenversorgung (Krankenhaus, andere ärztliche Einrichtung, die Personen behandelt) hat sicherzustellen, dass die Daten der Dokumentation patienten- und produktbezogen genutzt werden können.
 
 (2a) Erfolgt die Anwendung von Arzneimitteln zur spezifischen Therapie von Gerinnungsstörungen bei Hämophilie durch den Patienten im Rahmen der Heimselbstbehandlung, nimmt dieser die Dokumentation entsprechend den Absätzen 1 und 2 vor. Die ärztliche Person, die diesen Patienten wegen Hämostasestörungen dauerhaft behandelt (hämophiliebehandelnde ärztliche Person), hat die Dokumentation des Patienten mindestens einmal jährlich auf Schlüssigkeit und Vollständigkeit hin zu überprüfen und in die eigene Dokumentation zu übernehmen.
 
@@ -198,15 +207,17 @@ Das Bundesministerium für Gesundheit kann durch Rechtsverordnung mit Zustimmung
 
 ### § 18 — Stand der medizinischen und zahnmedizinischen Wissenschaft und Technik zur Anwendung von Blutprodukten
 
-(1) Die Bundesärztekammer stellt im Einvernehmen mit der zuständigen Bundesoberbehörde und nach Anhörung von Sachverständigen unter Berücksichtigung der Richtlinien und Empfehlungen der Europäischen Union, des Europarates und der Weltgesundheitsorganisation zu Blut und Blutbestandteilen in Richtlinien den allgemein anerkannten Stand der Erkenntnisse der medizinischen Wissenschaft und Technik insbesondere für fest. Bei der Erarbeitung ist die angemessene Beteiligung von Sachverständigen der betroffenen Fach- und Verkehrskreise, insbesondere der Träger der Spendeeinrichtungen, der Spitzenverbände der Krankenkassen, der Deutschen Krankenhausgesellschaft, der Kassenärztlichen Bundesvereinigung sowie der zuständigen Behörden von Bund und Ländern sicherzustellen. Die Richtlinien werden von der zuständigen Bundesoberbehörde im Bundesanzeiger bekannt gemacht.
+(1) Die Bundesärztekammer stellt im Einvernehmen mit der zuständigen Bundesoberbehörde und nach Anhörung von Sachverständigen unter Berücksichtigung der Richtlinien und Empfehlungen der Europäischen Union, des Europarates und der Weltgesundheitsorganisation zu Blut und Blutbestandteilen in Richtlinien den allgemein anerkannten Stand der Erkenntnisse der medizinischen Wissenschaft und Technik insbesondere für
 
-1.
+1. die Anwendung von Blutprodukten, einschließlich der Dokumentation der Indikation zur Anwendung von Blutprodukten und Arzneimitteln zur spezifischen Therapie von Gerinnungsstörungen bei Hämophilie, die Testung auf Infektionsmarker der zu behandelnden Personen anlässlich der Anwendung von Blutprodukten und die Anforderungen an die Rückstellproben,
 
-2.
+2. die Qualitätssicherung der Anwendung von Blutprodukten in den Einrichtungen der Krankenversorgung und ihre Überwachung durch die Ärzteschaft,
 
-3.
+3. die Qualifikation und die Aufgaben der im engen Zusammenhang mit der Anwendung von Blutprodukten tätigen Personen,
 
-4.
+4. den Umgang mit nicht angewendeten Blutprodukten in den Einrichtungen der Krankenversorgung
+
+fest. Bei der Erarbeitung ist die angemessene Beteiligung von Sachverständigen der betroffenen Fach- und Verkehrskreise, insbesondere der Träger der Spendeeinrichtungen, der Spitzenverbände der Krankenkassen, der Deutschen Krankenhausgesellschaft, der Kassenärztlichen Bundesvereinigung sowie der zuständigen Behörden von Bund und Ländern sicherzustellen. Die Richtlinien werden von der zuständigen Bundesoberbehörde im Bundesanzeiger bekannt gemacht.
 
 (2) Es wird vermutet, dass der allgemein anerkannte Stand der medizinischen Wissenschaft und Technik zu den Anforderungen nach diesem Abschnitt eingehalten worden ist, wenn und soweit die Richtlinien der Bundesärztekammer nach Absatz 1 beachtet worden sind.
 
@@ -216,19 +227,21 @@ Das Bundesministerium für Gesundheit kann durch Rechtsverordnung mit Zustimmung
 
 ### § 19 — Verfahren
 
-(1) Wird von einer Spendeeinrichtung festgestellt oder hat sie begründeten Verdacht, dass eine spendende Person mit HIV, mit Hepatitis-Viren oder anderen Erregern, die zu schwerwiegenden Krankheitsverläufen führen können, infiziert ist, ist die entnommene Spende auszusondern und dem Verbleib vorangegangener Spenden nachzugehen. Das Verfahren zur Überprüfung des Verdachts und zur Rückverfolgung richtet sich nach dem Stand der wissenschaftlichen Erkenntnisse. Es sind insbesondere folgende Sorgfaltspflichten zu beachten: Die verantwortliche ärztliche Person der Spendeeinrichtung hat die spendende Person unverzüglich über den anlässlich der Spende gesichert festgestellten Infektionsstatus zu unterrichten. Sie hat die spendende Person eingehend aufzuklären und zu beraten. Sind Blutprodukte, bei denen der begründete Verdacht besteht, dass sie Infektionserreger übertragen, angewendet worden, so sind die Einrichtungen der Krankenversorgung verpflichtet, die behandelten Personen unverzüglich zu unterrichten und ihnen eine Testung zu empfehlen. Vor der Testung ist die schriftliche Einwilligung der behandelten Person einzuholen. Die behandelte Person ist eingehend zu beraten.
+(1) Wird von einer Spendeeinrichtung festgestellt oder hat sie begründeten Verdacht, dass eine spendende Person mit HIV, mit Hepatitis-Viren oder anderen Erregern, die zu schwerwiegenden Krankheitsverläufen führen können, infiziert ist, ist die entnommene Spende auszusondern und dem Verbleib vorangegangener Spenden nachzugehen. Das Verfahren zur Überprüfung des Verdachts und zur Rückverfolgung richtet sich nach dem Stand der wissenschaftlichen Erkenntnisse. Es sind insbesondere folgende Sorgfaltspflichten zu beachten:
 
-1.
+1. der Rückverfolgungszeitraum für vorangegangene Spenden zum Schutz vor den jeweiligen Übertragungsrisiken muss angemessen sein,
 
-2.
+2. eine als infektiös verdächtige Spende muss gesperrt werden, bis durch Wiederholungs- oder Bestätigungstestergebnisse über das weitere Vorgehen entschieden worden ist,
 
-3.
+3. es muss unverzüglich Klarheit über den Infektionsstatus der spendenden Person und über ihre infektionsverdächtigen Spenden gewonnen werden,
 
-4.
+4. eine nachweislich infektiöse Spende muss sicher ausgesondert werden,
 
-5.
+5. die notwendigen Informationsverfahren müssen eingehalten werden, wobei § 16 Abs. 2 Satz 3 entsprechend gilt, und
 
-6.
+6. die Einleitung des Rückverfolgungsverfahrens ist unverzüglich der zuständigen Behörde anzuzeigen, wenn die Bestätigungstestergebnisse die Infektiosität bestätigen, fraglich sind oder eine Nachtestung nicht möglich ist; § 16 Abs. 2 Satz 3 gilt entsprechend.
+
+Die verantwortliche ärztliche Person der Spendeeinrichtung hat die spendende Person unverzüglich über den anlässlich der Spende gesichert festgestellten Infektionsstatus zu unterrichten. Sie hat die spendende Person eingehend aufzuklären und zu beraten. Sind Blutprodukte, bei denen der begründete Verdacht besteht, dass sie Infektionserreger übertragen, angewendet worden, so sind die Einrichtungen der Krankenversorgung verpflichtet, die behandelten Personen unverzüglich zu unterrichten und ihnen eine Testung zu empfehlen. Vor der Testung ist die schriftliche Einwilligung der behandelten Person einzuholen. Die behandelte Person ist eingehend zu beraten.
 
 (2) Wird in einer Einrichtung der Krankenversorgung bei einer zu behandelnden oder behandelten Person festgestellt oder besteht der begründete Verdacht, dass sie durch ein Blutprodukt gemäß Absatz 1 Satz 1 infiziert worden ist, muss die Einrichtung der Krankenversorgung der Ursache der Infektion unverzüglich nachgehen. Sie hat das für die Infektion oder den Verdacht in Betracht kommende Blutprodukt zu ermitteln und die Unterrichtungen entsprechend § 16 Abs. 2 vorzunehmen. Der pharmazeutische Unternehmer hat zu veranlassen, dass die spendende Person ermittelt und eine Nachuntersuchung empfohlen wird. Absatz 1 Satz 8 gilt entsprechend. Wird die Infektiosität der spendenden Person bei der Nachuntersuchung bestätigt oder nicht ausgeschlossen oder ist eine Nachuntersuchung nicht durchführbar, so findet das Verfahren nach Absatz 1 entsprechend Anwendung.
 
@@ -246,19 +259,21 @@ Das Bundesministerium für Gesundheit wird ermächtigt, nach Anhörung von Sachv
 
 (1) Die Träger der Spendeeinrichtungen und die pharmazeutischen Unternehmer haben der zuständigen Bundesoberbehörde jährlich nach Satz 4 die Zahlen zu dem Umfang der Gewinnung von Blut und Blutbestandteilen sowie zu dem Umfang der Herstellung, des Verlusts, des Verfalls, des Inverkehrbringens, des Imports und des Exports von Blutprodukten und Arzneimitteln zur spezifischen Therapie von Gerinnungsstörungen bei Hämophilie zu melden. Die Einrichtungen der Krankenversorgung haben der zuständigen Bundesoberbehörde jährlich nach Satz 4 die Zahlen zum Verbrauch und Verfall von Blutprodukten und Arzneimitteln zur spezifischen Therapie von Gerinnungsstörungen bei Hämophilie zu melden. Einzelheiten zu den nach den Sätzen 1 und 2 zu meldenden Blutprodukten und Arzneimitteln zur spezifischen Therapie von Gerinnungsstörungen bei Hämophilie werden in der Rechtsverordnung nach § 23 geregelt. Die Meldungen haben nach Abschluss des Kalenderjahres, spätestens zum 1. März des folgenden Jahres, zu erfolgen. Die zuständige Bundesoberbehörde unterrichtet die für die Überwachung zuständige Landesbehörde, wenn die Meldungen wiederholt nicht oder unvollständig erfolgen.
 
-(1a) Die hämophiliebehandelnde ärztliche Person hat die Anzahl der Patienten mit Gerinnungsstörungen bei Hämophilie, differenziert nach dem Schweregrad der Erkrankung und nach Altersgruppen, sowie die Gesamtmenge der bei diesen Patientengruppen angewendeten Arzneimitteln zur spezifischen Therapie von Gerinnungsstörungen bei Hämophilie nach Satz 3 an das Deutsche Hämophilieregister nach § 21a zu melden. Im Fall der schriftlichen oder elektronischen Einwilligung des behandelten Patienten sind anstelle der Meldung nach Satz 1 zu melden. Die Meldungen haben nach Abschluss des Kalenderjahres, spätestens zum 1. Juli des folgenden Jahres, zu erfolgen. Mit der Meldung nach Satz 1 oder Satz 2 wird die Meldepflicht nach Absatz 1 Satz 2 für Arzneimittel zur spezifischen Therapie von Gerinnungsstörungen bei Hämophilie erfüllt.
+(1a) Die hämophiliebehandelnde ärztliche Person hat die Anzahl der Patienten mit Gerinnungsstörungen bei Hämophilie, differenziert nach dem Schweregrad der Erkrankung und nach Altersgruppen, sowie die Gesamtmenge der bei diesen Patientengruppen angewendeten Arzneimitteln zur spezifischen Therapie von Gerinnungsstörungen bei Hämophilie nach Satz 3 an das Deutsche Hämophilieregister nach § 21a zu melden. Im Fall der schriftlichen oder elektronischen Einwilligung des behandelten Patienten sind anstelle der Meldung nach Satz 1
 
-1.
+1. an die Vertrauensstelle nach § 21a Absatz 2 Satz 1 die personenidentifizierenden Daten nach Maßgabe des nach § 21a Absatz 2 Satz 4 festgelegten Pseudonymisierungsverfahrens und
 
-2.
+2. an das Deutsche Hämophilieregister nach § 21a Absatz 1 Satz 1 die pseudonymisierten Daten nach Maßgabe der nach § 21a Absatz 3 Satz 3 getroffenen Festlegungen und des § 2 Absatz 4 Satz 2 Nummer 3 der Transfusionsgesetz-Meldeverordnung, insbesondere
 
-a)
+a) die Angaben zu Alter, Geschlecht und Wohnort des Patienten,
 
-b)
+b) die Behandlungsdaten,
 
-c)
+c) die Angaben zur Krankenkasse,
 
-d)
+d) die Angaben zum Widerruf der Einwilligung des Patienten oder zum Tod des Patienten
+
+zu melden. Die Meldungen haben nach Abschluss des Kalenderjahres, spätestens zum 1. Juli des folgenden Jahres, zu erfolgen. Mit der Meldung nach Satz 1 oder Satz 2 wird die Meldepflicht nach Absatz 1 Satz 2 für Arzneimittel zur spezifischen Therapie von Gerinnungsstörungen bei Hämophilie erfüllt.
 
 (2) Die zuständige Bundesoberbehörde stellt die nach den Absätzen 1 und 1a gemeldeten Daten anonymisiert in einem Bericht zusammen und macht diesen bekannt. Sie hat melderbezogene Daten streng vertraulich zu behandeln.
 
@@ -268,55 +283,61 @@ d)
 
 (1) Das Paul-Ehrlich-Institut führt in Zusammenarbeit mit der Gesellschaft für Thrombose- und Hämostaseforschung e. V., der Deutschen Hämophiliegesellschaft zur Bekämpfung von Blutungskrankheiten e. V. und der Interessengemeinschaft Hämophiler e. V. ein klinisches Register unter der Bezeichnung „Deutsches Hämophilieregister“. Das Deutsche Hämophilieregister hat insbesondere folgende Aufgaben:
 
-1.
+1. die Erhebung, Zusammenführung, Prüfung und Auswertung der Meldungen nach § 21 Absatz 1a,
 
-2.
+2. die Festlegung der Einzelheiten zum Datensatz nach Absatz 3 Satz 3 und § 2 Absatz 4 Satz 2 Nummer 3 der Transfusionsgesetz-Meldeverordnung entsprechend dem Stand der medizinischen Wissenschaft und Technik einschließlich der Fortschreibung des Datensatzes,
 
-3.
+3. die Festlegung der Einzelheiten des Pseudonymisierungsverfahrens nach Absatz 2 Satz 4,
 
-4.
+4. die Auswertung der erfassten Daten und die Rückmeldung der Auswertungsergebnisse an die hämophiliebehandelnden ärztlichen Personen zur Verbesserung der Versorgung von Patienten mit Gerinnungsstörungen bei Hämophilie,
 
-5.
+5. die Bereitstellung notwendiger anonymisierter Daten zur Herstellung von Transparenz zum Versorgungsgeschehen, zu Zwecken der Versorgungsforschung und zur Weiterentwicklung der wissenschaftlichen Grundlagen auf dem Gebiet der Gerinnungsstörungen bei Hämophilie nach Absatz 5,
 
-6.
+6. die internationale Zusammenarbeit mit anderen Hämophilieregistern,
 
-7.
+7. die Förderung der interdisziplinären Zusammenarbeit in der Hämophiliebehandlung.
 
 (2) Das Paul-Ehrlich-Institut richtet unter Einbeziehung eines unabhängigen Dritten eine vom Deutschen Hämophilieregister organisatorisch, personell und technisch getrennte Vertrauensstelle ein. Die Vertrauensstelle erhebt die ihr nach § 21 Absatz 1a Satz 2 Nummer 1 übermittelten personenidentifizierenden Daten, erzeugt daraus ein Pseudonym, übermittelt das Pseudonym an das Deutsche Hämophilieregister und löscht die nur für die Erzeugung des Pseudonyms temporär gespeicherten personenidentifizierenden Daten unverzüglich nach der Übermittlung des Pseudonyms. Es ist ein Pseudonymisierungsverfahren anzuwenden, das nach dem jeweiligen Stand der Technik eine Identifizierung von Patienten ausschließt. Das Pseudonymisierungsverfahren wird vom Deutschen Hämophilieregister in Abstimmung mit der Bundesbeauftragten für den Datenschutz und die Informationsfreiheit sowie dem Bundesamt für Sicherheit in der Informationstechnik und den nach Absatz 1 Satz 1 Beteiligten festgelegt. Das von der Vertrauensstelle erzeugte Pseudonym darf nur an das Deutsche Hämophilieregister übermittelt, vom Deutschen Hämophilieregister nur für die in Absatz 1 Satz 2 genannten Aufgaben verarbeitet und an keine andere Stelle übermittelt werden.
 
-(3) Das Deutsche Hämophilieregister erhebt für die in Absatz 1 Satz 2 genannten Aufgaben folgende Daten: Das Deutsche Hämophilieregister führt das von der Vertrauensstelle nach Absatz 2 übermittelte Pseudonym mit den dem Deutschen Hämophilieregister nach Satz 1 Nummer 3 Buchstabe b übermittelten Daten zusammen. Das Nähere zu Art und Umfang sowie zum Übermittlungsverfahren der an das Deutsche Hämophilieregister zu übermittelnden Daten nach § 21 Absatz 1a Satz 2 Nummer 2 und § 2 Absatz 4 Satz 2 Nummer 3 der Transfusionsgesetz-Meldeverordnung wird vom Deutschen Hämophilieregister in Abstimmung mit der Bundesbeauftragten für den Datenschutz und die Informationsfreiheit und den nach Absatz 1 Satz 1 Beteiligten festgelegt. Bei der Festlegung der Daten nach Satz 3 sind insbesondere diejenigen Daten zu bestimmen, die grundsätzlich auch für die Behandlungsdokumentation erhoben werden und die medizinisch oder methodisch notwendig sind, um Das Deutsche Hämophilieregister macht eine jeweils aktuelle Übersicht über die Art und den Umfang der erfassten Daten sowie zum Übermittlungsverfahren nach Satz 3 im Bundesanzeiger bekannt. Es ist auszuschließen, dass Patienten durch die Verarbeitung der Daten bei der Vertrauensstelle und dem Deutschen Hämophilieregister wieder identifiziert werden können. Im Fall eines Widerrufs der Einwilligung des Patienten oder seines Todes sind dessen Daten zu anonymisieren.
+(3) Das Deutsche Hämophilieregister erhebt für die in Absatz 1 Satz 2 genannten Aufgaben folgende Daten:
 
-1.
+1. die Daten zur meldenden hämophiliebehandelnden ärztlichen Person sowie zum Zeitpunkt und zum Jahr oder Zeitraum der Meldung nach § 2 Absatz 4 Satz 2 Nummer 1 und 2 der Transfusionsgesetz-Meldeverordnung,
 
-2.
+2. die von der hämophiliebehandelnden ärztlichen Person übermittelten anonymisierten Daten nach § 21 Absatz 1a Satz 1 sowie
 
-3.
+3. im Fall der schriftlichen oder elektronischen Einwilligung des behandelten Patienten
 
-a)
+a) das von der Vertrauensstelle nach Absatz 2 erzeugte Pseudonym und
 
-b)
+b) die von der hämophiliebehandelnden ärztlichen Person übermittelten Daten nach § 21 Absatz 1a Satz 2 Nummer 2.
 
-1.
+Das Deutsche Hämophilieregister führt das von der Vertrauensstelle nach Absatz 2 übermittelte Pseudonym mit den dem Deutschen Hämophilieregister nach Satz 1 Nummer 3 Buchstabe b übermittelten Daten zusammen. Das Nähere zu Art und Umfang sowie zum Übermittlungsverfahren der an das Deutsche Hämophilieregister zu übermittelnden Daten nach § 21 Absatz 1a Satz 2 Nummer 2 und § 2 Absatz 4 Satz 2 Nummer 3 der Transfusionsgesetz-Meldeverordnung wird vom Deutschen Hämophilieregister in Abstimmung mit der Bundesbeauftragten für den Datenschutz und die Informationsfreiheit und den nach Absatz 1 Satz 1 Beteiligten festgelegt. Bei der Festlegung der Daten nach Satz 3 sind insbesondere diejenigen Daten zu bestimmen, die grundsätzlich auch für die Behandlungsdokumentation erhoben werden und die medizinisch oder methodisch notwendig sind, um
 
-2.
+1. die Qualität von Diagnostik oder von der Behandlung von Patienten mit Gerinnungsstörungen bei Hämophilie mit Hilfe geeigneter Indikatoren zu ermitteln,
 
-3.
+2. mögliche Begleiterkrankungen und Komplikationen zu erfassen,
 
-4.
+3. die Sterblichkeit festzustellen,
 
-5.
+4. eine Transparenz zum Versorgungsgeschehen herzustellen,
 
-6.
+5. die wissenschaftlichen Grundlagen auf dem Gebiet der Gerinnungsstörungen bei Hämophilie weiterzuentwickeln sowie
 
-(4) Die hämophiliebehandelnde ärztliche Person klärt ihre Patienten mit Gerinnungsstörungen bei Hämophilie über die Verarbeitung ihrer personenbezogenen Daten und über den Zweck des Deutschen Hämophilieregisters auf. Die Aufklärung umfasst die Information über die Möglichkeit, schriftlich oder elektronisch einzuwilligen Bei fehlender Einwilligung umfasst die Aufklärung die Information, dass die hämophiliebehandelnde ärztliche Person verpflichtet ist, anonymisierte Daten nach § 21 Absatz 1a Satz 1 an das Deutsche Hämophilieregister zu melden, und dass das Deutsche Hämophilieregister anonymisierte Auswertungsergebnisse der nach § 21 Absatz 1a Satz 1 gemeldeten Daten an die meldende hämophiliebehandelnde ärztliche Person zur Verbesserung der Versorgung von Patienten mit Gerinnungsstörungen bei Hämophilie übermittelt. Der Patient ist darüber zu informieren, dass im Fall seines Widerrufs der Einwilligung oder seines Todes seine pseudonymisierten Daten anonymisiert werden. Die Aufklärung ist von den Patienten schriftlich oder elektronisch zu bestätigen.
+6. eine geeignete Validierung oder Risikoadjustierung bei der Auswertung der Daten zu ermöglichen.
 
-1.
+Das Deutsche Hämophilieregister macht eine jeweils aktuelle Übersicht über die Art und den Umfang der erfassten Daten sowie zum Übermittlungsverfahren nach Satz 3 im Bundesanzeiger bekannt. Es ist auszuschließen, dass Patienten durch die Verarbeitung der Daten bei der Vertrauensstelle und dem Deutschen Hämophilieregister wieder identifiziert werden können. Im Fall eines Widerrufs der Einwilligung des Patienten oder seines Todes sind dessen Daten zu anonymisieren.
 
-2.
+(4) Die hämophiliebehandelnde ärztliche Person klärt ihre Patienten mit Gerinnungsstörungen bei Hämophilie über die Verarbeitung ihrer personenbezogenen Daten und über den Zweck des Deutschen Hämophilieregisters auf. Die Aufklärung umfasst die Information über die Möglichkeit, schriftlich oder elektronisch einzuwilligen
 
-a)
+1. in die Aufnahme der pseudonymisierten Patienten- und Behandlungsdaten in das Deutsche Hämophilieregister und
 
-b)
+2. zur Verbesserung der Versorgung von Patienten mit Gerinnungsstörungen bei Hämophilie
+
+a) in die Rückübermittlung dieser Daten an die meldende hämophiliebehandelnde ärztliche Person sowie
+
+b) in die Übermittlung von Auswertungsergebnissen dieser gemeldeten Daten an die meldende hämophiliebehandelnde ärztliche Person.
+
+Bei fehlender Einwilligung umfasst die Aufklärung die Information, dass die hämophiliebehandelnde ärztliche Person verpflichtet ist, anonymisierte Daten nach § 21 Absatz 1a Satz 1 an das Deutsche Hämophilieregister zu melden, und dass das Deutsche Hämophilieregister anonymisierte Auswertungsergebnisse der nach § 21 Absatz 1a Satz 1 gemeldeten Daten an die meldende hämophiliebehandelnde ärztliche Person zur Verbesserung der Versorgung von Patienten mit Gerinnungsstörungen bei Hämophilie übermittelt. Der Patient ist darüber zu informieren, dass im Fall seines Widerrufs der Einwilligung oder seines Todes seine pseudonymisierten Daten anonymisiert werden. Die Aufklärung ist von den Patienten schriftlich oder elektronisch zu bestätigen.
 
 (4a) Das Deutsche Hämophilieregister kann zur Verbesserung der Versorgung von Patienten mit Gerinnungsstörungen bei Hämophilie die von einer hämophiliebehandelnden ärztlichen Person nach § 21 Absatz 1a Satz 2 Nummer 2 übermittelten pseudonymisierten Daten dieser ärztlichen Person zurückübermitteln, und ihr Auswertungsergebnisse dieser Daten sowie anonymisierte Auswertungsergebnisse der im Register enthaltenen Patienten- und Behandlungsdaten übermitteln.
 
@@ -324,19 +345,19 @@ b)
 
 (6) Das Bundesministerium für Gesundheit wird ermächtigt, nach Anhörung von Sachverständigen durch Rechtsverordnung mit Zustimmung des Bundesrates die organisatorische und technische Ausgestaltung sowie die Nutzung des Deutschen Hämophilieregisters zu regeln. In der Rechtsverordnung kann insbesondere das Nähere geregelt werden zu den Anforderungen an
 
-1.
+1. die Organisationsstruktur und die Geschäftsführung des Registers,
 
-2.
+2. die Vertretung des Registers gegenüber Dritten,
 
-3.
+3. den Lenkungsausschuss,
 
-4.
+4. den beratenden Fachausschuss,
 
-5.
+5. die Geschäftsordnung der nach Absatz 1 Satz 1 am Register Beteiligten,
 
-6.
+6. das Antrags- und Entscheidungsverfahren nach Absatz 5, die Nutzungsvereinbarung und die Publikationsgrundsätze des Registers sowie
 
-7.
+7. die Maßnahmen zur Qualitätskontrolle und Qualitätssicherung.
 
 ### § 22 — Epidemiologische Daten
 
@@ -370,8 +391,7 @@ Die für die Durchführung des Gesetzes zuständigen Behörden des Bundes und de
 
 (3) Das Bundesministerium der Verteidigung kann für seinen Geschäftsbereich im Einvernehmen mit dem Bundesministerium für Gesundheit in Einzelfällen Ausnahmen von diesem Gesetz und aufgrund dieses Gesetzes erlassenen Rechtsverordnungen zulassen, wenn dies zur Durchführung der besonderen Aufgaben gerechtfertigt ist und der Schutz der Gesundheit gewahrt bleibt.
 
-## Neunter Abschnitt: Bestimmung der zuständigen Bundesoberbehörden
-und sonstige Bestimmungen
+## Neunter Abschnitt: Bestimmung der zuständigen Bundesoberbehörden und sonstige Bestimmungen
 
 ### § 27 — Zuständige Bundesoberbehörden
 
@@ -409,13 +429,13 @@ Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer ent
 
 (2) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1.
+1. entgegen § 4 Satz 1 Nr. 2 eine Spendeeinrichtung betreibt,
 
-2.
+2. entgegen § 8 Abs. 2 Satz 1 Nr. 4 oder 6, jeweils auch in Verbindung mit § 9 Abs. 1 Satz 2, ein Immunisierungsprogramm oder eine Vorbehandlung durchführt oder
 
-3.
+3. (weggefallen)
 
-4.
+4. entgegen § 21 Absatz 1 Satz 1 oder Satz 2 oder Absatz 1a Satz 1, auch in Verbindung mit Satz 2, jeweils auch in Verbindung mit einer Rechtsverordnung nach § 23, eine Meldung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht.
 
 (3) Die Ordnungswidrigkeit kann im Falle des Absatzes 1 mit einer Geldbuße bis zu fünfundzwanzigtausend Euro, in den Fällen des Absatzes 2 Nummer 1 und 2 mit einer Geldbuße bis zu zehntausend Euro und in den übrigen Fällen mit einer Geldbuße bis zu fünftausend Euro geahndet werden.
 

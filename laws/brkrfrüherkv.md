@@ -16,7 +16,11 @@ Auf Grund des § 84 Absatz 2 in Verbindung mit Absatz 5 des Strahlenschutzgesetz
 
 1. die mindestens 45 und höchstens 75 Jahre alt sind und
 
-2. bei denen die letzte Röntgenuntersuchung der Brust a)im Rahmen der Früherkennung mindestens 22 Monate zurückliegt undb)außerhalb der Früherkennung mindestens zwölf Monate zurückliegt. im Rahmen der Früherkennung mindestens 22 Monate zurückliegt und außerhalb der Früherkennung mindestens zwölf Monate zurückliegt.
+2. bei denen die letzte Röntgenuntersuchung der Brust
+
+a) im Rahmen der Früherkennung mindestens 22 Monate zurückliegt und
+
+b) außerhalb der Früherkennung mindestens zwölf Monate zurückliegt.
 
 (2) Darüber hinaus sind Röntgenuntersuchungen zur Früherkennung von Brustkrebs nur zulässig, wenn die Einhaltung aller Anforderungen nach den §§ 2 bis 8 gewährleistet ist.
 
@@ -44,7 +48,19 @@ Eine Abweichung gemäß Absatz 2 Satz 1 Nummer 2 gilt nur für ein Jahr.
 
 1. die aufsichtführende Person nach § 145 Absatz 1 Nummer 1 der Strahlenschutzverordnung die Aufsicht in räumlicher Nähe zum Ort der technischen Durchführung ausübt oder
 
-2. gewährleistet ist, dass a)eine jederzeitige Kommunikationsmöglichkeit zwischen der aufsichtführenden Person nach § 145 Absatz 1 Nummer 1 der Strahlenschutzverordnung und der beaufsichtigten Person nach § 145 Absatz 2 Satz 1 Nummer 5 der Strahlenschutzverordnung besteht,b)jederzeitiger elektronischer Zugriff der aufsichtführenden Person nach § 145 Absatz 1 Nummer 1 der Strahlenschutzverordnung auf folgende Daten technisch sichergestellt ist: aa)alle physikalisch-technischen Parameter, die für die Bilderzeugung und die Bildqualität maßgeblich sind, insbesondere die Parameter, die zur Ermittlung der Exposition der untersuchten Person erforderlich sind, undbb)sämtliche digitale Bilddaten in Befundungsqualität undc)die beaufsichtigte Person nach § 145 Absatz 2 Satz 1 Nummer 5 der Strahlenschutzverordnung innerhalb der letzten zwölf Monate bei mindestens 700 Frauen Röntgenuntersuchungen zur Brustkrebsfrüherkennung unter Aufsicht nach Satz 1 Nummer 1 technisch durchgeführt hat.Die Voraussetzung nach Satz 1 Nummer 2 Buchstabe c muss nur einmal zu Beginn der Aufsicht nach Satz 1 Nummer 2 vorliegen. eine jederzeitige Kommunikationsmöglichkeit zwischen der aufsichtführenden Person nach § 145 Absatz 1 Nummer 1 der Strahlenschutzverordnung und der beaufsichtigten Person nach § 145 Absatz 2 Satz 1 Nummer 5 der Strahlenschutzverordnung besteht, jederzeitiger elektronischer Zugriff der aufsichtführenden Person nach § 145 Absatz 1 Nummer 1 der Strahlenschutzverordnung auf folgende Daten technisch sichergestellt ist: aa)alle physikalisch-technischen Parameter, die für die Bilderzeugung und die Bildqualität maßgeblich sind, insbesondere die Parameter, die zur Ermittlung der Exposition der untersuchten Person erforderlich sind, undbb)sämtliche digitale Bilddaten in Befundungsqualität und alle physikalisch-technischen Parameter, die für die Bilderzeugung und die Bildqualität maßgeblich sind, insbesondere die Parameter, die zur Ermittlung der Exposition der untersuchten Person erforderlich sind, und sämtliche digitale Bilddaten in Befundungsqualität und die beaufsichtigte Person nach § 145 Absatz 2 Satz 1 Nummer 5 der Strahlenschutzverordnung innerhalb der letzten zwölf Monate bei mindestens 700 Frauen Röntgenuntersuchungen zur Brustkrebsfrüherkennung unter Aufsicht nach Satz 1 Nummer 1 technisch durchgeführt hat. Die Voraussetzung nach Satz 1 Nummer 2 Buchstabe c muss nur einmal zu Beginn der Aufsicht nach Satz 1 Nummer 2 vorliegen.
+2. gewährleistet ist, dass
+
+a) eine jederzeitige Kommunikationsmöglichkeit zwischen der aufsichtführenden Person nach § 145 Absatz 1 Nummer 1 der Strahlenschutzverordnung und der beaufsichtigten Person nach § 145 Absatz 2 Satz 1 Nummer 5 der Strahlenschutzverordnung besteht,
+
+b) jederzeitiger elektronischer Zugriff der aufsichtführenden Person nach § 145 Absatz 1 Nummer 1 der Strahlenschutzverordnung auf folgende Daten technisch sichergestellt ist:
+
+aa) alle physikalisch-technischen Parameter, die für die Bilderzeugung und die Bildqualität maßgeblich sind, insbesondere die Parameter, die zur Ermittlung der Exposition der untersuchten Person erforderlich sind, und
+
+bb) sämtliche digitale Bilddaten in Befundungsqualität und
+
+c) die beaufsichtigte Person nach § 145 Absatz 2 Satz 1 Nummer 5 der Strahlenschutzverordnung innerhalb der letzten zwölf Monate bei mindestens 700 Frauen Röntgenuntersuchungen zur Brustkrebsfrüherkennung unter Aufsicht nach Satz 1 Nummer 1 technisch durchgeführt hat.
+
+Die Voraussetzung nach Satz 1 Nummer 2 Buchstabe c muss nur einmal zu Beginn der Aufsicht nach Satz 1 Nummer 2 vorliegen.
 
 ### § 3 — Medizinphysik-Experte; Aufgaben des Medizinphysik-Experten
 
@@ -74,6 +90,8 @@ Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass die zu untersuchend
 
 2. über die Möglichkeit der Inanspruchnahme eines mündlichen Beratungs- und Aufklärungsgesprächs mit einem Arzt, der die erforderliche Fachkunde im Strahlenschutz besitzt, informiert wird.
 
+Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass auf Wunsch ein Gespräch nach Satz 1 Nummer 2 ermöglicht wird.
+
 ### § 5 — Anforderungen an die Durchführung der Röntgenuntersuchung
 
 (1) Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass vor Erstellung der Röntgenaufnahmen
@@ -100,9 +118,15 @@ Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass die zu untersuchend
 
 3. die Röntgeneinrichtung die Parameter zur Ermittlung der bei der Röntgenaufnahme erhaltenen Exposition der untersuchten Frau anzeigt,
 
-4. die Röntgeneinrichtung in Ergänzung zu § 114 Absatz 1 Nummer 2 der Strahlenschutzverordnung über eine Funktion verfügt, die alle physikalisch-technischen Parameter, die für die Bilderzeugung und die Bildqualität maßgeblich sind, a)elektronisch aufzeichnet undb)für die Qualitätssicherung elektronisch nutzbar macht, elektronisch aufzeichnet und für die Qualitätssicherung elektronisch nutzbar macht,
+4. die Röntgeneinrichtung in Ergänzung zu § 114 Absatz 1 Nummer 2 der Strahlenschutzverordnung über eine Funktion verfügt, die alle physikalisch-technischen Parameter, die für die Bilderzeugung und die Bildqualität maßgeblich sind,
+
+a) elektronisch aufzeichnet und
+
+b) für die Qualitätssicherung elektronisch nutzbar macht,
 
 5. die Befundqualität und Betrachtungsqualität an allen bei der Früherkennungsuntersuchung verwendeten Vorrichtungen zur Befundung und Qualitätssicherung vergleichbar sind.
+
+Diese Anforderungen gelten auch für Röntgeneinrichtungen, die für die Abklärung des Befundes einer Früherkennungsuntersuchung eingesetzt werden.
 
 (2) Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass die Konstanzprüfungen nach § 116 der Strahlenschutzverordnung arbeitstäglich vor Betriebsbeginn, monatlich und jährlich durchgeführt werden.
 
@@ -110,15 +134,25 @@ Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass die zu untersuchend
 
 (1) Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass
 
-1. die Röntgenaufnahmen durch a)zwei Personen gemäß § 2 Absatz 1 oderb)eine Person gemäß § 2 Absatz 2 Satz 1 und eine Person gemäß § 2 Absatz 1unabhängig voneinander befundet werden und zwei Personen gemäß § 2 Absatz 1 oder eine Person gemäß § 2 Absatz 2 Satz 1 und eine Person gemäß § 2 Absatz 1
+1. die Röntgenaufnahmen durch
+
+a) zwei Personen gemäß § 2 Absatz 1 oder
+
+b) eine Person gemäß § 2 Absatz 2 Satz 1 und eine Person gemäß § 2 Absatz 1
+
+unabhängig voneinander befundet werden und
 
 2. bei der Befundung die Voraufnahmen, die bei der vorangegangenen Untersuchung zur Früherkennung von Brustkrebs erstellt worden sind, einbezogen werden.
+
+Im Falle einer Befundung nach Satz 1 Nummer 1 Buchstabe b müssen die Röntgenaufnahmen zusätzlich durch eine weitere Person gemäß § 2 Absatz 1 unabhängig befundet werden.
 
 (2) Wenn eine Röntgenaufnahme von mindestens einer Person nach Absatz 1 als auffällig mit Abklärungsbedarf befundet worden ist, hat der Strahlenschutzverantwortliche dafür zu sorgen, dass
 
 1. die Röntgenaufnahmen mindestens von den jeweils befundenden Personen nach Absatz 1 gemeinsam abschließend beurteilt werden und
 
 2. weitere Untersuchungen zur Abklärung des Befundes unter seiner Verantwortung durchgeführt werden können.
+
+Im Falle von Absatz 1 Satz 1 Nummer 1 Buchstabe a ist zusätzlich mindestens eine weitere Person gemäß § 2 Absatz 1 zur abschließenden Beurteilung hinzuzuziehen.
 
 ### § 8 — Qualitätssicherung
 

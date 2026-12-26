@@ -26,29 +26,53 @@
 
 Im Sinne dieses Gesetzes sind
 
-1. Übereinkommen: das Seerechtsübereinkommen der Vereinten Nationen vom 10. Dezember 1982 einschließlich seiner Anlagen;
+1. Übereinkommen:
 
-2. Durchführungsübereinkommen: das Übereinkommen vom 29. Juli 1994 zur Durchführung des Teiles XI des Seerechtsübereinkommens der Vereinten Nationen vom 10. Dezember 1982;
+das Seerechtsübereinkommen der Vereinten Nationen vom 10. Dezember 1982 einschließlich seiner Anlagen;
 
-3. Gebiet: der Meeresboden und der Meeresuntergrund jenseits der Grenzen des Bereichs nationaler Hoheitsbefugnisse;
+2. Durchführungsübereinkommen:
 
-4. Bodenschätze (Ressourcen): mit Ausnahme von Wasser alle im Gebiet vorkommenden mineralischen Rohstoffe in festem, flüssigem oder gasförmigem Zustand, die sich in Ablagerungen oder Ansammlungen im Gebiet auf oder unter dem Meeresboden befinden;
+das Übereinkommen vom 29. Juli 1994 zur Durchführung des Teiles XI des Seerechtsübereinkommens der Vereinten Nationen vom 10. Dezember 1982;
 
-5. Tätigkeiten im Gebiet: alle Tätigkeiten zur Erforschung und Ausbeutung der Bodenschätze des Gebiets;
+3. Gebiet:
 
-6. Behörde: die Internationale Meeresbodenbehörde;
+der Meeresboden und der Meeresuntergrund jenseits der Grenzen des Bereichs nationaler Hoheitsbefugnisse;
 
-7. Landesamt: das Landesamt für Bergbau, Energie und Geologie (LBEG) mit Sitz in Hannover und Clausthal-Zellerfeld;
+4. Bodenschätze (Ressourcen):
 
-8. Bestimmungen: die von der Behörde gemäß Artikel 160 Abs. 2 Buchstabe f Ziffer ii und Artikel 162 Abs. 2 Buchstabe o Ziffer ii des Übereinkommens und Artikel 17 seiner Anlage III sowie Nummer 15 des Abschnitts 1 der Anlage zum Durchführungsübereinkommen erlassenen Regeln, Vorschriften und Verfahren;
+mit Ausnahme von Wasser alle im Gebiet vorkommenden mineralischen Rohstoffe in festem, flüssigem oder gasförmigem Zustand, die sich in Ablagerungen oder Ansammlungen im Gebiet auf oder unter dem Meeresboden befinden;
 
-9. Prospektor: jede natürliche oder juristische Person oder Personenhandelsgesellschaft, die die deutsche Staatsangehörigkeit besitzt oder nach deutschem Recht gegründet ist, der Kontrolle der deutschen Behörden unterliegt und im Gebiet prospektiert;
+5. Tätigkeiten im Gebiet:
 
-10. Antragsteller: jede natürliche oder juristische Person oder Personenhandelsgesellschaft, die die Bestätigung eines Arbeitsplanes für Tätigkeiten im Gebiet beantragt, die deutsche Staatsangehörigkeit besitzt oder nach deutschem Recht gegründet ist und der Kontrolle der deutschen Behörden unterliegt;
+alle Tätigkeiten zur Erforschung und Ausbeutung der Bodenschätze des Gebiets;
 
-11. Vertragsnehmer: jeder Antragsteller, der vom Landesamt befürwortet wurde und der mit der Behörde einen Vertrag über Tätigkeiten im Gebiet geschlossen hat;
+6. Behörde:
 
-12. Vertrag: jeder zwischen der Behörde und einem Vertragsnehmer abgeschlossene Vertrag über Tätigkeiten im Gebiet einschließlich des bestätigten Arbeitsplanes.
+die Internationale Meeresbodenbehörde;
+
+7. Landesamt:
+
+das Landesamt für Bergbau, Energie und Geologie (LBEG) mit Sitz in Hannover und Clausthal-Zellerfeld;
+
+8. Bestimmungen:
+
+die von der Behörde gemäß Artikel 160 Abs. 2 Buchstabe f Ziffer ii und Artikel 162 Abs. 2 Buchstabe o Ziffer ii des Übereinkommens und Artikel 17 seiner Anlage III sowie Nummer 15 des Abschnitts 1 der Anlage zum Durchführungsübereinkommen erlassenen Regeln, Vorschriften und Verfahren;
+
+9. Prospektor:
+
+jede natürliche oder juristische Person oder Personenhandelsgesellschaft, die die deutsche Staatsangehörigkeit besitzt oder nach deutschem Recht gegründet ist, der Kontrolle der deutschen Behörden unterliegt und im Gebiet prospektiert;
+
+10. Antragsteller:
+
+jede natürliche oder juristische Person oder Personenhandelsgesellschaft, die die Bestätigung eines Arbeitsplanes für Tätigkeiten im Gebiet beantragt, die deutsche Staatsangehörigkeit besitzt oder nach deutschem Recht gegründet ist und der Kontrolle der deutschen Behörden unterliegt;
+
+11. Vertragsnehmer:
+
+jeder Antragsteller, der vom Landesamt befürwortet wurde und der mit der Behörde einen Vertrag über Tätigkeiten im Gebiet geschlossen hat;
+
+12. Vertrag:
+
+jeder zwischen der Behörde und einem Vertragsnehmer abgeschlossene Vertrag über Tätigkeiten im Gebiet einschließlich des bestätigten Arbeitsplanes.
 
 ### § 3 — Ausführung durch das Landesamt
 
@@ -70,7 +94,13 @@ Dieses Gesetz wird vom Landesamt für Bergbau, Energie und Geologie (LBEG) mit S
 
 1. der Antrag und der Arbeitsplan die Voraussetzungen des Übereinkommens, des Durchführungsübereinkommens und der von der Behörde erlassenen Bestimmungen für den Abschluß eines Vertrages erfüllen und insbesondere die Verpflichtungen nach Artikel 4 Abs. 6 Buchstabe a bis c der Anlage III zum Übereinkommen enthalten und
 
-2. der Antragstellera)die erforderliche Zuverlässigkeit besitzt und die Gewähr für eine geordnete und die Belange der Betriebssicherheit, des Arbeitsschutzes und des Umweltschutzes wahrende Durchführung der Tätigkeiten im Gebiet bietet,b)die für eine ordnungsgemäße Durchführung der Tätigkeiten im Gebiet erforderlichen Mittel aufbringen kann undc)glaubhaft macht, daß die im Gebiet geplanten Tätigkeiten wirtschaftlich durchgeführt werden können. die erforderliche Zuverlässigkeit besitzt und die Gewähr für eine geordnete und die Belange der Betriebssicherheit, des Arbeitsschutzes und des Umweltschutzes wahrende Durchführung der Tätigkeiten im Gebiet bietet, die für eine ordnungsgemäße Durchführung der Tätigkeiten im Gebiet erforderlichen Mittel aufbringen kann und glaubhaft macht, daß die im Gebiet geplanten Tätigkeiten wirtschaftlich durchgeführt werden können.
+2. der Antragsteller
+
+a) die erforderliche Zuverlässigkeit besitzt und die Gewähr für eine geordnete und die Belange der Betriebssicherheit, des Arbeitsschutzes und des Umweltschutzes wahrende Durchführung der Tätigkeiten im Gebiet bietet,
+
+b) die für eine ordnungsgemäße Durchführung der Tätigkeiten im Gebiet erforderlichen Mittel aufbringen kann und
+
+c) glaubhaft macht, daß die im Gebiet geplanten Tätigkeiten wirtschaftlich durchgeführt werden können.
 
 (7) Ist ein Antragsteller Mitglied einer Partnerschaft oder eines Konsortiums von Rechtsträgern aus mehreren Vertragsstaaten des Übereinkommens (Artikel 4 Abs. 3 der Anlage III des Übereinkommens), kann der Antragsteller ohne Prüfung des Arbeitsplanes befürwortet werden, wenn der Entwurf des Arbeitsplanes in einem der beteiligten Vertragsstaaten geprüft und der antragstellende Rechtsträger befürwortet worden ist, sofern in dem betreffenden Vertragsstaat gleichwertige Voraussetzungen für die Prüfung von Entwürfen von Arbeitsplänen und die Befürwortung von Antragstellern bestehen.
 
@@ -104,6 +134,8 @@ Prospektoren und Vertragsnehmer sind verantwortlich für
 
 4. die verantwortlichen Personen unter Angabe ihrer Stellung im Betrieb und ihrer Vorbildung dem Landesamt namhaft zu machen und ihm die Änderung ihrer Stellung im Betrieb und ihr Ausscheiden unverzüglich anzuzeigen.
 
+Die zur Leitung und Beaufsichtigung der Prospektion oder der Tätigkeiten im Gebiet verantwortlichen Personen sind im Rahmen der ihnen übertragenen Aufgaben und Befugnisse verantwortlich gemäß § 5.
+
 (2) Die Bestellung verantwortlicher Personen gemäß Absatz 1 hebt die Verantwortlichkeit von Prospektoren und Vertragsnehmern gemäß § 5 nicht auf.
 
 ### § 7 — Ermächtigung zum Erlaß von Rechtsverordnungen
@@ -123,6 +155,8 @@ Prospektoren und Vertragsnehmer sind verantwortlich für
 1. Betriebsanlagen, Geschäftsräume, Einrichtungen sowie Luft- und Wasserfahrzeuge des Auskunftspflichtigen zu betreten und dort Prüfungen vorzunehmen,
 
 2. Gegenstände sicherzustellen, soweit dies zur Überprüfung von Unfallursachen notwendig ist.
+
+Die Beauftragten dürfen Betriebsanlagen, Geschäfts- und Betriebsräume sowie Luft- und Wasserfahrzeuge, die für eine Prospektion oder für Tätigkeiten im Gebiet eingesetzt werden, auch außerhalb der üblichen Geschäfts- und Betriebszeit und Räume, die Wohnzwecken dienen, nur zur Verhütung dringender Gefahren für die öffentliche Sicherheit und Ordnung betreten; insoweit wird das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 des Grundgesetzes) eingeschränkt.
 
 (4) Der Auskunftspflichtige kann die Auskunft auf solche Fragen verweigern, deren Beantwortung ihn selbst oder einen der in § 383 Abs. 1 Nr. 1 bis 3 der Zivilprozeßordnung bezeichneten Angehörigen strafgerichtlicher Verfolgung oder einem Verfahren nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde. Er ist über das Recht zur Verweigerung der Auskunft zu belehren.
 
@@ -183,3 +217,5 @@ Im Gebiet gefundene Gegenstände archäologischer oder historischer Art sind dem
 1. das Gesetz zur vorläufigen Regelung des Tiefseebergbaus vom 16. August 1980 (BGBl. I S. 1457), geändert durch das Gesetz vom 12. Februar 1982 (BGBl. I S. 136),
 
 2. die Tiefseebergbau-Kostenverordnung vom 31. Oktober 1985 (BAnz. S. 13565).
+
+Der Tag, an dem das Gesetz und die Kostenverordnung außer Kraft treten, ist im Bundesgesetzblatt bekanntzugeben.

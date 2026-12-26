@@ -1,5 +1,4 @@
-# Anordnung über die Wahrnehmung von Zuständigkeiten auf dem Gebiet der
-Sozialhilfe durch das Bundesverwaltungsamt
+# Anordnung über die Wahrnehmung von Zuständigkeiten auf dem Gebiet der Sozialhilfe durch das Bundesverwaltungsamt
 
 **Abkürzung:** BVwASozHZustAnO
 **Ausfertigungsdatum:** 1962-06-22

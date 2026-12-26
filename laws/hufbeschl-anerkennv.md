@@ -71,12 +71,31 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage 1 — (zu § 2 Absatz 2)
+### Anlage 1 — (zu § 2 Absatz 2) Der Prüfung gemäß Abschnitt 2 der Hufbeschlagverordnung (Hufbeschlagschmied/Hufbeschlagschmiedin) gleichgestellte außerhalb des Anwendungsbereichs des Hufbeschlaggesetzes sowie im Ausland erworbene Prüfungszeugnisse
 
-• Maréchal-Ferrant/Maréchale-Ferrante
+(Fundstelle: BGBl. I 2009, 488 - 489)
 
-• Hoefsmid/Hoefsmederij
+| Land | Prüfungszeugnisse mit der Bezeichnung des Abschlusses |
+| --- | --- |
+| Belgien | Zeugnisse mit den Abschlussbezeichnungen: • Maréchal-Ferrant/Maréchale-Ferrante • Hoefsmid/Hoefsmederij |
+| Dänemark | Staatliche Zeugnisse mit den Abschlussbezeichnungen: • Beslagsmed • Grovsmed med hestebeslag som speciale Berufsbezeichnung Beslagsmed |
+| Finnland | Zeugnis mit der Abschlussbezeichnung: • Kengityssepan ammattitutkinto Berufsbezeichnung Kengityssepan ammattitutkinto |
+| Frankreich | Staatliche Zeugnisse mit den Abschlussbezeichnungen: • Brevet d'Etudes Professionnelles Agricole (BEPA) Activités Hippiques Option Maréchalerie • Certificat d'Aptitude Professionnelle Agricole (CAPA) Maréchalerie Berufsbezeichnung Maréchal-Ferrant |
+| Großbritannien und Nordirland | Zeugnisse der Worshipful Company of Farriers (WCF) oder der Farriers Company of London mit den Abschlussbezeichnungen: • Diploma of the Worshipful Company of Farriers (DWCF) • Registered Shoeing Smith (RSS) • Associateship of the Worshipful Company of Farriers (AWCF) • Associates of the Farriers Company of London (AFCL) Berufsbezeichnung Farrier |
+| Republik Irland | Zeugnis der Irish Farriery Authority Ltd. (IMFA) mit der Abschlussbezeichnung: • Diploma of the Irish Masters Farriers Association Berufsbezeichnung Farrier |
+| Niederlande | Zeugnisse der 1. Helicon Opleidingen NHB Deurne 2. AOC De Groene Welle 3. Cursuscentrum Dierverzorging Barneveld 4. Groenhorst College mit den Abschlussbezeichnungen: • Diploma Hoefsmid • Diploma Hofsmidspezialist Berufsbezeichnung Hoefsmid oder Hofsmidspezialist |
+| Österreich | Zeugnisse über 1. den erfolgreichen Besuch des Lehrgangs für Huf- und Klauenbeschlag am österreichischen Pferdezentrum Stadl-Paura oder 2. den erfolgreichen Besuch des Lehrgangs für Huf- und Klauenbeschlag und die bestandene Abschlussprüfung an der Universitätsklinik für Orthopädie bei Huf- und Klauentieren der Veterinärmedizinischen Universität Wien Berufsbezeichnung Staatlich geprüfter Hufbeschlagschmied/Staatlich geprüfte Hufbeschlagschmiedin |
+| Schweden | Zeugnis mit der Abschlussbezeichnung: • Yrkesexamen för hovslagare Berufsbezeichnung Hovslagar |
+| Schweiz | Staatliche Zeugnisse mit der Abschlussbezeichnung: • Schmied-Hufschmied/Schmiedin-Hufschmiedin • Maréchal-forgeron/Maréchale-forgeronne • Fabbro maniscalo Gesetzliche Regelung: SR 412.10(d) / 412.101 (f) / 412.111 (i) (SR = systematische Rechtssammlung) ab 2013 auch Eidgenössisches Fähigkeitszeugnis (EFZ/CFC/AFC) mit der Abschlussbezeichnung: • Hufschmiedin/Hufschmied • Maréchale-forgeronne/Maréchal-forgeron • Fabbro maniscalo Gesetzliche Regelung: SR 412.10(d) / SR 412.101(f) / SR 412.111(i) (SR = systematische Rechtssammlung) |
+| Tschechische Republik | Staatliches Zeugnis (Vysvědčení o závěrečné zkoušce) und Lehrbrief (Vyuční list) mit dem Abschluss Kovář a Podkovář sowie eine Bescheinigung (osvedceni) auf Vordruck SEVT 49 3420 über die Fortbildung zum Podkovář Berufsbezeichnung Podkovář |
+| Ungarn | Staatliches Zeugnis mit der Abschlussbezeichnung: • Mezögazdasági kovács Patkolókovács Berufsbezeichnung Patkolókovács |
 
-### Anlage 2 — (zu § 2 Absatz 3)
+### Anlage 2 — (zu § 2 Absatz 3) Der Prüfung gemäß Abschnitt 3 der Hufbeschlagverordnung (Hufbeschlaglehrschmied/Hufbeschlaglehrschmiedin) gleichgestellte außerhalb des Anwendungsbereichs des Hufbeschlaggesetzes sowie im Ausland erworbene Prüfungszeugnisse
 
-– Fellowship of the Worshipful Company of Farriers (FWCF)
+(Fundstelle: BGBl. I 2009, 490)
+
+| Land | Prüfungszeugnisse mit der Bezeichnung des Abschlusses |
+| --- | --- |
+| Großbritannien und Nordirland | Zeugnis der Worshipful Company of Farriers (WCF) mit der Abschlussbezeichnung: – Fellowship of the Worshipful Company of Farriers (FWCF) Berufsbezeichnung Fellowship of the Worshipful Company of Farriers |
+| Niederlande | Zeugnisse der 1. Helicon Opleidingen NHB Deurne 2. AOC De Groene Welle 3. Cursuscentrum Dierverzorging Barneveld 4. Groenhorst College mit der Abschlussbezeichnung: • Certified instructor farrier |
+| Schweiz | Zeugnis (eidgenössisches Diplom) der schweizerischen Metallunion mit der Abschlussbezeichnung: • Schmied-Hufschmiedemeister • Maître maréchal-forgeron • Maestro fabbro maniscalo |

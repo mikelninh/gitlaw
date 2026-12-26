@@ -3,6 +3,7 @@
 **Abkürzung:** NWRG-DV
 **Ausfertigungsdatum:** 2012-07-31
 **Stand:** Zuletzt geändert durch Art. 3 V v. 1.9.2020 I 1977
+**Hinweis:** Änderung der Inhaltsübersicht durch Art. 3 Nr. 2 V v. 1.9.2020 I 1977 ist nicht ausführbar, da diese V keine amtliche Inhaltsübersicht hat
 
 ---
 

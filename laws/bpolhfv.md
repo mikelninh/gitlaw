@@ -70,6 +70,8 @@ Die Heilfürsorge wird grundsätzlich als Sachleistung gewährt. Für Zuzahlunge
 
 2. der sozialen Pflegeversicherung nach dem Elften Buch Sozialgesetzbuch.
 
+Die Leistungen müssen ausreichend, zweckmäßig und wirtschaftlich sein; sie dürfen das Maß des Notwendigen nicht überschreiten.
+
 (3) Grundsätzlich werden die Kosten der Leistungen auf der Grundlage der von den Ersatzkassen getroffenen Vereinbarungen mit den Leistungserbringern übernommen.
 
 (4) Für vertragsärztliche und vertragszahnärztliche Leistungen im Rahmen des Sicherstellungsauftrages nach § 75 Absatz 3 des Fünften Buches Sozialgesetzbuch gelten die Vorschriften des Fünften Buches Sozialgesetzbuch sowie die hierauf beruhenden Regelungen, soweit diese Verordnung nichts anderes bestimmt und keine abweichenden Vereinbarungen bestehen.
@@ -169,6 +171,8 @@ Bei Organ- und Gewebetransplantationen werden in entsprechender Anwendung der Vo
 2. gegebenenfalls Kopien der Arztberichte mit deutscher Übersetzung und
 
 3. gegebenenfalls ein Nachweis des Umrechnungskurses der ausländischen Währung am Tag der Zahlung.
+
+Die Kosten für Übersetzungen nach Satz 2 Nummer 2 werden übernommen.
 
 ### § 16 — Behandlung während eines privaten Aufenthaltes oder bei Wohnsitz in einem anderen Mitgliedstaat der Europäischen Union, in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweiz
 

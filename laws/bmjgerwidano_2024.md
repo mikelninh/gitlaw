@@ -3,6 +3,7 @@
 **Abkürzung:** BMJGerWidAnO 2024
 **Ausfertigungsdatum:** 2023-10-30
 **Stand:** AnO aufgeh. durch Ziff III Satz 2 AnO 2030-14-255 v. 11.3.2026 I Nr. 94 mWv 1.7.2026
+**Status:** Seit 2026-07-01 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

@@ -32,7 +32,13 @@ Träger der Verbraucherschlichtungsstelle muss ein eingetragener Verein sein. F�
 
 1. Unternehmerinteressen oder Verbraucherinteressen wahrnimmt oder
 
-2. ausschließlich oder überwiegend wie folgt finanziert wird: a)von einem eingetragenen Verein, der Unternehmerinteressen wahrnimmt (Unternehmerverband), oderb)von einem eingetragenen Verein, der Verbraucherinteressen wahrnimmt (Verbraucherverband), oderc)von einem Unternehmer oder mehreren Unternehmern. von einem eingetragenen Verein, der Unternehmerinteressen wahrnimmt (Unternehmerverband), oder von einem eingetragenen Verein, der Verbraucherinteressen wahrnimmt (Verbraucherverband), oder von einem Unternehmer oder mehreren Unternehmern.
+2. ausschließlich oder überwiegend wie folgt finanziert wird:
+
+a) von einem eingetragenen Verein, der Unternehmerinteressen wahrnimmt (Unternehmerverband), oder
+
+b) von einem eingetragenen Verein, der Verbraucherinteressen wahrnimmt (Verbraucherverband), oder
+
+c) von einem Unternehmer oder mehreren Unternehmern.
 
 ### § 4 — Zuständigkeit von Verbraucherschlichtungsstellen
 
@@ -50,9 +56,17 @@ Träger der Verbraucherschlichtungsstelle muss ein eingetragener Verein sein. F�
 
 (2) Hat die Verbraucherschlichtungsstelle keine einschränkende Zuständigkeitsregelung getroffen, führt sie die Bezeichnung „Allgemeine Verbraucherschlichtungsstelle“ und ist für Anträge nach Absatz 1 zuständig, mit Ausnahme von
 
-1. Streitigkeiten aus Verträgen über a)nichtwirtschaftliche Dienstleistungen von allgemeinem Interesse,b)Gesundheitsdienstleistungen,c)Weiter- und Hochschulbildung durch staatliche Einrichtungen, nichtwirtschaftliche Dienstleistungen von allgemeinem Interesse, Gesundheitsdienstleistungen, Weiter- und Hochschulbildung durch staatliche Einrichtungen,
+1. Streitigkeiten aus Verträgen über
+
+a) nichtwirtschaftliche Dienstleistungen von allgemeinem Interesse,
+
+b) Gesundheitsdienstleistungen,
+
+c) Weiter- und Hochschulbildung durch staatliche Einrichtungen,
 
 2. Streitigkeiten, für deren Beilegung Verbraucherschlichtungsstellen nach anderen Rechtsvorschriften anerkannt, beauftragt oder eingerichtet werden.
+
+Die Allgemeine Verbraucherschlichtungsstelle kann ihre Zuständigkeit auf in einem Land niedergelassene Unternehmer beschränken; in diesem Fall führt sie die Bezeichnung „Allgemeine Verbraucherschlichtungsstelle“ mit einem Zusatz, der das Land angibt, für das sie zuständig ist. Eine solche Zuständigkeitsbeschränkung kann sich auch auf mehrere Länder beziehen und muss dann dementsprechend angegeben werden.
 
 (3) Die Verbraucherschlichtungsstelle kann ihre Tätigkeit auf die Beilegung sonstiger zivilrechtlicher Streitigkeiten, an denen Verbraucher oder Unternehmer als Antragsteller oder Antragsgegner beteiligt sind, erstrecken; arbeitsvertragliche Streitigkeiten sind ausgenommen.
 
@@ -83,6 +97,8 @@ Träger der Verbraucherschlichtungsstelle muss ein eingetragener Verein sein. F�
 3. für einen Verband, dem ein Unternehmer nach Nummer 1 angehört und der Unternehmerinteressen in dem Wirtschaftsbereich wahrnimmt, für den die Verbraucherschlichtungsstelle zuständig ist,
 
 4. für einen Verband, der Verbraucherinteressen in dem Wirtschaftsbereich wahrnimmt, für den die Verbraucherschlichtungsstelle zuständig ist.
+
+Die Tätigkeit als Streitmittler für einen Verband nach Satz 1 Nummer 3 oder 4 steht einer erneuten Bestellung als Streitmittler nicht entgegen.
 
 > (+++ § 6 Abs. 3: Zur Nichtanwendung vgl. § 7 Abs. 5 +++) (+++ § 6: Zur Anwendung vgl. § 28 +++)
 
@@ -120,7 +136,13 @@ Träger der Verbraucherschlichtungsstelle muss ein eingetragener Verein sein. F�
 
 1. ein Unternehmerverband ist oder
 
-2. ausschließlich oder überwiegend finanziert wird a)von einem Unternehmerverband oderb)von einem Unternehmer oder mehreren Unternehmern. von einem Unternehmerverband oder von einem Unternehmer oder mehreren Unternehmern.
+2. ausschließlich oder überwiegend finanziert wird
+
+a) von einem Unternehmerverband oder
+
+b) von einem Unternehmer oder mehreren Unternehmern.
+
+Der Verbraucherverband muss eine Stelle nach § 3 Absatz 1 Satz 1 Nummer 1 des Unterlassungsklagengesetzes sein und sich für die Vertretung von Verbraucherinteressen im Zuständigkeitsbereich der Verbraucherschlichtungsstelle fachlich eignen. Die Beteiligung ist in den Regeln über die Organisation der Verbraucherschlichtungsstelle vorzusehen.
 
 (2) Ist der Träger der Verbraucherschlichtungsstelle ein Verbraucherverband oder wird der Träger der Verbraucherschlichtungsstelle von einem Verbraucherverband ausschließlich oder überwiegend finanziert, ist Absatz 1 Satz 1 und 3 mit der Maßgabe anzuwenden, dass an Stelle des Verbraucherverbands ein Unternehmerverband tritt. Der Unternehmerverband muss sich für die Vertretung von Unternehmerinteressen im Zuständigkeitsbereich der Verbraucherschlichtungsstelle fachlich eignen.
 
@@ -166,7 +188,13 @@ Der Antrag auf Durchführung eines Streitbeilegungsverfahrens, Stellungnahmen, B
 
 3. Ansprüche oder Rechtsverhältnisse, die Gegenstand des Streitbeilegungsverfahrens sind, zu einer Musterfeststellungsklage oder einer Abhilfeklage im Verbandsklageregister angemeldet wurden und die Klage noch rechtshängig ist,
 
-4. der Antrag offensichtlich ohne Aussicht auf Erfolg ist oder mutwillig erscheint, insbesondere weil a)der streitige Anspruch bei Antragstellung bereits verjährt war und der Unternehmer sich auf die Verjährung beruft,b)die Streitigkeit bereits beigelegt ist,c)zu der Streitigkeit ein Antrag auf Prozesskostenhilfe bereits mit der Begründung zurückgewiesen worden ist, dass die beabsichtigte Rechtsverfolgung keine hinreichende Aussicht auf Erfolg bietet oder mutwillig erscheint. der streitige Anspruch bei Antragstellung bereits verjährt war und der Unternehmer sich auf die Verjährung beruft, die Streitigkeit bereits beigelegt ist, zu der Streitigkeit ein Antrag auf Prozesskostenhilfe bereits mit der Begründung zurückgewiesen worden ist, dass die beabsichtigte Rechtsverfolgung keine hinreichende Aussicht auf Erfolg bietet oder mutwillig erscheint.
+4. der Antrag offensichtlich ohne Aussicht auf Erfolg ist oder mutwillig erscheint, insbesondere weil
+
+a) der streitige Anspruch bei Antragstellung bereits verjährt war und der Unternehmer sich auf die Verjährung beruft,
+
+b) die Streitigkeit bereits beigelegt ist,
+
+c) zu der Streitigkeit ein Antrag auf Prozesskostenhilfe bereits mit der Begründung zurückgewiesen worden ist, dass die beabsichtigte Rechtsverfolgung keine hinreichende Aussicht auf Erfolg bietet oder mutwillig erscheint.
 
 (2) Die Verfahrensordnung kann vorsehen, dass der Streitmittler die Durchführung eines von einem Verbraucher eingeleiteten Streitbeilegungsverfahrens nach § 4 Absatz 1 in folgenden Fällen ablehnt:
 
@@ -176,7 +204,13 @@ Der Antrag auf Durchführung eines Streitbeilegungsverfahrens, Stellungnahmen, B
 
 3. der Streitwert überschreitet oder unterschreitet eine bestimmte Höhe,
 
-4. die Behandlung der Streitigkeit würde den effektiven Betrieb der Verbraucherschlichtungsstelle ernsthaft beeinträchtigen, insbesondere weil a)die Verbraucherschlichtungsstelle den Sachverhalt oder rechtliche Fragen nur mit einem unangemessenen Aufwand klären kann,b)eine grundsätzliche Rechtsfrage, die für die Bewertung der Streitigkeit erheblich ist, nicht geklärt ist. die Verbraucherschlichtungsstelle den Sachverhalt oder rechtliche Fragen nur mit einem unangemessenen Aufwand klären kann, eine grundsätzliche Rechtsfrage, die für die Bewertung der Streitigkeit erheblich ist, nicht geklärt ist.
+4. die Behandlung der Streitigkeit würde den effektiven Betrieb der Verbraucherschlichtungsstelle ernsthaft beeinträchtigen, insbesondere weil
+
+a) die Verbraucherschlichtungsstelle den Sachverhalt oder rechtliche Fragen nur mit einem unangemessenen Aufwand klären kann,
+
+b) eine grundsätzliche Rechtsfrage, die für die Bewertung der Streitigkeit erheblich ist, nicht geklärt ist.
+
+Die Ablehnungsgründe dürfen den Zugang von Verbrauchern zu dem Streitbeilegungsverfahren nicht erheblich beeinträchtigen. Für Anträge nach § 4 Absatz 3 gelten die in den Sätzen 1 und 2 vorgesehenen Beschränkungen der zulässigen Ablehnungsgründe nicht.
 
 (3) Die Verbraucherschlichtungsstelle teilt dem Antragsteller und, sofern der Antrag bereits an den Antragsgegner übermittelt worden ist, auch dem Antragsgegner die Ablehnung in Textform und unter Angabe der Gründe mit. Sie übermittelt die Ablehnungsentscheidung innerhalb von drei Wochen nach Eingang des Antrags.
 
@@ -332,6 +366,8 @@ Für behördliche Verbraucherschlichtungsstellen gelten die §§ 4 bis 7 Absatz 
 
 3. eine geeignete anerkannte Verbraucherschlichtungsstelle mit der Aufgabe der Universalschlichtungsstelle beauftragen.
 
+Ist eine anerkannte Verbraucherschlichtungsstelle mit der Aufgabe der Universalschlichtungsstelle beauftragt, handelt sie als private Verbraucherschlichtungsstelle nach den Abschnitten 2 und 3. Für ihre Tätigkeit als Universalschlichtungsstelle gelten die besonderen Bestimmungen des § 30.
+
 (3) Das Bundesamt für Justiz ist für die Beleihung und die Beauftragung einer geeigneten anerkannten Verbraucherschlichtungsstelle mit der Aufgabe einer bundesweiten Universalschlichtung zuständig. Es hat die Rechts- und Fachaufsicht über die behördliche Universalschlichtungsstelle des Bundes oder die nach Absatz 2 Satz 1 Nummer 2 beliehene Verbraucherschlichtungsstelle.
 
 ### § 30 — Zuständigkeit und Verfahren der Universalschlichtungsstelle des Bundes
@@ -341,6 +377,8 @@ Für behördliche Verbraucherschlichtungsstellen gelten die §§ 4 bis 7 Absatz 
 1. Streitigkeiten aus einem Verbrauchervertrag nach § 310 Absatz 3 des Bürgerlichen Gesetzbuchs oder über das Bestehen eines solchen Vertragsverhältnisses;
 
 2. Streitigkeiten, zu welchen in einem rechtskräftigen Urteil über eine Musterfeststellungsklage nach § 1 Absatz 1 Nummer 2 des Verbraucherrechtedurchsetzungsgesetzes oder in einem Vergleich nach § 9 des Verbraucherrechtedurchsetzungsgesetzes bindende Feststellungen getroffen werden und zu denen die streitgegenständlichen Ansprüche oder Rechtsverhältnisse nach § 46 des Verbraucherrechtedurchsetzungsgesetzes zum Verbandsklageregister angemeldet waren.
+
+Dies gilt nicht, wenn es sich um arbeitsvertragliche Streitigkeiten oder um Streitigkeiten, für deren Beilegung Verbraucherschlichtungsstellen nach anderen Rechtsvorschriften anerkannt, beauftragt oder eingerichtet werden, handelt oder wenn eine Verbraucherschlichtungsstelle, die eine einschränkende Zuständigkeitsregelung gemäß § 4 Absatz 1a Nummer 1 bis 3 getroffen hat, für die außergerichtliche Beilegung der in Satz 1 genannten Streitigkeiten zuständig ist.
 
 (2) Die Universalschlichtungsstelle des Bundes lehnt die Durchführung eines Streitbeilegungsverfahrens ab, wenn
 
@@ -356,7 +394,13 @@ Für behördliche Verbraucherschlichtungsstellen gelten die §§ 4 bis 7 Absatz 
 
 6. der streitige Anspruch nicht zuvor gegenüber dem Unternehmer geltend gemacht worden ist oder
 
-7. der Antrag offensichtlich ohne Aussicht auf Erfolg ist oder mutwillig erscheint, insbesondere weil a)der streitige Anspruch bei Antragstellung bereits verjährt war und der Unternehmer sich auf die Verjährung beruft,b)die Streitigkeit bereits beigelegt ist,c)zu der Streitigkeit ein Antrag auf Prozesskostenhilfe bereits mit der Begründung zurückgewiesen worden ist, dass die beabsichtigte Rechtsverfolgung keine hinreichende Aussicht auf Erfolg bietet oder mutwillig erscheint. der streitige Anspruch bei Antragstellung bereits verjährt war und der Unternehmer sich auf die Verjährung beruft, die Streitigkeit bereits beigelegt ist, zu der Streitigkeit ein Antrag auf Prozesskostenhilfe bereits mit der Begründung zurückgewiesen worden ist, dass die beabsichtigte Rechtsverfolgung keine hinreichende Aussicht auf Erfolg bietet oder mutwillig erscheint.
+7. der Antrag offensichtlich ohne Aussicht auf Erfolg ist oder mutwillig erscheint, insbesondere weil
+
+a) der streitige Anspruch bei Antragstellung bereits verjährt war und der Unternehmer sich auf die Verjährung beruft,
+
+b) die Streitigkeit bereits beigelegt ist,
+
+c) zu der Streitigkeit ein Antrag auf Prozesskostenhilfe bereits mit der Begründung zurückgewiesen worden ist, dass die beabsichtigte Rechtsverfolgung keine hinreichende Aussicht auf Erfolg bietet oder mutwillig erscheint.
 
 (3) Die Verfahrensordnung der Universalschlichtungsstelle des Bundes kann weitere nach § 14 Absatz 2 Satz 1 Nummer 1, 2 und 4 und Satz 2 zulässige Ablehnungsgründe vorsehen.
 
@@ -462,6 +506,8 @@ Die Verbraucherschlichtungsstelle arbeitet mit Streitbeilegungsstellen zusammen,
 
 2. die Personen, die seine Geschäftsführung oder Vertretung wahrnehmen, zuverlässig und fachlich geeignet sind.
 
+Der Beliehene untersteht der Rechts- und Fachaufsicht des Bundesamts für Justiz.
+
 (3) Erfüllt der Beliehene die ihm nach Absatz 2 Satz 1 übertragene Aufgabe nicht sachgerecht, so kann das Bundesamt für Justiz unbeschadet des § 49 des Verwaltungsverfahrensgesetzes die Beleihung ohne Entschädigung beenden.
 
 (4) Der Beliehene kann die Beendigung der Beleihung jederzeit schriftlich verlangen. Dem Begehren ist innerhalb einer angemessenen Frist, die zur Fortführung der Aufgabenerfüllung erforderlich ist, zu entsprechen.
@@ -494,7 +540,11 @@ Die Verbraucherschlichtungsstelle arbeitet mit Streitbeilegungsstellen zusammen,
 
 4. Einzelheiten zu Inhalt und Form des Tätigkeitsberichts und des Evaluationsberichts der Verbraucherschlichtungsstelle nach § 34 Absatz 1 und 2, zu Inhalt und Form des Verbraucherschlichtungsberichts der Zentralen Anlaufstelle für Verbraucherschlichtung nach § 35 Absatz 1 und der Auswertungen der zuständigen Behörden und Aufsichtsbehörden nach § 35 Absatz 2 näher zu bestimmen,
 
-5. die Zusammenarbeit der Verbraucherschlichtungsstellen zu regeln a)nach § 34 Absatz 4 mit den nach § 2 des EU-Verbraucherschutzdurchführungsgesetzes zuständigen Behörden,b)nach § 38 mit Streitbeilegungsstellen anderer Mitgliedstaaten der Europäischen Union oder eines sonstigen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum. nach § 34 Absatz 4 mit den nach § 2 des EU-Verbraucherschutzdurchführungsgesetzes zuständigen Behörden, nach § 38 mit Streitbeilegungsstellen anderer Mitgliedstaaten der Europäischen Union oder eines sonstigen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum.
+5. die Zusammenarbeit der Verbraucherschlichtungsstellen zu regeln
+
+a) nach § 34 Absatz 4 mit den nach § 2 des EU-Verbraucherschutzdurchführungsgesetzes zuständigen Behörden,
+
+b) nach § 38 mit Streitbeilegungsstellen anderer Mitgliedstaaten der Europäischen Union oder eines sonstigen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum.
 
 (2) Das Bundesministerium der Justiz und für Verbraucherschutz wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, Folgendes zu regeln:
 

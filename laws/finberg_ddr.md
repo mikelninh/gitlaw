@@ -1,6 +1,4 @@
-# Gesetz zur Bereinigung von in der ehemaligen Deutschen Demokratischen
-Republik zwischen den öffentlichen Haushalten und volkseigenen Unternehmen,
-Genossenschaften sowie Gewerbetreibenden begründeten Finanzbeziehungen
+# Gesetz zur Bereinigung von in der ehemaligen Deutschen Demokratischen Republik zwischen den öffentlichen Haushalten und volkseigenen Unternehmen, Genossenschaften sowie Gewerbetreibenden begründeten Finanzbeziehungen
 
 **Abkürzung:** FinBerG DDR
 **Ausfertigungsdatum:** 1993-04-22
@@ -75,6 +73,8 @@ Sind Forderungen und Verbindlichkeiten im Sinne des § 1 in einer gemäß § 1 D
 
 3. der Vertrag über die Veräußerung des Unternehmens.
 
+Der Bundesminister der Finanzen kann weitere sachdienliche Erklärungen und Unterlagen sowie die Versicherung von Angaben an Eides Statt verlangen. § 162 der Abgabenordnung findet entsprechende Anwendung.
+
 (3) Über den Antrag des Unternehmens entscheidet der Bundesminister der Finanzen unter Anrechnung der Verbindlichkeiten des Unternehmens im Sinne des § 1 Abs. 1. Überwiegen die Verbindlichkeiten, bleibt das Unternehmen zu ihrer Erfüllung verpflichtet.
 
 ### § 5 — Kosten
@@ -83,10 +83,19 @@ Sind Forderungen und Verbindlichkeiten im Sinne des § 1 in einer gemäß § 1 D
 
 (2) Die Einnahmen und Ausgaben, die sich aus Einzelabwicklungen bis zum 31. Dezember 1994 ergeben, sind zwischen dem Bund und den Ländern Berlin, Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen zum 31. März 1995 so auszugleichen, daß der Bund und die Gesamtheit der vorgenannten Länder an den Einnahmen und Ausgaben jeweils zur Hälfte beteiligt sind. Bei der Berechnung nach Satz 1 sind auch die Einnahmen und Ausgaben zu berücksichtigen, die sich beim Bund auf Grund der in § 2 genannten Vorschriften nach dem 3. Oktober 1990 ergeben haben. Die entsprechenden Einnahmen und Ausgaben der örtlichen Haushalte des in Artikel 3 Abs. 1 des Einigungsvertrages genannten Gebiets und der in Satz 1 genannten Länder bleiben außer Betracht.
 
+(3) Die Anteile der in Absatz 2 Satz 1 genannten Länder an den Gesamteinnahmen und -ausgaben betragen für
+
+| Berlin | 3,96 Prozent, |
+| --- | --- |
+| Brandenburg | 8,04 Prozent, |
+| Mecklenburg-Vorpommern | 6,00 Prozent, |
+| Sachsen | 14,88 Prozent, |
+| Sachsen-Anhalt | 8,97 Prozent, |
+| Thüringen | 8,15 Prozent. |
+
 (4) An den sich nach dem 31. Dezember 1994 ergebenden Einnahmen und Ausgaben sind der Bund und die Länder entsprechend Absatz 2 Satz 1 und Absatz 3 beteiligt. Die in Absatz 2 Satz 1 genannten Länder erstatten die von ihnen zu tragenden Anteile an den Ausgaben auf Anforderung des Bundes. Einnahmen sind zur Leistung der Ausgaben zu verwenden; soweit die Einnahmen für diesen Zweck nicht benötigt werden, erhalten die in Absatz 2 Satz 1 genannten Länder davon einen Anteil nach dem in Absatz 3 genannten Verhältnis.
 
-### § 6 — Von der Anwendung des Gesetzes ausgeschlossene
-Unternehmen
+### § 6 — Von der Anwendung des Gesetzes ausgeschlossene Unternehmen
 
 Dieses Gesetz findet keine Anwendung auf Geldinstitute, Außenhandelsbetriebe und Versicherungsunternehmen im Sinne des § 38 Abs. 2, 3 Satz 1 und § 44 Abs. 2 D-Markbilanzgesetz in der Fassung der Bekanntmachung vom 18. April 1991 (BGBl. I S. 971, 1951), das zuletzt durch Artikel 3 des Gesetzes vom 21. Dezember 1992 (BGBl. I S. 2133) geändert worden ist, auf Unternehmen der Parteien und der Massenorganisationen der ehemaligen Deutschen Demokratischen Republik sowie auf Unternehmen, die bis zum 31. März 1990 oder zu einem früheren Zeitpunkt zum Bereich "Kommerzielle Koordinierung" gehört haben.
 

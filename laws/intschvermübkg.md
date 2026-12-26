@@ -1,5 +1,4 @@
-# Gesetz zu dem Internationalen Schiffsvermessungs-Übereinkommen vom 23.
-Juni 1969
+# Gesetz zu dem Internationalen Schiffsvermessungs-Übereinkommen vom 23. Juni 1969
 
 **Abkürzung:** IntSchVermÜbkG
 **Ausfertigungsdatum:** 1975-01-22

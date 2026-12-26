@@ -3,6 +3,7 @@
 **Abkürzung:** DünenSchV
 **Ausfertigungsdatum:** 2016-06-06
 **Stand:** Geändert durch Art. 2 V v. 2.9.2019 VkBl. 628
+**Hinweis:** Änderung durch Art. 2 Nr. 2 Buchst. a bis c V v. 2.9.2019 VkBl. 628 ist in § 3 nicht ausführbar
 
 ---
 
@@ -33,6 +34,8 @@ Die Generaldirektion Wasserstraßen und Schifffahrt verordnet
 7. Feuer zu entzünden oder
 
 8. zu spielen, zu zelten oder zu lagern.
+
+Die Randdünen dürfen nur auf den hierfür vorgesehenen und besonders gekennzeichneten Wegen überquert werden.
 
 (2) Die Benutzungs- und Beschädigungsverbote nach Absatz 1 können durch ein Schild nach dem Muster 1 dieser Verordnung oder durch Zäune kenntlich gemacht werden.
 
@@ -76,4 +79,8 @@ Schilder, die am 30. Juni 2016 aufgestellt sind, gelten neben den nach dieser Ve
 
 (2) Gleichzeitig tritt die Verordnung über den Schutz der Randdünen auf der Insel Wangerooge vom 27. Oktober 1972 (VkBl. 1972, 852) außer Kraft.
 
-### Anlage — (zu § 1 Absatz 2)
+### Anlage — (zu § 1 Absatz 2) Schild zur Kennzeichnung der Verbote
+
+(Fundstelle: VkBl. 2016, 441)
+
+[Abbildung: siehe amtliche Fassung]

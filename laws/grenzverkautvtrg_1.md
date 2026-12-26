@@ -1,6 +1,4 @@
-# Gesetz zu dem Vertrag vom 17. Februar 1966 zwischen der Bundesrepublik
-Deutschland und der Republik Österreich über den Durchgangsverkehr auf der
-Roßfeldstraße
+# Gesetz zu dem Vertrag vom 17. Februar 1966 zwischen der Bundesrepublik Deutschland und der Republik Österreich über den Durchgangsverkehr auf der Roßfeldstraße
 
 **Abkürzung:** GrenzVerkAUTVtrG 1
 **Ausfertigungsdatum:** 1967-08-02

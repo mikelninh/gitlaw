@@ -2,7 +2,8 @@
 
 **Abkürzung:** VwRehaG
 **Ausfertigungsdatum:** 1994-06-23
-**Stand:** Neugefasst durch Bek. v. 1.7.1997 I 1620;
+**Stand:** zuletzt geändert durch Art. 4 G v. 25.2.2025 I Nr. 63
+**Hinweis:** Neugefasst durch Bek. v. 1.7.1997 I 1620;
 
 ---
 
@@ -29,6 +30,8 @@
 1. einer Maßnahme, die mit dem Ziel der Zersetzung erfolgte, oder
 
 2. einer Maßnahme, die unter § 1 Absatz 3 Satz 1 in Verbindung mit Absatz 2 fällt.
+
+Die einmalige Leistung beträgt 1 500 Euro in den Fällen des Satzes 1 Nummer 1 und 7 500 Euro in den Fällen des Satzes 1 Nummer 2. Eine Zersetzungsmaßnahme im Sinne des Satzes 1 Nummer 1 liegt auch dann vor, wenn die Maßnahme gegen eine Person außerhalb des Beitrittsgebiets gerichtet war. In den Fällen des Satzes 1 Nummer 2 ist § 2 Absatz 4 nicht anzuwenden. Der Anspruch auf die Leistung nach Satz 1 ist unpfändbar, nicht übertragbar und nicht vererbbar. Die Leistung nach Satz 1 bleibt bei Sozialleistungen, deren Zahlung von anderen Einkommen abhängig ist, als Einkommen unberücksichtigt.
 
 (3) § 1 Abs. 3 Satz 1 in Verbindung mit Abs. 2 gilt entsprechend.
 
@@ -77,6 +80,8 @@ Ist der Betroffene an den Folgen der Schädigung gestorben, erhalten die Hinterb
 3. Leistungen der Sozialen Entschädigung nach dem Vierzehnten Buch Sozialgesetzbuch oder
 
 4. Leistungen in entsprechender Anwendung des Vierzehnten Buches Sozialgesetzbuch.
+
+§ 3 Absatz 3 dieses Gesetzes und § 148 des Vierzehnten Buches Sozialgesetzbuch sind entsprechend anzuwenden.
 
 ### § 5 — Zusammentreffen von Ansprüchen
 

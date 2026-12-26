@@ -75,8 +75,12 @@ Hat im Zeitpunkt des Inkrafttretens dieses Gesetzes der Annehmende oder das Kind
 
 ### § 8
 
+Wo auf Vorschriften verwiesen wird, die durch dieses Gesetz aufgehoben oder geändert werden, erhält die Verweisung ihren Inhalt aus den entsprechenden neuen Vorschriften. Einer Verweisung steht es gleich, wenn die Anwendbarkeit der in Satz 1 bezeichneten Vorschriften stillschweigend vorausgesetzt wird.
+
 ### § 9
 
 Dieses Gesetz gilt nach Maßgabe des § 13 Abs. 1 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1) auch im Land Berlin.
 
 ### § 10
+
+Dieses Gesetz tritt am 1. Januar 1977 in Kraft. Folgende Vorschriften treten jedoch bereits einen Tag nach Verkündung des Gesetzes in Kraft: Artikel 1 Nr. 2 Buchstaben g bis k, Artikel 4 Nr. 4, Artikel 7 Nr. 2 Buchstaben c bis e.

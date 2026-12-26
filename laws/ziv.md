@@ -3,6 +3,7 @@
 **Abkürzung:** ZIV
 **Ausfertigungsdatum:** 2004-01-26
 **Stand:** Zuletzt geändert durch Art. 2 V v. 18.7.2016 I 1722
+**Hinweis:** Die V ist gem. Bek. v. 22.6.2005 I 1695 mWv 1.7.2005 in Kraft getreten.
 
 ---
 
@@ -11,6 +12,36 @@
 Auf Grund des § 45e des Einkommensteuergesetzes in der Fassung der Bekanntmachung vom 19. Oktober 2002 (BGBl. I S. 4210, 2003 I S. 179), der durch Artikel 1 Nr. 28 des Gesetzes vom 15. Dezember 2003 (BGBl. I S. 2645) eingefügt worden ist, verordnet die Bundesregierung:
 
 ### Inhaltsübersicht
+
+| Abschnitt 1 |  |
+| --- | --- |
+|  | Allgemeine Bestimmungen |
+| § 1 | Zielsetzung |
+| § 2 | Definition des wirtschaftlichen Eigentümers |
+| § 3 | Ermittlung von Identität und Wohnsitz des wirtschaftlichen Eigentümers |
+| § 4 | Definition der Zahlstelle |
+| § 5 | Definition der zuständigen Behörde |
+| § 6 | Definition der Zinszahlung |
+| § 7 | Räumlicher Geltungsbereich |
+| Abschnitt 2 |  |
+|  | Datenübermittlung |
+| § 8 | Datenübermittlung durch die Zahlstelle |
+| § 9 | Datenerhebung und Datenübermittlung durch das Bundeszentralamt für Steuern |
+| Abschnitt 3 |  |
+|  | Übergangsbestimmungen |
+| § 10 | Übergangszeitraum |
+| § 11 | Besteuerung nach innerstaatlichen Rechtsvorschriften |
+| § 12 | Einnahmen |
+| § 13 | Ausnahmen vom Quellensteuerverfahren |
+| § 14 | Vermeidung der Doppelbesteuerung |
+| § 15 | Umlauffähige Schuldtitel |
+| Abschnitt 4 |  |
+|  | Anwendungs- und Schlussbestimmungen |
+| § 16 | Andere Quellensteuern |
+| § 16a | Erweiterung des Anwendungsbereichs |
+| § 17 | Anwendungsbestimmungen |
+| Anhang |  |
+| Liste der verbundenen Einrichtungen nach § 15 |  |
 
 ## Abschnitt 1: Allgemeine Bestimmungen
 
@@ -24,7 +55,17 @@ Die inländischen Zahlstellen haben die für die Durchführung dieser Verordnung
 
 1. als Zahlstelle im Sinne von § 4 Abs. 1 handelt oder
 
-2. im Auftraga)einer juristischen Person, b)einer Einrichtung, deren Gewinne den allgemeinen Vorschriften der Unternehmensbesteuerung unterliegen, c)eines nach der Richtlinie 85/611/EWG des Rates vom 20. Dezember 1985 zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (ABl. EG Nr. L 375 S. 3), zuletzt geändert durch die Richtlinie 2001/108/EG des Europäischen Parlaments und des Rates vom 21. Januar 2002 (ABl. EG Nr. L 41 S. 35), zugelassenen Organismus für gemeinsame Anlagen in Wertpapieren (OGAW) oder d)einer Einrichtung nach § 4 Abs. 2 der Verordnung einer juristischen Person, einer Einrichtung, deren Gewinne den allgemeinen Vorschriften der Unternehmensbesteuerung unterliegen, eines nach der Richtlinie 85/611/EWG des Rates vom 20. Dezember 1985 zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (ABl. EG Nr. L 375 S. 3), zuletzt geändert durch die Richtlinie 2001/108/EG des Europäischen Parlaments und des Rates vom 21. Januar 2002 (ABl. EG Nr. L 41 S. 35), zugelassenen Organismus für gemeinsame Anlagen in Wertpapieren (OGAW) oder einer Einrichtung nach § 4 Abs. 2 der Verordnung handelt und in letzterem Fall Namen und Anschrift der betreffenden Einrichtung dem Wirtschaftsbeteiligten mitteilt, der die Zinsen zahlt, welcher diese Angaben wiederum der zuständigen Behörde des Mitgliedstaats, in dem er ansässig ist, übermittelt, oder
+2. im Auftrag
+
+a) einer juristischen Person,
+
+b) einer Einrichtung, deren Gewinne den allgemeinen Vorschriften der Unternehmensbesteuerung unterliegen,
+
+c) eines nach der Richtlinie 85/611/EWG des Rates vom 20. Dezember 1985 zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (ABl. EG Nr. L 375 S. 3), zuletzt geändert durch die Richtlinie 2001/108/EG des Europäischen Parlaments und des Rates vom 21. Januar 2002 (ABl. EG Nr. L 41 S. 35), zugelassenen Organismus für gemeinsame Anlagen in Wertpapieren (OGAW) oder
+
+d) einer Einrichtung nach § 4 Abs. 2 der Verordnung
+
+handelt und in letzterem Fall Namen und Anschrift der betreffenden Einrichtung dem Wirtschaftsbeteiligten mitteilt, der die Zinsen zahlt, welcher diese Angaben wiederum der zuständigen Behörde des Mitgliedstaats, in dem er ansässig ist, übermittelt, oder
 
 3. im Auftrag einer anderen natürlichen Person handelt, welche der wirtschaftliche Eigentümer ist, und deren Identität und Wohnsitz nach § 3 Abs. 2 der Zahlstelle mitteilt.
 
@@ -47,6 +88,8 @@ Die inländischen Zahlstellen haben die für die Durchführung dieser Verordnung
 2. ihre Gewinne den allgemeinen Vorschriften für die Unternehmensbesteuerung unterliegen oder
 
 3. sie ein nach der Richtlinie 85/611/EWG zugelassener OGAW ist.
+
+Zahlt ein Wirtschaftsbeteiligter Zinsen zugunsten einer solchen in einem anderen Mitgliedstaat niedergelassenen und gemäß Satz 1 als Zahlstelle geltenden Einrichtung oder zieht er für sie Zinsen ein, so teilt er Namen und Anschrift der Einrichtung sowie den Gesamtbetrag der zugunsten dieser Einrichtung gezahlten oder eingezogenen Zinsen der zuständigen Behörde des Mitgliedstaats seiner Niederlassung mit, welche diese Informationen an die zuständige Behörde des Mitgliedstaats weiterleitet, in dem die betreffende Einrichtung niedergelassen ist.
 
 (3) Inländische Einrichtungen im Sinne von Absatz 2 Satz 1 können sich für die Zwecke dieser Verordnung jedoch als OGAW im Sinne von Absatz 2 Satz 2 Nr. 3 behandeln lassen, wenn sie steuerlich erfasst sind. Macht eine inländische Einrichtung von dieser Wahlmöglichkeit Gebrauch, so wird ihr von der nach § 5 zuständigen Behörde ein entsprechender Nachweis ausgestellt, den sie an den Wirtschaftsbeteiligten weiterleitet.
 
@@ -76,9 +119,23 @@ Die inländischen Zahlstellen haben die für die Durchführung dieser Verordnung
 
 2. bei Abtretung, Rückzahlung oder Einlösung von Forderungen im Sinne von Nummer 1 aufgelaufene oder kapitalisierte Zinsen;
 
-3. direkte oder über eine Einrichtung im Sinne von § 4 Abs. 2 laufende Zinserträge, die ausgeschüttet werden vona)nach der Richtlinie 85/611/EWG zugelassenen OGAW, b)Einrichtungen, die von der Wahlmöglichkeit des § 4 Abs. 3 Gebrauch gemacht haben, c)außerhalb des Gebiets im Sinne von § 7 niedergelassenen Organismen für gemeinsame Anlagen; nach der Richtlinie 85/611/EWG zugelassenen OGAW, Einrichtungen, die von der Wahlmöglichkeit des § 4 Abs. 3 Gebrauch gemacht haben, außerhalb des Gebiets im Sinne von § 7 niedergelassenen Organismen für gemeinsame Anlagen;
+3. direkte oder über eine Einrichtung im Sinne von § 4 Abs. 2 laufende Zinserträge, die ausgeschüttet werden von
 
-4. Erträge, die bei Abtretung, Rückzahlung oder Einlösung von Anteilen an den nachstehend aufgeführten Organismen und Einrichtungen realisiert werden, wenn diese direkt oder indirekt über nachstehend aufgeführte andere Organismen für gemeinsame Anlagen oder Einrichtungen mehr als 40 Prozent ihres Vermögens in den unter Nummer 1 genannten Forderungen angelegt haben:a)nach der Richtlinie 85/611/EWG zugelassene OGAW, b)Einrichtungen, die von der Wahlmöglichkeit des § 4 Abs. 3 Gebrauch gemacht haben, c)außerhalb des Gebiets im Sinne von § 7 niedergelassene Organismen für gemeinsame Anlagen. nach der Richtlinie 85/611/EWG zugelassene OGAW, Einrichtungen, die von der Wahlmöglichkeit des § 4 Abs. 3 Gebrauch gemacht haben, außerhalb des Gebiets im Sinne von § 7 niedergelassene Organismen für gemeinsame Anlagen.
+a) nach der Richtlinie 85/611/EWG zugelassenen OGAW,
+
+b) Einrichtungen, die von der Wahlmöglichkeit des § 4 Abs. 3 Gebrauch gemacht haben,
+
+c) außerhalb des Gebiets im Sinne von § 7 niedergelassenen Organismen für gemeinsame Anlagen;
+
+4. Erträge, die bei Abtretung, Rückzahlung oder Einlösung von Anteilen an den nachstehend aufgeführten Organismen und Einrichtungen realisiert werden, wenn diese direkt oder indirekt über nachstehend aufgeführte andere Organismen für gemeinsame Anlagen oder Einrichtungen mehr als 40 Prozent ihres Vermögens in den unter Nummer 1 genannten Forderungen angelegt haben:
+
+a) nach der Richtlinie 85/611/EWG zugelassene OGAW,
+
+b) Einrichtungen, die von der Wahlmöglichkeit des § 4 Abs. 3 Gebrauch gemacht haben,
+
+c) außerhalb des Gebiets im Sinne von § 7 niedergelassene Organismen für gemeinsame Anlagen.
+
+Die in Satz 1 Nr. 4 genannten Erträge sind nur insoweit in die Definition der Zinsen einzubeziehen, wie sie Erträgen entsprechen, die mittelbar oder unmittelbar aus Zinszahlungen im Sinne des Satzes 1 Nr. 1 und 2 stammen.
 
 (2) In Bezug auf Absatz 1 Satz 1 Nr. 3 und 4 gilt für den Fall, dass einer Zahlstelle keine Informationen über den Anteil der Zinszahlungen an den Erträgen vorliegen, der Gesamtbetrag der betreffenden Erträge als Zinszahlung.
 
@@ -110,8 +167,9 @@ Wenn der wirtschaftliche Eigentümer der Zinsen in einem anderen Mitgliedstaat a
 
 4. den Gesamtbetrag der Zinsen oder Erträge und den Gesamtbetrag des Erlöses aus der Abtretung, Rückzahlung oder Einlösung, die im Kalenderjahr zugeflossen sind.
 
-### § 9 — Datenerhebung und Datenübermittlung durch das Bundeszentralamt für
-Steuern
+Die Datenübermittlung hat bis zum 31. Mai des Jahres zu erfolgen, das auf das Jahr des Zuflusses folgt.
+
+### § 9 — Datenerhebung und Datenübermittlung durch das Bundeszentralamt für Steuern
 
 (1) Das Bundeszentralamt für Steuern speichert die nach § 8 übermittelten Daten und übermittelt sie zum Zwecke der Besteuerung weiter an die zuständigen Behörden des Mitgliedstaats, in dem der wirtschaftliche Eigentümer ansässig ist. Die Daten über sämtliche während eines Kalenderjahres erfolgte Zinszahlungen werden einmal jährlich automatisiert weiter übermittelt, und zwar binnen sechs Monaten nach dem Ende des Kalenderjahres.
 
@@ -145,6 +203,8 @@ Zur Ermöglichung einer Abstandnahme von der Erhebung einer Quellensteuer in den
 
 3. Kontonummer des wirtschaftlichen Eigentümers oder, in Ermangelung einer solchen, Kennzeichen des Wertpapiers.
 
+Diese Bescheinigung gilt für die Dauer von höchstens drei Jahren. Sie wird jedem wirtschaftlichen Eigentümer auf Antrag binnen zwei Monaten ausgestellt.
+
 ### § 14 — Vermeidung der Doppelbesteuerung
 
 (1) Bei einem wirtschaftlichen Eigentümer mit inländischem steuerlichen Wohnsitz wird gemäß den Absätzen 2 und 3 jegliche Doppelbesteuerung, die sich aus der Erhebung von Quellensteuer durch Belgien, Luxemburg und Österreich nach § 11 ergeben könnte, ausgeschlossen.
@@ -161,6 +221,8 @@ Zur Ermöglichung einer Abstandnahme von der Erhebung einer Quellensteuer in den
 
 2. die Zahlstelle des Emittenten in einem Mitgliedstaat niedergelassen ist, der die Quellensteuer nach § 11 erhebt, und die Zahlstelle die Zinsen unmittelbar an einen wirtschaftlichen Eigentümer mit Wohnsitz in einem anderen Mitgliedstaat zahlt.
 
+Tätigt eine Regierung oder eine damit verbundene Einrichtung nach der Anlage, die als Behörde handelt oder deren Funktion durch einen internationalen Vertrag anerkannt ist, ab dem 1. März 2002 eine Folgeemission eines der vorstehend genannten umlauffähigen Schuldtitel, so gilt die gesamte Emission, das heißt die erste und alle Folgeemissionen, als Forderung im Sinne des § 6 Abs. 1 Satz 1 Nr. 1. Tätigt eine von Satz 3 nicht erfasste Einrichtung ab dem 1. März 2002 eine Folgeemission eines der vorstehend genannten umlauffähigen Schuldtitel, so gilt diese Folgeemission als Forderung im Sinne von § 6 Abs. 1 Satz 1 Nr. 1.
+
 (2) Diese Vorschrift steht einer Besteuerung von Erträgen aus den in Absatz 1 genannten umlauffähigen Schuldtiteln nach inländischen Rechtsvorschriften nicht entgegen.
 
 ## Abschnitt 4: Anwendungs- und Schlussbestimmungen
@@ -173,11 +235,17 @@ Diese Verordnung steht der Erhebung anderer Arten der Quellensteuer als die nach
 
 (1) Diese Verordnung ist vorbehaltlich der Absätze 2 bis 4 entsprechend anwendbar auf
 
-1. Zinszahlungen durch eine inländische Zahlstelle an wirtschaftliche Eigentümer, die in den nachfolgenden Staaten oder abhängigen oder assoziierten Gebieten steuerlich ansässig sind:a)Schweizerische Eidgenossenschaft, Fürstentum Liechtenstein, Republik San Marino, Fürstentum Monaco, Fürstentum Andorra,b)Guernsey, Jersey, Insel Man, Anguilla, Britische Jungferninseln, Kaimaninseln, Montserrat, Turks- und Caicosinseln, Aruba, Niederländische Antillen, Schweizerische Eidgenossenschaft, Fürstentum Liechtenstein, Republik San Marino, Fürstentum Monaco, Fürstentum Andorra, Guernsey, Jersey, Insel Man, Anguilla, Britische Jungferninseln, Kaimaninseln, Montserrat, Turks- und Caicosinseln, Aruba, Niederländische Antillen,
+1. Zinszahlungen durch eine inländische Zahlstelle an wirtschaftliche Eigentümer, die in den nachfolgenden Staaten oder abhängigen oder assoziierten Gebieten steuerlich ansässig sind:
+
+a) Schweizerische Eidgenossenschaft, Fürstentum Liechtenstein, Republik San Marino, Fürstentum Monaco, Fürstentum Andorra,
+
+b) Guernsey, Jersey, Insel Man, Anguilla, Britische Jungferninseln, Kaimaninseln, Montserrat, Turks- und Caicosinseln, Aruba, Niederländische Antillen,
 
 2. die aus den in Nummer 1 genannten Staaten oder Gebieten übermittelten Daten über Zinszahlungen an wirtschaftliche Eigentümer, die im Inland ansässig sind,
 
 3. die in der Schweizerischen Eidgenossenschaft, im Fürstentum Liechtenstein, in der Republik San Marino, im Fürstentum Monaco und im Fürstentum Andorra sowie auf Guernsey, Jersey, der Insel Man, den Britischen Jungferninseln, den Turks- und Caicosinseln und den Niederländischen Antillen erhobene Quellensteuer auf Zinszahlungen, von der 75 Prozent der Einnahmen an den Mitgliedstaat der Europäischen Union weiterzuleiten sind, in dem der wirtschaftliche Eigentümer ansässig ist.
+
+§ 14 Abs. 3 ist entsprechend anwendbar auf eine Belastung mit anderen Arten von ausländischen Steuern über die Quellensteuer im Sinne des Satzes 1 Nr. 3 hinaus.
 
 (2) Die inländischen Zahlstellen und das Bundeszentralamt für Steuern erheben und übermitteln Daten nach Abschnitt 2 dieser Verordnung nur bei Zinszahlungen an wirtschaftliche Eigentümer, die auf den Britischen Jungferninseln, Guernsey, Jersey, der Insel Man, Montserrat, Aruba oder den Niederländischen Antillen steuerlich ansässig sind. Solange auf Anguilla sowie den Turks- und Caicosinseln keine direkten Steuern erhoben werden, sind keine Daten zu erheben und zu übermitteln bei Zinszahlungen an wirtschaftliche Eigentümer, die in diesen Gebieten ansässig sind.
 
@@ -185,35 +253,65 @@ Diese Verordnung steht der Erhebung anderer Arten der Quellensteuer als die nach
 
 (4) Zuständige Behörde im Sinne dieser Verordnung ist
 
-1. in der Schweizerischen Eidgenossenschaft: le Directeur de l'Administration federale des contributions/der Direktor der Eidgenössischen Steuerverwaltung/il direttore dell'Amministrazione federale delle contribuzioni oder sein Vertreter oder Beauftragter,
+1. in der Schweizerischen Eidgenossenschaft:
 
-2. im Fürstentum Liechtenstein: die Regierung des Fürstentums Liechtenstein oder ein Beauftragter,
+le Directeur de l'Administration federale des contributions/der Direktor der Eidgenössischen Steuerverwaltung/il direttore dell'Amministrazione federale delle contribuzioni oder sein Vertreter oder Beauftragter,
 
-3. in der Republik San Marino: il Segretario di Stato per le Finanze e il Bilancio oder ein Beauftragter,
+2. im Fürstentum Liechtenstein:
 
-4. im Fürstentum Monaco: le Conseiller de Gouvernement pour les Finances et l'Economie oder ein Beauftragter,
+die Regierung des Fürstentums Liechtenstein oder ein Beauftragter,
 
-5. im Fürstentum Andorra: el Ministre encarregat de les Finances oder ein Beauftragter; für die Anwendung des Artikels 3 des Abkommens zwischen der Europäischen Gemeinschaft und dem Fürstentum Andorra über Regelungen, die denen der Richtlinie 2003/48/EG des Rates im Bereich der Besteuerung von Zinserträgen gleichwertig sind, ist die zuständige Behörde jedoch el Ministre encarregat de l'Interior oder ein Beauftragter,
+3. in der Republik San Marino:
 
-6. auf Guernsey: the Administrator of Income Tax,
+il Segretario di Stato per le Finanze e il Bilancio oder ein Beauftragter,
 
-7. auf Jersey: the Comptroller of Income Tax,
+4. im Fürstentum Monaco:
 
-8. auf der Insel Man: the Chief Financial Officer of the Treasury or his delegate,
+le Conseiller de Gouvernement pour les Finances et l'Economie oder ein Beauftragter,
 
-9. auf Anguilla: der Leiter des Rechnungswesens der Finanzämter,
+5. im Fürstentum Andorra:
 
-10. auf den Britischen Jungferninseln: der Finanzminister (Financial Secretary),
+el Ministre encarregat de les Finances oder ein Beauftragter; für die Anwendung des Artikels 3 des Abkommens zwischen der Europäischen Gemeinschaft und dem Fürstentum Andorra über Regelungen, die denen der Richtlinie 2003/48/EG des Rates im Bereich der Besteuerung von Zinserträgen gleichwertig sind, ist die zuständige Behörde jedoch el Ministre encarregat de l'Interior oder ein Beauftragter,
 
-11. auf den Kaimaninseln: der Finanzminister (Financial Secretary),
+6. auf Guernsey:
 
-12. auf Montserrat: das Dezernat für Steuereinnahmen (Inland Revenue Departement),
+the Administrator of Income Tax,
 
-13. auf den Turks- und Caicosinseln: die Finanzdienstleistungskommission (Financial Services Commission),
+7. auf Jersey:
 
-14. auf Aruba: der Finanzminister oder sein Beauftragter,
+the Comptroller of Income Tax,
 
-15. auf den Niederländischen Antillen: der Finanzminister oder sein Beauftragter.
+8. auf der Insel Man:
+
+the Chief Financial Officer of the Treasury or his delegate,
+
+9. auf Anguilla:
+
+der Leiter des Rechnungswesens der Finanzämter,
+
+10. auf den Britischen Jungferninseln:
+
+der Finanzminister (Financial Secretary),
+
+11. auf den Kaimaninseln:
+
+der Finanzminister (Financial Secretary),
+
+12. auf Montserrat:
+
+das Dezernat für Steuereinnahmen (Inland Revenue Departement),
+
+13. auf den Turks- und Caicosinseln:
+
+die Finanzdienstleistungskommission (Financial Services Commission),
+
+14. auf Aruba:
+
+der Finanzminister oder sein Beauftragter,
+
+15. auf den Niederländischen Antillen:
+
+der Finanzminister oder sein Beauftragter.
 
 ### § 17 — Anwendungsbestimmungen
 
@@ -227,8 +325,188 @@ Diese Verordnung steht der Erhebung anderer Arten der Quellensteuer als die nach
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage — (zu § 15)
+### Anlage — (zu § 15) Liste der verbundenen Einrichtungen
 
 Folgende Einrichtungen sind als "mit der Regierung verbundene Einrichtungen, die als Behörde handeln oder deren Funktion durch einen internationalen Vertrag anerkannt ist," im Sinne des § 15 zu betrachten:
 
-- Einrichtungen innerhalb der Europäischen Union:BelgienRegion flamande (Vlaams Gewest) (Flämische Region)Region wallonne (Wallonische Region)Region bruxelloise (Brussels Gewest) (Region Brüssel-Hauptstadt)Communaute francaise (Französische Gemeinschaft)Communaute flamande (Vlaamse Gemeenschap) (Flämische Gemeinschaft)Communaute germanophone (Deutschsprachige Gemeinschaft)BulgarienОбщините (Städte und Gemeinden)Социалноосигурителни фондове (Sozialversicherungsfonds)SpanienXunta de Calicia (Regierung der autonomen Gemeinschaft Galicien)Junta de Andalucia (Regierung der autonomen Gemeinschaft Andalusien)Junta de Extremadura (Regierung der autonomen Gemeinschaft Extremadura)Junta de Castilla-La Mancha (Regierung der autonomen Gemeinschaft Kastilien-La Mancha)Junta de Castilla-Leon (Regierung der autonomen Gemeinschaft Kastilien und Leon)Gobierno Foral de Navarra (Regierung der autonomen Gemeinschaft Navarra)Govern de les Illes Balears (Regierung der autonomen Gemeinschaft Balearen)Generalitat de Catalunya (Regierung der autonomen Gemeinschaft Katalonien)Generalitat de Valencia (Regierung der autonomen Gemeinschaft Valencia)Diputacion General de Aragon (Regierung der autonomen Gemeinschaft Aragon)Gobierno de la Islas Canarias (Regierung der autonomen Gemeinschaft Kanarische Inseln)Gobierno de Murcia (Regierung der autonomen Gemeinschaft Murcia)Gobierno de Madrid (Regierung der autonomen Gemeinschaft Madrid)Gobierno de la Comunidad Autonoma del Pais Vasco/Euzkadi (Regierung der autonomen Gemeinschaft Baskenland)Diputacion Foral de Cuipuzcoa (Provinzrat von Cuipuzcoa)Diputacion Foral de Vizcaya/Biskaia (Provinzrat von Biskaya)Diputacion Foral de Alava (Provinzrat von Alava)Ayuntamiento de Madrid (Stadt Madrid)Ayuntamiento de Barcelona (Stadt Barcelona)Cabildo Insular de Gran Canaria (Inselrat Gran Canaria)Cabildo Insular de Tenerife (Inselrat Teneriffa)Instituto de Credito Oficial (Amtliches Kreditinstitut)Instituto Catalan de Finanzas (Katalanisches Finanzinstitut)Instituto Valenciano de Finanzas (Valencianisches Finanzinstitut)GriechenlandGriechische TelekommunikationsanstaltGriechisches EisenbahnnetzStaatliche ElektrizitätswerkeFrankreichLa Caisse d'amortissement de la dette social (CADES) (Schuldenfinanzierungskasse der Sozialversicherung)L'Agence francaise de developpement (AFD) (Französische Agentur für Entwicklung)Reseau Ferre de France (RFF) (Eigentums- und Verwaltungsgesellschaft des französischen Eisenbahnnetzes)Caisse Nationale des Autoroutes (CNA) (Staatliche Finanzierungskasse der Autobahnen)Assistance publique Hopitaux des Paris (APHP) (Verbund der öffentlichen Krankenhäuser des Großraums Paris)Charbonnages des France (CDF) (Zentralverwaltung der staatlichen französischen Steinkohleförderunternehmen)Entreprise miniere et chimique (EMC.) (Staatliche Bergbau- und Chemieholdinggesellschaft)ItalienRegionenProvinzenStädte und GemeindenCassa Depositi e Prestiti (Spar- und Kreditkasse)Lettland Pasvaldibas (Kommunalverwaltungen)Polen gminy (Gemeinden) powiaty (Bezirke) wojewodztwa (Woidwodschaften) zwiazki gmin (Gemeindeverbände)powiatow (Bezirksverbände)wojewodztw(Woiwodschaftsverbände)miastro stoleczne Warszawa(Hauptstadt Warschau) Agencja Restrukturyzacji i Modernizacji Rolnictwa (Amt für Umstrukturierung und Modernisierung der Landwirtschaft) Agencja Nieruchomosci Rolnych (Amt für landwirtschaftliche Eigentumsfragen)PortugalRegiao autonoma da Madeira (Autonome Region Madeira)Regiao autonoma dos Acores (Autonome Region Azoren)Rumänienautorităţile administraţiei publice locale (lokale Behörden der öffentlichen Verwaltung)Slowakeimesta a obce (Gemeinden)Zeleznice Slovenskey republiky (Slowakische Eisenbahngesellschaft) Statny fond cestneho hospodarstva (Staatlicher Straßenfonds) Slovenkske elektrarne (Slowakische Kraftwerke) Vodohospodarska vystavba (Wasserwirtschaftsgesellschaft) BelgienRegion flamande (Vlaams Gewest) (Flämische Region)Region wallonne (Wallonische Region)Region bruxelloise (Brussels Gewest) (Region Brüssel-Hauptstadt)Communaute francaise (Französische Gemeinschaft)Communaute flamande (Vlaamse Gemeenschap) (Flämische Gemeinschaft)Communaute germanophone (Deutschsprachige Gemeinschaft)BulgarienОбщините (Städte und Gemeinden)Социалноосигурителни фондове (Sozialversicherungsfonds)SpanienXunta de Calicia (Regierung der autonomen Gemeinschaft Galicien)Junta de Andalucia (Regierung der autonomen Gemeinschaft Andalusien)Junta de Extremadura (Regierung der autonomen Gemeinschaft Extremadura)Junta de Castilla-La Mancha (Regierung der autonomen Gemeinschaft Kastilien-La Mancha)Junta de Castilla-Leon (Regierung der autonomen Gemeinschaft Kastilien und Leon)Gobierno Foral de Navarra (Regierung der autonomen Gemeinschaft Navarra)Govern de les Illes Balears (Regierung der autonomen Gemeinschaft Balearen)Generalitat de Catalunya (Regierung der autonomen Gemeinschaft Katalonien)Generalitat de Valencia (Regierung der autonomen Gemeinschaft Valencia)Diputacion General de Aragon (Regierung der autonomen Gemeinschaft Aragon)Gobierno de la Islas Canarias (Regierung der autonomen Gemeinschaft Kanarische Inseln)Gobierno de Murcia (Regierung der autonomen Gemeinschaft Murcia)Gobierno de Madrid (Regierung der autonomen Gemeinschaft Madrid)Gobierno de la Comunidad Autonoma del Pais Vasco/Euzkadi (Regierung der autonomen Gemeinschaft Baskenland)Diputacion Foral de Cuipuzcoa (Provinzrat von Cuipuzcoa)Diputacion Foral de Vizcaya/Biskaia (Provinzrat von Biskaya)Diputacion Foral de Alava (Provinzrat von Alava)Ayuntamiento de Madrid (Stadt Madrid)Ayuntamiento de Barcelona (Stadt Barcelona)Cabildo Insular de Gran Canaria (Inselrat Gran Canaria)Cabildo Insular de Tenerife (Inselrat Teneriffa)Instituto de Credito Oficial (Amtliches Kreditinstitut)Instituto Catalan de Finanzas (Katalanisches Finanzinstitut)Instituto Valenciano de Finanzas (Valencianisches Finanzinstitut)GriechenlandGriechische TelekommunikationsanstaltGriechisches EisenbahnnetzStaatliche ElektrizitätswerkeFrankreichLa Caisse d'amortissement de la dette social (CADES) (Schuldenfinanzierungskasse der Sozialversicherung)L'Agence francaise de developpement (AFD) (Französische Agentur für Entwicklung)Reseau Ferre de France (RFF) (Eigentums- und Verwaltungsgesellschaft des französischen Eisenbahnnetzes)Caisse Nationale des Autoroutes (CNA) (Staatliche Finanzierungskasse der Autobahnen)Assistance publique Hopitaux des Paris (APHP) (Verbund der öffentlichen Krankenhäuser des Großraums Paris)Charbonnages des France (CDF) (Zentralverwaltung der staatlichen französischen Steinkohleförderunternehmen)Entreprise miniere et chimique (EMC.) (Staatliche Bergbau- und Chemieholdinggesellschaft)ItalienRegionenProvinzenStädte und GemeindenCassa Depositi e Prestiti (Spar- und Kreditkasse)Lettland Pasvaldibas (Kommunalverwaltungen)Polen gminy (Gemeinden) powiaty (Bezirke) wojewodztwa (Woidwodschaften) zwiazki gmin (Gemeindeverbände)powiatow (Bezirksverbände)wojewodztw(Woiwodschaftsverbände)miastro stoleczne Warszawa(Hauptstadt Warschau) Agencja Restrukturyzacji i Modernizacji Rolnictwa (Amt für Umstrukturierung und Modernisierung der Landwirtschaft) Agencja Nieruchomosci Rolnych (Amt für landwirtschaftliche Eigentumsfragen)PortugalRegiao autonoma da Madeira (Autonome Region Madeira)Regiao autonoma dos Acores (Autonome Region Azoren)Rumänienautorităţile administraţiei publice locale (lokale Behörden der öffentlichen Verwaltung)Slowakeimesta a obce (Gemeinden)Zeleznice Slovenskey republiky (Slowakische Eisenbahngesellschaft) Statny fond cestneho hospodarstva (Staatlicher Straßenfonds) Slovenkske elektrarne (Slowakische Kraftwerke) Vodohospodarska vystavba (Wasserwirtschaftsgesellschaft) BelgienRegion flamande (Vlaams Gewest) (Flämische Region)Region wallonne (Wallonische Region)Region bruxelloise (Brussels Gewest) (Region Brüssel-Hauptstadt)Communaute francaise (Französische Gemeinschaft)Communaute flamande (Vlaamse Gemeenschap) (Flämische Gemeinschaft)Communaute germanophone (Deutschsprachige Gemeinschaft)BulgarienОбщините (Städte und Gemeinden)Социалноосигурителни фондове (Sozialversicherungsfonds)SpanienXunta de Calicia (Regierung der autonomen Gemeinschaft Galicien)Junta de Andalucia (Regierung der autonomen Gemeinschaft Andalusien)Junta de Extremadura (Regierung der autonomen Gemeinschaft Extremadura)Junta de Castilla-La Mancha (Regierung der autonomen Gemeinschaft Kastilien-La Mancha)Junta de Castilla-Leon (Regierung der autonomen Gemeinschaft Kastilien und Leon)Gobierno Foral de Navarra (Regierung der autonomen Gemeinschaft Navarra)Govern de les Illes Balears (Regierung der autonomen Gemeinschaft Balearen)Generalitat de Catalunya (Regierung der autonomen Gemeinschaft Katalonien)Generalitat de Valencia (Regierung der autonomen Gemeinschaft Valencia)Diputacion General de Aragon (Regierung der autonomen Gemeinschaft Aragon)Gobierno de la Islas Canarias (Regierung der autonomen Gemeinschaft Kanarische Inseln)Gobierno de Murcia (Regierung der autonomen Gemeinschaft Murcia)Gobierno de Madrid (Regierung der autonomen Gemeinschaft Madrid)Gobierno de la Comunidad Autonoma del Pais Vasco/Euzkadi (Regierung der autonomen Gemeinschaft Baskenland)Diputacion Foral de Cuipuzcoa (Provinzrat von Cuipuzcoa)Diputacion Foral de Vizcaya/Biskaia (Provinzrat von Biskaya)Diputacion Foral de Alava (Provinzrat von Alava)Ayuntamiento de Madrid (Stadt Madrid)Ayuntamiento de Barcelona (Stadt Barcelona)Cabildo Insular de Gran Canaria (Inselrat Gran Canaria)Cabildo Insular de Tenerife (Inselrat Teneriffa)Instituto de Credito Oficial (Amtliches Kreditinstitut)Instituto Catalan de Finanzas (Katalanisches Finanzinstitut)Instituto Valenciano de Finanzas (Valencianisches Finanzinstitut)GriechenlandGriechische TelekommunikationsanstaltGriechisches EisenbahnnetzStaatliche ElektrizitätswerkeFrankreichLa Caisse d'amortissement de la dette social (CADES) (Schuldenfinanzierungskasse der Sozialversicherung)L'Agence francaise de developpement (AFD) (Französische Agentur für Entwicklung)Reseau Ferre de France (RFF) (Eigentums- und Verwaltungsgesellschaft des französischen Eisenbahnnetzes)Caisse Nationale des Autoroutes (CNA) (Staatliche Finanzierungskasse der Autobahnen)Assistance publique Hopitaux des Paris (APHP) (Verbund der öffentlichen Krankenhäuser des Großraums Paris)Charbonnages des France (CDF) (Zentralverwaltung der staatlichen französischen Steinkohleförderunternehmen)Entreprise miniere et chimique (EMC.) (Staatliche Bergbau- und Chemieholdinggesellschaft)ItalienRegionenProvinzenStädte und GemeindenCassa Depositi e Prestiti (Spar- und Kreditkasse)Lettland Pasvaldibas (Kommunalverwaltungen)Polen gminy (Gemeinden) powiaty (Bezirke) wojewodztwa (Woidwodschaften) zwiazki gmin (Gemeindeverbände)powiatow (Bezirksverbände)wojewodztw(Woiwodschaftsverbände)miastro stoleczne Warszawa(Hauptstadt Warschau) Agencja Restrukturyzacji i Modernizacji Rolnictwa (Amt für Umstrukturierung und Modernisierung der Landwirtschaft) Agencja Nieruchomosci Rolnych (Amt für landwirtschaftliche Eigentumsfragen)PortugalRegiao autonoma da Madeira (Autonome Region Madeira)Regiao autonoma dos Acores (Autonome Region Azoren)Rumänienautorităţile administraţiei publice locale (lokale Behörden der öffentlichen Verwaltung)Slowakeimesta a obce (Gemeinden)Zeleznice Slovenskey republiky (Slowakische Eisenbahngesellschaft) Statny fond cestneho hospodarstva (Staatlicher Straßenfonds) Slovenkske elektrarne (Slowakische Kraftwerke) Vodohospodarska vystavba (Wasserwirtschaftsgesellschaft) BelgienRegion flamande (Vlaams Gewest) (Flämische Region)Region wallonne (Wallonische Region)Region bruxelloise (Brussels Gewest) (Region Brüssel-Hauptstadt)Communaute francaise (Französische Gemeinschaft)Communaute flamande (Vlaamse Gemeenschap) (Flämische Gemeinschaft)Communaute germanophone (Deutschsprachige Gemeinschaft)BulgarienОбщините (Städte und Gemeinden)Социалноосигурителни фондове (Sozialversicherungsfonds)SpanienXunta de Calicia (Regierung der autonomen Gemeinschaft Galicien)Junta de Andalucia (Regierung der autonomen Gemeinschaft Andalusien)Junta de Extremadura (Regierung der autonomen Gemeinschaft Extremadura)Junta de Castilla-La Mancha (Regierung der autonomen Gemeinschaft Kastilien-La Mancha)Junta de Castilla-Leon (Regierung der autonomen Gemeinschaft Kastilien und Leon)Gobierno Foral de Navarra (Regierung der autonomen Gemeinschaft Navarra)Govern de les Illes Balears (Regierung der autonomen Gemeinschaft Balearen)Generalitat de Catalunya (Regierung der autonomen Gemeinschaft Katalonien)Generalitat de Valencia (Regierung der autonomen Gemeinschaft Valencia)Diputacion General de Aragon (Regierung der autonomen Gemeinschaft Aragon)Gobierno de la Islas Canarias (Regierung der autonomen Gemeinschaft Kanarische Inseln)Gobierno de Murcia (Regierung der autonomen Gemeinschaft Murcia)Gobierno de Madrid (Regierung der autonomen Gemeinschaft Madrid)Gobierno de la Comunidad Autonoma del Pais Vasco/Euzkadi (Regierung der autonomen Gemeinschaft Baskenland)Diputacion Foral de Cuipuzcoa (Provinzrat von Cuipuzcoa)Diputacion Foral de Vizcaya/Biskaia (Provinzrat von Biskaya)Diputacion Foral de Alava (Provinzrat von Alava)Ayuntamiento de Madrid (Stadt Madrid)Ayuntamiento de Barcelona (Stadt Barcelona)Cabildo Insular de Gran Canaria (Inselrat Gran Canaria)Cabildo Insular de Tenerife (Inselrat Teneriffa)Instituto de Credito Oficial (Amtliches Kreditinstitut)Instituto Catalan de Finanzas (Katalanisches Finanzinstitut)Instituto Valenciano de Finanzas (Valencianisches Finanzinstitut)GriechenlandGriechische TelekommunikationsanstaltGriechisches EisenbahnnetzStaatliche ElektrizitätswerkeFrankreichLa Caisse d'amortissement de la dette social (CADES) (Schuldenfinanzierungskasse der Sozialversicherung)L'Agence francaise de developpement (AFD) (Französische Agentur für Entwicklung)Reseau Ferre de France (RFF) (Eigentums- und Verwaltungsgesellschaft des französischen Eisenbahnnetzes)Caisse Nationale des Autoroutes (CNA) (Staatliche Finanzierungskasse der Autobahnen)Assistance publique Hopitaux des Paris (APHP) (Verbund der öffentlichen Krankenhäuser des Großraums Paris)Charbonnages des France (CDF) (Zentralverwaltung der staatlichen französischen Steinkohleförderunternehmen)Entreprise miniere et chimique (EMC.) (Staatliche Bergbau- und Chemieholdinggesellschaft)ItalienRegionenProvinzenStädte und GemeindenCassa Depositi e Prestiti (Spar- und Kreditkasse)Lettland Pasvaldibas (Kommunalverwaltungen)Polen gminy (Gemeinden) powiaty (Bezirke) wojewodztwa (Woidwodschaften) zwiazki gmin (Gemeindeverbände)powiatow (Bezirksverbände)wojewodztw(Woiwodschaftsverbände)miastro stoleczne Warszawa(Hauptstadt Warschau) Agencja Restrukturyzacji i Modernizacji Rolnictwa (Amt für Umstrukturierung und Modernisierung der Landwirtschaft) Agencja Nieruchomosci Rolnych (Amt für landwirtschaftliche Eigentumsfragen)PortugalRegiao autonoma da Madeira (Autonome Region Madeira)Regiao autonoma dos Acores (Autonome Region Azoren)Rumänienautorităţile administraţiei publice locale (lokale Behörden der öffentlichen Verwaltung)Slowakeimesta a obce (Gemeinden)Zeleznice Slovenskey republiky (Slowakische Eisenbahngesellschaft) Statny fond cestneho hospodarstva (Staatlicher Straßenfonds) Slovenkske elektrarne (Slowakische Kraftwerke) Vodohospodarska vystavba (Wasserwirtschaftsgesellschaft) Region flamande (Vlaams Gewest) (Flämische Region) Region wallonne (Wallonische Region) Region bruxelloise (Brussels Gewest) (Region Brüssel-Hauptstadt) Communaute francaise (Französische Gemeinschaft) Communaute flamande (Vlaamse Gemeenschap) (Flämische Gemeinschaft) Communaute germanophone (Deutschsprachige Gemeinschaft) Общините (Städte und Gemeinden)Социалноосигурителни фондове (Sozialversicherungsfonds) Xunta de Calicia (Regierung der autonomen Gemeinschaft Galicien) Junta de Andalucia (Regierung der autonomen Gemeinschaft Andalusien) Junta de Extremadura (Regierung der autonomen Gemeinschaft Extremadura) Junta de Castilla-La Mancha (Regierung der autonomen Gemeinschaft Kastilien-La Mancha) Junta de Castilla-Leon (Regierung der autonomen Gemeinschaft Kastilien und Leon) Gobierno Foral de Navarra (Regierung der autonomen Gemeinschaft Navarra) Govern de les Illes Balears (Regierung der autonomen Gemeinschaft Balearen) Generalitat de Catalunya (Regierung der autonomen Gemeinschaft Katalonien) Generalitat de Valencia (Regierung der autonomen Gemeinschaft Valencia) Diputacion General de Aragon (Regierung der autonomen Gemeinschaft Aragon) Gobierno de la Islas Canarias (Regierung der autonomen Gemeinschaft Kanarische Inseln) Gobierno de Murcia (Regierung der autonomen Gemeinschaft Murcia) Gobierno de Madrid (Regierung der autonomen Gemeinschaft Madrid) Gobierno de la Comunidad Autonoma del Pais Vasco/Euzkadi (Regierung der autonomen Gemeinschaft Baskenland) Diputacion Foral de Cuipuzcoa (Provinzrat von Cuipuzcoa) Diputacion Foral de Vizcaya/Biskaia (Provinzrat von Biskaya) Diputacion Foral de Alava (Provinzrat von Alava) Ayuntamiento de Madrid (Stadt Madrid) Ayuntamiento de Barcelona (Stadt Barcelona) Cabildo Insular de Gran Canaria (Inselrat Gran Canaria) Cabildo Insular de Tenerife (Inselrat Teneriffa) Instituto de Credito Oficial (Amtliches Kreditinstitut) Instituto Catalan de Finanzas (Katalanisches Finanzinstitut) Instituto Valenciano de Finanzas (Valencianisches Finanzinstitut) Griechische Telekommunikationsanstalt Griechisches Eisenbahnnetz Staatliche Elektrizitätswerke La Caisse d'amortissement de la dette social (CADES) (Schuldenfinanzierungskasse der Sozialversicherung) L'Agence francaise de developpement (AFD) (Französische Agentur für Entwicklung) Reseau Ferre de France (RFF) (Eigentums- und Verwaltungsgesellschaft des französischen Eisenbahnnetzes) Caisse Nationale des Autoroutes (CNA) (Staatliche Finanzierungskasse der Autobahnen) Assistance publique Hopitaux des Paris (APHP) (Verbund der öffentlichen Krankenhäuser des Großraums Paris) Charbonnages des France (CDF) (Zentralverwaltung der staatlichen französischen Steinkohleförderunternehmen) Entreprise miniere et chimique (EMC.) (Staatliche Bergbau- und Chemieholdinggesellschaft) Regionen Provinzen Städte und Gemeinden Cassa Depositi e Prestiti (Spar- und Kreditkasse) Pasvaldibas (Kommunalverwaltungen) gminy (Gemeinden) powiaty (Bezirke) wojewodztwa (Woidwodschaften) zwiazki gmin (Gemeindeverbände) powiatow (Bezirksverbände) wojewodztw (Woiwodschaftsverbände) miastro stoleczne Warszawa (Hauptstadt Warschau) Agencja Restrukturyzacji i Modernizacji Rolnictwa (Amt für Umstrukturierung und Modernisierung der Landwirtschaft) Agencja Nieruchomosci Rolnych (Amt für landwirtschaftliche Eigentumsfragen) Regiao autonoma da Madeira (Autonome Region Madeira) Regiao autonoma dos Acores (Autonome Region Azoren) autorităţile administraţiei publice locale (lokale Behörden der öffentlichen Verwaltung) mesta a obce (Gemeinden) Zeleznice Slovenskey republiky (Slowakische Eisenbahngesellschaft) Statny fond cestneho hospodarstva (Staatlicher Straßenfonds) Slovenkske elektrarne (Slowakische Kraftwerke) Vodohospodarska vystavba (Wasserwirtschaftsgesellschaft)
+- Einrichtungen innerhalb der Europäischen Union:
+
+Belgien Region flamande (Vlaams Gewest) (Flämische Region)
+
+Region wallonne (Wallonische Region)
+
+Region bruxelloise (Brussels Gewest) (Region Brüssel-Hauptstadt)
+
+Communaute francaise (Französische Gemeinschaft)
+
+Communaute flamande (Vlaamse Gemeenschap) (Flämische Gemeinschaft)
+
+Communaute germanophone (Deutschsprachige Gemeinschaft)
+
+Bulgarien Общините (Städte und Gemeinden) Социалноосигурителни фондове (Sozialversicherungsfonds)
+
+Spanien Xunta de Calicia (Regierung der autonomen Gemeinschaft Galicien)
+
+Junta de Andalucia (Regierung der autonomen Gemeinschaft Andalusien)
+
+Junta de Extremadura (Regierung der autonomen Gemeinschaft Extremadura)
+
+Junta de Castilla-La Mancha (Regierung der autonomen Gemeinschaft Kastilien-La Mancha)
+
+Junta de Castilla-Leon (Regierung der autonomen Gemeinschaft Kastilien und Leon)
+
+Gobierno Foral de Navarra (Regierung der autonomen Gemeinschaft Navarra)
+
+Govern de les Illes Balears (Regierung der autonomen Gemeinschaft Balearen)
+
+Generalitat de Catalunya (Regierung der autonomen Gemeinschaft Katalonien)
+
+Generalitat de Valencia (Regierung der autonomen Gemeinschaft Valencia)
+
+Diputacion General de Aragon (Regierung der autonomen Gemeinschaft Aragon)
+
+Gobierno de la Islas Canarias (Regierung der autonomen Gemeinschaft Kanarische Inseln)
+
+Gobierno de Murcia (Regierung der autonomen Gemeinschaft Murcia)
+
+Gobierno de Madrid (Regierung der autonomen Gemeinschaft Madrid)
+
+Gobierno de la Comunidad Autonoma del Pais Vasco/Euzkadi (Regierung der autonomen Gemeinschaft Baskenland)
+
+Diputacion Foral de Cuipuzcoa (Provinzrat von Cuipuzcoa)
+
+Diputacion Foral de Vizcaya/Biskaia (Provinzrat von Biskaya)
+
+Diputacion Foral de Alava (Provinzrat von Alava)
+
+Ayuntamiento de Madrid (Stadt Madrid)
+
+Ayuntamiento de Barcelona (Stadt Barcelona)
+
+Cabildo Insular de Gran Canaria (Inselrat Gran Canaria)
+
+Cabildo Insular de Tenerife (Inselrat Teneriffa)
+
+Instituto de Credito Oficial (Amtliches Kreditinstitut)
+
+Instituto Catalan de Finanzas (Katalanisches Finanzinstitut)
+
+Instituto Valenciano de Finanzas (Valencianisches Finanzinstitut)
+
+Griechenland Griechische Telekommunikationsanstalt
+
+Griechisches Eisenbahnnetz
+
+Staatliche Elektrizitätswerke
+
+Frankreich La Caisse d'amortissement de la dette social (CADES) (Schuldenfinanzierungskasse der Sozialversicherung)
+
+L'Agence francaise de developpement (AFD) (Französische Agentur für Entwicklung)
+
+Reseau Ferre de France (RFF) (Eigentums- und Verwaltungsgesellschaft des französischen Eisenbahnnetzes)
+
+Caisse Nationale des Autoroutes (CNA) (Staatliche Finanzierungskasse der Autobahnen)
+
+Assistance publique Hopitaux des Paris (APHP) (Verbund der öffentlichen Krankenhäuser des Großraums Paris)
+
+Charbonnages des France (CDF) (Zentralverwaltung der staatlichen französischen Steinkohleförderunternehmen)
+
+Entreprise miniere et chimique (EMC.) (Staatliche Bergbau- und Chemieholdinggesellschaft)
+
+Italien Regionen
+
+Provinzen
+
+Städte und Gemeinden
+
+Cassa Depositi e Prestiti (Spar- und Kreditkasse)
+
+Lettland Pasvaldibas
+
+(Kommunalverwaltungen)
+
+Polen gminy (Gemeinden)
+
+powiaty (Bezirke)
+
+wojewodztwa (Woidwodschaften)
+
+zwiazki gmin (Gemeindeverbände)
+
+powiatow (Bezirksverbände)
+
+wojewodztw
+
+(Woiwodschaftsverbände)
+
+miastro stoleczne Warszawa
+
+(Hauptstadt Warschau)
+
+Agencja Restrukturyzacji i Modernizacji Rolnictwa (Amt für Umstrukturierung und Modernisierung der Landwirtschaft)
+
+Agencja Nieruchomosci Rolnych (Amt für landwirtschaftliche Eigentumsfragen)
+
+Portugal Regiao autonoma da Madeira (Autonome Region Madeira)
+
+Regiao autonoma dos Acores (Autonome Region Azoren)
+
+Rumänien autorităţile administraţiei publice locale (lokale Behörden der öffentlichen Verwaltung)
+
+Slowakei mesta a obce (Gemeinden)
+
+Zeleznice Slovenskey republiky (Slowakische Eisenbahngesellschaft)
+
+Statny fond cestneho hospodarstva (Staatlicher Straßenfonds)
+
+Slovenkske elektrarne (Slowakische Kraftwerke)
+
+Vodohospodarska vystavba (Wasserwirtschaftsgesellschaft)
+
+Städte und Gemeinden
+
+- internationale Einrichtungen:
+
+Europäische Bank für Wiederaufbau und Entwicklung
+
+Europäische Investitionsbank
+
+Asiatische Entwicklungsbank
+
+Afrikanische Entwicklungsbank
+
+Weltbank/IBRD/IWF
+
+Internationale Finanzkorporation
+
+Interamerikanische Entwicklungsbank
+
+Sozialentwicklungsfonds des Europarats
+
+EURATOM
+
+Europäische Gemeinschaft
+
+Corporacion Andina de Fomento (CAF) (Anden-Entwicklungsgesellschaft)
+
+Eurofima
+
+Europäische Gemeinschaft für Kohle und Stahl
+
+Nordische Investitionsbank
+
+Karibische Entwicklungsbank
+
+Die Bestimmungen des § 15 gelten unbeschadet internationaler Verpflichtungen, die die Mitgliedstaaten in Bezug auf die oben aufgeführten internationalen Einrichtungen eingegangen sind.
+
+- Einrichtungen in Drittländern:
+
+Einrichtungen, die folgende Kriterien erfüllen:
+
+1. Die Einrichtung gilt nach im Geltungsbereich der Verordnung anzuwendenden Kriterien eindeutig als öffentliche Körperschaft.
+
+2. Sie ist eine von der Regierung kontrollierte Einrichtung, die gemeinwirtschaftliche Aktivitäten verwaltet und finanziert, wozu in erster Linie die Bereitstellung von gemeinwirtschaftlichen (nicht marktbestimmten) Gütern und Dienstleistungen zum Nutzen der Allgemeinheit gehört.
+
+3. Sie legt regelmäßig in großem Umfang Anleihen auf.
+
+4. Der betreffende Staat kann gewährleisten, dass die betreffende Einrichtung im Falle von Bruttozinsklauseln keine vorzeitige Tilgung vornehmen wird.

@@ -4,6 +4,7 @@ Bauwirtschaft
 **Abkürzung:** BauWiAusbV 1999
 **Ausfertigungsdatum:** 1999-06-02
 **Stand:** V aufgeh. durch Art. 4 Satz 2 V v. 3.6.2024 I Nr. 179 mWv 1.8.2026
+**Status:** Seit 2026-08-01 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

@@ -25,27 +25,27 @@ Den Ländern stehen aus dem Sondervermögen bis zu 100 Milliarden Euro für Inve
 
 (1) Aus dem Sondervermögen werden in den folgenden Bereichen zusätzliche Investitionen des Bundes in die Infrastruktur innerhalb seiner Ausgabenzuständigkeit finanziert:
 
-1.
+1. Zivil- und Bevölkerungsschutz,
 
-2.
+2. Verkehrsinfrastruktur,
 
-3.
+3. Krankenhausinfrastruktur,
 
-4.
+4. Energieinfrastruktur,
 
-5.
+5. Bildungs-, Betreuungs- und Wissenschaftsinfrastruktur,
 
-6.
+6. Forschung und Entwicklung,
 
-7.
+7. Digitalisierung,
 
-8.
+8. Bauen und Wohnen sowie
 
-9.
+9. Sport.
 
 (2) Für zusätzliche Investitionen zur Erreichung der Klimaneutralität bis zum Jahr 2045 führt das Sondervermögen dem Klima- und Transformationsfonds insgesamt 100 Milliarden Euro in zehn gleichmäßigen, jährlichen Tranchen bis einschließlich zum Jahr 2034 zu.
 
-(3) Zusätzlich sind die Investitionen nach den Absätzen 1 und 2 dann, wenn die im jeweiligen Haushaltsjahr im Bundeshaushalt insgesamt veranschlagten Ausgaben für Investitionen im Sinne von § 13 Absatz 3 Nummer 2 Satz 2 der Bundeshaushaltsordnung 10 Prozent der veranschlagten Ausgaben im Bundeshaushalt übersteigen. Dabei werden die im jeweiligen Bundeshaushalt veranschlagten Ausgaben für Investitionen im Sinne von § 13 Absatz 3 Nummer 2 Satz 2 der Bundeshaushaltsordnung um ausgabenseitige finanzielle Transaktionen bereinigt; die veranschlagten Ausgaben im Bundeshaushalt werden um den Betrag gemäß Artikel 115 Absatz 2 Satz 4 des Grundgesetzes sowie um ausgabenseitige finanzielle Transaktionen bereinigt.
+(3) Zusätzlich sind die Investitionen nach den Absätzen 1 und 2 dann, wenn die im jeweiligen Haushaltsjahr im Bundeshaushalt insgesamt veranschlagten Ausgaben für Investitionen im Sinne von § 13 Absatz 3 Nummer 2 Satz 2 der Bundeshaushaltsordnung 10 Prozent der veranschlagten Ausgaben im Bundeshaushalt übersteigen. Dabei werden die im jeweiligen Bundeshaushalt veranschlagten Ausgaben für Investitionen im Sinne von § 13 Absatz 3 Nummer 2 Satz 2 der Bundeshaushaltsordnung um ausgabenseitige finanzielle Transaktionen bereinigt; die veranschlagten Ausgaben im Bundeshaushalt werden um den Betrag gemäß Artikel 115 Absatz 2 Satz 4 des Grundgesetzes sowie um ausgabenseitige finanzielle Transaktionen bereinigt.
 
 ### § 5 — Stellung im Rechtsverkehr
 
@@ -77,11 +77,11 @@ Die Kosten für die Verwaltung des Sondervermögens sowie die Kosten der Kredita
 
 ### § 10 — Erfolgskontrollen
 
-(1) Für neue finanzwirksame Maßnahmen des Bundes gemäß § 4 Absatz 1, die mit Mitteln des Sondervermögens umgesetzt werden sollen, sind angemessene Wirtschaftlichkeitsuntersuchungen in der Planungsphase gemäß § 7 der Bundeshaushaltsordnung einschließlich der Verwaltungsvorschriften zu § 7 der Bundeshaushaltsordnung durchzuführen und zu dokumentieren. Mit den Maßnahmen sollen eine Verbesserung der Infrastruktur sowie eine Förderung des Wirtschaftswachstums erreicht werden. Die Wirtschaftlichkeitsuntersuchungen in der Planungsphase müssen sich an diesen Zielen orientieren. Für die einzelnen finanzwirksamen Maßnahmen sind daran ausgerichtet hinreichend konkretisierte Ziele zu formulieren und Festlegungen zum methodischen Vorgehen bei der Erfolgskontrolle zu treffen.
+(1) Für neue finanzwirksame Maßnahmen des Bundes gemäß § 4 Absatz 1, die mit Mitteln des Sondervermögens umgesetzt werden sollen, sind angemessene Wirtschaftlichkeitsuntersuchungen in der Planungsphase gemäß § 7 der Bundeshaushaltsordnung einschließlich der Verwaltungsvorschriften zu § 7 der Bundeshaushaltsordnung durchzuführen und zu dokumentieren. Mit den Maßnahmen sollen eine Verbesserung der Infrastruktur sowie eine Förderung des Wirtschaftswachstums erreicht werden. Die Wirtschaftlichkeitsuntersuchungen in der Planungsphase müssen sich an diesen Zielen orientieren. Für die einzelnen finanzwirksamen Maßnahmen sind daran ausgerichtet hinreichend konkretisierte Ziele zu formulieren und Festlegungen zum methodischen Vorgehen bei der Erfolgskontrolle zu treffen.
 
-(2) Begleitende und abschließende Erfolgskontrollen gemäß § 7 der Bundeshaushaltsordnung einschließlich der Verwaltungsvorschriften zu § 7 der Bundeshaushaltsordnung sind für alle finanzwirksamen Maßnahmen des Bundes gemäß § 4 Absatz 1, die mit Mitteln des Sondervermögens umgesetzt werden, durchzuführen und zu dokumentieren. Sie sind dem Bundesministerium der Finanzen auf Verlangen vorzulegen.
+(2) Begleitende und abschließende Erfolgskontrollen gemäß § 7 der Bundeshaushaltsordnung einschließlich der Verwaltungsvorschriften zu § 7 der Bundeshaushaltsordnung sind für alle finanzwirksamen Maßnahmen des Bundes gemäß § 4 Absatz 1, die mit Mitteln des Sondervermögens umgesetzt werden, durchzuführen und zu dokumentieren. Sie sind dem Bundesministerium der Finanzen auf Verlangen vorzulegen.
 
-(3) Das Sondervermögen wird im Hinblick auf Maßnahmen des Bundes gemäß § 4 Absatz 1 einer Erfolgskontrolle unterzogen. Begleitende Erfolgskontrollen erfolgen jeweils nach Ablauf von vier und nach Ablauf von acht Jahren ab Inkrafttreten dieses Gesetzes. Eine abschließende Erfolgskontrolle erfolgt nach Ende der Laufzeit des Sondervermögens.
+(3) Das Sondervermögen wird im Hinblick auf Maßnahmen des Bundes gemäß § 4 Absatz 1 einer Erfolgskontrolle unterzogen. Begleitende Erfolgskontrollen erfolgen jeweils nach Ablauf von vier und nach Ablauf von acht Jahren ab Inkrafttreten dieses Gesetzes. Eine abschließende Erfolgskontrolle erfolgt nach Ende der Laufzeit des Sondervermögens.
 
 ### § 11 — Laufzeit, Auflösung und Tilgungsplan
 

@@ -2,7 +2,7 @@
 
 **Abkürzung:** UNWFPBüroAbkV
 **Ausfertigungsdatum:** 2013-03-07
-**Stand:** Diese V ist gem. Art. 3 Abs. 1 u. 3 iVm Bek. v. 13.12.2013; 2014 II 89 am 22.10.2013 in Kraft getreten. Sie tritt gem. Art. 3 Abs. 2 an dem Tag außer Kraft, an dem das in Art. 1 genannte Abkommen nach seinem Art. 5 Abs. 3 außer Kraft tritt.
+**Hinweis:** Diese V ist gem. Art. 3 Abs. 1 u. 3 iVm Bek. v. 13.12.2013; 2014 II 89 am 22.10.2013 in Kraft getreten. Sie tritt gem. Art. 3 Abs. 2 an dem Tag außer Kraft, an dem das in Art. 1 genannte Abkommen nach seinem Art. 5 Abs. 3 außer Kraft tritt.
 
 ---
 

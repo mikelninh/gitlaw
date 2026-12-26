@@ -2,6 +2,7 @@
 
 **Abkürzung:** InfoElekAusbErprbV
 **Ausfertigungsdatum:** 2021-03-30
+**Stand:** Geändert durch Art. 1 V v. 19.6.2026 I Nr. 187
 
 ---
 
@@ -15,6 +16,8 @@
 
 2. eine praktische Arbeitsaufgabe durchzuführen und mit praxisbezogenen Unterlagen zu dokumentieren sowie darüber ein situatives Fachgespräch zu führen; die Prüfungszeit beträgt 16 Stunden; innerhalb dieser Zeit ist mit dem Prüfling das situative Fachgespräch in höchstens 20 Minuten zu führen.
 
+Der Ausbildungsbetrieb hat die Prüfungsvariante nach Satz 1 auszuwählen und sie dem Prüfling und der zuständigen Stelle mit der Anmeldung zur Prüfung mitzuteilen.
+
 ### § 2 — Zeitliche Anwendung
 
-§ 1 ist für Prüfungen anzuwenden, die bis zum Ablauf des 30. Juni 2026 begonnen werden.
+§ 1 ist für Prüfungen anzuwenden, die bis zum Ablauf des 30. Juni 2028 begonnen werden.

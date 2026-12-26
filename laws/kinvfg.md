@@ -14,15 +14,57 @@ Zum Ausgleich unterschiedlicher Wirtschaftskraft im Bundesgebiet unterstützt de
 
 ### § 2 — Verteilung
 
+Der in § 1 Satz 2 festgelegte Betrag wird nach folgenden Prozentsätzen auf die Länder aufgeteilt:
+
+| Baden-Württemberg | 7,0770 |
+| --- | --- |
+| Bayern | 8,2640 |
+| Berlin | 3,9385 |
+| Brandenburg | 3,0842 |
+| Bremen | 1,1078 |
+| Hamburg | 1,6692 |
+| Hessen | 9,0611 |
+| Mecklenburg-Vorpommern | 2,2650 |
+| Niedersachsen | 9,3583 |
+| Nordrhein-Westfalen | 32,1606 |
+| Rheinland-Pfalz | 7,2342 |
+| Saarland | 2,1518 |
+| Sachsen | 4,4501 |
+| Sachsen-Anhalt | 3,1680 |
+| Schleswig-Holstein | 2,8439 |
+| Thüringen | 2,1663. |
+
 > § 2: Nach Maßgabe der Entscheidungsformel mit dem GG vereinbar gem. BVerfGE v. 29.11.2023 I Nr. 23 - 2 BvF 1/18 -
 
 ### § 3 — Förderbereiche
 
 Die Finanzhilfen werden trägerneutral für Maßnahmen in folgenden Bereichen gewährt:
 
-1. Investitionen mit Schwerpunkt Infrastruktur a)Krankenhäuser,b)Lärmbekämpfung, insbesondere bei Straßen, ohne Schutz vor verhaltensbezogenem Lärm,c)Städtebau (ohne Abwasser) einschließlich altersgerechter Umbau, Barriereabbau (auch im öffentlichen Personennahverkehr), Brachflächenrevitalisierung,d)Informationstechnologie, beschränkt auf finanzschwache Kommunen in ländlichen Gebieten, zur Erreichung des 50 Mbit-Ausbauziels,e)Energetische Sanierung sonstiger Infrastrukturinvestitionen,f)Luftreinhaltung. Krankenhäuser, Lärmbekämpfung, insbesondere bei Straßen, ohne Schutz vor verhaltensbezogenem Lärm, Städtebau (ohne Abwasser) einschließlich altersgerechter Umbau, Barriereabbau (auch im öffentlichen Personennahverkehr), Brachflächenrevitalisierung, Informationstechnologie, beschränkt auf finanzschwache Kommunen in ländlichen Gebieten, zur Erreichung des 50 Mbit-Ausbauziels, Energetische Sanierung sonstiger Infrastrukturinvestitionen, Luftreinhaltung.
+1. Investitionen mit Schwerpunkt Infrastruktur
 
-2. Investitionen mit Schwerpunkt Bildungsinfrastruktur a)Einrichtungen der frühkindlichen Infrastruktur, einschließlich des Anschlusses dieser Infrastruktur an ein vorhandenes Netz, aus dem Wärme aus erneuerbaren Energieträgern bezogen wird,b)Energetische Sanierung von Einrichtungen der Schulinfrastruktur,c)Energetische Sanierung kommunaler oder gemeinnütziger Einrichtungen der Weiterbildung,d)Modernisierung von überbetrieblichen Berufsbildungsstätten. Einrichtungen der frühkindlichen Infrastruktur, einschließlich des Anschlusses dieser Infrastruktur an ein vorhandenes Netz, aus dem Wärme aus erneuerbaren Energieträgern bezogen wird, Energetische Sanierung von Einrichtungen der Schulinfrastruktur, Energetische Sanierung kommunaler oder gemeinnütziger Einrichtungen der Weiterbildung, Modernisierung von überbetrieblichen Berufsbildungsstätten.
+a) Krankenhäuser,
+
+b) Lärmbekämpfung, insbesondere bei Straßen, ohne Schutz vor verhaltensbezogenem Lärm,
+
+c) Städtebau (ohne Abwasser) einschließlich altersgerechter Umbau, Barriereabbau (auch im öffentlichen Personennahverkehr), Brachflächenrevitalisierung,
+
+d) Informationstechnologie, beschränkt auf finanzschwache Kommunen in ländlichen Gebieten, zur Erreichung des 50 Mbit-Ausbauziels,
+
+e) Energetische Sanierung sonstiger Infrastrukturinvestitionen,
+
+f) Luftreinhaltung.
+
+2. Investitionen mit Schwerpunkt Bildungsinfrastruktur
+
+a) Einrichtungen der frühkindlichen Infrastruktur, einschließlich des Anschlusses dieser Infrastruktur an ein vorhandenes Netz, aus dem Wärme aus erneuerbaren Energieträgern bezogen wird,
+
+b) Energetische Sanierung von Einrichtungen der Schulinfrastruktur,
+
+c) Energetische Sanierung kommunaler oder gemeinnütziger Einrichtungen der Weiterbildung,
+
+d) Modernisierung von überbetrieblichen Berufsbildungsstätten.
+
+Einrichtungen gemäß Nummer 1 außerhalb der sozialen Daseinsvorsorge, die durch Gebühren und Beiträge vollständig zu finanzieren sind, können nicht gefördert werden.
 
 ### § 4 — Doppelförderung
 
@@ -73,6 +115,26 @@ Die Einzelheiten des Verfahrens zur Durchführung dieses Gesetzes werden durch V
 Zur Verbesserung der Schulinfrastruktur allgemeinbildender Schulen und berufsbildender Schulen unterstützt der Bund die Länder bei der Stärkung der Investitionstätigkeit finanzschwacher Gemeinden und Gemeindeverbände. Hierzu gewährt er aus dem Sondervermögen „Kommunalinvestitionsförderungsfonds“ den Ländern Finanzhilfen für Investitionen finanzschwacher Gemeinden und Gemeindeverbände nach Artikel 104c des Grundgesetzes in Höhe von insgesamt 3,5 Milliarden Euro.
 
 ### § 11 — Verteilung
+
+(1) Der in § 10 Satz 2 festgelegte Betrag wird nach folgenden Prozentsätzen auf die Länder aufgeteilt:
+
+| Baden-Württemberg | 7,1783 |
+| --- | --- |
+| Bayern | 8,3728 |
+| Berlin | 4,0114 |
+| Brandenburg | 2,9248 |
+| Bremen | 1,2123 |
+| Hamburg | 1,7550 |
+| Hessen | 9,4279 |
+| Mecklenburg-Vorpommern | 2,1494 |
+| Niedersachsen | 8,2512 |
+| Nordrhein-Westfalen | 32,0172 |
+| Rheinland-Pfalz | 7,3313 |
+| Saarland | 2,0572 |
+| Sachsen | 5,0831 |
+| Sachsen-Anhalt | 3,3266 |
+| Schleswig-Holstein | 2,8496 |
+| Thüringen | 2,0519. |
 
 (2) Die Flächenländer legen im Einvernehmen mit dem Bund entsprechend den landesspezifischen Gegebenheiten die Auswahl der finanzschwachen Gemeinden und Gemeindeverbände, die Stadtstaaten dementsprechend die Auswahl der förderfähigen Gebiete fest.
 

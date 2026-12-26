@@ -1,6 +1,4 @@
-# Gesetz zu dem Abkommen vom 17. Dezember 1997 zwischen der
-Bundesrepublik Deutschland und der Republik Bulgarien
-über Soziale Sicherheit
+# Gesetz zu dem Abkommen vom 17. Dezember 1997 zwischen der Bundesrepublik Deutschland und der Republik Bulgarien über Soziale Sicherheit
 
 **Abkürzung:** SozSichAbkBGRG
 **Ausfertigungsdatum:** 1998-08-25
@@ -18,6 +16,8 @@ Den folgenden, in Sofia am 17. Dezember 1997 unterzeichneten Übereinkünften wi
 1. Abkommen zwischen der Bundesrepublik Deutschland und der Republik Bulgarien über Soziale Sicherheit,
 
 2. Vereinbarung zur Durchführung des Abkommens zwischen der Bundesrepublik Deutschland und der Republik Bulgarien über Soziale Sicherheit.
+
+Das Abkommen und die Durchführungsvereinbarung werden nachstehend veröffentlicht.
 
 ### Art 2
 

@@ -1,6 +1,4 @@
-# Gesetz zu den Änderungen vom 13. Februar 1997 des Übereinkommens
-zur Gründung der Europäischen Fernmeldesatellitenorganisation "EUTELSAT"
-(EUTELSAT-Übereinkommen)
+# Gesetz zu den Änderungen vom 13. Februar 1997 des Übereinkommens zur Gründung der Europäischen Fernmeldesatellitenorganisation "EUTELSAT" (EUTELSAT-Übereinkommen)
 
 **Abkürzung:** EUTELSATÜbkÄndG
 **Ausfertigungsdatum:** 1998-08-13

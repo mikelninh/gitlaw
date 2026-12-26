@@ -49,7 +49,15 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 9. „Bedienstete der internationalen Organisation“ oder „Bedienstete der weiteren internationalen Einrichtung“ der Leiter und die sonstigen Amtsträger der internationalen Organisation oder weiteren internationalen Einrichtung, ungeachtet ihrer Staatsangehörigkeit;
 
-10. „Unmittelbare Angehörige“ von Bediensteten der internationalen Organisation oder der weiteren internationalen Einrichtung die in ihrem Haushalt lebenden a)Ehegatten, gleichgeschlechtliche Lebenspartner;b)Kinder bis zur Vollendung des 18. Lebensjahres, oder, wenn sie unterhaltsberechtigt sind, bis zur Vollendung des 25. Lebensjahres undc)Kinder ohne Rücksicht auf ihr Alter, wenn sie als behinderte Menschen auf den Unterhalt des Bediensteten angewiesen sind.Kinder im Sinne dieses Gesetzes sind auch Personen, die auf Grund nationaler oder internationaler Rechtsvorschriften als Kinder des Bediensteten gelten. Ehegatten, gleichgeschlechtliche Lebenspartner; Kinder bis zur Vollendung des 18. Lebensjahres, oder, wenn sie unterhaltsberechtigt sind, bis zur Vollendung des 25. Lebensjahres und Kinder ohne Rücksicht auf ihr Alter, wenn sie als behinderte Menschen auf den Unterhalt des Bediensteten angewiesen sind.
+10. „Unmittelbare Angehörige“ von Bediensteten der internationalen Organisation oder der weiteren internationalen Einrichtung die in ihrem Haushalt lebenden
+
+a) Ehegatten, gleichgeschlechtliche Lebenspartner;
+
+b) Kinder bis zur Vollendung des 18. Lebensjahres, oder, wenn sie unterhaltsberechtigt sind, bis zur Vollendung des 25. Lebensjahres und
+
+c) Kinder ohne Rücksicht auf ihr Alter, wenn sie als behinderte Menschen auf den Unterhalt des Bediensteten angewiesen sind.
+
+Kinder im Sinne dieses Gesetzes sind auch Personen, die auf Grund nationaler oder internationaler Rechtsvorschriften als Kinder des Bediensteten gelten.
 
 11. „Sachverständige im Auftrag“ Personen mit Ausnahme der Bediensteten, die Aufträge für die internationale Organisation oder weiteren internationalen Einrichtung durchführen und die, soweit sie für die Vereinten Nationen tätig sind, in den Geltungsbereich der Artikel VI und VII des Allgemeinen VN-Übereinkommens fallen.
 
@@ -155,6 +163,8 @@ Die internationale Organisation, ihre Guthaben, Einkünfte und sonstigen Vermög
 
 7. Kraftfahrzeugsteuer.
 
+Diese Befreiung umfasst auch die Besteuerung von Versicherungen der internationalen Organisation für Gebäude, deren Inventar und ihre Dienstfahrzeuge, sofern Deutschland Mitglied dieser Organisation ist und die Befreiung in einem mehrseitigen Übereinkommen zwischen den Mitgliedstaaten der Organisation oder in dem Sitzabkommen festgelegt ist.
+
 ### § 12 — Befreiungen und Vergütungen von der Umsatzsteuer
 
 (1) Die Umsatzsteuer wird einer internationalen Organisation im Sinne dieses Gesetzes vom Bundeszentralamt für Steuern vergütet, wenn
@@ -170,6 +180,8 @@ Die internationale Organisation, ihre Guthaben, Einkünfte und sonstigen Vermög
 5. der Steuerbetrag je Rechnung insgesamt 25 Euro übersteigt und
 
 6. die Steuer gezahlt wurde.
+
+Die Vergütung wird in Übereinstimmung mit den vom Bundesministerium der Finanzen festgelegten förmlichen Voraussetzungen und Verfahren durchgeführt.
 
 (2) Absatz 1 gilt entsprechend für die von einer internationalen Organisation nach § 13b Absatz 5 Umsatzsteuergesetz geschuldete und von ihr entrichtete Umsatzsteuer, wenn diese je Rechnung insgesamt 25 Euro übersteigt. Mindert sich die Bemessungsgrundlage nachträglich, hat die internationale Organisation das Bundeszentralamt für Steuern davon zu unterrichten und den zu viel vergüteten Steuerbetrag zurückzuzahlen. Wird ein Gegenstand, den eine internationale Organisation für ihre amtliche Tätigkeit erworben hat und für dessen Erwerb eine Vergütung der Umsatzsteuer gewährt worden ist, entgeltlich oder unentgeltlich abgegeben, vermietet oder übertragen, ist der Teil der vergüteten Umsatzsteuer, der dem Veräußerungspreis oder bei unentgeltlicher Abgabe oder Übertragung dem Zeitwert des Gegenstands entspricht, an das Bundeszentralamt für Steuern zu entrichten. Der zu entrichtende Steuerbetrag kann aus Vereinfachungsgründen durch Anwendung des im Zeitpunkt der Abgabe oder Übertragung des Gegenstands geltenden Steuersatzes ermittelt werden. Die Vergütung wird in Übereinstimmung mit den vom Bundesministerium der Finanzen festgelegten förmlichen Voraussetzungen und Verfahren angewendet.
 
@@ -188,6 +200,8 @@ Die internationale Organisation, ihre Guthaben, Einkünfte und sonstigen Vermög
 3. der Steuerbetrag je Rechnung insgesamt 25 Euro übersteigt und
 
 4. die Steuer gezahlt wurde.
+
+Mindert sich die Bemessungsgrundlage nachträglich, hat die Organisation die Bundesfinanzverwaltung davon zu unterrichten und den zu viel vergüteten Steuerbetrag zurückzuzahlen. Die Vergütung wird in Übereinstimmung mit den vom Bundesministerium der Finanzen festgelegten förmlichen Voraussetzungen und Verfahren angewendet.
 
 (3) Werden verbrauchsteuerpflichtige Waren, die eine internationale Organisation im Sinne des § 3 für ihre amtlichen Zwecke erworben oder bezogen hat und für die ihr eine Befreiung oder Vergütung nach den Absätzen 1 oder 2 gewährt worden ist, an steuerpflichtige Personen, die vollen Anspruch auf eine Steuerbegünstigung im Sinne der verbrauchsteuerrechtlichen Bestimmungen haben, an andere internationale Organisationen, die Anspruch auf Steuerbefreiung haben, oder an andere Stellen, die Steuerbefreiung genießen, abgegeben, so ist keine Verbrauchsteuer zu zahlen. Die Abgabe ist der Bundesfinanzverwaltung anzuzeigen. Werden die genannten verbrauchsteuerpflichtigen Waren an andere als die zuvor genannten Personen oder Stellen abgegeben, so ist der Teil Verbrauchsteuer, der der Warenmenge entspricht, an die Bundesfinanzverwaltung abzuführen. Die Höhe des geschuldeten Steuerbetrags wird auf der Grundlage des im tatsächlichen Zeitpunkt des entsprechenden Rechtsgeschäfts geltenden Steuersatzes ermittelt.
 
@@ -407,7 +421,11 @@ In begründeten, einzelnen Ausnahmefällen können auf Antrag Bediensteten der i
 
 2. die Tätigkeit der Organisation auf Dauer angelegt ist und sich in mindestens drei Staaten auswirkt;
 
-3. der Organisation allein oder nebeneinander angehören: a)Organmitglieder und hauptamtlich Beschäftigte, die nicht in der überwiegenden Mehrzahl deutsche Staatsangehörige sind, sondern zu einem wesentlichen Teil unterschiedliche Staatsangehörigkeiten aus mehreren Staaten besitzen,b)juristische Personen, die nach dem Recht verschiedener Staaten errichtet worden sind; Organmitglieder und hauptamtlich Beschäftigte, die nicht in der überwiegenden Mehrzahl deutsche Staatsangehörige sind, sondern zu einem wesentlichen Teil unterschiedliche Staatsangehörigkeiten aus mehreren Staaten besitzen, juristische Personen, die nach dem Recht verschiedener Staaten errichtet worden sind;
+3. der Organisation allein oder nebeneinander angehören:
+
+a) Organmitglieder und hauptamtlich Beschäftigte, die nicht in der überwiegenden Mehrzahl deutsche Staatsangehörige sind, sondern zu einem wesentlichen Teil unterschiedliche Staatsangehörigkeiten aus mehreren Staaten besitzen,
+
+b) juristische Personen, die nach dem Recht verschiedener Staaten errichtet worden sind;
 
 4. die Organisation keiner staatlichen Weisung unterliegt und sie in erster Linie ein Gemeinwohlziel der internationalen Staatengemeinschaft verfolgt, das den Interessen der Bundesrepublik Deutschland dient, und nicht der Verfolgung von überwiegend wirtschaftlichen Interessen der Organisation, ihrer Angehörigen oder eines abgegrenzten Kreises Dritter;
 

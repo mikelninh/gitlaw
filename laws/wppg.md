@@ -22,7 +22,13 @@
 
 4. die Zuständigkeiten und Befugnisse der Bundesanstalt für Finanzdienstleistungsaufsicht (Bundesanstalt) und
 
-5. die Ahndung von Verstößen hinsichtlich a)der Vorschriften dieses Gesetzes;b)der Verordnung (EU) 2017/1129. der Vorschriften dieses Gesetzes; der Verordnung (EU) 2017/1129.
+5. die Ahndung von Verstößen hinsichtlich
+
+a) der Vorschriften dieses Gesetzes;
+
+b) der Verordnung (EU) 2017/1129.
+
+Es gilt nicht für ein öffentliches Angebot der in Artikel 1 Absatz 4 Buchstabe k der Verordnung (EU) 2017/1129 bezeichneten Art.
 
 (2) Dieses Gesetz enthält ebenfalls ergänzende Regelungen zu den Vorschriften der Verordnung (EU) 2023/2631 des Europäischen Parlaments und des Rates vom 22. November 2023 über europäische grüne Anleihen sowie fakultative Offenlegungen zu als ökologisch nachhaltig vermarkteten Anleihen und zu an Nachhaltigkeitsziele geknüpften Anleihen (ABl. L, 2023/2631, 30.11.2023), die durch die Verordnung (EU) 2023/2869 (ABl. L, 2023/2869, 20.12.2023) geändert worden ist, in Bezug auf
 
@@ -82,23 +88,27 @@
 
 ## Abschnitt 2: Ausnahmen von der Prospektpflicht und Regelungen zum Wertpapier-Informationsblatt
 
-### § 3 — Ausnahmen von der Verpflichtung zur Veröffentlichung eines Prospekts
-
-Die Verpflichtung zur Veröffentlichung eines Prospekts gemäß Artikel 3 Absatz 1 der Verordnung (EU) 2017/1129 gilt nicht für ein Angebot von Wertpapieren,
-
-1. die von Kreditinstituten oder von Emittenten, deren Aktien bereits zum Handel an einem geregelten Markt zugelassen sind, ausgegeben werden, wenn der Gesamtgegenwert für alle im Europäischen Wirtschaftsraum angebotenen Wertpapiere nicht mehr als 8 Millionen Euro, berechnet über einen Zeitraum von zwölf Monaten, beträgt, oder
-
-2. deren Gesamtgegenwert im Europäischen Wirtschaftsraum nicht mehr als 8 Millionen Euro, berechnet über einen Zeitraum von zwölf Monaten, beträgt.
+### § 3 — (weggefallen)
 
 ### § 4 — Wertpapier-Informationsblatt; Verordnungsermächtigung
 
-(1) Ein Anbieter, der die Ausnahme nach § 3 Nummer 2 in Anspruch nimmt, darf die Wertpapiere im Inland erst dann öffentlich anbieten, wenn er zuvor ein Wertpapier-Informationsblatt nach den Absätzen 3 bis 5 und 6 Satz 2 sowie Absatz 7 Satz 4 erstellt, bei der Bundesanstalt hinterlegt und veröffentlicht hat. Dies gilt nicht für ein öffentliches Angebot im Inland von Wertpapieren mit einem Gesamtgegenwert im Europäischen Wirtschaftsraum von weniger als 100 000 Euro. Die Untergrenze von 100 000 Euro gemäß Satz 2 ist über einen Zeitraum von zwölf Monaten zu berechnen. Die Verpflichtung nach Satz 1 gilt nicht, wenn für die Wertpapiere ein Basisinformationsblatt nach der Verordnung (EU) Nr. 1286/2014 veröffentlicht werden muss.
+(1) Ein Anbieter, der die Ausnahme nach Artikel 3 Absatz 2 der Verordnung (EU) 2017/1129 in Anspruch nimmt, darf die Wertpapiere im Inland erst dann öffentlich anbieten, wenn er zuvor ein Wertpapier-Informationsblatt nach den Absätzen 3 bis 5 und 6 Satz 2 sowie Absatz 7 Satz 4 erstellt, bei der Bundesanstalt hinterlegt und veröffentlicht hat. Die Verpflichtung nach Satz 1 gilt nicht
+
+1. für ein öffentliches Angebot im Inland von Wertpapieren mit einem Gesamtgegenwert im Europäischen Wirtschaftsraum von weniger als 100 000 Euro, berechnet über einen Zeitraum von zwölf Monaten und in entsprechender Anwendung von Artikel 3 Absatz 2c der Verordnung (EU) 2017/1129,
+
+2. für Emittenten, deren Aktien bereits zum Handel an einem geregelten Markt zugelassen sind,
+
+3. für Kreditinstitute oder
+
+4. wenn für die Wertpapiere ein Basisinformationsblatt nach der Verordnung (EU) Nr. 1286/2014 veröffentlicht werden muss.
 
 (2) Das Wertpapier-Informationsblatt darf erst veröffentlicht werden, wenn die Bundesanstalt die Veröffentlichung gestattet. Die Gestattung ist zu erteilen, wenn
 
 1. das Wertpapier-Informationsblatt vollständig alle Angaben, Hinweise und Anlagen enthält, die nach den folgenden Absätzen, auch in Verbindung mit der nach Absatz 9 zu erlassenden Rechtsverordnung, erforderlich sind, und diese Angaben, Hinweise und Anlagen in der vorgeschriebenen Reihenfolge erfolgen und
 
 2. das Feststellungsdatum des letzten Jahresabschlusses des Emittenten und im Falle eines Garantiegebers zusätzlich das Feststellungsdatum des letzten Jahresabschlusses des Garantiegebers zum Zeitpunkt der Gestattung nicht länger als 18 Monate zurückliegt.
+
+Die Bundesanstalt hat dem Anbieter innerhalb von zehn Arbeitstagen nach Eingang des Wertpapier-Informationsblatts mitzuteilen, ob sie die Veröffentlichung gestattet. Gelangt die Bundesanstalt zu der Auffassung, dass das ihr zur Gestattung vorgelegte Wertpapier-Informationsblatt unvollständig ist oder die erforderlichen Angaben, Hinweise und Anlagen nicht in der vorgeschriebenen Reihenfolge erfolgen, beginnt die Frist nach Satz 3 erst ab dem Zeitpunkt zu laufen, zu welchem die erforderlichen Angaben, Hinweise und Anlagen vollständig und in der vorgeschriebenen Reihenfolge eingehen. Die Bundesanstalt soll den Anbieter innerhalb von fünf Arbeitstagen nach Eingang des Wertpapier-Informationsblatts unterrichten, wenn sie nach Satz 4 weitere Informationen für erforderlich hält. Dies gilt auch, wenn sie zu dem Ergebnis kommt, dass die erforderlichen Angaben, Hinweise und Anlagen nicht in der vorgeschriebenen Reihenfolge erfolgt sind.
 
 (3) Das Wertpapier-Informationsblatt darf nicht mehr als drei DIN-A4-Seiten umfassen. Es muss mindestens die wesentlichen Informationen über die Wertpapiere, den Anbieter, den Emittenten und etwaige Garantiegeber in übersichtlicher und leicht verständlicher Weise in der nachfolgenden Reihenfolge enthalten, so dass das Publikum
 
@@ -119,6 +129,8 @@ Die Verpflichtung zur Veröffentlichung eines Prospekts gemäß Artikel 3 Absatz
 8. die Angebotskonditionen einschließlich des Emissionsvolumens sowie
 
 9. die geplante Verwendung des voraussichtlichen Nettoemissionserlöses
+
+einschätzen und bestmöglich mit den Merkmalen anderer Wertpapiere vergleichen kann.
 
 (3a) Für die Emission eines elektronischen Wertpapiers im Sinne des Gesetzes über elektronische Wertpapiere oder eines digitalen und nicht verbrieften Wertpapiers, das kein elektronisches Wertpapier im Sinne des Gesetzes über elektronische Wertpapiere ist, gilt Absatz 3 mit der Maßgabe, dass
 
@@ -188,6 +200,8 @@ Die Verantwortung für den Inhalt des Prospekts haben zumindest der Anbieter, de
 
 2. von denjenigen, von denen der Erlass des Prospekts ausgeht,
 
+als Gesamtschuldnern die Übernahme der Wertpapiere gegen Erstattung des Erwerbspreises, soweit dieser den ersten Ausgabepreis der Wertpapiere nicht überschreitet, und der mit dem Erwerb verbundenen üblichen Kosten verlangen, sofern das Erwerbsgeschäft nach Veröffentlichung des Prospekts und innerhalb von sechs Monaten nach erstmaliger Einführung der Wertpapiere abgeschlossen wurde. Ist kein Ausgabepreis festgelegt, gilt als Ausgabepreis der erste nach Einführung der Wertpapiere festgestellte oder gebildete Börsenpreis, im Falle gleichzeitiger Feststellung oder Bildung an mehreren inländischen Börsen der höchste erste Börsenpreis. Auf den Erwerb von Wertpapieren desselben Emittenten, die von den in Satz 1 genannten Wertpapieren nicht nach Ausstattungsmerkmalen oder in sonstiger Weise unterschieden werden können, sind die Sätze 1 und 2 entsprechend anzuwenden.
+
 (2) Ist der Erwerber nicht mehr Inhaber der Wertpapiere, so kann er die Zahlung des Unterschiedsbetrags zwischen dem Erwerbspreis, soweit dieser den ersten Ausgabepreis nicht überschreitet, und dem Veräußerungspreis der Wertpapiere sowie der mit dem Erwerb und der Veräußerung verbundenen üblichen Kosten verlangen. Absatz 1 Satz 2 und 3 ist anzuwenden.
 
 (3) Sind Wertpapiere eines Emittenten mit Sitz im Ausland auch im Ausland zum Börsenhandel zugelassen, besteht ein Anspruch nach Absatz 1 oder 2 nur, sofern die Wertpapiere auf Grund eines im Inland abgeschlossenen Geschäfts oder einer ganz oder teilweise im Inland erbrachten Wertpapierdienstleistung erworben wurden.
@@ -224,7 +238,13 @@ Sind in einem nach Artikel 3 Absatz 1 der Verordnung (EU) 2017/1129 veröffentli
 
 4. vor dem Abschluss des Erwerbsgeschäfts im Rahmen des Jahresabschlusses oder Zwischenberichts des Emittenten, einer Veröffentlichung nach Artikel 17 der Verordnung (EU) Nr. 596/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 über Marktmissbrauch (Marktmissbrauchsverordnung) und zur Aufhebung der Richtlinie 2003/6/EG des Europäischen Parlaments und des Rates und der Richtlinien 2003/124/EG, 2003/125/EG und 2004/72/EG der Kommission (ABl. L 173 vom 12.6.2014, S. 1) in der jeweils geltenden Fassung oder einer vergleichbaren Bekanntmachung eine deutlich gestaltete Berichtigung der unrichtigen oder unvollständigen Angaben im Inland veröffentlicht wurde oder
 
-5. er sich ausschließlich auf Grund von Angaben in der Zusammenfassung nach Artikel 7 der Verordnung (EU) 2017/1129 samt etwaiger Übersetzungen ergibt, es sei denn, a)die Zusammenfassung ist irreführend, unrichtig oder widersprüchlich, wenn sie zusammen mit den anderen Teilen des Prospekts gelesen wird, oderb)die Zusammenfassung enthält, wenn sie zusammen mit den anderen Teilen des Prospekts gelesen wird, nicht alle nach Artikel 7 Absatz 1 Unterabsatz 1 in Verbindung mit den Absätzen 5 bis 7 Buchstabe a bis d und Absatz 8 der Verordnung (EU) 2017/1129 erforderlichen Basisinformationen;c)im Fall der Zusammenfassung eines EU-Folgeprospekts und eines EU-Wachstumsemissionsprospekts richtet sich die Vollständigkeit der relevanten Informationen nach Artikel 7 Absatz 1 Unterabsatz 1 in Verbindung mit Absatz 12a Unterabsatz 3 Buchstabe c der Verordnung (EU) 2017/1129. die Zusammenfassung ist irreführend, unrichtig oder widersprüchlich, wenn sie zusammen mit den anderen Teilen des Prospekts gelesen wird, oder die Zusammenfassung enthält, wenn sie zusammen mit den anderen Teilen des Prospekts gelesen wird, nicht alle nach Artikel 7 Absatz 1 Unterabsatz 1 in Verbindung mit den Absätzen 5 bis 7 Buchstabe a bis d und Absatz 8 der Verordnung (EU) 2017/1129 erforderlichen Basisinformationen; im Fall der Zusammenfassung eines EU-Folgeprospekts und eines EU-Wachstumsemissionsprospekts richtet sich die Vollständigkeit der relevanten Informationen nach Artikel 7 Absatz 1 Unterabsatz 1 in Verbindung mit Absatz 12a Unterabsatz 3 Buchstabe c der Verordnung (EU) 2017/1129.
+5. er sich ausschließlich auf Grund von Angaben in der Zusammenfassung nach Artikel 7 der Verordnung (EU) 2017/1129 samt etwaiger Übersetzungen ergibt, es sei denn,
+
+a) die Zusammenfassung ist irreführend, unrichtig oder widersprüchlich, wenn sie zusammen mit den anderen Teilen des Prospekts gelesen wird, oder
+
+b) die Zusammenfassung enthält, wenn sie zusammen mit den anderen Teilen des Prospekts gelesen wird, nicht alle nach Artikel 7 Absatz 1 Unterabsatz 1 in Verbindung mit den Absätzen 5 bis 7 Buchstabe a bis d und Absatz 8 der Verordnung (EU) 2017/1129 erforderlichen Basisinformationen;
+
+c) im Fall der Zusammenfassung eines EU-Folgeprospekts und eines EU-Wachstumsemissionsprospekts richtet sich die Vollständigkeit der relevanten Informationen nach Artikel 7 Absatz 1 Unterabsatz 1 in Verbindung mit Absatz 12a Unterabsatz 3 Buchstabe c der Verordnung (EU) 2017/1129.
 
 ### § 13 — Haftungsausschluss bei fehlerhaftem Wertpapier-Informationsblatt
 
@@ -282,6 +302,8 @@ Die Bundesanstalt ist zuständige Behörde im Sinne des Artikels 31 Absatz 1 Sat
 
 2. der Verordnung (EU) 2017/1129
 
+erforderlich ist. Diese sind auf ihr Verlangen elektronisch zu übermitteln. Verfügt der Verpflichtete über einen Zugang zum Melde- und Veröffentlichungssystem der Bundesanstalt, so kann sie die Übermittlung auf diesem Wege verlangen. Die Bundesanstalt kann zudem die Übermittlung in einem von ihr bestimmten Format verlangen.
+
 (3) Die Bundesanstalt kann auf ihrer Internetseite öffentlich bekannt machen, dass ein Emittent, Anbieter oder Zulassungsantragsteller seinen Verpflichtungen nach diesem Gesetz oder der Verordnung (EU) 2017/1129 nicht oder nur unvollständig nachkommt oder diesbezüglich ein hinreichend begründeter Verdacht besteht. Dies gilt insbesondere, wenn
 
 1. entgegen Artikel 3, auch in Verbindung mit Artikel 5 der Verordnung (EU) 2017/1129, kein Prospekt veröffentlicht wurde,
@@ -298,6 +320,8 @@ Die Bundesanstalt ist zuständige Behörde im Sinne des Artikels 31 Absatz 1 Sat
 
 7. das Wertpapier-Informationsblatt nicht nach § 4 Absatz 8 aktualisiert wurde.
 
+In einem Auskunfts- und Vorlegungsersuchen nach Absatz 2 ist auf die Befugnis nach Satz 1 hinzuweisen. Die Bekanntmachung darf nur diejenigen personenbezogenen Daten enthalten, die zur Identifizierung des Anbieters, Zulassungsantragstellers oder Emittenten erforderlich sind. Bei nicht bestandskräftigen Maßnahmen ist folgender Hinweis hinzuzufügen: „Diese Maßnahme ist noch nicht bestandskräftig. “ Wurde gegen die Maßnahme ein Rechtsmittel eingelegt, sind der Stand und der Ausgang des Rechtsmittelverfahrens bekannt zu machen. Die Bekanntmachung ist nach fünf Jahren zu löschen. Die Bundesanstalt sieht von einer Bekanntmachung ab, wenn die Bekanntmachung die Finanzmärkte der Bundesrepublik Deutschland oder eines oder mehrerer Staaten des Europäischen Wirtschaftsraums erheblich gefährden würde. Sie kann von einer Bekanntmachung außerdem absehen, wenn eine Bekanntmachung nachteilige Auswirkungen auf die Durchführung strafrechtlicher, bußgeldrechtlicher oder disziplinarischer Ermittlungen haben kann.
+
 (4) Die Bundesanstalt hat ein öffentliches Angebot zu untersagen, wenn
 
 1. entgegen Artikel 3, auch in Verbindung mit Artikel 5 der Verordnung (EU) 2017/1129, kein Prospekt veröffentlicht wurde,
@@ -312,11 +336,33 @@ Die Bundesanstalt ist zuständige Behörde im Sinne des Artikels 31 Absatz 1 Sat
 
 6. entgegen § 4 Absatz 2 ein Wertpapier-Informationsblatt veröffentlicht wird.
 
+Die Bundesanstalt kann ein öffentliches Angebot auch untersagen, wenn gegen andere als die in Satz 1 genannten Bestimmungen
+
+1. der Verordnung (EU) 2017/1129 oder
+
+2. dieses Gesetzes
+
+verstoßen wurde. Sie kann ein öffentliches Angebot ebenfalls untersagen, wenn ein hinreichend begründeter Verdacht besteht, dass gegen Bestimmungen
+
+1. der Verordnung (EU) 2017/1129 oder
+
+2. dieses Gesetzes
+
+verstoßen würde. Hat die Bundesanstalt einen hinreichend begründeten Verdacht, dass gegen
+
+1. dieses Gesetz, insbesondere § 4 Absatz 1, 2 oder 8, oder
+
+2. Bestimmungen der Verordnung (EU) 2017/1129, insbesondere die Artikel 3 bis 5, 12, 20, 23, 25 oder 27,
+
+verstoßen wurde, kann sie anordnen, dass ein öffentliches Angebot für höchstens zehn aufeinander folgende Arbeitstage auszusetzen ist. Die nach Satz 4 gesetzte Frist beginnt mit der Bekanntgabe der Entscheidung.
+
 (5) Die Bundesanstalt ist befugt zu kontrollieren, ob bei der Werbung für ein öffentliches Angebot von Wertpapieren oder eine Zulassung zum Handel an einem geregelten Markt die Regelungen in Artikel 22 Absatz 2 bis 5 und in Kapitel IV der Delegierten Verordnung (EU) 2019/979 sowie diejenigen in § 7 beachtet werden. Besteht ein hinreichend begründeter Verdacht für einen Verstoß gegen die Bestimmungen
 
 1. der Verordnung (EU) 2017/1129 oder
 
 2. dieses Gesetzes,
+
+so kann die Bundesanstalt die Werbung untersagen oder für jeweils höchstens zehn aufeinander folgende Arbeitstage aussetzen oder anordnen, dass sie zu unterlassen oder für jeweils höchstens zehn aufeinander folgende Arbeitstage auszusetzen ist. Dies gilt insbesondere bei hinreichend begründetem Verdacht auf Verstöße gegen § 7 oder gegen Artikel 3, auch in Verbindung mit Artikel 5, oder Artikel 22 Absatz 2 bis 5 und Kapitel IV der Delegierten Verordnung (EU) 2019/979.
 
 (6) Die Bundesanstalt kann der Geschäftsführung der Börse und der Zulassungsstelle Daten einschließlich personenbezogener Daten übermitteln, wenn Tatsachen den Verdacht begründen, dass gegen Bestimmungen dieses Gesetzes oder der Verordnung (EU) 2017/1129 verstoßen worden ist und die Daten zur Erfüllung der in der Zuständigkeit der Geschäftsführung der Börse oder der Zulassungsstelle liegenden Aufgaben erforderlich sind.
 
@@ -380,6 +426,8 @@ Die Bundesanstalt ist zuständige Behörde im Sinne des Artikels 31 Absatz 1 Sat
 
 3. die Europäische Wertpapier- und Marktaufsichtsbehörde, die Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung, die Europäische Bankenaufsichtsbehörde, den Gemeinsamen Ausschuss der Europäischen Finanzaufsichtsbehörden, den Europäischen Ausschuss für Systemrisiken oder die Europäische Kommission,
 
+soweit diese Stellen die Informationen zur Erfüllung ihrer Aufgaben benötigen. Für die bei den in Satz 3 Nummer 1 und 2 genannten Stellen beschäftigten Personen sowie von diesen Stellen beauftragten Personen gilt die Verschwiegenheitspflicht nach Satz 1 entsprechend. Befindet sich eine in Satz 3 Nummer 1 oder 2 genannte Stelle in einem anderen Staat, so dürfen die Tatsachen nur weitergegeben werden, wenn die bei dieser Stelle beschäftigten und die von dieser Stelle beauftragten Personen einer dem Satz 1 entsprechenden Verschwiegenheitspflicht unterliegen.
+
 (2) Die §§ 93, 97 und 105 Absatz 1, § 111 Absatz 5 in Verbindung mit § 105 Absatz 1 sowie § 116 Absatz 1 der Abgabenordnung gelten für die in Absatz 1 Satz 1 und 2 bezeichneten Personen nur, soweit die Finanzbehörden die Kenntnisse für die Durchführung eines Verfahrens wegen einer Steuerstraftat oder eines Besteuerungsverfahrens benötigen, es sei denn, der Weitergabe der Informationen stehen andere Vorschriften entgegen. Die in Satz 1 genannten Vorschriften sind jedoch nicht anzuwenden, soweit Tatsachen betroffen sind,
 
 1. die den in Absatz 1 Satz 1 oder Satz 2 bezeichneten Personen durch eine Stelle eines anderen Staates im Sinne von Absatz 1 Satz 3 Nummer 2 oder durch von dieser Stelle beauftragte Personen mitgeteilt worden sind oder
@@ -412,7 +460,9 @@ Keine aufschiebende Wirkung haben
 
 (3) Die Unterrichtung der Bundesanstalt durch den Emittenten nach Artikel 15 Absatz 4 der Verordnung (EU) 2023/2631 erfolgt ausschließlich elektronisch über das Melde- und Veröffentlichungssystem der Bundesanstalt unter Mitteilung der den jeweiligen Emittenten und die entsprechende Emission betreffenden Angaben.
 
-### § 23 — (weggefallen)
+### § 23 — Meldungen zum zentralen europäischen Zugangsportal
+
+Die Informationen nach Artikel 21a Absatz 1 Unterabsatz 1 der Verordnung (EU) 2017/1129 sind der Bundesanstalt unter Beachtung der Vorgaben nach Artikel 21a Absatz 1 und 2 der Verordnung (EU) 2017/1129 ausschließlich elektronisch über das Melde- und Veröffentlichungssystem der Bundesanstalt zu melden. Die Meldepflichtigen sind verpflichtet, sich hierfür einen Zugang zum Melde- und Veröffentlichungssystem der Bundesanstalt einzurichten.
 
 ### § 24 — Bußgeldvorschriften
 
@@ -422,7 +472,11 @@ Keine aufschiebende Wirkung haben
 
 2. entgegen § 4 Absatz 2 Satz 1 ein Wertpapier-Informationsblatt veröffentlicht,
 
-3. entgegen § 4 Absatz 8 Satz 1 a)eine Angabe nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig aktualisiert oderb)eine aktualisierte Fassung des Wertpapier-Informationsblatts nicht oder nicht rechtzeitig übermittelt, eine Angabe nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig aktualisiert oder eine aktualisierte Fassung des Wertpapier-Informationsblatts nicht oder nicht rechtzeitig übermittelt,
+3. entgegen § 4 Absatz 8 Satz 1
+
+a) eine Angabe nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig aktualisiert oder
+
+b) eine aktualisierte Fassung des Wertpapier-Informationsblatts nicht oder nicht rechtzeitig übermittelt,
 
 4. entgegen § 4 Absatz 8 Satz 2 das dort genannte Datum nicht oder nicht richtig nennt,
 
@@ -445,6 +499,8 @@ Keine aufschiebende Wirkung haben
 1. § 18 Absatz 2 Nummer 1, Absatz 4 Satz 1 Nummer 5 oder 6, Satz 2 Nummer 2, Satz 3 Nummer 2 oder Satz 4 Nummer 1, Absatz 5 Satz 2 Nummer 2 oder Absatz 10 Satz 1 oder
 
 2. § 18 Absatz 2 Nummer 2, Absatz 4 Satz 1 Nummer 1 bis 3 oder 4, Satz 2 Nummer 1, Satz 3 Nummer 1 oder Satz 4 Nummer 2 oder Absatz 5 Satz 2 Nummer 1
+
+zuwiderhandelt.
 
 (3) Ordnungswidrig handelt, wer gegen die Verordnung (EU) 2017/1129 in der Fassung vom 23. Oktober 2024 verstößt, indem er vorsätzlich oder leichtfertig
 
@@ -602,13 +658,25 @@ Keine aufschiebende Wirkung haben
 
 11. entgegen Artikel 15 Absatz 1 Unterabsatz 1 Buchstabe h, auch in Verbindung mit Artikel 16 Absatz 1 Buchstabe a oder Absatz 3 Buchstabe b, eine Prüfung eines Wirkungsberichts nicht, nicht richtig, nicht vollständig oder nicht unverzüglich nach deren Erhalt veröffentlicht,
 
-12. entgegen Artikel 15 Absatz 1 Unterabsatz 1 a)Buchstabe a, d oder Buchstabe f, jeweils auch in Verbindung mit Artikel 15 Absatz 2 oder Absatz 3, oderb)Buchstabe b, c, e, g oder Buchstabe h,jeweils auch in Verbindung mit Artikel 16 Absatz 1 Buchstabe a oder Absatz 3 Buchstabe b, ein Informationsblatt, eine Voremissionsprüfung, einen Link, einen Allokationsbericht, eine Nachemissionsprüfung, einen Wirkungsbericht, einen CapEx-Plan oder eine Prüfung eines Wirkungsberichts nicht oder nicht mindestens zwölf Monate zur Verfügung stellt, Buchstabe a, d oder Buchstabe f, jeweils auch in Verbindung mit Artikel 15 Absatz 2 oder Absatz 3, oder Buchstabe b, c, e, g oder Buchstabe h,
+12. entgegen Artikel 15 Absatz 1 Unterabsatz 1
+
+a) Buchstabe a, d oder Buchstabe f, jeweils auch in Verbindung mit Artikel 15 Absatz 2 oder Absatz 3, oder
+
+b) Buchstabe b, c, e, g oder Buchstabe h,
+
+jeweils auch in Verbindung mit Artikel 16 Absatz 1 Buchstabe a oder Absatz 3 Buchstabe b, ein Informationsblatt, eine Voremissionsprüfung, einen Link, einen Allokationsbericht, eine Nachemissionsprüfung, einen Wirkungsbericht, einen CapEx-Plan oder eine Prüfung eines Wirkungsberichts nicht oder nicht mindestens zwölf Monate zur Verfügung stellt,
 
 13. entgegen Artikel 15 Absatz 4 oder Absatz 5, jeweils auch in Verbindung mit Artikel 16 Absatz 1 Buchstabe a oder Absatz 3 Buchstabe b, eine Unterrichtung nicht oder nicht rechtzeitig vornimmt,
 
 14. entgegen Artikel 18 Absatz 4 einen Nachweis nicht oder nicht rechtzeitig erbringt oder
 
-15. entgegen Artikel 19 Absatz 3 eine dort genannte Information a)nicht oder nicht unverzüglich nach Aufnahme in den Prospekt in das Informationsblatt oderb)nicht oder nicht zusammen mit der jährlich vorzunehmenden Aktualisierung in den Allokationsberichtaufnimmt. nicht oder nicht unverzüglich nach Aufnahme in den Prospekt in das Informationsblatt oder nicht oder nicht zusammen mit der jährlich vorzunehmenden Aktualisierung in den Allokationsbericht
+15. entgegen Artikel 19 Absatz 3 eine dort genannte Information
+
+a) nicht oder nicht unverzüglich nach Aufnahme in den Prospekt in das Informationsblatt oder
+
+b) nicht oder nicht zusammen mit der jährlich vorzunehmenden Aktualisierung in den Allokationsbericht
+
+aufnimmt.
 
 (3) Ordnungswidrig handelt, wer vorsätzlich oder leichtfertig
 
@@ -625,6 +693,8 @@ Keine aufschiebende Wirkung haben
 1. des Absatzes 1 und
 
 2. der Absätze 2 und 3
+
+mit einer Geldbuße bis zu fünfzigtausend Euro geahndet werden. In den Fällen des Satzes 1 Nummer 2 ist § 30 Absatz 2 Satz 3 des Gesetzes über Ordnungswidrigkeiten anzuwenden.
 
 (5) Bei einer juristischen Person oder Personenvereinigung mit einem jährlichen Gesamtumsatz von mehr als 100 Millionen Euro kann abweichend von Absatz 4 Satz 2 eine Ordnungswidrigkeit nach den Absätzen 2 und 3 mit einer Geldbuße bis zu 0,5 Prozent des jährlichen Gesamtumsatzes geahndet werden.
 

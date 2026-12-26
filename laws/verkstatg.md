@@ -2,52 +2,101 @@
 
 **Abkürzung:** VerkStatG
 **Ausfertigungsdatum:** 1999-12-17
-**Stand:** Neugefasst durch Bek. v. 20.2.2004 I 318;
+**Stand:** zuletzt geändert durch Art. 1 G v. 16.8.2023 I Nr. 218
+**Hinweis:** Neugefasst durch Bek. v. 20.2.2004 I 318;
 
 ---
 
 ### Inhaltsübersicht
 
+| Abschnitt 1 |  |
+| --- | --- |
+|  | Allgemeine Vorschrift |
+| § 1 | Anordnung als Bundesstatistik |
+| Abschnitt 2 |  |
+|  | Statistik der See- und Binnenschifffahrt |
+| § 2 | Erhebungsbereich |
+| § 3 | Schifffahrtsstatistik |
+| § 4 | Unternehmensstatistik der Binnenschifffahrt |
+| § 5 | Anschriftenübermittlung |
+| Abschnitt 3 |  |
+|  | Statistik des Güterkraftverkehrs |
+| § 6 | Erhebungsbereich |
+| § 7 | Güterkraftverkehrsstatistik |
+| § 8 | Unternehmensstatistik des Güterkraftverkehrs |
+| § 9 | Kennzeichenübermittlung |
+| § 10 | Vernichtung von Erhebungsunterlagen |
+| Abschnitt 4 |  |
+|  | Statistik des Luftverkehrs |
+| § 11 | Erhebungsbereich |
+| § 12 | Luftverkehrsstatistik |
+| § 13 | Unternehmensstatistik der Luftfahrt |
+| § 14 | Berichtszeitraum |
+| § 15 | Anschriftenübermittlung |
+| Abschnitt 5 |  |
+|  | Statistik des Schienenverkehrs und des gewerblichen Straßen-Personenverkehrs |
+| § 16 | Erhebungsbereich |
+| § 17 | Personenverkehrsstatistik |
+| § 18 | Schienen-Personenfernverkehrsstatistik |
+| § 19 | Schienen-Güterverkehrsstatistik |
+| § 20 | Schieneninfrastrukturstatistik |
+| § 21 | Schienenverkehrsunfallstatistik |
+| § 22 | Statistik der Verkehrsströme im Eisenbahnnetz |
+| § 23 | Berichtszeitraum |
+| § 24 | Anschriftenübermittlung |
+| Abschnitt 6 |  |
+|  | Durchführungsbestimmungen |
+| § 25 | Hilfsmerkmale |
+| § 26 | Auskunftspflicht |
+| § 27 | Durchführung |
+| § 28 | Übermittlungsregelung |
+| § 29 | Veröffentlichung |
+| § 30 | Verordnungsermächtigung |
+| § 31 | Zuständigkeit für die Verfolgung und Ahndung von Ordnungswidrigkeiten |
+
 ## Abschnitt 1: Allgemeine Vorschrift
 
 ### § 1 — Anordnung als Bundesstatistik
 
-Zur Beurteilung der Struktur und der Entwicklung des See- und Binnenschiffsverkehrs, des Güterkraftverkehrs, des Luftverkehrs sowie des Schienenverkehrs und des gewerblichen Straßen-Personenverkehrs werden statistische Erhebungen über als Bundesstatistik durchgeführt.
+Zur Beurteilung der Struktur und der Entwicklung des See- und Binnenschiffsverkehrs, des Güterkraftverkehrs, des Luftverkehrs sowie des Schienenverkehrs und des gewerblichen Straßen-Personenverkehrs werden statistische Erhebungen über
 
-1.
+1. den Schiffs-, Güter- und Personenverkehr in der Seeschifffahrt und den Schiffs- und Güterverkehr in der Binnenschifffahrt (Schifffahrtsstatistik),
 
-2.
+2. die Unternehmen der Binnenschifffahrt (Unternehmensstatistik der Binnenschifffahrt),
 
-3.
+3. den Güterkraftverkehr (Güterkraftverkehrsstatistik),
 
-4.
+4. die Unternehmen des Güterkraftverkehrs (Unternehmensstatistik des Güterkraftverkehrs),
 
-5.
+5. den Luftverkehr (Luftverkehrsstatistik),
 
-6.
+6. die Unternehmen der Luftfahrt (Unternehmensstatistik der Luftfahrt),
 
-7.
+7. den Personennahverkehr mit Eisenbahnen, Straßenbahnen und Omnibussen und den Personenfernverkehr mit Omnibussen (Personenverkehrsstatistik),
 
-8.
+8. den Schienen-Personenfernverkehr (Schienen-Personenfernverkehrsstatistik),
 
-9.
+9. den Schienen-Güterverkehr (Schienen-Güterverkehrsstatistik),
 
-10.
+10. die Schieneninfrastruktur (Schieneninfrastrukturstatistik),
 
-11.
+11. die Schienenverkehrsunfälle (Schienenverkehrsunfallstatistik),
 
-12.
+12. die Verkehrsströme im Eisenbahnnetz
 
-## Abschnitt 2: Statistik der
-See- und Binnenschifffahrt
+als Bundesstatistik durchgeführt.
+
+## Abschnitt 2: Statistik der See- und Binnenschifffahrt
 
 ### § 2 — Erhebungsbereich
 
-(1) Die Erhebung nach § 1 Nr. 1 erfasst, sofern Satz 2 nichts anderes bestimmt, alle Binnen- oder Seeschiffe zur gewerbsmäßigen Güterbeförderung sowie alle Seeschiffe zur gewerbsmäßigen Personenbeförderung, die Ausgenommen sind Schiffe in der Seeschifffahrt mit einer Bruttoraumzahl von weniger als 100 und Schiffe in der Binnenschifffahrt mit einer Tragfähigkeit von weniger als 50 Tonnen.
+(1) Die Erhebung nach § 1 Nr. 1 erfasst, sofern Satz 2 nichts anderes bestimmt, alle Binnen- oder Seeschiffe zur gewerbsmäßigen Güterbeförderung sowie alle Seeschiffe zur gewerbsmäßigen Personenbeförderung, die
 
-1.
+1. in Küsten- und Binnenhäfen innerhalb des Geltungsbereichs dieses Gesetzes ankommen und abgehen oder
 
-2.
+2. Binnenschifffahrtsstraßen im Geltungsbereich dieses Gesetzes benutzen und keinen Hafen im Geltungsbereich dieses Gesetzes anlaufen (Durchgangsverkehr).
+
+Ausgenommen sind Schiffe in der Seeschifffahrt mit einer Bruttoraumzahl von weniger als 100 und Schiffe in der Binnenschifffahrt mit einer Tragfähigkeit von weniger als 50 Tonnen.
 
 (2) Die Erhebung nach § 1 Nr. 2 erfasst alle Unternehmen, die Binnenschifffahrt betreiben, mit Ausnahme derjenigen Unternehmen, die in der Binnenschifffahrt ausschließlich Fähr- und Hafenverkehr betreiben.
 
@@ -55,61 +104,69 @@ See- und Binnenschifffahrt
 
 Die Erhebung nach § 1 Nr. 1 erfasst laufend folgende Erhebungsmerkmale:
 
-1.
+1. für die Schiffe:
 
-2.
+Art, Flagge und Tragfähigkeit, in der Seeschifffahrt zusätzlich Bruttoraumzahl;
 
-3.
+2. für die Fahrten:
 
-a)
+Meldehafen, Ankunfts- und Abgangstag, in der Binnenschifffahrt zusätzlich der Fahrtweg;
 
-b)
+3. für die eingeladenen oder ausgeladenen sowie im Durchgangsverkehr beförderten Güter und Ladungseinheiten:
 
-c)
+a) Ein- und Ausladehafen,
 
-d)
+b) Bruttogewicht nach Güter- und Ladungsart,
 
-4.
+c) Zahl und Beladungszustand nach Größe der Container und Art der RoRo-Einheiten und
+
+d) in der Binnenschifffahrt bei Gefahrgütern die UN-Nummer oder Stoffnummer;
+
+4. für die in der Seeschifffahrt beförderten Personen:
+
+Zahl nach Zu- und Ausstiegshafen.
 
 ### § 4 — Unternehmensstatistik der Binnenschifffahrt
 
 (1) Die Erhebung nach § 1 Nr. 2 erfasst jährlich folgende Erhebungsmerkmale:
 
-1.
+1. Schwerpunkt der wirtschaftlichen Tätigkeit des Unternehmens,
 
-2.
+2. Art der Binnenschifffahrtstätigkeit,
 
-3.
+3. Zahl der in der Binnenschifffahrt Beschäftigten nach Stellung im Beruf und Art der ausgeübten Tätigkeit,
 
-4.
+4. Umsatz aus Binnenschifffahrtstätigkeit nach Arten,
 
-5.
+5. Zahl, Lade- und Platzkapazität sowie Maschinenleistung der für die Binnenschifffahrt verfügbaren Schiffe nach Art der Schiffe.
 
 (2) Die Erhebungsmerkmale nach Absatz 1 Nr. 1, 2 und 4 werden für das Berichtsjahr, die Erhebungsmerkmale nach Absatz 1 Nr. 3 und 5 werden für den Juni des Berichtsjahres erfasst. Berichtsjahr ist das dem Zeitpunkt der Erhebung vorangegangene Kalenderjahr oder das letzte abgeschlossene Geschäftsjahr.
 
 ### § 5 — Anschriftenübermittlung
 
-(1) Für die Durchführung der Erhebung nach § 1 Nr. 1 übermitteln den statistischen Ämtern der Länder und dem Statistischen Bundesamt jeweils für deren Zuständigkeitsbereich auf Anforderung Bezeichnung und Anschrift des Auskunftspflichtigen, sofern sie nach § 26 Abs. 3 Satz 1 und 2 zum Angebot der Übermittlung der Angaben für die Schifffahrtsstatistik verpflichtet sind und der Auskunftspflichtige dieses Angebot nicht annimmt.
+(1) Für die Durchführung der Erhebung nach § 1 Nr. 1 übermitteln den statistischen Ämtern der Länder und dem Statistischen Bundesamt jeweils für deren Zuständigkeitsbereich auf Anforderung
 
-1.
+1. die natürlichen Personen und die juristischen Personen des öffentlichen und privaten Rechts, welche die Häfen verwalten,
 
-2.
+2. die Betreiber der in den Häfen vorhandenen Umschlagseinrichtungen,
 
-3.
+3. die Betreiber der in den Häfen vorhandenen Einrichtungen zur Personenabfertigung,
 
-4.
+4. die Grenzzollstellen,
 
-5.
+5. die Wasserstraßen- und Schifffahrtsverwaltung des Bundes
+
+Bezeichnung und Anschrift des Auskunftspflichtigen, sofern sie nach § 26 Abs. 3 Satz 1 und 2 zum Angebot der Übermittlung der Angaben für die Schifffahrtsstatistik verpflichtet sind und der Auskunftspflichtige dieses Angebot nicht annimmt.
 
 (2) Für die Durchführung der Erhebung nach § 1 Nr. 2 übermitteln dem Statistischen Bundesamt auf Anforderung
 
-1.
+1. die Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation Name und Anschrift von Binnenschifffahrt betreibenden Unternehmen,
 
-2.
+2. die nach § 9 Abs. 1 des Binnenschifffahrtsaufgabengesetzes zuständige Stelle Name und Anschrift derjenigen Eigentümer von Binnenschiffen, die ihren Geschäftssitz im Geltungsbereich dieses Gesetzes haben; dieses Gesetz ist in der Fassung der Bekanntmachung vom 4. August 1986 (BGBl. I S. 1270), das zuletzt durch Artikel 3 des Gesetzes vom 17. Dezember 1999 (BGBl. I S. 2452) geändert worden ist, in der jeweils geltenden Fassung anzuwenden,
 
-3.
+3. die Generaldirektion Wasserstraßen und Schifffahrt Name und Anschrift der inländischen Eigentümer der geeichten Schiffe,
 
-4.
+4. die Vermieter von Binnenschiffen Name und Anschrift derjenigen Mieter oder Pächter, die ihren Geschäftssitz im Geltungsbereich dieses Gesetzes haben.
 
 ## Abschnitt 3: Statistik des Güterkraftverkehrs
 
@@ -119,59 +176,59 @@ d)
 
 (2) Die Erhebung nach § 1 Nr. 4 erfasst den gewerblichen Güterkraftverkehr und den Werkverkehr. Sie erstreckt sich auf eine repräsentative Auswahl von höchstens 10 vom Hundert der Unternehmen, die Güterkraftverkehr als Haupt-, Neben- oder Hilfstätigkeit ausüben und die Lastkraftfahrzeuge mit mehr als 3,5 Tonnen zulässigem Gesamtgewicht einsetzen. Auswahlgrundlage für die Erhebung ist:
 
-1.
+1. für den gewerblichen Güterkraftverkehr die Unternehmensdatei nach § 15 des Güterkraftverkehrsgesetzes,
 
-2.
+2. für den Werkverkehr die Werkverkehrsdatei nach § 15a des Güterkraftverkehrsgesetzes.
 
 ### § 7 — Güterkraftverkehrsstatistik
 
 (1) Die Erhebung nach § 1 Nr. 3 erfasst laufend folgende Erhebungsmerkmale:
 
-1.
+1. für die Fahrzeuge:
 
-a)
+a) Alter des Kraftfahrzeuges (Lastkraftwagen oder Sattelzugmaschinen) in Jahren (seit der ersten Zulassung),
 
-b)
+b) zulässiges Gesamtgewicht und Nutzlast in 100 Kilogramm,
 
-c)
+c) Motorleistung,
 
-d)
+d) Radachsenkonfiguration (Zahl der Achsen),
 
-e)
+e) Fahrzeug- und Aufbauart,
 
-f)
+f) Bundesland der Zulassung,
 
-g)
+g) Wirtschaftszweig des Fahrzeughalters,
 
-h)
+h) Einsetzbarkeit im Kombinierten Verkehr,
 
-i)
+i) Schadstoffemissionen nach Emissionsklassen;
 
-2.
+2. für sämtliche im Berichtszeitraum beginnenden Fahrten bis zu ihrem Fahrtende:
 
-a)
+a) Verkehrsart,
 
-b)
+b) Stand des Kilometerzählers am Anfang und am Ende des Berichtszeitraumes,
 
-c)
+c) Art des beförderten Gutes,
 
-d)
+d) bei der Beförderung gefährlicher Güter die Gefahrklasse gemäß der Richtlinie 2008/68/EG des Europäischen Parlaments und des Rates vom 24. September 2008 über die Beförderung gefährlicher Güter im Binnenland (ABl. L 260 vom 30.9.2008, S. 13), die zuletzt durch die Delegierte Richtlinie (EU) 2022/2407 der Kommission vom 20. September 2022 zur Anpassung der Anhänge der Richtlinie 2008/68/ EG des Europäischen Parlaments und des Rates an den wissenschaftlichen und technischen Fortschritt (ABl. L 317 vom 9.12.2022, S. 64) geändert worden ist,
 
-e)
+e) Gewicht des Gutes (Bruttogewicht in 100 Kilogramm je Güterart),
 
-f)
+f) bei Leerfahrten Ort und Staat des Fahrtantritts und -endes sowie die zurückgelegte Entfernung,
 
-g)
+g) bei Ladungsfahrten für jede Be- und Entladestelle jeweils Ort und Staat sowie die zwischen den jeweiligen Orten zurückgelegte Entfernung,
 
-h)
+h) Stelle (Ort und Staat) der Verladung und Abladung des Güterkraftfahrzeuges (Lastkraftwagen, Lastzug, Sattelkraftfahrzeug) oder seiner Bestandteile (Anhänger, Sattelauflieger, Wechselaufbau) oder Ladeeinheit (Container, Wechselbehälter) auf ein anderes und von einem anderen Transportmittel sowie die Art des Transportmittels,
 
-i)
+i) Frachtart,
 
-j)
+j) Auslastungsgrad des Rauminhalts,
 
-k)
+k) im Transit durchquerte Länder und
 
-l)
+l) Begründung bei Nichteinsatz des Fahrzeugs.
 
 (2) Berichtszeitraum der Erhebung ist die Halbwoche von Sonntag 22.00 Uhr bis Mittwoch 24.00 Uhr und von Donnerstag 0.00 Uhr bis Sonntag 22.00 Uhr.
 
@@ -179,21 +236,21 @@ l)
 
 (1) Für die Erhebung nach § 1 Nr. 4 werden jährlich folgende Erhebungsmerkmale erfasst:
 
-1.
+1. für das Unternehmen:
 
-a)
+a) (weggefallen)
 
-b)
+b) wirtschaftliche Tätigkeit und deren Schwerpunkt,
 
-c)
+c) Beteiligung am Güterkraftverkehr nach Verkehrsarten und Hauptverkehrsbeziehungen,
 
-d)
+d) (weggefallen)
 
-e)
+e) (weggefallen)
 
-2.
+2. Zahl der Fahrzeuge zur Güterbeförderung, ausgenommen Personenkraftwagen, nach Fahrzeug- und Aufbauarten sowie deren Nutzlast und zulässiges Gesamtgewicht;
 
-3.
+3. Zahl der im Güterkraftverkehr Beschäftigten nach Stellung im Beruf und Art der ausgeübten Tätigkeit.
 
 (2) Die Erhebung wird, beginnend mit dem Jahr 2010, alle fünf Jahre nach dem Stand des letzten Werktages im Oktober (Zeitpunkt der Erhebung) durchgeführt. Dies gilt nicht für die Erhebungsmerkmale nach Absatz 1 Nr. 1 Buchstabe b. Diese werden jeweils für das dem Zeitpunkt der Erhebung vorangegangene Kalenderjahr oder das letzte abgeschlossene Geschäftsjahr erhoben.
 
@@ -201,9 +258,9 @@ e)
 
 (1) Zur Durchführung der Güterkraftverkehrsstatistik nach § 1 Nr. 3 übermittelt
 
-1.
+1. das Kraftfahrt-Bundesamt aus dem Zentralen Fahrzeugregister die amtlichen Kennzeichen der im Stichprobenverfahren ermittelten Lastkraftfahrzeuge sowie die Namen und Anschriften der Fahrzeughalter an die für die Güterkraftverkehrsstatistik zuständige Stelle im Kraftfahrt-Bundesamt;
 
-2.
+2. die für die Güterkraftverkehrsstatistik zuständige Stelle im Kraftfahrt-Bundesamt die von den Unternehmen mitgeteilten amtlichen Kennzeichen der Lastkraftfahrzeuge und der Kraftfahrzeuganhänger an das Zentrale Fahrzeugregister des Kraftfahrt-Bundesamtes, das dieser Stelle die anhand der Kennzeichen aus dem Zentralen Fahrzeugregister ermittelten fahrzeugbezogenen Merkmale nach § 7 Abs. 1 Nr. 1 mitteilt.
 
 (2) Zur Durchführung der Unternehmensstatistik des Güterkraftverkehrs nach § 1 Nr. 4 übermittelt die im Bundesamt für Logistik und Mobilität zuständige Stelle die von den Unternehmen des gewerblichen Güterkraftverkehrs und des Werkverkehrs mitgeteilten amtlichen Kennzeichen der Lastkraftfahrzeuge und Kraftfahrzeuganhänger dem Zentralen Fahrzeugregister des Kraftfahrt-Bundesamtes, das an diese Stelle die anhand der Kennzeichen aus dem Zentralen Fahrzeugregister ermittelten fahrzeugbezogenen Merkmale nach § 8 Abs. 1 Nr. 2 mitteilt.
 
@@ -225,29 +282,33 @@ e)
 
 (1) Die Erhebung nach § 1 Nr. 5 zum gewerblichen Luftverkehr erfasst auf Flugplätzen mit mehr als 150.000 Fluggasteinheiten im Vorjahr bei Start und Landung laufend folgende Erhebungsmerkmale:
 
-1.
+1. für das Luftfahrzeug:
 
-2.
+Halter, Muster und Kennzeichen sowie angebotene Sitzplatz- und Nutzlastkapazität,
 
-3.
+2. für den Flug:
 
-a)
+Flugnummer, Datum, Flugweg und Flugart,
 
-b)
+3. für die Fluggäste:
 
-4.
+a) Zahl der ein- oder aussteigenden sowie der durchreisenden Fluggäste,
 
-a)
+b) Streckenherkunfts-, Streckenziel- und Endzielflugplätze der ein- oder aussteigenden Fluggäste,
 
-b)
+4. für die Fracht- und Postgüter:
+
+a) Bruttogewicht der ein- oder ausgeladenen sowie der durchgehenden Fracht- und Postgüter,
+
+b) Herkunfts- und Zielflugplätze der ein- oder ausgeladenen Fracht- und Postgüter.
 
 (2) Die Erhebung nach § 1 Nr. 5 zum gewerblichen Luftverkehr erfasst auf Flugplätzen mit bis zu 150.000 Fluggasteinheiten im Vorjahr jährlich folgende Erhebungsmerkmale:
 
-1.
+1. Zahl der Starts und Landungen von Luftfahrzeugen nach Flugarten und Luftfahrzeugmustern,
 
-2.
+2. Zahl der ein- und aussteigenden Fluggäste,
 
-3.
+3. Bruttogewicht der ein- und ausgeladenen Fracht- und Postgüter.
 
 (3) Die Erhebung nach § 1 Nr. 5 zum Werkverkehr und zum sonstigen nichtgewerblichen Luftverkehr erfasst auf allen Flugplätzen jährlich die Zahl der Starts und Landungen von Luftfahrzeugen nach Flugarten und Luftfahrzeugmustern.
 
@@ -255,13 +316,13 @@ b)
 
 (1) Die Erhebung nach § 1 Nr. 6 erfasst jährlich folgende Erhebungsmerkmale:
 
-1.
+1. wirtschaftliche Tätigkeit und Schwerpunkt der wirtschaftlichen Tätigkeit des Unternehmens,
 
-2.
+2. Zahl der verfügbaren Luftfahrzeuge nach Luftfahrzeugmuster und Startgewicht,
 
-3.
+3. Zahl der in der Luftfahrt Beschäftigten nach Stellung im Beruf und Art der ausgeübten Tätigkeit,
 
-4.
+4. Umsatz aus Luftverkehrstätigkeiten nach Arten.
 
 (2) Die Erhebungsmerkmale nach Absatz 1 Nr. 1 bis 3 werden nach dem Stand vom 30. Juni des Berichtsjahres, die Erhebungsmerkmale nach Absatz 1 Nr. 4 werden für das Berichtsjahr erfasst.
 
@@ -273,26 +334,27 @@ Berichtsjahr für die jährlichen Erhebungen nach § 1 Nr. 5 und 6 ist das dem Z
 
 Für die Durchführung der Erhebung nach § 1 Nr. 6 übermitteln das Luftfahrt-Bundesamt und die auf Landesebene zuständigen Behörden auf Anforderung dem Statistischen Bundesamt Namen und Anschriften von Luftverkehr betreibenden Unternehmen.
 
-## Abschnitt 5: Statistik des Schienenverkehrs und des
-gewerblichen Straßen-Personenverkehrs
+## Abschnitt 5: Statistik des Schienenverkehrs und des gewerblichen Straßen-Personenverkehrs
 
 ### § 16 — Erhebungsbereich
 
-(1) Die Erhebung nach § 1 Nr. 7 wird durchgeführt bei Unternehmen, die als Betriebsführer oder beauftragte Beförderer öffentlichen Personennahverkehr mit Eisenbahnen oder Straßenbahnen (Schienennahverkehr) oder Personennah- oder Personenfernverkehr mit Omnibussen betreiben, und zwar bei Ausgenommen von der Erhebung sind Unternehmen, die ausschließlich freigestellten Schülerverkehr gemäß § 1 Satz 1 Nummer 4 Buchstabe d der Freistellungs-Verordnung betreiben. Für Unternehmen, die ausschließlich Omnibusverkehr betreiben und die nach einer Erhebung gemäß § 17 Absatz 3 neugegründet werden, wird das Erreichen der Schwellenwerte gemäß Satz 1 Nummer 1 und 2 durch eine Vorbefragung ermittelt. Ob die Schwellenwerte nach Satz 1 Nr. 1 und 2 erreicht sind, beurteilt sich nach den Ergebnissen der Erhebung nach Satz 1 Nr. 3.
+(1) Die Erhebung nach § 1 Nr. 7 wird durchgeführt bei Unternehmen, die als Betriebsführer oder beauftragte Beförderer öffentlichen Personennahverkehr mit Eisenbahnen oder Straßenbahnen (Schienennahverkehr) oder Personennah- oder Personenfernverkehr mit Omnibussen betreiben, und zwar bei
 
-1.
+1. Unternehmen, die mindestens 250.000 Fahrgäste im Jahr befördert haben, sowie allen Unternehmen mit gewerblichem Schienennahverkehr nach § 17 Abs. 1,
 
-2.
+2. höchstens 2.500 Unternehmen, die weniger als 250.000 Fahrgäste im Jahr befördert haben, nach § 17 Abs. 2,
 
-3.
+3. allen Unternehmen nach § 17 Abs. 3.
+
+Ausgenommen von der Erhebung sind Unternehmen, die ausschließlich freigestellten Schülerverkehr gemäß § 1 Satz 1 Nummer 4 Buchstabe d der Freistellungs-Verordnung betreiben. Für Unternehmen, die ausschließlich Omnibusverkehr betreiben und die nach einer Erhebung gemäß § 17 Absatz 3 neugegründet werden, wird das Erreichen der Schwellenwerte gemäß Satz 1 Nummer 1 und 2 durch eine Vorbefragung ermittelt. Ob die Schwellenwerte nach Satz 1 Nr. 1 und 2 erreicht sind, beurteilt sich nach den Ergebnissen der Erhebung nach Satz 1 Nr. 3.
 
 (2) Die Erhebung nach § 1 Nr. 8 wird durchgeführt bei Unternehmen, die Schienen-Personenfernverkehr betreiben.
 
 (3) Die Erhebung nach § 1 Nr. 9 wird durchgeführt bei Unternehmen, die Güterverkehr auf dem inländischen Schienennetz des öffentlichen Verkehrs betreiben, und zwar bei
 
-1.
+1. Unternehmen, die im Vorjahr eine Beförderungsleistung von mindestens 10 Millionen Tonnenkilometer insgesamt oder 1 Million Tonnenkilometer im kombinierten Verkehr erbracht haben, nach § 19 Abs. 1 und 3,
 
-2.
+2. Unternehmen, die im Vorjahr eine Beförderungsleistung von weniger als 10 Millionen Tonnenkilometer insgesamt oder 1 Million Tonnenkilometer im kombinierten Verkehr erbracht haben, nach § 19 Abs. 2 und 3.
 
 (4) Die Erhebung nach § 1 Nummer 10 wird durchgeführt bei Unternehmen, die Schienenstrecken des öffentlichen Verkehrs betreiben.
 
@@ -304,39 +366,41 @@ gewerblichen Straßen-Personenverkehrs
 
 (1) Die Erhebung nach § 1 Nr. 7 in Verbindung mit § 16 Abs. 1 Satz 1 Nr. 1 erfasst folgende Erhebungsmerkmale:
 
-1.
+1. vierteljährlich:
 
-2.
+Zahl der Fahrgäste und Beförderungsleistung im Schienennahverkehr nach Art des Verkehrsmittels und im Liniennah- und Linienfernverkehr mit Omnibussen;
 
-a)
+2. jährlich:
 
-b)
+a) Land des Unternehmenssitzes und Eigentumsverhältnisse am Unternehmen,
 
-c)
+b) Zahl der Fahrgäste, Beförderungsleistung, Fahrleistung und Beförderungsangebot im Schienen- und Liniennahverkehr nach Art des Verkehrsmittels,
 
-d)
+c) Zahl der Fahrgäste im Ausbildungsverkehr nach Art des Verkehrsmittels und nach Art des Ausbildungsverkehrs,
 
-e)
+d) direkte Beförderungseinnahmen und Einnahmen aus den Beförderungen im Ausbildungsverkehr, die im Schienen- und Liniennahverkehr sowie im freigestellten Omnibusverkehr erfolgen,
 
-f)
+e) Fahrleistung im Auftragsverkehr im Schienen- und Liniennahverkehr nach Art des Verkehrsmittels,
 
-g)
+f) im Verkehr mit Omnibussen nach Linienfernverkehr und Gelegenheitsverkehr die Zahl der Fahrgäste und die Beförderungsleistung nach Hauptverkehrsverbindungen, die Fahrleistung und das Beförderungsangebot nach In- und Ausland,
 
-h)
+g) Zahl der Fahrgäste nach Art der Reisen im Gelegenheitsverkehr,
 
-i)
+h) Beförderungsleistung im Schienen- und Liniennahverkehr nach Ländern,
+
+i) Fahrleistung im Schienen- und Liniennahverkehr nach Kreisen.
 
 (2) Die Erhebung nach § 1 Nr. 7 in Verbindung mit § 16 Abs. 1 Satz 1 Nr. 2 erfasst jährlich die in Absatz 1 Nr. 2 Buchstabe a bis g genannten Erhebungsmerkmale.
 
 (3) Die Erhebung nach § 1 Nr. 7 in Verbindung mit § 16 Abs. 1 Satz 1 Nr. 3 erfasst fünfjährlich die in Absatz 1 Nr. 2 genannten Erhebungsmerkmale und zusätzlich folgende Erhebungsmerkmale:
 
-1.
+1. Linienlängen des Nahverkehrs nach Art des Verkehrsmittels und nach Ländern,
 
-2.
+2. Zahl der Linien des Nahverkehrs nach Art des Verkehrsmittels,
 
-3.
+3. Zahl und Platzkapazität der Schienenfahrzeuge nach Art der Fahrzeuge sowie Zahl und Platzkapazität der Omnibusse nach Einsatzarten,
 
-4.
+4. Zahl der Beschäftigten nach Art des Verkehrsmittels und nach Einsatzarten.
 
 (4) Die Erhebungsmerkmale nach Absatz 1 Nr. 2 Buchstabe a und Absatz 3 werden nach dem Stand vom 31. Dezember des Berichtsjahres erfasst. Die Erhebungen nach Absatz 1 Nr. 2 und Absatz 2 entfallen in den Jahren, in denen die fünfjährliche Erhebung nach Absatz 3 durchgeführt wird.
 
@@ -344,23 +408,25 @@ i)
 
 (1) Die Erhebung nach § 1 Nr. 8 in Verbindung mit § 16 Abs. 2 erfasst folgende Erhebungsmerkmale:
 
-1.
+1. vierteljährlich:
 
-2.
+Zahl der Fahrgäste und Beförderungsleistung;
 
-a)
+2. jährlich:
 
-b)
+a) Land des Unternehmenssitzes und Eigentumsverhältnisse am Unternehmen,
 
-c)
+b) Zahl der Fahrgäste und Beförderungsleistung nach Hauptverkehrsverbindungen, Fahrleistung in Zugkilometern und Beförderungsangebot nach In- und Ausland,
 
-3.
+c) Zahl der Fahrgäste im internationalen Verkehr nach dem Staat des Einstiegs und dem Staat des Ausstiegs;
 
-a)
+3. fünfjährlich:
 
-b)
+a) Zahl und Platzkapazität der Schienenfahrzeuge nach Art der Fahrzeuge,
 
-c)
+b) Zahl der Beschäftigten nach Einsatzart,
+
+c) Zahl der Fahrgäste nach Ein- und Aussteigeregion nach der NUTS-2-Regionalgliederung von Anhang I der Verordnung (EG) Nr. 1059/2003 des Europäischen Parlaments und des Rates vom 26. Mai 2003 über die Schaffung einer gemeinsamen Klassifikation der Gebietseinheiten für die Statistik (NUTS) (ABl. EU Nr. L 154 S. 1) in der jeweils geltenden Fassung.
 
 (2) Die Erhebungsmerkmale nach Absatz 1 Nr. 2 Buchstabe a sowie Nr. 3 Buchstabe a und b werden nach dem Stand vom 31. Dezember des Berichtsjahres erfasst.
 
@@ -368,63 +434,69 @@ c)
 
 (1) Die Erhebung nach § 1 Nr. 9 in Verbindung mit § 16 Abs. 3 Nr. 1 erfasst folgende Erhebungsmerkmale:
 
-1.
+1. monatlich:
 
-a)
+a) beförderte Güter (ohne kombinierten Verkehr) nach Menge, Beförderungsleistung, Güterart und Stelle der Be- und Entladung,
 
-b)
+b) beförderte Güter im kombinierten Verkehr nach Menge, Beförderungsleistung, Art der Ladeeinheit und Stelle der Be- und Entladung,
 
-c)
+c) beförderte Ladeeinheiten des kombinierten Verkehrs nach Anzahl, Art, Ladezustand sowie Stelle der Be- und Entladung;
 
-2.
+2. jährlich:
 
-a)
+a) beförderte Güter nach Menge, Beförderungsleistung und Art der Beförderung (Ganzzug, Waggonladung),
 
-b)
+b) beförderte Gefahrgüter nach Menge, Beförderungsleistung, Gefahrgutklassen und Hauptverkehrsverbindungen,
 
-c)
+c) Fahrleistung in Zugkilometern,
 
-d)
+d) Land des Unternehmenssitzes und Eigentumsverhältnisse am Unternehmen.
 
 (2) Die Erhebung nach § 1 Nr. 9 in Verbindung mit § 16 Abs. 3 Nr. 2 erfasst jährlich folgende Erhebungsmerkmale:
 
-1.
+1. beförderte Güter ohne kombinierten Verkehr und im kombinierten Verkehr jeweils nach Menge, Beförderungsleistung und Hauptverkehrsverbindungen,
 
-2.
+2. Land des Unternehmenssitzes und Eigentumsverhältnisse am Unternehmen.
 
 (3) Die Erhebung nach § 1 Nr. 9 in Verbindung mit § 16 Abs. 3 Nr. 1 und 2 erfasst fünfjährlich folgende Erhebungsmerkmale:
 
-1.
+1. Zahl und Ladekapazität der Fahrzeuge nach Art der Fahrzeuge,
 
-2.
+2. Zahl der Beschäftigten nach Einsatzart.
 
 (4) Die Erhebungsmerkmale nach Absatz 1 Nr. 2 Buchstabe d, Absatz 2 Nr. 2 und Absatz 3 werden nach dem Stand vom 31. Dezember des Berichtsjahres erfasst.
 
 ### § 20 — Schieneninfrastrukturstatistik
 
-Die Erhebung nach § 1 Nr. 10 in Verbindung mit § 16 Abs. 4 erfasst folgende Erhebungsmerkmale: Die Erhebungsmerkmale werden nach dem Stand vom 31. Dezember des Berichtsjahres erfasst.
+Die Erhebung nach § 1 Nr. 10 in Verbindung mit § 16 Abs. 4 erfasst folgende Erhebungsmerkmale:
 
-1.
+1. jährlich:
 
-2.
+Länge der im Berichtsjahr in Betrieb genommenen neu gebauten oder reaktivierten Strecken sowie der stillgelegten Strecken nach Art der Betriebsordnung, Gleise oder Spuren und nach Ländern;
 
-a)
+2. fünfjährlich:
 
-b)
+a) Zahl der Streckenübergänge nach Art der Übergänge und Ländern,
 
-c)
+b) Zahl der Bahnhöfe, Haltestellen und Haltepunkte des Schienen-Personenverkehrs nach Art der Betriebsordnung der Strecken und Ländern,
 
-d)
+c) Zahl der Bahnübergänge nach der Eisenbahn-Bau- und Betriebsordnung vom 8. Mai 1967 (BGBl. 1967 II S. 1563), zuletzt geändert durch Artikel 7 des Gesetzes vom 21. Juni 2002 (BGBl. I S. 2191), in der jeweils geltenden Fassung, nach Art der kreuzenden Straßen und Wege, Art der Sicherung, nach Ortslage und Ländern,
 
-e)
+d) Länge des Streckenbestandes nach der Spurbreite, Art des Bahnkörpers, zulässiger Geschwindigkeit des Zugverkehrs und Art der verkehrlichen Nutzung,
+
+e) Länge des Strecken-, Gleis- und Spurbestandes nach Art der Betriebsordnung, Elektrifizierung, Gleise und Spuren und nach Ländern.
+
+Die Erhebungsmerkmale werden nach dem Stand vom 31. Dezember des Berichtsjahres erfasst.
 
 ### § 21 — Schienenverkehrsunfallstatistik
 
-Die Erhebung nach § 1 Nr. 11 in Verbindung mit § 16 Absatz 5 erfasst jährlich für Verkehrsunfälle auf Schienenstrecken des öffentlichen Verkehrs, an denen mindestens ein bewegtes - beim Zusammenprall auch haltendes - Schienenfahrzeug im Fahrbetrieb beteiligt war, folgende Erhebungsmerkmale: Zusätzlich wird die Zahl der Unfälle erfasst, die durch Brand ausgelöst wurden (wie z. B. durch Selbstentzündung) und keine Verkehrsunfälle darstellen.
+Die Erhebung nach § 1 Nr. 11 in Verbindung mit § 16 Absatz 5 erfasst jährlich für Verkehrsunfälle auf Schienenstrecken des öffentlichen Verkehrs, an denen mindestens ein bewegtes - beim Zusammenprall auch haltendes - Schienenfahrzeug im Fahrbetrieb beteiligt war, folgende Erhebungsmerkmale:
 
-1.
+1. Zahl der Unfälle mit Personen- oder Sachschaden und Zahl der Verunglückten nach Art des Schienenverkehrsmittels und nach der Unfallart; Zahl der Verunglückten auch nach der Verletzungsschwere und mit Todesfolge (Getötete), nach dem Personenkreis und nach der Art der Verkehrsbeteiligung,
 
-2.
+2. Zahl der Unfälle beim Transport gefährlicher Güter nach Unfällen mit Personen- oder Sachschaden; Zahl der Unfälle mit Gefahrgutaustritt auch nach der Unfallart.
+
+Zusätzlich wird die Zahl der Unfälle erfasst, die durch Brand ausgelöst wurden (wie z. B. durch Selbstentzündung) und keine Verkehrsunfälle darstellen.
 
 ### § 22 — Statistik der Verkehrsströme im Eisenbahnnetz
 
@@ -434,11 +506,11 @@ Die Erhebung nach § 1 Nr. 12 in Verbindung mit § 16 Abs. 5 erfasst fünfjährl
 
 (1) Berichtszeitraum für die Erhebungen nach § 1 Nr. 7 bis 12 ist für die
 
-1.
+1. monatlichen Erhebungen der dem Zeitpunkt der Erhebungen vorangegangene Kalendermonat,
 
-*2.
+*2. vierteljährlichen Erhebungen das dem Zeitpunkt der Erhebung vorangegangene Kalenderquartal,
 
-3.
+3. jährlichen und fünfjährlichen Erhebungen das dem Zeitpunkt der Erhebungen vorangegangene Kalenderjahr oder das vorangegangene Geschäftsjahr.
 
 (2) Die fünfjährlichen Erhebungen werden erstmals für das Jahr 2005 durchgeführt, mit Ausnahme der Erhebung nach § 16 Abs. 1 Satz 1 Nr. 3 in Verbindung mit § 17 Abs. 3, die erstmals für das Jahr 2004 durchgeführt wird.
 
@@ -454,65 +526,69 @@ Die Erhebung nach § 1 Nr. 12 in Verbindung mit § 16 Abs. 5 erfasst fünfjährl
 
 Hilfsmerkmale der Erhebungen nach § 1 Nr. 1 bis 12 sind:
 
-1.
+1. Name und Rufnummer oder sonstige Kennungen von Telekommunikationsanschlüssen der für Rückfragen zur Verfügung stehenden Person für die Erhebungen nach § 1 Nr. 1 bis 12,
 
-2.
+2. Name und Anschrift des Auskunftspflichtigen für die Erhebungen nach § 1 Nr. 1, 3 bis 5 sowie die Angaben nach § 26 Abs. 2 Satz 1 Nr. 3 zweiter Halbsatz,
 
-3.
+3. Schiffsname und Unterscheidungssignal oder amtliche Schiffsnummer sowie Name und Anschrift der in § 26 Abs. 3 genannten Stellen für die Erhebung nach § 1 Nr. 1,
 
-4.
+4. Name und Anschrift des Unternehmens für die Erhebung nach § 1 Nr. 2 und 6 bis 12,
 
-5.
+5. Name und Anschrift des mittelbaren Fahrzeugbesitzers im Sinne von § 868 des Bürgerlichen Gesetzbuchs für die Erhebung nach § 1 Nr. 3,
 
-6.
+6. Name des Unternehmens und Anschrift des Unternehmenssitzes für die Erhebung nach § 1 Nr. 4,
 
-7.
+7. Datum des Fahrtantritts für die Erhebung nach § 1 Nr. 3,
 
-8.
+8. Postleitzahl des Ortes der Be- und Entladestelle für die Erhebung nach § 1 Nr. 3,
 
-9.
+9. amtliche Kennzeichen der Fahrzeuge zur Güterbeförderung, ausgenommen Personenkraftwagen, für die Erhebungen nach § 1 Nr. 3 und 4.
 
-10.
+10. (weggefallen)
 
 ### § 26 — Auskunftspflicht
 
 (1) Für die Erhebungen nach § 1 besteht hinsichtlich der Erhebungs- und Hilfsmerkmale nach den §§ 3, 4, 7, 8, 12, 13, 17 bis 22 und 25 Auskunftspflicht. Die Angaben zu § 25 Nr. 1 sind freiwillig.
 
-(2) Auskunftspflichtig sind: Werden inländische Verkehre von Unternehmen durchgeführt, die ihren Sitz im Ausland haben, so sind für die Erhebungen nach § 1 Nr. 7, 8, 9 und 11 die für die Abwicklung der Verkehre im Inland verantwortlichen Personen auskunftspflichtig.
+(2) Auskunftspflichtig sind:
 
-1.
+1. für die Erhebung nach § 1 Nr. 1 die Frachtführer, Verfrachter, Schiffsführer, für die Angaben zu § 3 Nr. 3 auch die Absender und Empfänger oder jeweils deren örtlich bevollmächtigter Vertreter,
 
-2.
+2. für die Erhebungen nach § 1 Nr. 2, 4 und 6 die Inhaberinnen oder Inhaber oder die für die Leitung beziehungsweise die für die Geschäftsführung verantwortlichen Personen der Unternehmen,
 
-3.
+3. für die Erhebung nach § 1 Nr. 3 der Fahrzeughalter oder unmittelbare Fahrzeugbesitzer; der Fahrzeughalter und mittelbare Fahrzeugbesitzer im Sinne des § 868 des Bürgerlichen Gesetzbuchs sind verpflichtet, Namen, Anschrift, Rufnummer, sonstige Kennungen von Telekommunikationsanschlüssen des unmittelbaren Fahrzeugbesitzers anzugeben,
 
-4.
+4. für die Erhebung nach § 1 Nr. 5
 
-a)
+a) die in- und ausländischen Luftverkehrsunternehmen, die auf deutschen Flugplätzen landen oder starten, oder jeweils deren bevollmächtigte örtliche Vertreter,
 
-b)
+b) die Führer der Luftfahrzeuge, wenn Luftfahrtunternehmen nicht bestehen oder diese auf dem Flugplatz keine ständige Vertretung unterhalten,
 
-5.
+5. für die Erhebungen nach § 1 Nr. 7 und 8 die Inhaberinnen oder Inhaber oder die für die Leitung beziehungsweise die für die Geschäftsführung verantwortlichen Personen der Unternehmen, die als Betriebsführer oder beauftragte Beförderer öffentliche Personenbeförderung mit Eisenbahnen, Straßenbahnen oder Omnibussen durchführen,
 
-6.
+6. für die Erhebung nach § 1 Nr. 9 die Inhaberinnen oder Inhaber oder die für die Leitung beziehungsweise die für die Geschäftsführung verantwortlichen Personen der Unternehmen, die als Frachtführer oder als ausführendes Schienenverkehrsunternehmen Güterverkehr auf dem inländischen Schienennetz des öffentlichen Verkehrs durchführen,
 
-7.
+7. für die Erhebung nach § 1 Nr. 10 die Inhaberinnen oder Inhaber oder die für die Leitung beziehungsweise die für die Geschäftsführung verantwortlichen Personen der Unternehmen, die Schieneninfrastruktur des öffentlichen Verkehrs im Inland betreiben,
 
-8.
+8. für die Erhebung nach § 1 Nr. 11
 
-a)
+a) die Inhaberinnen oder Inhaber oder die für die Leitung beziehungsweise die für die Geschäftsführung verantwortlichen Personen der Unternehmen, die Schieneninfrastruktur des öffentlichen Verkehrs im Inland betreiben,
 
-b)
+b) für das Erhebungsmerkmal Zahl der Verunglückten mit Todesfolge (Getötete) die Inhaberinnen oder Inhaber oder die für die Leitung beziehungsweise die für die Geschäftsführung verantwortlichen Personen der Unternehmen, die als Betriebsführer oder beauftragte Beförderer öffentliche Personenbeförderung mit Eisenbahnen oder Straßenbahnen beziehungsweise als Frachtführer oder als ausführendes Schienenverkehrsunternehmen Güterverkehr auf dem inländischen Schienennetz des öffentlichen Verkehrs durchführen; die Auskunftspflicht ist erfüllt, wenn sie die Angaben an die Unternehmen weitergeleitet haben, die Schieneninfrastruktur des öffentlichen Verkehrs im Inland betreiben,
 
-9.
+9. für die Erhebung nach § 1 Nr. 12 die Inhaberinnen oder Inhaber oder die für die Leitung beziehungsweise die für die Geschäftsführung verantwortlichen Personen der Unternehmen, die Schieneninfrastruktur der öffentlichen Eisenbahnen im Inland betreiben.
 
-(3) Die natürlichen Personen und juristischen Personen des öffentlichen und privaten Rechts, welche die Häfen und Flugplätze verwalten, sowie für den Bereich des Durchgangsverkehrs in der Binnenschifffahrt die Grenzzollstellen und die Wasserstraßen- und Schifffahrtsverwaltung des Bundes sind verpflichtet, Sind die Auskunftspflichtigen für die in Satz 1 genannten Stellen nicht oder nur mit einem unverhältnismäßig großen Aufwand erreichbar, so können die statistischen Ämter der Länder und das Statistische Bundesamt die Betreiber der in den Häfen vorhandenen Umschlagseinrichtungen oder der Einrichtungen zur Personenabfertigung sowie die Betreiber der auf den Flugplätzen vorhandenen Einrichtungen zur Personen- oder Güterabfertigung zu den in Satz 1 genannten Aufgaben verpflichten. Die in den Sätzen 1 und 2 genannten Stellen können von den dort genannten Pflichten entbunden werden, falls das jeweils für die Erhebung zuständige statistische Amt mit den Auskunftspflichtigen eine Sonderregelung über die Datenübermittlung vereinbart hat.
+Werden inländische Verkehre von Unternehmen durchgeführt, die ihren Sitz im Ausland haben, so sind für die Erhebungen nach § 1 Nr. 7, 8, 9 und 11 die für die Abwicklung der Verkehre im Inland verantwortlichen Personen auskunftspflichtig.
 
-1.
+(3) Die natürlichen Personen und juristischen Personen des öffentlichen und privaten Rechts, welche die Häfen und Flugplätze verwalten, sowie für den Bereich des Durchgangsverkehrs in der Binnenschifffahrt die Grenzzollstellen und die Wasserstraßen- und Schifffahrtsverwaltung des Bundes sind verpflichtet,
 
-2.
+1. die Auskunftspflichtigen auf die Auskunftspflicht für die Erhebungen nach § 1 Nr. 1 und 5 hinzuweisen,
 
-3.
+2. ihnen die Erhebungsunterlagen zur Verfügung zu stellen,
+
+3. ihnen anzubieten, ihre Angaben an die statistischen Ämter der Länder und an das Statistische Bundesamt jeweils für deren Zuständigkeitsbereich zu übermitteln.
+
+Sind die Auskunftspflichtigen für die in Satz 1 genannten Stellen nicht oder nur mit einem unverhältnismäßig großen Aufwand erreichbar, so können die statistischen Ämter der Länder und das Statistische Bundesamt die Betreiber der in den Häfen vorhandenen Umschlagseinrichtungen oder der Einrichtungen zur Personenabfertigung sowie die Betreiber der auf den Flugplätzen vorhandenen Einrichtungen zur Personen- oder Güterabfertigung zu den in Satz 1 genannten Aufgaben verpflichten. Die in den Sätzen 1 und 2 genannten Stellen können von den dort genannten Pflichten entbunden werden, falls das jeweils für die Erhebung zuständige statistische Amt mit den Auskunftspflichtigen eine Sonderregelung über die Datenübermittlung vereinbart hat.
 
 (4) (weggefallen)
 
@@ -540,9 +616,9 @@ b)
 
 (1) Es veröffentlichen
 
-1.
+1. das Kraftfahrt-Bundesamt die Ergebnisse der Erhebung nach § 1 Nr. 3 in Verbindung mit § 7 (Güterkraftverkehrsstatistik),
 
-2.
+2. das Bundesamt für Logistik und Mobilität die Ergebnisse der Erhebung nach § 1 Nr. 4 in Verbindung mit § 8 (Unternehmensstatistik des Güterkraftverkehrs).
 
 (2) Das Statistische Bundesamt veröffentlicht Ergebnisse nach Absatz 1 für verkehrsträgerübergreifende Darstellungen.
 

@@ -2,7 +2,8 @@
 
 **Abkürzung:** LadSchlG
 **Ausfertigungsdatum:** 1956-11-28
-**Stand:** Neugefasst durch Bek. v. 2.6.2003 I 744;
+**Stand:** zuletzt geändert durch Art. 430 V v. 31.8.2015 I 1474
+**Hinweis:** Neugefasst durch Bek. v. 2.6.2003 I 744;
 
 ---
 
@@ -38,6 +39,8 @@ Verkaufsstellen müssen zu folgenden Zeiten für den geschäftlichen Verkehr mit
 
 3. am 24. Dezember, wenn dieser Tag auf einen Werktag fällt, bis 6 Uhr und ab 14 Uhr.
 
+Verkaufsstellen für Bäckerwaren dürfen abweichend von Satz 1 den Beginn der Ladenöffnungszeit an Werktagen auf 5.30 Uhr vorverlegen. Die beim Ladenschluss anwesenden Kunden dürfen noch bedient werden.
+
 ### § 4 — Apotheken
 
 (1) Abweichend von den Vorschriften des § 3 dürfen Apotheken an allen Tagen während des ganzen Tages geöffnet sein. An Werktagen während der allgemeinen Ladenschlusszeiten (§ 3) und an Sonn- und Feiertagen ist nur die Abgabe von Arznei-, Krankenpflege-, Säuglingspflege- und Säuglingsnährmitteln, hygienischen Artikeln sowie Desinfektionsmitteln gestattet.
@@ -69,6 +72,8 @@ Abweichend von den Vorschriften des § 3 dürfen Kioske für den Verkauf von Zei
 1. Verkaufsstellen auf Personenbahnhöfen des Schienenfernverkehrs und
 
 2. Verkaufsstellen innerhalb einer baulichen Anlage, die einen Personenbahnhof des Schienenfernverkehrs mit einem Verkehrsknotenpunkt des Nah- und Stadtverkehrs verbindet,
+
+an Werktagen von 6 bis 22 Uhr geöffnet sein dürfen; sie haben dabei die Größe der Verkaufsfläche auf das für diesen Zweck erforderliche Maß zu begrenzen.
 
 (3) Für Apotheken bleibt es bei den Vorschriften des § 4.
 
@@ -118,6 +123,8 @@ Abweichend von der Vorschrift des § 3 Abs. 1 Nr. 1 dürfen, wenn der 24. Dezemb
 
 3. alle Verkaufsstellen für die Abgabe von Weihnachtsbäumen
 
+während höchstens drei Stunden bis längstens 14 Uhr geöffnet sein.
+
 ### § 16
 
 (weggefallen)
@@ -152,8 +159,7 @@ Abweichend von der Vorschrift des § 3 Abs. 1 Nr. 1 dürfen, wenn der 24. Dezemb
 
 (9) Die Vorschriften der Absätze 1 bis 8 finden auf pharmazeutisch vorgebildete Arbeitnehmer in Apotheken keine Anwendung.
 
-## Vierter Abschnitt: Bestimmungen für einzelne
-Gewerbezweige und für den Marktverkehr
+## Vierter Abschnitt: Bestimmungen für einzelne Gewerbezweige und für den Marktverkehr
 
 ### (XXXX) §§ 18 und 18a — (weggefallen)
 
@@ -215,13 +221,27 @@ Gewerbezweige und für den Marktverkehr
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1. als Inhaber einer Verkaufsstelle oder als Gewerbetreibender im Sinne des § 20a)einer Vorschrift des § 17 Abs. 1 bis 3 über die Beschäftigung an Sonn- und Feiertagen, die Freizeit oder den Ausgleich, b)einer Vorschrift einer Rechtsverordnung nach § 17 Abs. 7 oder § 20 Abs. 4, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, c)einer Vorschrift des § 21 Abs. 1 Nr. 2 über Verzeichnisse oder des § 22 Abs. 3 Nr. 2 über die Einsicht, Vorlage oder Aufbewahrung der Verzeichnisse, einer Vorschrift des § 17 Abs. 1 bis 3 über die Beschäftigung an Sonn- und Feiertagen, die Freizeit oder den Ausgleich, einer Vorschrift einer Rechtsverordnung nach § 17 Abs. 7 oder § 20 Abs. 4, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, einer Vorschrift des § 21 Abs. 1 Nr. 2 über Verzeichnisse oder des § 22 Abs. 3 Nr. 2 über die Einsicht, Vorlage oder Aufbewahrung der Verzeichnisse,
+1. als Inhaber einer Verkaufsstelle oder als Gewerbetreibender im Sinne des § 20
 
-2. als Inhaber einer Verkaufsstellea)einer Vorschrift der §§ 3, 4 Abs. 1 Satz 2, des § 6 Abs. 2, des § 9 Abs. 1 Satz 2, des § 17 Abs. 5 oder einer nach § 4 Abs. 2 Satz 1, § 8 Abs. 2, § 9 Abs. 2 oder nach § 10 oder § 11 erlassenen Rechtsvorschrift über die Ladenschlusszeiten, b)einer sonstigen Vorschrift einer Rechtsverordnung nach § 10 oder § 11, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, c)der Vorschrift des § 21 Abs. 1 Nr. 1 über Auslagen und Aushänge, einer Vorschrift der §§ 3, 4 Abs. 1 Satz 2, des § 6 Abs. 2, des § 9 Abs. 1 Satz 2, des § 17 Abs. 5 oder einer nach § 4 Abs. 2 Satz 1, § 8 Abs. 2, § 9 Abs. 2 oder nach § 10 oder § 11 erlassenen Rechtsvorschrift über die Ladenschlusszeiten, einer sonstigen Vorschrift einer Rechtsverordnung nach § 10 oder § 11, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, der Vorschrift des § 21 Abs. 1 Nr. 1 über Auslagen und Aushänge,
+a) einer Vorschrift des § 17 Abs. 1 bis 3 über die Beschäftigung an Sonn- und Feiertagen, die Freizeit oder den Ausgleich,
+
+b) einer Vorschrift einer Rechtsverordnung nach § 17 Abs. 7 oder § 20 Abs. 4, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
+
+c) einer Vorschrift des § 21 Abs. 1 Nr. 2 über Verzeichnisse oder des § 22 Abs. 3 Nr. 2 über die Einsicht, Vorlage oder Aufbewahrung der Verzeichnisse,
+
+2. als Inhaber einer Verkaufsstelle
+
+a) einer Vorschrift der §§ 3, 4 Abs. 1 Satz 2, des § 6 Abs. 2, des § 9 Abs. 1 Satz 2, des § 17 Abs. 5 oder einer nach § 4 Abs. 2 Satz 1, § 8 Abs. 2, § 9 Abs. 2 oder nach § 10 oder § 11 erlassenen Rechtsvorschrift über die Ladenschlusszeiten,
+
+b) einer sonstigen Vorschrift einer Rechtsverordnung nach § 10 oder § 11, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
+
+c) der Vorschrift des § 21 Abs. 1 Nr. 1 über Auslagen und Aushänge,
 
 3. als Gewerbetreibender im Sinne des § 19 oder des § 20 einer Vorschrift des § 19 Abs. 1, 2 oder des § 20 Abs. 1, 2 über das Feilhalten von Waren im Marktverkehr oder außerhalb einer Verkaufsstelle oder
 
 4. einer Vorschrift des § 22 Abs. 3 Nr. 1 oder Abs. 4 über die Auskunft
+
+zuwiderhandelt.
 
 (2) Die Ordnungswidrigkeit nach Absatz 1 Nr. 1 Buchstabe a und b kann mit einer Geldbuße bis zu zweitausendfünfhundert Euro, die Ordnungswidrigkeit nach Absatz 1 Nr. 1 Buchstabe c und Nr. 2 bis 4 mit einer Geldbuße bis zu fünfhundert Euro geahndet werden.
 

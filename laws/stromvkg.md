@@ -51,11 +51,21 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 17. „Hauptenergieträger“ der an einem Standort in den Anlagen zur Erzeugung elektrischer Energie im mengengewichteten Durchschnitt überwiegend, mindestens zu 51 Prozent eingesetzte Brennstoff,
 
-18. „Höchsterbringungsdauer“ die Zeit in vollen Stunden, die a)eine Stromspeicheranlage oder ein Anlagenpool mit Stromspeicheranlagen längstens in der Lage ist, Strom im Umfang der gebotenen nominalen Leistung in das Netz einzuspeisen,b)eine regelbare Last oder ein Anlagenpool mit regelbaren Lasten längstens in der Lage ist, ihren Wirkleistungsbezug um die gebotene nominale Leistung zu reduzieren, eine Stromspeicheranlage oder ein Anlagenpool mit Stromspeicheranlagen längstens in der Lage ist, Strom im Umfang der gebotenen nominalen Leistung in das Netz einzuspeisen, eine regelbare Last oder ein Anlagenpool mit regelbaren Lasten längstens in der Lage ist, ihren Wirkleistungsbezug um die gebotene nominale Leistung zu reduzieren,
+18. „Höchsterbringungsdauer“ die Zeit in vollen Stunden, die
+
+a) eine Stromspeicheranlage oder ein Anlagenpool mit Stromspeicheranlagen längstens in der Lage ist, Strom im Umfang der gebotenen nominalen Leistung in das Netz einzuspeisen,
+
+b) eine regelbare Last oder ein Anlagenpool mit regelbaren Lasten längstens in der Lage ist, ihren Wirkleistungsbezug um die gebotene nominale Leistung zu reduzieren,
 
 19. „Höchstwert“ der Wert, der bei einer Ausschreibung höchstens als Gebotswert nach § 39 abgegeben werden darf,
 
-20. „installierte Leistung“ die elektrische Wirkleistung in Megawatt mit 3 Nachkommastellen, die die gebotsgegenständliche Anlage bei bestimmungsgemäßem Betrieb ohne zeitliche Einschränkungen unbeschadet kurzfristiger geringfügiger Abweichungen technisch erbringen kann, a)bei einer Erzeugungsanlage, die keine Stromspeicheranlage ist, die Netto-Nennleistung,b)bei einer Stromspeicheranlage die Ausspeiseleistung undc)bei einer regelbaren Last die Stromnetzanschlussleistung, bei einer Erzeugungsanlage, die keine Stromspeicheranlage ist, die Netto-Nennleistung, bei einer Stromspeicheranlage die Ausspeiseleistung und bei einer regelbaren Last die Stromnetzanschlussleistung,
+20. „installierte Leistung“ die elektrische Wirkleistung in Megawatt mit 3 Nachkommastellen, die die gebotsgegenständliche Anlage bei bestimmungsgemäßem Betrieb ohne zeitliche Einschränkungen unbeschadet kurzfristiger geringfügiger Abweichungen technisch erbringen kann,
+
+a) bei einer Erzeugungsanlage, die keine Stromspeicheranlage ist, die Netto-Nennleistung,
+
+b) bei einer Stromspeicheranlage die Ausspeiseleistung und
+
+c) bei einer regelbaren Last die Stromnetzanschlussleistung,
 
 21. „Kapazität“ die Fähigkeit, zur Sicherstellung der Versorgungssicherheit gesicherte elektrische Leistung für das Netz der allgemeinen Versorgung bereitzustellen oder den Verbrauch von elektrischer Energie zu reduzieren,
 
@@ -185,7 +195,15 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 1. kein wirksamer Zuschlag nach diesem Gesetz bestehen und
 
-2. keine Förderung zusätzlich zu einer Zahlung nach diesem Gesetz in Anspruch genommen werden a)nach dem Erneuerbare-Energien-Gesetz oder einer aufgrund des Erneuerbare-Energien-Gesetzes erlassenen Rechtsverordnung,b)nach dem Kraft-Wärme-Kopplungsgesetz oder einer aufgrund des Kraft-Wärme-Kopplungsgesetzes erlassenen Rechtsverordnung oderc)soweit dieselben förderfähigen Kosten wie die nach diesem Gesetz betroffen sind. nach dem Erneuerbare-Energien-Gesetz oder einer aufgrund des Erneuerbare-Energien-Gesetzes erlassenen Rechtsverordnung, nach dem Kraft-Wärme-Kopplungsgesetz oder einer aufgrund des Kraft-Wärme-Kopplungsgesetzes erlassenen Rechtsverordnung oder soweit dieselben förderfähigen Kosten wie die nach diesem Gesetz betroffen sind.
+2. keine Förderung zusätzlich zu einer Zahlung nach diesem Gesetz in Anspruch genommen werden
+
+a) nach dem Erneuerbare-Energien-Gesetz oder einer aufgrund des Erneuerbare-Energien-Gesetzes erlassenen Rechtsverordnung,
+
+b) nach dem Kraft-Wärme-Kopplungsgesetz oder einer aufgrund des Kraft-Wärme-Kopplungsgesetzes erlassenen Rechtsverordnung oder
+
+c) soweit dieselben förderfähigen Kosten wie die nach diesem Gesetz betroffen sind.
+
+Davon unberührt bleibt das Recht eines Bieters, mit der Anlage an einem Kapazitätsmechanismus eines anderen Mitgliedstaats der Europäischen Union teilzunehmen.
 
 (2) Bei einem Gebot für einen Anlagenpool ist Absatz 1 entsprechend für jede Einzelanlage des Anlagenpools anzuwenden.
 
@@ -201,7 +219,19 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 1. an dem zum Stichtag 30. Juni 2026 keine Erzeugungsanlage betrieben wurde oder
 
-2. an dem zum jeweiligen Gebotstermin ausschließlich eine oder mehrere Erzeugungsanlagen betrieben werden, die jeweils eine der folgenden Voraussetzungen erfüllen: a)in der Erzeugungsanlage wurden in den letzten 5 Jahren vor dem jeweiligen Gebotstermin keine gasförmigen Brennstoffe als Hauptenergieträger zur Stromerzeugung eingesetzt,b)für die Erzeugungsanlage wurde die endgültige Stilllegung nach § 13b Absatz 1 Satz 1 des Energiewirtschaftsgesetzes angezeigt und sie war in den letzten 5 Jahren vor dem jeweiligen Gebotstermin wenigstens zeitweise als systemrelevant nach § 13b des Energiewirtschaftsgesetzes ausgewiesen,c)die Erzeugungsanlage wurde am 22. Juli 2026 nach § 13e des Energiewirtschaftsgesetzes als Kapazitätsreserveanlage vorgehalten oderd)in der Erzeugungsanlage, die die Voraussetzungen der Buchstaben b oder c nicht erfüllt, wurden in den letzten 5 Jahren vor dem jeweiligen Gebotstermin gasförmige Brennstoffe als Hauptenergieträger zur Stromerzeugung eingesetzt und aa)die Erzeugungsanlage kann nach Errichtung der gebotsgegenständlichen Anlage zum Zeitpunkt des Abschlusses der vorläufigen Präqualifizierung nach Abschnitt 8 zeitgleich in Volllast mit der gebotsgegenständlichen Anlage weiterbetrieben werden und dabei können beide Anlagen den von ihnen erzeugten elektrischen Strom vollständig zeitgleich in das Netz der allgemeinen Versorgung einspeisen oderbb)die installierte Leistung der Erzeugungsanlage wird zum Zeitpunkt des Abschlusses der vorläufigen Präqualifizierung nach Abschnitt 8 gegenüber dem Stand des 31. Dezember 2025 im Umfang der gebotenen nominalen Leistung erweitert. in der Erzeugungsanlage wurden in den letzten 5 Jahren vor dem jeweiligen Gebotstermin keine gasförmigen Brennstoffe als Hauptenergieträger zur Stromerzeugung eingesetzt, für die Erzeugungsanlage wurde die endgültige Stilllegung nach § 13b Absatz 1 Satz 1 des Energiewirtschaftsgesetzes angezeigt und sie war in den letzten 5 Jahren vor dem jeweiligen Gebotstermin wenigstens zeitweise als systemrelevant nach § 13b des Energiewirtschaftsgesetzes ausgewiesen, die Erzeugungsanlage wurde am 22. Juli 2026 nach § 13e des Energiewirtschaftsgesetzes als Kapazitätsreserveanlage vorgehalten oder in der Erzeugungsanlage, die die Voraussetzungen der Buchstaben b oder c nicht erfüllt, wurden in den letzten 5 Jahren vor dem jeweiligen Gebotstermin gasförmige Brennstoffe als Hauptenergieträger zur Stromerzeugung eingesetzt und aa)die Erzeugungsanlage kann nach Errichtung der gebotsgegenständlichen Anlage zum Zeitpunkt des Abschlusses der vorläufigen Präqualifizierung nach Abschnitt 8 zeitgleich in Volllast mit der gebotsgegenständlichen Anlage weiterbetrieben werden und dabei können beide Anlagen den von ihnen erzeugten elektrischen Strom vollständig zeitgleich in das Netz der allgemeinen Versorgung einspeisen oderbb)die installierte Leistung der Erzeugungsanlage wird zum Zeitpunkt des Abschlusses der vorläufigen Präqualifizierung nach Abschnitt 8 gegenüber dem Stand des 31. Dezember 2025 im Umfang der gebotenen nominalen Leistung erweitert. die Erzeugungsanlage kann nach Errichtung der gebotsgegenständlichen Anlage zum Zeitpunkt des Abschlusses der vorläufigen Präqualifizierung nach Abschnitt 8 zeitgleich in Volllast mit der gebotsgegenständlichen Anlage weiterbetrieben werden und dabei können beide Anlagen den von ihnen erzeugten elektrischen Strom vollständig zeitgleich in das Netz der allgemeinen Versorgung einspeisen oder die installierte Leistung der Erzeugungsanlage wird zum Zeitpunkt des Abschlusses der vorläufigen Präqualifizierung nach Abschnitt 8 gegenüber dem Stand des 31. Dezember 2025 im Umfang der gebotenen nominalen Leistung erweitert.
+2. an dem zum jeweiligen Gebotstermin ausschließlich eine oder mehrere Erzeugungsanlagen betrieben werden, die jeweils eine der folgenden Voraussetzungen erfüllen:
+
+a) in der Erzeugungsanlage wurden in den letzten 5 Jahren vor dem jeweiligen Gebotstermin keine gasförmigen Brennstoffe als Hauptenergieträger zur Stromerzeugung eingesetzt,
+
+b) für die Erzeugungsanlage wurde die endgültige Stilllegung nach § 13b Absatz 1 Satz 1 des Energiewirtschaftsgesetzes angezeigt und sie war in den letzten 5 Jahren vor dem jeweiligen Gebotstermin wenigstens zeitweise als systemrelevant nach § 13b des Energiewirtschaftsgesetzes ausgewiesen,
+
+c) die Erzeugungsanlage wurde am 22. Juli 2026 nach § 13e des Energiewirtschaftsgesetzes als Kapazitätsreserveanlage vorgehalten oder
+
+d) in der Erzeugungsanlage, die die Voraussetzungen der Buchstaben b oder c nicht erfüllt, wurden in den letzten 5 Jahren vor dem jeweiligen Gebotstermin gasförmige Brennstoffe als Hauptenergieträger zur Stromerzeugung eingesetzt und
+
+aa) die Erzeugungsanlage kann nach Errichtung der gebotsgegenständlichen Anlage zum Zeitpunkt des Abschlusses der vorläufigen Präqualifizierung nach Abschnitt 8 zeitgleich in Volllast mit der gebotsgegenständlichen Anlage weiterbetrieben werden und dabei können beide Anlagen den von ihnen erzeugten elektrischen Strom vollständig zeitgleich in das Netz der allgemeinen Versorgung einspeisen oder
+
+bb) die installierte Leistung der Erzeugungsanlage wird zum Zeitpunkt des Abschlusses der vorläufigen Präqualifizierung nach Abschnitt 8 gegenüber dem Stand des 31. Dezember 2025 im Umfang der gebotenen nominalen Leistung erweitert.
 
 (4) In den Ausschreibungen sind Gebote für Anlagenpools nur zulässig, wenn sämtliche Anlagen des Anlagenpools Erzeugungsanlagen sind und derselben Technologieklasse nach Anlage 3 bei Ausschreibungen für Erzeugungskapazitäten und nach Anlage 4 bei Ausschreibungen für Langzeitkapazitäten angehören. Kleinanlagenpools können an den Ausschreibungen für Langzeitkapazitäten und Erzeugungskapazitäten nicht teilnehmen.
 
@@ -275,9 +305,17 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 Für eine grenzüberschreitende Teilnahme an den Ausschreibungen ist erforderlich, dass
 
-1. im Fall einer Anlage nach § 18 Absatz 1 Nummer 1 a)ein Betreiber von Übertragungsnetzen mit Regelzonenverantwortung nach § 3 Nummer 17 des Energiewirtschaftsgesetzes die Bilanzkreiskoordinierung wahrnimmt, oderb)eine Vereinbarung nach Nummer 2 Buchstabe a besteht. ein Betreiber von Übertragungsnetzen mit Regelzonenverantwortung nach § 3 Nummer 17 des Energiewirtschaftsgesetzes die Bilanzkreiskoordinierung wahrnimmt, oder eine Vereinbarung nach Nummer 2 Buchstabe a besteht.
+1. im Fall einer Anlage nach § 18 Absatz 1 Nummer 1
 
-2. im Fall einer Anlage nach § 18 Absatz 1 Nummer 2 a)eine vertragliche Vereinbarung der Übertragungsnetzbetreiber mit Regelzonenverantwortung nach § 3 Nummer 17 des Energiewirtschaftsgesetzes mit dem am Standort der Anlage zuständigen Übertragungsnetzbetreiber über die Teilnahme von Anlagen an Ausschreibungen nach diesem Gesetz besteht undb)ausreichend Eintrittskapazität für die Teilnahme zur Verfügung steht. eine vertragliche Vereinbarung der Übertragungsnetzbetreiber mit Regelzonenverantwortung nach § 3 Nummer 17 des Energiewirtschaftsgesetzes mit dem am Standort der Anlage zuständigen Übertragungsnetzbetreiber über die Teilnahme von Anlagen an Ausschreibungen nach diesem Gesetz besteht und ausreichend Eintrittskapazität für die Teilnahme zur Verfügung steht.
+a) ein Betreiber von Übertragungsnetzen mit Regelzonenverantwortung nach § 3 Nummer 17 des Energiewirtschaftsgesetzes die Bilanzkreiskoordinierung wahrnimmt, oder
+
+b) eine Vereinbarung nach Nummer 2 Buchstabe a besteht.
+
+2. im Fall einer Anlage nach § 18 Absatz 1 Nummer 2
+
+a) eine vertragliche Vereinbarung der Übertragungsnetzbetreiber mit Regelzonenverantwortung nach § 3 Nummer 17 des Energiewirtschaftsgesetzes mit dem am Standort der Anlage zuständigen Übertragungsnetzbetreiber über die Teilnahme von Anlagen an Ausschreibungen nach diesem Gesetz besteht und
+
+b) ausreichend Eintrittskapazität für die Teilnahme zur Verfügung steht.
 
 ## Unterabschnitt 1: Aggregation
 
@@ -361,7 +399,13 @@ Für eine grenzüberschreitende Teilnahme an den Ausschreibungen ist erforderlic
 
 (1) Der Antrag auf vollständige oder vorläufige Präqualifizierung muss folgende Angaben zum Bieter enthalten:
 
-1. Name und, sofern vorhanden, Firma nach dem Handelsgesetzbuch, Anschrift, Telefonnummer und E‑Mail-Adresse des Bieters; dabei sind, sofern der Bieter keine natürliche Person ist, auch anzugeben a)dessen Unternehmenssitz,b)der Name einer natürlichen Person, die zur Kommunikation mit den Übertragungsnetzbetreibern und der Bundesnetzagentur und zur Vertretung des Bieters für alle Handlungen nach diesem Gesetz bevollmächtigt ist, undc)alle Unionsfremden nach § 2 Absatz 19 des Außenwirtschaftsgesetzes vom 6. Juni 2013 (BGBl. I S. 1482), das zuletzt durch Artikel 1 des Gesetzes vom 3. Februar 2026 (BGBl. 2026 I Nr. 27) geändert worden ist, in der jeweils geltenden Fassung, die an dem Bieter, an dem Betreiber der gebotsgegenständlichen Anlage oder an der gebotsgegenständlichen Anlage unmittelbar oder mittelbar einen Anteil von 25 Prozent der Stimmrechte oder mehr halten, dessen Unternehmenssitz, der Name einer natürlichen Person, die zur Kommunikation mit den Übertragungsnetzbetreibern und der Bundesnetzagentur und zur Vertretung des Bieters für alle Handlungen nach diesem Gesetz bevollmächtigt ist, und alle Unionsfremden nach § 2 Absatz 19 des Außenwirtschaftsgesetzes vom 6. Juni 2013 (BGBl. I S. 1482), das zuletzt durch Artikel 1 des Gesetzes vom 3. Februar 2026 (BGBl. 2026 I Nr. 27) geändert worden ist, in der jeweils geltenden Fassung, die an dem Bieter, an dem Betreiber der gebotsgegenständlichen Anlage oder an der gebotsgegenständlichen Anlage unmittelbar oder mittelbar einen Anteil von 25 Prozent der Stimmrechte oder mehr halten,
+1. Name und, sofern vorhanden, Firma nach dem Handelsgesetzbuch, Anschrift, Telefonnummer und E‑Mail-Adresse des Bieters; dabei sind, sofern der Bieter keine natürliche Person ist, auch anzugeben
+
+a) dessen Unternehmenssitz,
+
+b) der Name einer natürlichen Person, die zur Kommunikation mit den Übertragungsnetzbetreibern und der Bundesnetzagentur und zur Vertretung des Bieters für alle Handlungen nach diesem Gesetz bevollmächtigt ist, und
+
+c) alle Unionsfremden nach § 2 Absatz 19 des Außenwirtschaftsgesetzes vom 6. Juni 2013 (BGBl. I S. 1482), das zuletzt durch Artikel 1 des Gesetzes vom 3. Februar 2026 (BGBl. 2026 I Nr. 27) geändert worden ist, in der jeweils geltenden Fassung, die an dem Bieter, an dem Betreiber der gebotsgegenständlichen Anlage oder an der gebotsgegenständlichen Anlage unmittelbar oder mittelbar einen Anteil von 25 Prozent der Stimmrechte oder mehr halten,
 
 2. Zahlungsdaten, bestehend aus der internationalen Bankleitzahl und der internationalen Bankkontonummer, Anschrift und E-Mail-Adresse für Rechnungen und Gutschriften sowie die Steueridentifikationsnummer des Bieters,
 
@@ -419,6 +463,16 @@ Für eine grenzüberschreitende Teilnahme an den Ausschreibungen ist erforderlic
 
 3. die Bestätigung, dass jede Anlage des Anlagenpools über ein intelligentes Messsystem nach § 21 Absatz 2 verfügt.
 
+Abweichend von Satz 1 sind bei einem Kleinanlagenpool die Absätze 1 und 2 mit den folgenden Maßgaben anzuwenden:
+
+1. die Angaben nach Absatz 1 Nummer 2, 5, 6, 10 und 12 sind nicht erforderlich,
+
+2. die Zuordnung nach Absatz 1 Nummer 3 zu einer Technologieklasse nach Anlage 3 hat für jede Einzelanlage zu erfolgen unter Angabe und Nachweis der installierten Leistung der Gesamtheit der einer Technologieklasse zugeordneten Einzelanlagen sowie, sofern Stromspeicheranlagen Teil des Anlagenpools sind, der Speicherkapazität der Gesamtheit der Stromspeicheranlagen,
+
+3. die Angabe nach Absatz 1 Nummer 4 hat einheitlich für den Kleinanlagenpool mit dem entsprechenden Nachweis nach Absatz 2 Satz 3 zu erfolgen,
+
+4. der Nachweis nach Absatz 2 Satz 2 für die Angabe in Absatz 1 Nummer 11 kann durch ein einheitliches Gutachten für den Kleinanlagenpool erbracht werden.
+
 ### § 29 — Angaben zur Anlage bei vorläufiger Präqualifizierung
 
 (1) Der Antrag auf vorläufige Präqualifizierung muss zusätzlich zu den Angaben nach § 28 Absatz 1 Nummer 1 bis 7 die folgenden Angaben enthalten:
@@ -426,6 +480,8 @@ Für eine grenzüberschreitende Teilnahme an den Ausschreibungen ist erforderlic
 1. die Angabe, dass zum Zeitpunkt der Antragstellung nach § 25 Absatz 2 keine vollständigen Angaben und Nachweise nach § 28 Absatz 1 und 2 möglich sind unter Angabe des aktuellen Stands der Realisierung der Anlage, und
 
 2. Angaben zum Anschluss an das Netz der allgemeinen Versorgung beziehungsweise die verbindliche Stromnetzanschlusszusage des Anschlussnetzbetreibers, einschließlich des Datums des voraussichtlichen Stromnetzanschlusses.
+
+In den Fällen von § 25 Absatz 3 sind abweichend von Satz 1 die Angaben nach § 28 Absatz 1 zu machen.
 
 (2) § 28 Absatz 3 ist im Fall von Änderungen zu den Angaben nach Absatz 1 entsprechend anzuwenden.
 
@@ -437,7 +493,25 @@ Für eine grenzüberschreitende Teilnahme an den Ausschreibungen ist erforderlic
 
 (1) Der Antrag auf vollständige oder vorläufige Präqualifizierung muss enthalten:
 
-1. eine Eigenerklärung des Bieters darüber, dass a)der Bieter kein Unternehmen in Schwierigkeiten im Sinne der Mitteilung der Kommission – Leitlinien für staatliche Beihilfen zur Rettung und Umstrukturierung nichtfinanzieller Unternehmen in Schwierigkeiten (ABl. C 249 vom 31.7.2014, S. 1) ist,b)gegen den Bieter keine offenen Rückforderungsansprüche aufgrund eines Beschlusses der Europäischen Kommission zur Feststellung der Unzulässigkeit einer Beihilfe und ihrer Unvereinbarkeit mit dem Europäischen Binnenmarkt bestehen,c)die Anlage für den Verpflichtungszeitraum aa)weder ganz noch teilweise bereits einen Zuschlag nach diesem Gesetz erhalten hat oderbb)anderweitig eine staatliche Förderung erhält, aaa)nach dem Erneuerbare-Energien-Gesetz oder einer aufgrund des Erneuerbare-Energien-Gesetzes erlassenen Rechtsverordnung,bbb)nach dem Kraft-Wärme-Kopplungsgesetz oder einer aufgrund des Kraft-Wärme-Kopplungsgesetzes erlassenen Rechtsverordnung oderccc)die dieselben förderfähigen Kosten wie die nach diesem Gesetz betreffen, undd)die nach § 26 Absatz 5 erforderlichen Eintragungen in das Marktstammdatenregister erfolgt sind, und der Bieter kein Unternehmen in Schwierigkeiten im Sinne der Mitteilung der Kommission – Leitlinien für staatliche Beihilfen zur Rettung und Umstrukturierung nichtfinanzieller Unternehmen in Schwierigkeiten (ABl. C 249 vom 31.7.2014, S. 1) ist, gegen den Bieter keine offenen Rückforderungsansprüche aufgrund eines Beschlusses der Europäischen Kommission zur Feststellung der Unzulässigkeit einer Beihilfe und ihrer Unvereinbarkeit mit dem Europäischen Binnenmarkt bestehen, die Anlage für den Verpflichtungszeitraum aa)weder ganz noch teilweise bereits einen Zuschlag nach diesem Gesetz erhalten hat oderbb)anderweitig eine staatliche Förderung erhält, aaa)nach dem Erneuerbare-Energien-Gesetz oder einer aufgrund des Erneuerbare-Energien-Gesetzes erlassenen Rechtsverordnung,bbb)nach dem Kraft-Wärme-Kopplungsgesetz oder einer aufgrund des Kraft-Wärme-Kopplungsgesetzes erlassenen Rechtsverordnung oderccc)die dieselben förderfähigen Kosten wie die nach diesem Gesetz betreffen, und weder ganz noch teilweise bereits einen Zuschlag nach diesem Gesetz erhalten hat oder anderweitig eine staatliche Förderung erhält, aaa)nach dem Erneuerbare-Energien-Gesetz oder einer aufgrund des Erneuerbare-Energien-Gesetzes erlassenen Rechtsverordnung,bbb)nach dem Kraft-Wärme-Kopplungsgesetz oder einer aufgrund des Kraft-Wärme-Kopplungsgesetzes erlassenen Rechtsverordnung oderccc)die dieselben förderfähigen Kosten wie die nach diesem Gesetz betreffen, und nach dem Erneuerbare-Energien-Gesetz oder einer aufgrund des Erneuerbare-Energien-Gesetzes erlassenen Rechtsverordnung, nach dem Kraft-Wärme-Kopplungsgesetz oder einer aufgrund des Kraft-Wärme-Kopplungsgesetzes erlassenen Rechtsverordnung oder die dieselben förderfähigen Kosten wie die nach diesem Gesetz betreffen, und die nach § 26 Absatz 5 erforderlichen Eintragungen in das Marktstammdatenregister erfolgt sind, und
+1. eine Eigenerklärung des Bieters darüber, dass
+
+a) der Bieter kein Unternehmen in Schwierigkeiten im Sinne der Mitteilung der Kommission – Leitlinien für staatliche Beihilfen zur Rettung und Umstrukturierung nichtfinanzieller Unternehmen in Schwierigkeiten (ABl. C 249 vom 31.7.2014, S. 1) ist,
+
+b) gegen den Bieter keine offenen Rückforderungsansprüche aufgrund eines Beschlusses der Europäischen Kommission zur Feststellung der Unzulässigkeit einer Beihilfe und ihrer Unvereinbarkeit mit dem Europäischen Binnenmarkt bestehen,
+
+c) die Anlage für den Verpflichtungszeitraum
+
+aa) weder ganz noch teilweise bereits einen Zuschlag nach diesem Gesetz erhalten hat oder
+
+bb) anderweitig eine staatliche Förderung erhält,
+
+aaa) nach dem Erneuerbare-Energien-Gesetz oder einer aufgrund des Erneuerbare-Energien-Gesetzes erlassenen Rechtsverordnung,
+
+bbb) nach dem Kraft-Wärme-Kopplungsgesetz oder einer aufgrund des Kraft-Wärme-Kopplungsgesetzes erlassenen Rechtsverordnung oder
+
+ccc) die dieselben förderfähigen Kosten wie die nach diesem Gesetz betreffen, und
+
+d) die nach § 26 Absatz 5 erforderlichen Eintragungen in das Marktstammdatenregister erfolgt sind, und
 
 2. eine Selbstverpflichtung des Bieters, dass jede Änderung der den Erklärungen nach Nummer 1 zugrundeliegenden Umstände unverzüglich den Übertragungsnetzbetreibern mitgeteilt wird.
 
@@ -457,7 +531,15 @@ Für eine grenzüberschreitende Teilnahme an den Ausschreibungen ist erforderlic
 
 1. über § 28 Absatz 1, 2 und 4 und § 29 Absatz 1 und 4 hinausgehende Angaben und Nachweise einfordern und
 
-2. verlangen, während der üblichen Geschäftszeiten a)Betriebsgrundstücke, Geschäftsräume und betriebliche Einrichtungen des Bieters zu betreten,b)dort Prüfungen vorzunehmen undc)die betrieblichen Unterlagen des Bieters einzusehen. Betriebsgrundstücke, Geschäftsräume und betriebliche Einrichtungen des Bieters zu betreten, dort Prüfungen vorzunehmen und die betrieblichen Unterlagen des Bieters einzusehen.
+2. verlangen, während der üblichen Geschäftszeiten
+
+a) Betriebsgrundstücke, Geschäftsräume und betriebliche Einrichtungen des Bieters zu betreten,
+
+b) dort Prüfungen vorzunehmen und
+
+c) die betrieblichen Unterlagen des Bieters einzusehen.
+
+Verweigert der Bieter eine Überprüfung nach Satz 1 Nummer 2, darf die vollständige oder vorläufige Präqualifizierung nicht erteilt werden.
 
 ### § 32 — Entscheidung über die vollständige und vorläufige Präqualifizierung
 
@@ -541,7 +623,13 @@ Die Ausschreibungen sind elektronisch durchzuführen, dabei kann von der Zustell
 
 (1) Jedes Gebot muss enthalten:
 
-1. die Angabe, ob das Gebot abgegeben wird für a)die Ausschreibungen für Langzeitkapazitäten,b)die Ausschreibung für Erzeugungskapazitäten oderc)die Ausschreibungen für Kapazitäten, die Ausschreibungen für Langzeitkapazitäten, die Ausschreibung für Erzeugungskapazitäten oder die Ausschreibungen für Kapazitäten,
+1. die Angabe, ob das Gebot abgegeben wird für
+
+a) die Ausschreibungen für Langzeitkapazitäten,
+
+b) die Ausschreibung für Erzeugungskapazitäten oder
+
+c) die Ausschreibungen für Kapazitäten,
 
 2. den Gebotstermin der Ausschreibung, für die das Gebot abgegeben wird,
 
@@ -557,7 +645,13 @@ Die Ausschreibungen sind elektronisch durchzuführen, dabei kann von der Zustell
 
 8. den Nachweis über einen Stromnetzanschluss oder eine verbindliche Stromnetzanschlusszusage des Anschlussnetzbetreibers für einen Stromnetzanschluss mindestens in Höhe der gebotenen nominalen Leistung bis spätestens zum Beginn des Verpflichtungszeitraums und
 
-9. bei einem Gebot für einen Anlagenpool zusätzlich a)die Angabe, dass das Gebot zur Bereitstellung von Kapazität durch einen Anlagenpool abgegeben wird,b)die Herleitung des Reduktionsfaktors des Anlagenpools nach § 24 Absatz 2 unter Angabe für jede Einzelanlage des Anlagenpools jeweils des angewendeten Reduktionsfaktors, der reduzierten Leistung und der zugrunde liegenden nominalen Leistung, die weder die nach § 28 Absatz 1 Nummer 4 in Verbindung mit § 28 Absatz 4 Satz 1 angegebene nominale Leistung noch die nach § 28 Absatz 1 Nummer 5 in Verbindung mit § 28 Absatz 4 Satz 1 angegebene installierte Leistung überschreiten darf, dabei steht ein Kleinanlagenpool bei der Herleitung des Reduktionsfaktors des Anlagenpools einer Einzelanlage gleich, undc)die Standorte sämtlicher Einzelanlagen des Anlagenpools. die Angabe, dass das Gebot zur Bereitstellung von Kapazität durch einen Anlagenpool abgegeben wird, die Herleitung des Reduktionsfaktors des Anlagenpools nach § 24 Absatz 2 unter Angabe für jede Einzelanlage des Anlagenpools jeweils des angewendeten Reduktionsfaktors, der reduzierten Leistung und der zugrunde liegenden nominalen Leistung, die weder die nach § 28 Absatz 1 Nummer 4 in Verbindung mit § 28 Absatz 4 Satz 1 angegebene nominale Leistung noch die nach § 28 Absatz 1 Nummer 5 in Verbindung mit § 28 Absatz 4 Satz 1 angegebene installierte Leistung überschreiten darf, dabei steht ein Kleinanlagenpool bei der Herleitung des Reduktionsfaktors des Anlagenpools einer Einzelanlage gleich, und die Standorte sämtlicher Einzelanlagen des Anlagenpools.
+9. bei einem Gebot für einen Anlagenpool zusätzlich
+
+a) die Angabe, dass das Gebot zur Bereitstellung von Kapazität durch einen Anlagenpool abgegeben wird,
+
+b) die Herleitung des Reduktionsfaktors des Anlagenpools nach § 24 Absatz 2 unter Angabe für jede Einzelanlage des Anlagenpools jeweils des angewendeten Reduktionsfaktors, der reduzierten Leistung und der zugrunde liegenden nominalen Leistung, die weder die nach § 28 Absatz 1 Nummer 4 in Verbindung mit § 28 Absatz 4 Satz 1 angegebene nominale Leistung noch die nach § 28 Absatz 1 Nummer 5 in Verbindung mit § 28 Absatz 4 Satz 1 angegebene installierte Leistung überschreiten darf, dabei steht ein Kleinanlagenpool bei der Herleitung des Reduktionsfaktors des Anlagenpools einer Einzelanlage gleich, und
+
+c) die Standorte sämtlicher Einzelanlagen des Anlagenpools.
 
 (2) In den Ausschreibungen für Kapazitäten müssen Gebote zusätzlich den Nachweis über die vollständige oder die vorläufige Präqualifizierung nach § 32 Absatz 1 oder 2 enthalten unter Angabe der Anlage, für die die vollständige oder die vorläufige Präqualifizierung erteilt wurde. Bei einem Gebot für einen Anlagenpool sind zusätzlich alle Anlagen des Anlagenpools anzugeben, für den die vollständige oder vorläufige Präqualifizierung erteilt wurde.
 
@@ -599,7 +693,11 @@ Die Ausschreibungen sind elektronisch durchzuführen, dabei kann von der Zustell
 
 (2) Zuständige Sicherungsstelle ist
 
-1. für die Gebotssicherheit nach § 42 a)die Bundesnetzagentur in den Ausschreibungen für Langzeitkapazitäten und den Ausschreibungen für Erzeugungskapazitäten undb)der zuständige Übertragungsnetzbetreiber in den Ausschreibungen für Kapazitäten, die Bundesnetzagentur in den Ausschreibungen für Langzeitkapazitäten und den Ausschreibungen für Erzeugungskapazitäten und der zuständige Übertragungsnetzbetreiber in den Ausschreibungen für Kapazitäten,
+1. für die Gebotssicherheit nach § 42
+
+a) die Bundesnetzagentur in den Ausschreibungen für Langzeitkapazitäten und den Ausschreibungen für Erzeugungskapazitäten und
+
+b) der zuständige Übertragungsnetzbetreiber in den Ausschreibungen für Kapazitäten,
 
 2. für die Realisierungssicherheit nach § 43 der zuständige Übertragungsnetzbetreiber und
 
@@ -629,7 +727,13 @@ Der Kapazitätsverpflichtete muss spätestens am 20. Werktag nach Bekanntgabe de
 
 (2) Wer eine Sicherheit leisten muss, kann dies bewirken durch
 
-1. die unwiderrufliche, unbedingte und selbstschuldnerische Bürgschaft auf erstes Anfordern, die den Anforderungen des Absatzes 3 genügt und für die eine Bürgschaftserklärung an die Sicherungsstelle übergeben wurde, die a)im Fall der Gebotssicherheit auf 1 Jahr nach dem jeweiligen Gebotstermin befristet ist,b)im Fall der Realisierungssicherheit auf den 31. März 2034 befristet ist,c)im Fall der Sicherheit für Ausgleichszahlungen und für die Pönale für einen unvollständigen Funktionsnachweis auf den Verpflichtungszeitraum und 1 Jahr darüber hinaus befristet ist, im Fall der Gebotssicherheit auf 1 Jahr nach dem jeweiligen Gebotstermin befristet ist, im Fall der Realisierungssicherheit auf den 31. März 2034 befristet ist, im Fall der Sicherheit für Ausgleichszahlungen und für die Pönale für einen unvollständigen Funktionsnachweis auf den Verpflichtungszeitraum und 1 Jahr darüber hinaus befristet ist,
+1. die unwiderrufliche, unbedingte und selbstschuldnerische Bürgschaft auf erstes Anfordern, die den Anforderungen des Absatzes 3 genügt und für die eine Bürgschaftserklärung an die Sicherungsstelle übergeben wurde, die
+
+a) im Fall der Gebotssicherheit auf 1 Jahr nach dem jeweiligen Gebotstermin befristet ist,
+
+b) im Fall der Realisierungssicherheit auf den 31. März 2034 befristet ist,
+
+c) im Fall der Sicherheit für Ausgleichszahlungen und für die Pönale für einen unvollständigen Funktionsnachweis auf den Verpflichtungszeitraum und 1 Jahr darüber hinaus befristet ist,
 
 2. die Zahlung eines Geldbetrags auf ein von der Sicherungsstelle auf Kosten des Sicherheitsgebers eingerichtetes Verwahrkonto, wobei kein Anspruch auf Verzinsung besteht.
 
@@ -691,6 +795,8 @@ Der Kapazitätsverpflichtete muss spätestens am 20. Werktag nach Bekanntgabe de
 
 2. bei demselben Gebotswert nach der jeweiligen gebotenen reduzierten Leistung in aufsteigender Reihenfolge, beginnend mit der niedrigsten gebotenen reduzierten Leistung.
 
+Wenn die Gebotswerte und die gebotene reduzierte Leistung der Gebote gleich sind, entscheidet das Los über die Reihenfolge, es sei denn, die Reihenfolge ist für die Zuschlagserteilung nicht maßgeblich.
+
 (4) Nach der Sortierung der Gebote nach Absatz 3 erteilt die Bundesnetzagentur in der Reihenfolge nach Absatz 3 allen zulässigen Geboten einen Zuschlag im Umfang ihrer gebotenen reduzierten Leistung in Höhe des jeweiligen Gebotswerts, bis einschließlich des Gebots, mit welchem das Ausschreibungsvolumen des jeweiligen Gebotstermins entweder vollständig ausgeschöpft oder erstmals überschritten wird, dieses ist das letzte Gebot im Ausschreibungsvolumen. Das letzte Gebot im Ausschreibungsvolumen bildet die Zuschlagsgrenze. Geboten oberhalb der Zuschlagsgrenze wird unbeschadet des Rechtsschutzes nach § 83 kein Zuschlag erteilt. Für das Erreichen des Ausschreibungsvolumens nach Satz 1 bleiben bei den Ausschreibungen für Kapazitäten folgende Gebote unberücksichtigt:
 
 1. regelbare Lasten in dem Umfang, wie diese bei der Bestimmung des Ausschreibungsvolumens nach § 6 bereits als regelbare Lasten berücksichtigt wurden,
@@ -701,15 +807,35 @@ Der Kapazitätsverpflichtete muss spätestens am 20. Werktag nach Bekanntgabe de
 
 (5) In einer Ausschreibung für Langzeitkapazitäten
 
-1. sortiert die Bundesnetzagentur vor der Gebotsreihung nach Absatz 3 und vor der Bezuschlagung nach Absatz 4 a)die bei ihr fristgerecht eingegangenen Gebote nach Geboten zur Bereitstellung von Kapazität durch Kraftwerke und Geboten zur Bereitstellung von Kapazität durch andere Erzeugungsanlagen,b)unter den Geboten zur Bereitstellung von Kapazität durch Kraftwerke sodann jeweils nach Geboten für Kraftwerke an Standorten im netztechnischen Süden und Geboten für Kraftwerke an Standorten im netztechnischen Norden,c)unter den Geboten zur Bereitstellung von Kapazität durch Kraftwerke an Standorten im netztechnischen Norden sodann jeweils aa)bei unterschiedlichen Gebotswerten nach dem jeweiligen Gebotswert in aufsteigender Reihenfolge, beginnend mit dem Gebot mit dem niedrigsten Gebotswert,bb)bei demselben Gebotswert nach der jeweiligen gebotenen reduzierten Leistung in aufsteigender Reihenfolge, beginnend mit der niedrigsten gebotenen reduzierten Leistung; wenn Gebotswert und gebotene reduzierte Leistung der Gebote gleich sind, entscheidet das Los über die Reihenfolge, es sei denn, die Reihenfolge ist für die Zuschlagserteilung nicht maßgeblich, die bei ihr fristgerecht eingegangenen Gebote nach Geboten zur Bereitstellung von Kapazität durch Kraftwerke und Geboten zur Bereitstellung von Kapazität durch andere Erzeugungsanlagen, unter den Geboten zur Bereitstellung von Kapazität durch Kraftwerke sodann jeweils nach Geboten für Kraftwerke an Standorten im netztechnischen Süden und Geboten für Kraftwerke an Standorten im netztechnischen Norden, unter den Geboten zur Bereitstellung von Kapazität durch Kraftwerke an Standorten im netztechnischen Norden sodann jeweils aa)bei unterschiedlichen Gebotswerten nach dem jeweiligen Gebotswert in aufsteigender Reihenfolge, beginnend mit dem Gebot mit dem niedrigsten Gebotswert,bb)bei demselben Gebotswert nach der jeweiligen gebotenen reduzierten Leistung in aufsteigender Reihenfolge, beginnend mit der niedrigsten gebotenen reduzierten Leistung; wenn Gebotswert und gebotene reduzierte Leistung der Gebote gleich sind, entscheidet das Los über die Reihenfolge, es sei denn, die Reihenfolge ist für die Zuschlagserteilung nicht maßgeblich, bei unterschiedlichen Gebotswerten nach dem jeweiligen Gebotswert in aufsteigender Reihenfolge, beginnend mit dem Gebot mit dem niedrigsten Gebotswert, bei demselben Gebotswert nach der jeweiligen gebotenen reduzierten Leistung in aufsteigender Reihenfolge, beginnend mit der niedrigsten gebotenen reduzierten Leistung; wenn Gebotswert und gebotene reduzierte Leistung der Gebote gleich sind, entscheidet das Los über die Reihenfolge, es sei denn, die Reihenfolge ist für die Zuschlagserteilung nicht maßgeblich,
+1. sortiert die Bundesnetzagentur vor der Gebotsreihung nach Absatz 3 und vor der Bezuschlagung nach Absatz 4
 
-2. stellt die Bundesnetzagentur auf Grundlage der Reihenfolge nach Nummer 1 Buchstabe c das Grenzgebot fest, sofern die Reihenfolge ein solches Gebot aufweist; Grenzgebot ist das Gebot vor dem Gebot, mit dem a)in dem ersten Gebotstermin ein Anteil von einem Drittel des Ausschreibungsvolumens dieses Termins erstmals überschritten würde,b)in dem zweiten Gebotstermin einschließlich der im ersten Termin bezuschlagten Gebote für Bereitstellung von Kapazitäten durch Kraftwerke im netztechnischen Norden ein Drittel des Gesamtvolumens der Ausschreibungen für Langzeitkapazitäten erstmals überschritten würde, in dem ersten Gebotstermin ein Anteil von einem Drittel des Ausschreibungsvolumens dieses Termins erstmals überschritten würde, in dem zweiten Gebotstermin einschließlich der im ersten Termin bezuschlagten Gebote für Bereitstellung von Kapazitäten durch Kraftwerke im netztechnischen Norden ein Drittel des Gesamtvolumens der Ausschreibungen für Langzeitkapazitäten erstmals überschritten würde,
+a) die bei ihr fristgerecht eingegangenen Gebote nach Geboten zur Bereitstellung von Kapazität durch Kraftwerke und Geboten zur Bereitstellung von Kapazität durch andere Erzeugungsanlagen,
+
+b) unter den Geboten zur Bereitstellung von Kapazität durch Kraftwerke sodann jeweils nach Geboten für Kraftwerke an Standorten im netztechnischen Süden und Geboten für Kraftwerke an Standorten im netztechnischen Norden,
+
+c) unter den Geboten zur Bereitstellung von Kapazität durch Kraftwerke an Standorten im netztechnischen Norden sodann jeweils
+
+aa) bei unterschiedlichen Gebotswerten nach dem jeweiligen Gebotswert in aufsteigender Reihenfolge, beginnend mit dem Gebot mit dem niedrigsten Gebotswert,
+
+bb) bei demselben Gebotswert nach der jeweiligen gebotenen reduzierten Leistung in aufsteigender Reihenfolge, beginnend mit der niedrigsten gebotenen reduzierten Leistung; wenn Gebotswert und gebotene reduzierte Leistung der Gebote gleich sind, entscheidet das Los über die Reihenfolge, es sei denn, die Reihenfolge ist für die Zuschlagserteilung nicht maßgeblich,
+
+2. stellt die Bundesnetzagentur auf Grundlage der Reihenfolge nach Nummer 1 Buchstabe c das Grenzgebot fest, sofern die Reihenfolge ein solches Gebot aufweist; Grenzgebot ist das Gebot vor dem Gebot, mit dem
+
+a) in dem ersten Gebotstermin ein Anteil von einem Drittel des Ausschreibungsvolumens dieses Termins erstmals überschritten würde,
+
+b) in dem zweiten Gebotstermin einschließlich der im ersten Termin bezuschlagten Gebote für Bereitstellung von Kapazitäten durch Kraftwerke im netztechnischen Norden ein Drittel des Gesamtvolumens der Ausschreibungen für Langzeitkapazitäten erstmals überschritten würde,
 
 3. subtrahiert die Bundesnetzagentur bei den Geboten zur Bereitstellung von Kapazität durch Kraftwerke im netztechnischen Süden von dem jeweiligen Gebotswert einen Wert in Höhe von 16 000 Euro pro Megawatt reduzierte Leistung pro Jahr,
 
-4. führt die Bundesnetzagentur die Gebotsreihung nach Absatz 3 mit der Maßgabe durch, dass sie a)die Gebote zunächst bis zum Grenzgebot für den jeweiligen Gebotstermin nach Nummer 2 reiht, wobei die nach Nummer 3 modifizierten Gebotswerte unberücksichtigt bleiben,b)anschließend die weiteren Gebote unter Zugrundelegung der modifizierten Gebotswerte nach Nummer 3 reiht, wobei die Reihung nach Buchstabe a unberührt bleibt, die Gebote zunächst bis zum Grenzgebot für den jeweiligen Gebotstermin nach Nummer 2 reiht, wobei die nach Nummer 3 modifizierten Gebotswerte unberücksichtigt bleiben, anschließend die weiteren Gebote unter Zugrundelegung der modifizierten Gebotswerte nach Nummer 3 reiht, wobei die Reihung nach Buchstabe a unberührt bleibt,
+4. führt die Bundesnetzagentur die Gebotsreihung nach Absatz 3 mit der Maßgabe durch, dass sie
+
+a) die Gebote zunächst bis zum Grenzgebot für den jeweiligen Gebotstermin nach Nummer 2 reiht, wobei die nach Nummer 3 modifizierten Gebotswerte unberücksichtigt bleiben,
+
+b) anschließend die weiteren Gebote unter Zugrundelegung der modifizierten Gebotswerte nach Nummer 3 reiht, wobei die Reihung nach Buchstabe a unberührt bleibt,
 
 5. führt die Bundesnetzagentur die Bezuschlagung nach Absatz 4 mit der Maßgabe nach Satz 2 und 3 durch.
+
+Im zweiten Gebotstermin nach § 4 Absatz 1 ist Absatz 4 Satz 1 mit der Maßgabe anzuwenden, dass das letzte bezuschlagte Gebot das Gebot in der Reihenfolge nach Absatz 3 ist, mit welchem das Ausschreibungsvolumen dieses Gebotstermins entweder vollständig ausgeschöpft oder erstmals im Umfang von nicht mehr als 10 Prozent der gebotenen reduzierten Leistung dieses Gebots überschritten wird. Entsprechend wird nach Satz 2 ein Gebot nicht bezuschlagt, mit dem das noch nicht vollständig ausgeschöpfte Ausschreibungsvolumen des Gebotstermins im Umfang von mehr als 10 Prozent der gebotenen reduzierten Leistung des jeweiligen Gebots überschritten wird. Gibt es nach Satz 2 und 3 kein Gebot, mit dem das Ausschreibungsvolumen des Gebotstermins um nicht mehr als 10 Prozent der gebotenen reduzierten Leistung eines Gebots überschritten wird und ist das Ausschreibungsvolumen des Gebotstermins noch nicht vollständig ausgeschöpft, findet § 4 Absatz 3 Satz 2 und 3 entsprechende Anwendung. Im Fall eines Nachholtermins nach § 4 Absatz 3 sind Satz 1 Nummer 2 Buchstabe b, Nummer 4, sowie die Sätze 2 und 3 entsprechend anzuwenden.
 
 (6) Absatz 5 Satz 1 Nummer 3 ist auf ein Gebot für einen Anlagenpool nur anzuwenden, wenn sämtliche Anlagen des Anlagenpools als Kraftwerke an Standorten im netztechnischen Süden vorgesehen sind.
 
@@ -771,7 +897,11 @@ Der Kapazitätsverpflichtete muss spätestens am 20. Werktag nach Bekanntgabe de
 
 (1) Die Bundesnetzagentur schließt einen Bieter und dessen Gebote vom Zuschlagsverfahren aus, wenn
 
-1. der Bieter a)vorsätzlich oder grob fahrlässig ein Gebot unter falschen Angaben oder unter Vorlage falscher Nachweise in dieser oder einer vorangegangenen Ausschreibung abgegeben hat oderb)mit einem anderen Bieter eine Absprache über die Teilnahme oder Nicht-Teilnahme an einzelnen Ausschreibungen oder über die Gebotswerte oder die gebotene reduzierte Leistung der in dieser oder einer vorangegangenen Ausschreibung abgegebenen Gebote getroffen hat oder vorsätzlich oder grob fahrlässig ein Gebot unter falschen Angaben oder unter Vorlage falscher Nachweise in dieser oder einer vorangegangenen Ausschreibung abgegeben hat oder mit einem anderen Bieter eine Absprache über die Teilnahme oder Nicht-Teilnahme an einzelnen Ausschreibungen oder über die Gebotswerte oder die gebotene reduzierte Leistung der in dieser oder einer vorangegangenen Ausschreibung abgegebenen Gebote getroffen hat oder
+1. der Bieter
+
+a) vorsätzlich oder grob fahrlässig ein Gebot unter falschen Angaben oder unter Vorlage falscher Nachweise in dieser oder einer vorangegangenen Ausschreibung abgegeben hat oder
+
+b) mit einem anderen Bieter eine Absprache über die Teilnahme oder Nicht-Teilnahme an einzelnen Ausschreibungen oder über die Gebotswerte oder die gebotene reduzierte Leistung der in dieser oder einer vorangegangenen Ausschreibung abgegebenen Gebote getroffen hat oder
 
 2. Zuschläge eines Bieters aus mindestens zwei vorangegangenen Ausschreibungen nach § 53 erloschen sind oder nach § 54 widerrufen wurden.
 
@@ -787,7 +917,15 @@ Der Kapazitätsverpflichtete muss spätestens am 20. Werktag nach Bekanntgabe de
 
 1. dem Gebotstermin der Ausschreibung und den bezuschlagten reduzierten Leistungen,
 
-2. den Namen der Bieter, die einen Zuschlag erhalten haben, mit a)dem jeweils in dem Gebot angegebenen Standort,b)den jeweils in dem Gebot angegebenen Nummern, unter denen das Projekt, die Anlage sowie die jeweiligen Einheiten im Marktstammdatenregister registriert sind,c)der Nummer des Gebots, sofern ein Bieter mehrere Gebote abgegeben hat,d)einer eindeutigen Zuschlagsnummer, und dem jeweils in dem Gebot angegebenen Standort, den jeweils in dem Gebot angegebenen Nummern, unter denen das Projekt, die Anlage sowie die jeweiligen Einheiten im Marktstammdatenregister registriert sind, der Nummer des Gebots, sofern ein Bieter mehrere Gebote abgegeben hat, einer eindeutigen Zuschlagsnummer, und
+2. den Namen der Bieter, die einen Zuschlag erhalten haben, mit
+
+a) dem jeweils in dem Gebot angegebenen Standort,
+
+b) den jeweils in dem Gebot angegebenen Nummern, unter denen das Projekt, die Anlage sowie die jeweiligen Einheiten im Marktstammdatenregister registriert sind,
+
+c) der Nummer des Gebots, sofern ein Bieter mehrere Gebote abgegeben hat,
+
+d) einer eindeutigen Zuschlagsnummer, und
 
 3. dem niedrigsten und höchsten Gebotswert, die einen Zuschlag erhalten haben.
 
@@ -821,7 +959,17 @@ Ein Zuschlag erlischt, wenn
 
 4. der Abschluss der vorläufigen Präqualifizierung nach § 63 Absatz 3 abgelehnt wurde oder
 
-5. der Abschluss der vorläufigen Präqualifizierung nach § 63 Absatz 2 erfolgt ist, aber während des Verpflichtungszeitraums a)die Anlage Emissionen von mehr als 550 Gramm Kohlenstoffdioxid aus fossilen Brennstoffen je Kilowattstunde erzeugter Elektrizität ausstößt und damit die Anforderungen nach Artikel 22 Absatz 4 der Verordnung (EU) 2019/943 nicht einhält,b)bekannt wird, dass für die Anlage entweder ganz oder teilweise bereits ein Zuschlag nach diesem Gesetz oder anderweitig eine staatliche Förderung besteht nach dem Erneuerbare-Energien-Gesetz oder einer aufgrund des Erneuerbare-Energien-Gesetzes erlassenen Rechtsverordnung, dem Kraft-Wärme-Kopplungsgesetz oder einer aufgrund des Kraft-Wärme-Kopplungsgesetzes erlassenen Rechtsverordnung oder soweit dieselben förderfähigen Kosten wie die nach diesem Gesetz betroffen sind,c)der Kapazitätsverpflichtete die Anforderungen nach § 10 nicht erfüllt oderd)der Kapazitätsverpflichtete die Anforderungen nach § 12 Absatz 5 und 6 nicht erfüllt. die Anlage Emissionen von mehr als 550 Gramm Kohlenstoffdioxid aus fossilen Brennstoffen je Kilowattstunde erzeugter Elektrizität ausstößt und damit die Anforderungen nach Artikel 22 Absatz 4 der Verordnung (EU) 2019/943 nicht einhält, bekannt wird, dass für die Anlage entweder ganz oder teilweise bereits ein Zuschlag nach diesem Gesetz oder anderweitig eine staatliche Förderung besteht nach dem Erneuerbare-Energien-Gesetz oder einer aufgrund des Erneuerbare-Energien-Gesetzes erlassenen Rechtsverordnung, dem Kraft-Wärme-Kopplungsgesetz oder einer aufgrund des Kraft-Wärme-Kopplungsgesetzes erlassenen Rechtsverordnung oder soweit dieselben förderfähigen Kosten wie die nach diesem Gesetz betroffen sind, der Kapazitätsverpflichtete die Anforderungen nach § 10 nicht erfüllt oder der Kapazitätsverpflichtete die Anforderungen nach § 12 Absatz 5 und 6 nicht erfüllt.
+5. der Abschluss der vorläufigen Präqualifizierung nach § 63 Absatz 2 erfolgt ist, aber während des Verpflichtungszeitraums
+
+a) die Anlage Emissionen von mehr als 550 Gramm Kohlenstoffdioxid aus fossilen Brennstoffen je Kilowattstunde erzeugter Elektrizität ausstößt und damit die Anforderungen nach Artikel 22 Absatz 4 der Verordnung (EU) 2019/943 nicht einhält,
+
+b) bekannt wird, dass für die Anlage entweder ganz oder teilweise bereits ein Zuschlag nach diesem Gesetz oder anderweitig eine staatliche Förderung besteht nach dem Erneuerbare-Energien-Gesetz oder einer aufgrund des Erneuerbare-Energien-Gesetzes erlassenen Rechtsverordnung, dem Kraft-Wärme-Kopplungsgesetz oder einer aufgrund des Kraft-Wärme-Kopplungsgesetzes erlassenen Rechtsverordnung oder soweit dieselben förderfähigen Kosten wie die nach diesem Gesetz betroffen sind,
+
+c) der Kapazitätsverpflichtete die Anforderungen nach § 10 nicht erfüllt oder
+
+d) der Kapazitätsverpflichtete die Anforderungen nach § 12 Absatz 5 und 6 nicht erfüllt.
+
+In den Fällen von Satz 1 Nummer 5 stellt die Bundesnetzagentur das Erlöschen des Zuschlags ab dem Zeitpunkt fest, ab dem die betreffenden Anforderungen nicht mehr eingehalten wurden.
 
 ### § 54 — Widerruf von Zuschlägen
 
@@ -843,6 +991,8 @@ Die Bundesnetzagentur kann im Einvernehmen mit dem Bundesministerium für Wirtsc
 
 2. die Anlage, mit der die Kapazitätsverpflichtung erfüllt wird, ersetzen.
 
+Satz 1 ist auch anzuwenden, wenn das auf die Übertragung folgende Verpflichtungsjahr das erste Verpflichtungsjahr des Verpflichtungszeitraums ist.
+
 (2) Die teilweise Übertragung der Kapazitätsverpflichtung nach Absatz 1 Satz 1 Nummer 1 ist zulässig, sofern der übertragene Teil eine reduzierte Leistung von mindestens 1 Megawatt umfasst und der beim Kapazitätsverpflichteten verbleibende Teil eine reduzierte Leistung von 1 Megawatt nicht unterschreitet. Der teilweise Ersatz einer Anlage nach Absatz 1 Satz 1 Nummer 2 ist zulässig, sofern sowohl die ersetzte als auch die ersetzende Anlage eine reduzierte Leistung von mindestens 1 Megawatt umfassen.
 
 ### § 57 — Voraussetzungen für die Übertragung an einen berechtigten Erwerber
@@ -861,7 +1011,11 @@ Die gesamte oder teilweise Übertragung der Kapazitätsverpflichtung nach § 56 
 
 1. die ersetzende Anlage vollständig präqualifiziert ist,
 
-2. die ersetzende Anlage die für den Zuschlag der abgebenden Anlage maßgeblichen Voraussetzungen nach Abschnitt 3 erfüllt, wobei a)für den Nachweis der Mindestinvestitionsschwelle solche Investitionen maßgeblich sind, die nach dem Zeitpunkt des Zuschlags für die zu ersetzende Anlage bis zum Zeitpunkt der Übertragung im Umfang der übertragungsfähigen Kapazität und in der für die ursprüngliche Dauer der Kapazitätsverpflichtung erforderlichen Höhe erfolgt sind, undb)abweichend von § 11 Absatz 1 Satz 1 Nummer 1 ein Zuschlag für die ersetzende Anlage bestehen darf, für den Nachweis der Mindestinvestitionsschwelle solche Investitionen maßgeblich sind, die nach dem Zeitpunkt des Zuschlags für die zu ersetzende Anlage bis zum Zeitpunkt der Übertragung im Umfang der übertragungsfähigen Kapazität und in der für die ursprüngliche Dauer der Kapazitätsverpflichtung erforderlichen Höhe erfolgt sind, und abweichend von § 11 Absatz 1 Satz 1 Nummer 1 ein Zuschlag für die ersetzende Anlage bestehen darf,
+2. die ersetzende Anlage die für den Zuschlag der abgebenden Anlage maßgeblichen Voraussetzungen nach Abschnitt 3 erfüllt, wobei
+
+a) für den Nachweis der Mindestinvestitionsschwelle solche Investitionen maßgeblich sind, die nach dem Zeitpunkt des Zuschlags für die zu ersetzende Anlage bis zum Zeitpunkt der Übertragung im Umfang der übertragungsfähigen Kapazität und in der für die ursprüngliche Dauer der Kapazitätsverpflichtung erforderlichen Höhe erfolgt sind, und
+
+b) abweichend von § 11 Absatz 1 Satz 1 Nummer 1 ein Zuschlag für die ersetzende Anlage bestehen darf,
 
 3. die ersetzende Anlage ihren Standort im netztechnischen Süden hat, sofern beim ursprünglichen Zuschlagsverfahren § 48 Absatz 5 Satz 1 angewendet wurde,
 
@@ -882,6 +1036,8 @@ Die gesamte oder teilweise Übertragung der Kapazitätsverpflichtung nach § 56 
 1. dem Reduktionsfaktor, der vor Beginn desjenigen Verpflichtungsjahres, ab dem die Anlage die Kapazitätsverpflichtung erfüllt, mit Anwendung für dieses Verpflichtungsjahr zuletzt in einer Ausschreibung angewendet wurde,
 
 2. dem Reduktionsfaktor, der für die Anlage, mit der die Kapazitätsverpflichtung erfüllt wird, in der Ausschreibung Anwendung gefunden hätte, in der das Gebot, aus dem die Kapazitätsverpflichtung resultiert, ihren Zuschlag erhalten hat.
+
+Für einen Anlagenpool bestimmt sich der Reduktionsfaktor nach Satz 1 nach Maßgabe des § 24 Absatz 2. Sofern der Reduktionsfaktor nach Satz 1 Nummer 2 nicht ermittelt werden kann, ist der Reduktionsfaktor nach Satz 1 Nummer 1 anzuwenden.
 
 (3) Sofern mit der ersetzenden Anlage bereits eine andere Kapazitätsverpflichtung oder ein Indikativgebot erfüllt wird, muss für die Erfüllung der übernommenen Kapazitätsverpflichtung dieselbe Höchsterbringungsdauer wie für die bereits vorhandene Kapazitätsverpflichtung oder das Indikativgebot gewählt werden.
 
@@ -919,6 +1075,8 @@ Die gesamte oder teilweise Übertragung der Kapazitätsverpflichtung nach § 56 
 
 7. eine verpflichtende Eigenerklärung mit dem Inhalt nach § 30 Absatz 1 Nummer 1 Buchstabe c für die ersetzende Anlage, im Fall von mehreren ersetzenden Anlagen für die Gesamtheit der ersetzenden Anlagen.
 
+Eine vollständige Präqualifizierung der ersetzenden Anlagen sowie Nachweise zur Erfüllung der Voraussetzungen nach § 58 sind nicht erforderlich.
+
 ## Abschnitt 8: Abschluss der vorläufigen Präqualifizierung, Nichtrealisierungspönale
 
 ### § 61 — Antrag, Frist und Sicherheit
@@ -943,9 +1101,21 @@ Die gesamte oder teilweise Übertragung der Kapazitätsverpflichtung nach § 56 
 
 4. soweit nach § 16 erforderlich, einen Nachweis zur Erfüllung der Anforderungen an die Erbringung der Momentanreserve, und in dem Fall, dass die Momentanreserve nach § 16 Absatz 3 durch eine andere Anlage als die gebotsgegenständliche Anlage bereitgestellt wird, zusätzlich die eindeutige Nummer, unter der die andere Anlage im Marktstammdatenregister registriert ist, und, sofern mit der anderen Anlage für weitere gebotsgegenständliche Anlagen Momentanreserve nach § 16 bereitgestellt wird, zusätzlich die Angabe dieser gebotsgegenständlichen Anlagen unter Zuordnung der für sie bereitgestellten Momentanreserve,
 
-5. im Fall einer Ausschreibung für Erzeugungskapazitäten und einer Ausschreibung für Langzeitkapazitäten zusätzlich einen Nachweis, dass a)die gebotsgegenständliche Anlage an dem bezuschlagten Standort errichtet wurde,b)in dem Fall von § 12 Absatz 3 Nummer 2 Buchstabe d die weiteren Voraussetzungen nach § 12 Absatz 3 Nummer 2 Buchstabe d Doppelbuchstabe aa oder bb erfüllt sind, und die gebotsgegenständliche Anlage an dem bezuschlagten Standort errichtet wurde, in dem Fall von § 12 Absatz 3 Nummer 2 Buchstabe d die weiteren Voraussetzungen nach § 12 Absatz 3 Nummer 2 Buchstabe d Doppelbuchstabe aa oder bb erfüllt sind, und
+5. im Fall einer Ausschreibung für Erzeugungskapazitäten und einer Ausschreibung für Langzeitkapazitäten zusätzlich einen Nachweis, dass
 
-6. im Fall einer Ausschreibung für Langzeitkapazitäten zusätzlich a)einen Nachweis, dass die Anlage technisch in der Lage ist, ohne Unterbrechung für mindestens 10 aufeinanderfolgende Stunden in Höhe von 80 Prozent der installierten Leistung Strom in das Netz der allgemeinen Versorgung einzuspeisen,b)einen Nachweis, dass bei einer Anlage einer energiebegrenzten Technologieklasse diese Anlage die Anforderungen nach Buchstabe a jederzeit spätestens nach 3 Stunden erfüllen kann,c)einen Nachweis, dass bei einer nach dem Gebot an einem Standort im netztechnischen Süden vorgesehenen Anlage, für die bei der Bezuschlagung ein modifizierter Gebotswert nach § 48 Absatz 5 Satz 1 ermittelt wurde, diese im netztechnischen Süden errichtet worden ist, undd)soweit nach § 15 Absatz 2 erforderlich, einen Herkunftsnachweis oder einen vergleichbaren Nachweis. einen Nachweis, dass die Anlage technisch in der Lage ist, ohne Unterbrechung für mindestens 10 aufeinanderfolgende Stunden in Höhe von 80 Prozent der installierten Leistung Strom in das Netz der allgemeinen Versorgung einzuspeisen, einen Nachweis, dass bei einer Anlage einer energiebegrenzten Technologieklasse diese Anlage die Anforderungen nach Buchstabe a jederzeit spätestens nach 3 Stunden erfüllen kann, einen Nachweis, dass bei einer nach dem Gebot an einem Standort im netztechnischen Süden vorgesehenen Anlage, für die bei der Bezuschlagung ein modifizierter Gebotswert nach § 48 Absatz 5 Satz 1 ermittelt wurde, diese im netztechnischen Süden errichtet worden ist, und soweit nach § 15 Absatz 2 erforderlich, einen Herkunftsnachweis oder einen vergleichbaren Nachweis.
+a) die gebotsgegenständliche Anlage an dem bezuschlagten Standort errichtet wurde,
+
+b) in dem Fall von § 12 Absatz 3 Nummer 2 Buchstabe d die weiteren Voraussetzungen nach § 12 Absatz 3 Nummer 2 Buchstabe d Doppelbuchstabe aa oder bb erfüllt sind, und
+
+6. im Fall einer Ausschreibung für Langzeitkapazitäten zusätzlich
+
+a) einen Nachweis, dass die Anlage technisch in der Lage ist, ohne Unterbrechung für mindestens 10 aufeinanderfolgende Stunden in Höhe von 80 Prozent der installierten Leistung Strom in das Netz der allgemeinen Versorgung einzuspeisen,
+
+b) einen Nachweis, dass bei einer Anlage einer energiebegrenzten Technologieklasse diese Anlage die Anforderungen nach Buchstabe a jederzeit spätestens nach 3 Stunden erfüllen kann,
+
+c) einen Nachweis, dass bei einer nach dem Gebot an einem Standort im netztechnischen Süden vorgesehenen Anlage, für die bei der Bezuschlagung ein modifizierter Gebotswert nach § 48 Absatz 5 Satz 1 ermittelt wurde, diese im netztechnischen Süden errichtet worden ist, und
+
+d) soweit nach § 15 Absatz 2 erforderlich, einen Herkunftsnachweis oder einen vergleichbaren Nachweis.
 
 (2) Die Nachweise nach Absatz 1 sind wie folgt zu erbringen:
 
@@ -956,6 +1126,8 @@ Die gesamte oder teilweise Übertragung der Kapazitätsverpflichtung nach § 56 
 3. in den Fällen des Absatzes 1 Nummer 4 und 6 Buchstabe d durch Vorlage eines nach den allgemein anerkannten Regeln der Technik erstellten Gutachtens eines unabhängigen Sachverständigen und
 
 4. in den Fällen des Absatzes 1 Nummer 2, 5 Buchstabe b, Nummer 6 Buchstabe a und b durch Vorlage vollständiger viertelstündlicher Lastgangdaten der gebotsgegenständlichen Anlage für 3 Monate.
+
+Für die Erbringung der Nachweise nach Absatz 1 Nummer 2, 5 Buchstabe b und Nummer 6 Buchstabe a und b sowie Absatz 1 Nummer 1 in Verbindung mit § 28 Absatz 1 Nummer 5 gilt eine Toleranz von 5 Prozent für den Nachweis der nach § 29 Absatz 1 in Verbindung mit § 28 Absatz 1 Nummer 5 angegebenen installierten Leistung.
 
 (3) Der Antrag auf Abschluss der vorläufigen Präqualifizierung eines Anlagenpools muss die Angaben und Nachweise nach den Absätzen 1 und 2 sowie nach § 28 Absatz 1 und 2 für jede Einzelanlage des Anlagenpools enthalten. Abweichend von Satz 1 ist bei Anträgen auf Abschluss der Präqualifizierung eines Kleinanlagenpools § 28 Absatz 4 Satz 3 entsprechend anzuwenden und können die übrigen durch Gutachten oder Testat zu erbringenden Nachweise nach Absatz 2 durch ein Gutachten beziehungsweise ein Testat einheitlich für den Kleinanlagenpool erbracht werden.
 
@@ -981,7 +1153,11 @@ Die gesamte oder teilweise Übertragung der Kapazitätsverpflichtung nach § 56 
 
 2. die Anforderungen nach Absatz 2 nicht erfüllt und von der Möglichkeit zur Nachbesserung nach Absatz 1 Satz 2 keinen Gebrauch macht oder
 
-3. die Anforderungen nach Absatz 2 a)im Fall von Kapazitätsverpflichtungen mit einem Verpflichtungszeitraum von 15 Jahren nicht spätestens bis zum 1. November 2034 vollständig erfüllt oderb)im Fall von Kapazitätsverpflichtungen mit einem Verpflichtungszeitraum von 7 Jahren nicht spätestens bis zum 1. November 2033 vollständig erfüllt. im Fall von Kapazitätsverpflichtungen mit einem Verpflichtungszeitraum von 15 Jahren nicht spätestens bis zum 1. November 2034 vollständig erfüllt oder im Fall von Kapazitätsverpflichtungen mit einem Verpflichtungszeitraum von 7 Jahren nicht spätestens bis zum 1. November 2033 vollständig erfüllt.
+3. die Anforderungen nach Absatz 2
+
+a) im Fall von Kapazitätsverpflichtungen mit einem Verpflichtungszeitraum von 15 Jahren nicht spätestens bis zum 1. November 2034 vollständig erfüllt oder
+
+b) im Fall von Kapazitätsverpflichtungen mit einem Verpflichtungszeitraum von 7 Jahren nicht spätestens bis zum 1. November 2033 vollständig erfüllt.
 
 (4) Der zuständige Übertragungsnetzbetreiber informiert die Bundesnetzagentur und gegebenenfalls den Netzbetreiber, an den die Anlage angeschlossen ist, über die Entscheidung zum Abschluss der vorläufigen Präqualifizierung nach diesem Abschnitt. Das Ergebnis wird über die gemeinsame Internetplattform (§ 26 Absatz 6) den jeweiligen Bietern individuell mitgeteilt.
 
@@ -991,7 +1167,11 @@ Die gesamte oder teilweise Übertragung der Kapazitätsverpflichtung nach § 56 
 
 1. der Antrag auf Abschluss der vorläufigen Präqualifizierung nach § 63 Absatz 3 abgelehnt wurde oder
 
-2. der Kapazitätsverpflichtete innerhalb der Frist nach § 61 Absatz 2 a)den Antrag auf Abschluss der vorläufigen Präqualifizierung nicht gestellt hat oderb)die Voraussetzungen für den Abschluss der vorläufigen Präqualifizierung nach § 63 Absatz 2 nicht erfüllt hat. den Antrag auf Abschluss der vorläufigen Präqualifizierung nicht gestellt hat oder die Voraussetzungen für den Abschluss der vorläufigen Präqualifizierung nach § 63 Absatz 2 nicht erfüllt hat.
+2. der Kapazitätsverpflichtete innerhalb der Frist nach § 61 Absatz 2
+
+a) den Antrag auf Abschluss der vorläufigen Präqualifizierung nicht gestellt hat oder
+
+b) die Voraussetzungen für den Abschluss der vorläufigen Präqualifizierung nach § 63 Absatz 2 nicht erfüllt hat.
 
 (2) Die Nichtrealisierungspönale beträgt die gebotene reduzierte Leistung multipliziert mit
 
@@ -1069,6 +1249,8 @@ Die gesamte oder teilweise Übertragung der Kapazitätsverpflichtung nach § 56 
 
 3. für eine dargebotsabhängige Technologieklasse einen ununterbrochenen Zeitraum von 1 Stunde.
 
+Für eine Anlage, mit der mehr als eine Kapazitätsverpflichtung oder ein Indikativgebot erfüllt wird, ist für alle Gebote derselbe Messzeitraum zu wählen.
+
 (3) Geht innerhalb der Frist des Absatzes 1 keine entsprechende Erklärung bei dem zuständigen Übertragungsnetzbetreiber ein, wird unwiderleglich vermutet, dass die nachgewiesene reduzierte Leistung 0 beträgt.
 
 ### § 70 — Nachgewiesene reduzierte Leistung
@@ -1120,6 +1302,8 @@ Die gesamte oder teilweise Übertragung der Kapazitätsverpflichtung nach § 56 
 2. Kriterien für die Nichtberücksichtigung einzelner Vergleichstage, wobei ein Vergleichstag unberücksichtigt bleiben kann, wenn in dem maßgeblichen Bilanzkreisabrechnungsintervall eine nicht repräsentative Leistung vorliegt, und
 
 3. der Referenzwertberechnung für Bilanzkreisabrechnungsintervalle an Werktagen, an Wochenendtagen und an gesetzlichen Feiertagen am Standort der Anlage.
+
+Nach Satz 2 Nummer 2 nicht repräsentativ können insbesondere Leistungen während Hochpreisviertelstunden oder während Zeiträumen sein, in denen Maßnahmen nach Anlage 6 Nummer 3.2.2 erfolgt sind.
 
 (4) Die Übertragungsnetzbetreiber veröffentlichen die nach Absatz 2 genehmigte Methode auf der gemeinsamen Internetplattform (§ 26 Absatz 6). § 35 Absatz 2 bleibt unberührt.
 
@@ -1237,9 +1421,19 @@ Die Bundesnetzagentur kann Festlegungen nach § 29 Absatz 1 des Energiewirtschaf
 
 Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, zu regeln:
 
-1. für die Ausschreibung für Erzeugungskapazitäten und für die Ausschreibungen für Kapazitäten a)konkretisierende Vorgaben zur Ermittlung des Gesamtbedarfs an Kapazitäten sowie des Ausschreibungsvolumens auf Grundlage von § 6 Absatz 2 und 3 in Verbindung mit Anlage 1 undb)konkretisierende Vorgaben zur Bestimmung von Reduktionsfaktoren und zur Ermittlung des durchschnittlichen Leistungsbeitrags von Technologieklassen auf Grundlage von § 23 Absatz 1 in Verbindung mit Anlage 3, konkretisierende Vorgaben zur Ermittlung des Gesamtbedarfs an Kapazitäten sowie des Ausschreibungsvolumens auf Grundlage von § 6 Absatz 2 und 3 in Verbindung mit Anlage 1 und konkretisierende Vorgaben zur Bestimmung von Reduktionsfaktoren und zur Ermittlung des durchschnittlichen Leistungsbeitrags von Technologieklassen auf Grundlage von § 23 Absatz 1 in Verbindung mit Anlage 3,
+1. für die Ausschreibung für Erzeugungskapazitäten und für die Ausschreibungen für Kapazitäten
 
-2. für sämtliche Ausschreibungen nach diesem Gesetz a)Konkretisierungen der Regelungen zur Anrechenbarkeit von Investitionen auf das Erreichen der Mindestinvestitionsschwellen nach § 14 Absatz 2 in Verbindung mit Anlage 5,b)konkretisierende Vorgaben zum Präqualifizierungsverfahren nach den Abschnitten 5 und 8, insbesondere zur Erbringung des Herkunftsnachweises beziehungsweise vergleichbarer Nachweise nach § 15 Absatz 2 in Verbindung mit § 62 Absatz 1 Nummer 6 Buchstabe d, undc)die Bundesnetzagentur zu ermächtigen, zur näheren Bestimmung der Regelungen im Anwendungsbereich dieses Gesetzes konkretisierende Vorgaben durch Festlegungen nach § 29 Absatz 1 des Energiewirtschaftsgesetzes zu treffen. Konkretisierungen der Regelungen zur Anrechenbarkeit von Investitionen auf das Erreichen der Mindestinvestitionsschwellen nach § 14 Absatz 2 in Verbindung mit Anlage 5, konkretisierende Vorgaben zum Präqualifizierungsverfahren nach den Abschnitten 5 und 8, insbesondere zur Erbringung des Herkunftsnachweises beziehungsweise vergleichbarer Nachweise nach § 15 Absatz 2 in Verbindung mit § 62 Absatz 1 Nummer 6 Buchstabe d, und die Bundesnetzagentur zu ermächtigen, zur näheren Bestimmung der Regelungen im Anwendungsbereich dieses Gesetzes konkretisierende Vorgaben durch Festlegungen nach § 29 Absatz 1 des Energiewirtschaftsgesetzes zu treffen.
+a) konkretisierende Vorgaben zur Ermittlung des Gesamtbedarfs an Kapazitäten sowie des Ausschreibungsvolumens auf Grundlage von § 6 Absatz 2 und 3 in Verbindung mit Anlage 1 und
+
+b) konkretisierende Vorgaben zur Bestimmung von Reduktionsfaktoren und zur Ermittlung des durchschnittlichen Leistungsbeitrags von Technologieklassen auf Grundlage von § 23 Absatz 1 in Verbindung mit Anlage 3,
+
+2. für sämtliche Ausschreibungen nach diesem Gesetz
+
+a) Konkretisierungen der Regelungen zur Anrechenbarkeit von Investitionen auf das Erreichen der Mindestinvestitionsschwellen nach § 14 Absatz 2 in Verbindung mit Anlage 5,
+
+b) konkretisierende Vorgaben zum Präqualifizierungsverfahren nach den Abschnitten 5 und 8, insbesondere zur Erbringung des Herkunftsnachweises beziehungsweise vergleichbarer Nachweise nach § 15 Absatz 2 in Verbindung mit § 62 Absatz 1 Nummer 6 Buchstabe d, und
+
+c) die Bundesnetzagentur zu ermächtigen, zur näheren Bestimmung der Regelungen im Anwendungsbereich dieses Gesetzes konkretisierende Vorgaben durch Festlegungen nach § 29 Absatz 1 des Energiewirtschaftsgesetzes zu treffen.
 
 ### § 86 — Beleihung, Kostenregelung
 
@@ -1257,32 +1451,250 @@ Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, durch Rechts
 
 Die Bestimmungen nach § 4 Absatz 2 und 3, den §§ 5 und 6 und den Abschnitten 3, 4, 7, 9 und 10 dürfen erst nach der beihilferechtlichen Genehmigung durch die Europäische Kommission und nur nach Maßgabe dieser Genehmigung angewendet werden. Das Bundesministerium für Wirtschaft und Energie macht den Tag der Bekanntgabe der beihilferechtlichen Genehmigung jeweils im Bundesanzeiger bekannt.
 
-### Anlage 1 — (zu § 6 Absatz 2)
+### Anlage 1 — (zu § 6 Absatz 2) Methodik zur Ermittlung des Ausschreibungsvolumens für die Ausschreibung für Kapazitäten
 
-– Kapazitäten, die die Kohlenstoffdioxid-Emissionsgrenzwerte nach Artikel 22 Absatz 4 der Verordnung (EU) 2019/943 nicht einhalten;
+(Fundstelle: BGBl. 2026 I Nr. 210a, S. 40 - 41)
 
-### Anlage 2 — (zu § 15)
+| 1. | Begriffsbestimmungen |
+| --- | --- |
+|  | Im Sinne dieser Anlage ist |
+|  | „Lastunterdeckung“ eine Situation, in der die Stromnachfrage in 1 Stunde des Berechnungsjahres in einer modellierten Zone nicht vollständig marktlich gedeckt werden kann, |
+|  | „Versorgungssicherheitsberechnung“ das Ausführen des probabilistischen Versorgungssicherheitsmodells zur Ermittlung der erwarteten Stunden in 1 Jahr mit Lastunterdeckung. |
+| 2. | Berechnung des Gesamtbedarfs |
+| 2.1 | Grundlage ist die Abschätzung der Angemessenheit der Ressourcen auf nationaler Ebene (Versorgungssicherheitsmonitoring) im Sinne des Artikels 24 der Verordnung (EU) 2019/943. Die Ermittlung des Gesamtbedarfs an Kapazitäten erfolgt auf Basis des jeweils jüngsten Versorgungssicherheitsmonitorings und einem entsprechenden zentralen Referenzszenario, welches eine Verletzung des Zuverlässigkeitsstandards identifiziert. Ist das jüngste Versorgungssicherheitsmonitoring zum Zeitpunkt der Bekanntgabe des Ausschreibungsvolumens älter als 12 Monate, kann die Bundesnetzagentur auf den jeweils jüngsten Bericht zur Abschätzung der Angemessenheit der Ressourcen auf europäischer Ebene nach Artikel 23 der Verordnung (EU) 2019/943 zurückgreifen, sofern dieser jünger als 12 Monate und von der europäischen Agentur für die Zusammenarbeit der Energieregulierungsbehörden genehmigt ist. Für die erstmalige Ermittlung des Gesamtbedarfs an Kapazitäten für die Ausschreibung von Kapazitäten zum 1. Dezember 2027 übermittelt die Bundesnetzagentur das zugrundeliegende Versorgungssicherheitsmonitoring an die Europäische Agentur für die Zusammenarbeit der Energieregulierungsbehörden. Soweit die Europäische Agentur für die Zusammenarbeit der Energieregulierungsbehörden eine Stellungnahme gemäß dem Verfahren nach Artikel 24 Absatz 3 der Verordnung (EU) 2019/943 abgibt, ist diese von der Bundesnetzagentur zu berücksichtigen. Wenn eine Berücksichtigung nicht möglich ist, ermittelt die Bundesnetzagentur den Gesamtbedarf auf Grundlage des jüngsten Berichts zur Abschätzung der Angemessenheit der Ressourcen auf europäischer Ebene nach Artikel 23 der Verordnung (EU) 2019/943. Eine erneute Stellungnahme der Europäischen Agentur für die Zusammenarbeit der Energieregulierungsbehörden für das Versorgungssicherheitsmonitoring, das dem Gesamtbedarf an Kapazitäten für die Ausschreibung von Kapazitäten zum 1. Oktober 2029 zugrunde liegt, ist einzuholen, wenn das nachfolgende Versorgungssicherheitsmonitoring gegenüber dem zuvor vorgelegten Versorgungssicherheitsmonitoring methodisch erheblich verändert wird. |
+| 2.2 | Die Berechnung erfolgt für den mit der Ausschreibung von Kapazitäten adressierten Erbringungszeitraum. Wird dieser im zugrundeliegenden Bericht nach Nummer 2.1 nicht unmittelbar modelliert, wird der Gesamtbedarf an Kapazitäten auf Basis der nächstgelegenen modellierten Zeiträume monatsscharf linear interpoliert. |
+| 2.3 | Der Gesamtbedarf an Kapazitäten entspricht der Summe aus der Referenzkapazität und, falls das zugrundeliegende Versorgungssicherheitsmonitoring eine Verletzung des Zuverlässigkeitsstandards identifiziert, der Anpassungskapazität. Beide Kapazitäten werden in reduzierter Kapazität ausgedrückt. Sofern das Versorgungssicherheitsmonitoring als Grundlage zur Bestimmung des Gesamtbedarfs herangezogen wird, gelten die folgenden in den Nummern 2.3 und 2.4 genannten Berechnungsgrundsätze: Zur Bestimmung der Referenzkapazität werden alle Stunden untersucht, in denen die Versorgungssicherheitsberechnung des zugrundeliegenden Versorgungssicherheitsmonitorings eine Lastunterdeckung erwartet. Für jede unterdeckte Stunde wird der Strombedarf in der deutsch-luxemburgischen Gebotszone inklusive der vorzuhaltenden Regelleistung und abzüglich der nicht gedeckten Energie bestimmt und der Durchschnitt über alle Stunden mit Lastunterdeckung gebildet. Zur Bestimmung der Anpassungskapazität wird ein iteratives Verfahren auf Basis des probabilistischen Versorgungssicherheitsmodells angewandt. Der Startpunkt des iterativen Verfahrens ergibt sich aus der Betrachtung aller Stunden, in denen die Versorgungssicherheitsberechnung des zugrundeliegenden Versorgungssicherheitsmonitorings eine Lastunterdeckung erwartet. Für die deutsch-luxemburgische Gebotszone werden die unterdeckten Stunden nach ihrer Lastunterdeckung absteigend sortiert. Anhand dieser Reihenfolge soll diejenige Kapazität bestimmt werden, mit der der Zuverlässigkeitsstandard aufwandsminimierend, also mit der geringsten Kapazitätsmenge, erfüllt werden kann. |
+|  | Diese Kapazitätsmenge soll im probabilistischen Versorgungssicherheitsmodell zusätzlich zum Ergebnis des integrierten Investitions- und Einsatzmodells des zugrundeliegenden Versorgungssicherheitsmonitorings berücksichtigt werden und iterativ angepasst werden, bis das probabilistische Versorgungssicherheitsmodell die Erfüllung des Zuverlässigkeitsstandards anzeigt. Der Zuverlässigkeitsstandard gilt hierbei als erreicht, sobald die erwartete Lastunterdeckung des probabilistischen Versorgungssicherheitsmodells bis zu 15 Minuten über oder unter dem Zuverlässigkeitsstandard liegt oder maximal 5 Iterationen durchgeführt wurden. In letzterem Fall ergibt sich die Anpassungskapazität aus der Kapazitätsmenge der Iteration, die dem Zuverlässigkeitsstandard am nächsten kommt und derjenigen Kapazitätsmenge, die gemäß der Methodik zur Ermittlung des Startpunkts noch zur Erreichung des Zuverlässigkeitsstandards notwendig ist. Ergänzend soll auch für alle weiteren modellierten Gebotszonen, für die eine Verletzung des jeweiligen Zuverlässigkeitsstandards identifiziert wurde, diejenige Kapazität bestimmt werden, mit der der jeweilige Zuverlässigkeitsstandard aufwandsminimierend erfüllt werden kann. Die so ermittelten Kapazitäten sind bei der iterativen Anpassung des probabilistischen Versorgungssicherheitsmodells entsprechend zu berücksichtigen. |
+| 2.4 | Abweichend von Nummer 2.3 kann in der Ausschreibung für Kapazitäten nach § 6 im Jahr 2027 die Anpassungskapazität dem Startpunkt des iterativen Verfahrens entsprechen. |
+| 2.5 | Sofern die Bundesnetzagentur auf den Bericht zur Abschätzung der Angemessenheit der Ressourcen auf europäischer Ebene nach Artikel 23 der Verordnung (EU) 2019/943 zurückgreift, sind die dort mit veröffentlichten Angaben zum Gesamtbedarf an Kapazitäten heranzuziehen. |
+| 3. | Bestimmung des Ausschreibungsvolumens |
+| 3.1 | Um das Ausschreibungsvolumen zu bestimmen, werden von dem nach Nummer 2.3 ermittelten Gesamtbedarf folgende Kapazitäten in reduzierter Leistung abgezogen: |
+|  | – Kapazitäten, die die Kohlenstoffdioxid-Emissionsgrenzwerte nach Artikel 22 Absatz 4 der Verordnung (EU) 2019/943 nicht einhalten; |
+|  | – Kapazitäten, die nach § 11 Absatz 1 aufgrund einer anderweitigen Förderung nicht teilnahmeberechtigt sind; |
+|  | – bereits in früheren Ausschreibungen bezuschlagte Kapazitäten, deren Verpflichtungszeitraum den relevanten Erbringungszeitraum umfasst; Gebote, die nach § 48 Absatz 4 Satz 4 Nummer 1 und 2 bei der Erreichung des Ausschreibungsvolumens unberücksichtigt bleiben, bleiben auch hier unberücksichtigt; |
+|  | – die maximale Eintrittskapazität für die grenzüberschreitende Beteiligung, die nach Artikel 26 Absatz 11 Buchstabe a der Verordnung (EU) 2019/943 in Verbindung mit Anhang I des Beschlusses Nr. 36/2020 von der Agentur für die Zusammenarbeit der Energieregulierungsbehörden vom 22. Dezember 2020 für die deutsch-luxemburgische Gebotszone bestimmt wird. |
+|  | Stichtag für die zu ermittelnden Kapazitäten ist der 31. Oktober 2032. |
+| 3.2 | Die in Nummer 3.1 genannten Kapazitäten werden für den Erbringungszeitraum anhand des jeweiligen Berichts nach Nummer 2.1 sowie weiterer verfügbarer Daten abgeschätzt. Soweit diese Daten nicht der Bundesnetzagentur, aber dem Bundesministerium für Wirtschaft und Energie, den Übertragungsnetzbetreibern, dem Umweltbundesamt oder dem Bundesamt für Wirtschaft und Ausfuhrkontrolle vorliegen und zur Bestimmung der Kapazitäten nach Nummer 3.1 notwendig sind, sind die Daten auf Verlangen der Bundesnetzagentur bereitzustellen. Die Bundesnetzagentur kann hierfür eine angemessene Frist setzen; die angeforderten Informationen sind innerhalb dieser Frist zur übermitteln. Wird der Erbringungszeitraum im zugrundeliegenden Bericht nach Nummer 2.1 nicht unmittelbar modelliert, werden die Kapazitäten auf Basis der nächstgelegenen modellierten Erbringungszeiträume monatsscharf linear interpoliert. Sofern und soweit nicht alle notwendigen Daten verfügbar sind, sind die Kapazitäten unter Einbindung des Bundesministeriums für Wirtschaft und Energie sowie der Übertragungsnetzbetreiber und unter Verwendung aktuell verfügbarer Daten für den Erbringungszeitraum von der Bundesnetzagentur abzuschätzen. |
+| 3.3 | Das Ausschreibungsvolumen soll um die reduzierte Leistung von Erzeugungskapazitäten reduziert werden, die erwartbar trotz Teilnahmeberechtigung auf eine Teilnahme an der Ausschreibung verzichten. Diese Kapazitäten können anhand des zugrundeliegenden Versorgungssicherheitsberichts, der dort hinterlegten Annahmen und verwendeten Quellen, des Marktstammdatenregisters sowie aus den Ergebnissen der Präqualifikation abgeschätzt werden. Für diesen Zweck stellen die Übertragungsnetzbetreiber der Bundesnetzagentur die notwendigen Daten in aggregierter Form unmittelbar nach der Entscheidung über die vollständige und vorläufige Präqualifizierung nach § 32 Absatz 1 zur Verfügung. Um der Unsicherheit in der Abschätzung Rechnung zu tragen und ein Ausschreibungsvolumen sicherzustellen, das die Gewährleistung des Zuverlässigkeitsstandards ermöglicht, können Sicherheitsabschläge im Umfang von bis zu 25 Prozent derjenigen Kapazitäten vorgesehen werden, die durch die Schätzung ermittelt werden. Die Begrenzung der Ausschreibung des Jahres 2027 auf 75 Prozent des Ausschreibungsvolumens nach § 6 Absatz 4 findet vor der Korrektur der hier beschriebenen teilnahmeberechtigten, aber nicht bietenden Kapazitäten statt. |
 
-• Batteriezellen
+### Anlage 2 — (zu § 15) Produktherkunft
 
-• Batterie-Managementsysteme
+(Fundstelle: BGBl. 2026 I Nr. 210a, S. 42 - 43)
 
-• Wechselrichter
+| Endprodukt | Wichtigste spezifische Bauteile |
+| --- | --- |
+| Batterien | Das Batteriespeichersystem sowie nachfolgende wichtigste spezifische Bauteile müssen jeweils aus den in § 15 Absatz 1 genannten Regionen stammen: • Batteriezellen • Batterie-Managementsysteme • Wechselrichter Zusätzlich muss von den nachfolgenden wichtigsten spezifischen Bauteilen mindestens ein Element aus den in § 15 Absatz 1 genannten Regionen stammen: • Batteriesätze • Batteriemodule • Kathoden-Aktivmaterialien • Anoden-Aktivmaterialien • Elektrolyte • Separatoren • Stromabnehmer (einschließlich dünner Kupfer-, Aluminium-, Nickel- und Kohlenstofffolien) • Batterie-Wärmemanagementsysteme |
+| Gaskraftwerk mit Gasmotoren | Nachfolgendes wichtigstes spezifisches Bauteil muss aus den in § 15 Absatz 1 genannten Regionen stammen: • Gasmotoren Zusätzlich müssen von den nachfolgenden wichtigsten spezifischen Bauteilen mindestens zwei Elemente aus den in § 15 Absatz 1 genannten Regionen stammen: • Gasmischanlage/Gasregelstrecke • Zylinderblock • Brennraum • Zündsystem • Rotor/Welle • Kohlenstoffmonoxid-Katalysator, SCR-Katalysator (Selektive katalytische Reduktion) oder Abhitzedampferzeuger • Generator • Transformator |
+| Gaskraftwerk mit Gasturbinen und/oder Dampfturbinen | Nachfolgendes wichtigstes spezifisches Bauteil muss aus den in § 15 Absatz 1 genannten Regionen stammen: • Gasturbinen oder Dampfturbinen Zusätzlich müssen von den nachfolgenden wichtigsten spezifischen Bauteilen mindestens zwei Elemente aus den in § 15 Absatz 1 genannten Regionen stammen: • Verdichter • Laufschalen • Leitschaufeln • Brennkammer • Rotor/Welle • Kohlenstoffmonoxid-Katalysator, SCR-Katalysator (Selektive katalytische Reduktion) oder Abhitzedampferzeuger • Generator • Transformator |
+| Offshore-Windenergieanlagen | Von den nachfolgenden wichtigsten spezifischen Bauteilen müssen mindestens zwei Elemente aus den in § 15 Absatz 1 genannten Regionen stammen: • Gondeln (Baugruppe) • Rotornaben • Haupt-, Azimut- und Blattlager • Direktantrieb-Antriebsstränge (einschließlich Generator) beziehungsweise Getriebe-Antriebsstränge (einschließlich Generator) • Dauermagneten für Windturbinen • Getriebekästen für Windturbinen • Rotorblätter • Türme • Fundamente, Schwimmer |
+| Onshore-Windturbinen | Von den nachfolgenden wichtigsten spezifischen Bauteilen müssen mindestens zwei Elemente aus den in § 15 Absatz 1 genannten Regionen stammen: • Gondeln (Baugruppe) • Rotornaben • Haupt-, Azimut- und Blattlager • Direktantrieb-Antriebsstränge (einschließlich Generator) beziehungsweise Getriebe-Antriebsstränge (einschließlich Generator) • Dauermagneten für Windturbinen • Getriebekästen für Windturbinen • Rotorblätter • Türme |
+| Pumpspeicherung | Von den nachfolgenden wichtigsten spezifischen Bauteilen muss mindestens ein Element aus den in § 15 Absatz 1 genannten Regionen stammen: • Reversible Pumpturbinen und Pumpenläufer • Verteiler mit Leitschaufeln |
+| Photovoltaik-Systeme | Nachfolgende wichtigste spezifische Bauteile müssen jeweils aus den in § 15 Absatz 1 genannten Regionen stammen: • Photovoltaik-Wechselrichter • Photovoltaik-Zellen oder Äquivalent |
+| Redox-Flow-Energiespeicherung | Von den nachfolgenden wichtigsten spezifischen Bauteilen muss mindestens ein Element aus den in § 15 Absatz 1 genannten Regionen stammen: • Elektrolyte • Separatoren • Stromabnehmer • Elektrodenplatten |
+| Solarthermische Kraftwerke mit Strahlungsbündelung (concentrated solar power (CSP) plants) | Von den nachfolgenden wichtigsten spezifischen Bauteilen muss mindestens ein Element aus den in § 15 Absatz 1 genannten Regionen stammen: • CSP-Reflektoren • CSP-Nachführsysteme einschließlich spezifischer Befestigungen • CSP-Strahlungsempfänger (Brennpunkt- oder -linie) |
+| Wasserturbinensysteme | Von den nachfolgenden wichtigsten spezifischen Bauteilen muss mindestens ein Element aus den in § 15 Absatz 1 genannten Regionen stammen: • Wasserturbinenläufer • Verteiler mit Leitschaufeln |
 
-### Anlage 3 — (zu § 23 Absatz 1)
+### Anlage 3 — (zu § 23 Absatz 1) Methodik zur Ermittlung der Reduktionsfaktoren und Technologieklassen für die Ausschreibungen für Erzeugungskapazitäten und Kapazitäten
 
-– „ELUD,t“ die Menge der Ereignisse e für das Berechnungsjahr t des probabilistischen Versorgungssicherheitsmodells, in denen es in einem zusammenhängenden Zeitraum zu einer Lastunterdeckung kommt,
+(Fundstelle: BGBl. 2026 I Nr. 210a, S. 44 - 46)
 
-### Anlage 4 — (zu § 23 Absatz 2)
+| 1. | Begriffsbestimmungen |
+| --- | --- |
+|  | Im Sinne dieser Anlage ist |
+|  | – „ELUD,t“ die Menge der Ereignisse e für das Berechnungsjahr t des probabilistischen Versorgungssicherheitsmodells, in denen es in einem zusammenhängenden Zeitraum zu einer Lastunterdeckung kommt, |
+|  | – „Erzeugungi,t,m“ die Erzeugung in Megawattstunden der Technologieklasse i für das Berechnungsjahr t in der Stunde m des probabilistischen Versorgungssicherheitsmodells, |
+|  | – „LUD“ Lastunterdeckung eine Situation, in der die Stromnachfrage in 1 Stunde des Berechnungsjahres t in der deutsch-luxemburgischen Gebotszone nicht vollständig marktlich gedeckt werden kann, |
+|  | – „Installierte Nettonennleistungi,t“ die installierte Kapazität in Megawatt der Technologieklasse i für das Berechnungsjahr t des probabilistischen Versorgungssicherheitsmodells, |
+|  | – „MLUD,t“ die Menge der Stunden m für das Berechnungsjahr t des probabilistischen Versorgungssicherheitsmodells, in denen es zu einer Lastunterdeckung kommt, |
+|  | – „NLUD,t“ die Anzahl der Stunden für das Berechnungsjahr t des probabilistischen Versorgungssicherheitsmodells, in denen die Last nicht vollständig marktlich gedeckt werden kann, |
+|  | – „Reduktionsfaktori,t“ der Faktor in Prozent, der die nominale Leistung von Anlagen einer Technologieklasse i für das Berechnungsjahr t des probabilistischen Versorgungssicherheitsmodells in reduzierte Leistung umwandelt, |
+|  | – „Te“ die Dauer in Stunden des Ereignis e, |
+|  | – „ [Abbildung: siehe amtliche Fassung] “ die verfügbare Erzeugungsdauer in Stunden der energiebegrenzten Technologieklasse i zu Beginn von Ereignis e unter Berücksichtigung technischer Beschränkungen wie dem Wirkungsgrad und der Möglichkeit zum Aufladen zwischen zwei aufeinanderfolgenden Ereignissen e, |
+|  | – „tNVi“ die statistisch erwartbare ungeplante und geplante technische Nichtverfügbarkeit in den Stunden mit Lastunterdeckung der Technologieklasse i. |
+| 2. | Berechnung der Reduktionsfaktoren |
+| 2.1 | Berechnungsgrundsätze |
+| 2.1.1 | Die Bundesnetzagentur ermittelt die Reduktionsfaktoren auf Basis des Versorgungssicherheitsmonitorings und Szenarios nach Anlage 1 Nummer 2.1, unter Berücksichtigung der Anpassungskapazität nach Anlage 1 Nummer 2.3, sodass der nationale Zuverlässigkeitsstandard eingehalten wird. |
+| 2.1.2 | Die Berechnung erfolgt für den mit der Ausschreibung adressierten Erbringungszeitraum. Wird dieser im zugrundeliegenden Bericht nach Anlage 1 Nummer 2.1 nicht unmittelbar modelliert, werden die Reduktionsfaktoren auf Basis der nächstgelegenen modellierten Erbringungszeiträume monatsscharf linear interpoliert. |
+| 2.1.3 | Abweichend von Nummer 2.1.2 erfolgt die Berechnung der Reduktionsfaktoren für die Ausschreibung von Erzeugungskapazitäten nach § 5 für den mit der Ausschreibung adressierten Verpflichtungszeitraum von 15 Jahren. Der anzuwendende Reduktionsfaktor ergibt sich aus dem Mittelwert aller jährlichen Reduktionsfaktoren des Verpflichtungszeitraums. Für Jahre, die im zugrundeliegenden Bericht nach Anlage 1 Nummer 2.1 nicht unmittelbar modelliert werden, sind die jahresscharfen Reduktionsfaktoren über lineare Interpolation zu ermitteln. Für die Jahre nach dem letzten modellierten Jahr ist der Reduktionsfaktor des letzten modellierten Jahres anzusetzen. |
+| 2.1.4 | Die Reduktionsfaktoren für die Technologieklassen „Flexible Lasten“ und „Kleinanlagenpool“ werden nur für Ausschreibungen für Kapazitäten nach § 6 ermittelt. |
+| 2.2 | Berechnungsmethodik |
+| 2.2.1 | Für jede unter Nummer 3 aufgeführte Technologieklasse ergibt sich der jeweilige Reduktionsfaktor nach der Formel: [Abbildung: siehe amtliche Fassung] |
+| 2.2.2 | Für energiebegrenzte Technologieklassen (Flexible Lasten, Kleinanlagenpools, Pumpspeicher, Batterien und sonstige Speicher) werden die Reduktionsfaktoren nach Nummer 2.2.1 nach stundenscharfer Höchsterbringungsdauer differenziert. Reduktionsfaktoren für energiebegrenzte Technologien mit Höchsterbringungsdauern, die im Bericht nach Nummer 2.1.1 nicht explizit modelliert werden, können auf Basis der nächstgelegenen höchsterbringungsdauerspezifischen Reduktionsfaktoren der gleichen Technologienklasse linear interpoliert werden. Die höchsterbringungsdauerspezifischen Reduktionsfaktoren für energiebegrenzte Technologieklassen werden für die Ausschreibung von Erzeugungskapazitäten und die Ausschreibung von Kapazitäten im Jahr 2027 so lange ermittelt, bis der Reduktionsfaktor den höchsten Wert erreicht, der nach der Modellierung im zugrundeliegenden Bericht nach Nummer 2.1.1 unter Berücksichtigung technischer Nichtverfügbarkeiten und dem Anlageneinsatz im Modell möglich ist. Für alle weiteren Ausschreibungen von Kapazitäten kann die Bundesnetzagentur die Reduktionsfaktoren bis zu einer Höchsterbringungsdauer ermitteln, wie sie nach der Erfahrung vorheriger Ausschreibungen von den Bietern voraussichtlich benötigt werden. |
+| 2.2.3 | Abweichend von den Nummern 2.2.1 und 2.2.2 kann für die Ausschreibung von Erzeugungskapazitäten nach § 5 sowie für die Ausschreibung von Kapazitäten nach § 6 im Jahr 2027 der Reduktionsfaktor für energiebegrenzte Technologieklassen (Flexible Lasten, Kleinanlagenpools, Pumpspeicher, Batterien und sonstige Speicher) nach der folgenden Formel bestimmt werden: [Abbildung: siehe amtliche Fassung] |
+| 2.2.4 | Sofern die Bundesnetzagentur nach Anlage 1 Nummer 2.1 den Bericht zur Abschätzung der Angemessenheit der Ressourcen auf europäischer Ebene nach Artikel 23 der Verordnung (EU) 2019/943 nutzt, kann sie abweichend von den Nummern 2.2.2 und 2.2.3 Reduktionsfaktoren nach der Methode nach Artikel 23 Absatz 3 der Verordnung (EU) 2019/943 in der jeweils aktuellsten von der europäischen Agentur für die Zusammenarbeit der Energieregulierungsbehörden genehmigten Fassung bestimmen. |
+| 2.2.5 | Neben den Reduktionsfaktoren veröffentlicht die Bundesnetzagentur für die einzelnen Technologieklassen auch die jeweiligen technischen Verfügbarkeitsfaktoren und, im Fall von energiebegrenzten Technologieklassen, die Zyklenwirkungsgrade nach Anlage 6, die bei der Berechnung des Reduktionsfaktors berücksichtigt wurden. Der technische Verfügbarkeitsfaktor basiert auf der durchschnittlichen ungeplanten und geplanten Nichtverfügbarkeit in den Stunden mit Lastunterdeckung der jeweiligen Technologieklasse. Sofern die Reduktionsfaktoren nach Nummer 2.2.3 ermittelt werden, ist die technische Nichtverfügbarkeit aus der Formel in Nummer 2.2.3 maßgeblich. Im Fall der Technologieklassen Wind an Land, Wind auf See und Photovoltaik berücksichtigt der technische Verfügbarkeitsfaktor darüber hinaus auch die begrenzte Verfügbarkeit aufgrund des Dargebots. Im Fall von Stromspeicheranlagen ist der Zyklenwirkungsgrad definiert als das Produkt aus Lade- und Entladewirkungsgrad, bei regelbaren Lasten ergibt sich der Zyklenwirkungsgrad über die Zeit, in der die regelbare Last zur Verfügung beziehungsweise nicht zur Verfügung steht. |
+| 3. | Technologieklassen |
+|  | Gas- und Dampfturbinenkraftwerk, auch bei Einsatz von Wasserstoff |
+|  | Gasturbinen ohne Abhitzekessel, Gasmotoren, sonstige Gaskraftwerke, jeweils auch bei Einsatz von Wasserstoff |
+|  | Anlagen zur Stromerzeugung aus fester oder flüssiger Biomasse |
+|  | Anlagen zur Stromerzeugung aus festem oder flüssigem Abfall |
+|  | Geothermie |
+|  | Regelbare Lasten |
+|  | Kleinanlagenpool |
+|  | Batterien, sonstige Speicher |
+|  | Pumpspeicher |
+|  | Wind an Land |
+|  | Wind auf See |
+|  | Photovoltaik |
+|  | Laufwasser |
+|  | Speicherwasser |
 
-### Anlage 5 — (zu § 14 Absatz 2)
+### Anlage 4 — (zu § 23 Absatz 2) Reduktionsfaktoren, technische Verfügbarkeitsfaktoren und Zyklenwirkungsgrade nach Technologieklassen für die Ausschreibungen für Langzeitkapazitäten
 
-– „einmalige Investitionskosten“: Nur einmalige Investitionskosten sind anrechenbar. Nicht anrechenbar sind wiederkehrende Investitionskosten, laufende Betriebskosten und Wartungs- und Instandhaltungskosten.
+(Fundstelle: BGBl. 2026 I Nr. 210a, S. 47 - 48)
 
-### Anlage 6 — (zu § 65)
+| Technologieklasse | Reduktionsfaktor | Technischer Verfügbarkeitsfaktor | Zyklenwirkungsgrad |  |
+| --- | --- | --- | --- | --- |
+| Gas- und Dampfturbinenkraftwerk, auch bei Einsatz von Wasserstoff | 0,85 | 0,85 |  |  |
+| Gasturbinen ohne Abhitzekessel, Gasmotoren, sonstige Gaskraftwerke, jeweils auch bei Einsatz von Wasserstoff | 0,85 | 0,85 |  |  |
+| Anlagen zur Stromerzeugung aus fester oder flüssiger Biomasse | 0,84 | 0,84 |  |  |
+| Anlagen zur Stromerzeugung aus festem oder flüssigem Abfall | 0,99 | 0,99 |  |  |
+| Geothermie | 0,97 | 0,97 |  |  |
+| Batterien und sonstige Speicher mit einer Höchsterbringungsdauer von |  | 1,00 | 0,92 |  |
+|  | 1 Stunde | – |  |  |
+|  | 2 Stunden | – |  |  |
+|  | 3 Stunden | – |  |  |
+|  | 4 Stunden | – |  |  |
+|  | 5 Stunden | – |  |  |
+|  | 6 Stunden | – |  |  |
+|  | 7 Stunden | – |  |  |
+|  | 8 Stunden | – |  |  |
+|  | 9 Stunden | – |  |  |
+|  | 10 Stunden | 0,58 |  |  |
+|  | 11 Stunden | 0,62 |  |  |
+|  | 12 Stunden | 0,66 |  |  |
+|  | 13 Stunden | 0,69 |  |  |
+|  | 14 Stunden | 0,72 |  |  |
+|  | 15 Stunden | 0,75 |  |  |
+|  | 16 Stunden | 0,77 |  |  |
+|  | 17 Stunden | 0,80 |  |  |
+|  | 18 Stunden | 0,82 |  |  |
+|  | 19 Stunden | 0,84 |  |  |
+|  | 20 Stunden | 0,85 |  |  |
+|  | 21 Stunden | 0,87 |  |  |
+|  | 22 Stunden | 0,88 |  |  |
+|  | 23 Stunden | 0,89 |  |  |
+|  | 24 Stunden | 0,89 |  |  |
+| Pumpspeicher mit einer Höchsterbringungsdauer von |  | 0,89 | 0,80 |  |
+|  | 1 Stunde | – |  |  |
+|  | 2 Stunden | – |  |  |
+|  | 3 Stunden | – |  |  |
+|  | 4 Stunden | – |  |  |
+|  | 5 Stunden | – |  |  |
+|  | 6 Stunden | – |  |  |
+|  | 7 Stunden | – |  |  |
+|  | 8 Stunden | – |  |  |
+|  | 9 Stunden | – |  |  |
+|  | 10 Stunden | 0,51 |  |  |
+|  | 11 Stunden | 0,55 |  |  |
+|  | 12 Stunden | 0,58 |  |  |
+|  | 13 Stunden | 0,61 |  |  |
+|  | 14 Stunden | 0,63 |  |  |
+|  | 15 Stunden | 0,66 |  |  |
+|  | 16 Stunden | 0,68 |  |  |
+|  | 17 Stunden | 0,70 |  |  |
+|  | 18 Stunden | 0,72 |  |  |
+|  | 19 Stunden | 0,74 |  |  |
+|  | 20 Stunden | 0,75 |  |  |
+|  | 21 Stunden | 0,76 |  |  |
+|  | 22 Stunden | 0,77 |  |  |
+|  | 23 Stunden | 0,78 |  |  |
+|  | 24 Stunden | 0,79 |  |  |
+| Wind an Land | 0,04 | 0,04 |  |  |
+| Wind auf See | 0,09 | 0,09 |  |  |
+| Photovoltaik | 0,02 | 0,02 |  |  |
+| Laufwasser | 0,94 | 0,94 |  |  |
+| Speicherwasser | 0,82 | 0,82 |  |  |
 
-– „i“ ein Laufindex, der ein Gebot beschreibt,
+### Anlage 5 — (zu § 14 Absatz 2) Investitionskosten für Mindestinvestitionsschwellen
 
-### Anlage 7 — (zu den §§ 66 und 81)
+(Fundstelle: BGBl. 2026 I Nr. 210a, S. 49)
 
-– i ein Laufindex über alle bezuschlagten Gebote i,
+| 1. | Anrechnungsgrundsatz |
+| --- | --- |
+|  | Für die Überschreitung der jeweils geltenden Mindestinvestitionsschwellen nach § 14 Absatz 1 anrechenbar sind alle einmaligen Investitionskosten, deren Zweck ausschließlich in der Bereitstellung von installierter Leistung zur Erfüllung der Kapazitätsverpflichtung liegt. Anrechenbar sind nur Investitionen, die unmittelbar auf die physische oder technische Bereitstellung von installierter Leistung nach Maßgabe dieses Gesetzes gerichtet sind. Jede Investition ist nur einmal anrechenbar. |
+| 2. | Im Einzelnen: |
+| 2.1 | – „einmalige Investitionskosten“: Nur einmalige Investitionskosten sind anrechenbar. Nicht anrechenbar sind wiederkehrende Investitionskosten, laufende Betriebskosten und Wartungs- und Instandhaltungskosten. |
+| 2.2 | – „Zweck ausschließlich“: Die Investitionen müssen eindeutig und ausschließlich auf die physische Bereitstellung von installierter Leistung gerichtet sein. Investitionen sind nicht anrechenbar, wenn mit ihnen andere Zwecke verfolgt werden oder verbunden sind als die Schaffung von Kapazität. |
+| 2.3 | – „Bereitstellung installierter Leistung“: Investitionen müssen installierte Leistung dem Stromnetz zur Verfügung stellen. Dies kann ausschließlich auf folgende Arten erfolgen: |
+| 2.3.1 | Investitionskosten zur Neuerrichtung einer Anlage. Bei den Ausschreibungen für Langzeitkapazitäten und Erzeugungskapazitäten gelten die Standortkriterien nach § 12 Absatz 3. |
+| 2.3.2 | Investitionskosten zur Erweiterung der installierten Leistung einer bereits bestehenden Anlage. Referenzpunkt für die Erweiterung ist nach § 12 Absatz 3 Nummer 2 Buchstabe d Doppelbuchstabe bb die Bestandskapazität der Anlage zum Ablauf des 31. Dezember 2025 bei den Ausschreibungen für Langzeitkapazitäten und Erzeugungskapazitäten. Hierunter sind nur Investitionskosten in die Erweiterung der bestehenden installierten Leistung anrechenbar, nicht hingegen Investitionskosten in die Bestandskapazität. |
+| 2.3.3 | Investitionskosten für eine wesentliche Verlängerung der erwarteten technischen Lebensdauer der Anlage (Modernisierungen), wobei die Anlage zum Zeitpunkt des Antrags auf vorläufige Präqualifizierung nach Abschnitt 5 bereits vollständig abgeschrieben sein muss. Anlagen gelten 25 Jahre nach Inbetriebnahme als vollständig abgeschrieben. Diese Investitionskosten sind ausschließlich im Rahmen der Ausschreibungen für Kapazitäten anrechenbar. |
+| 2.3.4 | Investitionskosten, die sowohl nach Nummer 2.3.2 zu einer Erweiterung der installierten Leistung als auch nach Nummer 2.3.3 zu einer wesentlichen Verlängerung der erwarteten technischen Lebensdauer einer Anlage führen, sind beide anrechenbar bei den Ausschreibungen für Kapazitäten. |
+| 2.4 | – „zur Erfüllung der Kapazitätsverpflichtung“: Nur Investitionen im Umfang der gebotenen nominalen Leistung sind anrechenbar. Nicht anrechenbar sind Investitionen in die Schaffung von zusätzlicher installierter Leistung, die über die gebotene nominale Leistung hinausgeht. Zur Erfüllung der Kapazitätsverpflichtung sind auch Investitionskosten anrechenbar zur Herstellung der Kompatibilität der Anlage mit den technischen Anforderungen an die Anlage nach Abschnitt 3, die ohne diese Investitionen nicht erfüllt wären. Unter technische Anforderungen fallen die Anforderungen zur Erbringung von Momentanreserve nach § 16, die Anforderungen an die Betriebsfähigkeit mit Wasserstoff nach § 17 sowie die Anforderungen zur Einhaltung der Emissionsgrenzwerte nach § 9. |
+| 2.5 | – „physische oder technische Bereitstellung“: Nur Investitionen in die physische oder technische Bereitstellung von installierter Leistung sind anrechenbar, also Herstellungs- und Anschaffungskosten. Hierzu zählen sämtliche Anlagenkomponenten, die für die Bereitstellung von installierter Leistung erforderlich sind, sowie die entsprechenden Baukosten. |
+| 3. | Spezifizierung für regelbare Lasten |
+|  | Bei regelbaren Lasten sind nur einmalige Investitionskosten anrechenbar, deren Zweck ausschließlich in der Flexibilisierung des Wirkleistungsbezugs der Anlage liegt. Hierbei ist erforderlich, dass die Anlage durch die Investitionen gegenüber kontrafaktischen und nicht-flexibilisierten Anlagen in die Lage versetzt wird, ihren Wirkleistungsbezug zu reduzieren und dadurch zusätzliche installierte Leistung bereitzustellen. Nicht anrechenbar sind Investitionen, die nicht unmittelbar der Steuerbarkeit beziehungsweise Flexibilisierung des Wirkleistungsbezugs dienen. |
+| 4. | Spezifizierung für Anlagenpools |
+|  | Die vorbenannten Anrechnungsvoraussetzungen müssen für jede im Anlagenpool enthaltene Anlage erfüllt sein. |
+
+### Anlage 6 — (zu § 65) Berechnung des Verfügbarkeitsindikators für eine Abrechnungsperiode, Referenzwert für regelbare Lasten und Kleinanlagenpools, Funktionsnachweis bei mehreren Geboten pro Anlage
+
+(Fundstelle: BGBl. 2026 I Nr. 210a, S. 50 - 53)
+
+| 1. | Begriffsbestimmungen |
+| --- | --- |
+|  | Im Sinne dieser Anlage ist: |
+|  | – „i“ ein Laufindex, der ein Gebot beschreibt, |
+|  | – „AP“ ein Laufindex über alle Abrechnungsperioden innerhalb des Verpflichtungsjahres, |
+|  | – „VIi,AP“ der Verfügbarkeitsindikator für ein Gebot i in Abrechnungsperiode AP, |
+|  | – „VIP,AP“ der Verfügbarkeitsindikator für einen Anlagenpool P in Abrechnungsperiode AP, |
+|  | – „IP“ die Menge aller Anlagen in Anlagenpool P; für ein Gebot, das sich auf einen Anlagenpool bezieht, gilt: Für Einzelanlagen im Anlagenpool mit jeweils einer installierten Leistung von gleich oder mehr als 1 Megawatt werden die Berechnungen zunächst so durchgeführt, als handele es sich bei den Einzelanlagen um einzelne Gebote i; ein Kleinanlagenpool gilt als eine Einzelanlage, |
+|  | – „HPV“ eine Hochpreisviertelstunde, |
+|  | – „HPV-Sequenz“ ein zusammenhängender Zeitraum aufeinanderfolgender HPV; eine HPV-Sequenz beginnt jeweils mit der ersten HPV, die auf eine Viertelstunde, die keine HPV ist, folgt, und endet mit der letzten HPV, bevor wieder eine Viertelstunde auftritt, die keine HPV ist, wobei jedoch HPV-Sequenzen, die über die Grenze zweier Abrechnungsperioden hinausgehen, in zwei separate HPV-Sequenzen an der Grenze der Abrechnungsperioden aufgeteilt werden, |
+|  | – „j“ ein Laufindex über alle HPV-Sequenzen innerhalb eines Verpflichtungsjahres, |
+|  | – „HPVj“ die j-te HPV-Sequenz innerhalb des Verpflichtungsjahres, |
+|  | – „hHPV,j“ die Dauer von HPVj in Stunden, |
+|  | – „JAP“ eine Menge, die alle Laufindizes j derjenigen HPV-Sequenzen enthält, die innerhalb einer Abrechnungsperiode AP liegen, |
+|  | – „v“ ein Laufindex über alle HPV innerhalb einer HPV-Sequenz, |
+|  | – „vj“ die Anzahl der HPV innerhalb von HPVj, |
+|  | – „δk(i)“ der technische Verfügbarkeitsfaktor für die Technologieklasse k, der die Anlage, die für das Gebot i gebotsgegenständlich ist, zugeordnet ist; für die Ausschreibung für Langzeitkapazitäten gelten für den technischen Verfügbarkeitsfaktor die Werte in Anlage 4, |
+|  | – „δp“ der rechnerisch ermittelte technische Verfügbarkeitsfaktor für den Anlagenpool P; er errechnet sich als Mittelwert aus den einzelnen technischen Verfügbarkeitsfaktoren „δk(i)“ der Einzelanlagen, die Teil des Pools sind, gewichtet nach deren jeweiliger nominaler Leistung, wie sie auch zur Herleitung des Reduktionsfaktors des Anlagenpools nach § 38 Absatz 1 Nummer 9 Buchstabe b angesetzt werden, |
+|  | – „ηk(i)“ der Zyklenwirkungsgrad („Round trip efficiency“) für die Technologieklasse k, der die Anlage, die für das Gebot i gebotsgegenständlich ist, zugeordnet ist; für die Ausschreibung für Langzeitkapazitäten gelten für den Zyklenwirkungsgrad die Werte in Anlage 4, |
+|  | Für die Parameter technischer Verfügbarkeitsfaktor δk(i) und Zyklenwirkungsgrad ηk(i) gilt gleichermaßen: Maßgeblich ist der Parameterwert, der für die Technologieklasse k in der Ausschreibung gegolten hat, in der das Gebot i bezuschlagt wurde. Für Zuschläge in den Ausschreibungen nach § 6 sind diejenigen Parameterwerte anzulegen, die von der Bundesnetzagentur im Rahmen der Bedarfsbestimmung nach § 6 Absatz 2 und der Bestimmung der Reduktionsfaktoren nach § 23 Absatz 1 angelegt wurden. Im Fall von nach § 56 erworbenen Kapazitätsverpflichtungen für Gebote, die nicht auf einen Anlagenpool bezogen sind, ist der Parameterwert maßgeblich, der nach denselben Vorgaben des § 59 Absatz 2 Satz 1 zu bestimmen ist, wie der für die Übertragung maßgebliche Reduktionsfaktor. Im Fall von nach § 56 erworbenen Kapazitätsverpflichtungen für Gebote, die auf einen Anlagenpool bezogen sind, ist der Parameterwert für jede einzelne Anlage des Anlagenpools gesondert zu bestimmen. Maßgeblich ist jeweils der Parameterwert der Technologieklasse, zu der die Einzelanlage gehört, der nach denselben Vorgaben des § 59 Absatz 2 Satz 1 zu bestimmen ist, wie der für die Übertragung maßgebliche Reduktionsfaktor des Anlagenpools. Ein Kleinanlagenpool gilt als Einzelanlage. Für ihn betragen beide Parameterwerte 1. Anzulegen ist diejenige Technologieklasse k, zu der die gebotsgegenständliche Anlage nach Anlage 3 beziehungsweise Anlage 4 gehört, je nachdem, welche zutreffend ist. |
+|  | – „RFk(i)“ der Reduktionsfaktor für die Technologieklasse k, der die Anlage, die für das Gebot i gebotsgegenständlich ist, zugeordnet ist, nach Anlage 3 beziehungsweise Anlage 4, je nachdem, welche zutreffend ist; maßgeblich ist der Reduktionsfaktor, der für die Technologieklasse in der Ausschreibung gegolten hat, in der das Gebot den Zuschlag erhalten hat; im Fall von nach § 56 erworbenen Kapazitätsverpflichtungen ist der nach § 59 Absatz 2 ermittelte Reduktionsfaktor anzulegen; für gebotsgegenständliche Anlagen von Indikativgeboten ist RFk(i) derjenige Reduktionsfaktor, der für den Funktionsnachweis nach § 70 Absatz 2 verwendet wird, |
+|  | – „hHöED,i“ für Gebote, die sich auf Anlagen energiebegrenzter Technologieklassen beziehen, die angegebene Höchsterbringungsdauer in vollen Stunden; für Gebote, die sich auf Anlagen einer energieunbegrenzten Technologieklasse beziehen, entspricht hHöED,i der Anzahl an Stunden der gesamten Abrechnungsperiode, |
+|  | – „Lk(i),j“ der angenommene Ladezustand der Technologieklasse k, der die Anlage, die für das Gebot i gebotsgegenständlich ist, zugeordnet ist, am Anfang von HPVj als relativer Faktor bezogen auf die Energiemenge, die sich aus der Multiplikation der reduzierten Leistung „rMWTeilnahme,i“ mit der Höchsterbringungsdauer hHöED,i dividiert durch den Reduktionsfaktor RFk(i) ergibt; für Anlagen einer energieunbegrenzten Technologieklasse beträgt dieser Wert 1, |
+|  | – „Wsoll,i,AP“ die für das Gebot i zu erbringende elektrische Sollenergiemenge während der Abrechnungsperiode AP, |
+|  | – „Werbracht,i,AP“ die dem Gebot i zugewiesene erbrachte elektrische Energiemenge der gebotsgegenständlichen Anlage während der Abrechnungsperiode AP, |
+|  | – „Wsoll,i,j“ die für das Gebot i zu erbringende elektrische Sollenergiemenge während einer HPV-Sequenz j innerhalb der Abrechnungsperiode, |
+|  | – „rMWTeilnahme,i“ die reduzierte Leistung von Gebot i; die reduzierte Leistung von einem Gebot für einen Anlagenpool ist die nach § 38 Absatz 1 Nummer 9 Buchstabe b angesetzte reduzierte Leistung; für Indikativgebote nach § 71 wird die reduzierte Leistung auf die für das Verpflichtungsjahr nachgewiesene reduzierte Leistung herabgesetzt, sofern die im Funktionsnachweis nach § 69 nachgewiesene reduzierte Leistung kleiner ist als die reduzierte Leistung des Indikativgebots; für Indikativgebote beträgt die nachgewiesene reduzierte Leistung 0 für HPVj, deren Beginn vor dem für das Verpflichtungsjahr maßgeblichen Messzeitraum nach § 69 Absatz 1 liegt, |
+|  | – „Rj,j-1“ die Zeit in Stunden zwischen dem Ende der vorhergehenden HPV-Sequenz j-1 und dem Beginn der HPV-Sequenz j (letzte Regenerationszeit) abzüglich der Zeit der Viertelstunden in der letzten Regenerationszeit, für die eine Ausnahme durch die ÜNB nach § 66 Absatz 3 oder nach Nummer 3.3 Satz 5 erfolgt, |
+|  | – „Rj-1,j-2“ die Zeit in Stunden zwischen dem Ende der vorvorhergehenden HPV-Sequenz j-2 und der vorhergehenden HPV-Sequenz j-1 (vorletzte Regenerationszeit) abzüglich der Zeit der Viertelstunden in der vorletzten Regenerationszeit, für die eine Ausnahme durch die ÜNB nach § 66 Absatz 3 oder nach Nummer 3.3 Satz 5 erfolgt. |
+| 2. | Zeitlicher Anwendungsbereich |
+|  | Der Verfügbarkeitsindikator wird pro Abrechnungsperiode berechnet. |
+| 3. | Berechnung |
+| 3.1 | Verfügbarkeitsindikator Besteht ein Gebot i aus einer einzelnen Anlage, ergibt sich der Verfügbarkeitsindikator für eine Abrechnungsperiode aus dem Verhältnis zwischen der dem Gebot zugewiesenen erbrachten Energiemenge und der für das Gebot zu erbringenden Sollenergiemenge: [Abbildung: siehe amtliche Fassung] Dabei kann VIi,AP keine Werte unterhalb von 0 und oberhalb von 1/δk(i) annehmen. Abweichend hierfür gilt für Einzelanlagen, die Teil eines Anlagenpools sind, dass VIi,AP auch Werte oberhalb von 1/δk(i) annehmen kann. Bezieht sich ein Gebot i auf einen Anlagenpool nach § 20, ergibt sich der Verfügbarkeitsindikator als der mit der reduzierten Leistung der einzelnen Anlagen gewichtete Mittelwert der Verfügbarkeitsindikatoren aller Anlagen aus der Menge Ip: [Abbildung: siehe amtliche Fassung] Dabei kann VIP,AP keine Werte oberhalb von 1/δP annehmen. |
+|  | Die dem Gebot zugewiesene erbrachte Energiemenge und die für das Gebot zu erbringende Sollenergiemenge für eine Abrechnungsperiode ergeben sich, indem jeweils alle dem Gebot zugewiesenen erbrachten und Sollenergiemengen der HPV-Sequenzen innerhalb der Abrechnungsperiode aufaddiert werden: [Abbildung: siehe amtliche Fassung] [Abbildung: siehe amtliche Fassung] |
+| 3.2.1 | Erbrachte Energiemenge Die dem Gebot i zugewiesene erbrachte Energiemenge in einer HPV-Sequenz (Werbracht,i,j) ergibt sich aus der erbrachten Energiemenge der gebotsgegenständlichen Anlage multipliziert mit dem Quotienten aus der für das Gebot i zu erbringenden Sollenergiemenge in der Abrechnungsperiode AP (Wsoll,i,AP) und der Summe über die für die Abrechnungsperiode zu erbringenden Sollenergiemengen aller Gebote, die derselben Anlage zugeordnet sind wie das Gebot i, wobei der Wert für die erbrachte Energiemenge in einer HPV-Sequenz keine negativen Werte annehmen kann. Die erbrachte Energiemenge ergibt sich – für Erzeugungsanlagen aus der gemessenen Nettoenergiemenge, – für regelbare Lasten und Kleinanlagenpools aus der gemessenen Nettoenergiemenge abzüglich des Referenzwerts nach Nummer 4. Für die gemessene Nettoenergiemenge pro HPV werden die Einspeisungen positiv und Entnahmen negativ gezählt. Die erbrachte Energiemenge der für Gebot i gebotsgegenständlichen Anlage ergibt sich als die Summe aller erbrachten Energiemengen pro HPV von der ersten HPV der HPV-Sequenz bis zur N-ten HPV, wobei das N herangezogen wird, bei dem die Summe der erbrachten Energiemengen pro HPV maximal ist. |
+| 3.2.2 | Sonderfälle für die gemessene Energiemenge Während einer HPV entspricht die gemessene Nettoenergiemenge der Anlage i – im Fall der Bereitstellung von negativer Regelleistung der tatsächlichen Nettoenergiemenge zuzüglich dem Absolutbetrag der abgerufenen negativen Regelenergie, – im Fall der Bereitstellung von positiver Regelleistung der tatsächlichen Nettoenergiemenge zuzüglich der bereitgestellten Regelleistung multipliziert mit einer Viertelstunde und abzüglich der abgerufenen positiven Regelenergie, – im Fall von durch die Netzbetreiber veranlassten netz- und systembedingten Maßnahmen sowie im Fall von regulatorisch vorgeschriebenen Schwarzstart- und Betriebsversuchen zur Überprüfung der Schwarzstartfähigkeit nach Artikel 44 Absatz 1 und Artikel 51 Absatz 2 der Verordnung (EU) 2017/2196 sowie Artikel 45 Absatz 2 der Verordnung (EU) 2016/631 und relevanten nationalen Vorgaben, die die Fahrweise der Anlagen beeinflussen, einer Nettoenergiemenge in Höhe der Summe der reduzierten Leistung geteilt durch RFk(i) über alle Gebote, die dieser Anlage zugeordnet sind, multipliziert mit einer Viertelstunde. Die hiernach berücksichtigten Maßnahmen sind auf der Internetplattform (§ 26 Absatz 6) zu veröffentlichen. |
+| 3.3 | Sollenergiemenge Die für das Gebot i zu erbringende Sollenergiemenge in HPVj wird nach der folgenden Formel berechnet: [Abbildung: siehe amtliche Fassung] Der Ladezustand am Anfang einer HPV-Sequenz berechnet sich nach folgender Formel: [Abbildung: siehe amtliche Fassung] Für den Fall j = 1 werden beide Regenerationszeiten Rj,j-1 und Rj-1,j-2 auf 8 760 festgelegt. Für den Fall j = 1 gilt: hHPV,j-1 = 0. Die Übertragungsnetzbetreiber können der Bundesnetzagentur bis spätestens 3 Monate vor Beginn eines Verpflichtungsjahres eine Methode vorlegen, nach der bestimmte Viertelstunden nicht für die Berechnung der Regenerationszeiten berücksichtigt werden, wenn ein in der Methode festzulegender Preisindex des untertägigen Stromhandels die Preisschwelle um einen in der Methode festzulegenden Betrag übersteigt, mindestens jedoch 100 Euro pro Megawattstunde. Die Bundesnetzagentur kann die Methode mit Wirkung ab dem nächsten Verpflichtungsjahr genehmigen. Die Übertragungsnetzbetreiber veröffentlichen eine genehmigte Methode auf der gemeinsamen Internetplattform (§ 26 Absatz 6). |
+| 4. | Referenzwert für regelbare Lasten und Kleinanlagenpools |
+|  | Für jede HPV oder jedes Bilanzkreisabrechnungsintervall, das zu einem Messzeitraum nach § 72 gehört, berechnet der zuständige Übertragungsnetzbetreiber einen Referenzwert je regelbarer Last oder Kleinanlagenpool. Die Berechnung erfolgt anhand der nach § 72 von den Übertragungsnetzbetreibern erstellten und von der Bundesnetzagentur genehmigten Methode. Der Referenzwert kann höchstens den Wert 0 betragen. Liegen in der Berechnung der erbrachten Energiemenge nach Nummer 3.2 beziehungsweise der erbrachten Leistung nach § 70 Absatz 2 der Uhrzeit entsprechende Bilanzkreisabrechnungsintervalle ohne Lastwerte vor, werden diese in der Berechnung als Messwerte mit dem Wert 0 bewertet. |
+| 5. | Aufteilung der im Funktionsnachweis erbrachten Leistung bei mehreren Kapazitätsverpflichtungen pro Anlage |
+| 5.1 | Ist die im Funktionsnachweis nach § 70 Absatz 2 erbrachte Leistung kleiner oder gleich der Summe der Quotienten aus der bezuschlagten reduzierten Leistung und dem für das jeweilige Gebot maßgeblichen Reduktionsfaktor nach § 70 Absatz 1 über alle bezuschlagten Gebote, wird jedem bezuschlagten Gebot eine erbrachte Leistung zugeordnet, die dem Anteil der reduzierten Leistung des Gebots an der Summe der reduzierten Leistung aller Gebote entspricht. Indikativgeboten wird keine gemessene erbrachte Leistung zugeordnet. |
+| 5.2 | Übersteigt die erbrachte Leistung die Summe der Quotienten aus der bezuschlagten reduzierten Leistung und dem für das jeweilige Gebot maßgeblichen Reduktionsfaktor nach § 72 über alle bezuschlagten Gebote, wird 1. jedem bezuschlagten Gebot eine erbrachte Leistung zugeordnet, die dem Quotienten aus der bezuschlagten reduzierten Leistung und dem maßgeblichen Reduktionsfaktor des jeweiligen Gebots entspricht, und 2. der darüber hinausgehende Anteil der erbrachten Leistung den Indikativgeboten zugeordnet. Die Aufteilung auf die Indikativgebote erfolgt im Verhältnis der reduzierten Leistung der Indikativgebote zur Summe der reduzierten Leistung aller Indikativgebote. |
+
+### Anlage 7 — (zu den §§ 66 und 81) Formeln zur Berechnung des Aktivierungspreises für die Bestimmung von Hochpreisviertelstunden und des Ausübungspreises für den Preisspitzenausgleich
+
+(Fundstelle: BGBl. 2026 I Nr. 210a, S. 54)
+
+| 1. | Begriffsbestimmungen |
+| --- | --- |
+|  | Im Sinn dieser Anlage ist: |
+|  | – i ein Laufindex über alle bezuschlagten Gebote i, |
+|  | – u ein Laufindex über alle zum Gebot i zugehörigen Anlagen. Die Anlagen eines Kleinanlagenpools gelten zu diesem Zweck als eine Anlage, |
+|  | – WGel der Wirkungsgrad (WG) elektrisch (el) einer offenen Gasturbine im Erdgasbetrieb bezogen auf den unteren Heizwert in Höhe von 37 Prozent (entspricht 0,37 MWhel/MWhth), |
+|  | – PErdgas, t-1 der für den Erfüllungstag t-1 am letzten Handelstag vor der Ermittlung des Aktivierungs- bzw. Ausübungspreises anzulegende Spotmarktpreis für Erdgas in Euro/MWhth, bezogen auf den oberen Heizwert, |
+|  | – F0,903 der Faktor in Höhe von 0,903 mit dem der Erdgaspreis auf den unteren Heizwert umgerechnet wird, |
+|  | – EFErdgas der spezifische Kohlenstoffdioxidemissionsfaktor für Erdgas bezogen auf den unteren Heizwert in Höhe von 201,6 g CO₂/kWh, |
+|  | – TPCO2,t-1 der am letzten Handelstag vor der Ermittlung des Aktivierungs- bzw. Ausübungspreises anzulegende Kohlenstoffdioxid-Preis für 1 Tonne Kohlenstoffdioxid in EUR/tCO₂, |
+|  | – ÜK ein pauschaler Fixbetrag in Höhe von 50 EUR/MWhel für übrige Kosten (ÜK) wie Startkosten, Netzentgelte für den Brennstoffbezug und andere variable Betriebskosten, |
+|  | – ein Index über alle Viertelstunden des Erfüllungstags t, |
+|  | – Aktivierungspreist die täglich ermittelte Preisschwelle für den Erfüllungstag t, die maßgeblich für die Einstufung einer Viertelstunde als Hochpreisviertelstunde nach § 66 Absatz 2 und § 81 ist, |
+|  | – Ausübungspreisv,u eine für jede Viertelstunde v des Erfüllungstags t und jede Anlage u ermittelte Preisschwelle für den Preisspitzenausgleich nach § 81, |
+|  | – dynNEv,u das für die Viertelstunde v des Erfüllungstags t von einem fiktiven Kraftwerk mit gleichem Inbetriebnahmedatum und gleichem Netzanschlusspunkt wie die Anlage u für Stromeinspeisung erhobene arbeitsbezogene Netzentgelt in Euro je Megawattstunde (dynamisches Netzentgelt). Für Kleinanlagenpools beträgt der Wert für dynNEv,u 0. |
+| 2. | Aktivierungspreis zur Bestimmung von Hochpreisviertelstunden nach § 66 Absatz 2 |
+|  | Der Aktivierungspreis zur Bestimmung von Hochpreisviertelstunden ergibt sich für jeden Erfüllungstag t aus nachstehender Formel. Er gilt einheitlich für alle von diesem Gesetz adressierten Anlagen und ist den tagesaktuellen variablen Kosten einer offenen Gasturbine im Erdgasbetrieb zuzüglich einem Abstandswert von 150 Euro je Megawattstunde nachgebildet. [Abbildung: siehe amtliche Fassung] |
+| 3. | Ausübungspreis für den Preisspitzenausgleich nach § 81 |
+|  | Für die Berechnung des Preisspitzenausgleichs nach § 81 wird für jede Viertelstunde v des Erfüllungstags t und jede Anlage u ein Ausübungspreis berechnet, der arbeitsbezogene Netzentgelte dynNEv,u für die Einspeisung von Strom berücksichtigt. [Abbildung: siehe amtliche Fassung] |

@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5
-Deutschen Mark (Gauß-Gedenkmünze)
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5 Deutschen Mark (Gauß-Gedenkmünze)
 
 **Abkürzung:** Münz5DMBek 1977-03
 **Ausfertigungsdatum:** 1977-03-01
@@ -18,12 +17,30 @@ Deutschen Mark (Gauß-Gedenkmünze)
 
 (5) Die Bildseite zeigt das Portrait des Mathematikers und Naturforschers sowie die Umschrift
 
+"CARL FRIEDRICH GAUSS 1777-1855".
+
 (6) Die Wertseite trägt einen Adler und die Umschrift
 
+"BUNDESREPUBLIK DEUTSCHLAND
+
+5 DEUTSCHE MARK.
+
+Die in "19" und "77" geteilte Jahreszahl ist beiderseits der Wertziffer 5 angebracht. Das Münzzeichen "J" der Hamburgischen Münze befindet sich im Bogen der Wertziffer 5.
+
 (7) Der glatte Münzrand enthält die vertiefte Inschrift
+
+"PAUCA SED MATURA".
+
+Zwischen Ende und Anfang der Randschrift ist eine Arabeske, zwischen den Worten "PAUCA", "SED" und "MATURA" sind je zwei Sternchen eingeprägt.
 
 (8) Dies wird namens der Bundesregierung bekanntgemacht.
 
 ### Schlußformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Inhalt: nicht darstellbare Abbildung)
+
+Fundstelle: BGBl I 1977, 471

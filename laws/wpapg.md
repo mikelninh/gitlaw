@@ -2,7 +2,8 @@
 
 **Abkürzung:** WPapG
 **Ausfertigungsdatum:** 1937-02-04
-**Stand:** Neugefasst durch Bek. v. 11.1.1995 I 34;
+**Stand:** zuletzt geändert durch Art. 24 G v. 23.10.2024 I Nr. 323
+**Hinweis:** Neugefasst durch Bek. v. 11.1.1995 I 34;
 
 ---
 
@@ -52,6 +53,8 @@ Der Verwahrer ist verpflichtet, die Wertpapiere unter äußerlich erkennbarer Be
 
 4. die Wertpapiere vertretbar und zur Sammelverwahrung durch die Wertpapiersammelbank und den ausländischen Verwahrer im Rahmen ihrer gegenseitigen Kontoverbindung zugelassen sind.
 
+Die Haftung der Wertpapiersammelbanken nach § 3 Abs. 2 Satz 1 für ein Verschulden des ausländischen Verwahrers kann durch Vereinbarung nicht beschränkt werden.
+
 ### § 6 — Miteigentum am Sammelbestand, Verwaltungsbefugnis des Verwahrers bei der Sammelverwahrung
 
 (1) Werden Wertpapiere in Sammelverwahrung genommen, so entsteht mit dem Zeitpunkt des Eingangs beim Sammelverwahrer für die bisherigen Eigentümer Miteigentum nach Bruchteilen an den zum Sammelbestand des Verwahrers gehörenden Wertpapieren derselben Art. Für die Bestimmung des Bruchteils ist der Wertpapiernennbetrag maßgebend, bei Wertpapieren ohne Nennbetrag die Stückzahl.
@@ -60,8 +63,7 @@ Der Verwahrer ist verpflichtet, die Wertpapiere unter äußerlich erkennbarer Be
 
 (3) Der Sammelverwahrer kann aus dem Sammelbestand einem jeden der Hinterleger die diesem gebührende Menge ausliefern oder die ihm selbst gebührende Menge entnehmen, ohne daß er hierzu der Zustimmung der übrigen Beteiligten bedarf. In anderer Weise darf der Sammelverwahrer den Sammelbestand nicht verringern. Diese Vorschriften sind im Falle der Drittverwahrung auf Zwischenverwahrer sinngemäß anzuwenden.
 
-### § 7 — Auslieferungsansprüche des Hinterlegers bei der
-Sammelverwahrung
+### § 7 — Auslieferungsansprüche des Hinterlegers bei der Sammelverwahrung
 
 (1) Der Hinterleger kann im Falle der Sammelverwahrung verlangen, daß ihm aus dem Sammelbestand Wertpapiere in Höhe des Nennbetrags, bei Wertpapieren ohne Nennbetrag in Höhe der Stückzahl der für ihn in Verwahrung genommenen Wertpapiere ausgeliefert werden; die von ihm eingelieferten Stücke kann er nicht zurückfordern.
 
@@ -71,8 +73,7 @@ Sammelverwahrung
 
 Die für Ansprüche des Hinterlegers geltenden Vorschriften von § 6 Absatz 2 und 3 Satz 1, § 7 sind sinngemäß auf Ansprüche eines jeden Miteigentümers oder sonst dinglich Berechtigten anzuwenden.
 
-### § 9 — Beschränkte Geltendmachung von Pfand- und Zurückbehaltungsrechten
-bei der Sammelverwahrung
+### § 9 — Beschränkte Geltendmachung von Pfand- und Zurückbehaltungsrechten bei der Sammelverwahrung
 
 § 4 gilt sinngemäß auch für die Geltendmachung von Pfandrechten und Zurückbehaltungsrechten an Sammelbestandanteilen.
 
@@ -83,6 +84,8 @@ bei der Sammelverwahrung
 1. eine von der Wertpapiersammelbank in Verwahrung genommene Sammelurkunde ganz oder teilweise durch einzelne in Sammelverwahrung zu nehmende Wertpapiere oder
 
 2. einzelne Wertpapiere eines Sammelbestands einer Wertpapiersammelbank durch eine Sammelurkunde
+
+ersetzen.
 
 (2) Verwahrt eine Wertpapiersammelbank eine Sammelurkunde allein oder zusammen mit einzelnen Wertpapieren, die über Rechte der in der Sammelurkunde verbrieften Art ausgestellt sind, gelten die §§ 6 bis 9 sowie die sonstigen Vorschriften dieses Gesetzes über Sammelverwahrung und Sammelbestandanteile sinngemäß, soweit nicht in Absatz 3 etwas anderes bestimmt ist.
 
@@ -226,15 +229,13 @@ Die Übersendung des Stückeverzeichnisses kann unterbleiben, soweit innerhalb d
 
 (3) Kreditinstitute, Wertpapierinstitute und Kapitalverwaltungsgesellschaften brauchen die Verschaffung des Miteigentums an einem Wertpapiersammelbestand und die Ausführung der Geschäftsbesorgung abweichend von Absatz 2 Satz 2 sowie von den §§ 675 und 666 des Bürgerlichen Gesetzbuchs und von § 384 Abs. 2 des Handelsgesetzbuchs den Kunden erst innerhalb von dreizehn Monaten mitzuteilen, sofern das Miteigentum jeweils auf Grund einer vertraglich vereinbarten gleichbleibenden monatlichen, zweimonatlichen oder vierteljährlichen Zahlung erworben wird und diese Zahlungen jährlich das Dreifache des höchsten Betrags nicht übersteigen, bis zu dem nach dem Fünften Vermögensbildungsgesetz in der jeweils geltenden Fassung vermögenswirksame Leistungen gefördert werden können.
 
-### § 25 — Rechte des Kommittenten bei Nichtübersendung des
-Stückeverzeichnisses
+### § 25 — Rechte des Kommittenten bei Nichtübersendung des Stückeverzeichnisses
 
 (1) Unterläßt der Kommissionär, ohne hierzu nach den §§ 19 bis 24 befugt zu sein, die Übersendung des Stückeverzeichnisses und holt er das Versäumte auf eine nach Ablauf der Frist zur Übersendung des Stückeverzeichnisses an ihn ergangene Aufforderung des Kommittenten nicht binnen drei Tagen nach, so ist der Kommittent berechtigt, das Geschäft als nicht für seine Rechnung abgeschlossen zurückzuweisen und Schadensersatz wegen Nichterfüllung zu beanspruchen. Dies gilt nicht, wenn die Unterlassung auf einem Umstand beruht, den der Kommissionär nicht zu vertreten hat.
 
 (2) Die Aufforderung des Kommittenten verliert ihre Wirkung, wenn er dem Kommissionär nicht binnen drei Tagen nach dem Ablauf der Nachholungsfrist erklärt, daß er von dem in Absatz 1 bezeichneten Recht Gebrauch machen wolle.
 
-### § 26 — Stückeverzeichnis beim Auftrag zum Umtausch und zur
-Geltendmachung eines Bezugsrechts
+### § 26 — Stückeverzeichnis beim Auftrag zum Umtausch und zur Geltendmachung eines Bezugsrechts
 
 Der Kommissionär, der einen Auftrag zum Umtausch von Wertpapieren oder von Sammelbestandanteilen gegen Wertpapiere oder einen Auftrag zur Geltendmachung eines Bezugsrechts auf Wertpapiere ausführt, hat binnen zwei Wochen nach dem Empfang der neuen Stücke dem Kommittenten ein Verzeichnis der Stücke zu übersenden, soweit er ihm die Stücke nicht innerhalb dieser Frist aushändigt. In dem Stückeverzeichnis sind die Wertpapiere nach Gattung, Nennbetrag, Nummern oder sonstigen Bezeichnungsmerkmalen zu bezeichnen. Im übrigen finden die §§ 18 bis 24 Anwendung; § 25 ist insoweit anzuwenden, als der Kommittent nur Schadensersatz wegen Nichterfüllung verlangen kann.
 
@@ -250,8 +251,7 @@ Die sich aus den §§ 18 bis 27 ergebenden Verpflichtungen des Kommissionärs k�
 
 Der Kommissionär hat bezüglich der in seinem Besitz befindlichen, in das Eigentum oder das Miteigentum des Kommittenten übergegangenen Wertpapiere die Pflichten und Befugnisse eines Verwahrers.
 
-### § 30 — Beschränkte Geltendmachung von Pfand- und Zurückbehaltungsrechten
-bei dem Kommissionsgeschäft
+### § 30 — Beschränkte Geltendmachung von Pfand- und Zurückbehaltungsrechten bei dem Kommissionsgeschäft
 
 (1) Gibt der Kommissionär einen ihm erteilten Auftrag zur Anschaffung von Wertpapieren an einen Dritten weiter, so gilt als dem Dritten bekannt, daß die Anschaffung für fremde Rechnung geschieht.
 
@@ -311,6 +311,8 @@ Wer, abgesehen von den Fällen der §§ 246 und 266 des Strafgesetzbuchs, eigene
 
 2. einen Sammelbestand solcher Wertpapiere oder den Anteil an einem solchen Bestand dem § 6 Absatz 3 Satz 2 zuwider verringert oder darüber rechtswidrig verfügt,
 
+wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft.
+
 ### § 35 — Unwahre Angaben über das Eigentum
 
 Wer eigenen oder fremden Vorteils wegen eine Erklärung nach § 4 Abs. 2 wahrheitswidrig abgibt oder eine ihm nach § 4 Abs. 3 obliegende Mitteilung unterläßt, wird, wenn die Tat nicht nach anderen Vorschriften mit schwererer Strafe bedroht ist, mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft.
@@ -319,8 +321,7 @@ Wer eigenen oder fremden Vorteils wegen eine Erklärung nach § 4 Abs. 2 wahrhei
 
 Ist in den Fällen der §§ 34 und 35 durch die Tat ein Angehöriger (§ 11 Abs. 1 Nr. 1 des Strafgesetzbuchs) verletzt, so wird sie nur auf Antrag verfolgt.
 
-### § 37 — Strafbarkeit im Falle der Zahlungseinstellung oder des
-Insolvenzverfahrens
+### § 37 — Strafbarkeit im Falle der Zahlungseinstellung oder des Insolvenzverfahrens
 
 Wer einer Vorschrift der §§ 2 und 14 oder einer sich aus den §§ 18 bis 24, 26 ergebenden Pflicht zuwiderhandelt, wird mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bestraft, wenn er seine Zahlungen eingestellt hat oder über sein Vermögen das Insolvenzverfahren eröffnet worden ist und wenn durch die Zuwiderhandlung ein Anspruch des Berechtigten auf Aussonderung der Wertpapiere vereitelt oder die Durchführung eines solchen Anspruchs erschwert wird.
 

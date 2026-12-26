@@ -18,9 +18,19 @@
 
 4. Haben die Ehegatten die Ehe zwischen dem 1. April 1953 und dem Inkrafttreten dieses Gesetzes geschlossen, so gelten die Vorschriften der Nummer 3.
 
-5. Leben die Ehegatten zur Zeit des Inkrafttretens dieses Gesetzes im Güterstand der Gütertrennung des Bürgerlichen Gesetzbuchs, so gilt die Gütertrennung dieses Gesetzes. Die Vorschriften der Nummern 3 und 4 bleiben unberührt. Die Ehegatten leben im Güterstand der Zugewinngemeinschaft, wenn die Gütertrennung eingetreten ist, weila)eine in der Geschäftsfähigkeit beschränkte Frau die Ehe ohne Einwilligung ihres gesetzlichen Vertreters geschlossen hat, b)die Verwaltung und Nutznießung des Mannes geendet hat, weil über sein Vermögen der Konkurs eröffnet worden ist, oder c)die Verwaltung und Nutznießung des Mannes geendet hat, weil der Mann für tot erklärt oder der Zeitpunkt seines Todes nach den Vorschriften des Verschollenheitsgesetzes festgestellt worden ist und er zur Zeit des Inkrafttretens dieses Gesetzes noch gelebt hat. eine in der Geschäftsfähigkeit beschränkte Frau die Ehe ohne Einwilligung ihres gesetzlichen Vertreters geschlossen hat, die Verwaltung und Nutznießung des Mannes geendet hat, weil über sein Vermögen der Konkurs eröffnet worden ist, oder die Verwaltung und Nutznießung des Mannes geendet hat, weil der Mann für tot erklärt oder der Zeitpunkt seines Todes nach den Vorschriften des Verschollenheitsgesetzes festgestellt worden ist und er zur Zeit des Inkrafttretens dieses Gesetzes noch gelebt hat.
+5. Leben die Ehegatten zur Zeit des Inkrafttretens dieses Gesetzes im Güterstand der Gütertrennung des Bürgerlichen Gesetzbuchs, so gilt die Gütertrennung dieses Gesetzes. Die Vorschriften der Nummern 3 und 4 bleiben unberührt.
 
-6. Leben die Ehegatten zur Zeit des Inkrafttretens dieses Gesetzes im vertraglichen Güterstand der allgemeinen Gütergemeinschaft des Bürgerlichen Gesetzbuchs, so gelten die Vorschriften dieses Gesetzes über die Gütergemeinschaft; haben die Ehegatten die Fortsetzung der Gütergemeinschaft nicht ausgeschlossen, so gilt diese als vereinbart. Haben die Ehegatten die allgemeine Gütergemeinschaft vor dem 1. April 1953 vereinbart, so wird das Gesamtgut weiterhin vom Mann verwaltet; haben sie die Gütergemeinschaft später vereinbart, so bleibt die Vereinbarung der Ehegatten über die Verwaltung des Gesamtgutes maßgebend.
+Die Ehegatten leben im Güterstand der Zugewinngemeinschaft, wenn die Gütertrennung eingetreten ist, weil
+
+a) eine in der Geschäftsfähigkeit beschränkte Frau die Ehe ohne Einwilligung ihres gesetzlichen Vertreters geschlossen hat,
+
+b) die Verwaltung und Nutznießung des Mannes geendet hat, weil über sein Vermögen der Konkurs eröffnet worden ist, oder
+
+c) die Verwaltung und Nutznießung des Mannes geendet hat, weil der Mann für tot erklärt oder der Zeitpunkt seines Todes nach den Vorschriften des Verschollenheitsgesetzes festgestellt worden ist und er zur Zeit des Inkrafttretens dieses Gesetzes noch gelebt hat.
+
+6. Leben die Ehegatten zur Zeit des Inkrafttretens dieses Gesetzes im vertraglichen Güterstand der allgemeinen Gütergemeinschaft des Bürgerlichen Gesetzbuchs, so gelten die Vorschriften dieses Gesetzes über die Gütergemeinschaft; haben die Ehegatten die Fortsetzung der Gütergemeinschaft nicht ausgeschlossen, so gilt diese als vereinbart.
+
+Haben die Ehegatten die allgemeine Gütergemeinschaft vor dem 1. April 1953 vereinbart, so wird das Gesamtgut weiterhin vom Mann verwaltet; haben sie die Gütergemeinschaft später vereinbart, so bleibt die Vereinbarung der Ehegatten über die Verwaltung des Gesamtgutes maßgebend.
 
 7. Leben die Ehegatten zur Zeit des Inkrafttretens dieses Gesetzes im vertraglichen Güterstand der Errungenschafts- oder Fahrnisgemeinschaft des Bürgerlichen Gesetzbuchs, so bleiben, soweit die Ehegatten nichts anderes vereinbart haben, die Vorschriften maßgebend, die vor dem 1. April 1953 für diese Güterstände gegolten haben.
 
@@ -32,7 +42,9 @@
 
 1. u. 2. (Aufhebungsvorschriften)
 
-3. (1) Wo auf die Vorschriften verwiesen wird, die durch dieses Gesetz aufgehoben oder geändert werden, erhält die Verweisung ihren Inhalt aus den entsprechenden neuen Vorschriften. (2) Einer Verweisung steht es gleich, wenn die Anwendbarkeit der in Absatz 1 bezeichneten Vorschriften stillschweigend vorausgesetzt wird.
+3. (1) Wo auf die Vorschriften verwiesen wird, die durch dieses Gesetz aufgehoben oder geändert werden, erhält die Verweisung ihren Inhalt aus den entsprechenden neuen Vorschriften.
+
+(2) Einer Verweisung steht es gleich, wenn die Anwendbarkeit der in Absatz 1 bezeichneten Vorschriften stillschweigend vorausgesetzt wird.
 
 4. Dieses Gesetz tritt am 1. Juli 1958 in Kraft; Artikel 8 I. Nr. 3 Abs. 2 sowie Artikel 8 I. Nr. 4 und 5, soweit hierin auf Nr. 3 Abs. 2 verwiesen ist, treten jedoch am Tage nach der Verkündung in Kraft.
 

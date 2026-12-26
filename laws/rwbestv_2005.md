@@ -1,5 +1,4 @@
-# Verordnung zur Bestimmung der Rentenwerte in der gesetzlichen
-Rentenversicherung und in der Alterssicherung der Landwirte zum 1. Juli 2005
+# Verordnung zur Bestimmung der Rentenwerte in der gesetzlichen Rentenversicherung und in der Alterssicherung der Landwirte zum 1. Juli 2005
 
 **Abkürzung:** RWBestV 2005
 **Ausfertigungsdatum:** 2005-06-06
@@ -16,14 +15,15 @@ Auf Grund
 
 - des § 26 in Verbindung mit § 23 Abs. 4 und des § 105 des Gesetzes über die Alterssicherung der Landwirte vom 29. Juli 1994 (BGBl. I S. 1890)
 
+verordnet die Bundesregierung:
+
 ### § 1 — Festsetzung des aktuellen Rentenwerts und des aktuellen Rentenwerts (Ost)
 
 (1) Der aktuelle Rentenwert beträgt vom 1. Juli 2005 an 26,13 Euro.
 
 (2) Der aktuelle Rentenwert (Ost) beträgt vom 1. Juli 2005 an 22,97 Euro.
 
-### § 2 — Festsetzung des allgemeinen Rentenwerts und des allgemeinen Rentenwerts
-(Ost) in der Alterssicherung der Landwirte
+### § 2 — Festsetzung des allgemeinen Rentenwerts und des allgemeinen Rentenwerts (Ost) in der Alterssicherung der Landwirte
 
 (1) Der allgemeine Rentenwert in der Alterssicherung der Landwirte beträgt vom 1. Juli 2005 an 12,06 Euro.
 

@@ -2,7 +2,7 @@
 
 **Abkürzung:** BMFStruBVfPAktV
 **Ausfertigungsdatum:** 2025-12-18
-**Stand:** V aufgeh. durch § 3 dieser V mit Ablauf des 31.12.2026
+**Hinweis:** V aufgeh. durch § 3 dieser V mit Ablauf des 31.12.2026
 
 ---
 

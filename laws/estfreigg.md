@@ -9,8 +9,7 @@
 
 Die nach § 9 Abs. 1 des Stabilitätszuschlaggesetzes vom 26. Juni 1973 (Bundesgesetzbl. I S. 676, 681) als Konjunkturausgleichsrücklagen auf Sonderkonten bei der Deutschen Bundesbank angesammelten Beträge werden nach § 9 Abs. 2 dieses Gesetzes zur Entnahme freigegeben.
 
-### § 2 — Aufhebung der Stillegungspflicht für künftig aufkommende
-Beträge
+### § 2 — Aufhebung der Stillegungspflicht für künftig aufkommende Beträge
 
 Künftig aufkommende Beträge aus dem Zuschlag zur Einkommensteuer und zur Körperschaftsteuer sind nicht mehr als Konjunkturausgleichsrücklage auf Sonderkonten bei der Deutschen Bundesbank anzusammeln, sondern werden bei den entsprechenden Steuern vom Einkommen vereinnahmt. Zu leistende Erstattungen an Stabilitätszuschlag sind dem Aufkommen aus diesen Steuern zu entnehmen.
 

@@ -1,6 +1,4 @@
-# Verordnung zur Ausführung des deutsch-schweizerischen Abkommens über die
-gegenseitige Anerkennung und Vollstreckung von gerichtlichen Entscheidungen und
-Schiedssprüchen vom 2. November 1929
+# Verordnung zur Ausführung des deutsch-schweizerischen Abkommens über die gegenseitige Anerkennung und Vollstreckung von gerichtlichen Entscheidungen und Schiedssprüchen vom 2. November 1929
 
 **Abkürzung:** VollstrAbkCHEAV
 **Ausfertigungsdatum:** 1930-08-23

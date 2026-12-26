@@ -34,13 +34,15 @@ Zum 1. Januar 2015 wird als Unfallversicherungsträger der öffentlichen Hand di
 
 ### § 4a — Unfallfürsorge für Beamte
 
-(1) Der Unfallversicherung Bund und Bahn werden für die Beamtinnen und Beamten des Bundesministeriums für Arbeit und Soziales, des Bundessozialgerichts, des Bundesarbeitsgerichts, der Bundesanstalt für Arbeitsschutz und Arbeitsmedizin, des Bundesamtes für Soziale Sicherung, der Bundesagentur für Arbeit sowie für die Richterinnen und Richter des Bundessozialgerichts und des Bundesarbeitsgerichts folgende Aufgaben im Wege des Auftrags übertragen: Die Verantwortlichkeit für die Aufgaben nach Satz 1 Nummer 1 bis 3 verbleibt bei dem jeweiligen Dienstherrn. Die Einrichtungen nach Satz 1 haben der Unfallversicherung Bund und Bahn die Leistungsausgaben sowie die Personal- und Sachausgaben zu erstatten. Die Unfallversicherung Bund und Bahn darf für ihre eigenen Beamtinnen und Beamten die Strukturen als Unfallversicherungsträger nutzen. Die hierdurch entstehenden Leistungs-, Personal- und Sachkosten dürfen nicht aus Mitteln des Bundeszuschusses gedeckt werden.
+(1) Der Unfallversicherung Bund und Bahn werden für die Beamtinnen und Beamten des Bundesministeriums für Arbeit und Soziales, des Bundessozialgerichts, des Bundesarbeitsgerichts, der Bundesanstalt für Arbeitsschutz und Arbeitsmedizin, des Bundesamtes für Soziale Sicherung, der Bundesagentur für Arbeit sowie für die Richterinnen und Richter des Bundessozialgerichts und des Bundesarbeitsgerichts folgende Aufgaben im Wege des Auftrags übertragen:
 
-1.
+1. die Durchführung der Dienstunfallfürsorge nach Abschnitt V des Beamtenversorgungsgesetzes mit Ausnahme der nach den §§ 36 bis 43 des Beamtenversorgungsgesetzes zu gewährenden Leistungen,
 
-2.
+2. die Gewährung von Sachschadenersatz nach § 78 des Bundesbeamtengesetzes sowie
 
-3.
+3. die Geltendmachung eines Schadenersatzanspruches nach § 76 des Bundesbeamtengesetzes.
+
+Die Verantwortlichkeit für die Aufgaben nach Satz 1 Nummer 1 bis 3 verbleibt bei dem jeweiligen Dienstherrn. Die Einrichtungen nach Satz 1 haben der Unfallversicherung Bund und Bahn die Leistungsausgaben sowie die Personal- und Sachausgaben zu erstatten. Die Unfallversicherung Bund und Bahn darf für ihre eigenen Beamtinnen und Beamten die Strukturen als Unfallversicherungsträger nutzen. Die hierdurch entstehenden Leistungs-, Personal- und Sachkosten dürfen nicht aus Mitteln des Bundeszuschusses gedeckt werden.
 
 (2) Die Unfallversicherung Bund und Bahn nimmt die Befugnisse einer obersten Dienstbehörde bezüglich der in Absatz 1 genannten übertragenen Aufgaben wahr. Für die Durchführung der der Unfallversicherung Bund und Bahn nach Absatz 1 übertragenen Aufgaben hat das Bundesministerium für Arbeit und Soziales das fachliche Weisungsrecht, soweit es sich nicht um von der Bundesagentur für Arbeit übertragene Aufgaben handelt. Für die Durchführung der von der Bundesagentur für Arbeit auf die Unfallversicherung Bund und Bahn nach Absatz 1 übertragenen Aufgaben hat die Bundesagentur für Arbeit das fachliche Weisungsrecht. Insoweit finden die Vorschriften über die Selbstverwaltung der Träger der Sozialversicherung keine Anwendung.
 
@@ -56,13 +58,13 @@ Der Unfallversicherung Bund und Bahn werden die statistische Erfassung, Auswertu
 
 (1) Zum 1. Januar 2025 wird der Unfallversicherung Bund und Bahn die Erbringung der folgenden Leistungen übertragen:
 
-1.
+1. Leistungen der medizinischen Versorgung nach Kapitel 3 Abschnitt 2 Unterabschnitt 1 und 2 und die Leistungen der Hilfsmittelversorgung nach den Kapiteln 3 bis 5 für alle früheren Soldatinnen und Soldaten nach § 31 Absatz 2 des Siebten Buches Sozialgesetzbuch,
 
-2.
+2. Leistungen zur Teilhabe am Arbeitsleben nach Kapitel 4 des Soldatenentschädigungsgesetzes für geschädigte Personen, die sich nicht im Wehrdienstverhältnis befinden,
 
-3.
+3. Leistungen der Wohnungshilfe nach dem Soldatenentschädigungsgesetz und
 
-4.
+4. Leistungen zur Teilhabe am Arbeitsleben nach § 46 des Soldatenentschädigungsgesetzes.
 
 (2) Durch die Aufgabenübertragung nach Absatz 1 wird das Bundesministerium der Verteidigung nicht von seiner Verantwortung gegenüber den Betroffenen entbunden.
 
@@ -72,9 +74,9 @@ Der Unfallversicherung Bund und Bahn werden die statistische Erfassung, Auswertu
 
 (5) Aus dem Einzelplan 14 des Bundeshaushaltsplans werden der Unfallversicherung Bund und Bahn erstattet:
 
-1.
+1. die laufenden Leistungsausgaben und Verwaltungskosten,
 
-2.
+2. die Kosten der Einrichtung der informationstechnischen Systeme und Schnittstellen sowie weitere Kosten, die zur Vorbereitung der Leistungserbringung nach Absatz 1 notwendig sind, auch soweit diese Kosten vor dem 1. Januar 2025 anfallen.
 
 (6) Das Nähere regelt das Bundesministerium der Verteidigung mit der Unfallversicherung Bund und Bahn durch Verwaltungsvereinbarungen.
 

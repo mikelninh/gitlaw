@@ -1,5 +1,4 @@
-# Anordnung über die Aufhebung von Rechtsvorschriften auf dem Gebiet der
-freiwilligen Personenversicherungen der Bürger
+# Anordnung über die Aufhebung von Rechtsvorschriften auf dem Gebiet der freiwilligen Personenversicherungen der Bürger
 
 **Abkürzung:** PVAufhAnO
 **Ausfertigungsdatum:** 1990-08-22
@@ -25,3 +24,5 @@ Der Versicherungsnehmer und der Versicherer können den Versicherungsvertrag zum
 -
 
 ### Schlußformel
+
+Geschäftsführender Minister der Finanzen

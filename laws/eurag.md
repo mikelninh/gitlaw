@@ -8,6 +8,82 @@
 
 ### Inhaltsübersicht
 
+| Teil 1 |  |  |  |
+| --- | --- | --- | --- |
+|  | Allgemeine Vorschriften |  |  |
+|  |  | § 1 | Persönlicher Anwendungsbereich |
+| Teil 2 |  |  |  |
+|  | Berufsausübung als niedergelassener europäischer Rechtsanwalt |  |  |
+|  |  | Abschnitt 1 |  |
+|  |  |  | Allgemeine Voraussetzungen |
+|  |  | § 2 | Niederlassung |
+|  |  | § 3 | Antrag |
+|  |  | § 4 | Verfahren |
+|  |  | Abschnitt 2 |  |
+|  |  |  | Berufliche Rechte und Pflichten |
+|  |  | § 5 | Berufsbezeichnung |
+|  |  | § 6 | Berufliche Stellung |
+|  |  | § 7 | Berufshaftpflichtversicherung |
+|  |  | § 8 | Sozietät im Herkunftsstaat |
+|  |  | Abschnitt 3 |  |
+|  |  |  | Anwaltsgerichtliches Verfahren, Zustellungen |
+|  |  | § 9 | Mitteilungspflichten, rechtliches Gehör |
+|  |  | § 10 | Zustellungen |
+| Teil 3 |  |  |  |
+|  | Eingliederung |  |  |
+|  |  | Abschnitt 1 |  |
+|  |  |  | Zulassung zur Rechtsanwaltschaft nach dreijähriger Tätigkeit |
+|  |  | § 11 | Voraussetzungen |
+|  |  | § 12 | Nachweis der Tätigkeit |
+|  |  | Abschnitt 2 |  |
+|  |  |  | Zulassung bei kürzerer Tätigkeit im deutschen Recht |
+|  |  | § 13 | Voraussetzungen |
+|  |  | § 14 | Nachweise |
+|  |  | § 15 | Gespräch |
+| Teil 4 |  |  |  |
+|  | Feststellung einer gleichwertigen Berufsqualifikation |  |  |
+|  |  | § 16 | Antrag auf Feststellung einer gleichwertigen Berufsqualifikation |
+|  |  | § 16a | Entscheidung über den Antrag |
+|  |  | § 17 | Zweck der Eignungsprüfung |
+|  |  | § 18 | Prüfungsamt |
+|  |  | § 19 | (weggefallen) |
+|  |  | § 20 | Prüfungsfächer |
+|  |  | § 21 | Prüfungsleistungen |
+|  |  | § 22 | Prüfungsentscheidung |
+|  |  | § 23 | Einwendungen |
+|  |  | § 24 | Wiederholung der Prüfung |
+| Teil 5 |  |  |  |
+|  | Vorübergehende Dienstleistung |  |  |
+|  |  | § 25 | Vorübergehende Tätigkeit |
+|  |  | § 26 | Berufsbezeichnung, Nachweis der Rechtsanwaltseigenschaft |
+|  |  | § 27 | Rechte und Pflichten |
+|  |  | § 27a | Besonderes elektronisches Anwaltspostfach |
+|  |  | § 28 | Vertretung und Verteidigung im Bereich der Rechtspflege |
+|  |  | § 29 | Nachweis des Einvernehmens, Widerruf |
+|  |  | § 30 | Besonderheiten bei Verteidigung |
+|  |  | § 31 | Zustellungen in behördlichen und gerichtlichen Verfahren |
+|  |  | § 32 | Aufsicht, zuständige Rechtsanwaltskammer |
+|  |  | § 33 | Anwaltsgerichtsbarkeit, Zustellungen |
+|  |  | § 34 | Anwaltsgerichtliche Ahndung von Plfichtverletzungen, vorläufige anwaltsgerichtliche Maßnahmen |
+|  |  | § 34a | Mitteilungspflichten |
+| Teil 6 |  |  |  |
+|  | Rechtsweg in verwaltungsrechtlichen Anwaltssachen und allgemeine Vorschriften für das Verwaltungsverfahren |  |  |
+|  |  | § 35 | Rechtsweg in verwaltungsrechtlichen Anwaltssachen |
+|  |  | § 36 | Bescheinigungen des Heimat- oder Herkunftsstaates |
+|  |  | § 37 | Europäische Verwaltungszusammenarbeit; Bescheinigungen |
+|  |  | § 38 | Mitteilungspflichten gegenüber anderen Staaten |
+|  |  | § 38a | Statistik |
+|  |  | § 39 | Gebühren und Auslagen |
+| Teil 7 |  |  |  |
+|  | Ermächtigungen, Übertragung von Befugnissen |  |  |
+|  |  | § 40 | Ermächtigungen |
+|  |  | § 41 | Übertragung von Befugnissen |
+| Teil 8 |  |  |  |
+|  | Übergangs- und Schlussbestimmungen |  |  |
+|  |  | § 42 | Anwendung von Vorschriften des Strafgesetzbuches |
+|  |  | § 43 | Übergangsvorschrift zum Austritt des Vereinigten Königreichs aus der Europäischen Union |
+|  |  | Anlage zu § 1 |  |
+
 ## Teil 1: Allgemeine Vorschriften
 
 ### § 1 — Persönlicher Anwendungsbereich
@@ -94,6 +170,8 @@ Dieses Gesetz regelt für natürliche Personen, die berechtigt sind, als Rechtsa
 
 7. die Beschwerdeschriften.
 
+Mitteilungspflichtig ist das Gericht, das die mitzuteilende Entscheidung gefällt hat oder bei dem der mitzuteilende Schriftsatz eingereicht worden ist. Die Mitteilung wird durch unmittelbare Übersendung einer Abschrift der mitzuteilenden Entscheidung an die zuständige Stelle des Herkunftsstaates bewirkt.
+
 (3) Sind personenbezogene Daten, die nach Absatz 1 oder Absatz 2 übermittelt werden dürfen, mit weiteren personenbezogenen Daten des Betroffenen oder eines Dritten so verbunden, dass sie nicht oder nur mit unvertretbarem Aufwand getrennt werden können, ist auch die Übermittlung dieser Daten zulässig, soweit nicht berechtigte Interessen des Betroffenen oder des Dritten an deren Geheimhaltung offensichtlich überwiegen. Eine Verwendung dieser Daten ist unzulässig. Der Empfänger ist darauf hinzuweisen, dass eine Verwendung der Daten des Dritten unzulässig ist und die Daten des Betroffenen nur zu dem Zweck verwendet werden dürfen, der in den Absätzen 1 und 2 genannt ist.
 
 (4) In anwaltsgerichtlichen Verfahren hat das Gericht der zuständigen Stelle des Herkunftsstaates Gelegenheit zur Äußerung zu geben.
@@ -146,6 +224,8 @@ Die Rechtsanwaltskammer überprüft in einem Gespräch, ob die antragstellende P
 
 2. der nicht von einem der in Nummer 1 genannten Staaten ausgestellt wurde,
 
+so muss die antragstellende Person in dem Staat, in dem der Nachweis ausgestellt oder anerkannt wurde, ausweislich einer Bescheinigung der dort zuständigen Behörde den Beruf des europäischen Rechtsanwalts mindestens drei Jahre ausgeübt haben.
+
 (3) Dem Antrag nach Absatz 1 sind beizufügen:
 
 1. ein tabellarischer Lebenslauf;
@@ -171,6 +251,8 @@ Die Rechtsanwaltskammer überprüft in einem Gespräch, ob die antragstellende P
 1. sich ihre Ausbildung auf Fächer bezog, die sich wesentlich von denen unterscheiden, die für die Ausübung des Berufs des Rechtsanwalts in Deutschland erforderlich sind, und
 
 2. diese Unterschiede nicht anderweitig, insbesondere durch Berufspraxis oder Weiterbildungsmaßnahmen, ausgeglichen wurden.
+
+Die Auferlegung einer Eignungsprüfung gilt als Entscheidung nach Absatz 1 Satz 3. Beabsichtigt das Prüfungsamt, von der Auferlegung einer Eignungsprüfung abzusehen, so hat es zuvor eine Stellungnahme der Rechtsanwaltskammer einzuholen, in deren Bezirk es gelegen ist.
 
 (4) Das Prüfungsamt hat die Auferlegung einer Eignungsprüfung zu begründen und der antragstellenden Person dabei mitzuteilen,
 
@@ -255,6 +337,8 @@ Die Prüfung kann wiederholt werden.
 2. ihre Zulassung nach § 14 Abs. 2 Nr. 1 und 2 der Bundesrechtsanwaltsordnung in nicht mehr anfechtbarer Weise widerrufen worden ist,
 
 3. gegen sie die Maßnahme der Ausschließung aus der Rechtsanwaltschaft nach § 114 Abs. 1 Nr. 5 der Bundesrechtsanwaltsordnung rechtskräftig verhängt worden ist.
+
+Ist einem europäischen Rechtsanwalt nach § 70 des Strafgesetzbuches, § 132a der Strafprozessordnung oder § 150 der Bundesrechtsanwaltsordnung die Ausübung des Rechtsanwaltsberufs verboten, so ist Absatz 1 für die Dauer des Verbots nicht anzuwenden. Ist gegen eine Person nach § 114 Abs. 1 Nr. 4, §§ 150 oder 161a der Bundesrechtsanwaltsordnung ein Vertretungsverbot verhängt worden, so ist Absatz 1 in dem Umfang nicht anzuwenden, in dem das Vertretungsverbot besteht.
 
 ### § 26 — Berufsbezeichnung, Nachweis der Rechtsanwaltseigenschaft
 
@@ -412,6 +496,8 @@ Sofern für eine Entscheidung über die Aufnahme in die Rechtsanwaltskammer nach
 
 4. Bescheinigungen über das Bestehen und den Umfang einer Haftpflichtversicherung
 
+erforderlich sind, genügen Bescheinigungen des Heimat- oder Herkunftsstaates, die den Anforderungen des Artikels 50 Absatz 1 in Verbindung mit Anhang VII Nummer 1 Buchstabe d bis f der Richtlinie 2005/36/EG entsprechen.
+
 ### § 37 — Europäische Verwaltungszusammenarbeit; Bescheinigungen
 
 (1) Für die Verwaltungszusammenarbeit mit Behörden anderer Mitgliedstaaten der Europäischen Union, anderer Vertragsstaaten des Europäischen Wirtschaftsraums und der Schweiz gelten die §§ 8a bis 8d des Verwaltungsverfahrensgesetzes mit der Maßgabe entsprechend, dass ausgehende Ersuchen auch in anderen Sprachen verfasst werden dürfen und eingehende Ersuchen auch erledigt werden dürfen, wenn sich ihr Inhalt nicht in deutscher Sprache aus den Akten ergibt.
@@ -427,6 +513,8 @@ Sofern für eine Entscheidung über die Aufnahme in die Rechtsanwaltskammer nach
 2. strafrechtliche oder in Ordnungswidrigkeitenverfahren verhängte Sanktionen, die sich auf die Ausübung der anwaltlichen Tätigkeit auswirken können, und
 
 3. sonstige schwerwiegende Sachverhalte, die sich auf die Ausübung der anwaltlichen Tätigkeit auswirken können.
+
+Satz 1 gilt auch für niedergelassene europäische Rechtsanwälte, sofern die Mitteilung nicht schon nach § 9 erfolgt ist. Ist der Rechtsanwaltskammer nach § 112h der Bundesrechtsanwaltsordnung eine Entscheidung übermittelt worden, hat sie den anderen Mitgliedstaaten der Europäischen Union, den anderen Vertragsstaaten des Europäischen Wirtschaftsraums und der Schweiz binnen drei Tagen nach Rechtskraft der Entscheidung über das Binnenmarkt-Informationssystem der Europäischen Union die Angaben zur Identität des Rechtsanwalts und die Tatsache, dass er einen gefälschten Berufsqualifikationsnachweis verwendet hat, mitzuteilen.
 
 (2) Unverzüglich nach einer Mitteilung nach Absatz 1 hat eine Mitteilung nach § 8d Absatz 2 des Verwaltungsverfahrensgesetzes zu erfolgen. In ihr ist auf die zulässigen Rechtsbehelfe gegen die Entscheidung, die Mitteilung nach Absatz 1 zu veranlassen, hinzuweisen. Wird ein Rechtsbehelf gegen die Entscheidung eingelegt, ergänzt die Rechtsanwaltskammer die Mitteilung nach Absatz 1 um einen entsprechenden Hinweis.
 
@@ -486,4 +574,38 @@ Auf die Erhebung und Beitreibung von Gebühren und Auslagen für Amtshandlungen 
 
 Teil 4 gilt auch für Staatsangehörige eines Mitgliedstaates der Europäischen Union, eines anderen Vertragsstaates des Europäischen Wirtschaftsraums oder der Schweiz, die vor dem 1. Januar 2021 im Vereinigten Königreich eine Ausbildung abgeschlossen haben, die dort zum unmittelbaren Zugang zu den Berufen „Advocate“, „Barrister“ oder „Solicitor“ berechtigt.
 
-### Anlage — zu § 1
+### Anlage — zu § 1 Rechtsanwaltsberufe in Mitgliedstaaten der Europäischen Union, anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum und der Schweiz
+
+Fundstelle: BGBl. I 2003, 2075; bzgl. der einzelnen Änderungen vgl. Fußnote
+
+| - in Belgien: | Avocat/Advocaat/Rechtsanwalt |
+| --- | --- |
+| - in Bulgarien: | AДBOKAT (Advokat) |
+| - in Dänemark: | Advokat |
+| - in Estland: | Vandeadvokaat |
+| - in Finnland: | Asianajaja/Advokat |
+| - in Frankreich: | Avocat |
+| - in Griechenland: | Δικηγόρος (Dikigoros) |
+| - in Irland: | Barrister/Solicitor |
+| - in Island: | Lögmaur |
+| - in Italien: | Avvocato |
+| - in Kroatien: | Odvjetnik/Odvjetnica |
+| - in Lettland: | Zverinats advokats |
+| - in Liechtenstein: | Rechtsanwalt |
+| - in Litauen: | Advokatas |
+| - in Luxemburg: | Avocat |
+| - in Malta: | Avukat/Prokuratur Legali |
+| - in den Niederlanden: | Advocaat |
+| - in Norwegen: | Advokat |
+| - in Österreich: | Rechtsanwalt |
+| - in Polen: | Adwokat/Radca prawny |
+| - in Portugal: | Advogado |
+| - in Rumänien: | Avocat |
+| - in Schweden: | Advokat |
+| - in der Schweiz: | Advokat, Rechtsanwalt, Anwalt, Fürsprecher, Fürsprech/Avocat/Avvocato |
+| - in der Slowakei: | Advokat/Komercny pravnik |
+| - in Slowenien: | Odvetnik/Odvetnica |
+| - in Spanien: | Abogado/Advocat/Avogado/Abokatu |
+| - in der Tschechischen Republik: | Advokat |
+| - in Ungarn: | Ügyved |
+| - in Zypern: | Δικηγόρος (Dikigoros) |

@@ -126,6 +126,8 @@ Das Hauptzollamt überprüft unbeschadet anlassbezogener Überprüfungsmaßnahme
 
 4. die Auflösung des Unternehmens.
 
+Änderungen der räumlichen Ausdehnung des Steuerlagers oder der Steuerlager oder der angeordneten Sicherungsmaßnahmen bedürfen der Zustimmung des Hauptzollamts.
+
 (2) Der Steuerlagerinhaber hat dem Hauptzollamt andere Veränderungen als die nach Absatz 1 unverzüglich nach ihrem Eintritt anzuzeigen. Hierzu gehören insbesondere
 
 1. seine Überschuldung, drohende oder eingetretene Zahlungsunfähigkeit oder Zahlungseinstellung,
@@ -182,6 +184,8 @@ Das Hauptzollamt überprüft unbeschadet anlassbezogener Überprüfungsmaßnahme
 
 4. dem Inhaber des Unternehmens, das den bisherigen Rechtsträger übernommen hat, für den die Erlaubnis vor der Umwandlung erteilt wurde,
 
+so gilt die Erlaubnis des Rechtsvorgängers für die Antragsteller bis zur Bestandskraft der Entscheidung über den Antrag fort. Wird eine neue Erlaubnis beantragt, kann, soweit sich keine Änderungen ergeben haben, auf die Angaben und Unterlagen Bezug genommen werden, die dem Hauptzollamt bereits vorliegen. Mit Zustimmung des Hauptzollamts kann bei Antragstellung auf die Verwendung des amtlich vorgeschriebenen Vordrucks verzichtet werden.
+
 (5) Die fortgeltende Erlaubnis erlischt
 
 1. in den Fällen des Absatzes 3 Satz 1, wenn auf die Fortführung des Steuerlagers oder der Steuerlager verzichtet wird,
@@ -192,11 +196,19 @@ Das Hauptzollamt überprüft unbeschadet anlassbezogener Überprüfungsmaßnahme
 
 1. in den Fällen des Absatzes 1 Nummer 1, 4, 5 und 6 der Steuerlagerinhaber,
 
-2. in den Fällen des Absatzes 1 Nummer 2 a)bei einer Nachlasspflegschaft der Nachlasspfleger,b)bei angeordneter Testamentsvollstreckung der Testamentsvollstrecker undc)im Übrigen die Erben, bei einer Nachlasspflegschaft der Nachlasspfleger, bei angeordneter Testamentsvollstreckung der Testamentsvollstrecker und im Übrigen die Erben,
+2. in den Fällen des Absatzes 1 Nummer 2
+
+a) bei einer Nachlasspflegschaft der Nachlasspfleger,
+
+b) bei angeordneter Testamentsvollstreckung der Testamentsvollstrecker und
+
+c) im Übrigen die Erben,
 
 3. in den Fällen des Absatzes 1 Nummer 3 die Liquidatoren und
 
 4. in den Fällen des Absatzes 1 Nummer 7 der Insolvenzverwalter.
+
+Die Steuer ist sofort fällig. Das Hauptzollamt kann für die Räumung des Steuerlagers eine Frist gewähren. Die Erlaubnis gilt für die Zwecke der Räumung bis zum Fristablauf weiter.
 
 ### § 9 — Belegheft, Buchführung
 
@@ -320,6 +332,8 @@ Die Generalzolldirektion legt durch eine Verfahrensanweisung fest, unter welchen
 
 3. zu einem Ort, an dem das Bier das Verbrauchsteuergebiet der Europäischen Union verlässt oder in das externe Versandverfahren nach Artikel 226 Absatz 2 des Unionszollkodex überführt wird, sofern dies nach Artikel 189 Absatz 4 der Delegierten Verordnung zum Unionszollkodex vorgesehen ist,
 
+hat der Versender dem Hauptzollamt vor Beginn der Beförderung unter Verwendung des EDV-gestützten Beförderungs- und Kontrollsystems den Entwurf des elektronischen Verwaltungsdokuments mit dem in Artikel 3 Absatz 1 der EMCS-Durchführungsverordnung vorgeschriebenen Datensatz zu übermitteln. In dem Entwurf ist der Stammwürzegehalt des Bieres in Grad Plato und gegebenenfalls entsprechend den Anforderungen des Bestimmungsmitgliedstaats zusätzlich der Alkoholgehalt in Volumenprozent bei 20 Grad Celsius anzugeben.
+
 (2) Das Hauptzollamt überprüft automatisiert die Angaben in dem Entwurf des elektronischen Verwaltungsdokuments. Bei Beförderungen vom Ort der Einfuhr erfolgt zusätzlich ein Abgleich mit der Zollanmeldung. Gibt es keine Beanstandungen, wird der Entwurf des elektronischen Verwaltungsdokuments mit einem eindeutigen Referenzcode versehen und dem Versender als elektronisches Verwaltungsdokument übermittelt. Beanstandungen werden dem Versender mitgeteilt.
 
 (3) Der Beförderer hat während der Beförderung den eindeutigen Referenzcode mitzuführen und auf Verlangen mitzuteilen. Das Hauptzollamt kann die Vorlage eines Ausdrucks des elektronischen Verwaltungsdokuments oder jedes anderen Handelspapiers verlangen. Bei der Beförderung von Bier aus anderen Mitgliedstaaten gelten die Sätze 1 und 2 entsprechend.
@@ -380,6 +394,8 @@ Wird Bier unter Steueraussetzung zu Begünstigten befördert, hat der Befördere
 
 2. in den Fällen des § 12 Absatz 1 Nummer 2 des Gesetzes bestätigt wird, dass das Bier in das externe Versandverfahren nach Artikel 226 Absatz 2 des Unionszollkodex überführt wurde, sofern dies nach Artikel 189 Absatz 4 der Delegierten Verordnung zum Unionszollkodex vorgesehen war.
 
+Satz 1 gilt auch bei der Ausfuhr von Teilmengen. Das Hauptzollamt übermittelt die Ausfuhrmeldung an den Versender im Steuergebiet. Ausfuhrmeldungen, die von den Behörden eines anderen Mitgliedstaats übermittelt wurden, werden durch das zuständige Hauptzollamt an den Versender im Steuergebiet weitergeleitet.
+
 (6) Unbeschadet des § 30 gilt die Eingangsmeldung nach Absatz 1 oder die Ausfuhrmeldung nach Absatz 5 als Nachweis, dass die Beförderung des Bieres beendet wurde. Die Ausfuhrmeldung gilt nicht als Nachweis, wenn nachträglich festgestellt wird, dass das Bier das Verbrauchsteuergebiet der Europäischen Union nicht verlassen hat oder nicht in das externe Versandverfahren nach Artikel 226 Absatz 2 des Unionszollkodex überführt wurde, sofern dies nach Artikel 189 Absatz 4 der Delegierten Verordnung zum Unionszollkodex vorgesehen war.
 
 (7) Ist der Empfänger bei Beförderungen von Bier unter Steueraussetzung ein Steuerlagerinhaber im Steuergebiet, der das Bier unter Steueraussetzung in ein anderes Steuerlager im Steuergebiet oder in den Betrieb eines Verwenders nach § 23a Absatz 1 des Gesetzes im Steuergebiet weiterbefördert, kann das Hauptzollamt auf Antrag unter Widerrufsvorbehalt zulassen, dass das Bier als in sein Steuerlager aufgenommen und zugleich entnommen gilt, sobald der Empfänger im Steuergebiet an dem Bier Besitz erlangt hat. Die Vorschriften zu den Beförderungen unter Steueraussetzung bleiben unberührt.
@@ -396,15 +412,39 @@ Wird Bier unter Steueraussetzung zu Begünstigten befördert, hat der Befördere
 
 2. die Beförderung ausschließlich im Steuergebiet erfolgt und
 
-3. die einzelnen Beförderungen von einem Lieferschein oder einem entsprechenden Handelsdokument mit der deutlich sichtbaren Aufschrift „unversteuertes Bier zur Bevorratungvon Schiffen und Luftfahrzeugen“ begleitet werden.
+3. die einzelnen Beförderungen von einem Lieferschein oder einem entsprechenden Handelsdokument mit der deutlich sichtbaren Aufschrift
+
+„unversteuertes Bier zur Bevorratung von Schiffen und Luftfahrzeugen“
+
+begleitet werden.
+
+Für das Erstellen des Entwurfs des zusammengefassten elektronischen Verwaltungsdokuments und der Ausfuhrmeldung gelten die §§ 17 und 22 entsprechend.
 
 (3) (weggefallen)
 
 ### § 24 — Beförderungen im Steuergebiet in Betriebe von Verwendern
 
+(1) Für Beförderungen von Bier unter Steueraussetzung in Betriebe von Verwendern nach § 23a Absatz 1 des Gesetzes hat der Versender im Steuergebiet das Begleitdokument zu verwenden. Anstelle des Begleitdokuments kann der Versender ein Handelsdokument verwenden, das alle in dem Begleitdokument enthaltenen Angaben aufweist. Er hat das Handelsdokument mit der Aufschrift
+
+„Begleitdokument für die Beförderung verbrauchsteuerpflichtiger Waren unter Steueraussetzung“
+
+zu kennzeichnen.
+
 (2) Der Versender hat das Dokument in vier Exemplaren vor Beginn der Beförderung auszufertigen. Er hat die erste Ausfertigung zu seinen Aufzeichnungen zu nehmen. Der Beförderer des Bieres hat die Ausfertigungen zwei bis vier während der Beförderung mitzuführen.
 
 (3) Der Verwender hat die zweite Ausfertigung als Beleg zu seinen Aufzeichnungen zu nehmen und dem Hauptzollamt unverzüglich die mit seinem Empfangsvermerk versehene dritte und vierte Ausfertigung vorzulegen. Dieses bestätigt die Übereinstimmung der beiden Ausfertigungen und die Empfangsberechtigung auf der dritten Ausfertigung (Rückschein). Der bestätigte Rückschein ist vom Verwender spätestens binnen zwei Wochen nach dem Empfang des Bieres an den Versender zurückzusenden. Die vierte Ausfertigung verbleibt beim Hauptzollamt.
+
+(4) Zur Vereinfachung des Verfahrens kann das für den Versender zuständige Hauptzollamt auf Antrag des Versenders zulassen, dass dieser anstelle des Begleitdokuments nach Absatz 1 für das in einem Kalendermonat an denselben Verwender abgegebene Bier eine Sammelanmeldung in dreifacher Ausfertigung unter Angabe der Lieferscheinnummern und der Biermengen nach Steuerklassen dem Verwender bis zum siebten Arbeitstag des folgenden Monats übersendet, wenn die einzelnen Sendungen von einem Lieferschein mit der deutlich sichtbaren Aufschrift
+
+„Unversteuertes Bier“
+
+begleitet werden. Der Verwender hat die Erstausfertigung zu seinen Aufzeichnungen zu nehmen und unverzüglich die mit seinem Empfangsvermerk versehene zweite und dritte Ausfertigung dem für ihn zuständigen Hauptzollamt vorzulegen. Das Hauptzollamt bestätigt die Übereinstimmung der beiden Ausfertigungen und die Empfangsberechtigung durch Stempelabdruck auf der zweiten Ausfertigung. Der Verwender hat die bestätigte Sammelanmeldung als Rückschein spätestens zwei Wochen nach dem Versandmonat an den Versender zurückzusenden. Die zurückgesandte Sammelanmeldung hat der Versender zu seinen Aufzeichnungen zu nehmen. Das für den Versender zuständige Hauptzollamt kann weitere Vereinfachungen des Verfahrens zulassen, wenn Steuerbelange dadurch nicht beeinträchtigt werden.
+
+(5) Das für den Versender zuständige Hauptzollamt kann auf Antrag in geeigneten Fällen, soweit dies der Vereinfachung des Verfahrens dient und Steuerbelange nicht gefährdet erscheinen, insbesondere zulassen, dass anstelle des Dokuments nach Absatz 1 Lieferscheine oder Rechnungen mit der Aufschrift
+
+„Lieferschein/Rechnung für die Beförderung von verbrauchsteuerpflichtigen Waren unter Steueraussetzung im Steuergebiet“
+
+verwendet werden.
 
 (6) Versender und Verwender haben auf Verlangen des Hauptzollamts das Bier unverändert vorzuführen. Dabei kann das Hauptzollamt bei zu versendendem Bier Verschlussmaßnahmen anordnen.
 
@@ -502,6 +542,8 @@ Wird Bier unter Steueraussetzung zu Begünstigten befördert, hat der Befördere
 
 3. der Umfang der voraussichtlichen jährlichen Herstellung in Litern.
 
+Auf Verlangen des Hauptzollamts hat der Anmeldepflichtige weitere Angaben zu machen, wenn diese zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheinen. Das Hauptzollamt kann auf Angaben verzichten, wenn Steuerbelange dadurch nicht beeinträchtigt werden.
+
 (2) Der Hersteller ist verpflichtet, über das hergestellte Bier Aufzeichnungen zu führen. Das Hauptzollamt kann dazu Anordnungen treffen. Es kann weitere Aufzeichnungen verlangen, wenn diese zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheinen.
 
 (3) Der Anmeldepflichtige hat dem Hauptzollamt unverzüglich schriftlich anzuzeigen:
@@ -542,6 +584,8 @@ Bier aus Drittländern oder Drittgebieten ist in den Fällen der Einfuhr nach de
 
 2. eine Darstellung der Buchführung über den Empfang und den Verbleib des Bieres.
 
+Die Sätze 1 und 2 gelten entsprechend für das Verbringen oder Verbringenlassen von Bier in das Steuergebiet, wenn dieses nach § 20 Absatz 1 Satz 3 des Gesetzes außerhalb des Steuergebiets in Empfang genommen wurde.
+
 (2) Auf Verlangen des Hauptzollamts hat der Antragsteller weitere Angaben zu machen oder zusätzliche Unterlagen vorzulegen, wenn diese Angaben oder diese Unterlagen zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheinen. Das Hauptzollamt kann auf Anforderungen nach Absatz 1 Satz 2 verzichten, wenn Steuerbelange dadurch nicht beeinträchtigt werden.
 
 (3) Das Hauptzollamt erteilt schriftlich oder elektronisch unter Widerrufsvorbehalt die Erlaubnis als zertifizierter Empfänger für die beantragten Empfangsorte. Mit der Erlaubnis wird für den zertifizierten Empfänger eine Verbrauchsteuernummer vergeben. Vor der Erteilung der Erlaubnis ist eine Sicherheit nach § 20a Absatz 3 des Gesetzes für die entstehende Steuer zu leisten. § 6 Absatz 1 Satz 2 und § 19 gelten entsprechend. Die Erlaubnis kann mit Nebenbestimmungen nach § 120 der Abgabenordnung versehen werden.
@@ -555,6 +599,8 @@ Bier aus Drittländern oder Drittgebieten ist in den Fällen der Einfuhr nach de
 2. die anfallende Sicherheit nach § 20a Absatz 3 des Gesetzes geleistet hat und
 
 3. an dem Verfahren nach § 35b, auch in Verbindung mit § 16, teilnimmt.
+
+Absatz 3 Satz 2 und 4 gilt entsprechend. Beabsichtigt der Inhaber der Erlaubnis, zusätzlich zu den bewilligten Empfangsorten einen weiteren Empfangsort als zertifizierter Empfänger zu betreiben, gilt Absatz 4 entsprechend.
 
 (6) Der zertifizierte Empfänger hat ein Belegheft sowie Aufzeichnungen über das im Rahmen einer Lieferung zu gewerblichen Zwecken empfangene Bier zu führen. Das Hauptzollamt kann dazu Anordnungen treffen. Der Empfang des Bieres ist vom zertifizierten Empfänger unverzüglich aufzuzeichnen.
 
@@ -582,6 +628,8 @@ Bier aus Drittländern oder Drittgebieten ist in den Fällen der Einfuhr nach de
 
 2. an dem Verfahren nach § 35b, auch in Verbindung mit § 16, teilnimmt.
 
+Absatz 3 Satz 2 gilt entsprechend. Beabsichtigt der Inhaber der Erlaubnis, zusätzlich zu den bewilligten Versandorten einen weiteren Versandort als zertifizierter Versender zu betreiben, gilt Absatz 4 entsprechend.
+
 (6) Der zertifizierte Versender hat ein Belegheft sowie Aufzeichnungen über das im Rahmen der Lieferung zu gewerblichen Zwecken in andere Mitgliedstaaten versandte Bier zu führen. Das Hauptzollamt kann dazu Anordnungen treffen. Der Versand des Bieres ist vom zertifizierten Versender unverzüglich aufzuzeichnen.
 
 (7) Für die Überprüfung der Erlaubnis, die Änderung von Verhältnissen und das Erlöschen der Erlaubnis gelten die §§ 6a, 7 und 8 entsprechend.
@@ -604,6 +652,8 @@ Bier aus Drittländern oder Drittgebieten ist in den Fällen der Einfuhr nach de
 
 2. in das Steuergebiet, wenn die Beförderung durch das Gebiet eines anderen Mitgliedstaats erfolgt,
 
+so hat der zertifizierte Versender dem Hauptzollamt vor Beginn der Beförderung unter Verwendung des EDV-gestützten Beförderungs- und Kontrollsystems den Entwurf des vereinfachten elektronischen Verwaltungsdokuments nach amtlich vorgeschriebenem Datensatz zu übermitteln.
+
 (2) Für die Überprüfung der Angaben im Entwurf des vereinfachten elektronischen Verwaltungsdokuments gilt § 17 Absatz 2 entsprechend.
 
 (3) Während der Beförderung ist der eindeutige Referenzcode vom Beförderer mitzuführen und auf Anfrage mitzuteilen. Dies gilt auch bei der Beförderung von Bier aus anderen Mitgliedstaaten. In den Fällen des Absatzes 1 Nummer 2 ist ein Ausdruck des vereinfachten elektronischen Verwaltungsdokuments vom Beförderer mitzuführen.
@@ -619,6 +669,8 @@ Bier aus Drittländern oder Drittgebieten ist in den Fällen der Einfuhr nach de
 1. in einen Lieferort, der von demselben zertifizierten Empfänger in demselben Mitgliedstaat betrieben wird, oder
 
 2. in den Abgangsort.
+
+Die Änderung in den Abgangsort ist auch möglich, wenn der zertifizierte Empfänger die Übernahme des Bieres ablehnt.
 
 (2) Für die Änderung des Bestimmungsorts oder des Empfängers von Bier gilt § 21 Absatz 2, 3 und 6 entsprechend.
 
@@ -668,6 +720,8 @@ Steht das EDV-gestützte Beförderungs- und Kontrollsystem nicht zur Verfügung 
 
 2. der Versandhändler die erforderliche Sicherheit nach § 21 Absatz 2 des Gesetzes geleistet hat.
 
+Für die Sicherheitsleistung gelten § 6 Absatz 1 Satz 2 und § 19 entsprechend. Das Hauptzollamt kann auf die Sicherheitsleistung verzichten, wenn Steuerbelange dadurch nicht gefährdet werden.
+
 (3) Beauftragt der Versandhändler nach § 21 Absatz 2 des Gesetzes einen Steuervertreter, hat er diesen vor der ersten Lieferung mittels einer Anzeige nach amtlich vorgeschriebenem Vordruck bei dem für den Steuervertreter zuständigen Hauptzollamt zu benennen. Ein Antrag nach Absatz 1 ist in diesem Fall nicht erforderlich. Ist der Versandhändler bei Benennung des Steuervertreters bereits steuerlich in Erscheinung getreten, geht die Zuständigkeit auf das für den Steuervertreter zuständige Hauptzollamt über.
 
 (4) Der Steuervertreter bedarf für seine Tätigkeit für den Versandhändler einer Erlaubnis. Die Erlaubnis ist beim zuständigen Hauptzollamt nach amtlich vorgeschriebenem Vordruck zu beantragen. Auf Verlangen des Hauptzollamts hat er weitere Angaben zu machen oder zusätzliche Unterlagen vorzulegen, wenn diese Angaben oder diese Unterlagen zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheinen.
@@ -702,6 +756,8 @@ Für Fälle vollständiger Zerstörung oder unwiederbringlichen Gesamt- oder Tei
 
 2. eine Betriebserklärung über den genauen Zweck und die Art und Weise der Verwendung.
 
+Arzneimittelhersteller haben außerdem ihre arzneimittelrechtliche Herstellungsberechtigung nachzuweisen. Auf Antrag des Verwenders kann in den Fällen des § 23 Absatz 1 Nummer 3 des Gesetzes von einer Vergällung abgesehen werden. Die Erlaubnis zur steuerfreien Verwendung kann im Rahmen einer Erlaubnis als Steuerlagerinhaber erteilt werden, wenn mit dem Antrag die Unterlagen nach Satz 2 Nummer 1 und 2 vorgelegt werden.
+
 (2) Auf Verlangen des Hauptzollamts hat der Antragsteller weitere Angaben zu machen oder zusätzliche Unterlagen vorzulegen, wenn diese Angaben oder diese Unterlagen zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheinen. Das Hauptzollamt kann auf Anforderungen nach Absatz 1 verzichten, wenn Steuerbelange dadurch nicht beeinträchtigt werden.
 
 ### § 39a — Erteilung der Erlaubnis, Erlaubnisschein
@@ -729,6 +785,12 @@ Für Fälle vollständiger Zerstörung oder unwiederbringlichen Gesamt- oder Tei
 (3) Soweit nach § 39b Absatz 2 ein Verwendungsbuch geführt wird oder andere Aufzeichnungen an seiner Stelle zugelassen sind, hat der Verwender einmal jährlich den Bestand aufzunehmen. § 11 gilt entsprechend.
 
 ### § 39d — Abgabe von Bier, zweckwidrige Verwendung
+
+(1) Das Hauptzollamt kann dem Verwender auf Antrag gestatten, in Ausnahmefällen Bier im Rahmen seiner Erlaubnis zur steuerfreien Verwendung an Steuerlager oder an andere Verwender abzugeben. Der Verwender hat dem Bier bei der Abgabe Handelspapiere beizugeben, die mit der Aufschrift
+
+„Unversteuertes Bier“
+
+versehen sind.
 
 (2) Die Steueranmeldung nach § 23a Absatz 3 Satz 5 des Gesetzes ist nach amtlich vorgeschriebenem Vordruck abzugeben.
 
@@ -796,7 +858,15 @@ Die mit der Steueraufsicht betrauten Amtsträger können von Waren, die der Bier
 
 (1) Ordnungswidrig im Sinn des § 381 Absatz 1 Nummer 1 der Abgabenordnung handelt, wer vorsätzlich oder leichtfertig
 
-1. entgegen a)§ 7 Absatz 1 Satz 1, Absatz 3 Satz 1 oder 2 oder Absatz 4, jeweils auch in Verbindung mit § 13 Absatz 6, § 14 Absatz 6, § 35 Absatz 7, § 35a Absatz 7, § 37 Absatz 7 Satz 1 oder § 39a Absatz 4,b)§ 10 Absatz 1 Satz 1, auch in Verbindung mit § 39c Absatz 1 Satz 4, entgegen § 11 Absatz 1 Satz 4, auch in Verbindung mit § 39c Absatz 3 Satz 2, entgegen § 30 Absatz 2 oder 3, jeweils auch in Verbindung mit § 38, entgegen § 31a Absatz 3, § 35 Absatz 4 Satz 1, auch in Verbindung mit Absatz 5 Satz 3, entgegen § 35a Absatz 4 Satz 1, auch in Verbindung mit Absatz 5 Satz 3, oder entgegen § 39a Absatz 2 Satz 2 oderc)§ 25 Absatz 4 Satz 1, auch in Verbindung mit § 27 Absatz 4, jeweils auch in Verbindung mit § 35f Satz 1,eine Anzeige nicht, nicht richtig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig erstattet, § 7 Absatz 1 Satz 1, Absatz 3 Satz 1 oder 2 oder Absatz 4, jeweils auch in Verbindung mit § 13 Absatz 6, § 14 Absatz 6, § 35 Absatz 7, § 35a Absatz 7, § 37 Absatz 7 Satz 1 oder § 39a Absatz 4, § 10 Absatz 1 Satz 1, auch in Verbindung mit § 39c Absatz 1 Satz 4, entgegen § 11 Absatz 1 Satz 4, auch in Verbindung mit § 39c Absatz 3 Satz 2, entgegen § 30 Absatz 2 oder 3, jeweils auch in Verbindung mit § 38, entgegen § 31a Absatz 3, § 35 Absatz 4 Satz 1, auch in Verbindung mit Absatz 5 Satz 3, entgegen § 35a Absatz 4 Satz 1, auch in Verbindung mit Absatz 5 Satz 3, oder entgegen § 39a Absatz 2 Satz 2 oder § 25 Absatz 4 Satz 1, auch in Verbindung mit § 27 Absatz 4, jeweils auch in Verbindung mit § 35f Satz 1,
+1. entgegen
+
+a) § 7 Absatz 1 Satz 1, Absatz 3 Satz 1 oder 2 oder Absatz 4, jeweils auch in Verbindung mit § 13 Absatz 6, § 14 Absatz 6, § 35 Absatz 7, § 35a Absatz 7, § 37 Absatz 7 Satz 1 oder § 39a Absatz 4,
+
+b) § 10 Absatz 1 Satz 1, auch in Verbindung mit § 39c Absatz 1 Satz 4, entgegen § 11 Absatz 1 Satz 4, auch in Verbindung mit § 39c Absatz 3 Satz 2, entgegen § 30 Absatz 2 oder 3, jeweils auch in Verbindung mit § 38, entgegen § 31a Absatz 3, § 35 Absatz 4 Satz 1, auch in Verbindung mit Absatz 5 Satz 3, entgegen § 35a Absatz 4 Satz 1, auch in Verbindung mit Absatz 5 Satz 3, oder entgegen § 39a Absatz 2 Satz 2 oder
+
+c) § 25 Absatz 4 Satz 1, auch in Verbindung mit § 27 Absatz 4, jeweils auch in Verbindung mit § 35f Satz 1,
+
+eine Anzeige nicht, nicht richtig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig erstattet,
 
 2. entgegen § 8 Absatz 6 Satz 2, auch in Verbindung mit § 39a Absatz 4, entgegen § 11 Absatz 1 Satz 1 oder Absatz 3 Satz 2 oder § 31a Absatz 1 Satz 1 eine Anmeldung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig abgibt,
 

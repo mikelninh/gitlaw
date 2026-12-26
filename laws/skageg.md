@@ -1,6 +1,4 @@
-# Gesetz zur Einführung der Selbstverwaltung auf dem Gebiet der
-Sozialversicherung und Angleichung des Rechts der Krankenversicherung im Land
-Berlin
+# Gesetz zur Einführung der Selbstverwaltung auf dem Gebiet der Sozialversicherung und Angleichung des Rechts der Krankenversicherung im Land Berlin
 
 **Abkürzung:** SKAGEG
 **Ausfertigungsdatum:** 1957-12-26

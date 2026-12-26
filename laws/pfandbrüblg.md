@@ -2,7 +2,7 @@
 
 **Abkürzung:** PfandBrÜblG
 **Ausfertigungsdatum:** 1954-12-16
-**Stand:** G tritt gem. § 7 G v. 20.12.1988 I 2310 an dem Tag außer Kraft, an dem die Aktiengesellschaft ins Handelsregister eingetragen wird
+**Hinweis:** G tritt gem. § 7 G v. 20.12.1988 I 2310 an dem Tag außer Kraft, an dem die Aktiengesellschaft ins Handelsregister eingetragen wird
 
 ---
 

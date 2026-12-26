@@ -10,8 +10,7 @@
 
 Auf Grund des § 125 Abs. 3 des Gesetzes über die Angelegenheiten der freiwilligen Gerichtsbarkeit in der Fassung der Verordnung vom 10. August 1937 (Reichsgesetzbl. I S. 900) bestimme ich folgendes:
 
-## I.: Einrichtung des Handelsregisters,
-
+## I.: Einrichtung des Handelsregisters, Örtliche und sachliche Zuständigkeit
 
 ### § 1 — Zuständigkeit des Amtsgerichts
 
@@ -197,6 +196,8 @@ Das Gericht hat dafür Sorge zu tragen, dass die gesetzlich vorgeschriebenen Ein
 
 2. die Errichtung einer Zweigniederlassung einer Kapitalgesellschaft, die dem Recht eines anderen Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum unterliegt, deren Anmeldung zur Eintragung mittels Videokommunikation nach § 12 Absatz 1 Satz 2 des Handelsgesetzbuchs in Verbindung mit § 40a des Beurkundungsgesetzes beglaubigt wurde.
 
+Im Fall der Anmeldung der Gründung einer Gesellschaft mit beschränkter Haftung mittels Videokommunikation mit ausschließlich natürlichen Personen als Gesellschaftern und der Verwendung von Musterprotokollen nach § 2 Absatz 1a oder 3 des Gesetzes betreffend die Gesellschaften mit beschränkter Haftung beträgt die Frist nach Satz 1 fünf Werktage. Erfolgt die Eintragung nicht innerhalb der Frist nach Satz 1 oder Satz 2, informiert das Registergericht die Antragssteller über die Gründe für die Verzögerung.
+
 ### § 26 — Änderung eingetragener Angaben
 
 Die Änderung eingetragener Angaben ist, unbeschadet des § 25 Absatz 1 Satz 2, in der Regel innerhalb von 21 Tagen nach Eingang der vollständigen Anmeldung oder im Fall eines durch den Antragsteller behebbaren Eintragungshindernisses innerhalb von 21 Tagen nach dessen Behebung einzutragen und bekannt zu machen.
@@ -303,6 +304,8 @@ Der Urkundsbeamte der Geschäftsstelle unterschreibt die Mitteilungen. In geeign
 
 3. der Landwirtschaftskammer, wenn es sich um ein land- oder forstwirtschaftliches Unternehmen handelt oder handeln kann, oder, wenn eine Landwirtschaftskammer nicht besteht, der nach Landesrecht zuständigen Stelle
 
+mitzuteilen. Die über Geschäftsräume und Unternehmensgegenstand gemachten Angaben sind ebenfalls mitzuteilen.
+
 (2) Soweit in anderen Rechtsvorschriften oder durch besondere Anordnung der Landesjustizverwaltung eine Benachrichtigung weiterer Stellen vorgesehen ist, bleiben diese Vorschriften unberührt.
 
 ### § 38
@@ -333,13 +336,51 @@ In Abteilung A des Handelsregisters sind die nachfolgenden Angaben einzutragen:
 
 1. In Spalte 1 ist die laufende Nummer der die Firma betreffenden Eintragungen einzutragen.
 
-2. In Spalte 2 sinda)unter Buchstabe a die Firma;b)unter Buchstabe b der Ort der Niederlassung oder der Sitz, bei Einzelkaufleuten und Personenhandelsgesellschaften die inländische Geschäftsanschrift sowie die Errichtung oder Aufhebung von Zweigniederlassungen, und zwar unter Angabe des Ortes einschließlich der Postleitzahl, der inländischen Geschäftsanschrift und, falls der Firma für eine Zweigniederlassung ein Zusatz beigefügt ist, unter Angabe dieses Zusatzes;c)unter Buchstabe c bei Europäischen wirtschaftlichen Interessenvereinigungen und bei juristischen Personen der Gegenstand des Unternehmens unter Buchstabe a die Firma; unter Buchstabe b der Ort der Niederlassung oder der Sitz, bei Einzelkaufleuten und Personenhandelsgesellschaften die inländische Geschäftsanschrift sowie die Errichtung oder Aufhebung von Zweigniederlassungen, und zwar unter Angabe des Ortes einschließlich der Postleitzahl, der inländischen Geschäftsanschrift und, falls der Firma für eine Zweigniederlassung ein Zusatz beigefügt ist, unter Angabe dieses Zusatzes; unter Buchstabe c bei Europäischen wirtschaftlichen Interessenvereinigungen und bei juristischen Personen der Gegenstand des Unternehmens und die sich jeweils darauf beziehenden Änderungen anzugeben.
+2. In Spalte 2 sind
 
-3. In Spalte 3 sinda)unter Buchstabe a die allgemeine Regelung zur Vertretung des Rechtsträgers durch die persönlich haftenden Gesellschafter, die Geschäftsführer, die Mitglieder des Vorstandes, bei Kreditinstituten die gerichtlich bestellten vertretungsbefugten Personen sowie die Abwickler oder Liquidatoren, undb)unter Buchstabe b der Einzelkaufmann, bei Handelsgesellschaften die persönlich haftenden Gesellschafter, bei Europäischen wirtschaftlichen Interessenvereinigungen die Geschäftsführer, bei juristischen Personen die Mitglieder des Vorstandes und deren Stellvertreter, bei Kreditinstituten die gerichtlich bestellten vertretungsberechtigten Personen, die Abwickler oder Liquidatoren unter der Bezeichnung als solche, bei ausländischen Versicherungsunternehmen die nach § 68 Absatz 2 des Versicherungsaufsichtsgesetzes bestellten Hauptbevollmächtigten sowie bei einer Zweigstelle eines Unternehmens mit Sitz in einem anderen Staat, die Bankgeschäfte in dem in § 1 Abs. 1 des Gesetzes über das Kreditwesen bezeichneten Umfang betreibt, die nach § 53 Abs. 2 Nr. 1 des Gesetzes über das Kreditwesen bestellten Geschäftsleiter jeweils mit Familiennamen, Vornamen, Geburtsdatum und Wohnort oder gegebenenfalls mit Firma, Rechtsform, Sitz oder Niederlassung unter Buchstabe a die allgemeine Regelung zur Vertretung des Rechtsträgers durch die persönlich haftenden Gesellschafter, die Geschäftsführer, die Mitglieder des Vorstandes, bei Kreditinstituten die gerichtlich bestellten vertretungsbefugten Personen sowie die Abwickler oder Liquidatoren, und unter Buchstabe b der Einzelkaufmann, bei Handelsgesellschaften die persönlich haftenden Gesellschafter, bei Europäischen wirtschaftlichen Interessenvereinigungen die Geschäftsführer, bei juristischen Personen die Mitglieder des Vorstandes und deren Stellvertreter, bei Kreditinstituten die gerichtlich bestellten vertretungsberechtigten Personen, die Abwickler oder Liquidatoren unter der Bezeichnung als solche, bei ausländischen Versicherungsunternehmen die nach § 68 Absatz 2 des Versicherungsaufsichtsgesetzes bestellten Hauptbevollmächtigten sowie bei einer Zweigstelle eines Unternehmens mit Sitz in einem anderen Staat, die Bankgeschäfte in dem in § 1 Abs. 1 des Gesetzes über das Kreditwesen bezeichneten Umfang betreibt, die nach § 53 Abs. 2 Nr. 1 des Gesetzes über das Kreditwesen bestellten Geschäftsleiter jeweils mit Familiennamen, Vornamen, Geburtsdatum und Wohnort oder gegebenenfalls mit Firma, Rechtsform, Sitz oder Niederlassung und die jeweils sich darauf beziehenden Änderungen anzugeben. Weicht die Vertretungsbefugnis der in Spalte 3 unter Buchstabe b einzutragenden Personen im Einzelfall von den Angaben in Spalte 3 unter Buchstabe a ab, so ist diese besondere Vertretungsbefugnis bei den jeweiligen Personen zu vermerken.
+a) unter Buchstabe a die Firma;
+
+b) unter Buchstabe b der Ort der Niederlassung oder der Sitz, bei Einzelkaufleuten und Personenhandelsgesellschaften die inländische Geschäftsanschrift sowie die Errichtung oder Aufhebung von Zweigniederlassungen, und zwar unter Angabe des Ortes einschließlich der Postleitzahl, der inländischen Geschäftsanschrift und, falls der Firma für eine Zweigniederlassung ein Zusatz beigefügt ist, unter Angabe dieses Zusatzes;
+
+c) unter Buchstabe c bei Europäischen wirtschaftlichen Interessenvereinigungen und bei juristischen Personen der Gegenstand des Unternehmens
+
+und die sich jeweils darauf beziehenden Änderungen anzugeben.
+
+3. In Spalte 3 sind
+
+a) unter Buchstabe a die allgemeine Regelung zur Vertretung des Rechtsträgers durch die persönlich haftenden Gesellschafter, die Geschäftsführer, die Mitglieder des Vorstandes, bei Kreditinstituten die gerichtlich bestellten vertretungsbefugten Personen sowie die Abwickler oder Liquidatoren, und
+
+b) unter Buchstabe b der Einzelkaufmann, bei Handelsgesellschaften die persönlich haftenden Gesellschafter, bei Europäischen wirtschaftlichen Interessenvereinigungen die Geschäftsführer, bei juristischen Personen die Mitglieder des Vorstandes und deren Stellvertreter, bei Kreditinstituten die gerichtlich bestellten vertretungsberechtigten Personen, die Abwickler oder Liquidatoren unter der Bezeichnung als solche, bei ausländischen Versicherungsunternehmen die nach § 68 Absatz 2 des Versicherungsaufsichtsgesetzes bestellten Hauptbevollmächtigten sowie bei einer Zweigstelle eines Unternehmens mit Sitz in einem anderen Staat, die Bankgeschäfte in dem in § 1 Abs. 1 des Gesetzes über das Kreditwesen bezeichneten Umfang betreibt, die nach § 53 Abs. 2 Nr. 1 des Gesetzes über das Kreditwesen bestellten Geschäftsleiter jeweils mit Familiennamen, Vornamen, Geburtsdatum und Wohnort oder gegebenenfalls mit Firma, Rechtsform, Sitz oder Niederlassung
+
+und die jeweils sich darauf beziehenden Änderungen anzugeben. Weicht die Vertretungsbefugnis der in Spalte 3 unter Buchstabe b einzutragenden Personen im Einzelfall von den Angaben in Spalte 3 unter Buchstabe a ab, so ist diese besondere Vertretungsbefugnis bei den jeweiligen Personen zu vermerken.
 
 4. In Spalte 4 sind die die Prokura betreffenden Angaben einschließlich Familienname, Vorname, Geburtsdatum und Wohnort der Prokuristen und die sich jeweils darauf beziehenden Änderungen einzutragen.
 
-5. In Spalte 5 sind anzugebena)unter Buchstabe a die Rechtsform sowie bei juristischen Personen das Datum der Erstellung und jede Änderung der Satzung; bei der Eintragung genügt, soweit sie nicht die Änderung der einzutragenden Angaben betrifft, eine allgemeine Bezeichnung des Gegenstands der Änderung; dabei ist in der Spalte 6 unter Buchstabe b auf die beim Gericht eingereichten Urkunden sowie auf die Stelle der Akten, bei der die Urkunden sich befinden, zu verweisen;b)unter Buchstabe baa)die besonderen Bestimmungen des Gründungsvertrages oder der Satzung über die Zeitdauer der Europäischen wirtschaftlichen Interessenvereinigung oder juristischen Person sowie alle sich hierauf beziehenden Änderungen;bb)die Eröffnung, Einstellung und Aufhebung des Insolvenzverfahrens sowie die Aufhebung des Eröffnungsbeschlusses; die Bestellung eines vorläufigen Insolvenzverwalters unter den Voraussetzungen des § 32 Abs. 1 Satz 2 Nr. 2 des Handelsgesetzbuchs sowie die Aufhebung einer derartigen Sicherungsmaßnahme; die Anordnung der Eigenverwaltung durch den Schuldner und deren Aufhebung sowie die Anordnung der Zustimmungsbedürftigkeit bestimmter Rechtsgeschäfte des Schuldners nach § 277 der Insolvenzordnung; die Überwachung der Erfüllung eines Insolvenzplans und die Aufhebung der Überwachung;cc)die Klausel über die Haftungsbefreiung eines Mitglieds der Europäischen wirtschaftlichen Interessenvereinigung für die vor seinem Beitritt entstandenen Verbindlichkeiten;dd)die Auflösung, Fortsetzung und die Nichtigkeit der Gesellschaft, Europäischen wirtschaftlichen Interessenvereinigung oder juristischen Person; der Schluss der Abwicklung der Europäischen wirtschaftlichen Interessenvereinigung; das Erlöschen der Firma, die Löschung einer Gesellschaft, Europäischen wirtschaftlichen Interessenvereinigung oder juristischen Person sowie Löschungen von Amts wegen;ee)Eintragungen nach dem Umwandlungsgesetz;ff)Statuswechsel;gg)im Fall des Erwerbs eines Handelsgeschäfts bei Fortführung unter der bisherigen Firma eine von § 25 Abs. 1 des Handelsgesetzbuchs abweichende Vereinbarung;hh)beim Eintritt eines persönlich haftenden Gesellschafters oder eines Kommanditisten in das Geschäft eines Einzelkaufmanns eine von § 28 Abs. 1 des Handelsgesetzbuchs abweichende Vereinbarung;c)unter Buchstabe c Familienname, Vorname, Geburtsdatum und Wohnort oder gegebenenfalls Firma, Rechtsform, Sitz oder Niederlassung und Haftsumme jedes Kommanditisten einer Kommanditgesellschaft sowie bei der Europäischen wirtschaftlichen Interessenvereinigung die Mitglieder mit Familiennamen, Vornamen, Geburtsdatum und Wohnort oder gegebenenfalls mit Firma, Rechtsform, Sitz oder Niederlassung unter Buchstabe a die Rechtsform sowie bei juristischen Personen das Datum der Erstellung und jede Änderung der Satzung; bei der Eintragung genügt, soweit sie nicht die Änderung der einzutragenden Angaben betrifft, eine allgemeine Bezeichnung des Gegenstands der Änderung; dabei ist in der Spalte 6 unter Buchstabe b auf die beim Gericht eingereichten Urkunden sowie auf die Stelle der Akten, bei der die Urkunden sich befinden, zu verweisen; unter Buchstabe baa)die besonderen Bestimmungen des Gründungsvertrages oder der Satzung über die Zeitdauer der Europäischen wirtschaftlichen Interessenvereinigung oder juristischen Person sowie alle sich hierauf beziehenden Änderungen;bb)die Eröffnung, Einstellung und Aufhebung des Insolvenzverfahrens sowie die Aufhebung des Eröffnungsbeschlusses; die Bestellung eines vorläufigen Insolvenzverwalters unter den Voraussetzungen des § 32 Abs. 1 Satz 2 Nr. 2 des Handelsgesetzbuchs sowie die Aufhebung einer derartigen Sicherungsmaßnahme; die Anordnung der Eigenverwaltung durch den Schuldner und deren Aufhebung sowie die Anordnung der Zustimmungsbedürftigkeit bestimmter Rechtsgeschäfte des Schuldners nach § 277 der Insolvenzordnung; die Überwachung der Erfüllung eines Insolvenzplans und die Aufhebung der Überwachung;cc)die Klausel über die Haftungsbefreiung eines Mitglieds der Europäischen wirtschaftlichen Interessenvereinigung für die vor seinem Beitritt entstandenen Verbindlichkeiten;dd)die Auflösung, Fortsetzung und die Nichtigkeit der Gesellschaft, Europäischen wirtschaftlichen Interessenvereinigung oder juristischen Person; der Schluss der Abwicklung der Europäischen wirtschaftlichen Interessenvereinigung; das Erlöschen der Firma, die Löschung einer Gesellschaft, Europäischen wirtschaftlichen Interessenvereinigung oder juristischen Person sowie Löschungen von Amts wegen;ee)Eintragungen nach dem Umwandlungsgesetz;ff)Statuswechsel;gg)im Fall des Erwerbs eines Handelsgeschäfts bei Fortführung unter der bisherigen Firma eine von § 25 Abs. 1 des Handelsgesetzbuchs abweichende Vereinbarung;hh)beim Eintritt eines persönlich haftenden Gesellschafters oder eines Kommanditisten in das Geschäft eines Einzelkaufmanns eine von § 28 Abs. 1 des Handelsgesetzbuchs abweichende Vereinbarung; die besonderen Bestimmungen des Gründungsvertrages oder der Satzung über die Zeitdauer der Europäischen wirtschaftlichen Interessenvereinigung oder juristischen Person sowie alle sich hierauf beziehenden Änderungen; die Eröffnung, Einstellung und Aufhebung des Insolvenzverfahrens sowie die Aufhebung des Eröffnungsbeschlusses; die Bestellung eines vorläufigen Insolvenzverwalters unter den Voraussetzungen des § 32 Abs. 1 Satz 2 Nr. 2 des Handelsgesetzbuchs sowie die Aufhebung einer derartigen Sicherungsmaßnahme; die Anordnung der Eigenverwaltung durch den Schuldner und deren Aufhebung sowie die Anordnung der Zustimmungsbedürftigkeit bestimmter Rechtsgeschäfte des Schuldners nach § 277 der Insolvenzordnung; die Überwachung der Erfüllung eines Insolvenzplans und die Aufhebung der Überwachung; die Klausel über die Haftungsbefreiung eines Mitglieds der Europäischen wirtschaftlichen Interessenvereinigung für die vor seinem Beitritt entstandenen Verbindlichkeiten; die Auflösung, Fortsetzung und die Nichtigkeit der Gesellschaft, Europäischen wirtschaftlichen Interessenvereinigung oder juristischen Person; der Schluss der Abwicklung der Europäischen wirtschaftlichen Interessenvereinigung; das Erlöschen der Firma, die Löschung einer Gesellschaft, Europäischen wirtschaftlichen Interessenvereinigung oder juristischen Person sowie Löschungen von Amts wegen; Eintragungen nach dem Umwandlungsgesetz; Statuswechsel; im Fall des Erwerbs eines Handelsgeschäfts bei Fortführung unter der bisherigen Firma eine von § 25 Abs. 1 des Handelsgesetzbuchs abweichende Vereinbarung; beim Eintritt eines persönlich haftenden Gesellschafters oder eines Kommanditisten in das Geschäft eines Einzelkaufmanns eine von § 28 Abs. 1 des Handelsgesetzbuchs abweichende Vereinbarung; unter Buchstabe c Familienname, Vorname, Geburtsdatum und Wohnort oder gegebenenfalls Firma, Rechtsform, Sitz oder Niederlassung und Haftsumme jedes Kommanditisten einer Kommanditgesellschaft sowie bei der Europäischen wirtschaftlichen Interessenvereinigung die Mitglieder mit Familiennamen, Vornamen, Geburtsdatum und Wohnort oder gegebenenfalls mit Firma, Rechtsform, Sitz oder Niederlassung und die sich jeweils darauf beziehenden Änderungen.
+5. In Spalte 5 sind anzugeben
+
+a) unter Buchstabe a die Rechtsform sowie bei juristischen Personen das Datum der Erstellung und jede Änderung der Satzung; bei der Eintragung genügt, soweit sie nicht die Änderung der einzutragenden Angaben betrifft, eine allgemeine Bezeichnung des Gegenstands der Änderung; dabei ist in der Spalte 6 unter Buchstabe b auf die beim Gericht eingereichten Urkunden sowie auf die Stelle der Akten, bei der die Urkunden sich befinden, zu verweisen;
+
+b) unter Buchstabe b
+
+aa) die besonderen Bestimmungen des Gründungsvertrages oder der Satzung über die Zeitdauer der Europäischen wirtschaftlichen Interessenvereinigung oder juristischen Person sowie alle sich hierauf beziehenden Änderungen;
+
+bb) die Eröffnung, Einstellung und Aufhebung des Insolvenzverfahrens sowie die Aufhebung des Eröffnungsbeschlusses; die Bestellung eines vorläufigen Insolvenzverwalters unter den Voraussetzungen des § 32 Abs. 1 Satz 2 Nr. 2 des Handelsgesetzbuchs sowie die Aufhebung einer derartigen Sicherungsmaßnahme; die Anordnung der Eigenverwaltung durch den Schuldner und deren Aufhebung sowie die Anordnung der Zustimmungsbedürftigkeit bestimmter Rechtsgeschäfte des Schuldners nach § 277 der Insolvenzordnung; die Überwachung der Erfüllung eines Insolvenzplans und die Aufhebung der Überwachung;
+
+cc) die Klausel über die Haftungsbefreiung eines Mitglieds der Europäischen wirtschaftlichen Interessenvereinigung für die vor seinem Beitritt entstandenen Verbindlichkeiten;
+
+dd) die Auflösung, Fortsetzung und die Nichtigkeit der Gesellschaft, Europäischen wirtschaftlichen Interessenvereinigung oder juristischen Person; der Schluss der Abwicklung der Europäischen wirtschaftlichen Interessenvereinigung; das Erlöschen der Firma, die Löschung einer Gesellschaft, Europäischen wirtschaftlichen Interessenvereinigung oder juristischen Person sowie Löschungen von Amts wegen;
+
+ee) Eintragungen nach dem Umwandlungsgesetz;
+
+ff) Statuswechsel;
+
+gg) im Fall des Erwerbs eines Handelsgeschäfts bei Fortführung unter der bisherigen Firma eine von § 25 Abs. 1 des Handelsgesetzbuchs abweichende Vereinbarung;
+
+hh) beim Eintritt eines persönlich haftenden Gesellschafters oder eines Kommanditisten in das Geschäft eines Einzelkaufmanns eine von § 28 Abs. 1 des Handelsgesetzbuchs abweichende Vereinbarung;
+
+c) unter Buchstabe c Familienname, Vorname, Geburtsdatum und Wohnort oder gegebenenfalls Firma, Rechtsform, Sitz oder Niederlassung und Haftsumme jedes Kommanditisten einer Kommanditgesellschaft sowie bei der Europäischen wirtschaftlichen Interessenvereinigung die Mitglieder mit Familiennamen, Vornamen, Geburtsdatum und Wohnort oder gegebenenfalls mit Firma, Rechtsform, Sitz oder Niederlassung
+
+und die sich jeweils darauf beziehenden Änderungen.
 
 6. In Spalte 6 sind unter Buchstabe a der Tag der Eintragung, unter Buchstabe b sonstige Bemerkungen einzutragen.
 
@@ -361,15 +402,59 @@ In Abteilung B des Handelsregisters sind die nachfolgenden Angaben einzutragen:
 
 1. In Spalte 1 ist die laufende Nummer der die Gesellschaft betreffenden Eintragung einzutragen.
 
-2. In Spalte 2 sinda)unter Buchstabe a die Firma;b)unter Buchstabe b der Ort der Niederlassung oder der Sitz, bei Aktiengesellschaften, bei einer SE, bei Kommanditgesellschaften auf Aktien und Gesellschaften mit beschränkter Haftung die inländische Geschäftsanschrift sowie gegebenenfalls Familienname und Vorname oder Firma und Rechtsform sowie inländische Anschrift einer für Willenserklärungen und Zustellungen empfangsberechtigten Person, sowie die Errichtung oder Aufhebung von Zweigniederlassungen, und zwar unter Angabe des Ortes einschließlich der Postleitzahl, der Geschäftsanschrift sowie im Falle einer Zweigniederlassung, die dem Recht eines anderen Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum unterliegt, unter Angabe des Staates, sowie falls vorhanden der Registernummer und der einheitlichen europäischen Kennung der Zweigniederlassung und, falls der Firma für eine Zweigniederlassung ein Zusatz beigefügt ist, unter Angabe dieses Zusatzes;c)unter Buchstabe c der Gegenstand des Unternehmens unter Buchstabe a die Firma; unter Buchstabe b der Ort der Niederlassung oder der Sitz, bei Aktiengesellschaften, bei einer SE, bei Kommanditgesellschaften auf Aktien und Gesellschaften mit beschränkter Haftung die inländische Geschäftsanschrift sowie gegebenenfalls Familienname und Vorname oder Firma und Rechtsform sowie inländische Anschrift einer für Willenserklärungen und Zustellungen empfangsberechtigten Person, sowie die Errichtung oder Aufhebung von Zweigniederlassungen, und zwar unter Angabe des Ortes einschließlich der Postleitzahl, der Geschäftsanschrift sowie im Falle einer Zweigniederlassung, die dem Recht eines anderen Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum unterliegt, unter Angabe des Staates, sowie falls vorhanden der Registernummer und der einheitlichen europäischen Kennung der Zweigniederlassung und, falls der Firma für eine Zweigniederlassung ein Zusatz beigefügt ist, unter Angabe dieses Zusatzes; unter Buchstabe c der Gegenstand des Unternehmens und die sich jeweils darauf beziehenden Änderungen anzugeben.
+2. In Spalte 2 sind
+
+a) unter Buchstabe a die Firma;
+
+b) unter Buchstabe b der Ort der Niederlassung oder der Sitz, bei Aktiengesellschaften, bei einer SE, bei Kommanditgesellschaften auf Aktien und Gesellschaften mit beschränkter Haftung die inländische Geschäftsanschrift sowie gegebenenfalls Familienname und Vorname oder Firma und Rechtsform sowie inländische Anschrift einer für Willenserklärungen und Zustellungen empfangsberechtigten Person, sowie die Errichtung oder Aufhebung von Zweigniederlassungen, und zwar unter Angabe des Ortes einschließlich der Postleitzahl, der Geschäftsanschrift sowie im Falle einer Zweigniederlassung, die dem Recht eines anderen Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum unterliegt, unter Angabe des Staates, sowie falls vorhanden der Registernummer und der einheitlichen europäischen Kennung der Zweigniederlassung und, falls der Firma für eine Zweigniederlassung ein Zusatz beigefügt ist, unter Angabe dieses Zusatzes;
+
+c) unter Buchstabe c der Gegenstand des Unternehmens
+
+und die sich jeweils darauf beziehenden Änderungen anzugeben.
 
 3. In Spalte 3 sind bei Aktiengesellschaften, bei einer SE und bei Kommanditgesellschaften auf Aktien die jeweils aktuellen Beträge der Höhe des Grundkapitals, bei Gesellschaften mit beschränkter Haftung die Höhe des Stammkapitals und bei Versicherungsvereinen auf Gegenseitigkeit die Höhe des Gründungsfonds anzugeben.
 
-4. In Spalte 4 sinda)unter Buchstabe a die allgemeine Regelung zur Vertretung des Rechtsträgers durch die Mitglieder des Vorstandes, des Leitungsorgans, die geschäftsführenden Direktoren, die persönlich haftenden Gesellschafter sowie bei Kreditinstituten die gerichtlich bestellten vertretungsbefugten Personen, die Geschäftsführer, die Abwickler oder Liquidatoren undb)unter Buchstabe b bei Aktiengesellschaften und Versicherungsvereinen auf Gegenseitigkeit die Mitglieder des Vorstandes und ihre Stellvertreter (bei Aktiengesellschaften unter besonderer Bezeichnung des Vorsitzenden), bei einer SE die Mitglieder des Leitungsorgans und ihre Stellvertreter (unter besonderer Bezeichnung ihres Vorsitzenden) oder die geschäftsführenden Direktoren, bei Kommanditgesellschaften auf Aktien die persönlich haftenden Gesellschafter, bei Kreditinstituten die gerichtlich bestellten vertretungsbefugten Personen, bei Gesellschaften mit beschränkter Haftung die Geschäftsführer und ihre Stellvertreter, ferner die Abwickler oder Liquidatoren unter der Bezeichnung als solcher, jeweils mit Familiennamen, Vornamen, Geburtsdatum und Wohnort oder gegebenenfalls mit Firma, Rechtsform, Sitz oder Niederlassungund die jeweils sich darauf beziehenden Änderungen anzugeben. Weicht die Vertretungsbefugnis der in Spalte 4 unter Buchstabe b einzutragenden Personen im Einzelfall von den Angaben in Spalte 4 unter Buchstabe a ab, so ist diese besondere Vertretungsbefugnis bei den jeweiligen Personen zu vermerken. Ebenfalls in Spalte 4 unter Buchstabe b sind bei ausländischen Versicherungsunternehmen die nach § 68 Absatz 2 des Versicherungsaufsichtsgesetzes bestellten Hauptbevollmächtigten, bei einer Zweigstelle eines Unternehmens mit Sitz in einem anderen Staat, die Bankgeschäfte in dem in § 1 Abs. 1 des Gesetzes über das Kreditwesen bezeichneten Umfang betreibt, die nach § 53 Abs. 2 Nr. 1 des Gesetzes über das Kreditwesen bestellten Geschäftsleiter sowie bei einer Zweigniederlassung einer Aktiengesellschaft, SE oder Gesellschaft mit beschränkter Haftung mit Sitz im Ausland die ständigen Vertreter nach § 13e Abs. 2 Satz 5 Nr. 3 des Handelsgesetzbuchs jeweils mit Familiennamen, Vornamen, Geburtsdatum und Wohnort unter Angabe ihrer Befugnisse zu vermerken. unter Buchstabe a die allgemeine Regelung zur Vertretung des Rechtsträgers durch die Mitglieder des Vorstandes, des Leitungsorgans, die geschäftsführenden Direktoren, die persönlich haftenden Gesellschafter sowie bei Kreditinstituten die gerichtlich bestellten vertretungsbefugten Personen, die Geschäftsführer, die Abwickler oder Liquidatoren und unter Buchstabe b bei Aktiengesellschaften und Versicherungsvereinen auf Gegenseitigkeit die Mitglieder des Vorstandes und ihre Stellvertreter (bei Aktiengesellschaften unter besonderer Bezeichnung des Vorsitzenden), bei einer SE die Mitglieder des Leitungsorgans und ihre Stellvertreter (unter besonderer Bezeichnung ihres Vorsitzenden) oder die geschäftsführenden Direktoren, bei Kommanditgesellschaften auf Aktien die persönlich haftenden Gesellschafter, bei Kreditinstituten die gerichtlich bestellten vertretungsbefugten Personen, bei Gesellschaften mit beschränkter Haftung die Geschäftsführer und ihre Stellvertreter, ferner die Abwickler oder Liquidatoren unter der Bezeichnung als solcher, jeweils mit Familiennamen, Vornamen, Geburtsdatum und Wohnort oder gegebenenfalls mit Firma, Rechtsform, Sitz oder Niederlassung
+4. In Spalte 4 sind
+
+a) unter Buchstabe a die allgemeine Regelung zur Vertretung des Rechtsträgers durch die Mitglieder des Vorstandes, des Leitungsorgans, die geschäftsführenden Direktoren, die persönlich haftenden Gesellschafter sowie bei Kreditinstituten die gerichtlich bestellten vertretungsbefugten Personen, die Geschäftsführer, die Abwickler oder Liquidatoren und
+
+b) unter Buchstabe b bei Aktiengesellschaften und Versicherungsvereinen auf Gegenseitigkeit die Mitglieder des Vorstandes und ihre Stellvertreter (bei Aktiengesellschaften unter besonderer Bezeichnung des Vorsitzenden), bei einer SE die Mitglieder des Leitungsorgans und ihre Stellvertreter (unter besonderer Bezeichnung ihres Vorsitzenden) oder die geschäftsführenden Direktoren, bei Kommanditgesellschaften auf Aktien die persönlich haftenden Gesellschafter, bei Kreditinstituten die gerichtlich bestellten vertretungsbefugten Personen, bei Gesellschaften mit beschränkter Haftung die Geschäftsführer und ihre Stellvertreter, ferner die Abwickler oder Liquidatoren unter der Bezeichnung als solcher, jeweils mit Familiennamen, Vornamen, Geburtsdatum und Wohnort oder gegebenenfalls mit Firma, Rechtsform, Sitz oder Niederlassung
+
+und die jeweils sich darauf beziehenden Änderungen anzugeben. Weicht die Vertretungsbefugnis der in Spalte 4 unter Buchstabe b einzutragenden Personen im Einzelfall von den Angaben in Spalte 4 unter Buchstabe a ab, so ist diese besondere Vertretungsbefugnis bei den jeweiligen Personen zu vermerken. Ebenfalls in Spalte 4 unter Buchstabe b sind bei ausländischen Versicherungsunternehmen die nach § 68 Absatz 2 des Versicherungsaufsichtsgesetzes bestellten Hauptbevollmächtigten, bei einer Zweigstelle eines Unternehmens mit Sitz in einem anderen Staat, die Bankgeschäfte in dem in § 1 Abs. 1 des Gesetzes über das Kreditwesen bezeichneten Umfang betreibt, die nach § 53 Abs. 2 Nr. 1 des Gesetzes über das Kreditwesen bestellten Geschäftsleiter sowie bei einer Zweigniederlassung einer Aktiengesellschaft, SE oder Gesellschaft mit beschränkter Haftung mit Sitz im Ausland die ständigen Vertreter nach § 13e Abs. 2 Satz 5 Nr. 3 des Handelsgesetzbuchs jeweils mit Familiennamen, Vornamen, Geburtsdatum und Wohnort unter Angabe ihrer Befugnisse zu vermerken.
 
 5. In Spalte 5 sind die die Prokura betreffenden Eintragungen einschließlich Familienname, Vorname, Geburtsdatum und Wohnort der Prokuristen sowie die jeweils sich darauf beziehenden Änderungen anzugeben.
 
-6. In Spalte 6 sind anzugebena)unter Buchstabe a die Rechtsform und der Tag der Feststellung der Satzung oder des Abschlusses des Gesellschaftsvertrages; jede Änderung der Satzung oder des Gesellschaftsvertrages; bei der Eintragung genügt, soweit nicht die Änderung die einzutragenden Angaben betrifft, eine allgemeine Bezeichnung des Gegenstands der Änderung;b)unter Buchstabe b neben den entsprechend für die Abteilung A in § 40 Nr. 5 Buchstabe b Doppelbuchstabe bb einzutragenden Angaben:aa)die besonderen Bestimmungen der Satzung oder des Gesellschaftsvertrages über die Zeitdauer der Gesellschaft oder des Versicherungsvereins auf Gegenseitigkeit;bb)eine Eingliederung einschließlich der Firma der Hauptgesellschaft sowie das Ende der Eingliederung, sein Grund und sein Zeitpunkt;cc)das Bestehen und die Art von Unternehmensverträgen einschließlich des Namens des anderen Vertragsteils, beim Bestehen einer Vielzahl von Teilgewinnabführungsverträgen alternativ anstelle des Namens des anderen Vertragsteils eine Bezeichnung, die den jeweiligen Teilgewinnabführungsvertrag konkret bestimmt, außerdem die Änderung des Unternehmensvertrages sowie seine Beendigung unter Angabe des Grundes und des Zeitpunktes;dd)die Auflösung, die Fortsetzung und die Nichtigkeit der Gesellschaft oder des Versicherungsvereins auf Gegenseitigkeit;ee)Eintragungen nach dem Umwandlungsgesetz und nach dem Sanierungs- und Abwicklungsgesetz;ff)das Erlöschen der Firma, die Löschung einer Aktiengesellschaft, SE, Kommanditgesellschaft auf Aktien, Gesellschaft mit beschränkter Haftung oder eines Versicherungsvereins auf Gegenseitigkeit sowie Löschungen von Amts wegen;gg)das Bestehen eines bedingten Kapitals unter Angabe des Beschlusses der Hauptversammlung und der Höhe des bedingten Kapitals;hh)das Bestehen eines genehmigten Kapitals unter Angabe des Beschlusses der Hauptversammlung oder Gesellschafterversammlung, der Höhe des genehmigten Kapitals und des Zeitpunktes, bis zu dem die Ermächtigung besteht;ii)bei Investmentaktiengesellschaften mit variablem Kapital das in der Satzung festgelegte Mindestkapital und Höchstkapital;jj)der Beschluss einer Übertragung von Aktien gegen Barabfindung (§ 327a des Aktiengesetzes) unter Angabe des Tages des Beschlusses;kk)der Abschluss eines Nachgründungsvertrages unter Angabe des Zeitpunktes des Vertragsschlusses und des Zustimmungsbeschlusses der Hauptversammlung sowie der oder die Vertragspartner der Gesellschaft;ll)bei Versicherungsvereinen auf Gegenseitigkeit der Tag, an dem der Geschäftsbetrieb erlaubt worden istund die sich jeweils darauf beziehenden Änderungen. unter Buchstabe a die Rechtsform und der Tag der Feststellung der Satzung oder des Abschlusses des Gesellschaftsvertrages; jede Änderung der Satzung oder des Gesellschaftsvertrages; bei der Eintragung genügt, soweit nicht die Änderung die einzutragenden Angaben betrifft, eine allgemeine Bezeichnung des Gegenstands der Änderung; unter Buchstabe b neben den entsprechend für die Abteilung A in § 40 Nr. 5 Buchstabe b Doppelbuchstabe bb einzutragenden Angaben:aa)die besonderen Bestimmungen der Satzung oder des Gesellschaftsvertrages über die Zeitdauer der Gesellschaft oder des Versicherungsvereins auf Gegenseitigkeit;bb)eine Eingliederung einschließlich der Firma der Hauptgesellschaft sowie das Ende der Eingliederung, sein Grund und sein Zeitpunkt;cc)das Bestehen und die Art von Unternehmensverträgen einschließlich des Namens des anderen Vertragsteils, beim Bestehen einer Vielzahl von Teilgewinnabführungsverträgen alternativ anstelle des Namens des anderen Vertragsteils eine Bezeichnung, die den jeweiligen Teilgewinnabführungsvertrag konkret bestimmt, außerdem die Änderung des Unternehmensvertrages sowie seine Beendigung unter Angabe des Grundes und des Zeitpunktes;dd)die Auflösung, die Fortsetzung und die Nichtigkeit der Gesellschaft oder des Versicherungsvereins auf Gegenseitigkeit;ee)Eintragungen nach dem Umwandlungsgesetz und nach dem Sanierungs- und Abwicklungsgesetz;ff)das Erlöschen der Firma, die Löschung einer Aktiengesellschaft, SE, Kommanditgesellschaft auf Aktien, Gesellschaft mit beschränkter Haftung oder eines Versicherungsvereins auf Gegenseitigkeit sowie Löschungen von Amts wegen;gg)das Bestehen eines bedingten Kapitals unter Angabe des Beschlusses der Hauptversammlung und der Höhe des bedingten Kapitals;hh)das Bestehen eines genehmigten Kapitals unter Angabe des Beschlusses der Hauptversammlung oder Gesellschafterversammlung, der Höhe des genehmigten Kapitals und des Zeitpunktes, bis zu dem die Ermächtigung besteht;ii)bei Investmentaktiengesellschaften mit variablem Kapital das in der Satzung festgelegte Mindestkapital und Höchstkapital;jj)der Beschluss einer Übertragung von Aktien gegen Barabfindung (§ 327a des Aktiengesetzes) unter Angabe des Tages des Beschlusses;kk)der Abschluss eines Nachgründungsvertrages unter Angabe des Zeitpunktes des Vertragsschlusses und des Zustimmungsbeschlusses der Hauptversammlung sowie der oder die Vertragspartner der Gesellschaft;ll)bei Versicherungsvereinen auf Gegenseitigkeit der Tag, an dem der Geschäftsbetrieb erlaubt worden ist die besonderen Bestimmungen der Satzung oder des Gesellschaftsvertrages über die Zeitdauer der Gesellschaft oder des Versicherungsvereins auf Gegenseitigkeit; eine Eingliederung einschließlich der Firma der Hauptgesellschaft sowie das Ende der Eingliederung, sein Grund und sein Zeitpunkt; das Bestehen und die Art von Unternehmensverträgen einschließlich des Namens des anderen Vertragsteils, beim Bestehen einer Vielzahl von Teilgewinnabführungsverträgen alternativ anstelle des Namens des anderen Vertragsteils eine Bezeichnung, die den jeweiligen Teilgewinnabführungsvertrag konkret bestimmt, außerdem die Änderung des Unternehmensvertrages sowie seine Beendigung unter Angabe des Grundes und des Zeitpunktes; die Auflösung, die Fortsetzung und die Nichtigkeit der Gesellschaft oder des Versicherungsvereins auf Gegenseitigkeit; Eintragungen nach dem Umwandlungsgesetz und nach dem Sanierungs- und Abwicklungsgesetz; das Erlöschen der Firma, die Löschung einer Aktiengesellschaft, SE, Kommanditgesellschaft auf Aktien, Gesellschaft mit beschränkter Haftung oder eines Versicherungsvereins auf Gegenseitigkeit sowie Löschungen von Amts wegen; das Bestehen eines bedingten Kapitals unter Angabe des Beschlusses der Hauptversammlung und der Höhe des bedingten Kapitals; das Bestehen eines genehmigten Kapitals unter Angabe des Beschlusses der Hauptversammlung oder Gesellschafterversammlung, der Höhe des genehmigten Kapitals und des Zeitpunktes, bis zu dem die Ermächtigung besteht; bei Investmentaktiengesellschaften mit variablem Kapital das in der Satzung festgelegte Mindestkapital und Höchstkapital; der Beschluss einer Übertragung von Aktien gegen Barabfindung (§ 327a des Aktiengesetzes) unter Angabe des Tages des Beschlusses; der Abschluss eines Nachgründungsvertrages unter Angabe des Zeitpunktes des Vertragsschlusses und des Zustimmungsbeschlusses der Hauptversammlung sowie der oder die Vertragspartner der Gesellschaft; bei Versicherungsvereinen auf Gegenseitigkeit der Tag, an dem der Geschäftsbetrieb erlaubt worden ist und die sich jeweils darauf beziehenden Änderungen.
+6. In Spalte 6 sind anzugeben
+
+a) unter Buchstabe a die Rechtsform und der Tag der Feststellung der Satzung oder des Abschlusses des Gesellschaftsvertrages; jede Änderung der Satzung oder des Gesellschaftsvertrages; bei der Eintragung genügt, soweit nicht die Änderung die einzutragenden Angaben betrifft, eine allgemeine Bezeichnung des Gegenstands der Änderung;
+
+b) unter Buchstabe b neben den entsprechend für die Abteilung A in § 40 Nr. 5 Buchstabe b Doppelbuchstabe bb einzutragenden Angaben:
+
+aa) die besonderen Bestimmungen der Satzung oder des Gesellschaftsvertrages über die Zeitdauer der Gesellschaft oder des Versicherungsvereins auf Gegenseitigkeit;
+
+bb) eine Eingliederung einschließlich der Firma der Hauptgesellschaft sowie das Ende der Eingliederung, sein Grund und sein Zeitpunkt;
+
+cc) das Bestehen und die Art von Unternehmensverträgen einschließlich des Namens des anderen Vertragsteils, beim Bestehen einer Vielzahl von Teilgewinnabführungsverträgen alternativ anstelle des Namens des anderen Vertragsteils eine Bezeichnung, die den jeweiligen Teilgewinnabführungsvertrag konkret bestimmt, außerdem die Änderung des Unternehmensvertrages sowie seine Beendigung unter Angabe des Grundes und des Zeitpunktes;
+
+dd) die Auflösung, die Fortsetzung und die Nichtigkeit der Gesellschaft oder des Versicherungsvereins auf Gegenseitigkeit;
+
+ee) Eintragungen nach dem Umwandlungsgesetz und nach dem Sanierungs- und Abwicklungsgesetz;
+
+ff) das Erlöschen der Firma, die Löschung einer Aktiengesellschaft, SE, Kommanditgesellschaft auf Aktien, Gesellschaft mit beschränkter Haftung oder eines Versicherungsvereins auf Gegenseitigkeit sowie Löschungen von Amts wegen;
+
+gg) das Bestehen eines bedingten Kapitals unter Angabe des Beschlusses der Hauptversammlung und der Höhe des bedingten Kapitals;
+
+hh) das Bestehen eines genehmigten Kapitals unter Angabe des Beschlusses der Hauptversammlung oder Gesellschafterversammlung, der Höhe des genehmigten Kapitals und des Zeitpunktes, bis zu dem die Ermächtigung besteht;
+
+ii) bei Investmentaktiengesellschaften mit variablem Kapital das in der Satzung festgelegte Mindestkapital und Höchstkapital;
+
+jj) der Beschluss einer Übertragung von Aktien gegen Barabfindung (§ 327a des Aktiengesetzes) unter Angabe des Tages des Beschlusses;
+
+kk) der Abschluss eines Nachgründungsvertrages unter Angabe des Zeitpunktes des Vertragsschlusses und des Zustimmungsbeschlusses der Hauptversammlung sowie der oder die Vertragspartner der Gesellschaft;
+
+ll) bei Versicherungsvereinen auf Gegenseitigkeit der Tag, an dem der Geschäftsbetrieb erlaubt worden ist
+
+und die sich jeweils darauf beziehenden Änderungen.
 
 7. Die Verwendung der Spalte 7 richtet sich nach den Vorschriften über die Benutzung der Spalte 6 der Abteilung A.
 
@@ -421,6 +506,8 @@ Wird bei einer in Abteilung B eingetragenen Handelsgesellschaft die Änderung de
 
 3. die nach den Artikeln 24, 25 und 32 der Verordnung (EU) 2016/679 erforderlichen Anforderungen erfüllt sind, soweit es um personenbezogene Daten geht.
 
+Die Dokumente sind in inhaltlich unveränderbarer Form zu speichern.
+
 (2) Wird die Datenverarbeitung im Auftrag des zuständigen Amtsgerichts auf den Anlagen einer anderen staatlichen Stelle oder eines Dritten vorgenommen (§ 387 Abs. 5 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit), so muss sichergestellt sein, dass Eintragungen in das Handelsregister und der Abruf von Daten hieraus nur erfolgen, wenn dies von dem zuständigen Gericht verfügt worden oder sonst zulässig ist.
 
 (3) Die Verarbeitung der Registerdaten auf Anlagen, die nicht im Eigentum der anderen staatlichen Stelle oder des Dritten stehen, ist nur zulässig, wenn gewährleistet ist, dass die Daten dem uneingeschränkten Zugriff des zuständigen Gerichts unterliegen und der Eigentümer der Anlage keinen Zugang zu den Daten hat.
@@ -429,7 +516,7 @@ Wird bei einer in Abteilung B eingetragenen Handelsgesellschaft die Änderung de
 
 Bei dem elektronisch geführten Handelsregister ist der in den dafür bestimmten Datenspeicher aufgenommene und auf Dauer unverändert in lesbarer Form wiedergabefähige Inhalt des Registerblattes (§ 13 Abs. 1) das Handelsregister. Die Bestimmung des Datenspeichers nach Satz 1 kann durch Verfügung der nach Landesrecht zuständigen Stelle geändert werden, wenn dies dazu dient, die Erhaltung und die Abrufbarkeit der Daten sicherzustellen oder zu verbessern, und die Daten dabei nicht verändert werden.
 
-### § 49 — Anforderungen an Anlagen und Programme,
+### § 49 — Anforderungen an Anlagen und Programme, Sicherung der Anlagen, Programme und Daten
 
 (1) Hinsichtlich der Anforderungen an die für das elektronisch geführte Handelsregister verwendeten Anlagen und Programme, deren Sicherung sowie der Sicherung der Daten gelten die §§ 64 bis 66 der Grundbuchverfügung entsprechend.
 
@@ -443,8 +530,7 @@ Bei dem elektronisch geführten Handelsregister ist der in den dafür bestimmten
 
 ## 2.: Anlegung des elektronisch geführten Registerblatts
 
-### § 51 — Anlegung des elektronisch geführten
-Registerblatts durch Umschreibung
+### § 51 — Anlegung des elektronisch geführten Registerblatts durch Umschreibung
 
 Ein bisher in Papierform geführtes Registerblatt kann für die elektronische Führung nach den §§ 51, 52 und 54 in der bis zum Inkrafttreten des Gesetzes über elektronische Handelsregister und Genossenschaftsregister sowie das Unternehmensregister am 1. Januar 2007 geltenden Fassung dieser Verordnung umgeschrieben werden.
 
@@ -474,6 +560,8 @@ Umfang und Voraussetzungen des Abrufs im automatisierten Verfahren einschließli
 
 ### Schlußformel
 
+Der Reichsminister der Justiz
+
 ### Anlage 1 — (weggefallen)
 
 -
@@ -482,7 +570,9 @@ Umfang und Voraussetzungen des Abrufs im automatisierten Verfahren einschließli
 
 -
 
-### Anlage 3 — (zu § 33 Absatz 5)
+### Anlage 3 — (zu § 33 Absatz 5) Muster für Registerbekanntmachungen
+
+(Fundstelle: BGBl. I 2021, 3351)
 
 [Bezeichnung des zuständigen Gerichts],
 
@@ -492,23 +582,83 @@ Aktenzeichen: [Registernummer]
 
 [ggf. Datum der Eintragung]
 
+[Registernummer], [Firma], [Rechtsform], [Sitz], [Inhalt der Bekanntmachung]
+
 Tag der Registerbekanntmachung: [Datum].
 
 ### Anlage 4 — (zu § 50 Abs. 1)
 
-a) Firma
+(Fundstelle: BGBl. I 2001, 3693; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| Handelsregister des Amtsgerichts | Abteilung A | Nummer der Firma: HR A |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Nummer der Ein- tragung | a) Firma b) Sitz, Niederlassung, inländische Geschäftsanschrift Zweigniederlassungen c) Gegenstand des Unternehmens | a) Allgemeine Ver- tretungsregelung b) Inhaber, persönlich haftende Gesell- schafter, Geschäfts- führer, Vorstand, Ver- tretungsberechtigte und besondere Ver- tretungsbefugnis | Prokura | a) Rechtsform, Beginn und Satzung b) Sonstige Rechts- verhältnisse c) Kommanditisten, Mitglieder | a) Tag der Ein- tragung b) Bemer- kungen |
+| 1 | 2 | 3 | 4 | 5 | 6 |
+
+____________ Anmerkung: Die Kopfzeile und die Spaltenüberschriften müssen beim Abruf der Registerdaten auf dem Bildschirm stets sichtbar sein.
+
+Die Anmeldung des Unternehmensgegenstandes ist nur bei der Europäischen wirtschaftlichen Interessenvereinigung und juristischen Personen zwingend.
+
+Mitglieder sind hier solche der Europäischen wirtschaftlichen Interessenvereinigung.
 
 ### Anlage 5 — (zu § 50 Abs. 1)
 
-a) Firma
+(Fundstelle: BGBl. I 2001, 3693; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| Handelsregister des Amtsgerichts | Abteilung B | Nummer der Firma: HR B |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Nummer der Ein- tragung | a) Firma b) Sitz, Nieder- lassung, inländische Geschäftsanschrift, empfangsberechtigte Person Zweignieder- lassungen c) Gegenstand des Unternehmens | Grund- oder Stamm kapital | a) Allgemeine Ver- tretungsregelung b) Vorstand, Leitungsorgan, geschäftsführende Direktoren, persönlich haftende Gesell- schafter, Geschäfts- führer, Vertretungs- berechtigte und besondere Ver- tretungsbefugnis | Prokura | a) Rechtsform, Beginn, Satzung oder Gesell- schaftsvertrag b) Sonstige Rechts- verhältnisse | a) Tag der Ein- tragung b) Bemer- kungen |
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+
+___________ Anmerkung: Die Kopfzeile und die Spaltenüberschriften müssen beim Abruf der Registerdaten auf dem Bildschirm stets sichtbar sein.
 
 ### Anlage 6 — (zu § 50 Abs. 1)
+
+(Fundstelle: BGBl. I 2001, 3694; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| Handelsregister des Amtsgerichts | Abteilung A | Nummer der Firma: HR A |
+| --- | --- | --- |
+| Wiedergabe des aktuellen Registerinhalts |  |  |
+| 1. | Anzahl der bisherigen Eintragungen: |  |
+| 2. | a) | Firma: |
+|  | b) | Sitz, Niederlassung, inländische Geschäftsanschrift Zweigniederlassungen: |
+| c) | Gegenstand des Unternehmens: 1) |  |
+| 3. | a) | Allgemeine Vertretungsregelung: |
+|  | b) | Inhaber, persönlich haftende Gesellschafter, Geschäftsführer, Vorstand, Vertretungsberechtigte und besondere Vertretungsbefugnis: |
+| 4. | Prokura: |  |
+| 5. | a) | Rechtsform, Beginn und Satzung: |
+|  | b) | Sonstige Rechtsverhältnisse: |
+| c) | Kommanditisten, Mitglieder 2): |  |
+| 6. | Tag der letzten Eintragung: |  |
+
+-----
 
 1) Die Anmeldung des Unternehmensgegenstandes ist nur bei der Europäischen wirtschaftlichen Interessenvereinigung und juristischen Personen zwingend.
 
 2) Mitglieder sind hier solche der Europäischen wirtschaftlichen Interessenvereinigung.
 
+Anmerkung: Die beiden Kopfzeilen müssen beim Abruf der Registerdaten auf dem Bildschirm stets sichtbar sein.
+
 ### Anlage 7 — (zu § 50 Abs. 1)
+
+(Fundstelle: BGBl. I 2001, 3694; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| Handelsregister des Amtsgerichts | Abteilung B | Nummer der Firma: HR B |
+| --- | --- | --- |
+| Wiedergabe des aktuellen Registerinhalts |  |  |
+| 1. | Anzahl der bisherigen Eintragungen: |  |
+| 2. | a) | Firma: |
+|  | b) | Sitz, Niederlassung, inländische Geschäftsanschrift, empfangsberechtigte Person Zweigniederlassungen: |
+| c) | Gegenstand des Unternehmens: |  |
+| 3. | Grund- oder Stammkapital: |  |
+| 4. | a) | Allgemeine Vertretungsregelung: |
+|  | b) | Vorstand, Leitungsorgan, geschäftsführende Direktoren, persönlich haftende Gesellschafter, Geschäftsführer, Vertretungsberechtigte und besondere Vertretungsbefugnis: |
+| 5. | Prokura: |  |
+| 6. | a) | Rechtsform, Beginn, Satzung oder Gesellschaftsvertrag: |
+|  | b) | Sonstige Rechtsverhältnisse: |
+| 7. | Tag der letzten Eintragung: |  |
+
+----- Anmerkung: Die beiden Kopfzeilen müssen beim Abruf der Registerdaten auf dem Bildschirm stets sichtbar sein.
 
 ### Anlage 8 — (weggefallen)
 

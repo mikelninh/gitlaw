@@ -1,6 +1,4 @@
-# Verordnung über das Meisterprüfungsberufsbild und über die
-Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im
-Installateur- und Heizungsbauer-Handwerk
+# Verordnung über das Meisterprüfungsberufsbild und über die Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im Installateur- und Heizungsbauer-Handwerk
 
 **Abkürzung:** InstallateurHeizungsbauerMstrV
 **Ausfertigungsdatum:** 2002-07-17
@@ -70,11 +68,15 @@ Die Meisterprüfung im Installateur- und Heizungsbauer-Handwerk umfasst folgende
 
 (1) Der Prüfling hat ein Meisterprüfungsprojekt durchzuführen, das einem Kundenauftrag entspricht. Dabei soll der Prüfling zeigen, dass er einen Kundenauftrag im Installateur- und Heizungsbauer-Handwerk unter Beachtung der technischen Regelwerke und gesetzlichen Vorschriften und unter Einbeziehung wirtschaftlicher und ökologischer Aspekte planen, durchführen und abschließen sowie Angebote erstellen kann. Das Meisterprüfungsprojekt soll in verschiedenen Aufgabenblöcken durchgeführt werden, die sich auf Anlagen und Systeme für die Versorgung mit und die Entsorgung von Gas, Wasser, Luft, Wärme sowie von sonstigen Energien und Medien, einschließlich sanitärer Einrichtungen, beziehen. Der Prüfungsausschuss konkretisiert unter Berücksichtigung der Vorschläge des Prüflings Aufgabenblöcke. Auf dieser Grundlage hat der Prüfling den Entwurf, einschließlich einer Zeitplanung, dem Meisterprüfungsausschuss zur Genehmigung vorzulegen.
 
+(2) Als Meisterprüfungsprojekt ist die nachfolgende Aufgabe durchzuführen: Eine gebäudetechnische Anlage der Installateur- und Heizungsbautechnik einschließlich regelungs- und steuerungstechnischer Komponenten entwerfen, planen, berechnen und kalkulieren. Auf dieser Grundlage sind Montage- und Servicearbeiten auszuführen. Dabei sind Ver- und Entsorgungsleitungen sicherheitstechnisch zu überprüfen und in Betrieb zu nehmen, Regelungs-, Steuerungs- oder Förderungseinrichtungen elektrisch anzuschließen und in Betrieb zu nehmen, eine Wärmeerzeugungsanlage zu messen und einzustellen sowie Messprotokolle und Prüfberichte zu erstellen.
+
 (3) Das Meisterprüfungsprojekt nach Absatz 2 besteht aus:
 
 1. Entwurfs-, Planungs-, Berechnungs- und Kalkulationsunterlagen,
 
 2. Durchführung von Montage- und Servicearbeiten einschließlich Abnahme- und Übergabedokumentationen.
+
+Die Entwurfs-, Planungs-, Berechnungs- und Kalkulationsunterlagen werden insgesamt mit 50 vom Hundert, die durchgeführten Montage- und Servicearbeiten einschließlich Abnahme- und Übergabedokumentationen mit 50 vom Hundert gewichtet.
 
 ### § 5 — Fachgespräch
 
@@ -96,13 +98,67 @@ Auf der Grundlage der Prüfungsleistungen im Meisterprüfungsprojekt wird ein Fa
 
 (3) In dem Prüfungsfach nach Absatz 2 Nr. 1 ist für die in den Buchstaben a und b aufgeführten Qualifikationen jeweils eine Aufgabe zu bearbeiten, die fallorientiert sein muss; in jedem der Prüfungsfächer nach Absatz 2 Nr. 2 bis 4 ist mindestens eine Aufgabe zu bearbeiten, die fallorientiert sein muss.
 
-1. Sicherheits- und Instandhaltungstechnik Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben und Probleme aus der Sicherheits- und Instandhaltungstechnik unter dem Aspekt einer gefährdungsbezogenen Vorsorge, insbesondere unter Berücksichtigung von Sicherheit und Hygiene zu lösen. Bei der Aufgabenstellung können die nachfolgend aufgeführten Qualifikationen verknüpft werden:a)Lösungen für Aufgabenstellungen bei Gas- und Abgasanlagen, insbesondere bei Sicherheitsarmaturen in Leitungen und an Geräten, bei der Gebrauchsfähigkeit der Anlage und bei der Zufuhr von Verbrennungsluft erarbeiten, bewerten und korrigieren,b)Lösungen für Aufgabenstellungen bei Trinkwasser-, Nichttrinkwasser- und Entwässerungsanlagen, insbesondere Rückhalten schädlicher Stoffe sowie Dichtheitsprüfung und Absicherung der Einlaufstellen unterhalb der Rückstauebene erarbeiten, bewerten und korrigieren; Lösungen für Aufgabenstellungen bei Gas- und Abgasanlagen, insbesondere bei Sicherheitsarmaturen in Leitungen und an Geräten, bei der Gebrauchsfähigkeit der Anlage und bei der Zufuhr von Verbrennungsluft erarbeiten, bewerten und korrigieren, Lösungen für Aufgabenstellungen bei Trinkwasser-, Nichttrinkwasser- und Entwässerungsanlagen, insbesondere Rückhalten schädlicher Stoffe sowie Dichtheitsprüfung und Absicherung der Einlaufstellen unterhalb der Rückstauebene erarbeiten, bewerten und korrigieren;
+1. Sicherheits- und Instandhaltungstechnik
 
-2. Anlagentechnik Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben und Probleme sowie instandhaltungstechnische Lösungen aus der Anlagen- und Gebäudesystemtechnik unter Beachtung wirtschaftlicher, technologischer, ökologischer und hygienischer Aspekte in einem Installations- und Heizungsbauerbetrieb zu bearbeiten. Er soll anlagen- und einrichtungstechnische Sachverhalte beurteilen und beschreiben. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:a)Lösungen für Aufgabenstellungen aus den Bereichen Aufbau und Funktion von Ver- und Entsorgungsanlagen für Gas, Wasser, Luft, Wärme, sonstige Energien und Medien sowie sanitäre Einrichtungen, deren Bauteile und Baugruppen, insbesondere aus den Bereichen gasbefeuerte Wärmeerzeugungsanlagen und Trinkwasserversorgungsanlagen erarbeiten, bewerten und korrigieren,b)Lösungen für Aufgabenstellungen im Bereich der System-, Steuerungs- und Regelungstechnik erarbeiten, bewerten und korrigieren,c)Arten und Eigenschaften von Werk-, Hilfs- und Betriebsstoffen beurteilen und Verwendungszwecken zuordnen,d)Probleme der Materialbe- und -verarbeitung sowie der Verbindungstechniken beschreiben, Lösungen erarbeiten, bewerten und korrigieren,e)technische und physikalische Größen, Rohrleitungen und Kanäle sowie die Auslegung von Anlagenkomponenten berechnen,f)Verfahren, Prüf- und Messtechniken von Funktionsprüfungen insbesondere des hydraulischen Abgleichs einschließlich der Fehlersuche auswählen und beurteilen; Lösungen für Aufgabenstellungen aus den Bereichen Aufbau und Funktion von Ver- und Entsorgungsanlagen für Gas, Wasser, Luft, Wärme, sonstige Energien und Medien sowie sanitäre Einrichtungen, deren Bauteile und Baugruppen, insbesondere aus den Bereichen gasbefeuerte Wärmeerzeugungsanlagen und Trinkwasserversorgungsanlagen erarbeiten, bewerten und korrigieren, Lösungen für Aufgabenstellungen im Bereich der System-, Steuerungs- und Regelungstechnik erarbeiten, bewerten und korrigieren, Arten und Eigenschaften von Werk-, Hilfs- und Betriebsstoffen beurteilen und Verwendungszwecken zuordnen, Probleme der Materialbe- und -verarbeitung sowie der Verbindungstechniken beschreiben, Lösungen erarbeiten, bewerten und korrigieren, technische und physikalische Größen, Rohrleitungen und Kanäle sowie die Auslegung von Anlagenkomponenten berechnen, Verfahren, Prüf- und Messtechniken von Funktionsprüfungen insbesondere des hydraulischen Abgleichs einschließlich der Fehlersuche auswählen und beurteilen;
+Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben und Probleme aus der Sicherheits- und Instandhaltungstechnik unter dem Aspekt einer gefährdungsbezogenen Vorsorge, insbesondere unter Berücksichtigung von Sicherheit und Hygiene zu lösen. Bei der Aufgabenstellung können die nachfolgend aufgeführten Qualifikationen verknüpft werden:
 
-3. Auftragsabwicklung Der Prüfling soll nachweisen, dass er in der Lage ist, bei der Auftragsabwicklung die ablaufbezogenen Maßnahmen, die für den technischen und wirtschaftlichen Erfolg in einem Installateur- und Heizungsbauerbetrieb notwendig sind, kundenorientiert einzuleiten und abzuschließen. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:a)Auftragsabwicklungsprozesse planen,b)unter Berücksichtigung der Montagetechnik, des Einsatzes von Material, Geräten und Personal Methoden und Verfahren der Arbeitsplanung und Organisation bewerten,c)qualitätssichernde Aspekte bei der Auftragsannahme und bei der Umsetzung von Aufträgen in das innerbetriebliche Informationssystem beschreiben,d)technische Arbeitspläne erarbeiten, bewerten und korrigieren, auch unter Anwendung von elektronischen Datenverarbeitungssystemen,e)Unteraufträge vergeben und kontrollieren,f)Schadensaufnahme an gebäudetechnischen Anlagen und deren Komponenten darstellen, Instandsetzungsalternativen vorschlagen und die erforderliche Abwicklung festlegen; Vor- und Nachkalkulation durchführen; Auftragsabwicklungsprozesse planen, unter Berücksichtigung der Montagetechnik, des Einsatzes von Material, Geräten und Personal Methoden und Verfahren der Arbeitsplanung und Organisation bewerten, qualitätssichernde Aspekte bei der Auftragsannahme und bei der Umsetzung von Aufträgen in das innerbetriebliche Informationssystem beschreiben, technische Arbeitspläne erarbeiten, bewerten und korrigieren, auch unter Anwendung von elektronischen Datenverarbeitungssystemen, Unteraufträge vergeben und kontrollieren, Schadensaufnahme an gebäudetechnischen Anlagen und deren Komponenten darstellen, Instandsetzungsalternativen vorschlagen und die erforderliche Abwicklung festlegen; Vor- und Nachkalkulation durchführen;
+a) Lösungen für Aufgabenstellungen bei Gas- und Abgasanlagen, insbesondere bei Sicherheitsarmaturen in Leitungen und an Geräten, bei der Gebrauchsfähigkeit der Anlage und bei der Zufuhr von Verbrennungsluft erarbeiten, bewerten und korrigieren,
 
-4. Betriebsführung und Betriebsorganisation Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation in einem Installateur- und Heizungsbauerbetrieb wahrzunehmen. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)Personalentwicklungs- und -führungskonzepte entwerfen und umsetzen,c)Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden entwerfen,d)Informations- und Kommunikationssysteme in Bezug auf ihre betriebliche Einsatzmöglichkeiten beurteilen,e)betriebliches Qualitätsmanagement planen und darstellen,f)berufsbezogene gesetzliche Vorschriften und anerkannte Regeln der Technik anwenden,g)die Haftung bei der Erstellung und Instandhaltung von Anlagen sowie bei Dienstleistungen beurteilen,h)Erfordernisse der Arbeitssicherheit, des Gesundheitsschutzes und des Umweltschutzes darstellen; Gefahrenpotentiale beurteilen sowie Maßnahmen zur Gefahrenabwehr und -beseitigung festlegen,i)Betriebs- und Lagerausstattung sowie Logistik planen und darstellen. betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, Personalentwicklungs- und -führungskonzepte entwerfen und umsetzen, Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden entwerfen, Informations- und Kommunikationssysteme in Bezug auf ihre betriebliche Einsatzmöglichkeiten beurteilen, betriebliches Qualitätsmanagement planen und darstellen, berufsbezogene gesetzliche Vorschriften und anerkannte Regeln der Technik anwenden, die Haftung bei der Erstellung und Instandhaltung von Anlagen sowie bei Dienstleistungen beurteilen, Erfordernisse der Arbeitssicherheit, des Gesundheitsschutzes und des Umweltschutzes darstellen; Gefahrenpotentiale beurteilen sowie Maßnahmen zur Gefahrenabwehr und -beseitigung festlegen, Betriebs- und Lagerausstattung sowie Logistik planen und darstellen.
+b) Lösungen für Aufgabenstellungen bei Trinkwasser-, Nichttrinkwasser- und Entwässerungsanlagen, insbesondere Rückhalten schädlicher Stoffe sowie Dichtheitsprüfung und Absicherung der Einlaufstellen unterhalb der Rückstauebene erarbeiten, bewerten und korrigieren;
+
+2. Anlagentechnik
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben und Probleme sowie instandhaltungstechnische Lösungen aus der Anlagen- und Gebäudesystemtechnik unter Beachtung wirtschaftlicher, technologischer, ökologischer und hygienischer Aspekte in einem Installations- und Heizungsbauerbetrieb zu bearbeiten. Er soll anlagen- und einrichtungstechnische Sachverhalte beurteilen und beschreiben. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:
+
+a) Lösungen für Aufgabenstellungen aus den Bereichen Aufbau und Funktion von Ver- und Entsorgungsanlagen für Gas, Wasser, Luft, Wärme, sonstige Energien und Medien sowie sanitäre Einrichtungen, deren Bauteile und Baugruppen, insbesondere aus den Bereichen gasbefeuerte Wärmeerzeugungsanlagen und Trinkwasserversorgungsanlagen erarbeiten, bewerten und korrigieren,
+
+b) Lösungen für Aufgabenstellungen im Bereich der System-, Steuerungs- und Regelungstechnik erarbeiten, bewerten und korrigieren,
+
+c) Arten und Eigenschaften von Werk-, Hilfs- und Betriebsstoffen beurteilen und Verwendungszwecken zuordnen,
+
+d) Probleme der Materialbe- und -verarbeitung sowie der Verbindungstechniken beschreiben, Lösungen erarbeiten, bewerten und korrigieren,
+
+e) technische und physikalische Größen, Rohrleitungen und Kanäle sowie die Auslegung von Anlagenkomponenten berechnen,
+
+f) Verfahren, Prüf- und Messtechniken von Funktionsprüfungen insbesondere des hydraulischen Abgleichs einschließlich der Fehlersuche auswählen und beurteilen;
+
+3. Auftragsabwicklung
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, bei der Auftragsabwicklung die ablaufbezogenen Maßnahmen, die für den technischen und wirtschaftlichen Erfolg in einem Installateur- und Heizungsbauerbetrieb notwendig sind, kundenorientiert einzuleiten und abzuschließen. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:
+
+a) Auftragsabwicklungsprozesse planen,
+
+b) unter Berücksichtigung der Montagetechnik, des Einsatzes von Material, Geräten und Personal Methoden und Verfahren der Arbeitsplanung und Organisation bewerten,
+
+c) qualitätssichernde Aspekte bei der Auftragsannahme und bei der Umsetzung von Aufträgen in das innerbetriebliche Informationssystem beschreiben,
+
+d) technische Arbeitspläne erarbeiten, bewerten und korrigieren, auch unter Anwendung von elektronischen Datenverarbeitungssystemen,
+
+e) Unteraufträge vergeben und kontrollieren,
+
+f) Schadensaufnahme an gebäudetechnischen Anlagen und deren Komponenten darstellen, Instandsetzungsalternativen vorschlagen und die erforderliche Abwicklung festlegen; Vor- und Nachkalkulation durchführen;
+
+4. Betriebsführung und Betriebsorganisation
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation in einem Installateur- und Heizungsbauerbetrieb wahrzunehmen. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:
+
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
+
+b) Personalentwicklungs- und -führungskonzepte entwerfen und umsetzen,
+
+c) Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden entwerfen,
+
+d) Informations- und Kommunikationssysteme in Bezug auf ihre betriebliche Einsatzmöglichkeiten beurteilen,
+
+e) betriebliches Qualitätsmanagement planen und darstellen,
+
+f) berufsbezogene gesetzliche Vorschriften und anerkannte Regeln der Technik anwenden,
+
+g) die Haftung bei der Erstellung und Instandhaltung von Anlagen sowie bei Dienstleistungen beurteilen,
+
+h) Erfordernisse der Arbeitssicherheit, des Gesundheitsschutzes und des Umweltschutzes darstellen; Gefahrenpotentiale beurteilen sowie Maßnahmen zur Gefahrenabwehr und -beseitigung festlegen,
+
+i) Betriebs- und Lagerausstattung sowie Logistik planen und darstellen.
 
 (4) Die Prüfung im Teil II ist schriftlich durchzuführen. Sie soll insgesamt nicht länger als zwölf Stunden dauern. Eine Prüfungsdauer von sechs Stunden täglich darf nicht überschritten werden.
 

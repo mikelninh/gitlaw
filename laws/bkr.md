@@ -13,10 +13,9 @@ Auf Grund des § 9 Abs. 1 der 33. Durchführungsverordnung zum Umstellungsgesetz
 
 ### (XXXX) 1. bis 6. — (weggefallen)
 
-### 7. — Allgemeine Grundsätze für den Ansatz der Aktiven
-und Passiven in der Reichsmarkschlußbilanz
+### 7. — Allgemeine Grundsätze für den Ansatz der Aktiven und Passiven in der Reichsmarkschlußbilanz
 
-Soweit nicht in diesen Richtlinien für besondere Fälle etwas anderes vorgeschrieben ist, gelten für den Ansatz von Aktiven und Passiven in der Reichsmarkschlußbilanz die nachstehenden Grundsätze:
+Soweit nicht in diesen Richtlinien für besondere Fälle etwas anderes vorgeschrieben ist, gelten für den Ansatz von Aktiven und Passiven in der Reichsmarkschlußbilanz die nachstehenden Grundsätze: A. Aktiven
 
 1. Für Vermögensgegenstände, für die bereits in der letzten Bilanz vor dem 20. Juni 1948 ein Wert ausgewiesen wurde, dürfen in der Reichsmarkabschlußbilanz die bisherigen Ansätze beibehalten werden, sofern sie nicht gegen zwingende Grundsätze des Handelsrechts verstoßen.
 
@@ -27,6 +26,30 @@ Soweit nicht in diesen Richtlinien für besondere Fälle etwas anderes vorgeschr
 4. Vermögensgegenstände dürfen in der Reichsmarkschlußbilanz in jedem Fall mit einer Reichsmark für je eine Deutsche Mark desjenigen Betrages bewertet werden, mit dem sie in die Umstellungsrechnung eingestellt werden.
 
 5. Die Grundsätze nach Nummer 1 bis 3 gelten nicht, soweit die danach zulässigen Ansätze solche Wertminderungen unberücksichtigt lassen würden, die ersichtlich in keinem Zusammenhang mit dem Krieg und den Kriegsfolgen stehen (z.B. Abschreibungen für Abnutzung) oder Überpreise enthalten würden, d.h. Preise, die über den Betrag hinausgehen, der unter Berücksichtigung der allgemeinen Verhältnisse und der Betriebsbedürfnisse im Zeitpunkt der Anschaffung des Vermögensgegenstandes angemessen war. Bisherige Ansätze, die hiernach zu hoch sind, müssen in der Reichsmarkschlußbilanz durch Abschreibung oder durch Bildung einer Wertberichtigung der zulässigen Bewertung angeglichen werden.
+
+B. Passiven
+
+1. Bisherige Rückstellungen einschließlich bauspartechnischer Rückstellungen gemäß Ziffer 47, Wertberichtigungen und ähnliche Passivposten dürfen in der Reichsmarkschlußbilanz aufgelöst werden, soweit sie auf den 20. Juni 1948 überdotiert sein würden.
+
+Hieraus folgt insbesondere:
+
+a) Bisherige Einzelwertberichtigungen dürfen aufgelöst werden, soweit die Ansätze für die Vermögensgegenstände auf der Aktivseite der Reichsmarkschlußbilanz die nach Buchstabe A oder nach den folgenden Vorschriften zulässigen Werte nicht übersteigen. Sammelwertberichtigungen dürfen aufgelöst werden, soweit sie den Betrag übersteigen, der sich bei Anwendung des steuerlich anerkannten Satzes auf den Stand der einer Sammelwertberichtigung unterliegenden Posten vom 20. Juni 1948 ergibt.
+
+b) Bisherige Rückstellungen einschließlich bauspartechnischer Rückstellungen gemäß Ziffer 47 dürfen aufgelöst werden, soweit glaubhaft gemacht wird, daß auf den 20. Juni 1948 eine Verpflichtung in dieser Höhe nicht bestand. Bisherige Pensionsrückstellungen dürfen aufgelöst werden, soweit sie das nach versicherungsmathematischen Grundsätzen auf den 20. Juni 1948 erforderliche Deckungskapital übersteigen. Bisherige Kursrückstellungen für Fremdwährungsverbindlichkeiten dürfen aufgelöst werden, soweit sie zusammen mit dem Ausweis der Verbindlichkeiten eine Reichsmark für je eine Deutsche Mark desjenigen Betrages übersteigen, mit dem diese Verbindlichkeiten in die Umstellungsrechnung eingestellt werden.
+
+2. In der Reichsmarkschlußbilanz müssen
+
+a) bisher nicht oder nur mit einem unzureichenden Betrage ausgewiesene Verbindlichkeiten mit dem ihnen auf den 20. Juni 1948 zukommenden Wert, mindestens aber mit einer Reichsmark für je eine Deutsche Mark des hierfür in die Umstellungsrechnung eingestellten Betrages passiviert werden;
+
+b) Wertberichtigungen insoweit gebildet oder erhöht werden, als die bisherigen Wertberichtigungen den Unterschiedsbetrag zwischen den Ansätzen für die Vermögensgegenstände auf der Aktivseite und den nach Buchstabe A oder nach den folgenden Vorschriften zulässigen Werten nicht decken;
+
+c) Rückstellungen für Verpflichtungen, die ihrem Grund oder ihrer Höhe nach unbestimmt sind, nach den Grundsätzen ordnungsmäßiger Bilanzierung bis zu demjenigen Betrage gebildet werden, mit dem diese Verpflichtungen auf den 20. Juni 1948 anzusetzen sind, mindestens aber mit einer Reichsmark für je eine Deutsche Mark der in der Umstellungsrechnung gebildeten Rückstellungen. Dabei gelten folgende Besonderheiten:
+
+aa) In der Reichsmarkschlußbilanz braucht keine Rückstellung gebildet zu werden wegen der Umstellungskosten sowie der Kosten für die Prüfung der Umstellungsrechnung; wegen der Kosten für die Prüfung der Reichsmarkschlußbilanz muß eine Rückstellung von mindestens einer Reichsmark für je eine Deutsche Mark des hierfür in der Rückstellung nach § 1 der 45. Durchführungsverordnung zum Umstellungsgesetz enthaltenen Betrages gebildet werden.
+
+bb) Bisher nicht oder nur unzureichend ausgewiesene Pensionsrückstellungen brauchen in der Reichsmarkschlußbilanz nur bis zum Betrage von einer Reichsmark für je eine Deutsche Mark der in der Umstellungsrechnung eingestellten Pensionsrückstellung gebildet zu werden; Rückstellungen für Kapitalabfindungen müssen jedoch mit zehn Reichsmark für je eine Deutsche Mark des hierfür in die Umstellungsrechnung eingestellten Betrages gebildet werden.
+
+cc) Wird für die Zeit vor dem 21. Juni 1948 die Veranlagung einer Bausparkasse zur Körperschaftsteuer im Pauschalierungswege durchgeführt, so sind in der Reichsmarkschlußbilanz bei steuerbegünstigten öffentlichen Bausparkassen 25 Prozent, bei sonstigen Bausparkassen 50 Prozent des Betrages zurückzustellen, der sich durch die Rückgängigmachung von solchen Abschreibungen, Wertberichtigungen und Rückstellungen in der Reichsmarkschlußbilanz, die in einem früheren Jahre steuerlich als Betriebsaufwand anerkannt worden sind, sowie aus der Aktivierung bisher nicht bilanzierter Ertragsposten ergibt; steuerliche Verlustvorträge aus dem Vorjahr sind hierbei nicht zu berücksichtigen. Die Rückstellungspflicht besteht auch dann, wenn die Körperschaftsteuer bis zum 20. Juni 1948 bereits rechtskräftig im normalen Verfahren veranlagt worden ist, ohne daß hierbei die sich aus der Rückgängigmachung früherer Abschreibungen, Wertberichtigungen und Rückstellungen in der Reichsmarkschlußbilanz ergebenden Beträge mitberücksichtigt worden sind.
 
 > Nr. 7 B Nr. 1 Kursivdruck u. Nr. 1 Buchst. b Kursivdruck: Abhängig von der aufgeh. Nr. 47 dieser Richtl.
 
@@ -44,8 +67,7 @@ Die bisherigen Ansätze für Grundstücke und Gebäude, Betriebs- und Geschäfts
 
 Zinsansprüche für die Zeit bis zum 20. Juni 1948 dürfen mit der sich aus Ziffer 7 Buchstabe A Nr. 5 ergebenden Einschränkung in der Reichsmarkschlußbilanz aktiviert werden, soweit sie auf die Zeit bis zum letzten Bilanzstichtag vor dem 9. Mai 1945 entfallen oder soweit es sich um solche Zinsansprüche für die Zeit von diesem Stichtag bis zum 20. Juni 1948 handelt, die nach dem 20. Juni 1948 beglichen wurden oder mit deren Begleichung gerechnet werden kann. Dies gilt in gleicher Weise für Zinsansprüche aus Krediten wie für Zinsansprüche aus Schuldverschreibungen, sonstigen Wertpapieren und Schuldbuchforderungen. Der Ansatz von Zinsansprüchen, die abweichend von diesen Grundsätzen bisher als Aktivposten ausgewiesen wurden, ist in der Reichsmarkschlußbilanz durch Abschreibung oder Wertberichtigung diesen Grundsätzen anzupassen.
 
-### 7d. — Anleiheablösungsforderungen mit Auslosungsrechten,
-Reichsschatzanweisungen 1944, Folge III
+### 7d. — Anleiheablösungsforderungen mit Auslosungsrechten, Reichsschatzanweisungen 1944, Folge III
 
 (1) Für die Bewertung von Reichsanleiheablösungsforderungen mit Auslosungsrecht in der Reichsmarkschlußbilanz gelten folgende Grundsätze:
 

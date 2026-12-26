@@ -14,11 +14,39 @@ Nach § 33 Absatz 5, § 34 Absatz 2 Satz 2, § 42 Absatz 1 Satz 2 und § 84 Satz
 
 Die Befugnis zur Kürzung der Dienstbezüge bis zum Höchstmaß nach § 33 Absatz 3 Nummer 1 des Bundesdisziplinargesetzes in der bis zum 31. März 2024 geltenden Fassung und nach § 34 Absatz 2 Nummer 1 des Bundesdisziplinargesetzes in der ab dem 1. April 2024 geltenden Fassung wird für den jeweiligen Kommando- oder Geschäftsbereich übertragen:
 
-1. den Inspekteurinnen oder Inspekteuren a)des Heeres,b)der Luftwaffe,c)der Marine,d)des Cyber- und Informationsraums, des Heeres, der Luftwaffe, der Marine, des Cyber- und Informationsraums,
+1. den Inspekteurinnen oder Inspekteuren
 
-2. der Befehlshaberin oder dem Befehlshaber a)des Unterstützungskommandos der Bundeswehr,b)des Operativen Führungskommandos der Bundeswehr, des Unterstützungskommandos der Bundeswehr, des Operativen Führungskommandos der Bundeswehr,
+a) des Heeres,
 
-3. den Präsidentinnen oder Präsidenten a)des Bildungszentrums der Bundeswehr,b)des Bundesamtes für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr,c)des Bundesamtes für das Personalmanagement der Bundeswehr,d)des Bundesamtes für den Militärischen Abschirmdienst,e)des Bundesamtes für Infrastruktur, Umweltschutz und Dienstleistungen der Bundeswehr,f)des Bundessprachenamtes,g)der Truppendienstgerichte,h)der Universitäten der Bundeswehr, des Bildungszentrums der Bundeswehr, des Bundesamtes für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr, des Bundesamtes für das Personalmanagement der Bundeswehr, des Bundesamtes für den Militärischen Abschirmdienst, des Bundesamtes für Infrastruktur, Umweltschutz und Dienstleistungen der Bundeswehr, des Bundessprachenamtes, der Truppendienstgerichte, der Universitäten der Bundeswehr,
+b) der Luftwaffe,
+
+c) der Marine,
+
+d) des Cyber- und Informationsraums,
+
+2. der Befehlshaberin oder dem Befehlshaber
+
+a) des Unterstützungskommandos der Bundeswehr,
+
+b) des Operativen Führungskommandos der Bundeswehr,
+
+3. den Präsidentinnen oder Präsidenten
+
+a) des Bildungszentrums der Bundeswehr,
+
+b) des Bundesamtes für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr,
+
+c) des Bundesamtes für das Personalmanagement der Bundeswehr,
+
+d) des Bundesamtes für den Militärischen Abschirmdienst,
+
+e) des Bundesamtes für Infrastruktur, Umweltschutz und Dienstleistungen der Bundeswehr,
+
+f) des Bundessprachenamtes,
+
+g) der Truppendienstgerichte,
+
+h) der Universitäten der Bundeswehr,
 
 4. der Kommandeurin oder dem Kommandeur der Führungsakademie der Bundeswehr,
 

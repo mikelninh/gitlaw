@@ -24,8 +24,7 @@ Im Sinne dieser Verordnung liegen vor:
 
 4. Verdacht des Ausbruchs des Rauschbrandes, wenn das Ergebnis der klinischen, der pathologisch-anatomischen oder der serologischen Untersuchung den Ausbruch des Rauschbrandes befürchten läßt.
 
-## Abschnitt 2: Schutzmaßregeln gegen
-Milzbrand
+## Abschnitt 2: Schutzmaßregeln gegen Milzbrand
 
 ### § 2 — Impfungen
 
@@ -103,14 +102,15 @@ Ist der Ausbruch oder der Verdacht des Ausbruchs von Milzbrand in einem Betrieb 
 
 (2) Der Milzbrand gilt als erloschen, wenn
 
-1. a)alle für Milzbrand empfänglichen Tiere des Betriebes verendet oder getötet und unschädlich beseitigt oder entfernt worden sind oder b)binnen 14 Tagen nach Beseitigung der Tierkörper verendeter oder getöteter Tiere und nach Genesung der seuchenkranken oder seuchenverdächtigen Tiere kein neuer Milzbrand- oder Milzbrandverdachtsfall in dem Betrieb festgestellt worden ist und alle für Milzbrand empfänglichen Tiere des Betriebes verendet oder getötet und unschädlich beseitigt oder entfernt worden sind oder binnen 14 Tagen nach Beseitigung der Tierkörper verendeter oder getöteter Tiere und nach Genesung der seuchenkranken oder seuchenverdächtigen Tiere kein neuer Milzbrand- oder Milzbrandverdachtsfall in dem Betrieb festgestellt worden ist und
+1. a) alle für Milzbrand empfänglichen Tiere des Betriebes verendet oder getötet und unschädlich beseitigt oder entfernt worden sind oder
+
+b) binnen 14 Tagen nach Beseitigung der Tierkörper verendeter oder getöteter Tiere und nach Genesung der seuchenkranken oder seuchenverdächtigen Tiere kein neuer Milzbrand- oder Milzbrandverdachtsfall in dem Betrieb festgestellt worden ist und
 
 2. die Desinfektion nach näherer Anweisung des beamteten Tierarztes durchgeführt und von ihm abgenommen worden ist.
 
 (3) Der Verdacht auf Milzbrand gilt als beseitigt, wenn die seuchenverdächtigen Tiere des Betriebes verendet, getötet oder entfernt worden sind und bei den übrigen Tieren des Betriebes oder sonstigen Standortes innerhalb von 14 Tagen nach Beseitigung der seuchenverdächtigen Tiere keine Anzeichen festgestellt werden, die auf Milzbrand hinweisen.
 
-## Abschnitt 4: Schutzmaßregeln gegen
-Rauschbrand
+## Abschnitt 4: Schutzmaßregeln gegen Rauschbrand
 
 ### § 9
 
@@ -154,9 +154,13 @@ Ordnungswidrig im Sinne des § 32 Absatz 2 Nummer 4 Buchstabe a des Tiergesundhe
 
 ### § 11 — Inkrafttreten
 
-Diese Verordnung tritt am 1. Juni 1991 in Kraft.
+Diese Verordnung tritt am 1. Juni 1991 in Kraft. Gleichzeitig treten außer Kraft:
 
-1. die Verordnung zur Bekämpfung des Milz- und Rauschbrandes vom 20. Oktober 1988 (Gesetz- und Verordnungsblatt für das Land Nordrhein-Westfalen S. 453);Rheinland-Pfalz Rheinland-Pfalz Rheinland-Pfalz Rheinland-Pfalz
+Nordrhein-Westfalen
+
+1. die Verordnung zur Bekämpfung des Milz- und Rauschbrandes vom 20. Oktober 1988 (Gesetz- und Verordnungsblatt für das Land Nordrhein-Westfalen S. 453);
+
+Rheinland-Pfalz
 
 2. die Abschnitte 1, 2 und 3 der Landesverordnung zur Bekämpfung des Milz- und Rauschbrandes sowie der Räude der Einhufer und Schafe vom 29. Juni 1987 (Gesetz- und Verordnungsblatt für das Land Rheinland-Pfalz S. 185).
 

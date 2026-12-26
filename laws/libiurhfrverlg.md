@@ -1,5 +1,4 @@
-# Gesetz zur Verlängerung der Schutzfristen für das Urheberrecht an
-Lichtbildern
+# Gesetz zur Verlängerung der Schutzfristen für das Urheberrecht an Lichtbildern
 
 **Abkürzung:** LiBiUrhFrVerlG
 **Ausfertigungsdatum:** 1940-05-12

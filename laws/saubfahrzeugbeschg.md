@@ -22,13 +22,31 @@ Im Sinne dieses Gesetzes ist
 
 3. "Straßenfahrzeug" ein Fahrzeug der Klasse M oder N gemäß Artikel 4 Absatz 1 Buchstabe a und b der Verordnung (EU) 2018/858 des Europäischen Parlaments und des Rates vom 30. Mai 2018 über die Genehmigung und die Marktüberwachung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge, zur Änderung der Verordnung (EG) Nr. 715/2007 und (EG) Nr. 595/2009 und zur Aufhebung der Richtlinie 2007/46/EG (ABl. L 151 vom 14.6.2018, S. 1);
 
-4. "sauberes leichtes Nutzfahrzeug" ein Fahrzeug der Klasse M1, M2 oder N1 einschließlich Personenkraftwagen gemäß Artikel 4 Absatz 1 Buchstabe a Unterbuchstabe i und ii, Buchstabe b Unterbuchstabe i der Verordnung (EU) 2018/858, dessen Auspuffemissionen den in der Tabelle der Anlage 1 angegebenen Wert in CO2 g/km nicht übersteigen und dessen Luftschadstoffemissionen im praktischen Fahrbetrieb unterhalb des in der Tabelle der Anlage 1 festgelegten Prozentsatzes der anwendbaren Emissionsgrenzwerte liegen;
+4. "sauberes leichtes Nutzfahrzeug" ein Fahrzeug der Klasse M1, M2 oder N1 einschließlich Personenkraftwagen gemäß Artikel 4 Absatz 1 Buchstabe a Unterbuchstabe i und ii, Buchstabe b Unterbuchstabe i der Verordnung (EU) 2018/858, dessen Auspuffemissionen den in der Tabelle der Anlage 1 angegebenen Wert in CO₂ g/km nicht übersteigen und dessen Luftschadstoffemissionen im praktischen Fahrbetrieb unterhalb des in der Tabelle der Anlage 1 festgelegten Prozentsatzes der anwendbaren Emissionsgrenzwerte liegen;
 
-5. „sauberes schweres Nutzfahrzeug“ ein Fahrzeug der Klasse M3, N2 oder N3 nach Artikel 4 Absatz 1 Buchstabe a Unterbuchstabe iii, Buchstabe b Unterbuchstabe ii und iii der Verordnung (EU) 2018/858, das mit alternativen Kraftstoffen im Sinne des Artikels 2 Nummer 1 und 2 der Richtlinie 2014/94/EU des Europäischen Parlaments und des Rates vom 22. Oktober 2014 über den Aufbau der Infrastruktur für alternative Kraftstoffe (ABl. L 307 vom 28.10.2014, S. 1), die durch die Delegierte Verordnung (EU) 2018/674 (ABl. L 114 vom 4.5.2018, S. 1) geändert worden ist, betrieben wird;
+5. „sauberes schweres Nutzfahrzeug“ ein Fahrzeug der Klasse M₃, N₂ oder N₃ nach Artikel 4 Absatz 1 Buchstabe a Unterbuchstabe iii, Buchstabe b Unterbuchstabe ii und iii der Verordnung (EU) 2018/858, das mit alternativen Kraftstoffen im Sinne des Artikels 2 Nummer 1 und 2 der Richtlinie 2014/94/EU des Europäischen Parlaments und des Rates vom 22. Oktober 2014 über den Aufbau der Infrastruktur für alternative Kraftstoffe (ABl. L 307 vom 28.10.2014, S. 1), die durch die Delegierte Verordnung (EU) 2018/674 (ABl. L 114 vom 4.5.2018, S. 1) geändert worden ist, betrieben wird;
 
-6. "emissionsfreies schweres Nutzfahrzeug" ein Fahrzeug im Sinne von Nummer 5 a)ohne Verbrennungsmotor oderb)mit einem Verbrennungsmotor, aa)der weniger als 1 g CO2/kWh, gemessen gemäß der Verordnung (EG) Nr. 595/2009 des Europäischen Parlaments und des Rates vom 18. Juni 2009 über die Typgenehmigung von Kraftfahrzeugen und Motoren hinsichtlich der Emissionen von schweren Nutzfahrzeugen (Euro VI) und über den Zugang zu Fahrzeugreparatur- und -wartungsinformationen, zur Änderung der Verordnung (EG) Nr. 715/2007 und der Richtlinie 2007/46/EG sowie zur Aufhebung der Richtlinien 80/1269/EWG, 2005/55/EG und 2005/78/EG (ABl. L 188 vom 18.7.2009, S. 1, L 200 vom 31.7.2009, S. 52), die zuletzt durch die Verordnung (EU) 2019/1242 (ABl. L 198 vom 25.7.2019, S. 202) geändert worden ist, und der Verordnung (EU) Nr. 582/2011 der Kommission vom 25. Mai 2011 zur Durchführung und Änderung der Verordnung (EG) Nr. 595/2009 des Europäischen Parlaments und des Rates hinsichtlich der Emissionen von schweren Nutzfahrzeugen (Euro VI) und zur Änderung der Anhänge I und III der Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates (ABl. L 167 vom 25.6.2011, S. 1, L 239 vom 15.9.2015, S. 190), die zuletzt durch die Verordnung (EU) 2020/1181 (ABl. L 263 vom 12.8.2020, S. 1) geändert worden ist, in der jeweils gültigen Fassung, ausstößt oderbb)der weniger als 1 g CO2/km, gemessen gemäß der Verordnung (EG) Nr. 715/2007 des Europäischen Parlaments und des Rates vom 20. Juni 2007 über die Typgenehmigung von Kraftfahrzeugen hinsichtlich der Emissionen von leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den Zugang zu Reparatur- und Wartungsinformationen für Fahrzeuge (ABl. L 171 vom 29.6.2007, S. 1), die zuletzt durch die Verordnung (EU) 2018/858 (ABl. L 151 vom 14.6.2018, S. 1) geändert worden ist, und der Verordnung (EU) 2017/1151 der Kommission vom 1. Juni 2017 zur Ergänzung der Verordnung (EG) Nr. 715/2007 des Europäischen Parlaments und des Rates über die Typgenehmigung von Kraftfahrzeugen hinsichtlich der Emissionen von leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den Zugang zu Fahrzeugreparatur- und -wartungsinformationen, zur Änderung der Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates, der Verordnung (EG) Nr. 692/2008 der Kommission sowie der Verordnung (EU) Nr. 1230/2012 der Kommission und zur Aufhebung der Verordnung (EG) Nr. 692/2008 der Kommission (ABl. L 175 vom 7.7.2017, S. 1, L 209 vom 12.8.2017, S. 63, L 56 vom 28.2.2018, S. 66, L 2 vom 6.1.2020, S. 113, L 338 vom 15.10.2020, S. 12), die zuletzt durch die Verordnung (EU) 2020/49 (ABl. L 17 vom 22.1.2020, S. 1) geändert worden ist, in der jeweils gültigen Fassung ausstößt; ohne Verbrennungsmotor oder mit einem Verbrennungsmotor, aa)der weniger als 1 g CO2/kWh, gemessen gemäß der Verordnung (EG) Nr. 595/2009 des Europäischen Parlaments und des Rates vom 18. Juni 2009 über die Typgenehmigung von Kraftfahrzeugen und Motoren hinsichtlich der Emissionen von schweren Nutzfahrzeugen (Euro VI) und über den Zugang zu Fahrzeugreparatur- und -wartungsinformationen, zur Änderung der Verordnung (EG) Nr. 715/2007 und der Richtlinie 2007/46/EG sowie zur Aufhebung der Richtlinien 80/1269/EWG, 2005/55/EG und 2005/78/EG (ABl. L 188 vom 18.7.2009, S. 1, L 200 vom 31.7.2009, S. 52), die zuletzt durch die Verordnung (EU) 2019/1242 (ABl. L 198 vom 25.7.2019, S. 202) geändert worden ist, und der Verordnung (EU) Nr. 582/2011 der Kommission vom 25. Mai 2011 zur Durchführung und Änderung der Verordnung (EG) Nr. 595/2009 des Europäischen Parlaments und des Rates hinsichtlich der Emissionen von schweren Nutzfahrzeugen (Euro VI) und zur Änderung der Anhänge I und III der Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates (ABl. L 167 vom 25.6.2011, S. 1, L 239 vom 15.9.2015, S. 190), die zuletzt durch die Verordnung (EU) 2020/1181 (ABl. L 263 vom 12.8.2020, S. 1) geändert worden ist, in der jeweils gültigen Fassung, ausstößt oderbb)der weniger als 1 g CO2/km, gemessen gemäß der Verordnung (EG) Nr. 715/2007 des Europäischen Parlaments und des Rates vom 20. Juni 2007 über die Typgenehmigung von Kraftfahrzeugen hinsichtlich der Emissionen von leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den Zugang zu Reparatur- und Wartungsinformationen für Fahrzeuge (ABl. L 171 vom 29.6.2007, S. 1), die zuletzt durch die Verordnung (EU) 2018/858 (ABl. L 151 vom 14.6.2018, S. 1) geändert worden ist, und der Verordnung (EU) 2017/1151 der Kommission vom 1. Juni 2017 zur Ergänzung der Verordnung (EG) Nr. 715/2007 des Europäischen Parlaments und des Rates über die Typgenehmigung von Kraftfahrzeugen hinsichtlich der Emissionen von leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den Zugang zu Fahrzeugreparatur- und -wartungsinformationen, zur Änderung der Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates, der Verordnung (EG) Nr. 692/2008 der Kommission sowie der Verordnung (EU) Nr. 1230/2012 der Kommission und zur Aufhebung der Verordnung (EG) Nr. 692/2008 der Kommission (ABl. L 175 vom 7.7.2017, S. 1, L 209 vom 12.8.2017, S. 63, L 56 vom 28.2.2018, S. 66, L 2 vom 6.1.2020, S. 113, L 338 vom 15.10.2020, S. 12), die zuletzt durch die Verordnung (EU) 2020/49 (ABl. L 17 vom 22.1.2020, S. 1) geändert worden ist, in der jeweils gültigen Fassung ausstößt; der weniger als 1 g CO2/kWh, gemessen gemäß der Verordnung (EG) Nr. 595/2009 des Europäischen Parlaments und des Rates vom 18. Juni 2009 über die Typgenehmigung von Kraftfahrzeugen und Motoren hinsichtlich der Emissionen von schweren Nutzfahrzeugen (Euro VI) und über den Zugang zu Fahrzeugreparatur- und -wartungsinformationen, zur Änderung der Verordnung (EG) Nr. 715/2007 und der Richtlinie 2007/46/EG sowie zur Aufhebung der Richtlinien 80/1269/EWG, 2005/55/EG und 2005/78/EG (ABl. L 188 vom 18.7.2009, S. 1, L 200 vom 31.7.2009, S. 52), die zuletzt durch die Verordnung (EU) 2019/1242 (ABl. L 198 vom 25.7.2019, S. 202) geändert worden ist, und der Verordnung (EU) Nr. 582/2011 der Kommission vom 25. Mai 2011 zur Durchführung und Änderung der Verordnung (EG) Nr. 595/2009 des Europäischen Parlaments und des Rates hinsichtlich der Emissionen von schweren Nutzfahrzeugen (Euro VI) und zur Änderung der Anhänge I und III der Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates (ABl. L 167 vom 25.6.2011, S. 1, L 239 vom 15.9.2015, S. 190), die zuletzt durch die Verordnung (EU) 2020/1181 (ABl. L 263 vom 12.8.2020, S. 1) geändert worden ist, in der jeweils gültigen Fassung, ausstößt oder der weniger als 1 g CO2/km, gemessen gemäß der Verordnung (EG) Nr. 715/2007 des Europäischen Parlaments und des Rates vom 20. Juni 2007 über die Typgenehmigung von Kraftfahrzeugen hinsichtlich der Emissionen von leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den Zugang zu Reparatur- und Wartungsinformationen für Fahrzeuge (ABl. L 171 vom 29.6.2007, S. 1), die zuletzt durch die Verordnung (EU) 2018/858 (ABl. L 151 vom 14.6.2018, S. 1) geändert worden ist, und der Verordnung (EU) 2017/1151 der Kommission vom 1. Juni 2017 zur Ergänzung der Verordnung (EG) Nr. 715/2007 des Europäischen Parlaments und des Rates über die Typgenehmigung von Kraftfahrzeugen hinsichtlich der Emissionen von leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den Zugang zu Fahrzeugreparatur- und -wartungsinformationen, zur Änderung der Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates, der Verordnung (EG) Nr. 692/2008 der Kommission sowie der Verordnung (EU) Nr. 1230/2012 der Kommission und zur Aufhebung der Verordnung (EG) Nr. 692/2008 der Kommission (ABl. L 175 vom 7.7.2017, S. 1, L 209 vom 12.8.2017, S. 63, L 56 vom 28.2.2018, S. 66, L 2 vom 6.1.2020, S. 113, L 338 vom 15.10.2020, S. 12), die zuletzt durch die Verordnung (EU) 2020/49 (ABl. L 17 vom 22.1.2020, S. 1) geändert worden ist, in der jeweils gültigen Fassung ausstößt;
+6. "emissionsfreies schweres Nutzfahrzeug" ein Fahrzeug im Sinne von Nummer 5
+
+a) ohne Verbrennungsmotor oder
+
+b) mit einem Verbrennungsmotor,
+
+aa) der weniger als 1 g CO₂/kWh, gemessen gemäß der Verordnung (EG) Nr. 595/2009 des Europäischen Parlaments und des Rates vom 18. Juni 2009 über die Typgenehmigung von Kraftfahrzeugen und Motoren hinsichtlich der Emissionen von schweren Nutzfahrzeugen (Euro VI) und über den Zugang zu Fahrzeugreparatur- und -wartungsinformationen, zur Änderung der Verordnung (EG) Nr. 715/2007 und der Richtlinie 2007/46/EG sowie zur Aufhebung der Richtlinien 80/1269/EWG, 2005/55/EG und 2005/78/EG (ABl. L 188 vom 18.7.2009, S. 1, L 200 vom 31.7.2009, S. 52), die zuletzt durch die Verordnung (EU) 2019/1242 (ABl. L 198 vom 25.7.2019, S. 202) geändert worden ist, und der Verordnung (EU) Nr. 582/2011 der Kommission vom 25. Mai 2011 zur Durchführung und Änderung der Verordnung (EG) Nr. 595/2009 des Europäischen Parlaments und des Rates hinsichtlich der Emissionen von schweren Nutzfahrzeugen (Euro VI) und zur Änderung der Anhänge I und III der Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates (ABl. L 167 vom 25.6.2011, S. 1, L 239 vom 15.9.2015, S. 190), die zuletzt durch die Verordnung (EU) 2020/1181 (ABl. L 263 vom 12.8.2020, S. 1) geändert worden ist, in der jeweils gültigen Fassung, ausstößt oder
+
+bb) der weniger als 1 g CO₂/km, gemessen gemäß der Verordnung (EG) Nr. 715/2007 des Europäischen Parlaments und des Rates vom 20. Juni 2007 über die Typgenehmigung von Kraftfahrzeugen hinsichtlich der Emissionen von leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den Zugang zu Reparatur- und Wartungsinformationen für Fahrzeuge (ABl. L 171 vom 29.6.2007, S. 1), die zuletzt durch die Verordnung (EU) 2018/858 (ABl. L 151 vom 14.6.2018, S. 1) geändert worden ist, und der Verordnung (EU) 2017/1151 der Kommission vom 1. Juni 2017 zur Ergänzung der Verordnung (EG) Nr. 715/2007 des Europäischen Parlaments und des Rates über die Typgenehmigung von Kraftfahrzeugen hinsichtlich der Emissionen von leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den Zugang zu Fahrzeugreparatur- und -wartungsinformationen, zur Änderung der Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates, der Verordnung (EG) Nr. 692/2008 der Kommission sowie der Verordnung (EU) Nr. 1230/2012 der Kommission und zur Aufhebung der Verordnung (EG) Nr. 692/2008 der Kommission (ABl. L 175 vom 7.7.2017, S. 1, L 209 vom 12.8.2017, S. 63, L 56 vom 28.2.2018, S. 66, L 2 vom 6.1.2020, S. 113, L 338 vom 15.10.2020, S. 12), die zuletzt durch die Verordnung (EU) 2020/49 (ABl. L 17 vom 22.1.2020, S. 1) geändert worden ist, in der jeweils gültigen Fassung ausstößt;
 
 7. "nachgerüstetes Fahrzeug" ein Fahrzeug, das aufgrund einer Nachrüstung einem Fahrzeug im Sinne von Nummer 4, 5 oder 6 entspricht.
+
+Im Fall des Satzes 1 Nummer 5 dürfen Fahrzeuge nur mit flüssigen oder gasförmigen Kraftstoffen betrieben werden, die die Anforderungen der Verordnung über die Beschaffenheit und die Auszeichnung der Qualitäten von Kraft- und Brennstoffen in der jeweils geltenden Fassung erfüllen. Ein Fahrzeug gilt nicht als sauberes schweres Nutzfahrzeug, sofern es betrieben wird mit
+
+1. Biokraftstoffen, die aus Rohstoffen mit einem hohen Risiko indirekter Landnutzungsänderungen erzeugt wurden, für die entsprechend Artikel 26 der Richtlinie (EU) 2018/2001 des Europäischen Parlaments und des Rates vom 11. Dezember 2018 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen (ABl. L 328 vom 21.12.2018, S. 82; L 311 vom 25.9.2020, S. 11) eine erhebliche Ausweitung des Erzeugungsgebiets auf Flächen mit hohem Kohlenstoffbestand zu verzeichnen ist,
+
+2. paraffinischen Dieselkraftstoffen, die aus fossilen Rohstoffen erzeugt wurden, oder
+
+3. strombasierten paraffinischen Dieselkraftstoffen, die aus fossilen Rohstoffen oder mit fossiler Energie erzeugt wurden.
+
+Ferner dürfen im Fall von Fahrzeugen, die mit flüssigen Biokraftstoffen, synthetischen oder paraffinischen Kraftstoffen betrieben werden, diese Kraftstoffe nicht mit konventionellen fossilen Kraftstoffen vermischt werden. Das Einhalten der Anforderungen an die verwendeten Kraftstoffe ist durch die öffentlichen Auftraggeber oder Sektorenauftraggeber bei der Auftragsvergabe durch vertragliche Verpflichtungen sicherzustellen. Werden Fahrzeuge mit Verbrennungsmotoren eingesetzt, so müssen diese nach der Abgasnorm Euro VI oder neuer typgenehmigt sein.
 
 > (+++ § 2 Satz 1 Nr. 5 iVm Satz 2 bis 6: Zur Anwendung vgl. § 10 Abs. 3 Satz 1 +++)
 
@@ -36,11 +54,23 @@ Im Sinne dieses Gesetzes ist
 
 Dieses Gesetz gilt für die Beschaffung bestimmter Straßenfahrzeuge und Dienstleistungen durch öffentliche Auftraggeber und Sektorenauftraggeber durch
 
-1. Verträge über den Kauf, das Leasing oder die Anmietung von Straßenfahrzeugen, sofern die Auftraggeber zur Anwendung eines der folgenden Vergabeverfahren verpflichtet sind: a)einem Vergabeverfahren nach der Vergabeverordnung oderb)einem Vergabeverfahren nach der Sektorenverordnung. einem Vergabeverfahren nach der Vergabeverordnung oder einem Vergabeverfahren nach der Sektorenverordnung.
+1. Verträge über den Kauf, das Leasing oder die Anmietung von Straßenfahrzeugen, sofern die Auftraggeber zur Anwendung eines der folgenden Vergabeverfahren verpflichtet sind:
 
-2. Öffentliche Dienstleistungsaufträge im Sinne von Artikel 2 Buchstabe i der Verordnung (EG) Nr. 1370/2007 des Europäischen Parlaments und des Rates vom 23. Oktober 2007 über öffentliche Personenverkehrsdienste auf Schiene und Straße und zur Aufhebung der Verordnungen (EWG) Nr. 1191/69 und (EWG) Nr. 1107/70 (ABl. L 315 vom 3.12.2007, S. 1), die zuletzt durch die Verordnung (EU) 2016/2338 (ABl. L 354 vom 23.12.2016, S. 22) geändert worden ist, die die Erbringung von Personenverkehrsdienstleistungen mit Straßenfahrzeugen gemäß § 2 Nummer 3 in Verbindung mit § 4 Absatz 1 Nummer 5 in Verbindung mit Absatz 2 zum Gegenstand haben; hiervon ausgenommen sind Aufträge, a)deren geschätzter Jahresdurchschnittswert 1 Million Euro oder deren jährliche öffentliche Personenverkehrsleistung 300 000 Kilometer nicht übersteigt oderb)deren geschätzter Jahresdurchschnittswert 2 Millionen Euro oder deren jährliche öffentliche Personenverkehrsleistung 600 000 Kilometer nicht übersteigt, sofern die öffentlichen Dienstleistungsaufträge an Auftragnehmer vergeben werden, die nicht mehr als 23 Straßenfahrzeuge betreiben. deren geschätzter Jahresdurchschnittswert 1 Million Euro oder deren jährliche öffentliche Personenverkehrsleistung 300 000 Kilometer nicht übersteigt oder deren geschätzter Jahresdurchschnittswert 2 Millionen Euro oder deren jährliche öffentliche Personenverkehrsleistung 600 000 Kilometer nicht übersteigt, sofern die öffentlichen Dienstleistungsaufträge an Auftragnehmer vergeben werden, die nicht mehr als 23 Straßenfahrzeuge betreiben.
+a) einem Vergabeverfahren nach der Vergabeverordnung oder
 
-3. Dienstleistungsaufträge über Verkehrsdienste gemäß der Tabelle der Anlage 2, sofern die Auftraggeber zur Anwendung eines der folgenden Vergabeverfahren verpflichtet sind: a)einem Vergabeverfahren nach der Vergabeverordnung oderb)einem Vergabeverfahren nach der Sektorenverordnung. einem Vergabeverfahren nach der Vergabeverordnung oder einem Vergabeverfahren nach der Sektorenverordnung.
+b) einem Vergabeverfahren nach der Sektorenverordnung.
+
+2. Öffentliche Dienstleistungsaufträge im Sinne von Artikel 2 Buchstabe i der Verordnung (EG) Nr. 1370/2007 des Europäischen Parlaments und des Rates vom 23. Oktober 2007 über öffentliche Personenverkehrsdienste auf Schiene und Straße und zur Aufhebung der Verordnungen (EWG) Nr. 1191/69 und (EWG) Nr. 1107/70 (ABl. L 315 vom 3.12.2007, S. 1), die zuletzt durch die Verordnung (EU) 2016/2338 (ABl. L 354 vom 23.12.2016, S. 22) geändert worden ist, die die Erbringung von Personenverkehrsdienstleistungen mit Straßenfahrzeugen gemäß § 2 Nummer 3 in Verbindung mit § 4 Absatz 1 Nummer 5 in Verbindung mit Absatz 2 zum Gegenstand haben; hiervon ausgenommen sind Aufträge,
+
+a) deren geschätzter Jahresdurchschnittswert 1 Million Euro oder deren jährliche öffentliche Personenverkehrsleistung 300 000 Kilometer nicht übersteigt oder
+
+b) deren geschätzter Jahresdurchschnittswert 2 Millionen Euro oder deren jährliche öffentliche Personenverkehrsleistung 600 000 Kilometer nicht übersteigt, sofern die öffentlichen Dienstleistungsaufträge an Auftragnehmer vergeben werden, die nicht mehr als 23 Straßenfahrzeuge betreiben.
+
+3. Dienstleistungsaufträge über Verkehrsdienste gemäß der Tabelle der Anlage 2, sofern die Auftraggeber zur Anwendung eines der folgenden Vergabeverfahren verpflichtet sind:
+
+a) einem Vergabeverfahren nach der Vergabeverordnung oder
+
+b) einem Vergabeverfahren nach der Sektorenverordnung.
 
 ### § 4 — Ausnahmen vom Anwendungsbereich
 
@@ -52,7 +82,11 @@ Dieses Gesetz gilt für die Beschaffung bestimmter Straßenfahrzeuge und Dienstl
 
 3. Kettenfahrzeuge,
 
-4. Fahrzeuge mit eigenem Antrieb, die a)für die Verrichtung von Arbeiten entwickelt und gebaut wurden und die bauartbedingt nicht zur Beförderung von Personen oder Gütern geeignet sind undb)keine auf einem Kraftfahrzeugfahrgestell montierte Maschinen sind, für die Verrichtung von Arbeiten entwickelt und gebaut wurden und die bauartbedingt nicht zur Beförderung von Personen oder Gütern geeignet sind und keine auf einem Kraftfahrzeugfahrgestell montierte Maschinen sind,
+4. Fahrzeuge mit eigenem Antrieb, die
+
+a) für die Verrichtung von Arbeiten entwickelt und gebaut wurden und die bauartbedingt nicht zur Beförderung von Personen oder Gütern geeignet sind und
+
+b) keine auf einem Kraftfahrzeugfahrgestell montierte Maschinen sind,
 
 5. für die Personenbeförderung ausgelegte und gebaute Fahrzeuge der Klasse M3 mit mehr als acht Sitzplätzen zusätzlich zum Fahrersitz und mit einer zulässigen Gesamtmasse von mehr als 5 Tonnen.
 
@@ -64,7 +98,15 @@ Dieses Gesetz gilt für die Beschaffung bestimmter Straßenfahrzeuge und Dienstl
 
 9. Fahrzeuge mit besonderer Zweckbestimmung, die zum Schutz beförderter Personen oder Güter gegen Beschuss und Ansprengung geschützt sind,
 
-10. Fahrzeuge mit besonderer Zweckbestimmung a)der Klasse M, die zur Beförderung Kranker oder Verletzter bestimmt und zu diesem Zweck mit besonderer Ausrüstung ausgestattet sind,b)der Klasse M, die zur Beförderung von Leichen bestimmt und zu diesem Zweck mit besonderer Ausrüstung ausgestattet sind,c)der Klasse M1, die speziell konstruiert oder umgerüstet wurden, um eine oder mehrere Personen im Rollstuhl sitzend bei Fahrten auf der Straße aufnehmen zu können,d)der Klasse N3, die nicht für die Güterbeförderung geeignet sind und die mit einem Kran mit einem zulässigen Lastmoment von mindestens 400 kNm ausgerüstet sind. der Klasse M, die zur Beförderung Kranker oder Verletzter bestimmt und zu diesem Zweck mit besonderer Ausrüstung ausgestattet sind, der Klasse M, die zur Beförderung von Leichen bestimmt und zu diesem Zweck mit besonderer Ausrüstung ausgestattet sind, der Klasse M1, die speziell konstruiert oder umgerüstet wurden, um eine oder mehrere Personen im Rollstuhl sitzend bei Fahrten auf der Straße aufnehmen zu können, der Klasse N3, die nicht für die Güterbeförderung geeignet sind und die mit einem Kran mit einem zulässigen Lastmoment von mindestens 400 kNm ausgerüstet sind.
+10. Fahrzeuge mit besonderer Zweckbestimmung
+
+a) der Klasse M, die zur Beförderung Kranker oder Verletzter bestimmt und zu diesem Zweck mit besonderer Ausrüstung ausgestattet sind,
+
+b) der Klasse M, die zur Beförderung von Leichen bestimmt und zu diesem Zweck mit besonderer Ausrüstung ausgestattet sind,
+
+c) der Klasse M1, die speziell konstruiert oder umgerüstet wurden, um eine oder mehrere Personen im Rollstuhl sitzend bei Fahrten auf der Straße aufnehmen zu können,
+
+d) der Klasse N3, die nicht für die Güterbeförderung geeignet sind und die mit einem Kran mit einem zulässigen Lastmoment von mindestens 400 kNm ausgerüstet sind.
 
 (2) Abweichend von Absatz 1 Nummer 5 ist dieses Gesetz anzuwenden auf Fahrzeuge
 
@@ -88,9 +130,17 @@ Dieses Gesetz gilt für die Beschaffung bestimmter Straßenfahrzeuge und Dienstl
 
 (2) Bei der Beschaffung sauberer schwerer Nutzfahrzeuge gelten für ihren Anteil an der Gesamtzahl der beschafften schweren Nutzfahrzeuge folgende Mindestziele:
 
-1. im Zeitraum vom 2. August 2021 bis zum 31. Dezember 2025: a)für LKW der Fahrzeugklassen N2 und N3 10 Prozent,b)für Busse der Fahrzeugklasse M3 45 Prozent, für LKW der Fahrzeugklassen N2 und N3 10 Prozent, für Busse der Fahrzeugklasse M3 45 Prozent,
+1. im Zeitraum vom 2. August 2021 bis zum 31. Dezember 2025:
 
-2. im Zeitraum vom 1. Januar 2026 bis zum 31. Dezember 2030: a)für LKW der Fahrzeugklassen N2 und N3 15 Prozent,b)für Busse der Fahrzeugklasse M3 65 Prozent. für LKW der Fahrzeugklassen N2 und N3 15 Prozent, für Busse der Fahrzeugklasse M3 65 Prozent.
+a) für LKW der Fahrzeugklassen N2 und N3 10 Prozent,
+
+b) für Busse der Fahrzeugklasse M3 45 Prozent,
+
+2. im Zeitraum vom 1. Januar 2026 bis zum 31. Dezember 2030:
+
+a) für LKW der Fahrzeugklassen N2 und N3 15 Prozent,
+
+b) für Busse der Fahrzeugklasse M3 65 Prozent.
 
 (3) Die Hälfte des Mindestziels für den Anteil sauberer Busse nach Absatz 2 Nummer 1 Buchstabe b und Nummer 2 Buchstabe b muss durch die Beschaffung emissionsfreier Busse im Sinne des § 2 Nummer 6 erfüllt werden.
 
@@ -122,6 +172,8 @@ Dieses Gesetz gilt für die Beschaffung bestimmter Straßenfahrzeuge und Dienstl
 
 3. die Anzahl aller emissionsfreien schweren Nutzfahrzeuge, die aufgrund der Auftragsvergabe gekauft, geleast oder gemietet wurden oder deren Nutzung vertraglich vereinbart wurde, unterteilt nach Fahrzeugklassen gemäß § 2 Nummer 5 in Verbindung mit Nummer 6.
 
+Ferner haben sie zusätzliche Daten anzugeben sowie weitere Einzelheiten bei der Angabe zu beachten, die durch Rechtsverordnung nach § 9 Absatz 3 Nummer 2 bestimmt werden.
+
 (2) Ab dem 25. Oktober 2023 haben die öffentlichen Auftraggeber und die Sektorenauftraggeber zu den Beschaffungen die folgenden Daten in der Tabelle 2 des Anhangs der Durchführungsverordnung (EU) 2019/1780 zur Einführung von Standardformularen für die Veröffentlichung von Bekanntmachungen für öffentliche Aufträge und zur Aufhebung der Durchführungsverordnung (EU) 2015/1986 (ABl. L 272 vom 25.10.2019, S. 7) in der jeweils geltenden Fassung anzugeben:
 
 1. die Anzahl aller Fahrzeuge, die aufgrund der Auftragsvergabe gekauft, geleast oder gemietet wurden oder deren Nutzung vertraglich vereinbart wurde, unterteilt nach Fahrzeugklassen gemäß § 2 Nummer 3,
@@ -129,6 +181,8 @@ Dieses Gesetz gilt für die Beschaffung bestimmter Straßenfahrzeuge und Dienstl
 2. die Anzahl aller sauberen leichten Nutzfahrzeuge und sauberen schweren Nutzfahrzeuge, die aufgrund der Auftragsvergabe gekauft, geleast oder gemietet wurden oder deren Nutzung vertraglich vereinbart wurde, unterteilt nach Fahrzeugklassen gemäß § 2 Nummer 4, und
 
 3. die Anzahl aller emissionsfreien schweren Nutzfahrzeuge, die aufgrund der Auftragsvergabe gekauft, geleast oder gemietet wurden oder deren Nutzung vertraglich vereinbart wurde, unterteilt nach Fahrzeugklassen gemäß § 2 Nummer 5 in Verbindung mit Nummer 6.
+
+Ferner haben sie zusätzliche Daten anzugeben sowie weitere Einzelheiten bei der Angabe zu beachten, die durch Rechtsverordnung nach § 9 Absatz 3 Nummer 2 bestimmt werden.
 
 (3) Für die öffentlichen Dienstleistungsaufträge im Sinne von § 3 Nummer 2, auf welche § 39 Absatz 1 der Vergabeverordnung und § 38 Absatz 1 der Sektorenverordnung keine Anwendung finden, gelten die Absätze 1 und 2 entsprechend. Ferner sind zusätzliche Daten anzugeben sowie weitere Einzelheiten bei der Angabe zu beachten, die durch Rechtsverordnung nach § 9 Absatz 3 Nummer 2 bestimmt werden.
 
@@ -156,6 +210,8 @@ Dieses Gesetz gilt für die Beschaffung bestimmter Straßenfahrzeuge und Dienstl
 
 4. die Datenverarbeitungsbefugnisse, die zur Erfüllung der Berichtspflicht sowie zur Überprüfung, ob die Mindestziele nach § 5 eingehalten werden, erforderlich sind.
 
+Soweit bei der Übertragung auf ein Unternehmen des Bundes hoheitliche Aufgaben betroffen sind, ist in der Rechtsverordnung dessen Beleihung auszusprechen.
+
 (4) Die nach Absatz 3 erhobenen und aufbereiteten Daten können zum Zwecke der Überprüfung, ob die Mindestziele nach § 5 eingehalten werden, auf Antrag von der nach Absatz 3 bestimmten Stelle an Bundes-, Landes- oder Kommunalbehörden übermittelt werden.
 
 (5) Bei der Übermittlung der Daten nach dieser Vorschrift ist sicherzustellen, dass
@@ -172,8 +228,36 @@ Dieses Gesetz gilt für die Beschaffung bestimmter Straßenfahrzeuge und Dienstl
 
 (2) Für Beschaffungen im Sinne des § 3, deren Auftragsbekanntmachung bis zum Ablauf des 27. Mai 2024 veröffentlicht worden ist oder bei denen bis zum Ablauf dieses Tages zur Abgabe eines Angebots aufgefordert worden ist, ist § 2 Nummer 5 in der bis zum 27. Mai 2024 geltenden Fassung weiter anzuwenden.
 
+(3) § 2 Satz 1 Nummer 5 in Verbindung mit den Sätzen 2 bis 6 in der ab dem 28. Mai 2024 geltenden Fassung ist erst ab dem Tag anzuwenden, an dem erstmals eine Änderung der Verordnung über die Beschaffenheit und die Auszeichnung der Qualitäten von Kraft- und Brennstoffen vom 8. Dezember 2010 (BGBl. I S. 1849), die zuletzt durch Artikel 1 der Verordnung vom 13. Dezember 2019 (BGBl. I S. 2739) geändert worden ist, nach dem 28. Mai 2024 in Kraft tritt, die das Inverkehrbringen von Kraftstoffen nach DIN EN 15940, Ausgabe Juli 2023, in Reinform ermöglicht. Das Bundesministerium für Digitales und Verkehr hat den nach Satz 1 maßgeblichen Tag im Bundesgesetzblatt bekanntzugeben. Bis zu dem nach Satz 1 maßgeblichen Tag ist für Beschaffungen im Sinne des § 3, deren Auftragsbekanntmachung ab dem 28. Mai 2024 veröffentlicht worden ist oder bei denen ab diesem Tag zur Abgabe eines Angebots aufgefordert worden ist, § 2 Nummer 5 in der bis zum 27. Mai 2024 geltenden Fassung weiter anzuwenden.
+
+Amtlicher Hinweis: Die DIN EN 15940 ist bei der Beuth-Verlag GmbH, Berlin und Köln, erschienen und dort zu beziehen.
+
 > (+++ Hinweis: Zur Bekanntmachung nach § 10 Abs. 3 vgl. Bek. v. 28.5.2024 I Nr. 171 +++)
 
-### Anlage 1 — (zu § 2 Nummer 4, § 6 Absatz 1)
+### Anlage 1 — (zu § 2 Nummer 4, § 6 Absatz 1) Emissionsgrenzwerte für saubere leichte Nutzfahrzeuge
 
-### Anlage 2 — (zu § 3 Nummer 3)
+(Fundstelle: BGBl. I 2021, 1696)
+
+| Fahrzeugklassen | 2. August 2021 bis 31. Dezember 2025 | 1. Januar 2026 bis 31. Dezember 2030 |  |  |
+| --- | --- | --- | --- | --- |
+|  | CO₂ g/km | Luftschadstoffemissionen im praktischen Fahrbetrieb¹ als Prozentsatz der Emissionsgrenzwerte² | CO₂ g/km | Luftschadstoffemissionen im praktischen Fahrbetrieb¹ als Prozentsatz der Emissionsgrenzwerte² |
+| M₁ | 50 | 80 % | 0 | k. A. |
+| M₂ | 50 | 80 % | 0 | k. A. |
+| N₁ | 50 | 80 % | 0 | k. A. |
+| ¹ | Angegebene maximale Emissionswerte für die Anzahl ultrafeiner Partikel (PN) in #/km und Stickoxide (NOx) in mg/km im praktischen Fahrbetrieb (RDE), wie in Nummer 48.2. der Übereinstimmungsbescheinigung angegeben, gemäß Anhang VIII der Durchführungsverordnung (EU) 2020/683 der Kommission vom 15. April 2020 zur Durchführung der Verordnung (EU) 2018/858 des Europäischen Parlaments und des Rates hinsichtlich der administrativen Anforderungen für die Genehmigung und Marktüberwachung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge (ABl. L 163 vom 26.5.2020, S. 1) in der jeweils geltenden Fassung sowohl für vollständige als auch für innerstädtische RDE-Fahrten. |  |  |  |
+| ² | Die geltenden Emissionsgrenzwerte gemäß Anhang I der Verordnung (EG) Nr. 715/2007 in der jeweils geltenden Fassung. |  |  |  |
+
+### Anlage 2 — (zu § 3 Nummer 3) Codes des gemeinsamen Vokabulars (CPV) für Dienstleistungen
+
+(Fundstelle: BGBl. I 2021, 1697)
+
+| CPV-Referenznummer | Beschreibung |
+| --- | --- |
+| 60112000-6 | Öffentlicher Verkehr (Straße) |
+| 60130000-8 | Personensonderbeförderung (Straße) |
+| 60140000-1 | Bedarfspersonenbeförderung |
+| 90511000-2 | Abholung von Siedlungsabfällen |
+| 60160000-7 | Postbeförderung auf der Straße |
+| 60161000-4 | Paketbeförderung |
+| 64121100-1 | Postzustellung |
+| 64121200-2 | Paketzustellung |

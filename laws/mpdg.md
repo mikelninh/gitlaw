@@ -3,6 +3,7 @@
 **Abkürzung:** MPDG
 **Ausfertigungsdatum:** 2020-04-28
 **Stand:** Zuletzt geändert durch Art. 3 G v. 23.10.2024 I Nr. 324
+**Hinweis:** Das Inkrafttreten dieses G wurde mit Ausnahme der §§ 7, 87, 88, 90 Abs. 3 u. § 97 Abs. 1 Satz 2 u. 3 gem. Art. 17 Abs. 1 Satz 2 G v. 28.4.2020 I 960 idF d. Art. 15 Abs. 2 Nr. 1 G v. 19.5.2020 I 1018 auf den 26.5.2021 verschoben. §§ 7 u. 90 Abs. 3 treten gem. Art. 17 Abs. 4 G v. 28.4.2020 I 960 idF d. Art. 15 Abs. 2 Nr. 2 G v. 19.5.2020 I 1018 mWv 24.4.2020 in Kraft. § 87 tritt gem. Art. 17 Abs. 3 Nr. 1 G v. 28.4.2020 I 960 idF d. Art. 15 Abs. 2 Nr. 2 G v. 19.5.2020 I 1018 am 23.5.2020 in Kraft. Für die §§ 88 u. 97 Abs. 1 Satz 2 u. 3 verbleibt es bei der Inkraftsetzung gem. Art. 17 Abs. 1 Satz 1 G v. 28.4.2020 I 960 zum 23.5.2020.
 
 ---
 
@@ -34,7 +35,15 @@ Ergänzend zu den Begriffsbestimmungen des Artikels 2 der Verordnung (EU) 2017/7
 
 3. „schriftliche Verordnung“ eine Bescheinigung einer hierzu befugten Person, in der alle für eine Sonderanfertigung oder für die individuelle Anpassung von serienmäßig hergestellten Medizinprodukten erforderlichen Daten, einschließlich der von der befugten Person angefertigten und der Verordnung beigefügten Schablonen, Modelle oder Abdrücke für die Auslegung und die Merkmale des für eine namentlich genannte Person vorgesehenen Produktes enthalten sind, um dem individuellen Zustand oder den individuellen Bedürfnissen dieser Person zu entsprechen;
 
-4. „sonstige klinische Prüfung“ eines Produktes eine klinische Prüfung, die a)nicht Teil eines systematischen und geplanten Prozesses zur Produktentwicklung oder der Produktbeobachtung eines gegenwärtigen oder künftigen Herstellers ist,b)nicht mit dem Ziel durchgeführt wird, die Konformität eines Produktes mit den Anforderungen der Verordnung (EU) 2017/745 nachzuweisen,c)der Beantwortung wissenschaftlicher oder anderer Fragestellungen dient undd)außerhalb eines klinischen Entwicklungsplans nach Anhang XIV Teil A Ziffer 1 Buchstabe a der Verordnung (EU) 2017/745 erfolgt; nicht Teil eines systematischen und geplanten Prozesses zur Produktentwicklung oder der Produktbeobachtung eines gegenwärtigen oder künftigen Herstellers ist, nicht mit dem Ziel durchgeführt wird, die Konformität eines Produktes mit den Anforderungen der Verordnung (EU) 2017/745 nachzuweisen, der Beantwortung wissenschaftlicher oder anderer Fragestellungen dient und außerhalb eines klinischen Entwicklungsplans nach Anhang XIV Teil A Ziffer 1 Buchstabe a der Verordnung (EU) 2017/745 erfolgt;
+4. „sonstige klinische Prüfung“ eines Produktes eine klinische Prüfung, die
+
+a) nicht Teil eines systematischen und geplanten Prozesses zur Produktentwicklung oder der Produktbeobachtung eines gegenwärtigen oder künftigen Herstellers ist,
+
+b) nicht mit dem Ziel durchgeführt wird, die Konformität eines Produktes mit den Anforderungen der Verordnung (EU) 2017/745 nachzuweisen,
+
+c) der Beantwortung wissenschaftlicher oder anderer Fragestellungen dient und
+
+d) außerhalb eines klinischen Entwicklungsplans nach Anhang XIV Teil A Ziffer 1 Buchstabe a der Verordnung (EU) 2017/745 erfolgt;
 
 5. „Hauptprüfer“ den verantwortlichen Leiter einer Gruppe von Prüfern, die in einer Prüfstelle eine klinische Prüfung oder Leistungsstudie durchführen;
 
@@ -92,9 +101,17 @@ Ergänzend zu den Begriffsbestimmungen des Artikels 2 der Verordnung (EU) 2017/7
 
 1. die Klassifizierung einzelner Produkte,
 
-2. die Einstufung eines Produktes der Klasse I als a)wiederverwendbares chirurgisches Instrument,b)ein Produkt, das in sterilem Zustand in den Verkehr gebracht wird oderc)ein Produkt mit Messfunktion, wiederverwendbares chirurgisches Instrument, ein Produkt, das in sterilem Zustand in den Verkehr gebracht wird oder ein Produkt mit Messfunktion,
+2. die Einstufung eines Produktes der Klasse I als
+
+a) wiederverwendbares chirurgisches Instrument,
+
+b) ein Produkt, das in sterilem Zustand in den Verkehr gebracht wird oder
+
+c) ein Produkt mit Messfunktion,
 
 3. den rechtlichen Status eines Produktes als Medizinprodukt oder Zubehör zu einem Medizinprodukt oder den rechtlichen Status eines Produktes als ein in Anhang XVI der Verordnung (EU) 2017/745 aufgeführtes Produkt.
+
+Die zuständige Bundesoberbehörde soll innerhalb von drei Monaten über Anträge nach Satz 1 entscheiden.
 
 (3) Die zuständige Bundesoberbehörde entscheidet auf Antrag einer zuständigen Behörde oder eines Sponsors auch unabhängig von einem Genehmigungsantrag nach § 38, ob es sich um eine genehmigungspflichtige klinische Prüfung oder eine genehmigungspflichtige Leistungsstudie handelt.
 
@@ -108,6 +125,8 @@ Ergänzend zu den Begriffsbestimmungen des Artikels 2 der Verordnung (EU) 2017/7
 
 3. zur Feststellung des rechtlichen Status eines Produktes als Medizinprodukt oder Zubehör zu einem Medizinprodukt oder des rechtlichen Status eines Produktes als ein in Anhang XVI der Verordnung (EU) 2017/745 aufgeführtes Produkt.
 
+Satz 1 gilt für Entscheidungen der zuständigen Bundesoberbehörde nach den Absätzen 1 und 2 entsprechend.
+
 ### § 7 — Sonderzulassung, Verordnungsermächtigung
 
 (1) Unter den in Artikel 59 Absatz 1 der Verordnung (EU) 2017/745 oder in Artikel 54 Absatz 1 der Verordnung (EU) 2017/746 genannten Voraussetzungen kann die zuständige Bundesoberbehörde auf Antrag das Inverkehrbringen oder die Inbetriebnahme von Produkten, bei denen die Verfahren nach Maßgabe von Artikel 52 der Verordnung (EU) 2017/745 oder Artikel 48 der Verordnung (EU) 2017/746 nicht durchgeführt wurden, im Geltungsbereich dieses Gesetzes zulassen (Sonderzulassung). Der Antrag ist zu begründen.
@@ -116,9 +135,25 @@ Ergänzend zu den Begriffsbestimmungen des Artikels 2 der Verordnung (EU) 2017/7
 
 (3) Das Bundesministerium für Gesundheit wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, Folgendes zu regeln:
 
-1. das Nähere zum Verfahren der Zulassung nach Artikel 59 Absatz 1 und 2 der Verordnung (EU) 2017/745 und Artikel 54 Absatz 1 und 2 der Verordnung (EU) 2017/746, insbesondere a)die Aufgaben der zuständigen Bundesoberbehörden,b)das behördliche Zulassungsverfahren einschließlich der einzureichenden Unterlagen und Nachweise sowie der Unterbrechung, Verlängerung oder Verkürzung von festzulegenden Bearbeitungszeiten,c)das Verfahren zur Überprüfung der Unterlagen,d)die Möglichkeiten zur Erteilung behördlicher Auflagen unde)die Voraussetzungen für Befristung, Rücknahme oder Widerruf der Zulassung; die Aufgaben der zuständigen Bundesoberbehörden, das behördliche Zulassungsverfahren einschließlich der einzureichenden Unterlagen und Nachweise sowie der Unterbrechung, Verlängerung oder Verkürzung von festzulegenden Bearbeitungszeiten, das Verfahren zur Überprüfung der Unterlagen, die Möglichkeiten zur Erteilung behördlicher Auflagen und die Voraussetzungen für Befristung, Rücknahme oder Widerruf der Zulassung;
+1. das Nähere zum Verfahren der Zulassung nach Artikel 59 Absatz 1 und 2 der Verordnung (EU) 2017/745 und Artikel 54 Absatz 1 und 2 der Verordnung (EU) 2017/746, insbesondere
 
-2. das Nähere zu den Voraussetzungen für das Inverkehrbringen, die Inbetriebnahme und das Bereitstellen auf dem Markt der mit Sonderzulassung zugelassenen Produkte, die aus Gründen der Sicherheit und der Überwachung des Verkehrs mit Produkten erforderlich sind, insbesondere a)die Pflicht zur Kennzeichnung und Registrierung der zugelassenen Produkte,b)die behördliche und durch den Antragsteller zu veranlassende Überwachung der Sicherheit und Leistungsfähigkeit der angewendeten und zugelassenen Produkte,c)den Mindestinhalt der Informationen zur Aufklärung der betroffenen Patienten, an denen das zugelassene Produkt angewendet werden soll, sowie die Anforderungen an die notwendigen Patienteneinwilligungen. die Pflicht zur Kennzeichnung und Registrierung der zugelassenen Produkte, die behördliche und durch den Antragsteller zu veranlassende Überwachung der Sicherheit und Leistungsfähigkeit der angewendeten und zugelassenen Produkte, den Mindestinhalt der Informationen zur Aufklärung der betroffenen Patienten, an denen das zugelassene Produkt angewendet werden soll, sowie die Anforderungen an die notwendigen Patienteneinwilligungen.
+a) die Aufgaben der zuständigen Bundesoberbehörden,
+
+b) das behördliche Zulassungsverfahren einschließlich der einzureichenden Unterlagen und Nachweise sowie der Unterbrechung, Verlängerung oder Verkürzung von festzulegenden Bearbeitungszeiten,
+
+c) das Verfahren zur Überprüfung der Unterlagen,
+
+d) die Möglichkeiten zur Erteilung behördlicher Auflagen und
+
+e) die Voraussetzungen für Befristung, Rücknahme oder Widerruf der Zulassung;
+
+2. das Nähere zu den Voraussetzungen für das Inverkehrbringen, die Inbetriebnahme und das Bereitstellen auf dem Markt der mit Sonderzulassung zugelassenen Produkte, die aus Gründen der Sicherheit und der Überwachung des Verkehrs mit Produkten erforderlich sind, insbesondere
+
+a) die Pflicht zur Kennzeichnung und Registrierung der zugelassenen Produkte,
+
+b) die behördliche und durch den Antragsteller zu veranlassende Überwachung der Sicherheit und Leistungsfähigkeit der angewendeten und zugelassenen Produkte,
+
+c) den Mindestinhalt der Informationen zur Aufklärung der betroffenen Patienten, an denen das zugelassene Produkt angewendet werden soll, sowie die Anforderungen an die notwendigen Patienteneinwilligungen.
 
 ### § 7a — Verfahren für die Informationspflicht nach Artikel 10a der Verordnung (EU) 2017/745 und Artikel 10a der Verordnung (EU) 2017/746
 
@@ -147,6 +182,8 @@ Ergänzend zu den Begriffsbestimmungen des Artikels 2 der Verordnung (EU) 2017/7
 4. die Angaben, die erforderlich sind, um das angepasste Produkt zu identifizieren, und
 
 5. die Erklärung, dass das Produkt nach dem aktuellen Stand der Technik angepasst wurde.
+
+Die Dokumentation ist zehn Jahre aufzubewahren. Auf Verlangen ist die Dokumentation der zuständigen Behörde vorzulegen.
 
 (2) Bei der Abgabe des angepassten Produktes ist der Patientin oder dem Patienten eine Erklärung mit den Angaben nach Absatz 1 Satz 1 Nummer 1, 2, 4 und 5 auszuhändigen.
 
@@ -234,6 +271,8 @@ In deutscher oder englischer Sprache haben die Konformitätsbewertungsstellen ei
 
 2. der Empfehlung nach § 8 Absatz 2 der Medizinprodukte-Betreiberverordnung.
 
+Der Antrag und die für die Durchführung des Anerkennungsverfahrens erforderlichen Unterlagen sind in deutscher oder englischer Sprache einzureichen.
+
 (2) Die für Benannte Stellen zuständige Behörde erteilt die Anerkennung, wenn die antragstellende Benannte Stelle geeignet und in der Lage ist, die Aufgaben einer Benannten Stelle für Gesundheitseinrichtungen und externe Aufbereiter wahrzunehmen, die Einmalprodukte oder Medizinprodukte mit besonders hohen Anforderungen an die Aufbereitung nach der Empfehlung nach § 8 Absatz 2 der Medizinprodukte-Betreiberverordnung aufbereiten. Die Anerkennung kann unter Auflagen erteilt werden. Die Anerkennung ist zu befristen.
 
 (3) Die Anerkennung erlischt
@@ -245,6 +284,8 @@ In deutscher oder englischer Sprache haben die Konformitätsbewertungsstellen ei
 3. mit dem Verlust der Benennung als Benannte Stelle nach Kapitel IV der Verordnung (EU) 2017/745 oder
 
 4. durch Verzicht der Benannten Stelle.
+
+Die Einstellung des Betriebs oder der Verzicht sind der für Benannte Stellen zuständigen Behörde unverzüglich schriftlich mitzuteilen.
 
 (4) Die für Benannte Stellen zuständige Behörde hat die Anerkennung zurückzunehmen, wenn nachträglich bekannt wird, dass eine anerkannte Benannte Stelle bei der Anerkennung nicht die Voraussetzungen für eine Anerkennung erfüllt hat. Sie hat die Anerkennung zu widerrufen, wenn die Voraussetzungen für eine Anerkennung nachträglich weggefallen sind. An Stelle des Widerrufs kann die für Benannte Stellen zuständige Behörde das Ruhen der Anerkennung anordnen. Im Übrigen bleiben die den §§ 48 und 49 des Verwaltungsverfahrensgesetzes entsprechenden landesgesetzlichen Vorschriften unberührt.
 
@@ -274,6 +315,8 @@ In deutscher oder englischer Sprache haben die Konformitätsbewertungsstellen ei
 
 3. durch Verzicht des Prüflaboratoriums.
 
+Die Einstellung des Betriebs oder der Verzicht sind der für Benannte Stellen zuständigen Behörde unverzüglich schriftlich mitzuteilen.
+
 (4) Die für Benannte Stellen zuständige Behörde hat die Anerkennung zurückzunehmen, wenn nachträglich bekannt wird, dass ein Prüflaboratorium bei der Anerkennung nicht die Voraussetzungen für eine Anerkennung erfüllt hat. Sie hat die Anerkennung zu widerrufen, wenn die Voraussetzungen für eine Anerkennung nachträglich weggefallen sind. An Stelle des Widerrufs kann die für Benannte Stellen zuständige Behörde das Ruhen der Anerkennung anordnen. Im Übrigen bleiben die den §§ 48 und 49 des Verwaltungsverfahrensgesetzes entsprechenden landesgesetzlichen Vorschriften unberührt.
 
 (5) Die für Benannte Stellen zuständige Behörde macht die anerkannten Prüflaboratorien auf ihrer Internetseite bekannt.
@@ -299,6 +342,8 @@ In deutscher oder englischer Sprache haben die Konformitätsbewertungsstellen ei
 2. mit der Einstellung des Betriebs oder
 
 3. durch Verzicht der Konformitätsbewertungsstelle für Drittstaaten.
+
+Die Einstellung des Betriebs oder der Verzicht sind der für Benannte Stellen zuständigen Behörde unverzüglich schriftlich mitzuteilen.
 
 (4) Die für Benannte Stellen zuständige Behörde hat die Benennung zurückzunehmen, wenn nachträglich bekannt wird, dass die Konformitätsbewertungsstelle für Drittstaaten bei der Benennung nicht die Voraussetzungen für eine Benennung erfüllt hat. Sie hat die Benennung zu widerrufen, wenn die Voraussetzungen für die Benennung nachträglich weggefallen sind. An Stelle des Widerrufs kann die für Benannte Stellen zuständige Behörde das Ruhen der Benennung anordnen. Im Übrigen bleiben die den §§ 48 und 49 des Verwaltungsverfahrensgesetzes entsprechenden landesgesetzlichen Vorschriften unberührt.
 
@@ -370,6 +415,14 @@ Die Person, bei der eine klinische Prüfung, eine Leistungsstudie oder eine sons
 
 2. die Voraussetzungen des Artikels 64 Absatz 2 der Verordnung (EU) 2017/745 oder des Artikels 60 Absatz 2 der Verordnung (EU) 2017/746.
 
+Bei einer volljährigen Person, die nicht in der Lage ist, eine Einwilligung nach Aufklärung zu erteilen, darf eine Leistungsstudie im Sinne des Artikels 60 Absatz 1 Buchstabe g Ziffer ii der Verordnung (EU) 2017/746, die ausschließlich einen Nutzen für die repräsentierte Bevölkerungsgruppe, zu der die betroffene Person gehört, zur Folge haben wird (gruppennützige Leistungsstudie), nur durchgeführt werden, wenn die betroffene Person vor Eintritt ihrer Einwilligungsunfähigkeit
+
+1. durch einen Arzt über sämtliche für die Einwilligung wesentlichen Umstände, insbesondere über das Wesen, die Ziele, den Nutzen, die Folgen, die Risiken und die Nachteile von Leistungsstudien, die unter den Bedingungen des Artikels 60 Absatz 1 der Verordnung (EU) 2017/746 stattfinden sowie die in Artikel 59 Absatz 2 Buchstabe a Ziffer ii und iv der Verordnung (EU) 2017/746 angeführten Inhalte, aufgeklärt wurde und
+
+2. nach dieser Aufklärung als Volljährige oder Volljähriger schriftlich festgelegt hat, dass sie in bestimmte zum Zeitpunkt der Festlegung noch nicht unmittelbar bevorstehende gruppennützige Leistungsstudien einwilligt.
+
+Die Einwilligung nach Satz 2 kann jederzeit formlos widerrufen werden. Der Betreuer oder Bevollmächtigte prüft, ob die für die Einwilligung getroffenen Festlegungen auf die aktuelle Situation zutreffen. § 1901a Absatz 1 und 4 bis 6 des Bürgerlichen Gesetzbuches gilt im Übrigen entsprechend. Bei Minderjährigen, die auch nach Erreichen der Volljährigkeit voraussichtlich nicht in der Lage sein werden, eine Einwilligung nach Aufklärung zu erteilen, darf keine gruppennützige Leistungsstudie durchgeführt werden.
+
 (4) Eine klinische Prüfung, eine Leistungsstudie oder eine sonstige klinische Prüfung darf bei einem Minderjährigen, der in der Lage ist, das Wesen, die Bedeutung und die Tragweite der Prüfung oder Studie zu erkennen und seinen Willen hiernach auszurichten, nur durchgeführt werden, wenn auch seine schriftliche Einwilligung nach Aufklärung nach Artikel 63 der Verordnung (EU) 2017/745 oder Artikel 59 der Verordnung (EU) 2017/746 zusätzlich zu der schriftlichen Einwilligung, die sein gesetzlicher Vertreter nach Aufklärung erteilt hat, vorliegt.
 
 (5) Eine klinische Prüfung, eine Leistungsstudie oder eine sonstige klinische Prüfung darf in Notfällen nur durchgeführt werden, wenn die Voraussetzungen des Artikels 68 der Verordnung (EU) 2017/745 oder des Artikels 64 der Verordnung (EU) 2017/746 vorliegen.
@@ -380,9 +433,23 @@ Die Person, bei der eine klinische Prüfung, eine Leistungsstudie oder eine sons
 
 Der Prüfungsteilnehmer oder, falls dieser nicht in der Lage ist, eine Einwilligung nach Aufklärung zu erteilen, sein gesetzlicher oder rechtsgeschäftlicher Vertreter muss ausdrücklich schriftlich oder elektronisch in die mit der Teilnahme an einer klinischen Prüfung, einer Leistungsstudie oder einer sonstigen klinischen Prüfung verbundene Verarbeitung von personenbezogenen Daten, insbesondere von Gesundheitsdaten, einwilligen. Er ist über Zweck und Umfang der Verarbeitung dieser Daten aufzuklären, insbesondere darüber, dass
 
-1. die erhobenen Daten, soweit erforderlich, a)für die Dauer der klinischen Prüfung, der Leistungsstudie oder der sonstigen klinischen Prüfung zur Überprüfung der ordnungsgemäßen Durchführung der klinischen Prüfung, der Leistungsstudie oder der sonstigen klinischen Prüfung zur Einsichtnahme durch die Überwachungsbehörde oder Beauftragte des Sponsors in der Prüfstelle bereitgehalten werden,b)pseudonymisiert an den Sponsor oder eine von ihm beauftragte Stelle zum Zwecke der wissenschaftlichen Auswertung weitergegeben werden,c)im Fall der Verwendung der Prüfungs- oder Studienergebnisse für die Konformitätsbewertung pseudonymisiert an den Hersteller und an die an der Durchführung eines Konformitätsbewertungsverfahrens beteiligte Benannte Stelle, die Europäische Kommission und, sofern zutreffend, an Expertengremien nach Artikel 106 der Verordnung (EU) 2017/745 weitergegeben werden,d)im Fall unerwünschter Ereignisse, schwerwiegender unerwünschter Ereignisse und von Produktmängeln pseudonymisiert vom Prüfer an den Sponsor zur Aufzeichnung nach Artikel 80 Absatz 1 Buchstabe a bis c der Verordnung (EU) 2017/745 oder Artikel 76 Absatz 1 Buchstabe a bis c der Verordnung (EU) 2017/746 weitergegeben werden,e)im Fall eines schwerwiegenden unerwünschten Ereignisses, das einen Kausalzusammenhang mit dem Prüfprodukt, einem Komparator oder dem Prüfverfahren aufweist oder bei dem ein Kausalzusammenhang durchaus möglich ist, nach Artikel 80 Absatz 2 der Verordnung (EU) 2017/745 oder Artikel 76 Absatz 2 der Verordnung (EU) 2017/746 pseudonymisiert vom Sponsor über das elektronische System nach Artikel 73 der Verordnung (EU) 2017/745 oder Artikel 69 der Verordnung (EU) 2017/746 an die Behörden der anderen Mitgliedstaaten der Europäischen Union weitergegeben werden, für die Dauer der klinischen Prüfung, der Leistungsstudie oder der sonstigen klinischen Prüfung zur Überprüfung der ordnungsgemäßen Durchführung der klinischen Prüfung, der Leistungsstudie oder der sonstigen klinischen Prüfung zur Einsichtnahme durch die Überwachungsbehörde oder Beauftragte des Sponsors in der Prüfstelle bereitgehalten werden, pseudonymisiert an den Sponsor oder eine von ihm beauftragte Stelle zum Zwecke der wissenschaftlichen Auswertung weitergegeben werden, im Fall der Verwendung der Prüfungs- oder Studienergebnisse für die Konformitätsbewertung pseudonymisiert an den Hersteller und an die an der Durchführung eines Konformitätsbewertungsverfahrens beteiligte Benannte Stelle, die Europäische Kommission und, sofern zutreffend, an Expertengremien nach Artikel 106 der Verordnung (EU) 2017/745 weitergegeben werden, im Fall unerwünschter Ereignisse, schwerwiegender unerwünschter Ereignisse und von Produktmängeln pseudonymisiert vom Prüfer an den Sponsor zur Aufzeichnung nach Artikel 80 Absatz 1 Buchstabe a bis c der Verordnung (EU) 2017/745 oder Artikel 76 Absatz 1 Buchstabe a bis c der Verordnung (EU) 2017/746 weitergegeben werden, im Fall eines schwerwiegenden unerwünschten Ereignisses, das einen Kausalzusammenhang mit dem Prüfprodukt, einem Komparator oder dem Prüfverfahren aufweist oder bei dem ein Kausalzusammenhang durchaus möglich ist, nach Artikel 80 Absatz 2 der Verordnung (EU) 2017/745 oder Artikel 76 Absatz 2 der Verordnung (EU) 2017/746 pseudonymisiert vom Sponsor über das elektronische System nach Artikel 73 der Verordnung (EU) 2017/745 oder Artikel 69 der Verordnung (EU) 2017/746 an die Behörden der anderen Mitgliedstaaten der Europäischen Union weitergegeben werden,
+1. die erhobenen Daten, soweit erforderlich,
 
-2. die gespeicherten Daten im Fall eines Widerrufs der Einwilligung zur Teilnahme an der klinischen Prüfung, an der Leistungsstudie oder an einer sonstigen klinischen Prüfung allein oder gemeinsam mit dem Widerruf der Einwilligung nach Satz 1, weiterhin im Sinne des Artikels 62 Absatz 5 der Verordnung (EU) 2017/745 oder des Artikels 58 Absatz 6 der Verordnung (EU) 2017/746 verwendet werden dürfen, soweit dies erforderlich ist, um a)Ziele der klinischen Prüfung, der Leistungsstudie oder der sonstigen klinischen Prüfung zu verwirklichen oder nicht ernsthaft zu beeinträchtigen oderb)sicherzustellen, dass schutzwürdige Interessen der Prüfungsteilnehmer nicht beeinträchtigt werden, Ziele der klinischen Prüfung, der Leistungsstudie oder der sonstigen klinischen Prüfung zu verwirklichen oder nicht ernsthaft zu beeinträchtigen oder sicherzustellen, dass schutzwürdige Interessen der Prüfungsteilnehmer nicht beeinträchtigt werden,
+a) für die Dauer der klinischen Prüfung, der Leistungsstudie oder der sonstigen klinischen Prüfung zur Überprüfung der ordnungsgemäßen Durchführung der klinischen Prüfung, der Leistungsstudie oder der sonstigen klinischen Prüfung zur Einsichtnahme durch die Überwachungsbehörde oder Beauftragte des Sponsors in der Prüfstelle bereitgehalten werden,
+
+b) pseudonymisiert an den Sponsor oder eine von ihm beauftragte Stelle zum Zwecke der wissenschaftlichen Auswertung weitergegeben werden,
+
+c) im Fall der Verwendung der Prüfungs- oder Studienergebnisse für die Konformitätsbewertung pseudonymisiert an den Hersteller und an die an der Durchführung eines Konformitätsbewertungsverfahrens beteiligte Benannte Stelle, die Europäische Kommission und, sofern zutreffend, an Expertengremien nach Artikel 106 der Verordnung (EU) 2017/745 weitergegeben werden,
+
+d) im Fall unerwünschter Ereignisse, schwerwiegender unerwünschter Ereignisse und von Produktmängeln pseudonymisiert vom Prüfer an den Sponsor zur Aufzeichnung nach Artikel 80 Absatz 1 Buchstabe a bis c der Verordnung (EU) 2017/745 oder Artikel 76 Absatz 1 Buchstabe a bis c der Verordnung (EU) 2017/746 weitergegeben werden,
+
+e) im Fall eines schwerwiegenden unerwünschten Ereignisses, das einen Kausalzusammenhang mit dem Prüfprodukt, einem Komparator oder dem Prüfverfahren aufweist oder bei dem ein Kausalzusammenhang durchaus möglich ist, nach Artikel 80 Absatz 2 der Verordnung (EU) 2017/745 oder Artikel 76 Absatz 2 der Verordnung (EU) 2017/746 pseudonymisiert vom Sponsor über das elektronische System nach Artikel 73 der Verordnung (EU) 2017/745 oder Artikel 69 der Verordnung (EU) 2017/746 an die Behörden der anderen Mitgliedstaaten der Europäischen Union weitergegeben werden,
+
+2. die gespeicherten Daten im Fall eines Widerrufs der Einwilligung zur Teilnahme an der klinischen Prüfung, an der Leistungsstudie oder an einer sonstigen klinischen Prüfung allein oder gemeinsam mit dem Widerruf der Einwilligung nach Satz 1, weiterhin im Sinne des Artikels 62 Absatz 5 der Verordnung (EU) 2017/745 oder des Artikels 58 Absatz 6 der Verordnung (EU) 2017/746 verwendet werden dürfen, soweit dies erforderlich ist, um
+
+a) Ziele der klinischen Prüfung, der Leistungsstudie oder der sonstigen klinischen Prüfung zu verwirklichen oder nicht ernsthaft zu beeinträchtigen oder
+
+b) sicherzustellen, dass schutzwürdige Interessen der Prüfungsteilnehmer nicht beeinträchtigt werden,
 
 3. die Daten auf Grund der Vorgaben in Anhang XV Kapitel III Abschnitt 3 der Verordnung (EU) 2017/745 oder in Anhang XIV Kapitel II Abschnitt 3 der Verordnung (EU) 2017/746 für die dort bestimmten Fristen gespeichert werden.
 
@@ -542,9 +609,15 @@ Der Prüfungsteilnehmer oder, falls dieser nicht in der Lage ist, eine Einwillig
 
 (2) Der Antrag muss enthalten:
 
-1. die Angaben und Unterlagen, a)die in Anhang XV Kapitel II der Verordnung (EU) 2017/745 genannt sind, mit Ausnahme der in Anhang XV Kapitel II Ziffer 3.1.1. und 4.2. der Verordnung (EU) 2017/745 genannten Angaben und Unterlagen, bei einer klinischen Prüfung oderb)die in Anhang XIV Kapitel I der Verordnung (EU) 2017/746 genannt sind, mit Ausnahme der in Anhang XIV Kapitel I Ziffer 1.4. und 4.2. der Verordnung (EU) 2017/746 genannten Angaben und Unterlagen, bei einer Leistungsstudie, und die in Anhang XV Kapitel II der Verordnung (EU) 2017/745 genannt sind, mit Ausnahme der in Anhang XV Kapitel II Ziffer 3.1.1. und 4.2. der Verordnung (EU) 2017/745 genannten Angaben und Unterlagen, bei einer klinischen Prüfung oder die in Anhang XIV Kapitel I der Verordnung (EU) 2017/746 genannt sind, mit Ausnahme der in Anhang XIV Kapitel I Ziffer 1.4. und 4.2. der Verordnung (EU) 2017/746 genannten Angaben und Unterlagen, bei einer Leistungsstudie, und
+1. die Angaben und Unterlagen,
+
+a) die in Anhang XV Kapitel II der Verordnung (EU) 2017/745 genannt sind, mit Ausnahme der in Anhang XV Kapitel II Ziffer 3.1.1. und 4.2. der Verordnung (EU) 2017/745 genannten Angaben und Unterlagen, bei einer klinischen Prüfung oder
+
+b) die in Anhang XIV Kapitel I der Verordnung (EU) 2017/746 genannt sind, mit Ausnahme der in Anhang XIV Kapitel I Ziffer 1.4. und 4.2. der Verordnung (EU) 2017/746 genannten Angaben und Unterlagen, bei einer Leistungsstudie, und
 
 2. den Namen, die Anschrift und die Kontaktdaten des Leiters der klinischen Prüfung oder der Leistungsstudie, sofern ein Leiter bestimmt ist.
+
+Unterlagen, die für den Prüfungsteilnehmer oder seinen gesetzlichen oder rechtsgeschäftlichen Vertreter bestimmt sind, sowie die Zusammenfassung des klinischen Prüfplans nach Anhang XV Kapitel II Ziffer 1.11. der Verordnung (EU) 2017/745 oder des Leistungsstudienplans nach Anhang XIV Kapitel I Ziffer 1.11. der Verordnung (EU) 2017/746 sind in deutscher Sprache einzureichen. Die weiteren Angaben und Unterlagen können in deutscher oder englischer Sprache vorgelegt werden.
 
 (3) Das Bundesinstitut für Arzneimittel und Medizinprodukte teilt dem Sponsor, der zuständigen Ethik-Kommission sowie den nach § 35 Absatz 2 Satz 1 zu beteiligenden Ethik-Kommissionen den Eingang des Antrags mittels eines automatisierten elektronischen Verfahrens mit.
 
@@ -564,7 +637,11 @@ Der Prüfungsteilnehmer oder, falls dieser nicht in der Lage ist, eine Einwillig
 
 1. die Voraussetzungen und Anforderungen nach Abschnitt 1 und
 
-2. die Voraussetzungen a)nach Artikel 62 Absatz 4 Buchstabe c bis k, Absatz 6 und 7 der Verordnung (EU) 2017/745 bei einer klinischen Prüfung oderb)nach Artikel 58 Absatz 5 Buchstabe c bis k, Absatz 7 und 8 der Verordnung (EU) 2017/746 bei einer Leistungsstudie. nach Artikel 62 Absatz 4 Buchstabe c bis k, Absatz 6 und 7 der Verordnung (EU) 2017/745 bei einer klinischen Prüfung oder nach Artikel 58 Absatz 5 Buchstabe c bis k, Absatz 7 und 8 der Verordnung (EU) 2017/746 bei einer Leistungsstudie.
+2. die Voraussetzungen
+
+a) nach Artikel 62 Absatz 4 Buchstabe c bis k, Absatz 6 und 7 der Verordnung (EU) 2017/745 bei einer klinischen Prüfung oder
+
+b) nach Artikel 58 Absatz 5 Buchstabe c bis k, Absatz 7 und 8 der Verordnung (EU) 2017/746 bei einer Leistungsstudie.
 
 (2) Soll die klinische Prüfung oder die Leistungsstudie in mehr als einer Prüfstelle durchgeführt werden, bewertet die zuständige Ethik-Kommission den Antrag im Benehmen mit den Ethik-Kommissionen, die nach Landesrecht für die Prüfer oder Hauptprüfer zuständig sind (beteiligte Ethik-Kommissionen). Die beteiligten Ethik-Kommissionen prüfen jeweils die Qualifikation der Prüfer und die Geeignetheit der Prüfstellen in ihrem Zuständigkeitsbereich. Die Stellungnahmen der beteiligten Ethik-Kommissionen müssen der zuständigen Ethik-Kommission innerhalb von 20 Tagen nach Eingang des ordnungsgemäßen Antrags vorgelegt werden.
 
@@ -581,6 +658,8 @@ Der Prüfungsteilnehmer oder, falls dieser nicht in der Lage ist, eine Einwillig
 (3) Die Frist zur Stellungnahme verlängert sich um 15 Tage, wenn sich die Ethik-Kommission durch Sachverständige beraten lässt. In diesem Fall teilt die Ethik-Kommission dem Sponsor spätestens 20 Tage nach Eingang des ordnungsgemäßen Antrags mit, dass sich die Frist auf Grund der Beratung durch Sachverständige verlängert.
 
 (4) Verlängert sich nach § 36b Absatz 2 Nummer 1 des Strahlenschutzgesetzes die Frist zur Erstellung der strahlenschutzrechtlichen Stellungnahme der Ethik-Kommission oder ist deren Ablauf gehemmt, verlängert sich auch die der Ethik-Kommission zur Erstellung der Stellungnahme nach § 35 zustehende Frist entsprechend oder ist deren Ablauf entsprechend gehemmt.
+
+> (+++ § 36: Inkraft gem. Art. 17 Abs. 1 Satz 2 G v. 28.4.2020 I 960 idF d. Art. 15 Abs. 2 Nr. 1 G v. 19.5.2020 I 1018 mWv 26.5.2021 +++) (+++ § 36 Abs. 1 bis 3: Zur Geltung vgl. § 36b Abs. 2 Nr. 1 StrlSchG +++)
 
 ### § 37 — Stellungnahme der Ethik-Kommission
 
@@ -668,6 +747,10 @@ Lehnt die zuständige Bundesoberbehörde aus einem der in Artikel 75 Absatz 3 Bu
 
 ### § 45 — Weitere Vorgaben für Korrekturmaßnahmen der Bundesoberbehörde
 
+(1) Die Genehmigung einer klinischen Prüfung oder einer Leistungsstudie ist zurückzunehmen, wenn bekannt wird, dass bei der Erteilung der Genehmigung ein Versagungsgrund nach Artikel 71 Absatz 4 Buchstabe b, c oder d der Verordnung (EU) 2017/745 oder Artikel 67 Absatz 4 Buchstabe b, c oder d der Verordnung (EU) 2017/746 vorlag, der die von der zuständigen Bundesoberbehörde nach § 39 Absatz 1 zu prüfenden Aspekte betrifft. In diesen Fällen kann auch das Ruhen der Genehmigung befristet angeordnet werden. Im Übrigen bleibt § 48 des Verwaltungsverfahrensgesetzes unberührt.
+
+(2) Die Genehmigung einer klinischen Prüfung oder einer Leistungsstudie ist zu widerrufen, wenn nachträglich Tatsachen eintreten, die einen von der zuständigen Bundesoberbehörde nach § 39 Absatz 1 zu prüfenden Aspekt betreffen und eine Versagung der Genehmigung nach Artikel 71 Absatz 4 Buchstabe b, c oder d der Verordnung (EU) 2017/745 oder Artikel 67 Absatz 4 Buchstabe b, c oder d der Verordnung (EU) 2017/746 rechtfertigen. Die Genehmigung kann widerrufen werden, wenn die Gegebenheiten der klinischen Prüfung oder der Leistungsstudie nicht mit den Angaben im Genehmigungsantrag übereinstimmen oder wenn Tatsachen Anlass zu Zweifeln an der Unbedenklichkeit oder der wissenschaftlichen Grundlage der klinischen Prüfung oder der Leistungsstudie geben. In den Fällen der Sätze 1 und 2 kann auch das Ruhen der Genehmigung befristet angeordnet werden. Im Übrigen bleibt § 49 des Verwaltungsverfahrensgesetzes unberührt.
+
 (3) Wenn der zuständigen Bundesoberbehörde im Rahmen ihrer Tätigkeit Tatsachen bekannt werden, die die Annahme rechtfertigen, dass die für die Durchführung einer klinischen Prüfung maßgeblichen Voraussetzungen nach der Verordnung (EU) 2017/745 und nach diesem Gesetz oder die für die Durchführung einer Leistungsstudie maßgeblichen Voraussetzungen nach der Verordnung (EU) 2017/746 oder nach diesem Gesetz nicht mehr vorliegen, kann sie den Sponsor dazu auffordern, Aspekte der klinischen Prüfung oder der Leistungsstudie zu ändern. Die zuständige Bundesoberbehörde kann die sofortige Unterbrechung der klinischen Prüfung oder der Leistungsstudie anordnen. Maßnahmen der zuständigen Überwachungsbehörde nach § 77 bleiben davon unberührt.
 
 (4) Die zuständige Bundesoberbehörde kann Entscheidungen nach den Absätzen 1 bis 3 mit Anordnungen zur weiteren Behandlung und Nachbeobachtung von Prüfungsteilnehmern und zur Aufzeichnung und Auswertung daraus gewonnener Erkenntnisse und Daten verbinden.
@@ -720,7 +803,7 @@ Die klinische Prüfung oder die Leistungsstudie darf nicht fortgesetzt werden, w
 
 ### § 48 — Antrag bei der Ethik-Kommission
 
-(1) Die nach Artikel 82 Absatz 1 in Verbindung mit Artikel 62 Absatz 4 Buchstabe b der Verordnung
+(1) Die nach Artikel 82 Absatz 1 in Verbindung mit Artikel 62 Absatz 4 Buchstabe b der Verordnung (EU) 2017/745 erforderliche Stellungnahme einer Ethik-Kommission ist vom Sponsor über das Deutsche Medizinprodukteinformations- und Datenbanksystem nach § 86 vor der Erstattung einer Anzeige nach § 53 zu beantragen
 
 1. bei der nach Landesrecht für den Prüfer zuständigen Ethik-Kommission,
 
@@ -735,6 +818,8 @@ Die klinische Prüfung oder die Leistungsstudie darf nicht fortgesetzt werden, w
 2. den Namen, die Anschrift und die Kontaktdaten des Leiters der sonstigen klinischen Prüfung, sofern ein Leiter bestimmt ist, und
 
 3. alle Angaben und Unterlagen, die die Ethik-Kommission für ihre Stellungnahme benötigt.
+
+Unterlagen, die für den Prüfungsteilnehmer oder seinen gesetzlichen oder rechtsgeschäftlichen Vertreter bestimmt sind, sowie die Zusammenfassung des klinischen Prüfplans nach Anhang XV Kapitel II Ziffer 1.11. der Verordnung (EU) 2017/745 sind in deutscher Sprache einzureichen. Die weiteren Angaben und Unterlagen können in deutscher oder englischer Sprache eingereicht werden.
 
 (3) Das Bundesinstitut für Arzneimittel und Medizinprodukte weist der beantragten sonstigen klinischen Prüfung eine Kennnummer zu und teilt dem Sponsor, der zuständigen Ethik-Kommission und den beteiligten Ethik-Kommissionen den Eingang des Antrags und die Kennnummer über ein automatisiertes elektronisches Verfahren mit.
 
@@ -772,6 +857,8 @@ Die klinische Prüfung oder die Leistungsstudie darf nicht fortgesetzt werden, w
 
 (4) Verlängert sich nach § 36b Absatz 2 Nummer 3 des Strahlenschutzgesetzes die Frist zur Erstellung der strahlenschutzrechtlichen Stellungnahme der Ethik-Kommission oder ist deren Ablauf gehemmt, verlängert sich auch die der Ethik-Kommission zur Erstellung der Stellungnahme nach § 50 zustehende Frist entsprechend oder ist deren Ablauf entsprechend gehemmt.
 
+> (+++ § 51: Inkraft gem. Art. 17 Abs. 1 Satz 2 G v. 28.4.2020 I 960 idF d. Art. 15 Abs. 2 Nr. 1 G v. 19.5.2020 I 1018 mWv 26.5.2021 +++) (+++ § 51 Abs. 1 bis 3: Zur Geltung vgl. § 36b As. 2 Nr. 3 StrlSchG +++)
+
 ### § 52 — Stellungnahme der Ethik-Kommission
 
 (1) Die Stellungnahme der zuständigen Ethik-Kommission muss ein klares Votum im Sinne einer Zustimmung oder Ablehnung enthalten.
@@ -783,6 +870,8 @@ Die klinische Prüfung oder die Leistungsstudie darf nicht fortgesetzt werden, w
 2. die vorgelegten Unterlagen einschließlich des Prüfplans, des Handbuchs des Prüfers und der Modalitäten für die Auswahl der Prüfungsteilnehmer nicht dem Stand der wissenschaftlichen Erkenntnisse entsprechen, insbesondere wenn die klinische Prüfung ungeeignet ist, Nachweise für die Sicherheit, die Leistungsmerkmale oder den Nutzen des Produktes für die Prüfungsteilnehmer oder Patienten zu erbringen, oder
 
 3. die in Abschnitt 1, den §§ 25 bis 29, 47 Absatz 1 Nummer 1 bis 5 und Artikel 62 Absatz 3 Unterabsatz 1, Absatz 4 Buchstabe c, d, f, h und Absatz 6 der Verordnung (EU) 2017/745 genannten Anforderungen nicht erfüllt sind.
+
+> (+++ § 52: Inkraft gem. Art. 17 Abs. 1 Satz 2 G v. 28.4.2020 I 960 idF d. Art. 15 Abs. 2 Nr. 1 G v. 19.5.2020 I 1018 mWv 26.5.2021 +++) (+++ 52 Abs. 2: Zur Geltung vgl. § 58 Abs. 2 Satz 2 +++)
 
 ## Titel 3: Anzeige bei der Bundesoberbehörde
 
@@ -844,6 +933,8 @@ Die klinische Prüfung oder die Leistungsstudie darf nicht fortgesetzt werden, w
 
 (4) Ist der Ablauf der Frist nach § 36b Absatz 2 Nummer 4 des Strahlenschutzgesetzes gehemmt, ist auch der Fristablauf zur Erstellung der Stellungnahme nach § 57 Absatz 1 in Verbindung mit § 50 entsprechend gehemmt.
 
+> (+++ § 58: Inkraft gem. Art. 17 Abs. 1 Satz 2 G v. 28.4.2020 I 960 idF d. Art. 15 Abs. 2 Nr. 1 G v. 19.5.2020 I 1018 mWv 26.5.2021 +++) (+++ § 58 Abs. 1: Zur Geltung vgl. § 36b Abs. 2 Nr. 4 StrlSchG +++)
+
 ### § 59 — Vornahme von wesentlichen Änderungen
 
 Der Sponsor darf die beantragte wesentliche Änderung frühestens 38 Tage nach Erhalt der Mitteilung der zuständigen Ethik-Kommission über den Eingang des ordnungsgemäßen Antrags vornehmen, es sei denn, die zuständige Ethik-Kommission hat innerhalb der Frist nach § 51 Absatz 1 eine ablehnende Stellungnahme abgegeben.
@@ -876,11 +967,19 @@ Die sonstige klinische Prüfung darf nicht fortgesetzt werden, wenn die Stellung
 
 (1) Der Prüfer oder Hauptprüfer stellt sicher, dass
 
-1. die klinische Prüfung, die Leistungsstudie oder sonstige klinische Prüfung durchgeführt wird in Übereinstimmung mit dem Prüfplan oder Leistungsstudienplan, a)zu dem die zuständige Ethik-Kommission eine zustimmende Stellungnahme abgegeben hat undb)den die zuständige Bundesoberbehörde genehmigt hat oder der der zuständigen Bundesoberbehörde angezeigt wurde, zu dem die zuständige Ethik-Kommission eine zustimmende Stellungnahme abgegeben hat und den die zuständige Bundesoberbehörde genehmigt hat oder der der zuständigen Bundesoberbehörde angezeigt wurde,
+1. die klinische Prüfung, die Leistungsstudie oder sonstige klinische Prüfung durchgeführt wird in Übereinstimmung mit dem Prüfplan oder Leistungsstudienplan,
+
+a) zu dem die zuständige Ethik-Kommission eine zustimmende Stellungnahme abgegeben hat und
+
+b) den die zuständige Bundesoberbehörde genehmigt hat oder der der zuständigen Bundesoberbehörde angezeigt wurde,
 
 2. die vollständige Nachvollziehbarkeit aller Beobachtungen und Befunde, die korrekte Dokumentation der Daten und die korrekte Ableitung von Schlussfolgerungen während der Durchführung der klinischen Prüfung, der Leistungsstudie oder sonstigen klinischen Prüfung gewährleistet sind,
 
-3. durch geeignete technische und organisatorische Maßnahmen gewährleistet wird, dass die personenbezogenen Daten der Prüfungsteilnehmer während der Durchführung der klinischen Prüfung, der Leistungsstudie oder sonstigen klinischen Prüfung a)von allen beteiligten Personen streng vertraulich behandelt werden undb)gegen unbefugten oder unrechtmäßigen Zugriff, unbefugte und unrechtmäßige Bekanntgabe, Verbreitung und Veränderung sowie vor Vernichtung oder zufälligem Verlust geschützt werden, insbesondere, wenn die Verarbeitung die Übertragung über ein Netzwerk umfasst, von allen beteiligten Personen streng vertraulich behandelt werden und gegen unbefugten oder unrechtmäßigen Zugriff, unbefugte und unrechtmäßige Bekanntgabe, Verbreitung und Veränderung sowie vor Vernichtung oder zufälligem Verlust geschützt werden, insbesondere, wenn die Verarbeitung die Übertragung über ein Netzwerk umfasst,
+3. durch geeignete technische und organisatorische Maßnahmen gewährleistet wird, dass die personenbezogenen Daten der Prüfungsteilnehmer während der Durchführung der klinischen Prüfung, der Leistungsstudie oder sonstigen klinischen Prüfung
+
+a) von allen beteiligten Personen streng vertraulich behandelt werden und
+
+b) gegen unbefugten oder unrechtmäßigen Zugriff, unbefugte und unrechtmäßige Bekanntgabe, Verbreitung und Veränderung sowie vor Vernichtung oder zufälligem Verlust geschützt werden, insbesondere, wenn die Verarbeitung die Übertragung über ein Netzwerk umfasst,
 
 4. dem Sponsor oder seinem Beauftragten sowohl die Prüfstelle einschließlich der beauftragten Laboratorien als auch jede Art von Daten im Zusammenhang mit der klinischen Prüfung, der Leistungsstudie oder sonstigen klinischen Prüfung für Überprüfungen zugänglich sind.
 
@@ -890,13 +989,21 @@ Die sonstige klinische Prüfung darf nicht fortgesetzt werden, wenn die Stellung
 
 (1) Der Prüfer oder Hauptprüfer meldet dem Sponsor einer klinischen Prüfung oder sonstigen klinischen Prüfung
 
-1. unverzüglich a)jedes schwerwiegende unerwünschte Ereignis im Sinne des Artikels 2 Nummer 58 der Verordnung (EU) 2017/745 sowieb)jeden Produktmangel im Sinne des Artikels 2 Nummer 59 der Verordnung (EU) 2017/745, der bei Ausbleiben angemessener Maßnahmen oder eines Eingriffs oder unter weniger günstigen Umständen zu schwerwiegenden unerwünschten Ereignissen hätte führen können, jedes schwerwiegende unerwünschte Ereignis im Sinne des Artikels 2 Nummer 58 der Verordnung (EU) 2017/745 sowie jeden Produktmangel im Sinne des Artikels 2 Nummer 59 der Verordnung (EU) 2017/745, der bei Ausbleiben angemessener Maßnahmen oder eines Eingriffs oder unter weniger günstigen Umständen zu schwerwiegenden unerwünschten Ereignissen hätte führen können,
+1. unverzüglich
+
+a) jedes schwerwiegende unerwünschte Ereignis im Sinne des Artikels 2 Nummer 58 der Verordnung (EU) 2017/745 sowie
+
+b) jeden Produktmangel im Sinne des Artikels 2 Nummer 59 der Verordnung (EU) 2017/745, der bei Ausbleiben angemessener Maßnahmen oder eines Eingriffs oder unter weniger günstigen Umständen zu schwerwiegenden unerwünschten Ereignissen hätte führen können,
 
 2. entsprechend den zeitlichen Vorgaben des Prüfplans jede Art von unerwünschten Ereignissen im Sinne des Artikels 2 Nummer 57 der Verordnung (EU) 2017/745.
 
 (2) Der Prüfer oder Hauptprüfer meldet dem Sponsor einer Leistungsstudie
 
-1. unverzüglich a)jedes schwerwiegende unerwünschte Ereignis im Sinne des Artikels 2 Nummer 61 der Verordnung (EU) 2017/746 sowieb)jeden Produktmangel im Sinne des Artikels 2 Nummer 62 der Verordnung (EU) 2017/746, der bei Ausbleiben angemessener Maßnahmen oder eines Eingriffs oder unter weniger günstigen Umständen zu schwerwiegenden unerwünschten Ereignissen hätte führen können, jedes schwerwiegende unerwünschte Ereignis im Sinne des Artikels 2 Nummer 61 der Verordnung (EU) 2017/746 sowie jeden Produktmangel im Sinne des Artikels 2 Nummer 62 der Verordnung (EU) 2017/746, der bei Ausbleiben angemessener Maßnahmen oder eines Eingriffs oder unter weniger günstigen Umständen zu schwerwiegenden unerwünschten Ereignissen hätte führen können,
+1. unverzüglich
+
+a) jedes schwerwiegende unerwünschte Ereignis im Sinne des Artikels 2 Nummer 61 der Verordnung (EU) 2017/746 sowie
+
+b) jeden Produktmangel im Sinne des Artikels 2 Nummer 62 der Verordnung (EU) 2017/746, der bei Ausbleiben angemessener Maßnahmen oder eines Eingriffs oder unter weniger günstigen Umständen zu schwerwiegenden unerwünschten Ereignissen hätte führen können,
 
 2. entsprechend den zeitlichen Vorgaben des Prüfplans jede Art von unerwünschten Ereignissen im Sinne des Artikels 2 Nummer 60 der Verordnung (EU) 2017/746.
 
@@ -948,6 +1055,8 @@ Die sonstige klinische Prüfung darf nicht fortgesetzt werden, wenn die Stellung
 
 (2) Für die Durchführung der Überwachung sowie die Befugnisse und Mitwirkungspflichten im Rahmen der Überwachung sind die §§ 77 und 79 entsprechend anzuwenden.
 
+(3) Die zuständige Behörde unterrichtet über das Deutsche Medizinprodukteinformations- und Datenbanksystem nach § 86 die zuständige Ethik-Kommission sowie die zuständige Bundesoberbehörde über nach § 78 angeordnete Maßnahmen und trägt den Unterrichtungspflichten nach Artikel 76 Absatz 3 der Verordnung (EU) 2017/745 oder Artikel 72 Absatz 3 der Verordnung (EU) 2017/746 Rechnung.
+
 > § 68 Abs. 3 Kursivdruck: Aufgrund offensichtlicher Unrichtigkeit wurde das Wort "angeordnetete" durch das Wort "angeordnete" ersetzt
 
 ### § 69 — Korrekturmaßnahmen der Bundesoberbehörden
@@ -981,6 +1090,8 @@ Die Kontaktstelle im Sinne des Artikels 62 Absatz 4 Buchstabe g der Verordnung (
 2. Sicherheitsanweisungen im Feld und
 
 3. Mitteilungen über Korrekturmaßnahmen und sonstige Informationen über Risiken.
+
+Die zuständige Bundesoberbehörde hat wissenschaftliche Untersuchungen durchzuführen oder durchführen zu lassen, um mögliche Risiken zu ermitteln.
 
 (3) Die zuständige Bundesoberbehörde führt in begründeten Fällen Produktprüfungen und Überprüfungen der Produktionsverfahren im Betrieb des Herstellers oder bei dessen Unterauftragnehmer in Abstimmung mit der zuständigen Behörde durch.
 
@@ -1170,6 +1281,8 @@ In Erfüllung der Informationspflichten nach Artikel 13 Absatz 2 Unterabsatz 2 o
 
 Die zuständige Bundesoberbehörde hat die Aufgabe, die zuständigen Behörden, Hersteller, Bevollmächtigte, Importeure, Sponsoren und Benannte Stellen in Fragen der Sicherheit von Produkten zu beraten. Die Beratung der zuständigen Behörden umfasst auch Fragen der klinischen Bewertung, des klinischen Nachweises einschließlich der Bewertung des Nutzen-Risiko-Verhältnisses sowie Fragen der Bewertung von Risiken gefälschter Produkte.
 
+> (+++ § 84: Inkraft gem. Art. 17 Abs. 1 Satz 2 G v. 28.4.2020 I 960 idF d. Art. 15 Abs. 2 Nr. 1 G v. 19.5.2020 I 1018 mWv 26.5.2021 +++) (+++ § 84: Zur Anwendung d. Kap. 7 vgl. § 99 Abs. 1 Eingangssatz iVm Abs. 1 Nr. 6 +++)
+
 ### § 85 — Zuständigkeiten und Aufgaben der Behörden
 
 (1) Zuständige Behörden im Sinne der Verordnung (EU) 2017/745, der Verordnung (EU) 2017/746 und dieses Gesetzes sind, soweit in den Absätzen 2 bis 6 nichts anderes bestimmt ist, die Behörden der Länder.
@@ -1216,11 +1329,15 @@ Die zuständige Bundesoberbehörde hat die Aufgabe, die zuständigen Behörden, 
 
 15. die Errichtung und den Betrieb des Deutschen Medizinprodukteinformations- und Datenbanksystems nach § 86.
 
+Bei der Bewertung eines therapiebegleitenden Diagnostikums nach Satz 1 Nummer 11, das für die sichere und wirksame Verwendung eines dazugehörigen Arzneimittels bestimmt ist und für das das Paul-Ehrlich-Institut nach § 77 Absatz 2 des Arzneimittelgesetzes zuständig ist, hat das Bundesinstitut für Arzneimittel und Medizinprodukte eine Stellungnahme des Paul-Ehrlich-Instituts einzuholen und angemessen zu berücksichtigen.
+
 (3) Das Paul-Ehrlich-Institut ist zuständig für
 
 1. die Aufgaben nach Absatz 2 Satz 1 Nummer 2 bis 4 und 5 bis 14, soweit es sich um In-vitro-Diagnostika handelt, die unter die Regeln 1, 2 und 3 Buchstabe a bis e und g des Anhangs VIII der Verordnung (EU) 2017/746 fallen,
 
 2. die Aufgaben nach Absatz 2 Satz 1 Nummer 5 bis 9, soweit es sich um ein therapiebegleitendes Diagnostikum handelt, das für die sichere und wirksame Verwendung eines dazugehörigen Arzneimittels bestimmt ist, und wenn für dieses zugehörige Arzneimittel das Paul-Ehrlich-Institut nach § 77 Absatz 2 des Arzneimittelgesetzes zuständig ist.
+
+Beim Paul-Ehrlich-Institut kann ein Laboratorium eingerichtet werden, das als Referenzlaboratorium der Europäischen Union nach Artikel 100 der Verordnung (EU) 2017/746 tätig werden kann. Das Paul-Ehrlich-Institut stellt sicher, dass Aufgaben als Referenzlaboratorium organisatorisch getrennt und von anderem Personal wahrgenommen werden, als die Aufgaben, die dem Paul-Ehrlich-Institut nach diesem Gesetz obliegen.
 
 (4) Die Physikalisch-Technische Bundesanstalt ist zuständig für die Sicherung der Einheitlichkeit des Messwesens in der Heilkunde und hat
 
@@ -1246,11 +1363,25 @@ Die zuständige Bundesoberbehörde hat die Aufgabe, die zuständigen Behörden, 
 
 1. den Austausch von Informationen und Daten zwischen dem Deutschen Medizinprodukteinformations- und Datenbanksystem und der Europäischen Datenbank für Medizinprodukte nach Artikel 33 der Verordnung (EU) 2017/745 und Artikel 30 der Verordnung (EU) 2017/746,
 
-2. die Bereitstellung eines zentralen Portals für die nach diesem Gesetz zu stellenden Anträge, die zu erstattenden Anzeigen und Meldungen oder für sonstige Mitteilungen, sowie für alle weiteren Dateneingaben und Datenverarbeitungen für die durchzuführenden Verwaltungsverfahren, für a)Anzeigen nach § 4,b)Anträge nach § 7 Absatz 1 und Anzeigen, Mitteilungen und Meldungen nach Maßgabe der Rechtsverordnung nach § 7 Absatz 3,c)Entscheidungen nach § 6,d)Anträge und Anzeigen, Mitteilungen und Meldungen nach den Vorschriften des Kapitels 4,e)Meldungen von Händlern und Importeuren nach § 81,f)Meldungen nach der Rechtsverordnung nach § 88 Absatz 1 Satz 1 Nummer 7, Anzeigen nach § 4, Anträge nach § 7 Absatz 1 und Anzeigen, Mitteilungen und Meldungen nach Maßgabe der Rechtsverordnung nach § 7 Absatz 3, Entscheidungen nach § 6, Anträge und Anzeigen, Mitteilungen und Meldungen nach den Vorschriften des Kapitels 4, Meldungen von Händlern und Importeuren nach § 81, Meldungen nach der Rechtsverordnung nach § 88 Absatz 1 Satz 1 Nummer 7,
+2. die Bereitstellung eines zentralen Portals für die nach diesem Gesetz zu stellenden Anträge, die zu erstattenden Anzeigen und Meldungen oder für sonstige Mitteilungen, sowie für alle weiteren Dateneingaben und Datenverarbeitungen für die durchzuführenden Verwaltungsverfahren, für
+
+a) Anzeigen nach § 4,
+
+b) Anträge nach § 7 Absatz 1 und Anzeigen, Mitteilungen und Meldungen nach Maßgabe der Rechtsverordnung nach § 7 Absatz 3,
+
+c) Entscheidungen nach § 6,
+
+d) Anträge und Anzeigen, Mitteilungen und Meldungen nach den Vorschriften des Kapitels 4,
+
+e) Meldungen von Händlern und Importeuren nach § 81,
+
+f) Meldungen nach der Rechtsverordnung nach § 88 Absatz 1 Satz 1 Nummer 7,
 
 3. die Eingabe und den Abruf von Daten und Informationen in den in Nummer 2 genannten Angelegenheiten durch die zuständigen Behörden des Bundes und der Länder,
 
 4. die Bereitstellung von Daten aus der Europäischen Datenbank für Medizinprodukte nach Artikel 33 der Verordnung (EU) 2017/745 und Artikel 30 der Verordnung (EU) 2017/746 für die zuständigen Behörden des Bundes und der Länder.
+
+Die volle Funktionalität des Deutschen Medizinprodukteinformations- und Datenbanksystems ist bis spätestens zum 31. Dezember 2022 sicherzustellen.
 
 (2) Das Bundesinstitut für Arzneimittel und Medizinprodukte ist berechtigt, personenbezogene Daten in dem Datenbanksystem nach Absatz 1 zu verarbeiten, soweit es zur Erfüllung der Aufgaben nach Absatz 1 erforderlich ist. Die personenbezogenen Daten der Patientinnen und Patienten dürfen nur anonymisiert und, wenn dies nicht möglich ist, ausnahmsweise nur pseudonymisiert verarbeitet werden. Das Bundesinstitut für Arzneimittel und Medizinprodukte ist der für die Verarbeitung der in dem Datenbanksystem nach Absatz 1 verarbeiteten Daten Verantwortliche im Sinne des Artikels 24 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72).
 
@@ -1290,23 +1421,91 @@ Die zuständige Bundesoberbehörde hat die Aufgabe, die zuständigen Behörden, 
 
 1. zur Gewährleistung der Rückverfolgbarkeit von Produkten vorzuschreiben, dass und in welcher Form Gesundheitseinrichtungen und Angehörige der Gesundheitsberufe die einheitliche Produktidentifikation (UDI) von Produkten, die sie bezogen haben, zu speichern haben;
 
-2. die Verschreibungspflicht für Produkte vorzuschreiben, die a)die Gesundheit des Menschen auch bei bestimmungsgemäßer Anwendung unmittelbar oder mittelbar gefährden können, wenn sie ohne ärztliche oder zahnärztliche Überwachung angewendet werden, oderb)häufig in erheblichem Umfang nicht bestimmungsgemäß angewendet werden, wenn dadurch die Gesundheit von Menschen unmittelbar oder mittelbar gefährdet wird; die Gesundheit des Menschen auch bei bestimmungsgemäßer Anwendung unmittelbar oder mittelbar gefährden können, wenn sie ohne ärztliche oder zahnärztliche Überwachung angewendet werden, oder häufig in erheblichem Umfang nicht bestimmungsgemäß angewendet werden, wenn dadurch die Gesundheit von Menschen unmittelbar oder mittelbar gefährdet wird;
+2. die Verschreibungspflicht für Produkte vorzuschreiben, die
 
-3. Abgabebeschränkungen vorzuschreiben für a)verschreibungspflichtige Produkte undb)nicht verschreibungspflichtige Produkte; verschreibungspflichtige Produkte und nicht verschreibungspflichtige Produkte;
+a) die Gesundheit des Menschen auch bei bestimmungsgemäßer Anwendung unmittelbar oder mittelbar gefährden können, wenn sie ohne ärztliche oder zahnärztliche Überwachung angewendet werden, oder
+
+b) häufig in erheblichem Umfang nicht bestimmungsgemäß angewendet werden, wenn dadurch die Gesundheit von Menschen unmittelbar oder mittelbar gefährdet wird;
+
+3. Abgabebeschränkungen vorzuschreiben für
+
+a) verschreibungspflichtige Produkte und
+
+b) nicht verschreibungspflichtige Produkte;
 
 4. Vertriebswege für Produkte vorzuschreiben, soweit dies geboten ist, die erforderliche Qualität der Produkte zu erhalten oder die bei der Abgabe oder Anwendung von Produkten notwendigen Erfordernisse für die Sicherheit des Patienten, Anwenders oder Dritten zu erfüllen;
 
 5. für Betriebe oder Einrichtungen, die Produkte in Deutschland in den Verkehr bringen, auf dem Markt bereitstellen oder lagern, sowie für Personen, die diese Tätigkeiten berufsmäßig ausüben, Regelungen zu erlassen, soweit diese Regelungen geboten sind, um einen ordnungsgemäßen Betrieb und die erforderliche Qualität, Sicherheit und Leistung der Produkte sicherzustellen sowie die Sicherheit und Gesundheit der Patienten, der Anwender und Dritter nicht zu gefährden, insbesondere Regelungen für die Lagerung, den Erwerb, den Vertrieb, die Information und die Beratung sowie für die Einweisung in den Betrieb einschließlich Funktionsprüfung nach Installation und für die Anwendung der Produkte;
 
-6. Anforderungen a)an das Errichten, Betreiben, Anwenden und Instandhalten von Produkten und von sonstigen Produkten im Sinne des § 2 Absatz 2 festzulegen, Regelungen zu treffen über die Einweisung der Betreiber und Anwender, die sicherheitstechnischen Kontrollen, Funktionsprüfungen, Meldepflichten und Einzelheiten der Meldepflichten von Vorkommnissen und Risiken, das Bestandsverzeichnis und das Medizinproduktebuch sowie weitere Anforderungen festzulegen, soweit dies für das sichere Betreiben und die sichere Anwendung oder die ordnungsgemäße Instandhaltung notwendig ist,b)an die ordnungsgemäße Installation, das Betreiben und das Anwenden von Software sowie weitere Anforderungen festzulegen, soweit dies für das sichere Betreiben und die sichere Anwendung notwendig ist,c)an die sichere Aufbereitung von bestimmungsgemäß keimarm oder steril zur Anwendung kommenden Medizinprodukten festzulegen und Regelungen zu treffen aa)zu zusätzlichen Anforderungen an Aufbereiter, die Medizinprodukte mit besonders hohen Anforderungen an die Aufbereitung aufbereiten,bb)für die Zertifizierung von Aufbereitern nach Doppelbuchstabe aa,cc)zu den Anforderungen an die von der zuständigen Behörde anerkannten Konformitätsbewertungsstellen, die Zertifizierungen nach Doppelbuchstabe bb vornehmen; dies beinhaltet auch Regelungen zur Befristung der Anerkennung sowie Befugnisse der für die anerkannten Stellen zuständigen Behörde,dd)für die Gestattung der Aufbereitung nach Artikel 17 Absatz 1 der Verordnung (EU) 2017/745 und dabei auch Verpflichtungen der Hersteller nach der Verordnung (EU) 2017/745 festzulegen, die nicht gelten sollen für Einmalprodukte im Sinne des Artikels 2 Nummer 8 der Verordnung (EU) 2017/745, die aaa)innerhalb einer Gesundheitseinrichtung aufbereitet und weiterverwendet werden oderbbb)die im Auftrag einer Gesundheitseinrichtung von einem externen Aufbereiter aufbereitet werden, sofern das aufbereitete Produkt in seiner Gesamtheit an die betreffende Gesundheitseinrichtung zurückgegeben wird,d)an das Qualitätssicherungssystem beim Betreiben und Anwenden von In-vitro-Diagnostika festzulegen,e)festzulegen, über aa)die Feststellung und die Anwendung von Normen zur Qualitätssicherung, die Verfahren zur Erstellung von Richtlinien und Empfehlungen, die Anwendungsbereiche, Inhalte und Zuständigkeiten, die Beteiligung der betroffenen Kreise undbb)Umfang, Häufigkeit und Verfahren der Kontrolle sowie die Anforderungen an die für die Kontrolle zuständigen Stellen und das Verfahren ihrer Bestellung,f)festzulegen, dass die Normen, Richtlinien und Empfehlungen oder deren Fundstellen vom Bundesministerium für Gesundheit im Bundesanzeiger bekannt gemacht werden,g)zur Gewährleistung der Messsicherheit von Medizinprodukten mit Messfunktion festzulegen und diejenigen Medizinprodukte mit Messfunktion zu bestimmen, die messtechnischen Kontrollen unterliegen, und zu bestimmen, dass der Betreiber, eine geeignete Stelle oder die zuständige Behörde messtechnische Kontrollen durchzuführen hat sowie Vorschriften zu erlassen über den Umfang, die Häufigkeit und das Verfahren von messtechnischen Kontrollen, die Voraussetzungen, den Umfang und das Verfahren der Anerkennung und Überwachung mit der Durchführung messtechnischer Kontrollen betrauter Stellen sowie die Mitwirkungspflichten des Betreibers eines Medizinproduktes mit Messfunktion bei messtechnischen Kontrollen undh)festzulegen, über aa)die besonderen Anforderungen an Personen, Betriebe oder Einrichtungen, die Tätigkeiten beim Errichten, Betreiben, Anwenden und Instandhalten von Medizinprodukten und Produkten im Sinne des § 2 Absatz 2 durchführen,bb)die Zertifizierung von Personen, Betrieben oder Einrichtungen nach Doppelbuchstabe aa,cc)die Anforderungen an die von der zuständigen Behörde anerkannten Konformitätsbewertungsstellen, die Zertifizierungen nach Doppelbuchstabe bb vornehmen; dies beinhaltet auch Regelungen zur Befristung der Anerkennung sowie Befugnisse der für die anerkannten Stellen zuständigen Behörde; an das Errichten, Betreiben, Anwenden und Instandhalten von Produkten und von sonstigen Produkten im Sinne des § 2 Absatz 2 festzulegen, Regelungen zu treffen über die Einweisung der Betreiber und Anwender, die sicherheitstechnischen Kontrollen, Funktionsprüfungen, Meldepflichten und Einzelheiten der Meldepflichten von Vorkommnissen und Risiken, das Bestandsverzeichnis und das Medizinproduktebuch sowie weitere Anforderungen festzulegen, soweit dies für das sichere Betreiben und die sichere Anwendung oder die ordnungsgemäße Instandhaltung notwendig ist, an die ordnungsgemäße Installation, das Betreiben und das Anwenden von Software sowie weitere Anforderungen festzulegen, soweit dies für das sichere Betreiben und die sichere Anwendung notwendig ist, an die sichere Aufbereitung von bestimmungsgemäß keimarm oder steril zur Anwendung kommenden Medizinprodukten festzulegen und Regelungen zu treffen aa)zu zusätzlichen Anforderungen an Aufbereiter, die Medizinprodukte mit besonders hohen Anforderungen an die Aufbereitung aufbereiten,bb)für die Zertifizierung von Aufbereitern nach Doppelbuchstabe aa,cc)zu den Anforderungen an die von der zuständigen Behörde anerkannten Konformitätsbewertungsstellen, die Zertifizierungen nach Doppelbuchstabe bb vornehmen; dies beinhaltet auch Regelungen zur Befristung der Anerkennung sowie Befugnisse der für die anerkannten Stellen zuständigen Behörde,dd)für die Gestattung der Aufbereitung nach Artikel 17 Absatz 1 der Verordnung (EU) 2017/745 und dabei auch Verpflichtungen der Hersteller nach der Verordnung (EU) 2017/745 festzulegen, die nicht gelten sollen für Einmalprodukte im Sinne des Artikels 2 Nummer 8 der Verordnung (EU) 2017/745, die aaa)innerhalb einer Gesundheitseinrichtung aufbereitet und weiterverwendet werden oderbbb)die im Auftrag einer Gesundheitseinrichtung von einem externen Aufbereiter aufbereitet werden, sofern das aufbereitete Produkt in seiner Gesamtheit an die betreffende Gesundheitseinrichtung zurückgegeben wird, zu zusätzlichen Anforderungen an Aufbereiter, die Medizinprodukte mit besonders hohen Anforderungen an die Aufbereitung aufbereiten, für die Zertifizierung von Aufbereitern nach Doppelbuchstabe aa, zu den Anforderungen an die von der zuständigen Behörde anerkannten Konformitätsbewertungsstellen, die Zertifizierungen nach Doppelbuchstabe bb vornehmen; dies beinhaltet auch Regelungen zur Befristung der Anerkennung sowie Befugnisse der für die anerkannten Stellen zuständigen Behörde, für die Gestattung der Aufbereitung nach Artikel 17 Absatz 1 der Verordnung (EU) 2017/745 und dabei auch Verpflichtungen der Hersteller nach der Verordnung (EU) 2017/745 festzulegen, die nicht gelten sollen für Einmalprodukte im Sinne des Artikels 2 Nummer 8 der Verordnung (EU) 2017/745, die aaa)innerhalb einer Gesundheitseinrichtung aufbereitet und weiterverwendet werden oderbbb)die im Auftrag einer Gesundheitseinrichtung von einem externen Aufbereiter aufbereitet werden, sofern das aufbereitete Produkt in seiner Gesamtheit an die betreffende Gesundheitseinrichtung zurückgegeben wird, innerhalb einer Gesundheitseinrichtung aufbereitet und weiterverwendet werden oder die im Auftrag einer Gesundheitseinrichtung von einem externen Aufbereiter aufbereitet werden, sofern das aufbereitete Produkt in seiner Gesamtheit an die betreffende Gesundheitseinrichtung zurückgegeben wird, an das Qualitätssicherungssystem beim Betreiben und Anwenden von In-vitro-Diagnostika festzulegen, festzulegen, über aa)die Feststellung und die Anwendung von Normen zur Qualitätssicherung, die Verfahren zur Erstellung von Richtlinien und Empfehlungen, die Anwendungsbereiche, Inhalte und Zuständigkeiten, die Beteiligung der betroffenen Kreise undbb)Umfang, Häufigkeit und Verfahren der Kontrolle sowie die Anforderungen an die für die Kontrolle zuständigen Stellen und das Verfahren ihrer Bestellung, die Feststellung und die Anwendung von Normen zur Qualitätssicherung, die Verfahren zur Erstellung von Richtlinien und Empfehlungen, die Anwendungsbereiche, Inhalte und Zuständigkeiten, die Beteiligung der betroffenen Kreise und Umfang, Häufigkeit und Verfahren der Kontrolle sowie die Anforderungen an die für die Kontrolle zuständigen Stellen und das Verfahren ihrer Bestellung, festzulegen, dass die Normen, Richtlinien und Empfehlungen oder deren Fundstellen vom Bundesministerium für Gesundheit im Bundesanzeiger bekannt gemacht werden, zur Gewährleistung der Messsicherheit von Medizinprodukten mit Messfunktion festzulegen und diejenigen Medizinprodukte mit Messfunktion zu bestimmen, die messtechnischen Kontrollen unterliegen, und zu bestimmen, dass der Betreiber, eine geeignete Stelle oder die zuständige Behörde messtechnische Kontrollen durchzuführen hat sowie Vorschriften zu erlassen über den Umfang, die Häufigkeit und das Verfahren von messtechnischen Kontrollen, die Voraussetzungen, den Umfang und das Verfahren der Anerkennung und Überwachung mit der Durchführung messtechnischer Kontrollen betrauter Stellen sowie die Mitwirkungspflichten des Betreibers eines Medizinproduktes mit Messfunktion bei messtechnischen Kontrollen und festzulegen, über aa)die besonderen Anforderungen an Personen, Betriebe oder Einrichtungen, die Tätigkeiten beim Errichten, Betreiben, Anwenden und Instandhalten von Medizinprodukten und Produkten im Sinne des § 2 Absatz 2 durchführen,bb)die Zertifizierung von Personen, Betrieben oder Einrichtungen nach Doppelbuchstabe aa,cc)die Anforderungen an die von der zuständigen Behörde anerkannten Konformitätsbewertungsstellen, die Zertifizierungen nach Doppelbuchstabe bb vornehmen; dies beinhaltet auch Regelungen zur Befristung der Anerkennung sowie Befugnisse der für die anerkannten Stellen zuständigen Behörde; die besonderen Anforderungen an Personen, Betriebe oder Einrichtungen, die Tätigkeiten beim Errichten, Betreiben, Anwenden und Instandhalten von Medizinprodukten und Produkten im Sinne des § 2 Absatz 2 durchführen, die Zertifizierung von Personen, Betrieben oder Einrichtungen nach Doppelbuchstabe aa, die Anforderungen an die von der zuständigen Behörde anerkannten Konformitätsbewertungsstellen, die Zertifizierungen nach Doppelbuchstabe bb vornehmen; dies beinhaltet auch Regelungen zur Befristung der Anerkennung sowie Befugnisse der für die anerkannten Stellen zuständigen Behörde;
+6. Anforderungen
 
-7. Regelungen zu treffen über a)das Verfahren für Meldungen von mutmaßlichen schwerwiegenden Vorkommnissen der Angehörigen der Gesundheitsberufe, der Anwender, Betreiber und Patienten, einschließlich der Meldewege und Meldefristen, der Melde-, Berichts-, Aufzeichnungs-, Aufbewahrungs- und Mitwirkungspflichten,b)die Unterrichtungs- und Informationspflichten, den Informationsaustausch zwischen den zuständigen Behörden des Bundes und der Länder im Zusammenhang mit Meldungen über schwerwiegende Vorkommnisse, mutmaßlich schwerwiegende Vorkommnisse, Sicherheitskorrekturmaßnahmen im Feld und von sonstigen Erkenntnissen über Sicherheitsmängel von Produkten, einschließlich der Informationsmittel und -wege sowie Informationen zur Erreichbarkeit der zuständigen Behörden im Vigilanzbereich undc)die Verarbeitung und den Zugang zu personenbezogenen Daten im Zusammenhang mit einem mutmaßlichen schwerwiegenden Vorkommnis, einem schwerwiegenden Vorkommnis oder einem unerwünschten Ereignis soweit dies für die Risikobewertung und Gefahrenabwehr durch die zuständigen Behörden erforderlich ist; das Verfahren für Meldungen von mutmaßlichen schwerwiegenden Vorkommnissen der Angehörigen der Gesundheitsberufe, der Anwender, Betreiber und Patienten, einschließlich der Meldewege und Meldefristen, der Melde-, Berichts-, Aufzeichnungs-, Aufbewahrungs- und Mitwirkungspflichten, die Unterrichtungs- und Informationspflichten, den Informationsaustausch zwischen den zuständigen Behörden des Bundes und der Länder im Zusammenhang mit Meldungen über schwerwiegende Vorkommnisse, mutmaßlich schwerwiegende Vorkommnisse, Sicherheitskorrekturmaßnahmen im Feld und von sonstigen Erkenntnissen über Sicherheitsmängel von Produkten, einschließlich der Informationsmittel und -wege sowie Informationen zur Erreichbarkeit der zuständigen Behörden im Vigilanzbereich und die Verarbeitung und den Zugang zu personenbezogenen Daten im Zusammenhang mit einem mutmaßlichen schwerwiegenden Vorkommnis, einem schwerwiegenden Vorkommnis oder einem unerwünschten Ereignis soweit dies für die Risikobewertung und Gefahrenabwehr durch die zuständigen Behörden erforderlich ist;
+a) an das Errichten, Betreiben, Anwenden und Instandhalten von Produkten und von sonstigen Produkten im Sinne des § 2 Absatz 2 festzulegen, Regelungen zu treffen über die Einweisung der Betreiber und Anwender, die sicherheitstechnischen Kontrollen, Funktionsprüfungen, Meldepflichten und Einzelheiten der Meldepflichten von Vorkommnissen und Risiken, das Bestandsverzeichnis und das Medizinproduktebuch sowie weitere Anforderungen festzulegen, soweit dies für das sichere Betreiben und die sichere Anwendung oder die ordnungsgemäße Instandhaltung notwendig ist,
 
-8. zur Gewährleistung einer ordnungsgemäßen Verarbeitung von Daten nach § 86 Absatz 1 und 2 durch Rechtsverordnung nähere Regelungen zu treffen über a)den Aufbau, die Struktur, den Betrieb und die Aufgaben des Deutschen Medizinprodukteinformations- und Datenbanksystems, auch im Zusammenwirken mit der Europäischen Datenbank für Medizinprodukte,b)die Art, den Umfang und die Anforderungen an die nach § 86 Absatz 2 im Deutschen Medizinprodukteinformations- und Datenbanksystem zu meldenden und verarbeitenden Daten,c)die Dauer der Aufbewahrung verarbeiteter Daten,d)die Bereitstellung von Daten für nichtöffentliche Stellen unter Wahrung von Betriebs- und Geschäftsgeheimnissen, einschließlich der von diesen zu entrichtenden Entgelte,e)die Bereitstellung von Daten für die Öffentlichkeit unter Wahrung von Betriebs- und Geschäftsgeheimnissen,f)die Bereitstellung von Daten für den Gemeinsamen Bundesausschuss undg)die Bereitstellung von Daten für Angehörige der Gesundheitsberufe unter Wahrung von Betriebs- und Geschäftsgeheimnissen; den Aufbau, die Struktur, den Betrieb und die Aufgaben des Deutschen Medizinprodukteinformations- und Datenbanksystems, auch im Zusammenwirken mit der Europäischen Datenbank für Medizinprodukte, die Art, den Umfang und die Anforderungen an die nach § 86 Absatz 2 im Deutschen Medizinprodukteinformations- und Datenbanksystem zu meldenden und verarbeitenden Daten, die Dauer der Aufbewahrung verarbeiteter Daten, die Bereitstellung von Daten für nichtöffentliche Stellen unter Wahrung von Betriebs- und Geschäftsgeheimnissen, einschließlich der von diesen zu entrichtenden Entgelte, die Bereitstellung von Daten für die Öffentlichkeit unter Wahrung von Betriebs- und Geschäftsgeheimnissen, die Bereitstellung von Daten für den Gemeinsamen Bundesausschuss und die Bereitstellung von Daten für Angehörige der Gesundheitsberufe unter Wahrung von Betriebs- und Geschäftsgeheimnissen;
+b) an die ordnungsgemäße Installation, das Betreiben und das Anwenden von Software sowie weitere Anforderungen festzulegen, soweit dies für das sichere Betreiben und die sichere Anwendung notwendig ist,
+
+c) an die sichere Aufbereitung von bestimmungsgemäß keimarm oder steril zur Anwendung kommenden Medizinprodukten festzulegen und Regelungen zu treffen
+
+aa) zu zusätzlichen Anforderungen an Aufbereiter, die Medizinprodukte mit besonders hohen Anforderungen an die Aufbereitung aufbereiten,
+
+bb) für die Zertifizierung von Aufbereitern nach Doppelbuchstabe aa,
+
+cc) zu den Anforderungen an die von der zuständigen Behörde anerkannten Konformitätsbewertungsstellen, die Zertifizierungen nach Doppelbuchstabe bb vornehmen; dies beinhaltet auch Regelungen zur Befristung der Anerkennung sowie Befugnisse der für die anerkannten Stellen zuständigen Behörde,
+
+dd) für die Gestattung der Aufbereitung nach Artikel 17 Absatz 1 der Verordnung (EU) 2017/745 und dabei auch Verpflichtungen der Hersteller nach der Verordnung (EU) 2017/745 festzulegen, die nicht gelten sollen für Einmalprodukte im Sinne des Artikels 2 Nummer 8 der Verordnung (EU) 2017/745, die
+
+aaa) innerhalb einer Gesundheitseinrichtung aufbereitet und weiterverwendet werden oder
+
+bbb) die im Auftrag einer Gesundheitseinrichtung von einem externen Aufbereiter aufbereitet werden, sofern das aufbereitete Produkt in seiner Gesamtheit an die betreffende Gesundheitseinrichtung zurückgegeben wird,
+
+d) an das Qualitätssicherungssystem beim Betreiben und Anwenden von In-vitro-Diagnostika festzulegen,
+
+e) festzulegen, über
+
+aa) die Feststellung und die Anwendung von Normen zur Qualitätssicherung, die Verfahren zur Erstellung von Richtlinien und Empfehlungen, die Anwendungsbereiche, Inhalte und Zuständigkeiten, die Beteiligung der betroffenen Kreise und
+
+bb) Umfang, Häufigkeit und Verfahren der Kontrolle sowie die Anforderungen an die für die Kontrolle zuständigen Stellen und das Verfahren ihrer Bestellung,
+
+f) festzulegen, dass die Normen, Richtlinien und Empfehlungen oder deren Fundstellen vom Bundesministerium für Gesundheit im Bundesanzeiger bekannt gemacht werden,
+
+g) zur Gewährleistung der Messsicherheit von Medizinprodukten mit Messfunktion festzulegen und diejenigen Medizinprodukte mit Messfunktion zu bestimmen, die messtechnischen Kontrollen unterliegen, und zu bestimmen, dass der Betreiber, eine geeignete Stelle oder die zuständige Behörde messtechnische Kontrollen durchzuführen hat sowie Vorschriften zu erlassen über den Umfang, die Häufigkeit und das Verfahren von messtechnischen Kontrollen, die Voraussetzungen, den Umfang und das Verfahren der Anerkennung und Überwachung mit der Durchführung messtechnischer Kontrollen betrauter Stellen sowie die Mitwirkungspflichten des Betreibers eines Medizinproduktes mit Messfunktion bei messtechnischen Kontrollen und
+
+h) festzulegen, über
+
+aa) die besonderen Anforderungen an Personen, Betriebe oder Einrichtungen, die Tätigkeiten beim Errichten, Betreiben, Anwenden und Instandhalten von Medizinprodukten und Produkten im Sinne des § 2 Absatz 2 durchführen,
+
+bb) die Zertifizierung von Personen, Betrieben oder Einrichtungen nach Doppelbuchstabe aa,
+
+cc) die Anforderungen an die von der zuständigen Behörde anerkannten Konformitätsbewertungsstellen, die Zertifizierungen nach Doppelbuchstabe bb vornehmen; dies beinhaltet auch Regelungen zur Befristung der Anerkennung sowie Befugnisse der für die anerkannten Stellen zuständigen Behörde;
+
+7. Regelungen zu treffen über
+
+a) das Verfahren für Meldungen von mutmaßlichen schwerwiegenden Vorkommnissen der Angehörigen der Gesundheitsberufe, der Anwender, Betreiber und Patienten, einschließlich der Meldewege und Meldefristen, der Melde-, Berichts-, Aufzeichnungs-, Aufbewahrungs- und Mitwirkungspflichten,
+
+b) die Unterrichtungs- und Informationspflichten, den Informationsaustausch zwischen den zuständigen Behörden des Bundes und der Länder im Zusammenhang mit Meldungen über schwerwiegende Vorkommnisse, mutmaßlich schwerwiegende Vorkommnisse, Sicherheitskorrekturmaßnahmen im Feld und von sonstigen Erkenntnissen über Sicherheitsmängel von Produkten, einschließlich der Informationsmittel und -wege sowie Informationen zur Erreichbarkeit der zuständigen Behörden im Vigilanzbereich und
+
+c) die Verarbeitung und den Zugang zu personenbezogenen Daten im Zusammenhang mit einem mutmaßlichen schwerwiegenden Vorkommnis, einem schwerwiegenden Vorkommnis oder einem unerwünschten Ereignis soweit dies für die Risikobewertung und Gefahrenabwehr durch die zuständigen Behörden erforderlich ist;
+
+8. zur Gewährleistung einer ordnungsgemäßen Verarbeitung von Daten nach § 86 Absatz 1 und 2 durch Rechtsverordnung nähere Regelungen zu treffen über
+
+a) den Aufbau, die Struktur, den Betrieb und die Aufgaben des Deutschen Medizinprodukteinformations- und Datenbanksystems, auch im Zusammenwirken mit der Europäischen Datenbank für Medizinprodukte,
+
+b) die Art, den Umfang und die Anforderungen an die nach § 86 Absatz 2 im Deutschen Medizinprodukteinformations- und Datenbanksystem zu meldenden und verarbeitenden Daten,
+
+c) die Dauer der Aufbewahrung verarbeiteter Daten,
+
+d) die Bereitstellung von Daten für nichtöffentliche Stellen unter Wahrung von Betriebs- und Geschäftsgeheimnissen, einschließlich der von diesen zu entrichtenden Entgelte,
+
+e) die Bereitstellung von Daten für die Öffentlichkeit unter Wahrung von Betriebs- und Geschäftsgeheimnissen,
+
+f) die Bereitstellung von Daten für den Gemeinsamen Bundesausschuss und
+
+g) die Bereitstellung von Daten für Angehörige der Gesundheitsberufe unter Wahrung von Betriebs- und Geschäftsgeheimnissen;
 
 9. festzulegen, dass Händler, die Produkte auf dem deutschen Markt bereitstellen, dies vor Aufnahme ihrer Tätigkeit bei der zuständigen Behörde anzuzeigen haben, sowie Inhalt und Form der Anzeige zu regeln;
 
 10. vorzuschreiben, dass die in Artikel 5 Absatz 5 Buchstabe g der Verordnung (EU) 2017/746 festgelegten Dokumentationspflichten für Gesundheitseinrichtungen, die In-vitro-Diagnostika zur Eigenverwendung herstellen, auch bei der Herstellung von In-vitro-Diagnostika, die nach Anhang VIII zu der Verordnung (EU) 2017/746 in die Klasse A, B oder C eingestuft sind, anzuwenden sind.
+
+Die Rechtsverordnungen nach Satz 1 Nummer 2 bis 4 können ohne Zustimmung des Bundesrates erlassen werden, wenn unvorhergesehene gesundheitliche Gefährdungen dies erfordern.
 
 (2) Das Bundesministerium für Gesundheit wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit, soweit Fragen des Schutzes vor ionisierender oder nichtionisierender Strahlung betroffen sind, durch Rechtsverordnung mit Zustimmung des Bundesrates aus Gründen des Schutzes der Gesundheit und der Sicherheit von Patientinnen und Patienten, Anwendern oder anderen Personen oder im Interesse der öffentlichen Gesundheit das Inverkehrbringen, die Inbetriebnahme oder die Bereitstellung von einem potentiell risikobehafteten Produkt oder einer speziellen Kategorie oder Gruppe von potentiell risikobehafteten Produkten zu verbieten, zu beschränken oder besonderen Bedingungen zu unterwerfen.
 
@@ -1319,6 +1518,8 @@ Die zuständige Bundesoberbehörde hat die Aufgabe, die zuständigen Behörden, 
 ### § 89 — Allgemeine Verwaltungsvorschriften
 
 Die Bundesregierung erlässt mit Zustimmung des Bundesrates die zur Durchführung dieses Gesetzes erforderlichen allgemeinen Verwaltungsvorschriften, insbesondere zur Durchführung und Qualitätssicherung der Überwachung, zur Sachkenntnis der mit der Überwachung beauftragten Personen, zur Ausstattung, zum Informationsaustausch und zur Zusammenarbeit der Behörden.
+
+> (+++ § 89: Inkraft gem. Art. 17 Abs. 1 Satz 2 G v. 28.4.2020 I 960 idF d. Art. 15 Abs. 2 Nr. 1 G v. 19.5.2020 I 1018 mWv 26.5.2021 +++) (+++ § 89: Zur Anwendung d. Kap. 7 vgl. § 99 Abs. 1 Eingangssatz iVm Abs. 1 Nr. 6 +++)
 
 ## Kapitel 8: Sondervorschriften für den Bereich der Bundeswehr und den Zivil- und Katastrophenschutz
 
@@ -1390,7 +1591,13 @@ Die Bundesregierung erlässt mit Zustimmung des Bundesrates die zur Durchführun
 
 (7) Mit Freiheitsstrafe von einem Jahr bis zu zehn Jahren wird bestraft, wer
 
-1. durch eine in den Absätze 1 bis 4 oder 5 bezeichnete Handlung a)die Gesundheit einer großen Zahl von Menschen gefährdet,b)einen anderen in die Gefahr des Todes oder einer schweren Schädigung an Körper oder Gesundheit bringt oderc)aus grobem Eigennutz für sich oder einen anderen Vermögensvorteile großen Ausmaßes erlangt oder die Gesundheit einer großen Zahl von Menschen gefährdet, einen anderen in die Gefahr des Todes oder einer schweren Schädigung an Körper oder Gesundheit bringt oder aus grobem Eigennutz für sich oder einen anderen Vermögensvorteile großen Ausmaßes erlangt oder
+1. durch eine in den Absätze 1 bis 4 oder 5 bezeichnete Handlung
+
+a) die Gesundheit einer großen Zahl von Menschen gefährdet,
+
+b) einen anderen in die Gefahr des Todes oder einer schweren Schädigung an Körper oder Gesundheit bringt oder
+
+c) aus grobem Eigennutz für sich oder einen anderen Vermögensvorteile großen Ausmaßes erlangt oder
 
 2. in den Fällen des Absatzes 1 Nummer 3 gewerbsmäßig oder als Mitglied einer Bande handelt, die sich zur fortgesetzten Begehung solcher Taten verbunden hat.
 
@@ -1552,6 +1759,8 @@ Gegenstände, auf die sich eine Straftat nach § 92 oder § 93 oder eine Ordnung
 
 (3) Ist eine Mitteilung der Europäischen Kommission nach Artikel 34 Absatz 3 der Verordnung (EU) 2017/745 nicht bis zu dem in Artikel 113 Absatz 3 Buchstabe a der Verordnung (EU) 2017/746 genannten Datum erfolgt, teilt das Bundesministerium für Gesundheit mit, wie die in Artikel 113 Absatz 3 Buchstabe a der Verordnung (EU) 2017/746 genannten Pflichten im Zusammenhang mit EUDAMED zu erfüllen sind. Die Mitteilung nach Satz 1 erfolgt durch Bekanntmachung, die im Bundesanzeiger veröffentlicht wird.
 
+> (+++ § 96a Abs. 1: Zur Geltung vgl. § 97a Abs. 1 Satz 1 Nr. 1 +++) (+++ § 96a Abs. 2: Zur Geltung vgl. § 97a Abs. 1 Satz 1 Nr. 2 +++)
+
 ### § 97 — Regelungen für den Fall fehlender Funktionalität der Europäischen Datenbank für Medizinprodukte nach Artikel 33 der Verordnung (EU) 2017/745
 
 (1) Ist eine Mitteilung der Europäischen Kommission nach Artikel 34 Absatz 3 der Verordnung (EU) 2017/745 nicht bis zum 26. Mai 2021 im Amtsblatt der Europäischen Union veröffentlicht worden, gilt
@@ -1560,13 +1769,19 @@ Gegenstände, auf die sich eine Straftat nach § 92 oder § 93 oder eine Ordnung
 
 2. in Bezug auf Artikel 56 Absatz 5 der Verordnung (EU) 2017/745 § 96 Absatz 2.
 
+Das Bundesministerium für Gesundheit teilt mit, wie die verschiedenen in Artikel 123 Absatz 3 Buchstabe d der Verordnung (EU) 2017/745 genannten und im Zusammenhang mit Eudamed stehenden Pflichten und Anforderungen bis zu dem späteren der in Artikel 123 Absatz 3 Buchstabe d genannten Daten wahrgenommen werden sollen. Die Mitteilung nach Satz 2 erfolgt durch Bekanntmachung, die im Bundesanzeiger veröffentlicht wird.
+
 (2) Sind einzelne elektronische Systeme, die nach Artikel 33 Absatz 2 der Verordnung (EU) 2017/745 Bestandteil von Eudamed sind, voll funktionsfähig, ohne dass eine Mitteilung der Europäischen Kommission nach Artikel 34 Absatz 3 der Verordnung (EU) 2017/745 im Amtsblatt der Europäischen Union veröffentlicht wurde, kann das Bundesministerium für Gesundheit durch Bekanntmachung, die im Bundesanzeiger veröffentlicht wird,
 
 1. feststellen, dass die volle Funktionsfähigkeit eines elektronischen Systems, das Bestandteil von Eudamed ist, oder mehrerer solcher elektronischen Systeme gegeben ist;
 
 2. im Falle der Feststellung der vollen Funktionsfähigkeit der elektronischen Systeme nach Artikel 33 Absatz 2 Buchstabe a und b der Verordnung (EU) 2017/745 mitteilen, dass Hersteller bis zu dem in Artikel 123 Absatz 3 Buchstabe e der Verordnung (EU) 2017/745 genannten Datum die Anforderungen nach § 96 Absatz 1 auch dadurch erfüllen können, dass sie die Registrierung von Produkten nach Artikel 29 der Verordnung (EU) 2017/745 vornehmen;
 
-3. im Falle der Feststellung der vollen Funktionsfähigkeit des elektronischen Systems nach Artikel 33 Absatz 2 Buchstabe d der Verordnung (EU) 2017/745 mitteilen, dass a)Benannte Stellen bis zu dem in Artikel 123 Absatz 3 Buchstabe e der Verordnung (EU) 2017/745 genannten Datum die Anforderungen nach § 96 Absatz 2 auch dadurch erfüllen können, dass sie die Anforderungen nach Artikel 56 Absatz 5 der Verordnung (EU) 2017/745 erfüllen;b)die in Artikel 123 Absatz 3 Buchstabe d der Verordnung (EU) 2017/745 genannten, im Zusammenhang mit dem elektronischen System nach Artikel 33 Absatz 2 Buchstabe d der Verordnung (EU) 2017/745 stehenden Pflichten und Anforderungen abweichend von der Mitteilung nach Absatz 1 Satz 2 über dieses elektronische System erfüllt werden können; Benannte Stellen bis zu dem in Artikel 123 Absatz 3 Buchstabe e der Verordnung (EU) 2017/745 genannten Datum die Anforderungen nach § 96 Absatz 2 auch dadurch erfüllen können, dass sie die Anforderungen nach Artikel 56 Absatz 5 der Verordnung (EU) 2017/745 erfüllen; die in Artikel 123 Absatz 3 Buchstabe d der Verordnung (EU) 2017/745 genannten, im Zusammenhang mit dem elektronischen System nach Artikel 33 Absatz 2 Buchstabe d der Verordnung (EU) 2017/745 stehenden Pflichten und Anforderungen abweichend von der Mitteilung nach Absatz 1 Satz 2 über dieses elektronische System erfüllt werden können;
+3. im Falle der Feststellung der vollen Funktionsfähigkeit des elektronischen Systems nach Artikel 33 Absatz 2 Buchstabe d der Verordnung (EU) 2017/745 mitteilen, dass
+
+a) Benannte Stellen bis zu dem in Artikel 123 Absatz 3 Buchstabe e der Verordnung (EU) 2017/745 genannten Datum die Anforderungen nach § 96 Absatz 2 auch dadurch erfüllen können, dass sie die Anforderungen nach Artikel 56 Absatz 5 der Verordnung (EU) 2017/745 erfüllen;
+
+b) die in Artikel 123 Absatz 3 Buchstabe d der Verordnung (EU) 2017/745 genannten, im Zusammenhang mit dem elektronischen System nach Artikel 33 Absatz 2 Buchstabe d der Verordnung (EU) 2017/745 stehenden Pflichten und Anforderungen abweichend von der Mitteilung nach Absatz 1 Satz 2 über dieses elektronische System erfüllt werden können;
 
 4. im Falle der Feststellung der vollen Funktionsfähigkeit eines oder mehrerer der übrigen elektronischen Systeme, die nach Artikel 33 Absatz 2 der Verordnung (EU) 2017/745 Bestandteil von Eudamed sind, mitteilen, dass die übrigen in Artikel 123 Absatz 3 Buchstabe d der Verordnung (EU) 2017/745 genannten, mit dem jeweiligen elektronischen System in Zusammenhang stehenden Pflichten und Anforderungen abweichend von der Mitteilung nach Absatz 1 Satz 2 über das jeweilige elektronische System zu erfüllen sind.
 
@@ -1578,13 +1793,19 @@ Gegenstände, auf die sich eine Straftat nach § 92 oder § 93 oder eine Ordnung
 
 2. in Bezug auf Artikel 51 Absatz 5 der Verordnung (EU) 2017/746 § 96a Absatz 2.
 
+Das Bundesministerium für Gesundheit teilt mit, wie die verschiedenen in Artikel 113 Absatz 3 Buchstabe f der Verordnung (EU) 2017/746 genannten und im Zusammenhang mit EUDAMED stehenden Pflichten und Anforderungen bis zu dem späteren der in Artikel 113 Absatz 3 Buchstabe f der Verordnung(EU) 2017/746 genannten Daten wahrgenommen werden sollen. Die Mitteilung nach Satz 2 erfolgt durch Bekanntmachung, die im Bundesanzeiger veröffentlicht wird.
+
 (2) Sind einzelne elektronische Systeme, die nach Artikel 30 Absatz 2 der Verordnung (EU) 2017/746 Bestandteil von EUDAMED sind, voll funktionsfähig, ohne dass eine Mitteilung der Europäischen Kommission nach Artikel 34 Absatz 3 der Verordnung (EU) 2017/745 im Amtsblatt der Europäischen Union veröffentlicht wurde, kann das Bundesministerium für Gesundheit durch Bekanntmachung, die im Bundesanzeiger veröffentlicht wird,
 
 1. feststellen, dass die volle Funktionsfähigkeit eines elektronischen Systems, das Bestandteil von EUDAMED ist, oder mehrerer solcher elektronischen Systeme gegeben ist;
 
 2. im Falle der Feststellung der vollen Funktionsfähigkeit der elektronischen Systeme nach Artikel 30 Absatz 2 Buchstabe a und b der Verordnung (EU) 2017/746 mitteilen, dass Hersteller bis zu dem in Artikel 113 Absatz 3 Buchstabe a der Verordnung (EU) 2017/746 genannten Datum die Anforderungen nach § 96a Absatz 1 auch dadurch erfüllen können, dass sie die Registrierung von Produkten nach Artikel 26 der Verordnung (EU) 2017/746 vornehmen;
 
-3. im Falle der Feststellung der vollen Funktionsfähigkeit des elektronischen Systems nach Artikel 30 Absatz 2 Buchstabe d der Verordnung (EU) 2017/746 mitteilen, dass a)Benannte Stellen bis zu dem in Artikel 113 Absatz 3 Buchstabe a der Verordnung (EU) 2017/746 genannten Datum die Anforderungen nach § 96a Absatz 2 auch dadurch erfüllen können, dass sie die Anforderungen nach Artikel 51 Absatz 5 der Verordnung (EU) 2017/746 erfüllen;b)die in Artikel 113 Absatz 3 Buchstabe f der Verordnung (EU) 2017/746 genannten, im Zusammenhang mit dem elektronischen System nach Artikel 30 Absatz 2 Buchstabe d der Verordnung (EU) 2017/746 stehenden Pflichten und Anforderungen abweichend von der Mitteilung nach Absatz 1 Satz 2 über dieses elektronische System erfüllt werden können; Benannte Stellen bis zu dem in Artikel 113 Absatz 3 Buchstabe a der Verordnung (EU) 2017/746 genannten Datum die Anforderungen nach § 96a Absatz 2 auch dadurch erfüllen können, dass sie die Anforderungen nach Artikel 51 Absatz 5 der Verordnung (EU) 2017/746 erfüllen; die in Artikel 113 Absatz 3 Buchstabe f der Verordnung (EU) 2017/746 genannten, im Zusammenhang mit dem elektronischen System nach Artikel 30 Absatz 2 Buchstabe d der Verordnung (EU) 2017/746 stehenden Pflichten und Anforderungen abweichend von der Mitteilung nach Absatz 1 Satz 2 über dieses elektronische System erfüllt werden können;
+3. im Falle der Feststellung der vollen Funktionsfähigkeit des elektronischen Systems nach Artikel 30 Absatz 2 Buchstabe d der Verordnung (EU) 2017/746 mitteilen, dass
+
+a) Benannte Stellen bis zu dem in Artikel 113 Absatz 3 Buchstabe a der Verordnung (EU) 2017/746 genannten Datum die Anforderungen nach § 96a Absatz 2 auch dadurch erfüllen können, dass sie die Anforderungen nach Artikel 51 Absatz 5 der Verordnung (EU) 2017/746 erfüllen;
+
+b) die in Artikel 113 Absatz 3 Buchstabe f der Verordnung (EU) 2017/746 genannten, im Zusammenhang mit dem elektronischen System nach Artikel 30 Absatz 2 Buchstabe d der Verordnung (EU) 2017/746 stehenden Pflichten und Anforderungen abweichend von der Mitteilung nach Absatz 1 Satz 2 über dieses elektronische System erfüllt werden können;
 
 4. im Falle der Feststellung der vollen Funktionsfähigkeit eines oder mehrerer der übrigen elektronischen Systeme, die nach Artikel 30 Absatz 2 der Verordnung (EU) 2017/746 Bestandteil von EUDAMED sind, mitteilen, dass die übrigen in Artikel 113 Absatz 3 Buchstabe f der Verordnung (EU) 2017/746 genannten, mit dem jeweiligen elektronischen System in Zusammenhang stehenden Pflichten und Anforderungen abweichend von der Mitteilung nach Absatz 1 Satz 2 über das jeweilige elektronische System zu erfüllen sind.
 
@@ -1613,6 +1834,8 @@ Soweit das Deutsche Medizinprodukteinformations- und Datenbanksystem nach § 86 
 1. die Einhaltung der Verpflichtungen einer Benannten Stelle nach Artikel 120 Absatz 3e der Verordnung (EU) 2017/745 und
 
 2. die Einhaltung der Kriterien des Anhangs 8 der Richtlinie 90/385/EWG und des Anhangs XI der Richtlinie 93/42/EWG durch die Benannte Stelle, die die Verpflichtungen nach Artikel 120 Absatz 3e der Verordnung (EU) 2017/745 zu erfüllen hat.
+
+§ 15 Absatz 2 Satz 2 bis 6 des Medizinproduktegesetzes in der bis einschließlich 25. Mai 2021 geltenden Fassung ist bis zum Ablauf der in Artikel 120 Absatz 3a und 3b der Verordnung (EU) 2017/745 festgelegten Fristen entsprechend anzuwenden.
 
 (3) Klinische Prüfungen von Medizinprodukten, für die jeweils in der Zeit vom 20. März 2010 bis einschließlich 25. Mai 2021 die zuständige Ethik-Kommission nach § 22 des Medizinproduktegesetzes eine zustimmende Bewertung und die zuständige Bundesoberbehörde eine Genehmigung nach § 22a oder eine Befreiung von der Genehmigungspflicht nach § 20 Absatz 1 Satz 2 des Medizinproduktegesetzes in Verbindung mit § 7 Absatz 3 der Verordnung über klinische Prüfungen von Medizinprodukten vom 10. Mai 2010 (BGBl. I S. 555) in der jeweils geltenden Fassung erteilt haben, gelten als eingeleitet im Sinne von Artikel 120 Absatz 11 der Verordnung (EU) 2017/745. Unbeschadet des Artikels 120 Absatz 11 Satz 2 der Verordnung (EU) 2017/745 sind für klinische Prüfungen nach Satz 1 die Vorschriften des Medizinproduktegesetzes in der jeweils am 25. Mai 2021 geltenden Fassung weiter anzuwenden. Dies gilt auch für die Medizinprodukte-Gebührenverordnung vom 27. März 2002 (BGBl. I S. 1228), sofern nicht durch Rechtsverordnung nach § 87 Absatz 2 etwas anderes bestimmt wird.
 
@@ -1649,6 +1872,8 @@ Soweit das Deutsche Medizinprodukteinformations- und Datenbanksystem nach § 86 
 2. die Einhaltung der Kriterien des Anhangs IX der Richtlinie 98/79/EG durch die Benannte Stelle, die die Verpflichtungen nach Artikel 110 Absatz 3e der Verordnung (EU) 2017/746 zu erfüllen hat, und
 
 3. die Einhaltung der Verpflichtungen eines nach § 15 Absatz 5 des Medizinproduktegesetzes in der bis einschließlich 25. Mai 2021 geltenden Fassung anerkannten Prüflaboratoriums für In-vitro-Diagnostika.
+
+§ 15 Absatz 2 Satz 2 bis 5 und Absatz 5 Satz 4 des Medizinproduktegesetzes in der bis einschließlich 25. Mai 2021 geltenden Fassung ist bis zum Ablauf der in Artikel 110 Absatz 3a und 3b der Verordnung (EU) 2017/746 festgelegten Fristen entsprechend anzuwenden.
 
 (3) Vor dem 26. Mai 2022 begonnene Leistungsbewertungsprüfungen nach § 24 des Medizinproduktegesetzes in der bis einschließlich 25. Mai 2021 geltenden Fassung dürfen auf der Grundlage der bis einschließlich 25. Mai 2022 für sie geltenden Vorschriften als Leistungsstudien gemäß Artikel 2 Nummer 42 der Verordnung (EU) 2017/746 weiter durchgeführt werden. Begonnen im Sinne von Satz 1 ist eine Leistungsbewertungsprüfung, wenn nach Vorliegen aller Voraussetzungen für den Beginn der Leistungsbewertungsprüfung der erste Prüfungsteilnehmer in die Teilnahme an der Leistungsbewertungsprüfung eingewilligt hat.
 

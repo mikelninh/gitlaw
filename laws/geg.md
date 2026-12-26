@@ -1,8 +1,9 @@
-# Gesetz zur Einsparung von Energie und zur Nutzung erneuerbarer Energien zur Wärme- und Kälteerzeugung in Gebäuden
+# Gesetz zur Einsparung von Energie und zur Modernisierung der Wärmeversorgung in Gebäuden
 
 **Abkürzung:** GEG
 **Ausfertigungsdatum:** 2020-08-08
-**Stand:** Zuletzt geändert durch Art. 3 G v. 9.1.2026 I Nr. 4
+**Stand:** Zuletzt geändert durch Art. 4 G v. 23.7.2026 I Nr. 226
+**Hinweis:** Die §§ 60b u. 60c treten gem. Art. 6 Abs. 2 G v. 16.10.2023 I Nr. 280 am 1.10.2024 in Kraft
 
 ---
 
@@ -26,6 +27,8 @@
 
 2. deren Anlagen und Einrichtungen der Heizungs-, Kühl-, Raumluft- und Beleuchtungstechnik sowie der Warmwasserversorgung.
 
+Der Energieeinsatz für Produktionsprozesse in Gebäuden ist nicht Gegenstand dieses Gesetzes.
+
 (2) Mit Ausnahme der §§ 74 bis 78 ist dieses Gesetz nicht anzuwenden auf
 
 1. Betriebsgebäude, die überwiegend zur Aufzucht oder zur Haltung von Tieren genutzt werden,
@@ -42,9 +45,17 @@
 
 7. Gebäude, die dem Gottesdienst oder anderen religiösen Zwecken gewidmet sind,
 
-8. Wohngebäude, die a)für eine Nutzungsdauer von weniger als vier Monaten jährlich bestimmt sind oderb)für eine begrenzte jährliche Nutzungsdauer bestimmt sind und deren zu erwartender Energieverbrauch für die begrenzte jährliche Nutzungsdauer weniger als 25 Prozent des zu erwartenden Energieverbrauchs bei ganzjähriger Nutzung beträgt, und für eine Nutzungsdauer von weniger als vier Monaten jährlich bestimmt sind oder für eine begrenzte jährliche Nutzungsdauer bestimmt sind und deren zu erwartender Energieverbrauch für die begrenzte jährliche Nutzungsdauer weniger als 25 Prozent des zu erwartenden Energieverbrauchs bei ganzjähriger Nutzung beträgt, und
+8. Wohngebäude, die
 
-9. sonstige handwerkliche, landwirtschaftliche, gewerbliche, industrielle oder für öffentliche Zwecke genutzte Betriebsgebäude, die nach ihrer Zweckbestimmung a)auf eine Raum-Solltemperatur von weniger als 12 Grad Celsius beheizt werden oderb)jährlich weniger als vier Monate beheizt sowie jährlich weniger als zwei Monate gekühlt werden. auf eine Raum-Solltemperatur von weniger als 12 Grad Celsius beheizt werden oder jährlich weniger als vier Monate beheizt sowie jährlich weniger als zwei Monate gekühlt werden.
+a) für eine Nutzungsdauer von weniger als vier Monaten jährlich bestimmt sind oder
+
+b) für eine begrenzte jährliche Nutzungsdauer bestimmt sind und deren zu erwartender Energieverbrauch für die begrenzte jährliche Nutzungsdauer weniger als 25 Prozent des zu erwartenden Energieverbrauchs bei ganzjähriger Nutzung beträgt, und
+
+9. sonstige handwerkliche, landwirtschaftliche, gewerbliche, industrielle oder für öffentliche Zwecke genutzte Betriebsgebäude, die nach ihrer Zweckbestimmung
+
+a) auf eine Raum-Solltemperatur von weniger als 12 Grad Celsius beheizt werden oder
+
+b) jährlich weniger als vier Monate beheizt sowie jährlich weniger als zwei Monate gekühlt werden.
 
 (3) Auf Bestandteile von Anlagen der Heizungs-, Kühl- und Raumlufttechnik sowie der Warmwasserversorgung, die sich nicht im räumlichen Zusammenhang mit Gebäuden nach Absatz 1 Satz 1 Nummer 1 befinden, ist dieses Gesetz nicht anzuwenden.
 
@@ -60,7 +71,13 @@
 
 4. „beheizter Raum“ ein Raum, der nach seiner Zweckbestimmung direkt oder durch Raumverbund beheizt wird,
 
-4a. „blauer Wasserstoff“ Wasserstoff, der durch Reformation oder Pyrolyse aus Erdgas hergestellt wird und der den nach Maßgabe der Delegierten Verordnung (EU) 2021/2139 der Kommission vom 4. Juni 2021 zur Ergänzung der Verordnung (EU) 2020/852 des Europäischen Parlaments und des Rates durch Festlegung der technischen Bewertungskriterien, anhand deren bestimmt wird, unter welchen Bedingungen davon auszugehen ist, dass eine Wirtschaftstätigkeit einen wesentlichen Beitrag zum Klimaschutz oder zur Anpassung an den Klimawandel leistet, und anhand deren bestimmt wird, ob diese Wirtschaftstätigkeit erhebliche Beeinträchtigungen eines der übrigen Umweltziele vermeidet (ABl. L 442 vom 9.12.2021, S. 1), die zuletzt durch die Delegierte Verordnung (EU) 2022/1214 (ABl. L 188 vom 15.7.2022, S. 1) geändert worden ist, geltenden technischen Bewertungskriterien zum Nachweis des wesentlichen Beitrags zum Klimaschutz genügt; in Bezug auf die Verringerung von Treibhausgasemissionen (THG-Emissionen) muss danach der Mindestschwellenwert für die Einsparung der Lebenszyklus-THG-Emissionen von 73,4 Prozent gegenüber einem Vergleichswert für fossile Brennstoffe erreicht werden; gemäß der Delegierten Verordnung (EU) 2021/2139 zur Ergänzung der Verordnung (EU) 2020/852 (Taxonomieverordnung) ist diese Verringerung gegenüber einem Vergleichswert von 94 Gramm Kohlendioxidäquivalent pro Megajoule nachzuweisen, indem das entstehende Kohlendioxid abgeschieden und gespeichert oder in Produkten dauerhaft gebunden wird; für die Erfüllung der Nachweispflicht für die dauerhafte Speicherung oder Bindung des Kohlendioxids gelten die Vorgaben gemäß der Durchführungsverordnung (EU) 2018/2066 der Kommission vom 19. Dezember 2018 über die Überwachung von und die Berichterstattung über Treibhausgasemissionen gemäß der Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates und zur Änderung der Verordnung (EU) Nr. 601/2012 der Kommission (ABl. L 334 vom 31.12.2018, S. 1), die zuletzt durch die Delegierte Verordnung (EU) 2021/2139 (ABl. L 442 vom 9.12.2021, S. 1) geändert worden ist, oder entsprechende EU-Vorgaben; die Einsparungen bei den Lebenszyklus-Treibhausgasemissionen werden nach der in Artikel 28 Absatz 5 der Richtlinie (EU) 2018/2001 des Europäischen Parlaments und des Rates vom 11. Dezember 2018 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen (ABl. L 328 vom 21.12.2018, S. 82; L 139 vom 18.5.2022, S. 1) genannten Methode oder alternativ gemäß DIN EN ISO 14067:2018 (119) oder DIN EN ISO 14064-1:2018 (120) berechnet; soweit die Europäische Union in einem anderen verbindlichen Rechtsakt für die Herstellung von blauem Wasserstoff für die im Rahmen dieses Gesetzes einschlägigen Einsatzfelder andere Nachhaltigkeitsanforderungen vorgibt, sind diese anzuwenden,
+4a. „Bioöl“ ein Heizöl, das hergestellt wird
+
+a) aus der Veresterung von Biomasse zu Fettsäuremethylester oder
+
+b) aus der Hydrierung von Biomasse zu hydriertem Pflanzenöl,
+
+4b. „blauer Wasserstoff“ Wasserstoff aus der Reformierung von Erdgas, dessen Erzeugung mit einem Kohlendioxid-Abscheidungsverfahren und Kohlendioxid-Speicherungsverfahren gekoppelt wird und der in Bezug auf die Verringerung von Treibhausgasemissionen einen Mindestschwellenwert von 70 Prozent des Vergleichswerts für fossile Brennstoffe für erneuerbare Kraftstoffe nicht biogenen Ursprungs erreicht, welcher in der nach Artikel 29a Absatz 3 der Richtlinie (EU) 2018/2001 in der Fassung vom 13. Juni 2024 angenommenen Methode für die Bewertung der durch erneuerbare Kraftstoffe nicht biogenen Ursprungs und wiederverwertete kohlenstoffhaltige Kraftstoffe erzielten Treibhausgasemissionseinsparungen festgelegt ist,
 
 5. „Brennwertkessel“ ein Heizkessel, der die energetische Nutzung des in den Abgasen enthaltenen Wasserdampfes durch Kondensation des Wasserdampfes im Betrieb vorsieht,
 
@@ -82,13 +99,17 @@
 
 11. „gekühlter Raum“ ein Raum, der nach seiner Zweckbestimmung direkt oder durch Raumverbund gekühlt wird,
 
-12. „Gesamtenergiebedarf“ der nach Maßgabe dieses Gesetzes bestimmte Jahres-Primärenergiebedarf a)eines Wohngebäudes für Heizung, Warmwasserbereitung, Lüftung sowie Kühlung oderb)eines Nichtwohngebäudes für Heizung, Warmwasserbereitung, Lüftung, Kühlung sowie eingebaute Beleuchtung, eines Wohngebäudes für Heizung, Warmwasserbereitung, Lüftung sowie Kühlung oder eines Nichtwohngebäudes für Heizung, Warmwasserbereitung, Lüftung, Kühlung sowie eingebaute Beleuchtung,
+12. „Gesamtenergiebedarf“ der nach Maßgabe dieses Gesetzes bestimmte Jahres-Primärenergiebedarf
+
+a) eines Wohngebäudes für Heizung, Warmwasserbereitung, Lüftung sowie Kühlung oder
+
+b) eines Nichtwohngebäudes für Heizung, Warmwasserbereitung, Lüftung, Kühlung sowie eingebaute Beleuchtung,
 
 13. „Geothermie“ die dem Erdboden entnommene Wärme,
 
 13a. „größere Renovierung“ die Renovierung eines Gebäudes, bei der mehr als 25 Prozent der wärmeübertragenden Umfassungsfläche einer Renovierung unterzogen werden,
 
-13b. „grüner Wasserstoff“ Wasserstoff, der die Anforderungen nach Artikel 27 Absatz 3 Unterabsatz 7 sowie Artikel 28 Absatz 5 in Verbindung mit Artikel 25 Absatz 2 der Richtlinie (EU) 2018/2001 des Europäischen Parlaments und des Rates vom 11. Dezember 2018 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen (ABl. L 328 vom 21.12.2018, S. 82) in der jeweils geltenden Fassung erfüllt, wobei der Wasserstoff zur Speicherung oder zum Transport auch in anderen Energieträgern chemisch oder physikalisch gespeichert werden kann,
+13b. „grüner Wasserstoff“ Wasserstoff, der die Anforderungen nach Artikel 2 Nummer 36 der Richtlinie (EU) 2018/2001 erfüllt, wobei der Wasserstoff zur Speicherung oder zum Transport auch in anderen Energieträgern chemisch oder physikalisch gespeichert werden kann,
 
 14. „Heizkessel“ ein aus Kessel und Brenner bestehender Wärmeerzeuger, der dazu dient, die durch die Verbrennung freigesetzte Wärme an einen Wärmeträger zu übertragen,
 
@@ -116,21 +137,33 @@
 
 25. „Niedrigstenergiegebäude“ ein Gebäude, das eine sehr gute Gesamtenergieeffizienz aufweist und dessen Energiebedarf sehr gering ist und, soweit möglich, zu einem ganz wesentlichen Teil durch Energie aus erneuerbaren Quellen gedeckt werden soll,
 
-26. „Nutzfläche“ a)bei einem Wohngebäude die Gebäudenutzfläche oderb)bei einem Nichtwohngebäude die Nettogrundfläche, bei einem Wohngebäude die Gebäudenutzfläche oder bei einem Nichtwohngebäude die Nettogrundfläche,
+26. „Nutzfläche“
+
+a) bei einem Wohngebäude die Gebäudenutzfläche oder
+
+b) bei einem Nichtwohngebäude die Nettogrundfläche,
 
 27. „Nutzfläche mit starkem Publikumsverkehr“ die öffentlich zugängliche Nutzfläche, die während ihrer Öffnungszeiten von einer großen Zahl von Menschen aufgesucht wird; eine solche Fläche kann sich insbesondere in einer öffentlichen oder einer privaten Einrichtung befinden, die für gewerbliche, freiberufliche, kulturelle, soziale oder behördliche Zwecke genutzt wird,
 
 28. „oberste Geschossdecke“ die zugängliche Decke beheizter Räume zum unbeheizten Dachraum,
 
+28a. „orangener Wasserstoff“ Wasserstoff, der aus Biomasse oder unter Verwendung von Strom aus Anlagen der Abfallwirtschaft hergestellt wird und der in Bezug auf die Verringerung von Treibhausgasemissionen einen Mindestschwellenwert von 70 Prozent des Vergleichswerts für fossile Brennstoffe für erneuerbare Kraftstoffe nicht biogenen Ursprungs erreicht, welcher in der nach Artikel 29a Absatz 3 der Richtlinie (EU) 2018/2001 in der Fassung vom 13. Juni 2024 angenommenen Methode für die Bewertung der durch erneuerbare Kraftstoffe nicht biogenen Ursprungs und wiederverwertete kohlenstoffhaltige Kraftstoffe erzielten Treibhausgasemissionseinsparungen festgelegt ist,
+
 29. „Stromdirektheizung“ ein Gerät zur direkten Erzeugung von Raumwärme durch Ausnutzung des elektrischen Widerstands auch in Verbindung mit Wärmespeichern,
 
 29a. „System für die Gebäudeautomatisierung und -steuerung“ ein System, das sämtliche Produkte, Software und Engineering-Leistungen umfasst, mit denen ein energieeffizienter, wirtschaftlicher und sicherer Betrieb gebäudetechnischer Systeme durch automatische Steuerungen sowie durch die Erleichterung des manuellen Managements dieser gebäudetechnischen Systeme unterstützt werden kann,
+
+29b. „türkiser Wasserstoff“ Wasserstoff, der über die Pyrolyse von Erdgas hergestellt wird und der in Bezug auf die Verringerung von Treibhausgasemissionen einen Mindestschwellenwert von 70 Prozent des Vergleichswerts für fossile Brennstoffe für erneuerbare Kraftstoffe nicht biogenen Ursprungs erreicht, welcher in der nach Artikel 29a Absatz 3 der Richtlinie (EU) 2018/2001 in der Fassung vom 13. Juni 2024 angenommenen Methode für die Bewertung der durch erneuerbare Kraftstoffe nicht biogenen Ursprungs und wiederverwertete kohlenstoffhaltige Kraftstoffe erzielten Treibhausgasemissionseinsparungen festgelegt ist,
 
 30. „Umweltwärme“ die der Luft, dem Wasser oder der aus technischen Prozessen und baulichen Anlagen stammenden Abwasserströmen entnommene und technisch nutzbar gemachte Wärme oder Kälte mit Ausnahme der aus technischen Prozessen und baulichen Anlagen stammenden Abluftströmen entnommenen Wärme,
 
 30a. „unvermeidbare Abwärme“ der Anteil der Wärme, der als Nebenprodukt in einer Industrie- oder Gewerbeanlage oder im tertiären Sektor aufgrund thermodynamischer Gesetzmäßigkeiten anfällt, nicht durch Anwendung des Standes der Technik vermieden werden kann, in einem Produktionsprozess nicht nutzbar ist und ohne den Zugang zu einem Wärmenetz ungenutzt in Luft oder Wasser abgeleitet werden würde,
 
-31. „Wärme- und Kälteenergiebedarf“ die Summe aus a)der zur Deckung des Wärmebedarfs für Heizung und Warmwasserbereitung jährlich benötigten Wärmemenge, einschließlich des thermischen Aufwands für Übergabe, Verteilung und Speicherung der Energiemenge undb)der zur Deckung des Kältebedarfs für Raumkühlung jährlich benötigten Kältemenge, einschließlich des thermischen Aufwands für Übergabe, Verteilung und Speicherung der Energiemenge, der zur Deckung des Wärmebedarfs für Heizung und Warmwasserbereitung jährlich benötigten Wärmemenge, einschließlich des thermischen Aufwands für Übergabe, Verteilung und Speicherung der Energiemenge und der zur Deckung des Kältebedarfs für Raumkühlung jährlich benötigten Kältemenge, einschließlich des thermischen Aufwands für Übergabe, Verteilung und Speicherung der Energiemenge,
+31. „Wärme- und Kälteenergiebedarf“ die Summe aus
+
+a) der zur Deckung des Wärmebedarfs für Heizung und Warmwasserbereitung jährlich benötigten Wärmemenge, einschließlich des thermischen Aufwands für Übergabe, Verteilung und Speicherung der Energiemenge und
+
+b) der zur Deckung des Kältebedarfs für Raumkühlung jährlich benötigten Kältemenge, einschließlich des thermischen Aufwands für Übergabe, Verteilung und Speicherung der Energiemenge,
 
 32. „Wohnfläche“ die Fläche, die nach der Wohnflächenverordnung vom 25. November 2003 (BGBl. I S. 2346) oder auf der Grundlage anderer Rechtsvorschriften oder anerkannter Regeln der Technik zur Berechnung von Wohnflächen ermittelt worden ist,
 
@@ -154,9 +187,29 @@
 
 7. die dem Erdboden oder dem Wasser entnommene und technisch nutzbar gemachte oder aus Wärme nach den Nummern 1 bis 6 technisch nutzbar gemachte Kälte.
 
-(3) Biomasse im Sinne von Absatz 2 Nummer 5 ist oder sind
+(3) Biomasse im Sinne des Absatzes 1 Nummer 4a ist oder sind
 
-1. Biomasse im Sinne der Biomasseverordnung vom 21. Juni 2001 (BGBl. I S. 1234), in der jeweils geltenden Fassung,
+1. Anbaubiomasse nach § 2 Absatz 24 der Biomassestrom-Nachhaltigkeitsverordnung,
+
+2. Rohstoffe nach Anhang IX der Richtlinie (EU) 2018/2001,
+
+3. sonstige Bioabfälle, die nicht in Anhang IX der Richtlinie (EU) 2018/2001 aufgeführt sind.
+
+Satz 1 ist jeweils mit der Maßgabe anzuwenden, dass
+
+1. Biomasse aus Rohstoffen mit hohem Risiko indirekter Landnutzungsänderung nach Artikel 3 der Delegierten Verordnung (EU) 2019/807 ausgenommen ist,
+
+2. die Nachhaltigkeitsanforderungen der Biomassestrom-Nachhaltigkeitsverordnung vom 2. Dezember 2021 (BGBl. I S. 5126), die zuletzt durch Artikel 1 der Verordnung vom 13. Dezember 2022 (BGBl. I S. 2286) geändert worden ist, in der jeweils geltenden Fassung entsprechend anzuwenden sind auf
+
+a) flüssige Biomasse,
+
+b) feste Biomasse in einer Anlage zur Erzeugung von Wärme oder Kälte mit einer Gesamtfeuerungswärmeleistung von 7,5 Megawatt oder mehr und
+
+c) gasförmige Biomasse in einer Anlage zur Erzeugung von Wärme oder Kälte mit einer Gesamtfeuerungswärmeleistung von 2 Megawatt oder mehr.
+
+(4) Biomasse im Sinne des Absatzes 2 Nummer 5 ist oder sind
+
+1. Biomasse im Sinne der Biomasseverordnung vom 21. Juni 2001 (BGBl. I S. 1234), die zuletzt durch Artikel 8 des Gesetzes vom 13. Oktober 2016 (BGBl. I S. 2258) geändert worden ist,
 
 2. Altholz der Kategorien A I und A II nach § 2 Nummer 4 Buchstabe a und b der Altholzverordnung vom 15. August 2002 (BGBl. I S. 3302), die zuletzt durch Artikel 120 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist,
 
@@ -169,6 +222,26 @@
 6. Klärschlamm im Sinne der Klärschlammverordnung vom 27. September 2017 (BGBl. I S. 3465), die zuletzt durch Artikel 137 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, in der jeweils geltenden Fassung oder
 
 7. Pflanzenölmethylester.
+
+Satz 1 ist jeweils mit der Maßgabe anzuwenden, dass
+
+1. Biomasse aus Rohstoffen mit hohem Risiko indirekter Landnutzungsänderung nach Artikel 3 der Delegierten Verordnung (EU) 2019/807 ausgenommen ist,
+
+2. die Nachhaltigkeitsanforderungen der Biomassestrom-Nachhaltigkeitsverordnung vom 2. Dezember 2021 (BGBl. I S. 5126) in der jeweils geltenden Fassung entsprechend anzuwenden sind auf
+
+a) flüssige Biomasse,
+
+b) feste Biomasse in einer Anlage zur Erzeugung von Wärme oder Kälte mit einer Gesamtfeuerungswärmeleistung von 7,5 Megawatt oder mehr und
+
+c) gasförmige Biomasse in einer Anlage zur Erzeugung von Wärme oder Kälte mit einer Gesamtfeuerungswärmeleistung von 2 Megawatt oder mehr,
+
+3. der zur Erzeugung der gasförmigen Biomasse in Vergärungsanlagen im Sinne des § 24 Absatz 1 Satz 1 und 2 des Erneuerbare-Energien-Gesetzes ab einer Leistung von 1 Megawatt, welche nach Ablauf des 31. Dezember 2023 in Betrieb genommen werden, eingesetzte Anteil von Getreidekorn oder Mais in jedem Kalenderjahr insgesamt höchstens 50 Masseprozent betragen darf; als Mais sind Ganzpflanzen, Maiskorn-Spindel-Gemisch, Körnermais und Lieschkolbenschrot anzusehen.
+
+Amtlicher Hinweis: Alle zitierten DIN-Vornormen und -Normen sind im Beuth-Verlag GmbH, Berlin, veröffentlicht und beim Deutschen Patent- und Markenamt in München archivmäßig gesichert niedergelegt.
+
+Zu beziehen bei der Beuth Verlag GmbH, 10772 Berlin, und in der Deutschen Nationalbibliothek archivmäßig gesichert niedergelegt.
+
+Zu beziehen bei der Beuth Verlag GmbH, 10772 Berlin, und in der Deutschen Nationalbibliothek archivmäßig gesichert niedergelegt.
 
 ### § 4 — Vorbildfunktion der öffentlichen Hand
 
@@ -208,7 +281,7 @@ Die Anforderungen und Pflichten, die in diesem Gesetz oder in den auf Grund dies
 
 ### § 6a — Verordnungsermächtigung zur Versorgung mit Fernkälte
 
-Das Bundesministerium für Wirtschaft und Klimaschutz kann im Einvernehmen mit dem Bundesministerium der Justiz durch Rechtsverordnung mit Zustimmung des Bundesrates die Allgemeinen Bedingungen für die Versorgung mit Fernkälte einschließlich von Rahmenregelungen über die Entgelte ausgewogen gestalten und hierbei unter angemessener Berücksichtigung der beiderseitigen Interessen
+Das Bundesministerium für Wirtschaft und Energie kann im Einvernehmen mit dem Bundesministerium der Justiz und für Verbraucherschutz durch Rechtsverordnung mit Zustimmung des Bundesrates die Allgemeinen Bedingungen für die Versorgung mit Fernkälte einschließlich von Rahmenregelungen über die Entgelte ausgewogen gestalten und hierbei unter angemessener Berücksichtigung der beiderseitigen Interessen
 
 1. die Bestimmungen der Verträge einheitlich festsetzen,
 
@@ -216,21 +289,29 @@ Das Bundesministerium für Wirtschaft und Klimaschutz kann im Einvernehmen mit d
 
 3. die Rechte und Pflichten der Vertragsparteien festlegen.
 
+Satz 1 gilt entsprechend für Bedingungen öffentlich-rechtlich gestalteter Versorgungsverhältnisse mit Ausnahme der Regelung des Verwaltungsverfahrens.
+
 ### § 7 — Regeln der Technik
 
-(1) Das Bundesministerium für Wirtschaft und Klimaschutz kann gemeinsam mit dem Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen durch Bekanntmachung im Bundesanzeiger auf Veröffentlichungen sachverständiger Stellen über anerkannte Regeln der Technik hinweisen, soweit in diesem Gesetz auf solche Regeln Bezug genommen wird.
+(1) Das Bundesministerium für Wirtschaft und Energie kann gemeinsam mit dem Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen durch Bekanntmachung im Bundesanzeiger auf Veröffentlichungen sachverständiger Stellen über anerkannte Regeln der Technik hinweisen, soweit in diesem Gesetz auf solche Regeln Bezug genommen wird.
 
 (2) Zu den anerkannten Regeln der Technik gehören auch Normen, technische Vorschriften oder sonstige Bestimmungen anderer Mitgliedstaaten der Europäischen Union und anderer Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum sowie der Republik Türkei, wenn ihre Einhaltung das geforderte Schutzniveau in Bezug auf Energieeinsparung und Wärmeschutz dauerhaft gewährleistet.
 
 (3) Wenn eine Bewertung von Baustoffen, Bauteilen und Anlagen im Hinblick auf die Anforderungen dieses Gesetzes auf Grund anerkannter Regeln der Technik nicht möglich ist, weil solche Regeln nicht vorliegen oder wesentlich von ihnen abgewichen wird, sind der nach Landesrecht zuständigen Behörde die erforderlichen Nachweise für eine anderweitige Bewertung vorzulegen. Satz 1 ist nicht anzuwenden auf Baustoffe, Bauteile und Anlagen,
 
-1. wenn für sie die nachstehenden Voraussetzungen erfüllt sind: a)die Bewertung wird auch im Hinblick auf die Anforderungen zur Energieeinsparung im Sinne dieses Gesetzes durch die Verordnung (EU) Nr. 305/2011 oder die Verordnung (EU) 2024/3110 oder durch nationale Rechtsvorschriften zur Umsetzung oder Durchführung von Rechtsvorschriften der Europäischen Union gewährleistet,b)die erforderlichen CE-Kennzeichnungen wurden angebracht undc)die nach den in Buchstabe a genannten Vorschriften zulässigen Klassen und Leistungsstufen werden nach Maßgabe landesrechtlicher Vorschriften eingehalten oder die Bewertung wird auch im Hinblick auf die Anforderungen zur Energieeinsparung im Sinne dieses Gesetzes durch die Verordnung (EU) Nr. 305/2011 oder die Verordnung (EU) 2024/3110 oder durch nationale Rechtsvorschriften zur Umsetzung oder Durchführung von Rechtsvorschriften der Europäischen Union gewährleistet, die erforderlichen CE-Kennzeichnungen wurden angebracht und die nach den in Buchstabe a genannten Vorschriften zulässigen Klassen und Leistungsstufen werden nach Maßgabe landesrechtlicher Vorschriften eingehalten oder
+1. wenn für sie die nachstehenden Voraussetzungen erfüllt sind:
+
+a) die Bewertung wird auch im Hinblick auf die Anforderungen zur Energieeinsparung im Sinne dieses Gesetzes durch die Verordnung (EU) Nr. 305/2011 oder die Verordnung (EU) 2024/3110 oder durch nationale Rechtsvorschriften zur Umsetzung oder Durchführung von Rechtsvorschriften der Europäischen Union gewährleistet,
+
+b) die erforderlichen CE-Kennzeichnungen wurden angebracht und
+
+c) die nach den in Buchstabe a genannten Vorschriften zulässigen Klassen und Leistungsstufen werden nach Maßgabe landesrechtlicher Vorschriften eingehalten oder
 
 2. bei denen nach bauordnungsrechtlichen Vorschriften über die Verwendung von Bauprodukten auch die Einhaltung dieses Gesetzes sichergestellt wird.
 
 (4) Verweisen die nach diesem Gesetz anzuwendenden datierten technischen Regeln auf undatierte technische Regeln, sind diese in der Fassung anzuwenden, die dem Stand zum Zeitpunkt der Herausgabe der datierten technischen Regel entspricht.
 
-(5) Das Bundesministerium für Wirtschaft und Klimaschutz und das Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen werden dem Deutschen Bundestag bis zum 31. Dezember 2022 gemeinsam einen Bericht über die Ergebnisse von Forschungsprojekten zu Methodiken zur ökobilanziellen Bewertung von Wohn- und Nichtwohngebäuden vorlegen.
+(5) Das Bundesministerium für Wirtschaft und Energie und das Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen werden dem Deutschen Bundestag bis zum 31. Dezember 2022 gemeinsam einen Bericht über die Ergebnisse von Forschungsprojekten zu Methodiken zur ökobilanziellen Bewertung von Wohn- und Nichtwohngebäuden vorlegen.
 
 ### § 8 — Verantwortliche
 
@@ -238,15 +319,13 @@ Das Bundesministerium für Wirtschaft und Klimaschutz kann im Einvernehmen mit d
 
 (2) Für die Einhaltung der Vorschriften dieses Gesetzes sind im Rahmen ihres jeweiligen Wirkungskreises auch die Personen verantwortlich, die im Auftrag des Eigentümers oder des Bauherren bei der Errichtung oder Änderung von Gebäuden oder der Anlagentechnik in Gebäuden tätig werden.
 
-### § 9 — Überprüfung der Anforderungen an zu errichtende und bestehende Gebäude
-
-(1) Das Bundesministerium für Wirtschaft und Klimaschutz und das Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen werden die Anforderungen an zu errichtende Gebäude nach Teil 2 und die Anforderungen an bestehende Gebäude nach Teil 3 Abschnitt 1 nach Maßgabe von § 5 und unter Wahrung des Grundsatzes der Technologieoffenheit im Jahr 2023 überprüfen und nach Maßgabe der Ergebnisse der Überprüfung innerhalb von sechs Monaten nach Abschluss der Überprüfung einen Gesetzgebungsvorschlag für eine Weiterentwicklung der Anforderungen an zu errichtende und bestehende Gebäude vorlegen. Die Bezahlbarkeit des Bauens und Wohnens ist ein zu beachtender wesentlicher Eckpunkt.
-
-(2) Das Bundesministerium für Wirtschaft und Klimaschutz und das Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen werden unter Wahrung der Maßgaben des Absatzes 1 bis zum Jahr 2023 prüfen, auf welche Weise und in welchem Umfang synthetisch erzeugte Energieträger in flüssiger oder gasförmiger Form bei der Erfüllung der Anforderungen an zu errichtende Gebäude nach Teil 2 und bei der Erfüllung der Anforderungen an bestehende Gebäude nach Teil 3 Abschnitt 1 Berücksichtigung finden können.
-
-### § 9a — Länderregelung
+### § 9 — Länderregelung
 
 Die Länder können durch Landesrecht weitergehende Anforderungen an die Erzeugung und Nutzung von Strom oder Wärme sowie Kälte aus erneuerbaren Energien in räumlichem Zusammenhang mit Gebäuden sowie weitergehende Anforderungen oder Beschränkungen an Stromdirektheizungen stellen.
+
+### § 9a — Evaluation
+
+Das Bundesministerium für Wirtschaft und Energie, das Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen und das Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit werden die Regelungen der Teile 2, 3, 4 und 6 im Jahr 2030 im Hinblick auf ihren Beitrag zur Erreichung der Klimaschutzziele insbesondere für den Gebäudesektor und mit Blick auf das Ziel der Klimaneutralität 2045 gemäß dem Bundes-Klimaschutzgesetz vom 12. Dezember 2019 (BGBl. I S. 2513), das zuletzt durch Artikel 1 des Gesetzes vom 15. Juli 2024 (BGBl. 2024 I Nr. 235) geändert worden ist, in der jeweils geltenden Fassung evaluieren und nach Maßgabe der Ergebnisse innerhalb von sechs Monaten nach Abschluss der Evaluierung einen Vorschlag für eine Weiterentwicklung der Klimaschutzmaßnahmen im Gebäudesektor vorlegen. Die Vorgaben des Bundes-Klimaschutzgesetzes bleiben von den Vorgaben dieses Gesetzes unberührt.
 
 ## Abschnitt 1: Allgemeiner Teil
 
@@ -260,13 +339,15 @@ Die Länder können durch Landesrecht weitergehende Anforderungen an die Erzeugu
 
 2. Energieverluste beim Heizen und Kühlen durch baulichen Wärmeschutz nach Maßgabe von § 16 oder § 19 vermieden werden und
 
-3. die Anforderungen nach § 71 Absatz 1 erfüllt werden.
+3. die Maßgaben der §§ 42 bis 45 entsprechend eingehalten werden.
 
 (3) Die Anforderungen an die Errichtung von einem Gebäude nach diesem Gesetz finden keine Anwendung, soweit ihre Erfüllung anderen öffentlich-rechtlichen Vorschriften zur Standsicherheit, zum Brandschutz, zum Schallschutz, zum Arbeitsschutz oder zum Schutz der Gesundheit entgegensteht.
 
-(4) (weggefallen)
+(4) Unbeschadet der Regelung in Absatz 2 darf eine Stromdirektheizung in ein zu errichtendes Gebäude mit Wohnungen zum Zweck der Inbetriebnahme nur eingebaut oder in diesem nur aufgestellt werden, wenn das Gebäude die Anforderungen an den baulichen Wärmeschutz nach den §§ 16 und 19 um mindestens 45 Prozent unterschreitet. Satz 1 ist nicht anzuwenden in einem Gebäude mit nicht mehr als zwei Wohnungen, von denen der Eigentümer eine Wohnung selbst bewohnt.
 
-(5) (weggefallen)
+(5) Bei einem zu errichtenden Nichtwohngebäude ist die Anforderung nach Absatz 2 Nummer 3 nicht für Gebäudezonen mit mehr als 4 Metern Raumhöhe anzuwenden, die durch dezentrale Gebläse- oder Strahlungsheizungen beheizt werden.
+
+(6) Die Maßgaben nach Absatz 2 sind nicht auf ein Gebäude im Eigentum des Bundes, der verbündeten Streitkräfte oder einer Gesellschaft mit Beteiligung des Bundes anzuwenden, das der Landes- und Bündnisverteidigung dient.
 
 ### § 11 — Mindestwärmeschutz
 
@@ -348,6 +429,8 @@ Ein zu errichtendes Nichtwohngebäude ist so zu errichten, dass die Höchstwerte
 
 3. DIN 4108-4: 2017-03 für die Berechnung transparenter Bauteile sowie von Vorhangfassaden.
 
+> (+++ § 20 Abs. 3 bis 6: Zur Anwendung vgl. § 21 Abs. 4 +++) (+++ § 20 Abs. 3: Zur Anwendung vgl. § 32 Abs. 8 +++)
+
 ### § 21 — Berechnung des Jahres-Primärenergiebedarfs eines Nichtwohngebäudes
 
 (1) Für das zu errichtende Nichtwohngebäude und das Referenzgebäude ist der Jahres-Primärenergiebedarf nach DIN V 18599: 2018-09 zu ermitteln.
@@ -360,19 +443,45 @@ Ein zu errichtendes Nichtwohngebäude ist so zu errichten, dass die Höchstwerte
 
 2. eine Nutzung auf der Grundlage der DIN V 18599-10: 2018-09 unter Anwendung gesicherten allgemeinen Wissensstandes individuell bestimmt und verwendet werden.
 
+Steht bei der Errichtung eines Nichtwohngebäudes die Nutzung einer Zone noch nicht fest, ist nach Satz 1 Nummer 1 zu verfahren. In den Fällen des Satzes 1 Nummer 2 ist die individuell bestimmte Nutzung zu begründen und den Berechnungen beizufügen. Wird bei der Errichtung eines Nichtwohngebäudes in einer Zone keine Beleuchtungsanlage eingebaut, ist eine direkt-indirekte Beleuchtung mit stabförmigen Leuchtstofflampen mit einem Durchmesser von 16 Millimetern und mit einem elektronischen Vorschaltgerät anzunehmen.
+
 (4) § 20 Absatz 3 bis 6 ist entsprechend anzuwenden.
 
 ### § 22 — Primärenergiefaktoren
 
 (1) Für die Ermittlung des Jahres-Primärenergiebedarfs nach § 20 Absatz 1 oder Absatz 2 und nach § 21 Absatz 1 und 2 sind für den nicht erneuerbaren Anteil die Primärenergiefaktoren der Anlage 4 zu verwenden. Davon abweichend sind in den nachfolgend genannten Fällen folgende Primärenergiefaktoren für den nicht erneuerbaren Anteil zu verwenden:
 
-1. für flüssige oder gasförmige Biomasse kann abweichend von Anlage 4 Nummer 6 und 7 für den nicht erneuerbaren Anteil der Wert 0,3 verwendet werden, a)wenn die flüssige oder gasförmige Biomasse im unmittelbaren räumlichen Zusammenhang mit dem Gebäude oder mit mehreren Gebäuden, die im räumlichen Zusammenhang stehen, erzeugt wird undb)diese Gebäude unmittelbar mit der flüssigen oder gasförmigen Biomasse versorgt werden; mehrere Gebäude müssen gemeinsam versorgt werden, wenn die flüssige oder gasförmige Biomasse im unmittelbaren räumlichen Zusammenhang mit dem Gebäude oder mit mehreren Gebäuden, die im räumlichen Zusammenhang stehen, erzeugt wird und diese Gebäude unmittelbar mit der flüssigen oder gasförmigen Biomasse versorgt werden; mehrere Gebäude müssen gemeinsam versorgt werden,
+1. für flüssige oder gasförmige Biomasse kann abweichend von Anlage 4 Nummer 6 und 7 für den nicht erneuerbaren Anteil der Wert 0,3 verwendet werden,
 
-2. für gasförmige Biomasse, die aufbereitet und in das Erdgasnetz eingespeist worden ist (Biomethan) und in zu errichtenden Gebäuden eingesetzt wird, kann abweichend von Anlage 4 Nummer 6 für den nicht erneuerbaren Anteil a)der Wert 0,7 verwendet werden, wenn die Nutzung des Biomethans in einem Brennwertkessel erfolgt, oderb)der Wert 0,5 verwendet werden, wenn die Nutzung des Biomethans in einer hocheffizienten KWK-Anlage im Sinne des § 2 Nummer 8a des Kraft-Wärme-Kopplungsgesetzes vom 21. Dezember 2015 (BGBl. I S. 2498), das zuletzt durch Artikel 266 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, erfolgt, und wennc)bei der Aufbereitung und Einspeisung des Biomethans die Voraussetzungen nach Anlage 1 Nummer 1 Buchstabe a bis c des Erneuerbare-Energien-Gesetzes vom 25. Oktober 2008 (BGBl. I S. 2074) in der am 31. Juli 2014 geltenden Fassung erfüllt worden sind, undd)die Menge des entnommenen Biomethans im Wärmeäquivalent am Ende eines Kalenderjahres der Menge von Gas aus Biomasse entspricht, das an anderer Stelle in das Gasnetz eingespeist worden ist, und Massenbilanzsysteme für den gesamten Transport und Vertrieb des Biomethans von seiner Herstellung über seine Einspeisung in das Erdgasnetz und seinen Transport im Erdgasnetz bis zu seiner Entnahme aus dem Erdgasnetz verwendet worden sind, der Wert 0,7 verwendet werden, wenn die Nutzung des Biomethans in einem Brennwertkessel erfolgt, oder der Wert 0,5 verwendet werden, wenn die Nutzung des Biomethans in einer hocheffizienten KWK-Anlage im Sinne des § 2 Nummer 8a des Kraft-Wärme-Kopplungsgesetzes vom 21. Dezember 2015 (BGBl. I S. 2498), das zuletzt durch Artikel 266 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, erfolgt, und wenn bei der Aufbereitung und Einspeisung des Biomethans die Voraussetzungen nach Anlage 1 Nummer 1 Buchstabe a bis c des Erneuerbare-Energien-Gesetzes vom 25. Oktober 2008 (BGBl. I S. 2074) in der am 31. Juli 2014 geltenden Fassung erfüllt worden sind, und die Menge des entnommenen Biomethans im Wärmeäquivalent am Ende eines Kalenderjahres der Menge von Gas aus Biomasse entspricht, das an anderer Stelle in das Gasnetz eingespeist worden ist, und Massenbilanzsysteme für den gesamten Transport und Vertrieb des Biomethans von seiner Herstellung über seine Einspeisung in das Erdgasnetz und seinen Transport im Erdgasnetz bis zu seiner Entnahme aus dem Erdgasnetz verwendet worden sind,
+a) wenn die flüssige oder gasförmige Biomasse im unmittelbaren räumlichen Zusammenhang mit dem Gebäude oder mit mehreren Gebäuden, die im räumlichen Zusammenhang stehen, erzeugt wird und
 
-3. für gasförmige Biomasse, die unter Druck verflüssigt worden ist (biogenes Flüssiggas) und in zu errichtenden Gebäuden eingesetzt wird, kann abweichend von Anlage 4 Nummer 6 für den nicht erneuerbaren Anteil a)der Wert 0,7 verwendet werden, wenn die Nutzung des biogenen Flüssiggases in einem Brennwertkessel erfolgt, oderb)der Wert 0,5 verwendet werden, wenn die Nutzung des biogenen Flüssiggases in einer hocheffizienten KWK-Anlage im Sinne des § 2 Nummer 8a des Kraft-Wärme-Kopplungsgesetzes erfolgt, und wennc)die Menge des entnommenen Gases am Ende eines Kalenderjahres der Menge von Gas aus Biomasse entspricht, das an anderer Stelle hergestellt worden ist, und Massenbilanzsysteme für den gesamten Transport und Vertrieb des biogenen Flüssiggases von seiner Herstellung über seine Zwischenlagerung und seinen Transport bis zu seiner Einlagerung in den Verbrauchstank verwendet worden sind, der Wert 0,7 verwendet werden, wenn die Nutzung des biogenen Flüssiggases in einem Brennwertkessel erfolgt, oder der Wert 0,5 verwendet werden, wenn die Nutzung des biogenen Flüssiggases in einer hocheffizienten KWK-Anlage im Sinne des § 2 Nummer 8a des Kraft-Wärme-Kopplungsgesetzes erfolgt, und wenn die Menge des entnommenen Gases am Ende eines Kalenderjahres der Menge von Gas aus Biomasse entspricht, das an anderer Stelle hergestellt worden ist, und Massenbilanzsysteme für den gesamten Transport und Vertrieb des biogenen Flüssiggases von seiner Herstellung über seine Zwischenlagerung und seinen Transport bis zu seiner Einlagerung in den Verbrauchstank verwendet worden sind,
+b) diese Gebäude unmittelbar mit der flüssigen oder gasförmigen Biomasse versorgt werden; mehrere Gebäude müssen gemeinsam versorgt werden,
 
-4. für die Versorgung eines neu zu errichtenden Gebäudes mit aus Erdgas oder Flüssiggas erzeugter Wärme darf abweichend von Anlage 4 Nummer 15 für die in einer hocheffizienten KWK-Anlage im Sinne des § 2 Nummer 8a des Kraft-Wärme-Kopplungsgesetzes erzeugte Wärme für den nicht erneuerbaren Anteil der Wert 0,6 verwendet werden, wenn a)die Wärmerzeugungsanlage das zu errichtende Gebäude und ein oder mehrere bestehende Gebäude, die mit dem zu errichtenden Gebäude in einem räumlichen Zusammenhang stehen, dauerhaft mit Wärme versorgt undb)vorhandene mit fossilen Brennstoffen beschickte Heizkessel des oder der mitversorgten bestehenden Gebäude außer Betrieb genommen werden. die Wärmerzeugungsanlage das zu errichtende Gebäude und ein oder mehrere bestehende Gebäude, die mit dem zu errichtenden Gebäude in einem räumlichen Zusammenhang stehen, dauerhaft mit Wärme versorgt und vorhandene mit fossilen Brennstoffen beschickte Heizkessel des oder der mitversorgten bestehenden Gebäude außer Betrieb genommen werden.
+2. für gasförmige Biomasse, die aufbereitet und in das Erdgasnetz eingespeist worden ist (Biomethan) und in zu errichtenden Gebäuden eingesetzt wird, kann abweichend von Anlage 4 Nummer 6 für den nicht erneuerbaren Anteil
+
+a) der Wert 0,7 verwendet werden, wenn die Nutzung des Biomethans in einem Brennwertkessel erfolgt, oder
+
+b) der Wert 0,5 verwendet werden, wenn die Nutzung des Biomethans in einer hocheffizienten KWK-Anlage im Sinne des § 2 Nummer 8a des Kraft-Wärme-Kopplungsgesetzes vom 21. Dezember 2015 (BGBl. I S. 2498), das zuletzt durch Artikel 266 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, erfolgt, und wenn
+
+c) bei der Aufbereitung und Einspeisung des Biomethans die Voraussetzungen nach Anlage 1 Nummer 1 Buchstabe a bis c des Erneuerbare-Energien-Gesetzes vom 25. Oktober 2008 (BGBl. I S. 2074) in der am 31. Juli 2014 geltenden Fassung erfüllt worden sind, und
+
+d) die Menge des entnommenen Biomethans im Wärmeäquivalent am Ende eines Kalenderjahres der Menge von Gas aus Biomasse entspricht, das an anderer Stelle in das Gasnetz eingespeist worden ist, und Massenbilanzsysteme für den gesamten Transport und Vertrieb des Biomethans von seiner Herstellung über seine Einspeisung in das Erdgasnetz und seinen Transport im Erdgasnetz bis zu seiner Entnahme aus dem Erdgasnetz verwendet worden sind,
+
+3. für gasförmige Biomasse, die unter Druck verflüssigt worden ist (biogenes Flüssiggas) und in zu errichtenden Gebäuden eingesetzt wird, kann abweichend von Anlage 4 Nummer 6 für den nicht erneuerbaren Anteil
+
+a) der Wert 0,7 verwendet werden, wenn die Nutzung des biogenen Flüssiggases in einem Brennwertkessel erfolgt, oder
+
+b) der Wert 0,5 verwendet werden, wenn die Nutzung des biogenen Flüssiggases in einer hocheffizienten KWK-Anlage im Sinne des § 2 Nummer 8a des Kraft-Wärme-Kopplungsgesetzes erfolgt, und wenn
+
+c) die Menge des entnommenen Gases am Ende eines Kalenderjahres der Menge von Gas aus Biomasse entspricht, das an anderer Stelle hergestellt worden ist, und Massenbilanzsysteme für den gesamten Transport und Vertrieb des biogenen Flüssiggases von seiner Herstellung über seine Zwischenlagerung und seinen Transport bis zu seiner Einlagerung in den Verbrauchstank verwendet worden sind,
+
+4. für die Versorgung eines neu zu errichtenden Gebäudes mit aus Erdgas oder Flüssiggas erzeugter Wärme darf abweichend von Anlage 4 Nummer 15 für die in einer hocheffizienten KWK-Anlage im Sinne des § 2 Nummer 8a des Kraft-Wärme-Kopplungsgesetzes erzeugte Wärme für den nicht erneuerbaren Anteil der Wert 0,6 verwendet werden, wenn
+
+a) die Wärmerzeugungsanlage das zu errichtende Gebäude und ein oder mehrere bestehende Gebäude, die mit dem zu errichtenden Gebäude in einem räumlichen Zusammenhang stehen, dauerhaft mit Wärme versorgt und
+
+b) vorhandene mit fossilen Brennstoffen beschickte Heizkessel des oder der mitversorgten bestehenden Gebäude außer Betrieb genommen werden.
+
+Durch eine Maßnahme nach Satz 2 Nummer 4 darf die Wärmeversorgung des oder der mitversorgten bestehenden Gebäude nicht in der Weise verändert werden, dass die energetische Qualität dieses oder dieser Gebäude verschlechtert wird. Bei Verwendung eines Gemisches aus Erdgas und gasförmiger Biomasse wird der Wert nach Satz 2 Nummer 2 Buchstabe a und b nur auf den energetischen Anteil der gasförmigen Biomasse angewendet. Bei Verwendung eines Gemisches aus biogenem Flüssiggas und Flüssiggas wird der Wert nach Satz 2 Nummer 3 Buchstabe a und b nur auf den energetischen Anteil des biogenen Flüssiggases angewendet.
 
 (2) Wird ein zu errichtendes Gebäude mit Fernwärme versorgt, kann zur Ermittlung des Jahres-Primärenergiebedarfs nach § 20 Absatz 1 oder Absatz 2 und nach § 21 Absatz 1 und 2 als Primärenergiefaktor der Wert für den nicht erneuerbaren Anteil nach Maßgabe der Sätze 2 bis 4 sowie von Absatz 3 verwendet werden, den das Fernwärmeversorgungsunternehmen für den Wärmeträger in dem Wärmenetz, an das das Gebäude angeschlossen wird, ermittelt und veröffentlicht hat. Der ermittelte und veröffentlichte Wert nach Satz 1 kann verwendet werden, wenn das Fernwärmeversorgungsunternehmen zur Ermittlung des Primärenergiefaktors die zur Erzeugung und Verteilung der Wärme in einem Wärmenetz eingesetzten Brennstoffe und Strom, einschließlich Hilfsenergien, ermittelt, mit den Primärenergiefaktoren der Anlage 4 gewichtet und auf die abgegebene Wärmemenge bezogen sowie die Anwendung dieses Berechnungsverfahrens in der Veröffentlichung angegeben hat. Wird in einem Wärmenetz Wärme genutzt, die von einer Großwärmepumpe mit einer thermischen Leistung von mindestens 500 Kilowatt erzeugt wird, ist abweichend von Anlage 4 für netzbezogenen Strom zum Betrieb der Großwärmepumpe der Primärenergiefaktor für den nicht erneuerbaren Anteil von 1,2 zu verwenden. Wird in einem Wärmenetz Wärme genutzt, die in einer KWK-Anlage erzeugt wird, kann der ermittelte und veröffentlichte Wert nach Satz 1 verwendet werden, wenn das Fernwärmeversorgungsunternehmen zur Ermittlung des Primärenergiefaktors der Wärme aus der KWK-Anlage das Berechnungsverfahren nach DIN V 18599-1: 2018-09 Anhang A Abschnitt A.4 mit den Primärenergiefaktoren der Anlage 4 angewendet und die Anwendung dieser Methode in der Veröffentlichung angegeben hat.
 
@@ -380,7 +489,7 @@ Ein zu errichtendes Nichtwohngebäude ist so zu errichten, dass die Höchstwerte
 
 (4) Hat das Fernwärmeversorgungsunternehmen den Primärenergiefaktor für den Wärmeträger in dem Wärmenetz, an das das zu errichtende Gebäude angeschlossen wird, nicht ermittelt und veröffentlicht, kann als Primärenergiefaktor der Wert für den nicht erneuerbaren Anteil verwendet werden, der in den nach § 20 Absatz 1 oder Absatz 2 und nach § 21 Absatz 1 und 2 zur Ermittlung des Jahres-Primärenergiebedarfs zu verwendenden Berechnungsverfahren für die genutzte Fernwärme aufgeführt ist.
 
-(5) Das Bundesministerium für Wirtschaft und Klimaschutz wird gemeinsam mit dem Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen das Berechnungsverfahren zur Ermittlung der Primärenergiefaktoren von Wärmenetzen, in denen Wärme genutzt wird, die in KWK-Anlagen erzeugt wird, überprüfen. Dabei wird unter Beachtung des Grundsatzes der Wirtschaftlichkeit die Umstellung des Berechnungsverfahrens auf ein Verfahren zur Ermittlung des Brennstoffanteils für die Wärmeerzeugung untersucht, das der in DIN EN 15316-4-5: 2017-09 Abschnitt 6.2.2.1.6.3 beschriebenen Methode entspricht. In die Untersuchung wird die Ermittlung eines Faktors einbezogen, mit dem der Anteil bestehender Gebäude an den an ein Wärmenetz angeschlossenen Gebäuden berücksichtigt wird. Das Bundesministerium für Wirtschaft und Klimaschutz hat gemeinsam mit dem Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen dem Deutschen Bundestag bis zum 31. Dezember 2025 einen Bericht über das Ergebnis der Überprüfung vorzulegen. Der Bericht enthält einen Vorschlag für eine gesetzliche Regelung zur Umstellung des Berechnungsverfahrens ab dem Jahr 2030.
+(5) Das Bundesministerium für Wirtschaft und Energie wird gemeinsam mit dem Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen das Berechnungsverfahren zur Ermittlung der Primärenergiefaktoren von Wärmenetzen, in denen Wärme genutzt wird, die in KWK-Anlagen erzeugt wird, überprüfen. Dabei wird unter Beachtung des Grundsatzes der Wirtschaftlichkeit die Umstellung des Berechnungsverfahrens auf ein Verfahren zur Ermittlung des Brennstoffanteils für die Wärmeerzeugung untersucht, das der in DIN EN 15316-4-5: 2017-09 Abschnitt 6.2.2.1.6.3 beschriebenen Methode entspricht. In die Untersuchung wird die Ermittlung eines Faktors einbezogen, mit dem der Anteil bestehender Gebäude an den an ein Wärmenetz angeschlossenen Gebäuden berücksichtigt wird. Das Bundesministerium für Wirtschaft und Energie hat gemeinsam mit dem Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen dem Deutschen Bundestag bis zum 31. Dezember 2025 einen Bericht über das Ergebnis der Überprüfung vorzulegen. Der Bericht enthält einen Vorschlag für eine gesetzliche Regelung zur Umstellung des Berechnungsverfahrens ab dem Jahr 2030.
 
 ### § 23 — Anrechnung von Strom aus erneuerbaren Energien
 
@@ -488,7 +597,7 @@ Wird ein zu errichtendes Gebäude mit Wärme aus einer Heizungsanlage versorgt, 
 
 (1) Ein zu errichtendes Wohngebäude erfüllt die Anforderungen nach § 10 Absatz 2 in Verbindung mit den §§ 15 bis 17, wenn es die Voraussetzungen nach Anlage 5 Nummer 1 erfüllt und seine Ausführung den Vorgaben von Anlage 5 Nummer 2 und 3 entspricht.
 
-(2) Das Bundesministerium für Wirtschaft und Klimaschutz macht gemeinsam mit dem Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen im Bundesanzeiger bekannt, welche Angaben für die auf Grundlage von Absatz 1 zu errichtenden Wohngebäude ohne besondere Berechnungen in Energiebedarfsausweisen zu verwenden sind.
+(2) Das Bundesministerium für Wirtschaft und Energie macht gemeinsam mit dem Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen im Bundesanzeiger bekannt, welche Angaben für die auf Grundlage von Absatz 1 zu errichtenden Wohngebäude ohne besondere Berechnungen in Energiebedarfsausweisen zu verwenden sind.
 
 ### § 32 — Vereinfachtes Berechnungsverfahren für ein zu errichtendes Nichtwohngebäude
 
@@ -532,45 +641,17 @@ Wird ein zu errichtendes Gebäude mit Wärme aus einer Heizungsanlage versorgt, 
 
 ### § 33 — Andere Berechnungsverfahren
 
-Werden in einem Gebäude bauliche oder anlagentechnische Komponenten eingesetzt, für deren energetische Bewertung weder anerkannte Regeln der Technik noch nach § 50 Absatz 4 Satz 2 bekannt gemachte gesicherte Erfahrungswerte vorliegen, so dürfen die energetischen Eigenschaften dieser Komponenten unter Verwendung derselben Randbedingungen wie in den Berechnungsverfahren und Maßgaben nach den §§ 20 bis 30 durch dynamisch-thermische Simulationsrechnungen ermittelt werden oder es sind hierfür andere Komponenten anzusetzen, die ähnliche energetische Eigenschaften besitzen und für deren energetische Bewertung anerkannte Regeln der Technik oder bekannt gemachte gesicherte Erfahrungswerte vorliegen.
+Werden in einem Gebäude bauliche oder anlagentechnische Komponenten eingesetzt, für deren energetische Bewertung weder anerkannte Regeln der Technik noch nach § 38 Absatz 4 Satz 2 bekannt gemachte gesicherte Erfahrungswerte vorliegen, so dürfen die energetischen Eigenschaften dieser Komponenten unter Verwendung derselben Randbedingungen wie in den Berechnungsverfahren und Maßgaben nach den §§ 20 bis 30 durch dynamisch-thermische Simulationsrechnungen ermittelt werden oder es sind hierfür andere Komponenten anzusetzen, die ähnliche energetische Eigenschaften besitzen und für deren energetische Bewertung anerkannte Regeln der Technik oder bekannt gemachte gesicherte Erfahrungswerte vorliegen.
 
-## Abschnitt 4: (weggefallen)
+## Abschnitt 1: Allgemeine Anforderungen an bestehende Gebäude
 
-### § 34 — (weggefallen)
-
-### § 35 — (weggefallen)
-
-### § 36 — (weggefallen)
-
-### § 37 — (weggefallen)
-
-### § 38 — (weggefallen)
-
-### § 39 — (weggefallen)
-
-### § 40 — (weggefallen)
-
-### § 41 — (weggefallen)
-
-### § 42 — (weggefallen)
-
-### § 43 — (weggefallen)
-
-### § 44 — (weggefallen)
-
-### § 45 — (weggefallen)
-
-## Abschnitt 1: (weggefallen)
-
-### § 46 — Aufrechterhaltung der energetischen Qualität; entgegenstehende Rechtsvorschriften
+### § 34 — Aufrechterhaltung der energetischen Qualität; entgegenstehende Rechtsvorschriften
 
 (1) Außenbauteile eines bestehenden Gebäudes dürfen nicht in einer Weise verändert werden, dass die energetische Qualität des Gebäudes verschlechtert wird. Satz 1 ist nicht anzuwenden auf Änderungen von Außenbauteilen, wenn die Fläche der geänderten Bauteile nicht mehr als 10 Prozent der gesamten Fläche der jeweiligen Bauteilgruppe nach Anlage 7 betrifft.
 
 (2) Die Anforderungen an ein bestehendes Gebäude nach diesem Teil sind nicht anzuwenden, soweit ihre Erfüllung anderen öffentlich-rechtlichen Vorschriften zur Standsicherheit, zum Brandschutz, zum Schallschutz, zum Arbeitsschutz oder zum Schutz der Gesundheit entgegensteht.
 
-> (+++ Teil 3 (§§ 46 bis 56): Zur Nichtanwendung vgl. § 46 Abs. 2 +++)
-
-### § 47 — Nachrüstung eines bestehenden Gebäudes
+### § 35 — Nachrüstung eines bestehenden Gebäudes
 
 (1) Eigentümer eines Wohngebäudes sowie Eigentümer eines Nichtwohngebäudes, die nach ihrer Zweckbestimmung jährlich mindestens vier Monate auf Innentemperaturen von mindestens 19 Grad Celsius beheizt werden, müssen dafür sorgen, dass oberste Geschossdecken, die nicht den Anforderungen an den Mindestwärmeschutz nach DIN 4108-2: 2013-02 genügen, so gedämmt sind, dass der Wärmedurchgangskoeffizient der obersten Geschossdecke 0,24 Watt pro Quadratmeter und Kelvin nicht überschreitet. Die Pflicht nach Satz 1 gilt als erfüllt, wenn anstelle der obersten Geschossdecke das darüber liegende Dach entsprechend gedämmt ist oder den Anforderungen an den Mindestwärmeschutz nach DIN 4108-2: 2013-02 genügt.
 
@@ -580,17 +661,13 @@ Werden in einem Gebäude bauliche oder anlagentechnische Komponenten eingesetzt,
 
 (4) Die Absätze 1 bis 3 sind bei Wohngebäuden mit nicht mehr als zwei Wohnungen, von denen der Eigentümer eine Wohnung selbst bewohnt, nicht anzuwenden, soweit die für eine Nachrüstung erforderlichen Aufwendungen durch die eintretenden Einsparungen nicht innerhalb angemessener Frist erwirtschaftet werden können.
 
-> (+++ Teil 3 (§§ 46 bis 56): Zur Nichtanwendung vgl. § 46 Abs. 2 +++)
+### § 36 — Anforderungen an ein bestehendes Gebäude bei Änderung
 
-### § 48 — Anforderungen an ein bestehendes Gebäude bei Änderung
+Soweit bei beheizten oder gekühlten Räumen eines Gebäudes Außenbauteile im Sinne der Anlage 7 erneuert, ersetzt oder erstmalig eingebaut werden, sind diese Maßnahmen so auszuführen, dass die betroffenen Flächen des Außenbauteils die Wärmedurchgangskoeffizienten der Anlage 7 nicht überschreiten. Ausgenommen sind Änderungen von Außenbauteilen, die nicht mehr als 10 Prozent der gesamten Fläche der jeweiligen Bauteilgruppe des Gebäudes betreffen. Nimmt der Eigentümer eines Wohngebäudes mit nicht mehr als zwei Wohnungen Änderungen im Sinne der Sätze 1 und 2 an dem Gebäude vor und werden unter Anwendung des § 38 Absatz 1 und 2 für das gesamte Gebäude Berechnungen nach § 38 Absatz 3 durchgeführt, hat der Eigentümer vor Beauftragung der Planungsleistungen ein informatorisches Beratungsgespräch mit einer nach § 88 zur Ausstellung von Energieausweisen berechtigten Person zu führen, wenn ein solches Beratungsgespräch als einzelne Leistung unentgeltlich angeboten wird. Wer geschäftsmäßig an oder in einem Gebäude Arbeiten im Sinne des Satzes 3 für den Eigentümer durchführen will, hat bei Abgabe eines Angebots auf die Pflicht zur Führung eines Beratungsgesprächs schriftlich hinzuweisen.
 
-Soweit bei beheizten oder gekühlten Räumen eines Gebäudes Außenbauteile im Sinne der Anlage 7 erneuert, ersetzt oder erstmalig eingebaut werden, sind diese Maßnahmen so auszuführen, dass die betroffenen Flächen des Außenbauteils die Wärmedurchgangskoeffizienten der Anlage 7 nicht überschreiten. Ausgenommen sind Änderungen von Außenbauteilen, die nicht mehr als 10 Prozent der gesamten Fläche der jeweiligen Bauteilgruppe des Gebäudes betreffen. Nimmt der Eigentümer eines Wohngebäudes mit nicht mehr als zwei Wohnungen Änderungen im Sinne der Sätze 1 und 2 an dem Gebäude vor und werden unter Anwendung des § 50 Absatz 1 und 2 für das gesamte Gebäude Berechnungen nach § 50 Absatz 3 durchgeführt, hat der Eigentümer vor Beauftragung der Planungsleistungen ein informatorisches Beratungsgespräch mit einer nach § 88 zur Ausstellung von Energieausweisen berechtigten Person zu führen, wenn ein solches Beratungsgespräch als einzelne Leistung unentgeltlich angeboten wird. Wer geschäftsmäßig an oder in einem Gebäude Arbeiten im Sinne des Satzes 3 für den Eigentümer durchführen will, hat bei Abgabe eines Angebots auf die Pflicht zur Führung eines Beratungsgesprächs schriftlich hinzuweisen.
+### § 37 — Berechnung des Wärmedurchgangskoeffizienten
 
-> (+++ Teil 3 (§§ 46 bis 56): Zur Nichtanwendung vgl. § 46 Abs. 2 +++)
-
-### § 49 — Berechnung des Wärmedurchgangskoeffizienten
-
-(1) Der Wärmedurchgangskoeffizient eines Bauteils nach § 48 wird unter Berücksichtigung der neuen und der vorhandenen Bauteilschichten berechnet. Für die Berechnung sind folgende Verfahren anzuwenden:
+(1) Der Wärmedurchgangskoeffizient eines Bauteils nach § 36 wird unter Berücksichtigung der neuen und der vorhandenen Bauteilschichten berechnet. Für die Berechnung sind folgende Verfahren anzuwenden:
 
 1. DIN V 18599-2: 2018-09 Abschnitt 6.1.4.3 für die Berechnung der an Erdreich grenzenden Bauteile,
 
@@ -598,17 +675,25 @@ Soweit bei beheizten oder gekühlten Räumen eines Gebäudes Außenbauteile im S
 
 3. DIN 4108-4: 2017-03 für die Berechnung transparenter Bauteile sowie von Vorhangfassaden.
 
-(2) Werden bei Maßnahmen nach § 48 Gefälledächer durch die keilförmige Anordnung einer Dämmschicht aufgebaut, so ist der Wärmedurchgangskoeffizient nach Anhang C der DIN EN ISO 6946: 2008-04 in Verbindung mit DIN 4108-4: 2017-03 zu ermitteln. Dabei muss der Bemessungswert des Wärmedurchgangswiderstandes am tiefsten Punkt der neuen Dämmschicht den Mindestwärmeschutz nach § 11 erfüllen.
+(2) Werden bei Maßnahmen nach § 36 Gefälledächer durch die keilförmige Anordnung einer Dämmschicht aufgebaut, so ist der Wärmedurchgangskoeffizient nach Anhang C der DIN EN ISO 6946: 2008-04 in Verbindung mit DIN 4108-4: 2017-03 zu ermitteln. Dabei muss der Bemessungswert des Wärmedurchgangswiderstandes am tiefsten Punkt der neuen Dämmschicht den Mindestwärmeschutz nach § 11 erfüllen.
 
-> (+++ Teil 3 (§§ 46 bis 56): Zur Nichtanwendung vgl. § 46 Abs. 2 +++)
+### § 38 — Energetische Bewertung eines bestehenden Gebäudes
 
-### § 50 — Energetische Bewertung eines bestehenden Gebäudes
+(1) Die Anforderungen des § 36 gelten als erfüllt, wenn
 
-(1) Die Anforderungen des § 48 gelten als erfüllt, wenn
+1. das geänderte Wohngebäude insgesamt
 
-1. das geänderte Wohngebäude insgesamt a)den Jahres-Primärenergiebedarf für Heizung, Warmwasserbereitung, Lüftung und Kühlung den auf die Gebäudenutzfläche bezogenen Wert des Jahres-Primärenergiebedarfs eines Referenzgebäudes, das die gleiche Geometrie, Gebäudenutzfläche und Ausrichtung wie das geänderte Gebäude aufweist und der technischen Referenzausführung der Anlage 1 entspricht, um nicht mehr als 40 Prozent überschreitet undb)den Höchstwert des spezifischen, auf die wärmeübertragende Umfassungsfläche bezogenen Transmissionswärmeverlusts nach Absatz 2 um nicht mehr als 40 Prozent überschreitet, den Jahres-Primärenergiebedarf für Heizung, Warmwasserbereitung, Lüftung und Kühlung den auf die Gebäudenutzfläche bezogenen Wert des Jahres-Primärenergiebedarfs eines Referenzgebäudes, das die gleiche Geometrie, Gebäudenutzfläche und Ausrichtung wie das geänderte Gebäude aufweist und der technischen Referenzausführung der Anlage 1 entspricht, um nicht mehr als 40 Prozent überschreitet und den Höchstwert des spezifischen, auf die wärmeübertragende Umfassungsfläche bezogenen Transmissionswärmeverlusts nach Absatz 2 um nicht mehr als 40 Prozent überschreitet,
+a) den Jahres-Primärenergiebedarf für Heizung, Warmwasserbereitung, Lüftung und Kühlung den auf die Gebäudenutzfläche bezogenen Wert des Jahres-Primärenergiebedarfs eines Referenzgebäudes, das die gleiche Geometrie, Gebäudenutzfläche und Ausrichtung wie das geänderte Gebäude aufweist und der technischen Referenzausführung der Anlage 1 entspricht, um nicht mehr als 40 Prozent überschreitet und
 
-2. das geänderte Nichtwohngebäude insgesamt a)den Jahres-Primärenergiebedarf für Heizung, Warmwasserbereitung, Lüftung, Kühlung und eingebaute Beleuchtung den auf die Nettogrundfläche bezogenen Wert des Jahres-Primärenergiebedarfs eines Referenzgebäudes, das die gleiche Geometrie, Nettogrundfläche, Ausrichtung und Nutzung, einschließlich der Anordnung der Nutzungseinheiten, wie das geänderte Gebäude aufweist und der technischen Referenzausführung der Anlage 2 entspricht, um nicht mehr als 40 Prozent überschreitet undb)das auf eine Nachkommastelle gerundete 1,25fache der Höchstwerte der mittleren Wärmedurchgangskoeffizienten der wärmeübertragenden Umfassungsfläche gemäß der Anlage 3 um nicht mehr als 40 Prozent überschreitet. den Jahres-Primärenergiebedarf für Heizung, Warmwasserbereitung, Lüftung, Kühlung und eingebaute Beleuchtung den auf die Nettogrundfläche bezogenen Wert des Jahres-Primärenergiebedarfs eines Referenzgebäudes, das die gleiche Geometrie, Nettogrundfläche, Ausrichtung und Nutzung, einschließlich der Anordnung der Nutzungseinheiten, wie das geänderte Gebäude aufweist und der technischen Referenzausführung der Anlage 2 entspricht, um nicht mehr als 40 Prozent überschreitet und das auf eine Nachkommastelle gerundete 1,25fache der Höchstwerte der mittleren Wärmedurchgangskoeffizienten der wärmeübertragenden Umfassungsfläche gemäß der Anlage 3 um nicht mehr als 40 Prozent überschreitet.
+b) den Höchstwert des spezifischen, auf die wärmeübertragende Umfassungsfläche bezogenen Transmissionswärmeverlusts nach Absatz 2 um nicht mehr als 40 Prozent überschreitet,
+
+2. das geänderte Nichtwohngebäude insgesamt
+
+a) den Jahres-Primärenergiebedarf für Heizung, Warmwasserbereitung, Lüftung, Kühlung und eingebaute Beleuchtung den auf die Nettogrundfläche bezogenen Wert des Jahres-Primärenergiebedarfs eines Referenzgebäudes, das die gleiche Geometrie, Nettogrundfläche, Ausrichtung und Nutzung, einschließlich der Anordnung der Nutzungseinheiten, wie das geänderte Gebäude aufweist und der technischen Referenzausführung der Anlage 2 entspricht, um nicht mehr als 40 Prozent überschreitet und
+
+b) das auf eine Nachkommastelle gerundete 1,25fache der Höchstwerte der mittleren Wärmedurchgangskoeffizienten der wärmeübertragenden Umfassungsfläche gemäß der Anlage 3 um nicht mehr als 40 Prozent überschreitet.
+
+§ 18 Absatz 1 Satz 2 ist entsprechend anzuwenden.
 
 (2) Der Höchstwert nach Absatz 1 Satz 1 Nummer 1 Buchstabe b beträgt
 
@@ -622,13 +707,11 @@ Soweit bei beheizten oder gekühlten Räumen eines Gebäudes Außenbauteile im S
 
 (3) In den Fällen des Absatzes 1 sind die Berechnungsverfahren nach § 20 Absatz 1 oder Absatz 2 oder nach § 21 Absatz 1 und 2 unter Beachtung der Maßgaben nach § 20 Absatz 3 bis 6, der §§ 22 bis 30 und der §§ 32 und 33 sowie nach Maßgabe von Absatz 4 entsprechend anzuwenden.
 
-(4) Fehlen Angaben zu geometrischen Abmessungen eines Gebäudes, können diese durch vereinfachtes Aufmaß ermittelt werden. Liegen energetische Kennwerte für bestehende Bauteile und Anlagenkomponenten nicht vor, können gesicherte Erfahrungswerte für Bauteile und Anlagenkomponenten vergleichbarer Altersklassen verwendet werden. In den Fällen der Sätze 1 und 2 können anerkannte Regeln der Technik verwendet werden. Die Einhaltung solcher Regeln wird vermutet, soweit Vereinfachungen für die Datenaufnahme und die Ermittlung der energetischen Eigenschaften sowie gesicherte Erfahrungswerte verwendet werden, die vom Bundesministerium für Wirtschaft und Klimaschutz und vom Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen gemeinsam im Bundesanzeiger bekannt gemacht worden sind.
+(4) Fehlen Angaben zu geometrischen Abmessungen eines Gebäudes, können diese durch vereinfachtes Aufmaß ermittelt werden. Liegen energetische Kennwerte für bestehende Bauteile und Anlagenkomponenten nicht vor, können gesicherte Erfahrungswerte für Bauteile und Anlagenkomponenten vergleichbarer Altersklassen verwendet werden. In den Fällen der Sätze 1 und 2 können anerkannte Regeln der Technik verwendet werden. Die Einhaltung solcher Regeln wird vermutet, soweit Vereinfachungen für die Datenaufnahme und die Ermittlung der energetischen Eigenschaften sowie gesicherte Erfahrungswerte verwendet werden, die vom Bundesministerium für Wirtschaft und Energie und vom Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen gemeinsam im Bundesanzeiger bekannt gemacht worden sind.
 
-(5) Absatz 4 kann auch in den Fällen des § 48 sowie des § 51 angewendet werden.
+(5) Absatz 4 kann auch in den Fällen des § 36 sowie des § 39 angewendet werden.
 
-> (+++ Teil 3 (§§ 46 bis 56): Zur Nichtanwendung vgl. § 46 Abs. 2 +++)
-
-### § 51 — Anforderungen an ein bestehendes Gebäude bei Erweiterung und Ausbau
+### § 39 — Anforderungen an ein bestehendes Gebäude bei Erweiterung und Ausbau
 
 (1) Bei der Erweiterung und dem Ausbau eines Gebäudes um beheizte oder gekühlte Räume darf
 
@@ -636,11 +719,109 @@ Soweit bei beheizten oder gekühlten Räumen eines Gebäudes Außenbauteile im S
 
 2. bei Nichtwohngebäuden die mittleren Wärmedurchgangskoeffizienten der wärmeübertragenden Umfassungsfläche der Außenbauteile der neu hinzukommenden beheizten oder gekühlten Räume das auf eine Nachkommastelle gerundete 1,25fache der Höchstwerte gemäß der Anlage 3 nicht überschreiten.
 
+Abweichend von Satz 1 Nummer 2 sind in Fällen, bei denen die hinzukommende zusammenhängende Nutzfläche mehr als 100 Prozent der Nutzfläche des bisherigen Gebäudes beträgt, die Anforderungen nach den §§ 18 und 19 einzuhalten.
+
 (2) Ist die hinzukommende zusammenhängende Nutzfläche größer als 50 Quadratmeter, sind außerdem die Anforderungen an den sommerlichen Wärmeschutz nach § 14 einzuhalten.
 
-> (+++ Teil 3 (§§ 46 bis 56): Zur Nichtanwendung vgl. § 46 Abs. 2 +++)
+## Abschnitt 2: Besondere Renovierungsanforderungen an bestehende Nichtwohngebäude
 
-## Abschnitt 2: (weggefallen)
+### § 40 — (weggefallen)
+
+### § 41 — (weggefallen)
+
+## Abschnitt 3: Modernisierung der Wärmeversorgung in Gebäuden
+
+### § 42 — Grundsatz
+
+(1) Wird eine Heizungsanlage in einem bestehenden Gebäude oder Gebäudenetz ersetzt und der Eigentümer entscheidet sich für eine der in Absatz 2 genannten Optionen oder für eine Kombination daraus, sind die Maßgaben der §§ 43 bis 46 zu beachten.
+
+(2) Optionen für den Ersatz einer Heizungsanlage sind
+
+1. eine Heizungsanlage, die mit Gas, Heizöl oder Flüssiggas beschickt wird,
+
+2. eine elektrisch angetriebene Wärmepumpe,
+
+3. eine solarthermische Anlage,
+
+4. eine Heizungsanlage zur Nutzung von Biomasse oder grünem, blauem, orangenem oder türkisem Wasserstoff einschließlich daraus hergestellter Derivate,
+
+5. eine Wärmepumpen-Hybridheizung bestehend aus einer elektrisch angetriebenen Wärmepumpe in Kombination mit einer Gas-, Heizöl-, Flüssiggas- oder Biomassefeuerung,
+
+6. eine Solarthermie-Hybridheizung bestehend aus einer solarthermischen Anlage in Kombination mit einer Gas-, Heizöl-, Flüssiggas- oder Biomassefeuerung,
+
+7. eine hocheffiziente KWK-Anlage im Sinne des § 2 Nummer 8a des Kraft-Wärme-Kopplungsgesetzes vom 21. Dezember 2015 (BGBl. I S. 2498), das zuletzt durch Artikel 24 des Gesetzes vom 18. Dezember 2025 (BGBl. 2025 I Nr. 347) geändert worden ist, in der jeweils geltenden Fassung, gebäudeintegriert oder gebäudenah und netzintegriert,
+
+8. eine Stromdirektheizung,
+
+9. eine Hausübergabestation zum Anschluss an ein Wärmenetz oder
+
+10. eine andere innovative Heizungslösung.
+
+(3) Die Anforderung nach Absatz 1 ist nicht auf ein Gebäude im Eigentum des Bundes, der verbündeten Streitkräfte oder einer Gesellschaft mit Beteiligung des Bundes anzuwenden, das der Landes- und Bündnisverteidigung dient.
+
+### § 42a — Grüngas-/Grünheizölquote
+
+In einem bis zum 1. Dezember 2026 durch die Bundesregierung vorzulegenden Gesetz wird eine Grüngas-/Grünheizölquote eingeführt. Dieses Gesetz wird die Inverkehrbringer von Gas, Öl und Flüssiggas verpflichten, die zur Wärmeversorgung von Gebäuden in Verkehr zu bringenden Brennstoffe ab dem Jahr 2045 vollständig auf klimaneutrale Brennstoffe umzustellen, um den angemessenen Beitrag des Gebäudesektors zur Einhaltung der Ziele nach § 3 Absatz 2 des Bundes-Klimaschutzgesetzes sicherzustellen.
+
+### § 43 — Einbau einer Heizungsanlage, die mit Gas, Heizöl oder Flüssiggas beschickt wird
+
+(1) Wird eine Heizungsanlage, die mit Gas, Heizöl oder Flüssiggas beschickt wird, nach dem 29. Juli 2026 in ein bestehendes Gebäude neu eingebaut, hat der Eigentümer des Gebäudes sicherzustellen, dass ab dem 1. Januar 2029 mindestens 10 Prozent, ab dem 1. Januar 2030 mindestens 15 Prozent, ab dem 1. Januar 2035 mindestens 30 Prozent und ab dem 1. Januar 2040 mindestens 60 Prozent der mit der Anlage bereitgestellten Wärme aus Biomethan, Bioöl, biogenem Flüssiggas, grünem, blauem, orangenem oder türkisem Wasserstoff einschließlich daraus hergestellter Derivate erzeugt wird.
+
+(2) Bei der Nutzung von Biomethan sind die Anforderungen des § 22 Absatz 1 Satz 2 Nummer 2 einzuhalten. Bei der Nutzung von biogenem Flüssiggas sind die Anforderungen des § 22 Absatz 1 Satz 2 Nummer 3 einzuhalten.
+
+(3) Die Pflicht nach Absatz 1 kann auch durch die Nutzung einer solarthermischen Anlage erfüllt werden. Die Pflicht wird im Zeitraum vom 1. Januar 2029 bis zum Ablauf des 31. Dezember 2034 erfüllt, wenn die solarthermische Anlage
+
+1. bei Wohngebäuden mit höchstens zwei Wohnungen mit einer Fläche von mindestens 0,04 Quadratmetern Aperturfläche je Quadratmeter Nutzfläche installiert und betrieben wird,
+
+2. bei Wohngebäuden mit mehr als zwei Wohnungen mit einer Fläche von mindestens 0,03 Quadratmetern Aperturfläche je Quadratmeter Nutzfläche installiert und betrieben wird.
+
+Im Übrigen hat der Gebäudeeigentümer durch eine fachkundige Person nach § 88 oder eine Unternehmererklärung nachzuweisen, zu welchem Anteil die Pflicht nach Absatz 1 durch die Nutzung einer solarthermischen Anlage erfüllt wird, wenn ein höherer Anteil als 15 Prozent auf die Pflicht nach Absatz 1 angerechnet werden soll.
+
+(4) Die Pflicht nach Absatz 1 kann auch durch die Nutzung einer raumlufttechnischen Anlage mit Wärmerückgewinnung erfüllt werden. Die Pflicht wird im Zeitraum vom 1. Januar 2029 bis zum Ablauf des 31. Dezember 2034 erfüllt, wenn
+
+1. der Wärmerückgewinnungsgrad der raumlufttechnischen Anlage mindestens 73 Prozent erreicht,
+
+2. die Leistungszahl, die aus dem Verhältnis der mittels Wärmerückgewinnung genutzten Wärme zum Stromeinsatz für den Betrieb der raumlufttechnischen Anlage ermittelt wird, mindestens 10 beträgt und
+
+3. die Lüftungsanlage die gesamte Fläche eines Gebäudes versorgt.
+
+(5) Wird eine Wärmepumpen-Hybridheizung in ein Gebäude eingebaut, gilt die Anforderung aus Absatz 1 als erfüllt, wenn die Leistung der Wärmepumpe beim Teillastpunkt A nach der DIN EN 14825 mindestens 30 Prozent oder bei bivalent alternativem Betrieb mindestens 40 Prozent der Leistung des Spitzenlasterzeugers bei bivalent parallelem oder bivalent teilparallelem Betrieb entspricht. Wird eine Wärmepumpen-Hybridheizung nach Satz 1 in ein Gebäude mit mindestens sechs Wohnungen oder in ein Nichtwohngebäude eingebaut, hat der Gebäudeeigentümer im Zeitraum nach dem 31. Dezember 2039 durch eine fachkundige Person nach § 88 oder eine Unternehmererklärung nachzuweisen, zu welchem Anteil die Pflicht nach Absatz 1 durch die Wärmepumpe erfüllt wird, wenn ein höherer Anteil als 30 Prozent auf die Pflicht nach Absatz 1 angerechnet werden soll. Für alle anderen Betriebsweisen der Wärmepumpen-Hybridheizung gilt die Nachweispflicht nach Satz 2 ab dem 1. Januar 2029.
+
+(6) Die Pflicht nach Absatz 1 ist in Fällen, in denen der Eigentümer des Gebäudes nicht der Betreiber der Heizungsanlage ist, durch den Betreiber der Heizungsanlage zu erfüllen.
+
+(7) Wird eine Heizungsanlage, die mit Gas, Heizöl oder Flüssiggas beschickt wird, aufgrund eines irreparablen Ausfalls der bestehenden Heizungsanlage in dem Zeitraum vom 1. Januar 2028 bis zum Ablauf des 31. Dezember 2028 neu eingebaut, gilt die Pflicht nach Absatz 1 erst nach Ablauf von zwölf Monaten ab dem Einbau der Heizungsanlage. Wird eine Heizungsanlage nach Absatz 1 aufgrund eines irreparablen Ausfalls der bestehenden Heizungsanlage ab dem 1. Januar 2029 neu eingebaut, gilt eine zum Zeitpunkt des Ausfalls der bestehenden Heizungsanlage etwaig bestehende Pflicht nach Absatz 1 für zwölf Monate ab dem Einbau der Heizungsanlage fort. Im Fall des Satzes 2 ist Absatz 1 nach Ablauf von zwölf Monaten mit der zu diesem Zeitpunkt bestehenden Pflicht anzuwenden.
+
+### § 44 — Einbau einer solarthermischen Anlage
+
+Wird eine solarthermische Anlage mit Flüssigkeiten als Wärmeträger genutzt, müssen die darin enthaltenen Kollektoren oder muss das System mit dem europäischen Prüfzeichen „Solar Keymark“ zertifiziert sein, solange und soweit die Verwendung einer CE-Kennzeichnung nach Maßgabe eines Durchführungsrechtsaktes auf der Grundlage der Richtlinie 2009/125/EG nicht zwingend vorgeschrieben ist. Die Zertifizierung muss nach den anerkannten Regeln der Technik erfolgen.
+
+### § 45 — Einbau einer Heizungsanlage zur Nutzung fester Biomasse
+
+(1) Wenn eine Feuerungsanlage im Sinne der Verordnung über kleine und mittlere Feuerungsanlagen vom 26. Januar 2010 (BGBl. I S. 38), die zuletzt durch Artikel 1 der Verordnung vom 13. Oktober 2021 (BGBl. I S. 4676) geändert worden ist, in der jeweils geltenden Fassung in ein bestehendes Gebäude eingebaut wird, hat der Gebäudeeigentümer sicherzustellen, dass
+
+1. die Nutzung in einem Biomasseofen mit Wasser als Wärmeträger oder einem Biomassekessel erfolgt und
+
+2. nur Biomasse nach § 3 Absatz 1 Nummer 4, 5, 5a, 6, 7, 8 oder 13 der Verordnung über kleine und mittlere Feuerungsanlagen eingesetzt wird.
+
+§ 5 Absatz 2 der Verordnung über kleine und mittlere Feuerungsanlagen bleibt unberührt.
+
+(2) Wird eine Biomasse-Hybridheizung bestehend aus einer Heizungsanlage zur Nutzung fester Biomasse nach Absatz 1 in Kombination mit einer Gas-, Heizöl- oder Flüssiggasfeuerung eingebaut, wird die Pflicht nach § 43 Absatz 1 durch die Nutzung fester Biomasse erfüllt. Wird eine Biomasse-Hybridheizung nach Satz 1 in ein Gebäude mit mindestens sechs Wohnungen oder ein Nichtwohngebäude eingebaut, hat der Gebäudeeigentümer im Zeitraum nach dem 31. Dezember 2034 durch eine fachkundige Person nach § 88 oder eine Unternehmererklärung nachzuweisen, zu welchem Anteil die Pflicht nach § 43 Absatz 1 durch die Nutzung fester Biomasse erfüllt wird, wenn ein höherer Anteil als 15 Prozent auf die Pflicht nach Absatz 1 angerechnet werden soll.
+
+### § 46 — Einbau einer Stromdirektheizung
+
+(1) Eine Stromdirektheizung darf in ein bestehendes Gebäude mit Wohnungen nur eingebaut werden, wenn das Gebäude die Anforderungen an den baulichen Wärmeschutz nach den §§ 16 und 19 um mindestens 30 Prozent unterschreitet. Satz 1 ist nicht anzuwenden in einem Gebäude mit nicht mehr als zwei Wohnungen, von denen der Eigentümer eine Wohnung selbst bewohnt.
+
+(2) Absatz 1 ist nicht beim Austausch einer bestehenden Einzelraum-Stromdirektheizung anzuwenden.
+
+### § 47 — (weggefallen)
+
+### § 48 — (weggefallen)
+
+### § 49 — (weggefallen)
+
+### § 50 — (weggefallen)
+
+### § 51 — (weggefallen)
 
 ### § 52 — (weggefallen)
 
@@ -650,7 +831,43 @@ Soweit bei beheizten oder gekühlten Räumen eines Gebäudes Außenbauteile im S
 
 ### § 55 — (weggefallen)
 
-### § 56 — (weggefallen)
+## Abschnitt 1: Gebäudeautomation
+
+### § 56 — Gebäudeautomatisierung und Gebäudesteuerung
+
+(1) Ein Nichtwohngebäude mit der Nennleistung einer Heizungsanlage, einer kombinierten Raumheizungs- und Lüftungsanlage, einer Klimaanlage oder einer kombinierten Klima- und Lüftungsanlage von mehr als 70 Kilowatt muss bis zum Ablauf des 31. Dezember 2029 mit einem System für die Gebäudeautomatisierung und Gebäudesteuerung nach Maßgabe der Absätze 2 und 3 ausgerüstet werden, es sei denn, die Ausrüstung ist technisch nicht möglich oder wirtschaftlich unzumutbar.
+
+(2) Das System für die Gebäudeautomatisierung und Gebäudesteuerung muss in der Lage sein,
+
+1. eine kontinuierliche Überwachung, Protokollierung und Analyse der Verbräuche aller Hauptenergieträger sowie aller gebäudetechnischen Systeme und eine Anpassung des Verbrauchs dieser Hauptenergieträger durchzuführen,
+
+2. die erhobenen Daten über eine gängige und frei konfigurierbare Schnittstelle zugänglich zu machen, sodass Auswertungen firmen- und herstellerunabhängig erfolgen können,
+
+3. Anforderungswerte in Bezug auf die Energieeffizienz des Gebäudes aufzustellen,
+
+4. Effizienzverluste von gebäudetechnischen Systemen zu erkennen,
+
+5. den Betreiber über mögliche Verbesserungen der Energieeffizienz zu informieren und
+
+6. die Raumklimaqualität zu überwachen.
+
+(3) Zusätzlich zu den Anforderungen nach Absatz 2 muss ein zu errichtendes Nichtwohngebäude
+
+1. mit einem System für die Gebäudeautomatisierung und Gebäudesteuerung ausgestattet sein, das
+
+a) mindestens entsprechend dem Automationsgrad B nach der DIN/TS 18599-11: 2025-10 bei einer Anlage nach Absatz 1 mit einer Nennleistung von mehr als 290 Kilowatt entspricht und
+
+b) mindestens entsprechend dem Automationsgrad C nach der DIN/TS 18599-11: 2025-10 bei einer Anlage nach Absatz 1 mit einer Nennleistung von mehr als 70 Kilowatt entspricht und
+
+2. ein technisches Inbetriebnahme-Management einschließlich der Einregelung der gebäudetechnischen Anlagen durchlaufen, um einen optimalen Betrieb zu gewährleisten.
+
+Das System für die Gebäudeautomatisierung und Gebäudesteuerung nach Satz 1 Nummer 1 muss sicherstellen, dass dieses System die Kommunikation zwischen miteinander verbundenen gebäudetechnischen Systemen und anderen Anwendungen innerhalb des Gebäudes ermöglichen und gewährleisten kann, dass es gemeinsam mit anderen Typen gebäudetechnischer Systeme betrieben werden kann, auch bei unterschiedlichen herstellereigenen Technologien, Geräten und Herstellern. Das technische Inbetriebnahme-Management nach Satz 1 Nummer 2 muss mindestens den Zeitraum einer Heizperiode für Anlagen zur Wärmeerzeugung und mindestens eine Kühlperiode für Anlagen zur Kälteerzeugung erfassen.
+
+(4) Wurde in ein bestehendes Nichtwohngebäude in einem Zeitraum von bis zu drei Jahren vor dem 1. Januar 2027 ein System für die Gebäudeautomatisierung und Gebäudesteuerung eingebaut, das nicht den Anforderungen des Absatzes 2 entspricht, darf der Eigentümer die Nachrüstung des Systems, um die Anforderungen des Absatzes 1 einzuhalten, nach dem 31. Dezember 2029 vornehmen. Die Frist zur Erfüllung dieser Verpflichtung beträgt zehn Jahre.
+
+(5) Die Bestimmungen der Absätze 1 bis 4 sind nicht auf ein Gebäude im Eigentum des Bundes, der verbündeten Streitkräfte oder einer Gesellschaft mit Beteiligung des Bundes anzuwenden, das der Landes- und Bündnisverteidigung dient.
+
+(6) Zusätzlich zu den Anforderungen nach Absatz 2 muss ein Nichtwohngebäude mit der Nennleistung einer Anlage nach Absatz 1 von mehr als 70 Kilowatt bis zum Ablauf des 31. Dezember 2029 mit einer automatischen Beleuchtungssteuerung ausgestattet sein, es sei denn, die Ausstattung ist technisch unmöglich oder wirtschaftlich unzumutbar. Die automatische Beleuchtungssteuerung nach Satz 1 soll angemessen zoniert sein und über eine Belegungserkennung verfügen.
 
 ## Unterabschnitt 1: Veränderungsverbot
 
@@ -686,7 +903,19 @@ Eine Anlage und Einrichtung der Heizungs-, Kühl- oder Raumlufttechnik oder der 
 
 1. die Überprüfung, ob ein hydraulischer Abgleich durchgeführt wurde,
 
-2. die Überprüfung der Regelparameter der Anlage einschließlich der Einstellung a)der Heizkurve,b)der Abschalt- oder Absenkzeiten,c)der Heizgrenztemperatur,d)der Einstellparameter der Warmwasserbereitung,e)der Pumpeneinstellungen sowief)der Einstellungen von Bivalenzpunkt und Betriebsweise im Fall einer Wärmepumpen-Hybridheizung, der Heizkurve, der Abschalt- oder Absenkzeiten, der Heizgrenztemperatur, der Einstellparameter der Warmwasserbereitung, der Pumpeneinstellungen sowie der Einstellungen von Bivalenzpunkt und Betriebsweise im Fall einer Wärmepumpen-Hybridheizung,
+2. die Überprüfung der Regelparameter der Anlage einschließlich der Einstellung
+
+a) der Heizkurve,
+
+b) der Abschalt- oder Absenkzeiten,
+
+c) der Heizgrenztemperatur,
+
+d) der Einstellparameter der Warmwasserbereitung,
+
+e) der Pumpeneinstellungen sowie
+
+f) der Einstellungen von Bivalenzpunkt und Betriebsweise im Fall einer Wärmepumpen-Hybridheizung,
 
 3. die Überprüfung der Vor- und Rücklauftemperaturen und der Funktionstüchtigkeit des Ausdehnungsgefäßes,
 
@@ -748,7 +977,7 @@ Eine Anlage und Einrichtung der Heizungs-, Kühl- oder Raumlufttechnik oder der 
 
 6. die Absenkung der Heizgrenztemperatur, um die Heizperiode und -tage zu verringern, und
 
-7. die Information des Eigentümers oder Nutzers über weitergehende Einsparmaßnahmen und den Einsatz erneuerbarer Energien, insbesondere die Vorgaben des § 71 Absatz 1 für Heizungsanlagen.
+7. die Information des Eigentümers oder Nutzers über weitergehende Einsparmaßnahmen und den Einsatz erneuerbarer Energien.
 
 (3) Die Heizungsprüfung nach Absatz 1 ist von einer fachkundigen Person im Sinne des § 60a Absatz 3 durchzuführen. Fachkundig sind insbesondere Personen nach § 60a Absatz 4 Nummer 1, 2, 4 und 6.
 
@@ -758,13 +987,13 @@ Eine Anlage und Einrichtung der Heizungs-, Kühl- oder Raumlufttechnik oder der 
 
 (6) Die Wiederholung der Überprüfung ist nicht erforderlich, wenn nach der Inspektion an der betreffenden Heizungsanlage oder an der betreffenden kombinierten Heizungs- und Lüftungsanlage keine Änderungen vorgenommen wurden oder in Bezug auf den Wärmebedarf des Gebäudes oder des konditionierten Bereichs keine Änderungen eingetreten sind.
 
-(7) Die Verpflichtung zur Heizungsprüfung entfällt bei Heizungsanlagen mit standardisierter Gebäudeautomation nach § 71a sowie bei Wärmepumpen, die nach § 60a einer Betriebsprüfung unterzogen werden. Ebenfalls von der Verpflichtung nach Absatz 1 ausgenommen sind, sofern die Gesamtauswirkungen eines solchen Ansatzes gleichwertig sind, Heizungsanlagen oder kombinierte Heizungs- und Lüftungsanlagen, die
+(7) Die Verpflichtung zur Heizungsprüfung entfällt bei Heizungsanlagen mit standardisierter Gebäudeautomation nach § 56 sowie bei Wärmepumpen, die nach § 60a einer Betriebsprüfung unterzogen werden. Ebenfalls von der Verpflichtung nach Absatz 1 ausgenommen sind, sofern die Gesamtauswirkungen eines solchen Ansatzes gleichwertig sind, Heizungsanlagen oder kombinierte Heizungs- und Lüftungsanlagen, die
 
 1. unter eine vertragliche Vereinbarung über ein Niveau der Gesamtenergieeffizienz oder eine Energieeffizienzverbesserung fallen, insbesondere unter einen Energieleistungsvertrag gemäß § 3 Absatz 1 Nummer 8a, oder
 
 2. von einem Versorgungsunternehmen oder einem Netzbetreiber betrieben werden und demnach systemseitigen Maßnahmen zur Überwachung der Effizienz unterliegen.
 
-(8) Bei einer Ausnahme von der Inspektionsverpflichtung nach Absatz 7 Satz 1 sind zum Nachweis der Ausstattung des Gebäudes mit Systemen für die Gebäudeautomatisierung nach § 71a Projektunterlagen in überprüfbarer Form vorzulegen. Für eine Ausnahme von der Inspektionsverpflichtung nach Absatz 7 Satz 2 sind zum Nachweis der Gleichwertigkeit der Maßnahmen folgende Unterlagen und Nachweise vorzulegen:
+(8) Bei einer Ausnahme von der Inspektionsverpflichtung nach Absatz 7 Satz 1 sind zum Nachweis der Ausstattung des Gebäudes mit Systemen für die Gebäudeautomatisierung nach § 56 Projektunterlagen in überprüfbarer Form vorzulegen. Für eine Ausnahme von der Inspektionsverpflichtung nach Absatz 7 Satz 2 sind zum Nachweis der Gleichwertigkeit der Maßnahmen folgende Unterlagen und Nachweise vorzulegen:
 
 1. Unterlagen über die Gebäude-, Anlagen- und Betreiberdaten,
 
@@ -784,9 +1013,13 @@ Eine Anlage und Einrichtung der Heizungs-, Kühl- oder Raumlufttechnik oder der 
 
 3. die Anpassung der Vorlauftemperaturregelung.
 
+Für die raumweise Heizlastberechnung ist das in der DIN EN 12831, Teil 1, Ausgabe September 2017, in Verbindung mit DIN/TS 12831, Teil 1, Ausgabe April 2020, vorgesehene Verfahren anzuwenden.
+
 (3) Der hydraulische Abgleich ist nach Maßgabe des Verfahrens B nach der ZVSHK-Fachregel „Optimierung von Heizungsanlagen im Bestand“, VdZ – Wirtschaftsvereinigung Gebäude und Energie e. V., 1. aktualisierte Neuauflage April 2022, Nummer 4.2. oder nach einem gleichwertigen Verfahren durchzuführen.
 
 (4) Die Bestätigung des hydraulischen Abgleichs ist einschließlich der Einstellungswerte, der Heizlast des Gebäudes, der eingestellten Leistung der Wärmeerzeuger und der raumweisen Heizlastberechnung, der Auslegungstemperatur, der Einstellung der Regelung und des Drückens im Ausdehnungsgefäß schriftlich festzuhalten und dem Verantwortlichen mitzuteilen. Die Bestätigung nach Satz 1 ist auf Verlangen dem Mieter unverzüglich vorzulegen. § 60a Absatz 5 Satz 4 ist entsprechend anzuwenden.
+
+Für die raumweise Heizlastberechnung gilt das Verfahren der DIN EN 12831, Teil 1, Ausgabe September 2017, in Verbindung mit DIN/TS 12831, Teil 1, Ausgabe April 2020, die bei der Beuth Verlag GmbH, Berlin, zu beziehen und beim Deutschen Patentamt archivmäßig gesichert hinterlegt sind.
 
 ## Unterabschnitt 1: Verteilungseinrichtungen und Warmwasseranlagen
 
@@ -834,6 +1067,8 @@ Beim Einbau einer Klimaanlage, die eine Nennleistung für den Kältebedarf von m
 
 2. dem gewichteten Mittelwert der auf das jeweilige Fördervolumen bezogenen elektrischen Leistung aller Zu- und Abluftventilatoren.
 
+Der Grenzwert für die spezifische Ventilatorleistung der Kategorie 4 kann um Zuschläge nach DIN EN 16798: 2017-11 Abschnitt 9.5.2.2 für Gas- und Schwebstofffilter- sowie Wärmerückführungsbauteile der Klasse H2 nach DIN EN 13053: 2012-02 erweitert werden.
+
 ### § 66 — Regelung der Be- und Entfeuchtung
 
 (1) Soweit eine Anlage nach § 65 Satz 1 dazu bestimmt ist, die Feuchte der Raumluft unmittelbar zu verändern, muss diese Anlage beim Einbau in ein Gebäude und bei Erneuerung des Zentralgerätes einer solcher Anlage mit einer selbsttätig wirkenden Regelungseinrichtung ausgestattet werden, bei der getrennte Sollwerte für die Be- und die Entfeuchtung eingestellt werden können und als Führungsgröße mindestens die direkt gemessene Zu- oder Abluftfeuchte dient.
@@ -862,297 +1097,21 @@ Wird eine Anlage nach § 65 Satz 1 in Gebäude eingebaut oder ein Zentralgerät 
 
 (2) Der Eigentümer eines Gebäudes hat dafür Sorge zu tragen, dass die Wärmeabgabe von bisher ungedämmten, zugänglichen Wärmeverteilungs- und Warmwasserleitungen, die sich nicht in beheizten Räumen befinden, nach Anlage 8 begrenzt wird.
 
+(3) Bei einem Wohngebäude mit nicht mehr als zwei Wohnungen, von denen der Eigentümer eine Wohnung am 1. Februar 2002 selbst bewohnt hat, ist die Pflicht nach Absatz 2 erst im Falle eines Eigentümerwechsels nach dem 1. Februar 2002 von dem neuen Eigentümer zu erfüllen.
+
+(4) Die Frist zur Pflichterfüllung nach Absatz 3 beträgt zwei Jahre ab dem ersten Eigentumsübergang nach dem 1. Februar 2002.
+
 ### § 70 — Kälteverteilungs- und Kaltwasserleitungen sowie Armaturen
 
 Werden Kälteverteilungs- und Kaltwasserleitungen sowie Armaturen, die zu Klimaanlagen oder sonstigen Anlagen der Raumlufttechnik im Sinne des § 65 Satz 1 gehören, erstmalig in ein Gebäude eingebaut oder werden sie ersetzt, hat der Bauherr oder der Eigentümer dafür Sorge zu tragen, dass die Wärmeaufnahme der eingebauten oder ersetzten Kälteverteilungs- und Kaltwasserleitungen sowie Armaturen nach Anlage 8 begrenzt wird.
 
-## Unterabschnitt 4: Anforderungen an Heizungsanlagen; Betriebsverbot für Heizkessel
+### § 71 — (weggefallen)
 
-### § 71 — Anforderungen an eine Heizungsanlage
+### § 72 — (weggefallen)
 
-(1) Eine Heizungsanlage darf zum Zweck der Inbetriebnahme in einem Gebäude nur eingebaut oder aufgestellt werden, wenn sie mindestens 65 Prozent der mit der Anlage bereitgestellten Wärme mit erneuerbaren Energien oder unvermeidbarer Abwärme nach Maßgabe der Absätze 4 bis 6 sowie der §§ 71b bis 71h erzeugt. Satz 1 ist entsprechend für eine Heizungsanlage anzuwenden, die in ein Gebäudenetz einspeist.
+### § 73 — (weggefallen)
 
-(3) Die Anforderungen des Absatzes 1 gelten für die folgenden Anlagen einzeln oder in Kombination miteinander als erfüllt, so dass ein Nachweis nach Absatz 2 Satz 2 nicht erforderlich ist, wenn sie zum Zweck der Inbetriebnahme in einem Gebäude oder der Einspeisung in ein Gebäudenetz eingebaut oder aufgestellt werden und den Wärmebedarf des Gebäudes, der durch die Anlagen versorgten Wohnungen oder sonstigen selbständigen Nutzungseinheiten oder des Gebäudenetzes vollständig decken:
-
-1. Hausübergabestation zum Anschluss an ein Wärmenetz nach Maßgabe des § 71b,
-
-2. elektrisch angetriebene Wärmepumpe nach Maßgabe des § 71c,
-
-3. Stromdirektheizung nach Maßgabe des § 71d,
-
-4. solarthermische Anlage nach Maßgabe des § 71e,
-
-5. Heizungsanlage zur Nutzung von Biomasse oder grünem oder blauem Wasserstoff einschließlich daraus hergestellter Derivate nach Maßgabe der §§ 71f und 71g,
-
-6. Wärmepumpen-Hybridheizung bestehend aus einer elektrisch angetriebenen Wärmepumpe in Kombination mit einer Gas-, Biomasse- oder Flüssigbrennstofffeuerung nach Maßgabe des § 71h Absatz 1 oder
-
-7. Solarthermie-Hybridheizung bestehend aus einer solarthermischen Anlage nach Maßgabe der §§ 71e und 71h Absatz 2 in Kombination mit einer Gas-, Biomasse- oder Flüssigbrennstofffeuerung nach Maßgabe des § 71h Absatz 4.
-
-(4) Die Pflicht nach Absatz 1 ist anzuwenden
-
-1. bei einer Heizungsanlage, die sowohl Raumwärme als auch Warmwasser erzeugt, auf das Gesamtsystem,
-
-2. bei einer Heizungsanlage, in der Raumwärme und Warmwasser getrennt voneinander erzeugt werden, nur auf das Einzelsystem, das neu eingebaut oder aufgestellt wird, oder
-
-3. bei mehreren Heizungsanlagen in einem Gebäude oder in einem Quartier bei zur Wärmeversorgung verbundenen Gebäuden nach Absatz 1 Satz 2 entweder auf die einzelne Heizungsanlage, die neu eingebaut oder aufgestellt wird, oder auf die Gesamtheit aller installierten Heizungsanlagen.
-
-(5) Sofern die Warmwasserbereitung dezentral und unabhängig von der Erzeugung von Raumwärme erfolgt, gelten die Anforderungen des Absatzes 1 für die Anlage der Warmwasserbereitung auch als erfüllt, wenn die dezentrale Warmwasserbereitung elektrisch erfolgt. Im Fall einer dezentralen Warmwasserbereitung mit elektrischen Durchlauferhitzern müssen diese zur Erfüllung der Pflicht nach Absatz 1 elektronisch geregelt sein.
-
-(7) Die Anforderungen nach Absatz 1 sind nicht für eine Heizungsanlage anzuwenden, die zur ausschließlichen Versorgung von Gebäuden der Landes- und Bündnisverteidigung betrieben, eingebaut oder aufgestellt wird, soweit ihre Erfüllung der Art und dem Hauptzweck der Landes- und Bündnisverteidigung entgegensteht.
-
-(8) In einem bestehenden Gebäude, das in einem Gemeindegebiet liegt, in dem am 1. Januar 2024 mehr als 100 000 Einwohner gemeldet sind, kann bis zum Ablauf des 30. Juni 2026 eine Heizungsanlage ausgetauscht und eine andere Heizungsanlage zum Zweck der Inbetriebnahme eingebaut oder aufgestellt und betrieben werden, die nicht die Vorgaben des Absatzes 1 erfüllt. In einem bestehenden Gebäude, das in einem Gemeindegebiet liegt, in dem am 1. Januar 2024 100 000 Einwohner oder weniger gemeldet sind, kann bis zum Ablauf des 30. Juni 2028 eine Heizungsanlage ausgetauscht und eine andere Heizungsanlage zum Zweck der Inbetriebnahme eingebaut oder aufgestellt und betrieben werden, die nicht die Vorgaben des Absatzes 1 erfüllt. Sofern das Gebäude in einem Gebiet liegt, für das vor Ablauf des 30. Juni 2026 im Fall des Satzes 1 oder vor Ablauf des 30. Juni 2028 im Fall des Satzes 2 durch die nach Landesrecht zuständige Stelle unter Berücksichtigung eines Wärmeplans, der auf der Grundlage einer bundesgesetzlichen Regelung zur Wärmeplanung erstellt wurde, eine Entscheidung über die Ausweisung als Gebiet zum Neu- oder Ausbau eines Wärmenetzes oder als Wasserstoffnetzausbaugebiet getroffen wurde, sind die Anforderungen nach Absatz 1 einen Monat nach Bekanntgabe dieser Entscheidung anzuwenden. Gemeindegebiete, in denen nach Ablauf des 30. Juni 2026 im Fall des Satzes 1 oder nach Ablauf des 30. Juni 2028 im Fall des Satzes 2 keine Wärmeplanung vorliegt, werden so behandelt, als läge eine Wärmeplanung vor.
-
-(9) Der Betreiber einer mit einem flüssigen oder gasförmigen Brennstoff beschickten Heizungsanlage, die nach Ablauf des 31. Dezember 2023 und vor Ablauf des 30. Juni 2026 im Fall des Absatzes 8 Satz 1 oder vor Ablauf des 30. Juni 2028 im Fall des Absatzes 8 Satz 2 oder vor Ablauf von einem Monat nach der Bekanntgabe der Entscheidung nach Absatz 8 Satz 3 eingebaut wird und die nicht die Anforderungen des Absatzes 1 erfüllt, hat sicherzustellen, dass ab dem 1. Januar 2029 mindestens 15 Prozent, ab dem 1. Januar 2035 mindestens 30 Prozent und ab dem 1. Januar 2040 mindestens 60 Prozent der mit der Anlage bereitgestellten Wärme aus Biomasse oder grünem oder blauem Wasserstoff einschließlich daraus hergestellter Derivate erzeugt wird. § 71f Absatz 2 bis 4 ist entsprechend anzuwenden.
-
-(10) Die Absätze 8 und 9 sind entsprechend anzuwenden bei zu errichtenden Gebäuden, sofern es sich um die Schließung von Baulücken handelt und sich die bauplanungsrechtliche Zulässigkeit der zu errichtenden Gebäude aus § 34 oder § 35 des Baugesetzbuchs in der jeweils geltenden Fassung oder, sofern die Öffentlichkeitsbeteiligung nach § 3 Absatz 2 des Baugesetzbuchs vor dem 3. April 2023 eingeleitet worden ist, aus § 30 Absatz 1 oder Absatz 2 des Baugesetzbuchs ergibt.
-
-(11) Vor Einbau und Aufstellung einer Heizungsanlage, die mit einem festen, flüssigen oder gasförmigen Brennstoff betrieben wird, hat eine Beratung zu erfolgen, die auf mögliche Auswirkungen der Wärmeplanung und eine mögliche Unwirtschaftlichkeit, insbesondere aufgrund ansteigender Kohlenstoffdioxid-Bepreisung, hinweist. Die Beratung ist von einer fachkundigen Person nach § 60b Absatz 3 Satz 2 oder § 88 Absatz 1 durchzuführen. Das Bundesministerium für Wirtschaft und Klimaschutz und das Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen stellen bis zum 1. Januar 2024 Informationen zur Verfügung, die als Grundlage für die Beratung zu verwenden sind.
-
-(12) Absatz 1 ist nicht für Heizungsanlagen anzuwenden, für die ein Lieferungs- oder Leistungsvertrag vor dem 19. April 2023 geschlossen wurde und die bis zum Ablauf des 18. Oktober 2024 zum Zwecke der Inbetriebnahme eingebaut oder aufgestellt werden.
-
-### § 71a — Gebäudeautomation
-
-(1) Ein Nichtwohngebäude mit einer Nennleistung der Heizungsanlage oder der kombinierten Raumheizungs- und Lüftungsanlage von mehr als 290 Kilowatt muss bis zum Ablauf des 31. Dezember 2024 mit einem System für die Gebäudeautomatisierung und -steuerung nach Maßgabe der Absätze 2 bis 4 ausgerüstet werden. Satz 1 ist auch für ein Nichtwohngebäude mit einer Nennleistung für eine Klimaanlage oder eine kombinierte Klima- und Lüftungsanlage von mehr als 290 Kilowatt anzuwenden.
-
-(2) Zur Erfüllung der Anforderung nach Absatz 1 muss ein Nichtwohngebäude mit digitaler Energieüberwachungstechnik ausgestattet werden, mittels derer
-
-1. eine kontinuierliche Überwachung, Protokollierung und Analyse der Verbräuche aller Hauptenergieträger sowie aller gebäudetechnischen Systeme durchgeführt werden kann,
-
-2. die erhobenen Daten über eine gängige und frei konfigurierbare Schnittstelle zugänglich gemacht werden, sodass Auswertungen firmen- und herstellerunabhängig erfolgen können,
-
-3. Anforderungswerte in Bezug auf die Energieeffizienz des Gebäudes aufgestellt werden können,
-
-4. Effizienzverluste von gebäudetechnischen Systemen erkannt werden können und
-
-5. die für die Einrichtung oder das gebäudetechnische Management zuständige Person über mögliche Verbesserungen der Energieeffizienz informiert werden kann.
-
-(3) Neben der Anforderung nach Absatz 2 muss ein zu errichtendes Nichtwohngebäude
-
-1. mit einem System für die Gebäudeautomatisierung entsprechend dem Automatisierungsgrad B nach der DIN V 18599-11: 2018-09 oder besser ausgestattet sein und
-
-2. ein technisches Inbetriebnahme-Management einschließlich der Einregelung der gebäudetechnischen Anlagen durchlaufen, um einen optimalen Betrieb zu gewährleisten.
-
-### § 71b — Anforderungen bei Anschluss an ein Wärmenetz und Pflichten für Wärmenetzbetreiber
-
-(1) Beim Einbau oder bei der Aufstellung einer Hausübergabestation zum Anschluss an ein neues Wärmenetz, dessen Baubeginn nach Ablauf des 31. Dezember 2023 liegt, hat der Wärmenetzbetreiber sicherzustellen, dass das Wärmenetz die zum Zeitpunkt der Beauftragung des Netzanschlusses jeweils geltenden rechtlichen Anforderungen an dieses Wärmenetz erfüllt. Ein neues Wärmenetz nach Satz 1 liegt vor, wenn dessen Wärmebereitstellung nicht oder im Jahresmittel zu weniger als 20 Prozent thermisch, durch direkte hydraulische Verbindung oder indirekt über Wärmeübertragung aus einem bestehenden vorgelagerten Wärmenetz erfolgt. Der Wärmenetzbetreiber hat dem Verantwortlichen die Erfüllung der Voraussetzungen nach Satz 1 zum Zeitpunkt der Herstellung des Netzanschlusses schriftlich zu bestätigen.
-
-(2) Beim Einbau oder bei der Aufstellung einer Hausübergabestation zum Anschluss an ein Wärmenetz, dessen Baubeginn vor dem 1. Januar 2024 liegt und in dem weniger als 65 Prozent der insgesamt verteilten Wärme aus erneuerbaren Energien oder unvermeidbarer Abwärme stammen, hat der Wärmenetzbetreiber sicherzustellen, dass das Wärmenetz zum Zeitpunkt des Netzanschlusses die jeweils geltenden rechtlichen Anforderungen an dieses Wärmenetz erfüllt. Der Wärmenetzbetreiber hat dem Verantwortlichen die Erfüllung der Voraussetzungen nach Satz 1 zum Zeitpunkt des Netzanschlusses schriftlich zu bestätigen.
-
-(3) Die Bestätigung des Wärmenetzbetreibers nach Absatz 1 Satz 3 und Absatz 2 Satz 2 steht für den nach § 71 Absatz 1 Verantwortlichen der Erfüllung der Anforderungen der Absätze 1 und 2 gleich.
-
-### § 71c — Anforderungen an die Nutzung einer Wärmepumpe
-
-Beim Einbau einer oder mehrerer elektrischer Wärmepumpen gelten die Anforderungen des § 71 Absatz 1 als erfüllt, wenn eine oder mehrere Wärmepumpen den Wärmebedarf des Gebäudes oder der über ein Gebäudenetz verbundenen Gebäude decken.
-
-### § 71d — Anforderungen an die Nutzung einer Stromdirektheizung
-
-(1) Eine Stromdirektheizung darf in einem zu errichtenden Gebäude zum Zweck der Inbetriebnahme nur eingebaut oder aufgestellt werden, wenn das Gebäude die Anforderungen an den baulichen Wärmeschutz nach den §§ 16 und 19 um mindestens 45 Prozent unterschreitet.
-
-(2) Eine Stromdirektheizung darf in ein bestehendes Gebäude zum Zweck der Inbetriebnahme nur eingebaut oder aufgestellt werden, wenn das Gebäude die Anforderungen an den baulichen Wärmeschutz nach den §§ 16 und 19 um mindestens 30 Prozent unterschreitet. Wenn ein bestehendes Gebäude bereits über eine Heizungsanlage mit Wasser als Wärmeträger verfügt, ist der Einbau einer Stromdirektheizung nur zulässig, wenn das Gebäude die Anforderungen an den baulichen Wärmeschutz nach den §§ 16 und 19 um mindestens 45 Prozent unterschreitet. Die Einhaltung der Anforderungen nach den Sätzen 1 und 2 ist durch eine nach § 88 berechtigte Person nachzuweisen. Der Nachweis ist von dem Eigentümer mindestens zehn Jahre aufzubewahren und der nach Landesrecht zuständigen Behörde auf Verlangen vorzulegen.
-
-(3) Absatz 2 ist nicht beim Austausch einer bestehenden einzelnen Einzelraum-Stromdirektheizung anzuwenden.
-
-(4) Die Absätze 1 und 2 sind nicht anzuwenden
-
-1. auf eine Stromdirektheizung in einem Gebäude, in dem ein dezentrales Heizungssystem zur Beheizung von Gebäudezonen mit einer Raumhöhe von mehr als 4 Metern eingebaut oder aufgestellt wird und
-
-2. in einem Wohngebäude mit nicht mehr als zwei Wohnungen, von denen der Eigentümer eine Wohnung selbst bewohnt.
-
-### § 71e — Anforderungen an eine solarthermische Anlage
-
-Wird eine solarthermische Anlage mit Flüssigkeiten als Wärmeträger genutzt, müssen die darin enthaltenen Kollektoren oder das System mit dem europäischen Prüfzeichen „Solar Keymark“ zertifiziert sein, solange und soweit die Verwendung einer CE-Kennzeichnung nach Maßgabe eines Durchführungsrechtsaktes auf der Grundlage der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates vom 21. Oktober 2009 zur Schaffung eines Rahmens für die Festlegung von Anforderungen an die umweltgerechte Gestaltung energieverbrauchsrelevanter Produkte (ABl. L 285 vom 31.10.2009, S. 10), die zuletzt durch die Richtlinie 2012/27/EU (ABl. L 315 vom 14.11.2012, S. 1) geändert worden ist, nicht zwingend vorgeschrieben ist. Die Zertifizierung muss nach den anerkannten Regeln der Technik erfolgen.
-
-### § 71f — Anforderungen an Biomasse und Wasserstoff einschließlich daraus hergestellter Derivate
-
-(1) Der Betreiber einer mit flüssigen oder gasförmigen Brennstoffen beschickten Heizungsanlage hat sicherzustellen, dass mindestens 65 Prozent der mit der Anlage bereitgestellten Wärme aus Biomasse oder grünem oder blauem Wasserstoff einschließlich daraus hergestellter Derivate erzeugt wird. Satz 1 ist nicht anzuwenden, soweit der Nachweis nach § 71 Absatz 2 Satz 4 einen geringeren Anteil der mit der Anlage bereitgestellten Wärme aus Biomasse oder grünem oder blauem Wasserstoff einschließlich daraus hergestellter Derivate erlaubt.
-
-(2) Der Betreiber der Heizungsanlage hat sicherzustellen, dass die eingesetzte flüssige Biomasse die Anforderungen an einen nachhaltigen Anbau und eine nachhaltige Herstellung der Biomassestrom-Nachhaltigkeitsverordnung vom 2. Dezember 2021 (BGBl. I S. 5126) in der jeweils geltenden Fassung erfüllt.
-
-(3) Der Betreiber der Heizungsanlage hat sicherzustellen, dass bei der Nutzung von Biomethan die Voraussetzungen des § 22 Absatz 1 Satz 1 Nummer 2 Buchstabe c und d eingehalten werden. Bei der Nutzung von biogenem Flüssiggas sind die Anforderungen des § 22 Absatz 1 Satz 1 Nummer 3 Buchstabe c einzuhalten. Bei der Nutzung von grünem oder blauem Wasserstoff einschließlich daraus hergestellter Derivate, die über ein netzgebundenes System geliefert werden, muss die Menge des entnommenen grünen oder blauen Wasserstoffs oder daraus hergestellter Derivate im Wärmeäquivalent am Ende eines Kalenderjahres der Menge von grünem oder blauem Wasserstoff oder daraus hergestellter Derivate entsprechen, die an anderer Stelle in das Netz eingespeist worden ist, und es müssen Massebilanzsysteme für den gesamten Transport und Vertrieb des grünen oder blauen Wasserstoffs oder daraus hergestellter Derivate von seiner Herstellung über seine Einspeisung in das Netz, seinen Transport im Netz bis zu seiner Entnahme aus dem Netz verwendet worden sein. Bei der sonstigen Nutzung von grünem oder blauem Wasserstoff muss die Menge des entnommenen grünen oder blauen Wasserstoffs oder daraus hergestellter Derivate am Ende eines Kalenderjahres der Menge von grünem oder blauem Wasserstoff oder daraus hergestellter Derivate entsprechen, die an anderer Stelle hergestellt worden ist, und es müssen Massebilanzsysteme für den gesamten Transport und Vertrieb des grünen oder blauen Wasserstoffs oder daraus hergestellter Derivate von seiner Herstellung über seine Zwischenlagerung und seinen Transport bis zu seiner Einlagerung in den Verbrauchstank verwendet worden sein.
-
-(4) Der zur Erzeugung der gasförmigen Biomasse eingesetzte Anteil von Getreidekorn oder Mais in jedem Kalenderjahr darf insgesamt höchstens 40 Masseprozent betragen. Als Mais im Sinne von Satz 1 sind Ganzpflanzen, Maiskorn-Spindel-Gemisch, Körnermais und Lieschkolbenschrot anzusehen. Satz 1 ist nur für neue Vergärungsanlagen ab einer Leistung von 1 Megawatt anwendbar, die nach Ablauf des 31. Dezember 2023 in Betrieb genommen werden. Für den Begriff der Anlage ist § 24 Absatz 1 Satz 1 und 2 des Erneuerbare-Energien-Gesetzes vom 21. Juli 2014 (BGBl. I S. 1066) in der jeweils geltenden Fassung entsprechend anzuwenden.
-
-> (+++ § 71f Abs. 2 bis 4: Zur Anwendung vgl. § 71 Abs. 9 Satz 2 +++)
-
-### § 71g — Anforderungen an eine Heizungsanlage zur Nutzung von fester Biomasse
-
-Der Betreiber einer Feuerungsanlage im Sinne von § 1 Absatz 1 und § 2 Nummer 5 der Verordnung über kleine und mittlere Feuerungsanlagen hat bei der Nutzung von fester Biomasse sicherzustellen, dass
-
-1. die Nutzung in einem automatisch beschickten Biomasseofen mit Wasser als Wärmeträger oder einem Biomassekessel erfolgt,
-
-2. ausschließlich Biomasse nach § 3 Absatz 1 Nummer 4, 5, 5a, 8 oder Nummer 13 der Verordnung über kleine und mittlere Feuerungsanlagen eingesetzt wird und
-
-3. Biomasse entsprechend den Vorgaben der Verordnung (EU) 2023/1115 des Europäischen Parlaments und des Rates vom 31. Mai 2023 über die Bereitstellung bestimmter Rohstoffe und Erzeugnisse, die mit Entwaldung und Waldschädigung in Verbindung stehen, auf dem Unionsmarkt und ihre Ausfuhr aus der Union sowie zur Aufhebung der Verordnung (EU) Nr. 995/2010 (ABl. L 150 vom 9.6.2023, S. 206) eingesetzt wird.
-
-### § 71h — Anforderungen an eine Wärmepumpen- oder eine Solarthermie-Hybridheizung
-
-(1) Eine Wärmepumpen-Hybridheizung, bestehend aus einer elektrisch angetriebenen Wärmepumpe in Kombination mit einer Gas-, Biomasse- oder Flüssigbrennstofffeuerung, darf nur eingebaut oder aufgestellt und betrieben werden, wenn die Anforderungen nach den Sätzen 2 und 3 erfüllt sind. Die Anforderungen des § 71 Absatz 1 gelten als erfüllt, wenn
-
-1. der Betrieb für Raumwärme oder Raumwärme und Warmwasser bivalent parallel oder bivalent teilparallel oder bivalent alternativ mit Vorrang für die Wärmepumpe erfolgt, so dass der Spitzenlasterzeuger nur eingesetzt wird, wenn der Wärmebedarf nicht mehr von der Wärmepumpe gedeckt werden kann,
-
-2. die einzelnen Wärmeerzeuger, aus denen die Wärmepumpen-Hybridheizung kombiniert ist, über eine gemeinsame, fernansprechbare Steuerung verfügen und
-
-3. der Spitzenlasterzeuger im Fall des Einsatzes von gasförmigen oder flüssigen Brennstoffen ein Brennwertkessel ist.
-
-(2) Eine Solarthermie-Hybridheizung, bestehend aus einer solarthermischen Anlage und in Kombination mit einer Gas-, Biomasse- oder Flüssigbrennstofffeuerung, darf nur eingebaut oder aufgestellt und betrieben werden, wenn die Anforderungen nach den Absätzen 3 bis 5 erfüllt sind.
-
-(3) Die solarthermische Anlage muss mindestens folgende Aperturflächen erreichen:
-
-1. bei Wohngebäuden mit höchstens zwei Wohneinheiten eine Fläche von mindestens 0,07 Quadratmetern Aperturfläche je Quadratmeter Nutzfläche oder
-
-2. bei Wohngebäuden mit mehr als zwei Wohneinheiten oder Nichtwohngebäuden eine Fläche von mindestens 0,06 Quadratmetern Aperturfläche je Quadratmeter Nutzfläche.
-
-(4) Im Fall einer Solarthermie-Hybridheizung nach Absatz 2 muss bei der Biomasse-, Gas- oder Flüssigbrennstofffeuerung ein Anteil von mindestens 60 Prozent der aus der Biomasse-, Gas- oder Flüssigbrennstofffeuerung bereitgestellten Wärme aus Biomasse oder grünem oder blauem Wasserstoff einschließlich daraus hergestellter Derivate erzeugt werden.
-
-(5) Sofern eine solarthermische Anlage mit kleinerer Aperturfläche als der in Absatz 3 genannten eingesetzt wird, ist die Reduktion der Anforderung an den Anteil von mit der Anlage bereitgestellter Wärme aus Biomasse oder grünem oder blauem Wasserstoff einschließlich daraus hergestellter Derivate nach Absatz 3 von 65 Prozent auf 60 Prozent entsprechend dem Anteil der eingesetzten Aperturfläche an der in Absatz 3 genannten Aperturfläche zu mindern.
-
-### § 71i — Allgemeine Übergangsfrist
-
-Im Fall eines Heizungsaustauschs nach den in § 71 Absatz 8 Satz 1 bis 3 genannten Zeitpunkten kann höchstens für fünf Jahre übergangsweise eine alte Heizungsanlage ausgetauscht und eine andere Heizungsanlage zum Zweck der Inbetriebnahme eingebaut oder aufgestellt und betrieben werden, die nicht die Anforderungen des § 71 Absatz 1 erfüllt. Die Frist nach Satz 1 beginnt mit dem Tag, an dem erstmals Arbeiten zum Austausch der Heizungsanlage durchgeführt werden. Sofern innerhalb der in Satz 1 genannten Frist ein weiterer Heizungstausch stattfindet, ist für den Fristbeginn nach Satz 1 der Zeitpunkt des erstmaligen Austauschs der alten Heizungsanlage maßgeblich. Satz 1 ist nicht anzuwenden für eine Etagenheizung nach § 71l Absatz 1 und für eine Einzelraumfeuerungsanlage nach § 71l Absatz 7 sowie für eine Hallenheizung nach § 71m.
-
-> (+++ § 71i Satz 2: Zur Anwendung vgl. § 71l Abs. 1 Satz 2, § 71m Abs. 1 Satz 3 u. § 71m Abs. 2 Satz 4 +++)
-
-### § 71j — Übergangsfristen bei Neu- und Ausbau eines Wärmenetzes
-
-(1) Bis zum Anschluss an ein Wärmenetz nach § 71b Absatz 1 oder Absatz 2 kann eine Heizungsanlage zum Zweck der Inbetriebnahme eingebaut oder aufgestellt und ohne Einhaltung der Anforderungen nach § 71 Absatz 1 oder § 71 Absatz 9 zur Wärmeerzeugung betrieben werden, wenn vor Einbau oder Aufstellung der Heizungsanlage zur Inbetriebnahme
-
-1. der Gebäudeeigentümer einen Vertrag zur Lieferung von mindestens 65 Prozent Wärme aus erneuerbaren Energien oder unvermeidbarer Abwärme sowie zum Anschluss des Gebäudes an ein Wärmenetz nachweist, auf dessen Basis er ab dem Zeitpunkt des Anschlusses des Gebäudes an das Wärmenetz, spätestens innerhalb von zehn Jahren nach Vertragsschluss, beliefert wird,
-
-2. der Wärmenetzbetreiber der nach Landesrecht zuständigen Behörde für das Versorgungsgebiet einen Wärmenetzausbau- und -dekarbonisierungsfahrplan, der in Einklang mit den jeweils geltenden gesetzlichen Anforderungen steht, mit zwei- bis dreijährlichen Meilensteinen für die Erschließung des Gebiets mit einem Wärmenetz vorgelegt hat und
-
-3. der Wärmenetzbetreiber sich gegenüber dem Gebäudeeigentümer verpflichtet, dass das Wärmenetz innerhalb der vom Wärmenetzausbau- und -dekarbonisierungsfahrplan vorgesehenen Fristen, spätestens innerhalb von zehn Jahren nach Vertragsschluss, in Betrieb genommen wird.
-
-(2) Sofern die nach Landesrecht zuständige Behörde durch Bescheid gegenüber dem Wärmenetzbetreiber feststellt, dass die Umsetzung der Maßnahmen des Wärmenetzausbau- und -dekarbonisierungsfahrplans zum Wärmenetzausbau vollständig oder für bestimmte Gebiete nicht weiterverfolgt wird, muss in den von der Feststellung betroffenen Gebieten jede Heizungsanlage, die spätestens bis zum Ablauf eines Jahres, nachdem der Bescheid bestandskräftig und die Bestandskraft öffentlich bekanntgegeben worden ist, neu eingebaut oder aufgestellt worden ist, die Anforderungen nach § 71 Absatz 1 spätestens bis zum Ablauf einer Übergangsfrist von drei Jahren nach öffentlicher Bekanntgabe des Eintritts der Bestandskraft des Bescheids erfüllen.
-
-(3) Sofern die Heizungsanlage nach Ablauf der Frist in Absatz 1 Satz 1 Nummer 3 nicht über das Wärmenetz mit mindestens 65 Prozent Wärme aus erneuerbaren Energien oder unvermeidbarer Abwärme betrieben oder versorgt werden kann, ist der Gebäudeeigentümer verpflichtet, die Anforderungen nach § 71 Absatz 1 nach Ablauf von drei Jahren ab Ablauf der Frist in Absatz 1 Satz 1 Nummer 3 einzuhalten.
-
-(4) Der Gebäudeeigentümer hat in den Fällen des Absatzes 2 oder des Absatzes 3 einen Anspruch gegen den Wärmenetzbetreiber, der sich nach Absatz 1 Satz 1 Nummer 1 zum Anschluss des Gebäudeeigentümers an das Wärmenetz verpflichtet hat, auf Erstattung der daraus entstehenden Mehrkosten. Dies ist nicht anzuwenden, wenn der Wärmenetzbetreiber die Entstehung der Mehrkosten nicht zu vertreten hat.
-
-### § 71k — Übergangsfristen bei einer Heizungsanlage, die sowohl Gas als auch Wasserstoff verbrennen kann; Festlegungskompetenz
-
-(1) Bis zum Anschluss an ein Wasserstoffnetz kann eine Heizungsanlage, die Erdgas verbrennen kann und auf die Verbrennung von 100 Prozent Wasserstoff umrüstbar ist, zum Zweck der Inbetriebnahme eingebaut oder aufgestellt und ohne Einhaltung der Anforderungen nach § 71 Absatz 1 oder Absatz 9 zur Wärmeerzeugung betrieben werden, wenn
-
-1. das Gebäude in einem Gebiet liegt, für das die nach Landesrecht zuständige Stelle unter Berücksichtigung eines Wärmeplans, der auf der Grundlage einer bundesgesetzlichen Regelung zur Wärmeplanung erstellt wurde, eine Entscheidung über die Ausweisung als Wasserstoffnetzausbaugebiet getroffen hat, und das spätestens bis zum Ablauf des 31. Dezember 2044 vollständig mit Wasserstoff versorgt werden soll und
-
-2. der Betreiber des Gasverteilernetzes, an dessen Netz die Heizungsanlage angeschlossen ist, und die nach Landesrecht für die Wärmeplanung zuständige Stelle bis zum Ablauf des 30. Juni 2028 einen einvernehmlichen, mit Zwischenzielen versehenen, verbindlichen Fahrplan für die bis zum Ablauf des 31. Dezember 2044 zu vollendende Umstellung der Netzinfrastruktur auf die vollständige Versorgung der Anschlussnehmer mit Wasserstoff beschlossen und veröffentlicht haben und darin mindestens festgelegt haben, a)in welchen technischen und zeitlichen Schritten die Umstellung der Infrastruktur und der Hochlauf auf Wasserstoff erfolgt; dabei muss der Fahrplan in Übereinstimmung mit den Netzentwicklungsplänen der Fernleitungsebene stehen oder der Betreiber des Gasverteilernetzes darlegen, wie vor Ort ausreichend Wasserstoff produziert und gespeichert werden kann,b)wie die Umstellung auf die vollständige Versorgung der Anschlussnehmer auf Wasserstoff finanziert wird, insbesondere, wer die Kosten der Umrüstungen und des Austauschs der nicht umrüstbaren Verbrauchsgeräte tragen soll, undc)mit welchen zeitlichen und räumlichen Zwischenschritten in den Jahren 2035 und 2040 die Umstellung von Netzteilen in Einklang mit den Klimaschutzzielen des Bundes unter Berücksichtigung der verbleibenden Treibhausgasemissionen erfolgt. in welchen technischen und zeitlichen Schritten die Umstellung der Infrastruktur und der Hochlauf auf Wasserstoff erfolgt; dabei muss der Fahrplan in Übereinstimmung mit den Netzentwicklungsplänen der Fernleitungsebene stehen oder der Betreiber des Gasverteilernetzes darlegen, wie vor Ort ausreichend Wasserstoff produziert und gespeichert werden kann, wie die Umstellung auf die vollständige Versorgung der Anschlussnehmer auf Wasserstoff finanziert wird, insbesondere, wer die Kosten der Umrüstungen und des Austauschs der nicht umrüstbaren Verbrauchsgeräte tragen soll, und mit welchen zeitlichen und räumlichen Zwischenschritten in den Jahren 2035 und 2040 die Umstellung von Netzteilen in Einklang mit den Klimaschutzzielen des Bundes unter Berücksichtigung der verbleibenden Treibhausgasemissionen erfolgt.
-
-(2) Der verbindliche Fahrplan nach Absatz 1 Nummer 2 muss einen Investitionsplan mit zwei- bis dreijährlichen Meilensteinen für die Umsetzung des Neubaus oder der Umstellung des Gasnetzes auf Wasserstoff enthalten.
-
-(3) Der Fahrplan nach Absatz 1 Nummer 2 wird nach Genehmigung durch die Bundesnetzagentur wirksam und veröffentlicht sowie von ihr regelmäßig alle drei Jahre überprüft. Die Bundesnetzagentur prüft dabei, ob die Anforderungen nach Absatz 1 Nummer 2 und Absatz 2 vorliegen und fristgerecht umgesetzt werden, insbesondere, ob
-
-1. die Umstellung der Infrastruktur auf Wasserstoff im Rahmen der rechtlichen Vorgaben technisch und wirtschaftlich gesichert erscheint und die Versorgung des Wasserstoffverteilnetzes fristgemäß über die darüberliegenden Netzebenen sichergestellt ist oder
-
-2. der Betreiber des Gasverteilernetzes eine Abkoppelung seines Netzes vom vorgelagerten Netz vorsieht und eine gesicherte Wasserstoffversorgung durch lokale Erzeugung nachgewiesen wird.
-
-(4) Sofern die Bundesnetzagentur nach Überprüfung nach Absatz 3 gegenüber dem Betreiber eines Gasverteilernetzes und der nach Landesrecht für die Wärmeplanung zuständigen Stelle durch Bescheid feststellt, dass die Umsetzung des Fahrplans nicht die Anforderungen nach Absatz 1 Nummer 2, Absatz 2 oder Absatz 3 erfüllt oder die beabsichtigte Umstellung oder der Neubau eines Wasserstoffverteilnetzes nicht weiterverfolgt wird, muss jede Heizungsanlage, die spätestens bis zum Ablauf eines Jahres, nachdem der Bescheid über eine nicht den Anforderungen genügende oder eingestellte Umsetzung des Fahrplans der Bundesnetzagentur bestandskräftig und die Bestandskraft öffentlich bekanntgegeben worden ist, neu eingebaut oder aufgestellt worden ist, die Anforderungen nach § 71 Absatz 1 spätestens bis zum Ablauf einer Übergangsfrist von drei Jahren nach öffentlicher Bekanntgabe des Eintritts der Bestandskraft des Bescheids erfüllen. Der Betreiber des geplanten Wasserstoffverteilnetzes muss die Entscheidung der Bundesnetzagentur in Textform jedem Anschlussnehmer unverzüglich mitteilen.
-
-(5) Für die Wahrnehmung der Aufgaben der Bundesnetzagentur nach diesem Gesetz sind die Bestimmungen des Teils 8 des Energiewirtschaftsgesetzes entsprechend anzuwenden.
-
-(6) Der Gebäudeeigentümer hat im Fall des Absatzes 4 einen Anspruch auf Erstattung der daraus entstehenden Mehrkosten gegen den Betreiber des Gasverteilernetzes, an dessen Netz seine Heizungsanlage angeschlossen ist. Dies ist nicht anzuwenden, wenn der Betreiber des Gasverteilernetzes die Entstehung der Mehrkosten nicht zu vertreten hat.
-
-(7) Eine Heizungsanlage ist nach Absatz 1 auf die Verbrennung von 100 Prozent Wasserstoff umrüstbar, wenn die Heizungsanlage mit niederschwelligen Maßnahmen nach dem Austausch einzelner Bauteile mit 100 Prozent Wasserstoff betrieben werden kann. Der Nachweis der Umrüstbarkeit auf die Verbrennung von 100 Prozent Wasserstoff im Sinne des Satzes 1 kann durch eine Hersteller- oder Handwerkererklärung erbracht werden.
-
-### § 71l — Übergangsfristen bei einer Etagenheizung oder einer Einzelraumfeuerungsanlage
-
-(1) In einem Gebäude, in dem mindestens eine Etagenheizung betrieben wird, sind die Anforderungen des § 71 Absatz 1 für Etagenheizungen erst fünf Jahre nach dem Zeitpunkt anzuwenden, zu dem die erste Etagenheizung oder zentrale Heizungsanlage ausgetauscht und eine andere Heizungsanlage zum Zweck der Inbetriebnahme in dem Gebäude eingebaut oder aufgestellt wurde. § 71i Satz 2 ist entsprechend anzuwenden.
-
-(2) Entscheidet sich der Verantwortliche bei einem Gebäude, in dem mindestens eine Etagenheizung betrieben wird, innerhalb der Frist nach Absatz 1 für eine teilweise oder vollständige Umstellung der Wärmeversorgung des Gebäudes auf eine zentrale Heizungsanlage zur Erfüllung der Anforderungen des § 71 Absatz 1, verlängert sich die Frist nach Absatz 1 für alle Wohnungen und sonstigen selbständigen Nutzungseinheiten, die von der Umstellung auf eine zentrale Heizungsanlage erfasst sind, um den Zeitraum bis zur Fertigstellung der zentralen Heizungsanlage, längstens jedoch um acht Jahre. Nach Fertigstellung der zentralen Heizungsanlage, spätestens 13 Jahre nach dem Zeitpunkt, zu dem die erste Etagenheizung oder zentrale Heizungsanlage ausgetauscht und eine andere Heizungsanlage zum Zweck der Inbetriebnahme eingebaut oder aufgestellt wurde, sind alle Wohnungen und sonstigen selbständigen Nutzungseinheiten, die von der Umstellung auf die zentrale Heizungsanlage erfasst sind und deren Etagenheizungen ausgetauscht werden, an die zentrale Heizungsanlage anzuschließen, sobald sie ausgetauscht werden müssen. Etagenheizungen, die innerhalb der Frist des Satzes 2 zum Zweck der Inbetriebnahme eingebaut oder aufgestellt wurden, sind erst nach dem Ablauf eines weiteren Jahres an die zentrale Heizungsanlage anzuschließen. Für Wohnungen und sonstige selbständige Nutzungseinheiten, die weiterhin mit Etagenheizungen versorgt werden sollen, muss jede nach Ablauf der Frist des Absatzes 1 zum Zweck der Inbetriebnahme neu eingebaute oder aufgestellte Etagenheizung die Anforderungen des § 71 Absatz 1 erfüllen. Für Etagenheizungen, die innerhalb der Frist des Absatzes 1 zum Zweck der Inbetriebnahme eingebaut oder aufgestellt wurden, sind die Anforderungen nach § 71 Absatz 1 erst nach dem Ablauf eines weiteren Jahres anzuwenden. Für Wohnungen und sonstige selbständige Nutzungseinheiten mit Etagenheizungen, die an eine bestehende zentrale Heizungsanlage angeschlossen werden, gelten die Anforderungen des § 71 Absatz 1 als erfüllt.
-
-(3) Entscheidet sich der Verantwortliche bei einem Gebäude, in dem mindestens eine Etagenheizung betrieben wird, innerhalb der Frist des Absatzes 1 Satz 1 dafür, dass die Wohnungen und sonstigen selbständigen Nutzungseinheiten mit Etagenheizungen weiterhin mit Etagenheizungen oder zusätzliche Wohnungen oder selbständige Nutzungseinheiten künftig mit Etagenheizungen betrieben werden sollen, muss jede nach Ablauf dieser Frist neu eingebaute oder aufgestellte Etagenheizung die Anforderungen des § 71 Absatz 1 erfüllen. Absatz 2 Satz 5 ist entsprechend anzuwenden.
-
-(4) Sofern der Verantwortliche innerhalb der Frist des Absatzes 1 Satz 1 keine Entscheidung nach Absatz 2 Satz 1 oder nach Absatz 3 Satz 1 trifft, ist er zur vollständigen Umstellung auf eine zentrale Heizungsanlage verpflichtet. Für die Umstellung sind die Vorgaben des Absatzes 2 anzuwenden.
-
-(5) Die Entscheidung nach Absatz 2 oder Absatz 3 ist dem bevollmächtigten Bezirksschornsteinfeger unverzüglich in Textform mitzuteilen.
-
-(6) In einem Gebäude, in dem mindestens eine Einzelraumfeuerungsanlage im Sinne des § 2 Nummer 3 der Verordnung über kleine und mittlere Feuerungsanlagen zur Erzeugung von Raumwärme, Warmwasser oder einer Kombination davon betrieben wird, sind die Absätze 1 bis 5 anzuwenden, sobald die erste Einzelraumfeuerungsanlage zum Zweck der Inbetriebnahme in dem Gebäude eingebaut oder aufgestellt wurde.
-
-> (+++ § 71l Abs. 4 u. 5: Zur Anwendung vgl. § 71n Abs. 6 Satz 2 +++)
-
-### § 71m — Übergangsfrist bei einer Hallenheizung
-
-(1) Abweichend von den Anforderungen des § 71 Absatz 1 kann höchstens für zehn Jahre nach dem Austausch der ersten einzelnen dezentralen Gebläse- oder Strahlungsheizung eine neue einzelne dezentrale Gebläse- oder Strahlungsheizung in einem Bestandsgebäude zur Beheizung einer Gebäudezone mit mehr als 4 Meter Raumhöhe zum Zweck der Inbetriebnahme eingebaut oder aufgestellt und betrieben werden, sofern die neue Anlage der besten verfügbaren Technik entspricht. Alle einzelnen dezentralen Gebläse- oder Strahlungsheizungen der Halle oder eine zentrale Heizungsanlage müssen spätestens innerhalb eines Jahres nach Ablauf der Frist von Satz 1 die Anforderungen nach § 71 Absatz 1 erfüllen. § 71i Satz 2 ist entsprechend anzuwenden.
-
-(2) Abweichend von den Anforderungen des § 71 Absatz 1 kann einmalig und höchstens für zwei Jahre nach dem Austausch der Altanlage ein dezentrales Heizsystem in Bestandsgebäuden zur Beheizung von Gebäudezonen mit mehr als 4 Meter Raumhöhe zum Zweck der Inbetriebnahme eingebaut oder aufgestellt und betrieben werden. Nach Ablauf der zwei Jahre muss das neu aufgestellte oder eingebaute dezentrale Heizsystem mit mindestens 65 Prozent erneuerbaren Energien betrieben werden, sofern der Betreiber nicht nachweist, dass der Endenergieverbrauch des Gebäudes für Raumwärme gegenüber dem Endenergieverbrauch vor der Erneuerung des Heizungssystems über einen Zeitraum von einem Jahr um mindestens 40 Prozent verringert wurde. Wurde der Endenergieverbrauch nach Satz 2 um weniger als 40 Prozent, mindestens aber 25 Prozent verringert, kann der fehlende Prozentsatz in Bezug auf 40 Prozent Verringerung des Endenergieverbrauchs ausgeglichen werden durch den gleichen Prozentsatz in Bezug auf die Nutzung von 65 Prozent erneuerbaren Energien. § 71i Satz 2 ist entsprechend anzuwenden.
-
-### § 71n — Verfahren für Gemeinschaften der Wohnungseigentümer
-
-(1) Für ein Gebäude, in dem Wohnungs- oder Teileigentum besteht und in dem mindestens eine Etagenheizung zum Zweck der Inbetriebnahme eingebaut oder aufgestellt ist, ist die Gemeinschaft der Wohnungseigentümer verpflichtet, bis zum Ablauf des 31. Dezember 2024 von dem bevollmächtigten Bezirksschornsteinfeger die Mitteilung der im Kehrbuch vorhandenen, für die Entscheidung über eine zukünftige Wärmeversorgung erforderlichen Informationen zu verlangen. Dies umfasst Informationen, die für die Planung einer Zentralisierung der Versorgung mit Wärme notwendig sind. Zu den Informationen nach den Sätzen 1 und 2 gehören solche über
-
-1. die Art der Anlage,
-
-2. das Alter der Anlage,
-
-3. die Funktionstüchtigkeit der Anlage und
-
-4. die Nennwärmeleistung der Anlage.
-
-(2) Die Gemeinschaft der Wohnungseigentümer ist verpflichtet, bis zum Ablauf des 31. Dezember 2024 von den Wohnungseigentümern der Wohnungen oder sonstigen selbständigen Nutzungseinheiten, in denen eine Etagenheizung zum Zwecke der Inbetriebnahme eingebaut oder aufgestellt ist, die Mitteilung von Informationen über die zum Sondereigentum gehörenden Anlagen und Ausstattungen zu verlangen, die für eine Ersteinschätzung etwaigen Handlungsbedarfs zur Erfüllung der Anforderungen des § 71 Absatz 1 dienlich sein können. Hierzu zählen insbesondere Informationen über
-
-1. den Zustand der Heizungsanlage, die die Wohnungseigentümer aus eigener Nutzungserfahrung oder aus der Beauftragung von Handwerkern erlangt haben,
-
-2. sämtliche weiteren Bestandteile der Heizungsanlage, die zum Sondereigentum gehören, etwa Leitungen und Heizkörper, sowie sämtliche Modifikationen, die die Wohnungseigentümer selbst durchgeführt oder beauftragt haben, und
-
-3. Ausstattungen zur Effizienzsteigerung, die im Sondereigentum stehen.
-
-(3) Nach Ablauf der Mitteilungsfrist nach Absatz 2 Satz 3 stellt die Gemeinschaft der Wohnungseigentümer die erhaltenen Informationen den Wohnungseigentümern innerhalb von drei Monaten in konsolidierter Fassung zur Verfügung.
-
-(4) Sobald die Gemeinschaft der Wohnungseigentümer davon Kenntnis erlangt, dass die erste Etagenheizung ausgetauscht und eine andere Heizungsanlage zum Zweck der Inbetriebnahme eingebaut oder aufgestellt wurde, hat der Verwalter unverzüglich die Wohnungseigentümerversammlung einzuberufen. In der Wohnungseigentümerversammlung ist über die Vorgehensweise zur Erfüllung der Anforderungen des § 71 Absatz 1 zu beraten und auf die Rechtsfolge des § 71l Absatz 4 hinzuweisen.
-
-(5) Die Wohnungseigentümer haben innerhalb der Frist des § 71l Absatz 1 Satz 1 über die Erfüllung der Anforderungen nach § 71 Absatz 1 zu beschließen. Für die Erfüllung dieser Anforderungen ist ein Umsetzungskonzept zu erarbeiten, zu beschließen und auszuführen. Bis zur vollständigen Umsetzung ist mindestens einmal jährlich in der Wohnungseigentümerversammlung über den Stand der Umsetzung der Erfüllung der Anforderungen des § 71 Absatz 1 zu berichten.
-
-(6) Die Beibehaltung mindestens einer Etagenheizung kann nur mit zwei Dritteln der abgegebenen Stimmen und der Hälfte aller Miteigentumsanteile beschlossen werden. § 71l Absatz 4 und 5 ist entsprechend anzuwenden.
-
-(7) Die Wohnungseigentümer, deren Wohnungen oder sonstige selbständige Nutzungseinheiten an eine zentrale Heizungsanlage angeschlossen werden, haben die Kosten der Umstellung der Wärmeversorgung auf eine zentrale Heizungsanlage nach dem Verhältnis ihrer Miteigentumsanteile zu tragen. Über die Verteilung von Kosten, die aus der Durchführung von Maßnahmen im Sondereigentum entstehen, können die Wohnungseigentümer durch Beschluss entscheiden. Ist das für einen Anschluss notwendige Verteilnetz oder eine zentrale Heizungsanlage bereits vorhanden, so haben die Wohnungseigentümer, deren Wohnungen oder sonstige selbständige Nutzungseinheiten daran angeschlossen werden, einen angemessenen Ausgleich zu leisten. § 16 Absatz 2 Satz 2 des Wohnungseigentumsgesetzes ist entsprechend anzuwenden.
-
-(8) Die Absätze 1 bis 7 sind entsprechend für Wohnungen und sonstige selbständige Nutzungseinheiten anzuwenden, in denen mindestens eine Einzelraumfeuerungsanlage im Sinne des § 71l Absatz 7 eingebaut oder aufgestellt ist und betrieben wird.
-
-### § 71o — Regelungen zum Schutz von Mietern
-
-(1) In einem Gebäude mit Wohnungen, die vermietet sind, kann der Vermieter beim Einbau einer Wärmepumpe nach § 71c eine Mieterhöhung aufgrund einer Modernisierungsmaßnahme nach § 559 Absatz 1 oder § 559e Absatz 1 des Bürgerlichen Gesetzbuches in voller Höhe nur verlangen, wenn er den Nachweis erbracht hat, dass die Jahresarbeitszahl der Wärmepumpe über 2,5 liegt. Ein Nachweis nach Satz 1 ist nicht erforderlich, wenn das Gebäude
-
-1. nach 1996 errichtet worden ist,
-
-2. mindestens nach den Vorgaben der Wärmeschutzverordnung vom 16. August 1994 (BGBl. I S. 2121) in der bis zum Ablauf des 31. Januar 2002 geltenden Fassung erbaut worden ist oder der Gebäudeeigentümer nachweist, dass der Jahres-Heizwärmebedarf die Anforderungen nach der Wärmeschutzverordnung vom 16. August 1994 (BGBl. I S. 2121) in der bis zum Ablauf des 31. Januar 2002 geltenden Fassung nicht überschreitet,
-
-3. nach einer Sanierung mindestens den Anforderungen des Effizienzhausniveaus 115 oder 100 entspricht oder
-
-4. mit einer Vorlauftemperatur beheizt werden kann, die nicht mehr als 55 Grad Celsius bei lokaler Norm-Außentemperatur beträgt.
-
-(2) Sofern der Nachweis nach Absatz 1 Satz 1 nicht erbracht wird, kann der Vermieter für eine Mieterhöhung nach § 559 Absatz 1 oder § 559e Absatz 1 des Bürgerlichen Gesetzbuches nur 50 Prozent der für die Wohnung aufgewendeten Kosten zugrunde legen.
-
-(3) Absatz 1 ist auf sonstige Formen der entgeltlichen Nutzungsüberlassung von Gebäuden oder Teilen von diesen oder Wohnungen oder Teilen von diesen entsprechend anzuwenden.
-
-### § 71p — Verordnungsermächtigung zu dem Einsatz von Kältemitteln in elektrischen Wärmepumpen und Wärmepumpen-Hybridheizungen
-
-Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates den Einsatz natürlicher Kältemittel in elektrischen Wärmepumpen und in Wärmepumpen-Hybridheizungen vorzuschreiben, die zum Zweck der Inbetriebnahme in einem Gebäude eingebaut oder aufgestellt werden. In der Rechtsverordnung sind die zulässigen Kältemittel festzulegen. Soweit erforderlich, können Ausnahmeregelungen vorgesehen werden für Fälle, in denen brennbare natürliche Kältemittel aus Sicherheitsgründen nicht eingesetzt werden können.
-
-### § 72 — Betriebsverbot für Heizkessel, Ölheizungen
-
-(1) Eigentümer von Gebäuden dürfen ihre Heizkessel, die mit einem flüssigen oder gasförmigen Brennstoff beschickt werden und vor dem 1. Januar 1991 eingebaut oder aufgestellt worden sind, nicht mehr betreiben.
-
-(2) Eigentümer von Gebäuden dürfen ihre Heizkessel, die mit einem flüssigen oder gasförmigen Brennstoff beschickt werden und ab dem 1. Januar 1991 eingebaut oder aufgestellt worden sind, nach Ablauf von 30 Jahren nach Einbau oder Aufstellung nicht mehr betreiben.
-
-(3) Die Absätze 1 und 2 sind nicht anzuwenden auf
-
-1. Niedertemperatur-Heizkessel und Brennwertkessel,
-
-2. heizungstechnische Anlagen, deren Nennleistung weniger als 4 Kilowatt oder mehr als 400 Kilowatt beträgt sowie
-
-3. heizungstechnische Anlagen mit Gas-, Biomasse- oder Flüssigbrennstofffeuerung als Bestandteil einer Wärmepumpen-Hybridheizung oder einer Solarthermie-Hybridheizung nach § 71h, soweit diese nicht mit fossilen Brennstoffen betrieben werden.
-
-(4) Heizkessel dürfen längstens bis zum Ablauf des 31. Dezember 2044 mit fossilen Brennstoffen betrieben werden.
-
-> (+++ § 72 Abs. 4: Zur Anwendung vgl. § 73 Abs. 3 +++)
-
-### § 73 — Ausnahme
-
-(1) Bei einem Wohngebäude mit nicht mehr als zwei Wohnungen, von denen der Eigentümer eine Wohnung am 1. Februar 2002 selbst bewohnt hat, sind die Pflichten nach § 69 Absatz 2 und § 72 Absatz 1 und 2 erst im Falle eines Eigentümerwechsels nach dem 1. Februar 2002 von dem neuen Eigentümer zu erfüllen.
-
-(2) Die Frist zur Pflichterfüllung beträgt zwei Jahre ab dem ersten Eigentumsübergang nach dem 1. Februar 2002.
-
-(3) § 72 Absatz 4 ist entsprechend anzuwenden.
-
-## Abschnitt 3: Energetische Inspektion von Klimaanlagen
+## Abschnitt 4: Energetische Inspektion von Klimaanlagen
 
 ### § 74 — Betreiberpflicht
 
@@ -1162,9 +1121,13 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 (3) Im Falle eines Nichtwohngebäudes entfällt die Pflicht nach Absatz 1,
 
-1. wenn das Gebäude mit einem System für die Gebäudeautomation und Gebäuderegelung nach § 71a Absatz 5 ausgestattet ist oder
+1. wenn das Gebäude mit einem System für die Gebäudeautomation und Gebäuderegelung nach § 56 Absatz 5 ausgestattet ist oder
 
-2. sofern die Gesamtauswirkungen eines solchen Ansatzes gleichwertig sind, wenn die Klimaanlage oder kombinierte Klima- und Lüftungsanlage a)unter eine vertragliche Vereinbarung über ein Niveau der Gesamtenergieeffizienz oder eine Energieeffizienzverbesserung fällt, insbesondere unter einen Energieleistungsvertrag nach § 3 Absatz 1 Nummer 8a, oderb)von einem Versorgungsunternehmen oder einem Netzbetreiber betrieben wird und demnach systemseitigen Maßnahmen zur Überwachung der Effizienz unterliegt. unter eine vertragliche Vereinbarung über ein Niveau der Gesamtenergieeffizienz oder eine Energieeffizienzverbesserung fällt, insbesondere unter einen Energieleistungsvertrag nach § 3 Absatz 1 Nummer 8a, oder von einem Versorgungsunternehmen oder einem Netzbetreiber betrieben wird und demnach systemseitigen Maßnahmen zur Überwachung der Effizienz unterliegt.
+2. sofern die Gesamtauswirkungen eines solchen Ansatzes gleichwertig sind, wenn die Klimaanlage oder kombinierte Klima- und Lüftungsanlage
+
+a) unter eine vertragliche Vereinbarung über ein Niveau der Gesamtenergieeffizienz oder eine Energieeffizienzverbesserung fällt, insbesondere unter einen Energieleistungsvertrag nach § 3 Absatz 1 Nummer 8a, oder
+
+b) von einem Versorgungsunternehmen oder einem Netzbetreiber betrieben wird und demnach systemseitigen Maßnahmen zur Überwachung der Effizienz unterliegt.
 
 (4) Die Pflicht nach Absatz 1 besteht nicht, wenn eine Klimaanlage oder eine kombinierte Klima- und Lüftungsanlage in ein Wohngebäude eingebaut ist, das ausgestattet ist mit
 
@@ -1234,19 +1197,23 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 (3) Ein Energieausweis ist für eine Gültigkeitsdauer von zehn Jahren auszustellen. Unabhängig davon verliert er seine Gültigkeit, wenn nach § 80 Absatz 2 ein neuer Energieausweis erforderlich wird.
 
+(4) Auf ein kleines Gebäude sind die Vorschriften dieses Abschnitts nicht anzuwenden. Auf ein Baudenkmal ist § 80 Absatz 3 bis 7 nicht anzuwenden.
+
 > § 79 Abs. 4 Satz 1 Kursivdruck: Gliederungseinheit "Abschnitt" in Teil 5 nicht vorhanden.
 
 ### § 80 — Ausstellung und Verwendung von Energieausweisen
 
 (1) Wird ein Gebäude errichtet, ist ein Energiebedarfsausweis unter Zugrundelegung der energetischen Eigenschaften des fertiggestellten Gebäudes auszustellen. Der Eigentümer hat sicherzustellen, dass der Energieausweis unverzüglich nach Fertigstellung des Gebäudes ausgestellt und ihm der Energieausweis oder eine Kopie hiervon übergeben wird. Die Sätze 1 und 2 sind für den Bauherren entsprechend anzuwenden, wenn der Eigentümer nicht zugleich Bauherr des Gebäudes ist. Der Eigentümer hat den Energieausweis der nach Landesrecht zuständigen Behörde auf Verlangen vorzulegen.
 
-(2) Werden bei einem bestehenden Gebäude Änderungen im Sinne des § 48 ausgeführt, ist ein Energiebedarfsausweis unter Zugrundelegung der energetischen Eigenschaften des geänderten Gebäudes auszustellen, wenn unter Anwendung des § 50 Absatz 1 und 2 für das gesamte Gebäude Berechnungen nach § 50 Absatz 3 durchgeführt werden. Absatz 1 Satz 2 bis 4 ist entsprechend anzuwenden.
+(2) Werden bei einem bestehenden Gebäude Änderungen im Sinne des § 36 ausgeführt, ist ein Energiebedarfsausweis unter Zugrundelegung der energetischen Eigenschaften des geänderten Gebäudes auszustellen, wenn unter Anwendung des § 38 Absatz 1 und 2 für das gesamte Gebäude Berechnungen nach § 38 Absatz 3 durchgeführt werden. Absatz 1 Satz 2 bis 4 ist entsprechend anzuwenden.
 
 (3) Soll ein mit einem Gebäude bebautes Grundstück oder Wohnungs- oder Teileigentum verkauft, ein Erbbaurecht an einem bebauten Grundstück begründet oder übertragen oder ein Gebäude, eine Wohnung oder eine sonstige selbständige Nutzungseinheit vermietet, verpachtet oder verleast werden, ist ein Energieausweis auszustellen, wenn nicht bereits ein gültiger Energieausweis für das Gebäude vorliegt. In den Fällen des Satzes 1 ist für Wohngebäude, die weniger als fünf Wohnungen haben und für die der Bauantrag vor dem 1. November 1977 gestellt worden ist, ein Energiebedarfsausweis auszustellen. Satz 2 ist nicht anzuwenden, wenn das Wohngebäude
 
 1. schon bei der Baufertigstellung das Anforderungsniveau der Wärmeschutzverordnung vom 11. August 1977 (BGBl. I S. 1554) erfüllt hat oder
 
 2. durch spätere Änderungen mindestens auf das in Nummer 1 bezeichnete Anforderungsniveau gebracht worden ist.
+
+Bei der Ermittlung der energetischen Eigenschaften des Wohngebäudes nach Satz 3 können die Bestimmungen über die vereinfachte Datenerhebung nach § 38 Absatz 4 angewendet werden.
 
 (4) Im Falle eines Verkaufs oder der Bestellung eines Rechts im Sinne des Absatzes 3 Satz 1 hat der Verkäufer oder der Immobilienmakler dem potenziellen Käufer spätestens bei der Besichtigung einen Energieausweis oder eine Kopie hiervon vorzulegen. Die Vorlagepflicht wird auch durch einen deutlich sichtbaren Aushang oder ein deutlich sichtbares Auslegen während der Besichtigung erfüllt. Findet keine Besichtigung statt, haben der Verkäufer oder der Immobilienmakler den Energieausweis oder eine Kopie hiervon dem potenziellen Käufer unverzüglich vorzulegen. Der Energieausweis oder eine Kopie hiervon ist spätestens dann unverzüglich vorzulegen, wenn der potenzielle Käufer zur Vorlage auffordert. Unverzüglich nach Abschluss des Kaufvertrages hat der Verkäufer oder der Immobilienmakler dem Käufer den Energieausweis oder eine Kopie hiervon zu übergeben. Im Falle des Verkaufs eines Wohngebäudes mit nicht mehr als zwei Wohnungen hat der Käufer nach Übergabe des Energieausweises ein informatorisches Beratungsgespräch zum Energieausweis mit einer nach § 88 zur Ausstellung von Energieausweisen berechtigten Person zu führen, wenn ein solches Beratungsgespräch als einzelne Leistung unentgeltlich angeboten wird.
 
@@ -1262,11 +1229,11 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 (1) Wird ein Energieausweis für ein zu errichtendes Gebäude auf der Grundlage des berechneten Energiebedarfs ausgestellt, sind die Ergebnisse der nach den §§ 15 und 16 oder nach den §§ 18 und 19 erforderlichen Berechnungen zugrunde zu legen. In den Fällen des § 31 Absatz 1 sind die Kennwerte zu verwenden, die in den Bekanntmachungen nach § 31 Absatz 2 der jeweils zutreffenden Ausstattungsvariante zugewiesen sind.
 
-(2) Wird ein Energieausweis für ein bestehendes Gebäude auf der Grundlage des berechneten Energiebedarfs ausgestellt, ist auf die erforderlichen Berechnungen § 50 Absatz 3 und 4 entsprechend anzuwenden.
+(2) Wird ein Energieausweis für ein bestehendes Gebäude auf der Grundlage des berechneten Energiebedarfs ausgestellt, ist auf die erforderlichen Berechnungen § 38 Absatz 3 und 4 entsprechend anzuwenden.
 
 ### § 82 — Energieverbrauchsausweis
 
-(1) Wird ein Energieausweis auf der Grundlage des erfassten Endenergieverbrauchs ausgestellt, sind der witterungsbereinigte Endenergie- und Primärenergieverbrauch nach Maßgabe der Absätze 2 bis 5 zu berechnen. Die Bestimmungen des § 50 Absatz 4 über die vereinfachte Datenerhebung sind entsprechend anzuwenden.
+(1) Wird ein Energieausweis auf der Grundlage des erfassten Endenergieverbrauchs ausgestellt, sind der witterungsbereinigte Endenergie- und Primärenergieverbrauch nach Maßgabe der Absätze 2 bis 5 zu berechnen. Die Bestimmungen des § 38 Absatz 4 über die vereinfachte Datenerhebung sind entsprechend anzuwenden.
 
 (2) Bei einem Wohngebäude ist der Endenergieverbrauch für Heizung und Warmwasserbereitung zu ermitteln und in Kilowattstunden pro Jahr und Quadratmeter Gebäudenutzfläche anzugeben. Ist im Fall dezentraler Warmwasserbereitung in einem Wohngebäude der hierauf entfallende Verbrauch nicht bekannt, ist der Endenergieverbrauch um eine Pauschale von 20 Kilowattstunden pro Jahr und Quadratmeter Gebäudenutzfläche zu erhöhen. Im Fall der Kühlung von Raumluft in einem Wohngebäude ist der für Heizung und Warmwasser ermittelte Endenergieverbrauch um eine Pauschale von 6 Kilowattstunden pro Jahr und Quadratmeter gekühlter Gebäudenutzfläche zu erhöhen. Ist die Gebäudenutzfläche nicht bekannt, kann sie bei Wohngebäuden mit bis zu zwei Wohneinheiten mit beheiztem Keller pauschal mit dem 1,35fachen Wert der Wohnfläche, bei sonstigen Wohngebäuden mit dem 1,2fachen Wert der Wohnfläche angesetzt werden. Bei Nichtwohngebäuden ist der Endenergieverbrauch für Heizung, Warmwasserbereitung, Kühlung, Lüftung und eingebaute Beleuchtung zu ermitteln und in Kilowattstunden pro Jahr und Quadratmeter Nettogrundfläche anzugeben.
 
@@ -1280,13 +1247,15 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 3. eine Kombination von Verbrauchsdaten nach den Nummern 1 und 2.
 
-(5) Für die Witterungsbereinigung des Endenergieverbrauchs und die angemessene rechnerische Berücksichtigung längerer Leerstände sowie die Berechnung des Primärenergieverbrauchs auf der Grundlage des ermittelten Endenergieverbrauchs ist ein den anerkannten Regeln der Technik entsprechendes Verfahren anzuwenden. Die Einhaltung der anerkannten Regeln der Technik wird vermutet, soweit bei der Ermittlung des Energieverbrauchs Vereinfachungen verwendet werden, die vom Bundesministerium für Wirtschaft und Energie und vom Bundesministerium des Innern, für Bau und Heimat im Bundesanzeiger gemeinsam bekannt gemacht worden sind.
+Den zu verwendenden Verbrauchsdaten sind mindestens die Abrechnungen aus einem zusammenhängenden Zeitraum von 36 Monaten zugrunde zu legen, der die jüngste Abrechnungsperiode einschließt, deren Ende nicht mehr als 18 Monate zurückliegen darf. Bei der Ermittlung nach Satz 2 sind längere Leerstände rechnerisch angemessen zu berücksichtigen. Der maßgebliche Energieverbrauch ist der durchschnittliche Verbrauch in dem zugrunde gelegten Zeitraum.
+
+(5) Für die Witterungsbereinigung des Endenergieverbrauchs und die angemessene rechnerische Berücksichtigung längerer Leerstände sowie die Berechnung des Primärenergieverbrauchs auf der Grundlage des ermittelten Endenergieverbrauchs ist ein den anerkannten Regeln der Technik entsprechendes Verfahren anzuwenden. Die Einhaltung der anerkannten Regeln der Technik wird vermutet, soweit bei der Ermittlung des Energieverbrauchs Vereinfachungen verwendet werden, die vom Bundesministerium für Wirtschaft und Energie und vom Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen im Bundesanzeiger gemeinsam bekannt gemacht worden sind.
 
 ### § 83 — Ermittlung und Bereitstellung von Daten
 
-(1) Der Aussteller ermittelt die Daten, die in den Fällen des § 80 Absatz 3 Satz 3 benötigt werden, sowie die Daten, die nach § 81 Absatz 1 und 2 in Verbindung mit den §§ 20 bis 33 und § 50 oder nach § 82 Absatz 1, 2 Satz 1 oder Satz 5 und Absatz 4 Satz 1 Grundlage für die Ausstellung des Energieausweises sind, selbst oder verwendet die entsprechenden vom Eigentümer des Gebäudes bereitgestellten Daten. Der Aussteller hat dafür Sorge zu tragen, dass die von ihm ermittelten Daten richtig sind.
+(1) Der Aussteller ermittelt die Daten, die in den Fällen des § 80 Absatz 3 Satz 3 benötigt werden, sowie die Daten, die nach § 81 Absatz 1 und 2 in Verbindung mit den §§ 20 bis 33 und § 38 oder nach § 82 Absatz 1, 2 Satz 1 oder Satz 5 und Absatz 4 Satz 1 Grundlage für die Ausstellung des Energieausweises sind, selbst oder verwendet die entsprechenden vom Eigentümer des Gebäudes bereitgestellten Daten. Der Aussteller hat dafür Sorge zu tragen, dass die von ihm ermittelten Daten richtig sind.
 
-(2) Wird ein Energiebedarfsausweis ausgestellt und stellt der Aussteller keine eigenen Berechnungen, die nach den §§ 15 und 16, nach den §§ 18 und 19 oder nach § 50 Absatz 3 erforderlich sind, an, hat er die Berechnungen einzusehen oder sich vom Eigentümer zur Verfügung stellen zu lassen. Wird ein Energieverbrauchsausweis ausgestellt und stellt der Aussteller keine eigenen Berechnungen nach § 82 Absatz 1 an, hat er die Berechnungen einzusehen oder sich vom Eigentümer zur Verfügung stellen zu lassen.
+(2) Wird ein Energiebedarfsausweis ausgestellt und stellt der Aussteller keine eigenen Berechnungen, die nach den §§ 15 und 16, nach den §§ 18 und 19 oder nach § 38 Absatz 3 erforderlich sind, an, hat er die Berechnungen einzusehen oder sich vom Eigentümer zur Verfügung stellen zu lassen. Wird ein Energieverbrauchsausweis ausgestellt und stellt der Aussteller keine eigenen Berechnungen nach § 82 Absatz 1 an, hat er die Berechnungen einzusehen oder sich vom Eigentümer zur Verfügung stellen zu lassen.
 
 (3) Stellt der Eigentümer des Gebäudes die Daten bereit, hat er dafür Sorge zu tragen, dass die Daten richtig sind. Der Aussteller muss die vom Eigentümer bereitgestellten Daten sorgfältig prüfen und darf die Daten seinen Berechnungen nicht zugrunde legen, wenn Zweifel an deren Richtigkeit bestehen.
 
@@ -1294,7 +1263,7 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 (1) Der Aussteller hat ein bestehendes Gebäude, für das er einen Energieausweis erstellt, vor Ort zu begehen oder sich für eine Beurteilung der energetischen Eigenschaften geeignete Bildaufnahmen des Gebäudes zur Verfügung stellen zu lassen und im Energieausweis Empfehlungen für Maßnahmen zur kosteneffizienten Verbesserung der energetischen Eigenschaften des Gebäudes (Energieeffizienz) in Form von kurz gefassten fachlichen Hinweisen zu geben (Modernisierungsempfehlungen), es sei denn, die fachliche Beurteilung hat ergeben, dass solche Maßnahmen nicht möglich sind. Die Modernisierungsempfehlungen beziehen sich auf Maßnahmen am gesamten Gebäude, an einzelnen Außenbauteilen sowie an Anlagen und Einrichtungen im Sinne dieses Gesetzes.
 
-(2) Die Bestimmungen des § 50 Absatz 4 über die vereinfachte Datenerhebung sind entsprechend anzuwenden. Sind Modernisierungsempfehlungen nicht möglich, hat der Aussteller dies im Energieausweis zu vermerken.
+(2) Die Bestimmungen des § 38 Absatz 4 über die vereinfachte Datenerhebung sind entsprechend anzuwenden. Sind Modernisierungsempfehlungen nicht möglich, hat der Aussteller dies im Energieausweis zu vermerken.
 
 ### § 85 — Angaben im Energieausweis
 
@@ -1328,7 +1297,7 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 14. wesentliche Energieträger für Heizung und Warmwasser,
 
-15. Art der genutzten erneuerbaren Energien zur Erfüllung der Anforderungen nach § 71 Absatz 1,
+15. (weggefallen)
 
 16. Art der Lüftung und, falls vorhanden, Art der Kühlung,
 
@@ -1348,7 +1317,15 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 3. bei Neubau eines Wohn- oder Nichtwohngebäudes: Einhaltung des sommerlichen Wärmeschutzes,
 
-4. das für die Energiebedarfsrechnung verwendete Verfahren: a)Verfahren nach den §§ 20, 21,b)Modellgebäudeverfahren nach § 31,c)Verfahren nach § 32 oderd)Vereinfachungen nach § 50 Absatz 4, Verfahren nach den §§ 20, 21, Modellgebäudeverfahren nach § 31, Verfahren nach § 32 oder Vereinfachungen nach § 50 Absatz 4,
+4. das für die Energiebedarfsrechnung verwendete Verfahren:
+
+a) Verfahren nach den §§ 20, 21,
+
+b) Modellgebäudeverfahren nach § 31,
+
+c) Verfahren nach § 32 oder
+
+d) Vereinfachungen nach § 38 Absatz 4,
 
 5. bei einem Wohngebäude: der Endenergiebedarf für Wärme,
 
@@ -1382,7 +1359,7 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 (7) Vor Übergabe des neu ausgestellten Energieausweises an den Eigentümer hat der Aussteller die nach § 98 Absatz 2 zugeteilte Registriernummer einzutragen.
 
-(8) Das Bundesministerium für Wirtschaft und Klimaschutz erstellt gemeinsam mit dem Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen Muster zu den Energiebedarfs- und den Energieverbrauchsausweisen, nach denen Energieausweise auszustellen sind, sowie Muster für den Aushang von Energieausweisen nach § 80 Absatz 6 und 7 und macht diese im Bundesanzeiger bekannt.
+(8) Das Bundesministerium für Wirtschaft und Energie erstellt gemeinsam mit dem Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen Muster zu den Energiebedarfs- und den Energieverbrauchsausweisen, nach denen Energieausweise auszustellen sind, sowie Muster für den Aushang von Energieausweisen nach § 80 Absatz 6 und 7 und macht diese im Bundesanzeiger bekannt.
 
 ### § 86 — Energieeffizienzklasse eines Wohngebäudes
 
@@ -1414,11 +1391,23 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 1. die nach bauordnungsrechtlichen Vorschriften der Länder zur Unterzeichnung von bautechnischen Nachweisen des Wärmeschutzes oder der Energieeinsparung bei der Errichtung von Gebäuden berechtigt ist, im Rahmen der jeweiligen Nachweisberechtigung,
 
-2. die eine der in Absatz 2 genannten Voraussetzungen erfüllt und einen berufsqualifizierenden Hochschulabschluss erworben hat a)in einer der Fachrichtungen Architektur, Innenarchitektur, Hochbau, Bauingenieurwesen, Technische Gebäudeausrüstung, Physik, Bauphysik, Maschinenbau oder Elektrotechnik oderb)in einer anderen technischen oder naturwissenschaftlichen Fachrichtung mit einem Ausbildungsschwerpunkt auf einem unter Buchstabe a genannten Gebiet, in einer der Fachrichtungen Architektur, Innenarchitektur, Hochbau, Bauingenieurwesen, Technische Gebäudeausrüstung, Physik, Bauphysik, Maschinenbau oder Elektrotechnik oder in einer anderen technischen oder naturwissenschaftlichen Fachrichtung mit einem Ausbildungsschwerpunkt auf einem unter Buchstabe a genannten Gebiet,
+2. die eine der in Absatz 2 genannten Voraussetzungen erfüllt und einen berufsqualifizierenden Hochschulabschluss erworben hat
 
-3. die eine der in Absatz 2 genannten Voraussetzungen erfüllt und a)für ein zulassungspflichtiges Bau-, Ausbau- oder anlagentechnisches Gewerbe oder für das Schornsteinfegerhandwerk die Voraussetzungen zur Eintragung in die Handwerksrolle erfüllt,b)für ein zulassungsfreies Handwerk in einem der Bereiche nach Buchstabe a einen Meistertitel erworben hat oderc)auf Grund ihrer Ausbildung berechtigt ist, ein zulassungspflichtiges Handwerk in einem der Bereiche nach Buchstabe a ohne Meistertitel selbständig auszuüben, oder für ein zulassungspflichtiges Bau-, Ausbau- oder anlagentechnisches Gewerbe oder für das Schornsteinfegerhandwerk die Voraussetzungen zur Eintragung in die Handwerksrolle erfüllt, für ein zulassungsfreies Handwerk in einem der Bereiche nach Buchstabe a einen Meistertitel erworben hat oder auf Grund ihrer Ausbildung berechtigt ist, ein zulassungspflichtiges Handwerk in einem der Bereiche nach Buchstabe a ohne Meistertitel selbständig auszuüben, oder
+a) in einer der Fachrichtungen Architektur, Innenarchitektur, Hochbau, Bauingenieurwesen, Technische Gebäudeausrüstung, Physik, Bauphysik, Maschinenbau oder Elektrotechnik oder
 
-4. die eine der in Absatz 2 genannten Voraussetzungen erfüllt und staatlich anerkannter oder geprüfter Techniker ist, dessen Ausbildungsschwerpunkt auch die Beurteilung der Gebäudehülle, die Beurteilung von Heizungs- und Warmwasserbereitungsanlagen oder die Beurteilung von Lüftungs- und Klimaanlagen umfasst.
+b) in einer anderen technischen oder naturwissenschaftlichen Fachrichtung mit einem Ausbildungsschwerpunkt auf einem unter Buchstabe a genannten Gebiet,
+
+3. die eine der in Absatz 2 genannten Voraussetzungen erfüllt und
+
+a) für ein zulassungspflichtiges Bau-, Ausbau- oder anlagentechnisches Gewerbe oder für das Schornsteinfegerhandwerk die Voraussetzungen zur Eintragung in die Handwerksrolle erfüllt,
+
+b) für ein zulassungsfreies Handwerk in einem der Bereiche nach Buchstabe a einen Meistertitel erworben hat oder
+
+c) auf Grund ihrer Ausbildung berechtigt ist, ein zulassungspflichtiges Handwerk in einem der Bereiche nach Buchstabe a ohne Meistertitel selbständig auszuüben,
+
+4. die eine der in Absatz 2 genannten Voraussetzungen erfüllt und staatlich anerkannter oder geprüfter Techniker ist, dessen Ausbildungsschwerpunkt auch die Beurteilung der Gebäudehülle, die Beurteilung von Heizungs- und Warmwasserbereitungsanlagen oder die Beurteilung von Lüftungs- und Klimaanlagen umfasst, oder
+
+5. die nach den Vorschriften der Länder zur Ausstellung der Erfüllungserklärung nach § 92 berechtigt ist.
 
 (2) Voraussetzung für die Ausstellungsberechtigung nach Absatz 1 Nummer 2 bis 4 ist
 
@@ -1446,9 +1435,11 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 3. Maßnahmen zur Errichtung besonders energieeffizienter Gebäude, wenn mit der geförderten Maßnahme die Anforderungen nach den §§ 15 und 16 sowie nach den §§ 18 und 19 übererfüllt werden, und
 
-4. Maßnahmen zur Verbesserung der Energieeffizienz bei der Sanierung bestehender Gebäude, wenn mit der geförderten Maßnahme die Anforderungen nach den §§ 47 und 48 sowie § 50 und nach den §§ 61 bis 73 übererfüllt werden.
+4. Maßnahmen zur Verbesserung der Energieeffizienz bei der Sanierung bestehender Gebäude, wenn mit der geförderten Maßnahme die Anforderungen nach den §§ 35, 36, 38, 56 und 61 bis 70 übererfüllt werden.
 
-(2) Das Bundesministerium für Wirtschaft und Klimaschutz legt dem Haushaltsausschuss des Bundestages bis zum Ablauf des 30. September 2023 ein Konzept zur Zustimmung vor, das Änderungen der Richtlinie für die Bundesförderung für effiziente Gebäude – Einzelmaßnahmen (BEG EM) vom 9. Dezember 2022 (BAnz AT 30.12.2022 B1) vorsieht. Änderungen der Richtlinie nach Satz 1 bedürfen bis zum Ablauf des 31. Oktober 2025 der Zustimmung des Haushaltsausschusses des Bundestages. Danach ist die Zustimmung nur für wesentliche Änderungen der Richtlinie nach Satz 1 erforderlich. Wesentliche Änderungen sind insbesondere solche eines Fördersatzes, einer Förderhöhe oder der Art eines Bonus.
+Einzelheiten werden insbesondere durch Verwaltungsvorschriften des Bundesministeriums für Wirtschaft und Energie im Einvernehmen mit dem Bundesministerium der Finanzen geregelt.
+
+(2) Das Bundesministerium für Wirtschaft und Energie legt dem Haushaltsausschuss des Bundestages bis zum Ablauf des 30. September 2023 ein Konzept zur Zustimmung vor, das Änderungen der Richtlinie für die Bundesförderung für effiziente Gebäude – Einzelmaßnahmen (BEG EM) vom 9. Dezember 2022 (BAnz AT 30.12.2022 B1) vorsieht. Änderungen der Richtlinie nach Satz 1 bedürfen bis zum Ablauf des 31. Oktober 2025 der Zustimmung des Haushaltsausschusses des Bundestages. Danach ist die Zustimmung nur für wesentliche Änderungen der Richtlinie nach Satz 1 erforderlich. Wesentliche Änderungen sind insbesondere solche eines Fördersatzes, einer Förderhöhe oder der Art eines Bonus.
 
 ### § 90 — Geförderte Maßnahmen zur Nutzung erneuerbarer Energien
 
@@ -1462,17 +1453,23 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 4. Wärmenetzen, Speichern und Übergabestationen für Wärmenutzer, wenn sie auch aus Anlagen nach den Nummern 1 bis 3 gespeist werden.
 
-(2) Vorbehaltlich weitergehender Anforderungen an die Förderung in den Regelungen nach § 89 Satz 3 ist
+(2) Vorbehaltlich weitergehender Anforderungen an die Förderung in den Regelungen nach § 89 Absatz 1 Satz 3 ist
 
 1. eine solarthermische Anlage mit Flüssigkeiten als Wärmeträger nur förderfähig, wenn die darin enthaltenen Kollektoren oder das System mit dem europäischen Prüfzeichen „Solar Keymark“ zertifiziert sind oder ist,
 
-2. eine Anlage zur Nutzung von fester Biomasse nur förderfähig, wenn der Umwandlungswirkungsgrad mindestens folgende Werte erreicht: a)89 Prozent bei einer Anlage zur Heizung oder Warmwasserbereitung, die der Erfüllung der Anforderungen nach § 71 oder einer Pflicht nach § 4 Absatz 4 oder § 9a dient,b)70 Prozent bei einer Anlage, die nicht der Heizung oder Warmwasserbereitung dient, 89 Prozent bei einer Anlage zur Heizung oder Warmwasserbereitung, die der Erfüllung der Anforderungen nach § 71 oder einer Pflicht nach § 4 Absatz 4 oder § 9a dient, 70 Prozent bei einer Anlage, die nicht der Heizung oder Warmwasserbereitung dient,
+2. eine Anlage zur Nutzung von fester Biomasse nur förderfähig, wenn der Umwandlungswirkungsgrad mindestens folgende Werte erreicht:
 
-3. eine Wärmepumpe zur Nutzung von Geothermie, Umweltwärme oder Abwärme nur förderfähig, wenn sie die Anforderungen der Richtlinie (EU) 2018/2001 des Europäischen Parlaments und des Rates vom 11. Dezember 2018 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen (ABl. L 328 vom 21.12.2018, S. 82), die zuletzt durch die Delegierte Verordnung (EU) 2022/759 (ABl. L 139 vom 18.5.2022, S. 1) geändert worden ist, erfüllt.
+a) 89 Prozent bei einer Anlage zur Heizung oder Warmwasserbereitung, die der Erfüllung der Anforderungen nach § 45 oder einer Pflicht nach § 4 Absatz 4 oder § 9 dient,
+
+b) 70 Prozent bei einer Anlage, die nicht der Heizung oder Warmwasserbereitung dient,
+
+3. eine Wärmepumpe zur Nutzung von Geothermie, Umweltwärme oder Abwärme nur förderfähig, wenn sie die Anforderungen des Anhangs VII der Richtlinie (EU) 2018/2001 erfüllt.
+
+Die Zertifizierung von einer solarthermischen Anlage mit dem europäischen Prüfzeichen „Solar Keymark“ muss nach den anerkannten Regeln der Technik erfolgen. Der Umwandlungswirkungsgrad eines Biomassekessels ist der nach DIN EN 303-5: 2012-10 ermittelte Kesselwirkungsgrad, der Umwandlungswirkungsgrad eines Biomasseofens der nach DIN EN 14785: 2006-09 ermittelte feuerungstechnische Wirkungsgrad und in den übrigen Fällen des Satzes 1 Nummer 2 der nach den anerkannten Regeln der Technik berechnete Wirkungsgrad.
 
 ### § 91 — Verhältnis zu den Anforderungen an ein Gebäude
 
-(1) Maßnahmen können nicht gefördert werden, soweit sie der Erfüllung der Anforderungen nach § 10 Absatz 2, der Pflicht nach § 71 Absatz 1 Satz 1 oder einer landesrechtlichen Pflicht nach § 4 Absatz 4 oder § 9a dienen.
+(1) Maßnahmen können nicht gefördert werden, soweit sie der Erfüllung der Anforderungen nach § 10 Absatz 2 oder einer landesrechtlichen Pflicht nach § 4 Absatz 4 oder § 9 dienen.
 
 (2) Absatz 1 ist nicht bei den folgenden Maßnahmen anzuwenden:
 
@@ -1480,9 +1477,9 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 2. der Errichtung eines Nichtwohngebäudes, bei dem Anforderungen eingehalten werden, die anspruchsvoller sind als die für Nichtwohngebäude jeweils geltenden Neubauanforderungen nach diesem Gesetz, sofern die Maßnahme nicht unter die Nummern 3 bis 7 fällt,
 
-3. Maßnahmen, die technische oder sonstige Anforderungen erfüllen, die a)in den Fällen der §§ 71 bis 71h anspruchsvoller als die dortigen Anforderungen oderb)in den Fällen von § 4 Absatz 4 und § 9a anspruchsvoller als die Anforderungen nach der landesrechtlichen Pflicht sind, in den Fällen der §§ 71 bis 71h anspruchsvoller als die dortigen Anforderungen oder in den Fällen von § 4 Absatz 4 und § 9a anspruchsvoller als die Anforderungen nach der landesrechtlichen Pflicht sind,
+3. Maßnahmen, die technische oder sonstige Anforderungen erfüllen, die in den Fällen von § 4 Absatz 4 und § 9 anspruchsvoller als die Anforderungen nach der landesrechtlichen Pflicht sind,
 
-4. Maßnahmen, die den Wärme- und Kälteenergiebedarf zu einem Anteil decken, der a)im Falle des § 71 Absatz 1 65 Prozent erneuerbare Energien übersteigt oderb)in den Fällen von § 4 Absatz 4 und § 9a höher als der landesrechtlich vorgeschriebene Mindestanteil ist, im Falle des § 71 Absatz 1 65 Prozent erneuerbare Energien übersteigt oder in den Fällen von § 4 Absatz 4 und § 9a höher als der landesrechtlich vorgeschriebene Mindestanteil ist,
+4. Maßnahmen, die den Wärme- und Kälteenergiebedarf zu einem Anteil decken, der in den Fällen von § 4 Absatz 4 und § 9 höher als der landesrechtlich vorgeschriebene Mindestanteil ist,
 
 5. Maßnahmen, die mit weiteren Maßnahmen zur Steigerung der Energieeffizienz verbunden werden,
 
@@ -1492,7 +1489,7 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 (3) Die Förderung kann in den Fällen des Absatzes 2 auf die Gesamtmaßnahme bezogen werden.
 
-(4) Einzelheiten werden in den Regelungen nach § 89 Satz 3 geregelt.
+(4) Einzelheiten werden in den Regelungen nach § 89 Absatz 1 Satz 3 geregelt.
 
 (5) Fördermaßnahmen durch das Land oder durch ein Kreditinstitut, an dem der Bund oder das Land beteiligt sind, bleiben unberührt.
 
@@ -1502,7 +1499,7 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 (1) Für ein zu errichtendes Gebäude hat der Bauherr oder Eigentümer der nach Landesrecht zuständigen Behörde durch eine Erfüllungserklärung nachzuweisen oder zu bescheinigen, dass die Anforderungen dieses Gesetzes eingehalten werden. Die Erfüllungserklärung ist nach Fertigstellung des Gebäudes vorzulegen, soweit das Landesrecht nicht einen anderen Zeitpunkt der Vorlage bestimmt. Das Landesrecht bestimmt, wer zur Ausstellung der Erfüllungserklärung berechtigt ist.
 
-(2) Werden bei einem bestehenden Gebäude Änderungen im Sinne des § 48 Satz 1 ausgeführt, hat der Eigentümer der nach Landesrecht zuständigen Behörde eine Erfüllungserklärung unter Zugrundelegung der energetischen Eigenschaften des geänderten Gebäudes abzugeben, wenn unter Anwendung des § 50 Absatz 1 und 2 für das gesamte Gebäude Berechnungen nach § 50 Absatz 3 durchgeführt werden. Die Pflicht nach Satz 1 besteht auch in den Fällen des § 51. Absatz 1 Satz 2 und 3 ist entsprechend anzuwenden.
+(2) Werden bei einem bestehenden Gebäude Änderungen im Sinne des § 36 Satz 1 ausgeführt, hat der Eigentümer der nach Landesrecht zuständigen Behörde eine Erfüllungserklärung unter Zugrundelegung der energetischen Eigenschaften des geänderten Gebäudes abzugeben, wenn unter Anwendung des § 38 Absatz 1 und 2 für das gesamte Gebäude Berechnungen nach § 38 Absatz 3 durchgeführt werden. Die Pflicht nach Satz 1 besteht auch in den Fällen des § 39. Absatz 1 Satz 2 und 3 ist entsprechend anzuwenden.
 
 ### § 93 — Pflichtangaben in der Erfüllungserklärung
 
@@ -1518,11 +1515,11 @@ Die zuständige Behörde kann im Einzelfall die zur Erfüllung der Verpflichtung
 
 ### § 96 — Private Nachweise
 
-(1) Wer geschäftsmäßig an oder in einem bestehenden Gebäude Arbeiten durchführt, hat dem Eigentümer unverzüglich nach Abschluss der Arbeiten in folgenden Fällen schriftlich zu bestätigen, dass die von ihm geänderten oder eingebauten Bau- oder Anlagenteile den Anforderungen der in den Nummern 1 bis 11 genannten Vorschriften entsprechen (Unternehmererklärung):
+(1) Wer geschäftsmäßig an oder in einem bestehenden Gebäude Arbeiten durchführt, hat dem Eigentümer unverzüglich nach Abschluss der Arbeiten in folgenden Fällen schriftlich zu bestätigen, dass die von ihm geänderten oder eingebauten Bau- oder Anlagenteile den Anforderungen der in den Nummern 1 bis 10 genannten Vorschriften entsprechen (Unternehmererklärung):
 
-1. Änderung von Außenbauteilen im Sinne von § 48,
+1. Änderung von Außenbauteilen im Sinne von § 36,
 
-2. Dämmung oberster Geschossdecken im Sinne von § 47 Absatz 1, auch in Verbindung mit Absatz 3,
+2. Dämmung oberster Geschossdecken im Sinne von § 35 Absatz 1, auch in Verbindung mit Absatz 3,
 
 3. Einbau von Zentralheizungen nach den §§ 61 bis 63,
 
@@ -1536,11 +1533,15 @@ Die zuständige Behörde kann im Einzelfall die zur Erfüllung der Verpflichtung
 
 8. Ausrüstung von Anlagen nach Nummer 7 mit Einrichtung zur Feuchteregelung nach § 66,
 
-9. Durchführung hydraulischer Abgleiche und weiterer Maßnahmen zur Heizungsoptimierung nach § 60c,
+9. Durchführung hydraulischer Abgleiche und weiterer Maßnahmen zur Heizungsoptimierung nach § 60c oder
 
-10. Einbau von Systemen für die Gebäudeautomatisierung nach § 71a oder
+10. Einbau von Systemen für die Gebäudeautomatisierung nach § 56.
 
-11. Einbau oder Aufstellung zum Zweck der Inbetriebnahme von Heizungsanlagen zur Erfüllung der Anforderungen nach § 71 Absatz 1 bis 3, den §§ 71i, 71k Absatz 1 Wortlaut vor Nummer 1 und nach § 71m.
+Satz 1 ist entsprechend anzuwenden auf
+
+1. die Ergebnisse der Betriebsprüfungen von Wärmepumpen nach § 60a Absatz 5 Satz 1 und der Nachweise der durchgeführten Optimierungsmaßnahmen nach § 60a Absatz 5 Satz 2 oder
+
+2. die Ergebnisse der Heizungsprüfungen und Heizungsoptimierungen nach § 60b Absatz 5 Satz 1 und der Nachweise der durchgeführten Optimierungsmaßnahmen nach § 60b Absatz 5 Satz 2.
 
 (2) Zum Zwecke des Nachweises der Erfüllung der Pflichten aus den in Absatz 1 genannten Vorschriften ist die Unternehmererklärung von dem Eigentümer mindestens zehn Jahre aufzubewahren. Der Eigentümer hat die Unternehmererklärung der nach Landesrecht zuständigen Behörde auf Verlangen vorzulegen.
 
@@ -1550,9 +1551,11 @@ Die zuständige Behörde kann im Einzelfall die zur Erfüllung der Verpflichtung
 
 2. im Falle von Arbeiten nach Absatz 1 Nummer 7 der gewichtete Mittelwert der auf das jeweilige Fördervolumen bezogenen elektrischen Leistung aller Zu- und Abluftventilatoren sowie der Wärmerückgewinnungsgrad, soweit Anforderungen nach § 68 einzuhalten sind.
 
-(4) Wer ein Gebäude geschäftsmäßig mit fester, gasförmiger oder flüssiger Biomasse, grünem oder blauem Wasserstoff oder den daraus hergestellten Derivaten zum Zweck der Erfüllung von Anforderungen nach diesem Gesetz beliefert, muss dem Belieferten mit der Abrechnung bestätigen, dass die jeweiligen Anforderungen nach § 71f Absatz 2 bis 4 und § 71g Nummer 2 und 3 erfüllt sind.
+Die nach Satz 1 anzugebenden Eigenschaften können nach anerkannten technischen Regeln berechnet werden oder aus Herstellerangaben auf der Grundlage solcher Regeln bestimmt werden; alternativ dürfen Angaben aus Bekanntmachungen nach § 38 Absatz 4 verwendet werden. Die jeweilige Grundlage nach Satz 2 ist ebenfalls in der Unternehmererklärung anzugeben.
 
-(5) Mit den Bestätigungen nach Absatz 4 wird die Erfüllung der Pflichten aus den Vorschriften nach § 71f Absatz 2 bis 4 und § 71g Nummer 2 und 3 nachgewiesen. Im Falle der Nutzung von flüssiger oder gasförmiger Biomasse oder grünem oder blauem Wasserstoff einschließlich daraus hergestellter Derivate sind die Abrechnungen und Bestätigungen in den ersten 15 Jahren nach Inbetriebnahme der Heizungsanlage von dem Eigentümer oder Belieferten jeweils mindestens fünf Jahre nach Lieferung aufzubewahren. Die Abrechnungen und Bestätigungen sind der nach Landesrecht zuständigen Behörde auf Verlangen vorzulegen.
+(4) Wer ein Gebäude geschäftsmäßig mit Biomethan, Bioöl, biogenem Flüssiggas, grünem, blauem, orangenem oder türkisem Wasserstoff einschließlich daraus hergestellter Derivate oder fester Biomasse zum Zweck der Erfüllung von Anforderungen nach diesem Gesetz beliefert, muss dem Belieferten mit der Abrechnung bestätigen, dass die jeweiligen Anforderungen nach § 43 Absatz 1 und 2 und § 45 Absatz 1 Satz 1 Nummer 2 erfüllt sind.
+
+(5) Mit den Bestätigungen nach Absatz 4 wird die Erfüllung der Pflichten aus den Vorschriften nach § 43 Absatz 1 und 2 und § 45 Absatz 1 Satz 1 Nummer 2 nachgewiesen. Im Fall der Nutzung von Biomethan, Bioöl, biogenem Flüssiggas, grünem, blauem, orangenem oder türkisem Wasserstoff einschließlich daraus hergestellter Derivate oder fester Biomasse sind die Abrechnungen und Bestätigungen in den ersten 15 Jahren nach Inbetriebnahme der Heizungsanlage von dem Eigentümer oder Belieferten jeweils mindestens fünf Jahre nach Lieferung aufzubewahren. Die Abrechnungen und Bestätigungen sind der nach Landesrecht zuständigen Behörde auf Verlangen vorzulegen.
 
 (6) Kommt bei der Ermittlung des Jahres-Primärenergiebedarfs eines zu errichtenden Gebäudes § 22 Absatz 1 Satz 1 Nummer 2 oder Nummer 3 zur Anwendung, muss sich der Eigentümer vom Lieferanten bei Vertragsabschluss bescheinigen lassen, dass
 
@@ -1560,15 +1563,15 @@ Die zuständige Behörde kann im Einzelfall die zur Erfüllung der Verpflichtung
 
 2. die vereinbarte Lieferung von biogenem Flüssiggas die Anforderungen nach § 22 Absatz 1 Satz 1 Nummer 3 Buchstabe c in der gesamten Laufzeit des Liefervertrags erfüllt.
 
+Die Bescheinigung ist der zuständigen Behörde innerhalb von einem Monat nach Fertigstellung des Gebäudes vorzulegen. Die Pflicht nach Satz 2 besteht auch, wenn der Eigentümer den Lieferanten wechselt. Die Abrechnungen der Lieferung von Biomethan oder von biogenem Flüssiggas müssen die Bestätigung des Lieferanten enthalten, dass im Fall der Lieferung von Biomethan die Anforderungen nach § 22 Absatz 1 Satz 1 Nummer 2 Buchstabe c und d oder im Fall der Lieferung von biogenem Flüssiggas die Anforderungen nach § 22 Absatz 1 Satz 1 Nummer 3 Buchstabe c im Abrechnungszeitraum erfüllt worden sind. Die Abrechnungen sind vom Eigentümer mindestens fünf Jahre ab dem Zeitpunkt der Lieferung aufzubewahren.
+
 ### § 97 — Aufgaben des bevollmächtigten Bezirksschornsteinfegers
 
 (1) Bei einer heizungstechnischen Anlage prüft der bevollmächtigte Bezirksschornsteinfeger als Beliehener im Rahmen der Feuerstättenschau nach § 14 des Schornsteinfeger-Handwerksgesetzes vom 26. November 2008 (BGBl. I S. 2242) in der jeweils geltenden Fassung, ob
 
-1. ein Heizkessel, der nach Ablauf der Übergangsfristen nach den §§ 71i bis 71m oder nach § 72, auch in Verbindung mit § 73, außer Betrieb genommen werden musste, weiterhin betrieben wird,
+1. Wärmeverteilungs- und Warmwasserleitungen, die nach § 69 Absatz 2, auch in Verbindung mit § 69 Absatz 3 und 4, gedämmt werden mussten, weiterhin ungedämmt sind und
 
-2. Wärmeverteilungs- und Warmwasserleitungen, die nach § 69 Absatz 2, auch in Verbindung mit § 73, gedämmt werden mussten, weiterhin ungedämmt sind und
-
-3. die Abrechnungen und Bestätigungen nach § 96 Absatz 5 vorliegen.
+2. die Abrechnungen und Bestätigungen nach § 96 Absatz 5 vorliegen.
 
 (2) Bei einer heizungstechnischen Anlage, die in ein bestehendes Gebäude eingebaut wird, prüft der bevollmächtigte Bezirksschornsteinfeger im Rahmen der bauordnungsrechtlichen Abnahme der Anlage oder, wenn eine solche Abnahme nicht vorgesehen ist, als Beliehener im Rahmen der ersten Feuerstättenschau nach dem Einbau außerdem, ob
 
@@ -1576,13 +1579,11 @@ Die zuständige Behörde kann im Einzelfall die zur Erfüllung der Verpflichtung
 
 2. eine Zentralheizung mit einer zentralen selbsttätig wirkenden Einrichtung zur Verringerung und Abschaltung der Wärmezufuhr sowie zur Ein- und Ausschaltung elektrischer Antriebe nach § 61 Absatz 1 ausgestattet ist,
 
-3. ein mit einem flüssigen oder gasförmigen Brennstoff beschickter Heizkessel entgegen den Anforderungen nach den §§ 71 bis 71m eingebaut ist; dabei beschränkt sich die Prüfung auf das Vorhandensein entsprechender notwendiger Nachweise, Belege oder Erklärungen,
+3. bei Wärmeverteilungs- und Warmwasserleitungen sowie Armaturen die Wärmeabgabe nach § 69 Absatz 1 begrenzt ist und
 
-4. bei Wärmeverteilungs- und Warmwasserleitungen sowie Armaturen die Wärmeabgabe nach § 69 Absatz 1 begrenzt ist,
+4. die Anforderungen an den Einbau von Heizungsanlagen bei Nutzung von fester Biomasse nach § 45 Absatz 1 Satz 1 Nummer 1 eingehalten werden.
 
-5. die Anforderungen an den Einbau von Heizungsanlagen bei Nutzung von fester Biomasse nach § 71g eingehalten werden und
-
-6. die Anforderungen an den Einbau von Wärmepumpen- oder Solarthermie-Hybridheizungen nach § 71h eingehalten werden.
+Satz 1 ist bei zu errichtenden Gebäuden entsprechend anzuwenden.
 
 (3) Der bevollmächtigte Bezirksschornsteinfeger weist den Eigentümer bei Nichterfüllung der Pflichten oder bei Nichtbeachtung eines Verbots aus den in den Absätzen 1 und 2 genannten Vorschriften schriftlich auf diese Pflichten oder Verbote hin und setzt eine angemessene Frist zu deren Nacherfüllung oder zur Beseitigung eines verbotswidrigen Zustands. Werden die Pflichten nicht innerhalb der festgesetzten Frist erfüllt oder wird ein verbotswidriger Zustand nicht beseitigt, unterrichtet der bevollmächtigte Bezirksschornsteinfeger unverzüglich die nach Landesrecht zuständige Behörde.
 
@@ -1596,7 +1597,11 @@ Die zuständige Behörde kann im Einzelfall die zur Erfüllung der Verpflichtung
 
 1. in den Fällen des § 78 die Nennleistung der inspizierten Klimaanlage oder der kombinierten Klima- und Lüftungsanlage,
 
-2. in den Fällen des § 79 a)die Art des Energieausweises: Energiebedarfs- oder Energieverbrauchsausweis undb)die Art des Gebäudes: Wohn- oder Nichtwohngebäude, Neubau oder bestehendes Gebäude. die Art des Energieausweises: Energiebedarfs- oder Energieverbrauchsausweis und die Art des Gebäudes: Wohn- oder Nichtwohngebäude, Neubau oder bestehendes Gebäude.
+2. in den Fällen des § 79
+
+a) die Art des Energieausweises: Energiebedarfs- oder Energieverbrauchsausweis und
+
+b) die Art des Gebäudes: Wohn- oder Nichtwohngebäude, Neubau oder bestehendes Gebäude.
 
 (2) Die Registrierstelle teilt dem Antragsteller für jeden neu ausgestellten Inspektionsbericht oder Energieausweis eine Registriernummer zu. Die Registriernummer ist unverzüglich nach Antragstellung zu erteilen.
 
@@ -1615,6 +1620,8 @@ Die zuständige Behörde kann im Einzelfall die zur Erfüllung der Verpflichtung
 2. Prüfung der Eingabe-Gebäudedaten und Überprüfung der im Energieausweis angegebenen Ergebnisse einschließlich der abgegebenen Modernisierungsempfehlungen,
 
 3. vollständige Prüfung der Eingabe-Gebäudedaten, die zur Ausstellung des Energieausweises verwendet wurden, vollständige Überprüfung der im Energieausweis angegebenen Ergebnisse einschließlich der abgegebenen Modernisierungsempfehlungen und, falls dies insbesondere auf Grund des Einverständnisses des Eigentümers des Gebäudes möglich ist, Inaugenscheinnahme des Gebäudes zur Prüfung der Übereinstimmung zwischen den im Energieausweis angegebenen Spezifikationen mit dem Gebäude, für das der Energieausweis erstellt wurde.
+
+Wird im Rahmen der Stichprobe ein Energieausweis gezogen, der bereits auf der Grundlage von Landesrecht einer zumindest gleichwertigen Überprüfung unterzogen wurde, und ist die Überprüfung einer der Optionen nach Satz 1 gleichwertig, findet insofern keine erneute Überprüfung statt.
 
 (5) Aussteller von Energieausweisen sind verpflichtet, Kopien der von ihnen ausgestellten Energieausweise und der zu deren Ausstellung verwendeten Daten und Unterlagen zwei Jahre ab dem Ausstellungsdatum des jeweiligen Energieausweises aufzubewahren, um die Durchführung von Stichprobenkontrollen und Bußgeldverfahren zu ermöglichen.
 
@@ -1668,6 +1675,8 @@ Die zuständige Behörde kann im Einzelfall die zur Erfüllung der Verpflichtung
 
 2. auf Fachvereinigungen oder Sachverständige (Beleihung).
 
+Bei der Übertragung im Wege der Beleihung können die Landesregierungen in der Rechtsverordnung nach Satz 1 Nummer 2 auch die Voraussetzungen und das Verfahren der Beleihung regeln; dabei muss sichergestellt werden, dass die Aufgaben von der beliehenen Stelle entsprechend den in § 78 und in den §§ 98 bis 100 getroffenen Regelungen und der Rechtsverordnung nach Absatz 1 wahrgenommen werden. Beliehene unterstehen der Aufsicht der jeweils zuständigen Behörde.
+
 (3) Die Landesregierungen können die Ermächtigungen nach den Absätzen 1 und 2 Satz 1 und 2 durch Rechtsverordnung auf andere Behörden übertragen.
 
 (4) Die Länder berichten der Bundesregierung erstmals zum 1. März 2024, danach alle drei Jahre, über die wesentlichen Erfahrungen mit den Stichprobenkontrollen nach § 99. Die Berichte dürfen keine personenbezogenen Daten enthalten.
@@ -1680,33 +1689,45 @@ Die zuständige Behörde kann im Einzelfall die zur Erfüllung der Verpflichtung
 
 2. die Anforderungen im Einzelfall wegen besonderer Umstände durch einen unangemessenen Aufwand oder in sonstiger Weise zu einer unbilligen Härte führen.
 
+Eine unbillige Härte liegt insbesondere vor, wenn die erforderlichen Aufwendungen innerhalb der üblichen Nutzungsdauer, bei Anforderungen an bestehende Gebäude innerhalb angemessener Frist durch die eintretenden Einsparungen nicht erwirtschaftet werden können, das heißt, wenn die notwendigen Investitionen nicht in einem angemessenen Verhältnis zum Ertrag stehen. Eine unbillige Härte liegt auch vor, wenn die notwendigen Investitionen nicht in einem angemessenen Verhältnis zum Wert des Gebäudes stehen. Hierbei sind unter Berücksichtigung des Ziels dieses Gesetzes die zur Erreichung dieses Ziels erwartbaren Preisentwicklungen für Energie einschließlich der Preise für Treibhausgase nach dem europäischen und dem nationalen Emissionshandel zu berücksichtigen. Eine unbillige Härte liegt auch vor, wenn aufgrund besonderer persönlicher Umstände die Erfüllung der Anforderungen des Gesetzes nicht zumutbar ist.
+
 (2) Absatz 1 ist auf die Vorschriften von Teil 5 nicht anzuwenden.
 
 (3) Die Erfüllung der Voraussetzungen nach Absatz 1 Satz 1 Nummer 1 hat der Eigentümer oder der Bauherr darzulegen und nachzuweisen. Die nach Landesrecht zuständige Behörde kann auf Kosten des Eigentümers oder Bauherrn die Vorlage einer Beurteilung der Erfüllung der Voraussetzungen nach Absatz 1 Satz 1 Nummer 1 durch qualifizierte Sachverständige verlangen.
 
-(4) Bis zum 31. Dezember 2024 können die nach Landesrecht zuständigen Behörden auf Antrag die zulässige Nutzungsdauer von Gebäuden im Sinne des § 2 Absatz 2 Nummer 6 und des § 104 Satz 2 um weitere zwei Jahre verlängern, wenn ansonsten die Unterbringung von Geflüchteten durch die öffentliche Hand oder im öffentlichen Auftrag erheblich verzögert würde.
+(4) Bis zum 31. Dezember 2030 können die nach Landesrecht zuständigen Behörden auf Antrag im Einzelfall oder für genau begrenzte Fälle allgemein die zulässige Nutzungsdauer von Gebäuden im Sinne des § 2 Absatz 2 Nummer 6 und des § 104 Satz 2 um weitere zwei Jahre verlängern, wenn ansonsten die Unterbringung von Geflüchteten durch die öffentliche Hand oder im öffentlichen Auftrag erheblich verzögert würde.
 
-(5) Die nach Landesrecht zuständigen Behörden haben einen Eigentümer, der zum Zeitpunkt der Antragstellung seit mindestens sechs Monaten ununterbrochen einkommensabhängige Sozialleistungen bezogen hat, auf Antrag von den Anforderungen des § 71 Absatz 1 zu befreien. Die Befreiung erlischt nach Ablauf von zwölf Monaten, wenn nicht in dieser Zeit eine andere Heizungsanlage eingebaut wurde. Die Sätze 1 und 2 sind entsprechend für Personen anzuwenden, die aufgrund schuldrechtlicher oder dinglicher Vereinbarungen anstelle des Eigentümers zum Austausch der Heizungsanlage verpflichtet sind.
+(5) (weggefallen)
 
 ### § 103 — Innovationsklausel
 
-(1) Bis zum 31. Dezember 2025 können die nach Landesrecht zuständigen Behörden auf Antrag nach § 102 Absatz 1 Satz 1 Nummer 1
+(1) Bis zum 31. Dezember 2030 können die nach Landesrecht zuständigen Behörden auf Antrag nach § 102 Absatz 1 Satz 1 Nummer 1
 
-1. von den Anforderungen des § 10 Absatz 2 befreien, wenn a)ein Wohngebäude so errichtet wird, dass die Treibhausgasemissionen des Gebäudes gleichwertig begrenzt werden und der Höchstwert des Jahres-Endenergiebedarfs für Heizung, Warmwasserbereitung, Lüftung und Kühlung das 0,55fache des auf die Gebäudenutzfläche bezogenen Wertes des Jahres-Endenergiebedarfs eines Referenzgebäudes, das die gleiche Geometrie, Gebäudenutzfläche und Ausrichtung wie das zu errichtende Gebäude aufweist und der technischen Referenzausführung der Anlage 1 entspricht, nicht überschreitet oderb)ein Nichtwohngebäude so errichtet wird, dass die Treibhausgasemissionen des Gebäudes gleichwertig begrenzt werden und der Höchstwert des Jahres-Endenergiebedarfs für Heizung, Warmwasserbereitung, Lüftung, Kühlung und eingebaute Beleuchtung das 0,55fache des auf die Nettogrundfläche bezogenen Wertes des Jahres-Endenergiebedarfs eines Referenzgebäudes, das die gleiche Geometrie, Nettogrundfläche, Ausrichtung und Nutzung, einschließlich der Anordnung der Nutzungseinheiten, wie das zu errichtende Gebäude aufweist und der technischen Referenzausführung der Anlage 2 entspricht, nicht überschreitet oder ein Wohngebäude so errichtet wird, dass die Treibhausgasemissionen des Gebäudes gleichwertig begrenzt werden und der Höchstwert des Jahres-Endenergiebedarfs für Heizung, Warmwasserbereitung, Lüftung und Kühlung das 0,55fache des auf die Gebäudenutzfläche bezogenen Wertes des Jahres-Endenergiebedarfs eines Referenzgebäudes, das die gleiche Geometrie, Gebäudenutzfläche und Ausrichtung wie das zu errichtende Gebäude aufweist und der technischen Referenzausführung der Anlage 1 entspricht, nicht überschreitet oder ein Nichtwohngebäude so errichtet wird, dass die Treibhausgasemissionen des Gebäudes gleichwertig begrenzt werden und der Höchstwert des Jahres-Endenergiebedarfs für Heizung, Warmwasserbereitung, Lüftung, Kühlung und eingebaute Beleuchtung das 0,55fache des auf die Nettogrundfläche bezogenen Wertes des Jahres-Endenergiebedarfs eines Referenzgebäudes, das die gleiche Geometrie, Nettogrundfläche, Ausrichtung und Nutzung, einschließlich der Anordnung der Nutzungseinheiten, wie das zu errichtende Gebäude aufweist und der technischen Referenzausführung der Anlage 2 entspricht, nicht überschreitet oder
+1. von den Anforderungen des § 10 Absatz 2 befreien, wenn
 
-2. von den Anforderungen des § 50 Absatz 1 in Verbindung mit § 48 befreien, wenn a)ein Wohngebäude so geändert wird, dass die Treibhausgasemissionen des Gebäudes gleichwertig begrenzt werden und der Jahres-Endenergiebedarf für Heizung, Warmwasserbereitung, Lüftung und Kühlung das 1,4fache des auf die Gebäudenutzfläche bezogenen Wertes des Jahres-Endenergiebedarfs eines Referenzgebäudes, das die gleiche Geometrie, Gebäudenutzfläche und Ausrichtung wie das geänderte Gebäude aufweist und der technischen Referenzausführung der Anlage 1 entspricht, nicht überschreitet oderb)ein Nichtwohngebäude so geändert wird, dass die Treibhausgasemissionen des Gebäudes gleichwertig begrenzt werden und der Jahres-Endenergiebedarf für Heizung, Warmwasserbereitung, Lüftung, Kühlung und eingebaute Beleuchtung das 1,4fache des auf die Nettogrundfläche bezogenen Wertes des Jahres-Endenergiebedarfs eines Referenzgebäudes, das die gleiche Geometrie, Nettogrundfläche, Ausrichtung und Nutzung, einschließlich der Anordnung der Nutzungseinheiten, wie das geänderte Gebäude aufweist und der technischen Referenzausführung der Anlage 2 entspricht, nicht überschreitet. ein Wohngebäude so geändert wird, dass die Treibhausgasemissionen des Gebäudes gleichwertig begrenzt werden und der Jahres-Endenergiebedarf für Heizung, Warmwasserbereitung, Lüftung und Kühlung das 1,4fache des auf die Gebäudenutzfläche bezogenen Wertes des Jahres-Endenergiebedarfs eines Referenzgebäudes, das die gleiche Geometrie, Gebäudenutzfläche und Ausrichtung wie das geänderte Gebäude aufweist und der technischen Referenzausführung der Anlage 1 entspricht, nicht überschreitet oder ein Nichtwohngebäude so geändert wird, dass die Treibhausgasemissionen des Gebäudes gleichwertig begrenzt werden und der Jahres-Endenergiebedarf für Heizung, Warmwasserbereitung, Lüftung, Kühlung und eingebaute Beleuchtung das 1,4fache des auf die Nettogrundfläche bezogenen Wertes des Jahres-Endenergiebedarfs eines Referenzgebäudes, das die gleiche Geometrie, Nettogrundfläche, Ausrichtung und Nutzung, einschließlich der Anordnung der Nutzungseinheiten, wie das geänderte Gebäude aufweist und der technischen Referenzausführung der Anlage 2 entspricht, nicht überschreitet.
+a) ein Wohngebäude so errichtet wird, dass die Treibhausgasemissionen des Gebäudes gleichwertig begrenzt werden und der Höchstwert des Jahres-Endenergiebedarfs für Heizung, Warmwasserbereitung, Lüftung und Kühlung das 0,55fache des auf die Gebäudenutzfläche bezogenen Wertes des Jahres-Endenergiebedarfs eines Referenzgebäudes, das die gleiche Geometrie, Gebäudenutzfläche und Ausrichtung wie das zu errichtende Gebäude aufweist und der technischen Referenzausführung der Anlage 1 entspricht, nicht überschreitet oder
+
+b) ein Nichtwohngebäude so errichtet wird, dass die Treibhausgasemissionen des Gebäudes gleichwertig begrenzt werden und der Höchstwert des Jahres-Endenergiebedarfs für Heizung, Warmwasserbereitung, Lüftung, Kühlung und eingebaute Beleuchtung das 0,55fache des auf die Nettogrundfläche bezogenen Wertes des Jahres-Endenergiebedarfs eines Referenzgebäudes, das die gleiche Geometrie, Nettogrundfläche, Ausrichtung und Nutzung, einschließlich der Anordnung der Nutzungseinheiten, wie das zu errichtende Gebäude aufweist und der technischen Referenzausführung der Anlage 2 entspricht, nicht überschreitet oder
+
+2. von den Anforderungen des § 38 Absatz 1 in Verbindung mit § 36 befreien, wenn
+
+a) ein Wohngebäude so geändert wird, dass die Treibhausgasemissionen des Gebäudes gleichwertig begrenzt werden und der Jahres-Endenergiebedarf für Heizung, Warmwasserbereitung, Lüftung und Kühlung das 1,4fache des auf die Gebäudenutzfläche bezogenen Wertes des Jahres-Endenergiebedarfs eines Referenzgebäudes, das die gleiche Geometrie, Gebäudenutzfläche und Ausrichtung wie das geänderte Gebäude aufweist und der technischen Referenzausführung der Anlage 1 entspricht, nicht überschreitet oder
+
+b) ein Nichtwohngebäude so geändert wird, dass die Treibhausgasemissionen des Gebäudes gleichwertig begrenzt werden und der Jahres-Endenergiebedarf für Heizung, Warmwasserbereitung, Lüftung, Kühlung und eingebaute Beleuchtung das 1,4fache des auf die Nettogrundfläche bezogenen Wertes des Jahres-Endenergiebedarfs eines Referenzgebäudes, das die gleiche Geometrie, Nettogrundfläche, Ausrichtung und Nutzung, einschließlich der Anordnung der Nutzungseinheiten, wie das geänderte Gebäude aufweist und der technischen Referenzausführung der Anlage 2 entspricht, nicht überschreitet.
+
+Die technische Referenzausführung in den Nummern 1.13 bis 9 der Anlage 2 ist nur insoweit zu berücksichtigen, wie eines der dort genannten Systeme in dem zu errichtenden Gebäude ausgeführt wird oder in dem geänderten Gebäude ausgeführt ist. In den Fällen des Satzes 1 Nummer 1 darf der spezifische, auf die wärmeübertragende Umfassungsfläche bezogene Transmissionswärmeverlust eines zu errichtenden Wohngebäudes das 1,2fache des entsprechenden Wertes eines Referenzgebäudes nach der Anlage 1 und ein zu errichtendes Nichtwohngebäude das 1,25fache der Höchstwerte der mittleren Wärmedurchgangskoeffizienten der wärmeübertragenden Umfassungsfläche nach der Anlage 3 nicht überschreiten.
 
 (2) Der Antragsteller hat der nach Landesrecht zuständigen Behörde spätestens ein Jahr nach Abschluss der Maßnahme nach Absatz 1 einen Bericht mit den wesentlichen Erfahrungen bei der Anwendung der Regelung, insbesondere über Investitionskosten, Energieverbräuche und, soweit synthetisch erzeugte Energieträger in flüssiger oder gasförmiger Form genutzt werden, über die Herkunft, die Erzeugung und die Kosten dieser Energieträger sowie die Bestimmung der Treibhausgasemissionen, vorzulegen. Die Länder können der Bundesregierung Daten der Berichte nach Satz 1 zum Zwecke der Auswertung zur Verfügung stellen.
 
-(3) Bis zum 31. Dezember 2025 können Bauherren oder Eigentümer bei Änderung ihrer Gebäude, die in räumlichem Zusammenhang stehen, eine Vereinbarung über die gemeinsame Erfüllung der Anforderungen nach § 50 Absatz 1 in Verbindung mit § 48 treffen, wenn sichergestellt ist, dass die von der Vereinbarung erfassten geänderten Gebäude in ihrer Gesamtheit die Anforderungen nach § 50 Absatz 1 erfüllen. Jedes geänderte Gebäude, das von der Vereinbarung erfasst wird, muss eine Mindestqualität der Anforderungen an die wärmeübertragende Umfassungsfläche einhalten. Die Mindestqualität nach Satz 2 gilt als erfüllt, wenn die Wärmedurchgangskoeffizienten der geänderten Außenbauteile jedes einzelnen Gebäudes die Höchstwerte der Wärmedurchgangskoeffizienten nach § 48 in Verbindung mit Anlage 7 um nicht mehr als 40 Prozent überschreiten.
+(3) Bis zum 31. Dezember 2030 können Bauherren oder Eigentümer bei Änderung ihrer Gebäude, die in räumlichem Zusammenhang stehen, eine Vereinbarung über die gemeinsame Erfüllung der Anforderungen nach § 38 Absatz 1 in Verbindung mit § 36 treffen, wenn sichergestellt ist, dass die von der Vereinbarung erfassten geänderten Gebäude in ihrer Gesamtheit die Anforderungen nach § 38 Absatz 1 erfüllen. Jedes geänderte Gebäude, das von der Vereinbarung erfasst wird, muss eine Mindestqualität der Anforderungen an die wärmeübertragende Umfassungsfläche einhalten. Die Mindestqualität nach Satz 2 gilt als erfüllt, wenn die Wärmedurchgangskoeffizienten der geänderten Außenbauteile jedes einzelnen Gebäudes die Höchstwerte der Wärmedurchgangskoeffizienten nach § 36 in Verbindung mit Anlage 7 um nicht mehr als 40 Prozent überschreiten.
 
-(4) Einer Vereinbarung nach Absatz 3 muss eine einheitliche Planung zugrunde liegen, die eine Realisierung der Maßnahmen an allen von der Vereinbarung erfassten Gebäuden in einem zeitlichen Zusammenhang von nicht mehr als drei Jahren vorsieht. Der zuständigen Behörde ist die Vereinbarung anzuzeigen. § 107 Absatz 5 bis 7 ist entsprechend anzuwenden.
+(4) Einer Vereinbarung nach Absatz 3 muss eine einheitliche Planung zugrunde liegen, die eine Realisierung der Maßnahmen an allen von der Vereinbarung erfassten Gebäuden in einem zeitlichen Zusammenhang von nicht mehr als drei Jahren vorsieht. Der zuständigen Behörde ist die Vereinbarung anzuzeigen. § 107 Absatz 4 bis 6 ist entsprechend anzuwenden.
 
 ## Teil 8: Besondere Gebäude, Bußgeldvorschriften, Anschluss- und Benutzungszwang
 
 ### § 104 — Kleine Gebäude und Gebäude aus Raumzellen
 
-Werden bei einem zu errichtenden kleinen Gebäude die für den Fall des erstmaligen Einbaus anzuwendenden Höchstwerte der Wärmedurchgangskoeffizienten der Außenbauteile nach § 48 eingehalten, gelten die Anforderungen des § 10 Absatz 2 als erfüllt. Satz 1 ist auf ein Gebäude entsprechend anzuwenden, das für eine Nutzungsdauer von höchstens fünf Jahren bestimmt und aus Raumzellen von jeweils bis zu 50 Quadratmetern Nutzfläche zusammengesetzt ist.
+Werden bei einem zu errichtenden kleinen Gebäude die für den Fall des erstmaligen Einbaus anzuwendenden Höchstwerte der Wärmedurchgangskoeffizienten der Außenbauteile nach § 36 eingehalten, gelten die Anforderungen des § 10 Absatz 2 als erfüllt. Satz 1 ist auf ein Gebäude entsprechend anzuwenden, das für eine Nutzungsdauer von höchstens zehn Jahren bestimmt und aus Raumzellen von jeweils bis zu 50 Quadratmetern Nutzfläche zusammengesetzt ist. Die nach Landesrecht zuständige Behörde kann die Nutzungsdauer eines Gebäudes nach Satz 2 um weitere zwei Jahre verlängern, wenn ansonsten die Unterbringung von Personen durch die öffentliche Hand oder im öffentlichen Auftrag erheblich verzögert würde.
 
 ### § 105 — Baudenkmäler und sonstige besonders erhaltenswerte Bausubstanz
 
@@ -1722,25 +1743,21 @@ Soweit bei einem Baudenkmal, bei auf Grund von Vorschriften des Bundes- oder Lan
 
 ### § 107 — Wärmeversorgung im Quartier
 
-(1) In den Fällen des § 10 Absatz 2 oder des § 50 Absatz 1 in Verbindung mit § 48 können Bauherren oder Eigentümer, deren Gebäude in räumlichem Zusammenhang stehen, Vereinbarungen über eine gemeinsame Versorgung ihrer Gebäude mit Wärme oder Kälte treffen, um die jeweiligen Anforderungen nach § 10 Absatz 2 oder nach § 50 Absatz 1 in Verbindung mit § 48 zu erfüllen. Gegenstand von Vereinbarungen nach Satz 1 können insbesondere sein:
+(1) In den Fällen des § 10 Absatz 2 oder des § 38 Absatz 1 in Verbindung mit § 36 können Bauherren oder Eigentümer, deren Gebäude in räumlichem Zusammenhang stehen, Vereinbarungen über eine gemeinsame Versorgung ihrer Gebäude mit Wärme oder Kälte treffen, um die jeweiligen Anforderungen nach § 10 Absatz 2 oder nach § 38 Absatz 1 in Verbindung mit § 36 zu erfüllen. Gegenstand von Vereinbarungen nach Satz 1 können insbesondere sein:
 
 1. die Errichtung und der Betrieb gemeinsamer Anlagen zur zentralen oder dezentralen Erzeugung, Verteilung, Nutzung oder Speicherung von Wärme und Kälte aus erneuerbaren Energien oder Kraft-Wärme-Kopplung,
 
-2. die gemeinsame Erfüllung der Anforderung nach § 71 Absatz 1,
+2. die Benutzung von Grundstücken, deren Betreten und die Führung von Leitungen über Grundstücke.
 
-3. die Benutzung von Grundstücken, deren Betreten und die Führung von Leitungen über Grundstücke.
+(2) Treffen Bauherren oder Eigentümer eine Vereinbarung nach Absatz 1, sind die Anforderungen nach § 10 Absatz 2 Nummer 1 und 2 und nach § 38 Absatz 1 in Verbindung mit § 36 für jedes Gebäude, das von der Vereinbarung erfasst wird, einzuhalten. § 103 Absatz 3 bleibt unberührt.
 
-(2) Treffen Bauherren oder Eigentümer eine Vereinbarung nach Absatz 1, sind die Anforderungen nach § 10 Absatz 2 Nummer 1 und 2 und nach § 50 Absatz 1 in Verbindung mit § 48 für jedes Gebäude, das von der Vereinbarung erfasst wird, einzuhalten. § 103 Absatz 3 bleibt unberührt.
+(3) Dritte, insbesondere Energieversorgungsunternehmen, können an Vereinbarungen im Sinne des Absatzes 1 beteiligt werden. § 22 bleibt unberührt.
 
-(3) Treffen Bauherren oder Eigentümer eine Vereinbarung zur gemeinsamen Erfüllung der Anforderung nach § 71 Absatz 1, muss der Wärme- und Kälteenergiebedarf ihrer Gebäude insgesamt in einem Umfang durch Maßnahmen nach § 71 Absatz 1 gedeckt werden, der mindestens der Summe entspricht, die sich aus den einzelnen Deckungsanteilen nach § 71 Absatz 1 ergibt.
+(4) Die Vereinbarung ist der zuständigen Behörde auf Verlangen vorzulegen.
 
-(4) Dritte, insbesondere Energieversorgungsunternehmen, können an Vereinbarungen im Sinne des Absatzes 1 beteiligt werden. § 22 bleibt unberührt.
+(5) Eine Vereinbarung im Sinne des Absatzes 1 bedarf der Schriftform, soweit nicht durch Rechtsvorschriften eine andere Form vorgeschrieben ist.
 
-(5) Die Vereinbarung ist der zuständigen Behörde auf Verlangen vorzulegen.
-
-(6) Eine Vereinbarung im Sinne des Absatzes 1 bedarf der Schriftform, soweit nicht durch Rechtsvorschriften eine andere Form vorgeschrieben ist.
-
-(7) Die Regelungen der Absätze 1 bis 5 sind entsprechend anwendbar, wenn die Gebäude, die im räumlichen Zusammenhang stehen und nach den Absätzen 1 bis 4 gemeinsam Anforderungen dieses Gesetzes erfüllen, einem Eigentümer gehören. An die Stelle der Vereinbarung nach Absatz 1 tritt eine schriftliche Dokumentation des Eigentümers, die der zuständigen Behörde auf Verlangen vorzulegen ist.
+(6) Die Regelungen der Absätze 1 bis 4 sind entsprechend anwendbar, wenn die Gebäude, die im räumlichen Zusammenhang stehen und nach den Absätzen 1 bis 3 gemeinsam Anforderungen dieses Gesetzes erfüllen, einem Eigentümer gehören. An die Stelle der Vereinbarung nach Absatz 1 tritt eine schriftliche Dokumentation des Eigentümers, die der zuständigen Behörde auf Verlangen vorzulegen ist.
 
 > (+++ § 107 Abs. 5 bis 7: Zur Anwendung vgl. § 103 Abs. 4 Satz 3 +++)
 
@@ -1748,79 +1765,63 @@ Soweit bei einem Baudenkmal, bei auf Grund von Vorschriften des Bundes- oder Lan
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder leichtfertig
 
-1. entgegen § 15 Absatz 1, § 16, § 18 Absatz 1 Satz 1 oder § 19 ein dort genanntes Gebäude nicht richtig errichtet,
+1. entgegen § 15 Absatz 1, den §§ 16, 18 Absatz 1 Satz 1 oder § 19 ein dort genanntes Gebäude nicht richtig errichtet,
 
-2. entgegen § 47 Absatz 1 Satz 1 nicht dafür sorgt, dass eine dort genannte Geschossdecke gedämmt ist,
+2. entgegen § 35 Absatz 1 Satz 1 nicht dafür sorgt, dass eine dort genannte Geschossdecke gedämmt ist,
 
-3. entgegen § 48 Satz 1 eine dort genannte Maßnahme nicht richtig ausführt,
+3. entgegen § 36 Satz 1 eine dort genannte Maßnahme nicht richtig ausführt,
 
-4. entgegen § 60a Absatz 1 Satz 1 eine Wärmepumpe nicht oder nicht rechtzeitig einer Betriebsprüfung unterzieht,
+4. entgegen § 43 Absatz 1 nicht sicherstellt, dass Wärme zu einem dort genannten Zeitpunkt mindestens in der dort genannten Menge mit einem dort genannten Brennstoff erzeugt wird,
 
-5. entgegen § 60a Absatz 5 Satz 2 oder § 60b Absatz 5 Satz 2 eine Optimierungsmaßnahme nicht oder nicht rechtzeitig durchführt,
+5. entgegen § 45 Absatz 1 Satz 1 Nummer 1 oder 2 nicht sicherstellt, dass die Nutzung der Biomasse in der dort genannten Weise erfolgt und nur dort genannte Biomasse eingesetzt wird,
 
-6. entgegen § 60b Absatz 1 Satz 1 oder Satz 2 eine Heizungsanlage nicht oder nicht rechtzeitig einer Heizungsprüfung unterzieht,
+6. entgegen § 46 Satz 1 eine Stromdirektheizung einbaut,
 
-7. entgegen § 60c Absatz 1 ein Heizungssystem nicht oder nicht rechtzeitig hydraulisch abgleicht,
+7. entgegen § 56 Absatz 1 ein Nichtwohngebäude nicht, nicht richtig oder nicht rechtzeitig ausrüstet,
 
-8. entgegen § 61 Absatz 1 Satz 1 nicht dafür Sorge trägt, dass eine Zentralheizung mit einer dort genannten Einrichtung ausgestattet ist,
+8. entgegen § 60a Absatz 1 Satz 1 eine Wärmepumpe nicht oder nicht rechtzeitig einer Betriebsprüfung unterzieht,
 
-9. entgegen § 61 Absatz 2 eine dort genannte Ausstattung nicht, nicht richtig oder nicht rechtzeitig nachrüstet,
+9. entgegen § 60a Absatz 5 Satz 2 oder § 60b Absatz 5 Satz 2 eine Optimierungsmaßnahme nicht oder nicht rechtzeitig durchführt,
 
-10. entgegen § 63 Absatz 1 Satz 1 nicht dafür Sorge trägt, dass eine heizungstechnische Anlage mit Wasser als Wärmeträger mit einer dort genannten Einrichtung ausgestattet ist,
+10. entgegen § 60b Absatz 1 Satz 1 oder 2 eine Heizungsanlage nicht oder nicht rechtzeitig einer Heizungsprüfung unterzieht,
 
-11. entgegen § 69 oder § 70 nicht dafür Sorge trägt, dass die Wärmeabgabe oder Wärmeaufnahme dort genannter Leitungen oder Armaturen begrenzt wird,
+11. entgegen § 60c Absatz 1 ein Heizungssystem nicht oder nicht rechtzeitig hydraulisch abgleicht,
 
-12. entgegen § 71 Absatz 2 Satz 3 eine Heizungsanlage nicht richtig einbaut, nicht richtig aufstellt oder nicht richtig betreibt,
+12. entgegen § 61 Absatz 1 Satz 1 nicht dafür Sorge trägt, dass eine Zentralheizung mit einer dort genannten Einrichtung ausgestattet ist,
 
-13. entgegen § 71 Absatz 9 Satz 1 nicht sicherstellt, dass Wärme zu einem dort genannten Zeitpunkt mindestens in der dort genannten Menge mit einem dort genannten Brennstoff erzeugt wird,
+13. entgegen § 63 Absatz 1 Satz 1 nicht dafür Sorge trägt, dass eine dort genannte heizungstechnische Anlage mit einer dort genannten Einrichtung ausgestattet ist,
 
-14. entgegen § 71a Absatz 1 Satz 1, auch in Verbindung mit Satz 2, ein Nichtwohngebäude nicht, nicht richtig oder nicht rechtzeitig ausrüstet,
+14. entgegen § 69 Absatz 1 oder 2 oder § 70 nicht dafür Sorge trägt, dass die Wärmeabgabe oder Wärmeaufnahme dort genannter Leitungen oder Armaturen begrenzt wird,
 
-15. entgegen § 71b Absatz 1 Satz 3 oder Absatz 2 Satz 2 eine Bestätigung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erbringt,
+15. entgegen § 74 Absatz 1 eine Inspektion nicht, nicht richtig oder nicht rechtzeitig durchführen lässt,
 
-16. entgegen § 71d Absatz 1 oder Absatz 2 Satz 1 oder Satz 2 eine Stromdirektheizung einbaut oder aufstellt,
+16. entgegen § 77 Absatz 1 eine Inspektion durchführt,
 
-17. entgegen § 71f Absatz 1 Satz 1 nicht sicherstellt, dass mindestens 65 Prozent der mit der Anlage bereitgestellten Wärme aus den dort genannten Brennstoffen erzeugt werden,
+17. entgegen § 80 Absatz 1 Satz 2, auch in Verbindung mit Satz 3, nicht sicherstellt, dass ein Energieausweis oder eine Kopie übergeben wird,
 
-18. entgegen § 71g Nummer 1 oder Nummer 2 nicht sicherstellt, dass die Nutzung der festen Biomasse in einem automatisch beschickten Biomasseofen mit Wasser als Wärmeträger oder einem Biomassekessel erfolgt und ausschließlich dort genannte Biomasse eingesetzt wird,
+18. entgegen § 80 Absatz 4 Satz 1 oder 4, jeweils auch in Verbindung mit Absatz 5, einen Energieausweis oder eine Kopie nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vorlegt,
 
-19. entgegen § 71h Absatz 1 Satz 1 oder Absatz 2 eine Wärmepumpen-Hybridheizung oder eine Solarthermie-Hybridheizung einbaut oder aufstellt oder betreibt,
+19. entgegen § 80 Absatz 4 Satz 5, auch in Verbindung mit Absatz 5, einen Energieausweis oder eine Kopie nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig übergibt,
 
-20. entgegen § 72 Absatz 1, 2 oder Absatz 4 einen Heizkessel betreibt,
+20. entgegen § 83 Absatz 1 Satz 2 oder Absatz 3 Satz 1 nicht dafür Sorge trägt, dass dort genannte Daten richtig sind,
 
-21. entgegen § 74 Absatz 1 eine Inspektion nicht, nicht richtig oder nicht rechtzeitig durchführen lässt,
+21. entgegen § 87 Absatz 1 nicht sicherstellt, dass die Immobilienanzeige die dort genannten Pflichtangaben enthält,
 
-22. entgegen § 77 Absatz 1 eine Inspektion durchführt,
+22. entgegen § 88 Absatz 1 einen Energieausweis ausstellt,
 
-23. entgegen § 80 Absatz 1 Satz 2, auch in Verbindung mit Satz 3, nicht sicherstellt, dass ein Energieausweis oder eine Kopie übergeben wird,
+23. entgegen § 96 Absatz 1 eine Bestätigung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig vornimmt,
 
-24. entgegen § 80 Absatz 4 Satz 1 oder 4, jeweils auch in Verbindung mit Absatz 5, einen Energieausweis oder eine Kopie nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vorlegt,
+24. entgegen § 96 Absatz 6 Satz 1 oder 2, auch in Verbindung mit Satz 3, eine Bescheinigung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig ausstellen lässt oder nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vorlegt oder
 
-25. entgegen § 80 Absatz 4 Satz 5, auch in Verbindung mit Absatz 5, einen Energieausweis oder eine Kopie nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig übergibt,
-
-26. entgegen § 83 Absatz 1 Satz 2 oder Absatz 3 Satz 1 nicht dafür Sorge trägt, dass dort genannte Daten richtig sind,
-
-27. entgegen § 87 Absatz 1, auch in Verbindung mit Absatz 2, nicht sicherstellt, dass die Immobilienanzeige die dort genannten Pflichtangaben enthält,
-
-28. entgegen § 88 Absatz 1 einen Energieausweis ausstellt,
-
-29. entgegen § 96 Absatz 1 oder Absatz 4 eine Bestätigung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig vornimmt,
-
-30. entgegen § 96 Absatz 5 Satz 2 eine Abrechnung nicht oder nicht mindestens fünf Jahre aufbewahrt,
-
-31. entgegen § 96 Absatz 6 Satz 1, auch in Verbindung mit Satz 2, eine Bescheinigung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig ausstellen lässt oder nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vorlegt oder
-
-32. einer vollziehbaren Anordnung nach § 99 Absatz 6 Satz 1, auch in Verbindung mit Absatz 8, zuwiderhandelt.
+25. einer vollziehbaren Anordnung nach § 99 Absatz 6 Satz 1, auch in Verbindung mit Absatz 8, zuwiderhandelt.
 
 (2) Die Ordnungswidrigkeit kann geahndet werden
 
-1. in den Fällen des Absatzes 1 Nummer 1 bis 3, 8 bis 11 und 20 mit einer Geldbuße bis zu fünfzigtausend Euro,
+1. in den Fällen des Absatzes 1 Nummer 1 bis 3 und 12 bis 14 mit einer Geldbuße bis zu fünfzigtausend Euro,
 
-2. in den Fällen des Absatzes 1 Nummer 21 bis 28 mit einer Geldbuße bis zu zehntausend Euro und
+2. in den Fällen des Absatzes 1 Nummer 15 bis 22 mit einer Geldbuße bis zu zehntausend Euro und
 
-3. in den Fällen des Absatzes 1 a)Nummer 4 bis 7, 14, 15 und 29 bis 32,b)Nummer 12, 13 und 16 bis 19mit einer Geldbuße bis zu fünftausend Euro. Nummer 4 bis 7, 14, 15 und 29 bis 32, Nummer 12, 13 und 16 bis 19
-
-> (+++ § 108 Abs. 1 Nr. 12 u. 16 bis 19, Abs. 2 Satz 1 Nr. 3 Buchst. b u. Satz 2: Zur Nichtanwendung vgl. § 115 +++)
+3. in den übrigen Fällen des Absatzes 1 mit einer Geldbuße bis zu fünftausend Euro.
 
 ### § 109 — Anschluss- und Benutzungszwang
 
@@ -1856,6 +1857,8 @@ Die technischen Anforderungen dieses Gesetzes an Anlagen der Heizungs-, Kühl- u
 
 4. bei Energieverbrauchsausweisen für Nichtwohngebäude sowohl der Heizenergieverbrauchs- als auch der Stromverbrauchskennwert, die Seite 3 des Energieausweises gemäß dem bei Ausstellung maßgeblichen Muster zu entnehmen sind.
 
+Bei Energieausweisen für Wohngebäude nach Satz 1, bei denen noch keine Energieeffizienzklasse angegeben ist, darf diese freiwillig angegeben werden, wobei sich die Klasseneinteilung gemäß § 86 aus dem Endenergieverbrauch oder dem Endenergiebedarf des Gebäudes ergibt.
+
 (4) In den Fällen des § 80 Absatz 4 und 5 sind begleitende Modernisierungsempfehlungen zu noch geltenden Energieausweisen, die nach Maßgabe der am 1. Oktober 2007 oder am 1. Oktober 2009 in Kraft getretenen Fassung der Energieeinsparverordnung ausgestellt worden sind, dem potenziellen Käufer oder Mieter zusammen mit dem Energieausweis vorzulegen und dem Käufer oder neuen Mieter mit dem Energieausweis zu übergeben; für die Vorlage und die Übergabe sind im Übrigen die Vorgaben des § 80 Absatz 4 und 5 entsprechend anzuwenden.
 
 ### § 113 — Übergangsvorschriften für Aussteller von Energieausweisen
@@ -1870,56 +1873,524 @@ Die technischen Anforderungen dieses Gesetzes an Anlagen der Heizungs-, Kühl- u
 
 Bis zum Inkrafttreten der erforderlichen jeweiligen landesrechtlichen Regelungen zur Aufgabenübertragung nimmt das Deutsche Institut für Bautechnik vorläufig die Aufgaben des Landesvollzugs als Registrierstelle nach § 98 und als Kontrollstelle nach § 99 wahr. Die vorläufige Aufgabenwahrnehmung als Kontrollstelle nach Satz 1 bezieht sich nur auf die Überprüfung von Stichproben auf der Grundlage der in § 99 Absatz 4 Satz 1 Nummer 1 und 2 geregelten Optionen oder gleichwertiger Maßnahmen, soweit diese Aufgaben elektronisch durchgeführt werden können. Die Sätze 1 und 2 sind längstens fünf Jahre nach Inkrafttreten dieser Regelung anzuwenden.
 
-### § 115 — Übergangsvorschrift für Geldbußen
+### Anlage 1 — (zu § 15 Absatz 1) Technische Ausführung des Referenzgebäudes (Wohngebäude)
 
-§ 108 Absatz 1 Nummer 12 und 16 bis 19, Absatz 2 Satz 1 Nummer 3 Buchstabe b und Satz 2 ist bis zum Ablauf der Fristen nach § 71 Absatz 8 nicht anzuwenden auf den Eigentümer eines Wohngebäudes mit nicht mehr als sechs Wohnungen, wenn dieser das Wohngebäude selber bewohnt.
+(Fundstelle: BGBl. I 2020, 1767 - 1768; bezüglich der einzelnen Änderungen vgl. Fußnote)
 
-### Anlage 1 — (zu § 15 Absatz 1)
+| Nummer | Bauteile/Systeme | Referenzausführung/Wert (Maßeinheit) |  |
+| --- | --- | --- | --- |
+| Eigenschaft (zu den Nummern 1.1 bis 4) |  |  |  |
+| 1.1 | Außenwand (einschließlich Einbauten, wie Rollladenkästen), Geschossdecke gegen Außenluft | Wärmedurchgangskoeffizient | U = 0,28 W/(m²·K) |
+| 1.2 | Außenwand gegen Erdreich, Bodenplatte, Wände und Decken zu unbeheizten Räumen | Wärmedurchgangskoeffizient | U = 0,35 W/(m²·K) |
+| 1.3 | Dach, oberste Geschossdecke, Wände zu Abseiten | Wärmedurchgangskoeffizient | U = 0,20 W/(m²·K) |
+| 1.4 | Fenster, Fenstertüren | Wärmedurchgangskoeffizient | UW = 1,3 W/(m²·K) |
+| Gesamtenergiedurchlassgrad der Verglasung | Bei Berechnung nach • DIN V 4108-6: 2003-06: g⊥ = 0,60 • DIN V 18599-2: 2018-09: g = 0,60 |  |  |
+| 1.5 | Dachflächenfenster, Glasdächer und Lichtbänder | Wärmedurchgangskoeffizient | UW = 1,4 W/(m²·K) |
+| Gesamtenergiedurchlassgrad der Verglasung | Bei Berechnung nach • DIN V 4108-6: 2003-06: g⊥ = 0,60 • DIN V 18599-2: 2018-09: g = 0,60 |  |  |
+| 1.6 | Lichtkuppeln | Wärmedurchgangskoeffizient | UW = 2,7 W/(m²·K) |
+| Gesamtenergiedurchlassgrad der Verglasung | Bei Berechnung nach • DIN V 4108-6: 2003-06: g⊥ = 0,64 • DIN V 18599-2: 2018-09: g = 0,64 |  |  |
+| 1.7 | Außentüren; Türen gegen unbeheizte Räume | Wärmedurchgangskoeffizient | U = 1,8 W/(m²·K) |
+| 2 | Bauteile nach den Nummern 1.1 bis 1.7 | Wärmebrückenzuschlag | ΔUWB = 0,05 W/(m²·K) |
+| 3 | Solare Wärmegewinne über opake Bauteile | wie das zu errichtende Gebäude |  |
+| 4 | Luftdichtheit der Gebäudehülle | Bemessungswert n₅₀ | Bei Berechnung nach • DIN V 4108-6: 2003-06: mit Dichtheitsprüfung • DIN V 18599-2: 2018-09: nach Kategorie I |
+| 5 | Sonnenschutzvorrichtung | keine Sonnenschutzvorrichtung |  |
+| 6 | Heizungsanlage | • Wärmeerzeugung durch Brennwertkessel (verbessert, bei der Berechnung nach § 20 Absatz 1 nach 1994), Erdgas, Aufstellung: – für Gebäude bis zu 500 m² Gebäudenutzfläche innerhalb der thermischen Hülle – für Gebäude mit mehr als 500 m² Gebäudenutzfläche außerhalb der thermischen Hülle • Auslegungstemperatur 55/45 °C, zentrales Verteilsystem innerhalb der wärmeübertragenden Umfassungsfläche, innen liegende Stränge und Anbindeleitungen, Standard-Leitungslängen nach DIN V 4701-10: 2003-08 Tabelle 5.3-2, Pumpe auf Bedarf ausgelegt (geregelt, Δp const), Rohrnetz ausschließlich statisch hydraulisch abgeglichen • Wärmeübergabe mit freien statischen Heizflächen, Anordnung an normaler Außenwand, Thermostatventile mit Proportionalbereich 1 K nach DIN V 4701-10: 2003-08 bzw. P-Regler (nicht zertifiziert) nach DIN V 18599-5: 2018-09 |  |
+| 7 | Anlage zur Warmwasserbereitung | • zentrale Warmwasserbereitung • gemeinsame Wärmebereitung mit Heizungsanlage nach Nummer 6 • bei Berechnung nach § 20 Absatz 1: allgemeine Randbedingungen gemäß DIN V 18599-8: 2018-09 Tabelle 6, Solaranlage mit Flachkollektor nach 1998 sowie Speicher ausgelegt gemäß DIN V 18599-8: 2018-09 Abschnitt 6.4.3 • bei Berechnung nach § 20 Absatz 2: Solaranlage mit Flachkollektor zur ausschließlichen Trinkwassererwärmung entsprechend den Vorgaben nach DIN V 4701-10: 2003-08 Tabelle 5.1-10 mit Speicher, indirekt beheizt (stehend), gleiche Aufstellung wie Wärmeerzeuger, – kleine Solaranlage bei AN ≤ 500 m² (bivalenter Solarspeicher – große Solaranlage bei AN > 500 m² • Verteilsystem mit Zirkulation, innerhalb der wärmeübertragenden Umfassungsfläche, innen liegende Stränge, gemeinsame Installationswand, Standard-Leitungslängen nach DIN V 4701-10: 2003-08 Tabelle 5.1-2 |  |
+| 8 | Kühlung | keine Kühlung |  |
+| 9 | Lüftung | zentrale Abluftanlage mit Außenwandluftdurchlässen (ALD), nicht bedarfsgeführt mit geregeltem DC-Ventilator, • DIN V 4701: 2003-08: Anlagen-Luftwechsel nA = 0,4 h⁻¹ • DIN-V 18599-10: 2018-09: nutzungsbedingter Mindestaußenluftwechsel nNutz: 0,5 h⁻¹ |  |
+| 10 | Gebäudeautomation | Klasse C nach DIN V 18599-11: 2018-09 |  |
 
-### Anlage 2 — (zu § 18 Absatz 1)
+### Anlage 2 — (zu § 18 Absatz 1) Technische Ausführung des Referenzgebäudes (Nichtwohngebäude)
 
-### Anlage 3 — (zu § 19)
+(Fundstelle: BGBl. I 2020, 1769 - 1773)
 
-### Anlage 4 — (zu § 22 Absatz 1)
+| Nummer | Bauteile/Systeme | Eigenschaft (zu den Nummern 1.1 bis 1.13) | Referenzausführung/Wert (Maßeinheit) |  |
+| --- | --- | --- | --- | --- |
+|  |  | Raum- Solltemperaturen im Heizfall ≥ 19 °C | Raum- Solltemperaturen im Heizfall von 12 bis < 19 °C |  |
+| 1.1 | Außenwand (einschließlich Einbauten, wie Rollladen- kästen), Geschossdecke gegen Außenluft | Wärmedurchgangskoeffizient | U = 0,28 W/(m²·K) | U = 0,35 W/(m²·K) |
+| 1.2 | Vorhangfassade (siehe auch Nummer 1.14) | Wärmedurchgangskoeffizient | U = 1,4 W/(m²·K) | U = 1,9 W/(m²·K) |
+| Gesamtenergiedurchlassgrad der Verglasung | g = 0,48 | g = 0,60 |  |  |
+| Lichttransmissionsgrad der Verglasung | τv,D65,SNA = 0,72 | τv,D65,SNA = 0,78 |  |  |
+| 1.3 | Wand gegen Erdreich, Bodenplatte, Wände und Decken zu unbeheizten Räumen (außer Abseitenwände nach Nummer 1.4) | Wärmedurchgangskoeffizient | U = 0,35 W/(m²·K) | U = 0,35 W/(m²·K) |
+| 1.4 | Dach (soweit nicht unter Nummer 1.5), oberste Geschossdecke, Wände zu Abseiten | Wärmedurchgangskoeffizient | U = 0,20 W/(m²·K) | U = 0,35 W/(m²·K) |
+| 1.5 | Glasdächer | Wärmedurchgangskoeffizient | UW = 2,7 W/(m²·K) | UW = 2,7 W/(m²·K) |
+| Gesamtenergiedurchlassgrad der Verglasung | g = 0,63 | g = 0,63 |  |  |
+| Lichttransmissionsgrad der Verglasung | τv,D65,SNA = 0,76 | τv,D65,SNA = 0,76 |  |  |
+| 1.6 | Lichtbänder | Wärmedurchgangskoeffizient | UW = 2,4 W/(m²·K) | UW = 2,4 W/(m²·K) |
+| Gesamtenergiedurchlassgrad der Verglasung | g = 0,55 | g = 0,55 |  |  |
+| Lichttransmissionsgrad der Verglasung | τv,D65,SNA = 0,48 | τv,D65,SNA = 0,48 |  |  |
+| 1.7 | Lichtkuppeln | Wärmedurchgangskoeffizient | UW = 2,7 W/(m²·K) | UW = 2,7 W/(m²·K) |
+| Gesamtenergiedurchlassgrad der Verglasung | g = 0,64 | g = 0,64 |  |  |
+| Lichttransmissionsgrad der Verglasung | τv,D65,SNA = 0,59 | τv,D65,SNA = 0,59 |  |  |
+| 1.8 | Fenster, Fenstertüren (siehe auch Nummer 1.14) | Wärmedurchgangskoeffizient | UW = 1,3 W/(m²·K) | UW = 1,9 W/(m²·K) |
+| Gesamtenergiedurchlassgrad der Verglasung | g = 0,60 | g = 0,60 |  |  |
+| Lichttransmissionsgrad der Verglasung | τv,D65,SNA = 0,78 | τv,D65,SNA = 0,78 |  |  |
+| 1.9 | Dachflächenfenster (siehe auch Nummer 1.14) | Wärmedurchgangskoeffizient | UW = 1,4 W/(m²·K) | UW = 1,9 W/(m²·K) |
+| Gesamtenergiedurchlassgrad der Verglasung | g = 0,60 | g = 0,60 |  |  |
+| Lichttransmissionsgrad der Verglasung | τv,D65,SNA = 0,78 | τv,D65,SNA = 0,78 |  |  |
+| 1.10 | Außentüren; Türen gegen unbeheizte Räume; Tore | Wärmedurchgangskoeffizient | U = 1,8 W/(m²·K) | U = 2,9 W/(m²·K) |
+| 1.11 | Bauteile in den Nummern 1.1 und 1.3 bis 1.10 | Wärmebrückenzuschlag | ΔUWB = 0,05 W/(m²·K) | ΔUWB = 0,1 W/(m²·K) |
+| 1.12 | Gebäudedichtheit | Kategorie nach DIN V 18599-2: 2018-09 Tabelle 7 | Kategorie I |  |
+| 1.13 | Tageslichtversorgung bei Sonnen- oder Blendschutz oder bei Sonnen- und Blendschutz | Tageslichtversorgungsfaktor CTL,Vers,SA nach DIN V 18599-4: 2018-09 | • kein Sonnen- oder Blendschutz vorhanden: 0,70 • Blendschutz vorhanden: 0,15 |  |
+| 1.14 | Sonnenschutzvorrichtung | Für das Referenzgebäude ist die tatsächliche Sonnenschutzvorrichtung des zu errichtenden Gebäudes anzunehmen; sie ergibt sich gegebenenfalls aus den Anforderungen zum sommerlichen Wärmeschutz nach § 14 oder aus Erfordernissen des Blendschutzes. Soweit hierfür Sonnenschutzverglasung zum Einsatz kommt, sind für diese Verglasung folgende Kennwerte anzusetzen: • anstelle der Werte der Nummer 1.2 – Gesamtenergiedurchlassgrad der Verglasung g g = 0,35 – Lichttransmissionsgrad der Verglasung τv,D65,SNA τv,D65,SNA = 0,58 • anstelle der Werte der Nummern 1.8 und 1.9: – Gesamtenergiedurchlassgrad der Verglasung g g = 0,35 – Lichttransmissionsgrad der Verglasung τv,D65,SNA τv,D65,SNA = 0,62 |  |  |
+| 2 | Solare Wärmegewinne über opake Bauteile | Wie beim zu errichtenden Gebäude |  |  |
+| 3.1 | Beleuchtungsart | direkt/indirekt mit elektronischem Vorschaltgerät und stabförmiger Leuchtstofflampe |  |  |
+| 3.2 | Regelung der Beleuchtung | Präsenzkontrolle: – in Zonen der Nutzungen 4, 15 bis 19, 21 und 31*: mit Präsenzmelder – im Übrigen: manuell Konstantlichtkontrolle/tageslichtabhängige Kontrolle: – in Zonen der Nutzungen 5, 9, 10, 14, 22.1 bis 22.3, 29, 37 bis 40*: Konstantlichtkontrolle gemäß DIN V 18599-4: 2018-09 Abschnitt 5.4.6 – in Zonen der Nutzungen 1 bis 4, 8, 12, 28, 31 und 36*: tageslichtabhängige Kontrolle, Kontrollart „gedimmt, nicht ausschaltend“ gemäß DIN V 18599-4: 2018-09 Abschnitt 5.5.4 (einschließlich Konstantlichtkontrolle) – im Übrigen: manuell |  |  |
+| 4.1 | Heizung (Raumhöhen ≤ 4 m) – Wärmeerzeuger | Brennwertkessel (verbessert, nach 1994) nach DIN V 18599-5: 2018-09, Erdgas, Aufstellung außerhalb der thermischen Hülle, Wasserinhalt > 0,15 l/kW |  |  |
+| 4.2 | Heizung (Raumhöhen ≤ 4 m) – Wärmeverteilung | – bei statischer Heizung und Umluftheizung (dezentrale Nachheizung in RLT-Anlage): Zweirohrnetz, außen liegende Verteilleitungen im unbeheizten Bereich, innen liegende Steigstränge, innen liegende Anbindeleitungen, Systemtemperatur 55/45 °C, ausschließlich statisch hydraulisch abgeglichen, Δp const, Pumpe auf Bedarf ausgelegt, Pumpe mit intermittierendem Betrieb, keine Überströmventile, für den Referenzfall sind die Rohrleitungslängen und die Umgebungstemperaturen gemäß den Standardwerten nach DIN V 18599-5: 2018-09 zu ermitteln. – bei zentralem RLT-Gerät: Zweirohrnetz, Systemtemperatur 70/55 °C, ausschließlich statisch hydraulisch abgeglichen, Δp const, Pumpe auf Bedarf ausgelegt, für den Referenzfall sind die Rohrleitungslängen und die Lage der Rohrleitungen wie beim zu errichtenden Gebäude anzunehmen. |  |  |
+| 4.3 | Heizung (Raumhöhen ≤ 4 m) – Wärmeübergabe | – bei statischer Heizung: freie Heizflächen an der Außenwand (bei Anordnung vor Glasflächen mit Strahlungsschutz), ausschließlich statisch hydraulisch abgeglichen, P-Regler (nicht zertifiziert), keine Hilfsenergie – bei Umluftheizung (dezentrale Nachheizung in RLT-Anlage): Regelgröße Raumtemperatur, hohe Regelgüte. |  |  |
+| 4.4 | Heizung (Raumhöhen > 4 m) | Dezentrales Heizsystem: Wärmeerzeuger gemäß DIN V 18599-5: 2018-09 Tabelle 52: – Dezentraler Warmlufterzeuger – nicht kondensierend – Leistung 25 bis 50 kW je Gerät – Energieträger Erdgas – Leistungsregelung 1 (einstufig oder mehrstufig/modulierend ohne Anpassung der Verbrennungsluftmenge) Wärmeübergabe gemäß DIN V 18599-5: 2018-09 Tabelle 16 und Tabelle 22: – Radialventilator, Auslass horizontal, ohne Warmluftrückführung, Raumtemperaturregelung P-Regler (nicht zertifiziert) |  |  |
+| 5.1 | Warmwasser – zentrales System | Wärmeerzeuger: allgemeine Randbedingungen gemäß DIN V 18599-8: 2018-09 Tabelle 6, Solaranlage mit Flachkollektor (nach 1998) zur ausschließlichen Trinkwassererwärmung nach DIN V 18599-8: 2018-09 mit Standardwerten gemäß Tabelle 19 bzw. Abschnitt 6.4.3, jedoch abweichend auch für zentral warmwasserversorgte Nettogrundflächen über 3 000 m² Restbedarf über Wärmeerzeuger der Heizung Wärmespeicherung: bivalenter, außerhalb der thermischen Hülle aufgestellter Speicher nach DIN V 18599-8: 2018-09 Abschnitt 6.4.3 Wärmeverteilung: mit Zirkulation, für den Referenzfall sind die Rohrleitungslänge und die Lage der Rohrleitungen wie beim zu errichtenden Gebäude anzunehmen. |  |  |
+| 5.2 | Warmwasser – dezentrales System | hydraulisch geregelter Elektro-Durchlauferhitzer, eine Zapfstelle und 6 Meter Leitungslänge pro Gerät bei Gebäudezonen, die einen Warmwasserbedarf von höchstens 200 Wh / (m² · d) aufweisen |  |  |
+| 6.1 | Raumlufttechnik – Abluftanlage | spezifische Leistungsaufnahme Ventilator PSFP = 1,0 kW/(m³/s) |  |  |
+| 6.2 | Raumlufttechnik – Zu- und Abluftanlage | – Luftvolumenstromregelung: Soweit für Zonen der Nutzungen 4, 8, 9, 12, 13, 23, 24, 35, 37 und 40* eine Zu- und Abluftanlage vorgesehen wird, ist diese mit bedarfsabhängiger Luftvolumenstromregelung Kategorie IDA-C4 gemäß DIN V 18599-7: 2018-09 Abschnitt 5.8.1 auszulegen. – Spezifische Leistungsaufnahme: – Zuluftventilator PSFP = 1,5 kW/(m³/s) – Abluftventilator PSFP = 1,0 kW/(m³/s) Erweiterte PSFP-Zuschläge nach DIN EN 16798-3: 2017-11 Abschnitt 9.5.2.2 können für HEPA-Filter, Gasfilter sowie Wärmerückführungsbauteile der Klassen H2 oder H1 nach DIN EN 13053:2007-11 angerechnet werden. – Wärmerückgewinnung über Plattenwärmeübertrager: Temperaturänderungsgrad ηt,comp = 0,6 Zulufttemperatur 18 °C Druckverhältniszahl fP = 0,4 – Luftkanalführung: innerhalb des Gebäudes – bei Kühlfunktion: Auslegung für 6/12 °C, keine indirekte Verdunstungskühlung |  |  |
+| 6.3 | Raumlufttechnik – Luftbefeuchtung | für den Referenzfall ist die Einrichtung zur Luftbefeuchtung wie beim zu errichtenden Gebäude anzunehmen |  |  |
+| 6.4 | Raumlufttechnik – Nur-Luft-Klimaanlagen | als kühllastgeregeltes Variabel-Volumenstrom-System ausgeführt: Druckverhältniszahl: fP = 0,4 konstanter Vordruck Luftkanalführung: innerhalb des Gebäudes |  |  |
+| 7 | Raumkühlung | – Kältesystem: Kaltwasser-Ventilatorkonvektor, Brüstungsgerät Kaltwassertemperatur 14/18 °C – Kaltwasserkreis Raumkühlung: Überströmung 10 % spezifische elektrische Leistung der Verteilung Pd,spez = 30 Wel/kWKälte hydraulisch abgeglichen, geregelte Pumpe, Pumpe hydraulisch entkoppelt, saisonale sowie Nacht- und Wochenendabschaltung nach DIN V 18599-7: 2018-09, Anhang D |  |  |
+| 8 | Kälteerzeugung | Erzeuger: Kolben/Scrollverdichter mehrstufig schaltbar, R134a, außenluftgekühlt, kein Speicher, Baualterfaktor fc,B = 1,0, Freikühlfaktor fFC = 1,0 Kaltwassertemperatur: – bei mehr als 5 000 m² mittels Raumkühlung konditionierter Nettogrundfläche, für diesen Konditionierungsanteil 14/18 °C – im Übrigen: 6/12 °C Kaltwasserkreis Erzeuger inklusive RLT-Kühlung: Überströmung 30 % spezifische elektrische Leistung der Verteilung Pd,spez = 20 Wel/kWKälte hydraulisch abgeglichen, ungeregelte Pumpe, Pumpe hydraulisch entkoppelt, saisonale sowie Nacht- und Wochenendabschaltung nach DIN V 18599-7: 2018-09, Anhang D, Verteilung außerhalb der konditionierten Zone. Der Primärenergiebedarf für das Kühlsystem und die Kühlfunktion der raumlufttechnischen Anlage darf für Zonen der Nutzungen 1 bis 3, 8, 10, 16, 18 bis 20 und 31 nur zu 50 % angerechnet werden. |  |  |
+| 9 | Gebäudeautomation | Klasse C nach DIN V 18599-11: 2018-09 |  |  |
 
-### Anlage 5 — (zu § 31 Absatz 1)
+Nutzungen nach Tabelle 5 der DIN V 18599-10: 2018-09.
 
-1. Voraussetzungen für die Anwendung des vereinfachten Nachweisverfahrens Das vereinfachte Nachweisverfahren nach § 31 Absatz 1 kann auf ein zu errichtendes Wohngebäude angewendet werden, wenn sämtliche der folgenden Voraussetzungen erfüllt sind: a)Das Gebäude ist ein Wohngebäude im Sinne des § 3 Nummer 33; wird ein gemischt genutztes Gebäude nach § 106 Absatz 1 oder Absatz 2 in zwei Gebäudeteile aufgeteilt, kann das vereinfachte Nachweisverfahren nach § 31 Absatz 1 bei Erfüllung aller anderen Voraussetzungen auf den Wohngebäudeteil angewendet werden.b)Das Gebäude darf nicht mit einer Klimaanlage ausgestattet sein.c)Die Dichtheit des Gebäudes ist nach § 26 zu prüfen und muss die dort genannten Grenzwerte einhalten.d)Damit der sommerliche Wärmeschutz auch ohne Nachweisrechnung als ausreichend angesehen werden kann, muss das Gebäude folgende Voraussetzungen erfüllen: aa)beim kritischen Raum (Raum mit der höchsten Wärmeeinstrahlung im Sommer) beträgt der Fensterflächenanteil bezogen auf die Grundfläche dieses Raums nicht mehr als 35 Prozent,bb)sämtliche Fenster in Ost-, Süd- oder Westorientierung (inklusive derer eines eventuellen Glasvorbaus) sind mit außen liegenden Sonnenschutzvorrichtungen mit einem Abminderungsfaktor FC ≤ 0,30 ausgestattet.e)Die beheizte Bruttogrundfläche des Gebäudes ABGF, Gebäude darf nicht kleiner als 115 Quadratmeter und nicht größer als 2 300 Quadratmeter sein.f)Die mittlere Geschosshöhe nach DIN V 18599-1: 2018-09 des Gebäudes darf nicht kleiner als 2,5 Meter und nicht größer als 3 Meter sein.g)Die Kompaktheit des Gebäudes in Bezug auf das Verhältnis von Bruttoumfang beheizter Bruttogrundfläche ABGF, Geschoss jedes beheizten Geschosses muss folgende Voraussetzung erfüllen: Das Quadrat des Bruttoumfangs Ubrutto in Meter darf höchstens das 20fache der beheizten Bruttogrundfläche eines beheizten Geschosses ABGF, Geschoss in Quadratmeter betragen; bei einem angebauten Gebäude ist in den Bruttoumfang auch derjenige Anteil einzurechnen, der an benachbarte beheizte Gebäude angrenzt.h)Bei Gebäuden mit beheizten Räumen in mehreren Geschossen müssen die beheizten Bruttogeschossflächen aller Geschosse ohne Vor- oder Rücksprünge deckungsgleich sein; nur das oberste Geschoss darf eine kleinere beheizte Bruttogeschossfläche als das darunter liegende Geschoss besitzen.i)Insgesamt darf das Gebäude nicht mehr als sechs beheizte Geschosse besitzen.j)Der Fensterflächenanteil des Gebäudes darf bei zweiseitig angebauten Gebäuden nicht mehr als 35 Prozent, bei allen anderen Gebäuden nicht mehr als 30 Prozent an der gesamten Fassadenfläche des Gebäudes betragen.k)Die Gesamtfläche spezieller Fenstertüren an der gesamten Fassadenfläche des Gebäudes darf bei freistehenden Gebäuden und einseitig angebauten Gebäuden 4,5 Prozent und bei zweiseitig angebauten Gebäuden 5,5 Prozent nicht überschreiten.l)Die Fläche der in nördliche Richtung orientierten Fenster des Gebäudes darf nicht größer sein als der Mittelwert der Fensterflächen anderer Orientierungen.m)Der Anteil von Dachflächenfenstern, Lichtkuppeln und ähnlichen transparenten Bauteilen im Dachbereich darf nicht mehr als 6 Prozent der Dachfläche betragen.n)Die Gesamtfläche aller Außentüren darf bei Ein- und Zweifamilienhäusern 2,7 Prozent, ansonsten 1,5 Prozent der beheizten Bruttogrundfläche des Gebäudes nicht überschreiten. Das Gebäude ist ein Wohngebäude im Sinne des § 3 Nummer 33; wird ein gemischt genutztes Gebäude nach § 106 Absatz 1 oder Absatz 2 in zwei Gebäudeteile aufgeteilt, kann das vereinfachte Nachweisverfahren nach § 31 Absatz 1 bei Erfüllung aller anderen Voraussetzungen auf den Wohngebäudeteil angewendet werden. Das Gebäude darf nicht mit einer Klimaanlage ausgestattet sein. Die Dichtheit des Gebäudes ist nach § 26 zu prüfen und muss die dort genannten Grenzwerte einhalten. Damit der sommerliche Wärmeschutz auch ohne Nachweisrechnung als ausreichend angesehen werden kann, muss das Gebäude folgende Voraussetzungen erfüllen: aa)beim kritischen Raum (Raum mit der höchsten Wärmeeinstrahlung im Sommer) beträgt der Fensterflächenanteil bezogen auf die Grundfläche dieses Raums nicht mehr als 35 Prozent,bb)sämtliche Fenster in Ost-, Süd- oder Westorientierung (inklusive derer eines eventuellen Glasvorbaus) sind mit außen liegenden Sonnenschutzvorrichtungen mit einem Abminderungsfaktor FC ≤ 0,30 ausgestattet. beim kritischen Raum (Raum mit der höchsten Wärmeeinstrahlung im Sommer) beträgt der Fensterflächenanteil bezogen auf die Grundfläche dieses Raums nicht mehr als 35 Prozent, sämtliche Fenster in Ost-, Süd- oder Westorientierung (inklusive derer eines eventuellen Glasvorbaus) sind mit außen liegenden Sonnenschutzvorrichtungen mit einem Abminderungsfaktor FC ≤ 0,30 ausgestattet. Die beheizte Bruttogrundfläche des Gebäudes ABGF, Gebäude darf nicht kleiner als 115 Quadratmeter und nicht größer als 2 300 Quadratmeter sein. Die mittlere Geschosshöhe nach DIN V 18599-1: 2018-09 des Gebäudes darf nicht kleiner als 2,5 Meter und nicht größer als 3 Meter sein. Die Kompaktheit des Gebäudes in Bezug auf das Verhältnis von Bruttoumfang beheizter Bruttogrundfläche ABGF, Geschoss jedes beheizten Geschosses muss folgende Voraussetzung erfüllen: Das Quadrat des Bruttoumfangs Ubrutto in Meter darf höchstens das 20fache der beheizten Bruttogrundfläche eines beheizten Geschosses ABGF, Geschoss in Quadratmeter betragen; bei einem angebauten Gebäude ist in den Bruttoumfang auch derjenige Anteil einzurechnen, der an benachbarte beheizte Gebäude angrenzt. Bei Gebäuden mit beheizten Räumen in mehreren Geschossen müssen die beheizten Bruttogeschossflächen aller Geschosse ohne Vor- oder Rücksprünge deckungsgleich sein; nur das oberste Geschoss darf eine kleinere beheizte Bruttogeschossfläche als das darunter liegende Geschoss besitzen. Insgesamt darf das Gebäude nicht mehr als sechs beheizte Geschosse besitzen. Der Fensterflächenanteil des Gebäudes darf bei zweiseitig angebauten Gebäuden nicht mehr als 35 Prozent, bei allen anderen Gebäuden nicht mehr als 30 Prozent an der gesamten Fassadenfläche des Gebäudes betragen. Die Gesamtfläche spezieller Fenstertüren an der gesamten Fassadenfläche des Gebäudes darf bei freistehenden Gebäuden und einseitig angebauten Gebäuden 4,5 Prozent und bei zweiseitig angebauten Gebäuden 5,5 Prozent nicht überschreiten. Die Fläche der in nördliche Richtung orientierten Fenster des Gebäudes darf nicht größer sein als der Mittelwert der Fensterflächen anderer Orientierungen. Der Anteil von Dachflächenfenstern, Lichtkuppeln und ähnlichen transparenten Bauteilen im Dachbereich darf nicht mehr als 6 Prozent der Dachfläche betragen. Die Gesamtfläche aller Außentüren darf bei Ein- und Zweifamilienhäusern 2,7 Prozent, ansonsten 1,5 Prozent der beheizten Bruttogrundfläche des Gebäudes nicht überschreiten.
+### Anlage 3 — (zu § 19) Höchstwerte der mittleren Wärmedurchgangskoeffizienten der wärmeübertragenden Umfassungsfläche (Nichtwohngebäude)
 
-2. Bauteilanforderungen Folgende Anforderungen an die jeweiligen einzelnen Bauteile der thermischen Gebäudehülle müssen eingehalten werden: •Dachflächen, oberste Geschossdecke, Dachgauben:U ≤ 0,14 W/(m2 K)•Fenster und sonstige transparente Bauteile:Uw ≤ 0,90 W/(m2 K)•Dachflächenfenster:Uw ≤ 1,0 W/(m2 K)•Außenwände, Geschossdecken nach unten gegen Außenluft:U ≤ 0,20 W/(m2 K)•Sonstige opake Bauteile (Kellerdecken, Wände und Decken zu unbeheizten Räumen, Wand- und Bodenflächen gegen Erdreich, etc.):U ≤ 0,25 W/(m2 K)•Türen (Keller- und Außentüren)UD ≤ 1,2 W/(m2 K)•Lichtkuppeln und ähnliche Bauteile:U ≤ 1,5 W/(m² K)•Spezielle Fenstertüren (mit Klapp-, Falt-, Schiebe- oder Hebemechanismus):UW ≤ 1,4 W/(m2 K)•Vermeidung von Wärmebrücken:ΔUWB ≤ 0,035 W/(m2 K).Die Anforderungen sind über die gesamte Fläche des jeweiligen Bauteils einzuhalten. Zudem müssen die Anforderungen an die Ausführung von Wärmebrücken sowie an die Luftdichtheit der Gebäudehülle eingehalten werden. Dachflächen, oberste Geschossdecke, Dachgauben: U ≤ 0,14 W/(m2 K) Fenster und sonstige transparente Bauteile: Uw ≤ 0,90 W/(m2 K) Dachflächenfenster: Uw ≤ 1,0 W/(m2 K) Außenwände, Geschossdecken nach unten gegen Außenluft: U ≤ 0,20 W/(m2 K) Sonstige opake Bauteile (Kellerdecken, Wände und Decken zu unbeheizten Räumen, Wand- und Bodenflächen gegen Erdreich, etc.): U ≤ 0,25 W/(m2 K) Türen (Keller- und Außentüren) UD ≤ 1,2 W/(m2 K) Lichtkuppeln und ähnliche Bauteile: U ≤ 1,5 W/(m² K) Spezielle Fenstertüren (mit Klapp-, Falt-, Schiebe- oder Hebemechanismus): UW ≤ 1,4 W/(m2 K) Vermeidung von Wärmebrücken: ΔUWB ≤ 0,035 W/(m2 K).
+(Fundstelle: BGBl. I 2020, 1774)
 
-3. Zulässige Anlagenkonzepte Für die Anlagentechnik ist eines der nachfolgenden Anlagenkonzepte umzusetzen: •Sole-Wasser-Wärmepumpe mit Flächenheizsystem zur Wärmeübergabe, zentrale Abluftanlage•Wasser-Wasser-Wärmepumpe mit Flächenheizsystem zur Wärmeübergabe, zentrale Abluftanlage•Luft-Wasser-Wärmepumpe mit Flächenheizsystem zur Wärmeübergabe, zentrale Lüftungsanlage mit Wärmerückgewinnung (Wärmebereitstellungsgrad ≥ 80 %)•Fernwärme mit zertifiziertem Primärenergiefaktor fp ≤ 0,7, zentrale Lüftungsanlage mit Wärmerückgewinnung (Wärmebereitstellungsgrad ≥ 80 %)•Zentrale Biomasse-Heizungsanlage auf Basis von Holzpellets, Hackschnitzeln oder Scheitholz, zentrale Abluftanlage, solarthermische Anlage zur Trinkwarmwasser-BereitungDer Aufstellungsort des Wärmeerzeugers beziehungsweise der Wärmeübergabestation muss innerhalb der thermischen Gebäudehülle liegen und es muss eine zentrale Trinkwarmwasser-Bereitung vorhanden sein. Bei Wahl eines Anlagenkonzeptes mit Wärmepumpe dürfen einzelne Komponenten auch außerhalb der thermischen Gebäudehülle aufgestellt werden, wenn sich mindestens die Geräte zur Wärmespeicherung und -verteilung innerhalb der thermischen Gebäudehülle befinden. Bei Wahl einer Wärmepumpe kann die Trinkwarmwasser-Bereitung mittels Durchlauferhitzer dezentral erfolgen. Eine Trinkwarmwasser-Zirkulation ist zulässig. Sole-Wasser-Wärmepumpe mit Flächenheizsystem zur Wärmeübergabe, zentrale Abluftanlage Wasser-Wasser-Wärmepumpe mit Flächenheizsystem zur Wärmeübergabe, zentrale Abluftanlage Luft-Wasser-Wärmepumpe mit Flächenheizsystem zur Wärmeübergabe, zentrale Lüftungsanlage mit Wärmerückgewinnung (Wärmebereitstellungsgrad ≥ 80 %) Fernwärme mit zertifiziertem Primärenergiefaktor fp ≤ 0,7, zentrale Lüftungsanlage mit Wärmerückgewinnung (Wärmebereitstellungsgrad ≥ 80 %) Zentrale Biomasse-Heizungsanlage auf Basis von Holzpellets, Hackschnitzeln oder Scheitholz, zentrale Abluftanlage, solarthermische Anlage zur Trinkwarmwasser-Bereitung Eine zentrale Abluftanlage kann durch eine Lüftungsanlage mit Wärmerückgewinnung ersetzt werden. Für diese besteht dann keine Anforderung an einen ausschließlichen Einsatz einer zentralen Anlage. Darüber hinausgehende Abweichungen von den genannten Anforderungen an die Bauteile und den aufgeführten Anlagenkonzepten sind für dieses Nachweisverfahren nicht zulässig. Weitere Wärmeerzeuger für Heizung oder Trinkwarmwasser sind nicht zulässig, auch nicht als ergänzender Wärmeerzeuger. Soweit sinnvoll, können die Konzepte um solarthermische Anlagen (Heizungsunterstützung und Trinkwarmwasser-Bereitung) oder Photovoltaik-Anlagen ergänzt werden. Als zentrale Lüftungsanlage gelten sowohl gebäude- als auch wohnungszentrale Anlagen. Die Anforderung an den Einbau einer Lüftungsanlage besteht dabei an das Gebäude. Bei dem Einbau wohnungszentraler Anlagen in ein Mehrfamilienhaus sind Anlagen mindestens in jede einzelne Wohnung einzubauen. Die jeweiligen Anforderungen an den Wärmebereitstellungsgrad werden für Lüftungsanlagen mit Wärmerückgewinnung gleichwertig erfüllt, wenn die zentrale Lüftungsanlage einen spezifischen Energieverbrauch von SEV < – 26 kWh/(m2 a) gemäß der Definition des SEV nach Anhang 1 Nummer 1 der Verordnung (EU) Nr. 1253/2014 der Kommission vom 7. Juli 2014 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates hinsichtlich der Anforderungen an die umweltgerechte Gestaltung von Lüftungsanlagen (ABl. L 337 vom 25.11.2014, S. 8) aufweist.
+| Nummer | Bauteile | Höchstwerte der Mittelwerte der Wärmedurchgangskoeffizienten |  |
+| --- | --- | --- | --- |
+| Zonen mit Raum-Solltemperaturen im Heizfall ≥ 19 °C | Zonen mit Raum-Solltemperaturen im Heizfall von 12 bis < 19 °C |  |  |
+| 1 | Opake Außenbauteile, soweit nicht in Bauteilen der Nummern 3 und 4 enthalten | Ū = 0,28 W/(m²·K) | Ū = 0,50 W/(m²·K) |
+| 2 | Transparente Außenbauteile, soweit nicht in Bauteilen der Nummern 3 und 4 enthalten | Ū = 1,5 W/(m²·K) | Ū = 2,8 W/(m²·K) |
+| 3 | Vorhangfassade | Ū = 1,5 W/(m²·K) | Ū = 3,0 W/(m²·K) |
+| 4 | Glasdächer, Lichtbänder, Lichtkuppeln | Ū = 2,5 W/(m²·K) | Ū = 3,1 W/(m²·K) |
+| Bei der Berechnung des Mittelwerts des jeweiligen Bauteils sind die Bauteile nach Maßgabe ihres Flächenanteils zu berücksichtigen. Die Wärmedurchgangskoeffizienten von Bauteilen gegen unbeheizte Räume (außer Dachräumen) oder Erdreich sind zusätzlich mit dem Faktor 0,5 zu gewichten. Bei der Berechnung des Mittelwerts der an das Erdreich angrenzenden Bodenplatten bleiben die Flächen unberücksichtigt, die mehr als 5 Meter vom äußeren Rand des Gebäudes entfernt sind. Die Berechnung ist für Zonen mit unterschiedlichen Raum-Solltemperaturen im Heizfall getrennt durchzuführen. Für die Berechnung des Wärmedurchgangskoeffizienten der an Erdreich grenzenden Bauteile ist DIN V 18599-2: 2018-09 Abschnitt 6.1.4.3 und für opake Bauteile ist DIN 4108-4: 2017-03 in Verbindung mit DIN EN ISO 6946: 2008-04 anzuwenden. Für die Berechnung des Wärmedurchgangskoeffizienten transparenter Bauteile sowie von Vorhangfassaden ist DIN 4108-4: 2017-03 anzuwenden. |  |  |  |
 
-### Anlage 6 — (zu § 32 Absatz 3)
+### Anlage 4 — (zu § 22 Absatz 1) Primärenergiefaktoren
 
-### Anlage 7 — (zu § 48)
+(Fundstelle: BGBl. I 2020, 1775)
 
-### Anlage 8 — (zu den §§ 69 und 70)
+| Nummer | Kategorie | Energieträger | Primärenergiefaktoren nicht erneuerbarer Anteil |
+| --- | --- | --- | --- |
+| 1 | Fossile Brennstoffe | Heizöl | 1,1 |
+| 2 | Erdgas | 1,1 |  |
+| 3 | Flüssiggas | 1,1 |  |
+| 4 | Steinkohle | 1,1 |  |
+| 5 | Braunkohle | 1,2 |  |
+| 6 | Biogene Brennstoffe | Biogas | 1,1 |
+| 7 | Bioöl | 1,1 |  |
+| 8 | Holz | 0,2 |  |
+| 9 | Strom | netzbezogen | 1,8 |
+| 10 | gebäudenah erzeugt (aus Photovoltaik oder Windkraft) | 0,0 |  |
+| 11 | Verdrängungsstrommix für KWK | 2,8 |  |
+| 12 | Wärme, Kälte | Erdwärme, Geothermie, Solarthermie, Umgebungswärme | 0,0 |
+| 13 | Erdkälte, Umgebungskälte | 0,0 |  |
+| 14 | Abwärme | 0,0 |  |
+| 15 | Wärme aus KWK, gebäudeintegriert oder gebäudenah | nach Verfahren B gemäß DIN V 18599-9: 2018-09 Abschnitt 5.2.5 oder DIN V 18599-9: 2018-09 Abschnitt 5.3.5.1 |  |
+| 16 | Siedlungsabfälle | 0,0 |  |
 
-1. Wärmedämmung von Wärmeverteilungs- und Warmwasserleitungen sowie Armaturena)Wärmeverteilungs- und Warmwasserleitungen sowie Armaturen sind wie folgt zu dämmen: aa)Bei Leitungen und Armaturen mit einem Innendurchmesser von bis zu 22 Millimetern beträgt die Mindestdicke der Dämmschicht, bezogen auf eine Wärmeleitfähigkeit von 0,035 Watt pro Meter und Kelvin, 20 Millimeter.bb)Bei Leitungen und Armaturen mit einem Innendurchmesser von mehr als 22 Millimetern und bis zu 35 Millimetern beträgt die Mindestdicke der Dämmschicht, bezogen auf eine Wärmeleitfähigkeit von 0,035 Watt pro Meter und Kelvin, 30 Millimeter.cc)Bei Leitungen und Armaturen mit einem Innendurchmesser von mehr als 35 Millimetern und bis zu 100 Millimetern ist die Mindestdicke der Dämmschicht, bezogen auf eine Wärmeleitfähigkeit von 0,035 Watt pro Meter und Kelvin, gleich dem Innendurchmesser.dd)Bei Leitungen und Armaturen mit einem Innendurchmesser von mehr als 100 Millimetern beträgt die Mindestdicke der Dämmschicht, bezogen auf eine Wärmeleitfähigkeit von 0,035 Watt pro Meter und Kelvin, 100 Millimeter.ee)Bei Leitungen und Armaturen nach den Doppelbuchstaben aa bis dd, die sich in Wand- und Deckendurchbrüchen, im Kreuzungsbereich von Leitungen, an Leitungsverbindungsstellen oder bei zentralen Leitungsnetzverteilern befinden, beträgt die Mindestdicke der Dämmschicht, bezogen auf eine Wärmeleitfähigkeit von 0,035 Watt pro Meter und Kelvin, die Hälfte des jeweiligen Wertes nach den Doppelbuchstaben aa bis dd.ff)Bei Wärmeverteilungsleitungen nach den Doppelbuchstaben aa bis dd, die nach dem 31. Januar 2002 in Bauteilen zwischen beheizten Räumen verschiedener Nutzer verlegt werden, beträgt die Mindestdicke der Dämmschicht, bezogen auf eine Wärmeleitfähigkeit von 0,035 Watt pro Meter und Kelvin, die Hälfte des jeweiligen Wertes nach den Doppelbuchstaben aa bis dd.gg)Bei Leitungen und Armaturen nach Doppelbuchstabe ff, die sich in einem Fußbodenaufbau befinden, beträgt die Mindestdicke der Dämmschicht, bezogen auf eine Wärmeleitfähigkeit von 0,035 Watt pro Meter und Kelvin, 6 Millimeter.hh)Soweit in den Fällen des § 69 Absatz 1 Wärmeverteilungs- und Warmwasserleitungen an Außenluft grenzen, beträgt die Mindestdicke der Dämmschicht, bezogen auf eine Wärmeleitfähigkeit von 0,035 Watt pro Meter und Kelvin, das Zweifache des jeweiligen Wertes nach den Doppelbuchstaben aa bis dd.Die Wärmeleitfähigkeiten der Wärmedämmung sind jeweils auf eine Mitteltemperatur von 40 Grad Celsius zu beziehen.b)In den Fällen des § 69 Absatz 1 ist Buchstabe a nicht anzuwenden, soweit sich Wärmeverteilungsleitungen nach Buchstabe a Doppelbuchstabe aa bis dd in beheizten Räumen oder in Bauteilen zwischen beheizten Räumen eines Nutzers befinden und ihre Wärmeabgabe durch frei liegende Absperreinrichtungen beeinflusst werden kann.c)In Fällen des § 69 Absatz 1 ist Buchstabe a nicht anzuwenden auf Warmwasserleitungen bis zu einem Wasserinhalt von 3 Litern, die weder in den Zirkulationskreislauf einbezogen noch mit elektrischer Begleitheizung ausgestattet sind (Stichleitungen) und sich in beheizten Räumen befinden. Wärmeverteilungs- und Warmwasserleitungen sowie Armaturen sind wie folgt zu dämmen: aa)Bei Leitungen und Armaturen mit einem Innendurchmesser von bis zu 22 Millimetern beträgt die Mindestdicke der Dämmschicht, bezogen auf eine Wärmeleitfähigkeit von 0,035 Watt pro Meter und Kelvin, 20 Millimeter.bb)Bei Leitungen und Armaturen mit einem Innendurchmesser von mehr als 22 Millimetern und bis zu 35 Millimetern beträgt die Mindestdicke der Dämmschicht, bezogen auf eine Wärmeleitfähigkeit von 0,035 Watt pro Meter und Kelvin, 30 Millimeter.cc)Bei Leitungen und Armaturen mit einem Innendurchmesser von mehr als 35 Millimetern und bis zu 100 Millimetern ist die Mindestdicke der Dämmschicht, bezogen auf eine Wärmeleitfähigkeit von 0,035 Watt pro Meter und Kelvin, gleich dem Innendurchmesser.dd)Bei Leitungen und Armaturen mit einem Innendurchmesser von mehr als 100 Millimetern beträgt die Mindestdicke der Dämmschicht, bezogen auf eine Wärmeleitfähigkeit von 0,035 Watt pro Meter und Kelvin, 100 Millimeter.ee)Bei Leitungen und Armaturen nach den Doppelbuchstaben aa bis dd, die sich in Wand- und Deckendurchbrüchen, im Kreuzungsbereich von Leitungen, an Leitungsverbindungsstellen oder bei zentralen Leitungsnetzverteilern befinden, beträgt die Mindestdicke der Dämmschicht, bezogen auf eine Wärmeleitfähigkeit von 0,035 Watt pro Meter und Kelvin, die Hälfte des jeweiligen Wertes nach den Doppelbuchstaben aa bis dd.ff)Bei Wärmeverteilungsleitungen nach den Doppelbuchstaben aa bis dd, die nach dem 31. Januar 2002 in Bauteilen zwischen beheizten Räumen verschiedener Nutzer verlegt werden, beträgt die Mindestdicke der Dämmschicht, bezogen auf eine Wärmeleitfähigkeit von 0,035 Watt pro Meter und Kelvin, die Hälfte des jeweiligen Wertes nach den Doppelbuchstaben aa bis dd.gg)Bei Leitungen und Armaturen nach Doppelbuchstabe ff, die sich in einem Fußbodenaufbau befinden, beträgt die Mindestdicke der Dämmschicht, bezogen auf eine Wärmeleitfähigkeit von 0,035 Watt pro Meter und Kelvin, 6 Millimeter.hh)Soweit in den Fällen des § 69 Absatz 1 Wärmeverteilungs- und Warmwasserleitungen an Außenluft grenzen, beträgt die Mindestdicke der Dämmschicht, bezogen auf eine Wärmeleitfähigkeit von 0,035 Watt pro Meter und Kelvin, das Zweifache des jeweiligen Wertes nach den Doppelbuchstaben aa bis dd.Die Wärmeleitfähigkeiten der Wärmedämmung sind jeweils auf eine Mitteltemperatur von 40 Grad Celsius zu beziehen. Bei Leitungen und Armaturen mit einem Innendurchmesser von bis zu 22 Millimetern beträgt die Mindestdicke der Dämmschicht, bezogen auf eine Wärmeleitfähigkeit von 0,035 Watt pro Meter und Kelvin, 20 Millimeter. Bei Leitungen und Armaturen mit einem Innendurchmesser von mehr als 22 Millimetern und bis zu 35 Millimetern beträgt die Mindestdicke der Dämmschicht, bezogen auf eine Wärmeleitfähigkeit von 0,035 Watt pro Meter und Kelvin, 30 Millimeter. Bei Leitungen und Armaturen mit einem Innendurchmesser von mehr als 35 Millimetern und bis zu 100 Millimetern ist die Mindestdicke der Dämmschicht, bezogen auf eine Wärmeleitfähigkeit von 0,035 Watt pro Meter und Kelvin, gleich dem Innendurchmesser. Bei Leitungen und Armaturen mit einem Innendurchmesser von mehr als 100 Millimetern beträgt die Mindestdicke der Dämmschicht, bezogen auf eine Wärmeleitfähigkeit von 0,035 Watt pro Meter und Kelvin, 100 Millimeter. Bei Leitungen und Armaturen nach den Doppelbuchstaben aa bis dd, die sich in Wand- und Deckendurchbrüchen, im Kreuzungsbereich von Leitungen, an Leitungsverbindungsstellen oder bei zentralen Leitungsnetzverteilern befinden, beträgt die Mindestdicke der Dämmschicht, bezogen auf eine Wärmeleitfähigkeit von 0,035 Watt pro Meter und Kelvin, die Hälfte des jeweiligen Wertes nach den Doppelbuchstaben aa bis dd. Bei Wärmeverteilungsleitungen nach den Doppelbuchstaben aa bis dd, die nach dem 31. Januar 2002 in Bauteilen zwischen beheizten Räumen verschiedener Nutzer verlegt werden, beträgt die Mindestdicke der Dämmschicht, bezogen auf eine Wärmeleitfähigkeit von 0,035 Watt pro Meter und Kelvin, die Hälfte des jeweiligen Wertes nach den Doppelbuchstaben aa bis dd. Bei Leitungen und Armaturen nach Doppelbuchstabe ff, die sich in einem Fußbodenaufbau befinden, beträgt die Mindestdicke der Dämmschicht, bezogen auf eine Wärmeleitfähigkeit von 0,035 Watt pro Meter und Kelvin, 6 Millimeter. Soweit in den Fällen des § 69 Absatz 1 Wärmeverteilungs- und Warmwasserleitungen an Außenluft grenzen, beträgt die Mindestdicke der Dämmschicht, bezogen auf eine Wärmeleitfähigkeit von 0,035 Watt pro Meter und Kelvin, das Zweifache des jeweiligen Wertes nach den Doppelbuchstaben aa bis dd. In den Fällen des § 69 Absatz 1 ist Buchstabe a nicht anzuwenden, soweit sich Wärmeverteilungsleitungen nach Buchstabe a Doppelbuchstabe aa bis dd in beheizten Räumen oder in Bauteilen zwischen beheizten Räumen eines Nutzers befinden und ihre Wärmeabgabe durch frei liegende Absperreinrichtungen beeinflusst werden kann. In Fällen des § 69 Absatz 1 ist Buchstabe a nicht anzuwenden auf Warmwasserleitungen bis zu einem Wasserinhalt von 3 Litern, die weder in den Zirkulationskreislauf einbezogen noch mit elektrischer Begleitheizung ausgestattet sind (Stichleitungen) und sich in beheizten Räumen befinden.
+### Anlage 5 — (zu § 31 Absatz 1) Vereinfachtes Nachweisverfahren für ein zu errichtendes Wohngebäude
 
-2. Wärmedämmung von Kälteverteilungs- und Kaltwasserleitungen sowie Armaturen in den Fällen des § 70 Bei Kälteverteilungs- und Kaltwasserleitungen sowie Armaturen von Raumlufttechnik- und Klimakältesystemen mit einem Innendurchmesser a)von bis zu 22 Millimetern beträgt die Mindestdicke der Dämmschicht 9 Millimeter, bezogen auf eine Wärmeleitfähigkeit der Dämmschicht von 0,035 Watt pro Meter und Kelvin,b)von mehr als 22 Millimetern beträgt die Mindestdicke der Dämmschicht 19 Millimeter, bezogen auf eine Wärmeleitfähigkeit der Dämmschicht von 0,035 Watt pro Meter und Kelvin.Die Wärmeleitfähigkeit der Kältedämmung ist jeweils auf eine Mitteltemperatur von 10 Grad Celsius zu beziehen. von bis zu 22 Millimetern beträgt die Mindestdicke der Dämmschicht 9 Millimeter, bezogen auf eine Wärmeleitfähigkeit der Dämmschicht von 0,035 Watt pro Meter und Kelvin, von mehr als 22 Millimetern beträgt die Mindestdicke der Dämmschicht 19 Millimeter, bezogen auf eine Wärmeleitfähigkeit der Dämmschicht von 0,035 Watt pro Meter und Kelvin.
+(Fundstelle: BGBl. I 2020, 1776 - 1781; bezüglich der einzelnen Änderungen vgl. Fußnote)
 
-3. Materialien mit anderen Wärmeleitfähigkeiten Bei Materialien mit anderen Wärmeleitfähigkeiten als 0,035 Watt pro Meter und Kelvin sind die Mindestdicken der Dämmschichten entsprechend umzurechnen. Für die Umrechnung und die Wärmeleitfähigkeit des Dämmmaterials sind die in anerkannten Regeln der Technik enthaltenen Berechnungsverfahren und Rechenwerte zu verwenden.
+1. Voraussetzungen für die Anwendung des vereinfachten Nachweisverfahrens
 
-4. Gleichwertige Begrenzung Bei Wärmeverteilungs- und Warmwasserleitungen sowie Kälteverteilungs- und Kaltwasserleitungen dürfen die Mindestdicken der Dämmschichten nach den Nummern 1 und 2 insoweit vermindert werden, als eine gleichwertige Begrenzung der Wärmeabgabe oder der Wärmeaufnahme auch bei anderen Rohrdämmstoffanordnungen und unter Berücksichtigung der Dämmwirkung der Leitungswände sichergestellt ist.
+Das vereinfachte Nachweisverfahren nach § 31 Absatz 1 kann auf ein zu errichtendes Wohngebäude angewendet werden, wenn sämtliche der folgenden Voraussetzungen erfüllt sind:
 
-### Anlage 9 — (zu § 85 Absatz 6)
+a) Das Gebäude ist ein Wohngebäude im Sinne des § 3 Nummer 33; wird ein gemischt genutztes Gebäude nach § 106 Absatz 1 oder Absatz 2 in zwei Gebäudeteile aufgeteilt, kann das vereinfachte Nachweisverfahren nach § 31 Absatz 1 bei Erfüllung aller anderen Voraussetzungen auf den Wohngebäudeteil angewendet werden.
 
-1. Angabe in Energiebedarfsausweisen Die mit dem Gebäudebetrieb verbundene emittierte Menge von Treibhausgasen berechnet sich für die Angabe in Energiebedarfsausweisen wie folgt: a)Die Treibhausgasemissionen berechnen sich bei fossilen Brennstoffen, bei Biomasse, bei Strom und bei Abwärme aus dem Produkt des nach § 20 oder nach § 21 ermittelten endenergetischen Bedarfswerts des Gebäudes bezüglich des betreffenden Energieträgers und dem auf die eingesetzte Energiemenge bezogenen Emissionsfaktor nach Nummer 3. Der Emissionsfaktor für „gebäudenahe Erzeugung“ bei gasförmiger und flüssiger Biomasse darf dabei nur verwendet werden, wenn die Voraussetzungen des § 22 Absatz 1 Nummer 1 oder Nummer 2 erfüllt sind.b)Wird Wärme aus einer gebäudeintegrierten oder gebäudenahen Kraft-Wärme-Kopplungsanlage bezogen, ist der Emissionsfaktor nach DIN V 18599-9: 2018-09 unter sinngemäßer Anwendung der einschlägigen Regelungen in DIN V 18599-1: 2018-09 Anhang A Abschnitt A.4 zu bestimmen und jeweils mit dem nach § 20 oder nach § 21 ermittelten, durch die Kraft-Wärme-Kopplungsanlage gedeckten endenergetischen Bedarfswert des Gebäudes zu multiplizieren.c)Wird Fernwärme oder -kälte zur Deckung des Endenergiebedarfs (Wärme, Kälte) eingesetzt, die ganz oder teilweise aus Kraft-Wärme-Kopplungsanlagen stammt, und hat der Betreiber des Wärmenetzes einen Emissionsfaktor auf der Grundlage der DIN V 18599-1: 2018-09 Anhang A Abschnitt A.4 und unter Verwendung der Emissionsfaktoren nach Nummer 3 ermittelt und veröffentlicht, ist dieser Emissionsfaktor zu verwenden und mit dem nach § 20 oder nach § 21 ermittelten endenergetischen Bedarfswert des Gebäudes zu multiplizieren.d)Wird Fernwärme oder -kälte zur Deckung des Endenergiebedarfs (Wärme, Kälte) eingesetzt, die ganz oder teilweise aus Kraft-Wärme-Kopplungsanlagen stammt, und hat der Betreiber des Versorgungsnetzes keinen Emissionsfaktor ermittelt und veröffentlicht, ist der auf die für die Fernwärme oder -kälte eingesetzten Brennstoffe bezogene Emissionsfaktor nach Nummer 3 zu verwenden und mit dem nach § 20 oder nach § 21 ermittelten endenergetischen Bedarfswert des Gebäudes zu multiplizieren.e)Bei der Ermittlung der Emissionsfaktoren nach Buchstabe c sind die Vorkettenemissionen der einzelnen Energieträger und die Netzverluste zu berücksichtigen. Zur Berücksichtigung der Vorkettenemissionen kann ein pauschaler Aufschlag von 20 Prozent, mindestens aber von 40 Gramm Kohlendioxid-Äquivalent pro Kilowattstunde, auf den ohne Berücksichtigung der Vorkettenemissionen bestimmten Emissionsfaktor angewendet werden.f)Falls der Wärme-, Kälte- und Strombedarf des Gebäudes aus unterschiedlichen Brennstoffen und Energieträgern gedeckt wird, so ist die Gesamttreibhausgasemission als die Summe der nach § 20 oder nach § 21 ermittelten endenergetischen Bedarfswerte des Gebäudes bezüglich der einzelnen Brennstoffe und Energieträger, jeweils multipliziert mit den betreffenden Emissionsfaktoren, zu ermitteln.g)(weggefallen)h)(weggefallen) Die Treibhausgasemissionen berechnen sich bei fossilen Brennstoffen, bei Biomasse, bei Strom und bei Abwärme aus dem Produkt des nach § 20 oder nach § 21 ermittelten endenergetischen Bedarfswerts des Gebäudes bezüglich des betreffenden Energieträgers und dem auf die eingesetzte Energiemenge bezogenen Emissionsfaktor nach Nummer 3. Der Emissionsfaktor für „gebäudenahe Erzeugung“ bei gasförmiger und flüssiger Biomasse darf dabei nur verwendet werden, wenn die Voraussetzungen des § 22 Absatz 1 Nummer 1 oder Nummer 2 erfüllt sind. Wird Wärme aus einer gebäudeintegrierten oder gebäudenahen Kraft-Wärme-Kopplungsanlage bezogen, ist der Emissionsfaktor nach DIN V 18599-9: 2018-09 unter sinngemäßer Anwendung der einschlägigen Regelungen in DIN V 18599-1: 2018-09 Anhang A Abschnitt A.4 zu bestimmen und jeweils mit dem nach § 20 oder nach § 21 ermittelten, durch die Kraft-Wärme-Kopplungsanlage gedeckten endenergetischen Bedarfswert des Gebäudes zu multiplizieren. Wird Fernwärme oder -kälte zur Deckung des Endenergiebedarfs (Wärme, Kälte) eingesetzt, die ganz oder teilweise aus Kraft-Wärme-Kopplungsanlagen stammt, und hat der Betreiber des Wärmenetzes einen Emissionsfaktor auf der Grundlage der DIN V 18599-1: 2018-09 Anhang A Abschnitt A.4 und unter Verwendung der Emissionsfaktoren nach Nummer 3 ermittelt und veröffentlicht, ist dieser Emissionsfaktor zu verwenden und mit dem nach § 20 oder nach § 21 ermittelten endenergetischen Bedarfswert des Gebäudes zu multiplizieren. Wird Fernwärme oder -kälte zur Deckung des Endenergiebedarfs (Wärme, Kälte) eingesetzt, die ganz oder teilweise aus Kraft-Wärme-Kopplungsanlagen stammt, und hat der Betreiber des Versorgungsnetzes keinen Emissionsfaktor ermittelt und veröffentlicht, ist der auf die für die Fernwärme oder -kälte eingesetzten Brennstoffe bezogene Emissionsfaktor nach Nummer 3 zu verwenden und mit dem nach § 20 oder nach § 21 ermittelten endenergetischen Bedarfswert des Gebäudes zu multiplizieren. Bei der Ermittlung der Emissionsfaktoren nach Buchstabe c sind die Vorkettenemissionen der einzelnen Energieträger und die Netzverluste zu berücksichtigen. Zur Berücksichtigung der Vorkettenemissionen kann ein pauschaler Aufschlag von 20 Prozent, mindestens aber von 40 Gramm Kohlendioxid-Äquivalent pro Kilowattstunde, auf den ohne Berücksichtigung der Vorkettenemissionen bestimmten Emissionsfaktor angewendet werden. Falls der Wärme-, Kälte- und Strombedarf des Gebäudes aus unterschiedlichen Brennstoffen und Energieträgern gedeckt wird, so ist die Gesamttreibhausgasemission als die Summe der nach § 20 oder nach § 21 ermittelten endenergetischen Bedarfswerte des Gebäudes bezüglich der einzelnen Brennstoffe und Energieträger, jeweils multipliziert mit den betreffenden Emissionsfaktoren, zu ermitteln. (weggefallen) (weggefallen)
+b) Das Gebäude darf nicht mit einer Klimaanlage ausgestattet sein.
 
-2. Angabe in Energieverbrauchsausweisen Die mit dem Gebäudebetrieb verbundenen Treibhausgasemissionen berechnen sich als Summe der Energieverbrauchswerte aus dem Energieverbrauchsausweis bezüglich der einzelnen Energieträger, jeweils multipliziert mit den entsprechenden Emissionsfaktoren nach Nummer 3.
+c) Die Dichtheit des Gebäudes ist nach § 26 zu prüfen und muss die dort genannten Grenzwerte einhalten.
 
-3. EmissionsfaktorenNummerKategorieEnergieträgerEmissionsfaktor[g CO2-Äquivalent pro kWh]1Fossile BrennstoffeHeizöl3102Erdgas2403Flüssiggas2704Steinkohle4005Braunkohle4306Biogene BrennstoffeBiogas1407Biogas, gebäudenah erzeugt 758Biogenes Flüssiggas1809Bioöl21010Bioöl, gebäudenah erzeugt10511Holz 2012Stromnetzbezogen56013gebäudenah erzeugt (aus Photovoltaik oder Windkraft) 014Verdrängungsstrommix86015Wärme, KälteErdwärme, Geothermie, Solarthermie, Umgebungswärme 016Erdkälte, Umgebungskälte 017Abwärme aus Prozessen 4018Wärme aus KWK, gebäudeintegriert oder gebäudenahnach DIN V 18599-9: 2018-0919Wärme aus Verbrennung von Siedlungsabfällen (unter pauschaler Berücksichtigung von Hilfsenergie und Stützfeuerung) 2020Nah-/Fernwärme aus KWK mit Deckungsanteil der KWK an der Wärmeerzeugung von mindestens 70 ProzentBrennstoff: Stein-/Braunkohle30021Gasförmige und flüssige Brennstoffe18022Erneuerbarer Brennstoff 4023Nah-/Fernwärme aus HeizwerkenBrennstoff: Stein-/Braunkohle40024Gasförmige und flüssige Brennstoffe30025Erneuerbarer Brennstoff 60
+d) Damit der sommerliche Wärmeschutz auch ohne Nachweisrechnung als ausreichend angesehen werden kann, muss das Gebäude folgende Voraussetzungen erfüllen:
 
-### Anlage 10 — (zu § 86)
+aa) beim kritischen Raum (Raum mit der höchsten Wärmeeinstrahlung im Sommer) beträgt der Fensterflächenanteil bezogen auf die Grundfläche dieses Raums nicht mehr als 35 Prozent,
 
-### Anlage 11 — (zu § 88 Absatz 2 Nummer 2)
+bb) sämtliche Fenster in Ost-, Süd- oder Westorientierung (inklusive derer eines eventuellen Glasvorbaus) sind mit außen liegenden Sonnenschutzvorrichtungen mit einem Abminderungsfaktor FC ≤ 0,30 ausgestattet.
 
-1. Zweck der Schulung Die nach § 88 Absatz 2 Nummer 2 verlangte Schulung soll die Aussteller von Energieausweisen in die Lage versetzen, bei der Ausstellung solcher Energieausweise die Vorschriften dieses Gesetzes einschließlich des technischen Regelwerks zum energiesparenden Bauen sachgemäß anzuwenden. Die Schulung soll praktische Übungen einschließen und insbesondere die im Folgenden genannten Fachkenntnisse vermitteln.
+e) Die beheizte Bruttogrundfläche des Gebäudes ABGF, Gebäude darf nicht kleiner als 115 Quadratmeter und nicht größer als 2 300 Quadratmeter sein.
 
-2. Inhaltliche Schwerpunkte der Schulung zu Wohngebäuden a)Bestandsaufnahme und Dokumentation des Gebäudes, der Baukonstruktion und der technischen AnlagenErmittlung, Bewertung und Dokumentation des Einflusses der geometrischen und energetischen Kennwerte der Gebäudehülle einschließlich aller Einbauteile und Wärmebrücken, der Luftdichtheit und Erkennen von Leckagen, der bauphysikalischen Eigenschaften von Baustoffen und Bauprodukten einschließlich der damit verbundenen konstruktiv-statischen Aspekte, der energetischen Kennwerte von anlagentechnischen Komponenten einschließlich deren Betriebseinstellung und Wartung, der Auswirkungen des Nutzerverhaltens und von Leerstand und von Klimarandbedingungen und Witterungseinflüssen auf den Energieverbrauch.b)Beurteilung der GebäudehülleErmittlung von Eingangs- und Berechnungsgrößen für die energetische Berechnung, wie zum Beispiel Wärmeleitfähigkeit, Wärmedurchlasswiderstand, Wärmedurchgangskoeffizient, Transmissionswärmeverlust, Lüftungswärmebedarf und nutzbare interne und solare Wärmegewinne. Durchführung der erforderlichen Berechnungen nach DIN V 18599 oder DIN V 4108-6 sowie Anwendung vereinfachter Annahmen und Berechnungs- und Beurteilungsmethoden. Berücksichtigung von Maßnahmen des sommerlichen Wärmeschutzes und Berechnung nach DIN 4108-2, Kenntnisse über Luftdichtheitsmessungen und die Ermittlung der Luftdichtheitsrate.c)Beurteilung von Heizungs- und WarmwasserbereitungsanlagenDetaillierte Beurteilung von Komponenten einer Heizungsanlage zur Wärmeerzeugung, Wärmespeicherung, Wärmeverteilung und Wärmeabgabe. Kenntnisse über die Interaktion von Gebäudehülle und Anlagentechnik, Durchführung der Berechnungen nach DIN V 18599 oder DIN V 4701-10, Beurteilung von Systemen der alternativen und erneuerbaren Energie- und Wärmeerzeugung.d)Beurteilung von Lüftungs- und KlimaanlagenBewertung unterschiedlicher Arten von Lüftungsanlagen und deren Konstruktionsmerkmalen, Berücksichtigung der Brand- und Schallschutzanforderungen für lüftungstechnische Anlagen, Durchführung der Berechnungen nach DIN V 18599 oder DIN V 4701-10, Grundkenntnisse über Klimaanlagen.e)Erbringung der NachweiseKenntnisse über energetische Anforderungen an Wohngebäude und das Bauordnungsrecht, insbesondere des Mindestwärmeschutzes, die Durchführung der Nachweise und Berechnungen des Jahres-Primärenergiebedarfs, die Ermittlung des Energieverbrauchs und seine rechnerische Bewertung einschließlich der Witterungsbereinigung und über die Ausstellung eines Energieausweises.f)Grundlagen der Beurteilung von Modernisierungsempfehlungen einschließlich ihrer technischen Machbarkeit und WirtschaftlichkeitKenntnisse und Erfahrungswerte über Amortisations- und Wirtschaftlichkeitsberechnung für einzelne Bauteile und Anlagen einschließlich Investitionskosten und Kosteneinsparungen, über erfahrungsgemäß wirtschaftlich rentable, im Allgemeinen verwirklichungsfähige Modernisierungsempfehlungen für kosteneffiziente Verbesserungen der energetischen Eigenschaften des Wohngebäudes, über Vor- und Nachteile bestimmter Verbesserungsvorschläge unter Berücksichtigung bautechnischer und rechtlicher Rahmenbedingungen (zum Beispiel bei Wechsel des Heizenergieträgers, Grenzbebauung, Grenzabstände), über aktuelle Förderprogramme, über tangierte bauphysikalische und statisch-konstruktive Einflüsse, wie zum Beispiel Wärmebrücken, Tauwasseranfall (Kondensation), Wasserdampftransport, Schimmelpilzbefall, Bauteilanschlüsse und Vorschläge für weitere Abdichtungsmaßnahmen, über die Auswahl von Materialien zur Herstellung der Luftdichtheit nach den Gesichtspunkten der Verträglichkeit der Wirksamkeit sowie der Dauerhaftigkeit und über Auswirkungen von wärmeschutztechnischen Maßnahmen auf den Schall- und Brandschutz. Erstellung erfahrungsgemäß wirtschaftlich rentabler, im Allgemeinen verwirklichungsfähiger Modernisierungsempfehlungen für kosteneffiziente Verbesserungen der energetischen Eigenschaften. Bestandsaufnahme und Dokumentation des Gebäudes, der Baukonstruktion und der technischen Anlagen Ermittlung, Bewertung und Dokumentation des Einflusses der geometrischen und energetischen Kennwerte der Gebäudehülle einschließlich aller Einbauteile und Wärmebrücken, der Luftdichtheit und Erkennen von Leckagen, der bauphysikalischen Eigenschaften von Baustoffen und Bauprodukten einschließlich der damit verbundenen konstruktiv-statischen Aspekte, der energetischen Kennwerte von anlagentechnischen Komponenten einschließlich deren Betriebseinstellung und Wartung, der Auswirkungen des Nutzerverhaltens und von Leerstand und von Klimarandbedingungen und Witterungseinflüssen auf den Energieverbrauch. Beurteilung der Gebäudehülle Ermittlung von Eingangs- und Berechnungsgrößen für die energetische Berechnung, wie zum Beispiel Wärmeleitfähigkeit, Wärmedurchlasswiderstand, Wärmedurchgangskoeffizient, Transmissionswärmeverlust, Lüftungswärmebedarf und nutzbare interne und solare Wärmegewinne. Durchführung der erforderlichen Berechnungen nach DIN V 18599 oder DIN V 4108-6 sowie Anwendung vereinfachter Annahmen und Berechnungs- und Beurteilungsmethoden. Berücksichtigung von Maßnahmen des sommerlichen Wärmeschutzes und Berechnung nach DIN 4108-2, Kenntnisse über Luftdichtheitsmessungen und die Ermittlung der Luftdichtheitsrate. Beurteilung von Heizungs- und Warmwasserbereitungsanlagen Detaillierte Beurteilung von Komponenten einer Heizungsanlage zur Wärmeerzeugung, Wärmespeicherung, Wärmeverteilung und Wärmeabgabe. Kenntnisse über die Interaktion von Gebäudehülle und Anlagentechnik, Durchführung der Berechnungen nach DIN V 18599 oder DIN V 4701-10, Beurteilung von Systemen der alternativen und erneuerbaren Energie- und Wärmeerzeugung. Beurteilung von Lüftungs- und Klimaanlagen Bewertung unterschiedlicher Arten von Lüftungsanlagen und deren Konstruktionsmerkmalen, Berücksichtigung der Brand- und Schallschutzanforderungen für lüftungstechnische Anlagen, Durchführung der Berechnungen nach DIN V 18599 oder DIN V 4701-10, Grundkenntnisse über Klimaanlagen. Erbringung der Nachweise Kenntnisse über energetische Anforderungen an Wohngebäude und das Bauordnungsrecht, insbesondere des Mindestwärmeschutzes, die Durchführung der Nachweise und Berechnungen des Jahres-Primärenergiebedarfs, die Ermittlung des Energieverbrauchs und seine rechnerische Bewertung einschließlich der Witterungsbereinigung und über die Ausstellung eines Energieausweises. Grundlagen der Beurteilung von Modernisierungsempfehlungen einschließlich ihrer technischen Machbarkeit und Wirtschaftlichkeit Kenntnisse und Erfahrungswerte über Amortisations- und Wirtschaftlichkeitsberechnung für einzelne Bauteile und Anlagen einschließlich Investitionskosten und Kosteneinsparungen, über erfahrungsgemäß wirtschaftlich rentable, im Allgemeinen verwirklichungsfähige Modernisierungsempfehlungen für kosteneffiziente Verbesserungen der energetischen Eigenschaften des Wohngebäudes, über Vor- und Nachteile bestimmter Verbesserungsvorschläge unter Berücksichtigung bautechnischer und rechtlicher Rahmenbedingungen (zum Beispiel bei Wechsel des Heizenergieträgers, Grenzbebauung, Grenzabstände), über aktuelle Förderprogramme, über tangierte bauphysikalische und statisch-konstruktive Einflüsse, wie zum Beispiel Wärmebrücken, Tauwasseranfall (Kondensation), Wasserdampftransport, Schimmelpilzbefall, Bauteilanschlüsse und Vorschläge für weitere Abdichtungsmaßnahmen, über die Auswahl von Materialien zur Herstellung der Luftdichtheit nach den Gesichtspunkten der Verträglichkeit der Wirksamkeit sowie der Dauerhaftigkeit und über Auswirkungen von wärmeschutztechnischen Maßnahmen auf den Schall- und Brandschutz. Erstellung erfahrungsgemäß wirtschaftlich rentabler, im Allgemeinen verwirklichungsfähiger Modernisierungsempfehlungen für kosteneffiziente Verbesserungen der energetischen Eigenschaften.
+f) Die mittlere Geschosshöhe nach DIN V 18599-1: 2018-09 des Gebäudes darf nicht kleiner als 2,5 Meter und nicht größer als 3 Meter sein.
 
-3. Inhaltliche Schwerpunkte der Schulung zu Nichtwohngebäuden Zusätzlich zu den unter Nummer 2 aufgeführten Schwerpunkten soll die Schulung insbesondere die nachfolgenden Fachkenntnisse zu Nichtwohngebäuden vermitteln:a)Bestandsaufnahme und Dokumentation des Gebäudes, der Baukonstruktion und der technischen AnlagenEnergetische Modellierung eines Gebäudes – hierzu gehören beheiztes oder gekühltes Volumen, konditionierte oder nicht konditionierte Räume, Versorgungsbereich der Anlagentechnik –, Ermittlung der Systemgrenze und Einteilung des Gebäudes in Zonen nach entsprechenden Nutzungsrandbedingungen, Zuordnung von geometrischen und energetischen Kenngrößen zu den Zonen und Versorgungsbereichen, Zusammenwirken von Gebäude und Anlagentechnik mit Verrechnung von Bilanzanteilen, Anwendung vereinfachter Verfahren, zum Beispiel die Anwendung des Ein-Zonen-Modells, Bestimmung von Wärmequellen und -senken und des Nutzenergiebedarfs von Zonen, Ermittlung, Bewertung und Dokumentation der energetischen Kennwerte von raumlufttechnischen Anlagen, insbesondere von Klimaanlagen, und Beleuchtungssystemen.b)Beurteilung der GebäudehülleErmittlung von Eingangs- und Berechnungsgrößen und energetische Bewertung von Fassadensystemen, insbesondere von Vorhang- und Glasfassaden, Bewertung von Systemen für den sommerlichen Wärmeschutz und von Verbauungs- und Verschattungssituationen.c)Beurteilung von Heizungs- und WarmwasserbereitungsanlagenBerechnung des Endenergiebedarfs für Heizungs- und Warmwasserbereitung einschließlich der Verluste in den technischen Prozessschritten nach DIN V 18599-5 und DIN V 18599-8, Beurteilung von Kraft-Wärme-Kopplungsanlagen nach DIN V 18599-9, Bilanzierung von Nah- und Fernwärmesystemen und der Nutzung erneuerbarer Energien.d)Beurteilung von raumlufttechnischen Anlagen und sonstigen Anlagen zur KühlungBerechnung des Kühlbedarfs von Gebäuden (Nutzkälte) und der Nutzenergie für die Luftaufbereitung, Bewertung unterschiedlicher Arten von raumlufttechnischen Anlagen und deren Konstruktionsmerkmalen, Berücksichtigung der Brand- und Schallschutzanforderungen für diese Anlagen, Berechnung des Energiebedarfs für die Befeuchtung mit einem Dampferzeuger, Ermittlung von Übergabe- und Verteilverlusten, Bewertung von Bauteiltemperierungen, Durchführung der Berechnungen nach DIN V 18599-2, DIN V 18599-3 und DIN V 18599-7 und der Nutzung erneuerbarer Energien.e)Beurteilung von Beleuchtungs- und BelichtungssystemenBerechnung des Endenergiebedarfs für die Beleuchtung nach DIN V 18599-4, Bewertung der Tageslichtnutzung, zum Beispiel der Fenster, der Tageslichtsysteme, des Beleuchtungsniveaus, des Wartungswertes sowie der Beleuchtungsstärke, der tageslichtabhängigen Kunstlichtregelung, zum Beispiel der Art, der Kontrollstrategie, des Funktionsumfangs, sowie des Schaltsystems und der Kunstlichtbeleuchtung, zum Beispiel der Lichtquelle, der Vorschaltgeräte sowie der Leuchten.f)Erbringung der NachweiseKenntnisse über energetische Anforderungen an Nichtwohngebäude und das Bauordnungsrecht, insbesondere den Mindestwärmeschutz, Durchführung der Nachweise und Berechnungen des Jahres-Primärenergiebedarfs, Ermittlung des Energieverbrauchs und seine rechnerische Bewertung einschließlich der Witterungsbereinigung, Ausstellung eines Energieausweises.g)Grundlagen der Beurteilung von Modernisierungsempfehlungen einschließlich ihrer technischen Machbarkeit und WirtschaftlichkeitErstellung von erfahrungsgemäß wirtschaftlich rentablen, im Allgemeinen verwirklichungsfähigen Modernisierungsempfehlungen für kosteneffiziente Verbesserungen der energetischen Eigenschaften für Nichtwohngebäude. Bestandsaufnahme und Dokumentation des Gebäudes, der Baukonstruktion und der technischen Anlagen Energetische Modellierung eines Gebäudes – hierzu gehören beheiztes oder gekühltes Volumen, konditionierte oder nicht konditionierte Räume, Versorgungsbereich der Anlagentechnik –, Ermittlung der Systemgrenze und Einteilung des Gebäudes in Zonen nach entsprechenden Nutzungsrandbedingungen, Zuordnung von geometrischen und energetischen Kenngrößen zu den Zonen und Versorgungsbereichen, Zusammenwirken von Gebäude und Anlagentechnik mit Verrechnung von Bilanzanteilen, Anwendung vereinfachter Verfahren, zum Beispiel die Anwendung des Ein-Zonen-Modells, Bestimmung von Wärmequellen und -senken und des Nutzenergiebedarfs von Zonen, Ermittlung, Bewertung und Dokumentation der energetischen Kennwerte von raumlufttechnischen Anlagen, insbesondere von Klimaanlagen, und Beleuchtungssystemen. Beurteilung der Gebäudehülle Ermittlung von Eingangs- und Berechnungsgrößen und energetische Bewertung von Fassadensystemen, insbesondere von Vorhang- und Glasfassaden, Bewertung von Systemen für den sommerlichen Wärmeschutz und von Verbauungs- und Verschattungssituationen. Beurteilung von Heizungs- und Warmwasserbereitungsanlagen Berechnung des Endenergiebedarfs für Heizungs- und Warmwasserbereitung einschließlich der Verluste in den technischen Prozessschritten nach DIN V 18599-5 und DIN V 18599-8, Beurteilung von Kraft-Wärme-Kopplungsanlagen nach DIN V 18599-9, Bilanzierung von Nah- und Fernwärmesystemen und der Nutzung erneuerbarer Energien. Beurteilung von raumlufttechnischen Anlagen und sonstigen Anlagen zur Kühlung Berechnung des Kühlbedarfs von Gebäuden (Nutzkälte) und der Nutzenergie für die Luftaufbereitung, Bewertung unterschiedlicher Arten von raumlufttechnischen Anlagen und deren Konstruktionsmerkmalen, Berücksichtigung der Brand- und Schallschutzanforderungen für diese Anlagen, Berechnung des Energiebedarfs für die Befeuchtung mit einem Dampferzeuger, Ermittlung von Übergabe- und Verteilverlusten, Bewertung von Bauteiltemperierungen, Durchführung der Berechnungen nach DIN V 18599-2, DIN V 18599-3 und DIN V 18599-7 und der Nutzung erneuerbarer Energien. Beurteilung von Beleuchtungs- und Belichtungssystemen Berechnung des Endenergiebedarfs für die Beleuchtung nach DIN V 18599-4, Bewertung der Tageslichtnutzung, zum Beispiel der Fenster, der Tageslichtsysteme, des Beleuchtungsniveaus, des Wartungswertes sowie der Beleuchtungsstärke, der tageslichtabhängigen Kunstlichtregelung, zum Beispiel der Art, der Kontrollstrategie, des Funktionsumfangs, sowie des Schaltsystems und der Kunstlichtbeleuchtung, zum Beispiel der Lichtquelle, der Vorschaltgeräte sowie der Leuchten. Erbringung der Nachweise Kenntnisse über energetische Anforderungen an Nichtwohngebäude und das Bauordnungsrecht, insbesondere den Mindestwärmeschutz, Durchführung der Nachweise und Berechnungen des Jahres-Primärenergiebedarfs, Ermittlung des Energieverbrauchs und seine rechnerische Bewertung einschließlich der Witterungsbereinigung, Ausstellung eines Energieausweises. Grundlagen der Beurteilung von Modernisierungsempfehlungen einschließlich ihrer technischen Machbarkeit und Wirtschaftlichkeit Erstellung von erfahrungsgemäß wirtschaftlich rentablen, im Allgemeinen verwirklichungsfähigen Modernisierungsempfehlungen für kosteneffiziente Verbesserungen der energetischen Eigenschaften für Nichtwohngebäude.
+g) Die Kompaktheit des Gebäudes in Bezug auf das Verhältnis von Bruttoumfang beheizter Bruttogrundfläche ABGF, Geschoss jedes beheizten Geschosses muss folgende Voraussetzung erfüllen: Das Quadrat des Bruttoumfangs Ubrutto in Meter darf höchstens das 20fache der beheizten Bruttogrundfläche eines beheizten Geschosses ABGF, Geschoss in Quadratmeter betragen; bei einem angebauten Gebäude ist in den Bruttoumfang auch derjenige Anteil einzurechnen, der an benachbarte beheizte Gebäude angrenzt.
 
-4. Umfang der Schulung Der Umfang der Fortbildung insgesamt sowie der einzelnen Schwerpunkte soll dem Zweck und den Anforderungen dieser Anlage sowie der Vorbildung der jeweiligen Teilnehmer Rechnung tragen.
+h) Bei Gebäuden mit beheizten Räumen in mehreren Geschossen müssen die beheizten Bruttogeschossflächen aller Geschosse ohne Vor- oder Rücksprünge deckungsgleich sein; nur das oberste Geschoss darf eine kleinere beheizte Bruttogeschossfläche als das darunter liegende Geschoss besitzen.
+
+i) Insgesamt darf das Gebäude nicht mehr als sechs beheizte Geschosse besitzen.
+
+j) Der Fensterflächenanteil des Gebäudes darf bei zweiseitig angebauten Gebäuden nicht mehr als 35 Prozent, bei allen anderen Gebäuden nicht mehr als 30 Prozent an der gesamten Fassadenfläche des Gebäudes betragen.
+
+k) Die Gesamtfläche spezieller Fenstertüren an der gesamten Fassadenfläche des Gebäudes darf bei freistehenden Gebäuden und einseitig angebauten Gebäuden 4,5 Prozent und bei zweiseitig angebauten Gebäuden 5,5 Prozent nicht überschreiten.
+
+l) Die Fläche der in nördliche Richtung orientierten Fenster des Gebäudes darf nicht größer sein als der Mittelwert der Fensterflächen anderer Orientierungen.
+
+m) Der Anteil von Dachflächenfenstern, Lichtkuppeln und ähnlichen transparenten Bauteilen im Dachbereich darf nicht mehr als 6 Prozent der Dachfläche betragen.
+
+n) Die Gesamtfläche aller Außentüren darf bei Ein- und Zweifamilienhäusern 2,7 Prozent, ansonsten 1,5 Prozent der beheizten Bruttogrundfläche des Gebäudes nicht überschreiten.
+
+2. Bauteilanforderungen
+
+Folgende Anforderungen an die jeweiligen einzelnen Bauteile der thermischen Gebäudehülle müssen eingehalten werden:
+
+• Dachflächen, oberste Geschossdecke, Dachgauben:
+
+U ≤ 0,14 W/(m² K)
+
+• Fenster und sonstige transparente Bauteile:
+
+Uw ≤ 0,90 W/(m² K)
+
+• Dachflächenfenster:
+
+Uw ≤ 1,0 W/(m² K)
+
+• Außenwände, Geschossdecken nach unten gegen Außenluft:
+
+U ≤ 0,20 W/(m² K)
+
+• Sonstige opake Bauteile (Kellerdecken, Wände und Decken zu unbeheizten Räumen, Wand- und Bodenflächen gegen Erdreich, etc.):
+
+U ≤ 0,25 W/(m² K)
+
+• Türen (Keller- und Außentüren)
+
+UD ≤ 1,2 W/(m² K)
+
+• Lichtkuppeln und ähnliche Bauteile:
+
+U ≤ 1,5 W/(m² K)
+
+• Spezielle Fenstertüren (mit Klapp-, Falt-, Schiebe- oder Hebemechanismus):
+
+UW ≤ 1,4 W/(m² K)
+
+• Vermeidung von Wärmebrücken:
+
+ΔUWB ≤ 0,035 W/(m² K).
+
+Die Anforderungen sind über die gesamte Fläche des jeweiligen Bauteils einzuhalten. Zudem müssen die Anforderungen an die Ausführung von Wärmebrücken sowie an die Luftdichtheit der Gebäudehülle eingehalten werden.
+
+3. Zulässige Anlagenkonzepte
+
+Für die Anlagentechnik ist eines der nachfolgenden Anlagenkonzepte umzusetzen:
+
+• Sole-Wasser-Wärmepumpe mit Flächenheizsystem zur Wärmeübergabe, zentrale Abluftanlage
+
+• Wasser-Wasser-Wärmepumpe mit Flächenheizsystem zur Wärmeübergabe, zentrale Abluftanlage
+
+• Luft-Wasser-Wärmepumpe mit Flächenheizsystem zur Wärmeübergabe, zentrale Lüftungsanlage mit Wärmerückgewinnung (Wärmebereitstellungsgrad ≥ 80 %)
+
+• Fernwärme mit zertifiziertem Primärenergiefaktor fp ≤ 0,7, zentrale Lüftungsanlage mit Wärmerückgewinnung (Wärmebereitstellungsgrad ≥ 80 %)
+
+• Zentrale Biomasse-Heizungsanlage auf Basis von Holzpellets, Hackschnitzeln oder Scheitholz, zentrale Abluftanlage, solarthermische Anlage zur Trinkwarmwasser-Bereitung
+
+Der Aufstellungsort des Wärmeerzeugers beziehungsweise der Wärmeübergabestation muss innerhalb der thermischen Gebäudehülle liegen und es muss eine zentrale Trinkwarmwasser-Bereitung vorhanden sein. Bei Wahl eines Anlagenkonzeptes mit Wärmepumpe dürfen einzelne Komponenten auch außerhalb der thermischen Gebäudehülle aufgestellt werden, wenn sich mindestens die Geräte zur Wärmespeicherung und -verteilung innerhalb der thermischen Gebäudehülle befinden. Bei Wahl einer Wärmepumpe kann die Trinkwarmwasser-Bereitung mittels Durchlauferhitzer dezentral erfolgen. Eine Trinkwarmwasser-Zirkulation ist zulässig.
+
+Eine zentrale Abluftanlage kann durch eine Lüftungsanlage mit Wärmerückgewinnung ersetzt werden. Für diese besteht dann keine Anforderung an einen ausschließlichen Einsatz einer zentralen Anlage. Darüber hinausgehende Abweichungen von den genannten Anforderungen an die Bauteile und den aufgeführten Anlagenkonzepten sind für dieses Nachweisverfahren nicht zulässig. Weitere Wärmeerzeuger für Heizung oder Trinkwarmwasser sind nicht zulässig, auch nicht als ergänzender Wärmeerzeuger. Soweit sinnvoll, können die Konzepte um solarthermische Anlagen (Heizungsunterstützung und Trinkwarmwasser-Bereitung) oder Photovoltaik-Anlagen ergänzt werden.
+
+Als zentrale Lüftungsanlage gelten sowohl gebäude- als auch wohnungszentrale Anlagen. Die Anforderung an den Einbau einer Lüftungsanlage besteht dabei an das Gebäude. Bei dem Einbau wohnungszentraler Anlagen in ein Mehrfamilienhaus sind Anlagen mindestens in jede einzelne Wohnung einzubauen. Die jeweiligen Anforderungen an den Wärmebereitstellungsgrad werden für Lüftungsanlagen mit Wärmerückgewinnung gleichwertig erfüllt, wenn die zentrale Lüftungsanlage einen spezifischen Energieverbrauch von SEV < – 26 kWh/(m² a) gemäß der Definition des SEV nach Anhang 1 Nummer 1 der Verordnung (EU) Nr. 1253/2014 der Kommission vom 7. Juli 2014 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates hinsichtlich der Anforderungen an die umweltgerechte Gestaltung von Lüftungsanlagen (ABl. L 337 vom 25.11.2014, S. 8) aufweist.
+
+Die „beheizte Bruttogrundfläche des Gebäudes ABGF“ ist die Summe der Bruttogrundflächen aller beheizten Geschosse, wobei bei Gebäuden mit zwei oder mehr beheizten Geschossen nur 80 Prozent der Bruttogrundfläche des obersten beheizten Geschosses eingerechnet werden.
+
+Die „mittlere Geschosshöhe des Gebäudes“ ist der flächengewichtete Durchschnitt der Geschosshöhen aller beheizten Geschosse des Gebäudes.
+
+Kellerabgänge und Kellervorräume sind keine beheizten Geschosse im Sinne dieser Regelung, soweit sie nur indirekt beheizt sind.
+
+Der Fensterflächenanteil ist der Quotient aus Fensterfläche und der Summe aus Fensterfläche und Außenwand-/Fassadenfläche. Die Fensterfläche ist einschließlich Fenstertüren und spezieller Fenstertüren zu ermitteln; spezielle Fenstertüren sind barrierefreie Fenstertüren gemäß DIN 18040-2: 2011-09 sowie Schiebe-, Hebe-Schiebe-, Falt- und Faltschiebetüren.
+
+Fenster sind in nördliche Richtungen orientiert, wenn die Senkrechte auf die Fensterfläche nicht mehr als 22,5 Grad von der Nordrichtung abweicht.
+
+Öffnungsmaße von Fenstern und Türen werden gemäß DIN V 18599-1: 2018-09 mit den lichten Rohbaumaßen innen ermittelt.
+
+### Anlage 6 — (zu § 32 Absatz 3) Zu verwendendes Nutzungsprofil für die Berechnungen des Jahres-Primärenergiebedarfs beim vereinfachten Berechnungsverfahren für ein zu errichtendes Nichtwohngebäude
+
+(Fundstelle: BGBl. I 2020, 1782)
+
+| Nummer | Gebäudetyp und Hauptnutzung | Nutzung | Nutzenergiebedarf Warmwasser |
+| --- | --- | --- | --- |
+| 1 | Bürogebäude mit der Hauptnutzung Einzelbüro, Gruppenbüro, Großraumbüro, Besprechung, Sitzung, Seminar | Einzelbüro | 0 |
+| 2 | Bürogebäude mit Verkaufseinrichtung oder Gewerbebetrieb und der Hauptnutzung Einzelbüro, Gruppenbüro, Großraumbüro, Besprechung, Sitzung, Seminar | Einzelbüro | 0 |
+| 3 | Bürogebäude mit Gaststätte und der Hauptnutzung Einzelbüro, Gruppenbüro, Großraumbüro, Besprechung, Sitzung, Seminar | Einzelbüro | 1,5 kWh je Sitzplatz in der Gaststätte und Tag |
+| 4 | Gebäude des Groß- und Einzelhandels bis 1 000 Quadratmeter Nettogrundfläche mit der Hauptnutzung Groß-, Einzelhandel/Kaufhaus | Einzelhandel/Kaufhaus | 0 |
+| 5 | Gewerbebetriebe bis 1 000 Quadratmeter Nettogrundfläche mit der Hauptnutzung Gewerbe | Gewerbliche und industrielle Hallen – leichte Arbeit, überwiegend sitzende Tätigkeit | 1,5 kWh je Beschäftigten und Tag |
+| 6 | Schule, Kindergarten und -tagesstätte, ähnliche Einrichtungen mit der Hauptnutzung Klassenzimmer, Gruppenraum | Klassenzimmer/Gruppenraum | Ohne Duschen: 65 Wh je Quadratmeter und Tag, 200 Nutzungstage |
+| 7 | Turnhalle mit der Hauptnutzung Turnhalle | Turnhalle | 1,5 kWh je Person und Tag |
+| 8 | Beherbergungsstätte ohne Schwimmhalle, Sauna oder Wellnessbereich mit der Hauptnutzung Hotelzimmer | Hotelzimmer | 250 Wh je Quadratmeter und Tag, 365 Nutzungstage |
+| 9 | Bibliothek mit der Hauptnutzung Lesesaal, Freihandbereich | Bibliothek, Lesesaal | 0 |
+
+Die flächenbezogenen Werte beziehen sich auf die gesamte Nettogrundfläche des Gebäudes; der monatliche Nutzenergiebedarf für Trinkwarmwasser ist nach DIN V 18599-10: 2018-09, Tabelle 7, Fußnote a zu berechnen.
+
+### Anlage 7 — (zu § 36) Höchstwerte der Wärmedurchgangskoeffizienten von Außenbauteilen bei Änderung an bestehenden Gebäuden
+
+(Fundstelle: BGBl. I 2020, 1783 - 1786)
+
+| Nummer | Erneuerung, Ersatz oder erstmaliger Einbau von Außenbauteilen | Wohngebäude und Zonen von Nichtwohngebäuden mit Raum-Solltemperatur ≥ 19 °C | Zonen von Nichtwohngebäuden mit Raum-Solltemperatur von 12 bis < 19 °C |
+| --- | --- | --- | --- |
+| Höchstwerte der Wärmedurchgangskoeffizienten Umax |  |  |  |
+| Bauteilgruppe: Außenwände |  |  |  |
+| 1a | Außenwände: | U = 0,24 W/(m²·K) | U = 0,35 W/(m²·K) |
+| – | Ersatz oder |  |  |
+| – | erstmaliger Einbau |  |  |
+| 1b, | Außenwände: | U = 0,24 W/(m²·K) | U = 0,35 W/(m²·K) |
+| – | Anbringen von Bekleidungen (Platten oder plattenartige Bauteile), Verschalungen, Mauervorsatzschalen oder Dämmschichten auf der Außenseite einer bestehenden Wand oder |  |  |
+| – | Erneuerung des Außenputzes einer bestehenden Wand |  |  |
+| Bauteilgruppe: Fenster, Fenstertüren, Dachflächenfenster, Glasdächer, Außentüren und Vorhangfassaden |  |  |  |
+| 2a | Gegen Außenluft abgrenzende Fenster und Fenstertüren: | Uw = 1,3 W/(m²·K) | Uw = 1,9 W/(m²·K) |
+| – | Ersatz oder erstmaliger Einbau des gesamten Bauteils oder |  |  |
+| – | Einbau zusätzlicher Vor- oder Innenfenster |  |  |
+| 2b | Gegen Außenluft abgrenzende Dachflächenfenster: | Uw = 1,4 W/(m²·K) | Uw = 1,9 W/(m²·K) |
+| – | Ersatz oder erstmaliger Einbau des gesamten Bauteils oder |  |  |
+| – | Einbau zusätzlicher Vor- oder Innenfenster |  |  |
+| 2c | Gegen Außenluft abgrenzende Fenster, Fenstertüren und Dachflächenfenster: | Ug = 1,1 W/(m²·K) | Keine Anforderung |
+| – | Ersatz der Verglasung oder verglaster Flügelrahmen |  |  |
+| 2d | Vorhangfassaden in Pfosten-Riegel-Konstruktion, deren Bauart DIN EN ISO 12631: 2018-01 entspricht: | Uc = 1,5 W/(m²·K) | Uc = 1,9 W/(m²·K) |
+| – | Ersatz oder erstmaliger Einbau des gesamten Bauteils |  |  |
+| 2e | Gegen Außenluft abgrenzende Glasdächer: | Uw/Ug = 2,0 W/(m²·K) | Uw/Ug = 2,7 W/(m²·K) |
+| – | Ersatz oder erstmaliger Einbau des gesamten Bauteils oder |  |  |
+| – | Ersatz der Verglasung oder verglaster Flügelrahmen |  |  |
+| 2f | Gegen Außenluft abgrenzende Fenstertüren mit Klapp-, Falt-, Schiebe- oder Hebemechanismus: | Uw = 1,6 W/(m²·K) | Uw = 1,9 W/(m²·K) |
+| – | Ersatz oder erstmaliger Einbau des gesamten Bauteils |  |  |
+| 3a | Gegen Außenluft abgrenzende Fenster, Fenstertüren und Dachflächenfenster mit Sonderverglasung: | Uw/Ug = 2,0 W/(m²·K) | Uw/Ug = 2,8 W/(m²·K) |
+| – | Ersatz oder erstmaliger Einbau des gesamten Bauteils oder |  |  |
+| – | Einbau zusätzlicher Vor- oder Innenfenster |  |  |
+| 3b | Gegen Außenluft abgrenzende Fenster, Fenstertüren und Dachflächenfenster mit Sonderverglasung: | Ug = 1,6 W/(m²·K) | Keine Anforderung |
+| – | Ersatz der Sonderverglasung oder verglaster Flügelrahmen |  |  |
+| 3c, | Vorhangfassaden in Pfosten-Riegel-Konstruktion, deren Bauart DIN EN ISO 12631: 2018-01 entspricht, mit Sonderverglasung: | Uc = 2,3 W/(m²·K) | Uc = 3,0 W/(m²·K) |
+| – | Ersatz oder erstmaliger Einbau des gesamten Bauteils |  |  |
+| 4 | Einbau neuer Außentüren (ohne rahmenlose Türanlagen aus Glas, Karusselltüren und kraftbetätigte Türen) | U = 1,8 W/(m²·K) (Türfläche) | U = 1,8 W/(m²·K) (Türfläche) |
+| Bauteilgruppe: Dachflächen sowie Decken und Wände gegen unbeheizte Dachräume |  |  |  |
+| 5a | Gegen Außenluft abgrenzende Dachflächen einschließlich Dachgauben sowie gegen unbeheizte Dachräume abgrenzende Decken (oberste Geschossdecken) und Wände (einschließlich Abseitenwände): | U = 0,24 W/(m²·K) | U = 0,35 W/(m²·K) |
+| – | Ersatz oder |  |  |
+| – | erstmaliger Einbau |  |  |
+| Anzuwenden nur auf opake Bauteile |  |  |  |
+| 5b, | Gegen Außenluft abgrenzende Dachflächen einschließlich Dachgauben sowie gegen unbeheizte Dachräume abgrenzende Decken (oberste Geschossdecken) und Wände (einschließlich Abseitenwände): | U = 0,24 W/(m²·K) | U = 0,35 W/(m²·K) |
+| – | Ersatz oder Neuaufbau einer Dachdeckung einschließlich der darunter liegenden Lattungen und Verschalungen oder |  |  |
+| – | Aufbringen oder Erneuerung von Bekleidungen oder Verschalungen oder Einbau von Dämmschichten auf der kalten Seite von Wänden oder |  |  |
+| – | Aufbringen oder Erneuerung von Bekleidungen oder Verschalungen oder Einbau von Dämmschichten auf der kalten Seite von obersten Geschossdecken |  |  |
+| Anzuwenden nur auf opake Bauteile |  |  |  |
+| 5c, | Gegen Außenluft abgrenzende Dachflächen mit Abdichtung: | U = 0,20 W/(m²·K) | U = 0,35 W/(m²·K) |
+| – | Ersatz einer Abdichtung, die flächig das Gebäude wasserdicht abdichtet, durch eine neue Schicht gleicher Funktion (bei Kaltdachkonstruktionen einschließlich darunter liegender Lattungen) |  |  |
+| Anzuwenden nur auf opake Bauteile |  |  |  |
+| Bauteilgruppe: Wände gegen Erdreich oder unbeheizte Räume (mit Ausnahme von Dachräumen) sowie Decken nach unten gegen Erdreich, Außenluft oder unbeheizte Räume |  |  |  |
+| 6a | Wände, die an Erdreich oder an unbeheizte Räume (mit Ausnahme von Dachräumen) grenzen, und Decken, die beheizte Räume nach unten zum Erdreich oder zu unbeheizten Räumen abgrenzen: | U = 0,30 W/(m²·K) | Keine Anforderung |
+| – | Ersatz oder |  |  |
+| – | erstmaliger Einbau |  |  |
+| 6b, | Wände, die an Erdreich oder an unbeheizte Räume (mit Ausnahme von Dachräumen) grenzen, und Decken, die beheizte Räume nach unten zum Erdreich oder zu unbeheizten Räumen abgrenzen: | U = 0,30 W/(m²·K) | Keine Anforderung |
+| – | Anbringen oder Erneuern von außenseitigen Bekleidungen oder Verschalungen, Feuchtigkeitssperren oder Drainagen oder |  |  |
+| – | Anbringen von Deckenbekleidungen auf der Kaltseite |  |  |
+| 6c, | Decken, die beheizte Räume nach unten zum Erdreich, zur Außenluft oder zu unbeheizten Räumen abgrenzen: | U = 0,50 W/(m²·K) | Keine Anforderung |
+| – | Aufbau oder Erneuerung von Fußbodenaufbauten auf der beheizten Seite |  |  |
+| 6d | Decken, die beheizte Räume nach unten zur Außenluft abgrenzen: | U = 0,24 W/(m²·K) | U = 0,35 W/(m²·K) |
+| – | Ersatz oder |  |  |
+| – | Erstmaliger Einbau |  |  |
+| 6e, | Decken, die beheizte Räume nach unten zur Außenluft abgrenzen, | U = 0,24 W/(m²·K) | U = 0,35 W/(m²·K) |
+| – | Anbringen oder Erneuern von außenseitigen Bekleidungen oder Verschalungen, Feuchtigkeitssperren oder Drainagen oder |  |  |
+| – | Anbringen von Deckenbekleidungen auf der Kaltseite |  |  |
+
+Werden Maßnahmen nach den Nummern 1a, 1b, 5a, 5b, 5c, 6a, 6b, 6c, 6d oder 6e ausgeführt und ist die Dämmschichtdicke im Rahmen dieser Maßnahmen aus technischen Gründen begrenzt, so gelten die Anforderungen als erfüllt, wenn die nach anerkannten Regeln der Technik höchstmögliche Dämmschichtdicke eingebaut wird, wobei ein Bemessungswert der Wärmeleitfähigkeit von λ = 0,035 W/(m·K) einzuhalten ist. Abweichend von Satz 1 ist ein Bemessungswert der Wärmeleitfähigkeit von λ = 0,045 W/(m·K) einzuhalten, soweit Dämmmaterialien in Hohlräume eingeblasen oder Dämmmaterialien aus nachwachsenden Rohstoffen verwendet werden. Wird bei Maßnahmen nach Nummer 5b eine Dachdeckung einschließlich darunter liegender Lattungen und Verschalungen ersetzt oder neu aufgebaut, sind die Sätze 1 und 2 entsprechend anzuwenden, wenn der Wärmeschutz als Zwischensparrendämmung ausgeführt wird und die Dämmschichtdicke wegen einer innenseitigen Bekleidung oder der Sparrenhöhe begrenzt ist. Die Sätze 1 bis 3 sind bei Maßnahmen nach den Nummern 5a, 5b, und 5c nur auf opake Bauteile anzuwenden.
+
+Werden Maßnahmen nach Nummer 1b ausgeführt, müssen die dort genannten Anforderungen nicht eingehalten werden, wenn die Außenwand nach dem 31. Dezember 1983 unter Einhaltung energiesparrechtlicher Vorschriften errichtet oder erneuert worden ist.
+
+Bei Ersatz der Verglasung oder verglaster Flügelrahmen gelten die Anforderungen nach den Nummern 2c, 2e und 3c nicht, wenn der vorhandene Rahmen zur Aufnahme der vorgeschriebenen Verglasung ungeeignet ist. Werden bei Maßnahmen nach Nummer 2c oder bei Maßnahmen nach Nummer 2e Verglasungen oder verglaste Flügelrahmen ersetzt und ist die Glasdicke im Rahmen dieser Maßnahmen aus technischen Gründen begrenzt, so gelten die Anforderungen als erfüllt, wenn eine Verglasung mit einem Wärmedurchgangskoeffizienten von höchstens 1,3 W/(m²·K) eingebaut wird. Werden Maßnahmen nach Nummer 2c an Kasten- oder Verbundfenstern durchgeführt, so gelten die Anforderungen als erfüllt, wenn eine Glastafel mit einer infrarot-reflektierenden Beschichtung mit einer Emissivität εn ≤ 0,2 eingebaut wird.
+
+Sonderverglasungen im Sinne der Nummern 3a, 3b und 3c sind
+
+– Schallschutzverglasungen mit einem bewerteten Schalldämmmaß der Verglasung von Rw,R ≥ 40 dB nach DIN EN ISO 717-1: 2013-06 oder einer vergleichbaren Anforderung,
+
+– Isolierglas-Sonderaufbauten zur Durchschusshemmung, Durchbruchhemmung oder Sprengwirkungshemmung nach anerkannten Regeln der Technik oder
+
+– Isolierglas-Sonderaufbauten als Brandschutzglas mit einer Einzelelementdicke von mindestens 18 mm nach DIN 4102-13: 1990-05 oder einer vergleichbaren Anforderung.
+
+Werden Maßnahmen nach den Nummern 5b, 5c, 6b, 6c oder 6e ausgeführt, müssen die dort genannten Anforderungen nicht eingehalten werden, wenn die Bauteilfläche nach dem 31. Dezember 1983 unter Einhaltung energiesparrechtlicher Vorschriften errichtet oder erneuert worden ist.
+
+### Anlage 8 — (zu den §§ 69 und 70) Anforderungen an die Wärmedämmung von Rohrleitungen und Armaturen
+
+(Fundstelle: BGBl. I 2020, 1787; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+1. Wärmedämmung von Wärmeverteilungs- und Warmwasserleitungen sowie Armaturen
+
+a) Wärmeverteilungs- und Warmwasserleitungen sowie Armaturen sind wie folgt zu dämmen:
+
+aa) Bei Leitungen und Armaturen mit einem Innendurchmesser von bis zu 22 Millimetern beträgt die Mindestdicke der Dämmschicht, bezogen auf eine Wärmeleitfähigkeit von 0,035 Watt pro Meter und Kelvin, 20 Millimeter.
+
+bb) Bei Leitungen und Armaturen mit einem Innendurchmesser von mehr als 22 Millimetern und bis zu 35 Millimetern beträgt die Mindestdicke der Dämmschicht, bezogen auf eine Wärmeleitfähigkeit von 0,035 Watt pro Meter und Kelvin, 30 Millimeter.
+
+cc) Bei Leitungen und Armaturen mit einem Innendurchmesser von mehr als 35 Millimetern und bis zu 100 Millimetern ist die Mindestdicke der Dämmschicht, bezogen auf eine Wärmeleitfähigkeit von 0,035 Watt pro Meter und Kelvin, gleich dem Innendurchmesser.
+
+dd) Bei Leitungen und Armaturen mit einem Innendurchmesser von mehr als 100 Millimetern beträgt die Mindestdicke der Dämmschicht, bezogen auf eine Wärmeleitfähigkeit von 0,035 Watt pro Meter und Kelvin, 100 Millimeter.
+
+ee) Bei Leitungen und Armaturen nach den Doppelbuchstaben aa bis dd, die sich in Wand- und Deckendurchbrüchen, im Kreuzungsbereich von Leitungen, an Leitungsverbindungsstellen oder bei zentralen Leitungsnetzverteilern befinden, beträgt die Mindestdicke der Dämmschicht, bezogen auf eine Wärmeleitfähigkeit von 0,035 Watt pro Meter und Kelvin, die Hälfte des jeweiligen Wertes nach den Doppelbuchstaben aa bis dd.
+
+ff) Bei Wärmeverteilungsleitungen nach den Doppelbuchstaben aa bis dd, die nach dem 31. Januar 2002 in Bauteilen zwischen beheizten Räumen verschiedener Nutzer verlegt werden, beträgt die Mindestdicke der Dämmschicht, bezogen auf eine Wärmeleitfähigkeit von 0,035 Watt pro Meter und Kelvin, die Hälfte des jeweiligen Wertes nach den Doppelbuchstaben aa bis dd.
+
+gg) Bei Leitungen und Armaturen nach Doppelbuchstabe ff, die sich in einem Fußbodenaufbau befinden, beträgt die Mindestdicke der Dämmschicht, bezogen auf eine Wärmeleitfähigkeit von 0,035 Watt pro Meter und Kelvin, 6 Millimeter.
+
+hh) Soweit in den Fällen des § 69 Absatz 1 Wärmeverteilungs- und Warmwasserleitungen an Außenluft grenzen, beträgt die Mindestdicke der Dämmschicht, bezogen auf eine Wärmeleitfähigkeit von 0,035 Watt pro Meter und Kelvin, das Zweifache des jeweiligen Wertes nach den Doppelbuchstaben aa bis dd.
+
+Die Wärmeleitfähigkeiten der Wärmedämmung sind jeweils auf eine Mitteltemperatur von 40 Grad Celsius zu beziehen.
+
+b) In den Fällen des § 69 Absatz 1 ist Buchstabe a nicht anzuwenden, soweit sich Wärmeverteilungsleitungen nach Buchstabe a Doppelbuchstabe aa bis dd in beheizten Räumen oder in Bauteilen zwischen beheizten Räumen eines Nutzers befinden und ihre Wärmeabgabe durch frei liegende Absperreinrichtungen beeinflusst werden kann.
+
+c) In Fällen des § 69 Absatz 1 ist Buchstabe a nicht anzuwenden auf Warmwasserleitungen bis zu einem Wasserinhalt von 3 Litern, die weder in den Zirkulationskreislauf einbezogen noch mit elektrischer Begleitheizung ausgestattet sind (Stichleitungen) und sich in beheizten Räumen befinden.
+
+2. Wärmedämmung von Kälteverteilungs- und Kaltwasserleitungen sowie Armaturen in den Fällen des § 70
+
+Bei Kälteverteilungs- und Kaltwasserleitungen sowie Armaturen von Raumlufttechnik- und Klimakältesystemen mit einem Innendurchmesser
+
+a) von bis zu 22 Millimetern beträgt die Mindestdicke der Dämmschicht 9 Millimeter, bezogen auf eine Wärmeleitfähigkeit der Dämmschicht von 0,035 Watt pro Meter und Kelvin,
+
+b) von mehr als 22 Millimetern beträgt die Mindestdicke der Dämmschicht 19 Millimeter, bezogen auf eine Wärmeleitfähigkeit der Dämmschicht von 0,035 Watt pro Meter und Kelvin.
+
+Die Wärmeleitfähigkeit der Kältedämmung ist jeweils auf eine Mitteltemperatur von 10 Grad Celsius zu beziehen.
+
+3. Materialien mit anderen Wärmeleitfähigkeiten
+
+Bei Materialien mit anderen Wärmeleitfähigkeiten als 0,035 Watt pro Meter und Kelvin sind die Mindestdicken der Dämmschichten entsprechend umzurechnen. Für die Umrechnung und die Wärmeleitfähigkeit des Dämmmaterials sind die in anerkannten Regeln der Technik enthaltenen Berechnungsverfahren und Rechenwerte zu verwenden.
+
+4. Gleichwertige Begrenzung
+
+Bei Wärmeverteilungs- und Warmwasserleitungen sowie Kälteverteilungs- und Kaltwasserleitungen dürfen die Mindestdicken der Dämmschichten nach den Nummern 1 und 2 insoweit vermindert werden, als eine gleichwertige Begrenzung der Wärmeabgabe oder der Wärmeaufnahme auch bei anderen Rohrdämmstoffanordnungen und unter Berücksichtigung der Dämmwirkung der Leitungswände sichergestellt ist.
+
+### Anlage 9 — (zu § 85 Absatz 6) Umrechnung in Treibhausgasemissionen
+
+(Fundstelle: BGBl. I 2020, 1788 - 1789; bezüglich der einzelnen Änderungen vgl. Fußnote)
+
+1. Angabe in Energiebedarfsausweisen
+
+Die mit dem Gebäudebetrieb verbundene emittierte Menge von Treibhausgasen berechnet sich für die Angabe in Energiebedarfsausweisen wie folgt:
+
+a) Die Treibhausgasemissionen berechnen sich bei fossilen Brennstoffen, bei Biomasse, bei Strom und bei Abwärme aus dem Produkt des nach § 20 oder nach § 21 ermittelten endenergetischen Bedarfswerts des Gebäudes bezüglich des betreffenden Energieträgers und dem auf die eingesetzte Energiemenge bezogenen Emissionsfaktor nach Nummer 3. Der Emissionsfaktor für „gebäudenahe Erzeugung“ bei gasförmiger und flüssiger Biomasse darf dabei nur verwendet werden, wenn die Voraussetzungen des § 22 Absatz 1 Nummer 1 oder Nummer 2 erfüllt sind.
+
+b) Wird Wärme aus einer gebäudeintegrierten oder gebäudenahen Kraft-Wärme-Kopplungsanlage bezogen, ist der Emissionsfaktor nach DIN V 18599-9: 2018-09 unter sinngemäßer Anwendung der einschlägigen Regelungen in DIN V 18599-1: 2018-09 Anhang A Abschnitt A.4 zu bestimmen und jeweils mit dem nach § 20 oder nach § 21 ermittelten, durch die Kraft-Wärme-Kopplungsanlage gedeckten endenergetischen Bedarfswert des Gebäudes zu multiplizieren.
+
+c) Wird Fernwärme oder -kälte zur Deckung des Endenergiebedarfs (Wärme, Kälte) eingesetzt, die ganz oder teilweise aus Kraft-Wärme-Kopplungsanlagen stammt, und hat der Betreiber des Wärmenetzes einen Emissionsfaktor auf der Grundlage der DIN V 18599-1: 2018-09 Anhang A Abschnitt A.4 und unter Verwendung der Emissionsfaktoren nach Nummer 3 ermittelt und veröffentlicht, ist dieser Emissionsfaktor zu verwenden und mit dem nach § 20 oder nach § 21 ermittelten endenergetischen Bedarfswert des Gebäudes zu multiplizieren.
+
+d) Wird Fernwärme oder -kälte zur Deckung des Endenergiebedarfs (Wärme, Kälte) eingesetzt, die ganz oder teilweise aus Kraft-Wärme-Kopplungsanlagen stammt, und hat der Betreiber des Versorgungsnetzes keinen Emissionsfaktor ermittelt und veröffentlicht, ist der auf die für die Fernwärme oder -kälte eingesetzten Brennstoffe bezogene Emissionsfaktor nach Nummer 3 zu verwenden und mit dem nach § 20 oder nach § 21 ermittelten endenergetischen Bedarfswert des Gebäudes zu multiplizieren.
+
+e) Bei der Ermittlung der Emissionsfaktoren nach Buchstabe c sind die Vorkettenemissionen der einzelnen Energieträger und die Netzverluste zu berücksichtigen. Zur Berücksichtigung der Vorkettenemissionen kann ein pauschaler Aufschlag von 20 Prozent, mindestens aber von 40 Gramm Kohlendioxid-Äquivalent pro Kilowattstunde, auf den ohne Berücksichtigung der Vorkettenemissionen bestimmten Emissionsfaktor angewendet werden.
+
+f) Falls der Wärme-, Kälte- und Strombedarf des Gebäudes aus unterschiedlichen Brennstoffen und Energieträgern gedeckt wird, so ist die Gesamttreibhausgasemission als die Summe der nach § 20 oder nach § 21 ermittelten endenergetischen Bedarfswerte des Gebäudes bezüglich der einzelnen Brennstoffe und Energieträger, jeweils multipliziert mit den betreffenden Emissionsfaktoren, zu ermitteln.
+
+g) (weggefallen)
+
+h) (weggefallen)
+
+2. Angabe in Energieverbrauchsausweisen
+
+Die mit dem Gebäudebetrieb verbundenen Treibhausgasemissionen berechnen sich als Summe der Energieverbrauchswerte aus dem Energieverbrauchsausweis bezüglich der einzelnen Energieträger, jeweils multipliziert mit den entsprechenden Emissionsfaktoren nach Nummer 3.
+
+3. Emissionsfaktoren
+
+| Nummer | Kategorie | Energieträger | Emissionsfaktor [g CO₂-Äquivalent pro kWh] |
+| --- | --- | --- | --- |
+| 1 | Fossile Brennstoffe | Heizöl | 310 |
+| 2 | Erdgas | 240 |  |
+| 3 | Flüssiggas | 270 |  |
+| 4 | Steinkohle | 400 |  |
+| 5 | Braunkohle | 430 |  |
+| 6 | Biogene Brennstoffe | Biogas | 140 |
+| 7 | Biogas, gebäudenah erzeugt | 75 |  |
+| 8 | Biogenes Flüssiggas | 180 |  |
+| 9 | Bioöl | 210 |  |
+| 10 | Bioöl, gebäudenah erzeugt | 105 |  |
+| 11 | Holz | 20 |  |
+| 12 | Strom | netzbezogen | 560 |
+| 13 | gebäudenah erzeugt (aus Photovoltaik oder Windkraft) | 0 |  |
+| 14 | Verdrängungsstrommix | 860 |  |
+| 15 | Wärme, Kälte | Erdwärme, Geothermie, Solarthermie, Umgebungswärme | 0 |
+| 16 | Erdkälte, Umgebungskälte | 0 |  |
+| 17 | Abwärme aus Prozessen | 40 |  |
+| 18 | Wärme aus KWK, gebäudeintegriert oder gebäudenah | nach DIN V 18599-9: 2018-09 |  |
+| 19 | Wärme aus Verbrennung von Siedlungsabfällen (unter pauschaler Berücksichtigung von Hilfsenergie und Stützfeuerung) | 20 |  |
+| 20 | Nah-/Fernwärme aus KWK mit Deckungsanteil der KWK an der Wärmeerzeugung von mindestens 70 Prozent | Brennstoff: Stein-/Braunkohle | 300 |
+| 21 | Gasförmige und flüssige Brennstoffe | 180 |  |
+| 22 | Erneuerbarer Brennstoff | 40 |  |
+| 23 | Nah-/Fernwärme aus Heizwerken | Brennstoff: Stein-/Braunkohle | 400 |
+| 24 | Gasförmige und flüssige Brennstoffe | 300 |  |
+| 25 | Erneuerbarer Brennstoff | 60 |  |
+
+### Anlage 10 — (zu § 86) Energieeffizienzklassen von Wohngebäuden
+
+(Fundstelle: BGBl. I 2020, 1790)
+
+| Energieeffizienzklasse | Endenergie [Kilowattstunden pro Quadratmeter Gebäudenutzfläche und Jahr] |
+| --- | --- |
+| A+ | ≤ 30 |
+| A | ≤ 50 |
+| B | ≤ 75 |
+| C | ≤ 100 |
+| D | ≤ 130 |
+| E | ≤ 160 |
+| F | ≤ 200 |
+| G | ≤ 250 |
+| H | > 250 |
+
+### Anlage 11 — (zu § 88 Absatz 2 Nummer 2) Anforderungen an die Inhalte der Schulung für die Berechtigung zur Ausstellung von Energieausweisen
+
+(Fundstelle: BGBl. I 2020, 1791 - 1792)
+
+1. Zweck der Schulung
+
+Die nach § 88 Absatz 2 Nummer 2 verlangte Schulung soll die Aussteller von Energieausweisen in die Lage versetzen, bei der Ausstellung solcher Energieausweise die Vorschriften dieses Gesetzes einschließlich des technischen Regelwerks zum energiesparenden Bauen sachgemäß anzuwenden. Die Schulung soll praktische Übungen einschließen und insbesondere die im Folgenden genannten Fachkenntnisse vermitteln.
+
+2. Inhaltliche Schwerpunkte der Schulung zu Wohngebäuden
+
+a) Bestandsaufnahme und Dokumentation des Gebäudes, der Baukonstruktion und der technischen Anlagen
+
+Ermittlung, Bewertung und Dokumentation des Einflusses der geometrischen und energetischen Kennwerte der Gebäudehülle einschließlich aller Einbauteile und Wärmebrücken, der Luftdichtheit und Erkennen von Leckagen, der bauphysikalischen Eigenschaften von Baustoffen und Bauprodukten einschließlich der damit verbundenen konstruktiv-statischen Aspekte, der energetischen Kennwerte von anlagentechnischen Komponenten einschließlich deren Betriebseinstellung und Wartung, der Auswirkungen des Nutzerverhaltens und von Leerstand und von Klimarandbedingungen und Witterungseinflüssen auf den Energieverbrauch.
+
+b) Beurteilung der Gebäudehülle
+
+Ermittlung von Eingangs- und Berechnungsgrößen für die energetische Berechnung, wie zum Beispiel Wärmeleitfähigkeit, Wärmedurchlasswiderstand, Wärmedurchgangskoeffizient, Transmissionswärmeverlust, Lüftungswärmebedarf und nutzbare interne und solare Wärmegewinne. Durchführung der erforderlichen Berechnungen nach DIN V 18599 oder DIN V 4108-6 sowie Anwendung vereinfachter Annahmen und Berechnungs- und Beurteilungsmethoden. Berücksichtigung von Maßnahmen des sommerlichen Wärmeschutzes und Berechnung nach DIN 4108-2, Kenntnisse über Luftdichtheitsmessungen und die Ermittlung der Luftdichtheitsrate.
+
+c) Beurteilung von Heizungs- und Warmwasserbereitungsanlagen
+
+Detaillierte Beurteilung von Komponenten einer Heizungsanlage zur Wärmeerzeugung, Wärmespeicherung, Wärmeverteilung und Wärmeabgabe. Kenntnisse über die Interaktion von Gebäudehülle und Anlagentechnik, Durchführung der Berechnungen nach DIN V 18599 oder DIN V 4701-10, Beurteilung von Systemen der alternativen und erneuerbaren Energie- und Wärmeerzeugung.
+
+d) Beurteilung von Lüftungs- und Klimaanlagen
+
+Bewertung unterschiedlicher Arten von Lüftungsanlagen und deren Konstruktionsmerkmalen, Berücksichtigung der Brand- und Schallschutzanforderungen für lüftungstechnische Anlagen, Durchführung der Berechnungen nach DIN V 18599 oder DIN V 4701-10, Grundkenntnisse über Klimaanlagen.
+
+e) Erbringung der Nachweise
+
+Kenntnisse über energetische Anforderungen an Wohngebäude und das Bauordnungsrecht, insbesondere des Mindestwärmeschutzes, die Durchführung der Nachweise und Berechnungen des Jahres-Primärenergiebedarfs, die Ermittlung des Energieverbrauchs und seine rechnerische Bewertung einschließlich der Witterungsbereinigung und über die Ausstellung eines Energieausweises.
+
+f) Grundlagen der Beurteilung von Modernisierungsempfehlungen einschließlich ihrer technischen Machbarkeit und Wirtschaftlichkeit
+
+Kenntnisse und Erfahrungswerte über Amortisations- und Wirtschaftlichkeitsberechnung für einzelne Bauteile und Anlagen einschließlich Investitionskosten und Kosteneinsparungen, über erfahrungsgemäß wirtschaftlich rentable, im Allgemeinen verwirklichungsfähige Modernisierungsempfehlungen für kosteneffiziente Verbesserungen der energetischen Eigenschaften des Wohngebäudes, über Vor- und Nachteile bestimmter Verbesserungsvorschläge unter Berücksichtigung bautechnischer und rechtlicher Rahmenbedingungen (zum Beispiel bei Wechsel des Heizenergieträgers, Grenzbebauung, Grenzabstände), über aktuelle Förderprogramme, über tangierte bauphysikalische und statisch-konstruktive Einflüsse, wie zum Beispiel Wärmebrücken, Tauwasseranfall (Kondensation), Wasserdampftransport, Schimmelpilzbefall, Bauteilanschlüsse und Vorschläge für weitere Abdichtungsmaßnahmen, über die Auswahl von Materialien zur Herstellung der Luftdichtheit nach den Gesichtspunkten der Verträglichkeit der Wirksamkeit sowie der Dauerhaftigkeit und über Auswirkungen von wärmeschutztechnischen Maßnahmen auf den Schall- und Brandschutz. Erstellung erfahrungsgemäß wirtschaftlich rentabler, im Allgemeinen verwirklichungsfähiger Modernisierungsempfehlungen für kosteneffiziente Verbesserungen der energetischen Eigenschaften.
+
+3. Inhaltliche Schwerpunkte der Schulung zu Nichtwohngebäuden
+
+Zusätzlich zu den unter Nummer 2 aufgeführten Schwerpunkten soll die Schulung insbesondere die nachfolgenden Fachkenntnisse zu Nichtwohngebäuden vermitteln:
+
+a) Bestandsaufnahme und Dokumentation des Gebäudes, der Baukonstruktion und der technischen Anlagen
+
+Energetische Modellierung eines Gebäudes – hierzu gehören beheiztes oder gekühltes Volumen, konditionierte oder nicht konditionierte Räume, Versorgungsbereich der Anlagentechnik –, Ermittlung der Systemgrenze und Einteilung des Gebäudes in Zonen nach entsprechenden Nutzungsrandbedingungen, Zuordnung von geometrischen und energetischen Kenngrößen zu den Zonen und Versorgungsbereichen, Zusammenwirken von Gebäude und Anlagentechnik mit Verrechnung von Bilanzanteilen, Anwendung vereinfachter Verfahren, zum Beispiel die Anwendung des Ein-Zonen-Modells, Bestimmung von Wärmequellen und -senken und des Nutzenergiebedarfs von Zonen, Ermittlung, Bewertung und Dokumentation der energetischen Kennwerte von raumlufttechnischen Anlagen, insbesondere von Klimaanlagen, und Beleuchtungssystemen.
+
+b) Beurteilung der Gebäudehülle
+
+Ermittlung von Eingangs- und Berechnungsgrößen und energetische Bewertung von Fassadensystemen, insbesondere von Vorhang- und Glasfassaden, Bewertung von Systemen für den sommerlichen Wärmeschutz und von Verbauungs- und Verschattungssituationen.
+
+c) Beurteilung von Heizungs- und Warmwasserbereitungsanlagen
+
+Berechnung des Endenergiebedarfs für Heizungs- und Warmwasserbereitung einschließlich der Verluste in den technischen Prozessschritten nach DIN V 18599-5 und DIN V 18599-8, Beurteilung von Kraft-Wärme-Kopplungsanlagen nach DIN V 18599-9, Bilanzierung von Nah- und Fernwärmesystemen und der Nutzung erneuerbarer Energien.
+
+d) Beurteilung von raumlufttechnischen Anlagen und sonstigen Anlagen zur Kühlung
+
+Berechnung des Kühlbedarfs von Gebäuden (Nutzkälte) und der Nutzenergie für die Luftaufbereitung, Bewertung unterschiedlicher Arten von raumlufttechnischen Anlagen und deren Konstruktionsmerkmalen, Berücksichtigung der Brand- und Schallschutzanforderungen für diese Anlagen, Berechnung des Energiebedarfs für die Befeuchtung mit einem Dampferzeuger, Ermittlung von Übergabe- und Verteilverlusten, Bewertung von Bauteiltemperierungen, Durchführung der Berechnungen nach DIN V 18599-2, DIN V 18599-3 und DIN V 18599-7 und der Nutzung erneuerbarer Energien.
+
+e) Beurteilung von Beleuchtungs- und Belichtungssystemen
+
+Berechnung des Endenergiebedarfs für die Beleuchtung nach DIN V 18599-4, Bewertung der Tageslichtnutzung, zum Beispiel der Fenster, der Tageslichtsysteme, des Beleuchtungsniveaus, des Wartungswertes sowie der Beleuchtungsstärke, der tageslichtabhängigen Kunstlichtregelung, zum Beispiel der Art, der Kontrollstrategie, des Funktionsumfangs, sowie des Schaltsystems und der Kunstlichtbeleuchtung, zum Beispiel der Lichtquelle, der Vorschaltgeräte sowie der Leuchten.
+
+f) Erbringung der Nachweise
+
+Kenntnisse über energetische Anforderungen an Nichtwohngebäude und das Bauordnungsrecht, insbesondere den Mindestwärmeschutz, Durchführung der Nachweise und Berechnungen des Jahres-Primärenergiebedarfs, Ermittlung des Energieverbrauchs und seine rechnerische Bewertung einschließlich der Witterungsbereinigung, Ausstellung eines Energieausweises.
+
+g) Grundlagen der Beurteilung von Modernisierungsempfehlungen einschließlich ihrer technischen Machbarkeit und Wirtschaftlichkeit
+
+Erstellung von erfahrungsgemäß wirtschaftlich rentablen, im Allgemeinen verwirklichungsfähigen Modernisierungsempfehlungen für kosteneffiziente Verbesserungen der energetischen Eigenschaften für Nichtwohngebäude.
+
+4. Umfang der Schulung
+
+Der Umfang der Fortbildung insgesamt sowie der einzelnen Schwerpunkte soll dem Zweck und den Anforderungen dieser Anlage sowie der Vorbildung der jeweiligen Teilnehmer Rechnung tragen.

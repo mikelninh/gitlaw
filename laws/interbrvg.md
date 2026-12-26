@@ -2,7 +2,7 @@
 
 **Abkürzung:** IntErbRVG
 **Ausfertigungsdatum:** 2015-06-29
-**Stand:** Änderung durch Art. 9 G v. 10.12.2025 I Nr. 320 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+**Stand:** Geändert durch Art. 9 G v. 10.12.2025 I Nr. 320
 
 ---
 
@@ -78,7 +78,11 @@ Hängt die Zwangsvollstreckung nach dem Inhalt des Titels von einer dem Gläubig
 
 (2) Ist der Antrag nicht zulässig oder nicht begründet, so lehnt ihn das Gericht durch Beschluss ab. Der Beschluss ist zu begründen. Die Kosten sind dem Antragsteller aufzuerlegen.
 
+> (+++ § 7 Abs. 1 Satz 2 und 4: Zur Anwendung vgl. § 11 Abs. 4 Satz 2 +++) (+++ § 7 Abs. 2: Zur Anwendung vgl. § 21 Abs. 1 +++)
+
 ### § 8 — Vollstreckungsklausel
+
+(1) Auf Grund des Beschlusses nach § 7 Absatz 1 erteilt der Urkundsbeamte der Geschäftsstelle die Vollstreckungsklausel in folgender Form: „Vollstreckungsklausel nach § 4 des Internationalen Erbrechtsverfahrensgesetzes vom 29. Juni 2015 (BGBl. I S. 1042). Gemäß dem Beschluss des … (Bezeichnung des Gerichts und des Beschlusses) ist die Zwangsvollstreckung aus … (Bezeichnung des Titels) zugunsten … (Bezeichnung des Gläubigers) gegen ... (Bezeichnung des Schuldners) zulässig. Die zu vollstreckende Verpflichtung lautet: ... (Angabe der dem Schuldner aus dem ausländischen Titel obliegenden Verpflichtung in deutscher Sprache; aus dem Beschluss nach § 7 Absatz 1 zu übernehmen). Die Zwangsvollstreckung darf über Maßregeln zur Sicherung nicht hinausgehen, bis der Gläubiger eine gerichtliche Anordnung oder ein Zeugnis vorlegt, dass die Zwangsvollstreckung unbeschränkt stattfinden darf. “ Lautet der Titel auf Leistung von Geld, so ist der Vollstreckungsklausel folgender Zusatz anzufügen: „Solange die Zwangsvollstreckung über Maßregeln zur Sicherung nicht hinausgehen darf, kann der Schuldner die Zwangsvollstreckung durch Leistung einer Sicherheit in Höhe von ... (Angabe des Betrages, wegen dessen der Gläubiger vollstrecken darf) abwenden. “
 
 (2) Wird die Zwangsvollstreckung nicht für alle der in dem ausländischen Titel niedergelegten Ansprüche oder nur für einen Teil des Gegenstands der Verpflichtung zugelassen, so ist die Vollstreckungsklausel als „Teil-Vollstreckungsklausel nach § 4 des Internationalen Erbrechtsverfahrensgesetzes vom 29. Juni 2015 (BGBl. I S. 1042)“ zu bezeichnen.
 
@@ -91,6 +95,8 @@ Hängt die Zwangsvollstreckung nach dem Inhalt des Titels von einer dem Gläubig
 (1) Lässt das Gericht die Zwangsvollstreckung zu (§ 7 Absatz 1), sind dem Antragsgegner beglaubigte Abschriften des Beschlusses, des mit der Vollstreckungsklausel versehenen Titels und gegebenenfalls seiner Übersetzung sowie der gemäß § 7 Absatz 1 Satz 3 in Bezug genommenen Urkunden von Amts wegen zuzustellen. Dem Antragsteller sind eine beglaubigte Abschrift des Beschlusses, die mit der Vollstreckungsklausel versehene Ausfertigung des Titels sowie eine Bescheinigung über die bewirkte Zustellung zu übersenden.
 
 (2) Lehnt das Gericht den Antrag auf Erteilung der Vollstreckungsklausel ab (§ 7 Absatz 2), ist der Beschluss dem Antragsteller zuzustellen.
+
+> (+++ § 9 Abs. 1: Zur Anwendung vgl. § 11 Abs. 4 Satz 2 +++) (+++ § 9: Zur Anwendung vgl. § 21 Abs. 1 +++)
 
 ## Unterabschnitt 2: Beschwerde; Rechtsbeschwerde
 
@@ -320,6 +326,8 @@ Dieser Abschnitt gilt für Verfahren über
 
 2. Artikel 64 Satz 1 in Verbindung mit Artikel 7 Buchstabe b Alternative 1 in Verbindung mit Artikel 5 Absatz 1 Alternative 1 der Verordnung (EU) Nr. 650/2012.
 
+(2) Ergibt sich die internationale Zuständigkeit der deutschen Gerichte aus Artikel 64 Satz 1 in Verbindung mit Artikel 7 Buchstabe c der Verordnung (EU) Nr. 650/2012, ist das Gericht örtlich ausschließlich zuständig, dessen Zuständigkeit die Verfahrensparteien ausdrücklich anerkannt haben.
+
 (3) Ergibt sich die internationale Zuständigkeit der deutschen Gerichte aus anderen, in Artikel 64 Satz 1 der Verordnung (EU) Nr. 650/2012 genannten Vorschriften dieser Verordnung, ist das Gericht örtlich ausschließlich zuständig, in dessen Bezirk der Erblasser im Zeitpunkt seines Todes seinen gewöhnlichen Aufenthalt hatte. Hatte der Erblasser im Zeitpunkt seines Todes seinen gewöhnlichen Aufenthalt nicht im Inland, ist das Gericht örtlich ausschließlich zuständig, in dessen Bezirk der Erblasser seinen letzten gewöhnlichen Aufenthalt im Inland hatte. Hatte der Erblasser keinen gewöhnlichen Aufenthalt im Inland, ist das Amtsgericht Schöneberg in Berlin örtlich ausschließlich zuständig. Das Amtsgericht Schöneberg in Berlin kann die Sache aus wichtigem Grund an ein anderes Nachlassgericht verweisen.
 
 (4) Sachlich zuständig ist ausschließlich das Amtsgericht. Das Amtsgericht entscheidet als Nachlassgericht. Sind nach landesgesetzlichen Vorschriften für die Aufgaben des Nachlassgerichts andere Stellen als Gerichte zuständig, so sind diese sachlich ausschließlich zuständig.
@@ -353,6 +361,8 @@ Dieser Abschnitt gilt für Verfahren über
 5. der Testamentsvollstrecker oder der Nachlassverwalter,
 
 6. sonstige Personen mit einem berechtigten Interesse.
+
+Auf ihren Antrag sind sie zu beteiligen.
 
 (2) In Verfahren über die Berichtigung, die Änderung, den Widerruf und die Aussetzung der Wirkungen eines Europäischen Nachlasszeugnisses ist der Antragsteller Beteiligter. Sonstige Personen mit einem berechtigten Interesse können als weitere Beteiligte hinzugezogen werden. Auf ihren Antrag sind sie zu beteiligen.
 
@@ -395,6 +405,8 @@ Die Gültigkeitsfrist einer beglaubigten Abschrift eines Europäischen Nachlassz
 1. innerhalb eines Monats, wenn der Beschwerdeführer seinen gewöhnlichen Aufenthalt im Inland hat;
 
 2. innerhalb von zwei Monaten, wenn der Beschwerdeführer seinen gewöhnlichen Aufenthalt im Ausland hat.
+
+Die Frist beginnt jeweils mit dem Tag der Bekanntgabe der Entscheidung.
 
 (4) Die Beschwerde ist den anderen Beteiligten bekannt zu geben.
 

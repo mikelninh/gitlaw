@@ -1,5 +1,4 @@
-# Gesetz zur Änderung des Ersten Wohnungsbaugesetzes und des Zweiten
-Wohnungsbaugesetzes
+# Gesetz zur Änderung des Ersten Wohnungsbaugesetzes und des Zweiten Wohnungsbaugesetzes
 
 **Abkürzung:** WoBauG1/2ÄndG
 **Ausfertigungsdatum:** 1957-09-26

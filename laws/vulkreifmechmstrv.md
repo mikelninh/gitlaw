@@ -1,6 +1,4 @@
-# Verordnung über das Meisterprüfungsberufsbild und über die 
-Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im 
-Vulkaniseur- und Reifenmechaniker-Handwerk
+# Verordnung über das Meisterprüfungsberufsbild und über die Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im Vulkaniseur- und Reifenmechaniker-Handwerk
 
 **Abkürzung:** VulkReifMechMstrV
 **Ausfertigungsdatum:** 2006-05-05
@@ -76,6 +74,8 @@ Der Teil I der Meisterprüfung umfasst folgende Prüfungsbereiche:
 
 3. Fahrwerk
 
+Produkte zu prüfen und zu beurteilen. Auf dieser Grundlage ist aus den gewählten Technikbereichen jeweils eine Kalkulation für eine Instandsetzung oder Erneuerung zu erstellen, die Arbeit durchzuführen und zu dokumentieren.
+
 (4) Die Prüf-, Beurteilungs- und Kalkulationsunterlagen werden mit 30 vom Hundert, die durchgeführten Arbeiten mit 50 vom Hundert und die Dokumentationsunterlagen mit 20 vom Hundert gewichtet.
 
 ### § 5 — Fachgespräch
@@ -85,6 +85,8 @@ Nach Durchführung des Meisterprüfungsprojekts ist hierüber das Fachgespräch 
 ### § 6 — Situationsaufgabe
 
 (1) Die Situationsaufgabe ist auftragsorientiert und vervollständigt den Qualifikationsnachweis für die Meisterprüfung im Vulkaniseur- und Reifenmechaniker-Handwerk. Die Aufgabenstellung erfolgt durch den Meisterprüfungsausschuss.
+
+(2) Als Situationsaufgabe ist die nachstehende Arbeit auszuführen: Fehler, Schäden, Störungen oder Mängel an Produkten aus dem Technikbereich, der nicht Gegenstand des Meisterprüfungsprojekts nach § 4 Abs. 3 war, unter Berücksichtigung von Qualität, Zeit, Materialeinsatz und Arbeitsorganisation feststellen, beheben und dokumentieren.
 
 (3) Die Gesamtbewertung der Situationsaufgabe wird aus dem arithmetischen Mittel der Einzelbewertungen nach Absatz 2 gebildet.
 
@@ -110,11 +112,59 @@ Nach Durchführung des Meisterprüfungsprojekts ist hierüber das Fachgespräch 
 
 (3) In jedem Handlungsfeld ist mindestens eine Aufgabe zu bearbeiten, die fallorientiert sein muss:
 
-1. Vulkanisations-, Reifen- und Fahrwerkstechnik Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben und Probleme der Vulkanisations-, Reifen- und Fahrwerkstechnik unter Berücksichtigung technischer, sicherheitstechnischer, wirtschaftlicher und ökologischer Aspekte in einem Vulkaniseur- und Reifenmechanikerbetrieb zu bearbeiten. Dabei soll er berufsbezogene Sachverhalte analysieren und bewerten. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis e aufgeführten Qualifikationen verknüpft werden:a)Aufbau und Funktionsweise von Rädern und Reifensystemen beschreiben, Vulkanisationsverfahren erläutern sowie Vulkanisationsprodukte Einsatz- und Verwendungszwecken zuordnen,b)technische Lösungen für die Instandsetzung von Rad- und Reifensystemen, Fahrwerken, insbesondere Bremsanlagen, sowie Fördersystemen erarbeiten, bewerten und korrigieren,c)Arten und Eigenschaften von Werkstoffen sowie Werkstoffverbindungen beurteilen und Verwendungs- und Verarbeitungszwecken zuordnen,d)Aufbereitung von Oberflächen für unterschiedliche Verbindungstechniken begründen,e)Prüf-, Steuerungs-, Regelungs- und Messtechniken unterschiedlichen Einsatzzwecken zuordnen, Fehlerquellen beschreiben und Möglichkeiten für deren Beseitigung aufzeigen; Aufbau und Funktionsweise von Rädern und Reifensystemen beschreiben, Vulkanisationsverfahren erläutern sowie Vulkanisationsprodukte Einsatz- und Verwendungszwecken zuordnen, technische Lösungen für die Instandsetzung von Rad- und Reifensystemen, Fahrwerken, insbesondere Bremsanlagen, sowie Fördersystemen erarbeiten, bewerten und korrigieren, Arten und Eigenschaften von Werkstoffen sowie Werkstoffverbindungen beurteilen und Verwendungs- und Verarbeitungszwecken zuordnen, Aufbereitung von Oberflächen für unterschiedliche Verbindungstechniken begründen, Prüf-, Steuerungs-, Regelungs- und Messtechniken unterschiedlichen Einsatzzwecken zuordnen, Fehlerquellen beschreiben und Möglichkeiten für deren Beseitigung aufzeigen;
+1. Vulkanisations-, Reifen- und Fahrwerkstechnik
 
-2. Auftragsabwicklung Der Prüfling soll nachweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse, auch unter Anwendung branchenüblicher Software, erfolgs-, kunden- und qualitätsorientiert zu planen, deren Durchführung zu kontrollieren und sie abzuschließen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis h aufgeführten Qualifikationen verknüpft werden:a)Möglichkeiten der Auftragsbeschaffung darstellen,b)Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen,c)Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Fertigungs- und Instandsetzungstechnik, der Montage, des Einsatzes von Material, Geräten und Personal bewerten, dabei qualitätssichernde Aspekte, insbesondere bei der Auftragsannahme und bei der Einsteuerung von Aufträgen in das innerbetriebliche Informationssystem, darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen,d)berufsbezogene rechtliche Vorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden, insbesondere Haftung bei der Herstellung, Montage, Instandsetzung und Wartung beurteilen,e)Arbeitspläne, Skizzen, Zeichnungen und Abwicklungen erarbeiten, bewerten und korrigieren,f)auftragsbezogenen Einsatz von Material, Maschinen und Geräten bestimmen und begründen,g)Schadensaufnahme an Rad- und Reifensystemen, Fahrwerken, insbesondere Bremsanlagen, Fördersystemen sowie an gummierten Oberflächen darstellen, Instandsetzungsalternativen aufzeigen sowie die erforderliche Abwicklung festlegen und begründen,h)Vor- und Nachkalkulation durchführen; Möglichkeiten der Auftragsbeschaffung darstellen, Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen, Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Fertigungs- und Instandsetzungstechnik, der Montage, des Einsatzes von Material, Geräten und Personal bewerten, dabei qualitätssichernde Aspekte, insbesondere bei der Auftragsannahme und bei der Einsteuerung von Aufträgen in das innerbetriebliche Informationssystem, darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen, berufsbezogene rechtliche Vorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden, insbesondere Haftung bei der Herstellung, Montage, Instandsetzung und Wartung beurteilen, Arbeitspläne, Skizzen, Zeichnungen und Abwicklungen erarbeiten, bewerten und korrigieren, auftragsbezogenen Einsatz von Material, Maschinen und Geräten bestimmen und begründen, Schadensaufnahme an Rad- und Reifensystemen, Fahrwerken, insbesondere Bremsanlagen, Fördersystemen sowie an gummierten Oberflächen darstellen, Instandsetzungsalternativen aufzeigen sowie die erforderliche Abwicklung festlegen und begründen, Vor- und Nachkalkulation durchführen;
+Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben und Probleme der Vulkanisations-, Reifen- und Fahrwerkstechnik unter Berücksichtigung technischer, sicherheitstechnischer, wirtschaftlicher und ökologischer Aspekte in einem Vulkaniseur- und Reifenmechanikerbetrieb zu bearbeiten. Dabei soll er berufsbezogene Sachverhalte analysieren und bewerten. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis e aufgeführten Qualifikationen verknüpft werden:
 
-3. Betriebsführung und Betriebsorganisation Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation unter Berücksichtigung der rechtlichen Vorschriften, auch unter Anwendung von Informations- und Kommunikationssystemen, wahrzunehmen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis h aufgeführten Qualifikationen verknüpft werden:a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln,c)Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten,d)betriebliches Qualitätsmanagement planen und darstellen,e)Aufgaben der Personalverwaltung wahrnehmen; den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung darstellen,f)betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,g)Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen,h)Chancen und Risiken betrieblicher Kooperation darstellen und beurteilen. betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln, Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten, betriebliches Qualitätsmanagement planen und darstellen, Aufgaben der Personalverwaltung wahrnehmen; den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung darstellen, betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen, Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen, Chancen und Risiken betrieblicher Kooperation darstellen und beurteilen.
+a) Aufbau und Funktionsweise von Rädern und Reifensystemen beschreiben, Vulkanisationsverfahren erläutern sowie Vulkanisationsprodukte Einsatz- und Verwendungszwecken zuordnen,
+
+b) technische Lösungen für die Instandsetzung von Rad- und Reifensystemen, Fahrwerken, insbesondere Bremsanlagen, sowie Fördersystemen erarbeiten, bewerten und korrigieren,
+
+c) Arten und Eigenschaften von Werkstoffen sowie Werkstoffverbindungen beurteilen und Verwendungs- und Verarbeitungszwecken zuordnen,
+
+d) Aufbereitung von Oberflächen für unterschiedliche Verbindungstechniken begründen,
+
+e) Prüf-, Steuerungs-, Regelungs- und Messtechniken unterschiedlichen Einsatzzwecken zuordnen, Fehlerquellen beschreiben und Möglichkeiten für deren Beseitigung aufzeigen;
+
+2. Auftragsabwicklung
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse, auch unter Anwendung branchenüblicher Software, erfolgs-, kunden- und qualitätsorientiert zu planen, deren Durchführung zu kontrollieren und sie abzuschließen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis h aufgeführten Qualifikationen verknüpft werden:
+
+a) Möglichkeiten der Auftragsbeschaffung darstellen,
+
+b) Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen,
+
+c) Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Fertigungs- und Instandsetzungstechnik, der Montage, des Einsatzes von Material, Geräten und Personal bewerten, dabei qualitätssichernde Aspekte, insbesondere bei der Auftragsannahme und bei der Einsteuerung von Aufträgen in das innerbetriebliche Informationssystem, darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen,
+
+d) berufsbezogene rechtliche Vorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden, insbesondere Haftung bei der Herstellung, Montage, Instandsetzung und Wartung beurteilen,
+
+e) Arbeitspläne, Skizzen, Zeichnungen und Abwicklungen erarbeiten, bewerten und korrigieren,
+
+f) auftragsbezogenen Einsatz von Material, Maschinen und Geräten bestimmen und begründen,
+
+g) Schadensaufnahme an Rad- und Reifensystemen, Fahrwerken, insbesondere Bremsanlagen, Fördersystemen sowie an gummierten Oberflächen darstellen, Instandsetzungsalternativen aufzeigen sowie die erforderliche Abwicklung festlegen und begründen,
+
+h) Vor- und Nachkalkulation durchführen;
+
+3. Betriebsführung und Betriebsorganisation
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation unter Berücksichtigung der rechtlichen Vorschriften, auch unter Anwendung von Informations- und Kommunikationssystemen, wahrzunehmen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis h aufgeführten Qualifikationen verknüpft werden:
+
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
+
+b) betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln,
+
+c) Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten,
+
+d) betriebliches Qualitätsmanagement planen und darstellen,
+
+e) Aufgaben der Personalverwaltung wahrnehmen; den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung darstellen,
+
+f) betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,
+
+g) Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen,
+
+h) Chancen und Risiken betrieblicher Kooperation darstellen und beurteilen.
 
 (4) Die Prüfung in Teil II ist schriftlich durchzuführen. Sie soll in jedem Handlungsfeld nicht länger als drei Stunden dauern. Eine Prüfungsdauer von sechs Stunden täglich darf nicht überschritten werden.
 

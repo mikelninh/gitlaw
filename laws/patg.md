@@ -2,11 +2,14 @@
 
 **Abkürzung:** PatG
 **Ausfertigungsdatum:** 1936-05-05
-**Stand:** Neugefasst durch Bek. v. 16.12.1980; 1981 I 1;
+**Stand:** zuletzt geändert durch Art. 13 G v. 20.5.2026 I Nr. 152
+**Hinweis:** Neugefasst durch Bek. v. 16.12.1980; 1981 I 1;; Bek. v. 27.6.2023 I Nr. 175 ist berücksichtigt
 
 ---
 
 ### Inhaltsübersicht
+
+Inhaltsübersicht
 
 Erster Abschnitt: Das Patent
 
@@ -90,6 +93,8 @@ Zwölfter Abschnitt: Übergangsvorschriften
 
 4. Verfahren zur Veränderung der genetischen Identität von Tieren, die geeignet sind, Leiden dieser Tiere ohne wesentlichen medizinischen Nutzen für den Menschen oder das Tier zu verursachen, sowie die mit Hilfe solcher Verfahren erzeugten Tiere.
 
+Bei der Anwendung der Nummern 1 bis 3 sind die entsprechenden Vorschriften des Embryonenschutzgesetzes maßgeblich.
+
 ### § 2a
 
 (1) Patente werden nicht erteilt für
@@ -103,6 +108,8 @@ Zwölfter Abschnitt: Übergangsvorschriften
 1. deren Gegenstand Pflanzen oder Tiere sind, wenn die Ausführung der Erfindung technisch nicht auf eine bestimmte Pflanzensorte oder Tierrasse beschränkt ist;
 
 2. die ein mikrobiologisches oder ein sonstiges technisches Verfahren oder ein durch ein solches Verfahren gewonnenes Erzeugnis zum Gegenstand haben, sofern es sich dabei nicht um eine Pflanzensorte oder Tierrasse handelt.
+
+§ 1a Abs. 3 gilt entsprechend.
 
 (3) Im Sinne dieses Gesetzes bedeuten:
 
@@ -126,6 +133,8 @@ Zwölfter Abschnitt: Übergangsvorschriften
 
 3. der internationalen Anmeldungen nach dem Patentzusammenarbeitsvertrag in der beim Anmeldeamt ursprünglich eingereichten Fassung, wenn für die Anmeldung das Deutsche Patent- und Markenamt Bestimmungsamt ist.
 
+Beruht der ältere Zeitrang einer Anmeldung auf der Inanspruchnahme der Priorität einer Voranmeldung, so ist Satz 1 nur insoweit anzuwenden, als die danach maßgebliche Fassung nicht über die Fassung der Voranmeldung hinausgeht. Patentanmeldungen nach Satz 1 Nr. 1, für die eine Anordnung nach § 50 Abs. 1 oder Abs. 4 erlassen worden ist, gelten vom Ablauf des achtzehnten Monats nach ihrer Einreichung an als der Öffentlichkeit zugänglich gemacht.
+
 (3) Gehören Stoffe oder Stoffgemische zum Stand der Technik, so wird ihre Patentfähigkeit durch die Absätze 1 und 2 nicht ausgeschlossen, sofern sie zur Anwendung in einem der in § 2a Abs. 1 Nr. 2 genannten Verfahren bestimmt sind und ihre Anwendung zu einem dieser Verfahren nicht zum Stand der Technik gehört.
 
 (4) Ebenso wenig wird die Patentfähigkeit der in Absatz 3 genannten Stoffe oder Stoffgemische zur spezifischen Anwendung in einem der in § 2a Abs. 1 Nr. 2 genannten Verfahren durch die Absätze 1 und 2 ausgeschlossen, wenn diese Anwendung nicht zum Stand der Technik gehört.
@@ -135,6 +144,8 @@ Zwölfter Abschnitt: Übergangsvorschriften
 1. auf einen offensichtlichen Mißbrauch zum Nachteil des Anmelders oder seines Rechtsvorgängers oder
 
 2. auf die Tatsache, daß der Anmelder oder sein Rechtsvorgänger die Erfindung auf amtlichen oder amtlich anerkannten Ausstellungen im Sinne des am 22. November 1928 in Paris unterzeichneten Abkommens über internationale Ausstellungen zur Schau gestellt hat.
+
+Satz 1 Nr. 2 ist nur anzuwenden, wenn der Anmelder bei Einreichung der Anmeldung angibt, daß die Erfindung tatsächlich zur Schau gestellt worden ist und er innerhalb von vier Monaten nach der Einreichung hierüber eine Bescheinigung einreicht. Die in Satz 1 Nr. 2 bezeichneten Ausstellungen werden vom Bundesminister der Justiz und für Verbraucherschutz im Bundesanzeiger bekanntgemacht.
 
 ### § 4
 
@@ -322,6 +333,8 @@ Für jede Anmeldung und jedes Patent ist für das dritte und jedes folgende Jahr
 
 2. seine eigene Erfindung im Vergleich mit derjenigen des Patents mit dem älteren Zeitrang einen wichtigen technischen Fortschritt von erheblicher wirtschaftlicher Bedeutung aufweist.
 
+Der Patentinhaber kann verlangen, dass ihm der Lizenzsucher eine Gegenlizenz zu angemessenen Bedingungen für die Benutzung der patentierten Erfindung mit dem jüngeren Zeitrang einräumt.
+
 (3) Absatz 2 gilt entsprechend, wenn ein Pflanzenzüchter ein Sortenschutzrecht nicht erhalten oder verwerten kann, ohne ein früheres Patent zu verletzen.
 
 (4) Für eine patentierte Erfindung auf dem Gebiet der Halbleitertechnologie darf eine Zwangslizenz im Rahmen des Absatzes 1 nur erteilt werden, wenn dies zur Behebung einer in einem Gerichts- oder Verwaltungsverfahren festgestellten wettbewerbswidrigen Praxis des Patentinhabers erforderlich ist.
@@ -426,6 +439,8 @@ Für jede Anmeldung und jedes Patent ist für das dritte und jedes folgende Jahr
 
 2. wenn seit dem Anmeldetag (§ 35) oder, sofern für die Anmeldung ein früherer Zeitpunkt als maßgebend in Anspruch genommen wird, seit diesem Zeitpunkt achtzehn Monate verstrichen sind
 
+und ein Hinweis nach § 32 Abs. 5 veröffentlicht worden ist. Bei Anmeldungen, die nicht oder teilweise nicht in deutscher Sprache abgefasst sind, gilt § 35a Absatz 4.
+
 (3) Soweit die Einsicht in die Akten jedermann freisteht, steht die Einsicht auch in die zu den Akten gehörenden Modelle und Probestücke jedermann frei.
 
 (3a) Soweit die Einsicht in die Akten jedermann freisteht, kann die Einsichtnahme bei elektronischer Führung der Akten auch über das Internet gewährt werden.
@@ -452,6 +467,8 @@ Soweit personenbezogene Daten im Register oder in öffentlich zugänglichen elek
 
 3. das Recht auf Widerspruch gemäß Artikel 21 Absatz 1 der Verordnung (EU) 2016/679.
 
+Das Recht auf Erhalt einer Kopie nach Artikel 15 Absatz 3 der Verordnung (EU) 2016/679 wird dadurch erfüllt, dass die betroffene Person Einsicht in das Register oder in öffentlich zugängliche elektronische Informationsdienste des Deutschen Patent- und Markenamtes nehmen kann.
+
 ### § 32
 
 (1) Das Deutsche Patent- und Markenamt veröffentlicht
@@ -461,6 +478,8 @@ Soweit personenbezogene Daten im Register oder in öffentlich zugänglichen elek
 2. die Patentschriften und
 
 3. das Patentblatt.
+
+Die Veröffentlichung kann in elektronischer Form erfolgen. Zur weiteren Verarbeitung oder Nutzung zu Zwecken der Patentinformation kann das Deutsche Patent- und Markenamt Angaben aus den in Satz 1 genannten Dokumenten an Dritte in elektronischer Form übermitteln. Die Übermittlung erfolgt nicht, soweit die Einsicht ausgeschlossen ist (§ 31 Absatz 3b).
 
 (2) Die Offenlegungsschrift enthält die nach § 31 Abs. 2 jedermann zur Einsicht freistehenden Unterlagen der Anmeldung und die Zusammenfassung (§ 36) in der ursprünglich eingereichten oder vom Deutschen Patent- und Markenamt zur Veröffentlichung zugelassenen geänderten Form. Die Offenlegungsschrift wird nicht veröffentlicht, wenn die Patentschrift bereits veröffentlicht worden ist. Das Deutsche Patent- und Markenamt kann von einer Veröffentlichung der Offenlegungsschrift absehen, soweit die Anmeldung Angaben oder Zeichnungen enthält, die offensichtlich gegen die öffentliche Ordnung oder die guten Sitten verstoßen.
 
@@ -522,6 +541,8 @@ Soweit personenbezogene Daten im Register oder in öffentlich zugänglichen elek
 
 2. oder, wenn diese Stelle durch Bekanntmachung des Bundesministeriums der Justiz und für Verbraucherschutz im Bundesgesetzblatt dazu bestimmt ist, bei einem Patentinformationszentrum
 
+eingegangen sind.
+
 (2) Wenn die Anmeldung eine Bezugnahme auf Zeichnungen enthält und der Anmeldung keine Zeichnungen beigefügt sind oder wenn mindestens ein Teil einer Zeichnung fehlt, so fordert das Deutsche Patent- und Markenamt den Anmelder auf, innerhalb einer Frist von einem Monat nach Zustellung der Aufforderung entweder die Zeichnungen nachzureichen oder zu erklären, dass die Bezugnahme als nicht erfolgt gelten soll. Reicht der Anmelder auf diese Aufforderung die fehlenden Zeichnungen oder die fehlenden Teile nach, so wird der Tag des Eingangs der Zeichnungen oder der fehlenden Teile beim Deutschen Patent- und Markenamt Anmeldetag; anderenfalls gilt die Bezugnahme auf die Zeichnungen als nicht erfolgt.
 
 (3) Absatz 2 gilt entsprechend für fehlende Teile der Beschreibung.
@@ -547,6 +568,8 @@ Soweit personenbezogene Daten im Register oder in öffentlich zugänglichen elek
 2. eine Kurzfassung der in der Anmeldung enthaltenen Offenbarung, die das technische Gebiet der Erfindung angeben und so gefaßt sein soll, daß sie ein klares Verständnis des technischen Problems, seiner Lösung und der hauptsächlichen Verwendungsmöglichkeit der Erfindung erlaubt;
 
 3. eine in der Kurzfassung erwähnte Zeichnung; sind mehrere Zeichnungen erwähnt, so ist die Zeichnung beizufügen, die die Erfindung nach Auffassung des Anmelders am deutlichsten kennzeichnet.
+
+Sind in der Kurzfassung mehrere Zeichnungen erwähnt und ist nicht eindeutig, welche Zeichnung die Erfindung nach Auffassung des Anmelders am deutlichsten kennzeichnet, so bestimmt die Prüfungsstelle diejenige Zeichnung, die die Erfindung am deutlichsten kennzeichnet.
 
 ### § 37
 
@@ -597,6 +620,8 @@ Bis zum Beschluß über die Erteilung des Patents sind Änderungen der in der An
 2. nicht gewerblich anwendbar ist oder
 
 3. nach § 1a Absatz 1, § 2 oder § 2a Absatz 1 von der Patenterteilung ausgeschlossen ist,
+
+so benachrichtigt die Prüfungsstelle den Anmelder hiervon unter Angabe der Gründe und fordert ihn auf, sich innerhalb einer bestimmten Frist zu äußern.
 
 (3) Die Prüfungsstelle weist die Anmeldung zurück, wenn die nach Absatz 1 gerügten Mängel nicht beseitigt werden oder wenn die Anmeldung aufrechterhalten wird, obgleich eine patentfähige Erfindung offensichtlich nicht vorliegt (Absatz 2 Nr. 1 bis 3). Soll die Zurückweisung auf Umstände gegründet werden, die dem Patentsucher noch nicht mitgeteilt waren, so ist ihm vorher Gelegenheit zu geben, sich dazu innerhalb einer bestimmten Frist zu äußern.
 
@@ -764,6 +789,8 @@ Die Bundesregierung wird ermächtigt, die zuständige oberste Bundesbehörde im 
 
 2. auf Antrag nur eines Beteiligten, wenn mindestens 15 Monate seit Ablauf der Einspruchsfrist, im Fall des Antrags eines Beigetretenen seit Erklärung des Beitritts, vergangen sind.
 
+Dies gilt nicht, wenn die Patentabteilung eine Ladung zur Anhörung oder die Entscheidung über den Einspruch innerhalb von drei Monaten nach Zugang des Antrags auf patentgerichtliche Entscheidung zugestellt hat. Im Übrigen sind die §§ 59 bis 62, 69 bis 71 und 86 bis 99 entsprechend anzuwenden.
+
 (3) Wird das Patent widerrufen oder nur beschränkt aufrechterhalten, so wird dies im Patentblatt veröffentlicht.
 
 (4) Wird das Patent beschränkt aufrechterhalten, so ist die Patentschrift entsprechend zu ändern. Die Änderung der Patentschrift ist zu veröffentlichen.
@@ -820,7 +847,17 @@ Die Bundesregierung wird ermächtigt, die zuständige oberste Bundesbehörde im 
 
 1. einem rechtskundigen Mitglied als Vorsitzendem und zwei technischen Mitgliedern in den Fällen des § 23 Abs. 4 und des § 50 Abs. 1 und 2;
 
-2. einem technischen Mitglied als Vorsitzendem, zwei weiteren technischen Mitgliedern sowie einem rechtskundigen Mitglied in den Fällen,a)in denen die Anmeldung zurückgewiesen wurde,b)in denen der Einspruch als unzulässig verworfen wurde,c)des § 61 Absatz 1 und des § 64 Abs. 1,d)des § 61 Abs. 2 sowiee)der §§ 130, 131 und 133; in denen die Anmeldung zurückgewiesen wurde, in denen der Einspruch als unzulässig verworfen wurde, des § 61 Absatz 1 und des § 64 Abs. 1, des § 61 Abs. 2 sowie der §§ 130, 131 und 133;
+2. einem technischen Mitglied als Vorsitzendem, zwei weiteren technischen Mitgliedern sowie einem rechtskundigen Mitglied in den Fällen,
+
+a) in denen die Anmeldung zurückgewiesen wurde,
+
+b) in denen der Einspruch als unzulässig verworfen wurde,
+
+c) des § 61 Absatz 1 und des § 64 Abs. 1,
+
+d) des § 61 Abs. 2 sowie
+
+e) der §§ 130, 131 und 133;
 
 3. einem rechtskundigen Mitglied als Vorsitzendem, einem weiteren rechtskundigen Mitglied und einem technischen Mitglied in den Fällen des § 31 Abs. 5;
 
@@ -924,6 +961,8 @@ Eine mündliche Verhandlung findet statt, wenn
 
 3. neue Tatsachen oder Beweismittel bekannt werden, die für die Entscheidung wesentlich sind.
 
+Das Deutsche Patent- und Markenamt hat die rechtliche Beurteilung, die der Aufhebung zugrunde liegt, auch seiner Entscheidung zugrunde zu legen.
+
 ### § 80
 
 (1) Sind an dem Verfahren mehrere Personen beteiligt, so kann das Patentgericht bestimmen, daß die Kosten des Verfahrens einem Beteiligten ganz oder teilweise zur Last fallen, wenn dies der Billigkeit entspricht. Es kann insbesondere auch bestimmen, daß die den Beteiligten erwachsenen Kosten, soweit sie zur zweckentsprechenden Wahrung der Ansprüche und Rechte notwendig waren, von einem Beteiligten ganz oder teilweise zu erstatten sind.
@@ -977,6 +1016,8 @@ Eine mündliche Verhandlung findet statt, wenn
 2. die betroffene Partei die Verspätung nicht genügend entschuldigt und
 
 3. die betroffene Partei über die Folgen einer Fristversäumung belehrt worden ist.
+
+Der Entschuldigungsgrund ist glaubhaft zu machen.
 
 ### § 84
 
@@ -1098,13 +1139,15 @@ Eine mündliche Verhandlung findet statt, wenn
 
 2. volljährige Familienangehörige (§ 15 der Abgabenordnung, § 11 des Lebenspartnerschaftsgesetzes), Personen mit Befähigung zum Richteramt und Streitgenossen, wenn die Vertretung nicht im Zusammenhang mit einer entgeltlichen Tätigkeit steht.
 
+Bevollmächtigte, die keine natürlichen Personen sind, handeln durch ihre Organe und mit der Prozessvertretung beauftragten Vertreter.
+
 (3) Das Gericht weist Bevollmächtigte, die nicht nach Maßgabe des Absatzes 2 vertretungsbefugt sind, durch unanfechtbaren Beschluss zurück. Prozesshandlungen eines nicht vertretungsbefugten Bevollmächtigten und Zustellungen oder Mitteilungen an diesen Bevollmächtigten sind bis zu seiner Zurückweisung wirksam. Das Gericht kann den in Absatz 2 Satz 2 bezeichneten Bevollmächtigten durch unanfechtbaren Beschluss die weitere Vertretung untersagen, wenn sie nicht in der Lage sind, das Sach- und Streitverhältnis sachgerecht darzustellen.
 
 (4) Richter dürfen nicht als Bevollmächtigte vor dem Gericht auftreten, dem sie angehören.
 
 (5) Die Vollmacht ist schriftlich zu den Gerichtsakten einzureichen. Sie kann nachgereicht werden; hierfür kann das Patentgericht eine Frist bestimmen.
 
-(6) Der Mangel der Vollmacht kann in jeder Lage des Verfahrens geltend gemacht werden. Das Patentgericht hat den Mangel der Vollmacht von Amts wegen zu berücksichtigen, wenn nicht als Bevollmächtigter ein Rechtsanwalt oder ein Patentanwalt auftritt.
+(6) Der Mangel der Vollmacht kann in jeder Lage des Verfahrens geltend gemacht werden. Das Patentgericht hat den Mangel der Vollmacht von Amts wegen zu berücksichtigen, wenn nicht als Bevollmächtigter ein Rechtsanwalt oder ein Patentanwalt auftritt. Satz 2 gilt entsprechend für das jeweils zuständige Vollstreckungsorgan in Verfahren über die Vollstreckung von Entscheidungen des Patentgerichts.
 
 ### § 98
 
@@ -1119,6 +1162,8 @@ Eine mündliche Verhandlung findet statt, wenn
 (3) Für die Gewährung der Akteneinsicht an dritte Personen ist § 31 entsprechend anzuwenden. Über den Antrag entscheidet das Patentgericht. Die Einsicht in die Akten von Verfahren wegen Erklärung der Nichtigkeit des Patents wird nicht gewährt, wenn und soweit der Patentinhaber ein entgegenstehendes schutzwürdiges Interesse dartut.
 
 (4) § 227 Abs. 3 Satz 1 der Zivilprozeßordnung ist nicht anzuwenden.
+
+(5) Die §§ 752a und 753a der Zivilprozessordnung sind mit der Maßgabe anzuwenden, dass an die Stelle der in § 79 Absatz 2 Satz 1 und 2 Nummer 3 und 4 der Zivilprozessordnung Genannten die in § 97 Absatz 2 Satz 1 Genannten treten.
 
 ## 1.: Rechtsbeschwerdeverfahren
 
@@ -1266,7 +1311,13 @@ Der Bundesgerichtshof hat von Amts wegen zu prüfen, ob die Rechtsbeschwerde an 
 
 1. die Erklärung, inwieweit das Urteil angefochten und dessen Aufhebung beantragt wird (Berufungsanträge);
 
-2. die Angabe der Berufungsgründe, und zwar: a)die Bezeichnung der Umstände, aus denen sich die Rechtsverletzung ergibt;b)soweit die Berufung darauf gestützt wird, dass das Gesetz in Bezug auf das Verfahren verletzt sei, die Bezeichnung der Tatsachen, die den Mangel ergeben;c)die Bezeichnung neuer Angriffs- und Verteidigungsmittel sowie der Tatsachen, aufgrund deren die neuen Angriffs- und Verteidigungsmittel nach § 117 zuzulassen sind. die Bezeichnung der Umstände, aus denen sich die Rechtsverletzung ergibt; soweit die Berufung darauf gestützt wird, dass das Gesetz in Bezug auf das Verfahren verletzt sei, die Bezeichnung der Tatsachen, die den Mangel ergeben; die Bezeichnung neuer Angriffs- und Verteidigungsmittel sowie der Tatsachen, aufgrund deren die neuen Angriffs- und Verteidigungsmittel nach § 117 zuzulassen sind.
+2. die Angabe der Berufungsgründe, und zwar:
+
+a) die Bezeichnung der Umstände, aus denen sich die Rechtsverletzung ergibt;
+
+b) soweit die Berufung darauf gestützt wird, dass das Gesetz in Bezug auf das Verfahren verletzt sei, die Bezeichnung der Tatsachen, die den Mangel ergeben;
+
+c) die Bezeichnung neuer Angriffs- und Verteidigungsmittel sowie der Tatsachen, aufgrund deren die neuen Angriffs- und Verteidigungsmittel nach § 117 zuzulassen sind.
 
 (4) § 110 Abs. 5 ist auf die Berufungsbegründung entsprechend anzuwenden.
 
@@ -1488,6 +1539,8 @@ Im Verfahren vor dem Deutschen Patent- und Markenamt, dem Patentgericht und dem 
 
 ### § 131
 
+Im Verfahren zur Beschränkung oder zum Widerruf des Patents (§ 64) sind die Bestimmungen des § 130 Abs. 1, 2 und 5 entsprechend anzuwenden.
+
 ### § 132
 
 (1) Im Einspruchsverfahren (§§ 59 bis 62) erhält der Patentinhaber auf Antrag unter entsprechender Anwendung der §§ 114 bis 116 der Zivilprozeßordnung und des § 130 Abs. 1 Satz 2 und Abs. 2, 4 und 5 Verfahrenskostenhilfe. Hierbei ist nicht zu prüfen, ob die Rechtsverteidigung hinreichende Aussicht auf Erfolg bietet.
@@ -1564,6 +1617,8 @@ Werden vor der Erteilung des Patents Rechte aus einer Anmeldung, in deren Akten 
 
 4. nach den Angaben einer in Nummer 1, 2 oder Nummer 3 genannten Person an der Herstellung, Erzeugung oder am Vertrieb solcher Erzeugnisse oder an der Erbringung solcher Dienstleistungen beteiligt war,
 
+es sei denn, die Person wäre nach den §§ 383 bis 385 der Zivilprozessordnung im Prozess gegen den Verletzer zur Zeugnisverweigerung berechtigt. Im Fall der gerichtlichen Geltendmachung des Anspruchs nach Satz 1 kann das Gericht den gegen den Verletzer anhängigen Rechtsstreit auf Antrag bis zur Erledigung des wegen des Auskunftsanspruchs geführten Rechtsstreits aussetzen. Der zur Auskunft Verpflichtete kann von dem Verletzten den Ersatz der für die Auskunftserteilung erforderlichen Aufwendungen verlangen.
+
 (3) Der zur Auskunft Verpflichtete hat Angaben zu machen über
 
 1. Namen und Anschrift der Hersteller, Lieferanten und anderer Vorbesitzer der Erzeugnisse oder der Nutzer der Dienstleistungen sowie der gewerblichen Abnehmer und Verkaufsstellen, für die sie bestimmt waren, und
@@ -1626,6 +1681,8 @@ Ansprüche aus anderen gesetzlichen Vorschriften bleiben unberührt.
 
 2. ein Verfahren, das Gegenstand des Patents oder des entsprechenden Schutzzertifikats ist (§ 9 Satz 2 Nr. 2), anwendet oder zur Anwendung im Geltungsbereich dieses Gesetzes anbietet.
 
+Satz 1 Nr. 1 ist auch anzuwenden, wenn es sich um ein Erzeugnis handelt, das durch ein Verfahren, das Gegenstand des Patents oder des ergänzenden Schutzzertifikats ist, unmittelbar hergestellt worden ist (§ 9 Satz 2 Nr. 3).
+
 (2) Handelt der Täter gewerbsmäßig, so ist die Strafe Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe.
 
 (3) Der Versuch ist strafbar.
@@ -1653,6 +1710,8 @@ Ansprüche aus anderen gesetzlichen Vorschriften bleiben unberührt.
 1. Nimmt der Antragsteller den Antrag zurück, hebt die Zollbehörde die Beschlagnahme unverzüglich auf.
 
 2. Hält der Antragsteller den Antrag aufrecht und legt er eine vollziehbare gerichtliche Entscheidung vor, die die Verwahrung des beschlagnahmten Erzeugnisses oder eine Verfügungsbeschränkung anordnet, trifft die Zollbehörde die erforderlichen Maßnahmen.
+
+Liegen die Fälle der Nummern 1 oder 2 nicht vor, hebt die Zollbehörde die Beschlagnahme nach Ablauf von zwei Wochen nach Zustellung der Mitteilung an den Antragsteller nach Satz 1 auf; weist der Antragsteller nach, daß die gerichtliche Entscheidung nach Nummer 2 beantragt, ihm aber noch nicht zugegangen ist, wird die Beschlagnahme für längstens zwei weitere Wochen aufrechterhalten.
 
 (5) Erweist sich die Beschlagnahme als von Anfang an ungerechtfertigt und hat der Antragsteller den Antrag nach Absatz 1 in bezug auf das beschlagnahmte Erzeugnis aufrechterhalten oder sich nicht unverzüglich erklärt (Absatz 4 Satz 2), so ist er verpflichtet, den dem Verfügungsberechtigten durch die Beschlagnahme entstandenen Schaden zu ersetzen.
 

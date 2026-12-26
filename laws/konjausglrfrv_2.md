@@ -1,5 +1,4 @@
-# Zweite Verordnung über die Freigabe von Mitteln aus den
-Konjunkturausgleichsrücklagen der Haushaltsjahre 1969 und 1970
+# Zweite Verordnung über die Freigabe von Mitteln aus den Konjunkturausgleichsrücklagen der Haushaltsjahre 1969 und 1970
 
 **Abkürzung:** KonjAusglRFrV 2
 **Ausfertigungsdatum:** 1975-10-08

@@ -8,7 +8,9 @@
 
 ### Eingangsformel
 
-Auf Grund des § 171e Absatz 3 Satz 1 und 2 in Verbindung mit § 171f des Fünften Buches Sozialgesetzbuch – Gesetzliche Krankenversicherung – sowie in Verbindung mit § 1 der Verordnung zur Übertragung der Befugnis zum Erlass von Rechtsverordnungen nach dem Fünften Buch Sozialgesetzbuch auf das Bundesamt für Soziale Sicherung vom 12. Februar 2010 (BGBl. I S. 88), von denen § 171e Absatz 3 Satz 1 und 2 und § 171f des Fünften Buches Sozialgesetzbuch durch Artikel 1 Nummer 8 des Gesetzes vom 15. Dezember 2008 (BGBl. I S. 2426) eingefügt worden sind, verordnet das Bundesamt für Soziale Sicherung:
+Auf Grund des § 171e Absatz 3 Satz 1 und 2 in Verbindung mit § 171f des Fünften Buches Sozialgesetzbuch – Gesetzliche Krankenversicherung – sowie in Verbindung mit § 1 der Verordnung zur Übertragung der Befugnis zum Erlass von Rechtsverordnungen nach dem Fünften Buch Sozialgesetzbuch auf das Bundesversicherungsamt vom 12. Februar 2010 (BGBl. I S. 88), von denen § 171e Absatz 3 Satz 1 und 2 und § 171f des Fünften Buches Sozialgesetzbuch durch Artikel 1 Nummer 8 des Gesetzes vom 15. Dezember 2008 (BGBl. I S. 2426) eingefügt worden sind, verordnet das Bundesversicherungsamt:
+
+> (+++ Änderung durch Art. 57 Abs. 28 G v. 12.12.2019 I 2652 nicht ausführbar, da Eingangsformeln von Verordnungen nachträglich nicht geändert werden können +++)
 
 ### § 1 — Anwendungsbereich
 
@@ -38,7 +40,19 @@ Altersrückstellungen und Deckungskapital für Altersversorgungsverpflichtungen 
 
 (2) Der Zuweisungsbetrag nach Absatz 1 wird ermittelt, indem das bis zum 31. Dezember 2049 zu bildende Deckungskapital mit einem Quotienten multipliziert wird, der im Dividend den nach § 3 Absatz 2 Nummer 1 zu verwendenden Rechnungszins enthält und dessen Divisor dem Aufzinsungsfaktor, verringert um 1, entspricht. Bereits gebildetes Deckungskapital wird berücksichtigt, indem das gebildete Deckungskapital mit dem Rechnungszins nach § 3 Absatz 2 Nummer 1 über die Restlaufzeit aufgezinst und von dem insgesamt zu bildenden Deckungskapital subtrahiert wird. Es ergibt sich für die Berechnung des Zuweisungsbetrages nach Absatz 1 somit folgende Formel:
 
-mit z= jährlich dem Deckungskapital in gleicher Höhe zuzuführender Zuweisungsbetrag,D= bis zum 31. Dezember 2049 zu bildendes Deckungskapital für Versorgungszusagen gemäß § 170 Absatz 1 Satz 1 des Fünften Buches Sozialgesetzbuch,B= bereits gebildetes Deckungskapital,t= Restlaufzeit bis zum 31. Dezember 2049 in Jahren,i= Rechnungszins gemäß § 3 Absatz 2 Nummer 1. jährlich dem Deckungskapital in gleicher Höhe zuzuführender Zuweisungsbetrag, bis zum 31. Dezember 2049 zu bildendes Deckungskapital für Versorgungszusagen gemäß § 170 Absatz 1 Satz 1 des Fünften Buches Sozialgesetzbuch, bereits gebildetes Deckungskapital, Restlaufzeit bis zum 31. Dezember 2049 in Jahren, Rechnungszins gemäß § 3 Absatz 2 Nummer 1.
+[Abbildung: siehe amtliche Fassung] ,
+
+mit z= jährlich dem Deckungskapital in gleicher Höhe zuzuführender Zuweisungsbetrag,
+
+D= bis zum 31. Dezember 2049 zu bildendes Deckungskapital für Versorgungszusagen gemäß § 170 Absatz 1 Satz 1 des Fünften Buches Sozialgesetzbuch,
+
+B= bereits gebildetes Deckungskapital,
+
+t= Restlaufzeit bis zum 31. Dezember 2049 in Jahren,
+
+i= Rechnungszins gemäß § 3 Absatz 2 Nummer 1.
+
+Solange der jährliche Zuweisungsbetrag (z) kleiner oder gleich Null ist, sind keine Zuführungen zum Deckungskapital zu leisten.
 
 (3) Die Höhe des Deckungskapitals, der Altersrückstellungen und des erforderlichen jährlichen Zuweisungsbetrages sind bei wesentlichen Änderungen der Berechnungsgrundlagen, spätestens aber alle fünf Jahre zu überprüfen. Der Zuweisungsbetrag ist anzupassen, sobald sich auf Grund einer Überprüfung der Berechnungsgrundlagen nach Satz 1 die Höhe des zum 31. Dezember 2049 aufzubauenden Deckungskapitals verändert.
 

@@ -1,5 +1,4 @@
-# Verordnung über die Aufhebung der
-staatlichen Anerkennung von Ausbildungsberufen
+# Verordnung über die Aufhebung der staatlichen Anerkennung von Ausbildungsberufen
 
 **Abkürzung:** AusbAnerkAufhV
 **Ausfertigungsdatum:** 1996-08-05
@@ -21,6 +20,8 @@ b) Veterinärmedizinischer Laborant/Veterinärmedizinische Laborantin entspreche
 c) Zeichner/Zeichnerin in der Wasserwirtschaftsverwaltung entsprechend der Bekanntmachung des Ministers für Ernährung, Landwirtschaft und Forsten des Landes Schleswig-Holstein vom 6. Juli 1959 (ABl. S. 366), zuletzt geändert am 11. November 1966 (ABl. S. 597);
 
 d) Zeichner/Zeichnerin in der Wasserwirtschaftsverwaltung entsprechend dem Runderlaß des Ministers für Landwirtschaft, Weinbau und Forsten des Landes Rheinland-Pfalz vom 28. März 1963, geändert durch Erlaß vom 12. März 1973 (StAnz. Nr. 13 vom 2. April 1973),
+
+wird aufgehoben.
 
 ### § 2 — Übergangsregelung
 

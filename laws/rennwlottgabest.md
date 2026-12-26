@@ -116,6 +116,8 @@ Jeder Buchmacher hat über seine Einnahmen und Ausgaben aus dem Wettgeschäft Bu
 
 2. als Ausgaben die ausgezahlten Gewinne, etwa zurückgezahlte Einsätze, die Rennwettsteuer unter Hinweis auf den betreffenden Wettschein, ferner Gebühren und sonstige Unkosten und die Zahlungen an diejenigen namentlich zu bezeichnenden Buchmacher, an welche eine bestimmte, genau zu bezeichnende Wette weitergegeben ist,
 
+zu ersehen sein. § 9 gilt entsprechend.
+
 ## I.: Rennwettsteuer
 
 ### § 11 — Definition der Rennwetten
@@ -408,8 +410,12 @@ Veranstalter des Online-Pokers ist diejenige Person, die das Spielgeschehen in t
 
 (2) Die jeweilige Steuer ist nach folgender Formel zu berechnen:
 
+[Abbildung: siehe amtliche Fassung]
+
 ### Schlußformel
 
-### Anlage — Muster 1 bis Muster 14
+Der Reichsminister der Finanzen
+
+### Anlage — Muster 1 bis Muster 14 Zentralbl. 1922 S. 361 bis 371
 
 -

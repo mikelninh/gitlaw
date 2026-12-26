@@ -36,7 +36,7 @@ Die Berufsausbildung gliedert sich in gemeinsame Ausbildungsinhalte und in die A
 
 (1) Gegenstand der Berufsausbildung sind mindestens die im Ausbildungsrahmenplan (Anlage) aufgeführten Fertigkeiten, Kenntnisse und Fähigkeiten (berufliche Handlungsfähigkeit). Eine von dem Ausbildungsrahmenplan abweichende Organisation der Ausbildung ist insbesondere zulässig, soweit betriebspraktische Besonderheiten die Abweichung erfordern.
 
-(2) Die Berufsausbildung zum Pferdewirt/zur Pferdewirtin gliedert sich wie folgt (Ausbildungsberufsbild):
+(2) Die Berufsausbildung zum Pferdewirt/zur Pferdewirtin gliedert sich wie folgt (Ausbildungsberufsbild): Abschnitt A Gemeinsame berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten:
 
 1. Tiergerechte Pferdehaltung; Pferdefütterung,
 
@@ -51,6 +51,82 @@ Die Berufsausbildung gliedert sich in gemeinsame Ausbildungsinhalte und in die A
 6. Pferdezucht und -aufzucht,
 
 7. Ausrüstung; Einsatz von Maschinen, Geräten und Betriebseinrichtungen;
+
+Abschnitt B Weitere berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten in der Fachrichtung Pferdehaltung und Service:
+
+1. Individuelle Pferdefütterung; Futtergewinnung und -beschaffung,
+
+2. Stall- und Weidemanagement,
+
+3. Bewegen von Pferden im Reiten oder Fahren, Arbeiten an der Longe,
+
+4. Beratung von Kunden und kundenorientierte Anlagenbewirtschaftung;
+
+Abschnitt C Weitere berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten in der Fachrichtung Pferdezucht:
+
+1. Zuchtmethoden, Zuchtplanung, Zuchthygiene,
+
+2. Pferdebeurteilung, Pferderassen,
+
+3. Reproduktion und Aufzucht,
+
+4. Vorstellung von Pferden bei Zuchtschauen und Prüfungen;
+
+Abschnitt D Weitere berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten in der Fachrichtung Klassische Reitausbildung:
+
+1. Funktionelle Pferdebeurteilung,
+
+2. Vielseitige, klassische Grundausbildung des Pferdes,
+
+3. Zielgruppenorientierte, klassische Ausbildung von Reitern und Reiterinnen,
+
+4. Vorbereitung und Vorstellung von Pferden bei Leistungsprüfungen;
+
+Abschnitt E Weitere berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten in der Fachrichtung Pferderennen:
+
+1. Training von Rennpferden,
+
+2. Beurteilung des Leistungsvermögens von Rennpferden,
+
+3. Vorbereitung und Teilnahme an Pferderennen,
+
+4. Gesundheit, Ernährung und Fitness des Rennreiters und der Rennreiterin sowie des Rennfahrers und der Rennfahrerin;
+
+die Fertigkeiten, Kenntnisse und Fähigkeiten nach diesem Abschnitt sind prozessbezogen in einem der folgenden Einsatzgebiete zu vermitteln:
+
+1. Rennreiten,
+
+2. Trabrennfahren;
+
+dabei wird das Einsatzgebiet vom Ausbildungsbetrieb festgelegt; andere Einsatzgebiete sind zulässig, wenn in ihnen die Fertigkeiten, Kenntnisse und Fähigkeiten nach diesem Abschnitt vermittelt werden; Abschnitt F Weitere berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten in der Fachrichtung Spezialreitweisen:
+
+1. Beurteilung von Pferden in einer Spezialreitweise,
+
+2. Grunderziehung und -ausbildung von Pferden in einer Spezialreitweise,
+
+3. Arbeit mit Reitern und Reiterinnen in einer Spezialreitweise,
+
+4. Wettbewerbsvorbereitung und Einsatz in Prüfungen einer Spezialreitweise;
+
+die Fertigkeiten, Kenntnisse und Fähigkeiten nach diesem Abschnitt sind prozessbezogen in einem der folgenden Einsatzgebiete zu vermitteln:
+
+1. Westernreiten,
+
+2. Gangreiten;
+
+dabei wird das Einsatzgebiet vom Ausbildungsbetrieb festgelegt, andere Einsatzgebiete sind zulässig, wenn in ihnen die Fertigkeiten, Kenntnisse und Fähigkeiten nach diesem Abschnitt vermittelt werden; Abschnitt G Gemeinsame integrative Fertigkeiten, Kenntnisse und Fähigkeiten:
+
+1. Aufbau und Organisation des Ausbildungsbetriebes,
+
+2. Berufsbildung, Arbeits- und Tarifrecht,
+
+3. Sicherheit und Gesundheitsschutz bei der Arbeit,
+
+4. Umweltschutz,
+
+5. Naturschutz, ökologische Zusammenhänge, Nachhaltigkeit,
+
+6. Qualitätssichernde Maßnahmen.
 
 ### § 5 — Durchführung der Berufsausbildung
 
@@ -72,9 +148,23 @@ Die Berufsausbildung gliedert sich in gemeinsame Ausbildungsinhalte und in die A
 
 2. Pferde bewegen
 
+statt.
+
 (4) Für den Prüfungsbereich Pferdehaltung und -gesundheit bestehen folgende Vorgaben:
 
-1. Der Prüfling soll nachweisen, dass er a)Pferde identifizieren und beurteilen,b)Gesundheits- und Ernährungszustand von Pferden beurteilen,c)Futtermittel auswählen, Qualität beurteilen und Fütterungen durchführen,d)Haltungsbedingungen beurteilen,e)Pferde pflegen und versorgenund dabei Gesichtspunkte des Tierschutzes, der Sicherheit und des Gesundheitsschutzes bei der Arbeit beachten sowie Arbeitsabläufe planen, durchführen, kontrollieren und die wesentlichen fachlichen Zusammenhänge aufzeigen sowie seine Vorgehensweise begründen kann; Pferde identifizieren und beurteilen, Gesundheits- und Ernährungszustand von Pferden beurteilen, Futtermittel auswählen, Qualität beurteilen und Fütterungen durchführen, Haltungsbedingungen beurteilen, Pferde pflegen und versorgen
+1. Der Prüfling soll nachweisen, dass er
+
+a) Pferde identifizieren und beurteilen,
+
+b) Gesundheits- und Ernährungszustand von Pferden beurteilen,
+
+c) Futtermittel auswählen, Qualität beurteilen und Fütterungen durchführen,
+
+d) Haltungsbedingungen beurteilen,
+
+e) Pferde pflegen und versorgen
+
+und dabei Gesichtspunkte des Tierschutzes, der Sicherheit und des Gesundheitsschutzes bei der Arbeit beachten sowie Arbeitsabläufe planen, durchführen, kontrollieren und die wesentlichen fachlichen Zusammenhänge aufzeigen sowie seine Vorgehensweise begründen kann;
 
 2. der Prüfling soll eine Arbeitsaufgabe durchführen, hierüber ein auftragsbezogenes Fachgespräch führen und berufstypische Aufgaben schriftlich bearbeiten;
 
@@ -82,7 +172,17 @@ Die Berufsausbildung gliedert sich in gemeinsame Ausbildungsinhalte und in die A
 
 (5) Für den Prüfungsbereich Pferde bewegen bestehen folgende Vorgaben:
 
-1. Der Prüfling soll nachweisen, dass er a)mit Pferden umgehen,b)Pferde ausrüsten,c)Pferde vorstellen,d)grundlegende Erziehung und Ausbildung von Pferden erläuternund dabei fachliche Regelwerke umsetzen, Arbeiten kontrollieren und dokumentieren, betriebliche Rahmenbedingungen, Gesichtspunkte des Tierschutzes, der Sicherheit und des Gesundheitsschutzes bei der Arbeit sowie der Qualitätssicherung beachten, Maßnahmen zur Wirtschaftlichkeit ergreifen, die wesentlichen fachlichen Zusammenhänge aufzeigen sowie seine Vorgehensweise begründen kann; mit Pferden umgehen, Pferde ausrüsten, Pferde vorstellen, grundlegende Erziehung und Ausbildung von Pferden erläutern
+1. Der Prüfling soll nachweisen, dass er
+
+a) mit Pferden umgehen,
+
+b) Pferde ausrüsten,
+
+c) Pferde vorstellen,
+
+d) grundlegende Erziehung und Ausbildung von Pferden erläutern
+
+und dabei fachliche Regelwerke umsetzen, Arbeiten kontrollieren und dokumentieren, betriebliche Rahmenbedingungen, Gesichtspunkte des Tierschutzes, der Sicherheit und des Gesundheitsschutzes bei der Arbeit sowie der Qualitätssicherung beachten, Maßnahmen zur Wirtschaftlichkeit ergreifen, die wesentlichen fachlichen Zusammenhänge aufzeigen sowie seine Vorgehensweise begründen kann;
 
 2. der Prüfling soll eine Arbeitsaufgabe durchführen und hierüber ein auftragsbezogenes Fachgespräch führen;
 
@@ -108,9 +208,25 @@ Die Berufsausbildung gliedert sich in gemeinsame Ausbildungsinhalte und in die A
 
 (4) Für den Prüfungsbereich Kundenberatung und -ausbildung bestehen folgende Vorgaben:
 
-1. Der Prüfling soll nachweisen, dass er a)Ausbildungsmaßnahmen planen, durchführen und kontrollieren,b)Kunden beraten und unterstützen,c)mit Kunden kommunizierenund dabei Kundenwünsche berücksichtigen, betrieblichen Rahmenbedingungen, Gesichtspunkte der Gesundheitsvorsorge bei Pferden, des Tierschutzes, der Sicherheit und des Gesundheitsschutzes bei der Arbeit beachten, Maßnahmen zur Wirtschaftlichkeit ergreifen, die wesentlichen fachlichen Zusammenhänge aufzeigen und seine Vorgehensweise begründen kann; Ausbildungsmaßnahmen planen, durchführen und kontrollieren, Kunden beraten und unterstützen, mit Kunden kommunizieren
+1. Der Prüfling soll nachweisen, dass er
 
-2. für den Nachweis nach Nummer 1 ist eines der folgenden Gebiete auszuwählen: a)Umgang mit Pferden,b)Grunderziehung und Bodenarbeit von Pferden,c)Verladen und Transportieren von Pferden,d)Gesundheitsvorsorge und Notfälle bei Pferden; Umgang mit Pferden, Grunderziehung und Bodenarbeit von Pferden, Verladen und Transportieren von Pferden, Gesundheitsvorsorge und Notfälle bei Pferden;
+a) Ausbildungsmaßnahmen planen, durchführen und kontrollieren,
+
+b) Kunden beraten und unterstützen,
+
+c) mit Kunden kommunizieren
+
+und dabei Kundenwünsche berücksichtigen, betrieblichen Rahmenbedingungen, Gesichtspunkte der Gesundheitsvorsorge bei Pferden, des Tierschutzes, der Sicherheit und des Gesundheitsschutzes bei der Arbeit beachten, Maßnahmen zur Wirtschaftlichkeit ergreifen, die wesentlichen fachlichen Zusammenhänge aufzeigen und seine Vorgehensweise begründen kann;
+
+2. für den Nachweis nach Nummer 1 ist eines der folgenden Gebiete auszuwählen:
+
+a) Umgang mit Pferden,
+
+b) Grunderziehung und Bodenarbeit von Pferden,
+
+c) Verladen und Transportieren von Pferden,
+
+d) Gesundheitsvorsorge und Notfälle bei Pferden;
 
 3. der Prüfling soll eine Arbeitsaufgabe durchführen und hierüber ein auftragsbezogenes Fachgespräch führen;
 
@@ -120,7 +236,13 @@ Die Berufsausbildung gliedert sich in gemeinsame Ausbildungsinhalte und in die A
 
 1. Der Prüfling soll nachweisen, dass er Pferde bewegen und dabei Regeln des Straßenverkehrs, Gesichtspunkte des Tierschutzes, des Umweltschutzes sowie der Sicherheit und des Gesundheitsschutzes bei der Arbeit berücksichtigen kann;
 
-2. für den Nachweis nach Nummer 1 sind zwei der folgenden Gebiete auszuwählen, wobei das Gebiet nach Buchstabe a enthalten sein muss: a)Longieren von Pferden,b)ausbalanciertes Reiten von Pferden in allen Gangarten mit sicherer Hilfengebung mit Überwindung kleinerer Hindernisse und Anführen von Ausritten,c)Fahren von Pferden in verschiedenen Gangarten mit Durchfahren von Hindernissen und Durchführung von Ausfahrten; Longieren von Pferden, ausbalanciertes Reiten von Pferden in allen Gangarten mit sicherer Hilfengebung mit Überwindung kleinerer Hindernisse und Anführen von Ausritten, Fahren von Pferden in verschiedenen Gangarten mit Durchfahren von Hindernissen und Durchführung von Ausfahrten;
+2. für den Nachweis nach Nummer 1 sind zwei der folgenden Gebiete auszuwählen, wobei das Gebiet nach Buchstabe a enthalten sein muss:
+
+a) Longieren von Pferden,
+
+b) ausbalanciertes Reiten von Pferden in allen Gangarten mit sicherer Hilfengebung mit Überwindung kleinerer Hindernisse und Anführen von Ausritten,
+
+c) Fahren von Pferden in verschiedenen Gangarten mit Durchfahren von Hindernissen und Durchführung von Ausfahrten;
 
 3. der Prüfling soll eine Arbeitsaufgabe durchführen und hierüber ein auftragsbezogenes Fachgespräch führen;
 
@@ -130,7 +252,19 @@ Die Berufsausbildung gliedert sich in gemeinsame Ausbildungsinhalte und in die A
 
 1. Der Prüfling soll nachweisen, dass er Pferde halten sowie diese versorgen und dabei Arbeitsmittel und -abläufe festlegen, Informationen beschaffen und auswerten, Arbeitszusammenhänge erkennen, Arbeiten kontrollieren und dokumentieren, betriebliche Rahmenbedingungen, Gesichtspunkte der Nachhaltigkeit und des Tierschutzes, der Sicherheit und des Gesundheitsschutzes bei der Arbeit beachten sowie Maßnahmen zur Wirtschaftlichkeit und Qualitätssicherung ergreifen, die wesentlichen fachlichen Zusammenhänge aufzeigen und seine Vorgehensweise begründen kann;
 
-2. für den Nachweis nach Nummer 1 sind zwei der folgenden Gebiete auszuwählen: a)Planung, Durchführung und Beurteilung der Pferdefütterung,b)Beurteilung und Verbesserung von Stallhaltungssystemen und Stallklima,c)Gefährdungsbeurteilung,d)Beurteilung des Gesundheitszustandes von Pferden,e)Durchführung von Sofortmaßnahmen, Erster Hilfe und Erstellung von Vorsorgeplänen für Pferde,f)Beurteilung des Hufzustandes einschließlich des Beschlages sowie der Stellung der Extremitäten; Planung, Durchführung und Beurteilung der Pferdefütterung, Beurteilung und Verbesserung von Stallhaltungssystemen und Stallklima, Gefährdungsbeurteilung, Beurteilung des Gesundheitszustandes von Pferden, Durchführung von Sofortmaßnahmen, Erster Hilfe und Erstellung von Vorsorgeplänen für Pferde, Beurteilung des Hufzustandes einschließlich des Beschlages sowie der Stellung der Extremitäten;
+2. für den Nachweis nach Nummer 1 sind zwei der folgenden Gebiete auszuwählen:
+
+a) Planung, Durchführung und Beurteilung der Pferdefütterung,
+
+b) Beurteilung und Verbesserung von Stallhaltungssystemen und Stallklima,
+
+c) Gefährdungsbeurteilung,
+
+d) Beurteilung des Gesundheitszustandes von Pferden,
+
+e) Durchführung von Sofortmaßnahmen, Erster Hilfe und Erstellung von Vorsorgeplänen für Pferde,
+
+f) Beurteilung des Hufzustandes einschließlich des Beschlages sowie der Stellung der Extremitäten;
 
 3. der Prüfling soll eine Arbeitsaufgabe durchführen und hierüber ein auftragsbezogenes Fachgespräch führen;
 
@@ -138,9 +272,31 @@ Die Berufsausbildung gliedert sich in gemeinsame Ausbildungsinhalte und in die A
 
 (7) Für den Prüfungsbereich Betriebsorganisation bestehen folgende Vorgaben:
 
-1. Der Prüfling soll nachweisen, dass er a)Betriebsabläufe planen und umsetzen,b)Preise kalkulieren,c)Verfahren zur Qualitätssicherung einsetzen,d)Arbeitsabläufe dokumentierenund dabei Maßnahmen zum Umweltschutz, zur Nachhaltigkeit, zum Tierschutz, zur Wirtschaftlichkeit und zur Kundenorientierung sowie berufsspezifische rechtliche Regelungen berücksichtigen kann; Betriebsabläufe planen und umsetzen, Preise kalkulieren, Verfahren zur Qualitätssicherung einsetzen, Arbeitsabläufe dokumentieren
+1. Der Prüfling soll nachweisen, dass er
 
-2. für den Nachweis nach Nummer 1 sind zwei der folgenden Gebiete auszuwählen: a)Planung von Pferdezaunanlagen,b)Bewirtschaftung von Pferdeweiden,c)Bewirtschaftung von Stallanlagen,d)Bedarf, Auswahl, Beschaffung und Lagerung von Futtermitteln,e)Planung von Reit- und Auslaufböden sowie Reitwegen,f)Durchführung von Dienstleistungen; Planung von Pferdezaunanlagen, Bewirtschaftung von Pferdeweiden, Bewirtschaftung von Stallanlagen, Bedarf, Auswahl, Beschaffung und Lagerung von Futtermitteln, Planung von Reit- und Auslaufböden sowie Reitwegen, Durchführung von Dienstleistungen;
+a) Betriebsabläufe planen und umsetzen,
+
+b) Preise kalkulieren,
+
+c) Verfahren zur Qualitätssicherung einsetzen,
+
+d) Arbeitsabläufe dokumentieren
+
+und dabei Maßnahmen zum Umweltschutz, zur Nachhaltigkeit, zum Tierschutz, zur Wirtschaftlichkeit und zur Kundenorientierung sowie berufsspezifische rechtliche Regelungen berücksichtigen kann;
+
+2. für den Nachweis nach Nummer 1 sind zwei der folgenden Gebiete auszuwählen:
+
+a) Planung von Pferdezaunanlagen,
+
+b) Bewirtschaftung von Pferdeweiden,
+
+c) Bewirtschaftung von Stallanlagen,
+
+d) Bedarf, Auswahl, Beschaffung und Lagerung von Futtermitteln,
+
+e) Planung von Reit- und Auslaufböden sowie Reitwegen,
+
+f) Durchführung von Dienstleistungen;
 
 3. der Prüfling soll berufstypische Aufgaben schriftlich bearbeiten;
 
@@ -154,6 +310,15 @@ Die Berufsausbildung gliedert sich in gemeinsame Ausbildungsinhalte und in die A
 
 3. die Prüfungszeit beträgt 45 Minuten.
 
+(9) Die einzelnen Prüfungsbereiche sind wie folgt zu gewichten:
+
+| 1. | Prüfungsbereich Kundenberatung und -ausbildung | 20 Prozent, |
+| --- | --- | --- |
+| 2. | Prüfungsbereich Bewegen von Pferden | 20 Prozent, |
+| 3. | Prüfungsbereich Haltung und Versorgung von Pferden | 20 Prozent, |
+| 4. | Prüfungsbereich Betriebsorganisation | 30 Prozent, |
+| 5. | Prüfungsbereich Wirtschafts- und Sozialkunde | 10 Prozent. |
+
 (10) Die Abschlussprüfung ist bestanden, wenn die Leistungen
 
 1. im Gesamtergebnis mit mindestens „ausreichend“,
@@ -163,6 +328,8 @@ Die Berufsausbildung gliedert sich in gemeinsame Ausbildungsinhalte und in die A
 3. in mindestens drei der übrigen Prüfungsbereiche mit mindestens „ausreichend“,
 
 4. in keinem Prüfungsbereich mit „ungenügend“
+
+bewertet worden sind.
 
 (11) Auf Antrag des Prüflings ist die Prüfung in einem der mit schlechter als „ausreichend“ bewerteten Prüfungsbereiche, in denen Prüfungsleistungen mit eigener Anforderung und Gewichtung schriftlich zu erbringen sind, durch eine mündliche Prüfung von etwa 15 Minuten zu ergänzen, wenn dies für das Bestehen der Prüfung den Ausschlag geben kann. Bei der Ermittlung des Ergebnisses für diesen Prüfungsbereich sind das bisherige Ergebnis und das Ergebnis der mündlichen Ergänzungsprüfung im Verhältnis von 2:1 zu gewichten.
 
@@ -188,7 +355,15 @@ Die Berufsausbildung gliedert sich in gemeinsame Ausbildungsinhalte und in die A
 
 1. Der Prüfling soll nachweisen, dass er Zuchtmaßnahmen im Laufe eines Fortpflanzungszyklus durchführen sowie Deck- und Abfohlregister führen und dabei gesetzliche Vorgaben und fachliche Regelwerke umsetzen, Arbeitsmittel und -abläufe festlegen, betriebliche Rahmenbedingungen, Gesichtspunkte der Qualitätssicherung, des Tierschutzes, der Sicherheit und des Gesundheitsschutzes bei der Arbeit beachten, Maßnahmen zur Wirtschaftlichkeit ergreifen, die wesentlichen fachlichen Zusammenhänge aufzeigen und seine Vorgehensweise begründen kann;
 
-2. für den Nachweis nach Nummer 1 ist mindestens eines der folgenden Gebiete auszuwählen: a)Abprobieren von Stuten,b)Durchführung von Reproduktionsmaßnahmen,c)Vorbereitung und Begleitung von Abfohlungen,d)Versorgung von Stuten und Fohlen nach der Geburt; Abprobieren von Stuten, Durchführung von Reproduktionsmaßnahmen, Vorbereitung und Begleitung von Abfohlungen, Versorgung von Stuten und Fohlen nach der Geburt;
+2. für den Nachweis nach Nummer 1 ist mindestens eines der folgenden Gebiete auszuwählen:
+
+a) Abprobieren von Stuten,
+
+b) Durchführung von Reproduktionsmaßnahmen,
+
+c) Vorbereitung und Begleitung von Abfohlungen,
+
+d) Versorgung von Stuten und Fohlen nach der Geburt;
 
 3. der Prüfling soll eine Arbeitsaufgabe durchführen und hierüber ein auftragsbezogenes Fachgespräch führen;
 
@@ -198,7 +373,17 @@ Die Berufsausbildung gliedert sich in gemeinsame Ausbildungsinhalte und in die A
 
 1. Der Prüfling soll nachweisen, dass er Zuchtpferde in einem Zuchtbetrieb halten sowie diese betreuen und dabei gesetzliche Vorgaben und fachliche Regelwerke umsetzen, Arbeitsmittel und -abläufe festlegen, Informationen beschaffen und auswerten, Arbeitszusammenhänge erkennen, Arbeiten kontrollieren und dokumentieren, betriebliche Rahmenbedingungen, Gesichtspunkte der Qualitätssicherung, der Nachhaltigkeit und des Tierschutzes, der Sicherheit und des Gesundheitsschutzes bei der Arbeit beachten sowie Maßnahmen zur Wirtschaftlichkeit ergreifen, die wesentlichen fachlichen Zusammenhänge aufzeigen und seine Vorgehensweise begründen kann;
 
-2. für den Nachweis nach Nummer 1 sind zwei der folgenden Gebiete auszuwählen: a)Beurteilung von Haltungssystemen und Zusammenstellung von Pferdegruppen,b)Planung und Durchführung leistungsgerechter Fütterung,c)Planung und Realisierung von Maßnahmen der Grünlandbewirtschaftung,d)gesundheitliche Betreuung von Zuchtpferden entsprechend der Regelwerke,e)Planung, Überwachung und Erläuterung von Pferdetransporten; Beurteilung von Haltungssystemen und Zusammenstellung von Pferdegruppen, Planung und Durchführung leistungsgerechter Fütterung, Planung und Realisierung von Maßnahmen der Grünlandbewirtschaftung, gesundheitliche Betreuung von Zuchtpferden entsprechend der Regelwerke, Planung, Überwachung und Erläuterung von Pferdetransporten;
+2. für den Nachweis nach Nummer 1 sind zwei der folgenden Gebiete auszuwählen:
+
+a) Beurteilung von Haltungssystemen und Zusammenstellung von Pferdegruppen,
+
+b) Planung und Durchführung leistungsgerechter Fütterung,
+
+c) Planung und Realisierung von Maßnahmen der Grünlandbewirtschaftung,
+
+d) gesundheitliche Betreuung von Zuchtpferden entsprechend der Regelwerke,
+
+e) Planung, Überwachung und Erläuterung von Pferdetransporten;
 
 3. der Prüfling soll eine Arbeitsaufgabe durchführen und hierüber ein auftragsbezogenes Fachgespräch führen;
 
@@ -206,7 +391,17 @@ Die Berufsausbildung gliedert sich in gemeinsame Ausbildungsinhalte und in die A
 
 (6) Für den Prüfungsbereich Vorstellen von Pferden bestehen folgende Vorgaben:
 
-1. Der Prüfling soll nachweisen, dass er a)Pferde identifizieren,b)Pferde auf Zuchtveranstaltungen vorbereiten,c)Zuchtpferde rassespezifisch präsentieren,d)Pferde beurteilen und rangierenund dabei zuchtbezogene Regelwerke und Leistungsprüfungsanforderungen umsetzen, Arbeitsmittel und -abläufe festlegen, Arbeiten kontrollieren und dokumentieren, Gesichtspunkte der Qualitätssicherung, der Nachhaltigkeit und des Tierschutzes, der Sicherheit und des Gesundheitsschutzes bei der Arbeit beachten sowie Maßnahmen zur Wirtschaftlichkeit ergreifen, die wesentlichen fachlichen Zusammenhänge aufzeigen und seine Vorgehensweise begründen kann; Pferde identifizieren, Pferde auf Zuchtveranstaltungen vorbereiten, Zuchtpferde rassespezifisch präsentieren, Pferde beurteilen und rangieren
+1. Der Prüfling soll nachweisen, dass er
+
+a) Pferde identifizieren,
+
+b) Pferde auf Zuchtveranstaltungen vorbereiten,
+
+c) Zuchtpferde rassespezifisch präsentieren,
+
+d) Pferde beurteilen und rangieren
+
+und dabei zuchtbezogene Regelwerke und Leistungsprüfungsanforderungen umsetzen, Arbeitsmittel und -abläufe festlegen, Arbeiten kontrollieren und dokumentieren, Gesichtspunkte der Qualitätssicherung, der Nachhaltigkeit und des Tierschutzes, der Sicherheit und des Gesundheitsschutzes bei der Arbeit beachten sowie Maßnahmen zur Wirtschaftlichkeit ergreifen, die wesentlichen fachlichen Zusammenhänge aufzeigen und seine Vorgehensweise begründen kann;
 
 2. der Prüfling soll eine Arbeitsaufgabe durchführen und hierüber ein auftragsbezogenes Fachgespräch führen;
 
@@ -214,7 +409,19 @@ Die Berufsausbildung gliedert sich in gemeinsame Ausbildungsinhalte und in die A
 
 (7) Für den Prüfungsbereich Planung und Organisation der Pferdezucht bestehen folgende Vorgaben:
 
-1. Der Prüfling soll nachweisen, dass er a)Vererbungsvorgänge darstellen,b)Zuchtziele und Zuchtkriterien erläutern,c)Methoden der Pferdezucht darstellen,d)Hygienemaßnahmen im Zuchtbetrieb planen und beurteilen,e)Kunden züchterisch beraten und unterstützenund dabei gesetzliche Vorgaben und fachliche Regelwerke umsetzen, Informationen beschaffen und auswerten, betriebliche Rahmenbedingungen, Gesichtspunkte der Qualitätssicherung, der Nachhaltigkeit und des Tierschutzes beachten, Maßnahmen zur Wirtschaftlichkeit und die wesentlichen fachlichen Zusammenhänge darstellen sowie Lösungen begründen kann; Vererbungsvorgänge darstellen, Zuchtziele und Zuchtkriterien erläutern, Methoden der Pferdezucht darstellen, Hygienemaßnahmen im Zuchtbetrieb planen und beurteilen, Kunden züchterisch beraten und unterstützen
+1. Der Prüfling soll nachweisen, dass er
+
+a) Vererbungsvorgänge darstellen,
+
+b) Zuchtziele und Zuchtkriterien erläutern,
+
+c) Methoden der Pferdezucht darstellen,
+
+d) Hygienemaßnahmen im Zuchtbetrieb planen und beurteilen,
+
+e) Kunden züchterisch beraten und unterstützen
+
+und dabei gesetzliche Vorgaben und fachliche Regelwerke umsetzen, Informationen beschaffen und auswerten, betriebliche Rahmenbedingungen, Gesichtspunkte der Qualitätssicherung, der Nachhaltigkeit und des Tierschutzes beachten, Maßnahmen zur Wirtschaftlichkeit und die wesentlichen fachlichen Zusammenhänge darstellen sowie Lösungen begründen kann;
 
 2. der Prüfling soll berufstypische Aufgaben schriftlich bearbeiten;
 
@@ -228,6 +435,15 @@ Die Berufsausbildung gliedert sich in gemeinsame Ausbildungsinhalte und in die A
 
 3. die Prüfungszeit beträgt 45 Minuten.
 
+(9) Die einzelnen Prüfungsbereiche sind wie folgt zu gewichten:
+
+| 1. | Prüfungsbereich Durchführung von Zuchtmaßnahmen | 20 Prozent, |
+| --- | --- | --- |
+| 2. | Prüfungsbereich Haltung und Betreuung von Zuchtpferden | 20 Prozent, |
+| 3. | Prüfungsbereich Vorstellen von Pferden | 20 Prozent, |
+| 4. | Prüfungsbereich Planung und Organisation der Pferdezucht | 30 Prozent, |
+| 5. | Prüfungsbereich Wirtschafts- und Sozialkunde | 10 Prozent. |
+
 (10) Die Abschlussprüfung ist bestanden, wenn die Leistungen
 
 1. im Gesamtergebnis mit mindestens „ausreichend“,
@@ -237,6 +453,8 @@ Die Berufsausbildung gliedert sich in gemeinsame Ausbildungsinhalte und in die A
 3. in mindestens drei der übrigen Prüfungsbereiche mit mindestens „ausreichend“ und
 
 4. in keinem Prüfungsbereich mit „ungenügend“
+
+bewertet worden sind.
 
 (11) Auf Antrag des Prüflings ist die Prüfung in einem der mit schlechter als „ausreichend“ bewerteten Prüfungsbereiche, in denen Prüfungsleistungen mit eigener Anforderung und Gewichtung schriftlich zu erbringen sind, durch eine mündliche Prüfung von etwa 15 Minuten zu ergänzen, wenn dies für das Bestehen der Prüfung den Ausschlag geben kann. Bei der Ermittlung des Ergebnisses für diesen Prüfungsbereich sind das bisherige Ergebnis und das Ergebnis der mündlichen Ergänzungsprüfung im Verhältnis von 2:1 zu gewichten.
 
@@ -260,7 +478,17 @@ Die Berufsausbildung gliedert sich in gemeinsame Ausbildungsinhalte und in die A
 
 (4) Für den Prüfungsbereich Dressurausbildung bestehen folgende Vorgaben:
 
-1. Der Prüfling soll nachweisen, dass er a)Pferde in ihrer Eignung als Reitpferd beurteilen,b)Ausrüstung von Reitpferden beurteilen,c)verschiedene Pferde dressurmäßig entsprechend der Skala der Ausbildung gymnastizieren und deren Ausbildungsstand beurteilen,d)Pferde in Dressuraufgaben bis zum Schwierigkeitsgrad der beginnenden Versammlung nach den Kriterien einer Dressurreiterprüfung auf Kandare vorstellenund dabei Gesichtspunkte der Gesundheitsvorsorge bei Pferden, des Tierschutzes, der Sicherheit und des Gesundheitsschutzes bei der Arbeit beachten, die wesentlichen fachlichen Zusammenhänge aufzeigen und seine Vorgehensweise begründen kann; Pferde in ihrer Eignung als Reitpferd beurteilen, Ausrüstung von Reitpferden beurteilen, verschiedene Pferde dressurmäßig entsprechend der Skala der Ausbildung gymnastizieren und deren Ausbildungsstand beurteilen, Pferde in Dressuraufgaben bis zum Schwierigkeitsgrad der beginnenden Versammlung nach den Kriterien einer Dressurreiterprüfung auf Kandare vorstellen
+1. Der Prüfling soll nachweisen, dass er
+
+a) Pferde in ihrer Eignung als Reitpferd beurteilen,
+
+b) Ausrüstung von Reitpferden beurteilen,
+
+c) verschiedene Pferde dressurmäßig entsprechend der Skala der Ausbildung gymnastizieren und deren Ausbildungsstand beurteilen,
+
+d) Pferde in Dressuraufgaben bis zum Schwierigkeitsgrad der beginnenden Versammlung nach den Kriterien einer Dressurreiterprüfung auf Kandare vorstellen
+
+und dabei Gesichtspunkte der Gesundheitsvorsorge bei Pferden, des Tierschutzes, der Sicherheit und des Gesundheitsschutzes bei der Arbeit beachten, die wesentlichen fachlichen Zusammenhänge aufzeigen und seine Vorgehensweise begründen kann;
 
 2. der Prüfling soll eine Arbeitsaufgabe durchführen und hierüber ein auftragsbezogenes Fachgespräch führen;
 
@@ -268,7 +496,17 @@ Die Berufsausbildung gliedert sich in gemeinsame Ausbildungsinhalte und in die A
 
 (5) Für den Prüfungsbereich Springausbildung bestehen folgende Vorgaben:
 
-1. Der Prüfling soll nachweisen, dass er a)Pferde in ihrer Eignung als Springpferd beurteilen,b)Ausrüstung von Springpferden beurteilen,c)Pferde über Sprünge und Hindernisreihen nach der Skala der Ausbildung gymnastizieren und deren Ausbildungsstand beurteilen,d)Pferde in Springparcours bis zum Schwierigkeitsgrad von 1,20 Meter Höhe nach den Kriterien einer Standardstilspringprüfung vorstellenund dabei Gesichtspunkte der Gesundheitsvorsorge bei Pferden, des Tierschutzes, der Sicherheit und des Gesundheitsschutzes bei der Arbeit beachten, die wesentlichen fachlichen Zusammenhänge aufzeigen und seine Vorgehensweise begründen kann; Pferde in ihrer Eignung als Springpferd beurteilen, Ausrüstung von Springpferden beurteilen, Pferde über Sprünge und Hindernisreihen nach der Skala der Ausbildung gymnastizieren und deren Ausbildungsstand beurteilen, Pferde in Springparcours bis zum Schwierigkeitsgrad von 1,20 Meter Höhe nach den Kriterien einer Standardstilspringprüfung vorstellen
+1. Der Prüfling soll nachweisen, dass er
+
+a) Pferde in ihrer Eignung als Springpferd beurteilen,
+
+b) Ausrüstung von Springpferden beurteilen,
+
+c) Pferde über Sprünge und Hindernisreihen nach der Skala der Ausbildung gymnastizieren und deren Ausbildungsstand beurteilen,
+
+d) Pferde in Springparcours bis zum Schwierigkeitsgrad von 1,20 Meter Höhe nach den Kriterien einer Standardstilspringprüfung vorstellen
+
+und dabei Gesichtspunkte der Gesundheitsvorsorge bei Pferden, des Tierschutzes, der Sicherheit und des Gesundheitsschutzes bei der Arbeit beachten, die wesentlichen fachlichen Zusammenhänge aufzeigen und seine Vorgehensweise begründen kann;
 
 2. der Prüfling soll eine Arbeitsaufgabe durchführen und hierüber ein auftragsbezogenes Fachgespräch führen;
 
@@ -276,7 +514,15 @@ Die Berufsausbildung gliedert sich in gemeinsame Ausbildungsinhalte und in die A
 
 (6) Für den Prüfungsbereich Ausbildung von Reitern und Reiterinnen bestehen folgende Vorgaben:
 
-1. Der Prüfling soll nachweisen, dass er a)den Ausbildungsstand von Reitern und Reiterinnen analysieren sowie deren Ausbildungswege planen und korrigieren,b)Reiter und Reiterinnen in dressurmäßigen Trainingseinheiten bis zum Schwierigkeitsgrad der beginnenden Versammlung unterrichten,c)Reiter und Reiterinnen in springgymnastischen Trainingseinheiten bis zum Schwierigkeitsgrad von 1,20 Meter Höhe unterrichtenund dabei fachliche Regelwerke umsetzen, Trainingsmittel und -abläufe festlegen, Arbeiten kontrollieren und dokumentieren, betriebliche Rahmenbedingungen, Gesichtspunkte der Qualitätssicherung, des Tierschutzes, der Sicherheit und des Gesundheitsschutzes bei der Arbeit beachten, Maßnahmen zur Wirtschaftlichkeit ergreifen, die wesentlichen fachlichen Zusammenhänge aufzeigen und seine Vorgehensweise begründen kann; den Ausbildungsstand von Reitern und Reiterinnen analysieren sowie deren Ausbildungswege planen und korrigieren, Reiter und Reiterinnen in dressurmäßigen Trainingseinheiten bis zum Schwierigkeitsgrad der beginnenden Versammlung unterrichten, Reiter und Reiterinnen in springgymnastischen Trainingseinheiten bis zum Schwierigkeitsgrad von 1,20 Meter Höhe unterrichten
+1. Der Prüfling soll nachweisen, dass er
+
+a) den Ausbildungsstand von Reitern und Reiterinnen analysieren sowie deren Ausbildungswege planen und korrigieren,
+
+b) Reiter und Reiterinnen in dressurmäßigen Trainingseinheiten bis zum Schwierigkeitsgrad der beginnenden Versammlung unterrichten,
+
+c) Reiter und Reiterinnen in springgymnastischen Trainingseinheiten bis zum Schwierigkeitsgrad von 1,20 Meter Höhe unterrichten
+
+und dabei fachliche Regelwerke umsetzen, Trainingsmittel und -abläufe festlegen, Arbeiten kontrollieren und dokumentieren, betriebliche Rahmenbedingungen, Gesichtspunkte der Qualitätssicherung, des Tierschutzes, der Sicherheit und des Gesundheitsschutzes bei der Arbeit beachten, Maßnahmen zur Wirtschaftlichkeit ergreifen, die wesentlichen fachlichen Zusammenhänge aufzeigen und seine Vorgehensweise begründen kann;
 
 2. der Prüfling soll eine Arbeitsaufgabe durchführen und hierüber ein auftragsbezogenes Fachgespräch führen;
 
@@ -284,9 +530,27 @@ Die Berufsausbildung gliedert sich in gemeinsame Ausbildungsinhalte und in die A
 
 (7) Für den Prüfungsbereich Pferdegesundheit, Reit- und Sportlehre bestehen folgende Vorgaben:
 
-1. Der Prüfling soll nachweisen, dass er a)Pferde betreuen und gesunderhalten,b)Pferde, Reiter und Reiterinnen ausbilden sowie trainierenund dabei den Tierschutz, wirtschaftliche, technische und organisatorische Aspekte sowie rechtliche Vorgaben beachten kann; Pferde betreuen und gesunderhalten, Pferde, Reiter und Reiterinnen ausbilden sowie trainieren
+1. Der Prüfling soll nachweisen, dass er
 
-2. für den Nachweis nach Nummer 1 sind zwei der folgenden Gebiete auszuwählen, wobei eines der Gebiete nach den Buchstaben a bis c sowie eines nach den Buchstaben d bis f auszuwählen ist: a)Planung und Beurteilung leistungsgerechter Haltung von Pferden,b)Darstellung von Kriterien der Pferdefütterung, Auswahl von Futtermitteln sowie Berechnung und Beurteilung leistungsgerechter Futterrationen,c)Planung und Beurteilung von Maßnahmen zur gesundheitlichen Betreuung von Pferden,d)Planung und Beurteilung der Ausbildung, des Trainings und des Einsatzes von Pferden,e)Planung und Beurteilung der Ausbildung und des Trainings von Reitern und Reiterinnen unter Berücksichtigung von Bewegungs- und Trainingslehre,f)Planung und Beurteilung von Wettkampfvorbereitung und Transport von Pferden; Planung und Beurteilung leistungsgerechter Haltung von Pferden, Darstellung von Kriterien der Pferdefütterung, Auswahl von Futtermitteln sowie Berechnung und Beurteilung leistungsgerechter Futterrationen, Planung und Beurteilung von Maßnahmen zur gesundheitlichen Betreuung von Pferden, Planung und Beurteilung der Ausbildung, des Trainings und des Einsatzes von Pferden, Planung und Beurteilung der Ausbildung und des Trainings von Reitern und Reiterinnen unter Berücksichtigung von Bewegungs- und Trainingslehre, Planung und Beurteilung von Wettkampfvorbereitung und Transport von Pferden;
+a) Pferde betreuen und gesunderhalten,
+
+b) Pferde, Reiter und Reiterinnen ausbilden sowie trainieren
+
+und dabei den Tierschutz, wirtschaftliche, technische und organisatorische Aspekte sowie rechtliche Vorgaben beachten kann;
+
+2. für den Nachweis nach Nummer 1 sind zwei der folgenden Gebiete auszuwählen, wobei eines der Gebiete nach den Buchstaben a bis c sowie eines nach den Buchstaben d bis f auszuwählen ist:
+
+a) Planung und Beurteilung leistungsgerechter Haltung von Pferden,
+
+b) Darstellung von Kriterien der Pferdefütterung, Auswahl von Futtermitteln sowie Berechnung und Beurteilung leistungsgerechter Futterrationen,
+
+c) Planung und Beurteilung von Maßnahmen zur gesundheitlichen Betreuung von Pferden,
+
+d) Planung und Beurteilung der Ausbildung, des Trainings und des Einsatzes von Pferden,
+
+e) Planung und Beurteilung der Ausbildung und des Trainings von Reitern und Reiterinnen unter Berücksichtigung von Bewegungs- und Trainingslehre,
+
+f) Planung und Beurteilung von Wettkampfvorbereitung und Transport von Pferden;
 
 3. der Prüfling soll berufstypische Aufgaben schriftlich bearbeiten;
 
@@ -300,6 +564,15 @@ Die Berufsausbildung gliedert sich in gemeinsame Ausbildungsinhalte und in die A
 
 3. die Prüfungszeit beträgt 45 Minuten.
 
+(9) Die einzelnen Prüfungsbereiche sind wie folgt zu gewichten:
+
+| 1. | Prüfungsbereich Dressurausbildung | 20 Prozent, |
+| --- | --- | --- |
+| 2. | Prüfungsbereich Springausbildung | 20 Prozent, |
+| 3. | Prüfungsbereich Ausbildung von Reitern und Reiterinnen | 20 Prozent, |
+| 4. | Prüfungsbereich Pferdegesundheit, Reit- und Sportlehre | 30 Prozent, |
+| 5. | Prüfungsbereich Wirtschafts- und Sozialkunde | 10 Prozent. |
+
 (10) Die Abschlussprüfung ist bestanden, wenn die Leistungen
 
 1. im Gesamtergebnis mit mindestens „ausreichend“,
@@ -309,6 +582,8 @@ Die Berufsausbildung gliedert sich in gemeinsame Ausbildungsinhalte und in die A
 3. in mindestens drei der übrigen Prüfungsbereiche mit mindestens „ausreichend“ und
 
 4. in keinem Prüfungsbereich mit „ungenügend“
+
+bewertet worden sind.
 
 (11) Auf Antrag des Prüflings ist die Prüfung in einem der mit schlechter als „ausreichend“ bewerteten Prüfungsbereiche, in denen Prüfungsleistungen mit eigener Anforderung und Gewichtung schriftlich zu erbringen sind, durch eine mündliche Prüfung von etwa 15 Minuten zu ergänzen, wenn dies für das Bestehen der Prüfung den Ausschlag geben kann. Bei der Ermittlung des Ergebnisses für diesen Prüfungsbereich sind das bisherige Ergebnis und das Ergebnis der mündlichen Ergänzungsprüfung im Verhältnis von 2:1 zu gewichten.
 
@@ -334,7 +609,17 @@ Die Berufsausbildung gliedert sich in gemeinsame Ausbildungsinhalte und in die A
 
 1. Der Prüfling soll nachweisen, dass er Rennpferde halten sowie gesunderhalten und dabei fachliche Regelwerke umsetzen, betriebliche Rahmenbedingungen, Gesichtspunkte der Nachhaltigkeit, des Tierschutzes, der Sicherheit und des Gesundheitsschutzes bei der Arbeit beachten, Maßnahmen zur Wirtschaftlichkeit ergreifen, die wesentlichen fachlichen Zusammenhänge aufzeigen und seine Vorgehensweise begründen kann;
 
-2. für den Nachweis nach Nummer 1 sind zwei der folgenden Gebiete auszuwählen: a)Beurteilung von Haltungsbedingungen in Trainingsställen,b)Beurteilung des Gesundheitszustandes von Pferden und Einleitung von Maßnahmen,c)Beurteilung von Futtermitteln, Zusammenstellung leistungsgerechter Futterrationen und Durchführung der Fütterung,d)Beurteilung des Hufbeschlags von Rennpferden für Training und Rennen sowie Einleitung von Maßnahmen,e)Beurteilung der Eignung von Ausrüstungsgegenständen für Pferde; Beurteilung von Haltungsbedingungen in Trainingsställen, Beurteilung des Gesundheitszustandes von Pferden und Einleitung von Maßnahmen, Beurteilung von Futtermitteln, Zusammenstellung leistungsgerechter Futterrationen und Durchführung der Fütterung, Beurteilung des Hufbeschlags von Rennpferden für Training und Rennen sowie Einleitung von Maßnahmen, Beurteilung der Eignung von Ausrüstungsgegenständen für Pferde;
+2. für den Nachweis nach Nummer 1 sind zwei der folgenden Gebiete auszuwählen:
+
+a) Beurteilung von Haltungsbedingungen in Trainingsställen,
+
+b) Beurteilung des Gesundheitszustandes von Pferden und Einleitung von Maßnahmen,
+
+c) Beurteilung von Futtermitteln, Zusammenstellung leistungsgerechter Futterrationen und Durchführung der Fütterung,
+
+d) Beurteilung des Hufbeschlags von Rennpferden für Training und Rennen sowie Einleitung von Maßnahmen,
+
+e) Beurteilung der Eignung von Ausrüstungsgegenständen für Pferde;
 
 3. der Prüfling soll eine Arbeitsaufgabe durchführen und hierüber ein auftragsbezogenes Fachgespräch führen; bei der Aufgabenstellung ist das nach § 4 Absatz 2 Abschnitt E festgelegte Einsatzgebiet zu Grunde zu legen;
 
@@ -342,7 +627,15 @@ Die Berufsausbildung gliedert sich in gemeinsame Ausbildungsinhalte und in die A
 
 (5) Für den Prüfungsbereich Training von Rennpferden bestehen folgende Vorgaben:
 
-1. Der Prüfling soll nachweisen, dass er a)Ausrüstung entsprechend der Trainingsorder zusammenstellen und einsetzen,b)zu trainierende Pferde entsprechend der Trainingsorder reiten oder fahren,c)Trainingsverläufe und -methoden analysieren und Leistungsfähigkeit von Rennpferden beurteilenund dabei Gesichtspunkte der Gesundheitsvorsorge bei Pferden, des Tierschutzes, der Sicherheit und des Gesundheitsschutzes bei der Arbeit beachten, die wesentlichen fachlichen Zusammenhänge aufzeigen und seine Vorgehensweise begründen kann; Ausrüstung entsprechend der Trainingsorder zusammenstellen und einsetzen, zu trainierende Pferde entsprechend der Trainingsorder reiten oder fahren, Trainingsverläufe und -methoden analysieren und Leistungsfähigkeit von Rennpferden beurteilen
+1. Der Prüfling soll nachweisen, dass er
+
+a) Ausrüstung entsprechend der Trainingsorder zusammenstellen und einsetzen,
+
+b) zu trainierende Pferde entsprechend der Trainingsorder reiten oder fahren,
+
+c) Trainingsverläufe und -methoden analysieren und Leistungsfähigkeit von Rennpferden beurteilen
+
+und dabei Gesichtspunkte der Gesundheitsvorsorge bei Pferden, des Tierschutzes, der Sicherheit und des Gesundheitsschutzes bei der Arbeit beachten, die wesentlichen fachlichen Zusammenhänge aufzeigen und seine Vorgehensweise begründen kann;
 
 2. der Prüfling soll eine Arbeitsaufgabe durchführen und hierüber ein auftragsbezogenes Fachgespräch führen; bei der Aufgabenstellung ist das nach § 4 Absatz 2 Abschnitt E festgelegte Einsatzgebiet zu Grunde zu legen;
 
@@ -350,7 +643,17 @@ Die Berufsausbildung gliedert sich in gemeinsame Ausbildungsinhalte und in die A
 
 (6) Für den Prüfungsbereich Leistungsvermögen von Rennpferden bestehen folgende Vorgaben:
 
-1. Der Prüfling soll nachweisen, dass er a)Pferderassen im Hinblick auf ihre Eignung für Renneinsätze,b)die Leistungsfähigkeit von Rennpferden anhand von Pedigrees,c)die Leistungsfähigkeit anhand von Trainingsverläufen undd)die Leistungsfähigkeit anhand von Rennergebnissenbeurteilen und dieses darstellen kann; Pferderassen im Hinblick auf ihre Eignung für Renneinsätze, die Leistungsfähigkeit von Rennpferden anhand von Pedigrees, die Leistungsfähigkeit anhand von Trainingsverläufen und die Leistungsfähigkeit anhand von Rennergebnissen
+1. Der Prüfling soll nachweisen, dass er
+
+a) Pferderassen im Hinblick auf ihre Eignung für Renneinsätze,
+
+b) die Leistungsfähigkeit von Rennpferden anhand von Pedigrees,
+
+c) die Leistungsfähigkeit anhand von Trainingsverläufen und
+
+d) die Leistungsfähigkeit anhand von Rennergebnissen
+
+beurteilen und dieses darstellen kann;
 
 2. der Prüfling soll eine Arbeitsaufgabe durchführen und hierüber ein auftragsbezogenes Fachgespräch führen; bei der Aufgabenstellung ist das nach § 4 Absatz 2 Abschnitt E festgelegte Einsatzgebiet zu Grunde zu legen;
 
@@ -358,7 +661,21 @@ Die Berufsausbildung gliedert sich in gemeinsame Ausbildungsinhalte und in die A
 
 (7) Für den Prüfungsbereich Planung von Renneinsätzen bestehen folgende Vorgaben:
 
-1. Der Prüfling soll nachweisen, dass er a)die einschlägigen Regelwerke anwenden,b)Rennen für Pferde auswählen,c)Impf- und Entwurmungspläne unter Berücksichtigung von Renneinsätzen aufstellen,d)Startberechtigungen und Zulassung unter Zugrundelegung von Ausschreibungen prüfen,e)Renneinsätze und Transport von Pferden planen und beurteilen,f)Ernährungs- und Trainingspläne für Rennreiter und Rennreiterinnen sowie Rennfahrer und Rennfahrerinnen aufstellen und begründen sowie Maßnahmen zur gesunden Ernährung und Erhaltung der körperlichen Fitness erläuternkann; die einschlägigen Regelwerke anwenden, Rennen für Pferde auswählen, Impf- und Entwurmungspläne unter Berücksichtigung von Renneinsätzen aufstellen, Startberechtigungen und Zulassung unter Zugrundelegung von Ausschreibungen prüfen, Renneinsätze und Transport von Pferden planen und beurteilen, Ernährungs- und Trainingspläne für Rennreiter und Rennreiterinnen sowie Rennfahrer und Rennfahrerinnen aufstellen und begründen sowie Maßnahmen zur gesunden Ernährung und Erhaltung der körperlichen Fitness erläutern
+1. Der Prüfling soll nachweisen, dass er
+
+a) die einschlägigen Regelwerke anwenden,
+
+b) Rennen für Pferde auswählen,
+
+c) Impf- und Entwurmungspläne unter Berücksichtigung von Renneinsätzen aufstellen,
+
+d) Startberechtigungen und Zulassung unter Zugrundelegung von Ausschreibungen prüfen,
+
+e) Renneinsätze und Transport von Pferden planen und beurteilen,
+
+f) Ernährungs- und Trainingspläne für Rennreiter und Rennreiterinnen sowie Rennfahrer und Rennfahrerinnen aufstellen und begründen sowie Maßnahmen zur gesunden Ernährung und Erhaltung der körperlichen Fitness erläutern
+
+kann;
 
 2. der Prüfling soll berufstypische Aufgaben schriftlich bearbeiten;
 
@@ -372,6 +689,15 @@ Die Berufsausbildung gliedert sich in gemeinsame Ausbildungsinhalte und in die A
 
 3. die Prüfungszeit beträgt 45 Minuten.
 
+(9) Die einzelnen Prüfungsbereiche sind wie folgt zu gewichten:
+
+| 1. | Prüfungsbereich Gesundheit von Rennpferden | 20 Prozent, |
+| --- | --- | --- |
+| 2. | Prüfungsbereich Training von Rennpferden | 20 Prozent, |
+| 3. | Prüfungsbereich Leistungsvermögen von Rennpferden | 20 Prozent, |
+| 4. | Prüfungsbereich Planung von Renneinsätzen | 30 Prozent, |
+| 5. | Prüfungsbereich Wirtschafts- und Sozialkunde | 10 Prozent. |
+
 (10) Die Abschlussprüfung ist bestanden, wenn die Leistungen
 
 1. im Gesamtergebnis mit mindestens „ausreichend“,
@@ -381,6 +707,8 @@ Die Berufsausbildung gliedert sich in gemeinsame Ausbildungsinhalte und in die A
 3. in mindestens drei der übrigen Prüfungsbereiche mit mindestens „ausreichend“ und
 
 4. in keinem Prüfungsbereich mit „ungenügend“
+
+bewertet worden sind.
 
 (11) Auf Antrag des Prüflings ist die Prüfung in einem der mit schlechter als „ausreichend“ bewerteten Prüfungsbereiche, in denen Prüfungsleistungen mit eigener Anforderung und Gewichtung schriftlich zu erbringen sind, durch eine mündliche Prüfung von etwa 15 Minuten zu ergänzen, wenn dies für das Bestehen der Prüfung den Ausschlag geben kann. Bei der Ermittlung des Ergebnisses für diesen Prüfungsbereich sind das bisherige Ergebnis und das Ergebnis der mündlichen Ergänzungsprüfung im Verhältnis von 2:1 zu gewichten.
 
@@ -406,7 +734,15 @@ Die Berufsausbildung gliedert sich in gemeinsame Ausbildungsinhalte und in die A
 
 1. Der Prüfling soll nachweisen, dass er Pferde halten, diese gesunderhalten und dabei Arbeitsmittel und -abläufe festlegen, Informationen beschaffen und auswerten, Arbeitszusammenhänge erkennen, Arbeiten kontrollieren und dokumentieren, betriebliche Rahmenbedingungen, Gesichtspunkte der Nachhaltigkeit und des Tierschutzes, der Sicherheit und des Gesundheitsschutzes bei der Arbeit beachten sowie Maßnahmen zur Wirtschaftlichkeit und Qualitätssicherung ergreifen, die wesentlichen fachlichen Zusammenhänge aufzeigen und seine Vorgehensweise begründen kann;
 
-2. für den Nachweis nach Nummer 1 sind höchstens zwei der folgenden Gebiete auszuwählen: a)Beurteilung von Pferdehaltungen,b)Beurteilung des Gesundheitszustandes von Pferden,c)Beurteilung von Futtermitteln, Zusammenstellung leistungsgerechter Futterrationen und Durchführung von Fütterungen,d)Planung und Vorbereitung von Pferdetransporten und Verladen von Pferden; Beurteilung von Pferdehaltungen, Beurteilung des Gesundheitszustandes von Pferden, Beurteilung von Futtermitteln, Zusammenstellung leistungsgerechter Futterrationen und Durchführung von Fütterungen, Planung und Vorbereitung von Pferdetransporten und Verladen von Pferden;
+2. für den Nachweis nach Nummer 1 sind höchstens zwei der folgenden Gebiete auszuwählen:
+
+a) Beurteilung von Pferdehaltungen,
+
+b) Beurteilung des Gesundheitszustandes von Pferden,
+
+c) Beurteilung von Futtermitteln, Zusammenstellung leistungsgerechter Futterrationen und Durchführung von Fütterungen,
+
+d) Planung und Vorbereitung von Pferdetransporten und Verladen von Pferden;
 
 3. der Prüfling soll eine Arbeitsaufgabe durchführen und hierüber ein auftragsbezogenes Fachgespräch führen; bei der Aufgabenstellung ist das nach § 4 Absatz 2 Abschnitt F festgelegte Einsatzgebiet zu Grunde zu legen;
 
@@ -414,7 +750,17 @@ Die Berufsausbildung gliedert sich in gemeinsame Ausbildungsinhalte und in die A
 
 (5) Für den Prüfungsbereich Ausbildung von Pferden bestehen folgende Vorgaben:
 
-1. Der Prüfling soll nachweisen, dass er a)spezielle Ausrüstung und Hilfsmittel auswählen und einsetzen,b)verschiedene Pferde gymnastizieren und ausbilden,c)Eignung von verschiedenen Pferden beurteilen, Ausbildungsstand und Trainingsmöglichkeiten vorstellen,d)Pferde an der Hand und in Kerndisziplinen unter dem Sattel arbeiten sowie taktrein, losgelassen, an den Hilfen und in Balance vorstellenund dabei fachliche Regelwerke umsetzen, Arbeitsmittel und -abläufe festlegen, Informationen beschaffen und auswerten, Arbeitszusammenhänge erkennen, Arbeiten kontrollieren und dokumentieren, betriebliche Rahmenbedingungen, Gesichtspunkte der Gesundheit von Pferden, der Nachhaltigkeit und des Tierschutzes, der Sicherheit und des Gesundheitsschutzes bei der Arbeit beachten sowie Maßnahmen zur Wirtschaftlichkeit und Qualitätssicherung ergreifen, die wesentlichen fachlichen Zusammenhänge aufzeigen und seine Vorgehensweise begründen kann; spezielle Ausrüstung und Hilfsmittel auswählen und einsetzen, verschiedene Pferde gymnastizieren und ausbilden, Eignung von verschiedenen Pferden beurteilen, Ausbildungsstand und Trainingsmöglichkeiten vorstellen, Pferde an der Hand und in Kerndisziplinen unter dem Sattel arbeiten sowie taktrein, losgelassen, an den Hilfen und in Balance vorstellen
+1. Der Prüfling soll nachweisen, dass er
+
+a) spezielle Ausrüstung und Hilfsmittel auswählen und einsetzen,
+
+b) verschiedene Pferde gymnastizieren und ausbilden,
+
+c) Eignung von verschiedenen Pferden beurteilen, Ausbildungsstand und Trainingsmöglichkeiten vorstellen,
+
+d) Pferde an der Hand und in Kerndisziplinen unter dem Sattel arbeiten sowie taktrein, losgelassen, an den Hilfen und in Balance vorstellen
+
+und dabei fachliche Regelwerke umsetzen, Arbeitsmittel und -abläufe festlegen, Informationen beschaffen und auswerten, Arbeitszusammenhänge erkennen, Arbeiten kontrollieren und dokumentieren, betriebliche Rahmenbedingungen, Gesichtspunkte der Gesundheit von Pferden, der Nachhaltigkeit und des Tierschutzes, der Sicherheit und des Gesundheitsschutzes bei der Arbeit beachten sowie Maßnahmen zur Wirtschaftlichkeit und Qualitätssicherung ergreifen, die wesentlichen fachlichen Zusammenhänge aufzeigen und seine Vorgehensweise begründen kann;
 
 2. der Prüfling soll eine Arbeitsaufgabe durchführen und hierüber ein auftragsbezogenes Fachgespräch führen; bei der Aufgabenstellung ist das nach § 4 Absatz 2 Abschnitt F festgelegte Einsatzgebiet zu Grunde zu legen;
 
@@ -422,7 +768,15 @@ Die Berufsausbildung gliedert sich in gemeinsame Ausbildungsinhalte und in die A
 
 (6) Für den Prüfungsbereich Ausbildung und Beratung von Reitern und Reiterinnen bestehen folgende Vorgaben:
 
-1. Der Prüfling soll nachweisen, dass er a)Reiter und Reiterinnen bei der Auswahl und Ausrüstung von Pferden beraten,b)den Ausbildungsstand von Reitern und Reiterinnen analysieren und Ausbildungswege planen,c)Reiter und Reiterinnen unterrichtenund dabei fachliche Regelwerke umsetzen, Trainingsmittel und -abläufe festlegen, Arbeiten kontrollieren und dokumentieren, betriebliche Rahmenbedingungen, Gesichtspunkte der Gesundheit von Pferden, der Nachhaltigkeit und des Tierschutzes, der Sicherheit und des Gesundheitsschutzes bei der Arbeit beachten, Maßnahmen zur Wirtschaftlichkeit und Qualitätssicherung ergreifen, die wesentlichen fachlichen Zusammenhänge aufzeigen sowie seine Vorgehensweise begründen kann; Reiter und Reiterinnen bei der Auswahl und Ausrüstung von Pferden beraten, den Ausbildungsstand von Reitern und Reiterinnen analysieren und Ausbildungswege planen, Reiter und Reiterinnen unterrichten
+1. Der Prüfling soll nachweisen, dass er
+
+a) Reiter und Reiterinnen bei der Auswahl und Ausrüstung von Pferden beraten,
+
+b) den Ausbildungsstand von Reitern und Reiterinnen analysieren und Ausbildungswege planen,
+
+c) Reiter und Reiterinnen unterrichten
+
+und dabei fachliche Regelwerke umsetzen, Trainingsmittel und -abläufe festlegen, Arbeiten kontrollieren und dokumentieren, betriebliche Rahmenbedingungen, Gesichtspunkte der Gesundheit von Pferden, der Nachhaltigkeit und des Tierschutzes, der Sicherheit und des Gesundheitsschutzes bei der Arbeit beachten, Maßnahmen zur Wirtschaftlichkeit und Qualitätssicherung ergreifen, die wesentlichen fachlichen Zusammenhänge aufzeigen sowie seine Vorgehensweise begründen kann;
 
 2. der Prüfling soll eine Arbeitsaufgabe durchführen und hierüber ein auftragsbezogenes Fachgespräch führen; bei der Aufgabenstellung ist das nach § 4 Absatz 2 Abschnitt F festgelegte Einsatzgebiet zu Grunde zu legen;
 
@@ -432,7 +786,17 @@ Die Berufsausbildung gliedert sich in gemeinsame Ausbildungsinhalte und in die A
 
 1. Der Prüfling soll nachweisen, dass er Pferde halten und gesunderhalten sowie Pferde, Reiter und Reiterinnen ausbilden und trainieren und dabei fachliche Regelwerke umsetzen, Arbeiten planen, kontrollieren und dokumentieren, betriebliche Rahmenbedingungen, Gesichtspunkte der Gesundheit von Pferden, der Nachhaltigkeit und des Tierschutzes, der Sicherheit und des Gesundheitsschutzes bei der Arbeit sowie der Wirtschaftlichkeit und der Qualitätssicherung beachten und die wesentlichen fachlichen Zusammenhänge darstellen und Lösungen begründen kann;
 
-2. für den Nachweis nach Nummer 1 sind zwei der folgenden Gebiete auszuwählen, wobei ein Gebiet aus den Buchstaben a oder b und ein Gebiet aus den Buchstaben c bis e auszuwählen ist: a)Planung und Bewertung leistungsgerechter Haltung von Pferden,b)Darstellung von Kriterien der Pferdefütterung, Auswahl von Futtermitteln sowie Berechnung und Bewertung leistungsgerechter Futterrationen,c)Planung und Erläuterung der Ausbildung, des Trainings, des Einsatzes und Transportes von Pferden,d)Planung und Erläuterung der Ausbildung und des Trainings von Reitern und Reiterinnen unter Berücksichtigung von Bewegungs- und Trainingslehre,e)Planung und Organisation von Veranstaltungen und Lehrgängen; Planung und Bewertung leistungsgerechter Haltung von Pferden, Darstellung von Kriterien der Pferdefütterung, Auswahl von Futtermitteln sowie Berechnung und Bewertung leistungsgerechter Futterrationen, Planung und Erläuterung der Ausbildung, des Trainings, des Einsatzes und Transportes von Pferden, Planung und Erläuterung der Ausbildung und des Trainings von Reitern und Reiterinnen unter Berücksichtigung von Bewegungs- und Trainingslehre, Planung und Organisation von Veranstaltungen und Lehrgängen;
+2. für den Nachweis nach Nummer 1 sind zwei der folgenden Gebiete auszuwählen, wobei ein Gebiet aus den Buchstaben a oder b und ein Gebiet aus den Buchstaben c bis e auszuwählen ist:
+
+a) Planung und Bewertung leistungsgerechter Haltung von Pferden,
+
+b) Darstellung von Kriterien der Pferdefütterung, Auswahl von Futtermitteln sowie Berechnung und Bewertung leistungsgerechter Futterrationen,
+
+c) Planung und Erläuterung der Ausbildung, des Trainings, des Einsatzes und Transportes von Pferden,
+
+d) Planung und Erläuterung der Ausbildung und des Trainings von Reitern und Reiterinnen unter Berücksichtigung von Bewegungs- und Trainingslehre,
+
+e) Planung und Organisation von Veranstaltungen und Lehrgängen;
 
 3. der Prüfling soll berufstypische Aufgaben schriftlich bearbeiten; bei der Aufgabenstellung ist das nach § 4 Absatz 2 Abschnitt F festgelegte Einsatzgebiet zu Grunde zu legen;
 
@@ -446,6 +810,15 @@ Die Berufsausbildung gliedert sich in gemeinsame Ausbildungsinhalte und in die A
 
 3. die Prüfungszeit beträgt 45 Minuten.
 
+(9) Die einzelnen Prüfungsbereiche sind wie folgt zu gewichten:
+
+| 1. | Prüfungsbereich Pferdehaltung und -gesundheit | 20 Prozent, |
+| --- | --- | --- |
+| 2. | Prüfungsbereich Ausbildung von Pferden | 20 Prozent, |
+| 3. | Prüfungsbereich Ausbildung und Beratung von Reitern und Reiterinnen | 20 Prozent, |
+| 4. | Prüfungsbereich Planung und Organisation | 30 Prozent, |
+| 5. | Prüfungsbereich Wirtschafts- und Sozialkunde | 10 Prozent. |
+
 (10) Die Abschlussprüfung ist bestanden, wenn die Leistungen
 
 1. im Gesamtergebnis mit mindestens „ausreichend“,
@@ -455,6 +828,8 @@ Die Berufsausbildung gliedert sich in gemeinsame Ausbildungsinhalte und in die A
 3. in mindestens drei der übrigen Prüfungsbereiche mit mindestens „ausreichend“ und
 
 4. in keinem Prüfungsbereich mit „ungenügend“
+
+bewertet worden sind.
 
 (11) Auf Antrag des Prüflings ist die Prüfung in einem der mit schlechter als „ausreichend“ bewerteten Prüfungsbereiche, in denen Prüfungsleistungen mit eigener Anforderung und Gewichtung schriftlich zu erbringen sind, durch eine mündliche Prüfung von etwa 15 Minuten zu ergänzen, wenn dies für das Bestehen der Prüfung den Ausschlag geben kann. Bei der Ermittlung des Ergebnisses für diesen Prüfungsbereich sind das bisherige Ergebnis und das Ergebnis der mündlichen Ergänzungsprüfung im Verhältnis von 2:1 zu gewichten.
 
@@ -466,4 +841,98 @@ Berufsausbildungsverhältnisse, die bei Inkrafttreten dieser Verordnung bestehen
 
 Diese Verordnung tritt am 1. August 2010 in Kraft. Gleichzeitig tritt die Verordnung über die Berufsausbildung zum Pferdewirt vom 1. November 1975 (BGBl. I S. 2719), die durch Artikel 1 Nummer 7 der Verordnung vom 20. Juli 1979 (BGBl. I S. 1145) geändert worden ist, außer Kraft.
 
-### Anlage — (zu § 4 Absatz 1)
+### Anlage — (zu § 4 Absatz 1) Ausbildungsrahmenplan für die Berufsausbildung zum Pferdewirt/zur Pferdewirtin
+
+(Fundstelle: BGBl. I 2010, 738 - 747; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Abschnitt A: Gemeinsame berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten
+
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten | Zeitliche Richtwerte in Wochen im |  |
+| --- | --- | --- | --- | --- |
+| 1.–18. Monat | 19.–24. Monat |  |  |  |
+| 1 | 2 | 3 | 4 |  |
+| 1 | Tiergerechte Pferdehaltung; Pferdefütterung (§ 4 Absatz 2 Abschnitt A Nummer 1) | a) Verhaltensweisen von Pferden analysieren und im Umgang berücksichtigen b) Pferde entsprechend Haltungsform und Verwendung pflegen und füttern c) Pferdehaltungssysteme und Stalltechnik beurteilen d) Pferdehaltungssysteme reinigen, insbesondere Einstreu auswählen, einsetzen und entfernen e) Futtermittel und Einstreu beurteilen und lagern | 22 |  |
+| f) Stallklima beurteilen g) Futterrationen gestalten und Fütterung überprüfen |  | 6 |  |  |
+| 2 | Tierschutz und Tiergesundheit (§ 4 Absatz 2 Abschnitt A Nummer 2) | a) Gesundheitszustand feststellen, Gesundheitsvorsorge durchführen, Notfallpläne erstellen, Tierseuchenprophylaxe umsetzen, hygienische Bestimmungen anwenden sowie Impfpläne erstellen b) Desinfektionsmaßnahmen durchführen c) Sofortmaßnahmen ergreifen d) verletzte und kranke Pferde pflegen e) Hufe begutachten und pflegen f) mit Medikamenten nach tierärztlicher Anweisung umgehen | 10 |  |
+| g) Transporte planen, Pferde tiergerecht transportieren und die dafür geltenden rechtlichen Bestimmungen anwenden |  | 2 |  |  |
+| 3 | Ausbildung und Vorbereitung von Pferden für Zucht- und Leistungsprüfungen (§ 4 Absatz 2 Abschnitt A Nummer 3) | a) grundlegende Ausbildungs- und Trainingsmethoden anwenden b) Grunderziehung durchführen c) Pferde bewegen d) Pferde zu Präsentationen vorbereiten | 20 |  |
+| e) Ausbildungsmaßnahmen für Pferde planen, durchführen und kontrollieren |  | 8 |  |  |
+| 4 | Betriebliche Abläufe und Organisation; betriebswirtschaftliche Zusammenhänge (§ 4 Absatz 2 Abschnitt A Nummer 4) | a) Arbeits- und Betriebsanweisungen umsetzen b) Arbeitsabläufe nach rechtlichen, wirtschaftlichen und ergonomischen Anforderungen planen, durchführen und kontrollieren c) Arbeitsplatz vorbereiten und Maßnahmen zur Vermeidung von Personen-, Tier- und Sachschäden treffen d) Eingang und Verbrauch von Betriebsmitteln erfassen |  |  |
+|  |  | e) betriebliche Kommunikations- und Informationssysteme nutzen, dabei Standardsoftware und arbeitsplatzspezifische Software anwenden f) Informationen beschaffen und auswerten g) Aufgaben abstimmen und teamorientiert durchführen h) Gespräche situationsgerecht führen und Konflikte im Team lösen | 8 |  |
+| i) Personen bei Routinearbeiten anleiten und beaufsichtigen j) Arbeitsergebnisse dokumentieren, beurteilen und präsentieren k) gesetzliche und berufsbezogene Regelungen anwenden, insbesondere zu anzeigepflichtigen Tierseuchen, zur Tierkörperbeseitigung sowie zur gesetzlichen Haftung l) betriebliche Kosten und Leistungen erfassen und kalkulieren m) Markt- und Preisinformationen einholen, vergleichen und bewerten n) rechtliche Regelungen des An- und Verkaufs von Pferden erläutern o) bei Geschäftsvorgängen mitwirken, insbesondere Angebote vergleichen, Bestellungen vorbereiten, Rechnungen kontrollieren |  | 5 |  |  |
+| 5 | Dienstleistungen, Kundenorientierung, Marketing (§ 4 Absatz 2 Abschnitt A Nummer 5) | a) die Wirkung des eigenen Erscheinungsbildes und Auftretens einschätzen und beim Umgang mit Kunden berücksichtigen b) Informationen, Wünsche und Reklamationen von Kunden entgegennehmen, Bearbeitung abstimmen und bei der Arbeitserledigung berücksichtigen c) Kundengespräche situationsgerecht führen | 6 |  |
+| d) betriebliches Leistungsangebot zur Gewinnung und Bindung von Kunden präsentieren e) bei der Planung von Werbemaßnahmen mitwirken, Werbemaßnahmen umsetzen f) Kunden in fachlichen Fragen beraten |  | 3 |  |  |
+| 6 | Pferdezucht und -aufzucht (§ 4 Absatz 2 Abschnitt A Nummer 6) | a) Pferde identifizieren und beurteilen b) rassetypische Merkmale, insbesondere im Hinblick auf Anatomie und Physiologie, erläutern c) Organisation und Strukturen der Pferdezucht erläutern | 6 |  |
+| d) Grundlagen der Trächtigkeit und des Abfohlens erläutern und bei der Haltung, Versorgung und beim Bewegen von Pferden berücksichtigen e) Grundlagen der Aufzucht erläutern und bei der Haltung, Versorgung und beim Bewegen von Pferden berücksichtigen |  | 2 |  |  |
+| 7 | Ausrüstung; Einsatz von Maschinen, Geräten und Betriebseinrichtungen (§ 4 Absatz 2 Abschnitt A Nummer 7) | a) Ausrüstung und Hilfsmittel auswählen und einsetzen b) Ausrüstung und Hilfsmittel reinigen, pflegen, prüfen und warten c) Mängel an Ausrüstung und Hilfsmitteln feststellen und Maßnahmen zur Instandsetzung ergreifen d) Maschinen und Geräte bedienen, dabei Werterhaltung beachten e) Schutzmaßnahmen an Maschinen und elektrischen Anlagen beachten f) Maschinen, Geräte und Betriebseinrichtungen reinigen, pflegen, prüfen und warten g) Störungen an Maschinen und Betriebseinrichtungen feststellen und Maßnahmen zur Instandsetzung ergreifen h) Erste-Hilfe-Maßnahmen anwenden i) Betriebs- und Werkstoffe einsetzen und lagern | 6 |  |
+
+Abschnitt B: Weitere berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten in der Fachrichtung Pferdehaltung und Service
+
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten | Zeitliche Richtwerte in Wochen im |  |
+| --- | --- | --- | --- | --- |
+|  | 25.–36. Monat |  |  |  |
+| 1 | 2 | 3 | 4 |  |
+| 1 | Individuelle Pferdefütterung; Futtergewinnung und -beschaffung (§ 4 Absatz 2 Abschnitt B Nummer 1) | a) Futtermittel beschaffen und dabei Faktoren der Preisbildung berücksichtigen b) bei der Ernte von Grundfutter mitwirken, Grundfutter einlagern c) Qualität von Futtermitteln beurteilen und Rückschlüsse auf Futterernte, -lagerung und -einsatz ziehen d) Futtermittellagerung organisieren, Lagertemperaturen überwachen und dokumentieren e) Futterproben nehmen, Trockenmasse bestimmen, Analysen in Auftrag geben und auswerten f) Futterrationen berechnen, Fütterungen durchführen und beurteilen g) Giftpflanzen identifizieren, Vergiftungen vermeiden und Notfallmaßnahmen organisieren |  | 13 |
+| 2 | Stall- und Weidemanagement (§ 4 Absatz 2 Abschnitt B Nummer 2) | a) Bewirtschaftung von Pferdeweiden unter Berücksichtigung von Wachstumsfaktoren organisieren und Pflegemaßnahmen durchführen b) Nährstoffbedarf unter Berücksichtigung von Analyseergebnissen ermitteln, Düngemaßnahmen planen, Düngung durchführen oder in Auftrag geben, Ergebnisse kontrollieren und dokumentieren |  |  |
+|  |  | c) Ausläufe einrichten, pflegen und kontrollieren d) Pferdezäune planen, bauen, Kontrollen organisieren, durchführen und dokumentieren sowie Maßnahmen zur Beseitigung von Mängeln ergreifen e) Pferde in Herden zusammenstellen f) Belegungs- und Nutzungspläne erstellen g) Arbeitsabläufe organisieren und koordinieren h) Reitböden im Hinblick auf Standort und Nutzung beurteilen und instand halten i) Sicherheitsmaßnahmen durchsetzen j) Preise erfassen und Kosten kalkulieren |  | 13 |
+| 3 | Bewegung von Pferden im Reiten oder Fahren, Arbeiten an der Longe (§ 4 Absatz 2 Abschnitt B Nummer 3) | a) Pferde an der Longe arbeiten b) Pferde bewegen und beschäftigen c) Kondition ausgebildeter Pferde erhalten d) Ausritte oder Ausfahrten organisieren und durchführen e) Pferde verladen und transportieren |  | 13 |
+| 4 | Beratung von Kunden und kundenorientierte Anlagenbewirtschaftung (§ 4 Absatz 2 Abschnitt B Nummer 4) | a) Ausbildungsmaßnahmen für den Umgang mit und die Erziehung von Pferden sowie für Bodenarbeit und Bewegung durchführen b) Kunden im Verladen und Transportieren von Pferden ausbilden und bei Zucht- und Leistungsprüfungen sowie Wettbewerben unterstützen c) über tiergerechte Pferdefütterung beraten und auf Risiken hinweisen d) über tiergerechte Pferdehaltung und Gesundheitsvorsorge beraten, auf Risiken hinweisen und in Notfallmaßnahmen einweisen e) bei der Auswahl, Ausrüstung von Pferden, Reitern und Reiterinnen beraten f) Kundenwünsche ermitteln und darauf reagieren g) Informations- und Werbemaßnahmen sowie Veranstaltungen planen und umsetzen, dabei aktuelle Entwicklungen in der Pferdewirtschaft berücksichtigen h) über Möglichkeiten und Kosten der Pferdehaltung sowie Trainings- und Ausbildungsmöglichkeiten beraten |  | 13 |
+
+Abschnitt C: Weitere berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten in der Fachrichtung Pferdezucht
+
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten | Zeitliche Richtwerte in Wochen im |  |
+| --- | --- | --- | --- | --- |
+|  | 25.–36. Monat |  |  |  |
+| 1 | 2 | 3 | 4 |  |
+| 1 | Zuchtmethoden, Zuchtplanung, Zuchthygiene (§ 4 Absatz 2 Abschnitt C Nummer 1) | a) Zuchtmethoden, insbesondere die Rein- und Kreuzungszucht an Hand von Pedigrees, bewerten b) Vererbungsvorgänge erläutern und in der Zucht anwenden |  |  |
+|  |  | c) Maßnahmen zur Zuchthygiene planen, durchführen, kontrollieren und dokumentieren d) Zuchtkriterien unter Einbeziehung genetischer Hintergründe bewerten und für die Zuchtplanung nutzen e) Kunden bei der Zuchtplanung und Zuchthygiene von Pferden beraten |  | 12 |
+| 2 | Pferdebeurteilung, Pferderassen (§ 4 Absatz 2 Abschnitt C Nummer 2) | a) Zuchtziele und besondere Eignungen von Pferderassen erläutern b) Pferde hinsichtlich Eignung und Bedeutung für die züchterische Nutzung beurteilen, rangieren und auswählen c) Zusammenhang von Exterieurmerkmalen und Leistungsfähigkeit sowie Gesundheit erläutern d) Kunden bei der Auswahl geeigneter Pferde beraten |  | 12 |
+| 3 | Reproduktion und Aufzucht (§ 4 Absatz 2 Abschnitt C Nummer 3) | a) Stuten abprobieren, Natursprung veranlassen und künstliche Besamung durchführen b) Stuten auf die Geburt vorbereiten und Geburtsvorgang unterstützen c) Stuten und Fohlen nach der Geburt versorgen d) rassespezifische Absetz- und Aufzuchtverfahren anwenden und Pferdegruppen zusammenstellen e) Gesundheitszustand bei Zucht- und Jungpferden feststellen, Krankheiten erkennen und Maßnahmen ergreifen f) Gesundheitsvorsorge bei Zucht- und Jungpferden durchführen g) Zucht- und Jungpferde füttern h) Futterproben nehmen, Analysen in Auftrag geben und auswerten i) Bewirtschaftung von Grünland unter Berücksichtigung von Wachstumsfaktoren organisieren und Pflegemaßnahmen durchführen j) Nährstoffbedarf unter Berücksichtigung von Analyseergebnissen ermitteln, Düngemaßnahmen planen, Düngung durchführen oder in Auftrag geben, Ergebnisse kontrollieren und dokumentieren k) Formen der Weidehaltung sowie der Aufstallung für Zucht- und Jungpferde planen, beurteilen und umsetzen |  | 14 |
+| 4 | Vorstellung von Pferden bei Zuchtschauen und Prüfungen (§ 4 Absatz 2 Abschnitt C Nummer 4) | a) Zuchtprogramme von Zuchtorganisationen darstellen b) Pferde bei den jeweiligen Zuchtorganisationen entsprechend den Vorgaben registrieren lassen c) Zuchtpferde durch Ausbildung, Training und Haltungsbedingungen auf Zuchtveranstaltungen vorbereiten d) Pferde bei Zuchtveranstaltungen vorstellen e) Zuchtpferde den Kunden präsentieren |  | 14 |
+
+Abschnitt D: Weitere berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten in der Fachrichtung Klassische Reitausbildung
+
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten | Zeitliche Richtwerte in Wochen im |  |
+| --- | --- | --- | --- | --- |
+|  | 25.–36. Monat |  |  |  |
+| 1 | 2 | 3 | 4 |  |
+| 1 | Funktionelle Pferdebeurteilung (§ 4 Absatz 2 Abschnitt D Nummer 1) | a) Funktionen körperlicher Strukturen aus anatomischen und physiologischen Grundlagen ableiten und bei der Ausbildung berücksichtigen b) Bewegungsabläufe von Pferden beurteilen c) Eignung des Pferdes für spezifische Einsatzbereiche und Disziplinen anhand von Interieur- und Exterieurmerkmalen beurteilen |  | 10 |
+| 2 | Vielseitige, klassische Grundausbildung des Pferdes (§ 4 Absatz 2 Abschnitt D Nummer 2) | a) Pferde durch Bodenarbeit, Longieren und Freispringen auf die weitere Ausbildung vorbereiten b) Pferde unter Berücksichtigung von Sicherheitsaspekten systematisch anreiten c) Pferde bis zur beginnenden Versammlung gemäß der Skala der Ausbildung ausbilden und gymnastizieren d) dressurmäßige Übungen und Lektionen, Bodenrickarbeit, springgymnastische Übungen sowie verschiedene Gegebenheiten und Hindernisse im Gelände systematisch einsetzen und kombinieren e) Ausbildungs- und Trainingsprozesse von Pferden entsprechend der Reit- und Trainingslehre planen, umsetzen, analysieren und korrigieren f) Gesundheit und Leistungsbereitschaft von Pferden im Training sicherstellen g) Wirkung und Zweckmäßigkeit von Ausrüstungsgegenständen beurteilen und diese der Situation angemessen anwenden |  | 16 |
+| 3 | Zielgruppenorientierte, klassische Ausbildung von Reitern und Reiterinnen (§ 4 Absatz 2 Abschnitt D Nummer 3) | a) Pferdekunde und Zusammenhänge der Reitausbildung zielgruppenorientiert vermitteln b) arttypisches Verhalten des Pferdes erklären sowie tiergerechten und sicheren Umgang mit dem Pferd schulen c) Sitz und Einwirkung von Reitern und Reiterinnen in verschiedenen Sitzformen analysieren und unter Berücksichtigung der Trainings- und Bewegungslehre individuell schulen d) Reiten disziplinübergreifend in breitensportlicher wie in leistungssportlicher Ausrichtung unterrichten und trainieren e) Reiter und Reiterinnen auf ihrem Ausbildungsweg beraten sowie auf Veranstaltungen betreuen |  | 16 |
+| 4 | Vorbereitung und Vorstellung von Pferden bei Leistungsprüfungen (§ 4 Absatz 2 Abschnitt D Nummer 4) | a) einschlägige Organisationen kennen, Regelwerke und Leitlinien anwenden b) Teilnahme an Leistungsprüfungen planen c) Pferde auf breitensportliche Wettbewerbe und leistungssportliche Prüfungen vorbereiten und situationsgerecht im Rahmen ihrer Leistungsfähigkeit präsentieren d) Pferde auf Zuchtveranstaltungen vorbereiten und situationsgerecht im Rahmen ihrer Leistungsfähigkeit präsentieren e) Erfahrungen und Ergebnisse aus Leistungsprüfungen analysieren und bewerten |  | 10 |
+
+Abschnitt E: Weitere berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten in der Fachrichtung Pferderennen
+
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten | Zeitliche Richtwerte in Wochen im |  |
+| --- | --- | --- | --- | --- |
+|  | 25.–36. Monat |  |  |  |
+| 1 | 2 | 3 | 4 |  |
+| 1 | Training von Rennpferden (§ 4 Absatz 2 Abschnitt E Nummer 1) | a) Ausbildung und Training unter Berücksichtigung der individuellen Voraussetzungen nach trainingswissenschaftlichen Gesichtspunkten planen, durchführen und kontrollieren b) Gesundheitszustand und Haltungsbedingungen beurteilen und Maßnahmen zur Gesunderhaltung des Pferdes unter besonderer Berücksichtigung der speziellen Anforderungen sowie des Entwicklungsstandes und Alters durchführen c) Rennpferde im Hinblick auf Trainingspläne leistungsgerecht füttern d) Wirkungen und Zweckmäßigkeit spezifischer Ausrüstung erklären, diese entsprechend Ausbildungsstand und Verwendung des Pferdes unter Tierschutzaspekten beurteilen, auswählen und einsetzen |  | 19 |
+| 2 | Beurteilung des Leistungsvermögens von Rennpferden (§ 4 Absatz 2 Abschnitt E Nummer 2) | a) Zuchtziele und Zuchtstandards vor dem Hintergrund der Entwicklungsgeschichte der jeweiligen Rasse erklären b) die für das Leistungsvermögen des Pferdes wesentlichen Merkmale, insbesondere Pedigreeanalyse, Interieur, Exterieur, Trainingsverläufe und Rennergebnisse, beurteilen c) Bewegungsabläufe in den verschiedenen Gangarten beurteilen d) zur Beurteilung des Leistungsvermögens wesentliche physiologische Parameter messen und bewerten e) Trainer und Trainerinnen sowie Kunden über das Leistungsvermögen von Rennpferden informieren und dabei Kommunikationsregeln in verschiedenen beruflichen Situationen anwenden und zur Vermeidung von Kommunikationsstörungen beitragen |  | 10 |
+| 3 | Vorbereitung und Teilnahme an Pferderennen (§ 4 Absatz 2 Abschnitt E Nummer 3) | a) geschichtliche Entwicklung des Rennsports darstellen und Regelwerke anwenden b) Hufbeschlag für den Renneinsatz beurteilen und Maßnahmen einleiten c) Pferde für das Rennen vorbereiten und nach dem Rennen versorgen d) Renneinsätze planen, durchführen und analysieren e) Transporte planen und durchführen f) an Rennen teilnehmen |  | 16 |
+| 4 | Gesundheit, Ernährung und Fitness des Rennreiters und der Rennreiterin sowie des Rennfahrers und der Rennfahrerin (§ 4 Absatz 2 Abschnitt E Nummer 4) | a) den Zusammenhang von Ernährung, Körpermasse und Energieverbrauch erklären und den menschlichen Energiebedarf und -verbrauch individuell feststellen b) Fitness unter Berücksichtigung von gesundheitsverträglichen Maßnahmen zur Kontrolle und Steuerung der menschlichen Körpermasse aufbauen und erhalten c) Ergänzungstraining zur Förderung der Ausdauer, Beweglichkeit und Koordination durchführen d) Trainings- und Ernährungspläne aufstellen |  | 7 |
+
+Abschnitt F: Weitere berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten in der Fachrichtung Spezialreitweisen
+
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten | Zeitliche Richtwerte in Wochen im |  |
+| --- | --- | --- | --- | --- |
+|  | 25.–36. Monat |  |  |  |
+| 1 | 2 | 3 | 4 |  |
+| 1 | Beurteilung von Pferden in einer Spezialreitweise (§ 4 Absatz 2 Abschnitt F Nummer 1) | a) Geschichte der jeweiligen Spezialpferderassen im Hinblick auf das Einsatzgebiet erklären b) Zuchtziele und Zuchtstandards der jeweiligen Spezialpferderassen erklären c) Funktionen körperlicher Strukturen aus anatomischen und physiologischen Grundlagen ableiten und bei der Ausbildung berücksichtigen d) Bewegungsablauf eines Pferdes und die Qualität der Gangarten beurteilen e) Eignung für spezifische Einsatzbereiche, Disziplinen und Verwendungszwecke unter Berücksichtigung von Interieur und Exterieur beurteilen |  | 10 |
+| 2 | Grunderziehung und -ausbildung von Pferden in einer Spezialreitweise (§ 4 Absatz 2 Abschnitt F Nummer 2) | a) Pferde durch Bodenarbeit erziehen und für das Reiten vorbereiten b) junge Pferde anreiten und die Grundausbildung in der Spezialreitweise durchführen c) Pferde unter Berücksichtigung des jeweiligen Lernverhaltens und der körperlichen Voraussetzungen für den späteren Verwendungszweck ausbilden d) Ausbildungs- und Trainingspläne für Pferde unter Berücksichtigung des Ausbildungsstandes im Breiten- und Leistungssport erstellen e) Wirkungen und Zweckmäßigkeit reitweisenspezifischer Ausrüstung erklären und entsprechend Ausbildungsstand und Verwendung des Pferdes auswählen und einsetzen f) Fehlentwicklungen in der Ausbildung von Pferden analysieren sowie Lösungswege planen und umsetzen |  | 16 |
+| 3 | Arbeit mit Reitern und Reiterinnen in einer Spezialreitweise (§ 4 Absatz 2 Abschnitt F Nummer 3) | a) Pferdekunde und Zusammenhänge der Spezialreitweise vermitteln b) arttypisches Verhalten des Pferdes erklären sowie tiergerechten und sicheren Umgang mit Pferden schulen c) Bodenarbeit und Erziehung von Pferden erklären und vermitteln d) System der spezifischen Reitausbildung erklären e) Reitunterricht für den Breitensport planen und durchführen f) Ausritte und Angebote für den Breitensport planen und durchführen g) Reiter und Reiterinnen auf Wettbewerbe und für den Turniersport vorbereiten und bei Turnieren unterstützen |  | 16 |
+| 4 | Wettbewerbsvorbereitung und Einsatz in Prüfungen einer Spezialreitweise (§ 4 Absatz 2 Abschnitt F Nummer 4) | a) einschlägige Organisationen kennen, Regelwerke und Leitlinien anwenden b) Vorstellung von Pferden im Rahmen von Wettbewerben und Prüfungen planen |  | 10 |
+|  |  | c) Pferde an der Hand und unter dem Sattel in den Kerndisziplinen der Spezialreitweise vorstellen d) wettbewerbsspezifische Ausrüstungen und Hufbeschläge auswählen und einsetzen |  |  |
+
+Abschnitt G: Gemeinsame integrative Fertigkeiten, Kenntnisse und Fähigkeiten
+
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten | Zeitliche Richtwerte in Wochen im |
+| --- | --- | --- | --- |
+| 1.–18. Monat | 19.–36. Monat |  |  |
+| 1 | 2 | 3 | 4 |
+| 1 | Aufbau und Organisation des Ausbildungsbetriebes (§ 4 Absatz 2 Abschnitt G Nummer 1) | a) Aufbau und Aufgaben des ausbildenden Betriebes erläutern b) Grundfunktionen des ausbildenden Betriebes, wie Beschaffung, Vermarktung und Verwaltung, erklären c) Beziehungen des ausbildenden Betriebes und seiner Beschäftigten zu Wirtschaftsorganisationen, Berufsvertretungen und Gewerkschaften nennen d) Grundlagen, Aufgabe und Arbeitsweise der betriebsverfassungs- und personalvertretungsrechtlichen Organe des ausbildenden Betriebes beschreiben | während der gesamten Ausbildung zu vermitteln |
+| 2 | Berufsbildung, Arbeits- und Tarifrecht (§ 4 Absatz 2 Abschnitt G Nummer 2) | a) Bedeutung des Ausbildungsvertrages, insbesondere Abschluss, Dauer und Beendigung, erklären b) gegenseitige Rechte und Pflichten aus dem Ausbildungsvertrag nennen c) Möglichkeiten der beruflichen Fortbildung nennen d) wesentliche Teile des Arbeitsvertrages nennen e) wesentliche Bestimmungen der für den ausbildenden Betrieb geltenden Tarifverträge nennen |  |
+| 3 | Sicherheit und Gesundheitsschutz bei der Arbeit (§ 4 Absatz 2 Abschnitt G Nummer 3) | a) Gefährdung von Sicherheit und Gesundheit am Arbeitsplatz feststellen und Maßnahmen zu ihrer Vermeidung ergreifen b) berufsbezogene Arbeitsschutz- und Unfallverhütungsvorschriften anwenden c) Verhaltensweisen bei Unfällen beschreiben sowie erste Maßnahmen einleiten d) Vorschriften des vorbeugenden Brandschutzes anwenden; Verhaltensweisen bei Bränden beschreiben und Maßnahmen zur Brandbekämpfung ergreifen |  |
+| 4 | Umweltschutz (§ 4 Absatz 2 Abschnitt G Nummer 4) | Zur Vermeidung betriebsbedingter Umweltbelastungen im beruflichen Einwirkungsbereich beitragen, insbesondere: a) über mögliche Umweltbelastungen durch den Ausbildungsbetrieb Auskunft geben und seinen Beitrag zum Umweltschutz an Beispielen erklären b) für den Ausbildungsbetrieb geltende Regelungen des Umweltschutzes anwenden c) Möglichkeiten der wirtschaftlichen und umweltschonenden Energie- und Materialverwendung nutzen d) Abfälle vermeiden, Stoffe und Materialien einer umweltschonenden Entsorgung zuführen |  |
+| 5 | Naturschutz, ökologische Zusammenhänge, Nachhaltigkeit (§ 4 Absatz 2 Abschnitt G Nummer 5) | a) geltende Regelungen des Naturschutzes anwenden b) ökologische Zusammenhänge beachten c) Bedeutung von Lebensräumen für Mensch, Tier und Pflanzen erklären sowie Lebensräume an Beispielen beschreiben d) Bedeutung und Ziele des Naturschutzes bei der Arbeit beschreiben e) Nachhaltigkeitsaspekte bei der Pferdehaltung, der Pferdezucht sowie der Ausbildung von Pferden, Reitern und Reiterinnen beachten |  |
+| 6 | Qualitätssichernde Maßnahmen (§ 4 Absatz 2 Abschnitt G Nummer 6) | a) Ziele und Aufgaben der betrieblichen Qualitätssicherung erläutern b) betriebliche Qualitätsstandards anwenden c) Ursachen von Fehlern und Qualitätsmängeln aufzeigen, dokumentieren und zu deren Behebung beitragen |  |

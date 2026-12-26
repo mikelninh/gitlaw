@@ -1,5 +1,4 @@
-# Verordnung über die zu Beglaubigungen befugten Behörden nach dem
-Sozialgesetzbuch
+# Verordnung über die zu Beglaubigungen befugten Behörden nach dem Sozialgesetzbuch
 
 **Abkürzung:** SGBBeglV
 **Ausfertigungsdatum:** 2003-04-11

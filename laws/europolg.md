@@ -3,6 +3,7 @@
 **Abkürzung:** EuropolG
 **Ausfertigungsdatum:** 1997-12-16
 **Stand:** Zuletzt geändert durch Art. 1 G v. 3.2.2026 I Nr. 26
+**Hinweis:** Änderung des § 8 (bezeichnet als Art. 2 § 8) durch Art. 10 Abs. 1 G v. 30.10.2017 I 3618 ist aufgrund bereits erfolgter Aufhebung der §§ 8 bis 10 durch Art. 1 Nr. 10 G v. 23.6.2017 I 1882 gegenstandslos und mithin nicht ausführbar.; Art. 2 §§ 1 bis 8 (nach Aufhebung der Angabe "Artikel 2" durch Art. 1 Nr. 2 G v. 23.6.2017 I 1882 jetzt §§ 1 bis 8) treten gem. Art. 3 Abs. 1 Satz 2 an dem Tage in Kraft, an dem das Übereinkommen nach seinem Art. 45 Abs. 3 in Kraft tritt. Das Übereinkommen ist gem. Bek. v. 9.10.1998 II 2930 mWv 1.10.1998 in Kraft getreten.
 
 ---
 
@@ -14,6 +15,8 @@ Das Bundeskriminalamt ist zuständige Behörde im Rahmen der Verordnung (EU) 201
 1. als nationale Stelle nach Artikel 7 Absatz 2 Satz 1 der Verordnung (EU) 2016/794,
 
 2. als nationale Behörde nach Artikel 36 Absatz 3 der Verordnung (EU) 2016/794.
+
+Trägt nach § 2 Absatz 2 innerstaatlich eine andere Stelle für die von einem Antrag auf Auskunftserteilung betroffenen Daten die datenschutzrechtliche Verantwortung, nimmt das Bundeskriminalamt die nach Artikel 36 Absatz 5 der Verordnung (EU) 2016/794 vorgesehene Mitwirkung im Einvernehmen mit dieser Stelle wahr.
 
 ## § 2: Gemeinsame Vorschriften für die Informationsverarbeitung im Zusammenhang mit Europol
 
@@ -36,6 +39,8 @@ Das Bundeskriminalamt ist zuständige Behörde im Rahmen der Verordnung (EU) 201
 
 6. die mit der Steuerfahndung betrauten Dienststellen der Landesfinanzbehörden.
 
+Das Bundeskriminalamt ist nachrichtlich zu beteiligen.
+
 (4) Die datenschutzrechtliche Verantwortung nach Artikel 38 Absatz 2 Buchstabe a, Absatz 5 Buchstabe a und Absatz 7 der Verordnung (EU) 2016/794 für die Rechtmäßigkeit der Erhebung, die Zulässigkeit der Übermittlung an Europol, die Übermittlung an das Bundeskriminalamt sowie die Zuverlässigkeit der Quelle, Richtigkeit und Aktualität der Daten obliegt innerstaatlich der übermittelnden Stelle. Die Verantwortung für die Zulässigkeit des Zugriffs auf Daten bei Europol trägt innerstaatlich die zugreifende Stelle. Die datenschutzrechtliche Verantwortung des Bundeskriminalamts als nationale Stelle bleibt unberührt. Die datenschutzrechtlichen Verwendungsbeschränkungen nach nationalem Recht bleiben für die nationale Verwendung der an Europol übermittelten Daten unberührt.
 
 ## § 3: Informationsverarbeitung bei Europol
@@ -49,11 +54,15 @@ Das Bundeskriminalamt ist zuständige Behörde im Rahmen der Verordnung (EU) 201
 
 2. nach Maßgabe des Artikels 20 Absatz 1, 2 und 2a der Verordnung (EU) 2016/794 auf zu diesem Zweck übermittelte Daten zuzugreifen.
 
+In den Fällen des Satzes 1 gilt Absatz 1 Satz 2 bis 5 entsprechend. Die übermittelnde Stelle informiert unverzüglich das Bundeskriminalamt, wenn die Voraussetzung des Artikels 18a Absatz 2 Unterabsatz 1 der Verordnung (EU) 2016/794 eintritt oder wenn im Falle des Artikels 18a Absatz 4 Unterabsatz 1 oder Unterabsatz 2 der Verordnung (EU) 2016/794 das Gerichtsverfahren nicht mehr anhängig ist.
+
 (2) Von Personen nach Buchstabe A Absatz 1 Buchstabe a des Anhangs II zur Verordnung (EU) 2016/794 dürfen
 
 1. bei Personen, die einer Straftat verdächtig sind, die in Buchstabe A Absatz 2 und 3 des Anhangs II zur Verordnung (EU) 2016/794 genannten Daten und
 
 2. bei Verurteilten und Beschuldigten, die in Buchstabe A Absatz 3 Buchstabe b und d des Anhangs II zur Verordnung (EU) 2016/794 genannten Daten
+
+nur übermittelt werden, soweit die Weiterverarbeitung der Daten erforderlich ist, weil wegen der Art oder Ausführung der Tat, der Persönlichkeit der betroffenen Person oder sonstiger Erkenntnisse Grund zu der Annahme besteht, dass zukünftige Strafverfahren gegen sie zu führen sind.
 
 ## § 4: Anwendung anderer Vorschriften
 

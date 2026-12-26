@@ -40,7 +40,13 @@ Zuständig für die Durchführung dieser Verordnung und der in § 1 bezeichneten
 
 1. ordnungsgemäß kaufmännische Bücher zu führen und regelmäßige Abschlüsse zu machen,
 
-2. gesonderte Aufzeichnungen zu machen übera)den Zugang und Abgang oder den sonstigen Verbleib sowie den Bestand an Magermilch, Buttermilch und Molke, b)die hergestellten Mengen an Magermilchpulver, Buttermilchpulver, Molkenpulver, Kaseine und Kaseinate, c)die Art der Verpackung, die Kennzeichnung, den Verbleib sowie den Auslieferungstag jeder Partie Magermilchpulver, Buttermilchpulver und Molkenpulver, den Zugang und Abgang oder den sonstigen Verbleib sowie den Bestand an Magermilch, Buttermilch und Molke, die hergestellten Mengen an Magermilchpulver, Buttermilchpulver, Molkenpulver, Kaseine und Kaseinate, die Art der Verpackung, die Kennzeichnung, den Verbleib sowie den Auslieferungstag jeder Partie Magermilchpulver, Buttermilchpulver und Molkenpulver,
+2. gesonderte Aufzeichnungen zu machen über
+
+a) den Zugang und Abgang oder den sonstigen Verbleib sowie den Bestand an Magermilch, Buttermilch und Molke,
+
+b) die hergestellten Mengen an Magermilchpulver, Buttermilchpulver, Molkenpulver, Kaseine und Kaseinate,
+
+c) die Art der Verpackung, die Kennzeichnung, den Verbleib sowie den Auslieferungstag jeder Partie Magermilchpulver, Buttermilchpulver und Molkenpulver,
 
 3. auf Verlangen weitere Aufzeichnungen über die einzelnen Verarbeitungsvorgänge sowie die dabei verwendeten Erzeugnismengen und -zutaten zu führen,
 
@@ -63,3 +69,5 @@ Zum Zwecke der Überwachung hat der Beteiligte den Beauftragten der Bundesanstal
 Diese Verordnung tritt am 1. Juli 1978 in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Ernährung, Landwirtschaft und Forsten

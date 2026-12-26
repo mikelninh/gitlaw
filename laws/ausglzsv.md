@@ -1,5 +1,4 @@
-# Verordnung über das Prüfungsverfahren zur Anwendung von
-Antidumpingzollsätzen und Ausgleichszollsätzen
+# Verordnung über das Prüfungsverfahren zur Anwendung von Antidumpingzollsätzen und Ausgleichszollsätzen
 
 **Abkürzung:** AusglZSV
 **Ausfertigungsdatum:** 1963-12-05
@@ -22,6 +21,8 @@ Auf Grund des § 21 Abs. 3 Sätze 2 und 3 des Zollgesetzes vom 14. Juni 1961 (Bu
 1. die Bezeichnung der in das Zollgebiet eingeführten Waren, auf die sich das Prüfungsverfahren beziehen soll,
 
 2. das Ursprungsland (§ 28 des Zollgesetzes) der eingeführten Waren.
+
+Der Antrag soll die Tatsachen und Beweismittel angeben, aus denen sich ergibt, daß die Voraussetzungen für die Anwendung von Antidumpingzollsätzen oder von Ausgleichszollsätzen vorliegen.
 
 ### § 2 — Angaben bei Dumpingverdacht
 
@@ -59,8 +60,7 @@ Auf Grund des § 21 Abs. 3 Sätze 2 und 3 des Zollgesetzes vom 14. Juni 1961 (Bu
 
 (7) Zu Absatz 1 Nrn. 4 bis 7 sollen Preise angegeben werden, die zur Zeit der Antragstellung gelten; auch soll die Preisentwicklung in den letzten zwölf Monaten vor der Antragstellung angegeben werden.
 
-### § 3 — Angaben bei Verdacht der Gewährung von Prämien oder
-Subventionen
+### § 3 — Angaben bei Verdacht der Gewährung von Prämien oder Subventionen
 
 Macht der Antragsteller geltend, daß die Voraussetzungen für die Anwendung von Ausgleichszollsätzen vorliegen, so soll der Antrag über die Angaben nach § 2 Abs. 1 Nrn. 1 bis 10 hinaus Angaben darüber enthalten, von wem und in welcher Art und Höhe Prämien oder Subventionen für die Waren gewährt werden, auf die sich das Prüfungsverfahren beziehen soll.
 

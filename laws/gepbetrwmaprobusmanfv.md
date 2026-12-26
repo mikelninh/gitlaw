@@ -2,7 +2,7 @@
 
 **Abkürzung:** GepBetrWMAProBusManFV
 **Ausfertigungsdatum:** 2020-12-18
-**Stand:** Ersetz V 806-22-6-62 v. 3.12.2019 I 2552 (GepBetrWFV)
+**Hinweis:** Ersetz V 806-22-6-62 v. 3.12.2019 I 2552 (GepBetrWFV)
 
 ---
 
@@ -42,7 +42,11 @@ Diese Verordnung regelt die Prüfung zum anerkannten Fortbildungsabschluss „Ge
 
 1. eine bei einer zuständigen Stelle erfolgreich abgelegte Prüfung nach dem Berufsbildungsgesetz, die zu einem Abschluss mit der Abschlussbezeichnung Fachwirt oder Fachwirtin, Fachkaufmann oder Fachkauffrau führt, oder zu einem vergleichbaren kaufmännischen Fortbildungsabschluss nach dem Berufsbildungsgesetz,
 
-2. eine bei einer zuständigen Stelle erfolgreich abgelegte Prüfung nach der Handwerksordnung a)zum „Geprüften Kaufmännischen Fachwirt nach der Handwerksordnung“ oder zur „Geprüften Kaufmännischen Fachwirtin nach der Handwerksordnung“ oderb)zum „Geprüften Kaufmännischen Fachwirt nach der Handwerksordnung-Bachelor Professional für Kaufmännisches Management nach der Handwerksordnung“ oder zur „Geprüften Kaufmännischen Fachwirtin nach der Handwerksordnung-Bachelor Professional für Kaufmännisches Management nach der Handwerksordnung“, zum „Geprüften Kaufmännischen Fachwirt nach der Handwerksordnung“ oder zur „Geprüften Kaufmännischen Fachwirtin nach der Handwerksordnung“ oder zum „Geprüften Kaufmännischen Fachwirt nach der Handwerksordnung-Bachelor Professional für Kaufmännisches Management nach der Handwerksordnung“ oder zur „Geprüften Kaufmännischen Fachwirtin nach der Handwerksordnung-Bachelor Professional für Kaufmännisches Management nach der Handwerksordnung“,
+2. eine bei einer zuständigen Stelle erfolgreich abgelegte Prüfung nach der Handwerksordnung
+
+a) zum „Geprüften Kaufmännischen Fachwirt nach der Handwerksordnung“ oder zur „Geprüften Kaufmännischen Fachwirtin nach der Handwerksordnung“ oder
+
+b) zum „Geprüften Kaufmännischen Fachwirt nach der Handwerksordnung-Bachelor Professional für Kaufmännisches Management nach der Handwerksordnung“ oder zur „Geprüften Kaufmännischen Fachwirtin nach der Handwerksordnung-Bachelor Professional für Kaufmännisches Management nach der Handwerksordnung“,
 
 3. eine erfolgreich abgelegte staatliche oder staatlich anerkannte Prüfung an einer auf eine Berufsausbildung aufbauenden kaufmännischen Fachschule und eine nach dem Abschluss mindestens einjährige Berufspraxis oder
 
@@ -204,6 +208,8 @@ Die Prüfung erstreckt sich auf die folgenden Handlungsbereiche:
 
 2. die Aufgabenstellung nach Nummer 1 als Entscheidungsvorlage für unternehmerische Entscheidungen aufbereitet ist.
 
+Dabei sind mindestens zwei der Handlungsbereiche nach § 4 zu berücksichtigen.
+
 (5) Die schriftliche Projektarbeit ist als Hausarbeit anzufertigen. Die Hausarbeit ist innerhalb von 30 Kalendertagen anzufertigen.
 
 (6) Die zu prüfende Person schlägt dem Prüfungsausschuss ein Thema vor. Das Thema der schriftlichen Projektarbeit wird vom Prüfungsausschuss gestellt und soll den Vorschlag der zu prüfenden Person berücksichtigen. Wird kein Themenvorschlag eingereicht, legt der Prüfungsausschuss das Thema der schriftlichen Projektarbeit fest.
@@ -230,6 +236,14 @@ Die Prüfung erstreckt sich auf die folgenden Handlungsbereiche:
 
 3. das projektarbeitsbezogene Fachgespräch nach § 13 Absatz 10.
 
+Aus den einzelnen Bewertungen wird als Bewertung des projektbezogenen Prüfungsteils das gewichtete arithmetische Mittel berechnet. Dabei werden gewichtet
+
+1. die Bewertung der schriftlichen Projektarbeit mit 30 Prozent,
+
+2. die Bewertung der Präsentation mit 10 Prozent und
+
+3. die Bewertung des projektarbeitsbezogenen Fachgesprächs mit 60 Prozent.
+
 ### § 15 — Bestehen der Prüfung, Gesamtnote
 
 (1) Die Prüfung ist bestanden, wenn ohne Rundung in den folgenden Prüfungsleistungen jeweils mindestens 50 Punkte erreicht worden sind:
@@ -238,7 +252,13 @@ Die Prüfung erstreckt sich auf die folgenden Handlungsbereiche:
 
 2. in der mündlichen Prüfung sowie
 
-3. in der projektbezogenen Prüfung a)in der schriftlichen Projektarbeit,b)in der Präsentation undc)im projektarbeitsbezogenen Fachgespräch. in der schriftlichen Projektarbeit, in der Präsentation und im projektarbeitsbezogenen Fachgespräch.
+3. in der projektbezogenen Prüfung
+
+a) in der schriftlichen Projektarbeit,
+
+b) in der Präsentation und
+
+c) im projektarbeitsbezogenen Fachgespräch.
 
 (2) Ist die Prüfung bestanden, so werden die folgenden Bewertungen jeweils kaufmännisch auf eine ganze Zahl gerundet:
 
@@ -255,6 +275,8 @@ Die Prüfung erstreckt sich auf die folgenden Handlungsbereiche:
 2. des mündlichen Prüfungsteils mit 30 Prozent sowie
 
 3. des projektbezogenen Prüfungsteils mit 20 Prozent.
+
+Die Gesamtpunktzahl ist kaufmännisch zu runden. Der gerundeten Gesamtpunktzahl wird nach Anlage 1 die Note als Dezimalzahl und die Note in Worten zugeordnet. Die zugeordnete Note ist die Gesamtnote.
 
 ### § 16 — Befreiung von einzelnen Prüfungsbestandteilen
 
@@ -298,9 +320,69 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt die Geprüfter-Betriebswirt-Fortbildungsverordnung vom 3. Dezember 2019 (BGBl. I S. 2552) außer Kraft.
 
-### Anlage 1 — (zu den §§ 15 und 16)
+### Anlage 1 — (zu den §§ 15 und 16) Bewertungsmaßstab und -schlüssel
 
-### Anlage 2 — (zu § 17 Absatz 1)
+(Fundstelle: BGBl. I 2020, 3085 - 3086)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
+
+### Anlage 2 — (zu § 17 Absatz 1) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2020, 3087)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -314,13 +396,27 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt 
 
 6. Datum der Ausstellung des Zeugnisses samt Faksimile oder Unterschrift einer zeichnungsberechtigten Person der zuständigen Stelle.
 
+Teil B – Zeugnis mit Prüfungsergebnissen:
+
 Alle Angaben des Teils A sowie zusätzlich
 
-1. zum schriftlichen Prüfungsteil a)Benennung und Bewertung dieses Prüfungsteils in Punkten und als Note sowieb)Benennung und jeweilige Punktebewertung der drei Aufgabenstellungen dieses Prüfungsteils, Benennung und Bewertung dieses Prüfungsteils in Punkten und als Note sowie Benennung und jeweilige Punktebewertung der drei Aufgabenstellungen dieses Prüfungsteils,
+1. zum schriftlichen Prüfungsteil
+
+a) Benennung und Bewertung dieses Prüfungsteils in Punkten und als Note sowie
+
+b) Benennung und jeweilige Punktebewertung der drei Aufgabenstellungen dieses Prüfungsteils,
 
 2. zum mündlichen Prüfungsteil Benennung und Bewertung dieses Prüfungsteils in Punkten und als Note,
 
-3. zum projektbezogenen Prüfungsteil a)Benennung und Bewertung dieses Prüfungsteils in Punkten und als Note,b)Benennung und Punktebewertung der schriftlichen Projektarbeit,c)Benennung und Punktebewertung der Präsentation sowied)Benennung und Punktebewertung des situationsbezogenen Fachgesprächs, Benennung und Bewertung dieses Prüfungsteils in Punkten und als Note, Benennung und Punktebewertung der schriftlichen Projektarbeit, Benennung und Punktebewertung der Präsentation sowie Benennung und Punktebewertung des situationsbezogenen Fachgesprächs,
+3. zum projektbezogenen Prüfungsteil
+
+a) Benennung und Bewertung dieses Prüfungsteils in Punkten und als Note,
+
+b) Benennung und Punktebewertung der schriftlichen Projektarbeit,
+
+c) Benennung und Punktebewertung der Präsentation sowie
+
+d) Benennung und Punktebewertung des situationsbezogenen Fachgesprächs,
 
 4. die errechnete Gesamtpunktzahl für die gesamte Prüfung,
 

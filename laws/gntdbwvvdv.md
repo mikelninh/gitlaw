@@ -2,7 +2,8 @@
 
 **Abkürzung:** GntDBwVVDV
 **Ausfertigungsdatum:** 2019-03-01
-**Stand:** Zuletzt geändert durch Art. 2 Abs. 24 V v. 11.3.2026 I Nr. 67
+**Stand:** Zuletzt geändert durch Art. 1 V v. 18.8.2026 I Nr. 251
+**Hinweis:** Ersetzt V 2030-7-12-3 v. 14.3.2005 I 779 (LAP-gntDBWVV 2005)
 
 ---
 
@@ -88,7 +89,7 @@ Die Zeiten des Erholungsurlaubs bestimmt
 
 (1) Über die Einstellung in den Vorbereitungsdienst entscheidet die Einstellungsbehörde auf der Grundlage eines Auswahlverfahrens. In diesem wird festgestellt, ob die Bewerberinnen und Bewerber auf Grund ihrer Kenntnisse, Fähigkeiten und persönlichen Eigenschaften für den Vorbereitungsdienst geeignet und befähigt sind. Die Hochschule ist an der Ausgestaltung des Auswahlverfahrens zu beteiligen.
 
-(2) Wird die Zahl der am Auswahlverfahren Teilnehmenden nach § 11 Absatz 4 der Bundeslaufbahnverordnung beschränkt, so werden schwerbehinderte Menschen und gleichgestellte behinderte Menschen sowie ehemalige Soldatinnen auf Zeit und Soldaten auf Zeit mit Eingliederungs- oder Zulassungsschein zusätzlich und ohne Beschränkung zum Auswahlverfahren zugelassen, wenn sie die in der Ausschreibung genannten Voraussetzungen erfüllen.
+(2) Wird die Zahl der am Auswahlverfahren Teilnehmenden nach § 11 Absatz 3 Satz 2 der Bundeslaufbahnverordnung beschränkt, so werden Menschen mit Schwerbehinderung und gleichgestellte behinderte Menschen sowie ehemalige Soldatinnen auf Zeit und Soldaten auf Zeit mit Eingliederungs- oder Zulassungsschein zusätzlich und ohne Beschränkung zum Auswahlverfahren zugelassen, wenn sie die in der Ausschreibung genannten Voraussetzungen erfüllen.
 
 (3) Wer zum Auswahlverfahren nicht zugelassen wird, erhält eine schriftliche Ablehnung. Elektronisch eingereichte Bewerbungsunterlagen werden spätestens ein Jahr nach der Ablehnung endgültig gelöscht. Nicht elektronisch eingereichte Bewerbungsunterlagen sowie Ausdrucke elektronisch eingereichter Bewerbungsunterlagen werden spätestens nach Ablauf dieser Frist vernichtet. Originaldokumente werden auf Wunsch zurückgesandt.
 
@@ -250,6 +251,38 @@ Das Auswahlverfahren besteht aus einem schriftlichen und einem mündlichen Teil.
 
 ### § 22 — Verteilung und Inhalt der Module
 
+(1) Die Module verteilen sich wie folgt auf die Semester:
+
+|  | Semester | Modulnummer | Modulart | Modulname |
+| --- | --- | --- | --- | --- |
+|  | 1 | 2 | 3 | 4 |
+| 1 | 1. Semester | Modul 1 | Fachmodul: Pflichtmodul | Einführung in das duale Studium |
+| 2 | Modul 2 Teilmodul 2.1 Teilmodul 2.2 (erster Teil) | Fachmodul: Pflichtmodul | Rechtliche Grundlagen des Verwaltungshandelns I |  |
+| 3 | Modul 3 | Fachmodul: Pflichtmodul | Rechtliche Grundlagen des Verwaltungshandelns II |  |
+| 4 | Modul 4 | Fachmodul: Pflichtmodul | Ökonomische Grundlagen des Verwaltungshandelns I |  |
+| 5 | Modul 5 | Fachmodul: Pflichtmodul | Betriebswirtschaftliche Grundlagen des Verwaltungshandelns und Informationsmanagement I |  |
+| 6 | Modul 6 | Fachmodul: Pflichtmodul | Psychologische und soziologische Grundlagen des Verwaltungshandelns |  |
+| 7 | 2. Semester | Modul 2 Teilmodul 2.2 (zweiter Teil) | Fachmodul: Pflichtmodul | Rechtliche Grundlagen des Verwaltungshandelns I |
+| 8 | Modul 7 | Fachmodul: Pflichtmodul | Staatsrecht und Zivilrecht |  |
+| 9 | Modul 8 | Fachmodul: Pflichtmodul | Personalführung I: rechtliche, psychologische und soziologische Grundlagen |  |
+| 10 | Modul 9 | Fachmodul: Pflichtmodul | Infrastruktur und Dienstleistungen I |  |
+| 11 | Modul 10 | Fachmodul: Pflichtmodul | Wissenschaftliches Arbeiten |  |
+| 12 | 3. Semester | Praxismodul I | Praxismodul Pflichtmodul | Infrastruktur, Umweltschutz und Dienstleistung |
+| 13 | Praxismodul II | Praxismodul Pflichtmodul | Personal |  |
+| 14 | 4. Semester | Modul 11 | Fachmodul: Pflichtmodul | Ökonomische Grundlagen des Verwaltungshandelns und Informationsmanagement II |
+| 15 | Modul 12 | Fachmodul: Pflichtmodul | Infrastruktur und Dienstleistungen II |  |
+| 16 | Modul 13 | Fachmodul: Pflichtmodul | Verwaltungsprozessrecht und Beamtenrecht |  |
+| 17 | Modul 14 | Fachmodul: Pflichtmodul | Personalführung II: Arbeits-, Tarif- und Sozialversicherungsrecht |  |
+| 18 | Modul 15 | Fachmodul: Wahlpflichtmodul | Recht I: Berufsförderung oder Soziales Entschädigungsrecht |  |
+| 19 | 5. Semester | Praxismodul III | Praxismodul Wahlpflichtmodul | Bundesoberbehörden |
+| 20 | Praxismodul IV | Praxismodul Wahlpflichtmodul | Englisch in der Bundeswehr |  |
+| 21 | Modul 20 (erster Teil) | Fachmodul: Pflichtmodul | Abschlussarbeit |  |
+| 22 | 6. Semester | Modul 16 | Fachmodul: Wahlpflichtmodul | Recht II: Zivil- und Vergaberecht oder Besoldungs- und Versorgungsrecht |
+| 23 | Modul 17 | Fachmodul: Wahlpflichtmodul | Recht III: Straf- und Staatsrecht oder Umweltschutz- und Verwaltungsrecht oder Steuerrecht und Steuerlehre |  |
+| 24 | Modul 18 | Fachmodul: Wahlpflichtmodul | Personal, Infrastruktur, Wirtschaft und Dienstleistung |  |
+| 25 | Modul 19 | Fachmodul: Wahlpflichtmodul | Die Bundeswehr als internationaler Partner |  |
+| 26 | Modul 20 (zweiter Teil) | Fachmodul: Pflichtmodul | Abschlussarbeit |  |
+
 (2) Die Hochschule legt die Studieninhalte der Module und den Studienablauf in einem Modulhandbuch fest. Die Module 1 bis 8 enthalten die Studieninhalte des gemeinsamen Grundstudiums an der Hochschule.
 
 (3) Die Teilnahme an den Lehrveranstaltungen der Module ist verpflichtend.
@@ -299,6 +332,28 @@ Die Fachmodule werden an der Hochschule durchgeführt.
 (3) Das Prüfungsamt ist bei Prüfungsentscheidungen unabhängig und nicht weisungsgebunden.
 
 ### § 29 — Bewertung der Prüfungsleistungen
+
+(1) Die Prüfungsleistungen werden wie folgt bewertet:
+
+|  | Prozentualer Anteil der erreichten Punktzahl an der erreichbaren Punktzahl | Rangpunkte/ Rangpunktzahl | Note | Notendefinition |
+| --- | --- | --- | --- | --- |
+|  | 1 | 2 | 3 | 4 |
+| 1 | 100,00 bis 93,70 | 15 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 2 | 93,69 bis 87,50 | 14 |  |  |
+| 3 | 87,49 bis 83,40 | 13 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 4 | 83,39 bis 79,20 | 12 |  |  |
+| 5 | 79,19 bis 75,00 | 11 |  |  |
+| 6 | 74,99 bis 70,90 | 10 | befriedigend | eine Leistung, die im Allgemeinen den Anforderungen entspricht |
+| 7 | 70,89 bis 66,70 | 9 |  |  |
+| 8 | 66,69 bis 62,50 | 8 |  |  |
+| 9 | 62,49 bis 58,40 | 7 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 10 | 58,39 bis 54,20 | 6 |  |  |
+| 11 | 54,19 bis 50,00 | 5 |  |  |
+| 12 | 49,99 bis 41,70 | 4 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden können |
+| 13 | 41,69 bis 33,40 | 3 |  |  |
+| 14 | 33,39 bis 25,00 | 2 |  |  |
+| 15 | 24,99 bis 12,50 | 1 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden können |
+| 16 | 12,49 bis 0,00 | 0 |  |  |
 
 (2) Prüfungsleistungen, die nicht fristgemäß erbracht werden, gelten als mit null Rangpunkten bewertet.
 
@@ -358,13 +413,25 @@ Die Fachmodule werden an der Hochschule durchgeführt.
 
 7. praktische Übung.
 
+Die Prüfungsformen für die einzelnen Fachmodule sind im Modulhandbuch zu regeln. Lässt das Modulhandbuch mehrere Prüfungsformen zu, so teilt die Fachdozentin oder der Fachdozent den Studierenden zu Beginn der Lehrveranstaltung die vorgesehene Prüfungsform mit.
+
 (2) Die Prüfungsformen in den Praxismodulen sind:
 
-1. in den Praxismodulen I und II: a)je eine Klausur undb)je eine mündliche Prüfung, je eine Klausur und je eine mündliche Prüfung,
+1. in den Praxismodulen I und II:
 
-2. im Praxismodul III: a)ein Praxisbericht undb)eine mündliche Prüfung sowie ein Praxisbericht und eine mündliche Prüfung sowie
+a) je eine Klausur und
+
+b) je eine mündliche Prüfung,
+
+2. im Praxismodul III:
+
+a) ein Praxisbericht und
+
+b) eine mündliche Prüfung sowie
 
 3. im Praxismodul IV eine Sprachprüfung.
+
+In den Praxismodulen I bis III wird zudem jeweils eine Praxisbeurteilung erstellt, die in die Modulnote mit einfließt. Die Praxisbeurteilung ist eine Bewertung der Fach- und Methodenkompetenz sowie der Selbst- und Sozialkompetenz der Studierenden durch die Ausbildungsdienststelle.
 
 ### § 34 — Grundsätze zu den einzelnen Prüfungsformen
 
@@ -418,6 +485,17 @@ Die Fachmodule werden an der Hochschule durchgeführt.
 
 (3) Bewertet wird die Leistung in jeder Fertigkeit. Die Bewertung erfolgt mit den Leistungsstufen 0 bis 4. Die Definition der Leistungsstufen legt das Bundesministerium der Verteidigung in einer Verwaltungsvorschrift fest.
 
+(4) Der Leistungsstufe werden wie folgt Rangpunkte zugeordnet:
+
+|  | Leistungsstufe | Rangpunkte |
+| --- | --- | --- |
+|  | 1 | 2 |
+| 1 | 0 | 0 |
+| 2 | 1 | 3 |
+| 3 | 2 | 6 |
+| 4 | 3 | 12 |
+| 5 | 4 | 15 |
+
 (5) Nach Abschluss der Sprachprüfung wird als Gesamtbewertung eine Rangpunktzahl ermittelt. Die Rangpunktzahl ist das arithmetische Mittel der Rangpunkte für die einzelnen Fertigkeiten.
 
 (6) Über das Ergebnis der Sprachprüfung stellt das Bundessprachenamt ein Sprachprüfungszeugnis aus. Das Sprachprüfungszeugnis enthält für jede Fertigkeit die Bewertung mit den erreichten Leistungsstufen.
@@ -432,7 +510,7 @@ Die Fachmodule werden an der Hochschule durchgeführt.
 
 (1) Eine nichtbestandene Modulprüfung kann einmal wiederholt werden.
 
-(2) In je einem Pflichtmodul und einem Wahlpflichtmodul ist eine zweite Wiederholung möglich.
+(2) Zwei in der ersten Wiederholung nicht bestandene Modulprüfungen können ein zweites Mal wiederholt werden.
 
 (3) Die Wiederholungstermine werden durch das Prüfungsamt festgelegt. Sie sollen im jeweils folgenden Semester liegen.
 
@@ -479,6 +557,8 @@ Durch die Bachelorthesis sollen die Studierenden nachweisen, dass sie fähig sin
 4. nebenamtlich Lehrende, die schwerpunktmäßig an der Hochschule tätig sind, sowie
 
 5. Arbeitnehmerinnen und Arbeitnehmer, die über eine entsprechende Qualifikation verfügen.
+
+Mindestens eine Prüfende oder ein Prüfender soll hauptamtlich Lehrende oder hauptamtlich Lehrender der Hochschule sein und dem höheren Dienst angehören. In begründeten Fällen kann das Prüfungsamt zwei Angehörige des gehobenen Dienstes zu Prüfenden bestellen.
 
 (3) Die beiden Prüfenden bewerten unabhängig voneinander. Das Prüfungsamt legt fest, wer Erstprüfende oder Erstprüfender ist. Die oder der Zweitprüfende darf Kenntnis von der Bewertung der oder des Erstprüfenden haben.
 
@@ -546,11 +626,15 @@ Durch die Bachelorthesis sollen die Studierenden nachweisen, dass sie fähig sin
 
 2. fähig ist, die angewandten Methoden und erzielten Ergebnisse darzustellen und zu erläutern.
 
+Die Präsentation dauert in der Regel 10 Minuten.
+
 (3) In dem wissenschaftlichen Gespräch über den Inhalt der Bachelorthesis soll die oder der Studierende
 
 1. die Bedeutung des bearbeiteten Themas und wesentliche Aussagen der Bachelorthesis vertreten sowie
 
 2. Fragen der Prüfenden zum Thema und zum Vorgehen beantworten und diskutieren.
+
+Das wissenschaftliche Gespräch dauert in der Regel 20 Minuten.
 
 (4) Gegenstand der fachbezogenen mündlichen Prüfung ist das Studienfach, aus dem das Thema der Bachelorthesis stammt. In der fachbezogenen mündlichen Prüfung soll die oder der Studierende zeigen, dass sie oder er wissenschaftliche und berufspraktische Fragen und Problemstellungen aus diesem Studienfach erläutern kann. Die fachbezogene mündliche Prüfung dauert in der Regel 15 Minuten.
 
@@ -596,6 +680,8 @@ Durch die Bachelorthesis sollen die Studierenden nachweisen, dass sie fähig sin
 
 2. die Rangpunktzahl der Verteidigung der Bachelorthesis mit 30 Prozent.
 
+Die Rangpunktzahl der Abschlussarbeit wird kaufmännisch auf eine ganze Zahl gerundet.
+
 (3) Der gerundeten Rangpunktzahl wird die entsprechende Note als Note der Abschlussarbeit zugeordnet.
 
 ## Unterabschnitt 4: Weitere gemeinsame Vorschriften
@@ -625,6 +711,8 @@ Durch die Bachelorthesis sollen die Studierenden nachweisen, dass sie fähig sin
 3. die Rangpunkte der Bachelorthesis mit 10 Prozent,
 
 4. die Rangpunktzahl der Verteidigung der Bachelorthesis mit 5 Prozent.
+
+Die berechnete Rangpunktzahl der Bachelorprüfung wird kaufmännisch auf eine ganze Zahl gerundet.
 
 (3) Die Rangpunktzahl der Fachmodule wird aus den einzelnen Gesamtbewertungen der Module 2 bis 19 berechnet. In diese Rangpunktzahl geht die Gesamtbewertung eines Moduls mit der Gewichtung ein, die den in diesem Modul vergebenen ECTS-Leistungspunkten entspricht. Die berechnete Rangpunktzahl wird kaufmännisch auf die zweite Stelle nach dem Komma gerundet.
 
@@ -667,6 +755,8 @@ Durch die Bachelorthesis sollen die Studierenden nachweisen, dass sie fähig sin
 3. für Modul 1 den Modulnamen und die ECTS-Leistungspunkte und für die weiteren Module den Modulnamen, die Gesamtbewertung in Rangpunkten und die ECTS-Leistungspunkte sowie
 
 4. die Notenverteilung des Studienjahrgangs in Form einer Notenübersicht, bezogen auf die absoluten Noten der oder des einzelnen Studierenden im Vergleich zu allen Studierenden des Studienjahrgangs.
+
+Das Diploma Supplement wird in deutscher und in englischer Sprache ausgestellt.
 
 ### § 56 — Bescheid über die nichtbestandene Bachelorprüfung
 

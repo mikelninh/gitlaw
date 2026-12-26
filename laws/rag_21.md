@@ -1,7 +1,4 @@
-# Einundzwanzigstes Gesetz über die Anpassung der Renten aus der
-gesetzlichen Rentenversicherung sowie über die Anpassung der Geldleistungen aus
-der gesetzlichen Unfallversicherung und der Altersgelder in der Altershilfe für
-Landwirte
+# Einundzwanzigstes Gesetz über die Anpassung der Renten aus der gesetzlichen Rentenversicherung sowie über die Anpassung der Geldleistungen aus der gesetzlichen Unfallversicherung und der Altersgelder in der Altershilfe für Landwirte
 
 **Abkürzung:** RAG 21
 **Ausfertigungsdatum:** 1978-07-25
@@ -9,8 +6,7 @@ Landwirte
 
 ---
 
-## Erster Abschnitt: Anpassung der Renten aus
-der gesetzlichen Rentenversicherung
+## Erster Abschnitt: Anpassung der Renten aus der gesetzlichen Rentenversicherung
 
 ### § 1
 
@@ -21,6 +17,8 @@ der gesetzlichen Rentenversicherung
 2. vor dem 1. Januar 1980 eingetreten sind, für Bezugszeiten vom 1. Januar 1980 an und
 
 3. vor dem 1. Januar 1981 eingetreten sind, für Bezugszeiten vom 1. Januar 1981 an
+
+nach Maßgabe der §§ 2 bis 8 dieses Artikels angepaßt. Zu den Renten im Sinne des Satzes 1 Nr. 1 gehören auch die nach Artikel 2 § 38 Abs. 3 Satz 1 und 2 des Arbeiterrentenversicherungs-Neuregelungsgesetzes und Artikel 2 § 37 Abs. 3 Satz 1 und 2 des Angestelltenversicherungs-Neuregelungsgesetzes vom 1. Januar bis 31. Dezember 1978 erhöhten Renten.
 
 (2) Zu den Renten im Sinne des Absatzes 1 gehören die Knappschaftsausgleichsleistung nach § 98a des Reichsknappschaftsgesetzes und die Leistung nach den §§ 27 und 28 des Sozialversicherungs-Angleichungsgesetzes Saar in der im Bundesgesetzblatt Teil III, Gliederungsnummer 826-19, veröffentlichten bereinigten Fassung, zuletzt geändert durch § 10 Nr. 3 des Gesetzes vom 24. Juni 1975 (BGBl. I S. 1536).
 
@@ -74,13 +72,13 @@ Leistungen nach den §§ 27 und 28 des Sozialversicherungs-Angleichungsgesetzes 
 
 Die Vorschriften dieses Abschnitts gelten im Saarland unter Berücksichtigung der Fassung, in der die in den §§ 1 bis 7 dieses Artikels aufgeführten Vorschriften im Saarland anzuwenden sind, und zwar auch für Renten, die nach Artikel 2 § 15 des Gesetzes Nr. 591 zur Einführung des Arbeiterrentenversicherungs-Neuregelungsgesetzes im Saarland vom 13. Juli 1957 (Amtsblatt des Saarlandes S. 779), Artikel 2 § 17 des Gesetzes Nr. 590 zur Einführung des Angestelltenversicherungs-Neuregelungsgesetzes im Saarland vom 13. Juli 1957 (Amtsblatt des Saarlandes S. 789) und Artikel 4 § 9 des Gesetzes Nr. 635 zur Einführung des Reichsknappschaftsgesetzes und des Knappschaftsrentenversicherungs-Neuregelungsgesetzes im Saarland vom 18. Juni 1958 (Amtsblatt des Saarlandes S. 1099) gewährt werden.
 
-## Zweiter Abschnitt: Anpassung der
-Geldleistungen und des Pflegegelds aus der gesetzlichen
-Unfallversicherung
+## Zweiter Abschnitt: Anpassung der Geldleistungen und des Pflegegelds aus der gesetzlichen Unfallversicherung
 
 ### § 9
 
 (1) In der gesetzlichen Unfallversicherung werden aus Anlaß der Veränderung der durchschnittlichen Bruttolohn- und -gehaltssumme zwischen den Kalenderjahren 1976 und 1977 die vom Jahresarbeitsverdienst abhängigen Geldleistungen für Unfälle, die im Jahre 1976 oder früher eingetreten sind, und das Pflegegeld für Bezugszeiten vom 1. Januar 1979 an nach Maßgabe der §§ 10 und 11 dieses Artikels angepaßt.
+
+(2) Absatz 1 gilt nicht, soweit die Geldleistungen in der landwirtschaftlichen Unfallversicherung nach einem durchschnittlichen Jahresarbeitsverdienst berechnet sind, soweit die Geldleistungen auf Grund des § 13 Abs. 2 des Zwanzigsten Rentenanpassungsgesetzes gewährt werden.
 
 (3) Als Geldleistung im Sinne des Absatzes 1 gilt auch eine Leistung nach § 27 des Sozialversicherungs-Angleichungsgesetzes Saar, die von einem Träger der gesetzlichen Unfallversicherung zu gewähren ist.
 
@@ -96,8 +94,7 @@ Unfallversicherung
 
 Der vervielfältigte Jahresarbeitsverdienst darf den Betrag von 36.000 Deutsche Mark nicht übersteigen, es sei denn, daß gemäß § 575 Abs. 2 Satz 2 und 3 der Reichsversicherungsordnung ein höherer Betrag bestimmt worden ist. In diesem Fall tritt an die Stelle des Betrags von 36.000 Deutsche Mark der höhere Betrag.
 
-## Dritter Abschnitt: Anpassung der Altersgelder
-in der Altershilfe für Landwirte
+## Dritter Abschnitt: Anpassung der Altersgelder in der Altershilfe für Landwirte
 
 ### § 12
 
@@ -114,6 +111,8 @@ In der Altershilfe für Landwirte werden entsprechend der Veränderung der Rente
 ### § 14
 
 (1) Ergibt eine spätere Überprüfung, daß die Anpassung fehlerhaft ist, ist sie zu berichtigen. Die Leistung ist in ihrer bisherigen Höhe bis zum Ablauf des Monats zu gewähren, in dem die Berichtigung erfolgt. Eine Rückforderung überzahlter Beträge findet nicht statt. Die Berichtigung ist nur innerhalb eines Jahres nach dem Zeitpunkt, von dem an die Anpassung der Leistung nach diesem Gesetz wirksam wird, zulässig.
+
+(2) Die §§ 627 und 1300 der Reichsversicherungsordnung, § 79 des Angestelltenversicherungsgesetzes und § 93 Abs. 1 des Reichsknappschaftsgesetzes bleiben unberührt.
 
 ### § 15
 
@@ -137,4 +136,49 @@ Dieses Gesetz gilt nach Maßgabe des § 13 Abs. 1 des Dritten Überleitungsgeset
 
 ### § 3 — Inkrafttreten
 
+Es treten in Kraft: ... die übrigen Vorschriften am Tag nach der Verkündung.
+
 ### Anlage — zu Artikel 1 § 3
+
+Fundstelle des Originaltextes: BGBl. I 1978, 1094
+
+Höchstgrenzen nach Artikel 2 § 34 des Arbeiterrentenversicherungs-Neuregelungsgesetzes und Artikel 2 § 33 des Angestelltenversicherungs-Neuregelungsgesetzes
+
+| Bei einer Versicherungsdauer von ... Jahren | Versichertenrenten DM/Monat | Witwen- und Witwerrenten DM/Monat |  |
+| --- | --- | --- | --- |
+| a) | für Bezugszeiten vom 1. Januar 1979 an |  |  |
+|  | 50 und mehr | 2.633,50 | 1.580,10 |
+|  | 49 | 2.580,90 | 1.548,50 |
+|  | 48 | 2.528,20 | 1.516,90 |
+|  | 47 | 2.475,50 | 1.485,30 |
+|  | 46 | 2.422,90 | 1.453,70 |
+|  | 45 | 2.370,20 | 1.422,10 |
+|  | 44 | 2.317,50 | 1.390,50 |
+|  | 43 | 2.264,90 | 1.358,90 |
+|  | 42 | 2.212,20 | 1.327,30 |
+|  | 41 | 2.159,50 | 1.295,70 |
+|  | 40 und weniger | 2.106,80 | 1.264,10 |
+| b) | für Bezugszeiten vom 1. Januar 1980 an |  |  |
+|  | 50 und mehr | 2.738,90 | 1.643,40 |
+|  | 49 | 2.684,10 | 1.610,50 |
+|  | 48 | 2.629,40 | 1.577,60 |
+|  | 47 | 2.574,60 | 1.544,80 |
+|  | 46 | 2.519,80 | 1.511,90 |
+|  | 45 | 2.465,00 | 1.479,00 |
+|  | 44 | 2.410,30 | 1.446,20 |
+|  | 43 | 2.355,50 | 1.413,30 |
+|  | 42 | 2.300,70 | 1.380,40 |
+|  | 41 | 2.245,90 | 1.347,60 |
+|  | 40 und weniger | 2.191,10 | 1.314,70 |
+| c) | für Bezugszeiten vom 1. Januar 1981 an |  |  |
+|  | 50 und mehr | 2.848,40 | 1.709,10 |
+|  | 49 | 2.791,50 | 1.674,90 |
+|  | 48 | 2.734,50 | 1.640,70 |
+|  | 47 | 2.677,50 | 1.606,50 |
+|  | 46 | 2.620,60 | 1.572,30 |
+|  | 45 | 2.563,60 | 1.538,20 |
+|  | 44 | 2.506,60 | 1.504,00 |
+|  | 43 | 2.449,60 | 1.469,80 |
+|  | 42 | 2.392,70 | 1.435,60 |
+|  | 41 | 2.335,70 | 1.401,40 |
+|  | 40 und weniger | 2.278,70 | 1.367,30 |

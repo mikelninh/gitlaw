@@ -2,6 +2,7 @@
 
 **Abkürzung:** SeeArbG§119Abs4V
 **Ausfertigungsdatum:** 2019-01-08
+**Stand:** Geändert durch Art. 1 V v. 3.11.2026 I Nr. 329
 
 ---
 

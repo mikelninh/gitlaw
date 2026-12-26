@@ -1,5 +1,4 @@
-# Dritte Verordnung zur Anpassung der Renten und zu den maßgeblichen
-Rechengrößen in dem in Artikel 3 des Einigungsvertrages genannten Gebiet
+# Dritte Verordnung zur Anpassung der Renten und zu den maßgeblichen Rechengrößen in dem in Artikel 3 des Einigungsvertrages genannten Gebiet
 
 **Abkürzung:** RAV 3
 **Ausfertigungsdatum:** 1991-12-19
@@ -16,12 +15,19 @@ Auf Grund
 
 - des § 281b Nr. 2 des Sechsten Buches Sozialgesetzbuch (Artikel 1 des Gesetzes vom 25. Juli 1991, BGBl. I S. 1606)
 
+verordnet der Bundesminister für Arbeit und Sozialordnung und auf Grund
+
+- des § 255b Abs. 1 und des § 275b des Sechsten Buches Sozialgesetzbuch (Artikel 1 des Gesetzes vom 25. Juli 1991, BGBl. I S. 1606) und
+
+- des § 1153 der Reichsversicherungsordnung (Artikel 8 des Gesetzes vom 25. Juli 1991, BGBl. I S. 1606)
+
+verordnet die Bundesregierung:
+
 ### § 1 — Bezugsgröße der Sozialversicherung
 
 Die Bezugsgröße (Ost) im Sinne des § 18 Abs. 2 des Vierten Buches Sozialgesetzbuch beträgt ab 1. Januar 1992 25.200 DM jährlich und 2.100 DM monatlich.
 
-### § 2 — Beitragsbemessungsgrenzen in der Rentenversicherung
-im Beitrittsgebiet
+### § 2 — Beitragsbemessungsgrenzen in der Rentenversicherung im Beitrittsgebiet
 
 Die Beitragsbemessungsgrenzen (Ost) betragen ab 1. Januar 1992
 
@@ -29,8 +35,9 @@ Die Beitragsbemessungsgrenzen (Ost) betragen ab 1. Januar 1992
 
 2. in der knappschaftlichen Rentenversicherung 70.800 DM jährlich und 5.900 DM monatlich.
 
-### § 3 — Werte für Jahreshöchstverdienste in den Anlagen
-3 bis 6 zu dem Anspruchs- und Anwartschaftsüberführungsgesetz
+Die Anlage 2a zum Sechsten Buch Sozialgesetzbuch wird um die Jahresbeträge ergänzt.
+
+### § 3 — Werte für Jahreshöchstverdienste in den Anlagen 3 bis 6 zu dem Anspruchs- und Anwartschaftsüberführungsgesetz
 
 (1) In Anlage 3 wird die Spalte "Rentenversicherung der Arbeiter und der Angestellten" für die Zeit "1.1. - 30.6.1990" um den Wert "24.619,65" und die Spalte "Knappschaftliche Rentenversicherung" für die Zeit "1.1. - 30.6.1990" um den Wert "30.481,48" ergänzt.
 
@@ -40,8 +47,14 @@ Die Beitragsbemessungsgrenzen (Ost) betragen ab 1. Januar 1992
 
 (4) In Anlage 6 wird die Spalte "Betrag in DM" für die Zeit "1.1. - 30.6.1990" um den Wert "9.562,00" ergänzt.
 
-### § 4 — Angleichungsfaktoren für den Versorgungsausgleich
-in der Rentenversicherung
+### § 4 — Angleichungsfaktoren für den Versorgungsausgleich in der Rentenversicherung
+
+Die Angleichungsfaktoren zur Ermittlung des Wertes von angleichungsdynamischen Anrechten nach § 3 Abs. 2 Nr. 1 Buchstabe a des Versorgungsausgleichs-Überleitungsgesetzes betragen im Zeitpunkt einer Entscheidung über den Versorgungsausgleich in der Zeit vom 1. Januar 1992 bis zum 30. Juni 1992
+
+| 1. | bei einem Ehezeitende in der Zeit vom 1. Juli 1990 bis zum 31. Dezember 1990 | 1,4114157, |
+| --- | --- | --- |
+| 2. | bei einem Ehezeitende in der Zeit vom 1. Januar 1991 bis zum 30. Juni 1991 | 1,2268164, |
+| 3. | bei einem Ehezeitende in der Zeit vom 1. Juli 1991 bis zum 31. Dezember 1991 | 1,1165324. |
 
 ### § 5 — Anpassung des aktuellen Rentenwerts (Ost)
 

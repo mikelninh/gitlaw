@@ -1,6 +1,4 @@
-# Verordnung zur Ausdehnung der Vorschriften über die Zulassung
-und staatliche Chargenprüfung auf Tests zur In-vitro-Diagnostik nach
-dem Arzneimittelgesetz
+# Verordnung zur Ausdehnung der Vorschriften über die Zulassung und staatliche Chargenprüfung auf Tests zur In-vitro-Diagnostik nach dem Arzneimittelgesetz
 
 **Abkürzung:** IVD-AMG-V
 **Ausfertigungsdatum:** 2000-05-24
@@ -15,9 +13,35 @@ Auf Grund des § 35 Abs. 1 Nr. 2 und 3 und Abs. 2 sowie des § 77 Abs. 4 des Arz
 
 Die §§ 21 und 22 sowie die §§ 24 bis 34 des Arzneimittelgesetzes über die Zulassung und staatliche Chargenprüfung werden ausgedehnt auf
 
-1. Testsera und Testantigene, die dazu bestimmt sind, beim Menschen die Erreger von folgenden Krankheiten sowie die durch sie hervorgerufenen Antikörper zu erkennen:a)Hämolytisch-Urämisches Syndrom (HUS) einschließlich ihrer Shiga-(Vero-)Toxine, b)Chlamydia Infektionen, c)Paratyphus A, B und C, d)Shigellenruhr, e)Typhus abdominalis, f)Syphilis (Lues), g)Botulismus, h)Milzbrand, i)virusbedingtes hämorrhagisches Fieber; Hämolytisch-Urämisches Syndrom (HUS) einschließlich ihrer Shiga-(Vero-)Toxine, Chlamydia Infektionen, Paratyphus A, B und C, Shigellenruhr, Typhus abdominalis, Syphilis (Lues), Botulismus, Milzbrand, virusbedingtes hämorrhagisches Fieber;
+1. Testsera und Testantigene, die dazu bestimmt sind, beim Menschen die Erreger von folgenden Krankheiten sowie die durch sie hervorgerufenen Antikörper zu erkennen:
 
-2. Testsera und Testantigene, die dazu bestimmt sind, beim Menschen die Erreger von folgenden Krankheiten oder deren Antigene sowie die durch sie hervorgerufenen Antikörper zu erkennen:a)Hepatitis A und D, b)Cytomegalie, c)Röteln, d)Toxoplasmose; Hepatitis A und D, Cytomegalie, Röteln, Toxoplasmose;
+a) Hämolytisch-Urämisches Syndrom (HUS) einschließlich ihrer Shiga-(Vero-)Toxine,
+
+b) Chlamydia Infektionen,
+
+c) Paratyphus A, B und C,
+
+d) Shigellenruhr,
+
+e) Typhus abdominalis,
+
+f) Syphilis (Lues),
+
+g) Botulismus,
+
+h) Milzbrand,
+
+i) virusbedingtes hämorrhagisches Fieber;
+
+2. Testsera und Testantigene, die dazu bestimmt sind, beim Menschen die Erreger von folgenden Krankheiten oder deren Antigene sowie die durch sie hervorgerufenen Antikörper zu erkennen:
+
+a) Hepatitis A und D,
+
+b) Cytomegalie,
+
+c) Röteln,
+
+d) Toxoplasmose;
 
 3. Testsera und Testantigene, die dazu bestimmt sind, beim Menschen die Blutgruppenmerkmale A, B und Rh(tief)o/D zu bestimmen und
 
@@ -34,6 +58,8 @@ Für Tests zur In-vitro-Diagnostik nach § 1 Nr. 1 Buchstabe b und Nr. 4, soweit
 1. Für Tests nach § 1 Nr. 1 Buchstabe b sind die Zulassungsunterlagen mit dem Antrag vorzulegen.
 
 2. Für Tests nach § 1 Nr. 4 müssen innerhalb einer Frist von sechs Monaten nach Bekanntgabe der spezifischen Anforderungen oder der Anforderungen an Nukleinsäureamplifikationstests oder -techniken im Bundesanzeiger die Zulassungsunterlagen beim Paul-Ehrlich-Institut nachgereicht werden.
+
+Die Tests dürfen so lange weiter ohne Zulassung und Freigabe der Charge in den Verkehr gebracht werden, bis die Zulassung abgelehnt oder das Inverkehrbringen aus anderen Gründen, insbesondere wegen nicht fristgerechter Antragstellung, untersagt wird.
 
 ### § 4
 

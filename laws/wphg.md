@@ -2,7 +2,8 @@
 
 **Abkürzung:** WpHG
 **Ausfertigungsdatum:** 1994-07-26
-**Stand:** Neugefasst durch Bek. v. 9.9.1998 I 2708;
+**Stand:** zuletzt geändert durch Art. 11 G v. 26.5.2026 I Nr. 156
+**Hinweis:** Neugefasst durch Bek. v. 9.9.1998 I 2708;
 
 ---
 
@@ -28,7 +29,45 @@
 
 7. die Veränderungen der Stimmrechtsanteile von Aktionären an börsennotierten Gesellschaften sowie
 
-8. die Zuständigkeiten und Befugnisse der Bundesanstalt für Finanzdienstleistungsaufsicht (Bundesanstalt) und die Ahndung von Verstößen hinsichtlich a)der Vorschriften dieses Gesetzes,b)der Verordnung (EG) Nr. 1060/2009 des Europäischen Parlaments und des Rates vom 16. September 2009 über Ratingagenturen (ABl. L 302 vom 17.11.2009, S. 1; L 350 vom 29.12.2009, S. 59; L 145 vom 31.5.2011, S. 57; L 267 vom 6.9.2014, S. 30), die zuletzt durch die Richtlinie 2014/51/EU (ABl. L 153 vom 22.5.2014, S. 1; L 108 vom 28.4.2015, S. 8) geändert worden ist, in der jeweils geltenden Fassung,c)der Verordnung (EU) Nr. 236/2012 des Europäischen Parlaments und des Rates vom 14. März 2012 über Leerverkäufe und bestimmte Aspekte von Credit Default Swaps (ABl. L 86 vom 24.3.2012, S. 1), die zuletzt durch die Verordnung (EU) Nr. 909/2014 (ABl. L 257 vom 28.8.2014, S. 1) geändert worden ist, in der jeweils geltenden Fassung,d)der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates vom 4. Juli 2012 über OTC-Derivate, zentrale Gegenparteien und Transaktionsregister (ABl. L 201 vom 27.7.2012, S. 1; L 321 vom 30.11.2013, S. 6), die zuletzt durch die Verordnung (EU) 2019/834 (ABl. L 141 vom 28.5.2019, S. 42) geändert worden ist, in der jeweils geltenden Fassung,e)der Verordnung (EU) Nr. 596/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 über Marktmissbrauch (Marktmissbrauchsverordnung) und zur Aufhebung der Richtlinie 2003/6/EG des Europäischen Parlaments und des Rates und der Richtlinien 2003/124/EG, 2003/125/EG und 2004/72/EG der Kommission (ABl. L 173 vom 12.6.2014, S. 1; L 287 vom 21.10.2016, S. 320; L 306 vom 15.11.2016, S. 43; L 348 vom 21.12.2016, S. 83), die zuletzt durch die Verordnung (EU) 2016/1033 (ABl. L 175 vom 30.6.2016, S. 1) geändert worden ist, in der jeweils geltenden Fassung,f)der Verordnung (EU) Nr. 600/2014 des Europäischen Parlaments und des Rats vom 15. Mai 2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012 (ABl. L 173 vom 12.6.2014, S. 84; L 6 vom 10.1.2015, S. 6; L 270 vom 15.10.2015, S. 4) in der jeweils geltenden Fassung,g)der Verordnung (EU) Nr. 909/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 zur Verbesserung der Wertpapierlieferungen und -abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012 (ABl. L 257 vom 28.8.2014, S. 1; L 349 vom 21.12.2016, S. 5), die zuletzt durch die Verordnung (EU) 2016/1033 (ABl. L 175 vom 30.6.2016, S. 1) geändert worden ist, in der jeweils geltenden Fassung,h)der Verordnung (EU) Nr. 1286/2014 des Europäischen Parlaments und des Rates vom 26. November 2014 über Basisinformationsblätter für verpackte Anlageprodukte für Kleinanleger und Versicherungsanlageprodukte (PRIIP) (ABl. L 352 vom 9.12.2014, S. 1; L 358 vom 13.12.2014, S. 50), in der jeweils geltenden Fassung,i)der Verordnung (EU) 2015/2365 des Europäischen Parlaments und des Rates vom 25. November 2015 über die Transparenz von Wertpapierfinanzierungsgeschäften und der Weiterverwendung sowie zur Änderung der Verordnung (EU) Nr. 648/2012 (ABl. L 337 vom 23.12.2015, S. 1), in der jeweils geltenden Fassung,j)der Verordnung (EU) 2016/1011 des Europäischen Parlaments und des Rates vom 8. Juni 2016 über Indizes, die bei Finanzinstrumenten und Finanzkontrakten als Referenzwert oder zur Messung der Wertentwicklung eines Investmentfonds verwendet werden, und zur Änderung der Richtlinien 2008/48/EG und 2014/17/EU sowie der Verordnung (EU) Nr. 596/2014 (ABl. L 171 vom 29.6.2016, S. 1), in der jeweils geltenden Fassung,k)der Verordnung (EU) 2017/1129 des Europäischen Parlaments und des Rates vom 14. Juni 2017 über den Prospekt, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel an einem geregelten Markt zu veröffentlichen ist und zur Aufhebung der Richtlinie 2003/71/EG (ABl. L 168 vom 30.6.2017, S. 12), die zuletzt durch die Verordnung (EU) 2023/2869 (ABl. L 2023/2869, 20.12.2023) geändert worden ist, in der jeweils geltenden Fassung,l)der Verordnung (EU) 2019/2088 des Europäischen Parlaments und des Rates vom 27. November 2019 über nachhaltigkeitsbezogene Offenlegungspflichten im Finanzdienstleistungssektor (ABl. L 317 vom 9.12.2019, S. 1), die durch die Verordnung (EU) 2020/852 (ABl. L 198 vom 22.6.2020, S. 13) geändert worden ist, sofern es sich um Wertpapierdienstleistungsunternehmen handelt, die Anlageberatung oder Finanzportfolioverwaltung betreiben,m)der Verordnung (EU) 2019/1238 des Europäischen Parlaments und des Rates vom 20. Juni 2019 über ein Paneuropäisches Privates Pensionsprodukt (PEPP) (ABl. L 198 vom 25.7.2019, S. 1) in der jeweils geltenden Fassung,n)der Verordnung (EU) 2020/852 des Europäischen Parlaments und des Rates vom 18. Juni 2020 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen und zur Änderung der Verordnung (EU) 2019/2088 (ABl. L 198 vom 22.6.2020, S. 13), sofern es sich um Wertpapierdienstleistungsunternehmen handelt, die Anlageberatung oder Finanzportfolioverwaltung betreiben,o)der Verordnung (EU) 2020/1503 des Europäischen Parlaments und des Rates vom 7. Oktober 2020 über Europäische Schwarmfinanzierungsdienstleister für Unternehmen und zur Änderung der Verordnung (EU) 2017/1129 und der Richtlinie (EU) 2019/1937 (ABl. L 347 vom 20.10.2020, S. 1) in der jeweils geltenden Fassung,p)der Delegierten Verordnungen und Durchführungsverordnungen der Europäischen Kommission zur Richtlinie 2014/65/EU des Europäischen Parlaments und des Rates vom 15. Mai 2014 über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU (ABl. L 173 vom 12.6.2014, S. 349; L 74 vom 18.3.2015, S. 38; L 188 vom 13.7.2016, S. 28; L 273 vom 8.10.2016, S. 35; L 64 vom 10.3.2017, S. 116; L 278 vom 27.10.2017, S. 56), die zuletzt durch die Verordnung (EU) 2022/858 (ABl. L 151 vom 2.6.2022, S. 1) geändert worden ist, in der jeweils geltenden Fassung,q)der Delegierten Verordnungen und Durchführungsverordnungen der Europäischen Kommission zur Richtlinie 2004/109/EG des Europäischen Parlaments und des Rates vom 15. Dezember 2004 zur Harmonisierung der Transparenzanforderungen in Bezug auf Informationen über Emittenten, deren Wertpapiere zum Handel auf einem geregelten Markt zugelassen sind, und zur Änderung der Richtlinie 2001/34/EG (ABl. L 390 vom 31.12.2004, S. 38), die zuletzt durch die Richtlinie (EU) 2022/2464 (ABl. L 322 vom 16.12.2022, S. 15) geändert worden ist, in der jeweils geltenden Fassung undr)der Verordnung (EU) 2022/2554 des Europäischen Parlaments und des Rates vom 14. Dezember 2022 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011 (ABl. L 333 vom 27.12.2022, S. 1) in der jeweils geltenden Fassung,s)der Verordnung (EU) 2023/2631 des Europäischen Parlaments und des Rates vom 22. November 2023 über europäische grüne Anleihen sowie fakultative Offenlegungen zu als ökologisch nachhaltig vermarkteten Anleihen und zu an Nachhaltigkeitsziele geknüpften Anleihen (ABl. L, 2023/2631, 30.11.2023), die durch die Verordnung (EU) 2023/2869 (ABl. L, 2023/2869, 20.12.2023) geändert worden ist, in der jeweils geltenden Fassung. der Vorschriften dieses Gesetzes, der Verordnung (EG) Nr. 1060/2009 des Europäischen Parlaments und des Rates vom 16. September 2009 über Ratingagenturen (ABl. L 302 vom 17.11.2009, S. 1; L 350 vom 29.12.2009, S. 59; L 145 vom 31.5.2011, S. 57; L 267 vom 6.9.2014, S. 30), die zuletzt durch die Richtlinie 2014/51/EU (ABl. L 153 vom 22.5.2014, S. 1; L 108 vom 28.4.2015, S. 8) geändert worden ist, in der jeweils geltenden Fassung, der Verordnung (EU) Nr. 236/2012 des Europäischen Parlaments und des Rates vom 14. März 2012 über Leerverkäufe und bestimmte Aspekte von Credit Default Swaps (ABl. L 86 vom 24.3.2012, S. 1), die zuletzt durch die Verordnung (EU) Nr. 909/2014 (ABl. L 257 vom 28.8.2014, S. 1) geändert worden ist, in der jeweils geltenden Fassung, der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates vom 4. Juli 2012 über OTC-Derivate, zentrale Gegenparteien und Transaktionsregister (ABl. L 201 vom 27.7.2012, S. 1; L 321 vom 30.11.2013, S. 6), die zuletzt durch die Verordnung (EU) 2019/834 (ABl. L 141 vom 28.5.2019, S. 42) geändert worden ist, in der jeweils geltenden Fassung, der Verordnung (EU) Nr. 596/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 über Marktmissbrauch (Marktmissbrauchsverordnung) und zur Aufhebung der Richtlinie 2003/6/EG des Europäischen Parlaments und des Rates und der Richtlinien 2003/124/EG, 2003/125/EG und 2004/72/EG der Kommission (ABl. L 173 vom 12.6.2014, S. 1; L 287 vom 21.10.2016, S. 320; L 306 vom 15.11.2016, S. 43; L 348 vom 21.12.2016, S. 83), die zuletzt durch die Verordnung (EU) 2016/1033 (ABl. L 175 vom 30.6.2016, S. 1) geändert worden ist, in der jeweils geltenden Fassung, der Verordnung (EU) Nr. 600/2014 des Europäischen Parlaments und des Rats vom 15. Mai 2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012 (ABl. L 173 vom 12.6.2014, S. 84; L 6 vom 10.1.2015, S. 6; L 270 vom 15.10.2015, S. 4) in der jeweils geltenden Fassung, der Verordnung (EU) Nr. 909/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 zur Verbesserung der Wertpapierlieferungen und -abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012 (ABl. L 257 vom 28.8.2014, S. 1; L 349 vom 21.12.2016, S. 5), die zuletzt durch die Verordnung (EU) 2016/1033 (ABl. L 175 vom 30.6.2016, S. 1) geändert worden ist, in der jeweils geltenden Fassung, der Verordnung (EU) Nr. 1286/2014 des Europäischen Parlaments und des Rates vom 26. November 2014 über Basisinformationsblätter für verpackte Anlageprodukte für Kleinanleger und Versicherungsanlageprodukte (PRIIP) (ABl. L 352 vom 9.12.2014, S. 1; L 358 vom 13.12.2014, S. 50), in der jeweils geltenden Fassung, der Verordnung (EU) 2015/2365 des Europäischen Parlaments und des Rates vom 25. November 2015 über die Transparenz von Wertpapierfinanzierungsgeschäften und der Weiterverwendung sowie zur Änderung der Verordnung (EU) Nr. 648/2012 (ABl. L 337 vom 23.12.2015, S. 1), in der jeweils geltenden Fassung, der Verordnung (EU) 2016/1011 des Europäischen Parlaments und des Rates vom 8. Juni 2016 über Indizes, die bei Finanzinstrumenten und Finanzkontrakten als Referenzwert oder zur Messung der Wertentwicklung eines Investmentfonds verwendet werden, und zur Änderung der Richtlinien 2008/48/EG und 2014/17/EU sowie der Verordnung (EU) Nr. 596/2014 (ABl. L 171 vom 29.6.2016, S. 1), in der jeweils geltenden Fassung, der Verordnung (EU) 2017/1129 des Europäischen Parlaments und des Rates vom 14. Juni 2017 über den Prospekt, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel an einem geregelten Markt zu veröffentlichen ist und zur Aufhebung der Richtlinie 2003/71/EG (ABl. L 168 vom 30.6.2017, S. 12), die zuletzt durch die Verordnung (EU) 2023/2869 (ABl. L 2023/2869, 20.12.2023) geändert worden ist, in der jeweils geltenden Fassung, der Verordnung (EU) 2019/2088 des Europäischen Parlaments und des Rates vom 27. November 2019 über nachhaltigkeitsbezogene Offenlegungspflichten im Finanzdienstleistungssektor (ABl. L 317 vom 9.12.2019, S. 1), die durch die Verordnung (EU) 2020/852 (ABl. L 198 vom 22.6.2020, S. 13) geändert worden ist, sofern es sich um Wertpapierdienstleistungsunternehmen handelt, die Anlageberatung oder Finanzportfolioverwaltung betreiben, der Verordnung (EU) 2019/1238 des Europäischen Parlaments und des Rates vom 20. Juni 2019 über ein Paneuropäisches Privates Pensionsprodukt (PEPP) (ABl. L 198 vom 25.7.2019, S. 1) in der jeweils geltenden Fassung, der Verordnung (EU) 2020/852 des Europäischen Parlaments und des Rates vom 18. Juni 2020 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen und zur Änderung der Verordnung (EU) 2019/2088 (ABl. L 198 vom 22.6.2020, S. 13), sofern es sich um Wertpapierdienstleistungsunternehmen handelt, die Anlageberatung oder Finanzportfolioverwaltung betreiben, der Verordnung (EU) 2020/1503 des Europäischen Parlaments und des Rates vom 7. Oktober 2020 über Europäische Schwarmfinanzierungsdienstleister für Unternehmen und zur Änderung der Verordnung (EU) 2017/1129 und der Richtlinie (EU) 2019/1937 (ABl. L 347 vom 20.10.2020, S. 1) in der jeweils geltenden Fassung, der Delegierten Verordnungen und Durchführungsverordnungen der Europäischen Kommission zur Richtlinie 2014/65/EU des Europäischen Parlaments und des Rates vom 15. Mai 2014 über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU (ABl. L 173 vom 12.6.2014, S. 349; L 74 vom 18.3.2015, S. 38; L 188 vom 13.7.2016, S. 28; L 273 vom 8.10.2016, S. 35; L 64 vom 10.3.2017, S. 116; L 278 vom 27.10.2017, S. 56), die zuletzt durch die Verordnung (EU) 2022/858 (ABl. L 151 vom 2.6.2022, S. 1) geändert worden ist, in der jeweils geltenden Fassung, der Delegierten Verordnungen und Durchführungsverordnungen der Europäischen Kommission zur Richtlinie 2004/109/EG des Europäischen Parlaments und des Rates vom 15. Dezember 2004 zur Harmonisierung der Transparenzanforderungen in Bezug auf Informationen über Emittenten, deren Wertpapiere zum Handel auf einem geregelten Markt zugelassen sind, und zur Änderung der Richtlinie 2001/34/EG (ABl. L 390 vom 31.12.2004, S. 38), die zuletzt durch die Richtlinie (EU) 2022/2464 (ABl. L 322 vom 16.12.2022, S. 15) geändert worden ist, in der jeweils geltenden Fassung und der Verordnung (EU) 2022/2554 des Europäischen Parlaments und des Rates vom 14. Dezember 2022 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011 (ABl. L 333 vom 27.12.2022, S. 1) in der jeweils geltenden Fassung, der Verordnung (EU) 2023/2631 des Europäischen Parlaments und des Rates vom 22. November 2023 über europäische grüne Anleihen sowie fakultative Offenlegungen zu als ökologisch nachhaltig vermarkteten Anleihen und zu an Nachhaltigkeitsziele geknüpften Anleihen (ABl. L, 2023/2631, 30.11.2023), die durch die Verordnung (EU) 2023/2869 (ABl. L, 2023/2869, 20.12.2023) geändert worden ist, in der jeweils geltenden Fassung.
+8. die Zuständigkeiten und Befugnisse der Bundesanstalt für Finanzdienstleistungsaufsicht (Bundesanstalt) und die Ahndung von Verstößen hinsichtlich
+
+a) der Vorschriften dieses Gesetzes,
+
+b) der Verordnung (EG) Nr. 1060/2009,
+
+c) der Verordnung (EU) Nr. 236/2012,
+
+d) der Verordnung (EU) Nr. 648/2012,
+
+e) der Verordnung (EU) Nr. 596/2014,
+
+f) der Verordnung (EU) Nr. 600/2014,
+
+g) der Verordnung (EU) Nr. 909/2014,
+
+h) der Verordnung (EU) Nr. 1286/2014,
+
+i) der Verordnung (EU) 2015/2365,
+
+j) der Verordnung (EU) 2016/1011,
+
+k) der Verordnung (EU) 2017/1129,
+
+l) der Verordnung (EU) 2019/2088, sofern es sich um Wertpapierdienstleistungsunternehmen handelt, die Anlageberatung oder Finanzportfolioverwaltung betreiben,
+
+m) der Verordnung (EU) 2019/1238,
+
+n) der Verordnung (EU) 2020/852, sofern es sich um Wertpapierdienstleistungsunternehmen handelt, die Anlageberatung oder Finanzportfolioverwaltung betreiben,
+
+o) der Verordnung (EU) 2020/1503,
+
+p) der Delegierten Verordnungen und Durchführungsverordnungen der Europäischen Kommission zur Richtlinie 2014/65/EU,
+
+q) der Delegierte Verordnungen und Durchführungsverordnungen der Europäischen Kommission zur Richtlinie 2004/109/EG,
+
+r) der Verordnung (EU) 2022/2554,
+
+s) der Verordnung (EU) 2023/2631.
 
 (2) Soweit nicht abweichend geregelt, sind die Vorschriften des Abschnitts 11 sowie die §§ 54 bis 57 auch anzuwenden auf Handlungen und Unterlassungen, die im Ausland vorgenommen werden, sofern sie
 
@@ -38,7 +77,11 @@
 
 3. Wertpapierdienstleistungen oder Wertpapiernebendienstleistungen, die im Inland angeboten werden,
 
+betreffen. Die §§ 54 bis 57 gelten auch für im Ausland außerhalb eines Handelsplatzes gehandelte Warenderivate, die wirtschaftlich gleichwertig mit Warenderivaten sind, die an Handelsplätzen im Inland gehandelt werden.
+
 (3) Bei Anwendung der Vorschriften der Abschnitte 6, 7 und 16 unberücksichtigt bleiben Anteile und Aktien an offenen Investmentvermögen im Sinne des § 1 Absatz 4 des Kapitalanlagegesetzbuchs. Für Abschnitt 6 gilt dies nur, soweit es sich nicht um Spezial-AIF im Sinne des § 1 Absatz 6 des Kapitalanlagegesetzbuchs handelt.
+
+> (+++ § 1 Abs. 1 Nr. 8 Kursivdruck: Auf Grund offensichtlicher Unrichtigkeit wird das Wort "Bundeanstalt" durch das Wort "Bundesansalt" ersetzt +++)
 
 ### § 2 — Begriffsbestimmungen
 
@@ -48,7 +91,11 @@
 
 2. andere Anteile an in- oder ausländischen juristischen Personen, rechtsfähigen Personengesellschaften und sonstigen Unternehmen, soweit sie Aktien vergleichbar sind, sowie Hinterlegungsscheine, die Aktien vertreten,
 
-3. Schuldtitel,a)insbesondere Genussscheine und Inhaberschuldverschreibungen und Orderschuldverschreibungen sowie Hinterlegungsscheine, die Schuldtitel vertreten,b)sonstige Wertpapiere, die zum Erwerb oder zur Veräußerung von Wertpapieren nach den Nummern 1 und 2 berechtigen oder zu einer Barzahlung führen, die in Abhängigkeit von Wertpapieren, von Währungen, Zinssätzen oder anderen Erträgen, von Waren, Indices oder Messgrößen bestimmt wird; nähere Bestimmungen enthält die Delegierte Verordnung (EU) 2017/565 der Kommission vom 25. April 2016 zur Ergänzung der Richtlinie 2014/65/EU des Europäischen Parlaments und des Rates in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie (ABl. L 87 vom 31.3.2017, S. 1), in der jeweils geltenden Fassung. insbesondere Genussscheine und Inhaberschuldverschreibungen und Orderschuldverschreibungen sowie Hinterlegungsscheine, die Schuldtitel vertreten, sonstige Wertpapiere, die zum Erwerb oder zur Veräußerung von Wertpapieren nach den Nummern 1 und 2 berechtigen oder zu einer Barzahlung führen, die in Abhängigkeit von Wertpapieren, von Währungen, Zinssätzen oder anderen Erträgen, von Waren, Indices oder Messgrößen bestimmt wird; nähere Bestimmungen enthält die Delegierte Verordnung (EU) 2017/565 der Kommission vom 25. April 2016 zur Ergänzung der Richtlinie 2014/65/EU des Europäischen Parlaments und des Rates in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie (ABl. L 87 vom 31.3.2017, S. 1), in der jeweils geltenden Fassung.
+3. Schuldtitel,
+
+a) insbesondere Genussscheine und Inhaberschuldverschreibungen und Orderschuldverschreibungen sowie Hinterlegungsscheine, die Schuldtitel vertreten,
+
+b) sonstige Wertpapiere, die zum Erwerb oder zur Veräußerung von Wertpapieren nach den Nummern 1 und 2 berechtigen oder zu einer Barzahlung führen, die in Abhängigkeit von Wertpapieren, von Währungen, Zinssätzen oder anderen Erträgen, von Waren, Indices oder Messgrößen bestimmt wird; nähere Bestimmungen enthält die Delegierte Verordnung (EU) 2017/565 der Kommission vom 25. April 2016 zur Ergänzung der Richtlinie 2014/65/EU des Europäischen Parlaments und des Rates in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie (ABl. L 87 vom 31.3.2017, S. 1), in der jeweils geltenden Fassung.
 
 (2) Geldmarktinstrumente im Sinne dieses Gesetzes sind Instrumente, die üblicherweise auf dem Geldmarkt gehandelt werden, insbesondere Schatzanweisungen, Einlagenzertifikate, Commercial Papers und sonstige vergleichbare Instrumente, sofern im Einklang mit Artikel 11 der Delegierten Verordnung (EU) 2017/565
 
@@ -58,11 +105,33 @@
 
 3. ihre Fälligkeit bei Emission höchstens 397 Tage beträgt,
 
+es sei denn, es handelt sich um Zahlungsinstrumente.
+
 (3) Derivative Geschäfte im Sinne dieses Gesetzes sind
 
-1. als Kauf, Tausch oder anderweitig ausgestaltete Festgeschäfte oder Optionsgeschäfte, die zeitlich verzögert zu erfüllen sind und deren Wert sich unmittelbar oder mittelbar vom Preis oder Maß eines Basiswertes ableitet (Termingeschäfte) mit Bezug auf die folgenden Basiswerte:a)Wertpapiere oder Geldmarktinstrumente,b)Devisen, soweit das Geschäft nicht die in Artikel 10 der Delegierten Verordnung (EU) 2017/565 genannten Voraussetzungen erfüllt, Rechnungseinheiten oder Kryptowerte im Sinne des Artikels 3 Absatz 1 Nummer 5 der Verordnung (EU) 2023/1114 des Europäischen Parlaments und des Rates vom 31. Mai 2023 über Märkte für Kryptowerte und zur Änderung der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 1095/2010 sowie der Richtlinien 2013/36/EU und (EU) 2019/1937 (ABl. L 150 vom 9.6.2023, S. 40) ohne Kryptowerte nach Artikel 4 Absatz 3 Buchstabe c der Verordnung (EU) 2023/1114c)Zinssätze oder andere Erträge,d)Indices der Basiswerte der Buchstaben a, b, c oder f, andere Finanzindizes oder Finanzmessgrößen,e)derivative Geschäfte oderf)Berechtigungen nach § 3 Nummer 3 des Treibhausgas-Emissionshandelsgesetzes,Emissionsreduktionseinheiten nach § 2 Nummer 20 des Projekt-Mechanismen-Gesetzes und zertifizierte Emissionsreduktionen nach § 2Nummer 21 des Projekt-Mechanismen-Gesetzes, soweit diese jeweils im Emissionshandelsregister gehalten werden dürfen (Emissionszertifikate); Wertpapiere oder Geldmarktinstrumente, Devisen, soweit das Geschäft nicht die in Artikel 10 der Delegierten Verordnung (EU) 2017/565 genannten Voraussetzungen erfüllt, Rechnungseinheiten oder Kryptowerte im Sinne des Artikels 3 Absatz 1 Nummer 5 der Verordnung (EU) 2023/1114 des Europäischen Parlaments und des Rates vom 31. Mai 2023 über Märkte für Kryptowerte und zur Änderung der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 1095/2010 sowie der Richtlinien 2013/36/EU und (EU) 2019/1937 (ABl. L 150 vom 9.6.2023, S. 40) ohne Kryptowerte nach Artikel 4 Absatz 3 Buchstabe c der Verordnung (EU) 2023/1114 Zinssätze oder andere Erträge, Indices der Basiswerte der Buchstaben a, b, c oder f, andere Finanzindizes oder Finanzmessgrößen, derivative Geschäfte oder Berechtigungen nach § 3 Nummer 3 des Treibhausgas-Emissionshandelsgesetzes,Emissionsreduktionseinheiten nach § 2 Nummer 20 des Projekt-Mechanismen-Gesetzes und zertifizierte Emissionsreduktionen nach § 2Nummer 21 des Projekt-Mechanismen-Gesetzes, soweit diese jeweils im Emissionshandelsregister gehalten werden dürfen (Emissionszertifikate);
+1. als Kauf, Tausch oder anderweitig ausgestaltete Festgeschäfte oder Optionsgeschäfte, die zeitlich verzögert zu erfüllen sind und deren Wert sich unmittelbar oder mittelbar vom Preis oder Maß eines Basiswertes ableitet (Termingeschäfte) mit Bezug auf die folgenden Basiswerte:
 
-2. Termingeschäfte mit Bezug auf Waren, Frachtsätze, Klima- oder andere physikalische Variablen, Inflationsraten oder andere volkswirtschaftliche Variablen oder sonstige Vermögenswerte, Indices oder Messwerte als Basiswerte, sofern siea)durch Barausgleich zu erfüllen sind oder einer Vertragspartei das Recht geben, einen Barausgleich zu verlangen, ohne dass dieses Recht durch Ausfall oder ein anderes Beendigungsereignis begründet ist,b)auf einem organisierten Markt oder in einem multilateralen oder organisierten Handelssystem geschlossen werden und nicht über ein organisiertes Handelssystem gehandelte Energiegroßhandelsprodukte im Sinne von Absatz 20 sind, die effektiv geliefert werden müssen, oderc)die Merkmale anderer Derivatekontrakte im Sinne des Artikels 7 der Delegierten Verordnung (EU) 2017/565 aufweisen und nichtkommerziellen Zwecken dienen, durch Barausgleich zu erfüllen sind oder einer Vertragspartei das Recht geben, einen Barausgleich zu verlangen, ohne dass dieses Recht durch Ausfall oder ein anderes Beendigungsereignis begründet ist, auf einem organisierten Markt oder in einem multilateralen oder organisierten Handelssystem geschlossen werden und nicht über ein organisiertes Handelssystem gehandelte Energiegroßhandelsprodukte im Sinne von Absatz 20 sind, die effektiv geliefert werden müssen, oder die Merkmale anderer Derivatekontrakte im Sinne des Artikels 7 der Delegierten Verordnung (EU) 2017/565 aufweisen und nichtkommerziellen Zwecken dienen, und sofern sie keine Kassageschäfte im Sinne des Artikels 7 der Delegierten Verordnung (EU) 2017/565 sind;
+a) Wertpapiere oder Geldmarktinstrumente,
+
+b) Devisen, soweit das Geschäft nicht die in Artikel 10 der Delegierten Verordnung (EU) 2017/565 genannten Voraussetzungen erfüllt, Rechnungseinheiten oder Kryptowerte im Sinne des Artikels 3 Absatz 1 Nummer 5 der Verordnung (EU) 2023/1114 des Europäischen Parlaments und des Rates vom 31. Mai 2023 über Märkte für Kryptowerte und zur Änderung der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 1095/2010 sowie der Richtlinien 2013/36/EU und (EU) 2019/1937 (ABl. L 150 vom 9.6.2023, S. 40) ohne Kryptowerte nach Artikel 4 Absatz 3 Buchstabe c der Verordnung (EU) 2023/1114
+
+c) Zinssätze oder andere Erträge,
+
+d) Indices der Basiswerte der Buchstaben a, b, c oder f, andere Finanzindizes oder Finanzmessgrößen,
+
+e) derivative Geschäfte oder
+
+f) Berechtigungen nach § 3 Nummer 3 des Treibhausgas-Emissionshandelsgesetzes,Emissionsreduktionseinheiten nach § 2 Nummer 20 des Projekt-Mechanismen-Gesetzes und zertifizierte Emissionsreduktionen nach § 2Nummer 21 des Projekt-Mechanismen-Gesetzes, soweit diese jeweils im Emissionshandelsregister gehalten werden dürfen (Emissionszertifikate);
+
+2. Termingeschäfte mit Bezug auf Waren, Frachtsätze, Klima- oder andere physikalische Variablen, Inflationsraten oder andere volkswirtschaftliche Variablen oder sonstige Vermögenswerte, Indices oder Messwerte als Basiswerte, sofern sie
+
+a) durch Barausgleich zu erfüllen sind oder einer Vertragspartei das Recht geben, einen Barausgleich zu verlangen, ohne dass dieses Recht durch Ausfall oder ein anderes Beendigungsereignis begründet ist,
+
+b) auf einem organisierten Markt oder in einem multilateralen oder organisierten Handelssystem geschlossen werden und nicht über ein organisiertes Handelssystem gehandelte Energiegroßhandelsprodukte im Sinne von Absatz 20 sind, die effektiv geliefert werden müssen, oder
+
+c) die Merkmale anderer Derivatekontrakte im Sinne des Artikels 7 der Delegierten Verordnung (EU) 2017/565 aufweisen und nichtkommerziellen Zwecken dienen,
+
+und sofern sie keine Kassageschäfte im Sinne des Artikels 7 der Delegierten Verordnung (EU) 2017/565 sind;
 
 3. finanzielle Differenzgeschäfte;
 
@@ -96,7 +165,15 @@
 
 1. die Anschaffung oder Veräußerung von Finanzinstrumenten im eigenen Namen für fremde Rechnung (Finanzkommissionsgeschäft),
 
-2. das a)kontinuierliche Anbieten des An- und Verkaufs von Finanzinstrumenten an den Finanzmärkten zu selbst gestellten Preisen für eigene Rechnung unter Einsatz des eigenen Kapitals (Market-Making),b)häufige organisierte und systematische Betreiben von Handel mit Aktien, Aktienzertifikaten, börsengehandelten Fonds, Zertifikaten und anderen vergleichbaren Finanzinstrumenten für eigene Rechnung außerhalb eines organisierten Marktes oder eines multilateralen oder organisierten Handelssystems, wenn Kundenaufträge außerhalb eines geregelten Marktes oder eines multilateralen oder organisierten Handelssystems ausgeführt werden, ohne dass ein multilaterales Handelssystem betrieben wird (systematische Internalisierung),c)Anschaffen oder Veräußern von Finanzinstrumenten für eigene Rechnung als Dienstleistung für andere (Eigenhandel) oderd)Kaufen oder Verkaufen von Finanzinstrumenten für eigene Rechnung als unmittelbarer oder mittelbarer Teilnehmer eines inländischen organisierten Marktes oder eines multilateralen oder organisierten Handelssystems mittels einer hochfrequenten algorithmischen Handelstechnik im Sinne von Absatz 44, auch ohne Dienstleistung für andere (Hochfrequenzhandel), kontinuierliche Anbieten des An- und Verkaufs von Finanzinstrumenten an den Finanzmärkten zu selbst gestellten Preisen für eigene Rechnung unter Einsatz des eigenen Kapitals (Market-Making), häufige organisierte und systematische Betreiben von Handel mit Aktien, Aktienzertifikaten, börsengehandelten Fonds, Zertifikaten und anderen vergleichbaren Finanzinstrumenten für eigene Rechnung außerhalb eines organisierten Marktes oder eines multilateralen oder organisierten Handelssystems, wenn Kundenaufträge außerhalb eines geregelten Marktes oder eines multilateralen oder organisierten Handelssystems ausgeführt werden, ohne dass ein multilaterales Handelssystem betrieben wird (systematische Internalisierung), Anschaffen oder Veräußern von Finanzinstrumenten für eigene Rechnung als Dienstleistung für andere (Eigenhandel) oder Kaufen oder Verkaufen von Finanzinstrumenten für eigene Rechnung als unmittelbarer oder mittelbarer Teilnehmer eines inländischen organisierten Marktes oder eines multilateralen oder organisierten Handelssystems mittels einer hochfrequenten algorithmischen Handelstechnik im Sinne von Absatz 44, auch ohne Dienstleistung für andere (Hochfrequenzhandel),
+2. das
+
+a) kontinuierliche Anbieten des An- und Verkaufs von Finanzinstrumenten an den Finanzmärkten zu selbst gestellten Preisen für eigene Rechnung unter Einsatz des eigenen Kapitals (Market-Making),
+
+b) häufige organisierte und systematische Betreiben von Handel mit Aktien, Aktienzertifikaten, börsengehandelten Fonds, Zertifikaten und anderen vergleichbaren Finanzinstrumenten für eigene Rechnung außerhalb eines organisierten Marktes oder eines multilateralen oder organisierten Handelssystems, wenn Kundenaufträge außerhalb eines geregelten Marktes oder eines multilateralen oder organisierten Handelssystems ausgeführt werden, ohne dass ein multilaterales Handelssystem betrieben wird (systematische Internalisierung),
+
+c) Anschaffen oder Veräußern von Finanzinstrumenten für eigene Rechnung als Dienstleistung für andere (Eigenhandel) oder
+
+d) Kaufen oder Verkaufen von Finanzinstrumenten für eigene Rechnung als unmittelbarer oder mittelbarer Teilnehmer eines inländischen organisierten Marktes oder eines multilateralen oder organisierten Handelssystems mittels einer hochfrequenten algorithmischen Handelstechnik im Sinne von Absatz 44, auch ohne Dienstleistung für andere (Hochfrequenzhandel),
 
 3. die Anschaffung oder Veräußerung von Finanzinstrumenten in fremdem Namen für fremde Rechnung (Abschlussvermittlung),
 
@@ -113,6 +190,8 @@
 9. der Betrieb eines multilateralen Systems, bei dem es sich nicht um einen organisierten Markt oder ein multilaterales Handelssystem handelt und das die Interessen einer Vielzahl Dritter am Kauf und Verkauf von Schuldverschreibungen, strukturierten Finanzprodukten, Emissionszertifikaten oder Derivaten innerhalb des Systems auf eine Weise zusammenführt, die zu einem Vertrag über den Kauf dieser Finanzinstrumente führt (Betrieb eines organisierten Handelssystems),
 
 10. die Abgabe von persönlichen Empfehlungen im Sinne des Artikels 9 der Delegierten Verordnung (EU) 2017/565 an Kunden oder deren Vertreter, die sich auf Geschäfte mit bestimmten Finanzinstrumenten beziehen, sofern die Empfehlung auf eine Prüfung der persönlichen Umstände des Anlegers gestützt oder als für ihn geeignet dargestellt wird und nicht ausschließlich über Informationsverbreitungskanäle oder für die Öffentlichkeit bekannt gegeben wird (Anlageberatung).
+
+Das Finanzkommissionsgeschäft, der Eigenhandel und die Abschlussvermittlung umfassen den Abschluss von Vereinbarungen über den Verkauf von Finanzinstrumenten, die von einem Wertpapierdienstleistungsunternehmen oder einem Kreditinstitut ausgegeben werden, im Zeitpunkt ihrer Emission. Ein Unternehmen kann sich freiwillig den für die systematische Internalisierung geltenden Regelungen unterwerfen und eine Erlaubnis zum Betreiben der systematischen Internalisierung bei der Bundesanstalt beantragen. Dies gilt auch für die systematische Internalisierung von Schuldverschreibungen, strukturierten Finanzprodukten und Emissionszertifikaten sowie von den in Artikel 8a Absatz 2 Satz 1 der Verordnung (EU) Nr. 600/2014 genannten Derivaten. Als Wertpapierdienstleistung gilt auch die Anschaffung und Veräußerung von Finanzinstrumenten für eigene Rechnung, die keine Dienstleistung für andere im Sinne des Satzes 1 Nr. 2 darstellt (Eigengeschäft). Der Finanzportfolioverwaltung gleichgestellt ist hinsichtlich der §§ 63 bis 83 und 85 bis 92 dieses Gesetzes sowie des Artikels 20 Absatz 1 der Verordnung (EU) Nr. 596/2014, des Artikels 26 der Verordnung (EU) Nr. 600/2014 und der Artikel 72 bis 76 der Delegierten Verordnung (EU) 2017/565 die erlaubnispflichtige Anlageverwaltung nach § 1 Absatz 1a Satz 2 Nummer 11 des Kreditwesengesetzes.
 
 (9) Wertpapiernebendienstleistungen im Sinne dieses Gesetzes sind
 
@@ -140,9 +219,19 @@
 
 (13) Emittenten, für die die Bundesrepublik Deutschland der Herkunftsstaat ist, sind
 
-1. Emittenten von Schuldtiteln mit einer Stückelung von weniger als 1 000 Euro oder dem am Ausgabetag entsprechenden Gegenwert in einer anderen Währung oder von Aktien,a)die ihren Sitz im Inland haben und deren Wertpapiere zum Handel an einem organisierten Markt im Inland oder in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum zugelassen sind oderb)die ihren Sitz in einem Drittstaat haben, deren Wertpapiere zum Handel an einem organisierten Markt im Inland zugelassen sind und die die Bundesrepublik Deutschland als Herkunftsstaat nach § 4 Absatz 1 gewählt haben, die ihren Sitz im Inland haben und deren Wertpapiere zum Handel an einem organisierten Markt im Inland oder in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum zugelassen sind oder die ihren Sitz in einem Drittstaat haben, deren Wertpapiere zum Handel an einem organisierten Markt im Inland zugelassen sind und die die Bundesrepublik Deutschland als Herkunftsstaat nach § 4 Absatz 1 gewählt haben,
+1. Emittenten von Schuldtiteln mit einer Stückelung von weniger als 1 000 Euro oder dem am Ausgabetag entsprechenden Gegenwert in einer anderen Währung oder von Aktien,
 
-2. Emittenten, die andere als die in Nummer 1 genannten Finanzinstrumente begeben und a)die ihren Sitz im Inland haben und deren Finanzinstrumente zum Handel an einem organisierten Markt im Inland oder in anderen Mitgliedstaaten der Europäischen Union oder in anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum zugelassen sind oderb)die ihren Sitz nicht im Inland haben und deren Finanzinstrumente zum Handel an einem organisierten Markt im Inland zugelassen sindund die die Bundesrepublik Deutschland nach Maßgabe des § 4 Absatz 2 als Herkunftsstaat gewählt haben, die ihren Sitz im Inland haben und deren Finanzinstrumente zum Handel an einem organisierten Markt im Inland oder in anderen Mitgliedstaaten der Europäischen Union oder in anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum zugelassen sind oder die ihren Sitz nicht im Inland haben und deren Finanzinstrumente zum Handel an einem organisierten Markt im Inland zugelassen sind
+a) die ihren Sitz im Inland haben und deren Wertpapiere zum Handel an einem organisierten Markt im Inland oder in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum zugelassen sind oder
+
+b) die ihren Sitz in einem Drittstaat haben, deren Wertpapiere zum Handel an einem organisierten Markt im Inland zugelassen sind und die die Bundesrepublik Deutschland als Herkunftsstaat nach § 4 Absatz 1 gewählt haben,
+
+2. Emittenten, die andere als die in Nummer 1 genannten Finanzinstrumente begeben und
+
+a) die ihren Sitz im Inland haben und deren Finanzinstrumente zum Handel an einem organisierten Markt im Inland oder in anderen Mitgliedstaaten der Europäischen Union oder in anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum zugelassen sind oder
+
+b) die ihren Sitz nicht im Inland haben und deren Finanzinstrumente zum Handel an einem organisierten Markt im Inland zugelassen sind
+
+und die die Bundesrepublik Deutschland nach Maßgabe des § 4 Absatz 2 als Herkunftsstaat gewählt haben,
 
 3. Emittenten, die nach Nummer 1 Buchstabe b oder Nummer 2 die Bundesrepublik Deutschland als Herkunftsstaat wählen können und deren Finanzinstrumente zum Handel an einem organisierten Markt im Inland zugelassen sind, solange sie nicht wirksam einen Herkunftsmitgliedstaat gewählt haben nach § 4 in Verbindung mit § 5 oder nach entsprechenden Vorschriften anderer Mitgliedstaaten der Europäischen Union oder anderer Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum.
 
@@ -166,11 +255,23 @@
 
 (17) Herkunftsmitgliedstaat im Sinne dieses Gesetzes ist
 
-1. im Falle eines Wertpapierdienstleistungsunternehmens, a)sofern es sich um eine natürliche Person handelt, der Mitgliedstaat, in dem sich die Hauptverwaltung des Wertpapierdienstleistungsunternehmens befindet;b)sofern es sich um eine juristische Person handelt, der Mitgliedstaat, in dem sich ihr Sitz befindet;c)sofern es sich um eine juristische Person handelt, für die nach dem nationalen Recht, das für das Wertpapierdienstleistungsunternehmen maßgeblich ist, kein Sitz bestimmt ist, der Mitgliedstaat, in dem sich die Hauptverwaltung befindet; sofern es sich um eine natürliche Person handelt, der Mitgliedstaat, in dem sich die Hauptverwaltung des Wertpapierdienstleistungsunternehmens befindet; sofern es sich um eine juristische Person handelt, der Mitgliedstaat, in dem sich ihr Sitz befindet; sofern es sich um eine juristische Person handelt, für die nach dem nationalen Recht, das für das Wertpapierdienstleistungsunternehmen maßgeblich ist, kein Sitz bestimmt ist, der Mitgliedstaat, in dem sich die Hauptverwaltung befindet;
+1. im Falle eines Wertpapierdienstleistungsunternehmens,
+
+a) sofern es sich um eine natürliche Person handelt, der Mitgliedstaat, in dem sich die Hauptverwaltung des Wertpapierdienstleistungsunternehmens befindet;
+
+b) sofern es sich um eine juristische Person handelt, der Mitgliedstaat, in dem sich ihr Sitz befindet;
+
+c) sofern es sich um eine juristische Person handelt, für die nach dem nationalen Recht, das für das Wertpapierdienstleistungsunternehmen maßgeblich ist, kein Sitz bestimmt ist, der Mitgliedstaat, in dem sich die Hauptverwaltung befindet;
 
 2. im Falle eines organisierten Marktes der Mitgliedstaat, in dem dieser registriert oder zugelassen ist, oder, sofern für ihn nach dem Recht dieses Mitgliedstaats kein Sitz bestimmt ist, der Mitgliedstaat, in dem sich die Hauptverwaltung befindet;
 
-3. im Falle eines Datenbereitstellungsdienstes, a)sofern es sich um eine natürliche Person handelt, der Mitgliedstaat, in dem sich die Hauptverwaltung des Datenbereitstellungsdienstes befindet;b)sofern es sich um eine juristische Person handelt, der Mitgliedstaat, in dem sich der Sitz des Datenbereitstellungsdienstes befindet;c)sofern es sich um eine juristische Person handelt, für die nach dem nationalen Recht, das für den Datenbereitstellungsdienst maßgeblich ist, kein Sitz bestimmt ist, der Mitgliedstaat, in dem sich die Hauptverwaltung befindet. sofern es sich um eine natürliche Person handelt, der Mitgliedstaat, in dem sich die Hauptverwaltung des Datenbereitstellungsdienstes befindet; sofern es sich um eine juristische Person handelt, der Mitgliedstaat, in dem sich der Sitz des Datenbereitstellungsdienstes befindet; sofern es sich um eine juristische Person handelt, für die nach dem nationalen Recht, das für den Datenbereitstellungsdienst maßgeblich ist, kein Sitz bestimmt ist, der Mitgliedstaat, in dem sich die Hauptverwaltung befindet.
+3. im Falle eines Datenbereitstellungsdienstes,
+
+a) sofern es sich um eine natürliche Person handelt, der Mitgliedstaat, in dem sich die Hauptverwaltung des Datenbereitstellungsdienstes befindet;
+
+b) sofern es sich um eine juristische Person handelt, der Mitgliedstaat, in dem sich der Sitz des Datenbereitstellungsdienstes befindet;
+
+c) sofern es sich um eine juristische Person handelt, für die nach dem nationalen Recht, das für den Datenbereitstellungsdienst maßgeblich ist, kein Sitz bestimmt ist, der Mitgliedstaat, in dem sich die Hauptverwaltung befindet.
 
 (18) Aufnahmemitgliedstaat im Sinne dieses Gesetzes ist
 
@@ -188,6 +289,8 @@
 
 4. einem Wechselkurs oder einer Kombination von Wechselkursen.
 
+Keine strukturierten Einlagen stellen variabel verzinsliche Einlagen dar, deren Ertrag unmittelbar an einen Zinsindex, insbesondere den Euribor oder den Libor, gebunden ist.
+
 (20) Energiegroßhandelsprodukt im Sinne dieses Gesetzes ist ein Energiegroßhandelsprodukt im Sinne des Artikels 2 Nummer 4 der Verordnung (EU) Nr. 1227/2011 des Europäischen Parlaments und des Rates vom 25. Oktober 2011 über die Integrität und Transparenz des Energiegroßhandelsmarkts (ABl. L 326 vom 8.12.2011, S. 1), sowie der Artikel 5 und 6 der Delegierten Verordnung (EU) 2017/565.
 
 (21) Multilaterales System im Sinne dieses Gesetzes ist ein multilaterales System im Sinne des Artikels 2 Absatz 1 Nummer 11 der Verordnung (EU) Nr. 600/2014.
@@ -198,7 +301,15 @@
 
 1. auf dem kontinuierlich kauf- oder verkaufsbereite vertragswillige Käufer oder Verkäufer verfügbar sind und
 
-2. der unter Berücksichtigung der speziellen Marktstrukturen des betreffenden Finanzinstruments oder der betreffenden Kategorie von Finanzinstrumenten nach den folgenden Kriterien bewertet wird: a)Durchschnittsfrequenz und -volumen der Geschäfte bei einer bestimmten Bandbreite von Marktbedingungen unter Berücksichtigung der Art und des Lebenszyklus von Produkten innerhalb der Kategorie von Finanzinstrumenten;b)Zahl und Art der Marktteilnehmer, einschließlich des Verhältnisses der Marktteilnehmer zu den gehandelten Finanzinstrumenten in Bezug auf ein bestimmtes Finanzinstrument;c)durchschnittlicher Spread, sofern verfügbar. Durchschnittsfrequenz und -volumen der Geschäfte bei einer bestimmten Bandbreite von Marktbedingungen unter Berücksichtigung der Art und des Lebenszyklus von Produkten innerhalb der Kategorie von Finanzinstrumenten; Zahl und Art der Marktteilnehmer, einschließlich des Verhältnisses der Marktteilnehmer zu den gehandelten Finanzinstrumenten in Bezug auf ein bestimmtes Finanzinstrument; durchschnittlicher Spread, sofern verfügbar.
+2. der unter Berücksichtigung der speziellen Marktstrukturen des betreffenden Finanzinstruments oder der betreffenden Kategorie von Finanzinstrumenten nach den folgenden Kriterien bewertet wird:
+
+a) Durchschnittsfrequenz und -volumen der Geschäfte bei einer bestimmten Bandbreite von Marktbedingungen unter Berücksichtigung der Art und des Lebenszyklus von Produkten innerhalb der Kategorie von Finanzinstrumenten;
+
+b) Zahl und Art der Marktteilnehmer, einschließlich des Verhältnisses der Marktteilnehmer zu den gehandelten Finanzinstrumenten in Bezug auf ein bestimmtes Finanzinstrument;
+
+c) durchschnittlicher Spread, sofern verfügbar.
+
+Nähere Bestimmungen enthalten die Artikel 1 bis 4 der Delegierten Verordnung (EU) 2017/567 der Kommission vom 18. Mai 2016 zur Ergänzung der Verordnung (EU) Nr. 600/2014 des Europäischen Parlaments und des Rates im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen (ABl. L 87 vom 31.3.2017, S. 90), in der jeweils geltenden Fassung.
 
 (24) Zweigniederlassung im Sinne dieses Gesetzes ist eine Betriebsstelle, die
 
@@ -207,6 +318,8 @@
 2. einen rechtlich unselbstständigen Teil eines Wertpapierdienstleistungsunternehmens bildet und
 
 3. Wertpapierdienstleistungen, gegebenenfalls auch Wertpapiernebendienstleistungen, erbringt, für die dem Wertpapierdienstleistungsunternehmen eine Zulassung erteilt wurde.
+
+Alle Betriebsstellen eines Wertpapierdienstleistungsunternehmens mit Hauptverwaltung in einem anderen Mitgliedstaat, die sich in demselben Mitgliedstaat befinden, gelten als eine einzige Zweigniederlassung.
 
 (25) Mutterunternehmen im Sinne dieses Gesetzes ist, sofern nicht die Abschnitte 6 und 16 besondere Regelungen enthalten, ein Mutterunternehmen im Sinne des Artikels 2 Nummer 9 und des Artikels 22 der Richtlinie 2013/34/EU des Europäischen Parlaments und des Rates vom 26. Juni 2013 über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG des Rates (ABl. L 182 vom 29.6.2013, S. 19), die zuletzt durch die Richtlinie 2014/102/EU (ABl. L 334 vom 21.11.2014, S. 86) geändert worden ist.
 
@@ -284,6 +397,8 @@
 
 2. die unveränderte Wiedergabe der gespeicherten Informationen ermöglicht.
 
+Nähere Bestimmungen enthält Artikel 3 der Delegierten Verordnung (EU) 2017/565.
+
 (43a) Elektronische Form im Sinne dieses Gesetzes ist ein dauerhaftes Medium, das kein Papier ist.
 
 (44) Hochfrequente algorithmische Handelstechnik im Sinne dieses Gesetzes ist ein algorithmischer Handel im Sinne des § 80 Absatz 2 Satz 1, der gekennzeichnet ist durch
@@ -326,15 +441,57 @@ Eine natürliche oder juristische Person oder eine Personengesellschaft gilt als
 
 6. Angehörige freier Berufe, die Wertpapierdienstleistungen nur gelegentlich im Sinne des Artikels 4 der Delegierten Verordnung (EU) 2017/565 und im Rahmen eines Mandatsverhältnisses als Freiberufler erbringen und einer Berufskammer in der Form der Körperschaft des öffentlichen Rechts angehören, deren Berufsrecht die Erbringung von Wertpapierdienstleistungen nicht ausschließt,
 
-7. Unternehmen, die als Wertpapierdienstleistung für andere ausschließlich die Anlageberatung und die Anlagevermittlung zwischen Kunden unda)Instituten im Sinne des Kreditwesengesetzes oder Wertpapierinstituten im Sinne des Wertpapierinstitutsgesetzes,b)Instituten oder Finanzunternehmen mit Sitz in einem anderen Staat des Europäischen Wirtschaftsraums, die die Voraussetzungen nach § 53b Abs. 1 Satz 1 oder Abs. 7 des Kreditwesengesetzes erfüllen, oder Wertpapierinstituten nach § 73 Absatz 1 Satz 1 oder § 74 Absatz 1 des Wertpapierinstitutsgesetzes,c)Unternehmen, die aufgrund einer Rechtsverordnung nach § 53c des Kreditwesengesetzes gleichgestellt oder freigestellt sind,d)Kapitalverwaltungsgesellschaften, extern verwalteten Investmentgesellschaften, EU-Verwaltungsgesellschaften oder ausländischen AIF-Verwaltungsgesellschaften odere)Anbietern oder Emittenten von Vermögensanlagen im Sinne des § 1 Absatz 2 des Vermögensanlagengesetzes Instituten im Sinne des Kreditwesengesetzes oder Wertpapierinstituten im Sinne des Wertpapierinstitutsgesetzes, Instituten oder Finanzunternehmen mit Sitz in einem anderen Staat des Europäischen Wirtschaftsraums, die die Voraussetzungen nach § 53b Abs. 1 Satz 1 oder Abs. 7 des Kreditwesengesetzes erfüllen, oder Wertpapierinstituten nach § 73 Absatz 1 Satz 1 oder § 74 Absatz 1 des Wertpapierinstitutsgesetzes, Unternehmen, die aufgrund einer Rechtsverordnung nach § 53c des Kreditwesengesetzes gleichgestellt oder freigestellt sind, Kapitalverwaltungsgesellschaften, extern verwalteten Investmentgesellschaften, EU-Verwaltungsgesellschaften oder ausländischen AIF-Verwaltungsgesellschaften oder Anbietern oder Emittenten von Vermögensanlagen im Sinne des § 1 Absatz 2 des Vermögensanlagengesetzes betreiben, sofern sich diese Wertpapierdienstleistungen auf Anteile oder Aktien von inländischen Investmentvermögen, die von einer Kapitalverwaltungsgesellschaft ausgegeben werden, die eine Erlaubnis nach § 7 oder § 97 Absatz 1 des Investmentgesetzes in der bis zum 21. Juli 2013 geltenden Fassung hat, die für den in § 345 Absatz 2 Satz 1, Absatz 3 Satz 2, in Verbindung mit Absatz 2 Satz 1, oder Absatz 4 Satz 1 des Kapitalanlagegesetzbuchs vorgesehenen Zeitraum noch fortbesteht, oder die eine Erlaubnis nach den §§ 20, 21 oder den §§ 20, 22 des Kapitalanlagegesetzbuchs hat, oder die von einer EU-Verwaltungsgesellschaft ausgegeben werden, die eine Erlaubnis nach Artikel 6 der Richtlinie 2009/65/EG des Europäischen Parlaments und des Rates vom 13. Juli 2009 zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) (ABl. L 302 vom 17.11.2009, S. 32, L 269 vom 13.10.2010, S. 27), die zuletzt durch die Richtlinie 2014/91/EU (ABl. L 257 vom 28.8.2014, S. 186) geändert worden ist, oder nach Artikel 6 der Richtlinie 2011/61/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 über die Verwalter alternativer Investmentfonds und zur Änderung der Richtlinien 2003/41/EG und 2009/65/EG und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 1095/2010 (ABl. L 174 vom 1.7.2011, S. 1, L 115 vom 27.4.2012, S. 35), die zuletzt durch die Richtlinie 2014/65/EU (ABl. L 173 vom 12.6.2014, S. 349, L 74 vom 18.3.2015, S. 38) geändert worden ist, hat, oder auf Anteile oder Aktien an EU-Investmentvermögen oder ausländischen AIF, die nach dem Kapitalanlagegesetzbuch vertrieben werden dürfen, mit Ausnahme solcher AIF, die nach § 330a des Kapitalanlagegesetzbuchs vertrieben werden dürfen, oder auf Vermögensanlagen im Sinne des § 1 Absatz 2 des Vermögensanlagengesetzes, die erstmals öffentlich angeboten werden, beschränken und die Unternehmen nicht befugt sind, sich bei der Erbringung dieser Finanzdienstleistungen Eigentum oder Besitz an Geldern oder Anteilen von Kunden zu verschaffen, es sei denn, das Unternehmen beantragt und erhält eine entsprechende Erlaubnis nach § 32 Absatz 1 des Kreditwesengesetzes oder § 15 Absatz 1 des Wertpapierinstitutsgesetzes; Anteile oder Aktien an Hedgefonds im Sinne des § 283 des Kapitalanlagegesetzbuchs gelten nicht als Anteile an Investmentvermögen im Sinne dieser Vorschrift,
+7. Unternehmen, die als Wertpapierdienstleistung für andere ausschließlich die Anlageberatung und die Anlagevermittlung zwischen Kunden und
 
-8. Unternehmen, die bezüglich Warenderivaten, Emissionszertifikaten oder Derivaten auf Emissionszertifikate Eigengeschäft oder Market-Making betreiben oder ausschließlich Wertpapierdienstleistungen im Sinne des § 2 Absatz 8 Nummer 1 und 3 bis 10 gegenüber den Kunden und Zulieferern ihrer Haupttätigkeit erbringen, sofern a)diese Tätigkeiten in jedem dieser Fälle sowohl auf individueller als auch auf auf Ebene der Unternehmensgruppe aggregierter Basis eine Nebentätigkeit zur Haupttätigkeit darstellen; die Kriterien, wann eine Nebentätigkeit vorliegt, werden in einem auf der Grundlage von Artikel 2 Absatz 4 und Artikel 89 der Richtlinie 2014/65/EU in der jeweils geltenden Fassung erlassenen delegierten Rechtsakt bestimmt,b)das Unternehmen nicht Teil einer Unternehmensgruppe ist, deren Haupttätigkeit in der Erbringung von Wertpapierdienstleistungen im Sinne des § 2 Absatz 8 Satz 1 Nummer 1, 2 Buchstabe b bis d, Nummer 3 bis 10 oder Satz 2, oder in der Tätigkeit als Market Maker in Bezug auf Warenderivate oder in der Erbringung von Bankgeschäften im Sinne des § 1 Absatz 1 Satz 2 des Kreditwesengesetzes besteht,c)das Unternehmen keine hochfrequente algorithmische Handelstechnik anwendet,d)das Unternehmen der Bundesanstalt auf Anforderung die Umstände mitteilt, auf Grund derer es zu der Auffassung gelangt, dass seine Tätigkeit eine Nebentätigkeit zu seiner Haupttätigkeit darstellt,e)das Unternehmen auf Anforderung der Bundesanstalt unverzüglich mitteilt, auf Grund welcher Tatsachen und Berechnungsverfahren gemäß der Delegierten Verordnung (EU) 2017/592 es die Ausnahme in Anspruch nimmt, diese Tätigkeiten in jedem dieser Fälle sowohl auf individueller als auch auf auf Ebene der Unternehmensgruppe aggregierter Basis eine Nebentätigkeit zur Haupttätigkeit darstellen; die Kriterien, wann eine Nebentätigkeit vorliegt, werden in einem auf der Grundlage von Artikel 2 Absatz 4 und Artikel 89 der Richtlinie 2014/65/EU in der jeweils geltenden Fassung erlassenen delegierten Rechtsakt bestimmt, das Unternehmen nicht Teil einer Unternehmensgruppe ist, deren Haupttätigkeit in der Erbringung von Wertpapierdienstleistungen im Sinne des § 2 Absatz 8 Satz 1 Nummer 1, 2 Buchstabe b bis d, Nummer 3 bis 10 oder Satz 2, oder in der Tätigkeit als Market Maker in Bezug auf Warenderivate oder in der Erbringung von Bankgeschäften im Sinne des § 1 Absatz 1 Satz 2 des Kreditwesengesetzes besteht, das Unternehmen keine hochfrequente algorithmische Handelstechnik anwendet, das Unternehmen der Bundesanstalt auf Anforderung die Umstände mitteilt, auf Grund derer es zu der Auffassung gelangt, dass seine Tätigkeit eine Nebentätigkeit zu seiner Haupttätigkeit darstellt, das Unternehmen auf Anforderung der Bundesanstalt unverzüglich mitteilt, auf Grund welcher Tatsachen und Berechnungsverfahren gemäß der Delegierten Verordnung (EU) 2017/592 es die Ausnahme in Anspruch nimmt,
+a) Instituten im Sinne des Kreditwesengesetzes oder Wertpapierinstituten im Sinne des Wertpapierinstitutsgesetzes,
 
-9. Unternehmen, die Wertpapierdienstleistungen ausschließlich in Bezug auf Warenderivate, Emissionszertifikate oder Derivate auf Emissionszertifikate mit dem alleinigen Ziel der Absicherung der Geschäftsrisiken ihrer Kunden erbringen, sofern diese Kunden a)ausschließlich lokale Elektrizitätsunternehmen im Sinne des Artikels 2 Nummer 35 der Richtlinie 2009/72/EG des Europäischen Parlaments und des Rates vom 13. Juli 2009 über gemeinsame Vorschriften für den Elektrizitätsbinnenmarkt und zur Aufhebung der Richtlinie 2003/54/EG (ABl. L 211 vom 14.8.2009, S. 55) oder Erdgasunternehmen im Sinne des Artikels 2 Nummer 1 der Richtlinie 2009/73/EG des Europäischen Parlaments und des Rates vom 13. Juli 2009 über gemeinsame Vorschriften für den Erdgasbinnenmarkt und zur Aufhebung der Richtlinie 2003/55/EG (ABl. L 211 vom 14.8.2009, S. 94) sind,b)zusammen 100 Prozent des Kapitals oder der Stimmrechte der betreffenden Unternehmen halten und dieses gemeinsam kontrollieren undc)nach Nummer 8 ausgenommen wären, wenn sie die betreffenden Wertpapierdienstleistungen selbst erbrächten, ausschließlich lokale Elektrizitätsunternehmen im Sinne des Artikels 2 Nummer 35 der Richtlinie 2009/72/EG des Europäischen Parlaments und des Rates vom 13. Juli 2009 über gemeinsame Vorschriften für den Elektrizitätsbinnenmarkt und zur Aufhebung der Richtlinie 2003/54/EG (ABl. L 211 vom 14.8.2009, S. 55) oder Erdgasunternehmen im Sinne des Artikels 2 Nummer 1 der Richtlinie 2009/73/EG des Europäischen Parlaments und des Rates vom 13. Juli 2009 über gemeinsame Vorschriften für den Erdgasbinnenmarkt und zur Aufhebung der Richtlinie 2003/55/EG (ABl. L 211 vom 14.8.2009, S. 94) sind, zusammen 100 Prozent des Kapitals oder der Stimmrechte der betreffenden Unternehmen halten und dieses gemeinsam kontrollieren und nach Nummer 8 ausgenommen wären, wenn sie die betreffenden Wertpapierdienstleistungen selbst erbrächten,
+b) Instituten oder Finanzunternehmen mit Sitz in einem anderen Staat des Europäischen Wirtschaftsraums, die die Voraussetzungen nach § 53b Abs. 1 Satz 1 oder Abs. 7 des Kreditwesengesetzes erfüllen, oder Wertpapierinstituten nach § 73 Absatz 1 Satz 1 oder § 74 Absatz 1 des Wertpapierinstitutsgesetzes,
 
-10. Unternehmen, die Wertpapierdienstleistungen ausschließlich in Bezug auf Emissionszertifikate oder Derivate auf Emissionszertifikate mit dem alleinigen Ziel der Absicherung der Geschäftsrisiken ihrer Kunden erbringen, sofern diese Kunden a)ausschließlich Anlagenbetreiber im Sinne des § 3 Nummer 2 des Treibhausgas-Emissionshandelsgesetzes sind,b)zusammen 100 Prozent des Kapitals oder der Stimmrechte der betreffenden Unternehmen halten und dieses gemeinsam kontrollieren undc)nach Nummer 8 ausgenommen wären, wenn sie die betreffenden Wertpapierdienstleistungen selbst erbrächten, ausschließlich Anlagenbetreiber im Sinne des § 3 Nummer 2 des Treibhausgas-Emissionshandelsgesetzes sind, zusammen 100 Prozent des Kapitals oder der Stimmrechte der betreffenden Unternehmen halten und dieses gemeinsam kontrollieren und nach Nummer 8 ausgenommen wären, wenn sie die betreffenden Wertpapierdienstleistungen selbst erbrächten,
+c) Unternehmen, die aufgrund einer Rechtsverordnung nach § 53c des Kreditwesengesetzes gleichgestellt oder freigestellt sind,
 
-11. Unternehmen, die ausschließlich Eigengeschäft mit anderen Finanzinstrumenten als Warenderivaten, Emissionszertifikaten oder Derivaten auf Emissionszertifikate betreiben, die keine anderen Wertpapierdienstleistungen erbringen, einschließlich keiner anderen Anlagetätigkeiten, in anderen Finanzinstrumenten als Warenderivaten, Emissionszertifikaten oder Derivaten auf Emissionszertifikate, es sei denn, a)es handelt sich bei diesen Unternehmen um Market Maker,b)die Unternehmen sind entweder Mitglied oder Teilnehmer eines organisierten Marktes oder eines multilateralen Handelssystems, mit Ausnahme von nichtfinanziellen Stellen, die an einem Handelsplatz zum Zweck des Liquiditätsmanagements Geschäfte tätigen oder die in objektiv messbarer Weise die direkt mit der Geschäftstätigkeit oder dem Liquiditäts- und Finanzmanagement verbundenen Risiken dieser nichtfinanziellen Stellen oder ihrer Gruppen verringern,c)die Unternehmen wenden eine hochfrequente algorithmische Handelstechnik an oderd)die Unternehmen betreiben Eigengeschäft bei der Ausführung von Kundenaufträgen, es handelt sich bei diesen Unternehmen um Market Maker, die Unternehmen sind entweder Mitglied oder Teilnehmer eines organisierten Marktes oder eines multilateralen Handelssystems, mit Ausnahme von nichtfinanziellen Stellen, die an einem Handelsplatz zum Zweck des Liquiditätsmanagements Geschäfte tätigen oder die in objektiv messbarer Weise die direkt mit der Geschäftstätigkeit oder dem Liquiditäts- und Finanzmanagement verbundenen Risiken dieser nichtfinanziellen Stellen oder ihrer Gruppen verringern, die Unternehmen wenden eine hochfrequente algorithmische Handelstechnik an oder die Unternehmen betreiben Eigengeschäft bei der Ausführung von Kundenaufträgen,
+d) Kapitalverwaltungsgesellschaften, extern verwalteten Investmentgesellschaften, EU-Verwaltungsgesellschaften oder ausländischen AIF-Verwaltungsgesellschaften oder
+
+e) Anbietern oder Emittenten von Vermögensanlagen im Sinne des § 1 Absatz 2 des Vermögensanlagengesetzes
+
+betreiben, sofern sich diese Wertpapierdienstleistungen auf Anteile oder Aktien von inländischen Investmentvermögen, die von einer Kapitalverwaltungsgesellschaft ausgegeben werden, die eine Erlaubnis nach § 7 oder § 97 Absatz 1 des Investmentgesetzes in der bis zum 21. Juli 2013 geltenden Fassung hat, die für den in § 345 Absatz 2 Satz 1, Absatz 3 Satz 2, in Verbindung mit Absatz 2 Satz 1, oder Absatz 4 Satz 1 des Kapitalanlagegesetzbuchs vorgesehenen Zeitraum noch fortbesteht, oder die eine Erlaubnis nach den §§ 20, 21 oder den §§ 20, 22 des Kapitalanlagegesetzbuchs hat, oder die von einer EU-Verwaltungsgesellschaft ausgegeben werden, die eine Erlaubnis nach Artikel 6 der Richtlinie 2009/65/EG des Europäischen Parlaments und des Rates vom 13. Juli 2009 zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) (ABl. L 302 vom 17.11.2009, S. 32, L 269 vom 13.10.2010, S. 27), die zuletzt durch die Richtlinie 2014/91/EU (ABl. L 257 vom 28.8.2014, S. 186) geändert worden ist, oder nach Artikel 6 der Richtlinie 2011/61/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 über die Verwalter alternativer Investmentfonds und zur Änderung der Richtlinien 2003/41/EG und 2009/65/EG und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 1095/2010 (ABl. L 174 vom 1.7.2011, S. 1, L 115 vom 27.4.2012, S. 35), die zuletzt durch die Richtlinie 2014/65/EU (ABl. L 173 vom 12.6.2014, S. 349, L 74 vom 18.3.2015, S. 38) geändert worden ist, hat, oder auf Anteile oder Aktien an EU-Investmentvermögen oder ausländischen AIF, die nach dem Kapitalanlagegesetzbuch vertrieben werden dürfen, mit Ausnahme solcher AIF, die nach § 330a des Kapitalanlagegesetzbuchs vertrieben werden dürfen, oder auf Vermögensanlagen im Sinne des § 1 Absatz 2 des Vermögensanlagengesetzes, die erstmals öffentlich angeboten werden, beschränken und die Unternehmen nicht befugt sind, sich bei der Erbringung dieser Finanzdienstleistungen Eigentum oder Besitz an Geldern oder Anteilen von Kunden zu verschaffen, es sei denn, das Unternehmen beantragt und erhält eine entsprechende Erlaubnis nach § 32 Absatz 1 des Kreditwesengesetzes oder § 15 Absatz 1 des Wertpapierinstitutsgesetzes; Anteile oder Aktien an Hedgefonds im Sinne des § 283 des Kapitalanlagegesetzbuchs gelten nicht als Anteile an Investmentvermögen im Sinne dieser Vorschrift,
+
+8. Unternehmen, die bezüglich Warenderivaten, Emissionszertifikaten oder Derivaten auf Emissionszertifikate Eigengeschäft oder Market-Making betreiben oder ausschließlich Wertpapierdienstleistungen im Sinne des § 2 Absatz 8 Nummer 1 und 3 bis 10 gegenüber den Kunden und Zulieferern ihrer Haupttätigkeit erbringen, sofern
+
+a) diese Tätigkeiten in jedem dieser Fälle sowohl auf individueller als auch auf auf Ebene der Unternehmensgruppe aggregierter Basis eine Nebentätigkeit zur Haupttätigkeit darstellen; die Kriterien, wann eine Nebentätigkeit vorliegt, werden in einem auf der Grundlage von Artikel 2 Absatz 4 und Artikel 89 der Richtlinie 2014/65/EU in der jeweils geltenden Fassung erlassenen delegierten Rechtsakt bestimmt,
+
+b) das Unternehmen nicht Teil einer Unternehmensgruppe ist, deren Haupttätigkeit in der Erbringung von Wertpapierdienstleistungen im Sinne des § 2 Absatz 8 Satz 1 Nummer 1, 2 Buchstabe b bis d, Nummer 3 bis 10 oder Satz 2, oder in der Tätigkeit als Market Maker in Bezug auf Warenderivate oder in der Erbringung von Bankgeschäften im Sinne des § 1 Absatz 1 Satz 2 des Kreditwesengesetzes besteht,
+
+c) das Unternehmen keine hochfrequente algorithmische Handelstechnik anwendet,
+
+d) das Unternehmen der Bundesanstalt auf Anforderung die Umstände mitteilt, auf Grund derer es zu der Auffassung gelangt, dass seine Tätigkeit eine Nebentätigkeit zu seiner Haupttätigkeit darstellt,
+
+e) das Unternehmen auf Anforderung der Bundesanstalt unverzüglich mitteilt, auf Grund welcher Tatsachen und Berechnungsverfahren gemäß der Delegierten Verordnung (EU) 2017/592 es die Ausnahme in Anspruch nimmt,
+
+9. Unternehmen, die Wertpapierdienstleistungen ausschließlich in Bezug auf Warenderivate, Emissionszertifikate oder Derivate auf Emissionszertifikate mit dem alleinigen Ziel der Absicherung der Geschäftsrisiken ihrer Kunden erbringen, sofern diese Kunden
+
+a) ausschließlich lokale Elektrizitätsunternehmen im Sinne des Artikels 2 Nummer 35 der Richtlinie 2009/72/EG des Europäischen Parlaments und des Rates vom 13. Juli 2009 über gemeinsame Vorschriften für den Elektrizitätsbinnenmarkt und zur Aufhebung der Richtlinie 2003/54/EG (ABl. L 211 vom 14.8.2009, S. 55) oder Erdgasunternehmen im Sinne des Artikels 2 Nummer 1 der Richtlinie 2009/73/EG des Europäischen Parlaments und des Rates vom 13. Juli 2009 über gemeinsame Vorschriften für den Erdgasbinnenmarkt und zur Aufhebung der Richtlinie 2003/55/EG (ABl. L 211 vom 14.8.2009, S. 94) sind,
+
+b) zusammen 100 Prozent des Kapitals oder der Stimmrechte der betreffenden Unternehmen halten und dieses gemeinsam kontrollieren und
+
+c) nach Nummer 8 ausgenommen wären, wenn sie die betreffenden Wertpapierdienstleistungen selbst erbrächten,
+
+10. Unternehmen, die Wertpapierdienstleistungen ausschließlich in Bezug auf Emissionszertifikate oder Derivate auf Emissionszertifikate mit dem alleinigen Ziel der Absicherung der Geschäftsrisiken ihrer Kunden erbringen, sofern diese Kunden
+
+a) ausschließlich Anlagenbetreiber im Sinne des § 3 Nummer 2 des Treibhausgas-Emissionshandelsgesetzes sind,
+
+b) zusammen 100 Prozent des Kapitals oder der Stimmrechte der betreffenden Unternehmen halten und dieses gemeinsam kontrollieren und
+
+c) nach Nummer 8 ausgenommen wären, wenn sie die betreffenden Wertpapierdienstleistungen selbst erbrächten,
+
+11. Unternehmen, die ausschließlich Eigengeschäft mit anderen Finanzinstrumenten als Warenderivaten, Emissionszertifikaten oder Derivaten auf Emissionszertifikate betreiben, die keine anderen Wertpapierdienstleistungen erbringen, einschließlich keiner anderen Anlagetätigkeiten, in anderen Finanzinstrumenten als Warenderivaten, Emissionszertifikaten oder Derivaten auf Emissionszertifikate, es sei denn,
+
+a) es handelt sich bei diesen Unternehmen um Market Maker,
+
+b) die Unternehmen sind entweder Mitglied oder Teilnehmer eines organisierten Marktes oder eines multilateralen Handelssystems, mit Ausnahme von nichtfinanziellen Stellen, die an einem Handelsplatz zum Zweck des Liquiditätsmanagements Geschäfte tätigen oder die in objektiv messbarer Weise die direkt mit der Geschäftstätigkeit oder dem Liquiditäts- und Finanzmanagement verbundenen Risiken dieser nichtfinanziellen Stellen oder ihrer Gruppen verringern,
+
+c) die Unternehmen wenden eine hochfrequente algorithmische Handelstechnik an oder
+
+d) die Unternehmen betreiben Eigengeschäft bei der Ausführung von Kundenaufträgen,
 
 12. Unternehmen, die als Wertpapierdienstleistung ausschließlich die Anlageberatung im Rahmen einer anderen beruflichen Tätigkeit erbringen, ohne sich die Anlageberatung gesondert vergüten zu lassen,
 
@@ -342,7 +499,15 @@ Eine natürliche oder juristische Person oder eine Personengesellschaft gilt als
 
 14. Unternehmen, die das Platzierungsgeschäft ausschließlich für Anbieter oder für Emittenten von Vermögensanlagen im Sinne des § 1 Absatz 2 des Vermögensanlagengesetzes erbringen,
 
-15. Betreiber im Sinne des § 3 Nummer 4 des Treibhausgas-Emissionshandelsgesetzes, wenn sie beim Handel mit Emissionszertifikaten a)ausschließlich Eigengeschäft betreiben,b)keine Anlagevermittlung und keine Abschlussvermittlung betreiben,c)keine hochfrequente algorithmische Handelstechnik anwenden undd)keine anderen Wertpapierdienstleistungen erbringen, ausschließlich Eigengeschäft betreiben, keine Anlagevermittlung und keine Abschlussvermittlung betreiben, keine hochfrequente algorithmische Handelstechnik anwenden und keine anderen Wertpapierdienstleistungen erbringen,
+15. Betreiber im Sinne des § 3 Nummer 4 des Treibhausgas-Emissionshandelsgesetzes, wenn sie beim Handel mit Emissionszertifikaten
+
+a) ausschließlich Eigengeschäft betreiben,
+
+b) keine Anlagevermittlung und keine Abschlussvermittlung betreiben,
+
+c) keine hochfrequente algorithmische Handelstechnik anwenden und
+
+d) keine anderen Wertpapierdienstleistungen erbringen,
 
 16. Übertragungsnetzbetreiber im Sinne des Artikels 2 Nummer 4 der Richtlinie 2009/72/EG oder des Artikels 2 Nummer 4 der Richtlinie 2009/73/EG, wenn sie ihre Aufgaben gemäß diesen Richtlinien, gemäß der Verordnung (EG) Nr. 714/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über die Netzzugangsbedingungen für den grenzüberschreitenden Stromhandel und zur Aufhebung der Verordnung (EG) Nr. 1228/2003 (ABl. L 211 vom 14.8.2009, S. 15), die zuletzt durch die Verordnung (EU) Nr. 543/2013 (ABl. L 163 vom 15.6.2013, S. 1) geändert worden ist, gemäß der Verordnung (EG) Nr. 715/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über die Bedingungen für den Zugang zu den Erdgasfernleitungsnetzen und zur Aufhebung der Verordnung (EG) Nr. 1775/2005 (ABl. L 211 vom 14.8.2009, S. 36; L 229 vom 1.9.2009, S. 29; L 309 vom 24.11.2009, S. 87), die zuletzt durch den Beschluss (EU) 2015/715 (ABl. L 114 vom 5.5.2015, S. 9) geändert worden ist, sowie gemäß den nach diesen Verordnungen erlassenen Netzcodes oder Leitlinien wahrnehmen, Personen, die in ihrem Namen als Dienstleister handeln, um die Aufgaben eines Übertragungsnetzbetreibers gemäß diesen Gesetzgebungsakten sowie gemäß den nach diesen Verordnungen erlassenen Netzcodes oder Leitlinien wahrzunehmen, sowie Betreiber oder Verwalter eines Energieausgleichssystems, eines Rohrleitungsnetzes oder eines Systems zum Ausgleich von Energieangebot und -verbrauch bei der Wahrnehmung solcher Aufgaben, sofern sie die Wertpapierdienstleistung in Bezug auf Warenderivate, die mit dieser Tätigkeit in Zusammenhang stehen, erbringen und sofern sie weder einen Sekundärmarkt noch eine Plattform für den Sekundärhandel mit finanziellen Übertragungsrechten betreiben,
 
@@ -351,6 +516,8 @@ Eine natürliche oder juristische Person oder eine Personengesellschaft gilt als
 18. Kapitalverwaltungsgesellschaften, EU-Verwaltungsgesellschaften und extern verwaltete Investmentgesellschaften, sofern sie nur die kollektive Vermögensverwaltung oder neben der kollektiven Vermögensverwaltung ausschließlich die in § 20 Absatz 2 und 3 des Kapitalanlagegesetzbuchs aufgeführten Dienstleistungen oder Nebendienstleistungen erbringen und
 
 19. Schwarmfinanzierungsdienstleister im Sinne von Artikel 2 Absatz 1 Buchstabe e der Verordnung (EU) 2020/1503, soweit sie Schwarmfinanzierungsdienstleistungen im Sinne von Artikel 2 Absatz 1 Buchstabe a der Verordnung (EU) 2020/1503 erbringen.
+
+Unternehmen, die die Voraussetzungen des Satzes 1 Nummer 9 und 10 erfüllen, haben dies der Bundesanstalt jährlich anzuzeigen.
 
 (2) Ein Unternehmen, das als vertraglich gebundener Vermittler im Sinne des § 2 Absatz 10 Satz 1 des Kreditwesengesetzes oder des § 3 Absatz 2 Satz 1 des Wertpapierinstitutsgesetzes als Wertpapierdienstleistung nur die Anlagevermittlung, das Platzieren von Finanzinstrumenten ohne feste Übernahmeverpflichtung oder Anlageberatung erbringt, gilt nicht als Wertpapierdienstleistungsunternehmen. Seine Tätigkeit wird dem Institut oder Unternehmen zugerechnet, für dessen Rechnung und unter dessen Haftung es seine Tätigkeit erbringt.
 
@@ -366,11 +533,31 @@ Eine natürliche oder juristische Person oder eine Personengesellschaft gilt als
 
 2. er zwar zuvor einen anderen Staat als Herkunftsstaat gewählt hatte, aber seine Wertpapiere in diesem Staat an keinem organisierten Markt mehr zum Handel zugelassen sind.
 
+Die Wahl gilt so lange, bis
+
+1. die Wertpapiere des Emittenten an keinem inländischen organisierten Markt mehr zugelassen sind, sondern stattdessen in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum zum Handel an einem organisierten Markt zugelassen sind und der Emittent einen neuen Herkunftsstaat wählt, oder
+
+2. die Wertpapiere des Emittenten an keinem organisierten Markt in einem Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum mehr zum Handel zugelassen sind.
+
 (2) Ein Emittent im Sinne des § 2 Absatz 13 Nummer 2 kann die Bundesrepublik Deutschland als Herkunftsstaat wählen, wenn
 
 1. er nicht innerhalb der letzten drei Jahre einen anderen Staat als Herkunftsstaat gewählt hat oder
 
 2. er zwar bereits einen anderen Staat als Herkunftsstaat gewählt hatte, aber seine Finanzinstrumente in diesem Staat an keinem organisierten Markt mehr zum Handel zugelassen sind.
+
+Die Wahl gilt so lange, bis
+
+1. der Emittent Wertpapiere im Sinne des § 2 Absatz 13 Nummer 1, die zum Handel an einem organisierten Markt in einem Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum zugelassen sind, begibt,
+
+2. die Finanzinstrumente des Emittenten an keinem organisierten Markt in einem Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum mehr zum Handel zugelassen sind oder
+
+3. der Emittent nach Satz 3 einen neuen Herkunftsstaat wählt.
+
+Ein Emittent im Sinne des § 2 Absatz 13 Nummer 2, der die Bundesrepublik Deutschland als Herkunftsstaat gewählt hat, kann einen neuen Herkunftsstaat wählen, wenn
+
+1. die Finanzinstrumente des Emittenten an keinem inländischen organisierten Markt mehr zugelassen sind, aber stattdessen in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum zum Handel an einem organisierten Markt zugelassen sind, oder
+
+2. die Finanzinstrumente des Emittenten zum Handel an einem organisierten Markt in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum zugelassen sind und seit der Wahl der Bundesrepublik Deutschland als Herkunftsstaat mindestens drei Jahre vergangen sind.
 
 (3) Die Wahl des Herkunftsstaates wird mit der Veröffentlichung nach § 5 wirksam.
 
@@ -380,9 +567,15 @@ Eine natürliche oder juristische Person oder eine Personengesellschaft gilt als
 
 (1) Ein Emittent, dessen Herkunftsstaat nach § 2 Absatz 13 Nummer 1 Buchstabe a die Bundesrepublik Deutschland ist oder der nach § 4 Absatz 1 oder Absatz 2 die Bundesrepublik Deutschland als Herkunftsstaat wählt, hat dies unverzüglich zu veröffentlichen. Außerdem muss er die Information, dass die Bundesrepublik Deutschland sein Herkunftsstaat ist,
 
-1. unverzüglich der das Unternehmensregister führenden Stelle zur Einstellung in das Unternehmensregister übermitteln und
+1. unverzüglich der das Unternehmensregister führenden Stelle zur Einstellung in das Unternehmensregister und zur Weiterleitung an das zentrale europäische Zugangsportal übermitteln und
 
-2. unverzüglich den folgenden Behörden mitteilen: a)der Bundesanstalt für Finanzdienstleistungsaufsicht (Bundesanstalt),b)wenn er seinen Sitz in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum hat, auch der dort zuständigen Behörde im Sinne des Artikels 24 der Richtlinie 2004/109/EG des Europäischen Parlaments und des Rates vom 15. Dezember 2004 zur Harmonisierung der Transparenzanforderungen in Bezug auf Informationen über Emittenten, deren Wertpapiere zum Handel auf einem geregelten Markt zugelassen sind, und zur Änderung der Richtlinie 2001/34/EG (ABl. L 390 vom 31.12.2004, S. 38), die durch die Richtlinie 2013/50/EU (ABl. L 294 vom 6.11.2013, S. 13) geändert worden ist, und,c)wenn seine Finanzinstrumente zum Handel an einem organisierten Markt in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum zugelassen sind, auch der dort zuständigen Behörde im Sinne des Artikels 24 der Richtlinie 2004/109/EG. der Bundesanstalt für Finanzdienstleistungsaufsicht (Bundesanstalt), wenn er seinen Sitz in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum hat, auch der dort zuständigen Behörde im Sinne des Artikels 24 der Richtlinie 2004/109/EG des Europäischen Parlaments und des Rates vom 15. Dezember 2004 zur Harmonisierung der Transparenzanforderungen in Bezug auf Informationen über Emittenten, deren Wertpapiere zum Handel auf einem geregelten Markt zugelassen sind, und zur Änderung der Richtlinie 2001/34/EG (ABl. L 390 vom 31.12.2004, S. 38), die durch die Richtlinie 2013/50/EU (ABl. L 294 vom 6.11.2013, S. 13) geändert worden ist, und, wenn seine Finanzinstrumente zum Handel an einem organisierten Markt in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum zugelassen sind, auch der dort zuständigen Behörde im Sinne des Artikels 24 der Richtlinie 2004/109/EG.
+2. unverzüglich den folgenden Behörden mitteilen:
+
+a) der Bundesanstalt für Finanzdienstleistungsaufsicht (Bundesanstalt),
+
+b) wenn er seinen Sitz in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum hat, auch der dort zuständigen Behörde im Sinne des Artikels 24 der Richtlinie 2004/109/EG des Europäischen Parlaments und des Rates vom 15. Dezember 2004 zur Harmonisierung der Transparenzanforderungen in Bezug auf Informationen über Emittenten, deren Wertpapiere zum Handel auf einem geregelten Markt zugelassen sind, und zur Änderung der Richtlinie 2001/34/EG (ABl. L 390 vom 31.12.2004, S. 38), die durch die Richtlinie 2013/50/EU (ABl. L 294 vom 6.11.2013, S. 13) geändert worden ist, und,
+
+c) wenn seine Finanzinstrumente zum Handel an einem organisierten Markt in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum zugelassen sind, auch der dort zuständigen Behörde im Sinne des Artikels 24 der Richtlinie 2004/109/EG.
 
 (2) Das Bundesministerium der Finanzen kann durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen zur Veröffentlichung des Herkunftsstaates erlassen.
 
@@ -398,19 +591,43 @@ Eine natürliche oder juristische Person oder eine Personengesellschaft gilt als
 
 1. die Zulassung zum Handel an einem geregelten Markt oder
 
-2. den Handel a)an einem geregelten Markt,b)an einem multilateralen Handelssystem oderc)an einem organisierten Handelssystem an einem geregelten Markt, an einem multilateralen Handelssystem oder an einem organisierten Handelssystem
+2. den Handel
+
+a) an einem geregelten Markt,
+
+b) an einem multilateralen Handelssystem oder
+
+c) an einem organisierten Handelssystem
+
+für jeweils höchstens zehn aufeinander folgende Arbeitstage aussetzen oder gegenüber den Betreibern der betreffenden geregelten Märkte oder Handelssysteme die Aussetzung des Handels für einen entsprechenden Zeitraum anordnen. Wurde gegen die in Satz 1 genannten Bestimmungen verstoßen, so kann die Bundesanstalt den Handel an dem betreffenden geregelten Markt, multilateralen Handelssystem oder organisierten Handelssystem untersagen. Wurde gegen die in Satz 1 genannten Bestimmungen verstoßen oder besteht ein hinreichend begründeter Verdacht, dass dagegen verstoßen würde, so kann die Bundesanstalt eine Zulassung zum Handel an einem geregelten Markt untersagen. Die Bundesanstalt kann ferner den Handel der Wertpapiere aussetzen oder von dem Betreiber des betreffenden multilateralen Handelssystems oder organisierten Handelssystems die Aussetzung des Handels verlangen, wenn der Handel angesichts der Lage des Emittenten den Anlegerinteressen abträglich wäre.
 
 (2b) Hat die Bundesanstalt Anhaltspunkte dafür, dass ein Emittent im Sinne des Artikels 1 Buchstabe a der Verordnung (EU) 2023/2631 oder eine Verbriefungszweckgesellschaft im Sinne des Artikels 2 Nummer 2 der Verordnung (EU) 2017/2402 des Europäischen Parlaments und des Rates vom 12. Dezember 2017 zur Festlegung eines allgemeinen Rahmens für Verbriefungen und zur Schaffung eines spezifischen Rahmens für einfache, transparente und standardisierte Verbriefung und zur Änderung der Richtlinien 2009/65/EG, 2009/138/EG, 2011/61/EU und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 648/2012 (ABl. L 347 vom 28.12.2017, S. 35), die zuletzt durch die Verordnung (EU) 2021/557 (ABl. L 116 vom 6.4.2021, S. 1) geändert worden ist, oder ein Originator im Sinne des Artikels 2 Nummer 3 der Verordnung (EU) 2017/2402 gegen Bestimmungen in Titel II Kapitel 2, Artikel 18 oder Artikel 19 der Verordnung (EU) 2023/2631 verstoßen hat, kann sie die
 
 1. Zulassung der betreffenden Anleihe zum Handel an einem geregelten Markt oder
 
-2. den Handel a)an einem geregelten Markt,b)an einem multilateralen Handelssystem oderc)an einem organisierten Handelssystem an einem geregelten Markt, an einem multilateralen Handelssystem oder an einem organisierten Handelssystem
+2. den Handel
+
+a) an einem geregelten Markt,
+
+b) an einem multilateralen Handelssystem oder
+
+c) an einem organisierten Handelssystem
+
+für jeweils höchstens zehn aufeinanderfolgende Arbeitstage aussetzen oder gegenüber den Betreibern der betreffenden geregelten Märkte oder Handelssysteme die Aussetzung des Handels für einen entsprechenden Zeitraum anordnen.
 
 (2c) Hat die Bundesanstalt Anhaltspunkte dafür, dass ein Emittent im Sinne des Artikels 1 Buchstabe a der Verordnung (EU) 2023/2631 oder eine Verbriefungszweckgesellschaft im Sinne des Artikels 2 Nummer 2 der Verordnung (EU) 2017/2402 oder ein Originator im Sinne des Artikels 2 Nummer 3 der Verordnung (EU) 2017/2402 gegen Bestimmungen in Titel II Kapitel 2, Artikel 18 oder Artikel 19 der Verordnung (EU) 2023/2631 verstößt, so kann sie
 
 1. die Zulassung der betreffenden Anleihe zum Handel an einem geregelten Markt oder
 
-2. den Handel a)an einem geregelten Markt,b)an einem multilateralen Handelssystem oderc)an einem organisierten Handelssystem an einem geregelten Markt, an einem multilateralen Handelssystem oder an einem organisierten Handelssystem
+2. den Handel
+
+a) an einem geregelten Markt,
+
+b) an einem multilateralen Handelssystem oder
+
+c) an einem organisierten Handelssystem
+
+untersagen.
 
 (2d) Verhängt die Bundesanstalt nach Artikel 42 der Verordnung (EU) Nr. 600/2014 oder die Europäische Wertpapier- und Marktaufsichtsbehörde nach Artikel 40 der Verordnung (EU) Nr. 600/2014 ein Verbot oder eine Beschränkung, so kann die Bundesanstalt zudem anordnen, dass die Zulassung zum Handel an einem geregelten Markt ausgesetzt oder eingeschränkt wird, solange dieses Verbot oder diese Beschränkungen gelten.
 
@@ -426,11 +643,25 @@ Eine natürliche oder juristische Person oder eine Personengesellschaft gilt als
 
 2. die Verbreitung von emittentenfinanzierten Analysen durch Wertpapierdienstleistungsunternehmen aussetzen,
 
+wenn emittentengesponserte Analysen nicht im Einklang mit den nach Artikel 24 Absatz 3c der Richtlinie 2014/65/EU erlassenen technischen Regulierungsstandards (EU-Verhaltenskodex für emittentengesponserte Analysen) erstellt wurden.
+
 (3) Die Bundesanstalt kann von jedermann Auskünfte, die Vorlage von Unterlagen oder sonstigen Daten und die Überlassung von Kopien verlangen sowie Personen laden und vernehmen, um
 
 1. zu überwachen, ob die Verbote oder Gebote der in § 1 Absatz 1 Nummer 8 aufgeführten Rechtsvorschriften eingehalten werden, oder
 
 2. zu prüfen, ob die Voraussetzungen für eine Maßnahme nach § 15 dieses Gesetzes, nach Artikel 42 der Verordnung (EU) 600/2014 oder nach Artikel 63 der Verordnung (EU) Nr. 2019/1238 vorliegen.
+
+Sie kann insbesondere folgende Angaben verlangen:
+
+1. über Veränderungen im Bestand in Finanzinstrumenten,
+
+2. über die Identität weiterer Personen, insbesondere der Auftraggeber und der aus Geschäften berechtigten oder verpflichteten Personen,
+
+3. über Volumen und Zweck einer mittels eines Warenderivats eingegangenen Position oder offenen Forderung sowie
+
+4. über alle Vermögenswerte oder Verbindlichkeiten am Basismarkt.
+
+Auf Verlangen der Bundesanstalt sind die Informationen nach den Sätzen 1 und 2 elektronisch zu übermitteln. Für den Fall, dass ein Zugang zum Melde- und Veröffentlichungssystem der Bundesanstalt bereits besteht oder verpflichtend einzurichten ist, sind die Informationen nach Satz 1 auf Verlangen der Bundesanstalt auf diesem Weg zu übermitteln. Die Bundesanstalt kann zudem die Übermittlung in einem von ihr bestimmten Format verlangen. Gesetzliche Auskunfts- oder Aussageverweigerungsrechte sowie gesetzliche Verschwiegenheitspflichten bleiben unberührt. Im Hinblick auf die Verbote und Gebote der Verordnung (EU) 2016/1011 gelten die Sätze 1 und 3 bezüglich der Erteilung von Auskünften, der Vorladung und der Vernehmung jedoch nur gegenüber solchen Personen, die an der Bereitstellung eines Referenzwertes im Sinne der Verordnung (EU) 2016/1011 beteiligt sind oder die dazu beitragen.
 
 (4) Von einem Wertpapierdienstleistungsunternehmen, das algorithmischen Handel im Sinne des § 80 Absatz 2 Satz 1 betreibt, kann die Bundesanstalt insbesondere jederzeit Informationen über seinen algorithmischen Handel und die für diesen Handel eingesetzten Systeme anfordern, soweit dies auf Grund von Anhaltspunkten für die Überwachung der Einhaltung eines Verbots oder Gebots dieses Gesetzes erforderlich ist. Die Bundesanstalt kann insbesondere eine Beschreibung der algorithmischen Handelsstrategien, von Einzelheiten der Handelsparameter oder Handelsobergrenzen, denen das System unterliegt, von den wichtigsten Verfahren zur Überprüfung der Risiken und Einhaltung der Vorgaben des § 80 sowie von Einzelheiten über seine Systemprüfung verlangen.
 
@@ -474,11 +705,15 @@ Eine natürliche oder juristische Person oder eine Personengesellschaft gilt als
 
 3. Verkehrsdaten im Sinne der §§ 9 und 12 des Telekommunikation-Digitale-Dienste-Datenschutz-Gesetzes,
 
+die sich im Besitz dieser Unternehmen befinden, verlangen, soweit dies auf Grund von Anhaltspunkten für die Überwachung der Einhaltung eines Verbots oder Gebots nach den Artikeln 14 und 15 der Verordnung (EU) Nr. 596/2014, nach der Verordnung (EU) Nr. 600/2014 sowie den auf ihrer Grundlage erlassenen delegierten Rechtsakten und Durchführungsrechtsakten der Europäischen Kommission, nach der Verordnung (EU) 2016/1011 oder nach Vorschriften der Abschnitte 9 bis 11 dieses Gesetzes sowie den zur Durchführung dieser Vorschriften erlassenen Rechtsverordnungen erforderlich ist. Das Briefgeheimnis sowie das Post- und Fernmeldegeheimnis nach Artikel 10 des Grundgesetzes werden insoweit eingeschränkt.
+
 ### § 8 — Übermittlung und Herausgabe marktbezogener Daten; Verordnungsermächtigung
 
 (1) Von Börsen und Betreibern von Märkten, an denen Finanzinstrumente gehandelt werden, kann die Bundesanstalt insbesondere verlangen, dass die Daten, die zur Erfüllung der Aufgaben der Bundesanstalt nach § 54, nach Artikel 4 der Verordnung (EU) Nr. 596/2014, nach Artikel 27 der Verordnung (EU) Nr. 600/2014 und den auf Grundlage dieser Artikel sowie den auf Grundlage von Artikel 57 der Richtlinie 2014/65/EU erlassenen delegierten Rechtsakten und Durchführungsrechtsakten erforderlich sind, in standardisierter und elektronischer Form übermittelt werden. Die Bundesanstalt kann, insbesondere auf Grund der Meldungen, die sie nach Artikel 4 der Verordnung (EU) Nr. 596/2014 erhält, auf ihrer Internetseite Informationen dazu veröffentlichen, welcher Emittent beantragt oder genehmigt hat, dass seine Finanzinstrumente auf einem Handelsplatz gehandelt oder zum Handel zugelassen werden und welche Finanzinstrumente dies betrifft.
 
 (2) Von Marktteilnehmern, die an Spotmärkten im Sinne des Artikels 3 Absatz 1 Nummer 16 der Verordnung (EU) Nr. 596/2014 tätig sind, kann die Bundesanstalt insbesondere Auskünfte und die Meldung von Geschäften in Warenderivaten verlangen, soweit dies auf Grund von Anhaltspunkten für die Überwachung der Einhaltung eines Verbots nach den Artikeln 14 und 15 der Verordnung (EU) Nr. 596/2014 in Bezug auf Warenderivate erforderlich ist. Der Bundesanstalt ist unter den Voraussetzungen des Satzes 1 ferner der direkte Zugriff auf die Handelssysteme von Händlern zu gewähren. Die Bundesanstalt kann verlangen, dass die Informationen nach Satz 1 in standardisierter Form übermittelt werden. § 6 Absatz 15 gilt entsprechend.
+
+(3) Das Bundesministerium der Finanzen kann durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen über Inhalt, Art, Umfang und Form der nach Absatz 1 Satz 1 und Absatz 2 zu übermittelnden Mitteilungen und über die zulässigen Datenträger und Übertragungswege sowie zu Form, Inhalt, Umfang und Darstellung der Veröffentlichung nach Absatz 1 Satz 2 erlassen. Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
 
 > § 8 Abs. 3 Kursivdruck: Weiterhin in § 8 anstelle des früheren § 8 (jetzt § 21) ausgewiesen gem. Art. 3 Nr. 10 u. 19 G v. 23.6.2017 I 1693. Abs. 3 wurde mit Wirkung vom 25.6.2017 dem früheren § 8 angefügt.
 
@@ -500,21 +735,45 @@ Eine natürliche oder juristische Person oder eine Personengesellschaft gilt als
 
 4. bei einem Verstoß gegen eine der in Nummer 1 genannten Vorschriften auf ihrer Internetseite eine Warnung unter Nennung des verantwortlichen Wertpapierdienstleistungsunternehmens sowie der Art des Verstoßes veröffentlichen; § 125 Absatz 3 und 5 gilt entsprechend.
 
+Die in Satz 2 genannten Befugnisse stehen der Bundesanstalt vorbehaltlich von § 34d Absatz 8 Nummer 5, § 34e Absatz 2 und § 34g Absatz 1 Satz 2 Nummer 5 der Gewerbeordnung, jeweils in Verbindung mit einer hierzu erlassenen Rechtsverordnung, § 5 Absatz 6a des Kapitalanlagegesetzbuchs, § 308a des Versicherungsaufsichtsgesetzes und § 47 des Kreditwesengesetzes auch gegenüber sonstigen Personen oder Personenvereinigungen zu, die über ein PRIIP beraten, es verkaufen oder Hersteller von PRIIP sind.
+
 (2) Außer für Versicherungsunternehmen unter Landesaufsicht ist die Bundesanstalt zuständige Behörde im Sinne des Artikels 23b Absatz 7 und des Artikels 40 Absatz 1 der Verordnung (EU) 2016/1011. Sie überwacht die Einhaltung der Verbote und Gebote der Verordnung (EU) 2016/1011 sowie der delegierten Rechtsakte und Durchführungsrechtsakte der Europäischen Kommission, die auf der Grundlage dieser Verordnung erlassen worden sind, und kann Anordnungen treffen, die zu ihrer Durchsetzung geeignet und erforderlich sind. Insbesondere kann sie
 
 1. Maßnahmen zur korrekten Information der Öffentlichkeit über die Bereitstellung eines Referenzwertes treffen und Richtigstellungen verlangen,
 
 2. von Kontributoren, die an Spotmärkten tätig sind und dabei Daten zur Erstellung eines Rohstoff-Referenzwertes bereitstellen, Auskünfte und die Meldung von Geschäften verlangen, soweit dies erforderlich ist, um die Einhaltung der Gebote und Verbote der Verordnung (EU) 2016/1011 in Bezug auf diese Rohstoff-Referenzwerte zu überwachen; hierbei gelten § 8 Absatz 2 Satz 2 und 3 und die Vorschriften einer nach § 8 Absatz 3 erlassenen Rechtsverordnung entsprechend,
 
-3. bei einem Verstoß gegen die Artikel 4 bis 16, 21, 23 bis 29 und 34 der Verordnung (EU) 2016/1011 oder gegen eine vollziehbare Anordnung der Bundesanstalt, die im Zusammenhang mit einer Untersuchung betreffend die Einhaltung der Pflichten nach dieser Verordnung gemäß Nummer 1 oder 2, § 6 Absatz 2, 3 Satz 4, Absatz 8, 11 bis 13, § 7 Absatz 2 ergangen ist a)von einem beaufsichtigten Unternehmen im Sinne des Artikels 3 Absatz 1 Nummer 17 dieser Verordnung eine dauerhafte Einstellung der den Verstoß begründenden Handlungen oder Verhaltensweisen verlangen,b)bezüglich eines beaufsichtigten Unternehmens im Sinne des Artikels 3 Absatz 1 Nummer 17 dieser Verordnung eine Warnung gemäß § 6 Absatz 9 unter Nennung der natürlichen oder juristischen Person oder Personenvereinigung, die den Verstoß begangen hat, veröffentlichen,c)die Zulassung oder Registrierung eines Administrators entziehen oder aussetzen,d)einer Person für einen Zeitraum von bis zu zwei Jahren die Wahrnehmung von Führungsaufgaben bei einem Administrator oder beaufsichtigten Kontributor untersagen, wenn die Person den Verstoß vorsätzlich oder grob fahrlässig begangen hat und dieses Verhalten trotz Verwarnung durch die Bundesanstalt fortsetzt. von einem beaufsichtigten Unternehmen im Sinne des Artikels 3 Absatz 1 Nummer 17 dieser Verordnung eine dauerhafte Einstellung der den Verstoß begründenden Handlungen oder Verhaltensweisen verlangen, bezüglich eines beaufsichtigten Unternehmens im Sinne des Artikels 3 Absatz 1 Nummer 17 dieser Verordnung eine Warnung gemäß § 6 Absatz 9 unter Nennung der natürlichen oder juristischen Person oder Personenvereinigung, die den Verstoß begangen hat, veröffentlichen, die Zulassung oder Registrierung eines Administrators entziehen oder aussetzen, einer Person für einen Zeitraum von bis zu zwei Jahren die Wahrnehmung von Führungsaufgaben bei einem Administrator oder beaufsichtigten Kontributor untersagen, wenn die Person den Verstoß vorsätzlich oder grob fahrlässig begangen hat und dieses Verhalten trotz Verwarnung durch die Bundesanstalt fortsetzt.
+3. bei einem Verstoß gegen die Artikel 4 bis 16, 21, 23 bis 29 und 34 der Verordnung (EU) 2016/1011 oder gegen eine vollziehbare Anordnung der Bundesanstalt, die im Zusammenhang mit einer Untersuchung betreffend die Einhaltung der Pflichten nach dieser Verordnung gemäß Nummer 1 oder 2, § 6 Absatz 2, 3 Satz 4, Absatz 8, 11 bis 13, § 7 Absatz 2 ergangen ist
+
+a) von einem beaufsichtigten Unternehmen im Sinne des Artikels 3 Absatz 1 Nummer 17 dieser Verordnung eine dauerhafte Einstellung der den Verstoß begründenden Handlungen oder Verhaltensweisen verlangen,
+
+b) bezüglich eines beaufsichtigten Unternehmens im Sinne des Artikels 3 Absatz 1 Nummer 17 dieser Verordnung eine Warnung gemäß § 6 Absatz 9 unter Nennung der natürlichen oder juristischen Person oder Personenvereinigung, die den Verstoß begangen hat, veröffentlichen,
+
+c) die Zulassung oder Registrierung eines Administrators entziehen oder aussetzen,
+
+d) einer Person für einen Zeitraum von bis zu zwei Jahren die Wahrnehmung von Führungsaufgaben bei einem Administrator oder beaufsichtigten Kontributor untersagen, wenn die Person den Verstoß vorsätzlich oder grob fahrlässig begangen hat und dieses Verhalten trotz Verwarnung durch die Bundesanstalt fortsetzt.
 
 (3) Die Bundesanstalt überwacht die Einhaltung der Verbote und Gebote der Verordnung (EU) 2019/2088 und der Verordnung (EU) 2020/852 sowie der auf deren Grundlage erlassenen delegierten Rechtsakte und technischen Durchführungs- und Regulierungsstandards der Europäischen Kommission. Gegenüber einem Wertpapierdienstleistungsunternehmen, das Anlageberatung oder Finanzportfolioverwaltung erbringt, kann sie die hierfür erforderlichen Maßnahmen treffen.
 
 (4) Die Bundesanstalt kann Anordnungen treffen, die zur Durchsetzung der Verbote und Gebote der Verordnung (EU) 2020/1503 sowie der auf deren Grundlage erlassenen delegierten Rechtsakte und Durchführungsrechtsakte der Europäischen Kommission geeignet und erforderlich sind. Insbesondere kann die Bundesanstalt
 
-1. beim Vorliegen eines Verstoßes oder eines hinreichend begründeten Verdachts eines Verstoßes gegen die Verordnung (EU) 2020/1503,a)den Umstand bekannt machen, dass ein Schwarmfinanzierungsdienstleister im Sinne des Artikels 2 Absatz 1 Buchstabe e der Verordnung (EU) 2020/1503 oder ein Dritter, der zur Wahrnehmung von Aufgaben im Zusammenhang mit solchen Dienstleistungen benannt wurde, seinen Verpflichtungen insbesondere aus den Kapiteln II, IV und V der Verordnung (EU) 2020/1503 nicht nachkommt,b)zur Gewährleistung des Anlegerschutzes nach Kapitel IV der Verordnung (EU) 2020/1053 oder des reibungslosen Funktionierens des Marktes alle wesentlichen Informationen, die die Erbringung von Schwarmfinanzierungsdienstleistungen im Sinne des Artikels 2 Absatz 1 Buchstabe a der Verordnung (EU) 2020/1503 beeinflussen können, bekannt machen oder von einem Schwarmfinanzierungsdienstleister im Sinne des Artikels 2 Absatz 1 Buchstabe e der Verordnung (EU) 2020/1503 oder von einem Dritten, der zur Wahrnehmung von Aufgaben im Zusammenhang von solchen Dienstleistungen benannt wurde, die Bekanntgabe dieser Informationen verlangen,c)die Erbringung von Schwarmfinanzierungsdienstleistungen im Sinne des Artikels 2 Absatz 1 Buchstabe a der Verordnung (EU) 2020/1503 aussetzen oder von einem Schwarmfinanzierungsdienstleister im Sinne des Artikels 2 Absatz 1 Buchstabe e der Verordnung (EU) 2020/1503 die Aussetzung der Erbringung von solchen Schwarmfinanzierungsdienstleistungen verlangen, wenn die Bundesanstalt der Auffassung ist, dass die Erbringung dieser Schwarmfinanzierungsdienstleistungen den Anlegerinteressen abträglich wäre,d)vorbehaltlich der Zustimmung der Kunden im Sinne von Artikel 2 Absatz 1 Buchstabe g der Verordnung (EU) 2020/1503 und des übernehmenden Schwarmfinanzierungsdienstleisters im Sinne des Artikels 2 Absatz 1 Buchstabe e der Verordnung (EU) 2020/1503 bestehende Verträge an einen anderen Schwarmfinanzierungsdienstleister übertragen, falls einem Schwarmfinanzierungsdienstleister die Zulassung nach Artikel 17 Absatz 1 Unterabsatz 1 Buchstabe c entzogen wurde, den Umstand bekannt machen, dass ein Schwarmfinanzierungsdienstleister im Sinne des Artikels 2 Absatz 1 Buchstabe e der Verordnung (EU) 2020/1503 oder ein Dritter, der zur Wahrnehmung von Aufgaben im Zusammenhang mit solchen Dienstleistungen benannt wurde, seinen Verpflichtungen insbesondere aus den Kapiteln II, IV und V der Verordnung (EU) 2020/1503 nicht nachkommt, zur Gewährleistung des Anlegerschutzes nach Kapitel IV der Verordnung (EU) 2020/1053 oder des reibungslosen Funktionierens des Marktes alle wesentlichen Informationen, die die Erbringung von Schwarmfinanzierungsdienstleistungen im Sinne des Artikels 2 Absatz 1 Buchstabe a der Verordnung (EU) 2020/1503 beeinflussen können, bekannt machen oder von einem Schwarmfinanzierungsdienstleister im Sinne des Artikels 2 Absatz 1 Buchstabe e der Verordnung (EU) 2020/1503 oder von einem Dritten, der zur Wahrnehmung von Aufgaben im Zusammenhang von solchen Dienstleistungen benannt wurde, die Bekanntgabe dieser Informationen verlangen, die Erbringung von Schwarmfinanzierungsdienstleistungen im Sinne des Artikels 2 Absatz 1 Buchstabe a der Verordnung (EU) 2020/1503 aussetzen oder von einem Schwarmfinanzierungsdienstleister im Sinne des Artikels 2 Absatz 1 Buchstabe e der Verordnung (EU) 2020/1503 die Aussetzung der Erbringung von solchen Schwarmfinanzierungsdienstleistungen verlangen, wenn die Bundesanstalt der Auffassung ist, dass die Erbringung dieser Schwarmfinanzierungsdienstleistungen den Anlegerinteressen abträglich wäre, vorbehaltlich der Zustimmung der Kunden im Sinne von Artikel 2 Absatz 1 Buchstabe g der Verordnung (EU) 2020/1503 und des übernehmenden Schwarmfinanzierungsdienstleisters im Sinne des Artikels 2 Absatz 1 Buchstabe e der Verordnung (EU) 2020/1503 bestehende Verträge an einen anderen Schwarmfinanzierungsdienstleister übertragen, falls einem Schwarmfinanzierungsdienstleister die Zulassung nach Artikel 17 Absatz 1 Unterabsatz 1 Buchstabe c entzogen wurde,
+1. beim Vorliegen eines Verstoßes oder eines hinreichend begründeten Verdachts eines Verstoßes gegen die Verordnung (EU) 2020/1503,
 
-2. bei einem hinreichend begründeten Verdacht für das Vorliegen eines Verstoßes gegen die Verordnung (EU) 2020/1503 in jedem einzelnen Fall a)ein Schwarmfinanzierungsangebot im Sinne des Artikels 2 Absatz 1 Buchstabe f der Verordnung (EU) 2020/1503 untersagen oder für maximal zehn aufeinanderfolgende Arbeitstage aussetzen,b)die Erbringung von Schwarmfinanzierungsdienstleistungen im Sinne des Artikels 2 Absatz 1 Buchstabe a der Verordnung (EU) 2020/1503 für maximal zehn aufeinanderfolgende Arbeitstage aussetzen oder von einem Schwarmfinanzierungsdienstleister im Sinne des Artikels 2 Absatz 1 Buchstabe e der Verordnung (EU) 2020/1503 für maximal zehn aufeinanderfolgende Arbeitstage die Aussetzung der Erbringung von solchen Schwarmfinanzierungsdienstleistungen verlangen,c)Marketingmitteilungen im Sinne des Artikels 2 Absatz 1 Buchstabe o der Verordnung (EU) 2020/1503 untersagen oder für maximal zehn aufeinanderfolgende Arbeitstage aussetzen oder Schwarmfinanzierungsdienstleistern im Sinne des Artikels 2 Absatz 1 Buchstabe e der Verordnung (EU) 2020/1503 oder Dritten, die mit der Wahrnehmung von Funktionen in Bezug auf die Schwarmfinanzierungsdienstleistungen beauftragt wurden, vorschreiben, solche Marketingmitteilungen zu unterlassen oder für maximal zehn aufeinanderfolgende Arbeitstage auszusetzen, ein Schwarmfinanzierungsangebot im Sinne des Artikels 2 Absatz 1 Buchstabe f der Verordnung (EU) 2020/1503 untersagen oder für maximal zehn aufeinanderfolgende Arbeitstage aussetzen, die Erbringung von Schwarmfinanzierungsdienstleistungen im Sinne des Artikels 2 Absatz 1 Buchstabe a der Verordnung (EU) 2020/1503 für maximal zehn aufeinanderfolgende Arbeitstage aussetzen oder von einem Schwarmfinanzierungsdienstleister im Sinne des Artikels 2 Absatz 1 Buchstabe e der Verordnung (EU) 2020/1503 für maximal zehn aufeinanderfolgende Arbeitstage die Aussetzung der Erbringung von solchen Schwarmfinanzierungsdienstleistungen verlangen, Marketingmitteilungen im Sinne des Artikels 2 Absatz 1 Buchstabe o der Verordnung (EU) 2020/1503 untersagen oder für maximal zehn aufeinanderfolgende Arbeitstage aussetzen oder Schwarmfinanzierungsdienstleistern im Sinne des Artikels 2 Absatz 1 Buchstabe e der Verordnung (EU) 2020/1503 oder Dritten, die mit der Wahrnehmung von Funktionen in Bezug auf die Schwarmfinanzierungsdienstleistungen beauftragt wurden, vorschreiben, solche Marketingmitteilungen zu unterlassen oder für maximal zehn aufeinanderfolgende Arbeitstage auszusetzen,
+a) den Umstand bekannt machen, dass ein Schwarmfinanzierungsdienstleister im Sinne des Artikels 2 Absatz 1 Buchstabe e der Verordnung (EU) 2020/1503 oder ein Dritter, der zur Wahrnehmung von Aufgaben im Zusammenhang mit solchen Dienstleistungen benannt wurde, seinen Verpflichtungen insbesondere aus den Kapiteln II, IV und V der Verordnung (EU) 2020/1503 nicht nachkommt,
+
+b) zur Gewährleistung des Anlegerschutzes nach Kapitel IV der Verordnung (EU) 2020/1053 oder des reibungslosen Funktionierens des Marktes alle wesentlichen Informationen, die die Erbringung von Schwarmfinanzierungsdienstleistungen im Sinne des Artikels 2 Absatz 1 Buchstabe a der Verordnung (EU) 2020/1503 beeinflussen können, bekannt machen oder von einem Schwarmfinanzierungsdienstleister im Sinne des Artikels 2 Absatz 1 Buchstabe e der Verordnung (EU) 2020/1503 oder von einem Dritten, der zur Wahrnehmung von Aufgaben im Zusammenhang von solchen Dienstleistungen benannt wurde, die Bekanntgabe dieser Informationen verlangen,
+
+c) die Erbringung von Schwarmfinanzierungsdienstleistungen im Sinne des Artikels 2 Absatz 1 Buchstabe a der Verordnung (EU) 2020/1503 aussetzen oder von einem Schwarmfinanzierungsdienstleister im Sinne des Artikels 2 Absatz 1 Buchstabe e der Verordnung (EU) 2020/1503 die Aussetzung der Erbringung von solchen Schwarmfinanzierungsdienstleistungen verlangen, wenn die Bundesanstalt der Auffassung ist, dass die Erbringung dieser Schwarmfinanzierungsdienstleistungen den Anlegerinteressen abträglich wäre,
+
+d) vorbehaltlich der Zustimmung der Kunden im Sinne von Artikel 2 Absatz 1 Buchstabe g der Verordnung (EU) 2020/1503 und des übernehmenden Schwarmfinanzierungsdienstleisters im Sinne des Artikels 2 Absatz 1 Buchstabe e der Verordnung (EU) 2020/1503 bestehende Verträge an einen anderen Schwarmfinanzierungsdienstleister übertragen, falls einem Schwarmfinanzierungsdienstleister die Zulassung nach Artikel 17 Absatz 1 Unterabsatz 1 Buchstabe c entzogen wurde,
+
+2. bei einem hinreichend begründeten Verdacht für das Vorliegen eines Verstoßes gegen die Verordnung (EU) 2020/1503 in jedem einzelnen Fall
+
+a) ein Schwarmfinanzierungsangebot im Sinne des Artikels 2 Absatz 1 Buchstabe f der Verordnung (EU) 2020/1503 untersagen oder für maximal zehn aufeinanderfolgende Arbeitstage aussetzen,
+
+b) die Erbringung von Schwarmfinanzierungsdienstleistungen im Sinne des Artikels 2 Absatz 1 Buchstabe a der Verordnung (EU) 2020/1503 für maximal zehn aufeinanderfolgende Arbeitstage aussetzen oder von einem Schwarmfinanzierungsdienstleister im Sinne des Artikels 2 Absatz 1 Buchstabe e der Verordnung (EU) 2020/1503 für maximal zehn aufeinanderfolgende Arbeitstage die Aussetzung der Erbringung von solchen Schwarmfinanzierungsdienstleistungen verlangen,
+
+c) Marketingmitteilungen im Sinne des Artikels 2 Absatz 1 Buchstabe o der Verordnung (EU) 2020/1503 untersagen oder für maximal zehn aufeinanderfolgende Arbeitstage aussetzen oder Schwarmfinanzierungsdienstleistern im Sinne des Artikels 2 Absatz 1 Buchstabe e der Verordnung (EU) 2020/1503 oder Dritten, die mit der Wahrnehmung von Funktionen in Bezug auf die Schwarmfinanzierungsdienstleistungen beauftragt wurden, vorschreiben, solche Marketingmitteilungen zu unterlassen oder für maximal zehn aufeinanderfolgende Arbeitstage auszusetzen,
 
 3. die Erbringung von Schwarmfinanzierungsdienstleistungen untersagen, wenn sie das Vorliegen eines Verstoßes gegen die Verordnung (EU) 2020/1503 feststellt.
 
@@ -554,6 +813,8 @@ Widerspruch und Anfechtungsklage gegen Maßnahmen nach § 6 Absatz 1 bis 13 und 
 
 3. anordnen, dass Märkte, an denen Finanzinstrumente gehandelt werden, mit Ausnahme von Börsen im Sinne des § 2 des Börsengesetzes, schließen oder geschlossen bleiben oder die Tätigkeit der systematischen Internalisierung eingestellt wird.
 
+Die Bundesanstalt kann Anordnungen nach Satz 2 Nummer 1 und 2 auch gegenüber einem öffentlich-rechtlichen Rechtsträger oder gegenüber einer Börse erlassen.
+
 (2) Die Bundesanstalt kann anordnen, dass Personen, die Geschäfte in Finanzinstrumenten tätigen, ihre Positionen in diesen Finanzinstrumenten veröffentlichen und gleichzeitig der Bundesanstalt mitteilen müssen. Die Bundesanstalt kann Mitteilungen nach Satz 1 auf ihrer Internetseite öffentlich bekannt machen.
 
 (3) § 6 Absatz 3, 11, 14 und 16 ist entsprechend anzuwenden.
@@ -587,6 +848,8 @@ Widerspruch und Anfechtungsklage gegen Maßnahmen nach § 6 Absatz 1 bis 13 und 
 2. hinsichtlich der Auswirkungen von Aufsichtsfragen auf die Börsen- und Marktstrukturen sowie den Wettbewerb im Handel mit Finanzinstrumenten,
 
 3. bei der Abgrenzung von Zuständigkeiten zwischen der Bundesanstalt und den Börsenaufsichtsbehörden sowie bei Fragen der Zusammenarbeit.
+
+Der Wertpapierrat kann bei der Bundesanstalt Vorschläge zur allgemeinen Weiterentwicklung der Aufsichtspraxis einbringen. Die Bundesanstalt berichtet dem Wertpapierrat mindestens einmal jährlich über die Aufsichtstätigkeit, die Weiterentwicklung der Aufsichtspraxis sowie über die internationale Zusammenarbeit.
 
 (3) Der Wertpapierrat wird mindestens einmal jährlich vom Präsidenten der Bundesanstalt einberufen. Er ist ferner auf Verlangen von einem Drittel seiner Mitglieder einzuberufen. Jedes Mitglied hat das Recht, Beratungsvorschläge einzubringen.
 
@@ -628,6 +891,8 @@ Widerspruch und Anfechtungsklage gegen Maßnahmen nach § 6 Absatz 1 bis 13 und 
 
 4. die zuständigen Stellen nach Satz 1 und die Europäische Wertpapier- und Marktaufsichtsbehörde über Anordnungen nach § 9 Absatz 2 zur Beschränkung von Positionen in Warenderivaten.
 
+Die Unterrichtung nach Satz 4 Nummer 3 und 4 muss mindestens 24 Stunden vor Bekanntgabe der Anordnung erfolgen; wenn dies im Ausnahmefall nicht möglich ist, muss die Unterrichtung spätestens vor der Bekanntgabe erfolgen. Die Unterrichtung nach Satz 4 Nummer 3 und 4 umfasst Angaben über Auskunfts- und Vorlageersuchen gemäß § 6 Absatz 3 Satz 2 Nummer 1 einschließlich ihrer Begründung und den Adressaten sowie über den Umfang von Anordnungen gemäß § 9 Absatz 2 einschließlich ihres Adressatenkreises, der betroffenen Finanzinstrumente, Positionsschranken und Ausnahmen, die nach § 56 Absatz 3 gewährt wurden. Betrifft eine in Satz 4 Nummer 3 und 4 genannte Maßnahme Energiegroßhandelsprodukte, so unterrichtet die Bundesanstalt auch die durch die Verordnung (EG) Nr. 713/2009 gegründete Agentur für die Zusammenarbeit der Energieregulierungsbehörden.
+
 (9) Die Regelungen über die internationale Rechtshilfe in Strafsachen bleiben unberührt.
 
 (10) Die Bundesanstalt kann mit den zuständigen Stellen anderer als der in Absatz 1 genannten Staaten entsprechend den Absätzen 1 bis 9 zusammenarbeiten und Vereinbarungen über den Informationsaustausch abschließen. Absatz 7 Satz 5 und 6 findet mit der Maßgabe Anwendung, dass Informationen, die von diesen Stellen übermittelt werden, nur unter Beachtung einer Zweckbestimmung der übermittelnden Stelle verarbeitet und nur mit ausdrücklicher Zustimmung der übermittelnden Stelle der Deutschen Bundesbank oder dem Bundeskartellamt mitgeteilt werden dürfen, sofern dies für die Erfüllung ihrer Aufgaben erforderlich ist. Absatz 7 Satz 8 findet keine Anwendung. Die Übermittlung personenbezogener Daten muss im Einklang mit Kapitel V der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2) in der jeweils geltenden Fassung und mit den sonstigen allgemeinen datenschutzrechtlichen Vorschriften stehen. Die Bundesanstalt unterrichtet die Europäische Wertpapier- und Marktaufsichtsbehörde über den Abschluss von Vereinbarungen nach Satz 1.
@@ -666,6 +931,8 @@ Die Bundesanstalt übermittelt der Europäischen Kommission auf Verlangen diejen
 
 7. zuständige Behörden im Sinne von Artikel 2 Absatz 1 Buchstabe r der Verordnung (EU) 2020/1503,
 
+soweit diese Stellen die Informationen zur Erfüllung ihrer Aufgaben benötigen. Für die bei den in Satz 3 Nummer 1 bis 4 genannten Stellen beschäftigten Personen sowie von diesen Stellen beauftragten Personen gilt die Verschwiegenheitspflicht nach Satz 1 entsprechend. Befindet sich eine in Satz 3 Nummer 1 bis 4 genannte Stelle in einem anderen Staat, so dürfen die Tatsachen nur weitergegeben werden, wenn die bei dieser Stelle beschäftigten und die von dieser Stelle beauftragten Personen einer dem Satz 1 entsprechenden Verschwiegenheitspflicht unterliegen.
+
 (2) Die §§ 93, 97 und 105 Absatz 1, § 111 Absatz 5 in Verbindung mit § 105 Absatz 1 sowie § 116 Absatz 1 der Abgabenordnung gelten für die in Absatz 1 Satz 1 und 2 bezeichneten Personen nur, soweit die Finanzbehörden die Kenntnisse für die Durchführung eines Verfahrens wegen einer Steuerstraftat oder eines Besteuerungsverfahrens benötigen, es sei denn, der Weitergabe der Informationen stehen andere Vorschriften entgegen. Die in Satz 1 genannten Vorschriften sind jedoch nicht anzuwenden, soweit Tatsachen betroffen sind,
 
 1. die den in Absatz 1 Satz 1 oder Satz 2 bezeichneten Personen durch eine Stelle eines anderen Staates im Sinne von Absatz 1 Satz 3 Nummer 2 oder durch von dieser Stelle beauftragte Personen mitgeteilt worden sind oder
@@ -696,6 +963,8 @@ Die Bundesanstalt übermittelt der Europäischen Kommission auf Verlangen diejen
 
 2. die Art und Weise der Übermittlung einer Mitteilung nach Artikel 16 Absatz 1 und 2 der Verordnung (EU) Nr. 596/2014.
 
+Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
+
 ### § 24 — Verpflichtung des Insolvenzverwalters
 
 (1) Wird über das Vermögen eines nach diesem Gesetz zu einer Handlung Verpflichteten ein Insolvenzverfahren eröffnet, hat der Insolvenzverwalter den Schuldner bei der Erfüllung der Pflichten nach diesem Gesetz zu unterstützen, insbesondere indem er aus der Insolvenzmasse die hierfür erforderlichen Mittel bereitstellt.
@@ -710,7 +979,23 @@ Die Bundesanstalt übermittelt der Europäischen Kommission auf Verlangen diejen
 
 2. nach den in § 1 Absatz 1 Nummer 8 genannten Verordnungen der europäischen Union und den europäischen Rechtsakten, die zur Durchführung dieser Verordnungen erlassen worden sind,
 
+elektronisch übermittelt werden müssen. Die Rechtsverordnung kann nähere Bestimmungen treffen über Art, Umfang, Zeitpunkt, Form und Datenformat der Einreichungen nach Satz 1 und sie kann festlegen, welches elektronische Kommunikationsverfahren für die jeweilige Vorlagepflicht bei der Bundesanstalt zu nutzen ist und welche Bestimmungen für dessen Nutzung gelten, sowie dass eine Verpflichtung zur Einrichtung eines Zugangs zu einem Melde- und Veröffentlichungssystem der Bundesanstalt besteht.
+
 (2) Das Bundesministerium der Finanzen kann die Ermächtigung nach Absatz 1 durch Rechtsverordnung auf die Bundesanstalt übertragen. Rechtsverordnungen nach Absatz 1 bedürfen nicht der Zustimmung des Bundesrates.
+
+### § 24b — Meldungen zum zentralen europäischen Zugangsportal
+
+(1) Die Informationen nach § 124 Absatz 1 werden von der Bundesanstalt an die Europäische Wertpapier- und Marktaufsichtsbehörde als Betreiberin des zentralen europäischen Zugangsportals im Sinne des Artikels 1 Absatz 1 der Verordnung (EU) 2023/2859 des Europäischen Parlaments und des Rates vom 13. Dezember 2023 zur Einrichtung eines zentralen europäischen Zugangsportals für den zentralisierten Zugriff auf öffentlich verfügbare, für Finanzdienstleistungen, Kapitalmärkte und Nachhaltigkeit relevante Informationen (ABl. L, 2023/2859, 20.12.2023; L, 2024/90097, 12.2.2024), die durch die Richtlinie (EU) 2024/1760 (L, 2024/1760, 5.7.2024) geändert worden ist, gemeldet.
+
+(2) Die Informationen nach Absatz 1 sind in einem datenextrahierbaren Format im Sinne von Artikel 2 Nummer 3 der Verordnung (EU) 2023/2859 zu übermitteln und ihnen sind die folgenden Metadaten beizufügen:
+
+1. der vollständige Name der natürlichen Person oder alle Firmen der juristischen Person, auf die sich die Informationen beziehen,
+
+2. soweit verfügbar, die Rechtsträgerkennung der juristischen Person,
+
+3. die Art der Informationen nach Artikel 7 Absatz 3 Buchstabe c der Verordnung (EU) 2023/2859,
+
+4. die Angabe, ob die Informationen personenbezogene Daten enthalten.
 
 ## Abschnitt 3: Marktmissbrauchsüberwachung
 
@@ -722,11 +1007,13 @@ Artikel 15 in Verbindung mit Artikel 12 Absatz 1 bis 4 der Verordnung (EU) Nr. 5
 
 2. ausländische Zahlungsmittel im Sinne des § 51 des Börsengesetzes,
 
+die an einer inländischen Börse oder einem vergleichbaren Markt in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum gehandelt werden.
+
 ### § 26 — Übermittlung von Insiderinformationen und von Eigengeschäften; Verordnungsermächtigung
 
-(1) Ein Inlandsemittent, ein MTF-Emittent oder ein OTF-Emittent, der gemäß Artikel 17 Absatz 1, 7 oder 8 der Verordnung (EU) Nr. 596/2014 verpflichtet ist, Insiderinformationen zu veröffentlichen, hat diese vor ihrer Veröffentlichung den Geschäftsführungen der Handelsplätze, an denen seine Finanzinstrumente zum Handel zugelassen oder in den Handel einbezogen sind, mitzuteilen sowie unverzüglich nach ihrer Veröffentlichung der Bundesanstalt sowie der das Unternehmensregister führenden Stelle zur Einstellung in das Unternehmensregister zu übermitteln.
+(1) Ein Inlandsemittent, ein MTF-Emittent oder ein OTF-Emittent, der gemäß Artikel 17 Absatz 1, 7 oder 8 der Verordnung (EU) Nr. 596/2014 verpflichtet ist, Insiderinformationen zu veröffentlichen, hat diese vor ihrer Veröffentlichung den Geschäftsführungen der Handelsplätze, an denen seine Finanzinstrumente zum Handel zugelassen oder in den Handel einbezogen sind, mitzuteilen sowie gleichzeitig mit der Veröffentlichung der das Unternehmensregister führenden Stelle zur Einstellung in das Unternehmensregister und zur Weiterleitung an das zentrale europäische Zugangsportal, sowie unverzüglich nach ihrer Veröffentlichung der Bundesanstalt zu übermitteln.
 
-(2) Ein Inlandsemittent, ein MTF-Emittent oder ein OTF-Emittent, der gemäß Artikel 19 Absatz 3 der Verordnung (EU) Nr. 596/2014 verpflichtet ist, Informationen zu Eigengeschäften von Führungskräften zu veröffentlichen, hat diese Informationen unverzüglich, jedoch nicht vor ihrer Veröffentlichung, der das Unternehmensregister führenden Stelle zur Einstellung in das Unternehmensregister zu übermitteln sowie die Veröffentlichung der Bundesanstalt mitzuteilen.
+(2) Ein Inlandsemittent, ein MTF-Emittent oder ein OTF-Emittent, der gemäß Artikel 19 Absatz 3 der Verordnung (EU) Nr. 596/2014 verpflichtet ist, Informationen zu Eigengeschäften von Führungskräften zu veröffentlichen, hat diese Informationen gleichzeitig mit der Veröffentlichung, der das Unternehmensregister führenden Stelle zur Einstellung in das Unternehmensregister und zur Weiterleitung an das zentrale europäische Zugangsportal zu übermitteln sowie die Veröffentlichung der Bundesanstalt mitzuteilen.
 
 (3) Verstößt der Emittent gegen die Verpflichtungen nach Absatz 1 oder nach Artikel 17 Absatz 1, 7 oder 8 der Verordnung (EU) Nr. 596/2014, so ist er einem anderen nur unter den Voraussetzungen der §§ 97 und 98 zum Ersatz des daraus entstehenden Schadens verpflichtet. Schadensersatzansprüche, die auf anderen Rechtsgrundlagen beruhen, bleiben unberührt.
 
@@ -745,6 +1032,8 @@ Artikel 15 in Verbindung mit Artikel 12 Absatz 1 bis 4 der Verordnung (EU) Nr. 5
 6. die Art und Weise der Übermittlung sowie der Sprache einer Meldung nach Artikel 19 Absatz 1 der Verordnung (EU) Nr. 596/2014 und
 
 7. den Inhalt, die Art, den Umfang und die Form einer zusätzlichen Veröffentlichung der Informationen nach Artikel 19 Absatz 3 der Verordnung (EU) Nr. 596/2014 durch die Bundesanstalt gemäß Artikel 19 Absatz 3 Unterabsatz 3 der Verordnung (EU) Nr. 596/2014.
+
+Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
 
 ### § 27 — Aufzeichnungspflichten
 
@@ -772,11 +1061,17 @@ Wertpapierdienstleistungsunternehmen sowie Unternehmen mit Sitz im Inland, die a
 
 (1) Die Bundesanstalt ist unbeschadet des § 6 des Kreditwesengesetzes nach diesem Gesetz zuständig für die Einhaltung der Vorschriften nach den Artikeln 4, 4a, 5 und 7 bis 13 der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates vom 4. Juli 2012 über OTC-Derivate, zentrale Gegenparteien und Transaktionsregister (ABl. L 201 vom 27.7.2012, S. 1), soweit sich nicht aus § 3 Absatz 5 oder § 5 Absatz 6 des Börsengesetzes etwas anderes ergibt. Die Bundesanstalt ist zuständige Behörde im Sinne des Artikels 62 Absatz 4, des Artikels 63 Absatz 3 bis 7, des Artikels 68 Absatz 3 und des Artikels 74 Absatz 1 bis 3 der Verordnung (EU) Nr. 648/2012. Soweit in der Verordnung (EU) Nr. 648/2012 nichts Abweichendes geregelt ist, gelten die Vorschriften der Abschnitte 1 und 2 dieses Gesetzes, mit Ausnahme der §§ 22 und 23, entsprechend.
 
+(1a) Die Bundesanstalt kann Zwangsgelder verhängen nach
+
+1. Artikel 7a Absatz 9 Unterabsatz 2 der Verordnung (EU) Nr. 648/2012 in der Fassung vom 27. November 2024 gegen finanzielle oder nichtfinanzielle Gegenparteien unter Beachtung der Maßgaben nach Artikel 7a Absatz 9 Untersatz 3 und 4 der Verordnung (EU) Nr. 648/2012 in der Fassung vom 27. November 2024, und
+
+2. Artikel 12 Absatz 1a Unterabsatz 1 der Verordnung (EU) Nr. 648/2012 in der Fassung vom 27. November 2024 gegen Einrichtungen unter Beachtung der Maßgaben nach Artikel 12 Absatz 1a Untersatz 2 der Verordnung (EU) Nr. 648/2012 in der Fassung vom 27. November 2024.
+
 (2) Eine inländische finanzielle Gegenpartei im Sinne des Artikels 2 Nummer 8 der Verordnung (EU) Nr. 648/2012 hat, wenn sie eine Garantie im Sinne der Artikel 1 und 2 Absatz 1 der Delegierten Verordnung (EU) Nr. 285/2014 der Kommission vom 13. Februar 2014 zur Ergänzung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates im Hinblick auf technische Regulierungsstandards in Bezug auf unmittelbare, wesentliche und vorhersehbare Auswirkungen von Kontrakten innerhalb der Union und die Verhinderung der Umgehung von Vorschriften und Pflichten (ABl. L 85 vom 21.3.2014, S. 1) in der jeweils geltenden Fassung gewährt oder erweitert, durch geeignete Maßnahmen, insbesondere durch Vertragsgestaltung und Kontrollen, sicherzustellen, dass die an garantierten OTC-Derivatekontrakten beteiligten, in einem Drittstaat ansässigen Einrichtungen nicht gegen auf diese garantierten OTC-Derivatekontrakte anwendbare Bestimmungen der Verordnung (EU) Nr. 648/2012 verstoßen.
 
 (3) Inländische Clearingmitglieder im Sinne des Artikels 2 Nummer 14 der Verordnung (EU) Nr. 648/2012 sowie Handelsplätze im Sinne des Artikels 2 Nummer 4 der Verordnung (EU) Nr. 648/2012 dürfen Clearingdienste einer in einem Drittstaat ansässigen zentralen Gegenpartei im Sinne des Artikels 25 Absatz 1 der Verordnung (EU) Nr. 648/2012 nur nutzen, wenn diese von der Europäischen Wertpapier- und Marktaufsichtsbehörde anerkannt wurde.
 
-(4) Die Bundesanstalt übt die ihr nach Absatz 1 in Verbindung mit der Verordnung (EU) Nr. 648/2012 übertragenen Befugnisse aus, soweit dies für die Wahrnehmung ihrer Aufgaben und die Überwachung der Einhaltung der in der Verordnung (EU) Nr. 648/2012 geregelten Pflichten erforderlich ist.
+(4) Die Bundesanstalt übt die ihr nach den Absätzen 1 und 1a in Verbindung mit der Verordnung (EU) Nr. 648/2012 übertragenen Befugnisse aus, soweit dies für die Wahrnehmung ihrer Aufgaben und die Überwachung der Einhaltung der in der Verordnung (EU) Nr. 648/2012 geregelten Pflichten erforderlich ist.
 
 (5) Sofern die Bundesanstalt als zuständige Behörde nach Absatz 1 tätig wird oder Befugnisse nach Absatz 4 ausübt, sind die vorzulegenden Unterlagen in deutscher Sprache und auf Verlangen der Bundesanstalt zusätzlich in englischer Sprache zu erstellen und vorzulegen. Die Bundesanstalt kann gestatten, dass die Unterlagen ausschließlich in englischer Sprache erstellt und vorgelegt werden.
 
@@ -795,6 +1090,8 @@ Das Bundesministerium der Finanzen kann durch Rechtsverordnung, die nicht der Zu
 1. OTC-Derivate im Sinne des Artikels 2 Nummer 7 der Verordnung (EU) Nr. 648/2012 mit einem Gesamtnominalvolumen von mehr als 200 Millionen Euro und
 
 2. mehr als 200 OTC-Derivatekontrakte im Sinne des Artikels 2 Nummer 7 der Verordnung (EU) Nr. 648/2012
+
+eingegangen sind, haben durch einen geeigneten Prüfer innerhalb von neun Monaten nach Ablauf des Geschäftsjahres prüfen und bescheinigen zu lassen, dass sie über geeignete Systeme verfügen, die die Einhaltung der Anforderungen nach Artikel 4 Absatz 1, 2 und 3 Unterabsatz 2, Artikel 9 Absatz 1 bis 3, Artikel 10 Absatz 1 bis 3 sowie Artikel 11 Absatz 1, 2 und 3 Satz 2 und Absatz 5 bis 11 Unterabsatz 1 der Verordnung (EU) Nr. 648/2012, nach Artikel 28 Absatz 1 bis 3 der Verordnung (EU) Nr. 600/2014 sowie nach einer auf Grund des § 31 dieses Gesetzes erlassenen Rechtsverordnung sicherstellen. Für die Zwecke der Berechnung der Schwelle nach Satz 1 Nummer 1 und 2 sind solche Geschäfte nicht zu berücksichtigen, die als gruppeninterne Geschäfte der Ausnahme des Artikels 4 Absatz 2 der Verordnung (EU) Nr. 648/2012 unterliegen oder von den Anforderungen des Artikels 11 Absatz 3 der Verordnung (EU) Nr. 648/2012 befreit sind. Die Pflichten nach Satz 1 gelten nicht für solche Unternehmen, die den Prüfungspflichten nach § 35 des Versicherungsaufsichtsgesetzes oder den Prüfungspflichten nach § 29 des Kreditwesengesetzes unterliegen.
 
 (2) Geeignete Prüfer im Sinne des Absatzes 1 Satz 1 sind Wirtschaftsprüfer, vereidigte Buchprüfer sowie Wirtschaftsprüfungs- und Buchprüfungsgesellschaften, die hinsichtlich des Prüfungsgegenstandes über ausreichende Kenntnisse verfügen. Die Kapitalgesellschaft hat den Prüfer spätestens 15 Monate nach Beginn des Geschäftsjahres, auf das sich die Prüfung erstreckt, zu bestellen.
 
@@ -884,6 +1181,8 @@ Das Bundesministerium der Finanzen kann durch Rechtsverordnung, die nicht der Zu
 
 2. der Vorgaben nach den Artikeln 5 bis 14, 16 bis 19, 23 bis 25, 28 bis 30 und 45 Absatz 3 der Verordnung (EU) 2022/2554, auch in Verbindung mit einer Delegierten Verordnung nach den Artikeln 15, 16, 20, 28 oder Artikel 30 der Verordnung (EU) 2022/2554, sofern im Einzelfall eine Prüfung dieser Vorschriften nicht auch nach § 78 Absatz 1 des Wertpapierinstitutsgesetzes oder § 29 des Kreditwesengesetzes zu erfolgen hat,
 
+auch ohne besonderen Anlass Prüfungen bei den Schwarmfinanzierungsdienstleistern im Sinne des Artikels 2 Absatz 1 Buchstabe e der Verordnung (EU) 2020/1503, bei den Unternehmen, mit denen eine Auslagerungsvereinbarung besteht oder bestand, und bei sonstigen zur Durchführung eingeschalteten dritten Personen oder Unternehmen vornehmen.
+
 (2) Unbeschadet des Absatzes 1 ist einmal jährlich durch einen geeigneten Prüfer zu prüfen, ob die Schwarmfinanzierungsdienstleister die nach der Verordnung (EU) 2020/1503 einzuhaltenden Pflichten sowie die in Absatz 1 Nummer 2 angeführten Vorgaben nach der Verordnung (EU) 2022/2554 erfüllen. Die Bundesanstalt kann auf Antrag von der jährlichen Prüfung ganz oder teilweise unter Berücksichtigung der Art und des Umfangs der betriebenen Geschäfte absehen. Der Schwarmfinanzierungsdienstleister hat den geeigneten Prüfer spätestens zum Ablauf desjenigen Geschäftsjahres zu bestellen, auf das sich die Prüfung erstreckt. Bei Schwarmfinanzierungsdienstleistern, die einem genossenschaftlichen Prüfungsverband angehören oder durch die Prüfungsstelle eines Sparkassen- und Giroverbandes geprüft werden, wird die Prüfung durch den zuständigen Prüfungsverband oder die zuständige Prüfungsstelle, soweit hinsichtlich Letzterer das Landesrecht dies vorsieht, vorgenommen. Geeignete Prüfer sind darüber hinaus Wirtschaftsprüfer, vereidigte Buchprüfer sowie Wirtschaftsprüfungs- und Buchprüfungsgesellschaften, die hinsichtlich des Prüfungsgegenstandes über ausreichende Kenntnisse verfügen.
 
 (3) Über die Prüfung nach Absatz 2 ist ein Prüfungsbericht zu erstellen und auf Anforderung der Bundesanstalt vorzulegen. Die wesentlichen Prüfungsergebnisse sind in einem Fragebogen zusammenzufassen, der dem Prüfungsbericht beizufügen ist. Der Fragebogen ist auch dann bei der Bundesanstalt einzureichen, wenn ein Prüfungsbericht nach Satz 1 nicht angefordert wird. Der Fragebogen ist unverzüglich nach Beendigung der Prüfung einzureichen.
@@ -932,6 +1231,8 @@ Das Bundesministerium der Finanzen kann durch Rechtsverordnung, die nicht der Zu
 
 8. die bei dem Meldepflichtigen als Sicherheit verwahrt werden, sofern der Meldepflichtige die Stimmrechte hält und die Absicht bekundet, diese Stimmrechte auszuüben.
 
+Für die Zurechnung nach Satz 1 Nummer 2 bis 8 stehen dem Meldepflichtigen Tochterunternehmen des Meldepflichtigen gleich. Stimmrechte des Tochterunternehmens werden dem Meldepflichtigen in voller Höhe zugerechnet.
+
 (2) Dem Meldepflichtigen werden auch Stimmrechte eines Dritten aus Aktien des Emittenten, für den die Bundesrepublik Deutschland der Herkunftsstaat ist, in voller Höhe zugerechnet, mit dem der Meldepflichtige oder sein Tochterunternehmen sein Verhalten in Bezug auf diesen Emittenten auf Grund einer Vereinbarung oder in sonstiger Weise abstimmt; ausgenommen sind Vereinbarungen in Einzelfällen. Ein abgestimmtes Verhalten setzt voraus, dass der Meldepflichtige oder sein Tochterunternehmen und der Dritte sich über die Ausübung von Stimmrechten verständigen oder mit dem Ziel einer dauerhaften und erheblichen Änderung der unternehmerischen Ausrichtung des Emittenten in sonstiger Weise zusammenwirken. Für die Berechnung des Stimmrechtsanteils des Dritten gilt Absatz 1 entsprechend.
 
 (3) Wird eine Vollmacht im Falle des Absatzes 1 Satz 1 Nummer 6 nur zur Ausübung der Stimmrechte für eine Hauptversammlung erteilt, ist es für die Erfüllung der Mitteilungspflicht nach § 33 Absatz 1 und 2 in Verbindung mit Absatz 1 Satz 1 Nummer 6 ausreichend, wenn die Mitteilung lediglich bei Erteilung der Vollmacht abgegeben wird. Die Mitteilung muss die Angabe enthalten, wann die Hauptversammlung stattfindet und wie hoch nach Erlöschen der Vollmacht oder des Ausübungsermessens der Stimmrechtsanteil sein wird, der dem Bevollmächtigten zugerechnet wird.
@@ -944,11 +1245,17 @@ Das Bundesministerium der Finanzen kann durch Rechtsverordnung, die nicht der Zu
 
 2. auf die ein beherrschender Einfluss ausgeübt werden kann,
 
+ohne dass es auf die Rechtsform oder den Sitz ankommt.
+
 (2) Nicht als Tochterunternehmen im Sinne dieses Abschnitts gilt ein Wertpapierdienstleistungsunternehmen hinsichtlich der Beteiligungen, die von ihm im Rahmen einer Wertpapierdienstleistung nach § 2 Absatz 3 Satz 1 Nummer 7 verwaltet werden, wenn
 
 1. das Wertpapierdienstleistungsunternehmen die Stimmrechte, die mit den betreffenden Aktien verbunden sind, unabhängig vom Mutterunternehmen ausübt,
 
-2. das Wertpapierdienstleistungsunternehmen a)die Stimmrechte nur auf Grund von in schriftlicher Form oder über elektronische Hilfsmittel erteilten Weisungen ausüben darf oderb)durch geeignete Vorkehrungen sicherstellt, dass die Finanzportfolioverwaltung unabhängig von anderen Dienstleistungen und unter Bedingungen erfolgt, die gleichwertig sind denen der Richtlinie 2009/65/EG des Europäischen Parlaments und des Rates vom 13. Juli 2009 zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) (ABl. L 302 vom 17.11.2009, S. 32) in der jeweils geltenden Fassung, die Stimmrechte nur auf Grund von in schriftlicher Form oder über elektronische Hilfsmittel erteilten Weisungen ausüben darf oder durch geeignete Vorkehrungen sicherstellt, dass die Finanzportfolioverwaltung unabhängig von anderen Dienstleistungen und unter Bedingungen erfolgt, die gleichwertig sind denen der Richtlinie 2009/65/EG des Europäischen Parlaments und des Rates vom 13. Juli 2009 zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) (ABl. L 302 vom 17.11.2009, S. 32) in der jeweils geltenden Fassung,
+2. das Wertpapierdienstleistungsunternehmen
+
+a) die Stimmrechte nur auf Grund von in schriftlicher Form oder über elektronische Hilfsmittel erteilten Weisungen ausüben darf oder
+
+b) durch geeignete Vorkehrungen sicherstellt, dass die Finanzportfolioverwaltung unabhängig von anderen Dienstleistungen und unter Bedingungen erfolgt, die gleichwertig sind denen der Richtlinie 2009/65/EG des Europäischen Parlaments und des Rates vom 13. Juli 2009 zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) (ABl. L 302 vom 17.11.2009, S. 32) in der jeweils geltenden Fassung,
 
 3. das Mutterunternehmen der Bundesanstalt den Namen des Wertpapierdienstleistungsunternehmens und die für dessen Überwachung zuständige Behörde oder das Fehlen einer solchen Behörde mitteilt und
 
@@ -1010,6 +1317,8 @@ Das Bundesministerium der Finanzen kann durch Rechtsverordnung, die nicht der Zu
 
 4. sie der Bundesanstalt unverzüglich, spätestens innerhalb von vier Handelstagen mitteilt, dass sie hinsichtlich der betreffenden Aktien als Market Maker tätig ist; für den Beginn der Frist gilt § 33 Absatz 1 Satz 3 und 4 entsprechend.
 
+Die Person kann die Mitteilung auch schon zu dem Zeitpunkt abgeben, an dem sie beabsichtigt, hinsichtlich der betreffenden Aktien als Market Maker tätig zu werden.
+
 (6) Stimmrechte aus Aktien, die nach den Absätzen 1 bis 5 bei der Berechnung des Stimmrechtsanteils unberücksichtigt bleiben, können mit Ausnahme von Absatz 3 Nummer 2 nicht ausgeübt werden.
 
 (7) Das Bundesministerium der Finanzen kann durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf,
@@ -1032,9 +1341,17 @@ Das Bundesministerium der Finanzen kann durch Rechtsverordnung, die nicht der Zu
 
 (1) Die Mitteilungspflicht nach § 33 Absatz 1 und 2 gilt bei Erreichen, Überschreiten oder Unterschreiten der in § 33 Absatz 1 Satz 1 genannten Schwellen mit Ausnahme der Schwelle von 3 Prozent entsprechend für unmittelbare oder mittelbare Inhaber von Instrumenten, die
 
-1. dem Inhaber entweder a)bei Fälligkeit ein unbedingtes Recht auf Erwerb mit Stimmrechten verbundener und bereits ausgegebener Aktien eines Emittenten, für den die Bundesrepublik Deutschland der Herkunftsstaat ist, oderb)ein Ermessen in Bezug auf sein Recht auf Erwerb dieser Aktienverleihen, oder bei Fälligkeit ein unbedingtes Recht auf Erwerb mit Stimmrechten verbundener und bereits ausgegebener Aktien eines Emittenten, für den die Bundesrepublik Deutschland der Herkunftsstaat ist, oder ein Ermessen in Bezug auf sein Recht auf Erwerb dieser Aktien
+1. dem Inhaber entweder
+
+a) bei Fälligkeit ein unbedingtes Recht auf Erwerb mit Stimmrechten verbundener und bereits ausgegebener Aktien eines Emittenten, für den die Bundesrepublik Deutschland der Herkunftsstaat ist, oder
+
+b) ein Ermessen in Bezug auf sein Recht auf Erwerb dieser Aktien
+
+verleihen, oder
 
 2. sich auf Aktien im Sinne der Nummer 1 beziehen und eine vergleichbare wirtschaftliche Wirkung haben wie die in Nummer 1 genannten Instrumente, unabhängig davon, ob sie einen Anspruch auf physische Lieferung einräumen oder nicht.
+
+Die §§ 36 und 37 gelten entsprechend.
 
 (2) Instrumente im Sinne des Absatzes 1 können insbesondere sein:
 
@@ -1064,7 +1381,7 @@ Das Bundesministerium der Finanzen kann durch Rechtsverordnung, die nicht der Zu
 
 ### § 40 — Veröffentlichungspflichten des Emittenten und Übermittlung an das Unternehmensregister
 
-(1) Ein Inlandsemittent hat Informationen nach § 33 Absatz 1 Satz 1, Absatz 2 und § 38 Absatz 1 Satz 1 sowie § 39 Absatz 1 Satz 1 oder nach entsprechenden Vorschriften anderer Mitgliedstaaten der Europäischen Union oder anderer Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum unverzüglich, spätestens drei Handelstage nach Zugang der Mitteilung zu veröffentlichen; er übermittelt sie außerdem unverzüglich, jedoch nicht vor ihrer Veröffentlichung der das Unternehmensregister führenden Stelle zur Einstellung in das Unternehmensregister. Erreicht, überschreitet oder unterschreitet ein Inlandsemittent in Bezug auf eigene Aktien entweder selbst, über ein Tochterunternehmen oder über eine in eigenem Namen, aber für Rechnung dieses Emittenten handelnde Person die Schwellen von 5 Prozent oder 10 Prozent durch Erwerb, Veräußerung oder auf sonstige Weise, gilt Satz 1 entsprechend mit der Maßgabe, dass abweichend von Satz 1 eine Erklärung zu veröffentlichen ist, deren Inhalt sich nach § 33 Absatz 1 Satz 1, auch in Verbindung mit einer Rechtsverordnung nach § 33 Absatz 5 bestimmt, und die Veröffentlichung spätestens vier Handelstage nach Erreichen, Überschreiten oder Unterschreiten der genannten Schwellen zu erfolgen hat; wenn für den Emittenten die Bundesrepublik Deutschland der Herkunftsstaat ist, ist außerdem die Schwelle von 3 Prozent maßgeblich.
+(1) Ein Inlandsemittent hat Informationen nach § 33 Absatz 1 Satz 1, Absatz 2 und § 38 Absatz 1 Satz 1 sowie § 39 Absatz 1 Satz 1 oder nach entsprechenden Vorschriften anderer Mitgliedstaaten der Europäischen Union oder anderer Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum unverzüglich, spätestens drei Handelstage nach Zugang der Mitteilung zu veröffentlichen; er übermittelt sie gleichzeitig mit der Veröffentlichung der das Unternehmensregister führenden Stelle zur Einstellung in das Unternehmensregister und zur Weiterleitung an das zentrale europäische Zugangsportal. Erreicht, überschreitet oder unterschreitet ein Inlandsemittent in Bezug auf eigene Aktien entweder selbst, über ein Tochterunternehmen oder über eine in eigenem Namen, aber für Rechnung dieses Emittenten handelnde Person die Schwellen von 5 Prozent oder 10 Prozent durch Erwerb, Veräußerung oder auf sonstige Weise, gilt Satz 1 entsprechend mit der Maßgabe, dass abweichend von Satz 1 eine Erklärung zu veröffentlichen ist, deren Inhalt sich nach § 33 Absatz 1 Satz 1, auch in Verbindung mit einer Rechtsverordnung nach § 33 Absatz 5 bestimmt, und die Veröffentlichung spätestens vier Handelstage nach Erreichen, Überschreiten oder Unterschreiten der genannten Schwellen zu erfolgen hat; wenn für den Emittenten die Bundesrepublik Deutschland der Herkunftsstaat ist, ist außerdem die Schwelle von 3 Prozent maßgeblich.
 
 (2) Der Inlandsemittent hat gleichzeitig mit der Veröffentlichung nach Absatz 1 Satz 1 und 2 diese der Bundesanstalt mitzuteilen.
 
@@ -1076,7 +1393,7 @@ Das Bundesministerium der Finanzen kann durch Rechtsverordnung, die nicht der Zu
 
 ### § 41 — Veröffentlichung der Gesamtzahl der Stimmrechte und Übermittlung an das Unternehmensregister
 
-(1) Ist es bei einem Inlandsemittenten zu einer Zu- oder Abnahme von Stimmrechten gekommen, so ist er verpflichtet, die Gesamtzahl der Stimmrechte unter Angabe der auf diese entfallenden Anzahl von Mehrstimmrechten und das Datum der Wirksamkeit der Zu- oder Abnahme in der in § 40 Absatz 1 Satz 1, auch in Verbindung mit einer Rechtsverordnung nach Absatz 3 Nummer 1, vorgesehenen Weise unverzüglich, spätestens innerhalb von zwei Handelstagen zu veröffentlichen. Er hat die Veröffentlichung gleichzeitig der Bundesanstalt entsprechend § 40 Absatz 2, auch in Verbindung mit einer Rechtsverordnung nach Absatz 3 Nummer 2, mitzuteilen. Er übermittelt die Informationen außerdem unverzüglich, jedoch nicht vor ihrer Veröffentlichung, der das Unternehmensregister führenden Stelle zur Einstellung in das Unternehmensregister.
+(1) Ist es bei einem Inlandsemittenten zu einer Zu- oder Abnahme von Stimmrechten gekommen, so ist er verpflichtet, die Gesamtzahl der Stimmrechte unter Angabe der auf diese entfallenden Anzahl von Mehrstimmrechten und das Datum der Wirksamkeit der Zu- oder Abnahme in der in § 40 Absatz 1 Satz 1, auch in Verbindung mit einer Rechtsverordnung nach Absatz 3 Nummer 1, vorgesehenen Weise unverzüglich, spätestens innerhalb von zwei Handelstagen zu veröffentlichen. Er hat die Veröffentlichung gleichzeitig der Bundesanstalt entsprechend § 40 Absatz 2, auch in Verbindung mit einer Rechtsverordnung nach Absatz 3 Nummer 2, mitzuteilen. Er übermittelt die Informationen gleichzeitig mit der Veröffentlichung der das Unternehmensregister führenden Stelle zur Einstellung in das Unternehmensregister und zur Weiterleitung an das zentrale europäische Zugangsportal.
 
 (2) Bei der Ausgabe von Bezugsaktien ist die Gesamtzahl der Stimmrechte abweichend von Absatz 1 Satz 1 nur im Zusammenhang mit einer ohnehin erforderlichen Veröffentlichung nach Absatz 1, spätestens jedoch am Ende des Kalendermonats, in dem es zu einer Zu- oder Abnahme von Stimmrechten gekommen ist, zu veröffentlichen. Der Veröffentlichung des Datums der Wirksamkeit der Zu- oder Abnahme bedarf es nicht.
 
@@ -1095,6 +1412,8 @@ Wer eine Mitteilung nach § 33 Absatz 1 oder 2, § 38 Absatz 1 oder § 39 Absatz
 3. er eine Einflussnahme auf die Besetzung von Verwaltungs-, Leitungs- und Aufsichtsorganen des Emittenten anstrebt und
 
 4. er eine wesentliche Änderung der Kapitalstruktur der Gesellschaft, insbesondere im Hinblick auf das Verhältnis von Eigen- und Fremdfinanzierung und die Dividendenpolitik anstrebt.
+
+Hinsichtlich der Herkunft der verwendeten Mittel hat der Meldepflichtige anzugeben, ob es sich um Eigen- oder Fremdmittel handelt, die der Meldepflichtige zur Finanzierung des Erwerbs der Stimmrechte aufgenommen hat. Eine Mitteilungspflicht nach Satz 1 besteht nicht, wenn der Schwellenwert auf Grund eines Angebots im Sinne des § 2 Absatz 1 des Wertpapiererwerbs- und Übernahmegesetzes erreicht oder überschritten wurde. Die Mitteilungspflicht besteht ferner nicht für Kapitalverwaltungsgesellschaften sowie ausländische Verwaltungsgesellschaften und Investmentgesellschaften im Sinne der Richtlinie 2009/65/EG, die einem Artikel 56 Absatz 1 Satz 1 der Richtlinie 2009/65/EG entsprechenden Verbot unterliegen, sofern eine Anlagegrenze von 10 Prozent oder weniger festgelegt worden ist; eine Mitteilungspflicht besteht auch dann nicht, wenn eine Artikel 57 Absatz 1 Satz 1 und Absatz 2 der Richtlinie 2009/65/EG entsprechende zulässige Ausnahme bei der Überschreitung von Anlagegrenzen vorliegt.
 
 (2) Der Emittent hat die erhaltene Information oder die Tatsache, dass die Mitteilungspflicht nach Absatz 1 nicht erfüllt wurde, entsprechend § 40 Absatz 1 Satz 1 in Verbindung mit der Rechtsverordnung nach § 40 Absatz 3 Nummer 1 zu veröffentlichen; er übermittelt diese Informationen außerdem unverzüglich, jedoch nicht vor ihrer Veröffentlichung der das Unternehmensregister führenden Stelle zur Einstellung in das Unternehmensregister.
 
@@ -1116,7 +1435,7 @@ Die Bundesanstalt kann Richtlinien aufstellen, nach denen sie für den Regelfall
 
 (1) Die Bundesanstalt kann Inlandsemittenten mit Sitz in einem Drittstaat von den Pflichten nach § 40 Absatz 1 und § 41 freistellen, soweit diese Emittenten gleichwertigen Regeln eines Drittstaates unterliegen oder sich solchen Regeln unterwerfen. Die Bundesanstalt unterrichtet die Europäische Wertpapier- und Marktaufsichtsbehörde über die erteilte Freistellung. Satz 1 gilt nicht für Pflichten dieser Emittenten nach § 40 Absatz 1 und § 41 auf Grund von Mitteilungen nach § 39.
 
-(2) Emittenten, denen die Bundesanstalt eine Befreiung nach Absatz 1 erteilt hat, müssen Informationen über Umstände, die denen des § 33 Absatz 1 Satz 1 und Absatz 2, § 38 Absatz 1 Satz 1, § 40 Absatz 1 Satz 1 und 2 sowie § 41 entsprechen und die nach den gleichwertigen Regeln eines Drittstaates der Öffentlichkeit zur Verfügung zu stellen sind, in der in § 40 Absatz 1 Satz 1, auch in Verbindung mit einer Rechtsverordnung nach Absatz 3, geregelten Weise veröffentlichen und gleichzeitig der Bundesanstalt mitteilen. Die Informationen sind außerdem unverzüglich, jedoch nicht vor ihrer Veröffentlichung der das Unternehmensregister führenden Stelle zur Einstellung in das Unternehmensregister zu übermitteln.
+(2) Emittenten, denen die Bundesanstalt eine Befreiung nach Absatz 1 erteilt hat, müssen Informationen über Umstände, die denen des § 33 Absatz 1 Satz 1 und Absatz 2, § 38 Absatz 1 Satz 1, § 40 Absatz 1 Satz 1 und 2 sowie § 41 entsprechen und die nach den gleichwertigen Regeln eines Drittstaates der Öffentlichkeit zur Verfügung zu stellen sind, in der in § 40 Absatz 1 Satz 1, auch in Verbindung mit einer Rechtsverordnung nach Absatz 3, geregelten Weise veröffentlichen und gleichzeitig der Bundesanstalt mitteilen. Die Informationen sind gleichzeitig mit der Veröffentlichung der das Unternehmensregister führenden Stelle zur Einstellung in das Unternehmensregister und zur Weiterleitung an das zentrale europäische Zugangsportal zu übermitteln.
 
 (3) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen über die Gleichwertigkeit von Regeln eines Drittstaates und die Freistellung von Emittenten nach Absatz 1 zu erlassen.
 
@@ -1160,17 +1479,39 @@ Die Bundesanstalt kann Richtlinien aufstellen, nach denen sie für den Regelfall
 
 2. Mitteilungen über die Ausschüttung und Auszahlung von Dividenden, die Ankündigung der Ausgabe neuer Aktien und die Vereinbarung oder Ausübung von Umtausch-, Bezugs-, Einziehungs- und Zeichnungsrechten sowie die Beschlussfassung über diese Rechte
 
+unverzüglich im Bundesanzeiger veröffentlichen. Soweit eine entsprechende Veröffentlichung im Bundesanzeiger auch durch sonstige Vorschriften vorgeschrieben wird, ist eine einmalige Veröffentlichung ausreichend.
+
 (2) Der Emittent zugelassener Schuldtitel im Sinne von § 48 Absatz 1 Nummer 6, für den die Bundesrepublik Deutschland der Herkunftsstaat ist, muss
 
 1. den Ort, den Zeitpunkt und die Tagesordnung der Gläubigerversammlung und Mitteilungen über das Recht der Schuldtitelinhaber zur Teilnahme daran sowie
 
 2. Mitteilungen über die Ausübung von Umtausch-, Zeichnungs- und Kündigungsrechten sowie über die Zinszahlungen, die Rückzahlungen, die Auslosungen und die bisher gekündigten oder ausgelosten, noch nicht eingelösten Stücke
 
+unverzüglich im Bundesanzeiger veröffentlichen. Absatz 1 Satz 2 gilt entsprechend.
+
 (3) Unbeschadet der Veröffentlichungspflichten nach den Absätzen 1 und 2 dürfen Emittenten, für die die Bundesrepublik Deutschland der Herkunftsstaat ist, Informationen an die Inhaber zugelassener Wertpapiere im Wege der Datenfernübertragung übermitteln, wenn die dadurch entstehenden Kosten nicht unter Verletzung des Gleichbehandlungsgrundsatzes nach § 48 Absatz 1 Nummer 1 den Wertpapierinhabern auferlegt werden und
 
-1. im Falle zugelassener Aktiena)die Hauptversammlung zugestimmt hat,b)die Wahl der Art der Datenfernübertragung nicht vom Sitz oder Wohnsitz der Aktionäre oder der Personen, denen Stimmrechte in den Fällen des § 34 zugerechnet werden, abhängt,c)Vorkehrungen zur sicheren Identifizierung und Adressierung der Aktionäre oder derjenigen, die Stimmrechte ausüben oder Weisungen zu deren Ausübung erteilen dürfen, getroffen worden sind undd)die Aktionäre oder in Fällen des § 34 Absatz 1 Satz 1 Nummer 1, 3, 4 und Absatz 2 die zur Ausübung von Stimmrechten Berechtigten in die Übermittlung im Wege der Datenfernübertragung ausdrücklich eingewilligt haben oder einer Bitte in Textform um Zustimmung nicht innerhalb eines angemessenen Zeitraums widersprochen und die dadurch als erteilt geltende Zustimmung nicht zu einem späteren Zeitpunkt widerrufen haben, die Hauptversammlung zugestimmt hat, die Wahl der Art der Datenfernübertragung nicht vom Sitz oder Wohnsitz der Aktionäre oder der Personen, denen Stimmrechte in den Fällen des § 34 zugerechnet werden, abhängt, Vorkehrungen zur sicheren Identifizierung und Adressierung der Aktionäre oder derjenigen, die Stimmrechte ausüben oder Weisungen zu deren Ausübung erteilen dürfen, getroffen worden sind und die Aktionäre oder in Fällen des § 34 Absatz 1 Satz 1 Nummer 1, 3, 4 und Absatz 2 die zur Ausübung von Stimmrechten Berechtigten in die Übermittlung im Wege der Datenfernübertragung ausdrücklich eingewilligt haben oder einer Bitte in Textform um Zustimmung nicht innerhalb eines angemessenen Zeitraums widersprochen und die dadurch als erteilt geltende Zustimmung nicht zu einem späteren Zeitpunkt widerrufen haben,
+1. im Falle zugelassener Aktien
 
-2. im Falle zugelassener Schuldtitel im Sinne von § 48 Absatz 1 Nummer 6a)eine Gläubigerversammlung zugestimmt hat,b)die Wahl der Art der Datenfernübertragung nicht vom Sitz oder Wohnsitz der Schuldtitelinhaber oder deren Bevollmächtigten abhängt,c)Vorkehrungen zur sicheren Identifizierung und Adressierung der Schuldtitelinhaber getroffen worden sind,d)die Schuldtitelinhaber in die Übermittlung im Wege der Datenfernübertragung ausdrücklich eingewilligt haben oder einer Bitte in Textform um Zustimmung nicht innerhalb eines angemessenen Zeitraums widersprochen und die dadurch als erteilt geltende Zustimmung nicht zu einem späteren Zeitpunkt widerrufen haben. eine Gläubigerversammlung zugestimmt hat, die Wahl der Art der Datenfernübertragung nicht vom Sitz oder Wohnsitz der Schuldtitelinhaber oder deren Bevollmächtigten abhängt, Vorkehrungen zur sicheren Identifizierung und Adressierung der Schuldtitelinhaber getroffen worden sind, die Schuldtitelinhaber in die Übermittlung im Wege der Datenfernübertragung ausdrücklich eingewilligt haben oder einer Bitte in Textform um Zustimmung nicht innerhalb eines angemessenen Zeitraums widersprochen und die dadurch als erteilt geltende Zustimmung nicht zu einem späteren Zeitpunkt widerrufen haben.
+a) die Hauptversammlung zugestimmt hat,
+
+b) die Wahl der Art der Datenfernübertragung nicht vom Sitz oder Wohnsitz der Aktionäre oder der Personen, denen Stimmrechte in den Fällen des § 34 zugerechnet werden, abhängt,
+
+c) Vorkehrungen zur sicheren Identifizierung und Adressierung der Aktionäre oder derjenigen, die Stimmrechte ausüben oder Weisungen zu deren Ausübung erteilen dürfen, getroffen worden sind und
+
+d) die Aktionäre oder in Fällen des § 34 Absatz 1 Satz 1 Nummer 1, 3, 4 und Absatz 2 die zur Ausübung von Stimmrechten Berechtigten in die Übermittlung im Wege der Datenfernübertragung ausdrücklich eingewilligt haben oder einer Bitte in Textform um Zustimmung nicht innerhalb eines angemessenen Zeitraums widersprochen und die dadurch als erteilt geltende Zustimmung nicht zu einem späteren Zeitpunkt widerrufen haben,
+
+2. im Falle zugelassener Schuldtitel im Sinne von § 48 Absatz 1 Nummer 6
+
+a) eine Gläubigerversammlung zugestimmt hat,
+
+b) die Wahl der Art der Datenfernübertragung nicht vom Sitz oder Wohnsitz der Schuldtitelinhaber oder deren Bevollmächtigten abhängt,
+
+c) Vorkehrungen zur sicheren Identifizierung und Adressierung der Schuldtitelinhaber getroffen worden sind,
+
+d) die Schuldtitelinhaber in die Übermittlung im Wege der Datenfernübertragung ausdrücklich eingewilligt haben oder einer Bitte in Textform um Zustimmung nicht innerhalb eines angemessenen Zeitraums widersprochen und die dadurch als erteilt geltende Zustimmung nicht zu einem späteren Zeitpunkt widerrufen haben.
+
+Ist eine Datenfernübertragung unter diesen Voraussetzungen nicht möglich, erfolgt die Übermittlung ohne Rücksicht auf anderweitige Satzungsregelungen des Emittenten auf schriftlichem Wege.
 
 > (+++ § 30b Abs. 3 Nr. 1 Buchst. a: Zur erstmaligen Anwendung vgl. § 46 Abs. 3 +++)
 
@@ -1178,9 +1519,15 @@ Die Bundesanstalt kann Richtlinien aufstellen, nach denen sie für den Regelfall
 
 (1) Ein Inlandsemittent muss
 
-1. jede Änderung der mit den zugelassenen Wertpapieren verbundenen Rechte sowiea)im Falle zugelassener Aktien der Rechte, die mit derivativen vom Emittenten selbst begebenen Wertpapieren verbunden sind, sofern sie ein Umtausch- oder Erwerbsrecht auf die zugelassenen Aktien des Emittenten verschaffen,b)im Falle anderer Wertpapiere als Aktien Änderungen der Ausstattung dieser Wertpapiere, insbesondere von Zinssätzen, oder der damit verbundenen Bedingungen, soweit die mit den Wertpapieren verbundenen Rechte hiervon indirekt betroffen sind, und im Falle zugelassener Aktien der Rechte, die mit derivativen vom Emittenten selbst begebenen Wertpapieren verbunden sind, sofern sie ein Umtausch- oder Erwerbsrecht auf die zugelassenen Aktien des Emittenten verschaffen, im Falle anderer Wertpapiere als Aktien Änderungen der Ausstattung dieser Wertpapiere, insbesondere von Zinssätzen, oder der damit verbundenen Bedingungen, soweit die mit den Wertpapieren verbundenen Rechte hiervon indirekt betroffen sind, und
+1. jede Änderung der mit den zugelassenen Wertpapieren verbundenen Rechte sowie
+
+a) im Falle zugelassener Aktien der Rechte, die mit derivativen vom Emittenten selbst begebenen Wertpapieren verbunden sind, sofern sie ein Umtausch- oder Erwerbsrecht auf die zugelassenen Aktien des Emittenten verschaffen,
+
+b) im Falle anderer Wertpapiere als Aktien Änderungen der Ausstattung dieser Wertpapiere, insbesondere von Zinssätzen, oder der damit verbundenen Bedingungen, soweit die mit den Wertpapieren verbundenen Rechte hiervon indirekt betroffen sind, und
 
 2. Informationen, die er in einem Drittstaat veröffentlicht und die für die Öffentlichkeit in der Europäischen Union und dem Europäischen Wirtschaftsraum Bedeutung haben können,
+
+unverzüglich veröffentlichen und gleichzeitig der Bundesanstalt diese Veröffentlichung mitteilen. Er übermittelt diese Informationen gleichzeitig mit der Veröffentlichung der das Unternehmensregister führenden Stelle zur Einstellung in das Unternehmensregister und zur Weiterleitung an das zentrale europäische Zugangsportal.
 
 (2) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen zu erlassen über den Mindestinhalt, die Art, die Sprache, den Umfang und die Form der Veröffentlichung und der Mitteilung nach Absatz 1 Satz 1.
 
@@ -1188,7 +1535,7 @@ Die Bundesanstalt kann Richtlinien aufstellen, nach denen sie für den Regelfall
 
 (1) Die Bundesanstalt kann Inlandsemittenten mit Sitz in einem Drittstaat von den Pflichten nach den §§ 48, 49 und 50 Absatz 1 Satz 1 Nummer 1 und 2 freistellen, soweit diese Emittenten gleichwertigen Regeln eines Drittstaates unterliegen oder sich solchen Regeln unterwerfen. Die Bundesanstalt unterrichtet die Europäische Wertpapier- und Marktaufsichtsbehörde über die erteilte Freistellung.
 
-(2) Emittenten, denen die Bundesanstalt eine Befreiung nach Absatz 1 erteilt hat, müssen Informationen über Umstände im Sinne des § 50 Absatz 1 Satz 1 Nummer 1 und 2, die nach den gleichwertigen Regeln eines Drittstaates der Öffentlichkeit zur Verfügung zu stellen sind, nach Maßgabe des § 50 Absatz 1 in Verbindung mit einer Rechtsverordnung nach § 50 Absatz 2 veröffentlichen und die Veröffentlichung gleichzeitig der Bundesanstalt mitteilen; sie müssen die Informationen außerdem unverzüglich, jedoch nicht vor der Veröffentlichung der das Unternehmensregister führenden Stelle zur Einstellung in das Unternehmensregister übermitteln.
+(2) Emittenten, denen die Bundesanstalt eine Befreiung nach Absatz 1 erteilt hat, müssen Informationen über Umstände im Sinne des § 50 Absatz 1 Satz 1 Nummer 1 und 2, die nach den gleichwertigen Regeln eines Drittstaates der Öffentlichkeit zur Verfügung zu stellen sind, nach Maßgabe des § 50 Absatz 1 in Verbindung mit einer Rechtsverordnung nach § 50 Absatz 2 veröffentlichen und die Veröffentlichung gleichzeitig der Bundesanstalt mitteilen; sie müssen die Informationen gleichzeitig mit der Veröffentlichung der das Unternehmensregister führenden Stelle zur Einstellung in das Unternehmensregister und zur Weiterleitung an das zentrale europäische Zugangsportal übermitteln.
 
 (3) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen über die Gleichwertigkeit von Regeln eines Drittstaates und die Freistellung von Emittenten nach Absatz 1 zu erlassen.
 
@@ -1214,6 +1561,8 @@ Die Anfechtung eines Hauptversammlungsbeschlusses kann nicht auf eine Verletzung
 
 3. Art, Umfang und Form der Mitteilungen, Übermittlungen und Benachrichtigungen gemäß Artikel 17 Absatz 5, 6 und 8 bis 10 der Verordnung (EU) Nr. 236/2012
 
+erlassen.
+
 Das Bundesministerium der Finanzen kann die Ermächtigung des Satzes 1 durch Rechtsverordnung ohne Zustimmung des Bundesrates auf die Bundesanstalt übertragen.
 
 ## Abschnitt 9: Positionslimits und Positionsmanagementkontrollen bei Warenderivaten und Positionsmeldungen
@@ -1227,6 +1576,12 @@ Das Bundesministerium der Finanzen kann die Ermächtigung des Satzes 1 durch Rec
 1. Marktmissbrauch im Sinne des Artikels 1 der Verordnung (EU) Nr. 596/2014 verhindert und
 
 2. zu geordneten Preisbildungs- und Abwicklungsbedingungen beiträgt.
+
+Insbesondere trägt das Positionslimit zu Preisbildungs- und Abwicklungsbedingungen im Sinne des Satzes 1 Nummer 2 bei, wenn es
+
+1. marktverzerrende Positionen verhindert und
+
+2. eine Konvergenz zwischen dem Preis des Derivats im Monat der Lieferung und dem Preis für die zugrunde liegende Ware an den entsprechenden Spotmärkten sicherstellt, ohne dass die Preisbildung am Markt für die zugrunde liegende Ware davon berührt wird.
 
 (3) Die Bundesanstalt kann in Ausnahmefällen Positionslimits festlegen, die strenger sind als die nach den Absätzen 1 und 2 berechneten, wenn dies unter Berücksichtigung der Liquidität in dem betreffenden Derivat und im Interesse einer geordneten Funktionsweise des betreffenden Marktes geboten und verhältnismäßig ist. Eine Festlegung nach Satz 1 ist auf der Internetseite der Bundesanstalt zu veröffentlichen und auf höchstens sechs Monate ab dem Zeitpunkt der Veröffentlichung befristet. Liegen die Gründe nach Satz 1 auch nach Ablauf dieser Frist weiter vor, kann die Festlegung jeweils für einen Zeitraum von höchstens sechs Monaten verlängert werden. Absatz 4 gilt entsprechend.
 
@@ -1244,6 +1599,8 @@ Das Bundesministerium der Finanzen kann die Ermächtigung des Satzes 1 durch Rec
 
 4. von jeder Person zu verlangen, zeitweilig Liquidität zu einem vereinbarten Preis und in vereinbartem Umfang eigens zu dem Zweck in den Markt zurückfließen zu lassen, die Auswirkungen einer großen oder marktbeherrschenden Position abzumildern.
 
+Der Betreiber unterrichtet die Bundesanstalt über Einzelheiten der Positionsmanagementkontrollen nach den Sätzen 1 bis 3. Die Bundesanstalt übermittelt diese Informationen an die Europäische Wertpapier- und Marktaufsichtsbehörde. Nähere Bestimmungen zum Inhalt der Positionsmanagementkontrollen ergeben sich aus den von der Kommission aufgrund der gemäß Artikel 57 Absatz 8 der Richtlinie 2014/65/EU in der jeweils geltenden Fassung in Verbindung mit Absatz 10 bis 14 der Verordnung (EU) Nr. 1095/2010 erlassenen technischen Regulierungsstandards.
+
 ### § 55 — Positionslimits bei europaweit gehandelten Derivaten
 
 (1) Werden Derivate auf landwirtschaftliche Erzeugnisse mit demselben Basiswert und denselben Eigenschaften in erheblichen Volumina oder kritische oder signifikante Derivate mit demselben Basiswert und denselben Eigenschaften auch an einem Handelsplatz in einem anderen Mitgliedstaat oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum gehandelt, legt die Bundesanstalt ein Positionslimit nach § 54 Absatz 1 nur fest, wenn sie für dieses Derivat zentrale zuständige Behörde ist. Die Bundesanstalt ist zentrale zuständige Behörde, wenn das größte Volumen dieses Derivats an einem inländischen Handelsplatz gehandelt wird. Nähere Bestimmungen dazu, wie erhebliche Volumina im Sinne des Satzes 1 erste Variante berechnet werden, ergeben sich aus von der Kommission aufgrund der gemäß Artikel 57 Absatz 12 der Richtlinie 2014/65/EU in der jeweils geltenden Fassung in Verbindung mit Absatz 10 bis 14 der Verordnung (EU) Nr. 1095/2010 erlassenen technischen Regulierungsstandards.
@@ -1257,6 +1614,8 @@ Das Bundesministerium der Finanzen kann die Ermächtigung des Satzes 1 durch Rec
 1. Handelsplätze, an denen Derivate auf landwirtschaftliche Erzeugnisse mit demselben Basiswert und denselben Eigenschaften in erheblichen Volumina gehandelt werden oder an denen kritische oder signifikante Warenderivate mit demselben Basiswert und denselben Eigenschaften gehandelt werden, und
 
 2. Inhaber von Positionen in diesen Derivaten
+
+zuständigen Behörden Vereinbarungen für eine Zusammenarbeit, einschließlich des Austauschs einschlägiger Daten, um die Überwachung und Durchsetzung des einheitlichen Positionslimits zu ermöglichen.
 
 ### § 56 — Anwendung von Positionslimits
 
@@ -1274,6 +1633,8 @@ Das Bundesministerium der Finanzen kann die Ermächtigung des Satzes 1 durch Rec
 
 4. Wertpapiere im Sinne des § 2 Absatz 1 Nummer 3 Buchstabe b, die mit Waren oder Basiswerten im Sinne des § 2 Absatz 3 Nummer 2 in Verbindung stehen.
 
+Nähere Bestimmungen zum Verfahren bei der Beantragung von Ausnahmen nach Satz 1 Nummer 1, 2 und 3 ergeben sich aus den von der Kommission aufgrund der gemäß Artikel 57 Absatz 1 der Richtlinie 2014/65/EU in der jeweils geltenden Fassung in Verbindung mit Absatz 10 bis 14 der Verordnung (EU) Nr. 1095/2010 erlassenen technischen Regulierungsstandards.
+
 ### § 57 — Positionsmeldungen; Verordnungsermächtigung
 
 (1) Mitglieder und Teilnehmer von Handelsplätzen sind verpflichtet, dem jeweiligen Betreiber des Handelsplatzes einmal täglich die Einzelheiten ihrer eigenen Positionen in Warenderivaten, die an diesem Handelsplatz gehandelt werden, wie auch die Positionen ihrer Kunden und der Kunden dieser Kunden bis zum Endkunden zu melden. Kunden und deren Kunden bis zum Endkunden haben den zur Meldung verpflichteten Teilnehmern an Handelsplätzen die für die Meldung notwendigen Informationen zur Verfügung zu stellen. Die Pflicht nach Satz 1 gilt nicht für Wertpapiere im Sinne des § 2 Absatz 1 Nummer 3 Buchstabe b, die mit Waren oder Basiswerten im Sinne des § 2 Absatz 3 Nummer 2 in Verbindung stehen.
@@ -1288,6 +1649,18 @@ Das Bundesministerium der Finanzen kann die Ermächtigung des Satzes 1 durch Rec
 
 4. die Anzahl der Positionsinhaber in jeder Kategorie.
 
+Bei den Angaben nach Satz 2 sind jeweils Positionen getrennt darzustellen, die objektiv messbar die unmittelbar mit einer Geschäftstätigkeit in Zusammenhang stehenden Risiken verringern, und andere Positionen. Für die Zwecke des Satzes 1 hat der Betreiber des Handelsplatzes die Inhaber einer Position entsprechend ihrer Haupttätigkeit, für die sie zugelassen sind, einer der folgenden Kategorien zuzuordnen:
+
+1. Wertpapierdienstleistungsunternehmen und Kreditinstitute,
+
+2. Investmentvermögen im Sinne des § 1 Absatz 1 des Kapitalanlagegesetzbuchs,
+
+3. sonstige Finanzinstitute, einschließlich Versicherungsunternehmen oder Rückversicherungsunternehmen im Sinne der Richtlinie 2009/138/EG und Einrichtungen der betrieblichen Altersversorgung im Sinne der Richtlinie 2003/41/EG,
+
+4. sonstige kommerzielle Unternehmen.
+
+Im Fall eines Derivats von Emissionszertifikaten ist ergänzend zu Satz 4 eine weitere Kategorie für Betreiber mit der Verpflichtung zur Einhaltung der Anforderungen der Richtlinie 2003/87/EG bei Derivaten von Emissionszertifikaten zu bilden. Die Pflicht nach Satz 1 gilt nur für Warenderivate und Derivate von Emissionszertifikaten, bei denen die in Artikel 83 der Delegierten Verordnung (EU) 2017/565 festgelegten Mindestschwellen überschritten werden.
+
 (3) Betreiber eines Handelsplatzes, an dem Warenderivate oder Derivate von Emissionszertifikaten gehandelt werden, müssen der Bundesanstalt darüber hinaus einmal täglich eine vollständige Aufstellung der Positionen aller Mitglieder oder Teilnehmer an diesem Handelsplatz sowie deren Kunden und der Kunden dieser Kunden bis zum Endkunden in Warenderivaten oder Derivaten von Emissionszertifikaten übermitteln.
 
 (4) Wertpapierdienstleistungsunternehmen, die außerhalb eines Handelsplatzes mit Warenderivaten oder Derivaten von Emissionszertifikaten handeln, die auch an einem Handelsplatz gehandelt werden, sind verpflichtet, der in Satz 2 genannten Behörde mindestens einmal täglich eine vollständige Aufstellung ihrer Positionen in wirtschaftlich gleichwertigen OTC-Kontrakten sowie der entsprechenden Positionen ihrer Kunden und der Kunden dieser Kunden bis zum Endkunden gemäß Artikel 26 der Verordnung (EU) Nr. 600/2014 oder Artikel 8 der Verordnung (EU) Nr. 1227/2011 zu übermitteln. Die Aufstellung nach Satz 1 ist zu übermitteln
@@ -1296,6 +1669,8 @@ Das Bundesministerium der Finanzen kann die Ermächtigung des Satzes 1 durch Rec
 
 2. der zuständigen Behörde des Handelsplatzes, an dem die Warenderivate oder Derivate von Emissionszertifikaten gehandelt werden, falls es keine zentrale zuständige Behörde gibt.
 
+Kunden und deren Kunden bis zum Endkunden haben den zur Übermittlung verpflichteten Wertpapierdienstleistungsunternehmen die für die Übermittlung notwendigen Informationen zur Verfügung zu stellen.
+
 (5) Die Bundesanstalt kann in kritischen Marktsituationen verlangen, dass die Mitteilungen nach den Absätzen 1, 3 und 4 mehrfach innerhalb eines Tages erfolgen müssen.
 
 (6) Das Bundesministerium der Finanzen kann durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf,
@@ -1303,6 +1678,8 @@ Das Bundesministerium der Finanzen kann die Ermächtigung des Satzes 1 durch Rec
 1. nähere Bestimmungen über Inhalt, Art, Umfang, Form und Häufigkeit der Mitteilungen nach den Absätzen 1 und 3 bis 5 und über die zulässigen Datenträger und Übertragungswege erlassen sowie
 
 2. vorschreiben, dass in den in den Absätzen 1, 3 und 4 genannten Fällen über die dort genannten Angaben hinaus zusätzliche Angaben zu übermitteln sind, wenn die zusätzlichen Angaben auf Grund der besonderen Eigenschaften des Finanzinstruments, das Gegenstand der Mitteilung ist, oder der besonderen Bedingungen an dem Handelsplatz, an dem das Geschäft ausgeführt wurde, zur Überwachung der Positionslimits nach § 54 durch die Bundesanstalt erforderlich sind.
+
+Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
 
 ## Abschnitt 10: Organisationspflichten von Datenbereitstellungsdiensten
 
@@ -1342,6 +1719,8 @@ Die Bundesanstalt kann zur Überwachung der in § 58 sowie der in Titel IVa der 
 
 2. die Strategie für den Vertrieb der Finanzinstrumente mit diesem Zielmarkt vereinbar ist.
 
+Das Wertpapierdienstleistungsunternehmen muss zumutbare Schritte unternehmen, um zu gewährleisten, dass das Finanzinstrument an den bestimmten Zielmarkt vertrieben wird.
+
 (5) Ein Wertpapierdienstleistungsunternehmen muss die von ihm angebotenen oder empfohlenen Finanzinstrumente verstehen. Es muss deren Vereinbarkeit mit den Bedürfnissen der Kunden, denen gegenüber es Wertpapierdienstleistungen erbringt, beurteilen, auch unter Berücksichtigung des in § 80 Absatz 9 genannten Zielmarktes, und sicherstellen, dass es Finanzinstrumente nur anbietet oder empfiehlt, wenn dies im Interesse der Kunden liegt.
 
 (5a) Die Absätze 4 und 5 gelten nicht für Wertpapierdienstleistungsunternehmen, sofern sich ihre Wertpapierdienstleistung auf Anleihen mit einer Make-Whole-Klausel bezieht, die über keine anderen eingebetteten Derivate als eine Make-Whole-Klausel verfügen, oder wenn die Finanzinstrumente ausschließlich an geeignete Gegenparteien vermarktet oder vertrieben werden.
@@ -1350,9 +1729,29 @@ Die Bundesanstalt kann zur Überwachung der in § 58 sowie der in Titel IVa der 
 
 (7) Wertpapierdienstleistungsunternehmen sind verpflichtet, ihren Kunden rechtzeitig und in verständlicher Form angemessene Informationen über das Wertpapierdienstleistungsunternehmen und seine Dienstleistungen, über die Finanzinstrumente und die vorgeschlagenen Anlagestrategien, über Ausführungsplätze und alle Kosten und Nebenkosten zur Verfügung zu stellen, die erforderlich sind, damit die Kunden nach vernünftigem Ermessen die Art und die Risiken der ihnen angebotenen oder von ihnen nachgefragten Arten von Finanzinstrumenten oder Wertpapierdienstleistungen verstehen und auf dieser Grundlage ihre Anlageentscheidung treffen können. Die Informationen können auch in standardisierter Form zur Verfügung gestellt werden. Die Informationen nach Satz 1 müssen folgende Angaben enthalten:
 
-1. hinsichtlich der Arten von Finanzinstrumenten und der vorgeschlagenen Anlagestrategie unter Berücksichtigung des Zielmarktes im Sinne des Absatzes 3 oder 4: a)geeignete Leitlinien zur Anlage in solche Arten von Finanzinstrumenten oder zu den einzelnen Anlagestrategien,b)geeignete Warnhinweise zu den Risiken, die mit dieser Art von Finanzinstrumenten oder den einzelnen Anlagestrategien verbunden sind, undc)ob die Art des Finanzinstruments für Privatkunden oder professionelle Kunden bestimmt ist; geeignete Leitlinien zur Anlage in solche Arten von Finanzinstrumenten oder zu den einzelnen Anlagestrategien, geeignete Warnhinweise zu den Risiken, die mit dieser Art von Finanzinstrumenten oder den einzelnen Anlagestrategien verbunden sind, und ob die Art des Finanzinstruments für Privatkunden oder professionelle Kunden bestimmt ist;
+1. hinsichtlich der Arten von Finanzinstrumenten und der vorgeschlagenen Anlagestrategie unter Berücksichtigung des Zielmarktes im Sinne des Absatzes 3 oder 4:
 
-2. hinsichtlich aller Kosten und Nebenkosten: a)Informationen in Bezug auf Kosten und Nebenkosten sowohl der Wertpapierdienstleistungen als auch der Wertpapiernebendienstleistungen, einschließlich eventueller Beratungskosten,b)Kosten der Finanzinstrumente, die dem Kunden empfohlen oder an ihn vermarktet werden sowiec)Zahlungsmöglichkeiten des Kunden einschließlich etwaiger Zahlungen durch Dritte. Informationen in Bezug auf Kosten und Nebenkosten sowohl der Wertpapierdienstleistungen als auch der Wertpapiernebendienstleistungen, einschließlich eventueller Beratungskosten, Kosten der Finanzinstrumente, die dem Kunden empfohlen oder an ihn vermarktet werden sowie Zahlungsmöglichkeiten des Kunden einschließlich etwaiger Zahlungen durch Dritte.
+a) geeignete Leitlinien zur Anlage in solche Arten von Finanzinstrumenten oder zu den einzelnen Anlagestrategien,
+
+b) geeignete Warnhinweise zu den Risiken, die mit dieser Art von Finanzinstrumenten oder den einzelnen Anlagestrategien verbunden sind, und
+
+c) ob die Art des Finanzinstruments für Privatkunden oder professionelle Kunden bestimmt ist;
+
+2. hinsichtlich aller Kosten und Nebenkosten:
+
+a) Informationen in Bezug auf Kosten und Nebenkosten sowohl der Wertpapierdienstleistungen als auch der Wertpapiernebendienstleistungen, einschließlich eventueller Beratungskosten,
+
+b) Kosten der Finanzinstrumente, die dem Kunden empfohlen oder an ihn vermarktet werden sowie
+
+c) Zahlungsmöglichkeiten des Kunden einschließlich etwaiger Zahlungen durch Dritte.
+
+Informationen zu Kosten und Nebenkosten, einschließlich solchen Kosten und Nebenkosten im Zusammenhang mit der Wertpapierdienstleistung und dem Finanzinstrument, die nicht durch ein zugrunde liegendes Marktrisiko verursacht werden, muss das Wertpapierdienstleistungsunternehmen in zusammengefasster Weise darstellen, damit der Kunde sowohl die Gesamtkosten als auch die kumulative Wirkung der Kosten auf die Rendite der Anlage verstehen kann. Auf Verlangen des Kunden muss das Wertpapierdienstleistungsunternehmen eine Aufstellung, die nach den einzelnen Posten aufgegliedert ist, zur Verfügung stellen. Solche Informationen sollen dem Kunden unter den in Artikel 50 Absatz 9 der Delegierten Verordnung (EU) 2017/565 genannten Voraussetzungen regelmäßig, mindestens jedoch jährlich während der Laufzeit der Anlage zur Verfügung gestellt werden. Die §§ 293 bis 297, 303 bis 307 des Kapitalanlagegesetzbuchs bleiben unberührt. Bei zertifizierten Altersvorsorge- und Basisrentenverträgen im Sinne des Altersvorsorgeverträge-Zertifizierungsgesetzes gilt die Informationspflicht nach diesem Absatz durch Bereitstellung des individuellen Produktinformationsblattes nach § 7 des Altersvorsorgeverträge-Zertifizierungsgesetzes als erfüllt. Dem Kunden sind auf Nachfrage die nach diesem Absatz erforderlichen Informationen über Kosten und Nebenkosten zur Verfügung zu stellen. Der Kunde ist bei Bereitstellung des individuellen Produktinformationsblattes nach § 7 des Altersvorsorgeverträge-Zertifizierungsgesetzes ausdrücklich auf dieses Recht hinzuweisen. Wird einem Kunden ein standardisiertes Informationsblatt nach § 64 Absatz 2 Satz 3 zur Verfügung gestellt, sind dem Kunden die Informationen hinsichtlich aller Kosten und Nebenkosten nach den Sätzen 4 und 5 unverlangt unter Verwendung einer formalisierten Kostenaufstellung zur Verfügung zu stellen. Wenn die Vereinbarung, ein Finanzinstrument zu kaufen oder zu verkaufen, unter Verwendung eines Fernkommunikationsmittels geschlossen wird, das eine vorherige Übermittlung der Informationen über Kosten und Gebühren verhindert, kann das Wertpapierdienstleistungsunternehmen dem Kunden diese Informationen unmittelbar nach Geschäftsabschluss entweder in elektronischer Form oder, wenn ein Privatkunde darum ersucht, in schriftlicher Form übermitteln, sofern nachfolgende Bedingungen erfüllt sind:
+
+1. der Kunde hat eingewilligt, die Informationen unverzüglich nach dem Geschäftsabschluss zu erhalten, und
+
+2. das Wertpapierdienstleistungsunternehmen hat dem Kunden die Möglichkeit eingeräumt, den Geschäftsabschluss aufzuschieben, bis er die Informationen erhalten hat.
+
+Zusätzlich zu den Anforderungen nach Satz 12 hat das Wertpapierdienstleistungsunternehmen dem Kunden die Möglichkeit einzuräumen, vor Abschluss des Geschäfts telefonisch Informationen über Kosten und Entgelte zu erhalten. Die Anforderungen nach Satz 3 Nummer 2 und den Sätzen 4 bis 6 gelten gegenüber professionellen Kunden ausschließlich für die Erbringung von Finanzportfolioverwaltung und Anlageberatung.
 
 (8) Die Absätze 6 und 7 gelten nicht für Wertpapierdienstleistungen, die als Teil eines Finanzprodukts angeboten werden, das in Bezug auf die Informationspflichten bereits anderen Bestimmungen des Europäischen Gemeinschaftsrechts, die Kreditinstitute und Verbraucherkredite betreffen, unterliegt.
 
@@ -1362,7 +1761,19 @@ Die Bundesanstalt kann zur Überwachung der in § 58 sowie der in Titel IVa der 
 
 (11) Die Pflichten nach Absatz 10 gelten nicht, soweit das Wertpapierdienstleistungsunternehmen
 
-1. auf Veranlassung des Kunden Finanzkommissionsgeschäft, Eigenhandel, Abschlussvermittlung oder Anlagevermittlung erbringt in Bezug auf a)Aktien, die zum Handel an einem organisierten Markt, an einem diesem gleichwertigen Markt eines Drittlandes oder an einem multilateralen Handelssystem zugelassen sind, mit Ausnahme von Aktien an AIF im Sinne von § 1 Absatz 3 des Kapitalanlagegesetzbuchs, und von Aktien, in die ein Derivat eingebettet ist,b)Schuldverschreibungen und andere verbriefte Schuldtitel, die zum Handel an einem organisierten Markt, einem diesem gleichwertigen Markt eines Drittlandes oder einem multilateralen Handelssystem zugelassen sind, mit Ausnahme solcher, in die ein Derivat eingebettet ist und solcher, die eine Struktur aufweisen, die es dem Kunden erschwert, die mit ihnen einhergehenden Risiken zu verstehen,c)Geldmarktinstrumente, mit Ausnahme solcher, in die ein Derivat eingebettet ist, und solcher, die eine Struktur aufweisen, die es dem Kunden erschwert, die mit ihnen einhergehenden Risiken zu verstehen,d)Anteile oder Aktien an OGAW im Sinne von § 1 Absatz 2 des Kapitalanlagegesetzbuchs, mit Ausnahme der in Artikel 36 Absatz 1 Unterabsatz 2 der Verordnung (EU) Nr. 583/2010 genannten strukturierten OGAW,e)strukturierte Einlagen, mit Ausnahme solcher, die eine Struktur aufweisen, die es dem Kunden erschwert, das Ertragsrisiko oder die Kosten des Verkaufs des Produkts vor Fälligkeit zu verstehen oderf)andere nicht komplexe Finanzinstrumente für Zwecke dieses Absatzes, die die in Artikel 57 der Delegierten Verordnung (EU) 2017/565 genannten Kriterien erfüllen, Aktien, die zum Handel an einem organisierten Markt, an einem diesem gleichwertigen Markt eines Drittlandes oder an einem multilateralen Handelssystem zugelassen sind, mit Ausnahme von Aktien an AIF im Sinne von § 1 Absatz 3 des Kapitalanlagegesetzbuchs, und von Aktien, in die ein Derivat eingebettet ist, Schuldverschreibungen und andere verbriefte Schuldtitel, die zum Handel an einem organisierten Markt, einem diesem gleichwertigen Markt eines Drittlandes oder einem multilateralen Handelssystem zugelassen sind, mit Ausnahme solcher, in die ein Derivat eingebettet ist und solcher, die eine Struktur aufweisen, die es dem Kunden erschwert, die mit ihnen einhergehenden Risiken zu verstehen, Geldmarktinstrumente, mit Ausnahme solcher, in die ein Derivat eingebettet ist, und solcher, die eine Struktur aufweisen, die es dem Kunden erschwert, die mit ihnen einhergehenden Risiken zu verstehen, Anteile oder Aktien an OGAW im Sinne von § 1 Absatz 2 des Kapitalanlagegesetzbuchs, mit Ausnahme der in Artikel 36 Absatz 1 Unterabsatz 2 der Verordnung (EU) Nr. 583/2010 genannten strukturierten OGAW, strukturierte Einlagen, mit Ausnahme solcher, die eine Struktur aufweisen, die es dem Kunden erschwert, das Ertragsrisiko oder die Kosten des Verkaufs des Produkts vor Fälligkeit zu verstehen oder andere nicht komplexe Finanzinstrumente für Zwecke dieses Absatzes, die die in Artikel 57 der Delegierten Verordnung (EU) 2017/565 genannten Kriterien erfüllen,
+1. auf Veranlassung des Kunden Finanzkommissionsgeschäft, Eigenhandel, Abschlussvermittlung oder Anlagevermittlung erbringt in Bezug auf
+
+a) Aktien, die zum Handel an einem organisierten Markt, an einem diesem gleichwertigen Markt eines Drittlandes oder an einem multilateralen Handelssystem zugelassen sind, mit Ausnahme von Aktien an AIF im Sinne von § 1 Absatz 3 des Kapitalanlagegesetzbuchs, und von Aktien, in die ein Derivat eingebettet ist,
+
+b) Schuldverschreibungen und andere verbriefte Schuldtitel, die zum Handel an einem organisierten Markt, einem diesem gleichwertigen Markt eines Drittlandes oder einem multilateralen Handelssystem zugelassen sind, mit Ausnahme solcher, in die ein Derivat eingebettet ist und solcher, die eine Struktur aufweisen, die es dem Kunden erschwert, die mit ihnen einhergehenden Risiken zu verstehen,
+
+c) Geldmarktinstrumente, mit Ausnahme solcher, in die ein Derivat eingebettet ist, und solcher, die eine Struktur aufweisen, die es dem Kunden erschwert, die mit ihnen einhergehenden Risiken zu verstehen,
+
+d) Anteile oder Aktien an OGAW im Sinne von § 1 Absatz 2 des Kapitalanlagegesetzbuchs, mit Ausnahme der in Artikel 36 Absatz 1 Unterabsatz 2 der Verordnung (EU) Nr. 583/2010 genannten strukturierten OGAW,
+
+e) strukturierte Einlagen, mit Ausnahme solcher, die eine Struktur aufweisen, die es dem Kunden erschwert, das Ertragsrisiko oder die Kosten des Verkaufs des Produkts vor Fälligkeit zu verstehen oder
+
+f) andere nicht komplexe Finanzinstrumente für Zwecke dieses Absatzes, die die in Artikel 57 der Delegierten Verordnung (EU) 2017/565 genannten Kriterien erfüllen,
 
 2. diese Wertpapierdienstleistung nicht gemeinsam mit der Gewährung eines Darlehens als Wertpapiernebendienstleistung im Sinne des § 2 Absatz 7 Nummer 2 erbringt, außer sie besteht in der Ausnutzung einer Kreditobergrenze eines bereits bestehenden Darlehens oder eines bereits bestehenden Darlehens, das in der Weise gewährt wurde, dass der Darlehensgeber in einem Vertragsverhältnis über ein laufendes Konto dem Darlehensnehmer das Recht einräumt, sein Konto in bestimmter Höhe zu überziehen (Überziehungsmöglichkeit) oder darin, dass der Darlehensgeber im Rahmen eines Vertrages über ein laufendes Konto, ohne eingeräumte Überziehungsmöglichkeit die Überziehung des Kontos durch den Darlehensnehmer duldet und hierfür vereinbarungsgemäß ein Entgelt verlangt, und
 
@@ -1406,6 +1817,8 @@ Die Bundesanstalt kann zur Überwachung der in § 58 sowie der in Titel IVa der 
 
 3. ob das Wertpapierdienstleistungsunternehmen dem Kunden regelmäßig eine Beurteilung der Geeignetheit der empfohlenen Finanzinstrumente zur Verfügung stellt.
 
+Satz 1 gilt entsprechend für Informationen nach Artikel 6 Absatz 2 der Verordnung (EU) 2019/2088. § 63 Absatz 7 Satz 2 und bei Vorliegen der dort genannten Voraussetzungen die Ausnahme nach § 63 Absatz 8 gelten entsprechend.
+
 (2) Im Falle einer Anlageberatung hat das Wertpapierdienstleistungsunternehmen einem Privatkunden rechtzeitig vor dem Abschluss eines Geschäfts über Finanzinstrumente, für die kein Basisinformationsblatt nach der Verordnung (EU) Nr. 1286/2014 erstellt werden muss,
 
 1. über jedes Finanzinstrument, auf das sich eine Kaufempfehlung bezieht, ein kurzes und leicht verständliches Informationsblatt,
@@ -1413,6 +1826,28 @@ Die Bundesanstalt kann zur Überwachung der in § 58 sowie der in Titel IVa der 
 2. in den Fällen des Satzes 3 ein in Nummer 1 genanntes Informationsblatt oder wahlweise ein standardisiertes Informationsblatt oder
 
 3. in den Fällen des Satzes 4 ein dort genanntes Dokument anstelle des in Nummer 1 genannten Informationsblatts
+
+zur Verfügung zu stellen. Die Angaben in den Informationsblättern nach Satz 1 dürfen weder unrichtig noch irreführend sein und müssen mit den Angaben des Prospekts vereinbar sein. Für Aktien, die zum Zeitpunkt der Anlageberatung an einem organisierten Markt gehandelt werden, kann anstelle des Informationsblattes nach Satz 1 Nummer 1 ein standardisiertes Informationsblatt verwendet werden. An die Stelle des Informationsblattes treten
+
+1. bei Anteilen oder Aktien an OGAW oder an offenen Publikums-AIF die wesentlichen Anlegerinformationen nach den §§ 164 und 166 des Kapitalanlagegesetzbuchs,
+
+2. bei Anteilen oder Aktien an geschlossenen Publikums-AIF die wesentlichen Anlegerinformationen nach den §§ 268 und 270 des Kapitalanlagegesetzbuchs,
+
+3. bei Anteilen oder Aktien an Spezial-AIF die wesentlichen Anlegerinformationen nach § 166 oder § 270 des Kapitalanlagegesetzbuchs, sofern die AIF-Kapitalverwaltungsgesellschaft solche gemäß § 307 Absatz 5 des Kapitalanlagegesetzbuchs erstellt hat,
+
+4. bei EU-AIF und ausländischen AIF die wesentlichen Anlegerinformationen nach § 318 Absatz 5 des Kapitalanlagegesetzbuchs,
+
+5. bei EU-OGAW die wesentlichen Anlegerinformationen, die nach § 298 Absatz 1 Satz 2 des Kapitalanlagegesetzbuchs in deutscher Sprache veröffentlicht worden sind,
+
+6. bei inländischen Investmentvermögen im Sinne des Investmentgesetzes in der bis zum 21. Juli 2013 geltenden Fassung, die für den in § 345 Absatz 6 Satz 1 des Kapitalanlagegesetzbuchs genannten Zeitraum noch weiter vertrieben werden dürfen, die wesentlichen Anlegerinformationen, die nach § 42 Absatz 2 des Investmentgesetzes in der bis zum 21. Juli 2013 geltenden Fassung erstellt worden sind,
+
+7. bei ausländischen Investmentvermögen im Sinne des Investmentgesetzes in der bis zum 21. Juli 2013 geltenden Fassung, die für den in § 345 Absatz 8 Satz 2 oder § 355 Absatz 2 Satz 10 des Kapitalanlagegesetzbuchs genannten Zeitraum noch weiter vertrieben werden dürfen, die wesentlichen Anlegerinformationen, die nach § 137 Absatz 2 des Investmentgesetzes in der bis zum 21. Juli 2013 geltenden Fassung erstellt worden sind,
+
+8. bei Vermögensanlagen im Sinne des § 1 Absatz 2 des Vermögensanlagengesetzes das Vermögensanlagen-Informationsblatt nach § 13 des Vermögensanlagengesetzes, soweit der Anbieter der Vermögensanlagen zur Erstellung eines solchen Vermögensanlagen-Informationsblatts verpflichtet ist,
+
+9. bei zertifizierten Altersvorsorge- und Basisrentenverträgen im Sinne des Altersvorsorgeverträge-Zertifizierungsgesetzes das individuelle Produktinformationsblatt nach § 7 Absatz 1 des Altersvorsorgeverträge-Zertifizierungsgesetzes sowie zusätzlich die wesentlichen Anlegerinformationen nach Nummer 1, 3 oder Nummer 4, sofern es sich um Anteile an den in Nummer 1, 3 oder Nummer 4 genannten Organismen für gemeinsame Anlagen handelt, und
+
+10. bei Wertpapieren im Sinne des § 2 Nummer 1 des Wertpapierprospektgesetzes das Wertpapier-Informationsblatt nach § 4 des Wertpapierprospektgesetzes, soweit der Anbieter der Wertpapiere zur Erstellung eines solchen Wertpapier-Informationsblatts verpflichtet ist.
 
 (3) Das Wertpapierdienstleistungsunternehmen muss von einem Kunden alle Informationen
 
@@ -1422,13 +1857,21 @@ Die Bundesanstalt kann zur Überwachung der in § 58 sowie der in Titel IVa der 
 
 3. über seine Anlageziele, einschließlich seiner Risikotoleranz,
 
+einholen, die erforderlich sind, um dem Kunden ein Finanzinstrument oder eine Wertpapierdienstleistung empfehlen zu können, das oder die für ihn geeignet ist und insbesondere seiner Risikotoleranz und seiner Fähigkeit, Verluste zu tragen, entspricht. Ein Wertpapierdienstleistungsunternehmen darf seinen Kunden nur Finanzinstrumente und Wertpapierdienstleistungen empfehlen oder Geschäfte im Rahmen der Finanzportfolioverwaltung tätigen, die nach den eingeholten Informationen für den Kunden geeignet sind. Näheres zur Geeignetheit und den im Zusammenhang mit der Beurteilung der Geeignetheit geltenden Pflichten regeln die Artikel 54 und 55 der Delegierten Verordnung (EU) 2017/565. Näheres zur Geeignetheit von Verbriefungen und den im Zusammenhang mit der Beurteilung der Geeignetheit geltenden Pflichten regelt Artikel 3 der Verordnung (EU) 2017/2402. Erbringt ein Wertpapierdienstleistungsunternehmen eine Anlageberatung, bei der verbundene Produkte oder Dienstleistungen im Sinne des § 63 Absatz 9 empfohlen werden, gilt Satz 2 für das gesamte verbundene Geschäft entsprechend. Erbringen Wertpapierdienstleistungsunternehmen entweder Anlageberatung oder Finanzportfolioverwaltung, die eine Umschichtung von Finanzinstrumenten umfassen, so haben sie die notwendigen Informationen über die Investition des Kunden einzuholen und die Kosten und den Nutzen der Umschichtung von Finanzinstrumenten zu analysieren. Satz 6 gilt nicht für Dienstleistungen, die gegenüber professionellen Kunden erbracht werden, es sei denn, diese Kunden setzen das Wertpapierdienstleistungsunternehmen entweder in elektronischer Form oder in schriftlicher Form darüber in Kenntnis, dass sie von den durch Satz 6 gewährten Rechten Gebrauch machen möchten.
+
 (4) Ein Wertpapierdienstleistungsunternehmen, das Anlageberatung erbringt, muss dem Privatkunden auf einem dauerhaften Datenträger vor Vertragsschluss eine Erklärung über die Geeignetheit der Empfehlung (Geeignetheitserklärung) zur Verfügung stellen. Die Geeignetheitserklärung muss die erbrachte Beratung nennen sowie erläutern, wie sie auf die Präferenzen, Anlageziele und die sonstigen Merkmale des Kunden abgestimmt wurde. Näheres regelt Artikel 54 Absatz 12 der Delegierten Verordnung (EU) 2017/565. Wird die Vereinbarung über den Kauf oder Verkauf eines Finanzinstruments mittels eines Fernkommunikationsmittels geschlossen, das die vorherige Übermittlung der Geeignetheitserklärung nicht erlaubt, darf das Wertpapierdienstleistungsunternehmen die Geeignetheitserklärung ausnahmsweise unmittelbar nach dem Vertragsschluss zur Verfügung stellen, wenn der Kunde zugestimmt hat, dass ihm die Geeignetheitserklärung unverzüglich nach Vertragsschluss zur Verfügung gestellt wird und das Wertpapierdienstleistungsunternehmen dem Kunden angeboten hat, die Ausführung des Geschäfts zu verschieben, damit der Kunde die Möglichkeit hat, die Geeignetheitserklärung zuvor zu erhalten. Bei der Erbringung von Anlageberatung haben Wertpapierdienstleistungsunternehmen den Kunden darüber zu informieren, ob die Vorteile einer Umschichtung von Finanzinstrumenten die im Rahmen der Umschichtung anfallenden Kosten überwiegen oder nicht. Satz 5 gilt nicht für Dienstleistungen, die gegenüber professionellen Kunden erbracht werden, es sei denn, diese Kunden setzen das Wertpapierdienstleistungsunternehmen entweder in elektronischer Form oder in schriftlicher Form darüber in Kenntnis, dass sie von den durch Satz 5 gewährten Rechten Gebrauch machen möchten.
 
 (5) Ein Wertpapierdienstleistungsunternehmen, das Unabhängige Honorar-Anlageberatung erbringt,
 
-1. muss bei der Beratung eine ausreichende Palette von auf dem Markt angebotenen Finanzinstrumenten berücksichtigen, die a)hinsichtlich ihrer Art und des Emittenten oder Anbieters hinreichend gestreut sind undb)nicht beschränkt sind auf Finanzinstrumente, die das Wertpapierdienstleistungsunternehmen selbst emittiert oder anbietet oder deren Anbieter oder Emittenten in einer engen Verbindung zum Wertpapierdienstleistungsunternehmen stehen oder in sonstiger Weise so enge rechtliche oder wirtschaftliche Verbindung zu diesem unterhalten, dass die Unabhängigkeit der Beratung dadurch gefährdet werden könnte; hinsichtlich ihrer Art und des Emittenten oder Anbieters hinreichend gestreut sind und nicht beschränkt sind auf Finanzinstrumente, die das Wertpapierdienstleistungsunternehmen selbst emittiert oder anbietet oder deren Anbieter oder Emittenten in einer engen Verbindung zum Wertpapierdienstleistungsunternehmen stehen oder in sonstiger Weise so enge rechtliche oder wirtschaftliche Verbindung zu diesem unterhalten, dass die Unabhängigkeit der Beratung dadurch gefährdet werden könnte;
+1. muss bei der Beratung eine ausreichende Palette von auf dem Markt angebotenen Finanzinstrumenten berücksichtigen, die
+
+a) hinsichtlich ihrer Art und des Emittenten oder Anbieters hinreichend gestreut sind und
+
+b) nicht beschränkt sind auf Finanzinstrumente, die das Wertpapierdienstleistungsunternehmen selbst emittiert oder anbietet oder deren Anbieter oder Emittenten in einer engen Verbindung zum Wertpapierdienstleistungsunternehmen stehen oder in sonstiger Weise so enge rechtliche oder wirtschaftliche Verbindung zu diesem unterhalten, dass die Unabhängigkeit der Beratung dadurch gefährdet werden könnte;
 
 2. darf sich die Unabhängige Honorar-Anlageberatung allein durch den Kunden vergüten lassen.
+
+Es dürfen nach Satz 1 Nummer 2 im Zusammenhang mit der Unabhängigen Honorar-Anlageberatung keinerlei nichtmonetäre Zuwendungen von einem Dritten, der nicht Kunde dieser Dienstleistung ist oder von dem Kunden dazu beauftragt worden ist, angenommen werden. Monetäre Zuwendungen dürfen nur dann angenommen werden, wenn das empfohlene Finanzinstrument oder ein in gleicher Weise geeignetes Finanzinstrument ohne Zuwendung nicht erhältlich ist. In diesem Fall sind die monetären Zuwendungen so schnell wie nach vernünftigem Ermessen möglich, nach Erhalt und in vollem Umfang an den Kunden auszukehren. Vorschriften über die Entrichtung von Steuern und Abgaben bleiben davon unberührt. Das Wertpapierdienstleistungsunternehmen muss Kunden über die ausgekehrten monetären Zuwendungen unterrichten. Im Übrigen gelten die allgemeinen Anforderungen für die Anlageberatung.
 
 (6) Bei der Empfehlung von Geschäftsabschlüssen in Finanzinstrumenten, die auf einer Unabhängigen Honorar-Anlageberatung beruhen, deren Anbieter oder Emittent das Wertpapierdienstleistungsunternehmen selbst ist oder zu deren Anbieter oder Emittenten eine enge Verbindung oder sonstige wirtschaftliche Verflechtung besteht, muss das Wertpapierdienstleistungsunternehmen den Kunden rechtzeitig vor der Empfehlung und in verständlicher Form informieren über
 
@@ -1438,11 +1881,15 @@ Die Bundesanstalt kann zur Überwachung der in § 58 sowie der in Titel IVa der 
 
 3. das Bestehen eines eigenen Gewinninteresses oder des Interesses eines mit ihm verbundenen oder wirtschaftlich verflochtenen Emittenten oder Anbieters an dem Geschäftsabschluss.
 
+Ein Wertpapierdienstleistungsunternehmen darf einen auf seiner Unabhängigen Honorar-Anlageberatung beruhenden Geschäftsabschluss nicht als Geschäft mit dem Kunden zu einem festen oder bestimmbaren Preis für eigene Rechnung (Festpreisgeschäft) ausführen. Ausgenommen sind Festpreisgeschäfte in Finanzinstrumenten, deren Anbieter oder Emittent das Wertpapierdienstleistungsunternehmen selbst ist.
+
 (7) Ein Wertpapierdienstleistungsunternehmen, das Finanzportfolioverwaltung erbringt, darf im Zusammenhang mit der Finanzportfolioverwaltung keine Zuwendungen von Dritten oder für Dritte handelnder Personen annehmen und behalten. Abweichend von Satz 1 dürfen nichtmonetäre Vorteile nur angenommen werden, wenn es sich um geringfügige nichtmonetäre Vorteile handelt,
 
 1. die geeignet sind, die Qualität der für den Kunden erbrachten Wertpapierdienstleistung und Wertpapiernebendienstleistungen zu verbessern und
 
 2. die hinsichtlich ihres Umfangs, wobei die Gesamthöhe der von einem einzelnen Unternehmen oder einer einzelnen Unternehmensgruppe gewährten Vorteile zu berücksichtigen ist, und ihrer Art vertretbar und verhältnismäßig sind und daher nicht vermuten lassen, dass sie die Pflicht des Wertpapierdienstleistungsunternehmens, im bestmöglichen Interesse ihrer Kunden zu handeln, beeinträchtigen,
+
+wenn diese Zuwendungen dem Kunden unmissverständlich offengelegt werden, bevor die betreffende Wertpapierdienstleistung oder Wertpapiernebendienstleistung für die Kunden erbracht wird. Die Offenlegung kann in Form einer generischen Beschreibung erfolgen. Monetäre Zuwendungen, die im Zusammenhang mit der Finanzportfolioverwaltung angenommen werden, sind so schnell wie nach vernünftigem Ermessen möglich nach Erhalt und in vollem Umfang an den Kunden auszukehren. Vorschriften über die Entrichtung von Steuern und Abgaben bleiben davon unberührt. Das Wertpapierdienstleistungsunternehmen muss den Kunden über die ausgekehrten monetären Zuwendungen unterrichten.
 
 (7a) Erbringt ein Wertpapierdienstleistungsunternehmen Finanzportfolioverwaltung, muss es den Kunden zusätzlich zu den Informationen nach § 63 Absatz 7 rechtzeitig und in verständlicher Form Informationen nach Artikel 6 Absatz 1 und den Artikeln 7 bis 9 der Verordnung (EU) 2019/2088 und nach den Artikeln 5 bis 7 der Verordnung (EU) 2020/852 zur Verfügung stellen. § 63 Absatz 7 Satz 2 und Absatz 8 gilt entsprechend.
 
@@ -1468,6 +1915,8 @@ Die Bundesanstalt kann zur Überwachung der in § 58 sowie der in Titel IVa der 
 
 3. zu Kriterien dazu, wann geringfügige nichtmonetäre Vorteile im Sinne des Absatzes 7 vorliegen.
 
+Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
+
 ### § 64a — Form der Kundenkommunikation
 
 Wertpapierdienstleistungsunternehmen stellen ihren Kunden oder potenziellen Kunden alle gemäß diesem Abschnitt zur Verfügung zu stellenden Informationen in elektronischer Form bereit, es sei denn, der Kunde oder potenzielle Kunde ist ein Privatkunde oder potenzieller Privatkunde, der darum gebeten hat, die Informationen in schriftlicher Form zu erhalten. In diesem Fall werden die Informationen kostenlos in schriftlicher Form bereitgestellt. Wertpapierdienstleistungsunternehmen setzen Privatkunden oder potenzielle Privatkunden darüber in Kenntnis, dass sie die Möglichkeit haben, die Informationen in schriftlicher Form zu erhalten.
@@ -1479,6 +1928,8 @@ Wertpapierdienstleistungsunternehmen stellen ihren Kunden oder potenziellen Kund
 1. 10 000 Euro, sofern der jeweilige Anleger nach seiner Selbstauskunft über ein frei verfügbares Vermögen in Form von Bankguthaben und Finanzinstrumenten von mindestens 100 000 Euro verfügt, oder
 
 2. den zweifachen Betrag des durchschnittlichen monatlichen Nettoeinkommens des jeweiligen Anlegers, höchstens jedoch 25 000 Euro.
+
+Satz 1 gilt nicht, wenn der Gesamtbetrag der Vermögensanlagen desselben Emittenten, die von dem Kunden erworben werden, 1 000 Euro nicht überschreitet. Ein Wertpapierdienstleistungsunternehmen darf einen Vertragsschluss über eine Vermögensanlage im Sinne des § 2a des Vermögensanlagengesetzes nur vermitteln, wenn es geprüft hat, dass der Gesamtbetrag der Vermögensanlagen desselben Emittenten, die von dem Kunden erworben werden, 1 000 Euro oder die in Satz 1 Nummer 1 und 2 genannten Beträge nicht übersteigt. Die Sätze 1 und 3 gelten nicht, wenn der Anleger eine Kapitalgesellschaft ist oder eine GmbH & Co. KG, deren Kommanditisten gleichzeitig Gesellschafter der GmbH oder an der Entscheidungsfindung der GmbH beteiligt sind, sofern die GmbH & Co. KG kein Investmentvermögen und keine Verwaltungsgesellschaft nach dem Kapitalanlagegesetzbuch ist.
 
 (2) Soweit die in Absatz 1 genannten Informationen auf Angaben des Kunden beruhen, hat das Wertpapierdienstleistungsunternehmen die Fehlerhaftigkeit oder Unvollständigkeit der Angaben seines Kunden nicht zu vertreten, es sei denn, die Unvollständigkeit oder Unrichtigkeit der Kundenangaben ist ihm bekannt oder infolge grober Fahrlässigkeit unbekannt.
 
@@ -1498,15 +1949,39 @@ Unbeschadet der Vorschriften dieses Abschnitts dürfen nachrangige berücksichti
 
 (2) Professionelle Kunden im Sinne dieses Gesetzes sind Kunden, die über ausreichende Erfahrungen, Kenntnisse und Sachverstand verfügen, um ihre Anlageentscheidungen zu treffen und die damit verbundenen Risiken angemessen beurteilen zu können. Professionelle Kunden im Sinne des Satzes 1 sind
 
-1. Unternehmen, die als a)Wertpapierdienstleistungsunternehmen,b)sonstige zugelassene oder beaufsichtigte Finanzinstitute,c)Versicherungsunternehmen,d)Organismen für gemeinsame Anlagen und ihre Verwaltungsgesellschaften,e)Pensionsfonds und ihre Verwaltungsgesellschaften,f)Börsenhändler und Warenderivatehändler,g)sonstige institutionelle Anleger, deren Haupttätigkeit nicht von den Buchstaben a bis f erfasst wird,im Inland oder Ausland zulassungs- oder aufsichtspflichtig sind, um auf den Finanzmärkten tätig werden zu können; Wertpapierdienstleistungsunternehmen, sonstige zugelassene oder beaufsichtigte Finanzinstitute, Versicherungsunternehmen, Organismen für gemeinsame Anlagen und ihre Verwaltungsgesellschaften, Pensionsfonds und ihre Verwaltungsgesellschaften, Börsenhändler und Warenderivatehändler, sonstige institutionelle Anleger, deren Haupttätigkeit nicht von den Buchstaben a bis f erfasst wird,
+1. Unternehmen, die als
 
-2. nicht im Sinne der Nummer 1 zulassungs- oder aufsichtspflichtige Unternehmen, die mindestens zwei der drei nachfolgenden Merkmale überschreiten:a)20.000.000 Euro Bilanzsumme,b)40.000.000 Euro Umsatzerlöse,c)2.000.000 Euro Eigenmittel; 20.000.000 Euro Bilanzsumme, 40.000.000 Euro Umsatzerlöse, 2.000.000 Euro Eigenmittel;
+a) Wertpapierdienstleistungsunternehmen,
+
+b) sonstige zugelassene oder beaufsichtigte Finanzinstitute,
+
+c) Versicherungsunternehmen,
+
+d) Organismen für gemeinsame Anlagen und ihre Verwaltungsgesellschaften,
+
+e) Pensionsfonds und ihre Verwaltungsgesellschaften,
+
+f) Börsenhändler und Warenderivatehändler,
+
+g) sonstige institutionelle Anleger, deren Haupttätigkeit nicht von den Buchstaben a bis f erfasst wird,
+
+im Inland oder Ausland zulassungs- oder aufsichtspflichtig sind, um auf den Finanzmärkten tätig werden zu können;
+
+2. nicht im Sinne der Nummer 1 zulassungs- oder aufsichtspflichtige Unternehmen, die mindestens zwei der drei nachfolgenden Merkmale überschreiten:
+
+a) 20.000.000 Euro Bilanzsumme,
+
+b) 40.000.000 Euro Umsatzerlöse,
+
+c) 2.000.000 Euro Eigenmittel;
 
 3. nationale und regionale Regierungen sowie Stellen der öffentlichen Schuldenverwaltung auf nationaler oder regionaler Ebene;
 
 4. Zentralbanken, internationale und überstaatliche Einrichtungen wie die Weltbank, der Internationale Währungsfonds, die Europäische Zentralbank, die Europäische Investmentbank und andere vergleichbare internationale Organisationen;
 
 5. andere nicht im Sinne der Nummer 1 zulassungs- oder aufsichtspflichtige institutionelle Anleger, deren Haupttätigkeit in der Investition in Finanzinstrumente besteht, und Einrichtungen, die die Verbriefung von Vermögenswerten und andere Finanzierungsgeschäfte betreiben.
+
+Sie werden in Bezug auf alle Finanzinstrumente, Wertpapierdienstleistungen und Wertpapiernebendienstleistungen als professionelle Kunden angesehen.
 
 (3) Privatkunden im Sinne dieses Gesetzes sind Kunden, die keine professionellen Kunden sind.
 
@@ -1515,6 +1990,8 @@ Unbeschadet der Vorschriften dieses Abschnitts dürfen nachrangige berücksichti
 1. Unternehmen im Sinne des Absatzes 2 Nummer 2 mit Sitz im In- oder Ausland,
 
 2. Unternehmen mit Sitz in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, die nach dem Recht des Herkunftsmitgliedstaates als geeignete Gegenparteien im Sinne des Artikels 30 Absatz 3 Satz 1 der Richtlinie 2014/65/EU anzusehen sind,
+
+wenn diese zugestimmt haben, für alle oder einzelne Geschäfte als geeignete Gegenpartei behandelt zu werden.
 
 (5) Ein professioneller Kunde kann mit dem Wertpapierdienstleistungsunternehmen eine Einstufung als Privatkunde vereinbaren. Die Vereinbarung über die Änderung der Einstufung bedarf der Schriftform. Soll die Änderung nicht alle Wertpapierdienstleistungen, Wertpapiernebendienstleistungen und Finanzinstrumente betreffen, ist dies ausdrücklich festzulegen. Ein Wertpapierdienstleistungsunternehmen muss professionelle Kunden im Sinne des Absatzes 2 Satz 2 Nummer 2 und des Absatzes 6 am Anfang einer Geschäftsbeziehung darauf hinweisen, dass sie als professionelle Kunden eingestuft sind und die Möglichkeit einer Änderung der Einstufung nach Satz 1 besteht. Hat ein Wertpapierdienstleistungsunternehmen Kunden vor dem 1. November 2007 auf der Grundlage eines Bewertungsverfahrens, das auf den Sachverstand, die Erfahrungen und Kenntnisse der Kunden abstellt, im Sinne des Absatzes 2 Satz 1 eingestuft, hat die Einstufung nach dem 1. November 2007 Bestand. Diese Kunden sind über die Voraussetzungen der Einstufung nach den Absätzen 2 und 5 und die Möglichkeit der Änderung der Einstufung nach Absatz 5 Satz 4 zu informieren.
 
@@ -1525,6 +2002,8 @@ Unbeschadet der Vorschriften dieses Abschnitts dürfen nachrangige berücksichti
 2. der Kunde verfügt über Bankguthaben und Finanzinstrumente im Wert von mehr als 500.000 Euro;
 
 3. der Kunde hat mindestens für ein Jahr einen Beruf am Kapitalmarkt ausgeübt, der Kenntnisse über die in Betracht kommenden Geschäfte, Wertpapierdienstleistungen und Wertpapiernebendienstleistungen voraussetzt.
+
+Das Wertpapierdienstleistungsunternehmen muss den Privatkunden schriftlich darauf hinweisen, dass mit der Änderung der Einstufung die Schutzvorschriften dieses Gesetzes für Privatkunden nicht mehr gelten. Der Kunde muss schriftlich bestätigen, dass er diesen Hinweis zur Kenntnis genommen hat. Informiert ein professioneller Kunde im Sinne des Satzes 1 oder des Absatzes 2 Satz 2 Nr. 2 das Wertpapierdienstleistungsunternehmen nicht über alle Änderungen, die seine Einstufung als professioneller Kunde beeinflussen können, begründet eine darauf beruhende fehlerhafte Einstufung keinen Pflichtverstoß des Wertpapierdienstleistungsunternehmens.
 
 (7) Das Bundesministerium der Finanzen kann durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen erlassen zu den Vorgaben an eine Einstufung gemäß Absatz 2 Satz 2 Nummer 2 und zu den Kriterien, dem Verfahren und den organisatorischen Vorkehrungen bei einer Änderung oder Beibehaltung der Einstufung nach den Absätzen 5 und 6. Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
 
@@ -1556,11 +2035,23 @@ Unbeschadet der Vorschriften dieses Abschnitts dürfen nachrangige berücksichti
 
 2. Existenz, Art und Umfang der Zuwendung oder, soweit sich der Umfang noch nicht bestimmen lässt, die Art und Weise seiner Berechnung, wird dem Kunden vor der Erbringung der Wertpapierdienstleistung oder Wertpapiernebendienstleistung in umfassender, zutreffender und verständlicher Weise unmissverständlich offen gelegt.
 
+Wertpapierdienstleistungsunternehmen müssen nachweisen können, dass jegliche von ihnen erhaltenen oder gewährten Zuwendungen dazu bestimmt sind, die Qualität der jeweiligen Dienstleistung für den Kunden zu verbessern. Konnte ein Wertpapierdienstleistungsunternehmen den Umfang der Zuwendung noch nicht bestimmen und hat es dem Kunden statt dessen die Art und Weise der Berechnung offengelegt, so muss es den Kunden nachträglich auch über den genauen Betrag der Zuwendung, die es erhalten oder gewährt hat, unterrichten. Solange das Wertpapierdienstleistungsunternehmen im Zusammenhang mit den für die betreffenden Kunden erbrachten Wertpapierdienstleistungen fortlaufend Zuwendungen erhält, muss es seine Kunden mindestens einmal jährlich individuell über die tatsächliche Höhe der angenommenen oder gewährten Zuwendungen unterrichten.
+
 (2) Zuwendungen im Sinne dieser Vorschrift sind Provisionen, Gebühren oder sonstige Geldleistungen sowie alle nichtmonetären Vorteile. Die Bereitstellung von Analysen durch Dritte an das Wertpapierdienstleistungsunternehmen stellt keine Zuwendung dar, wenn sie die Gegenleistung ist für
 
 1. eine direkte Zahlung des Wertpapierdienstleistungsunternehmens aus seinen eigenen Mitteln oder
 
-2. Zahlungen von einem durch das Wertpapierdienstleistungsunternehmen kontrollierten separaten Analysekonto, wenn a)auf diesem vom Kunden entrichtete spezielle Analysegebühren verbucht werden,b)das Wertpapierdienstleistungsunternehmen ein Analysebudget als Bestandteil der Einrichtung eines Analysekontos festlegt und dieses einer regelmäßigen Bewertung unterzieht,c)das Wertpapierdienstleistungsunternehmen für das Analysekonto haftbar ist undd)das Wertpapierdienstleistungsunternehmen die Analysen regelmäßig anhand belastbarer Qualitätskriterien und dahingehend bewertet, ob sie zu besseren Anlageentscheidungen beitragen können. auf diesem vom Kunden entrichtete spezielle Analysegebühren verbucht werden, das Wertpapierdienstleistungsunternehmen ein Analysebudget als Bestandteil der Einrichtung eines Analysekontos festlegt und dieses einer regelmäßigen Bewertung unterzieht, das Wertpapierdienstleistungsunternehmen für das Analysekonto haftbar ist und das Wertpapierdienstleistungsunternehmen die Analysen regelmäßig anhand belastbarer Qualitätskriterien und dahingehend bewertet, ob sie zu besseren Anlageentscheidungen beitragen können.
+2. Zahlungen von einem durch das Wertpapierdienstleistungsunternehmen kontrollierten separaten Analysekonto, wenn
+
+a) auf diesem vom Kunden entrichtete spezielle Analysegebühren verbucht werden,
+
+b) das Wertpapierdienstleistungsunternehmen ein Analysebudget als Bestandteil der Einrichtung eines Analysekontos festlegt und dieses einer regelmäßigen Bewertung unterzieht,
+
+c) das Wertpapierdienstleistungsunternehmen für das Analysekonto haftbar ist und
+
+d) das Wertpapierdienstleistungsunternehmen die Analysen regelmäßig anhand belastbarer Qualitätskriterien und dahingehend bewertet, ob sie zu besseren Anlageentscheidungen beitragen können.
+
+Die Bereitstellung von Analysen nach Satz 2 stellt auch dann keine Zuwendung dar, wenn die Voraussetzungen gemäß des Absatzes 6a Satz 1 Nummer 1 bis 3 erfüllt sind. Hat ein Wertpapierdienstleistungsunternehmen ein Analysekonto eingerichtet, muss es den jeweiligen Kunden vor der Erbringung einer Wertpapierdienstleistung Informationen über die für Analysen veranschlagten Mittel und die Höhe der geschätzten Gebühren sowie jährlich Informationen über die Gesamtkosten, die auf jeden Kunden für die Analysen Dritter entfallen, übermitteln. Für die Bewertung nach Satz 2 Nummer 2 Buchstabe d müssen Wertpapierdienstleistungsunternehmen über alle erforderlichen Bestandteile schriftliche Grundsätze aufstellen und diese ihren Kunden übermitteln.
 
 (3) Führt ein Wertpapierdienstleistungsunternehmen ein Analysekonto, ist es verpflichtet, auf Verlangen des Kunden oder der Bundesanstalt eine Zusammenstellung vorzulegen, die Folgendes beinhaltet:
 
@@ -1572,6 +2063,8 @@ Unbeschadet der Vorschriften dieses Abschnitts dürfen nachrangige berücksichti
 
 4. eine Gegenüberstellung des von dem Analysekonto gezahlten Gesamtbetrages mit dem von dem Unternehmen für diesen Zeitraum veranschlagten Analysebudget,
 
+wobei jede Rückerstattung oder jeder Übertrag, falls Mittel auf dem Konto verbleiben, auszuweisen ist.
+
 (4) Die Offenlegung nach Absatz 1 Satz 1 Nummer 2 und Satz 4 kann im Falle geringfügiger nichtmonetärer Vorteile in Form einer generischen Beschreibung erfolgen. Andere nichtmonetäre Vorteile, die das Wertpapierdienstleistungsunternehmen im Zusammenhang mit der für einen Kunden erbrachten Wertpapierdienstleistung oder Wertpapiernebendienstleistung annimmt oder gewährt, sind der Höhe nach anzugeben und separat offenzulegen. Nähere Einzelheiten zu den Anforderungen nach diesem Absatz sowie nach Absatz 1 Satz 1 Nummer 2 und Satz 3 und 4 ergeben sich aus Artikel 50 der Delegierten Verordnung (EU) 2017/565; darüber hinaus haben Wertpapierdienstleistungsunternehmen den Vorgaben des § 63 Absatz 7 Satz 3 Nummer 2 Rechnung zu tragen.
 
 (5) Ist ein Wertpapierdienstleistungsunternehmen dazu verpflichtet, Zuwendungen, die es im Zusammenhang mit der Erbringung von Wertpapierdienstleistungen oder Wertpapiernebendienstleistungen erhält, an den Kunden auszukehren, muss es ihn über die diesbezüglichen Verfahren informieren.
@@ -1582,9 +2075,15 @@ Unbeschadet der Vorschriften dieses Abschnitts dürfen nachrangige berücksichti
 
 1. eine Vereinbarung zwischen dem Wertpapierdienstleistungsunternehmen und dem Drittanbieter von Ausführungsdienstleistungen und Analysen getroffen wurde, in der eine Vergütungsmethode festgelegt ist, die beinhaltet, wie die Gesamtkosten der Analysen bei der Bestimmung der Gesamtkosten der Wertpapierdienstleistungen berücksichtigt werden,
 
-2. das die Analysen annehmende Wertpapierdienstleistungsunternehmen a)seine Kunden über seine Entscheidung, Ausführungsdienstleistungen und Analysen separat oder gemeinsam zu bezahlen, informiert,b)seinen Kunden seine Grundsätze zur Bezahlung von Analyse- und Ausführungsdienstleistungen zur Verfügung stellt, einschließlich der Art von Informationen, die das Wertpapierdienstleistungsunternehmen nach der gewählten Zahlungsmethode zur Verfügung stellen kann, und, soweit relevant, einschließlich der Informationen über Maßnahmen, wie das Wertpapierdienstleistungsunternehmen aus der gemeinsamen Bezahlung potenziell entstehende Interessenkonflikte vermeidet oder regelt, und seine Kunden über seine Entscheidung, Ausführungsdienstleistungen und Analysen separat oder gemeinsam zu bezahlen, informiert, seinen Kunden seine Grundsätze zur Bezahlung von Analyse- und Ausführungsdienstleistungen zur Verfügung stellt, einschließlich der Art von Informationen, die das Wertpapierdienstleistungsunternehmen nach der gewählten Zahlungsmethode zur Verfügung stellen kann, und, soweit relevant, einschließlich der Informationen über Maßnahmen, wie das Wertpapierdienstleistungsunternehmen aus der gemeinsamen Bezahlung potenziell entstehende Interessenkonflikte vermeidet oder regelt, und
+2. das die Analysen annehmende Wertpapierdienstleistungsunternehmen
+
+a) seine Kunden über seine Entscheidung, Ausführungsdienstleistungen und Analysen separat oder gemeinsam zu bezahlen, informiert,
+
+b) seinen Kunden seine Grundsätze zur Bezahlung von Analyse- und Ausführungsdienstleistungen zur Verfügung stellt, einschließlich der Art von Informationen, die das Wertpapierdienstleistungsunternehmen nach der gewählten Zahlungsmethode zur Verfügung stellen kann, und, soweit relevant, einschließlich der Informationen über Maßnahmen, wie das Wertpapierdienstleistungsunternehmen aus der gemeinsamen Bezahlung potenziell entstehende Interessenkonflikte vermeidet oder regelt, und
 
 3. das Wertpapierdienstleistungsunternehmen die verwendeten Analysen jährlich hinsichtlich ihrer Qualität, ihrer Nutzbarkeit und ihres Werts sowie auch dahingehend bewertet, ob die verwendeten Analysen zu besseren Anlageentscheidungen beitragen können.
+
+Analysen im Sinne dieses Absatzes sind Analysematerial und Analysedienstleistungen in Bezug auf ein oder mehrere Finanzinstrumente oder sonstige Vermögenswerte oder in Bezug auf die Emittenten oder potenziellen Emittenten von Finanzinstrumenten oder Analysematerial oder -dienstleistungen, die in engem Zusammenhang mit einem bestimmten Wirtschaftszweig oder Markt stehen, sodass die Analysen die Grundlage für die Einschätzung von Finanzinstrumenten, Vermögenswerten oder Emittenten des Wirtschaftszweigs oder des Marktes liefern. Zu Analysen gehören auch Material oder Dienstleistungen, mit denen eine Anlagestrategie empfohlen oder nahegelegt und eine fundierte Stellungnahme zum aktuellen oder künftigen Wert oder Preis solcher Instrumente oder Vermögenswerte abgegeben oder anderweitig eine Analyse und neuartige Erkenntnisse vermittelt werden und auf der Grundlage neuer oder bereits vorhandener Informationen Schlussfolgerungen gezogen werden, die genutzt werden könnten, um eine Anlagestrategie zu begründen, und die für die Entscheidungen, die das Wertpapierinstitut für die die Analysegebühr entrichtenden Kunden trifft, relevant und von Nutzen sein könnten. Nicht als Analysen gelten Handelskommentare und andere maßgeschneiderte Handelsberatungsdienstleistungen, die unmittelbar mit der Ausführung eines Geschäfts in Finanzinstrumenten verbunden sind. Das Wertpapierpapierdienstleistungsunternehmen führt Buch über die Gesamtkosten, die den ihnen bereitgestellten Analysen Dritter zuzurechnen sind, soweit es Kenntnis von diesen Kosten hat. Diese Informationen werden den Kunden der Wertpapierfirma auf Anfrage jährlich zur Verfügung gestellt.
 
 (6b) Die Bereitstellung von Analysen stellt keine Zuwendung dar, wenn der Analyseanbieter weder Ausführungsdienstleistungen erbringt noch Teil einer Gruppe ist, zu der auch ein Wertpapierdienstleistungsunternehmen gehört, das Ausführungs- oder Vermittlungsdienstleistungen anbietet. In solchen Fällen muss das Wertpapierdienstleistungsunternehmen die Anforderung nach Absatz 6a Satz 1 Nummer 3 erfüllen.
 
@@ -1603,6 +2102,8 @@ Unbeschadet der Vorschriften dieses Abschnitts dürfen nachrangige berücksichti
 4. Art, Inhalt und Verfahren betreffend die Verwaltung und Verwendung des von Wertpapierdienstleistungsunternehmen geführten Analysekontos nach Absatz 2 Nummer 2,
 
 5. Art und Inhalt der schriftlichen Grundsätze nach Absatz 2 Satz 4.
+
+Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
 
 ### § 71 — Erbringung von Wertpapierdienstleistungen und Wertpapiernebendienstleistungen über ein anderes Wertpapierdienstleistungsunternehmen
 
@@ -1632,17 +2133,29 @@ Erhält ein Wertpapierdienstleistungsunternehmen über ein anderes Wertpapierdie
 
 8. eine angemessene Größe der kleinstmöglichen Preisänderung bei den gehandelten Aktien, Aktienzertifikaten, Exchange Traded Funds, Zertifikaten und anderen vergleichbaren Finanzinstrumenten sowie allen anderen Finanzinstrumenten, die von dem auf der Grundlage von Artikel 49 Absatz 4 der Richtlinie 2014/65/EU erlassenen delegierten Rechtsakt der Europäischen Kommission erfasst werden, festzulegen, um negative Auswirkungen auf die Marktintegrität und -liquidität zu verringern; dabei ist insbesondere zu berücksichtigen, dass diese den Preisfindungsmechanismus und das Ziel eines angemessenen Order-Transaktions-Verhältnisses nicht beeinträchtigt; wegen der einzelnen Anforderungen an die Festlegung der Mindestpreisänderungsgröße wird auf die Delegierte Verordnung (EU) 2017/588 der Kommission vom 14. Juli 2016 zur Ergänzung der Richtlinie 2014/65/EU des Europäischen Parlaments und des Rates durch technische Regulierungsstandards für das Tick-Größen-System für Aktien, Aktienzertifikate und börsengehandelte Fonds (ABl. L 87 vom 31.3.2017, S. 411), in der jeweils geltenden Fassung, verwiesen;
 
-9. angemessene Risikokontrollen und Schwellen für den Handel über den direkten elektronischen Zugang festzulegen, insbesondere Regelungen festzulegen über a)die Kennzeichnung von Aufträgen, die über einen direkten elektronischen Zugang erteilt werden, undb)die Möglichkeit einer jederzeitigen Sperrung oder Beendigung eines direkten elektronischen Zugangs bei Verstößen des Inhabers des direkten Zugangs gegen geltende Rechtsvorschriften; die Kennzeichnung von Aufträgen, die über einen direkten elektronischen Zugang erteilt werden, und die Möglichkeit einer jederzeitigen Sperrung oder Beendigung eines direkten elektronischen Zugangs bei Verstößen des Inhabers des direkten Zugangs gegen geltende Rechtsvorschriften;
+9. angemessene Risikokontrollen und Schwellen für den Handel über den direkten elektronischen Zugang festzulegen, insbesondere Regelungen festzulegen über
+
+a) die Kennzeichnung von Aufträgen, die über einen direkten elektronischen Zugang erteilt werden, und
+
+b) die Möglichkeit einer jederzeitigen Sperrung oder Beendigung eines direkten elektronischen Zugangs bei Verstößen des Inhabers des direkten Zugangs gegen geltende Rechtsvorschriften;
 
 10. Regelungen festzulegen für die Kennzeichnung aller Aufträge, die durch den algorithmischen Handel im Sinne des § 80 Absatz 2 Satz 1 erzeugt werden, durch die Handelsteilnehmer und für die Offenlegung der hierfür jeweils verwendeten Handelsalgorithmen sowie der Personen, die diese Aufträge initiiert haben;
 
-11. eine zuverlässige Verwaltung der technischen Abläufe des Handelssystems sicherzustellen, insbesondere a)wirksame Notfallmaßnahmen bei einem Systemausfall oder bei Störungen in seinen Handelssystemen vorzusehen, um die Kontinuität des Geschäftsbetriebs gewährleisten zu können,b)sicherzustellen, dass die Handelssysteme belastbar sind und über ausreichende Kapazitäten für Spitzenvolumina an Aufträgen und Mitteilungen verfügen undc)sicherzustellen, dass die Systeme in der Lage sind, auch unter extremen Stressbedingungen auf den Märkten einen ordnungsgemäßen Handel zu gewährleisten, und dass sie für diese Zwecke vollständig geprüft sind; wirksame Notfallmaßnahmen bei einem Systemausfall oder bei Störungen in seinen Handelssystemen vorzusehen, um die Kontinuität des Geschäftsbetriebs gewährleisten zu können, sicherzustellen, dass die Handelssysteme belastbar sind und über ausreichende Kapazitäten für Spitzenvolumina an Aufträgen und Mitteilungen verfügen und sicherzustellen, dass die Systeme in der Lage sind, auch unter extremen Stressbedingungen auf den Märkten einen ordnungsgemäßen Handel zu gewährleisten, und dass sie für diese Zwecke vollständig geprüft sind;
+11. eine zuverlässige Verwaltung der technischen Abläufe des Handelssystems sicherzustellen, insbesondere
+
+a) wirksame Notfallmaßnahmen bei einem Systemausfall oder bei Störungen in seinen Handelssystemen vorzusehen, um die Kontinuität des Geschäftsbetriebs gewährleisten zu können,
+
+b) sicherzustellen, dass die Handelssysteme belastbar sind und über ausreichende Kapazitäten für Spitzenvolumina an Aufträgen und Mitteilungen verfügen und
+
+c) sicherzustellen, dass die Systeme in der Lage sind, auch unter extremen Stressbedingungen auf den Märkten einen ordnungsgemäßen Handel zu gewährleisten, und dass sie für diese Zwecke vollständig geprüft sind;
 
 12. Vorkehrungen zu treffen, mit denen sich mögliche nachteilige Auswirkungen von Interessenkonflikten zwischen dem multilateralen oder organisierten Handelssystem und seinem Eigentümer oder Betreiber einerseits und dem einwandfreien Funktionieren des multilateralen oder organisierten Handelssystems andererseits auf dessen Betrieb oder auf seine Handelsteilnehmer klar erkennen und regeln lassen;
 
 13. sicherzustellen, dass das multilaterale oder organisierte Handelssystem über mindestens drei aktive Mitglieder oder Nutzer verfügt, denen es jeweils möglich ist, mit allen übrigen Mitgliedern und Nutzern zum Zwecke der Preisbildung zu interagieren;
 
 14. sicherzustellen, dass die in Artikel 22b der Verordnung (EU) Nr. 600/2014 festgelegten Standards für die Datenqualität, einschließlich der in den nach Artikel 22b Absatz 3 der Verordnung (EU) Nr. 600/2014 erlassenen technischen Regulierungsstandards, erfüllt werden.
+
+§ 5 Absatz 4a, die §§ 26c und 26d des Börsengesetzes gelten entsprechend.
 
 (2) Die Gebührenstrukturen, einschließlich der Ausführungsgebühren, Nebengebühren und möglichen Rabatte, müssen transparent und diskriminierungsfrei ausgestaltet sein. Die Gebühren dürfen keine Anreize schaffen, Aufträge so zu platzieren, zu ändern oder zu stornieren oder Geschäfte so zu tätigen, dass dies zu marktstörenden Handelsbedingungen oder Marktmissbrauch beiträgt. Insbesondere dürfen Rabatte in Bezug auf einzelne Aktien oder Aktienportfolios nur als Gegenleistung für die Übernahme von Market-Making-Pflichten gewährt werden.
 
@@ -1672,6 +2185,8 @@ Erhält ein Wertpapierdienstleistungsunternehmen über ein anderes Wertpapierdie
 
 3. ein Übernahmeangebot in Bezug auf den Emittenten des Finanzinstruments veröffentlicht wurde.
 
+Im Falle einer Maßnahme nach Satz 1 setzt der Betreiber auch den Handel mit Derivaten, die mit diesem Finanzinstrument verbunden sind oder sich auf dieses beziehen, aus oder stellt den Handel mit diesen Finanzinstrumenten ein, wenn dies zur Verwirklichung der Ziele der Maßnahme nach Satz 1 erforderlich ist. Eine Maßnahme nach Satz 1 oder Satz 2 unterbleibt, wenn sie die Interessen der betroffenen Anleger oder das ordnungsgemäße Funktionieren des Marktes erheblich beeinträchtigen könnte. Der Betreiber veröffentlicht Entscheidungen nach den Sätzen 1 und 2 und teilt sie unverzüglich der Bundesanstalt mit.
+
 (2) Wird ein Finanzinstrument, das in den in Absatz 1 Satz 1 Nummer 2 oder Nummer 3 genannten Fällen Gegenstand einer Maßnahme nach Absatz 1 Satz 1 oder Satz 2 ist, oder ein Derivat, das mit einem solchen Finanzinstrument verbunden ist oder sich auf dieses bezieht, auch an einem anderen inländischen multilateralen oder organisierten Handelssystem oder durch einen systematischen Internalisierer gehandelt, so ordnet die Bundesanstalt ebenfalls Maßnahmen nach Absatz 1 Satz 1 oder Satz 2 an. Absatz 1 Satz 3 gilt entsprechend.
 
 (3) Die Bundesanstalt veröffentlicht Maßnahmen nach den Absätzen 1 und 2 unverzüglich und übermittelt diese der Europäischen Wertpapier- und Marktaufsichtsbehörde sowie den zuständigen Behörden der anderen Mitgliedstaaten der Europäischen Union und der Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum. Erhält die Bundesanstalt ihrerseits eine solche Mitteilung von einer zuständigen Behörde eines anderen Mitgliedstaats der Europäischen Union oder eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum, teilt sie dies den Geschäftsführungen der Börsen, an denen die betreffenden Finanzinstrumente gehandelt werden, und der jeweiligen Börsenaufsichtsbehörde mit. Sie ordnet gegenüber den Betreibern inländischer multilateraler und organisierter Handelssysteme sowie gegenüber systematischen Internalisierern, die die betreffenden Finanzinstrumente handeln, ebenfalls Maßnahmen nach Absatz 1 Satz 1 oder Satz 2 an. Absatz 1 Satz 3 gilt entsprechend. Die Bundesanstalt informiert die Europäische Wertpapier- und Marktaufsichtsbehörde und die zuständigen Behörden der anderen Mitgliedstaaten der Europäischen Union und der Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum über Maßnahmen, die sie nach Satz 3 angeordnet hat, einschließlich einer Erläuterung, falls keine Handelsaussetzung oder Handelseinstellung erfolgt ist. Die Sätze 1 bis 5 gelten entsprechend für die Aufhebung einer Handelsaussetzung.
@@ -1692,6 +2207,8 @@ Erhält ein Wertpapierdienstleistungsunternehmen über ein anderes Wertpapierdie
 
 (5) Dem Betreiber eines multilateralen Handelssystems ist es nicht gestattet, an einem multilateralen Handelssystem Kundenaufträge unter Einsatz seines eigenen Kapitals auszuführen oder auf die Zusammenführung sich deckender Kundenaufträge im Sinne von § 2 Absatz 29 zurückzugreifen.
 
+(6) Der Betreiber eines multilateralen Handelssystems darf die Zulassung der Aktien eines Emittenten zum Handel nicht mit der Begründung verhindern, dass die Gesellschaft eine Struktur mit Mehrstimmrechtsaktien eingeführt oder geändert hat.
+
 ### § 75 — Besondere Anforderungen an organisierte Handelssysteme
 
 (1) Der Betreiber eines organisierten Handelssystems hat geeignete Vorkehrungen zu treffen, durch die die Ausführung von Kundenaufträgen in dem organisierten Handelssystem unter Einsatz des eigenen Kapitals des Betreibers oder eines Mitglieds derselben Unternehmensgruppe verhindert wird.
@@ -1709,6 +2226,8 @@ Erhält ein Wertpapierdienstleistungsunternehmen über ein anderes Wertpapierdie
 1. einen Auftrag zu platzieren oder zurückzunehmen oder
 
 2. einen bestimmten Kundenauftrag nicht mit anderen zu einem bestimmten Zeitpunkt im System vorhandenen Aufträgen zusammenzuführen.
+
+Im Falle des Satzes 1 Nummer 2 darf eine Zusammenführung nur dann unterbleiben, wenn dies mit etwaigen Anweisungen des Kunden sowie der Verpflichtung zur bestmöglichen Ausführung von Kundenaufträgen im Sinne von § 82 vereinbar ist. Bei einem System, bei dem gegenläufige Kundenaufträge eingehen, kann der Betreiber entscheiden, ob, wann und in welchem Umfang er zwei oder mehr Aufträge innerhalb des Systems zusammenführt. Im Einklang mit den Absätzen 1, 2, 4 und 5 und unbeschadet des Absatzes 3 kann der Betreiber bei einem System, über das Geschäfte mit Nichteigenkapitalinstrumenten in die Wege geleitet werden, die Verhandlungen zwischen den Kunden erleichtern, um so zwei oder mehr möglicherweise kompatible Handelsinteressen in einem Geschäft zusammenzuführen. Diese Verpflichtung gilt unbeschadet der §§ 72 und 82 dieses Gesetzes.
 
 (7) Die Bundesanstalt kann von dem Betreiber eines organisierten Handelssystems jederzeit, insbesondere bei Antrag auf Zulassung des Betriebs, eine ausführliche Erklärung darüber verlangen, warum das organisierte Handelssystem keinem regulierten Markt, multilateralen Handelssystem oder systematischen Internalisierer entspricht und nicht in dieser Form betrieben werden kann. Die Erklärung hat eine ausführliche Beschreibung zu enthalten, wie der Ermessensspielraum genutzt wird, insbesondere, wann ein Auftrag im organisierten Handelssystem zurückgezogen werden kann und wann und wie zwei oder mehr sich deckende Kundenaufträge innerhalb des organisierten Handelssystems zusammengeführt werden. Außerdem hat der Betreiber eines organisierten Handelssystems der Bundesanstalt Informationen zur Verfügung zu stellen, mit denen der Rückgriff auf die Zusammenführung sich deckender Kundenaufträge erklärt wird.
 
@@ -1734,6 +2253,8 @@ Erhält ein Wertpapierdienstleistungsunternehmen über ein anderes Wertpapierdie
 
 7. der Betreiber richtet wirksame Systeme und Kontrollen ein, die geeignet sind, einen Marktmissbrauch an dem betreffenden Markt gemäß der Verordnung (EU) Nr. 596/2014 zu erkennen und zu verhindern.
 
+Die Möglichkeit des Betreibers, zusätzliche Anforderungen festzulegen, bleibt unberührt.
+
 (1a) Handelt es sich bei dem KMU-Wachstumsmarkt um ein Segment eines multilateralen Handelssystems, so sind zusätzlich zu den in Absatz 1 genannten Vorrausetzungen die folgenden Anforderungen zu erfüllen:
 
 1. das als KMU-Wachstumsmarkt registrierte Segment des multilateralen Handelssystems ist eindeutig von den anderen vom Betreiber des multilateralen Handelssystems betriebenen Marktsegmenten getrennt; insbesondere trägt das Segment einen anderen Namen, besitzt ein anderes Regelwerk, verwendet eine andere Marketingstrategie, weist eine andere Medienpräsenz auf und besitzt eine spezifisch zugewiesene Handelsplatz-Identifikationsnummer;
@@ -1756,6 +2277,28 @@ Erhält ein Wertpapierdienstleistungsunternehmen über ein anderes Wertpapierdie
 
 3. zu Inhalt, Art, Umfang und Form der Berichterstattung nach Absatz 1 Nummer 4.
 
+Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
+
+### § 76a — Transparenzanforderungen an multilaterale Handelssysteme beim Handel von Aktien, deren Emittenten über Mehrstimmrechtsaktienstrukturen verfügen
+
+(1) Betreiber von multilateralen Handelssystemen, die als KMU-Wachstumsmarkt registriert sind, machen die Zulassung von Aktien von Emittenten, die über eine Mehrstimmrechtsaktienstruktur verfügen, davon abhängig, dass die in Absatz 3 genannten Angaben in das nach § 76 Absatz 1 Nummer 3 geforderte Dokument aufgenommen werden, sofern sie nicht in einem Prospekt nach Artikel 6 der Verordnung (EU) 2017/1129 oder einem EU-Wachstumsemissionsprospekt nach Artikel 15a der Verordnung (EU) 2017/1129 veröffentlicht werden. Sämtliche Änderungen der nach Absatz 3 geforderten Angaben sind im Jahresfinanzbericht nach Artikel 78 Absatz 2 Buchstabe g der Delegierten Verordnung (EU) 2017/565 der Kommission zu veröffentlichen.
+
+(2) Betreiber von multilateralen Handelssystemen, die nicht als KMU-Wachstumsmarkt registriert sind, machen die Zulassung von Aktien von Emittenten, die über eine Mehrstimmrechtsaktienstruktur verfügen, davon abhängig, dass die in Absatz 3 genannten Angaben in das nach den Regeln des nicht als KMU-Wachstumsmarkt registrierten multilateralen Handelssystems geforderte Zulassungsdokument aufgenommen werden, sofern sie nicht in einem Prospekt nach Artikel 6 der Verordnung (EU) 2017/1129 oder einem EU-Wachstumsemissionsprospekt nach Artikel 15a der Verordnung (EU) 2017/1129 veröffentlicht werden. Diese Verpflichtung gilt nur, sofern der Emittent ein nach den Regeln des nicht als KMU-Wachstumsmarkt registrierten multilateralen Handelssystems gefordertes Zulassungsdokument veröffentlicht. Sofern der Emittent nach inländischem Recht zur regelmäßigen Finanzberichterstattung verpflichtet ist, stellt der Betreiber des nicht als KMU-Wachstumsmarkt registrierten multilateralen Handelssystems sicher, dass sämtliche nach Absatz 3 geforderten Angaben in der Finanzberichterstattung veröffentlicht werden, sofern sie nicht bereits in den nach Satz 1 geforderten Dokumenten veröffentlicht wurden. Zudem hat ein Emittent, der nach inländischem Recht der Pflicht zur regelmäßigen Finanzberichterstattung unterliegt, sämtliche Änderungen an den nach Absatz 3 geforderten Angaben in der Finanzberichterstattung zu veröffentlichen.
+
+(3) Die in den Absätzen 1 und 2 genannten Angaben umfassen detaillierte Angaben
+
+1. zur Aktienstruktur der Gesellschaft unter Angabe der verschiedenen Aktiengattungen, einschließlich der nicht zum Handel zugelassenen Aktien, und für jede Aktiengattung Angaben zu den mit den Aktien jener Gattung verbundenen Rechten und Pflichten, dem prozentualen Anteil am Gesamtkapital oder an der Gesamtzahl der Aktien, den die Aktien jener Gattung repräsentieren, sowie der Gesamtzahl der von den Aktien in jener Gattung repräsentierten Stimmrechte;
+
+2. zu jeder etwaigen Beschränkung für die Übertragung der Aktien, einschließlich der Vereinbarungen zwischen Aktionären, die der Gesellschaft bekannt sind und die solche Beschränkungen nach sich ziehen könnten;
+
+3. zu jeder etwaigen Beschränkung der Stimmrechte der Aktien, einschließlich der Vereinbarungen zwischen Aktionären, die der Gesellschaft bekannt sind und die solche Beschränkungen nach sich ziehen könnten;
+
+4. zur Identität der Inhaber von Mehrstimmrechtsaktien, die mehr als 5 Prozent der Stimmrechte aller Aktien der Gesellschaft ausmachen, sowie gegebenenfalls der natürlichen oder juristischen Personen, die zur Ausübung von Stimmrechten in deren Namen berechtigt sind, sofern sie jeweils der Gesellschaft bekannt sind; für den Fall, dass es sich bei den Aktionären oder den zur Ausübung des Stimmrechts in ihrem Namen berechtigten Personen um natürliche Personen handelt, erfordert die Offenlegung ihrer Identität nur die Angabe ihrer Namen.
+
+(4) Betreiber von multilateralen Handelssystemen stellen sicher, dass sie von den Emittenten mit Strukturen mit Mehrstimmrechtsaktien, die an dem multilateralen Handelssystem gehandelt werden, über das Vorliegen solcher Strukturen mit Mehrstimmrechtsaktien unterrichtet werden. Die Unterrichtung hat den Vorgaben einer nach Artikel 5 Absatz 5 der Richtlinie (EU) 2024/2810 erlassenen Delegierten Verordnung zu entsprechen.
+
+(5) Betreiber von multilateralen Handelssystemen stellen sicher, dass die Aktien von Gesellschaften mit Strukturen mit Mehrstimmrechtsaktien, die an dem multilateralen Handelssystem gehandelt werden, eindeutig als solche gekennzeichnet werden. Die Kennzeichnung hat den Vorgaben einer nach Artikel 5 Absatz 5 der Richtlinie (EU) 2024/2810 erlassenen Delegierten Verordnung zu entsprechen.
+
 ### § 77 — Direkter elektronischer Zugang
 
 (1) Ein Wertpapierdienstleistungsunternehmen, das einen direkten elektronischen Zugang zu einem Handelsplatz anbietet, muss
@@ -1766,7 +2309,15 @@ Erhält ein Wertpapierdienstleistungsunternehmen über ein anderes Wertpapierdie
 
 3. angemessene Handels- und Kreditschwellen für den Handel dieser Kunden festlegen,
 
-4. den Handel dieser Kunden überwachen, um a)sicherzustellen, dass die Kunden die nach Nummer 3 festgelegten Schwellen nicht überschreiten,b)sicherzustellen, dass der Handel den Anforderungen der Verordnung (EU) Nr. 596/2014, dieses Gesetzes sowie der Vorschriften des Handelsplatzes entspricht,c)marktstörende Handelsbedingungen oder auf Marktmissbrauch hindeutende Verhaltensweisen, die an die zuständige Behörde zu melden sind, erkennen zu können undd)sicherzustellen, dass durch den Handel keine Risiken für das Wertpapierdienstleistungsunternehmen selbst entstehen. sicherzustellen, dass die Kunden die nach Nummer 3 festgelegten Schwellen nicht überschreiten, sicherzustellen, dass der Handel den Anforderungen der Verordnung (EU) Nr. 596/2014, dieses Gesetzes sowie der Vorschriften des Handelsplatzes entspricht, marktstörende Handelsbedingungen oder auf Marktmissbrauch hindeutende Verhaltensweisen, die an die zuständige Behörde zu melden sind, erkennen zu können und sicherzustellen, dass durch den Handel keine Risiken für das Wertpapierdienstleistungsunternehmen selbst entstehen.
+4. den Handel dieser Kunden überwachen, um
+
+a) sicherzustellen, dass die Kunden die nach Nummer 3 festgelegten Schwellen nicht überschreiten,
+
+b) sicherzustellen, dass der Handel den Anforderungen der Verordnung (EU) Nr. 596/2014, dieses Gesetzes sowie der Vorschriften des Handelsplatzes entspricht,
+
+c) marktstörende Handelsbedingungen oder auf Marktmissbrauch hindeutende Verhaltensweisen, die an die zuständige Behörde zu melden sind, erkennen zu können und
+
+d) sicherzustellen, dass durch den Handel keine Risiken für das Wertpapierdienstleistungsunternehmen selbst entstehen.
 
 (2) Ein Wertpapierdienstleistungsunternehmen, das einen direkten elektronischen Zugang zu einem Handelsplatz anbietet, teilt dies der Bundesanstalt und den zuständigen Behörden des Handelsplatzes, an dem sie den direkten elektronischen Zugang anbietet, mit. Die Bundesanstalt kann dem Wertpapierdienstleistungsunternehmen vorschreiben, regelmäßig oder jederzeit auf Anforderung eine Beschreibung der in Absatz 1 genannten Systeme und Kontrollen sowie Nachweise für ihre Anwendung vorzulegen. Auf Ersuchen einer zuständigen Behörde des Handelsplatzes, zu dem ein Wertpapierdienstleistungsunternehmen direkten elektronischen Zugang bietet, leitet die Bundesanstalt diese Informationen unverzüglich an diese Behörde weiter.
 
@@ -1792,6 +2343,8 @@ Wertpapierdienstleistungsunternehmen, die als systematischer Internalisierer tä
 
 4. über solide Sicherheitsmechanismen zur Erfüllung der Vorgaben der Verordnung (EU) 2022/2554 verfügen, die die Sicherheit und Authentifizierung der Informationsübermittlungswege gewährleisten, das Risiko der Datenverfälschung und des unberechtigten Zugriffs minimieren und verhindern, dass Informationen bekannt werden, sodass die Vertraulichkeit der Daten jederzeit gewährleistet ist.
 
+Nähere Bestimmungen zur Organisation der Wertpapierdienstleistungsunternehmen enthält Kapitel II Abschnitt 1 der Delegierten Verordnung (EU) 2017/565.
+
 (2) Ein Wertpapierdienstleistungsunternehmen muss zusätzlich die in diesem Absatz genannten Bestimmungen einhalten, wenn es in der Weise Handel mit Finanzinstrumenten betreibt, dass ein Computeralgorithmus die einzelnen Auftragsparameter automatisch bestimmt, ohne dass es sich um ein System handelt, das nur zur Weiterleitung von Aufträgen zu einem oder mehreren Handelsplätzen, zur Bearbeitung von Aufträgen ohne die Bestimmung von Auftragsparametern, zur Bestätigung von Aufträgen oder zur Nachhandelsbearbeitung ausgeführter Aufträge verwendet wird (algorithmischer Handel). Auftragsparameter im Sinne des Satzes 1 sind insbesondere Entscheidungen, ob der Auftrag eingeleitet werden soll, über Zeitpunkt, Preis oder Quantität des Auftrags oder wie der Auftrag nach seiner Einreichung mit eingeschränkter oder überhaupt keiner menschlichen Beteiligung bearbeitet wird. Ein Wertpapierdienstleistungsunternehmen, das algorithmischen Handel betreibt, muss über Systeme und Risikokontrollen verfügen, die sicherstellen, dass
 
 1. seine Handelssysteme entsprechend den Vorgaben in Kapitel II der Verordnung (EU) 2022/2554 belastbar sind, über ausreichende Kapazitäten verfügen und angemessenen Handelsschwellen und Handelsobergrenzen unterliegen;
@@ -1799,6 +2352,8 @@ Wertpapierdienstleistungsunternehmen, die als systematischer Internalisierer tä
 2. die Übermittlung von fehlerhaften Aufträgen oder eine Funktionsweise des Systems vermieden wird, durch die Störungen auf dem Markt verursacht oder ein Beitrag zu diesen geleistet werden könnten;
 
 3. seine Handelssysteme nicht für einen Zweck verwendet werden können, der gegen die europäischen und nationalen Vorschriften gegen Marktmissbrauch oder die Vorschriften des Handelsplatzes verstößt, mit dem es verbunden ist.
+
+Ein Wertpapierdienstleistungsunternehmen, das algorithmischen Handel betreibt, muss ferner über wirksame Vorkehrungen zur Fortführung der Geschäftstätigkeiten, einschließlich der nach Artikel 11 der Verordnung (EU) 2022/2554 aufgestellten IKT-Geschäftsfortführungsleitlinie und -pläne sowie IKT-Reaktions- und -Wiederherstellungspläne, verfügen, um mit jeglichen Störungen in ihren Handelssystemen umzugehen und sicherzustellen, dass ihre Systeme vollständig getestet sind und ordnungsgemäß überwacht werden, damit die in diesem Absatz festgelegten allgemeinen Vorgaben und die in den Kapiteln II und IV der Verordnung (EU) 2022/2554 festgelegten spezifischen Vorgaben erfüllt werden. Das Wertpapierdienstleistungsunternehmen zeigt der Bundesanstalt und den zuständigen Behörden des Handelsplatzes, dessen Mitglied oder Teilnehmer es ist, an, dass es algorithmischen Handel betreibt.
 
 (3) Ein Wertpapierdienstleistungsunternehmen, das algorithmischen Handel im Sinne des Artikels 18 der Delegierten Verordnung (EU) 2017/565 betreibt, hat ausreichende Aufzeichnungen zu den in Absatz 2 genannten Angelegenheiten für mindestens fünf Jahre aufzubewahren. Nutzt das Wertpapierdienstleistungsunternehmen eine hochfrequente algorithmische Handelstechnik, müssen diese Aufzeichnungen insbesondere alle von ihm platzierten Aufträge einschließlich Auftragsstornierungen, ausgeführten Aufträge und Kursnotierungen an Handelsplätzen umfassen und chronologisch geordnet aufbewahrt werden. Auf Verlangen der Bundesanstalt sind diese Aufzeichnungen herauszugeben.
 
@@ -1836,11 +2391,27 @@ Wertpapierdienstleistungsunternehmen, die als systematischer Internalisierer tä
 
 (1) Die Geschäftsleiter eines Wertpapierdienstleistungsunternehmens haben im Rahmen der Pflichten aus § 25c Absatz 3 des Kreditwesengesetzes oder aus § 41 des Wertpapierinstitutsgesetzes ihre Aufgaben in einer Art und Weise wahrzunehmen, die die Integrität des Marktes wahrt und durch die die Interessen der Kunden gefördert werden. Insbesondere müssen die Geschäftsleiter Folgendes festlegen, umsetzen und überwachen:
 
-1. unter Berücksichtigung von Art, Umfang und Komplexität der Geschäftstätigkeit des Wertpapierdienstleistungsunternehmens sowie aller von dem Wertpapierdienstleistungsunternehmen einzuhaltenden Anforderungen a)die Organisation zur Erbringung von Wertpapierdienstleistungen und Wertpapiernebendienstleistungen, einschließlich der hierfür erforderlichen Mittel, und organisatorischen Regelungen sowieb)ob das Personal über die erforderlichen Fähigkeiten, Kenntnisse und Erfahrungen verfügt, die Organisation zur Erbringung von Wertpapierdienstleistungen und Wertpapiernebendienstleistungen, einschließlich der hierfür erforderlichen Mittel, und organisatorischen Regelungen sowie ob das Personal über die erforderlichen Fähigkeiten, Kenntnisse und Erfahrungen verfügt,
+1. unter Berücksichtigung von Art, Umfang und Komplexität der Geschäftstätigkeit des Wertpapierdienstleistungsunternehmens sowie aller von dem Wertpapierdienstleistungsunternehmen einzuhaltenden Anforderungen
 
-2. die Geschäftspolitik hinsichtlich a)der angebotenen oder erbrachten Wertpapierdienstleistungen und Wertpapiernebendienstleistungen undb)der angebotenen oder vertriebenen Produkte,die in Einklang stehen muss mit der Risikotoleranz des Wertpapierdienstleistungsunternehmens und etwaigen Besonderheiten und Bedürfnissen seiner Kunden, wobei erforderlichenfalls geeignete Stresstests durchzuführen sind, sowie der angebotenen oder erbrachten Wertpapierdienstleistungen und Wertpapiernebendienstleistungen und der angebotenen oder vertriebenen Produkte,
+a) die Organisation zur Erbringung von Wertpapierdienstleistungen und Wertpapiernebendienstleistungen, einschließlich der hierfür erforderlichen Mittel, und organisatorischen Regelungen sowie
 
-3. die Vergütungsregelungen für Personen, die an der Erbringung von Wertpapierdienstleistungen oder Wertpapiernebendienstleistungen für Kunden beteiligt sind, und die ausgerichtet sein müssen auf a)eine verantwortungsvolle Unternehmensführung,b)die faire Behandlung der Kunden undc)die Vermeidung von Interessenkonflikten im Verhältnis zu den Kunden. eine verantwortungsvolle Unternehmensführung, die faire Behandlung der Kunden und die Vermeidung von Interessenkonflikten im Verhältnis zu den Kunden.
+b) ob das Personal über die erforderlichen Fähigkeiten, Kenntnisse und Erfahrungen verfügt,
+
+2. die Geschäftspolitik hinsichtlich
+
+a) der angebotenen oder erbrachten Wertpapierdienstleistungen und Wertpapiernebendienstleistungen und
+
+b) der angebotenen oder vertriebenen Produkte,
+
+die in Einklang stehen muss mit der Risikotoleranz des Wertpapierdienstleistungsunternehmens und etwaigen Besonderheiten und Bedürfnissen seiner Kunden, wobei erforderlichenfalls geeignete Stresstests durchzuführen sind, sowie
+
+3. die Vergütungsregelungen für Personen, die an der Erbringung von Wertpapierdienstleistungen oder Wertpapiernebendienstleistungen für Kunden beteiligt sind, und die ausgerichtet sein müssen auf
+
+a) eine verantwortungsvolle Unternehmensführung,
+
+b) die faire Behandlung der Kunden und
+
+c) die Vermeidung von Interessenkonflikten im Verhältnis zu den Kunden.
 
 (2) Die Geschäftsleiter eines Wertpapierdienstleistungsunternehmens müssen regelmäßig Folgendes überwachen und überprüfen:
 
@@ -1849,6 +2420,8 @@ Wertpapierdienstleistungsunternehmen, die als systematischer Internalisierer tä
 2. die Wirksamkeit der Unternehmensführungsregelungen des Wertpapierdienstleistungsunternehmens und
 
 3. die Angemessenheit der Unternehmensstrategie hinsichtlich der Erbringung von Wertpapierdienstleistungen und Wertpapiernebendienstleistungen an die Kunden.
+
+Bestehen Mängel, müssen die Geschäftsleiter unverzüglich die erforderlichen Schritte unternehmen, um diese zu beseitigen.
 
 (3) Das Wertpapierdienstleistungsunternehmen hat sicherzustellen, dass die Geschäftsleiter einen angemessenen Zugang zu den Informationen und Dokumenten haben, die für die Beaufsichtigung und Überwachung erforderlich sind.
 
@@ -1864,6 +2437,8 @@ Wertpapierdienstleistungsunternehmen, die als systematischer Internalisierer tä
 
 2. sicherstellen, dass die Ausführung jedes einzelnen Kundenauftrags nach Maßgabe dieser Grundsätze vorgenommen wird.
 
+(2) Das Wertpapierdienstleistungsunternehmen muss bei der Aufstellung der Ausführungsgrundsätze alle relevanten Kriterien zur Erzielung des bestmöglichen Ergebnisses, insbesondere die Preise der Finanzinstrumente, die mit der Auftragsausführung verbundenen Kosten, die Geschwindigkeit, die Wahrscheinlichkeit der Ausführung und die Abwicklung des Auftrags sowie den Umfang und die Art des Auftrags berücksichtigen und die Kriterien unter Berücksichtigung der Merkmale des Kunden, des Kundenauftrags, des Finanzinstrumentes und des Ausführungsplatzes gewichten.
+
 (3) Führt das Wertpapierdienstleistungsunternehmen Aufträge von Privatkunden aus, müssen die Ausführungsgrundsätze Vorkehrungen dafür enthalten, dass sich das bestmögliche Ergebnis am Gesamtentgelt orientiert. Das Gesamtentgelt ergibt sich aus dem Preis für das Finanzinstrument und sämtlichen mit der Auftragsausführung verbundenen Kosten. Kann ein Auftrag über ein Finanzinstrument nach Maßgabe der Ausführungsgrundsätze des Wertpapierdienstleistungsunternehmens an mehreren konkurrierenden Plätzen ausgeführt werden, zählen zu den Kosten auch die eigenen Provisionen oder Gebühren, die das Wertpapierdienstleistungsunternehmen dem Kunden für eine Wertpapierdienstleistung in Rechnung stellt. Zu den bei der Berechnung des Gesamtentgelts zu berücksichtigenden Kosten zählen Gebühren und Entgelte des Ausführungsplatzes, an dem das Geschäft ausgeführt wird, Kosten für Clearing und Abwicklung und alle sonstigen Entgelte, die an Dritte gezahlt werden, die an der Auftragsausführung beteiligt sind.
 
 (4) Führt das Wertpapierdienstleistungsunternehmen einen Auftrag gemäß einer ausdrücklichen Kundenweisung aus, gilt die Pflicht zur Erzielung des bestmöglichen Ergebnisses entsprechend dem Umfang der Weisung als erfüllt.
@@ -1874,11 +2449,15 @@ Wertpapierdienstleistungsunternehmen, die als systematischer Internalisierer tä
 
 2. mindestens die Ausführungsplätze, an denen das Wertpapierdienstleistungsunternehmen gleichbleibend die bestmöglichen Ergebnisse bei der Ausführung von Kundenaufträgen erzielen kann,
 
+enthalten. Lassen die Ausführungsgrundsätze im Sinne des Absatzes 1 Nummer 1 auch eine Auftragsausführung außerhalb von Handelsplätzen im Sinne von § 2 Absatz 22 zu, muss das Wertpapierdienstleistungsunternehmen seine Kunden auf diesen Umstand gesondert hinweisen und deren ausdrückliche Einwilligung generell oder in Bezug auf jedes Geschäft einholen, bevor die Kundenaufträge an diesen Ausführungsplätzen ausgeführt werden.
+
 (6) Das Wertpapierdienstleistungsunternehmen muss
 
 1. seine Kunden vor der erstmaligen Erbringung von Wertpapierdienstleistungen über seine Ausführungsgrundsätze informieren und ihre Zustimmung zu diesen Grundsätzen einholen, und
 
 2. seinen Kunden wesentliche Änderungen der Vorkehrungen nach Absatz 1 Nummer 1 unverzüglich mitteilen.
+
+Die Informationen über die Ausführungsgrundsätze müssen klar, ausführlich und auf eine für den Kunden verständliche Weise erläutern, wie das Wertpapierdienstleistungsunternehmen die Kundenaufträge ausführt.
 
 (7) Das Wertpapierdienstleistungsunternehmen muss in der Lage sein, einem Kunden auf Anfrage darzulegen, dass sein Auftrag entsprechend den Ausführungsgrundsätzen ausgeführt wurde.
 
@@ -1958,11 +2537,13 @@ Wertpapierdienstleistungsunternehmen, die als systematischer Internalisierer tä
 
 ### § 86 — Anzeigepflicht
 
-(1) Andere Personen als Wertpapierdienstleistungsunternehmen, Kapitalverwaltungsgesellschaften, EU-Verwaltungsgesellschaften oder Investmentgesellschaften, die in Ausübung ihres Berufes oder im Rahmen ihrer Geschäftstätigkeit für die Erstellung von Anlagestrategieempfehlungen im Sinne des Artikels 3 Absatz 1 Nummer 34 der Verordnung (EU) Nr. 596/2014 oder von Anlageempfehlungen im Sinne des Artikels 3 Absatz 1 Nummer 35 der Verordnung (EU) Nr. 596/2014 oder deren Weitergabe verantwortlich sind, haben dies der Bundesanstalt vor Erstellung oder Weitergabe der Empfehlungen anzuzeigen. Die Anzeige muss folgende Angaben enthalten:
+(1) Andere Personen als Wertpapierdienstleistungsunternehmen, die in Ausübung ihres Berufes oder im Rahmen ihrer Geschäftstätigkeit für die Erstellung von Anlagestrategieempfehlungen im Sinne des Artikels 3 Absatz 1 Nummer 34 der Verordnung (EU) Nr. 596/2014 oder von Anlageempfehlungen im Sinne des Artikels 3 Absatz 1 Nummer 35 der Verordnung (EU) Nr. 596/2014 oder deren Weitergabe verantwortlich sind, haben dies der Bundesanstalt vor Erstellung oder Weitergabe der Empfehlungen anzuzeigen. Die Anzeige muss folgende Angaben enthalten:
 
 1. bei einer natürlichen Person Name, Geburtsort, Geburtsdatum, Wohn- und Geschäftsanschrift sowie telefonische und elektronische Kontaktdaten,
 
 2. bei einer juristischen Person oder einer Personenvereinigung Firma, Name oder Bezeichnung, Rechtsform, Registernummer wenn vorhanden, Anschrift des Sitzes oder der Hauptniederlassung, Namen der Mitglieder des Vertretungsorgans oder der gesetzlichen Vertreter und telefonische und elektronische Kontaktdaten; ist ein Mitglied des Vertretungsorgans oder der gesetzliche Vertreter eine juristische Person, so sind deren Firma, Name oder Bezeichnung, Rechtsform, Registernummer wenn vorhanden und Anschrift des Sitzes oder der Hauptniederlassung ebenfalls anzugeben.
+
+Die Angaben nach Satz 2 sind glaubhaft zu machen. Beabsichtigt der Anzeigepflichtige die Verbreitung der Empfehlungen, muss die Anzeige auch eine detaillierte Beschreibung der beabsichtigen Verbreitungswege enthalten. Der Anzeigepflichtige hat weiterhin anzuzeigen, inwiefern bei mit ihm verbundenen Unternehmen Tatsachen vorliegen, die Interessenkonflikte begründen können. Veränderungen der angezeigten Daten und Sachverhalte sowie die Einstellung der in Satz 1 genannten Tätigkeiten sind der Bundesanstalt innerhalb von vier Wochen anzuzeigen.
 
 (2) Die Bundesanstalt veröffentlicht auf ihrer Internetseite den Namen, die Firma oder die Bezeichnung der nach Absatz 1 Satz 2 Nummer 2 ordnungsgemäß angezeigten Personen und Personenvereinigungen sowie den Ort und das Land der Wohn- und Geschäftsanschrift oder des Sitzes oder der Hauptniederlassung.
 
@@ -1982,11 +2563,27 @@ Wertpapierdienstleistungsunternehmen, die als systematischer Internalisierer tä
 
 1. nicht oder nicht mehr die Anforderungen nach den Absätzen 1 bis 4, jeweils auch in Verbindung mit § 96, oder Absatz 5 erfüllt, kann die Bundesanstalt unbeschadet ihrer Befugnisse nach § 6 dem Wertpapierdienstleistungsunternehmen untersagen, den Mitarbeiter in der jeweils betroffenen Tätigkeit einzusetzen, solange dieser die gesetzlichen Anforderungen nicht erfüllt, oder
 
-2. gegen a)Vorschriften der Abschnitte 3 und 9 bis 11 dieses Gesetzes sowie zur Durchführung dieser Vorschriften erlassene Rechtsverordnungen,b)Vorschriften der Verordnung (EU) Nr. 596/2014, insbesondere deren Artikel 4 und 14 bis 21, sowie die auf Grundlage dieser Artikel erlassenen delegierten Rechtsakte und Durchführungsrechtsakte der Europäischen Kommission,c)Vorschriften der Verordnung (EU) Nr. 600/2014, insbesondere die in den Titeln II bis VI enthaltenen Artikel sowie die auf Grundlage dieser Artikel erlassenen delegierten Rechtsakte und Durchführungsrechtsakte der Europäischen Kommission, oderd)Vorschriften der Verordnung (EU) 2016/1011 sowie die auf deren Grundlage erlassenen delegierten Rechtsakte und Durchführungsvorschriften der Europäischen Kommissionverstoßen hat, deren Einhaltung bei der Durchführung seiner Tätigkeit zu beachten ist, kann die Bundesanstalt unbeschadet ihrer Befugnisse nach § 6 e)das Wertpapierdienstleistungsunternehmen und den Mitarbeiter verwarnen oderf)dem Wertpapierdienstleistungsunternehmen für eine Dauer von bis zu zwei Jahren untersagen, den Mitarbeiter in der jeweils betroffenen Tätigkeit einzusetzen. Vorschriften der Abschnitte 3 und 9 bis 11 dieses Gesetzes sowie zur Durchführung dieser Vorschriften erlassene Rechtsverordnungen, Vorschriften der Verordnung (EU) Nr. 596/2014, insbesondere deren Artikel 4 und 14 bis 21, sowie die auf Grundlage dieser Artikel erlassenen delegierten Rechtsakte und Durchführungsrechtsakte der Europäischen Kommission, Vorschriften der Verordnung (EU) Nr. 600/2014, insbesondere die in den Titeln II bis VI enthaltenen Artikel sowie die auf Grundlage dieser Artikel erlassenen delegierten Rechtsakte und Durchführungsrechtsakte der Europäischen Kommission, oder Vorschriften der Verordnung (EU) 2016/1011 sowie die auf deren Grundlage erlassenen delegierten Rechtsakte und Durchführungsvorschriften der Europäischen Kommission das Wertpapierdienstleistungsunternehmen und den Mitarbeiter verwarnen oder dem Wertpapierdienstleistungsunternehmen für eine Dauer von bis zu zwei Jahren untersagen, den Mitarbeiter in der jeweils betroffenen Tätigkeit einzusetzen.
+2. gegen
+
+a) Vorschriften der Abschnitte 3 und 9 bis 11 dieses Gesetzes sowie zur Durchführung dieser Vorschriften erlassene Rechtsverordnungen,
+
+b) Vorschriften der Verordnung (EU) Nr. 596/2014, insbesondere deren Artikel 4 und 14 bis 21, sowie die auf Grundlage dieser Artikel erlassenen delegierten Rechtsakte und Durchführungsrechtsakte der Europäischen Kommission,
+
+c) Vorschriften der Verordnung (EU) Nr. 600/2014, insbesondere die in den Titeln II bis VI enthaltenen Artikel sowie die auf Grundlage dieser Artikel erlassenen delegierten Rechtsakte und Durchführungsrechtsakte der Europäischen Kommission, oder
+
+d) Vorschriften der Verordnung (EU) 2016/1011 sowie die auf deren Grundlage erlassenen delegierten Rechtsakte und Durchführungsvorschriften der Europäischen Kommission
+
+verstoßen hat, deren Einhaltung bei der Durchführung seiner Tätigkeit zu beachten ist, kann die Bundesanstalt unbeschadet ihrer Befugnisse nach § 6
+
+e) das Wertpapierdienstleistungsunternehmen und den Mitarbeiter verwarnen oder
+
+f) dem Wertpapierdienstleistungsunternehmen für eine Dauer von bis zu zwei Jahren untersagen, den Mitarbeiter in der jeweils betroffenen Tätigkeit einzusetzen.
+
+Die Bundesanstalt kann unanfechtbar gewordene Anordnungen im Sinne des Satzes 1 auf ihrer Internetseite öffentlich bekannt machen, es sei denn, diese Veröffentlichung wäre geeignet, den berechtigten Interessen des Wertpapierdienstleistungsunternehmens zu schaden. Die öffentliche Bekanntmachung nach Satz 2 hat ohne Nennung des Namens des betroffenen Mitarbeiters zu erfolgen. Widerspruch und Anfechtungsklage gegen Maßnahmen nach Satz 1 haben keine aufschiebende Wirkung.
 
 (7) (wegegfallen)
 
-(8) Die Absätze 1 bis 6 sind nicht anzuwenden auf diejenigen Mitarbeiter eines Wertpapierdienstleistungsunternehmens, die ausschließlich in einer Zweigniederlassung im Sinne des § 24a des Kreditwesengesetzes oder in mehreren solcher Zweigniederlassungen tätig sind.
+(8) Die Absätze 1 bis 7 sind nicht anzuwenden auf diejenigen Mitarbeiter eines Wertpapierdienstleistungsunternehmens, die ausschließlich in einer Zweigniederlassung im Sinne des § 24a des Kreditwesengesetzes, des § 70 des Wertpapierinstitutsgesetzes oder in mehreren solcher Zweigniederlassungen tätig sind.
 
 (9) Das Bundesministerium der Finanzen kann durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, die näheren Anforderungen an die Sachkunde und die Zuverlässigkeit nach den Absätzen 1 bis 4, jeweils auch in Verbindung mit § 96, sowie nach Absatz 5 regeln. Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung ohne Zustimmung des Bundesrates auf die Bundesanstalt übertragen.
 
@@ -2004,7 +2601,23 @@ Wertpapierdienstleistungsunternehmen, die als systematischer Internalisierer tä
 
 4. der in diesem Abschnitt geregelten Pflichten, auch in Verbindung mit technischen Regulierungsstandards, die gemäß Artikel 17 Absatz 7, Artikel 27 Absatz 10 und Artikel 32 Absatz 2 der Richtlinie 2014/65/EU erlassen wurden, sowie
 
-5. der Pflichten aus a)den Artikeln 4, 16 und 20 der Verordnung (EU) Nr. 596/2014, auch in Verbindung mit gemäß diesen Artikeln erlassenen technischen Regulierungsstandards,b)den Artikeln 3 bis 15, 17, 18, 20 bis 23, 25, 27, 31 und 39a der Verordnung (EU) Nr. 600/2014, auch in Verbindung mit gemäß diesen Artikeln erlassenen technischen Regulierungsstandards,c)der Delegierten Verordnung (EU) 2017/565,d)der Delegierten Verordnung (EU) 2017/567,e)§ 29 Absatz 2 in Verbindung mit Artikel 4 Absatz 1 Unterabsatz 1 sowie Artikel 5a Absatz 1 der Verordnung (EG) Nr. 1060/2009,f)den Artikeln 3 bis 13 der Verordnung (EU) 2019/2088,g)den Artikeln 5 bis 7 der Verordnung (EU) 2020/852 den Artikeln 4, 16 und 20 der Verordnung (EU) Nr. 596/2014, auch in Verbindung mit gemäß diesen Artikeln erlassenen technischen Regulierungsstandards, den Artikeln 3 bis 15, 17, 18, 20 bis 23, 25, 27, 31 und 39a der Verordnung (EU) Nr. 600/2014, auch in Verbindung mit gemäß diesen Artikeln erlassenen technischen Regulierungsstandards, der Delegierten Verordnung (EU) 2017/565, der Delegierten Verordnung (EU) 2017/567, § 29 Absatz 2 in Verbindung mit Artikel 4 Absatz 1 Unterabsatz 1 sowie Artikel 5a Absatz 1 der Verordnung (EG) Nr. 1060/2009, den Artikeln 3 bis 13 der Verordnung (EU) 2019/2088, den Artikeln 5 bis 7 der Verordnung (EU) 2020/852
+5. der Pflichten aus
+
+a) den Artikeln 4, 16 und 20 der Verordnung (EU) Nr. 596/2014, auch in Verbindung mit gemäß diesen Artikeln erlassenen technischen Regulierungsstandards,
+
+b) den Artikeln 3 bis 15, 17, 18, 20 bis 23, 25, 27, 31 und 39a der Verordnung (EU) Nr. 600/2014, auch in Verbindung mit gemäß diesen Artikeln erlassenen technischen Regulierungsstandards,
+
+c) der Delegierten Verordnung (EU) 2017/565,
+
+d) der Delegierten Verordnung (EU) 2017/567,
+
+e) § 29 Absatz 2 in Verbindung mit Artikel 4 Absatz 1 Unterabsatz 1 sowie Artikel 5a Absatz 1 der Verordnung (EG) Nr. 1060/2009,
+
+f) den Artikeln 3 bis 13 der Verordnung (EU) 2019/2088,
+
+g) den Artikeln 5 bis 7 der Verordnung (EU) 2020/852
+
+in der jeweils geltenden Fassung, auch ohne besonderen Anlass Prüfungen vornehmen bei den Wertpapierdienstleistungsunternehmen, den mit diesen verbundenen Unternehmen, den Zweigniederlassungen im Sinne des § 53b des Kreditwesengesetzes oder des § 73 des Wertpapierinstitutsgesetzes, den Unternehmen, mit denen eine Auslagerungsvereinbarung im Sinne des § 25b des Kreditwesengesetzes oder des § 40 des Wertpapierinstitutsgesetzes besteht oder bestand, und sonstigen zur Durchführung eingeschalteten dritten Personen oder Unternehmen.
 
 (2) Die Bundesanstalt kann zur Überwachung der Einhaltung der in diesem Abschnitt geregelten Pflichten Auskünfte und die Vorlage von Unterlagen auch von Unternehmen mit Sitz in einem Drittstaat verlangen, die Wertpapierdienstleistungen gegenüber Kunden erbringen, die ihren gewöhnlichen Aufenthalt oder ihre Geschäftsleitung im Inland haben, sofern nicht die Wertpapierdienstleistung einschließlich der damit im Zusammenhang stehenden Wertpapiernebendienstleistungen ausschließlich in einem Drittstaat erbracht wird.
 
@@ -2030,7 +2643,23 @@ Wertpapierdienstleistungsunternehmen, die als systematischer Internalisierer tä
 
 4. die in diesem Abschnitt geregelten Pflichten, auch in Verbindung mit technischen Regulierungsstandards, die gemäß Artikel 17 Absatz 7, Artikel 27 Absatz 10 und Artikel 32 Absatz 2 der Richtlinie 2014/65/EU erlassen wurden, sowie
 
-5. die Pflichten aus a)den Artikeln 4, 16 und 20 der Verordnung (EU) Nr. 596/2014, auch in Verbindung mit den gemäß diesen Artikeln erlassenen technischen Regulierungsstandards,b)den Artikeln 3 bis 15, 17, 18, 20 bis 23, 25, 27, 31 und 39a der Verordnung (EU) Nr. 600/2014, auch in Verbindung mit den gemäß diesen Artikeln erlassenen technischen Regulierungsstandards,c)der Delegierten Verordnung (EU) 2017/565,d)der Delegierten Verordnung (EU) 2017/567,e)§ 29 Absatz 2 in Verbindung mit Artikel 4 Absatz 1 Unterabsatz 1 sowie Artikel 5a Absatz 1 der Verordnung (EG) Nr. 1060/2009,f)den Artikeln 3 bis 13 der Verordnung (EU) 2019/2088,g)den Artikeln 5 bis 7 der Verordnung (EU) 2020/852 den Artikeln 4, 16 und 20 der Verordnung (EU) Nr. 596/2014, auch in Verbindung mit den gemäß diesen Artikeln erlassenen technischen Regulierungsstandards, den Artikeln 3 bis 15, 17, 18, 20 bis 23, 25, 27, 31 und 39a der Verordnung (EU) Nr. 600/2014, auch in Verbindung mit den gemäß diesen Artikeln erlassenen technischen Regulierungsstandards, der Delegierten Verordnung (EU) 2017/565, der Delegierten Verordnung (EU) 2017/567, § 29 Absatz 2 in Verbindung mit Artikel 4 Absatz 1 Unterabsatz 1 sowie Artikel 5a Absatz 1 der Verordnung (EG) Nr. 1060/2009, den Artikeln 3 bis 13 der Verordnung (EU) 2019/2088, den Artikeln 5 bis 7 der Verordnung (EU) 2020/852
+5. die Pflichten aus
+
+a) den Artikeln 4, 16 und 20 der Verordnung (EU) Nr. 596/2014, auch in Verbindung mit den gemäß diesen Artikeln erlassenen technischen Regulierungsstandards,
+
+b) den Artikeln 3 bis 15, 17, 18, 20 bis 23, 25, 27, 31 und 39a der Verordnung (EU) Nr. 600/2014, auch in Verbindung mit den gemäß diesen Artikeln erlassenen technischen Regulierungsstandards,
+
+c) der Delegierten Verordnung (EU) 2017/565,
+
+d) der Delegierten Verordnung (EU) 2017/567,
+
+e) § 29 Absatz 2 in Verbindung mit Artikel 4 Absatz 1 Unterabsatz 1 sowie Artikel 5a Absatz 1 der Verordnung (EG) Nr. 1060/2009,
+
+f) den Artikeln 3 bis 13 der Verordnung (EU) 2019/2088,
+
+g) den Artikeln 5 bis 7 der Verordnung (EU) 2020/852
+
+in der jeweils geltenden Fassung. Bei Kreditinstituten, die das Depotgeschäft im Sinne von § 1 Absatz 1 Satz 2 Nummer 5 des Kreditwesengesetzes betreiben, bei Wertpapierinstituten, die das eingeschränkte Verwahrgeschäft im Sinne des § 2 Absatz 4 Nummer 1 des Wertpapierinstitutsgesetzes betreiben, und bei Finanzdienstleistungsinstituten, die das eingeschränkte Verwahrgeschäft im Sinne des § 1 Absatz 1a Satz 2 Nummer 12 des Kreditwesengesetzes erbringen, hat der Prüfer auch diese Geschäfte besonders zu prüfen; diese Prüfung hat sich auch auf die Einhaltung des § 67a Absatz 3 und des § 67b, jeweils auch in Verbindung mit § 125 Absatz 1, 2 und 5 des Aktiengesetzes über Mitteilungspflichten und des § 135 des Aktiengesetzes über die Ausübung des Stimmrechts zu erstrecken. Die Bundesanstalt kann auf Antrag von der jährlichen Prüfung, mit Ausnahme der Prüfung der Einhaltung der Anforderungen nach § 84, auch in Verbindung mit einer Rechtsverordnung nach § 84 Absatz 10, ganz oder teilweise absehen, soweit dies aus besonderen Gründen, insbesondere wegen der Art und des Umfangs der betriebenen Geschäfte angezeigt ist. Das Wertpapierdienstleistungsunternehmen hat den Prüfer jeweils spätestens zum Ablauf des Geschäftsjahres zu bestellen, auf das sich die Prüfung erstreckt. Bei Kreditinstituten, die einem genossenschaftlichen Prüfungsverband angehören oder durch die Prüfungsstelle eines Sparkassen- und Giroverbandes geprüft werden, wird die Prüfung durch den zuständigen Prüfungsverband oder die zuständige Prüfungsstelle, soweit hinsichtlich letzterer das Landesrecht dies vorsieht, vorgenommen. Geeignete Prüfer sind darüber hinaus Wirtschaftsprüfer, vereidigte Buchprüfer sowie Wirtschaftsprüfungs- und Buchprüfungsgesellschaften, die hinsichtlich des Prüfungsgegenstandes über ausreichende Kenntnisse verfügen.
 
 (2) Der Prüfer oder die Prüfungsverbände oder Prüfungsstellen, soweit Prüfungen nach Absatz 1 Satz 5 von genossenschaftlichen Prüfungsverbänden oder Prüfungsstellen von Sparkassen- und Giroverbänden durchgeführt werden, haben über die Prüfung nach Absatz 1 einen Prüfungsbericht zu erstellen und auf Anforderung der Bundesanstalt bei ihr einzureichen. Die wesentlichen Prüfungsergebnisse sind in einem Fragebogen zusammenzufassen, der dem Prüfungsbericht beizufügen ist. Der Fragebogen ist auch dann bei der Bundesanstalt einzureichen, wenn ein Prüfungsbericht nach Satz 1 nicht angefordert wird. Der Prüfer hat den Fragebogen unverzüglich nach Beendigung der Prüfung einzureichen.
 
@@ -2089,6 +2718,8 @@ Wertpapierdienstleistungsunternehmen, die als systematischer Internalisierer tä
 2. die Anlageberatung im Sinne des § 2 Absatz 8 Satz 1 Nummer 10 erbringen darf und
 
 3. der Bundesanstalt durch Bescheinigung eines geeigneten Prüfers nachweist, dass es in der Lage ist, die Anforderungen nach § 80 Absatz 7 zu erfüllen.
+
+Die Prüfung nach Absatz 2 Nummer 3 wird bei Kreditinstituten, die einem genossenschaftlichen Prüfungsverband angehören oder durch die Prüfungsstelle eines Sparkassen- und Giroverbandes geprüft werden, durch den zuständigen Prüfungsverband oder die zuständige Prüfungsstelle, soweit hinsichtlich Letzterer das Landesrecht dies vorsieht, vorgenommen. Geeignete Prüfer sind darüber hinaus Wirtschaftsprüfer, vereidigte Buchprüfer sowie Wirtschaftsprüfungs- und Buchprüfungsgesellschaften, die hinsichtlich des Prüfungsgegenstandes über ausreichende Kenntnisse verfügen.
 
 (3) Die Bundesanstalt hat die Eintragung im Register Unabhängiger Honorar-Anlageberater zu löschen, wenn
 
@@ -2226,6 +2857,8 @@ Die Bundesanstalt hat die Aufgabe, nach den Vorschriften dieses Abschnitts zu pr
 
 7. der zuletzt veröffentlichte Zahlungsbericht oder Konzernzahlungsbericht.
 
+Leitet die Bundesanstalt eine Prüfung der Rechnungslegung ein, so kann sie dies unter Nennung des betroffenen Unternehmens und des Grundes für die Einleitung der Prüfung auf ihrer Internetseite bekannt machen, soweit hieran ein öffentliches Interesse besteht; leitet die Bundesanstalt eine Prüfung nach Satz 1 ein, soll eine Bekanntmachung erfolgen. Die Bekanntmachung des Grunds für die Einleitung darf keine personenbezogenen Daten enthalten. Auf die Prüfung des verkürzten Abschlusses und des zugehörigen Zwischenlageberichts sowie des Zahlungsberichts und Konzernzahlungsberichts ist Satz 3 nicht anzuwenden. Die Prüfung kann trotz Wegfalls der Zulassung der Wertpapiere zum Handel im organisierten Markt fortgesetzt werden, insbesondere dann, wenn Gegenstand der Prüfung ein Fehler ist, an dessen Bekanntmachung ein öffentliches Interesse besteht. Die Bekanntmachung nach Satz 5 ist außerdem unverzüglich der das Unternehmensregister führenden Stelle zur Einstellung in das Unternehmensregister zu übermitteln.
+
 (2) Prüfungsgegenstand können auch die Abschlüsse und Berichte sein, die die beiden Geschäftsjahre zum Gegenstand haben, die dem Geschäftsjahr vorausgehen, auf das Absatz 1 Satz 4 Bezug nimmt; eine stichprobenartige Prüfung ist hierbei nicht zulässig.
 
 (3) Eine Prüfung des Jahresabschlusses und des zugehörigen Lageberichts durch die Bundesanstalt findet nicht statt, solange eine Klage auf Nichtigkeit gemäß § 256 Absatz 7 des Aktiengesetzes anhängig ist. Wenn nach § 142 Absatz 2 oder § 258 Absatz 1 des Aktiengesetzes ein Sonderprüfer bestellt worden ist, findet eine Prüfung ebenfalls nicht statt, soweit der Gegenstand der Sonderprüfung, der Prüfungsbericht oder eine gerichtliche Entscheidung über die abschließenden Feststellungen der Sonderprüfer nach § 260 des Aktiengesetzes reichen.
@@ -2254,6 +2887,8 @@ Die Bundesanstalt hat die Aufgabe, nach den Vorschriften dieses Abschnitts zu pr
 
 2. in einem überregionalen Börsenpflichtblatt oder über ein elektronisch betriebenes Informationsverbreitungssystem, das weit verbreitet ist bei Kreditinstituten, bei nach § 53 Absatz 1 Satz 1 des Kreditwesengesetzes tätigen Unternehmen, bei anderen Unternehmen, die ihren Sitz im Inland haben und die an einer inländischen Börse zur Teilnahme am Handel zugelassen sind, und bei Versicherungsunternehmen.
 
+Die Bekanntmachung der Begründung darf keine personenbezogenen Daten enthalten. Die Bundesanstalt sieht von einer Bekanntmachung ab, wenn hieran kein öffentliches Interesse besteht. Die Bundesanstalt kann im Einklang mit den materiellen Rechnungslegungsvorschriften anordnen, dass der Fehler unter Berücksichtigung der Rechtsauffassung der Bundesanstalt unter Neuaufstellung des Abschlusses oder Berichts für das geprüfte Geschäftsjahr oder im nächsten Abschluss oder Bericht zu berichtigen ist. Behebt das Unternehmen den nach Satz 1 bekannt gemachten Fehler, macht die Bundesanstalt dies auf die dort genannte Weise ebenfalls bekannt. Bekanntmachungen nach den Sätzen 1 und 5 sind außerdem unverzüglich der das Unternehmensregister führenden Stelle zur Einstellung in das Unternehmensregister zu übermitteln.
+
 (3) Ergibt die Prüfung durch die Bundesanstalt keine Beanstandungen, so teilt die Bundesanstalt dies dem Unternehmen mit. Die Bundesanstalt macht das Prüfungsergebnis gemäß Absatz 2 Satz 1 bekannt, wenn sie zuvor die Prüfung bekannt gemacht hat. Die Bekanntmachung nach Satz 2 ist außerdem unverzüglich der das Unternehmensregister führenden Stelle zur Einstellung in das Unternehmensregister zu übermitteln.
 
 (4) Die Bundesanstalt löscht die nach Absatz 2 Satz 1 und 5 sowie nach Absatz 3 Satz 2 auf ihrer Internetseite bekannt gemachten Informationen zehn Jahre nach ihrer Bekanntmachung.
@@ -2271,6 +2906,8 @@ Die Bundesanstalt hat die Aufgabe, nach den Vorschriften dieses Abschnitts zu pr
 4. dem Bundesministerium der Justiz und für Verbraucherschutz oder
 
 5. dem Bundesministerium für Wirtschaft und Energie
+
+im Rahmen der Wahrnehmung ihrer gesetzlichen Aufgaben Informationen, Tatsachen oder Bewertungen bekannt werden, die von der Bundesanstalt durchgeführte Prüfungen oder die Rechnungslegung von nach § 106 zu prüfenden Unternehmen betreffen, dürfen die genannten Behörden und Stellen diese Informationen untereinander austauschen und im dazu erforderlichen Umfang auch personenbezogene Daten untereinander offenlegen. Die empfangende Behörde oder Stelle darf ihr nach Satz 1 übermittelte personenbezogene Daten speichern und verwenden, soweit dies zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist.
 
 (2) Im Rahmen eines Informationsaustauschs nach Absatz 1 unterliegen die austauschenden Stellen untereinander keinen gesetzlichen Verschwiegenheits- oder Geheimhaltungsflichten.
 
@@ -2308,13 +2945,21 @@ Das Bundesministerium der Finanzen berichtet den gesetzgebenden Körperschaften 
 
 ### § 114 — Jahresfinanzbericht; Verordnungsermächtigung
 
-(1) Ein Unternehmen, das als Inlandsemittent Wertpapiere begibt, hat für den Schluss eines jeden Geschäftsjahrs einen Jahresfinanzbericht nach Maßgabe der Delegierten Verordnung (EU) 2019/815 der Kommission vom 17. Dezember 2018 zur Ergänzung der Richtlinie 2004/109/EG des Europäischen Parlaments und des Rates im Hinblick auf technische Regulierungsstandards für die Spezifikation eines einheitlichen elektronischen Berichtsformats (ABl. L 143 vom 29.5.2019, S. 1; L 145 vom 4.6.2019, S. 85) in der jeweils geltenden Fassung zu erstellen und spätestens vier Monate nach Ablauf eines jeden Geschäftsjahrs der Öffentlichkeit zur Verfügung zu stellen, wenn es nicht nach den handelsrechtlichen Vorschriften zur Offenlegung der in Absatz 2 Nummer 1 bis 3 genannten Rechnungslegungsunterlagen verpflichtet ist. Außerdem muss jedes Unternehmen, das als Inlandsemittent Wertpapiere begibt, spätestens vier Monate nach Ablauf eines jeden Geschäftsjahres und vor dem Zeitpunkt, zu dem die in Absatz 2 genannten Rechnungslegungsunterlagen erstmals der Öffentlichkeit zur Verfügung stehen, eine Bekanntmachung darüber veröffentlichen, ab welchem Zeitpunkt und unter welcher Internetadresse die in Absatz 2 genannten Rechnungslegungsunterlagen zusätzlich zu ihrer Verfügbarkeit im Unternehmensregister öffentlich zugänglich sind. Das Unternehmen teilt die Bekanntmachung gleichzeitig mit ihrer Veröffentlichung der Bundesanstalt mit und übermittelt sie unverzüglich, jedoch nicht vor ihrer Veröffentlichung der das Unternehmensregister führenden Stelle zur Einstellung in das Unternehmensregister. Ein Unternehmen, das als Inlandsemittent Wertpapiere begibt und der Verpflichtung nach Satz 1 unterliegt, hat außerdem unverzüglich, jedoch nicht vor Veröffentlichung der Bekanntmachung nach Satz 2, den Jahresfinanzbericht an die das Unternehmensregister führende Stelle zur Einstellung in das Unternehmensregister zu übermitteln.
+(1) Ein Unternehmen, das als Inlandsemittent Wertpapiere begibt, hat für den Schluss eines jeden Geschäftsjahrs einen Jahresfinanzbericht nach Maßgabe der Delegierten Verordnung (EU) 2019/815 der Kommission vom 17. Dezember 2018 zur Ergänzung der Richtlinie 2004/109/EG des Europäischen Parlaments und des Rates im Hinblick auf technische Regulierungsstandards für die Spezifikation eines einheitlichen elektronischen Berichtsformats (ABl. L 143 vom 29.5.2019, S. 1; L 145 vom 4.6.2019, S. 85) in der jeweils geltenden Fassung zu erstellen und spätestens vier Monate nach Ablauf eines jeden Geschäftsjahrs der Öffentlichkeit zur Verfügung zu stellen, wenn es nicht nach den handelsrechtlichen Vorschriften zur Offenlegung der in Absatz 2 Nummer 1 bis 3 genannten Rechnungslegungsunterlagen verpflichtet ist. Außerdem muss jedes Unternehmen, das als Inlandsemittent Wertpapiere begibt, spätestens vier Monate nach Ablauf eines jeden Geschäftsjahres und vor dem Zeitpunkt, zu dem die in Absatz 2 genannten Rechnungslegungsunterlagen erstmals der Öffentlichkeit zur Verfügung stehen, eine Bekanntmachung darüber veröffentlichen, ab welchem Zeitpunkt und unter welcher Internetadresse die in Absatz 2 genannten Rechnungslegungsunterlagen zusätzlich zu ihrer Verfügbarkeit im Unternehmensregister öffentlich zugänglich sind. Das Unternehmen teilt die Bekanntmachung gleichzeitig mit ihrer Veröffentlichung der Bundesanstalt mit und übermittelt sie unverzüglich, jedoch nicht vor ihrer Veröffentlichung der das Unternehmensregister führenden Stelle zur Einstellung in das Unternehmensregister. Ein Unternehmen, das als Inlandsemittent Wertpapiere begibt und der Verpflichtung nach Satz 1 unterliegt, hat gleichzeitig mit der öffentlichen Zurverfügungstellung nach Satz 1 den Jahresfinanzbericht an die das Unternehmensregister führende Stelle zur Einstellung in das Unternehmensregister und zur Weiterleitung an das zentrale europäische Zugangsportal zu übermitteln.
 
 (2) Der Jahresfinanzbericht hat mindestens zu enthalten
 
-1. den Jahresabschluss, der a)im Falle eines Unternehmens, das seinen Sitz in einem Mitgliedstaat der Europäischen Union oder einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum hat, gemäß dem nationalen Recht des Sitzstaats des Unternehmens aufgestellt und geprüft wurde oderb)im Falle eines Unternehmens, das seinen Sitz in einem Drittstaat hat, nach den Vorgaben des Handelsgesetzbuchs aufgestellt und geprüft wurde und mit dem Bestätigungsvermerk oder dem Vermerk über dessen Versagung versehen ist, im Falle eines Unternehmens, das seinen Sitz in einem Mitgliedstaat der Europäischen Union oder einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum hat, gemäß dem nationalen Recht des Sitzstaats des Unternehmens aufgestellt und geprüft wurde oder im Falle eines Unternehmens, das seinen Sitz in einem Drittstaat hat, nach den Vorgaben des Handelsgesetzbuchs aufgestellt und geprüft wurde und mit dem Bestätigungsvermerk oder dem Vermerk über dessen Versagung versehen ist,
+1. den Jahresabschluss, der
 
-2. den Lagebericht, der a)im Falle eines Unternehmens, das seinen Sitz in einem Mitgliedstaat der Europäischen Union oder einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum hat, gemäß dem nationalen Recht des Sitzstaats des Unternehmens aufgestellt und geprüft wurde oderb)im Falle eines Unternehmens, das seinen Sitz in einem Drittstaat hat, nach den Vorgaben des Handelsgesetzbuchs aufgestellt und geprüft wurde, im Falle eines Unternehmens, das seinen Sitz in einem Mitgliedstaat der Europäischen Union oder einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum hat, gemäß dem nationalen Recht des Sitzstaats des Unternehmens aufgestellt und geprüft wurde oder im Falle eines Unternehmens, das seinen Sitz in einem Drittstaat hat, nach den Vorgaben des Handelsgesetzbuchs aufgestellt und geprüft wurde,
+a) im Falle eines Unternehmens, das seinen Sitz in einem Mitgliedstaat der Europäischen Union oder einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum hat, gemäß dem nationalen Recht des Sitzstaats des Unternehmens aufgestellt und geprüft wurde oder
+
+b) im Falle eines Unternehmens, das seinen Sitz in einem Drittstaat hat, nach den Vorgaben des Handelsgesetzbuchs aufgestellt und geprüft wurde und mit dem Bestätigungsvermerk oder dem Vermerk über dessen Versagung versehen ist,
+
+2. den Lagebericht, der
+
+a) im Falle eines Unternehmens, das seinen Sitz in einem Mitgliedstaat der Europäischen Union oder einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum hat, gemäß dem nationalen Recht des Sitzstaats des Unternehmens aufgestellt und geprüft wurde oder
+
+b) im Falle eines Unternehmens, das seinen Sitz in einem Drittstaat hat, nach den Vorgaben des Handelsgesetzbuchs aufgestellt und geprüft wurde,
 
 3. eine den Vorgaben von § 264 Absatz 2 Satz 3, § 289 Absatz 1 Satz 5 des Handelsgesetzbuchs entsprechende Erklärung und
 
@@ -2330,7 +2975,7 @@ Das Bundesministerium der Finanzen berichtet den gesetzgebenden Körperschaften 
 
 ### § 115 — Halbjahresfinanzbericht; Verordnungsermächtigung
 
-(1) Ein Unternehmen, das als Inlandsemittent Aktien oder Schuldtitel im Sinne des § 2 Absatz 1 begibt, hat für die ersten sechs Monate eines jeden Geschäftsjahrs einen Halbjahresfinanzbericht zu erstellen und diesen unverzüglich, spätestens drei Monate nach Ablauf des Berichtszeitraums der Öffentlichkeit zur Verfügung zu stellen, es sei denn, es handelt sich bei den zugelassenen Wertpapieren um Schuldtitel, die unter § 2 Absatz 1 Nummer 2 fallen oder die ein zumindest bedingtes Recht auf den Erwerb von Wertpapieren nach § 2 Absatz 1 Nummer 1 oder Nummer 2 begründen. Außerdem muss das Unternehmen spätestens drei Monate nach Ablauf des Berichtszeitraums und vor dem Zeitpunkt, zu dem der Halbjahresfinanzbericht erstmals der Öffentlichkeit zur Verfügung steht, eine Bekanntmachung darüber veröffentlichen, ab welchem Zeitpunkt und unter welcher Internetadresse der Bericht zusätzlich zu seiner Verfügbarkeit im Unternehmensregister öffentlich zugänglich ist. Das Unternehmen teilt die Bekanntmachung gleichzeitig mit ihrer Veröffentlichung der Bundesanstalt mit und übermittelt sie unverzüglich, jedoch nicht vor ihrer Veröffentlichung der das Unternehmensregister führenden Stelle zur Einstellung in das Unternehmensregister. Es hat außerdem unverzüglich, jedoch nicht vor Veröffentlichung der Bekanntmachung nach Satz 2 den Halbjahresfinanzbericht an die das Unternehmensregister führende Stelle zur Einstellung in das Unternehmensregister zu übermitteln.
+(1) Ein Unternehmen, das als Inlandsemittent Aktien oder Schuldtitel im Sinne des § 2 Absatz 1 begibt, hat für die ersten sechs Monate eines jeden Geschäftsjahrs einen Halbjahresfinanzbericht zu erstellen und diesen unverzüglich, spätestens drei Monate nach Ablauf des Berichtszeitraums der Öffentlichkeit zur Verfügung zu stellen, es sei denn, es handelt sich bei den zugelassenen Wertpapieren um Schuldtitel, die unter § 2 Absatz 1 Nummer 2 fallen oder die ein zumindest bedingtes Recht auf den Erwerb von Wertpapieren nach § 2 Absatz 1 Nummer 1 oder Nummer 2 begründen. Außerdem muss das Unternehmen spätestens drei Monate nach Ablauf des Berichtszeitraums und vor dem Zeitpunkt, zu dem der Halbjahresfinanzbericht erstmals der Öffentlichkeit zur Verfügung steht, eine Bekanntmachung darüber veröffentlichen, ab welchem Zeitpunkt und unter welcher Internetadresse der Bericht zusätzlich zu seiner Verfügbarkeit im Unternehmensregister öffentlich zugänglich ist. Das Unternehmen teilt die Bekanntmachung gleichzeitig mit ihrer Veröffentlichung der Bundesanstalt mit und übermittelt sie unverzüglich, jedoch nicht vor ihrer Veröffentlichung der das Unternehmensregister führenden Stelle zur Einstellung in das Unternehmensregister. Es hat gleichzeitig mit der öffentlichen Zurverfügungstellung nach Satz 1 den Halbjahresfinanzbericht an die das Unternehmensregister führende Stelle zur Einstellung in das Unternehmensregister und zur Weiterleitung an das zentrale europäische Zugangsportal zu übermitteln.
 
 (2) Der Halbjahresfinanzbericht hat mindestens
 
@@ -2339,6 +2984,8 @@ Das Bundesministerium der Finanzen berichtet den gesetzgebenden Körperschaften 
 2. einen Zwischenlagebericht und
 
 3. eine den Vorgaben des § 264 Abs. 2 Satz 3, § 289 Abs. 1 Satz 5 des Handelsgesetzbuchs entsprechende Erklärung
+
+zu enthalten.
 
 (3) Der verkürzte Abschluss hat mindestens eine verkürzte Bilanz, eine verkürzte Gewinn- und Verlustrechnung und einen Anhang zu enthalten. Auf den verkürzten Abschluss sind die für den Jahresabschluss geltenden Rechnungslegungsgrundsätze anzuwenden. Tritt bei der Offenlegung an die Stelle des Jahresabschlusses ein Einzelabschluss im Sinne des § 325 Abs. 2a des Handelsgesetzbuchs, sind auf den verkürzten Abschluss die in § 315e Absatz 1 des Handelsgesetzbuchs bezeichneten internationalen Rechnungslegungsstandards und Vorschriften anzuwenden.
 
@@ -2356,6 +3003,8 @@ Das Bundesministerium der Finanzen berichtet den gesetzgebenden Körperschaften 
 
 4. die Sprache, in der der Halbjahresfinanzbericht abzufassen ist, sowie den Zeitraum, für den der Halbjahresfinanzbericht im Unternehmensregister allgemein zugänglich bleiben muss, und den Zeitpunkt, zu dem er zu löschen ist.
 
+(7) Erstellt und veröffentlicht ein Unternehmen zusätzliche unterjährige Finanzinformationen, die den Vorgaben des Absatzes 2 Nummer 1 und 2 und der Absätze 3 und 4 entsprechen, gilt für die Prüfung oder prüferische Durchsicht dieser Finanzinformationen durch einen Abschlussprüfer Absatz 5 entsprechend.
+
 ### § 116 — Zahlungsbericht; Verordnungsermächtigung
 
 (1) Ein Unternehmen, das als Inlandsemittent Wertpapiere begibt, hat unter entsprechender Anwendung der §§ 341r bis 341v des Handelsgesetzbuchs einen Zahlungsbericht beziehungsweise Konzernzahlungsbericht zu erstellen und diesen spätestens sechs Monate nach Ablauf des Berichtszeitraums der Öffentlichkeit zur Verfügung zu stellen, wenn
@@ -2364,7 +3013,9 @@ Das Bundesministerium der Finanzen berichtet den gesetzgebenden Körperschaften 
 
 2. auf das Unternehmen § 341q des Handelsgesetzbuchs nicht anzuwenden ist.
 
-(2) Außerdem muss jedes Unternehmen im Sinne des Absatzes 1 Satz 1 Nummer 1 spätestens sechs Monate nach Ablauf des Berichtszeitraums und vor dem Zeitpunkt, zu dem der Zahlungsbericht oder Konzernzahlungsbericht erstmals der Öffentlichkeit zur Verfügung steht, eine Bekanntmachung darüber veröffentlichen, ab welchem Zeitpunkt und unter welcher Internetadresse der Zahlungsbericht oder Konzernzahlungsbericht zusätzlich zu seiner Verfügbarkeit im Unternehmensregister öffentlich zugänglich ist. Das Unternehmen teilt die Bekanntmachung gleichzeitig mit ihrer Veröffentlichung der Bundesanstalt mit und übermittelt sie unverzüglich, jedoch nicht vor ihrer Veröffentlichung der das Unternehmensregister führenden Stelle zur Einstellung in das Unternehmensregister. Ein Unternehmen im Sinne von Satz 1 hat außerdem unverzüglich, jedoch nicht vor Veröffentlichung der Bekanntmachung nach Satz 2 den Zahlungsbericht oder Konzernzahlungsbericht an die das Unternehmensregister führende Stelle zur Einstellung in das Unternehmensregister zu übermitteln, es sei denn, die Übermittlung erfolgt nach § 8b Absatz 2 Nummer 4 in Verbindung mit Absatz 3 Satz 1 Nummer 1 des Handelsgesetzbuchs.
+Im Falle eines Unternehmens im Sinne des Satzes 1 mit Sitz in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum treten anstelle der entsprechenden Anwendung der §§ 341s bis 341v des Handelsgesetzbuchs die in Umsetzung von Kapitel 10 der Richtlinie 2013/34/EU des Europäischen Parlaments und des Rates vom 26. Juni 2013 über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG des Rates (ABl. L 182 vom 29.6.2013, S. 19) erlassenen nationalen Rechtsvorschriften des Sitzstaats.
+
+(2) Außerdem muss jedes Unternehmen im Sinne des Absatzes 1 Satz 1 Nummer 1 spätestens sechs Monate nach Ablauf des Berichtszeitraums und vor dem Zeitpunkt, zu dem der Zahlungsbericht oder Konzernzahlungsbericht erstmals der Öffentlichkeit zur Verfügung steht, eine Bekanntmachung darüber veröffentlichen, ab welchem Zeitpunkt und unter welcher Internetadresse der Zahlungsbericht oder Konzernzahlungsbericht zusätzlich zu seiner Verfügbarkeit im Unternehmensregister öffentlich zugänglich ist. Das Unternehmen teilt die Bekanntmachung gleichzeitig mit ihrer Veröffentlichung der Bundesanstalt mit und übermittelt sie unverzüglich, jedoch nicht vor ihrer Veröffentlichung der das Unternehmensregister führenden Stelle zur Einstellung in das Unternehmensregister. Ein Unternehmen im Sinne von Satz 1 hat gleichzeitig mit der öffentlichen Zurverfügungstellung nach Absatz 1 Satz 1 den Zahlungsbericht oder Konzernzahlungsbericht an die das Unternehmensregister führende Stelle zur Einstellung in das Unternehmensregister und zur Weiterleitung an das zentrale europäische Zugangsportal zu übermitteln, es sei denn, die Übermittlung erfolgt nach § 8b Absatz 2 Nummer 4 in Verbindung mit Absatz 3 Satz 1 Nummer 1 des Handelsgesetzbuchs.
 
 (3) Die Bundesanstalt kann ein Unternehmen zur Erklärung auffordern, ob es im Sinne des § 341r des Handelsgesetzbuchs in der mineralgewinnenden Industrie tätig ist oder Holzeinschlag in Primärwäldern betreibt, und eine angemessene Frist setzen. Die Aufforderung ist zu begründen. Gibt das Unternehmen innerhalb der Frist keine Erklärung ab, so wird vermutet, dass das Unternehmen in den Anwendungsbereich des Absatzes 1 Satz 1 Nummer 1 fällt. Die Sätze 1 und 2 sind entsprechend anzuwenden, wenn die Bundesanstalt Anlass zur Annahme hat, dass ein Tochterunternehmen des Unternehmens in der mineralgewinnenden Industrie tätig ist oder Holzeinschlag in Primärwäldern betreibt.
 
@@ -2394,6 +3045,8 @@ Ist ein Mutterunternehmen verpflichtet, einen Konzernabschluss und einen Konzern
 
 2. noch ausstehende bereits vor dem 31. Dezember 2010 zum Handel an einem organisierten Markt im Inland oder in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum zugelassene Schuldtitel mit einer Mindeststückelung von 50 000 Euro oder dem am Ausgabetag entsprechenden Gegenwert einer anderen Währung begeben haben.
 
+Die Ausnahmen nach Satz 1 sind auf Emittenten von Wertpapieren im Sinne des § 2 Absatz 1 Nummer 2 nicht anzuwenden.
+
 (2) § 115 findet keine Anwendung auf Kreditinstitute, die als Inlandsemittenten Wertpapiere begeben, wenn ihre Aktien nicht an einem organisierten Markt zugelassen sind und sie dauernd oder wiederholt ausschließlich Schuldtitel begeben haben, deren Gesamtnennbetrag 100 Millionen Euro nicht erreicht und für die kein Prospekt nach der Verordnung (EU) 2017/1129 veröffentlicht wurde.
 
 (3) § 115 findet ebenfalls keine Anwendung auf Unternehmen, die als Inlandsemittenten Wertpapiere begeben, wenn sie zum 31. Dezember 2003 bereits existiert haben und ausschließlich zum Handel an einem organisierten Markt zugelassene Schuldtitel begeben, die vom Bund, von einem Land oder von einer seiner Gebietskörperschaften unbedingt und unwiderruflich garantiert werden.
@@ -2420,7 +3073,11 @@ Ist ein Mutterunternehmen verpflichtet, einen Konzernabschluss und einen Konzern
 
 1. entgegen Artikel 38 Absatz 1 Unterabsatz 1, auch in Verbindung mit Absatz 2 oder Artikel 40, ein Gebot einstellt, ändert oder zurückzieht oder
 
-2. als Person nach Artikel 38 Absatz 1 Unterabsatz 2, auch in Verbindung mit Absatz 2, a)entgegen Artikel 39 Buchstabe a eine Insiderinformation weitergibt oderb)entgegen Artikel 39 Buchstabe b die Einstellung, Änderung oder Zurückziehung eines Gebotes empfiehlt oder eine andere Person hierzu verleitet. entgegen Artikel 39 Buchstabe a eine Insiderinformation weitergibt oder entgegen Artikel 39 Buchstabe b die Einstellung, Änderung oder Zurückziehung eines Gebotes empfiehlt oder eine andere Person hierzu verleitet.
+2. als Person nach Artikel 38 Absatz 1 Unterabsatz 2, auch in Verbindung mit Absatz 2,
+
+a) entgegen Artikel 39 Buchstabe a eine Insiderinformation weitergibt oder
+
+b) entgegen Artikel 39 Buchstabe b die Einstellung, Änderung oder Zurückziehung eines Gebotes empfiehlt oder eine andere Person hierzu verleitet.
 
 (3) Ebenso wird bestraft, wer gegen die Verordnung (EU) Nr. 596/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 über Marktmissbrauch (Marktmissbrauchsverordnung) und zur Aufhebung der Richtlinie 2003/6/EG des Europäischen Parlaments und des Rates und der Richtlinien 2003/124/EG, 2003/125/EG und 2004/72/EG der Kommission (ABl. L 173 vom 12.6.2014, S. 1; L 287 vom 21.10.2016, S. 320; L 306 vom 15.11.2016, S. 43; L 348 vom 21.12.2016, S. 83), die zuletzt durch die Verordnung (EU) 2016/1033 (ABl. L 175 vom 30.6.2016, S. 1) geändert worden ist, verstößt, indem er
 
@@ -2450,6 +3107,8 @@ Ist ein Mutterunternehmen verpflichtet, einen Konzernabschluss und einen Konzern
 
 2. entgegen § 117 Nummer 1 in Verbindung mit § 297 Absatz 2 Satz 4 oder § 315 Absatz 1 Satz 5 des Handelsgesetzbuchs
 
+eine unrichtige Versicherung abgibt.
+
 (2) Handelt der Täter leichtfertig, so ist die Strafe Freiheitsstrafe bis zu zwei Jahren oder Geldstrafe.
 
 ### § 120 — Bußgeldvorschriften; Verordnungsermächtigung
@@ -2470,7 +3129,37 @@ Ist ein Mutterunternehmen verpflichtet, einen Konzernabschluss und einen Konzern
 
 1. eine Information entgegen § 5 Absatz 1 Satz 2 nicht oder nicht rechtzeitig übermittelt,
 
-2. entgegen a)§ 5 Absatz 1 Satz 2,b)§ 22 Absatz 3,c)§ 23 Absatz 1 Satz 1, auch in Verbindung mit einer Rechtsverordnung nach Absatz 4 Satz 1,d)§ 33 Absatz 1 Satz 1 oder 2 oder Absatz 2, jeweils auch in Verbindung mit einer Rechtsverordnung nach § 33 Absatz 5,e)§ 38 Absatz 1 Satz 1, auch in Verbindung mit einer Rechtsverordnung nach § 38 Absatz 5, oder § 39 Absatz 1, auch in Verbindung mit einer Rechtsverordnung nach § 39 Absatz 2,f)§ 40 Absatz 2, auch in Verbindung mit einer Rechtsverordnung nach § 40 Absatz 3 Nummer 2,g)§ 41 Absatz 1 Satz 2, auch in Verbindung mit § 41 Absatz 2,h)§ 46 Absatz 2 Satz 1,i)§ 50 Absatz 1 Satz 1, auch in Verbindung mit einer Rechtsverordnung nach § 50 Absatz 2,j)§ 51 Absatz 2,k)§ 114 Absatz 1 Satz 3, auch in Verbindung mit § 117, jeweils auch in Verbindung mit einer Rechtsverordnung nach § 114 Absatz 3 Nummer 2,l)§ 115 Absatz 1 Satz 3, auch in Verbindung mit § 117, jeweils auch in Verbindung mit einer Rechtsverordnung nach § 115 Absatz 6 Nummer 3,m)§ 116 Absatz 2 Satz 2, auch in Verbindung mit einer Rechtsverordnung nach § 116 Absatz 4 Nummer 2 odern)§ 118 Absatz 4 Satz 3eine Mitteilung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig macht, § 5 Absatz 1 Satz 2, § 22 Absatz 3, § 23 Absatz 1 Satz 1, auch in Verbindung mit einer Rechtsverordnung nach Absatz 4 Satz 1, § 33 Absatz 1 Satz 1 oder 2 oder Absatz 2, jeweils auch in Verbindung mit einer Rechtsverordnung nach § 33 Absatz 5, § 38 Absatz 1 Satz 1, auch in Verbindung mit einer Rechtsverordnung nach § 38 Absatz 5, oder § 39 Absatz 1, auch in Verbindung mit einer Rechtsverordnung nach § 39 Absatz 2, § 40 Absatz 2, auch in Verbindung mit einer Rechtsverordnung nach § 40 Absatz 3 Nummer 2, § 41 Absatz 1 Satz 2, auch in Verbindung mit § 41 Absatz 2, § 46 Absatz 2 Satz 1, § 50 Absatz 1 Satz 1, auch in Verbindung mit einer Rechtsverordnung nach § 50 Absatz 2, § 51 Absatz 2, § 114 Absatz 1 Satz 3, auch in Verbindung mit § 117, jeweils auch in Verbindung mit einer Rechtsverordnung nach § 114 Absatz 3 Nummer 2, § 115 Absatz 1 Satz 3, auch in Verbindung mit § 117, jeweils auch in Verbindung mit einer Rechtsverordnung nach § 115 Absatz 6 Nummer 3, § 116 Absatz 2 Satz 2, auch in Verbindung mit einer Rechtsverordnung nach § 116 Absatz 4 Nummer 2 oder § 118 Absatz 4 Satz 3
+2. entgegen
+
+a) § 5 Absatz 1 Satz 2,
+
+b) § 22 Absatz 3,
+
+c) § 23 Absatz 1 Satz 1, auch in Verbindung mit einer Rechtsverordnung nach Absatz 4 Satz 1,
+
+d) § 33 Absatz 1 Satz 1 oder 2 oder Absatz 2, jeweils auch in Verbindung mit einer Rechtsverordnung nach § 33 Absatz 5,
+
+e) § 38 Absatz 1 Satz 1, auch in Verbindung mit einer Rechtsverordnung nach § 38 Absatz 5, oder § 39 Absatz 1, auch in Verbindung mit einer Rechtsverordnung nach § 39 Absatz 2,
+
+f) § 40 Absatz 2, auch in Verbindung mit einer Rechtsverordnung nach § 40 Absatz 3 Nummer 2,
+
+g) § 41 Absatz 1 Satz 2, auch in Verbindung mit § 41 Absatz 2,
+
+h) § 46 Absatz 2 Satz 1,
+
+i) § 50 Absatz 1 Satz 1, auch in Verbindung mit einer Rechtsverordnung nach § 50 Absatz 2,
+
+j) § 51 Absatz 2,
+
+k) § 114 Absatz 1 Satz 3, auch in Verbindung mit § 117, jeweils auch in Verbindung mit einer Rechtsverordnung nach § 114 Absatz 3 Nummer 2,
+
+l) § 115 Absatz 1 Satz 3, auch in Verbindung mit § 117, jeweils auch in Verbindung mit einer Rechtsverordnung nach § 115 Absatz 6 Nummer 3,
+
+m) § 116 Absatz 2 Satz 2, auch in Verbindung mit einer Rechtsverordnung nach § 116 Absatz 4 Nummer 2 oder
+
+n) § 118 Absatz 4 Satz 3
+
+eine Mitteilung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig macht,
 
 2a. entgegen § 12 oder § 23 Absatz 1 Satz 2 eine Person über eine Anzeige, eine eingeleitete Untersuchung oder eine Maßnahme in Kenntnis setzt,
 
@@ -2478,7 +3167,23 @@ Ist ein Mutterunternehmen verpflichtet, einen Konzernabschluss und einen Konzern
 
 3. entgegen § 25 in Verbindung mit Artikel 15 der Verordnung (EU) Nr. 596/2014 in der Fassung vom 23. Oktober 2024 eine Marktmanipulation begeht,
 
-4. entgegen a)§ 40 Absatz 1 Satz 1, auch in Verbindung mit einer Rechtsverordnung nach § 40 Absatz 3 Nummer 1, oder entgegen § 41 Absatz 1 Satz 1, auch in Verbindung mit § 41 Absatz 2, oder § 46 Absatz 2 Satz 1,b)§ 40 Absatz 1 Satz 2, in Verbindung mit § 40 Absatz 1 Satz 1, auch in Verbindung mit einer Rechtsverordnung nach § 40 Absatz 3,c)§ 49 Absatz 1 oder 2,d)§ 50 Absatz 1 Satz 1 in Verbindung mit einer Rechtsverordnung nach § 50 Absatz 2 oder entgegen § 51 Absatz 2,e)§ 114 Absatz 1 Satz 2 in Verbindung mit einer Rechtsverordnung nach § 114 Absatz 3 Nummer 1, jeweils auch in Verbindung mit § 117, oder entgegen § 118 Absatz 4 Satz 3,f)§ 115 Absatz 1 Satz 2 in Verbindung mit einer Rechtsverordnung nach § 115 Absatz 6 Nummer 2, jeweils auch in Verbindung mit § 117, oderg)§ 116 Absatz 2 Satz 1 in Verbindung mit einer Rechtsverordnung nach § 116 Absatz 4 Nummer 1eine Veröffentlichung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig vornimmt oder nicht oder nicht rechtzeitig nachholt, § 40 Absatz 1 Satz 1, auch in Verbindung mit einer Rechtsverordnung nach § 40 Absatz 3 Nummer 1, oder entgegen § 41 Absatz 1 Satz 1, auch in Verbindung mit § 41 Absatz 2, oder § 46 Absatz 2 Satz 1, § 40 Absatz 1 Satz 2, in Verbindung mit § 40 Absatz 1 Satz 1, auch in Verbindung mit einer Rechtsverordnung nach § 40 Absatz 3, § 49 Absatz 1 oder 2, § 50 Absatz 1 Satz 1 in Verbindung mit einer Rechtsverordnung nach § 50 Absatz 2 oder entgegen § 51 Absatz 2, § 114 Absatz 1 Satz 2 in Verbindung mit einer Rechtsverordnung nach § 114 Absatz 3 Nummer 1, jeweils auch in Verbindung mit § 117, oder entgegen § 118 Absatz 4 Satz 3, § 115 Absatz 1 Satz 2 in Verbindung mit einer Rechtsverordnung nach § 115 Absatz 6 Nummer 2, jeweils auch in Verbindung mit § 117, oder § 116 Absatz 2 Satz 1 in Verbindung mit einer Rechtsverordnung nach § 116 Absatz 4 Nummer 1
+4. entgegen
+
+a) § 40 Absatz 1 Satz 1, auch in Verbindung mit einer Rechtsverordnung nach § 40 Absatz 3 Nummer 1, oder entgegen § 41 Absatz 1 Satz 1, auch in Verbindung mit § 41 Absatz 2, oder § 46 Absatz 2 Satz 1,
+
+b) § 40 Absatz 1 Satz 2, in Verbindung mit § 40 Absatz 1 Satz 1, auch in Verbindung mit einer Rechtsverordnung nach § 40 Absatz 3,
+
+c) § 49 Absatz 1 oder 2,
+
+d) § 50 Absatz 1 Satz 1 in Verbindung mit einer Rechtsverordnung nach § 50 Absatz 2 oder entgegen § 51 Absatz 2,
+
+e) § 114 Absatz 1 Satz 2 in Verbindung mit einer Rechtsverordnung nach § 114 Absatz 3 Nummer 1, jeweils auch in Verbindung mit § 117, oder entgegen § 118 Absatz 4 Satz 3,
+
+f) § 115 Absatz 1 Satz 2 in Verbindung mit einer Rechtsverordnung nach § 115 Absatz 6 Nummer 2, jeweils auch in Verbindung mit § 117, oder
+
+g) § 116 Absatz 2 Satz 1 in Verbindung mit einer Rechtsverordnung nach § 116 Absatz 4 Nummer 1
+
+eine Veröffentlichung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig vornimmt oder nicht oder nicht rechtzeitig nachholt,
 
 5. entgegen § 27 Satz 1 eine Aufzeichnung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstellt,
 
@@ -2508,7 +3213,7 @@ Ist ein Mutterunternehmen verpflichtet, einen Konzernabschluss und einen Konzern
 
 (3) Ordnungswidrig handelt, wer vorsätzlich oder leichtfertig entgegen Artikel 74 oder Artikel 75 der Delegierten Verordnung (EU) 2017/565 der Kommission vom 25. April 2016 zur Ergänzung der Richtlinie 2014/65/EU des Europäischen Parlaments und des Rates in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie (ABl. L 87 vom 31.3.2017, S. 1) eine Aufzeichnung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstellt.
 
-(4) Ordnungswidrig handelt, wer als Person, die für ein Wertpapierdienstleistungsunternehmen handelt, gegen die Verordnung (EG) Nr. 1060/2009 verstößt, indem er vorsätzlich oder leichtfertig
+(4) Ordnungswidrig handelt, wer als Person, die für ein Wertpapierdienstleistungsunter-nehmen handelt, gegen die Verordnung (EG) Nr. 1060/2009 verstößt, indem er vorsätzlich oder leichtfertig
 
 1. entgegen Artikel 4 Absatz 1 Unterabsatz 1 ein Rating verwendet,
 
@@ -2522,7 +3227,11 @@ Ist ein Mutterunternehmen verpflichtet, einen Konzernabschluss und einen Konzern
 
 (5) Ordnungswidrig handelt, wer gegen die Verordnung (EU) Nr. 1031/2010 verstößt, indem er vorsätzlich oder leichtfertig
 
-1. als Person nach Artikel 40 a)entgegen Artikel 39 Buchstabe a eine Insiderinformation weitergibt oderb)entgegen Artikel 39 Buchstabe b die Einstellung, Änderung oder Zurückziehung eines Gebotes empfiehlt oder eine andere Person hierzu verleitet, entgegen Artikel 39 Buchstabe a eine Insiderinformation weitergibt oder entgegen Artikel 39 Buchstabe b die Einstellung, Änderung oder Zurückziehung eines Gebotes empfiehlt oder eine andere Person hierzu verleitet,
+1. als Person nach Artikel 40
+
+a) entgegen Artikel 39 Buchstabe a eine Insiderinformation weitergibt oder
+
+b) entgegen Artikel 39 Buchstabe b die Einstellung, Änderung oder Zurückziehung eines Gebotes empfiehlt oder eine andere Person hierzu verleitet,
 
 2. entgegen Artikel 42 Absatz 1 Satz 2 oder Satz 3 das Verzeichnis nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig übermittelt,
 
@@ -2542,31 +3251,45 @@ Ist ein Mutterunternehmen verpflichtet, einen Konzernabschluss und einen Konzern
 
 5. entgegen Artikel 15 Absatz 1 nicht sicherstellt, dass er über ein dort genanntes Verfahren verfügt.
 
-(7) Ordnungswidrig handelt, wer gegen die Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates vom 4. Juli 2012 über OTC-Derivate, zentrale Gegenparteien und Transaktionsregister (ABl. L 201 vom 27.7.2012, S. 1; L 321 vom 30.11.2013, S. 6), die zuletzt durch die Verordnung (EU) 2019/834 (ABl. L 141 vom 28.5.2019, S. 42) geändert worden ist, verstößt, indem er vorsätzlich oder leichtfertig
+(7) Ordnungswidrig handelt, wer gegen die Verordnung (EU) Nr. 648/2012 in der Fassung vom 27. November 2024 verstößt, indem er vorsätzlich oder leichtfertig
 
 1. entgegen Artikel 4 Absatz 1 und 3 einen OTC-Derivatekontrakt nicht oder nicht in der vorgeschriebenen Weise cleart,
 
-1a. entgegen Artikel 4 Absatz 3a Satz 1 in Verbindung mit dem Anhang der Delegierten Verordnung (EU) 2021/1456 der Kommission vom 2. Juni 2021 zur Ergänzung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates mittels Festlegung der Voraussetzungen, unter denen die handelsüblichen Bedingungen von Clearingdiensten für OTC-Derivate als fair, angemessen, diskriminierungsfrei und transparent anzusehen sind (ABl. L 317 vom 8.9.2021, S. 1), einen Clearingdienst in Bezug auf einen OTC-Derivatekontrakt nach Artikel 4 Absatz 1 nicht richtig erbringt,
+2. entgegen Artikel 4 Absatz 3a Satz 1 in Verbindung mit dem Anhang der Delegierten Verordnung (EU) 2021/1456 in der Fassung vom 2. Juni 2021 einen Clearingdienst in Bezug auf einen OTC-Derivatekontrakt nach Artikel 4 Absatz 1 Unterabsatz 1 nicht richtig erbringt,
 
-1b. entgegen Artikel 4a Absatz 1 Unterabsatz 2 Buchstabe a eine Unterrichtung nicht oder nicht rechtzeitig vornimmt,
+3. entgegen Artikel 4a Absatz 1 Unterabsatz 2 Buchstabe a eine Unterrichtung nicht oder nicht rechtzeitig vornimmt,
 
-2. als Betreiber eines multilateralen Handelssystems im Sinne des § 72 Absatz 1 entgegen Artikel 8 Absatz 1 in Verbindung mit Absatz 4 Unterabsatz 1 Handelsdaten nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig zur Verfügung stellt,
+4. entgegen Artikel 7a Absatz 1 Unterabsatz 1 nicht mindestens ein aktives Konto führt,
 
-3. entgegen Artikel 9 Absatz 1 Satz 2 eine Meldung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
+5. entgegen Artikel 7a Absatz 1 Unterabsatz 2 eine Mitteilung nicht oder nicht unverzüglich nach Überschreiten einer Clearingschwelle macht,
 
-4. entgegen Artikel 9 Absatz 2 eine Aufzeichnung nicht oder nicht mindestens fünf Jahre aufbewahrt,
+6. entgegen Artikel 7b Absatz 1 Unterabsatz 1 Satz 1 eine dort genannte Information nicht, nicht richtig oder nicht rechtzeitig übermittelt,
 
-5. entgegen Artikel 10 Absatz 1 Unterabsatz 2 Buchstabe a eine Unterrichtung nicht oder nicht rechtzeitig vornimmt,
+7. entgegen Artikel 7b Absatz 2 Satz 1 eine Meldung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
 
-6. entgegen Artikel 11 Absatz 1 nicht gewährleistet, dass ein dort genanntes Verfahren oder eine dort genannte Vorkehrung besteht,
+8. entgegen Artikel 7c Absatz 2 die dort genannten Gebühren nicht, nicht richtig oder nicht vollständig offenlegt,
 
-7. entgegen Artikel 11 Absatz 2 Satz 1 den Wert ausstehender Kontrakte nicht, nicht richtig oder nicht rechtzeitig ermittelt,
+9. entgegen Artikel 7c Absatz 3 eine dort genannte Information nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig zur Verfügung stellt,
 
-8. entgegen Artikel 11 Absatz 3 kein dort beschriebenes Risikomanagement betreibt,
+10. entgegen Artikel 7d Absatz 1 Unterabsatz 1 in Verbindung mit Unterabsatz 2 eine Meldung nicht, nicht richtig, nicht vollständig oder nicht jährlich macht,
 
-9. entgegen Artikel 11 Absatz 4 nicht gewährleistet, dass zur Abdeckung der dort genannten Risiken eine geeignete und angemessene Eigenkapitalausstattung vorgehalten wird, oder
+11. als Betreiber eines multilateralen Handelssystems im Sinne des § 72 Absatz 1 entgegen Artikel 8 Absatz 1 in Verbindung mit Absatz 4 Unterabsatz 1 Handelsdaten nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig zur Verfügung stellt,
 
-10. entgegen Artikel 11 Absatz 11 Satz 1 die Information über eine Befreiung von den Anforderungen des Artikels 11 Absatz 3 nicht oder nicht richtig veröffentlicht.
+12. entgegen Artikel 9 Absatz 1 Unterabsatz 1 Satz 2 oder Unterabsatz 3 Satz 1 eine Meldung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
+
+13. entgegen Artikel 9 Absatz 2 eine Aufzeichnung nicht oder nicht mindestens fünf Jahre aufbewahrt,
+
+14. entgegen Artikel 10 Absatz 1 Unterabsatz 2 Buchstabe a eine Unterrichtung nicht oder nicht rechtzeitig vornimmt,
+
+15. entgegen Artikel 11 Absatz 1 nicht gewährleistet, dass ein dort genanntes Verfahren oder eine dort genannte Vorkehrung besteht,
+
+16. entgegen Artikel 11 Absatz 2 Satz 1 den Wert ausstehender Kontrakte nicht, nicht richtig oder nicht rechtzeitig ermittelt,
+
+17. entgegen Artikel 11 Absatz 3 Unterabsatz 3 Satz 1 ein dort genanntes Modell verwendet oder ändert,
+
+18. entgegen Artikel 11 Absatz 4 nicht gewährleistet, dass zur Abdeckung der dort genannten Risiken eine geeignete und angemessene Eigenkapitalausstattung vorgehalten wird, oder
+
+19. entgegen Artikel 11 Absatz 11 Satz 1 die Information über eine Befreiung von den Anforderungen des Artikels 11 Absatz 3 nicht oder nicht richtig veröffentlicht.
 
 (8) Ordnungswidrig handelt, wer vorsätzlich oder leichtfertig
 
@@ -2574,7 +3297,11 @@ Ist ein Mutterunternehmen verpflichtet, einen Konzernabschluss und einen Konzern
 
 2. einer vollziehbaren Anordnung der Bundesanstalt nach § 9 Absatz 2 zuwiderhandelt, auch wenn im Ausland gehandelt wird,
 
-3. als Betreiber eines inländischen Handelsplatzes, der im Namen eines Wertpapierdienstleistungsunternehmens Meldungen nach Artikel 26 Absatz 1 der Verordnung (EU) 600/2014 in der Fassung vom 23. Oktober 2024 vornimmt, a)entgegen § 22 Absatz 2 Satz 1 dort genannte Sicherheitsmaßnahmen nicht einrichtet oderb)entgegen § 22 Absatz 2 Satz 2 dort genannte Mittel nicht vorhält oder dort genannte Notfallsysteme nicht einrichtet, entgegen § 22 Absatz 2 Satz 1 dort genannte Sicherheitsmaßnahmen nicht einrichtet oder entgegen § 22 Absatz 2 Satz 2 dort genannte Mittel nicht vorhält oder dort genannte Notfallsysteme nicht einrichtet,
+3. als Betreiber eines inländischen Handelsplatzes, der im Namen eines Wertpapierdienstleistungsunternehmens Meldungen nach Artikel 26 Absatz 1 der Verordnung (EU) 600/2014 in der Fassung vom 23. Oktober 2024 vornimmt,
+
+a) entgegen § 22 Absatz 2 Satz 1 dort genannte Sicherheitsmaßnahmen nicht einrichtet oder
+
+b) entgegen § 22 Absatz 2 Satz 2 dort genannte Mittel nicht vorhält oder dort genannte Notfallsysteme nicht einrichtet,
 
 4. ein von der Bundesanstalt für ein Warenderivat gemäß § 54 Absatz 1, 3, 5 festgelegtes Positionslimit überschreitet,
 
@@ -2706,7 +3433,13 @@ Ist ein Mutterunternehmen verpflichtet, einen Konzernabschluss und einen Konzern
 
 80. entgegen § 75 Absatz 2 Satz 2 Kundenaufträge zusammenführt,
 
-81. entgegen § 75 Absatz 2 Satz 3 bei der Ausführung eines Geschäfts nicht sicherstellt, dass a)er während der gesamten Ausführung eines Geschäfts zu keiner Zeit einem Marktrisiko ausgesetzt ist,b)beide Vorgänge gleichzeitig ausgeführt werden oderc)das Geschäft zu einem Preis abgeschlossen wird, bei dem er, abgesehen von einer vorab offengelegten Provision, Gebühr oder sonstigen Vergütung, weder Gewinn noch Verlust macht, er während der gesamten Ausführung eines Geschäfts zu keiner Zeit einem Marktrisiko ausgesetzt ist, beide Vorgänge gleichzeitig ausgeführt werden oder das Geschäft zu einem Preis abgeschlossen wird, bei dem er, abgesehen von einer vorab offengelegten Provision, Gebühr oder sonstigen Vergütung, weder Gewinn noch Verlust macht,
+81. entgegen § 75 Absatz 2 Satz 3 bei der Ausführung eines Geschäfts nicht sicherstellt, dass
+
+a) er während der gesamten Ausführung eines Geschäfts zu keiner Zeit einem Marktrisiko ausgesetzt ist,
+
+b) beide Vorgänge gleichzeitig ausgeführt werden oder
+
+c) das Geschäft zu einem Preis abgeschlossen wird, bei dem er, abgesehen von einer vorab offengelegten Provision, Gebühr oder sonstigen Vergütung, weder Gewinn noch Verlust macht,
 
 82. entgegen § 75 Absatz 3 als Betreiber eines organisierten Handelssystems bei dessen Betrieb ein Geschäft für eigene Rechnung abschließt, das nicht in der Zusammenführung von Kundenaufträgen besteht und das ein Finanzinstrument zum Gegenstand hat, bei dem es sich nicht um einen öffentlichen Schuldtitel handelt, für den es keinen liquiden Markt gibt,
 
@@ -2826,17 +3559,83 @@ Ist ein Mutterunternehmen verpflichtet, einen Konzernabschluss und einen Konzern
 
 (9) Ordnungswidrig handelt, wer gegen die Verordnung (EU) 600/2014 in der Fassung vom 23. Oktober 2024 verstößt, indem er vorsätzlich oder leichtfertig
 
-1. als Wertpapierdienstleistungsunternehmen im Sinne dieses Gesetzes entgegen a)Artikel 3 Absatz 1,b)Artikel 6 Absatz 1,c)Artikel 8a Absatz 1 oder 2,d)Artikel 8b Absatz 1,e)Artikel 10 Absatz 1 oderf)Artikel 11 Absatz 3 Unterabsatz 3 in Verbindung mit Artikel 10 Absatz 1eine Veröffentlichung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig vornimmt, Artikel 3 Absatz 1, Artikel 6 Absatz 1, Artikel 8a Absatz 1 oder 2, Artikel 8b Absatz 1, Artikel 10 Absatz 1 oder Artikel 11 Absatz 3 Unterabsatz 3 in Verbindung mit Artikel 10 Absatz 1
+1. als Wertpapierdienstleistungsunternehmen im Sinne dieses Gesetzes entgegen
 
-2. als Wertpapierdienstleistungsunternehmen im Sinne dieses Gesetzes entgegen a)Artikel 3 Absatz 3,b)Artikel 6 Absatz 2nicht in der dort beschriebenen Weise Zugang zu den betreffenden Systemen gewährt, Artikel 3 Absatz 3, Artikel 6 Absatz 2
+a) Artikel 3 Absatz 1,
+
+b) Artikel 6 Absatz 1,
+
+c) Artikel 8a Absatz 1 oder 2,
+
+d) Artikel 8b Absatz 1,
+
+e) Artikel 10 Absatz 1 oder
+
+f) Artikel 11 Absatz 3 Unterabsatz 3 in Verbindung mit Artikel 10 Absatz 1
+
+eine Veröffentlichung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig vornimmt,
+
+2. als Wertpapierdienstleistungsunternehmen im Sinne dieses Gesetzes entgegen
+
+a) Artikel 3 Absatz 3,
+
+b) Artikel 6 Absatz 2
+
+nicht in der dort beschriebenen Weise Zugang zu den betreffenden Systemen gewährt,
 
 2a. entgegen Artikel 5 Absatz 1 Satz 1 in Verbindung mit Satz 2 eine dort genannte Ausnahme nicht oder nicht rechtzeitig aussetzt,
 
 2b. entgegen Artikel 5 Absatz 7 ein dort genanntes System oder ein dort genanntes Verfahren nicht oder nicht unverzüglich nach Betriebsaufnahme eines Handelsplatzes einrichtet,
 
-3. als Wertpapierdienstleistungsunternehmen im Sinne dieses Gesetzes entgegen a)Artikel 8 Absatz 3,b)Artikel 10 Absatz 2nicht in der dort beschriebenen Weise Zugang zu den betreffenden Einrichtungen gewährt, Artikel 8 Absatz 3, Artikel 10 Absatz 2
+3. als Wertpapierdienstleistungsunternehmen im Sinne dieses Gesetzes entgegen
 
-4. als Wertpapierdienstleistungsunternehmen im Sinne dieses Gesetzes entgegen a)Artikel 7 Absatz 1 Unterabsatz 3 Satz 1 eine Genehmigung nicht rechtzeitig einholt oder auf geplante Regelungen für eine Veröffentlichung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig hinweist,b)Artikel 11 Absatz 1 Unterabsatz 2 Satz 1 oder Artikel 11a Absatz 1 Unterabsatz 2 Satz 1 einen Hinweis nicht, nicht richtig, nicht vollständig oder nicht unverzüglich nach Feststehen einer dort genannten Regelung gibt,c)Artikel 11 Absatz 1a Unterabsatz 2, Absatz 1b Unterabsatz 2 oder Absatz 3 Unterabsatz 4 oder Artikel 11a Absatz 1 Unterabsatz 4 eine Veröffentlichung nicht oder nicht rechtzeitig vornimmt,d)Artikel 13 Absatz 2 eine dort genannte Information nicht, nicht vollständig oder nicht rechtzeitig zur Verfügung stellt,e)Artikel 14 Absatz 1 Unterabsatz 1 eine Kursofferte nicht richtig oder nicht vollständig offenlegt,f)Artikel 25 Absatz 2 Satz 1 die betreffenden Daten eines Auftrags nicht, nicht richtig, nicht vollständig oder nicht in der vorgeschriebenen Weise aufzeichnet oder die aufgezeichneten Daten nicht für mindestens fünf Jahre zur Verfügung der zuständigen Behörde hält,g)Artikel 26 Absatz 5 eine Meldung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig vornimmt,h)Artikel 31 Absatz 3 Satz 1 eine Aufzeichnung nicht, nicht richtig, nicht vollständig oder nicht in der vorgeschriebenen Weise führt,i)Artikel 31 Absatz 3 Satz 2 der Europäischen Wertpapier- und Marktaufsichtsbehörde eine Aufzeichnung nicht, nicht vollständig oder nicht rechtzeitig zur Verfügung stellt,j)Artikel 35 Absatz 1 Unterabsatz 1 Satz 1 das Clearen nicht oder nicht auf nichtdiskriminierender und transparenter Basis übernimmt,k)Artikel 35 Absatz 2 Satz 1 einen Antrag nicht in der vorgeschriebenen Form übermittelt,l)Artikel 35 Absatz 3 Satz 1 dem Handelsplatz nicht, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig antwortet,m)Artikel 35 Absatz 3 Satz 2 einen Antrag ablehnt,n)Artikel 35 Absatz 3 Satz 3, auch in Verbindung mit Satz 4, eine Untersagung nicht ausführlich begründet oder eine Unterrichtung oder Mitteilung nicht oder nicht in der vorgeschriebenen Weise vornimmt,o)Artikel 35 Absatz 3 Satz 5 einen Zugang nicht oder nicht rechtzeitig ermöglicht,p)Artikel 36 Absatz 1 Unterabsatz 1 Satz 1 Handelsdaten nicht auf nichtdiskriminierender und transparenter Basis bereitstellt,q)Artikel 36 Absatz 3 Satz 1 einer zentralen Gegenpartei nicht, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig antwortet,r)Artikel 36 Absatz 3 Satz 2 einen Zugang verweigert, ohne dass die dort genannten Voraussetzungen für eine Zugangsverweigerung vorliegen,s)Artikel 36 Absatz 3 Satz 5 einen Zugang nicht oder nicht rechtzeitig ermöglicht odert)Artikel 39a Absatz 1 eine Rückvergütung für die Weiterleitung von Wertpapieraufträgen annimmt, Artikel 7 Absatz 1 Unterabsatz 3 Satz 1 eine Genehmigung nicht rechtzeitig einholt oder auf geplante Regelungen für eine Veröffentlichung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig hinweist, Artikel 11 Absatz 1 Unterabsatz 2 Satz 1 oder Artikel 11a Absatz 1 Unterabsatz 2 Satz 1 einen Hinweis nicht, nicht richtig, nicht vollständig oder nicht unverzüglich nach Feststehen einer dort genannten Regelung gibt, Artikel 11 Absatz 1a Unterabsatz 2, Absatz 1b Unterabsatz 2 oder Absatz 3 Unterabsatz 4 oder Artikel 11a Absatz 1 Unterabsatz 4 eine Veröffentlichung nicht oder nicht rechtzeitig vornimmt, Artikel 13 Absatz 2 eine dort genannte Information nicht, nicht vollständig oder nicht rechtzeitig zur Verfügung stellt, Artikel 14 Absatz 1 Unterabsatz 1 eine Kursofferte nicht richtig oder nicht vollständig offenlegt, Artikel 25 Absatz 2 Satz 1 die betreffenden Daten eines Auftrags nicht, nicht richtig, nicht vollständig oder nicht in der vorgeschriebenen Weise aufzeichnet oder die aufgezeichneten Daten nicht für mindestens fünf Jahre zur Verfügung der zuständigen Behörde hält, Artikel 26 Absatz 5 eine Meldung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig vornimmt, Artikel 31 Absatz 3 Satz 1 eine Aufzeichnung nicht, nicht richtig, nicht vollständig oder nicht in der vorgeschriebenen Weise führt, Artikel 31 Absatz 3 Satz 2 der Europäischen Wertpapier- und Marktaufsichtsbehörde eine Aufzeichnung nicht, nicht vollständig oder nicht rechtzeitig zur Verfügung stellt, Artikel 35 Absatz 1 Unterabsatz 1 Satz 1 das Clearen nicht oder nicht auf nichtdiskriminierender und transparenter Basis übernimmt, Artikel 35 Absatz 2 Satz 1 einen Antrag nicht in der vorgeschriebenen Form übermittelt, Artikel 35 Absatz 3 Satz 1 dem Handelsplatz nicht, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig antwortet, Artikel 35 Absatz 3 Satz 2 einen Antrag ablehnt, Artikel 35 Absatz 3 Satz 3, auch in Verbindung mit Satz 4, eine Untersagung nicht ausführlich begründet oder eine Unterrichtung oder Mitteilung nicht oder nicht in der vorgeschriebenen Weise vornimmt, Artikel 35 Absatz 3 Satz 5 einen Zugang nicht oder nicht rechtzeitig ermöglicht, Artikel 36 Absatz 1 Unterabsatz 1 Satz 1 Handelsdaten nicht auf nichtdiskriminierender und transparenter Basis bereitstellt, Artikel 36 Absatz 3 Satz 1 einer zentralen Gegenpartei nicht, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig antwortet, Artikel 36 Absatz 3 Satz 2 einen Zugang verweigert, ohne dass die dort genannten Voraussetzungen für eine Zugangsverweigerung vorliegen, Artikel 36 Absatz 3 Satz 5 einen Zugang nicht oder nicht rechtzeitig ermöglicht oder Artikel 39a Absatz 1 eine Rückvergütung für die Weiterleitung von Wertpapieraufträgen annimmt,
+a) Artikel 8 Absatz 3,
+
+b) Artikel 10 Absatz 2
+
+nicht in der dort beschriebenen Weise Zugang zu den betreffenden Einrichtungen gewährt,
+
+4. als Wertpapierdienstleistungsunternehmen im Sinne dieses Gesetzes entgegen
+
+a) Artikel 7 Absatz 1 Unterabsatz 3 Satz 1 eine Genehmigung nicht rechtzeitig einholt oder auf geplante Regelungen für eine Veröffentlichung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig hinweist,
+
+b) Artikel 11 Absatz 1 Unterabsatz 2 Satz 1 oder Artikel 11a Absatz 1 Unterabsatz 2 Satz 1 einen Hinweis nicht, nicht richtig, nicht vollständig oder nicht unverzüglich nach Feststehen einer dort genannten Regelung gibt,
+
+c) Artikel 11 Absatz 1a Unterabsatz 2, Absatz 1b Unterabsatz 2 oder Absatz 3 Unterabsatz 4 oder Artikel 11a Absatz 1 Unterabsatz 4 eine Veröffentlichung nicht oder nicht rechtzeitig vornimmt,
+
+d) Artikel 13 Absatz 2 eine dort genannte Information nicht, nicht vollständig oder nicht rechtzeitig zur Verfügung stellt,
+
+e) Artikel 14 Absatz 1 Unterabsatz 1 eine Kursofferte nicht richtig oder nicht vollständig offenlegt,
+
+f) Artikel 25 Absatz 2 Satz 1 die betreffenden Daten eines Auftrags nicht, nicht richtig, nicht vollständig oder nicht in der vorgeschriebenen Weise aufzeichnet oder die aufgezeichneten Daten nicht für mindestens fünf Jahre zur Verfügung der zuständigen Behörde hält,
+
+g) Artikel 26 Absatz 5 eine Meldung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig vornimmt,
+
+h) Artikel 31 Absatz 3 Satz 1 eine Aufzeichnung nicht, nicht richtig, nicht vollständig oder nicht in der vorgeschriebenen Weise führt,
+
+i) Artikel 31 Absatz 3 Satz 2 der Europäischen Wertpapier- und Marktaufsichtsbehörde eine Aufzeichnung nicht, nicht vollständig oder nicht rechtzeitig zur Verfügung stellt,
+
+j) Artikel 35 Absatz 1 Unterabsatz 1 Satz 1 das Clearen nicht oder nicht auf nichtdiskriminierender und transparenter Basis übernimmt,
+
+k) Artikel 35 Absatz 2 Satz 1 einen Antrag nicht in der vorgeschriebenen Form übermittelt,
+
+l) Artikel 35 Absatz 3 Satz 1 dem Handelsplatz nicht, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig antwortet,
+
+m) Artikel 35 Absatz 3 Satz 2 einen Antrag ablehnt,
+
+n) Artikel 35 Absatz 3 Satz 3, auch in Verbindung mit Satz 4, eine Untersagung nicht ausführlich begründet oder eine Unterrichtung oder Mitteilung nicht oder nicht in der vorgeschriebenen Weise vornimmt,
+
+o) Artikel 35 Absatz 3 Satz 5 einen Zugang nicht oder nicht rechtzeitig ermöglicht,
+
+p) Artikel 36 Absatz 1 Unterabsatz 1 Satz 1 Handelsdaten nicht auf nichtdiskriminierender und transparenter Basis bereitstellt,
+
+q) Artikel 36 Absatz 3 Satz 1 einer zentralen Gegenpartei nicht, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig antwortet,
+
+r) Artikel 36 Absatz 3 Satz 2 einen Zugang verweigert, ohne dass die dort genannten Voraussetzungen für eine Zugangsverweigerung vorliegen,
+
+s) Artikel 36 Absatz 3 Satz 5 einen Zugang nicht oder nicht rechtzeitig ermöglicht oder
+
+t) Artikel 39a Absatz 1 eine Rückvergütung für die Weiterleitung von Wertpapieraufträgen annimmt,
 
 5. als Wertpapierdienstleistungsunternehmen im Sinne dieses Gesetzes im Zuge des Betriebs eines multilateralen Handelssystems oder eines organisierten Handelssystems ein System zur Formalisierung ausgehandelter Geschäfte betreibt, das nicht oder nicht vollständig den in Artikel 4 Absatz 3 Unterabsatz 1 beschriebenen Anforderungen entspricht,
 
@@ -2846,7 +3645,13 @@ Ist ein Mutterunternehmen verpflichtet, einen Konzernabschluss und einen Konzern
 
 8. als systematischer Internalisierer entgegen Artikel 17 Absatz 1 Satz 2 in Verbindung mit Artikel 17 Absatz 1 Satz 1 nicht über eindeutige Standards für den Zugang zu Kursofferten verfügt,
 
-9. entgegen a)Artikel 20 Absatz 1 Satz 1 in Verbindung mit Artikel 20 Absatz 1 Satz 2 und Absatz 2,b)Artikel 21 Absatz 1 Satz 1 in Verbindung mit Artikel 21 Absatz 1 Satz 2, Absatz 2, 3 und Artikel 10eine dort vorgeschriebene Veröffentlichung nicht, nicht richtig, nicht vollständig, nicht rechtzeitig oder nicht in der vorgeschriebenen Weise vornimmt, Artikel 20 Absatz 1 Satz 1 in Verbindung mit Artikel 20 Absatz 1 Satz 2 und Absatz 2, Artikel 21 Absatz 1 Satz 1 in Verbindung mit Artikel 21 Absatz 1 Satz 2, Absatz 2, 3 und Artikel 10
+9. entgegen
+
+a) Artikel 20 Absatz 1 Satz 1 in Verbindung mit Artikel 20 Absatz 1 Satz 2 und Absatz 2,
+
+b) Artikel 21 Absatz 1 Satz 1 in Verbindung mit Artikel 21 Absatz 1 Satz 2, Absatz 2, 3 und Artikel 10
+
+eine dort vorgeschriebene Veröffentlichung nicht, nicht richtig, nicht vollständig, nicht rechtzeitig oder nicht in der vorgeschriebenen Weise vornimmt,
 
 10. als Wertpapierdienstleistungsunternehmen, als genehmigtes Veröffentlichungssystem oder als Bereitsteller konsolidierter Datenträger entgegen Artikel 22 Absatz 2 erforderliche Daten nicht während eines ausreichenden Zeitraums speichert,
 
@@ -2866,7 +3671,11 @@ Ist ein Mutterunternehmen verpflichtet, einen Konzernabschluss und einen Konzern
 
 18. entgegen Artikel 27 Absatz 1 Unterabsatz 1 oder 3, jeweils in Verbindung mit Artikel 2 der Delegierten Verordnung (EU) 2017/585 in der Fassung vom 14. Juli 2016, dort genannte Daten nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig übermittelt,
 
-19. als Datenbereitstellungsdienstleister nach Artikel 2 Absatz 1 Nummer 36a, der die Ausnahmekriterien nach Artikel 2 Absatz 1 der Delegierten Verordnung (EU) 2022/466 der Kommission vom 17. Dezember 2021 zur Ergänzung der des Europäischen Parlaments und des Rates durch Festlegung von Kriterien für die Ausnahme von dem Grundsatz der Beaufsichtigung genehmigter Veröffentlichungssysteme und genehmigter Meldemechanismen durch die Europäische Wertpapier- und Marktaufsichtsbehörde (ABl. L 96 vom 24.3.2022, S. 1) erfüllt, a)entgegen Artikel 27f Absatz 2 eine Mitteilung nicht richtig, nicht vollständig, oder nicht vor Aufnahme der Tätigkeit als Mitglied des Leitungsorgans oder nicht vor einer Veränderung der Zusammensetzung des Leitungsorgans macht,b)entgegen Artikel 27f Absatz 3 die Umsetzung einer dort genannten Unternehmensführungsregelung nicht überwacht, entgegen Artikel 27f Absatz 2 eine Mitteilung nicht richtig, nicht vollständig, oder nicht vor Aufnahme der Tätigkeit als Mitglied des Leitungsorgans oder nicht vor einer Veränderung der Zusammensetzung des Leitungsorgans macht, entgegen Artikel 27f Absatz 3 die Umsetzung einer dort genannten Unternehmensführungsregelung nicht überwacht,
+19. als Datenbereitstellungsdienstleister nach Artikel 2 Absatz 1 Nummer 36a, der die Ausnahmekriterien nach Artikel 2 Absatz 1 der Delegierten Verordnung (EU) 2022/466 der Kommission vom 17. Dezember 2021 zur Ergänzung der des Europäischen Parlaments und des Rates durch Festlegung von Kriterien für die Ausnahme von dem Grundsatz der Beaufsichtigung genehmigter Veröffentlichungssysteme und genehmigter Meldemechanismen durch die Europäische Wertpapier- und Marktaufsichtsbehörde (ABl. L 96 vom 24.3.2022, S. 1) erfüllt,
+
+a) entgegen Artikel 27f Absatz 2 eine Mitteilung nicht richtig, nicht vollständig, oder nicht vor Aufnahme der Tätigkeit als Mitglied des Leitungsorgans oder nicht vor einer Veränderung der Zusammensetzung des Leitungsorgans macht,
+
+b) entgegen Artikel 27f Absatz 3 die Umsetzung einer dort genannten Unternehmensführungsregelung nicht überwacht,
 
 20. entgegen Artikel 27g Absatz 1 Satz 2 eine Information nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig zur Verfügung stellt,
 
@@ -3046,7 +3855,11 @@ Ist ein Mutterunternehmen verpflichtet, einen Konzernabschluss und einen Konzern
 
 61. als Administrator entgegen Artikel 26 Absatz 2 Satz 1 die Bundesanstalt nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig von der Überschreitung des in Artikel 24 Absatz 1 Buchstabe a genannten Schwellenwertes unterrichtet oder die in Satz 2 genannte Frist nicht einhält,
 
-62. als Administrator eine Konformitätserklärung entgegen Artikel 26 Absatz 3 a)nach der Entscheidung, eine oder mehrere in Artikel 26 Absatz 1 genannte Bestimmungen nicht anzuwenden, nicht, nicht richtig, nicht vollständig oder nicht unverzüglich veröffentlicht oderb)nach der Entscheidung, eine oder mehrere in Artikel 26 Absatz 1 genannte Bestimmungen nicht anzuwenden, der Bundesanstalt nicht, nicht vollständig oder nicht unverzüglich vorlegt oder diese nicht aktualisiert, nach der Entscheidung, eine oder mehrere in Artikel 26 Absatz 1 genannte Bestimmungen nicht anzuwenden, nicht, nicht richtig, nicht vollständig oder nicht unverzüglich veröffentlicht oder nach der Entscheidung, eine oder mehrere in Artikel 26 Absatz 1 genannte Bestimmungen nicht anzuwenden, der Bundesanstalt nicht, nicht vollständig oder nicht unverzüglich vorlegt oder diese nicht aktualisiert,
+62. als Administrator eine Konformitätserklärung entgegen Artikel 26 Absatz 3
+
+a) nach der Entscheidung, eine oder mehrere in Artikel 26 Absatz 1 genannte Bestimmungen nicht anzuwenden, nicht, nicht richtig, nicht vollständig oder nicht unverzüglich veröffentlicht oder
+
+b) nach der Entscheidung, eine oder mehrere in Artikel 26 Absatz 1 genannte Bestimmungen nicht anzuwenden, der Bundesanstalt nicht, nicht vollständig oder nicht unverzüglich vorlegt oder diese nicht aktualisiert,
 
 63. als Administrator einer vollziehbaren Anordnung der Bundesanstalt nach Artikel 26 Absatz 4 zuwiderhandelt,
 
@@ -3076,7 +3889,19 @@ Ist ein Mutterunternehmen verpflichtet, einen Konzernabschluss und einen Konzern
 
 (12) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1. einer vollziehbaren Anordnung nach a)§ 6 Absatz 2a oder Absatz 2d,b)§ 6 Absatz 2b oder 2c,c)§ 6 Absatz 3 Satz 1,d)§ 87 Absatz 6 Satz 1 Nummer 1 oder Nummer 2 Buchstabe b,e)§ 92 Absatz 1zuwiderhandelt, § 6 Absatz 2a oder Absatz 2d, § 6 Absatz 2b oder 2c, § 6 Absatz 3 Satz 1, § 87 Absatz 6 Satz 1 Nummer 1 oder Nummer 2 Buchstabe b, § 92 Absatz 1
+1. einer vollziehbaren Anordnung nach
+
+a) § 6 Absatz 2a oder Absatz 2d,
+
+b) § 6 Absatz 2b oder 2c,
+
+c) § 6 Absatz 3 Satz 1,
+
+d) § 87 Absatz 6 Satz 1 Nummer 1 oder Nummer 2 Buchstabe b,
+
+e) § 92 Absatz 1
+
+zuwiderhandelt,
 
 2. entgegen § 6 Absatz 11 Satz 1 oder 2 oder § 107 Absatz 6 Satz 1 ein Betreten nicht gestattet oder nicht duldet,
 
@@ -3144,7 +3969,17 @@ Ist ein Mutterunternehmen verpflichtet, einen Konzernabschluss und einen Konzern
 
 (16) Ordnungswidrig handelt, wer gegen die Verordnung (EU) Nr. 1286/2014 des Europäischen Parlaments und des Rates vom 26. November 2014 über Basisinformationsblätter für verpackte Anlageprodukte für Kleinanleger und Versicherungsanlageprodukte (PRIIP) (ABl. L 352 vom 9.12.2014, S. 1; L 358 vom 13.12.2014, S. 50) verstößt, indem er vorsätzlich oder leichtfertig
 
-1. entgegen a)Artikel 5 Absatz 1,b)Artikel 5 Absatz 1 in Verbindung mit Artikel 6,c)Artikel 5 Absatz 1 in Verbindung mit Artikel 7 Absatz 2,d)Artikel 5 Absatz 1 in Verbindung mit Artikel 8 Absatz 1 bis 3ein Basisinformationsblatt nicht, nicht richtig, nicht vollständig, nicht rechtzeitig oder nicht in der vorgeschriebenen Weise abfasst oder veröffentlicht, Artikel 5 Absatz 1, Artikel 5 Absatz 1 in Verbindung mit Artikel 6, Artikel 5 Absatz 1 in Verbindung mit Artikel 7 Absatz 2, Artikel 5 Absatz 1 in Verbindung mit Artikel 8 Absatz 1 bis 3
+1. entgegen
+
+a) Artikel 5 Absatz 1,
+
+b) Artikel 5 Absatz 1 in Verbindung mit Artikel 6,
+
+c) Artikel 5 Absatz 1 in Verbindung mit Artikel 7 Absatz 2,
+
+d) Artikel 5 Absatz 1 in Verbindung mit Artikel 8 Absatz 1 bis 3
+
+ein Basisinformationsblatt nicht, nicht richtig, nicht vollständig, nicht rechtzeitig oder nicht in der vorgeschriebenen Weise abfasst oder veröffentlicht,
 
 2. entgegen Artikel 5 Absatz 1 in Verbindung mit Artikel 7 Absatz 1 ein Basisinformationsblatt nicht in der vorgeschriebenen Weise abfasst oder übersetzt,
 
@@ -3158,7 +3993,13 @@ Ist ein Mutterunternehmen verpflichtet, einen Konzernabschluss und einen Konzern
 
 7. entgegen Artikel 9 Satz 2 die erforderlichen Hinweise in Werbematerialien nicht, nicht richtig oder nicht vollständig aufnimmt,
 
-8. entgegen a)Artikel 13 Absatz 1, 3 und 4 oderb)Artikel 14ein Basisinformationsblatt nicht oder nicht rechtzeitig oder nicht in der vorgeschriebenen Weise zur Verfügung stellt, Artikel 13 Absatz 1, 3 und 4 oder Artikel 14
+8. entgegen
+
+a) Artikel 13 Absatz 1, 3 und 4 oder
+
+b) Artikel 14
+
+ein Basisinformationsblatt nicht oder nicht rechtzeitig oder nicht in der vorgeschriebenen Weise zur Verfügung stellt,
 
 9. entgegen Artikel 19 Buchstabe a und b nicht oder nicht in der vorgeschriebenen Weise geeignete Verfahren und Vorkehrungen zur Einreichung und Beantwortung von Beschwerden vorsieht oder
 
@@ -3170,13 +4011,41 @@ Ist ein Mutterunternehmen verpflichtet, einen Konzernabschluss und einen Konzern
 
 2. 5 Prozent des Gesamtumsatzes, den die juristische Person oder Personenvereinigung im der Behördenentscheidung vorangegangenen Geschäftsjahr erzielt hat.
 
-(18) Die Ordnungswidrigkeit kann in den Fällen der Absätze 14 und 15 Nummer 2 mit einer Geldbuße bis zu fünf Millionen Euro, in den Fällen des Absatzes 2 Nummer 3, des Absatzes 15 Nummer 3 bis 11 sowie des Absatzes 15a mit einer Geldbuße bis zu einer Million Euro und in den Fällen des Absatzes 15 Nummer 1 und 12 bis 23 mit einer Geldbuße bis zu fünfhunderttausend Euro geahndet werden. Gegenüber einer juristischen Person oder Personenvereinigung kann über Satz 1 hinaus eine höhere Geldbuße verhängt werden; diese darf
+Über die in den Sätzen 1 und 2 genannten Beträge hinaus kann die Ordnungswidrigkeit mit einer Geldbuße bis zum Zweifachen des aus dem Verstoß gezogenen wirtschaftlichen Vorteils geahndet werden. Der wirtschaftliche Vorteil umfasst erzielte Gewinne und vermiedene Verluste und kann geschätzt werden.
 
-1. in den Fällen der Absätze 14 und 15 Nummer 2 den höheren der Beträge von fünfzehn Millionen Euro und 15 Prozent des Gesamtumsatzes, den die juristische Person oder Personenvereinigung im der Behördenentscheidung vorangegangenen Geschäftsjahr erzielt hat,
+(18) Die Ordnungswidrigkeit kann geahndet werden:
 
-2. in den Fällen des Absatzes 15 Nummer 3 bis 11 und des Absatzes 15a den höheren der Beträge von zweieinhalb Millionen Euro und 2 Prozent des Gesamtumsatzes, den die juristische Person oder Personenvereinigung im der Behördenentscheidung vorangegangenen Geschäftsjahr erzielt hat und
+1. in den Fällen der Absätze 14 und 15 Nummer 2 mit einer Geldbuße bis zu fünf Millionen Euro,
 
-3. in den Fällen des Absatzes 15 Nummer 1 und 12 bis 23 eine Million Euro
+2. in den Fällen des Absatzes 2 Nummer 3, des Absatzes 15 Nummer 3 bis 11 und des Absatzes 15a mit einer Geldbuße bis zu einer Million Euro und
+
+3. in den übrigen Fällen des Absatzes 15 mit einer Geldbuße bis zu fünfhunderttausend Euro.
+
+(18a) Bei einer juristischen Person oder Personenvereinigung kann die Ordnungswidrigkeit abweichend von Absatz 18 in Verbindung mit § 30 Absatz 2 Satz 2 des Gesetzes über Ordnungswidrigkeiten geahndet werden:
+
+1. in den Fällen der Absätze 14 und 15 Nummer 2 mit einer Geldbuße bis zu fünfzehn Millionen Euro,
+
+2. in den Fällen des Absatzes 15 Nummer 3 bis 11 mit einer Geldbuße bis zu zweieinhalb Millionen Euro,
+
+3. in den übrigen Fällen des Absatzes 15 mit einer Geldbuße bis einer Million Euro.
+
+(18b) Bei einer juristischen Person oder Personenvereinigung mit einem Gesamtumsatz von mehr als 100 Millionen Euro kann abweichend von Absatz 18a Nummer 1 eine Ordnungswidrigkeit in den Fällen der Absätze 14 und 15 Nummer 2 mit einer Geldbuße bis zu 15 Prozent des Gesamtumsatzes geahndet werden.
+
+(18c) Bei einer juristischen Person oder Personenvereinigung mit einem Gesamtumsatz von mehr als 125 Millionen Euro kann abweichend von
+
+1. Absatz 18a Nummer 2 die Ordnungswidrigkeit in den Fällen des Absatzes 15 Nummer 3 bis 11 mit einer Geldbuße bis zu 2 Prozent,
+
+2. Absatz 18a Nummer 3 die Ordnungswidrigkeit in den übrigen Fällen des Absatzes 15 mit einer Geldbuße bis zu 0,8 Prozent
+
+des Gesamtumsatzes geahndet werden.
+
+(18d) Die Ordnungswidrigkeit kann in den Fällen der Absätze 14 und 15
+
+1. bei einer natürlichen Person über Absatz 18 hinaus und
+
+2. bei einer juristischen Person oder Personenvereinigung über die Absätze 18a bis 18c hinaus
+
+mit einer Geldbuße bis zur dreifachen Höhe der durch den Verstoß erzielten Gewinne oder vermiedenen Verluste geahndet werden. Die Höhe der erzielten Gewinne oder vermiedenen Verluste kann geschätzt werden.
 
 (19) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 16 mit einer Geldbuße von bis zu siebenhunderttausend Euro geahndet werden. Gegenüber einer juristischen Person oder einer Personenvereinigung kann über Satz 1 hinaus eine höhere Geldbuße verhängt werden; diese darf den höheren der Beträge von fünf Millionen Euro und 3 Prozent des Gesamtumsatzes, den die juristische Person oder Personenvereinigung im der Behördenentscheidung vorangegangenen Geschäftsjahr erzielt hat, nicht überschreiten. Über die in den Sätzen 1 und 2 genannten Beträge hinaus kann die Ordnungswidrigkeit mit einer Geldbuße bis zum Zweifachen des aus dem Verstoß gezogenen wirtschaftlichen Vorteils geahndet werden. Der wirtschaftliche Vorteil umfasst erzielte Gewinne und vermiedene Verluste und kann geschätzt werden.
 
@@ -3188,11 +4057,15 @@ Ist ein Mutterunternehmen verpflichtet, einen Konzernabschluss und einen Konzern
 
 2. in den Fällen des Absatzes 10 Satz 1 Nummer 3 und 4 den höheren der Beträge von fünfzehn Millionen Euro und 10 Prozent des Gesamtumsatzes, den die juristische Person oder Personenvereinigung im der Behördenentscheidung vorangegangenen Geschäftsjahr erzielt hat,
 
+nicht überschreiten. Über die in den Sätzen 1 und 2 genannten Beträge hinaus kann die Ordnungswidrigkeit mit einer Geldbuße bis zum Dreifachen des aus dem Verstoß gezogenen wirtschaftlichen Vorteils geahndet werden. Der wirtschaftliche Vorteil umfasst erzielte Gewinne und vermiedene Verluste und kann geschätzt werden.
+
 (22) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 11 Satz 1 Nummer 1 bis 27, 29, 30 und 32 bis 74 mit einer Geldbuße bis zu fünfhunderttausend Euro und in den Fällen des Absatzes 11 Satz 1 Nummer 28, 31 und 75 mit einer Geldbuße bis zu einhunderttausend Euro geahndet werden. Gegenüber einer juristischen Person oder Personenvereinigung kann über Satz 1 hinaus eine höhere Geldbuße verhängt werden; diese darf
 
 1. in den Fällen des Absatzes 11 Satz 1 Nummer 27, 29, 30 und 32 bis 74 den höheren der Beträge von einer Million Euro und 10 Prozent des Gesamtumsatzes, den die juristische Person oder Personenvereinigung im der Behördenentscheidung vorangegangenen Geschäftsjahr erzielt hat,
 
 2. in den Fällen des Absatzes 11 Satz 1 Nummer 28, 31 und 75 den höheren der Beträge von zweihundertfünfzigtausend Euro und 2 Prozent des Gesamtumsatzes, den die juristische Person oder Personenvereinigung im der Behördenentscheidung vorangegangenen Geschäftsjahr erzielt hat,
+
+nicht überschreiten. Über die in den Sätzen 1 und 2 genannten Beträge hinaus kann die Ordnungswidrigkeit mit einer Geldbuße bis zum Dreifachen des aus dem Verstoß gezogenen wirtschaftlichen Vorteils geahndet werden. Der wirtschaftliche Vorteil umfasst erzielte Gewinne und vermiedene Verluste und kann geschätzt werden. Die Sätze 1 bis 4 gelten für sonstige Vereinigungen entsprechend mit der Maßgabe, dass der maßgebliche Gesamtumsatz 10 Prozent des aggregierten Umsatzes der Anteilseigner beträgt, wenn es sich bei der sonstigen Vereinigung um ein Mutterunternehmen oder ein Tochterunternehmen handelt.
 
 (22a) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 12 Nummer 1 Buchstabe a mit einer Geldbuße bis zu siebenhunderttausend Euro geahndet werden. Gegenüber einer juristischen Person oder Personenvereinigung kann über Satz 1 hinaus eine höhere Geldbuße verhängt werden; diese darf den höheren der Beträge von fünf Millionen Euro und 3 Prozent des Gesamtumsatzes, den die juristische Person oder Personenvereinigung im der Behördenentscheidung vorangegangenen Geschäftsjahr erzielt hat, nicht überschreiten. Über die in den Sätzen 1 und 2 genannten Beträge hinaus kann die Ordnungswidrigkeit mit einer Geldbuße bis zum Zweifachen des aus dem Verstoß gezogenen wirtschaftlichen Vorteils geahndet werden. Der wirtschaftliche Vorteil umfasst erzielte Gewinne und vermiedene Verluste und kann geschätzt werden.
 
@@ -3204,7 +4077,19 @@ Ist ein Mutterunternehmen verpflichtet, einen Konzernabschluss und einen Konzern
 
 3. im Übrigen der Betrag der Nettoumsatzerlöse nach Maßgabe des auf das Unternehmen anwendbaren nationalen Rechts im Einklang mit Artikel 2 Nummer 5 der Richtlinie 2013/34/EU.
 
-(24) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 2 Nummer 2 Buchstabe f bis h, Nummer 2b und 4 Buchstabe c, Nummer 10 und 15 sowie des Absatzes 6 Nummer 3 bis 5 sowie des Absatzes 7 Nummer 1b, 5, 8 und 9 mit einer Geldbuße bis zu fünfhunderttausend Euro, in den Fällen des Absatzes 1 Nummer 2 und 3, des Absatzes 2 Nummer 1, 2 Buchstabe a, b und k bis n, Nummer 2a, 14a und 16, des Absatzes 4 Nummer 5, des Absatzes 6 Nummer 1 und 2, des Absatzes 7 Nummer 1, 3 und 4 und des Absatzes 12 Nummer 1 Buchstabe c mit einer Geldbuße bis zu zweihunderttausend Euro, in den Fällen des Absatzes 1 Nummer 4, des Absatzes 2 Nummer 6 bis 8, 11 bis 13, des Absatzes 7 Nummer 1a, 2, 6 und 7 und des Absatzes 12 Nummer 1 Buchstabe d mit einer Geldbuße bis zu hunderttausend Euro, in den übrigen Fällen mit einer Geldbuße bis zu fünfzigtausend Euro geahndet werden.
+Handelt es sich bei der juristischen Person oder Personenvereinigung um ein Mutterunternehmen oder um eine Tochtergesellschaft, so ist anstelle des Gesamtumsatzes der juristischen Person oder Personenvereinigung der jeweilige Gesamtbetrag in dem Konzernabschluss des Mutterunternehmens maßgeblich, der für den größten Kreis von Unternehmen aufgestellt wird. Wird der Konzernabschluss für den größten Kreis von Unternehmen nicht nach den in Satz 1 genannten Vorschriften aufgestellt, ist der Gesamtumsatz nach Maßgabe der den in Satz 1 Nummer 1 bis 3 vergleichbaren Posten des Konzernabschlusses zu ermitteln. Ist ein Jahresabschluss oder Konzernabschluss für das maßgebliche Geschäftsjahr nicht verfügbar, ist der Jahres- oder Konzernabschluss für das unmittelbar vorausgehende Geschäftsjahr maßgeblich; ist auch dieser nicht verfügbar, kann der Gesamtumsatz geschätzt werden.
+
+(24) Die Ordnungswidrigkeit kann
+
+1. in den Fällen des Absatzes 2 Nummer 2 Buchstabe f bis h, Nummer 2b und 4 Buchstabe c, Nummer 10 und 15, des Absatzes 6 Nummer 3 bis 5 und des Absatzes 7 Nummer 3 bis 10, 14, 17 und 18 mit einer Geldbuße bis zu fünfhunderttausend Euro,
+
+2. in den Fällen des Absatzes 1 Nummer 2 und 3, des Absatzes 2 Nummer 1, 2 Buchstabe a, b und k bis n, Nummer 2a, 14a und 16, des Absatzes 4 Nummer 5, des Absatzes 6 Nummer 1 und 2, des Absatzes 7 Nummer 1, 12 und 13 und des Absatzes 12 Nummer 1 Buchstabe c mit einer Geldbuße bis zu zweihunderttausend Euro,
+
+3. in den Fällen des Absatzes 1 Nummer 4, des Absatzes 2 Nummer 6 bis 8 und 11 bis 13, des Absatzes 7 Nummer 2, 11, 15 und 16 und des Absatzes 12 Nummer 1 Buchstabe d mit einer Geldbuße bis zu hunderttausend Euro,
+
+4. in den übrigen Fällen der Absätze 1, 2, 4, 7 und 12 sowie in den Fällen der Absätze 3, 5, 9b und 13 mit einer Geldbuße bis zu fünfzigtausend Euro
+
+geahndet werden.
 
 (25) § 17 Absatz 2 des Gesetzes über Ordnungswidrigkeiten ist nicht anzuwenden bei Verstößen gegen Gebote und Verbote, die in den Absätzen 17 bis 22 in Bezug genommen werden. Dies gilt nicht für Ordnungswidrigkeiten nach Absatz 2 Nummer 4 Buchstabe a, Absatz 8 Nummer 43 und 44, 134 bis 137 und Absatz 15 Nummer 1. § 30 des Gesetzes über Ordnungswidrigkeiten gilt auch für juristische Personen oder Personenvereinigungen, die über eine Zweigniederlassung oder im Wege des grenzüberschreitenden Dienstleistungsverkehrs im Inland tätig sind.
 
@@ -3218,7 +4103,7 @@ Ist ein Mutterunternehmen verpflichtet, einen Konzernabschluss und einen Konzern
 
 ### § 120a — Bußgeldvorschriften zur Delegierten Verordnung (EU) Nr. 149/2013
 
-(1) Ordnungswidrig handelt, wer gegen die Delegierte Verordnung (EU) Nr. 149/2013 der Kommission vom 19. Dezember 2012 zur Ergänzung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates im Hinblick auf technische Regulierungsstandards für indirekte Clearingvereinbarungen, die Clearingpflicht, das öffentliche Register, den Zugang zu einem Handelsplatz, nichtfinanzielle Gegenparteien und Risikominderungstechniken für nicht durch eine CCP geclearte OTC-Derivatekontrakte (ABl. L 52 vom 23.2.2013, S. 11), die zuletzt durch die Delegierte Verordnung (EU) 2022/2310 (ABl. L 307 vom 28.11.2022, S. 29) geändert worden ist, verstößt, indem er vorsätzlich oder leichtfertig
+(1) Ordnungswidrig handelt, wer gegen die Delegierte Verordnung (EU) Nr. 149/2013 in der Fassung vom 18. Oktober 2022 verstößt, indem er vorsätzlich oder leichtfertig
 
 1. entgegen Artikel 2 Absatz 1 Buchstabe a, Artikel 5a Absatz 1 Unterabsatz 1 Buchstabe a oder Artikel 5b Absatz 1 Unterabsatz 1 Buchstabe a, b oder Buchstabe c eine indirekte Clearingdienstleistung erbringt,
 
@@ -3242,7 +4127,7 @@ Ist ein Mutterunternehmen verpflichtet, einen Konzernabschluss und einen Konzern
 
 ### § 120b — Bußgeldvorschriften zur Delegierten Verordnung (EU) 2017/2154
 
-(1) Ordnungswidrig handelt, wer gegen die Delegierte Verordnung (EU) 2017/2154 der Kommission vom 22. September 2017 zur Ergänzung der Verordnung (EU) Nr. 600/2014 des Europäischen Parlaments und des Rates durch technische Regulierungsstandards für indirekte Clearingvereinbarungen (ABl. L 304 vom 21.11.2017, S. 6) verstößt, indem er vorsätzlich oder leichtfertig
+(1) Ordnungswidrig handelt, wer gegen die Delegierte Verordnung (EU) 2017/2154 in der Fassung vom 22. September 2017 verstößt, indem er vorsätzlich oder leichtfertig
 
 1. entgegen Artikel 2 Absatz 1 Buchstabe a, Artikel 6 Absatz 1 Unterabsatz 1 Buchstabe a oder Artikel 7 Absatz 1 Unterabsatz 1 Buchstabe a, b oder Buchstabe c einen indirekten Clearingdienst erbringt,
 
@@ -3341,6 +4226,8 @@ Ist ein Mutterunternehmen verpflichtet, einen Konzernabschluss und einen Konzern
 1. bei einer natürlichen Person über Absatz 3 Satz 1 hinaus und
 
 2. bei einer juristischen Person über Absatz 3 Satz 2 oder Absatz 4 hinaus
+
+mit einer Geldbuße bis zum Zweifachen des aus der Zuwiderhandlung gezogenen Vorteils geahndet werden, sofern sich dieser beziffern lässt.
 
 (6) § 120 Absatz 23 und 26 gilt entsprechend.
 
@@ -3450,6 +4337,8 @@ Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungsw
 
 3. die das Verfahren abschließende Entscheidung mit Begründung
 
+zu übermitteln; ist gegen die Entscheidung ein Rechtsmittel eingelegt worden, ist die Entscheidung unter Hinweis auf das eingelegte Rechtsmittel zu übermitteln. In Verfahren wegen fahrlässig begangener Straftaten werden die in den Nummern 1 und 2 bestimmten Übermittlungen nur vorgenommen, wenn aus der Sicht der übermittelnden Stelle unverzüglich Entscheidungen oder andere Maßnahmen der Bundesanstalt geboten sind.
+
 (5) Werden sonst in einem Strafverfahren Tatsachen bekannt, die auf Missstände in dem Geschäftsbetrieb eines Wertpapierdienstleistungsunternehmens hindeuten, soll das Gericht, die Strafverfolgungs- oder die Strafvollstreckungsbehörde diese Tatsachen ebenfalls mitteilen, soweit nicht für die übermittelnde Stelle erkennbar ist, dass schutzwürdige Interessen des Betroffenen überwiegen. Dabei ist zu berücksichtigen, wie gesichert die zu übermittelnden Erkenntnisse sind.
 
 ### § 123 — Bekanntmachung von Maßnahmen
@@ -3460,7 +4349,7 @@ Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungsw
 
 (3) Die Bundesanstalt hat unanfechtbare Maßnahmen, die sie wegen Verstößen gegen Artikel 4 Absatz 1 der Verordnung (EG) Nr. 1060/2009 getroffen hat, unverzüglich auf ihrer Internetseite öffentlich bekannt zu machen, es sei denn, diese Veröffentlichung würde die Finanzmärkte erheblich gefährden oder zu einem unverhältnismäßigen Schaden bei den Beteiligten führen.
 
-(4) Die Bundesanstalt hat jede unanfechtbar gewordene Bußgeldentscheidung nach § 120 Absatz 7 unverzüglich auf ihrer Internetseite öffentlich bekannt zu machen, es sei denn, diese Veröffentlichung würde die Finanzmärkte erheblich gefährden oder zu einem unverhältnismäßigen Schaden bei den Beteiligten führen. Die Bekanntmachung darf keine personenbezogenen Daten enthalten.
+(4) Die Bundesanstalt hat jede unanfechtbar gewordene Bußgeldentscheidung nach § 120 Absatz 7 oder § 120a unverzüglich auf ihrer Internetseite öffentlich bekannt zu machen, es sei denn, diese Veröffentlichung würde die Finanzmärkte erheblich gefährden oder zu einem unverhältnismäßigen Schaden bei den Beteiligten führen. Die Bekanntmachung darf keine personenbezogenen Daten enthalten.
 
 (5) Eine Bekanntmachung nach den Absätzen 1, 3 und 4 ist fünf Jahre nach ihrer Veröffentlichung zu löschen. Abweichend von Satz 1 sind personenbezogene Daten zu löschen, sobald ihre Bekanntmachung nicht mehr erforderlich ist.
 
@@ -3494,7 +4383,13 @@ Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungsw
 
 2. macht die Bundesanstalt die Entscheidung ohne Nennung der Identität oder der personenbezogenen Daten bekannt, wenn hierdurch ein wirksamer Schutz der Identität oder der betreffenden personenbezogenen Daten gewährleistet ist oder
 
-3. macht die Bundesanstalt die Entscheidung nicht bekannt, wenn eine Bekanntmachung gemäß den Nummern 1 und 2 nicht ausreichend wäre, um sicherzustellen, dass a)die Stabilität der Finanzmärkte nicht gefährdet wird oderb)die Verhältnismäßigkeit der Bekanntmachung gewahrt bleibt. die Stabilität der Finanzmärkte nicht gefährdet wird oder die Verhältnismäßigkeit der Bekanntmachung gewahrt bleibt.
+3. macht die Bundesanstalt die Entscheidung nicht bekannt, wenn eine Bekanntmachung gemäß den Nummern 1 und 2 nicht ausreichend wäre, um sicherzustellen, dass
+
+a) die Stabilität der Finanzmärkte nicht gefährdet wird oder
+
+b) die Verhältnismäßigkeit der Bekanntmachung gewahrt bleibt.
+
+Im Falle des Satzes 1 Nummer 2 kann die Bundesanstalt die Bekanntmachung der Identität oder der personenbezogenen Daten nachholen, wenn die Gründe für die anonymisierte Bekanntmachung entfallen sind.
 
 (4) Bei nicht bestands- oder nicht rechtskräftigen Entscheidungen fügt die Bundesanstalt einen entsprechenden Hinweis hinzu. Wird gegen die bekanntzumachende Entscheidung ein Rechtsbehelf eingelegt, so ergänzt die Bundesanstalt die Bekanntmachung unverzüglich um einen Hinweis auf den Rechtsbehelf sowie um alle weiteren Informationen über das Ergebnis des Rechtsbehelfsverfahrens.
 
@@ -3512,6 +4407,14 @@ Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungsw
 
 3. die Verbote oder Gebote der in den Titeln II bis VI enthaltenen Artikel der Verordnung (EU) Nr. 600/2014
 
+sowie Bußgeldentscheidungen nach § 120b, auf ihrer Internetseite unverzüglich nach Unterrichtung der natürlichen oder juristischen Person, gegen die die Maßnahme oder Sanktion verhängt wurde, bekannt. Dies gilt nicht für
+
+1. Entscheidungen über Maßnahmen und Sanktionen, die wegen Verstößen gegen § 64 Absatz 6, die §§ 86, 87, 89 oder § 94 verhängt wurden,
+
+2. Entscheidungen, mit denen Maßnahmen mit Ermittlungscharakter verhängt werden sowie
+
+3. Entscheidungen, die gemäß § 50a des Börsengesetzes von den Börsenaufsichtsbehörden bekannt zu machen sind.
+
 (2) Die Bundesanstalt hat in der Bekanntmachung die Vorschrift, gegen die verstoßen wurde, und die für den Verstoß verantwortliche natürliche oder juristische Person oder Personenvereinigung zu benennen.
 
 (3) Ist die Bekanntmachung der Identität der juristischen Person oder der personenbezogenen Daten der natürlichen Person unverhältnismäßig oder gefährdet die Bekanntmachung die Stabilität der Finanzmärkte oder laufende Ermittlungen, so kann die Bundesanstalt
@@ -3520,7 +4423,13 @@ Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungsw
 
 2. die Entscheidung, mit der die Maßnahme oder Sanktion verhängt wird, ohne Nennung personenbezogener Daten bekannt machen, wenn eine anonymisierte Bekanntmachung einen wirksamen Schutz der betreffenden personenbezogenen Daten gewährleistet, oder
 
-3. gänzlich von der Bekanntmachung der Entscheidung, mit der die Maßnahme oder Sanktion verhängt wird, absehen, wenn die in den Nummern 1 und 2 genannten Möglichkeiten nicht ausreichend gewährleisten, dass a)die Stabilität der Finanzmärkte nicht gefährdet wird,b)die Bekanntmachung von Entscheidungen über Maßnahmen oder Sanktionen, die als geringfügiger eingestuft werden, verhältnismäßig ist. die Stabilität der Finanzmärkte nicht gefährdet wird, die Bekanntmachung von Entscheidungen über Maßnahmen oder Sanktionen, die als geringfügiger eingestuft werden, verhältnismäßig ist.
+3. gänzlich von der Bekanntmachung der Entscheidung, mit der die Maßnahme oder Sanktion verhängt wird, absehen, wenn die in den Nummern 1 und 2 genannten Möglichkeiten nicht ausreichend gewährleisten, dass
+
+a) die Stabilität der Finanzmärkte nicht gefährdet wird,
+
+b) die Bekanntmachung von Entscheidungen über Maßnahmen oder Sanktionen, die als geringfügiger eingestuft werden, verhältnismäßig ist.
+
+Liegen die Voraussetzungen vor, unter denen eine Bekanntmachung nur auf anonymisierter Basis zulässig wäre, kann die Bundesanstalt die Bekanntmachung der einschlägigen Daten auch um einen angemessenen Zeitraum aufschieben, wenn vorhersehbar ist, dass die Gründe für die anonyme Bekanntmachung innerhalb dieses Zeitraums wegfallen werden.
 
 (4) Wird gegen die Entscheidung, mit der die Maßnahme oder Sanktion verhängt wird, ein Rechtsbehelf eingelegt, so macht die Bundesanstalt auch diesen Sachverhalt und alle weiteren Informationen über das Ergebnis des Rechtsbehelfsverfahrens umgehend auf ihrer Internetseite bekannt. Ferner wird jede Entscheidung, mit der eine frühere Entscheidung über die Verhängung einer Sanktion oder Maßnahme aufgehoben oder geändert wird, ebenfalls bekannt gemacht.
 

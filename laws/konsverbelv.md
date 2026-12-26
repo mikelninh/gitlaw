@@ -26,6 +26,8 @@ Als Abkommen im Sinn dieser Verordnung gilt das Abkommen zwischen der Bundesrepu
 
 2. die allgemein für die Auflösung des Arbeitsvertrags gewährt werden
 
+findet Artikel 15 Absatz 1 des Abkommens Anwendung. War der Arbeitnehmer in der Zeit vor der Auflösung des Arbeitsvertrags teils in dem Staat seiner Ansässigkeit oder im Hoheitsgebiet von Drittstaaten und teils in dem anderen Staat tätig, kann die Abfindung in diesem anderen Staat besteuert werden, jedoch nur anteilig entsprechend dem Teil der im Kalenderjahr vor Auflösung des Arbeitsvertrags bezogenen Vergütungen, der gemäß Artikel 15 Absatz 1 und 2 des Abkommens in diesem anderen Staat besteuert wurde.
+
 (4) Die Absätze 2 und 3 sind auf die in Artikel 15 Absatz 3 und Artikel 19 des Abkommens genannten Einkünfte nicht anzuwenden.
 
 ### § 3 — Anwendungsregelung

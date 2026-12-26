@@ -2,7 +2,8 @@
 
 **Abkürzung:** BSeeSchG
 **Ausfertigungsdatum:** 1965-05-24
-**Stand:** Neugefasst durch Bek. v. 17.6.2016 I 1489;
+**Stand:** zuletzt geändert durch Art. 2 V v. 2.7.2025 I Nr. 156
+**Hinweis:** Neugefasst durch Bek. v. 17.6.2016 I 1489;
 
 ---
 
@@ -14,7 +15,21 @@ Dem Bund obliegen auf dem Gebiet der Seeschifffahrt
 
 2. die Abwehr von Gefahren für die Sicherheit und Leichtigkeit des Verkehrs sowie die Verhütung von der Seeschifffahrt ausgehender Gefahren und schädlicher Umwelteinwirkungen im Sinne des Bundes-Immissionsschutzgesetzes (Schifffahrtspolizei) auf den Seewasserstraßen und den nach § 9 Absatz 1 Nummer 1 begrenzten Binnenwasserstraßen sowie in den an ihnen gelegenen bundeseigenen Häfen;
 
-3. seewärts der Grenze des deutschen Küstenmeeres, wenn das Völkerrecht dies zulässt oder erfordert, a)die Schifffahrtspolizei,b)die Abwehr von Gefahren sowie die Beseitigung von Störungen der öffentlichen Sicherheit oder Ordnung in sonstigen Fällen,c)(weggefallen),d)die Aufgaben der Behörden und Beamten des Polizeidienstes, soweit die Wahrnehmung der Aufgaben zur Erfüllung völkerrechtlicher Verpflichtungen oder zur Wahrnehmung völkerrechtlicher Befugnisse der Bundesrepublik Deutschland nach Maßgabe zwischenstaatlicher Abkommen erforderlich sind, aa)nach dem Gesetz über Ordnungswidrigkeiten in den Fällen der Buchstaben a und b,bb)nach der Strafprozessordnung,e)Maßnahmen zur Erfüllung von Aufgaben, die dem Bund auf dem Gebiet der Seeschifffahrt auf Grund sonstiger Vorschriften obliegen; die Schifffahrtspolizei, die Abwehr von Gefahren sowie die Beseitigung von Störungen der öffentlichen Sicherheit oder Ordnung in sonstigen Fällen, (weggefallen), die Aufgaben der Behörden und Beamten des Polizeidienstes, soweit die Wahrnehmung der Aufgaben zur Erfüllung völkerrechtlicher Verpflichtungen oder zur Wahrnehmung völkerrechtlicher Befugnisse der Bundesrepublik Deutschland nach Maßgabe zwischenstaatlicher Abkommen erforderlich sind, aa)nach dem Gesetz über Ordnungswidrigkeiten in den Fällen der Buchstaben a und b,bb)nach der Strafprozessordnung, nach dem Gesetz über Ordnungswidrigkeiten in den Fällen der Buchstaben a und b, nach der Strafprozessordnung, Maßnahmen zur Erfüllung von Aufgaben, die dem Bund auf dem Gebiet der Seeschifffahrt auf Grund sonstiger Vorschriften obliegen;
+3. seewärts der Grenze des deutschen Küstenmeeres, wenn das Völkerrecht dies zulässt oder erfordert,
+
+a) die Schifffahrtspolizei,
+
+b) die Abwehr von Gefahren sowie die Beseitigung von Störungen der öffentlichen Sicherheit oder Ordnung in sonstigen Fällen,
+
+c) (weggefallen),
+
+d) die Aufgaben der Behörden und Beamten des Polizeidienstes, soweit die Wahrnehmung der Aufgaben zur Erfüllung völkerrechtlicher Verpflichtungen oder zur Wahrnehmung völkerrechtlicher Befugnisse der Bundesrepublik Deutschland nach Maßgabe zwischenstaatlicher Abkommen erforderlich sind,
+
+aa) nach dem Gesetz über Ordnungswidrigkeiten in den Fällen der Buchstaben a und b,
+
+bb) nach der Strafprozessordnung,
+
+e) Maßnahmen zur Erfüllung von Aufgaben, die dem Bund auf dem Gebiet der Seeschifffahrt auf Grund sonstiger Vorschriften obliegen;
 
 4. die Überwachung der für die Verkehrs- und Betriebssicherheit der Wasserfahrzeuge, zur Abwehr von Gefahren für die Meeresumwelt und zum Schutz vor schädlichen Umwelteinwirkungen im Sinne des Bundes-Immissionsschutzgesetzes vorgeschriebenen Bauart, Einrichtung, Ausrüstung, Kennzeichnung und Maßnahmen einschließlich der in diesem Rahmen erforderlichen Anordnungen, die Bewilligung der in den Schiffssicherheitsvorschriften vorgesehenen Ausnahmen, die Prüfung, Zulassung und Überwachung von Systemen, Anlagen – einschließlich Funkanlagen –, Instrumenten und Geräten auf ihre Eignung für den Schiffsbetrieb und ihre sichere Funktion an Bord einschließlich der funktechnischen Sicherheit, die Festlegung des Freibords der Schiffe sowie die Erteilung und Einziehung der maßgeblichen Erlaubnisse, Zeugnisse und Bescheinigungen;
 
@@ -40,7 +55,15 @@ Dem Bund obliegen auf dem Gebiet der Seeschifffahrt
 
 8. die Bereitstellung erforderlicher Einrichtungen zur Entmagnetisierung von Schiffen;
 
-9. die nautischen und hydrographischen Dienste, insbesondere a)der Seevermessungsdienst,b)der Gezeiten-, Wasserstands- und Sturmflutwarndienst,c)der Eisnachrichtendienst,d)der erdmagnetische Dienst; der Seevermessungsdienst, der Gezeiten-, Wasserstands- und Sturmflutwarndienst, der Eisnachrichtendienst, der erdmagnetische Dienst;
+9. die nautischen und hydrographischen Dienste, insbesondere
+
+a) der Seevermessungsdienst,
+
+b) der Gezeiten-, Wasserstands- und Sturmflutwarndienst,
+
+c) der Eisnachrichtendienst,
+
+d) der erdmagnetische Dienst;
 
 10. die Herstellung und Herausgabe amtlicher Seekarten und amtlicher nautischer Veröffentlichungen sowie die Verbreitung von Sicherheitsinformationen;
 
@@ -96,6 +119,8 @@ Dem Bund obliegen auf dem Gebiet der Seeschifffahrt
 
 2. gemäß § 3a ergangene Aufforderungen, die Störung oder die Gefahr zu beseitigen, nicht oder nicht rechtzeitig durchgesetzt werden können.
 
+Die verantwortlichen Personen sind unverzüglich zu unterrichten.
+
 (2) Entstehen den Behörden durch die unmittelbare Ausführung einer Maßnahme Kosten, so sind die nach § 3a verantwortlichen Personen zum Ersatz verpflichtet. Die Kosten können im Verwaltungszwangsverfahren beigetrieben werden.
 
 (3) Geht die Störung oder die Gefahr von einer Sache aus, die nicht ein in einem deutschen Schiffsregister eingetragenes Schiff oder ein in der Luftfahrzeugrolle nach dem Luftverkehrsgesetz eingetragenes Luftfahrzeug ist, und werden vor der deutschen Küste Maßnahmen außerhalb des Küstenmeeres zum Schutze der Schifffahrt, der Meeresumwelt, der Küste oder damit zusammenhängender Interessen erforderlich, so findet Absatz 2 insoweit Anwendung, als das internationale Recht dies zulässt.
@@ -140,6 +165,8 @@ Wird ein Schiff bei der Überprüfung im Sinne von § 14 des Schiffssicherheitsg
 
 7. von Artikel 12 des Ballastwasser-Übereinkommens (BGBl. 2013 II S. 42, 44)
 
+in ihrer jeweils innerstaatlich geltenden Fassung auf Grund von § 11 Absatz 1 des Schiffssicherheitsgesetzes vom 9. September 1998 (BGBl. I S. 2860), das zuletzt durch Artikel 278 der Verordnung vom 29. Oktober 2001 (BGBl. I S. 2785) geändert worden ist, in Verbindung mit Abschnitt D Nummer 6, 8 und 14 der Anlage zu diesem Gesetz in unangemessener Weise festgehalten oder aufgehalten, so hat der Eigentümer oder Betreiber gegen die Verkehrsbehörde des Bundes, die dies amtlich veranlasst hat, Anspruch auf Ersatz des erlittenen Verlustes oder Schadens.
+
 ### § 4
 
 (1) Bei der Verfolgung von Straftaten und Ordnungswidrigkeiten, die auf Grund von Vorschriften begangen worden sind, die in den Vollzug des Bundes nach § 1 Nummer 3 fallen, gelten die Vorschriften der Strafprozessordnung und des Gesetzes über Ordnungswidrigkeiten entsprechend.
@@ -169,6 +196,8 @@ Wird ein Schiff bei der Überprüfung im Sinne von § 14 des Schiffssicherheitsg
 5. der Förderung der Seeschifffahrt und Seefischerei durch naturwissenschaftliche und nautisch-technische Forschungen mit Ausnahme meeresbiologischer Forschungen sowie
 
 6. nach sonstigen gesetzlichen Vorschriften, soweit sie dem Bundesministerium für Digitales und Verkehr auf dem Gebiet der Schifffahrt obliegen und dem Bundesamt übertragen werden,
+
+wahrzunehmen. Die Zuständigkeit der Generaldirektion Wasserstraßen und Schifffahrt und der Wasserstraßen- und Schifffahrtsämter des Küstenbereichs, im Rahmen ihrer allgemeinen Aufgaben die Fahrwasser zu vermessen und nautische Warnnachrichten zu verbreiten, bleibt unberührt.
 
 (2) Das Bundesamt für Seeschifffahrt und Hydrographie bedient sich, soweit sachdienlich, bei der Erfüllung der Aufgaben nach § 1 Nummer 4, 5, 12 und 16 der Hilfe der anerkannten Organisationen, mit denen ein Auftragsverhältnis nach der in Abschnitt D Nummer 7 der Anlage zum Schiffssicherheitsgesetz genannten Richtlinie 2009/15/EG begründet worden ist, zusätzlich bei der Erfüllung der Aufgaben nach § 1 Nummer 12 im Bereich der funktechnischen Sicherheit der Hilfe der Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen; es darf dort vorhandene personenbezogene Daten erheben, speichern und verwenden, soweit deren Kenntnis für die Erfüllung seiner vorbezeichneten Aufgaben erforderlich ist. Bei der Erfüllung der Aufgaben nach § 1 Nummer 13 kann sich das Bundesamt für Seeschifffahrt und Hydrographie der Hilfe der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation oder der anerkannten Organisationen im Sinne des Satzes 1 bedienen. Das Bundesministerium für Digitales und Verkehr wird ermächtigt, im Einvernehmen mit dem Bundesministerium des Innern und für Heimat durch Rechtsverordnung die Einzelheiten zum Anerkennungsverfahren und zu den Eignungskriterien für anerkannte Organisationen zu regeln. Bei der Erfüllung der Aufgaben nach § 1 Nummer 16 bedient sich das Bundesamt für Seeschifffahrt und Hydrographie außerdem der Hilfe des Umweltbundesamtes, des Bundesinstituts für Risikobewertung und der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation; es kann sich der Hilfe weiterer Stellen bedienen, soweit diese zustimmen. Bei der Erfüllung seiner sonstigen Aufgaben kann das Bundesamt für Seeschifffahrt und Hydrographie sich bei Bedarf geeigneter Stellen mit deren Zustimmung bedienen.
 
@@ -232,6 +261,8 @@ Die Aufgabe nach § 1 Nummer 14 wird durch das Bundesministerium des Innern und 
 
 4. Anforderungen an den Nachweis des Vorliegens der Voraussetzungen nach Nummer 1, insbesondere durch Konformitätsbewertungen und darauf bezogene Erklärungen durch benannte Stellen,
 
+zu regeln.
+
 (4) Das Bundesministerium für Digitales und Verkehr wird ferner ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates die Anforderungen an benannte Stellen und deren Zulassung einschließlich des erforderlichen Verfahrens zu bestimmen, insbesondere über
 
 1. Unabhängigkeit, technische Kenntnisse und Erfahrungen sowie berufliche Zuverlässigkeit der Stelle,
@@ -265,6 +296,8 @@ Die Aufgabe nach § 1 Nummer 14 wird durch das Bundesministerium des Innern und 
 4. Hafenanlagen mit Ausnahme der dort gelegenen Räumlichkeiten betreten und
 
 5. Kontrollen und Prüfungen vornehmen.
+
+Außerhalb der Betriebs- und Geschäftszeiten und hinsichtlich der Wohnräume dürfen diese Befugnisse nur zur Verhütung dringender Gefahren für die öffentliche Sicherheit und Ordnung ausgeübt werden. Das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 des Grundgesetzes) wird insoweit eingeschränkt.
 
 (1a) Die mit der Durchführung der Aufgabe nach § 1 Nummer 2 betrauten Personen dürfen Wasserfahrzeuge zur Verkehrskontrolle einschließlich der Kontrolle der Verkehrstüchtigkeit anhalten und deren Betriebs- und Geschäftsräume betreten. Absatz 1 Satz 2 gilt entsprechend.
 
@@ -312,6 +345,8 @@ Das Bundesamt für Seeschifffahrt und Hydrographie hat die Durchführung von Ins
 
 7. die innerstaatliche Inkraftsetzung und Ausführung sonstiger Regelungen auf Grund von Änderungen und im Rahmen der Ziele des Internationalen Übereinkommens von 1974 zum Schutz des menschlichen Lebens auf See (BGBl. 1979 II S. 141) und des Protokolls von 1988 zu diesem Übereinkommen in ihrer jeweiligen Fassung unter Einschluss der Regelungen über die Abwehr äußerer Gefahren für die Schifffahrt.
 
+Die Rechtsverordnungen nach Satz 1 Nummer 3 bis 7 können, soweit sie vom Bund auszuführen sind, unbeschadet des § 5 Absatz 2 und des § 6 Absatz 2, die für die Ausführung zuständigen Stellen sowie die zur ordnungsgemäßen Durchführung erforderlichen unterstützenden weiteren Stellen bestimmen, insbesondere festlegen, durch welche Maßnahmen, auch im Rahmen der Erfüllung internationaler Übereinkommen, die zur Unterstützung bestimmten Stellen mitwirken, sowie Regelungen treffen, wie die Erfüllung der Anforderungen und Voraussetzungen für die Erteilung der Erlaubnisse, Zeugnisse und Bescheinigungen im Sinne des § 1 Nummer 4 oder Nummer 4c nachzuweisen ist. Die Rechtsverordnungen nach Satz 1 Nummer 4 können ferner die Sicherheitsvoraussetzungen festlegen, unter denen für bestimmte in § 1 Nummer 4 genannte Angelegenheiten Organisationen, sonstige Sachverständige oder sachkundige Personen oder Einrichtungen des privaten Rechts, die Überprüfungen oder Besichtigungen im Auftrag eines Schiffseigentümers durchführen, anerkannt und zur Durchführung zugelassen werden. Soweit sich die Verordnung nach Satz 1 Nummer 7 auf Maßnahmen zur Abwehr äußerer Gefahren für den Schiffsverkehr bezieht, ist sie im Einvernehmen mit dem Bundesministerium des Innern und für Heimat zu erlassen.
+
 (1a) (weggefallen)
 
 (2) Vorschriften nach Absatz 1 Satz 1 Nummer 2 bis 7 können auch erlassen werden zur
@@ -320,13 +355,19 @@ Das Bundesamt für Seeschifffahrt und Hydrographie hat die Durchführung von Ins
 
 2. Verhütung von der Schifffahrt ausgehender schädlicher Umwelteinwirkungen im Sinne des Bundes-Immissionsschutzgesetzes; dabei können Emissionsgrenzwerte unter Berücksichtigung der technischen Entwicklung auch für einen Zeitpunkt nach Inkrafttreten der Rechtsverordnung festgesetzt werden.
 
+Rechtsverordnungen nach Satz 1 Nummer 2 werden vom Bundesministerium für Digitales und Verkehr und vom Bundesministerium für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz erlassen. Rechtsverordnungen nach Absatz 1 Satz 1 Nummer 3, 3a, 3b und 3c werden im Einvernehmen mit dem Bundesministerium für Arbeit und Soziales und, soweit Belange der Seefischerei betroffen sind, im Einvernehmen mit dem Bundesministerium für Ernährung und Landwirtschaft erlassen. Satz 3 gilt nicht, soweit die Rechtsverordnungen ausschließlich Regelungen im Hinblick auf Traditionsschiffe und Sportfahrzeuge treffen.
+
 (3) Das Bundesministerium für Digitales und Verkehr wird ermächtigt, durch Rechtsverordnung zu bestimmen,
 
 1. auf welchen Schiffen und in welchen Fahrtgebieten Tagebücher zu führen sind,
 
 2. welche für die Sicherheit der Seeschifffahrt, die Abwehr von Gefahren für die Meeresumwelt oder die Strafrechtspflege bedeutungsvollen Tatsachen einzutragen sind,
 
-3. wie und von wem a)die Bücher zu führen sind,b)die Einhaltung der Vorschriften zu überwachen ist. die Bücher zu führen sind, die Einhaltung der Vorschriften zu überwachen ist.
+3. wie und von wem
+
+a) die Bücher zu führen sind,
+
+b) die Einhaltung der Vorschriften zu überwachen ist.
 
 (4) Das Bundesministerium für Digitales und Verkehr wird ermächtigt, zur Förderung der deutschen Handelsflotte im allgemeinen deutschen Interesse im Sinne des § 1 Nummer 1 durch Rechtsverordnung Maßnahmen zur Abwehr von Nachteilen für die Freiheit der wirtschaftlichen Betätigung der deutschen Schifffahrt zu regeln. Es kann hierzu insbesondere die Durchführung von Beförderungen zwischen zwei Punkten im deutschen Hoheitsgebiet mit einem Schiff unter ausländischer Flagge, das nicht die Flagge eines Mitgliedstaates der Europäischen Union oder eines Vertragsstaates des Europäischen Wirtschaftsraums führt, von der Zustimmung der Generaldirektion Wasserstraßen und Schifffahrt abhängig machen.
 
@@ -379,6 +420,8 @@ Von der Internationalen Seeschifffahrts-Organisation oder einer anderen zuständ
 12. Angaben zur Art des Schadens und zum Zustand eines Wracks sowie seine Position zum Zeitpunkt der Datenerhebung,
 
 13. Identifikationsmerkmale des Versicherers oder sonstigen Sicherheitsgebers in Bezug auf eine schiffsbezogene Pflichtversicherung oder Pflichtsicherheit (Name und Hauptgeschäftssitz des Versicherers oder sonstigen Sicherheitsgebers und Geschäftssitz, an dem die Versicherung gewährt wird, Angaben über die Art und Laufzeit einer schiffsbezogenen Pflichtversicherung oder Pflichtsicherheit).
+
+Die Daten können auch unter Zuhilfenahme und Auswertung automatischer Schiffsidentifikationssysteme sowie des Schiffsdatenschreibers erhoben werden. Satz 1 gilt nicht für Schiffe der Bundeswehr.
 
 (2) Die Daten dürfen nur zu dem Zweck verwendet werden, zu dem sie erhoben worden sind. Die Daten dürfen an andere öffentliche Stellen übermittelt werden, wenn dies zur Erfüllung von Aufgaben nach diesem Gesetz oder zur Gefahrenabwehr erforderlich oder durch eine bereichsspezifische Ermächtigungsgrundlage erlaubt ist. Die Daten nach Absatz 1 Satz 1 Nummer 1 bis 10 werden an die Bundespolizei zur Gewährleistung des grenzpolizeilichen Schutzes des Bundesgebietes übermittelt, wobei die Übermittlung der Daten nach Absatz 1 Satz 1 Nummer 5, 8 und 9 nur auf Ersuchen im Einzelfall erfolgt. Soweit ein Land im Einvernehmen mit dem Bund grenzpolizeiliche Aufgaben mit eigenen Kräften wahrnimmt oder die Ausübung solcher Aufgaben auf die Zollverwaltung übertragen worden ist, gilt für diese Stellen Satz 3 entsprechend. Die Identifikationsmerkmale nach Absatz 1 Satz 1 Nummer 1 und die Daten nach Absatz 1 Satz 1 Nummer 6 dürfen auch an Hafenbetriebe, Schiffsmeldedienste und Hafendienstleister oder andere nichtöffentliche Stellen übermittelt werden, wenn dies der Erfüllung von Aufgaben nach diesem Gesetz dient. Satz 1 gilt auch für den Dritten, an den die Daten übermittelt werden. Die Einzelheiten der Datenübermittlung regelt das Bundesministerium für Digitales und Verkehr im Einvernehmen mit dem Bundesministerium des Innern und für Heimat ohne Zustimmung des Bundesrates durch Rechtsverordnung. In der Rechtsverordnung sind die Dritten, an die die Daten übermittelt werden dürfen, näher zu bestimmen.
 
@@ -444,13 +487,21 @@ Von der Internationalen Seeschifffahrts-Organisation oder einer anderen zuständ
 
 (5) Die nach Absatz 2 gespeicherten personenbezogenen Daten dürfen zum Zwecke der
 
-1. Durchführung von Verwaltungsaufgaben a)nach diesem Gesetz oder auf Grund dieses Gesetzes, des Binnenschifffahrtsaufgabengesetzes oder des Seesicherheits-Untersuchungs-Gesetzes erlassener Rechtsvorschriften oderb)auf Grund der Landeswassergesetze oder auf Grund dieser Gesetze erlassener Rechtsverordnungen,einschließlich der Feststellung der Tauglichkeit, Zuverlässigkeit und Befähigung einer Person, an Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes, Polizeidienststellen der Länder, die Dienststellen der Wasser- und Schifffahrtsverwaltungen der Länder, der Bundesstelle für Seeunfalluntersuchung, die mit der Abnahme von Prüfungen in der Seeschifffahrt Beauftragten und die nach § 7 Absatz 1 Beliehenen, nach diesem Gesetz oder auf Grund dieses Gesetzes, des Binnenschifffahrtsaufgabengesetzes oder des Seesicherheits-Untersuchungs-Gesetzes erlassener Rechtsvorschriften oder auf Grund der Landeswassergesetze oder auf Grund dieser Gesetze erlassener Rechtsverordnungen,
+1. Durchführung von Verwaltungsaufgaben
+
+a) nach diesem Gesetz oder auf Grund dieses Gesetzes, des Binnenschifffahrtsaufgabengesetzes oder des Seesicherheits-Untersuchungs-Gesetzes erlassener Rechtsvorschriften oder
+
+b) auf Grund der Landeswassergesetze oder auf Grund dieser Gesetze erlassener Rechtsverordnungen,
+
+einschließlich der Feststellung der Tauglichkeit, Zuverlässigkeit und Befähigung einer Person, an Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes, Polizeidienststellen der Länder, die Dienststellen der Wasser- und Schifffahrtsverwaltungen der Länder, der Bundesstelle für Seeunfalluntersuchung, die mit der Abnahme von Prüfungen in der Seeschifffahrt Beauftragten und die nach § 7 Absatz 1 Beliehenen,
 
 2. Verfolgung von Straftaten, die im Zusammenhang mit dem Schiffsverkehr stehen, an Gerichte, Staatsanwaltschaften, das Bundeskriminalamt als Strafverfolgungsbehörde und die Polizeidienststellen der Länder,
 
 3. Verfolgung von Ordnungswidrigkeiten auf dem Gebiet der Schifffahrt an Gerichte, Staatsanwaltschaften, Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes und die Polizeidienststellen der Länder oder
 
 4. Vollstreckung einer Anordnung über das Ruhen von Fahrerlaubnissen, Patenten, Befähigungszeugnissen und sonstigen Befähigungsnachweisen, ihre Entziehung, ihre Rücknahme, ihren Widerruf oder ihr Ruhen an Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes und die Polizeidienststellen der Länder
+
+übermittelt werden, soweit dies im Einzelfall zur Erfüllung der in den Nummern 1 bis 4 genannten Aufgaben jeweils erforderlich ist.
 
 (6) Die nach Absatz 2 gespeicherten personenbezogenen Daten dürfen an die hierfür zuständigen Stellen der Europäischen Union sowie an internationale Organisationen und andere Staaten, bei denen ein angemessener Datenschutzstandard gewährleistet ist, übermittelt werden, soweit dies im jeweiligen Einzelfall erforderlich ist
 
@@ -459,6 +510,8 @@ Von der Internationalen Seeschifffahrts-Organisation oder einer anderen zuständ
 2. zur Verfolgung von Zuwiderhandlungen gegen Rechtsvorschriften auf dem Gebiet der Schifffahrt oder
 
 3. zur Verfolgung von Straftaten nach Maßgabe der Vorschriften für die internationale Rechtshilfe in Strafsachen.
+
+Der Empfänger ist darauf hinzuweisen, dass die Daten nur zu dem Zweck verwendet werden dürfen, zu dem sie übermittelt worden sind.
 
 (7) Die nach Absatz 2 gespeicherten personenbezogenen Daten sind unverzüglich zu löschen, sobald sie für die Aufgaben nach Absatz 1 nicht mehr erforderlich sind, spätestens jedoch,
 
@@ -494,6 +547,8 @@ Die zuständige Behörde kann für die Überprüfung eines Schiffes unter fremde
 
 3. zuverlässig ist.
 
+Die erforderlichen nautischen und seemännischen Kenntnisse sind durch das erfolgreiche Ablegen einer Prüfung nachzuweisen. Ein zugelassener Kanalsteurer ist verpflichtet, sich fortzubilden.
+
 (2) Das Bundesministerium für Digitales und Verkehr wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates
 
 1. die näheren Anforderungen an die Zulassung zum Kanalsteurer und das Verfahren zu regeln, insbesondere hinsichtlich Rücknahme, Widerruf und Ruhen der Zulassung,
@@ -509,6 +564,8 @@ Die zuständige Behörde kann für die Überprüfung eines Schiffes unter fremde
 6. Vorhaltung, Betrieb und Unterhaltung der für den Kanalsteurerdienst notwendigen Einrichtungen und die sich aus den Nummern 1 bis 5 ergebenden Aufgaben auf eine juristische Person des Privatrechts zu übertragen, die hinreichend Gewähr dafür bietet, die zu übertragenden Aufgaben ordnungsgemäß und auf Dauer wahrzunehmen,
 
 7. Behörden der Wasserstraßen- und Schifffahrtsverwaltung des Bundes als Aufsichtsbehörden zu bestimmen.
+
+Im Falle einer Übertragung nach Satz 1 Nummer 6 unterliegt die beliehene Person bei Maßnahmen und Entscheidungen, die die Gewährleistung der Sicherheit und Leichtigkeit des Schiffsverkehrs berühren, der Fachaufsicht der Aufsichtsbehörden; im Übrigen werden die Aufsichtsbehörden nur rechtsaufsichtlich tätig.
 
 (3) Für die Leistungen der Kanalsteurer auf dem Nord-Ostsee-Kanal werden von demjenigen, der diese Leistungen im eigenen oder fremden Namen veranlasst, Entgelte erhoben. Entgeltschuldner ist auch der Eigentümer des Schiffes. Mehrere Schuldner haften als Gesamtschuldner.
 
@@ -532,13 +589,37 @@ Die zuständige Behörde kann für die Überprüfung eines Schiffes unter fremde
 
 3. einer Rechtsverordnung nach § 7a Absatz 3 Nummer 2, 3 oder 4 oder § 9a Satz 1, auch in Verbindung mit § 9c, oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
 
-4. einem Gebot oder Verbot eines in der Anlage bezeichneten internationalen Übereinkommens in der Seeschifffahrt zuwiderhandelt, das inhaltlich einem in a)Nummer 1a oderb)Nummer 1 oder Nummer 1bbezeichneten Gebot oder Verbot entspricht, soweit eine Rechtsverordnung nach Absatz 4 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, Nummer 1a oder Nummer 1 oder Nummer 1b
+4. einem Gebot oder Verbot eines in der Anlage bezeichneten internationalen Übereinkommens in der Seeschifffahrt zuwiderhandelt, das inhaltlich einem in
 
-5. einem Gebot oder Verbot eines in der Anlage bezeichneten internationalen Übereinkommens in der Seeschifffahrt zuwiderhandelt, das inhaltlich einer Regelung entspricht, zu der die in a)Nummer 2 oderb)Nummer 3genannten Vorschriften ermächtigen, soweit eine Rechtsverordnung nach Absatz 4 für einen bestimmten Bußgeldtatbestand auf diese Bußgeldvorschrift verweist, Nummer 2 oder Nummer 3
+a) Nummer 1a oder
 
-6. einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Union zuwiderhandelt, die inhaltlich einem in a)Nummer 1a oderb)Nummer 1 oder Nummer 1bbezeichneten Gebot oder Verbot entspricht, soweit eine Rechtsverordnung nach Absatz 6 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, oder Nummer 1a oder Nummer 1 oder Nummer 1b
+b) Nummer 1 oder Nummer 1b
 
-7. einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Union zuwiderhandelt, die inhaltlich einer Regelung entspricht, zu der die in a)Nummer 2 oderb)Nummer 3genannten Vorschriften ermächtigen, soweit eine Rechtsverordnung nach Absatz 6 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist. Nummer 2 oder Nummer 3
+bezeichneten Gebot oder Verbot entspricht, soweit eine Rechtsverordnung nach Absatz 4 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
+
+5. einem Gebot oder Verbot eines in der Anlage bezeichneten internationalen Übereinkommens in der Seeschifffahrt zuwiderhandelt, das inhaltlich einer Regelung entspricht, zu der die in
+
+a) Nummer 2 oder
+
+b) Nummer 3
+
+genannten Vorschriften ermächtigen, soweit eine Rechtsverordnung nach Absatz 4 für einen bestimmten Bußgeldtatbestand auf diese Bußgeldvorschrift verweist,
+
+6. einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Union zuwiderhandelt, die inhaltlich einem in
+
+a) Nummer 1a oder
+
+b) Nummer 1 oder Nummer 1b
+
+bezeichneten Gebot oder Verbot entspricht, soweit eine Rechtsverordnung nach Absatz 6 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, oder
+
+7. einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Union zuwiderhandelt, die inhaltlich einer Regelung entspricht, zu der die in
+
+a) Nummer 2 oder
+
+b) Nummer 3
+
+genannten Vorschriften ermächtigen, soweit eine Rechtsverordnung nach Absatz 6 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
 
 (2) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nummer 1a, 2, 4 Buchstabe a, Nummer 5 Buchstabe a, Nummer 6 Buchstabe a und Nummer 7 Buchstabe a mit einer Geldbuße bis zu fünfzigtausend Euro, in den übrigen Fällen mit einer Geldbuße bis zu zehntausend Euro geahndet werden.
 
@@ -557,6 +638,8 @@ Die zuständige Behörde kann für die Überprüfung eines Schiffes unter fremde
 1. Änderungen in umwelt- oder klimaschutzbezogenen internationalen Übereinkommen in der Seeschifffahrt Rechnung zu tragen oder
 
 2. neue umwelt- oder klimaschutzbezogene internationale Übereinkommen in der Seeschifffahrt aufzunehmen,
+
+soweit diese jeweils völkerrechtlich als verbindlich angenommen und auf Grund innerstaatlichen Rechts anzuwenden sind.
 
 (6) Das Bundesministerium für Digitales und Verkehr wird ermächtigt, soweit dies zur Durchsetzung der Rechtsakte der Europäischen Union erforderlich ist, durch Rechtsverordnung ohne Zustimmung des Bundesrates die Tatbestände zu bezeichnen, die als Ordnungswidrigkeit nach Absatz 1 Nummer 6 oder Nummer 7 geahndet werden können.
 
@@ -586,7 +669,17 @@ Die Zuständigkeit des Bundes im Rahmen des § 1 Nummer 2 und des § 9 Absatz 1 
 
 4. das Atomgesetz,
 
-5. die über die Vereinbarung über die Ausübung der schifffahrtspolizeilichen Vollzugsaufgaben erlassenen Gesetze der Länder a)Bremen vom 12. April 1955 (Gesetzblatt der Freien Hansestadt Bremen S. 59),b)Hamburg vom 5. Mai 1956 (Hamburgisches Gesetz- und Verordnungsblatt I S. 83),c)Mecklenburg-Vorpommern vom 12. November 1992 (Gesetz- und Verordnungsblatt für Mecklenburg-Vorpommern S. 660),d)Niedersachsen vom 23. Dezember 1955 (Niedersächsisches Gesetz- und Verordnungsblatt S. 293),e)Schleswig-Holstein vom 15. Juli 1955 (Gesetz- und Verordnungsblatt für Schleswig-Holstein S. 137). Bremen vom 12. April 1955 (Gesetzblatt der Freien Hansestadt Bremen S. 59), Hamburg vom 5. Mai 1956 (Hamburgisches Gesetz- und Verordnungsblatt I S. 83), Mecklenburg-Vorpommern vom 12. November 1992 (Gesetz- und Verordnungsblatt für Mecklenburg-Vorpommern S. 660), Niedersachsen vom 23. Dezember 1955 (Niedersächsisches Gesetz- und Verordnungsblatt S. 293), Schleswig-Holstein vom 15. Juli 1955 (Gesetz- und Verordnungsblatt für Schleswig-Holstein S. 137).
+5. die über die Vereinbarung über die Ausübung der schifffahrtspolizeilichen Vollzugsaufgaben erlassenen Gesetze der Länder
+
+a) Bremen vom 12. April 1955 (Gesetzblatt der Freien Hansestadt Bremen S. 59),
+
+b) Hamburg vom 5. Mai 1956 (Hamburgisches Gesetz- und Verordnungsblatt I S. 83),
+
+c) Mecklenburg-Vorpommern vom 12. November 1992 (Gesetz- und Verordnungsblatt für Mecklenburg-Vorpommern S. 660),
+
+d) Niedersachsen vom 23. Dezember 1955 (Niedersächsisches Gesetz- und Verordnungsblatt S. 293),
+
+e) Schleswig-Holstein vom 15. Juli 1955 (Gesetz- und Verordnungsblatt für Schleswig-Holstein S. 137).
 
 (2) Unberührt bleiben Aufgaben auf dem Gebiet der Seeschifffahrt, die dem Bund durch frühere Rechtsvorschriften übertragen worden sind.
 
@@ -609,6 +702,10 @@ Das Bundesministerium für Digitales und Verkehr kann durch allgemeine Verwaltun
 ### § 23 — (Inkrafttreten, Außerkrafttreten)
 
 ### Anlage — (zu § 15 Absatz 1 Nummer 4 und 5, Absatz 4 und 5)
+
+(Fundstelle: BGBl. I 2016, 1503; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Internationale Übereinkommen
 
 1. Internationales Übereinkommen von 2001 über die Beschränkung des Einsatzes schädlicher Bewuchsschutzsysteme auf Schiffen vom 5. Oktober 2001 (AFS-Übereinkommen) (BGBl. 2024 II Nr. 37),
 

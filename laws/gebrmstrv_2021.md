@@ -3,6 +3,7 @@
 **Abkürzung:** GebrMstrV 2021
 **Ausfertigungsdatum:** 2020-11-17
 **Stand:** Geändert durch Art. 2 Abs. 93 V v. 18.1.2022 I 39
+**Hinweis:** Ersetzt V 7110-3-90 v. 12.2.1988 I 151 (GebrMstrV)
 
 ---
 
@@ -18,7 +19,29 @@ Diese Verordnung regelt das Meisterprüfungsberufsbild sowie die in der Prüfung
 
 In den Teilen I und II der Meisterprüfung im Gebäudereiniger-Handwerk hat der Prüfling den Teil seiner beruflichen Handlungskompetenz nachzuweisen, der sich auf Tätigkeiten seines Gewerbes und die erforderlichen fachtheoretischen Kenntnisse bezieht. Grundlage dafür sind folgende Fertigkeiten und Kenntnisse:
 
-1. einen Gebäudereiniger-Betrieb führen und organisieren und dabei technische, kaufmännische und personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung a)der Kostenstrukturen,b)der Wettbewerbssituation,c)der betrieblichen Aus- und Weiterbildung,d)der Betriebsorganisation,e)des Qualitätsmanagements,f)des Arbeitsschutzrechtes,g)des Datenschutzes,h)der Datenverarbeitung,i)des Umweltschutzes,j)der Ressourceneffizienz undk)technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien, der Kostenstrukturen, der Wettbewerbssituation, der betrieblichen Aus- und Weiterbildung, der Betriebsorganisation, des Qualitätsmanagements, des Arbeitsschutzrechtes, des Datenschutzes, der Datenverarbeitung, des Umweltschutzes, der Ressourceneffizienz und technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
+1. einen Gebäudereiniger-Betrieb führen und organisieren und dabei technische, kaufmännische und personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung
+
+a) der Kostenstrukturen,
+
+b) der Wettbewerbssituation,
+
+c) der betrieblichen Aus- und Weiterbildung,
+
+d) der Betriebsorganisation,
+
+e) des Qualitätsmanagements,
+
+f) des Arbeitsschutzrechtes,
+
+g) des Datenschutzes,
+
+h) der Datenverarbeitung,
+
+i) des Umweltschutzes,
+
+j) der Ressourceneffizienz und
+
+k) technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
 
 2. Konzepte für Betriebsstätten einschließlich Betriebs- und Lagerausstattung sowie für logistische Geschäfts- und Arbeitsprozesse entwickeln und umsetzen,
 
@@ -26,9 +49,33 @@ In den Teilen I und II der Meisterprüfung im Gebäudereiniger-Handwerk hat der 
 
 4. Geschäfts- und Arbeitsprozesse zur Leistungserbringung planen, organisieren und überwachen,
 
-5. Leistungen erbringen, insbesondere a)Reinigungs-, Pflege-, Hygiene- und Wiederaufbereitungsmaßnahmen an Außenanlagen, Denkmälern sowie an und in Gebäuden, Gebäudeteilen, Verkehrsmitteln und Gegenständen objektbezogen planen, durchführen sowie die Ausführung der Arbeiten bewerten,b)den Einsatz von Oberflächenbehandlungsmitteln zur Reinigung, Pflege, Konservierung und Aufbereitung von Oberflächen planen und überwachen sowiec)Maßnahmen vor und nach einer Schädlingsbekämpfung durchführen sowie die Ausführung der Arbeiten bewerten, Reinigungs-, Pflege-, Hygiene- und Wiederaufbereitungsmaßnahmen an Außenanlagen, Denkmälern sowie an und in Gebäuden, Gebäudeteilen, Verkehrsmitteln und Gegenständen objektbezogen planen, durchführen sowie die Ausführung der Arbeiten bewerten, den Einsatz von Oberflächenbehandlungsmitteln zur Reinigung, Pflege, Konservierung und Aufbereitung von Oberflächen planen und überwachen sowie Maßnahmen vor und nach einer Schädlingsbekämpfung durchführen sowie die Ausführung der Arbeiten bewerten,
+5. Leistungen erbringen, insbesondere
 
-6. technische, organisatorische und rechtliche Gesichtspunkte bei der Leistungserbringung berücksichtigen, insbesondere a)die unterschiedlichen Reinigungsarten, -verfahren und -methoden,b)die Beschaffenheit der Oberflächen, der Untergründe sowie die Art und den Grad der Verschmutzung sowiec)die objektspezifischen Eigenschaften und die Voraussetzungen für den Einsatz von Höhenzugangstechniken,d)die objektspezifischen Vorgaben des Auftraggebers sowie allgemeine und spezifische Hygieneanforderungen,e)außergewöhnliche Anforderungen, insbesondere im Rahmen von Umwelt-, Natur- und Gesundheitsnotlagen,f)die berufsbezogenen Rechtsvorschriften und technischen Normen sowie die Vorschriften des Denkmalschutzes,g)die allgemein anerkannten Regeln der Technik,h)das benötigte Personal, die Reinigungsgeräte, -maschinen und -anlagen sowie Materialien undi)die Möglichkeiten zum Einsatz von Auszubildenden, die unterschiedlichen Reinigungsarten, -verfahren und -methoden, die Beschaffenheit der Oberflächen, der Untergründe sowie die Art und den Grad der Verschmutzung sowie die objektspezifischen Eigenschaften und die Voraussetzungen für den Einsatz von Höhenzugangstechniken, die objektspezifischen Vorgaben des Auftraggebers sowie allgemeine und spezifische Hygieneanforderungen, außergewöhnliche Anforderungen, insbesondere im Rahmen von Umwelt-, Natur- und Gesundheitsnotlagen, die berufsbezogenen Rechtsvorschriften und technischen Normen sowie die Vorschriften des Denkmalschutzes, die allgemein anerkannten Regeln der Technik, das benötigte Personal, die Reinigungsgeräte, -maschinen und -anlagen sowie Materialien und die Möglichkeiten zum Einsatz von Auszubildenden,
+a) Reinigungs-, Pflege-, Hygiene- und Wiederaufbereitungsmaßnahmen an Außenanlagen, Denkmälern sowie an und in Gebäuden, Gebäudeteilen, Verkehrsmitteln und Gegenständen objektbezogen planen, durchführen sowie die Ausführung der Arbeiten bewerten,
+
+b) den Einsatz von Oberflächenbehandlungsmitteln zur Reinigung, Pflege, Konservierung und Aufbereitung von Oberflächen planen und überwachen sowie
+
+c) Maßnahmen vor und nach einer Schädlingsbekämpfung durchführen sowie die Ausführung der Arbeiten bewerten,
+
+6. technische, organisatorische und rechtliche Gesichtspunkte bei der Leistungserbringung berücksichtigen, insbesondere
+
+a) die unterschiedlichen Reinigungsarten, -verfahren und -methoden,
+
+b) die Beschaffenheit der Oberflächen, der Untergründe sowie die Art und den Grad der Verschmutzung sowie
+
+c) die objektspezifischen Eigenschaften und die Voraussetzungen für den Einsatz von Höhenzugangstechniken,
+
+d) die objektspezifischen Vorgaben des Auftraggebers sowie allgemeine und spezifische Hygieneanforderungen,
+
+e) außergewöhnliche Anforderungen, insbesondere im Rahmen von Umwelt-, Natur- und Gesundheitsnotlagen,
+
+f) die berufsbezogenen Rechtsvorschriften und technischen Normen sowie die Vorschriften des Denkmalschutzes,
+
+g) die allgemein anerkannten Regeln der Technik,
+
+h) das benötigte Personal, die Reinigungsgeräte, -maschinen und -anlagen sowie Materialien und
+
+i) die Möglichkeiten zum Einsatz von Auszubildenden,
 
 7. Schädlingsbefall erkennen, Maßnahmen zum Feststellen eines Schädlingsbefalls nach Art und Menge der Schädlinge durch Begehungen oder durch digitale Überwachung (Schädlingsmonitoring) vor einer Schädlingsbekämpfung festlegen und planen sowie dem Kunden Möglichkeiten zur Prophylaxe vorschlagen,
 
@@ -65,6 +112,8 @@ In den Teilen I und II der Meisterprüfung im Gebäudereiniger-Handwerk hat der 
 1. eine Bauschlussreinigung oder eine Grundreinigung eines Gebäudes oder Gebäudeteils oder eines Verkehrsmittels, die mindestens vier verschiedene Oberflächenarten aufweisen, planen, durchführen, kontrollieren und dokumentieren oder
 
 2. eine Grundreinigung einer Fassade, die aus mindestens zwei unterschiedlichen Oberflächen besteht, einschließlich konservierender Maßnahmen planen, durchführen, kontrollieren und dokumentieren sowie dabei Höhenzugangstechnik einsetzen.
+
+Bei der Durchführung des Meisterprüfungsprojekts sind eine Objektbeschreibung, eine Aufmaßskizze, eine Leistungsbeschreibung, eine Mängelliste, eine Gefährdungsanalyse, eine Bedarfsplanung und eine Kalkulation zu erstellen. Dabei sind vorhandene Mängel oder Schäden an den zu bearbeitenden Oberflächen oder Untergründen zu dokumentieren. Oberflächenbehandlungs- und Reinigungsverfahren sind unter Berücksichtigung der Beschaffenheit der Oberflächen und Untergründe, einzusetzender Reinigungsmittel, ökologischer und toxikologischer Gefährdungen auszuwählen und durchzuführen.
 
 (3) Die Anforderungen an das Meisterprüfungsprojekt im Einzelnen werden vom Meisterprüfungsausschuss festgelegt. Der Meisterprüfungsausschuss soll dabei Vorschläge des Prüflings berücksichtigen.
 
@@ -106,9 +155,21 @@ In den Teilen I und II der Meisterprüfung im Gebäudereiniger-Handwerk hat der 
 
 3. eine Desinfektionsmaßnahme durchführen,
 
-4. reinigen und pflegen von einem Teil oder mehreren Teilen oder der Gesamtheit a)einer Außenanlage,b)einer Fassade oderc)einer Industrieanlage und einer Außenanlage, einer Fassade oder einer Industrieanlage und
+4. reinigen und pflegen von einem Teil oder mehreren Teilen oder der Gesamtheit
 
-5. reinigen von einem Teil oder mehreren Teilen oder der Gesamtheit a)eines Verkehrsmittels oderb)einer Verkehrsleiteinrichtung. eines Verkehrsmittels oder einer Verkehrsleiteinrichtung.
+a) einer Außenanlage,
+
+b) einer Fassade oder
+
+c) einer Industrieanlage und
+
+5. reinigen von einem Teil oder mehreren Teilen oder der Gesamtheit
+
+a) eines Verkehrsmittels oder
+
+b) einer Verkehrsleiteinrichtung.
+
+Bei der Aufgabenstellung sind Arbeiten zu wählen, die nicht Gegenstand des Meisterprüfungsprojekts waren.
 
 (3) Für die Bearbeitung der Situationsaufgabe stehen dem Prüfling vier Stunden zur Verfügung.
 
@@ -146,11 +207,41 @@ In den Teilen I und II der Meisterprüfung im Gebäudereiniger-Handwerk hat der 
 
 (2) Das Handlungsfeld „Anforderungen von Kunden eines Gebäudereiniger-Betriebs analysieren, Lösungen erarbeiten und anbieten“ besteht aus folgenden Qualifikationen:
 
-1. Kundenwünsche und die Rahmenbedingungen zu deren Erfüllung analysieren und bewerten und daraus Anforderungen ableiten, hierzu zählen insbesondere: a)Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, insbesondere unter Berücksichtigung von Faktoren für eine zielorientierte Gesprächsführung,b)Ausschreibungen öffentlicher oder privater Auftraggeber analysieren und bewerten,c)Messverfahren zur Feststellung der Rahmenbedingungen erläutern, auswählen und Auswahl begründen sowie Ergebnisse bewerten, daraus Anforderungen für die Umsetzung ableiten,d)fehlerhafte Leistungen oder Vorleistungen erkennen und dokumentieren sowiee)Arten und Eigenschaften von Oberflächen sowie deren Verschmutzung beurteilen und Schädlingsbefall erkennen und bewerten sowie Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, insbesondere unter Berücksichtigung von Faktoren für eine zielorientierte Gesprächsführung, Ausschreibungen öffentlicher oder privater Auftraggeber analysieren und bewerten, Messverfahren zur Feststellung der Rahmenbedingungen erläutern, auswählen und Auswahl begründen sowie Ergebnisse bewerten, daraus Anforderungen für die Umsetzung ableiten, fehlerhafte Leistungen oder Vorleistungen erkennen und dokumentieren sowie Arten und Eigenschaften von Oberflächen sowie deren Verschmutzung beurteilen und Schädlingsbefall erkennen und bewerten sowie
+1. Kundenwünsche und die Rahmenbedingungen zu deren Erfüllung analysieren und bewerten und daraus Anforderungen ableiten, hierzu zählen insbesondere:
 
-2. Lösungsmöglichkeiten entwickeln, erläutern und begründen, hierzu zählen insbesondere: a)Möglichkeiten und Notwendigkeiten des Einsatzes von Personal, Reinigungs- und Behandlungsmitteln, sonstigen Materialien, Maschinen, Geräten, Reinigungstechniken und -verfahren sowie Höhenzugangstechniken unter Berücksichtigung der baulichen Gegebenheiten und rechtlichen Voraussetzungen darstellen, erläutern und begründen,b)Sicherheits-, Gesundheits- und Haftungsrisiken bewerten und daraus Folgen ableiten,c)Leistungsbeschreibungen und -verzeichnisse, Skizzen und Pläne unter Berücksichtigung von Kundenanforderungen und behördlichen Vorgaben erstellen, bewerten und korrigieren,d)Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, darauf aufbauend Ausschreibungen erstellen sowie Angebote auf Ausschreibungen bewerten unde)Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen sowie Kostengesichtspunkte erläutern und abwägen und anschließend eine Lösung auswählen sowie diese Auswahl begründen und Möglichkeiten und Notwendigkeiten des Einsatzes von Personal, Reinigungs- und Behandlungsmitteln, sonstigen Materialien, Maschinen, Geräten, Reinigungstechniken und -verfahren sowie Höhenzugangstechniken unter Berücksichtigung der baulichen Gegebenheiten und rechtlichen Voraussetzungen darstellen, erläutern und begründen, Sicherheits-, Gesundheits- und Haftungsrisiken bewerten und daraus Folgen ableiten, Leistungsbeschreibungen und -verzeichnisse, Skizzen und Pläne unter Berücksichtigung von Kundenanforderungen und behördlichen Vorgaben erstellen, bewerten und korrigieren, Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, darauf aufbauend Ausschreibungen erstellen sowie Angebote auf Ausschreibungen bewerten und Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen sowie Kostengesichtspunkte erläutern und abwägen und anschließend eine Lösung auswählen sowie diese Auswahl begründen und
+a) Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, insbesondere unter Berücksichtigung von Faktoren für eine zielorientierte Gesprächsführung,
 
-3. Angebote kalkulieren, erstellen und erläutern sowie Leistungen vereinbaren, hierzu zählen insbesondere: a)Personal-, Material- und Geräteaufwand auf der Grundlage der Planungen kalkulieren,b)auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Preise kalkulieren,c)Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen,d)Angebotsunterlagen vorbereiten, Angebote erstellen unde)Angebotspositionen und Vertragsbedingungen gegenüber Kunden erläutern und begründen sowie Leistungen vereinbaren. Personal-, Material- und Geräteaufwand auf der Grundlage der Planungen kalkulieren, auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Preise kalkulieren, Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen, Angebotsunterlagen vorbereiten, Angebote erstellen und Angebotspositionen und Vertragsbedingungen gegenüber Kunden erläutern und begründen sowie Leistungen vereinbaren.
+b) Ausschreibungen öffentlicher oder privater Auftraggeber analysieren und bewerten,
+
+c) Messverfahren zur Feststellung der Rahmenbedingungen erläutern, auswählen und Auswahl begründen sowie Ergebnisse bewerten, daraus Anforderungen für die Umsetzung ableiten,
+
+d) fehlerhafte Leistungen oder Vorleistungen erkennen und dokumentieren sowie
+
+e) Arten und Eigenschaften von Oberflächen sowie deren Verschmutzung beurteilen und Schädlingsbefall erkennen und bewerten sowie
+
+2. Lösungsmöglichkeiten entwickeln, erläutern und begründen, hierzu zählen insbesondere:
+
+a) Möglichkeiten und Notwendigkeiten des Einsatzes von Personal, Reinigungs- und Behandlungsmitteln, sonstigen Materialien, Maschinen, Geräten, Reinigungstechniken und -verfahren sowie Höhenzugangstechniken unter Berücksichtigung der baulichen Gegebenheiten und rechtlichen Voraussetzungen darstellen, erläutern und begründen,
+
+b) Sicherheits-, Gesundheits- und Haftungsrisiken bewerten und daraus Folgen ableiten,
+
+c) Leistungsbeschreibungen und -verzeichnisse, Skizzen und Pläne unter Berücksichtigung von Kundenanforderungen und behördlichen Vorgaben erstellen, bewerten und korrigieren,
+
+d) Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, darauf aufbauend Ausschreibungen erstellen sowie Angebote auf Ausschreibungen bewerten und
+
+e) Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen sowie Kostengesichtspunkte erläutern und abwägen und anschließend eine Lösung auswählen sowie diese Auswahl begründen und
+
+3. Angebote kalkulieren, erstellen und erläutern sowie Leistungen vereinbaren, hierzu zählen insbesondere:
+
+a) Personal-, Material- und Geräteaufwand auf der Grundlage der Planungen kalkulieren,
+
+b) auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Preise kalkulieren,
+
+c) Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen,
+
+d) Angebotsunterlagen vorbereiten, Angebote erstellen und
+
+e) Angebotspositionen und Vertragsbedingungen gegenüber Kunden erläutern und begründen sowie Leistungen vereinbaren.
 
 ### § 10 — Handlungsfeld „Leistungen eines Gebäudereiniger-Betriebs erbringen, kontrollieren und übergeben“
 
@@ -158,27 +249,107 @@ In den Teilen I und II der Meisterprüfung im Gebäudereiniger-Handwerk hat der 
 
 (2) Das Handlungsfeld „Leistungen eines Gebäudereiniger-Betriebs erbringen, kontrollieren und übergeben“ besteht aus folgenden Qualifikationen:
 
-1. das Erbringen der Leistungen vorbereiten, hierzu zählen insbesondere: a)Methoden der Arbeitsplanung und -organisation unter Berücksichtigung arbeitsrechtlicher Vorschriften und Vorschriften zur Unfallverhütung erläutern, auswählen und Auswahl begründen, dabei unter Berücksichtigung einzusetzender Behandlungsverfahren und -methoden den Einsatz von Personal, Material, Geräten und Maschinen planen,b)mögliche Störungen, auch in der Zusammenarbeit mit anderen Gewerken, vorhersehen und Auswirkungen bewerten sowie Lösungen entwickeln,c)Handhabungshinweise und Produktinformationen für Geräte, Maschinen und Reinigungs- und Behandlungsmittel leistungsbezogen auswerten und erläutern undd)Arbeitspläne, Schadensprotokolle, Materiallisten und Gefährdungsanalysen unter Berücksichtigung der Gegebenheiten beim Kunden erarbeiten und bewerten, Methoden der Arbeitsplanung und -organisation unter Berücksichtigung arbeitsrechtlicher Vorschriften und Vorschriften zur Unfallverhütung erläutern, auswählen und Auswahl begründen, dabei unter Berücksichtigung einzusetzender Behandlungsverfahren und -methoden den Einsatz von Personal, Material, Geräten und Maschinen planen, mögliche Störungen, auch in der Zusammenarbeit mit anderen Gewerken, vorhersehen und Auswirkungen bewerten sowie Lösungen entwickeln, Handhabungshinweise und Produktinformationen für Geräte, Maschinen und Reinigungs- und Behandlungsmittel leistungsbezogen auswerten und erläutern und Arbeitspläne, Schadensprotokolle, Materiallisten und Gefährdungsanalysen unter Berücksichtigung der Gegebenheiten beim Kunden erarbeiten und bewerten,
+1. das Erbringen der Leistungen vorbereiten, hierzu zählen insbesondere:
 
-2. die Leistungen erbringen, hierzu zählen insbesondere: a)berufsbezogene Rechtsvorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden und beurteilen,b)Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern und daraus Folgen ableiten,c)Fehler und Mängel bei dem Erbringen der Leistungen erläutern sowie Maßnahmen zur Beseitigung ableiten,d)Vorgehensweise zum Erbringen von Leistungen unter Berücksichtigung geeigneter Maßnahmen zur Reinigung, Pflege, Aufbereitung und Hygiene erläutern und begründen sowiee)Verfahren zum Schädlingsmonitoring vor einer Schädlingsbekämpfung und zur Dekontamination nach einer Schädlingsbekämpfung erläutern, bewerten und auswählen sowie berufsbezogene Rechtsvorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden und beurteilen, Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern und daraus Folgen ableiten, Fehler und Mängel bei dem Erbringen der Leistungen erläutern sowie Maßnahmen zur Beseitigung ableiten, Vorgehensweise zum Erbringen von Leistungen unter Berücksichtigung geeigneter Maßnahmen zur Reinigung, Pflege, Aufbereitung und Hygiene erläutern und begründen sowie Verfahren zum Schädlingsmonitoring vor einer Schädlingsbekämpfung und zur Dekontamination nach einer Schädlingsbekämpfung erläutern, bewerten und auswählen sowie
+a) Methoden der Arbeitsplanung und -organisation unter Berücksichtigung arbeitsrechtlicher Vorschriften und Vorschriften zur Unfallverhütung erläutern, auswählen und Auswahl begründen, dabei unter Berücksichtigung einzusetzender Behandlungsverfahren und -methoden den Einsatz von Personal, Material, Geräten und Maschinen planen,
 
-3. die Leistungen kontrollieren, dokumentieren und abrechnen sowie das gereinigte Objekt ordnungsgemäß zu übergeben, hierzu zählen insbesondere: a)Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern,b)Leistungen dokumentieren,c)Prüfergebnisse dokumentieren und bewerten,d)Vorgehensweise zur Übergabe des gereinigten Objekts erläutern und Kunden über Handhabung, Pflege und Werterhalt des gereinigten Objekts informieren,e)Leistungen abrechnen,f)auftragsbezogene Nachkalkulationen durchführen und daraus Folgen ableiten sowieg)Möglichkeiten der Herstellung von Kundenzufriedenheit und Kundenbindung erläutern und beurteilen. Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern, Leistungen dokumentieren, Prüfergebnisse dokumentieren und bewerten, Vorgehensweise zur Übergabe des gereinigten Objekts erläutern und Kunden über Handhabung, Pflege und Werterhalt des gereinigten Objekts informieren, Leistungen abrechnen, auftragsbezogene Nachkalkulationen durchführen und daraus Folgen ableiten sowie Möglichkeiten der Herstellung von Kundenzufriedenheit und Kundenbindung erläutern und beurteilen.
+b) mögliche Störungen, auch in der Zusammenarbeit mit anderen Gewerken, vorhersehen und Auswirkungen bewerten sowie Lösungen entwickeln,
+
+c) Handhabungshinweise und Produktinformationen für Geräte, Maschinen und Reinigungs- und Behandlungsmittel leistungsbezogen auswerten und erläutern und
+
+d) Arbeitspläne, Schadensprotokolle, Materiallisten und Gefährdungsanalysen unter Berücksichtigung der Gegebenheiten beim Kunden erarbeiten und bewerten,
+
+2. die Leistungen erbringen, hierzu zählen insbesondere:
+
+a) berufsbezogene Rechtsvorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden und beurteilen,
+
+b) Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern und daraus Folgen ableiten,
+
+c) Fehler und Mängel bei dem Erbringen der Leistungen erläutern sowie Maßnahmen zur Beseitigung ableiten,
+
+d) Vorgehensweise zum Erbringen von Leistungen unter Berücksichtigung geeigneter Maßnahmen zur Reinigung, Pflege, Aufbereitung und Hygiene erläutern und begründen sowie
+
+e) Verfahren zum Schädlingsmonitoring vor einer Schädlingsbekämpfung und zur Dekontamination nach einer Schädlingsbekämpfung erläutern, bewerten und auswählen sowie
+
+3. die Leistungen kontrollieren, dokumentieren und abrechnen sowie das gereinigte Objekt ordnungsgemäß zu übergeben, hierzu zählen insbesondere:
+
+a) Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern,
+
+b) Leistungen dokumentieren,
+
+c) Prüfergebnisse dokumentieren und bewerten,
+
+d) Vorgehensweise zur Übergabe des gereinigten Objekts erläutern und Kunden über Handhabung, Pflege und Werterhalt des gereinigten Objekts informieren,
+
+e) Leistungen abrechnen,
+
+f) auftragsbezogene Nachkalkulationen durchführen und daraus Folgen ableiten sowie
+
+g) Möglichkeiten der Herstellung von Kundenzufriedenheit und Kundenbindung erläutern und beurteilen.
 
 ### § 11 — Handlungsfeld „Einen Gebäudereiniger-Betrieb führen und organisieren“
 
 (1) Im Handlungsfeld „Einen Gebäudereiniger-Betrieb führen und organisieren“ hat der Prüfling nachzuweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und der Betriebsorganisation in einem Gebäudereiniger-Betrieb unter Berücksichtigung der Rechtsvorschriften, auch unter Anwendung von Informations- und Kommunikationstechnologien, wahrzunehmen. Dabei hat er den Nutzen zwischenbetrieblicher Kooperationen, insbesondere den Nutzen gewerbeübergreifender Zusammenarbeit, zu prüfen und zu bewerten. Bei der jeweiligen Aufgabenstellung sollen mehrere der in Absatz 2 genannten Qualifikationen verknüpft werden.
 
-(2) Das Handlungsfeld „Einen Gebäudereiniger-
+(2) Das Handlungsfeld „Einen Gebäudereiniger-Betrieb führen und organisieren“ besteht aus folgenden Qualifikationen:
 
-1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen, hierzu zählen insbesondere: a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)betriebliche Kostenstrukturen überprüfen,c)betriebliche Kennzahlen ermitteln und vergleichen,d)Maßnahmen zur Effizienzsteigerung ableiten unde)Stundenverrechnungssätze anhand vorgegebener Parameter berechnen, betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, betriebliche Kostenstrukturen überprüfen, betriebliche Kennzahlen ermitteln und vergleichen, Maßnahmen zur Effizienzsteigerung ableiten und Stundenverrechnungssätze anhand vorgegebener Parameter berechnen,
+1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen, hierzu zählen insbesondere:
 
-2. Marketingmaßnahmen zur Kundengewinnung und -pflege erarbeiten, hierzu zählen insbesondere: a)Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,b)Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und -pflege entwickeln,c)Informationen zum Leistungsspektrum des Betriebs erstellen undd)informations- und kommunikationsgestützte Vertriebswege ermitteln und bewerten, Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen, Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und -pflege entwickeln, Informationen zum Leistungsspektrum des Betriebs erstellen und informations- und kommunikationsgestützte Vertriebswege ermitteln und bewerten,
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
 
-3. betriebliches Qualitätsmanagement entwickeln, hierzu zählen insbesondere: a)Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,b)Qualitätsmanagementsysteme unterscheiden und beurteilen,c)Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen,d)Maßnahmen zur fortlaufenden Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten und Maßnahmen zur Fehlervermeidung entwickeln und dokumentieren sowie Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen, Qualitätsmanagementsysteme unterscheiden und beurteilen, Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen, Maßnahmen zur fortlaufenden Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten und Maßnahmen zur Fehlervermeidung entwickeln und dokumentieren sowie
+b) betriebliche Kostenstrukturen überprüfen,
 
-4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen, hierzu zählen insbesondere: a)Einsatz von Personal disponieren,b)Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,c)Methoden zur Anleitung von Personal erläutern,d)Qualifikationsbedarfe ermitteln unde)Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Gebäudereiniger-Handwerk, planen und Einsatz von Personal disponieren, Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren, Methoden zur Anleitung von Personal erläutern, Qualifikationsbedarfe ermitteln und Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Gebäudereiniger-Handwerk, planen und
+c) betriebliche Kennzahlen ermitteln und vergleichen,
 
-5. Betriebs- und Lagerausstattung sowie Abläufe planen, hierzu zählen insbesondere: a)Durchführung einer Gefährdungsbeurteilung unter Berücksichtigung arbeitsrechtlicher Vorschriften und Vorschriften zur Unfallverhütung erläutern,b)die Ausstattung des Lagers und der Fahrzeuge, der Lagerung von Oberflächenbehandlungsmitteln und Gefahrstoffen unter Berücksichtigung der Ergebnisse der Gefährdungsbeurteilung nach Buchstabe a planen und begründen,c)Maßnahmen, insbesondere zur Unfallverhütung, zum Arbeitsschutz, zur Lagerung von Oberflächenbehandlungsmitteln und Gefahrstoffen unter Berücksichtigung der Ergebnisse der Gefährdungsbeurteilung nach Buchstabe a, der Ressourceneffizienz sowie des Umweltschutzes planen und begründen,d)Instandhaltung von Reinigungsgeräten, -maschinen und -anlagen planen,e)Betriebsabläufe planen und verbessern, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material und Fahrzeugen, Reinigungsgeräten, -maschinen und -anlagen sowief)Betriebs-, Lager- und Fahrzeugausstattung unter Berücksichtigung logistischer Gesichtspunkte planen. Durchführung einer Gefährdungsbeurteilung unter Berücksichtigung arbeitsrechtlicher Vorschriften und Vorschriften zur Unfallverhütung erläutern, die Ausstattung des Lagers und der Fahrzeuge, der Lagerung von Oberflächenbehandlungsmitteln und Gefahrstoffen unter Berücksichtigung der Ergebnisse der Gefährdungsbeurteilung nach Buchstabe a planen und begründen, Maßnahmen, insbesondere zur Unfallverhütung, zum Arbeitsschutz, zur Lagerung von Oberflächenbehandlungsmitteln und Gefahrstoffen unter Berücksichtigung der Ergebnisse der Gefährdungsbeurteilung nach Buchstabe a, der Ressourceneffizienz sowie des Umweltschutzes planen und begründen, Instandhaltung von Reinigungsgeräten, -maschinen und -anlagen planen, Betriebsabläufe planen und verbessern, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material und Fahrzeugen, Reinigungsgeräten, -maschinen und -anlagen sowie Betriebs-, Lager- und Fahrzeugausstattung unter Berücksichtigung logistischer Gesichtspunkte planen.
+d) Maßnahmen zur Effizienzsteigerung ableiten und
+
+e) Stundenverrechnungssätze anhand vorgegebener Parameter berechnen,
+
+2. Marketingmaßnahmen zur Kundengewinnung und -pflege erarbeiten, hierzu zählen insbesondere:
+
+a) Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,
+
+b) Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und -pflege entwickeln,
+
+c) Informationen zum Leistungsspektrum des Betriebs erstellen und
+
+d) informations- und kommunikationsgestützte Vertriebswege ermitteln und bewerten,
+
+3. betriebliches Qualitätsmanagement entwickeln, hierzu zählen insbesondere:
+
+a) Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,
+
+b) Qualitätsmanagementsysteme unterscheiden und beurteilen,
+
+c) Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen,
+
+d) Maßnahmen zur fortlaufenden Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten und Maßnahmen zur Fehlervermeidung entwickeln und dokumentieren sowie
+
+4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen, hierzu zählen insbesondere:
+
+a) Einsatz von Personal disponieren,
+
+b) Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,
+
+c) Methoden zur Anleitung von Personal erläutern,
+
+d) Qualifikationsbedarfe ermitteln und
+
+e) Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Gebäudereiniger-Handwerk, planen und
+
+5. Betriebs- und Lagerausstattung sowie Abläufe planen, hierzu zählen insbesondere:
+
+a) Durchführung einer Gefährdungsbeurteilung unter Berücksichtigung arbeitsrechtlicher Vorschriften und Vorschriften zur Unfallverhütung erläutern,
+
+b) die Ausstattung des Lagers und der Fahrzeuge, der Lagerung von Oberflächenbehandlungsmitteln und Gefahrstoffen unter Berücksichtigung der Ergebnisse der Gefährdungsbeurteilung nach Buchstabe a planen und begründen,
+
+c) Maßnahmen, insbesondere zur Unfallverhütung, zum Arbeitsschutz, zur Lagerung von Oberflächenbehandlungsmitteln und Gefahrstoffen unter Berücksichtigung der Ergebnisse der Gefährdungsbeurteilung nach Buchstabe a, der Ressourceneffizienz sowie des Umweltschutzes planen und begründen,
+
+d) Instandhaltung von Reinigungsgeräten, -maschinen und -anlagen planen,
+
+e) Betriebsabläufe planen und verbessern, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material und Fahrzeugen, Reinigungsgeräten, -maschinen und -anlagen sowie
+
+f) Betriebs-, Lager- und Fahrzeugausstattung unter Berücksichtigung logistischer Gesichtspunkte planen.
 
 ### § 12 — Gewichtung; Bestehen der Prüfung in Teil II
 

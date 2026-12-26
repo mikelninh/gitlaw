@@ -29,7 +29,9 @@ Die Zuständigkeitsübertragungen schließen deren europäische und internationa
 
 ### IV.
 
-### V.
+Dem Bundeskanzleramt werden aus dem Geschäftsbereich des Bundesministeriums des Innern, für Bau und Heimat die Zuständigkeiten für die IT-Steuerung des Bundes, für die Geschäftsstelle IT-Rat sowie für die Gemeinsame IT des Bundes übertragen.
+
+### V. — (Änderungsvorschrift)
 
 ### VI.
 
@@ -38,3 +40,5 @@ Die Einzelheiten des Übergangs werden zwischen den beteiligten Mitgliedern der 
 Der Übergang der Zuständigkeiten unter Ziffer III.1. entspricht dabei im Mengengerüst der Vereinbarung vom 22. Mai 2014 zwischen dem Bundesministerium für Umwelt, Naturschutz, Bau und Reaktorsicherheit und dem Bundesministerium für Verkehr und digitale Infrastruktur zur Umsetzung des Organisationserlasses der Bundeskanzlerin vom 17. Dezember 2013.
 
 ### Schlussformel
+
+Die Bundeskanzlerin

@@ -2,7 +2,8 @@
 
 **Abkürzung:** EZulV 1976
 **Ausfertigungsdatum:** 1976-04-26
-**Stand:** Neugefasst durch Bek. v. 3.12.1998 I 3497;
+**Stand:** zuletzt geändert durch Art. 23 G v. 22.12.2023 I Nr. 414
+**Hinweis:** Neugefasst durch Bek. v. 3.12.1998 I 3497;
 
 ---
 
@@ -50,7 +51,9 @@ Bei Teilzeitbeschäftigung verringern sich die in § 3 Absatz 1 und 3 Satz 2 sow
 
 1. an Sonntagen und gesetzlichen Wochenfeiertagen, an den Samstagen vor Ostern und Pfingsten nach 12.00 Uhr sowie am 24. und 31. Dezember jeden Jahres nach 12.00 Uhr, wenn diese Tage nicht auf einen Sonntag fallen, 6,31 Euro je Stunde,
 
-2. a)an den übrigen Samstagen in der Zeit zwischen 13.00 Uhr und 20.00 Uhr 1,49 Euro je Stunde sowieb)im Übrigen in der Zeit zwischen 20.00 Uhr und 6.00 Uhr 2,97 Euro je Stunde. an den übrigen Samstagen in der Zeit zwischen 13.00 Uhr und 20.00 Uhr 1,49 Euro je Stunde sowie im Übrigen in der Zeit zwischen 20.00 Uhr und 6.00 Uhr 2,97 Euro je Stunde.
+2. a) an den übrigen Samstagen in der Zeit zwischen 13.00 Uhr und 20.00 Uhr 1,49 Euro je Stunde sowie
+
+b) im Übrigen in der Zeit zwischen 20.00 Uhr und 6.00 Uhr 2,97 Euro je Stunde.
 
 (2) Für Dienst über volle Stunden hinaus wird die Zulage anteilig gewährt.
 
@@ -58,9 +61,17 @@ Bei Teilzeitbeschäftigung verringern sich die in § 3 Absatz 1 und 3 Satz 2 sow
 
 (1) Die Zulage wird weitergewährt
 
-1. Beamten, die vorübergehend dienstunfähig sind a)infolge eines Unfalls im Sinne des § 31a Absatz 2 des Beamtenversorgungsgesetzes oderb)infolge eines Dienstunfalls im Sinne des § 37 Absatz 1 oder Absatz 2 des Beamtenversorgungsgesetzes, infolge eines Unfalls im Sinne des § 31a Absatz 2 des Beamtenversorgungsgesetzes oder infolge eines Dienstunfalls im Sinne des § 37 Absatz 1 oder Absatz 2 des Beamtenversorgungsgesetzes,
+1. Beamten, die vorübergehend dienstunfähig sind
 
-2. Soldaten, die vorübergehend dienstunfähig sind a)infolge eines Dienstunfalls im Sinne des § 42 des Soldatenversorgungsgesetzes in Verbindung mit § 37 Absatz 1 oder Absatz 2 des Beamtenversorgungsgesetzes oderb)infolge eines Unfalls im Sinne des § 87 Absatz 2 Satz 2 des Soldatenversorgungsgesetzes. infolge eines Dienstunfalls im Sinne des § 42 des Soldatenversorgungsgesetzes in Verbindung mit § 37 Absatz 1 oder Absatz 2 des Beamtenversorgungsgesetzes oder infolge eines Unfalls im Sinne des § 87 Absatz 2 Satz 2 des Soldatenversorgungsgesetzes.
+a) infolge eines Unfalls im Sinne des § 31a Absatz 2 des Beamtenversorgungsgesetzes oder
+
+b) infolge eines Dienstunfalls im Sinne des § 37 Absatz 1 oder Absatz 2 des Beamtenversorgungsgesetzes,
+
+2. Soldaten, die vorübergehend dienstunfähig sind
+
+a) infolge eines Dienstunfalls im Sinne des § 42 des Soldatenversorgungsgesetzes in Verbindung mit § 37 Absatz 1 oder Absatz 2 des Beamtenversorgungsgesetzes oder
+
+b) infolge eines Unfalls im Sinne des § 87 Absatz 2 Satz 2 des Soldatenversorgungsgesetzes.
 
 (2) Die Höhe der Zulage entspricht dem Durchschnitt der Zulagen für die letzten drei Monate vor Beginn des Monats, in dem die vorübergehende Dienstunfähigkeit eingetreten ist. Steht dem Beamten oder Soldaten in dem Monat, in dem die vorübergehende Dienstunfähigkeit eingetreten ist, auf Grund der tatsächlich geleisteten Dienste eine höhere Zulage zu, ist dieser Betrag maßgeblich.
 
@@ -90,6 +101,8 @@ Die Zulage wird nicht gewährt
 
 2. mit Helm oder Tauchgerät sowie als Ausbilder für die U-Boot-Rettung im Einsatzausbildungszentrum Schadensabwehr Marine in Erstverwendung.
 
+Zu den Tauchertätigkeiten gehören auch Übungen oder Arbeiten in Pressluft (Druckkammern).
+
 (3) Die Zulage wird nicht gewährt neben der Minentaucherzulage nach § 23e und der Zulage für Spezialkräfte der Bundeswehr nach § 23m.
 
 ### § 8 — Höhe der Zulage
@@ -98,7 +111,13 @@ Die Zulage wird nicht gewährt
 
 (2) Die Zulage für Tauchertätigkeit nach § 7 Absatz 2 Satz 1 Nummer 2 beträgt je Stunde Tauchzeit
 
-1. bei einer Tauchtiefe von bis zu 5 Metern
+| 1. bei einer Tauchtiefe von bis zu 5 Metern | 18,01 Euro, |
+| --- | --- |
+| 2. bei einer Tauchtiefe von mehr als 5 Metern | 21,86 Euro, |
+| 3. bei einer Tauchtiefe von mehr als 10 Metern | 27,16 Euro, |
+| 4. bei einer Tauchtiefe von mehr als 15 Metern oder beim Tauchen mit reinem Sauerstoff | 34,99 Euro. |
+
+Bei Tauchtiefen von mehr als zwanzig Metern erhöht sich die Zulage für je fünf Meter weiterer Tauchtiefe um 6,99 Euro je Stunde.
 
 (3) Die Zulage nach Absatz 2 erhöht sich für Tauchertätigkeit
 
@@ -164,6 +183,37 @@ Die Zulage wird nicht gewährt
 
 ### § 13 — Höhe der Zulage
 
+(1) Die Zulage für eine Tätigkeit nach § 12 Abs. 2 Nr. 1 beträgt für jeden Tag bei Überwindung eines Höhenunterschiedes
+
+| von mehr als 20 Metern | 2,14 Euro, |
+| --- | --- |
+| von mehr als 50 Metern | 3,58 Euro, |
+| von mehr als 100 Metern | 5,73 Euro, |
+| von mehr als 200 Metern | 9,31 Euro, |
+| von mehr als 300 Metern | 12,88 Euro. |
+
+Diese Sätze erhöhen sich, wenn vom Erdboden bis zum Fußpunkt der Leitern oder Sprossen ein Höhenunterschied besteht
+
+| von mehr als 50 Metern | um 0,71 Euro, |
+| --- | --- |
+| von mehr als 100 Metern | um 1,43 Euro, |
+| von mehr als 200 Metern | um 2,14 Euro, |
+| von mehr als 300 Metern | um 2,87 Euro. |
+
+Sie erhöhen sich ferner, wenn die Tätigkeit in den Monaten November bis März durchgeführt wird, um jeweils 25 Prozent.
+
+(2) Die Zulage für Tätigkeiten nach § 12 Abs. 2 Nr. 2 beträgt für jeden Tag bei
+
+| 1. | Inaugenscheinnahme aus besonderem Anlaß, Prüfgängen, Erkundungen, Einweisungen oder Beaufsichtigungen |  |
+| --- | --- | --- |
+|  |  | 1,43 Euro, |
+| 2. | Instandhalten, Instandsetzen oder Abnehmen |  |
+|  |  | 2,14 Euro, |
+| 3. | Errichten oder Abbrechen |  |
+|  |  | 2,87 Euro. |
+
+Die Sätze erhöhen sich, wenn die Tätigkeiten in den Monaten November bis März durchgeführt werden, um jeweils 25 Prozent.
+
 ### § 14 — Berechnung der Zulage
 
 Die Zulagen nach § 12 Abs. 2 Nr. 1 und 2 werden nebeneinander gewährt; jede Zulage wird für jeden Tag nur einmal, und zwar nach dem höchsten zustehenden Satz gewährt.
@@ -175,6 +225,8 @@ Die §§ 12 bis 14 gelten entsprechend für Tätigkeiten an Geräten und Geräte
 ## Titel 5: Sonstige einzeln abzugeltende Erschwernisse
 
 ### § 16 — Zulage für Klimaerprobung
+
+Beamte und Soldaten, die an einer Klimaerprobung im Freien bei extremen Kälte- oder Hitzeeinwirkungen teilnehmen, erhalten eine Zulage. Die Zulage beträgt bei einem Wind-Chill-Faktor von mindestens 1 400 oder bei einem Wet-Bulb-Globe-Temperature-Index von mindestens 20 Grad C 2,87 Euro täglich. Die Zulage erhöht sich bei einem Wind-Chill-Faktor von mehr als 1 600 oder bei einem Wet-Bulb-Globe-Temperature-Index von mehr als 30 Grad C um 0,71 Euro täglich.
 
 ### § 16a — Zulage für Unterdruckkammerdienst
 
@@ -200,9 +252,15 @@ Die §§ 12 bis 14 gelten entsprechend für Tätigkeiten an Geräten und Geräte
 
 (2) Die Zulage beträgt bei
 
-1. einer innereuropäischen Rückführung70 Euro,
+1.
 
-2. einer außereuropäischen Rückführung100 Euro.
+| einer innereuropäischen Rückführung | 70 Euro, |
+| --- | --- |
+
+2.
+
+| einer außereuropäischen Rückführung | 100 Euro. |
+| --- | --- |
 
 (3) Zwingen außergewöhnliche Umstände zu einer begleiteten Rückkehr des Rückzuführenden nach Deutschland, wird die Zulage nicht erneut gewährt. Wird die Rückführungsmaßnahme nach dem Schließen der Außentüren abgebrochen, steht mindestens die Zulage nach Absatz 2 Nummer 1 zu.
 
@@ -234,6 +292,8 @@ Beamte und Soldaten erhalten eine monatliche Zulage, wenn sie
 
 2. im Kalendermonat mindestens 5 Stunden Dienst in der Zeit zwischen 20 Uhr und 6 Uhr (Nachtdienststunden) leisten.
 
+Dienst zu wechselnden Zeiten wird geleistet, wenn mindestens viermal im Kalendermonat die Differenz zwischen den Anfangsuhrzeiten zweier Dienste mindestens 7 und höchstens 17 Stunden beträgt. Bereitschaftsdienst gilt nicht als Dienst im Sinne dieser Vorschrift.
+
 ### § 17b — Höhe der Zulage
 
 (1) Die Zulage setzt sich zusammen aus
@@ -243,6 +303,8 @@ Beamte und Soldaten erhalten eine monatliche Zulage, wenn sie
 2. einem Erhöhungsbetrag von 1 Euro für jede zwischen 0 Uhr und 6 Uhr geleistete Stunde sowie
 
 3. einem monatlichen Zusatzbetrag von 20 Euro für Beamte und Soldaten, die im Kalendermonat mindestens dreimal überwiegend an einem Samstag, Sonntag oder Feiertag zu Diensten herangezogen werden.
+
+Für angefangene Stunden wird die Zulage anteilig gewährt.
 
 (2) Geleistete Nachtdienststunden, die wegen der Höchstgrenze nach Absatz 1 Satz 1 Nummer 1 nicht mit dem Grundbetrag abgegolten werden, werden jeweils in den folgenden Kalendermonat übertragen; angefangene Nachtdienststunden werden anteilig übertragen. Der Übertrag ist auf 135 Nachtdienststunden begrenzt. Die übertragenen Nachtdienststunden werden nach Maßgabe des Absatzes 1 Satz 1 Nummer 1 auch dann vergütet, wenn in dem entsprechenden Kalendermonat die Voraussetzungen des § 17a nicht vorliegen.
 
@@ -254,15 +316,37 @@ Die Zulage wird nicht gewährt
 
 2. soweit nicht zwischen Volldienst und Bereitschaftsdienst unterschieden wird,
 
-3. folgenden Besoldungsempfängern: a)Beamten, die als Pförtner oder Wächter tätig sind,b)Soldaten, die Wachdienst oder Sonderdienste im Innendienst leisten,c)Beamten und Soldaten, die aa)Zulagen nach § 22, §§ 23m, 23o oder § 23p erhalten oderbb)Auslandsdienstbezüge oder einen Auslandsverwendungszuschlag nach dem 5. Abschnitt des Bundesbesoldungsgesetzes erhalten,d)Beamten und Soldaten, die auf Schiffen und schwimmenden Geräten tätig sind, wenn die durch diese Tätigkeit bedingte besondere Dienstplangestaltung bereits anderweitig berücksichtigt ist. Beamten, die als Pförtner oder Wächter tätig sind, Soldaten, die Wachdienst oder Sonderdienste im Innendienst leisten, Beamten und Soldaten, die aa)Zulagen nach § 22, §§ 23m, 23o oder § 23p erhalten oderbb)Auslandsdienstbezüge oder einen Auslandsverwendungszuschlag nach dem 5. Abschnitt des Bundesbesoldungsgesetzes erhalten, Zulagen nach § 22, §§ 23m, 23o oder § 23p erhalten oder Auslandsdienstbezüge oder einen Auslandsverwendungszuschlag nach dem 5. Abschnitt des Bundesbesoldungsgesetzes erhalten, Beamten und Soldaten, die auf Schiffen und schwimmenden Geräten tätig sind, wenn die durch diese Tätigkeit bedingte besondere Dienstplangestaltung bereits anderweitig berücksichtigt ist.
+3. folgenden Besoldungsempfängern:
+
+a) Beamten, die als Pförtner oder Wächter tätig sind,
+
+b) Soldaten, die Wachdienst oder Sonderdienste im Innendienst leisten,
+
+c) Beamten und Soldaten, die
+
+aa) Zulagen nach § 22, §§ 23m, 23o oder § 23p erhalten oder
+
+bb) Auslandsdienstbezüge oder einen Auslandsverwendungszuschlag nach dem 5. Abschnitt des Bundesbesoldungsgesetzes erhalten,
+
+d) Beamten und Soldaten, die auf Schiffen und schwimmenden Geräten tätig sind, wenn die durch diese Tätigkeit bedingte besondere Dienstplangestaltung bereits anderweitig berücksichtigt ist.
+
+Satz 1 Nummer 2 Buchstabe a gilt nicht für Beamte im Sicherungsdienst des Bundeskriminalamtes.
 
 ### § 17d — Weitergewährung bei vorübergehender Dienstunfähigkeit
 
 (1) Die Zulage wird weitergewährt
 
-1. Beamten, die vorübergehend dienstunfähig sind a)infolge eines Unfalls im Sinne des § 31a Absatz 2 des Beamtenversorgungsgesetzes oderb)eines Dienstunfalls im Sinne des § 37 Absatz 1 oder Absatz 2 des Beamtenversorgungsgesetzes, infolge eines Unfalls im Sinne des § 31a Absatz 2 des Beamtenversorgungsgesetzes oder eines Dienstunfalls im Sinne des § 37 Absatz 1 oder Absatz 2 des Beamtenversorgungsgesetzes,
+1. Beamten, die vorübergehend dienstunfähig sind
 
-2. Soldaten, die vorübergehend dienstunfähig sind a)infolge eines Dienstunfalls im Sinne des § 42 des Soldatenversorgungsgesetzes in Verbindung mit § 37 Absatz 1 oder Absatz 2 des Beamtenversorgungsgesetzes oderb)infolge eines Unfalls im Sinne des § 87 Absatz 2 Satz 2 des Soldatenversorgungsgesetzes. infolge eines Dienstunfalls im Sinne des § 42 des Soldatenversorgungsgesetzes in Verbindung mit § 37 Absatz 1 oder Absatz 2 des Beamtenversorgungsgesetzes oder infolge eines Unfalls im Sinne des § 87 Absatz 2 Satz 2 des Soldatenversorgungsgesetzes.
+a) infolge eines Unfalls im Sinne des § 31a Absatz 2 des Beamtenversorgungsgesetzes oder
+
+b) eines Dienstunfalls im Sinne des § 37 Absatz 1 oder Absatz 2 des Beamtenversorgungsgesetzes,
+
+2. Soldaten, die vorübergehend dienstunfähig sind
+
+a) infolge eines Dienstunfalls im Sinne des § 42 des Soldatenversorgungsgesetzes in Verbindung mit § 37 Absatz 1 oder Absatz 2 des Beamtenversorgungsgesetzes oder
+
+b) infolge eines Unfalls im Sinne des § 87 Absatz 2 Satz 2 des Soldatenversorgungsgesetzes.
 
 (2) Die Höhe der Zulage entspricht dem Durchschnitt der Zulagen für die letzten drei Monate vor Beginn des Monats, in dem die vorübergehende Dienstunfähigkeit eingetreten ist. Steht dem Beamten oder Soldaten in dem Monat, in dem die vorübergehende Dienstunfähigkeit eingetreten ist, auf Grund der tatsächlich geleisteten Dienste eine höhere Zulage zu, ist dieser Betrag maßgeblich.
 
@@ -290,11 +374,21 @@ Die Zulage wird nicht gewährt
 
 6. einer Dienstreise,
 
+soweit in den Vorschriften dieses Abschnitts nichts anderes bestimmt ist. In den Fällen des Satzes 1 Nummer 2 bis 6 wird die Zulage nur weitergewährt bis zum Ende des Monats, der auf den Eintritt der Unterbrechung folgt. Bei einer Unterbrechung der zulageberechtigenden Tätigkeit durch Erkrankung einschließlich Heilkur, die auf einem Dienstunfall beruht, wird die Zulage weitergewährt bis zum Ende des sechsten Monats, der auf den Eintritt der Unterbrechung folgt.
+
 (2) Absatz 1 Satz 2 und 3 gilt nicht
 
-1. bei Beamten, die vorübergehend dienstunfähig sind a)infolge eines Unfalls im Sinne des § 31a Absatz 2 des Beamtenversorgungsgesetzes oderb)infolge eines Dienstunfalls im Sinne des § 37 Absatz 1 oder Absatz 2 des Beamtenversorgungsgesetzes, infolge eines Unfalls im Sinne des § 31a Absatz 2 des Beamtenversorgungsgesetzes oder infolge eines Dienstunfalls im Sinne des § 37 Absatz 1 oder Absatz 2 des Beamtenversorgungsgesetzes,
+1. bei Beamten, die vorübergehend dienstunfähig sind
 
-2. bei Soldaten, die vorübergehend dienstunfähig sind a)infolge eines Dienstunfalls im Sinne des § 42 des Soldatenversorgungsgesetzes in Verbindung mit § 37 Absatz 1 oder Absatz 2 des Beamtenversorgungsgesetzes oderb)infolge eines Unfalls im Sinne des § 87 Absatz 2 Satz 2 des Soldatenversorgungsgesetzes. infolge eines Dienstunfalls im Sinne des § 42 des Soldatenversorgungsgesetzes in Verbindung mit § 37 Absatz 1 oder Absatz 2 des Beamtenversorgungsgesetzes oder infolge eines Unfalls im Sinne des § 87 Absatz 2 Satz 2 des Soldatenversorgungsgesetzes.
+a) infolge eines Unfalls im Sinne des § 31a Absatz 2 des Beamtenversorgungsgesetzes oder
+
+b) infolge eines Dienstunfalls im Sinne des § 37 Absatz 1 oder Absatz 2 des Beamtenversorgungsgesetzes,
+
+2. bei Soldaten, die vorübergehend dienstunfähig sind
+
+a) infolge eines Dienstunfalls im Sinne des § 42 des Soldatenversorgungsgesetzes in Verbindung mit § 37 Absatz 1 oder Absatz 2 des Beamtenversorgungsgesetzes oder
+
+b) infolge eines Unfalls im Sinne des § 87 Absatz 2 Satz 2 des Soldatenversorgungsgesetzes.
 
 ### § 20 — (weggefallen)
 
@@ -338,6 +432,25 @@ Die Zulage wird nicht gewährt
 
 (2) Die Höhe der Zulage ergibt sich aus nachstehender Tabelle:
 
+| Nummer | Verwendung | Betrag (in Euro pro Monat) |
+| --- | --- | --- |
+| 1 | 2 |  |
+| 1 | in der Bundespolizei in der GSG 9 | 500 |
+| 2 | im Zollfahndungsdienst in der Zentralen Unterstützungsgruppe Zoll | 469 |
+| 3 | im Zollfahndungsdienst in einer Observationseinheit Zoll |  |
+| 4 | im Bundeskriminalamt in einem Mobilen Einsatzkommando |  |
+| 5 | in einem Personenschutzkommando, das für Personenschutzaufgaben in ausländischen Einsatzgebieten mit sehr hohen oder extremen Belastungen nach § 3 Absatz 1 Nummer 5 oder 6 der Auslandsverwendungszuschlagsverordnung eingerichtet ist | 375 |
+| 6 | in der Bundespolizei als Flugsicherheitsbegleiter an Bord deutscher Luftfahrzeuge oder als Verdeckter Ermittler unter einer verliehenen, auf Dauer angelegten veränderten Identität (Legende) | 325 |
+| 7 | in der Bundespolizei in einer Beweissicherungs- und Festnahmeeinheit plus |  |
+| 8 | als Personenschützer, soweit sie nicht von Nummer 5 erfasst sind | 250 |
+| 9 | in der Bundespolizei in einer Mobilen Fahndungseinheit |  |
+| 10 | in der Bundespolizei in einer Beweissicherungs- und Festnahmehundertschaft |  |
+| 11 | bei den Nachrichtendiensten des Bundes in einer Observationsgruppe |  |
+| 12 | bei den Nachrichtendiensten des Bundes als zur verdeckten Informationsbeschaffung operativ tätiger Beamter im Außendienst oder mit unmittelbarem Kontakt zu Personen von nachrichtendienstlichem Interesse |  |
+| 13 | bei den Nachrichtendiensten des Bundes, bei den Polizeibehörden des Bundes sowie beim Zollfahndungsdienst als überwiegend im Außendienst zur verdeckten Einsatz- und Ermittlungsunterstützung eingesetzter Operativtechniker | 188. |
+
+Die Zulage erhalten auch Beamte und Soldaten, die sich nach Abschluss eines Auswahlverfahrens in der Ausbildung zu einer der in Satz 1 genannten Verwendungen befinden. Abweichend von Satz 2 erhalten folgende Besoldungsempfänger eine Zulage erst nach Abschluss der Ausbildung zu der jeweiligen Verwendung:
+
 1. Angehörige der Mobilen Fahndungseinheiten in der Bundespolizei,
 
 2. Angehörige der Beweissicherungs- und Festnahmehundertschaft in der Bundespolizei,
@@ -357,6 +470,16 @@ Die Zulage wird nicht gewährt
 2. in Erfüllung ihrer Aufgaben als Prüfer von Luftfahrtgerät oder als Systemoperator Wärmebildgerät zum Mitfliegen verpflichtet sind oder
 
 3. sich in der Ausbildung zum Luftfahrzeugführer oder Flugtechniker befinden (Flugschüler).
+
+(3) Die Zulage beträgt monatlich für Polizeivollzugsbeamte in der Verwendung als
+
+| 1. | Luftfahrzeugführer oder Flugtechniker jeweils mit Zusatzqualifikation | 302 Euro, |
+| --- | --- | --- |
+| 2. | Luftfahrzeugführer oder Flugtechniker jeweils ohne Zusatzqualifikation | 242 Euro, |
+| 3. | nichtständige Luftfahrzeugbesatzungsangehörige, Prüfer von Luftfahrtgerät und Systemoperatoren Wärmebildgerät mit zehn oder mehr Flügen im laufenden Kalendermonat | 180 Euro, |
+| 4. | Flugschüler | 96 Euro. |
+
+Werden im Falle des Satzes 1 Nummer 3 im laufenden Kalendermonat fünf bis neun Flüge nachgewiesen, beträgt die Zulage für jeden Flug 18 Euro; eine Anrechnung von Flügen aus anderen Kalendermonaten und von Reiseflügen ist nicht zulässig; § 19 ist nicht anzuwenden. Zusatzqualifikation im Sinne der Nummer 1 sind insbesondere Instrumentenflugberechtigung sowie die erworbene Ausbildung im Umgang mit Bildverstärkerbrille oder Wärmebildkamera.
 
 (4) Werden Luftfahrzeugführer als Fluglehrer verwendet, erhöht sich der Betrag nach Absatz 3 Satz 1 Nummer 1 um 72 Euro und der Betrag nach Absatz 3 Satz 1 Nummer 2 um 60 Euro.
 
@@ -390,9 +513,15 @@ Die Zulage wird nicht gewährt
 
 (3) Die Maschinenzulage beträgt für Verwendungen auf Schiffen
 
-1. der Marine oder anderer Streitkräfte32,10 Euro,
+1.
 
-2. sonstiger Eigner21,40 Euro.
+| der Marine oder anderer Streitkräfte | 32,10 Euro, |
+| --- | --- |
+
+2.
+
+| sonstiger Eigner | 21,40 Euro. |
+| --- | --- |
 
 (4) Die Maschinenzulage wird nicht neben der Stellenzulage nach Nummer 9a Absatz 1 Satz 1 Nummer 2 der Vorbemerkungen zu den Bundesbesoldungsordnungen A und B des Bundesbesoldungsgesetzes gewährt.
 
@@ -402,9 +531,15 @@ Die Zulage wird nicht gewährt
 
 (2) Eine Minentaucherzulage erhält auch, wer als ausgebildeter Minentaucher nicht entsprechend verwendet wird, jedoch zur Erhaltung der erforderlichen Berechtigungen, Fähigkeiten, Fertigkeiten und Kenntnisse verpflichtet ist. Die Zulage beträgt:
 
-1. wenn zusätzlich die Ver-pflichtung zur Teilnahme an Minentaucheinsätzenangeordnet ist392 Euro monatlich,
+1. wenn zusätzlich die Ver- pflichtung zur Teilnahme an
 
-2. im Übrigen270 Euro monatlich.
+| Minentaucheinsätzen angeordnet ist | 392 Euro monatlich, |
+| --- | --- |
+
+2.
+
+| im Übrigen | 270 Euro monatlich. |
+| --- | --- |
 
 (3) Die Minentaucherzulage wird nicht neben der Stellenzulage nach Nummer 9a Absatz 1 Satz 1 Nummer 2 der Vorbemerkungen zu den Bundesbesoldungsordnungen A und B des Bundesbesoldungsgesetzes gewährt.
 
@@ -418,13 +553,41 @@ Die Zulage wird nicht gewährt
 
 2. auf Grund von Dienstvorschriften oder Dienstanweisungen als nichtständige Luftfahrzeugbesatzungsangehörige zum Mitfliegen in Luftfahrzeugen verpflichtet sind und mindestens fünf Flüge im laufenden Kalendermonat nachweisen (Sondergruppe); eine Anrechnung von Flügen aus anderen Kalendermonaten und von Reiseflügen ist nicht zulässig.
 
+(3) Die Fliegerzulage beträgt für Beamte und Soldaten in der Verwendung als
+
+| 1. | Luftfahrzeugführer mit der Erlaubnis oder Berechtigung zum Führen von ein- oder zweisitzigen Strahlflugzeugen und Waffensystemoffiziere mit der Erlaubnis zum Einsatz auf zweisitzigen Strahlflugzeugen | 564 Euro monatlich, |
+| --- | --- | --- |
+| 2. | sonstige Strahlflugzeugführer, Luftfahrzeugoperationsoffiziere mit der Erlaubnis zum Einsatz auf sonstigen Luftfahrzeugen, Luftfahrzeugführer eines Seefernaufklärers, Transportflugzeugführer und Hubschrauberführer der Streitkräfte, soweit nicht von Nummer 3 erfasst, | 432 Euro monatlich, |
+| 3. | Luftfahrzeugführer der Marine, soweit nicht von Nummer 2 erfasst, Hubschrauberführer der Flugbereitschaft des Bundesministeriums der Verteidigung und Hubschrauberführer in der fliegerischen Grundschulung des Heeres | 372 Euro monatlich, |
+| 4. | sonstige ständige Luftfahrzeugbesatzungsangehörige mit der Erlaubnis zum Einsatz auf Luftfahrzeugen mit Ausnahme der Lufttransportbegleiter | 294 Euro monatlich, |
+| 5. | Lufttransportbegleiter | 180 Euro monatlich, |
+| 6. | Angehörige der Fliegerausbildungsgruppe | 168 Euro monatlich, |
+| 7. | Angehörige der Sondergruppe | 138 Euro monatlich. |
+
+Werden im Falle der Satz 1 Nummer 7 im laufenden Kalendermonat weniger als 15, jedoch mindestens fünf Flüge nachgewiesen, vermindert sich die Fliegerzulage für jeden fehlenden Flug um 9,20 Euro. § 19 ist nicht anzuwenden.
+
 (4) Werden Luftfahrzeugführer als Fluglehrer verwendet und sind sie im Besitz der maßgebenden Erlaubnis und Berechtigung, erhöht sich
 
-1. der Betrag nach Absatz 3Satz 1 Nummer 1um 144 Euro,
+1.
 
-2. der Betrag nach Absatz 3Satz 1 Nummer 2um 108 Euro,
+| der Betrag nach Absatz 3 Satz 1 Nummer 1 | um 144 Euro, |
+| --- | --- |
 
-3. der Betrag nach Absatz 3Satz 1 Nummer 3um 96 Euro.
+2.
+
+| der Betrag nach Absatz 3 Satz 1 Nummer 2 | um 108 Euro, |
+| --- | --- |
+
+3.
+
+| der Betrag nach Absatz 3 Satz 1 Nummer 3 | um 96 Euro. |
+| --- | --- |
+
+(5) Abweichend von Absatz 3 beträgt die Fliegerzulage in den Fällen des Absatzes 1 Satz 2 für
+
+| 1. | Luftfahrzeugführer mit der Erlaubnis oder Berechtigung zum Führen von ein- oder zweisitzigen Strahlflugzeugen und Waffensystemoffiziere mit der Erlaubnis zum Einsatz auf zweisitzigen Strahlflugzeugen | 396 Euro monatlich, |
+| --- | --- | --- |
+| 2. | Luftfahrzeugführer mit der Erlaubnis oder Berechtigung zum Führen von sonstigen Luftfahrzeugen und Luftfahrzeugoperationsoffiziere mit der Erlaubnis zum Einsatz auf sonstigen Luftfahrzeugen | 270 Euro monatlich. |
 
 (6) Die Zulage wird nicht neben einer Zulage nach § 22a gewährt.
 
@@ -432,9 +595,23 @@ Die Zulage wird nicht gewährt
 
 (1) Beamte und Soldaten als Luftfahrzeugführer im Erprobungs- oder Güteprüfdienst, die im Besitz der erforderlichen Flugerlaubnis und Berechtigung sind, erhalten eine Zulage, wenn sie überwiegend
 
-1. als Erprobungsflieger mit abgeschlossener Ausbildung als Testpilot, diea)Erprobungsflüge mit noch nicht mustergeprüften Flugzeug-Neuentwicklungen zum Zwecke der Musterprüfung oder vorläufigen Zulassung durchführen, oderb)Flugerprobungsgruppen verantwortlich leiten und dabei entsprechende Erprobungsflüge durchzuführen haben, oder Erprobungsflüge mit noch nicht mustergeprüften Flugzeug-Neuentwicklungen zum Zwecke der Musterprüfung oder vorläufigen Zulassung durchführen, oder Flugerprobungsgruppen verantwortlich leiten und dabei entsprechende Erprobungsflüge durchzuführen haben, oder
+1. als Erprobungsflieger mit abgeschlossener Ausbildung als Testpilot, die
+
+a) Erprobungsflüge mit noch nicht mustergeprüften Flugzeug-Neuentwicklungen zum Zwecke der Musterprüfung oder vorläufigen Zulassung durchführen, oder
+
+b) Flugerprobungsgruppen verantwortlich leiten und dabei entsprechende Erprobungsflüge durchzuführen haben, oder
 
 2. als Luftfahrzeugführer im Erprobungs- oder Güteprüfflugdienst mit abgeschlossener Ausbildung als Testpilot und nach langjähriger Tätigkeit als Luftfahrzeugführer im Erprobungs- oder Güteprüfdienst auf mehreren Luftfahrzeugmustern
+
+verwendet werden. Die abgeschlossene Ausbildung als Testpilot erfordert die erfolgreiche Teilnahme an einem Lehrgang einer anerkannten Testpilotenschule.
+
+(2) Die Zulage beträgt in den Fällen
+
+| a) | des Absatzes 1 Nr. 1 | 214,75 Euro monatlich, |
+| --- | --- | --- |
+| b) | des Absatzes 1 Nr. 2 | 143,16 Euro monatlich. |
+
+Liegen die Voraussetzungen nach Absatz 1 Nr. 1 und 2 vor, so ist nur die höhere Zulage zu gewähren.
 
 ### § 23h — Zulage für Fallschirmspringer
 
@@ -454,6 +631,8 @@ Die Zulage wird nicht gewährt
 
 3. der Bergführerzulage nach § 23l Abs. 1 in Höhe von 134,22 Euro monatlich
 
+gewährt. Sie wird nicht neben der Minentaucherzulage nach § 23e gewährt.
+
 ### § 23i — Zulage für Verwendungen im militärischen Flugsicherungsbetriebsdienst und im Einsatzführungsdienst
 
 (1) Beamte und Soldaten im militärischen Flugsicherungsbetriebsdienst oder im Einsatzführungsdienst erhalten eine Zulage.
@@ -470,6 +649,17 @@ Die Zulage wird nicht gewährt
 
 3. das übrige Personal des Einsatzführungsdienstes.
 
+Der Belastungswert errechnet sich aus den im Durchschnitt der letzten drei Kalenderjahre jährlich kontrollierten Flugbewegungen der jeweiligen Flugsicherungs- und Einsatzführungsdienststelle im Verhältnis zum eingesetzten Personal. Bei Platzschließungen von mehr als drei Monaten werden der Berechnung die im Kalenderjahr vor dem in Satz 2 genannten Zeitraum kontrollierten Flugbewegungen zugrunde gelegt.
+
+(5) Die Zulage nach Absatz 4 beträgt:
+
+| Belastungswert (Gruppe) | Personal nach Absatz 4 Nummer 1 und 2 | Personal nach Absatz 4 Nummer 3 |
+| --- | --- | --- |
+| mehr als 1 000 (Gruppe I) | 114,53 Euro | 42,95 Euro |
+| mehr als 2 000 (Gruppe II) | 143,16 Euro | 57,26 Euro |
+| mehr als 4 500 (Gruppe III) | 171,79 Euro | 71,58 Euro |
+| mehr als 7 000 (Gruppe IV) | 200,42 Euro | 85,90 Euro |
+
 Das Bundesministerium der Verteidigung legt die Zuordnung der betroffenen Dienststellen, einschließlich ihrer disloziert eingesetzten Truppenteile, zu den Gruppen jährlich fest.
 
 (6) Die Zulage wird neben der Fliegerzulage nach § 23f nur gewährt, soweit sie diese übersteigt.
@@ -482,7 +672,11 @@ Das Bundesministerium der Verteidigung legt die Zuordnung der betroffenen Dienst
 
 1. nicht über Möglichkeiten einer direkten Zufuhr von natürlichem Licht und Außenluft verfügen und
 
-2. durch besondere bauliche Vorkehrungen dazu bestimmt sind, a)Insassen oder Einrichtungen der Anlage vor Gefahren von außen zu schützen oderb)die Umgebung vor Gefahren durch den Betrieb der Anlage zu schützen. Insassen oder Einrichtungen der Anlage vor Gefahren von außen zu schützen oder die Umgebung vor Gefahren durch den Betrieb der Anlage zu schützen.
+2. durch besondere bauliche Vorkehrungen dazu bestimmt sind,
+
+a) Insassen oder Einrichtungen der Anlage vor Gefahren von außen zu schützen oder
+
+b) die Umgebung vor Gefahren durch den Betrieb der Anlage zu schützen.
 
 (3) Das Bundesministerium der Verteidigung oder die von ihm ermächtigte Stelle stellt fest, welche Gebäude die Voraussetzungen nach Absatz 2 erfüllen.
 
@@ -499,6 +693,8 @@ Das Bundesministerium der Verteidigung legt die Zuordnung der betroffenen Dienst
 1. Bergführer in der Bergausbildung von Polizeivollzugsbeamten oder
 
 2. Bergführer der Bundeswehr
+
+eine Zulage (Bergführerzulage) in Höhe von 150 Euro monatlich.
 
 (2) Die Bergführerzulage erhalten auch Beamte und Soldaten für die Dauer ihrer in geschlossenen Lehrgängen stattfindenden Ausbildung zum Bergführer.
 
@@ -520,11 +716,27 @@ Das Bundesministerium der Verteidigung legt die Zuordnung der betroffenen Dienst
 
 (2) Die Zulage beträgt in den Fällen
 
-1. des Absatzes 1 Nummer 1 und 21 125 Euro,
+1.
 
-2. des Absatzes 1 Nummer 3 a)wenn zusätzlich die Verpflichtungzur Teilnahme an Einsätzen derSpezialkräfte angeordnet ist800 Euro,b)im Übrigen550 Euro, wenn zusätzlich die Verpflichtungzur Teilnahme an Einsätzen derSpezialkräfte angeordnet ist800 Euro, im Übrigen550 Euro,
+| des Absatzes 1 Nummer 1 und 2 | 1 125 Euro, |
+| --- | --- |
 
-3. des Absatzes 1 Nummer 4800 Euro.
+2. des Absatzes 1 Nummer 3
+
+a)
+
+| wenn zusätzlich die Verpflichtung zur Teilnahme an Einsätzen der Spezialkräfte angeordnet ist | 800 Euro, |
+| --- | --- |
+
+b)
+
+| im Übrigen | 550 Euro, |
+| --- | --- |
+
+3.
+
+| des Absatzes 1 Nummer 4 | 800 Euro. |
+| --- | --- |
 
 (3) Die Zulage nach Absatz 2 Nummer 1 wird neben einer Stellenzulage nur gewährt, soweit sie diese übersteigt. Die übrigen Zulagen werden jeweils neben einer Stellenzulage oder einer Zulage nach Abschnitt 4 nur gewährt, soweit der Gesamtbetrag die Zulage nach Absatz 2 Nummer 1 nicht übersteigt.
 
@@ -576,17 +788,32 @@ Das Bundesministerium der Verteidigung legt die Zuordnung der betroffenen Dienst
 
 (1) Soldaten des Kommandos Spezialkräfte sowie Soldaten, die in der Stabs- und Führungsunterstützungskompanie Special Operations Component Command, im Ausbildungsstützpunkt Spezialkräfte Heer oder in Personalwerbetrupps für Spezialkräfte zur Wahrnehmung von Einsatzaufgaben des Kommandos Spezialkräfte verwendet werden, erhalten eine monatliche Zulage, wenn sie weder die Voraussetzungen nach § 23m noch die Voraussetzungen nach § 23o erfüllen, und
 
-1. für die Teilnahme an Aufgaben im räumlichen Einsatzgebiet der Spezialkräfte der Bundeswehr ausgebildet sind und entsprechend verwendet werdena)im direkten Zusammenwirken mit den Kommandokräften oderb)zur Unterstützung der Kommandokräfte oder im direkten Zusammenwirken mit den Kommandokräften oder zur Unterstützung der Kommandokräfte oder
+1. für die Teilnahme an Aufgaben im räumlichen Einsatzgebiet der Spezialkräfte der Bundeswehr ausgebildet sind und entsprechend verwendet werden
+
+a) im direkten Zusammenwirken mit den Kommandokräften oder
+
+b) zur Unterstützung der Kommandokräfte oder
 
 2. für eine Verwendung nach Nummer 1 ausgebildet werden.
 
 (2) Die Zulage beträgt im Fall
 
-1. des Absatzes 1 Nummer 1Buchstabe a500 Euro,
+1.
 
-2. des Absatzes 1 Nummer 1Buchstabe b300 Euro,
+| des Absatzes 1 Nummer 1 Buchstabe a | 500 Euro, |
+| --- | --- |
 
-3. des Absatzes 1 Nummer 2250 Euro.
+2.
+
+| des Absatzes 1 Nummer 1 Buchstabe b | 300 Euro, |
+| --- | --- |
+
+3.
+
+| des Absatzes 1 Nummer 2 | 250 Euro. |
+| --- | --- |
+
+Sofern mehrere Zulagentatbestände erfüllt sind, wird nur die höchste Zulage gewährt.
 
 (3) Die Zulage wird neben einer Stellenzulage oder neben einer weiteren Zulage nach diesem Abschnitt nur gewährt, soweit der Gesamtbetrag die Zulage nach § 23m Absatz 2 Nummer 3 nicht übersteigt.
 

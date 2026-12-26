@@ -66,6 +66,10 @@ Fahrzeuge des öffentlichen Dienstes sind von den Vorschriften dieser Verordnung
 
 (2) Sicherheitszonen dürfen nicht befahren werden; dies gilt nicht für Fahrzeuge, die für die Versorgung der Anlagen oder Vorrichtungen eingesetzt sind sowie vorbehaltlich des Absatzes 3 für Fahrzeuge deren Rumpflänge 24 Meter nicht übersteigt oder die vom Befahrensverbot befreit sind.
 
+(3) Die Generaldirektion Wasserstraßen und Schifffahrt kann durch Allgemeinverfügung nach § 35 Satz 2 des Verwaltungsverfahrensgesetzes oder im Einzelfall Einzelheiten des Befahrensverbotes regeln und Befreiungen vom Befahrensverbot auch mit Auflagen oder Bedingungen, bei Sicherheitszonen nach § 53 des Windenergie-auf-See-Gesetzes, § 10 des Seeanlagengesetzes oder nach § 11 der Seeanlagenverordnung im Einvernehmen mit dem Bundesamt für Seeschifffahrt und Hydrographie, zulassen, soweit dies mit den Anforderungen der Sicherheit und Leichtigkeit des Verkehrs vereinbar ist. Sie legt ferner nach den in Satz 1 genannten Voraussetzungen und Verfahren die Bedingungen für die Befreiung vom Befahrensverbot für Fahrzeuge, deren Rumpflänge 24 Meter nicht übersteigt, fest. Die insoweit erlassenen Allgemeinverfügungen werden nach Maßgabe des § 54 des Windenergie-auf-See-Gesetzes und des § 11 des Seeanlagengesetzes bekannt gemacht sowie von der Generaldirektion Wasserstraßen und Schifffahrt im Elektronischen Wasserstraßen-Informationsservice nachrichtlich veröffentlicht.
+
+Amtlicher Hinweis: https://www.elwis.de
+
 ### § 7a — Auskunft auf Ersuchen
 
 (1) Wird der Fahrzeugführer eines Schiffes, das sich in der ausschließlichen Wirtschaftszone oder dem Küstenmeer eines anderen Staates befindet, von den Behörden dieses Staates mit der Begründung, daß er gegen anwendbare internationale Regeln und Normen zur Verhütung, Verringerung und Überwachung der Verschmutzung durch Schiffe verstoßen habe, ersucht, Angaben über die Identität und den Registerhafen, den letzten oder nächsten Anlaufhafen seines Schiffes und andere sachdienliche Angaben zu machen, die erforderlich sind, um festzustellen, ob ein Verstoß erfolgt ist, so hat er diesem Ersuchen nachzukommen.
@@ -91,6 +95,8 @@ Soweit in anderen Vorschriften auf die "Seestraßenordnung" verwiesen wird, tret
 1. zur Führung von Lichtern und Signalkörpern nach den Kollisionsverhütungsregeln nur solche verwenden, deren Konstruktion und Anbringung den Anforderungen der Anlage I zu den Kollisionsverhütungsregeln entspricht und die vom Bundesamt für Seeschifffahrt und Hydrographie zugelassen sind,
 
 2. zum Geben von Schallsignalen nach den Kollisionsverhütungsregeln nur solche Schallsignalanlagen verwenden, deren Konstruktion, Ausführung und Anbringung den Anforderungen der Anlage III zu den Kollisionsverhütungsregeln entspricht und die vom Bundesamt für Seeschifffahrt und Hydrographie zugelassen sind.
+
+§ 6 Abs. 4 der Seeschiffahrtsstraßen-Ordnung gilt entsprechend.
 
 (2) Hat ein Fahrzeug vor dem Erwerb des Rechts zur Führung der Bundesflagge eine andere Nationalflagge geführt, so dürfen abweichend von Absatz 1 auch von einem anderen Vertragsstaat der Internationalen Regeln nach diesen Regeln zugelassene Lichter, Signalkörper und Schallsignalanlagen geführt werden, sofern die Anforderungen der Anlagen I und III der Internationalen Regeln erfüllt sind. Satz 1 gilt nicht für Sportboote im Sinne des § 2 Nr. 1 der See-Sportbootverordnung vom 29. August 2002 (BGBl. I S. 3457).
 
@@ -165,3 +171,5 @@ Soweit in anderen Vorschriften auf die "Seestraßenordnung" verwiesen wird, tret
 Die Verordnung tritt am 15. Juli 1977 in Kraft; ... .
 
 ### Schlußformel
+
+Der Bundesminister für Verkehr

@@ -1,5 +1,4 @@
-# Dreiundzwanzigste Verordnung über Ausnahmen von den Vorschriften der
-Straßenverkehrs-Zulassungs-Ordnung
+# Dreiundzwanzigste Verordnung über Ausnahmen von den Vorschriften der Straßenverkehrs-Zulassungs-Ordnung
 
 **Abkürzung:** StVZOAusnV 23
 **Ausfertigungsdatum:** 1974-03-13

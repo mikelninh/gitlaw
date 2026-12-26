@@ -10,8 +10,7 @@
 
 Auf Grund des § 55 Abs. 3 des Schwerbehindertengesetzes in der Fassung der Bekanntmachung vom 8. Oktober 1979 (BGBl. I S. 1649) verordnet die Bundesregierung mit Zustimmung des Bundesrates:
 
-## Erster Abschnitt: Fachliche Anforderungen an die
-Werkstatt für behinderte Menschen
+## Erster Abschnitt: Fachliche Anforderungen an die Werkstatt für behinderte Menschen
 
 ### § 1 — Grundsatz der einheitlichen Werkstatt
 
@@ -28,6 +27,8 @@ Werkstatt für behinderte Menschen
 2. Vertreter der Bundesagentur für Arbeit,
 
 3. Vertreter des nach Landesrecht bestimmten Trägers der Eingliederungshilfe.
+
+Kommt die Zuständigkeit eines anderen Rehabilitationsträgers zur Erbringung von Leistungen zur Teilhabe am Arbeitsleben und ergänzende Leistungen in Betracht, soll der Fachausschuß zur Mitwirkung an der Stellungnahme auch Vertreter dieses Trägers hinzuziehen. Er kann auch andere Personen zur Beratung hinzuziehen und soll, soweit erforderlich, Sachverständige hören.
 
 (1a) Ein Tätigwerden des Fachausschusses unterbleibt, soweit ein Teilhabeplanverfahren nach den §§ 19 bis 23 des Neunten Buches Sozialgesetzbuch durchgeführt wird. Dies gilt entsprechend, wenn ein Gesamtplanverfahren durchgeführt wird.
 
@@ -63,6 +64,8 @@ Werkstatt für behinderte Menschen
 
 3. eine Beschäftigung im Arbeitsbereich der Werkstatt oder auf dem allgemeinen Arbeitsmarkt einschließlich einem Inklusionsbetrieb (§ 215 des Neunten Buches Sozialgesetzbuch)
 
+zweckmäßig erscheint. Das gleiche gilt im Falle des vorzeitigen Abbruchs oder Wechsels der Maßnahme im Berufsbildungsbereich sowie des Ausscheidens aus der Werkstatt. Hat der zuständige Rehabilitationsträger die Leistungen für ein Jahr bewilligt (57 Absatz 3 Satz 2 des Neunten Buches Sozialgesetzbuch), gibt der Fachausschuss ihm gegenüber rechtzeitig vor Ablauf dieses Jahres auch eine fachliche Stellungnahme dazu ab, ob die Leistungen für ein weiteres Jahr bewilligt werden sollen (§ 57 Absatz 3 Satz 3 des Neunten Buches Sozialgesetzbuch). Im übrigen gilt § 3 Abs. 3 entsprechend.
+
 ### § 5 — Arbeitsbereich
 
 (1) Die Werkstatt soll über ein möglichst breites Angebot an Arbeitsplätzen verfügen, um Art und Schwere der Behinderung, der unterschiedlichen Leistungsfähigkeit, Entwicklungsmöglichkeit sowie Eignung und Neigung der behinderten Menschen soweit wie möglich Rechnung zu tragen.
@@ -97,8 +100,7 @@ Werkstatt für behinderte Menschen
 
 (4) Die Werkstatt hat im Benehmen mit den zuständigen Rehabilitationsträgern, soweit erforderlich, einen Fahrdienst zu organisieren.
 
-### § 9 — Werkstattleiter, Fachpersonal zur Arbeits- und
-Berufsförderung
+### § 9 — Werkstattleiter, Fachpersonal zur Arbeits- und Berufsförderung
 
 (1) Die Werkstatt muß über die Fachkräfte verfügen, die erforderlich sind, um ihre Aufgaben entsprechend den jeweiligen Bedürfnissen der behinderten Menschen, insbesondere unter Berücksichtigung der Notwendigkeit einer individuellen Förderung von behinderten Menschen, erfüllen zu können.
 
@@ -138,6 +140,8 @@ Die Werkstatt hat dem Fachpersonal nach den §§ 9 und 10 Gelegenheit zur Teilna
 
 3. Ersatz- und Modernisierungsinvestitionen in der Werkstatt, soweit diese Kosten nicht aus den Rücklagen auf Grund von Abschreibung des Anlagevermögens für solche Investitionen, aus Leistungen der Rehabilitationsträger oder aus sonstigen Einnahmen zu decken sind oder gedeckt werden. Kosten für die Schaffung und Ausstattung neuer Werk- und Wohnstättenplätze dürfen aus dem Arbeitsergebnis nicht bestritten werden.
 
+Abweichende handelsrechtliche Vorschriften über die Bildung von Rücklagen bleiben unberührt.
+
 (6) Die Werkstatt legt die Ermittlung des Arbeitsergebnisses nach Absatz 4 und dessen Verwendung nach Absatz 5 gegenüber den beiden Anerkennungsbehörden nach § 225 Satz 2 des Neunten Buches Sozialgesetzbuch auf deren Verlangen offen. Diese sind berechtigt, die Angaben durch Einsicht in die nach Absatz 1 zu führenden Unterlagen zu überprüfen.
 
 ### § 13 — Abschluß von schriftlichen Verträgen
@@ -162,8 +166,7 @@ Die Werkstatt hat den Menschen mit Behinderungen im Sinne des § 13 Absatz 1 Sat
 
 Die Werkstatt kann eine teilstationäre Einrichtung oder ein organisatorisch selbständiger Teil einer stationären Einrichtung (Anstalt, Heim oder gleichartige Einrichtung) oder eines Unternehmens sein.
 
-## Zweiter Abschnitt: Verfahren zur Anerkennung als
-Werkstatt für behinderte Menschen
+## Zweiter Abschnitt: Verfahren zur Anerkennung als Werkstatt für behinderte Menschen
 
 ### § 17 — Anerkennungsfähige Einrichtungen
 

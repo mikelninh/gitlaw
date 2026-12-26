@@ -2,7 +2,8 @@
 
 **Abkürzung:** WoBindG
 **Ausfertigungsdatum:** 1965-08-24
-**Stand:** Neugefasst durch Bek. v. 13.9.2001 I 2404;
+**Stand:** zuletzt geändert durch Art. 161 V v. 19.6.2020 I 1328
+**Hinweis:** Neugefasst durch Bek. v. 13.9.2001 I 2404;
 
 ---
 
@@ -54,9 +55,7 @@ Die Landesregierungen werden ermächtigt, für Gebiete mit erhöhtem Wohnungsbed
 
 (weggefallen)
 
-### § 7 — Freistellung von Belegungsbindungen, Übertragung von
-Belegungs- und Mietbindungen, Erhaltung der Mietwohnnutzung,
-Kooperationsverträge
+### § 7 — Freistellung von Belegungsbindungen, Übertragung von Belegungs- und Mietbindungen, Erhaltung der Mietwohnnutzung, Kooperationsverträge
 
 (1) Die zuständige Stelle kann den Verfügungsberechtigten von Belegungsbindungen in entsprechender Anwendung des § 30 des Wohnraumförderungsgesetzes freistellen.
 
@@ -148,8 +147,7 @@ b) in den übrigen Fällen eine Verzinsung in Höhe von 6,5 vom Hundert.
 
 (weggefallen)
 
-## Dritter Abschnitt: Beginn und Ende der Eigenschaft
-"öffentlich gefördert"
+## Dritter Abschnitt: Beginn und Ende der Eigenschaft "öffentlich gefördert"
 
 ### § 13 — Beginn der Eigenschaft "öffentlich gefördert"
 
@@ -177,14 +175,15 @@ a) im Falle einer Rückzahlung der Darlehen nach Maßgabe der Tilgungsbedingunge
 
 b) im Falle einer vorzeitigen Rückzahlung auf Grund einer Kündigung wegen Verstoßes gegen Bestimmungen des Bewilligungsbescheids oder des Darlehensvertrags bis zum Ablauf des Kalenderjahres, in dem die Darlehen nach Maßgabe der Tilgungsbedingungen vollständig zurückgezahlt worden wären, längstens jedoch bis zum Ablauf des zwölften Kalenderjahres nach dem Jahr der Rückzahlung.
 
+Sind neben den Darlehen Zuschüsse zur Deckung der laufenden Aufwendungen oder Zinszuschüsse aus öffentlichen Mitteln bewilligt worden, so gilt die Wohnung mindestens bis zum Ablauf des Kalenderjahres als öffentlich gefördert, in dem der Zeitraum endet, für den sich die laufenden Aufwendungen durch die Gewährung der Zuschüsse vermindern (Förderungszeitraum).
+
 (2) Eine Wohnung, für die die öffentlichen Mittel lediglich als Zuschüsse zur Deckung der laufenden Aufwendungen oder als Zinszuschüsse bewilligt worden sind, gilt als öffentlich gefördert bis zum Ablauf des dritten Kalenderjahres nach dem Ende des Förderungszeitraums. Endet der Förderungszeitraum durch planmäßige Einstellung oder durch Verzicht auf weitere Auszahlungen der Zuschüsse, so gilt für ein Eigenheim, eine Eigensiedlung oder eine eigengenutzte Eigentumswohnung § 16 Abs. 5 und 7 sinngemäß. § 17 bleibt unberührt.
 
 (3) Sind die öffentlichen Mittel für eine Wohnung lediglich als Zuschuss zur Deckung der für den Bau der Wohnung entstandenen Gesamtkosten bewilligt worden, so gilt die Wohnung als öffentlich gefördert bis zum Ablauf des zehnten Kalenderjahres nach dem Jahr der Bezugsfertigkeit.
 
 (4) Sind die öffentlichen Mittel für mehrere Wohnungen eines Gebäudes oder einheitlich für Wohnungen mehrerer Gebäude bewilligt worden, so gelten die Absätze 1 und 2 nur, wenn die für sämtliche Wohnungen eines Gebäudes als Darlehen bewilligten öffentlichen Mittel zurückgezahlt werden und die für sie als Zuschüsse bewilligten öffentlichen Mittel nicht mehr gezahlt werden. Der Anteil der auf ein einzelnes Gebäude entfallenden öffentlichen Mittel errechnet sich nach dem Verhältnis der Wohnfläche der Wohnungen des Gebäudes zur Wohnfläche der Wohnungen aller Gebäude. Die Sätze 1 und 2 sind insoweit nicht anzuwenden, als öffentliche Mittel ab 29. August 1990 für neue Wohnungen bewilligt sind, die durch Ausbau oder Erweiterung in einem Gebäude oder einer Wirtschaftseinheit mit öffentlich geförderten Wohnungen geschaffen werden.
 
-### § 16 — Ende der Eigenschaft "öffentlich gefördert" bei freiwilliger
-vorzeitiger Rückzahlung
+### § 16 — Ende der Eigenschaft "öffentlich gefördert" bei freiwilliger vorzeitiger Rückzahlung
 
 (1) Werden die für eine Wohnung als Darlehen bewilligten öffentlichen Mittel ohne rechtliche Verpflichtung vorzeitig vollständig zurückgezahlt, so gilt die Wohnung vorbehaltlich der Absätze 2 und 5 als öffentlich gefördert bis zum Ablauf des zehnten Kalenderjahres nach dem Jahr der Rückzahlung, längstens jedoch bis zum Ablauf des Kalenderjahres, in dem die Darlehen nach Maßgabe der Tilgungsbedingungen vollständig zurückgezahlt wären (Nachwirkungsfrist). Sind neben den Darlehen Zuschüsse zur Deckung der laufenden Aufwendungen oder Zinszuschüsse aus öffentlichen Mitteln bewilligt worden, so gilt § 15 Abs. 1 Satz 2 entsprechend.
 
@@ -212,8 +211,7 @@ vorzeitiger Rückzahlung
 
 (2) Die zuständige Stelle hat einem Wohnungssuchenden auf dessen Verlangen schriftlich zu bestätigen, ob die Wohnung, die er benutzen will, eine neu geschaffene öffentlich geförderte Wohnung ist. Absatz 1 Satz 1 gilt bei berechtigtem Interesse für den Wohnungssuchenden entsprechend.
 
-## Vierter Abschnitt: Einschränkung von Zinsvergünstigungen
-bei öffentlich geförderten Wohnungen
+## Vierter Abschnitt: Einschränkung von Zinsvergünstigungen bei öffentlich geförderten Wohnungen
 
 ### § 18a — Höhere Verzinsung der öffentlichen Baudarlehen
 
@@ -245,8 +243,7 @@ bei öffentlich geförderten Wohnungen
 
 (2) Die für das Wohnungs- und Siedlungswesen zuständigen obersten Landesbehörden treffen die näheren Bestimmungen über die Festsetzung der Zinssätze nach Absatz 1. Im Übrigen gelten die Vorschriften des § 18b sinngemäß.
 
-### § 18d — Zins- und Tilgungshilfen sowie Zuschüsse und Darlehen zur
-Deckung der laufenden Aufwendungen
+### § 18d — Zins- und Tilgungshilfen sowie Zuschüsse und Darlehen zur Deckung der laufenden Aufwendungen
 
 (1) Sind vor dem 1. Januar 1960 neben oder an Stelle eines öffentlichen Baudarlehens Zins- und Tilgungshilfen aus öffentlichen Mitteln für ein zur Deckung der Gesamtkosten aufgenommenes Darlehen bewilligt worden, so kann die Zins- und Tilgungshilfe so weit herabgesetzt werden, dass der Darlehnsschuldner für das Darlehen eine Verzinsung bis höchstens 8 vom Hundert jährlich auf den ursprünglichen Darlehnsbetrag selbst zu erbringen hat, wenn dies durch landesrechtliche Regelung in einem Gesetz oder einer Verordnung der Landesregierung bestimmt ist. Erfolgte die Bewilligung nach dem 31. Dezember 1959, jedoch vor dem 1. Januar 1970, so kann unter den gleichen Voraussetzungen die Zins- und Tilgungshilfe so weit herabgesetzt werden, dass der Darlehnsschuldner für das Darlehen eine Verzinsung bis höchstens 6 vom Hundert jährlich auf den ursprünglichen Darlehnsbetrag selbst zu erbringen hat. Die Sätze 1 und 2 gelten auch, wenn eine Einstellung oder Herabsetzung vertraglich ausdrücklich ausgeschlossen ist. Die Vorschriften des § 18a Abs. 3 bis 5 gelten entsprechend. Verbleibt nach der Herabsetzung eine Zins- und Tilgungshilfe von weniger als insgesamt 60 Euro je Wohnung jährlich, so entfällt diese.
 
@@ -357,6 +354,12 @@ c) die Berechnung von Wohnflächen,
 d) die Genehmigung zum Übergang von der Vergleichsmiete zur Kostenmiete,
 
 e) die Mietpreisbildung und Mietpreisüberwachung.
+
+In der Rechtsverordnung ist vorzusehen, dass
+
+a) in Fällen, in denen die als Darlehen gewährten öffentlichen Mittel nach § 16 vorzeitig zurückgezahlt und durch andere Finanzierungsmittel ersetzt worden sind, für die neuen Finanzierungsmittel keine höhere Verzinsung angesetzt werden darf, als im Zeitpunkt der Rückzahlung für das öffentliche Baudarlehen zu entrichten war, solange die Bindung nach § 8 besteht;
+
+b) in Fällen, in denen nach § 15 Abs. 2 Satz 2 oder § 16 Abs. 2 oder 7 nur noch einzelne Wohnungen eines Gebäudes als öffentlich gefördert gelten, für die Ermittlung der Kostenmiete dieser Wohnungen die bisherige Art der Wirtschaftlichkeitsberechnung und die im öffentlich geförderten sozialen Wohnungsbau zulässigen Ansätze für Gesamtkosten, Finanzierungsmittel und laufende Aufwendungen weiterhin in der Weise maßgebend bleiben, wie sie für alle bisherigen öffentlich geförderten Wohnungen des Gebäudes maßgebend gewesen wären.
 
 (2) Im Rahmen der Ermächtigung nach Absatz 1 kann die Zweite Berechnungsverordnung entsprechend geändert und ergänzt werden.
 

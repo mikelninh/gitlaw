@@ -28,6 +28,8 @@
 
 4. bestätigter Eisenbahnbetriebsleiter.
 
+Die Mitglieder werden jeweils für ein oder mehrere Prüfungsfächer berufen. Sie müssen im jeweiligen Prüfungsgebiet sachkundig und für die Mitwirkung im Prüfungswesen geeignet sein.
+
 (3) Die zuständige Aufsichtsbehörde bestimmt darüber hinaus einen ersten und weitere Stellvertreter des Vorsitzenden. Der erste Stellvertreter vertritt den Vorsitzenden, wenn dieser verhindert ist. Ein weiterer Stellvertreter vertritt den Vorsitzenden, wenn der erste Stellvertreter in der Vertretung verhindert ist. Sind sowohl der Vorsitzende als auch seine Stellvertreter verhindert, bestimmt die zuständige Aufsichtsbehörde zur Gewährleistung der Durchführung der Prüfungen einen weiteren Stellvertreter.
 
 (4) Die Mitglieder werden jeweils für drei Jahre berufen. Wiederberufungen sind zulässig.
@@ -58,7 +60,15 @@ Die Mitglieder des Prüfungsausschusses haben über die Prüfungsvorgänge gegen
 
 Zur Prüfung wird auf eigenen Antrag zugelassen, wer
 
-1. ein Studium des Bauingenieurwesens, des Maschinenbaus, der Elektrotechnik, einer diesen verwandten Ingenieurwissenschaft oder einer Ingenieurwissenschaft des Verkehrswesens ana)einer deutschen wissenschaftlichen Hochschule, b)einer deutschen staatlichen oder staatlich anerkannten Fachhochschule oder c)einer von der zuständigen Stelle des Landes als gleichwertig anerkannten ausländischen Hochschule einer deutschen wissenschaftlichen Hochschule, einer deutschen staatlichen oder staatlich anerkannten Fachhochschule oder einer von der zuständigen Stelle des Landes als gleichwertig anerkannten ausländischen Hochschule erfolgreich abgeschlossen hat und
+1. ein Studium des Bauingenieurwesens, des Maschinenbaus, der Elektrotechnik, einer diesen verwandten Ingenieurwissenschaft oder einer Ingenieurwissenschaft des Verkehrswesens an
+
+a) einer deutschen wissenschaftlichen Hochschule,
+
+b) einer deutschen staatlichen oder staatlich anerkannten Fachhochschule oder
+
+c) einer von der zuständigen Stelle des Landes als gleichwertig anerkannten ausländischen Hochschule
+
+erfolgreich abgeschlossen hat und
 
 2. mindestens drei Jahre bei Eisenbahnen als Ingenieur für den Bau oder den Betrieb der Eisenbahn tätig gewesen ist; Tätigkeiten bei anderen Stellen als Ingenieur in einem Fachbereich, zu dem in erheblichem Umfang die Planung, der Bau, der Betrieb oder die Überwachung spurgebundener Bahnen gehören; können bis zu einem Jahr angerechnet werden, oder
 
@@ -212,6 +222,8 @@ Zur Prüfung wird auf eigenen Antrag zugelassen, wer
 
 3. bestätigter Eisenbahnbetriebsleiter.
 
+Ein nicht stimmberechtigter Protokollant unterstützt den Prüfungsleiter bei der ordnungsgemäßen Durchführung der Prüfung.
+
 (4) In einer Prüfung können gleichzeitig bis zu sechs Prüflinge geprüft werden.
 
 (5) Die mündliche Prüfung soll für jeden Prüfling in jedem Fach etwa 15 Minuten dauern.
@@ -236,8 +248,7 @@ Prüflinge, die eine Täuschungshandlung begehen oder versuchen oder den Prüfun
 
 (2) Tritt der Prüfling nach Beginn der Prüfung ohne wichtigen Grund zurück, gilt die Prüfung insgesamt als nicht bestanden. Liegt ein wichtiger Grund vor, können bereits erbrachte, in sich abgeschlossene Prüfungsleistungen anerkannt werden; in diesem Fall ist die Prüfung zum nächstmöglichen Termin fortzusetzen. Über das Vorliegen eines wichtigen Grundes entscheidet der Vorsitzende des Prüfungsausschusses.
 
-## Abschnitt 4: Bewerten und Feststellen der
-Prüfungsergebnisse, Erteilen der Prüfungszeugnisse
+## Abschnitt 4: Bewerten und Feststellen der Prüfungsergebnisse, Erteilen der Prüfungszeugnisse
 
 ### § 19 — Bewerten der einzelnen Prüfungsleistungen
 
@@ -248,6 +259,16 @@ Prüfungsergebnisse, Erteilen der Prüfungszeugnisse
 ### § 20 — Feststellen und Bekanntgeben des Prüfungsergebnisses
 
 (1) Der Prüfungsleiter stellt auf Grund der Bewertungen der mündlichen und schriftlichen Prüfung die Gesamtbewertung fest.
+
+(2) Die Leistungen in den Prüfungsfächern sind jeweils gesondert zu bewerten, wobei in jedem Fach mit schriftlichen und mündlichen Prüfungsleistungen aus der jeweiligen schriftlichen und mündlichen Fachzwischennote der arithmetische Mittelwert zu bilden ist (Fachnote). Im Fach Recht und Betriebswirtschaft ist die mündliche Fachzwischennote zugleich die Fachnote. Das Gesamtergebnis wird durch das arithmetische Mittel der Fachnoten gebildet und lautet bei einem Notenmittelwert
+
+| 1. | von 1,00 bis 1,49 | "sehr gut", |
+| --- | --- | --- |
+| 2. | von 1,50 bis 2,44 | "gut", |
+| 3. | von 2,45 bis 3,34 | "befriedigend", |
+| 4. | von 3,35 bis 4,00 | "ausreichend". |
+
+Der Notenmittelwert wird auf zwei Dezimalstellen hinter dem Komma ohne Auf- und Abrundung berechnet.
 
 (3) Die Prüfung ist als bestanden zu erklären, wenn in allen Fächern jeweils mindestens ausreichende Leistungen erbracht worden sind.
 
@@ -263,8 +284,7 @@ Wer die Prüfung bestanden hat, erhält hierüber ein Zeugnis, das von der zust�
 
 Die zuständige Aufsichtsbehörde erteilt dem Prüfling über das Nichtbestehen der Prüfung einen schriftlichen Bescheid. Darin sind die Fächer anzugeben, in denen nicht mindestens ausreichende Leistungen erreicht wurden. Auf die besonderen Bedingungen der Wiederholungsprüfung (§ 23) ist hinzuweisen. Der Bescheid ist mit einer Rechtsbehelfsbelehrung zu versehen.
 
-## Abschnitt 5: Wiederholungsprüfung, Einsicht
-in die Prüfungsunterlagen, Aufbewahrung
+## Abschnitt 5: Wiederholungsprüfung, Einsicht in die Prüfungsunterlagen, Aufbewahrung
 
 ### § 23 — Wiederholungsprüfung
 
@@ -285,5 +305,21 @@ in die Prüfungsunterlagen, Aufbewahrung
 ### § 25 — (weggefallen)
 
 ### Anlage — (zu § 19 Absatz 1)
+
+| 1 | 2 | 3 | 4 |  |
+| --- | --- | --- | --- | --- |
+| Note | Zwischennote | Prozent-Anteil der Leistungspunkte | Leistungen |  |
+| sehr gut | 1,0 | 100 | bis 93,7 | eine Leistung, die den Anforderungen in besonderem Maße entspricht |
+| 1,3 | unter 93,7 | bis 87,5 |  |  |
+| gut | 1,7 | unter 87,5 | bis 83,4 | eine Leistung, die den Anforderungen voll entspricht |
+| 2,0 | unter 83,4 | bis 79,2 |  |  |
+| 2,3 | unter 79,2 | bis 75,0 |  |  |
+| befriedigend | 2,7 | unter 75,0 | bis 70,9 | eine Leistung, die im Allgemeinen den Anforderungen entspricht |
+| 3,0 | unter 70,9 | bis 66,7 |  |  |
+| 3,3 | unter 66,7 | bis 62,5 |  |  |
+| ausreichend | 3,7 | unter 62,5 | bis 56,6 | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 4,0 | unter 56,6 | bis 50,0 |  |  |
+| mangelhaft | 5,0 | unter 50,0 | bis 25,0 | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden könnten |
+| ungenügend | 6,0 | unter 25,0 | bis 0 | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden könnten |
 
 Andere als die in Spalte 2 aufgeführten Zwischennoten dürfen nicht verwendet werden.

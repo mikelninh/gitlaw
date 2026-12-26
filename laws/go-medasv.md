@@ -2,6 +2,7 @@
 
 **Abkürzung:** GO-MEDASV
 **Ausfertigungsdatum:** 2013-07-18
+**Stand:** Geändert durch Art. 3 V v. 7.9.2026 I Nr. 257
 
 ---
 
@@ -17,6 +18,8 @@ Der Ausschuss für medizinische Ausstattung in der Seeschifffahrt erhält die au
 
 Diese Verordnung tritt am 1. August 2013 in Kraft.
 
-### Anlage — (zu § 1)
+### Anlage — (zu § 1) Geschäftsordnung des Ausschusses für medizinische Ausstattung in der Seeschifffahrt
+
+(Fundstelle: BGBl. I 2013, 2579 - 2580)
 
 (Text der Anlage siehe: GO-MEDAS)

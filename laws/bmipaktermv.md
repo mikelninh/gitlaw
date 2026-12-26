@@ -2,7 +2,7 @@
 
 **Abkürzung:** BMIPAktErmV
 **Ausfertigungsdatum:** 2025-12-30
-**Stand:** Die V tritt gem. § 3 mit Ablauf des 31.12.2026 außer Kraft
+**Hinweis:** Die V tritt gem. § 3 mit Ablauf des 31.12.2026 außer Kraft
 
 ---
 

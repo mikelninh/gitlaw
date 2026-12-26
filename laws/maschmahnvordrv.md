@@ -72,16 +72,32 @@ Diese Verordnung tritt am 1. Januar 1979 in Kraft.
 
 ### Schlußformel
 
+Der Bundesminister der Justiz
+
 ### Anlage 1
+
+(Inhalt: nicht darstellbare Vordrucke, Fundstelle: BGBl. I 1991, 1567 - 1570; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 ### Anlage 2
 
+(Inhalt: nicht darstellbarer Vordruck, Fundstelle: BGBl. I 1978, 706; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
 ### Anlage 3
+
+(Inhalt: nicht darstellbarer Vordruck, Fundstelle: BGBl. I 1991, 1571 - 1572; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 ### Anlage 4
 
+(Inhalt: nicht darstellbarer Vordruck, Fundstelle: BGBl. I 1978, 706; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
 ### Anlage 5
+
+(Inhalt: nicht darstellbarer Vordruck, Fundstelle: BGBl. I 1978, 706; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 ### Anlage 6
 
+(Inhalt: nicht darstellbarer Vordruck, Fundstelle: BGBl. I 1978, 706; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
 ### Anlage 7
+
+(Inhalt: nicht darstellbarer Vordruck, Fundstelle: BGBl. I 1978, 706; bzgl. der einzelnen Änderungen vgl. Fußnote)

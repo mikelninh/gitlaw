@@ -1,5 +1,4 @@
-# Verordnung über die Bildung von Konjunkturausgleichsrücklagen durch Bund
-und Länder im Haushaltsjahr 1970
+# Verordnung über die Bildung von Konjunkturausgleichsrücklagen durch Bund und Länder im Haushaltsjahr 1970
 
 **Abkürzung:** KonjAusglRV 1970
 **Ausfertigungsdatum:** 1970-04-21

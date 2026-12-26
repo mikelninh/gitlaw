@@ -36,6 +36,8 @@
 
 7. die Kindertagespflege (§ 22 Absatz 1 Satz 2 des Achten Buches Sozialgesetzbuch) stärken.
 
+Dabei ist mindestens jeweils eine Maßnahme in den Handlungsfeldern gemäß Satz 1 Nummer 3 und 6 zu ergreifen.
+
 (2) Maßnahmen, die bis zum Ablauf des 31. Dezember 2024 Gegenstand von Verträgen nach § 4 waren und nicht von den Handlungsfeldern nach Absatz 1 Satz 1 erfasst sind, können noch bis zum 31. Dezember 2025 fortgeführt werden.
 
 ### § 3 — Handlungskonzepte und Finanzierungskonzepte der Länder
@@ -82,7 +84,15 @@
 
 Der Bund richtet eine Geschäftsstelle beim Bundesministerium für Familie, Senioren, Frauen und Jugend ein, die
 
-1. die Länder unterstützt a)bei der Analyse der Ausgangslage nach § 3 Absatz 1, insbesondere im Hinblick auf möglichst vergleichbare Kriterien und Verfahren,b)bei der Aufstellung von Handlungskonzepten nach § 3 Absatz 4, einschließlich der hierfür erforderlichen Ermittlungen der Handlungsfelder und Handlungsziele nach § 3 Absatz 2,c)bei der Erstellung der Fortschrittsberichte nach § 4 Satz 2 Nummer 3, insbesondere als geeignetes Instrument des Monitorings nach § 6 sowied)bei der Durchführung öffentlichkeitswirksamer Maßnahmen, bei der Analyse der Ausgangslage nach § 3 Absatz 1, insbesondere im Hinblick auf möglichst vergleichbare Kriterien und Verfahren, bei der Aufstellung von Handlungskonzepten nach § 3 Absatz 4, einschließlich der hierfür erforderlichen Ermittlungen der Handlungsfelder und Handlungsziele nach § 3 Absatz 2, bei der Erstellung der Fortschrittsberichte nach § 4 Satz 2 Nummer 3, insbesondere als geeignetes Instrument des Monitorings nach § 6 sowie bei der Durchführung öffentlichkeitswirksamer Maßnahmen,
+1. die Länder unterstützt
+
+a) bei der Analyse der Ausgangslage nach § 3 Absatz 1, insbesondere im Hinblick auf möglichst vergleichbare Kriterien und Verfahren,
+
+b) bei der Aufstellung von Handlungskonzepten nach § 3 Absatz 4, einschließlich der hierfür erforderlichen Ermittlungen der Handlungsfelder und Handlungsziele nach § 3 Absatz 2,
+
+c) bei der Erstellung der Fortschrittsberichte nach § 4 Satz 2 Nummer 3, insbesondere als geeignetes Instrument des Monitorings nach § 6 sowie
+
+d) bei der Durchführung öffentlichkeitswirksamer Maßnahmen,
 
 2. den länderübergreifenden Austausch über eine prozessorientierte Weiterentwicklung der Qualität und Verbesserung der Teilhabe in der Kindertagesbetreuung koordiniert, sowie
 

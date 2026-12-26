@@ -2,13 +2,111 @@
 
 **Abkürzung:** WeinG 1994
 **Ausfertigungsdatum:** 1994-07-08
-**Stand:** Neugefasst durch Bek. v. 18.1.2011 I 66;
+**Stand:** zuletzt geändert durch Art. 2 G v. 11.1.2026 I Nr. 9
+**Hinweis:** Neugefasst durch Bek. v. 18.1.2011 I 66;
 
 ---
 
 ### Inhaltsübersicht
 
-1. AbschnittAllgemeine Bestimmungen
+| 1. Abschnitt Allgemeine Bestimmungen |  |
+| --- | --- |
+| § 1 | Zweck |
+| § 1a | Geltungsbestimmung |
+| § 2 | Begriffsbestimmungen |
+| § 3 | Weinanbaugebiet |
+| § 3a | Elektronische Kommunikation |
+| § 3b | Durchführung des GAP-Strategieplans; Ermächtigungen |
+| 2. Abschnitt Genehmigungssystem für Rebpflanzungen, Anbauregelungen |  |
+| § 4 | Rebanlagen |
+| § 5 | Anerkennung der für Qualitätswein, Prädikatswein, Qualitätslikörwein b.A., Qualitätsperlwein b.A. und Sekt b.A. geeigneten Rebflächen |
+| § 6 | Wiederbepflanzungen |
+| § 6a | Umwandlung bestehender Pflanzrechte |
+| § 7 | Festsetzung eines Prozentsatzes für Neuanpflanzungen |
+| § 7a | Genehmigungsfähigkeit |
+| § 7b | Festlegung von Prioritätskriterien |
+| § 7c | Zuständigkeit und Verfahren |
+| § 7d | Inanspruchnahme der Genehmigung |
+| § 7e | Vom Genehmigungssystem ausgenommene Flächen; Verordnungsermächtigung |
+| § 7f | Anpflanzung zu Forschungs- und Versuchszwecken; Verordnungsermächtigung |
+| § 8 | Klassifizierung von Rebsorten |
+| § 8a | Bewirtschaftung des Produktionspotenzials |
+| § 8b | (weggefallen) |
+| § 8c | (weggefallen) |
+| § 9 | Hektarertrag |
+| § 9a | Abgabe, Verwendung oder Verwertung von Wein oder Traubenmost aus nicht selbst erzeugten Weintrauben oder nicht selbst erzeugtem Traubenmost |
+| § 10 | Übermenge |
+| § 11 | Destillation |
+| § 12 | Ermächtigungen |
+| 3. Abschnitt Verarbeitung |  |
+| § 13 | Behandlungsverfahren und Behandlungsstoffe |
+| § 14 | Beschaffenheit von Behältnissen und Räumen |
+| § 15 | Erhöhung des Alkoholgehaltes, Süßung |
+| § 16 | Inverkehrbringen und Verarbeiten |
+| 4. Abschnitt Qualitätswein, Prädikatswein, Qualitätslikörwein b.A., Qualitätsperlwein b.A., Sekt b.A. und Landwein |  |
+| § 16a | Produktspezifikationen |
+| § 17 | Qualitätswein, Prädikatswein, Qualitätslikörwein b.A., Qualitätsperlwein b.A. und Sekt b.A. |
+| § 18 | (weggefallen) |
+| § 19 | Qualitätsprüfung der Qualitätsweine, Prädikatsweine, Qualitätslikörweine b.A., Qualitätsperlweine b.A., Sekte b.A. und bestimmter Qualitätsschaumweine |
+| § 20 | Qualitätsprüfung der Prädikatsweine |
+| § 21 | Ermächtigungen |
+| § 22 | Landwein |
+| § 22a | Jährliche Kontrollen der Produktspezifikationen |
+| 5. Abschnitt Geografische Bezeichnungen und Kennzeichnung |  |
+| § 22b | Schutz geografischer Bezeichnungen |
+| § 22c | Finanzielle Beiträge an anerkannte Erzeugervereinigungen; Verordnungsermächtigung |
+| § 22d | Merkmale von Weinen mit geschützter Ursprungsbezeichnung oder geschützter geografischer Angabe |
+| § 23 | Angabe kleinerer und größerer geografischer Einheiten |
+| § 24 | Bezeichnungen und sonstige Angaben |
+| § 24a | Besondere Bezeichnungen für Qualitätsschaumwein |
+| § 25 | Verbote zum Schutz vor Täuschung |
+| § 26 | Bezeichnungsschutz, Schutz vor Verwechslung |
+| § 26a | Regelungen zum Schutz vor ionisierender Strahlung |
+| 6. Abschnitt Überwachung |  |
+| § 27 | Vorschriftswidrige Erzeugnisse |
+| § 28 | Besondere Verkehrsverbote |
+| § 29 | Weinbuchführung |
+| § 30 | Begleitpapiere |
+| § 31 | Allgemeine Überwachung |
+| § 32 | Rückstandsbeobachtung bei geernteten Weintrauben |
+| § 33 | Meldungen, Übermittlung von Informationen |
+| § 34 | Verarbeitung von Einzelangaben; Übermittlung von Daten aus der Weinbaukartei |
+| 7. Abschnitt Einfuhr |  |
+| § 35 | Einfuhr |
+| § 36 | Überwachung bei der Einfuhr |
+| 8. Abschnitt Absatzförderung |  |
+| § 37 | Deutscher Weinfonds |
+| § 38 | Vorstand |
+| § 39 | Aufsichtsrat |
+| § 40 | Verwaltungsrat |
+| § 41 | Satzung |
+| § 42 | Aufsicht |
+| § 43 | Abgabe für den Deutschen Weinfonds |
+| § 44 | Erhebung der Abgabe |
+| § 45 | Wirtschaftsplan |
+| § 46 | Abgabe für die gebietliche Absatzförderung |
+| § 47 | Unterrichtung und Abstimmung |
+| 9. Abschnitt Straf- und Bußgeldvorschriften |  |
+| § 48 | Strafvorschriften |
+| § 49 | Strafvorschriften |
+| § 50 | Bußgeldvorschriften |
+| § 51 | Ermächtigungen |
+| § 52 | Einziehung |
+| 10. Abschnitt Verbraucherinformation und Destillation in Krisenfällen |  |
+| § 52a | Verbraucherinformation |
+| § 52b | Destillation in Krisenfällen |
+| 11. Abschnitt Schlussbestimmungen |  |
+| § 53 | Rechtsverordnungen zur Durchführung des Gemeinschaftsrechts oder Unionsrecht |
+| § 54 | Übertragung von Ermächtigungen |
+| § 55 | (weggefallen) |
+| § 56 | Übergangsregelungen |
+| § 57 | Fortbestehen anderer Vorschriften |
+| § 57a | Ermächtigung zur Aufhebung von Rechtsvorschriften |
+| § 57b | Geändertes Unionsrecht |
+
+| Anlage 1 (zu § 7d Absatz 1c) | Regionen im Sinne von Artikel 1 Absatz 1 der Delegierten Verordnung (EU) 2024/2159 |
+| --- | --- |
+| Anlage 2 (zu § 7d Absatz 1d) | Regionen im Sinne von Artikel 1 Absatz 1 der Delegierten Verordnung (EU) 2024/2146 |
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
 
@@ -40,7 +138,13 @@
 
 ### § 2 — Begriffsbestimmungen
 
-1. Erzeugnisse: a)die in den Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union genannten Erzeugnisse des Weinbaus ohne Rücksicht auf ihren Ursprung,b)aromatisierter Wein, aromatisierte weinhaltige Getränke, aromatisierte weinhaltige Cocktails (aromatisierte Weinerzeugnisse) undc)weinhaltige Getränke, die in den Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union genannten Erzeugnisse des Weinbaus ohne Rücksicht auf ihren Ursprung, aromatisierter Wein, aromatisierte weinhaltige Getränke, aromatisierte weinhaltige Cocktails (aromatisierte Weinerzeugnisse) und weinhaltige Getränke,
+1. Erzeugnisse:
+
+a) die in den Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union genannten Erzeugnisse des Weinbaus ohne Rücksicht auf ihren Ursprung,
+
+b) aromatisierter Wein, aromatisierte weinhaltige Getränke, aromatisierte weinhaltige Cocktails (aromatisierte Weinerzeugnisse) und
+
+c) weinhaltige Getränke,
 
 2. Weinhaltige Getränke: unter Verwendung von Erzeugnissen des Weinbaus hergestellte, üblicherweise unverändert dem Verzehr dienende nicht aromatisierte alkoholische Getränke, wenn der Anteil der Erzeugnisse im fertigen Getränk mehr als 50 vom Hundert beträgt und bei der Herstellung eine Gärung nicht stattgefunden hat,
 
@@ -90,7 +194,13 @@
 
 25. Landwein: Wein mit geschützter geografischer Angabe, der durch Rechtsvorschrift festgelegte Mindestanforderungen hinsichtlich der Erzeugungsmethode und des Reifegrades der Trauben erfüllt,
 
-26. Grundwein a)Wein, der zur Herstellung von Wein mit der Angabe der Herkunft „Europäischer Gemeinschaftswein“ oder „Verschnitt von Weinen aus mehreren Ländern der Europäischen Gemeinschaft“ bestimmt ist;b)Wein, der zur Herstellung von Schaumwein oder Qualitätsschaumwein ohne Rebsortenangabe bestimmt ist;c)Wein, der zur Herstellung von aromatisiertem Wein, aromatisierten weinhaltigen Getränken, aromatisierten weinhaltigen Cocktails, weinhaltigen Getränken, alkoholfreiem oder alkoholreduziertem Wein oder daraus hergestellten schäumenden Getränken, Weinessig oder anderen Lebensmitteln, die keine Erzeugnisse sind, bestimmt ist, Wein, der zur Herstellung von Wein mit der Angabe der Herkunft „Europäischer Gemeinschaftswein“ oder „Verschnitt von Weinen aus mehreren Ländern der Europäischen Gemeinschaft“ bestimmt ist; Wein, der zur Herstellung von Schaumwein oder Qualitätsschaumwein ohne Rebsortenangabe bestimmt ist; Wein, der zur Herstellung von aromatisiertem Wein, aromatisierten weinhaltigen Getränken, aromatisierten weinhaltigen Cocktails, weinhaltigen Getränken, alkoholfreiem oder alkoholreduziertem Wein oder daraus hergestellten schäumenden Getränken, Weinessig oder anderen Lebensmitteln, die keine Erzeugnisse sind, bestimmt ist,
+26. Grundwein
+
+a) Wein, der zur Herstellung von Wein mit der Angabe der Herkunft „Europäischer Gemeinschaftswein“ oder „Verschnitt von Weinen aus mehreren Ländern der Europäischen Gemeinschaft“ bestimmt ist;
+
+b) Wein, der zur Herstellung von Schaumwein oder Qualitätsschaumwein ohne Rebsortenangabe bestimmt ist;
+
+c) Wein, der zur Herstellung von aromatisiertem Wein, aromatisierten weinhaltigen Getränken, aromatisierten weinhaltigen Cocktails, weinhaltigen Getränken, alkoholfreiem oder alkoholreduziertem Wein oder daraus hergestellten schäumenden Getränken, Weinessig oder anderen Lebensmitteln, die keine Erzeugnisse sind, bestimmt ist,
 
 27. Prädikatswein: Wein mit geschützter Ursprungsbezeichnung, der einer amtlichen Qualitätsprüfung unterzogen worden ist und der durch Rechtsvorschrift festgelegte, die Anforderungen für Qualitätswein übersteigende Mindestanforderungen hinsichtlich der Erzeugungsmethode und des Reifegrades der Trauben erfüllt,
 
@@ -174,11 +284,15 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch
 
 2. ob und in welcher Höhe über die ihnen zugewiesenen Mittel hinaus Mehrbedarf besteht.
 
+Der bei den Ländern und bei der Bundesanstalt für Landwirtschaft und Ernährung bestehende Mehrbedarf wird, soweit möglich, durch nicht abgerufene Mittel nach Satz 1 gedeckt. Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Vorschriften zu erlassen, die Umverteilung der Mittel regeln.
+
 (4) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates zur sachgerechten Durchführung der Rechtsakte über die GAP-Strategiepläne für den Sektor Wein Vorschriften zu erlassen
 
 1. zur Genehmigung, Auszahlung und Kontrolle der in § 1 Absatz 1a bezeichneten Fördermaßnahmen,
 
 2. über das jeweils zugehörige Verfahren.
+
+Satz 1 ist ein Gesetz im Sinne des § 1 Absatz 2 Nummer 4 des Marktorganisationsgesetzes.
 
 ## 2. Abschnitt: Anbauregeln
 
@@ -190,7 +304,11 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch
 
 1. vorzuschreiben, dass Erzeugnisse aus Weintrauben von Rebpflanzungen, die entgegen den Vorschriften dieses Gesetzes oder den auf Grund dieses Gesetzes erlassenen Rechtsverordnungen über Neu- oder Wiederanpflanzungen vorgenommen worden sind, destilliert werden müssen,
 
-2. Vorschriften zu erlassen übera)die Voraussetzungen und das Verfahren für die Durchführung der Destillation nach Nummer 1,b)die Erzeugung, das Verarbeiten, das Verwenden, das Verwerten oder das Inverkehrbringen von Weintrauben oder daraus hergestellten Erzeugnissen von Rebpflanzungen, die entgegen den Vorschriften dieses Gesetzes oder den auf Grund dieses Gesetzes erlassenen Rechtsverordnungen über Neu- oder Wiederanpflanzungen vorgenommen worden sind, und das Verfahren. die Voraussetzungen und das Verfahren für die Durchführung der Destillation nach Nummer 1, die Erzeugung, das Verarbeiten, das Verwenden, das Verwerten oder das Inverkehrbringen von Weintrauben oder daraus hergestellten Erzeugnissen von Rebpflanzungen, die entgegen den Vorschriften dieses Gesetzes oder den auf Grund dieses Gesetzes erlassenen Rechtsverordnungen über Neu- oder Wiederanpflanzungen vorgenommen worden sind, und das Verfahren.
+2. Vorschriften zu erlassen über
+
+a) die Voraussetzungen und das Verfahren für die Durchführung der Destillation nach Nummer 1,
+
+b) die Erzeugung, das Verarbeiten, das Verwenden, das Verwerten oder das Inverkehrbringen von Weintrauben oder daraus hergestellten Erzeugnissen von Rebpflanzungen, die entgegen den Vorschriften dieses Gesetzes oder den auf Grund dieses Gesetzes erlassenen Rechtsverordnungen über Neu- oder Wiederanpflanzungen vorgenommen worden sind, und das Verfahren.
 
 (3) (weggefallen)
 
@@ -300,6 +418,8 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Ei
 
 2. auf der Grundlage einer abweichenden Entscheidung nach Artikel 5 Absatz 8 Satz 1 der Verordnung (EG) Nr. 1493/1999 bestimmt haben, dass ein Wiederbepflanzungsrecht bis zum Ende des 13. auf das Jahr der Rodung folgenden Weinjahres ausgeübt werden kann,
 
+bestimmt sich die Laufzeit eines im Rahmen der Verordnung (EG) Nr. 1493/1999 erteilten Wiederbepflanzungsrechts durch die bei der Gewährung geltenden Frist für dessen Ausübung, längstens durch die Laufzeit der Anbauregelung nach Artikel 85f der Verordnung (EG) Nr. 1234/2007.
+
 ### § 8b — (weggefallen)
 
 -
@@ -310,13 +430,27 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Ei
 
 1. einzelne Anbaugebiete, Landweingebiete oder Teile dieser Gebiete oder
 
-2. Qualitätsgruppen: a)Prädikatswein und Qualitätswein,b)Landwein,c)Wein mit Rebsorten- oder Jahrgangsangabe,d)Wein ohne Rebsorten- und ohne Jahrgangsangabe,e)Grundwein Prädikatswein und Qualitätswein, Landwein, Wein mit Rebsorten- oder Jahrgangsangabe, Wein ohne Rebsorten- und ohne Jahrgangsangabe, Grundwein
+2. Qualitätsgruppen:
+
+a) Prädikatswein und Qualitätswein,
+
+b) Landwein,
+
+c) Wein mit Rebsorten- oder Jahrgangsangabe,
+
+d) Wein ohne Rebsorten- und ohne Jahrgangsangabe,
+
+e) Grundwein
+
+gesondert festgesetzt, so ist der Gesamthektarertrag für die entsprechenden Rebflächen jeweils gesondert zu berechnen. Ein Ausgleich zwischen den gesondert zu berechnenden Gesamthektarerträgen ist nicht zulässig. Soweit die Hektarerträge nach Satz 2 Nummer 2 gesondert festgesetzt worden sind, ist die gesonderte Berechnung der Gesamthektarerträge bis zum 15. Januar des auf die Ernte folgenden Jahres vorzunehmen. Eine Herabstufung nach diesem Zeitpunkt hat keine Erhöhung der einzelnen Gesamthektarerträge zur Folge.
 
 (2) Die Landesregierungen setzen durch Rechtsverordnung einen Hektarertrag für Weintrauben, Traubenmost oder Wein für die in § 3 Absatz 1 und für die nach § 3 Absatz 2 in Verbindung mit § 3 Absatz 4 festgelegten Gebiete fest. Die Landesregierungen können ferner durch Rechtsverordnung einen Hektarertrag für Weintrauben, Traubenmost oder Wein
 
 1. für Gebiete außerhalb der in Satz 1 genannten Gebiete oder
 
 2. für in Satz 1 genannten Gebiete
+
+festsetzen, sofern ein Wein erzeugt werden soll, der nicht mit einer für diese Gebiete geschützten Herkunftsbezeichnungen gekennzeichnet werden soll. Wird der Hektarertrag nach Satz 1 oder Satz 2 für Traubenmost oder Wein festgesetzt, so ist er auf die zu ihrer Herstellung verwendeten Erzeugnisse entsprechend anzuwenden.
 
 (3) Wird der Hektarertrag für Qualitätsgruppen unterschiedlich festgesetzt, so darf dieser für anderen Wein als Prädikatswein und Qualitätswein 150 Hektoliter/Hektar und für Grundwein 200 Hektoliter/Hektar nicht übersteigen. Im Falle einer Rechtsverordnung nach Absatz 2 Satz 2 darf der Hektarertrag 200 Hektoliter/Hektar nicht übersteigen. Soweit in einem Land ein Hektarertrag für ein Gebiet im Sinne des Absatzes 2 Satz 2 Nummer 1 nicht durch Rechtsverordnung festgesetzt ist, gilt ein Hektarertrag für Wein für die dort genannten Gebiete auf 200 Hektoliter/Hektar als festgesetzt.
 
@@ -344,6 +478,8 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Ei
 
 4. im eigenen Betrieb zur Herstellung von Traubensaft verwendet und dieser an andere abgegeben sowie zur Herstellung von Traubensaft an andere abgegeben
 
+werden. Für Mitglieder einer Winzergenossenschaft oder einer Erzeugergemeinschaft anderer Rechtsform können die Weinerzeugung und die Lagerung nach Satz 1 Nr. 1, die Herstellung und die Lagerung von Sekt b.A. nach Satz 1 Nr. 2, die Destillation nach Satz 1 Nr. 3 oder die Herstellung und die Abgabe nach Satz 1 Nr. 4 durch den Erzeugerzusammenschluss vorgenommen werden, soweit die Mitglieder zur Ablieferung der gesamten Ernte einer Rebfläche an den Erzeugerzusammenschluss verpflichtet sind.
+
 (2) Ist in einem der folgenden Erntejahre die Erntemenge des Weinbaubetriebes geringer als der Gesamthektarertrag, so darf abweichend von Absatz 1 eine der Differenz entsprechende Menge aus der gelagerten Übermenge an andere abgegeben, verwendet oder verwertet werden. Eine Übermenge darf auch ganz oder teilweise anstelle des Gesamthektarertrages eines Jahrganges an andere abgegeben, verwendet oder verwertet werden.
 
 (3) Werden Übermengen mit Mengen aus Gesamthektarerträgen vermischt, so darf nach dem Vermischen der den Gesamthektarerträgen entsprechende Teil der Mischung an andere abgegeben, verwendet oder verwertet werden.
@@ -368,7 +504,11 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Ei
 
 1. die gesonderte Berechnung der Gesamthektarerträge im Sinne des § 9 Abs. 1 Satz 2,
 
-2. die Umrechnung vona)Weintraubenmengen in Mengen von Traubenmost oder teilweise gegorenem Traubenmost (Traubenmostmengen), Jungweinmengen oder Weinmengen undb)Traubenmostmengen oder Jungweinmengen in Weinmengen, Weintraubenmengen in Mengen von Traubenmost oder teilweise gegorenem Traubenmost (Traubenmostmengen), Jungweinmengen oder Weinmengen und Traubenmostmengen oder Jungweinmengen in Weinmengen,
+2. die Umrechnung von
+
+a) Weintraubenmengen in Mengen von Traubenmost oder teilweise gegorenem Traubenmost (Traubenmostmengen), Jungweinmengen oder Weinmengen und
+
+b) Traubenmostmengen oder Jungweinmengen in Weinmengen,
 
 3. die Weinerzeugung im Sinne des § 10 Abs. 1 und § 11 Abs. 1 Satz 1 oder 2,
 
@@ -384,7 +524,11 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Ei
 
 1. (weggefallen)
 
-2. in einzelnen Jahren bis zum 31. März des auf die Ernte folgenden Jahres abweichend von § 10 Absatz 1 und 5 und § 11 Absatz 1 und 4 den jeweils dort genannten Wert auf bis zu 50 vom Hundert erhöhen, wenna)sowohl die Weinqualität als auch die Erntemengen des betreffenden Jahrganges den langjährigen Durchschnitt deutlich übersteigen undb)der auf Grund der gemeinschaftsrechtlich vorgeschriebenen Weinerzeugungs- und Bestandsmeldungen berechnete Bestand an Erzeugnissen eines der in § 3 Absatz 1 genannten Anbaugebiete oder von Teilen eines der in § 3 Absatz 1 genannten Anbaugebiete die Summe der Gesamthektarerträge des betreffenden Gebietes unterschreitet, sowohl die Weinqualität als auch die Erntemengen des betreffenden Jahrganges den langjährigen Durchschnitt deutlich übersteigen und der auf Grund der gemeinschaftsrechtlich vorgeschriebenen Weinerzeugungs- und Bestandsmeldungen berechnete Bestand an Erzeugnissen eines der in § 3 Absatz 1 genannten Anbaugebiete oder von Teilen eines der in § 3 Absatz 1 genannten Anbaugebiete die Summe der Gesamthektarerträge des betreffenden Gebietes unterschreitet,
+2. in einzelnen Jahren bis zum 31. März des auf die Ernte folgenden Jahres abweichend von § 10 Absatz 1 und 5 und § 11 Absatz 1 und 4 den jeweils dort genannten Wert auf bis zu 50 vom Hundert erhöhen, wenn
+
+a) sowohl die Weinqualität als auch die Erntemengen des betreffenden Jahrganges den langjährigen Durchschnitt deutlich übersteigen und
+
+b) der auf Grund der gemeinschaftsrechtlich vorgeschriebenen Weinerzeugungs- und Bestandsmeldungen berechnete Bestand an Erzeugnissen eines der in § 3 Absatz 1 genannten Anbaugebiete oder von Teilen eines der in § 3 Absatz 1 genannten Anbaugebiete die Summe der Gesamthektarerträge des betreffenden Gebietes unterschreitet,
 
 3. zulassen, dass Weinbaubetriebe, die die gesamte Ernte als Weintrauben oder Traubenmost an andere abgeben und nicht über eigene betriebliche Verarbeitungsmöglichkeiten für diese Erzeugnisse verfügen, Mengen, die den Gesamthektarertrag übersteigen, an andere abgeben dürfen,
 
@@ -393,6 +537,8 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Ei
 5. die näheren Voraussetzungen und das Verfahren zur Einhaltung der Vorschriften der §§ 9 bis 11 regeln, insbesondere das Verfahren zur Feststellung der Mengen, die an andere abgegeben, verwendet oder verwertet werden,
 
 6. zulassen, dass eine bestimmte Menge aus der gelagerten Übermenge bereits mit Beginn des Weinjahres unter Anrechnung auf den Gesamthektarertrag dieses Weinjahres an andere abgegeben, verwendet oder verwertet werden darf.
+
+In Rechtsverordnungen nach Satz 1 Nr. 5 kann für die Fälle, in denen Weinbaubetriebe oder Betriebe, die von einem Weinbaubetrieb oder einem anderen Betrieb Weintrauben, Traubenmost, teilweise gegorenen Traubenmost oder Jungwein übernehmen, bis zu 1 000 Liter Wein zu destillieren haben, vorgesehen werden, dass an Stelle der Destillation der Wein gegen Erteilung eines Nachweises in einer Abwasseranlage als Energieträger verwertet oder unter Aufsicht der zuständigen Behörde nachweisbar als Wirtschaftsdünger auf landwirtschaftliche Böden aufgebracht werden kann; § 11 Abs. 1 Satz 4 und, soweit der Betrieb seinen Verpflichtungen nicht nachkommt, § 11 Abs. 1 Satz 5 gilt entsprechend.
 
 (4) Soweit die Landesregierungen von der Ermächtigung des Absatzes 3 Nr. 4 Gebrauch machen, können sie in der Rechtsverordnung zulassen, dass abweichend von § 9 Abs. 1 Satz 1 und § 10 Abs. 1 Satz 1 die in Absatz 3 Nr. 4 genannten Erzeugerzusammenschlüsse Übermengen zur jährlichen Selbstversorgung der Familien ihrer Mitglieder abgeben dürfen.
 
@@ -414,7 +560,13 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Ei
 
 3. vorzuschreiben, dass in Erzeugnissen bestimmte Stoffe nicht oder nur in bestimmten Mengen enthalten sein dürfen,
 
-4. zu bestimmen,a)dass bei Gegenständen aus bestimmten Stoffen das Übergehen eines nicht zugelassenen Stoffes als technisch unvermeidbar oder als verbotenes Zusetzen anzusehen ist,b)welche Anteile gering im Sinne des Absatzes 2 sind undc)dass bei Gegenständen aus bestimmten Stoffen das Übergehen nicht zugelassener Stoffe nicht als verbotenes Zusetzen anzusehen ist, dass bei Gegenständen aus bestimmten Stoffen das Übergehen eines nicht zugelassenen Stoffes als technisch unvermeidbar oder als verbotenes Zusetzen anzusehen ist, welche Anteile gering im Sinne des Absatzes 2 sind und dass bei Gegenständen aus bestimmten Stoffen das Übergehen nicht zugelassener Stoffe nicht als verbotenes Zusetzen anzusehen ist,
+4. zu bestimmen,
+
+a) dass bei Gegenständen aus bestimmten Stoffen das Übergehen eines nicht zugelassenen Stoffes als technisch unvermeidbar oder als verbotenes Zusetzen anzusehen ist,
+
+b) welche Anteile gering im Sinne des Absatzes 2 sind und
+
+c) dass bei Gegenständen aus bestimmten Stoffen das Übergehen nicht zugelassener Stoffe nicht als verbotenes Zusetzen anzusehen ist,
 
 5. das Verwenden von Gegenständen aus bestimmten Stoffen zu verbieten, wenn zu befürchten ist, dass gesundheitlich nicht unbedenkliche Anteile eines nicht zugelassenen Stoffes in ein Erzeugnis übergehen.
 
@@ -424,7 +576,15 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Ei
 
 1. § 9 Abs. 1 des Lebensmittel- und Futtermittelgesetzbuches und
 
-2. die auf Grunda)des § 9 Abs. 4 und des § 14 Abs. 2 des Lebensmittel- und Bedarfsgegenständegesetzes in der bis zum 6. September 2005 geltenden Fassung undb)des § 9 Abs. 2 und des § 13 Abs. 5 des Lebensmittel- und Futtermittelgesetzbuches des § 9 Abs. 4 und des § 14 Abs. 2 des Lebensmittel- und Bedarfsgegenständegesetzes in der bis zum 6. September 2005 geltenden Fassung und des § 9 Abs. 2 und des § 13 Abs. 5 des Lebensmittel- und Futtermittelgesetzbuches erlassenen Rechtsverordnungen
+2. die auf Grund
+
+a) des § 9 Abs. 4 und des § 14 Abs. 2 des Lebensmittel- und Bedarfsgegenständegesetzes in der bis zum 6. September 2005 geltenden Fassung und
+
+b) des § 9 Abs. 2 und des § 13 Abs. 5 des Lebensmittel- und Futtermittelgesetzbuches
+
+erlassenen Rechtsverordnungen
+
+anzuwenden.
 
 (6) Die zuständige Behörde kann für ihren Zuständigkeitsbereich durch Allgemeinverfügung in einem Jahr mit außergewöhnlichen Witterungsverhältnissen die Säuerung von frischen Trauben, Traubenmost, teilweise gegorenem Traubenmost, Jungwein und Wein nach den in Anhang VIII Teil I Abschnitt C Nummer 6 der Verordnung (EU) Nr. 1308/2013 genannten Bedingungen zulassen.
 
@@ -432,7 +592,13 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Ei
 
 Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates, soweit dies zum Schutz der Gesundheit oder zur Erhaltung der Qualität der Erzeugnisse erforderlich ist, vorzuschreiben, dass
 
-1. Behältnisse und sonstige Gegenstände, die für das Verarbeiten, Lagern oder Befördern von Erzeugnissen benutzt werden, a) bestimmten hygienischen Anforderungen genügen müssen,b)aus Werkstoffen bestimmter Art oder Zusammensetzung nicht verwendet werden dürfen,c)soweit sie bereits einmal benutzt worden sind, nur verwendet werden dürfen, wenn sie zuvor ausnahmslos für Lebensmittel oder für bestimmte Lebensmittel benutzt worden sind, aus Werkstoffen bestimmter Art oder Zusammensetzung nicht verwendet werden dürfen, soweit sie bereits einmal benutzt worden sind, nur verwendet werden dürfen, wenn sie zuvor ausnahmslos für Lebensmittel oder für bestimmte Lebensmittel benutzt worden sind,
+1. Behältnisse und sonstige Gegenstände, die für das Verarbeiten, Lagern oder Befördern von Erzeugnissen benutzt werden,
+
+a) bestimmten hygienischen Anforderungen genügen müssen,
+
+b) aus Werkstoffen bestimmter Art oder Zusammensetzung nicht verwendet werden dürfen,
+
+c) soweit sie bereits einmal benutzt worden sind, nur verwendet werden dürfen, wenn sie zuvor ausnahmslos für Lebensmittel oder für bestimmte Lebensmittel benutzt worden sind,
 
 2. Behältnisse eine auf ihre Zweckbestimmung hinweisende dauerhafte Aufschrift tragen müssen,
 
@@ -462,7 +628,11 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch
 
 (1a) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates, soweit dies zum Schutz der Gesundheit erforderlich ist,
 
-1. das Verarbeiten oder das Inverkehrbringen von Erzeugnissena)zu verbieten sowie die hierfür erforderlichen Maßnahmen, insbesondere die Sicherstellung und unschädliche Beseitigung zu regeln,b)zu beschränken sowie die hierfür erforderlichen Maßnahmen vorzuschreiben, zu verbieten sowie die hierfür erforderlichen Maßnahmen, insbesondere die Sicherstellung und unschädliche Beseitigung zu regeln, zu beschränken sowie die hierfür erforderlichen Maßnahmen vorzuschreiben,
+1. das Verarbeiten oder das Inverkehrbringen von Erzeugnissen
+
+a) zu verbieten sowie die hierfür erforderlichen Maßnahmen, insbesondere die Sicherstellung und unschädliche Beseitigung zu regeln,
+
+b) zu beschränken sowie die hierfür erforderlichen Maßnahmen vorzuschreiben,
 
 2. die näheren Voraussetzungen festzulegen, unter denen das Verarbeiten oder das Inverkehrbringen eines Erzeugnisses verboten oder beschränkt werden kann,
 
@@ -484,7 +654,13 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch
 
 1a. soweit es zur Durchführung von für den Weinbau und die Weinwirtschaft anwendbaren Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union erforderlich ist, Vorschriften zur Einhaltung des Verbots des vollständigen Auspressens von Weintrauben für die Weinbereitung zu erlassen, insbesondere die Mindestmenge Alkohol festzulegen, die nach dem Pressen der Weintrauben in den Nebenerzeugnissen enthalten sein muss,
 
-2. soweit es zum Schutz des Verbrauchers erforderlich ist,a)vorzuschreiben, dass Betriebe, die bestimmte Erzeugnisse verarbeiten, befördern, lagern, verwerten oder in den Verkehr bringen, bestimmte betriebseigene Kontrollen und Maßnahmen sowie Unterrichtungen oder Schulungen von Personen in der Lebensmittelhygiene durchzuführen und darüber Nachweise zu führen haben,b)vorzuschreiben, dass über das Verarbeiten, das Befördern, das Lagern, das Verwerten oder das Inverkehrbringen bestimmter Erzeugnisse, über die Reinigung und Desinfektion von Räumen, Anlagen, Einrichtungen oder Beförderungsmitteln, in denen Erzeugnisse verarbeitet, befördert, gelagert, verwertet oder in den Verkehr gebracht werden, Nachweise zu führen sind, sowiec)das Nähere über Art, Form und Inhalt der Nachweise nach den Buchstaben a und b sowie über die Dauer ihrer Aufbewahrung zu regeln. vorzuschreiben, dass Betriebe, die bestimmte Erzeugnisse verarbeiten, befördern, lagern, verwerten oder in den Verkehr bringen, bestimmte betriebseigene Kontrollen und Maßnahmen sowie Unterrichtungen oder Schulungen von Personen in der Lebensmittelhygiene durchzuführen und darüber Nachweise zu führen haben, vorzuschreiben, dass über das Verarbeiten, das Befördern, das Lagern, das Verwerten oder das Inverkehrbringen bestimmter Erzeugnisse, über die Reinigung und Desinfektion von Räumen, Anlagen, Einrichtungen oder Beförderungsmitteln, in denen Erzeugnisse verarbeitet, befördert, gelagert, verwertet oder in den Verkehr gebracht werden, Nachweise zu führen sind, sowie das Nähere über Art, Form und Inhalt der Nachweise nach den Buchstaben a und b sowie über die Dauer ihrer Aufbewahrung zu regeln.
+2. soweit es zum Schutz des Verbrauchers erforderlich ist,
+
+a) vorzuschreiben, dass Betriebe, die bestimmte Erzeugnisse verarbeiten, befördern, lagern, verwerten oder in den Verkehr bringen, bestimmte betriebseigene Kontrollen und Maßnahmen sowie Unterrichtungen oder Schulungen von Personen in der Lebensmittelhygiene durchzuführen und darüber Nachweise zu führen haben,
+
+b) vorzuschreiben, dass über das Verarbeiten, das Befördern, das Lagern, das Verwerten oder das Inverkehrbringen bestimmter Erzeugnisse, über die Reinigung und Desinfektion von Räumen, Anlagen, Einrichtungen oder Beförderungsmitteln, in denen Erzeugnisse verarbeitet, befördert, gelagert, verwertet oder in den Verkehr gebracht werden, Nachweise zu führen sind, sowie
+
+c) das Nähere über Art, Form und Inhalt der Nachweise nach den Buchstaben a und b sowie über die Dauer ihrer Aufbewahrung zu regeln.
 
 (4) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates zur Durchführung von für den Weinbau und die Weinwirtschaft anwendbaren Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union Vermarktungsregeln zur Steuerung des Angebots im Sinne des Artikels 167 der Verordnung (EU) Nr. 1308/2013 festzusetzen. Vor dem Erlass von Rechtsverordnungen nach Satz 1 sind die anerkannten Branchenverbände anzuhören.
 
@@ -510,7 +686,17 @@ Die in § 23 Absatz 1 und 2 sowie in diesem Abschnitt geregelten Bestimmungen ü
 
 1. die Anbau-, Ernte- und Keltermethoden, die notwendig sind, um eine optimale Qualität von Qualitätswein, Prädikatswein, Qualitätslikörwein b.A., Qualitätsperlwein b.A. oder Sekt b.A. zu gewährleisten, insbesondere Erziehungsart, Anschnitt, Ausdünnung, Rebschutz und Düngung; dabei können sie Vorschriften über die Bewässerung von Rebflächen erlassen,
 
-2. unter Berücksichtigung von Klima, Bodenbeschaffenheit und Rebsorte die natürlichen Mindestalkoholgehalte für Qualitätswein, Prädikatswein, Qualitätslikörwein b.A., Qualitätsperlwein b.A. und Sekt b.A.; die natürlichen Mindestalkoholgehaltea)können für einzelne der in § 3 Absatz 1 genannten Anbaugebiete oder Teile davon unterschiedlich festgesetzt werden,b)dürfen in der Weinbauzone A bei Qualitätswein, Qualitätslikörwein b.A., Qualitätsperlwein b.A. und Sekt b.A. nicht unter 7,0 Volumenprozent, bei Prädikatswein nicht unter 9,5 Volumenprozent liegen; für die Anbaugebiete Ahr, Mittelrhein, Mosel und Saale-Unstrut darf für bestimmte Rebsorten und für bestimmte Rebflächen der natürliche Mindestalkoholgehalt bei Qualitätswein, Qualitätslikörwein b.A., Qualitätsperlwein b.A. und Sekt b.A. bis auf 6,0 Volumenprozent, bei Prädikatswein bis auf 9,0 Volumenprozent herabgesetzt werden,c)dürfen in der Weinbauzone B bei Qualitätswein, Qualitätslikörwein b.A., Qualitätsperlwein b.A. und Sekt b.A. nicht unter 8,0 Volumenprozent, bei Prädikatswein nicht unter 10,0 Volumenprozent liegen,d)sind bei Prädikatswein nach dem Prädikat abgestuft festzulegen,e)für Eiswein müssen mindestens dem im jeweiligen Anbaugebiet für das Prädikat Beerenauslese festgesetzten Mindestalkoholgehalt entsprechen. können für einzelne der in § 3 Absatz 1 genannten Anbaugebiete oder Teile davon unterschiedlich festgesetzt werden, dürfen in der Weinbauzone A bei Qualitätswein, Qualitätslikörwein b.A., Qualitätsperlwein b.A. und Sekt b.A. nicht unter 7,0 Volumenprozent, bei Prädikatswein nicht unter 9,5 Volumenprozent liegen; für die Anbaugebiete Ahr, Mittelrhein, Mosel und Saale-Unstrut darf für bestimmte Rebsorten und für bestimmte Rebflächen der natürliche Mindestalkoholgehalt bei Qualitätswein, Qualitätslikörwein b.A., Qualitätsperlwein b.A. und Sekt b.A. bis auf 6,0 Volumenprozent, bei Prädikatswein bis auf 9,0 Volumenprozent herabgesetzt werden, dürfen in der Weinbauzone B bei Qualitätswein, Qualitätslikörwein b.A., Qualitätsperlwein b.A. und Sekt b.A. nicht unter 8,0 Volumenprozent, bei Prädikatswein nicht unter 10,0 Volumenprozent liegen, sind bei Prädikatswein nach dem Prädikat abgestuft festzulegen, für Eiswein müssen mindestens dem im jeweiligen Anbaugebiet für das Prädikat Beerenauslese festgesetzten Mindestalkoholgehalt entsprechen.
+2. unter Berücksichtigung von Klima, Bodenbeschaffenheit und Rebsorte die natürlichen Mindestalkoholgehalte für Qualitätswein, Prädikatswein, Qualitätslikörwein b.A., Qualitätsperlwein b.A. und Sekt b.A.; die natürlichen Mindestalkoholgehalte
+
+a) können für einzelne der in § 3 Absatz 1 genannten Anbaugebiete oder Teile davon unterschiedlich festgesetzt werden,
+
+b) dürfen in der Weinbauzone A bei Qualitätswein, Qualitätslikörwein b.A., Qualitätsperlwein b.A. und Sekt b.A. nicht unter 7,0 Volumenprozent, bei Prädikatswein nicht unter 9,5 Volumenprozent liegen; für die Anbaugebiete Ahr, Mittelrhein, Mosel und Saale-Unstrut darf für bestimmte Rebsorten und für bestimmte Rebflächen der natürliche Mindestalkoholgehalt bei Qualitätswein, Qualitätslikörwein b.A., Qualitätsperlwein b.A. und Sekt b.A. bis auf 6,0 Volumenprozent, bei Prädikatswein bis auf 9,0 Volumenprozent herabgesetzt werden,
+
+c) dürfen in der Weinbauzone B bei Qualitätswein, Qualitätslikörwein b.A., Qualitätsperlwein b.A. und Sekt b.A. nicht unter 8,0 Volumenprozent, bei Prädikatswein nicht unter 10,0 Volumenprozent liegen,
+
+d) sind bei Prädikatswein nach dem Prädikat abgestuft festzulegen,
+
+e) für Eiswein müssen mindestens dem im jeweiligen Anbaugebiet für das Prädikat Beerenauslese festgesetzten Mindestalkoholgehalt entsprechen.
 
 (4) (weggefallen)
 
@@ -530,6 +716,8 @@ Die in § 23 Absatz 1 und 2 sowie in diesem Abschnitt geregelten Bestimmungen ü
 
 2. den Vorschriften der Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union, dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Rechtsverordnungen entspricht.
 
+Die amtliche Prüfungsnummer ist auf den Behältnissen anzugeben.
+
 ### § 20 — Qualitätsprüfung der Prädikatsweine
 
 (1) Inländischer Wein darf als Prädikatswein in Verbindung mit einem der Begriffe Kabinett, Spätlese, Auslese, Beerenauslese, Trockenbeerenauslese oder Eiswein nur bezeichnet werden, wenn ihm das Prädikat auf Antrag unter Zuteilung einer amtlichen Prüfungsnummer zuerkannt worden ist.
@@ -539,6 +727,8 @@ Die in § 23 Absatz 1 und 2 sowie in diesem Abschnitt geregelten Bestimmungen ü
 1. die für dieses Prädikat typischen Bewertungsmerkmale aufweist und
 
 2. den Vorschriften der Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union, dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Rechtsverordnungen entspricht.
+
+Die amtliche Prüfungsnummer ist auf den Behältnissen anzugeben.
 
 (3) Das Prädikat Kabinett wird einem Wein zuerkannt, wenn eine Anreicherung nicht vorgenommen worden ist.
 
@@ -622,6 +812,8 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch
 
 2. der bezeichneten Gemeinde oder dem Ortsteil
 
+stammen, wenn bei der Benutzung solcher Bezeichnungen eine Gefahr der Irreführung über die geografische Herkunft besteht.
+
 (3) § 128 Absatz 1 und 2 des Markengesetzes gilt entsprechend.
 
 ### § 22c — Finanzielle Beiträge an anerkannte Erzeugervereinigungen; Verordnungsermächtigung
@@ -644,6 +836,8 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch
 
 2. der Herstellung von Weinen mit gebietstypischem Charakter
 
+dient.
+
 ### § 23 — Angabe kleinerer und größerer geografischer Einheiten
 
 (1) Für Erzeugnisse, die den Namen einer geschützten Ursprungsbezeichnung tragen, dürfen zusätzlich zu dem Namen der geschützten Ursprungsbezeichnung die Namen geografischer Einheiten, die kleiner sind als das Gebiet, das der Ursprungsbezeichnung zugrunde liegt, nur angegeben werden, wenn es sich um Namen handelt von
@@ -664,7 +858,13 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch
 
 2. Bestimmungen über die Zuordnung von Rebflächen zu treffen, die keiner Lage angehören,
 
-3. Voraussetzungen festzulegen, unter denen für den Namen einer Gemeinde oder eines Ortsteils a)in Alleinstellung oderb)als Teil eines zusammengesetzten Namens einer geografischen Einheitein Antrag nach Artikel 10 Absatz 1 der Verordnung (EU) 2024/1143 gestellt werden darf. in Alleinstellung oder als Teil eines zusammengesetzten Namens einer geografischen Einheit
+3. Voraussetzungen festzulegen, unter denen für den Namen einer Gemeinde oder eines Ortsteils
+
+a) in Alleinstellung oder
+
+b) als Teil eines zusammengesetzten Namens einer geografischen Einheit
+
+ein Antrag nach Artikel 10 Absatz 1 der Verordnung (EU) 2024/1143 gestellt werden darf.
 
 (4) Die Landesregierungen regeln durch Rechtsverordnung die Einrichtung und Führung der Weinbergsrolle; dabei sind für die in Absatz 1 Nr. 1 genannten geographischen Einheiten
 
@@ -676,7 +876,7 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch
 
 4. die Eintragungen und Löschungen von Amts wegen, einschließlich des Verfahrens zur Löschung von Amts wegen, wenn der Name einer Lage oder eines Bereiches in das Register der geschützten Ursprungsbezeichnungen oder geografischen Angaben für Wein eingetragen wird,
 
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 11.1.2026 I Nr. 9 +++)
+festzulegen.
 
 ### § 24 — Bezeichnungen und sonstige Angaben
 
@@ -730,6 +930,8 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch
 
 4. des Restzuckergehalts.
 
+In der Rechtsverordnung nach Satz 1 können die Landesregierungen darüber hinaus strengere Regelungen hinsichtlich der in der amtlichen Qualitätsprüfung erreichten Qualitätszahl, besondere Voraussetzungen für die sensorische Prüfung oder besondere Aufzeichnungs- oder Nachweispflichten festlegen. Die Regelungen nach Satz 1, auch in Verbindung mit Satz 2, können für einzelne in § 3 Absatz 1 genannte Anbaugebiete oder Teile davon unter Berücksichtigung der für das jeweilige kleinere geografische Gebiet typischen (regionaltypischen) Besonderheiten unterschiedlich festgelegt werden.
+
 (7) Soweit durch Rechtsverordnung des Bundes zugelassen ist, dass die Angaben „Steillage“, „Steillagenwein“, „Terrassenlage“ oder „Terrassenlagenwein“ verwendet werden dürfen, können die Landesregierungen, soweit ein wirtschaftliches Bedürfnis besteht, Interessen des Verbrauchers nicht entgegenstehen und regionaltypische Besonderheiten dies rechtfertigen, durch Rechtsverordnung strengere Regelungen treffen, als sie für das in § 3 Absatz 1 genannte Anbaugebiet, innerhalb dessen sich die betroffene geografische Einheit befindet, allgemein festgelegt sind, insbesondere hinsichtlich
 
 1. einer Beschränkung der zugelassenen Rebsorten,
@@ -739,6 +941,8 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch
 3. des natürlichen Mindestalkoholgehalts oder
 
 4. des Restzuckergehalts.
+
+In der Rechtsverordnung nach Satz 1 können sie darüber hinaus strengere Regelungen hinsichtlich der in der amtlichen Qualitätsprüfung erreichten Qualitätszahl, besondere Voraussetzungen für die sensorische Prüfung oder besondere Aufzeichnungs- oder Nachweispflichten festlegen. In der Rechtsverordnung nach Satz 1 dürfen keine Regelungen im Hinblick auf den in § 6 Absatz 2 Nummer 1 genannten Hangneigungswinkel getroffen werden.
 
 ### § 24a — Besondere Bezeichnungen für Qualitätsschaumwein
 
@@ -754,6 +958,8 @@ Der Name eines Landweingebietes darf auch für einen Qualitätsschaumwein verwen
 
 3. Artikels 36 Absatz 2 Buchstabe a in Verbindung mit Artikel 7 Absatz 1 oder Absatz 3, jeweils auch in Verbindung mit Artikel 7 Absatz 4, der Verordnung (EU) Nr. 1169/2011
 
+nicht entsprechen, in den Verkehr zu bringen oder allgemein oder im Einzelfall dafür zu werben.
+
 (2) Es ist ferner verboten, als Verantwortlicher nach Artikel 8 Absatz 8 der Verordnung (EU) Nr. 1169/2011 ein Erzeugnis mit Informationen über Erzeugnisse, die den Anforderungen des
 
 1. Artikels 7 Absatz 1, auch in Verbindung mit Absatz 4, der Verordnung (EU) Nr. 1169/2011,
@@ -761,6 +967,8 @@ Der Name eines Landweingebietes darf auch für einen Qualitätsschaumwein verwen
 2. Artikels 7 Absatz 3, auch in Verbindung mit Absatz 4, der Verordnung (EU) Nr. 1169/2011 oder
 
 3. Artikels 36 Absatz 2 Buchstabe a in Verbindung mit Artikel 7 Absatz 1 oder 3, jeweils auch in Verbindung mit Artikel 7 Absatz 4, der Verordnung (EU) Nr. 1169/2011
+
+nicht entsprechen, an andere Lebensmittelunternehmer zu liefern.
 
 ### § 26 — Bezeichnungsschutz, Schutz vor Verwechslung
 
@@ -773,6 +981,8 @@ Der Name eines Landweingebietes darf auch für einen Qualitätsschaumwein verwen
 1. Ausnahmen von den Verboten der Absätze 1 oder 2 zuzulassen, und dabei
 
 2. zum Schutz vor Täuschung den Gebrauch bestimmter Bezeichnungen, sonstiger Angaben oder Aufmachungen vorzuschreiben.
+
+In einer Rechtsverordnung nach Satz 1 Nr. 1 kann vorgesehen werden, dass zur Sicherung einer ausreichenden Überwachung das Inverkehrbringen von einer Anzeige, Genehmigung oder von anderen Voraussetzungen abhängig gemacht werden kann.
 
 ### § 26a — Regelungen zum Schutz vor ionisierender Strahlung
 
@@ -820,7 +1030,15 @@ Die Regelungen des Abschnitts 9a des Lebensmittel- und Futtermittelgesetzbuches 
 
 2. den Gehalt der Erzeugnisse an Zucker, Alkohol, Säure und sonstigen Stoffen,
 
-3. Menge, Art, Herkunft und Beschaffenheita)bezogener, verwendeter, hergestellter oder abgegebener Erzeugnisse,b)zugesetzter Stoffe,c)bezogener oder abgegebener Stoffe, die beim Verarbeiten von Erzeugnissen zugesetzt werden dürfen oder für deren Verarbeitung in Betracht kommen,d)abgegebener oder bezogener Weinhefe, bezogener, verwendeter, hergestellter oder abgegebener Erzeugnisse, zugesetzter Stoffe, bezogener oder abgegebener Stoffe, die beim Verarbeiten von Erzeugnissen zugesetzt werden dürfen oder für deren Verarbeitung in Betracht kommen, abgegebener oder bezogener Weinhefe,
+3. Menge, Art, Herkunft und Beschaffenheit
+
+a) bezogener, verwendeter, hergestellter oder abgegebener Erzeugnisse,
+
+b) zugesetzter Stoffe,
+
+c) bezogener oder abgegebener Stoffe, die beim Verarbeiten von Erzeugnissen zugesetzt werden dürfen oder für deren Verarbeitung in Betracht kommen,
+
+d) abgegebener oder bezogener Weinhefe,
 
 4. Name (Firma) und Anschrift der Lieferanten und der Abnehmer von Erzeugnissen und sonstigen Stoffen,
 
@@ -848,7 +1066,13 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch
 
 1. Grundstücke und Betriebsräume, in oder auf denen Erzeugnisse zu gewerblichen Zwecken erzeugt, verarbeitet, gelagert oder in den Verkehr gebracht werden, sowie die dazugehörigen Geschäftsräume während der üblichen Betriebs- oder Geschäftszeit zu betreten,
 
-2. zur Verhütung dringender Gefahren für die öffentliche Sicherheit und Ordnunga)die in Nummer 1 bezeichneten Grundstücke und Räume auch außerhalb der dort genannten Zeiten,b)Wohnräume der nach Nummer 5 zur Auskunft Verpflichteten die in Nummer 1 bezeichneten Grundstücke und Räume auch außerhalb der dort genannten Zeiten, Wohnräume der nach Nummer 5 zur Auskunft Verpflichteten zu betreten; das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 des Grundgesetzes) wird insoweit eingeschränkt,
+2. zur Verhütung dringender Gefahren für die öffentliche Sicherheit und Ordnung
+
+a) die in Nummer 1 bezeichneten Grundstücke und Räume auch außerhalb der dort genannten Zeiten,
+
+b) Wohnräume der nach Nummer 5 zur Auskunft Verpflichteten
+
+zu betreten; das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 des Grundgesetzes) wird insoweit eingeschränkt,
 
 3. geschäftliche Aufzeichnungen, Frachtbriefe, Begleitpapiere, Einfuhrdokumente, Bücher, Analysenbücher und Verarbeitungsbeschreibungen einzusehen und hieraus Abschriften oder Auszüge anzufertigen oder Ausdrucke von elektronisch gespeicherten Daten zu verlangen sowie Einrichtungen und Geräte zur Beförderung von Erzeugnissen zu besichtigen,
 
@@ -863,6 +1087,14 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch
 1. er auf Grund eines nach Artikel 18 Abs. 2 Unterabs. 2 der Verordnung (EG) Nr. 178/2002 eingerichteten Systems oder Verfahrens besitzt und
 
 2. zur Rückverfolgbarkeit bestimmter Lebensmittel erforderlich sind,
+
+zu übermitteln. Sind die in
+
+1. Satz 1 oder
+
+2. Artikel 18 Abs. 3 Satz 2 der Verordnung (EG) Nr. 178/2002
+
+genannten Informationen in elektronischer Form verfügbar, sind sie elektronisch zu übermitteln.
 
 (3) Zur Unterstützung der für die Überwachung zuständigen Behörden werden in jedem Land Weinsachverständige (Weinkontrolleure) bestellt; sie üben ihre Tätigkeit hauptberuflich und als Verwaltungsangehörige aus; für ihre Befugnisse gilt Absatz 1. Als Weinkontrolleur soll nur bestellt werden, wer in der Sinnenprüfung der von ihm zu überwachenden Erzeugnisse erfahren ist, das Verfahren ihrer Verarbeitung zu beurteilen vermag und mit den einschlägigen Rechtsvorschriften vertraut ist.
 
@@ -910,6 +1142,16 @@ Soweit nach dem Lebensmittel- und Futtermittelgesetzbuch die Beobachtung der Rü
 
 2. über Maßnahmen zu unterrichten hat, die getroffen worden sind, um das betreffende Erzeugnis zurückzurufen.
 
+Eine
+
+1. Unterrichtung nach Artikel 19 Abs. 1 oder 3 Satz 1 der Verordnung (EG) Nr. 178/2002,
+
+2. Übermittlung nach § 31 Abs. 2a Satz 1 oder nach Artikel 18 Abs. 3 Satz 2 der Verordnung (EG) Nr. 178/2002,
+
+3. Unterrichtung auf Grund einer Rechtsverordnung nach Satz 1
+
+darf nicht zur strafrechtlichen Verfolgung des Unterrichtenden oder für ein Verfahren nach dem Gesetz über Ordnungswidrigkeiten gegen den Unterrichtenden verwendet werden.
+
 (1b) Das Bundesministerium für Ernährung und Landwirtschaft wird weiter ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates, soweit es zum Schutz der Verbraucherin oder des Verbrauchers erforderlich ist, vorzuschreiben, dass, zu welchem Zeitpunkt und in welcher Weise ein Lebensmittelunternehmer, der Grund zu der Annahme hat, dass ein von einem anderen Lebensmittelunternehmer in den Verkehr gebrachtes Erzeugnis, das für ihn bestimmt ist und über das er die tatsächliche unmittelbare Sachherrschaft erlangt hat oder das ihm angeliefert worden ist, einem Verkehrsverbot nach Artikel 14 Abs. 1 der Verordnung (EG) Nr. 178/2002 unterliegt, die für die Überwachung zuständige Behörde darüber und über hinsichtlich des Erzeugnisses getroffene oder beabsichtigte Maßnahmen zu unterrichten hat.
 
 (2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch Rechtsverordnung, soweit dies zur Durchführung von für den Weinbau und die Weinwirtschaft anwendbaren Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union erforderlich ist, Vorschriften über die Übermittlung von anonymisierten Informationen durch die zuständigen obersten Landesbehörden an das Bundesministerium für Ernährung, Landwirtschaft und Forsten oder die Bundesanstalt für Landwirtschaft und Ernährung zu erlassen. Es kann dabei insbesondere vorschreiben, dass und in welcher Weise zur Aufstellung über das Produktionspotential erforderliche Angaben zu übermitteln sind.
@@ -948,7 +1190,21 @@ Soweit nach dem Lebensmittel- und Futtermittelgesetzbuch die Beobachtung der Rü
 
 2. geregelt werden, welche Behörden für die Erteilung der Zulassung zuständig sind,
 
-3. vorgeschrieben werden, dassa)die für die Erteilung der Zulassung zuständige Behörde die für die amtliche Untersuchung und Prüfung erforderlichen Muster und Proben unentgeltlich entnehmen darf und der Verfügungsberechtigte die Auslagen für die Verpackung und Beförderung zu tragen hat,b)der Verfügungsberechtigte die Kosten der amtlichen Untersuchung und Prüfung zu tragen hat und er Kostenschuldner gegenüber den Untersuchungsstellen ist,c)der Verfügungsberechtigte das Erzeugnis unter Überwachung der für die Zulassung zuständigen Behörde auf seine Kostenaa)in ein Drittland wieder auszuführen oderbb)zu vernichtenhat, wenn er auf die Zulassung zur Einfuhr verzichtet hat oder diese versagt worden ist,d)das Erzeugnis auf Kosten des Verfügungsberechtigten zu vernichten ist, wenn er der Verpflichtung nach Buchstabe c innerhalb einer von der für die Zulassung zuständigen Behörde gesetzten angemessenen Frist nicht nachkommt, die für die Erteilung der Zulassung zuständige Behörde die für die amtliche Untersuchung und Prüfung erforderlichen Muster und Proben unentgeltlich entnehmen darf und der Verfügungsberechtigte die Auslagen für die Verpackung und Beförderung zu tragen hat, der Verfügungsberechtigte die Kosten der amtlichen Untersuchung und Prüfung zu tragen hat und er Kostenschuldner gegenüber den Untersuchungsstellen ist, der Verfügungsberechtigte das Erzeugnis unter Überwachung der für die Zulassung zuständigen Behörde auf seine Kostenaa)in ein Drittland wieder auszuführen oderbb)zu vernichten in ein Drittland wieder auszuführen oder zu vernichten hat, wenn er auf die Zulassung zur Einfuhr verzichtet hat oder diese versagt worden ist, das Erzeugnis auf Kosten des Verfügungsberechtigten zu vernichten ist, wenn er der Verpflichtung nach Buchstabe c innerhalb einer von der für die Zulassung zuständigen Behörde gesetzten angemessenen Frist nicht nachkommt,
+3. vorgeschrieben werden, dass
+
+a) die für die Erteilung der Zulassung zuständige Behörde die für die amtliche Untersuchung und Prüfung erforderlichen Muster und Proben unentgeltlich entnehmen darf und der Verfügungsberechtigte die Auslagen für die Verpackung und Beförderung zu tragen hat,
+
+b) der Verfügungsberechtigte die Kosten der amtlichen Untersuchung und Prüfung zu tragen hat und er Kostenschuldner gegenüber den Untersuchungsstellen ist,
+
+c) der Verfügungsberechtigte das Erzeugnis unter Überwachung der für die Zulassung zuständigen Behörde auf seine Kosten
+
+aa) in ein Drittland wieder auszuführen oder
+
+bb) zu vernichten
+
+hat, wenn er auf die Zulassung zur Einfuhr verzichtet hat oder diese versagt worden ist,
+
+d) das Erzeugnis auf Kosten des Verfügungsberechtigten zu vernichten ist, wenn er der Verpflichtung nach Buchstabe c innerhalb einer von der für die Zulassung zuständigen Behörde gesetzten angemessenen Frist nicht nachkommt,
 
 4. zu Anzeigen, zu Auskünften, zur Duldung der Einsichtnahme in geschäftliche Unterlagen, zur Duldung von Besichtigungen und zur Unterstützung verpflichtet und vorgeschrieben werden, dass Erzeugnisse in der Regel von der Einfuhr zurückzuweisen sind, wenn einer dieser Pflichten oder der Pflicht zur Duldung der Entnahme von Mustern oder Proben nicht unverzüglich, unvollständig oder nicht ordnungsgemäß nachgekommen oder eine erforderliche Auskunft unrichtig erteilt wird,
 
@@ -956,7 +1212,15 @@ Soweit nach dem Lebensmittel- und Futtermittelgesetzbuch die Beobachtung der Rü
 
 6. geregelt werden, in welchen Fällen unter welchen Voraussetzungen Erzeugnisse von der Überwachung bei der Einfuhr befreit sind oder befreit werden können,
 
-7. bestimmt werden, dass zur Erleichterung des zwischenstaatlichen Handelsverkehrs bei Gewährleistung der Gegenseitigkeit eine vorgeschriebene Untersuchung nur stichprobenweise vorzunehmen ist, wenna)im Herstellungsland eine amtliche Untersuchung stattgefunden und das Bundesministerium für Ernährung und Landwirtschaft eine Untersuchung durch diese Stelle als Ersatz für amtliche Untersuchung und Prüfung im Inland anerkannt hat,b)die Untersuchung durch ein Zeugnis nachgewiesen wird undc)das Behältnis eingeführt wird, ohne zwischenzeitlich geöffnet worden zu sein; im Herstellungsland eine amtliche Untersuchung stattgefunden und das Bundesministerium für Ernährung und Landwirtschaft eine Untersuchung durch diese Stelle als Ersatz für amtliche Untersuchung und Prüfung im Inland anerkannt hat, die Untersuchung durch ein Zeugnis nachgewiesen wird und das Behältnis eingeführt wird, ohne zwischenzeitlich geöffnet worden zu sein; dabei kann festgelegt werden, in welchen Fällen, wie oft und wie viele Stichproben vorzunehmen sind, welche Angaben das Zeugnis der Untersuchungsstelle des Drittlandes enthalten und welchem Muster es entsprechen muss, sowie die Zulassung zur Einfuhr von dem Ausgang einer Prüfung anhängig gemacht werden, ob es sich um das Erzeugnis handelt, von dem die Probe für die amtliche Untersuchung im Herstellungsland entnommen worden ist (Nämlichkeitsprüfung).
+7. bestimmt werden, dass zur Erleichterung des zwischenstaatlichen Handelsverkehrs bei Gewährleistung der Gegenseitigkeit eine vorgeschriebene Untersuchung nur stichprobenweise vorzunehmen ist, wenn
+
+a) im Herstellungsland eine amtliche Untersuchung stattgefunden und das Bundesministerium für Ernährung und Landwirtschaft eine Untersuchung durch diese Stelle als Ersatz für amtliche Untersuchung und Prüfung im Inland anerkannt hat,
+
+b) die Untersuchung durch ein Zeugnis nachgewiesen wird und
+
+c) das Behältnis eingeführt wird, ohne zwischenzeitlich geöffnet worden zu sein;
+
+dabei kann festgelegt werden, in welchen Fällen, wie oft und wie viele Stichproben vorzunehmen sind, welche Angaben das Zeugnis der Untersuchungsstelle des Drittlandes enthalten und welchem Muster es entsprechen muss, sowie die Zulassung zur Einfuhr von dem Ausgang einer Prüfung anhängig gemacht werden, ob es sich um das Erzeugnis handelt, von dem die Probe für die amtliche Untersuchung im Herstellungsland entnommen worden ist (Nämlichkeitsprüfung).
 
 (2) Bestimmt eine Rechtsverordnung nach Absatz 1, dass die Zolldienststellen über die Zulassung zur Einfuhr entscheiden, kann das Bundesministerium der Finanzen durch Rechtsverordnung ohne Zustimmung des Bundesrates die Einzelheiten des Verfahrens bei der Überwachung der Einfuhr regeln und Vorschriften nach Absatz 1 Nr. 4 erlassen. In diesem Rahmen kann es auch allgemeine Verwaltungsvorschriften ohne Zustimmung des Bundesrates erlassen. Es bestimmt die für die Überwachung zuständigen Zolldienststellen.
 
@@ -1064,11 +1328,23 @@ Der Verwaltungsrat beschließt über die Satzung des Deutschen Weinfonds. Die Sa
 
 1. von den Eigentümern oder Nutzungsberechtigten eine jährliche Abgabe von 0,67 Euro je Ar der Weinbergsfläche, sofern diese mehr als zehn Ar umfasst, und
 
-2. von den Betrieben, die von ihnen oder auf ihre Rechnung abgefüllte Erzeugnisse an andere abgeben, eine Abgabe von 0,67 Euro je 100 Liter eines der folgenden erstmals an andere abgegebenen Erzeugnisse:a)inländischer Prädikatswein, Qualitätswein, Landwein und Wein,b)inländischer Qualitätsperlwein b. A. sowie im Inland hergestellter Perlwein und Perlwein mit zugesetzter Kohlensäure jeweils hinsichtlich der zu ihrer Herstellung verwendeten Menge an inländischem Wein undc)im Inland aus inländischem Wein hergestellter Qualitätsschaumwein b. A. sowie inländischer Qualitätsschaumwein, Schaumwein und Schaumwein mit zugesetzter Kohlensäure jeweils hinsichtlich der zu ihrer Herstellung verwendeten Menge an inländischem Wein. inländischer Prädikatswein, Qualitätswein, Landwein und Wein, inländischer Qualitätsperlwein b. A. sowie im Inland hergestellter Perlwein und Perlwein mit zugesetzter Kohlensäure jeweils hinsichtlich der zu ihrer Herstellung verwendeten Menge an inländischem Wein und im Inland aus inländischem Wein hergestellter Qualitätsschaumwein b. A. sowie inländischer Qualitätsschaumwein, Schaumwein und Schaumwein mit zugesetzter Kohlensäure jeweils hinsichtlich der zu ihrer Herstellung verwendeten Menge an inländischem Wein. Die Abgabe im Sinne des Satzes 1 Nr. 2 ist auch für die dort genannten Erzeugnisse zu entrichten, die nicht abgefüllt erstmals ins Ausland an andere abgegeben werden.
+2. von den Betrieben, die von ihnen oder auf ihre Rechnung abgefüllte Erzeugnisse an andere abgeben, eine Abgabe von 0,67 Euro je 100 Liter eines der folgenden erstmals an andere abgegebenen Erzeugnisse:
+
+a) inländischer Prädikatswein, Qualitätswein, Landwein und Wein,
+
+b) inländischer Qualitätsperlwein b. A. sowie im Inland hergestellter Perlwein und Perlwein mit zugesetzter Kohlensäure jeweils hinsichtlich der zu ihrer Herstellung verwendeten Menge an inländischem Wein und
+
+c) im Inland aus inländischem Wein hergestellter Qualitätsschaumwein b. A. sowie inländischer Qualitätsschaumwein, Schaumwein und Schaumwein mit zugesetzter Kohlensäure jeweils hinsichtlich der zu ihrer Herstellung verwendeten Menge an inländischem Wein.
+
+Die Abgabe im Sinne des Satzes 1 Nr. 2 ist auch für die dort genannten Erzeugnisse zu entrichten, die nicht abgefüllt erstmals ins Ausland an andere abgegeben werden.
 
 (2) Eine Abgabepflicht nach Absatz 1 Satz 1 Nr. 2 oder Satz 2 besteht nicht, wenn
 
-a) die dort genannten Erzeugnisse an Endverbraucher abgegeben werden vonaa)Weinbaubetrieben, sofern das jeweilige Erzeugnis von diesem Betrieb ausschließlich aus in diesem Betrieb geernteten Trauben hergestellt worden ist,bb)Winzergenossenschaften oder Erzeugergemeinschaften anderer Rechtsform, sofern das jeweilige Erzeugnis von der Winzergenossenschaft oder der Erzeugergemeinschaft anderer Rechtsform selbst ausschließlich aus Trauben ihrer Mitglieder hergestellt worden ist, die im Betrieb ihrer Mitglieder geerntet worden sind, Weinbaubetrieben, sofern das jeweilige Erzeugnis von diesem Betrieb ausschließlich aus in diesem Betrieb geernteten Trauben hergestellt worden ist, Winzergenossenschaften oder Erzeugergemeinschaften anderer Rechtsform, sofern das jeweilige Erzeugnis von der Winzergenossenschaft oder der Erzeugergemeinschaft anderer Rechtsform selbst ausschließlich aus Trauben ihrer Mitglieder hergestellt worden ist, die im Betrieb ihrer Mitglieder geerntet worden sind,
+a) die dort genannten Erzeugnisse an Endverbraucher abgegeben werden von
+
+aa) Weinbaubetrieben, sofern das jeweilige Erzeugnis von diesem Betrieb ausschließlich aus in diesem Betrieb geernteten Trauben hergestellt worden ist,
+
+bb) Winzergenossenschaften oder Erzeugergemeinschaften anderer Rechtsform, sofern das jeweilige Erzeugnis von der Winzergenossenschaft oder der Erzeugergemeinschaft anderer Rechtsform selbst ausschließlich aus Trauben ihrer Mitglieder hergestellt worden ist, die im Betrieb ihrer Mitglieder geerntet worden sind,
 
 b) die Höhe der geschuldeten Abgabe nicht mehr als 80 Euro im Kalenderjahr beträgt.
 
@@ -1106,6 +1382,8 @@ Die gebietlichen Absatzförderungseinrichtungen und der Deutsche Weinfonds unter
 
 4. einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union zuwiderhandelt, die inhaltlich einer Regelung entspricht, zu der die in Nummer 2 genannten Vorschriften ermächtigen, soweit eine Rechtsverordnung nach § 51 für einen bestimmten Tatbestand auf diese Strafvorschrift verweist.
 
+§ 58 Absatz 2 Nummer 1 des Lebensmittel- und Futtermittelgesetzbuches gilt für Erzeugnisse nach § 2 Nummer 1 entsprechend.
+
 (2) Wer eine der in Absatz 1 bezeichneten Handlungen fahrlässig begeht, wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft.
 
 (3) In besonders schweren Fällen ist die Strafe Freiheitsstrafe von sechs Monaten bis zu fünf Jahren. Ein besonders schwerer Fall liegt in der Regel vor, wenn der Täter durch eine der in Absatz 1 bezeichneten Handlungen die Gesundheit einer großen Zahl von Menschen gefährdet oder einen anderen in die Gefahr des Todes oder einer schweren Schädigung an Körper oder Gesundheit bringt.
@@ -1134,6 +1412,8 @@ Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer
 
 7. einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union zuwiderhandelt, die inhaltlich einer Regelung entspricht, zu der die in Nummer 3 genannten Vorschriften ermächtigen, soweit eine Rechtsverordnung nach § 51 für einen bestimmten Tatbestand auf diese Strafvorschrift verweist.
 
+§ 59 Absatz 2 Nummer 1a Buchstabe a und c, Nummer 10 und 11 des Lebensmittel- und Futtermittelgesetzbuches gilt für Erzeugnisse nach § 2 Nummer 1 entsprechend.
+
 ### § 50 — Bußgeldvorschriften
 
 (1) Ordnungswidrig handelt, wer eine der in
@@ -1141,6 +1421,8 @@ Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer
 1. § 49 Satz 1 oder
 
 2. § 49 Satz 2
+
+bezeichneten Handlungen fahrlässig begeht.
 
 (1a) (weggefallen)
 
@@ -1174,6 +1456,14 @@ Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer
 
 12. einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union zuwiderhandelt, die inhaltlich einer Regelung entspricht, zu der die in Nummer 4 genannten Vorschriften ermächtigen, soweit eine Rechtsverordnung nach § 51 Nummer 2 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
 
+Für Erzeugnisse nach § 2 Nummer 1 gelten folgende Bußgeldvorschriften des Lebensmittel- und Futtermittelgesetzbuches entsprechend:
+
+1. § 60 Absatz 3 Nummer 1 Buchstabe d und e,
+
+2. § 60 Absatz 3 Nummer 1 Buchstabe f, soweit er sich auf Artikel 19 Absatz 3 Satz 1 der Verordnung (EG) Nr. 178/2002 bezieht, und
+
+3. § 60 Absatz 3 Nummer 1 Buchstabe g, soweit er sich auf Artikel 19 Absatz 3 Satz 2 der Verordnung (EG) Nr. 178/2002 bezieht.
+
 (3) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nummer 2 und des Absatzes 2 Satz 1 Nummer 6a und Satz 2 mit einer Geldbuße bis zu fünfzigtausend Euro, in den übrigen Fällen mit einer Geldbuße bis zu zwanzigtausend Euro geahndet werden.
 
 > § 50 Abs. 2 Satz 1 Nr. 5 Kursivdruck: IdF d. Art. 1 Nr. 11 Buchst. c G v. 16.7.2015 I 1207 mWv 1.1.2016, d. Art. 2 Nr. 2 G v. 14.11.2020 I 2425 mWv 24.11.2020, d. Art. 1 Nr. 4 Buchst. b G v. 24.10.2023 I Nr. 289 mWv 28.10.2023 (aufgrund offensichtlicher Unrichtigkeit wurde an Stelle der Wörter "7d Absatz 1, 1a oder 1b" durch die Wörter "§ 7d Absatz 1, 1a oder 1b" ersetzt) u. d. Art. 4 Nr. 2 G v. 8.12.2024 I Nr. 405 mWv 13.12.2024
@@ -1206,6 +1496,12 @@ Für die Verbraucherinformation gilt das Verbraucherinformationsgesetz entsprech
 
 3. einer erheblichen Verschlechterung der Erzeugungs- und Marktbedingungen durch außergewöhnliche Witterungsverhältnisse, Pflanzenseuchen oder erheblichen Schädlingsbefall,
 
+die zu einer drohenden Störung des deutschen Weinmarktes insgesamt oder von Teilen davon führen oder zu einer bereits eingetretenen Störung des deutschen Weinmarktes insgesamt oder von Teilen davon geführt haben (Krisenfall), Rechnung tragen zu können. Der Antrag nach Satz 1 ist nur zulässig, wenn
+
+1. die Einwilligung des Bundesministeriums der Finanzen zur Bereitstellung der Finanzmittel des Bundes vorliegt oder
+
+2. sichergestellt ist, dass die Finanzmittel durch die zuständigen Länder aufgebracht werden.
+
 (2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates zu bestimmen, dass Weinbaubetriebe verpflichtet sind, Wein zu destillieren, soweit nur dadurch wirksam ein Krisenfall in angemessener Frist bewältigt werden kann.
 
 (3) Das Bundesministerium für Ernährung und Landwirtschaft wird ferner ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates die Voraussetzungen und das Verfahren für die Durchführung einer verpflichtenden oder freiwilligen Destillation zu regeln.
@@ -1215,6 +1511,8 @@ Für die Verbraucherinformation gilt das Verbraucherinformationsgesetz entsprech
 1. die Länder Finanzmittel zur Durchführung zur Verfügung stellen oder
 
 2. die Länder die Maßnahmen durchführen oder an der Durchführung dieser Maßnahmen mitwirken.
+
+Rechtsverordnungen nach den Absätzen 2 und 3 können im Falle des Satzes 1 Nummer 2 auch ohne Zustimmung des Bundesrates erlassen werden, wenn ihr unverzügliches Inkrafttreten zur unmittelbaren Abwehr eines Krisenfalles erforderlich ist und ihre Geltungsdauer auf einen bestimmten Zeitraum von höchstens sechs Monaten begrenzt wird.
 
 (5) Die Absätze 1 bis 4 sind ein Gesetz im Sinne des § 1 Absatz 2 Nummer 4 des Marktorganisationsgesetzes.
 
@@ -1251,6 +1549,8 @@ Für die Verbraucherinformation gilt das Verbraucherinformationsgesetz entsprech
 2. im eigenen Betrieb zur Herstellung von Qualitätsschaumwein b. A. verwendet und über das Erntejahr hinaus gelagert oder
 
 3. destilliert
+
+werden; § 11 ist insoweit nicht anzuwenden.
 
 (4a) Für Übermengen im Sinne des Absatzes 4, die vor dem 1. August 2000 angefallen sind, ist dieses Gesetz in der bis zum 31. Juli 2000 geltenden Fassung weiter anzuwenden.
 
@@ -1290,11 +1590,15 @@ Für die Verbraucherinformation gilt das Verbraucherinformationsgesetz entsprech
 
 2. § 4 Abs. 2, 4 und 6, und § 5 Abs. 1, 3, 5 und 6 und § 25 Abs. 1 Nr. 2 bis 4, Abs. 2 Nr. 1 und 5 und Abs. 3 des Weinwirtschaftsgesetzes in der Fassung der Bekanntmachung vom 29. Oktober 1992 (BGBl. I S. 1824)
 
+jeweils in der bis zum 15. Juli 1994 geltenden Fassung weiter anzuwenden.
+
 (2) Auf Sachverhalte, die vor dem 1. September 1994 entstanden sind, sind die Vorschriften der in Absatz 1 genannten Gesetze hinsichtlich der Verfolgung von Straftaten und Ordnungswidrigkeiten weiter anzuwenden.
 
 (3) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates, soweit die Ermächtigungen dieses Gesetzes nicht ausreichen, auf Grund der in Absatz 1 genannten Gesetze erlassene bundesrechtliche Vorschriften aufzuheben.
 
 (4) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung, soweit die Ermächtigungen dieses Gesetzes nicht ausreichen, auf Grund der in Absatz 1 genannten Gesetze erlassene landesrechtliche Vorschriften aufzuheben.
+
+> (+++ § 57 Abs. 1: § 67 Abs. 1, soweit er auf Anlage 1 verweist, § 68 Abs. 2 Nr. 4 in Verbindung mit Anlage 2, § 69 Abs. 4, soweit er auf Anlage 3 verweist, und Abs. 5 Nr. 3 in Verbindung mit Anlage 2, § 69a und § 70, soweit er sich bezieht auf § 67 Abs. 1, soweit dieser auf die Anlage 1 verweist, auf § 68 Abs. 2 Nr. 4 in Verbindung mit Anlage 2, auf § 69 Abs. 4, soweit dieser auf die Anlage 3 verweist, und auf § 69 Abs. 5 Nr. 3 in Verbindung mit Anlage 2, des Weingesetzes, § 25 Abs. 1 Nr. 4, Abs. 2 Nr. 5 und Abs. 3, soweit sich Absatz 3 auf § 25 Abs. 1 Nr. 4 und Abs. 2 Nr. 5 bezieht, des Weinwirtschaftsgesetzes sind gem. Art. 7 Abs. 3 V v. 9.5.1995 I 630 mWv 18.5.1995 nicht mehr anzuwenden. Die übrigen in § 57 Abs. 1 genannten Bestimmungen sind gem. Art. 7 Abs. 4 V v. 9.5.1995 I 630 mWv Inkrafttreten dessen Art. 1 bis 3 nicht mehr anzuwenden. +++)
 
 ### § 57a — Ermächtigung zur Aufhebung von Rechtsvorschriften
 
@@ -1312,7 +1616,9 @@ Für die Verbraucherinformation gilt das Verbraucherinformationsgesetz entsprech
 
 2. der Europäischen Gemeinschaft oder der Europäischen Union, die durch eine inhaltsgleiche Vorschrift der Europäischen Union ersetzt worden ist, durch den Verweis auf die ersetzende Vorschrift anpassen.
 
-### Anlage 1 — (zu § 7d Absatz 1c)
+### Anlage 1 — (zu § 7d Absatz 1c) Regionen im Sinne von Artikel 1 Absatz 1 der Delegierten Verordnung (EU) 2024/2159
+
+(Fundstelle: BGBl. 2024 I Nr. 405, S. 10)
 
 1. Bestimmtes Anbaugebiet Ahr
 
@@ -1336,7 +1642,9 @@ Für die Verbraucherinformation gilt das Verbraucherinformationsgesetz entsprech
 
 11. Bestimmtes Anbaugebiet Württemberg
 
-### Anlage 2 — (zu § 7d Absatz 1d)
+### Anlage 2 — (zu § 7d Absatz 1d) Regionen im Sinne von Artikel 1 Absatz 1 der Delegierten Verordnung (EU) 2024/2146
+
+(Fundstelle: BGBl. 2024 I Nr. 405, S. 11)
 
 1. Bestimmtes Anbaugebiet Baden
 

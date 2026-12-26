@@ -44,9 +44,21 @@ Die Versicherungsunternehmen haben ihre Bilanz und ihre Gewinn- und Verlust-Rech
 
 (1) Lebens- und Krankenversicherungsunternehmen haben zusätzlich jeweils gesonderte versicherungstechnische Gewinn- und Verlust-Rechnungen nach Formular F.200.01 aufzustellen, und zwar
 
-1. bis einschließlich Zeile ZE1300 a)für das gesamte selbst abgeschlossene Versicherungsgeschäft,b)für das gesamte in Rückdeckung übernommene Versicherungsgeschäft; für das gesamte selbst abgeschlossene Versicherungsgeschäft, für das gesamte in Rückdeckung übernommene Versicherungsgeschäft;
+1. bis einschließlich Zeile ZE1300
 
-2. bis einschließlich Zeile ZE0690 a)für das gesamte inländische und das im Wege des Dienstleistungsverkehrs gemäß § 57 Absatz 3 und 4 des Versicherungsaufsichtsgesetzes selbst abgeschlossene ausländische Versicherungsgeschäft,b)für das gesamte durch Niederlassungen im Ausland selbst abgeschlossene Versicherungsgeschäft,c)jeweils für das durch eine Niederlassung in einem anderen Mitglied- oder Vertragsstaat selbst abgeschlossene Versicherungsgeschäft. für das gesamte inländische und das im Wege des Dienstleistungsverkehrs gemäß § 57 Absatz 3 und 4 des Versicherungsaufsichtsgesetzes selbst abgeschlossene ausländische Versicherungsgeschäft, für das gesamte durch Niederlassungen im Ausland selbst abgeschlossene Versicherungsgeschäft, jeweils für das durch eine Niederlassung in einem anderen Mitglied- oder Vertragsstaat selbst abgeschlossene Versicherungsgeschäft.
+a) für das gesamte selbst abgeschlossene Versicherungsgeschäft,
+
+b) für das gesamte in Rückdeckung übernommene Versicherungsgeschäft;
+
+2. bis einschließlich Zeile ZE0690
+
+a) für das gesamte inländische und das im Wege des Dienstleistungsverkehrs gemäß § 57 Absatz 3 und 4 des Versicherungsaufsichtsgesetzes selbst abgeschlossene ausländische Versicherungsgeschäft,
+
+b) für das gesamte durch Niederlassungen im Ausland selbst abgeschlossene Versicherungsgeschäft,
+
+c) jeweils für das durch eine Niederlassung in einem anderen Mitglied- oder Vertragsstaat selbst abgeschlossene Versicherungsgeschäft.
+
+Die gesonderten versicherungstechnischen Gewinn- und Verlust-Rechnungen gemäß Satz 1 entfallen, soweit ihre Aufstellung nach dem betriebenen Versicherungsgeschäft ausscheidet.
 
 (2) Die gesonderte versicherungstechnische Gewinn- und Verlust-Rechnung für das durch eine Niederlassung in einem anderen Mitglied- oder Vertragsstaat selbst abgeschlossene Versicherungsgeschäft gemäß Absatz 1 Satz 1 Nummer 2 Buchstabe c kann entfallen, sofern die gebuchten Bruttobeiträge der Niederlassung nicht mehr als 500 000 Euro betragen.
 
@@ -56,11 +68,69 @@ Die Versicherungsunternehmen haben ihre Bilanz und ihre Gewinn- und Verlust-Rech
 
 (1) Schaden- und Unfallversicherungsunternehmen haben zusätzlich jeweils gesonderte versicherungstechnische Gewinn- und Verlust-Rechnungen nach Formular F.200.01 aufzustellen, und zwar
 
-1. bis einschließlich Zeile ZE1300 a)für das gesamte selbst abgeschlossene Versicherungsgeschäft,b)für folgende Versicherungszweige des selbst abgeschlossenen Versicherungsgeschäfts: aa)Unfallversicherung,bb)Haftpflichtversicherung,cc)Luft- und Raumfahrt-Haftpflichtversicherung,dd)Kraftfahrtversicherung,ee)Feuerversicherung,ff)Verbundene Hausratversicherung,gg)Verbundene Wohngebäudeversicherung,hh)Transportversicherung,ii)Luftfahrtversicherung,jj)Kredit- und Kautionsversicherung,kk)Rechtsschutzversicherung,ll)Beistandsleistungsversicherung,mm)Sonstige Sachversicherung,c)für folgende Versicherungsarten des selbst abgeschlossenen Versicherungsgeschäfts: aa)Kraftfahrzeug-Haftpflichtversicherungen,bb)Sonstige Kraftfahrtversicherungen,cc)Cyberversicherungen Stand alone,d)für das gesamte in Rückdeckung übernommene Versicherungsgeschäft,e)für jeden der unter Buchstabe b genannten Versicherungszweige sowie die Versicherungszweige Lebensversicherung und Krankenversicherung des in Rückdeckung übernommenen Versicherungsgeschäfts,f)für das in Rückdeckung übernommene Versicherungsgeschäft in der in Buchstabe c Doppelbuchstabe cc genannten Versicherungsart; für das gesamte selbst abgeschlossene Versicherungsgeschäft, für folgende Versicherungszweige des selbst abgeschlossenen Versicherungsgeschäfts: aa)Unfallversicherung,bb)Haftpflichtversicherung,cc)Luft- und Raumfahrt-Haftpflichtversicherung,dd)Kraftfahrtversicherung,ee)Feuerversicherung,ff)Verbundene Hausratversicherung,gg)Verbundene Wohngebäudeversicherung,hh)Transportversicherung,ii)Luftfahrtversicherung,jj)Kredit- und Kautionsversicherung,kk)Rechtsschutzversicherung,ll)Beistandsleistungsversicherung,mm)Sonstige Sachversicherung, Unfallversicherung, Haftpflichtversicherung, Luft- und Raumfahrt-Haftpflichtversicherung, Kraftfahrtversicherung, Feuerversicherung, Verbundene Hausratversicherung, Verbundene Wohngebäudeversicherung, Transportversicherung, Luftfahrtversicherung, Kredit- und Kautionsversicherung, Rechtsschutzversicherung, Beistandsleistungsversicherung, Sonstige Sachversicherung, für folgende Versicherungsarten des selbst abgeschlossenen Versicherungsgeschäfts: aa)Kraftfahrzeug-Haftpflichtversicherungen,bb)Sonstige Kraftfahrtversicherungen,cc)Cyberversicherungen Stand alone, Kraftfahrzeug-Haftpflichtversicherungen, Sonstige Kraftfahrtversicherungen, Cyberversicherungen Stand alone, für das gesamte in Rückdeckung übernommene Versicherungsgeschäft, für jeden der unter Buchstabe b genannten Versicherungszweige sowie die Versicherungszweige Lebensversicherung und Krankenversicherung des in Rückdeckung übernommenen Versicherungsgeschäfts, für das in Rückdeckung übernommene Versicherungsgeschäft in der in Buchstabe c Doppelbuchstabe cc genannten Versicherungsart;
+1. bis einschließlich Zeile ZE1300
+
+a) für das gesamte selbst abgeschlossene Versicherungsgeschäft,
+
+b) für folgende Versicherungszweige des selbst abgeschlossenen Versicherungsgeschäfts:
+
+aa) Unfallversicherung,
+
+bb) Haftpflichtversicherung,
+
+cc) Luft- und Raumfahrt-Haftpflichtversicherung,
+
+dd) Kraftfahrtversicherung,
+
+ee) Feuerversicherung,
+
+ff) Verbundene Hausratversicherung,
+
+gg) Verbundene Wohngebäudeversicherung,
+
+hh) Transportversicherung,
+
+ii) Luftfahrtversicherung,
+
+jj) Kredit- und Kautionsversicherung,
+
+kk) Rechtsschutzversicherung,
+
+ll) Beistandsleistungsversicherung,
+
+mm) Sonstige Sachversicherung,
+
+c) für folgende Versicherungsarten des selbst abgeschlossenen Versicherungsgeschäfts:
+
+aa) Kraftfahrzeug-Haftpflichtversicherungen,
+
+bb) Sonstige Kraftfahrtversicherungen,
+
+cc) Cyberversicherungen Stand alone,
+
+d) für das gesamte in Rückdeckung übernommene Versicherungsgeschäft,
+
+e) für jeden der unter Buchstabe b genannten Versicherungszweige sowie die Versicherungszweige Lebensversicherung und Krankenversicherung des in Rückdeckung übernommenen Versicherungsgeschäfts,
+
+f) für das in Rückdeckung übernommene Versicherungsgeschäft in der in Buchstabe c Doppelbuchstabe cc genannten Versicherungsart;
 
 2. bis einschließlich Zeile ZE1300 für das selbst abgeschlossene und für das in Rückdeckung übernommene Geschäft im Versicherungszweig „Sonstige Schadenversicherung“;
 
-3. bis einschließlich Zeile ZE0690 a)für das gesamte inländische selbst abgeschlossene Versicherungsgeschäft,b)für das gesamte ausländische selbst abgeschlossene Versicherungsgeschäft,c)jeweils für das durch eine Niederlassung in einem anderen Mitglied- oder Vertragsstaat selbst abgeschlossene Versicherungsgeschäft,d)für das in Rückdeckung übernommene Versicherungsgeschäft inländischer Vorversicherer,e)für das in Rückdeckung übernommene Versicherungsgeschäft ausländischer Vorversicherer,f)für die selbst abgeschlossenen Unfallversicherungen mit Beitragsrückgewähr. für das gesamte inländische selbst abgeschlossene Versicherungsgeschäft, für das gesamte ausländische selbst abgeschlossene Versicherungsgeschäft, jeweils für das durch eine Niederlassung in einem anderen Mitglied- oder Vertragsstaat selbst abgeschlossene Versicherungsgeschäft, für das in Rückdeckung übernommene Versicherungsgeschäft inländischer Vorversicherer, für das in Rückdeckung übernommene Versicherungsgeschäft ausländischer Vorversicherer, für die selbst abgeschlossenen Unfallversicherungen mit Beitragsrückgewähr.
+3. bis einschließlich Zeile ZE0690
+
+a) für das gesamte inländische selbst abgeschlossene Versicherungsgeschäft,
+
+b) für das gesamte ausländische selbst abgeschlossene Versicherungsgeschäft,
+
+c) jeweils für das durch eine Niederlassung in einem anderen Mitglied- oder Vertragsstaat selbst abgeschlossene Versicherungsgeschäft,
+
+d) für das in Rückdeckung übernommene Versicherungsgeschäft inländischer Vorversicherer,
+
+e) für das in Rückdeckung übernommene Versicherungsgeschäft ausländischer Vorversicherer,
+
+f) für die selbst abgeschlossenen Unfallversicherungen mit Beitragsrückgewähr.
+
+Die gesonderten versicherungstechnischen Gewinn- und Verlust-Rechnungen gemäß Satz 1 entfallen, soweit ihre Aufstellung nach dem betriebenen Versicherungsgeschäft ausscheidet.
 
 (2) Die gesonderten versicherungstechnischen Gewinn- und Verlust-Rechnungen für das selbst abgeschlossene und das in Rückdeckung übernommene Versicherungsgeschäft gemäß Absatz 1 Satz 1 Nummer 1 Buchstabe b und e können für einen Versicherungszweig entfallen, wenn
 
@@ -68,7 +138,11 @@ Die Versicherungsunternehmen haben ihre Bilanz und ihre Gewinn- und Verlust-Rech
 
 2. es sich nicht um einen der drei beitragsmäßig größten Versicherungszweige des Versicherungsunternehmens handelt.
 
+Werden für einen Versicherungszweig keine gesonderten versicherungstechnischen Gewinn- und Verlust-Rechnungen aufgestellt, ist er in den gesonderten versicherungstechnischen Gewinn- und Verlust-Rechnungen nach Absatz 1 Satz 1 Nummer 2 mitzuerfassen. Satz 1 gilt entsprechend für die gesonderten versicherungstechnischen Gewinn- und Verlust-Rechnungen gemäß Absatz 1 Satz 1 Nummer 1 Buchstabe c und Nummer 3 Buchstabe c und f.
+
 (3) Zu den Schaden- und Unfallversicherungsunternehmen gehören alle Versicherungsunternehmen, die im selbst abgeschlossenen Versicherungsgeschäft einen oder mehrere der Versicherungszweige betreiben, die in der Anlage 1 Abschnitt C unter den Kennzahlen 03 bis 26 und 29 aufgeführt sind.
+
+> (+++ § 4 Abs. 1 Satz 2: zur Anwendung vgl. § 22 Abs. 2 +++) (+++ § 4 Abs. 2: zur Anwendung vgl. § 6 Satz 5 +++) (+++ § 4 Abs. 2 Satz 2: zur Anwendung vgl. § 22 Abs. 2 +++)
 
 ### § 5 — Gesonderte Gewinn- und Verlust-Rechnungen in besonderen Fällen
 
@@ -86,9 +160,33 @@ Rückversicherungsunternehmen haben zusätzlich jeweils gesonderte versicherungs
 
 2. bis einschließlich Zeile ZE0690 für das gesamte von ausländischen Vorversicherern in Rückdeckung übernommene Versicherungsgeschäft;
 
-3. bis einschließlich Zeile ZE1300 für die Versicherungsart Cyberversicherung Stand alone und für die folgenden Versicherungszweige: a)Lebensversicherung,b)Unfallversicherung,c)Krankenversicherung,d)Haftpflichtversicherung,e)Luft- und Raumfahrt-Haftpflichtversicherung,f)Kraftfahrtversicherung,g)Feuerversicherung,h)Transportversicherung,i)Luftfahrtversicherung,j)Kredit- und Kautionsversicherung,k)Sonstige Sachversicherung; Lebensversicherung, Unfallversicherung, Krankenversicherung, Haftpflichtversicherung, Luft- und Raumfahrt-Haftpflichtversicherung, Kraftfahrtversicherung, Feuerversicherung, Transportversicherung, Luftfahrtversicherung, Kredit- und Kautionsversicherung, Sonstige Sachversicherung;
+3. bis einschließlich Zeile ZE1300 für die Versicherungsart Cyberversicherung Stand alone und für die folgenden Versicherungszweige:
+
+a) Lebensversicherung,
+
+b) Unfallversicherung,
+
+c) Krankenversicherung,
+
+d) Haftpflichtversicherung,
+
+e) Luft- und Raumfahrt-Haftpflichtversicherung,
+
+f) Kraftfahrtversicherung,
+
+g) Feuerversicherung,
+
+h) Transportversicherung,
+
+i) Luftfahrtversicherung,
+
+j) Kredit- und Kautionsversicherung,
+
+k) Sonstige Sachversicherung;
 
 4. bis einschließlich Zeile ZE1300 für den Versicherungszweig Sonstige Schadenversicherung.
+
+Unter „Sonstige Sachversicherung“ sind auch die Ergebnisse der Versicherungszweige „Verbundene Hausratversicherung“ und „Verbundene Wohngebäudeversicherung“ auszuweisen. Unter „Sonstige Schadenversicherung“ sind auch die versicherungstechnischen Ergebnisse der Versicherungszweige „Rechtsschutzversicherung“ und „Beistandsleistungsversicherung“ auszuweisen. Die gesonderten versicherungstechnischen Gewinn- und Verlust-Rechnungen gemäß Satz 1 entfallen, soweit ihre Aufstellung nach dem betriebenen Versicherungsgeschäft ausscheidet. § 4 Absatz 2 gilt entsprechend.
 
 ### § 7 — Gesonderte Gewinn- und Verlust-Rechnungen der Pensionskassen
 
@@ -212,6 +310,8 @@ Rückversicherungsunternehmen haben zusätzlich formgebundene Erläuterungen mit
 
 6. das Formular F.252.01 von den Rückversicherungsunternehmen.
 
+Abweichend von Satz 1 haben kleine Versicherungsunternehmen im Sinne des § 211 des Versicherungsaufsichtsgesetzes, Pensionskassen, Sterbekassen und Rückversicherungsunternehmen in Abwicklung der Bundesanstalt diese Formulare spätestens fünf Monate nach Schluss des Geschäftsjahres einzureichen.
+
 (2) Die folgenden formgebundenen Erläuterungen gemäß den §§ 9 bis 14 sind der Bundesanstalt spätestens sechs Monate nach Schluss des Geschäftsjahres einzureichen:
 
 1. die Formulare F.110.01 bis F.113.01, F.213.01 bis F.219.01, F.030.01 und F.030.02 von den Lebensversicherungsunternehmen,
@@ -232,9 +332,29 @@ Rückversicherungsunternehmen haben zusätzlich formgebundene Erläuterungen mit
 
 1. jeweils unverzüglich nach der Aufstellung die in § 37 Absatz 1 des Versicherungsaufsichtsgesetzes bezeichneten Unterlagen mit den nach dem Versicherungsaufsichtsgesetz vorgeschriebenen versicherungsmathematischen Bestätigungen und der nach § 128 Absatz 5 des Versicherungsaufsichtsgesetzes vorgeschriebenen Bestätigung des Treuhänders für das Sicherungsvermögen;
 
-2. jeweils unverzüglich nach der Feststellunga)den Geschäftsbericht, zumindest bestehend aus aa)den in § 37 Absatz 1 Satz 1 des Versicherungsaufsichtsgesetzes bezeichneten Unterlagen mit dem Bestätigungsvermerk oder dem Vermerk über seine Versagung gemäß § 322 des Handelsgesetzbuchs,bb)dem Vorschlag des Vorstands für die Verwendung des Bilanzgewinns gemäß § 170 Absatz 2 des Aktiengesetzes,cc)dem Bericht des Aufsichtsrats an die Hauptversammlung oder die oberste Vertretung gemäß § 171 Absatz 2 des Aktiengesetzes einschließlich der nach § 172 Satz 2 und § 314 Absatz 2 und 3 des Aktiengesetzes vorgeschriebenen Inhalte,b)den Bericht des Abschlussprüfers sowie die Bemerkungen des Vorstands und des Aufsichtsrats gemäß § 37 Absatz 5 des Versicherungsaufsichtsgesetzes,c)den Bericht des Abschlussprüfers zu dem Bericht des Vorstands über die Beziehungen zu verbundenen Unternehmen gemäß § 313 Absatz 2 bis 5 des Aktiengesetzes; den Geschäftsbericht, zumindest bestehend aus aa)den in § 37 Absatz 1 Satz 1 des Versicherungsaufsichtsgesetzes bezeichneten Unterlagen mit dem Bestätigungsvermerk oder dem Vermerk über seine Versagung gemäß § 322 des Handelsgesetzbuchs,bb)dem Vorschlag des Vorstands für die Verwendung des Bilanzgewinns gemäß § 170 Absatz 2 des Aktiengesetzes,cc)dem Bericht des Aufsichtsrats an die Hauptversammlung oder die oberste Vertretung gemäß § 171 Absatz 2 des Aktiengesetzes einschließlich der nach § 172 Satz 2 und § 314 Absatz 2 und 3 des Aktiengesetzes vorgeschriebenen Inhalte, den in § 37 Absatz 1 Satz 1 des Versicherungsaufsichtsgesetzes bezeichneten Unterlagen mit dem Bestätigungsvermerk oder dem Vermerk über seine Versagung gemäß § 322 des Handelsgesetzbuchs, dem Vorschlag des Vorstands für die Verwendung des Bilanzgewinns gemäß § 170 Absatz 2 des Aktiengesetzes, dem Bericht des Aufsichtsrats an die Hauptversammlung oder die oberste Vertretung gemäß § 171 Absatz 2 des Aktiengesetzes einschließlich der nach § 172 Satz 2 und § 314 Absatz 2 und 3 des Aktiengesetzes vorgeschriebenen Inhalte, den Bericht des Abschlussprüfers sowie die Bemerkungen des Vorstands und des Aufsichtsrats gemäß § 37 Absatz 5 des Versicherungsaufsichtsgesetzes, den Bericht des Abschlussprüfers zu dem Bericht des Vorstands über die Beziehungen zu verbundenen Unternehmen gemäß § 313 Absatz 2 bis 5 des Aktiengesetzes;
+2. jeweils unverzüglich nach der Feststellung
 
-3. unverzüglich nach der Hauptversammlung oder der Versammlung der obersten Vertretung, die den Jahresabschluss entgegengenommen hat, a)den endgültigen Geschäftsbericht gemäß Nummer 2 Buchstabe a in der Fassung, wie er der Hauptversammlung oder der Versammlung der obersten Vertretung vorgelegt wurde,b)den Konzernabschluss und den Konzernlagebericht gemäß § 341i und § 341j des Handelsgesetzbuchs,c)den Bericht des Abschlussprüfers über die Prüfung des Konzernabschlusses und des Konzernlageberichts gemäß § 341k des Handelsgesetzbuchs. den endgültigen Geschäftsbericht gemäß Nummer 2 Buchstabe a in der Fassung, wie er der Hauptversammlung oder der Versammlung der obersten Vertretung vorgelegt wurde, den Konzernabschluss und den Konzernlagebericht gemäß § 341i und § 341j des Handelsgesetzbuchs, den Bericht des Abschlussprüfers über die Prüfung des Konzernabschlusses und des Konzernlageberichts gemäß § 341k des Handelsgesetzbuchs.
+a) den Geschäftsbericht, zumindest bestehend aus
+
+aa) den in § 37 Absatz 1 Satz 1 des Versicherungsaufsichtsgesetzes bezeichneten Unterlagen mit dem Bestätigungsvermerk oder dem Vermerk über seine Versagung gemäß § 322 des Handelsgesetzbuchs,
+
+bb) dem Vorschlag des Vorstands für die Verwendung des Bilanzgewinns gemäß § 170 Absatz 2 des Aktiengesetzes,
+
+cc) dem Bericht des Aufsichtsrats an die Hauptversammlung oder die oberste Vertretung gemäß § 171 Absatz 2 des Aktiengesetzes einschließlich der nach § 172 Satz 2 und § 314 Absatz 2 und 3 des Aktiengesetzes vorgeschriebenen Inhalte,
+
+b) den Bericht des Abschlussprüfers sowie die Bemerkungen des Vorstands und des Aufsichtsrats gemäß § 37 Absatz 5 des Versicherungsaufsichtsgesetzes,
+
+c) den Bericht des Abschlussprüfers zu dem Bericht des Vorstands über die Beziehungen zu verbundenen Unternehmen gemäß § 313 Absatz 2 bis 5 des Aktiengesetzes;
+
+3. unverzüglich nach der Hauptversammlung oder der Versammlung der obersten Vertretung, die den Jahresabschluss entgegengenommen hat,
+
+a) den endgültigen Geschäftsbericht gemäß Nummer 2 Buchstabe a in der Fassung, wie er der Hauptversammlung oder der Versammlung der obersten Vertretung vorgelegt wurde,
+
+b) den Konzernabschluss und den Konzernlagebericht gemäß § 341i und § 341j des Handelsgesetzbuchs,
+
+c) den Bericht des Abschlussprüfers über die Prüfung des Konzernabschlusses und des Konzernlageberichts gemäß § 341k des Handelsgesetzbuchs.
+
+Der Bestätigungsvermerk oder Vermerk nach Satz 1 Nummer 2 Buchstabe a Doppelbuchstabe aa sowie die Berichte nach Satz 1 Nummer 2 Buchstabe b und c sowie Nummer 3 Buchstabe c sind mit qualifizierter elektronischer Signatur des Abschlussprüfers einzureichen.
 
 (2) Das Original des Geschäftsberichts gemäß Absatz 1 Satz 1 Nummer 3 Buchstabe a ist handschriftlich zu unterzeichnen
 
@@ -243,6 +363,10 @@ Rückversicherungsunternehmen haben zusätzlich formgebundene Erläuterungen mit
 2. vom Treuhänder für das Sicherungsvermögen und
 
 3. vom Verantwortlichen Aktuar, sofern dieser eine versicherungsmathematische Bestätigung abzugeben hat.
+
+Im Original des Geschäftsberichts ist ferner der Bericht des Aufsichtsrats oder des entsprechenden Organs von dessen Mitgliedern handschriftlich zu unterzeichnen. Die handschriftliche Unterzeichnung nach den Sätzen 1 und 2 kann durch eine elektronische Form nach § 126a des Bürgerlichen Gesetzbuchs ersetzt werden. Für die an die Bundesanstalt zu übermittelnde elektronische Fassung ist ausreichend, wenn erkennbar ist, wer das Dokument im Original unterzeichnet hat.
+
+> (+++ § 16 Abs. 1 Nr. 2 u. 3: zur Nichtanwendung vgl. § 18 Abs. 2 +++) (+++ § 16 Abs. 2: zur Nichtanwendung vgl. § 18 Abs. 2 +++)
 
 ### § 17 — Versicherungsmathematische Gutachten der Pensions- und Sterbekassen
 
@@ -258,9 +382,17 @@ Pensions- und Sterbekassen haben der Bundesanstalt spätestens sieben Monate nac
 
 (3) § 16 Absatz 1 Nummer 1 gilt mit der Maßgabe, dass
 
-1. der Bundesanstalt unverzüglich nach Beendigung der Prüfung durch den Abschlussprüfer, spätestens sieben Monate nach Schluss des Geschäftsjahres, folgende Unterlagen einzureichen sind: a)der Bericht des Abschlussprüfers,b)der endgültige Geschäftsbericht der Niederlassung; der Bericht des Abschlussprüfers, der endgültige Geschäftsbericht der Niederlassung;
+1. der Bundesanstalt unverzüglich nach Beendigung der Prüfung durch den Abschlussprüfer, spätestens sieben Monate nach Schluss des Geschäftsjahres, folgende Unterlagen einzureichen sind:
 
-2. bei der Aufstellung des Jahresabschlusses die folgenden Beträge zu berücksichtigen sind: a)die auf das in Rückdeckung gegebene Versicherungsgeschäft entfallenden Beträge bei allen in Betracht kommenden Posten, Unterposten und Angaben, soweit für das Geschäft der Niederlassung gesonderte Rückversicherungsverträge bestehen,b)die anteilig auf das Geschäft der Niederlassung entfallenden Rückversicherungs-Erträge und Rückversicherungs-Aufwendungen und in der Bilanz zumindest die anteiligen Rückversicherungs-Anteile an den versicherungstechnischen Rückstellungen, sofern die Rückversicherungsverträge von der Generaldirektion des ausländischen Versicherungsunternehmens für das gesamte Versicherungsgeschäft abgeschlossen worden sind. die auf das in Rückdeckung gegebene Versicherungsgeschäft entfallenden Beträge bei allen in Betracht kommenden Posten, Unterposten und Angaben, soweit für das Geschäft der Niederlassung gesonderte Rückversicherungsverträge bestehen, die anteilig auf das Geschäft der Niederlassung entfallenden Rückversicherungs-Erträge und Rückversicherungs-Aufwendungen und in der Bilanz zumindest die anteiligen Rückversicherungs-Anteile an den versicherungstechnischen Rückstellungen, sofern die Rückversicherungsverträge von der Generaldirektion des ausländischen Versicherungsunternehmens für das gesamte Versicherungsgeschäft abgeschlossen worden sind.
+a) der Bericht des Abschlussprüfers,
+
+b) der endgültige Geschäftsbericht der Niederlassung;
+
+2. bei der Aufstellung des Jahresabschlusses die folgenden Beträge zu berücksichtigen sind:
+
+a) die auf das in Rückdeckung gegebene Versicherungsgeschäft entfallenden Beträge bei allen in Betracht kommenden Posten, Unterposten und Angaben, soweit für das Geschäft der Niederlassung gesonderte Rückversicherungsverträge bestehen,
+
+b) die anteilig auf das Geschäft der Niederlassung entfallenden Rückversicherungs-Erträge und Rückversicherungs-Aufwendungen und in der Bilanz zumindest die anteiligen Rückversicherungs-Anteile an den versicherungstechnischen Rückstellungen, sofern die Rückversicherungsverträge von der Generaldirektion des ausländischen Versicherungsunternehmens für das gesamte Versicherungsgeschäft abgeschlossen worden sind.
 
 (4) Zusätzlich haben die ausländischen Versicherungsunternehmen der Bundesanstalt für das gesamte Versicherungsgeschäft einzureichen
 
@@ -322,6 +454,8 @@ Die Vorschriften dieses Kapitels gelten für die folgenden Versicherungsunterneh
 
 2. zu den drei beitragsmäßig größten Versicherungszweigen des Unternehmens zählt.
 
+§ 4 Absatz 1 Satz 2 und Absatz 2 Satz 2 gilt entsprechend.
+
 ## Kapitel 4: Ausfüllen der Formulare und Einreichung
 
 ### § 23 — Kennzahlen und Versicherungszweige
@@ -367,6 +501,8 @@ Die Vorschriften dieses Kapitels gelten für die folgenden Versicherungsunterneh
 1. mit den nach Absatz 1 und 2 Satz 1 zu übermittelnden quantitativen Formularteilen in der jeweiligen Meldedatei auch den quantitativen Formularteil des Formulars nach § 19 der Kapitalausstattungs-Verordnung für das jeweilige Geschäftsjahr zu übermitteln,
 
 2. mit den nach Absatz 1 und 2 Satz 2 zu übermittelnden qualitativen Formularteilen in der jeweiligen Meldedatei auch den qualitativen Formularteil des Formulars nach § 19 der Kapitalausstattungs-Verordnung für das jeweilige Geschäftsjahr zu übermitteln.
+
+§ 19 der Kapitalausstattungs-Verordnung bleibt unberührt.
 
 (4) Eine Meldedatei mit quantitativen Formularteilen und eine Meldedatei mit qualitativen Formularteilen können zusammen in einem Meldevorgang übermittelt werden.
 
@@ -418,23 +554,526 @@ Diese Verordnung ist auf Versicherungsvereine auf Gegenseitigkeit, die auf Grund
 
 (5) Auf den internen jährlichen Bericht für ein Geschäftsjahr, das vor dem 1. Januar 2025 endet, und auf den internen vierteljährlichen Zwischenbericht für ein Berichtsvierteljahr, das vor dem 1. Januar 2025 begonnen hat, ist die Versicherungsberichterstattungs-Verordnung in der bis zum 16. Dezember 2024 geltenden Fassung anzuwenden.
 
-### Anlage 1 — (zu § 23)
+### Anlage 1 — (zu § 23) Kennzahlen und Versicherungszweige
+
+(Fundstelle: BGBl. I 2017, 2866 - 2882 bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Abschnitt A
+
+Die Formen des Versicherungsgeschäfts und die dafür zu setzenden Kennzahlen
+
+| 1 | } } } | selbst abgeschlossenes Versicherungsgeschäft | – brutto |
+| --- | --- | --- | --- |
+| 2 | – in Rückdeckung gegeben |  |  |
+| 3 | – netto |  |  |
+| 4 | } } } | in Rückdeckung übernommenes Versicherungsgeschäft | – brutto |
+| 5 | – in Rückdeckung gegeben |  |  |
+| 6 | – netto |  |  |
+| 7 | } } } | gesamtes Versicherungsgeschäft | – brutto |
+| 8 | – in Rückdeckung gegeben |  |  |
+| 9 | – netto |  |  |
+
+Abschnitt B
+
+Die regionale Herkunft des Versicherungsgeschäfts und die dafür zu setzenden Kennzahlen
+
+| 01 | Inländisches Versicherungsgeschäft (insgesamt) |
+| --- | --- |
+| 21 | Dänemark |
+| 22 | Finnland |
+| 23 | Island |
+| 24 | Norwegen |
+| 25 | Schweden |
+| 31 | Griechenland |
+| 32 | Italien |
+| 33 | Portugal |
+| 34 | Spanien |
+| 41 | Belgien |
+| 42 | Frankreich |
+| 43 | Großbritannien |
+| 44 | Irland |
+| 45 | Liechtenstein |
+| 46 | Luxemburg |
+| 47 | Niederlande |
+| 48 | Österreich |
+| 49 | Schweiz |
+| 51 | Polen |
+| 52 | Slowakei |
+| 53 | Tschechien |
+| 54 | Ungarn |
+| 55 | Estland |
+| 56 | Lettland |
+| 57 | Litauen |
+| 58 | Slowenien |
+| 59 | Malta |
+| 60 | Zypern |
+| 61 | Rumänien |
+| 62 | Bulgarien |
+| 63 | Kroatien |
+| 70 | (weggefallen) |
+| 71 | (weggefallen) |
+| 72 | Europäischer Wirtschaftsraum (EWR) |
+| 73 | (weggefallen) |
+| 81 | (weggefallen) |
+| 99 | Ausländisches Versicherungsgeschäft (insgesamt) |
+| 00 | Gesamtes Versicherungsgeschäft |
+
+Abschnitt C
+
+Die Zusammenfassung von Versicherungsarten zu Versicherungszweigen (Vz) und die dafür zu setzenden Kennzahlen (Kz)
+
+| Vz-Kz | Bezeichnung der Versicherung | Sparten-Nummer nach Anlage 1 zum VAG |
+| --- | --- | --- |
+| 01 | Vz: Lebensversicherung | 19; 20; 21; 22; 23; 24 |
+| 01.1 | Einzelversicherung mit Überschussbeteiligung, bei der das Anlagerisiko vom Versicherungsunternehmen getragen wird (ohne Zusatzversicherungen) | 19; 20 |
+| 01.1.1 | Kapitalbildende Lebensversicherung mit überwiegendem Todesfallcharakter (einschließlich vermögensbildender Lebensversicherung) | 19; 20 |
+| 01.1.2 | Risikoversicherung | 19 |
+| 01.1.3 | Kapitalbildende Lebensversicherung mit überwiegendem Erlebensfallcharakter | 19 |
+| 01.1.4 | Berufsunfähigkeits-Versicherung | 19 |
+| 01.1.5 | Pflegerentenversicherung | 19 |
+| 01.1.6 | übrige und nicht aufgegliederte Einzelversicherung (einschließlich der Heirats- und Geburtenversicherung), aber ohne Sonstige Lebensversicherung | 19; 20 |
+| 01.1.7 | Kapitalbildende Lebensversicherung mit überwiegendem Erlebensfallcharakter nach § 1 AltZertG | 19 |
+| 01.1.8 | Paneuropäisches Privates Pensionsprodukt gemäß der Verordnung (EU) 2019/1238 in der Ansparphase⁰ | 19 |
+| 01.2 | Kollektivversicherung mit Überschussbeteiligung, bei der das Anlagerisiko vom Versicherungsunternehmen getragen wird (ohne Zusatzversicherungen) | 19; 20 |
+| 01.2.1 | Kapitalversicherung mit überwiegendem Todesfallcharakter (ohne Kennzahlen 01.2.2 und 01.2.3) | 19 |
+| 01.2.2 | Bausparrisikoversicherung | 19 |
+| 01.2.3 | Restschuldversicherung | 19 |
+| 01.2.4 | übrige und nicht aufgegliederte Kollektivversicherung (einschließlich der Heirats- und Geburtenversicherung), aber ohne Sonstige Lebensversicherung | 19; 20 |
+| 01.2.5 | Kapitalbildende Lebensversicherung mit überwiegendem Erlebensfallcharakter nach § 1 AltZertG | 19 |
+| 01.2.6 | Reine Beitragszusagen nach § 1 Absatz 2 Nummer 2a BetrAVG | 21 |
+| 01.2.7 | Paneuropäisches Privates Pensionsprodukt gemäß der Verordnung (EU) 2019/1238 in der Ansparphase⁰ | 19 |
+| 01.3 | Zusatzversicherung (zu Einzel- und Kollektivversicherungen) | 19 |
+| 01.3.1 | Unfall-Zusatzversicherung | 19 |
+| 01.3.2 | Berufsunfähigkeits-, Invaliditäts-Zusatzversicherung | 19 |
+| 01.3.3 | Risiko- und Zeitrenten-Zusatzversicherung | 19 |
+| 01.3.4 | Pflegerenten-Zusatzversicherung | 19 |
+| 01.3.5 | Sonstige Zusatzversicherung | 19 |
+| 01.4 | Sonstige Lebensversicherung | 19; 20; 21; 22; 23; 24 |
+| 01.4.1 | Lebensversicherung, bei der das Anlagerisiko vom Versicherungsnehmer getragen wird | 21 |
+| 01.4.2 | Lebensversicherung ohne Überschussbeteiligung, bei der das Anlagerisiko vom Versicherungsunternehmen getragen wird | 19; 20 |
+| 01.4.3 | Tontinengeschäfte | 22 |
+| 01.4.4 | Kapitalisierungsgeschäfte | 23 |
+| 01.4.5 | Lebensversicherung nach § 1 AltZertG, bei der das Anlagerisiko vom Versicherungsnehmer getragen wird | 21 |
+| 01.4.6 | Paneuropäisches Privates Pensionsprodukt gemäß der Verordnung (EU) 2019/1238 in der Ansparphase⁰ | 19 |
+| 01.5 | Geschäfte der Verwaltung von Versorgungseinrichtungen | 24 |
+| 02 | Vz: Krankenversicherung | 2a, b |
+| 02.1 | Einzel-Krankheitskostenvollversicherung (ambulant und stationär) | 2b |
+| 02.1.1 | Einzel-Krankheitskostenvollversicherung (ambulant und stationär), substitutiv | 2b |
+| 02.1.2 | Einzel-Krankheitskostenvollversicherung (ambulant und stationär), nicht substitutiv nach Art der Lebensversicherung | 2b |
+| 02.1.3 | Einzel-Krankheitskostenvollversicherung (ambulant und stationär) nach Art der Schadenversicherung | 2b |
+| 02.2 | selbständige Einzel-Krankheitskostenversicherung (ambulant) | 2b |
+| 02.2.1 | selbständige Einzel-Krankheitskostenversicherung (ambulant), substitutiv | 2b |
+| 02.2.2 | selbständige Einzel-Krankheitskostenversicherung (ambulant), nicht substitutiv nach Art der Lebensversicherung | 2b |
+| 02.2.3 | selbständige Einzel-Krankheitskostenversicherung (ambulant) nach Art der Schadenversicherung | 2b |
+| 02.3 | selbständige Einzel-Krankheitskostenversicherung (stationär) | 2b |
+| 02.3.1 | selbständige Einzel-Krankheitskostenversicherung (stationär), substitutiv | 2b |
+| 02.3.2 | selbständige Einzel-Krankheitskostenversicherung (stationär), nicht substitutiv nach Art der Lebensversicherung | 2b |
+| 02.3.3 | selbständige Einzel-Krankheitskostenversicherung (stationär) nach Art der Schadenversicherung | 2b |
+| 02.4 | Einzel-Krankentagegeldversicherung | 2a |
+| 02.4.1 | Krankentagegeldversicherung (ohne Kennzahlen 02.4.4 und 02.4.5), substitutiv | 2a |
+| 02.4.2 | Krankentagegeldversicherung (ohne Kennzahlen 02.4.4 und 02.4.5), nicht substitutiv nach Art der Lebensversicherung | 2a |
+| 02.4.3 | Krankentagegeldversicherung (ohne Kennzahlen 02.4.4 und 02.4.5) nach Art der Schadenversicherung | 2a |
+| 02.4.4 | Lohnfortzahlungsversicherung | 2a |
+| 02.4.5 | Restschuldversicherung | 2a |
+| 02.5 | selbständige Einzel-Krankenhaustagegeldversicherung | 2a |
+| 02.5.1 | selbständige Einzel-Krankenhaustagegeldversicherung, substitutiv | 2a |
+| 02.5.2 | selbständige Einzel-Krankenhaustagegeldversicherung, nicht substitutiv nach Art der Lebensversicherung | 2a |
+| 02.5.3 | selbständige Einzel-Krankenhaustagegeldversicherung nach Art der Schadenversicherung | 2a |
+| 02.6 | sonstige selbständige Einzel-Teilversicherung | 2a, b |
+| 02.6.1 | selbständige Zahnbehandlungsversicherung, substitutiv | 2b |
+| 02.6.2 | selbständige Zahnbehandlungsversicherung, nicht substitutiv nach Art der Lebensversicherung | 2b |
+| 02.6.3 | selbständige Zahnbehandlungsversicherung nach Art der Schadenversicherung | 2b |
+| 02.6.4 | Kurkostenversicherung (einschließlich der Kurtagegeldversicherung), substitutiv | 2a, b |
+| 02.6.5 | Kurkostenversicherung (einschließlich der Kurtagegeldversicherung), nicht substitutiv nach Art der Lebensversicherung | 2a, b |
+| 02.6.6 | Kurkostenversicherung (einschließlich der Kurtagegeldversicherung) nach Art der Schadenversicherung | 2a, b |
+| 02.6.7 | Reisekrankenversicherung (gegen festes Entgelt) | 2b |
+| 02.6.8 | sonstige Teilversicherung, substitutiv | 2a, b |
+| 02.6.9 | sonstige Teilversicherung, nicht substitutiv nach Art der Lebensversicherung | 2a, b |
+| 02.6.10 | sonstige Teilversicherung nach Art der Schadenversicherung | 2a, b |
+| 02.7 | Gruppen-Krankenversicherung (nach Einzel- und Sondertarifen) | 2a, b |
+| 02.7.1 | Gruppen-Krankheitskostenvollversicherung (ambulant und stationär), substitutiv | 2b |
+| 02.7.2 | Gruppen-Krankheitskostenvollversicherung (ambulant und stationär), nicht substitutiv nach Art der Lebensversicherung | 2b |
+| 02.7.3 | Gruppen-Krankheitskostenvollversicherung (ambulant und stationär) nach Art der Schadenversicherung | 2b |
+| 02.7.4 | selbständige Gruppen-Krankheitskostenversicherung (ambulant), substitutiv | 2b |
+| 02.7.5 | selbständige Gruppen-Krankheitskostenversicherung (ambulant), nicht substitutiv nach Art der Lebensversicherung | 2b |
+| 02.7.6 | selbständige Gruppen-Krankheitskostenversicherung (ambulant) nach Art der Schadenversicherung | 2b |
+| 02.7.7 | selbständige Gruppen-Krankheitskostenversicherung (stationär), substitutiv | 2b |
+| 02.7.8 | selbständige Gruppen-Krankheitskostenversicherung (stationär), nicht substitutiv nach Art der Lebensversicherung | 2b |
+| 02.7.9 | selbständige Gruppen-Krankheitskostenversicherung (stationär) nach Art der Schadenversicherung | 2b |
+| 02.7.10 | Gruppen-Krankentagegeldversicherung, substitutiv | 2a |
+| 02.7.11 | Gruppen-Krankentagegeldversicherung, nicht substitutiv nach Art der Lebensversicherung | 2a |
+| 02.7.12 | Gruppen-Krankentagegeldversicherung nach Art der Schadenversicherung | 2a |
+| 02.7.13 | selbständige Gruppen-Krankenhaustagegeldversicherung, substitutiv | 2a |
+| 02.7.14 | selbständige Gruppen-Krankenhaustagegeldversicherung, nicht substitutiv nach Art der Lebensversicherung | 2a |
+| 02.7.15 | selbständige Gruppen-Krankenhaustagegeldversicherung nach Art der Schadenversicherung | 2a |
+| 02.7.16 | sonstige selbständige Gruppenteilversicherung, substitutiv | 2a, b |
+| 02.7.17 | sonstige selbständige Gruppenteilversicherung, nicht substitutiv nach Art der Lebensversicherung | 2a, b |
+| 02.7.18 | sonstige selbständige Gruppenteilversicherung nach Art der Schadenversicherung | 2a, b |
+| 02.7.19 | Gruppen-Pflegepflichtversicherung | 2b |
+| 02.7.20 | freiwillige Gruppen-Pflegekostenversicherung, substitutiv | 2b |
+| 02.7.21 | freiwillige Gruppen-Pflegekostenversicherung, nicht substitutiv nach Art der Lebensversicherung | 2b |
+| 02.7.22 | freiwillige Gruppen-Pflegekostenversicherung nach Art der Schadenversicherung | 2b |
+| 02.7.23 | freiwillige Gruppen-Pflegetagegeldversicherung, substitutiv | 2a |
+| 02.7.24 | freiwillige Gruppen-Pflegetagegeldversicherung, nicht substitutiv nach Art der Lebensversicherung | 2a |
+| 02.7.25 | freiwillige Gruppen-Pflegetagegeldversicherung nach Art der Schadenversicherung | 2a |
+| 02.8 | Pflegekrankenversicherung | 2a, b |
+| 02.8.1 | Pflegepflichtversicherung | 2b |
+| 02.8.2 | freiwillige Pflegekostenversicherung, substitutiv | 2b |
+| 02.8.3 | freiwillige Pflegekostenversicherung, nicht substitutiv nach Art der Lebensversicherung | 2b |
+| 02.8.4 | freiwillige Pflegekostenversicherung nach Art der Schadenversicherung | 2b |
+| 02.8.5 | freiwillige Pflegetagegeldversicherung, substitutiv | 2a |
+| 02.8.6 | freiwillige Pflegetagegeldversicherung, nicht substitutiv nach Art der Lebensversicherung | 2a |
+| 02.8.7 | freiwillige Pflegetagegeldversicherung nach Art der Schadenversicherung | 2a |
+| 02.9 | übrige und nicht aufgegliederte Krankenversicherung (einschließlich der Beihilfeablöseversicherung) | 2a, b |
+| 03 | Vz: Unfallversicherung | 1 |
+| 03.1 | Einzelunfallversicherung ohne Beitragsrückgewähr | 1a, b, c, d |
+| 03.1.01 | Unfallvollversicherung (ohne Kennzahlen 03.1.02 und 03.1.03) | 1a, b, c |
+| 03.1.02 | Volks-Unfallvollversicherung | 1a, b, c |
+| 03.1.03 | Unfallvollversicherung aus der FUSt-Versicherung | 1a, b, c |
+| 03.1.04 | Versicherung gegen außerberufliche Unfälle | 1a, b, c |
+| 03.1.05 | Reiseunfallversicherung | 1a, b, c |
+| 03.1.06 | Sportunfallversicherung | 1a, b, c |
+| 03.1.07 | Luftfahrtunfallversicherung | 1d |
+| 03.1.08 | lebenslängliche Verkehrsmittelunfallversicherung | 1a, b, c |
+| 03.1.09 | Sportbootinsassenunfallversicherung | 1d |
+| 03.1.99 | übrige und nicht aufgegliederte Einzelunfallversicherung | 1a, b, c, d |
+| 03.3 | Gruppen-Unfallversicherung ohne Beitragsrückgewähr | 1a, b, c |
+| 03.3.1 | Gruppen-Unfallvollversicherung | 1a, b, c |
+| 03.3.3 | Gruppen-Unfallteilversicherung | 1a, b, c |
+| 03.4 | Probandenversicherung | 1b |
+| 03.5 | Kraftfahrtunfallversicherung (einschließlich der namentlichen Kraftfahrtunfallversicherung) | 1d |
+| 03.8 | Unfallversicherung mit Beitragsrückgewähr | 1a |
+| 03.8.1 | Einzel-Unfallversicherung | 1a |
+| 03.8.2 | Gruppen-Unfallversicherung | 1a |
+| 03.9 | übrige und nicht aufgegliederte Allgemeine Unfallversicherung | 1 |
+| 04 | Vz: Haftpflichtversicherung | 10b, c; 12; 13 |
+| 04.1 | Privathaftpflichtversicherung (einschließlich Sportboot- und Hundehalter-Haftpflichtversicherung) | 13 |
+| 04.2 | Betriebs- und Berufshaftpflichtversicherung | 13 |
+| 04.2.1 | Industrie- und Handelsbetriebe | 13 |
+| 04.2.2 | Baugewerbe (einschließlich Architekten und Bauingenieure) | 13 |
+| 4.2.3 | sonstige Betriebs- und Berufshaftpflichtversicherung | 13 |
+| 04.3 | Umwelt-Haftpflichtversicherung | 13 |
+| 04.3.1 | Gewässerschaden-Haftpflichtversicherung | 13 |
+| 04.3.2 | Umwelthaftpflicht-Modell | 13 |
+| 04.4 | Vermögensschaden-Haftpflichtversicherung | 13 |
+| 04.5 | Verkehrshaftungsversicherung (einschließlich der Speditions- und Rollfuhrversicherung) | 10b |
+| 04.6 | Strahlen- und Atomanlagen-Haftpflichtversicherung | 13 |
+| 04.6.1 | Strahlen-Haftpflichtversicherung | 13 |
+| 04.6.2 | Atomanlagen-Haftpflichtversicherung | 13 |
+| 04.7 | Feuerhaftungsversicherung | 13 |
+| 04.8 | See-, Binnensee- und Flussschifffahrtshaftpflichtversicherung (ohne Kollisionshaftpflichtrisiko) sowie Haftpflichtversicherung für nicht versicherungspflichtige Landfahrzeuge)¹ | 10c; 12; 13 |
+| 04.8.1 | Haftpflichtversicherung für nicht versicherungspflichtige Landfahrzeuge mit eigenem Antrieb | 10c |
+| 04.8.2 | Haftpflichtversicherung für nicht versicherungspflichtige Landfahrzeuge ohne eigenen Antrieb | 13 |
+| 04.8.3 | See-, Binnensee- und Flussschifffahrtshaftpflichtversicherung (ohne Kollisionshaftpflichtrisiko) | 12 |
+| 04.9 | übrige und nicht aufgegliederte Haftpflichtversicherung | 10b, c; 12; 13 |
+| 04.9.01 | Haus- und Grundbesitzerhaftpflichtversicherung | 13 |
+| 04.9.02 | Kraftfahrzeug-Parkplatzversicherung | 13 |
+| 04.9.03 | Kühlgüterhaftpflichtversicherung | 13 |
+| 04.9.99 | sonstige Haftpflichtversicherung | 10b, c; 12; 13 |
+| 05 | Vz: Kraftfahrtversicherung | 3; 10a |
+| 05.1 | Kraftfahrzeug-Haftpflichtversicherung | 10a |
+| 05.2 | Fahrzeugvollversicherung² | 3a, b |
+| 05.3 | Fahrzeugteilversicherung² | 3a, b |
+| 05.5 | Sonstige Kraftfahrtversicherung (05.2 und 05.3 insgesamt) |  |
+| 05.9 | übrige und nicht aufgegliederte Kraftfahrtversicherung | 3; 10a |
+| 06 | Vz: Luftfahrtversicherung (einschließlich der Raumfahrtversicherung) | 5 |
+| 06.3 | Luftfahrzeug-Kaskoversicherung | 5 |
+| 06.5 | Raumfahrzeug-Kaskoversicherung | 5 |
+| 06.5.1 | Pre-Launch-Versicherung | 5 |
+| 06.5.2 | Launch-Versicherung | 5 |
+| 06.5.3 | In-Orbit-Versicherung | 5 |
+| 06.9 | übrige und nicht aufgegliederte Luftfahrtversicherung (einschließlich der Raumfahrtversicherung) | 5 |
+| 07 | Vz: Rechtsschutzversicherung | 17 |
+| 07.1 | Rechtsschutzversicherung nach ARB | 17 |
+| 07.1.1 | Verkehrs-Rechtsschutzversicherung | 17 |
+| 07.1.2 | Fahrzeug-Rechtsschutzversicherung | 17 |
+| 07.1.3 | Fahrer-Rechtsschutzversicherung | 17 |
+| 07.1.4 | Rechtsschutzversicherung für Gewerbetreibende und freiberuflich Tätige | 17 |
+| 07.1.5 | Familien-Rechtsschutzversicherung | 17 |
+| 07.1.6 | Familien- und Verkehrs-Rechtsschutzversicherung | 17 |
+| 07.1.7 | Landwirtschafts- und Verkehrs-Rechtsschutzversicherung | 17 |
+| 07.1.8 | Rechtsschutzversicherung für Vereine | 17 |
+| 07.1.9 | Rechtsschutzversicherung für Grundstückseigentum und Miete | 17 |
+| 07.2 | Vermögensschaden-Rechtsschutzversicherung für Aufsichtsräte, Beiräte, Vorstände (VRB) | 17 |
+| 07.3 | Rechtsschutzversicherung für die Träger öffentlicher Aufgaben (ÖRB) | 17 |
+| 07.5 | Kraftfahrt-Strafrechtsschutzversicherung mit Auslands-Zivilrechtsschutzversicherung | 17 |
+| 07.6 | Spezial-Strafrechtsschutzversicherung für Unternehmen | 17 |
+| 07.9 | übrige und nicht aufgegliederte Rechtsschutzversicherung | 17 |
+| 08 | Vz: Feuerversicherung | 8a, b, d; 9 |
+| 08.1 | Feuer-Industrie-Versicherung | 8a, b, d; 9 |
+| 08.2 | landwirtschaftliche Feuerversicherung | 8a, b, d; 9 |
+| 08.3 | sonstige Feuerversicherung (einschließlich der Waldbrandversicherung) | 8a, b, d; 9 |
+| 09 | Vz: Einbruchdiebstahl und Raub(ED)-Versicherung | 9 |
+| 10 | Vz: Leitungswasser (Lw)-Versicherung | 9 |
+| 11 | Vz: Glasversicherung | 9 |
+| 12 | Vz: Sturmversicherung | 8c, d, f |
+| 12.1 | Sturmversicherung | 8c |
+| 12.3 | Gärtnerei-Sturmversicherung | 8c, d |
+| 12.4 | Versicherung weiterer Elementarschäden bei gewerblichen Risiken | 8c, d, f |
+| 13 | Vz: Verbundene Hausratversicherung³ | 8a, b, c, d, f; 9; 16h |
+| 13.1 | Verbundene Hausratversicherung ohne Einschluss weiterer Elementarschäden | 8a, b, c; 9 |
+| 13.2 | Verbundene Hausratversicherung unter Einschluss weiterer Elementarschäden | 8a, b, c, d, f; 9; 16h |
+| 14 | Vz: Verbundene Wohngebäudeversicherung⁴ | 8a, b, c, d, f; 9; 16h |
+| 14.1 | Verbundene Wohngebäudeversicherung ohne Einschluss weiterer Elementarschäden | 8a, b, c; 9; 16h |
+| 14.2 | Verbundene Wohngebäudeversicherung unter Einschluss weiterer Elementarschäden | 8a, b, c, d, f; 9 |
+| 15 | Vz: Hagelversicherung | 9 |
+| 16 | Vz: Tierversicherung | 8a, b, d; 9; 16f, g, j |
+| 16.1 | langfristige Tierlebensversicherung | 8a, b, d; 9 |
+| 16.1.1 | Pferdelebensversicherung | 8a, b, d; 9 |
+| 16.1.2 | Rindviehlebensversicherung | 8a, b, d; 9 |
+| 16.1.3 | Schweinelebensversicherung | 9 |
+| 16.1.4 | Geflügellebensversicherung | 9 |
+| 16.1.6 | Hundelebensversicherung | 8a, d; 9 |
+| 16.1.9 | übrige langfristige Tierlebensversicherung | 8a, b, d; 9 |
+| 16.2 | kurzfristige Tierversicherung | 8d; 9; 16g |
+| 16.2.1 | Trächtigkeits-, Leibesfrucht- und Fohlenversicherung | 9 |
+| 16.2.2 | Weidetierversicherung | 8d; 9 |
+| 16.2.3 | Mastviehversicherung | 9 |
+| 16.2.4 | Schlachttierversicherung (einschließlich Schlachtwertversicherung) | 9; 16g |
+| 16.2.5 | Operations-, Kastrationsversicherung | 9 |
+| 16.2.9 | übrige kurzfristige Tierversicherung | 8d; 9; 16g |
+| 16.9 | übrige und nicht aufgegliederte Tierversicherung | 8a, b, d; 9; 16f, g, j |
+| 17 | Vz: Technische Versicherungen | 8; 9 |
+| 17.1 | Maschinenversicherung (einschließlich der Baugeräteversicherung) | 8a, b, c, d, f; 9 |
+| 17.2 | Elektronikversicherung | 8a, b, c, d, f; 9 |
+| 17.4 | Montageversicherung | 8a, b, c, d, f; 9 |
+| 17.6 | Bauleistungsversicherung | 8a, b, c, d, f; 9 |
+| 17.9 | übrige und nicht aufgegliederte technische Versicherung | 8; 9 |
+| 17.9.1 | übrige technische Sachschadenversicherungen | 9 |
+| 17.9.1.1 | Reparaturkostenversicherung von Kraftwagen | 9 |
+| 17.9.1.2 | Reparaturkostenversicherung von Fernseh- und Videogeräten | 9 |
+| 17.9.1.3 | Reparaturkostenversicherung von Haushaltsgeräten | 9 |
+| 17.9.1.4 | Garantieverlängerungsversicherung von technischen Geräten | 9 |
+| 17.9.9 | sonstige technische Versicherungen | 8; 9 |
+| 18 | Vz: Einheitsversicherung | 8a, b, c, d, f; 9 |
+| 18.1 | Allgemeine Einheitsversicherung | 8a, b, c, d, f; 9 |
+| 18.2 | Juwelierwaren-Einheitsversicherung | 8a, b, c, d, f; 9 |
+| 18.3 | Rauchwaren-Einheitsversicherung | 8a, b, c, d, f; 9 |
+| 18.4 | Textilveredelungs-Einheitsversicherung | 8a, b, c, d, f; 9 |
+| 18.5 | Wäscheschutz-Einheitsversicherung | 8a, b, c, d, f; 9 |
+| 18.9 | übrige und nicht aufgegliederte Einheitsversicherung | 8a, b, c, d, f; 9 |
+| 19 | Vz: Transportversicherung | 4; 6; 7 |
+| 19.1 | Kaskoversicherung | 4; 6 |
+| 19.1.1 | Seeschifffahrts-Kaskoversicherung⁵ | 6c |
+| 19.1.2 | Binnensee- und Flussschifffahrts-Kaskoversicherung⁵ | 6a, b |
+| 19.1.5 | Schienenfahrzeug-Kaskoversicherung | 4 |
+| 19.1.6 | Sportboot-Kaskoversicherung | 6 |
+| 19.1.7 | Baurisikoversicherung | 6 |
+| 19.1.9 | übrige Kaskoversicherung | 4; 6 |
+| 19.2 | Transportgüterversicherung | 7 |
+| 19.2.2 | Transportgüterversicherung (ohne die Kennzahlen 19.2.3 bis 19.2.6) | 7 |
+| 19.2.3 | Reiselagerversicherung | 7 |
+| 19.2.5 | Container-Kaskoversicherung | 7 |
+| 19.2.6 | Tiertransportversicherung | 7 |
+| 19.2.9 | übrige Warenversicherung | 7 |
+| 19.3 | Valorenversicherung (gewerblich) | 7 |
+| 19.4 | Filmversicherung (ohne Kennzahl 29.2.01) | 7 |
+| 19.7 | Kriegsrisikoversicherung | 6; 7 |
+| 19.9 | übrige und nicht aufgegliederte Transportversicherung (einschließlich Versicherung von Offshore-Risiken) | 4; 6; 7 |
+| 20 | Vz: Kredit- und Kautionsversicherung | 14; 15 |
+| 20.1 | Kautionsversicherung (einschließlich Baugarantieversicherung) | 15 |
+| 20.2 | Delkredereversicherung | 14 |
+| 20.2.1 | Ausfuhrkreditversicherung | 14b |
+| 20.2.2 | Warenkreditversicherung | 14a |
+| 20.2.3 | Investitionsgüterkreditversicherung | 14c |
+| 20.2.4 | Konsumentenkreditversicherung | 14a |
+| 20.2.9 | übrige und nicht aufgegliederte Delkredereversicherung | 14 |
+| 20.9 | übrige und nicht aufgegliederte Kredit- und Kautionsversicherung⁶ | 14; 15 |
+| 21 | Vz: Versicherung zusätzlicher Gefahren zur Feuer- bzw. Feuer-Betriebsunterbrechungs-Versicherung (Extended Coverage (EC)-Versicherung) | 8a, b, d; 9; 16d, e |
+| 23 | Vz: Betriebsunterbrechungs-Versicherung⁷ | 16d, e, f, i |
+| 23.1 | Feuer-Betriebsunterbrechungs-Versicherung | 16d, e |
+| 23.2 | Technische Betriebsunterbrechungs-Versicherung | 16d, e, f |
+| 23.3 | sonstige Betriebsunterbrechungs-Versicherung | 16d, e, f, i |
+| 24 | Vz: Beistandsleistungsversicherung | 10a; 18 |
+| 24.1 | Schutzbriefversicherung | 18 |
+| 24.2 | Sportboot-Serviceversicherung | 18 |
+| 24.3 | Flugrückholkostenversicherung | 18 |
+| 24.4 | Schutzbriefversicherung unter Einschluss der sog. Mallorca-Police⁸ | 10a; 18 |
+| 24.9 | übrige und nicht aufgegliederte Beistandsleistungsversicherung | 18 |
+| 25 | Vz: Luft- und Raumfahrzeug-Haftpflichtversicherung | 11 |
+| 25.1 | Luftfahrt-Haftpflichtversicherung (einschließlich der Luftfrachtführer-Haftpflichtversicherung) | 11 |
+| 25.2 | Raumfahrzeug-Haftpflichtversicherung | 11 |
+| 26 | Vz: Cyberversicherung (einschließlich der Betriebsunterbrechungsversicherung aufgrund von Cybervorfällen) | 9; 13; 16 d, e, f, i, k |
+| 26.1 | Cyberversicherung Stand alone | 9; 13; 16 d, e, f, i, k |
+| 26.2 | Cyberversicherung Cyber-Zusatzdeckungen | 9; 13; 16 d, e, f, i, k |
+| 28 | Vz: Sonstige Sachversicherung (09, 10, 11, 12, 15, 16, 17, 18, 21 und 23 insgesamt) |  |
+| 29 | Vz: Sonstige Schadenversicherung | 3; 7; 8; 9; 13; 16; 18 |
+| 29.1 | sonstige Sachschadenversicherung | 3; 8; 9 |
+| 29.1.01 | Schwamm- und Hausbockkäferversicherung | 9 |
+| 29.1.02 | Ausstellungsversicherung | 8a, b, c, d, f; 9 |
+| 29.1.03 | Fahrradversicherung | 8a, b, d; 9 |
+| 29.1.04 | Garderobenversicherung | 8a, b, c, d, f; 9 |
+| 29.1.05 | Jagd- und Sportwaffenversicherung | 8a, b, c, d, f; 9 |
+| 29.1.06 | Musikinstrumenteversicherung | 8a, b, c, d, f; 9 |
+| 29.1.07 | Fotoapparateversicherung | 8a, b, c, d, f; 9 |
+| 29.1.08 | Kühlgüterversicherung | 8a, b, d; 9 |
+| 29.1.09 | Warenversicherung in Tiefkühlanlagen | 8a, b, d; 9 |
+| 29.1.10 | Atomanlagen-Sachversicherung | 8a, b, d, e; 9 |
+| 29.1.11 | Automatenversicherung | 8a, b, c, d, f; 9 |
+| 29.1.12 | Reisegepäckversicherung | 8a, b, c; 9 |
+| 29.1.13 | Kraftfahrtgepäckversicherung | 8a; 9 |
+| 29.1.14 | Valorenversicherung (privat) | 8a, b, c, d, f; 9 |
+| 29.1.15 | Freizeitsportgeräteversicherung (einschließlich der Skibruchversicherung) | 8a, b, c, d, f; 9 |
+| 29.1.16 | Verderbschadenversicherung | 9 |
+| 29.1.17 | Gärtnerei-Verderbschadenversicherung | 8a, b, c, d; 9 |
+| 29.1.19 | Campingversicherung | 8a, b, c; 9 |
+| 29.1.20 | Versicherung von Kunstgegenständen | 8a, b, c, d, f; 9 |
+| 29.1.21 | Versicherung von Auktionen | 8a, b, c, d, f; 9 |
+| 29.1.22 | Brillenversicherung | 9 |
+| 29.1.99 | übrige und nicht aufgegliederte Sachschadenversicherung | 3; 8; 9 |
+| 29.3 | sonstige Vermögensschadenversicherung | 16 |
+| 29.3.01 | Boykott- und Streikversicherung | 16d |
+| 29.3.02 | Reise-Rücktrittskosten-Versicherung | 16j |
+| 29.3.04 | Lizenzverlustversicherung | 16h |
+| 29.3.05 | Tierkrankenversicherung | 16f, j |
+| 29.3.06 | Maschinengarantieversicherung | 16i |
+| 29.3.07 | Datenmissbrauchversicherung | 16i |
+| 29.3.08 | Scheckkartenversicherung von Scheckkarteninhabern | 16j |
+| 29.3.10 | Insolvenzversicherung | 16i |
+| 29.3.11 | Schlüsselverlustversicherung | 16j |
+| 29.3.12 | Garantieversicherung von Kraftfahrzeugen | 16j |
+| 29.3.13 | Mietverlustversicherung | 16h, j, k |
+| 29.3.14 | Raumfahrzeug-Vermögensschadenversicherung | 16 |
+| 29.3.15 | Milchgeldausfallversicherung | 16d, i |
+| 29.3.16 | Produktschutzversicherung | 16d, e, f |
+| 23.3.99 | übrige und nicht aufgegliederte Vermögensschadenversicherung | 16 |
+| 29.4 | sonstige gemischte Versicherung | 7; 8; 9; 13; 16 |
+| 29.4.02 | Tank- und Fassleckageversicherung | 9; 16d |
+| 29.4.03 | Filmtheater-Einheitsversicherung | 8a, b, c, d; 9; 13; 16e |
+| 29.4.04 | Versicherung von Winzerbetrieben gegen Frostschäden | 9; 16i |
+| 29.4.05 | Allgefahrenversicherung | 8; 9; 13; 16 |
+| 29.4.06 | Inhaltsversicherung für Geschäfte und Betriebe | 8a, b, c, 9; 16k |
+| 29.4.07 | Erweiterte Haushaltsversicherung | 8a, b, c, d, f; 9; 13 |
+| 29.4.08 | Dynamische Sachversicherung | 7; 8a, b, c, d, f; 9; 16d, e, f |
+| 29.4.99 | übrige und nicht aufgegliederte gemischte Versicherung | 8; 9; 13; 16 |
+| 29.6 | Vertrauensschadenversicherung | 9; 16h, i |
+| 29.6.01 | Vertrauensschadenversicherung (ohne Kennzahlen 29.6.02 bis 29.6.04) | 16i |
+| 29.6.02 | Computermissbrauchversicherung | 16i |
+| 29.6.03 | Versicherung gegen Veruntreuung von Selbstfahrervermietfahrzeugen | 9; 16h |
+| 29.6.04 | Eigenschadenversicherung von Körperschaften und Anstalten des öffentlichen Rechts | 16i |
+| 29.06.99 | übrige und nicht aufgegliederte Vertrauensschadenversicherung | 9; 16h, i |
+| 29.9 | übrige und nicht aufgegliederte sonstige Schadenversicherung | 8; 9; 13; 16; 18 |
+| 30 | Schaden- und Unfallversicherung⁹ insgesamt |  |
+| selbst abgeschlossenes Versicherungsgeschäft: | 1 bis 18 |  |
+| übernommenes Versicherungsgeschäft: | 1 bis 24 |  |
 
 _________________
 
-100 Inlandsgeschäft (einschließlich Dienstleistungsgeschäft)110Einzelversicherung mit Überschussbeteiligung, bei der das Anlagerisiko vom Versicherungsunternehmen getragen wird 111Kapitalbildende Lebensversicherung (einschließlich vermögensbildende Lebensversicherungen) mit überwiegendem Todesfallcharakter112Risikoversicherung113Kapitalbildende Lebensversicherung mit überwiegendem Erlebensfallcharakter114Berufsunfähigkeitsversicherung (einschließlich Berufsunfähigkeits-Zusatzversicherungen)115Pflegerentenversicherung (einschließlich Pflegerenten-Zusatzversicherungen)116Übrige Tarife, aber ohne Sonstige Lebensversicherung (130)117Kapitalbildende Lebensversicherung mit überwiegendem Erlebensfallcharakter nach § 1 AltZertG118Paneuropäisches Privates Pensionsprodukt gemäß der Verordnung (EU) 2019/1238 in der Ansparphase120Kollektivversicherung mit Überschussbeteiligung, bei der das Anlagerisiko vom Versicherungsunternehmen getragen wird 121Kapitalversicherung ohne eigene Vertragsabrechnung mit überwiegendem Todesfallcharakter (ohne 122 und 123)122Bausparrisikoversicherung123Restschuldversicherung124Kollektivversicherung mit eigener Vertragsabrechnung125Übrige Tarife ohne eigene Vertragsabrechnung, aber ohne Sonstige Lebensversicherung (130)126Kapitalbildende Lebensversicherung mit überwiegendem Erlebensfallcharakter nach § 1 AltZertG127Reine Beitragszusagen nach § 1 Absatz 2 Nummer 2a BetrAVG128Paneuropäisches Privates Pensionsprodukt gemäß der Verordnung (EU) 2019/1238 in der Ansparphase130Sonstige Lebensversicherung 131Lebensversicherung, bei der das Anlagerisiko vom Versicherungsnehmer getragen wird132Lebensversicherung ohne Überschussbeteiligung, bei der das Anlagerisiko vom Versicherungsunternehmen getragen wird133Tontinengeschäfte134Kapitalisierungsgeschäfte135Lebensversicherung nach § 1 AltZertG, bei der das Anlagerisiko vom Versicherungsnehmer getragen wird136Paneuropäisches Privates Pensionsprodukt gemäß der Verordnung (EU) 2019/1238, bei dem das Anlagerisiko vom Versicherungsnehmer getragen wird, in der Ansparphase140Eigenkapital und sonstige Dienstleistungen einschließlich des Geschäfts der Verwaltung von Versorgungseinrichtungen Einzelversicherung mit Überschussbeteiligung, bei der das Anlagerisiko vom Versicherungsunternehmen getragen wird 111Kapitalbildende Lebensversicherung (einschließlich vermögensbildende Lebensversicherungen) mit überwiegendem Todesfallcharakter112Risikoversicherung113Kapitalbildende Lebensversicherung mit überwiegendem Erlebensfallcharakter114Berufsunfähigkeitsversicherung (einschließlich Berufsunfähigkeits-Zusatzversicherungen)115Pflegerentenversicherung (einschließlich Pflegerenten-Zusatzversicherungen)116Übrige Tarife, aber ohne Sonstige Lebensversicherung (130)117Kapitalbildende Lebensversicherung mit überwiegendem Erlebensfallcharakter nach § 1 AltZertG118Paneuropäisches Privates Pensionsprodukt gemäß der Verordnung (EU) 2019/1238 in der Ansparphase Kapitalbildende Lebensversicherung (einschließlich vermögensbildende Lebensversicherungen) mit überwiegendem Todesfallcharakter Risikoversicherung Kapitalbildende Lebensversicherung mit überwiegendem Erlebensfallcharakter Berufsunfähigkeitsversicherung (einschließlich Berufsunfähigkeits-Zusatzversicherungen) Pflegerentenversicherung (einschließlich Pflegerenten-Zusatzversicherungen) Übrige Tarife, aber ohne Sonstige Lebensversicherung (130) Kapitalbildende Lebensversicherung mit überwiegendem Erlebensfallcharakter nach § 1 AltZertG Paneuropäisches Privates Pensionsprodukt gemäß der Verordnung (EU) 2019/1238 in der Ansparphase Kollektivversicherung mit Überschussbeteiligung, bei der das Anlagerisiko vom Versicherungsunternehmen getragen wird 121Kapitalversicherung ohne eigene Vertragsabrechnung mit überwiegendem Todesfallcharakter (ohne 122 und 123)122Bausparrisikoversicherung123Restschuldversicherung124Kollektivversicherung mit eigener Vertragsabrechnung125Übrige Tarife ohne eigene Vertragsabrechnung, aber ohne Sonstige Lebensversicherung (130)126Kapitalbildende Lebensversicherung mit überwiegendem Erlebensfallcharakter nach § 1 AltZertG127Reine Beitragszusagen nach § 1 Absatz 2 Nummer 2a BetrAVG128Paneuropäisches Privates Pensionsprodukt gemäß der Verordnung (EU) 2019/1238 in der Ansparphase Kapitalversicherung ohne eigene Vertragsabrechnung mit überwiegendem Todesfallcharakter (ohne 122 und 123) Bausparrisikoversicherung Restschuldversicherung Kollektivversicherung mit eigener Vertragsabrechnung Übrige Tarife ohne eigene Vertragsabrechnung, aber ohne Sonstige Lebensversicherung (130) Kapitalbildende Lebensversicherung mit überwiegendem Erlebensfallcharakter nach § 1 AltZertG Reine Beitragszusagen nach § 1 Absatz 2 Nummer 2a BetrAVG Paneuropäisches Privates Pensionsprodukt gemäß der Verordnung (EU) 2019/1238 in der Ansparphase Sonstige Lebensversicherung 131Lebensversicherung, bei der das Anlagerisiko vom Versicherungsnehmer getragen wird132Lebensversicherung ohne Überschussbeteiligung, bei der das Anlagerisiko vom Versicherungsunternehmen getragen wird133Tontinengeschäfte134Kapitalisierungsgeschäfte135Lebensversicherung nach § 1 AltZertG, bei der das Anlagerisiko vom Versicherungsnehmer getragen wird136Paneuropäisches Privates Pensionsprodukt gemäß der Verordnung (EU) 2019/1238, bei dem das Anlagerisiko vom Versicherungsnehmer getragen wird, in der Ansparphase Lebensversicherung, bei der das Anlagerisiko vom Versicherungsnehmer getragen wird Lebensversicherung ohne Überschussbeteiligung, bei der das Anlagerisiko vom Versicherungsunternehmen getragen wird Tontinengeschäfte Kapitalisierungsgeschäfte Lebensversicherung nach § 1 AltZertG, bei der das Anlagerisiko vom Versicherungsnehmer getragen wird Paneuropäisches Privates Pensionsprodukt gemäß der Verordnung (EU) 2019/1238, bei dem das Anlagerisiko vom Versicherungsnehmer getragen wird, in der Ansparphase Eigenkapital und sonstige Dienstleistungen einschließlich des Geschäfts der Verwaltung von Versorgungseinrichtungen
+Anmerkungen zum Abschnitt C
 
-200 Auslandsgeschäft (Niederlassungsgeschäft) Die regionale Herkunft des europäischen Versicherungsgeschäfts und die dafür zu setzenden Kennzahlen ergeben sich aus Anlage 1 Abschnitt B. Diesen Kennzahlen ist die Zahl 2 voranzusetzen. Unter dem Sammelposten mit der Kennzahl 280 („Übrige Staaten“) ist das gesamte außereuropäische Versicherungsgeschäft geschlossen zu erfassen.
+| ⁰ | Verträge in der Auszahlungsphase sind in der passenden allgemeinen Unterart (01.1.3, 01.2.4 oder 01.4.1) zu erfassen. |
+| --- | --- |
+| ¹ | Hierzu zählen alle Landfahrzeuge, deren durch die Bauart bedingte Höchstgeschwindigkeit 6 Kilometer pro Stunde nicht übersteigt oder deren Halter gemäß § 2a des Pflichtversicherungsgesetzes nicht der Pflichtversicherung in der Kraftfahrzeug-Haftpflichtversicherung unterliegen. |
+| ² | Jeweils einschließlich der Kaskoversicherung nicht versicherungspflichtiger Landfahrzeuge (mit und ohne eigenen Antrieb) gemäß Fußnote 1. |
+| ³ | Hierzu gehören alle Versicherungen des Hausrats im In- und Ausland, unabhängig davon, nach welchen Versicherungsbedingungen sie abgeschlossen wurden und ob sie eine oder mehrere Risikoarten umfassen; einschließlich der lebenslänglichen Hausratsversicherung. |
+| ⁴ | Hierzu gehören alle Versicherungen von Wohngebäuden im In- und Ausland, unabhängig davon, nach welchen Versicherungsbedingungen sie abgeschlossen wurden und ob sie eine oder mehrere Risikoarten umfassen. |
+| ⁵ | Einschließlich des Kollisionshaftpflichtrisikos. |
+| ⁶ | Hierzu gehören auch alle Risiken, bei denen der Versicherungsnehmer keine gewerbliche, bergbauliche oder freiberufliche Tätigkeit ausübt. |
+| ⁷ | Hier müssen die auf den Betriebsunterbrechungs-Teil entfallenden Anteile sämtlicher Sachschadenversicherungen ausgewiesen werden, da nach Artikel 63 der Richtlinie 91/674/EWG des Rates vom 19. Dezember 1991 über den Jahresabschluss und den konsolidierten Abschluss von Versicherungsunternehmen (ABl. L 374 vom 31.12.1991, S. 7), die zuletzt durch die Richtlinie 2006/46/EG (ABl. L 224 vom 16.8.2006, S. 1) geändert worden ist, einheitlich alle Vermögensschadenversicherungen außer der Kredit- und Kautionsversicherung in dem Posten „sonstige Versicherungszweige“ zu erfassen sind. |
+| ⁸ | Diese Kombination einer Beistandsleistungsversicherung mit einem KH-Anteil (Mallorca-Police) kann ausschließlich dem Versicherungszweig 24 zugeordnet werden, weil der KH-Anteil nur geringfügig ist und den Gesamtcharakter der Versicherung nicht beeinflusst. Die Zuordnung kombinierter Bedingungswerke kann im Einzelfall schwierig sein und sollte stets mit der Aufsichtsbehörde abgestimmt werden. |
+| ⁹ | Die Schaden- und Unfallversicherung insgesamt ergibt sich wie folgt: a) im selbst abgeschlossenen Versicherungsgeschäft: Summe der Versicherungszweige gemäß den Kennzahlen 02 bis 29; b) im in Rückdeckung übernommenen Versicherungsgeschäft: Summe der Versicherungszweige gemäß den Kennzahlen 01 bis 29; c) im gesamten Versicherungsgeschäft: Summe der unter den Buchstaben a und b genannten Versicherungszweige. |
 
-100 Todesfallrisiko 110Gemeinsame Sterbetafel für Männer und Frauen120Getrennte Sterbetafel 121Männer122Frauen Gemeinsame Sterbetafel für Männer und Frauen Getrennte Sterbetafel 121Männer122Frauen Männer Frauen
+Abschnitt D
 
-200 Berufsunfähigkeitsrisiko 210Gemeinsame BU-Wahrscheinlichkeiten für Männer und Frauen220Getrennte BU-Wahrscheinlichkeiten 221Männer222Frauen Gemeinsame BU-Wahrscheinlichkeiten für Männer und Frauen Getrennte BU-Wahrscheinlichkeiten 221Männer222Frauen Männer Frauen
+Bestandsgruppen
+
+100 Inlandsgeschäft (einschließlich Dienstleistungsgeschäft)
+
+110 Einzelversicherung mit Überschussbeteiligung, bei der das Anlagerisiko vom Versicherungsunternehmen getragen wird
+
+111 Kapitalbildende Lebensversicherung (einschließlich vermögensbildende Lebensversicherungen) mit überwiegendem Todesfallcharakter
+
+112 Risikoversicherung
+
+113 Kapitalbildende Lebensversicherung mit überwiegendem Erlebensfallcharakter
+
+114 Berufsunfähigkeitsversicherung (einschließlich Berufsunfähigkeits-Zusatzversicherungen)
+
+115 Pflegerentenversicherung (einschließlich Pflegerenten-Zusatzversicherungen)
+
+116 Übrige Tarife, aber ohne Sonstige Lebensversicherung (130)
+
+117 Kapitalbildende Lebensversicherung mit überwiegendem Erlebensfallcharakter nach § 1 AltZertG
+
+118 Paneuropäisches Privates Pensionsprodukt gemäß der Verordnung (EU) 2019/1238 in der Ansparphase
+
+120 Kollektivversicherung mit Überschussbeteiligung, bei der das Anlagerisiko vom Versicherungsunternehmen getragen wird
+
+121 Kapitalversicherung ohne eigene Vertragsabrechnung mit überwiegendem Todesfallcharakter (ohne 122 und 123)
+
+122 Bausparrisikoversicherung
+
+123 Restschuldversicherung
+
+124 Kollektivversicherung mit eigener Vertragsabrechnung
+
+125 Übrige Tarife ohne eigene Vertragsabrechnung, aber ohne Sonstige Lebensversicherung (130)
+
+126 Kapitalbildende Lebensversicherung mit überwiegendem Erlebensfallcharakter nach § 1 AltZertG
+
+127 Reine Beitragszusagen nach § 1 Absatz 2 Nummer 2a BetrAVG
+
+128 Paneuropäisches Privates Pensionsprodukt gemäß der Verordnung (EU) 2019/1238 in der Ansparphase
+
+130 Sonstige Lebensversicherung
+
+131 Lebensversicherung, bei der das Anlagerisiko vom Versicherungsnehmer getragen wird
+
+132 Lebensversicherung ohne Überschussbeteiligung, bei der das Anlagerisiko vom Versicherungsunternehmen getragen wird
+
+133 Tontinengeschäfte
+
+134 Kapitalisierungsgeschäfte
+
+135 Lebensversicherung nach § 1 AltZertG, bei der das Anlagerisiko vom Versicherungsnehmer getragen wird
+
+136 Paneuropäisches Privates Pensionsprodukt gemäß der Verordnung (EU) 2019/1238, bei dem das Anlagerisiko vom Versicherungsnehmer getragen wird, in der Ansparphase
+
+140 Eigenkapital und sonstige Dienstleistungen einschließlich des Geschäfts der Verwaltung von Versorgungseinrichtungen
+
+200 Auslandsgeschäft (Niederlassungsgeschäft)
+
+Die regionale Herkunft des europäischen Versicherungsgeschäfts und die dafür zu setzenden Kennzahlen ergeben sich aus Anlage 1 Abschnitt B. Diesen Kennzahlen ist die Zahl 2 voranzusetzen.
+
+Unter dem Sammelposten mit der Kennzahl 280 („Übrige Staaten“) ist das gesamte außereuropäische Versicherungsgeschäft geschlossen zu erfassen.
+
+Abschnitt E
+
+Aufteilung des Risikos in Risikoarten und vorzeitiger Abgang
+
+100 Todesfallrisiko
+
+110 Gemeinsame Sterbetafel für Männer und Frauen
+
+120 Getrennte Sterbetafel
+
+121 Männer
+
+122 Frauen
+
+200 Berufsunfähigkeitsrisiko
+
+210 Gemeinsame BU-Wahrscheinlichkeiten für Männer und Frauen
+
+220 Getrennte BU-Wahrscheinlichkeiten
+
+221 Männer
+
+222 Frauen
 
 300 Unfalltodrisiko
 
 400 Heiratsrisiko
 
-500 Erlebensfallrisiko 510Gemeinsame Sterbetafel für Männer und Frauen520Getrennte Sterbetafel 521Männer522Frauen Gemeinsame Sterbetafel für Männer und Frauen Getrennte Sterbetafel 521Männer522Frauen Männer Frauen
+500 Erlebensfallrisiko
+
+510 Gemeinsame Sterbetafel für Männer und Frauen
+
+520 Getrennte Sterbetafel
+
+521 Männer
+
+522 Frauen
 
 600 Pflegefallrisiko
 
@@ -442,9 +1081,49 @@ _________________
 
 800 AUZ-Risiko
 
-900 Sonstiges 910Übriges Risiko920Vorzeitiger Abgang Übriges Risiko Vorzeitiger Abgang
+900 Sonstiges
 
-### Anlage 2 — (zu § 24)
+910 Übriges Risiko
+
+920 Vorzeitiger Abgang
+
+Anmerkung zum Abschnitt E Nach den vorgegebenen Klassifikationszahlen muss stets unterschieden werden. Der zahlenmäßige Ausweis erscheint immer nur auf der tiefsten Stufe der jeweiligen Risikoart. Nicht formgebundene Aufteilungen nach tieferen Stufen (unterschiedliche Ausscheideordnungen oder weitere Risikomerkmale wie z. B. Raucher/Nichtraucher, Berufsgruppen) sind nach zwei vollen Geschäftsjahren vorzunehmen, wenn der entsprechend objektiv umschriebene Teilbestand mindestens 30 000 Risiken umfasst oder der rechnungsmäßige Ertrag mindestens 5 Prozent vom Gesamtertrag der jeweiligen Risikoart beträgt.
+
+In den Bestandsgruppen sind von den Lebensversicherungsunternehmen die Verträge zu erfassen, die
+
+a) nach dem 28. Juli 1994 abgeschlossen worden sind, aber weder unter Artikel 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG noch unter Anlage 2 Abschnitt A Nummer 9 Unternummer 6 Satz 3 fallen, oder
+
+b) zwischen dem 1. Juli 1994 und dem 28. Juli 1994 nach nicht mehr genehmigten Tarifen abgeschlossen worden sind.
+
+Unbeschadet der nachfolgenden Anmerkungen 2 und 4 ist die Aufteilung des hier zu erfassenden Bestands durch die Gliederung der Bestandsgruppen vorgegeben.
+
+Umfasst eine der nachfolgend genannten Bestandsgruppen weniger als 10 000 Einzelverträge und beträgt die Bruttobeitragseinnahme einer dieser Bestandsgruppen weniger als 3 Prozent der gesamten Bruttobeitragseinnahme des hier zu erfassenden Bestands, kann sie wie folgt behandelt werden:
+
+a) Die Bestandsgruppen 111 und 112 können in der vertragsanzahlmäßig größeren Bestandsgruppe (111 oder 112) zusammengefasst werden.
+
+b) Buchstabe a gilt entsprechend für die Bestandsgruppen 113, 114 und 115.
+
+c) Buchstabe a gilt entsprechend für die Bestandsgruppen 121, 122 und 123.
+
+Bei Wegfall einer Voraussetzung für die gemeinsame Abrechnung zweier oder mehrerer Bestandsgruppen ist der getrennte Ausweis der betroffenen Bestandsgruppe gemäß Anmerkung 2 vorzunehmen. Hierfür ist es notwendig, dass durch entsprechende Maßnahmen diese Trennung stets möglich ist. Insbesondere muss die nicht direkt zuzuordnende Rückstellung für Beitragsrückerstattung nach objektiven Kriterien aufgeteilt werden. Das Verfahren hierfür ist gegenüber der Aufsichtsbehörde in einem internen Bericht zu erläutern.
+
+Für Fremdwährungsversicherungen ist sicherzustellen, dass durch entsprechende Vorkehrungen jederzeit zumindest der Zinsverlauf getrennt ermittelt werden kann.
+
+Alternativ zu der vorgegebenen Einteilung können die Berufsunfähigkeits- und Pflegerenten-Zusatzversicherungen auch in der Bestandsgruppe der jeweiligen Hauptversicherung abgerechnet werden. Hierfür ist es notwendig, dass durch entsprechende Vorkehrungen jederzeit zumindest der Risiko- und Zinsverlauf für diese Zusatzversicherungen ermittelt werden kann. Dieses Ergebnis ist auf Anfrage der Aufsichtsbehörde mitzuteilen. Anmerkung 2 bleibt hiervon unberührt.
+
+Verträge von PEPP-Produkten in der Auszahlungsphase sind in der passenden allgemeinen Bestandsgruppe (113, 125 oder 131) zu erfassen.
+
+In der Bestandsgruppe 140 sind diejenigen Beträge zu verbuchen, die der Unternehmenssphäre zuzuordnen sind. Hierzu gehören insbesondere alle Aufwendungen und Erträge im Zusammenhang mit dem Eigenkapital, Dienstleistungen an Dritte einschließlich des Geschäftes der Verwaltung von Versorgungseinrichtungen und Ertragssteuern, soweit diese mit dem Jahresüberschuss in Zusammenhang stehen.
+
+### Anlage 2 — (zu § 24) Anwendung der Formulare
+
+(Fundstelle: BGBl. I 2017, 2883 - 2912, bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Abschnitt A
+
+Anmerkungen zu den Formularen
+
+Nr. 1: Formular F.100.01
 
 1. Die Angabe ist nur von Schaden- und Unfall-VU zu machen.
 
@@ -456,11 +1135,21 @@ _________________
 
 5. Diese Posten gelten nur für inländische Niederlassungen ausländischer VU.
 
-6. Unter diesem Posten sind auszuweisen a)von Versicherungsvereinen auf Gegenseitigkeit: Gründungsstock;b)von VU, die nicht die Rechtsform einer Kapitalgesellschaft oder eines Versicherungsvereins auf Gegenseitigkeit haben: die dem gezeichneten Kapital entsprechenden Posten;c)von inländischen Niederlassungen ausländischer VU: feste Kaution. von Versicherungsvereinen auf Gegenseitigkeit: Gründungsstock; von VU, die nicht die Rechtsform einer Kapitalgesellschaft oder eines Versicherungsvereins auf Gegenseitigkeit haben: die dem gezeichneten Kapital entsprechenden Posten; von inländischen Niederlassungen ausländischer VU: feste Kaution.
+6. Unter diesem Posten sind auszuweisen
+
+a) von Versicherungsvereinen auf Gegenseitigkeit: Gründungsstock;
+
+b) von VU, die nicht die Rechtsform einer Kapitalgesellschaft oder eines Versicherungsvereins auf Gegenseitigkeit haben: die dem gezeichneten Kapital entsprechenden Posten;
+
+c) von inländischen Niederlassungen ausländischer VU: feste Kaution.
 
 7. Von den inländischen Niederlassungen ausländischer VU sind die von der ausländischen Generaldirektion der inländischen Niederlassung als Eigenkapital gewidmeten Beträge nicht unter dem Passivposten 12, sondern hier auszuweisen.
 
-8. Unter diesem Posten sind auszuweisen a)von Versicherungsvereinen auf Gegenseitigkeit: Verlustrücklage gemäß § 193 VAG;b)von öffentlich-rechtlichen Versicherungsanstalten: Sicherheitsrücklage. von Versicherungsvereinen auf Gegenseitigkeit: Verlustrücklage gemäß § 193 VAG; von öffentlich-rechtlichen Versicherungsanstalten: Sicherheitsrücklage.
+8. Unter diesem Posten sind auszuweisen
+
+a) von Versicherungsvereinen auf Gegenseitigkeit: Verlustrücklage gemäß § 193 VAG;
+
+b) von öffentlich-rechtlichen Versicherungsanstalten: Sicherheitsrücklage.
 
 9. Versicherungsaktiengesellschaften haben diesen Posten unabhängig vom externen Ausweis (vgl. § 58 Absatz 2a Satz 2 AktG) stets hier anzugeben.
 
@@ -478,6 +1167,8 @@ _________________
 
 16. Unter diesem Posten sind auch alle diejenigen Verbindlichkeiten aus Darlehen auszuweisen, die nicht dem Passivposten 9.4. „Verbindlichkeiten gegenüber Kreditinstituten“ (Zeile ZE1220, Spalte SP0030) oder dem Passivposten 9.5. „Verbindlichkeiten aus Grundpfandrechten“ (Zeile ZE1230, Spalte SP0030) zugeordnet werden können. Hierzu gehören beispielsweise auch die bestehenden Verbindlichkeiten aus in Anspruch genommenen Berlin-Darlehen gemäß § 17 Berlinförderungsgesetz zur Finanzierung von Baumaßnahmen, sofern diese von einem Nicht-Kreditinstitut gewährt worden sind.
 
+Nr. 2: Formular F.200.01
+
 1. Diese nachrichtlichen Angaben sind nur in der gesonderten Gewinn- und Verlust-Rechnung für das selbst abgeschlossene Versicherungsgeschäft in der Versicherungsart 038 „Unfallversicherung mit Beitragsrückgewähr“ zu machen.
 
 2. Diese Posten gelten nur für das selbst abgeschlossene Versicherungsgeschäft in den Versicherungszweigen 01 „Lebensversicherung“ und 02 „Krankenversicherung“.
@@ -488,7 +1179,9 @@ _________________
 
 5. Diese Posten gelten für das selbst abgeschlossene Versicherungsgeschäft. Hinsichtlich der Regulierungsaufwendungen gelten sie auch für das in Rückdeckung übernommene Versicherungsgeschäft, soweit die Aufwendungen durch eigene Regulierungstätigkeit entstanden sind.
 
-6. Dieser Posten gilt nicht für Krankenversicherungsunternehmen. Die Aufwendungen für Rückkäufe, Rückgewährbeträge und Austrittsvergütungen sind abweichend vom externen Ausweis (§ 41 RechVersV) in der Gewinn- und Verlust-Rechnung getrennt von den Aufwendungen für Versicherungsfälle darzustellen.
+6. Dieser Posten gilt nicht für Krankenversicherungsunternehmen.
+
+Die Aufwendungen für Rückkäufe, Rückgewährbeträge und Austrittsvergütungen sind abweichend vom externen Ausweis (§ 41 RechVersV) in der Gewinn- und Verlust-Rechnung getrennt von den Aufwendungen für Versicherungsfälle darzustellen.
 
 7. In diesem Posten sind auch die an die Versicherungsvertreter gezahlten sonstigen Bezüge auszuweisen.
 
@@ -500,11 +1193,21 @@ _________________
 
 11. Versicherungsunternehmen, die nur den Versicherungszweig 01 „Lebensversicherung“ oder den Versicherungszweig 02 „Krankenversicherung“ betreiben, haben ihr gesamtes Ergebnis aus Kapitalanlagen unter dem Posten 4 anzugeben.
 
-12. Die folgenden sonstigen Erträge sind nicht hier, sondern unter dem Posten 1.1. „gebuchte Bruttobeiträge“ auszuweisen: a)Eingänge aus abgeschriebenen oder stornierten Beitragsforderungen an die Versicherungsnehmer;b)Verminderung der Pauschalwertberichtigung zu den Beitragsforderungen an die Versicherungsnehmer. Eingänge aus abgeschriebenen oder stornierten Beitragsforderungen an die Versicherungsnehmer; Verminderung der Pauschalwertberichtigung zu den Beitragsforderungen an die Versicherungsnehmer.
+12. Die folgenden sonstigen Erträge sind nicht hier, sondern unter dem Posten 1.1. „gebuchte Bruttobeiträge“ auszuweisen:
+
+a) Eingänge aus abgeschriebenen oder stornierten Beitragsforderungen an die Versicherungsnehmer;
+
+b) Verminderung der Pauschalwertberichtigung zu den Beitragsforderungen an die Versicherungsnehmer.
 
 13. Hier sind auch die Erträge aus der Auflösung des Sonderpostens mit Rücklagenanteil auszuweisen, soweit er nicht die Kapitalanlagen betrifft.
 
-14. Die folgenden Abschreibungen sind nicht hier auszuweisen, sondern in den jeweils angegebenen Posten zu berücksichtigen: a)Die Abschreibungen von uneinbringlich gewordenen Beitragsforderungen an die Versicherungsnehmer sowie die Erhöhung der Pauschalwertberichtigung zu den Beitragsforderungen an die Versicherungsnehmer sind von dem Posten 1.1. „gebuchte Bruttobeiträge“ abzusetzen.b)Die Abschreibungen auf Kapitalanlagen sind bei der Ermittlung des Postens 4 und/oder 17 zu berücksichtigen.c)Die Abschreibungen auf die Betriebs- und Geschäftsausstattung, auf aktivierte Aufwendungen für die Ingangsetzung und Erweiterung des Geschäftsbetriebs sowie auf die unter den sonstigen immateriellen Vermögensgegenständen ausgewiesenen Kaufpreise für den Erwerb von Gesamt- oder Teil-Versicherungsbeständen und auf entgeltlich erworbene EDV-Software sind in die Aufteilung der Betriebsaufwendungen auf die Funktionsbereiche einzubeziehen. Die Abschreibungen von uneinbringlich gewordenen Beitragsforderungen an die Versicherungsnehmer sowie die Erhöhung der Pauschalwertberichtigung zu den Beitragsforderungen an die Versicherungsnehmer sind von dem Posten 1.1. „gebuchte Bruttobeiträge“ abzusetzen. Die Abschreibungen auf Kapitalanlagen sind bei der Ermittlung des Postens 4 und/oder 17 zu berücksichtigen. Die Abschreibungen auf die Betriebs- und Geschäftsausstattung, auf aktivierte Aufwendungen für die Ingangsetzung und Erweiterung des Geschäftsbetriebs sowie auf die unter den sonstigen immateriellen Vermögensgegenständen ausgewiesenen Kaufpreise für den Erwerb von Gesamt- oder Teil-Versicherungsbeständen und auf entgeltlich erworbene EDV-Software sind in die Aufteilung der Betriebsaufwendungen auf die Funktionsbereiche einzubeziehen.
+14. Die folgenden Abschreibungen sind nicht hier auszuweisen, sondern in den jeweils angegebenen Posten zu berücksichtigen:
+
+a) Die Abschreibungen von uneinbringlich gewordenen Beitragsforderungen an die Versicherungsnehmer sowie die Erhöhung der Pauschalwertberichtigung zu den Beitragsforderungen an die Versicherungsnehmer sind von dem Posten 1.1. „gebuchte Bruttobeiträge“ abzusetzen.
+
+b) Die Abschreibungen auf Kapitalanlagen sind bei der Ermittlung des Postens 4 und/oder 17 zu berücksichtigen.
+
+c) Die Abschreibungen auf die Betriebs- und Geschäftsausstattung, auf aktivierte Aufwendungen für die Ingangsetzung und Erweiterung des Geschäftsbetriebs sowie auf die unter den sonstigen immateriellen Vermögensgegenständen ausgewiesenen Kaufpreise für den Erwerb von Gesamt- oder Teil-Versicherungsbeständen und auf entgeltlich erworbene EDV-Software sind in die Aufteilung der Betriebsaufwendungen auf die Funktionsbereiche einzubeziehen.
 
 15. Der Posten erfasst auch die Zinszuführungen zu den Pensionsrückstellungen. Im Gegensatz zu allen anderen Aufwendungen für die Altersversorgung sind die Zinszuführungen zu den Pensionsrückstellungen nicht in die Funktionsbereichsaufteilung innerhalb der Versicherungstechnik einzubeziehen, sondern im allgemeinen Teil der Gewinn- und Verlust-Rechnung unter den sonstigen Aufwendungen zu belassen (vgl. § 48 Satz 2 Nummer 3 RechVersV).
 
@@ -514,11 +1217,17 @@ _________________
 
 18. Die Angaben ab Posten 26 sind unabhängig vom Ausweis im offengelegten Jahresabschluss stets hier zu machen.
 
-19. Unter diesen Posten sind auszuweisen a)von den öffentlich-rechtlichen Versicherungsanstalten die Entnahme aus oder die Einstellung in die Sicherheitsrücklage;b)von den Versicherungsvereinen auf Gegenseitigkeit die Entnahme aus oder die Einstellung in die Verlustrücklage nach § 193 VAG. von den öffentlich-rechtlichen Versicherungsanstalten die Entnahme aus oder die Einstellung in die Sicherheitsrücklage; von den Versicherungsvereinen auf Gegenseitigkeit die Entnahme aus oder die Einstellung in die Verlustrücklage nach § 193 VAG.
+19. Unter diesen Posten sind auszuweisen
+
+a) von den öffentlich-rechtlichen Versicherungsanstalten die Entnahme aus oder die Einstellung in die Sicherheitsrücklage;
+
+b) von den Versicherungsvereinen auf Gegenseitigkeit die Entnahme aus oder die Einstellung in die Verlustrücklage nach § 193 VAG.
 
 20. Versicherungsaktiengesellschaften haben unabhängig vom Ausweis dieser Rücklage im offengelegten Jahresabschluss die Entnahme aus oder die Einstellung in diese Rücklage stets hier anzugeben.
 
 21. Bei P/St tritt zu den Abschlussstichtagen, zu denen eine versicherungsmathematische Berechnung der DR nicht erfolgt, an die Stelle des Postens „Bilanzergebnis“ der Posten „Ausgleichsposten“.
+
+Nr. 3: Formular F.300.01
 
 1. Dieser Posten gilt nur für das selbst abgeschlossene Versicherungsgeschäft in den Versicherungszweigen 01 „Lebensversicherung“ und 02 „Krankenversicherung“.
 
@@ -530,17 +1239,29 @@ _________________
 
 5. Versicherungsunternehmen, die nur den Versicherungszweig 01 „Lebensversicherung“ oder den Versicherungszweig 02 „Krankenversicherung“ betreiben, haben ihr gesamtes Ergebnis aus Kapitalanlagen unter dem Posten 4 anzugeben.
 
-6. Die folgenden sonstigen Erträge sind nicht hier, sondern unter dem Posten 1.1. „gebuchte Bruttobeiträge“ auszuweisen: a)Eingänge aus abgeschriebenen oder stornierten Beitragsforderungen an die Versicherungsnehmer;b)Verminderung der Pauschalwertberichtigung zu den Beitragsforderungen an die Versicherungsnehmer. Eingänge aus abgeschriebenen oder stornierten Beitragsforderungen an die Versicherungsnehmer; Verminderung der Pauschalwertberichtigung zu den Beitragsforderungen an die Versicherungsnehmer.
+6. Die folgenden sonstigen Erträge sind nicht hier, sondern unter dem Posten 1.1. „gebuchte Bruttobeiträge“ auszuweisen:
+
+a) Eingänge aus abgeschriebenen oder stornierten Beitragsforderungen an die Versicherungsnehmer;
+
+b) Verminderung der Pauschalwertberichtigung zu den Beitragsforderungen an die Versicherungsnehmer.
 
 7. Hier sind auch die Erträge aus der Auflösung des Sonderpostens mit Rücklagenanteil auszuweisen, soweit er nicht die Kapitalanlagen betrifft.
 
-8. Hierzu gehören die in § 48 RechVersV genannten Aufwendungen. Die folgenden Abschreibungen sind nicht hier auszuweisen, sondern in den jeweils angegebenen Posten zu berücksichtigen: a)Die Abschreibungen von uneinbringlich gewordenen Beitragsforderungen an die Versicherungsnehmer sowie die Erhöhung der Pauschalwertberichtigung zu den Beitragsforderungen an die Versicherungsnehmer sind von dem Posten 1 a „gebuchte Bruttobeiträge“ abzusetzen.b)Die Abschreibungen auf Kapitalanlagen sind bei der Ermittlung des Postens 4 und/oder 17 zu berücksichtigen.c)Die Abschreibungen auf die Betriebs- und Geschäftsausstattung, auf aktivierte Aufwendungen für die Ingangsetzung und Erweiterung des Geschäftsbetriebs sowie auf die unter den sonstigen immateriellen Vermögensgegenständen ausgewiesenen Kaufpreise für den Erwerb von Gesamt- oder Teil-Versicherungsbeständen und auf entgeltlich erworbene EDV-Software sind in die Aufteilung der Betriebsaufwendungen auf die Funktionsbereiche einzubeziehen. Die Abschreibungen von uneinbringlich gewordenen Beitragsforderungen an die Versicherungsnehmer sowie die Erhöhung der Pauschalwertberichtigung zu den Beitragsforderungen an die Versicherungsnehmer sind von dem Posten 1 a „gebuchte Bruttobeiträge“ abzusetzen. Die Abschreibungen auf Kapitalanlagen sind bei der Ermittlung des Postens 4 und/oder 17 zu berücksichtigen. Die Abschreibungen auf die Betriebs- und Geschäftsausstattung, auf aktivierte Aufwendungen für die Ingangsetzung und Erweiterung des Geschäftsbetriebs sowie auf die unter den sonstigen immateriellen Vermögensgegenständen ausgewiesenen Kaufpreise für den Erwerb von Gesamt- oder Teil-Versicherungsbeständen und auf entgeltlich erworbene EDV-Software sind in die Aufteilung der Betriebsaufwendungen auf die Funktionsbereiche einzubeziehen.
+8. Hierzu gehören die in § 48 RechVersV genannten Aufwendungen. Die folgenden Abschreibungen sind nicht hier auszuweisen, sondern in den jeweils angegebenen Posten zu berücksichtigen:
+
+a) Die Abschreibungen von uneinbringlich gewordenen Beitragsforderungen an die Versicherungsnehmer sowie die Erhöhung der Pauschalwertberichtigung zu den Beitragsforderungen an die Versicherungsnehmer sind von dem Posten 1 a „gebuchte Bruttobeiträge“ abzusetzen.
+
+b) Die Abschreibungen auf Kapitalanlagen sind bei der Ermittlung des Postens 4 und/oder 17 zu berücksichtigen.
+
+c) Die Abschreibungen auf die Betriebs- und Geschäftsausstattung, auf aktivierte Aufwendungen für die Ingangsetzung und Erweiterung des Geschäftsbetriebs sowie auf die unter den sonstigen immateriellen Vermögensgegenständen ausgewiesenen Kaufpreise für den Erwerb von Gesamt- oder Teil-Versicherungsbeständen und auf entgeltlich erworbene EDV-Software sind in die Aufteilung der Betriebsaufwendungen auf die Funktionsbereiche einzubeziehen.
 
 9. Dieser Posten betrifft nur P/St und gilt nur zu den Abschlussstichtagen, zu denen eine versicherungsmathematische Berechnung der DR nicht erfolgt.
 
 10. Die Angaben ab Posten 24 sind unabhängig vom Ausweis im offengelegten Jahresabschluss stets hier zu machen.
 
 11. Bei P/St tritt zu den Abschlussstichtagen, zu denen eine versicherungsmathematische Berechnung der DR nicht erfolgt, an die Stelle des Postens „Bilanzergebnis“ der Posten „Ausgleichsposten“.
+
+Nr. 4: Formular F.101.01
 
 1. Für die Zuordnung zu den einzelnen Anlagearten gelten die Regelungen der RechVersV.
 
@@ -554,6 +1275,8 @@ _________________
 
 6. Hier ist die Differenz von Bilanz- und Zeitwert anzugeben.
 
+Nr. 5: Formular F.103.01
+
 1. Die Kapitalanlagen für Rechnung und Risiko von Inhabern von Lebensversicherungspolicen, die versicherungstechnischen Bruttorückstellungen im Bereich der Lebensversicherung, bei der das Anlagerisiko von den Versicherungsnehmern getragen wird, sowie die hierzu gehörenden Anteile der Rückversicherer an den versicherungstechnischen Bruttorückstellungen und die darauf entfallenden Depotverbindlichkeiten bleiben unberücksichtigt.
 
 2. Die Teile der Rückstellung für Beitragsrückerstattung, die auf bereits festgelegte, aber noch nicht zugeteilte Überschussanteile entfallen, gehören gemäß § 125 Absatz 2 Satz 1 Nummer 4 VAG zum Umfang des Sicherungsvermögens.
@@ -564,7 +1287,9 @@ _________________
 
 5. Die Gesamtbeträge für die einzelnen Posten in Spalte SP0010 müssen mit den jeweiligen Bilanzwerten übereinstimmen.
 
-6. Die Bilanzwerte der Grundstücke und grundstücksgleichen Rechte sind abzüglich der auf ihnen ruhenden Hypotheken, Grund- und Rentenschulden anzusetzen. Grundstücke und grundstücksgleiche Rechte, die zum Sicherungsvermögen gehören, sind in Spalte SP0020 mit ihren Anrechnungswerten für das Sicherungsvermögen anzusetzen. Wenn der Anrechnungswert geringer ist als der Bilanzwert, ist die Differenz als restliches Vermögen auszuweisen. Sofern der Anrechnungswert höher ist als der Bilanzwert, ist die Differenz in Spalte SP0040 als Minusposten anzusetzen.
+6. Die Bilanzwerte der Grundstücke und grundstücksgleichen Rechte sind abzüglich der auf ihnen ruhenden Hypotheken, Grund- und Rentenschulden anzusetzen.
+
+Grundstücke und grundstücksgleiche Rechte, die zum Sicherungsvermögen gehören, sind in Spalte SP0020 mit ihren Anrechnungswerten für das Sicherungsvermögen anzusetzen. Wenn der Anrechnungswert geringer ist als der Bilanzwert, ist die Differenz als restliches Vermögen auszuweisen. Sofern der Anrechnungswert höher ist als der Bilanzwert, ist die Differenz in Spalte SP0040 als Minusposten anzusetzen.
 
 7. In diesem Bilanzposten enthaltene rückständige Zins- und Mietforderungen können in Spalte SP0020, alle übrigen sonstigen Forderungen dürfen nur in Spalte SP0040 eingesetzt werden.
 
@@ -573,6 +1298,8 @@ _________________
 9. In der Spalte SP0020 sind die RV-Anteile im Sinne des § 126 Absatz 3 VAG einzutragen.
 
 10. Dieser Posten entspricht der Summe der Aktivseite der Bilanz abzüglich der in Unternummer 1 genannten Aktiva und abzüglich der Verbindlichkeiten aus Hypotheken, Grund- und Rentenschulden.
+
+Nr. 6: Formular F.201.01
 
 1. Für die Zuordnung zu den einzelnen Anlagearten gelten die Regelungen der RechVersV.
 
@@ -584,7 +1311,21 @@ _________________
 
 5. Diese Posten betreffen nur die nicht realisierten Gewinne oder Verluste aus den Kapitalanlagen für Rechnung und Risiko von Inhabern von Lebensversicherungspolicen.
 
-1. Die Summe der folgenden in der Gewinn- und Verlust-Rechnung ausgewiesenen funktionalen Aufwendungen (versicherungstechnische Rechnung) sowie sonstiger Aufwendungen im Rahmen der gewöhnlichen Geschäftstätigkeit ist auf die Posten des Personal- und Sachaufwands des Formulars F.202.01 aufzugliedern: a)Regulierungsaufwendungen für Versicherungsfälle ohne Zahlungen für Versicherungsfälle an die Bezugsberechtigten und ohne Berücksichtigung von erhaltenen Zahlungen und Forderungen aus Regressen, Provenues und Teilungsabkommen (RPT);b)Abschlussaufwendungen für Versicherungsverträge;c)Verwaltungsaufwendungen für Versicherungsverträge;d)Verwaltungsaufwendungen für Kapitalanlagen;e)sonstige versicherungstechnische Aufwendungen, die keinem dieser Funktionsbereiche zugeordnet werden können;f)sonstige nicht versicherungstechnische Aufwendungen im Rahmen der gewöhnlichen Geschäftstätigkeit. Regulierungsaufwendungen für Versicherungsfälle ohne Zahlungen für Versicherungsfälle an die Bezugsberechtigten und ohne Berücksichtigung von erhaltenen Zahlungen und Forderungen aus Regressen, Provenues und Teilungsabkommen (RPT); Abschlussaufwendungen für Versicherungsverträge; Verwaltungsaufwendungen für Versicherungsverträge; Verwaltungsaufwendungen für Kapitalanlagen; sonstige versicherungstechnische Aufwendungen, die keinem dieser Funktionsbereiche zugeordnet werden können; sonstige nicht versicherungstechnische Aufwendungen im Rahmen der gewöhnlichen Geschäftstätigkeit.
+Nr. 7: Formular F.202.01
+
+1. Die Summe der folgenden in der Gewinn- und Verlust-Rechnung ausgewiesenen funktionalen Aufwendungen (versicherungstechnische Rechnung) sowie sonstiger Aufwendungen im Rahmen der gewöhnlichen Geschäftstätigkeit ist auf die Posten des Personal- und Sachaufwands des Formulars F.202.01 aufzugliedern:
+
+a) Regulierungsaufwendungen für Versicherungsfälle ohne Zahlungen für Versicherungsfälle an die Bezugsberechtigten und ohne Berücksichtigung von erhaltenen Zahlungen und Forderungen aus Regressen, Provenues und Teilungsabkommen (RPT);
+
+b) Abschlussaufwendungen für Versicherungsverträge;
+
+c) Verwaltungsaufwendungen für Versicherungsverträge;
+
+d) Verwaltungsaufwendungen für Kapitalanlagen;
+
+e) sonstige versicherungstechnische Aufwendungen, die keinem dieser Funktionsbereiche zugeordnet werden können;
+
+f) sonstige nicht versicherungstechnische Aufwendungen im Rahmen der gewöhnlichen Geschäftstätigkeit.
 
 2. Bruttozahlungen in Form von Bar- und Sachbezügen an die Beschäftigten (siehe Unternummer 9) ohne jeden Abzug. Die Beträge verstehen sich einschließlich Arbeitnehmeranteile zur gesetzlichen Sozialversicherung, jedoch ohne Arbeitgeberanteile. Einzubeziehen sind sämtliche Zuschläge, wie Superprovisionen an Angestellte, Tantiemen, Mietbeihilfen und Wohnungszuschüsse, Vergütungen für Feiertage, Urlaub und dgl., Entgeltfortzahlungen bei Krankheit sowie Zuschüsse zum Krankengeld, Fahrtkostenzuschüsse, Urlaubsbeihilfen, Entschädigungen, vermögenswirksame Leistungen, Auslösungen (sofern Lohnsteuer entrichtet wurde), familienbezogene Entgeltbestandteile und Abfindungen. Bezüge von Vorstandsmitgliedern und anderen Führungskräften, die steuerrechtlich als Einkünfte aus nichtselbständiger Arbeit zu behandeln sind, sind ebenfalls einzubeziehen. Nicht zu den Bruttoentgelten gehört die freiwillige Beteiligung des Arbeitgebers an den sozialen Abgaben des Arbeitnehmers. Ebenfalls nicht einzubeziehen sind Aufwendungen für Leiharbeitnehmer und freie Versicherungsvertreter sowie Mitglieder des Aufsichtsrats (vgl.Unternummern 4, 7 und 8).
 
@@ -598,11 +1339,23 @@ _________________
 
 7. Aufwendungen an Zeitarbeitsfirmen und ähnliche Einrichtungen für die Überlassung von Arbeitskräften, wobei die überlassenen Arbeitskräfte bei den jeweiligen Unternehmen, die die Personaldienstleistungen erbringen, beschäftigt bleiben und von ihnen vergütet werden. Für statistische Zwecke ist hierunter auch das innerhalb der Unternehmensgruppe im Rahmen von Dienstleistungsverträgen ausgetauschte Personal zu erfassen, sofern es von dem überlassenden Unternehmen keine fachlichen Weisungen erhält, d. h. das überlassende Unternehmen sich auf personalwirtschaftliche Tätigkeiten beschränkt. Überlässt hingegen eine Führungsholding Arbeitskräfte an Tochtergesellschaften, um Führungsfunktionen der Holding umzusetzen oder zu unterstützen, sind diese Aufwendungen nicht hier, sondern lediglich als sonstiger Sachaufwand anzugeben. Aufwendungen für alle weiteren überlassenen Arbeitskräfte sind hingegen hier anzugeben. Nicht anzugeben sind bezogene Dienstleistungen auf Basis von Werkverträgen.
 
-8. Hierunter fallen a)Abschreibungen auf erworbene oder selbst erstellte Sachanlagen für betriebliche Zwecke, einschließlich auf Gebäude,b)Abschreibungen auf aktivierte Aufwendungen für die Ingangsetzung und Erweiterung des Geschäftsbetriebs,c)Abschreibungen auf die unter den sonstigen immateriellen Vermögensgegenständen ausgewiesenen Kaufpreise für den Erwerb von Gesamt- oder Teil-Versicherungsbeständen sowie auf erworbene oder selbst geschaffene EDV-Software,d)sonstige Abschreibungen, soweit sie nicht zu den Abschreibungen auf Kapitalanlagen gehören und unter den sonstigen Aufwendungen auszuweisen sind oder bei den gebuchten Bruttobeiträgen als Abzugsposten zu behandeln sind,e)Abschreibungen auf selbst geschaffene gewerbliche Schutzrechte und auf entgeltlich erworbene Konzessionen und Schutzrechte sowie Lizenzen daran. Abschreibungen auf erworbene oder selbst erstellte Sachanlagen für betriebliche Zwecke, einschließlich auf Gebäude, Abschreibungen auf aktivierte Aufwendungen für die Ingangsetzung und Erweiterung des Geschäftsbetriebs, Abschreibungen auf die unter den sonstigen immateriellen Vermögensgegenständen ausgewiesenen Kaufpreise für den Erwerb von Gesamt- oder Teil-Versicherungsbeständen sowie auf erworbene oder selbst geschaffene EDV-Software, sonstige Abschreibungen, soweit sie nicht zu den Abschreibungen auf Kapitalanlagen gehören und unter den sonstigen Aufwendungen auszuweisen sind oder bei den gebuchten Bruttobeiträgen als Abzugsposten zu behandeln sind, Abschreibungen auf selbst geschaffene gewerbliche Schutzrechte und auf entgeltlich erworbene Konzessionen und Schutzrechte sowie Lizenzen daran.
+8. Hierunter fallen
+
+a) Abschreibungen auf erworbene oder selbst erstellte Sachanlagen für betriebliche Zwecke, einschließlich auf Gebäude,
+
+b) Abschreibungen auf aktivierte Aufwendungen für die Ingangsetzung und Erweiterung des Geschäftsbetriebs,
+
+c) Abschreibungen auf die unter den sonstigen immateriellen Vermögensgegenständen ausgewiesenen Kaufpreise für den Erwerb von Gesamt- oder Teil-Versicherungsbeständen sowie auf erworbene oder selbst geschaffene EDV-Software,
+
+d) sonstige Abschreibungen, soweit sie nicht zu den Abschreibungen auf Kapitalanlagen gehören und unter den sonstigen Aufwendungen auszuweisen sind oder bei den gebuchten Bruttobeiträgen als Abzugsposten zu behandeln sind,
+
+e) Abschreibungen auf selbst geschaffene gewerbliche Schutzrechte und auf entgeltlich erworbene Konzessionen und Schutzrechte sowie Lizenzen daran.
 
 9. Als Beschäftigte sind alle Personen zu erfassen, die im Laufe des Geschäftsjahres in einem Arbeits- oder vergleichbaren Dienstverhältnis mit dem Versicherungsunternehmen gestanden und Bezüge erhalten haben, die steuerrechtlich als Einkünfte aus nichtselbständiger Arbeit zu behandeln sind. Dazu gehören Arbeitnehmer im Innen- und Außendienst, Beamte, Vorstandsmitglieder, Geschäftsführer und andere leitende Kräfte, Auszubildende und Praktikanten. Ruhende Dienstverhältnisse sind nicht zu erfassen. Beschäftigte, die Arbeits- bzw. Dienstverträge mit mehreren Unternehmen haben und von diesen Bezüge erhalten, sind bei dem jeweiligen Unternehmen als Teilzeitbeschäftigte zu erfassen. Die Zahl der Beschäftigten ist im Jahresdurchschnitt auszuweisen. Liegen diese Angaben nicht vor, kann die Zahl am Ende des Geschäftsjahres angegeben werden.
 
 10. Berechnung der Vollzeiteinheiten (VZE) in Spalte SP0040: Summe der vertraglich vereinbarten Wochenarbeitsstunden aller Teilzeitbeschäftigten dividiert durch die geltende reguläre Wochenarbeitszeit eines Vollzeitbeschäftigten. Das Ergebnis ist kaufmännisch zu runden. Beispiel: Fünf Teilzeitbeschäftigte à 20 Stunden ergeben bei einer regulären Wochenarbeitszeit eines Vollzeitbeschäftigten im Unternehmen von 40 Stunden zusammen 2,5 VZE. Einzutragen sind 3 VZE. Liegt ein Arbeits- bzw. Dienstvertrag mit mehreren Unternehmen vor, sind die Teilzeitbeschäftigten bei jedem Unternehmen in der Personenzahl zu berücksichtigen. In die Berechnung der VZE sind nur die bei dem jeweiligen Unternehmen geleisteten Wochenarbeitsstunden in die Berechnung einzubeziehen.
+
+Nr. 8: Formular F.203.01
 
 1. Das Formular ist von Pensions- und Sterbekassen sowie von kleinen Versicherungsunternehmen im Sinne des § 211 VAG einzureichen, die Versicherungsgeschäft in Rückdeckung übernommen oder gegeben haben. Angaben zu einzelnen Unternehmen oder Maklern können unterbleiben, sofern das betreffende Versicherungsgeschäft weniger als 2 Prozent der Bruttobeiträge ausmacht. Über dieses Geschäft ist jeweils zusammengefasst zu berichten.
 
@@ -610,7 +1363,13 @@ _________________
 
 3. Bei den in Rückdeckung gegebenen und übernommenen Beiträgen sind jeweils die Veränderungen aus Bestandsübernahmen oder -abgaben (Portefeuille-Beiträge) zu berücksichtigen.
 
-4. Unter den versicherungstechnischen Rückstellungen sind hier nur zu erfassen: a)Bruttorückstellungen für noch nicht abgewickelte Versicherungsfälle,b)Brutto-Deckungsrückstellungen,c)Bruttorückstellungen für noch nicht abgewickelte Rückkäufe, Rückgewährbeträge und Austrittsvergütungen. Bruttorückstellungen für noch nicht abgewickelte Versicherungsfälle, Brutto-Deckungsrückstellungen, Bruttorückstellungen für noch nicht abgewickelte Rückkäufe, Rückgewährbeträge und Austrittsvergütungen.
+4. Unter den versicherungstechnischen Rückstellungen sind hier nur zu erfassen:
+
+a) Bruttorückstellungen für noch nicht abgewickelte Versicherungsfälle,
+
+b) Brutto-Deckungsrückstellungen,
+
+c) Bruttorückstellungen für noch nicht abgewickelte Rückkäufe, Rückgewährbeträge und Austrittsvergütungen.
 
 5. Abrechnungsforderungen sind mit einem Pluszeichen (+), Abrechnungsverbindlichkeiten mit einem Minuszeichen (–) zu versehen.
 
@@ -619,6 +1378,8 @@ _________________
 7. Die Rückversicherungsbeziehungen, über die berichtet wird, sind durchlaufend zu nummerieren.
 
 8. Hier ist die Nummer einzutragen, unter der die Erst- und Rückversicherungsunternehmen bzw. Rückversicherungsmakler (sowohl inländische als auch ausländische) bei der BaFin geführt werden. Rückversicherungsmakler sind nur dann aufzuführen, wenn diese dem berichtenden Versicherungsunternehmen die das Versicherungsrisiko tragenden Versicherungsunternehmen nicht bekannt gegeben haben. Die Nummern der einzelnen Unternehmen und Rückversicherungsmakler können bei der BaFin erfragt werden. Die Nummer für das Geschäft, über das nach Unternummer 1 Satz 3 zusammengefasst berichtet werden kann, lautet 6000.
+
+Nr. 9: Formular F.110.01
 
 1. Hier ist der Betrag der für die Zuteilung im Folgejahr innerhalb der RfB festgelegten deklarierten Überschussanteile zuzüglich des voraussichtlichen Aufwands im Folgejahr für die deklarierte Direktgutschrift anzugeben.
 
@@ -634,7 +1395,11 @@ _________________
 
 7. In dieser Spalte sind die auf den kollektiven Teil der RfB entfallenden Beträge auszuweisen.
 
-1. Als Neubestand sind alle Verträge zu behandeln, die nicht als Altbestand zu qualifizieren sind. Als Altbestand sind alle nach von der Aufsichtsbehörde genehmigten Geschäftsplänen abgeschlossenen Verträge zu behandeln, die bis zum 28. Juli 1994 (§ 336 VAG) oder im Rahmen der Übergangsvorschrift des Artikels 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG abgeschlossen worden sind. Die nach dem 31. Dezember 1994 und vor dem 1. Januar 1998 abgeschlossenen Versicherungsverträge, bei denen bei unverändertem Verfahren der Risikoeinschätzung die Prämien und Leistungen mit den dem Altbestand zuzuordnenden Versicherungsverträgen übereinstimmen (Zwischenbestand), sind beim Altbestand zu erfassen, soweit dies bereits am 12. April 2008 der Fall war. Das Formular ist für jede Bestandsgruppe des Neubestands gemäß Anlage 1 Abschnitt D mit Ausnahme der Bestandsgruppen 132 und 140 vorzulegen. Für die Kennzeichnung der Bestandsgruppe ist Abschnitt C Ziffer 2.3 zu beachten.
+Nr. 10: Formular F.111.01
+
+1. Als Neubestand sind alle Verträge zu behandeln, die nicht als Altbestand zu qualifizieren sind. Als Altbestand sind alle nach von der Aufsichtsbehörde genehmigten Geschäftsplänen abgeschlossenen Verträge zu behandeln, die bis zum 28. Juli 1994 (§ 336 VAG) oder im Rahmen der Übergangsvorschrift des Artikels 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG abgeschlossen worden sind. Die nach dem 31. Dezember 1994 und vor dem 1. Januar 1998 abgeschlossenen Versicherungsverträge, bei denen bei unverändertem Verfahren der Risikoeinschätzung die Prämien und Leistungen mit den dem Altbestand zuzuordnenden Versicherungsverträgen übereinstimmen (Zwischenbestand), sind beim Altbestand zu erfassen, soweit dies bereits am 12. April 2008 der Fall war.
+
+Das Formular ist für jede Bestandsgruppe des Neubestands gemäß Anlage 1 Abschnitt D mit Ausnahme der Bestandsgruppen 132 und 140 vorzulegen. Für die Kennzeichnung der Bestandsgruppe ist Abschnitt C Ziffer 2.3 zu beachten.
 
 2. Hier ist der Betrag der für die Zuteilung im Folgejahr innerhalb der RfB festgelegten deklarierten Überschussanteile zuzüglich des voraussichtlichen Aufwands im Folgejahr für die deklarierte Direktgutschrift anzugeben.
 
@@ -650,7 +1415,11 @@ _________________
 
 8. Soweit in der Rentenversicherung für die Überschussverwendungsform „Gewinnrente” innerhalb der RfB eine Teilrückstellung gebildet wird (Gewinnrentenfonds), ist der in Spalte SP0010 enthaltene Betrag hier gesondert auszuweisen.
 
-1. Als Altbestand sind alle nach von der Aufsichtsbehörde genehmigten Geschäftsplänen abgeschlossenen Verträge zu behandeln, die bis zum 28. Juli 1994 (§ 336 VAG) oder im Rahmen der Übergangsvorschrift des Artikels 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG abgeschlossen worden sind. Die nach dem 31. Dezember 1994 und vor dem 1. Januar 1998 abgeschlossenen Versicherungsverträge, bei denen bei unverändertem Verfahren der Risikoeinschätzung die Prämien und Leistungen mit den dem Altbestand zuzuordnenden Versicherungsverträgen übereinstimmen (Zwischenbestand), sind beim Altbestand zu erfassen, soweit dies bereits am 12. April 2008 der Fall war. Alle anderen Verträge sind als Neubestand zu behandeln. Das Formular ist für jeden Abrechnungsverband des Altbestands sowie für den gesamten Altbestand vorzulegen. Die Aufteilung des Altbestands in Abrechnungsverbände ergibt sich aus dem von der Aufsichtsbehörde genehmigten Gesamtgeschäftsplan für die Überschussbeteiligung. Die Abrechnungsverbände sind fortlaufend zu nummerieren; der gesamte Altbestand erhält die Nummer 099. Freiwerdende Nummern sind nicht neu zu belegen. Die Kennzeichnung des Abrechnungsverbands ist gemäß Abschnitt C Ziffer 2.4 vorzunehmen. Mit dem Formular F.030.01 ist die Liste mit der Zuordnung der Abrechnungsverbände (außer Abrechnungsverband 099) zu den fortlaufenden Nummern einzureichen.
+Nr. 11: Formular F.112.01
+
+1. Als Altbestand sind alle nach von der Aufsichtsbehörde genehmigten Geschäftsplänen abgeschlossenen Verträge zu behandeln, die bis zum 28. Juli 1994 (§ 336 VAG) oder im Rahmen der Übergangsvorschrift des Artikels 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG abgeschlossen worden sind. Die nach dem 31. Dezember 1994 und vor dem 1. Januar 1998 abgeschlossenen Versicherungsverträge, bei denen bei unverändertem Verfahren der Risikoeinschätzung die Prämien und Leistungen mit den dem Altbestand zuzuordnenden Versicherungsverträgen übereinstimmen (Zwischenbestand), sind beim Altbestand zu erfassen, soweit dies bereits am 12. April 2008 der Fall war. Alle anderen Verträge sind als Neubestand zu behandeln.
+
+Das Formular ist für jeden Abrechnungsverband des Altbestands sowie für den gesamten Altbestand vorzulegen. Die Aufteilung des Altbestands in Abrechnungsverbände ergibt sich aus dem von der Aufsichtsbehörde genehmigten Gesamtgeschäftsplan für die Überschussbeteiligung. Die Abrechnungsverbände sind fortlaufend zu nummerieren; der gesamte Altbestand erhält die Nummer 099. Freiwerdende Nummern sind nicht neu zu belegen. Die Kennzeichnung des Abrechnungsverbands ist gemäß Abschnitt C Ziffer 2.4 vorzunehmen. Mit dem Formular F.030.01 ist die Liste mit der Zuordnung der Abrechnungsverbände (außer Abrechnungsverband 099) zu den fortlaufenden Nummern einzureichen.
 
 2. Hier ist der Betrag der für die Zuteilung im Folgejahr innerhalb der RfB festgelegten deklarierten Überschussanteile zuzüglich des voraussichtlichen Aufwands im Folgejahr für die deklarierte Direktgutschrift anzugeben.
 
@@ -666,7 +1435,17 @@ _________________
 
 8. Soweit in der Rentenversicherung im Rahmen der Überschussverwendungsform „Gewinnrente“ innerhalb der RfB eine Teilrückstellung gebildet wird (Gewinnrentenfonds), ist der in Spalte SP0010 enthaltene Betrag hier gesondert auszuweisen.
 
-1. Das Formular ist für folgende Teilkollektivgruppen vorzulegen: a)für den Bestand sämtlicher überschussberechtigter Verträge (Teilkollektivgruppe 399);b)für den Bestand der überschussberechtigten Verträge, die nicht am Verfahren zur Bildung eines kollektiven Teils der RfB teilnehmen (Teilkollektivgruppe 300);c)für jeden Bestand von überschussberechtigten Verträgen, für den innerhalb der RfB ein kollektiver Teil eingerichtet wird.Mit Formular F.030.02 ist die Abgrenzung der Teilkollektivgruppen nach den Buchstaben b und c zu erläutern. Eine Teilkollektivgruppe nach Buchstabe c hat alle überschussberechtigten Verträge zu umfassen, die im Rahmen der §§ 3 und 4 RfBV zu demselben kollektiven Teil der RfB beitragen können. Die Teilkollektivgruppen nach Buchstabe c sind fortlaufend zu nummerieren, beginnend mit der Nummer 301. Frei werdende Nummern sind nicht neu zu belegen. Die für die Teilkollektivgruppen 300 bis 398 angegebenen Euro-Beträge addieren sich zur Teilkollektivgruppe 399. Die Kennzeichnung der Teilkollektivgruppe ist gemäß Abschnitt C Ziffer 2.5 vorzunehmen. für den Bestand sämtlicher überschussberechtigter Verträge (Teilkollektivgruppe 399); für den Bestand der überschussberechtigten Verträge, die nicht am Verfahren zur Bildung eines kollektiven Teils der RfB teilnehmen (Teilkollektivgruppe 300); für jeden Bestand von überschussberechtigten Verträgen, für den innerhalb der RfB ein kollektiver Teil eingerichtet wird.
+Nr. 12: Formular F.113.01
+
+1. Das Formular ist für folgende Teilkollektivgruppen vorzulegen:
+
+a) für den Bestand sämtlicher überschussberechtigter Verträge (Teilkollektivgruppe 399);
+
+b) für den Bestand der überschussberechtigten Verträge, die nicht am Verfahren zur Bildung eines kollektiven Teils der RfB teilnehmen (Teilkollektivgruppe 300);
+
+c) für jeden Bestand von überschussberechtigten Verträgen, für den innerhalb der RfB ein kollektiver Teil eingerichtet wird.
+
+Mit Formular F.030.02 ist die Abgrenzung der Teilkollektivgruppen nach den Buchstaben b und c zu erläutern. Eine Teilkollektivgruppe nach Buchstabe c hat alle überschussberechtigten Verträge zu umfassen, die im Rahmen der §§ 3 und 4 RfBV zu demselben kollektiven Teil der RfB beitragen können. Die Teilkollektivgruppen nach Buchstabe c sind fortlaufend zu nummerieren, beginnend mit der Nummer 301. Frei werdende Nummern sind nicht neu zu belegen. Die für die Teilkollektivgruppen 300 bis 398 angegebenen Euro-Beträge addieren sich zur Teilkollektivgruppe 399. Die Kennzeichnung der Teilkollektivgruppe ist gemäß Abschnitt C Ziffer 2.5 vorzunehmen.
 
 2. Hier ist der Betrag der für die Zuteilung im Folgejahr innerhalb der RfB festgelegten deklarierten Überschussanteile zuzüglich des voraussichtlichen Aufwands im Folgejahr für die deklarierte Direktgutschrift anzugeben.
 
@@ -688,9 +1467,15 @@ _________________
 
 11. In den Zeilen ZE0060 bis ZE0190 der Spalte SP0040 ist die Bewegung des kollektiven Teils der RfB, der der Teilkollektivgruppe zugeordnet ist, darzustellen.
 
+Nr. 13: Formular F.210.01
+
 1. Bei Mitversicherung sind von jedem der beteiligten Unternehmen die Anzahl der Versicherungsverhältnisse, der Beitrag und die Versicherungssumme jeweils anteilig anzugeben.
 
-2. Das Formular ist vorzulegen a)für den gesamten Versicherungszweig Lebensversicherung, wobei als Kennzeichnung „Vz 01“ zu verwenden ist;b)für jede betriebene Versicherungsart gemäß Anlage 1 Abschnitt C, wobei als Kennzeichnung „Va“ zuzüglich der Kennzahl der jeweiligen Versicherungsart ohne die führende „0“ zu verwenden ist (für die Einzel-Risikoversicherung beispielsweise „Va 112“). für den gesamten Versicherungszweig Lebensversicherung, wobei als Kennzeichnung „Vz 01“ zu verwenden ist; für jede betriebene Versicherungsart gemäß Anlage 1 Abschnitt C, wobei als Kennzeichnung „Va“ zuzüglich der Kennzahl der jeweiligen Versicherungsart ohne die führende „0“ zu verwenden ist (für die Einzel-Risikoversicherung beispielsweise „Va 112“).
+2. Das Formular ist vorzulegen
+
+a) für den gesamten Versicherungszweig Lebensversicherung, wobei als Kennzeichnung „Vz 01“ zu verwenden ist;
+
+b) für jede betriebene Versicherungsart gemäß Anlage 1 Abschnitt C, wobei als Kennzeichnung „Va“ zuzüglich der Kennzahl der jeweiligen Versicherungsart ohne die führende „0“ zu verwenden ist (für die Einzel-Risikoversicherung beispielsweise „Va 112“).
 
 3. Sofern der Bestand Versicherungen enthält, die Kurs- oder Wertänderungen unterworfen sind (z. B. bei Fremdwährungsversicherungen und Versicherungen, bei denen das Anlagerisiko vom Versicherungsnehmer getragen wird), ist dieser Bestand am Anfang des Geschäftsjahres mit dem Kurswert sowohl am Ende des vorausgegangenen Geschäftsjahres als auch am Ende des Geschäftsjahres aufzuführen. Die Zu- und Abgänge sind in den Spalten SP0020 und SP0030 mit dem Kurswert zum Ende des Geschäftsjahres aufzuführen.
 
@@ -714,11 +1499,19 @@ _________________
 
 13. Bei Kollektivversicherungen ist die Anzahl der Versicherungsverhältnisse anzugeben.
 
-14. Bei Versicherungen, bei denen laut Tarif die Erlebensfallleistung höher ist als die Todesfallleistung, ist die Erlebensfallleistung anzugeben. Das gilt auch für Versicherungen mit mehrfachen Erlebensfallzahlungen, soweit die Summe der zukünftigen Erlebensfallleistungen höher als die Todesfallsumme ist. Bei Versicherungen mit fallender Versicherungssumme (z. B. Risikoversicherungen) ist die Restversicherungssumme am Anfang und am Ende des Geschäftsjahres anzugeben. Die im Geschäftsjahr eingetretene Minderung der Versicherungssumme ist unter „Ablauf der Versicherung/Beitragszahlung“ auszuweisen. Bei allen Versicherungen, bei denen die Leistung in Form einer Rente zu erbringen ist, ist als Versicherungssumme die 12-fache Jahresrente anzugeben. Sofern anstelle der Versicherungssumme geeignetere Maßgrößen vorliegen (z. B. die Summe der insgesamt zu zahlenden Beiträge), sind diese anzugeben.
+14. Bei Versicherungen, bei denen laut Tarif die Erlebensfallleistung höher ist als die Todesfallleistung, ist die Erlebensfallleistung anzugeben. Das gilt auch für Versicherungen mit mehrfachen Erlebensfallzahlungen, soweit die Summe der zukünftigen Erlebensfallleistungen höher als die Todesfallsumme ist.
+
+Bei Versicherungen mit fallender Versicherungssumme (z. B. Risikoversicherungen) ist die Restversicherungssumme am Anfang und am Ende des Geschäftsjahres anzugeben. Die im Geschäftsjahr eingetretene Minderung der Versicherungssumme ist unter „Ablauf der Versicherung/Beitragszahlung“ auszuweisen.
+
+Bei allen Versicherungen, bei denen die Leistung in Form einer Rente zu erbringen ist, ist als Versicherungssumme die 12-fache Jahresrente anzugeben.
+
+Sofern anstelle der Versicherungssumme geeignetere Maßgrößen vorliegen (z. B. die Summe der insgesamt zu zahlenden Beiträge), sind diese anzugeben.
 
 15. Hier ist der statistische Zahlbeitrag, d. h. die Summe aller Raten für ein Jahr einschließlich der Ratenzuschläge und abzüglich etwaiger Rabatte anzugeben. Dabei sind auch laufende Beiträge in variabler Höhe, wiederkehrende Beiträge für einjährige Risikoversicherungen u. ä. mitzuerfassen.
 
 16. Soweit im Zugang Versicherungen gegen einmalige Beitragszahlung enthalten sind, sind hier die im Formular unter den gebuchten Bruttobeiträgen ausgewiesenen Beträge einschließlich der Beitragsteile für Zusatzversicherungen anzugeben.
+
+Nr. 14: Formular F.211.01
 
 1. Bei Mitversicherung sind von jedem der beteiligten Unternehmen die Anzahl der Versicherungsverhältnisse, der Beitrag und die Versicherungssumme jeweils anteilig anzugeben.
 
@@ -726,11 +1519,19 @@ _________________
 
 3. Z. B. Arbeitsunfähigkeits-Zusatzversicherungen.
 
-4. Bei Versicherungen, bei denen laut Tarif die Erlebensfallleistung höher ist als die Todesfallleistung, ist die Erlebensfallleistung anzugeben. Das gilt auch für Versicherungen mit mehrfachen Erlebensfallzahlungen, soweit die Summe der zukünftigen Erlebensfallleistungen höher als die Todesfallsumme ist. Bei Versicherungen mit fallender Versicherungssumme (z. B. Risikoversicherungen) ist die Restversicherungssumme am Anfang und am Ende des Geschäftsjahres anzugeben. Die im Geschäftsjahr eingetretene Minderung der Versicherungssumme ist unter „Ablauf der Versicherung/Beitragszahlung“ auszuweisen. Bei allen Versicherungen, bei denen die Leistung in Form einer Rente zu erbringen ist, ist als Versicherungssumme die 12-fache Jahresrente anzugeben. Sofern anstelle der Versicherungssumme geeignetere Maßgrößen vorliegen (z. B. die Summe der insgesamt zu zahlenden Beiträge), sind diese anzugeben.
+4. Bei Versicherungen, bei denen laut Tarif die Erlebensfallleistung höher ist als die Todesfallleistung, ist die Erlebensfallleistung anzugeben. Das gilt auch für Versicherungen mit mehrfachen Erlebensfallzahlungen, soweit die Summe der zukünftigen Erlebensfallleistungen höher als die Todesfallsumme ist.
+
+Bei Versicherungen mit fallender Versicherungssumme (z. B. Risikoversicherungen) ist die Restversicherungssumme am Anfang und am Ende des Geschäftsjahres anzugeben. Die im Geschäftsjahr eingetretene Minderung der Versicherungssumme ist unter „Ablauf der Versicherung/Beitragszahlung“ auszuweisen.
+
+Bei allen Versicherungen, bei denen die Leistung in Form einer Rente zu erbringen ist, ist als Versicherungssumme die 12-fache Jahresrente anzugeben.
+
+Sofern anstelle der Versicherungssumme geeignetere Maßgrößen vorliegen (z. B. die Summe der insgesamt zu zahlenden Beiträge), sind diese anzugeben.
 
 5. Bei Kollektivversicherungen ist die Anzahl der Versicherungsverhältnisse anzugeben.
 
 6. Hier ist der statistische Zahlbeitrag, d. h. die Summe aller Raten für ein Jahr einschließlich der Ratenzuschläge und abzüglich etwaiger Rabatte anzugeben. Dabei sind auch laufende Beiträge in variabler Höhe, wiederkehrende Beiträge für einjährige Risikoversicherungen u. ä. mitzuerfassen.
+
+Nr. 15: Formular F.213.01
 
 1. Bei diesen Ergebnisquellen sind die im Wege der Direktgutschrift gutgebrachten Beträge nicht als rechnungsmäßiger Aufwand zu erfassen.
 
@@ -750,7 +1551,13 @@ _________________
 
 9. In dieser Spalte sind die auf den kollektiven Teil der RfB entfallenden Beträge auszuweisen.
 
-1. Als Neubestand sind alle Verträge zu behandeln, die nicht als Altbestand zu qualifizieren sind. Als Altbestand sind alle nach von der Aufsichtsbehörde genehmigten Geschäftsplänen abgeschlossenen Verträge zu behandeln, die bis zum 28. Juli 1994 (§ 336 VAG) oder im Rahmen der Übergangsvorschrift des Artikels 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG abgeschlossen worden sind. Die nach dem 31. Dezember 1994 und vor dem 1. Januar 1998 abgeschlossenen Versicherungsverträge, bei denen bei unverändertem Verfahren der Risikoeinschätzung die Prämien und Leistungen mit den dem Altbestand zuzuordnenden Versicherungsverträgen übereinstimmen (Zwischenbestand), sind beim Altbestand zu erfassen, soweit dies bereits am 12. April 2008 der Fall war. Das Formular ist für jede Bestandsgruppe des Neubestands gemäß Anlage 1 Abschnitt D vorzulegen. Für die Kennzeichnung der Bestandsgruppe ist Abschnitt C Ziffer 2.3 zu beachten. In den Zeilen ZE0180 bis ZE0260 sind die auf den jeweils dargestellten Teilbestand entfallenden Teilbeträge anzugeben.
+Nr. 16: Formular F.214.01
+
+1. Als Neubestand sind alle Verträge zu behandeln, die nicht als Altbestand zu qualifizieren sind. Als Altbestand sind alle nach von der Aufsichtsbehörde genehmigten Geschäftsplänen abgeschlossenen Verträge zu behandeln, die bis zum 28. Juli 1994 (§ 336 VAG) oder im Rahmen der Übergangsvorschrift des Artikels 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG abgeschlossen worden sind. Die nach dem 31. Dezember 1994 und vor dem 1. Januar 1998 abgeschlossenen Versicherungsverträge, bei denen bei unverändertem Verfahren der Risikoeinschätzung die Prämien und Leistungen mit den dem Altbestand zuzuordnenden Versicherungsverträgen übereinstimmen (Zwischenbestand), sind beim Altbestand zu erfassen, soweit dies bereits am 12. April 2008 der Fall war.
+
+Das Formular ist für jede Bestandsgruppe des Neubestands gemäß Anlage 1 Abschnitt D vorzulegen. Für die Kennzeichnung der Bestandsgruppe ist Abschnitt C Ziffer 2.3 zu beachten.
+
+In den Zeilen ZE0180 bis ZE0260 sind die auf den jeweils dargestellten Teilbestand entfallenden Teilbeträge anzugeben.
 
 2. Bei diesen Ergebnisquellen sind die im Wege der Direktgutschrift gutgebrachten Beträge nicht als rechnungsmäßiger Aufwand zu erfassen.
 
@@ -764,7 +1571,13 @@ _________________
 
 7. Formular F.100.01, Zeile ZE0830, Spalte SP0020 zuzüglich Zeile ZE1010, Spalte SP0030.
 
-1. Als Altbestand sind alle nach von der Aufsichtsbehörde genehmigten Geschäftsplänen abgeschlossenen Verträge zu behandeln, die bis zum 28. Juli 1994 (§ 336 VAG) oder im Rahmen der Übergangsvorschrift des Artikels 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG abgeschlossen worden sind. Die nach dem 31. Dezember 1994 und vor dem 1. Januar 1998 abgeschlossenen Versicherungsverträge, bei denen bei unverändertem Verfahren der Risikoeinschätzung die Prämien und Leistungen mit den dem Altbestand zuzuordnenden Versicherungsverträgen übereinstimmen (Zwischenbestand), sind beim Altbestand zu erfassen, soweit dies bereits am 12. April 2008 der Fall war. Alle anderen Verträge sind als Neubestand zu behandeln. Das Formular ist für jeden Abrechnungsverband des Altbestands sowie für den gesamten Altbestand vorzulegen. Die Aufteilung des Altbestands in Abrechnungsverbände ergibt sich aus dem von der Aufsichtsbehörde genehmigten Gesamtgeschäftsplan für die Überschussbeteiligung. Die Abrechnungsverbände sind fortlaufend zu nummerieren; der gesamte Altbestand erhält die Nummer 099. Freiwerdende Nummern sind nicht neu zu belegen. Die Kennzeichnung des Abrechnungsverbands ist gemäß Abschnitt C Ziffer 2.4 vorzunehmen. Mit dem Formular F.030.01 ist die Liste mit der Zuordnung der Abrechnungsverbände (außer Abrechnungsverband 099) zu den fortlaufenden Nummern einzureichen. In den Zeilen ZE0180 bis ZE0260 sind die auf den jeweils dargestellten Teilbestand entfallenden Teilbeträge anzugeben.
+Nr. 17: Formular F.215.01
+
+1. Als Altbestand sind alle nach von der Aufsichtsbehörde genehmigten Geschäftsplänen abgeschlossenen Verträge zu behandeln, die bis zum 28. Juli 1994 (§ 336 VAG) oder im Rahmen der Übergangsvorschrift des Artikels 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG abgeschlossen worden sind. Die nach dem 31. Dezember 1994 und vor dem 1. Januar 1998 abgeschlossenen Versicherungsverträge, bei denen bei unverändertem Verfahren der Risikoeinschätzung die Prämien und Leistungen mit den dem Altbestand zuzuordnenden Versicherungsverträgen übereinstimmen (Zwischenbestand), sind beim Altbestand zu erfassen, soweit dies bereits am 12. April 2008 der Fall war. Alle anderen Verträge sind als Neubestand zu behandeln.
+
+Das Formular ist für jeden Abrechnungsverband des Altbestands sowie für den gesamten Altbestand vorzulegen. Die Aufteilung des Altbestands in Abrechnungsverbände ergibt sich aus dem von der Aufsichtsbehörde genehmigten Gesamtgeschäftsplan für die Überschussbeteiligung. Die Abrechnungsverbände sind fortlaufend zu nummerieren; der gesamte Altbestand erhält die Nummer 099. Freiwerdende Nummern sind nicht neu zu belegen. Die Kennzeichnung des Abrechnungsverbands ist gemäß Abschnitt C Ziffer 2.4 vorzunehmen. Mit dem Formular F.030.01 ist die Liste mit der Zuordnung der Abrechnungsverbände (außer Abrechnungsverband 099) zu den fortlaufenden Nummern einzureichen.
+
+In den Zeilen ZE0180 bis ZE0260 sind die auf den jeweils dargestellten Teilbestand entfallenden Teilbeträge anzugeben.
 
 2. Bei diesen Ergebnisquellen sind die im Wege der Direktgutschrift gutgebrachten Beträge nicht als rechnungsmäßiger Aufwand zu erfassen.
 
@@ -778,7 +1591,13 @@ _________________
 
 7. Formular F.100.01, ZE0830, Spalte SP0020 zuzüglich Zeile ZE1010, Spalte SP0030.
 
-1. Die Zerlegung des Tarifbeitrags einer Versicherung in die Posten 1 bis 8 hat anhand der Rechnungsgrundlagen zu erfolgen, die für die Berechnung der Deckungsrückstellung verwendet werden. Abweichend davon braucht die Zerlegung nicht umgestellt zu werden, wenn während der Laufzeit der Versicherung die Rechnungsgrundlagen zur Berechnung der Deckungsrückstellung unzureichend geworden sind und daher angepasst werden. Zur Ermittlung des Normrisikobeitrags nach Maßgabe des Satzes 1 ist das riskierte Kapital anzusetzen, das auf die berechnete Deckungsrückstellung bezogen ist. Eine gegebenenfalls vorgenommene Auffüllung der Deckungsrückstellung führt damit zu einem entsprechend geringeren riskierten Kapital. Der Normsparbeitrag ist der Normzillmerbeitrag abzüglich des Normrisikobeitrags und eines etwaigen Beitragsunterschusses. Der Normbeitrag ist der Tarifbeitrag, der sich mit den für die Berechnung der Deckungsrückstellung maßgebenden Rechnungsgrundlagen ergeben würde. Der Normzillmerbeitrag wird entsprechend ermittelt. Ein Beitragsunterschuss liegt vor, wenn der Normbeitrag den Tarifbeitrag übersteigt.
+Nr. 18: Formular F.216.01
+
+1. Die Zerlegung des Tarifbeitrags einer Versicherung in die Posten 1 bis 8 hat anhand der Rechnungsgrundlagen zu erfolgen, die für die Berechnung der Deckungsrückstellung verwendet werden. Abweichend davon braucht die Zerlegung nicht umgestellt zu werden, wenn während der Laufzeit der Versicherung die Rechnungsgrundlagen zur Berechnung der Deckungsrückstellung unzureichend geworden sind und daher angepasst werden.
+
+Zur Ermittlung des Normrisikobeitrags nach Maßgabe des Satzes 1 ist das riskierte Kapital anzusetzen, das auf die berechnete Deckungsrückstellung bezogen ist. Eine gegebenenfalls vorgenommene Auffüllung der Deckungsrückstellung führt damit zu einem entsprechend geringeren riskierten Kapital. Der Normsparbeitrag ist der Normzillmerbeitrag abzüglich des Normrisikobeitrags und eines etwaigen Beitragsunterschusses.
+
+Der Normbeitrag ist der Tarifbeitrag, der sich mit den für die Berechnung der Deckungsrückstellung maßgebenden Rechnungsgrundlagen ergeben würde. Der Normzillmerbeitrag wird entsprechend ermittelt. Ein Beitragsunterschuss liegt vor, wenn der Normbeitrag den Tarifbeitrag übersteigt.
 
 2. Der Posten schließt Beitragsteile für die Tilgung der unter den noch nicht fälligen Ansprüchen an Versicherungsnehmer ausgewiesenen Ansprüche für geleistete, rechnungsmäßig gedeckte Abschlusskosten ein.
 
@@ -798,6 +1617,8 @@ _________________
 
 10. Als Neubestand sind alle Verträge zu behandeln, die nicht als Altbestand zu qualifizieren sind. Als Altbestand sind alle nach von der Aufsichtsbehörde genehmigten Geschäftsplänen abgeschlossenen Verträge zu behandeln, die bis zum 28. Juli 1994 (§ 336 VAG) oder im Rahmen der Übergangsvorschrift des Artikels 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG abgeschlossen worden sind. Die nach dem 31. Dezember 1994 und vor dem 1. Januar 1998 abgeschlossenen Versicherungsverträge, bei denen bei unverändertem Verfahren der Risikoeinschätzung die Prämien und Leistungen mit den dem Altbestand zuzuordnenden Versicherungsverträgen übereinstimmen (Zwischenbestand), sind beim Altbestand zu erfassen, soweit dies bereits am 12. April 2008 der Fall war.
 
+Nr. 19: Formular F.217.01
+
 1. Der Posten betrifft eine Auffüllung der Deckungsrückstellung bei Versicherungsbeginn. Muss die Deckungsrückstellung während der Laufzeit auf Grund unzureichender Rechnungsgrundlagen aufgefüllt werden, ist der betreffende Betrag nicht hier, sondern in Zeile ZE0250 auszuweisen.
 
 2. Z. B. bei Tod des Versicherten bei Versicherungen auf festen Auszahlungstermin.
@@ -812,15 +1633,27 @@ _________________
 
 7. Als Neubestand sind alle Verträge zu behandeln, die nicht als Altbestand zu qualifizieren sind. Als Altbestand sind alle nach von der Aufsichtsbehörde genehmigten Geschäftsplänen abgeschlossenen Verträge zu behandeln, die bis zum 28. Juli 1994 (§ 336 VAG) oder im Rahmen der Übergangsvorschrift des Artikels 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG abgeschlossen worden sind. Die nach dem 31. Dezember 1994 und vor dem 1. Januar 1998 abgeschlossenen Versicherungsverträge, bei denen bei unverändertem Verfahren der Risikoeinschätzung die Prämien und Leistungen mit den dem Altbestand zuzuordnenden Versicherungsverträgen übereinstimmen (Zwischenbestand), sind beim Altbestand zu erfassen, soweit dies bereits am 12. April 2008 der Fall war.
 
+Nr. 20: Formular F.218.01
+
 1. Die im Wege der Direktgutschrift gutgebrachten Beträge sind nicht als rechnungsmäßiger Aufwand zu erfassen.
 
-2. Das Formular ist vorzulegen: a)für den gesamten Versicherungszweig Lebensversicherung, wobei als Kennzeichnung „Vz 01“ zu verwenden ist;b)für jede Risikoart gemäß Anlage 1 Abschnitt E, wobei als Kennzeichnung die dreistellige Kennzahl einzusetzen ist. für den gesamten Versicherungszweig Lebensversicherung, wobei als Kennzeichnung „Vz 01“ zu verwenden ist; für jede Risikoart gemäß Anlage 1 Abschnitt E, wobei als Kennzeichnung die dreistellige Kennzahl einzusetzen ist. Für die Kennzeichnung ist Abschnitt C Ziffer 2.11 zu beachten.
+2. Das Formular ist vorzulegen:
 
-3. Soweit Regulierungsaufwendungen mit dem Risiko in engem Zusammenhang stehen, so z. B. Aufwendungen für Gutachten bei Selbsttötung, bei Berufsunfähigkeit oder Pflegebedürftigkeit und zur Frage der Verletzung vorvertraglicher Anzeigepflichten, sind diese hier und nicht unter den Verwaltungskosten auszuweisen. Abwicklungsergebnisse, die Abläufe oder Erlebensfälle von Kapitalversicherungen betreffen, sind bei der Risikoart „Übriges Risiko“ auszuweisen.
+a) für den gesamten Versicherungszweig Lebensversicherung, wobei als Kennzeichnung „Vz 01“ zu verwenden ist;
+
+b) für jede Risikoart gemäß Anlage 1 Abschnitt E, wobei als Kennzeichnung die dreistellige Kennzahl einzusetzen ist.
+
+Für die Kennzeichnung ist Abschnitt C Ziffer 2.11 zu beachten.
+
+3. Soweit Regulierungsaufwendungen mit dem Risiko in engem Zusammenhang stehen, so z. B. Aufwendungen für Gutachten bei Selbsttötung, bei Berufsunfähigkeit oder Pflegebedürftigkeit und zur Frage der Verletzung vorvertraglicher Anzeigepflichten, sind diese hier und nicht unter den Verwaltungskosten auszuweisen.
+
+Abwicklungsergebnisse, die Abläufe oder Erlebensfälle von Kapitalversicherungen betreffen, sind bei der Risikoart „Übriges Risiko“ auszuweisen.
 
 4. Unter diesem Posten sind nur Beträge zu erfassen, deren Ausweis nicht bei einem anderen Posten vorgesehen ist. In Frage kommen beispielsweise Auffüllungsbeträge für die Deckungsrückstellung (Aufwand) auf Grund unzureichender biometrischer Rechnungsgrundlagen; eine spätere Auflösung der Auffüllung (Ertrag) ist gegebenenfalls als Sonstiges in diesem Formular zu erfassen. Der Posten ist in jedem Fall in einer Anlage als Bestandteil des qualitativen Formularteils gemäß § 24b Absatz 2 Satz 1 zu erläutern und nach der Herkunft der Beträge zahlenmäßig aufzulösen.
 
 5. Als Neubestand sind alle Verträge zu behandeln, die nicht als Altbestand zu qualifizieren sind. Als Altbestand sind alle nach von der Aufsichtsbehörde genehmigten Geschäftsplänen abgeschlossenen Verträge zu behandeln, die bis zum 28. Juli 1994 (§ 336 VAG) oder im Rahmen der Übergangsvorschrift des Artikels 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG abgeschlossen worden sind. Die nach dem 31. Dezember 1994 und vor dem 1. Januar 1998 abgeschlossenen Versicherungsverträge, bei denen bei unverändertem Verfahren der Risikoeinschätzung die Prämien und Leistungen mit den dem Altbestand zuzuordnenden Versicherungsverträgen übereinstimmen (Zwischenbestand), sind beim Altbestand zu erfassen, soweit dies bereits am 12. April 2008 der Fall war.
+
+Nr. 21: Formular F.219.01
 
 1. Die im Wege der Direktgutschrift gutgebrachten Beträge sind nicht als rechnungsmäßiger Aufwand zu erfassen.
 
@@ -852,9 +1685,13 @@ _________________
 
 15. Hier ist insbesondere auch die erhaltene Beteiligung an Gewinnen des Rückversicherers aus dem übrigen Ergebnis zu erfassen.
 
+Nr. 22: Formular F.120.01
+
 1. Hierunter sind überwiegend von Mitglieds- und Trägerunternehmen genutzte Grundstücke auszuweisen.
 
 2. Diese Summe umfasst nicht die Darlehen und Vorauszahlungen auf Versicherungsscheine.
+
+Nr. 23: Formular F.121.01
 
 1. Das Formular ist von P/St einzureichen, wobei Sterbekassen lediglich ab Zeile ZE0550 einzureichen haben.
 
@@ -874,7 +1711,11 @@ _________________
 
 9. Sterbegeldversicherung ist die Kapitalversicherung auf den Todesfall, deren Versicherungssumme den Höchstbetrag der gewöhnlichen Beerdigungskosten gemäß § 150 Absatz 4 VVG nicht überschreitet. Zu erfassen sind hier lediglich rechtlich selbständige Versicherungsverträge.
 
-1. Das Formular ist nur von Pensionskassen einzureichen. Die Angaben zur Anzahl beziehen sich auf die versorgungsberechtigten natürlichen Personen. Sind für eine Person mehrere Versicherungen abgeschlossen worden, so ist sie (als Anwärter und/oder Rentner) nur einmal zu erfassen. Entsprechendes gilt für die Erfassung von Personen als Zu- oder Abgang.
+Nr. 24: Formular F.220.01
+
+1. Das Formular ist nur von Pensionskassen einzureichen.
+
+Die Angaben zur Anzahl beziehen sich auf die versorgungsberechtigten natürlichen Personen. Sind für eine Person mehrere Versicherungen abgeschlossen worden, so ist sie (als Anwärter und/oder Rentner) nur einmal zu erfassen. Entsprechendes gilt für die Erfassung von Personen als Zu- oder Abgang.
 
 2. Zum Beispiel Reaktivierung, Wiederinkraftsetzung.
 
@@ -910,7 +1751,11 @@ _________________
 
 18. Die Davon-Vermerke der Zeilen ZE0690 bis ZE0710 beziehen sich jeweils auf den Bestand am Ende des Geschäftsjahres in Zeile ZE0670.
 
-1. Das Formular ist von allen Sterbekassen einzureichen. Von Pensionskassen ist das Formular nur dann einzureichen, wenn sie rechtlich selbständige Sterbegeldversicherungen abgeschlossen haben, deren Leistung keine Hinterbliebenenleistung einer Pensionsversicherung darstellt.
+Nr. 25: Formular F.221.01
+
+1. Das Formular ist von allen Sterbekassen einzureichen.
+
+Von Pensionskassen ist das Formular nur dann einzureichen, wenn sie rechtlich selbständige Sterbegeldversicherungen abgeschlossen haben, deren Leistung keine Hinterbliebenenleistung einer Pensionsversicherung darstellt.
 
 2. Zum Beispiel Erhöhung der Versicherungssumme durch Überschussbeteiligung.
 
@@ -920,9 +1765,13 @@ _________________
 
 5. Als Altbestand sind alle nach von der Aufsichtsbehörde genehmigten Geschäftsplänen abgeschlossenen Verträge zu behandeln.
 
-6. Bei Sterbekassen: Sterbegeldversicherungen und die Kapitalversicherungen auf den Todes- und Erlebensfall. Bei Pensionskassen: Nur die rechtlich selbständigen Sterbegeldversicherungen. Sterbegeldversicherung ist die Kapitalversicherung auf den Todesfall, deren Versicherungssumme den Höchstbetrag der gewöhnlichen Beerdigungskosten gemäß § 150 Absatz 4 VVG nicht überschreitet.
+6. Bei Sterbekassen: Sterbegeldversicherungen und die Kapitalversicherungen auf den Todes- und Erlebensfall. Bei Pensionskassen: Nur die rechtlich selbständigen Sterbegeldversicherungen.
+
+Sterbegeldversicherung ist die Kapitalversicherung auf den Todesfall, deren Versicherungssumme den Höchstbetrag der gewöhnlichen Beerdigungskosten gemäß § 150 Absatz 4 VVG nicht überschreitet.
 
 7. Bei Pensionskassen gehören Invaliditäts- und Hinterbliebenenleistungen nicht zu den Zusatzversicherungen.
+
+Nr. 26: Formular F.222.01
 
 1. Das Formular ist von P/St einzureichen, wobei Sterbekassen lediglich die Seite 3 einzureichen haben. Bei den Beiträgen ist auf die gebuchten Bruttobeiträge abzustellen.
 
@@ -936,11 +1785,23 @@ _________________
 
 6. Sterbegeldversicherung ist die Kapitalversicherung auf den Todesfall, deren Versicherungssumme den Höchstbetrag der gewöhnlichen Beerdigungskosten gemäß § 150 Absatz 4 VVG nicht überschreitet. Zu erfassen sind hier lediglich rechtlich selbständige Versicherungsverträge.
 
-7. Unfall- und sonstige Zusatzversicherungen. Bei Pensionskassen gehören Invaliditäts- und Hinterbliebenenleistungen nicht zu den Zusatzversicherungen. Die Aufteilung der Beiträge auf Haupt- und Zusatzversicherungen kann hilfsweise anhand von statistischen Aufschlüsselungen vorgenommen werden.
+7. Unfall- und sonstige Zusatzversicherungen. Bei Pensionskassen gehören Invaliditäts- und Hinterbliebenenleistungen nicht zu den Zusatzversicherungen.
 
-1. Dieses Formular ist von Pensionskassen vorzulegen a)für das gesamte in den anderen Mitglied- und Vertragsstaaten betriebene Versicherungsgeschäft;b)gesondert für jeden anderen Mitglied- und Vertragsstaat;dabei ist für die Kennzeichnung der Herkunft des VG jeweils die entsprechende Kennzahl gemäß Anlage 1 Abschnitt B unter Beachtung von Abschnitt C Ziffer 2.16 zu verwenden. für das gesamte in den anderen Mitglied- und Vertragsstaaten betriebene Versicherungsgeschäft; gesondert für jeden anderen Mitglied- und Vertragsstaat;
+Die Aufteilung der Beiträge auf Haupt- und Zusatzversicherungen kann hilfsweise anhand von statistischen Aufschlüsselungen vorgenommen werden.
+
+Nr. 27: Formular F.265.01
+
+1. Dieses Formular ist von Pensionskassen vorzulegen
+
+a) für das gesamte in den anderen Mitglied- und Vertragsstaaten betriebene Versicherungsgeschäft;
+
+b) gesondert für jeden anderen Mitglied- und Vertragsstaat;
+
+dabei ist für die Kennzeichnung der Herkunft des VG jeweils die entsprechende Kennzahl gemäß Anlage 1 Abschnitt B unter Beachtung von Abschnitt C Ziffer 2.16 zu verwenden.
 
 2. Einschließlich der Rückstellung für noch nicht abgewickelte Rückkäufe, Rückgewährbeträge und Austrittsvergütungen.
+
+Nr. 28: Formular F.271.01
 
 1. Als Altbestand sind alle nach von der Aufsichtsbehörde genehmigten Geschäftsplänen abgeschlossenen Verträge zu behandeln. Alle anderen Verträge sind als Neubestand zu behandeln.
 
@@ -952,7 +1813,11 @@ _________________
 
 5. Der Rohüberschuss ergibt sich als Summe der vorstehenden Ergebnisquellen.
 
+Nr. 29: Formular F.130.01
+
 1. Zusammen mit der Pflegepflichtversicherung ist der Anteil des Krankenversicherers an der „Gemeinschaft privater Versicherungsunternehmen zur Durchführung der Pflegeversicherung nach dem PflegeVG vom 26. Mai 1994 für die Mitglieder der Postbeamtenkrankenkasse und der Krankenversorgung der Bundesbahnbeamten (GPV)“ auszuweisen. Dies gilt sowohl für die Bestandsbewegung (Formular F.230.01) als auch für die Gewinnzerlegung (Formulare F.231.01 bis F.238.01).
+
+Nr. 30: Formular F.230.01
 
 1. In einer Anlage als Bestandteil des qualitativen Formularteils gemäß § 24b Absatz 2 Satz 1 sind hier zusätzlich die im Geschäftsjahr auf Beitragserhöhungen zurückzuführenden Mehrbeiträge anzugeben. Zur Ermittlung der Mehrbeiträge sind die Beitragserhöhungen jeweils mit der sich aus dem genauen Veränderungszeitpunkt ergebenden Zahl der verbleibenden Monate des Geschäftsjahres zu vervielfältigen und als Gesamtbetrag für alle betroffenen Tarife anzugeben. Hierbei sind die Tarife so zu Gruppen zusammenzufassen, dass sie mit den Versicherungsarten entsprechend der Spalteneinteilung der Nachweisung übereinstimmen. Darüber hinaus ist je Gruppe der Zeitpunkt der Anpassungen nachrichtlich zu vermerken.
 
@@ -964,7 +1829,9 @@ _________________
 
 5. Eine Krankheitskostenvollversicherung ist dann und nur dann dem Bereich Beihilfeversicherung zuzuordnen, wenn dies offensichtlich ist oder die allgemeinen Krankenhausleistungen bis maximal 50 Prozent abgesichert sind. Falls ohne großen technischen Aufwand eine exakte Zuordnung nicht möglich ist, können einzelne Tarife aus dem Bereich Beihilfeversicherung (mit Erstattungen über 50 Prozent) in Zeile ZE0490 „Nicht-Beihilfeberechtigte“ erfasst werden.
 
-6. Eine Krankheitskostenvollversicherung liegt für eine Person dann und nur dann vor, wenn für diese Person bei dem Unternehmen auch die allgemeinen Krankenhausleistungen versichert sind und es sich bei den allgemeinen Krankenhausleistungen nicht um die Absicherung von Differenzkosten zur GKV-Leistung handelt. Alle anderen Krankheitskostenversicherungen sind in der Spalte „Sonstige“ zu erfassen. Sofern Kombinationen selbständiger ambulanter und stationärer Krankheitskostenvollversicherungen Krankenhaustagegeldversicherungen enthalten, ist die Prämie in den Zeilen ZE0280 bis ZE0490 auf Spalte SP0010 und SP0030 aufzuteilen und die Person in den Zeilen ZE1320 bis ZE1490 sowohl in Spalte SP0010 als auch in Spalte SP0030 zu erfassen.
+6. Eine Krankheitskostenvollversicherung liegt für eine Person dann und nur dann vor, wenn für diese Person bei dem Unternehmen auch die allgemeinen Krankenhausleistungen versichert sind und es sich bei den allgemeinen Krankenhausleistungen nicht um die Absicherung von Differenzkosten zur GKV-Leistung handelt. Alle anderen Krankheitskostenversicherungen sind in der Spalte „Sonstige“ zu erfassen.
+
+Sofern Kombinationen selbständiger ambulanter und stationärer Krankheitskostenvollversicherungen Krankenhaustagegeldversicherungen enthalten, ist die Prämie in den Zeilen ZE0280 bis ZE0490 auf Spalte SP0010 und SP0030 aufzuteilen und die Person in den Zeilen ZE1320 bis ZE1490 sowohl in Spalte SP0010 als auch in Spalte SP0030 zu erfassen.
 
 7. Unselbständige Zusatzversicherungen (solche, die nicht ohne Haupttarif bestehen können) sind zusammen mit der Hauptversicherung zu erfassen und in den Zeilen ZE1060 bis Zeile ZE1490 nicht selbständig zu zählen.
 
@@ -978,6 +1845,12 @@ _________________
 
 12. In den Zeilen ZE01060 bis ZE1300 Spalte SP0010 ist eine Person, die in mehreren Versicherungsarten versichert ist, nur einmal zu zählen. Die versicherten Personen bei Beihilfeablöse-, Auslands-, Restschuld- und Lohnfortzahlungsversicherungen werden nicht berücksichtigt.
 
+Nr. 31: Formular F.231.01
+
+1. Diese Position enthält außerdem den poolrelevanten Überschuss der Pflegepflichtversicherung.
+
+Nr. 32: Formular F.237.01
+
 1. Diese Position enthält außerdem den poolrelevanten Überschuss der Pflegepflichtversicherung.
 
 2. Zuschläge in den Optionstarifen zur Finanzierung der Differenz zwischen dem durchschnittlichen Höchstbeitrag in der GKV und dem erforderlichen Monatsbeitrag in den Standardtarifen.
@@ -985,6 +1858,8 @@ _________________
 3. Zahlungen aus dem jeweiligen Pool.
 
 4. Zahlungen an den jeweiligen Pool.
+
+Nr. 33: Formular F.330.01
 
 1. Eine Krankheitskostenvollversicherung liegt für eine Person dann und nur dann vor, wenn für diese Person bei dem Unternehmen auch die allgemeinen Krankenhausleistungen versichert sind und es sich bei den allgemeinen Krankenhausleistungen nicht um die Absicherung von Differenzkosten zur GKV-Leistung handelt. Sofern Kombinationen selbständiger ambulanter und stationärer Krankheitskostenvollversicherungen Krankenhaustagegeldversicherungen enthalten, sind diese stets in Spalte SP0030 auszuweisen.
 
@@ -994,7 +1869,17 @@ _________________
 
 4. Hier sind auch die selbständigen Teilversicherungen, die jeweils das ambulante oder stationäre Krankheitskostenrisiko voll decken, auszuweisen.
 
-1. Das Formular ist aufzustellen a)für jeden Vz des selbst abgeschlossenen VG, für den eine gesonderte versicherungstechnische GuV aufgestellt worden ist, wobei für die „Sonstige Schadenversicherung“ (Vz 29) die gleichen Vz wie in der gesonderten versicherungstechnischen GuV zusammengefasst ausgewiesen werden;b)für die Va „Kraftfahrzeug-Haftpflichtversicherung“, „Sonstige Kraftfahrtversicherung“ und „Cyberversicherungen Stand alone“, sofern für diese Va eine gesonderte versicherungstechnische GuV aufgestellt worden ist;c)für das gesamte selbst abgeschlossene VG.Für die Kennzeichnung ist Abschnitt C Ziffer 2.12 zu beachten. für jeden Vz des selbst abgeschlossenen VG, für den eine gesonderte versicherungstechnische GuV aufgestellt worden ist, wobei für die „Sonstige Schadenversicherung“ (Vz 29) die gleichen Vz wie in der gesonderten versicherungstechnischen GuV zusammengefasst ausgewiesen werden; für die Va „Kraftfahrzeug-Haftpflichtversicherung“, „Sonstige Kraftfahrtversicherung“ und „Cyberversicherungen Stand alone“, sofern für diese Va eine gesonderte versicherungstechnische GuV aufgestellt worden ist; für das gesamte selbst abgeschlossene VG.
+Nr. 34: Formular F.240.01
+
+1. Das Formular ist aufzustellen
+
+a) für jeden Vz des selbst abgeschlossenen VG, für den eine gesonderte versicherungstechnische GuV aufgestellt worden ist, wobei für die „Sonstige Schadenversicherung“ (Vz 29) die gleichen Vz wie in der gesonderten versicherungstechnischen GuV zusammengefasst ausgewiesen werden;
+
+b) für die Va „Kraftfahrzeug-Haftpflichtversicherung“, „Sonstige Kraftfahrtversicherung“ und „Cyberversicherungen Stand alone“, sofern für diese Va eine gesonderte versicherungstechnische GuV aufgestellt worden ist;
+
+c) für das gesamte selbst abgeschlossene VG.
+
+Für die Kennzeichnung ist Abschnitt C Ziffer 2.12 zu beachten.
 
 2. Hier sind die Stückzahl und der Bestandsbeitrag der im Laufe des Geschäftsjahres stornierten Verträge anzugeben, bei denen die Stornierung noch innerhalb des ersten Versicherungsjahres nach Vertragsabschluss vor der zweiten Hauptfälligkeit erfolgt ist. Unternummer 7 gilt entsprechend.
 
@@ -1010,11 +1895,23 @@ _________________
 
 8. Hier sind Verträge aufzuführen, durch die bei dem Zedenten ein rechtlicher Anspruch auf eine Rückzahlung in einer späteren als der Periode entsteht, über die berichtet wird. Außerdem sind Verträge zu berücksichtigen, für die ein Erfahrungskonto geführt wird oder bei denen Finanzinstrumente, wie z. B. Derivate, einbezogen sind.
 
-1. Das Formular ist aufzustellen a)für jeden Vz des selbst abgeschlossenen VG, für den eine gesonderte versicherungstechnische GuV aufgestellt worden ist, wobei für die „Sonstige Schadenversicherung“ (Vz 29) die gleichen Vz wie in der gesonderten versicherungstechnischen GuV zusammengefasst ausgewiesen werden;b)für die Va „Kraftfahrzeug-Haftpflichtversicherung“, „Sonstige Kraftfahrtversicherung“ und „Cyberversicherungen Stand alone“, sofern für diese Va eine gesonderte versicherungstechnische GuV aufgestellt worden ist;c)für das gesamte selbst abgeschlossene VG. Für die Kennzeichnung ist Abschnitt C Ziffer 2.12 zu beachten. für jeden Vz des selbst abgeschlossenen VG, für den eine gesonderte versicherungstechnische GuV aufgestellt worden ist, wobei für die „Sonstige Schadenversicherung“ (Vz 29) die gleichen Vz wie in der gesonderten versicherungstechnischen GuV zusammengefasst ausgewiesen werden; für die Va „Kraftfahrzeug-Haftpflichtversicherung“, „Sonstige Kraftfahrtversicherung“ und „Cyberversicherungen Stand alone“, sofern für diese Va eine gesonderte versicherungstechnische GuV aufgestellt worden ist; für das gesamte selbst abgeschlossene VG.
+Nr. 35: Formular F.242.01
+
+1. Das Formular ist aufzustellen
+
+a) für jeden Vz des selbst abgeschlossenen VG, für den eine gesonderte versicherungstechnische GuV aufgestellt worden ist, wobei für die „Sonstige Schadenversicherung“ (Vz 29) die gleichen Vz wie in der gesonderten versicherungstechnischen GuV zusammengefasst ausgewiesen werden;
+
+b) für die Va „Kraftfahrzeug-Haftpflichtversicherung“, „Sonstige Kraftfahrtversicherung“ und „Cyberversicherungen Stand alone“, sofern für diese Va eine gesonderte versicherungstechnische GuV aufgestellt worden ist;
+
+c) für das gesamte selbst abgeschlossene VG.
+
+Für die Kennzeichnung ist Abschnitt C Ziffer 2.12 zu beachten.
 
 2. Für die Transportversicherung entfallen die Angaben, sofern die Versicherungsfälle nicht vollständig angegeben werden können. Die Anzahl der am Ende des GJ noch nicht abgewickelten VJ-Versicherungsfälle in Zeile ZE0220 ergibt sich nur dann aus dem Saldo der Stückzahlen aus Zeile ZE0110 abzüglich Zeile ZE0170, wenn sich die Anzahl der am Ende des GJ noch unbekannten Spätschäden in Zeile ZE0210 nicht auf Grund einer Neueinschätzung verändert hat, sondern sich als Saldo aus Zeile ZE0100 und Zeile ZE0120 ergibt.
 
-3. Wiederauflebende Schadenfälle (Schäden, die im Geschäftsjahr als erledigt betrachtet wurden, später aber auf Grund neuer, anspruchserhöhender Sachverhalte, zusätzlicher Forderungen des Anspruchstellers oder Änderung der Rechtslage wieder aufgenommen werden) bei den im Geschäftsjahr abgewickelten und noch nicht abgewickelten VJ-Versicherungsfällen werden je nach Zuordnung entweder als bekannter Versicherungsfall (Posten 1.2.5. oder 1.2.8., Zeile ZE0140 bzw. Zeile ZE0190) oder als bekannter Spätschaden (Posten 1.2.6. oder 1.2.9., Zeile ZE0150 bzw. Zeile ZE0200). Bei den bekannten Spätschäden (Zeile ZE0200) werden auch die im Geschäftsjahr gemeldeten, noch nicht abgewickelten Versicherungsfälle des Vorjahres erfasst.
+3. Wiederauflebende Schadenfälle (Schäden, die im Geschäftsjahr als erledigt betrachtet wurden, später aber auf Grund neuer, anspruchserhöhender Sachverhalte, zusätzlicher Forderungen des Anspruchstellers oder Änderung der Rechtslage wieder aufgenommen werden) bei den im Geschäftsjahr abgewickelten und noch nicht abgewickelten VJ-Versicherungsfällen werden je nach Zuordnung entweder als bekannter Versicherungsfall (Posten 1.2.5. oder 1.2.8., Zeile ZE0140 bzw. Zeile ZE0190) oder als bekannter Spätschaden (Posten 1.2.6. oder 1.2.9., Zeile ZE0150 bzw. Zeile ZE0200).
+
+Bei den bekannten Spätschäden (Zeile ZE0200) werden auch die im Geschäftsjahr gemeldeten, noch nicht abgewickelten Versicherungsfälle des Vorjahres erfasst.
 
 4. Die ursprüngliche Zuordnung der VF zu den beiden Gruppen – einzelbewertete VF oder gruppen-/pauschalbewertete VF – muss stets beibehalten werden, d. h. auch dann, wenn aus einem gruppen-/pauschalbewerteten VF ein einzelbewerteter VF wird.
 
@@ -1034,23 +1931,53 @@ _________________
 
 12. Die Abwicklungsergebnisse in den Zeilen ZE0390 bis ZE0450, Spalte SP0040 ergeben sich wie folgt: Zeilen ZE0390 bis ZE0450, jeweils Spalte SP0010 zuzüglich/abzüglich Zeilen ZE0390 bis ZE0450, jeweils Spalte SP0020 abzüglich Zeilen ZE0390 bis ZE0450, jeweils Spalte SP0030 und abzüglich Zeilen ZE0390 bis ZE0450, jeweils Spalte SP0010. Abwicklungsgewinne sind mit einem Pluszeichen, Abwicklungsverluste mit einem Minuszeichen anzugeben. Insbesondere bei der Abwicklung der RPT-Forderungen ist darauf zu achten, dass in Zeile ZE0440 Spalte SP0040 das sich rechnerisch ergebende Vorzeichen eingetragen wird.
 
-13. Für die Kraftfahrzeug-Haftpflichtversicherung und die Haftpflichtversicherung ist die Aufteilung auf jeweils 12 VJ, für die Rechtsschutzversicherung auf jeweils 6 VJ und für die übrigen Vz/Va auf jeweils 4 VJ vorzunehmen. Sofern das Transport-VG nach ZJ abgerechnet wird, entfallen die Angaben. Bei den Angaben für das gesamte selbst abgeschlossene VG sind die Werte für den Vz „Transportversicherung“ nicht einzubeziehen, wenn das Transport-VG nach Zeichnungsjahren abgerechnet wird.
+13. Für die Kraftfahrzeug-Haftpflichtversicherung und die Haftpflichtversicherung ist die Aufteilung auf jeweils 12 VJ, für die Rechtsschutzversicherung auf jeweils 6 VJ und für die übrigen Vz/Va auf jeweils 4 VJ vorzunehmen. Sofern das Transport-VG nach ZJ abgerechnet wird, entfallen die Angaben.
+
+Bei den Angaben für das gesamte selbst abgeschlossene VG sind die Werte für den Vz „Transportversicherung“ nicht einzubeziehen, wenn das Transport-VG nach Zeichnungsjahren abgerechnet wird.
 
 14. Bei der Abwicklung der aus dem Vorjahr übernommenen Brutto-SR für die einzelnen Schadenjahrgänge (Seite 3) dürfen in den Angaben zum ältesten Schadenjahrgang (12. Vorjahr in der Haftpflichtversicherung und in der Kraftfahrzeug-Haftpflichtversicherung, 6. Vorjahr in der Rechtsschutzversicherung und 4. Vorjahr in allen übrigen Versicherungszweigen) die noch älteren Schadenjahrgänge nicht einbezogen werden.
 
 15. Hier sind die bei der Umrechnung der aus dem Vorjahr übernommenen, auf Valuta lautenden Brutto-SR entstandenen Währungskursgewinne und -verluste entsprechend zu berücksichtigen. Dies gilt auch für Veränderungen bei Abgabe oder Übernahme eines Bestands.
 
-16. Das Abwicklungsergebnis für die einzelnen Schadenjahrgänge ergibt sich durch den Abzug der Beträge in den Spalten SP0020 und SP0030 von denen in Spalte SP0010 in den Zeilen ZE0550 bis ZE0660 des Formulars. Unternummer 13 Satz 2 gilt entsprechend. Die Angaben für die einzelnen Schadenjahrgänge müssen die Abwicklung der Renten-Deckungsrückstellung enthalten.
+16. Das Abwicklungsergebnis für die einzelnen Schadenjahrgänge ergibt sich durch den Abzug der Beträge in den Spalten SP0020 und SP0030 von denen in Spalte SP0010 in den Zeilen ZE0550 bis ZE0660 des Formulars. Unternummer 13 Satz 2 gilt entsprechend.
 
-17. Hier ist das ausländische VG auszuweisen, soweit es nicht rechnungslegungsmäßig als Geschäft einer ausländischen Niederlassung behandelt wird. Zu diesem sonstigen ausländischen VG gehören insbesondere a)das Mitversicherungsgeschäft im Ausland,b)das Korrespondenz-VG (Abschluss eines Versicherungsvertrags mit einem VN, der im Ausland seinen gewöhnlichen Aufenthalt hat, auf dem Korrespondenzweg ohne Einschaltung eines Vermittlers). das Mitversicherungsgeschäft im Ausland, das Korrespondenz-VG (Abschluss eines Versicherungsvertrags mit einem VN, der im Ausland seinen gewöhnlichen Aufenthalt hat, auf dem Korrespondenzweg ohne Einschaltung eines Vermittlers).
+Die Angaben für die einzelnen Schadenjahrgänge müssen die Abwicklung der Renten-Deckungsrückstellung enthalten.
+
+17. Hier ist das ausländische VG auszuweisen, soweit es nicht rechnungslegungsmäßig als Geschäft einer ausländischen Niederlassung behandelt wird. Zu diesem sonstigen ausländischen VG gehören insbesondere
+
+a) das Mitversicherungsgeschäft im Ausland,
+
+b) das Korrespondenz-VG (Abschluss eines Versicherungsvertrags mit einem VN, der im Ausland seinen gewöhnlichen Aufenthalt hat, auf dem Korrespondenzweg ohne Einschaltung eines Vermittlers).
 
 18. Das versicherungstechnische Bruttoergebnis ergibt sich aus Formular F.200.01, Zeile ZE0690.
 
 19. Als vereinfachtes versicherungstechnisches Bruttoergebnis ist der Saldo aus den gebuchten Bruttobeiträgen einerseits und den Bruttoprovisionen, den Brutto-Schadenaufwendungen für GJ-VF und dem Ergebnis aus der Abwicklung der aus dem VJ übernommenen Brutto-SR einzusetzen. Das Ergebnis aus der Abwicklung der aus dem VJ übernommenen Brutto-SR braucht nicht berücksichtigt zu werden, sofern es sich nur mit einem unverhältnismäßig hohen Aufwand ermitteln lässt. Unternummer 13 Satz 2 gilt entsprechend.
 
-1. Das Formular ist für folgende Va vorzulegen (vorausgesetzt, für den Vz, dem sie angehören, ist ein Formular F.242.01 einzureichen): a)Privathaftpflichtversicherung,b)Betriebs- und Berufshaftpflichtversicherung,c)Feuer-Industrie-Versicherung,d)Kautionsversicherung,e)Delkredereversicherung.Für Va mit gebuchten Bruttobeiträgen von nicht mehr als 125 000 Euro braucht die Nachweisung nicht erstellt zu werden, sofern sich die Angaben nur mit einem unverhältnismäßig hohen Aufwand ermitteln lassen. Privathaftpflichtversicherung, Betriebs- und Berufshaftpflichtversicherung, Feuer-Industrie-Versicherung, Kautionsversicherung, Delkredereversicherung. Für die Kennzeichnung ist Abschnitt C Ziffer 2.12 zu beachten.
+Nr. 36: Formular F.243.01
 
-2. Diese Angaben sind nur für folgende Va zu machen: a)Betriebs- und Berufshaftpflichtversicherung,b)Feuer-Industrie-Versicherung. Betriebs- und Berufshaftpflichtversicherung, Feuer-Industrie-Versicherung.
+1. Das Formular ist für folgende Va vorzulegen (vorausgesetzt, für den Vz, dem sie angehören, ist ein Formular F.242.01 einzureichen):
+
+a) Privathaftpflichtversicherung,
+
+b) Betriebs- und Berufshaftpflichtversicherung,
+
+c) Feuer-Industrie-Versicherung,
+
+d) Kautionsversicherung,
+
+e) Delkredereversicherung.
+
+Für Va mit gebuchten Bruttobeiträgen von nicht mehr als 125 000 Euro braucht die Nachweisung nicht erstellt zu werden, sofern sich die Angaben nur mit einem unverhältnismäßig hohen Aufwand ermitteln lassen.
+
+Für die Kennzeichnung ist Abschnitt C Ziffer 2.12 zu beachten.
+
+2. Diese Angaben sind nur für folgende Va zu machen:
+
+a) Betriebs- und Berufshaftpflichtversicherung,
+
+b) Feuer-Industrie-Versicherung.
+
+Nr. 37: Formular F.246.01
 
 1. Hierzu gehören die See-, Binnensee- und Flussschifffahrts-Warenversicherung, die Luftfahrt-Warenversicherung sowie die Land-Warenversicherung ohne die Tiertransport- und sonstige Warenversicherung. Bei gebuchten Bruttobeiträgen von nicht mehr als 125 000 Euro für den gesamten Versicherungszweig braucht die Nachweisung nicht erstellt zu werden.
 
@@ -1066,9 +1993,13 @@ _________________
 
 7. Die Erträge und Aufwendungen im GJ sind gesondert für die einzelnen Zeichnungsjahre anzugeben. Die sonstigen Brutto-VBA sind im Verhältnis der in den Zeilen ZE0300, Spalten SP 0010 bis SP0040 und ZE0300, Spalten SP0050 bis SP0070 ausgewiesenen gebuchten Bruttobeiträge aufzuteilen. Dabei sind negative Nachverrechnungsbeiträge wie positive Beiträge zu behandeln.
 
+Nr. 38: Formular F.247.01
+
 1. Das Formular ist auszufüllen, wenn das Produkt Cyberversicherung angeboten wird und die gebuchten Bruttobeiträge mehr als 125 000 Euro betragen. Der Betrag bezieht sich auf die aggregierten gebuchten Bruttobeiträge für Stand alone Inland, Stand alone Ausland, Cyber-Zusatzdeckungen Inland und Cyber-Zusatzdeckungen Ausland im Formular F.247.01.
 
-2. Die Cyberversicherung ist eine Versicherung, die affirmative Cyberrisiken deckt. Affirmative Cyberrisiken umfassen alle Risiken, die sich aus einer bewussten und expliziten formulierten Deckungszusage für Schäden aus Cyberrisiken ergeben. Die Angaben zur Cyberversicherung sind aufzuteilen nach Stand alone und Cyber-Zusatzdeckungen (jeweils Inland, Ausland). Stand alone entspricht dem spezifischen Produkt Cyberversicherung, bei dem die Cyberdeckung eigenständig angeboten wird. Cyber-Zusatzdeckungen sind diejenigen cyberspezifischen Add-on-Deckungen zu Versicherungsverträgen, bei denen eine separate Bepreisung der Cyberdeckung erfolgt.
+2. Die Cyberversicherung ist eine Versicherung, die affirmative Cyberrisiken deckt. Affirmative Cyberrisiken umfassen alle Risiken, die sich aus einer bewussten und expliziten formulierten Deckungszusage für Schäden aus Cyberrisiken ergeben.
+
+Die Angaben zur Cyberversicherung sind aufzuteilen nach Stand alone und Cyber-Zusatzdeckungen (jeweils Inland, Ausland). Stand alone entspricht dem spezifischen Produkt Cyberversicherung, bei dem die Cyberdeckung eigenständig angeboten wird. Cyber-Zusatzdeckungen sind diejenigen cyberspezifischen Add-on-Deckungen zu Versicherungsverträgen, bei denen eine separate Bepreisung der Cyberdeckung erfolgt.
 
 3. Neben den Angaben zu der Anzahl der Verträge am Ende des Geschäftsjahres sowie der Anzahl der Versicherungsfälle im Geschäftsjahr sind Angaben in Form einer Kurz-GuV zu erstellen. Für die Komponente „Ransomware“ werden weitergehende Angaben zu Zahlungen und Anzahl der Versicherungsfälle (im Geschäftsjahr) gefordert, bei denen es zu Lösegeldzahlungen gekommen ist. Die entsprechenden Angaben zu Ransomware sind nur zu machen, sofern Lösegelder in der Police explizit versichert sind. Zu melden sind zudem nur die jeweiligen Lösegeldzahlungen und nicht der komplette Schadenaufwand.
 
@@ -1076,7 +2007,15 @@ _________________
 
 5. Sofern die im Formular F.247.01 vorzunehmenden Angaben in der erforderlichen Datengranularität beim Unternehmen nicht vorliegen und die Ermittlung der Angaben unverhältnismäßig ist, können bei den einzelnen Angaben Schätzungen zugrunde gelegt werden. Es ist darauf zu achten, dass die Summenwerte für Stand alone u. a. mit den Formularen F.200.01, F.240.01 und F.242.01 übereinstimmen.
 
-1. Das Formular ist aufzustellen a)für jeden Vz des selbst abgeschlossenen VG, für den eine gesonderte versicherungstechnische GuV aufgestellt worden ist, wobei für die „Sonstige Schadenversicherung“ (Vz 29) die gleichen Vz wie in der gesonderten versicherungstechnischen GuV zusammengefasst ausgewiesen werden;b)für das gesamte selbst abgeschlossene VG. Für die Kennzeichnung ist Abschnitt C Ziffer 2.12 zu beachten. für jeden Vz des selbst abgeschlossenen VG, für den eine gesonderte versicherungstechnische GuV aufgestellt worden ist, wobei für die „Sonstige Schadenversicherung“ (Vz 29) die gleichen Vz wie in der gesonderten versicherungstechnischen GuV zusammengefasst ausgewiesen werden; für das gesamte selbst abgeschlossene VG.
+Nr. 39: Formular F.342.01
+
+1. Das Formular ist aufzustellen
+
+a) für jeden Vz des selbst abgeschlossenen VG, für den eine gesonderte versicherungstechnische GuV aufgestellt worden ist, wobei für die „Sonstige Schadenversicherung“ (Vz 29) die gleichen Vz wie in der gesonderten versicherungstechnischen GuV zusammengefasst ausgewiesen werden;
+
+b) für das gesamte selbst abgeschlossene VG.
+
+Für die Kennzeichnung ist Abschnitt C Ziffer 2.12 zu beachten.
 
 2. Die ursprüngliche Zuordnung der VF zu den beiden Gruppen – einzelbewertete VF oder gruppen-/pauschalbewertete VF – muss stets beibehalten werden, d. h. auch dann, wenn aus einem gruppen-/pauschalbewerteten VF ein einzelbewerteter VF wird.
 
@@ -1092,7 +2031,15 @@ _________________
 
 8. Die Abwicklungsergebnisse in den Zeilen ZE0130 bis ZE0190, Spalte SP0040 ergeben sich wie folgt: Zeilen ZE0130 bis ZE0190, jeweils Spalte SP0010 zuzüglich/abzüglich Zeilen ZE0130 bis ZE0190, jeweils Spalte SP0020 abzüglich Zeilen ZE0130 bis ZE0190, jeweils Spalte SP0030 und abzüglich Zeilen ZE0030 bis ZE0090, jeweils Spalte SP0010. Abwicklungsgewinne sind mit einem Pluszeichen, Abwicklungsverluste mit einem Minuszeichen anzugeben. Insbesondere bei der Abwicklung der RPT-Forderungen ist darauf zu achten, dass in Zeile ZE0180 Spalte SP0040 das sich rechnerisch ergebende Vorzeichen eingetragen wird.
 
-1. Das Formular ist aufzustellen a)für jeden Vz des in Rückdeckung übernommenen VG, für den eine gesonderte versicherungstechnische GuV aufgestellt worden ist, und die Versicherungsart Cyberversicherung Stand alone, wobei für die „Sonstige Schadenversicherung“ (Vz 29) die gleichen Vz wie in der gesonderten versicherungstechnischen GuV zusammengefasst ausgewiesen werden;b)für das gesamte in Rückdeckung übernommene VG.Für den Versicherungszweig „Lebensversicherung“ entfallen die Angaben ab Zeile ZE0560. für jeden Vz des in Rückdeckung übernommenen VG, für den eine gesonderte versicherungstechnische GuV aufgestellt worden ist, und die Versicherungsart Cyberversicherung Stand alone, wobei für die „Sonstige Schadenversicherung“ (Vz 29) die gleichen Vz wie in der gesonderten versicherungstechnischen GuV zusammengefasst ausgewiesen werden; für das gesamte in Rückdeckung übernommene VG.
+Nr. 40: Formular F.252.01
+
+1. Das Formular ist aufzustellen
+
+a) für jeden Vz des in Rückdeckung übernommenen VG, für den eine gesonderte versicherungstechnische GuV aufgestellt worden ist, und die Versicherungsart Cyberversicherung Stand alone, wobei für die „Sonstige Schadenversicherung“ (Vz 29) die gleichen Vz wie in der gesonderten versicherungstechnischen GuV zusammengefasst ausgewiesen werden;
+
+b) für das gesamte in Rückdeckung übernommene VG.
+
+Für den Versicherungszweig „Lebensversicherung“ entfallen die Angaben ab Zeile ZE0560.
 
 2. Hier sind Finanzrückversicherungsverträge im Sinne des § 167 Absatz 1 Satz 1 VAG zu erfassen.
 
@@ -1116,15 +2063,21 @@ _________________
 
 12. Die Abwicklungsergebnisse in den Zeilen ZE0400 bis ZE0440 der Spalte SP0040 ergeben sich wie folgt: Spalte SP0010 Zeilen ZE0400 bis ZE440 jeweils zuzüglich/abzüglich gleiche Zeile in Spalte SP0020, abzüglich gleiche Zeile in Spalte SP0030, abzüglich der entsprechenden Zeile aus Spalte SP0010 Zeilen ZE0300 bis ZE0340. Abwicklungsgewinne sind mit einem Pluszeichen, Abwicklungsverluste mit einem Minuszeichen anzugeben.
 
-13. Für die Kraftfahrtversicherung und die Haftpflichtversicherung ist die Aufteilung auf jeweils 12 VJ, für die übrigen Vz auf jeweils 4 VJ vorzunehmen. Ist auf Grund fehlender oder unzureichender Informationen vom Vorversicherer die Zuordnung auf einzelne Schadenjahrgänge nur mit unverhältnismäßigem Aufwand möglich, kann die Schlüsselung nach vernünftigen kaufmännischen Grundsätzen erfolgen. Sofern die Daten nicht nach Schadenjahrgängen, sondern nach Zeichnungsjahren zur Verfügung stehen, ist die Aufteilung nach letzteren vorzunehmen. Für die einzelnen Vz ist jeweils zum ältesten zu berichtenden Jahr der Wert dieses Jahres und der vorangegangenen Versicherungsjahre kumuliert anzugeben.
+13. Für die Kraftfahrtversicherung und die Haftpflichtversicherung ist die Aufteilung auf jeweils 12 VJ, für die übrigen Vz auf jeweils 4 VJ vorzunehmen. Ist auf Grund fehlender oder unzureichender Informationen vom Vorversicherer die Zuordnung auf einzelne Schadenjahrgänge nur mit unverhältnismäßigem Aufwand möglich, kann die Schlüsselung nach vernünftigen kaufmännischen Grundsätzen erfolgen. Sofern die Daten nicht nach Schadenjahrgängen, sondern nach Zeichnungsjahren zur Verfügung stehen, ist die Aufteilung nach letzteren vorzunehmen.
+
+Für die einzelnen Vz ist jeweils zum ältesten zu berichtenden Jahr der Wert dieses Jahres und der vorangegangenen Versicherungsjahre kumuliert anzugeben.
 
 14. Hier sind bei der Umrechnung der aus dem Vorjahr übernommenen, auf Valuta lautenden Brutto-SR entstandenen Währungskursgewinne und -verluste entsprechend zu berücksichtigen. Dies gilt auch für Veränderungen bei Abgabe oder Übernahme eines Bestands.
 
 15. Das Abwicklungsergebnis für die einzelnen Schadenjahrgänge ergibt sich durch den Abzug der Beträge in den Spalten SP0020 und SP0030 von denen in Spalte SP0010 in den Zeilen ZE0560 bis ZE0670.
 
+Nr. 41: Formular F.601.01
+
 1. In allen Datenfeldern sind grundsätzlich kumulierte Werte einzutragen, d. h. es können die statistisch fortgeschriebenen Stückzahlen bzw. die auf den entsprechenden Konten bis zum Quartalsende aufgelaufenen Beträge verwendet werden.
 
 2. Die Angaben sollen alle im Unternehmen entstandenen Aufwendungen enthalten; einschließlich der Aufwendungen, die durch die Erbringung von Dienstleistungen entstehen.
+
+Nr. 42: Formular F.602.01
 
 1. In allen Datenfeldern sind grundsätzlich kumulierte Werte einzutragen, d. h. es können die statistisch fortgeschriebenen Stückzahlen bzw. die auf den entsprechenden Konten bis zum Quartalsende aufgelaufenen Beträge verwendet werden.
 
@@ -1138,19 +2091,31 @@ _________________
 
 6. Die Angaben sollen alle im Unternehmen entstandenen Aufwendungen enthalten; einschließlich der Aufwendungen, die durch die Erbringung von Dienstleistungen entstehen.
 
+Nr. 43: Formular F.603.01
+
 1. In allen Datenfeldern sind grundsätzlich kumulierte Werte einzutragen, d. h. es können die statistisch fortgeschriebenen Stückzahlen bzw. die auf den entsprechenden Konten bis zum Quartalsende aufgelaufenen Beträge verwendet werden.
 
-2. Die im Formular F.230.01 als Versicherung gegen Einmalbetrag (Zeile ZE0200) ausgewiesenen unterjährigen Versicherungen (z. B. kurzfristige Auslandsreisekrankenversicherungen) sind hier nicht einzubeziehen. Bei Familienpolicen ohne genaue Festlegung der Anzahl der versicherten natürlichen Personen ist von einer kalkulierten Durchschnittszahl der Versicherten auszugehen.
+2. Die im Formular F.230.01 als Versicherung gegen Einmalbetrag (Zeile ZE0200) ausgewiesenen unterjährigen Versicherungen (z. B. kurzfristige Auslandsreisekrankenversicherungen) sind hier nicht einzubeziehen.
 
-3. Unter dem Zugang in den Zeilen ZE0030 und ZE0040 werden auch Zugänge zum 1. Januar des Geschäftsjahres erfasst. Kündigungen zum Ende des Berichtsraumes werden noch als Bestand (Zeilen ZE0060 und ZE0070) mitgezählt. Die Abgrenzung ist analog zu den entsprechenden Posten des Formulars F.230.01, jeweils Zeile ZE0040 vorzunehmen, d. h. ohne Umstufungen und Geburten.
+Bei Familienpolicen ohne genaue Festlegung der Anzahl der versicherten natürlichen Personen ist von einer kalkulierten Durchschnittszahl der Versicherten auszugehen.
+
+3. Unter dem Zugang in den Zeilen ZE0030 und ZE0040 werden auch Zugänge zum 1. Januar des Geschäftsjahres erfasst. Kündigungen zum Ende des Berichtsraumes werden noch als Bestand (Zeilen ZE0060 und ZE0070) mitgezählt.
+
+Die Abgrenzung ist analog zu den entsprechenden Posten des Formulars F.230.01, jeweils Zeile ZE0040 vorzunehmen, d. h. ohne Umstufungen und Geburten.
 
 4. Zu berücksichtigen sind hier auch die unterjährigen Versicherungen gegen Einmalbetrag (z. B. kurzfristige Auslandsreisekrankenversicherungen).
 
-5. In den Zeilen ZE0030 und ZE0060 der Spalte SP0010 ist eine Person, die in mehreren Versicherungsarten versichert ist, nur einmal zu zählen. Die versicherten Personen bei Beihilfeablöse-, Auslands-, Restschuld- und Lohnfortzahlungsversicherungen werden nicht berücksichtigt. Eine Person, die sowohl eine Krankheitskostenvollversicherung als auch eine andere Versicherung nach Art der Lebensversicherung abgeschlossen hat, ist sowohl in Spalte SP0020 als auch in Spalte SP0030 zu erfassen, in Spalte SP0010 jedoch nur einmal zu zählen. Der Gesamtbestand (Spalte SP0010) ist daher in der Regel kleiner als die Summen der jeweiligen Spalten SP0020 bis SP0040.
+5. In den Zeilen ZE0030 und ZE0060 der Spalte SP0010 ist eine Person, die in mehreren Versicherungsarten versichert ist, nur einmal zu zählen. Die versicherten Personen bei Beihilfeablöse-, Auslands-, Restschuld- und Lohnfortzahlungsversicherungen werden nicht berücksichtigt.
+
+Eine Person, die sowohl eine Krankheitskostenvollversicherung als auch eine andere Versicherung nach Art der Lebensversicherung abgeschlossen hat, ist sowohl in Spalte SP0020 als auch in Spalte SP0030 zu erfassen, in Spalte SP0010 jedoch nur einmal zu zählen. Der Gesamtbestand (Spalte SP0010) ist daher in der Regel kleiner als die Summen der jeweiligen Spalten SP0020 bis SP0040.
 
 6. In Spalte SP0020 soll ausschließlich die Krankheitskostenvollversicherung erfasst werden. Eine solche liegt für eine Person dann und nur dann vor, wenn für diese Person bei dem Unternehmen auch die allgemeinen Krankenhausleistungen versichert sind und es sich bei den allgemeinen Krankenhausleistungen nicht um die Absicherung von Differenzkosten zur GKV-Leistung handelt.
 
-7. Hier sind die Summenversicherungen sowie die nicht in Spalte SP0020 zu erfassenden Krankheitskostenversicherungen zu berücksichtigen. Sofern eine Person mehrere „sonstige Versicherungen“ abgeschlossen hat, ist diese Person in Spalte SP0030 nur einmal zu zählen. Ein Vergleich mit dem Formular F.230.01 ist nicht möglich, da diese Person dort gegebenenfalls in mehreren Spalten erfasst werden muss. Der Endbestand in Spalte SP0030 ist daher in der Regel kleiner als der angegebene Endbestand in Spalte SP0010.
+7. Hier sind die Summenversicherungen sowie die nicht in Spalte SP0020 zu erfassenden Krankheitskostenversicherungen zu berücksichtigen.
+
+Sofern eine Person mehrere „sonstige Versicherungen“ abgeschlossen hat, ist diese Person in Spalte SP0030 nur einmal zu zählen. Ein Vergleich mit dem Formular F.230.01 ist nicht möglich, da diese Person dort gegebenenfalls in mehreren Spalten erfasst werden muss. Der Endbestand in Spalte SP0030 ist daher in der Regel kleiner als der angegebene Endbestand in Spalte SP0010.
+
+Nr. 44: Formular F.604.01
 
 1. In allen Datenfeldern sind grundsätzlich kumulierte Werte einzutragen, d. h. es können die statistisch fortgeschriebenen Stückzahlen bzw. die auf den entsprechenden Konten bis zum Quartalsende aufgelaufenen Beträge verwendet werden.
 
@@ -1162,74 +2127,312 @@ _________________
 
 5. Die Angaben sollen alle im Unternehmen entstandenen Aufwendungen enthalten, einschließlich der Aufwendungen, die durch die Erbringung von Dienstleistungen entstehen. Auch gezahlte Rückversicherungsprovisionen sind hier zu erfassen.
 
+Abschnitt B
+
+Verzeichnis der in den Formularen und Anmerkungen verwendeten Abkürzungen
+
+| Abs. | Absatz |
+| --- | --- |
+| AK | Abschlusskosten |
+| AktG | Aktiengesetz |
+| AltZertG | Altersvorsorgeverträge-Zertifizierungsgesetz |
+| Anm. | Anmerkung |
+| AP | Ausgleichsposten |
+| AUSRV | ausländischer Rückversicherer |
+| B | Brutto/brutto, d. h. einschließlich der auf das in Rückdeckung gegebene Versicherungsgeschäft entfallenden Beträge |
+| BaFin | Bundesanstalt für Finanzdienstleistungsaufsicht |
+| BBÜ | Brutto-Beitragsüberträge |
+| BBE | Brutto-Beitragseinnahmen |
+| BE | Beiträge |
+| BetrAVG | Betriebsrentengesetz |
+| BR | Beitragsrückerstattung |
+| BÜ | Beitragsüberträge |
+| BWR | Bewertungsreserven |
+| bzw. | beziehungsweise |
+| DL | Dienstleistung(en) |
+| DR | Deckungsrückstellung |
+| EDV | Elektronische Datenverarbeitung |
+| EK | Eigenkapital |
+| GJ | Geschäftsjahr(e, es) |
+| GKV | Gesetzliche Krankenversicherung |
+| GuV | Gewinn- und Verlust-Rechnung |
+| HGB | Handelsgesetzbuch |
+| inl. | inländisches |
+| KA | Kapitalanlagen |
+| KVU | Krankenversicherungsunternehmen |
+| LV | Lebensversicherung |
+| LVU | Lebensversicherungsunternehmen |
+| Mindest-BWR | Mindestbeteiligung an den Bewertungsreserven |
+| MindZV | Verordnung über die Mindestbeitragsrückerstattung in der Lebensversicherung |
+| N | Netto/netto, d. h. abzüglich der auf das in Rückdeckung gegebene Versicherungsgeschäft entfallenden Beträge |
+| NL | Niederlassung(en) |
+| Nr. | Nummer |
+| NV | Nachverrechnung(en) |
+| P/St | Pensions- und Sterbekassen |
+| PV | Anzahl der Personen |
+| R | Rückstellung(en) |
+| RAP | Rechnungsabgrenzungsposten |
+| RdV | Rückstellung für drohende Verluste |
+| Reg-Nr | Register-Nummer |
+| RechVersV | Verordnung über die Rechnungslegung von Versicherungsunternehmen |
+| RfB | Rückstellung für Beitragsrückerstattung |
+| RfBV | Verordnung über den kollektiven Teil der Rückstellung für Beitragsrückerstattung |
+| RPT-Forderungen | Forderungen auf Grund von Regressen, Provenues und Teilungsabkommen |
+| RV | Rückversicherung, Rückversicherungs- |
+| RVU | Rückversicherungsunternehmen |
+| s. a. VG | selbst abgeschlossenes Versicherungsgeschäft |
+| selbst abg. VG | selbst abgeschlossenes Versicherungsgeschäft |
+| SR | Rückstellung für noch nicht abgewickelte Versicherungsfälle |
+| T | Teilbetrag |
+| UBR | Unfallversicherung mit Beitragsrückgewähr |
+| übernommenes VG | in Rückdeckung übernommenes Versicherungsgeschäft |
+| V | Versicherung |
+| Va | Versicherungsart(en) |
+| VBA | Aufwendungen für den Versicherungsbetrieb |
+| VF | Versicherungsfälle |
+| VG | Versicherungsgeschäft |
+| VAG | Versicherungsaufsichtsgesetz |
+| vgl. | vergleiche |
+| VJ | Vorjahr(e, es) |
+| VN | Versicherungsnehmer |
+| VS | Versicherungsschein |
+| VU | Versicherungsunternehmen |
+| VVG | Versicherungsvertragsgesetz |
+| Vz | Versicherungszweig(e) |
+| Vz-Kz | Versicherungszweig-Kennzahl |
+| ZJ | Zeichnungsjahr(e, es) |
+
+Abschnitt C
+
+Weitere Formularvorgaben
+
 1. Allgemeines
 
 1.1 Datenpunkte vom Datentyp „Monetär“ sind in Euro anzugeben.
 
 1.2 Datenpunkte vom Datentyp „Prozentsatz“ sind mit vier Dezimalstellen auszudrücken (z. B. der Prozentsatz 37,12 % ist mit 0.3712 anzugeben).
 
-1.3 Alle Datenpunkte sind als positive Werte anzugeben, außer in den folgenden Fällen: a)Die Datenpunkte sind in Bezug auf den natürlichen Betrag des Postens von gegensätzlicher Art.b)Die Art des Datenpunktes ermöglicht das Melden positiver und negativer Werte.c)Nach Maßgabe der Hinweise in Anlage 2 Abschnitt A ist ein anderes Meldeformat erforderlich. Die Datenpunkte sind in Bezug auf den natürlichen Betrag des Postens von gegensätzlicher Art. Die Art des Datenpunktes ermöglicht das Melden positiver und negativer Werte. Nach Maßgabe der Hinweise in Anlage 2 Abschnitt A ist ein anderes Meldeformat erforderlich.
+1.3 Alle Datenpunkte sind als positive Werte anzugeben, außer in den folgenden Fällen:
+
+a) Die Datenpunkte sind in Bezug auf den natürlichen Betrag des Postens von gegensätzlicher Art.
+
+b) Die Art des Datenpunktes ermöglicht das Melden positiver und negativer Werte.
+
+c) Nach Maßgabe der Hinweise in Anlage 2 Abschnitt A ist ein anderes Meldeformat erforderlich.
 
 1.4 Datenpunkte, zu denen das Versicherungsunternehmen keine Angaben machen kann, bleiben leer.
 
 1.5 Sofern ergänzende Hinweise und Bemerkungen zu Formularen erforderlich werden, sind diese als qualitativer Formularteil gemäß § 24b Absatz 2 Satz 1 einzureichen.
 
-2. Kopfzeilen Für die Befüllung der Kopfzeilenfelder sind die nachfolgend aufgeführten Kennzeichnungen zu verwenden.
+2. Kopfzeilen
+
+Für die Befüllung der Kopfzeilenfelder sind die nachfolgend aufgeführten Kennzeichnungen zu verwenden.
 
 2.1 Formular F.200.01
 
-2.1.1 Lebensversicherungsunternehmen FundstelleArt des VGForm des VGVa/Vz/VGHerkunft des VG§ 2 Nr. 2das gesamte VGForm 7VG 30Herkunft 00§ 3 Abs. 1 Nr. 1 a)das gesamte s. a. VGForm 1VG 30Herkunft 00§ 3 Abs. 1 Nr. 1 b)das gesamte in Rückdeckung übernommene VGForm 4VG 30Herkunft 00§ 3 Abs. 1 Nr. 2 a)das gesamte inländische und das im Wege des Dienstleistungsverkehrs selbst abgeschlossene ausländische VGForm 1VG 30Herkunft 01§ 3 Abs. 1 Nr. 2 b)das gesamte durch Niederlassungen im Ausland s. a. VGForm 1VG 30Herkunft 99§ 3 Abs. 1 Nr. 2 c)das durch eine Niederlassung in einem anderen Mitglied- oder Vertragsstaat s. a. VGForm 1VG 30Herkunft 21 bis Herkunft 25, Herkunft 31 bis Herkunft 34, Herkunft 41, Herkunft 42, Herkunft 44 bis Herkunft 48, Herkunft 51 bis Herkunft 63§ 5 Abs. 1die selbst abgeschlossene Allgemeine UnfallversicherungForm 1Vz 03Herkunft 00
+2.1.1 Lebensversicherungsunternehmen
 
-2.1.2 Krankenversicherungsunternehmen FundstelleArt des VGForm des VGVa/Vz/VGHerkunft des VG§ 2 Nr. 2das gesamte VersicherungsgeschäftForm 7VG 30Herkunft 00§ 3 Abs. 1 Nr. 1 a)das gesamte s. a. VGForm 1VG 30Herkunft 00§ 3 Abs. 1 Nr. 1 b)das gesamte in Rückdeckung übernommene VGForm 4VG 30Herkunft 00§ 3 Abs. 1 Nr. 2 a)das gesamte inländische und das im Wege des Dienstleistungsverkehrs selbst abgeschlossene ausländische VGForm 1VG 30Herkunft 01§ 3 Abs. 1 Nr. 2 b)das gesamte durch Niederlassungen im Ausland s. a. VGForm 1VG 30Herkunft 99§ 3 Abs. 1 Nr. 2 c)das durch eine Niederlassung in einem anderen Mitglied- oder Vertragsstaat s. a. VGForm 1VG 30Herkunft 21 bis Herkunft 25, Herkunft 31 bis Herkunft 34, Herkunft 41, Herkunft 42, Herkunft 44 bis Herkunft 48, Herkunft 51 bis Herkunft 63
+| Fundstelle | Art des VG | Form des VG | Va/Vz/VG | Herkunft des VG |
+| --- | --- | --- | --- | --- |
+| § 2 Nr. 2 | das gesamte VG | Form 7 | VG 30 | Herkunft 00 |
+| § 3 Abs. 1 Nr. 1 a) | das gesamte s. a. VG | Form 1 | VG 30 | Herkunft 00 |
+| § 3 Abs. 1 Nr. 1 b) | das gesamte in Rückdeckung übernommene VG | Form 4 | VG 30 | Herkunft 00 |
+| § 3 Abs. 1 Nr. 2 a) | das gesamte inländische und das im Wege des Dienstleistungsverkehrs selbst abgeschlossene ausländische VG | Form 1 | VG 30 | Herkunft 01 |
+| § 3 Abs. 1 Nr. 2 b) | das gesamte durch Niederlassungen im Ausland s. a. VG | Form 1 | VG 30 | Herkunft 99 |
+| § 3 Abs. 1 Nr. 2 c) | das durch eine Niederlassung in einem anderen Mitglied- oder Vertragsstaat s. a. VG | Form 1 | VG 30 | Herkunft 21 bis Herkunft 25, Herkunft 31 bis Herkunft 34, Herkunft 41, Herkunft 42, Herkunft 44 bis Herkunft 48, Herkunft 51 bis Herkunft 63 |
+| § 5 Abs. 1 | die selbst abgeschlossene Allgemeine Unfallversicherung | Form 1 | Vz 03 | Herkunft 00 |
 
-2.1.3 Schaden- und Unfallversicherungsunternehmen FundstelleArt des VGForm des VGVa/Vz/VGHerkunft des VG§ 2 Nr. 2das gesamte VersicherungsgeschäftForm 7VG 30Herkunft 00§ 4 Abs. 1 Nr. 1 a)das gesamte s. a. VGForm 1VG 30Herkunft 00§ 4 Abs. 1 Nr. 1 b)die genannten Versicherungszweige des s. a. VGForm 1Vz 03 bis Vz 08, Vz 13 bis Vz 14, Vz 19 bisVz 20, Vz 24 bis Vz 25, Vz 28Herkunft 00§ 4 Abs. 1 Nr. 1 c)die genannten Versicherungsarten des s. a. VGForm 1Va 051, Va 055,Va 261Herkunft 00§ 4 Abs. 1 Nr. 1 d)gesamte in Rückdeckung übernommene VGForm 4VG 30Herkunft 00§ 4 Abs. 1 Nr. 1 e)die genannten Versicherungszweige des in Rückdeckung übernommenen VGForm 4Vz 01 bis Vz 08, Vz 13 bis Vz 14, Vz 19 bis Vz 20, Vz 24 bis Vz 25, Vz 28Herkunft 00§ 4 Abs. 1 Nr. 1 f)die genannte Versicherungsart des in Rückdeckung genommenen VGForm 4Va 261Herkunft 00§ 4 Abs. 1 Nr. 2das selbst abgeschlossene und für das in Rückdeckung übernommene Geschäft im Versicherungszweig „Sonstige Schadenversicherung“Form 1, Form 4Vz 29Herkunft 00§ 4 Abs. 1 Nr. 3 a)das gesamte inländische selbst abgeschlossene VersicherungsgeschäftForm 1VG 30Herkunft 01§ 4 Abs. 1 Nr. 3 b)das gesamte ausländische selbst abgeschlossene VersicherungsgeschäftForm 1VG 30Herkunft 99§ 4 Abs. 1 Nr. 3 c)jeweils das durch eine Niederlassung in einem anderen Mitglied- oder Vertragsstaat selbst abgeschlossene VersicherungsgeschäftForm 1VG 30Herkunft 21 bis Herkunft 25, Herkunft 31 bis Herkunft 34, Herkunft 41, Herkunft 42, Herkunft 44 bis Herkunft 48, Herkunft 51 bis Herkunft 63§ 4 Abs. 1 Nr. 3 d)das in Rückdeckung übernommene Versicherungsgeschäft inländischer VorversichererForm 4VG 30Herkunft 01§ 4 Abs. 1 Nr. 3 e)das in Rückdeckung übernommene Versicherungsgeschäft ausländischer VorversichererForm 4VG 30Herkunft 99§ 4 Abs. 1 Nr. 3 f)die selbst abgeschlossenen Unfallversicherungen mit BeitragsrückgewährForm 1Va 038Herkunft 00§ 5 Abs. 2das selbst abgeschlossene KrankenversicherungsgeschäftForm 1Vz 02Herkunft 00
+2.1.2 Krankenversicherungsunternehmen
 
-2.1.4 Rückversicherungsunternehmen FundstelleArt des VGForm des VGVa/Vz/VGHerkunft des VG§ 2 Nr. 2das gesamte VersicherungsgeschäftForm 7VG 30Herkunft 00§ 6 S. 1 Nr. 1das gesamte von inländischen Vorversicherern in Rückdeckung übernommene VersicherungsgeschäftForm 4VG 30Herkunft 01§ 6 S. 1 Nr. 2das gesamte von ausländischen Vorversicherern in Rückdeckung übernommene VersicherungsgeschäftForm 4VG 30Herkunft 99§ 6 S. 1 Nr. 3für jeden genannten VersicherungszweigForm 4Vz 01 bis Vz 06, Vz 08, Vz 19 bis Vz 20, Vz 25, Vz 28Herkunft 00§ 6 S. 1 Nr. 3die Versicherungsart „Cyberversicherung Stand alone“Form 4Va 261Herkunft 00§ 6 S. 1 Nr. 4der Versicherungszweig „Sonstige Schadenversicherung“Form 4Vz 29Herkunft 00
+| Fundstelle | Art des VG | Form des VG | Va/Vz/VG | Herkunft des VG |
+| --- | --- | --- | --- | --- |
+| § 2 Nr. 2 | das gesamte Versicherungsgeschäft | Form 7 | VG 30 | Herkunft 00 |
+| § 3 Abs. 1 Nr. 1 a) | das gesamte s. a. VG | Form 1 | VG 30 | Herkunft 00 |
+| § 3 Abs. 1 Nr. 1 b) | das gesamte in Rückdeckung übernommene VG | Form 4 | VG 30 | Herkunft 00 |
+| § 3 Abs. 1 Nr. 2 a) | das gesamte inländische und das im Wege des Dienstleistungsverkehrs selbst abgeschlossene ausländische VG | Form 1 | VG 30 | Herkunft 01 |
+| § 3 Abs. 1 Nr. 2 b) | das gesamte durch Niederlassungen im Ausland s. a. VG | Form 1 | VG 30 | Herkunft 99 |
+| § 3 Abs. 1 Nr. 2 c) | das durch eine Niederlassung in einem anderen Mitglied- oder Vertragsstaat s. a. VG | Form 1 | VG 30 | Herkunft 21 bis Herkunft 25, Herkunft 31 bis Herkunft 34, Herkunft 41, Herkunft 42, Herkunft 44 bis Herkunft 48, Herkunft 51 bis Herkunft 63 |
 
-2.1.5 Pensionskassen FundstelleArt des VGForm des VGVa/Vz/VGHerkunft des VG§ 2 Nr. 2das gesamte VersicherungsgeschäftForm 7VG 30Herkunft 00§ 7 Abs. 1 Nr. 1das gesamte inländische VersicherungsgeschäftForm 1VG 30Herkunft 01§ 7 Abs. 1 Nr. 2das gesamte ausländische VersicherungsgeschäftForm 1VG 30Herkunft 99§ 7 Abs. 1 Nr. 3jeweils für das in einem anderen Mitglied- oder Vertragsstaat betriebene VersicherungsgeschäftForm 1VG 30Herkunft 21 bis Herkunft 25, Herkunft 31 bis Herkunft 34, Herkunft 41, Herkunft 42, Herkunft 44 bis Herkunft 48, Herkunft 51 bis Herkunft 63
+2.1.3 Schaden- und Unfallversicherungsunternehmen
 
-2.1.6 Sterbekassen FundstelleArt des VGForm des VGVa/Vz/VGHerkunft des VG§ 2 Nr. 2das gesamte VersicherungsgeschäftForm 7VG 30Herkunft 00
+| Fundstelle | Art des VG | Form des VG | Va/Vz/VG | Herkunft des VG |
+| --- | --- | --- | --- | --- |
+| § 2 Nr. 2 | das gesamte Versicherungsgeschäft | Form 7 | VG 30 | Herkunft 00 |
+| § 4 Abs. 1 Nr. 1 a) | das gesamte s. a. VG | Form 1 | VG 30 | Herkunft 00 |
+| § 4 Abs. 1 Nr. 1 b) | die genannten Versicherungszweige des s. a. VG | Form 1 | Vz 03 bis Vz 08, Vz 13 bis Vz 14, Vz 19 bis Vz 20, Vz 24 bis Vz 25, Vz 28 | Herkunft 00 |
+| § 4 Abs. 1 Nr. 1 c) | die genannten Versicherungsarten des s. a. VG | Form 1 | Va 051, Va 055, Va 261 | Herkunft 00 |
+| § 4 Abs. 1 Nr. 1 d) | gesamte in Rückdeckung übernommene VG | Form 4 | VG 30 | Herkunft 00 |
+| § 4 Abs. 1 Nr. 1 e) | die genannten Versicherungszweige des in Rückdeckung übernommenen VG | Form 4 | Vz 01 bis Vz 08, Vz 13 bis Vz 14, Vz 19 bis Vz 20, Vz 24 bis Vz 25, Vz 28 | Herkunft 00 |
+| § 4 Abs. 1 Nr. 1 f) | die genannte Versicherungsart des in Rückdeckung genommenen VG | Form 4 | Va 261 | Herkunft 00 |
+| § 4 Abs. 1 Nr. 2 | das selbst abgeschlossene und für das in Rückdeckung übernommene Geschäft im Versicherungszweig „Sonstige Schadenversicherung“ | Form 1, Form 4 | Vz 29 | Herkunft 00 |
+| § 4 Abs. 1 Nr. 3 a) | das gesamte inländische selbst abgeschlossene Versicherungsgeschäft | Form 1 | VG 30 | Herkunft 01 |
+| § 4 Abs. 1 Nr. 3 b) | das gesamte ausländische selbst abgeschlossene Versicherungsgeschäft | Form 1 | VG 30 | Herkunft 99 |
+| § 4 Abs. 1 Nr. 3 c) | jeweils das durch eine Niederlassung in einem anderen Mitglied- oder Vertragsstaat selbst abgeschlossene Versicherungsgeschäft | Form 1 | VG 30 | Herkunft 21 bis Herkunft 25, Herkunft 31 bis Herkunft 34, Herkunft 41, Herkunft 42, Herkunft 44 bis Herkunft 48, Herkunft 51 bis Herkunft 63 |
+| § 4 Abs. 1 Nr. 3 d) | das in Rückdeckung übernommene Versicherungsgeschäft inländischer Vorversicherer | Form 4 | VG 30 | Herkunft 01 |
+| § 4 Abs. 1 Nr. 3 e) | das in Rückdeckung übernommene Versicherungsgeschäft ausländischer Vorversicherer | Form 4 | VG 30 | Herkunft 99 |
+| § 4 Abs. 1 Nr. 3 f) | die selbst abgeschlossenen Unfallversicherungen mit Beitragsrückgewähr | Form 1 | Va 038 | Herkunft 00 |
+| § 5 Abs. 2 | das selbst abgeschlossene Krankenversicherungsgeschäft | Form 1 | Vz 02 | Herkunft 00 |
+
+2.1.4 Rückversicherungsunternehmen
+
+| Fundstelle | Art des VG | Form des VG | Va/Vz/VG | Herkunft des VG |
+| --- | --- | --- | --- | --- |
+| § 2 Nr. 2 | das gesamte Versicherungsgeschäft | Form 7 | VG 30 | Herkunft 00 |
+| § 6 S. 1 Nr. 1 | das gesamte von inländischen Vorversicherern in Rückdeckung übernommene Versicherungsgeschäft | Form 4 | VG 30 | Herkunft 01 |
+| § 6 S. 1 Nr. 2 | das gesamte von ausländischen Vorversicherern in Rückdeckung übernommene Versicherungsgeschäft | Form 4 | VG 30 | Herkunft 99 |
+| § 6 S. 1 Nr. 3 | für jeden genannten Versicherungszweig | Form 4 | Vz 01 bis Vz 06, Vz 08, Vz 19 bis Vz 20, Vz 25, Vz 28 | Herkunft 00 |
+| § 6 S. 1 Nr. 3 | die Versicherungsart „Cyberversicherung Stand alone“ | Form 4 | Va 261 | Herkunft 00 |
+| § 6 S. 1 Nr. 4 | der Versicherungszweig „Sonstige Schadenversicherung“ | Form 4 | Vz 29 | Herkunft 00 |
+
+2.1.5 Pensionskassen
+
+| Fundstelle | Art des VG | Form des VG | Va/Vz/VG | Herkunft des VG |
+| --- | --- | --- | --- | --- |
+| § 2 Nr. 2 | das gesamte Versicherungsgeschäft | Form 7 | VG 30 | Herkunft 00 |
+| § 7 Abs. 1 Nr. 1 | das gesamte inländische Versicherungsgeschäft | Form 1 | VG 30 | Herkunft 01 |
+| § 7 Abs. 1 Nr. 2 | das gesamte ausländische Versicherungsgeschäft | Form 1 | VG 30 | Herkunft 99 |
+| § 7 Abs. 1 Nr. 3 | jeweils für das in einem anderen Mitglied- oder Vertragsstaat betriebene Versicherungsgeschäft | Form 1 | VG 30 | Herkunft 21 bis Herkunft 25, Herkunft 31 bis Herkunft 34, Herkunft 41, Herkunft 42, Herkunft 44 bis Herkunft 48, Herkunft 51 bis Herkunft 63 |
+
+2.1.6 Sterbekassen
+
+| Fundstelle | Art des VG | Form des VG | Va/Vz/VG | Herkunft des VG |
+| --- | --- | --- | --- | --- |
+| § 2 Nr. 2 | das gesamte Versicherungsgeschäft | Form 7 | VG 30 | Herkunft 00 |
 
 2.2 Formular F.300.01
 
-2.2.1 Pensionskassen FundstelleArt des VGForm des VGVz/VG§ 22 Abs. 1 Satz 2 Nr. 1das gesamte VersicherungsgeschäftForm 7VG 30
+2.2.1 Pensionskassen
 
-2.2.2 Sterbekassen FundstelleArt des VGForm des VGVz/VG§ 22 Abs. 1 Satz 2 Nr. 1das gesamte VersicherungsgeschäftForm 7VG 30
+| Fundstelle | Art des VG | Form des VG | Vz/VG |
+| --- | --- | --- | --- |
+| § 22 Abs. 1 Satz 2 Nr. 1 | das gesamte Versicherungsgeschäft | Form 7 | VG 30 |
 
-2.2.3 Krankenversicherungsvereine FundstelleArt des VGForm des VGVz/VG§ 22 Abs. 1 Satz 2 Nr. 1das gesamte VersicherungsgeschäftForm 7VG 30
+2.2.2 Sterbekassen
 
-2.2.4 Schaden- und Unfallversicherungsvereine FundstelleArt des VGForm des VGVz/VG§ 22 Abs. 1 Satz 2 Nr. 1das gesamte VersicherungsgeschäftForm 7VG 30§ 22 Abs. 2das selbst abgeschlossene Geschäft im Versicherungszweig „Sonstige Schadenversicherung“ und die weiteren genannten VersicherungszweigeForm 1Vz 03 bis Vz 08, Vz 13 bis Vz 14, Vz 19 bis Vz 20, Vz 24 bis Vz 25, Vz 28, Vz 29
+| Fundstelle | Art des VG | Form des VG | Vz/VG |
+| --- | --- | --- | --- |
+| § 22 Abs. 1 Satz 2 Nr. 1 | das gesamte Versicherungsgeschäft | Form 7 | VG 30 |
 
-2.3 Formular F.203.01 FundstelleBeziehungRückversicherungsbeziehungAnmerkung 7 zum Formular F.203.01jede zu berichtende RückversicherungsbeziehungRückversicherungsbeziehung 001 bis Rückversicherungsbeziehung 099
+2.2.3 Krankenversicherungsvereine
 
-2.4 Formular F.030.01 FundstelleBestandNummer des Abrechnungsverbandes§ 10 Satz 1 Nr. 5jeder Abrechnungsverband außer Abrechnungsverband 099Abrechnungsverband 001 bis Abrechnungsverband 098
+| Fundstelle | Art des VG | Form des VG | Vz/VG |
+| --- | --- | --- | --- |
+| § 22 Abs. 1 Satz 2 Nr. 1 | das gesamte Versicherungsgeschäft | Form 7 | VG 30 |
 
-2.5 Formular F.030.02 FundstelleBestandNummer der Teilkollektivgruppe§ 10 Satz 1 Nr. 5jede Teilkollektivgruppe außer Teilkollektivgruppe 399Teilkollektivgruppe 300 bis Teilkollektivgruppe 398
+2.2.4 Schaden- und Unfallversicherungsvereine
 
-2.6 Formular F.111.01 FundstelleBestandBestandsgruppeAnmerkung 1 zum Formular F.111.01jede Bestandsgruppe des Neubestands gemäß Anlage 1 Abschnitt D mit Ausnahme der Bestandsgruppen 132 und 140Bestandsgruppe 100, Bestandsgruppe 110 bis Bestandsgruppe 118, Bestandsgruppe 120 bis Bestandsgruppe 128, Bestandsgruppe 130, Bestandsgruppe 131, Bestandsgruppe 133 bis Bestandsgruppe 136, Bestandsgruppe 200, Bestandsgruppe 221 bis Bestandsgruppe 225, Bestandsgruppe 231 bis Bestandsgruppe 234, Bestandsgruppe 241 bis Bestandsgruppe 249, Bestandsgruppe 251 bis Bestandsgruppe 263, Bestandsgruppe 280
+| Fundstelle | Art des VG | Form des VG | Vz/VG |
+| --- | --- | --- | --- |
+| § 22 Abs. 1 Satz 2 Nr. 1 | das gesamte Versicherungsgeschäft | Form 7 | VG 30 |
+| § 22 Abs. 2 | das selbst abgeschlossene Geschäft im Versicherungszweig „Sonstige Schadenversicherung“ und die weiteren genannten Versicherungszweige | Form 1 | Vz 03 bis Vz 08, Vz 13 bis Vz 14, Vz 19 bis Vz 20, Vz 24 bis Vz 25, Vz 28, Vz 29 |
 
-2.7 Formular F.112.01 FundstelleBestandAbrechnungsverbandAnmerkung 1 zum Formular F.112.01jeder Abrechnungsverband des Altbestands sowie gesamter AltbestandAbrechnungsverband 001 bis Abrechnungsverband 099
+2.3 Formular F.203.01
 
-2.8 Formular F.113.01 FundstelleBestandTeilkollektivgruppeAnmerkung 1 Satz 1 a) zum Formular F.113.01für den Bestand sämtlicher überschussberechtigter VerträgeTeilkollektivgruppe 399Anmerkung 1 Satz 1 b) zum Formular F.113.01für den Bestand der überschussberechtigten Verträge, die nicht am Verfahren zur Bildung eines kollektiven Teils der RfB teilnehmenTeilkollektivgruppe 300Anmerkung 1 Satz 1 c) und Satz 2 ff. zum Formular F.113.01für jeden Bestand von überschussberechtigten Verträgen, für den innerhalb der RfB ein kollektiver Teil eingerichtet wirdTeilkollektivgruppe 301 bis Teilkollektivgruppe 398
+| Fundstelle | Beziehung | Rückversicherungsbeziehung |
+| --- | --- | --- |
+| Anmerkung 7 zum Formular F.203.01 | jede zu berichtende Rückversicherungsbeziehung | Rückversicherungsbeziehung 001 bis Rückversicherungsbeziehung 099 |
 
-2.9 Formular F.210.01 FundstelleArt des VGRisikoartVzAnmerkung 2 Satz 1 a) zum Formular F.210.01gesamter Versicherungszweig LebensversicherungVz 01Anmerkung 2 Satz 1 b) zum Formular F.210.01jede Risikoart gemäß Anlage 1 Abschnitt EVa 111 bis Va 118, Va 121 bis Va 127, Va 131 bis Va 135, Va 141 bis Va 146
+2.4 Formular F.030.01
 
-2.10 Formular F.214.01 FundstelleBestandBestandsgruppeAnmerkung 1 zum Formular F.214.01jede Bestandsgruppe des Neubestands gemäß Anlage 1 Abschnitt DBestandsgruppe 100, Bestandsgruppe 110, bis Bestandsgruppe 118, Bestandsgruppe 120 bis Bestandsgruppe 128, Bestandsgruppe 130, Bestandsgruppe 131 bis Bestandsgruppe 136, Bestandsgruppe 140, Bestandsgruppe 200, Bestandsgruppe 221 bis Bestandsgruppe 225, Bestandsgruppe 231 bis Bestandsgruppe 234, Bestandsgruppe 241 bis Bestandsgruppe 249, Bestandsgruppe 251 bis Bestandsgruppe 263, Bestandsgruppe 280
+| Fundstelle | Bestand | Nummer des Abrechnungsverbandes |
+| --- | --- | --- |
+| § 10 Satz 1 Nr. 5 | jeder Abrechnungsverband außer Abrechnungsverband 099 | Abrechnungsverband 001 bis Abrechnungsverband 098 |
 
-2.11 Formular F.215.01 FundstelleBestandBestandsgruppeAnmerkung 1 zum Formular F.215.01jeder Abrechnungsverband des Altbestands sowie gesamter AltbestandAbrechnungsverband 001 bis Abrechnungsverband 099
+2.5 Formular F.030.02
 
-2.12 Formular F.218.01 FundstelleArt des VGRisikoartVzAnmerkung 2 a) zum Formular F.218.01gesamter Versicherungszweig LebensversicherungVz 01Anmerkung 2 b) zum Formular F.218.01jede Risikoart gemäß Anlage 1 Abschnitt ERisikoart 110, Risikoart 121, Risikoart 122, Risikoart 210, Risikoart 221, Risikoart 222, Risikoart 300, Risikoart 400, Risikoart 510, Risikoart 521, Risikoart 522, Risikoart 600, Risikoart 700, Risikoart 800, Risikoart 910, Risikoart 920
+| Fundstelle | Bestand | Nummer der Teilkollektivgruppe |
+| --- | --- | --- |
+| § 10 Satz 1 Nr. 5 | jede Teilkollektivgruppe außer Teilkollektivgruppe 399 | Teilkollektivgruppe 300 bis Teilkollektivgruppe 398 |
 
-2.13 Formular F.265.01 FundstelleBestandHerkunft des VGAnmerkung 1 Satz 1 Buchstabe a) zum Formular F.265.01das gesamte in den anderen Mitglied- und Vertragsstaaten betriebene VersicherungsgeschäftHerkunft 72Anmerkung 1 Satz 1 Buchstabe b) zum Formular F.265.01jeweils für das in einem anderen Mitglied- oder Vertragsstaat betriebene VersicherungsgeschäftHerkunft 21 bis Herkunft 25, Herkunft 31 bis Herkunft 34, Herkunft 41, Herkunft 42, Herkunft 44 bis Herkunft 48, Herkunft 51 bis Herkunft 63
+2.6 Formular F.111.01
 
-2.14 Formular F.240.01 FundstelleBestandVa/Vz/VGAnmerkung 1 Satz 1 Buchstabe a) zum Formular F.240.01jeder genannter VzVz 02 bis Vz 08, Vz 13, Vz 14, Vz 19, Vz 20, Vz 24, Vz 25, Vz 28, Vz 29Anmerkung 1 Satz 1 Buchstabe a) zum Formular F.240.01jede genannte VaVa 051, Va 055, Va 261Anmerkung 1 Satz 1 Buchstabe a) zum Formular F.240.01das gesamte s. a. VGVG 30
+| Fundstelle | Bestand | Bestandsgruppe |
+| --- | --- | --- |
+| Anmerkung 1 zum Formular F.111.01 | jede Bestandsgruppe des Neubestands gemäß Anlage 1 Abschnitt D mit Ausnahme der Bestandsgruppen 132 und 140 | Bestandsgruppe 100, Bestandsgruppe 110 bis Bestandsgruppe 118, Bestandsgruppe 120 bis Bestandsgruppe 128, Bestandsgruppe 130, Bestandsgruppe 131, Bestandsgruppe 133 bis Bestandsgruppe 136, Bestandsgruppe 200, Bestandsgruppe 221 bis Bestandsgruppe 225, Bestandsgruppe 231 bis Bestandsgruppe 234, Bestandsgruppe 241 bis Bestandsgruppe 249, Bestandsgruppe 251 bis Bestandsgruppe 263, Bestandsgruppe 280 |
 
-2.15 Formular F.242.01 FundstelleBestandVa/Vz/VGAnmerkung 1 Satz 1 Buchstabe a) zum Formular F.242.01jeder genannter VzVz 02 bis Vz 08, Vz 13, Vz 14, Vz 19, Vz 20, Vz 24, Vz 25, Vz 28, Vz 29Anmerkung 1 Satz 1 Buchstabe a) zum Formular F.242.01jede genannte VaVa 051, Va 055, Va 261Anmerkung 1 Satz 1 Buchstabe a) zum Formular F.242.01das gesamte s. a. VGVG 30
+2.7 Formular F.112.01
 
-2.16 Formular F.243.01 FundstelleBestandVaAnmerkung 1 zum Formular F.243.01jede genannte VaVa 041, Va 042, Va 081, Va 201, Va 202
+| Fundstelle | Bestand | Abrechnungsverband |
+| --- | --- | --- |
+| Anmerkung 1 zum Formular F.112.01 | jeder Abrechnungsverband des Altbestands sowie gesamter Altbestand | Abrechnungsverband 001 bis Abrechnungsverband 099 |
 
-2.17 Formular F.342.01 FundstelleBestandVz/VGAnmerkung 1 Satz 1 Buchstabe a) zum Formular F.342.01jeder genannter VzVz 03 bis Vz 08, Vz 13, Vz 14, Vz 19, Vz 20, Vz 24, Vz 25, Vz 28, Vz 29Anmerkung 1 Satz 1 Buchstabe a) zum Formular F.342.01das gesamte s. a. VGVG 30
+2.8 Formular F.113.01
 
-2.18 Formular F.252.01 FundstelleBestandVa/Vz/VGAnmerkung 1 Satz 1 Buchstabe a) zum Formular F.252.01jeder genannter VzVa 261, Vz 01 bis Vz 06, Vz 08, Vz 19, Vz 20, Vz 25, Vz 28, Vz 29Anmerkung 1 Satz 1 Buchstabe b) zum Formular F.252.01das gesamte in Rückdeckung übernommene VGVG 30
+| Fundstelle | Bestand | Teilkollektivgruppe |
+| --- | --- | --- |
+| Anmerkung 1 Satz 1 a) zum Formular F.113.01 | für den Bestand sämtlicher überschussberechtigter Verträge | Teilkollektivgruppe 399 |
+| Anmerkung 1 Satz 1 b) zum Formular F.113.01 | für den Bestand der überschussberechtigten Verträge, die nicht am Verfahren zur Bildung eines kollektiven Teils der RfB teilnehmen | Teilkollektivgruppe 300 |
+| Anmerkung 1 Satz 1 c) und Satz 2 ff. zum Formular F.113.01 | für jeden Bestand von überschussberechtigten Verträgen, für den innerhalb der RfB ein kollektiver Teil eingerichtet wird | Teilkollektivgruppe 301 bis Teilkollektivgruppe 398 |
 
-### Anlage 3 — (zu § 1 Absatz 2 und § 19 Absatz 2)
+2.9 Formular F.210.01
+
+| Fundstelle | Art des VG | Risikoart | Vz |
+| --- | --- | --- | --- |
+| Anmerkung 2 Satz 1 a) zum Formular F.210.01 | gesamter Versicherungszweig Lebensversicherung |  | Vz 01 |
+| Anmerkung 2 Satz 1 b) zum Formular F.210.01 | jede Risikoart gemäß Anlage 1 Abschnitt E | Va 111 bis Va 118, Va 121 bis Va 127, Va 131 bis Va 135, Va 141 bis Va 146 |  |
+
+2.10 Formular F.214.01
+
+| Fundstelle | Bestand | Bestandsgruppe |
+| --- | --- | --- |
+| Anmerkung 1 zum Formular F.214.01 | jede Bestandsgruppe des Neubestands gemäß Anlage 1 Abschnitt D | Bestandsgruppe 100, Bestandsgruppe 110, bis Bestandsgruppe 118, Bestandsgruppe 120 bis Bestandsgruppe 128, Bestandsgruppe 130, Bestandsgruppe 131 bis Bestandsgruppe 136, Bestandsgruppe 140, Bestandsgruppe 200, Bestandsgruppe 221 bis Bestandsgruppe 225, Bestandsgruppe 231 bis Bestandsgruppe 234, Bestandsgruppe 241 bis Bestandsgruppe 249, Bestandsgruppe 251 bis Bestandsgruppe 263, Bestandsgruppe 280 |
+
+2.11 Formular F.215.01
+
+| Fundstelle | Bestand | Bestandsgruppe |
+| --- | --- | --- |
+| Anmerkung 1 zum Formular F.215.01 | jeder Abrechnungsverband des Altbestands sowie gesamter Altbestand | Abrechnungsverband 001 bis Abrechnungsverband 099 |
+
+2.12 Formular F.218.01
+
+| Fundstelle | Art des VG | Risikoart | Vz |
+| --- | --- | --- | --- |
+| Anmerkung 2 a) zum Formular F.218.01 | gesamter Versicherungszweig Lebensversicherung |  | Vz 01 |
+| Anmerkung 2 b) zum Formular F.218.01 | jede Risikoart gemäß Anlage 1 Abschnitt E | Risikoart 110, Risikoart 121, Risikoart 122, Risikoart 210, Risikoart 221, Risikoart 222, Risikoart 300, Risikoart 400, Risikoart 510, Risikoart 521, Risikoart 522, Risikoart 600, Risikoart 700, Risikoart 800, Risikoart 910, Risikoart 920 |  |
+
+2.13 Formular F.265.01
+
+| Fundstelle | Bestand | Herkunft des VG |
+| --- | --- | --- |
+| Anmerkung 1 Satz 1 Buchstabe a) zum Formular F.265.01 | das gesamte in den anderen Mitglied- und Vertragsstaaten betriebene Versicherungsgeschäft | Herkunft 72 |
+| Anmerkung 1 Satz 1 Buchstabe b) zum Formular F.265.01 | jeweils für das in einem anderen Mitglied- oder Vertragsstaat betriebene Versicherungsgeschäft | Herkunft 21 bis Herkunft 25, Herkunft 31 bis Herkunft 34, Herkunft 41, Herkunft 42, Herkunft 44 bis Herkunft 48, Herkunft 51 bis Herkunft 63 |
+
+2.14 Formular F.240.01
+
+| Fundstelle | Bestand | Va/Vz/VG |
+| --- | --- | --- |
+| Anmerkung 1 Satz 1 Buchstabe a) zum Formular F.240.01 | jeder genannter Vz | Vz 02 bis Vz 08, Vz 13, Vz 14, Vz 19, Vz 20, Vz 24, Vz 25, Vz 28, Vz 29 |
+| Anmerkung 1 Satz 1 Buchstabe a) zum Formular F.240.01 | jede genannte Va | Va 051, Va 055, Va 261 |
+| Anmerkung 1 Satz 1 Buchstabe a) zum Formular F.240.01 | das gesamte s. a. VG | VG 30 |
+
+2.15 Formular F.242.01
+
+| Fundstelle | Bestand | Va/Vz/VG |
+| --- | --- | --- |
+| Anmerkung 1 Satz 1 Buchstabe a) zum Formular F.242.01 | jeder genannter Vz | Vz 02 bis Vz 08, Vz 13, Vz 14, Vz 19, Vz 20, Vz 24, Vz 25, Vz 28, Vz 29 |
+| Anmerkung 1 Satz 1 Buchstabe a) zum Formular F.242.01 | jede genannte Va | Va 051, Va 055, Va 261 |
+| Anmerkung 1 Satz 1 Buchstabe a) zum Formular F.242.01 | das gesamte s. a. VG | VG 30 |
+
+2.16 Formular F.243.01
+
+| Fundstelle | Bestand | Va |
+| --- | --- | --- |
+| Anmerkung 1 zum Formular F.243.01 | jede genannte Va | Va 041, Va 042, Va 081, Va 201, Va 202 |
+
+2.17 Formular F.342.01
+
+| Fundstelle | Bestand | Vz/VG |
+| --- | --- | --- |
+| Anmerkung 1 Satz 1 Buchstabe a) zum Formular F.342.01 | jeder genannter Vz | Vz 03 bis Vz 08, Vz 13, Vz 14, Vz 19, Vz 20, Vz 24, Vz 25, Vz 28, Vz 29 |
+| Anmerkung 1 Satz 1 Buchstabe a) zum Formular F.342.01 | das gesamte s. a. VG | VG 30 |
+
+2.18 Formular F.252.01
+
+| Fundstelle | Bestand | Va/Vz/VG |
+| --- | --- | --- |
+| Anmerkung 1 Satz 1 Buchstabe a) zum Formular F.252.01 | jeder genannter Vz | Va 261, Vz 01 bis Vz 06, Vz 08, Vz 19, Vz 20, Vz 25, Vz 28, Vz 29 |
+| Anmerkung 1 Satz 1 Buchstabe b) zum Formular F.252.01 | das gesamte in Rückdeckung übernommene VG | VG 30 |
+
+### Anlage 3 — (zu § 1 Absatz 2 und § 19 Absatz 2) Formulare
+
+(Fundstelle: BGBl. 2024 I Nr. 414, S. 48 - 171)

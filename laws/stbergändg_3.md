@@ -18,18 +18,15 @@ Ist der Antrag auf Zulassung zur Prüfung, auf Wiederbestellung, auf Anerkennung
 
 Hat der Vorstand die Rüge vor dem Inkrafttreten dieses Gesetzes erteilt, so richtet sich das weitere Verfahren nach den bisher geltenden Vorschriften.
 
-### § 4 — Anwendung der Vorschriften über das berufsgerichtliche
-Verfahren
+### § 4 — Anwendung der Vorschriften über das berufsgerichtliche Verfahren
 
 Artikel 1 gilt auch für die bei Inkrafttreten dieses Gesetzes schwebenden berufsgerichtlichen Verfahren, soweit nichts anderes bestimmt ist.
 
-### § 5 — Anwendung der Vorschriften über die berufsgerichtliche
-Voruntersuchung
+### § 5 — Anwendung der Vorschriften über die berufsgerichtliche Voruntersuchung
 
 War bei Inkrafttreten dieses Gesetzes eine berufsgerichtliche Voruntersuchung bereits eröffnet, so gelten für das weitere Verfahren die bisherigen Vorschriften. Eine Ergänzung der Voruntersuchung findet nicht statt. Die Staatsanwaltschaft ist nach Schluß der Voruntersuchung zu ergänzenden Ermittlungen befugt.
 
-### § 6 — Erstattungszinsen und Aussetzungszinsen in rechtshängigen
-Verfahren
+### § 6 — Erstattungszinsen und Aussetzungszinsen in rechtshängigen Verfahren
 
 In Verfahren, die bei Inkrafttreten dieses Gesetzes rechtshängig sind, richtet sich die Erhebung von Erstattungszinsen und Aussetzungszinsen bis zum Ablauf des dritten Monats nach Inkrafttreten dieses Gesetzes nach den bisher geltenden Vorschriften.
 

@@ -1,5 +1,4 @@
-# Anordnung des Bundespräsidenten über die Dienstflagge der Seestreitkräfte
-der Bundeswehr
+# Anordnung des Bundespräsidenten über die Dienstflagge der Seestreitkräfte der Bundeswehr
 
 **Abkürzung:** BPräsFlaggenAnO
 **Ausfertigungsdatum:** 1956-05-25

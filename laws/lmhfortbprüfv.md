@@ -54,11 +54,19 @@ Auf Grund des § 42 Absatz 1 in Verbindung mit Absatz 2 der Handwerksordnung, vo
 
 (1) Zur Prüfung ist zuzulassen, wer Folgendes nachweist:
 
-1. eine erfolgreich abgelegte a)Abschlussprüfung in dem anerkannten Ausbildungsberuf „Fachverkäuferin im Lebensmittelhandwerk/Fachverkäufer im Lebensmittelhandwerk“ und eine einjährige Berufspraxis,b)Abschlussprüfung oder Gesellenprüfung oder Abschluss- oder Gesellenprüfung in einem anerkannten Ausbildungsberuf in der Lebensmittelherstellung oder in der Lebensmittelverarbeitung und eine einjährige Berufspraxis oderc)Abschlussprüfung Kaufmann im Einzelhandel oder Kauffrau im Einzelhandel mit einer Bedienpraxis, die überwiegend im Lebensmittelhandel erworben wurde, und eine einjährige Berufspraxis oder Abschlussprüfung in dem anerkannten Ausbildungsberuf „Fachverkäuferin im Lebensmittelhandwerk/Fachverkäufer im Lebensmittelhandwerk“ und eine einjährige Berufspraxis, Abschlussprüfung oder Gesellenprüfung oder Abschluss- oder Gesellenprüfung in einem anerkannten Ausbildungsberuf in der Lebensmittelherstellung oder in der Lebensmittelverarbeitung und eine einjährige Berufspraxis oder Abschlussprüfung Kaufmann im Einzelhandel oder Kauffrau im Einzelhandel mit einer Bedienpraxis, die überwiegend im Lebensmittelhandel erworben wurde, und eine einjährige Berufspraxis oder
+1. eine erfolgreich abgelegte
+
+a) Abschlussprüfung in dem anerkannten Ausbildungsberuf „Fachverkäuferin im Lebensmittelhandwerk/Fachverkäufer im Lebensmittelhandwerk“ und eine einjährige Berufspraxis,
+
+b) Abschlussprüfung oder Gesellenprüfung oder Abschluss- oder Gesellenprüfung in einem anerkannten Ausbildungsberuf in der Lebensmittelherstellung oder in der Lebensmittelverarbeitung und eine einjährige Berufspraxis oder
+
+c) Abschlussprüfung Kaufmann im Einzelhandel oder Kauffrau im Einzelhandel mit einer Bedienpraxis, die überwiegend im Lebensmittelhandel erworben wurde, und eine einjährige Berufspraxis oder
 
 2. eine erfolgreich abgelegte Abschlussprüfung oder Gesellenprüfung oder Abschluss- oder Gesellenprüfung in einem anderen anerkannten Ausbildungsberuf und eine zweijährige Berufspraxis oder
 
 3. eine mindestens fünfjährige Berufspraxis.
+
+Die Berufspraxis muss jeweils inhaltlich wesentliche Bezüge zu den in § 1 Absatz 4 und 5 genannten Aufgaben haben.
 
 (2) Abweichend von Absatz 1 ist zur Prüfung auch zuzulassen, wer durch Vorlage von Zeugnissen oder auf andere Weise glaubhaft macht, Fertigkeiten, Kenntnisse und Fähigkeiten erworben zu haben, die der beruflichen Handlungsfähigkeit vergleichbar sind und die Zulassung zur Prüfung rechtfertigen.
 
@@ -384,7 +392,17 @@ Wird die zu prüfende Person nach § 42c Absatz 2 der Handwerksordnung von der A
 
 1. die schriftliche Prüfung nach § 17 und
 
-2. in der praktischen Prüfung a)die Projektmappe nach § 19 Absatz 2 und 3,b)die Präsentation des Konzepts der Projektmappe nach § 19 Absatz 4 und 5,c)das Fachgespräch nach § 19 Absatz 4 und 6,d)die Arbeitsaufgabe nach § 20 unde)die Gesprächssimulation nach § 21. die Projektmappe nach § 19 Absatz 2 und 3, die Präsentation des Konzepts der Projektmappe nach § 19 Absatz 4 und 5, das Fachgespräch nach § 19 Absatz 4 und 6, die Arbeitsaufgabe nach § 20 und die Gesprächssimulation nach § 21.
+2. in der praktischen Prüfung
+
+a) die Projektmappe nach § 19 Absatz 2 und 3,
+
+b) die Präsentation des Konzepts der Projektmappe nach § 19 Absatz 4 und 5,
+
+c) das Fachgespräch nach § 19 Absatz 4 und 6,
+
+d) die Arbeitsaufgabe nach § 20 und
+
+e) die Gesprächssimulation nach § 21.
 
 (3) Aus den einzelnen Bewertungen nach Absatz 2 Nummer 2 Buchstabe a bis e wird als Bewertung für die praktische Prüfung das gewichtete arithmetische Mittel berechnet. Dabei sind die Bewertungen wie folgt zu gewichten:
 
@@ -426,11 +444,15 @@ Wird die zu prüfende Person nach § 42c Absatz 2 der Handwerksordnung von der A
 
 (1) Wer die Prüfung nach § 24 Absatz 1 bestanden hat, erhält von der zuständigen Stelle zwei Zeugnisse nach Maßgabe der Anlage 2 Teil A und B.
 
+(2) Auf dem Zeugnis mit den Inhalten nach der Anlage 2 Teil B sind die Noten als Dezimalzahl mit einer Nachkommastelle und die Gesamtnote mit einer Nachkommastelle und in Worten anzugeben. Jede Befreiung nach § 22 ist mit Ort, Datum und der Bezeichnung des Prüfungsgremiums der anderen vergleichbaren Prüfung anzugeben.
+
 (3) Die Zeugnisse können zusätzliche nicht amtliche Bemerkungen zur Information (Bemerkungen) enthalten, insbesondere
 
 1. über den erworbenen Abschluss oder
 
 2. auf Antrag der zu prüfenden Person über während oder anlässlich der Fortbildung erworbene besondere oder zusätzliche Fertigkeiten, Kenntnisse und Fähigkeiten.
+
+> (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++) § 25 Abs. 2 Satz 1 Kursivdruck: Wegen offensichtlicher Unrichtigkeit der Änderungsanweisung in Art. 7 Nr. 20 V v. 9.12.2019 I 2153 wurde die Angabe "Anlage 2 B" durch die Angabe "Anlage 2 Teil B" ersetzt
 
 ### § 26 — Übergangsvorschriften
 
@@ -472,11 +494,71 @@ Wird die zu prüfende Person nach § 42c Absatz 2 der Handwerksordnung von der A
 
 Diese Verordnung tritt am 1. Januar 2016 in Kraft.
 
-### Anlage 1 — (zu den §§ 23 und 24)
+### Anlage 1 — (zu den §§ 23 und 24) Bewertungsmaßstab und -schlüssel
+
+(Fundstelle: BGBl. I 2019, 2176 - 2177)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 2 — (zu § 25)
+### Anlage 2 — (zu § 25) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2019, 2177 - 2178)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -489,6 +571,8 @@ Diese Verordnung tritt am 1. Januar 2016 in Kraft.
 5. Bezeichnung und Fundstelle dieser Fortbildungsordnung nach den Angaben im Bundesgesetzblatt unter Berücksichtigung erfolgter Änderungen dieser Verordnung,
 
 6. Datum der Ausstellung des Zeugnisses samt Unterschrift der zuständigen Stelle.
+
+Teil B – Zeugnis mit Prüfungsergebnissen:
 
 Alle Angaben des Teils A sowie zusätzlich:
 

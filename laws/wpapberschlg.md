@@ -1,5 +1,4 @@
-# Viertes Gesetz zur Änderung und Ergänzung des
-Wertpapierbereinigungsgesetzes
+# Viertes Gesetz zur Änderung und Ergänzung des Wertpapierbereinigungsgesetzes
 
 **Abkürzung:** WPapBerSchlG
 **Ausfertigungsdatum:** 1964-01-28
@@ -57,9 +56,7 @@ Nachanmeldungen (§ 1 des Dritten Gesetzes zur Änderung und Ergänzung des Wert
 
 Die Vorschriften über Nachanmeldungen und Wiederanmeldungen gelten sinngemäß für Wertpapierarten, die nach § 21 des Dritten Gesetzes zur Änderung und Ergänzung des Wertpapierbereinigungsgesetzes in die Wertpapierbereinigung einbezogen worden sind oder werden, sowie für die auf Reichsmark lautenden Schuldverschreibungen der Konversionskasse für deutsche Auslandsschulden.
 
-## Zweiter Abschnitt: Verwendung der nach Abschluß der
-Wertpapierbereinigung verbleibenden Beträge für den
-Lastenausgleich
+## Zweiter Abschnitt: Verwendung der nach Abschluß der Wertpapierbereinigung verbleibenden Beträge für den Lastenausgleich
 
 ### § 10
 
@@ -101,8 +98,7 @@ Die Wertpapiersammelbank hat auf Verlangen des Präsidenten des Bundesausgleichs
 
 (2) Als Vergütung für die Erfüllung der Aufgaben nach § 54 Abs. 1 des Zweiten Gesetzes zur Änderung und Ergänzung des Wertpapierbereinigungsgesetzes verbleiben der Wertpapiersammelbank zehn vom Hundert der Zinsen, die ihr bis zum 30. September 1962 zugeflossen sind. An Stelle dieser Vergütung kann ein Aussteller, der nach § 2 der Verwaltungsanordnung Nr. 4 zum Wertpapierbereinigungsgesetz (Bundesanzeiger Nr. 173 vom 8. September 1950) die Aufgaben der Wertpapiersammelbank übernommen hat, unter Zusammenfassung aller Wertpapierarten, für die er die Sammelurkunde selbst verwahrt, eine Vergütung verlangen, die in Anlehnung an die Bankgebühren für die Verwahrung und Verwaltung von Wertpapieren zu bemessen ist.
 
-## Dritter Abschnitt: Entschädigung nach Abschluß
-der Wertpapierbereinigung
+## Dritter Abschnitt: Entschädigung nach Abschluß der Wertpapierbereinigung
 
 ### § 15
 
@@ -154,8 +150,7 @@ Die Entschädigung nach §§ 18 bis 20 erhöht sich um den Betrag der Entschädi
 
 -
 
-## Vierter Abschnitt: Vorschriften für Schuldverschreibungen
-verlagerter Geldinstitute und Berliner Altbanken
+## Vierter Abschnitt: Vorschriften für Schuldverschreibungen verlagerter Geldinstitute und Berliner Altbanken
 
 ### § 23
 
@@ -201,8 +196,7 @@ verlagerter Geldinstitute und Berliner Altbanken
 
 (2) Absatz 1 gilt sinngemäß für die auf Reichsmark lautenden Schuldverschreibungen der Konversionskasse für deutsche Auslandsschulden.
 
-## Fünfter Abschnitt: Vorschriften für saarländische
-Wertpapiere
+## Fünfter Abschnitt: Vorschriften für saarländische Wertpapiere
 
 ### § 28
 
@@ -252,7 +246,7 @@ Die in § 10 Abs. 1 Satz 2, §§ 11 bis 14, 28 Abs. 2, § 34 geregelten Ansprüc
 
 ### § 36
 
-Die Bundesregierung wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, zu bestimmen,
+Die Bundesregierung wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, zu bestimmen, 1.
 
 2. bis zu welchem Zeitpunkt und in welchem Umfang die Anmeldestellen, Prüfstellen und Wertpapiersammelbanken die Unterlagen über die Wertpapierbereinigung aufzubewahren haben.
 
@@ -267,6 +261,8 @@ Die Landesregierungen werden ermächtigt, durch Rechtsverordnung die Aufgaben de
 -
 
 ### § 39
+
+Soweit dieses Gesetz auf das Wertpapierbereinigungsgesetz Bezug nimmt, ist darunter je nach dem Geltungsbereich das Gesetz zur Bereinigung des Wertpapierwesens vom 19. August 1949 (WiGBl. S. 295), geändert durch Artikel X § 15 des Gesetzes zur Änderung und Ergänzung kostenrechtlicher Vorschriften vom 26. Juli 1957 (Bundesgesetzbl. I S. 861), oder das entsprechende Gesetz des Landes Berlin vom 26. September 1949 (Verordnungsblatt für Groß-Berlin Teil I S. 346) zu verstehen.
 
 ### § 40
 

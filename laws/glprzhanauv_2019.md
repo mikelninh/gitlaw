@@ -2,7 +2,8 @@
 
 **Abkürzung:** GlPrZHanauV 2019
 **Ausfertigungsdatum:** 2019-07-04
-**Stand:** Die V tritt gem. § 2 V am 1.8.2023 außer Kraft; die Geltung dieser V ist gem. § 2 idF d. Art. 1 Nr. 2 V v. 26.6.2023 I Nr. 170 über den 1.8.2023 hinaus bis zum 1.8.2026 verlängert worden
+**Stand:** Zuletzt geändert durch Art. 1 V v. 8.5.2026 I Nr. 130
+**Hinweis:** Die V tritt gem. § 2 V am 1.8.2023 außer Kraft; die Geltung dieser V ist gem. § 2 idF d. Art. 1 Nr. 2 V v. 26.6.2023 I Nr. 170 u. d. Art. 1 Nr. 2 V v. 8.5.2026 I Nr. 130 über den 31.7.2023 hinaus bis zum 31.7.2028 verlängert worden
 
 ---
 
@@ -12,9 +13,17 @@ Auf Grund des § 50 Absatz 1 des Berufsbildungsgesetzes, der zuletzt durch Artik
 
 ### § 1 — Gleichstellung von Prüfungszeugnissen
 
+Die vom 1. Januar 2018 bis zum Ablauf des 31. Juli 2028 von der Staatlichen Zeichenakademie Hanau erteilten Prüfungszeugnisse über erfolgreich abgelegte Abschlussprüfungen werden mit den Zeugnissen über das Bestehen der Abschluss- oder Gesellenprüfung in Ausbildungsberufen nach Maßgabe der nachstehenden Auflistung gleichgestellt:
+
+| Bezeichnung des Prüfungszeugnisses der Zeichenakademie Hanau: | Ausbildungsberuf, für den gleichgestellt wird: |
+| --- | --- |
+| Abschlussprüfung als Goldschmied/Goldschmiedin Fachrichtung: – Schmuck | Goldschmied und Goldschmiedin im Gewerbe der Anlage B Abschnitt 1 Nummer 11 „Gold- und Silberschmiede“ der Handwerksordnung Fachrichtung: – Schmuck |
+| Abschlussprüfung als Silberschmied/Silberschmiedin Schwerpunkt: – Metall | Silberschmied und Silberschmiedin im Gewerbe der Anlage B Abschnitt 1 Nummer 11 „Gold- und Silberschmiede“ der Handwerksordnung Schwerpunkt: – Metall |
+| Abschlussprüfung als Edelsteinfasser/Edelsteinfasserin | Edelsteinfasser/Edelsteinfasserin |
+
 ### § 2 — Inkrafttreten, Außerkrafttreten
 
-Diese Verordnung tritt am Tag nach der Verkündung in Kraft und am 1. August 2026 außer Kraft.
+Diese Verordnung tritt am Tag nach der Verkündung in Kraft und am 1. August 2028 außer Kraft.
 
 ### Schlussformel
 

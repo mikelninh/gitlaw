@@ -3,6 +3,7 @@
 **Abkürzung:** SchSV 1998
 **Ausfertigungsdatum:** 1998-09-18
 **Stand:** Zuletzt geändert durch Art. 1 V v. 25.6.2024 I Nr. 217
+**Hinweis:** Änderung durch Art. 1 V v. 22.11.2024 I Nr. 370 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet; Änderung durch Art. 1 V v. 29.1.2025 I Nr. 28 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet; Änderung durch Art. 6 V v. 25.3.2025 I Nr. 100 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet; Änderung durch Art. 3 G v. 18.6.2026 I Nr. 184 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 
 ---
 
@@ -25,6 +26,8 @@
 1. mit Unternehmen, Verbänden oder zuständigen Stellen in bezug auf bestimmte Produkte, Systeme, Verfahren, Konzepte, Entwicklungen, Erprobungen, Kontrollen oder Erfahrungen zur Verbesserung der Schiffssicherheit Absprachen getroffen und
 
 2. zur Förderung solcher Absprachen - auch unter Beteiligung geeigneter anderer Stellen - sachdienliche konkrete Modelle ausgearbeitet
+
+werden. Soweit solche Absprachen oder Modelle die zur Verbesserung der Schiffssicherheit erforderlichen beruflichen Fortbildungsmaßnahmen, Unterweisungen oder Schulungen für Seeleute betreffen, können auch Einrichtungen einbezogen werden, die hierfür geeignete Maßnahmen anbieten.
 
 (2) Die nach dieser Verordnung zuständigen Behörden berücksichtigen möglichst, soweit dies der Sicherheit förderlich ist, die Sicherheitskonzepte, Initiativen und Erklärungen, die ihnen bei der Sicherheitsvorsorge nach § 3 des Schiffssicherheitsgesetzes und § 2 dieser Verordnung unterbreitet werden.
 
@@ -76,17 +79,23 @@
 
 6. für ein Frachtschiff Anlage 1a Teil 6 in Verbindung mit Teil 7,
 
+soweit nicht in den nachfolgenden Vorschriften etwas anderes bestimmt ist.
+
 (1a) Absatz 1 Nummer 6 gilt für
 
 1. ein Schiff im Sinne des § 3 Buchstabe c des Flaggenrechtsgesetzes oder
 
 2. ein Schiff, das zur Erfüllung hoheitlicher Aufgaben unter Aufsicht des Bundes, eines Landes oder einer Gemeinde oder eines Gemeindeverbandes eingesetzt ist und nicht Handelszwecken dient,
 
+nur, soweit der Betreiber des Schiffes einen Antrag nach § 9 Absatz 3 Satz 1 Nummer 2 auf Erteilung aller erforderlichen Zeugnisse und Bescheinigungen stellt. Ein Antrag auf Erteilung lediglich einzelner Zeugnisse und Bescheinigungen ist nicht zulässig.
+
 (1b) Wird kein Antrag im Sinne des Absatzes 1a Satz 1 gestellt, hat die jeweils für das Schiff nach Absatz 1a Nummer 1 oder 2 verantwortliche Behörde durch Besichtigungen und andere geeignete Maßnahmen in eigener Verantwortung sicherzustellen, dass das jeweilige Schiff
 
 1. eine Sicherheit bietet vergleichbar mit den Anforderungen, die nach dem internationalen schiffsbezogenen Sicherheitsstandard, dem Schiffssicherheitsgesetz und im Rahmen des Seeaufgabengesetzes vorgeschrieben sind, und
 
 2. die Abwehr von Gefahren für Schiffe, Schifffahrt oder Schifffahrtseinrichtungen, Gesundheit, Küste oder die Umwelt gewährleistet.
+
+Im Fall des Satzes 1 ist § 11 nicht anzuwenden.
 
 (2) Für ein Schiff, das einer bestimmten Schiffskategorie angehört, müssen, wenn es in einer anderen Schiffskategorie eingesetzt werden soll, die Anforderungen für Schiffe eingehalten werden, die zum Zeitpunkt der Änderung der Schiffskategorie auf Kiel gelegt worden sind, soweit nicht in den nachfolgenden Vorschriften etwas anderes bestimmt ist.
 
@@ -104,7 +113,11 @@ Dampfkesselanlagen an Bord von Seeschiffen unter deutscher Flagge sind nach Maß
 
 1. die vor dem 1. Januar 1980 gebaut worden sind,
 
-2. die vor dem 1. Januar 2003 gebaut worden sind und a)eine Rumpflänge von weniger als 11,50 m oder eine Breite von weniger als 3,80 m aufweisen oderb)denen das Bundesamt für Seeschifffahrt und Hydrographie eine Bescheinigung über die Befreiung von der Ausrüstungspflicht erteilt hat. eine Rumpflänge von weniger als 11,50 m oder eine Breite von weniger als 3,80 m aufweisen oder denen das Bundesamt für Seeschifffahrt und Hydrographie eine Bescheinigung über die Befreiung von der Ausrüstungspflicht erteilt hat.
+2. die vor dem 1. Januar 2003 gebaut worden sind und
+
+a) eine Rumpflänge von weniger als 11,50 m oder eine Breite von weniger als 3,80 m aufweisen oder
+
+b) denen das Bundesamt für Seeschifffahrt und Hydrographie eine Bescheinigung über die Befreiung von der Ausrüstungspflicht erteilt hat.
 
 Die Bescheinigung nach Satz 1 Nr. 2 Buchstabe b wird für Schiffe erteilt, bei denen die Ausrüstung mit einer Abwasserrückhalteanlage aus anderen Gründen als in den Fällen des Satzes 1 Nr. 1 oder 2 Buchstabe a technisch unmöglich oder bezogen auf den Wert wirtschaftlich unzumutbar ist und dieser Umstand durch ein Einzel-, Gruppen- oder Modellgutachten eines öffentlich bestellten und vereidigten Sachverständigen oder eines gemäß Norm EN 45013 von einer akkreditierten Stelle zertifizierten Boots- und Yachtsachverständigen nachgewiesen ist.
 
@@ -118,6 +131,8 @@ Die Bescheinigung nach Satz 1 Nr. 2 Buchstabe b wird für Schiffe erteilt, bei d
 
 3. nach Maßgabe der Anlage 1a
 
+auf Antrag Ausnahmen von verbindlichen Pflichten oder Befreiungen zulassen, soweit eine vergleichbare Sicherheit des Schiffes oder die Abwehr von Gefahren und schädlichen Umwelteinwirkungen im Sinne des Seeaufgabengesetzes auf andere Weise, auch durch geeignete Nebenbestimmungen, gewährleistet ist. Dies kann insbesondere dann erforderlich sein, wenn für ein seegängiges Wasserfahrzeug wegen seiner geringen Größe oder besonderen Bauart die Anforderungen dieser Verordnung nicht oder nur mit wirtschaftlich nicht vertretbaren Kosten erfüllbar sind.
+
 (2) Für Schiffe, die nach den Vorschriften der Binnenschiffsuntersuchungsordnung vom 21. September 2018 (BGBl. I S. 1398) in der jeweils geltenden Fassung auf den Wasserstraßen der Zonen 1 und 2 nach Anhang I der Binnenschiffsuntersuchungsordnung am Verkehr teilnehmen dürfen, treten im Verkehr auf diesen Wasserstraßen hinsichtlich der Anforderungen an den Bau, die Ausrüstung, Vermessung, den Freibord und die Besetzung der Fahrzeuge, die Eignung des Unternehmers sowie die Befähigung der Besatzungsmitglieder einschließlich des Schiffsführers die auf der Grundlage des Binnenschifffahrtsaufgabengesetzes erlassenen Rechtsvorschriften an die Stelle dieser Verordnung.
 
 (3) Die in den internationalen Regelungen enthaltenen Vorschriften über die Zulassung eines gleichwertigen Einsatzes für Einrichtungen, Werkstoffe, Vorrichtungen, Geräte, Ausrüstungen oder sonstige Vorkehrungen sind auf Schiffe, für die die internationalen Regelungen keine Anwendung finden, entsprechend anzuwenden.
@@ -127,6 +142,8 @@ Die Bescheinigung nach Satz 1 Nr. 2 Buchstabe b wird für Schiffe erteilt, bei d
 (5) Für Schiffe, deren Kiel vor dem 18. Juli 1994 gelegt wurde und denen im Schiffsmeßbrief zusätzlich zu der nach dem Internationalen Schiffsvermessungs-Übereinkommen von 1969 (BGBl. 1975 II S. 65) ermittelten Bruttoraumzahl ein Bruttoraumgehalt in Registertonnen bescheinigt wurde, gilt als Parameter für die Anwendung dieser Verordnung der Bruttoraumgehalt anstelle der Bruttoraumzahl.
 
 (6) (weggefallen)
+
+> (+++ § 7 Abs. 2: Zur Anwendung vgl. § 15 +++) § 7 Abs. 1 Satz 1 Nr. 3: Frühere Nr. 3 aufgeh., frühere Nr. 4 jetzt Nr. 3 gem. Art. 2 Nr. 4 Buchst. b u. c V v. 24.8.2001 I 2276 mWv 7.9.2001; idF d. Art. 1 Nr. 5 Buchst. a V v. 7.3.2018 I 237 mWv 14.3.2018 (die Änderungsanweisung hätte zutreffend lauten müssen "der Richtlinien im Sinne des § 6" werden durch die Wörter "der Anlage 1a" ersetzt, die Änderung wurde sinngemäß konsolidiert)
 
 ### § 8 — Funktionsfähigkeit von Schiffsausrüstung
 
@@ -144,11 +161,15 @@ Schiffsausrüstung, die vor ihrer Verwendung an Bord von Schiffen, die die Bunde
 
 2. für ein Schiff im Sinne des § 6 Absatz 1 die in der Anlage 1a bezeichneten Zeugnisse und Bescheinigungen,
 
+wenn durch Besichtigung die Übereinstimmung mit den anwendbaren Vorschriften dieser Verordnung oder der internationalen Regelungen im Sinne des Schiffssicherheitsgesetzes festgestellt ist. Sind für ein Schiff Schiffssicherheitszeugnisse für verschiedene Nutzungen erteilt worden, hat der Schiffsführer zu Beginn einer Reise jede Änderung des Nutzungszwecks im Schiffstagebuch einzutragen.
+
 (4) Der Verantwortliche hat unter Antragstellung und auf eigene Kosten sicherzustellen, daß ein Schiff im Sinne des Absatzes 3, das die Bundesflagge führt und für das weder ein solches Schiffssicherheitszeugnis noch ein entsprechendes nach internationalen Regelungen an Bord mitzuführendes Bau- und Ausrüstungszeugnis oder eine Bescheinigung nach Maßgabe des Absatzes 5 gültig ist, vor der ersten Inbetriebnahme des Schiffes durch ihn oder auf seine Veranlassung oder vor der ersten Fahrt nach Ungültigwerden eines solchen Zeugnisses
 
 1. bei Bestehen einer Ausrüstungs- oder Zulassungspflicht für Navigations- oder Funkausrüstung an Bord dem Bundesamt für Seeschiffahrt und Hydrographie zur Überprüfung dieser Ausrüstung sowie
 
 2. in jedem Fall der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation zur Überprüfung des sicheren Zustands des Schiffes und seiner Ausrüstung
+
+vorgeführt wird. Er hat unverzüglich alle - auch betrieblichen - Mängel zu beseitigen, bei denen eine dieser Behörden feststellt, daß sie eine Gefahr für Schiffe, Schiffahrt oder Schiffahrtseinrichtungen, Gesundheit, Küste oder die Umwelt darstellen.
 
 (5) Für Binnenschiffe - ausgenommen Öl-, Gas- und Chemikalientankschiffe in der Massengutschiffahrt sowie Fahrgastschiffe mit nicht zur Besatzung zählenden Personen an Bord - genügt hinsichtlich der baulichen Beschaffenheit und der Ausrüstung im Bereich seewärts bis zur Verbindungslinie Schillighörn über das Haus der Vogelschutzwarte der Insel Alte Mellum zum Kirchturm Cappel eine gültige Bescheinigung der Generaldirektion Wasserstraßen und Schifffahrt über die Einhaltung der Anforderungen des Teils 2 der Anlage 1a.
 
@@ -176,6 +197,8 @@ Schiffsausrüstung, die vor ihrer Verwendung an Bord von Schiffen, die die Bunde
 
 3. oder ein solches Schiff, sofern es nach § 9 Abs. 4 vorgeführt werden muss, nicht vorgeführt worden ist,
 
+verbietet die Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation sein Auslaufen, seine Weiterfahrt oder seinen Betrieb oder gestattet diese nur unter Bedingungen oder Auflagen, durch welche die gebotene Gefahrabwehr gewährleistet wird.
+
 (2) Besteht der konkrete Verdacht, daß einer der in Absatz 1 genannten Sachverhalte vorliegt, - insbesondere weil eine dort genannte Anforderung nicht eingehalten ist, - so kann das Auslaufen oder die Weiterfahrt für die Dauer der zur Gefahrverhütung erforderlichen Sachverhaltsermittlung verhindert werden.
 
 (3) Stellt eine Schiffahrtspolizeibehörde einen in Absatz 1 genannten Sachverhalt fest, so kann sie bis zur Entscheidung der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation das Auslaufen oder die Weiterfahrt für einen zu bestimmenden angemessenen Zeitraum verhindern.
@@ -196,9 +219,25 @@ Schiffsausrüstung, die vor ihrer Verwendung an Bord von Schiffen, die die Bunde
 
 (1) Der Eigentümer eines Schiffes, das die Bundesflagge führt, hat dafür zu sorgen, daß
 
-1. nach Seeunfällen, nach § 7 Absatz 2 der Verordnung über die Sicherung der Seefahrt meldepflichtigen Ereignissen oder nach wesentlichen Veränderungen am Schiff oder seiner Ausrüstung, die den – auch im Bauzustand – zugelassenen Zustand und insbesondere offenkundig die Wirksamkeit oder die Betriebssicherheit beeinträchtigen, a)die Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation unverzüglich davon unterrichtet wird,b)die sachgemäße Instandsetzung unverzüglich veranlasst wird,c)zur Wahrung der Zulassung der beeinträchtigungsfreie zugelassene Zustand unverzüglich wiederhergestellt wird undd)die Wiederherstellung des beeinträchtigungsfreien zugelassenen Zustands der zuständigen Behörde unverzüglich nachgewiesen wird, die Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation unverzüglich davon unterrichtet wird, die sachgemäße Instandsetzung unverzüglich veranlasst wird, zur Wahrung der Zulassung der beeinträchtigungsfreie zugelassene Zustand unverzüglich wiederhergestellt wird und die Wiederherstellung des beeinträchtigungsfreien zugelassenen Zustands der zuständigen Behörde unverzüglich nachgewiesen wird,
+1. nach Seeunfällen, nach § 7 Absatz 2 der Verordnung über die Sicherung der Seefahrt meldepflichtigen Ereignissen oder nach wesentlichen Veränderungen am Schiff oder seiner Ausrüstung, die den – auch im Bauzustand – zugelassenen Zustand und insbesondere offenkundig die Wirksamkeit oder die Betriebssicherheit beeinträchtigen,
 
-2. auf der Brücke stets folgende Unterlagen vorhanden sind:a)die für die jeweilige Seereise erforderlichen amtlichen Ausgaben von Seekarten und Seebüchern im Sinne von Abschnitt C.I.4 der Anlage 1; bei Sportbooten im Sinne der Sportbootführerscheinverordnung-See genügt es, wenn an Bord nichtamtliche Ausgaben mitgeführt werden,b)die von der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation herausgegebenen amtlichen Ausgaben der Schiffssicherheitsvorschriften und des Schiffssicherheitshandbuchs, der Schautafeln mit der Darstellung von Manövrierinformationen und Lotsenversetzeinrichtungen sowie auf Fahrgastschiffen die Listen der Fahrtbeschränkungen; das gilt nicht für Schiffe in der Kleinen Hochseefischerei, in der Küstenfischerei und in der Wattfahrt, für Sportboote im Sinne der Sportbootführerscheinverordnung-See sowie für die in § 6 ausdrücklich genannten Schiffe, soweit in Anlage 1a nichts anderes bestimmt ist,c)die vom Bundesamt für Seeschiffahrt und Hydrographie herausgegebenen Nachrichten für Seefahrer des laufenden und der zwei vorangegangenen Jahre bei Reiseantritt; das gilt nicht für Sportboote im Sinne der Sportbootführerscheinverordnung-See sowie für Schiffe in der Küstenfischerei und in der Wattfahrt,d)auf Schiffen, die von den Anforderungen nach den Buchstaben b und c ausgenommen sind, die für die jeweiligen Schiffe im Verzeichnis des Bundesamtes für Seeschifffahrt und Hydrographie aufgeführten Veröffentlichungen, die für die jeweilige Seereise erforderlichen amtlichen Ausgaben von Seekarten und Seebüchern im Sinne von Abschnitt C.I.4 der Anlage 1; bei Sportbooten im Sinne der Sportbootführerscheinverordnung-See genügt es, wenn an Bord nichtamtliche Ausgaben mitgeführt werden, die von der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation herausgegebenen amtlichen Ausgaben der Schiffssicherheitsvorschriften und des Schiffssicherheitshandbuchs, der Schautafeln mit der Darstellung von Manövrierinformationen und Lotsenversetzeinrichtungen sowie auf Fahrgastschiffen die Listen der Fahrtbeschränkungen; das gilt nicht für Schiffe in der Kleinen Hochseefischerei, in der Küstenfischerei und in der Wattfahrt, für Sportboote im Sinne der Sportbootführerscheinverordnung-See sowie für die in § 6 ausdrücklich genannten Schiffe, soweit in Anlage 1a nichts anderes bestimmt ist, die vom Bundesamt für Seeschiffahrt und Hydrographie herausgegebenen Nachrichten für Seefahrer des laufenden und der zwei vorangegangenen Jahre bei Reiseantritt; das gilt nicht für Sportboote im Sinne der Sportbootführerscheinverordnung-See sowie für Schiffe in der Küstenfischerei und in der Wattfahrt, auf Schiffen, die von den Anforderungen nach den Buchstaben b und c ausgenommen sind, die für die jeweiligen Schiffe im Verzeichnis des Bundesamtes für Seeschifffahrt und Hydrographie aufgeführten Veröffentlichungen,
+a) die Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation unverzüglich davon unterrichtet wird,
+
+b) die sachgemäße Instandsetzung unverzüglich veranlasst wird,
+
+c) zur Wahrung der Zulassung der beeinträchtigungsfreie zugelassene Zustand unverzüglich wiederhergestellt wird und
+
+d) die Wiederherstellung des beeinträchtigungsfreien zugelassenen Zustands der zuständigen Behörde unverzüglich nachgewiesen wird,
+
+2. auf der Brücke stets folgende Unterlagen vorhanden sind:
+
+a) die für die jeweilige Seereise erforderlichen amtlichen Ausgaben von Seekarten und Seebüchern im Sinne von Abschnitt C.I.4 der Anlage 1; bei Sportbooten im Sinne der Sportbootführerscheinverordnung-See genügt es, wenn an Bord nichtamtliche Ausgaben mitgeführt werden,
+
+b) die von der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation herausgegebenen amtlichen Ausgaben der Schiffssicherheitsvorschriften und des Schiffssicherheitshandbuchs, der Schautafeln mit der Darstellung von Manövrierinformationen und Lotsenversetzeinrichtungen sowie auf Fahrgastschiffen die Listen der Fahrtbeschränkungen; das gilt nicht für Schiffe in der Kleinen Hochseefischerei, in der Küstenfischerei und in der Wattfahrt, für Sportboote im Sinne der Sportbootführerscheinverordnung-See sowie für die in § 6 ausdrücklich genannten Schiffe, soweit in Anlage 1a nichts anderes bestimmt ist,
+
+c) die vom Bundesamt für Seeschiffahrt und Hydrographie herausgegebenen Nachrichten für Seefahrer des laufenden und der zwei vorangegangenen Jahre bei Reiseantritt; das gilt nicht für Sportboote im Sinne der Sportbootführerscheinverordnung-See sowie für Schiffe in der Küstenfischerei und in der Wattfahrt,
+
+d) auf Schiffen, die von den Anforderungen nach den Buchstaben b und c ausgenommen sind, die für die jeweiligen Schiffe im Verzeichnis des Bundesamtes für Seeschifffahrt und Hydrographie aufgeführten Veröffentlichungen,
 
 3. Seetagebücher mitgeführt und nach Maßgabe des Abschnittes B II Nr. 6 der Anlage 1 aufbewahrt werden,
 
@@ -216,7 +255,13 @@ Schiffsausrüstung, die vor ihrer Verwendung an Bord von Schiffen, die die Bunde
 
 4. auf Schiffen nach Kapitel V Regel 22 der Anlage zu dem Übereinkommen, das in Abschnitt A.I. der Anlage zum Schiffssicherheitsgesetz aufgeführt ist, die dort vorgeschriebenen Anforderungen an die Sicht eingehalten werden,
 
-4a. auf einem Schiff, das mit einem automatischen Schiffsidentifizierungssystem (AIS) ausgerüstet ist, dieses zu jeder Zeit ordnungsgemäß in Betrieb gehalten wird entsprechend dem Kapitel V Regel 19.2.4 der Anlage zum SOLAS-Übereinkommen, das in Abschnitt A.I der Anlage zum Schiffssicherheitsgesetz aufgeführt ist, sowie entsprechend den von der Internationalen Seeschifffahrts-Organisation in ihrer Entschließung A.1106(29) vom 14. Dezember 2015 (VkBl. 2022 S. 576) festgelegten Richtlinien, indem sichergestellt wird, dass a)das AIS im Normalbetrieb entsprechend den einleitend genannten Vorschriften ständig auf der hohen Nennleistungsstufe eingeschaltet ist,b)unbeschadet der Meldepflicht nach § 58 Absatz 3 der Seeschifffahrtsstraßen-Ordnung vollständig die AIS-Daten sendet undc)die niedrige Nennleistungsstufe nur eingestellt ist, wenn für die UKW-Seefunkanlage eine Absenkung der Sendeleistung auf 1 Watt erlaubt ist, das AIS im Normalbetrieb entsprechend den einleitend genannten Vorschriften ständig auf der hohen Nennleistungsstufe eingeschaltet ist, unbeschadet der Meldepflicht nach § 58 Absatz 3 der Seeschifffahrtsstraßen-Ordnung vollständig die AIS-Daten sendet und die niedrige Nennleistungsstufe nur eingestellt ist, wenn für die UKW-Seefunkanlage eine Absenkung der Sendeleistung auf 1 Watt erlaubt ist,
+4a. auf einem Schiff, das mit einem automatischen Schiffsidentifizierungssystem (AIS) ausgerüstet ist, dieses zu jeder Zeit ordnungsgemäß in Betrieb gehalten wird entsprechend dem Kapitel V Regel 19.2.4 der Anlage zum SOLAS-Übereinkommen, das in Abschnitt A.I der Anlage zum Schiffssicherheitsgesetz aufgeführt ist, sowie entsprechend den von der Internationalen Seeschifffahrts-Organisation in ihrer Entschließung A.1106(29) vom 14. Dezember 2015 (VkBl. 2022 S. 576) festgelegten Richtlinien, indem sichergestellt wird, dass
+
+a) das AIS im Normalbetrieb entsprechend den einleitend genannten Vorschriften ständig auf der hohen Nennleistungsstufe eingeschaltet ist,
+
+b) unbeschadet der Meldepflicht nach § 58 Absatz 3 der Seeschifffahrtsstraßen-Ordnung vollständig die AIS-Daten sendet und
+
+c) die niedrige Nennleistungsstufe nur eingestellt ist, wenn für die UKW-Seefunkanlage eine Absenkung der Sendeleistung auf 1 Watt erlaubt ist,
 
 5. auf einer Decksladung Laufplanken und Schutzgeländer oder Strecktaue als wirksame Schutzvorkehrung für die Besatzung angebracht sind, wenn auf oder unter Deck kein geeigneter Verkehrsgang vorhanden ist,
 
@@ -260,13 +305,63 @@ Schiffsausrüstung, die vor ihrer Verwendung an Bord von Schiffen, die die Bunde
 
 (1) Ordnungswidrig im Sinne des § 15 Abs. 1 Nr. 2 des Seeaufgabengesetzes handelt, wer vorsätzlich oder fahrlässig
 
-1. als Eigentümera)entgegen § 13 Absatz 1 Nummer 1 Buchstabe a, b oder d nicht dafür sorgt, dass eine Unterrichtung vorgenommen, die dort genannte Instandsetzung veranlasst oder die Wiederherstellung eines dort genannten Zustands nachgewiesen wird,b)entgegen § 13 Abs. 1 Nr. 2 nicht dafür sorgt, daß die dort vorgeschriebenen Unterlagen auf der Brücke vorhanden sind,c)entgegen § 13 Abs. 1 Nr. 3 nicht dafür sorgt, daß Seetagebücher mitgeführt und aufbewahrt werden,d)entgegen § 13 Abs. 1 Nr. 4 nicht dafür sorgt, dass ein Schiffssicherheitszeugnis oder eine Bescheinigung mitgeführt wird, odere)entgegen § 13 Absatz 1 Nummer 5 nicht dafür sorgt, dass sich eine Einrichtung oder ein Ausrüstungsgegenstand in einem dort genannten Zustand befindet, entgegen § 13 Absatz 1 Nummer 1 Buchstabe a, b oder d nicht dafür sorgt, dass eine Unterrichtung vorgenommen, die dort genannte Instandsetzung veranlasst oder die Wiederherstellung eines dort genannten Zustands nachgewiesen wird, entgegen § 13 Abs. 1 Nr. 2 nicht dafür sorgt, daß die dort vorgeschriebenen Unterlagen auf der Brücke vorhanden sind, entgegen § 13 Abs. 1 Nr. 3 nicht dafür sorgt, daß Seetagebücher mitgeführt und aufbewahrt werden, entgegen § 13 Abs. 1 Nr. 4 nicht dafür sorgt, dass ein Schiffssicherheitszeugnis oder eine Bescheinigung mitgeführt wird, oder entgegen § 13 Absatz 1 Nummer 5 nicht dafür sorgt, dass sich eine Einrichtung oder ein Ausrüstungsgegenstand in einem dort genannten Zustand befindet,
+1. als Eigentümer
 
-1a. als Verantwortlicher im Sinne von § 2 Absatz 2a)entgegen § 9 Abs. 4 Satz 1 nicht sichergestellt, dass ein Schiff vorgeführt wird, oderb)entgegen § 9 Absatz 4 Satz 2 einen Mangel nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig beseitigt, entgegen § 9 Abs. 4 Satz 1 nicht sichergestellt, dass ein Schiff vorgeführt wird, oder entgegen § 9 Absatz 4 Satz 2 einen Mangel nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig beseitigt,
+a) entgegen § 13 Absatz 1 Nummer 1 Buchstabe a, b oder d nicht dafür sorgt, dass eine Unterrichtung vorgenommen, die dort genannte Instandsetzung veranlasst oder die Wiederherstellung eines dort genannten Zustands nachgewiesen wird,
 
-2. als Schiffsführera)entgegen § 13 Abs. 2 Nr. 1 nicht dafür sorgt, daß der Mindestfreibord des Schiffes nicht unterschritten wird,b)entgegen § 13 Abs. 2 Nr. 2 nicht dafür sorgt, daß die erforderliche Mindeststabilität nicht unterschritten wird,c)entgegen § 13 Abs. 2 Nr. 3 nicht dafür sorgt, daß Decksladungen in der dort genannten Weise gestaut sind,d)entgegen § 13 Abs. 2 Nr. 4 nicht dafür sorgt, daß die Anforderungen an die Sicht eingehalten werden,e)entgegen § 13 Absatz 2 Nummer 4a nicht dafür sorgt, dass das automatische Schiffsidentifizierungssystem zu jeder Zeit in Betrieb gehalten wird,f)entgegen § 13 Abs. 2 Nr. 5 nicht dafür sorgt, daß auf Decksladungen Laufplanken und Schutzgeländer oder Strecktaue angebracht sind,g)entgegen § 13 Abs. 2 Nr. 6 nicht dafür sorgt, daß auf Schiffen, denen ein Holzfreibord erteilt worden ist, die vorgeschriebenen Schutzgeländer oder Strecktaue ordnungsgemäß angebracht sind,h)entgegen § 13 Abs. 2 Nr. 7 nicht dafür sorgt, daß Ladeluken wetterdicht geschlossen werden und verschlossen bleiben,i)entgegen § 13 Abs. 2 Nr. 8 nicht dafür sorgt, daß Getreide als Schüttgutladung nur befördert wird, wenn die vorgeschriebene Genehmigung vorliegt,j)entgegen § 13 Abs. 2 Nr. 9 nicht dafür sorgt, daß ausreichende Vorkehrungen für den Wachdienst getroffen werden,k)entgegen § 13 Absatz 2 Nummer 10 nicht dafür sorgt, dass eine dort genannte Anzahl von Personen nicht überschritten wird,l)entgegen § 13 Abs. 2 Nr. 11 nicht dafür sorgt, dass Seetagebücher mitgeführt oder die Vorkommnisse an Bord, die für die Sicherheit in der Seefahrt von Bedeutung sind, eingetragen werden,m)entgegen § 13 Abs. 2 Nr. 12 nicht dafür sorgt, dass das Schiffssicherheitszeugnis, die nach Anlage 4 ausgestellte besondere Bescheinigung für Ro-Ro-Fahrgastschiffe oder die Bescheinigung nach § 9 Absatz 5 mitgeführt und vorgelegt wird odern)entgegen § 13 Abs. 2 Nr. 13 nicht dafür sorgt, dass zu Beginn der Reise im Schiffstagebuch jede Änderung des Nutzungszwecks des Fahrzeugs eingetragen wird. entgegen § 13 Abs. 2 Nr. 1 nicht dafür sorgt, daß der Mindestfreibord des Schiffes nicht unterschritten wird, entgegen § 13 Abs. 2 Nr. 2 nicht dafür sorgt, daß die erforderliche Mindeststabilität nicht unterschritten wird, entgegen § 13 Abs. 2 Nr. 3 nicht dafür sorgt, daß Decksladungen in der dort genannten Weise gestaut sind, entgegen § 13 Abs. 2 Nr. 4 nicht dafür sorgt, daß die Anforderungen an die Sicht eingehalten werden, entgegen § 13 Absatz 2 Nummer 4a nicht dafür sorgt, dass das automatische Schiffsidentifizierungssystem zu jeder Zeit in Betrieb gehalten wird, entgegen § 13 Abs. 2 Nr. 5 nicht dafür sorgt, daß auf Decksladungen Laufplanken und Schutzgeländer oder Strecktaue angebracht sind, entgegen § 13 Abs. 2 Nr. 6 nicht dafür sorgt, daß auf Schiffen, denen ein Holzfreibord erteilt worden ist, die vorgeschriebenen Schutzgeländer oder Strecktaue ordnungsgemäß angebracht sind, entgegen § 13 Abs. 2 Nr. 7 nicht dafür sorgt, daß Ladeluken wetterdicht geschlossen werden und verschlossen bleiben, entgegen § 13 Abs. 2 Nr. 8 nicht dafür sorgt, daß Getreide als Schüttgutladung nur befördert wird, wenn die vorgeschriebene Genehmigung vorliegt, entgegen § 13 Abs. 2 Nr. 9 nicht dafür sorgt, daß ausreichende Vorkehrungen für den Wachdienst getroffen werden, entgegen § 13 Absatz 2 Nummer 10 nicht dafür sorgt, dass eine dort genannte Anzahl von Personen nicht überschritten wird, entgegen § 13 Abs. 2 Nr. 11 nicht dafür sorgt, dass Seetagebücher mitgeführt oder die Vorkommnisse an Bord, die für die Sicherheit in der Seefahrt von Bedeutung sind, eingetragen werden, entgegen § 13 Abs. 2 Nr. 12 nicht dafür sorgt, dass das Schiffssicherheitszeugnis, die nach Anlage 4 ausgestellte besondere Bescheinigung für Ro-Ro-Fahrgastschiffe oder die Bescheinigung nach § 9 Absatz 5 mitgeführt und vorgelegt wird oder entgegen § 13 Abs. 2 Nr. 13 nicht dafür sorgt, dass zu Beginn der Reise im Schiffstagebuch jede Änderung des Nutzungszwecks des Fahrzeugs eingetragen wird.
+b) entgegen § 13 Abs. 1 Nr. 2 nicht dafür sorgt, daß die dort vorgeschriebenen Unterlagen auf der Brücke vorhanden sind,
 
-3. als nautischer Wachoffiziera)entgegen § 13 Abs. 3 Nr. 1 nicht dafür sorgt, daß das Ruder besetzt ist,b)entgegen § 13 Abs. 3 Nr. 2 nicht dafür sorgt, daß der Ausguck besetzt ist,c)entgegen § 13 Abs. 3 Nr. 3 die Ausführung der Ruder- oder Maschinenkommandos oder des Ankermanövers nicht überwacht oderd)entgegen § 13 Abs. 3 Nr. 4 den Kurs, die Position oder die Geschwindigkeit nicht überprüft oder eine Navigationshilfe nicht verwendet, entgegen § 13 Abs. 3 Nr. 1 nicht dafür sorgt, daß das Ruder besetzt ist, entgegen § 13 Abs. 3 Nr. 2 nicht dafür sorgt, daß der Ausguck besetzt ist, entgegen § 13 Abs. 3 Nr. 3 die Ausführung der Ruder- oder Maschinenkommandos oder des Ankermanövers nicht überwacht oder entgegen § 13 Abs. 3 Nr. 4 den Kurs, die Position oder die Geschwindigkeit nicht überprüft oder eine Navigationshilfe nicht verwendet,
+c) entgegen § 13 Abs. 1 Nr. 3 nicht dafür sorgt, daß Seetagebücher mitgeführt und aufbewahrt werden,
+
+d) entgegen § 13 Abs. 1 Nr. 4 nicht dafür sorgt, dass ein Schiffssicherheitszeugnis oder eine Bescheinigung mitgeführt wird, oder
+
+e) entgegen § 13 Absatz 1 Nummer 5 nicht dafür sorgt, dass sich eine Einrichtung oder ein Ausrüstungsgegenstand in einem dort genannten Zustand befindet,
+
+1a. als Verantwortlicher im Sinne von § 2 Absatz 2
+
+a) entgegen § 9 Abs. 4 Satz 1 nicht sichergestellt, dass ein Schiff vorgeführt wird, oder
+
+b) entgegen § 9 Absatz 4 Satz 2 einen Mangel nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig beseitigt,
+
+2. als Schiffsführer
+
+a) entgegen § 13 Abs. 2 Nr. 1 nicht dafür sorgt, daß der Mindestfreibord des Schiffes nicht unterschritten wird,
+
+b) entgegen § 13 Abs. 2 Nr. 2 nicht dafür sorgt, daß die erforderliche Mindeststabilität nicht unterschritten wird,
+
+c) entgegen § 13 Abs. 2 Nr. 3 nicht dafür sorgt, daß Decksladungen in der dort genannten Weise gestaut sind,
+
+d) entgegen § 13 Abs. 2 Nr. 4 nicht dafür sorgt, daß die Anforderungen an die Sicht eingehalten werden,
+
+e) entgegen § 13 Absatz 2 Nummer 4a nicht dafür sorgt, dass das automatische Schiffsidentifizierungssystem zu jeder Zeit in Betrieb gehalten wird,
+
+f) entgegen § 13 Abs. 2 Nr. 5 nicht dafür sorgt, daß auf Decksladungen Laufplanken und Schutzgeländer oder Strecktaue angebracht sind,
+
+g) entgegen § 13 Abs. 2 Nr. 6 nicht dafür sorgt, daß auf Schiffen, denen ein Holzfreibord erteilt worden ist, die vorgeschriebenen Schutzgeländer oder Strecktaue ordnungsgemäß angebracht sind,
+
+h) entgegen § 13 Abs. 2 Nr. 7 nicht dafür sorgt, daß Ladeluken wetterdicht geschlossen werden und verschlossen bleiben,
+
+i) entgegen § 13 Abs. 2 Nr. 8 nicht dafür sorgt, daß Getreide als Schüttgutladung nur befördert wird, wenn die vorgeschriebene Genehmigung vorliegt,
+
+j) entgegen § 13 Abs. 2 Nr. 9 nicht dafür sorgt, daß ausreichende Vorkehrungen für den Wachdienst getroffen werden,
+
+k) entgegen § 13 Absatz 2 Nummer 10 nicht dafür sorgt, dass eine dort genannte Anzahl von Personen nicht überschritten wird,
+
+l) entgegen § 13 Abs. 2 Nr. 11 nicht dafür sorgt, dass Seetagebücher mitgeführt oder die Vorkommnisse an Bord, die für die Sicherheit in der Seefahrt von Bedeutung sind, eingetragen werden,
+
+m) entgegen § 13 Abs. 2 Nr. 12 nicht dafür sorgt, dass das Schiffssicherheitszeugnis, die nach Anlage 4 ausgestellte besondere Bescheinigung für Ro-Ro-Fahrgastschiffe oder die Bescheinigung nach § 9 Absatz 5 mitgeführt und vorgelegt wird oder
+
+n) entgegen § 13 Abs. 2 Nr. 13 nicht dafür sorgt, dass zu Beginn der Reise im Schiffstagebuch jede Änderung des Nutzungszwecks des Fahrzeugs eingetragen wird.
+
+3. als nautischer Wachoffizier
+
+a) entgegen § 13 Abs. 3 Nr. 1 nicht dafür sorgt, daß das Ruder besetzt ist,
+
+b) entgegen § 13 Abs. 3 Nr. 2 nicht dafür sorgt, daß der Ausguck besetzt ist,
+
+c) entgegen § 13 Abs. 3 Nr. 3 die Ausführung der Ruder- oder Maschinenkommandos oder des Ankermanövers nicht überwacht oder
+
+d) entgegen § 13 Abs. 3 Nr. 4 den Kurs, die Position oder die Geschwindigkeit nicht überprüft oder eine Navigationshilfe nicht verwendet,
 
 4. entgegen § 13 Abs. 4 als Leiter der Maschinenanlage nicht dafür sorgt, daß ein sicherer technischer Wachdienst besteht,
 
@@ -304,9 +399,301 @@ Fahrzeuge, die am 13. März 2018 über ein Sicherheitszeugnis für Ausbildungsfa
 
 Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Normen Bezug genommen wird, sind diese im Beuth-Verlag GmbH, 10722 Berlin, erschienen. Sie sind beim Deutschen Patent- und Markenamt archivmäßig gesichert niedergelegt.
 
-### Anlage 1 — (zu § 5)
+### Anlage 1 — (zu § 5) Besondere Regelungen bei internationalem schiffsbezogenen Sicherheitsstandard
 
-### Anlage 1a — (zu den §§ 6 und 6a)
+(Fundstelle: BGBl. I 1998, 3030 - 3035, bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+A. Zu den Rechtsakten der Europäischen Gemeinschaften und der Europäischen Union in ihrer jeweils geltenden Fassung
+
+A.I. Zur Richtlinie 2009/45/EG des Europäischen Parlaments und des Rates vom 6. Mai 2009 über Sicherheitsvorschriften und -normen für Fahrgastschiffe
+
+1. Wattfahrt
+
+1.1 Fahrgastschiffe in der Wattfahrt, die der Richtlinie 2009/45/EG unterliegen und deren Einsatz innerhalb der Klasse D auf Fahrten in diesem Gebiet beschränkt ist, dürfen wegen der besonderen Bedingungen ihres Fahrtgebietes die Anforderungen der Vorschriften mit gleichwertigem Ersatz erfüllen.
+
+1.2 Als gleichwertiger Ersatz gelten alle Einrichtungen, Werkstoffe, Vorrichtungen oder Geräte oder sonstige Vorkehrungen, wenn durch Erprobungen oder auf andere Weise anerkannt wurde, dass die betreffenden Einrichtungen, Werkstoffe, Vorrichtungen oder Geräte oder der betreffende Typ oder die betreffende Vorkehrung mindestens ebenso wirksam wie die in diesen Vorschriften vorgeschriebenen sind.
+
+1.3 Unbeschadet der Nummern 1.1 und 1.2 müssen neue Fahrgastschiffe in der Wattfahrt die Bestimmungen des Anhangs zu dieser Anlage erfüllen.
+
+2. Karten der Seegebiete
+
+Das Bundesamt für Seeschifffahrt und Hydrographie stellt die Seegebiete für Inlandfahrten im Sinne des Artikels 2 Buchstabe p und des Artikels 4 der Richtlinie, in denen Fahrgastschiffe der Klassen B, C und D von Deutschland aus eingesetzt werden dürfen, jeweils kartographisch und in Koordinatenform dar und veröffentlicht diese Darstellungen im Internet. Es macht die Internet-Adresse in den Nachrichten für Seefahrer und dem Verkehrsblatt bekannt.
+
+3. Lecksicherheit im Helgolandverkehr
+
+Die im Verkehr nach und von der Insel Helgoland eingesetzten Fahrgastschiffe müssen - vorbehaltlich des Verfahrens nach Artikel 9 der Richtlinie - einen Unterteilungsfaktor F <- 0,5 aufweisen.
+
+A.II. Zur Richtlinie 98/41/EG des Rates über die Registrierung der an Bord bestimmter Schiffe befindlichen Personen
+
+1. Zuständige Stellen
+
+1.1 Die Deutsche Gesellschaft zur Rettung Schiffbrüchiger ist mit Ausnahme von Fällen einer komplexen Schadenslage im Sinne von § 1 Abs. 4 der Bund/Küstenländer-Vereinbarung über die Errichtung des Havariekommandos (VkBl. 2003 S. 31) zuständige Stelle im Sinne des Artikels 2, die für Such- und Rettungsmaßnahmen verantwortlich ist oder mit der Aufarbeitung eines Unfalls befasst wird. In Fällen einer komplexen Schadenslage ist zuständige Stelle im Sinne des Artikels 2 das Havariekommando.
+
+1.2 Die Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation ist zuständig für
+
+a) die Entgegennahme der Benennungen von Fahrgastregisterführern nach Artikel 8 Absatz 1,
+
+b) die Herabsetzung der in Artikel 5 genannten Grenze von 20 Seemeilen nach Artikel 9 Absatz 1,
+
+c) die Erteilung von Ausnahmen und Befreiungen im Sinne des Artikels 6 Absatz 3 und des Artikels 9 Absatz 2, 4 und 5 sowie
+
+d) die Sicherstellung, dass Gesellschaften gemäß Artikel 10 Absatz 1 über Verfahren für die Datenregistrierung verfügen.
+
+2. (weggefallen)
+
+A.III. Zur Richtlinie 2002/59/EG des Europäischen Parlaments und des Rates über die Einrichtung eines gemeinschaftlichen Überwachungs- und Informationssystems für den Schiffsverkehr
+
+1.1 Fahrgastschiffe der Fahrgastschiffsklasse D im Sinne des Artikel 4 Absatz 4 der Richtlinie 2009/45/EG des Europäischen Parlaments und des Rates vom 6. Mai 2009 über Sicherheitsvorschriften und -normen für Fahrgastschiffe (ABl. L 161 vom 25.6.2009, S. 1) sind von der Ausrüstungspflicht mit Schiffsdatenschreibern im Sinne des Artikels 10 Abs. 1 in Verbindung mit Anhang II Abschnitt II der Richtlinie ausgenommen; es sei denn, in einer Richtlinie nach § 6 Abs. 1 wird etwas anderes bestimmt.
+
+1.2 Nummer 1.1 gilt für Fahrgastschiffe der Fahrgastschiffsklassen B und C, sofern diese mit Datenaufzeichnungsgeräten ausgerüstet sind, die mindestens die amtlich bekannt gemachten Leistungsanforderungen für Datenaufzeichnungsgeräte in der Inlandfahrt vom 9. April 2003 (VkBl. 2003 S. 567) erfüllen, entsprechend.
+
+B. Ergänzende Anforderungen zu § 6 des Schiffssicherheitsgesetzes
+
+B.I. Amtliche Vermessung
+
+1. Mitwirkung des Eigentümers
+
+1.1 Der Eigentümer des Schiffes hat den mit der Vermessung beauftragten Personen die Durchführung ihres Auftrages zu ermöglichen, die benötigten Hilfsmittel bereitzustellen, die benötigten Unterlagen vorzulegen und Auskünfte zu erteilen. Das Schiff ist, soweit für die Vermessung erforderlich, in leerem, von Ballast und Ladung freien Zustand, nötigenfalls auf Land oder im Dock, bereitzustellen. Schiffsbehälter und Laderäume müssen leer, gereinigt und gasfrei sein. Auf Verlangen ist eine amtliche Bescheinigung über die Gasfreiheit vorzulegen.
+
+1.2 Der Eigentümer ist verpflichtet, dem Bundesamt für Seeschiffahrt und Hydrographie zu einem Schiff, für das ein Meßbrief oder eine Meßbescheinigung ausgestellt worden ist, unverzüglich
+
+a) jede Veränderung der Abmessungen, des Fassungsvermögens oder der Nutzung einzelner vermessener Räume, der zugelassenen Anzahl der Fahrgäste, des erteilten Freibords oder des zugelassenen Tiefgangs sowie
+
+b) einen Wechsel der Flagge
+
+anzuzeigen.
+
+2. Erneuerung von Schiffsmeßbriefen
+
+Hat das Bundesamt für Seeschiffahrt und Hydrographie vor Erteilung einer Genehmigung nach § 7 des Flaggenrechtsgesetzes einen Schiffsmeßbrief ausgestellt, so ist dieser innerhalb von drei Monaten, nachdem das Recht zur Führung der Bundesflagge wieder ausgeübt werden darf, zu erneuern, sofern er nicht durch eine wesentliche Veränderung im Sinne der Nummer 1.2 ungültig geworden ist.
+
+3. Liegeplatz im Ausland
+
+Hält sich das Schiff im Ausland auf, so zieht das Bundesamt für Seeschiffahrt und Hydrographie eine andere geeignete Stelle im Ausland hinzu oder bedient sich der Hilfe des Germanischen Lloyds, wenn dies zur Kostenersparnis vertretbar ist.
+
+B.II. Tagebücher
+
+1. Seetagebücher
+
+1.1 Seetagebücher sind das Schiffstagebuch und das Maschinentagebuch, bei Binnenschiffen wahlweise das Bordbuch und das Fahrtenbuch.
+
+1.2 Als Nebenbücher können geführt werden
+
+a) als Bestandteil des Schiffstagebuchs das Brückenbuch,
+
+b) als Bestandteil des Maschinentagebuchs das Peilbuch und das Manöverbuch.
+
+1.3 Die Seetagebücher sind an Bord mitzuführen. Eine Eintragungspflicht wird, wenn nicht ausdrücklich etwas anderes bestimmt ist, durch Eintragung in das Schiffstagebuch erfüllt.
+
+2. Maschinentagebuch
+
+2.1 Für die Führung des Maschinentagebuchs ist neben dem Schiffsführer der Leiter der Maschinenanlage verantwortlich. Die Genannten können diese Aufgabe auf den wachhabenden nautischen oder technischen Offizier oder auf ein anderes geeignetes Besatzungsmitglied übertragen.
+
+2.2 Dem Maschinentagebuch ist eine Beschreibung der Maschinenanlage beizufügen. Sie ist nach jedem Umbau der Maschinenanlage, der Dampfkesselanlage oder wesentlicher Anlageteile zu berichtigen.
+
+2.3 Ein Maschinentagebuch braucht nicht geführt zu werden, wenn die Maschinenanlage des Schiffes nicht mit einem technischen Schiffsoffizier, der in dieser Eigenschaft angemustert worden ist, besetzt ist und keine Dampfkesselanlage im Sinne der Richtlinie für den Bau und die Ausrüstung von Schiffsdampfkesselanlagen unter deutscher Flagge vom 13. März 2002 (VkBl. 2002 S. 313, Anlagenband B 8129), in der jeweils geltenden Fassung, betrieben wird.
+
+3. Form der Bücher
+
+3.1 Seetagebücher sind auf ein Schiff auszustellen, dessen Name und Unterscheidungssignal in dem Buch bezeichnet werden.
+
+3.2 Das Schiffstagebuch und das Maschinentagebuch müssen für jeden Kalendertag in Spalten eingeteilte, mit fortlaufenden Seitenzahlen versehene Seiten und in ausreichender Anzahl Leerseiten enthalten. Die Spalten sollen mit einer Überschrift auch in englischer Sprache versehen sein.
+
+3.3 Maßnahmen und Tatsachen, die im Schiffsbetrieb, insbesondere bei Revierfahrten, häufig wiederkehren, können in Nebenbücher eingetragen werden. Im Schiffstagebuch und im Maschinentagebuch ist auf der ersten Seite einzutragen, welche Nebenbücher geführt werden.
+
+3.4 In Seetagebücher einzutragende Tatbestände können ganz oder teilweise mit anderen Datenträgern erfaßt werden. Die Datenträger bedürfen bei vorgeschriebenen Seetagebüchern zur Sicherstellung der Gleichwertigkeit mit Seetagebüchern der Zulassung durch das Bundesministerium für Digitales und Verkehr oder durch die von ihm bestimmte Stelle. Sie müssen die aufgezeichneten Daten, die für sich allein verständlich sein müssen, jederzeit lesbar wiedergeben können und ein nachträgliches Verändern oder Löschen der Aufzeichnungen erkennbar machen.
+
+4. Eintragungen
+
+4.1 Die Seetagebücher sind in deutsche Sprache oder in der an Bord verwendeten Arbeitssprache zu führen. Nicht allgemein gebräuchliche Abkürzungen oder Symbole sind zu erklären.
+
+4.2 Die Eintragungen in die Seetagebücher sind nach der Bordzeit vorzunehmen.
+
+4.3 Das Radieren und Unkenntlichmachen von Eintragungen in Seetagebüchern, das Entfernen von Seiten aus diesen Büchern sowie die Veränderung automatischer Aufzeichnungen sind nicht zulässig. Wird eine Eintragung gestrichen, muß das Gestrichene lesbar bleiben. Streichungen oder Zusätze sind mit Datum und Unterschrift zu bescheinigen.
+
+4.4 Eintragungen in die Seetagebücher sind von den für die Eintragung Verantwortlichen zu unterschreiben. Eintragungen von Dritten auf Grund besonderer Rechtsvorschriften sind von diesen unter Angabe ihrer Befugnis zu unterschreiben.
+
+5. Auswertung der Tagebücher
+
+Der Schiffseigentümer hat durch Aufzeichnung nachzuweisen, daß und wann er in regelmäßigen Abständen, - hinsichtlich der Eintragungen, die keine frühzeitigen Maßnahmen erforderlich machen, sofern nicht anders bestimmt mindestens alle zwölf Monate -, den vollständigen aktuellen Inhalt der Tagebücher zur Kenntnis genommen hat.
+
+6. Aufbewahrung
+
+Seetagebücher sind, soweit nicht anders bestimmt, ab dem Tag der letzten Eintragung für die Dauer von drei Jahren aufzubewahren. Dies gilt auch bei einem Verkauf des Schiffes vor Ablauf dieser Frist.
+
+7. Veröffentlichung der eintragungspflichtigen Vorgänge
+
+Das Bundesministerium für Digitales und Verkehr oder in seinem Auftrag die Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation veröffentlicht im Verkehrsblatt eine Liste der Einzelvorgänge, die nach den internationalen Regelungen oder sonstigen Rechtsvorschriften ausdrücklich im Seetagebuch eingetragen werden müssen.
+
+8. Sondervorschriften für nicht eintragungspflichtige Schiffe
+
+Auch auf Schiffen unter der Bundesflagge, die nicht im Schiffsregister eingetragen werden müssen, gelten für die Anwendung des § 6 Abs. 3 des Schiffssicherheitsgesetzes die Regeln guter Seemannschaft. Von den vorstehenden Bestimmungen dieses Abschnitts gelten nur die Nummern 3.1, 3.3 Satz 1 und Nummern 4 bis 6, und zwar mit folgenden Maßgaben:
+
+8.1 Ein auf den Namen des Schiffes ausgestellter Aufzeichnungsträger gilt als Schiffstagebuch, wenn der Schiffsführer ihn mit dem Wort "Logbuch-Aufzeichnungen" oder einer entsprechenden Benennung gekennzeichnet hat.
+
+8.2 Vorbehaltlich anderer besonderer Vorschriften genügt es, wenn Dritte den erforderlichen Inhalt zusammenhängend ohne weiteres dem an Bord mitgeführten Schiffstagebuch entnehmen können.
+
+C. Vorschriften neben den allgemein anerkannten völkerrechtlichen Regeln und Normen für Schiffe unter der Bundesflagge
+
+C.I. SOLAS
+
+C.I.1. (Vgl. Kapitel II-1, II-2 und III der Anlage zu SOLAS)
+
+Schiffe mit frühem Baujahr
+
+1. Soweit nicht das SOLAS-Übereinkommen oder das Stockholm-Übereinkommen von 1996 (BGBl. 1997 II S. 540) oder diese Verordnung ausdrücklich Regelungen für den Umbau vorhandener Schiffe vorsehen, brauchen Schiffe, deren Kiel vor dem Inkrafttreten der 1981 beschlossenen Änderungen des Internationalen Übereinkommens von 1974 (1. September 1984) gelegt worden ist oder die sich in einem entsprechenden Bauzustand befunden haben, nicht den Anforderungen der Kapitel II-1, II-2 und III der Anlage zum SOLAS-Übereinkommen zu entsprechen, wenn dies einen Umbau erfordern würde.
+
+2. In diesem Fall müssen
+
+a) Schiffe, deren Kiel in der Zeit vom 25. Mai 1980 bis zum 31. August 1984 gelegt worden ist oder die sich in einem entsprechenden Bauzustand befunden haben, den Anforderungen entsprechen, die sich aus dem SOLAS-Übereinkommen sowie aus der Schiffssicherheitsverordnung in der Fassung der Bekanntmachung vom 15. August 1984 (BGBl. I S. 1089) ergeben;
+
+b) Schiffe, deren Kiel vor dem 25. Mai 1980 gelegt worden ist oder die sich in einem entsprechenden Bauzustand befunden haben, den Anforderungen entsprechen, die sich aus dem Internationalen Übereinkommen von 1960 zum Schutz des menschlichen Lebens auf See - Anlage A zum Gesetz vom 6. Mai 1965 (BGBl. 1965 II S. 465), zuletzt geändert durch die Verordnung vom 12. Juli 1974 (BGBl. 1974 II S. 1009), - sowie aus der Schiffssicherheitsverordnung vom 9. Oktober 1972 (BGBl. I S. 1933), zuletzt geändert durch die Verordnung vom 8. November 1979 (BGBl. I S. 1912), ergeben.
+
+C.I.2. (Vgl. Kapitel II-2 der Anlage zu SOLAS sowie den Internationalen Code für Brand-Sicherheitssysteme (FSS-Code))
+
+Brandschutzausrüstung (vgl. Regel II-2/10.10.1)
+
+Jede persönliche Ausrüstung ist durch ein Brecheisen zu ergänzen. Für Notfälle ist sicherzustellen, dass mindestens eine tragbare elektrische Bohrmaschine (Mindestbohrdurchmesser in Stahl 10 Millimeter) oder eine Winkelschleifmaschine (Trennscheibe) vorhanden ist. Das Anschlusskabel einer Bohrmaschine oder Winkelschleifmaschine muss mindestens 10 Meter lang sein.
+
+C.I.3. (Vgl. Kapitel III, IV und V der Anlage zu SOLAS: Schiffsausrüstung)
+
+1. (weggefallen)
+
+1.1 (weggefallen)
+
+1.2 (weggefallen)
+
+1.3 (weggefallen)
+
+2. Antragsprinzip
+
+Für Zulassungen, Genehmigungen, Prüfungen und Regulierungen ist ein Antrag erforderlich.
+
+3. Rettungsmittel
+
+3.1 (Regel III/32.3.2) Frachtschiffe, die mit offenen Rettungsbooten ausgerüstet sind oder eine Ausrüstung nach Regel III/31.1.3 mitführen, müssen mindestens einen Überlebensanzug für jede an Bord befindliche Person mitführen. Frachtschiffe, die mit vollständig geschlossenen Rettungsbooten ausgerüstet sind, müssen für jedes an Bord befindliche Rettungsboot mindestens drei Überlebensanzüge mitführen.
+
+3.2 (Regel III/32.3.3) Frachtschiffe, die mit Rettungsflößen und Bereitschaftsbooten nach Regel III/31.1.3 ausgerüstet sind, müssen mindestens einen Überlebensanzug für jede an Bord befindliche Person mitführen. Dies gilt nicht für Frachtschiffe, die ständig in einem warmen Klima eingesetzt sind, in dem nach Auffassung der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation Überlebensanzüge unnötig sind.
+
+4. Alarmanlagen
+
+4.1 (Regel III/6.4.2 in Verbindung mit Absatz 7.2.1 des LSA-Codes) Zusätzlich zu dem Signal zum Sammeln bei den Sammelplätzen muß mit dem Generalalarmsystem das Signal zum Verlassen des Schiffes, bestehend aus einem fortlaufend gegebenen kurzen und langen Ton, gegeben werden können.
+
+4.2 Schiffe, deren Kiel nach dem 1. Januar 1988 gelegt worden ist, müssen mit einer fest eingebauten Wachalarmanlage ausgerüstet sein.
+
+5. Schiffsdatenschreiber
+
+5.1 (Regel V/18.8) Auf Schiffen eingebaute ausrüstungspflichtige und zulassungspflichtige Schiffsdatenschreiber-Systeme sind einschließlich sämtlicher Sensoren einer jährlichen Leistungsprüfung zu unterziehen. Die Prüfung ist von einer vom Bundesamt für Seeschifffahrt und Hydrographie anerkannten Prüf- oder Kundendiensteinrichtung durchführen zu lassen.
+
+5.2 Das Bundesamt für Seeschifffahrt und Hydrographie kann auf Antrag Prüfungen durch nicht zugelassene Stellen im Ausland anerkennen. Dem Antrag sind die von der Prüfstelle angefertigten Protokolle und Prüfbescheinigungen oder -zeugnisse beizufügen.
+
+C.I.4. Zu Kapitel V der Anlage zu SOLAS
+
+1. Einzelheiten der Einhaltung für Schiffe mit einer Bruttoraumzahl unter 150 BRZ
+
+1.1 Für Schiffe - ausgenommen Sportboote - mit einer Bruttoraumzahl unter 150 gelten die Regeln V/15, 17, 18, 20 bis 26 der Anlage zum SOLAS-Übereinkommen in der jeweils gültigen Fassung, es sei denn, dass deren Anwendung in einer Richtlinie nach § 6 Abs. 1 dieser Verordnung oder in einem der in Abschnitt D der Anlage zum Schiffssicherheitsgesetz aufgeführten Rechtsakte der Europäischen Gemeinschaften oder der Europäischen Union ausgeschlossen oder beschränkt wird. Regel V/19 gilt uneingeschränkt.
+
+1.2 Für Sportboote mit einer Bruttoraumzahl unter 150 gilt:
+
+Auf große Sportboote im Sinne des § 2 Nr. 2 der See-Sportbootverordnung vom 29. August 2002 (BGBl. I S. 3457) ist Regel V/18 nur anzuwenden, soweit ihre Anwendung in dieser Verordnung oder in einem der in Abschnitt D der Anlage zum Schiffssicherheitsgesetz aufgeführten Rechtsakte der Europäischen Gemeinschaften oder der Europäischen Union vorgesehen ist.
+
+Für kleine Sportboote im Sinne des § 2 Nr. 3 der See-Sportbootverordnung gilt dies für die Anwendung der Regeln V/17, 18 und 19.
+
+2. Anforderungen an die Navigationsausrüstung von Sportbooten
+
+Auf großen Sportbooten im Sinne des § 2 Absatz 1 Nummer 3 der See-Sportbootverordnung mit einer Bruttoraumzahl unter 150, die nicht gewerbsmäßig für Sport- oder Erholungszwecke im Sinne des § 2 Absatz 1 Nummer 2 der See-Sportbootverordnung genutzt werden, ist für die mitgeführte Navigationsausrüstung nach den Nummern 2.1.1, 2.1.4, 2.1.5 und 2.1.7 der Regel V/19 der Anlage zum SOLAS-Übereinkommen die Regel V/18 anzuwenden. Die Navigationsausrüstung nach Nummer 2.1.1 muss mindestens den Anforderungen an einen ordnungsgemäß kompensierten Kompass genügen, der nach dem Internationalen Rettungsmittel-(LSA)-Code (BAnz. Nr. 118a vom 1. Juli 1998) für Rettungs- und Bereitschaftsboote geeignet ist. Ist ein Sportboot mit einem Gerät des weltweiten Automatischen Schiffsidentifizierungssystems (AIS) ausgerüstet, obwohl es nicht der Ausrüstungspflicht nach Regel V/19 Abs. 2.4 der Anlage zum SOLAS-Übereinkommen unterliegt, muss das Gerät auf der Grundlage eines Konformitätsbewertungsverfahrens nach Maßgabe der Richtlinie 2009/45/EG des Europäischen Parlaments und des Rates vom 6. Mai 2009 über Sicherheitsvorschriften und -normen für Fahrgastschiffe (ABl. L 161 vom 25.6.2009, S. 1) zugelassen sein oder über eine Zulassung des Bundesamtes für Seeschifffahrt und Hydrographie verfügen. Entsprechende Zulassungsvoraussetzungen werden vom Bundesamt für Seeschifffahrt und Hydrographie erlassen und im Verkehrsblatt bekannt gemacht.
+
+3. Amtliche nautische Veröffentlichungen
+
+(Regel 2 Abs. 2, Regel 19 Abs. 2.1.4, Regel 27)
+
+Bei Schiffen, die nicht Sportboote im Sinne der Sportbootführerscheinverordnung-See sind, müssen hinsichtlich der Seekarten, Seebücher und anderen nautischen Veröffentlichungen jeweils die neuesten amtlichen Ausgaben des Bundesamtes für Seeschifffahrt und Hydrographie in digitaler oder gedruckter Form oder eine entsprechende Ausgabe eines hydrographischen Dienstes eines anderen Staates oder der Internationalen Seeschifffahrts-Organisation mitgeführt werden. Neueste Ausgaben der amtlichen Seekarten des Bundesamtes für Seeschifffahrt und Hydrographie sind die in dem in den Nachrichten für Seefahrer veröffentlichten Verzeichnis des Bundesamtes für Seeschifffahrt und Hydrographie aufgeführten digitalen und gedruckten Seekarten, für die in den Nachrichten für Seefahrer Berichtigungen veröffentlicht werden oder ein amtlicher digitaler Berichtigungsdienst besteht und die in dem Zeitpunkt, in dem sie in Verkehr gebracht werden, mittels eines Aufdrucks oder einer elektronischen Signatur als auf den neuesten Stand berichtigt ausgewiesen sind. Amtliche Seebücher des Bundesamtes für Seeschifffahrt und Hydrographie sind die in dem Verzeichnis des Bundesamtes für Seeschifffahrt und Hydrographie aufgeführten gedruckten und digitalen Bücher, für die in den Nachrichten für Seefahrer Berichtigungen veröffentlicht werden oder ein amtlicher digitaler Berichtigungsdienst besteht, wie Seehandbücher mit den Bestandteilen Revierfunkdienst und Naturverhältnisse, Leuchtfeuerverzeichnisse, das Handbuch Nautischer Funkdienst, die Gezeitentafeln, das Handbuch für Brücke und Kartenhaus, die IMO-Standardredewendungen, das International Aeronautical and Maritime Search and Rescue Manual (IAMSAR-Manual), Volume III, der Vessel Traffic Services Guide, das Handbuch Seeschifffahrtsstraßen-Ordnung und ferner sonstige vom Bundesministerium für Digitales und Verkehr als solche bestimmte Bücher.
+
+4. Magnet-Regelkompasse und Magnet-Steuerkompasse
+
+Fest an Bord von Schiffen, die die Bundesflagge führen, aufgestellte Magnet-Regelkompasse und Magnet-Steuerkompasse müssen vor Inbetriebnahme sowie danach mindestens alle zwei Jahre so reguliert werden, dass die größte Abweichung der technischen Norm G.1 im Anhang G der DIN ISO 25862:2021-01 entspricht; der Nachweis der Regulierung ist in Form einer Deviationstabelle an Bord mitzuführen. Der Schiffsführer hat regelmäßig die Deviation zu kontrollieren und die Eintragung über die Kontrollergebnisse der vergangenen zwölf Monate mitzuführen
+
+C.I.5. Zu Kapitel VI der Anlage zu SOLAS
+
+Güter in Containern, Landfahrzeugen und Ladungseinheiten dürfen zur Beförderung auf Seeschiffen im Geltungsbereich dieser Verordnung nur übergeben werden, wenn den Beförderungspapieren eine Ladungsbescheinigung beigefügt ist, in der neben den richtigen und vollständigen Angaben über Art, Gewicht und Eigenschaften der Ladung gemäß Regel 2 bescheinigt wird, daß die Ladung entsprechend den IMO/ILO/UN ECE-Richtlinie für das Packen von Beförderungseinheiten "(CTUs) (CTU-Packrichtlinien) (VkBl. 1999 S. 164 und Anlagenband B 8087) gepackt und gesichert ist, und wenn die Ladungsbescheinigung dem Schiffsführer vor dem Auslaufen übergeben worden ist.
+
+C.I.6. (Zu Kapitel IX der Anlage zu SOLAS)
+
+1. Internationale Richtlinien für die Verwaltung
+
+Die Verwaltung legt bei ihrer Tätigkeit im Sinne des Kapitels IX die durch Entschl. A.1071(28) der IMO beschlossenen Richtlinien (VkBl. 2014 S. 468) zugrunde.
+
+2. Durchführung der Prüfungen (Audits)
+
+2.1 Der Antragsteller kann eine Organisation, die nach der in Abschnitt D Nr. 7 der Anlage zum Schiffssicherheitsgesetz genannten Richtlinie 2009/15/EG in Verbindung mit Verordnung (EG) Nr. 391/2009 anerkannt ist, mit der Durchführung der vorgeschriebenen Prüfungen beauftragen, wenn zwischen ihr und der Verwaltung ein Auftragsverhältnis geregelt ist. Die Organisation führt diese Prüfung nach Unterrichtung der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation eigenständig und in eigener Verantwortung durch.
+
+2.2 Die Prüfungen für die in Kapitel IX Regel 2.1 der Anlage zum SOLAS-Übereinkommen und Artikel 3 der Verordnung (EG) Nr. 336/2006 des Rates vom 15. Februar 2006 über Maßnahmen zur Organisation eines sicheren Schiffsbetriebs innerhalb der Gemeinschaft und zur Aufhebung der Verordnung (EG) Nr. 3051/95 des Rates (ABl. EU Nr. L 64 S. 1) genannten Schiffe sowie der dazugehörigen Unternehmen werden in Absprache mit der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation, die sich an ihnen beteiligen kann, durchgeführt.
+
+3. Auftragsverhältnis mit der Berufsgenossenschaft für Transport und Verkehrswirtschaft
+
+3.1 Auf das Auftragsverhältnis sind die Vorschriften der in Nummer 2.1 genannten Richtlinie und des Teils B der Anlage 2 über Auftragsverhältnisse bei der Schiffsbesichtigung entsprechend anzuwenden.
+
+3.2 Um das Auftragsverhältnis mit der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation zu regeln, muß die anerkannte Organisation auch folgende Sicherheitsvoraussetzungen erfüllen:
+
+a) Sie entspricht den Richtlinien der Entschl. A.913(22) der IMO in der jeweils geltenden Fassung.
+
+b) Sie unterhält im Gebiet der Bundesrepublik Deutschland eine örtliche Vertretung.
+
+4. Besondere Anforderungen an Unternehmen, die Ro-Ro-Fahrgastschiffe oder Fahrgast-Hochgeschwindigkeitsfahrzeuge betreiben
+
+Die Anforderungen nach Kapitel IX der Anlage zu SOLAS umfassen auch die Anforderungen, denen die Unternehmen im Anwendungsbereich der Richtlinie (EU) 2017/2110 des Europäischen Parlaments und des Rates vom 15. November 2017 über ein System von Überprüfungen im Hinblick auf den sicheren Betrieb von Ro-Ro-Fahrgastschiffen und Fahrgast-Hochgeschwindigkeitsfahrzeugen im Linienverkehr und zur Änderung der Richtlinie 2009/16/EG sowie zur Aufhebung der Richtlinie 1999/35/EG des Rates (ABl. L 315 vom 30.11.2017, S. 61) in ihrer jeweiligen Fassung im Rahmen der Überprüfungen und Besichtigungen seitens des Aufnahmestaats auf Grund dieser Richtlinie zu genügen haben.
+
+C.I.7. (Zu Kapitel XI-1 der Anlage zu SOLAS)
+
+Schiffsidentifikationsnummer
+
+(Regel XI-1.3) Das Schiff erhält die Schiffsidentifikationsnummer im Zusammenhang mit der vom Bundesamt für Seeschiffahrt und Hydrographie vorgenommenen Erteilung der Vermessungsbescheinigungen.
+
+C.II. Internationales Freibord-Übereinkommen von 1966
+
+Schiffe mit frühem Baujahr
+
+Vorhandene Schiffe im Sinne des Artikels 2 Nr. 7 des Internationalen Freibordübereinkommens von 1966 (BGBl. 1969 II S. 249; 1977 II S. 164; 1994 II S. 2457 sowie Anlageband zum BGBl. Teil II Nr. 44 vom 27. September 1994, S. 2) müssen, wenn sie die Anforderungen für neue Schiffe nicht voll erfüllen, den entsprechenden geringeren Anforderungen für neue Schiffe in der Auslandsfahrt nach Anhang I der Verordnung über den Freibord der Kauffahrteischiffe in der im Bundesgesetzblatt Teil III, Gliederungsnummer 9512-1, veröffentlichten bereinigten Fassung genügen. Bei größeren Umbauten, Instandsetzungen, Erneuerungen und Ergänzungen sind die Regeln der Anlage I des Übereinkommens von 1966 für das ganze Schiff zu erfüllen.
+
+C.III. Kapitel VIII ("Wachdienst") der Anlage zum STCW-Übereinkommen
+
+Durchführung von Erprobungen
+
+Die Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation kann auf Antrag im Einzelfall Erprobungen im Sinne der Regel I/13 der Anlage zum STCW-Übereinkommen zulassen und nach positivem Abschluß der Erprobung die zum Betrieb erforderlichen Genehmigungen erteilen.
+
+D. Besondere Anforderungen für den Betrieb von Schiffen unter ausländischer Flagge
+
+D.I. Anforderungen in Bezug auf Schiffe, die in einem deutschen Schiffsregister eingetragen sind
+
+1. Allgemein anerkannte internationale Vorschriften
+
+Der Eigentümer eines in einem deutschen Schiffsregister eingetragenen Kauffahrteischiffes, der Deutscher mit Wohnsitz im Geltungsbereich des Grundgesetzes im Sinne des § 1 des Flaggenrechtsgesetzes ist, darf dieses Schiff in der Seefahrt unter ausländischer Flagge nur betreiben, wenn
+
+a) der Flaggenstaat Vertragspartei der in Abschnitt A Ziffer I bis III und VI der Anlage zum Schiffssicherheitsgesetz in der jeweils geltenden Fassung aufgeführten im Völkerrecht allgemein anerkannten internationalen Übereinkommen ist und
+
+b) das Schiff mit Wirkung mindestens für den Zeitraum dieses Betriebes von einer Klassifikationsgesellschaft besichtigt wird, die nach Maßgabe der Verordnung (EG) Nr. 391/2009 in der jeweils geltenden Fassung anerkannt ist.
+
+2. Allgemein anerkannte internationale Verfahren der Seesicherheit
+
+Der Eigentümer eines in der Seefahrt unter ausländischer Flagge betriebenen Schiffes, das im deutschen Schiffsregister eingetragen ist, stellt sicher, dass der Bundesstelle für Seeunfalluntersuchung schaden- oder gefahrverursachende Vorkommnisse, die das Schiff betreffen, unverzüglich in gleichem Umfang und in gleicher Weise gemeldet werden, wie dies nach § 7 der Verordnung über die Sicherung der Seefahrt vom 27. Juli 1993 (BGBl. I S. 1417) in der jeweils geltenden Fassung für Schiffe unter der Bundesflagge vorgesehen ist.
+
+D.II. Anforderungen in Bezug auf bestimmte im Linienverkehr betriebene Ro-Ro-Fahrgastschiffe und Fahrgast-Hochgeschwindigkeitsfahrzeuge
+
+Für den Betrieb von Ro-Ro-Fahrgastschiffen und Fahrgast-Hochgeschwindigkeitsfahrzeugen, die im Linienverkehr von oder nach einem deutschen Hafen unter ausländischer Flagge eingesetzt werden,
+
+a) muss der Betreiber gegenüber der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation unwiderruflich seine Einwilligung erklären, dass alle Mitgliedstaaten der Europäischen Union, die nach dem Gemeinschaftsrecht ein begründetes Interesse hieran haben, die Untersuchung eines Unfalls oder Vorkommnisses auf See gemäß dem IMO-Code für die Untersuchung von Unfällen und Vorkommnissen auf See leiten, an dieser in vollem Umfang teilnehmen oder hierbei mitarbeiten können und dass ihnen Zugang zu den aus dem Schiffsdatenschreiber ihrer an diesem Unfall oder Vorkommnis beteiligten Fahrgastschiffe oder Fahrzeuge gewonnenen Daten gewährt wird;
+
+b) muss der Eigentümer die Anforderungen der Textziffer D.I.2 entsprechend einhalten.
+
+E. Verweisung auf technische Regelwerke
+
+Soweit in oder auf Grund dieser Verordnung auf DIN-Normen Bezug genommen wird, sind diese im Beuth-Verlag GmbH, 10722 Berlin, erschienen. Sie sind beim Deutschen Patentamt archivmäßig gesichert niedergelegt.
+
+D.III. (weggefallen)
+
+### Anlage 1a — (zu den §§ 6 und 6a) Schiffsbezogener Sicherheitsstandard in den übrigen Fällen
+
+(Fundstelle: BGBl. I 2018, 244 - 334; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 1 Anwendungsbereich
 
@@ -314,9 +701,21 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 1.2 Soweit nicht die Bestimmungen des Anhangs der Richtlinie 2009/45/EG anzuwenden sind, gilt dieser Teil ferner für vorhandene Schiffe der Klassen C und D nach Artikel 6 Absatz 3 Buchstabe c der Richtlinie 2009/45/EG.
 
-1.3 Dieser Teil gilt nicht für a)Schiffe der Bundeswehr und der Deutschen Gesellschaft zur Rettung Schiffbrüchiger;b)Binnenschiffe, mit einer technischen Zulassung für Wasserstraßen der Zonen 1 und 2 nach Anhang 1 der Binnenschiffsuntersuchungsordnung vom 6. Dezember 2008 (BGBl. I S. 2450) in der jeweils geltenden Fassung im Verkehr auf diesen Wasserstraßen;c)Sportboote, sofern sie aa)nicht über eine Besatzung verfügen oder verfügen sollen undbb)zu gewerbsmäßigen Zwecken mehr als zwölf Fahrgäste befördern. Schiffe der Bundeswehr und der Deutschen Gesellschaft zur Rettung Schiffbrüchiger; Binnenschiffe, mit einer technischen Zulassung für Wasserstraßen der Zonen 1 und 2 nach Anhang 1 der Binnenschiffsuntersuchungsordnung vom 6. Dezember 2008 (BGBl. I S. 2450) in der jeweils geltenden Fassung im Verkehr auf diesen Wasserstraßen; Sportboote, sofern sie aa)nicht über eine Besatzung verfügen oder verfügen sollen undbb)zu gewerbsmäßigen Zwecken mehr als zwölf Fahrgäste befördern. nicht über eine Besatzung verfügen oder verfügen sollen und zu gewerbsmäßigen Zwecken mehr als zwölf Fahrgäste befördern.
+1.3 Dieser Teil gilt nicht für
 
-2 Begriffsbestimmungen Im Sinne dieses Teils ist
+a) Schiffe der Bundeswehr und der Deutschen Gesellschaft zur Rettung Schiffbrüchiger;
+
+b) Binnenschiffe, mit einer technischen Zulassung für Wasserstraßen der Zonen 1 und 2 nach Anhang 1 der Binnenschiffsuntersuchungsordnung vom 6. Dezember 2008 (BGBl. I S. 2450) in der jeweils geltenden Fassung im Verkehr auf diesen Wasserstraßen;
+
+c) Sportboote, sofern sie
+
+aa) nicht über eine Besatzung verfügen oder verfügen sollen und
+
+bb) zu gewerbsmäßigen Zwecken mehr als zwölf Fahrgäste befördern.
+
+2 Begriffsbestimmungen
+
+Im Sinne dieses Teils ist
 
 2.1 Fahrgastschiff: ein Schiff, das mehr als 12 Fahrgäste befördert oder das für die Beförderung von mehr als 12 Fahrgästen zugelassen ist;
 
@@ -324,7 +723,11 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 2.3 Vorhandenes Fahrgastschiff: ein Schiff, das kein neues Schiff ist;
 
-2.4 Fahrgast: jede Person mit Ausnahme a)des Kapitäns und der Mitglieder der Schiffsbesatzung oder anderer Personen, die in irgendeiner Eigenschaft an Bord eines Schiffes für dessen Belange angestellt, beschäftigt oder sonst tätig sind, undb)von Kindern unter einem Jahr; des Kapitäns und der Mitglieder der Schiffsbesatzung oder anderer Personen, die in irgendeiner Eigenschaft an Bord eines Schiffes für dessen Belange angestellt, beschäftigt oder sonst tätig sind, und von Kindern unter einem Jahr;
+2.4 Fahrgast: jede Person mit Ausnahme
+
+a) des Kapitäns und der Mitglieder der Schiffsbesatzung oder anderer Personen, die in irgendeiner Eigenschaft an Bord eines Schiffes für dessen Belange angestellt, beschäftigt oder sonst tätig sind, und
+
+b) von Kindern unter einem Jahr;
 
 2.5 Inlandfahrt: eine Fahrt in Seegebieten von einem deutschen Hafen zu demselben oder einem anderen deutschen Hafen;
 
@@ -344,7 +747,21 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 2.13 Sommermonate: die Zeit vom 1. April bis 31. Oktober;
 
-2.14 Wattfahrt: die Inlandfahrt auf den Watten der Nordsee, auf denen hoher Seegang ausgeschlossen ist; sie umfasst folgende Gebiete: a)die Ems bis Borkum,b)das Wattenmeer zwischen dem ostfriesischen Festland von Knock bis Schillighörn und den ostfriesischen Inseln,c)die Jade bis zur Verbindungslinie Minsener Oog–Langwarden,d)die Meldorfer Bucht und das Gebiet zwischen Büsum, Blauortsand, Tertiussand, Trischen und dem Hohen Ufer von Dieksand,e)das Wattenmeer von St. Peter-Ording nach Friedrichskoog mit der Verbindungslinie Leuchtfeuer St. Peter-Ording und dem Blauortsand als seewärtige Begrenzung,f)das Wattenmeer zwischen der Westküste Schleswig-Holsteins von Westerhever Sand bis zum Hindenburgdamm und den vorgelagerten Inseln,g)das Wattenmeer zwischen dem Festland vom Hindenburgdamm bis zur dänischen Grenze; die Ems bis Borkum, das Wattenmeer zwischen dem ostfriesischen Festland von Knock bis Schillighörn und den ostfriesischen Inseln, die Jade bis zur Verbindungslinie Minsener Oog–Langwarden, die Meldorfer Bucht und das Gebiet zwischen Büsum, Blauortsand, Tertiussand, Trischen und dem Hohen Ufer von Dieksand, das Wattenmeer von St. Peter-Ording nach Friedrichskoog mit der Verbindungslinie Leuchtfeuer St. Peter-Ording und dem Blauortsand als seewärtige Begrenzung, das Wattenmeer zwischen der Westküste Schleswig-Holsteins von Westerhever Sand bis zum Hindenburgdamm und den vorgelagerten Inseln, das Wattenmeer zwischen dem Festland vom Hindenburgdamm bis zur dänischen Grenze;
+2.14 Wattfahrt: die Inlandfahrt auf den Watten der Nordsee, auf denen hoher Seegang ausgeschlossen ist; sie umfasst folgende Gebiete:
+
+a) die Ems bis Borkum,
+
+b) das Wattenmeer zwischen dem ostfriesischen Festland von Knock bis Schillighörn und den ostfriesischen Inseln,
+
+c) die Jade bis zur Verbindungslinie Minsener Oog–Langwarden,
+
+d) die Meldorfer Bucht und das Gebiet zwischen Büsum, Blauortsand, Tertiussand, Trischen und dem Hohen Ufer von Dieksand,
+
+e) das Wattenmeer von St. Peter-Ording nach Friedrichskoog mit der Verbindungslinie Leuchtfeuer St. Peter-Ording und dem Blauortsand als seewärtige Begrenzung,
+
+f) das Wattenmeer zwischen der Westküste Schleswig-Holsteins von Westerhever Sand bis zum Hindenburgdamm und den vorgelagerten Inseln,
+
+g) das Wattenmeer zwischen dem Festland vom Hindenburgdamm bis zur dänischen Grenze;
 
 2.15 Berufsgenossenschaft: die Dienststelle Schiffssicherheit bei der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation.
 
@@ -360,7 +777,17 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 4.1 Die Berufsgenossenschaft erteilt ein Sicherheitszeugnis für Fahrgastschiffe, wenn eine Besichtigung die Übereinstimmung mit den anwendbaren Vorschriften dieses Teils ergeben hat. Das Zeugnis muss an Bord der Schiffe mitgeführt werden.
 
-4.2 Für die zu erteilenden Schiffssicherheitszeugnisse gelten folgende Anforderungen: a)das Fahrgastschiff muss nach Maßgabe des Artikels 12 der Richtlinie 2009/45/EG besichtigt werden;b)das Zeugnis trägt die Bezeichnung „Sicherheitszeugnis für Fahrgastschiffe“;c)das Zeugnis muss den Anforderungen nach Artikel 13 der Richtlinie 2009/45/EG entsprechen;d)im Falle eines Bäderbootes wird das Zeugnis nur für die Sommermonate ausgestellt;e)im Falle eines Bäderbootes oder eines Sportanglerfahrzeuges kann das Zeugnis nicht erneuert werden, wenn seit dem Ablauf der Gültigkeit des letzten Zeugnisses mehr als ein Jahr vergangen ist. das Fahrgastschiff muss nach Maßgabe des Artikels 12 der Richtlinie 2009/45/EG besichtigt werden; das Zeugnis trägt die Bezeichnung „Sicherheitszeugnis für Fahrgastschiffe“; das Zeugnis muss den Anforderungen nach Artikel 13 der Richtlinie 2009/45/EG entsprechen; im Falle eines Bäderbootes wird das Zeugnis nur für die Sommermonate ausgestellt; im Falle eines Bäderbootes oder eines Sportanglerfahrzeuges kann das Zeugnis nicht erneuert werden, wenn seit dem Ablauf der Gültigkeit des letzten Zeugnisses mehr als ein Jahr vergangen ist.
+4.2 Für die zu erteilenden Schiffssicherheitszeugnisse gelten folgende Anforderungen:
+
+a) das Fahrgastschiff muss nach Maßgabe des Artikels 12 der Richtlinie 2009/45/EG besichtigt werden;
+
+b) das Zeugnis trägt die Bezeichnung „Sicherheitszeugnis für Fahrgastschiffe“;
+
+c) das Zeugnis muss den Anforderungen nach Artikel 13 der Richtlinie 2009/45/EG entsprechen;
+
+d) im Falle eines Bäderbootes wird das Zeugnis nur für die Sommermonate ausgestellt;
+
+e) im Falle eines Bäderbootes oder eines Sportanglerfahrzeuges kann das Zeugnis nicht erneuert werden, wenn seit dem Ablauf der Gültigkeit des letzten Zeugnisses mehr als ein Jahr vergangen ist.
 
 5 Fahrterlaubnis in besonderen Fällen
 
@@ -376,7 +803,19 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 6.3 Bäderboote und Sportanglerfahrzeuge dürfen nur zwischen Sonnenaufgang und Sonnenuntergang, in jedem Fall aber zwischen 8 und 17 Uhr, fahren.
 
-6.4 Bäderboote und Sportanglerfahrzeuge dürfen die Fahrt nicht antreten a)bei Sturm (8 Beaufort oder mehr) oder Sturmwarnung,b)bei auflandigem Starkwind (6 und 7 Beaufort) oderc)bei Nebel mit einer Sichtweite aa)von weniger als 500 m oderbb)zwischen 500 und 1 000 m, wenn kein auf der Grundlage der Richtlinie 2014/90/EU des Europäischen Parlaments und des Rates vom 23. Juli 2014 über Schiffsausrüstung und zur Aufhebung der Richtlinie 96/98/EG des Rates (ABl. L 257 vom 28.8.2014, S. 146) in der jeweils geltenden Fassung, zugelassenes und einwandfrei arbeitendes Radargerät vorhanden oder außer dem Schiffsführer keine weitere fachkundige Person zur Bedienung des Radargerätes an Bord ist.Bei ablandigem Starkwind darf der Bereich der windgeschützten Küste nicht verlassen werden. Bäderboote und Sportanglerfahrzeuge, die sich außerhalb der windgeschützten Küste aufhalten, müssen bei aufkommendem Starkwind oder bei Sturm- oder Starkwindwarnungen unverzüglich Landschutz aufsuchen, bei aufkommendem Sturm muss unverzüglich der nächste Hafen angelaufen werden. bei Sturm (8 Beaufort oder mehr) oder Sturmwarnung, bei auflandigem Starkwind (6 und 7 Beaufort) oder bei Nebel mit einer Sichtweite aa)von weniger als 500 m oderbb)zwischen 500 und 1 000 m, wenn kein auf der Grundlage der Richtlinie 2014/90/EU des Europäischen Parlaments und des Rates vom 23. Juli 2014 über Schiffsausrüstung und zur Aufhebung der Richtlinie 96/98/EG des Rates (ABl. L 257 vom 28.8.2014, S. 146) in der jeweils geltenden Fassung, zugelassenes und einwandfrei arbeitendes Radargerät vorhanden oder außer dem Schiffsführer keine weitere fachkundige Person zur Bedienung des Radargerätes an Bord ist. von weniger als 500 m oder zwischen 500 und 1 000 m, wenn kein auf der Grundlage der Richtlinie 2014/90/EU des Europäischen Parlaments und des Rates vom 23. Juli 2014 über Schiffsausrüstung und zur Aufhebung der Richtlinie 96/98/EG des Rates (ABl. L 257 vom 28.8.2014, S. 146) in der jeweils geltenden Fassung, zugelassenes und einwandfrei arbeitendes Radargerät vorhanden oder außer dem Schiffsführer keine weitere fachkundige Person zur Bedienung des Radargerätes an Bord ist.
+6.4 Bäderboote und Sportanglerfahrzeuge dürfen die Fahrt nicht antreten
+
+a) bei Sturm (8 Beaufort oder mehr) oder Sturmwarnung,
+
+b) bei auflandigem Starkwind (6 und 7 Beaufort) oder
+
+c) bei Nebel mit einer Sichtweite
+
+aa) von weniger als 500 m oder
+
+bb) zwischen 500 und 1 000 m, wenn kein auf der Grundlage der Richtlinie 2014/90/EU des Europäischen Parlaments und des Rates vom 23. Juli 2014 über Schiffsausrüstung und zur Aufhebung der Richtlinie 96/98/EG des Rates (ABl. L 257 vom 28.8.2014, S. 146) in der jeweils geltenden Fassung, zugelassenes und einwandfrei arbeitendes Radargerät vorhanden oder außer dem Schiffsführer keine weitere fachkundige Person zur Bedienung des Radargerätes an Bord ist.
+
+Bei ablandigem Starkwind darf der Bereich der windgeschützten Küste nicht verlassen werden. Bäderboote und Sportanglerfahrzeuge, die sich außerhalb der windgeschützten Küste aufhalten, müssen bei aufkommendem Starkwind oder bei Sturm- oder Starkwindwarnungen unverzüglich Landschutz aufsuchen, bei aufkommendem Sturm muss unverzüglich der nächste Hafen angelaufen werden.
 
 6.5 Maßgeblich für die Entscheidung des Schiffsführers eines Bäderbootes oder eines Sportanglerfahrzeuges, eine geplante Fahrt zu unterlassen oder eine schon begonnene Fahrt entsprechend den Vorschriften dieses Teils zu ändern, sind die von einem amtlichen Wetterdienst herausgegebenen Starkwind- und Sturmwarnungen.
 
@@ -394,17 +833,27 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 8.3 Für vorhandene Fahrgastschiffe der Klassen C und D und neue Fahrgastschiffe der Klassen C und D unter 24 m Länge gilt:
 
-8.3.1 Mindestfreibord Die Mindestbughöhe kann um höchstens 50 % vermindert werden, wenn die Anforderungen der Intakt- und Leckstabilität eingehalten werden.
+8.3.1 Mindestfreibord
 
-8.3.2 Lüfter Die Süllhöhe von Lüftern kann im Bereich 1 auf 760 mm und im Bereich 2 auf 450 mm reduziert werden. Auf wetterdichte Verschlüsse für Lüfter kann verzichtet werden, wenn die nachfolgenden Anforderungen erfüllt werden und sich diese Lüfter nicht in einem Frontschott oder an der Seite von Aufbauten befinden. Die Mindest-Süllhöhen für Lüfter ohne Verschluss-Einrichtungen wie Maschinenraumzu- und Ablüfter sowie Zu- und Ablüfter für Notdieselräume können auf 2500 mm im Bereich 1 und 900 mm im Bereich 2 reduziert werden.
+Die Mindestbughöhe kann um höchstens 50 % vermindert werden, wenn die Anforderungen der Intakt- und Leckstabilität eingehalten werden.
 
-8.3.3 Türen Die Süllhöhe von Türen, die zu Räumen mit zu schützenden Öffnungen in den Schiffskörper führen, kann im Bereich 1 auf 380 mm und im Bereich 2 auf 100 mm reduziert werden.
+8.3.2 Lüfter
 
-8.3.4 Fenster Im Bereich des ersten Aufbaudecks können anstelle von Bullaugen im Sinne der Regel 23 Absatz 2 der Anlage 1 zum Freibord-Übereinkommen Fenster nach Maßgabe der Regel 23 Absatz 3 der Anlage 1 zum Freibord-Übereinkommen zugelassen werden, wenn für jedes dieser Fenster jeweils eine Seeschlagblende mit Befestigungsmaterial in der direkten Umgebung der Fenster vorgesehen ist. Sofern die Fenster aus Sicherheitsverbundglas bestehen, dessen Festigkeitswert der umgebenden Schiffsstruktur entspricht, kann auf Seeschlagblenden verzichtet werden. Fahrzeuge, deren Aufbauten oder Deckshäuser in die Pantokarenen eingerechnet sind, müssen auch in diesem Bereich wirksam wetterdicht verschlossen sein.
+Die Süllhöhe von Lüftern kann im Bereich 1 auf 760 mm und im Bereich 2 auf 450 mm reduziert werden. Auf wetterdichte Verschlüsse für Lüfter kann verzichtet werden, wenn die nachfolgenden Anforderungen erfüllt werden und sich diese Lüfter nicht in einem Frontschott oder an der Seite von Aufbauten befinden. Die Mindest-Süllhöhen für Lüfter ohne Verschluss-Einrichtungen wie Maschinenraumzu- und Ablüfter sowie Zu- und Ablüfter für Notdieselräume können auf 2500 mm im Bereich 1 und 900 mm im Bereich 2 reduziert werden.
+
+8.3.3 Türen
+
+Die Süllhöhe von Türen, die zu Räumen mit zu schützenden Öffnungen in den Schiffskörper führen, kann im Bereich 1 auf 380 mm und im Bereich 2 auf 100 mm reduziert werden.
+
+8.3.4 Fenster
+
+Im Bereich des ersten Aufbaudecks können anstelle von Bullaugen im Sinne der Regel 23 Absatz 2 der Anlage 1 zum Freibord-Übereinkommen Fenster nach Maßgabe der Regel 23 Absatz 3 der Anlage 1 zum Freibord-Übereinkommen zugelassen werden, wenn für jedes dieser Fenster jeweils eine Seeschlagblende mit Befestigungsmaterial in der direkten Umgebung der Fenster vorgesehen ist. Sofern die Fenster aus Sicherheitsverbundglas bestehen, dessen Festigkeitswert der umgebenden Schiffsstruktur entspricht, kann auf Seeschlagblenden verzichtet werden. Fahrzeuge, deren Aufbauten oder Deckshäuser in die Pantokarenen eingerechnet sind, müssen auch in diesem Bereich wirksam wetterdicht verschlossen sein.
 
 8.3.5 Fahrzeuge mit virtuellem Schottendeck und versenktem Salon dürfen ausschließlich in der Wattfahrt eingesetzt werden. Ein virtuelles Schottendeck ist ein gedachtes, aber nicht vorhandenes Deck, welches bei der Leckrechnung an Stelle eines tatsächlich vorhandenen Schottendecks angenommen und berücksichtigt wird. Ein versenkter Salon ist ein Fahrgastraum, der bei Fahrgastschiffen mit virtuellem Schottendeck im Bereich des tatsächlich fehlenden wasserdichten Decks angeordnet ist und bei dem sich die Begrenzung (Boden) des Fahrgastraums unterhalb sowie die obere Begrenzung (Decke) des Fahrgastraums oberhalb des virtuellen Schottendecks befindet.
 
-8.3.6 Wasserpforten Der Wasserpfortenquerschnitt nach Regel 24 der Anlage 1 zum Freibord-Übereinkommen kann um höchstens 50 % vermindert werden.
+8.3.6 Wasserpforten
+
+Der Wasserpfortenquerschnitt nach Regel 24 der Anlage 1 zum Freibord-Übereinkommen kann um höchstens 50 % vermindert werden.
 
 8.4 Für Sportanglerfahrzeuge und Bäderboote kann die Berufsgenossenschaft weitergehende Ausnahmen zulassen.
 
@@ -438,17 +887,37 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 10 Maschinen und elektrische Anlagen
 
-10.1 Verbindung zwischen Kommandobrücke und Maschinenraum Für die Übermittlung von Maschinenkommandos von der Brücke zu der Stelle im Maschinenraum, von der aus die Drehzahl und die Schubrichtung der Propeller gesteuert werden, muss mindestens ein Telegraph oder eine Kommunikationsanlage vorhanden sein. Die Kommunikationsanlage kann aus einem gespeisten Telefon oder einem Drahtlos-Telefon mit fest montierter Ladestation bestehen.
+10.1 Verbindung zwischen Kommandobrücke und Maschinenraum
 
-10.2 Ruderanlage Fahrgastschiffe müssen mit einer Hauptruderanlage und einer Hilfsruderanlage ausgerüstet sein, wobei die Hilfsruderanlage unabhängig vom Ruderschaftdurchmesser einen handhydraulischen Antrieb haben kann.
+Für die Übermittlung von Maschinenkommandos von der Brücke zu der Stelle im Maschinenraum, von der aus die Drehzahl und die Schubrichtung der Propeller gesteuert werden, muss mindestens ein Telegraph oder eine Kommunikationsanlage vorhanden sein. Die Kommunikationsanlage kann aus einem gespeisten Telefon oder einem Drahtlos-Telefon mit fest montierter Ladestation bestehen.
 
-10.3 Hauptstromquellen Auf jedem Fahrgastschiff müssen zur Aufrechterhaltung der elektrischen Energieversorgung des Antriebes und der notwendigen Hilfseinrichtungen mindestens zwei Hauptgeneratoren vorhanden sein, wobei einer der Generatoren auch ein Wellengenerator oder eine am Antriebsmotor angehängte Lichtmaschine sein kann.
+10.2 Ruderanlage
 
-10.4 Notstromquellen Sofern die Notstromquelle eine Akkumulatorenbatterie ist, muss ein Betrieb aller Notverbraucher einschließlich der Notbeleuchtung von mindestens 6 Stunden sichergestellt sein.
+Fahrgastschiffe müssen mit einer Hauptruderanlage und einer Hilfsruderanlage ausgerüstet sein, wobei die Hilfsruderanlage unabhängig vom Ruderschaftdurchmesser einen handhydraulischen Antrieb haben kann.
 
-11 Brandschutz Für vorhandene Fahrgastschiffe der Klassen C und D, die ausschließlich Tagesfahrten durchführen, kann die Nachrüstung einer Feuerlöschanlage für Unterkunfts- und Wirtschaftsräume, Treppenschächte und Gänge in erleichterter Form durch eine nicht selbsttätig auslösende Anlage oder mobile Brandbekämpfungseinheiten, die strategisch günstig in Brandabschnitten platziert werden und aktiv durch die Besatzungen zum Einsatz kommen können, vorgenommen werden. Feuerlöschanlagen sind so auszulegen, dass eine gleichwertige Sicherheit gegenüber dem festen Einbau einer Sprinkleranlage erfüllt wird.
+10.3 Hauptstromquellen
 
-12 Zeugnismuster Die Muster des Sicherheitszeugnisses für Fahrgastschiffe und der Fahrterlaubnis in besonderen Fällen werden nach dieser Verordnung im Verkehrsblatt bekannt gemacht.
+Auf jedem Fahrgastschiff müssen zur Aufrechterhaltung der elektrischen Energieversorgung des Antriebes und der notwendigen Hilfseinrichtungen mindestens zwei Hauptgeneratoren vorhanden sein, wobei einer der Generatoren auch ein Wellengenerator oder eine am Antriebsmotor angehängte Lichtmaschine sein kann.
+
+10.4 Notstromquellen
+
+Sofern die Notstromquelle eine Akkumulatorenbatterie ist, muss ein Betrieb aller Notverbraucher einschließlich der Notbeleuchtung von mindestens 6 Stunden sichergestellt sein.
+
+11 Brandschutz
+
+Für vorhandene Fahrgastschiffe der Klassen C und D, die ausschließlich Tagesfahrten durchführen, kann die Nachrüstung einer Feuerlöschanlage für Unterkunfts- und Wirtschaftsräume, Treppenschächte und Gänge in erleichterter Form durch eine nicht selbsttätig auslösende Anlage oder mobile Brandbekämpfungseinheiten, die strategisch günstig in Brandabschnitten platziert werden und aktiv durch die Besatzungen zum Einsatz kommen können, vorgenommen werden. Feuerlöschanlagen sind so auszulegen, dass eine gleichwertige Sicherheit gegenüber dem festen Einbau einer Sprinkleranlage erfüllt wird.
+
+12 Zeugnismuster
+
+Die Muster des Sicherheitszeugnisses für Fahrgastschiffe und der Fahrterlaubnis in besonderen Fällen werden nach dieser Verordnung im Verkehrsblatt bekannt gemacht.
+
+Teil 1a
+
+Sicherheitsanforderungen für den Bau, die Ausrüstung und den Betrieb von Fahrgastschiffen im Hafengebiet der Insel Helgoland
+
+Kapitel 1
+
+Allgemeine Bestimmungen
 
 1 Anwendungsbereich
 
@@ -462,7 +931,11 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 2.1.1 Fahrgastschiff: ein Schiff, das mehr als 12 Fahrgäste befördert oder das für die Beförderung von mehr als 12 Fahrgästen zugelassen ist;
 
-2.1.2 Fahrgast: jede Person mit Ausnahme a)des Kapitäns und der Mitglieder der Schiffsbesatzung oder anderer Personen, die in einer Eigenschaft an Bord eines Schiffes für dessen Belange angestellt, beschäftigt oder sonst tätig sind, undb)von Kindern unter einem Jahr; des Kapitäns und der Mitglieder der Schiffsbesatzung oder anderer Personen, die in einer Eigenschaft an Bord eines Schiffes für dessen Belange angestellt, beschäftigt oder sonst tätig sind, und von Kindern unter einem Jahr;
+2.1.2 Fahrgast: jede Person mit Ausnahme
+
+a) des Kapitäns und der Mitglieder der Schiffsbesatzung oder anderer Personen, die in einer Eigenschaft an Bord eines Schiffes für dessen Belange angestellt, beschäftigt oder sonst tätig sind, und
+
+b) von Kindern unter einem Jahr;
 
 2.1.3 Hafengebiet der Insel Helgoland: die Wasserfläche zwischen der Hauptinsel Helgoland und der Düne, nördlich begrenzt durch die Verbindungslinie zwischen den Koordinaten 54° 11,38´ N 007° 53‘ E (Helgoland Mole Nord-Ost) und 54° 11,36´ N 007° 54´ E (Dünendamm-West) und südlich begrenzt durch die Verbindungslinie zwischen den Koordinaten 54° 10,24´ N 007° 54´ E (Helgoland Südmole) und 54° 10,84´ N 007° 55´ E (Düne Mole Süd-Ost);
 
@@ -496,7 +969,11 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 3 Sicherheitsanforderungen
 
-3.1 Sofern nicht nachfolgend etwas anderes geregelt ist, gelten a)für Fahrgastschiffe die Anforderungen des Kapitels 2;b)abweichend von Buchstabe a, für Börteboote die Anforderungen des Kapitels 3. für Fahrgastschiffe die Anforderungen des Kapitels 2; abweichend von Buchstabe a, für Börteboote die Anforderungen des Kapitels 3.
+3.1 Sofern nicht nachfolgend etwas anderes geregelt ist, gelten
+
+a) für Fahrgastschiffe die Anforderungen des Kapitels 2;
+
+b) abweichend von Buchstabe a, für Börteboote die Anforderungen des Kapitels 3.
 
 3.2 Bau und Ausrüstung
 
@@ -508,9 +985,13 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 3.3 Vorgeschriebene Ausrüstung, die in einem anderen Mitgliedstaat der Europäischen Union oder der Türkei oder einem EFTA-Staat, der Vertragspartei des EWR-Abkommens ist, rechtmäßig hergestellt oder in Verkehr gebracht wurde, wird als gleichwertig anerkannt.
 
-3.4 Notfall- und Rettungskonzept Der für den Schiffsbetrieb Verantwortliche muss ein Notfall- und Rettungskonzept erstellen, in dem die potentiellen Gefahrensituationen und die geeigneten Rettungsmaßnahmen beschrieben sind. Das Notfall- und Rettungskonzept ist der Berufsgenossenschaft zur Genehmigung vorzulegen. Es soll sich an den Kriterien orientieren, die vom Bundesministerium für Digitales und Verkehr im Verkehrsblatt veröffentlicht werden.
+3.4 Notfall- und Rettungskonzept
 
-3.5 Qualitätssicherungssystem Für Fahrgastschiffe ist der Betrieb und die Instandhaltung mit Hilfe eines Qualitätssicherungssystems nach Regel 1.2.1.2 des HSC-Code zu überwachen. Das Notfall- und Rettungskonzept muss Bestandteil des Qualitätssicherungssystems sein.
+Der für den Schiffsbetrieb Verantwortliche muss ein Notfall- und Rettungskonzept erstellen, in dem die potentiellen Gefahrensituationen und die geeigneten Rettungsmaßnahmen beschrieben sind. Das Notfall- und Rettungskonzept ist der Berufsgenossenschaft zur Genehmigung vorzulegen. Es soll sich an den Kriterien orientieren, die vom Bundesministerium für Digitales und Verkehr im Verkehrsblatt veröffentlicht werden.
+
+3.5 Qualitätssicherungssystem
+
+Für Fahrgastschiffe ist der Betrieb und die Instandhaltung mit Hilfe eines Qualitätssicherungssystems nach Regel 1.2.1.2 des HSC-Code zu überwachen. Das Notfall- und Rettungskonzept muss Bestandteil des Qualitätssicherungssystems sein.
 
 4 Besichtigung und Zeugniserteilung
 
@@ -526,17 +1007,39 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 4.2 Zeugniserteilung
 
-4.2.1 Wenn die Besichtigung die Übereinstimmung mit den anwendbaren Vorschriften dieses Teils ergeben hat, erteilt die Berufsgenossenschaft: a)für Fahrgastschiffe ein Sicherheitszeugnis für Fahrgastschiffe,b)abweichend von Buchstabe a, für Börteboote ein Börtedienstzeugnis. für Fahrgastschiffe ein Sicherheitszeugnis für Fahrgastschiffe, abweichend von Buchstabe a, für Börteboote ein Börtedienstzeugnis.
+4.2.1 Wenn die Besichtigung die Übereinstimmung mit den anwendbaren Vorschriften dieses Teils ergeben hat, erteilt die Berufsgenossenschaft:
+
+a) für Fahrgastschiffe ein Sicherheitszeugnis für Fahrgastschiffe,
+
+b) abweichend von Buchstabe a, für Börteboote ein Börtedienstzeugnis.
 
 4.2.2 Die Muster eines Sicherheitszeugnisses für Fahrgastschiffe und eines Börtedienstzeugnisses nach dieser Verordnung werden im Verkehrsblatt bekannt gemacht.
 
 4.2.3 Die Berufsgenossenschaft hat die höchstzulässige Anzahl der Fahrgäste im Sicherheitszeugnis oder in dem Börtedienstzeugnis festzusetzen. Zu berücksichtigen sind dabei insbesondere die nachgewiesenen Stabilitätswerte, Flucht- und Rettungswege und die Decksflächen auf und unter Deck, die für die Unterbringung von Fahrgästen geeignet sind. Für Börteboote darf die Zahl der Fahrgäste nicht mehr als 50 betragen.
 
-4.3 Gültigkeitsdauer Das Sicherheitszeugnis für Fahrgastschiffe und das Börtedienstzeugnis werden in der Regel für die Dauer von zwei Jahren erteilt. In einem besonders gelagerten Einzelfall kann auch eine angemessene kürzere Frist bestimmt werden. Im Übrigen gilt Kapitel I Regel 14 des SOLAS-Übereinkommens entsprechend.
+4.3 Gültigkeitsdauer
 
-4.4 Vorläufige Entscheidung Über die Erteilung eines Sicherheitszeugnisses für Fahrgastschiffe oder eines Börtedienstzeugnisses kann vorläufig entschieden werden, wenn a)zur Feststellung der Voraussetzungen voraussichtlich längere Zeit erforderlich ist,b)die nach Regel 4.1 erforderlichen Besichtigungen abgeschlossen sind,c)nach dem Ergebnis dieser Besichtigungen die Voraussetzungen für die Erteilung mit hinreichender Wahrscheinlichkeit vorliegen undd)der Antragsteller die Umstände, die einer abschließenden Entscheidung entgegenstehen, nicht zu vertreten hat. zur Feststellung der Voraussetzungen voraussichtlich längere Zeit erforderlich ist, die nach Regel 4.1 erforderlichen Besichtigungen abgeschlossen sind, nach dem Ergebnis dieser Besichtigungen die Voraussetzungen für die Erteilung mit hinreichender Wahrscheinlichkeit vorliegen und der Antragsteller die Umstände, die einer abschließenden Entscheidung entgegenstehen, nicht zu vertreten hat. Die Gültigkeit eines vorläufigen Zeugnisses oder einer vorläufigen Bescheinigung nach Satz 1 darf in Abhängigkeit von der Möglichkeit, ergänzend gestellte Anforderungen zu erfüllen, fünf Monate nicht überschreiten.
+Das Sicherheitszeugnis für Fahrgastschiffe und das Börtedienstzeugnis werden in der Regel für die Dauer von zwei Jahren erteilt. In einem besonders gelagerten Einzelfall kann auch eine angemessene kürzere Frist bestimmt werden. Im Übrigen gilt Kapitel I Regel 14 des SOLAS-Übereinkommens entsprechend.
+
+4.4 Vorläufige Entscheidung
+
+Über die Erteilung eines Sicherheitszeugnisses für Fahrgastschiffe oder eines Börtedienstzeugnisses kann vorläufig entschieden werden, wenn
+
+a) zur Feststellung der Voraussetzungen voraussichtlich längere Zeit erforderlich ist,
+
+b) die nach Regel 4.1 erforderlichen Besichtigungen abgeschlossen sind,
+
+c) nach dem Ergebnis dieser Besichtigungen die Voraussetzungen für die Erteilung mit hinreichender Wahrscheinlichkeit vorliegen und
+
+d) der Antragsteller die Umstände, die einer abschließenden Entscheidung entgegenstehen, nicht zu vertreten hat.
+
+Die Gültigkeit eines vorläufigen Zeugnisses oder einer vorläufigen Bescheinigung nach Satz 1 darf in Abhängigkeit von der Möglichkeit, ergänzend gestellte Anforderungen zu erfüllen, fünf Monate nicht überschreiten.
 
 4.5 Besichtigungs- und Zeugnispflichten aus anderen Rechtsvorschriften bleiben unberührt.
+
+Kapitel 2
+
+Fahrgastschiffe
 
 1 Anwendungsbereich und grundsätzliche Sicherheitsanforderungen
 
@@ -550,9 +1053,13 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 2 Auftrieb, Stabilität und Unterteilung
 
-2.1 Allgemeines Die Regeln 2.1.6 und 2.1.7 des HSC-Code sind nicht anzuwenden.
+2.1 Allgemeines
 
-2.2 Süllhöhen und Verschlüsse Die Regeln 2.2.1.2, 2.2.2.6, 2.2.2.7 und 2.2.5 des HSC-Code sind nicht anzuwenden. Die Wetterdichtigkeit im Sinne von Regel 2.2.7 HSC-Code gilt als erfüllt, wenn die betrachteten Verschlusseinrichtungen die Anforderungen der DIN ISO 12216 erfüllen. Alle Öffnungen sind in einem Verschlussplan zu dokumentieren.
+Die Regeln 2.1.6 und 2.1.7 des HSC-Code sind nicht anzuwenden.
+
+2.2 Süllhöhen und Verschlüsse
+
+Die Regeln 2.2.1.2, 2.2.2.6, 2.2.2.7 und 2.2.5 des HSC-Code sind nicht anzuwenden. Die Wetterdichtigkeit im Sinne von Regel 2.2.7 HSC-Code gilt als erfüllt, wenn die betrachteten Verschlusseinrichtungen die Anforderungen der DIN ISO 12216 erfüllen. Alle Öffnungen sind in einem Verschlussplan zu dokumentieren.
 
 2.3 Intaktstabilität
 
@@ -562,7 +1069,17 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 2.3.3 Wenn permanenter Ballast verwendet wird, ist Regel 3.2 des Codes über Intaktstabilität anzuwenden.
 
-2.4 Leckstabilität Die Regeln 2.6.7 bis 2.6.12 des HSC-Code sind nicht anzuwenden. Die in Regel 2.13 des HSC-Code festgelegten Anforderungen an die Hebelarmkurve sind nur für folgende Leckfälle anzuwenden: a)Seitenlecks mit 1-Abteilungsstatus: Lecklänge 0,375 ∙ ∇1/3, Eindringtiefe 0,2 ∙ ∇1/3, volle vertikale Höhe des Schiffes;b)Bodenlecks mit 1-Abteilungsstatus: Lecklänge 0,375 ∙ ∇1/3, Eindringtiefe normal zur Außenhaut 0,02 ∙ ∇1/3, Breite des Lecks 0,2 ∙ ∇1/3;c)Kollisionsleckfälle: Lecklänge 0,2 ∙ ∇1/3 gemessen ab dem vordersten bzw. hintersten Punkt des Rumpfes, gesamte Schiffsbreite und höhe. Seitenlecks mit 1-Abteilungsstatus: Lecklänge 0,375 ∙ ∇1/3, Eindringtiefe 0,2 ∙ ∇1/3, volle vertikale Höhe des Schiffes; Bodenlecks mit 1-Abteilungsstatus: Lecklänge 0,375 ∙ ∇1/3, Eindringtiefe normal zur Außenhaut 0,02 ∙ ∇1/3, Breite des Lecks 0,2 ∙ ∇1/3; Kollisionsleckfälle: Lecklänge 0,2 ∙ ∇1/3 gemessen ab dem vordersten bzw. hintersten Punkt des Rumpfes, gesamte Schiffsbreite und höhe. Sollte der Abstand zweier benachbarter Schotten kleiner sein als die zugehörige Mindestlecklänge, so muss eines der beiden Schotten als beschädigt angenommen werden (2-Abteilungsstatus).
+2.4 Leckstabilität
+
+Die Regeln 2.6.7 bis 2.6.12 des HSC-Code sind nicht anzuwenden. Die in Regel 2.13 des HSC-Code festgelegten Anforderungen an die Hebelarmkurve sind nur für folgende Leckfälle anzuwenden:
+
+a) Seitenlecks mit 1-Abteilungsstatus: Lecklänge 0,375 ∙ ∇1/3, Eindringtiefe 0,2 ∙ ∇1/3, volle vertikale Höhe des Schiffes;
+
+b) Bodenlecks mit 1-Abteilungsstatus: Lecklänge 0,375 ∙ ∇1/3, Eindringtiefe normal zur Außenhaut 0,02 ∙ ∇1/3, Breite des Lecks 0,2 ∙ ∇1/3;
+
+c) Kollisionsleckfälle: Lecklänge 0,2 ∙ ∇1/3 gemessen ab dem vordersten bzw. hintersten Punkt des Rumpfes, gesamte Schiffsbreite und höhe.
+
+Sollte der Abstand zweier benachbarter Schotten kleiner sein als die zugehörige Mindestlecklänge, so muss eines der beiden Schotten als beschädigt angenommen werden (2-Abteilungsstatus).
 
 2.5 Krängungsversuch und Stabilitätsunterlagen
 
@@ -572,7 +1089,9 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 2.5.3 Regel 2.8 des HSC-Code ist nicht anzuwenden.
 
-3 Festigkeitsverbände Kapitel 3 des HSC-Code ist ohne Abweichung anzuwenden.
+3 Festigkeitsverbände
+
+Kapitel 3 des HSC-Code ist ohne Abweichung anzuwenden.
 
 4 Fahrgasträume und Fluchtwege
 
@@ -592,7 +1111,9 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 5.4 Regel 5.4.3 des HSC-Code ist nicht anzuwenden.
 
-6 Ankern, Schleppen und Festmachen Kapitel 6 des HSC-Code ist ohne Abweichung anzuwenden.
+6 Ankern, Schleppen und Festmachen
+
+Kapitel 6 des HSC-Code ist ohne Abweichung anzuwenden.
 
 7 Brandschutz
 
@@ -648,7 +1169,9 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 12.5 Regel 12.7.1 des HSC-Code ist nicht anzuwenden.
 
-13 Bordgestützte Navigationsausrüstung und Schiffsdatenschreiber Die Regeln 13.1, 13.2.6, 13.3, 13.5.2, 13.5.4 und 13.7.1, sowie die Regeln 13.8, 13.9.1, 13.10, 13.12, 13.14 und 13.16 des HSC-Code sind nicht anzuwenden. Die Regel 13.5.3 des HSC-Code gilt mit der Maßgabe, dass eine Automatische Zielverfolgung und eine Geschwindigkeitsstabilisierung durch ein Elektronisches Positionssystem (EPFS) ausreicht.
+13 Bordgestützte Navigationsausrüstung und Schiffsdatenschreiber
+
+Die Regeln 13.1, 13.2.6, 13.3, 13.5.2, 13.5.4 und 13.7.1, sowie die Regeln 13.8, 13.9.1, 13.10, 13.12, 13.14 und 13.16 des HSC-Code sind nicht anzuwenden. Die Regel 13.5.3 des HSC-Code gilt mit der Maßgabe, dass eine Automatische Zielverfolgung und eine Geschwindigkeitsstabilisierung durch ein Elektronisches Positionssystem (EPFS) ausreicht.
 
 14 Funkausrüstung
 
@@ -662,9 +1185,13 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 15.2 Der Fahrstand muss so gestaltet sein, dass eine freie Sicht nach vorne bis 1 Strich achterlicher als querab sichergestellt ist. Die für den Betrieb relevanten Anzeige- und Bedienelemente müssen vom Steuerstand gut einsehbar und bedienbar sein.
 
-16 Stabilisierungsanlagen Kapitel 16 des HSC-Code ist nicht anzuwenden.
+16 Stabilisierungsanlagen
 
-17 Handhabung, Beherrschbarkeit und Leistungsanforderungen Kapitel 17 des HSC-Code ist nicht anzuwenden.
+Kapitel 16 des HSC-Code ist nicht anzuwenden.
+
+17 Handhabung, Beherrschbarkeit und Leistungsanforderungen
+
+Kapitel 17 des HSC-Code ist nicht anzuwenden.
 
 18 Betriebsvorschriften
 
@@ -672,15 +1199,29 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 18.2 Anstelle der Regel 18.5 des HSC-Code gilt:
 
-18.2.1 Allgemeine Notfallanweisungen Notfallanweisungen in deutscher und englischer Sprache müssen in den für Fahrgäste zugänglichen Bereichen angezeigt werden. Die Notfallanweisungen beinhalten einen Fluchtwegeplan sowie Illustrationen über das Anlegen der Rettungswesten.
+18.2.1 Allgemeine Notfallanweisungen
 
-18.2.2 Notfallübungen an Bord Notfallübungen sollen regelmäßig durchgeführt werden. Das Notfallszenario soll dabei variieren, um auf unterschiedliche Notfälle vorzubereiten. Die Notfallübungen müssen zudem im Schiffstagebuch dokumentiert werden.
+Notfallanweisungen in deutscher und englischer Sprache müssen in den für Fahrgäste zugänglichen Bereichen angezeigt werden. Die Notfallanweisungen beinhalten einen Fluchtwegeplan sowie Illustrationen über das Anlegen der Rettungswesten.
 
-18.2.3 Evakuierungsübungen mit externer Hilfe Evakuierungsübungen sollen für jede Art der externen Rettung, die für das Schiff vorgesehen ist, halbjährlich durchgeführt werden. Die Evakuierungsübung muss mit einer ausreichenden Zahl an Fahrgästen durchgeführt werden. Die Evakuierungsübungen müssen im Schiffstagebuch dokumentiert werden.
+18.2.2 Notfallübungen an Bord
 
-19 Anforderungen an Besichtigung und Wartung Kapitel 19 des HSC-Code ist nicht anzuwenden.
+Notfallübungen sollen regelmäßig durchgeführt werden. Das Notfallszenario soll dabei variieren, um auf unterschiedliche Notfälle vorzubereiten. Die Notfallübungen müssen zudem im Schiffstagebuch dokumentiert werden.
 
-1 Anwendung Dieses Kapitel gilt für neue und vorhandene Börteboote, soweit nicht nachfolgend etwas anderes geregelt ist.
+18.2.3 Evakuierungsübungen mit externer Hilfe
+
+Evakuierungsübungen sollen für jede Art der externen Rettung, die für das Schiff vorgesehen ist, halbjährlich durchgeführt werden. Die Evakuierungsübung muss mit einer ausreichenden Zahl an Fahrgästen durchgeführt werden. Die Evakuierungsübungen müssen im Schiffstagebuch dokumentiert werden.
+
+19 Anforderungen an Besichtigung und Wartung
+
+Kapitel 19 des HSC-Code ist nicht anzuwenden.
+
+Kapitel 3
+
+Börteboote
+
+1 Anwendung
+
+Dieses Kapitel gilt für neue und vorhandene Börteboote, soweit nicht nachfolgend etwas anderes geregelt ist.
 
 2 Bauart und Bauweise
 
@@ -740,19 +1281,39 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 7.1 Folgende Mindestausrüstung muss an Bord vorhanden sein:
 
-7.1.1 Sprechfunk: ein tragbares UKW-Sprechfunkgerät mit einer Sende- und Empfangseinheit für Überlebensfahrzeuge mit Reservebatterie für Notfälle, die über ein nicht ersetzbares Siegel verfügt.
+7.1.1 Sprechfunk:
 
-7.1.2 Navigation: a)ein fest mit dem Börteboot verbundener Magnet-Steuerkompass der Klasse IV für Rettungsboote, sowieb)ein Mundhorn oder ein Schallsignal mit Druckluftbehälter, die nicht nach der Schiffsausrüstungsverordnung zugelassen sein müssen. ein fest mit dem Börteboot verbundener Magnet-Steuerkompass der Klasse IV für Rettungsboote, sowie ein Mundhorn oder ein Schallsignal mit Druckluftbehälter, die nicht nach der Schiffsausrüstungsverordnung zugelassen sein müssen.
+ein tragbares UKW-Sprechfunkgerät mit einer Sende- und Empfangseinheit für Überlebensfahrzeuge mit Reservebatterie für Notfälle, die über ein nicht ersetzbares Siegel verfügt.
 
-7.1.3 Rettungsmittel: a)ein Rettungsring mit 30 m schwimmfähiger Leine und Nachtrettungslicht, sowieb)Feststoff-Rettungswesten für jede an Bord befindliche Person. ein Rettungsring mit 30 m schwimmfähiger Leine und Nachtrettungslicht, sowie Feststoff-Rettungswesten für jede an Bord befindliche Person.
+7.1.2 Navigation:
 
-7.1.4 Zubehör: a)Nach den allgemein anerkannten Regeln der Technik ein Anker von ausreichender Größe und Haltekraft sowie passender Leine oder Kette,b)vier Festmacherleinen in nach den allgemein anerkannten Regeln der Technik ausreichender Stärke und Qualität, um die sichere Durchführung sämtlicher dem normalen Schiffsbetrieb zuzuordnender Schlepp- und Festmacharbeiten zu ermöglichen,c)vier Fender, sowied)zwei Bootshaken. Nach den allgemein anerkannten Regeln der Technik ein Anker von ausreichender Größe und Haltekraft sowie passender Leine oder Kette, vier Festmacherleinen in nach den allgemein anerkannten Regeln der Technik ausreichender Stärke und Qualität, um die sichere Durchführung sämtlicher dem normalen Schiffsbetrieb zuzuordnender Schlepp- und Festmacharbeiten zu ermöglichen, vier Fender, sowie zwei Bootshaken.
+a) ein fest mit dem Börteboot verbundener Magnet-Steuerkompass der Klasse IV für Rettungsboote, sowie
+
+b) ein Mundhorn oder ein Schallsignal mit Druckluftbehälter, die nicht nach der Schiffsausrüstungsverordnung zugelassen sein müssen.
+
+7.1.3 Rettungsmittel:
+
+a) ein Rettungsring mit 30 m schwimmfähiger Leine und Nachtrettungslicht, sowie
+
+b) Feststoff-Rettungswesten für jede an Bord befindliche Person.
+
+7.1.4 Zubehör:
+
+a) Nach den allgemein anerkannten Regeln der Technik ein Anker von ausreichender Größe und Haltekraft sowie passender Leine oder Kette,
+
+b) vier Festmacherleinen in nach den allgemein anerkannten Regeln der Technik ausreichender Stärke und Qualität, um die sichere Durchführung sämtlicher dem normalen Schiffsbetrieb zuzuordnender Schlepp- und Festmacharbeiten zu ermöglichen,
+
+c) vier Fender, sowie
+
+d) zwei Bootshaken.
 
 7.2 Anstelle der Ausrüstung mit Feststoffrettungswesten für jeden Fahrgast können die Duchten mit Auftriebskörpern versehen und frei aufschwimmend gelagert werden. Der Auftrieb der Duchten ist zu dokumentieren. Die Anzahl der als Schwimmkörper dienenden Duchten sowie deren gesamter Auftrieb muss ausreichend für die maximale Anzahl der an Bord befindlichen Personen ausgelegt und nachgewiesen werden.
 
 7.3 Die alternative Ausrüstung nach Regel 7.2 setzt voraus, dass die Längsfestigkeit des Börtebootes durch andere Schiffsverbände gewährleistet wird und bedarf der Genehmigung durch die Berufsgenossenschaft.
 
-8 Brandschutz Auf jedem Börteboot ist ein 6 kg-ABC-Pulverfeuerlöscher vorzuhalten.
+8 Brandschutz
+
+Auf jedem Börteboot ist ein 6 kg-ABC-Pulverfeuerlöscher vorzuhalten.
 
 9 Wartung und Instandhaltung
 
@@ -765,6 +1326,10 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 9.2.2 Seeventile, Schraubenwellendurchführungen und Lenzeinrichtungen müssen regelmäßig überprüft werden.
 
 9.2.3 Hauptmaschinen, Lenzpumpen und Feuerlöscher sind nach Herstellerangaben zu warten und zu überholen
+
+Teil 2
+
+Sicherheitsanforderungen für Binnenschiffe, die in dem Bereich nach § 9 Absatz 5 verkehren
 
 1. Binnenschiffe, die keine Fahrgäste und sonstige nicht zur Besatzung zählende Personen an Bord haben – ausgenommen Öl-, Gas- und Chemikalientankschiffe – dürfen das Gebiet seewärts der Grenzen der Binnenwasserstraßen Jade und Weser bis zur Verbindungslinie Schillighörn über das Haus der Vogelschutzwarte der Insel Alte Mellum zum Kirchturm Cappel nur mit einer gültigen Fahrtauglichkeitsbescheinigung nach § 6 oder § 7 der Binnenschiffsuntersuchungsordnung (BinSchUO), jeweils mit einem zusätzlichen Gemeinschaftszeugnis für Zone 2-See oder Zone 1, befahren.
 
@@ -788,13 +1353,33 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 2.9 Das Muster der Bescheinigung für Binnenschiffe nach § 9 Absatz 5 dieser Verordnung wird nach dieser Verordnung im Verkehrsblatt bekannt gemacht.
 
+Teil 3
+
+Sicherheitsanforderungen an den Bau und die Ausrüstung von Traditionsschiffen
+
+Kapitel 1
+
+Allgemeine Bestimmungen
+
 1. Geltungsbereich
 
 1.1 Dieser Teil gilt für Traditionsschiffe bis zu einer Länge von 55 m.
 
-1.2 Für Traditionsschiffe von mehr als 55 m Länge gilt a)Teil 1, wenn sie mehr als zwölf Fahrgäste befördern,b)Teil 6, wenn sie nicht mehr als zwölf Fahrgäste befördern, undc)jeweils Teil 7. Teil 1, wenn sie mehr als zwölf Fahrgäste befördern, Teil 6, wenn sie nicht mehr als zwölf Fahrgäste befördern, und jeweils Teil 7.
+1.2 Für Traditionsschiffe von mehr als 55 m Länge gilt
 
-1.3 Dieser Teil gilt nicht für a)Binnenschiffe mit einer technischen Zulassung für Wasserstraßen der Zonen 1 und 2 nach Anhang I der Binnenschiffsuntersuchungsordnung vom 21. September 2018 (BGBl. I S. 1398) in der jeweils geltenden Fassung im Verkehr auf diesen Wasserstraßen,b)Sportboote im Sinne der See-Sportbootverordnung,c)Fahrgastschiffe, für die die Richtlinie 2009/45/EG gilt. Binnenschiffe mit einer technischen Zulassung für Wasserstraßen der Zonen 1 und 2 nach Anhang I der Binnenschiffsuntersuchungsordnung vom 21. September 2018 (BGBl. I S. 1398) in der jeweils geltenden Fassung im Verkehr auf diesen Wasserstraßen, Sportboote im Sinne der See-Sportbootverordnung, Fahrgastschiffe, für die die Richtlinie 2009/45/EG gilt.
+a) Teil 1, wenn sie mehr als zwölf Fahrgäste befördern,
+
+b) Teil 6, wenn sie nicht mehr als zwölf Fahrgäste befördern, und
+
+c) jeweils Teil 7.
+
+1.3 Dieser Teil gilt nicht für
+
+a) Binnenschiffe mit einer technischen Zulassung für Wasserstraßen der Zonen 1 und 2 nach Anhang I der Binnenschiffsuntersuchungsordnung vom 21. September 2018 (BGBl. I S. 1398) in der jeweils geltenden Fassung im Verkehr auf diesen Wasserstraßen,
+
+b) Sportboote im Sinne der See-Sportbootverordnung,
+
+c) Fahrgastschiffe, für die die Richtlinie 2009/45/EG gilt.
 
 2. Begriffsbestimmungen
 
@@ -806,7 +1391,11 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 2.1.2.1 als historisches Wasserfahrzeug kann auch ein Schiff anerkannt werden, das die Anforderungen der Regel 2.1.2 nur deshalb nicht erfüllt, weil die Kombination von Rumpfform, Antrieb und Aufbauten nicht originalgetreu ist, aber dessen Gesamterscheinung einem Vorläufertyp entspricht, den es in dieser Bauweise nachweislich in der Vergangenheit gegeben hat (Rückbau);
 
-2.1.2.2 einem historischen Wasserfahrzeug kann im Einzelfall ein Schiff gleichgestellt werden, als a)Einzelnachbildung eines dokumentierten, individuellen historischen Vorbildes (Nachbau), oderb)Segelschiff von wenigstens 24 m Länge, das sich durch Größe, Takelage, komplexen Schiffsbetrieb sowie seine Besatzungsstärke in besonderer Weise für eine fundierte Ausbildung in traditioneller Seemannschaft eignet (Segelschulungsschiff); Einzelnachbildung eines dokumentierten, individuellen historischen Vorbildes (Nachbau), oder Segelschiff von wenigstens 24 m Länge, das sich durch Größe, Takelage, komplexen Schiffsbetrieb sowie seine Besatzungsstärke in besonderer Weise für eine fundierte Ausbildung in traditioneller Seemannschaft eignet (Segelschulungsschiff);
+2.1.2.2 einem historischen Wasserfahrzeug kann im Einzelfall ein Schiff gleichgestellt werden, als
+
+a) Einzelnachbildung eines dokumentierten, individuellen historischen Vorbildes (Nachbau), oder
+
+b) Segelschiff von wenigstens 24 m Länge, das sich durch Größe, Takelage, komplexen Schiffsbetrieb sowie seine Besatzungsstärke in besonderer Weise für eine fundierte Ausbildung in traditioneller Seemannschaft eignet (Segelschulungsschiff);
 
 2.1.3 Neubau: Ein Nachbau eines historischen Wasserfahrzeugs, dessen Kiel am oder nach dem 14. März 2018 gelegt wurde;
 
@@ -852,7 +1441,11 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 2.2.11 Code über Intaktstabilität: Die Entschließung MSC.267(85) über den Internationalen Code über Intaktstabilität von 2008 (VkBl. 2009 S. 724) in der jeweils geltenden Fassung;
 
-2.2.12 SPS-Code: Code über die Sicherheit von Spezialschiffen: a)für Schiffe, die vor dem 1. Januar 2009 gebaut oder als Spezialschiffe zugelassen worden sind: Code über die Sicherheit von Spezialschiffen (Entschließung A.534(13)), angenommen am 17. November 1983 (VkBl. 1993 S. 671), geändert durch MSC/Rundschreiben 739 vom 28. Juni 1996 (VkBl. 1996 S. 636) in der jeweils geltenden Fassung;b)für Schiffe, die am oder nach dem 1. Januar 2009 gebaut oder als Spezialschiffe zugelassen worden sind: Code über die Sicherheit von Spezialschiffen (Entschließung MSC.266(84)), angenommen am 13. Mai 2008 (VkBl. 2009 S. 84), zuletzt geändert durch Rundschreiben (MSC.183(79), VkBl. 2009 S. 272) in der jeweils geltenden Fassung; für Schiffe, die vor dem 1. Januar 2009 gebaut oder als Spezialschiffe zugelassen worden sind: Code über die Sicherheit von Spezialschiffen (Entschließung A.534(13)), angenommen am 17. November 1983 (VkBl. 1993 S. 671), geändert durch MSC/Rundschreiben 739 vom 28. Juni 1996 (VkBl. 1996 S. 636) in der jeweils geltenden Fassung; für Schiffe, die am oder nach dem 1. Januar 2009 gebaut oder als Spezialschiffe zugelassen worden sind: Code über die Sicherheit von Spezialschiffen (Entschließung MSC.266(84)), angenommen am 13. Mai 2008 (VkBl. 2009 S. 84), zuletzt geändert durch Rundschreiben (MSC.183(79), VkBl. 2009 S. 272) in der jeweils geltenden Fassung;
+2.2.12 SPS-Code: Code über die Sicherheit von Spezialschiffen:
+
+a) für Schiffe, die vor dem 1. Januar 2009 gebaut oder als Spezialschiffe zugelassen worden sind: Code über die Sicherheit von Spezialschiffen (Entschließung A.534(13)), angenommen am 17. November 1983 (VkBl. 1993 S. 671), geändert durch MSC/Rundschreiben 739 vom 28. Juni 1996 (VkBl. 1996 S. 636) in der jeweils geltenden Fassung;
+
+b) für Schiffe, die am oder nach dem 1. Januar 2009 gebaut oder als Spezialschiffe zugelassen worden sind: Code über die Sicherheit von Spezialschiffen (Entschließung MSC.266(84)), angenommen am 13. Mai 2008 (VkBl. 2009 S. 84), zuletzt geändert durch Rundschreiben (MSC.183(79), VkBl. 2009 S. 272) in der jeweils geltenden Fassung;
 
 2.2.13 Maritime-Medizin-Verordnung: Verordnung über maritime medizinische Anforderungen auf Kauffahrteischiffen vom 14. August 2014 (BGBl. I S. 1383) in der jeweils geltenden Fassung;
 
@@ -880,7 +1473,9 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 3.6 Vorgeschriebene Ausrüstung, die in einem anderen Mitgliedstaat der Europäischen Union oder der Türkei oder einem EFTA-Staat, der Vertragspartei des EWR-Abkommens ist, rechtmäßig hergestellt oder in Verkehr gebracht wurde, ist als gleichwertig anerkannt.
 
-4. Meeresumweltschutz Die Bestimmungen des MARPOL-Übereinkommens und der See-Umweltverhaltensverordnung sind für Traditionsschiffe unmittelbar anzuwenden und im Zweifel vorrangig gegenüber den ergänzenden Bestimmungen des Kapitels 8.
+4. Meeresumweltschutz
+
+Die Bestimmungen des MARPOL-Übereinkommens und der See-Umweltverhaltensverordnung sind für Traditionsschiffe unmittelbar anzuwenden und im Zweifel vorrangig gegenüber den ergänzenden Bestimmungen des Kapitels 8.
 
 5. Betriebsvorschriften
 
@@ -896,19 +1491,57 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 6. Verfahren
 
-6.1 Die Berufsgenossenschaft erteilt auf Antrag ein Sicherheitszeugnis für Traditionsschiffe, wenn a)das Schiff ein historisches Wasserfahrzeug ist,b)an seiner Präsentation in Fahrt ein öffentliches Interesse besteht,c)zu erwarten ist, dass der Betrieb nach dem nach Nummer 6.3 Buchstabe b vorzulegenden Nutzungskonzept und nach dem nach Nummer 6.3 Buchstabe c vorzulegenden Prüfbericht die in Regel 5 genannten Anforderungen erfüllt, undd)die Besichtigung die Übereinstimmung mit den anwendbaren Vorschriften dieser Verordnung ergeben hat. das Schiff ein historisches Wasserfahrzeug ist, an seiner Präsentation in Fahrt ein öffentliches Interesse besteht, zu erwarten ist, dass der Betrieb nach dem nach Nummer 6.3 Buchstabe b vorzulegenden Nutzungskonzept und nach dem nach Nummer 6.3 Buchstabe c vorzulegenden Prüfbericht die in Regel 5 genannten Anforderungen erfüllt, und die Besichtigung die Übereinstimmung mit den anwendbaren Vorschriften dieser Verordnung ergeben hat.
+6.1 Die Berufsgenossenschaft erteilt auf Antrag ein Sicherheitszeugnis für Traditionsschiffe, wenn
+
+a) das Schiff ein historisches Wasserfahrzeug ist,
+
+b) an seiner Präsentation in Fahrt ein öffentliches Interesse besteht,
+
+c) zu erwarten ist, dass der Betrieb nach dem nach Nummer 6.3 Buchstabe b vorzulegenden Nutzungskonzept und nach dem nach Nummer 6.3 Buchstabe c vorzulegenden Prüfbericht die in Regel 5 genannten Anforderungen erfüllt, und
+
+d) die Besichtigung die Übereinstimmung mit den anwendbaren Vorschriften dieser Verordnung ergeben hat.
 
 6.2 Wird ein Sicherheitszeugnis für Traditionsschiffe für einen Rückbau, einen Nachbau oder ein Segelschulungsschiff beantragt, gilt Regel 6.1 mit der Maßgabe, dass die Berufsgenossenschaft nach pflichtgemäßem Ermessen entscheidet.
 
-6.3 Dem Antrag sind beizufügen: a)Angaben zur Schiffsgeschichte mit beweiskräftigen Belegen für die Authentizität und Identität des Schiffes, z. B. in Form von Fotografien, Zeichnungen oder sonstigen relevanten Materialien;b)ein Nutzungskonzept, aus dem sich ergibt, in welcher Weise das Schiff zur Vermittlung historischer Schiffsbetriebstechnik und traditioneller Seemannschaft eingesetzt wird;c)ein Prüfbericht eines Wirtschaftsprüfers oder Steuerberaters aus dem hervorgeht, dass die vorgesehene Mittelverwendung den Anforderungen der Regel 5 entspricht. Grundlage der Prüfung sind die letzten drei Wirtschaftsjahre vor der Antragstellung. Bei Erstanträgen ist das erwartete Ergebnis zum Ende der ersten drei Geschäftsjahre maßgeblich;d)ein Gutachten eines Sachverständigen zum Nachweis der Voraussetzungen für die Anerkennung als historisches Wasserfahrzeug, wenn die nach Buchstabe a vorgelegten Unterlagen unzureichend sind oder ein Sicherheitszeugnis für Traditionsschiffe für einen Rückbau oder einen Nachbau beantragt wird.Bei Erneuerungsanträgen sind die Unterlagen nach Buchstabe a und d, die bereits vorgelegen haben, nicht erneut vorzulegen. Die Historizität des Traditionsschiffes ist nur erneut zu prüfen, soweit a)neue Erkenntnisse zur Beurteilung der Historizität vorliegen oderb)sich die tatsächlichen oder die rechtlichen Verhältnisse geändert haben. Angaben zur Schiffsgeschichte mit beweiskräftigen Belegen für die Authentizität und Identität des Schiffes, z. B. in Form von Fotografien, Zeichnungen oder sonstigen relevanten Materialien; ein Nutzungskonzept, aus dem sich ergibt, in welcher Weise das Schiff zur Vermittlung historischer Schiffsbetriebstechnik und traditioneller Seemannschaft eingesetzt wird; ein Prüfbericht eines Wirtschaftsprüfers oder Steuerberaters aus dem hervorgeht, dass die vorgesehene Mittelverwendung den Anforderungen der Regel 5 entspricht. Grundlage der Prüfung sind die letzten drei Wirtschaftsjahre vor der Antragstellung. Bei Erstanträgen ist das erwartete Ergebnis zum Ende der ersten drei Geschäftsjahre maßgeblich; ein Gutachten eines Sachverständigen zum Nachweis der Voraussetzungen für die Anerkennung als historisches Wasserfahrzeug, wenn die nach Buchstabe a vorgelegten Unterlagen unzureichend sind oder ein Sicherheitszeugnis für Traditionsschiffe für einen Rückbau oder einen Nachbau beantragt wird. neue Erkenntnisse zur Beurteilung der Historizität vorliegen oder sich die tatsächlichen oder die rechtlichen Verhältnisse geändert haben.
+6.3 Dem Antrag sind beizufügen:
+
+a) Angaben zur Schiffsgeschichte mit beweiskräftigen Belegen für die Authentizität und Identität des Schiffes, z. B. in Form von Fotografien, Zeichnungen oder sonstigen relevanten Materialien;
+
+b) ein Nutzungskonzept, aus dem sich ergibt, in welcher Weise das Schiff zur Vermittlung historischer Schiffsbetriebstechnik und traditioneller Seemannschaft eingesetzt wird;
+
+c) ein Prüfbericht eines Wirtschaftsprüfers oder Steuerberaters aus dem hervorgeht, dass die vorgesehene Mittelverwendung den Anforderungen der Regel 5 entspricht. Grundlage der Prüfung sind die letzten drei Wirtschaftsjahre vor der Antragstellung. Bei Erstanträgen ist das erwartete Ergebnis zum Ende der ersten drei Geschäftsjahre maßgeblich;
+
+d) ein Gutachten eines Sachverständigen zum Nachweis der Voraussetzungen für die Anerkennung als historisches Wasserfahrzeug, wenn die nach Buchstabe a vorgelegten Unterlagen unzureichend sind oder ein Sicherheitszeugnis für Traditionsschiffe für einen Rückbau oder einen Nachbau beantragt wird.
+
+Bei Erneuerungsanträgen sind die Unterlagen nach Buchstabe a und d, die bereits vorgelegen haben, nicht erneut vorzulegen. Die Historizität des Traditionsschiffes ist nur erneut zu prüfen, soweit
+
+a) neue Erkenntnisse zur Beurteilung der Historizität vorliegen oder
+
+b) sich die tatsächlichen oder die rechtlichen Verhältnisse geändert haben.
 
 7. Sachverständige
 
-7.1 Sachverständige sind: a)natürliche Personen oder Bedienstete öffentlich-rechtlicher Körperschaften, die nach den Bestimmungen dieses Teils durch die Berufsgenossenschaft anerkannt sind,b)Bedienstete der Berufsgenossenschaft, sofern die Voraussetzungen für die Anerkennung als Sachverständige erfüllt sind, undc)Bedienstete der Denkmalschutzbehörden der Länder, sofern die Voraussetzungen für die Anerkennung als Sachverständige erfüllt sind. natürliche Personen oder Bedienstete öffentlich-rechtlicher Körperschaften, die nach den Bestimmungen dieses Teils durch die Berufsgenossenschaft anerkannt sind, Bedienstete der Berufsgenossenschaft, sofern die Voraussetzungen für die Anerkennung als Sachverständige erfüllt sind, und Bedienstete der Denkmalschutzbehörden der Länder, sofern die Voraussetzungen für die Anerkennung als Sachverständige erfüllt sind.
+7.1 Sachverständige sind:
+
+a) natürliche Personen oder Bedienstete öffentlich-rechtlicher Körperschaften, die nach den Bestimmungen dieses Teils durch die Berufsgenossenschaft anerkannt sind,
+
+b) Bedienstete der Berufsgenossenschaft, sofern die Voraussetzungen für die Anerkennung als Sachverständige erfüllt sind, und
+
+c) Bedienstete der Denkmalschutzbehörden der Länder, sofern die Voraussetzungen für die Anerkennung als Sachverständige erfüllt sind.
 
 7.2 Als Sachverständiger kann anerkannt werden, wer persönlich und fachlich geeignet ist und die Gewähr bietet, dass er seine Tätigkeit als Gutachter unabhängig und frei von Weisungen ausübt.
 
-7.3 Ein Bewerber um die Anerkennung als Sachverständiger a)muss aa)über ein abgeschlossenes Hochschulstudium der Geschichtswissenschaften, vorzugsweise mit dem Schwerpunkt Technikgeschichte, und Forschungserfahrung in der deutschen und europäischen Schifffahrtsgeschichte verfügen, oderbb)in gleichwertiger Weise vertiefte, in qualifizierten Lehrgängen oder auf andere Weise erworbene Spezialkenntnisse und Erfahrungen nachweisenundb)muss über die für die Aufgabenwahrnehmung notwendigen Rechts- und Verwaltungskenntnisse verfügen. muss aa)über ein abgeschlossenes Hochschulstudium der Geschichtswissenschaften, vorzugsweise mit dem Schwerpunkt Technikgeschichte, und Forschungserfahrung in der deutschen und europäischen Schifffahrtsgeschichte verfügen, oderbb)in gleichwertiger Weise vertiefte, in qualifizierten Lehrgängen oder auf andere Weise erworbene Spezialkenntnisse und Erfahrungen nachweisenund über ein abgeschlossenes Hochschulstudium der Geschichtswissenschaften, vorzugsweise mit dem Schwerpunkt Technikgeschichte, und Forschungserfahrung in der deutschen und europäischen Schifffahrtsgeschichte verfügen, oder in gleichwertiger Weise vertiefte, in qualifizierten Lehrgängen oder auf andere Weise erworbene Spezialkenntnisse und Erfahrungen nachweisen muss über die für die Aufgabenwahrnehmung notwendigen Rechts- und Verwaltungskenntnisse verfügen.
+7.3 Ein Bewerber um die Anerkennung als Sachverständiger
+
+a) muss
+
+aa) über ein abgeschlossenes Hochschulstudium der Geschichtswissenschaften, vorzugsweise mit dem Schwerpunkt Technikgeschichte, und Forschungserfahrung in der deutschen und europäischen Schifffahrtsgeschichte verfügen, oder
+
+bb) in gleichwertiger Weise vertiefte, in qualifizierten Lehrgängen oder auf andere Weise erworbene Spezialkenntnisse und Erfahrungen nachweisen
+
+und
+
+b) muss über die für die Aufgabenwahrnehmung notwendigen Rechts- und Verwaltungskenntnisse verfügen.
 
 7.4 Die Anerkennung kann mit einem Vorbehalt des Widerrufes, einer Befristung, mit Bedingungen, Auflagen und dem Vorbehalt von Auflagen versehen werden. Sie kann insbesondere widerrufen werden, wenn der Sachverständige die Anforderungen nach Regel 7.2 nicht mehr erfüllt oder wiederholt Mängel bei der Prüftätigkeit festgestellt wurden.
 
@@ -916,7 +1549,13 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 8. Besichtigung
 
-8.1 Traditionsschiffe unterliegen den nachstehend bezeichneten Besichtigungen durch Besichtiger der Berufsgenossenschaft: a)einer erstmaligen Besichtigung vor der Indienststellung des Schiffes als Traditionsschiff;b)einer Zwischenbesichtigung zwischen dem zweiten und dritten Jahr vor dem Ablaufdatum des Sicherheitszeugnisses, wenn das Zeugnis für einen Zeitraum von mehr als drei Jahren ausgestellt ist;c)einer Erneuerungsbesichtigung innerhalb von drei Monaten vor dem Ablaufdatum des Sicherheitszeugnisses. einer erstmaligen Besichtigung vor der Indienststellung des Schiffes als Traditionsschiff; einer Zwischenbesichtigung zwischen dem zweiten und dritten Jahr vor dem Ablaufdatum des Sicherheitszeugnisses, wenn das Zeugnis für einen Zeitraum von mehr als drei Jahren ausgestellt ist; einer Erneuerungsbesichtigung innerhalb von drei Monaten vor dem Ablaufdatum des Sicherheitszeugnisses.
+8.1 Traditionsschiffe unterliegen den nachstehend bezeichneten Besichtigungen durch Besichtiger der Berufsgenossenschaft:
+
+a) einer erstmaligen Besichtigung vor der Indienststellung des Schiffes als Traditionsschiff;
+
+b) einer Zwischenbesichtigung zwischen dem zweiten und dritten Jahr vor dem Ablaufdatum des Sicherheitszeugnisses, wenn das Zeugnis für einen Zeitraum von mehr als drei Jahren ausgestellt ist;
+
+c) einer Erneuerungsbesichtigung innerhalb von drei Monaten vor dem Ablaufdatum des Sicherheitszeugnisses.
 
 8.2 Der Antragsteller kann mit der Besichtigung nach Regel 8.1 ganz oder teilweise auch eine anerkannte Organisation beauftragen. Die Besichtigung darf bei Antragsstellung nicht länger als drei Monate zurückliegen.
 
@@ -934,9 +1573,23 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 9.1 Das Sicherheitszeugnis für Traditionsschiffe wird für die Dauer von höchstens fünf Jahren erteilt. Die Laufzeit beginnt am letzten Tag der erstmaligen Besichtigung oder der Erneuerungsbesichtigung.
 
-9.2 Über die Erteilung eines Zeugnisses nach Regel 9.1 kann vorläufig entschieden werden, wenn a)zur Feststellung der Voraussetzungen voraussichtlich längere Zeit erforderlich ist,b)nach Regel 8 fällige Besichtigungen abgeschlossen sind,c)nach dem Ergebnis dieser Besichtigung die Voraussetzungen für die Erteilung mit hinreichender Wahrscheinlichkeit vorliegen undd)der Antragsteller die Umstände, die einer abschließenden Entscheidung entgegenstehen, nicht zu vertreten hat.Die Gültigkeit eines Sicherheitszeugnisses nach Satz 1 darf sechs Monate nicht überschreiten. zur Feststellung der Voraussetzungen voraussichtlich längere Zeit erforderlich ist, nach Regel 8 fällige Besichtigungen abgeschlossen sind, nach dem Ergebnis dieser Besichtigung die Voraussetzungen für die Erteilung mit hinreichender Wahrscheinlichkeit vorliegen und der Antragsteller die Umstände, die einer abschließenden Entscheidung entgegenstehen, nicht zu vertreten hat.
+9.2 Über die Erteilung eines Zeugnisses nach Regel 9.1 kann vorläufig entschieden werden, wenn
 
-9.3 Das Sicherheitszeugnis wird ungültig, wenn a)die vorgeschriebenen Besichtigungen nicht innerhalb der in Regel 8.1, 8.4 und 8.6 festgelegten Zeitabschnitte abgeschlossen werden, oderb)nach einer Besichtigung Veränderungen am Traditionsschiff, der Ausrüstung oder sonstigen Einrichtungen vorgenommen werden, die Gegenstand der Besichtigung waren. die vorgeschriebenen Besichtigungen nicht innerhalb der in Regel 8.1, 8.4 und 8.6 festgelegten Zeitabschnitte abgeschlossen werden, oder nach einer Besichtigung Veränderungen am Traditionsschiff, der Ausrüstung oder sonstigen Einrichtungen vorgenommen werden, die Gegenstand der Besichtigung waren.
+a) zur Feststellung der Voraussetzungen voraussichtlich längere Zeit erforderlich ist,
+
+b) nach Regel 8 fällige Besichtigungen abgeschlossen sind,
+
+c) nach dem Ergebnis dieser Besichtigung die Voraussetzungen für die Erteilung mit hinreichender Wahrscheinlichkeit vorliegen und
+
+d) der Antragsteller die Umstände, die einer abschließenden Entscheidung entgegenstehen, nicht zu vertreten hat.
+
+Die Gültigkeit eines Sicherheitszeugnisses nach Satz 1 darf sechs Monate nicht überschreiten.
+
+9.3 Das Sicherheitszeugnis wird ungültig, wenn
+
+a) die vorgeschriebenen Besichtigungen nicht innerhalb der in Regel 8.1, 8.4 und 8.6 festgelegten Zeitabschnitte abgeschlossen werden, oder
+
+b) nach einer Besichtigung Veränderungen am Traditionsschiff, der Ausrüstung oder sonstigen Einrichtungen vorgenommen werden, die Gegenstand der Besichtigung waren.
 
 9.4 Das Sicherheitszeugnis ruht, wenn das Traditionsschiff von einem Unfall betroffen ist oder ein Fehler entdeckt wird, der die Sicherheit des Traditionsschiffes oder die Leistungsfähigkeit oder Vollständigkeit seiner Rettungsmittel oder sonstigen Ausrüstungen beeinträchtigt. Die Berufsgenossenschaft entscheidet auf Antrag über das Wiederaufleben des Sicherheitszeugnisses.
 
@@ -950,11 +1603,27 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 11.1 Der Zustand des Traditionsschiffes und seiner Ausrüstung muss so erhalten werden, dass er den Bestimmungen dieser Verordnung entspricht, damit sichergestellt wird, dass das Traditionsschiff in jeder Hinsicht stets ohne Gefahr für sich oder die an Bord befindlichen Personen in See gehen kann.
 
-11.2 Die Erprobung und Wartung der nachfolgenden Anlagen und Ausrüstungsgegenstände ist in geeigneter Form aufzuzeichnen und zu belegen: a)Die Ruderanlage ist in regelmäßigen Abständen auf ihren Zustand hin zu kontrollieren. Die Notsteuervorrichtung ist regelmäßig zu erproben.b)Im Falle eines Segelschiffes ist der Zustand der Takelage, insbesondere Masten, Spieren, stehendes und laufendes Gut regelmäßig zu überprüfen.c)Seeventile, Schraubenwellendurchführungen und Lenzeinrichtungen müssen regelmäßig überprüft werden.d)Haupt- und Hilfsmaschinen sind nach Herstellerangaben zu warten und zu überholen. Die Ruderanlage ist in regelmäßigen Abständen auf ihren Zustand hin zu kontrollieren. Die Notsteuervorrichtung ist regelmäßig zu erproben. Im Falle eines Segelschiffes ist der Zustand der Takelage, insbesondere Masten, Spieren, stehendes und laufendes Gut regelmäßig zu überprüfen. Seeventile, Schraubenwellendurchführungen und Lenzeinrichtungen müssen regelmäßig überprüft werden. Haupt- und Hilfsmaschinen sind nach Herstellerangaben zu warten und zu überholen.
+11.2 Die Erprobung und Wartung der nachfolgenden Anlagen und Ausrüstungsgegenstände ist in geeigneter Form aufzuzeichnen und zu belegen:
+
+a) Die Ruderanlage ist in regelmäßigen Abständen auf ihren Zustand hin zu kontrollieren. Die Notsteuervorrichtung ist regelmäßig zu erproben.
+
+b) Im Falle eines Segelschiffes ist der Zustand der Takelage, insbesondere Masten, Spieren, stehendes und laufendes Gut regelmäßig zu überprüfen.
+
+c) Seeventile, Schraubenwellendurchführungen und Lenzeinrichtungen müssen regelmäßig überprüft werden.
+
+d) Haupt- und Hilfsmaschinen sind nach Herstellerangaben zu warten und zu überholen.
 
 11.3 Dampfkesselanlagen sind regelmäßig durch einen nach Teil 8 anerkannten Sachverständigen zu überprüfen. Der Sachverständige hat eine von ihm unterzeichnete Bescheinigung auszustellen und dem Betreiber zu übergeben, aus der das Datum der Prüfung ersichtlich ist. Der Betreiber hat der Berufsgenossenschaft hiervon eine Kopie zu übermitteln.
 
-11.4 Flüssiggasanlagen und Gasmelder müssen a)vor der ersten Inbetriebnahme,b)vor der Wiederinbetriebnahme nach einer wesentlichen Änderung oder Instandsetzung undc)in regelmäßigen Intervallen von zwei Jahrendurch einen von der Berufsgenossenschaft anerkannten Sachverständigen geprüft werden. Regel 11.3 Satz 2 und 3 gilt entsprechend. vor der ersten Inbetriebnahme, vor der Wiederinbetriebnahme nach einer wesentlichen Änderung oder Instandsetzung und in regelmäßigen Intervallen von zwei Jahren
+11.4 Flüssiggasanlagen und Gasmelder müssen
+
+a) vor der ersten Inbetriebnahme,
+
+b) vor der Wiederinbetriebnahme nach einer wesentlichen Änderung oder Instandsetzung und
+
+c) in regelmäßigen Intervallen von zwei Jahren
+
+durch einen von der Berufsgenossenschaft anerkannten Sachverständigen geprüft werden. Regel 11.3 Satz 2 und 3 gilt entsprechend.
 
 11.5 Aufblasbare Rettungsflöße müssen in Abständen von höchstens zwölf Monaten gewartet werden. Die Berufsgenossenschaft kann das Wartungsintervall auf 17 Monate verlängern, wenn das Traditionsschiff nicht ganzjährig betrieben wird und der Antragsteller nachweist, dass die Rettungsflöße in der übrigen Zeit frostfrei und trocken an Land gelagert werden.
 
@@ -962,7 +1631,13 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 12. Schiffsbesetzung
 
-12.1 Der Betreiber hat das Traditionsschiff nach Maßgabe des § 11 der Sportseeschifferscheinverordnung zu besetzen. Er hat unbeschadet seiner Verpflichtung nach Satz 1 dafür zu sorgen, dass a)das Traditionsschiff entsprechend dem nach Regel 12.3 ausgestellten Schiffsbesatzungszeugnis besetzt ist,b)Anordnungen der Berufsgenossenschaft zur Einhaltung der Schiffsbesetzungsvorschriften befolgt werden undc)das Schiffsbesatzungszeugnis an Bord mitgeführt wird. das Traditionsschiff entsprechend dem nach Regel 12.3 ausgestellten Schiffsbesatzungszeugnis besetzt ist, Anordnungen der Berufsgenossenschaft zur Einhaltung der Schiffsbesetzungsvorschriften befolgt werden und das Schiffsbesatzungszeugnis an Bord mitgeführt wird.
+12.1 Der Betreiber hat das Traditionsschiff nach Maßgabe des § 11 der Sportseeschifferscheinverordnung zu besetzen. Er hat unbeschadet seiner Verpflichtung nach Satz 1 dafür zu sorgen, dass
+
+a) das Traditionsschiff entsprechend dem nach Regel 12.3 ausgestellten Schiffsbesatzungszeugnis besetzt ist,
+
+b) Anordnungen der Berufsgenossenschaft zur Einhaltung der Schiffsbesetzungsvorschriften befolgt werden und
+
+c) das Schiffsbesatzungszeugnis an Bord mitgeführt wird.
 
 12.2 Segelschulungsschiffe müssen nach Maßgabe des Kapitels 11 zusätzlich über ausreichend qualifizierte Besatzung verfügen, um eine fundierte Ausbildung in traditioneller Seemannschaft sicherzustellen.
 
@@ -980,25 +1655,59 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 13.2 Die Voraussetzungen der Regel 5.1 und der Regel 6.1 Buchstabe a und b gelten für vorhandene Traditionsschiffe als erfüllt. Der Bestandsschutz beschränkt sich auf die bisher zugelassenen Nutzungen. Er erlischt durch eine Nutzungsänderung oder in Fällen, in denen die Abmessungen des Traditionsschiffes wesentlich geändert wurden oder wesentliche Änderungen am äußeren Erscheinungsbild des Traditionsschiffes vorgenommen worden sind.
 
-13.3 Traditionsschiffe, die nach dem 14. März 2018 erstmalig einen Erneuerungsantrag stellen, müssen die Anforderungen der Kapitel 2 bis 11 hinsichtlich a)der Ausrüstung und des Betriebssicherheitssystems innerhalb eines Jahres undb)hinsichtlich der baulichen Anforderungen bis zur nächsten Zwischenbesichtigungerfüllen. Abweichend von Satz 1 müssen Traditionsschiffe, für die bis zum Ablauf des 31. Dezember 2024 erstmalig ein Erneuerungsantrag gestellt wird, die Anforderungen der Kapitel 2 bis 11 hinsichtlich a)der Ausrüstung und des Betriebssicherheitssystems innerhalb von drei Jahren undb)hinsichtlich der baulichen Anforderungen bis zur nächsten Erneuerungsbesichtigungerfüllen. der Ausrüstung und des Betriebssicherheitssystems innerhalb eines Jahres und hinsichtlich der baulichen Anforderungen bis zur nächsten Zwischenbesichtigung der Ausrüstung und des Betriebssicherheitssystems innerhalb von drei Jahren und hinsichtlich der baulichen Anforderungen bis zur nächsten Erneuerungsbesichtigung
+13.3 Traditionsschiffe, die nach dem 14. März 2018 erstmalig einen Erneuerungsantrag stellen, müssen die Anforderungen der Kapitel 2 bis 11 hinsichtlich
+
+a) der Ausrüstung und des Betriebssicherheitssystems innerhalb eines Jahres und
+
+b) hinsichtlich der baulichen Anforderungen bis zur nächsten Zwischenbesichtigung
+
+erfüllen. Abweichend von Satz 1 müssen Traditionsschiffe, für die bis zum Ablauf des 31. Dezember 2024 erstmalig ein Erneuerungsantrag gestellt wird, die Anforderungen der Kapitel 2 bis 11 hinsichtlich
+
+a) der Ausrüstung und des Betriebssicherheitssystems innerhalb von drei Jahren und
+
+b) hinsichtlich der baulichen Anforderungen bis zur nächsten Erneuerungsbesichtigung
+
+erfüllen.
 
 13.4 Die Anforderungen nach Kapitel 3 Regel 13.1 sind spätestens fünf Jahre nach dem 14. März 2018 zu erfüllen, soweit sie die Ausrüstung mit Pressluftatmern betreffen.
 
 13.5 Die Anforderungen nach Regel 12.5, 12.6 und Kapitel 11 Regel 3 sind spätestens fünf Jahre nach dem 14. März 2018 zu erfüllen.
 
-1. Allgemeines Traditionsschiffe müssen in ihrer Bauart und Festigkeit, sowie der Konstruktion der Maschinen und elektrischen Anlagen so beschaffen und ausgestattet sein und sich in einem solchen Erhaltungszustand befinden, dass sie den Beanspruchungen genügen, die der beabsichtigte Verwendungszweck erfordert.
+Kapitel 2
 
-2. Freibord Traditionsschiffe erhalten eine Freibordmarke nach Festsetzung des Mindestfreibords. Die Freibordmarke besteht aus dem Deckstrich und einem waagerechten Strich für den Freibord mit folgenden Maßen: Diese Freibordmarke ist mittschiffs an beiden Schiffsseiten anzubringen. Der Freibord ist anhand der Stabilitätsunterlagen zu bestimmen. Er darf jedoch nicht weniger als 5 v. H. der Schiffsbreite, und nicht weniger als 0,20 m betragen. Der Freibord wird in das Sicherheitszeugnis eingetragen.
+Bauweise der Traditionsschiffe – Unterteilung und Stabilität, Maschinen und elektrische Anlagen
 
-3. Verschlusszustand Der Rumpf einschließlich Deck und Aufbau sowie alle anderen Teile müssen eine wasserdichte Einheit bilden. Alle Öffnungen innerhalb dieser Einheit müssen sofort verschließbar sein. Schwert- und Kielkästen dürfen nicht nach innen hin offen sein.
+Abschnitt 1 Bauweise und Unterteilung
 
-4. Süllhöhen Hauptniedergänge in Cockpits müssen, wenn sie unter die Hauptdecksebene reichen, bis zur Hauptdecksebene abgedichtet werden können. Deckshäuser und sonstige Einstiege oder Niedergänge sowie Luken auf der Hauptdecksebene müssen eine ausreichende Süllhöhe haben; dabei können auch Steckschotte zum Einsatz kommen.
+1. Allgemeines
 
-5. Rumpfdurchbrüche Rumpfdurchbrüche unterhalb der Wasserlinie sind mit Seeverschlüssen oder Ventilen zu versehen. Dies gilt nicht für aus technischen oder nautischen Gründen erforderliche Durchbrüche, insbesondere für Loggewellen, Fahrtmessanlagen und Echolote; in diesen Fällen sind Vorrichtungen zum Schließen dieser Öffnungen vorzuhalten. Decksspeigatte müssen, wenn sie unter die Hauptdecksebene führen, mit Rückschlagventilen und sanitäre Ausgüsse darüber hinaus mit Absperrmöglichkeiten ausgestattet sein.
+Traditionsschiffe müssen in ihrer Bauart und Festigkeit, sowie der Konstruktion der Maschinen und elektrischen Anlagen so beschaffen und ausgestattet sein und sich in einem solchen Erhaltungszustand befinden, dass sie den Beanspruchungen genügen, die der beabsichtigte Verwendungszweck erfordert.
 
-6. Wasserpforten Sofern das Traditionsschiff über ein geschlossenes Schanzkleid verfügt, sind Wasserpforten vorzusehen. Die Berechnung erfolgt nach den Vorschriften des Internationalen Freibord-Übereinkommens.
+2. Freibord
 
-7. Reling oder Schanzkleid Die Reling oder das Schanzkleid müssen mindestens eine Höhe von 100 cm haben. Eine Reling muss mit mindestens zwei Durchzügen oder Längsträgern ausgestattet sein.
+Traditionsschiffe erhalten eine Freibordmarke nach Festsetzung des Mindestfreibords. Die Freibordmarke besteht aus dem Deckstrich und einem waagerechten Strich für den Freibord mit folgenden Maßen: [Abbildung: siehe amtliche Fassung]
+
+Diese Freibordmarke ist mittschiffs an beiden Schiffsseiten anzubringen. Der Freibord ist anhand der Stabilitätsunterlagen zu bestimmen. Er darf jedoch nicht weniger als 5 v. H. der Schiffsbreite, und nicht weniger als 0,20 m betragen. Der Freibord wird in das Sicherheitszeugnis eingetragen.
+
+3. Verschlusszustand
+
+Der Rumpf einschließlich Deck und Aufbau sowie alle anderen Teile müssen eine wasserdichte Einheit bilden. Alle Öffnungen innerhalb dieser Einheit müssen sofort verschließbar sein. Schwert- und Kielkästen dürfen nicht nach innen hin offen sein.
+
+4. Süllhöhen
+
+Hauptniedergänge in Cockpits müssen, wenn sie unter die Hauptdecksebene reichen, bis zur Hauptdecksebene abgedichtet werden können. Deckshäuser und sonstige Einstiege oder Niedergänge sowie Luken auf der Hauptdecksebene müssen eine ausreichende Süllhöhe haben; dabei können auch Steckschotte zum Einsatz kommen.
+
+5. Rumpfdurchbrüche
+
+Rumpfdurchbrüche unterhalb der Wasserlinie sind mit Seeverschlüssen oder Ventilen zu versehen. Dies gilt nicht für aus technischen oder nautischen Gründen erforderliche Durchbrüche, insbesondere für Loggewellen, Fahrtmessanlagen und Echolote; in diesen Fällen sind Vorrichtungen zum Schließen dieser Öffnungen vorzuhalten. Decksspeigatte müssen, wenn sie unter die Hauptdecksebene führen, mit Rückschlagventilen und sanitäre Ausgüsse darüber hinaus mit Absperrmöglichkeiten ausgestattet sein.
+
+6. Wasserpforten
+
+Sofern das Traditionsschiff über ein geschlossenes Schanzkleid verfügt, sind Wasserpforten vorzusehen. Die Berechnung erfolgt nach den Vorschriften des Internationalen Freibord-Übereinkommens.
+
+7. Reling oder Schanzkleid
+
+Die Reling oder das Schanzkleid müssen mindestens eine Höhe von 100 cm haben. Eine Reling muss mit mindestens zwei Durchzügen oder Längsträgern ausgestattet sein.
 
 8. Wasserdichte Unterteilung
 
@@ -1020,37 +1729,164 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 9.2 Dopplungen der Außenhaut sind nur nach dem anerkannten Schiffbaustandard zulässig.
 
-10. Anker und Schleppleine Traditionsschiffe sind mit zwei Bugankern auszurüsten, wovon ein Anker als Reserveanker vorgesehen werden kann.
+10. Anker und Schleppleine
 
-10.1 Für Traditionsschiffe bis 24 m ist das Mindestgewicht der Anker sowie Länge und Durchmesser der Ketten nach der folgenden Tabelle zu bestimmen: Länge (m)Stockloser AnkerSteg-AnkerkettenvonbisGewicht pro Anker (kg)Gesamtlänge (m)Durchmesser d1 (mm)0< 15 5011413≥ 15< 20 7513614≥ 20< 2410016516 d1 = Kettendurchmesser in Gütegrad K 1 (Normalgüte)
+Traditionsschiffe sind mit zwei Bugankern auszurüsten, wovon ein Anker als Reserveanker vorgesehen werden kann.
 
-10.2 Für Traditionsschiffe ab 24 m ist das Gewicht der Anker sowie Länge und Durchmesser der Ketten nach der folgenden Tabelle anhand der Ausrüstungsleitzahl Z zu bestimmen, die wie folgt berechnet wird: Z = D2/3 + 2hB + ARigg + 0,1A D= Deplacement (t) bei Seewasserh= Höhe von der Wasserlinie bis zum obersten Deckshaus (Unterkante)B= Breite des Schiffes gemessen über die AußenspantenARigg= Windangriffsfläche des Riggs (m2) = durchschnittlicher Durchmesser x Länge der Masten + Durchmesser x totale Länge des stehenden Guts (gilt nur für Segelschiffe)A= Lateralfläche (seitliche Windangriffsfläche) des Traditionsschiffes über der Wasserlinie (m2)Ausrüstungsleitzahl ZStockloser AnkerSteg-AnkerkettenvonbisGewicht pro Anker (kg)Gesamtlänge (m)Durchmesser (mm)d1d2 0 50 100165 12 – 50 70 120192,512,5– 70 90 180220 14 12,5 90110 240220 16 14 110130 300247,517,516 130150 360247,519 17,5150175 420275 20,517,5175205 480275 22 19 205240 570302,524 20,5240280 660302,526 22 280320 780330 28 24 320360 900357,530 26 3604001 020357,532 28 4004501 140385 34 30 d1 = Kettendurchmesser in Gütegrad K 1 (Normalgüte) d2 = Kettendurchmesser in Gütegrad K 2 (höherfeste Güte)
+10.1 Für Traditionsschiffe bis 24 m ist das Mindestgewicht der Anker sowie Länge und Durchmesser der Ketten nach der folgenden Tabelle zu bestimmen:
 
-10.3 Bei folgenden Ankern kann das nach der Tabelle ermittelte Ankergewicht reduziert werden: AnkerbezeichnungReduzierungStockanker10 %Patent – Anker25 %Pflug (CQR) – Anker25 % Die in den Regeln 10.1 und 10.2 genannten Steg-Ankerketten können durch andere, hinsichtlich Masse und Mindestbruchkraft gleichwertige Ketten ersetzt werden. Traditionsschiffe bis 15 m können statt einer Kette eine Ankerleine mit der gleichen Bruchfestigkeit verwenden. Sie muss dann jedoch das 1,5-fache der angegebenen Kettenlänge betragen und einen ausreichenden Kettenvorlauf besitzen.
+| Länge (m) | Stockloser Anker | Steg-Ankerketten |  |  |
+| --- | --- | --- | --- | --- |
+| von | bis | Gewicht pro Anker (kg) | Gesamtlänge (m) | Durchmesser d₁ (mm) |
+| 0 | < 15 | 50 | 114 | 13 |
+| ≥ 15 | < 20 | 75 | 136 | 14 |
+| ≥ 20 | < 24 | 100 | 165 | 16 |
+
+d₁ = Kettendurchmesser in Gütegrad K 1 (Normalgüte)
+
+10.2 Für Traditionsschiffe ab 24 m ist das Gewicht der Anker sowie Länge und Durchmesser der Ketten nach der folgenden Tabelle anhand der Ausrüstungsleitzahl Z zu bestimmen, die wie folgt berechnet wird:
+
+Z = D2/3 + 2hB + ARigg + 0,1A
+
+| D | = Deplacement (t) bei Seewasser |
+| --- | --- |
+| h | = Höhe von der Wasserlinie bis zum obersten Deckshaus (Unterkante) |
+| B | = Breite des Schiffes gemessen über die Außenspanten |
+| ARigg | = Windangriffsfläche des Riggs (m²) = durchschnittlicher Durchmesser x Länge der Masten + Durchmesser x totale Länge des stehenden Guts (gilt nur für Segelschiffe) |
+| A | = Lateralfläche (seitliche Windangriffsfläche) des Traditionsschiffes über der Wasserlinie (m²) |
+
+| Ausrüstungsleitzahl Z | Stockloser Anker | Steg-Ankerketten |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| von | bis | Gewicht pro Anker (kg) | Gesamtlänge (m) | Durchmesser (mm) |  |
+| d₁ | d₂ |  |  |  |  |
+| 0 | 50 | 100 | 165 | 12 | – |
+| 50 | 70 | 120 | 192,5 | 12,5 | – |
+| 70 | 90 | 180 | 220 | 14 | 12,5 |
+| 90 | 110 | 240 | 220 | 16 | 14 |
+| 110 | 130 | 300 | 247,5 | 17,5 | 16 |
+| 130 | 150 | 360 | 247,5 | 19 | 17,5 |
+| 150 | 175 | 420 | 275 | 20,5 | 17,5 |
+| 175 | 205 | 480 | 275 | 22 | 19 |
+| 205 | 240 | 570 | 302,5 | 24 | 20,5 |
+| 240 | 280 | 660 | 302,5 | 26 | 22 |
+| 280 | 320 | 780 | 330 | 28 | 24 |
+| 320 | 360 | 900 | 357,5 | 30 | 26 |
+| 360 | 400 | 1 020 | 357,5 | 32 | 28 |
+| 400 | 450 | 1 140 | 385 | 34 | 30 |
+
+d₁ = Kettendurchmesser in Gütegrad K 1 (Normalgüte)
+
+d₂ = Kettendurchmesser in Gütegrad K 2 (höherfeste Güte)
+
+10.3 Bei folgenden Ankern kann das nach der Tabelle ermittelte Ankergewicht reduziert werden:
+
+| Ankerbezeichnung | Reduzierung |
+| --- | --- |
+| Stockanker | 10 % |
+| Patent – Anker | 25 % |
+| Pflug (CQR) – Anker | 25 % |
+
+Die in den Regeln 10.1 und 10.2 genannten Steg-Ankerketten können durch andere, hinsichtlich Masse und Mindestbruchkraft gleichwertige Ketten ersetzt werden. Traditionsschiffe bis 15 m können statt einer Kette eine Ankerleine mit der gleichen Bruchfestigkeit verwenden. Sie muss dann jedoch das 1,5-fache der angegebenen Kettenlänge betragen und einen ausreichenden Kettenvorlauf besitzen.
 
 10.4 Traditionsschiffe sind mit einer Schleppleine auszurüsten.
 
-11. Ruderanlage Traditionsschiffe, die mit einer kraftbetriebenen Hauptruderanlage ausgerüstet sind, müssen über eine Hilfsruderanlage verfügen. Die Hilfsruderanlage muss stark genug und in der Lage sein, das Traditionsschiff bei einer für die Steuerfähigkeit ausreichenden Geschwindigkeit steuern zu können; sie muss im Notfall schnell in Betrieb gesetzt werden können. Bei Rudern mit Kraftantrieb muss die Ruderlage am Hauptruderstand angezeigt werden. Bei Traditionsschiffen mit einer mechanischen Hauptruderanlage müssen eine Notpinne und die zu ihrer Bedienung erforderlichen Steuertaljen vorgehalten werden.
+11. Ruderanlage
 
-12. Takelage Das verwendete Material und die Materialstärken der Takelage (Masten, Spieren, stehendes und laufendes Gut) müssen anerkanntem Schiffbaustandard entsprechen. Wird die Takelage zu Umschlagzwecken genutzt, ist die maximal zulässige Tragfähigkeit zu ermitteln und zu berücksichtigen.
+Traditionsschiffe, die mit einer kraftbetriebenen Hauptruderanlage ausgerüstet sind, müssen über eine Hilfsruderanlage verfügen. Die Hilfsruderanlage muss stark genug und in der Lage sein, das Traditionsschiff bei einer für die Steuerfähigkeit ausreichenden Geschwindigkeit steuern zu können; sie muss im Notfall schnell in Betrieb gesetzt werden können. Bei Rudern mit Kraftantrieb muss die Ruderlage am Hauptruderstand angezeigt werden. Bei Traditionsschiffen mit einer mechanischen Hauptruderanlage müssen eine Notpinne und die zu ihrer Bedienung erforderlichen Steuertaljen vorgehalten werden.
 
-13. Stabilitätshandbuch Traditionsschiffe müssen ein Stabilitätshandbuch nach dem Code über Intaktstabilität haben.
+12. Takelage
 
-13.1 Das Stabilitätshandbuch muss mindestens enthalten: a)eine allgemeine Beschreibung des Traditionsschiffes,b)eine Anleitung für den Gebrauch des Stabilitätshandbuchs,c)Generalpläne, die Angaben über wasserdichte Abteilungen, Verschlüsse, Lüftungsöffnungen, Einströmwinkel, den festen Ballast und das Freibord enthalten,d)bei Segelschiffen zusätzlich einen Segelplan,e)hydrostatische Kurven oder Tabellen und Pantokarenen, die für freien Trimm berechnet sind, für die unter normalen Betriebsbedingungen zu erwartenden Bereiche von Verdrängung und Trimm,f)einen Tankplan und eine Tabelle, in der alle Tanks verzeichnet sind, mit Volumen, Inhalt, Schwerpunkt und dem Moment freier Oberflächen,g)eine Auswertung des durchgeführten Krängungsversuchs mit Ermittlung des Leerschiffsgewichts und den Gewichtsschwerpunkten (VCG, LCG, TCG),h)Stabilitätsberechnungen für mindestens folgende Betriebszustände: aa)Schiff leer, betriebsklar,bb)Reiseanfang, Schiff voll ausgerüstet und besetzt, Tankfüllung 98 %,cc)Reiseende, Schiff wie oben, Tankfüllung 10 %,dd)weitere Ladefälle, sofern diese deutlich von den oben genannten abweichen,i)bei Segelschiffen zusätzlich: aa)Fahren unter Standardbesegelung,bb)Fahren unter Sturmbesegelung,cc)Fahren vor Topp und Takel,j)Anweisungen für den Kapitän. eine allgemeine Beschreibung des Traditionsschiffes, eine Anleitung für den Gebrauch des Stabilitätshandbuchs, Generalpläne, die Angaben über wasserdichte Abteilungen, Verschlüsse, Lüftungsöffnungen, Einströmwinkel, den festen Ballast und das Freibord enthalten, bei Segelschiffen zusätzlich einen Segelplan, hydrostatische Kurven oder Tabellen und Pantokarenen, die für freien Trimm berechnet sind, für die unter normalen Betriebsbedingungen zu erwartenden Bereiche von Verdrängung und Trimm, einen Tankplan und eine Tabelle, in der alle Tanks verzeichnet sind, mit Volumen, Inhalt, Schwerpunkt und dem Moment freier Oberflächen, eine Auswertung des durchgeführten Krängungsversuchs mit Ermittlung des Leerschiffsgewichts und den Gewichtsschwerpunkten (VCG, LCG, TCG), Stabilitätsberechnungen für mindestens folgende Betriebszustände: aa)Schiff leer, betriebsklar,bb)Reiseanfang, Schiff voll ausgerüstet und besetzt, Tankfüllung 98 %,cc)Reiseende, Schiff wie oben, Tankfüllung 10 %,dd)weitere Ladefälle, sofern diese deutlich von den oben genannten abweichen, Schiff leer, betriebsklar, Reiseanfang, Schiff voll ausgerüstet und besetzt, Tankfüllung 98 %, Reiseende, Schiff wie oben, Tankfüllung 10 %, weitere Ladefälle, sofern diese deutlich von den oben genannten abweichen, bei Segelschiffen zusätzlich: aa)Fahren unter Standardbesegelung,bb)Fahren unter Sturmbesegelung,cc)Fahren vor Topp und Takel, Fahren unter Standardbesegelung, Fahren unter Sturmbesegelung, Fahren vor Topp und Takel, Anweisungen für den Kapitän.
+Das verwendete Material und die Materialstärken der Takelage (Masten, Spieren, stehendes und laufendes Gut) müssen anerkanntem Schiffbaustandard entsprechen. Wird die Takelage zu Umschlagzwecken genutzt, ist die maximal zulässige Tragfähigkeit zu ermitteln und zu berücksichtigen.
+
+Abschnitt 2 Stabilität
+
+13. Stabilitätshandbuch
+
+Traditionsschiffe müssen ein Stabilitätshandbuch nach dem Code über Intaktstabilität haben.
+
+13.1 Das Stabilitätshandbuch muss mindestens enthalten:
+
+a) eine allgemeine Beschreibung des Traditionsschiffes,
+
+b) eine Anleitung für den Gebrauch des Stabilitätshandbuchs,
+
+c) Generalpläne, die Angaben über wasserdichte Abteilungen, Verschlüsse, Lüftungsöffnungen, Einströmwinkel, den festen Ballast und das Freibord enthalten,
+
+d) bei Segelschiffen zusätzlich einen Segelplan,
+
+e) hydrostatische Kurven oder Tabellen und Pantokarenen, die für freien Trimm berechnet sind, für die unter normalen Betriebsbedingungen zu erwartenden Bereiche von Verdrängung und Trimm,
+
+f) einen Tankplan und eine Tabelle, in der alle Tanks verzeichnet sind, mit Volumen, Inhalt, Schwerpunkt und dem Moment freier Oberflächen,
+
+g) eine Auswertung des durchgeführten Krängungsversuchs mit Ermittlung des Leerschiffsgewichts und den Gewichtsschwerpunkten (VCG, LCG, TCG),
+
+h) Stabilitätsberechnungen für mindestens folgende Betriebszustände:
+
+aa) Schiff leer, betriebsklar,
+
+bb) Reiseanfang, Schiff voll ausgerüstet und besetzt, Tankfüllung 98 %,
+
+cc) Reiseende, Schiff wie oben, Tankfüllung 10 %,
+
+dd) weitere Ladefälle, sofern diese deutlich von den oben genannten abweichen,
+
+i) bei Segelschiffen zusätzlich:
+
+aa) Fahren unter Standardbesegelung,
+
+bb) Fahren unter Sturmbesegelung,
+
+cc) Fahren vor Topp und Takel,
+
+j) Anweisungen für den Kapitän.
 
 13.2 Die vollständigen Stabilitätsunterlagen müssen durch eine anerkannte Organisation geprüft und mit einem Prüfvermerk versehen werden.
 
-14. Stabilitätskriterien Bei der Beurteilung der Stabilität sind die Kriterien des Codes über Intaktstabilität einzuhalten, soweit nicht nachfolgend etwas anderes geregelt ist.
+14. Stabilitätskriterien
 
-14.1 Für maschinengetriebene Traditionsschiffe gilt: a)Die metazentrische Anfangshöhe muss mindestens 0,35 m betragen.b)Der Neigungswinkel durch das Personenmoment darf 10° nicht überschreiten. Das Personenmoment ist durch zusammengedrängte Personen auf einer Schiffsseite (4 Personen je 80 kg/m²) für die an Bord befindlichen Personen zu berechnen.c)Der Neigungswinkel im Drehkreis und unter Einwirkung des Personenmomentes darf 12° nicht überschreiten.d)Der statische Neigungswinkel durch Winddruck darf 12° nicht überschreiten. Die metazentrische Anfangshöhe muss mindestens 0,35 m betragen. Der Neigungswinkel durch das Personenmoment darf 10° nicht überschreiten. Das Personenmoment ist durch zusammengedrängte Personen auf einer Schiffsseite (4 Personen je 80 kg/m²) für die an Bord befindlichen Personen zu berechnen. Der Neigungswinkel im Drehkreis und unter Einwirkung des Personenmomentes darf 12° nicht überschreiten. Der statische Neigungswinkel durch Winddruck darf 12° nicht überschreiten.
+Bei der Beurteilung der Stabilität sind die Kriterien des Codes über Intaktstabilität einzuhalten, soweit nicht nachfolgend etwas anderes geregelt ist.
 
-14.2 Für Segelschiffe gilt zusätzlich: a)Die metazentrische Anfangshöhe muss mindestens 0,60 m betragen.b)Der aufrichtende Hebelarm muss im Maximum der Hebelarmkurve mindestens 0,30 m betragen.c)Der statische Neigungswinkel unter Segeln darf 20° nicht überschreiten. Falls bei einem geringeren Winkel Seite Deck zu Wasser geht, darf dieser Winkel nicht überschritten werden. Ein Plan der Segelführung ist vorzulegen, der in Abhängigkeit von der Windstärke beschreibt, wie die Einhaltung dieses Kriteriums gesichert werden kann.d)Bei gestrichenen Segeln muss ein seitlicher Winddruck entsprechend 12 Beaufort ertragen werden können.e)Verschließbare Öffnungen, durch die der Schiffskörper geflutet werden kann, dürfen nicht bei einem Krängungswinkel zu Wasser gehen, der kleiner ist als 35°.f)Die Flächen B und C der Hebelarmkurve müssen bei der zu berechnenden Kurve der krängenden Hebelarme infolge seitlichen Winddrucks immer größer oder gleich der 1,4-fachen Fläche von A und B sein:hKW = Kurve der krängenden Hebelarme infolge seitlichen Winddrucks Die metazentrische Anfangshöhe muss mindestens 0,60 m betragen. Der aufrichtende Hebelarm muss im Maximum der Hebelarmkurve mindestens 0,30 m betragen. Der statische Neigungswinkel unter Segeln darf 20° nicht überschreiten. Falls bei einem geringeren Winkel Seite Deck zu Wasser geht, darf dieser Winkel nicht überschritten werden. Ein Plan der Segelführung ist vorzulegen, der in Abhängigkeit von der Windstärke beschreibt, wie die Einhaltung dieses Kriteriums gesichert werden kann. Bei gestrichenen Segeln muss ein seitlicher Winddruck entsprechend 12 Beaufort ertragen werden können. Verschließbare Öffnungen, durch die der Schiffskörper geflutet werden kann, dürfen nicht bei einem Krängungswinkel zu Wasser gehen, der kleiner ist als 35°. Die Flächen B und C der Hebelarmkurve müssen bei der zu berechnenden Kurve der krängenden Hebelarme infolge seitlichen Winddrucks immer größer oder gleich der 1,4-fachen Fläche von A und B sein: hKW = Kurve der krängenden Hebelarme infolge seitlichen Winddrucks
+14.1 Für maschinengetriebene Traditionsschiffe gilt:
 
-15. Haupt- und Hilfsmaschinen Die folgenden Bestimmungen beziehen sich auf Verbrennungskraftanlagen.
+a) Die metazentrische Anfangshöhe muss mindestens 0,35 m betragen.
 
-15.1 Kühlwassersystem Wassergekühlte Hauptantriebsmotoren sollen, wenn bauartbedingt zulässig, mit zwei Kühlwasserpumpen versehen sein, die zweite Pumpe kann auch eine kraftbetriebene Reservepumpe sein, die über eine Schlauchverbindung angeschlossen wird. Bei Kielrohrkühlung sind im Frischwasserkühlsystem Absperrschieber an der Innenseite der Bordwand vorzusehen.
+b) Der Neigungswinkel durch das Personenmoment darf 10° nicht überschreiten. Das Personenmoment ist durch zusammengedrängte Personen auf einer Schiffsseite (4 Personen je 80 kg/m²) für die an Bord befindlichen Personen zu berechnen.
 
-15.2 Schmierölsystem Hauptantriebsmotoren sollen mit umschaltbaren Schmieröl-Doppelfiltern ausgerüstet sein. Bei Motoren, deren Schmierölversorgung aus der Motorölwanne erfolgt, können auch Einfachfilter vorgesehen werden. Sie müssen dann mit einem dem Filter nachgeschalteten Druckalarm ausgerüstet sein. Für Hilfsmotoren genügen Einfachfilter mit nachgeschaltetem Druckalarm.
+c) Der Neigungswinkel im Drehkreis und unter Einwirkung des Personenmomentes darf 12° nicht überschreiten.
+
+d) Der statische Neigungswinkel durch Winddruck darf 12° nicht überschreiten.
+
+14.2 Für Segelschiffe gilt zusätzlich:
+
+a) Die metazentrische Anfangshöhe muss mindestens 0,60 m betragen.
+
+b) Der aufrichtende Hebelarm muss im Maximum der Hebelarmkurve mindestens 0,30 m betragen.
+
+c) Der statische Neigungswinkel unter Segeln darf 20° nicht überschreiten. Falls bei einem geringeren Winkel Seite Deck zu Wasser geht, darf dieser Winkel nicht überschritten werden. Ein Plan der Segelführung ist vorzulegen, der in Abhängigkeit von der Windstärke beschreibt, wie die Einhaltung dieses Kriteriums gesichert werden kann.
+
+d) Bei gestrichenen Segeln muss ein seitlicher Winddruck entsprechend 12 Beaufort ertragen werden können.
+
+e) Verschließbare Öffnungen, durch die der Schiffskörper geflutet werden kann, dürfen nicht bei einem Krängungswinkel zu Wasser gehen, der kleiner ist als 35°.
+
+f) Die Flächen B und C der Hebelarmkurve müssen bei der zu berechnenden Kurve der krängenden Hebelarme infolge seitlichen Winddrucks immer größer oder gleich der 1,4-fachen Fläche von A und B sein:
+
+[Abbildung: siehe amtliche Fassung]
+
+hKW = Kurve der krängenden Hebelarme infolge seitlichen Winddrucks
+
+Abschnitt 3 Maschinenanlagen
+
+15. Haupt- und Hilfsmaschinen
+
+Die folgenden Bestimmungen beziehen sich auf Verbrennungskraftanlagen.
+
+15.1 Kühlwassersystem
+
+Wassergekühlte Hauptantriebsmotoren sollen, wenn bauartbedingt zulässig, mit zwei Kühlwasserpumpen versehen sein, die zweite Pumpe kann auch eine kraftbetriebene Reservepumpe sein, die über eine Schlauchverbindung angeschlossen wird. Bei Kielrohrkühlung sind im Frischwasserkühlsystem Absperrschieber an der Innenseite der Bordwand vorzusehen.
+
+15.2 Schmierölsystem
+
+Hauptantriebsmotoren sollen mit umschaltbaren Schmieröl-Doppelfiltern ausgerüstet sein. Bei Motoren, deren Schmierölversorgung aus der Motorölwanne erfolgt, können auch Einfachfilter vorgesehen werden. Sie müssen dann mit einem dem Filter nachgeschalteten Druckalarm ausgerüstet sein. Für Hilfsmotoren genügen Einfachfilter mit nachgeschaltetem Druckalarm.
 
 15.3 Brennstoffsystem
 
@@ -1076,11 +1912,17 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 15.4.2 Erfolgt der Anlassvorgang mit Druckluft, so sind zwei Anlassluftbehälter und zwei Anlassluftkompressoren vorzusehen. Davon kann einer ein handbedienbarer Kompressor sein.
 
-15.5 Abgasleitungen Bei einer nassen Abgasleitung muss sichergestellt sein, dass kein Seewasser in die Antriebsmotoren gelangen kann.
+15.5 Abgasleitungen
 
-15.6 Seilzüge/Bowdenzüge Seilzüge zur Betätigung von Hauptmotor, Wendegetriebe und Verstellpropeller sind so auszuführen, dass die Umlenkungen über Rollen von 80 mm Durchmesser erfolgen und die Seilaugen mit drei Seilklemmen zu sichern sind. Bowdenzüge sind als Gleit- und Kugelzüge auszuführen.
+Bei einer nassen Abgasleitung muss sichergestellt sein, dass kein Seewasser in die Antriebsmotoren gelangen kann.
 
-15.7 Überwachungseinrichtungen Am Steuerstand müssen mindestens für Schmieröl und Kühlwasser Kontrollanzeigen sowie dazugehörige optische und akustische Alarme installiert sein oder wahrgenommen werden können. Auch der optische und akustische Signalgeber des Bilgenalarms muss am Steuerstand oder im Ruderhaus installiert sein oder wahrgenommen werden können.
+15.6 Seilzüge/Bowdenzüge
+
+Seilzüge zur Betätigung von Hauptmotor, Wendegetriebe und Verstellpropeller sind so auszuführen, dass die Umlenkungen über Rollen von 80 mm Durchmesser erfolgen und die Seilaugen mit drei Seilklemmen zu sichern sind. Bowdenzüge sind als Gleit- und Kugelzüge auszuführen.
+
+15.7 Überwachungseinrichtungen
+
+Am Steuerstand müssen mindestens für Schmieröl und Kühlwasser Kontrollanzeigen sowie dazugehörige optische und akustische Alarme installiert sein oder wahrgenommen werden können. Auch der optische und akustische Signalgeber des Bilgenalarms muss am Steuerstand oder im Ruderhaus installiert sein oder wahrgenommen werden können.
 
 16. Maschinenbauliche Einrichtungen
 
@@ -1088,15 +1930,25 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 16.1.1 Traditionsschiffe müssen mit zwei Lenzpumpen ausgerüstet sein. Eine Lenzpumpe muss kraftbetrieben und kann an den Hauptantriebsmotor angehängt sein. Die zweite Lenzpumpe muss von der Hauptantriebsanlage unabhängig und kann eine Handlenzpumpe sein.
 
-16.1.2 Auf Traditionsschiffen unter 15 m Länge ist eine Handlenzpumpe mit einem Fördervolumen von mindestens 5 m3/h ausreichend.
+16.1.2 Auf Traditionsschiffen unter 15 m Länge ist eine Handlenzpumpe mit einem Fördervolumen von mindestens 5 m³/h ausreichend.
 
 16.1.3 Die kraftbetriebenen Lenzpumpen und die Handlenzpumpen müssen aus allen Abteilungen des Traditionsschiffes – mit Ausnahme der Vorpiek – lenzen können.
 
 16.1.4 Transportable motorbetriebene Lenzpumpen können die festeingebauten kraftbetriebenen Lenzpumpen und Handlenzpumpen nicht ersetzen.
 
-16.1.5 Kraftbetriebene Lenzpumpen müssen folgendes Fördervolumen haben: Länge des SchiffesMindest-Fördervolumen einer kraftbetriebenen Lenzpumpe> 15 m 8 m3/h> 20 m12 m3/h> 40 m15 m3/h
+16.1.5 Kraftbetriebene Lenzpumpen müssen folgendes Fördervolumen haben:
 
-16.1.6 In kombinierten Lenz-/Seewassersystemen sind nachstehende Armaturen (z. B. Rückschlagventile, Unterlaufhähne) einzubauen: a)auf der Druckseite der Pumpe ein Rückschlagventil oder die Austrittsleitung im Bogen hochgeführt und der Austritt ausreichend hoch über der Wasserlinie endend,b)auf der Saugseite der Pumpe zwei Rückschlagventile oder ein Unterlaufhahn und ein Rückschlagventil oder ein L-Hahn (kein T-Hahn) und ein Rückschlagventil. auf der Druckseite der Pumpe ein Rückschlagventil oder die Austrittsleitung im Bogen hochgeführt und der Austritt ausreichend hoch über der Wasserlinie endend, auf der Saugseite der Pumpe zwei Rückschlagventile oder ein Unterlaufhahn und ein Rückschlagventil oder ein L-Hahn (kein T-Hahn) und ein Rückschlagventil.
+| Länge des Schiffes | Mindest-Fördervolumen einer kraftbetriebenen Lenzpumpe |
+| --- | --- |
+| > 15 m | 8 m³/h |
+| > 20 m | 12 m³/h |
+| > 40 m | 15 m³/h |
+
+16.1.6 In kombinierten Lenz-/Seewassersystemen sind nachstehende Armaturen (z. B. Rückschlagventile, Unterlaufhähne) einzubauen:
+
+a) auf der Druckseite der Pumpe ein Rückschlagventil oder die Austrittsleitung im Bogen hochgeführt und der Austritt ausreichend hoch über der Wasserlinie endend,
+
+b) auf der Saugseite der Pumpe zwei Rückschlagventile oder ein Unterlaufhahn und ein Rückschlagventil oder ein L-Hahn (kein T-Hahn) und ein Rückschlagventil.
 
 16.1.7 Bei einem vom Seewassersystem getrennten Lenzsystem reicht auf der Saugseite ein Rückschlagventil aus; auf der Druckseite der Pumpen sind die Armaturen wie bei einem kombinierten Lenz-/Seewassersystem auszuführen.
 
@@ -1110,13 +1962,17 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 16.2.2 Lüfteröffnungen von Maschinenräumen sind mit von außen verschließbaren Brandklappen oder Seeschlagblenden zu versehen.
 
-17. Wellenanlage, Ruderanlage, Propeller und Seeventile Wellenanlage, Ruderanlage, Propeller und Seeventile müssen anerkanntem Schiffbaustandard entsprechen.
+17. Wellenanlage, Ruderanlage, Propeller und Seeventile
+
+Wellenanlage, Ruderanlage, Propeller und Seeventile müssen anerkanntem Schiffbaustandard entsprechen.
 
 18. Überwachungsbedürftige Anlagen
 
 18.1 Für überwachungsbedürftige Anlagen gilt Abschnitt 3 sowie § 19 Absatz 2 und 5 der Betriebssicherheitsverordnung entsprechend.
 
-18.2 Dampfkesselanlagen Dampfkesselanlagen, die nicht den Bestimmungen des Teils 8 unterliegen, müssen grundsätzlich so gebaut und ausgerüstet sein, dass die Sicherheit des Schiffsbetriebs gewährleistet ist.
+18.2 Dampfkesselanlagen
+
+Dampfkesselanlagen, die nicht den Bestimmungen des Teils 8 unterliegen, müssen grundsätzlich so gebaut und ausgerüstet sein, dass die Sicherheit des Schiffsbetriebs gewährleistet ist.
 
 18.3 Druckbehälter
 
@@ -1128,25 +1984,53 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 18.3.4 Druckbehälter müssen so ausgeführt sein, dass sie gefahrlos drucklos gemacht und entleert werden können. Kann Kondenswasser entstehen, muss der Behälter mit einer Entwässerungsmöglichkeit versehen sein.
 
-18.4 Flüssiggasanlagen Flüssiggasanlagen müssen den allgemein anerkannten Regeln der Technik entsprechen. Die Übereinstimmung mit diesen Regeln ist durch einen anerkannten Sachverständigen (nach Kapitel 1 Regel 11.7) zu bescheinigen. In geschlossenen Räumen dürfen Flüssiggasanlagen nur betrieben werden, wenn sie mit geeigneten Warneinrichtungen für gesundheitsgefährdende Konzentrationen von Kohlenmonoxid sowie für explosionsfähige Gas-Luftgemische ausgestattet sind.
+18.4 Flüssiggasanlagen
 
-18.5 Öfen und Herde Öfen und Herde müssen sicher befestigt und von Bauteilen so weit entfernt sein, dass keine Brandgefahr besteht. Fußböden und brennbare Bauteile in der Nähe müssen gegen Wärmeeinwirkung geschützt sein. Unter ölgefeuerten Öfen und Herden sind öldichte Wannen anzuordnen. Rauchrohre müssen mit Steigung auf kürzestem Weg ins Freie führen und so verlegt sein, dass der erforderliche Zug vorhanden ist. Begrenzungsklappen müssen so gebaut sein, dass mindestens ein Viertel des Abzugsquerschnitts frei bleibt. Räume, in denen ölbefeuerte, kohlebefeuerte oder gasbetriebene Öfen und Herde aufgestellt sind, müssen nicht absperrbare Lüftungsöffnungen haben, die eine ausreichende Luftzufuhr gewährleisten.
+Flüssiggasanlagen müssen den allgemein anerkannten Regeln der Technik entsprechen. Die Übereinstimmung mit diesen Regeln ist durch einen anerkannten Sachverständigen (nach Kapitel 1 Regel 11.7) zu bescheinigen. In geschlossenen Räumen dürfen Flüssiggasanlagen nur betrieben werden, wenn sie mit geeigneten Warneinrichtungen für gesundheitsgefährdende Konzentrationen von Kohlenmonoxid sowie für explosionsfähige Gas-Luftgemische ausgestattet sind.
 
-19. Allgemeines Elektrische Anlagen dürfen nur als Niederspannungsanlagen, die den allgemein anerkannten Regeln der Technik entsprechen, ausgeführt werden.
+18.5 Öfen und Herde
 
-20. Elektrische Betriebsmittel Kabel müssen schwer entflammbar, selbst verlöschend und widerstandsfähig gegen Wasser und Öl sein. Einzelkabel und -leitungen gelten als schwer entflammbar, wenn sie die Prüfanforderungen hinsichtlich der Flammausbreitung nach DIN EN 60332-1-1, Ausgabe Juni 2005, erfüllen. Kabel- und Leitungsbündel gelten als bündelbrandsicher, wenn sie als Einzelkabel schwer entflammbar sind und, im Bündel verlegt, die Prüfanforderungen hinsichtlich der Flammausbreitung nach DIN EN 60332-1-3, Ausgabe Juni 2005, Kategorie A/F, erfüllen. Sofern die vorhandene Installation den allgemein anerkannten Regeln der Technik entspricht, müssen schwer entflammbare Kabel erst bei Neuinstallation verwendet werden.
+Öfen und Herde müssen sicher befestigt und von Bauteilen so weit entfernt sein, dass keine Brandgefahr besteht. Fußböden und brennbare Bauteile in der Nähe müssen gegen Wärmeeinwirkung geschützt sein. Unter ölgefeuerten Öfen und Herden sind öldichte Wannen anzuordnen. Rauchrohre müssen mit Steigung auf kürzestem Weg ins Freie führen und so verlegt sein, dass der erforderliche Zug vorhanden ist. Begrenzungsklappen müssen so gebaut sein, dass mindestens ein Viertel des Abzugsquerschnitts frei bleibt. Räume, in denen ölbefeuerte, kohlebefeuerte oder gasbetriebene Öfen und Herde aufgestellt sind, müssen nicht absperrbare Lüftungsöffnungen haben, die eine ausreichende Luftzufuhr gewährleisten.
 
-21. Betriebsbedingungen Elektrische Einrichtungen müssen so gekapselt oder eingebaut sein, dass sie nicht durch Wasser, Feuchtigkeit, Brennstoff und Öle aller Art beschädigt werden können. Sie müssen geeignet sein für eine Umgebungstemperatur von bis zu 45 °C und einer Schlagseite bis zu 30°.
+Abschnitt 4 Elektrische Anlagen
 
-22. Systeme von Niederspannungsanlagen Folgende Verteilungssysteme sind zugelassen:
+19. Allgemeines
 
-22.1 Für Gleichstrom und 1-Phasen-Wechselstrom: a)2-Leiter, von denen der eine geerdet ist (L1/N/PE);b)1-Leiter und Schiffskörperrückleitung, nur für örtlich begrenzte Anlagen (wie Startanlagen eines Verbrennungsmotors (L1/PEN);c)2-Leiter isoliert vom Schiffskörper (L1/L2/PE). 2-Leiter, von denen der eine geerdet ist (L1/N/PE); 1-Leiter und Schiffskörperrückleitung, nur für örtlich begrenzte Anlagen (wie Startanlagen eines Verbrennungsmotors (L1/PEN); 2-Leiter isoliert vom Schiffskörper (L1/L2/PE).
+Elektrische Anlagen dürfen nur als Niederspannungsanlagen, die den allgemein anerkannten Regeln der Technik entsprechen, ausgeführt werden.
 
-22.2 Für Drehstrom (3-Phasen-Wechselstrom): a)4-Leiter mit geerdetem Sternpunkt ohne Schiffskörperrückleitung (L1/L2/L3/N/PE) = (TN-S-Netz) oder (TT-Netz);b)3-Leiter isoliert vom Schiffskörper (L1/L2/L3/PE) = (IT-Netz);c)3-Leiter mit geerdetem Sternpunkt und Schiffskörperrückleitung, jedoch nicht für Endstromkreise (L1/L2/L3/PEN). 4-Leiter mit geerdetem Sternpunkt ohne Schiffskörperrückleitung (L1/L2/L3/N/PE) = (TN-S-Netz) oder (TT-Netz); 3-Leiter isoliert vom Schiffskörper (L1/L2/L3/PE) = (IT-Netz); 3-Leiter mit geerdetem Sternpunkt und Schiffskörperrückleitung, jedoch nicht für Endstromkreise (L1/L2/L3/PEN).
+20. Elektrische Betriebsmittel
+
+Kabel müssen schwer entflammbar, selbst verlöschend und widerstandsfähig gegen Wasser und Öl sein. Einzelkabel und -leitungen gelten als schwer entflammbar, wenn sie die Prüfanforderungen hinsichtlich der Flammausbreitung nach DIN EN 60332-1-1, Ausgabe Juni 2005, erfüllen. Kabel- und Leitungsbündel gelten als bündelbrandsicher, wenn sie als Einzelkabel schwer entflammbar sind und, im Bündel verlegt, die Prüfanforderungen hinsichtlich der Flammausbreitung nach DIN EN 60332-1-3, Ausgabe Juni 2005, Kategorie A/F, erfüllen. Sofern die vorhandene Installation den allgemein anerkannten Regeln der Technik entspricht, müssen schwer entflammbare Kabel erst bei Neuinstallation verwendet werden.
+
+21. Betriebsbedingungen
+
+Elektrische Einrichtungen müssen so gekapselt oder eingebaut sein, dass sie nicht durch Wasser, Feuchtigkeit, Brennstoff und Öle aller Art beschädigt werden können. Sie müssen geeignet sein für eine Umgebungstemperatur von bis zu 45 °C und einer Schlagseite bis zu 30°.
+
+22. Systeme von Niederspannungsanlagen
+
+Folgende Verteilungssysteme sind zugelassen:
+
+22.1 Für Gleichstrom und 1-Phasen-Wechselstrom:
+
+a) 2-Leiter, von denen der eine geerdet ist (L1/N/PE);
+
+b) 1-Leiter und Schiffskörperrückleitung, nur für örtlich begrenzte Anlagen (wie Startanlagen eines Verbrennungsmotors (L1/PEN);
+
+c) 2-Leiter isoliert vom Schiffskörper (L1/L2/PE).
+
+22.2 Für Drehstrom (3-Phasen-Wechselstrom):
+
+a) 4-Leiter mit geerdetem Sternpunkt ohne Schiffskörperrückleitung (L1/L2/L3/N/PE) = (TN-S-Netz) oder (TT-Netz);
+
+b) 3-Leiter isoliert vom Schiffskörper (L1/L2/L3/PE) = (IT-Netz);
+
+c) 3-Leiter mit geerdetem Sternpunkt und Schiffskörperrückleitung, jedoch nicht für Endstromkreise (L1/L2/L3/PEN).
 
 22.3 Die Berufsgenossenschaft kann die Verwendung anderer Verteilungssysteme zulassen.
 
-23. Kabel und Leitungen Kabel und Leitungen dürfen nicht höher belastet und gesichert werden als nach der Leiterzahl und dem Leitungsquerschnitt zulässig. Der Schiffsrumpf darf nicht als Leiter benutzt werden.
+23. Kabel und Leitungen
+
+Kabel und Leitungen dürfen nicht höher belastet und gesichert werden als nach der Leiterzahl und dem Leitungsquerschnitt zulässig. Der Schiffsrumpf darf nicht als Leiter benutzt werden.
 
 24. Installation
 
@@ -1162,25 +2046,58 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 24.6 Steckdosen und sonstige elektrische Betriebsmittel unter zu öffnenden Bullaugen und Fenstern sind nicht zugelassen.
 
-25. Schalttafeln und -schränke Schalttafeln und -schränke müssen so beschaffen sein, dass sie das Auswechseln von Sicherungen und das Bedienen von Rückstelleinrichtungen von außen zulassen. Die Gehäuse müssen aus Metall oder einem schwer entflammbaren Werkstoff bestehen.
+25. Schalttafeln und -schränke
 
-26. Sicherungen und Schalter Zum Abschalten der Bordnetzbatterien ist ein Hauptschalter vorzusehen. Jeder Generator ist gegen Kurzschluss und Überlast zu schützen. Alle Stromkreise müssen an der Hauptschalttafel spannungslos gemacht werden können. Betriebswichtige Verbraucher sind grundsätzlich einzeln abzusichern und einzeln zu schalten. Positionslaternen oder sonstige Navigationslichter müssen mindestens als getrennte Gruppe abgesichert und schaltbar sein. Verbraucher mit einem Nennstrom über 16 A müssen über einen getrennten Stromkreis eingespeist und abgesichert werden.
+Schalttafeln und -schränke müssen so beschaffen sein, dass sie das Auswechseln von Sicherungen und das Bedienen von Rückstelleinrichtungen von außen zulassen. Die Gehäuse müssen aus Metall oder einem schwer entflammbaren Werkstoff bestehen.
 
-27. Mindestschutzarten Die Mindestschutzarten der elektrischen Geräte müssen der nachstehenden Tabelle entsprechen: AufstellungsortMindestschutzartMotoren-, Betriebs- und KontrollräumeIP 23Unter Deck, Wohnräume, KajütenIP 20Kombüsen, sanitäre RäumeIP 44Geschlossener SteuerstandIP 23Freies Deck, offene SteuerständeIP 55Geräte, die überflutet werden könnenIP 56Lüfterschächte zum offenen DeckIP 44Akkuräume, -schränke, -kästenIP 44
+26. Sicherungen und Schalter
 
-28. Akkumulatoren Akkumulatoren sind in gut be- und entlüfteten Kästen, Schränken oder Räumen aufzustellen, die der Wartung gut zugänglich sind. Sie müssen so beschaffen sein, dass ein Verrutschen und ein Auslaufen des Elektrolyts bis 40° Neigung verhindert wird. Bei Akkumulatoren mit einer Ladeleistung über 2 kW sind die Behälter oder Räume zum freien Deck hin zu be- und entlüften.
+Zum Abschalten der Bordnetzbatterien ist ein Hauptschalter vorzusehen. Jeder Generator ist gegen Kurzschluss und Überlast zu schützen. Alle Stromkreise müssen an der Hauptschalttafel spannungslos gemacht werden können. Betriebswichtige Verbraucher sind grundsätzlich einzeln abzusichern und einzeln zu schalten. Positionslaternen oder sonstige Navigationslichter müssen mindestens als getrennte Gruppe abgesichert und schaltbar sein. Verbraucher mit einem Nennstrom über 16 A müssen über einen getrennten Stromkreis eingespeist und abgesichert werden.
 
-29. Motor- und Verbraucherbatterie Entsprechend der notwendigen Kapazitäten müssen mindestens eine Motor- und eine Verbraucherbatterie vorhanden sein.
+27. Mindestschutzarten
 
-30. Ersatzstromquelle Traditionsschiffe müssen mit einer Ersatzstromquelle ausgerüstet sein, die sich außerhalb des Maschinenraums befinden muss. Diese Ersatzstromquelle muss mindestens sechs Stunden lang den Betrieb der vorgeschriebenen Funkanlage sicherstellen können.
+Die Mindestschutzarten der elektrischen Geräte müssen der nachstehenden Tabelle entsprechen:
 
-31. Hilfsbatterien Traditionsschiffe außerhalb küstennaher Seegewässer müssen zusätzlich mit mindestens einer Hilfsbatterie oder einer Ersatzstromquelle ausgestattet sein, die mindestens sechs Stunden lang die Navigationslichter und die Notbeleuchtung in Unterkünften und Maschinenraum mit Strom versorgt.
+| Aufstellungsort | Mindestschutzart |
+| --- | --- |
+| Motoren-, Betriebs- und Kontrollräume | IP 23 |
+| Unter Deck, Wohnräume, Kajüten | IP 20 |
+| Kombüsen, sanitäre Räume | IP 44 |
+| Geschlossener Steuerstand | IP 23 |
+| Freies Deck, offene Steuerstände | IP 55 |
+| Geräte, die überflutet werden können | IP 56 |
+| Lüfterschächte zum offenen Deck | IP 44 |
+| Akkuräume, -schränke, -kästen | IP 44 |
 
-32. Prinzipschaltplan Für jedes Traditionsschiff muss bei der Berufsgenossenschaft ein Prinzipschaltplan der elektrischen Anlagen eingereicht werden, der die grundsätzlichen Schaltungen der Energieerzeugung, -speicherung und -verteilung zeigt, mit Leistungsangaben für Generatoren, Akkumulatoren, Verbraucher einschließlich deren Absicherung.
+28. Akkumulatoren
+
+Akkumulatoren sind in gut be- und entlüfteten Kästen, Schränken oder Räumen aufzustellen, die der Wartung gut zugänglich sind. Sie müssen so beschaffen sein, dass ein Verrutschen und ein Auslaufen des Elektrolyts bis 40° Neigung verhindert wird. Bei Akkumulatoren mit einer Ladeleistung über 2 kW sind die Behälter oder Räume zum freien Deck hin zu be- und entlüften.
+
+29. Motor- und Verbraucherbatterie
+
+Entsprechend der notwendigen Kapazitäten müssen mindestens eine Motor- und eine Verbraucherbatterie vorhanden sein.
+
+30. Ersatzstromquelle
+
+Traditionsschiffe müssen mit einer Ersatzstromquelle ausgerüstet sein, die sich außerhalb des Maschinenraums befinden muss. Diese Ersatzstromquelle muss mindestens sechs Stunden lang den Betrieb der vorgeschriebenen Funkanlage sicherstellen können.
+
+31. Hilfsbatterien
+
+Traditionsschiffe außerhalb küstennaher Seegewässer müssen zusätzlich mit mindestens einer Hilfsbatterie oder einer Ersatzstromquelle ausgestattet sein, die mindestens sechs Stunden lang die Navigationslichter und die Notbeleuchtung in Unterkünften und Maschinenraum mit Strom versorgt.
+
+32. Prinzipschaltplan
+
+Für jedes Traditionsschiff muss bei der Berufsgenossenschaft ein Prinzipschaltplan der elektrischen Anlagen eingereicht werden, der die grundsätzlichen Schaltungen der Energieerzeugung, -speicherung und -verteilung zeigt, mit Leistungsangaben für Generatoren, Akkumulatoren, Verbraucher einschließlich deren Absicherung.
+
+Kapitel 3 Brandschutz
 
 1. Begriffsbestimmungen
 
-1.1 Die nachfolgenden Vorschriften verwenden die gleichen Begriffe, wie sie im SOLAS-Übereinkommen aufgeführt sind, jedoch mit folgenden Ausnahmen: a)Räume, welche die Hauptantriebsanlage enthalten, sind als „Hauptmaschinenräume“ bezeichnet.b)Alle anderen Räume, die maschinelle Anlagen enthalten, sind als „Hilfsmaschinenräume“ bezeichnet. Räume, welche die Hauptantriebsanlage enthalten, sind als „Hauptmaschinenräume“ bezeichnet. Alle anderen Räume, die maschinelle Anlagen enthalten, sind als „Hilfsmaschinenräume“ bezeichnet.
+1.1 Die nachfolgenden Vorschriften verwenden die gleichen Begriffe, wie sie im SOLAS-Übereinkommen aufgeführt sind, jedoch mit folgenden Ausnahmen:
+
+a) Räume, welche die Hauptantriebsanlage enthalten, sind als „Hauptmaschinenräume“ bezeichnet.
+
+b) Alle anderen Räume, die maschinelle Anlagen enthalten, sind als „Hilfsmaschinenräume“ bezeichnet.
 
 1.2 Sind Maschinenräume und Kesselräume nicht vollständig voneinander getrennt, so sind sie als zusammenhängender Maschinen- und Kesselraum anzusehen.
 
@@ -1194,7 +2111,9 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 2.1.3 Regel 2.1.2 gilt nicht für Traditionsschiffe, die aus Holz gebaut sind.
 
-2.2 Treppen Treppen sollen unabhängig vom verwendeten Werkstoff eine Stahlunterkonstruktion besitzen. Treppen im Unterkunfts- und Wirtschaftsbereich, die durch mehrere Decks führen (Treppenhäuser), müssen eingeschachtet sein und in allen Decks mit selbst schließenden Türen versehen sein. Die Einschachtung soll aus Stahl bestehen; besteht sie aus Holz, muss sie soweit wie möglich von außen mit nicht brennbarem Material isoliert sein.
+2.2 Treppen
+
+Treppen sollen unabhängig vom verwendeten Werkstoff eine Stahlunterkonstruktion besitzen. Treppen im Unterkunfts- und Wirtschaftsbereich, die durch mehrere Decks führen (Treppenhäuser), müssen eingeschachtet sein und in allen Decks mit selbst schließenden Türen versehen sein. Die Einschachtung soll aus Stahl bestehen; besteht sie aus Holz, muss sie soweit wie möglich von außen mit nicht brennbarem Material isoliert sein.
 
 2.3 Türen
 
@@ -1232,17 +2151,38 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 2.6.3 Sind Vorhänge, Gardinen und sonstige Textilien vorhanden, müssen sie mindestens aus schwer entflammbarem Werkstoff bestehen.
 
-2.7 Kochstellen Der Bereich um und über Kochstellen muss gegen Flammen- und Wärmeeinwirkungen geschützt sein.
+2.7 Kochstellen
+
+Der Bereich um und über Kochstellen muss gegen Flammen- und Wärmeeinwirkungen geschützt sein.
 
 3. Maschinenräume
 
-3.1 Allgemeines Maschinenräume müssen von allen Unterkunfts- und Wirtschaftsräumen sowie der Brücke getrennt sein. In Haupt- und Hilfsmaschinenräumen sind Decks und Decken, Quer- und Längsschotte, wenn sie aus brennbaren Werkstoffen bestehen, so zu isolieren und zu schützen, dass im Brandfall mindestens die Schutzwirkung eines schaumschichtbildenden Anstrichs erreicht wird. Bei Neubauten, Reparaturen und Umbauten sind im Bereich des Maschinenraumes zugelassene Werkstoffe zu verwenden, die nicht brennbar oder mindestens schwer entflammbar sind. Bei Verbrennungskraftmaschinen kann anstelle dieser Schutzmaßnahmen eine Einkapselung der Maschine, bestehend aus nicht brennbaren, isolierten oder isolierend wirkenden Platten vorgesehen sein.
+3.1 Allgemeines
 
-3.2 Feuerlöschanlagen In Hauptmaschinenräumen, in denen sich Verbrennungskraftmaschinen befinden, muss eine fest eingebaute geeignete Feuerlöschanlage vorhanden sein. Eine fest eingebaute Feuerlöschanlage kann eines der folgenden Systeme sein: a)ein fest eingebautes Gas- oder Schaum-Feuerlöschsystem, das den Vorschriften des Internationalen Codes für Brandsicherheitssysteme entspricht;b)eine Aerosol-Anlage. ein fest eingebautes Gas- oder Schaum-Feuerlöschsystem, das den Vorschriften des Internationalen Codes für Brandsicherheitssysteme entspricht; eine Aerosol-Anlage. Bei kleinen, unzugänglichen Maschinenräumen oder eingekapselten Verbrennungsmotoren muss ein Feuerlöschdurchlass in der Zugangstür oder ein oder mehrere Feuerlöschdurchlässe in der Umschottung mit daneben angeordneten tragbaren Feuerlöschern vorhanden sein. Die Anzahl der Feuerlöscher richtet sich nach der effektiven Gesamtleistung (Regel 3.3.1).
+Maschinenräume müssen von allen Unterkunfts- und Wirtschaftsräumen sowie der Brücke getrennt sein. In Haupt- und Hilfsmaschinenräumen sind Decks und Decken, Quer- und Längsschotte, wenn sie aus brennbaren Werkstoffen bestehen, so zu isolieren und zu schützen, dass im Brandfall mindestens die Schutzwirkung eines schaumschichtbildenden Anstrichs erreicht wird. Bei Neubauten, Reparaturen und Umbauten sind im Bereich des Maschinenraumes zugelassene Werkstoffe zu verwenden, die nicht brennbar oder mindestens schwer entflammbar sind. Bei Verbrennungskraftmaschinen kann anstelle dieser Schutzmaßnahmen eine Einkapselung der Maschine, bestehend aus nicht brennbaren, isolierten oder isolierend wirkenden Platten vorgesehen sein.
+
+3.2 Feuerlöschanlagen
+
+In Hauptmaschinenräumen, in denen sich Verbrennungskraftmaschinen befinden, muss eine fest eingebaute geeignete Feuerlöschanlage vorhanden sein. Eine fest eingebaute Feuerlöschanlage kann eines der folgenden Systeme sein:
+
+a) ein fest eingebautes Gas- oder Schaum-Feuerlöschsystem, das den Vorschriften des Internationalen Codes für Brandsicherheitssysteme entspricht;
+
+b) eine Aerosol-Anlage.
+
+Bei kleinen, unzugänglichen Maschinenräumen oder eingekapselten Verbrennungsmotoren muss ein Feuerlöschdurchlass in der Zugangstür oder ein oder mehrere Feuerlöschdurchlässe in der Umschottung mit daneben angeordneten tragbaren Feuerlöschern vorhanden sein. Die Anzahl der Feuerlöscher richtet sich nach der effektiven Gesamtleistung (Regel 3.3.1).
 
 3.3 Feuerlöscher
 
-3.3.1 In Maschinenräumen müssen mindestens folgende tragbare Schaum- oder Pulverlöscher vorhanden sein: Effektive GesamtleistungAnzahl Feuerlöscherunter 100 kW1von 100 kW bis unter 500 kW2von 500 kW bis 1 000 kW3und je angefangene weitere 1 000 kW1 zusätzlicher Feuerlöscher Die Feuerlöscher sind so anzuordnen, dass man von jedem Punkt des Raumes auf einem Weg von nicht mehr als 10 m einen Feuerlöscher erreichen kann.
+3.3.1 In Maschinenräumen müssen mindestens folgende tragbare Schaum- oder Pulverlöscher vorhanden sein:
+
+| Effektive Gesamtleistung | Anzahl Feuerlöscher |
+| --- | --- |
+| unter 100 kW | 1 |
+| von 100 kW bis unter 500 kW | 2 |
+| von 500 kW bis 1 000 kW | 3 |
+| und je angefangene weitere 1 000 kW | 1 zusätzlicher Feuerlöscher |
+
+Die Feuerlöscher sind so anzuordnen, dass man von jedem Punkt des Raumes auf einem Weg von nicht mehr als 10 m einen Feuerlöscher erreichen kann.
 
 3.3.2 In Maschinenräumen, in denen sich Dampfturbinen oder Dampfmaschinen befinden, müssen mindestens zwei Feuerlöscher vorhanden sein, von denen mindestens einer ein Pulverlöscher mit 12 kg Inhalt sein muss.
 
@@ -1254,21 +2194,33 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 3.4.1 Alle Öffnungen in Maschinenräumen und alle Öffnungen in Schornsteinen müssen mit geeigneten Verschlusseinrichtungen versehen sein.
 
-3.4.2 Es müssen Einrichtungen vorhanden sein, die sich außerhalb der betreffenden Räume, für die sie vorgesehen sind, befinden und die Folgendes ermöglichen: a)Das Öffnen und Schließen von Oberlichtern, das Schließen von Öffnungen in Schornsteinen und das Schließen von Lüfterbrandklappen,b)das Schließen von Türen,c)das Abstellen von Lüftern, Druck- und Saugzuggebläsen, Brennstoff-Förderpumpen und -tanks, Brennstoff-Betriebspumpen, Schmieröl-Betriebspumpen, Ölseparatoren, Ölfeuerungen und anderen, ähnlichen Pumpen. Das Öffnen und Schließen von Oberlichtern, das Schließen von Öffnungen in Schornsteinen und das Schließen von Lüfterbrandklappen, das Schließen von Türen, das Abstellen von Lüftern, Druck- und Saugzuggebläsen, Brennstoff-Förderpumpen und -tanks, Brennstoff-Betriebspumpen, Schmieröl-Betriebspumpen, Ölseparatoren, Ölfeuerungen und anderen, ähnlichen Pumpen.
+3.4.2 Es müssen Einrichtungen vorhanden sein, die sich außerhalb der betreffenden Räume, für die sie vorgesehen sind, befinden und die Folgendes ermöglichen:
+
+a) Das Öffnen und Schließen von Oberlichtern, das Schließen von Öffnungen in Schornsteinen und das Schließen von Lüfterbrandklappen,
+
+b) das Schließen von Türen,
+
+c) das Abstellen von Lüftern, Druck- und Saugzuggebläsen, Brennstoff-Förderpumpen und -tanks, Brennstoff-Betriebspumpen, Schmieröl-Betriebspumpen, Ölseparatoren, Ölfeuerungen und anderen, ähnlichen Pumpen.
 
 3.4.3 Glasscheiben in Oberlichtern müssen wenigstens aus Drahtglas bestehen. Oberlichter für Maschinenräume dürfen entweder keine Glasscheiben enthalten oder müssen zusätzlich Stahlblenden haben.
 
 3.4.4 In den Begrenzungen von Maschinenräumen dürfen keine Fenster eingebaut sein. Dies gilt nicht für Sichtfenster in Kontrollräumen, die innerhalb des Maschinenraumes angeordnet sind.
 
-3.5 Abgas- und Dampfsysteme Bauteile von Abgas- und Dampfsystemen müssen vollständig isoliert sein; die Isolierung muss nicht brennbar sein. Im Bereich des Motors muss die Isolierung vollständig mit einer Stahlblechverkleidung versehen sein.
+3.5 Abgas- und Dampfsysteme
+
+Bauteile von Abgas- und Dampfsystemen müssen vollständig isoliert sein; die Isolierung muss nicht brennbar sein. Im Bereich des Motors muss die Isolierung vollständig mit einer Stahlblechverkleidung versehen sein.
 
 4. Vorkehrungen für Brennstoffe, Schmieröle und sonstige entzündbare Flüssigkeiten
 
-4.1 Feste Brennstoffe Kohlebunker müssen Zugänge oder andere Öffnungen haben, über die die Wasserstrahlen aus der Wasser-Feuerlöschanlage in die Bunker eingeleitet werden können.
+4.1 Feste Brennstoffe
+
+Kohlebunker müssen Zugänge oder andere Öffnungen haben, über die die Wasserstrahlen aus der Wasser-Feuerlöschanlage in die Bunker eingeleitet werden können.
 
 4.2 Flüssige Brennstoffe
 
-4.2.1 Flammpunkt Es darf kein flüssiger Brennstoff mit einem Flammpunkt unter 43 °C verwendet werden. Benzin für den Betrieb von Außenbordmotoren darf nur in einem besonderen Raum, kleinem Store oder Verschlag auf dem freien Deck gelagert werden, die möglichst weit von den Unterkunfts- und Wirtschaftsräumen, den Kontrollstationen und Maschinenräumen entfernt und gut belüftet sind.
+4.2.1 Flammpunkt
+
+Es darf kein flüssiger Brennstoff mit einem Flammpunkt unter 43 °C verwendet werden. Benzin für den Betrieb von Außenbordmotoren darf nur in einem besonderen Raum, kleinem Store oder Verschlag auf dem freien Deck gelagert werden, die möglichst weit von den Unterkunfts- und Wirtschaftsräumen, den Kontrollstationen und Maschinenräumen entfernt und gut belüftet sind.
 
 4.2.2 Brennstoffsystem
 
@@ -1282,23 +2234,51 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 4.2.3 Flüssiger Brennstoff darf nicht in Vorpiektanks gelagert werden.
 
-4.3 Schmieröle Bei der Lagerung, Verteilung und Verwendung von Öl, das in Schmiersystemen verwendet wird, sind die Regelungen für flüssigen Brennstoff entsprechend anzuwenden. Durchflussschaugläser in Schmiersystemen müssen eine ausreichende Widerstandsfähigkeit gegen Feuer haben.
+4.3 Schmieröle
 
-4.4 Sonstige entzündbare Flüssigkeiten Bei sonstigen entzündbaren Ölen und Flüssigkeiten sind in Abhängigkeit von ihrem Gefährdungspotential die Regeln für flüssige Brennstoffe anzuwenden.
+Bei der Lagerung, Verteilung und Verwendung von Öl, das in Schmiersystemen verwendet wird, sind die Regelungen für flüssigen Brennstoff entsprechend anzuwenden. Durchflussschaugläser in Schmiersystemen müssen eine ausreichende Widerstandsfähigkeit gegen Feuer haben.
+
+4.4 Sonstige entzündbare Flüssigkeiten
+
+Bei sonstigen entzündbaren Ölen und Flüssigkeiten sind in Abhängigkeit von ihrem Gefährdungspotential die Regeln für flüssige Brennstoffe anzuwenden.
 
 5. Fluchtwege
 
-5.1 Begriffsbestimmungen Fluchtwege können sein: a)Treppen,b)Leitern (nicht brennbarer Werkstoff),c)Türen zu freien Decks,d)Türen zu anderen Räumen, von denen aus das freie Deck sicher erreicht werden kann,e)Schächte mit Steigeisen,f)kleine Luken, Notausstiege oder schnell zu öffnende Fenster von Räumen, in denen sich normalerweise nur wenige Personen aufhalten.Aufzüge gelten nicht als Fluchtwege. Treppen, Leitern (nicht brennbarer Werkstoff), Türen zu freien Decks, Türen zu anderen Räumen, von denen aus das freie Deck sicher erreicht werden kann, Schächte mit Steigeisen, kleine Luken, Notausstiege oder schnell zu öffnende Fenster von Räumen, in denen sich normalerweise nur wenige Personen aufhalten.
+5.1 Begriffsbestimmungen
+
+Fluchtwege können sein:
+
+a) Treppen,
+
+b) Leitern (nicht brennbarer Werkstoff),
+
+c) Türen zu freien Decks,
+
+d) Türen zu anderen Räumen, von denen aus das freie Deck sicher erreicht werden kann,
+
+e) Schächte mit Steigeisen,
+
+f) kleine Luken, Notausstiege oder schnell zu öffnende Fenster von Räumen, in denen sich normalerweise nur wenige Personen aufhalten.
+
+Aufzüge gelten nicht als Fluchtwege.
 
 5.2 Beschaffenheit
 
 5.2.1 Die lichte Weite der Schachtausgänge, kleinen Luken und Notausstiege soll möglichst 600 x 600 mm, sie muss jedoch mindestens 400 x 400 mm betragen.
 
-5.2.2 Die Durchstiegsöffnungen von zu öffnenden Fenstern müssen mindestens folgende Abmessungen haben: Runde Fenster– 385 mm Durchmesser,rechteckige Fenster– 0,16 m2 Fläche, wobei keine der Kantenlängen 350 mm unterschreiten darf. Nur mit einem Schlüssel zu öffnende Fenster gelten als Festfenster.
+5.2.2 Die Durchstiegsöffnungen von zu öffnenden Fenstern müssen mindestens folgende Abmessungen haben:
+
+| Runde Fenster | – 385 mm Durchmesser, |
+| --- | --- |
+| rechteckige Fenster | – 0,16 m² Fläche, |
+
+wobei keine der Kantenlängen 350 mm unterschreiten darf. Nur mit einem Schlüssel zu öffnende Fenster gelten als Festfenster.
 
 5.2.3 Türen, Luken, Klappen und sonstige Verschlüsse von Fluchtwegen müssen von beiden Seiten zu öffnen sein.
 
-5.3 Unterkunfts- und Wirtschaftsräume In allen Decks, in denen sich Unterkunfts- und Wirtschaftsräume befinden, müssen mindestens zwei so weit wie möglich voneinander entfernt liegende Fluchtwege aus allen größeren Räumen oder Raumgruppen vorhanden sein. Tote Gänge dürfen nicht länger sein als 7 m. Auf einen der Fluchtwege kann verzichtet werden, wenn die Beschaffenheit und Lage eines Raumes und die Anzahl der darin normalerweise befindlichen Personen dies gestattet.
+5.3 Unterkunfts- und Wirtschaftsräume
+
+In allen Decks, in denen sich Unterkunfts- und Wirtschaftsräume befinden, müssen mindestens zwei so weit wie möglich voneinander entfernt liegende Fluchtwege aus allen größeren Räumen oder Raumgruppen vorhanden sein. Tote Gänge dürfen nicht länger sein als 7 m. Auf einen der Fluchtwege kann verzichtet werden, wenn die Beschaffenheit und Lage eines Raumes und die Anzahl der darin normalerweise befindlichen Personen dies gestattet.
 
 5.4 Kontroll- und Funkstationen
 
@@ -1314,17 +2294,27 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 5.5.3 Bei kleinen Hauptmaschinenräumen und Hilfsmaschinenräumen kann unter Berücksichtigung der Beschaffenheit und Lage auf einen Fluchtweg verzichtet werden.
 
-5.6 Kennzeichnung Die Fluchtwege sind, soweit erforderlich, zu kennzeichnen. Die Kennzeichnung soll, soweit nötig, die Fluchtrichtung angeben. Dies gilt auch für Fluchtwege wie Fenster, kleine Luken, Notausstiege und Schächte.
+5.6 Kennzeichnung
+
+Die Fluchtwege sind, soweit erforderlich, zu kennzeichnen. Die Kennzeichnung soll, soweit nötig, die Fluchtrichtung angeben. Dies gilt auch für Fluchtwege wie Fenster, kleine Luken, Notausstiege und Schächte.
 
 6. Lüftungssysteme
 
-6.1 Werkstoffe Alle Teile der Lüftungssysteme müssen aus nicht brennbarem Werkstoff bestehen. Sind Lüftungskanäle aus brennbaren Werkstoffen gebaut, so müssen sie beiderseitig von Schottendurchführungen unterhalb von Deckdurchführungen und in brandgefährdeten Bereichen ausreichend isoliert sein. Bei Neubauten, Reparaturen oder Umbauten müssen nicht brennbare Werkstoffe verwendet werden.
+6.1 Werkstoffe
 
-6.2 Hauptbrandabschnitte Sind größere Traditionsschiffe in Hauptbrandabschnitte unterteilt, so müssen Lüftungskanäle, die durch Decks oder durch Schotte führen, die senkrechte Hauptbrandabschnitte abschließen, im Bereich der Decks oder Schotte mit Brandklappen ausgerüstet sein. Die Brandklappen können entfallen, sofern der Kanal nur auf einer Schottseite Lüftungsöffnungen aufweist und auf der anderen Seite dem Schott entsprechend isoliert ist. Brandklappen müssen von jeder Seite bedient werden können und anzeigen, ob sie geschlossen oder geöffnet sind. Die Bedienungseinrichtungen der Brandklappen müssen auffällig gekennzeichnet sein.
+Alle Teile der Lüftungssysteme müssen aus nicht brennbarem Werkstoff bestehen. Sind Lüftungskanäle aus brennbaren Werkstoffen gebaut, so müssen sie beiderseitig von Schottendurchführungen unterhalb von Deckdurchführungen und in brandgefährdeten Bereichen ausreichend isoliert sein. Bei Neubauten, Reparaturen oder Umbauten müssen nicht brennbare Werkstoffe verwendet werden.
 
-6.3 Schott- und Decksdurchführungen Führen die Lüftungskanäle mit einem freien Querschnitt von mehr als 0,02 m2 durch Schotte oder Decks und sind sie im Bereich der Durchbruchstelle nicht aus Stahl oder nur aus dünnem Blech, so müssen sie mit einem Stahlstutzen versehen oder mit einer Stahlblechmanschette umkleidet sein. Der Stutzen bzw. die Manschette muss mindestens 3 mm dick und mindestens 900 mm lang sein; bei Schotten muss die Länge des Stutzens bzw. der Manschette nach Möglichkeit in 450 mm auf jeder Seite des Schottes aufgeteilt sein. Bei isolierten Schotten oder Decks muss der Stutzen bzw. die Manschette ebenfalls eine Brandschutzisolierung erhalten, die der Isolierung des Schottes oder des Decks entspricht.
+6.2 Hauptbrandabschnitte
 
-6.4 Abzüge von Küchenherden Die Abzüge der Küchenherde müssen aus Stahl gebaut sein, Vorrichtungen zum Abstellen des Ablüfters von der Küche aus haben, mit einem leicht herausnehmbaren Fettfilter ausgerüstet sein und eine Brandklappe haben, die am unteren Ende des Kanals angebracht ist.
+Sind größere Traditionsschiffe in Hauptbrandabschnitte unterteilt, so müssen Lüftungskanäle, die durch Decks oder durch Schotte führen, die senkrechte Hauptbrandabschnitte abschließen, im Bereich der Decks oder Schotte mit Brandklappen ausgerüstet sein. Die Brandklappen können entfallen, sofern der Kanal nur auf einer Schottseite Lüftungsöffnungen aufweist und auf der anderen Seite dem Schott entsprechend isoliert ist. Brandklappen müssen von jeder Seite bedient werden können und anzeigen, ob sie geschlossen oder geöffnet sind. Die Bedienungseinrichtungen der Brandklappen müssen auffällig gekennzeichnet sein.
+
+6.3 Schott- und Decksdurchführungen
+
+Führen die Lüftungskanäle mit einem freien Querschnitt von mehr als 0,02 m² durch Schotte oder Decks und sind sie im Bereich der Durchbruchstelle nicht aus Stahl oder nur aus dünnem Blech, so müssen sie mit einem Stahlstutzen versehen oder mit einer Stahlblechmanschette umkleidet sein. Der Stutzen bzw. die Manschette muss mindestens 3 mm dick und mindestens 900 mm lang sein; bei Schotten muss die Länge des Stutzens bzw. der Manschette nach Möglichkeit in 450 mm auf jeder Seite des Schottes aufgeteilt sein. Bei isolierten Schotten oder Decks muss der Stutzen bzw. die Manschette ebenfalls eine Brandschutzisolierung erhalten, die der Isolierung des Schottes oder des Decks entspricht.
+
+6.4 Abzüge von Küchenherden
+
+Die Abzüge der Küchenherde müssen aus Stahl gebaut sein, Vorrichtungen zum Abstellen des Ablüfters von der Küche aus haben, mit einem leicht herausnehmbaren Fettfilter ausgerüstet sein und eine Brandklappe haben, die am unteren Ende des Kanals angebracht ist.
 
 6.5 Abzüge und Lüftungskanäle in bestimmten Räumen
 
@@ -1368,11 +2358,25 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 9.2 Volumendurchfluss
 
-9.2.1 Die Feuerlöschpumpe muss wenigstens einen Volumendurchfluss (Q) haben von dH = theoretischer Lenzleitungsdurchmesser in mm L = Länge zwischen den Loten in m B = Breite auf Spanten in m H = Seitenhöhe bis Hauptdeck in m Der gesamte Volumendurchfluss braucht nicht größer als 60 m3/h zu sein, muss jedoch mindestens 10 m3/h betragen. Werden Feuerlöschpumpen mit unterschiedlichem Volumendurchfluss eingebaut, darf keine Pumpe weniger als 80 % des erforderlichen Gesamtvolumendurchflusses, geteilt durch die Anzahl der Pumpen, liefern.
+9.2.1 Die Feuerlöschpumpe muss wenigstens einen Volumendurchfluss (Q) haben von
+
+[Abbildung: siehe amtliche Fassung]
+
+dH = theoretischer Lenzleitungsdurchmesser in mm
+
+[Abbildung: siehe amtliche Fassung]
+
+L = Länge zwischen den Loten in m
+
+B = Breite auf Spanten in m
+
+H = Seitenhöhe bis Hauptdeck in m
+
+Der gesamte Volumendurchfluss braucht nicht größer als 60 m³/h zu sein, muss jedoch mindestens 10 m³/h betragen. Werden Feuerlöschpumpen mit unterschiedlichem Volumendurchfluss eingebaut, darf keine Pumpe weniger als 80 % des erforderlichen Gesamtvolumendurchflusses, geteilt durch die Anzahl der Pumpen, liefern.
 
 9.2.2 Eine fest eingebaute Feuerlöschleitung muss einen inneren Durchmesser von wenigstens 80 % des theoretischen Lenzleitungsdurchmessers dH (siehe Regel 9.2.1) haben.
 
-9.2.3 Wenn die kleinste Feuerlöschpumpe die nach Regel 9.2.1 ermittelte Wassermenge abgibt, muss bei Anschluss von zwei Strahlrohren an zwei beliebigen benachbarten Anschlussstutzen ein Mindestdruck von 0,27 N/mm2 (ca. 2,7 bar) am Anschlussstutzen gehalten werden.
+9.2.3 Wenn die kleinste Feuerlöschpumpe die nach Regel 9.2.1 ermittelte Wassermenge abgibt, muss bei Anschluss von zwei Strahlrohren an zwei beliebigen benachbarten Anschlussstutzen ein Mindestdruck von 0,27 N/mm² (ca. 2,7 bar) am Anschlussstutzen gehalten werden.
 
 9.3 Anschlussstutzen und Feuerlöschschläuche
 
@@ -1402,19 +2406,50 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 10.1.4 Sind Alarmsignale innerhalb von 2 min nicht beachtet worden, so muss selbsttätig ein akustischer Alarm in allen Unterkunftsräumen für die Besatzung, Wirtschaftsräumen, Kontrollstationen und Maschinenräumen ausgelöst werden. Dieses Alarmsystem braucht nicht Teil des Feueranzeigesystems zu sein.
 
-10.2 Generalalarmanlage Auf Traditionsschiffen ab einer Länge von 30 m und auf Traditionsschiffen mit ständig besetztem Maschinenraum muss eine Generalalarmanlage installiert sein.
+10.2 Generalalarmanlage
+
+Auf Traditionsschiffen ab einer Länge von 30 m und auf Traditionsschiffen mit ständig besetztem Maschinenraum muss eine Generalalarmanlage installiert sein.
 
 11. Feuerlöscher
 
-11.1 Zugelassene Löschmittel Die Feuerlöscher müssen für die möglichen Brandklassen A, B oder C geeignet sein. Wasserlöscher dürfen nicht verwendet werden. Pulverlöscher und Kohlendioxydlöscher müssen mindestens je 6 kg Inhalt, und Schaumlöscher mindestens 12 l Inhalt haben.
+11.1 Zugelassene Löschmittel
 
-11.2 Reservefüllungen Benutzte oder teilweise entleerte Feuerlöscher müssen unverzüglich nachgefüllt werden. Traditionsschiffe außerhalb der Fahrt in den küstennahen Seegewässern müssen folgende Ersatzfüllungen und Ersatztreibmittel mitführen: a)50 % für die ersten 30 Feuerlöscher,b)25 % für die verbleibenden Feuerlöscher, 50 % für die ersten 30 Feuerlöscher, 25 % für die verbleibenden Feuerlöscher, jedoch nicht mehr als 30 Reservefüllungen. Eine Anweisung für das Nachfüllen sowie eine erforderliche Spannvorrichtung und Werkzeuge müssen sich an Bord befinden. Zum Nachfüllen dürfen nur für den jeweiligen Feuerlöscher zugelassene Ersatzfüllungen verwendet werden. Für Feuerlöscher, die an Bord nicht nachgefüllt werden können, ist eine den Ersatzfüllungen entsprechende Anzahl von Reservelöschern mitzuführen.
+Die Feuerlöscher müssen für die möglichen Brandklassen A, B oder C geeignet sein. Wasserlöscher dürfen nicht verwendet werden. Pulverlöscher und Kohlendioxydlöscher müssen mindestens je 6 kg Inhalt, und Schaumlöscher mindestens 12 l Inhalt haben.
 
-11.3 Aufstellung und Kennzeichnung Feuerlöscher sollen an gut sichtbaren und schnell erreichbaren Stellen, die auffallend und dauerhaft gekennzeichnet sind, einsatzbereit untergebracht und so angeordnet sein, dass sie durch Witterungseinflüsse, Vibrationen oder andere äußere Einwirkungen in ihrer Funktionsfähigkeit nicht beeinträchtigt werden. Mindestens ein für einen bestimmten Raum vorgesehener Feuerlöscher muss in der Nähe des Zugangs zu diesem Raum angeordnet sein. Tragbare Feuerlöscher müssen plombiert sein.
+11.2 Reservefüllungen
 
-11.4 Prüfung Feuerlöscher sind mindestens alle zwei Jahre von einem Beauftragten des Herstellers oder einem von der Verwaltung anerkannten Sachverständigen zu prüfen. Über die Prüfung ist eine Bescheinigung, aus der das Datum der Prüfung oder eine Prüfplakette, auf der das Jahr und der Monat der Prüfung ersichtlich ist, am Feuerlöscher anzubringen.
+Benutzte oder teilweise entleerte Feuerlöscher müssen unverzüglich nachgefüllt werden. Traditionsschiffe außerhalb der Fahrt in den küstennahen Seegewässern müssen folgende Ersatzfüllungen und Ersatztreibmittel mitführen:
 
-11.5 Anzahl Art und Anzahl der Feuerlöscher sind entsprechend nachfolgender Tabelle vorzusehen: RäumeFeuerlöscher ArtAnzahlMaschinen-, Kessel- und Heizräumes. Regel 3.3s. Regel 3.3Unterkunfts- und WirtschaftsbereichABC-Pulver Schaummin. 2KücheABC-Pulver Öl- u. Fettbrandlöscher1Pantry mit KocheinrichtungenABC-Pulver Öl- u. Fettbrandlöscher1Raum mit ÖlheizöfenABC-Pulver Schaum BC-Pulver1Kontrollstation für elektrische GeräteABC-Pulver Kohlendioxid1Kontrollstation für elektronische GeräteKohlendioxid1Raum für entzündbare Stoffe und Flüssigkeiten sowie FarbenABC-Pulver Kohlendioxid1Raum, Store oder Verschlag für Acetylen und SauerstoffABC-Pulver Kohlendioxid1Raum mit AbfallverbrennungsanlageABC-Pulver1
+a) 50 % für die ersten 30 Feuerlöscher,
+
+b) 25 % für die verbleibenden Feuerlöscher,
+
+jedoch nicht mehr als 30 Reservefüllungen. Eine Anweisung für das Nachfüllen sowie eine erforderliche Spannvorrichtung und Werkzeuge müssen sich an Bord befinden. Zum Nachfüllen dürfen nur für den jeweiligen Feuerlöscher zugelassene Ersatzfüllungen verwendet werden. Für Feuerlöscher, die an Bord nicht nachgefüllt werden können, ist eine den Ersatzfüllungen entsprechende Anzahl von Reservelöschern mitzuführen.
+
+11.3 Aufstellung und Kennzeichnung
+
+Feuerlöscher sollen an gut sichtbaren und schnell erreichbaren Stellen, die auffallend und dauerhaft gekennzeichnet sind, einsatzbereit untergebracht und so angeordnet sein, dass sie durch Witterungseinflüsse, Vibrationen oder andere äußere Einwirkungen in ihrer Funktionsfähigkeit nicht beeinträchtigt werden. Mindestens ein für einen bestimmten Raum vorgesehener Feuerlöscher muss in der Nähe des Zugangs zu diesem Raum angeordnet sein. Tragbare Feuerlöscher müssen plombiert sein.
+
+11.4 Prüfung
+
+Feuerlöscher sind mindestens alle zwei Jahre von einem Beauftragten des Herstellers oder einem von der Verwaltung anerkannten Sachverständigen zu prüfen. Über die Prüfung ist eine Bescheinigung, aus der das Datum der Prüfung oder eine Prüfplakette, auf der das Jahr und der Monat der Prüfung ersichtlich ist, am Feuerlöscher anzubringen.
+
+11.5 Anzahl
+
+Art und Anzahl der Feuerlöscher sind entsprechend nachfolgender Tabelle vorzusehen:
+
+| Räume | Feuerlöscher Art | Anzahl |
+| --- | --- | --- |
+| Maschinen-, Kessel- und Heizräume | s. Regel 3.3 | s. Regel 3.3 |
+| Unterkunfts- und Wirtschaftsbereich | ABC-Pulver Schaum | min. 2 |
+| Küche | ABC-Pulver Öl- u. Fettbrandlöscher | 1 |
+| Pantry mit Kocheinrichtungen | ABC-Pulver Öl- u. Fettbrandlöscher | 1 |
+| Raum mit Ölheizöfen | ABC-Pulver Schaum BC-Pulver | 1 |
+| Kontrollstation für elektrische Geräte | ABC-Pulver Kohlendioxid | 1 |
+| Kontrollstation für elektronische Geräte | Kohlendioxid | 1 |
+| Raum für entzündbare Stoffe und Flüssigkeiten sowie Farben | ABC-Pulver Kohlendioxid | 1 |
+| Raum, Store oder Verschlag für Acetylen und Sauerstoff | ABC-Pulver Kohlendioxid | 1 |
+| Raum mit Abfallverbrennungsanlage | ABC-Pulver | 1 |
 
 12. Besondere Vorschriften für Traditionsschiffe, die aus Holz gebaut sind
 
@@ -1428,7 +2463,25 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 13.1 Traditionsschiffe, die für den Einsatz außerhalb küstennaher Seegewässer bestimmt sind, müssen zwei Brandschutzausrüstungen nach Regel 13.2 mitführen. Für jede Brandschutzausrüstung muss eine Person an Bord sein, die eine qualifizierte Ausbildung für das Tragen von Pressluftatmern absolviert hat. Alle übrigen Traditionsschiffe ab einer Länge von 30 m müssen zwei Brandschutzausrüstungen nach Regel 13.2 mitführen, die anstatt mit Pressluftatmern mit Fluchtrettern ausgestattet sind. Die Aufbewahrungsorte sind so zu wählen, dass sie im Brandfall möglichst lange erreichbar sind.
 
-13.2 Eine Brandschutzausrüstung besteht aus: a)einem Hitzeschutzponcho,b)einer Feuerwehrschutzanzugshose (flammenhemmend),c)Stiefeln und Handschuhen aus einem elektrisch nicht leitenden Werkstoff,d)einem festen Helm,e)einer elektrischen Sicherheitslampe,f)einer Axt mit hochspannungsisoliertem Griff,g)einem Brecheisen,h)einem Pressluftatmer, bei dem das Volumen der in den Druckflaschen enthaltenen Luft mindestens 1 200 l beträgt, undi)einer feuerfesten Rettungsleine. einem Hitzeschutzponcho, einer Feuerwehrschutzanzugshose (flammenhemmend), Stiefeln und Handschuhen aus einem elektrisch nicht leitenden Werkstoff, einem festen Helm, einer elektrischen Sicherheitslampe, einer Axt mit hochspannungsisoliertem Griff, einem Brecheisen, einem Pressluftatmer, bei dem das Volumen der in den Druckflaschen enthaltenen Luft mindestens 1 200 l beträgt, und einer feuerfesten Rettungsleine.
+13.2 Eine Brandschutzausrüstung besteht aus:
+
+a) einem Hitzeschutzponcho,
+
+b) einer Feuerwehrschutzanzugshose (flammenhemmend),
+
+c) Stiefeln und Handschuhen aus einem elektrisch nicht leitenden Werkstoff,
+
+d) einem festen Helm,
+
+e) einer elektrischen Sicherheitslampe,
+
+f) einer Axt mit hochspannungsisoliertem Griff,
+
+g) einem Brecheisen,
+
+h) einem Pressluftatmer, bei dem das Volumen der in den Druckflaschen enthaltenen Luft mindestens 1 200 l beträgt, und
+
+i) einer feuerfesten Rettungsleine.
 
 13.3 Die Ausrüstungen sind leicht zugänglich und einsatzbereit aufzubewahren. Die Stellen für die Aufbewahrung der Brandschutzausrüstungen sind dauerhaft und gut sichtbar zu kennzeichnen.
 
@@ -1438,21 +2491,47 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 14.2 Als Ergänzung zu dem Sicherheitsplan für den Brandschutz ist ein Verschlussplan aufzustellen, in dem die Verschlusselemente des Sicherheitsplans für den Brandschutz zusammengefasst sind. Ein Verschlussplan kann auch wie eine Checkliste aufgestellt sein.
 
-14.3 Die Pläne müssen am zentralen Sammelplatz und auf der Brücke verfügbar sein für: a)Wohnbereiche mit angrenzenden Räumen,b)Maschinenbereich mit angrenzenden Räumen undc)sonstige Räume. Wohnbereiche mit angrenzenden Räumen, Maschinenbereich mit angrenzenden Räumen und sonstige Räume.
+14.3 Die Pläne müssen am zentralen Sammelplatz und auf der Brücke verfügbar sein für:
+
+a) Wohnbereiche mit angrenzenden Räumen,
+
+b) Maschinenbereich mit angrenzenden Räumen und
+
+c) sonstige Räume.
 
 15. Sicherheitsrolle
 
 15.1 Eine Sicherheitsrolle ist an mehreren Stellen des Traditionsschiffes, insbesondere in den Räumen der Besatzung und auf der Brücke, deutlich sichtbar aufzuhängen.
 
-15.2 Die Sicherheitsrolle muss für jede verantwortliche Person an Bord verständliche Anweisungen enthalten, die bei drohendem Untergang des Traditionsschiffes und im Brandfall zu befolgen sind. Sie muss mindestens Informationen enthalten über a)die Art der Alarmierung im Notfall,b)die Sammelplätze,c)die im Notfall zu treffenden unerlässlichen Maßnahmen undd)das Anlegen der Rettungswesten. die Art der Alarmierung im Notfall, die Sammelplätze, die im Notfall zu treffenden unerlässlichen Maßnahmen und das Anlegen der Rettungswesten.
+15.2 Die Sicherheitsrolle muss für jede verantwortliche Person an Bord verständliche Anweisungen enthalten, die bei drohendem Untergang des Traditionsschiffes und im Brandfall zu befolgen sind. Sie muss mindestens Informationen enthalten über
 
-15.3 Ausgewählte Personen sind möglichst entsprechend ihrer Eignung einzuteilen als a)Einsatzleiter,b)Brandabwehrgruppe,c)Verschluss/Rettungsgruppe. Einsatzleiter, Brandabwehrgruppe, Verschluss/Rettungsgruppe. Die Anzahl der Gruppen hängt von der Traditionsschiffsgröße und der an Bord befindlichen geeigneten Personen ab. Die Personen der Verschlussgruppe können nach Herstellung des Verschlusszustands des Traditionsschiffes als Rettungsgruppe eingesetzt werden.
+a) die Art der Alarmierung im Notfall,
+
+b) die Sammelplätze,
+
+c) die im Notfall zu treffenden unerlässlichen Maßnahmen und
+
+d) das Anlegen der Rettungswesten.
+
+15.3 Ausgewählte Personen sind möglichst entsprechend ihrer Eignung einzuteilen als
+
+a) Einsatzleiter,
+
+b) Brandabwehrgruppe,
+
+c) Verschluss/Rettungsgruppe.
+
+Die Anzahl der Gruppen hängt von der Traditionsschiffsgröße und der an Bord befindlichen geeigneten Personen ab. Die Personen der Verschlussgruppe können nach Herstellung des Verschlusszustands des Traditionsschiffes als Rettungsgruppe eingesetzt werden.
 
 15.4 Die Zuweisung der Funktionen nach der Sicherheitsrolle und die Unterrichtung aller Personen sind in geeigneter Weise zu dokumentieren, insbesondere im Logbuch oder Tagebuch.
 
 15.5 Die in der Sicherheitsrolle benannten Personen sollen ihrem vorgesehenen Einsatz entsprechend vom Schiffsführer oder einer von ihm benannten Person unterwiesen werden. Bei einer Übung müssen die benannten Personen nachweisen, dass sie die nach der Sicherheitsrolle ihnen übertragenen Aufgaben und Pflichten erfüllen können und mit den Sicherheits- und Brandschutzeinrichtungen sowie der Brandschutzausrüstung vertraut sind. Diese Übungen müssen regelmäßig durchgeführt und dokumentiert werden.
 
-1. Allgemeines Abweichend vom Internationalen Rettungsmittel-(LSA-)Code können auch solche Rettungsmittel mitgeführt werden, die einer der nachfolgenden Normen entsprechen: DIN EN ISO 12402-2, Ausgabe Dezember 2006; DIN EN ISO 12402-3, Ausgabe Dezember 2006; DIN EN ISO 12402-4, Ausgabe Dezember 2006; DIN EN ISO 12402-5, Ausgabe Dezember 2006; DIN EN ISO 12402-6, Ausgabe Dezember 2006.
+Kapitel 4 Rettungsmittel
+
+1. Allgemeines
+
+Abweichend vom Internationalen Rettungsmittel-(LSA-)Code können auch solche Rettungsmittel mitgeführt werden, die einer der nachfolgenden Normen entsprechen: DIN EN ISO 12402-2, Ausgabe Dezember 2006; DIN EN ISO 12402-3, Ausgabe Dezember 2006; DIN EN ISO 12402-4, Ausgabe Dezember 2006; DIN EN ISO 12402-5, Ausgabe Dezember 2006; DIN EN ISO 12402-6, Ausgabe Dezember 2006.
 
 2. Rettungsflöße
 
@@ -1474,7 +2553,13 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 4. Rettungsringe, Rettungsbojen
 
-4.1 Es muss folgende Mindestanzahl an Rettungsringen vorhanden sein: Länge des SchiffesZahl der Rettungsringe≤ 15 m2> 15 m < 40 m4≥ 40 m6
+4.1 Es muss folgende Mindestanzahl an Rettungsringen vorhanden sein:
+
+| Länge des Schiffes | Zahl der Rettungsringe |
+| --- | --- |
+| ≤ 15 m | 2 |
+| > 15 m < 40 m | 4 |
+| ≥ 40 m | 6 |
 
 4.2 Eine Hälfte aller vorgeschriebenen Rettungsringe muss mit einem selbstzündenden Licht ausgestattet sein. Die andere Hälfte der vorgeschriebenen Rettungsringe muss mit einer 30 m langen schwimmfähigen Leine ausgestattet sein.
 
@@ -1504,15 +2589,27 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 6. Notsignale
 
-6.1 Traditionsschiffe müssen folgende Notsignale mitführen: a)12 Fallschirm-Leuchtraketen,b) 4 rote Handfackeln,c) 2 orange Rauchsignale,d) 1 Rettungssignaltafel. 12 Fallschirm-Leuchtraketen, 4 rote Handfackeln, 2 orange Rauchsignale, 1 Rettungssignaltafel.
+6.1 Traditionsschiffe müssen folgende Notsignale mitführen:
+
+a) 12 Fallschirm-Leuchtraketen,
+
+b) 4 rote Handfackeln,
+
+c) 2 orange Rauchsignale,
+
+d) 1 Rettungssignaltafel.
 
 6.2 Traditionsschiffe, die außerhalb küstennaher Seegewässer fahren, müssen zusätzlich 12 Fallschirm-Leuchtraketen mitführen.
 
 6.3 Die Notsignale müssen in wasserdichten Behältern verstaut sein. Der Aufbewahrungsort muss entsprechend gekennzeichnet sein.
 
+Kapitel 5 Funkausrüstung
+
 1. Für die Ausrüstung mit funktechnischen Rettungsmitteln und -vorrichtungen, den Funkverkehr sowie die Funkausrüstung sind die für Frachtschiffe geltenden Anforderungen der Kapitel III und IV der Anlage zum SOLAS-Übereinkommen einzuhalten.
 
 2. Vorhandene Ausrüstung mit funktechnischen Rettungsmitteln und -vorrichtungen sowie Funkausrüstung darf weiter verwendet werden, auch wenn sie der Schiffsausrüstungsverordnung nicht entspricht.
+
+Kapitel 6 Navigationsausrüstung
 
 1. Allgemeines
 
@@ -1522,13 +2619,41 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 2. Navigationsausrüstung
 
-2.1 Traditionsschiffe müssen folgende Ausrüstung mitführen: a)einen ordnungsgemäß kompensierten Magnetkompass, dessen Deviationstabelle nicht älter als zwei Jahre ist,b)eine Peilvorrichtung für terrestrische Ortsbestimmung,c)amtliche Seekarten und nautische Veröffentlichungen für das zu befahrende Seegebiet,d)einen GPS-Empfänger,e)eine Echolotanlage,f)ein Handlot,g)ein Tagsignalscheinwerfer,h)mehrere wasserdichte Taschenlampen,i)Signalflaggen und Signalhandbuch,j)ein Fernglas, das für den gehörigen Ausguck geeignet ist,k)ein Barometer oder einen Barograph,l)einen Radarreflektor für Traditionsschiffe, die aus Holz gebaut sind und deren Länge nicht mehr als 24 m beträgt. einen ordnungsgemäß kompensierten Magnetkompass, dessen Deviationstabelle nicht älter als zwei Jahre ist, eine Peilvorrichtung für terrestrische Ortsbestimmung, amtliche Seekarten und nautische Veröffentlichungen für das zu befahrende Seegebiet, einen GPS-Empfänger, eine Echolotanlage, ein Handlot, ein Tagsignalscheinwerfer, mehrere wasserdichte Taschenlampen, Signalflaggen und Signalhandbuch, ein Fernglas, das für den gehörigen Ausguck geeignet ist, ein Barometer oder einen Barograph, einen Radarreflektor für Traditionsschiffe, die aus Holz gebaut sind und deren Länge nicht mehr als 24 m beträgt.
+2.1 Traditionsschiffe müssen folgende Ausrüstung mitführen:
+
+a) einen ordnungsgemäß kompensierten Magnetkompass, dessen Deviationstabelle nicht älter als zwei Jahre ist,
+
+b) eine Peilvorrichtung für terrestrische Ortsbestimmung,
+
+c) amtliche Seekarten und nautische Veröffentlichungen für das zu befahrende Seegebiet,
+
+d) einen GPS-Empfänger,
+
+e) eine Echolotanlage,
+
+f) ein Handlot,
+
+g) ein Tagsignalscheinwerfer,
+
+h) mehrere wasserdichte Taschenlampen,
+
+i) Signalflaggen und Signalhandbuch,
+
+j) ein Fernglas, das für den gehörigen Ausguck geeignet ist,
+
+k) ein Barometer oder einen Barograph,
+
+l) einen Radarreflektor für Traditionsschiffe, die aus Holz gebaut sind und deren Länge nicht mehr als 24 m beträgt.
 
 2.2 Traditionsschiffe, die mehr als zwölf Personen befördern, müssen mit einem automatischen Schiffsidentifizierungssystem (AIS) der Klasse A ausgerüstet sein.
 
 2.3 Das Nautische Jahrbuch und die IMO-Standard-Redewendungen müssen nicht mitgeführt werden.
 
-1. Betriebssicherheitssystem Auf einem Traditionsschiff muss ein dokumentiertes System für die Organisation von Sicherheitsmaßnahmen (Betriebssicherheitssystem) vorhanden sein. Das System ist auf Grundlage des von der Berufsgenossenschaft herausgegebenen Leitfadens für die Umsetzung von Betriebssicherheitssystemen an Bord von Traditionsschiffen (VkBl. 2016 S. 533) zu erstellen.
+Kapitel 7 Organisation von Sicherheitsmaßnahmen
+
+1. Betriebssicherheitssystem
+
+Auf einem Traditionsschiff muss ein dokumentiertes System für die Organisation von Sicherheitsmaßnahmen (Betriebssicherheitssystem) vorhanden sein. Das System ist auf Grundlage des von der Berufsgenossenschaft herausgegebenen Leitfadens für die Umsetzung von Betriebssicherheitssystemen an Bord von Traditionsschiffen (VkBl. 2016 S. 533) zu erstellen.
 
 2. Prüfung
 
@@ -1538,7 +2663,11 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 2.3 Die erfolgreich durchgeführte Überprüfung der Maßnahmen zur Organisation eines sicheren Schiffsbetriebs wird mit dem Eintrag im Sicherheitszeugnis für Traditionsschiffe bestätigt.
 
-3. Zeugnisse Der Betreiber kann bei der Verwaltung ein Zeugnis über die Erfüllung der einschlägigen Vorschriften (DOC) sowie ein Zeugnis über die Organisation von Sicherheitsmaßnahmen (SMC) beantragen. Die hierfür notwendigen Überprüfungen werden durch Auditoren der Verwaltung durchgeführt.
+3. Zeugnisse
+
+Der Betreiber kann bei der Verwaltung ein Zeugnis über die Erfüllung der einschlägigen Vorschriften (DOC) sowie ein Zeugnis über die Organisation von Sicherheitsmaßnahmen (SMC) beantragen. Die hierfür notwendigen Überprüfungen werden durch Auditoren der Verwaltung durchgeführt.
+
+Kapitel 8 Meeresumweltschutz
 
 1. Abwassersammeltank
 
@@ -1546,13 +2675,29 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 1.1.1 Das Volumen von Abwassersammeltanks muss der Kapazität zwischen zwei Abgabeterminen, mindestens aber der von zwei Tagen entsprechen.
 
-1.1.2 Das Volumen der Sammeltanks für Abwasser berechnet sich nach folgender Formel: Vs= Vpt · P · XVs= Volumen des SammeltanksVpt= 20 l pro Person und TagP= Anzahl der Personen an BordX= Angabe nach x Tagen (x = 1, 2, 3) = Vpt · P · X = Volumen des Sammeltanks = 20 l pro Person und Tag = Anzahl der Personen an Bord = Angabe nach x Tagen (x = 1, 2, 3)
+1.1.2 Das Volumen der Sammeltanks für Abwasser berechnet sich nach folgender Formel:
+
+Vs = Vpt · P · X
+
+Vs = Volumen des Sammeltanks
+
+Vpt = 20 l pro Person und Tag
+
+P = Anzahl der Personen an Bord
+
+X = Angabe nach x Tagen (x = 1, 2, 3)
 
 1.1.3 Bei Verwendung von Vakuum-WC-Anlagen kann der Wert Vpt 8 l pro Person und Tag zugrunde gelegt werden.
 
-1.2 Ausführung der Sammeltanks für Abwasser Sammeltanks müssen aus Werkstoffen gebaut oder mit Werkstoffen verkleidet sein, die korrosionsbeständig gegen Abwasser sind. Der Sammeltank muss mit ausreichend großen Öffnungen für die Entleerung, Reinigung und Wartung sowie Einrichtungen zum Spülen ausgerüstet sein. Es ist eine geeignete Pumpe zur Abgabe des Abwassers an Auffanganlagen an Land und eine Abgabeleitung vorzusehen. Die Abgabekupplung sollte in einer Nische angeordnet sein. Anstelle des Abflussanschlusses nach Anlage IV Regel 11 des MARPOL-Übereinkommens kann sie mit einem anderen geeigneten Anschluss ausgestattet sein.
+1.2 Ausführung der Sammeltanks für Abwasser
 
-2. Einbau von Abwasserbehandlungs- und Abwasseraufbereitungsanlagen Sofern Abwasserbehandlungs- und Abwasseraufbereitungsanlagen an Bord eingebaut sind, müssen sie über eine Typenzulassung verfügen. Nach dem Einbau hat eine Besichtigung durch die Berufsgenossenschaft oder eine anerkannte Klassifikationsgesellschaft zu erfolgen. Auf Antrag werden entsprechende MARPOL-Zeugnisse ausgestellt.
+Sammeltanks müssen aus Werkstoffen gebaut oder mit Werkstoffen verkleidet sein, die korrosionsbeständig gegen Abwasser sind. Der Sammeltank muss mit ausreichend großen Öffnungen für die Entleerung, Reinigung und Wartung sowie Einrichtungen zum Spülen ausgerüstet sein. Es ist eine geeignete Pumpe zur Abgabe des Abwassers an Auffanganlagen an Land und eine Abgabeleitung vorzusehen. Die Abgabekupplung sollte in einer Nische angeordnet sein. Anstelle des Abflussanschlusses nach Anlage IV Regel 11 des MARPOL-Übereinkommens kann sie mit einem anderen geeigneten Anschluss ausgestattet sein.
+
+2. Einbau von Abwasserbehandlungs- und Abwasseraufbereitungsanlagen
+
+Sofern Abwasserbehandlungs- und Abwasseraufbereitungsanlagen an Bord eingebaut sind, müssen sie über eine Typenzulassung verfügen. Nach dem Einbau hat eine Besichtigung durch die Berufsgenossenschaft oder eine anerkannte Klassifikationsgesellschaft zu erfolgen. Auf Antrag werden entsprechende MARPOL-Zeugnisse ausgestellt.
+
+Kapitel 9 Medizinische Versorgung
 
 1. Medizinische Ausstattung
 
@@ -1574,9 +2719,21 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 2.6 Eine Approbation als Arzt ersetzt die Teilnahme am Lehrgang nach Regel 2.3 und 2.4. Eine Ausbildung als Rettungssanitäter, Rettungsassistent oder Notfallsanitäter ersetzt die Teilnahme am Lehrgang nach Regel 2.3.
 
+Kapitel 10 Registrierung der an Bord befindlichen Personen
+
 1. Alle Personen an Bord eines Traditionsschiffes sind vor dem Auslaufen aus einem Hafen zu zählen.
 
-2. Bei Traditionsschiffen, die eine Fahrt von mehr als 20 Seemeilen ab ihrem Ausgangspunkt unternehmen, sind zur leichteren Suche und Rettung sowie zur effizienten Organisation der weiteren Abwicklung nach einem Unfall folgende Angaben zu registrieren: a)Familienname,b)Vornamen oder deren Anfangsbuchstaben,c)Geschlecht,d)Altersgruppe (Erwachsener, Kind, Kleinkind), der die Person angehört, oder Alter oder Geburtsjahr,e)Einzelheiten zu Personen, die im Notfall besondere Betreuung oder Hilfe benötigen (auf Wunsch). Familienname, Vornamen oder deren Anfangsbuchstaben, Geschlecht, Altersgruppe (Erwachsener, Kind, Kleinkind), der die Person angehört, oder Alter oder Geburtsjahr, Einzelheiten zu Personen, die im Notfall besondere Betreuung oder Hilfe benötigen (auf Wunsch).
+2. Bei Traditionsschiffen, die eine Fahrt von mehr als 20 Seemeilen ab ihrem Ausgangspunkt unternehmen, sind zur leichteren Suche und Rettung sowie zur effizienten Organisation der weiteren Abwicklung nach einem Unfall folgende Angaben zu registrieren:
+
+a) Familienname,
+
+b) Vornamen oder deren Anfangsbuchstaben,
+
+c) Geschlecht,
+
+d) Altersgruppe (Erwachsener, Kind, Kleinkind), der die Person angehört, oder Alter oder Geburtsjahr,
+
+e) Einzelheiten zu Personen, die im Notfall besondere Betreuung oder Hilfe benötigen (auf Wunsch).
 
 3. Diese Angaben sind vor der Abfahrt zu erheben und an eine geeignete Stelle an Land zu übermitteln, die für die Aufbewahrung und in einem Notfall oder zur Abwicklung nach einem Unfall für die Weiterleitung dieser Angaben verantwortlich ist. Die Daten dürfen nur zu den in Regel 4 genannten Zwecken verwendet werden.
 
@@ -1584,15 +2741,23 @@ Soweit in oder auf Grund dieser Verordnung auf DIN-, DIN EN- und DIN EN ISO Norm
 
 5. Sämtliche erhobenen und gespeicherten Daten sind zu löschen, sobald die jeweilige Fahrt beendet ist.
 
+Kapitel 11 Zusätzliche Anforderungen an Segelschulungsschiffe
+
 3. Sicherheitsausbildung
 
 3.1 Mindestens eine Person an Bord, die mit der Ausbildung der Trainees im Bereich Sicherheit befasst ist, muss über entsprechende Nachweise einer Ausbildung nach STCW 95 Regel A-VI/1, A-VI/2 und A-VI/3 verfügen. Die Ausbildung kann ganz oder teilweise durch den Nachweis einer von der Berufsgenossenschaft für den Bereich der Traditionsschifffahrt zugelassenen Ausbildung im Sinne der Regel 3.2 ersetzt werden. Es ist zulässig, dass mehrere Personen über einzelne Nachweise verfügen, sofern die eben genannten Ausbildungen nachgewiesen werden.
 
 3.2 Die Berufsgenossenschaft darf Ausbildungen im Sinne der Regel 3.1 Satz 2 zulassen, wenn sie inhaltlich und dem Umfang nach den Ausbildungen des STCW gemäß Regel 3.1 entsprechen. Inhalt und Umfang der Lehrgänge dürfen reduziert werden, soweit diese sich auf den Betrieb, die Ausrüstung oder Technik erstrecken, die für Traditionsschiffe nicht vorgesehen ist. Der Ausbildungsnachweis wird befristet auf fünf Jahre erteilt. Die Zulassung der Lehrgangsanbieter ist höchstens für zwei Jahre zu erteilen.
 
+Kapitel 12 Muster der Zeugnisse
+
 Die Muster eines Sicherheitszeugnisses für Traditionsschiffe, eines vorläufigen Sicherheitszeugnisses für Traditionsschiffe und eines Schiffsbesatzungszeugnisses für Traditionsschiffe werden nach dieser Verordnung im Verkehrsblatt bekannt gemacht.
 
+Teil 4 Sicherheitsanforderungen an Sportboote
+
 (Ohne Inhalt)
+
+Teil 5 Sicherheitsanforderungen an Fischereifahrzeuge mit einer Länge unter 24 m
 
 1. Anwendungsbereich
 
@@ -1600,7 +2765,19 @@ Die Muster eines Sicherheitszeugnisses für Traditionsschiffe, eines vorläufige
 
 1.2 Dieser Teil konkretisiert die Anforderungen an die Schiffssicherheit von Fischereifahrzeugen unter 24 m Länge im Sinne der §§ 3 und 7 bis 9 des Schiffssicherheitsgesetzes und dient als Grundlage für Schiffssicherheitszeugnisse im Sinne des § 9 Absatz 3 Nummer 2 dieser Verordnung.
 
-2. Begriffsbestimmungen Es werden die Begriffsbestimmungen des Übereinkommens von Kapstadt von 2012 zur Durchführung des Torremolinos-Protokolls von 1993 zum Internationalen Übereinkommen von Torremolinos von 1977 über die Sicherheit von Fischereifahrzeugen (Kapstadt-Übereinkommen, BGBl. 2016 II S. 175, 176) angewendet, sofern nicht nachfolgend etwas anderes bestimmt ist. Im Sinne dieses Teils bezeichnet der Ausdruck a)Fischereifahrzeug: ein Fahrzeug, das für den Fang von Fischen oder anderen Lebewesen des Meeres oder für deren anderweitige Gewinnung und Verarbeitung verwendet wird,b)gedecktes Fischereifahrzeug: ein Fischereifahrzeug mit einem durchgehenden wasserdichten Wetterdeck, das bei allen Beladungszuständen oberhalb der Wasserlinie liegt,c)offenes oder teilgedecktes Fischereifahrzeug: ein Fischereifahrzeug, das kein gedecktes Fischereifahrzeug ist und bei dem überkommendes Wasser in die Bilge gelangen kann,d)Berufsgenossenschaft: die Dienststelle Schiffssicherheit bei der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation. Fischereifahrzeug: ein Fahrzeug, das für den Fang von Fischen oder anderen Lebewesen des Meeres oder für deren anderweitige Gewinnung und Verarbeitung verwendet wird, gedecktes Fischereifahrzeug: ein Fischereifahrzeug mit einem durchgehenden wasserdichten Wetterdeck, das bei allen Beladungszuständen oberhalb der Wasserlinie liegt, offenes oder teilgedecktes Fischereifahrzeug: ein Fischereifahrzeug, das kein gedecktes Fischereifahrzeug ist und bei dem überkommendes Wasser in die Bilge gelangen kann, Berufsgenossenschaft: die Dienststelle Schiffssicherheit bei der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation.
+2. Begriffsbestimmungen
+
+Es werden die Begriffsbestimmungen des Übereinkommens von Kapstadt von 2012 zur Durchführung des Torremolinos-Protokolls von 1993 zum Internationalen Übereinkommen von Torremolinos von 1977 über die Sicherheit von Fischereifahrzeugen (Kapstadt-Übereinkommen, BGBl. 2016 II S. 175, 176) angewendet, sofern nicht nachfolgend etwas anderes bestimmt ist.
+
+Im Sinne dieses Teils bezeichnet der Ausdruck
+
+a) Fischereifahrzeug: ein Fahrzeug, das für den Fang von Fischen oder anderen Lebewesen des Meeres oder für deren anderweitige Gewinnung und Verarbeitung verwendet wird,
+
+b) gedecktes Fischereifahrzeug: ein Fischereifahrzeug mit einem durchgehenden wasserdichten Wetterdeck, das bei allen Beladungszuständen oberhalb der Wasserlinie liegt,
+
+c) offenes oder teilgedecktes Fischereifahrzeug: ein Fischereifahrzeug, das kein gedecktes Fischereifahrzeug ist und bei dem überkommendes Wasser in die Bilge gelangen kann,
+
+d) Berufsgenossenschaft: die Dienststelle Schiffssicherheit bei der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation.
 
 2.1 Fischereifahrzeug: Ein Fahrzeug, das für den Fang von Fischen oder anderen Lebewesen des Meeres oder für deren anderweitige Gewinnung und Verarbeitung verwendet wird.
 
@@ -1628,7 +2805,9 @@ Die Muster eines Sicherheitszeugnisses für Traditionsschiffe, eines vorläufige
 
 4.3 Die Funkausrüstung nach Regel 10 unterliegt einer jährlichen Besichtigung.
 
-5. Fahrtbeschränkungen Das Fischereifahrzeug muss eine für den beantragten Fahrtbereich ausreichende bauliche Beschaffenheit aufweisen und ordnungsgemäß ausgerüstet sein. Abhängig von der nachgewiesenen baulichen Beschaffenheit kann die Berufsgenossenschaft den Fahrtbereich beschränken.
+5. Fahrtbeschränkungen
+
+Das Fischereifahrzeug muss eine für den beantragten Fahrtbereich ausreichende bauliche Beschaffenheit aufweisen und ordnungsgemäß ausgerüstet sein. Abhängig von der nachgewiesenen baulichen Beschaffenheit kann die Berufsgenossenschaft den Fahrtbereich beschränken.
 
 6. Freibord, Unterteilung und Stabilität
 
@@ -1638,9 +2817,47 @@ Die Muster eines Sicherheitszeugnisses für Traditionsschiffe, eines vorläufige
 
 6.3 Türen, die unmittelbar vom Wetterdeck in den Haupt- oder Hilfsmaschinenraum führen, sind unzulässig.
 
-6.4 Abweichend von Kapitel III Regel 2 in Verbindung mit Regel 1 und 7 des Kapstadt-Übereinkommens können für gedeckte Fischereifahrzeuge folgende Stabilitätskriterien angewendet werden: Aufrichtender Hebelarm bei 30° Neigung≥ 0,20 mAnfangsstabilität, korrigiert für freie Oberflächen (GM')≥ 0,35 mFläche unter der Hebelarmkurve bis 30° Neigung≥ 0,055 m x RadiantFläche unter der Hebelarmkurve bis 40° Neigung≥ 0,090 m x RadiantFläche unter der Hebelarmkurve zwischen 30 und 40° Neigung≥ 0,030 m x RadiantStabilitätsumfang≥ 60° Die Hebelarmkurven sind mit einem um den Einfluss freier Oberflächen erhöhten Gewichtsschwerpunkt über dem Kiel (KG') zu berechnen und darzustellen. Bei Fischereifahrzeugen mit vollständigem Aufbau kann die Anfangsstabilität GM' kleiner sein als 0,35 m. Sie darf jedoch 0,15 m nicht unterschreiten. Als wichtige Betriebszustände gelten: 1.Auslaufen zu den Fanggründen mit vollständiger Ausrüstung an Brennstoff, Vorräten, Eis, Fanggeräten usw.;2.Verlassen der Fanggründe mit voller Fangladung und 50 v. H. an Vorräten, Brennstoff usw.;3.Ankunft im Zielhafen mit voller Fangladung und 10 v. H. an Vorräten, Brennstoff usw. und4.Ankunft im Zielhafen mit 20 v. H. der vollständigen Fangladung und 10 v. H. an Vorräten, Brennstoff usw. (Fehlreise);5.ungünstigere Betriebszustände, falls diese auftreten. Auslaufen zu den Fanggründen mit vollständiger Ausrüstung an Brennstoff, Vorräten, Eis, Fanggeräten usw.; Verlassen der Fanggründe mit voller Fangladung und 50 v. H. an Vorräten, Brennstoff usw.; Ankunft im Zielhafen mit voller Fangladung und 10 v. H. an Vorräten, Brennstoff usw. und Ankunft im Zielhafen mit 20 v. H. der vollständigen Fangladung und 10 v. H. an Vorräten, Brennstoff usw. (Fehlreise); ungünstigere Betriebszustände, falls diese auftreten. Dabei sollen folgende Faktoren berücksichtigt werden: 1.Berücksichtigung des Gewichts der nassen Fischnetze, Taljen usw.;2.Berücksichtigung des etwa zu erwartenden Eisansatzes;3.homogene Verteilung des Fanges im Fischraum, sofern dies praktisch durchführbar ist;4.Fang an Deck unter den oben genannten Betriebszuständen;5.Wasserballast, falls Tanks hierfür vorgesehen sind;6.Berücksichtigung des Einflusses freier Oberflächen von Flüssigkeiten und ggf. von Fisch. Berücksichtigung des Gewichts der nassen Fischnetze, Taljen usw.; Berücksichtigung des etwa zu erwartenden Eisansatzes; homogene Verteilung des Fanges im Fischraum, sofern dies praktisch durchführbar ist; Fang an Deck unter den oben genannten Betriebszuständen; Wasserballast, falls Tanks hierfür vorgesehen sind; Berücksichtigung des Einflusses freier Oberflächen von Flüssigkeiten und ggf. von Fisch.
+6.4 Abweichend von Kapitel III Regel 2 in Verbindung mit Regel 1 und 7 des Kapstadt-Übereinkommens können für gedeckte Fischereifahrzeuge folgende Stabilitätskriterien angewendet werden:
 
-6.5 Die Leerschiffsdaten als Grundlage der Stabilität des Fahrzeugs sind alle zehn Jahre durch einen Krängungsversuch zu überprüfen. Die Berufsgenossenschaft kann auf Antrag von dem Erfordernis der Durchführung eines erneuten Krängungsversuchs absehen, wenn a)der letzte Krängungsversuch nicht länger als zehn Jahre zurückliegt undb)der Antragssteller glaubhaft macht, dass seit dem letzten Krängungsversuch keine die Stabilität verändernden Maßnahmen am Fahrzeug vorgenommen wurden. der letzte Krängungsversuch nicht länger als zehn Jahre zurückliegt und der Antragssteller glaubhaft macht, dass seit dem letzten Krängungsversuch keine die Stabilität verändernden Maßnahmen am Fahrzeug vorgenommen wurden.
+| Aufrichtender Hebelarm bei 30° Neigung | ≥ 0,20 m |
+| --- | --- |
+| Anfangsstabilität, korrigiert für freie Oberflächen (GM') | ≥ 0,35 m |
+| Fläche unter der Hebelarmkurve bis 30° Neigung | ≥ 0,055 m x Radiant |
+| Fläche unter der Hebelarmkurve bis 40° Neigung | ≥ 0,090 m x Radiant |
+| Fläche unter der Hebelarmkurve zwischen 30 und 40° Neigung | ≥ 0,030 m x Radiant |
+| Stabilitätsumfang | ≥ 60° |
+
+Die Hebelarmkurven sind mit einem um den Einfluss freier Oberflächen erhöhten Gewichtsschwerpunkt über dem Kiel (KG') zu berechnen und darzustellen. Bei Fischereifahrzeugen mit vollständigem Aufbau kann die Anfangsstabilität GM' kleiner sein als 0,35 m. Sie darf jedoch 0,15 m nicht unterschreiten. Als wichtige Betriebszustände gelten:
+
+1. Auslaufen zu den Fanggründen mit vollständiger Ausrüstung an Brennstoff, Vorräten, Eis, Fanggeräten usw.;
+
+2. Verlassen der Fanggründe mit voller Fangladung und 50 v. H. an Vorräten, Brennstoff usw.;
+
+3. Ankunft im Zielhafen mit voller Fangladung und 10 v. H. an Vorräten, Brennstoff usw. und
+
+4. Ankunft im Zielhafen mit 20 v. H. der vollständigen Fangladung und 10 v. H. an Vorräten, Brennstoff usw. (Fehlreise);
+
+5. ungünstigere Betriebszustände, falls diese auftreten.
+
+Dabei sollen folgende Faktoren berücksichtigt werden:
+
+1. Berücksichtigung des Gewichts der nassen Fischnetze, Taljen usw.;
+
+2. Berücksichtigung des etwa zu erwartenden Eisansatzes;
+
+3. homogene Verteilung des Fanges im Fischraum, sofern dies praktisch durchführbar ist;
+
+4. Fang an Deck unter den oben genannten Betriebszuständen;
+
+5. Wasserballast, falls Tanks hierfür vorgesehen sind;
+
+6. Berücksichtigung des Einflusses freier Oberflächen von Flüssigkeiten und ggf. von Fisch.
+
+6.5 Die Leerschiffsdaten als Grundlage der Stabilität des Fahrzeugs sind alle zehn Jahre durch einen Krängungsversuch zu überprüfen. Die Berufsgenossenschaft kann auf Antrag von dem Erfordernis der Durchführung eines erneuten Krängungsversuchs absehen, wenn
+
+a) der letzte Krängungsversuch nicht länger als zehn Jahre zurückliegt und
+
+b) der Antragssteller glaubhaft macht, dass seit dem letzten Krängungsversuch keine die Stabilität verändernden Maßnahmen am Fahrzeug vorgenommen wurden.
 
 6.6 Für Fischereifahrzeuge, die mit doppeltem Fanggeschirr fischen, ist ein aufrichtender Hebelarm bei 30° Neigung von mindestens 0,25 m nachzuweisen, falls keine automatisch wirkenden Einrichtungen zum schnellen Lösen des verhakten Fanggeschirrs vorhanden sind.
 
@@ -1650,7 +2867,12 @@ Die Muster eines Sicherheitszeugnisses für Traditionsschiffe, eines vorläufige
 
 6.9 Der Mindestfreibord wird im Sicherheitszeugnis für Fischereifahrzeuge vermerkt. Er ist an beiden Fahrzeugseiten auf halber Schiffslänge durch eine Lademarke in Kontrastfarbe zum Rumpf zu markieren.
 
-6.10 Die erforderlichen Mindestabmessungen für offene und teilgedeckte Fischereifahrzeuge betragen: Länge über alles3,60 mBreite1,60 mSeitenhöhe0,60 m
+6.10 Die erforderlichen Mindestabmessungen für offene und teilgedeckte Fischereifahrzeuge betragen:
+
+| Länge über alles | 3,60 m |
+| --- | --- |
+| Breite | 1,60 m |
+| Seitenhöhe | 0,60 m |
 
 7. Maschinen und elektrische Anlagen
 
@@ -1680,9 +2902,13 @@ Die Muster eines Sicherheitszeugnisses für Traditionsschiffe, eines vorläufige
 
 8.4 Bei offenen und teilgedeckten Fischereifahrzeugen kann die Berufsgenossenschaft auf der Grundlage einer Risikobewertung nur einen zugelassenen Feuerlöscher von mindestens 6 kg Pulver oder 9 l Schaum zum Löschen eines Maschinenbrandes fordern.
 
-8.5 Bei Fahrzeugen mit geschlossenem Maschinenraum ist eine Feuerlöschanlage erforderlich. Bei Maschinenräumen von weniger als 4 m3 genügt ein zugelassener 5-kg-CO2-Feuerlöscher, der außerhalb des Maschinenraumes dauerhaft angebracht ist und von dem eine feste Löschmittelleitung zum Maschinenraum führt.
+8.5 Bei Fahrzeugen mit geschlossenem Maschinenraum ist eine Feuerlöschanlage erforderlich. Bei Maschinenräumen von weniger als 4 m³ genügt ein zugelassener 5-kg-CO₂-Feuerlöscher, der außerhalb des Maschinenraumes dauerhaft angebracht ist und von dem eine feste Löschmittelleitung zum Maschinenraum führt.
 
-8.6 Auf Fischereifahrzeugen von mehr als 18 m Länge ist mindestens eine von der Hauptmaschine unabhängige Feuerlöschpumpe vorzusehen, die es erlaubt, einen Wasserstrahl mit einem Mindestdruck von 0,25 N/mm2 und einem Volumendurchfluss von an jede Stelle des Fahrzeuges abzugeben.
+8.6 Auf Fischereifahrzeugen von mehr als 18 m Länge ist mindestens eine von der Hauptmaschine unabhängige Feuerlöschpumpe vorzusehen, die es erlaubt, einen Wasserstrahl mit einem Mindestdruck von 0,25 N/mm² und einem Volumendurchfluss von
+
+[Abbildung: siehe amtliche Fassung]
+
+an jede Stelle des Fahrzeuges abzugeben.
 
 8.7 Auf Feuermelde- und Feueranzeigesysteme bei Fischereifahrzeugen unter 18 m Länge kann die Berufsgenossenschaft auf der Grundlage einer Risikobewertung verzichten.
 
@@ -1708,7 +2934,13 @@ Die Muster eines Sicherheitszeugnisses für Traditionsschiffe, eines vorläufige
 
 10. Funkausrüstung
 
-10.1.1 Alle Fischereifahrzeuge müssen folgende funktechnische Rettungsmittel führen: a)UKW-Handsprechfunkgerät für die Verwendung im mobilen Seefunkdienst,b)Satelliten-Seenotfunkbake (EPIRB) mit integriertem GPS-Empfänger. UKW-Handsprechfunkgerät für die Verwendung im mobilen Seefunkdienst, Satelliten-Seenotfunkbake (EPIRB) mit integriertem GPS-Empfänger. Für offene und teilgedeckte Fischereifahrzeuge kann die Berufsgenossenschaft eine von Satz 1 abweichende Ausrüstung genehmigen.
+10.1.1 Alle Fischereifahrzeuge müssen folgende funktechnische Rettungsmittel führen:
+
+a) UKW-Handsprechfunkgerät für die Verwendung im mobilen Seefunkdienst,
+
+b) Satelliten-Seenotfunkbake (EPIRB) mit integriertem GPS-Empfänger.
+
+Für offene und teilgedeckte Fischereifahrzeuge kann die Berufsgenossenschaft eine von Satz 1 abweichende Ausrüstung genehmigen.
 
 10.1.2 Fischereifahrzeuge ab einer Länge von 15 m müssen zusätzlich einen Radartransponder als funktechnisches Rettungsmittel mitführen.
 
@@ -1720,17 +2952,177 @@ Die Muster eines Sicherheitszeugnisses für Traditionsschiffe, eines vorläufige
 
 11. Das Muster eines Sicherheitszeugnisses für Fischereifahrzeuge wird nach dieser Verordnung im Verkehrsblatt bekannt gemacht.
 
+Teil 6 Sicherheitsanforderungen an Frachtschiffe
+
+Kapitel 1 Allgemeine Bestimmungen
+
 1 Anwendungsbereich
 
-1.1 Dieser Teil gilt für: 1.Frachtschiffe in der Inlandfahrt, unabhängig von der Bruttoraumzahl;2.Frachtschiffe in der Auslandfahrt, soweit das SOLAS-Übereinkommen nicht anzuwenden ist. Frachtschiffe in der Inlandfahrt, unabhängig von der Bruttoraumzahl; Frachtschiffe in der Auslandfahrt, soweit das SOLAS-Übereinkommen nicht anzuwenden ist.
+1.1 Dieser Teil gilt für:
 
-1.2 Dieser Teil gilt nicht für 1.Schiffe der Bundeswehr und der Deutschen Gesellschaft zur Rettung Schiffbrüchiger;2.Binnenschiffe mit einer technischen Zulassung für Wasserstraßen der Zonen 1 und 2 nach Anhang 1 der Binnenschiffsuntersuchungsordnung vom 21.September 2018 (BGBl. I S. 1398) in der jeweils geltenden Fassung im Verkehr auf diesen Wasserstraßen;3.Fischereifahrzeuge;4.Sportboote im Sinne der See-Sportbootverordnung;5.Kleinfahrzeuge, die nicht gewerbsmäßig und für Sport- und Freizeitzwecke verwendet werden. Das Erfordernis nach § 15 Absatz 3 Satz 2 der Verordnung über Sportboote und Wassermotorräder und § 1 der See-Sportbootverordnung bleiben unberührt;6.Kleinfahrzeuge im Einsatz zu ideellen Zwecken, es sei denn ein Antrag nach § 9 Absatz 3 Satz 1 Nummer 2 wird gestellt;7.Traditionsschiffe, die Teil 3 unterliegen;8.Frachtschiffe mit einer Länge unter 3,60 m;9.die in Artikel 2 Absatz 2 Buchstabe a Ziffer i bis iv der Richtlinie 2013/53/EU genannten Wasserfahrzeuge;10.Sportausbildungsfahrzeuge mit einer Rumpflänge unter 8 m. Schiffe der Bundeswehr und der Deutschen Gesellschaft zur Rettung Schiffbrüchiger; Binnenschiffe mit einer technischen Zulassung für Wasserstraßen der Zonen 1 und 2 nach Anhang 1 der Binnenschiffsuntersuchungsordnung vom 21.September 2018 (BGBl. I S. 1398) in der jeweils geltenden Fassung im Verkehr auf diesen Wasserstraßen; Fischereifahrzeuge; Sportboote im Sinne der See-Sportbootverordnung; Kleinfahrzeuge, die nicht gewerbsmäßig und für Sport- und Freizeitzwecke verwendet werden. Das Erfordernis nach § 15 Absatz 3 Satz 2 der Verordnung über Sportboote und Wassermotorräder und § 1 der See-Sportbootverordnung bleiben unberührt; Kleinfahrzeuge im Einsatz zu ideellen Zwecken, es sei denn ein Antrag nach § 9 Absatz 3 Satz 1 Nummer 2 wird gestellt; Traditionsschiffe, die Teil 3 unterliegen; Frachtschiffe mit einer Länge unter 3,60 m; die in Artikel 2 Absatz 2 Buchstabe a Ziffer i bis iv der Richtlinie 2013/53/EU genannten Wasserfahrzeuge; Sportausbildungsfahrzeuge mit einer Rumpflänge unter 8 m. Für Kleinfahrzeuge im Sinne des Satzes 1 Nummer 6, für die kein Antrag nach § 9 Absatz 3 Satz 1 Nummer 2 gestellt wird, bescheinigt die Berufsgenossenschaft auf Antrag, dass diese von der Zeugnispflicht ausgenommen sind. Das Bundesministerium für Digitales und Verkehr oder in seinem Auftrag die Berufsgenossenschaft veröffentlicht für Kleinfahrzeuge im Sinne des Satzes 1 Nummer 6 Sicherheitsempfehlungen im Verkehrsblatt.
+1. Frachtschiffe in der Inlandfahrt, unabhängig von der Bruttoraumzahl;
+
+2. Frachtschiffe in der Auslandfahrt, soweit das SOLAS-Übereinkommen nicht anzuwenden ist.
+
+1.2 Dieser Teil gilt nicht für
+
+1. Schiffe der Bundeswehr und der Deutschen Gesellschaft zur Rettung Schiffbrüchiger;
+
+2. Binnenschiffe mit einer technischen Zulassung für Wasserstraßen der Zonen 1 und 2 nach Anhang 1 der Binnenschiffsuntersuchungsordnung vom 21.September 2018 (BGBl. I S. 1398) in der jeweils geltenden Fassung im Verkehr auf diesen Wasserstraßen;
+
+3. Fischereifahrzeuge;
+
+4. Sportboote im Sinne der See-Sportbootverordnung;
+
+5. Kleinfahrzeuge, die nicht gewerbsmäßig und für Sport- und Freizeitzwecke verwendet werden. Das Erfordernis nach § 15 Absatz 3 Satz 2 der Verordnung über Sportboote und Wassermotorräder und § 1 der See-Sportbootverordnung bleiben unberührt;
+
+6. Kleinfahrzeuge im Einsatz zu ideellen Zwecken, es sei denn ein Antrag nach § 9 Absatz 3 Satz 1 Nummer 2 wird gestellt;
+
+7. Traditionsschiffe, die Teil 3 unterliegen;
+
+8. Frachtschiffe mit einer Länge unter 3,60 m;
+
+9. die in Artikel 2 Absatz 2 Buchstabe a Ziffer i bis iv der Richtlinie 2013/53/EU genannten Wasserfahrzeuge;
+
+10. Sportausbildungsfahrzeuge mit einer Rumpflänge unter 8 m.
+
+Für Kleinfahrzeuge im Sinne des Satzes 1 Nummer 6, für die kein Antrag nach § 9 Absatz 3 Satz 1 Nummer 2 gestellt wird, bescheinigt die Berufsgenossenschaft auf Antrag, dass diese von der Zeugnispflicht ausgenommen sind. Das Bundesministerium für Digitales und Verkehr oder in seinem Auftrag die Berufsgenossenschaft veröffentlicht für Kleinfahrzeuge im Sinne des Satzes 1 Nummer 6 Sicherheitsempfehlungen im Verkehrsblatt.
 
 2 Begriffsbestimmungen
 
-2.1 Im Sinne dieses Teils ist 1.Frachtschiff: ein Schiff, das kein Fahrgastschiff ist;2.Fahrgastschiff: Ein Schiff, das mehr als 12 Fahrgäste befördert oder das für die Beförderung von mehr als 12 Fahrgästen zugelassen ist;3.Fahrgast: jede Person mit Ausnahme a)des Kapitäns und der Mitglieder der Schiffsbesatzung oder anderer Personen, die in irgendeiner Eigenschaft an Bord des Schiffes für dessen Belange angestellt, beschäftigt oder sonst tätig sind, undb)von Kindern unter einem Jahr;4.Kleinfahrzeug: ein Frachtschiff mit einer Länge unter 24 m;5.Sonderfahrzeug: ein Frachtschiff, einschließlich eines Kleinfahrzeuges, für einen besonderen Einsatzzweck, unterteilt in a)Schlepper: ein Frachtschiff, das zum Ziehen und Schieben von Wasserfahrzeugen, schwimmenden Arbeitsgeräten und anderen schwimmenden Objekten gebaut und bestimmt ist;b)Behördenfahrzeug: ein Frachtschiff im Sinne des § 3 Buchstabe c des Flaggenrechtsgesetzes oder das zur Erfüllung hoheitlicher Aufgaben unter Aufsicht des Bundes, eines Landes oder einer Gemeinde oder eines Gemeindeverbandes eingesetzt ist und nicht Handelszwecken dient;c)Wasserfahrzeug ohne eigenen Antrieb: ein Frachtschiff, das gebaut ist, um von anderen Fahrzeugen gezogen oder geschoben zu werden, insbesondere Schuten oder Pontons;d)Schwimmendes Arbeitsgerät: ein Frachtschiff, das so gebaut ist, dass es nur ein bestimmtes Arbeitsgerät aufnehmen kann und keine anderweitige Lademöglichkeit aufweist, insbesondere Bagger, Schwimmkrane, Rammen, Hebefahrzeuge, Bohr- und Hubinseln und Produktionsplattformen;e)Errichterschiff: ein Frachtschiff, das zum Transport und zur Errichtung von Bauwerken auf See gebaut und bestimmt ist;6.Spezialschiff: ein Frachtschiff mit mechanischem Antrieb, das aufgrund seiner Funktion mehr als zwölf Personen Spezialpersonal im Sinne des SPS-Codes befördert;7.Offshore-Versorger: ein Frachtschiff, das hauptsächlich für die Beförderung von Vorräten, Material und Ausrüstung zu meerestechnischen Einrichtungen (Offshore-Anlagen) eingesetzt wird und das so entworfen ist, dass sich der Aufbau mit den Unterkünften und der Brücke im vorderen Bereich des Schiffes und ein dem Wetter ausgesetztes Ladedeck für die Handhabung oder Behandlung von Ladung auf See im hinteren Teil befinden;8.Offshore-Servicefahrzeug: ein Frachtschiff oder ein Hochgeschwindigkeitsfahrzeug, das dazu eingesetzt wird, Offshore-Servicepersonal zu befördern, das nicht an Bord arbeitet, wobei die Zahl der Personen an Bord einschließlich der Besatzung nicht mehr als 60 und die Zahl der Fahrgäste, die nicht Offshore-Servicepersonal sind, nicht mehr als zwölf betragen darf;9.Offshore-Servicepersonal: Personen, die zum Zweck von Offshore-Servicetätigkeiten, die an Bord anderer Schiffe oder Offshore-Einrichtungen ausgeübt werden, an Bord befördert oder untergebracht werden;10.Sicherheitsschulung: eine Schulung in Bezug auf Sicherheitsverfahren, die Bedienung der persönlichen Schutzausrüstung und der Schutzausrüstung eines Schiffes auf der Grundlage der vom Schiffssicherheitsausschuss der IMO mit der Entschließung MSC.418(97) angenommenen vorläufigen Empfehlungen für die sichere Beförderung von mehr als 12 Personen Offshore-Servicepersonal an Bord von Schiffen in der internationalen Fahrt, angenommen am 16. Februar 2017 (VkBl. 2017 S. 208);11.Seediensttauglichkeit: die medizinische Tauglichkeit für den Dienst an Bord von Schiffen im Sinne des § 11 des Seearbeitsgesetzes;12.Hochgeschwindigkeitsfahrzeug: ein Fahrzeug, das eine Höchstgeschwindigkeit in m pro Sekunde (m/s) erreicht, die gleich oder größer ist als:3,7 ∇0,1667.Hierbei ist:∇ = Volumen der Verdrängung entsprechend der Konstruktionswasserlinie (m3) mit Ausnahme von Fahrzeugen, deren Rumpf im Nicht-Verdrängerzustand durch aerodynamische Kräfte, die durch den Bodeneffekt erzeugt werden, vollständig über der Wasseroberfläche gehalten werden13.Bewegliche Offshore-Bohrplattform (MODU): ein Fahrzeug, das für Bohrtätigkeiten zur Erforschung oder zum Abbau von Bodenschätzen unterhalb des Meeresbodens, wie z. B. flüssige oder gasförmige Kohlenwasserstoffe, Schwefel oder Salz geeignet ist;14.Inlandfahrt: eine Fahrt in Seegebieten von einem deutschen Hafen zu demselben oder einem anderen deutschen Hafen;15.Auslandfahrt: die Fahrt von einem deutschen Hafen zu einem Hafen außerhalb Deutschlands oder umgekehrt;16.gewerbsmäßig: die öffentlich einem unbestimmten Personenkreis mit einer gewissen Regelmäßigkeit angebotene Beförderung von Personen oder Ladung gegen Entgelt oder die Erbringung von Dienstleistungen gegen Entgelt, eine Gewinnerzielungsabsicht ist nicht erforderlich;17.Sport- und Freizeitzwecke: der nicht gewerbsmäßige Einsatz eines Fahrzeugs zu wassersportlichen Aktivitäten, zur Fortbewegung, zur Erholung oder zum Vergnügen an Bord; Sport und Freizeitzwecke liegen nicht vor bei kommunikativen, kulturellen, politischen, religiösen, wissenschaftlichen, künstlerischen, wohltätigen und humanitären Aktivitäten oder vergleichbaren ideellen Zwecken;18.Gewerbsmäßige Fahrgastbeförderung: die öffentlich einem unbestimmten Personenkreis mit einer gewissen Regelmäßigkeit angebotene Beförderung von Fahrgästen gegen Entgelt, eine Gewinnerzielungsabsicht ist nicht erforderlich;19.Länge: Die Länge nach Maßgabe des Artikels 2 Absatz 8 des Londoner Schiffsvermessungsübereinkommens;20.Neues Schiff: ein Schiff, dessen Kiel am oder nach dem 1. Oktober 2015 gelegt wurde oder das sich zu dem genannten Zeitpunkt in einem entsprechenden Bauzustand befand; der Ausdruck „entsprechender Bauzustand“ bezeichnet den Zustand, a)der den Baubeginn eines bestimmten Schiffes oder Fahrzeugs erkennen lässt, undb)in dem die Montage des Schiffes unter Verwendung von mindestens 50 t oder von 1 % des geschätzten Gesamtbedarfs an Baumaterial begonnen hat, je nachdem, welcher Wert kleiner ist;21.Vorhandenes Schiff: ein Schiff, das kein neues Schiff ist;22.Berufsgenossenschaft: Die Dienststelle Schiffssicherheit bei der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation;23.Anerkannte Organisation: Eine nach der Verordnung (EG) Nr. 391/2009 anerkannte Klassifikationsgesellschaft, mit der ein Auftragsverhältnis im Sinne des Artikels 5 Absatz 2 der Richtlinie 2009/15/EG begründet worden ist;24.Benannte Stelle: eine nach einem staatlichen Benennungsverfahren berechtigte Stelle, die aufgrund der produktspezifisch geltenden europäischen Richtlinien (EU-Richtlinien) in das Konformitätsbewertungsverfahren zur CE-Kennzeichnung eingebunden werden muss;25.Gedecktes Schiff: Ein Fahrzeug mit einem durchgehenden wasserdichten Wetterdeck, das bei allen Beladungszuständen oberhalb der Wasserlinie liegt und mit Aufbau und Deckhaus versehen sein kann;26.Teilgedecktes Schiff: Ein Fahrzeug mit einem nicht durchgehenden wasserdichten Wetterdeck, das bei allen Beladungszuständen oberhalb der Wasserlinie liegt; auf dem Wetterdeck können Aufbauten oder Deckshäuser angeordnet sein;27.Offenes Schiff: Ein Schiff, das kein gedecktes oder teilgedecktes Fahrzeug ist;28.Beiboot: Ein Wasserfahrzeug, das vom Mutterschiff mitgeführt wird und nur im Einsatzfall zum Verrichten von Arbeiten in unmittelbarer Nähe des Mutterschiffs mit eigenem Antrieb fortbewegt wird.29.Sportausbildungsfahrzeug: Ein Kleinfahrzeug, das für die Ausbildung zum Führen von Sportbooten auf Grundlage eines schriftlichen Lehrprogramms eingesetzt wird, insbesondere zum Erwerb des Sportbootführerscheins nach der Sportbootführerscheinverordnung oder eines Befähigungsnachweises nach der Sportseeschifferscheinverordnung.30.Rumpflänge: Rumpflänge LH nach DIN EN ISO 8666:2021-04. Frachtschiff: ein Schiff, das kein Fahrgastschiff ist; Fahrgastschiff: Ein Schiff, das mehr als 12 Fahrgäste befördert oder das für die Beförderung von mehr als 12 Fahrgästen zugelassen ist; Fahrgast: jede Person mit Ausnahme a)des Kapitäns und der Mitglieder der Schiffsbesatzung oder anderer Personen, die in irgendeiner Eigenschaft an Bord des Schiffes für dessen Belange angestellt, beschäftigt oder sonst tätig sind, undb)von Kindern unter einem Jahr; des Kapitäns und der Mitglieder der Schiffsbesatzung oder anderer Personen, die in irgendeiner Eigenschaft an Bord des Schiffes für dessen Belange angestellt, beschäftigt oder sonst tätig sind, und von Kindern unter einem Jahr; Kleinfahrzeug: ein Frachtschiff mit einer Länge unter 24 m; Sonderfahrzeug: ein Frachtschiff, einschließlich eines Kleinfahrzeuges, für einen besonderen Einsatzzweck, unterteilt in a)Schlepper: ein Frachtschiff, das zum Ziehen und Schieben von Wasserfahrzeugen, schwimmenden Arbeitsgeräten und anderen schwimmenden Objekten gebaut und bestimmt ist;b)Behördenfahrzeug: ein Frachtschiff im Sinne des § 3 Buchstabe c des Flaggenrechtsgesetzes oder das zur Erfüllung hoheitlicher Aufgaben unter Aufsicht des Bundes, eines Landes oder einer Gemeinde oder eines Gemeindeverbandes eingesetzt ist und nicht Handelszwecken dient;c)Wasserfahrzeug ohne eigenen Antrieb: ein Frachtschiff, das gebaut ist, um von anderen Fahrzeugen gezogen oder geschoben zu werden, insbesondere Schuten oder Pontons;d)Schwimmendes Arbeitsgerät: ein Frachtschiff, das so gebaut ist, dass es nur ein bestimmtes Arbeitsgerät aufnehmen kann und keine anderweitige Lademöglichkeit aufweist, insbesondere Bagger, Schwimmkrane, Rammen, Hebefahrzeuge, Bohr- und Hubinseln und Produktionsplattformen;e)Errichterschiff: ein Frachtschiff, das zum Transport und zur Errichtung von Bauwerken auf See gebaut und bestimmt ist; Schlepper: ein Frachtschiff, das zum Ziehen und Schieben von Wasserfahrzeugen, schwimmenden Arbeitsgeräten und anderen schwimmenden Objekten gebaut und bestimmt ist; Behördenfahrzeug: ein Frachtschiff im Sinne des § 3 Buchstabe c des Flaggenrechtsgesetzes oder das zur Erfüllung hoheitlicher Aufgaben unter Aufsicht des Bundes, eines Landes oder einer Gemeinde oder eines Gemeindeverbandes eingesetzt ist und nicht Handelszwecken dient; Wasserfahrzeug ohne eigenen Antrieb: ein Frachtschiff, das gebaut ist, um von anderen Fahrzeugen gezogen oder geschoben zu werden, insbesondere Schuten oder Pontons; Schwimmendes Arbeitsgerät: ein Frachtschiff, das so gebaut ist, dass es nur ein bestimmtes Arbeitsgerät aufnehmen kann und keine anderweitige Lademöglichkeit aufweist, insbesondere Bagger, Schwimmkrane, Rammen, Hebefahrzeuge, Bohr- und Hubinseln und Produktionsplattformen; Errichterschiff: ein Frachtschiff, das zum Transport und zur Errichtung von Bauwerken auf See gebaut und bestimmt ist; Spezialschiff: ein Frachtschiff mit mechanischem Antrieb, das aufgrund seiner Funktion mehr als zwölf Personen Spezialpersonal im Sinne des SPS-Codes befördert; Offshore-Versorger: ein Frachtschiff, das hauptsächlich für die Beförderung von Vorräten, Material und Ausrüstung zu meerestechnischen Einrichtungen (Offshore-Anlagen) eingesetzt wird und das so entworfen ist, dass sich der Aufbau mit den Unterkünften und der Brücke im vorderen Bereich des Schiffes und ein dem Wetter ausgesetztes Ladedeck für die Handhabung oder Behandlung von Ladung auf See im hinteren Teil befinden; Offshore-Servicefahrzeug: ein Frachtschiff oder ein Hochgeschwindigkeitsfahrzeug, das dazu eingesetzt wird, Offshore-Servicepersonal zu befördern, das nicht an Bord arbeitet, wobei die Zahl der Personen an Bord einschließlich der Besatzung nicht mehr als 60 und die Zahl der Fahrgäste, die nicht Offshore-Servicepersonal sind, nicht mehr als zwölf betragen darf; Offshore-Servicepersonal: Personen, die zum Zweck von Offshore-Servicetätigkeiten, die an Bord anderer Schiffe oder Offshore-Einrichtungen ausgeübt werden, an Bord befördert oder untergebracht werden; Sicherheitsschulung: eine Schulung in Bezug auf Sicherheitsverfahren, die Bedienung der persönlichen Schutzausrüstung und der Schutzausrüstung eines Schiffes auf der Grundlage der vom Schiffssicherheitsausschuss der IMO mit der Entschließung MSC.418(97) angenommenen vorläufigen Empfehlungen für die sichere Beförderung von mehr als 12 Personen Offshore-Servicepersonal an Bord von Schiffen in der internationalen Fahrt, angenommen am 16. Februar 2017 (VkBl. 2017 S. 208); Seediensttauglichkeit: die medizinische Tauglichkeit für den Dienst an Bord von Schiffen im Sinne des § 11 des Seearbeitsgesetzes; Hochgeschwindigkeitsfahrzeug: ein Fahrzeug, das eine Höchstgeschwindigkeit in m pro Sekunde (m/s) erreicht, die gleich oder größer ist als: 3,7 ∇0,1667. Hierbei ist: ∇ = Volumen der Verdrängung entsprechend der Konstruktionswasserlinie (m3) mit Ausnahme von Fahrzeugen, deren Rumpf im Nicht-Verdrängerzustand durch aerodynamische Kräfte, die durch den Bodeneffekt erzeugt werden, vollständig über der Wasseroberfläche gehalten werden Bewegliche Offshore-Bohrplattform (MODU): ein Fahrzeug, das für Bohrtätigkeiten zur Erforschung oder zum Abbau von Bodenschätzen unterhalb des Meeresbodens, wie z. B. flüssige oder gasförmige Kohlenwasserstoffe, Schwefel oder Salz geeignet ist; Inlandfahrt: eine Fahrt in Seegebieten von einem deutschen Hafen zu demselben oder einem anderen deutschen Hafen; Auslandfahrt: die Fahrt von einem deutschen Hafen zu einem Hafen außerhalb Deutschlands oder umgekehrt; gewerbsmäßig: die öffentlich einem unbestimmten Personenkreis mit einer gewissen Regelmäßigkeit angebotene Beförderung von Personen oder Ladung gegen Entgelt oder die Erbringung von Dienstleistungen gegen Entgelt, eine Gewinnerzielungsabsicht ist nicht erforderlich; Sport- und Freizeitzwecke: der nicht gewerbsmäßige Einsatz eines Fahrzeugs zu wassersportlichen Aktivitäten, zur Fortbewegung, zur Erholung oder zum Vergnügen an Bord; Sport und Freizeitzwecke liegen nicht vor bei kommunikativen, kulturellen, politischen, religiösen, wissenschaftlichen, künstlerischen, wohltätigen und humanitären Aktivitäten oder vergleichbaren ideellen Zwecken; Gewerbsmäßige Fahrgastbeförderung: die öffentlich einem unbestimmten Personenkreis mit einer gewissen Regelmäßigkeit angebotene Beförderung von Fahrgästen gegen Entgelt, eine Gewinnerzielungsabsicht ist nicht erforderlich; Länge: Die Länge nach Maßgabe des Artikels 2 Absatz 8 des Londoner Schiffsvermessungsübereinkommens; Neues Schiff: ein Schiff, dessen Kiel am oder nach dem 1. Oktober 2015 gelegt wurde oder das sich zu dem genannten Zeitpunkt in einem entsprechenden Bauzustand befand; der Ausdruck „entsprechender Bauzustand“ bezeichnet den Zustand, a)der den Baubeginn eines bestimmten Schiffes oder Fahrzeugs erkennen lässt, undb)in dem die Montage des Schiffes unter Verwendung von mindestens 50 t oder von 1 % des geschätzten Gesamtbedarfs an Baumaterial begonnen hat, je nachdem, welcher Wert kleiner ist; der den Baubeginn eines bestimmten Schiffes oder Fahrzeugs erkennen lässt, und in dem die Montage des Schiffes unter Verwendung von mindestens 50 t oder von 1 % des geschätzten Gesamtbedarfs an Baumaterial begonnen hat, je nachdem, welcher Wert kleiner ist; Vorhandenes Schiff: ein Schiff, das kein neues Schiff ist; Berufsgenossenschaft: Die Dienststelle Schiffssicherheit bei der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation; Anerkannte Organisation: Eine nach der Verordnung (EG) Nr. 391/2009 anerkannte Klassifikationsgesellschaft, mit der ein Auftragsverhältnis im Sinne des Artikels 5 Absatz 2 der Richtlinie 2009/15/EG begründet worden ist; Benannte Stelle: eine nach einem staatlichen Benennungsverfahren berechtigte Stelle, die aufgrund der produktspezifisch geltenden europäischen Richtlinien (EU-Richtlinien) in das Konformitätsbewertungsverfahren zur CE-Kennzeichnung eingebunden werden muss; Gedecktes Schiff: Ein Fahrzeug mit einem durchgehenden wasserdichten Wetterdeck, das bei allen Beladungszuständen oberhalb der Wasserlinie liegt und mit Aufbau und Deckhaus versehen sein kann; Teilgedecktes Schiff: Ein Fahrzeug mit einem nicht durchgehenden wasserdichten Wetterdeck, das bei allen Beladungszuständen oberhalb der Wasserlinie liegt; auf dem Wetterdeck können Aufbauten oder Deckshäuser angeordnet sein; Offenes Schiff: Ein Schiff, das kein gedecktes oder teilgedecktes Fahrzeug ist; Beiboot: Ein Wasserfahrzeug, das vom Mutterschiff mitgeführt wird und nur im Einsatzfall zum Verrichten von Arbeiten in unmittelbarer Nähe des Mutterschiffs mit eigenem Antrieb fortbewegt wird. Sportausbildungsfahrzeug: Ein Kleinfahrzeug, das für die Ausbildung zum Führen von Sportbooten auf Grundlage eines schriftlichen Lehrprogramms eingesetzt wird, insbesondere zum Erwerb des Sportbootführerscheins nach der Sportbootführerscheinverordnung oder eines Befähigungsnachweises nach der Sportseeschifferscheinverordnung. Rumpflänge: Rumpflänge LH nach DIN EN ISO 8666:2021-04.
+2.1 Im Sinne dieses Teils ist
 
-2.2 Soweit dieser Teil auf bestimmte Vorschriften verweist, bedeutet 1.SOLAS-Übereinkommen: Internationales Übereinkommen von 1974 zum Schutz des menschlichen Lebens auf See mit Protokollen von 1978 und 1988 (BGBl. 1979 II S. 141; 1980 II S. 525; 1983 II S. 784; 1994 II S. 2458, Anlageband zum BGBl. II Nr. 44 vom 27. September 1994 S. 43) in der jeweils geltenden Fassung;2.Freibord-Übereinkommen: Internationales Freibord-Übereinkommen von 1966 mit Anlage und Protokoll von 1988 (LL 66, BGBl. 1969 II S. 249; 1977 II S. 164; 1994 II S. 2457, Anlageband) in der jeweils geltenden Fassung;3.Londoner Schiffsvermessungsübereinkommen: Internationales Schiffsvermessungs-Übereinkommen vom 23. Juni 1969 (BGBl. 1975 II S. 67) in der jeweils geltenden Fassung;4.SPS-Code: Code über die Sicherheit von Spezialschiffen a)für Schiffe, die vor dem 1. Januar 2009 gebaut oder als Spezialschiffe zugelassen worden sind: Code über die Sicherheit von Spezialschiffen (Entschließung A.534(13)), angenommen am 17. November 1983 (VkBl. 1993 S. 671), in der jeweils geltenden Fassung;b)für Schiffe, die am oder nach dem 1. Januar 2009 gebaut oder als Spezialschiffe zugelassen worden sind: Code über die Sicherheit von Spezialschiffen (Entschließung MSC.266(84)), angenommen am 13. Mai 2008 (VkBl. 2009 S. 84), in der jeweils geltenden Fassung;5.MODU-Code: Code für den Bau und die Ausrüstung beweglicher Offshore-Bohrplattformen a)für Plattformen, deren Kiellegung vor dem 1. Januar 2012 erfolgt ist und die sich am 1. Januar 2012 nicht in einem entsprechenden Bauzustand befinden: Code für den Bau und die Ausrüstung beweglicher Offshore-Bohrplattformen (MODU-Code 89, Entschließung A.649(16), BAnz. 1997 Nr. 121a) angenommen am 19. Oktober 1989, in der jeweils geltenden Fassung;b)für Plattformen, deren Kiellegung am oder nach dem 1. Januar 2012 erfolgt oder die sich zu diesem Zeitpunkt in einem entsprechenden Bauzustand befinden: Code für den Bau und die Ausrüstung beweglicher Offshore-Bohrplattformen (MODU-Code 2009, Entschließung 1023(26)), angenommen am 2. Dezember 2009 (VkBl. 2011 S. 747, Sonderdruck B 8150), in der jeweils geltenden Fassung;6.HSC-Code: Internationaler Code für die Sicherheit von Hochgeschwindigkeitsfahrzeugen a)für Schiffe, die vor dem 1. Januar 2002 gebaut worden sind: Internationaler Code für Hochgeschwindigkeitsfahrzeuge (HSC-Code 1994, Entschließung MSC.36(63)), angenommen am 20. Mai 1994 (BAnz. Nr. 21a vom 31. Januar 1996), in der jeweils geltenden Fassung;b)für Schiffe, die am oder nach dem 1. Januar 2002 gebaut worden sind: Internationaler Code für die Sicherheit von Hochgeschwindigkeitsfahrzeugen (HSC-Code 2000, Entschließung MSC.97(73)), angenommen am 5. Dezember 2000 (VkBl. 2002 S. 449), in der jeweils geltenden Fassung;7.LSA-Code: Internationaler Rettungsmittel-Code (Entschließung MSC.48(66)), angenommen am 4. Juni 1996 (BAnz. Nr. 118a vom 1. Juli 1998), in der jeweils geltenden Fassung;8.Code über Intaktstabilität: Die Entschließung MSC.267(85) über den Internationalen Code über Intaktstabilität von 2008 (VkBl. 2009 S. 724) in der jeweils geltenden Fassung;9.OSV-Richtlinie: Richtlinie von 2006 für den Entwurf und den Bau von Offshore-Versorgern (MSC.235(82)), angenommen am 1. Dezember 2006 (VkBl. 2010 S. 451), in der jeweils geltenden Fassung;10.Richtlinie 2009/15/EG: Richtlinie 2009/15/EG des Europäischen Parlaments und des Rates vom 23. April 2009 über gemeinsame Vorschriften und Normen für Schiffsüberprüfungs- und -besichtigungsorganisationen und die einschlägigen Maßnahmen der Seebehörden (ABl. L 131 vom 28.5.2009, S. 47), die zuletzt durch die Verordnung (EU) 2019/1243 (ABl. L 198 vom 25.7.2019, S. 241) geändert worden ist, in der jeweils geltenden Fassung;11.Verordnung (EG) Nr. 391/2009: Verordnung (EG) Nr. 391/2009 des Europäischen Parlaments und des Rates vom 23. April 2009 über gemeinsame Vorschriften und Normen für Schiffsüberprüfungs- und -besichtigungsorganisationen (ABl. L 131 vom 28.5.2009, S. 11; L 74 vom 22.3.2010, S. 1), die durch die Verordnung (EU) 2019/1243 (ABl. L 198 vom 25.7.2019, S. 241) geändert worden ist, in der jeweils geltenden Fassung;12.Richtlinie 2014/90/EU: Richtlinie 2014/90/EU des Europäischen Parlaments und des Rates vom 23. Juli 2014 über Schiffsausrüstung und zur Aufhebung der Richtlinie 96/98/EG des Rates (Schiffsausrüstungsrichtlinie) (ABl. L 257 vom 28.8.2014, S. 146; L 146 vom 11.6.2018, S. 8), die durch die Delegierte Verordnung (EU) 2021/1206 (ABl. L. 261 vom 22.7.2021, S. 45) geändert worden ist, in der jeweils geltenden Fassung;13.Richtlinie 2013/53/EU: Richtlinie 2013/53/EU des Europäischen Parlaments und des Rates vom 20. November 2013 über Sportboote und Wassermotorräder und zur Aufhebung der Richtlinie 94/25/EG (ABl. L 354 vom 28.12.2013, S. 90; L 297 vom 13.11.2015, S. 9);14.RO-Code: Code für anerkannte Organisationen im Sinne des SOLAS-Übereinkommens Kapitel XI-1, Regel 1 (MSC.349(92) und MEPC.237(65)), angenommen am 17. Mai 2013 (VkBl. 2014 S. 942), in der jeweils geltenden Fassung;15.Verordnung über Sportboote und Wassermotorräder: Zehnte Verordnung zum Produktsicherheitsgesetz vom 29. November 2016 (BGBl. I S. 2668), die durch Artikel 24 des Gesetzes vom 27. Juli 2021 (BGBl. I S. 3146) geändert worden ist;16.See-Sportbootverordnung: See-Sportbootverordnung vom 29. August 2002 (BGBl. I S. 3457), die zuletzt durch Artikel 3 der Verordnung vom 3. März 2020 (BGBl. I S. 412) geändert worden ist;17.DIN-, DIN EN- und DIN EN ISO Normen: Allgemein geltende nationale oder internationale technische Vorschriften. SOLAS-Übereinkommen: Internationales Übereinkommen von 1974 zum Schutz des menschlichen Lebens auf See mit Protokollen von 1978 und 1988 (BGBl. 1979 II S. 141; 1980 II S. 525; 1983 II S. 784; 1994 II S. 2458, Anlageband zum BGBl. II Nr. 44 vom 27. September 1994 S. 43) in der jeweils geltenden Fassung; Freibord-Übereinkommen: Internationales Freibord-Übereinkommen von 1966 mit Anlage und Protokoll von 1988 (LL 66, BGBl. 1969 II S. 249; 1977 II S. 164; 1994 II S. 2457, Anlageband) in der jeweils geltenden Fassung; Londoner Schiffsvermessungsübereinkommen: Internationales Schiffsvermessungs-Übereinkommen vom 23. Juni 1969 (BGBl. 1975 II S. 67) in der jeweils geltenden Fassung; SPS-Code: Code über die Sicherheit von Spezialschiffen a)für Schiffe, die vor dem 1. Januar 2009 gebaut oder als Spezialschiffe zugelassen worden sind: Code über die Sicherheit von Spezialschiffen (Entschließung A.534(13)), angenommen am 17. November 1983 (VkBl. 1993 S. 671), in der jeweils geltenden Fassung;b)für Schiffe, die am oder nach dem 1. Januar 2009 gebaut oder als Spezialschiffe zugelassen worden sind: Code über die Sicherheit von Spezialschiffen (Entschließung MSC.266(84)), angenommen am 13. Mai 2008 (VkBl. 2009 S. 84), in der jeweils geltenden Fassung; für Schiffe, die vor dem 1. Januar 2009 gebaut oder als Spezialschiffe zugelassen worden sind: Code über die Sicherheit von Spezialschiffen (Entschließung A.534(13)), angenommen am 17. November 1983 (VkBl. 1993 S. 671), in der jeweils geltenden Fassung; für Schiffe, die am oder nach dem 1. Januar 2009 gebaut oder als Spezialschiffe zugelassen worden sind: Code über die Sicherheit von Spezialschiffen (Entschließung MSC.266(84)), angenommen am 13. Mai 2008 (VkBl. 2009 S. 84), in der jeweils geltenden Fassung; MODU-Code: Code für den Bau und die Ausrüstung beweglicher Offshore-Bohrplattformen a)für Plattformen, deren Kiellegung vor dem 1. Januar 2012 erfolgt ist und die sich am 1. Januar 2012 nicht in einem entsprechenden Bauzustand befinden: Code für den Bau und die Ausrüstung beweglicher Offshore-Bohrplattformen (MODU-Code 89, Entschließung A.649(16), BAnz. 1997 Nr. 121a) angenommen am 19. Oktober 1989, in der jeweils geltenden Fassung;b)für Plattformen, deren Kiellegung am oder nach dem 1. Januar 2012 erfolgt oder die sich zu diesem Zeitpunkt in einem entsprechenden Bauzustand befinden: Code für den Bau und die Ausrüstung beweglicher Offshore-Bohrplattformen (MODU-Code 2009, Entschließung 1023(26)), angenommen am 2. Dezember 2009 (VkBl. 2011 S. 747, Sonderdruck B 8150), in der jeweils geltenden Fassung; für Plattformen, deren Kiellegung vor dem 1. Januar 2012 erfolgt ist und die sich am 1. Januar 2012 nicht in einem entsprechenden Bauzustand befinden: Code für den Bau und die Ausrüstung beweglicher Offshore-Bohrplattformen (MODU-Code 89, Entschließung A.649(16), BAnz. 1997 Nr. 121a) angenommen am 19. Oktober 1989, in der jeweils geltenden Fassung; für Plattformen, deren Kiellegung am oder nach dem 1. Januar 2012 erfolgt oder die sich zu diesem Zeitpunkt in einem entsprechenden Bauzustand befinden: Code für den Bau und die Ausrüstung beweglicher Offshore-Bohrplattformen (MODU-Code 2009, Entschließung 1023(26)), angenommen am 2. Dezember 2009 (VkBl. 2011 S. 747, Sonderdruck B 8150), in der jeweils geltenden Fassung; HSC-Code: Internationaler Code für die Sicherheit von Hochgeschwindigkeitsfahrzeugen a)für Schiffe, die vor dem 1. Januar 2002 gebaut worden sind: Internationaler Code für Hochgeschwindigkeitsfahrzeuge (HSC-Code 1994, Entschließung MSC.36(63)), angenommen am 20. Mai 1994 (BAnz. Nr. 21a vom 31. Januar 1996), in der jeweils geltenden Fassung;b)für Schiffe, die am oder nach dem 1. Januar 2002 gebaut worden sind: Internationaler Code für die Sicherheit von Hochgeschwindigkeitsfahrzeugen (HSC-Code 2000, Entschließung MSC.97(73)), angenommen am 5. Dezember 2000 (VkBl. 2002 S. 449), in der jeweils geltenden Fassung; für Schiffe, die vor dem 1. Januar 2002 gebaut worden sind: Internationaler Code für Hochgeschwindigkeitsfahrzeuge (HSC-Code 1994, Entschließung MSC.36(63)), angenommen am 20. Mai 1994 (BAnz. Nr. 21a vom 31. Januar 1996), in der jeweils geltenden Fassung; für Schiffe, die am oder nach dem 1. Januar 2002 gebaut worden sind: Internationaler Code für die Sicherheit von Hochgeschwindigkeitsfahrzeugen (HSC-Code 2000, Entschließung MSC.97(73)), angenommen am 5. Dezember 2000 (VkBl. 2002 S. 449), in der jeweils geltenden Fassung; LSA-Code: Internationaler Rettungsmittel-Code (Entschließung MSC.48(66)), angenommen am 4. Juni 1996 (BAnz. Nr. 118a vom 1. Juli 1998), in der jeweils geltenden Fassung; Code über Intaktstabilität: Die Entschließung MSC.267(85) über den Internationalen Code über Intaktstabilität von 2008 (VkBl. 2009 S. 724) in der jeweils geltenden Fassung; OSV-Richtlinie: Richtlinie von 2006 für den Entwurf und den Bau von Offshore-Versorgern (MSC.235(82)), angenommen am 1. Dezember 2006 (VkBl. 2010 S. 451), in der jeweils geltenden Fassung; Richtlinie 2009/15/EG: Richtlinie 2009/15/EG des Europäischen Parlaments und des Rates vom 23. April 2009 über gemeinsame Vorschriften und Normen für Schiffsüberprüfungs- und -besichtigungsorganisationen und die einschlägigen Maßnahmen der Seebehörden (ABl. L 131 vom 28.5.2009, S. 47), die zuletzt durch die Verordnung (EU) 2019/1243 (ABl. L 198 vom 25.7.2019, S. 241) geändert worden ist, in der jeweils geltenden Fassung; Verordnung (EG) Nr. 391/2009: Verordnung (EG) Nr. 391/2009 des Europäischen Parlaments und des Rates vom 23. April 2009 über gemeinsame Vorschriften und Normen für Schiffsüberprüfungs- und -besichtigungsorganisationen (ABl. L 131 vom 28.5.2009, S. 11; L 74 vom 22.3.2010, S. 1), die durch die Verordnung (EU) 2019/1243 (ABl. L 198 vom 25.7.2019, S. 241) geändert worden ist, in der jeweils geltenden Fassung; Richtlinie 2014/90/EU: Richtlinie 2014/90/EU des Europäischen Parlaments und des Rates vom 23. Juli 2014 über Schiffsausrüstung und zur Aufhebung der Richtlinie 96/98/EG des Rates (Schiffsausrüstungsrichtlinie) (ABl. L 257 vom 28.8.2014, S. 146; L 146 vom 11.6.2018, S. 8), die durch die Delegierte Verordnung (EU) 2021/1206 (ABl. L. 261 vom 22.7.2021, S. 45) geändert worden ist, in der jeweils geltenden Fassung; Richtlinie 2013/53/EU: Richtlinie 2013/53/EU des Europäischen Parlaments und des Rates vom 20. November 2013 über Sportboote und Wassermotorräder und zur Aufhebung der Richtlinie 94/25/EG (ABl. L 354 vom 28.12.2013, S. 90; L 297 vom 13.11.2015, S. 9); RO-Code: Code für anerkannte Organisationen im Sinne des SOLAS-Übereinkommens Kapitel XI-1, Regel 1 (MSC.349(92) und MEPC.237(65)), angenommen am 17. Mai 2013 (VkBl. 2014 S. 942), in der jeweils geltenden Fassung; Verordnung über Sportboote und Wassermotorräder: Zehnte Verordnung zum Produktsicherheitsgesetz vom 29. November 2016 (BGBl. I S. 2668), die durch Artikel 24 des Gesetzes vom 27. Juli 2021 (BGBl. I S. 3146) geändert worden ist; See-Sportbootverordnung: See-Sportbootverordnung vom 29. August 2002 (BGBl. I S. 3457), die zuletzt durch Artikel 3 der Verordnung vom 3. März 2020 (BGBl. I S. 412) geändert worden ist; DIN-, DIN EN- und DIN EN ISO Normen: Allgemein geltende nationale oder internationale technische Vorschriften.
+1. Frachtschiff: ein Schiff, das kein Fahrgastschiff ist;
+
+2. Fahrgastschiff: Ein Schiff, das mehr als 12 Fahrgäste befördert oder das für die Beförderung von mehr als 12 Fahrgästen zugelassen ist;
+
+3. Fahrgast: jede Person mit Ausnahme
+
+a) des Kapitäns und der Mitglieder der Schiffsbesatzung oder anderer Personen, die in irgendeiner Eigenschaft an Bord des Schiffes für dessen Belange angestellt, beschäftigt oder sonst tätig sind, und
+
+b) von Kindern unter einem Jahr;
+
+4. Kleinfahrzeug: ein Frachtschiff mit einer Länge unter 24 m;
+
+5. Sonderfahrzeug: ein Frachtschiff, einschließlich eines Kleinfahrzeuges, für einen besonderen Einsatzzweck, unterteilt in
+
+a) Schlepper: ein Frachtschiff, das zum Ziehen und Schieben von Wasserfahrzeugen, schwimmenden Arbeitsgeräten und anderen schwimmenden Objekten gebaut und bestimmt ist;
+
+b) Behördenfahrzeug: ein Frachtschiff im Sinne des § 3 Absatz 1 Nummer 3 des Flaggenrechtsgesetzes oder das zur Erfüllung hoheitlicher Aufgaben unter Aufsicht des Bundes, eines Landes oder einer Gemeinde oder eines Gemeindeverbandes eingesetzt ist und nicht Handelszwecken dient;
+
+c) Wasserfahrzeug ohne eigenen Antrieb: ein Frachtschiff, das gebaut ist, um von anderen Fahrzeugen gezogen oder geschoben zu werden, insbesondere Schuten oder Pontons;
+
+d) Schwimmendes Arbeitsgerät: ein Frachtschiff, das so gebaut ist, dass es nur ein bestimmtes Arbeitsgerät aufnehmen kann und keine anderweitige Lademöglichkeit aufweist, insbesondere Bagger, Schwimmkrane, Rammen, Hebefahrzeuge, Bohr- und Hubinseln und Produktionsplattformen;
+
+e) Errichterschiff: ein Frachtschiff, das zum Transport und zur Errichtung von Bauwerken auf See gebaut und bestimmt ist;
+
+6. Spezialschiff: ein Frachtschiff mit mechanischem Antrieb, das aufgrund seiner Funktion mehr als zwölf Personen Spezialpersonal im Sinne des SPS-Codes befördert;
+
+7. Offshore-Versorger: ein Frachtschiff, das hauptsächlich für die Beförderung von Vorräten, Material und Ausrüstung zu meerestechnischen Einrichtungen (Offshore-Anlagen) eingesetzt wird und das so entworfen ist, dass sich der Aufbau mit den Unterkünften und der Brücke im vorderen Bereich des Schiffes und ein dem Wetter ausgesetztes Ladedeck für die Handhabung oder Behandlung von Ladung auf See im hinteren Teil befinden;
+
+8. Offshore-Servicefahrzeug: ein Frachtschiff oder ein Hochgeschwindigkeitsfahrzeug, das dazu eingesetzt wird, Offshore-Servicepersonal zu befördern, das nicht an Bord arbeitet, wobei die Zahl der Personen an Bord einschließlich der Besatzung nicht mehr als 60 und die Zahl der Fahrgäste, die nicht Offshore-Servicepersonal sind, nicht mehr als zwölf betragen darf;
+
+9. Offshore-Servicepersonal: Personen, die zum Zweck von Offshore-Servicetätigkeiten, die an Bord anderer Schiffe oder Offshore-Einrichtungen ausgeübt werden, an Bord befördert oder untergebracht werden;
+
+10. Sicherheitsschulung: eine Schulung in Bezug auf Sicherheitsverfahren, die Bedienung der persönlichen Schutzausrüstung und der Schutzausrüstung eines Schiffes auf der Grundlage der vom Schiffssicherheitsausschuss der IMO mit der Entschließung MSC.418(97) angenommenen vorläufigen Empfehlungen für die sichere Beförderung von mehr als 12 Personen Offshore-Servicepersonal an Bord von Schiffen in der internationalen Fahrt, angenommen am 16. Februar 2017 (VkBl. 2017 S. 208);
+
+11. Seediensttauglichkeit: die medizinische Tauglichkeit für den Dienst an Bord von Schiffen im Sinne des § 11 des Seearbeitsgesetzes;
+
+12. Hochgeschwindigkeitsfahrzeug: ein Fahrzeug, das eine Höchstgeschwindigkeit in m pro Sekunde (m/s) erreicht, die gleich oder größer ist als:
+
+3,7 ∇0,1667.
+
+Hierbei ist:
+
+∇ = Volumen der Verdrängung entsprechend der Konstruktionswasserlinie (m³) mit Ausnahme von Fahrzeugen, deren Rumpf im Nicht-Verdrängerzustand durch aerodynamische Kräfte, die durch den Bodeneffekt erzeugt werden, vollständig über der Wasseroberfläche gehalten werden
+
+13. Bewegliche Offshore-Bohrplattform (MODU): ein Fahrzeug, das für Bohrtätigkeiten zur Erforschung oder zum Abbau von Bodenschätzen unterhalb des Meeresbodens, wie z. B. flüssige oder gasförmige Kohlenwasserstoffe, Schwefel oder Salz geeignet ist;
+
+14. Inlandfahrt: eine Fahrt in Seegebieten von einem deutschen Hafen zu demselben oder einem anderen deutschen Hafen;
+
+15. Auslandfahrt: die Fahrt von einem deutschen Hafen zu einem Hafen außerhalb Deutschlands oder umgekehrt;
+
+16. gewerbsmäßig: die öffentlich einem unbestimmten Personenkreis mit einer gewissen Regelmäßigkeit angebotene Beförderung von Personen oder Ladung gegen Entgelt oder die Erbringung von Dienstleistungen gegen Entgelt, eine Gewinnerzielungsabsicht ist nicht erforderlich;
+
+17. Sport- und Freizeitzwecke: der nicht gewerbsmäßige Einsatz eines Fahrzeugs zu wassersportlichen Aktivitäten, zur Fortbewegung, zur Erholung oder zum Vergnügen an Bord; Sport und Freizeitzwecke liegen nicht vor bei kommunikativen, kulturellen, politischen, religiösen, wissenschaftlichen, künstlerischen, wohltätigen und humanitären Aktivitäten oder vergleichbaren ideellen Zwecken;
+
+18. Gewerbsmäßige Fahrgastbeförderung: die öffentlich einem unbestimmten Personenkreis mit einer gewissen Regelmäßigkeit angebotene Beförderung von Fahrgästen gegen Entgelt, eine Gewinnerzielungsabsicht ist nicht erforderlich;
+
+19. Länge: Die Länge nach Maßgabe des Artikels 2 Absatz 8 des Londoner Schiffsvermessungsübereinkommens;
+
+20. Neues Schiff: ein Schiff, dessen Kiel am oder nach dem 1. Oktober 2015 gelegt wurde oder das sich zu dem genannten Zeitpunkt in einem entsprechenden Bauzustand befand; der Ausdruck „entsprechender Bauzustand“ bezeichnet den Zustand,
+
+a) der den Baubeginn eines bestimmten Schiffes oder Fahrzeugs erkennen lässt, und
+
+b) in dem die Montage des Schiffes unter Verwendung von mindestens 50 t oder von 1 % des geschätzten Gesamtbedarfs an Baumaterial begonnen hat, je nachdem, welcher Wert kleiner ist;
+
+21. Vorhandenes Schiff: ein Schiff, das kein neues Schiff ist;
+
+22. Berufsgenossenschaft: Die Dienststelle Schiffssicherheit bei der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation;
+
+23. Anerkannte Organisation: Eine nach der Verordnung (EG) Nr. 391/2009 anerkannte Klassifikationsgesellschaft, mit der ein Auftragsverhältnis im Sinne des Artikels 5 Absatz 2 der Richtlinie 2009/15/EG begründet worden ist;
+
+24. Benannte Stelle: eine nach einem staatlichen Benennungsverfahren berechtigte Stelle, die aufgrund der produktspezifisch geltenden europäischen Richtlinien (EU-Richtlinien) in das Konformitätsbewertungsverfahren zur CE-Kennzeichnung eingebunden werden muss;
+
+25. Gedecktes Schiff: Ein Fahrzeug mit einem durchgehenden wasserdichten Wetterdeck, das bei allen Beladungszuständen oberhalb der Wasserlinie liegt und mit Aufbau und Deckhaus versehen sein kann;
+
+26. Teilgedecktes Schiff: Ein Fahrzeug mit einem nicht durchgehenden wasserdichten Wetterdeck, das bei allen Beladungszuständen oberhalb der Wasserlinie liegt; auf dem Wetterdeck können Aufbauten oder Deckshäuser angeordnet sein;
+
+27. Offenes Schiff: Ein Schiff, das kein gedecktes oder teilgedecktes Fahrzeug ist;
+
+28. Beiboot: Ein Wasserfahrzeug, das vom Mutterschiff mitgeführt wird und nur im Einsatzfall zum Verrichten von Arbeiten in unmittelbarer Nähe des Mutterschiffs mit eigenem Antrieb fortbewegt wird.
+
+29. Sportausbildungsfahrzeug: Ein Kleinfahrzeug, das für die Ausbildung zum Führen von Sportbooten auf Grundlage eines schriftlichen Lehrprogramms eingesetzt wird, insbesondere zum Erwerb des Sportbootführerscheins nach der Sportbootführerscheinverordnung oder eines Befähigungsnachweises nach der Sportseeschifferscheinverordnung.
+
+30. Rumpflänge: Rumpflänge LH nach DIN EN ISO 8666:2021-04.
+
+2.2 Soweit dieser Teil auf bestimmte Vorschriften verweist, bedeutet
+
+1. SOLAS-Übereinkommen: Internationales Übereinkommen von 1974 zum Schutz des menschlichen Lebens auf See mit Protokollen von 1978 und 1988 (BGBl. 1979 II S. 141; 1980 II S. 525; 1983 II S. 784; 1994 II S. 2458, Anlageband zum BGBl. II Nr. 44 vom 27. September 1994 S. 43) in der jeweils geltenden Fassung;
+
+2. Freibord-Übereinkommen: Internationales Freibord-Übereinkommen von 1966 mit Anlage und Protokoll von 1988 (LL 66, BGBl. 1969 II S. 249; 1977 II S. 164; 1994 II S. 2457, Anlageband) in der jeweils geltenden Fassung;
+
+3. Londoner Schiffsvermessungsübereinkommen: Internationales Schiffsvermessungs-Übereinkommen vom 23. Juni 1969 (BGBl. 1975 II S. 67) in der jeweils geltenden Fassung;
+
+4. SPS-Code: Code über die Sicherheit von Spezialschiffen
+
+a) für Schiffe, die vor dem 1. Januar 2009 gebaut oder als Spezialschiffe zugelassen worden sind: Code über die Sicherheit von Spezialschiffen (Entschließung A.534(13)), angenommen am 17. November 1983 (VkBl. 1993 S. 671), in der jeweils geltenden Fassung;
+
+b) für Schiffe, die am oder nach dem 1. Januar 2009 gebaut oder als Spezialschiffe zugelassen worden sind: Code über die Sicherheit von Spezialschiffen (Entschließung MSC.266(84)), angenommen am 13. Mai 2008 (VkBl. 2009 S. 84), in der jeweils geltenden Fassung;
+
+5. MODU-Code: Code für den Bau und die Ausrüstung beweglicher Offshore-Bohrplattformen
+
+a) für Plattformen, deren Kiellegung vor dem 1. Januar 2012 erfolgt ist und die sich am 1. Januar 2012 nicht in einem entsprechenden Bauzustand befinden: Code für den Bau und die Ausrüstung beweglicher Offshore-Bohrplattformen (MODU-Code 89, Entschließung A.649(16), BAnz. 1997 Nr. 121a) angenommen am 19. Oktober 1989, in der jeweils geltenden Fassung;
+
+b) für Plattformen, deren Kiellegung am oder nach dem 1. Januar 2012 erfolgt oder die sich zu diesem Zeitpunkt in einem entsprechenden Bauzustand befinden: Code für den Bau und die Ausrüstung beweglicher Offshore-Bohrplattformen (MODU-Code 2009, Entschließung 1023(26)), angenommen am 2. Dezember 2009 (VkBl. 2011 S. 747, Sonderdruck B 8150), in der jeweils geltenden Fassung;
+
+6. HSC-Code: Internationaler Code für die Sicherheit von Hochgeschwindigkeitsfahrzeugen
+
+a) für Schiffe, die vor dem 1. Januar 2002 gebaut worden sind: Internationaler Code für Hochgeschwindigkeitsfahrzeuge (HSC-Code 1994, Entschließung MSC.36(63)), angenommen am 20. Mai 1994 (BAnz. Nr. 21a vom 31. Januar 1996), in der jeweils geltenden Fassung;
+
+b) für Schiffe, die am oder nach dem 1. Januar 2002 gebaut worden sind: Internationaler Code für die Sicherheit von Hochgeschwindigkeitsfahrzeugen (HSC-Code 2000, Entschließung MSC.97(73)), angenommen am 5. Dezember 2000 (VkBl. 2002 S. 449), in der jeweils geltenden Fassung;
+
+7. LSA-Code: Internationaler Rettungsmittel-Code (Entschließung MSC.48(66)), angenommen am 4. Juni 1996 (BAnz. Nr. 118a vom 1. Juli 1998), in der jeweils geltenden Fassung;
+
+8. Code über Intaktstabilität: Die Entschließung MSC.267(85) über den Internationalen Code über Intaktstabilität von 2008 (VkBl. 2009 S. 724) in der jeweils geltenden Fassung;
+
+9. OSV-Richtlinie: Richtlinie von 2006 für den Entwurf und den Bau von Offshore-Versorgern (MSC.235(82)), angenommen am 1. Dezember 2006 (VkBl. 2010 S. 451), in der jeweils geltenden Fassung;
+
+10. Richtlinie 2009/15/EG: Richtlinie 2009/15/EG des Europäischen Parlaments und des Rates vom 23. April 2009 über gemeinsame Vorschriften und Normen für Schiffsüberprüfungs- und -besichtigungsorganisationen und die einschlägigen Maßnahmen der Seebehörden (ABl. L 131 vom 28.5.2009, S. 47), die zuletzt durch die Verordnung (EU) 2019/1243 (ABl. L 198 vom 25.7.2019, S. 241) geändert worden ist, in der jeweils geltenden Fassung;
+
+11. Verordnung (EG) Nr. 391/2009: Verordnung (EG) Nr. 391/2009 des Europäischen Parlaments und des Rates vom 23. April 2009 über gemeinsame Vorschriften und Normen für Schiffsüberprüfungs- und -besichtigungsorganisationen (ABl. L 131 vom 28.5.2009, S. 11; L 74 vom 22.3.2010, S. 1), die durch die Verordnung (EU) 2019/1243 (ABl. L 198 vom 25.7.2019, S. 241) geändert worden ist, in der jeweils geltenden Fassung;
+
+12. Richtlinie 2014/90/EU: Richtlinie 2014/90/EU des Europäischen Parlaments und des Rates vom 23. Juli 2014 über Schiffsausrüstung und zur Aufhebung der Richtlinie 96/98/EG des Rates (Schiffsausrüstungsrichtlinie) (ABl. L 257 vom 28.8.2014, S. 146; L 146 vom 11.6.2018, S. 8), die durch die Delegierte Verordnung (EU) 2021/1206 (ABl. L. 261 vom 22.7.2021, S. 45) geändert worden ist, in der jeweils geltenden Fassung;
+
+13. Richtlinie 2013/53/EU: Richtlinie 2013/53/EU des Europäischen Parlaments und des Rates vom 20. November 2013 über Sportboote und Wassermotorräder und zur Aufhebung der Richtlinie 94/25/EG (ABl. L 354 vom 28.12.2013, S. 90; L 297 vom 13.11.2015, S. 9);
+
+14. RO-Code: Code für anerkannte Organisationen im Sinne des SOLAS-Übereinkommens Kapitel XI-1, Regel 1 (MSC.349(92) und MEPC.237(65)), angenommen am 17. Mai 2013 (VkBl. 2014 S. 942), in der jeweils geltenden Fassung;
+
+15. Verordnung über Sportboote und Wassermotorräder: Zehnte Verordnung zum Produktsicherheitsgesetz vom 29. November 2016 (BGBl. I S. 2668), die durch Artikel 24 des Gesetzes vom 27. Juli 2021 (BGBl. I S. 3146) geändert worden ist;
+
+16. See-Sportbootverordnung: See-Sportbootverordnung vom 29. August 2002 (BGBl. I S. 3457), die zuletzt durch Artikel 3 der Verordnung vom 3. März 2020 (BGBl. I S. 412) geändert worden ist;
+
+17. DIN-, DIN EN- und DIN EN ISO Normen: Allgemein geltende nationale oder internationale technische Vorschriften.
 
 2.3 Im Übrigen werden die im SOLAS-Übereinkommen festgelegten Begriffsbestimmungen angewendet.
 
@@ -1760,7 +3152,23 @@ Die Muster eines Sicherheitszeugnisses für Traditionsschiffe, eines vorläufige
 
 4.1 Frachtschiffe sind nach Kapitel I Regel 8 bis 10 des SOLAS-Übereinkommens zu besichtigen. Für die Besichtigung von Hochgeschwindigkeitsfahrzeugen gilt Regel 1.5 des HSC-Code.
 
-4.2 Kleinfahrzeuge 1.Kleinfahrzeuge unterliegen a)einer erstmaligen Besichtigung vor Indienststellung,b)einer Zwischenbesichtigung zwischen dem zweiten und dritten Jahr vor dem Ablaufdatum des Sicherheitszeugnisses, wenn das Zeugnis für einen Zeitraum von mehr als drei Jahren ausgestellt ist,c)einer Erneuerungsbesichtigung innerhalb von drei Monaten vor dem Ablaufdatum der Gültigkeit des Sicherheitszeugnisses undd)einer jährlichen Besichtigung der Funkausrüstung.2.Für Fahrzeuge mit einer Länge von weniger als 6 m erfolgt die Überprüfung der Funkausrüstung durch die Berufsgenossenschaft im Rahmen der Besichtigungen nach Regel 4.2.1 Buchstabe a bis c.3.Bei Segelfahrzeugen ist die Takelage bei allen Besichtigungen nach Regel 4.2.1 Buchstabe a bis c auf ordnungsgemäßen Zustand und Funktion zu prüfen. Der Teil eines hölzernen, durch das Deck geführten Mastes, der sich unter Deck befindet, ist bei jeder Erneuerungsbesichtigung zu prüfen. Dazu muss der Mast herausgezogen werden. Bei Masten, die zum Zeitpunkt der Erneuerungsbesichtigung nicht älter als zweieinhalb Jahre sind, kann die Berufsgenossenschaft auf das Herausziehen des Mastes verzichten.4.Zur Berücksichtigung besonderer Umstände kann die Berufsgenossenschaft kürzere Fristen und weitere Zwischenprüfungen festlegen. Besondere Umstände sind insbesondere das Alter des Fahrzeuges, das Baumaterial, der Erhaltungs- und Pflegezustand oder Mängel, die einer Überwachung bedürfen. Kleinfahrzeuge unterliegen a)einer erstmaligen Besichtigung vor Indienststellung,b)einer Zwischenbesichtigung zwischen dem zweiten und dritten Jahr vor dem Ablaufdatum des Sicherheitszeugnisses, wenn das Zeugnis für einen Zeitraum von mehr als drei Jahren ausgestellt ist,c)einer Erneuerungsbesichtigung innerhalb von drei Monaten vor dem Ablaufdatum der Gültigkeit des Sicherheitszeugnisses undd)einer jährlichen Besichtigung der Funkausrüstung. einer erstmaligen Besichtigung vor Indienststellung, einer Zwischenbesichtigung zwischen dem zweiten und dritten Jahr vor dem Ablaufdatum des Sicherheitszeugnisses, wenn das Zeugnis für einen Zeitraum von mehr als drei Jahren ausgestellt ist, einer Erneuerungsbesichtigung innerhalb von drei Monaten vor dem Ablaufdatum der Gültigkeit des Sicherheitszeugnisses und einer jährlichen Besichtigung der Funkausrüstung. Für Fahrzeuge mit einer Länge von weniger als 6 m erfolgt die Überprüfung der Funkausrüstung durch die Berufsgenossenschaft im Rahmen der Besichtigungen nach Regel 4.2.1 Buchstabe a bis c. Bei Segelfahrzeugen ist die Takelage bei allen Besichtigungen nach Regel 4.2.1 Buchstabe a bis c auf ordnungsgemäßen Zustand und Funktion zu prüfen. Der Teil eines hölzernen, durch das Deck geführten Mastes, der sich unter Deck befindet, ist bei jeder Erneuerungsbesichtigung zu prüfen. Dazu muss der Mast herausgezogen werden. Bei Masten, die zum Zeitpunkt der Erneuerungsbesichtigung nicht älter als zweieinhalb Jahre sind, kann die Berufsgenossenschaft auf das Herausziehen des Mastes verzichten. Zur Berücksichtigung besonderer Umstände kann die Berufsgenossenschaft kürzere Fristen und weitere Zwischenprüfungen festlegen. Besondere Umstände sind insbesondere das Alter des Fahrzeuges, das Baumaterial, der Erhaltungs- und Pflegezustand oder Mängel, die einer Überwachung bedürfen.
+4.2 Kleinfahrzeuge
+
+1. Kleinfahrzeuge unterliegen
+
+a) einer erstmaligen Besichtigung vor Indienststellung,
+
+b) einer Zwischenbesichtigung zwischen dem zweiten und dritten Jahr vor dem Ablaufdatum des Sicherheitszeugnisses, wenn das Zeugnis für einen Zeitraum von mehr als drei Jahren ausgestellt ist,
+
+c) einer Erneuerungsbesichtigung innerhalb von drei Monaten vor dem Ablaufdatum der Gültigkeit des Sicherheitszeugnisses und
+
+d) einer jährlichen Besichtigung der Funkausrüstung.
+
+2. Für Fahrzeuge mit einer Länge von weniger als 6 m erfolgt die Überprüfung der Funkausrüstung durch die Berufsgenossenschaft im Rahmen der Besichtigungen nach Regel 4.2.1 Buchstabe a bis c.
+
+3. Bei Segelfahrzeugen ist die Takelage bei allen Besichtigungen nach Regel 4.2.1 Buchstabe a bis c auf ordnungsgemäßen Zustand und Funktion zu prüfen. Der Teil eines hölzernen, durch das Deck geführten Mastes, der sich unter Deck befindet, ist bei jeder Erneuerungsbesichtigung zu prüfen. Dazu muss der Mast herausgezogen werden. Bei Masten, die zum Zeitpunkt der Erneuerungsbesichtigung nicht älter als zweieinhalb Jahre sind, kann die Berufsgenossenschaft auf das Herausziehen des Mastes verzichten.
+
+4. Zur Berücksichtigung besonderer Umstände kann die Berufsgenossenschaft kürzere Fristen und weitere Zwischenprüfungen festlegen. Besondere Umstände sind insbesondere das Alter des Fahrzeuges, das Baumaterial, der Erhaltungs- und Pflegezustand oder Mängel, die einer Überwachung bedürfen.
 
 4.3 Bei der erstmaligen Besichtigung und einer Erneuerungsbesichtigung ist das Fahrzeug auch auf dem Trockenen zu begutachten.
 
@@ -1794,7 +3202,11 @@ Die Muster eines Sicherheitszeugnisses für Traditionsschiffe, eines vorläufige
 
 6.3 Umbauten, Instandsetzungen, Erneuerungen und Ergänzungen sowie Einrichtungs- und Ausrüstungsgegenstände, die neu beschafft werden, müssen den Anforderungen der Regel 3 entsprechen. Bei größeren Umbauten, Instandsetzungen, Erneuerungen und Ergänzungen ist Regel 3 für das ganze Schiff anzuwenden.
 
-7 Nebenbestimmungen Das Sicherheitszeugnis kann unter Bedingungen erteilt und mit Auflagen verbunden werden, soweit dies erforderlich ist, um die Erfüllung der Voraussetzungen sicherzustellen. Abhängig von der nachgewiesenen baulichen Beschaffenheit und der vorhandenen Ausrüstung kann die Berufsgenossenschaft den Fahrtbereich einschränken oder die Fahrt nur unter herabgesetzten Einsatz- und Wetterbedingungen zulassen, soweit dies zur Wahrung der Sicherheit des Schiffes erforderlich ist.
+7 Nebenbestimmungen
+
+Das Sicherheitszeugnis kann unter Bedingungen erteilt und mit Auflagen verbunden werden, soweit dies erforderlich ist, um die Erfüllung der Voraussetzungen sicherzustellen. Abhängig von der nachgewiesenen baulichen Beschaffenheit und der vorhandenen Ausrüstung kann die Berufsgenossenschaft den Fahrtbereich einschränken oder die Fahrt nur unter herabgesetzten Einsatz- und Wetterbedingungen zulassen, soweit dies zur Wahrung der Sicherheit des Schiffes erforderlich ist.
+
+Kapitel 2 Frachtschiffe
 
 1 Grundsätze
 
@@ -1810,11 +3222,13 @@ Die Muster eines Sicherheitszeugnisses für Traditionsschiffe, eines vorläufige
 
 1.6 Vorgeschriebene Ausrüstung, die in einem anderen Mitgliedstaat der Europäischen Union oder der Türkei oder einem EFTA-Staat, der Vertragspartei des EWR-Abkommens ist, rechtmäßig hergestellt oder in Verkehr gebracht wurde, wird als gleichwertig anerkannt.
 
-2 Maschinen und elektrische Anlagen Die Berufsgenossenschaft kann auf Antrag die Speisung der elektrischen oder elektrohydraulischen Hauptruderanlage durch einen von der Hauptschalttafel ausgehenden Stromkreis genehmigen, wenn nach Kapitel II-1 Regel 29 des SOLAS-Übereinkommens eine Hilfsruderanlage ohne Kraftantrieb ausreichend ist.
+2 Maschinen und elektrische Anlagen
+
+Die Berufsgenossenschaft kann auf Antrag die Speisung der elektrischen oder elektrohydraulischen Hauptruderanlage durch einen von der Hauptschalttafel ausgehenden Stromkreis genehmigen, wenn nach Kapitel II-1 Regel 29 des SOLAS-Übereinkommens eine Hilfsruderanlage ohne Kraftantrieb ausreichend ist.
 
 3 Brandschutz
 
-3.1 Auf Frachtschiffen mit einer Bruttoraumzahl von weniger als 300, mit Ausnahme von Tankschiffen, darf die nach Kapitel II-2 Regel 10 des SOLAS-Übereinkommens vorgeschriebene Feuerlöschpumpe an die Hauptantriebsmaschine angehängt werden, wenn die Wellenleitung leicht von der Hauptantriebsmaschine getrennt werden kann. Die Leistung dieser Pumpe und des dazugehörigen Leitungssystems muss so bemessen sein, dass mindestens ein kräftiger Wasserstrahl mit mindestens 5 l /m2 je Minute an jede Stelle des Schiffes gegeben werden kann.
+3.1 Auf Frachtschiffen mit einer Bruttoraumzahl von weniger als 300, mit Ausnahme von Tankschiffen, darf die nach Kapitel II-2 Regel 10 des SOLAS-Übereinkommens vorgeschriebene Feuerlöschpumpe an die Hauptantriebsmaschine angehängt werden, wenn die Wellenleitung leicht von der Hauptantriebsmaschine getrennt werden kann. Die Leistung dieser Pumpe und des dazugehörigen Leitungssystems muss so bemessen sein, dass mindestens ein kräftiger Wasserstrahl mit mindestens 5 l /m² je Minute an jede Stelle des Schiffes gegeben werden kann.
 
 3.2 Auf Frachtschiffen mit einer Bruttoraumzahl von weniger als 300 müssen so viele Feuerlöschanschlussstutzen vorhanden und so verteilt sein, dass mit einem von einer einzigen Schlauchlänge gespeisten Wasserstrahl jede Stelle des Schiffes erreicht werden kann. In Maschinenräumen ist kein Anschlussstutzen und kein internationaler Landanschluss nach Kapitel II-2 Regel 10.2.1.7 des SOLAS-Übereinkommens erforderlich.
 
@@ -1836,11 +3250,39 @@ Die Muster eines Sicherheitszeugnisses für Traditionsschiffe, eines vorläufige
 
 4 Ausrüstung mit Rettungsmitteln
 
-4.1 Frachtschiffe mit einer Bruttoraumzahl von weniger als 500 müssen folgende Rettungsmittel mitführen: a)auf jeder Schiffsseite mindestens ein automatisch aufblasbares Rettungsfloß nach Absatz 4.2 des LSA-Code, sodass auf jeder Schiffsseite alle an Bord befindlichen Personen aufgenommen werden können, und in einer Aufstellung, dass die Rettungsflöße frei aufschwimmen können,b)zusätzlich auf einer Schiffsseite ein Bereitschaftsboot nach Absatz 5.1 des LSA-Code unter einer Aussetzvorrichtung.Erfüllt das Bereitschaftsboot nach Satz 1 Buchstabe b auch die Anforderungen an Rettungsboote nach Absatz 4.4 des LSA-Code und ist das Fassungsvermögen ausreichend für alle Personen an Bord, können Rettungsflöße auf der Seite, auf der das Boot aufgestellt ist, entfallen; sofern die verbleibenden, vorgeschriebenen Rettungsflöße nicht schnell von der anderen Schiffsseite herüberbefördert werden können, müssen auch auf dieser Seite automatisch aufblasbare Rettungsflöße für alle Personen an Bord vorhanden sein. auf jeder Schiffsseite mindestens ein automatisch aufblasbares Rettungsfloß nach Absatz 4.2 des LSA-Code, sodass auf jeder Schiffsseite alle an Bord befindlichen Personen aufgenommen werden können, und in einer Aufstellung, dass die Rettungsflöße frei aufschwimmen können, zusätzlich auf einer Schiffsseite ein Bereitschaftsboot nach Absatz 5.1 des LSA-Code unter einer Aussetzvorrichtung.
+4.1 Frachtschiffe mit einer Bruttoraumzahl von weniger als 500 müssen folgende Rettungsmittel mitführen:
 
-4.2 Abweichend von Regel 4.1 Satz 1 Buchstabe a müssen Tankschiffe folgende Rettungsmittel mitführen: a)an jeder Seite ein Motorrettungsboot nach Absatz 4.9 des LSA-Code unter Aussetzvorrichtungen, deren Fassungsvermögen auf jeder Seite für alle an Bord befindlichen Personen ausreicht,b)ein oder mehrere automatisch aufblasbare Rettungsflöße mit einem Gesamtfassungsvermögen hinreichend zur Aufnahme aller an Bord befindlichen Personen,c)sofern die in Buchstabe b vorgeschriebenen Rettungsflöße nicht schnell von einer Seite des Schiffes auf die andere Seite befördert werden können, zusätzliche Rettungsflöße, damit das auf jeder Seite vorhandene Gesamtfassungsvermögen zur Aufnahme aller an Bord befindlichen Personen ausreicht.Erfüllt eines der Rettungsboote nach Satz 1 Buchstabe a auch die Anforderungen an ein Bereitschaftsboot nach Absatz 5.1 des LSA-Code, kann auf das separate Bereitschaftsboot nach Absatz 5.1.1.1 Satz 2 des LSA-Code verzichtet werden. an jeder Seite ein Motorrettungsboot nach Absatz 4.9 des LSA-Code unter Aussetzvorrichtungen, deren Fassungsvermögen auf jeder Seite für alle an Bord befindlichen Personen ausreicht, ein oder mehrere automatisch aufblasbare Rettungsflöße mit einem Gesamtfassungsvermögen hinreichend zur Aufnahme aller an Bord befindlichen Personen, sofern die in Buchstabe b vorgeschriebenen Rettungsflöße nicht schnell von einer Seite des Schiffes auf die andere Seite befördert werden können, zusätzliche Rettungsflöße, damit das auf jeder Seite vorhandene Gesamtfassungsvermögen zur Aufnahme aller an Bord befindlichen Personen ausreicht.
+a) auf jeder Schiffsseite mindestens ein automatisch aufblasbares Rettungsfloß nach Absatz 4.2 des LSA-Code, sodass auf jeder Schiffsseite alle an Bord befindlichen Personen aufgenommen werden können, und in einer Aufstellung, dass die Rettungsflöße frei aufschwimmen können,
 
-4.3 Frachtschiffe im Sinne der Regeln 4.1 und 4.2 können anstelle der dort vorgeschriebenen Ausrüstung folgende Rettungsmittel mitführen: a)ein vollständig geschlossenes Rettungsboot nach Absatz 4.6 des LSA-Code mit einem Gesamtfassungsvermögen zur Aufnahme aller an Bord befindlichen Personen, das aa)so aufgestellt ist, dass es bemannt im freien Fall über das Heck ausgesetzt werden kann,bb)bei Tankschiffen auch die Anforderungen nach Absatz 4.9 des LSA-Codes erfüllt,cc)unter einer Aussetzvorrichtung zum kontrollierten Zuwasserlassen und Wiedereinsetzen in die Einbootungsposition versehen ist,b)zusätzlich mindestens ein automatisch aufblasbares Rettungsfloß, sodass alle an Bord befindlichen Personen aufgenommen werden können,c)sofern die in Buchstabe b vorgeschriebenen Rettungsflöße nicht schnell von einer Seite des Schiffes auf die andere Seite befördert werden können, müssen zusätzliche automatisch aufblasbare Rettungsflöße vorhanden sein, damit das auf jeder Seite vorhandene Gesamtfassungsvermögen zur Aufnahme aller an Bord befindlichen Personen ausreicht,d)zusätzlich auf einer Schiffsseite ein Bereitschaftsboot nach Absatz 5.1 des LSA-Codes unter einer Aussetzvorrichtung. ein vollständig geschlossenes Rettungsboot nach Absatz 4.6 des LSA-Code mit einem Gesamtfassungsvermögen zur Aufnahme aller an Bord befindlichen Personen, das aa)so aufgestellt ist, dass es bemannt im freien Fall über das Heck ausgesetzt werden kann,bb)bei Tankschiffen auch die Anforderungen nach Absatz 4.9 des LSA-Codes erfüllt,cc)unter einer Aussetzvorrichtung zum kontrollierten Zuwasserlassen und Wiedereinsetzen in die Einbootungsposition versehen ist, so aufgestellt ist, dass es bemannt im freien Fall über das Heck ausgesetzt werden kann, bei Tankschiffen auch die Anforderungen nach Absatz 4.9 des LSA-Codes erfüllt, unter einer Aussetzvorrichtung zum kontrollierten Zuwasserlassen und Wiedereinsetzen in die Einbootungsposition versehen ist, zusätzlich mindestens ein automatisch aufblasbares Rettungsfloß, sodass alle an Bord befindlichen Personen aufgenommen werden können, sofern die in Buchstabe b vorgeschriebenen Rettungsflöße nicht schnell von einer Seite des Schiffes auf die andere Seite befördert werden können, müssen zusätzliche automatisch aufblasbare Rettungsflöße vorhanden sein, damit das auf jeder Seite vorhandene Gesamtfassungsvermögen zur Aufnahme aller an Bord befindlichen Personen ausreicht, zusätzlich auf einer Schiffsseite ein Bereitschaftsboot nach Absatz 5.1 des LSA-Codes unter einer Aussetzvorrichtung.
+b) zusätzlich auf einer Schiffsseite ein Bereitschaftsboot nach Absatz 5.1 des LSA-Code unter einer Aussetzvorrichtung.
+
+Erfüllt das Bereitschaftsboot nach Satz 1 Buchstabe b auch die Anforderungen an Rettungsboote nach Absatz 4.4 des LSA-Code und ist das Fassungsvermögen ausreichend für alle Personen an Bord, können Rettungsflöße auf der Seite, auf der das Boot aufgestellt ist, entfallen; sofern die verbleibenden, vorgeschriebenen Rettungsflöße nicht schnell von der anderen Schiffsseite herüberbefördert werden können, müssen auch auf dieser Seite automatisch aufblasbare Rettungsflöße für alle Personen an Bord vorhanden sein.
+
+4.2 Abweichend von Regel 4.1 Satz 1 Buchstabe a müssen Tankschiffe folgende Rettungsmittel mitführen:
+
+a) an jeder Seite ein Motorrettungsboot nach Absatz 4.9 des LSA-Code unter Aussetzvorrichtungen, deren Fassungsvermögen auf jeder Seite für alle an Bord befindlichen Personen ausreicht,
+
+b) ein oder mehrere automatisch aufblasbare Rettungsflöße mit einem Gesamtfassungsvermögen hinreichend zur Aufnahme aller an Bord befindlichen Personen,
+
+c) sofern die in Buchstabe b vorgeschriebenen Rettungsflöße nicht schnell von einer Seite des Schiffes auf die andere Seite befördert werden können, zusätzliche Rettungsflöße, damit das auf jeder Seite vorhandene Gesamtfassungsvermögen zur Aufnahme aller an Bord befindlichen Personen ausreicht.
+
+Erfüllt eines der Rettungsboote nach Satz 1 Buchstabe a auch die Anforderungen an ein Bereitschaftsboot nach Absatz 5.1 des LSA-Code, kann auf das separate Bereitschaftsboot nach Absatz 5.1.1.1 Satz 2 des LSA-Code verzichtet werden.
+
+4.3 Frachtschiffe im Sinne der Regeln 4.1 und 4.2 können anstelle der dort vorgeschriebenen Ausrüstung folgende Rettungsmittel mitführen:
+
+a) ein vollständig geschlossenes Rettungsboot nach Absatz 4.6 des LSA-Code mit einem Gesamtfassungsvermögen zur Aufnahme aller an Bord befindlichen Personen, das
+
+aa) so aufgestellt ist, dass es bemannt im freien Fall über das Heck ausgesetzt werden kann,
+
+bb) bei Tankschiffen auch die Anforderungen nach Absatz 4.9 des LSA-Codes erfüllt,
+
+cc) unter einer Aussetzvorrichtung zum kontrollierten Zuwasserlassen und Wiedereinsetzen in die Einbootungsposition versehen ist,
+
+b) zusätzlich mindestens ein automatisch aufblasbares Rettungsfloß, sodass alle an Bord befindlichen Personen aufgenommen werden können,
+
+c) sofern die in Buchstabe b vorgeschriebenen Rettungsflöße nicht schnell von einer Seite des Schiffes auf die andere Seite befördert werden können, müssen zusätzliche automatisch aufblasbare Rettungsflöße vorhanden sein, damit das auf jeder Seite vorhandene Gesamtfassungsvermögen zur Aufnahme aller an Bord befindlichen Personen ausreicht,
+
+d) zusätzlich auf einer Schiffsseite ein Bereitschaftsboot nach Absatz 5.1 des LSA-Codes unter einer Aussetzvorrichtung.
 
 4.4 Bei Schiffen im Sinne der Regeln 4.1 bis 4.3 müssen für jede Person an Bord eine Rettungsweste mit Leuchte, bei Schiffen mit einer Länge von 50 m oder mehr müssen außerdem sechs Rettungsringe, bei Schiffen mit weniger als 50 m Länge mindestens vier Rettungsringe vorhanden sein; zwei Rettungsringe sind mit selbstzündenden Lichtern, zwei weitere mit je einer schwimmfähigen Rettungsleine von 30 m Länge zu versehen.
 
@@ -1874,15 +3316,27 @@ Die Muster eines Sicherheitszeugnisses für Traditionsschiffe, eines vorläufige
 
 6.4 Die Unterlagen nach Nr. A 3.4 des Internationalen Codes für die sichere Beförderung von Schüttgetreide müssen an Bord mitgeführt werden und sind auf Verlangen der zuständigen Behörde im Ladehafen vorzulegen.
 
+Kapitel 3 Kleinfahrzeuge
+
 1 Anwendungsbereich
 
 1.1 Dieses Kapitel gilt für vorhandene und neue Kleinfahrzeuge, die den Sicherheitsanforderungen an Frachtschiffe unterliegen.
 
-1.2 Dieses Kapitel gilt nicht für: a)Offshore-Versorger;b)Offshore-Servicefahrzeuge. Offshore-Versorger; Offshore-Servicefahrzeuge.
+1.2 Dieses Kapitel gilt nicht für:
+
+a) Offshore-Versorger;
+
+b) Offshore-Servicefahrzeuge.
 
 2 Grundsätzliche Sicherheitsanforderungen
 
-2.1 Vorbehaltlich der nachfolgenden Vorschriften müssen Kleinfahrzeuge in ihrer Gesamtheit a)den für den Verwendungszweck maßgeblichen Klassifikationsregeln einer anerkannten Organisation oderb)den Anforderungen des Anhangs I der Richtlinie 2013/53/EU nach der für das beantragte Fahrtgebiet maßgeblichen Entwurfskategorieentsprechen. Im Fall der Regel 2.1 Buchstabe b findet Artikel 14 der Richtlinie 2013/53/EU entsprechende Anwendung. den für den Verwendungszweck maßgeblichen Klassifikationsregeln einer anerkannten Organisation oder den Anforderungen des Anhangs I der Richtlinie 2013/53/EU nach der für das beantragte Fahrtgebiet maßgeblichen Entwurfskategorie
+2.1 Vorbehaltlich der nachfolgenden Vorschriften müssen Kleinfahrzeuge in ihrer Gesamtheit
+
+a) den für den Verwendungszweck maßgeblichen Klassifikationsregeln einer anerkannten Organisation oder
+
+b) den Anforderungen des Anhangs I der Richtlinie 2013/53/EU nach der für das beantragte Fahrtgebiet maßgeblichen Entwurfskategorie
+
+entsprechen. Im Fall der Regel 2.1 Buchstabe b findet Artikel 14 der Richtlinie 2013/53/EU entsprechende Anwendung.
 
 2.2 Kleinfahrzeuge, die zur gewerbsmäßigen Fahrgastbeförderung eingesetzt werden, müssen für das Vorliegen der Regel 2.1 Buchstabe b den Anforderungen mindestens der Entwurfskategorie „B“ nach Anhang I der Richtlinie 2013/53/EU entsprechen.
 
@@ -1892,7 +3346,11 @@ Die Muster eines Sicherheitszeugnisses für Traditionsschiffe, eines vorläufige
 
 3.2 Regel 3.1 gilt als erfüllt bei Vorliegen der Regeln 2.1 und 2.2, soweit nicht in den nachfolgenden Regeln etwas anderes bestimmt ist.
 
-3.3 Regel 2.1 Buchstabe b gilt nicht für Kleinfahrzeuge, die Sonderfahrzeuge sind oder die besonderen Sicherheitsanforderungen unterliegen aufgrund ihres Einsatzes a)für den Transport von gefährlicher Ladung oderb)als Spezialschiff. für den Transport von gefährlicher Ladung oder als Spezialschiff.
+3.3 Regel 2.1 Buchstabe b gilt nicht für Kleinfahrzeuge, die Sonderfahrzeuge sind oder die besonderen Sicherheitsanforderungen unterliegen aufgrund ihres Einsatzes
+
+a) für den Transport von gefährlicher Ladung oder
+
+b) als Spezialschiff.
 
 3.4 Kleinfahrzeuge, die zur gewerbsmäßigen Fahrgastbeförderung eingesetzt werden, dürfen keine offenen Schiffe sein. Für alle Fahrgäste müssen geschützte Sitzplätze vorhanden sein. Ein freier Zugang zum ungehinderten Besetzen und Verlassen der Sitzplätze muss gewährleistet sein.
 
@@ -1900,7 +3358,13 @@ Die Muster eines Sicherheitszeugnisses für Traditionsschiffe, eines vorläufige
 
 4.1 Kleinfahrzeuge müssen in allen für das jeweilige Schiff vorgesehenen Beladungszuständen unter Berücksichtigung von Bauart, Größe, Verwendungszweck und Fahrtgebiet unter Einfluss von Wind, Wellengang und aller Personen an Bord über ausreichende Stabilität verfügen. Sie müssen entsprechend den allgemein anerkannten Regeln der Technik durch Schotte unterteilt werden, die bis zum freiliegenden Deck wasserdicht sein müssen.
 
-4.2 Alle Schiffe mit einer Rumpflänge über 15 m müssen mindestens die folgenden wasserdichten Querschotte haben: a)ein Kollisionsschott, in einem Abstand von mindestens 0,02 LH, höchstens jedoch 0,05 LH hinter dem Vorsteven;b)ein Achterpiekschott, wenn praktikabel;c)zwei Schotte, die den Maschinenraum begrenzen. ein Kollisionsschott, in einem Abstand von mindestens 0,02 LH, höchstens jedoch 0,05 LH hinter dem Vorsteven; ein Achterpiekschott, wenn praktikabel; zwei Schotte, die den Maschinenraum begrenzen.
+4.2 Alle Schiffe mit einer Rumpflänge über 15 m müssen mindestens die folgenden wasserdichten Querschotte haben:
+
+a) ein Kollisionsschott, in einem Abstand von mindestens 0,02 LH, höchstens jedoch 0,05 LH hinter dem Vorsteven;
+
+b) ein Achterpiekschott, wenn praktikabel;
+
+c) zwei Schotte, die den Maschinenraum begrenzen.
 
 4.3 Die Anzahl der Öffnungen in wasserdichten Unterteilungen ist auf ein bauartgerechtes und sachgerechtes Minimum zu beschränken unter Berücksichtigung der Nutzungsart des Schiffes. Im Falle einer Durchdringung von wasserdichten Schotten und Innendecks für Zugang, Verrohrung, Belüftung, Elektrokabel oder ähnliches sind Vorkehrungen zu treffen, um die Wasserdichtigkeit aufrechtzuerhalten.
 
@@ -1922,7 +3386,9 @@ Die Muster eines Sicherheitszeugnisses für Traditionsschiffe, eines vorläufige
 
 5.6 Im Fall der Regel 2.1 Buchstabe a muss die Reling mindestens 100 cm hoch sein, bei Segelfahrzeugen mindestens 60 cm. Durchzüge sollten 30 cm voneinander entfernt sein. Losnehmbare Durchzüge sollten aus nichtrostendem Drahtseil sein.
 
-6 Brandschutz Abweichend von Kapitel 2 Regel 3 gelten nachfolgende Regeln:
+6 Brandschutz
+
+Abweichend von Kapitel 2 Regel 3 gelten nachfolgende Regeln:
 
 6.1 Wenn bei Unterkunftsräumen, die unter Deck liegen und die keinen direkten Zugang vom freien Deck haben, die Gefahr besteht, dass bei einem Brand der Fluchtweg durch die benachbarten Räume abgeschnitten wird, so muss ein Notausstieg vorgesehen werden unter Beachtung der Regel 2.1.
 
@@ -1944,13 +3410,35 @@ Die Muster eines Sicherheitszeugnisses für Traditionsschiffe, eines vorläufige
 
 6.10 Eine persönliche Brandschutzausrüstung muss nicht mitgeführt werden.
 
-6.11 Feuerlöscher- und Feuerlöscheinrichtungen müssen der nachfolgenden Tabelle entsprechen: ABC 6 kgCO2 5 kgLöschdeckeFeuerlöschanlage (Co2/Aerosol)Aufbauten L > 12 m3 (1 je 20 m2)Aufbauten L ≤ 12 m1Ruderhaus11Kochstelle11Maschinenraum kleiner 120 kW installierte Leistung1Maschinenraum größer 120 kW installierte Leistung21 (alternativ zu CO2-Löschern)Batterieraum1Raum mit brennbaren Flüssigkeiten1Schalttafel1
+6.11 Feuerlöscher- und Feuerlöscheinrichtungen müssen der nachfolgenden Tabelle entsprechen:
+
+|  | ABC 6 kg | CO₂ 5 kg | Löschdecke | Feuerlöschanlage (Co₂/Aerosol) |
+| --- | --- | --- | --- | --- |
+| Aufbauten L > 12 m | 3 (1 je 20 m²) |  |  |  |
+| Aufbauten L ≤ 12 m | 1 |  |  |  |
+| Ruderhaus | 1 | 1 |  |  |
+| Kochstelle | 1 |  | 1 |  |
+| Maschinenraum kleiner 120 kW installierte Leistung |  | 1 |  |  |
+| Maschinenraum größer 120 kW installierte Leistung |  | 2 |  | 1 (alternativ zu CO₂-Löschern) |
+| Batterieraum |  | 1 |  |  |
+| Raum mit brennbaren Flüssigkeiten | 1 |  |  |  |
+| Schalttafel |  | 1 |  |  |
 
 6.12 Kleinfahrzeuge, die mit elektrischen Antriebssystemen ausgerüstet sind, müssen über eine für das spezifische Batteriesystem geeignete Löschmöglichkeit verfügen.
 
 7 Maschinenbauliche Einrichtungen
 
-7.1 Hinsichtlich der einzelnen Komponenten der maschinenbaulichen Einrichtungen ist die Regel 2.1 zu beachten. Dies gilt insbesondere für a)Hauptantriebs- und Hilfsmotoren einschließlich ihrer Starteinrichtungen, Verschlussvorrichtungen sowie für Öffnung, Anordnung und Querschnitt der Zuluftleitung und Fortluftöffnung,b)Lenzsysteme und kombinierten Lenz-/Seewassersysteme einschließlich Alarmeinrichtungen in geschlossenen Maschineräumen,c)Brennstoffsysteme und Brennstofftanks, Brennstoffleitungen aus Stahlrohren und in begrenztem Umfang eingesetzte Schläuche,d)Steuerung und Antriebsanlagen,e)Propellerwellen und Getriebe, Hauptantriebs- und Hilfsmotoren einschließlich ihrer Starteinrichtungen, Verschlussvorrichtungen sowie für Öffnung, Anordnung und Querschnitt der Zuluftleitung und Fortluftöffnung, Lenzsysteme und kombinierten Lenz-/Seewassersysteme einschließlich Alarmeinrichtungen in geschlossenen Maschineräumen, Brennstoffsysteme und Brennstofftanks, Brennstoffleitungen aus Stahlrohren und in begrenztem Umfang eingesetzte Schläuche, Steuerung und Antriebsanlagen, Propellerwellen und Getriebe,
+7.1 Hinsichtlich der einzelnen Komponenten der maschinenbaulichen Einrichtungen ist die Regel 2.1 zu beachten. Dies gilt insbesondere für
+
+a) Hauptantriebs- und Hilfsmotoren einschließlich ihrer Starteinrichtungen, Verschlussvorrichtungen sowie für Öffnung, Anordnung und Querschnitt der Zuluftleitung und Fortluftöffnung,
+
+b) Lenzsysteme und kombinierten Lenz-/Seewassersysteme einschließlich Alarmeinrichtungen in geschlossenen Maschineräumen,
+
+c) Brennstoffsysteme und Brennstofftanks, Brennstoffleitungen aus Stahlrohren und in begrenztem Umfang eingesetzte Schläuche,
+
+d) Steuerung und Antriebsanlagen,
+
+e) Propellerwellen und Getriebe,
 
 7.2 Hauptantriebsmotoren müssen Dieselmotoren oder Elektromotoren sein. Benzinmotoren sind nur als Außenbordmotoren zulässig.
 
@@ -1958,13 +3446,39 @@ Die Muster eines Sicherheitszeugnisses für Traditionsschiffe, eines vorläufige
 
 7.4 Die in Kleinfahrzeugen verbauten Akkumulatoren müssen wartungsfrei sein.
 
-7.5 Anzahl und Kapazität von Lenzpumpen müssen der nachfolgenden Tabelle entsprechen, unbeschadet der Regel 9.7: 3,60 m ≤ L < 8 m8 m ≤ L < 12 m12 m ≤ L < 24 mKraftgetriebene Lenzpumpe–11Handlenzpumpe111Kapazität5 m3/h8 m3/h12 m3/h Zum Abpumpen von ölhaltigen Rückständen in der Bilge ist eine Handlenzpumpe vorzusehen. Sofern der Hauptantrieb über einen Elektromotor und Akkumulatoren erfolgt, sind gesonderte Bauvorschriften zu beachten, welche mit der Berufsgenossenschaft abzustimmen sind.
+7.5 Anzahl und Kapazität von Lenzpumpen müssen der nachfolgenden Tabelle entsprechen, unbeschadet der Regel 9.7:
+
+|  | 3,60 m ≤ L < 8 m | 8 m ≤ L < 12 m | 12 m ≤ L < 24 m |
+| --- | --- | --- | --- |
+| Kraftgetriebene Lenzpumpe | – | 1 | 1 |
+| Handlenzpumpe | 1 | 1 | 1 |
+| Kapazität | 5 m³/h | 8 m³/h | 12 m³/h |
+
+Zum Abpumpen von ölhaltigen Rückständen in der Bilge ist eine Handlenzpumpe vorzusehen.
+
+Sofern der Hauptantrieb über einen Elektromotor und Akkumulatoren erfolgt, sind gesonderte Bauvorschriften zu beachten, welche mit der Berufsgenossenschaft abzustimmen sind.
 
 7.6 Für alle Kleinfahrzeuge ist eine Notsteuermöglichkeit vorzusehen, die im Bedarfsfall schnell in Betrieb genommen werden kann. Kleinfahrzeuge, die mit einer kraftbetriebenen Hauptruderanlage ausgerüstet sind, müssen über eine Hilfsruderanlage verfügen. Die Hilfsruderanlage muss stark genug und in der Lage sein, das Kleinfahrzeug bei einer für die Steuerfähigkeit ausreichenden Geschwindigkeit steuern zu können. Bei Rudern mit Kraftantrieb muss die Ruderlage am Hauptruderstand angezeigt werden. Bei Kleinfahrzeugen mit einer mechanischen Hauptruderanlage ist eine Notpinne ausreichend. Bei Kleinfahrzeugen mit einer Länge unter 5 m ist ein Satz Paddel ausreichend.
 
 8 Rettungsmittel
 
-8.1 Abweichend von Kapitel 2 Regel 4 muss nachfolgende Ausrüstung mitgeführt werden: Länge Ausrüstung 3,60 m ≤ L < 8 m8 m ≤ L < 12 m12 m ≤ L < 24 mRettungsfloß mit Kapazität für alle an Bord befindlichen Personen–XXEintauchanzug für jedes Besatzungsmitglied–XXRettungsweste für jede an Bord befindliche PersonXXXArbeitssicherheitsweste für jedes BesatzungsmitgliedXXXWärmeschutzhilfsmittel bei Fahrten von November bis März248Rettungsring124a) davon Rettungsring mit selbstzündendem Nachtlicht111b) davon mit 30 m schwimmfähiger Leine–11Fallschirmsignale rot4812Handfackeln rot248Rauchtöpfe orange222Legende: X = Ja
+8.1 Abweichend von Kapitel 2 Regel 4 muss nachfolgende Ausrüstung mitgeführt werden:
+
+| Länge Ausrüstung | 3,60 m ≤ L < 8 m | 8 m ≤ L < 12 m | 12 m ≤ L < 24 m |
+| --- | --- | --- | --- |
+| Rettungsfloß mit Kapazität für alle an Bord befindlichen Personen | – | X | X |
+| Eintauchanzug für jedes Besatzungsmitglied | – | X | X |
+| Rettungsweste für jede an Bord befindliche Person | X | X | X |
+| Arbeitssicherheitsweste für jedes Besatzungsmitglied | X | X | X |
+| Wärmeschutzhilfsmittel bei Fahrten von November bis März | 2 | 4 | 8 |
+| Rettungsring | 1 | 2 | 4 |
+| a) davon Rettungsring mit selbstzündendem Nachtlicht | 1 | 1 | 1 |
+| b) davon mit 30 m schwimmfähiger Leine | – | 1 | 1 |
+| Fallschirmsignale rot | 4 | 8 | 12 |
+| Handfackeln rot | 2 | 4 | 8 |
+| Rauchtöpfe orange | 2 | 2 | 2 |
+
+Legende: X = Ja
 
 8.2 Rettungsflöße sind grundsätzlich auf dem Wetter- oder Freiborddeck anzuordnen. Dabei sind äußere Einwirkungen wie etwa Seeschlag zu berücksichtigen. Eine Lagerung in wasserdichten oder selbstlenzenden Abteilungen ist ebenfalls zulässig, sofern die Abdeckung auch unter Wasserdruck von einer Person leicht zu öffnen ist. Das Aussetzen von Rettungsflößen darf nicht durch die Anordnung oder Lagerung in geschlossenen Abteilungen behindert werden.
 
@@ -1978,13 +3492,33 @@ Die Muster eines Sicherheitszeugnisses für Traditionsschiffe, eines vorläufige
 
 9 Sonstige Ausrüstung
 
-9.1 Funk 1.Die Funkausrüstung muss den Anforderungen des Kapitels IV SOLAS für das Fahrtgebiet entsprechen.2.Die Ausrüstung mit einem NAVTEX-Empfänger ist nur erforderlich, wenn der UKW-Bedeckungsbereich deutscher Küstenfunkstellen verlassen wird.3.Abweichend von Regel 9.1.1 muss bei Fahrzeugen mit einer Länge von weniger als 6 m a)ein tragbares UKW-Sprechfunkgerät mit einer Sende- und Empfangseinheit für Überlebensfahrzeuge mit Reservebatterie für Notfälle, die über ein nicht ersetzbares Siegel verfügt, an Bord vorhanden sein undb)eine Satelliten-Notfunkbake (EPIRB) mit integralem globalen Navigationssatellitensystem (GNSS) installiert sein.4.Abweichend von Regel 9.1.1 können bei Sportausbildungsfahrzeugen für die Fahrtgebiete A2 und A3 auch andere Satellitenkommunikationsanlagen verwendet werden, sofern diese vom Bundesamt für Seeschifffahrt und Hydrographie als gleichwertig anerkannt sind, eine Dopplungsanforderung kann entfallen.5.Bei Segelfahrzeugen, bei denen die Funkantenne am Mast angebracht ist, ist eine Notantenne vorzusehen. Die Funkausrüstung muss den Anforderungen des Kapitels IV SOLAS für das Fahrtgebiet entsprechen. Die Ausrüstung mit einem NAVTEX-Empfänger ist nur erforderlich, wenn der UKW-Bedeckungsbereich deutscher Küstenfunkstellen verlassen wird. Abweichend von Regel 9.1.1 muss bei Fahrzeugen mit einer Länge von weniger als 6 m a)ein tragbares UKW-Sprechfunkgerät mit einer Sende- und Empfangseinheit für Überlebensfahrzeuge mit Reservebatterie für Notfälle, die über ein nicht ersetzbares Siegel verfügt, an Bord vorhanden sein undb)eine Satelliten-Notfunkbake (EPIRB) mit integralem globalen Navigationssatellitensystem (GNSS) installiert sein. ein tragbares UKW-Sprechfunkgerät mit einer Sende- und Empfangseinheit für Überlebensfahrzeuge mit Reservebatterie für Notfälle, die über ein nicht ersetzbares Siegel verfügt, an Bord vorhanden sein und eine Satelliten-Notfunkbake (EPIRB) mit integralem globalen Navigationssatellitensystem (GNSS) installiert sein. Abweichend von Regel 9.1.1 können bei Sportausbildungsfahrzeugen für die Fahrtgebiete A2 und A3 auch andere Satellitenkommunikationsanlagen verwendet werden, sofern diese vom Bundesamt für Seeschifffahrt und Hydrographie als gleichwertig anerkannt sind, eine Dopplungsanforderung kann entfallen. Bei Segelfahrzeugen, bei denen die Funkantenne am Mast angebracht ist, ist eine Notantenne vorzusehen.
+9.1 Funk
+
+1. Die Funkausrüstung muss den Anforderungen des Kapitels IV SOLAS für das Fahrtgebiet entsprechen.
+
+2. Die Ausrüstung mit einem NAVTEX-Empfänger ist nur erforderlich, wenn der UKW-Bedeckungsbereich deutscher Küstenfunkstellen verlassen wird.
+
+3. Abweichend von Regel 9.1.1 muss bei Fahrzeugen mit einer Länge von weniger als 6 m
+
+a) ein tragbares UKW-Sprechfunkgerät mit einer Sende- und Empfangseinheit für Überlebensfahrzeuge mit Reservebatterie für Notfälle, die über ein nicht ersetzbares Siegel verfügt, an Bord vorhanden sein und
+
+b) eine Satelliten-Notfunkbake (EPIRB) mit integralem globalen Navigationssatellitensystem (GNSS) installiert sein.
+
+4. Abweichend von Regel 9.1.1 können bei Sportausbildungsfahrzeugen für die Fahrtgebiete A2 und A3 auch andere Satellitenkommunikationsanlagen verwendet werden, sofern diese vom Bundesamt für Seeschifffahrt und Hydrographie als gleichwertig anerkannt sind, eine Dopplungsanforderung kann entfallen.
+
+5. Bei Segelfahrzeugen, bei denen die Funkantenne am Mast angebracht ist, ist eine Notantenne vorzusehen.
 
 9.2 Die Anbringung der Positionslaternen und die erforderliche Schallsignalanlage müssen den Internationalen Regeln von 1972 zur Verhütung von Zusammenstößen auf See (Kollisionsverhütungsregeln) entsprechen.
 
 9.3 Das Fahrzeug muss mit AIS-SART oder Radar-SART und GPS-Empfänger ausgerüstet sein sowie mit automatischem Schiffsidentifizierungssystem (AIS) der Klasse A oder B, im Fall der gewerbsmäßigen Fahrgastbeförderung der Klasse A.
 
-9.4 Die Navigationsausrüstung muss den Anforderungen des Abschnitt C.I.4 der Anlage 1 entsprechen: a)Bei Fahrzeugen ab einer Länge von 15 m muss die Ausrüstung den Anforderungen des Abschnitt C.I.4 Nummer 1.1 und Nummer 3 der Anlage 1 entsprechen.b)Bei Fahrzeugen mit einer Länge kleiner 15 m muss die Ausrüstung den Anforderungen des Abschnitt C.I.4 Nummer 1.2 und Nummer 2 der Anlage 1 entsprechen.c)Bei Fahrzeugen mit einer Länge unter 6 m kann die Berufsgenossenschaft in Abhängigkeit ihrer Größe und baulichen Möglichkeiten von Teilen der Ausrüstungspflicht Abweichungen zulassen. Bei Fahrzeugen ab einer Länge von 15 m muss die Ausrüstung den Anforderungen des Abschnitt C.I.4 Nummer 1.1 und Nummer 3 der Anlage 1 entsprechen. Bei Fahrzeugen mit einer Länge kleiner 15 m muss die Ausrüstung den Anforderungen des Abschnitt C.I.4 Nummer 1.2 und Nummer 2 der Anlage 1 entsprechen. Bei Fahrzeugen mit einer Länge unter 6 m kann die Berufsgenossenschaft in Abhängigkeit ihrer Größe und baulichen Möglichkeiten von Teilen der Ausrüstungspflicht Abweichungen zulassen.
+9.4 Die Navigationsausrüstung muss den Anforderungen des Abschnitt C.I.4 der Anlage 1 entsprechen:
+
+a) Bei Fahrzeugen ab einer Länge von 15 m muss die Ausrüstung den Anforderungen des Abschnitt C.I.4 Nummer 1.1 und Nummer 3 der Anlage 1 entsprechen.
+
+b) Bei Fahrzeugen mit einer Länge kleiner 15 m muss die Ausrüstung den Anforderungen des Abschnitt C.I.4 Nummer 1.2 und Nummer 2 der Anlage 1 entsprechen.
+
+c) Bei Fahrzeugen mit einer Länge unter 6 m kann die Berufsgenossenschaft in Abhängigkeit ihrer Größe und baulichen Möglichkeiten von Teilen der Ausrüstungspflicht Abweichungen zulassen.
 
 9.5 Segelfahrzeuge der Entwurfskategorie „A“ oder „B“ nach Anhang I der Richtlinie 2013/53/EU müssen eine ausreichend dimensionierte Sturmbesegelung, insbesondere eine Sturmfock sowie ein Großsegel mit mindestens 2 Reffreihen, mitführen. Wenn das Großsegel mit einer Rollanlage ausgerüstet ist, muss ein unabhängig von der Rollanlage setzbares Try-Segel mitgeführt werden.
 
@@ -2000,11 +3534,27 @@ Die Muster eines Sicherheitszeugnisses für Traditionsschiffe, eines vorläufige
 
 10.2 Im Fall der Regel 2.1 Buchstabe a darf der Fahrtbereich die von der jeweiligen Klassifikationsgesellschaft bescheinigte Auslegung des Fahrzeuges nicht überschreiten.
 
-10.3 Im Fall der Regel 2.1 Buchstabe b gilt ein maximaler Fahrtbereich entsprechend nachfolgender Tabelle: Entwurfskategorie BootsartC max. Windstärke 6 Bft. max. Wellenhöhe 2 mB max. Windstärke 8 Bft. max. Wellenhöhe 4 mA max. Windstärke> 8 Bft. max. Wellenhöhe> 4 mOffen5 sm––Teilgedeckt10 sm20 sm–Gedeckt35 sm150 smunbeschränktKleinfahrzeug zur Fahrgastbeförderung mit einer Länge von weniger als 8 m–6 sm6 smKleinfahrzeug zur Fahrgastbeförderung mit einer Länge von 8 m und mehr–20 sm20 sm
+10.3 Im Fall der Regel 2.1 Buchstabe b gilt ein maximaler Fahrtbereich entsprechend nachfolgender Tabelle:
+
+| Entwurfskategorie Bootsart | C max. Windstärke 6 Bft. max. Wellenhöhe 2 m | B max. Windstärke 8 Bft. max. Wellenhöhe 4 m | A max. Windstärke > 8 Bft. max. Wellenhöhe > 4 m |
+| --- | --- | --- | --- |
+| Offen | 5 sm | – | – |
+| Teilgedeckt | 10 sm | 20 sm | – |
+| Gedeckt | 35 sm | 150 sm | unbeschränkt |
+| Kleinfahrzeug zur Fahrgastbeförderung mit einer Länge von weniger als 8 m | – | 6 sm | 6 sm |
+| Kleinfahrzeug zur Fahrgastbeförderung mit einer Länge von 8 m und mehr | – | 20 sm | 20 sm |
 
 10.4 Die Berufsgenossenschaft legt die höchstzulässige Anzahl der Personen an Bord fest.
 
-10.5 Kleinfahrzeuge, die gewerbsmäßig Fahrgäste befördern, dürfen eine Fahrt nicht antreten a)wenn Eisbildung oder bestehendes Eis im Fahrtgebiet vorhergesagt ist,b)bei stürmischen Winden (ab einer Windstärke von 8 Beaufort) oder Sturmwarnung,c)bei auflandigem Starkwind mit einer Windstärke von 6 oder 7 Beaufort oderd)bei einer Sichtweite von weniger als 500 m. wenn Eisbildung oder bestehendes Eis im Fahrtgebiet vorhergesagt ist, bei stürmischen Winden (ab einer Windstärke von 8 Beaufort) oder Sturmwarnung, bei auflandigem Starkwind mit einer Windstärke von 6 oder 7 Beaufort oder bei einer Sichtweite von weniger als 500 m.
+10.5 Kleinfahrzeuge, die gewerbsmäßig Fahrgäste befördern, dürfen eine Fahrt nicht antreten
+
+a) wenn Eisbildung oder bestehendes Eis im Fahrtgebiet vorhergesagt ist,
+
+b) bei stürmischen Winden (ab einer Windstärke von 8 Beaufort) oder Sturmwarnung,
+
+c) bei auflandigem Starkwind mit einer Windstärke von 6 oder 7 Beaufort oder
+
+d) bei einer Sichtweite von weniger als 500 m.
 
 10.6 Regel 10.5 Buchstabe d gilt nicht, wenn ein auf der Grundlage der Richtlinie 2014/90/EU zugelassenes und einwandfrei arbeitendes Radargerät vorhanden und außer dem Schiffsführer eine weitere fachkundige Person zur Bedienung des Radargerätes an Bord ist.
 
@@ -2012,7 +3562,9 @@ Die Muster eines Sicherheitszeugnisses für Traditionsschiffe, eines vorläufige
 
 10.8 Maßgeblich für die Entscheidung des Schiffsführers, eine geplante Fahrt zu unterlassen oder eine schon begonnene Fahrt zu ändern oder abzubrechen, sind die vom Deutschen Wetterdienst herausgegebenen Starkwind- und Sturmwarnungen sowie die Eisberichte und Eiskarten des Bundesamts für Seeschifffahrt und Hydrographie.
 
-11 Abweichende Regelung und Ausnahmen Die Berufsgenossenschaft kann Ausnahmen zulassen, soweit eine vergleichbare Sicherheit des Fahrzeugs auf andere Weise gewährleistet ist. Insbesondere kann für ein Kleinfahrzeug, für das aufgrund seiner geringen Größe oder besonderen Bauart die Anforderungen dieses Kapitels nicht erfüllbar sind, im Einzelfall bestimmt werden, welche Anforderungen erfüllt werden müssen, damit die an Bord befindlichen Personen und andere Verkehrsteilnehmer nicht gefährdet werden.
+11 Abweichende Regelung und Ausnahmen
+
+Die Berufsgenossenschaft kann Ausnahmen zulassen, soweit eine vergleichbare Sicherheit des Fahrzeugs auf andere Weise gewährleistet ist. Insbesondere kann für ein Kleinfahrzeug, für das aufgrund seiner geringen Größe oder besonderen Bauart die Anforderungen dieses Kapitels nicht erfüllbar sind, im Einzelfall bestimmt werden, welche Anforderungen erfüllt werden müssen, damit die an Bord befindlichen Personen und andere Verkehrsteilnehmer nicht gefährdet werden.
 
 12 Übergangsregelungen
 
@@ -2020,13 +3572,17 @@ Die Muster eines Sicherheitszeugnisses für Traditionsschiffe, eines vorläufige
 
 12.2 Die Gültigkeit von Zeugnissen, die vor dem 30. November 2024 nach § 14 der See-Sportbootverordnung ausgestellt worden sind, bleibt unberührt. Die Erneuerung eines Zeugnisses nach Satz 1 ist zulässig, längstens jedoch bis zum 31. Dezember 2033. Bis dahin bestimmen sich die Sicherheitsanforderungen nach der Richtlinie über Sicherheitsvorschriften für gewerbsmäßig zu Ausbildungszwecken genutzte Sportfahrzeuge nach § 52a der Schiffssicherheitsverordnung 1997 (Richtlinie für Ausbildungsfahrzeuge) vom 25. August 1997 (VkBl. S. 572).
 
+Kapitel 4 Sonderfahrzeuge
+
 1 Bauart und Bauweise
 
 1.1 Kapitel 2 Regel 1 Absatz 4 gilt nicht für Sonderfahrzeuge, die am 30. September 2015 über ein gültiges Bau- und Ausrüstungssicherheitszeugnis verfügt haben.
 
 1.2 Fahrzeuge nach Absatz 1 müssen in ihrer Bauart und Festigkeit, sowie der Konstruktion der Maschinen und elektrischen Anlagen so beschaffen und ausgestattet sein und sich in einem solchen Erhaltungszustand befinden, dass sie den Beanspruchungen genügen, die der beabsichtigte Verwendungszweck erfordert. Bei Umbauten, die die Festigkeit des Schiffes beeinträchtigen können, ist die genügende Festigkeit des Schiffskörpers durch einen rechnerischen Nachweis zu belegen.
 
-2 Schlepper Für Schlepper, die auch als Hafenassistenzschlepper eingesetzt werden, gilt:
+2 Schlepper
+
+Für Schlepper, die auch als Hafenassistenzschlepper eingesetzt werden, gilt:
 
 2.1 Fahrstände auf der Brücke müssen so angeordnet und gestaltet sein, dass ein voller Überblick in jeder Manövriersituation durch den Schiffsführer gewährleistet ist. Die Sicht nach voraus und achtern von den Bedienständen für Hauptantriebsanlagen und Winden von der Brücke muss gewährleistet sein.
 
@@ -2046,7 +3602,9 @@ Die Muster eines Sicherheitszeugnisses für Traditionsschiffe, eines vorläufige
 
 2.9 Eine Einstiegspforte ist auf jeder Seite in der Verschanzung vorzusehen, damit bei „Mensch-über-Bord“ Hilfe geleistet werden kann.
 
-3 Behördenfahrzeuge Für Behördenfahrzeuge, für die Zeugnisse beantragt sind, kann die Berufsgenossenschaft Ausnahmen von den nach diesem Teil einzuhaltenden Anforderungen zulassen, soweit dies zur Erfüllung hoheitlicher Aufgaben geboten ist.
+3 Behördenfahrzeuge
+
+Für Behördenfahrzeuge, für die Zeugnisse beantragt sind, kann die Berufsgenossenschaft Ausnahmen von den nach diesem Teil einzuhaltenden Anforderungen zulassen, soweit dies zur Erfüllung hoheitlicher Aufgaben geboten ist.
 
 4 Wasserfahrzeuge ohne eigenen Antrieb
 
@@ -2056,7 +3614,11 @@ Die Muster eines Sicherheitszeugnisses für Traditionsschiffe, eines vorläufige
 
 4.3 Wasserfahrzeuge ohne eigenen Antrieb sind entsprechend Kapitel V Regel 3.1 der Anlage zum SOLAS-Übereinkommen von dessen Regeln 15, 17, 18, 19 mit Ausnahme des Absatz 19.2.1.7 ausgenommen. Kapitel II-1, II-2, III, IV, VI, VII und XI-1 der Anlage zum SOLAS-Übereinkommen und Abschnitt C.I der Anlage 1 zu dieser Verordnung gelten für Wasserfahrzeuge ohne eigenen Antrieb nur, soweit die Berufsgenossenschaft im Einzelfall bestimmt, dass diese Anforderungen zu erfüllen sind.
 
-5. Schwimmende Arbeitsgeräte Bei schwimmenden Arbeitsgeräten bestimmt die Berufsgenossenschaft unter Berücksichtigung von Größe und Verwendungszweck, welche weiteren Anforderungen in Bezug auf Bauausführung, Ausrüstung und Betrieb zu erfüllen sind.
+5. Schwimmende Arbeitsgeräte
+
+Bei schwimmenden Arbeitsgeräten bestimmt die Berufsgenossenschaft unter Berücksichtigung von Größe und Verwendungszweck, welche weiteren Anforderungen in Bezug auf Bauausführung, Ausrüstung und Betrieb zu erfüllen sind.
+
+Kapitel 5 Offshore-Servicefahrzeuge
 
 1 Offshore-Servicefahrzeuge müssen so gebaut und instandgehalten werden, dass sie hinsichtlich des Schiffskörpers, der Maschinen, der Hebezeuge sowie der elektrischen und der Steuer-, Regel- und Überwachungseinrichtungen den Vorschriften einer anerkannten Organisation entsprechen.
 
@@ -2088,7 +3650,13 @@ Die Muster eines Sicherheitszeugnisses für Traditionsschiffe, eines vorläufige
 
 3.5 Die Abschnitte C und D des Kapitels 7 des HSC-Code 2000 sind nicht anzuwenden. Es gilt Kapitel II-2 Regel 17 des SOLAS-Übereinkommens.
 
-3.6 Für die Ausrüstung mit Rettungsmitteln gilt: 1.Die Regeln 8.3.5.1, 8.7.4, 8.7.6, 8.7.7, 8.7.8, 8.7.9, 8.7.10, 8.7.11 und 8.10 des HSC-Code 2000 sind für Fahrzeuge kleiner 30 m nicht anzuwenden.2.Bei Fahrtantritt müssen für alle Besatzungsmitglieder, Offshore-Servicepersonal und Spezialpersonal an Bord Eintauchanzüge vorhanden sein.3.Offene, beidseitig verwendbare Rettungsflöße nach Anlage 11 des HSC-Code 2000 dürfen nicht eingesetzt werden. Die Regeln 8.3.5.1, 8.7.4, 8.7.6, 8.7.7, 8.7.8, 8.7.9, 8.7.10, 8.7.11 und 8.10 des HSC-Code 2000 sind für Fahrzeuge kleiner 30 m nicht anzuwenden. Bei Fahrtantritt müssen für alle Besatzungsmitglieder, Offshore-Servicepersonal und Spezialpersonal an Bord Eintauchanzüge vorhanden sein. Offene, beidseitig verwendbare Rettungsflöße nach Anlage 11 des HSC-Code 2000 dürfen nicht eingesetzt werden.
+3.6 Für die Ausrüstung mit Rettungsmitteln gilt:
+
+1. Die Regeln 8.3.5.1, 8.7.4, 8.7.6, 8.7.7, 8.7.8, 8.7.9, 8.7.10, 8.7.11 und 8.10 des HSC-Code 2000 sind für Fahrzeuge kleiner 30 m nicht anzuwenden.
+
+2. Bei Fahrtantritt müssen für alle Besatzungsmitglieder, Offshore-Servicepersonal und Spezialpersonal an Bord Eintauchanzüge vorhanden sein.
+
+3. Offene, beidseitig verwendbare Rettungsflöße nach Anlage 11 des HSC-Code 2000 dürfen nicht eingesetzt werden.
 
 3.7 Die vorgeschriebene Ausrüstung in den Bereichen Brandschutz, Rettungsmittel, Verhütung der Meeresverschmutzung, Funk und Navigation muss nach der Richtlinie 2014/90/EU zugelassen sein, wenn nicht in den nachfolgenden Regeln etwas anderes bestimmt ist. Die vorgeschriebene Ausrüstung sowie freiwillige und zusätzliche Ausrüstung nach SOLAS Kapitel V Regel 18.7, die nicht der Richtlinie 2014/90/EU unterliegt, muss durch das Bundesamt für Seeschifffahrt und Hydrographie oder eine andere benannte Stelle zugelassen sein.
 
@@ -2099,6 +3667,8 @@ Die Muster eines Sicherheitszeugnisses für Traditionsschiffe, eines vorläufige
 4 Der Bereich, der beim Übersteigen von Offshore-Servicepersonal zum und vom Offshore-Bauwerk gegen dessen Bauteile gedrückt wird, muss so beschaffen und geschützt sein, dass die auftretenden Belastungen ertragen und Kontaktschäden vermieden werden. Es sind die Anforderungen der anerkannten Organisation einzuhalten, deren Überwachung das Schiff nach Regel 1 unterliegt.
 
 5 Offshore-Servicepersonal muss eine Sicherheitsschulung entsprechend der einschlägigen Industriestandards absolviert haben und nach seearbeitsrechtlichen Vorschriften seediensttauglich sein.
+
+Kapitel 6 Zeugnismuster
 
 Die Muster folgender Zeugnisse und Bescheinigungen werden nach dieser Verordnung im Verkehrsblatt bekannt gemacht:
 
@@ -2116,6 +3686,8 @@ Die Muster folgender Zeugnisse und Bescheinigungen werden nach dieser Verordnung
 
 7. Bescheinigung für Ausnahme von der Zeugnispflicht für Kleinfahrzeuge im Einsatz zu ideellen Zwecken.
 
+Kapitel 7 Zeugnismuster
+
 Die Muster folgender Zeugnisse und Bescheinigungen werden nach dieser Verordnung im Verkehrsblatt bekannt gemacht:
 
 1. Bau- und Ausrüstungs-Sicherheitszeugnis,
@@ -2130,15 +3702,85 @@ Die Muster folgender Zeugnisse und Bescheinigungen werden nach dieser Verordnung
 
 6. Sicherheitszeugnis für bewegliche Offshore-Bohrplattformen.
 
+Teil 7 Anforderungen an den Freibord
+
 1. Anwendungsbereich
 
-1.1 Dieser Teil gilt für: 1.Frachtschiffe und Fahrgastschiffe in der Inlandfahrt unabhängig von der Länge;2.Frachtschiffe und Fahrgastschiffe in der Auslandfahrt, soweit das Freibord-Übereinkommen keine Anwendung findet. Frachtschiffe und Fahrgastschiffe in der Inlandfahrt unabhängig von der Länge; Frachtschiffe und Fahrgastschiffe in der Auslandfahrt, soweit das Freibord-Übereinkommen keine Anwendung findet.
+1.1 Dieser Teil gilt für:
 
-1.2 Dieser Teil gilt nicht für: 1.Schiffe der Bundeswehr und der Deutschen Gesellschaft zur Rettung Schiffbrüchiger;2.Binnenschiffe mit einer technischen Zulassung für Wasserstraßen der Zonen 1 und 2 nach Anhang 1 der Binnenschiffsuntersuchungsordnung vom 21. September 2018 (BGBl. I S. 1398) in der jeweils geltenden Fassung im Verkehr auf diesen Wasserstraßen;3.Sportboote im Sinne der See-Sportbootverordnung;4.Kleinfahrzeuge5.Traditionsschiffe, die Teil 3 unterliegen;6.Fischereifahrzeuge. Schiffe der Bundeswehr und der Deutschen Gesellschaft zur Rettung Schiffbrüchiger; Binnenschiffe mit einer technischen Zulassung für Wasserstraßen der Zonen 1 und 2 nach Anhang 1 der Binnenschiffsuntersuchungsordnung vom 21. September 2018 (BGBl. I S. 1398) in der jeweils geltenden Fassung im Verkehr auf diesen Wasserstraßen; Sportboote im Sinne der See-Sportbootverordnung; Kleinfahrzeuge Traditionsschiffe, die Teil 3 unterliegen; Fischereifahrzeuge.
+1. Frachtschiffe und Fahrgastschiffe in der Inlandfahrt unabhängig von der Länge;
+
+2. Frachtschiffe und Fahrgastschiffe in der Auslandfahrt, soweit das Freibord-Übereinkommen keine Anwendung findet.
+
+1.2 Dieser Teil gilt nicht für:
+
+1. Schiffe der Bundeswehr und der Deutschen Gesellschaft zur Rettung Schiffbrüchiger;
+
+2. Binnenschiffe mit einer technischen Zulassung für Wasserstraßen der Zonen 1 und 2 nach Anhang 1 der Binnenschiffsuntersuchungsordnung vom 21. September 2018 (BGBl. I S. 1398) in der jeweils geltenden Fassung im Verkehr auf diesen Wasserstraßen;
+
+3. Sportboote im Sinne der See-Sportbootverordnung;
+
+4. Kleinfahrzeuge
+
+5. Traditionsschiffe, die Teil 3 unterliegen;
+
+6. Fischereifahrzeuge.
 
 2. Begriffsbestimmungen
 
-2.1 Im Sinne dieses Teils ist 1.Fahrgastschiff: ein Schiff, das mehr als zwölf Fahrgäste befördert oder das für die Beförderung von mehr als zwölf Fahrgästen zugelassen ist;2.Frachtschiff: ein Schiff, das kein Fahrgastschiff ist;3.Hochgeschwindigkeitsfahrzeug: ein Fahrzeug, das eine Höchstgeschwindigkeit in m/s erreicht, die gleich oder größer ist als3,7∇0,1667hierbei ist:∇ = Volumen der Verdrängung entsprechend der Konstruktionswasserlinie (m3)mit Ausnahme von Fahrzeugen, deren Rumpf im Nicht-Verdrängerzustand durch aerodynamische Kräfte, die durch den Bodeneffekt erzeugt werden, vollständig über der Wasseroberfläche gehalten werden;4.Schwimmbagger: ein bemanntes Schiff mit Eigenantrieb, das zum Laden von Baggergut auf See geeignet und mit Bodenklappen ausgestattet oder aufklappbar ist;5.Kleinfahrzeug: ein Frachtschiff mit einer Länge unter 24 m;6.Arbeitsboot: ein offenes oder teilgedecktes Fahrzeug zum Transport-, Rettungs-, Berge- und Arbeitseinsatz und ähnlichen Einsatzzwecken in begrenztem Umfang und auf kurzen Strecken in Küstennähe oder als Beiboot in Sichtweite des Mutterschiffs;7.Neues Schiff: ein Schiff, dessen Kiel am oder nach dem 1. Oktober 2015 gelegt wurde oder das sich zu dem genannten Zeitpunkt in einem entsprechenden Bauzustand befand. Der Ausdruck „entsprechender Bauzustand“ bezeichnet den Zustand, a)der den Baubeginn eines bestimmten Schiffes oder Fahrzeugs erkennen lässt undb)in dem die Montage des Schiffes unter Verwendung von mindestens 50 t oder von 1 % des geschätzten Gesamtbedarfs an Baumaterial begonnen hat, je nachdem, welcher Wert kleiner ist;8.Vorhandenes Schiff: ein Schiff, das kein neues Schiff ist;9.Inlandfahrt: eine Fahrt in Seegebieten von einem deutschen Hafen zu demselben oder einem anderen deutschen Hafen;10.Auslandfahrt: die Fahrt in Seegebieten von einem deutschen Hafen zu einem Hafen außerhalb Deutschlands oder umgekehrt;11.Küstennähe: eine Entfernung von nicht mehr als 5 Seemeilen bei mittlerem Hochwasser von der Küstenlinie;12.Freibord-Übereinkommen: Internationales Freibord-Übereinkommen von 1966 mit Anlage und Protokoll von 1988 (LL 66, BGBl. 1969 II S. 249; 1977 II S. 164; 1994 II S. 2457, Anlageband) in der jeweils geltenden Fassung;13.Schwimmbaggerrichtlinie: Richtlinie des Bundesministeriums für Verkehr und digitale Infrastruktur für die Erteilung verminderter Freiborde für Schwimmbagger DR-68 (VkBl. 2013 S. 1198) in der jeweils geltenden Fassung;14.Richtlinie 2009/45/EG: Richtlinie 2009/45/EG des Europäischen Parlaments und des Rates vom 6. Mai 2009 über Sicherheitsvorschriften und -normen für Fahrgastschiffe (Neufassung) (ABl. L 163 vom 25.6.2009, S. 1) in der jeweils geltenden Fassung;15.HSC-Code: Internationaler Code für die Sicherheit von Hochgeschwindigkeitsfahrzeugen a)für Schiffe, die vor dem 1. Januar 2002 gebaut worden sind: Internationaler Code für Hochgeschwindigkeitsfahrzeuge (HSC-Code 1994, Entschl. MSC.36(63)), angenommen am 20. Mai 1994 (BAnz. Nr. 21a vom 31. Januar 1996);b)für Schiffe, die am oder nach dem 1. Januar 2002 gebaut worden sind: Internationaler Code für die Sicherheit von Hochgeschwindigkeitsfahrzeugen (HSC-Code 2000, Entschl. MSC.97(73)), angenommen am 5. Dezember 2000 (VkBl. 2002 S. 449);16.See-Sportbootverordnung: Verordnung über die Inbetriebnahme von Sportbooten und Wassermotorrädern sowie deren Vermietung und gewerbsmäßige Nutzung im Küstenbereich (See-Sportbootverordnung) vom 29. August 2002 (BGBl. I S. 3457) in der jeweils geltenden Fassung;17.Berufsgenossenschaft: Die Dienststelle Schiffssicherheit bei der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation;18.Anerkannte Organisation: Eine nach der Richtlinie 2009/15/EG des Europäischen Parlaments und des Rates vom 23. April 2009 über gemeinsame Vorschriften und Normen für Schiffsüberprüfungs- und -besichtigungsorganisationen und die einschlägigen Maßnahmen der Seebehörden (ABl. L 131 vom 28.5.2009, S. 47), in der jeweils geltenden und anzuwendenden Fassung, anerkannte Klassifikationsgesellschaft, mit der ein Auftragsverhältnis im Sinne des Artikels 5 Absatz 2 der Richtlinie 2009/15/EG begründet worden ist. Fahrgastschiff: ein Schiff, das mehr als zwölf Fahrgäste befördert oder das für die Beförderung von mehr als zwölf Fahrgästen zugelassen ist; Frachtschiff: ein Schiff, das kein Fahrgastschiff ist; Hochgeschwindigkeitsfahrzeug: ein Fahrzeug, das eine Höchstgeschwindigkeit in m/s erreicht, die gleich oder größer ist als 3,7∇0,1667 hierbei ist: ∇ = Volumen der Verdrängung entsprechend der Konstruktionswasserlinie (m3) mit Ausnahme von Fahrzeugen, deren Rumpf im Nicht-Verdrängerzustand durch aerodynamische Kräfte, die durch den Bodeneffekt erzeugt werden, vollständig über der Wasseroberfläche gehalten werden; Schwimmbagger: ein bemanntes Schiff mit Eigenantrieb, das zum Laden von Baggergut auf See geeignet und mit Bodenklappen ausgestattet oder aufklappbar ist; Kleinfahrzeug: ein Frachtschiff mit einer Länge unter 24 m; Arbeitsboot: ein offenes oder teilgedecktes Fahrzeug zum Transport-, Rettungs-, Berge- und Arbeitseinsatz und ähnlichen Einsatzzwecken in begrenztem Umfang und auf kurzen Strecken in Küstennähe oder als Beiboot in Sichtweite des Mutterschiffs; Neues Schiff: ein Schiff, dessen Kiel am oder nach dem 1. Oktober 2015 gelegt wurde oder das sich zu dem genannten Zeitpunkt in einem entsprechenden Bauzustand befand. Der Ausdruck „entsprechender Bauzustand“ bezeichnet den Zustand, a)der den Baubeginn eines bestimmten Schiffes oder Fahrzeugs erkennen lässt undb)in dem die Montage des Schiffes unter Verwendung von mindestens 50 t oder von 1 % des geschätzten Gesamtbedarfs an Baumaterial begonnen hat, je nachdem, welcher Wert kleiner ist; der den Baubeginn eines bestimmten Schiffes oder Fahrzeugs erkennen lässt und in dem die Montage des Schiffes unter Verwendung von mindestens 50 t oder von 1 % des geschätzten Gesamtbedarfs an Baumaterial begonnen hat, je nachdem, welcher Wert kleiner ist; Vorhandenes Schiff: ein Schiff, das kein neues Schiff ist; Inlandfahrt: eine Fahrt in Seegebieten von einem deutschen Hafen zu demselben oder einem anderen deutschen Hafen; Auslandfahrt: die Fahrt in Seegebieten von einem deutschen Hafen zu einem Hafen außerhalb Deutschlands oder umgekehrt; Küstennähe: eine Entfernung von nicht mehr als 5 Seemeilen bei mittlerem Hochwasser von der Küstenlinie; Freibord-Übereinkommen: Internationales Freibord-Übereinkommen von 1966 mit Anlage und Protokoll von 1988 (LL 66, BGBl. 1969 II S. 249; 1977 II S. 164; 1994 II S. 2457, Anlageband) in der jeweils geltenden Fassung; Schwimmbaggerrichtlinie: Richtlinie des Bundesministeriums für Verkehr und digitale Infrastruktur für die Erteilung verminderter Freiborde für Schwimmbagger DR-68 (VkBl. 2013 S. 1198) in der jeweils geltenden Fassung; Richtlinie 2009/45/EG: Richtlinie 2009/45/EG des Europäischen Parlaments und des Rates vom 6. Mai 2009 über Sicherheitsvorschriften und -normen für Fahrgastschiffe (Neufassung) (ABl. L 163 vom 25.6.2009, S. 1) in der jeweils geltenden Fassung; HSC-Code: Internationaler Code für die Sicherheit von Hochgeschwindigkeitsfahrzeugen a)für Schiffe, die vor dem 1. Januar 2002 gebaut worden sind: Internationaler Code für Hochgeschwindigkeitsfahrzeuge (HSC-Code 1994, Entschl. MSC.36(63)), angenommen am 20. Mai 1994 (BAnz. Nr. 21a vom 31. Januar 1996);b)für Schiffe, die am oder nach dem 1. Januar 2002 gebaut worden sind: Internationaler Code für die Sicherheit von Hochgeschwindigkeitsfahrzeugen (HSC-Code 2000, Entschl. MSC.97(73)), angenommen am 5. Dezember 2000 (VkBl. 2002 S. 449); für Schiffe, die vor dem 1. Januar 2002 gebaut worden sind: Internationaler Code für Hochgeschwindigkeitsfahrzeuge (HSC-Code 1994, Entschl. MSC.36(63)), angenommen am 20. Mai 1994 (BAnz. Nr. 21a vom 31. Januar 1996); für Schiffe, die am oder nach dem 1. Januar 2002 gebaut worden sind: Internationaler Code für die Sicherheit von Hochgeschwindigkeitsfahrzeugen (HSC-Code 2000, Entschl. MSC.97(73)), angenommen am 5. Dezember 2000 (VkBl. 2002 S. 449); See-Sportbootverordnung: Verordnung über die Inbetriebnahme von Sportbooten und Wassermotorrädern sowie deren Vermietung und gewerbsmäßige Nutzung im Küstenbereich (See-Sportbootverordnung) vom 29. August 2002 (BGBl. I S. 3457) in der jeweils geltenden Fassung; Berufsgenossenschaft: Die Dienststelle Schiffssicherheit bei der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation; Anerkannte Organisation: Eine nach der Richtlinie 2009/15/EG des Europäischen Parlaments und des Rates vom 23. April 2009 über gemeinsame Vorschriften und Normen für Schiffsüberprüfungs- und -besichtigungsorganisationen und die einschlägigen Maßnahmen der Seebehörden (ABl. L 131 vom 28.5.2009, S. 47), in der jeweils geltenden und anzuwendenden Fassung, anerkannte Klassifikationsgesellschaft, mit der ein Auftragsverhältnis im Sinne des Artikels 5 Absatz 2 der Richtlinie 2009/15/EG begründet worden ist.
+2.1 Im Sinne dieses Teils ist
+
+1. Fahrgastschiff: ein Schiff, das mehr als zwölf Fahrgäste befördert oder das für die Beförderung von mehr als zwölf Fahrgästen zugelassen ist;
+
+2. Frachtschiff: ein Schiff, das kein Fahrgastschiff ist;
+
+3. Hochgeschwindigkeitsfahrzeug: ein Fahrzeug, das eine Höchstgeschwindigkeit in m/s erreicht, die gleich oder größer ist als
+
+3,7∇0,1667
+
+hierbei ist:
+
+∇ = Volumen der Verdrängung entsprechend der Konstruktionswasserlinie (m³)
+
+mit Ausnahme von Fahrzeugen, deren Rumpf im Nicht-Verdrängerzustand durch aerodynamische Kräfte, die durch den Bodeneffekt erzeugt werden, vollständig über der Wasseroberfläche gehalten werden;
+
+4. Schwimmbagger: ein bemanntes Schiff mit Eigenantrieb, das zum Laden von Baggergut auf See geeignet und mit Bodenklappen ausgestattet oder aufklappbar ist;
+
+5. Kleinfahrzeug: ein Frachtschiff mit einer Länge unter 24 m;
+
+6. Arbeitsboot: ein offenes oder teilgedecktes Fahrzeug zum Transport-, Rettungs-, Berge- und Arbeitseinsatz und ähnlichen Einsatzzwecken in begrenztem Umfang und auf kurzen Strecken in Küstennähe oder als Beiboot in Sichtweite des Mutterschiffs;
+
+7. Neues Schiff: ein Schiff, dessen Kiel am oder nach dem 1. Oktober 2015 gelegt wurde oder das sich zu dem genannten Zeitpunkt in einem entsprechenden Bauzustand befand. Der Ausdruck „entsprechender Bauzustand“ bezeichnet den Zustand,
+
+a) der den Baubeginn eines bestimmten Schiffes oder Fahrzeugs erkennen lässt und
+
+b) in dem die Montage des Schiffes unter Verwendung von mindestens 50 t oder von 1 % des geschätzten Gesamtbedarfs an Baumaterial begonnen hat, je nachdem, welcher Wert kleiner ist;
+
+8. Vorhandenes Schiff: ein Schiff, das kein neues Schiff ist;
+
+9. Inlandfahrt: eine Fahrt in Seegebieten von einem deutschen Hafen zu demselben oder einem anderen deutschen Hafen;
+
+10. Auslandfahrt: die Fahrt in Seegebieten von einem deutschen Hafen zu einem Hafen außerhalb Deutschlands oder umgekehrt;
+
+11. Küstennähe: eine Entfernung von nicht mehr als 5 Seemeilen bei mittlerem Hochwasser von der Küstenlinie;
+
+12. Freibord-Übereinkommen: Internationales Freibord-Übereinkommen von 1966 mit Anlage und Protokoll von 1988 (LL 66, BGBl. 1969 II S. 249; 1977 II S. 164; 1994 II S. 2457, Anlageband) in der jeweils geltenden Fassung;
+
+13. Schwimmbaggerrichtlinie: Richtlinie des Bundesministeriums für Verkehr und digitale Infrastruktur für die Erteilung verminderter Freiborde für Schwimmbagger DR-68 (VkBl. 2013 S. 1198) in der jeweils geltenden Fassung;
+
+14. Richtlinie 2009/45/EG: Richtlinie 2009/45/EG des Europäischen Parlaments und des Rates vom 6. Mai 2009 über Sicherheitsvorschriften und -normen für Fahrgastschiffe (Neufassung) (ABl. L 163 vom 25.6.2009, S. 1) in der jeweils geltenden Fassung;
+
+15. HSC-Code: Internationaler Code für die Sicherheit von Hochgeschwindigkeitsfahrzeugen
+
+a) für Schiffe, die vor dem 1. Januar 2002 gebaut worden sind: Internationaler Code für Hochgeschwindigkeitsfahrzeuge (HSC-Code 1994, Entschl. MSC.36(63)), angenommen am 20. Mai 1994 (BAnz. Nr. 21a vom 31. Januar 1996);
+
+b) für Schiffe, die am oder nach dem 1. Januar 2002 gebaut worden sind: Internationaler Code für die Sicherheit von Hochgeschwindigkeitsfahrzeugen (HSC-Code 2000, Entschl. MSC.97(73)), angenommen am 5. Dezember 2000 (VkBl. 2002 S. 449);
+
+16. See-Sportbootverordnung: Verordnung über die Inbetriebnahme von Sportbooten und Wassermotorrädern sowie deren Vermietung und gewerbsmäßige Nutzung im Küstenbereich (See-Sportbootverordnung) vom 29. August 2002 (BGBl. I S. 3457) in der jeweils geltenden Fassung;
+
+17. Berufsgenossenschaft: Die Dienststelle Schiffssicherheit bei der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation;
+
+18. Anerkannte Organisation: Eine nach der Richtlinie 2009/15/EG des Europäischen Parlaments und des Rates vom 23. April 2009 über gemeinsame Vorschriften und Normen für Schiffsüberprüfungs- und -besichtigungsorganisationen und die einschlägigen Maßnahmen der Seebehörden (ABl. L 131 vom 28.5.2009, S. 47), in der jeweils geltenden und anzuwendenden Fassung, anerkannte Klassifikationsgesellschaft, mit der ein Auftragsverhältnis im Sinne des Artikels 5 Absatz 2 der Richtlinie 2009/15/EG begründet worden ist.
 
 2.2 Im Übrigen werden die im Freibord-Übereinkommen festgelegten Begriffsbestimmungen angewendet.
 
@@ -2154,7 +3796,11 @@ Die Muster folgender Zeugnisse und Bescheinigungen werden nach dieser Verordnung
 
 3.5 Für Hochgeschwindigkeitsfahrzeuge gelten abweichend von Regel 3.1 bis 3.3 die Anforderungen des HSC-Codes.
 
-4. Besondere Regeln für Fahrgastschiffe und Offshore-Servicefahrzeuge4.1Für Fahrgastschiffe in der Inlandfahrt gehen die Regelungen der Richtlinie 2009/45/EG und des Teils 1 entgegenstehenden Bestimmungen dieses Teils vor.4.2Für Offshore-Servicefahrzeuge, die nach ihrer Bauart Hochgeschwindigkeitsfahrzeuge sind und eine Länge von weniger als 24 m haben, gelten abweichend von den Regeln des HSC-Code 2000 bezüglich der Besichtigungen die Vorgaben der Regel 3.1 in Kapitel 5 des Teil 6 der Anlage 1a. Für Fahrgastschiffe in der Inlandfahrt gehen die Regelungen der Richtlinie 2009/45/EG und des Teils 1 entgegenstehenden Bestimmungen dieses Teils vor. Für Offshore-Servicefahrzeuge, die nach ihrer Bauart Hochgeschwindigkeitsfahrzeuge sind und eine Länge von weniger als 24 m haben, gelten abweichend von den Regeln des HSC-Code 2000 bezüglich der Besichtigungen die Vorgaben der Regel 3.1 in Kapitel 5 des Teil 6 der Anlage 1a.
+4. Besondere Regeln für Fahrgastschiffe und Offshore-Servicefahrzeuge
+
+4.1 Für Fahrgastschiffe in der Inlandfahrt gehen die Regelungen der Richtlinie 2009/45/EG und des Teils 1 entgegenstehenden Bestimmungen dieses Teils vor.
+
+4.2 Für Offshore-Servicefahrzeuge, die nach ihrer Bauart Hochgeschwindigkeitsfahrzeuge sind und eine Länge von weniger als 24 m haben, gelten abweichend von den Regeln des HSC-Code 2000 bezüglich der Besichtigungen die Vorgaben der Regel 3.1 in Kapitel 5 des Teil 6 der Anlage 1a.
 
 5. Mindestfreibord und Freibordmarke
 
@@ -2192,13 +3838,57 @@ Die Muster folgender Zeugnisse und Bescheinigungen werden nach dieser Verordnung
 
 8.7 Zeugnisse und Bescheinigungen, die bis zum 30. September 2015 auf Grundlage der Schiffssicherheitsverordnung in der Fassung der Bekanntmachung vom 3. September 1997 (BGBl. I S. 2217), zuletzt geändert durch die Verordnung vom 19. Juni 1998 (BGBl. I S. 1431) erteilt worden sind, bleiben bis zum Ablauf ihrer Gültigkeit wirksam.
 
-9. Zeugnismuster Das Muster des Nationalen Freibordzeugnisses wird nach dieser Verordnung im Verkehrsblatt bekannt gemacht.
+9. Zeugnismuster
 
-1. Allgemeines Schiffsdampfkesselanlagen mit Dampferzeugern oder Heißwassererzeugern sind, einschließlich der zugehörigen Peripherie, gemäß den Vorschriften einer durch Deutschland anerkannten Klassifikationsgesellschaft zu entwerfen, zu konstruieren, herzustellen und zu prüfen. Bezüglich der Ausrüstung der Schiffsdampfkesselanlagen gelten die Kapitel dieses Teils ergänzend zu den Vorschriften einer durch Deutschland anerkannten Klassifikationsgesellschaft.
+Das Muster des Nationalen Freibordzeugnisses wird nach dieser Verordnung im Verkehrsblatt bekannt gemacht.
 
-2. Erstdruckprüfung von Großwasserraumkesseln Großwasserraumkessel sind bei der Erstdruckprüfung, abweichend von den Vorschriften einer durch Deutschland anerkannten Klassifikationsgesellschaft, einem so hohen Prüfdruck zu unterziehen, dass die zulässigen Spannungen für den inneren Überdruck und der zulässige äußere Überdruck für Zylinderschalen und Rohre bei keinem Bauteil überschritten und die zulässige Spannung bei innerem Überdruck oder der zulässige äußere Überdruck bei mindestens einem Bauteil näherungsweise erreicht wird. Die zulässigen Spannungen sind mit der Mindeststreckgrenze bei 20 °C und den folgenden Sicherheitsbeiwerten für den Prüfdruck zu berechnen: a)Walz- und Schmiedestähle 1,05b)Stahlguss 1,33c)Gusseisen mit Kugelgraphit 2,2d)Gusseisen mit Lamellengraphit 5,0 (nur bei Bauteilen ohne Ausschnitte)Bei der Berechnung gegen elastisches Einbeulen ist unabhängig vom Werkstoff ein Sicherheitsbeiwert beim Prüfzustand von 2,2 einzusetzen. Der Sicherheitsbeiwert gegen elastisches Einbeulen beim Prüfzustand darf auf 1,8 abgemindert werden, wenn die Verformung während der stufenweisen Erhöhung des Prüfdruckes beobachtet wird und die jeweils gemessene Unrundheit den Wert 3 % nicht überschreitet. Der rechnerische Nachweis ist unter Verwendung der ausgeführten Wandstärke im Rahmen der Vorprüfung zu erbringen. Es ist sicherzustellen, dass bei dem erhöhten Prüfdruck keine unzulässigen Undichtheiten auftreten. Walz- und Schmiedestähle 1,05 Stahlguss 1,33 Gusseisen mit Kugelgraphit 2,2 Gusseisen mit Lamellengraphit 5,0 (nur bei Bauteilen ohne Ausschnitte)
+Anhang: Freibordanforderungen und Ausführungen von Verschlüssen bezogen auf die Schiffslänge „L“
 
-1. Geltungsbereich Dieses Kapitel gilt für die Ausrüstung von Schiffsdampfkesselanlagen mit Dampferzeugern. Dieses sind solche Anlagen, in denen Wasserdampf von höherem als dem atmosphärischen Druck zum Zwecke der Verwendung des Wasserdampfes außerhalb dieser Anlagen erzeugt wird. Für die Ausrüstung von Anlagen mit Heißwassererzeugern gilt Kapitel 3 – Ausrüstung für Anlagen mit Heißwassererzeugern. Bei Entnahme von Heißwasser aus Dampferzeugern gilt Kapitel 3 zusätzlich. Für die Aufstellung gilt Kapitel 4 – Aufstellung von Schiffsdampfkesselanlagen.
+| Schiffsöffnung | Schiffslänge: L < 12 m | Schiffslänge: 12 m ≤ L < 18 m | Schiffslänge: 18 m ≤ L < 24 m |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Süllhöhen von wetterdichten Öffnungen, die zu Räumen unterhalb des Wetterdecks führen. |  |  |  |  |  |
+| Bereich 1 | Bereich 1 | Bereich 2 | Bereich 1 | Bereich 2 |  |
+| Türen (Reg. 12, 17, 18) | 300 mm | 400 mm | 230 mm | 500 mm | 300 mm |
+| Luken (Reg. 14-1) | 300 mm | 400 mm | 230 mm | 500 mm | 300 mm |
+| Notausstiege | 300 mm | 400 mm | 230 mm | 500 mm | 300 mm |
+| Luft- und Peilrohre (Reg. 20) | 760 mm | 760 mm | 450 mm | 760 mm | 450 mm |
+| verschließbare Lüfter (Reg. 17, 18) | 760 mm | 800 mm | 550 mm | 850 mm | 650 mm |
+| Lüfter die während des Betriebes nicht verschlossen werden dürfen (Maschinenraumlüfter, Reg. 19(3)) | 900 mm | 2 100 mm | 1 100 mm | 3 300 mm | 1 700 mm |
+| Geländer (Reg. 24, 25, 26, 27) | Die Mindesthöhe der Geländer muss 1 000 mm betragen. Es müssen mindestens 3 Durchzüge vorhanden sein. | Geländer müssen gemäß Freibordkonvention ausgeführt sein (z. B. DIN 81 702). |  |  |  |
+| Mindestfreibord | Der Freibord muss mindestens 200 mm betragen, sofern sich aus der Einhaltung der Stabilitätskriterien kein größerer Wert ergibt. | Der Freibord ist gemäß der internationalen Freibordkonvention (ICLL 1966/88) in der jeweils geltenden Fassung zu ermitteln. |  |  |  |
+| Mindestbughöhe (Reg. 39) |  | Die Mindestbughöhe ist gemäß den Anforderungen der internationalen Freibordkonvention (ICLL 1966/88) zu ermitteln. Im Bereich der nationalen Fahrt kann die erforderliche Bughöhe um maximal 50 % reduziert werden. |  |  |  |
+| Fenster (Reg. 23) | Die Fenster müssen in metallischen Rahmen gefasst sein und die Fenstergläser müssen aus Sicherheitsglas bestehen (z. B. DIN ISO 3903, 21005). Fenster mit Gummi-Klemmprofilen sind nicht zulässig. |  |  |  |  |
+| Bullaugen (Reg. 23) | Unterhalb des Freiborddecks dürfen lediglich Bullaugen mit einem maximalen Durchmesser von 250 mm angeordnet sein. Die Bullaugen müssen mit fest angebrachten Seeschlagblenden ausgerüstet sein. Der Abstand zur Wasserlinie darf in keinem Betriebszustand 300 mm unterschreiten. | Für die Anordnungen und Ausführungen (z. B. DIN ISO 1751) der Bullaugen sind die Vorschriften der internationalen Freibordkonvention (ICLL 1966/88) in der jeweils geltenden Fassung zu beachten. |  |  |  |
+| Sülllose Montageöffnungen und Glattdeckluken | Sülllose Montageöffnungen und Glattdeckluken müssen wasserdicht verschlossen werden können (z. B. engstehend verschraubt, Bolzenabstand ca. 10 x Bolzendurchmesser). Die Luken und Montageöffnungen müssen die gleiche Festigkeit aufweisen wie die umgebende Schiffsstruktur. Die Wasserdichtigkeit der geschlossenen Luken muss nachgewiesen werden. Für den geöffneten Zustand ist eine Absturzsicherung vorzusehen (z. B. DIN 81 705). Die Luken sind auf See stets geschlossen zu halten und entsprechend zu beschriften. |  |  |  |  |
+| Mannlöcher | Mannlöcher müssen wasserdicht verschlossen werden können (z. B. DIN 83 402/DIN 83 412, oder es muss der Nachweis eines gleichwertigen Sicherheitsstandes durch den Hersteller mit entsprechenden Zertifikaten vorliegen). |  |  |  |  |
+
+Teil 8 Sicherheitsanforderungen an Schiffsdampfkessel
+
+Kapitel 1 Konstruktion und Fertigung von Schiffsdampfkesselanlagen
+
+1. Allgemeines
+
+Schiffsdampfkesselanlagen mit Dampferzeugern oder Heißwassererzeugern sind, einschließlich der zugehörigen Peripherie, gemäß den Vorschriften einer durch Deutschland anerkannten Klassifikationsgesellschaft zu entwerfen, zu konstruieren, herzustellen und zu prüfen. Bezüglich der Ausrüstung der Schiffsdampfkesselanlagen gelten die Kapitel dieses Teils ergänzend zu den Vorschriften einer durch Deutschland anerkannten Klassifikationsgesellschaft.
+
+2. Erstdruckprüfung von Großwasserraumkesseln
+
+Großwasserraumkessel sind bei der Erstdruckprüfung, abweichend von den Vorschriften einer durch Deutschland anerkannten Klassifikationsgesellschaft, einem so hohen Prüfdruck zu unterziehen, dass die zulässigen Spannungen für den inneren Überdruck und der zulässige äußere Überdruck für Zylinderschalen und Rohre bei keinem Bauteil überschritten und die zulässige Spannung bei innerem Überdruck oder der zulässige äußere Überdruck bei mindestens einem Bauteil näherungsweise erreicht wird. Die zulässigen Spannungen sind mit der Mindeststreckgrenze bei 20 °C und den folgenden Sicherheitsbeiwerten für den Prüfdruck zu berechnen:
+
+a) Walz- und Schmiedestähle 1,05
+
+b) Stahlguss 1,33
+
+c) Gusseisen mit Kugelgraphit 2,2
+
+d) Gusseisen mit Lamellengraphit 5,0 (nur bei Bauteilen ohne Ausschnitte)
+
+Bei der Berechnung gegen elastisches Einbeulen ist unabhängig vom Werkstoff ein Sicherheitsbeiwert beim Prüfzustand von 2,2 einzusetzen. Der Sicherheitsbeiwert gegen elastisches Einbeulen beim Prüfzustand darf auf 1,8 abgemindert werden, wenn die Verformung während der stufenweisen Erhöhung des Prüfdruckes beobachtet wird und die jeweils gemessene Unrundheit den Wert 3 % nicht überschreitet. Der rechnerische Nachweis ist unter Verwendung der ausgeführten Wandstärke im Rahmen der Vorprüfung zu erbringen. Es ist sicherzustellen, dass bei dem erhöhten Prüfdruck keine unzulässigen Undichtheiten auftreten.
+
+Kapitel 2 Ausrüstung für Anlagen mit Dampferzeugern
+
+1. Geltungsbereich
+
+Dieses Kapitel gilt für die Ausrüstung von Schiffsdampfkesselanlagen mit Dampferzeugern. Dieses sind solche Anlagen, in denen Wasserdampf von höherem als dem atmosphärischen Druck zum Zwecke der Verwendung des Wasserdampfes außerhalb dieser Anlagen erzeugt wird. Für die Ausrüstung von Anlagen mit Heißwassererzeugern gilt Kapitel 3 – Ausrüstung für Anlagen mit Heißwassererzeugern. Bei Entnahme von Heißwasser aus Dampferzeugern gilt Kapitel 3 zusätzlich. Für die Aufstellung gilt Kapitel 4 – Aufstellung von Schiffsdampfkesselanlagen.
 
 2. Begriffsbestimmungen
 
@@ -2458,7 +4148,11 @@ Die Muster folgender Zeugnisse und Bescheinigungen werden nach dieser Verordnung
 
 17.2.2 Die zweite Wasserstand-Anzeigeeinrichtung (Abschnitt 8.1) bzw. die zweite Warneinrichtung bei Durchlauf-Dampferzeugern (Abschnitt 8.8) ist nicht erforderlich.
 
-1. Geltungsbereich Dieses Kapitel gilt für die Ausrüstung von Schiffsdampfkesselanlagen mit Heißwassererzeugern. Dieses sind solche Anlagen, in denen Heißwasser von einer höheren Temperatur als der dem atmosphärischen Druck entsprechenden Siedetemperatur zum Zwecke der Verwendung des Heißwassers außerhalb dieser Anlagen erzeugt wird. Für die Ausrüstung von Dampferzeugern gilt Kapitel 2 – Ausrüstung für Anlagen mit Dampferzeugern. Bei Entnahme von Dampf aus Heißwassererzeugern gilt Kapitel 2 zusätzlich. Für die Aufstellung gilt das Kapitel 4 – Aufstellung von Schiffsdampfkesselanlagen.
+Kapitel 3 Ausrüstung für Anlagen mit Heißwassererzeugern
+
+1. Geltungsbereich
+
+Dieses Kapitel gilt für die Ausrüstung von Schiffsdampfkesselanlagen mit Heißwassererzeugern. Dieses sind solche Anlagen, in denen Heißwasser von einer höheren Temperatur als der dem atmosphärischen Druck entsprechenden Siedetemperatur zum Zwecke der Verwendung des Heißwassers außerhalb dieser Anlagen erzeugt wird. Für die Ausrüstung von Dampferzeugern gilt Kapitel 2 – Ausrüstung für Anlagen mit Dampferzeugern. Bei Entnahme von Dampf aus Heißwassererzeugern gilt Kapitel 2 zusätzlich. Für die Aufstellung gilt das Kapitel 4 – Aufstellung von Schiffsdampfkesselanlagen.
 
 2. Begriffsbestimmungen
 
@@ -2542,7 +4236,15 @@ Die Muster folgender Zeugnisse und Bescheinigungen werden nach dieser Verordnung
 
 6.1 Heißwassererzeugungsanlagen müssen mit mindestens zwei Umwälzpumpen ausgerüstet sein. Für mehrere Heißwassererzeuger einer Heißwassererzeugungsanlage genügt eine gemeinsame Reserveumwälzpumpe, wenn sie auf jeden Heißwassererzeuger geschaltet werden kann.
 
-6.2 Für nicht schiffsbetriebswichtige Heißwassererzeuger genügt eine Umwälzpumpe, wenn a)bei Ausfall der Energiequelle für die Umwälzpumpe auch die Beheizung ausfällt und keine gefährlichen Betriebszustände eintreten können oderb)der Heißwassererzeuger nur mit Gasen beheizt wird, deren Temperatur 400 °C nicht übersteigt, oderc)wenn die Brenner bei Verminderung der Strömung unter das vorgesehene Maß durch eine zuverlässige Einrichtung selbsttätig abgestellt werden, oderd)mehrere Heißwassererzeuger einer Heißwassererzeugungsanlage eine oder mehrere gemeinsame Reserveumwälzpumpen haben. In diesem Falle muss jedoch bei Ausfall der für den Normalbetrieb vorgesehenen Antriebsquelle gewährleistet sein, dass durch eine zweite Antriebsquelle eine für die Kühlung der Heißwassererzeuger ausreichende Anzahl von Umwälzpumpen in Betrieb gehalten werden kann. bei Ausfall der Energiequelle für die Umwälzpumpe auch die Beheizung ausfällt und keine gefährlichen Betriebszustände eintreten können oder der Heißwassererzeuger nur mit Gasen beheizt wird, deren Temperatur 400 °C nicht übersteigt, oder wenn die Brenner bei Verminderung der Strömung unter das vorgesehene Maß durch eine zuverlässige Einrichtung selbsttätig abgestellt werden, oder mehrere Heißwassererzeuger einer Heißwassererzeugungsanlage eine oder mehrere gemeinsame Reserveumwälzpumpen haben. In diesem Falle muss jedoch bei Ausfall der für den Normalbetrieb vorgesehenen Antriebsquelle gewährleistet sein, dass durch eine zweite Antriebsquelle eine für die Kühlung der Heißwassererzeuger ausreichende Anzahl von Umwälzpumpen in Betrieb gehalten werden kann.
+6.2 Für nicht schiffsbetriebswichtige Heißwassererzeuger genügt eine Umwälzpumpe, wenn
+
+a) bei Ausfall der Energiequelle für die Umwälzpumpe auch die Beheizung ausfällt und keine gefährlichen Betriebszustände eintreten können oder
+
+b) der Heißwassererzeuger nur mit Gasen beheizt wird, deren Temperatur 400 °C nicht übersteigt, oder
+
+c) wenn die Brenner bei Verminderung der Strömung unter das vorgesehene Maß durch eine zuverlässige Einrichtung selbsttätig abgestellt werden, oder
+
+d) mehrere Heißwassererzeuger einer Heißwassererzeugungsanlage eine oder mehrere gemeinsame Reserveumwälzpumpen haben. In diesem Falle muss jedoch bei Ausfall der für den Normalbetrieb vorgesehenen Antriebsquelle gewährleistet sein, dass durch eine zweite Antriebsquelle eine für die Kühlung der Heißwassererzeuger ausreichende Anzahl von Umwälzpumpen in Betrieb gehalten werden kann.
 
 6.3 Bei Ausfall einer Umwälzpumpe und bei Unterschreiten der erforderlichen Mindestdurchflussmenge muss eine Alarmierung erfolgen.
 
@@ -2610,7 +4312,9 @@ Die Muster folgender Zeugnisse und Bescheinigungen werden nach dieser Verordnung
 
 10.5 In die Vor- und in die Rücklaufleitung eines jeden Heißwassererzeugers ist je eine Temperaturanzeigeeinrichtung so einzubauen, dass sie die tatsächliche Aus- und Eintrittstemperatur erfasst. Außerdem ist in jede von einem Druckausdehnungsgefäß abgehende Vorlaufleitung oder in eine ggf. vorhandene Sammelvorlaufleitung je eine weitere Temperaturanzeigeeinrichtung einzubauen. Die zulässige Temperatur ist auf den Anzeigegeräten zu kennzeichnen. Falls dem Vorlaufwasser Rücklaufwasser beigemischt wird, ist nach der Mischstelle eine Temperaturanzeigeeinrichtung vorzusehen. In die zu einem Druckausdehnungsgefäß führende Sicherheitsleitung ist ein Thermometer einzubauen, wenn die Temperatur im Druckausdehnungsgefäß einen festgelegten Wert, der niedriger ist als der Wert der zulässigen Vorlauftemperatur, nicht übersteigen darf. Sofern der heißwassererzeugende Teil mit der Ausdehnungstrommel über eine oder mehrere Leitungen so verbunden ist, dass ein ausreichender Wasserumlauf nicht stattfinden kann, muss die zulässige Vorlauftemperatur im heißwassererzeugenden Teil nahe seiner höchsten Stelle gemessen werden.
 
-11. Anforderungen an Begrenzungseinrichtungen Begrenzer müssen die Anforderungen der DIN EN 12952-11 oder DIN EN 12953-9 erfüllen. Die Eignung für den Schiffseinsatz ist durch die Erfüllung der Prüfanforderungen einer anerkannten Klassifikationsgesellschaft nachzuweisen. Die Bauart der Begrenzer muss eine Funktionsprüfung jederzeit ermöglichen. Alarme und Begrenzer müssen voneinander und von den Regeleinrichtungen unabhängig arbeitende Geräte sein. Sicherheitsstromkreise und ggf. diesen zugeordnete Hilfsstromkreise müssen der DIN EN 50156-1 entsprechen.
+11. Anforderungen an Begrenzungseinrichtungen
+
+Begrenzer müssen die Anforderungen der DIN EN 12952-11 oder DIN EN 12953-9 erfüllen. Die Eignung für den Schiffseinsatz ist durch die Erfüllung der Prüfanforderungen einer anerkannten Klassifikationsgesellschaft nachzuweisen. Die Bauart der Begrenzer muss eine Funktionsprüfung jederzeit ermöglichen. Alarme und Begrenzer müssen voneinander und von den Regeleinrichtungen unabhängig arbeitende Geräte sein. Sicherheitsstromkreise und ggf. diesen zugeordnete Hilfsstromkreise müssen der DIN EN 50156-1 entsprechen.
 
 12. Regelung der Wasserzufuhr und Sicherheitseinrichtung gegen Wassermangel und zu hohen Wasserstand
 
@@ -2702,7 +4406,7 @@ Die Muster folgender Zeugnisse und Bescheinigungen werden nach dieser Verordnung
 
 16.2.3 zulässige Vorlauftemperatur in °C,
 
-16.2.4 Volumen in m3 oder l,
+16.2.4 Volumen in m³ oder l,
 
 16.2.5 Herstellnummer und Herstelljahr.
 
@@ -2768,7 +4472,11 @@ Die Muster folgender Zeugnisse und Bescheinigungen werden nach dieser Verordnung
 
 19.6.5 Abweichend von Abschnitt 9.5 muss die Höhenlage des Wasserstandglases so gewählt sein, dass der höchste Punkt der Tauchheizkörper mindestens 15 mm unterhalb der unteren Anzeigegrenze des Wasserstandglases liegt.
 
-1. Geltungsbereich Dieses Kapitel gilt für die Aufstellung von Schiffsdampfkesselanlagen, bestehend aus Dampferzeuger und Heißwassererzeuger.
+Kapitel 4 Aufstellung von Schiffsdampfkesselanlagen
+
+1. Geltungsbereich
+
+Dieses Kapitel gilt für die Aufstellung von Schiffsdampfkesselanlagen, bestehend aus Dampferzeuger und Heißwassererzeuger.
 
 2. Allgemeine Anforderungen
 
@@ -2792,41 +4500,71 @@ Die Muster folgender Zeugnisse und Bescheinigungen werden nach dieser Verordnung
 
 2.2.5 Sämtliche Reinigungs- und Besichtigungsöffnungen müssen leicht zugänglich sein.
 
-1. Geltungsbereich Dieses Kapitel gilt für Ölfeuerungsanlagen an Schiffsdampfkesseln.
+Kapitel 5 Ölfeuerungsanlagen für Schiffsdampfkessel
+
+1. Geltungsbereich
+
+Dieses Kapitel gilt für Ölfeuerungsanlagen an Schiffsdampfkesseln.
 
 2. Begriffsbestimmungen
 
-2.1 Ölfeuerungsanlage Unter Ölfeuerungsanlage sind die gesamten Einrichtungen für die Verfeuerung flüssiger Brennstoffe zu verstehen, einschließlich der Einrichtungen zur Lagerung, Aufbereitung und Zuleitung der flüssigen Brennstoffe, der Verbrennungsluftversorgung, der Rauchgasabführung und aller zugehörigen Regel-, Steuer- und Überwachungseinrichtungen.
+2.1 Ölfeuerungsanlage
+
+Unter Ölfeuerungsanlage sind die gesamten Einrichtungen für die Verfeuerung flüssiger Brennstoffe zu verstehen, einschließlich der Einrichtungen zur Lagerung, Aufbereitung und Zuleitung der flüssigen Brennstoffe, der Verbrennungsluftversorgung, der Rauchgasabführung und aller zugehörigen Regel-, Steuer- und Überwachungseinrichtungen.
 
 2.2 Ölbrenner
 
-2.2.1 Automatische Brenner Dies sind Brenner, die mit selbsttätig wirkenden Zünd-, Flammenüberwachungs- und Steuereinrichtungen ausgerüstet sind. Das Zünden, die Flammenüberwachung sowie das Ein- und Ausschalten des Brenners erfolgen ohne Einwirkung durch das Bedienungspersonal. Die Feuerungswärmeleistung der Brenner kann während des Betriebes selbsttätig geregelt oder von Hand gesteuert werden.
+2.2.1 Automatische Brenner
 
-2.2.2 Teilautomatische Brenner Dies sind Brenner, die sich von automatischen Brennern dadurch unterscheiden, dass die Inbetriebnahme der Brenner von Hand durch das Bedienungspersonal eingeleitet wird und dass nach einer betrieblichen Brennerabschaltung keine automatische Wiederinbetriebnahme erfolgt.
+Dies sind Brenner, die mit selbsttätig wirkenden Zünd-, Flammenüberwachungs- und Steuereinrichtungen ausgerüstet sind. Das Zünden, die Flammenüberwachung sowie das Ein- und Ausschalten des Brenners erfolgen ohne Einwirkung durch das Bedienungspersonal. Die Feuerungswärmeleistung der Brenner kann während des Betriebes selbsttätig geregelt oder von Hand gesteuert werden.
 
-2.3 Brenner als Baueinheit Brenner, die für sich als Einzelbrenner funktionsfähig sind und alle für den Betrieb erforderlichen Einrichtungen wie Ölzerstäubungs-, Luftmisch- und Regelteil, einschließlich Öldruckpumpe bei Öldruckzerstäubern, Verbrennungsluftgebläse sowie Feuerungsautomat, Flammenwächter, Zündeinrichtung und die erforderlichen Armaturen für Regelung und Sicherheitsabsperrung des Brenners umfassen.
+2.2.2 Teilautomatische Brenner
 
-2.4 Brennerentleerung Abhängig von Bauart und Anordnung kann es erforderlich sein, Ölbrennerlanzen selbsttätig zu entleeren. Dies kann z. B. erfolgen
+Dies sind Brenner, die sich von automatischen Brennern dadurch unterscheiden, dass die Inbetriebnahme der Brenner von Hand durch das Bedienungspersonal eingeleitet wird und dass nach einer betrieblichen Brennerabschaltung keine automatische Wiederinbetriebnahme erfolgt.
+
+2.3 Brenner als Baueinheit
+
+Brenner, die für sich als Einzelbrenner funktionsfähig sind und alle für den Betrieb erforderlichen Einrichtungen wie Ölzerstäubungs-, Luftmisch- und Regelteil, einschließlich Öldruckpumpe bei Öldruckzerstäubern, Verbrennungsluftgebläse sowie Feuerungsautomat, Flammenwächter, Zündeinrichtung und die erforderlichen Armaturen für Regelung und Sicherheitsabsperrung des Brenners umfassen.
+
+2.4 Brennerentleerung
+
+Abhängig von Bauart und Anordnung kann es erforderlich sein, Ölbrennerlanzen selbsttätig zu entleeren. Dies kann z. B. erfolgen
 
 2.4.1 durch Ausblasen des Brennstoffrestes hinter den Sicherheitsabsperreinrichtungen in den Feuerraum, z. B. durch Dampf oder Pressluft
 
 2.4.2 oder Absaugen des Brennstoffrestes hinter den Sicherheitsabsperreinrichtungen mit Hilfe einer Rücksaugeinrichtung.
 
-2.5 Sicherheitsabsperreinrichtung Einrichtung zur selbsttätigen Absperrung des Brennstoffstromes.
+2.5 Sicherheitsabsperreinrichtung
 
-2.6 Schnellschlussvorrichtung Sicherheitsabsperreinrichtung, die innerhalb einer Sekunde schließt.
+Einrichtung zur selbsttätigen Absperrung des Brennstoffstromes.
 
-2.7 Sicherheitszeit Die Sicherheitszeit beginnt beim Start des Brenners mit dem Eintritt des Brennstoffs in den Feuerraum und während des Betriebes mit dem Erlöschen der Flamme. Die Sicherheitszeit endet mit der Einleitung des Schließvorgangs der Schnellschlussvorrichtung.
+2.6 Schnellschlussvorrichtung
 
-2.8 Feuerungswärmeleistung Die Feuerungswärmeleistung ist die Wärmeleistung, die im Dampfkessel vom zugeführten Brennstoffmassenstrom freigesetzt wird.
+Sicherheitsabsperreinrichtung, die innerhalb einer Sekunde schließt.
 
-2.9 Maximale Feuerungswärmeleistung Die maximale Feuerungswärmeleistung ist die größte Feuerungswärmeleistung einschließlich der benötigten Regelreserve, mit der der Dampfkessel sicher betrieben werden kann.
+2.7 Sicherheitszeit
 
-2.10 Maximale Feuerungswärmeleistung des Brenners Maximale Feuerungswärmeleistung, mit der der Brenner betrieben werden darf.
+Die Sicherheitszeit beginnt beim Start des Brenners mit dem Eintritt des Brennstoffs in den Feuerraum und während des Betriebes mit dem Erlöschen der Flamme. Die Sicherheitszeit endet mit der Einleitung des Schließvorgangs der Schnellschlussvorrichtung.
 
-2.11 Startleistung Feuerungswärmeleistung des Hauptbrenners beim Anfahren.
+2.8 Feuerungswärmeleistung
 
-2.12 Flammenwächter Einrichtungen, die dem Steuergerät das Vorhandensein oder das Ausbleiben bzw. Abreißen der Flamme melden. Sie bestehen im allgemeinen aus Fühler (ggf. mit Verstärker) und Schaltgerät.
+Die Feuerungswärmeleistung ist die Wärmeleistung, die im Dampfkessel vom zugeführten Brennstoffmassenstrom freigesetzt wird.
+
+2.9 Maximale Feuerungswärmeleistung
+
+Die maximale Feuerungswärmeleistung ist die größte Feuerungswärmeleistung einschließlich der benötigten Regelreserve, mit der der Dampfkessel sicher betrieben werden kann.
+
+2.10 Maximale Feuerungswärmeleistung des Brenners
+
+Maximale Feuerungswärmeleistung, mit der der Brenner betrieben werden darf.
+
+2.11 Startleistung
+
+Feuerungswärmeleistung des Hauptbrenners beim Anfahren.
+
+2.12 Flammenwächter
+
+Einrichtungen, die dem Steuergerät das Vorhandensein oder das Ausbleiben bzw. Abreißen der Flamme melden. Sie bestehen im allgemeinen aus Fühler (ggf. mit Verstärker) und Schaltgerät.
 
 3. Ölfeuerungsanlagen
 
@@ -2856,7 +4594,15 @@ Die Muster folgender Zeugnisse und Bescheinigungen werden nach dieser Verordnung
 
 3.3.1 Es muss sichergestellt sein, dass die Sicherheitszeit für die Hauptflamme durch Einwirkung der Zündeinrichtung nicht verlängert wird.
 
-3.3.2 Die Geräte für die Flammenüberwachung müssen für alle Brennerbauarten beim Anlauf bzw. beim Erlöschen der Flamme in Betrieb die in nachfolgender Tafel genannten Sicherheitszeiten einhalten. Zulässige Sicherheitszeiten Öldurchsatz [kg/h]größte Sicherheitszeit [s]beim Anlaufim Betriebbis 301010über 3051
+3.3.2 Die Geräte für die Flammenüberwachung müssen für alle Brennerbauarten beim Anlauf bzw. beim Erlöschen der Flamme in Betrieb die in nachfolgender Tafel genannten Sicherheitszeiten einhalten.
+
+Zulässige Sicherheitszeiten
+
+| Öldurchsatz [kg/h] | größte Sicherheitszeit [s] |  |
+| --- | --- | --- |
+| beim Anlauf | im Betrieb |  |
+| bis 30 | 10 | 10 |
+| über 30 | 5 | 1 |
 
 3.3.3 Beim Zünden ist die Startleistung des Hauptbrenners so zu begrenzen, dass innerhalb der Sicherheitszeit beim Anlauf keine unzulässig hohen Druckstöße im Feuerraum auftreten können. Dies kann z. B. durch Begrenzen der beim Zünden eingebrachten Energiemenge erreicht werden.
 
@@ -2866,7 +4612,9 @@ Die Muster folgender Zeugnisse und Bescheinigungen werden nach dieser Verordnung
 
 3.4.2 Flammenwächter müssen sich während des Betriebes selbst überwachen. Die Selbstüberwachung muss nachgewiesen sein. Der Nachweis der selbstüberwachenden Ausführung gilt durch die Typprüfung nach DIN EN 50156 als erbracht. Bei Feuerungen mit nur einem Brenner kann auch durch besondere Maßnahmen für eine erhöhte Betriebssicherheit gesorgt sein (z. B. periodische Prüfung, doppelte Flammenwächter mit Valenzüberwachung, Prüfung in einem Zeitraum < 24 h gegen Vortäuschen einer Flamme beim Brennerstart). Die Flammenwächter müssen so angeordnet und ausgeführt sein, dass eine Überprüfung jederzeit leicht möglich ist. Sie müssen ohne Eingriff in die elektrische Steuerung auf ihre Wirksamkeit geprüft werden können. In der Betriebsanweisung ist anzugeben, auf welche Weise die Prüfung durchgeführt werden kann.
 
-3.5 Ein- und Abschaltfolge Bei der Inbetriebnahme der Feuerung und bei ihrer Außerbetriebnahme muss für die erforderlichen sicherheitstechnischen Funktionen die richtige Reihenfolge eingehalten werden. Bei Brennern, die nach einer Abschaltung ausgeblasen werden, muss die sichere Zündung des ausgeblasenen Brennstoffrestes sichergestellt sein. Nach einer Störabschaltung der Gesamtfeuerungsanlage ist das Ausblasen nach Durchlüftung der Feuerzüge in jedem Fall mit Unterstützung der Zündeinrichtung vorzunehmen.
+3.5 Ein- und Abschaltfolge
+
+Bei der Inbetriebnahme der Feuerung und bei ihrer Außerbetriebnahme muss für die erforderlichen sicherheitstechnischen Funktionen die richtige Reihenfolge eingehalten werden. Bei Brennern, die nach einer Abschaltung ausgeblasen werden, muss die sichere Zündung des ausgeblasenen Brennstoffrestes sichergestellt sein. Nach einer Störabschaltung der Gesamtfeuerungsanlage ist das Ausblasen nach Durchlüftung der Feuerzüge in jedem Fall mit Unterstützung der Zündeinrichtung vorzunehmen.
 
 3.6 Sicherheitsabsperreinrichtungen
 
@@ -2906,7 +4654,9 @@ Die Muster folgender Zeugnisse und Bescheinigungen werden nach dieser Verordnung
 
 3.6.6.10 die Zündeinrichtung wirksam ist;
 
-3.6.6.11 die erforderliche Mindest-Vorwärmung gegeben ist. Die Brenner dürfen, sobald die Ursachen nach den Abschnitten 3.6.6.1 bis 3.6.6.5 sowie 3.6.6.10 und 3.6.6.11 nicht mehr vorhanden sind, selbsttätig unter Einhaltung des Anlaufprogrammes wieder anlaufen, wenn dies für die Anlage zulässig ist. Bei Ursachen nach den Abschnitten 3.6.6.6 bis 3.6.6.9 darf ein Wiederanlaufen nur nach Entriegelung von Hand möglich sein. Treten bei Anlagen mit mehreren Brennern die unter den Abschnitten 3.6.6.1, 3.6.6.2, 3.6.6.3, 3.6.6.5 und 3.6.6.6 aufgeführten Ursachen nur an einem Brenner bzw. einer Brennergruppe auf, so genügt es, wenn die Brennstoffzufuhr zum jeweiligen Brenner bzw. zur Brennergruppe beim Anfahren nicht freigegeben und während des Betriebes unterbrochen wird. Dies gilt auch für Abschnitt 3.6.6.7, wenn gefährliches Austreten von Flammen und Rauchgasen nicht zu befürchten ist.
+3.6.6.11 die erforderliche Mindest-Vorwärmung gegeben ist.
+
+Die Brenner dürfen, sobald die Ursachen nach den Abschnitten 3.6.6.1 bis 3.6.6.5 sowie 3.6.6.10 und 3.6.6.11 nicht mehr vorhanden sind, selbsttätig unter Einhaltung des Anlaufprogrammes wieder anlaufen, wenn dies für die Anlage zulässig ist. Bei Ursachen nach den Abschnitten 3.6.6.6 bis 3.6.6.9 darf ein Wiederanlaufen nur nach Entriegelung von Hand möglich sein. Treten bei Anlagen mit mehreren Brennern die unter den Abschnitten 3.6.6.1, 3.6.6.2, 3.6.6.3, 3.6.6.5 und 3.6.6.6 aufgeführten Ursachen nur an einem Brenner bzw. einer Brennergruppe auf, so genügt es, wenn die Brennstoffzufuhr zum jeweiligen Brenner bzw. zur Brennergruppe beim Anfahren nicht freigegeben und während des Betriebes unterbrochen wird. Dies gilt auch für Abschnitt 3.6.6.7, wenn gefährliches Austreten von Flammen und Rauchgasen nicht zu befürchten ist.
 
 3.7 Ausrüstung in der Luftzufuhr
 
@@ -2948,7 +4698,9 @@ Die Muster folgender Zeugnisse und Bescheinigungen werden nach dieser Verordnung
 
 3.11.1 An geeigneten Stellen des Schiffsdampfkessels oder des Brenners müssen Schauöffnungen angebracht sein, durch welche die Zünd- und die Hauptflamme beobachtet werden können.
 
-4. Brenner-Einzelprüfung Die Brenner-Einzelprüfung wird wie folgt durchgeführt:
+4. Brenner-Einzelprüfung
+
+Die Brenner-Einzelprüfung wird wie folgt durchgeführt:
 
 4.1 Feststellen der geforderten Ausrüstungsteile.
 
@@ -2962,11 +4714,13 @@ Die Muster folgender Zeugnisse und Bescheinigungen werden nach dieser Verordnung
 
 4.6 Nachweis der Einhaltung der erforderlichen Durchlüftung der Rauchgaszüge und der Sicherheitszeiten.
 
-4.7 Nachweis der verbrennungstechnischen Kennwerte wie CO2-, eventuell O2-, CO-Volumengehalt, Rußzahl und Ölderivate bei kleinster, mittlerer und größter Leistung.
+4.7 Nachweis der verbrennungstechnischen Kennwerte wie CO₂-, eventuell O₂-, CO-Volumengehalt, Rußzahl und Ölderivate bei kleinster, mittlerer und größter Leistung.
 
 5. Ausrüstung für Ölfeuerungsanlagen an Schiffsdampfkesseln
 
-5.1 Handbedienbare Not-Absperreinrichtung der Brennstoffzufuhr Unmittelbar vor jedem Brenner, mindestens vor jeder Brennergruppe, muss eine handbedienbare Not-Absperreinrichtung angeordnet sein. Als handbedienbare Not-Absperreinrichtung gilt z. B.:
+5.1 Handbedienbare Not-Absperreinrichtung der Brennstoffzufuhr
+
+Unmittelbar vor jedem Brenner, mindestens vor jeder Brennergruppe, muss eine handbedienbare Not-Absperreinrichtung angeordnet sein. Als handbedienbare Not-Absperreinrichtung gilt z. B.:
 
 5.1.1 ein Absperrhahn,
 
@@ -2982,17 +4736,35 @@ Die Muster folgender Zeugnisse und Bescheinigungen werden nach dieser Verordnung
 
 5.2.3 Zusätzlich zu der Regeleinrichtung muss eine Warneinrichtung vorhanden sein, die bei einem Über- oder Unterschreiten der zulässigen Brennstofftemperatur einen Alarm (Dauersignal) auslöst. Auf eine Warneinrichtung für das Überschreiten der zulässigen Brennstofftemperatur kann verzichtet werden, wenn vom Heizmedium her eine unzulässige Erwärmung des Brennstoffes ausgeschlossen ist.
 
-5.3 Notbetrieb Ein Notbetrieb, bei dem Funktionen von sicherheitstechnischen Einrichtungen überbrückt werden können, ist nur unter folgenden Bedingungen statthaft:
+5.3 Notbetrieb
+
+Ein Notbetrieb, bei dem Funktionen von sicherheitstechnischen Einrichtungen überbrückt werden können, ist nur unter folgenden Bedingungen statthaft:
 
 5.3.1 Die Umstellung auf den Notbetrieb darf nur unter Verwendung eines Schlüsselschalters möglich sein.
 
 5.3.2 Für die Zeitdauer des Notbetriebes müssen die außer Betrieb befindlichen sicherheitstechnischen Funktionen durch ständige unmittelbare fachkundige Beaufsichtigung ersetzt werden.
 
-5.3.3 Bei Anlagen mit nur einem Brenner je Feuerraum müssen folgende sicherheitstechnischen Funktionen erhalten bleiben: a)die Flammenüberwachung,b)der erforderliche Begrenzer des Wasser- und des Dampfsystems durch Wasserstandbegrenzer,c)die Offenhaltung des Rauchgasweges.Davon abweichende Bedingungen sind im Einzelfall mit dem Sachverständigen festzulegen. die Flammenüberwachung, der erforderliche Begrenzer des Wasser- und des Dampfsystems durch Wasserstandbegrenzer, die Offenhaltung des Rauchgasweges.
+5.3.3 Bei Anlagen mit nur einem Brenner je Feuerraum müssen folgende sicherheitstechnischen Funktionen erhalten bleiben:
+
+a) die Flammenüberwachung,
+
+b) der erforderliche Begrenzer des Wasser- und des Dampfsystems durch Wasserstandbegrenzer,
+
+c) die Offenhaltung des Rauchgasweges.
+
+Davon abweichende Bedingungen sind im Einzelfall mit dem Sachverständigen festzulegen.
 
 5.3.4 An Anlagen mit mehreren überwachten Brennern in einem Feuerraum sind keine über Abschnitt 5.3.1 und 5.3.2 hinausgehenden Maßnahmen erforderlich, solange noch andere überwachte Brenner in Betrieb sind und stabile Verbrennungsverhältnisse vorhanden sind.
 
-1. Anforderungen nach Abschnitt 3.6.6.3 beim Ausfall der Verbrennungsluft Die Anforderungen beim Ausfall der Verbrennungsluft gelten als erfüllt, wenn das Verbrennungsluftgebläse wie folgt überwacht wird: Abfrage des Leistungsschalters und eines der nachfolgenden Kriterien:
+Anhang zu Kapitel 5
+
+Erläuterungen
+
+1. Anforderungen nach Abschnitt 3.6.6.3 beim Ausfall der Verbrennungsluft
+
+Die Anforderungen beim Ausfall der Verbrennungsluft gelten als erfüllt, wenn das Verbrennungsluftgebläse wie folgt überwacht wird:
+
+Abfrage des Leistungsschalters und eines der nachfolgenden Kriterien:
 
 1.1 Drehzahl des Verbrennungsluftgebläses,
 
@@ -3002,9 +4774,13 @@ Die Muster folgender Zeugnisse und Bescheinigungen werden nach dieser Verordnung
 
 1.4 Verbrennungsluftstrom, z. B. über ein Windfahnenrelais,
 
-1.5 Leistungsaufnahme des Gebläsemotors bei direktem Antrieb. Auf eine Abfrage des Leistungsschalters kann verzichtet werden, wenn eines der Kriterien nach Abschnitt 1.1 bis 1.5 fehlersicher nach DIN EN 50156 oder wenn zwei unterschiedliche Kriterien nach Abschnitt 1.1 bis 1.5 verarbeitet werden.
+1.5 Leistungsaufnahme des Gebläsemotors bei direktem Antrieb.
 
-2. Anforderungen nach Abschnitt 3.6.6.4 bei nicht hinreichend freiem Abgasweg oder beim Ausfall des Saugzuggebläses Die Anforderungen für den Rauchgasweg sind erfüllt, wenn die Überwachung der Klappenstellung fehlersicher nach DIN EN 50156 ausgeführt ist oder beim Anfahren der Brenner die Stellung der Klappen abgefragt wird und eine fehlersichere Feuerraumdrucküberwachung nach DIN EN 50156 ausgeführt ist. Die Überwachung des Ausfalls des Saugzuggebläses ist gewährleistet, wenn der Leistungsschalter und eines der nachfolgenden Kriterien abgefragt werden:
+Auf eine Abfrage des Leistungsschalters kann verzichtet werden, wenn eines der Kriterien nach Abschnitt 1.1 bis 1.5 fehlersicher nach DIN EN 50156 oder wenn zwei unterschiedliche Kriterien nach Abschnitt 1.1 bis 1.5 verarbeitet werden.
+
+2. Anforderungen nach Abschnitt 3.6.6.4 bei nicht hinreichend freiem Abgasweg oder beim Ausfall des Saugzuggebläses
+
+Die Anforderungen für den Rauchgasweg sind erfüllt, wenn die Überwachung der Klappenstellung fehlersicher nach DIN EN 50156 ausgeführt ist oder beim Anfahren der Brenner die Stellung der Klappen abgefragt wird und eine fehlersichere Feuerraumdrucküberwachung nach DIN EN 50156 ausgeführt ist. Die Überwachung des Ausfalls des Saugzuggebläses ist gewährleistet, wenn der Leistungsschalter und eines der nachfolgenden Kriterien abgefragt werden:
 
 2.1 Drehzahl des Saugzuggebläses,
 
@@ -3014,9 +4790,15 @@ Die Muster folgender Zeugnisse und Bescheinigungen werden nach dieser Verordnung
 
 2.4 Feuerraumdruck,
 
-2.5 Leistungsaufnahme des Gebläsemotors bei direktem Antrieb. Auf eine Abfrage des Leistungsschalters kann verzichtet werden, wenn eines der Kriterien nach Abschnitt 2.1 bis 2.5 fehlersicher nach DIN EN 50156 oder wenn zwei unterschiedliche Kriterien nach Abschnitt 2.1 bis 2.5 verarbeitet werden.
+2.5 Leistungsaufnahme des Gebläsemotors bei direktem Antrieb.
 
-1. Geltungsbereich Die nachfolgenden Anforderungen gelten für die Beschaffenheit des Speise- und Kesselwassers von Schiffsdampfkesseln und für das Kreislauf- und Ergänzungswasser von Heißwassererzeugern.
+Auf eine Abfrage des Leistungsschalters kann verzichtet werden, wenn eines der Kriterien nach Abschnitt 2.1 bis 2.5 fehlersicher nach DIN EN 50156 oder wenn zwei unterschiedliche Kriterien nach Abschnitt 2.1 bis 2.5 verarbeitet werden.
+
+Kapitel 6 Anforderungen an die Qualität von Speise- und Kesselwasser
+
+1. Geltungsbereich
+
+Die nachfolgenden Anforderungen gelten für die Beschaffenheit des Speise- und Kesselwassers von Schiffsdampfkesseln und für das Kreislauf- und Ergänzungswasser von Heißwassererzeugern.
 
 2. Begriffsbestimmungen
 
@@ -3046,45 +4828,154 @@ Die Muster folgender Zeugnisse und Bescheinigungen werden nach dieser Verordnung
 
 3.1 Anforderungen an Speise- und Kesselwasser müssen bestimmte Anforderungen erfüllen, um Dampferzeuger schadensfrei und sicher betreiben zu können. Diese Anforderungen werden in der Regel von den Einflussfaktoren Bauart, Betriebsüberdruck und Betriebsbedingungen des Dampferzeugers bestimmt. Unter Berücksichtigung dieser Faktoren sind in den Tafeln 1 bis 5b die Anforderungen an das Speise- und Kesselwasser festgelegt. Dabei wird unterschieden, ob für die Speisung des Dampferzeugers salzfreies, salzarmes oder salzhaltiges Speisewasser verwendet wird. Salzfreies Speisewasser ist erforderlich für den Betrieb von Durchlauf-Dampferzeugern und von Einspritzkühlern zur Dampftemperaturregelung (Tafel 1). Abweichungen sind zulässig bei Durchlauf-Dampferzeugern für die Erzeugung und Verwendung von Dampf mit hohem Wasseranteil, der Salzanreicherung oder -abscheidung weitgehend ausschließt, wie z. B. bei Dampfflutanlagen. Für Umlauf-Dampferzeuger mit > 68 bar zulässigem Betriebsüberdruck sollte die Anwendung salzfreien Speisewassers ebenfalls die Regel sein (Tafel 2 und 3). Salzarmes oder salzhaltiges Speisewasser kann bei Großwasserraum-Dampferzeugern sowie bei Umlauf-Dampferzeugern bis 87 bar zulässigen Betriebsüberdruck verwendet werden (Tafel 4, 5a und 5b). In allen Fällen gilt, dass Speise- und Kesselwasser klar, farblos und frei von suspendierten Stoffen sein sollen. Zur Verhinderung von Korrosion ist eine Konditionierung des Speise- und Kesselwassers notwendig. Sie kann bei Durchlauf-, Umlauf- und Großwasserraum-Dampferzeugern mit Alkalisierungsmitteln (alkalische Fahrweise), bei Durchlauf-Dampferzeugern alternativ auch mit Oxidationsmitteln (neutrale Fahrweise) oder mit Ammoniak und Sauerstoff (kombinierte Fahrweise) erfolgen. Die Anforderungen an Speise- und Kesselwasser gelten für den Dauerbetrieb mit den in den Tafeln 1, 2 und 4 angegebenen Grenzwerten für kurzzeitig zulässige Abweichungen bei Anfahrvorgängen.
 
-3.2 Anforderungen an das Speisewasser für Einspritzkühler zur Dampftemperaturregelung Das Einspritzwasser zur Dampftemperaturregelung soll die gleichen Reinheitsanforderungen wie das Speisewasser für Durchlaufkessel (Tafel 1) erfüllen. Wo Einspritzwasser dieser Qualität nicht verfügbar ist, beispielsweise in Anlagen, die nicht mit salzfreiem Zusatzspeisewasser betrieben werden, muss Dampfkondensat verwendet werden. Unter diesen Voraussetzungen nicht vermeidbare Salzablagerungen im Überhitzer sind durch Spülen zu entfernen.
+3.2 Anforderungen an das Speisewasser für Einspritzkühler zur Dampftemperaturregelung
+
+Das Einspritzwasser zur Dampftemperaturregelung soll die gleichen Reinheitsanforderungen wie das Speisewasser für Durchlaufkessel (Tafel 1) erfüllen. Wo Einspritzwasser dieser Qualität nicht verfügbar ist, beispielsweise in Anlagen, die nicht mit salzfreiem Zusatzspeisewasser betrieben werden, muss Dampfkondensat verwendet werden. Unter diesen Voraussetzungen nicht vermeidbare Salzablagerungen im Überhitzer sind durch Spülen zu entfernen.
 
 4. Anforderungen an die Wasserqualität von Heißwassererzeugern
 
-4.1 Anforderungen an das Kreislaufwasser Das Kreislaufwasser muss bestimmte Anforderungen erfüllen, um Heißwassererzeuger sicher betreiben zu können. Diese Anforderungen werden beeinflusst durch Bauart des Heißwassererzeugers, die Qualität des Füll- und Ergänzungswassers und die Betriebsbedingungen. Das Kreislaufwasser soll von Erdalkalien freigehalten werden (Richtwert < 0,02 mmol/l) und klar sowie frei von suspendierten Stoffen sein. Heißwassersysteme werden mit salzarmem oder salzhaltigem Kreislaufwasser betrieben. Langjährige Betriebserfahrungen haben gezeigt, dass die Betriebsweise mit salzarmem Wasser Vorteile bietet, da mögliche Probleme durch sauerstoffbedingte Korrosion verringert werden. Daher kann bei Betrieb mit salzarmem Kreislaufwasser die Konditionierung vereinfacht und auf den Einsatz von Sauerstoffbindemitteln verzichtet werden. Für das Kreislaufwasser gelten die in der Tafel 6 genannten Richtwerte.
+4.1 Anforderungen an das Kreislaufwasser
 
-4.2 Anforderungen an das Füll- und Ergänzungswasser Die Füll- und Ergänzungswasser sollen so aufbereitet sein, dass sie frei von Erdalkalien (Härte) sind. Dies ist ggf. durch geeignete Maßnahmen sicherzustellen.
+Das Kreislaufwasser muss bestimmte Anforderungen erfüllen, um Heißwassererzeuger sicher betreiben zu können. Diese Anforderungen werden beeinflusst durch Bauart des Heißwassererzeugers, die Qualität des Füll- und Ergänzungswassers und die Betriebsbedingungen. Das Kreislaufwasser soll von Erdalkalien freigehalten werden (Richtwert < 0,02 mmol/l) und klar sowie frei von suspendierten Stoffen sein. Heißwassersysteme werden mit salzarmem oder salzhaltigem Kreislaufwasser betrieben. Langjährige Betriebserfahrungen haben gezeigt, dass die Betriebsweise mit salzarmem Wasser Vorteile bietet, da mögliche Probleme durch sauerstoffbedingte Korrosion verringert werden. Daher kann bei Betrieb mit salzarmem Kreislaufwasser die Konditionierung vereinfacht und auf den Einsatz von Sauerstoffbindemitteln verzichtet werden. Für das Kreislaufwasser gelten die in der Tafel 6 genannten Richtwerte.
 
-5. Überwachung der Wasserqualität Die Einhaltung der in diesem Teil gestellten Anforderungen ist nach innerbetrieblicher Anweisung zu überwachen. Dies geschieht entweder kontinuierlich und registrierend oder diskontinuierlich (siehe Spalte „Überwachung“ in den Tafeln 1 bis 6). Diskontinuierliche Messungen sind in regelmäßigen Zeitabständen gemäß Betriebsanweisung durchzuführen. Die Ergebnisse sind schriftlich festzuhalten.
+4.2 Anforderungen an das Füll- und Ergänzungswasser
+
+Die Füll- und Ergänzungswasser sollen so aufbereitet sein, dass sie frei von Erdalkalien (Härte) sind. Dies ist ggf. durch geeignete Maßnahmen sicherzustellen.
+
+5. Überwachung der Wasserqualität
+
+Die Einhaltung der in diesem Teil gestellten Anforderungen ist nach innerbetrieblicher Anweisung zu überwachen. Dies geschieht entweder kontinuierlich und registrierend oder diskontinuierlich (siehe Spalte „Überwachung“ in den Tafeln 1 bis 6). Diskontinuierliche Messungen sind in regelmäßigen Zeitabständen gemäß Betriebsanweisung durchzuführen.
+
+Die Ergebnisse sind schriftlich festzuhalten.
 
 Tafel 1 Anforderungen an salzfreies Speisewasser für Durchlauf-Dampferzeuger
 
+|  | Einheit | Richtwert | Grenzwert für kurzzeitig zulässige Abweichungen | Überwachung | Bemerkungen |
+| --- | --- | --- | --- | --- | --- |
+| Konditionierung mit flüchtigen Alkalisierungsmitteln |  |  |  |  | Bei den Leitfähigkeitsgrenzwerten für kurzzeitig zulässige Abweichungen wird vorausgesetzt, dass die Leitfähigkeitserhöhung durch Kohlensäure verursacht wird. Nach kurzer Betriebszeit muss eine fallende Tendenz der Leitfähigkeitswerte eintreten. |
+| Leitfähigkeit bei 25 °C hinter starksaurem Kationenaustauscher | μS/cm | < 0,2 | < 5,0 | kontinuierlich, registrierend |  |
+| pH-Wert bei 25 °C | – | > 9,0 | > 6,5 | registrierend, ggf. über Hilfsgrößen |  |
+| Sauerstoff (O₂) | mg/l | < 0,10 | < 0,30 | diskontinuierlich |  |
+| Konditionierung mit Oxidationsmitteln |  |  |  |  |  |
+| Leitfähigkeit bei 25 °C ohne starksauren Kationenaustauscher | μS/cm | < 0,25 | < 1,0 | kontinuierlich, registrierend |  |
+| Leitfähigkeit bei 25 °C hinter starksaurem Kationenaustauscher | μS/cm | < 0,2 | < 1,0 | kontinuierlich, registrierend |  |
+| pH-Wert bei 25 °C | – | 7,0 bis 8,0 | > 6,5 | durch Messung beider Leitfähigkeiten erfüllt |  |
+| Sauerstoff (O₂) | mg/l | 0,05 bis 0,25 | > 0,05 bis < 0,50 | kontinuierlich, registrierend |  |
+| Konditionierung mit Ammoniak und Sauerstoff |  |  |  |  |  |
+| Leitfähigkeit bei 25 °C hinter starksaurem Kationenaustauscher | μS/cm | < 0,2 | < 1,0 | kontinuierlich, registrierend |  |
+| pH-Wert bei 25 °C | – | 8,0 bis 9,0 | > 6,5 | über direkt gemessene Leitfähigkeit |  |
+| Sauerstoff (O₂) | mg/l | 0,03 bis 0,15 | > 0,03 bis < 0,5 | kontinuierlich, registrierend |  |
+
 Tafel 2 Anforderungen an salzfreies Speisewasser für Umlauf- und Großwasserraum-Dampferzeuger
+
+|  | Einheit | Richtwert | Grenzwert für kurzzeitig zulässige Abweichungen | Überwachung | Bemerkungen |
+| --- | --- | --- | --- | --- | --- |
+| Leitfähigkeit bei 25 °C hinter starksaurem Kationenaustauscher | µS/cm | < 0,2 | < 5,0 | kontinuierlich, registrierend (nicht erforderlich bei Großwasserraum- kesseln) | siehe Bemerkungen in Tafel 1 |
+| pH-Wert bei 25 °C | – | > 9,0 | > 6,5 | registrierend, ggf. über Hilfsgrößen | Bis zur Abzweigung für das Einspritzwasser für Dampfkühler nur flüchtige Alkalisierungsmittel |
+| Sauerstoff (O₂) | mg/l | < 0,10 | < 0,30 | diskontinuierlich |  |
 
 Tafel 3 Anforderungen an das Kesselwasser von Umlauf- und Großwasserraum-Dampferzeugern bei salzfreiem Speisewasser
 
+|  | Einheit | Richtwert | Überwachung | Bemerkungen |
+| --- | --- | --- | --- | --- |
+| ≤ 68 bar: Leitfähigkeit bei 25 °C ohne starksaure Probenahme- Kationenaustauscher | µS/cm | < 50 | kontinuierlich | Bei kombinierter Anwendung fester und flüchtiger Alkalisierungsmittel, |
+| Leitfähigkeit bei 25 °C hinter starksaurem Probenahme- Kationenaustauscher | µS/cm | < 150 | diskontinuierlich |  |
+| pH-Wert bei 25 °C | – | 9,5 bis 10,5 | diskontinuierlich, ggf. über Hilfs- größen |  |
+| > 68 bar: Leitfähigkeit bei 25 °C hinter starksaurem Probenahme- Kationenaustauscher | µS/cm | < 50 | kontinuierlich |  |
+| pH-Wert bis 25 °C > 68 bis 136 bar > 136 bar | – – | 9,8 bis 10,2 9,3 bis 9,7 | diskontinuierlich, ggf. über Hilfs- größen |  |
+
 Tafel 4 Anforderungen an salzarmes und salzhaltiges Speisewasser für Umlauf- und Großwasserraum-Dampferzeuger
+
+|  | Zulässiger Betriebs- überdruck in bar | Einheit | Richtwert | Grenzwert für kurzzeitig zulässige Abweichungen | Überwachung | Bemerkungen |
+| --- | --- | --- | --- | --- | --- | --- |
+| pH-Wert bei 25 °C |  | – | > 9,0 | > 8,0 | diskontinuierlich, ggf. über Hilfsgrößen |  |
+| Summe Erdalkalien (Ca²⁺ + Mg²⁺) | ≤ 68 > 68 bis ≤ 87 | mmol/l mmol/l | < 0,010 < 0,005 | < 0,050 < 0,010 | diskontinuierlich diskontinuierlich |  |
+| Sauerstoff (O₂) |  | mg/l | < 0,02 | anfahrbedingte Über- schreitungen zulässig | diskontinuierlich, ggf. über Hilfsparameter | Durch thermische Entgasung, ggf. durch Sauer- stoffbindemittel sicherzustellen |
 
 Tafel 5a Anforderungen an das Kesselwasser für Großraum-Dampferzeuger bei salzarmem und bei salzhaltigem Speisewasser
 
+| Zulässiger Betriebs- überdruck in bar | Richtwert | Überwachung | Bemerkungen |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Leitfähigkeit bei 25 °C in µS/cm | pH-Wert bei 25 °C |  |  |  |  |
+| salzarmes Speise- wasser | salzhaltiges Speise- wasser |  |  |  |  |
+| ≤ 22 > 22 | < 8 000 < 4 000 | 10,5 bis 11,5 10,0 bis 11,0 | 10,5 bis 12,0 10,0 bis 11,8 | diskontinuierlich, ggf. über Hilfs- größen |  |
+
 Tafel 5b Anforderungen an das Kesselwasser für Umlauf-Dampferzeuger bei salzarmem und bei salzhaltigem Speisewasser
+
+| Zulässiger Betriebsüberdruck in bar | Richtwert | Überwachung |  |  |
+| --- | --- | --- | --- | --- |
+| Leitfähigkeit bei 25 °C in µS/cm | pH-Wert bei 25 °C |  |  |  |
+| > 22 > 44 > 68 | ≤ 22 ≤ 44 ≤ 68 ≤ 87 | < 8 000 < 4 000 < 2 000 < 300 | 10,5 bis 12,0 10,0 bis 11,8 10,0 bis 11,0 9,5 bis 10,5 | diskontinuierlich, ggf. über Hilfsgrößen |
 
 Tafel 6 Anforderungen an das Kreislaufwasser
 
-1. Allgemeines Der in Dampfkesselanlagen überwiegend verwendete Werkstoff ist Stahl. Er wird von Wasser und Dampf angegriffen. Unter geeigneten Bedingungen führt der Angriff jedoch zu einer mit dem Stahluntergrund verwachsenen Schutzschicht, die den weiteren Zutritt des Wassers oder Dampfes zur Stahloberfläche behindert und damit eine Selbsthemmung des Korrosionsvorganges bewirkt. Magnetit- bzw. Hämatitschutzschichten sowie vergleichbare Schutzschichten auf anderen metallischen Werkstoffen sind unerlässlich zur Vermeidung von Korrosion. Korrosionsprodukte verschlechtern die Beschaffenheit von Speise- oder Kesselwasser, weil sie Ablagerungen bilden. Ablagerungen können als Folge der Kristallisation gelöster Stoffe aus übersättigter Lösung oder durch Abscheidung suspendierter Stoffe entstehen. Unter Ablagerungen bestimmter Morphologie können im Wasser gelöste Elektrolyte in Abhängigkeit von der thermischen Belastung so weit aufkonzentriert werden, dass eine korrosive Schädigung des Rohrwerkstoffes erfolgt. Suspendierte Feststoffe sowie emulgierte oder gelöste organische Substanzen fördern, vor allem im alkalischen Bereich, die Schaumneigung von Kesselwasser und tragen zur Verunreinigung des Sattdampfes bei, die ihrerseits Ablagerungen bzw. Versalzungen in Überhitzern nach sich zieht. Organische Substanzen stellen Stoffgemische dar, die bezüglich ihrer Zusammensetzung und ihres Verhaltens unter den Betriebsbedingungen eines Dampfkessels nicht überschaubar sind. Sofern sie im Kessel zu sauren Zersetzungsprodukten aufgespalten werden, ist bei ungenügender Alkalisierung des Kesselwassers Korrosion im Dampferzeuger zu erwarten. Öl kann allein oder gemeinsam mit suspendierten Stoffen – z. B. Korrosionsprodukten, ungelösten Erdalkaliverbindungen – Abscheidungen bilden, die Schäden am Dampferzeuger begünstigen. Mit dem Dampf sind gasförmige Stoffe flüchtig. Außerdem sind im Wasser gelöste Stoffe zu einem gewissen Betrag in Dampf löslich. Die Löslichkeit ist druck- und temperaturabhängig. Im Sattdampf gelöste Stoffe können ebenfalls in Abhängigkeit von Druck und Temperatur im Überhitzer ausgeschieden werden und Ablagerungen bilden sowie in Gegenwart von Feuchtigkeit Korrosion verursachen. Bei Umlauf- und Großwasserraumkesseln verbleiben, vom dampflöslichen Anteil abgesehen, alle mit dem Speisewasser eingebrachten Stoffe im Kessel und reichern sich dort an. Zwischen Speisewasser- und Kesselwasserqualität besteht demnach eine direkte Beziehung. Die Stoffanreicherung im Kesselwasser (Eindickung) führt insbesondere beim Betrieb mit salzhaltigem Speisewasser zu hohen Konzentrationen, die jedoch über die Absalzung beeinflussbar sind. Die Inhaltsstoffe des Kesselwassers haben – unter gleichzeitiger Betrachtung des Überhitzers – Einfluss auf Korrosionsvorgänge und auf die Bildung von Ablagerungen. Da die Löslichkeit bestimmter Salze (Sulfate, Phosphate) mit steigender Temperatur abnimmt und damit Ausscheidungen aus übersättigter Lösung begünstigt werden, muss die Anreicherung von Salzen im Kesselwasser druckstufenabhängig in Grenzen gehalten werden. Für die Entfernung gelösten Sauerstoffes ist die thermische Druckentgasung des Speisewassers die Regel.
+|  | Einheit | salzarm | salzhaltig |  |
+| --- | --- | --- | --- | --- |
+| el. Leitfähigkeit bei 25 °C | μS/cm | ≤ 30 | > 30 – 100 | > 100 – 1 500 |
+| pH-Wert bei 25 °C | – | 9,0 – 10,0 | 9,0 – 10,5⁵ | 9,0 – 10,5 |
+| Sauerstoff (O₂) | mg/l | < 0,1 | < 0,05 | < 0,02 |
 
-2. Behandlung von Speise- und Kesselwasser Zur Verbesserung der Speise- und Kesselwasserqualität ist eine chemische Konditionierung erforderlich. Hierbei müssen Bedingungen eingehalten werden, unter denen Korrosion bereits in denjenigen Systemen weitgehend unterbunden wird, die dem Dampferzeuger vorgeschaltet sind. Die Konditionierung muss unter Beachtung der nachfolgenden Hinweise demnach so erfolgen, z. B. durch Chemikaliendosierung vor Niederdruckvorwärmern, dass der Gehalt an Korrosionsprodukten im Speisewasser vor Kesseleintritt so gering wie möglich ist. Bei allen in Frage kommenden Fahrweisen ist die Einhaltung des in den Tafeln angegebenen pH-Bereiches im Speise- bzw. Kesselwasser notwendig. Die obere Begrenzung des pH-Wertes kann zusätzlich durch Anlagenteile bestimmt werden, die außerhalb des Gültigkeitsbereiches dieses Kapitels liegen und die aus anderen metallischen Werkstoffen als Stahl, z. B. aus Kupfer- oder Aluminiumwerkstoffen, gefertigt sind.
+Anhang zu Kapitel 6
+
+Erläuterungen
+
+1. Allgemeines
+
+Der in Dampfkesselanlagen überwiegend verwendete Werkstoff ist Stahl. Er wird von Wasser und Dampf angegriffen. Unter geeigneten Bedingungen führt der Angriff jedoch zu einer mit dem Stahluntergrund verwachsenen Schutzschicht, die den weiteren Zutritt des Wassers oder Dampfes zur Stahloberfläche behindert und damit eine Selbsthemmung des Korrosionsvorganges bewirkt. Magnetit- bzw. Hämatitschutzschichten sowie vergleichbare Schutzschichten auf anderen metallischen Werkstoffen sind unerlässlich zur Vermeidung von Korrosion. Korrosionsprodukte verschlechtern die Beschaffenheit von Speise- oder Kesselwasser, weil sie Ablagerungen bilden.
+
+Ablagerungen können als Folge der Kristallisation gelöster Stoffe aus übersättigter Lösung oder durch Abscheidung suspendierter Stoffe entstehen.
+
+Unter Ablagerungen bestimmter Morphologie können im Wasser gelöste Elektrolyte in Abhängigkeit von der thermischen Belastung so weit aufkonzentriert werden, dass eine korrosive Schädigung des Rohrwerkstoffes erfolgt.
+
+Suspendierte Feststoffe sowie emulgierte oder gelöste organische Substanzen fördern, vor allem im alkalischen Bereich, die Schaumneigung von Kesselwasser und tragen zur Verunreinigung des Sattdampfes bei, die ihrerseits Ablagerungen bzw. Versalzungen in Überhitzern nach sich zieht.
+
+Organische Substanzen stellen Stoffgemische dar, die bezüglich ihrer Zusammensetzung und ihres Verhaltens unter den Betriebsbedingungen eines Dampfkessels nicht überschaubar sind. Sofern sie im Kessel zu sauren Zersetzungsprodukten aufgespalten werden, ist bei ungenügender Alkalisierung des Kesselwassers Korrosion im Dampferzeuger zu erwarten. Öl kann allein oder gemeinsam mit suspendierten Stoffen – z. B. Korrosionsprodukten, ungelösten Erdalkaliverbindungen – Abscheidungen bilden, die Schäden am Dampferzeuger begünstigen.
+
+Mit dem Dampf sind gasförmige Stoffe flüchtig. Außerdem sind im Wasser gelöste Stoffe zu einem gewissen Betrag in Dampf löslich. Die Löslichkeit ist druck- und temperaturabhängig. Im Sattdampf gelöste Stoffe können ebenfalls in Abhängigkeit von Druck und Temperatur im Überhitzer ausgeschieden werden und Ablagerungen bilden sowie in Gegenwart von Feuchtigkeit Korrosion verursachen.
+
+Bei Umlauf- und Großwasserraumkesseln verbleiben, vom dampflöslichen Anteil abgesehen, alle mit dem Speisewasser eingebrachten Stoffe im Kessel und reichern sich dort an. Zwischen Speisewasser- und Kesselwasserqualität besteht demnach eine direkte Beziehung. Die Stoffanreicherung im Kesselwasser (Eindickung) führt insbesondere beim Betrieb mit salzhaltigem Speisewasser zu hohen Konzentrationen, die jedoch über die Absalzung beeinflussbar sind. Die Inhaltsstoffe des Kesselwassers haben – unter gleichzeitiger Betrachtung des Überhitzers – Einfluss auf Korrosionsvorgänge und auf die Bildung von Ablagerungen. Da die Löslichkeit bestimmter Salze (Sulfate, Phosphate) mit steigender Temperatur abnimmt und damit Ausscheidungen aus übersättigter Lösung begünstigt werden, muss die Anreicherung von Salzen im Kesselwasser druckstufenabhängig in Grenzen gehalten werden.
+
+Für die Entfernung gelösten Sauerstoffes ist die thermische Druckentgasung des Speisewassers die Regel.
+
+2. Behandlung von Speise- und Kesselwasser
+
+Zur Verbesserung der Speise- und Kesselwasserqualität ist eine chemische Konditionierung erforderlich. Hierbei müssen Bedingungen eingehalten werden, unter denen Korrosion bereits in denjenigen Systemen weitgehend unterbunden wird, die dem Dampferzeuger vorgeschaltet sind. Die Konditionierung muss unter Beachtung der nachfolgenden Hinweise demnach so erfolgen, z. B. durch Chemikaliendosierung vor Niederdruckvorwärmern, dass der Gehalt an Korrosionsprodukten im Speisewasser vor Kesseleintritt so gering wie möglich ist.
+
+Bei allen in Frage kommenden Fahrweisen ist die Einhaltung des in den Tafeln angegebenen pH-Bereiches im Speise- bzw. Kesselwasser notwendig. Die obere Begrenzung des pH-Wertes kann zusätzlich durch Anlagenteile bestimmt werden, die außerhalb des Gültigkeitsbereiches dieses Kapitels liegen und die aus anderen metallischen Werkstoffen als Stahl, z. B. aus Kupfer- oder Aluminiumwerkstoffen, gefertigt sind.
 
 2.1 Konditionierung mit Alkalisierungsmitteln (alkalische Fahrweise)
 
-2.1.1 Betrieb mit salzfreiem Speisewasser Der pH-Wert im Speisewasser soll > 9 sein. Er darf bei Durchlaufkesseln nur mit flüchtigen Alkalisierungsmitteln, z. B. mit Ammoniak, eingestellt werden, die gleichzeitig eine Alkalisierung des Kondensates bewirken. Im Speisewasser von Umlaufkesseln ist ebenfalls ein pH-Wert > 9 einzustellen; der pH-Wert des Kesselwassers soll druckstufenabhängig bei 10,0 ± 0,2 bzw. 9,5 ± 0,2 liegen. Diese Bedingung ist durch Einstellung des pH-Wertes > 9 mit flüchtigen Alkalisierungsmitteln im Speisewasser jedoch nicht erreichbar, sondern sie kann nur durch zusätzliche Dosierung fester Alkalisierungsmittel – z. B. Natriumhydroxid, Trinatriumphosphat – in das Speisewasser hinter der Abnahme des Einspritzwassers für Dampfkühler oder in das Kesselwasser erfüllt werden. Die kombinierte Anwendung flüchtiger und fester Alkalisierungsmittel ist das empfohlene Konditionierungsverfahren für Speise- und Kesselwasser von Umlauf- und Großwasserraumkesseln. Wegen unvermeidbarer Anreicherungsvorgänge bei Großwasserraumkesseln kann bei Dosierung von Natrium- oder Kaliumhydroxid infolge hoher lokaler Laugekonzentration Spannungsrisskorrosion auftreten. Deshalb wird als festes Alkalisierungsmittel für Großwasserraumkessel Trinatriumphosphat empfohlen. Die pH-Wert-Grenzen können allein durch entsprechende Dosierung gehalten werden, ohne dass die Absalzrate beeinflusst wird. Die Anwendung fester Alkalisierungsmittel erlaubt erhöhte Leitfähigkeit des Kesselwassers. Bei Erhaltung extrem niedriger Kesselwasser-Leitfähigkeiten ist die Konditionierung ausschließlich mit flüchtigen Alkalisierungsmitteln möglich, obwohl die angegebenen pH-Werte im Kesselwasser dann nicht erreicht werden.
+2.1.1 Betrieb mit salzfreiem Speisewasser
 
-2.1.2 Betrieb mit salzhaltigem Speisewasser Der für das Speisewasser erforderliche pH-Wert > 9 muss, wenn er nicht bereits vom Zusatzwasser her vorgegeben ist, durch Dosierung von Alkalisierungsmitteln eingestellt werden. Im Allgemeinen sind hierzu feste Alkalisierungsmittel notwendig; sofern der Verwendungszweck des Dampfes es zulässt, werden im Hinblick auf eine Alkalisierung im Kondensatbereich zusätzlich flüchtige Alkalisierungsmittel, z. B. Ammoniak, empfohlen. Im Kesselwasser ist eine Mindestalkalität entsprechend einem pH-Wert 9,5 einzuhalten, die über die Speisewasser-Alkalität beeinflussbar ist. Andererseits darf zwecks Verhütung von Laugeanreicherung und Schutzschichtzerstörung sowie Unterdrückung des Kesselwasserschäumens ein maximaler pH-Wert nicht überschritten werden. Die zulässige Höchstgrenze ist umso niedriger anzusetzen, je höher der Betriebsüberdruck ist. Bewirkt das durch Zersetzung von Hydrogencarbonaten aus enthärtetem oder teilentsalztem Zusatzwasser entstehende Natriumhydroxid eine unzulässig hohe Kesselwasseralkalität, so ist die Einhaltung bzw. das Unterschreiten der oberen pH-Wert-Begrenzung durch Absetzen von Kesselwasser sicherzustellen. Durch lokal unvermeidbare Anreicherungsvorgänge in Großwasserraum-Dampferzeugern kann bei Verwendung salzarmen Speisewassers durch eine zu hohe Konzentration an Natriumhydroxid im Kesselwasser, bevorzugt im Einwalzbereich von Rauchrohren, alkaliinduzierte Spannungsrisskorrosion auftreten. Um dieser Gefahr entgegenzuwirken, ist die genannte Mindestkonzentration an Phosphat im Kesselwasser einzuhalten und der zulässige pH-Bereich eingeschränkt.
+Der pH-Wert im Speisewasser soll > 9 sein. Er darf bei Durchlaufkesseln nur mit flüchtigen Alkalisierungsmitteln, z. B. mit Ammoniak, eingestellt werden, die gleichzeitig eine Alkalisierung des Kondensates bewirken.
 
-2.2 Konditionierung mit Oxidationsmitteln (neutrale Fahrweise) Die Konditionierung mit Sauerstoff oder Wasserstoffperoxid ist bei Durchlaufkesseln in Verbindung mit dem für diese Kesselbauart erforderlichen salzfreien Speisewasser anwendbar. Die Dosierung von Oxidationsmitteln ermöglicht unter diesen Voraussetzungen den Verzicht auf eine Alkalisierung des Speisewassers. Der pH-Wert des Speisewassers soll > 6,5 sein. Diese Bedingung ist erfüllt, wenn die Leitfähigkeit des Speisewassers vor und hinter Probenahme-Kationenaustauscher gleich ist und derjenigen von salzfreiem Speisewasser entspricht. Die Dosierung des Oxidationsmittels muss so erfolgen, dass bei Sauerstoffkonzentrationen zwischen 0,050 und 0,25 mg/l die Korrosionsproduktkonzentration im Speisewasser vor Kesseleintritt das Minimum erreicht.
+Im Speisewasser von Umlaufkesseln ist ebenfalls ein pH-Wert > 9 einzustellen; der pH-Wert des Kesselwassers soll druckstufenabhängig bei 10,0 ± 0,2 bzw. 9,5 ± 0,2 liegen. Diese Bedingung ist durch Einstellung des pH-Wertes > 9 mit flüchtigen Alkalisierungsmitteln im Speisewasser jedoch nicht erreichbar, sondern sie kann nur durch zusätzliche Dosierung fester Alkalisierungsmittel – z. B. Natriumhydroxid, Trinatriumphosphat – in das Speisewasser hinter der Abnahme des Einspritzwassers für Dampfkühler oder in das Kesselwasser erfüllt werden. Die kombinierte Anwendung flüchtiger und fester Alkalisierungsmittel ist das empfohlene Konditionierungsverfahren für Speise- und Kesselwasser von Umlauf- und Großwasserraumkesseln. Wegen unvermeidbarer Anreicherungsvorgänge bei Großwasserraumkesseln kann bei Dosierung von Natrium- oder Kaliumhydroxid infolge hoher lokaler Laugekonzentration Spannungsrisskorrosion auftreten. Deshalb wird als festes Alkalisierungsmittel für Großwasserraumkessel Trinatriumphosphat empfohlen. Die pH-Wert-Grenzen können allein durch entsprechende Dosierung gehalten werden, ohne dass die Absalzrate beeinflusst wird. Die Anwendung fester Alkalisierungsmittel erlaubt erhöhte Leitfähigkeit des Kesselwassers. Bei Erhaltung extrem niedriger Kesselwasser-Leitfähigkeiten ist die Konditionierung ausschließlich mit flüchtigen Alkalisierungsmitteln möglich, obwohl die angegebenen pH-Werte im Kesselwasser dann nicht erreicht werden.
 
-2.3 Konditionierung mit Alkalisierungs- und Oxidationsmitteln (kombinierte Fahrweise) Die kombinierte Dosierung von Ammoniak und Sauerstoff als Konditionierungsmittel ist bei Durchlaufkesseln in Verbindung mit dem für diese Kesselbauart erforderlichen salzfreien Speisewasser anwendbar. Bei gleichwertigem Korrosionsschutz für Stahl wie bei alternativen Fahrweisen bietet die kombinierte Konditionierung verbesserten Korrosionsschutz für Kupferwerkstoffe in Anlagenteilen außerhalb des Dampferzeugers. Die Einstellung des pH-Wertes zwischen 8,0 und 9,0 im Speisewasser mit Ammoniak gewährleistet noch keinen hinreichenden Korrosionsschutz für Stahl. Deshalb wird die Sauerstoffkonzentration zwischen 0,03 und 0,15 mg/l so bemessen, dass die Korrosionsproduktkonzentration im Speisewasser vor Kesseleintritt das Minimum erreicht.
+2.1.2 Betrieb mit salzhaltigem Speisewasser
 
-1. Allgemeines Dieses Kapitel beschreibt die zusätzlichen Anforderungen an Ölschlammverbrennungsanlagen, die über die für Schiffsdampfkessel genannten Anforderungen der Kapitel 2 bis 6 hinaus gelten. Als Ölschlammverbrennungsanlagen an Schiffsdampfkesseln im Sinne dieses Kapitels gelten Anlagen, die zur Verbrennung von Ölschlamm dienen, der an Bord eines Seeschiffes anfällt. Sie gelten nicht für die Verbrennung von Klärschlamm und hausmüllartigen Abfällen. Nicht zur Verbrennung gelangen dürfen Brennstoffe oder deren Gemische, die einen Flammpunkt unter 60 °C aufweisen.
+Der für das Speisewasser erforderliche pH-Wert > 9 muss, wenn er nicht bereits vom Zusatzwasser her vorgegeben ist, durch Dosierung von Alkalisierungsmitteln eingestellt werden. Im Allgemeinen sind hierzu feste Alkalisierungsmittel notwendig; sofern der Verwendungszweck des Dampfes es zulässt, werden im Hinblick auf eine Alkalisierung im Kondensatbereich zusätzlich flüchtige Alkalisierungsmittel, z. B. Ammoniak, empfohlen.
+
+Im Kesselwasser ist eine Mindestalkalität entsprechend einem pH-Wert 9,5 einzuhalten, die über die Speisewasser-Alkalität beeinflussbar ist. Andererseits darf zwecks Verhütung von Laugeanreicherung und Schutzschichtzerstörung sowie Unterdrückung des Kesselwasserschäumens ein maximaler pH-Wert nicht überschritten werden. Die zulässige Höchstgrenze ist umso niedriger anzusetzen, je höher der Betriebsüberdruck ist. Bewirkt das durch Zersetzung von Hydrogencarbonaten aus enthärtetem oder teilentsalztem Zusatzwasser entstehende Natriumhydroxid eine unzulässig hohe Kesselwasseralkalität, so ist die Einhaltung bzw. das Unterschreiten der oberen pH-Wert-Begrenzung durch Absetzen von Kesselwasser sicherzustellen.
+
+Durch lokal unvermeidbare Anreicherungsvorgänge in Großwasserraum-Dampferzeugern kann bei Verwendung salzarmen Speisewassers durch eine zu hohe Konzentration an Natriumhydroxid im Kesselwasser, bevorzugt im Einwalzbereich von Rauchrohren, alkaliinduzierte Spannungsrisskorrosion auftreten. Um dieser Gefahr entgegenzuwirken, ist die genannte Mindestkonzentration an Phosphat im Kesselwasser einzuhalten und der zulässige pH-Bereich eingeschränkt.
+
+2.2 Konditionierung mit Oxidationsmitteln (neutrale Fahrweise)
+
+Die Konditionierung mit Sauerstoff oder Wasserstoffperoxid ist bei Durchlaufkesseln in Verbindung mit dem für diese Kesselbauart erforderlichen salzfreien Speisewasser anwendbar. Die Dosierung von Oxidationsmitteln ermöglicht unter diesen Voraussetzungen den Verzicht auf eine Alkalisierung des Speisewassers.
+
+Der pH-Wert des Speisewassers soll > 6,5 sein. Diese Bedingung ist erfüllt, wenn die Leitfähigkeit des Speisewassers vor und hinter Probenahme-Kationenaustauscher gleich ist und derjenigen von salzfreiem Speisewasser entspricht. Die Dosierung des Oxidationsmittels muss so erfolgen, dass bei Sauerstoffkonzentrationen zwischen 0,050 und 0,25 mg/l die Korrosionsproduktkonzentration im Speisewasser vor Kesseleintritt das Minimum erreicht.
+
+2.3 Konditionierung mit Alkalisierungs- und Oxidationsmitteln (kombinierte Fahrweise)
+
+Die kombinierte Dosierung von Ammoniak und Sauerstoff als Konditionierungsmittel ist bei Durchlaufkesseln in Verbindung mit dem für diese Kesselbauart erforderlichen salzfreien Speisewasser anwendbar. Bei gleichwertigem Korrosionsschutz für Stahl wie bei alternativen Fahrweisen bietet die kombinierte Konditionierung verbesserten Korrosionsschutz für Kupferwerkstoffe in Anlagenteilen außerhalb des Dampferzeugers.
+
+Die Einstellung des pH-Wertes zwischen 8,0 und 9,0 im Speisewasser mit Ammoniak gewährleistet noch keinen hinreichenden Korrosionsschutz für Stahl. Deshalb wird die Sauerstoffkonzentration zwischen 0,03 und 0,15 mg/l so bemessen, dass die Korrosionsproduktkonzentration im Speisewasser vor Kesseleintritt das Minimum erreicht.
+
+Kapitel 7 Ausrüstung von Ölschlammverbrennungsanlagen an Dampfkesselanlagen
+
+1. Allgemeines
+
+Dieses Kapitel beschreibt die zusätzlichen Anforderungen an Ölschlammverbrennungsanlagen, die über die für Schiffsdampfkessel genannten Anforderungen der Kapitel 2 bis 6 hinaus gelten. Als Ölschlammverbrennungsanlagen an Schiffsdampfkesseln im Sinne dieses Kapitels gelten Anlagen, die zur Verbrennung von Ölschlamm dienen, der an Bord eines Seeschiffes anfällt. Sie gelten nicht für die Verbrennung von Klärschlamm und hausmüllartigen Abfällen. Nicht zur Verbrennung gelangen dürfen Brennstoffe oder deren Gemische, die einen Flammpunkt unter 60 °C aufweisen.
 
 2. Begriffsbestimmung
 
@@ -3130,7 +5021,9 @@ Tafel 6 Anforderungen an das Kreislaufwasser
 
 4. Ölschlammaufbereitungsanlagen
 
-4.1 Allgemeines Der Ölschlamm muss so aufbereitet werden, dass er brennbar und pumpfähig wird. Hierzu müssen mindestens folgende Einrichtungen vorhanden sein:
+4.1 Allgemeines
+
+Der Ölschlamm muss so aufbereitet werden, dass er brennbar und pumpfähig wird. Hierzu müssen mindestens folgende Einrichtungen vorhanden sein:
 
 4.1.1 Ölschlammaufbereitungstank (Tank zum Mischen von Ölrückständen mit Brennstoff),
 
@@ -3150,7 +5043,9 @@ Tafel 6 Anforderungen an das Kreislaufwasser
 
 4.2.3 Zur eventuellen Verbesserung der Brennfähigkeit und des Heizwertes ist ein Brennstoffanschluss vorzusehen.
 
-4.3 Ölschlammvorwärmung Für die Ölschlammvorwärmung gilt Kapitel 5 Abschnitt 5.2 sinngemäß.
+4.3 Ölschlammvorwärmung
+
+Für die Ölschlammvorwärmung gilt Kapitel 5 Abschnitt 5.2 sinngemäß.
 
 4.4 Homogenisiereinrichtung
 
@@ -3158,9 +5053,13 @@ Tafel 6 Anforderungen an das Kreislaufwasser
 
 4.4.2 Diese Einrichtung darf erst nach ausreichender Entwässerung des Ölschlamms in Betrieb gesetzt werden.
 
-4.5 Wassergehaltsmesseinrichtung Eine Einrichtung zur kontinuierlichen Anzeige und Überwachung des Wassergehaltes im Ölschlamm ist vorzusehen.
+4.5 Wassergehaltsmesseinrichtung
 
-4.6 Ölschlammfilter In der Brennerversorgungsleitung ist ein Doppelfilter mit Differenzdruckanzeige vorzusehen.
+Eine Einrichtung zur kontinuierlichen Anzeige und Überwachung des Wassergehaltes im Ölschlamm ist vorzusehen.
+
+4.6 Ölschlammfilter
+
+In der Brennerversorgungsleitung ist ein Doppelfilter mit Differenzdruckanzeige vorzusehen.
 
 5. Ölbrenner
 
@@ -3168,11 +5067,19 @@ Tafel 6 Anforderungen an das Kreislaufwasser
 
 5.2 Der Ölbrenner muss geeignet sein, Ölschlamm sicher zu verbrennen. Hierzu ist der Ölbrenner einer Einzelprüfung durch den Sachverständigen zu unterziehen.
 
-5.3 Der Ölbrenner sollte für folgende Mindestdurchsätze ausgelegt sein: Leistung des Hauptantriebsmotors (kW)Mindestdurchsatz (l/h)> 3 000 – 6 000100> 6 000 – 10 000150> 10 000200
+5.3 Der Ölbrenner sollte für folgende Mindestdurchsätze ausgelegt sein:
+
+| Leistung des Hauptantriebsmotors (kW) | Mindestdurchsatz (l/h) |
+| --- | --- |
+| > 3 000 – 6 000 | 100 |
+| > 6 000 – 10 000 | 150 |
+| > 10 000 | 200 |
 
 6. Dampfkessel
 
-6.1 Kesselauslegung Der Dampfkessel muss für die Verbrennung von Ölschlamm geeignet sein. Hierfür sind insbesondere folgende Punkte zu beachten:
+6.1 Kesselauslegung
+
+Der Dampfkessel muss für die Verbrennung von Ölschlamm geeignet sein. Hierfür sind insbesondere folgende Punkte zu beachten:
 
 6.1.1 Der Feuerraum muss in Volumen und Länge ausreichend bemessen sein, um einwandfreien Ausbrand sicherzustellen.
 
@@ -3188,7 +5095,9 @@ Tafel 6 Anforderungen an das Kreislaufwasser
 
 6.2.2 Am Rauchgasabzug müssen eine Einrichtung zur Rauchgasbeobachtung sowie eine Temperaturanzeige vorhanden sein.
 
-7. Zusätzliche Anforderungen Über die in Kapitel 5 genannten Punkte hinaus gelten folgende Anforderungen:
+7. Zusätzliche Anforderungen
+
+Über die in Kapitel 5 genannten Punkte hinaus gelten folgende Anforderungen:
 
 7.1 Die selbsttätigen Sicherheitsabsperreinrichtungen sind so anzusteuern, dass sie die Ölschlammzufuhr zum Feuerraum beim Anfahren nicht freigeben und während des Betriebes unterbrechen:
 
@@ -3198,19 +5107,451 @@ Tafel 6 Anforderungen an das Kreislaufwasser
 
 7.1.3 bei Überschreiten einer anlagenbezogenen maximalen Rauchgastemperatur am Kesselende,
 
-7.1.4 bei Überschreiten eines anlagenbezogenen maximalen Feuerraumdruckes. Eine Abschaltverzögerung von maximal 5 s ist zulässig. Eine Wiederinbetriebnahme der Ölschlammverbrennung darf nur nach Eingreifen von Hand möglich sein. Bei Ursachen nach den Abschnitten 7.1.3 und 7.1.4 muss die gesamte Ölzufuhr zum Feuerraum unterbrochen und gegen selbsttätiges Wiederanlaufen verriegelt werden.
+7.1.4 bei Überschreiten eines anlagenbezogenen maximalen Feuerraumdruckes. Eine Abschaltverzögerung von maximal 5 s ist zulässig.
+
+Eine Wiederinbetriebnahme der Ölschlammverbrennung darf nur nach Eingreifen von Hand möglich sein.
+
+Bei Ursachen nach den Abschnitten 7.1.3 und 7.1.4 muss die gesamte Ölzufuhr zum Feuerraum unterbrochen und gegen selbsttätiges Wiederanlaufen verriegelt werden.
 
 7.2 Die Zuverlässigkeit der Einrichtungen gemäß der Abschnitte 7.1.1 bis 7.1.4 ist dem Sachverständigen nachzuweisen.
 
-### Anlage 2 — (zu § 9)
+Es wird auf folgende DIN ISO-Normen verwiesen: DIN ISO 1751, Ausgabe Dezember 2015: Schiffbau und Meerestechnik; Runde Schiffsfenster. DIN ISO 3903, Ausgabe Dezember 2015: Schiffbau und Meerestechnik; Rechteckige Schiffsfenster.
 
-### Anlage 3 — (zu § 13 Abs. 4a)
+Die Zulassung erfolgt nach den im Seeaufgabengesetz zugewiesenen Zuständigkeiten.
+
+Bei der Berechnung des Querschnitts ist eine Ansauggeschwindigkeit von 4 m/s zugrunde gelegt.
+
+Propellerwellen, die von Hand oder automatisch mit Fett geschmiert werden. Der Wirkungsgrad des Hauptgetriebes wird mit 0,97 angesetzt.
+
+Das Gerät muss den Vorgaben der europäischen Richtlinien über die Bereitstellung auf dem Markt und die Inbetriebnahme von Funkanlagen (z. B. Richtlinie 1999/5/EG und 2014/53/EU) entsprechen.
+
+Das Gerät muss den Vorgaben der europäischen Richtlinien über die Bereitstellung auf dem Markt und die Inbetriebnahme von Funkanlagen (z.B. Richtlinie 1999/5/EG und 2014/53/EU) entsprechen.
+
+Die Zulassung erfolgt nach den im Seeaufgabengesetz zugewiesenen Zuständigkeiten.
+
+Bereich 1: Auf dem Wetterdeck (Freiborddeck) und auf dem 1. Aufbaudeck bis zu einem Abstand von 25 % der Schiffslänge vom vorderen Lot.
+
+Bereich 2: Auf dem 1. Aufbaudeck (mindestens 1 800 mm über Bereich 1) und auf dem 2. Aufbaudeck bis zu einem Abstand von 25 % der Schiffslänge vom vorderen Lot.
+
+Reg.: Entsprechende Regel des Internationalen Freibord-Übereinkommens.
+
+Dazu gehören auch die Wandungen nicht absperrbarer Vorverdampfer.
+
+Umwälzpumpen, die saug- und druckseitig vom Dampfkessel und/oder Überhitzer absperrbar sind und die nicht betriebsmäßig, d. h. nicht zur Aufrechterhaltung des normalen Kesselbetriebes benötigt werden, sind nicht als Kesselteil (Kesselwandung), sondern als Teil der Dampfkesselanlage anzusehen.
+
+Hierunter werden auch Dampfstrahlpumpen (Injektoren) verstanden.
+
+In diesem Falle gilt die Rohrleitung als Teil des Dampferzeugers. Wasserdruckprüfungen müssen durchgeführt werden können.
+
+Das Jahr, in dem die erste Wasserdruckprüfung durchgeführt worden ist.
+
+Entsprechende Angaben sind vom Antragsteller zu machen.
+
+Hinsichtlich der Zu- und Abführungsleitungen ist die DIN EN 12952, Teil 3 oder die DIN EN 12953, Teil 10 zu beachten.
+
+Das Jahr, in dem die erste Wasserdruckprüfung durchgeführt worden ist.
+
+Diese Begriffsbestimmung setzt voraus, dass keine freien Basen, z. B. Natriumhydroxid, als Verunreinigung vorhanden sind.
+
+Falls Hydrazin zur Anwendung gelangt, sind die berufsgenossenschaftlichen Merkblätter „Hydrazin“ (ZH 1/127) und „Grundsätze für die Anerkennung von geschlossenen Umfüll- und Dosieranlagen für wässrige Lösungen von Hydrazin“ (ZH 1/109) zu beachten.
+
+Begriffsbestimmungen für salzfreies, salzarmes und salzhaltiges Speisewasser siehe Abschnitte 2.1, 2.2 und 2.3.
+
+Alternativ ist die Anwendung ausschließlich flüchtiger Alkalisierungsmittel möglich, wenn die Speisewasserrichtwerte nach Tafel 2 sowie eine Kesselwasserleitfähigkeit < 3 µS/cm hinter dem Kationenaustauscher eingehalten wird.
+
+Bei Großwasserraum-Dampferzeugern wird von Natrium- oder Kaliumhydroxid als festem Alkalisierungsmittel abgeraten und statt dessen Trinatriumphosphat empfohlen.
+
+Bei salzarmem Speisewasser ist eine Phosphatkonzentration von 7,5 bis 15 mg/l PO₄, in der Regel durch Trinariumphosphat, einzustellen. Wenn der Mindest-pH-Wert dadurch nicht erreicht wird, soll zusätzlich Natronlauge dosiert werden.
+
+Nur salzarmes Speisewasser zugelassen.
+
+Gemessen am Eintritt des Heißwassererzeugers.
+
+Sollen die Bestimmungen der Trinkwasserverordnung eingehalten werden, darf ein pH-Wert von 9,5 nicht überschritten werden. Die Verträglichkeit der Pumpen- und Armaturenwerkstoffe mit dem Kreislaufwasser ist zu beachten.
+
+Zur Einstellung des pH-Wertes ist bei Großwasserraumkesseln in erster Linie Trinatriumphosphat zu verwenden und Natronlauge nur dann einzusetzen, wenn der angestrebte pH-Wert mit Trinatriumphosphat nicht zu erreichen ist.
+
+Im Dauerbetrieb stellen sich normalerweise deutlich niedrigere Werte ein.
+
+Auslegung gemäß den Anforderungen „Meeresumwelt-Schutzmaßnahmen der BG Verkehr“. Zu beziehen bei der Dienststelle Schiffssicherheit, Brandstwiete 1, 20457 Hamburg.
+
+### Anlage 2 — (zu § 9) Schiffszeugnisse und -bescheinigungen, Schiffsbesichtigungen
+
+(Fundstelle: BGBl. I 1998, 3036 - 3039; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+A. Schiffszeugnisse und -bescheinigungen
+
+1. Ausstellung oder Verlängerung der Geltungsdauer
+
+Von der Bundesverkehrsverwaltung werden auf Antrag für Schiffe, die die Bundesflagge führen, die folgenden Schiffszeugnisse und Bescheinigungen, einzelne Bescheinigungen auch für Schiffe, die eine ausländische Flagge führen, ausgestellt oder in ihrer Geltungsdauer verlängert:
+
+| Zeugnisse/Bescheinigungen | ausstellende Stelle |  |
+| --- | --- | --- |
+| (I). Zeugnisse/Bescheinigungen im Rahmen von SOLAS |  |  |
+| (1.) | Sicherheitszeugnis für Fahrgastschiffe nach SOLAS Regel I/12 | BG Verkehr |
+| (2.) | Bau-Sicherheitszeugnis für Frachtschiffe nach SOLAS Regel I/12 | BG Verkehr |
+| (3.) | Ausrüstungs-Sicherheitszeugnis für Frachtschiffe nach SOLAS Regel I/12 | BG Verkehr |
+| (4.) | Funk-Sicherheitszeugnis für Frachtschiffe nach SOLAS Regel I/12 | BG Verkehr |
+| (5.) | Ausnahmezeugnis (SOLAS) nach SOLAS Regel I/12 | BG Verkehr |
+| (6.) | Bescheinigung nach SOLAS Regel II-2/19.4 | BG Verkehr |
+| (7.) | Dokument über die für einen sicheren Schiffsbetrieb erforderliche Mindestbesatzung nach SOLAS Regel V/14.2 | BG Verkehr |
+| (8.) | Genehmigung für Getreidetransporte nach SOLAS Regel VI/9 in Verbindung mit dem Internationalen Getreide-Code | BG Verkehr |
+| (9.) | Internationales Zeugnis über die Eignung zur Beförderung gefährlicher Chemikalien als Massengut (IBC) nach SOLAS Regel VII/10 in Verbindung mit I/12 | BG Verkehr |
+| (10.) | Internationales Zeugnis über die Eignung zur Beförderung verflüssigter Gase als Massengut (IGC) nach SOLAS Regel VII/13 in Verbindung mit Regel I/12 | BG Verkehr |
+| (11.) | (a) Dokument über die Erfüllung der einschlägigen Vorschriften (DOC) nach den SOLAS Regeln IX/4.1 und 4.2 (Internationales Schiffssicherheitsmanagement - ISM) | BG Verkehr |
+| (b) Vorläufiges Dokument über die Erfüllung der einschlägigen Vorschriften | BG Verkehr |  |
+| (12.) | (a) Zeugnis über die Organisation von Sicherheitsmaßnahmen (SMC) nach SOLAS Regel IX/4.3 in Verbindung mit Regel I/12 (ISM) | BG Verkehr |
+| (b) Vorläufiges Zeugnis über die Organisation von Sicherheitsmaßnahmen | BG Verkehr |  |
+| (13.) | (a) Sicherheitszeugnis für Hochgeschwindigkeitsfahrzeuge nach SOLAS Regel X/3 | BG Verkehr |
+| (b) Bescheinigung über die Erlaubnis zum Betrieb von Hochgeschwindigkeitsfahrzeugen nach Abschnitt 1.9 des Hochgeschwindigkeits(HSC)-Codes in Verbindung mit SOLAS Regel X/3 | BG Verkehr |  |
+| (13a.) | Internationales Zeugnis über die Gefahrenabwehr an Bord eines Schiffes nach Teil A Abschnitt 19.2 des ISPS-Codes | BSH |
+| (13b.) | Zeugnis für Polarschiffe nach SOLAS Regel XIV/3 in Verbindung mit dem Polar Code (Entschließung MSC385(94)) BG Verkehr |  |
+| (II). Zeugnisse/Bescheinigungen nach MARPOL 1973/78, soweit international in Kraft |  |  |
+| (14.) | Internationales Zeugnis über die Verhütung der Ölverschmutzung nach MARPOL Anlage I Regel 6 | BG Verkehr |
+| (14a.) | Internationales Ausnahmezeugnis für unbemannte Bargen ohne eigenen Antrieb (UNSP Bargen) in Bezug auf die Verhütung der Ölverschmutzung nach MARPOL Anlage I Regel 3 Absatz 7 BG Verkehr |  |
+| (15.) | Internationales Zeugnis über die Verhütung der Verschmutzung bei der Beförderung schädlicher flüssiger Stoffe als Massengut nach MARPOL Anlage II Regel 9 | BG Verkehr |
+| (15a.) | Bescheinigung über eine dreiseitige Vereinbarung nach MARPOL Anlage II Regel 6 Absatz 4 | BG Verkehr |
+| (16.) | Zeugnis über die Eignung zur Beförderung gefährlicher Chemikalien als Massengut nach MARPOL Anlage II Regel 11 in Verbindung mit Nummer 1.6.4 des in Nummer II.2 der Anlage zum Schiffssicherheitsgesetz genannten BCH-Codes | BG Verkehr |
+| (16a.) | Internationales Zeugnis über die Verhütung der Verschmutzung durch Abwasser nach MARPOL Anlage IV Regel 5 und 6 BG-Verkehr |  |
+| (16b.) | Internationales Ausnahmezeugnis für unbemannte Bargen ohne eigenen Antrieb (UNSP Bargen) in Bezug auf die Verhütung der Verschmutzung durch Abwasser nach MARPOL Anlage IV Regel 3 Absatz 2 BG-Verkehr |  |
+| (17.) | Internationales Zeugnis über die Verhütung der Luftverunreinigung durch Schiffe (IAPP-Zeugnis) nach MARPOL Anlage VI Regeln 6 und 8 | BG Verkehr |
+| (17a.) | Internationales Zeugnis über die Energieeffizienz (IEE-Zeugnis) nach MARPOL Anlage VI Regel 6 und 8 | BG Verkehr |
+| (17b.) | Internationales Ausnahmezeugnis für unbemannte Bargen ohne eigenen Antrieb (UNSP Bargen) in Bezug auf die Verhütung der Luftverunreinigung durch Schiffe nach MARPOL Anlage VI Regel 3 Absatz 4 BG Verkehr |  |
+| (18.) | Internationales Motorenzeugnis über die Verhütung der Luftverunreinigung (EIAPP-Zeugnis) nach Kapitel 2 der Technischen Vorschrift über die Kontrolle der Stickstoffoxid-Emissionen aus Schiffsdieselmotoren in Verbindung mit MARPOL Anlage VI Regel 13 | BG Verkehr |
+| (III). Zeugnisse nach dem Internationalen Freibord-Übereinkommen von 1966 |  |  |
+| (19.) | Internationales Freibordzeugnis nach den Artikeln 3 und 16 Abs. 1 des Übereinkommens | BG Verkehr |
+| (20.) | Internationales Freibord-Ausnahmezeugnis nach den Artikeln 3 und 16 Abs. 2 des Übereinkommens | BG Verkehr |
+| (IV). Bescheinigung nach dem Internationalen Schiffsvermessungs-Übereinkommen von 1969 |  |  |
+| (21.) | Internationaler Schiffsmeßbrief (1969) nach Artikel 7 des Übereinkommens | BSH |
+| (V). Bescheinigung nach der Richtlinie 97/70/EG des Rates vom 11. Dezember 1997 über eine harmonisierte Sicherheitsregelung für Fischereifahrzeuge von 24 Meter Länge und mehr (ABl. EG Nr. L 34 S. 1) |  |  |
+| (22.) | Konformitätszeugnis, Ausrüstungsverzeichnis und Ausnahmezeugnis nach Artikel 6 der Richtlinie | BG Verkehr, BSH |
+| (VI). Zeugnisse und Bescheinigungen nach der Richtlinie 2009/45/EG des Europäischen Parlaments und des Rates vom 6. Mai 2009 über Sicherheitsvorschriften und -normen für Fahrgastschiffe (ABl. L 161 vom 25.6..2009, S. 1) |  |  |
+| (23.) | a) Sicherheitszeugnis für Fahrgastschiffe nach Artikel 13 Absatz 1 und 2 der Richtlinie | BG Verkehr |
+| b) Sicherheitszeugnis und Erlaubnisschein für Hochgeschwindigkeitsfahrzeuge nach Artikel 13 Absatz 3 der Richtlinie | BG Verkehr |  |
+| c) Bau- und Ausrüstungszeugnis für Fahrzeuge mit dynamischem Auftrieb sowie Erlaubnisschein zum Betrieb von Fahrzeugen mit dynamischem Auftrieb nach Artikel 13 Absatz 3 der Richtlinie | BG Verkehr |  |
+| (VII). Sonstige Zeugnisse und Bescheinigungen |  |  |
+| (24.) | a) Schiffssicherheitszeugnis nach § 9 Abs. 3 | BG Verkehr |
+| b) Bescheinigung nach § 9 Abs. 5 | Generaldirektion Wasserstraßen und Schifffahrt |  |
+| c) (weggefallen) |  |  |
+| d) (weggefallen) |  |  |
+| (25.) | a) Bescheinigung der amtlichen Vermessung (Meßbrief) | BSH |
+| b) Meßbescheinigung (auf sechs Monate befristet) | BSH |  |
+| (26.) | (weggefallen) |  |
+| (27.) | Zeugnis über die Eignung zur Beförderung verflüssigter Gase als Massengut in Verbindung mit Nummer 1.6.4 des GC-Codes | BG Verkehr |
+| (27.) a) | Internationales Zeugnis über ein Bewuchsschutzsystem (IAFS-Zeugnis) nach aa) Artikel 6 der Verordnung (EG) Nr. 782/2003 des Europäischen Parlamentsund des Rates vom 14. April 2003 über das Verbot zinnorganischer Verbindungen auf Schiffen (ABl. L 115 vom 9.5.2003, S. 1), bb) Anlage 4 Regel 2 des AFS-Übereinkommens (BGBl. 2008 II S. 520) einschließlich Spezifikation des Bewuchsschutzsystems | BG Verkehr |
+| (27.) b) | Internationales Zeugnis über die Ballastwasser-Behandlung nach der Anlage Regel E-2 des Ballastwasser-Übereinkommens | BG Verkehr |
+| (28.) | Vorbehaltlich Nummer (22.) sonstige Zeugnisse und Bescheinigungen nach der Schiffssicherheitsverordnung in einer Fassung vor dem 1. Oktober 1998 sowie Verlängerungen von Zeugnissen und Bescheinigungen, die auf Grund von inzwischen außer Kraft getretenen Vorschriften erteilt wurden | BSH, BG Verkehr. |
+
+2. Harmonisiertes System der Besichtigung und Zeugniserteilung
+
+Abschnitt B Ziffer VII der Anlage zum Schiffssicherheitsgesetz wird auf Antrag auf das Schiffssicherheitszeugnis nach § 9 Abs. 3 entsprechend angewendet.
+
+3. Muster der Zeugnisse
+
+Die zuständige Behörde bestimmt mit Zustimmung des Bundesministeriums für Digitales und Verkehr die Muster der genannten Zeugnisse und sonstiger Bescheinigungen, soweit sie nicht anderweitig verbindlich festgelegt sind, und macht sie im Verkehrsblatt bekannt.
+
+4. Eintragungen
+
+4.1 Reicht bei einem Frachtschiff die Festigkeit des Schiffskörpers nur für einen begrenzten Fahrtbereich aus, so ist dies in einem mit dem Sicherheitszeugnis zu verbindenden Anhang einzutragen.
+
+4.2 Auflagen bei der Anwendung des § 7 oder § 9 werden in einen mit dem entsprechenden Zeugnis zu verbindenden Anhang eingetragen.
+
+4.3 Die einschlägigen Vorschriften über die Erteilung der Zeugnisse gelten entsprechend für Eintragungen in die Zeugnisse.
+
+5. Probefahrtbescheinigungen
+
+5.1 Probefahrt ist die durchgeführte Erprobung eines Schiffes auf See vor dessen erster Inbetriebnahme oder Wiederindienststellung nach einem Umbau oder Reparaturen.
+
+5.2 Die Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation bestimmt mit Zustimmung des Bundesministeriums für Digitales und Verkehr die Sicherheitsanforderungen für Probefahrten nach Nummer 5.1, soweit sie nicht anders verbindlich festgelegt sind, und macht sie im Verkehrsblatt bekannt.
+
+5.3 Der Eigentümer eines Schiffes, das die Bundesflagge führt, hat dafür zu sorgen, dass auf Probefahrten in den inneren deutschen Gewässern und im deutschen Küstenmeer oder von einem deutschen Hafen zu einem anderen deutschen Hafen eine gültige Probefahrtbescheinigung der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation unter Beachtung der Sicherheitsanforderungen für Seeschiffe auf Probefahrten (VkBl. 2021 S. 110) in der jeweiligen Fassung vorhanden ist.
+
+5.4 Dem Eigentümer eines Schiffes, das nicht die Bundesflagge führt, und in den inneren deutschen Gewässern und im deutschen Küstenmeer oder vor einem deutschen Hafen zu einem anderen Hafen eine Probefahrt durchführt, kann auf Antrag und bei Erfüllung der Sicherheitsanforderungen für Seeschiffe unter deutscher Flagge auf Probefahrten eine Probefahrtbescheinigung der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation ausgestellt werden.
+
+6. Ersatzausfertigung
+
+Ist ein Zeugnis oder eine Bescheinigung unbrauchbar geworden oder wird glaubhaft gemacht, daß sie verlorengegangen sind, stellt die zuständige Behörde eine Ersatzausfertigung aus, die als solche zu bezeichnen ist.
+
+7. Rückgabe von Bescheinigungen
+
+Der Eigentümer eines Schiffes hat ungültige oder verlorene und nach Neuausstellung wiedergefundene Schiffszeugnisse und -bescheinigungen unverzüglich an die Ausstellungsbehörde zurückzugeben.
+
+8. Versicherung an Eides Statt
+
+Die zuständige Behörde ist befugt, für die Glaubhaftmachung von Angaben zum Zeugnis oder zur Bescheinigung oder zu deren Verlust eine Versicherung an Eides Statt zu verlangen und abzunehmen.
+
+B. Zur Zeugniserteilung für Schiffe, die die Bundesflagge führen, erforderliche Besichtigungen von Schiffen (zu § 9 Abs. 2)
+
+1. Zuständige Behörde
+
+1.1 Die für Besichtigungen von Schiffen zuständige Verwaltungsbehörde ist die Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation.
+
+1.2 Die für die Überprüfung (Prüfung vor Verwendung an Bord und Erstbesichtigung, Wiederholungsprüfungen, Stichprüfungen) zulassungs- oder genehmigungspflichtiger Navigations- und Funkausrüstung auf Schiffen zuständige Verwaltungsbehörde ist vorbehaltlich des § 7 Abs. 2 dieser Verordnung das Bundesamt für Seeschiffahrt und Hydrographie.
+
+1.3 Für die Aufgaben, die der Bundesrepublik Deutschland nach Maßgabe der Richtlinie 2009/15/EG und Verordnung (EG) Nr.391/2009 obliegen, ist das Bundesministerium für Digitales und Verkehr zuständig, soweit in Nummer 3.2 nichts anderes bestimmt ist.
+
+1.4 (weggefallen)
+
+2. Harmonisiertes System
+
+Soweit Zeugnisse nach dem Harmonisierten System auszustellen sind, sind die Vorschriften für dieses System auch auf die hierfür erforderlichen Besichtigungen anzuwenden.
+
+3. Anerkannte Klassifikationsgesellschaften
+
+3.1 Der Antragsteller kann eine anerkannte Klassifikationsgesellschaft, mit der ein Auftragsverhältnis im Sinne des Artikels 5 Absatz 2 der Richtlinie 2009/15/EG begründet worden ist, mit der Durchführung der Besichtigungen beauftragen, die für die Erteilung der in Abschnitt A. Nr. 1. (1) bis (5), (9) und (10), (13), (14) bis (20), (22), (26) und (27)a) dieser Anlage genannten Zeugnisse erforderlich sind. Anerkannte Klassifikationsgesellschaften sind die anerkannten Organisationen im Sinne des Artikels 2 Buchstabe g der Richtlinie 2009/15/EG. Soweit für die Erteilung der in Satz 1 genannten Zeugnisse erforderlich, können sich die Besichtigungen auch auf Ausrüstungsgegenstände erstrecken, die keiner besonderen Zulassung unterliegen. Die anerkannte Klassifikationsgesellschaft führt die genannten Besichtigungen eigenständig und in eigener Verantwortung durch.
+
+3.2 Für das Auftragsverhältnis mit einer anerkannten Klassifikationsgesellschaft gilt Folgendes:
+
+a) Die Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation und das Bundesamt für Seeschifffahrt und Hydrographie schließen jeweils für ihren Zuständigkeitsbereich nach Maßgabe der §§ 1, 5 und 6 des Seeaufgabengesetzes in Verbindung mit Abschnitt A dieser Anlage mit der anerkannten Klassifikationsgesellschaft eine schriftliche Vereinbarung, die die Aufgabenwahrnehmung im Rahmen des Auftragsverhältnisses regelt. Diese Vereinbarung unterliegt deutschem Recht. Die Vereinbarung kann zusätzlich in englischer Sprache geschlossen werden; die Fassung in deutscher Sprache ist maßgebend.
+
+b) Die Wahrnehmung der von der anerkannten Klassifikationsgesellschaft im Rahmen des Auftragsverhältnisses übernommenen Aufgaben wird regelmäßig, mindestens alle zwei Jahre, von der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation oder dem Bundesamt für Seeschifffahrt und Hydrographie überwacht. Für die der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation dadurch entstehenden Kosten gilt § 6 Abs. 5 Satz 1 des Seeaufgabengesetzes.
+
+c) Die Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation kann sich jederzeit - auch ohne vorherige Anmeldung - vergewissern, daß die anerkannte Klassifikationsgesellschaft die im Anhang I der Verordnung (EG) Nr. 391/2009 vorgeschriebenen Anforderungen erfüllt.
+
+d) Die nach § 1 Nr. 12 des Seeaufgabengesetzes und insbesondere für eine Schiffsbestandsdatei erforderlichen Schiffsdaten sowie die in Artikel 10 Absatz 4 der Verordnung (EG) Nr. 391/2009 genannten sachdienlichen Angaben über den Klassenwechsel oder die Ausklassifizierung von Schiffen sind dem nach § 5 Abs. 1 Nr. 4a des Seeaufgabengesetzes zuständigen Bundesamt für Seeschiffahrt und Hydrographie zu übermitteln.
+
+e) Die anerkannte Klassifikationsgesellschaft muß als Sicherheitsvoraussetzung für die Schiffsbesichtigungen nach diesem Abschnitt im Gebiet der Bundesrepublik Deutschland eine örtliche Vertretung unterhalten.
+
+f) Geschäftliche Verbindungen zu einem Schiffseigner im Sinne von Abschnitt A Nr. 6 des Anhangs der Richtlinie sind nicht die mit der privatrechtlichen Tätigkeit der Klassifikationsgesellschaft im Rahmen der Klassifikation von Schiffen normalerweise verbundenen Rechtsbeziehungen.
+
+3.3 Die Begründung eines Auftragsverhältnisses im Sinne des Artikels 5 Absatz 2 der Richtlinie 2009/15/EG mit Klassifikationsgesellschaften, die ihre Niederlassung im Sinne des Artikels 2 Buchstabe j der Verordnung (EG) Nr. 391/2009 nicht im Gebiet der Mitgliedstaaten der Europäischen Union haben, bedarf der Zustimmung des Bundesministeriums für Digitales und Verkehr. Die Zustimmung kann davon abhängig gemacht werden, daß der Staat, in dem die Gesellschaft ihre Niederlassung hat, auf der Grundlage der Gegenseitigkeit auch die in der Europäischen Union niedergelassenen anerkannten Klassifikationsgesellschaften anerkennt und deren Tätigkeit ohne Diskriminierung zuläßt.
+
+3.4 Die anerkannte Klassifikationsgesellschaft hat die Schiffsbesichtigungen nach diesem Abschnitt gemäß den in den internationalen Übereinkommen und dieser Verordnung sowie unter Beachtung der Richtlinie für den Bau und die Ausrüstung von Schiffsdampfkesselanlagen auf Seeschiffen unter deutscher Flagge (VkBl. 2002 S. 313, Anlagenband B 8129) in der jeweiligen Fassung sowie der zur Auslegung dieser Vorschriften im Verkehrsblatt oder durch Rundschreiben gegenüber der Klassifikationsgesellschaft bekanntgemachten einschlägigen Richtlinien der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation durchzuführen.
+
+3.5 Für die Erteilung der in Nummer 3.1 genannten Zeugnisse durch die Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation gilt der Nachweis, daß die hierfür festgelegten Besichtigungsanforderungen erfüllt sind, als erbracht, wenn die anerkannte Klassifikationsgesellschaft die Besichtigung nach Maßgabe dieser Verordnung durchgeführt hat und der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation bestätigt, daß die Anforderungen erfüllt werden.
+
+3.6 Hat die Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation triftige Gründe für die Annahme, daß die Besichtigungen von einer anerkannten Klassifikationsgesellschaft nicht den Vorschriften entsprechend durchgeführt werden, so kann sie für die Erteilung der in Nummer 3.1 genannten Zeugnisse weitere Nachweise für die Erfüllung der entsprechenden Besichtigungsanforderungen verlangen und eigene Besichtigungen durchführen.
+
+3.7 Das Bundesministerium für Digitales und Verkehr kann aus Gründen einer ernsthaften Gefährdung von Sicherheit und Umwelt vorläufig anordnen, dass Besichtigungsergebnisse einer anerkannten Klassifikationsgesellschaft nicht der Erteilung der in Nummer 3.1 genannten Zeugnisse zugrunde gelegt werden können. Die Entscheidung wird der zuständigen Behörde, der betroffenen Klassifikationsgesellschaft, der Europäischen Kommission und den übrigen Mitgliedstaaten, sowie den betroffenen Schiffseigentümern mitgeteilt. Im Falle der Entziehung der Anerkennung durch die Kommission nach Artikel 7 der Verordnung (EG) Nr. 391/2009 gilt das Auftragsverhältnis mit dem Tage, an dem die Entziehung wirksam ist, als beendet.
+
+3.8 Beantragt der Antragsteller Besichtigungen unmittelbar durch die Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation, so werden diese unbeschadet der Richtlinie 2009/15/EG im Rahmen des deutschen Rechts und insbesondere des § 6 Abs. 1 des Seeaufgabengesetzes durchgeführt.
+
+4. Besichtigungen nach Anlage 4 des AFS-Übereinkommens
+
+a) Ein Bewuchsschutzsystem, das bei einer Besichtigung nach Anlage 4 Regel 1 des AFS-Übereinkommens überprüft wird und ein Biozid-Produkt im Sinne der Verordnung (EU) Nr. 528/2012 des Europäischen Parlaments und des Rates vom 22. Mai 2012 über die Bereitstellung auf dem Markt und die Verwendung von Biozidprodukten (ABl. L 167 vom 27.6.2012, S. 1) ist, entspricht dem Übereinkommen, wenn es nach Maßgabe des Artikels 17 Absatz 1 der Verordnung (EU) Nr. 528/2012 oder nach § 28 Absatz 8 bis 10 des Chemikaliengesetzes ordnungsgemäß auf dem Markt bereitgestellt oder verwendet wird. Darüber hat sich die Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation zu vergewissern. Zur Beschleunigung des Verfahrens kann der Antragsteller, um die Voraussetzungen in Satz 1 zu belegen, eines der folgenden Dokumente in Kopie vorlegen:
+
+aa) Bescheid der zuständigen Behörde über eine
+
+– Zulassung im Sinne von Artikel 17 Absatz 1 der Verordnung (EU) Nr. 528/2012,
+
+– Erteilung der Registriernummer nach § 3 Absatz 2 Satz 4 der Biozid- Meldeverordnung vom 14. Juni 2011 (BGBl. I S. 1085) in der jeweils geltenden Fassung,
+
+bb) Auszug aus dem Elektronischen Verzeichnis
+
+– nach Artikel 67 Absatz 2 der Verordnung (EU) Nr. 528/2012 oder
+
+– nach § 4 der Biozid-Meldeverordnung mit den zur Identifizierung des Bewuchsschutzsystems erforderlichen Angaben.
+
+b) Unterliegt ein Bewuchsschutzsystem nicht den in Satz 1 genannten Vorschriften, wird es durch die Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation oder durch die von ihr beauftragte Stelle nach Maßgabe der Richtlinien für die Besichtigungen von Bewuchsschutzsystemen an Schiffen und für die Erteilung von Zeugnissen über solche Besichtigungen (VkBl. 2007 S. 657) überprüft. Dabei sind Bescheinigungen anerkannter Klassifikationsgesellschaften über das Nichtvorhandensein zinnorganischer Verbindungen (TBT-frei-Bescheinigung) sowie über das Nichtvorhandensein von Cybutryn anzuerkennen.
+
+5. Anerkennung bei ausländischen Bescheinigungen
+
+Die zuständige Behörde erkennt im Einzelfall oder allgemein eine von der zuständigen Behörde eines anderen Mitgliedstaates der Europäischen Union bescheinigte Prüfung, Untersuchung oder Erprobung an, soweit nachweislich gleichwertige Anforderungen erfüllt sind. Sie kann eine solche Anerkennung vornehmen, wenn es sich um Bescheinigungen eines sonstigen Staates handelt. Die Anforderungen sind gleichwertig, wenn das geforderte Schutzniveau im Hinblick auf die Eignung für den Schiffsbetrieb und die sichere Funktion an Bord sowie die Gesundheit gleichermaßen dauerhaft erreicht wird.
+
+### Anlage 3 — (zu § 13 Abs. 4a) Befähigungsnachweise für den mobilen Seefunkdienst und den mobilen Seefunkdienst über Satelliten
+
+Fundstelle: BGBl. I 2001, 2281 - 2284; bzgl. der einzelnen Änderungen vgl. Fußnote
+
+A. Arten der Befähigungsnachweise, Erwerb, Gültigkeitsdauer, Umtausch
+
+1. Arten der Befähigungsnachweise
+
+1.1 Von der Bundesverkehrsverwaltung werden folgende Funkzeugnisse sowie Gültigkeits- und Anerkennungsvermerke (Befähigungsnachweise) ausgestellt oder in ihrer Geltungsdauer verlängert:
+
+a) für die Ausübung des Seefunkdienstes bei Seefunkstellen auf Schiffen, die am Weltweiten Seenot- und Sicherheitsfunksystem (Global Maritime Distress and Safety System (GMDSS)) teilnehmen,
+
+aa) Allgemeines Betriebszeugnis für Funker (General Operator's Certificate (GOC)),
+
+bb) Beschränkt Gültiges Betriebszeugnis für Funker (Restricted Operator's Certificate (ROC)),
+
+cc) UKW-Betriebszeugnis für Funker (UBZ);
+
+b) für die Ausübung des Seefunkdienstes bei Seefunkstellen auf Schiffen, die nicht dem Kapitel IV des SOLAS-Übereinkommens unterliegen und die am Weltweiten Seenot- und Sicherheitsfunksystem (Global Maritime Distress and Safety System (GMDSS)) teilnehmen,
+
+aa) Allgemeines Funkbetriebszeugnis (Long Range Certificate (LRC)),
+
+bb) Beschränkt Gültiges Funkbetriebszeugnis (Short Range Certificate (SRC));
+
+c) Anerkennungsvermerk für Inhaber von Funkzeugnissen ausländischer Verwaltungen;
+
+d) Gültigkeitsvermerk zu Seefunkzeugnissen gemäß dem STCW-Übereinkommen.
+
+1.2 (weggefallen)
+
+2. Befähigung zur Ausübung des Seefunkdienstes
+
+2.1 Nach der Art der zu bedienenden Seefunkstelle richtet sich, welcher der in Nummer 1 aufgeführten Befähigungsnachweise für die Ausübung des Seefunkdienstes bei dieser Seefunkstelle ausreicht.
+
+2.2 Das Allgemeine Betriebszeugnis für Funker (GOC) berechtigt zur uneingeschränkten Ausübung des Seefunkdienstes bei Sprech-Seefunkstellen, Schiffs-Erdfunkstellen sowie allen Funkeinrichtungen des GMDSS.
+
+2.3 Das Beschränkt Gültige Betriebszeugnis für Funker (ROC) berechtigt zur Ausübung des Seefunkdienstes bei Sprech-Seefunkstellen für UKW und Funkeinrichtungen des GMDSS für UKW.
+
+2.4 Das UKW-Betriebszeugnis für Funker (UBZ) berechtigt zur Ausübung des Seefunkdienstes bei Sprech-Seefunkstellen für UKW und Funkeinrichtungen des GMDSS für UKW in den deutschen Seegebieten.
+
+2.5 Das Allgemeine Funkbetriebszeugnis (LRC) berechtigt zur uneingeschränkten Ausübung des Seefunkdienstes bei Sprech-Seefunkstellen, Schiffs-Erdfunkstellen und Funkeinrichtungen des GMDSS auf Sportfahrzeugen sowie auf Schiffen, für die dies in einer Rechtsnorm oder in einer Richtlinie im Sinne von § 6 vorgesehen ist.
+
+2.6 Das Beschränkt Gültige Funkbetriebszeugnis (SRC) berechtigt zur Ausübung des Seefunkdienstes bei Sprech-Seefunkstellen für UKW und Funkeinrichtungen des GMDSS für UKW auf Sportfahrzeugen sowie auf Schiffen, für die dies in einer Rechtsnorm oder in einer Richtlinie im Sinne von § 6 vorgesehen ist.
+
+2.7 Für das Bedienen von Satelliten-Seenotfunkbaken (Sat-EPIRB), Radartranspondern für Suche und Rettung, Satelliten-Funkanlagen, die ausschließlich der allgemeinen Kommunikation dienen, sowie Funkempfangseinrichtungen für den ausschließlichen Empfang seefahrtsbezogener Informationen ist der Besitz eines Seefunkzeugnisses nicht erforderlich.
+
+3. Voraussetzungen für den Erwerb eines Seefunkzeugnisses
+
+3.1 Der Bewerber erhält ein Seefunkzeugnis, wenn er hierfür das erforderliche Alter erreicht hat und die Anforderungen hinsichtlich Ausbildung und Befähigungsbewertung erfüllt. Das Alterserfordernis ist erfüllt
+
+a) bei Seefunkzeugnissen nach Nummer 1.1 Buchstabe b Doppelbuchstabe bb, wenn er das 15. Lebensjahr vollendet hat,
+
+b) bei Seefunkzeugnissen nach Nummer 1.1 Buchstabe a Doppelbuchstabe aa bis cc und Buchstabe b Doppelbuchstabe aa, wenn er das 18. Lebensjahr vollendet hat.
+
+3.2 Der Bewerber um ein Seefunkzeugnis erfüllt die Anforderungen hinsichtlich Ausbildung und Befähigungsbewertung
+
+a) bei Seefunkzeugnissen nach Nummer 1.1 Buchstabe a, wenn die Voraussetzungen und Prüfungsanforderungen nach § 2 des Seeaufgabengesetzes in der Fassung der Bekanntmachung vom 18. September 1998 (BGBl. I S. 2986) in der jeweils geltenden Fassung und nach dieser Anlage erfüllt sind,
+
+b) bei Seefunkzeugnissen nach Nummer 1.1 Buchstabe b, wenn die Voraussetzungen und Prüfungsanforderungen nach dieser Anlage erfüllt sind.
+
+4. Gültigkeitsdauer der Befähigungsnachweise
+
+4.1 Seefunkzeugnisse nach Nummer 1.1 Buchstabe a werden unbefristet erteilt. Mit Erteilung des Seefunkzeugnisses wird die Befähigung zur Ausübung des Seefunkdienstes durch einen Gültigkeitsvermerk zum Seefunkzeugnis für die Dauer von fünf Jahren bestätigt.
+
+4.2 Der Gültigkeitsvermerk nach Nummer 1.1 Buchstabe d wird vom Bundesamt für Seeschifffahrt und Hydrographie für jeweils fünf Jahre verlängert, wenn eine der folgenden Voraussetzungen vorliegt:
+
+a) der Zeugnisinhaber hat den Seefunkdienst auf einem funkausrüstungspflichtigen Seeschiff mindestens ein Jahr während der letzten fünf Jahre wahrgenommen,
+
+b) der Zeugnisinhaber hat Tätigkeiten ausgeübt, die vom Bundesministerium für Digitales und Verkehr oder der von ihm bestimmten Stelle als geeignet anerkannt werden, um den Fortbestand der Befähigung zu erhalten,
+
+c) der Zeugnisinhaber hat eine vereinfachte Prüfung beim Bundesamt für Seeschifffahrt und Hydrographie oder einer von diesem benannten Stelle erfolgreich abgelegt,
+
+d) der Zeugnisinhaber hat innerhalb von 24 Monaten vor der Antragstellung auf Verlängerung der Gültigkeitsdauer erfolgreich an einem Wiederholungslehrgang bei einer zuständigen Ausbildungsstätte der Länder, der Bundeswehr oder der Bundespolizei im Sinne des Abschnitts C Nr. 4.1 dieser Anlage teilgenommen.
+
+Der Verlängerung des Gültigkeitsvermerks steht die Eintragung eines Funktionsvermerks im Zusammenhang mit einem Gültigkeitsvermerk (Endorsement) gleich, aus der hervorgeht, dass eine der Voraussetzungen nach Buchstabe a bis d erfüllt ist.
+
+4.3 Seefunkzeugnisse nach Nummer 1.1 Buchstabe b sind unbefristet gültig.
+
+4.4 Seefunkzeugnisse, die vor dem Inkrafttreten dieser Bestimmungen ausgestellt und nicht widerrufen wurden, sind nach Maßgabe ihres Inhalts gültig.
+
+5. Umtausch
+
+Das Bundesamt für Seeschifffahrt und Hydrographie kann auf Antrag folgende gültige Seefunkzeugnisse umtauschen:
+
+| a) | Allgemeines Betriebszeugnis für Funker (ABZ) | in | Allgemeines Betriebszeugnis für Funker (General Operator's Certificate (GOC)), |
+| --- | --- | --- | --- |
+| b) | Beschränkt Gültiges Betriebszeugnis für Funker I (BZ I) | in | Beschränkt Gültiges Betriebszeugnis für Funker (Restricted Operator's Certificate (ROC)), |
+| c) | Beschränkt Gültiges Betriebszeugnis für Funker II (BZ II) | in | UKW-Betriebszeugnis für Funker (UBZ). |
+
+6. Zeugnismuster
+
+Das Bundesamt für Seeschifffahrt und Hydrographie bestimmt mit Zustimmung des Bundesministeriums für Digitales und Verkehr die Muster der genannten Zeugnisse und sonstiger Bescheinigungen, soweit sie nicht anderweitig verbindlich festgelegt sind, und macht sie im Verkehrsblatt bekannt.
+
+B. Prüfungsordnung, Durchführung der Prüfung
+
+1. Erwerb von Funkbetriebszeugnissen LRC und SRC
+
+1.1 Prüfungszuständigkeiten
+
+1.1.1 Für die Zulassung zur Prüfung und die Erteilung des Allgemeinen Funkbetriebszeugnisses (Long Range Certificate (LRC)) und des Beschränkt Gültigen Funkbetriebszeugnisses (Short Range Certificate (SRC)) richten die nach § 13 Abs. 4a beauftragten Verbände eine Zentrale Verwaltungsstelle ein, welche die Zulassungsvoraussetzungen prüft, den Erfordernissen entsprechend die Prüfungstermine und Prüfungsorte festlegt, das Bestehen der Prüfung feststellt und die entsprechenden Funkzeugnisse ausstellt. § 3 Abs. 2 Satz 2 der Sportseeschifferscheinverordnung in der Fassung der Bekanntmachung vom 3. März 1998 (BGBl. I S 394), zuletzt geändert durch Artikel 6 der Verordnung vom 28. Juni 2006 (BGBl. I S. 1417), findet entsprechende Anwendung.
+
+1.1.2 Die Zentrale Verwaltungsstelle bedient sich bei der Zulassung zur Prüfung und deren Durchführung sowie der Erteilung der Funkzeugnisse einschließlich der Erhebung und Einziehung der Kosten der Prüfungsausschüsse nach Nummer 1.1.3.
+
+1.1.3 Für die in Nummer 1.1.2 genannten Zwecke werden von den beauftragten Verbänden Prüfungsausschüsse eingerichtet. Ein Prüfungsausschuss besteht aus einem Leiter, der vom Bundesamt für Seeschifffahrt und Hydrographie mit Zustimmung des Bundesministeriums für Digitales und Verkehr bestellt wird, und seinem Stellvertreter.
+
+1.1.4 Das Bundesministerium für Digitales und Verkehr bestimmt im Einvernehmen mit den beauftragten Verbänden den Sitz der Prüfungsausschüsse.
+
+1.1.5 Die Prüfungen zum Funkzeugnis werden von Prüfungskommissionen abgenommen, die vom Leiter des Prüfungsausschusses eingesetzt werden und aus einem Vorsitzenden und zwei Beisitzern bestehen. Die Mitglieder der Prüfungskommissionen werden vom Bundesamt für Seeschifffahrt und Hydrographie auf Vorschlag der beauftragten Verbände bestellt. Nach Anhörung der beauftragten Verbände kann das Bundesamt für Seeschifffahrt und Hydrographie die Bestellung der Mitglieder der Prüfungskommissionen widerrufen oder zurücknehmen. Die Mitglieder der Prüfungskommissionen müssen mindestens Inhaber des Allgemeinen Funkbetriebszeugnisses (LRC) sein.
+
+1.1.6 Der Bewerber hat seine Anmeldung schriftlich an einen Prüfungsausschuss zu richten. Der Anmeldung ist ein aktuelles Passbild beizufügen. Die Anmeldung zu einer Prüfung kann auch als Gruppenanmeldung erfolgen.
+
+1.1.7 Der Bewerber wird zur Prüfung zugelassen, wenn die nach diesem Abschnitt erforderlichen Unterlagen vorliegen und der Eingang der Prüfungsgebühren nachgewiesen ist. Die Zulassung zur Prüfung darf frühestens drei Monate vor Erreichen des Mindestalters nach Abschnitt A Nr. 3.1 Buchstabe a erfolgen.
+
+1.2 Durchführung der Prüfung
+
+1.2.1 Der Leiter des Prüfungsausschusses oder sein Stellvertreter bestimmt den Prüfungstermin sowie den Prüfungsort. Über den Prüfungsverlauf ist eine Niederschrift aufzunehmen.
+
+1.2.2 Der Bewerber muss sich auf Verlangen vor Beginn der Prüfung durch Vorlage des gültigen Personalausweises oder Reisepasses ausweisen.
+
+1.2.3 Tritt der Bewerber während der Prüfung aus anderen als zwingenden gesundheitlichen Gründen zurück, so gilt die Prüfung als nicht bestanden.
+
+1.2.4 Unerlaubte Hilfsmittel, wie z. B. Bücher, Taschenrechner u. a., oder fremde Hilfe dürfen bei der Prüfung nicht benutzt werden. Bei einem Täuschungsversuch gilt die Prüfung als nicht bestanden; das gilt auch für bereits erfolgreich durchgeführte Prüfungsteile. Der Vorsitzende hat vor Beginn der Prüfung die Bewerber über die Folgen eines Täuschungsversuchs zu informieren.
+
+1.2.5 Die Prüfungskommission entscheidet über das Ergebnis der Prüfung. Die Prüfung ist bestanden, wenn der Bewerber in allen Prüfungsteilen Fertigkeiten und Kenntnisse nachgewiesen hat, die im Falle der Funkzeugnisse nach Abschnitt A Nr. 1.1 Buchstabe a und b nach Maßgabe der im Verkehrsblatt des Bundesministeriums für Digitales und Verkehr veröffentlichten Prüfungsrichtlinien ausreichend sind. Zum Bestehen ist eine einstimmige Entscheidung erforderlich.
+
+1.3 Wiederholungsprüfung
+
+1.3.1 Hat der Bewerber die Prüfung nicht bestanden, so kann er die Prüfung wiederholen. Nochmals zu prüfen sind die Prüfungsteile, in denen der Bewerber nicht bestanden hat. Die Wiederholungsprüfung kann frühestens sieben Tage und spätestens sechs Monate nach dem Zeitpunkt der nicht bestandenen Prüfung stattfinden.
+
+1.3.2 Für die Wiederholungsprüfung gelten die Regelungen nach Nummer 1.2 entsprechend.
+
+2. Ergänzungsprüfungen
+
+2.1 Inhaber eines UKW-Betriebszeugnisses für Funker (UBZ) oder eines Beschränkt Gültigen Betriebszeugnisses für Funker II (UKW-Betriebszeugnis II) können durch eine Ergänzungsprüfung das Beschränkt Gültige Betriebszeugnis für Funker (ROC) oder das Beschränkt Gültige Funkbetriebszeugnis (SRC) erwerben.
+
+2.2 Inhaber eines UKW-Sprechfunkzeugnisses für den Binnenschifffahrtsfunk (UBI) können durch eine Ergänzungsprüfung das Beschränkt Gültige Funkbetriebszeugnis (SRC) erwerben.
+
+2.3 Die Ergänzungsprüfungen können in Verbindung mit einer Prüfung nach Nummer 1.2 abgelegt werden. Hat der Bewerber die Ergänzungsprüfung nicht bestanden, so kann er sie erneut ablegen. Nummer 1.3 gilt entsprechend.
+
+3. Vereinfachte Prüfung
+
+Inhaber von Seefunkzeugnissen, deren Gültigkeitsvermerk abgelaufen ist, können sich einer vereinfachten Prüfung unterziehen. Die Nummern 1.2 und 1.3 gelten entsprechend.
+
+4. Anpassungsprüfung Inhaber von ausländischen Befähigungsnachweisen, bei denen der Erwerb der Befähigungsnachweise nicht der Maßgabe der Vollzugsordnung für den Funkdienst entspricht, können sich zum Erwerb eines deutschen Funkbetriebszeugnisses einer Anpassungsprüfung unterziehen, die aus einem theoretischen und einem praktischen Teil besteht. Der Inhalt der Anpassungsprüfung wird in der im Verkehrsblatt des Bundesministeriums für Digitales und Verkehr veröffentlichten Prüfungsrichtlinie bekannt gegeben. Die Nummern 1.1, 1.2 und 1.3 gelten entsprechend.
+
+C. Erteilung, Anerkennung und Ersatzausfertigung von Befähigungsnachweisen
+
+1. Erteilungsstellen
+
+1.1 Für die Erteilung von Befähigungsnachweisen ist, soweit in Nummer 1.2 nichts anderes vorgesehen ist, das Bundesamt für Seeschifffahrt und Hydrographie zuständig. Die Zuständigkeit der Behörden, die für die Überprüfung im Sinne des § 2 des Seeaufgabengesetzes in der Fassung der Bekanntmachung vom 18. September 1998 (BGBl. I S. 2986) in der jeweils geltenden Fassung zuständig sind, zur Eintragung von Vermerken über die Funktion als Funker bleibt unberührt.
+
+1.2 Für die Erteilung von Seefunkzeugnissen nach Abschnitt A Nr. 1.1 Buchstabe b sind die Prüfungsstellen nach Abschnitt B Nr. 1.1 zuständig. Die in diesem Abschnitt genannten Verbände werden beauftragt, festzustellen, ob der Bewerber für ein Seefunkzeugnis die Voraussetzungen des Erwerbs erfüllt hat, das Seefunkzeugnis auszustellen und dem Bewerber auszuhändigen.
+
+2. Anerkennung von Seefunkzeugnissen ausländischer Verwaltungen
+
+2.1 Befähigungsnachweise zur Ausübung des Seefunkdienstes bei Seefunkstellen auf Schiffen, die dem SOLAS-Übereinkommen unterliegen Das Bundesamt für Seeschifffahrt und Hydrographie erteilt im Original vorgelegten gültigen Befähigungsnachweisen eines Vertragsstaates des STCW-Übereinkommens einen Anerkennungsvermerk, wenn diesem Staat vom Schiffssicherheitsausschuss der Internationalen Seeschifffahrts-Organisation die uneingeschränkte Anwendung des STCW-Übereinkommens bestätigt wurde und der Befähigungsnachweis der im STCW-Übereinkommen vorgeschriebenen Form entspricht.
+
+2.2 Befähigungsnachweise zur Ausübung des Seefunkdienstes bei Seefunkstellen auf Schiffen, die nicht dem SOLAS-Übereinkommen unterliegen
+
+2.2.1 Befähigungsnachweise eines Vertragsstaates der Konstitution und Konvention der Internationalen Fernmeldeunion (BGBl. 1996 II S. 1306) in der jeweils geltenden Fassung bedürfen keiner Anerkennung, wenn das Bundesministerium für Digitales und Verkehr festgestellt hat, dass die Befähigungsnachweise nach Maßgabe der Vollzugsordnung für den Funkdienst erworben worden sind. Eine Liste mit den als gleichwertig festgestellten ausländischen Befähigungszeugnissen wird durch das Bundesministerium für Digitales und Verkehr (B.1.1.1) im Verkehrsblatt bekannt gegeben. Entspricht der Erwerb der Befähigungsnachweise nicht der Maßgabe der Vollzugsordnung für den Funkdienst und hält sich der Inhaber länger als ein Jahr dauerhaft im Geltungsbereich dieser Verordnung auf, hat er durch das Ablegen einer Prüfung nach Abschnitt B Nummer 4 (Anpassungsprüfung) seine Befähigung nachzuweisen.
+
+2.2.2 Befähigungsnachweise eines Vertragsstaates des STCW-Übereinkommens bedürfen keiner Anerkennung, wenn diesem Staat vom Schiffssicherheitsausschuss der Internationalen Seeschifffahrts-Organisation die uneingeschränkte Anwendung des STCW-Übereinkommens bestätigt worden ist und der Befähigungsnachweis der im STCW-Übereinkommen vorgeschriebenen Form entspricht. Eines Gültigkeitsvermerks im Sinne des STCW-Übereinkommens bedarf es nicht.
+
+2.2.3 Befähigungsnachweise eines Vertragsstaates des STCW-Übereinkommens bedürfen keiner Anerkennung, auch wenn diesem vom Schiffssicherheitsausschuss der Internationalen Seeschifffahrts-Organisation die uneingeschränkte Anwendung des STCW-Übereinkommens nicht bestätigt wurde, aber der Befähigungsnachweis der im STCW-Übereinkommen vorgeschriebenen Form entspricht und der Inhaber sich nicht länger als ein Jahr dauerhaft im Geltungsbereich dieser Verordnung aufhält. Abschnitt C.2.2.1 Satz 3 und Abschnitt C.2.2.2 Satz 2 gelten entsprechend.
+
+3. Ersatzausfertigung
+
+Für einen verlorenen gültigen Befähigungsnachweis fertigt die Stelle, die die Urschrift ausgestellt hat, auf Antrag eine Zweitschrift. Gleiches gilt, wenn das Dokument unbrauchbar geworden ist. In diesem Fall ist die Urschrift vor der Ausfertigung der Zweitschrift zurückzugeben. Dem Antrag für die Ausfertigung einer Zweitschrift ist ein Passbild aus neuerer Zeit beizufügen.
+
+4. Anerkennung von Prüfungen an Ausbildungsstätten der Bundesländer, der Bundeswehr und der Bundespolizei
+
+4.1 Die Verwaltungsvereinbarungen über die Anerkennung von Prüfungen
+
+a) an Ausbildungsstätten der Bundesländer und
+
+b) an Ausbildungsstätten der Bundeswehr oder der Bundespolizei
+
+bleiben unberührt.
+
+5. Anerkennung von Prüfungen im Fach Gerätekunde
+
+Für eine Prüfung im Fach Gerätekunde, die der Bewerber von dem Inkrafttreten dieser Regelung abgelegt hat, bleibt die Anerkennung einer Ausbildungsstätte, die nicht Ausbildungsstätte der Länder ist, unberührt.
+
+D. Entzug von Funkzeugnissen
+
+1. Soweit nicht anderweitig geregelt, können Funkzeugnisse nach dieser Verordnung entzogen werden, wenn die Voraussetzungen für die Erteilung ganz oder teilweise nicht mehr vorliegen oder der Inhaber in gefährdender Weise gegen Vorschriften des Seefunkdienstes verstoßen hat.
+
+2. Für den Entzug zuständig ist
+
+a) bei den in Abschnitt A Nr. 1.1 Buchstabe a genannten Funkzeugnissen das Bundesamt für Seeschifffahrt und Hydrographie,
+
+b) bei den in Abschnitt A Nr. 1.1 Buchstabe b genannten Funkzeugnissen die Zentrale Verwaltungsstelle im Sinne von Abschnitt B Nr. 1.
+
+3. Der Inhaber hat das Funkbetriebszeugnis bei der nach Nummer 2 zuständigen Stelle abzuliefern.
 
 ### Anlage 4 — Umsetzung von Rechtsakten der Europäischen Gemeinschaften und der Europäischen Union
 
+(Fundstelle: BGBl. 2024 I Nr. 217, S. 2 – 4)
+
 Diese Anlage dient der Umsetzung der Richtlinie 2003/25/EG des Europäischen Parlaments und des Rates vom 14. April 2003 über besondere Stabilitätsanforderungen für Ro-Ro-Fahrgastschiffe (ABl. L 123 vom 17.5.2003, S. 22) in der jeweils geltenden Fassung.
 
-1. Begriffsbestimmungen Im Sinne dieses Abschnitts bezeichnet der Ausdruck
+1. Begriffsbestimmungen
+
+Im Sinne dieses Abschnitts bezeichnet der Ausdruck
 
 1.1 „Ro-Ro-Fahrgastschiff“ ein Schiff, das mehr als zwölf Fahrgäste befördert und das über Ro-Ro-Laderäume oder Sonderräume im Sinne der Regel II-2/3 des SOLAS-Übereinkommens in der jeweils geltenden Fassung verfügt;
 
@@ -3260,7 +5601,9 @@ Diese Anlage dient der Umsetzung der Richtlinie 2003/25/EG des Europäischen Par
 
 2.2. Ro-Ro-Fahrgastschiffe, die nicht die Bundesflagge führen, haben die Anforderungen dieser Anlage in vollem Umfang zu erfüllen, bevor sie im Linienverkehr von oder nach deutschen Häfen eingesetzt werden können, wobei die Richtlinie (EU) 2017/2110 einzuhalten ist.
 
-3. Signifikante Wellenhöhe Die signifikanten Wellenhöhen (Hs) werden für die Bestimmung des Wasserstands auf dem Fahrzeugdeck bei Anwendung der besonderen Stabilitätsanforderungen in Anhang I Abschnitt A der Richtlinie 2003/25/EG zugrunde gelegt. Für die signifikanten Wellenhöhen gelten diejenigen Werte, die mit einer Wahrscheinlichkeit von mehr als 10 Prozent im Jahr nicht überschritten werden.
+3. Signifikante Wellenhöhe
+
+Die signifikanten Wellenhöhen (Hs) werden für die Bestimmung des Wasserstands auf dem Fahrzeugdeck bei Anwendung der besonderen Stabilitätsanforderungen in Anhang I Abschnitt A der Richtlinie 2003/25/EG zugrunde gelegt. Für die signifikanten Wellenhöhen gelten diejenigen Werte, die mit einer Wahrscheinlichkeit von mehr als 10 Prozent im Jahr nicht überschritten werden.
 
 4. Seegebiete
 
@@ -3278,7 +5621,9 @@ Diese Anlage dient der Umsetzung der Richtlinie 2003/25/EG des Europäischen Par
 
 5.2.1 die besonderen Stabilitätsanforderungen gemäß Anhang I Abschnitt A der Richtlinie 2003/25/EG oder
 
-5.2.2 die besonderen Stabilitätsanforderungen nach Anhang I Abschnitt B der Richtlinie 2003/25/EG. Für jedes dieser Schiffe hat die Berufsgenossenschaft der Kommission binnen zwei Monaten nach Ausstellung der in Regel 6.1 genannten Bescheinigung mitzuteilen, welche Option nach Regel 5.2.1 oder 5.2.2 gewählt wurde, und hat dieser Mitteilung die in Anhang III der Richtlinie 2003/25/EG genannten Angaben beizufügen.
+5.2.2 die besonderen Stabilitätsanforderungen nach Anhang I Abschnitt B der Richtlinie 2003/25/EG.
+
+Für jedes dieser Schiffe hat die Berufsgenossenschaft der Kommission binnen zwei Monaten nach Ausstellung der in Regel 6.1 genannten Bescheinigung mitzuteilen, welche Option nach Regel 5.2.1 oder 5.2.2 gewählt wurde, und hat dieser Mitteilung die in Anhang III der Richtlinie 2003/25/EG genannten Angaben beizufügen.
 
 5.3 Bei der Anwendung der Anforderungen nach Anhang I Abschnitt A der Richtlinie 2003/25/EG hat sich die Berufsgenossenschaft der in Anhang II der Richtlinie 2003/25/EG aufgeführten Leitlinien zu bedienen, soweit dies durchführbar und mit der Konstruktion des fraglichen Schiffs vereinbar ist.
 
@@ -3286,19 +5631,27 @@ Diese Anlage dient der Umsetzung der Richtlinie 2003/25/EG des Europäischen Par
 
 5.4.1 die besonderen Stabilitätsanforderungen nach Kapitel II-1 Teil B der SOLAS-2020-Norm oder
 
-5.4.2 die besonderen Stabilitätsanforderungen nach Anhang I Abschnitt A der Richtlinie 2003/25/EG zusätzlich zu den Anforderungen gemäß Kapitel II-1 Teil B der SOLAS-2009-Norm. Die angewendeten Stabilitätsanforderungen sind in der Schiffsbescheinigung nach Regel 6 anzugeben.
+5.4.2 die besonderen Stabilitätsanforderungen nach Anhang I Abschnitt A der Richtlinie 2003/25/EG zusätzlich zu den Anforderungen gemäß Kapitel II-1 Teil B der SOLAS-2009-Norm.
+
+Die angewendeten Stabilitätsanforderungen sind in der Schiffsbescheinigung nach Regel 6 anzugeben.
 
 5.5 Entsprechend der Wahl des Unternehmens müssen vorhandene Ro-Ro-Fahrgastschiffe, die für die Beförderung von weniger als 1 350 Personen an Bord zugelassen sind, die das Unternehmen nach dem 5. Dezember 2024 im Linienverkehr nach oder von einem Hafen eines Mitgliedstaats einsetzt und die nie gemäß der Richtlinie 2003/25/EG zugelassen wurden, folgende Anforderungen erfüllen:
 
 5.5.1 die besonderen Stabilitätsanforderungen nach Anhang I Abschnitt A der Richtlinie 2003/25/EG oder
 
-5.5.2 die besonderen Stabilitätsanforderungen nach Anhang I Abschnitt B der Richtlinie 2003/25/EG. Die angewendeten Stabilitätsanforderungen sind in der Schiffsbescheinigung nach Regel 6 anzugeben.
+5.5.2 die besonderen Stabilitätsanforderungen nach Anhang I Abschnitt B der Richtlinie 2003/25/EG.
+
+Die angewendeten Stabilitätsanforderungen sind in der Schiffsbescheinigung nach Regel 6 anzugeben.
 
 5.6 Vorhandene Ro-Ro-Fahrgastschiffe, die ab dem 5. Dezember 2024 im Linienverkehr nach oder von einem Hafen eines Mitgliedstaats eingesetzt werden, müssen weiterhin die besonderen Stabilitätsanforderungen gemäß Anhang I in der bis zum 5. Dezember 2024 geltenden Fassung der Richtlinie 2003/25/EG erfüllen.
 
 6. Bescheinigungen
 
-6.1 Alle neuen und vorhandenen Ro-Ro-Fahrgastschiffe unter deutscher Flagge müssen eine Bescheinigung zum Nachweis der Erfüllung der besonderen Stabilitätsanforderungen nach der Regel 6 mitführen. Diese Bescheinigung ist von der Berufsgenossenschaft auszustellen und kann mit anderen diesbezüglichen Bescheinigungen kombiniert werden. Für Ro-Ro-Fahrgastschiffe, die die besonderen Stabilitätsanforderungen gemäß Anhang I Abschnitt A der Richtlinie 2003/25/EG erfüllen, ist in der Bescheinigung die signifikante Wellenhöhe anzugeben, bis zu der das Schiff die besonderen Stabilitätsanforderungen erfüllen kann. Diese Bescheinigung gilt, solange das Ro-Ro-Fahrgastschiff in einem Seegebiet gemäß der Liste aus Regel 4.1 mit dem gleichen oder einem niedrigeren Wert der signifikanten Wellenhöhe eingesetzt wird.
+6.1 Alle neuen und vorhandenen Ro-Ro-Fahrgastschiffe unter deutscher Flagge müssen eine Bescheinigung zum Nachweis der Erfüllung der besonderen Stabilitätsanforderungen nach der Regel 6 mitführen.
+
+Diese Bescheinigung ist von der Berufsgenossenschaft auszustellen und kann mit anderen diesbezüglichen Bescheinigungen kombiniert werden. Für Ro-Ro-Fahrgastschiffe, die die besonderen Stabilitätsanforderungen gemäß Anhang I Abschnitt A der Richtlinie 2003/25/EG erfüllen, ist in der Bescheinigung die signifikante Wellenhöhe anzugeben, bis zu der das Schiff die besonderen Stabilitätsanforderungen erfüllen kann.
+
+Diese Bescheinigung gilt, solange das Ro-Ro-Fahrgastschiff in einem Seegebiet gemäß der Liste aus Regel 4.1 mit dem gleichen oder einem niedrigeren Wert der signifikanten Wellenhöhe eingesetzt wird.
 
 6.2 Die zuständige Behörde hat eine von einem anderen Mitgliedstaat aufgrund der Richtlinie 2003/25/EG ausgestellte Bescheinigung anzuerkennen.
 
@@ -3320,9 +5673,19 @@ Diese Anlage dient der Umsetzung der Richtlinie 2003/25/EG des Europäischen Par
 
 ### Anhang — zu Anlage 1 (Wattfahrt)
 
+(Fundstelle: BGBl. 2024 I, Nr. 370 S. 31 – 37)
+
+§ 1
+
+Anwendungsbereich
+
 (1) Dieser Anhang gilt für neue Fahrgastschiffe in der Wattfahrt unabhängig von der Länge und von der Bruttoraumzahl.
 
 (2) Für Fahrgastschiffe nach Absatz 1 gelten die Vorschriften der Richtlinie 2009/45/EG des Europäischen Parlaments und des Rates vom 6. Mai 2009 über Sicherheitsvorschriften und -normen für Fahrgastschiffe (Neufassung) (ABl. L 163 vom 25.6.2009, S. 1), die durch die Delegierte Verordnung (EU) 2022/1180 (ABl. L 184 vom 11.7.2022, S. 1) geändert worden ist, in der jeweils geltenden Fassung, soweit nicht in diesem Anhang etwas Abweichendes vorgesehen ist.
+
+§ 2
+
+Begriffsbestimmungen
 
 (1) Im Sinne dieses Anhangs ist
 
@@ -3330,13 +5693,35 @@ Diese Anlage dient der Umsetzung der Richtlinie 2003/25/EG des Europäischen Par
 
 2. Inlandfahrt: eine Fahrt in Seegebieten von einem deutschen Hafen zu demselben oder einem anderen deutschen Hafen;
 
-3. Wattfahrt: die Inlandfahrt auf den Watten der Nordsee, auf denen hoher Seegang ausgeschlossen ist; sie umfasst folgende Gebiete: a)die Ems bis Borkum,b)das Wattenmeer zwischen dem ostfriesischen Festland von Knock bis Schillighörn und den ostfriesischen Inseln,c)die Jade bis zur Verbindungslinie Minsener Oog – Langwarden,d)die Meldorfer Bucht und das Gebiet zwischen Büsum, Blauortsand, Tertiussand, Trischen und dem Hohen Ufer von Dieksand,e)das Wattenmeer von St. Peter Ording nach Friedrichskoog mit der Verbindungslinie Leuchtfeuer St. Peter Ording und dem Blauortsand als seewärtige Begrenzung,f)das Wattenmeer zwischen der Westküste Schleswig-Holsteins von Westerhever Sand bis zum Hindenburgdamm und den vorgelagerten Inseln,g)das Wattenmeer zwischen dem Festland von Hindenburgdamm bis zur deutschen Grenze die Ems bis Borkum, das Wattenmeer zwischen dem ostfriesischen Festland von Knock bis Schillighörn und den ostfriesischen Inseln, die Jade bis zur Verbindungslinie Minsener Oog – Langwarden, die Meldorfer Bucht und das Gebiet zwischen Büsum, Blauortsand, Tertiussand, Trischen und dem Hohen Ufer von Dieksand, das Wattenmeer von St. Peter Ording nach Friedrichskoog mit der Verbindungslinie Leuchtfeuer St. Peter Ording und dem Blauortsand als seewärtige Begrenzung, das Wattenmeer zwischen der Westküste Schleswig-Holsteins von Westerhever Sand bis zum Hindenburgdamm und den vorgelagerten Inseln, das Wattenmeer zwischen dem Festland von Hindenburgdamm bis zur deutschen Grenze
+3. Wattfahrt: die Inlandfahrt auf den Watten der Nordsee, auf denen hoher Seegang ausgeschlossen ist; sie umfasst folgende Gebiete:
+
+a) die Ems bis Borkum,
+
+b) das Wattenmeer zwischen dem ostfriesischen Festland von Knock bis Schillighörn und den ostfriesischen Inseln,
+
+c) die Jade bis zur Verbindungslinie Minsener Oog – Langwarden,
+
+d) die Meldorfer Bucht und das Gebiet zwischen Büsum, Blauortsand, Tertiussand, Trischen und dem Hohen Ufer von Dieksand,
+
+e) das Wattenmeer von St. Peter Ording nach Friedrichskoog mit der Verbindungslinie Leuchtfeuer St. Peter Ording und dem Blauortsand als seewärtige Begrenzung,
+
+f) das Wattenmeer zwischen der Westküste Schleswig-Holsteins von Westerhever Sand bis zum Hindenburgdamm und den vorgelagerten Inseln,
+
+g) das Wattenmeer zwischen dem Festland von Hindenburgdamm bis zur deutschen Grenze
 
 (2) Ferner sind die in der Richtlinie 2009/45/EG festgelegten Begriffsbestimmungen anzuwenden.
+
+§ 3
+
+Besichtigung und Zeugniserteilung
 
 (1) Fahrgastschiffe in der Wattfahrt werden nach Maßgabe der Anforderungen der Richtlinie 2009/45/EG besichtigt.
 
 (2) Fahrgastschiffe in der Wattfahrt erhalten Zeugnisse nach Maßgabe der Richtlinie 2009/45/EG unter Darstellung des besonderen Sicherheitsstandards im Anhang des Zeugnisses einschließlich des begrenzten Fahrtbereichs.
+
+§ 4
+
+Fahrtbeschränkung
 
 Für Fahrgastschiffe in der Wattfahrt, deren Kiel am oder nach 30. November 2024 gelegt wurde, gilt:
 
@@ -3344,19 +5729,101 @@ Für Fahrgastschiffe in der Wattfahrt, deren Kiel am oder nach 30. November 2024
 
 2. Bei aufkommendem Orkan muss unverzüglich der nächste sichere Hafen angelaufen werden.
 
+Maßgeblich für die Entscheidung des Schiffsführers eines Fahrgastschiffs in der Wattfahrt, eine geplante Fahrt zu unterlassen oder eine schon begonnene Fahrt entsprechend den Vorschriften dieses Teils zu ändern, sind die vom Deutschen Wetterdienst herausgegebenen Sturmwarnungen. Nummer 1 und 2 gelten nicht, wenn der Schiffsführer sich für das Abwettern entscheidet.
+
+§ 5
+
+Sicherheitsstandard
+
 (1) Dieser Anhang bestimmt einen besonderen Sicherheitsstandard, dessen Regeln aufeinander abgestimmt sind. Daher kann der besondere Sicherheitsstandard nur gewährt werden, wenn die Regeln des Anhangs vollständig angewendet werden.
 
 (2) Der Aufbau des Anhangs folgt in der Nummerierung dem Anhang I der Richtlinie des Rates 2009/45/EG.
+
+Zu Anhang I
+
+Zu Abschnitt 1
+
+Sicherheitsanforderungen an neue in der Inlandfahrt eingesetzte Fahrgastschiffe, deren Kiel vor dem 19. September 2021 gelegt wurde oder die sich vor diesem Zeitpunkt in einem entsprechenden Bauzustand befanden.
 
 Zu Kapitel II-1 Bauart der Schiffe
 
 Zu Teil B Intaktstabilität, Unterteilung und Leckstabilität
 
-Zu Teil B-1 Am oder nach dem 1. Januar 2009 gebaute Schiffe – Option der Anwendung der Entschließung MSC.216(82) Für Schiffe der Klassen B, C und D, deren Kiel am oder nach dem 1. Januar 2009 und vor dem 19. September 2021 gelegt wurde, oder die sich an diesem Tag in einem entsprechenden Bauzustand befanden, gelten die Anforderungen in Teil B-2 unter Berücksichtigung des besonderen Sicherheitsstandards dieses Anhangs zu Teil B-2 oder alternativ die entsprechenden Bestimmungen in Kapitel II-1, Teil B des SOLAS-Übereinkommens in der in Anhang 2 der Entschließung MSC.216(82) festgelegten Form
+Zu Teil B-1 Am oder nach dem 1. Januar 2009 gebaute Schiffe – Option der Anwendung der Entschließung MSC.216(82)
+
+Für Schiffe der Klassen B, C und D, deren Kiel am oder nach dem 1. Januar 2009 und vor dem 19. September 2021 gelegt wurde, oder die sich an diesem Tag in einem entsprechenden Bauzustand befanden, gelten die Anforderungen in Teil B-2 unter Berücksichtigung des besonderen Sicherheitsstandards dieses Anhangs zu Teil B-2 oder alternativ die entsprechenden Bestimmungen in Kapitel II-1, Teil B des SOLAS-Übereinkommens in der in Anhang 2 der Entschließung MSC.216(82) festgelegten Form
 
 Zu Teil B-2 vor dem 1. Januar 2009 gebaute Schiffe
 
-Zu 1 Bestimmung der Intaktstabilität (Stabilität des unbeschädigten Schiffes) Für Fahrgastschiffe mit einer Länge von 15 m oder mehr gilt: Sie müssen in allen in Frage kommenden Beladungszuständen nach Maßgabe der Nummer 3 dieser Regel folgenden Stabilitätskriterien nach Korrektur des Einflusses freier Oberflächen in Bezug auf Flüssigkeiten in Tanks gemäß den Annahmen des Absatzes 3.3 der Entschließung A.749(18) in der geänderten Fassung oder gleichwertigen Annahmen entsprechen.1.Statische Kriterien a)Die Fläche unter der Hebelarmkurve bis 15° darf nicht kleiner sein als 0,070 mrad, wenn der maximale Hebelarm bei 15° liegt, und die Fläche darf nicht kleiner sein als 0,055 mrad bis 30°, wenn der maximale Hebelarm bei 30° oder einem größeren Winkel liegt. Liegt der maximale Hebelarm zwischen 15° und 30°, so ist die geforderte Fläche Aφmax in mrad bis zum Winkel, bei dem der maximale Hebelarm auftritt, nach folgender Formel durch lineare Interpolation zu ermitteln:Aφmax = 0,055 + 0,001 (30° φ max) mradb)Die Fläche unter der Hebelarmkurve zwischen den Winkeln 30° und 40° oder zwischen 30° und φf darf nicht kleiner sein als 0,030 mrad.c)Bei einem Winkel von 30° muss der Hebelarm mindestens 0,20 m groß sein.d)Der maximale Hebelarm darf nicht bei einem Winkel auftreten, der kleiner als 15° ist.e)Der anfängliche Wert der Stabilität (G´M) unter Berücksichtigung der freien Flüssigkeitsoberflächen darf nicht kleiner sein als 0,15 m.f)Unter Einfluss des maximalen Fahrgastmomentes darf das Schiff nicht mehr als 10° krängen. Das maximale Fahrgastmoment muss nicht notwendigerweise mit der maximalen Anzahl an Fahrgästen auftreten.Die Verteilung der auf einer Seite zusammen drängenden Fahrgäste ist mit 4 Personen/m2 anzunehmen.Das Gewicht eines Fahrgastes ist mit 0,075 t anzunehmen und das Handgepäck pro Fahrgast ist mit 0,005 t anzusetzen.g)Bei der Fahrt im Drehkreis und unter Einwirkung des unter Buchstabe f berechneten Fahrgastmomentes darf das Schiff nicht mehr als 12° krängen. Das Zentrifugalmoment im Drehkreis ist nach folgender Formel zu berechnen:MDR = 0,02 (V02/LWL) * D * (KG‘ – T/2) mitMDRkrängendes Zentrifugalmoment im Drehkreis [tm]V0Dienstgeschwindigkeit [m/s]DDeplacement [t]KG‘Höhenschwerpunkt über Basis unter Berücksichtigung der freien Flüssigkeitsoberflächen [m]LWLLänge in der Wasserlinie [m]TTiefgang auf halber Schiffslänge [m]2.Windkriterium a)Unter einem seitlichen Winddruck von 0,08 t/m2 darf der Neigungswinkel des Schiffes nicht überschritten werden, bei dem der Restfreibord bis zum Schottendeck auf der eintauchenden Seite kleiner als 10 % des vorhandenen Freibords in der aufrechten Lage wird. Dieser Winkel darf nicht größer als 12° werden.b)Der statische Neigungswinkel infolge seitlichen Winddruckes ergibt sich aus dem Schnittpunkt der Kurve des aufrichtenden mit der Kurve des krängenden Hebelarmes. Das krängende Moment aufgrund von Seitenwind ist nach der folgenden Formel zu berechnen:hKW = 0,08 * A/D * (lw + T/2) * cos (φ) mithKWkrängender Hebelarm infolge seitlichen Winddruckes bei einem Neigungswinkel φ [m]AÜberwasserlateralfläche [m2]DDeplacement [t]lwAbstand des Schwerpunktes der Fläche A von der Basis [m]TTiefgang auf halber Schiffslänge [m]φjeweiliger Neigungswinkel [°]c)Für Schiffe über 12 m Breite ist nachzuweisen, dass bei dynamischer Einwirkung des Winddruckes rechteckige Fenster oder andere ungeschützte Öffnungen nicht eintauchen.3.Die folgenden Beladungszustände sind in Bezug auf Stabilität zu berechnen: a)Schiff in Ballastfahrt ohne Fahrgäste mit vollen Vorräten (Abfahrt)b)Schiff in Ballastfahrt ohne Fahrgäste mit 10 % der Vorräte (Ankunft)c)Schiff mit der maximalen Anzahl an Personen und vollen Vorräten (Abfahrt)d)Schiff mit der maximalen Anzahl an Fahrgäste und 10 % der Vorräte (Ankunft) Die Hebelarmkurven sind mit freiem Trimm und freier Tiefertauchung zu berechnen. Das Gewicht eines Fahrgastes ist mit 0,075 t anzunehmen, und das Handgepäck pro Fahrgast ist mit 0,005 t anzusetzen. Bei Schiffen im Fährverkehr ist außer dem pro Fahrgast mit 0,020 t Gepäck zu rechnen.e)Schiff mit der maximalen Anzahl an Personen und Frachtzuladung (Abfahrt), soweit vorhanden.f)Schiff mit der maximalen Anzahl an Personen und Frachtzuladung (Ankunft), soweit vorhanden. Statische Kriterien a)Die Fläche unter der Hebelarmkurve bis 15° darf nicht kleiner sein als 0,070 mrad, wenn der maximale Hebelarm bei 15° liegt, und die Fläche darf nicht kleiner sein als 0,055 mrad bis 30°, wenn der maximale Hebelarm bei 30° oder einem größeren Winkel liegt. Liegt der maximale Hebelarm zwischen 15° und 30°, so ist die geforderte Fläche Aφmax in mrad bis zum Winkel, bei dem der maximale Hebelarm auftritt, nach folgender Formel durch lineare Interpolation zu ermitteln:Aφmax = 0,055 + 0,001 (30° φ max) mradb)Die Fläche unter der Hebelarmkurve zwischen den Winkeln 30° und 40° oder zwischen 30° und φf darf nicht kleiner sein als 0,030 mrad.c)Bei einem Winkel von 30° muss der Hebelarm mindestens 0,20 m groß sein.d)Der maximale Hebelarm darf nicht bei einem Winkel auftreten, der kleiner als 15° ist.e)Der anfängliche Wert der Stabilität (G´M) unter Berücksichtigung der freien Flüssigkeitsoberflächen darf nicht kleiner sein als 0,15 m.f)Unter Einfluss des maximalen Fahrgastmomentes darf das Schiff nicht mehr als 10° krängen. Das maximale Fahrgastmoment muss nicht notwendigerweise mit der maximalen Anzahl an Fahrgästen auftreten.Die Verteilung der auf einer Seite zusammen drängenden Fahrgäste ist mit 4 Personen/m2 anzunehmen.Das Gewicht eines Fahrgastes ist mit 0,075 t anzunehmen und das Handgepäck pro Fahrgast ist mit 0,005 t anzusetzen.g)Bei der Fahrt im Drehkreis und unter Einwirkung des unter Buchstabe f berechneten Fahrgastmomentes darf das Schiff nicht mehr als 12° krängen. Das Zentrifugalmoment im Drehkreis ist nach folgender Formel zu berechnen:MDR = 0,02 (V02/LWL) * D * (KG‘ – T/2) mitMDRkrängendes Zentrifugalmoment im Drehkreis [tm]V0Dienstgeschwindigkeit [m/s]DDeplacement [t]KG‘Höhenschwerpunkt über Basis unter Berücksichtigung der freien Flüssigkeitsoberflächen [m]LWLLänge in der Wasserlinie [m]TTiefgang auf halber Schiffslänge [m] Die Fläche unter der Hebelarmkurve bis 15° darf nicht kleiner sein als 0,070 mrad, wenn der maximale Hebelarm bei 15° liegt, und die Fläche darf nicht kleiner sein als 0,055 mrad bis 30°, wenn der maximale Hebelarm bei 30° oder einem größeren Winkel liegt. Liegt der maximale Hebelarm zwischen 15° und 30°, so ist die geforderte Fläche Aφmax in mrad bis zum Winkel, bei dem der maximale Hebelarm auftritt, nach folgender Formel durch lineare Interpolation zu ermitteln: Aφmax = 0,055 + 0,001 (30° φ max) mrad Die Fläche unter der Hebelarmkurve zwischen den Winkeln 30° und 40° oder zwischen 30° und φf darf nicht kleiner sein als 0,030 mrad. Bei einem Winkel von 30° muss der Hebelarm mindestens 0,20 m groß sein. Der maximale Hebelarm darf nicht bei einem Winkel auftreten, der kleiner als 15° ist. Der anfängliche Wert der Stabilität (G´M) unter Berücksichtigung der freien Flüssigkeitsoberflächen darf nicht kleiner sein als 0,15 m. Unter Einfluss des maximalen Fahrgastmomentes darf das Schiff nicht mehr als 10° krängen. Das maximale Fahrgastmoment muss nicht notwendigerweise mit der maximalen Anzahl an Fahrgästen auftreten. Die Verteilung der auf einer Seite zusammen drängenden Fahrgäste ist mit 4 Personen/m2 anzunehmen. Das Gewicht eines Fahrgastes ist mit 0,075 t anzunehmen und das Handgepäck pro Fahrgast ist mit 0,005 t anzusetzen. Bei der Fahrt im Drehkreis und unter Einwirkung des unter Buchstabe f berechneten Fahrgastmomentes darf das Schiff nicht mehr als 12° krängen. Das Zentrifugalmoment im Drehkreis ist nach folgender Formel zu berechnen: MDR = 0,02 (V02/LWL) * D * (KG‘ – T/2) mitMDRkrängendes Zentrifugalmoment im Drehkreis [tm]V0Dienstgeschwindigkeit [m/s]DDeplacement [t]KG‘Höhenschwerpunkt über Basis unter Berücksichtigung der freien Flüssigkeitsoberflächen [m]LWLLänge in der Wasserlinie [m]TTiefgang auf halber Schiffslänge [m] Windkriterium a)Unter einem seitlichen Winddruck von 0,08 t/m2 darf der Neigungswinkel des Schiffes nicht überschritten werden, bei dem der Restfreibord bis zum Schottendeck auf der eintauchenden Seite kleiner als 10 % des vorhandenen Freibords in der aufrechten Lage wird. Dieser Winkel darf nicht größer als 12° werden.b)Der statische Neigungswinkel infolge seitlichen Winddruckes ergibt sich aus dem Schnittpunkt der Kurve des aufrichtenden mit der Kurve des krängenden Hebelarmes. Das krängende Moment aufgrund von Seitenwind ist nach der folgenden Formel zu berechnen:hKW = 0,08 * A/D * (lw + T/2) * cos (φ) mithKWkrängender Hebelarm infolge seitlichen Winddruckes bei einem Neigungswinkel φ [m]AÜberwasserlateralfläche [m2]DDeplacement [t]lwAbstand des Schwerpunktes der Fläche A von der Basis [m]TTiefgang auf halber Schiffslänge [m]φjeweiliger Neigungswinkel [°]c)Für Schiffe über 12 m Breite ist nachzuweisen, dass bei dynamischer Einwirkung des Winddruckes rechteckige Fenster oder andere ungeschützte Öffnungen nicht eintauchen. Unter einem seitlichen Winddruck von 0,08 t/m2 darf der Neigungswinkel des Schiffes nicht überschritten werden, bei dem der Restfreibord bis zum Schottendeck auf der eintauchenden Seite kleiner als 10 % des vorhandenen Freibords in der aufrechten Lage wird. Dieser Winkel darf nicht größer als 12° werden. Der statische Neigungswinkel infolge seitlichen Winddruckes ergibt sich aus dem Schnittpunkt der Kurve des aufrichtenden mit der Kurve des krängenden Hebelarmes. Das krängende Moment aufgrund von Seitenwind ist nach der folgenden Formel zu berechnen: hKW = 0,08 * A/D * (lw + T/2) * cos (φ) mithKWkrängender Hebelarm infolge seitlichen Winddruckes bei einem Neigungswinkel φ [m]AÜberwasserlateralfläche [m2]DDeplacement [t]lwAbstand des Schwerpunktes der Fläche A von der Basis [m]TTiefgang auf halber Schiffslänge [m]φjeweiliger Neigungswinkel [°] Für Schiffe über 12 m Breite ist nachzuweisen, dass bei dynamischer Einwirkung des Winddruckes rechteckige Fenster oder andere ungeschützte Öffnungen nicht eintauchen. Die folgenden Beladungszustände sind in Bezug auf Stabilität zu berechnen: a)Schiff in Ballastfahrt ohne Fahrgäste mit vollen Vorräten (Abfahrt)b)Schiff in Ballastfahrt ohne Fahrgäste mit 10 % der Vorräte (Ankunft)c)Schiff mit der maximalen Anzahl an Personen und vollen Vorräten (Abfahrt)d)Schiff mit der maximalen Anzahl an Fahrgäste und 10 % der Vorräte (Ankunft) Die Hebelarmkurven sind mit freiem Trimm und freier Tiefertauchung zu berechnen. Das Gewicht eines Fahrgastes ist mit 0,075 t anzunehmen, und das Handgepäck pro Fahrgast ist mit 0,005 t anzusetzen. Bei Schiffen im Fährverkehr ist außer dem pro Fahrgast mit 0,020 t Gepäck zu rechnen.e)Schiff mit der maximalen Anzahl an Personen und Frachtzuladung (Abfahrt), soweit vorhanden.f)Schiff mit der maximalen Anzahl an Personen und Frachtzuladung (Ankunft), soweit vorhanden. Schiff in Ballastfahrt ohne Fahrgäste mit vollen Vorräten (Abfahrt) Schiff in Ballastfahrt ohne Fahrgäste mit 10 % der Vorräte (Ankunft) Schiff mit der maximalen Anzahl an Personen und vollen Vorräten (Abfahrt) Schiff mit der maximalen Anzahl an Fahrgäste und 10 % der Vorräte (Ankunft) Die Hebelarmkurven sind mit freiem Trimm und freier Tiefertauchung zu berechnen. Das Gewicht eines Fahrgastes ist mit 0,075 t anzunehmen, und das Handgepäck pro Fahrgast ist mit 0,005 t anzusetzen. Bei Schiffen im Fährverkehr ist außer dem pro Fahrgast mit 0,020 t Gepäck zu rechnen. Schiff mit der maximalen Anzahl an Personen und Frachtzuladung (Abfahrt), soweit vorhanden. Schiff mit der maximalen Anzahl an Personen und Frachtzuladung (Ankunft), soweit vorhanden.
+Zu 1 Bestimmung der Intaktstabilität (Stabilität des unbeschädigten Schiffes)
+
+Für Fahrgastschiffe mit einer Länge von 15 m oder mehr gilt:
+
+Sie müssen in allen in Frage kommenden Beladungszuständen nach Maßgabe der Nummer 3 dieser Regel folgenden Stabilitätskriterien nach Korrektur des Einflusses freier Oberflächen in Bezug auf Flüssigkeiten in Tanks gemäß den Annahmen des Absatzes 3.3 der Entschließung A.749(18) in der geänderten Fassung oder gleichwertigen Annahmen entsprechen.
+
+1. Statische Kriterien
+
+a) Die Fläche unter der Hebelarmkurve bis 15° darf nicht kleiner sein als 0,070 mrad, wenn der maximale Hebelarm bei 15° liegt, und die Fläche darf nicht kleiner sein als 0,055 mrad bis 30°, wenn der maximale Hebelarm bei 30° oder einem größeren Winkel liegt. Liegt der maximale Hebelarm zwischen 15° und 30°, so ist die geforderte Fläche Aφmax in mrad bis zum Winkel, bei dem der maximale Hebelarm auftritt, nach folgender Formel durch lineare Interpolation zu ermitteln:
+
+Aφmax = 0,055 + 0,001 (30° φ max) mrad
+
+b) Die Fläche unter der Hebelarmkurve zwischen den Winkeln 30° und 40° oder zwischen 30° und φf darf nicht kleiner sein als 0,030 mrad.
+
+c) Bei einem Winkel von 30° muss der Hebelarm mindestens 0,20 m groß sein.
+
+d) Der maximale Hebelarm darf nicht bei einem Winkel auftreten, der kleiner als 15° ist.
+
+e) Der anfängliche Wert der Stabilität (G´M) unter Berücksichtigung der freien Flüssigkeitsoberflächen darf nicht kleiner sein als 0,15 m.
+
+f) Unter Einfluss des maximalen Fahrgastmomentes darf das Schiff nicht mehr als 10° krängen. Das maximale Fahrgastmoment muss nicht notwendigerweise mit der maximalen Anzahl an Fahrgästen auftreten.
+
+Die Verteilung der auf einer Seite zusammen drängenden Fahrgäste ist mit 4 Personen/m² anzunehmen.
+
+Das Gewicht eines Fahrgastes ist mit 0,075 t anzunehmen und das Handgepäck pro Fahrgast ist mit 0,005 t anzusetzen.
+
+g) Bei der Fahrt im Drehkreis und unter Einwirkung des unter Buchstabe f berechneten Fahrgastmomentes darf das Schiff nicht mehr als 12° krängen. Das Zentrifugalmoment im Drehkreis ist nach folgender Formel zu berechnen:
+
+MDR = 0,02 (V₀²/LWL) * D * (KG‘ – T/2)
+
+| mit | MDR | krängendes Zentrifugalmoment im Drehkreis [tm] |
+| --- | --- | --- |
+|  | V₀ | Dienstgeschwindigkeit [m/s] |
+|  | D | Deplacement [t] |
+|  | KG‘ | Höhenschwerpunkt über Basis unter Berücksichtigung der freien Flüssigkeitsoberflächen [m] |
+|  | LWL | Länge in der Wasserlinie [m] |
+|  | T | Tiefgang auf halber Schiffslänge [m] |
+
+2. Windkriterium
+
+a) Unter einem seitlichen Winddruck von 0,08 t/m² darf der Neigungswinkel des Schiffes nicht überschritten werden, bei dem der Restfreibord bis zum Schottendeck auf der eintauchenden Seite kleiner als 10 % des vorhandenen Freibords in der aufrechten Lage wird. Dieser Winkel darf nicht größer als 12° werden.
+
+b) Der statische Neigungswinkel infolge seitlichen Winddruckes ergibt sich aus dem Schnittpunkt der Kurve des aufrichtenden mit der Kurve des krängenden Hebelarmes. Das krängende Moment aufgrund von Seitenwind ist nach der folgenden Formel zu berechnen:
+
+hKW = 0,08 * A/D * (lw + T/2) * cos (φ)
+
+| mit | hKW | krängender Hebelarm infolge seitlichen Winddruckes bei einem Neigungswinkel φ [m] |
+| --- | --- | --- |
+|  | A | Überwasserlateralfläche [m²] |
+|  | D | Deplacement [t] |
+|  | lw | Abstand des Schwerpunktes der Fläche A von der Basis [m] |
+|  | T | Tiefgang auf halber Schiffslänge [m] |
+|  | φ | jeweiliger Neigungswinkel [°] |
+
+c) Für Schiffe über 12 m Breite ist nachzuweisen, dass bei dynamischer Einwirkung des Winddruckes rechteckige Fenster oder andere ungeschützte Öffnungen nicht eintauchen.
+
+3. Die folgenden Beladungszustände sind in Bezug auf Stabilität zu berechnen:
+
+a) Schiff in Ballastfahrt ohne Fahrgäste mit vollen Vorräten (Abfahrt)
+
+b) Schiff in Ballastfahrt ohne Fahrgäste mit 10 % der Vorräte (Ankunft)
+
+c) Schiff mit der maximalen Anzahl an Personen und vollen Vorräten (Abfahrt)
+
+d) Schiff mit der maximalen Anzahl an Fahrgäste und 10 % der Vorräte (Ankunft) Die Hebelarmkurven sind mit freiem Trimm und freier Tiefertauchung zu berechnen. Das Gewicht eines Fahrgastes ist mit 0,075 t anzunehmen, und das Handgepäck pro Fahrgast ist mit 0,005 t anzusetzen. Bei Schiffen im Fährverkehr ist außer dem pro Fahrgast mit 0,020 t Gepäck zu rechnen.
+
+e) Schiff mit der maximalen Anzahl an Personen und Frachtzuladung (Abfahrt), soweit vorhanden.
+
+f) Schiff mit der maximalen Anzahl an Personen und Frachtzuladung (Ankunft), soweit vorhanden.
 
 Zu 2 Wasserdichte Unterteilung
 
@@ -3364,19 +5831,39 @@ Zu 3 Flutbare Länge
 
 Zu 4 Zulässige Länge der Abteilungen
 
-Zu 5 Flutbarkeit Wird die Regel 8.4.5 (verringerte Schadensausdehnung) angewendet, kann für den betreffenden Bereich des Schiffes der nächsthöhere Abteilungsfaktor für die Berechnung der Schottenkurve angewendet werden. Grundlage ist der nach Regel 6 erforderliche Abteilungsfaktor.
+Zu 5 Flutbarkeit
 
-Zu 7 Sondervorschriften für die Unterteilung von Schiffen Wird die Regel 8.4.5 (verringerte Schadensausdehnung) angewendet, kann für den betreffenden Bereich des Schiffes der nächsthöhere Abteilungsfaktor für die Berechnung der Schottenkurve angewendet werden. Grundlage ist der nach Regel 6 erforderliche Abteilungsfaktor.
+Wird die Regel 8.4.5 (verringerte Schadensausdehnung) angewendet, kann für den betreffenden Bereich des Schiffes der nächsthöhere Abteilungsfaktor für die Berechnung der Schottenkurve angewendet werden. Grundlage ist der nach Regel 6 erforderliche Abteilungsfaktor.
+
+Zu 7 Sondervorschriften für die Unterteilung von Schiffen
+
+Wird die Regel 8.4.5 (verringerte Schadensausdehnung) angewendet, kann für den betreffenden Bereich des Schiffes der nächsthöhere Abteilungsfaktor für die Berechnung der Schottenkurve angewendet werden. Grundlage ist der nach Regel 6 erforderliche Abteilungsfaktor.
 
 Zu 7.3 Eine Berechnung der Schottenkurve unter Inanspruchnahme von Nischen ist nicht zulässig.
 
 Zu 8 Stabilität beschädigter Schiffe
 
-Zu 8.2.3.3 Bei Anwendung der Regel 8.4.5 (verringerte Schadensausdehnung) ist der Winddruck nach folgender Formel zu ermitteln: GZ (Meter) = (Krängungsmoment/Verdrängung) + 0,10 Der aufrichtende Hebelarm darf bei Anwendung der Regel 8.4.5 nicht weniger als 0,15 m betragen.
+Zu 8.2.3.3 Bei Anwendung der Regel 8.4.5 (verringerte Schadensausdehnung) ist der Winddruck nach folgender Formel zu ermitteln:
+
+GZ (Meter) = (Krängungsmoment/Verdrängung) + 0,10
+
+Der aufrichtende Hebelarm darf bei Anwendung der Regel 8.4.5 nicht weniger als 0,15 m betragen.
 
 Zusätzlich gelten folgende Regeln:
 
-8.4.5 Die Ausdehnung des Schadens kann für einen Teilbereich der Schiffslänge oder über die ganze Schiffslänge abweichend von den Absätzen 4.2 und 4.3 bei Anordnung eines Doppelbodens in den genannten Teilbereichen oder über die gesamte Schiffslänge mit einer Mindesthöhe von 0,60 m, getrennt nach Boden und Seiten, wie folgt angenommen werden: 1.In den Schiffsseiten a)Querausdehnung (gemessen in Höhe der obersten Schottenladelinie von Mallkante Außenhaut rechtwinklig zur Mittellinie): eine Entfernung von 1,00 m;b)Senkrechte Ausdehnung: von der Grundlinie aufwärts unbegrenzt.2.Im Schiffsboden a)Querausdehnung (gemessen in Höhe der obersten Schottenladelinie von Mallkante Außenhaut rechtwinklig zur Mittellinie): eine Entfernung von einem Fünftel der Breite des Schiffes, mindestens aber 3,00 m;b)Senkrechte Ausdehnung: von der Grundlinie aufwärts bis 0,60 m Höhe. In den Schiffsseiten a)Querausdehnung (gemessen in Höhe der obersten Schottenladelinie von Mallkante Außenhaut rechtwinklig zur Mittellinie): eine Entfernung von 1,00 m;b)Senkrechte Ausdehnung: von der Grundlinie aufwärts unbegrenzt. Querausdehnung (gemessen in Höhe der obersten Schottenladelinie von Mallkante Außenhaut rechtwinklig zur Mittellinie): eine Entfernung von 1,00 m; Senkrechte Ausdehnung: von der Grundlinie aufwärts unbegrenzt. Im Schiffsboden a)Querausdehnung (gemessen in Höhe der obersten Schottenladelinie von Mallkante Außenhaut rechtwinklig zur Mittellinie): eine Entfernung von einem Fünftel der Breite des Schiffes, mindestens aber 3,00 m;b)Senkrechte Ausdehnung: von der Grundlinie aufwärts bis 0,60 m Höhe. Querausdehnung (gemessen in Höhe der obersten Schottenladelinie von Mallkante Außenhaut rechtwinklig zur Mittellinie): eine Entfernung von einem Fünftel der Breite des Schiffes, mindestens aber 3,00 m; Senkrechte Ausdehnung: von der Grundlinie aufwärts bis 0,60 m Höhe.
+8.4.5 Die Ausdehnung des Schadens kann für einen Teilbereich der Schiffslänge oder über die ganze Schiffslänge abweichend von den Absätzen 4.2 und 4.3 bei Anordnung eines Doppelbodens in den genannten Teilbereichen oder über die gesamte Schiffslänge mit einer Mindesthöhe von 0,60 m, getrennt nach Boden und Seiten, wie folgt angenommen werden:
+
+1. In den Schiffsseiten
+
+a) Querausdehnung (gemessen in Höhe der obersten Schottenladelinie von Mallkante Außenhaut rechtwinklig zur Mittellinie): eine Entfernung von 1,00 m;
+
+b) Senkrechte Ausdehnung: von der Grundlinie aufwärts unbegrenzt.
+
+2. Im Schiffsboden
+
+a) Querausdehnung (gemessen in Höhe der obersten Schottenladelinie von Mallkante Außenhaut rechtwinklig zur Mittellinie): eine Entfernung von einem Fünftel der Breite des Schiffes, mindestens aber 3,00 m;
+
+b) Senkrechte Ausdehnung: von der Grundlinie aufwärts bis 0,60 m Höhe.
 
 8.4.6 Für den Fall, dass die Ausdehnung des Schadens nach Regel 8.4.5 bemessen wird, gilt für den Bereich des Schiffes, in dem Regel 8.4.5 angewendet wird, mindestens der Zwei-Abteilungsstatus. Die unter Kapitel II-1 Teil A Absatz 1.8 definierte Tauchgrenze muss mindestens 100 mm unterhalb Oberkante Schottendeck an der Seite des Schiffes verlaufen.
 
@@ -3396,45 +5883,71 @@ Zusätzlich gelten folgende Regeln:
 
 Zu 13 Öffnungen in wasserdichten Schotten
 
-Zu 13.5.4 Zusätzlich gilt folgende Regel: Bei Anwendung der Regel 8.4.5 gilt: Die Anordnung der wasserdichten Türen und ihrer Steuerungen muss derart sein, dass der Betrieb der wasserdichten Türen außerhalb des beschädigten Bereichs des Schiffes nicht beeinträchtigt wird, wenn das Schiff eine Beschädigung innerhalb des Leckbereichs von 1,00 m von Mallkante Außenhaut erleidet, wobei dieser Abstand in Höhe der obersten Schottenladelinie rechtwinklig zur Mittelschiffsebene gemessen wird.
+Zu 13.5.4 Zusätzlich gilt folgende Regel:
 
-Zu 13.7.1.2.2 Zusätzlich gilt folgende Regel: Bei Anwendung der Regel 8.4.5 gilt: Die Tür muss sich oberhalb des Doppelbodens und außerhalb des Leckbereichs von 1,00 m befinden.
+Bei Anwendung der Regel 8.4.5 gilt: Die Anordnung der wasserdichten Türen und ihrer Steuerungen muss derart sein, dass der Betrieb der wasserdichten Türen außerhalb des beschädigten Bereichs des Schiffes nicht beeinträchtigt wird, wenn das Schiff eine Beschädigung innerhalb des Leckbereichs von 1,00 m von Mallkante Außenhaut erleidet, wobei dieser Abstand in Höhe der obersten Schottenladelinie rechtwinklig zur Mittelschiffsebene gemessen wird.
 
-Zu 13.9.3 Zusätzlich gelten folgende Regeln: Sind zwei benachbarte wasserdichte Abteilungen durch eine wasserdichte Tür in einem wasserdichten Schott begehbar und dient diese wasserdichte Tür als Sekundär-Fluchtweg aus einem Salon oder sonstigen für Fahrgäste vorgesehenen Räumen, so wird das Offenbleiben als unbedingt notwendig angesehen. Eine solche wasserdichte Tür muss in den Stabilitätsunterlagen des Schiffes deutlich angegeben sein und muss jederzeit geschlossen werden können. Die Abteilungslängen dürfen für die Abteilungen, die an diese wasserdichte Tür angrenzen, die maximalen flutbaren Längen nach den Regeln 2 bis 5 unter Verwendung eines kleineren als in Regel 6 erforderlichen Abteilungsfaktors nicht überschreiten.
+Zu 13.7.1.2.2 Zusätzlich gilt folgende Regel:
+
+Bei Anwendung der Regel 8.4.5 gilt: Die Tür muss sich oberhalb des Doppelbodens und außerhalb des Leckbereichs von 1,00 m befinden.
+
+Zu 13.9.3 Zusätzlich gelten folgende Regeln:
+
+Sind zwei benachbarte wasserdichte Abteilungen durch eine wasserdichte Tür in einem wasserdichten Schott begehbar und dient diese wasserdichte Tür als Sekundär-Fluchtweg aus einem Salon oder sonstigen für Fahrgäste vorgesehenen Räumen, so wird das Offenbleiben als unbedingt notwendig angesehen. Eine solche wasserdichte Tür muss in den Stabilitätsunterlagen des Schiffes deutlich angegeben sein und muss jederzeit geschlossen werden können. Die Abteilungslängen dürfen für die Abteilungen, die an diese wasserdichte Tür angrenzen, die maximalen flutbaren Längen nach den Regeln 2 bis 5 unter Verwendung eines kleineren als in Regel 6 erforderlichen Abteilungsfaktors nicht überschreiten.
 
 Zu 17-1 Wasserdichtigkeit von Ro-Ro-Deck (Schottendeck) bis zu den unten liegenden Räumen
 
-Zu 17-1.1.1 Zusätzlich gilt folgende Regel: Absatz 1.1 ist auf Ro-Ro-Fahrgastschiffe nicht anzuwenden wenn die Höhe des Ro-Ro-Decks oberhalb der Wasserlinie mit den Niedergängen in das Schiff nicht niedriger als 3,00 m ist.
+Zu 17-1.1.1 Zusätzlich gilt folgende Regel:
+
+Absatz 1.1 ist auf Ro-Ro-Fahrgastschiffe nicht anzuwenden wenn die Höhe des Ro-Ro-Decks oberhalb der Wasserlinie mit den Niedergängen in das Schiff nicht niedriger als 3,00 m ist.
 
 Zu Teil C Maschinenanlagen
 
 Zu 3 Lenzpumpenanlagen
 
-Zu 3.2.9 Zusätzlich gilt folgende Regel: Bei Anwendung der Regel B/8.4.5 gilt: Wenn das Rohr in irgendeinem Teil des Schiffes näher als 1,00 m, gemessen in Höhe der obersten Schottenladelinie rechtwinklig zur Mittelschiffebene, an der Schiffsseite oder in einem Rohrtunnel verlegt ist, muss es in der Abteilung, in der sich der Lenzsauger befindet, mit einem Rückschlagventil versehen sein.
+Zu 3.2.9 Zusätzlich gilt folgende Regel:
 
-Zu 3.2.10 Zusätzlich gilt folgende Regel: Bei Anwendung der Regel B/8.4.5 gilt: Außerdem darf die Beschädigung einer Pumpe oder ihres Anschlussrohrs zur Hauptlenzleitung, wenn sich beide in geringerem Abstand als 1,00 m von der Außenhaut befinden, das Lenzsystem nicht außer Betrieb setzen.
+Bei Anwendung der Regel B/8.4.5 gilt: Wenn das Rohr in irgendeinem Teil des Schiffes näher als 1,00 m, gemessen in Höhe der obersten Schottenladelinie rechtwinklig zur Mittelschiffebene, an der Schiffsseite oder in einem Rohrtunnel verlegt ist, muss es in der Abteilung, in der sich der Lenzsauger befindet, mit einem Rückschlagventil versehen sein.
+
+Zu 3.2.10 Zusätzlich gilt folgende Regel:
+
+Bei Anwendung der Regel B/8.4.5 gilt: Außerdem darf die Beschädigung einer Pumpe oder ihres Anschlussrohrs zur Hauptlenzleitung, wenn sich beide in geringerem Abstand als 1,00 m von der Außenhaut befinden, das Lenzsystem nicht außer Betrieb setzen.
 
 Zu Teil D Elektrische Anlagen
 
 Zu 3 Notstromquelle
 
-Zu 3.1 Zusätzlich gilt folgende Regel: Die Unterbringung der unabhängigen Notstromquelle mit einer Notschalttafel ist unterhalb des Schottendecks möglich, wenn eine zweite redundante Notstromtafel vorhanden ist. Beide Notschalttafeln sind in getrennten Abteilungen hinsichtlich Brandschutz und Leckstabilität unterzubringen, wenn eine zweite Notschalttafel vorhanden ist und der Betrieb der Notstromquelle unter allen Umständen (auch in Leckfällen) möglich ist.
+Zu 3.1 Zusätzlich gilt folgende Regel:
+
+Die Unterbringung der unabhängigen Notstromquelle mit einer Notschalttafel ist unterhalb des Schottendecks möglich, wenn eine zweite redundante Notstromtafel vorhanden ist. Beide Notschalttafeln sind in getrennten Abteilungen hinsichtlich Brandschutz und Leckstabilität unterzubringen, wenn eine zweite Notschalttafel vorhanden ist und der Betrieb der Notstromquelle unter allen Umständen (auch in Leckfällen) möglich ist.
 
 Zu Kapitel II-2 Brandschutz, Feueranzeige und Feuerlöschung
 
 Zu Teil B Brandschutzmaßnahmen
 
-Zu 6 Fluchtwege Gesellschaftsräume unter dem Schottendeck, welche den Anforderungen der Regel II-1/B/8.4.5 entsprechen, müssen mindestens zwei Fluchtwege haben, von denen mindestens einer nicht durch wasserdichte Türen führt. Die Fluchtwege müssen an gegenüberliegenden Enden des Raumes angeordnet sein. Die maximale Entfernung zu einem der Fluchtwege darf 8 m nicht überschreiten. Eine wasserdichte Tür, welche einen der Fluchtwege bildet, muss mindestens 0,90 m breit sein. Die Breite der Treppe muss den Anforderungen von Regel 6.1.5.a genügen, wobei die geforderte Gesamtbreite gleichmäßig auf die im Raum vorhandenen Treppen aufzuteilen ist.
+Zu 6 Fluchtwege
 
-Zu 6.1.1 Zusätzlich gilt folgende Regel: Werden für die Beurteilung von Treppen, Leitern, Flure und Türen Annahmen für die Unwirksamkeit durch Beschädigung bei Kollision getroffen, so wird die Schadensausdehnung mit 1,00 m (gemessen in Höhe der obersten Schottenladelinie von Mallkante Außenhaut rechtwinklig zur Mittellinie) angenommen, sofern sich der betrachtete Punkt mindestens 0,60 m über Basis befindet.
+Gesellschaftsräume unter dem Schottendeck, welche den Anforderungen der Regel II-1/B/8.4.5 entsprechen, müssen mindestens zwei Fluchtwege haben, von denen mindestens einer nicht durch wasserdichte Türen führt. Die Fluchtwege müssen an gegenüberliegenden Enden des Raumes angeordnet sein. Die maximale Entfernung zu einem der Fluchtwege darf 8 m nicht überschreiten. Eine wasserdichte Tür, welche einen der Fluchtwege bildet, muss mindestens 0,90 m breit sein. Die Breite der Treppe muss den Anforderungen von Regel 6.1.5.a genügen, wobei die geforderte Gesamtbreite gleichmäßig auf die im Raum vorhandenen Treppen aufzuteilen ist.
 
-Zu 6.1.5 Diese Regel gilt ohne 6.1.5a für Schiffe ab einer Länge von 24 m mit folgendem Zusatz: Abhängig von der Anordnung der Einbootungsstationen, der Anzahl der Decks, der Anordnung der Feuerzonen, der Lage und Anzahl der Fluchtwege sowie dem Evakuierungskonzept auf Basis der MSC-Rundschreiben 1166 (Richtlinien für eine vereinfachte Evakuierungsanalyse für Hochgeschwindigkeits-Fahrgastschiffe) und 1238 (Richtlinien für Evakuierungsanalysen für neue und vorhandene Fahrgastschiffe) (VkBl. 2011 S. 711) kann auf einen entsprechend den Absätzen 6.1.1 und 6.1.2 geforderten Treppenschacht verzichtet werden.
+Zu 6.1.1 Zusätzlich gilt folgende Regel:
 
-6.1.5.5 Zusätzlich gilt folgende Regel: Die Treppenvorflächen auf jeder Decksebene müssen eine Grundfläche von mindestens 2 m2 haben und müssen, wenn sie für mehr als 80 Personen vorgesehen sind, für jeweils weitere 40 Personen 1 m2 größer sein, brauchen jedoch insgesamt nicht größer als 10 m2 zu sein, mit Ausnahme derjenigen Treppenvorflächen, bei denen ein unmittelbarer Zugang von Gesellschaftsräumen zum Treppenschacht besteht.
+Werden für die Beurteilung von Treppen, Leitern, Flure und Türen Annahmen für die Unwirksamkeit durch Beschädigung bei Kollision getroffen, so wird die Schadensausdehnung mit 1,00 m (gemessen in Höhe der obersten Schottenladelinie von Mallkante Außenhaut rechtwinklig zur Mittellinie) angenommen, sofern sich der betrachtete Punkt mindestens 0,60 m über Basis befindet.
+
+Zu 6.1.5 Diese Regel gilt ohne 6.1.5a für Schiffe ab einer Länge von 24 m mit folgendem Zusatz:
+
+Abhängig von der Anordnung der Einbootungsstationen, der Anzahl der Decks, der Anordnung der Feuerzonen, der Lage und Anzahl der Fluchtwege sowie dem Evakuierungskonzept auf Basis der MSC-Rundschreiben 1166 (Richtlinien für eine vereinfachte Evakuierungsanalyse für Hochgeschwindigkeits-Fahrgastschiffe) und 1238 (Richtlinien für Evakuierungsanalysen für neue und vorhandene Fahrgastschiffe) (VkBl. 2011 S. 711) kann auf einen entsprechend den Absätzen 6.1.1 und 6.1.2 geforderten Treppenschacht verzichtet werden.
+
+6.1.5.5 Zusätzlich gilt folgende Regel:
+
+Die Treppenvorflächen auf jeder Decksebene müssen eine Grundfläche von mindestens 2 m² haben und müssen, wenn sie für mehr als 80 Personen vorgesehen sind, für jeweils weitere 40 Personen 1 m² größer sein, brauchen jedoch insgesamt nicht größer als 10 m² zu sein, mit Ausnahme derjenigen Treppenvorflächen, bei denen ein unmittelbarer Zugang von Gesellschaftsräumen zum Treppenschacht besteht.
 
 Zu 6-1 Fluchtwege auf Ro-Ro-Fahrgastschiffen
 
 Zu 6-1.3 Die Evakuierungsuntersuchung ist in Anlehnung an die vorläufigen Richtlinien für Evakuierungsanalysen für Hochgeschwindigkeits-Fahrgastschiffe (MSC Circ. 1001), in der jeweils geltenden Fassung, mit einer Evakuierungszeit von maximal 30 min durchzuführen.
+
+Zu Abschnitt 2
+
+Sicherheitsanforderungen an neue in der Inlandfahrt eingesetzte Fahrgastschiffe, deren Kiel am oder nach dem 19. September 2021 gelegt wird oder wurde oder die sich vor diesem Zeitpunkt in einem entsprechenden Bauzustand befanden
 
 Zu Kapitel II-1 Bauart der Schiffe
 
@@ -3443,3 +5956,7 @@ Zu Teil B Intaktstabilität, Unterteilung und Leckstabilität
 Es gelten die Anforderungen der einschlägigen Bestimmungen des Kapitels II-1 Teile B bis B-4 des SOLAS-Übereinkommens soweit nicht nachfolgend etwas Abweichendes bestimmt ist:
 
 Der in Teil B-1, Regel 6.2.3 des SOLAS-Übereinkommens zu berechnende Unterteilungsfaktor R für Fahrgastschiffe wird als 0,95 R festgesetzt.
+
+φmax ist der Winkel, bei dem die Hebelarmkurve das Maximum erreicht.
+
+φf ist der Winkel, bei dem die erste ungeschützte Öffnung zu Wasser kommt.

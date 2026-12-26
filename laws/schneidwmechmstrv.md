@@ -98,11 +98,69 @@ Im Präzisionswerkzeugmechaniker-Handwerk sind zum Zwecke der Meisterprüfung fo
 
 (2) In jedem der nachfolgend aufgeführten Handlungsfelder ist mindestens eine komplexe fallbezogene Aufgabe zu bearbeiten. Die fallbezogenen Aufgaben sind handwerksspezifisch, wobei die in den Handlungsfeldern aufgeführten Qualifikationen auch handlungsfeldübergreifend verknüpft werden können.
 
-1. Konstruktions- und Fertigungstechnik Der Prüfling hat nachzuweisen, dass er in der Lage ist, konstruktions- und fertigungstechnische Aufgaben unter Berücksichtigung wirtschaftlicher und ökologischer Aspekte in einem Präzisionswerkzeugmechanikerbetrieb zu bearbeiten. Dabei soll er berufsbezogene Sachverhalte analysieren und bewerten. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis h aufgeführten Qualifikationen verknüpft werden: a)Konstruktionsunterlagen sowie Stücklisten erstellen und prüfen,b)Arten, Eigenschaften und Verarbeitung von Werkstoffen und Werkstoffverbindungen sowie von Hilfs- und Betriebsstoffen beurteilen; Verwendungszwecken zuordnen,c)Werkstoffe für Schneid- oder Zerspanwerkzeuge und Oberflächenbehandlung von Schneid- oder Zerspanwerkzeugen für unterschiedliche Einsatzbedingungen bestimmen und begründen sowie Alternativen aufzeigen,d)Schneid- oder Zerspanwerkzeuge nach den Einsatzbedingungen, insbesondere unter Berücksichtigung der Werkstoffe, der Oberflächenbeschaffenheit und der Schnittleistung auswählen und Auswahl begründen,e)Lösungen zur Optimierung von Schneid- oder Zerspanwerkzeugen erarbeiten, bewerten und korrigieren,f)vorgegebene Konstruktionen von Schneid- oder Zerspanwerkzeugen und Sonderwerkzeugen nach Einsatzbedingungen prüfen und beurteilen,g)Werkzeugmaschinen und Verfahren für die Herstellung von Schneid- oder Zerspanwerkzeugen, unter besonderer Berücksichtigung von Schleifoperationen, auswählen; Auswahl, insbesondere im Hinblick auf Festigkeit, Statik und Dynamik, begründen,h)Betriebsanleitungen, insbesondere für den Einsatz von Kühlschmierstoffen, nach vorgegebenen Datenblättern erstellen; Konstruktionsunterlagen sowie Stücklisten erstellen und prüfen, Arten, Eigenschaften und Verarbeitung von Werkstoffen und Werkstoffverbindungen sowie von Hilfs- und Betriebsstoffen beurteilen; Verwendungszwecken zuordnen, Werkstoffe für Schneid- oder Zerspanwerkzeuge und Oberflächenbehandlung von Schneid- oder Zerspanwerkzeugen für unterschiedliche Einsatzbedingungen bestimmen und begründen sowie Alternativen aufzeigen, Schneid- oder Zerspanwerkzeuge nach den Einsatzbedingungen, insbesondere unter Berücksichtigung der Werkstoffe, der Oberflächenbeschaffenheit und der Schnittleistung auswählen und Auswahl begründen, Lösungen zur Optimierung von Schneid- oder Zerspanwerkzeugen erarbeiten, bewerten und korrigieren, vorgegebene Konstruktionen von Schneid- oder Zerspanwerkzeugen und Sonderwerkzeugen nach Einsatzbedingungen prüfen und beurteilen, Werkzeugmaschinen und Verfahren für die Herstellung von Schneid- oder Zerspanwerkzeugen, unter besonderer Berücksichtigung von Schleifoperationen, auswählen; Auswahl, insbesondere im Hinblick auf Festigkeit, Statik und Dynamik, begründen, Betriebsanleitungen, insbesondere für den Einsatz von Kühlschmierstoffen, nach vorgegebenen Datenblättern erstellen;
+1. Konstruktions- und Fertigungstechnik
 
-2. Auftragsabwicklung Der Prüfling hat nachzuweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse in einem Präzisionswerkzeugmechanikerbetrieb, auch unter Anwendung branchenüblicher Software, erfolgs-, kunden- und qualitätsorientiert zu planen, deren Durchführung zu kontrollieren und sie abzuschließen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis i aufgeführten Qualifikationen verknüpft werden: a)Möglichkeiten der Auftragsbeschaffung darstellen,b)Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen,c)Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Fertigungs- und Instandsetzungstechnik, des Einsatzes von Personal, Material, Maschinen und Geräten bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen,d)berufsbezogene rechtliche Vorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden, insbesondere Haftung bei der Herstellung, der Instandhaltung und bei Dienstleistungen beurteilen,e)Arbeitspläne, Skizzen und Zeichnungen erarbeiten sowie vorgegebene Arbeitspläne, Skizzen und Zeichnungen bewerten und korrigieren; dabei auch Informations- und Kommunikationssysteme anwenden,f)auftragsbezogenen Einsatz von Material, Werkstoffen, Maschinen und Geräten bestimmen und begründen,g)Unteraufträge vergeben und kontrollieren,h)im Kundenkontakt Schadensaufnahme an Schneid- oder Zerspanwerkzeugen darstellen, Instandsetzungsmethoden vorschlagen und die erforderliche Abwicklung festlegen,i)Nachkalkulation durchführen; Möglichkeiten der Auftragsbeschaffung darstellen, Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen, Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Fertigungs- und Instandsetzungstechnik, des Einsatzes von Personal, Material, Maschinen und Geräten bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen, berufsbezogene rechtliche Vorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden, insbesondere Haftung bei der Herstellung, der Instandhaltung und bei Dienstleistungen beurteilen, Arbeitspläne, Skizzen und Zeichnungen erarbeiten sowie vorgegebene Arbeitspläne, Skizzen und Zeichnungen bewerten und korrigieren; dabei auch Informations- und Kommunikationssysteme anwenden, auftragsbezogenen Einsatz von Material, Werkstoffen, Maschinen und Geräten bestimmen und begründen, Unteraufträge vergeben und kontrollieren, im Kundenkontakt Schadensaufnahme an Schneid- oder Zerspanwerkzeugen darstellen, Instandsetzungsmethoden vorschlagen und die erforderliche Abwicklung festlegen, Nachkalkulation durchführen;
+Der Prüfling hat nachzuweisen, dass er in der Lage ist, konstruktions- und fertigungstechnische Aufgaben unter Berücksichtigung wirtschaftlicher und ökologischer Aspekte in einem Präzisionswerkzeugmechanikerbetrieb zu bearbeiten. Dabei soll er berufsbezogene Sachverhalte analysieren und bewerten. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis h aufgeführten Qualifikationen verknüpft werden:
 
-3. Betriebsführung und Betriebsorganisation Der Prüfling hat nachzuweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation in einem Präzisionswerkzeugmechanikerbetrieb unter Berücksichtigung der rechtlichen Vorschriften, auch unter Anwendung von Informations- und Kommunikationssystemen, wahrzunehmen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis i aufgeführten Qualifikationen verknüpft werden: a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln,c)Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten,d)Bedeutung des betrieblichen Qualitätsmanagements für den Unternehmenserfolg darstellen, Maßnahmen des Qualitätsmanagements festlegen und begründen,e)Aufgaben der Personalverwaltung wahrnehmen; Notwendigkeit der Personalentwicklung, insbesondere in Abhängigkeit von Auftragslage und Auftragsabwicklung, begründen,f)betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,g)gewerkspezifische Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen,h)Nutzen des Einsatzes von Informations- und Kommunikationssystemen, insbesondere für Kundenbindung und -pflege sowie Warenwirtschaft begründen,i)Nutzen zwischenbetrieblicher Kooperationen auftragsbezogen prüfen, Konsequenzen, insbesondere für die betriebsinterne Organisation sowie das betriebliche Personalwesen, aufzeigen und bewerten. betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln, Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten, Bedeutung des betrieblichen Qualitätsmanagements für den Unternehmenserfolg darstellen, Maßnahmen des Qualitätsmanagements festlegen und begründen, Aufgaben der Personalverwaltung wahrnehmen; Notwendigkeit der Personalentwicklung, insbesondere in Abhängigkeit von Auftragslage und Auftragsabwicklung, begründen, betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen, gewerkspezifische Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen, Nutzen des Einsatzes von Informations- und Kommunikationssystemen, insbesondere für Kundenbindung und -pflege sowie Warenwirtschaft begründen, Nutzen zwischenbetrieblicher Kooperationen auftragsbezogen prüfen, Konsequenzen, insbesondere für die betriebsinterne Organisation sowie das betriebliche Personalwesen, aufzeigen und bewerten.
+a) Konstruktionsunterlagen sowie Stücklisten erstellen und prüfen,
+
+b) Arten, Eigenschaften und Verarbeitung von Werkstoffen und Werkstoffverbindungen sowie von Hilfs- und Betriebsstoffen beurteilen; Verwendungszwecken zuordnen,
+
+c) Werkstoffe für Schneid- oder Zerspanwerkzeuge und Oberflächenbehandlung von Schneid- oder Zerspanwerkzeugen für unterschiedliche Einsatzbedingungen bestimmen und begründen sowie Alternativen aufzeigen,
+
+d) Schneid- oder Zerspanwerkzeuge nach den Einsatzbedingungen, insbesondere unter Berücksichtigung der Werkstoffe, der Oberflächenbeschaffenheit und der Schnittleistung auswählen und Auswahl begründen,
+
+e) Lösungen zur Optimierung von Schneid- oder Zerspanwerkzeugen erarbeiten, bewerten und korrigieren,
+
+f) vorgegebene Konstruktionen von Schneid- oder Zerspanwerkzeugen und Sonderwerkzeugen nach Einsatzbedingungen prüfen und beurteilen,
+
+g) Werkzeugmaschinen und Verfahren für die Herstellung von Schneid- oder Zerspanwerkzeugen, unter besonderer Berücksichtigung von Schleifoperationen, auswählen; Auswahl, insbesondere im Hinblick auf Festigkeit, Statik und Dynamik, begründen,
+
+h) Betriebsanleitungen, insbesondere für den Einsatz von Kühlschmierstoffen, nach vorgegebenen Datenblättern erstellen;
+
+2. Auftragsabwicklung
+
+Der Prüfling hat nachzuweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse in einem Präzisionswerkzeugmechanikerbetrieb, auch unter Anwendung branchenüblicher Software, erfolgs-, kunden- und qualitätsorientiert zu planen, deren Durchführung zu kontrollieren und sie abzuschließen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis i aufgeführten Qualifikationen verknüpft werden:
+
+a) Möglichkeiten der Auftragsbeschaffung darstellen,
+
+b) Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen,
+
+c) Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Fertigungs- und Instandsetzungstechnik, des Einsatzes von Personal, Material, Maschinen und Geräten bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen,
+
+d) berufsbezogene rechtliche Vorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden, insbesondere Haftung bei der Herstellung, der Instandhaltung und bei Dienstleistungen beurteilen,
+
+e) Arbeitspläne, Skizzen und Zeichnungen erarbeiten sowie vorgegebene Arbeitspläne, Skizzen und Zeichnungen bewerten und korrigieren; dabei auch Informations- und Kommunikationssysteme anwenden,
+
+f) auftragsbezogenen Einsatz von Material, Werkstoffen, Maschinen und Geräten bestimmen und begründen,
+
+g) Unteraufträge vergeben und kontrollieren,
+
+h) im Kundenkontakt Schadensaufnahme an Schneid- oder Zerspanwerkzeugen darstellen, Instandsetzungsmethoden vorschlagen und die erforderliche Abwicklung festlegen,
+
+i) Nachkalkulation durchführen;
+
+3. Betriebsführung und Betriebsorganisation
+
+Der Prüfling hat nachzuweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation in einem Präzisionswerkzeugmechanikerbetrieb unter Berücksichtigung der rechtlichen Vorschriften, auch unter Anwendung von Informations- und Kommunikationssystemen, wahrzunehmen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis i aufgeführten Qualifikationen verknüpft werden:
+
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
+
+b) betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln,
+
+c) Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten,
+
+d) Bedeutung des betrieblichen Qualitätsmanagements für den Unternehmenserfolg darstellen, Maßnahmen des Qualitätsmanagements festlegen und begründen,
+
+e) Aufgaben der Personalverwaltung wahrnehmen; Notwendigkeit der Personalentwicklung, insbesondere in Abhängigkeit von Auftragslage und Auftragsabwicklung, begründen,
+
+f) betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,
+
+g) gewerkspezifische Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen,
+
+h) Nutzen des Einsatzes von Informations- und Kommunikationssystemen, insbesondere für Kundenbindung und -pflege sowie Warenwirtschaft begründen,
+
+i) Nutzen zwischenbetrieblicher Kooperationen auftragsbezogen prüfen, Konsequenzen, insbesondere für die betriebsinterne Organisation sowie das betriebliche Personalwesen, aufzeigen und bewerten.
 
 ### § 9 — Prüfungsdauer und Bestehen des Teils II
 

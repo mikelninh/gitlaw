@@ -19,6 +19,8 @@ Das Bundesministerium für Arbeit und Soziales überträgt seine Befugnisse zum 
 
 3. den Vorstand der Sozialversicherung für Landwirtschaft, Forsten und Gartenbau.
 
+Soweit für einen Fachbereich der Hochschule des Bundes für öffentliche Verwaltung eine gemeinsame Zuständigkeit mehrerer Vorstände besteht, sind diese Vorstände auch für den Erlass der besonderen Lehrverpflichtungsverordnung gemeinsam zuständig.
+
 ### § 2 — Inkrafttreten
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft.

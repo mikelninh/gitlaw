@@ -136,9 +136,15 @@ Die Erhebungen erstrecken sich auf:
 
 (7) Bei den in § 2 Nummer 1 genannten Einrichtungen mit kameralistischem Rechnungswesen werden die Ausgaben und Einnahmen erfasst. Bei Einrichtungen mit kaufmännischem Rechnungswesen werden die Aufwendungen, Erträge und Investitionsausgaben erfasst. Des Weiteren wird die Bezeichnung der Hochschule erfasst. Die Erfassung nach den Sätzen 1 und 2 erfolgt jeweils einschließlich der auf Verwahrkonten bewirtschafteten Drittmittel und der internen Leistungsverrechnungen:
 
-1. jährlich: a)nach Arten;b)in fachlicher und organisatorischer Gliederung; nach Arten; in fachlicher und organisatorischer Gliederung;
+1. jährlich:
+
+a) nach Arten;
+
+b) in fachlicher und organisatorischer Gliederung;
 
 2. vierteljährlich: nach Arten.
+
+Die Erfassung der Drittmittel erfolgt zusätzlich nach Mittelgebern und Zweckbestimmung.
 
 ### § 4 — Erhebungsmerkmale bei Einrichtungen nach § 2 Nummer 1 und 2 (Hochschulen, Hochschulkliniken sowie staatliche und kirchliche Prüfungsämter)
 
@@ -248,7 +254,11 @@ Bei den in § 2 Nummer 1 und 2 genannten Einrichtungen werden für die Prüfungs
 
 (5) Bei den in § 2 Nummer 3 genannten Einrichtungen mit kameralistischem Rechnungswesen werden die Ausgaben und Einnahmen erfasst. Bei Einrichtungen mit kaufmännischem Rechnungswesen werden die Aufwendungen, Erträge und Investitionsausgaben erfasst. Des Weiteren wird die Bezeichnung der Berufsakademie erfasst:
 
-1. jährlich: a)nach Arten;b)in fachlicher und organisatorischer Gliederung; nach Arten; in fachlicher und organisatorischer Gliederung;
+1. jährlich:
+
+a) nach Arten;
+
+b) in fachlicher und organisatorischer Gliederung;
 
 2. vierteljährlich: nach Arten.
 
@@ -256,9 +266,57 @@ Bei den in § 2 Nummer 1 und 2 genannten Einrichtungen werden für die Prüfungs
 
 (1) Das Statistische Bundesamt und die statistischen Ämter der Länder führen eine Studienverlaufsstatistik mit den folgenden nach § 3 Absatz 1 sowie den §§ 4 und 5 vorliegenden Angaben durch:
 
-1. für Studierende und Prüfungsteilnehmende: a)Geschlecht;b)Geburtsmonat und -jahr;c)Staatsangehörigkeit nach Ländergruppen zusammengefasst;d)Land, Jahr des Erwerbs und Art der Hochschulzugangsberechtigung; bei Erwerb der Hochschulzugangsberechtigung außerhalb der Bundesrepublik Deutschland der Staat des Erwerbs;e)berufspraktische Tätigkeit vor Aufnahme des Studiums;f)Bezeichnung der Hochschule;g)Bezeichnung der Hochschule der Ersteinschreibung; bei Ersteinschreibung außerhalb der Bundesrepublik Deutschland der Staat der Ersteinschreibung;h)erster Studiengang;i)Art der Studienunterbrechung;j)Staat, in dem der vorherige Hochschulabschluss erworben wurde;k)Art, Fach, Monat und Jahr des Prüfungsabschlusses; Semester und Jahr der Exmatrikulation;l)Prüfungserfolg und Gesamtnote abgelegter Prüfungen;m)Hochschulsemester;n)bei studienbezogenen Aufenthalten im Ausland: Art des Aufenthalts; Dauer des Aufenthalts in Monaten; Staat des Aufenthalts; Art des Mobilitätsprogramms; Geschlecht; Geburtsmonat und -jahr; Staatsangehörigkeit nach Ländergruppen zusammengefasst; Land, Jahr des Erwerbs und Art der Hochschulzugangsberechtigung; bei Erwerb der Hochschulzugangsberechtigung außerhalb der Bundesrepublik Deutschland der Staat des Erwerbs; berufspraktische Tätigkeit vor Aufnahme des Studiums; Bezeichnung der Hochschule; Bezeichnung der Hochschule der Ersteinschreibung; bei Ersteinschreibung außerhalb der Bundesrepublik Deutschland der Staat der Ersteinschreibung; erster Studiengang; Art der Studienunterbrechung; Staat, in dem der vorherige Hochschulabschluss erworben wurde; Art, Fach, Monat und Jahr des Prüfungsabschlusses; Semester und Jahr der Exmatrikulation; Prüfungserfolg und Gesamtnote abgelegter Prüfungen; Hochschulsemester; bei studienbezogenen Aufenthalten im Ausland: Art des Aufenthalts; Dauer des Aufenthalts in Monaten; Staat des Aufenthalts; Art des Mobilitätsprogramms;
+1. für Studierende und Prüfungsteilnehmende:
 
-2. für Promovierende: a)Geschlecht;b)Geburtsmonat und -jahr;c)Staatsangehörigkeit nach Ländergruppen zusammengefasst;d)Staat, in dem der vorherige Hochschulabschluss erworben wurde;e)Bezeichnung der Hochschule, an der promoviert wird;f)Art der Promotion;g)Promotionsfach;h)Art der Registrierung als Promovierender;i)Monat und Jahr des Promotionsbeginns und der Beendigung des Promotionsverfahrens;j)Immatrikulation als Promotionsstudierender. Geschlecht; Geburtsmonat und -jahr; Staatsangehörigkeit nach Ländergruppen zusammengefasst; Staat, in dem der vorherige Hochschulabschluss erworben wurde; Bezeichnung der Hochschule, an der promoviert wird; Art der Promotion; Promotionsfach; Art der Registrierung als Promovierender; Monat und Jahr des Promotionsbeginns und der Beendigung des Promotionsverfahrens; Immatrikulation als Promotionsstudierender.
+a) Geschlecht;
+
+b) Geburtsmonat und -jahr;
+
+c) Staatsangehörigkeit nach Ländergruppen zusammengefasst;
+
+d) Land, Jahr des Erwerbs und Art der Hochschulzugangsberechtigung; bei Erwerb der Hochschulzugangsberechtigung außerhalb der Bundesrepublik Deutschland der Staat des Erwerbs;
+
+e) berufspraktische Tätigkeit vor Aufnahme des Studiums;
+
+f) Bezeichnung der Hochschule;
+
+g) Bezeichnung der Hochschule der Ersteinschreibung; bei Ersteinschreibung außerhalb der Bundesrepublik Deutschland der Staat der Ersteinschreibung;
+
+h) erster Studiengang;
+
+i) Art der Studienunterbrechung;
+
+j) Staat, in dem der vorherige Hochschulabschluss erworben wurde;
+
+k) Art, Fach, Monat und Jahr des Prüfungsabschlusses; Semester und Jahr der Exmatrikulation;
+
+l) Prüfungserfolg und Gesamtnote abgelegter Prüfungen;
+
+m) Hochschulsemester;
+
+n) bei studienbezogenen Aufenthalten im Ausland: Art des Aufenthalts; Dauer des Aufenthalts in Monaten; Staat des Aufenthalts; Art des Mobilitätsprogramms;
+
+2. für Promovierende:
+
+a) Geschlecht;
+
+b) Geburtsmonat und -jahr;
+
+c) Staatsangehörigkeit nach Ländergruppen zusammengefasst;
+
+d) Staat, in dem der vorherige Hochschulabschluss erworben wurde;
+
+e) Bezeichnung der Hochschule, an der promoviert wird;
+
+f) Art der Promotion;
+
+g) Promotionsfach;
+
+h) Art der Registrierung als Promovierender;
+
+i) Monat und Jahr des Promotionsbeginns und der Beendigung des Promotionsverfahrens;
+
+j) Immatrikulation als Promotionsstudierender.
 
 (2) Das jeweils zuständige statistische Landesamt bildet für jede Studierende und jeden Studierenden, jede Prüfungsteilnehmende und jeden Prüfungsteilnehmenden sowie jede Promovierende und jeden Promovierenden ein eindeutiges verschlüsseltes und nicht rückverfolgbares Pseudonym nach dem jeweiligen Stand der Technik aus den Hilfsmerkmalen nach § 9 Absatz 1 Nummer 3 sowie den Angaben zu folgenden Erhebungsmerkmalen:
 

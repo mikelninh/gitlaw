@@ -2,7 +2,7 @@
 
 **Abkürzung:** PflBG
 **Ausfertigungsdatum:** 2017-07-17
-**Stand:** Zuletzt geändert durch Art. 3 G v. 28.10.2025 I Nr. 259
+**Stand:** Zuletzt geändert durch Art. 5 G v. 22.12.2025 I Nr. 371
 
 ---
 
@@ -28,6 +28,8 @@ Die Erlaubnis zum Führen der Berufsbezeichnung ist auf Antrag zu erteilen, wenn
 
 4. über die für die Ausübung des Berufs erforderlichen Kenntnisse der deutschen Sprache verfügt.
 
+> (+++ § 2: Zur Anwendung vgl. § 58 Abs. 3 +++) (+++ § 2 Nr. 2 bis 4: Zur Anwendung vgl. § 11 Abs. 2 +++)
+
 ### § 3 — Rücknahme, Widerruf und Ruhen der Erlaubnis
 
 (1) Die Erlaubnis ist zurückzunehmen, wenn bei Erteilung der Erlaubnis entweder die Voraussetzung nach § 2 Nummer 1 oder die Voraussetzung nach § 2 Nummer 2 nicht vorgelegen hat oder die Ausbildung nach den §§ 40 bis 42 nicht abgeschlossen war. Die Erlaubnis kann zurückgenommen werden, wenn bei Erteilung der Erlaubnis entweder die Voraussetzung nach § 2 Nummer 3 oder die Voraussetzung nach § 2 Nummer 4 nicht vorgelegen hat.
@@ -39,6 +41,8 @@ Die Erlaubnis zum Führen der Berufsbezeichnung ist auf Antrag zu erteilen, wenn
 1. gegen die Person, der die Erlaubnis erteilt worden ist, ein Strafverfahren eingeleitet worden ist wegen des Verdachts einer Straftat, aus der sich die Unzuverlässigkeit zur Ausübung des Berufs ergeben würde, oder
 
 2. die Person, der die Erlaubnis erteilt worden ist, in gesundheitlicher Hinsicht vorübergehend nicht mehr zur Ausübung des Berufs geeignet ist oder Zweifel an der gesundheitlichen Eignung dieser Person bestehen und sie sich weigert, sich einer von der zuständigen Behörde angeordneten amtsärztlichen oder fachärztlichen Untersuchung zu unterziehen.
+
+Die Anordnung ist aufzuheben, wenn ihre Voraussetzungen nicht mehr vorliegen.
 
 > (+++ § 3: Zur Anwendung vgl. § 58 Abs. 3 +++)
 
@@ -74,13 +78,33 @@ Personen mit einer Erlaubnis nach § 1 sind zur eigenverantwortlichen Heilkundea
 
 (3) Die Ausbildung soll insbesondere dazu befähigen
 
-1. die folgenden Aufgaben selbstständig auszuführen: a)Erhebung und Feststellung des individuellen Pflegebedarfs und Planung der Pflege,b)Organisation, Gestaltung und Steuerung des Pflegeprozesses,c)Durchführung der Pflege und Dokumentation der angewendeten Maßnahmen,d)Analyse, Evaluation, Sicherung und Entwicklung der Qualität der Pflege,e)Bedarfserhebung und Durchführung präventiver und gesundheitsfördernder Maßnahmen,f)Beratung, Anleitung und Unterstützung von zu pflegenden Menschen bei der individuellen Auseinandersetzung mit Gesundheit und Krankheit sowie bei der Erhaltung und Stärkung der eigenständigen Lebensführung und Alltagskompetenz unter Einbeziehung ihrer sozialen Bezugspersonen,g)Erhaltung, Wiederherstellung, Förderung, Aktivierung und Stabilisierung individueller Fähigkeiten der zu pflegenden Menschen insbesondere im Rahmen von Rehabilitationskonzepten sowie die Pflege und Betreuung bei Einschränkungen der kognitiven Fähigkeiten,h)Einleitung lebenserhaltender Sofortmaßnahmen bis zum Eintreffen der Ärztin oder des Arztes und Durchführung von Maßnahmen in Krisen- und Katastrophensituationen,i)Anleitung, Beratung und Unterstützung von anderen Berufsgruppen und Ehrenamtlichen in den jeweiligen Pflegekontexten sowie Mitwirkung an der praktischen Ausbildung von Angehörigen von Gesundheitsberufen, Erhebung und Feststellung des individuellen Pflegebedarfs und Planung der Pflege, Organisation, Gestaltung und Steuerung des Pflegeprozesses, Durchführung der Pflege und Dokumentation der angewendeten Maßnahmen, Analyse, Evaluation, Sicherung und Entwicklung der Qualität der Pflege, Bedarfserhebung und Durchführung präventiver und gesundheitsfördernder Maßnahmen, Beratung, Anleitung und Unterstützung von zu pflegenden Menschen bei der individuellen Auseinandersetzung mit Gesundheit und Krankheit sowie bei der Erhaltung und Stärkung der eigenständigen Lebensführung und Alltagskompetenz unter Einbeziehung ihrer sozialen Bezugspersonen, Erhaltung, Wiederherstellung, Förderung, Aktivierung und Stabilisierung individueller Fähigkeiten der zu pflegenden Menschen insbesondere im Rahmen von Rehabilitationskonzepten sowie die Pflege und Betreuung bei Einschränkungen der kognitiven Fähigkeiten, Einleitung lebenserhaltender Sofortmaßnahmen bis zum Eintreffen der Ärztin oder des Arztes und Durchführung von Maßnahmen in Krisen- und Katastrophensituationen, Anleitung, Beratung und Unterstützung von anderen Berufsgruppen und Ehrenamtlichen in den jeweiligen Pflegekontexten sowie Mitwirkung an der praktischen Ausbildung von Angehörigen von Gesundheitsberufen,
+1. die folgenden Aufgaben selbstständig auszuführen:
+
+a) Erhebung und Feststellung des individuellen Pflegebedarfs und Planung der Pflege,
+
+b) Organisation, Gestaltung und Steuerung des Pflegeprozesses,
+
+c) Durchführung der Pflege und Dokumentation der angewendeten Maßnahmen,
+
+d) Analyse, Evaluation, Sicherung und Entwicklung der Qualität der Pflege,
+
+e) Bedarfserhebung und Durchführung präventiver und gesundheitsfördernder Maßnahmen,
+
+f) Beratung, Anleitung und Unterstützung von zu pflegenden Menschen bei der individuellen Auseinandersetzung mit Gesundheit und Krankheit sowie bei der Erhaltung und Stärkung der eigenständigen Lebensführung und Alltagskompetenz unter Einbeziehung ihrer sozialen Bezugspersonen,
+
+g) Erhaltung, Wiederherstellung, Förderung, Aktivierung und Stabilisierung individueller Fähigkeiten der zu pflegenden Menschen insbesondere im Rahmen von Rehabilitationskonzepten sowie die Pflege und Betreuung bei Einschränkungen der kognitiven Fähigkeiten,
+
+h) Einleitung lebenserhaltender Sofortmaßnahmen bis zum Eintreffen der Ärztin oder des Arztes und Durchführung von Maßnahmen in Krisen- und Katastrophensituationen,
+
+i) Anleitung, Beratung und Unterstützung von anderen Berufsgruppen und Ehrenamtlichen in den jeweiligen Pflegekontexten sowie Mitwirkung an der praktischen Ausbildung von Angehörigen von Gesundheitsberufen,
 
 2. ärztlich angeordnete Maßnahmen eigenständig durchzuführen, insbesondere Maßnahmen der medizinischen Diagnostik, Therapie oder Rehabilitation,
 
 3. interdisziplinär mit anderen Berufsgruppen fachlich zu kommunizieren und effektiv zusammenzuarbeiten und dabei individuelle, multidisziplinäre und berufsübergreifende Lösungen bei Krankheitsbefunden und Pflegebedürftigkeit zu entwickeln sowie teamorientiert umzusetzen.
 
 (4) Während der Ausbildung zur Pflegefachfrau oder zum Pflegefachmann werden ein professionelles, ethisch fundiertes Pflegeverständnis und ein berufliches Selbstverständnis entwickelt und gestärkt.
+
+> (+++ § 5: Zur Anwendung vgl. § 60 Abs. 1 +++) (+++ § 5: Zur Anwendung vgl. § 61 Abs. 1 +++) (+++ § 5 Abs. 4: Zur Anwendung vgl. § 37 Abs. 5 +++)
 
 ### § 6 — Dauer und Struktur der Ausbildung
 
@@ -160,7 +184,17 @@ Personen mit einer Erlaubnis nach § 1 sind zur eigenverantwortlichen Heilkundea
 
 1. der mittlere Schulabschluss oder ein anderer als gleichwertig anerkannter Abschluss oder
 
-2. der Hauptschulabschluss oder ein anderer als gleichwertig anerkannter Abschluss, zusammen mit dem Nachweis a)einer erfolgreich abgeschlossenen Berufsausbildung von mindestens zweijähriger Dauer,b)einer erfolgreich abgeschlossenen landesrechtlich geregelten Assistenz- oder Helferausbildung in der Pflege von mindestens einjähriger Dauer, die die von der Arbeits- und Sozialministerkonferenz 2012 und von der Gesundheitsministerkonferenz 2013 als Mindestanforderungen beschlossenen „Eckpunkte für die in Länderzuständigkeit liegenden Ausbildungen zu Assistenz- und Helferberufen in der Pflege“ (BAnz AT 17.02.2016 B3) erfüllt,c)einer bis zum 31. Dezember 2019 begonnenen, erfolgreich abgeschlossenen landesrechtlich geregelten Ausbildung in der Krankenpflegehilfe oder Altenpflegehilfe von mindestens einjähriger Dauer oderd)einer auf der Grundlage des Krankenpflegegesetzes vom 4. Juni 1985 (BGBl. I S. 893), das durch Artikel 18 des Gesetzes vom 16. Juli 2003 (BGBl. I S. 1442) aufgehoben worden ist, erteilten Erlaubnis als Krankenpflegehelferin oder Krankenpflegehelfer,oder einer erfolgreich abgeschlossenen Berufsausbildung von mindestens zweijähriger Dauer, einer erfolgreich abgeschlossenen landesrechtlich geregelten Assistenz- oder Helferausbildung in der Pflege von mindestens einjähriger Dauer, die die von der Arbeits- und Sozialministerkonferenz 2012 und von der Gesundheitsministerkonferenz 2013 als Mindestanforderungen beschlossenen „Eckpunkte für die in Länderzuständigkeit liegenden Ausbildungen zu Assistenz- und Helferberufen in der Pflege“ (BAnz AT 17.02.2016 B3) erfüllt, einer bis zum 31. Dezember 2019 begonnenen, erfolgreich abgeschlossenen landesrechtlich geregelten Ausbildung in der Krankenpflegehilfe oder Altenpflegehilfe von mindestens einjähriger Dauer oder einer auf der Grundlage des Krankenpflegegesetzes vom 4. Juni 1985 (BGBl. I S. 893), das durch Artikel 18 des Gesetzes vom 16. Juli 2003 (BGBl. I S. 1442) aufgehoben worden ist, erteilten Erlaubnis als Krankenpflegehelferin oder Krankenpflegehelfer,
+2. der Hauptschulabschluss oder ein anderer als gleichwertig anerkannter Abschluss, zusammen mit dem Nachweis
+
+a) einer erfolgreich abgeschlossenen Berufsausbildung von mindestens zweijähriger Dauer,
+
+b) einer erfolgreich abgeschlossenen landesrechtlich geregelten Assistenz- oder Helferausbildung in der Pflege von mindestens einjähriger Dauer, die die von der Arbeits- und Sozialministerkonferenz 2012 und von der Gesundheitsministerkonferenz 2013 als Mindestanforderungen beschlossenen „Eckpunkte für die in Länderzuständigkeit liegenden Ausbildungen zu Assistenz- und Helferberufen in der Pflege“ (BAnz AT 17.02.2016 B3) erfüllt,
+
+c) einer bis zum 31. Dezember 2019 begonnenen, erfolgreich abgeschlossenen landesrechtlich geregelten Ausbildung in der Krankenpflegehilfe oder Altenpflegehilfe von mindestens einjähriger Dauer oder
+
+d) einer auf der Grundlage des Krankenpflegegesetzes vom 4. Juni 1985 (BGBl. I S. 893), das durch Artikel 18 des Gesetzes vom 16. Juli 2003 (BGBl. I S. 1442) aufgehoben worden ist, erteilten Erlaubnis als Krankenpflegehelferin oder Krankenpflegehelfer,
+
+oder
 
 3. der erfolgreiche Abschluss einer sonstigen zehnjährigen allgemeinen Schulbildung.
 
@@ -178,7 +212,13 @@ Personen mit einer Erlaubnis nach § 1 sind zur eigenverantwortlichen Heilkundea
 
 1. Urlaub, einschließlich Bildungsurlaub oder Ferien,
 
-2. Fehlzeiten wegen Krankheit oder aus anderen, von der Auszubildenden oder dem Auszubildenden nicht zu vertretenden Gründen a)bis zu 10 Prozent der Stunden des theoretischen und praktischen Unterrichts sowieb)bis zu 10 Prozent der Stunden der praktischen Ausbildungnach Maßgabe der Ausbildungs- und Prüfungsverordnung, bis zu 10 Prozent der Stunden des theoretischen und praktischen Unterrichts sowie bis zu 10 Prozent der Stunden der praktischen Ausbildung
+2. Fehlzeiten wegen Krankheit oder aus anderen, von der Auszubildenden oder dem Auszubildenden nicht zu vertretenden Gründen
+
+a) bis zu 10 Prozent der Stunden des theoretischen und praktischen Unterrichts sowie
+
+b) bis zu 10 Prozent der Stunden der praktischen Ausbildung
+
+nach Maßgabe der Ausbildungs- und Prüfungsverordnung,
 
 3. Fehlzeiten aufgrund mutterschutzrechtlicher Beschäftigungsverbote bei Auszubildenden, die einschließlich der Fehlzeiten nach Nummer 2 eine Gesamtdauer von 14 Wochen nicht überschreiten.
 
@@ -380,6 +420,8 @@ Die §§ 16 bis 24 finden keine Anwendung auf Auszubildende, die Diakonissen, Di
 
 5. wirtschaftliche Ausbildungsstrukturen zu gewährleisten,
 
+werden die Kosten der Pflegeausbildung nach den Teilen 2 und 5 durch Ausgleichsfonds nach Maßgabe von § 26 Absatz 2 bis § 36 finanziert.
+
 (2) Die Ausgleichsfonds werden auf Landesebene organisiert und verwaltet.
 
 (3) An der Finanzierung der Ausgleichsfonds nehmen teil:
@@ -454,6 +496,8 @@ Die §§ 16 bis 24 finden keine Anwendung auf Auszubildende, die Diakonissen, Di
 
 3. die Kranken- und Pflegekassen oder deren Arbeitsgemeinschaften, soweit auf sie im Jahr vor Beginn der Budgetverhandlungen mehr als 5 Prozent der Belegungs- und Berechnungstage oder der betreuten Pflegebedürftigen bei ambulanten Pflegediensten bei einem der kooperierenden Träger der praktischen Ausbildung entfallen.
 
+Pflegeschulen und Träger der praktischen Ausbildung können vereinbaren, dass das Ausbildungsbudget des Trägers der praktischen Ausbildung die Ausbildungskosten der Pflegeschule mit umfasst und vom Träger der praktischen Ausbildung mit verhandelt werden.
+
 (2) Die Verhandlungen nach Absatz 1 sind zügig zu führen. Vor Beginn der Verhandlungen hat der Träger der praktischen Ausbildung den Beteiligten rechtzeitig Nachweise und Begründungen insbesondere über Anzahl der voraussichtlich belegten Ausbildungsplätze und die Ausbildungskosten vorzulegen sowie im Rahmen der Verhandlungen zusätzliche Auskünfte zu erteilen, soweit diese erforderlich sind und nicht außer Verhältnis stehen. Satz 2 gilt für die Pflegeschulen entsprechend.
 
 (3) Kommt eine Vereinbarung über ein Ausbildungsbudget für den Finanzierungszeitraum nicht innerhalb von zwei Monaten nach Vorlage von Verhandlungsunterlagen zustande, entscheidet auf Antrag einer Vertragspartei die Schiedsstelle nach § 36 innerhalb von sechs Wochen.
@@ -469,6 +513,8 @@ Die §§ 16 bis 24 finden keine Anwendung auf Auszubildende, die Diakonissen, Di
 1. der Summe aller Ausbildungsbudgets eines Landes nach den §§ 30 und 31,
 
 2. einem Aufschlag auf diese Summen von 3 Prozent zur Bildung einer Liquiditätsreserve, die die erforderlichen Mittel abdeckt für in der Meldung des Ausbildungsbudgets nach § 30 Absatz 4 und nach § 31 Absatz 4 noch nicht berücksichtigte Ausbildungsverhältnisse sowie für Forderungsausfälle und Zahlungsverzüge.
+
+Schätzungen nach § 30 Absatz 5 und § 31 Absatz 5 stehen den bei der Ermittlung des Finanzierungsbedarfs festgesetzten oder vereinbarten Ausbildungsbudgets gleich.
 
 (2) Die zuständige Stelle erhebt als Ausgleich für anfallende Verwaltungs- und Vollstreckungskosten 0,6 Prozent der sich aus Absatz 1 Nummer 1 ergebenden Summe (Verwaltungskostenpauschale). Die Verwaltungskostenpauschale wird dem Betrag nach Absatz 1 als Aufschlag hinzugerechnet. Sie wird beim Finanzierungsbedarf und im Ausgleichsfonds gesondert ausgewiesen.
 
@@ -501,6 +547,8 @@ Die §§ 16 bis 24 finden keine Anwendung auf Auszubildende, die Diakonissen, Di
 1. nach Vorlage des Berichts unter Berücksichtigung etwaiger Stellungnahmen der gesetzgebenden Körperschaften des Bundes den Prozentsatz nach Absatz 1 Nummer 4 zum 1. Januar des Folgejahres anzupassen und
 
 2. bei Anpassung des Prozentsatzes nach Absatz 1 Nummer 4 auch den Prozentsatz nach Absatz 1 Nummer 2 anzupassen, so dass die Summe der Prozentsätze nach Absatz 1 Nummer 2 und 4 unverändert bleibt.
+
+Rechtsverordnungen nach Satz 3 sind dem Bundestag zuzuleiten. Die Zuleitung erfolgt vor der Zuleitung an den Bundesrat. Die Rechtsverordnungen können durch Beschluss des Bundestages geändert oder abgelehnt werden. Der Beschluss des Bundestages wird der Bundesregierung zugeleitet. Hat sich der Bundestag nach Ablauf von drei Sitzungswochen seit Eingang der Rechtsverordnung nicht mit ihr befasst, so wird die unveränderte Rechtsverordnung dem Bundesrat zugeleitet.
 
 ### § 34 — Ausgleichszuweisungen
 
@@ -539,6 +587,8 @@ Die §§ 16 bis 24 finden keine Anwendung auf Auszubildende, die Diakonissen, Di
 2. die Führung der Geschäfte der Schiedsstelle,
 
 3. das Verfahren und die Verfahrensgebühren
+
+zu bestimmen; sie können diese Ermächtigung durch Rechtsverordnung auf oberste Landesbehörden übertragen. Die Kosten der Schiedsstelle werden anteilig der Sitzverteilung nach den Absätzen 2 und 3 von den Rechtsträgern der Parteien nach den Absätzen 1 und 3 getragen.
 
 (6) Gegen die Entscheidung der Schiedsstelle ist der Verwaltungsrechtsweg gegeben. Ein Vorverfahren findet nicht statt; die Klage hat keine aufschiebende Wirkung.
 
@@ -632,6 +682,8 @@ Die §§ 16 bis 24 finden keine Anwendung auf Auszubildende, die Diakonissen, Di
 
 5. wirtschaftliche Ausbildungsstrukturen zu gewährleisten,
 
+werden die Kosten der Ausbildungsvergütung und des praktischen Teils der hochschulischen Pflegeausbildung einschließlich der Kosten der Praxisanleitung durch Ausgleichsfonds nach Maßgabe der Absätze 2 und 3 finanziert. Nicht zu den Kosten des praktischen Teils der hochschulischen Pflegeausbildung gehören Investitionskosten im Sinne von § 27 Absatz 1 Satz 4.
+
 (2) Die für die Kosten der Lehrveranstaltungen einschließlich der Betriebskosten der Hochschulen und die Kosten der Praxisbegleitung geltenden Regelungen bleiben unberührt; eine Finanzierung über die Ausgleichsfonds erfolgt insoweit nicht.
 
 (3) Die Finanzierung durch Ausgleichsfonds erfolgt in entsprechender Anwendung von § 26 Absatz 2 bis 7 sowie der §§ 28 bis 36. An die Stelle der Mehrkosten der Ausbildungsvergütung treten die Kosten der Ausbildungsvergütung. An die Stelle des Trägers der praktischen Ausbildung tritt der Träger des praktischen Teils der hochschulischen Pflegeausbildung. An die Stelle der Kosten der praktischen Ausbildung treten die Kosten des praktischen Teils der hochschulischen Pflegeausbildung.
@@ -650,6 +702,8 @@ Die §§ 16 bis 24 finden keine Anwendung auf Auszubildende, die Diakonissen, Di
 
 2. der Beruf der Pflegefachfrau oder des Pflegefachmanns, der Beruf der Gesundheits-und Kinderkrankenpflegerin oder des Gesundheits- und Kinderkrankenpflegers oder der Beruf der Altenpflegerin oder des Altenpflegers eine oder mehrere reglementierte Tätigkeiten umfasst, die im Herkunftsstaat der antragstellenden Person nicht Bestandteil des Berufs sind, der dem der Pflegefachfrau oder des Pflegefachmanns, der Gesundheits- und Kinderkrankenpflegerin oder des Gesundheits- und Kinderkrankenpflegers oder der Altenpflegerin oder des Altenpflegers entspricht, und wenn sich die Ausbildung für die jeweiligen Tätigkeiten auf Themenbereiche oder Bereiche der praktischen Ausbildung nach diesem Gesetz und der Ausbildungs- und Prüfungsverordnung für die Pflegeberufe beziehen, die sich wesentlich von denen unterscheiden, die von der Ausbildung der antragstellenden Person abgedeckt sind, und
 
+die antragstellende Person diese Unterschiede nicht durch Kenntnisse und Fähigkeiten ausgleichen kann, die sie im Rahmen ihrer tatsächlichen und rechtmäßigen Ausübung des Berufs der Pflegefachfrau oder des Pflegefachmanns, der Gesundheits- und Kinderkrankenpflegerin oder des Gesundheits- und Kinderkrankenpflegers oder der Altenpflegerin oder des Altenpflegers in Voll- oder Teilzeit oder durch lebenslanges Lernen erworben hat, sofern die durch lebenslanges Lernen erworbenen Kenntnisse und Fähigkeiten von einer dafür in dem jeweiligen Staat zuständigen Stelle formell als gültig anerkannt wurden; dabei ist nicht entscheidend, in welchem Staat diese Kenntnisse und Fähigkeiten erworben worden sind. Themenbereiche oder Bereiche der praktischen Ausbildung unterscheiden sich wesentlich, wenn die nachgewiesene Ausbildung der antragstellenden Person wesentliche inhaltliche Abweichungen hinsichtlich der Kenntnisse und Fähigkeiten aufweist, die eine wesentliche Voraussetzung für die Ausübung des Berufs der Pflegefachfrau oder des Pflegefachmanns, der Gesundheits- und Kinderkrankenpflegerin oder des Gesundheits- und Kinderkrankenpflegers oder der Altenpflegerin oder des Altenpflegers in Deutschland sind; Satz 2 letzter Teilsatz gilt entsprechend.
+
 (3) Ist die Gleichwertigkeit des Ausbildungsstandes nach Absatz 2 nicht gegeben oder kann sie nur mit unangemessenem zeitlichen oder sachlichen Aufwand festgestellt werden, weil die erforderlichen Unterlagen und Nachweise aus Gründen, die nicht in der antragstellenden Person liegen, von dieser nicht vorgelegt werden können, ist ein gleichwertiger Kenntnisstand nachzuweisen. Dieser Nachweis wird durch eine Kenntnisprüfung, die sich auf den Inhalt der staatlichen Abschlussprüfung erstreckt, oder einen höchstens dreijährigen Anpassungslehrgang erbracht, der mit einer Prüfung über den Inhalt des Anpassungslehrgangs abschließt. Die antragstellende Person hat das Recht, zwischen der Kenntnisprüfung und dem Anpassungslehrgang zu wählen. Die zuständige Behörde soll bei der Prüfung der Gleichwertigkeit des Ausbildungsstandes vorhandene Informationen über die Berufsqualifikation der antragstellenden Person, insbesondere in Form von Mustergutachten der Gutachtenstelle für Gesundheitsberufe, berücksichtigen.
 
 (3a) Verzichtet die antragstellende Person endgültig auf die Prüfung der Gleichwertigkeit des Ausbildungsstandes durch die zuständige Stelle, ist ein gleichwertiger Kenntnisstand nachzuweisen. Absatz 3 Satz 2 und 3 gelten entsprechend. Die antragstellende Person ist über die Rechtsfolgen des Verzichts nach Satz 1 und die Wahlmöglichkeiten nach Absatz 3 Satz 3 aufzuklären.
@@ -657,6 +711,8 @@ Die §§ 16 bis 24 finden keine Anwendung auf Auszubildende, die Diakonissen, Di
 (4) Das Berufsqualifikationsfeststellungsgesetz findet mit Ausnahme des § 17 keine Anwendung.
 
 (5) Die Länder können vereinbaren, dass die Aufgaben nach den §§ 40 und 41 von einem anderen Land oder einer gemeinsamen Einrichtung wahrgenommen werden.
+
+> (+++ § 40 Abs. 2 Satz 2 u. 3: Zur Anwendung vgl. § 41 Abs. 2 +++) (+++ § 40 Abs. 2 u. 3: Zur Anwendung vgl. § 41 Abs. 3 +++)
 
 ### § 41 — Gleichwertigkeit entsprechender Ausbildungen
 
@@ -682,11 +738,21 @@ Die §§ 16 bis 24 finden keine Anwendung auf Auszubildende, die Diakonissen, Di
 
 3. der vom früheren Jugoslawien verliehen wurde und die Aufnahme des Berufs der Krankenschwester oder des Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, gestattet oder aus dem hervorgeht, dass die Ausbildung zum Beruf der Krankenschwester oder des Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, im Falle Sloweniens vor dem 25. Juni 1991, im Falle Kroatiens vor dem 8. Oktober 1991 begonnen wurde,
 
+ist die Erlaubnis zu erteilen, wenn die zuständigen Behörden der jeweiligen Mitgliedstaaten bescheinigen, dass dieser Ausbildungsnachweis hinsichtlich der Aufnahme und Ausübung des Berufs der Krankenschwester oder des Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, in ihrem Hoheitsgebiet die gleiche Gültigkeit hat wie der von ihnen verliehene Ausbildungsnachweis und eine von den gleichen Behörden ausgestellte Bescheinigung darüber vorgelegt wird, dass die betreffende Person in den fünf Jahren vor Ausstellung der Bescheinigung mindestens drei Jahre ununterbrochen tatsächlich und rechtmäßig die Tätigkeit der Krankenschwester oder des Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, in ihrem Hoheitsgebiet ausgeübt hat. Die Tätigkeit muss die volle Verantwortung für die Planung, die Organisation und die Ausführung der Krankenpflege des Patienten umfasst haben.
+
 (2) Antragstellende Personen, die die Voraussetzungen nach § 2 Nummer 2 bis 4 erfüllen und die eine Erlaubnis nach den §§ 1, 58 Absatz 1 oder 2 aufgrund der Vorlage eines Ausbildungsnachweises beantragen, der in Polen für Krankenschwestern und Krankenpfleger verliehen worden ist, deren Ausbildung vor dem 1. Mai 2004 abgeschlossen wurde und den Mindestanforderungen an die Berufsausbildung gemäß Artikel 31 der Richtlinie 2005/36/EG nicht genügte, ist die Erlaubnis zu erteilen, wenn ihm ein Bakkalaureat-Diplom beigefügt ist, das auf der Grundlage eines Aufstiegsfortbildungsprogramms erworben wurde, das in einem der in Artikel 33 Absatz 3 Buchstabe b Doppelbuchstabe i oder Doppelbuchstabe ii der Richtlinie 2005/36/EG genannten Gesetze enthalten ist.
 
 (3) Antragstellende Personen, die die Erlaubnis nach den §§ 1, 58 Absatz 1 oder 2 aufgrund einer in Rumänien absolvierten Ausbildung im Beruf der Krankenschwester oder des Krankenpflegers für die allgemeine Pflege beantragen, die den Mindestanforderungen an die Berufsausbildung des Artikels 31 der Richtlinie 2005/36/EG nicht genügt, erhalten die Erlaubnis, wenn sie die Voraussetzungen nach § 2 Nummer 2 bis 4 erfüllen und
 
-1. über ein a)„Certificat de competențe profesionale de asistent medical generalist“ mit einer postsekundären Ausbildung an einer „școală postliceală“, dem eine Bescheinigung beigefügt ist, dass die Ausbildung vor dem 1. Januar 2007 begonnen wurde,b)„Diplomă de absolvire de asistent medical generalist“ mit einer Hochschulausbildung von kurzer Dauer, dem eine Bescheinigung beigefügt ist, dass die Ausbildung vor dem 1. Oktober 2003 begonnen wurde, oderc)„Diplomă de licenţă de asistent medical generalist“ mit einer Hochschulausbildung von langer Dauer, dem eine Bescheinigung beigefügt ist, dass die Ausbildung vor dem 1. Oktober 2003 begonnen wurde,verfügen, dem eine Bescheinigung beigefügt ist, aus der hervorgeht, dass die antragstellenden Personen während der letzten fünf Jahre vor Ausstellung der Bescheinigung mindestens drei Jahre lang den Beruf der Krankenschwester oder des Krankenpflegers für die allgemeine Pflege in Rumänien ununterbrochen tatsächlich und rechtmäßig ausgeübt haben und dabei die volle Verantwortung für die Planung, die Organisation und die Ausführung der Krankenpflege der Patienten hatten, oder „Certificat de competențe profesionale de asistent medical generalist“ mit einer postsekundären Ausbildung an einer „școală postliceală“, dem eine Bescheinigung beigefügt ist, dass die Ausbildung vor dem 1. Januar 2007 begonnen wurde, „Diplomă de absolvire de asistent medical generalist“ mit einer Hochschulausbildung von kurzer Dauer, dem eine Bescheinigung beigefügt ist, dass die Ausbildung vor dem 1. Oktober 2003 begonnen wurde, oder „Diplomă de licenţă de asistent medical generalist“ mit einer Hochschulausbildung von langer Dauer, dem eine Bescheinigung beigefügt ist, dass die Ausbildung vor dem 1. Oktober 2003 begonnen wurde,
+1. über ein
+
+a) „Certificat de competențe profesionale de asistent medical generalist“ mit einer postsekundären Ausbildung an einer „școală postliceală“, dem eine Bescheinigung beigefügt ist, dass die Ausbildung vor dem 1. Januar 2007 begonnen wurde,
+
+b) „Diplomă de absolvire de asistent medical generalist“ mit einer Hochschulausbildung von kurzer Dauer, dem eine Bescheinigung beigefügt ist, dass die Ausbildung vor dem 1. Oktober 2003 begonnen wurde, oder
+
+c) „Diplomă de licenţă de asistent medical generalist“ mit einer Hochschulausbildung von langer Dauer, dem eine Bescheinigung beigefügt ist, dass die Ausbildung vor dem 1. Oktober 2003 begonnen wurde,
+
+verfügen, dem eine Bescheinigung beigefügt ist, aus der hervorgeht, dass die antragstellenden Personen während der letzten fünf Jahre vor Ausstellung der Bescheinigung mindestens drei Jahre lang den Beruf der Krankenschwester oder des Krankenpflegers für die allgemeine Pflege in Rumänien ununterbrochen tatsächlich und rechtmäßig ausgeübt haben und dabei die volle Verantwortung für die Planung, die Organisation und die Ausführung der Krankenpflege der Patienten hatten, oder
 
 2. über einen in Nummer 1 Buchstabe b oder c genannten Ausbildungsnachweis verfügen und diesem der nach Artikel 33a Absatz 2 Buchstabe b der Richtlinie 2005/36/EG auf der Grundlage eines speziellen Aufstiegsfortbildungsprogramms erworbene Ausbildungsnachweis beigefügt ist, oder
 
@@ -734,6 +800,8 @@ Dienstleistungserbringende Personen haben beim Erbringen der Dienstleistung im G
 
 4. eine Erklärung der dienstleistungserbringenden Person, dass sie über die zur Erbringung der Dienstleistung erforderlichen Kenntnisse der deutschen Sprache verfügt.
 
+Die für die Ausübung der Dienstleistung erforderlichen Kenntnisse der deutschen Sprache müssen vorhanden sein.
+
 (3) Sofern eine vorherige Meldung wegen der Dringlichkeit des Tätigwerdens nicht möglich ist, hat die Meldung unverzüglich nach Erbringen der Dienstleistung zu erfolgen.
 
 > (+++ § 46: Zur Anwendung vgl. § 44 Abs. 5 +++)
@@ -745,6 +813,8 @@ Einer oder einem Staatsangehörigen eines Mitgliedstaates der Europäischen Unio
 1. als Pflegefachfrau oder Pflegefachmann, als Gesundheits- und Kinderkrankenpflegerin oder Gesundheits- und Kinderkrankenpfleger oder als Altenpflegerin oder Altenpfleger rechtmäßig niedergelassen ist und ihr oder ihm die Ausübung des Berufs nicht, auch nicht vorübergehend, untersagt ist,
 
 2. über die zur Ausübung der jeweiligen Tätigkeit erforderliche berufliche Qualifikation verfügt.
+
+Gleiches gilt für Drittstaaten und Drittstaatsangehörige, soweit sich hinsichtlich der Anerkennung von Ausbildungsnachweisen nach dem Recht der Europäischen Union eine Gleichstellung ergibt.
 
 > (+++ § 47: Zur Anwendung vgl. § 44 Abs. 5 +++)
 
@@ -800,7 +870,11 @@ Einer oder einem Staatsangehörigen eines Mitgliedstaates der Europäischen Unio
 
 1. die antragstellende Person eine Staatsangehörige oder ein Staatsangehöriger eines Mitgliedstaates der Europäischen Union, eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz ist,
 
-2. die antragstellende Person in einem anderen Mitgliedstaat der Europäischen Union, in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweiz zur Ausübung des Berufs, dessen Tätigkeit der Tätigkeit in einem der Berufe nach diesem Gesetz nur partiell entspricht, rechtmäßig niedergelassen ist und a)dieser Beruf in diesem Mitgliedstaat der Europäischen Union, in diesem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweiz reglementiert ist oderb)dieser Beruf in diesem Mitgliedstaat der Europäischen Union, in diesem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweiz nicht reglementiert ist und die antragstellende Person diesen Beruf während der vorhergehenden zehn Jahre mindestens ein Jahr lang in einem oder in mehreren Mitgliedstaaten der Europäischen Union, in einem oder mehreren Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweiz rechtmäßig ausgeübt hat, und dieser Beruf in diesem Mitgliedstaat der Europäischen Union, in diesem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweiz reglementiert ist oder dieser Beruf in diesem Mitgliedstaat der Europäischen Union, in diesem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweiz nicht reglementiert ist und die antragstellende Person diesen Beruf während der vorhergehenden zehn Jahre mindestens ein Jahr lang in einem oder in mehreren Mitgliedstaaten der Europäischen Union, in einem oder mehreren Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweiz rechtmäßig ausgeübt hat, und
+2. die antragstellende Person in einem anderen Mitgliedstaat der Europäischen Union, in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweiz zur Ausübung des Berufs, dessen Tätigkeit der Tätigkeit in einem der Berufe nach diesem Gesetz nur partiell entspricht, rechtmäßig niedergelassen ist und
+
+a) dieser Beruf in diesem Mitgliedstaat der Europäischen Union, in diesem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweiz reglementiert ist oder
+
+b) dieser Beruf in diesem Mitgliedstaat der Europäischen Union, in diesem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweiz nicht reglementiert ist und die antragstellende Person diesen Beruf während der vorhergehenden zehn Jahre mindestens ein Jahr lang in einem oder in mehreren Mitgliedstaaten der Europäischen Union, in einem oder mehreren Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweiz rechtmäßig ausgeübt hat, und
 
 3. die Voraussetzungen nach § 48a Absatz 1 Nummer 1 bis 4 vorliegen.
 
@@ -847,6 +921,8 @@ Die Länder bestimmen die zur Durchführung dieses Gesetzes zuständigen Behörd
 4. Umfang der Entscheidung oder des Verzichts und
 
 5. Zeitraum, in dem die Entscheidung oder der Verzicht gilt.
+
+Die Warnmitteilung erfolgt unverzüglich, spätestens jedoch drei Tage nach Eintritt der Unanfechtbarkeit einer Entscheidung nach Absatz 1 Nummer 1 oder Nummer 3, nach Bekanntgabe einer Entscheidung nach Absatz 1 Nummer 4 oder nach einem Verzicht nach Absatz 1 Nummer 2. Sie ist über das durch die Verordnung (EU) Nr. 1024/2012 des Europäischen Parlaments und des Rates vom 25. Oktober 2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission (ABl. L 316 vom 14.11.2012, S. 1) eingerichtete Binnenmarkt-Informationssystem (IMI) zu übermitteln. Zeitgleich mit der Warnmitteilung unterrichtet die Stelle, die die Warnmitteilung getätigt hat, die betroffene Person über die Warnmitteilung und deren Inhalt schriftlich unter Beifügung einer Rechtsbehelfsbelehrung. Wird ein Rechtsbehelf gegen die Warnmitteilung eingelegt, ergänzt die Stelle, die die Warnmitteilung getätigt hat, die Warnmitteilung um einen entsprechenden Hinweis.
 
 (3) Im Fall der Aufhebung einer in Absatz 1 genannten Entscheidung oder eines Widerrufs des Verzichts unterrichtet jeweils die zuständige Stelle die zuständigen Behörden der anderen Mitgliedstaaten der Europäischen Union, der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum und der Schweiz unverzüglich unter Angabe des Datums über die Aufhebung der Entscheidung oder den Widerruf des Verzichts. Die zuständige Stelle unterrichtet die zuständigen Behörden der anderen Mitgliedstaaten der Europäischen Union, der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum und der Schweiz ebenfalls unverzüglich über jede Änderung des nach Absatz 2 Satz 1 Nummer 5 angegebenen Zeitraums. Die zuständige Stelle löscht Warnmitteilungen nach Absatz 1 im IMI unverzüglich, spätestens jedoch drei Tage nach Aufhebung der Entscheidung oder Widerruf des Verzichts.
 
@@ -904,6 +980,8 @@ Das Bundesinstitut für Berufsbildung übernimmt die Aufgabe der Beratung und In
 
 3. die Ausbildungsvergütungen.
 
+Auskunftspflichtig sind die zuständigen Stellen gegenüber den statistischen Ämtern der Länder.
+
 (2) Die Befugnis der Länder, zusätzliche, von Absatz 1 nicht erfasste Erhebungen über Sachverhalte des Pflege- oder Gesundheitswesens als Landesstatistik anzuordnen, bleibt unberührt.
 
 ### § 56 — Ausbildungs- und Prüfungsverordnung, Finanzierung; Verordnungsermächtigungen
@@ -922,6 +1000,8 @@ Das Bundesinstitut für Berufsbildung übernimmt die Aufgabe der Beratung und In
 
 6. das Nähere zu den Aufgaben des Bundesinstituts für Berufsbildung nach § 54, auch in Verbindung mit § 59 Absatz 1.
 
+Hinsichtlich Satz 1 Nummer 1 und 2 erfolgt der Erlass der Rechtsverordnung im Benehmen, hinsichtlich Satz 1 Nummer 5 und 6 im Einvernehmen mit dem Bundesministerium für Bildung und Forschung. Hinsichtlich Satz 1 Nummer 6 erfolgt der Erlass der Rechtsverordnung zudem im Benehmen mit dem Bundesministerium der Finanzen.
+
 (2) In der Rechtsverordnung nach Absatz 1 ist für Inhaberinnen und Inhaber von Ausbildungsnachweisen, die eine Erlaubnis nach § 2 in Verbindung mit den §§ 40, 41 oder 42 beantragen, Folgendes zu regeln:
 
 1. das Verfahren bei der Prüfung der Voraussetzungen des § 2 Nummer 2 und 3, insbesondere die Vorlage der von der antragstellenden Person vorzulegenden Nachweise und die Ermittlung durch die zuständige Behörde entsprechend Artikel 50 Absatz 1 bis 3 in Verbindung mit Anhang VII der Richtlinie 2005/36/EG,
@@ -934,9 +1014,17 @@ Das Bundesinstitut für Berufsbildung übernimmt die Aufgabe der Beratung und In
 
 5. das Verfahren bei der Ausstellung eines Europäischen Berufsausweises.
 
+Zudem ist in der Rechtsverordnung nach Absatz 1 das Verfahren über die Voraussetzungen zur Dienstleistungserbringung gemäß den §§ 44 bis 48 zu regeln.
+
 (2a) In der Rechtsverordnung nach Absatz 1 ist für Berufsangehörige, die einen Antrag nach § 48a oder nach § 48b stellen, Folgendes zu regeln:
 
-1. das Verfahren und das Nähere zu den Voraussetzungen der partiellen Berufsausübung, insbesondere a)die Fristen für die Erteilung der Erlaubnis zur partiellen Berufsausübung nach § 48a,b)das Verfahren bei der Prüfung der Voraussetzungen des § 48a, insbesondere die von der antragstellenden Person vorzulegenden Nachweise und die Ermittlung durch die zuständige Behörde entsprechend Artikel 50 Absatz 1 bis 3a in Verbindung mit Anhang VII der Richtlinie 2005/36/EG,c)die Urkunde für die Erlaubnis zur partiellen Berufsausübung nach § 48a und die Fristen für die Erteilung der Erlaubnis zur partiellen Berufsausübung nach § 48a, das Verfahren bei der Prüfung der Voraussetzungen des § 48a, insbesondere die von der antragstellenden Person vorzulegenden Nachweise und die Ermittlung durch die zuständige Behörde entsprechend Artikel 50 Absatz 1 bis 3a in Verbindung mit Anhang VII der Richtlinie 2005/36/EG, die Urkunde für die Erlaubnis zur partiellen Berufsausübung nach § 48a und
+1. das Verfahren und das Nähere zu den Voraussetzungen der partiellen Berufsausübung, insbesondere
+
+a) die Fristen für die Erteilung der Erlaubnis zur partiellen Berufsausübung nach § 48a,
+
+b) das Verfahren bei der Prüfung der Voraussetzungen des § 48a, insbesondere die von der antragstellenden Person vorzulegenden Nachweise und die Ermittlung durch die zuständige Behörde entsprechend Artikel 50 Absatz 1 bis 3a in Verbindung mit Anhang VII der Richtlinie 2005/36/EG,
+
+c) die Urkunde für die Erlaubnis zur partiellen Berufsausübung nach § 48a und
 
 2. das Verfahren und das Nähere zu den Voraussetzungen der Dienstleistungserbringung im Rahmen einer partiellen Berufsausübung.
 
@@ -951,6 +1039,8 @@ Das Bundesinstitut für Berufsbildung übernimmt die Aufgabe der Beratung und In
 4. die Erbringung und Weiterleitung der Ausgleichszuweisungen nach § 34 Absatz 1 bis 3, die Verrechnung nach § 34 Absatz 4, die Abrechnung, Zurückzahlung und nachträgliche Berücksichtigung nach § 34 Absatz 5 und 6,
 
 5. die Rechnungslegung der zuständigen Stelle nach § 35
+
+einschließlich der erforderlichen Vorgaben zum Erheben, Verarbeiten und Nutzen personenbezogener Daten und zum Datenschutz, soweit es für das Verfahren zur Finanzierung der beruflichen und hochschulischen Ausbildung in der Pflege erforderlich ist.
 
 (4) Der Spitzenverband Bund der Kranken- und Pflegekassen, der Verband der Privaten Krankenversicherung, die Vereinigungen der Träger der Pflegeeinrichtungen auf Bundesebene und die Deutsche Krankenhausgesellschaft vereinbaren spätestens bis drei Monate nach Verkündung dieses Gesetzes im Benehmen mit den Ländern Vorschläge für die Regelungsinhalte nach Absatz 3 Nummer 1 bis 5.
 
@@ -1062,6 +1152,8 @@ Eine Erlaubnis zum Führen der Berufsbezeichnung nach dem Krankenpflegegesetz in
 
 2. zur Gesundheits- und Kinderkrankenpflegerin oder zum Gesundheits- und Kinderkrankenpfleger,
 
+die vor Ablauf des 31. Dezember 2019 begonnen wurde, kann bis zum 31. Dezember 2024 auf der Grundlage der Vorschriften des Krankenpflegegesetzes in der am 31. Dezember 2019 geltenden Fassung abgeschlossen werden. Nach Abschluss der Ausbildung erhält die antragstellende Person, wenn die Voraussetzungen des § 2 Nummer 2 bis 4 vorliegen, die Erlaubnis, die Berufsbezeichnung „Gesundheits- und Krankenpflegerin“ oder „Gesundheits- und Krankenpfleger“ oder die Bezeichnung „Gesundheits- und Kinderkrankenpflegerin“ oder „Gesundheits- und Kinderkrankenpfleger“ zu führen. Die Möglichkeit der Überleitung einer vor Außerkrafttreten des Krankenpflegegesetzes nach den Vorschriften des Krankenpflegegesetzes begonnenen Ausbildung in die neue Pflegeausbildung nach Teil 2 bleibt hiervon unberührt; das Nähere regeln die Länder.
+
 (2) Eine Ausbildung zur Altenpflegerin oder zum Altenpfleger, die vor Ablauf des 31. Dezember 2019 begonnen wurde, kann bis zum 31. Dezember 2024 auf der Grundlage der Vorschriften des Altenpflegegesetzes, einschließlich der darin enthaltenen Kostenregelungen, in der am 31. Dezember 2019 geltenden Fassung abgeschlossen werden. Nach Abschluss der Ausbildung erhält die antragstellende Person, wenn die Voraussetzungen des § 2 Nummer 2 bis 4 vorliegen, die Erlaubnis, die Berufsbezeichnung „Altenpflegerin“ oder „Altenpfleger“ zu führen. Die Möglichkeit der Überleitung einer vor Außerkrafttreten des Altenpflegegesetzes nach den Vorschriften des Altenpflegegesetzes begonnenen Ausbildung in die neue Pflegeausbildung nach Teil 2 bleibt hiervon unberührt; das Nähere regeln die Länder.
 
 (3) Für die Finanzierung der Ausbildung nach Absatz 1 Satz 1 gilt § 17a des Krankenhausfinanzierungsgesetzes in der am 31. Dezember 2018 geltenden Fassung.
@@ -1087,6 +1179,8 @@ Eine Erlaubnis zum Führen der Berufsbezeichnung nach dem Krankenpflegegesetz in
 3. die Voraussetzungen, unter denen der Vertrag gekündigt werden kann, einschließlich eines Hinweises auf die Möglichkeit der Vertragsverlängerung entsprechend § 21 Absatz 2,
 
 4. einen in allgemeiner Form gehaltenen Hinweis auf die dem Vertrag gegebenenfalls zugrunde liegenden tariflichen Bestimmungen, Betriebs- oder Dienstvereinbarungen.
+
+§ 16 Absatz 3 bis 5, § 17, auch in Verbindung mit § 37 Absatz 3, § 19 Absatz 2 und 3 sowie die §§ 21 bis 25 gelten entsprechend. Studierende Personen nach Absatz 2 stehen den zur Berufsausbildung Beschäftigten im Sinne sozialversicherungsrechtlicher Bestimmungen gleich.
 
 (4) Die durch die Zahlung einer nach Absatz 2 Satz 2 vertraglich vereinbarten Vergütung entstehenden Kosten der Einrichtung nach § 7 Absatz 1, bei der der überwiegende Teil der Praxiseinsätze der studierenden Person stattfindet, werden im Finanzierungsverfahren nach § 39a berücksichtigt.
 

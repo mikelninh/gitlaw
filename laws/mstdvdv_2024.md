@@ -3,6 +3,7 @@
 **Abkürzung:** MStDVDV 2024
 **Ausfertigungsdatum:** 2023-11-15
 **Stand:** Geändert durch Art. 2 Abs. 30 V v. 11.3.2026 I Nr. 67
+**Hinweis:** Ersetzt V 2030-8-5-9 v. 12.1.2017 I 78 (MStDVDV)
 
 ---
 

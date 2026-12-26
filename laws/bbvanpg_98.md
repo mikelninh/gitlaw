@@ -1,5 +1,4 @@
-# Gesetz über die Anpassung von Dienst- und Versorgungsbezügen in
-Bund und Ländern 1998
+# Gesetz über die Anpassung von Dienst- und Versorgungsbezügen in Bund und Ländern 1998
 
 **Abkürzung:** BBVAnpG 98
 **Ausfertigungsdatum:** 1998-08-06

@@ -1,5 +1,4 @@
-# Gesetz zur Verlängerung des Gesetzes zur Sicherung der Düngemittel- und
-Saatgutversorgung
+# Gesetz zur Verlängerung des Gesetzes zur Sicherung der Düngemittel- und Saatgutversorgung
 
 **Abkürzung:** DüngMSaatGVerlG
 **Ausfertigungsdatum:** 1951-07-30

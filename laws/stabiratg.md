@@ -16,6 +16,8 @@
 
 3. die Bundesministerin oder der Bundesminister für Wirtschaft und Klimaschutz.
 
+Der Stabilitätsrat wird bei der Bundesregierung eingerichtet.
+
 (2) Den Vorsitz im Stabilitätsrat führen gemeinsam die Bundesministerin oder der Bundesminister der Finanzen und die oder der Vorsitzende der Finanzministerkonferenz der Länder.
 
 (3) Der Stabilitätsrat tritt nach Bedarf zusammen, jedoch mindestens zweimal jährlich. Die Sitzungen sind vertraulich und nicht öffentlich.
@@ -37,6 +39,8 @@
 3. die Stellungnahme zu dem gesamtstaatlichen Nettoausgabenpfad, der gemäß Verordnung (EU) 2024/1263 in dem von der Bundesregierung einzureichenden mittelfristigen finanzpolitisch-strukturellen Plan festzulegen ist, und
 
 4. die Überwachung der Einhaltung des vom Rat der Europäischen Union gebilligten gesamtstaatlichen Nettoausgabenpfades sowie die Beobachtung der Entwicklung der gesamtstaatlichen Schuldenquote und des gesamtstaatlichen Defizits.
+
+Dem Stabilitätsrat können durch Gesetz weitere Aufgaben übertragen werden.
 
 (2) Der Stabilitätsrat fasst zu den Ergebnissen der Überwachung und zur Stellungnahme jeweils einen Beschluss.
 

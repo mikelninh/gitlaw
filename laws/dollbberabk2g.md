@@ -1,6 +1,4 @@
-# Gesetz zum Zweiten Abkommen vom 16. August 1960 zwischen der
-Bundesrepublik Deutschland und den Vereinigten Staaten von Amerika über gewisse
-Angelegenheiten, die sich aus der Bereinigung deutscher Dollarbonds ergeben
+# Gesetz zum Zweiten Abkommen vom 16. August 1960 zwischen der Bundesrepublik Deutschland und den Vereinigten Staaten von Amerika über gewisse Angelegenheiten, die sich aus der Bereinigung deutscher Dollarbonds ergeben
 
 **Abkürzung:** DollBBerAbk2G
 **Ausfertigungsdatum:** 1961-04-26
@@ -37,8 +35,7 @@ Dem in Bonn am 16. August 1960 unterzeichneten Zweiten Abkommen zwischen der Bun
 
 -
 
-### Art 6 — Vorschriften für auf deutsche Währung lautende
-Schuldverschreibungen
+### Art 6 — Vorschriften für auf deutsche Währung lautende Schuldverschreibungen
 
 (1) Für Schuldverschreibungen, die von den im Verzeichnis zu Artikel I Abs. 1 des Abkommens genannten Ausstellern vor dem 9. Mai 1945 in deutscher Währung ausgegeben worden sind, gelten die in § 27 des Dritten Gesetzes zur Änderung und Ergänzung des Wertpapierbereinigungsgesetzes vom 16. November 1956 (Bundesgesetzbl. I S. 850) bezeichneten Wertpapierbereinigungsgesetze sinngemäß mit folgenden Maßgaben:
 

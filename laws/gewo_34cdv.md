@@ -2,7 +2,8 @@
 
 **Abkürzung:** GewO§34cDV
 **Ausfertigungsdatum:** 1974-06-20
-**Stand:** Neugefasst durch Bek. v. 7.11.1990 I 2479
+**Stand:** Zuletzt geändert durch Art. 2 V v. 28.7.2026 I Nr. 229
+**Hinweis:** Neugefasst durch Bek. v. 7.11.1990 I 2479
 
 ---
 
@@ -10,13 +11,7 @@
 
 (1) Diese Verordnung gilt für Gewerbetreibende, die Tätigkeiten nach § 34c Absatz 1 der Gewerbeordnung ausüben, unabhängig vom Bestehen einer Erlaubnispflicht.
 
-(2) Diese Verordnung gilt nicht, soweit § 34c Absatz 5 der Gewerbeordnung anzuwenden ist. Sie gilt zudem nicht für Gewerbetreibende, die
-
-1. als Versicherungs- oder Bausparkassenvertreter im Rahmen ihrer Tätigkeit für ein der Aufsicht der Bundesanstalt für Finanzdienstleistungsaufsicht unterliegendes Versicherungs- oder Bausparunternehmen den Abschluss von Verträgen über Darlehen vermitteln oder die Gelegenheit zum Abschluss solcher Verträge nachweisen oder
-
-2. als Wohnimmobilienverwalter nach § 34c Absatz 1 Satz 1 Nummer 4 der Gewerbeordnung tätig sind, mit Ausnahme der §§ 11, 15 bis 15b, 18 Absatz 1 Nummer 7, 9, 10 Absatz 2 und 3 und § 19.
-
-> § 1 Abs. 2 Satz 2 Nr. 2 Kursivdruck: Nach dem Wort "§ 19" wurde das Komma abweichend vom Bundesgesetzblatt durch einen Punkt ersetzt
+(2) Diese Verordnung gilt nicht, soweit § 34c Absatz 5 der Gewerbeordnung anzuwenden ist. Sie gilt zudem nicht für Gewerbetreibende, die als Wohnimmobilienverwalter nach § 34c Absatz 1 Satz 1 Nummer 4 der Gewerbeordnung tätig sind, mit Ausnahme der §§ 11, 15 bis 15b, 18 Absatz 1 Nummer 7, 9 und 10, Absatz 2 und 3 sowie § 19 dieser Verordnung.
 
 ### § 2 — Sicherheitsleistung, Versicherung
 
@@ -34,13 +29,17 @@
 
 (5) Die Sicherheiten und Versicherungen sind aufrechtzuerhalten
 
-1. in den Fällen des § 34c Absatz 1 Satz 1 Nummer 1 und 2 der Gewerbeordnung, bis der Gewerbetreibende die Vermögenswerte an den in dem Auftrag bestimmten Empfänger übermittelt hat,
+1. in den Fällen des § 34c Absatz 1 Nummer 1 der Gewerbeordnung, bis der Gewerbetreibende die Vermögenswerte an den in dem Auftrag bestimmten Empfänger übermittelt hat,
 
 2. in den Fällen des § 34c Absatz 1 Satz 1 Nummer 3 Buchstabe a der Gewerbeordnung, sofern ein Nutzungsverhältnis begründet werden soll, bis zur Einräumung des Besitzes und Begründung des Nutzungsverhältnisses,
 
 3. in den Fällen des § 34c Absatz 1 Satz 1 Nummer 3 Buchstabe b der Gewerbeordnung bis zur Rechnungslegung; sofern die Rechnungslegungspflicht gemäß § 8 Abs. 2 entfällt, endet die Sicherungspflicht mit der vollständigen Fertigstellung des Bauvorhabens.
 
+Erhält der Gewerbetreibende Vermögenswerte des Auftraggebers in Teilbeträgen, oder wird er ermächtigt, hierüber in Teilbeträgen zu verfügen, endet die Verpflichtung aus Absatz 1 Satz 1, erster Halbsatz, in bezug auf die Teilbeträge, sobald er dem Auftraggeber die ordnungsgemäße Verwendung dieser Vermögenswerte nachgewiesen hat; die Sicherheiten und Versicherungen für den letzten Teilbetrag sind bis zu dem in Satz 1 bestimmten Zeitpunkt aufrechtzuerhalten.
+
 (6) Soweit nach den Absätzen 2 und 3 eine Bürgschaft oder Versicherung verlangt wird, ist von Gewerbetreibenden aus einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum als Nachweis eine Bescheinigung über den Abschluss einer Bürgschaft oder Versicherung als hinreichend anzuerkennen, die von einem Kreditinstitut oder einem Versicherungsunternehmen in einem anderen Mitgliedstaat oder Vertragsstaat ausgestellt wurde, sofern die in diesem Staat abgeschlossene Versicherung im Wesentlichen vergleichbar ist zu der, die von in Deutschland niedergelassenen Gewerbetreibenden verlangt wird, und zwar hinsichtlich der Zweckbestimmung, der vorgesehenen Deckung bezüglich des versicherten Risikos, der Versicherungssumme und möglicher Ausnahmen von der Deckung. Bei nur teilweiser Gleichwertigkeit kann eine zusätzliche Sicherheit verlangt werden, die die nicht gedeckten Risiken absichert.
+
+> § 2 Abs. 5 Satz 1 Nr. 1 Kursivdruck: IdF d. Art. 2 Nr. 3 V v. 28.7.2026 I Nr. 229 mWv 1.8.2026 (die Änderungsanweisung hätte zutreffend lauten müssen: "... wird die Angabe "§ 34c Absatz 1 Satz 1 Nummer 1 und 2 der Gewerbeordnung" durch die Angabe "§ 34c Absatz 1 Nummer 1 der Gewerbeordnung" ersetzt."; die Änderung wurde sinngemäß konsolidiert)
 
 ### § 3 — Besondere Sicherungspflichten für Bauträger
 
@@ -52,13 +51,55 @@
 
 3. die Freistellung des Vertragsobjekts von allen Grundpfandrechten, die der Vormerkung im Rang vorgehen oder gleichstehen und nicht übernommen werden sollen, gesichert ist, und zwar auch für den Fall, daß das Bauvorhaben nicht vollendet wird,
 
-4. die Baugenehmigung erteilt worden ist oder, wenn eine Baugenehmigung nicht oder nicht zwingend vorgesehen ist,a)von der zuständigen Behörde bestätigt worden ist, daßaa)die Baugenehmigung als erteilt gilt oderbb)nach den baurechtlichen Vorschriften mit dem Vorhaben begonnen werden darf, oder,b)wenn eine derartige Bestätigung nicht vorgesehen ist, von dem Gewerbetreibenden bestätigt worden ist, daßaa)die Baugenehmigung als erteilt gilt oderbb)nach den baurechtlichen Vorschriften mit dem Bauvorhaben begonnen werden darf,und nach Eingang dieser Bestätigung beim Auftraggeber mindestens ein Monat vergangen ist. von der zuständigen Behörde bestätigt worden ist, daßaa)die Baugenehmigung als erteilt gilt oderbb)nach den baurechtlichen Vorschriften mit dem Vorhaben begonnen werden darf, oder, die Baugenehmigung als erteilt gilt oder nach den baurechtlichen Vorschriften mit dem Vorhaben begonnen werden darf, oder, wenn eine derartige Bestätigung nicht vorgesehen ist, von dem Gewerbetreibenden bestätigt worden ist, daßaa)die Baugenehmigung als erteilt gilt oderbb)nach den baurechtlichen Vorschriften mit dem Bauvorhaben begonnen werden darf, die Baugenehmigung als erteilt gilt oder nach den baurechtlichen Vorschriften mit dem Bauvorhaben begonnen werden darf, und nach Eingang dieser Bestätigung beim Auftraggeber mindestens ein Monat vergangen ist.
+4. die Baugenehmigung erteilt worden ist oder, wenn eine Baugenehmigung nicht oder nicht zwingend vorgesehen ist,
+
+a) von der zuständigen Behörde bestätigt worden ist, daß
+
+aa) die Baugenehmigung als erteilt gilt oder
+
+bb) nach den baurechtlichen Vorschriften mit dem Vorhaben begonnen werden darf, oder,
+
+b) wenn eine derartige Bestätigung nicht vorgesehen ist, von dem Gewerbetreibenden bestätigt worden ist, daß
+
+aa) die Baugenehmigung als erteilt gilt oder
+
+bb) nach den baurechtlichen Vorschriften mit dem Bauvorhaben begonnen werden darf,
+
+und nach Eingang dieser Bestätigung beim Auftraggeber mindestens ein Monat vergangen ist.
+
+Die Freistellung nach Satz 1 Nr. 3 ist gesichert, wenn gewährleistet ist, daß die nicht zu übernehmenden Grundpfandrechte im Grundbuch gelöscht werden, und zwar, wenn das Bauvorhaben vollendet wird, unverzüglich nach Zahlung der geschuldeten Vertragssumme, andernfalls unverzüglich nach Zahlung des dem erreichten Bautenstand entsprechenden Teils der geschuldeten Vertragssumme durch den Auftraggeber. Für den Fall, daß das Bauvorhaben nicht vollendet wird, kann sich der Kreditgeber vorbehalten, an Stelle der Freistellung alle vom Auftraggeber vertragsgemäß im Rahmen des Absatzes 2 bereits geleisteten Zahlungen bis zum anteiligen Wert des Vertragsobjekts zurückzuzahlen. Die zur Sicherung der Freistellung erforderlichen Erklärungen einschließlich etwaiger Erklärungen nach Satz 3 müssen dem Auftraggeber ausgehändigt worden sein. Liegen sie bei Abschluß des notariellen Vertrages bereits vor, muß auf sie in dem Vertrag Bezug genommen sein; andernfalls muß der Vertrag einen ausdrücklichen Hinweis auf die Verpflichtung des Gewerbetreibenden zur Aushändigung der Erklärungen und deren notwendigen Inhalt enthalten.
 
 (2) Der Gewerbetreibende darf in den Fällen des Absatzes 1 die Vermögenswerte ferner in bis zu sieben Teilbeträgen entsprechend dem Bauablauf entgegennehmen oder sich zu deren Verwendung ermächtigen lassen. Die Teilbeträge können aus den nachfolgenden Vomhundertsätzen zusammengesetzt werden:
 
 1. 30 vom Hundert der Vertragssumme in den Fällen, in denen Eigentum an einem Grundstück übertragen werden soll, oder 20 vom Hundert der Vertragssumme in den Fällen, in denen ein Erbbaurecht bestellt oder übertragen werden soll, nach Beginn der Erdarbeiten,
 
-2. vom der restlichen Vertragssumme-40 vom Hundert nach Rohbaufertigstellung, einschließlich Zimmererarbeiten,-8 vom Hundert für die Herstellung der Dachflächen und Dachrinnen,-3 vom Hundert für die Rohinstallation der Heizungsanlagen,-3 vom Hundert für die Rohinstallation der Sanitäranlagen,-3 vom Hundert für die Rohinstallation der Elektroanlagen,-10 vom Hundert für den Fenstereinbau, einschließlich der Verglasung,-6 vom Hundert für den Innenputz, ausgenommen Beiputzarbeiten-3 vom Hundert für den Estrich,-4 vom Hundert für die Fliesenarbeiten im Sanitärbereich,-12 vom Hundert nach Bezugsfertigkeit und Zug um Zug gegen Besitzübergabe,-3 vom Hundert für die Fassadenarbeiten,-5 vom Hundert nach vollständiger Fertigstellung. 40 vom Hundert nach Rohbaufertigstellung, einschließlich Zimmererarbeiten, 8 vom Hundert für die Herstellung der Dachflächen und Dachrinnen, 3 vom Hundert für die Rohinstallation der Heizungsanlagen, 3 vom Hundert für die Rohinstallation der Sanitäranlagen, 3 vom Hundert für die Rohinstallation der Elektroanlagen, 10 vom Hundert für den Fenstereinbau, einschließlich der Verglasung, 6 vom Hundert für den Innenputz, ausgenommen Beiputzarbeiten 3 vom Hundert für den Estrich, 4 vom Hundert für die Fliesenarbeiten im Sanitärbereich, 12 vom Hundert nach Bezugsfertigkeit und Zug um Zug gegen Besitzübergabe, 3 vom Hundert für die Fassadenarbeiten, 5 vom Hundert nach vollständiger Fertigstellung.
+2. vom der restlichen Vertragssumme
+
+- 40 vom Hundert nach Rohbaufertigstellung, einschließlich Zimmererarbeiten,
+
+- 8 vom Hundert für die Herstellung der Dachflächen und Dachrinnen,
+
+- 3 vom Hundert für die Rohinstallation der Heizungsanlagen,
+
+- 3 vom Hundert für die Rohinstallation der Sanitäranlagen,
+
+- 3 vom Hundert für die Rohinstallation der Elektroanlagen,
+
+- 10 vom Hundert für den Fenstereinbau, einschließlich der Verglasung,
+
+- 6 vom Hundert für den Innenputz, ausgenommen Beiputzarbeiten
+
+- 3 vom Hundert für den Estrich,
+
+- 4 vom Hundert für die Fliesenarbeiten im Sanitärbereich,
+
+- 12 vom Hundert nach Bezugsfertigkeit und Zug um Zug gegen Besitzübergabe,
+
+- 3 vom Hundert für die Fassadenarbeiten,
+
+- 5 vom Hundert nach vollständiger Fertigstellung.
+
+Sofern einzelne der in Satz 2 Nr. 2 genannten Leistungen nicht anfallen, wird der jeweilige Vomhundertsatz anteilig auf die übrigen Raten verteilt. Betrifft das Bauvorhaben einen Altbau, so gelten die Sätze 1 und 2 mit der Maßgabe entsprechend, daß der hiernach zu errechnende Teilbetrag für schon erbrachte Leistungen mit Vorliegen der Voraussetzungen des Absatzes 1 entgegengenommen werden kann.
 
 (3) Der Gewerbetreibende darf in den Fällen des § 34c Absatz 1 Satz 1 Nummer 3 Buchstabe a der Gewerbeordnung, sofern ein Nutzungsverhältnis begründet werden soll, Vermögenswerte des Auftraggebers zur Ausführung des Auftrages in Höhe von 20 vom Hundert der Vertragssumme nach Vertragsabschluß entgegennehmen oder sich zu deren Verwendung ermächtigen lassen; im übrigen gelten Absatz 1 Satz 1 Nr. 1 und 4 und Absatz 2 entsprechend.
 
@@ -66,11 +107,13 @@
 
 (1) Der Gewerbetreibende darf Vermögenswerte des Auftraggebers, die er erhalten hat oder zu deren Verwendung er ermächtigt worden ist, nur verwenden
 
-1. in den Fällen des § 34c Absatz 1 Satz 1 Nummer 1 und 2 der Gewerbeordnung zur Erfüllung des Vertrages, der durch die Vermittlung oder die Nachweistätigkeit des Gewerbetreibenden zustande gekommen ist,
+1. in den Fällen des § 34c Absatz 1 Nummer 1 der Gewerbeordnung zur Erfüllung des Vertrages, der durch die Vermittlung oder die Nachweistätigkeit des Gewerbetreibenden zustande gekommen ist,
 
 2. in den Fällen des § 34c Absatz 1 Satz 1 Nummer 3 der Gewerbeordnung zur Vorbereitung und Durchführung des Bauvorhabens, auf das sich der Auftrag bezieht; als Bauvorhaben gilt das einzelne Gebäude, bei Einfamilienreihenhäusern die einzelne Reihe.
 
 (2) Der Gewerbetreibende darf in den Fällen des § 34c Absatz 1 Satz 1 Nummer 3 Buchstabe b der Gewerbeordnung, in denen er das Bauvorhaben für mehrere Auftraggeber vorbereitet und durchführt, die Vermögenswerte der Auftraggeber nur im Verhältnis der Kosten der einzelnen Einheiten zu den Gesamtkosten des Bauvorhabens verwenden.
+
+> § 4 Abs. 1 Nr. 1 Kursivdruck: IdF d. Art. 2 Nr. 2 V v. 28.7.2026 I Nr. 229 mWv 1.8.2026 (die Änderungsanweisung hätte zutreffend lauten müssen: "... wird die Angabe "§ 34c Absatz 1 Satz 1 Nummer 1 und 2 der Gewerbeordnung" durch die Angabe "§ 34c Absatz 1 Nummer 1 der Gewerbeordnung" ersetzt."; die Änderung wurde sinngemäß konsolidiert)
 
 ### § 5 — Hilfspersonal
 
@@ -94,6 +137,8 @@ Ermächtigt der Gewerbetreibende andere Personen, Vermögenswerte des Auftraggeb
 
 2. einen in das Handelsregister oder das Genossenschaftsregister eingetragenen Kaufmann
 
+handelt und der Auftraggeber in gesonderter Urkunde auf die Anwendung dieser Bestimmungen verzichtet. Im Falle des Satzes 1 Nr. 2 hat sich der Gewerbetreibende vom Auftraggeber dessen Eigenschaft als Kaufmann durch einen Auszug aus dem Handelsregister oder dem Genossenschaftsregister nachweisen zu lassen.
+
 ### § 8 — Rechnungslegung
 
 (1) Hat der Gewerbetreibende zur Ausführung des Auftrages Vermögenswerte des Auftraggebers erhalten oder verwendet, so hat er dem Auftraggeber nach Beendigung des Auftrages über die Verwendung dieser Vermögenswerte Rechnung zu legen. § 259 des Bürgerlichen Gesetzbuchs ist anzuwenden.
@@ -110,7 +155,19 @@ Ermächtigt der Gewerbetreibende andere Personen, Vermögenswerte des Auftraggeb
 
 1. der Name und Vorname oder die Firma sowie die Anschrift des Auftraggebers,
 
-2. folgende Angaben, soweit sie im Einzelfall in Betracht kommen,a)das für die Vermittler- oder Nachweistätigkeit oder für die Tätigkeit als Baubetreuer vom Auftraggeber zu entrichtende Entgelt; Wohnungsvermittler haben das Entgelt in einem Bruchteil oder Vielfachen der Monatsmiete anzugeben;b)ob der Gewerbetreibende zur Entgegennahme von Zahlungen oder sonstigen Leistungen ermächtigt ist;c)Art und Höhe der Vermögenswerte des Auftraggebers, die der Gewerbetreibende zur Ausführung des Auftrages erhalten oder zu deren Verwendung er ermächtigt werden soll;d)daß der Gewerbetreibende den Auftraggeber davon unterrichtet hat, daß er von ihm nur im Rahmen des § 3 Vermögenswerte entgegennehmen oder sich zu deren Verwendung ermächtigen lassen und diese Vermögenswerte nur im Rahmen des § 4 verwenden darf, es sei denn, daß nach § 7 verfahren wird;e)Art, Höhe und Umfang der vom Gewerbetreibenden für die Vermögenswerte zu leistenden Sicherheit und abzuschließenden Versicherung, Name oder Firma und Anschrift des Bürgen und der Versicherung;f)Vertragsdauer. das für die Vermittler- oder Nachweistätigkeit oder für die Tätigkeit als Baubetreuer vom Auftraggeber zu entrichtende Entgelt; Wohnungsvermittler haben das Entgelt in einem Bruchteil oder Vielfachen der Monatsmiete anzugeben; ob der Gewerbetreibende zur Entgegennahme von Zahlungen oder sonstigen Leistungen ermächtigt ist; Art und Höhe der Vermögenswerte des Auftraggebers, die der Gewerbetreibende zur Ausführung des Auftrages erhalten oder zu deren Verwendung er ermächtigt werden soll; daß der Gewerbetreibende den Auftraggeber davon unterrichtet hat, daß er von ihm nur im Rahmen des § 3 Vermögenswerte entgegennehmen oder sich zu deren Verwendung ermächtigen lassen und diese Vermögenswerte nur im Rahmen des § 4 verwenden darf, es sei denn, daß nach § 7 verfahren wird; Art, Höhe und Umfang der vom Gewerbetreibenden für die Vermögenswerte zu leistenden Sicherheit und abzuschließenden Versicherung, Name oder Firma und Anschrift des Bürgen und der Versicherung; Vertragsdauer.
+2. folgende Angaben, soweit sie im Einzelfall in Betracht kommen,
+
+a) das für die Vermittler- oder Nachweistätigkeit oder für die Tätigkeit als Baubetreuer vom Auftraggeber zu entrichtende Entgelt; Wohnungsvermittler haben das Entgelt in einem Bruchteil oder Vielfachen der Monatsmiete anzugeben;
+
+b) ob der Gewerbetreibende zur Entgegennahme von Zahlungen oder sonstigen Leistungen ermächtigt ist;
+
+c) Art und Höhe der Vermögenswerte des Auftraggebers, die der Gewerbetreibende zur Ausführung des Auftrages erhalten oder zu deren Verwendung er ermächtigt werden soll;
+
+d) daß der Gewerbetreibende den Auftraggeber davon unterrichtet hat, daß er von ihm nur im Rahmen des § 3 Vermögenswerte entgegennehmen oder sich zu deren Verwendung ermächtigen lassen und diese Vermögenswerte nur im Rahmen des § 4 verwenden darf, es sei denn, daß nach § 7 verfahren wird;
+
+e) Art, Höhe und Umfang der vom Gewerbetreibenden für die Vermögenswerte zu leistenden Sicherheit und abzuschließenden Versicherung, Name oder Firma und Anschrift des Bürgen und der Versicherung;
+
+f) Vertragsdauer.
 
 (3) Aus den Aufzeichnungen und Unterlagen von Gewerbetreibenden im Sinne des § 34c Absatz 1 Satz 1 Nummer 1 der Gewerbeordnung müssen ferner folgende Angaben ersichtlich sein, soweit sie im Einzelfall in Betracht kommen,
 
@@ -154,11 +211,17 @@ Ermächtigt der Gewerbetreibende andere Personen, Vermögenswerte des Auftraggeb
 
 Der Gewerbetreibende hat dem Auftraggeber in Textform und in deutscher Sprache folgende Angaben mitzuteilen, soweit sie im Einzelfall in Betracht kommen:
 
-1. in den Fällen des § 34c Absatz 1 Satz 1 Nummer 1 der Gewerbeordnung a)unmittelbar nach der Annahme des Auftrags die in § 10 Absatz 2 Nummer 2 Buchstabe a und f genannten Angaben undb)spätestens bei Aufnahme der Vertragsverhandlungen über den vermittelten oder nachgewiesenen Vertragsgegenstand die in § 10 Absatz 2 Nummer 2 Buchstabe b bis e und Absatz 3 Nummer 1 bis 3 genannten Angaben, unmittelbar nach der Annahme des Auftrags die in § 10 Absatz 2 Nummer 2 Buchstabe a und f genannten Angaben und spätestens bei Aufnahme der Vertragsverhandlungen über den vermittelten oder nachgewiesenen Vertragsgegenstand die in § 10 Absatz 2 Nummer 2 Buchstabe b bis e und Absatz 3 Nummer 1 bis 3 genannten Angaben,
+1. in den Fällen des § 34c Absatz 1 Satz 1 Nummer 1 der Gewerbeordnung
+
+a) unmittelbar nach der Annahme des Auftrags die in § 10 Absatz 2 Nummer 2 Buchstabe a und f genannten Angaben und
+
+b) spätestens bei Aufnahme der Vertragsverhandlungen über den vermittelten oder nachgewiesenen Vertragsgegenstand die in § 10 Absatz 2 Nummer 2 Buchstabe b bis e und Absatz 3 Nummer 1 bis 3 genannten Angaben,
 
 2. in den Fällen des § 34c Absatz 1 Satz 1 Nummer 3 der Gewerbeordnung spätestens bis zur Annahme des Auftrags die in § 10 Absatz 2 Nummer 2 und Absatz 4 genannten Angaben; vor diesem Zeitpunkt hat der Gewerbetreibende dem Auftraggeber die Angaben zu machen, die zur Beurteilung des Auftrags nach dem jeweiligen Verhandlungsstand erforderlich sind; im Fall des § 10 Absatz 4 Nummer 3 entfällt die Verpflichtung, soweit die Angaben vom Auftraggeber stammen,
 
 3. in den Fällen des § 34c Absatz 1 Satz 1 Nummer 4 der Gewerbeordnung auf Anfrage des Auftraggebers unverzüglich Angaben über die berufsspezifischen Qualifikationen und die in den letzten drei Kalenderjahren absolvierten Weiterbildungsmaßnahmen des Gewerbetreibenden und der unmittelbar bei der erlaubnispflichtigen Tätigkeit mitwirkenden Beschäftigten.
+
+Die Angaben nach Satz 1 Nummer 3 können durch Verweis auf die Internetseite des Gewerbetreibenden erfolgen. Ist der Auftraggeber eine natürliche Person, kann er die Übermittlung der Angaben in der Amtssprache eines Mitgliedstaates der Europäischen Union oder eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum verlangen, wenn er in diesem Mitgliedstaat oder Vertragsstaat seinen Wohnsitz hat.
 
 ### § 12 — Unzulässigkeit abweichender Vereinbarungen
 
@@ -198,6 +261,8 @@ Der Gewerbetreibende darf seine Verpflichtungen nach den §§ 2 bis 8 sowie die 
 
 3. jede Änderung des Versicherungsvertrags, die den vorgeschriebenen Versicherungsschutz im Verhältnis zu Dritten beeinträchtigen kann.
 
+Die für die Erlaubniserteilung zuständige Behörde hat dem Versicherungsunternehmen das Datum des Eingangs der Anzeige mitzuteilen.
+
 (3) Die zuständige Stelle im Sinne des § 117 Absatz 2 des Versicherungsvertragsgesetzes ist die für die Erlaubniserteilung nach § 34c Absatz 1 Satz 1 Nummer 4 der Gewerbeordnung zuständige Behörde.
 
 ### § 15b — Weiterbildung
@@ -212,7 +277,9 @@ Der Gewerbetreibende darf seine Verpflichtungen nach den §§ 2 bis 8 sowie die 
 
 3. Name und Vorname oder Firma sowie Adresse und Kontaktdaten des in Anspruch genommenen Weiterbildungsanbieters.
 
-(3) Die für die Erlaubniserteilung zuständige Behörde kann anordnen, dass der Gewerbetreibende ihr gegenüber eine unentgeltliche Erklärung mit dem Inhalt nach dem Muster der Anlage 3 über die Erfüllung der Weiterbildungspflicht in den vorangegangenen drei Kalenderjahren durch ihn und seine zur Weiterbildung verpflichteten Beschäftigten abgibt. Die Erklärung kann elektronisch erfolgen.
+Die in Satz 1 genannten Nachweise sind drei Jahre auf einem dauerhaften Datenträger oder in digitaler Form vorzuhalten. Die Aufbewahrungsfrist beginnt mit dem Ende des Kalenderjahres, in dem die Weiterbildungsmaßnahme durchgeführt wurde.
+
+(3) (weggefallen)
 
 (4) Für zur Weiterbildung verpflichtete Gewerbetreibende und ihre zur Weiterbildung verpflichteten Beschäftigten, die im Besitz eines Ausbildungsabschlusses als Immobilienkaufmann oder Immobilienkauffrau oder eines Weiterbildungsabschlusses als Geprüfter Immobilienfachwirt oder Geprüfte Immobilienfachwirtin sind, beginnt die Pflicht zur Weiterbildung drei Jahre nach Erwerb des Ausbildungs- oder Weiterbildungsabschlusses.
 
@@ -226,7 +293,17 @@ Der Gewerbetreibende darf seine Verpflichtungen nach den §§ 2 bis 8 sowie die 
 
 1. Wirtschaftsprüfer, vereidigte Buchprüfer, Wirtschaftsprüfungs- und Buchprüfungsgesellschaften,
 
-2. Prüfungsverbände, zu deren gesetzlichem oder satzungsmäßigem Zweck die regelmäßige und außerordentliche Prüfung ihrer Mitglieder gehört, soferna)von ihren gesetzlichen Vertretern mindestens einer Wirtschaftsprüfer ist,b)sie die Voraussetzungen des § 63b Abs. 5 des Gesetzes betreffend die Erwerbs- und Wirtschaftsgenossenschaften erfüllen oderc)sie sich für ihre Prüfungstätigkeit selbständiger Wirtschaftsprüfer oder vereidigter Buchprüfer oder einer Wirtschaftsprüfungs- oder Buchprüfungsgesellschaft bedienen. von ihren gesetzlichen Vertretern mindestens einer Wirtschaftsprüfer ist, sie die Voraussetzungen des § 63b Abs. 5 des Gesetzes betreffend die Erwerbs- und Wirtschaftsgenossenschaften erfüllen oder sie sich für ihre Prüfungstätigkeit selbständiger Wirtschaftsprüfer oder vereidigter Buchprüfer oder einer Wirtschaftsprüfungs- oder Buchprüfungsgesellschaft bedienen.
+2. Prüfungsverbände, zu deren gesetzlichem oder satzungsmäßigem Zweck die regelmäßige und außerordentliche Prüfung ihrer Mitglieder gehört, sofern
+
+a) von ihren gesetzlichen Vertretern mindestens einer Wirtschaftsprüfer ist,
+
+b) sie die Voraussetzungen des § 63b Abs. 5 des Gesetzes betreffend die Erwerbs- und Wirtschaftsgenossenschaften erfüllen oder
+
+c) sie sich für ihre Prüfungstätigkeit selbständiger Wirtschaftsprüfer oder vereidigter Buchprüfer oder einer Wirtschaftsprüfungs- oder Buchprüfungsgesellschaft bedienen.
+
+Bei Gewerbetreibenden im Sinne des § 34c Absatz 1 Nummer 1 der Gewerbeordnung können mit der Prüfung nach Absatz 2 auch andere Personen, die öffentlich bestellt oder zugelassen worden sind und die auf Grund ihrer Vorbildung und Erfahrung in der Lage sind, eine ordnungsgemäße Prüfung in dem jeweiligen Gewerbebetrieb durchzuführen, sowie deren Zusammenschlüsse betraut werden. § 13a Absatz 1 und 2 Satz 1 und 2, Absatz 5 bis 7 der Gewerbeordnung gilt für die in Satz 2 genannten Personen, die mit der Prüfung betraut werden können, entsprechend. Ungeeignet für eine Prüfung sind Personen, bei denen die Besorgnis der Befangenheit besteht.
+
+> § 16 Abs. 3 Satz 2 Kursivdruck: IdF d. Art. 2 Nr. 4 V v. 28.7.2026 I Nr. 229 mWv 1.8.2026 (die Änderungsanweisung hätte zutreffend lauten müssen: "... wird die Angabe "§ 34c Absatz 1 Satz 1 Nummer 1 und 2 der Gewerbeordnung" durch die Angabe "§ 34c Absatz 1 Nummer 1 der Gewerbeordnung" ersetzt."; die Änderung wurde sinngemäß konsolidiert)
 
 ### § 17 — Rechte und Pflichten der an der Prüfung Beteiligten
 
@@ -238,7 +315,11 @@ Der Gewerbetreibende darf seine Verpflichtungen nach den §§ 2 bis 8 sowie die 
 
 (1) Ordnungswidrig im Sinne des § 144 Abs. 2 Nr. 6 der Gewerbeordnung handelt, wer
 
-1. Vermögenswerte des Auftraggebers annimmt oder sich zu deren Verwendung ermächtigen läßt, bevor era)nach § 2 Abs. 1 Sicherheit geleistet oder eine Versicherung abgeschlossen oderb)die in § 2 Abs. 4 Satz 3 bezeichneten Urkunden ausgehändigt hat, nach § 2 Abs. 1 Sicherheit geleistet oder eine Versicherung abgeschlossen oder die in § 2 Abs. 4 Satz 3 bezeichneten Urkunden ausgehändigt hat,
+1. Vermögenswerte des Auftraggebers annimmt oder sich zu deren Verwendung ermächtigen läßt, bevor er
+
+a) nach § 2 Abs. 1 Sicherheit geleistet oder eine Versicherung abgeschlossen oder
+
+b) die in § 2 Abs. 4 Satz 3 bezeichneten Urkunden ausgehändigt hat,
 
 2. entgegen § 2 Abs. 5, auch in Verbindung mit § 7 Abs. 1 Satz 2, oder § 7 Abs. 1 Satz 3 die Sicherheit oder Versicherung nicht aufrechterhält,
 
@@ -254,13 +335,11 @@ Der Gewerbetreibende darf seine Verpflichtungen nach den §§ 2 bis 8 sowie die 
 
 8. entgegen § 14 Abs. 1 Satz 1 Geschäftsunterlagen nicht während der vorgeschriebenen Frist aufbewahrt,
 
-9. entgegen § 15b Absatz 2 Satz 3 einen Nachweis oder eine Unterlage nicht oder nicht mindestens fünf Jahre aufbewahrt,
+9. entgegen § 15b Absatz 2 Satz 3 einen Nachweis oder eine Unterlage nicht oder nicht mindestens drei Jahre aufbewahrt,
 
-10. einer vollziehbaren Anordnung nach § 15b Absatz 3 Satz 1 zuwiderhandelt,
+10. entgegen § 16 Abs. 1 Satz 1 oder 2 einen Prüfungsbericht nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig oder eine dort genannte Erklärung nicht, nicht richtig oder nicht rechtzeitig vorlegt oder
 
-11. entgegen § 16 Abs. 1 Satz 1 oder 2 einen Prüfungsbericht nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig oder eine dort genannte Erklärung nicht, nicht richtig oder nicht rechtzeitig vorlegt oder
-
-12. den Duldungs- oder Mitwirkungspflichten des § 17 Abs. 1 nicht, nicht ausreichend oder nicht rechtzeitig nachkommt.
+11. den Duldungs- oder Mitwirkungspflichten des § 17 Abs. 1 nicht, nicht ausreichend oder nicht rechtzeitig nachkommt.
 
 (2) Ordnungswidrig im Sinne des § 145 Abs. 2 Nr. 9 der Gewerbeordnung handelt, wer vorsätzlich oder fahrlässig eine in Absatz 1 bezeichnete Handlung in Ausübung eines Reisegewerbes begeht.
 
@@ -270,15 +349,19 @@ Der Gewerbetreibende darf seine Verpflichtungen nach den §§ 2 bis 8 sowie die 
 
 (1) Üben Gewerbetreibende von einer Niederlassung in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum aus im Geltungsbereich der Gewerbeordnung vorübergehend selbständig eine Tätigkeit
 
-1. nach § 34c Absatz 1 Satz 1 Nummer 1 oder Nummer 3 der Gewerbeordnung aus, sind die §§ 8 bis 11, 14 bis 17, 18 Absatz 1 Nummer 7 bis 12, jeweils auch in Verbindung mit § 18 Absatz 2 und 3,
+1. nach § 34c Absatz 1 Satz 1 Nummer 1 oder Nummer 3 der Gewerbeordnung aus, sind die §§ 8 bis 11, 14 bis 17, 18 Absatz 1 Nummer 7 bis 11, jeweils auch in Verbindung mit § 18 Absatz 2 und 3,
 
-2. nach § 34c Absatz 1 Satz 1 Nummer 4 der Gewerbeordnung aus, sind die §§ 11, 15 bis 15b, 18 Absatz 1 Nummer 7, 9, 10, jeweils auch in Verbindung mit § 18 Absatz 2 und 3
+2. nach § 34c Absatz 1 Satz 1 Nummer 4 der Gewerbeordnung aus, sind die §§ 11, 15 bis 15b, 18 Absatz 1 Nummer 7, 9, jeweils auch in Verbindung mit § 18 Absatz 2 und 3
+
+insoweit nicht anwendbar. § 4 Absatz 2 der Gewerbeordnung gilt entsprechend.
 
 (2) In den Fällen
 
-1. des § 34c Absatz 1 Satz 1 Nummer 1 oder Nummer 3 der Gewerbeordnung sind die §§ 2, 4 bis 8, 10 bis 18 Absatz 1 Nummer 1, 2, 4, 5 und 6 bis 12, jeweils auch in Verbindung mit § 18 Absatz 2 und 3,
+1. des § 34c Absatz 1 Satz 1 Nummer 1 oder Nummer 3 der Gewerbeordnung sind die §§ 2, 4 bis 8, 10 bis 18 Absatz 1 Nummer 1, 2 und 4 bis 11, jeweils auch in Verbindung mit § 18 Absatz 2 und 3,
 
-2. des § 34c Absatz 1 Satz 1 Nummer 4 der Gewerbeordnung sind die §§ 11, 15 bis 15b, 18 Absatz 1 Nummer 7, 9, 10, jeweils auch in Verbindung mit § 18 Absatz 2 und 3
+2. des § 34c Absatz 1 Satz 1 Nummer 4 der Gewerbeordnung sind die §§ 11, 15 bis 15b, 18 Absatz 1 Nummer 7, 9, jeweils auch in Verbindung mit § 18 Absatz 2 und 3
+
+auch anzuwenden, wenn der im Inland niedergelassene Gewerbetreibende die Dienstleistungsfreiheit in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum in Anspruch nimmt und dort vorübergehend selbständig tätig wird.
 
 ### § 20 — Übergangsvorschriften
 
@@ -294,111 +377,9 @@ Gewerbetreibende, die Vermögenswerte des Auftraggebers nach den §§ 3 oder 7 A
 
 ### Anlage 1 — (zu § 15b Absatz 1)
 
-1. Kundenberatung
+(Fundstelle: BGBl. I 2018, 552 — 554 bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-1.1 Serviceerwartungen des Kunden
-
-1.2 Besuchsvorbereitung/Kundengespräch/Kundensituation
-
-1.3 Kundenbetreuung
-
-2. Grundlagen des Maklergeschäfts
-
-2.1 Teilmärkte des Immobilienmarktes
-
-2.2 Preisbildung am Immobilienmarkt
-
-2.3 Objektangebot und Objektanalyse
-
-2.4 Die Wertermittlung
-
-2.5 Gebäudepläne, Bauzeichnungen und Baubeschreibungen
-
-2.6 Relevante Versicherungsarten im Immobilienbereich
-
-2.7 Umwelt- und Energiethemen im Immobilienbereich
-
-3. Rechtliche Grundlagen
-
-3.1 Bürgerliches Gesetzbuch
-
-3.1.1 Allgemeines Vertragsrecht
-
-3.1.2 Maklervertragsrecht
-
-3.1.3 Mietrecht
-
-3.1.4 Grundstückskaufvertragsrecht
-
-3.1.5 Bauträgervertragsrecht
-
-3.2 Grundbuchrecht
-
-3.3 Wohnungseigentumsgesetz
-
-3.4 Wohnungsvermittlungsgesetz
-
-3.5 Zweckentfremdungsrecht
-
-3.6 Geldwäschegesetz
-
-3.7 Makler- und Bauträgerverordnung
-
-3.8 Informationspflichten des Maklers
-
-3.8.1 Dienstleistungs-Informationspflichten-Verordnung
-
-3.8.2 Digitale-Dienste-Gesetz
-
-3.8.3 Preisangabenverordnung
-
-3.8.4 Energieeinsparverordnung
-
-4. Wettbewerbsrecht
-
-4.1.1 Allgemeine Wettbewerbsgrundsätze
-
-4.1.2 Unzulässige Werbung
-
-5. Verbraucherschutz
-
-5.1.1 Grundlagen des Verbraucherschutzes
-
-5.1.2 Schlichtungsstellen
-
-5.1.3 Datenschutz
-
-6. Grundlagen Immobilien und Steuern
-
-6.1 Einkommensteuern
-
-6.2 Körperschaftsteuern
-
-6.3 Gewerbesteuer
-
-6.4 Umsatzsteuer
-
-6.5 Bewertungsgesetzabhängige Steuern
-
-6.6 Spezielle Verkehrssteuern (Grunderwerb- und Grundsteuern)
-
-7. Grundlagen der Finanzierung
-
-7.1 Allgemeine Investitionsgrundlage und Finanzierungsrechnung
-
-7.2 Kostenerfassung
-
-7.3 Eigenkapital und Kapitaldienstfähigkeit
-
-7.4 Kosten einer Finanzierung
-
-7.5 Kreditsicherung und Beleihungsprüfung
-
-7.6 Förderprogramme, Wohnriester
-
-7.7 Absicherung des Kreditrisikos im Todesfall
-
-7.8 Steuerliche Aspekte der Finanzierung
+Inhaltliche Anforderungen an die Weiterbildung für Wohnimmobilienverwalter
 
 1. Grundlagen der Immobilienwirtschaft
 
@@ -566,6 +547,10 @@ Gewerbetreibende, die Vermögenswerte des Auftraggebers nach den §§ 3 oder 7 A
 
 ### Anlage 2 — (zu § 15b Absatz 1)
 
+(Fundstelle: BGBl. I 2018, 555)
+
+Anforderungen an die Qualität der Weiterbildungsmaßnahme
+
 Einer Weiterbildungsmaßnahme muss eine Planung zugrunde liegen, sie muss systematisch organisiert und die Qualität derjenigen, die die Weiterbildung durchführen, muss sichergestellt sein.
 
 1. Planung
@@ -590,10 +575,4 @@ Einer Weiterbildungsmaßnahme muss eine Planung zugrunde liegen, sie muss system
 
 3.2 Systematische Prozesse stellen die Einhaltung dieser Anforderungen sicher.
 
-### Anlage 3 — (zu § 15b Absatz 3)
-
-_____________
-
-Ich bestätige, dass die nach § 34c Absatz 2a GewO bestehende Verpflichtung zur Weiterbildung eingehalten worden ist.
-
-Ort, Datum, Unterschrift des Gewerbetreibenden
+### Anlage 3 — (weggefallen)

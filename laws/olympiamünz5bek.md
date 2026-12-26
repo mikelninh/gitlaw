@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 10
-Deutschen Mark (5. Motiv der Olympiamünze)
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 10 Deutschen Mark (5. Motiv der Olympiamünze)
 
 **Abkürzung:** OlympiaMünz5Bek
 **Ausfertigungsdatum:** 1972-08-01
@@ -18,14 +17,30 @@ Deutschen Mark (5. Motiv der Olympiamünze)
 
 (5) Die Bildseite zeigt eine Komposition aus dem Emblem der Spiele der XX. Olympiade München 1972 (Strahlenspirale - im oberen Feld der Münze), dem Olympischen Feuer und den fünf Olympischen Ringen (im unteren Feld der Münze). Die Umschrift lautet:
 
+SPIELE DER XX. OLYMPIADE MÜNCHEN.
+
 (6) Die getrennte Jahreszahl 1972 ist beiderseits der Olympischen Ringe angebracht.
 
-(7) Die Wertseite mit der Umschrift: BUNDESREPUBLIK DEUTSCHLAND DEUTSCHE MARK
+(7) Die Wertseite mit der Umschrift: BUNDESREPUBLIK DEUTSCHLAND
+
+DEUTSCHE MARK
+
+zeigt in der Mitte den Bundesadler und unterhalb der Krallen des Adlers die Wertziffer 10. Das jeweilige Münzzeichen befindet sich oberhalb der linken Kralle.
 
 (8) Der glatte Münzrand ist mit der vertieften Inschrift
+
+CITIUS ALTIUS FORTIUS
+
+und mit Ornamenten zwischen den Worten versehen.
 
 (9) Dies wird namens der Bundesregierung bekanntgegeben.
 
 ### Schlußformel
 
+Der Bundesminister für Wirtschaft und Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Inhalt: nicht darstellbare Abbildung)
+
+Fundstelle: BGBl I 1972, 1299

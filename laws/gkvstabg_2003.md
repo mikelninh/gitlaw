@@ -1,5 +1,4 @@
-# Gesetz zur Stabilisierung der Beitragssätze in der gesetzlichen
-Krankenversicherung im Jahre 2003
+# Gesetz zur Stabilisierung der Beitragssätze in der gesetzlichen Krankenversicherung im Jahre 2003
 
 **Abkürzung:** GKVStabG 2003
 **Ausfertigungsdatum:** 2002-12-23

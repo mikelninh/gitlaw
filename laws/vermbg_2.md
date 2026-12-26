@@ -2,7 +2,8 @@
 
 **Abkürzung:** VermBG 2
 **Ausfertigungsdatum:** 1965-07-01
-**Stand:** Neugefasst durch Bek. v. 4.3.1994 I 406;
+**Stand:** zuletzt geändert durch Art. 51 G v. 2.12.2024 I Nr. 387
+**Hinweis:** Neugefasst durch Bek. v. 4.3.1994 I 406;
 
 ---
 
@@ -24,7 +25,29 @@
 
 (1) Vermögenswirksame Leistungen sind Geldleistungen, die der Arbeitgeber für den Arbeitnehmer anlegt
 
-1. als Sparbeiträge des Arbeitnehmers auf Grund eines Sparvertrags über Wertpapiere oder andere Vermögensbeteiligungen (§ 4)a)zum Erwerb von Aktien, die vom Arbeitgeber ausgegeben werden oder an einer deutschen Börse zum regulierten Markt zugelassen oder in den geregelten Freiverkehr einbezogen sind,b)zum Erwerb von Wandelschuldverschreibungen, die vom Arbeitgeber ausgegeben werden oder an einer deutschen Börse zum regulierten Markt zugelassen oder in den Freiverkehr einbezogen sind, sowie von Gewinnschuldverschreibungen, die vom Arbeitgeber ausgegeben werden, zum Erwerb von Namensschuldverschreibungen des Arbeitgebers jedoch nur dann, wenn auf dessen Kosten die Ansprüche des Arbeitnehmers aus der Schuldverschreibung durch ein Kreditinstitut verbürgt oder durch ein Versicherungsunternehmen privatrechtlich gesichert sind und das Kreditinstitut oder Versicherungsunternehmen im Geltungsbereich dieses Gesetzes zum Geschäftsbetrieb befugt ist,c)zum Erwerb von Anteilen an OGAW-Sondervermögen sowie an als Sondervermögen aufgelegten offenen Publikums-AIF nach den §§ 218 und 219 des Kapitalanlagegesetzbuchs sowie von Anteilen an offenen EU-Investmentvermögen und offenen ausländischen AIF, die nach dem Kapitalanlagegesetzbuch vertrieben werden dürfen, wenn nach dem Jahresbericht für das vorletzte Geschäftsjahr, das dem Kalenderjahr des Abschlusses des Vertrags im Sinne des § 4 oder des § 5 vorausgeht, der Wert der Aktien in diesem Investmentvermögen 60 Prozent des Werts dieses Investmentvermögens nicht unterschreitet; für neu aufgelegte Investmentvermögen ist für das erste und zweite Geschäftsjahr der erste Jahresbericht oder der erste Halbjahresbericht nach Auflegung des Investmentvermögens maßgebend,d)(weggefallen)e)(weggefallen)f)zum Erwerb von Genußscheinen, die vom Arbeitgeber als Wertpapiere ausgegeben werden oder an einer deutschen Börse zum regulierten Markt zugelassen oder in den Freiverkehr einbezogen sind und von Unternehmen mit Sitz und Geschäftsleitung im Geltungsbereich dieses Gesetzes, die keine Kreditinstitute sind, ausgegeben werden, wenn mit den Genußscheinen das Recht am Gewinn eines Unternehmens verbunden ist und der Arbeitnehmer nicht als Mitunternehmer im Sinne des § 15 Abs. 1 Satz 1 Nr. 2 des Einkommensteuergesetzes anzusehen ist,g)zur Begründung oder zum Erwerb eines Geschäftsguthabens bei einer Genossenschaft mit Sitz und Geschäftsleitung im Geltungsbereich dieses Gesetzes; ist die Genossenschaft nicht der Arbeitgeber, so setzt die Anlage vermögenswirksamer Leistungen voraus, daß die Genossenschaft entweder ein Kreditinstitut oder eine Bau- oder Wohnungsgenossenschaft im Sinne des § 2 Abs. 1 Nr. 2 des Wohnungsbau-Prämiengesetzes ist, die zum Zeitpunkt der Begründung oder des Erwerbs des Geschäftsguthabens seit mindestens drei Jahren im Genossenschaftsregister ohne wesentliche Änderung ihres Unternehmensgegenstandes eingetragen und nicht aufgelöst ist oder Sitz und Geschäftsleitung in dem in Artikel 3 des Einigungsvertrages genannten Gebiet hat und dort entweder am 1. Juli 1990 als Arbeiterwohnungsbaugenossenschaft, Gemeinnützige Wohnungsbaugenossenschaft oder sonstige Wohnungsbaugenossenschaft bestanden oder einen nicht unwesentlichen Teil von Wohnungen aus dem Bestand einer solchen Bau- oder Wohnungsgenossenschaft erworben hat,h)zur Übernahme einer Stammeinlage oder zum Erwerb eines Geschäftsanteils an einer Gesellschaft mit beschränkter Haftung mit Sitz und Geschäftsleitung im Geltungsbereich dieses Gesetzes, wenn die Gesellschaft das Unternehmen des Arbeitgebers ist,i)zur Begründung oder zum Erwerb einer Beteiligung als stiller Gesellschafter im Sinne des § 230 des Handelsgesetzbuchs am Unternehmen des Arbeitgebers mit Sitz und Geschäftsleitung im Geltungsbereich dieses Gesetzes, wenn der Arbeitnehmer nicht als Mitunternehmer im Sinne des § 15 Abs. 1 Nr. 2 des Einkommensteuergesetzes anzusehen ist,k)zur Begründung oder zum Erwerb einer Darlehensforderung gegen den Arbeitgeber, wenn auf dessen Kosten die Ansprüche des Arbeitnehmers aus dem Darlehensvertrag durch ein Kreditinstitut verbürgt oder durch ein Versicherungsunternehmen privatrechtlich gesichert sind und das Kreditinstitut oder Versicherungsunternehmen im Geltungsbereich dieses Gesetzes zum Geschäftsbetrieb befugt ist,l)zur Begründung oder zum Erwerb eines Genußrechts am Unternehmen des Arbeitgebers mit Sitz und Geschäftsleitung im Geltungsbereich dieses Gesetzes, wenn damit das Recht am Gewinn dieses Unternehmens verbunden ist, der Arbeitnehmer nicht als Mitunternehmer im Sinne des § 15 Abs. 1 Nr. 2 des Einkommensteuergesetzes anzusehen ist und über das Genußrecht kein Genußschein im Sinne des Buchstaben f ausgegeben wird, zum Erwerb von Aktien, die vom Arbeitgeber ausgegeben werden oder an einer deutschen Börse zum regulierten Markt zugelassen oder in den geregelten Freiverkehr einbezogen sind, zum Erwerb von Wandelschuldverschreibungen, die vom Arbeitgeber ausgegeben werden oder an einer deutschen Börse zum regulierten Markt zugelassen oder in den Freiverkehr einbezogen sind, sowie von Gewinnschuldverschreibungen, die vom Arbeitgeber ausgegeben werden, zum Erwerb von Namensschuldverschreibungen des Arbeitgebers jedoch nur dann, wenn auf dessen Kosten die Ansprüche des Arbeitnehmers aus der Schuldverschreibung durch ein Kreditinstitut verbürgt oder durch ein Versicherungsunternehmen privatrechtlich gesichert sind und das Kreditinstitut oder Versicherungsunternehmen im Geltungsbereich dieses Gesetzes zum Geschäftsbetrieb befugt ist, zum Erwerb von Anteilen an OGAW-Sondervermögen sowie an als Sondervermögen aufgelegten offenen Publikums-AIF nach den §§ 218 und 219 des Kapitalanlagegesetzbuchs sowie von Anteilen an offenen EU-Investmentvermögen und offenen ausländischen AIF, die nach dem Kapitalanlagegesetzbuch vertrieben werden dürfen, wenn nach dem Jahresbericht für das vorletzte Geschäftsjahr, das dem Kalenderjahr des Abschlusses des Vertrags im Sinne des § 4 oder des § 5 vorausgeht, der Wert der Aktien in diesem Investmentvermögen 60 Prozent des Werts dieses Investmentvermögens nicht unterschreitet; für neu aufgelegte Investmentvermögen ist für das erste und zweite Geschäftsjahr der erste Jahresbericht oder der erste Halbjahresbericht nach Auflegung des Investmentvermögens maßgebend, (weggefallen) (weggefallen) zum Erwerb von Genußscheinen, die vom Arbeitgeber als Wertpapiere ausgegeben werden oder an einer deutschen Börse zum regulierten Markt zugelassen oder in den Freiverkehr einbezogen sind und von Unternehmen mit Sitz und Geschäftsleitung im Geltungsbereich dieses Gesetzes, die keine Kreditinstitute sind, ausgegeben werden, wenn mit den Genußscheinen das Recht am Gewinn eines Unternehmens verbunden ist und der Arbeitnehmer nicht als Mitunternehmer im Sinne des § 15 Abs. 1 Satz 1 Nr. 2 des Einkommensteuergesetzes anzusehen ist, zur Begründung oder zum Erwerb eines Geschäftsguthabens bei einer Genossenschaft mit Sitz und Geschäftsleitung im Geltungsbereich dieses Gesetzes; ist die Genossenschaft nicht der Arbeitgeber, so setzt die Anlage vermögenswirksamer Leistungen voraus, daß die Genossenschaft entweder ein Kreditinstitut oder eine Bau- oder Wohnungsgenossenschaft im Sinne des § 2 Abs. 1 Nr. 2 des Wohnungsbau-Prämiengesetzes ist, die zum Zeitpunkt der Begründung oder des Erwerbs des Geschäftsguthabens seit mindestens drei Jahren im Genossenschaftsregister ohne wesentliche Änderung ihres Unternehmensgegenstandes eingetragen und nicht aufgelöst ist oder Sitz und Geschäftsleitung in dem in Artikel 3 des Einigungsvertrages genannten Gebiet hat und dort entweder am 1. Juli 1990 als Arbeiterwohnungsbaugenossenschaft, Gemeinnützige Wohnungsbaugenossenschaft oder sonstige Wohnungsbaugenossenschaft bestanden oder einen nicht unwesentlichen Teil von Wohnungen aus dem Bestand einer solchen Bau- oder Wohnungsgenossenschaft erworben hat, zur Übernahme einer Stammeinlage oder zum Erwerb eines Geschäftsanteils an einer Gesellschaft mit beschränkter Haftung mit Sitz und Geschäftsleitung im Geltungsbereich dieses Gesetzes, wenn die Gesellschaft das Unternehmen des Arbeitgebers ist, zur Begründung oder zum Erwerb einer Beteiligung als stiller Gesellschafter im Sinne des § 230 des Handelsgesetzbuchs am Unternehmen des Arbeitgebers mit Sitz und Geschäftsleitung im Geltungsbereich dieses Gesetzes, wenn der Arbeitnehmer nicht als Mitunternehmer im Sinne des § 15 Abs. 1 Nr. 2 des Einkommensteuergesetzes anzusehen ist, zur Begründung oder zum Erwerb einer Darlehensforderung gegen den Arbeitgeber, wenn auf dessen Kosten die Ansprüche des Arbeitnehmers aus dem Darlehensvertrag durch ein Kreditinstitut verbürgt oder durch ein Versicherungsunternehmen privatrechtlich gesichert sind und das Kreditinstitut oder Versicherungsunternehmen im Geltungsbereich dieses Gesetzes zum Geschäftsbetrieb befugt ist, zur Begründung oder zum Erwerb eines Genußrechts am Unternehmen des Arbeitgebers mit Sitz und Geschäftsleitung im Geltungsbereich dieses Gesetzes, wenn damit das Recht am Gewinn dieses Unternehmens verbunden ist, der Arbeitnehmer nicht als Mitunternehmer im Sinne des § 15 Abs. 1 Nr. 2 des Einkommensteuergesetzes anzusehen ist und über das Genußrecht kein Genußschein im Sinne des Buchstaben f ausgegeben wird,
+1. als Sparbeiträge des Arbeitnehmers auf Grund eines Sparvertrags über Wertpapiere oder andere Vermögensbeteiligungen (§ 4)
+
+a) zum Erwerb von Aktien, die vom Arbeitgeber ausgegeben werden oder an einer deutschen Börse zum regulierten Markt zugelassen oder in den geregelten Freiverkehr einbezogen sind,
+
+b) zum Erwerb von Wandelschuldverschreibungen, die vom Arbeitgeber ausgegeben werden oder an einer deutschen Börse zum regulierten Markt zugelassen oder in den Freiverkehr einbezogen sind, sowie von Gewinnschuldverschreibungen, die vom Arbeitgeber ausgegeben werden, zum Erwerb von Namensschuldverschreibungen des Arbeitgebers jedoch nur dann, wenn auf dessen Kosten die Ansprüche des Arbeitnehmers aus der Schuldverschreibung durch ein Kreditinstitut verbürgt oder durch ein Versicherungsunternehmen privatrechtlich gesichert sind und das Kreditinstitut oder Versicherungsunternehmen im Geltungsbereich dieses Gesetzes zum Geschäftsbetrieb befugt ist,
+
+c) zum Erwerb von Anteilen an OGAW-Sondervermögen sowie an als Sondervermögen aufgelegten offenen Publikums-AIF nach den §§ 218 und 219 des Kapitalanlagegesetzbuchs sowie von Anteilen an offenen EU-Investmentvermögen und offenen ausländischen AIF, die nach dem Kapitalanlagegesetzbuch vertrieben werden dürfen, wenn nach dem Jahresbericht für das vorletzte Geschäftsjahr, das dem Kalenderjahr des Abschlusses des Vertrags im Sinne des § 4 oder des § 5 vorausgeht, der Wert der Aktien in diesem Investmentvermögen 60 Prozent des Werts dieses Investmentvermögens nicht unterschreitet; für neu aufgelegte Investmentvermögen ist für das erste und zweite Geschäftsjahr der erste Jahresbericht oder der erste Halbjahresbericht nach Auflegung des Investmentvermögens maßgebend,
+
+d) (weggefallen)
+
+e) (weggefallen)
+
+f) zum Erwerb von Genußscheinen, die vom Arbeitgeber als Wertpapiere ausgegeben werden oder an einer deutschen Börse zum regulierten Markt zugelassen oder in den Freiverkehr einbezogen sind und von Unternehmen mit Sitz und Geschäftsleitung im Geltungsbereich dieses Gesetzes, die keine Kreditinstitute sind, ausgegeben werden, wenn mit den Genußscheinen das Recht am Gewinn eines Unternehmens verbunden ist und der Arbeitnehmer nicht als Mitunternehmer im Sinne des § 15 Abs. 1 Satz 1 Nr. 2 des Einkommensteuergesetzes anzusehen ist,
+
+g) zur Begründung oder zum Erwerb eines Geschäftsguthabens bei einer Genossenschaft mit Sitz und Geschäftsleitung im Geltungsbereich dieses Gesetzes; ist die Genossenschaft nicht der Arbeitgeber, so setzt die Anlage vermögenswirksamer Leistungen voraus, daß die Genossenschaft entweder ein Kreditinstitut oder eine Bau- oder Wohnungsgenossenschaft im Sinne des § 2 Abs. 1 Nr. 2 des Wohnungsbau-Prämiengesetzes ist, die zum Zeitpunkt der Begründung oder des Erwerbs des Geschäftsguthabens seit mindestens drei Jahren im Genossenschaftsregister ohne wesentliche Änderung ihres Unternehmensgegenstandes eingetragen und nicht aufgelöst ist oder Sitz und Geschäftsleitung in dem in Artikel 3 des Einigungsvertrages genannten Gebiet hat und dort entweder am 1. Juli 1990 als Arbeiterwohnungsbaugenossenschaft, Gemeinnützige Wohnungsbaugenossenschaft oder sonstige Wohnungsbaugenossenschaft bestanden oder einen nicht unwesentlichen Teil von Wohnungen aus dem Bestand einer solchen Bau- oder Wohnungsgenossenschaft erworben hat,
+
+h) zur Übernahme einer Stammeinlage oder zum Erwerb eines Geschäftsanteils an einer Gesellschaft mit beschränkter Haftung mit Sitz und Geschäftsleitung im Geltungsbereich dieses Gesetzes, wenn die Gesellschaft das Unternehmen des Arbeitgebers ist,
+
+i) zur Begründung oder zum Erwerb einer Beteiligung als stiller Gesellschafter im Sinne des § 230 des Handelsgesetzbuchs am Unternehmen des Arbeitgebers mit Sitz und Geschäftsleitung im Geltungsbereich dieses Gesetzes, wenn der Arbeitnehmer nicht als Mitunternehmer im Sinne des § 15 Abs. 1 Nr. 2 des Einkommensteuergesetzes anzusehen ist,
+
+k) zur Begründung oder zum Erwerb einer Darlehensforderung gegen den Arbeitgeber, wenn auf dessen Kosten die Ansprüche des Arbeitnehmers aus dem Darlehensvertrag durch ein Kreditinstitut verbürgt oder durch ein Versicherungsunternehmen privatrechtlich gesichert sind und das Kreditinstitut oder Versicherungsunternehmen im Geltungsbereich dieses Gesetzes zum Geschäftsbetrieb befugt ist,
+
+l) zur Begründung oder zum Erwerb eines Genußrechts am Unternehmen des Arbeitgebers mit Sitz und Geschäftsleitung im Geltungsbereich dieses Gesetzes, wenn damit das Recht am Gewinn dieses Unternehmens verbunden ist, der Arbeitnehmer nicht als Mitunternehmer im Sinne des § 15 Abs. 1 Nr. 2 des Einkommensteuergesetzes anzusehen ist und über das Genußrecht kein Genußschein im Sinne des Buchstaben f ausgegeben wird,
 
 2. als Aufwendungen des Arbeitnehmers auf Grund eines Wertpapier-Kaufvertrags (§ 5),
 
@@ -32,7 +55,17 @@
 
 4. als Aufwendungen des Arbeitnehmers nach den Vorschriften des Wohnungsbau-Prämiengesetzes; die Voraussetzungen für die Gewährung einer Prämie nach dem Wohnungsbau-Prämiengesetz brauchen nicht vorzuliegen; die Anlage vermögenswirksamer Leistungen als Aufwendungen nach § 2 Abs. 1 Nr. 2 des Wohnungsbau-Prämiengesetzes für den ersten Erwerb von Anteilen an Bau- und Wohnungsgenossenschaften setzt voraus, daß die Voraussetzungen der Nummer 1 Buchstabe g zweiter Halbsatz erfüllt sind,
 
-5. als Aufwendungen des Arbeitnehmersa)zum Bau, zum Erwerb, zum Ausbau oder zur Erweiterung eines im Inland belegenen Wohngebäudes oder einer im Inland belegenen Eigentumswohnung,b)zum Erwerb eines Dauerwohnrechts im Sinne des Wohnungseigentumsgesetzes an einer im Inland belegenen Wohnung,c)zum Erwerb eines im Inland belegenen Grundstücks zum Zwecke des Wohnungsbaus oderd)zur Erfüllung von Verpflichtungen, die im Zusammenhang mit den in den Buchstaben a bis c bezeichneten Vorhaben eingegangen sind, zum Bau, zum Erwerb, zum Ausbau oder zur Erweiterung eines im Inland belegenen Wohngebäudes oder einer im Inland belegenen Eigentumswohnung, zum Erwerb eines Dauerwohnrechts im Sinne des Wohnungseigentumsgesetzes an einer im Inland belegenen Wohnung, zum Erwerb eines im Inland belegenen Grundstücks zum Zwecke des Wohnungsbaus oder zur Erfüllung von Verpflichtungen, die im Zusammenhang mit den in den Buchstaben a bis c bezeichneten Vorhaben eingegangen sind, sofern der Anlage nicht ein von einem Dritten vorgefertigtes Konzept zu Grunde liegt, bei dem der Arbeitnehmer vermögenswirksame Leistungen zusammen mit mehr als 15 anderen Arbeitnehmern anlegen kann; die Förderung der Aufwendungen nach den Buchstaben a bis c setzt voraus, daß sie unmittelbar für die dort bezeichneten Vorhaben verwendet werden,
+5. als Aufwendungen des Arbeitnehmers
+
+a) zum Bau, zum Erwerb, zum Ausbau oder zur Erweiterung eines im Inland belegenen Wohngebäudes oder einer im Inland belegenen Eigentumswohnung,
+
+b) zum Erwerb eines Dauerwohnrechts im Sinne des Wohnungseigentumsgesetzes an einer im Inland belegenen Wohnung,
+
+c) zum Erwerb eines im Inland belegenen Grundstücks zum Zwecke des Wohnungsbaus oder
+
+d) zur Erfüllung von Verpflichtungen, die im Zusammenhang mit den in den Buchstaben a bis c bezeichneten Vorhaben eingegangen sind,
+
+sofern der Anlage nicht ein von einem Dritten vorgefertigtes Konzept zu Grunde liegt, bei dem der Arbeitnehmer vermögenswirksame Leistungen zusammen mit mehr als 15 anderen Arbeitnehmern anlegen kann; die Förderung der Aufwendungen nach den Buchstaben a bis c setzt voraus, daß sie unmittelbar für die dort bezeichneten Vorhaben verwendet werden,
 
 6. als Sparbeiträge des Arbeitnehmers auf Grund eines Sparvertrags (§ 8),
 
@@ -58,6 +91,8 @@
 
 (7) Vermögenswirksame Leistungen sind arbeitsrechtlich Bestandteil des Lohns oder Gehalts. Der Anspruch auf die vermögenswirksame Leistung ist nicht übertragbar.
 
+> (+++ § 2 Abs. 1 Nr 1 F. 2013-12-18: Zur Anwendung vgl. § 17 Abs. 15 Satz 1 +++) (+++ § 2 Abs. 1 Nr 5 F. 2011-12-07: Zur Anwendung vgl. § 17 Abs. 12 F. 2011-12-07 +++)
+
 ### § 3 — Vermögenswirksame Leistungen für Angehörige, Überweisung durch den Arbeitgeber, Kennzeichnungs-, Bestätigungs- und Mitteilungspflichten
 
 (1) Vermögenswirksame Leistungen können auch angelegt werden
@@ -67,6 +102,8 @@
 2. zugunsten der in § 32 Abs. 1 des Einkommensteuergesetzes bezeichneten Kinder, die zu Beginn des maßgebenden Kalenderjahrs das 17. Lebensjahr noch nicht vollendet hatten oder die in diesem Kalenderjahr lebend geboren wurden oder
 
 3. zugunsten der Eltern oder eines Elternteils des Arbeitnehmers, wenn der Arbeitnehmer als Kind die Voraussetzungen der Nummer 2 erfüllt.
+
+Dies gilt nicht für die Anlage vermögenswirksamer Leistungen auf Grund von Verträgen nach den §§ 5 bis 7.
 
 (2) Der Arbeitgeber hat die vermögenswirksamen Leistungen für den Arbeitnehmer unmittelbar an das Unternehmen oder Institut zu überweisen, bei dem sie angelegt werden sollen. Er hat dabei gegenüber dem Unternehmen oder Institut die vermögenswirksamen Leistungen zu kennzeichnen. Das Unternehmen oder Institut hat die nach § 2 Abs. 1 Nr. 1 bis 5, Abs. 2 bis 4 angelegten vermögenswirksamen Leistungen und die Art ihrer Anlage zu kennzeichnen. Kann eine vermögenswirksame Leistung nicht oder nicht mehr die Voraussetzungen des § 2 Abs. 1 bis 4 erfüllen, so hat das Unternehmen oder Institut dies dem Arbeitgeber unverzüglich schriftlich mitzuteilen. Die Sätze 1 bis 4 gelten nicht für die Anlage vermögenswirksamer Leistungen auf Grund von Verträgen nach den §§ 5, 6 Abs. 1 und § 7 Abs. 1 mit dem Arbeitgeber.
 
@@ -85,6 +122,8 @@
 1. die Leistungen eines Kalenderjahrs, vorbehaltlich des Absatzes 3, spätestens bis zum Ablauf des folgenden Kalenderjahrs zum Erwerb der Wertpapiere oder zur Begründung oder zum Erwerb der Rechte verwendet und bis zur Verwendung festgelegt werden und
 
 2. die mit den Leistungen erworbenen Wertpapiere unverzüglich nach ihrem Erwerb bis zum Ablauf einer Frist von sieben Jahren (Sperrfrist) festgelegt werden und über die Wertpapiere oder die mit den Leistungen begründeten oder erworbenen Rechte bis zum Ablauf der Sperrfrist nicht durch Rückzahlung, Abtretung, Beleihung oder in anderer Weise verfügt wird.
+
+Die Sperrfrist gilt für alle auf Grund des Vertrags angelegten vermögenswirksamen Leistungen und beginnt am 1. Januar des Kalenderjahrs, in dem der Vertrag abgeschlossen worden ist. Als Zeitpunkt des Vertragsabschlusses gilt der Tag, an dem die vermögenswirksame Leistung, bei Verträgen über laufende Einzahlungen die erste vermögenswirksame Leistung, beim Kreditinstitut oder bei der Kapitalverwaltungsgesellschaft eingeht.
 
 (3) Vermögenswirksame Leistungen, die nicht bis zum Ablauf der Frist nach Absatz 2 Nr. 1 verwendet worden sind, gelten als rechtzeitig verwendet, wenn sie am Ende eines Kalenderjahrs insgesamt 150 Euro nicht übersteigen und bis zum Ablauf der Sperrfrist nach Absatz 2 verwendet oder festgelegt werden.
 
@@ -106,6 +145,8 @@
 
 (6) Werden auf einen Vertrag über laufend einzuzahlende vermögenswirksame Leistungen oder andere Beträge in einem Kalenderjahr, das dem Kalenderjahr des Vertragsabschlusses folgt, weder vermögenswirksame Leistungen noch andere Beträge eingezahlt, so ist der Vertrag unterbrochen und kann nicht fortgeführt werden. Das gleiche gilt, wenn mindestens alle Einzahlungen eines Kalenderjahrs zurückgezahlt oder die Rückzahlungsansprüche aus dem Vertrag abgetreten oder beliehen werden.
 
+> (+++ § 4 Abs. 4 Nr. 1 u. 2 F. 2013-06-26: Zur Anwendung vgl. § 17 Abs. 13 Satz 2 F. 2013-06-26 +++) (+++ § 4 Abs. 4 Nr. 4 F. 2013-12-18: Zur Anwendung vgl. § 17 Abs. 15 Satz 2 F. 2013-12-18 +++)
+
 ### § 5 — Wertpapier-Kaufvertrag
 
 (1) Ein Wertpapier-Kaufvertrag im Sinne des § 2 Abs. 1 Nr. 2 ist ein Kaufvertrag zwischen dem Arbeitnehmer und dem Arbeitgeber zum Erwerb von Wertpapieren im Sinne des § 2 Abs. 1 Nr. 1 Buchstabe a bis f, Abs. 2 Satz 1, Abs. 3 und 4 durch den Arbeitnehmer mit der Vereinbarung, den vom Arbeitnehmer geschuldeten Kaufpreis mit vermögenswirksamen Leistungen zu verrechnen oder mit anderen Beträgen zu zahlen.
@@ -125,6 +166,8 @@
 1. einem Unternehmen, das nach § 2 Abs. 2 Satz 2 bis 5 mit dem Unternehmen des Arbeitgebers verbunden oder nach § 2 Abs. 2 Satz 4 an diesem Unternehmen beteiligt ist, über die Begründung von Rechten im Sinne des § 2 Abs. 1 Nr. 1 Buchstabe g bis l, Abs. 2 Satz 2 bis 5 und Abs. 4 für den Arbeitnehmer an diesem Unternehmen oder
 
 2. einer Genossenschaft mit Sitz und Geschäftsleitung im Geltungsbereich dieses Gesetzes, die ein Kreditinstitut oder eine Bau- oder Wohnungsgenossenschaft ist, die die Voraussetzungen des § 2 Abs. 1 Nr. 1 Buchstabe g zweiter Halbsatz erfüllt, über die Begründung eines Geschäftsguthabens für den Arbeitnehmer bei dieser Genossenschaft
+
+mit der Vereinbarung, die vom Arbeitnehmer für die Begründung der Rechte oder des Geschäftsguthabens geschuldete Geldsumme mit vermögenswirksamen Leistungen zahlen zu lassen oder mit anderen Beträgen zu zahlen.
 
 (3) Die Förderung der auf Grund eines Vertrags nach Absatz 1 oder 2 angelegten vermögenswirksamen Leistungen setzt voraus, daß
 
@@ -150,6 +193,8 @@
 
 2. bis zum Ablauf einer Frist von sieben Jahren (Sperrfrist) die eingezahlten vermögenswirksamen Leistungen bei dem Kreditinstitut festzulegen und die Rückzahlungsansprüche aus dem Vertrag weder abzutreten noch zu beleihen.
 
+Der Zeitpunkt des Vertragsabschlusses und der Beginn der Sperrfrist bestimmen sich nach den Regelungen des § 4 Abs. 2 Satz 2 und 3.
+
 (3) Der Arbeitnehmer ist abweichend von der in Absatz 2 Satz 1 Nr. 2 bezeichneten Vereinbarung zu vorzeitiger Verfügung berechtigt, wenn eine der in § 4 Abs. 4 Nr. 1 bis 5 bezeichneten Voraussetzungen erfüllt ist.
 
 (4) Der Arbeitnehmer ist abweichend von der in Absatz 2 Satz 1 Nr. 2 bezeichneten Vereinbarung auch berechtigt, vor Ablauf der Sperrfrist mit eingezahlten vermögenswirksamen Leistungen zu erwerben
@@ -165,6 +210,8 @@
 5. Anteile an einem Sondervermögen, die von Kapitalverwaltungsgesellschaften im Sinne des Kapitalanlagegesetzbuchs ausgegeben werden und nicht unter § 2 Abs. 1 Nr. 1 Buchstabe c fallen, oder
 
 6. Anteile an offenen EU-Investmentvermögen und ausländischen AIF, die nach dem Kapitalanlagegesetzbuch vertrieben werden dürfen.
+
+Der Arbeitnehmer ist verpflichtet, bis zum Ablauf der Sperrfrist die nach Satz 1 erworbenen Wertpapiere bei dem Kreditinstitut, mit dem der Sparvertrag abgeschlossen ist, festzulegen und über die Wertpapiere nicht zu verfügen; diese Verpflichtung besteht nicht, wenn eine der in § 4 Abs. 4 Nr. 1 bis 5 bezeichneten Voraussetzungen erfüllt ist.
 
 (5) Der Arbeitnehmer ist abweichend von der in Absatz 2 Satz 1 Nummer 2 bezeichneten Vereinbarung auch berechtigt, vor Ablauf der Sperrfrist die Überweisung eingezahlter vermögenswirksamer Leistungen auf einen von ihm oder seinem nicht dauernd getrennt lebenden Ehegatten oder Lebenspartner abgeschlossenen Bausparvertrag zu verlangen, wenn weder mit der Auszahlung der Bausparsumme begonnen worden ist noch die überwiesenen Beträge vor Ablauf der Sperrfrist ganz oder zum Teil zurückgezahlt noch Ansprüche aus dem Bausparvertrag abgetreten oder beliehen werden oder wenn eine solche vorzeitige Verfügung nach § 2 Absatz 3 Satz 2 Nummer 1 und 2 des Wohnungsbau-Prämiengesetzes in der Fassung der Bekanntmachung vom 30. Oktober 1997 (BGBl. I S. 2678), das zuletzt durch Artikel 7 des Gesetzes vom 5. April 2011 (BGBl. I S. 554) geändert worden ist, in der jeweils geltenden Fassung unschädlich ist. Satz 1 gilt für vor dem 1. Januar 2009 und nach dem 31. Dezember 2008 abgeschlossene Bausparverträge.
 
@@ -274,6 +321,8 @@ d) in den Fällen unschädlicher Verfügung.
 
 3. entweder das Ende der für die Anlageform vorgeschriebenen Sperrfrist nach diesem Gesetz oder bei einer Anlage nach § 2 Abs. 1 Nr. 4 das Ende der im Wohnungsbau-Prämiengesetz oder in der Verordnung zur Durchführung des Wohnungsbau-Prämiengesetzes genannten Sperr- und Rückzahlungsfristen. Bei Bausparverträgen sind die in § 2 Abs. 3 Satz 1 des Wohnungsbau-Prämiengesetzes genannten Sperr- und Rückzahlungsfristen zu bescheinigen unabhängig davon, ob der Vertrag vor dem 1. Januar 2009 oder nach dem 31. Dezember 2008 abgeschlossen worden ist.
 
+Die Einwilligung nach Satz 1 ist spätestens bis zum Ablauf des zweiten Kalenderjahres, das auf das Kalenderjahr der Anlage der vermögenswirksamen Leistungen folgt, zu erteilen. Dabei hat der Arbeitnehmer dem Mitteilungspflichtigen die Identifikationsnummer mitzuteilen. Wird die Einwilligung nach Ablauf des Kalenderjahres der Anlage der vermögenswirksamen Leistungen abgegeben, sind die Daten bis zum Ende des folgenden Kalendervierteljahres zu übermitteln.
+
 (1a) In den Fällen des Absatzes 1 ist für die Anwendung des § 72a Absatz 4 und des § 93c Absatz 4 Satz 1 der Abgabenordnung die für die Besteuerung der mitteilungspflichtigen Stelle nach dem Einkommen zuständige Finanzbehörde zuständig. Die nach Absatz 1 übermittelten Daten können durch die nach Satz 1 zuständige Finanzbehörde zum Zweck der Anwendung des § 93c Absatz 4 Satz 1 der Abgabenordnung bei den für die Besteuerung der Arbeitnehmer nach dem Einkommen zuständigen Finanzbehörden abgerufen und verwendet werden.
 
 (2) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates weitere Vorschriften zu erlassen über
@@ -312,6 +361,8 @@ Für die Anwendung der vorstehenden Vorschriften dieses Gesetzes sind Wertpapier
 
 3. nach § 6 Abs. 2 oder § 7 Abs. 2 des Fünften Vermögensbildungsgesetzes 1989 über die Übernahme einer Stammeinlage oder zum Erwerb eines Geschäftsanteils an einer Gesellschaft mit beschränkter Haftung, die keine Gesellschaft im Sinne des vorstehenden § 2 Abs. 1 Nr. 1 Buchstabe h, Abs. 2 Satz 3 ist,
 
+gelten statt der vorstehenden §§ 2, 4, 6 und 7 die §§ 2, 4, 6 und 7 des Fünften Vermögensbildungsgesetzes 1989.
+
 (4) Für vermögenswirksame Leistungen, die nach dem 31. Dezember 1993 auf Grund eines Vertrags im Sinne des § 17 Abs. 5 Satz 1 des Fünften Vermögensbildungsgesetzes 1989 angelegt werden, gilt § 17 Abs. 5 und 6 des Fünften Vermögensbildungsgesetzes 1989.
 
 (5) Für vermögenswirksame Leistungen, die vor dem 1. Januar 1994 auf Grund eines Vertrags im Sinne des Absatzes 3 angelegt worden sind, gelten § 4 Abs. 2 bis 5, § 5 Abs. 2, § 6 Abs. 3 und § 7 Abs. 3 des Fünften Vermögensbildungsgesetzes 1989 über Fristen für die Verwendung vermögenswirksamer Leistungen und über Sperrfristen nach dem 31. Dezember 1993 nicht mehr. Für vermögenswirksame Leistungen, die vor dem 1. Januar 1990 auf Grund eines Vertrags im Sinne des § 17 Abs. 2 des Fünften Vermögensbildungsgesetzes 1989 über die Begründung einer oder mehrerer Beteiligungen als stiller Gesellschafter angelegt worden sind, gilt § 7 Abs. 3 des Fünften Vermögensbildungsgesetzes in der Fassung der Bekanntmachung vom 19. Februar 1987 (BGBl. I S. 630) über die Sperrfrist nach dem 31. Dezember 1993 nicht mehr.
@@ -342,9 +393,7 @@ Für die Anwendung der vorstehenden Vorschriften dieses Gesetzes sind Wertpapier
 
 (18) § 16a ist rückwirkend ab Inkrafttreten des Wertpapierinstitutsgesetzes vom 12. Mai 2021 (BGBl. I S. 990) anzuwenden.
 
-### § 18 — Kündigung eines vor 1994 abgeschlossenen Anlagevertrags
-und der Mitgliedschaft in einer Genossenschaft
-oder Gesellschaft mit beschränkter Haftung
+### § 18 — Kündigung eines vor 1994 abgeschlossenen Anlagevertrags und der Mitgliedschaft in einer Genossenschaft oder Gesellschaft mit beschränkter Haftung
 
 (1) Hat sich der Arbeitnehmer in einem Vertrag im Sinne des § 17 Abs. 3 verpflichtet, auch nach dem 31. Dezember 1994 vermögenswirksame Leistungen überweisen zu lassen oder andere Beträge zu zahlen, so kann er den Vertrag bis zum 30. September 1994 auf den 31. Dezember 1994 mit der Wirkung schriftlich kündigen, daß auf Grund dieses Vertrags vermögenswirksame Leistungen oder andere Beträge nach dem 31. Dezember 1994 nicht mehr zu zahlen sind.
 

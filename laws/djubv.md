@@ -18,7 +18,11 @@ Diese Verordnung gilt
 
 2. für die Soldatinnen und Soldaten.
 
+Für die Richterinnen und Richter im Bundesdienst gelten die für Beamtinnen und Beamte geltenden Vorschriften dieser Verordnung nach § 46 des Deutschen Richtergesetzes entsprechend.
+
 ### § 2 — Dienstjubiläen, Dankurkunden und Dienstjubiläumszuwendungen
+
+(1) Anlässlich des 25-jährigen, 40-jährigen und 50-jährigen Dienstjubiläums wird eine Dankurkunde ausgehändigt und wird eine Dienstjubiläumszuwendung gewährt.
 
 (2) Die Zuwendung beträgt nach einer Dienstzeit von
 
@@ -36,11 +40,29 @@ Diese Verordnung gilt
 
 (1) Bei der Berechnung der Dienstzeit nach § 2 werden berücksichtigt:
 
-1. Zeiten a)einer hauptberuflichen Tätigkeit,b)einer Ausbildung,c)einer Tätigkeit als Ehrenbeamtin oder Ehrenbeamterbei einem öffentlich-rechtlichen Dienstherrn (§ 29 Absatz 1 des Bundesbesoldungsgesetzes), einer hauptberuflichen Tätigkeit, einer Ausbildung, einer Tätigkeit als Ehrenbeamtin oder Ehrenbeamter
+1. Zeiten
+
+a) einer hauptberuflichen Tätigkeit,
+
+b) einer Ausbildung,
+
+c) einer Tätigkeit als Ehrenbeamtin oder Ehrenbeamter
+
+bei einem öffentlich-rechtlichen Dienstherrn (§ 29 Absatz 1 des Bundesbesoldungsgesetzes),
 
 2. Zeiten einer Tätigkeit in einem öffentlich-rechtlichen Amtsverhältnis,
 
-3. Zeiten einer Tätigkeit a)als Mitglied des Europäischen Parlaments, des Deutschen Bundestages oder der gesetzgebenden Körperschaft eines Landes,b)als Mitarbeiterin oder Mitarbeiter einer Fraktion aa)des Europäischen Parlaments,bb)des Deutschen Bundestages odercc)der gesetzgebenden Körperschaft eines Landes, als Mitglied des Europäischen Parlaments, des Deutschen Bundestages oder der gesetzgebenden Körperschaft eines Landes, als Mitarbeiterin oder Mitarbeiter einer Fraktion aa)des Europäischen Parlaments,bb)des Deutschen Bundestages odercc)der gesetzgebenden Körperschaft eines Landes, des Europäischen Parlaments, des Deutschen Bundestages oder der gesetzgebenden Körperschaft eines Landes,
+3. Zeiten einer Tätigkeit
+
+a) als Mitglied des Europäischen Parlaments, des Deutschen Bundestages oder der gesetzgebenden Körperschaft eines Landes,
+
+b) als Mitarbeiterin oder Mitarbeiter einer Fraktion
+
+aa) des Europäischen Parlaments,
+
+bb) des Deutschen Bundestages oder
+
+cc) der gesetzgebenden Körperschaft eines Landes,
 
 4. Zeiten geleisteter Dienste nach § 28 Absatz 1 Satz 1 Nummer 3 des Bundesbesoldungsgesetzes,
 
@@ -54,7 +76,15 @@ Diese Verordnung gilt
 
 2. Zeiten eines nach freiheitlich-demokratischer Auffassung nicht selbst zu vertretenden Gewahrsams, der insgesamt länger als drei Monate gedauert hat und infolge dessen die Leistungen nach dem Häftlingshilfegesetz gewährt werden,
 
-3. Zeiten einer Freiheitsentziehung, die insgesamt länger als drei Monate gedauert hat, soweit die Freiheitsentziehung auf einer Entscheidung beruht, die wegen Unvereinbarkeit mit rechtsstaatlichen Maßstäben rechtskräftig aufgehoben worden ist a)nach dem Strafrechtlichen Rehabilitierungsgesetz,b)nach dem Rehabilitierungsgesetz der Deutschen Demokratischen Republik vom 6. September 1990 (GBl. I Nr. 60 S. 1459) oderc)nach den Vorschriften über Kassation (§§ 311 bis 327) der Strafprozessordnung der Deutschen Demokratischen Republik in der Fassung der Bekanntmachung vom 19. Dezember 1974 (GBl. I Nr. 4 S. 62), die zuletzt durch Artikel 4 Nummer 2 der Vereinbarung vom 18. September 1990 (BGBl. 1990 II S. 885, 1243) geändert worden ist. nach dem Strafrechtlichen Rehabilitierungsgesetz, nach dem Rehabilitierungsgesetz der Deutschen Demokratischen Republik vom 6. September 1990 (GBl. I Nr. 60 S. 1459) oder nach den Vorschriften über Kassation (§§ 311 bis 327) der Strafprozessordnung der Deutschen Demokratischen Republik in der Fassung der Bekanntmachung vom 19. Dezember 1974 (GBl. I Nr. 4 S. 62), die zuletzt durch Artikel 4 Nummer 2 der Vereinbarung vom 18. September 1990 (BGBl. 1990 II S. 885, 1243) geändert worden ist.
+3. Zeiten einer Freiheitsentziehung, die insgesamt länger als drei Monate gedauert hat, soweit die Freiheitsentziehung auf einer Entscheidung beruht, die wegen Unvereinbarkeit mit rechtsstaatlichen Maßstäben rechtskräftig aufgehoben worden ist
+
+a) nach dem Strafrechtlichen Rehabilitierungsgesetz,
+
+b) nach dem Rehabilitierungsgesetz der Deutschen Demokratischen Republik vom 6. September 1990 (GBl. I Nr. 60 S. 1459) oder
+
+c) nach den Vorschriften über Kassation (§§ 311 bis 327) der Strafprozessordnung der Deutschen Demokratischen Republik in der Fassung der Bekanntmachung vom 19. Dezember 1974 (GBl. I Nr. 4 S. 62), die zuletzt durch Artikel 4 Nummer 2 der Vereinbarung vom 18. September 1990 (BGBl. 1990 II S. 885, 1243) geändert worden ist.
+
+Zeiten nach Satz 1 Nummer 3 Buchstabe a werden nur berücksichtigt, wenn keine Ausschlussgründe für die Gewährung sozialer Ausgleichsleistungen nach § 16 Absatz 2 des Strafrechtlichen Rehabilitierungsgesetzes vorliegen.
 
 (3) Derselbe Zeitraum wird nur einmal berücksichtigt.
 
@@ -76,7 +106,15 @@ Diese Verordnung gilt
 
 1. bei Beamtinnen und Beamten bis zum Ablauf der Frist für ein Verwertungsverbot nach § 16 des Bundesdisziplinargesetzes,
 
-2. bei Soldatinnen und Soldaten bis zum Ablauf einer Frist a)von fünf Jahren nach Verhängung einer Kürzung der Dienstbezüge,b)von sieben Jahren nach Verhängung eines Beförderungsverbots,c)von acht Jahren nach Verhängung einer Herabsetzung in der Besoldungsgruppe oder einer Dienstgradherabsetzung. von fünf Jahren nach Verhängung einer Kürzung der Dienstbezüge, von sieben Jahren nach Verhängung eines Beförderungsverbots, von acht Jahren nach Verhängung einer Herabsetzung in der Besoldungsgruppe oder einer Dienstgradherabsetzung.
+2. bei Soldatinnen und Soldaten bis zum Ablauf einer Frist
+
+a) von fünf Jahren nach Verhängung einer Kürzung der Dienstbezüge,
+
+b) von sieben Jahren nach Verhängung eines Beförderungsverbots,
+
+c) von acht Jahren nach Verhängung einer Herabsetzung in der Besoldungsgruppe oder einer Dienstgradherabsetzung.
+
+Satz 1 gilt entsprechend, wenn eine Disziplinarmaßnahme nur im Hinblick auf § 14 Absatz 1 des Bundesdisziplinargesetzes oder auf § 16 der Wehrdisziplinarordnung nicht verhängt worden ist; in diesem Fall beginnt die Frist mit dem Tag, an dem die Entscheidung über die Einstellung des Disziplinarverfahrens wirksam geworden ist.
 
 ### § 6 — Zuständigkeit
 

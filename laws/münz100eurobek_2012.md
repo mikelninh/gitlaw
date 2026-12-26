@@ -23,4 +23,11 @@ Der Münzrand wird geriffelt ausgeführt.
 
 ### Schlussformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX)
+
+(Fundstelle: BGBl. I S. 2174)
+
+| [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| --- | --- |

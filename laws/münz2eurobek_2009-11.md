@@ -23,4 +23,11 @@ Der Entwurf der nationalen Seite der Gedenkmünze stammt von Herrn Bodo Broschat
 
 ### Schlussformel
 
+Der Bundesminister der Finanzen
+
 ### Anlage
+
+(Fundstelle: BGBl. I 2009, 3882)
+
+| [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| --- | --- |

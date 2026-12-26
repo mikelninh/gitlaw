@@ -36,6 +36,8 @@
 
 6. Zeiten einer krankheitsbedingten Arbeitsunfähigkeit, in denen ein gesetzlicher oder tarifvertraglicher Anspruch auf Entgeltfortzahlung nicht besteht.
 
+In den Fällen des Satzes 1 Nummer 1, 2 und 5 soll die Verlängerung die Dauer von jeweils zwei Jahren nicht überschreiten. Zeiten nach Satz 1 Nummer 1 bis 6 werden in dem Umfang, in dem sie zu einer Verlängerung eines befristeten Arbeitsvertrages führen können, nicht auf die nach Absatz 1 zulässige Befristungsdauer angerechnet.
+
 ### § 3 — Privatdienstvertrag
 
 Für einen befristeten Arbeitsvertrag, den ein Mitglied einer Hochschule, das Aufgaben seiner Hochschule selbständig wahrnimmt, zur Unterstützung bei der Erfüllung dieser Aufgaben mit überwiegend aus Mitteln Dritter vergütetem Personal im Sinne von § 1 Abs. 1 Satz 1 abschließt, gelten die Vorschriften der §§ 1, 2 und 6 entsprechend.

@@ -1,7 +1,4 @@
-# Verordnung über die Ausbildungsförderung für den Besuch von
-Ausbildungsstätten für landwirtschaftlich-technische,
-milchwirtschaftlich-technische und biologisch-technische Assistentinnen und
-Assistenten
+# Verordnung über die Ausbildungsförderung für den Besuch von Ausbildungsstätten für landwirtschaftlich-technische, milchwirtschaftlich-technische und biologisch-technische Assistentinnen und Assistenten
 
 **Abkürzung:** AfögLTAV
 **Ausfertigungsdatum:** 1971-09-22

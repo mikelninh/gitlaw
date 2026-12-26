@@ -2,7 +2,7 @@
 
 **Abkürzung:** UERV
 **Ausfertigungsdatum:** 2018-01-22
-**Stand:** Zuletzt geändert durch Art. 2 V v. 4.6.2024 I Nr. 183
+**Stand:** Zuletzt geändert durch Art. 2 V v. 1.4.2026 I Nr. 101
 
 ---
 
@@ -10,9 +10,9 @@
 
 Es verordnen auf Grund
 
-–
+– des § 37d Absatz 1 und 2 Satz 1 Nummer 13 und Satz 2 und Absatz 3 des Bundes-Immissionsschutzgesetzes, von denen Absatz 1 zuletzt durch Artikel 3 Nummer 2 des Gesetzes vom 26. Juli 2016 (BGBl. I S. 1839), Absatz 2 Satz 1 Nummer 13 durch Artikel 3 Nummer 2 des Gesetzes vom 18. Juli 2017 (BGBl. I S. 2771) und Absatz 3 durch Artikel 1 Nummer 7 des Gesetzes vom 20. November 2014 (BGBl. I S. 1740) geändert worden sind, die Bundesregierung nach Anhörung der beteiligten Kreise sowie
 
-–
+– des § 37e Absatz 3 in Verbindung mit Absatz 1 Nummer 2 des Bundes-Immissionsschutzgesetzes, der durch Artikel 3 Nummer 3 des Gesetzes vom 26. Juli 2016 (BGBl. I S. 1839) neu gefasst worden ist, das Bundesministerium für Umwelt, Naturschutz, Bau und Reaktorsicherheit:
 
 ### Inhaltsübersicht
 
@@ -24,13 +24,13 @@ Es verordnen auf Grund
 
 (2) Die Verordnung ist nicht anwendbar auf
 
-1.
+1. Emissionsminderungen durch Projekttätigkeiten, die zu einer unmittelbaren oder mittelbaren Verringerung der Emissionen einer Anlage führen, die dem Anwendungsbereich der Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates vom 13. Oktober 2003 über ein System für den Handel mit Treibhausgasemissionszertifikaten in der Gemeinschaft und zur Änderung der Richtlinie 96/61/EG des Rates (ABl. L 275 vom 25.10.2003, S. 32), die zuletzt durch Artikel 2 des Beschlusses (EU) 2015/1814 (ABl. L 264 vom 9.10.2015, S. 1) geändert worden ist, unterliegt, oder
 
-2.
+2. den Anteil an Emissionsminderungen durch Projekttätigkeiten im Inland, der durch öffentliche Fördermittel finanziert wird; dies gilt nicht, wenn die öffentlichen Fördermittel der Absicherung von Investitionen dienen.
 
 ### § 2 — Begriffsbestimmungen
 
-(1) Treibhausgase im Sinne dieser Verordnung sind Kohlenstoffdioxid (CO2), Stickoxid (N2O) und Methan (CH4).
+(1) Treibhausgase im Sinne dieser Verordnung sind Kohlenstoffdioxid (CO₂), Stickoxid (N₂O) und Methan (CH₄).
 
 (2) Upstream-Emissionen sind sämtliche Treibhausgasemissionen, die entstehen, bevor der Raffinerierohstoff in die Raffinerie oder Verarbeitungsanlage gelangt, in der die in Anhang I der Richtlinie (EU) 2015/652 des Rates vom 20. April 2015 zur Festlegung von Berechnungsverfahren und Berichterstattungspflichten gemäß der Richtlinie 98/70/EG des Europäischen Parlaments und des Rates über die Qualität von Otto-und Dieselkraftstoffen (ABl. L 107 vom 25.4.2015, S. 26) genannten Kraftstoffe hergestellt werden.
 
@@ -56,11 +56,13 @@ Es verordnen auf Grund
 
 ### § 3 — Anrechenbarkeit von Upstream-Emissionsminderungen
 
-(1) Ab dem Verpflichtungsjahr 2020 bis zum Ablauf des Verpflichtungsjahres 2024 können Upstream-Emissionsminderungen, die in einem Verpflichtungsjahr erreicht worden sind, zur Erfüllung der gesetzlichen Verpflichtung zur Minderung der Treibhausgasemissionen angerechnet werden. Abweichend von Satz 1 können Upstream-Emissionsminderungen im Verpflichtungsjahr 2025 angerechnet werden aus Projekttätigkeiten, Upstream-Emissionsminderungen können nur in dem Verpflichtungsjahr angerechnet werden, in dem sie erreicht worden sind.
+(1) Ab dem Verpflichtungsjahr 2020 bis zum Ablauf des Verpflichtungsjahres 2024 können Upstream-Emissionsminderungen, die in einem Verpflichtungsjahr erreicht worden sind, zur Erfüllung der gesetzlichen Verpflichtung zur Minderung der Treibhausgasemissionen angerechnet werden. Abweichend von Satz 1 können Upstream-Emissionsminderungen im Verpflichtungsjahr 2025 angerechnet werden aus Projekttätigkeiten,
 
-1.
+1. die bis zum Ablauf des 1. Juli 2024 eine Zustimmung nach § 10 erhalten haben, oder
 
-2.
+2. für die ein vollständiger Antrag auf Zustimmung nach § 7 bis zum Ablauf des 1. Juli 2024 gestellt wurde.
+
+Upstream-Emissionsminderungen können nur in dem Verpflichtungsjahr angerechnet werden, in dem sie erreicht worden sind.
 
 (2) Die Anrechenbarkeit ist begrenzt auf 1,2 Prozent bezogen auf den Referenzwert nach § 37a Absatz 4 Satz 3 des Bundes-Immissionsschutzgesetzes in Verbindung mit der Verordnung zur Festlegung weiterer Bestimmungen zur Treibhausgasminderung von Kraftstoffen sowie der Verordnung zur Anrechnung von strombasierten Kraftstoffen und mitverarbeiteten biogenen Ölen auf die Treibhausgasquote vom 15. Mai 2017 (BGBl. I S. 1195).
 
@@ -68,9 +70,9 @@ Es verordnen auf Grund
 
 Zur Anrechnung von Upstream-Emissionsminderungen zur Erfüllung der gesetzlichen Verpflichtung zur Minderung der Treibhausgasemissionen muss der Verpflichtete
 
-1.
+1. der Biokraftstoffquotenstelle im Rahmen der Mitteilung nach § 37c des Bundes-Immissionsschutzgesetzes UER-Nachweise für die im Verpflichtungsjahr erreichten Upstream-Emissionsminderungen vorlegen und
 
-2.
+2. diese UER-Nachweise bis zum 15. April des auf das Verpflichtungsjahr folgenden Kalenderjahres auf das Entwertungskonto des UER-Registers übertragen.
 
 ### § 5 — Anrechnungszeitraum
 
@@ -82,19 +84,19 @@ Zur Anrechnung von Upstream-Emissionsminderungen zur Erfüllung der gesetzlichen
 
 (1) Upstream-Emissionsminderungen werden ermittelt nach der Anlage „Modalitäten und Verfahren für einen Mechanismus für umweltverträgliche Entwicklung“ des im Anhang zum Projekt-Mechanismen-Gesetzes vom 22. September 2005 abgedruckten Beschlusses „17/CP.7 Modalitäten und Verfahren für einen Mechanismus für umweltverträgliche Entwicklung im Sinne des Artikels 12 des Protokolls von Kyoto“ und der Anlage zu dieser Verordnung. Die Ermittlung erfolgt gemäß
 
-1.
+1. den Methoden, die der Exekutivrat nach Abschnitt C Nummer 5 Buchstabe d der in Satz 1 benannten Anlage im Anhang zum Projekt-Mechanismen-Gesetz genehmigt hat,
 
-2.
+2. den Nummern 44, 45, 47, 48 und 50 bis 52 des Abschnitts G der in Satz 1 benannten Anlage im Anhang zum Projekt-Mechanismen-Gesetz,
 
-3.
+3. den Maßgaben, die in der Anlage zu dieser Verordnung aufgeführt sind und die die Voraussetzungen für die Zusätzlichkeit von Projekttätigkeiten unter dem Übereinkommen von Paris sowie für den Ausschluss der Doppelzählung von Minderungserfolgen betreffen, und
 
-4.
+4. den Maßgaben, die nach Anhang C „Grundsätze für die Festlegung von Leitlinien für Methoden bezüglich der Referenzszenarien und der Überwachung“ Buchstabe a Ziffer v der in Satz 1 benannten Anlage im Anhang zum Projekt-Mechanismen-Gesetz verabschiedet worden sind.
 
 (2) Das Umweltbundesamt gibt bis zum Ablauf des 1. Oktobers eines jeden Jahres für das darauffolgende Verpflichtungsjahr Folgendes bekannt:
 
-1.
+1. nähere Bestimmung zu den Maßgaben nach Absatz 1 Satz 2 Nummer 3,
 
-2.
+2. die Werte für die Treibhausgaspotentiale (GWP 100y), die bei der Ermittlung der Höhe der Upstream-Emissionsminderungen zugrunde gelegt werden.
 
 (3) Soweit nicht bereits von Absatz 1 erfasst gilt DIN EN ISO 14064-2, Ausgabe Mai 2020.
 
@@ -104,47 +106,51 @@ Zur Anrechnung von Upstream-Emissionsminderungen zur Erfüllung der gesetzlichen
 
 (1) Vor Beginn einer Projekttätigkeit stellt der Projektträger einen Antrag auf Erteilung der Zustimmung zu der Projekttätigkeit beim Umweltbundesamt. Der Antrag wird schriftlich oder in elektronischer Form gestellt.
 
-(2) Der Antrag auf Zustimmung enthält folgende Angaben und Unterlagen: Die Angaben und Unterlagen der Nummern 5, 6 und 7 können in Textform vorgelegt werden.
+(2) Der Antrag auf Zustimmung enthält folgende Angaben und Unterlagen:
 
-1.
+1. den Namen und die Anschrift des Projektträgers,
 
-2.
+2. die Erklärung, dass
 
-a)
+a) die Projekttätigkeit weder unmittelbar noch mittelbar zu einer Minderung von Treibhausgasemissionen aus einer Anlage führt, die der Richtlinie 2003/87/EG unterliegt, und
 
-b)
+b) für Upstream-Emissionsminderungen durch die Projekttätigkeit in keinem anderen Mitgliedstaat ein Antrag mit dem Ziel der Anrechnung zur Erfüllung von Verpflichtungen gestellt worden ist, die der Umsetzung von Artikel 7a der Richtlinie 98/70/EG des Europäischen Parlaments und des Rates vom 13. Oktober 1998 über die Qualität von Otto- und Dieselkraftstoffen und zur Änderung der Richtlinie 93/12/EWG des Rates (ABl. L 350 vom 28.12.1998, S. 58), die zuletzt durch die Richtlinie (EU) 2015/1513 (ABl. L 239 vom 15.9.2015, S. 1) geändert worden ist, dienen,
 
-c)
+c) die Projekttätigkeit keine schwerwiegenden nachteiligen Auswirkungen auf die in der Präambel des Übereinkommens vom 12. Dezember 2015 (BGBl. 2016 II S. 1082, 1083) genannten Belange im Gastgeberstaat hat.
 
-3.
+3. eine Erklärung, in der sich der Projektträger verpflichtet, dass mit der Projekttätigkeit nicht zugleich Strom erzeugt wird, für den
 
-a)
+a) Zahlungen nach § 19 Absatz 1 des Erneuerbare-Energien-Gesetzes vom 21. Juli 2014 (BGBl. I S. 1066), das zuletzt durch Artikel 1 des Gesetzes vom 17. Juli 2017 (BGBl. I S. 2532) geändert worden ist, oder
 
-b)
+b) Zuschlagszahlungen nach den §§ 6 bis 13 sowie 35 des Kraft-Wärme-Kopplungsgesetzes vom 21. Dezember 2015 (BGBl. I S. 2498), das zuletzt durch Artikel 3 des Gesetzes vom 17. Juli 2017 (BGBl. I S. 2532) geändert worden ist,
 
-4.
+in Anspruch genommen werden sollen,
 
-a)
+4. eine Erklärung, in der sich der Projektträger verpflichtet,
 
-aa)
+a) die Kontrollen und Anordnungen nach dieser Verordnung zu dulden und dabei mitzuwirken, insbesondere
 
-bb)
+aa) auf Verlangen Räume zu bezeichnen und zu öffnen,
 
-cc)
+bb) Geschäftsunterlagen vorzulegen,
 
-dd)
+cc) Abschriften, Auszüge, Ausdrucke oder Kopien der Geschäftsunterlagen auf eigene Kosten anzufertigen und
 
-b)
+dd) die erforderlichen Auskünfte zu erteilen,
 
-c)
+b) für Upstream-Emissionsminderungen, die durch die Projekttätigkeit vor, während oder nach Ablauf des Anrechnungszeitraums erreicht worden sind, unbeschadet des § 29 Absatz 2 in keinem anderen Mitgliedstaat einen Antrag auf Anrechnung zur Erfüllung von Verpflichtungen zu stellen, die der Umsetzung von Artikel 7a der Richtlinie 98/70/EG dienen, und
 
-5.
+c) dem Umweltbundesamt vor Beginn des Anrechnungszeitraums die von ihm beauftragte Verifizierungsstelle zu benennen,
 
-6.
+5. die Projektdokumentation,
 
-7.
+6. den Namen und die Anschrift der vom Projektträger beauftragten Validierungsstelle und
 
-(3) Wird ein solcher Antrag von mehreren natürlichen oder juristischen Personen gestellt, haben diese der zuständigen Behörde eine natürliche Person als gemeinsamen Bevollmächtigten mit Zustelladresse im Inland zuzüglich E-Mail-Adresse und Telefonnummer zu benennen. Hat der Projektträger seinen Firmensitz im Ausland und keine Zweigniederlassung in der Bundesrepublik Deutschland, hat er eine im Inland ansässige Person als Empfangsberechtigten mit Zustelladresse zuzüglich E-Mail-Adresse und Telefonnummer für Zustellungen zu benennen. Diese empfangsberechtigte Person tritt auch ein als Schuldner für festgesetzte und vom Projektträger geschuldete Gebühren nach dieser Verordnung beziehungsweise nach § 1 Absatz 1 Nummer 7 in Verbindung mit Abschnitt 7 der Anlage zu der Besonderen Gebührenverordnung BMUV vom 30. Juni 2021 (BGBl. I S. 2334), die zuletzt durch Artikel 1 Nummer 1 der Verordnung vom 5. September 2023 (BGBl. 2023 I Nr. 247) geändert worden ist, in der jeweils geltenden Fassung.
+7. den Validierungsbericht.
+
+Die Angaben und Unterlagen der Nummern 5, 6 und 7 können in Textform vorgelegt werden.
+
+(3) Wird ein solcher Antrag von mehreren natürlichen oder juristischen Personen gestellt, haben diese der zuständigen Behörde eine natürliche Person als gemeinsamen Bevollmächtigten mit Zustelladresse im Inland zuzüglich E-Mail-Adresse und Telefonnummer zu benennen. Hat der Projektträger seinen Firmensitz im Ausland und keine Zweigniederlassung in der Bundesrepublik Deutschland, hat er eine im Inland ansässige Person als Empfangsberechtigten mit Zustelladresse zuzüglich E-Mail-Adresse und Telefonnummer für Zustellungen zu benennen. Diese empfangsberechtigte Person tritt auch ein als Schuldner für festgesetzte und vom Projektträger geschuldete Gebühren nach dieser Verordnung beziehungsweise nach § 1 Absatz 1 Nummer 7 in Verbindung mit Abschnitt 7 der Anlage zu der Besonderen Gebührenverordnung BMUKN vom 30. Juni 2021 (BGBl. I S. 2334), die zuletzt durch Artikel 1 der Verordnung vom 1. April 2026 (BGBl. 2026 I Nr. 101) geändert worden ist, in der jeweils geltenden Fassung.
 
 (4) Ist der Antrag unvollständig, so teilt das Umweltbundesamt dem Projektträger mit, welche Unterlagen und Angaben fehlen. Anträge, die bis zum 1. Juli 2024 nicht vollständig beim Umweltbundesamt eingegangen sind, werden abgelehnt.
 
@@ -152,67 +158,67 @@ c)
 
 Die Projektdokumentation enthält folgende Angaben und Unterlagen:
 
-1.
+1. das angewendete Berechnungsverfahren nach § 6 unter gesonderter Darstellung der Maßgaben nach der Anlage zu dieser Verordnung sowie deren Änderungen nach § 6 Absatz 2 Nummer 1,
 
-2.
+2. eine Beschreibung
 
-a)
+a) der Projekttätigkeit,
 
-b)
+b) des Projektziels,
 
-c)
+c) der Projektgrenze, einschließlich einer Begründung für die Wahl der Projektgrenze,
 
-d)
+d) der Art und Weise, wie die durch die Projekttätigkeit erreichten Upstream-Emissionsminderungen nach § 6 ermittelt werden,
 
-e)
+e) dessen, was getan wurde, um die Referenzfallemissionen konservativ zu bestimmen,
 
-f)
+f) sonstiger Umweltauswirkungen der Projekttätigkeit,
 
-3.
+3. das Datum, an dem die ersten Upstream-Emissionsminderungen durch die Projekttätigkeit erreicht werden sollen,
 
-4.
+4. die auf Basis des Berechnungsverfahrens ermittelte jährliche Upstream-Emissionsminderung in Kilogramm Kohlenstoffdioxid-Äquivalent,
 
-5.
+5. den Projektort, der der Emissionsquelle am nächsten gelegen ist, unter Angabe der Koordinaten in Längen- und Breitengraden bis zur vierten Dezimalstelle,
 
-6.
+6. die jährlichen Referenzfallemissionen und die voraussichtlichen jährlichen Emissionen nach der Umsetzung der Projekttätigkeit, jeweils bezogen auf den Brennwert des produzierten Rohstoffs in Kilogramm Kohlenstoffdioxid-Äquivalent pro Gigajoule,
 
-7.
+7. alle relevanten Quellen, Senken und Reservoire für Treibhausgasemissionen, die in Zusammenhang mit dieser Projekttätigkeit stehen,
 
-8.
+8. Unterlagen der Umweltbehörde des Gastgeberstaates über die Beurteilung der Umweltauswirkungen der Projekttätigkeit einschließlich grenzüberschreitender Auswirkungen, soweit solche Unterlagen nach dem im Gastgeberstaat geltenden Recht angefertigt wurden und dem Projektträger zugänglich sind,
 
-9.
+9. die Ergebnisse einer Umweltverträglichkeitsprüfung, falls eine solche Prüfung im Gastgeberstaat durchgeführt worden ist, und sämtliche Verweise auf die Belegunterlagen,
 
-10.
+10. die Angabe des Anteils an Emissionsminderungen durch Projekttätigkeiten im Inland, die durch öffentliche Fördermittel finanziert wurden, und des Umfangs, in dem die öffentlichen Fördermittel der Absicherung von Investitionen dienten, und
 
-11.
+11. wenn eine Beteiligung der Öffentlichkeit nach dem Recht des Gastgeberstaates verpflichtend vorgesehen oder vom Projektträger nach der DIN EN ISO 14064-2, Ausgabe Mai 2020, durchgeführt wurde,
 
-a)
+a) eine Beschreibung des Beteiligungsverfahrens,
 
-b)
+b) eine Zusammenfassung der eingegangenen Stellungnahmen,
 
-c)
+c) ein Bericht darüber, wie die eingegangenen Stellungnahmen berücksichtigt worden sind, und
 
-12.
+12. den Überwachungsplan.
 
 ### § 9 — Überwachungsplan
 
 Der Überwachungsplan enthält folgende Angaben und Unterlagen:
 
-1.
+1. alle gemäß dem angewendeten Berechnungsverfahren zu überwachenden Parameter und erforderlichen Informationen,
 
-2.
+2. Vorgaben zur Erfassung und Archivierung aller Daten, die zur Abschätzung oder Messung sämtlicher Treibhausgasemissionen benötigt werden, die während des Überwachungszeitraums innerhalb der Projektgrenze entstehen,
 
-3.
+3. Vorgaben zur Erfassung und Archivierung aller Daten, die zur Bestimmung der Referenzfallemissionen während des Überwachungszeitraums innerhalb der Projektgrenze benötigt werden,
 
-4.
+4. die Feststellung möglicher Quellen von erhöhten Treibhausgasemissionen außerhalb der Projektgrenze, die nach vernünftigem Ermessen der Projekttätigkeit zuzurechnen sind, sowie Vorgaben zur Erfassung und Archivierung von Daten über diese Treibhausgasemissionen,
 
-5.
+5. die betrieblichen Strukturen, die zur Umsetzung des Überwachungsplans einzuführen sind,
 
-6.
+6. Verfahren zur Qualitätssicherung und Qualitätskontrolle der Überwachung und
 
-7.
+7. die Dokumentation aller Berechnungsschritte.
 
-8.
+8. eine Erklärung, dass die Projekttätigkeit keine schwerwiegenden nachteiligen Auswirkungen auf die in der Präambel des Übereinkommens vom 12. Dezember 2015 (BGBl. 2016 II S. 1082, 1083) genannten Belange während des Überwachungszeitraums im Gastgeberstaat hat.
 
 ### § 10 — Erteilung der Zustimmung
 
@@ -220,15 +226,15 @@ Der Überwachungsplan enthält folgende Angaben und Unterlagen:
 
 (2) Das Umweltbundesamt erteilt nach Eingang des Antrags nach § 7 die Zustimmung, sofern
 
-1.
+1. der Antrag die Anforderungen der §§ 7 bis 9 erfüllt,
 
-2.
+2. die Ermittlung der Upstream-Emissionsminderungen entsprechend den Anforderungen nach § 6 erfolgt,
 
-3.
+3. die vom Projektträger beauftragte Validierungsstelle zum Zeitpunkt der Validierung registriert war,
 
-4.
+4. die Projekttätigkeit keine schwerwiegenden nachteiligen Auswirkungen auf die Umwelt oder das Klima hat und
 
-5.
+5. für die Projekttätigkeit nicht schon zu einem früheren Zeitpunkt eine Zustimmung nach dieser Verordnung erteilt worden ist.
 
 (3) Das Umweltbundesamt kann den Projektträger zum Nachweis, dass die Anforderung von Absatz 2 Nummer 4 erfüllt ist, auffordern, Unterlagen vorzulegen, die jenen einer Umweltverträglichkeitsprüfung nach dem Gesetz über die Umweltverträglichkeitsprüfung in der Fassung der Bekanntmachung vom 24. Februar 2010 (BGBl. I S. 94), das zuletzt durch Artikel 2 des Gesetzes vom 8. September 2017 (BGBl. I S. 3370) geändert worden ist, in der jeweils geltenden Fassung, entsprechen, sofern es insbesondere auf Grund der in der validierten Projektdokumentation beschriebenen Projekttätigkeit und der dort dargestellten Umweltauswirkungen zu der Einschätzung gelangt, dass nach Umfang, Standort und Folgen der Projekttätigkeit erhebliche nachteilige Umweltauswirkungen wahrscheinlich sind.
 
@@ -240,31 +246,31 @@ Die Zustimmung ist zu versagen, wenn Tatsachen die Annahme rechtfertigen, dass d
 
 Die Zustimmung enthält folgende Angaben:
 
-1.
+1. die Projektnummer,
 
-2.
+2. das Datum der Ausstellung,
 
-3.
+3. den Namen und die Anschrift des Projektträgers,
 
-4.
+4. den Namen und die Anschrift der Validierungsstelle,
 
-5.
+5. die Angaben nach § 8 Nummer 3 bis 6,
 
-6.
+6. die Höhe der Sicherheitsleistung und
 
-7.
+7. eine Nummer, mit der das Berechnungsverfahren eindeutig identifiziert wird.
 
 ### § 13 — Veröffentlichung nach Erteilung der Zustimmung
 
 (1) Das Umweltbundesamt veröffentlicht unverzüglich auf seiner Internetseite
 
-1.
+1. das Datum der Ausstellung des Zustimmungsbescheids,
 
-2.
+2. die auf Basis des Berechnungsverfahrens ermittelte jährliche Upstream-Emissionsminderung in Kilogramm Kohlenstoffdioxid-Äquivalent,
 
-3.
+3. die Nummer, mit der das Berechnungsverfahren eindeutig identifiziert wird und
 
-4.
+4. den Projektort, der der Emissionsquelle am nächsten gelegen ist, unter Angabe der Koordinaten in Längen- und Breitengraden bis zur vierten Dezimalstelle.
 
 (2) Das Umweltbundesamt veröffentlicht auf seiner Internetseite den Namen und die Anschrift des Projektträgers, sofern der Projektträger der Veröffentlichung zugestimmt hat.
 
@@ -286,17 +292,19 @@ Die Zustimmung enthält folgende Angaben:
 
 ### § 16 — Überwachung, Berichterstattung
 
-(1) Der Projektträger ist verpflichtet, Für die Überwachung der Upstream-Emissionsminderungen und der Referenzfallemissionen sowie für die Berichterstattung gelten die Vorgaben der Berechnungsverfahren nach § 6 sowie der DIN EN ISO 14064-2, Ausgabe Mai 2020, entsprechend.
+(1) Der Projektträger ist verpflichtet,
 
-1.
+1. die tatsächlichen Treibhausgasemissionen durch die Projekttätigkeit entsprechend dem Überwachungsplan zu überwachen und
 
-2.
+2. Berichte über die nach den Vorgaben des Überwachungsplans ermittelten Daten (Überwachungsberichte) zu erstellen und den Verifizierungsstellen zu übermitteln.
+
+Für die Überwachung der Upstream-Emissionsminderungen und der Referenzfallemissionen sowie für die Berichterstattung gelten die Vorgaben der Berechnungsverfahren nach § 6 sowie der DIN EN ISO 14064-2, Ausgabe Mai 2020, entsprechend.
 
 (2) Die Ergebnisse der Überwachung und die Berichterstattung müssen verlässlich und belastbar sein. Für die Verlässlichkeit und Belastbarkeit gelten die Anforderungen
 
-1.
+1. der Durchführungsverordnung (EU) 2018/2067 der Kommission vom 19. Dezember 2018 über die Prüfung von Daten und die Akkreditierung von Prüfstellen gemäß der Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates (ABl. L 334 vom 31.12.2018, S. 94), die zuletzt durch die Durchführungsverordnung (EU) 2020/2084 (ABl. L 423 vom 15.12.2020, S. 23) geändert worden ist, entsprechend und
 
-2.
+2. der Durchführungsverordnung (EU) 2018/2066 der Kommission vom 19. Dezember 2018 über die Überwachung von und die Berichterstattung über Treibhausgasemissionen gemäß der Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates und zur Änderung der Verordnung (EU) Nr. 601/2012 der Kommission (ABl. L 334 vom 31.12.2018, S. 1), die zuletzt durch Durchführungsverordnung (EU) 2020/2085 (ABl. L 423 vom 15.12.2020, S. 37) geändert worden ist, entsprechend.
 
 ### § 17 — Abweichungen von der Projektdokumentation
 
@@ -314,45 +322,45 @@ Die Zustimmung enthält folgende Angaben:
 
 (2) Der Überwachungsbericht enthält folgende Angaben und Unterlagen:
 
-1.
+1. die Projektnummer,
 
-2.
+2. den Namen und die Anschrift des Projektträgers,
 
-3.
+3. das Datum, an dem die ersten Upstream-Emissionsminderungen durch die Projekttätigkeit erreicht wurden,
 
-4.
+4. eine zusammenfassende Darstellung der Projekttätigkeit mit
 
-a)
+a) einer kurzen Beschreibung der Maßnahmen zur Upstream-Emissionsminderung,
 
-b)
+b) einer Beschreibung der installierten Technologie und Geräte, relevanter Zeitpunkte für die Projekttätigkeit einschließlich Informationen zur Errichtung und Inbetriebnahme sowie zu den Betriebszeiträumen und
 
-c)
+c) einer gesonderten Darstellung der Maßgabe nach der Anlage zu dieser Verordnung sowie deren Änderungen nach § 6 Absatz 2 Nummer 1,
 
-5.
+5. den Überwachungszeitraum,
 
-6.
+6. die Höhe der Upstream-Emissionsminderungen, die im Überwachungszeitraum erreicht wurden, in Kilogramm Kohlenstoffdioxid-Äquivalent sowie ihre Ermittlung,
 
-7.
+7. Angaben zur Umsetzung der Projekttätigkeit im Überwachungszeitraum,
 
-8.
+8. die feststehenden verwendeten Werte der Parameter, die in der Projektdokumentation vorgegeben sind, jeweils mit
 
-a)
+a) der Maßeinheit,
 
-b)
+b) der Quelle und
 
-c)
+c) einer Beschreibung des Wertes,
 
-9.
+9. die zu überwachenden Werte der Parameter, die in der Projektdokumentation vorgegeben sind, jeweils mit
 
-a)
+a) der Maßeinheit,
 
-b)
+b) der Quelle,
 
-c)
+c) der Aufzeichnungsfrequenz,
 
-d)
+d) einer Beschreibung des Wertes und
 
-e)
+e) einer Beschreibung der Verfahren zur Qualitätskontrolle.
 
 > (+++ § 18: Zur Nichtanwendung vgl. § 52 (doppelt) +++)
 
@@ -364,27 +372,29 @@ e)
 
 (2) Der Projektträger kann für eine Projekttätigkeit zur Minderung von Upstream-Emissionen UER-Nachweise bis zu der im Verifizierungsbericht angegebenen Höhe ausstellen, wenn
 
-1.
+1. für die Projekttätigkeit eine Zustimmung erteilt worden ist,
 
-2.
+2. der Verifizierungszeitraum innerhalb des Anrechnungszeitraums der Projekttätigkeit liegt,
 
-3.
+3. die vom Projektträger beauftragte Verifizierungsstelle zum Zeitpunkt der Verifizierung registriert war,
 
-4.
+4. der Verifizierungsbericht dem Umweltbundesamt vorgelegt wurde und den Anforderungen des § 41 entspricht,
 
-5.
+5. die Verifizierungsstelle gegenüber dem Umweltbundesamt bestätigt hat, dass die verifizierten Upstream-Emissionsminderungen zusätzlich im Sinne der Anlage zu dieser Verordnung sind und keine Anhaltspunkte für eine nach der Anlage zu dieser Verordnung auszuschließende Doppelzählung vorliegen,
 
-6.
+6. der Projektträger erklärt, dass mit der Projekttätigkeit nicht zugleich Strom erzeugt wurde, für den
 
-a)
+a) Zahlungen nach § 19 Absatz 1 des Erneuerbare-Energien-Gesetzes oder
 
-b)
+b) Zuschlagszahlungen nach den §§ 6 bis 13 sowie 35 des Kraft-Wärme-Kopplungsgesetzes,
 
-7.
+in Anspruch genommen worden sind,
 
-8.
+7. der Projektträger erklärt, dass Upstream-Emissionsminderungen, für die UER-Nachweise ausgestellt werden sollen, nicht unter anderen freiwilligen oder verpflichtenden Systemen veräußert oder genutzt wurden oder werden,
 
-9.
+8. Upstream-Emissionsminderungen durch die Projekttätigkeit nicht bereits in einem anderen Mitgliedstaat zur Erfüllung von Verpflichtungen, die der Umsetzung von Artikel 7a der Richtlinie 98/70/EG dienen, angerechnet worden sind und
+
+9. der Projektträger die festgelegte Sicherheitsleistung erbracht hat.
 
 (3) Das Umweltbundesamt stellt vorbehaltlich der Kontrollen nach § 44 Absatz 2 innerhalb von vier Wochen nach Eingang des Verifizierungsberichts, der Bestätigung nach Absatz 2 Nummer 5, der Erklärung nach Absatz 2 Nummer 6 und der Erbringung der Sicherheitsleistung technisch sicher, dass der Projektträger die UER-Nachweise ausstellen kann.
 
@@ -392,35 +402,35 @@ b)
 
 Ein UER-Nachweis muss folgende Angaben enthalten:
 
-1.
+1. eine eindeutige Nachweisnummer,
 
-2.
+2. die Projektnummer,
 
-3.
+3. den Namen und die Anschrift des ausstellenden Projektträgers und des aktuellen Inhabers des UER-Nachweises,
 
-4.
+4. das Datum der Ausstellung,
 
-5.
+5. das Datum, an dem die ersten Upstream-Emissionsminderungen durch die Projekttätigkeit erreicht worden sind,
 
-6.
+6. die Höhe der Upstream-Emissionsminderungen in Kilogramm Kohlenstoffdioxid-Äquivalent,
 
-7.
+7. das Verpflichtungsjahr, in dem die Upstream-Emissionsminderungen anrechenbar sind,
 
-8.
+8. den Zeitraum, in dem die Upstream-Emissionsminderungen erbracht wurden,
 
-9.
+9. eine Erklärung des Projektträgers, dass die Upstream-Emissionsminderungen durch die Projekttätigkeit unbeschadet des § 29 Absatz 2 nicht als Upstream-Emissionsminderungen in einem anderen Mitgliedstaat der Europäischen Union geltend gemacht wurden,
 
-10.
+10. das Datum des Projektstarts,
 
-11.
+11. die jährlichen Upstream-Emissionsminderungen in Kilogramm Kohlenstoffdioxid-Äquivalent,
 
-12.
+12. den Projektort, der der Emissionsquelle am nächsten gelegen ist, unter Angabe der Koordinaten in Längen- und Breitengraden bis zur vierten Dezimalstelle,
 
-13.
+13. die jährlichen Referenzfallemissionen bezogen auf den Brennwert des produzierten Rohstoffs in Kilogramm Kohlenstoffdioxid-Äquivalent pro Gigajoule,
 
-14.
+14. die jährlichen Emissionen nach der Umsetzung der Projekttätigkeit bezogen auf den Brennwert des produzierten Rohstoffs Kilogramm Kohlenstoffdioxid-Äquivalent pro Gigajoule und
 
-15.
+15. die nicht wiederverwendbare Nummer, mit der das Berechnungsverfahren und das entsprechende System eindeutig identifiziert werden.
 
 ### § 21 — (weggefallen)
 
@@ -440,15 +450,15 @@ Ein UER-Nachweis muss folgende Angaben enthalten:
 
 (1) Das Umweltbundesamt stellt gegenüber dem Projektträger fest, in welchem Umfang die Angaben zur Höhe der Upstream-Emissionsminderung unrichtig sind, wenn
 
-1.
+1. die im UER-Nachweis enthaltene Angabe zur Höhe der Upstream-Emissionsminderung nicht mit der tatsächlich erreichten Höhe übereinstimmt oder
 
-2.
+2. entgegen der Erklärung des Projektträgers die Upstream-Emissionsminderung bereits in einem anderen Mitgliedstaat der Europäischen Union geltend gemacht worden ist.
 
 (2) Das Umweltbundesamt
 
-1.
+1. berichtigt die Angabe zur Höhe der Upstream-Emissionsminderung im UER-Nachweis, sofern sich der UER-Nachweis im UER-Register noch auf dem Konto des Projektträgers befindet, oder
 
-2.
+2. löscht in entsprechendem Umfang gültige UER-Nachweise, die sich auf dem Konto des Projektträgers befinden, sofern sich der UER-Nachweis im UER-Register nicht mehr auf dem Konto des Projektträgers befindet.
 
 (3) Sind im Fall von Absatz 2 Nummer 2 nicht in ausreichendem Umfang gültige UER-Nachweise auf dem Konto des Projektträgers vorhanden, verpflichtet das Umweltbundesamt den Projektträger, innerhalb einer angemessenen Frist UER-Nachweise in entsprechendem Umfang auf sein Konto zur anschließenden Löschung zu übertragen. Erst wenn der Projektträger dieser Verpflichtung nachgekommen ist, können von seinem Konto wieder UER-Nachweise zur Erfüllung der gesetzlichen Verpflichtung zur Minderung der Treibhausgasemissionen angerechnet oder auf andere Kontoinhaber übertragen werden.
 
@@ -464,19 +474,21 @@ Ein UER-Nachweis muss folgende Angaben enthalten:
 
 (1) Projektträger und Verpflichtete erhalten auf Antrag beim Umweltbundesamt ein Konto für den Zugang zum UER-Register. Projektträger erhalten Zugang zum UER-Register ab dem Zeitpunkt, an dem die Zustimmung zu einer Projekttätigkeit erteilt wird, bis 18 Monate nach Ablauf des Anrechnungszeitraums der Projekttätigkeit. Bei mehreren Projekttätigkeiten erhält der Projektträger den Zugang für den Zeitraum, in dem er für mindestens eine Projekttätigkeit einen Anspruch auf einen Zugang nach Satz 2 hat.
 
-(2) Ist der Kontoinhaber eine juristische Person, so enthält der Antrag folgende Angaben: Ist der Kontoinhaber eine natürliche Person, gilt Satz 1 entsprechend. Das Umweltbundesamt soll im Fall von Satz 1 die Vorlage des Führungszeugnisses (§§ 30, 31 des Bundeszentralregistergesetzes) des Geschäftsführers und im Fall von Satz 2 die Vorlage des Führungszeugnisses des Kontoinhabers verlangen.
+(2) Ist der Kontoinhaber eine juristische Person, so enthält der Antrag folgende Angaben:
 
-1.
+1. den Namen und die Anschrift des Unternehmens oder der Institution,
 
-2.
+2. einen Eintragungsnachweis der juristischen Person oder Personengesellschaft, sofern der Antragsteller nicht in einem deutschen Handelsregister registriert ist,
 
-3.
+3. eine Telefonnummer und eine E-Mail-Adresse, unter denen der Kontoinhaber erreichbar ist,
 
-4.
+4. von einem Geschäftsführer den Namen, das Geburtsdatum, den Geburtsort und das Geburtsland,
 
-6.
+6. die Umsatzsteuer-Identifikationsnummer, sofern vorhanden, und
 
-7.
+7. die Handelsregisternummer.
+
+Ist der Kontoinhaber eine natürliche Person, gilt Satz 1 entsprechend. Das Umweltbundesamt soll im Fall von Satz 1 die Vorlage des Führungszeugnisses (§§ 30, 31 des Bundeszentralregistergesetzes) des Geschäftsführers und im Fall von Satz 2 die Vorlage des Führungszeugnisses des Kontoinhabers verlangen.
 
 (3) Die Eröffnung eines Kontos kann vom Umweltbundesamt abgelehnt werden aus den in Artikel 19 Absatz 2 der Delegierten Verordnung (EU) 2019/1122 der Kommission vom 12. März 2019 zur Festlegung eines Unionsregisters gemäß der Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates und den Entscheidungen Nr. 280/2004/EG und Nr. 406/2009/EG des Europäischen Parlaments und des Rates sowie zur Aufhebung der Verordnungen (EU) Nr. 920/2010 und (EU) Nr. 1193/2011 der Kommission (ABl. L 122 vom 3.5.2013, S. 1) genannten Gründen.
 
@@ -490,27 +502,27 @@ Ein UER-Nachweis muss folgende Angaben enthalten:
 
 (2) Die Nutzungsbedingungen enthalten Ausführungen
 
-1.
+1. zur Kontoeröffnung,
 
-2.
+2. zur Kontoführung für Nutzer,
 
-3.
+3. zu kontobevollmächtigten Personen,
 
-4.
+4. zur Authentifizierung,
 
-5.
+5. zu Transaktionen,
 
-6.
+6. zu Mitwirkungspflichten der Nutzer zur Mitteilung von Änderungen,
 
-7.
+7. zum Erlöschen der Eintragungsvollmacht,
 
-8.
+8. zur Richtigkeit von Anweisungen,
 
-9.
+9. zur Einhaltung von IT-Sicherheitsstandards durch Nutzer,
 
-10.
+10. zu technischen Störungen und
 
-11.
+11. zur Verfügbarkeit des Registerbetriebs.
 
 (3) Das Umweltbundesamt gibt die Nutzungsbedingungen im Bundesanzeiger bekannt.
 
@@ -528,73 +540,77 @@ Im UER-Register erstellte Ausbuchungskonten anderer Mitgliedsstaaten der Europä
 
 ### § 30 — Kontobevollmächtigte Personen
 
-(1) Der Kontoinhaber benennt mindestens eine kontobevollmächtigte Person, die in seinem Auftrag Transaktionen im UER-Register durchführt. Kontobevollmächtigte Personen sind natürliche Personen im Alter von mindestens 18 Jahren. Mindestens eine der kontobevollmächtigten Personen muss seinen ständigen Wohnsitz in der Europäischen Union haben.
+(1) Der Kontoinhaber benennt mindestens eine kontobevollmächtigte Person, die in seinem Auftrag Transaktionen im UER-Register durchführt. Kontobevollmächtigte Personen sind natürliche Personen im Alter von mindestens 18 Jahren. Mindestens eine der kontobevollmächtigten Personen muss seinen ständigen Wohnsitz in der Europäischen Union haben.
 
 (2) Nur kontobevollmächtigte Personen sind berechtigt,
 
-1.
+1. UER-Nachweise auszustellen,
 
-2.
+2. UER-Nachweise zu stückeln oder zu verbinden,
 
-3.
+3. Übertragungen zu veranlassen, zu bestätigen und abzubrechen und
 
-4.
+4. UER-Nachweise und Kontaktinformationen der von ihnen vertretenen Kontoinhaber für andere Kontoinhaber sichtbar zu machen.
 
 (3) Hat die kontobevollmächtigte Person aus technischen oder sonstigen Gründen keinen Zugang zum UER-Register, so kann das Umweltbundesamt auf seine Veranlassung Handlungen nach Absatz 2 im UER-Register ausführen, sofern er zu diesen Handlungen zum Zeitpunkt der Veranlassung befugt ist.
 
 (4) Bei der Benennung einer kontobevollmächtigten Person übermittelt der Kontoinhaber dem Umweltbundesamt folgende Angaben und Unterlagen:
 
-1.
+1. den Namen und die Anschrift,
 
-2.
+2. die Telefonnummer, die E-Mail-Adresse, das Geburtsdatum, den Geburtsort und das Geburtsland,
 
-3.
+3. die Art, das Gültigkeitsdatum sowie die Nummer des Ausweisdokuments der kontobevollmächtigten Person,
 
-4.
+4. eines der folgenden Dokumente zum Nachweis der Identität und des ständigen Wohnsitzes der kontobevollmächtigen Person:
 
-a)
+a) eine beglaubigte Kopie des Personalausweises, ausgestellt von einem Staat, der Mitglied des Europäischen Wirtschaftsraums oder der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung ist, oder des Reisepasses, oder
 
-b)
+b) eine Erklärung der lokalen Behörde, die den ständigen Wohnsitz der kontobevollmächtigten Person bestätigt, sofern der ständige Wohnsitz nicht aus den Dokumenten gemäß Buchstabe a ersichtlich ist,
 
-5.
+5. ein Führungszeugnis der kontobevollmächtigten Person.
 
 (5) Änderungen der Angaben zu einer kontobevollmächtigten Person werden dem Umweltbundesamt innerhalb von zehn Arbeitstagen mitgeteilt. Der Kontoinhaber oder die betroffene kontobevollmächtigte Person legt auf Anforderung des Umweltbundesamtes innerhalb von vier Wochen Belege für die Angaben in der Änderungsmitteilung vor.
 
 (6) Auf die Benennung und Zulassung von kontobevollmächtigten Personen ist Artikel 19 Absatz 1 und 2 der Delegierten Verordnung (EU) 2019/1122 entsprechend anzuwenden.
 
-> § 30 Abs. 1 Satz 2: IdF d. Art. 3 Nr. 16 Buchst. a DBuchst.  bb V v. 12.11.2021 I 4932 mWv 1.1.2022 (Kursivdruck: abweichend von dem Änderungsbefehl wurde nicht das Wort "Kontobevollmächtigten" durch die Wörter "kontobevollmächtigte Personen" sondern das Wort "Kontobevollmächtigte" durch die Wörter "Kontobevollmächtigte Personen" ersetzt)
+> § 30 Abs. 1 Satz 2: IdF d. Art. 3 Nr. 16 Buchst. a DBuchst. bb V v. 12.11.2021 I 4932 mWv 1.1.2022 (Kursivdruck: abweichend von dem Änderungsbefehl wurde nicht das Wort "Kontobevollmächtigten" durch die Wörter "kontobevollmächtigte Personen" sondern das Wort "Kontobevollmächtigte" durch die Wörter "Kontobevollmächtigte Personen" ersetzt)
 
 ### § 31 — Kontosperrung
 
-(1) Das Umweltbundesamt kann den Zugang einer kontobevollmächtigten Person zum UER-Register sperren, wenn Tatsachen die Annahme rechtfertigen, dass die kontobevollmächtigte Person Die Sperrung des Zugangs wird unverzüglich aufgehoben, wenn sich die Annahmen, die zur Sperrung des Zugangs geführt haben, als unbegründet erweisen.
+(1) Das Umweltbundesamt kann den Zugang einer kontobevollmächtigten Person zum UER-Register sperren, wenn Tatsachen die Annahme rechtfertigen, dass die kontobevollmächtigte Person
 
-1.
+1. versucht hat, Zugang zu Konten oder Vorgängen zu erhalten, für die er nicht zugangsberechtigt ist,
 
-2.
+2. wiederholt versucht hat, sich mit falschen Zugangsdaten Zugang zu einem Konto oder zu einem Vorgang zu verschaffen,
 
-3.
+3. versucht hat, die Sicherheit, die Zugänglichkeit, die Integrität oder die Vertraulichkeit des UER-Registers oder der darin gespeicherten Daten zu kompromittieren.
 
-(2) Das Umweltbundesamt kann den Zugang zu Konten eines Kontoinhabers für alle kontobevollmächtigte Personen sperren, wenn Die Sperrung des Zugangs wird unverzüglich aufgehoben, wenn der Grund für die Sperrung nicht mehr besteht oder wenn der Kontoinhaber im Fall von Satz 1 Nummer 3 nachweislich hinreichende Vorkehrungen getroffen hat, damit sich die Ursache für die Sperrung nicht wiederholt.
+Die Sperrung des Zugangs wird unverzüglich aufgehoben, wenn sich die Annahmen, die zur Sperrung des Zugangs geführt haben, als unbegründet erweisen.
 
-1.
+(2) Das Umweltbundesamt kann den Zugang zu Konten eines Kontoinhabers für alle kontobevollmächtigte Personen sperren, wenn
 
-2.
+1. der Kontoinhaber ohne gesetzlichen Nachfolger verstorben ist oder keine Rechtspersönlichkeit mehr hat,
 
-3.
+2. der Kontoinhaber oder die empfangsberechtigte Person nach § 7 Absatz 2 Satz 1 Nummer 1 und Absatz 3 Satz 1 und 2 fällige Gebühren nach dieser Verordnung beziehungsweise nach § 1 Absatz 1 Nummer 7 in Verbindung mit Abschnitt 7 der Anlage zu der Besonderen Gebührenverordnung BMUKN in der jeweils geltenden Fassung nicht oder nicht vollständig bezahlt hat,
 
-4.
+3. der Kontoinhaber gegen die Nutzungsbedingungen für die Kontoeröffnung und Kontoführung verstoßen hat,
 
-5.
+4. der Kontoinhaber Änderungen der Nutzungsbedingungen für die Kontoeröffnung und Kontoführung nicht zugestimmt hat,
 
-6.
+5. der Kontoinhaber Änderungen der Kontoangaben nicht, nicht vollständig oder nicht rechtzeitig mitgeteilt hat,
 
-7.
+6. der Kontoinhaber im Zusammenhang mit der Änderung von Kontoangaben oder mit neuen Kontoangaben trotz Anforderung des Umweltbundesamtes Belege nicht oder nicht rechtzeitig beigebracht hat,
 
-a)
+7. gegen den Kontoinhaber oder, bei einer juristischen Person, gegen einen der Geschäftsführer des Kontoinhabers wegen folgender Straftaten ermittelt wird oder wegen folgender Straftaten in den vorangegangenen fünf Jahren ein rechtskräftiges Urteil ergangen ist:
 
-b)
+a) Betrug und Untreue nach den §§ 263 bis 265, 265b und 266 des Strafgesetzbuchs oder
 
-8.
+b) Geldwäsche oder Terrorismusfinanzierung nach den §§ 261 und 89c des Strafgesetzbuchs,
+
+8. Zweifel am Vorliegen der Zustimmungsvoraussetzungen bestehen und das Umweltbundesamt außerhalb von § 45 die Validierungs- oder Verifizierungsstelle und den Projektträger zur Aufklärung der Zweifel aufgefordert hat und es sich um ein Konto dieses Projektträgers handelt.
+
+Die Sperrung des Zugangs wird unverzüglich aufgehoben, wenn der Grund für die Sperrung nicht mehr besteht oder wenn der Kontoinhaber im Fall von Satz 1 Nummer 3 nachweislich hinreichende Vorkehrungen getroffen hat, damit sich die Ursache für die Sperrung nicht wiederholt.
 
 ## Unterabschnitt 1: Registrierung
 
@@ -604,9 +620,9 @@ b)
 
 (2) Beschäftigte des Umweltbundesamtes sind berechtigt,
 
-1.
+1. der Begutachtung für die Akkreditierung und der wiederkehrenden Überwachung der Validierungsstellen und der Verifizierungsstellen durch die zuständige nationale Akkreditierungsstelle beizuwohnen und
 
-2.
+2. Einsicht in die Begutachtungsberichte der nationalen Akkreditierungsstelle zu einer Prüfstelle, die als Validierungsstellen oder als Verifizierungsstelle nach dieser Verordnung tätig ist, zu nehmen. Die zuständige nationale Akkreditierungsstelle teilt dem Umweltbundesamt die Termine für die Begutachtung und die wiederkehrende Überwachung mindestens zwei Monate im Voraus mit.
 
 (3) Änderungen der Angaben und Unterlagen sind von der zuständigen nationalen Akkreditierungsstelle dem Umweltbundesamt unverzüglich mitzuteilen.
 
@@ -626,11 +642,11 @@ b)
 
 (1) Validierungsstellen und Verifizierungsstellen sind verpflichtet,
 
-1.
+1. die Angaben des Projektträgers auf Richtigkeit und Vollständigkeit zu überprüfen,
 
-2.
+2. Prüfberichte (den Validierungsbericht und den Verifizierungsbericht) anzufertigen und
 
-3.
+3. im Validierungsbericht und im Verifizierungsbericht richtige und vollständige Angaben zu machen.
 
 (2) Die Aufgaben der Validierungsstelle und der Verifizierungsstelle müssen von zwei verschiedenen Stellen wahrgenommen werden. Bei den Prüfungen vor Ort müssen mindestens zwei Mitarbeitende der Validierungsstelle oder der Verifizierungsstelle am Projektort anwesend sein, wobei bei mehreren Prüfungen vor Ort mindestens eine Person ausgetauscht werden muss.
 
@@ -644,13 +660,13 @@ b)
 
 (1) Die Verifizierungsstelle prüft, ob
 
-1.
+1. für die Projekttätigkeit im Verifizierungszeitraum die Voraussetzungen für die Zustimmung vorgelegen haben,
 
-2.
+2. die Projekttätigkeit entsprechend der Projektdokumentation oder, bei Abweichungen, im Einklang mit der Entscheidung nach § 17 Absatz 3 durchgeführt worden ist,
 
-3.
+3. der Überwachungsbericht den Anforderungen nach § 18 genügt und
 
-4.
+4. der Projektträger die Upstream-Emissionsminderungen im Verifizierungszeitraum zutreffend ermittelt hat.
 
 (2) Die Verifizierung nach Absatz 1 erfolgt anhand des Überwachungsberichts und aller weiteren relevanten Daten sowie vor Ort. Die Vorgaben der Durchführungsverordnung (EU) 2018/2067 sind für die Tätigkeiten nach Absatz 1 entsprechend anzuwenden. Für die Verifizierung der Upstream-Emissionsminderungen und der Referenzfallemissionen gilt DIN EN ISO 14064-2, Ausgabe Mai 2020, entsprechend.
 
@@ -662,89 +678,89 @@ b)
 
 Der Validierungsbericht enthält folgende Angaben und Unterlagen:
 
-1.
+1. eine zusammenfassende Darstellung des Validierungsprozesses,
 
-2.
+2. den Namen und die Anschrift des Projektträgers,
 
-3.
+3. den Zeitraum, in dem die Validierung durchgeführt worden ist,
 
-4.
+4. eine Beschreibung der Projekttätigkeit,
 
-5.
+5. den Projektort, der der Emissionsquelle am nächsten gelegen ist, unter Angabe der Koordinaten in Längen- und Breitengraden bis zur vierten Dezimalstelle,
 
-6.
+6. eine Darstellung der Nachfragen der Validierungsstelle beim Projektträger und dessen Antworten,
 
-7.
+7. soweit eine Beteiligung der Öffentlichkeit nach dem Recht des Gastgeberstaates oder der DIN EN ISO 14064-2, Ausgabe Mai 2020, durchgeführt wurde, eine Liste der Änderungen der geplanten Projekttätigkeit, die aufgrund der Stellungnahmen der Beteiligung der Öffentlichkeit vorgenommen worden sind,
 
-8.
+8. das Verfahren, das zur Validierung der geplanten Projekttätigkeit angewendet worden ist, und die Ergebnisse der Validierung,
 
-9.
+9. die Feststellung, dass für die geplante Projekttätigkeit ein zugelassenes Berechnungsverfahren gewählt worden ist und dass dieses Berechnungsverfahren entsprechend § 6 unter gesonderter Darstellung der Maßgaben nach der Anlage zu dieser Verordnung sowie den näheren Bestimmungen nach § 6 Absatz 2 Nummer 1 angewendet worden ist,
 
-10.
+10. die Projektgrenze der Projekttätigkeit,
 
-11.
+11. das Verfahren zur Ermittlung der Referenzfallemissionen und der Höhe der zu erwartenden Upstream-Emissionsminderungen sowie die Ergebnisse der Berechnungen,
 
-12.
+12. Angaben zur sachgerechten Ausgestaltung des Überwachungsplans,
 
-13.
+13. die Darstellung der Umweltauswirkungen,
 
-14.
+14. eine Bestätigung der Validierungsstelle, dass keine Anhaltspunkte dafür vorliegen, dass die Projekttätigkeit schwerwiegende nachteilige Auswirkungen auf die in der Präambel des Übereinkommens vom 12. Dezember 2015 (BGBl. 2016 II S. 1082, 1083) genannten Belange im Gastgeberstaat hat,
 
-15.
+15. eine Liste mit den im Rahmen der Validierung durchgeführten Vor-Ort-Untersuchungen, befragten Personen und überprüften Dokumenten,
 
-16.
+16. die unterzeichnete Bestätigung der Validierungsstelle, dass die Projekttätigkeit alle Anforderungen dieser Verordnung einhält, mit Angabe der Höhe der zu erwartenden Upstream-Emissionsminderungen,
 
-17.
+17. die Namen und Kontaktdaten der Mitglieder des Validierungsteams, jeweils unter Angabe ihrer Aufgaben im Rahmen der Validierung,
 
-18.
+18. Zertifikate der Mitglieder des Validierungsteams,
 
-19.
+19. Informationen zur Qualitätskontrolle innerhalb des Validierungsteams und des Validierungsprozesses.
 
 ### § 41 — Verifizierungsbericht
 
 Der Verifizierungsbericht enthält folgende Angaben und Unterlagen:
 
-1.
+1. die Projektnummer,
 
-2.
+2. den Namen und die Anschrift des Projektträgers,
 
-3.
+3. den Verifizierungszeitraum,
 
-4.
+4. den Zeitraum, in dem die Verifizierung durchgeführt worden ist,
 
-5.
+5. die Angabe, ob für die Projekttätigkeit im Verifizierungszeitraum die Voraussetzungen für die Zustimmung vorgelegen haben,
 
-6.
+6. die Höhe der Upstream-Emissionsminderung in Kilogramm Kohlenstoffdioxid-Äquivalent, die im Verifizierungszeitraum erreicht worden ist,
 
-7.
+7. eine Bestätigung, dass keine Anhaltspunkte dafür vorliegen, dass die Projekttätigkeit während des Verifizierungszeitraums schwerwiegende nachteilige Auswirkungen auf die in der Präambel des Übereinkommens vom 12. Dezember 2015 (BGBl. 2016 II S. 1082, 1083) genannten Belange im Gastgeberstaat hat,
 
-8.
+8. eine zusammenfassende Darstellung des Verifizierungsprozesses, des Umfangs und der Ergebnisse der Verifizierung,
 
-9.
+9. eine Liste mit den im Rahmen der Verifizierung durchgeführten Vor-Ort-Untersuchungen, befragten Personen und überprüften Dokumenten,
 
-10.
+10. die Namen und Kontaktdaten der Mitglieder des Verifizierungsteams, jeweils unter Angabe ihrer Aufgaben im Rahmen der Verifizierung,
 
-11.
+11. Zertifikate der Mitglieder des Verifizierungsteams,
 
-12.
+12. die Ergebnisse der Überprüfungen,
 
-13.
+13. die Feststellung, dass
 
-a)
+a) die Projekttätigkeit entsprechend der Projektdokumentation oder bei Abweichungen im Einklang mit der Entscheidung nach § 17 Absatz 3 durchgeführt worden ist,
 
-b)
+b) die Überwachungsaktivitäten mit dem Überwachungsplan übereinstimmen,
 
-c)
+c) der Überwachungsbericht den Vorgaben des § 18 entspricht,
 
-d)
+d) die Kalibrierungsfrequenz der jeweiligen Messinstrumente mit Auswirkungen auf die ermittelten Upstream-Emissionsminderungen den Vorgaben der Berechnungsverfahren und des Überwachungsplans oder bei Abweichungen der Entscheidung nach § 17 Absatz 3 entspricht,
 
-14.
+14. eine Bewertung der Daten und Berechnung der durch die Projekttätigkeit erreichten Upstream-Emissionsminderungen unter gesonderter Darstellung der Maßgaben nach der Anlage zu dieser Verordnung sowie den näheren Bestimmungen nach § 6 Absatz 2 Nummer 1,
 
-15.
+15. eine Liste der im Überwachungsplan spezifizierten Parameter mit Angaben dazu, wie die im Überwachungsbericht dargestellten Werte von der Verifizierungsstelle verifiziert worden sind,
 
-16.
+16. eine Darstellung der Nachfragen der Verifizierungsstelle beim Projektträger und dessen Antworten sowie die Bewertung dieser Antworten und
 
-17.
+17. Informationen zur Qualitätskontrolle innerhalb des Verifizierungsteams und des Verifizierungsprozesses.
 
 ### § 42 — Verifizierungszeitraum
 
@@ -762,19 +778,19 @@ Das Umweltbundesamt veröffentlicht den Verifizierungsbericht unverzüglich auf 
 
 (2) Das Umweltbundesamt überprüft innerhalb eines Jahres anhand der ihm vorgelegten Unterlagen und, soweit erforderlich, vor Ort die Verifizierungsberichte auf ihre Richtigkeit und Vollständigkeit. Die Jahresfrist beginnt, wenn
 
-1.
+1. alle Verifizierungsberichte für die Projekttätigkeit eingereicht wurden und dadurch Verifizierungen für den gesamten Anrechnungszeitraum vorliegen, oder
 
-2.
+2. der Projektträger dem Umweltbundesamt mitteilt, dass er keine weiteren Verifizierungsberichte einreichen wird.
 
 (3) Das Umweltbundesamt ist befugt, soweit es zur Durchführung der Aufgaben nach den Absätzen 1 und 2 erforderlich ist, bei Projektträgern
 
-1.
+1. während der Geschäfts- oder Betriebszeit Grundstücke sowie Geschäfts-, Betriebs- und Lagerräume sowie Transportmittel zu betreten,
 
-2.
+2. Besichtigungen vorzunehmen,
 
-3.
+3. alle die Projekttätigkeit betreffenden Geschäftsunterlagen einzusehen, zu prüfen, auszudrucken, zu kopieren und Abschriften anzufertigen und
 
-4.
+4. die erforderlichen Auskünfte zu verlangen.
 
 ### § 45 — Anordnungen
 
@@ -794,11 +810,11 @@ DIN-Normen, auf die in dieser Verordnung verwiesen wird, sind im Beuth Verlag Gm
 
 (1) Das Umweltbundesamt kann Schriftform oder die elektronische Form vorschreiben für
 
-1.
+1. von Antragsstellern und Prüfstellen vorzulegende Dokumente,
 
-2.
+2. für die Bekanntgabe von Entscheidungen und
 
-3.
+3. für die sonstige Kommunikation.
 
 (2) Schreibt das Umweltbundesamt die elektronische Form vor, kann es eine bestimmte Verschlüsselung sowie die Eröffnung eines Zugangs für die Übermittlung elektronischer Dokumente vorschreiben.
 
@@ -810,11 +826,11 @@ DIN-Normen, auf die in dieser Verordnung verwiesen wird, sind im Beuth Verlag Gm
 
 (6) Ausnahmen von § 23 Absatz 1 des Verwaltungsverfahrensgesetzes kann das Umweltbundesamt gewähren auf Antrag
 
-1.
+1. des Projektträgers,
 
-2.
+2. der Validierungsstelle oder
 
-3.
+3. der Verifizierungsstelle.
 
 ### § 48 — (weggefallen)
 
@@ -826,15 +842,17 @@ DIN-Normen, auf die in dieser Verordnung verwiesen wird, sind im Beuth Verlag Gm
 
 (3) Soweit Validierungsstellen und Verifizierungsstellen Aufgaben nach dieser Verordnung wahrnehmen, gelten sie als informationspflichtige Stellen nach § 2 Absatz 1 Nummer 2 des Umweltinformationsgesetzes in der Fassung der Bekanntmachung vom 27. Oktober 2014 (BGBl. I S. 1643) in der jeweils geltenden Fassung.
 
-(4) Das Umweltbundesamt bewahrt folgende Angaben und Unterlagen für einen Zeitraum von fünf Jahren auf: Die Aufbewahrungsfrist beginnt mit dem Abschluss des Verfahrens beim Umweltbundesamt.
+(4) Das Umweltbundesamt bewahrt folgende Angaben und Unterlagen für einen Zeitraum von fünf Jahren auf:
 
-1.
+1. die Anträge auf Zustimmung,
 
-2.
+2. die Verifizierungsberichte,
 
-3.
+3. die Anträge zur Kontoeröffnung und
 
-4.
+4. die Angaben zur Benennung eines Kontobevollmächtigten.
+
+Die Aufbewahrungsfrist beginnt mit dem Abschluss des Verfahrens beim Umweltbundesamt.
 
 (5) Bei Projekttätigkeiten endet das Verfahren mit der Rückgabe oder Verwertung der Sicherheitsleitung nach § 25 oder der Einstellung eines Verfahrens. Bei Registerverfahren ohne Projektbezug endet das Verfahren mit der Schließung des Kontos. Sollte ein Rechtsmittelverfahren anhängig sein, verlängern sich die Aufbewahrungsfristen bis zu dessen Abschluss.
 
@@ -842,23 +860,25 @@ DIN-Normen, auf die in dieser Verordnung verwiesen wird, sind im Beuth Verlag Gm
 
 (1) Soweit es zur Durchführung dieser Verordnung oder zur Erfüllung von Berichtspflichten der Bundesregierung erforderlich ist, dürfen das Umweltbundesamt und die Biokraftstoffquotenstelle UER-Nachweise, Berichte über die durchgeführten Kontrollen sowie Informationen über die Höhe der zur Erfüllung der Verpflichtung zur Treibhausgasminderung angerechneten Upstream-Emissionsminderungen übermitteln, und zwar an
 
-1.
+1. folgende Bundesbehörden:
 
-a)
+a) das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit,
 
-b)
+b) das Bundesministerium der Finanzen und die ihm nachgeordneten Behörden,
 
-c)
+c) die Biokraftstoffquotenstelle,
 
-d)
+d) das Umweltbundesamt,
 
-2.
+2. Behörden von anderen Mitgliedstaaten der Europäischen Union sowie von Drittstaaten und die von ihnen jeweils mit der Nachweisführung beauftragten Stellen,
 
-3.
+3. Organe der Europäischen Union und
 
-4.
+4. die in den nicht-legislativen Leitlinien der Europäischen Kommission genannte zentrale Datenbank.
 
 (2) Die Übermittlung von Daten nach Absatz 1 Nummer 2 und 3 erfolgt in Abstimmung mit dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit.
+
+Die nicht-legislativen Leitlinien können unter dem folgenden Link abgerufen werden: https://ec.europa.eu/clima/sites/clima/files/guidance_note_on_uer_en.pdf
 
 ### § 51 — Bericht
 
@@ -876,21 +896,23 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
 ### Anlage — Voraussetzungen für die Zusätzlichkeit von Projekttätigkeiten unter dem Übereinkommen von Paris sowie für den Ausschluss der Doppelzählung von Minderungserfolgen
 
+(Fundstelle: BGBl. 2024 I Nr. 183, S. 5 – 6)
+
 Teil A
 
 Die Projektdokumentation muss folgende Angaben enthalten, die von der Validierungsstelle geprüft werden müssen und Teil des Validierungsberichts sind:
 
 Angabe darüber,
 
-1.
+1. dass der Gastgeberstaat ungekündigte Partei des Übereinkommens von Paris ist,
 
-2.
+2. dass die unter Artikel 6 Absatz 4 des Übereinkommens von Paris benannte zuständige Stelle im Gastgeberstaat über die Projekttätigkeit (insbesondere die Projektgrenzen, den Anrechnungszeitraum und die erwartete Menge an UER) informiert ist oder dass eine entsprechende Stelle vom Gastgeberstaat nicht benannt wurde,
 
-3.
+3. ob sich das Ziel des vom Gastgeberstaat übernommenen national festgelegten Beitrages nach dem Übereinkommen von Paris um ein Punktziel handelt und wenn ja, auf welches Jahr sich dieses Punktziel bezieht,
 
-4.
+4. ob der Sektor, in dem die Projektaktivität durchgeführt wird, als Teil eines kooperativen Ansatzes nach Artikel 6 des Übereinkommens von Paris vorgesehen ist; wenn dem so ist, muss dargelegt werden, dass die Projektaktivität außerhalb der Aktivitätsgrenzen des kooperativen Ansatzes liegt;
 
-5.
+5. dass die Projekttätigkeit zusätzlich nicht nur gegenüber der bestehenden Rechtslage im Gastgeberstaat, sondern auch gegenüber den beschlossenen Strategien zur Erreichung des übernommenen national festgelegten Beitrages nach dem Übereinkommen von Paris ist.
 
 Zur Prüfung der in Satz 1 genannten Angaben muss die Validierungsstelle den jeweils aktuellen Transparenzbericht (Biennial Transparency Report, BTR) sowie einen gegebenenfalls vorliegenden Anfangsbericht nach Artikel 6 des Übereinkommens von Paris (Initial Reports unter Artikel 6, IR) heranzuziehen.
 
@@ -900,16 +922,16 @@ Der Überwachungsbericht muss folgende Angaben enthalten, die von der Verifizier
 
 Angabe darüber,
 
-1.
+1. dass der Gastgeberstaat ungekündigte Partei des Übereinkommens von Paris ist,
 
-2.
+2. dass die unter Artikel 6 Absatz 4 des Übereinkommens von Paris benannte zuständige Stelle im Gastgeberstaat über die Projekttätigkeit (insbesondere die Projektgrenzen, den Anrechnungszeitraum und die im Verifizierungszeitraum erzielte Menge an UER) informiert ist oder dass eine entsprechende Stelle vom Gastgeberstaat nicht benannt wurde,
 
-3.
+3. dass der Anrechnungszeitraum der Projekttätigkeit vor dem ersten Punktziel des vom Gastgeberstaat übernommenen national festgelegten Beitrages nach dem Übereinkommen von Paris endet,
 
-4.
+4. ob der Sektor, in dem die Projektaktivität durchgeführt wird, als Teil eines kooperativen Ansatzes nach Artikel 6 des Übereinkommens von Paris vorgesehen ist; wenn dem so ist, muss dargelegt werden, dass die Projektaktivität außerhalb der Aktivitätsgrenzen des kooperativen Ansatzes liegt;
 
-5.
+5. dass die Projekttätigkeit zusätzlich nicht nur gegenüber der bestehenden Rechtslage im Gastgeberstaat, sondern auch gegenüber den beschlossenen Strategien zur Erreichung des übernommenen national festgelegten Beitrages nach dem Übereinkommen von Paris ist;
 
-6.
+6. dass keine Anhaltspunkte dafür vorliegen, dass der erzielte Klimaschutzerfolg, für den UER-Nachweise ausgestellt werden sollen, zugleich auf dem freiwilligen Kohlenstoffmarkt veräußert oder verwendet werden.
 
 Zur Prüfung der in Satz 1 genannten Angaben muss die Verifizierungsstelle den jeweils aktuellen Transparenzbericht (Biennial Transparency Report, BTR) sowie einen gegebenenfalls vorliegenden Anfangsbericht nach Artikel 6 des Übereinkommens von Paris (Initial Reports unter Artikel 6, IR) heranzuziehen. Entwicklungen, die nach Abschluss der Validierung eingetreten sind und Relevanz für die in Satz 1 genannten Angaben haben, müssen vom Projektträger im Überwachungsbericht und von der Verifizierungsstelle im Verifizierungsbericht berücksichtigt werden.

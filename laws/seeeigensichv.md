@@ -8,6 +8,22 @@
 
 ### Inhaltsübersicht
 
+| § 1 | Zweck der Verordnung und Zuständigkeit des Bundes |
+| --- | --- |
+| § 2 | Verpflichtungen privater Unternehmen |
+| § 3 | Anerkannte Stelle zur Gefahrenabwehr |
+| § 4 | Beauftragte für die Gefahrenabwehr im Unternehmen und auf dem Schiff |
+| § 5 | Anerkennung von Fortbildungslehrgängen |
+| § 6 | Risikobewertung |
+| § 7 | Plan zur Gefahrenabwehr auf dem Schiff |
+| § 8 | Internationales Zeugnis über die Gefahrenabwehr an Bord eines Schiffes |
+| § 9 | Sicherheitserklärung |
+| § 10 | Kommunikation |
+| § 11 | Schulungen und Übungen |
+| § 12 | Ordnungswidrigkeiten |
+| § 13 | ISO-Normen |
+| § 14 | Übergangsvorschrift zu § 7 Absatz 2a |
+
 ### § 1 — Zweck der Verordnung und Zuständigkeit des Bundes
 
 (1) Diese Verordnung regelt die Einrichtung und Überwachung der zur Abwehr äußerer Gefahren für die Sicherheit des Schiffsverkehrs erforderlichen Sicherungssysteme im Sinne
@@ -15,6 +31,8 @@
 1. des § 1 Nr. 13 des Seeaufgabengesetzes in Verbindung mit Kapitel XI-1 und XI-2 der Anlage des Internationalen Übereinkommens von 1974 zum Schutz des menschlichen Lebens auf See (BGBl. 1979 II S. 141) und
 
 2. des Internationalen Codes für die Gefahrenabwehr auf Schiffen und in Hafenanlagen (BGBl. 2003 II S. 2018, 2043 und VkBl. 2004 S. 32)
+
+in ihrer jeweils geltenden Fassung.
 
 (2) Im Sinne dieser Verordnung ist
 
@@ -34,6 +52,8 @@
 
 3. Zugang zu den von ihnen betriebenen Schiffen zu gewähren, die dem Anwendungsbereich des Kapitels XI-2 der Anlage des SOLAS-Übereinkommens unterliegen. Dies gilt nicht für geschlossene Räume, die zum privaten Aufenthalt bestimmt sind.
 
+Die Mitarbeiter des Bundesamtes und der von diesem ermächtigten Behörden oder beauftragten Stellen haben sich entsprechend auszuweisen.
+
 (2) Der Schiffsführer eines Schiffes im Sinne der Regel 2 Absatz 1.1 des Kapitels XI-2 der Anlage des SOLAS-Übereinkommens ist verpflichtet, den in Absatz 1 bezeichneten Personen im Rahmen von Kontrollen gemäß der Regel 9 Absätze 1 und 2 des Kapitels XI-2 der Anlage des SOLAS-Übereinkommens
 
 1. Zugang zu dem von ihm betriebenen Schiff zu gewähren, welches dem Anwendungsbereich des Kapitels XI-2 der Anlage des SOLAS-Übereinkommens unterliegt. Dies gilt nicht für geschlossene Räume, die zum privaten Aufenthalt bestimmt sind,
@@ -44,6 +64,8 @@
 
 4. bei entsprechenden Anweisungen diesen Folge zu leisten.
 
+Absatz 1 Satz 2 ist entsprechend anzuwenden.
+
 ### § 3 — Anerkannte Stelle zur Gefahrenabwehr
 
 (1) Das Bundesamt kann sich
@@ -51,6 +73,8 @@
 1. für die Überprüfung des Plans zur Gefahrenabwehr auf dem Schiff gemäß Teil A Abschnitt 19 des ISPS-Codes und
 
 2. für die Überprüfung der konkreten Umsetzung dieses Plans an Bord des Schiffes gemäß Teil A Abschnitt 19 des ISPS-Codes
+
+der Hilfe einer nach Regel 1 Absatz 1.16 des Kapitels XI-2 der Anlage des SOLAS-Übereinkommens und Teil A Abschnitt 4.3 des ISPS-Codes anerkannten Stelle zur Gefahrenabwehr bedienen.
 
 (2) Das Bundesamt erkennt eine Stelle nach Regel 1 Absatz 1.16 des Kapitels XI-2 der Anlage des SOLAS-Übereinkommens und Teil A Abschnitt 4.3 des ISPS-Codes auf Antrag an, wenn sie
 
@@ -62,7 +86,15 @@
 
 4. die Erfüllung der in Teil B Abschnitt 4.5 des ISPS-Codes aufgeführten Voraussetzungen nachweist,
 
-5. die Anforderungen erfüllt, die in Anhang 1 der vom Schiffssicherheitsausschuss der Internationalen Seeschifffahrts-Organisation angenommenen vorläufigen Richtlinien für die Ermächtigung anerkannter Stellen zur Gefahrenabwehr, die im Auftrag der Verwaltung und/oder der zuständigen Behörde einer Vertragsregierung tätig sind (MSC/Circ. 1074 vom 10. Juni 2003, VkBl. 2004 S. 411) genannt sind, insbesonderea)weitreichende Erfahrungen in der Besichtigung von Schiffen hat, b)ein weltweites Netz von ausschließlich für sie tätigen Mitarbeitern oder von in Kooperation mit anderen anerkannten Organisationen für sie tätigen Mitarbeitern unterhält, c)ein international anerkanntes und von einer unabhängigen Stelle zertifiziertes Qualitätssicherungssystem betreibt, welches im Einklang mit den Bestimmungen der ISO 9001 : 2000 steht und insbesondere die Einhaltung der Vorschriften des SOLAS-Übereinkommens und des ISPS-Codes sichert, und d)den Abschluss einer angemessenen Haftpflichtversicherung nachweisen kann, sowie weitreichende Erfahrungen in der Besichtigung von Schiffen hat, ein weltweites Netz von ausschließlich für sie tätigen Mitarbeitern oder von in Kooperation mit anderen anerkannten Organisationen für sie tätigen Mitarbeitern unterhält, ein international anerkanntes und von einer unabhängigen Stelle zertifiziertes Qualitätssicherungssystem betreibt, welches im Einklang mit den Bestimmungen der ISO 9001 : 2000 steht und insbesondere die Einhaltung der Vorschriften des SOLAS-Übereinkommens und des ISPS-Codes sichert, und den Abschluss einer angemessenen Haftpflichtversicherung nachweisen kann, sowie
+5. die Anforderungen erfüllt, die in Anhang 1 der vom Schiffssicherheitsausschuss der Internationalen Seeschifffahrts-Organisation angenommenen vorläufigen Richtlinien für die Ermächtigung anerkannter Stellen zur Gefahrenabwehr, die im Auftrag der Verwaltung und/oder der zuständigen Behörde einer Vertragsregierung tätig sind (MSC/Circ. 1074 vom 10. Juni 2003, VkBl. 2004 S. 411) genannt sind, insbesondere
+
+a) weitreichende Erfahrungen in der Besichtigung von Schiffen hat,
+
+b) ein weltweites Netz von ausschließlich für sie tätigen Mitarbeitern oder von in Kooperation mit anderen anerkannten Organisationen für sie tätigen Mitarbeitern unterhält,
+
+c) ein international anerkanntes und von einer unabhängigen Stelle zertifiziertes Qualitätssicherungssystem betreibt, welches im Einklang mit den Bestimmungen der ISO 9001 : 2000 steht und insbesondere die Einhaltung der Vorschriften des SOLAS-Übereinkommens und des ISPS-Codes sichert, und
+
+d) den Abschluss einer angemessenen Haftpflichtversicherung nachweisen kann, sowie
 
 6. gewährleistet, dass sie auf Grund ihrer Erfahrung und Leistungsfähigkeit die Aufgaben weltweit eigenständig und in eigener Verantwortung wahrnehmen kann.
 
@@ -126,7 +158,21 @@
 
 1. der Einsatz von privaten bewaffneten Wachpersonen als Verfahren zur Reaktion auf Bedrohungssituationen im Sinne des Teils A Abschnitt 9.4 Nummer 4 des ISPS-Codes aufgenommen wird und
 
-2. der Beauftragte für die Gefahrenabwehr im Unternehmen gegenüber dem Bundesamt schriftlich erklärt, dass folgende Anforderungen erfüllt werden: a)Die privaten bewaffneten Wachpersonen, die eingesetzt werden sollen, sind Mitarbeiter von nach § 31 Absatz 1 der Gewerbeordnung in der Fassung der Bekanntmachung vom 22. Februar 1999 (BGBl. I S. 202), die zuletzt durch Artikel 3 des Gesetzes vom 15. Juli 2013 (BGBl. I S. 2390) geändert worden ist, zugelassenen Bewachungsunternehmen auf Seeschiffen undb)bei dem Einsatz werden die Leitlinien der Internationalen Seeschifffahrts-Organisation „Überarbeitete vorläufige Leitlinien für Reeder, Schiffsbetreiber und Schiffsführer über den Einsatz von bewaffnetem privaten Wachpersonal an Bord von Schiffen im Hochrisikogebiet“ in der Fassung der Bekanntmachung des Bundesministeriums für Verkehr und digitale Infrastruktur vom 15. Mai 2013 (VkBl. 2013 S. 640) beachtet. Die privaten bewaffneten Wachpersonen, die eingesetzt werden sollen, sind Mitarbeiter von nach § 31 Absatz 1 der Gewerbeordnung in der Fassung der Bekanntmachung vom 22. Februar 1999 (BGBl. I S. 202), die zuletzt durch Artikel 3 des Gesetzes vom 15. Juli 2013 (BGBl. I S. 2390) geändert worden ist, zugelassenen Bewachungsunternehmen auf Seeschiffen und bei dem Einsatz werden die Leitlinien der Internationalen Seeschifffahrts-Organisation „Überarbeitete vorläufige Leitlinien für Reeder, Schiffsbetreiber und Schiffsführer über den Einsatz von bewaffnetem privaten Wachpersonal an Bord von Schiffen im Hochrisikogebiet“ in der Fassung der Bekanntmachung des Bundesministeriums für Verkehr und digitale Infrastruktur vom 15. Mai 2013 (VkBl. 2013 S. 640) beachtet.
+2. der Beauftragte für die Gefahrenabwehr im Unternehmen gegenüber dem Bundesamt schriftlich erklärt, dass folgende Anforderungen erfüllt werden:
+
+a) Die privaten bewaffneten Wachpersonen, die eingesetzt werden sollen, sind Mitarbeiter von nach § 31 Absatz 1 der Gewerbeordnung in der Fassung der Bekanntmachung vom 22. Februar 1999 (BGBl. I S. 202), die zuletzt durch Artikel 3 des Gesetzes vom 15. Juli 2013 (BGBl. I S. 2390) geändert worden ist, zugelassenen Bewachungsunternehmen auf Seeschiffen und
+
+b) bei dem Einsatz werden die Leitlinien der Internationalen Seeschifffahrts-Organisation „Überarbeitete vorläufige Leitlinien für Reeder, Schiffsbetreiber und Schiffsführer über den Einsatz von bewaffnetem privaten Wachpersonal an Bord von Schiffen im Hochrisikogebiet“ in der Fassung der Bekanntmachung des Bundesministeriums für Verkehr und digitale Infrastruktur vom 15. Mai 2013 (VkBl. 2013 S. 640) beachtet.
+
+Der Antragsteller ist durch Auflagen zur Genehmigung zu verpflichten,
+
+1. durch den Beauftragten für die Gefahrenabwehr im Unternehmen spätestens 24 Stunden vor Einfahrt in ein in die Gefahrenstufe 2 oder Gefahrenstufe 3 eingestuftes Seegebiet der Zentralen Kontaktstelle nach § 10 Absatz 1 den Einsatz von privaten bewaffneten Wachpersonen von nach § 31 Absatz 1 der Gewerbeordnung zugelassenen Bewachungsunternehmen auf Seeschiffen anzuzeigen,
+
+2. die Berichte und Aufzeichnungen, die nach den in Satz 1 Nummer 2 Buchstabe b genannten Leitlinien, Abschnitt „Berichte und Aufzeichnungen“, zu erstellen sind, zwei Jahre lang aufzubewahren, wobei die Frist zur Aufbewahrung mit dem Schluss des Kalenderjahres beginnt, in dem der Bericht oder die Aufzeichnung angefertigt wurden, und
+
+3. diese Berichte und Aufzeichnungen dem Bundesamt, dem Bundesamt für Wirtschaft und Ausfuhrkontrolle und der nach § 1 Absatz 3 Nummer 3 der Verordnung über die Zuständigkeit der Bundespolizeibehörden vom 22. Februar 2008 (BGBl. I S. 250), die zuletzt durch Artikel 1 der Verordnung vom 27. Juni 2013 (BGBl. I S. 1952) geändert worden ist, zuständigen Stelle der Bundespolizei bei Abfeuerung von Schusswaffen oder auf Anforderung unverzüglich durch den Beauftragten für die Gefahrenabwehr im Unternehmen oder durch den Beauftragten für die Gefahrenabwehr auf dem Schiff vorzulegen.
+
+Die Genehmigung des Zusatzes zum Gefahrenabwehrplan ist zu widerrufen, wenn das Bundesamt von Tatsachen Kenntnis erlangt, dass private bewaffnete Wachpersonen eingesetzt werden, die nicht Mitarbeiter eines nach § 31 Absatz 1 der Gewerbeordnung zugelassenen Bewachungsunternehmens sind.
 
 (3) Der Beauftragte für die Gefahrenabwehr auf dem Schiff hat die im Plan zur Gefahrenabwehr auf dem Schiff vorgesehenen Punkte gemäß Teil A Abschnitt 9.4 Nr. 1 bis 18 des ISPS-Codes unverzüglich zu behandeln. Er ist für die Durchführung von Schulungen und Übungen der Besatzung des Schiffes nach Teil A Abschnitt 9.4 Nr. 9 und Abschnitt 13.4 des ISPS-Codes unter Berücksichtigung von Teil B Abschnitt 13.5 und 13.6 des ISPS-Codes verantwortlich.
 

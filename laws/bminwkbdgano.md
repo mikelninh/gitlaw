@@ -2,7 +2,7 @@
 
 **Abkürzung:** BMinWKBDGAnO
 **Ausfertigungsdatum:** 2024-08-14
-**Stand:** Ersetzt AnO 2031-4-30 v. 26.6.2009 I 2051 (BMinWiTBDGAnO 2009)
+**Hinweis:** Ersetzt AnO 2031-4-30 v. 26.6.2009 I 2051 (BMinWiTBDGAnO 2009)
 
 ---
 

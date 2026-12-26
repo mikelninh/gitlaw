@@ -16,3 +16,7 @@
 Der Bundesminister der Justiz
 
 ### Anlage
+
+Fundstelle: BGBl. I 1962, 480)
+
+[Abbildung: siehe amtliche Fassung]

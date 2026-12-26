@@ -31,9 +31,25 @@ Der Bundestag bestellt einen Ausschuss für die Angelegenheiten der Europäische
 
 (1) Die Unterrichtung des Bundestages nach § 3 erfolgt insbesondere durch Übersendung von allen bei der Bundesregierung eingehenden
 
-1. Dokumenten a)der Organe der Europäischen Union, der informellen Ministertreffen, des Ausschusses der Ständigen Vertreter und sonstiger Ausschüsse und Arbeitsgruppen des Rates,b)des Eurogipfels, der Eurogruppe und vergleichbarer Institutionen, die auf der Grundlage von völkerrechtlichen Verträgen und sonstigen Vereinbarungen, die in einem Ergänzungs- oder sonstigen besonderen Näheverhältnis zum Recht der Europäischen Union stehen, zusammentreten,c)aller die Institutionen nach den Buchstaben a und b vorbereitenden Gremien und Arbeitsgruppen; der Organe der Europäischen Union, der informellen Ministertreffen, des Ausschusses der Ständigen Vertreter und sonstiger Ausschüsse und Arbeitsgruppen des Rates, des Eurogipfels, der Eurogruppe und vergleichbarer Institutionen, die auf der Grundlage von völkerrechtlichen Verträgen und sonstigen Vereinbarungen, die in einem Ergänzungs- oder sonstigen besonderen Näheverhältnis zum Recht der Europäischen Union stehen, zusammentreten, aller die Institutionen nach den Buchstaben a und b vorbereitenden Gremien und Arbeitsgruppen;
+1. Dokumenten
 
-2. Berichten der Ständigen Vertretung der Bundesrepublik Deutschland bei der Europäischen Union beziehungsweise der Bundesregierung zu a)Sitzungen der in Nummer 1 genannten Institutionen,b)Sitzungen des Europäischen Parlaments und seiner Ausschüsse,c)Einberufungen, Verhandlungen und Ergebnissen von Trilogen,d)Beschlüssen der Europäischen Kommission. Sitzungen der in Nummer 1 genannten Institutionen, Sitzungen des Europäischen Parlaments und seiner Ausschüsse, Einberufungen, Verhandlungen und Ergebnissen von Trilogen, Beschlüssen der Europäischen Kommission.
+a) der Organe der Europäischen Union, der informellen Ministertreffen, des Ausschusses der Ständigen Vertreter und sonstiger Ausschüsse und Arbeitsgruppen des Rates,
+
+b) des Eurogipfels, der Eurogruppe und vergleichbarer Institutionen, die auf der Grundlage von völkerrechtlichen Verträgen und sonstigen Vereinbarungen, die in einem Ergänzungs- oder sonstigen besonderen Näheverhältnis zum Recht der Europäischen Union stehen, zusammentreten,
+
+c) aller die Institutionen nach den Buchstaben a und b vorbereitenden Gremien und Arbeitsgruppen;
+
+2. Berichten der Ständigen Vertretung der Bundesrepublik Deutschland bei der Europäischen Union beziehungsweise der Bundesregierung zu
+
+a) Sitzungen der in Nummer 1 genannten Institutionen,
+
+b) Sitzungen des Europäischen Parlaments und seiner Ausschüsse,
+
+c) Einberufungen, Verhandlungen und Ergebnissen von Trilogen,
+
+d) Beschlüssen der Europäischen Kommission.
+
+Der Bundestag muss bereits im Voraus und so rechtzeitig informiert werden, dass er sich über den Gegenstand der Sitzungen sowie die Position der Bundesregierung eine Meinung bilden und auf die Verhandlungslinie und das Abstimmungsverhalten der Bundesregierung Einfluss nehmen kann. Berichte über Sitzungen müssen zumindest die von der Bundesregierung und von anderen Staaten vertretenen Positionen, den Verlauf der Verhandlungen und Zwischen- und Endergebnisse darstellen sowie über eingelegte Parlamentsvorbehalte unterrichten.
 
 (2) Die Bundesregierung übersendet dem Bundestag zudem
 
@@ -44,6 +60,8 @@ Der Bundestag bestellt einen Ausschuss für die Angelegenheiten der Europäische
 3. entsprechende Initiativen, Stellungnahmen, Konsultationsbeiträge und Erläuterungen des Bundesrates und der Länder sowie
 
 4. Sammelweisungen für den deutschen Vertreter im Ausschuss der Ständigen Vertreter.
+
+Dies gilt auch für alle vorbereitenden Gremien und Arbeitsgruppen.
 
 (3) Die Bundesregierung gibt Auskunft über ihr vorliegende inoffizielle Dokumente zu Angelegenheiten der Europäischen Union und stellt diese auf Anforderung frühestmöglich zur Verfügung.
 
@@ -151,6 +169,8 @@ Der Bundestag bestellt einen Ausschuss für die Angelegenheiten der Europäische
 
 2. zu Änderungen der vertraglichen Grundlagen der Europäischen Union
 
+weist die Bundesregierung den Bundestag auf sein Recht zur Stellungnahme nach § 8 hin.
+
 (2) Vor der abschließenden Entscheidung im Rat oder im Europäischen Rat soll die Bundesregierung Einvernehmen mit dem Bundestag herstellen. Das Recht der Bundesregierung, in Kenntnis der Stellungnahme des Bundestages aus wichtigen außen- oder integrationspolitischen Gründen abweichende Entscheidungen zu treffen, bleibt unberührt.
 
 ### § 9a — Einführung des Euro in einem Mitgliedstaat
@@ -177,4 +197,56 @@ Der Bundestag bestellt einen Ausschuss für die Angelegenheiten der Europäische
 
 Dieses Gesetz tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt das Gesetz über die Zusammenarbeit von Bundesregierung und Deutschem Bundestag in Angelegenheiten der Europäischen Union vom 12. März 1993 (BGBl. I S. 311, 1780), das zuletzt durch Artikel 2 des Gesetzes vom 13. September 2012 (BGBl. 2012 II S. 1006) geändert worden ist, außer Kraft.
 
-### Anlage — (zu § 6 Absatz 2)
+### Anlage — (zu § 6 Absatz 2) Berichtsbogen
+
+(Fundstelle: BGBl. I 2013, 2175)
+
+Thema:
+
+Sachgebiet:
+
+Rats-Dok.-Nr.:
+
+KOM.-Nr.:
+
+Nr. des interinstitutionellen Dossiers:
+
+Nr. der Bundesratsdrucksache:
+
+Nachweis der Zulässigkeit für europäische Regelungen:
+
+(Prüfung der Rechtsgrundlage)
+
+Subsidiaritätsprüfung:
+
+Verhältnismäßigkeitsprüfung:
+
+Zielsetzung:
+
+Inhaltliche Schwerpunkte:
+
+Politische Bedeutung:
+
+Was ist das besondere deutsche Interesse?
+
+Bisherige Position des Bundestages:
+
+Position des Bundesrates:
+
+Position des Europäischen Parlaments:
+
+Bisherige Position der Bundesregierung:
+
+Meinungsstand im Rat:
+
+Verfahrensstand (Stand der Befassung) und Zeitplan:
+
+Finanzielle Auswirkungen:
+
+Zeitplan für die Behandlung im
+
+a) Bundesrat:
+
+b) Europäischen Parlament:
+
+c) Rat:

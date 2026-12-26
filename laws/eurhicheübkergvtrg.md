@@ -1,11 +1,8 @@
-# Gesetz zu dem Vertrag vom 13. November 1969 zwischen der Bundesrepublik
-Deutschland und der Schweizerischen Eidgenossenschaft über die Ergänzung des
-Europäischen Übereinkommens über die Rechtshilfe in Strafsachen vom 20. April
-1959 und die Erleichterung seiner Anwendung
+# Gesetz zu dem Vertrag vom 13. November 1969 zwischen der Bundesrepublik Deutschland und der Schweizerischen Eidgenossenschaft über die Ergänzung des Europäischen Übereinkommens über die Rechtshilfe in Strafsachen vom 20. April 1959 und die Erleichterung seiner Anwendung
 
 **Abkürzung:** EuRHiCHEÜbkErgVtrG
 **Ausfertigungsdatum:** 1975-08-20
-**Stand:** Änderungsvorschrift vom 23.12.1982 II 2071
+**Hinweis:** Änderungsvorschrift vom 23.12.1982 II 2071
 
 ---
 
@@ -33,7 +30,11 @@ Die Polizeibehörden sind zur Stellung von Ersuchen im Sinne des Artikels IX des
 
 (1) Ordnungswidrig handelt, wer in der Schweiz vorsätzlich oder fahrlässig eine Zuwiderhandlung im Straßenverkehr begeht, die dort mit Strafe, Geldbuße oder einer sonstigen Sanktion bedroht ist und die unter Berücksichtigung der am Begehungsort geltenden Verkehrsregeln nach deutschem Recht als Ordnungswidrigkeit zu beurteilen wäre, wenn sie im Geltungsbereich dieses Gesetzes begangen worden wäre. Die Verfolgung ist jedoch nur zulässig, wenn
 
-1. der Betroffenea)zur Zeit der Begehung der Zuwiderhandlung Deutscher war oder es danach geworden ist oder b)im Geltungsbereich dieses Gesetzes seinen gewöhnlichen Aufenthalt hat und zur Zeit der Begehung der Zuwiderhandlung Deutscher war oder es danach geworden ist oder im Geltungsbereich dieses Gesetzes seinen gewöhnlichen Aufenthalt hat und
+1. der Betroffene
+
+a) zur Zeit der Begehung der Zuwiderhandlung Deutscher war oder es danach geworden ist oder
+
+b) im Geltungsbereich dieses Gesetzes seinen gewöhnlichen Aufenthalt hat und
 
 2. die zuständige Behörde des Begehungsortes um die Verfolgung ersucht hat.
 

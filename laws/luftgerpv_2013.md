@@ -24,7 +24,13 @@
 
 2. im Rahmen der Herstellung durch eine Prüfung der Konformität des Luftfahrtgeräts mit den einschlägigen Konstruktionsdaten oder durch eine Stückprüfung und
 
-3. im Rahmen der Aufrechterhaltung der Lufttüchtigkeit:a)durch die Wahrnehmung der Halterverantwortung einschließlich der fristgerechten Veranlassung der erforderlichen Maßnahmen zur Aufrechterhaltung der Lufttüchtigkeit,b)durch die ordnungsgemäße Durchführung und Prüfung der Instandhaltung undc)durch eine Prüfung der Lufttüchtigkeit oder durch eine Nachprüfung. durch die Wahrnehmung der Halterverantwortung einschließlich der fristgerechten Veranlassung der erforderlichen Maßnahmen zur Aufrechterhaltung der Lufttüchtigkeit, durch die ordnungsgemäße Durchführung und Prüfung der Instandhaltung und durch eine Prüfung der Lufttüchtigkeit oder durch eine Nachprüfung.
+3. im Rahmen der Aufrechterhaltung der Lufttüchtigkeit:
+
+a) durch die Wahrnehmung der Halterverantwortung einschließlich der fristgerechten Veranlassung der erforderlichen Maßnahmen zur Aufrechterhaltung der Lufttüchtigkeit,
+
+b) durch die ordnungsgemäße Durchführung und Prüfung der Instandhaltung und
+
+c) durch eine Prüfung der Lufttüchtigkeit oder durch eine Nachprüfung.
 
 (3) Die Lufttüchtigkeit wird bescheinigt
 
@@ -51,6 +57,8 @@
 1. Entwicklungsbetrieben, Herstellungsbetrieben und Instandhaltungsbetrieben, Unternehmen zur Führung der Aufrechterhaltung der Lufttüchtigkeit und kombinierten Lufttüchtigkeitsorganisationen eine Genehmigung erteilen und
 
 2. unabhängigem Lufttüchtigkeitsprüfpersonal eine Erlaubnis erteilen.
+
+Die Organisation, der die Genehmigung nach Satz 1 erteilt worden ist, oder die Person, der die Erlaubnis nach Satz 1 erteilt worden ist, hat die ihr übertragenen Aufgaben der Sicherstellung, Prüfung und Bescheinigung der Lufttüchtigkeit gemäß dem in der Genehmigung oder Erlaubnis festgelegten Umfang durchzuführen.
 
 (3) Genehmigungen nach Absatz 2 Nummer 1, die durch die Agentur der Europäischen Union für Flugsicherheit, durch einen Mitgliedstaat der Europäischen Union oder einen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum auf Grund der Verordnung (EU) 2018/1139 erteilt wurden, sind in der Bundesrepublik Deutschland allgemein anerkannt. Ist für die Durchführung der Aufgaben nach § 1 die Erweiterung des Genehmigungsumfangs erforderlich, so stellt die zuständige Stelle nach Prüfung der Voraussetzungen eine Ergänzungsgenehmigung aus.
 
@@ -128,6 +136,8 @@ Die nach § 2 Absatz 1 zuständige Stelle kann Kleinbetrieben, die nur teilweise
 
 3. ob die Kennzeichnung zum Nachweis des Ursprungs, soweit sie gefordert ist, ordnungsgemäß angebracht ist.
 
+Der Beauftragte nach § 31c des Luftverkehrsgesetzes bestimmt, ob er die Stückprüfung selbst durchführt oder sie in einem nach Absatz 7 genehmigten Herstellungsbetrieb durchführen lässt.
+
 (4) Die ordnungsgemäße Durchführung der Stückprüfung eines Luftsportgeräts ist für Ultraleichtflugzeuge und Ultraleichthubschrauber durch einen Prüfschein zu bescheinigen. Darin sind die Lufttüchtigkeit und die Übereinstimmung mit den im zugehörigen Gerätekennblatt enthaltenen Angaben festzustellen.
 
 (5) Für die Herstellung im Amateurbau kann der Beauftragte nach § 31c des Luftverkehrsgesetzes Art und Umfang der Prüfung im Einzelfall festlegen.
@@ -137,6 +147,8 @@ Die nach § 2 Absatz 1 zuständige Stelle kann Kleinbetrieben, die nur teilweise
 (7) Einem Herstellungsbetrieb kann von dem Beauftragten nach § 31c des Luftverkehrsgesetzes eine Genehmigung zur Durchführung der Stückprüfung erteilt werden, wenn dieser über die zur Durchführung der Stückprüfung erforderlichen technischen, personellen und organisatorischen Voraussetzungen verfügt.
 
 ### § 11 — Nicht musterzulassungspflichtiges Luftsportgerät
+
+(1) Bei Luftsportgerät nach § 1 Absatz 4 Nummer 1 der Luftverkehrs-Zulassungs-Ordnung hat der Hersteller vor der Auslieferung an den Kunden eine Prüfung, ob das Muster mit den anwendbaren Lufttüchtigkeitsforderungen übereinstimmt, in einer Inspektionsstelle oder einer Prüfstelle durchführen und die Übereinstimmung bescheinigen zu lassen, die akkreditiert ist nach der Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rates vom 9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates (ABl. L 218 vom 13.8.2008,S. 30) gemäß ISO/IEC 17020 oder ISO/IEC 17025 Standard. Bei Luftfahrtgerät mit einem Motor ist hierbei auch die Einhaltung der Lärmemissionsgrenzwerte zu prüfen.
 
 (2) Die Stückprüfung hat der Hersteller vor Auslieferung des Luftfahrtgeräts an den Kunden entsprechend § 10 Absatz 3 Satz 1 durchzuführen. Er hat dem Halter die Betriebsanweisungen bei Auslieferung des Luftfahrtgeräts sowie die zur Mängelbehebung erforderlichen Anweisungen spätestens fünf Tage nach Feststellung des Mangels zur Verfügung zu stellen.
 
@@ -212,11 +224,39 @@ Das Luftfahrt-Bundesamt wird ermächtigt, zur Durchführung dieser Verordnung we
 
 (3) Ordnungswidrig im Sinne des § 58 Absatz 1 Nummer 13 des Luftverkehrsgesetzes handelt, wer gegen die Verordnung (EG) Nr. 2042/2003 der Kommission vom 20. November 2003 über die Aufrechterhaltung der Lufttüchtigkeit von Luftfahrzeugen und luftfahrttechnischen Erzeugnissen, Teilen und Ausrüstungen und die Erteilung von Genehmigungen für Organisationen und Personen, die diese Tätigkeiten ausführen (ABl. L 315 vom 28.11.2003, S. 1), die zuletzt durch die Verordnung (EU) Nr. 962/2010 (ABl. L 281 vom 27.10.2010, S. 78) geändert worden ist, verstößt, indem er vorsätzlich oder fahrlässig
 
-1. entgegen Anhang I (Teil-M) a)Absatz M.A.201 Buchstabe a nicht sicherstellt, dass ein Flug nur unter den dort genannten Voraussetzungen stattfindet,b)Absatz M.A.201 Buchstabe g die Instandhaltung von großen Luftfahrzeugen, von Luftfahrzeugen für die gewerbsmäßige Beförderung oder von Komponenten ohne Genehmigung durchführt,c)Absatz M.A.202 eine dort genannte Meldung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,d)Absatz M.A.306 Buchstabe a ein technisches Bordbuch nicht, nicht richtig oder nicht vollständig führt,e)Absatz M.A.306 Buchstabe c nicht sicherstellt, dass das technische Bordbuch mindestens für die dort genannte Dauer aufbewahrt wird,f)Absatz M.A.401 Buchstabe a andere als die dort genannten Instandhaltungsunterlagen verwendet,g)Absatz M.A.713 die zuständige Behörde nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig unterrichtet, Absatz M.A.201 Buchstabe a nicht sicherstellt, dass ein Flug nur unter den dort genannten Voraussetzungen stattfindet, Absatz M.A.201 Buchstabe g die Instandhaltung von großen Luftfahrzeugen, von Luftfahrzeugen für die gewerbsmäßige Beförderung oder von Komponenten ohne Genehmigung durchführt, Absatz M.A.202 eine dort genannte Meldung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht, Absatz M.A.306 Buchstabe a ein technisches Bordbuch nicht, nicht richtig oder nicht vollständig führt, Absatz M.A.306 Buchstabe c nicht sicherstellt, dass das technische Bordbuch mindestens für die dort genannte Dauer aufbewahrt wird, Absatz M.A.401 Buchstabe a andere als die dort genannten Instandhaltungsunterlagen verwendet, Absatz M.A.713 die zuständige Behörde nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig unterrichtet,
+1. entgegen Anhang I (Teil-M)
 
-2. entgegen Anhang II (Teil-145) a)Absatz 145.A.45 Buchstabe a Satz 1 andere als die dort genannten Instandhaltungsunterlagen anwendet,b)Absatz 145.A.50 Buchstabe a eine Freigabebescheinigung ausstellt,c)Absatz 145.A.60 Buchstabe a die zuständige Behörde, den Eintragungsstaat oder den für die Entwicklung des Luftfahrzeugs oder der Komponente verantwortlichen Betrieb nicht oder nicht rechtzeitig in Kenntnis setzt,d)Absatz 145.A.80 ein Luftfahrzeug oder ein Luftfahrzeugbauteil instand hält,e)Absatz 145.A.85 eine dort genannte Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht, Absatz 145.A.45 Buchstabe a Satz 1 andere als die dort genannten Instandhaltungsunterlagen anwendet, Absatz 145.A.50 Buchstabe a eine Freigabebescheinigung ausstellt, Absatz 145.A.60 Buchstabe a die zuständige Behörde, den Eintragungsstaat oder den für die Entwicklung des Luftfahrzeugs oder der Komponente verantwortlichen Betrieb nicht oder nicht rechtzeitig in Kenntnis setzt, Absatz 145.A.80 ein Luftfahrzeug oder ein Luftfahrzeugbauteil instand hält, Absatz 145.A.85 eine dort genannte Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
+a) Absatz M.A.201 Buchstabe a nicht sicherstellt, dass ein Flug nur unter den dort genannten Voraussetzungen stattfindet,
 
-3. entgegen Anhang III (Teil-66) a)Absatz 66.A.20 Buchstabe b Freigabebescheinigungen ausstellt,b)Absatz 66.A.55 eine dort genannte Lizenz als Qualifizierungsnachweis nicht, nicht richtig oder nicht rechtzeitig beibringt oder Absatz 66.A.20 Buchstabe b Freigabebescheinigungen ausstellt, Absatz 66.A.55 eine dort genannte Lizenz als Qualifizierungsnachweis nicht, nicht richtig oder nicht rechtzeitig beibringt oder
+b) Absatz M.A.201 Buchstabe g die Instandhaltung von großen Luftfahrzeugen, von Luftfahrzeugen für die gewerbsmäßige Beförderung oder von Komponenten ohne Genehmigung durchführt,
+
+c) Absatz M.A.202 eine dort genannte Meldung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
+
+d) Absatz M.A.306 Buchstabe a ein technisches Bordbuch nicht, nicht richtig oder nicht vollständig führt,
+
+e) Absatz M.A.306 Buchstabe c nicht sicherstellt, dass das technische Bordbuch mindestens für die dort genannte Dauer aufbewahrt wird,
+
+f) Absatz M.A.401 Buchstabe a andere als die dort genannten Instandhaltungsunterlagen verwendet,
+
+g) Absatz M.A.713 die zuständige Behörde nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig unterrichtet,
+
+2. entgegen Anhang II (Teil-145)
+
+a) Absatz 145.A.45 Buchstabe a Satz 1 andere als die dort genannten Instandhaltungsunterlagen anwendet,
+
+b) Absatz 145.A.50 Buchstabe a eine Freigabebescheinigung ausstellt,
+
+c) Absatz 145.A.60 Buchstabe a die zuständige Behörde, den Eintragungsstaat oder den für die Entwicklung des Luftfahrzeugs oder der Komponente verantwortlichen Betrieb nicht oder nicht rechtzeitig in Kenntnis setzt,
+
+d) Absatz 145.A.80 ein Luftfahrzeug oder ein Luftfahrzeugbauteil instand hält,
+
+e) Absatz 145.A.85 eine dort genannte Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
+
+3. entgegen Anhang III (Teil-66)
+
+a) Absatz 66.A.20 Buchstabe b Freigabebescheinigungen ausstellt,
+
+b) Absatz 66.A.55 eine dort genannte Lizenz als Qualifizierungsnachweis nicht, nicht richtig oder nicht rechtzeitig beibringt oder
 
 4. entgegen Anhang IV (Teil-147) Absatz 147.A.150 Buchstabe a die zuständige Behörde nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig unterrichtet.
 

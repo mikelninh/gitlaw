@@ -1,5 +1,4 @@
-# Anordnung des Bundespräsidenten über die Amtstracht bei den
-Wehrdienstgerichten
+# Anordnung des Bundespräsidenten über die Amtstracht bei den Wehrdienstgerichten
 
 **Abkürzung:** BPräsWehrDGerKldgAnO
 **Ausfertigungsdatum:** 1957-06-19
@@ -22,11 +21,21 @@ Die Farbe der Amtstracht ist für den Bundeswehrdisziplinaranwalt karmesinrot, f
 
 Am Barett tragen
 
-a) der Bundeswehrdisziplinaranwalt zwei karmesinrote Schnüre in Seide,
+a) der Bundeswehrdisziplinaranwalt
 
-b) die richterlichen Mitglieder der Truppendienstkammern eine Schnur in Silber,
+zwei karmesinrote Schnüre in Seide,
 
-c) die Wehrdisziplinaranwälte und die für den Bundeswehrdisziplinaranwalt auftretenden Beamten eine Spangein Gold, wenn sie vor dem Bundesdisziplinarhof,in Silber, wenn sie vor den Truppendienstkammern in Gold, wenn sie vor dem Bundesdisziplinarhof, in Silber, wenn sie vor den Truppendienstkammern tätig werden.
+b) die richterlichen Mitglieder der Truppendienstkammern
+
+eine Schnur in Silber,
+
+c) die Wehrdisziplinaranwälte und die für den Bundeswehrdisziplinaranwalt auftretenden Beamten eine Spange
+
+in Gold, wenn sie vor dem Bundesdisziplinarhof,
+
+in Silber, wenn sie vor den Truppendienstkammern
+
+tätig werden.
 
 ### IV.
 

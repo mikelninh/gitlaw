@@ -1,5 +1,4 @@
-# Verordnung über die Zuständigkeit für die Verfolgung und Ahndung von
-Ordnungswidrigkeiten im Bereich des Festlandsockels
+# Verordnung über die Zuständigkeit für die Verfolgung und Ahndung von Ordnungswidrigkeiten im Bereich des Festlandsockels
 
 **Abkürzung:** FestLSockelOWiZustV
 **Ausfertigungsdatum:** 1982-01-14
@@ -22,3 +21,5 @@ Das Bundesamt für Seeschifffahrt und Hydrographie ist zuständig für die Verfo
 Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Verkehr

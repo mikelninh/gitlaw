@@ -2,7 +2,8 @@
 
 **Abkürzung:** FahrpersStG
 **Ausfertigungsdatum:** 1971-03-30
-**Stand:** Neugefasst durch Bek. 19.2.1987 I 640;
+**Stand:** Zuletzt geändert durch Art. 19 G v. 2.3.2023 I Nr. 56
+**Hinweis:** Neugefasst durch Bek. 19.2.1987 I 640;
 
 ---
 
@@ -20,15 +21,59 @@
 
 Das Bundesministerium für Verkehr und digitale Infrastruktur wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Arbeit und Soziales mit Zustimmung des Bundesrates
 
-1. zur Durchführung der Verordnung (EG) Nr. 2135/98 des Rates vom 24. September 1998 zur Änderung der Verordnung (EWG) Nr. 3821/85 und der Richtlinie 88/599/EWG (ABl. EG Nr. L 274 S. 1), der Verordnung (EG) Nr. 561/2006 des Europäischen Parlaments und des Rates vom 15. März 2006 zur Harmonisierung bestimmter Sozialvorschriften im Straßenverkehr und zur Änderung der Verordnungen (EWG) Nr. 3821/85 und (EG) Nr. 2135/98 des Rates sowie zur Aufhebung der Verordnung (EWG) Nr. 3820/85 des Rates (ABl. EU Nr. L 102 S. 1), der Verordnung (EU) Nr. 165/2014 des Europäischen Parlaments und des Rates vom 4. Februar 2014 über Fahrtenschreiber im Straßenverkehr, zur Aufhebung der Verordnung (EWG) Nr. 3821/85 des Rates über das Kontrollgerät im Straßenverkehr und zur Änderung der Verordnung (EG) Nr. 561/2006 des Europäischen Parlaments und des Rates zur Harmonisierung bestimmter Sozialvorschriften im Straßenverkehr (ABl. L 60 vom 28.2.2014, S. 1) sowie der Richtlinie 2006/22/EG des Europäischen Parlaments und des Rates vom 15. März 2006 über Mindestbedingungen für die Durchführung der Verordnungen (EWG) Nr. 3820/85 und (EWG) Nr. 3821/85 des Rates über Sozialvorschriften für Tätigkeiten im Kraftverkehr sowie zur Aufhebung der Richtlinie 88/599/EWG des Rates (ABl. EU Nr. L 102 S. 35), in der jeweils geltenden Fassung, Rechtsverordnungena)über die Organisation, das Verfahren und die Mittel der Überwachung der Durchführung dieser Verordnungen,b)über die Gestaltung und Behandlung der Tätigkeitsnachweise und Fahrtenschreiber,c)über Ausnahmen von den Mindestaltersgrenzen für das Fahrpersonal sowie Ausnahmen von den Vorschriften über die ununterbrochene Lenkzeit, Fahrtunterbrechungen und Ruhezeiten,d)über die Benutzung von Fahrzeugen und,e)soweit es zur Durchsetzung der Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union erforderlich ist, zur Bezeichnung der Tatbestände, die als Ordnungswidrigkeiten nach § 8 Abs. 1 Nr. 1 Buchstabe b, Nr. 2 Buchstabe b und Nr. 4 Buchstabe b geahndet werden können, über die Organisation, das Verfahren und die Mittel der Überwachung der Durchführung dieser Verordnungen, über die Gestaltung und Behandlung der Tätigkeitsnachweise und Fahrtenschreiber, über Ausnahmen von den Mindestaltersgrenzen für das Fahrpersonal sowie Ausnahmen von den Vorschriften über die ununterbrochene Lenkzeit, Fahrtunterbrechungen und Ruhezeiten, über die Benutzung von Fahrzeugen und, soweit es zur Durchsetzung der Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union erforderlich ist, zur Bezeichnung der Tatbestände, die als Ordnungswidrigkeiten nach § 8 Abs. 1 Nr. 1 Buchstabe b, Nr. 2 Buchstabe b und Nr. 4 Buchstabe b geahndet werden können, zu erlassen, soweit der Bundesrepublik Deutschland eine Regelung in den Artikeln 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 21 und 22 der Verordnung (EG) Nr. 561/2006, in den Artikeln 3, 21 bis 24, 26, 27, 29 und 32 bis 41 der Verordnung (EU) Nr. 165/2014 und in deren Anhängen anheimgestellt oder auferlegt wird,
+1. zur Durchführung der Verordnung (EG) Nr. 2135/98 des Rates vom 24. September 1998 zur Änderung der Verordnung (EWG) Nr. 3821/85 und der Richtlinie 88/599/EWG (ABl. EG Nr. L 274 S. 1), der Verordnung (EG) Nr. 561/2006 des Europäischen Parlaments und des Rates vom 15. März 2006 zur Harmonisierung bestimmter Sozialvorschriften im Straßenverkehr und zur Änderung der Verordnungen (EWG) Nr. 3821/85 und (EG) Nr. 2135/98 des Rates sowie zur Aufhebung der Verordnung (EWG) Nr. 3820/85 des Rates (ABl. EU Nr. L 102 S. 1), der Verordnung (EU) Nr. 165/2014 des Europäischen Parlaments und des Rates vom 4. Februar 2014 über Fahrtenschreiber im Straßenverkehr, zur Aufhebung der Verordnung (EWG) Nr. 3821/85 des Rates über das Kontrollgerät im Straßenverkehr und zur Änderung der Verordnung (EG) Nr. 561/2006 des Europäischen Parlaments und des Rates zur Harmonisierung bestimmter Sozialvorschriften im Straßenverkehr (ABl. L 60 vom 28.2.2014, S. 1) sowie der Richtlinie 2006/22/EG des Europäischen Parlaments und des Rates vom 15. März 2006 über Mindestbedingungen für die Durchführung der Verordnungen (EWG) Nr. 3820/85 und (EWG) Nr. 3821/85 des Rates über Sozialvorschriften für Tätigkeiten im Kraftverkehr sowie zur Aufhebung der Richtlinie 88/599/EWG des Rates (ABl. EU Nr. L 102 S. 35), in der jeweils geltenden Fassung, Rechtsverordnungen
+
+a) über die Organisation, das Verfahren und die Mittel der Überwachung der Durchführung dieser Verordnungen,
+
+b) über die Gestaltung und Behandlung der Tätigkeitsnachweise und Fahrtenschreiber,
+
+c) über Ausnahmen von den Mindestaltersgrenzen für das Fahrpersonal sowie Ausnahmen von den Vorschriften über die ununterbrochene Lenkzeit, Fahrtunterbrechungen und Ruhezeiten,
+
+d) über die Benutzung von Fahrzeugen und,
+
+e) soweit es zur Durchsetzung der Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union erforderlich ist, zur Bezeichnung der Tatbestände, die als Ordnungswidrigkeiten nach § 8 Abs. 1 Nr. 1 Buchstabe b, Nr. 2 Buchstabe b und Nr. 4 Buchstabe b geahndet werden können,
+
+zu erlassen, soweit der Bundesrepublik Deutschland eine Regelung in den Artikeln 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 21 und 22 der Verordnung (EG) Nr. 561/2006, in den Artikeln 3, 21 bis 24, 26, 27, 29 und 32 bis 41 der Verordnung (EU) Nr. 165/2014 und in deren Anhängen anheimgestellt oder auferlegt wird,
 
 1a. (weggefallen)
 
-2. zur Durchführung des Europäischen Übereinkommens vom 1. Juli 1970 über die Arbeit des im internationalen Straßenverkehr beschäftigten Fahrpersonals (AETR) (BGBl. 1974 II S. 1473), in der jeweils geltenden Fassung, Rechtsverordnungena)über die Organisation, das Verfahren und die Mittel der Überwachung der Durchführung dieses Abkommens,b)über die Ausrüstung mit Kontrollgeräten und ihre Benutzung sowie über die Gestaltung und Behandlung der Tätigkeitsnachweise,c)über Ausnahmen von den Mindestaltersgrenzen für das Fahrpersonal,d)über die Nichtanwendung des AETR und anderweitige Vereinbarungen und,e)soweit es zur Durchsetzung des AETR erforderlich ist, zur Bezeichnung der Tatbestände, die als Ordnungswidrigkeiten nach § 8 Abs. 1 Nr. 1 Buchstabe b, Nr. 2 Buchstabe b und Nr. 4 Buchstabe b geahndet werden können, über die Organisation, das Verfahren und die Mittel der Überwachung der Durchführung dieses Abkommens, über die Ausrüstung mit Kontrollgeräten und ihre Benutzung sowie über die Gestaltung und Behandlung der Tätigkeitsnachweise, über Ausnahmen von den Mindestaltersgrenzen für das Fahrpersonal, über die Nichtanwendung des AETR und anderweitige Vereinbarungen und, soweit es zur Durchsetzung des AETR erforderlich ist, zur Bezeichnung der Tatbestände, die als Ordnungswidrigkeiten nach § 8 Abs. 1 Nr. 1 Buchstabe b, Nr. 2 Buchstabe b und Nr. 4 Buchstabe b geahndet werden können, zu erlassen, soweit der Bundesrepublik Deutschland eine Regelung in Artikel 2 Abs. 2, Artikel 3, 4 und 10 Abs. 1 sowie Artikel 12 Abs. 1 des AETR und in dessen Anhängen anheimgestellt oder auferlegt wird,
+2. zur Durchführung des Europäischen Übereinkommens vom 1. Juli 1970 über die Arbeit des im internationalen Straßenverkehr beschäftigten Fahrpersonals (AETR) (BGBl. 1974 II S. 1473), in der jeweils geltenden Fassung, Rechtsverordnungen
 
-3. zur Gewährleistung der Sicherheit im Straßenverkehr oder zum Schutz von Leben und Gesundheit der Mitglieder des Fahrpersonals, Rechtsverordnungena)über Arbeitszeiten, Lenkzeiten, Fahrtunterbrechungen und Schichtzeiten,b)über Ruhezeiten und Ruhepausen,c)über die Ausrüstung mit Fahrtenschreibern und ihre Benutzung sowie über die Gestaltung und Behandlung der Tätigkeitsnachweise undd)über die Organisation, das Verfahren und die Mittel der Überwachung der Durchführung dieser Rechtsverordnungen,e)über die Zulässigkeit tarifvertraglicher Regelungen über Arbeits-, Lenk-, Schicht- und Ruhezeiten sowie Ruhepausen und Fahrtunterbrechungen, über Arbeitszeiten, Lenkzeiten, Fahrtunterbrechungen und Schichtzeiten, über Ruhezeiten und Ruhepausen, über die Ausrüstung mit Fahrtenschreibern und ihre Benutzung sowie über die Gestaltung und Behandlung der Tätigkeitsnachweise und über die Organisation, das Verfahren und die Mittel der Überwachung der Durchführung dieser Rechtsverordnungen, über die Zulässigkeit tarifvertraglicher Regelungen über Arbeits-, Lenk-, Schicht- und Ruhezeiten sowie Ruhepausen und Fahrtunterbrechungen,
+a) über die Organisation, das Verfahren und die Mittel der Überwachung der Durchführung dieses Abkommens,
 
-4. zur Führung eines zentralen Registers zum Nachweis der ausgestellten, abhanden gekommenen und beschädigten Fahrer-, Werkstatt-, Unternehmens- und Kontrollkarten (Zentrales Fahrtenschreiberkartenregister) eine Rechtsverordnung zu erlassen übera)die Speicherung der Identifizierungsdaten der Fahrer, Techniker, Unternehmen und Behörden, denen Fahrer-, Werkstatt-, Unternehmens- oder Kontrollkarten ausgestellt worden sind, und die Speicherung der Identifizierungsdaten der ausgestellten, verlorenen und defekten Fahrer-, Werkstatt-, Unternehmens- und Kontrollkarten,b)die Übermittlung der Identifizierungsdaten, mit Ausnahme biometrischer Daten, an die öffentlichen Stellen, die für Verwaltungsmaßnahmen auf Grund, der Verordnung (EU) Nr. 165/2014 oder darauf beruhender Rechtsvorschriften oder für die Verfolgung von Straftaten oder Ordnungswidrigkeiten zuständig sind,c)den automatisierten Abruf der Identifizierungsdaten, mit Ausnahme biometrischer Daten, durch die vorgenannten Stellen und zur Gewährleistung des Datenschutzes, insbesondere einer Kontrolle der Zulässigkeit der Abrufe, und der Datensicherheit,d)die Löschung der Daten spätestens fünf Jahre nach Ablauf der Gültigkeit der jeweiligen Karte, die Speicherung der Identifizierungsdaten der Fahrer, Techniker, Unternehmen und Behörden, denen Fahrer-, Werkstatt-, Unternehmens- oder Kontrollkarten ausgestellt worden sind, und die Speicherung der Identifizierungsdaten der ausgestellten, verlorenen und defekten Fahrer-, Werkstatt-, Unternehmens- und Kontrollkarten, die Übermittlung der Identifizierungsdaten, mit Ausnahme biometrischer Daten, an die öffentlichen Stellen, die für Verwaltungsmaßnahmen auf Grund, der Verordnung (EU) Nr. 165/2014 oder darauf beruhender Rechtsvorschriften oder für die Verfolgung von Straftaten oder Ordnungswidrigkeiten zuständig sind, den automatisierten Abruf der Identifizierungsdaten, mit Ausnahme biometrischer Daten, durch die vorgenannten Stellen und zur Gewährleistung des Datenschutzes, insbesondere einer Kontrolle der Zulässigkeit der Abrufe, und der Datensicherheit, die Löschung der Daten spätestens fünf Jahre nach Ablauf der Gültigkeit der jeweiligen Karte, zu erlassen.
+b) über die Ausrüstung mit Kontrollgeräten und ihre Benutzung sowie über die Gestaltung und Behandlung der Tätigkeitsnachweise,
+
+c) über Ausnahmen von den Mindestaltersgrenzen für das Fahrpersonal,
+
+d) über die Nichtanwendung des AETR und anderweitige Vereinbarungen und,
+
+e) soweit es zur Durchsetzung des AETR erforderlich ist, zur Bezeichnung der Tatbestände, die als Ordnungswidrigkeiten nach § 8 Abs. 1 Nr. 1 Buchstabe b, Nr. 2 Buchstabe b und Nr. 4 Buchstabe b geahndet werden können,
+
+zu erlassen, soweit der Bundesrepublik Deutschland eine Regelung in Artikel 2 Abs. 2, Artikel 3, 4 und 10 Abs. 1 sowie Artikel 12 Abs. 1 des AETR und in dessen Anhängen anheimgestellt oder auferlegt wird,
+
+3. zur Gewährleistung der Sicherheit im Straßenverkehr oder zum Schutz von Leben und Gesundheit der Mitglieder des Fahrpersonals, Rechtsverordnungen
+
+a) über Arbeitszeiten, Lenkzeiten, Fahrtunterbrechungen und Schichtzeiten,
+
+b) über Ruhezeiten und Ruhepausen,
+
+c) über die Ausrüstung mit Fahrtenschreibern und ihre Benutzung sowie über die Gestaltung und Behandlung der Tätigkeitsnachweise und
+
+d) über die Organisation, das Verfahren und die Mittel der Überwachung der Durchführung dieser Rechtsverordnungen,
+
+e) über die Zulässigkeit tarifvertraglicher Regelungen über Arbeits-, Lenk-, Schicht- und Ruhezeiten sowie Ruhepausen und Fahrtunterbrechungen,
+
+4. zur Führung eines zentralen Registers zum Nachweis der ausgestellten, abhanden gekommenen und beschädigten Fahrer-, Werkstatt-, Unternehmens- und Kontrollkarten (Zentrales Fahrtenschreiberkartenregister) eine Rechtsverordnung zu erlassen über
+
+a) die Speicherung der Identifizierungsdaten der Fahrer, Techniker, Unternehmen und Behörden, denen Fahrer-, Werkstatt-, Unternehmens- oder Kontrollkarten ausgestellt worden sind, und die Speicherung der Identifizierungsdaten der ausgestellten, verlorenen und defekten Fahrer-, Werkstatt-, Unternehmens- und Kontrollkarten,
+
+b) die Übermittlung der Identifizierungsdaten, mit Ausnahme biometrischer Daten, an die öffentlichen Stellen, die für Verwaltungsmaßnahmen auf Grund, der Verordnung (EU) Nr. 165/2014 oder darauf beruhender Rechtsvorschriften oder für die Verfolgung von Straftaten oder Ordnungswidrigkeiten zuständig sind,
+
+c) den automatisierten Abruf der Identifizierungsdaten, mit Ausnahme biometrischer Daten, durch die vorgenannten Stellen und zur Gewährleistung des Datenschutzes, insbesondere einer Kontrolle der Zulässigkeit der Abrufe, und der Datensicherheit,
+
+d) die Löschung der Daten spätestens fünf Jahre nach Ablauf der Gültigkeit der jeweiligen Karte,
+
+zu erlassen.
 
 ### § 3 — Verbot bestimmter Akkordlöhne, Prämien und Zuschläge
 
@@ -47,6 +92,8 @@ Mitglieder des Fahrpersonals dürfen als Arbeitnehmer nicht nach den zurückgele
 1. die Auskünfte, die zur Ausführung der in Absatz 1 genannten Vorschriften erforderlich sind, wahrheitsgemäß und vollständig zu erteilen,
 
 2. die Unterlagen, die sich auf diese Angaben beziehen oder aus denen die Lohn- oder Gehaltszahlungen ersichtlich sind, zur Prüfung auszuhändigen oder einzusenden; werden die Unterlagen automatisiert gespeichert, sind sie den zuständigen Behörden auf deren Verlangen nach Maßgabe von Satz 12 durch Datenfernübertragung oder auf einem von der jeweiligen Behörde zu bestimmenden Datenträger nach Satz 12 zur Verfügung zu stellen.
+
+Mitglieder des Fahrpersonals haben die Schaublätter und andere Tätigkeitsnachweise der Vortage, die nicht mehr mitzuführen sind, unverzüglich dem Unternehmer auszuhändigen. Bei Einsatz eines digitalen Fahrtenschreibers nach der Verordnung (EU) Nr. 165/2014 hat der Unternehmer die auf der Fahrerkarte gespeicherten Daten in regelmäßigen Abständen zu kopieren. Hierzu haben ihm die Mitglieder des Fahrpersonals die jeweiligen Fahrerkarten zur Verfügung zu stellen. Der Unternehmer hat ferner die im Massenspeicher des Fahrtenschreibers gespeicherten Daten in regelmäßigen Abständen zu kopieren. Der Unternehmer hat die von den Fahrerkarten und den Massenspeichern kopierten Daten unter Berücksichtigung der Grundsätze des Satzes 12 ein Jahr ab dem Zeitpunkt des Kopierens zu speichern. Der Unternehmer hat die Schaublätter im Sinne des Artikels 33 Absatz 2 der Verordnung (EU) Nr. 165/2014 und die gemäß Artikel 35 Absatz 2 und Artikel 37 Absatz 2 der Verordnung (EU) Nr. 165/2014 sowie § 2 Abs. 3 Satz 1 und 2 der Fahrpersonalverordnung zu fertigenden Ausdrucke und handschriftlichen Aufzeichnungen ein Jahr nach dem Ablauf der Mitführpflicht nach Artikel 36 Absatz 1 und 2 der Verordnung (EU) Nr. 165/2014 aufzubewahren. Danach sind bis zum 31. März des auf das Kalenderjahr, in dem die Aufbewahrungsfrist endet, folgenden Kalenderjahres die Daten zu löschen und die Schaublätter und die gemäß Artikel 35 Absatz 2 und Artikel 37 Absatz 2 der Verordnung (EU) Nr. 165/2014 und § 2 Abs. 3 Satz 1 und 2 der Fahrpersonalverordnung zu fertigenden Ausdrucke und handschriftlichen Aufzeichnungen zu vernichten, soweit sie nicht zur Erfüllung der Aufbewahrungspflichten nach § 16 Abs. 2 und § 21a Abs. 7 des Arbeitszeitgesetzes, § 147 Abs. 1 Nr. 5 in Verbindung mit Abs. 3 der Abgabenordnung, § 28f Abs. 1 Satz 1 des Vierten Buches Sozialgesetzbuch nach § 17 Absatz 2 des Gesetzes zur Regelung eines allgemeinen Mindestlohns, nach § 19 Absatz 2 des Arbeitnehmer-Entsendegesetzes oder nach § 17c Absatz 2 des Arbeitnehmerüberlassungsgesetzes benötigt werden. Der Unternehmer hat dabei dafür Sorge zu tragen, dass eine lückenlose Dokumentation der Lenk- und Ruhezeiten gewährleistet ist und die Daten sowie die Schaublätter und die gemäß Artikel 35 Absatz 2, Artikel 37 Absatz 2 der Verordnung (EU) Nr. 165/2014 und § 2 Abs. 3 Satz 1 und 2 der Fahrpersonalverordnung zu fertigenden Ausdrucke und handschriftlichen Aufzeichnungen gegen Verlust und Beschädigung zu sichern. Er stellt den Mitgliedern des Fahrpersonals auf Verlangen eine Kopie der von ihrer Fahrerkarte kopierten Daten zur Verfügung. Artikel 10 Abs. 2 der Verordnung (EG) Nr. 561/2006 bleibt unberührt. Im Falle der Datenfernübertragung sind die erforderlichen technischen und organisatorischen Maßnahmen nach den Artikeln 24, 25 und 32 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2) in der jeweils geltenden Fassung zur Sicherstellung des Datenschutzes und der Datensicherheit zu treffen.
 
 (4) Der zur Auskunft Verpflichtete kann die Auskunft auf solche Fragen verweigern, deren Beantwortung ihn selbst oder einen der in § 383 Abs. 1 Nr. 1 bis 3 der Zivilprozeßordnung bezeichneten Angehörigen der Gefahr strafgerichtlicher Verfolgung oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde.
 
@@ -94,13 +141,49 @@ Wird eine angeordnete Sicherheitsleistung nicht sofort erbracht, so kann die zus
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1. als Unternehmera)einer Rechtsverordnung nach § 2 Nr. 2 Buchstabe b oder Nr. 3 oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,b)einer Vorschrift der Verordnung (EG) Nr. 2135/98, der Verordnung (EU) Nr. 165/2014 oder des AETR zuwiderhandelt, soweit eine Rechtsverordnung nach § 2 Nr. 1 Buchstabe e oder Nr. 2 Buchstabe e für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,c)entgegen § 3 Satz 1 ein Mitglied des Fahrpersonals nach der zurückgelegten Fahrstrecke oder der Menge der beförderten Güter entlohnt,d)entgegen § 4 Abs. 3 Satz 1 eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt oder eine Unterlage nicht oder nicht rechtzeitig aushändigt, nicht oder nicht rechtzeitig einsendet oder nicht oder nicht rechtzeitig zur Verfügung stellt,e)entgegen § 4 Abs. 3 Satz 6 dort genannte Daten nicht, nicht richtig oder nicht für die vorgeschriebene Dauer speichert,f)entgegen § 4 Abs. 3 Satz 7 ein Schaublatt oder einen Ausdruck nicht oder nicht für die vorgeschriebene Dauer aufbewahrt,g)entgegen § 4 Abs. 3 Satz 9 nicht dafür Sorge trägt, dass eine lückenlose Dokumentation oder Datensicherung erfolgt,h)entgegen § 4 Abs. 5 Satz 5 eine Maßnahme nicht duldet oderi)einer vollziehbaren Anordnung nach § 5 Absatz 1 Satz 1 oder Absatz 1a Satz 1 oder § 7 zuwiderhandelt, einer Rechtsverordnung nach § 2 Nr. 2 Buchstabe b oder Nr. 3 oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, einer Vorschrift der Verordnung (EG) Nr. 2135/98, der Verordnung (EU) Nr. 165/2014 oder des AETR zuwiderhandelt, soweit eine Rechtsverordnung nach § 2 Nr. 1 Buchstabe e oder Nr. 2 Buchstabe e für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, entgegen § 3 Satz 1 ein Mitglied des Fahrpersonals nach der zurückgelegten Fahrstrecke oder der Menge der beförderten Güter entlohnt, entgegen § 4 Abs. 3 Satz 1 eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt oder eine Unterlage nicht oder nicht rechtzeitig aushändigt, nicht oder nicht rechtzeitig einsendet oder nicht oder nicht rechtzeitig zur Verfügung stellt, entgegen § 4 Abs. 3 Satz 6 dort genannte Daten nicht, nicht richtig oder nicht für die vorgeschriebene Dauer speichert, entgegen § 4 Abs. 3 Satz 7 ein Schaublatt oder einen Ausdruck nicht oder nicht für die vorgeschriebene Dauer aufbewahrt, entgegen § 4 Abs. 3 Satz 9 nicht dafür Sorge trägt, dass eine lückenlose Dokumentation oder Datensicherung erfolgt, entgegen § 4 Abs. 5 Satz 5 eine Maßnahme nicht duldet oder einer vollziehbaren Anordnung nach § 5 Absatz 1 Satz 1 oder Absatz 1a Satz 1 oder § 7 zuwiderhandelt,
+1. als Unternehmer
 
-2. als Fahrera)einer Rechtsverordnung nach § 2 Nr. 2 Buchstabe b oder Nr. 3 oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,b)einer Vorschrift der Verordnung (EG) Nr. 2135/98, der Verordnung (EU) Nr. 165/2014 oder des AETR zuwiderhandelt, soweit eine Rechtsverordnung nach § 2 Nr. 1 Buchstabe e oder Nr. 2 Buchstabe e für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,c)entgegen § 4 Abs. 3 Satz 1 eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt oder eine Unterlage nicht aushändigt,d)entgegen § 4 Abs. 3 Satz 2 einen Tätigkeitsnachweis nicht oder nicht rechtzeitig aushändigt,e)entgegen § 4 Abs. 3 Satz 4 die Fahrerkarte zum Kopieren nicht oder nicht rechtzeitig zur Verfügung stellt,f)entgegen § 4 Abs. 5 Satz 5 eine Maßnahme nicht duldet oderg)einer vollziehbaren Anordnung nach § 5 Absatz 1 Satz 1 oder Absatz 1a Satz 1 oder § 7 zuwiderhandelt oder einer Rechtsverordnung nach § 2 Nr. 2 Buchstabe b oder Nr. 3 oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, einer Vorschrift der Verordnung (EG) Nr. 2135/98, der Verordnung (EU) Nr. 165/2014 oder des AETR zuwiderhandelt, soweit eine Rechtsverordnung nach § 2 Nr. 1 Buchstabe e oder Nr. 2 Buchstabe e für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, entgegen § 4 Abs. 3 Satz 1 eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt oder eine Unterlage nicht aushändigt, entgegen § 4 Abs. 3 Satz 2 einen Tätigkeitsnachweis nicht oder nicht rechtzeitig aushändigt, entgegen § 4 Abs. 3 Satz 4 die Fahrerkarte zum Kopieren nicht oder nicht rechtzeitig zur Verfügung stellt, entgegen § 4 Abs. 5 Satz 5 eine Maßnahme nicht duldet oder einer vollziehbaren Anordnung nach § 5 Absatz 1 Satz 1 oder Absatz 1a Satz 1 oder § 7 zuwiderhandelt oder
+a) einer Rechtsverordnung nach § 2 Nr. 2 Buchstabe b oder Nr. 3 oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
+
+b) einer Vorschrift der Verordnung (EG) Nr. 2135/98, der Verordnung (EU) Nr. 165/2014 oder des AETR zuwiderhandelt, soweit eine Rechtsverordnung nach § 2 Nr. 1 Buchstabe e oder Nr. 2 Buchstabe e für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
+
+c) entgegen § 3 Satz 1 ein Mitglied des Fahrpersonals nach der zurückgelegten Fahrstrecke oder der Menge der beförderten Güter entlohnt,
+
+d) entgegen § 4 Abs. 3 Satz 1 eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt oder eine Unterlage nicht oder nicht rechtzeitig aushändigt, nicht oder nicht rechtzeitig einsendet oder nicht oder nicht rechtzeitig zur Verfügung stellt,
+
+e) entgegen § 4 Abs. 3 Satz 6 dort genannte Daten nicht, nicht richtig oder nicht für die vorgeschriebene Dauer speichert,
+
+f) entgegen § 4 Abs. 3 Satz 7 ein Schaublatt oder einen Ausdruck nicht oder nicht für die vorgeschriebene Dauer aufbewahrt,
+
+g) entgegen § 4 Abs. 3 Satz 9 nicht dafür Sorge trägt, dass eine lückenlose Dokumentation oder Datensicherung erfolgt,
+
+h) entgegen § 4 Abs. 5 Satz 5 eine Maßnahme nicht duldet oder
+
+i) einer vollziehbaren Anordnung nach § 5 Absatz 1 Satz 1 oder Absatz 1a Satz 1 oder § 7 zuwiderhandelt,
+
+2. als Fahrer
+
+a) einer Rechtsverordnung nach § 2 Nr. 2 Buchstabe b oder Nr. 3 oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
+
+b) einer Vorschrift der Verordnung (EG) Nr. 2135/98, der Verordnung (EU) Nr. 165/2014 oder des AETR zuwiderhandelt, soweit eine Rechtsverordnung nach § 2 Nr. 1 Buchstabe e oder Nr. 2 Buchstabe e für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
+
+c) entgegen § 4 Abs. 3 Satz 1 eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt oder eine Unterlage nicht aushändigt,
+
+d) entgegen § 4 Abs. 3 Satz 2 einen Tätigkeitsnachweis nicht oder nicht rechtzeitig aushändigt,
+
+e) entgegen § 4 Abs. 3 Satz 4 die Fahrerkarte zum Kopieren nicht oder nicht rechtzeitig zur Verfügung stellt,
+
+f) entgegen § 4 Abs. 5 Satz 5 eine Maßnahme nicht duldet oder
+
+g) einer vollziehbaren Anordnung nach § 5 Absatz 1 Satz 1 oder Absatz 1a Satz 1 oder § 7 zuwiderhandelt oder
 
 3. als Fahrzeughalter entgegen § 4 Abs. 3 Satz 1 eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt oder eine Unterlage nicht oder nicht rechtzeitig aushändigt, nicht oder nicht rechtzeitig einsendet oder nicht oder nicht rechtzeitig zur Verfügung stellt oder
 
-4. als Werkstattinhaber oder Installateura)einer Rechtsverordnung nach § 2 Nr. 2 Buchstabe b oder Nr. 3 Buchstabe c oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, oderb)einer Vorschrift der Verordnung (EU) Nr. 165/2014 oder des AETR zuwiderhandelt, soweit eine Rechtsverordnung nach § 2 Nr. 1 Buchstabe e oder Nr. 2 Buchstabe e für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist. einer Rechtsverordnung nach § 2 Nr. 2 Buchstabe b oder Nr. 3 Buchstabe c oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, oder einer Vorschrift der Verordnung (EU) Nr. 165/2014 oder des AETR zuwiderhandelt, soweit eine Rechtsverordnung nach § 2 Nr. 1 Buchstabe e oder Nr. 2 Buchstabe e für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
+4. als Werkstattinhaber oder Installateur
+
+a) einer Rechtsverordnung nach § 2 Nr. 2 Buchstabe b oder Nr. 3 Buchstabe c oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, oder
+
+b) einer Vorschrift der Verordnung (EU) Nr. 165/2014 oder des AETR zuwiderhandelt, soweit eine Rechtsverordnung nach § 2 Nr. 1 Buchstabe e oder Nr. 2 Buchstabe e für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
 
 (2) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nr. 1 und 3 mit einer Geldbuße bis zu dreißigtausend Euro, in den übrigen Fällen mit einer Geldbuße bis zu fünftausend Euro geahndet werden.
 
@@ -120,6 +203,8 @@ Wird eine angeordnete Sicherheitsleistung nicht sofort erbracht, so kann die zus
 
 4. entgegen Artikel 16 Abs. 3 Buchstabe c einen Arbeitszeitplan nicht oder nicht mindestens ein Jahr aufbewahrt.
 
+Im Fall von Satz 1 Nummer 2 sorgt der Unternehmer auch dann nicht dafür, dass die regelmäßige wöchentliche Ruhezeit nach Artikel 8 Absatz 6 eingehalten wird, wenn diese im Fahrzeug oder an einem Ort ohne geeignete Schlafmöglichkeit verbracht wird.
+
 (2) Ordnungswidrig handelt, wer als Fahrer gegen die Verordnung (EG) Nr. 561/2006 verstößt, indem er vorsätzlich oder fahrlässig
 
 1. eine in Artikel 6 Abs. 1 Satz 1, Abs. 2 oder 3 genannte Lenkzeit, die in Artikel 7 Satz 1 genannte Fahrtunterbrechung oder eine in Artikel 8 Abs. 2 Satz 1, Absatz 4, 5, 6, 6a Satz 1 oder Absatz 7 genannte Ruhezeit oder Ruhepause nicht einhält,
@@ -129,6 +214,8 @@ Wird eine angeordnete Sicherheitsleistung nicht sofort erbracht, so kann die zus
 3. entgegen Artikel 12 Satz 2 Art oder Grund einer Abweichung nicht, nicht richtig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig vermerkt oder
 
 4. entgegen Artikel 16 Abs. 2 Unterabs. 2 einen Auszug auf dem Arbeitszeitplan oder eine Ausfertigung des Linienfahrplans nicht mit sich führt.
+
+Im Fall von Satz 1 Nummer 1 wird die regelmäßige wöchentliche Ruhezeit nach Artikel 8 Absatz 6 auch dann nicht eingehalten, wenn diese im Fahrzeug oder an einem Ort ohne geeignete Schlafmöglichkeit verbracht wird.
 
 (3) Ordnungswidrig handelt, wer als Unternehmer, Verlader, Spediteur, Reiseveranstalter oder Fahrervermittler einen Beförderungszeitplan vertraglich vereinbart und nicht sicherstellt, dass dieser Beförderungszeitplan nicht gegen eine in Absatz 2 Nr. 1 genannte Vorschrift verstößt.
 

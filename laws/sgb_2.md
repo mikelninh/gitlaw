@@ -1,8 +1,9 @@
-# Sozialgesetzbuch (SGB) Zweites Buch (II) - Bürgergeld, Grundsicherung für Arbeitsuchende - (Artikel 1 des Gesetzes vom 24. Dezember 2003, BGBl. I S. 2954)
+# Sozialgesetzbuch (SGB) Zweites Buch (II) - Grundsicherung für Arbeitsuchende
 
 **Abkürzung:** SGB 2
 **Ausfertigungsdatum:** 2003-12-24
-**Stand:** Neugefasst durch Bek. v. 13.5.2011 I 850, 2094;
+**Stand:** zuletzt geändert durch Art. 1a G v. 16.4.2026 I Nr. 107
+**Hinweis:** Neugefasst durch Bek. v. 13.5.2011 I 850, 2094;; Mittelbare Änderung durch Art. 1b G v. 16.4.2026 I Nr. 107 ist berücksichtigt
 
 ---
 
@@ -38,7 +39,7 @@
 
 (1) Erwerbsfähige Leistungsberechtigte und die mit ihnen in einer Bedarfsgemeinschaft lebenden Personen müssen alle Möglichkeiten zur Beendigung oder Verringerung ihrer Hilfebedürftigkeit ausschöpfen. Eine erwerbsfähige leistungsberechtigte Person muss aktiv an allen Maßnahmen zu ihrer Eingliederung in Arbeit mitwirken, insbesondere einen Kooperationsplan abschließen. Im Rahmen der vorrangigen Selbsthilfe und Eigenverantwortung sollen erwerbsfähige leistungsberechtigte Personen eigene Potenziale nutzen und Leistungen anderer Träger in Anspruch nehmen.
 
-(2) Erwerbsfähige Leistungsberechtigte und die mit ihnen in einer Bedarfsgemeinschaft lebenden Personen haben in eigener Verantwortung alle Möglichkeiten zu nutzen, ihren Lebensunterhalt aus eigenen Mitteln und Kräften zu bestreiten. Erwerbsfähige Leistungsberechtigte müssen ihre Arbeitskraft zur Beschaffung des Lebensunterhalts für sich und die mit ihnen in einer Bedarfsgemeinschaft lebenden Personen einsetzen.
+(2) Erwerbsfähige Leistungsberechtigte und die mit ihnen in einer Bedarfsgemeinschaft lebenden Personen haben in eigener Verantwortung alle Möglichkeiten zu nutzen, ihren Lebensunterhalt aus eigenen Mitteln und Kräften zu bestreiten. Erwerbsfähige Leistungsberechtigte müssen ihre Arbeitskraft in dem Umfang einsetzen, der zur vollständigen Überwindung ihrer Hilfebedürftigkeit und der mit ihnen in einer Bedarfsgemeinschaft lebenden Personen erforderlich ist. Sofern es zu diesem Zweck erforderlich und individuell zumutbar ist, bedeutet dies insbesondere die Aufnahme einer Vollzeittätigkeit.
 
 ### § 3 — Leistungsgrundsätze
 
@@ -52,7 +53,7 @@
 
 4. die Dauerhaftigkeit der Eingliederung der erwerbsfähigen Leistungsberechtigten.
 
-(2) Bei der Beantragung von Leistungen nach diesem Buch sollen unverzüglich Leistungen zur Eingliederung in Arbeit nach dem Ersten Abschnitt des Dritten Kapitels erbracht werden.
+(2) Ab der Beantragung von Leistungen nach diesem Buch sollen unverzüglich Leistungen zur Eingliederung in Arbeit nach dem Ersten Abschnitt des Dritten Kapitels erbracht werden.
 
 (3) Bei der Erbringung von Leistungen nach dem Ersten Abschnitt des Dritten Kapitels sind die Grundsätze von Wirtschaftlichkeit und Sparsamkeit zu beachten.
 
@@ -62,7 +63,15 @@
 
 2. darüber hinaus notwendige berufsbezogene Sprachkenntnisse benötigen, vorrangig an der berufsbezogenen Deutschsprachförderung nach § 45a Absatz 1 des Aufenthaltsgesetzes teilnehmen.
 
+§ 3a Absatz 2 gilt entsprechend. In den Fällen des Satzes 1 ist die Teilnahme am Integrationskurs nach § 43 des Aufenthaltsgesetzes oder an der berufsbezogenen Deutschsprachförderung nach § 45a des Aufenthaltsgesetzes in der Regel erfolgversprechender als die unmittelbare Vermittlung in Ausbildung oder Arbeit. Für die Teilnahmeberechtigung, die Verpflichtung zur Teilnahme und die Zugangsvoraussetzungen gelten die §§ 44, 44a und 45a des Aufenthaltsgesetzes sowie des § 9 Absatz 1 Satz 1 des Bundesvertriebenengesetzes in Verbindung mit der Verordnung über die Durchführung von Integrationskursen für Ausländer und Spätaussiedler und der Verordnung über die berufsbezogene Deutschsprachförderung.
+
 (5) Leistungen zur Sicherung des Lebensunterhalts dürfen nur erbracht werden, soweit die Hilfebedürftigkeit nicht anderweitig beseitigt werden kann. Die nach diesem Buch vorgesehenen Leistungen decken den Bedarf der erwerbsfähigen Leistungsberechtigten und der mit ihnen in einer Bedarfsgemeinschaft lebenden Personen.
+
+### § 3a — Vorrang der Vermittlung
+
+(1) Die Vermittlung von erwerbsfähigen Leistungsberechtigten in Ausbildung oder Arbeit hat Vorrang vor den Leistungen zur Sicherung des Lebensunterhaltes.
+
+(2) Der Vermittlungsvorrang gilt auch im Verhältnis zu den sonstigen Leistungen zur Eingliederung in Arbeit. Eine Ausnahme kann bestehen, wenn eine Leistung zur Eingliederung in Arbeit für eine dauerhafte Eingliederung in Arbeit erfolgversprechender ist als eine unmittelbare Vermittlung, insbesondere bei Personen, die das 30. Lebensjahr noch nicht vollendet haben. Der Vermittlungsvorrang gilt nicht im Verhältnis zur Förderung von Existenzgründungen mit einem Einstiegsgeld für eine selbständige Erwerbstätigkeit nach § 16b.
 
 ### § 4 — Leistungsformen
 
@@ -80,7 +89,7 @@
 
 (1) Auf Rechtsvorschriften beruhende Leistungen Anderer, insbesondere der Träger anderer Sozialleistungen, werden durch dieses Buch nicht berührt. Ermessensleistungen dürfen nicht deshalb versagt werden, weil dieses Buch entsprechende Leistungen vorsieht.
 
-(2) Der Anspruch auf Leistungen zur Sicherung des Lebensunterhalts nach diesem Buch schließt Leistungen nach dem Dritten Kapitel des Zwölften Buches aus. Leistungen nach dem Vierten Kapitel des Zwölften Buches sind gegenüber dem Bürgergeld nach § 19 Absatz 1 Satz 2 vorrangig.
+(2) Der Anspruch auf Leistungen zur Sicherung des Lebensunterhalts nach diesem Buch schließt Leistungen nach dem Dritten Kapitel des Zwölften Buches aus. Leistungen nach dem Vierten Kapitel des Zwölften Buches sind gegenüber dem Grundsicherungsgeld nach § 19 Absatz 1 Satz 2 vorrangig.
 
 (3) Stellen Leistungsberechtigte trotz Aufforderung einen erforderlichen Antrag auf Leistungen eines anderen Trägers nicht, können die Leistungsträger nach diesem Buch den Antrag stellen sowie Rechtsbehelfe und Rechtsmittel einlegen. Der Ablauf von Fristen, die ohne Verschulden der Leistungsträger nach diesem Buch verstrichen sind, wirkt nicht gegen die Leistungsträger nach diesem Buch; dies gilt nicht für Verfahrensfristen, soweit die Leistungsträger nach diesem Buch das Verfahren selbst betreiben. Wird eine Leistung aufgrund eines Antrages nach Satz 1 von einem anderen Träger nach § 66 des Ersten Buches bestandskräftig entzogen oder versagt, sind die Leistungen zur Sicherung des Lebensunterhalts nach diesem Buch ganz oder teilweise so lange zu entziehen oder zu versagen, bis die leistungsberechtigte Person ihrer Verpflichtung nach den §§ 60 bis 64 des Ersten Buches gegenüber dem anderen Träger nachgekommen ist. Eine Entziehung oder Versagung nach Satz 3 ist nur möglich, wenn die leistungsberechtigte Person vom zuständigen Leistungsträger nach diesem Buch zuvor schriftlich auf diese Folgen hingewiesen wurde. Wird die Mitwirkung gegenüber dem anderen Träger nachgeholt, ist die Versagung oder Entziehung rückwirkend aufzuheben.
 
@@ -94,7 +103,9 @@
 
 1. die Bundesagentur für Arbeit (Bundesagentur), soweit Nummer 2 nichts Anderes bestimmt,
 
-2. die kreisfreien Städte und Kreise für die Leistungen nach § 16a, für das Bürgergeld nach § 19 Absatz 1 Satz 1 und 2 und die Leistungen nach § 27 Absatz 3, soweit diese Leistungen für den Bedarf für Unterkunft und Heizung geleistet werden, für die Leistungen nach § 24 Absatz 3 Satz 1 Nummer 1 und 2 sowie für die Leistungen nach § 28, soweit durch Landesrecht nicht andere Träger bestimmt sind (kommunale Träger).
+2. die kreisfreien Städte und Kreise für die Leistungen nach § 16a, für das Grundsicherungsgeld nach § 19 Absatz 1 Satz 1 und 2 und die Leistungen nach § 27 Absatz 3, soweit diese Leistungen für den Bedarf für Unterkunft und Heizung geleistet werden, für die Leistungen nach § 24 Absatz 3 Satz 1 Nummer 1 und 2 sowie für die Leistungen nach § 28, soweit durch Landesrecht nicht andere Träger bestimmt sind (kommunale Träger).
+
+Zu ihrer Unterstützung können sie Dritte mit der Wahrnehmung von Aufgaben beauftragen; sie sollen einen Außendienst zur Bekämpfung von Leistungsmissbrauch einrichten.
 
 (2) Die Länder können bestimmen, dass und inwieweit die Kreise ihnen zugehörige Gemeinden oder Gemeindeverbände zur Durchführung der in Absatz 1 Satz 1 Nummer 2 genannten Aufgaben nach diesem Gesetz heranziehen und ihnen dabei Weisungen erteilen können; in diesen Fällen erlassen die Kreise den Widerspruchsbescheid nach dem Sozialgerichtsgesetz. § 44b Absatz 1 Satz 3 bleibt unberührt. Die Sätze 1 und 2 gelten auch in den Fällen des § 6a mit der Maßgabe, dass eine Heranziehung auch für die Aufgaben nach § 6b Absatz 1 Satz 1 erfolgen kann.
 
@@ -115,6 +126,8 @@
 4. sich verpflichten, mit der zuständigen Landesbehörde eine Zielvereinbarung über die Leistungen nach diesem Buch abzuschließen, und
 
 5. sich verpflichten, die in der Rechtsverordnung nach § 51b Absatz 1 Satz 2 festgelegten Daten zu erheben und gemäß den Regelungen nach § 51b Absatz 4 an die Bundesagentur zu übermitteln, um bundeseinheitliche Datenerfassung, Ergebnisberichterstattung, Wirkungsforschung und Leistungsvergleiche zu ermöglichen.
+
+Für die Antragsberechtigung gilt § 6 Absatz 3 entsprechend. Der Antrag bedarf in den dafür zuständigen Vertretungskörperschaften der kommunalen Träger einer Mehrheit von zwei Dritteln der Mitglieder sowie der Zustimmung der zuständigen obersten Landesbehörde. Die Anzahl der nach den Absätzen 1 und 2 zugelassenen kommunalen Träger beträgt höchstens 25 Prozent der zum 31. Dezember 2010 bestehenden Arbeitsgemeinschaften nach § 44b in der bis zum 31. Dezember 2010 geltenden Fassung, zugelassenen kommunalen Trägern sowie der Kreise und kreisfreien Städte, in denen keine Arbeitsgemeinschaft nach § 44b in der bis zum 31. Dezember 2010 geltenden Fassung errichtet wurde (Aufgabenträger).
 
 (3) Das Bundesministerium für Arbeit und Soziales wird ermächtigt, Voraussetzungen der Eignung nach Absatz 2 Nummer 1 und deren Feststellung sowie die Verteilung der Zulassungen nach den Absätzen 2 und 4 auf die Länder durch Rechtsverordnung mit Zustimmung des Bundesrates zu regeln.
 
@@ -172,6 +185,22 @@ Die gemeinsamen Einrichtungen nach § 44b und die zugelassenen kommunalen Träge
 
 4. ihren gewöhnlichen Aufenthalt in der Bundesrepublik Deutschland haben (erwerbsfähige Leistungsberechtigte).
 
+Ausgenommen sind
+
+1. Ausländerinnen und Ausländer, die weder in der Bundesrepublik Deutschland Arbeitnehmerinnen, Arbeitnehmer oder Selbständige noch aufgrund des § 2 Absatz 3 des Freizügigkeitsgesetzes/EU freizügigkeitsberechtigt sind, und ihre Familienangehörigen für die ersten drei Monate ihres Aufenthalts,
+
+2. Ausländerinnen und Ausländer,
+
+a) die kein Aufenthaltsrecht haben oder
+
+b) deren Aufenthaltsrecht sich allein aus dem Zweck der Arbeitsuche, der Ausbildungs- oder Studienplatzsuche oder aus einer Aufenthaltserlaubnis nach § 20a des Aufenthaltsgesetzes ergibt,
+
+und ihre Familienangehörigen,
+
+3. Leistungsberechtigte nach § 1 des Asylbewerberleistungsgesetzes.
+
+Satz 2 Nummer 1 gilt nicht für Ausländerinnen und Ausländer, die sich mit einem Aufenthaltstitel nach Kapitel 2 Abschnitt 5 des Aufenthaltsgesetzes in der Bundesrepublik Deutschland aufhalten. Abweichend von Satz 2 Nummer 2 erhalten Ausländerinnen und Ausländer und ihre Familienangehörigen Leistungen nach diesem Buch, wenn sie seit mindestens fünf Jahren ihren gewöhnlichen Aufenthalt im Bundesgebiet haben; dies gilt nicht, wenn der Verlust des Rechts nach § 2 Absatz 1 des Freizügigkeitsgesetzes/EU festgestellt wurde. Die Frist nach Satz 4 beginnt mit der Anmeldung bei der zuständigen Meldebehörde. Zeiten des nicht rechtmäßigen Aufenthalts, in denen eine Ausreisepflicht besteht, werden auf Zeiten des gewöhnlichen Aufenthalts nicht angerechnet. Aufenthaltsrechtliche Bestimmungen bleiben unberührt.
+
 (2) Leistungen erhalten auch Personen, die mit erwerbsfähigen Leistungsberechtigten in einer Bedarfsgemeinschaft leben. Dienstleistungen und Sachleistungen werden ihnen nur erbracht, wenn dadurch Hemmnisse bei der Eingliederung der erwerbsfähigen Leistungsberechtigten beseitigt oder vermindert werden. Zur Deckung der Bedarfe nach § 28 erhalten die dort genannten Personen auch dann Leistungen für Bildung und Teilhabe, wenn sie mit Personen in einem Haushalt zusammenleben, mit denen sie nur deshalb keine Bedarfsgemeinschaft bilden, weil diese aufgrund des zu berücksichtigenden Einkommens oder Vermögens selbst nicht leistungsberechtigt sind.
 
 (3) Zur Bedarfsgemeinschaft gehören
@@ -180,7 +209,13 @@ Die gemeinsamen Einrichtungen nach § 44b und die zugelassenen kommunalen Träge
 
 2. die im Haushalt lebenden Eltern oder der im Haushalt lebende Elternteil eines unverheirateten erwerbsfähigen Kindes, welches das 25. Lebensjahr noch nicht vollendet hat, und die im Haushalt lebende Partnerin oder der im Haushalt lebende Partner dieses Elternteils,
 
-3. als Partnerin oder Partner der erwerbsfähigen Leistungsberechtigten a)die nicht dauernd getrennt lebende Ehegattin oder der nicht dauernd getrennt lebende Ehegatte,b)die nicht dauernd getrennt lebende Lebenspartnerin oder der nicht dauernd getrennt lebende Lebenspartner,c)eine Person, die mit der erwerbsfähigen leistungsberechtigten Person in einem gemeinsamen Haushalt so zusammenlebt, dass nach verständiger Würdigung der wechselseitige Wille anzunehmen ist, Verantwortung füreinander zu tragen und füreinander einzustehen. die nicht dauernd getrennt lebende Ehegattin oder der nicht dauernd getrennt lebende Ehegatte, die nicht dauernd getrennt lebende Lebenspartnerin oder der nicht dauernd getrennt lebende Lebenspartner, eine Person, die mit der erwerbsfähigen leistungsberechtigten Person in einem gemeinsamen Haushalt so zusammenlebt, dass nach verständiger Würdigung der wechselseitige Wille anzunehmen ist, Verantwortung füreinander zu tragen und füreinander einzustehen.
+3. als Partnerin oder Partner der erwerbsfähigen Leistungsberechtigten
+
+a) die nicht dauernd getrennt lebende Ehegattin oder der nicht dauernd getrennt lebende Ehegatte,
+
+b) die nicht dauernd getrennt lebende Lebenspartnerin oder der nicht dauernd getrennt lebende Lebenspartner,
+
+c) eine Person, die mit der erwerbsfähigen leistungsberechtigten Person in einem gemeinsamen Haushalt so zusammenlebt, dass nach verständiger Würdigung der wechselseitige Wille anzunehmen ist, Verantwortung füreinander zu tragen und füreinander einzustehen.
 
 4. die dem Haushalt angehörenden unverheirateten Kinder der in den Nummern 1 bis 3 genannten Personen, wenn sie das 25. Lebensjahr noch nicht vollendet haben, soweit sie die Leistungen zur Sicherung ihres Lebensunterhalts nicht aus eigenem Einkommen oder Vermögen beschaffen können.
 
@@ -200,6 +235,8 @@ Die gemeinsamen Einrichtungen nach § 44b und die zugelassenen kommunalen Träge
 
 2. wer in einer stationären Einrichtung nach Satz 1 untergebracht und unter den üblichen Bedingungen des allgemeinen Arbeitsmarktes mindestens 15 Stunden wöchentlich erwerbstätig ist.
 
+Die Sätze 1 und 3 Nummer 2 gelten für Bewohner von Räumlichkeiten im Sinne des § 42a Absatz 2 Satz 1 Nummer 2 und Satz 3 des Zwölften Buches entsprechend.
+
 (4a) Personen, denen Leistungen zum Lebensunterhalt nach § 93 des Vierzehnten Buches zuerkannt worden sind, haben keinen Anspruch auf Leistungen zur Sicherung des Lebensunterhalts.
 
 (5) Auszubildende, deren Ausbildung im Rahmen des Bundesausbildungsförderungsgesetzes dem Grunde nach förderungsfähig ist, haben über die Leistungen nach § 27 hinaus keinen Anspruch auf Leistungen zur Sicherung des Lebensunterhalts. Satz 1 gilt auch für Auszubildende, deren Bedarf sich nach § 61 Absatz 2, § 62 Absatz 3, § 123 Satz 1 Nummer 2 sowie § 124 Nummer 2 des Dritten Buches bemisst.
@@ -208,11 +245,38 @@ Die gemeinsamen Einrichtungen nach § 44b und die zugelassenen kommunalen Träge
 
 1. die aufgrund von § 2 Absatz 1a des Bundesausbildungsförderungsgesetzes keinen Anspruch auf Ausbildungsförderung haben,
 
-2. deren Bedarf sich nach den §§ 12, 13 Absatz 1 in Verbindung mit Absatz 2 Nummer 1 oder nach § 13 Absatz 1 Nummer 1 in Verbindung mit Absatz 2 Nummer 2 des Bundesausbildungsförderungsgesetzes bemisst und die Leistungen nach dem Bundesausbildungsförderungsgesetz a)erhalten oder nur wegen der Vorschriften zur Berücksichtigung von Einkommen und Vermögen nicht erhalten oderb)beantragt haben und über deren Antrag das zuständige Amt für Ausbildungsförderung noch nicht entschieden hat; lehnt das zuständige Amt für Ausbildungsförderung die Leistungen ab, findet Absatz 5 mit Beginn des folgenden Monats Anwendung, oder erhalten oder nur wegen der Vorschriften zur Berücksichtigung von Einkommen und Vermögen nicht erhalten oder beantragt haben und über deren Antrag das zuständige Amt für Ausbildungsförderung noch nicht entschieden hat; lehnt das zuständige Amt für Ausbildungsförderung die Leistungen ab, findet Absatz 5 mit Beginn des folgenden Monats Anwendung, oder
+2. deren Bedarf sich nach den §§ 12, 13 Absatz 1 in Verbindung mit Absatz 2 Nummer 1 oder nach § 13 Absatz 1 Nummer 1 in Verbindung mit Absatz 2 Nummer 2 des Bundesausbildungsförderungsgesetzes bemisst und die Leistungen nach dem Bundesausbildungsförderungsgesetz
+
+a) erhalten oder nur wegen der Vorschriften zur Berücksichtigung von Einkommen und Vermögen nicht erhalten oder
+
+b) beantragt haben und über deren Antrag das zuständige Amt für Ausbildungsförderung noch nicht entschieden hat; lehnt das zuständige Amt für Ausbildungsförderung die Leistungen ab, findet Absatz 5 mit Beginn des folgenden Monats Anwendung, oder
 
 3. die eine Abendhauptschule, eine Abendrealschule oder ein Abendgymnasium besuchen, sofern sie aufgrund des § 10 Absatz 3 des Bundesausbildungsförderungsgesetzes keinen Anspruch auf Ausbildungsförderung haben.
 
 ### § 7a — Altersgrenze
+
+Personen, die vor dem 1. Januar 1947 geboren sind, erreichen die Altersgrenze mit Ablauf des Monats, in dem sie das 65. Lebensjahr vollenden. Für Personen, die nach dem 31. Dezember 1946 geboren sind, wird die Altersgrenze wie folgt angehoben:
+
+| für den Geburtsjahrgang | erfolgt eine Anhebung um Monate | auf den Ablauf des Monats, in dem ein Lebensalter vollendet wird von |
+| --- | --- | --- |
+| 1947 | 1 | 65 Jahren und 1 Monat |
+| 1948 | 2 | 65 Jahren und 2 Monaten |
+| 1949 | 3 | 65 Jahren und 3 Monaten |
+| 1950 | 4 | 65 Jahren und 4 Monaten |
+| 1951 | 5 | 65 Jahren und 5 Monaten |
+| 1952 | 6 | 65 Jahren und 6 Monaten |
+| 1953 | 7 | 65 Jahren und 7 Monaten |
+| 1954 | 8 | 65 Jahren und 8 Monaten |
+| 1955 | 9 | 65 Jahren und 9 Monaten |
+| 1956 | 10 | 65 Jahren und 10 Monaten |
+| 1957 | 11 | 65 Jahren und 11 Monaten |
+| 1958 | 12 | 66 Jahren |
+| 1959 | 14 | 66 Jahren und 2 Monaten |
+| 1960 | 16 | 66 Jahren und 4 Monaten |
+| 1961 | 18 | 66 Jahren und 6 Monaten |
+| 1962 | 20 | 66 Jahren und 8 Monaten |
+| 1963 | 22 | 66 Jahren und 10 Monaten |
+| ab 1964 | 24 | 67 Jahren. |
 
 ### § 7b — Erreichbarkeit
 
@@ -228,7 +292,11 @@ Die gemeinsamen Einrichtungen nach § 44b und die zugelassenen kommunalen Träge
 
 4. Ausübung einer ehrenamtlichen Tätigkeit, wenn die Eingliederung in Ausbildung oder Arbeit nicht wesentlich beeinträchtigt wird.
 
+Für Abwesenheiten außerhalb des näheren Bereichs aufgrund der Ausübung einer Erwerbstätigkeit ist abweichend von Satz 1 keine Zustimmung des Jobcenters erforderlich.
+
 (3) Erwerbsfähige Leistungsberechtigte, die ohne wichtigen Grund nicht erreichbar sind, erhalten Leistungen, wenn das Jobcenter dem Aufenthalt außerhalb des näheren Bereichs zugestimmt hat und die Eingliederung in Ausbildung oder Arbeit nicht wesentlich beeinträchtigt wird. Die Zustimmung zu Abwesenheiten ohne wichtigen Grund soll in der Regel für insgesamt längstens drei Wochen im Kalenderjahr erteilt werden. Bei erwerbsfähigen Leistungsberechtigten, die weder arbeitslos noch erwerbstätig sind, ist die Zustimmung nach Satz 1 zu erteilen.
+
+(4) Erwerbsfähige Leistungsberechtigte gelten als nicht erreichbar, wenn sie trotz schriftlicher Belehrung über die Rechtsfolgen oder deren Kenntnis drei aufeinanderfolgenden Meldeaufforderungen des Jobcenters ohne Darlegung und Nachweis eines wichtigen Grundes nicht nachkommen. Der Leistungsanspruch entfällt mit Beginn des Kalendermonats, der auf die Feststellung des dritten versäumten Meldetermins im Sinne des Satzes 1 folgt; § 31b Absatz 4 gilt entsprechend. Die Nichterreichbarkeit nach Satz 1 gilt bis zum Ablauf des ursprünglichen Bewilligungszeitraums, es sei denn, die erwerbsfähige leistungsberechtigte Person meldet sich vorher persönlich bei dem zuständigen Jobcenter. Bei Vorliegen der übrigen Leistungsvoraussetzungen erhalten erwerbsfähige Leistungsberechtigte ab dem in Satz 2 genannten Zeitpunkt für einen Kalendermonat Grundsicherungsgeld mit Ausnahme von Leistungen zur Deckung des Regelbedarfs; § 31a Absatz 4 Satz 3 gilt entsprechend. Meldet sich die erwerbsfähige leistungsberechtigte Person innerhalb dieses Monats persönlich in dem zuständigen Jobcenter, gilt sie als durchgehend erreichbar; § 32 Absatz 3 bleibt unberührt.
 
 ### § 8 — Erwerbsfähigkeit
 
@@ -256,7 +324,7 @@ Die gemeinsamen Einrichtungen nach § 44b und die zugelassenen kommunalen Träge
 
 2. die Ausübung der Arbeit die künftige Ausübung der bisherigen überwiegenden Arbeit wesentlich erschweren würde, weil die bisherige Tätigkeit besondere körperliche Anforderungen stellt,
 
-3. die Ausübung der Arbeit die Erziehung ihres Kindes oder des Kindes ihrer Partnerin oder ihres Partners gefährden würde; die Erziehung eines Kindes, das das dritte Lebensjahr vollendet hat, ist in der Regel nicht gefährdet, soweit die Betreuung in einer Tageseinrichtung oder in Tagespflege im Sinne der Vorschriften des Achten Buches oder auf sonstige Weise sichergestellt ist; die zuständigen kommunalen Träger sollen darauf hinwirken, dass erwerbsfähigen Erziehenden vorrangig ein Platz zur Tagesbetreuung des Kindes angeboten wird,
+3. die Ausübung der Arbeit die Erziehung ihres Kindes oder des Kindes ihrer Partnerin oder ihres Partners gefährden würde; die Erziehung eines Kindes, das den 14. Lebensmonat vollendet hat, ist in der Regel nicht gefährdet, soweit die Betreuung in einer Tageseinrichtung oder in Tagespflege im Sinne der Vorschriften des Achten Buches oder auf sonstige Weise sichergestellt ist; die zuständigen kommunalen Träger sollen darauf hinwirken, dass erwerbsfähigen Erziehenden vorrangig ein Platz zur Tagesbetreuung des Kindes angeboten wird,
 
 4. die Ausübung der Arbeit mit der Pflege einer oder eines Angehörigen nicht vereinbar wäre und die Pflege nicht auf andere Weise sichergestellt werden kann,
 
@@ -272,9 +340,9 @@ Die gemeinsamen Einrichtungen nach § 44b und die zugelassenen kommunalen Träge
 
 4. die Arbeitsbedingungen ungünstiger sind als bei den bisherigen Beschäftigungen der erwerbsfähigen leistungsberechtigten Person,
 
-5. sie mit der Beendigung einer Erwerbstätigkeit verbunden ist, es sei denn, es liegen begründete Anhaltspunkte vor, dass durch die bisherige Tätigkeit künftig die Hilfebedürftigkeit beendet werden kann.
+5. sie mit der Beendigung einer Erwerbstätigkeit verbunden ist, es sei denn, es liegen begründete Anhaltspunkte vor, dass durch die bisherige Tätigkeit künftig die Hilfebedürftigkeit beendet werden kann; bei Leistungsberechtigten, die selbständig tätig sind, wird spätestens nach einem Jahr ununterbrochenen Leistungsbezuges geprüft, ob ein Verweis auf eine Beschäftigung zumutbar ist.
 
-(3) Die Absätze 1 und 2 gelten für die Teilnahme an Maßnahmen zur Eingliederung in Arbeit entsprechend.
+(3) Die Absätze 1 und 2 gelten für die Teilnahme an Maßnahmen zur Eingliederung in Arbeit sowie an einem Integrationskurs nach § 43 des Aufenthaltsgesetzes oder an einer Maßnahme der berufsbezogenen Deutschsprachförderung nach § 45a des Aufenthaltsgesetzes entsprechend.
 
 ### § 11 — Zu berücksichtigendes Einkommen
 
@@ -306,7 +374,11 @@ Die gemeinsamen Einrichtungen nach § 44b und die zugelassenen kommunalen Träge
 
 (3) Leistungen, die aufgrund öffentlich-rechtlicher Vorschriften zu einem ausdrücklich genannten Zweck erbracht werden, sind nur so weit als Einkommen zu berücksichtigen, als die Leistungen nach diesem Buch im Einzelfall demselben Zweck dienen. Abweichend von Satz 1 sind als Einkommen zu berücksichtigen
 
-1. die Leistungen nach § 39 des Achten Buches, die für den erzieherischen Einsatz erbracht werden, a)für das dritte Pflegekind zu 75 Prozent,b)für das vierte und jedes weitere Pflegekind vollständig, für das dritte Pflegekind zu 75 Prozent, für das vierte und jedes weitere Pflegekind vollständig,
+1. die Leistungen nach § 39 des Achten Buches, die für den erzieherischen Einsatz erbracht werden,
+
+a) für das dritte Pflegekind zu 75 Prozent,
+
+b) für das vierte und jedes weitere Pflegekind vollständig,
 
 2. die Leistungen nach § 23 des Achten Buches,
 
@@ -336,7 +408,13 @@ Die gemeinsamen Einrichtungen nach § 44b und die zugelassenen kommunalen Träge
 
 2. Pflichtbeiträge zur Sozialversicherung einschließlich der Beiträge zur Arbeitsförderung,
 
-3. Beiträge zu öffentlichen oder privaten Versicherungen oder ähnlichen Einrichtungen, soweit diese Beiträge gesetzlich vorgeschrieben oder nach Grund und Höhe angemessen sind; hierzu gehören Beiträge a)zur Vorsorge für den Fall der Krankheit und der Pflegebedürftigkeit für Personen, die in der gesetzlichen Krankenversicherung nicht versicherungspflichtig sind,b)zur Altersvorsorge von Personen, die von der Versicherungspflicht in der gesetzlichen Rentenversicherung befreit sind,soweit die Beiträge nicht nach § 26 bezuschusst werden, zur Vorsorge für den Fall der Krankheit und der Pflegebedürftigkeit für Personen, die in der gesetzlichen Krankenversicherung nicht versicherungspflichtig sind, zur Altersvorsorge von Personen, die von der Versicherungspflicht in der gesetzlichen Rentenversicherung befreit sind,
+3. Beiträge zu öffentlichen oder privaten Versicherungen oder ähnlichen Einrichtungen, soweit diese Beiträge gesetzlich vorgeschrieben oder nach Grund und Höhe angemessen sind; hierzu gehören Beiträge
+
+a) zur Vorsorge für den Fall der Krankheit und der Pflegebedürftigkeit für Personen, die in der gesetzlichen Krankenversicherung nicht versicherungspflichtig sind,
+
+b) zur Altersvorsorge von Personen, die von der Versicherungspflicht in der gesetzlichen Rentenversicherung befreit sind,
+
+soweit die Beiträge nicht nach § 26 bezuschusst werden,
 
 4. geförderte Altersvorsorgebeiträge nach § 82 des Einkommensteuergesetzes, soweit sie den Mindesteigenbeitrag nach § 86 des Einkommensteuergesetzes nicht überschreiten,
 
@@ -347,6 +425,8 @@ Die gemeinsamen Einrichtungen nach § 44b und die zugelassenen kommunalen Träge
 7. Aufwendungen zur Erfüllung gesetzlicher Unterhaltsverpflichtungen bis zu dem in einem Unterhaltstitel oder in einer notariell beurkundeten Unterhaltsvereinbarung festgelegten Betrag,
 
 8. bei erwerbsfähigen Leistungsberechtigten, deren Einkommen nach dem Vierten Abschnitt des Bundesausbildungsförderungsgesetzes oder nach § 67 oder § 126 des Dritten Buches bei der Berechnung der Leistungen der Ausbildungsförderung für mindestens ein Kind berücksichtigt wird, der nach den Vorschriften der Ausbildungsförderung berücksichtigte Betrag.
+
+Bei der Verteilung einer einmaligen Einnahme nach § 11 Absatz 3 sind die auf die einmalige Einnahme im Zuflussmonat entfallenden Beträge nach den Nummern 1, 2, 5 und 6 vorweg abzusetzen.
 
 (2) Bei erwerbsfähigen Leistungsberechtigten, die erwerbstätig sind, ist anstelle der Beträge nach Absatz 1 Satz 1 Nummer 3 bis 5 ein Betrag von insgesamt 100 Euro monatlich von dem Einkommen aus Erwerbstätigkeit abzusetzen. Beträgt das monatliche Einkommen aus Erwerbstätigkeit mehr als 400 Euro, gilt Satz 1 nicht, wenn die oder der erwerbsfähige Leistungsberechtigte nachweist, dass die Summe der Beträge nach Absatz 1 Satz 1 Nummer 3 bis 5 den Betrag von 100 Euro übersteigt.
 
@@ -362,6 +442,8 @@ Die gemeinsamen Einrichtungen nach § 44b und die zugelassenen kommunalen Träge
 
 4. als Schülerinnen und Schüler allgemein- oder berufsbildender Schulen außerhalb der in § 11a Absatz 7 genannten Zeiten erwerbstätig sind; dies gilt nach dem Besuch allgemeinbildender Schulen auch bis zum Ablauf des dritten auf das Ende der Schulausbildung folgenden Monats.
 
+Bei der Anwendung des Satzes 1 Nummer 3 gilt das Taschengeld nach § 2 Nummer 4 des Bundesfreiwilligendienstgesetzes und nach § 2 Absatz 1 Satz 1 Nummer 4 des Jugendfreiwilligendienstegesetzes als Einkommen aus Erwerbstätigkeit. Bei Leistungsberechtigten, die das 25. Lebensjahr vollendet haben, tritt in den Fällen des Satzes 1 Nummer 3 an die Stelle des Betrages nach § 8 Absatz 1a des Vierten Buches der Betrag von 250 Euro monatlich. Sofern die unter Satz 1 Nummer 1 bis 4 genannten Personen die in § 11a Absatz 3 Satz 2 Nummer 3 bis 5 genannten Leistungen, Ausbildungsgeld nach dem Dritten Buch oder einen Unterhaltsbeitrag nach § 10 Absatz 2 des Aufstiegsfortbildungsförderungsgesetzes erhalten, ist von diesen Leistungen für die Absetzbeträge nach Absatz 1 Satz 1 Nummer 3 bis 5 ein Betrag in Höhe von mindestens 100 Euro abzusetzen, wenn die Absetzung nicht bereits nach Satz 1 oder nach Absatz 2 Satz 1 erfolgt ist. Satz 4 gilt auch für Leistungsberechtigte, die das 25. Lebensjahr vollendet haben.
+
 (3) Bei erwerbsfähigen Leistungsberechtigten, die erwerbstätig sind, ist von dem monatlichen Einkommen aus Erwerbstätigkeit ein weiterer Betrag abzusetzen. Dieser beläuft sich
 
 1. für den Teil des monatlichen Erwerbseinkommens, der 100 Euro übersteigt und nicht mehr als 520 Euro beträgt, auf 20 Prozent,
@@ -370,11 +452,13 @@ Die gemeinsamen Einrichtungen nach § 44b und die zugelassenen kommunalen Träge
 
 3. für den Teil des monatlichen Erwerbseinkommens, der 1 000 Euro übersteigt und nicht mehr als 1 200 Euro beträgt, auf 10 Prozent.
 
+Anstelle des Betrages von 1 200 Euro tritt für erwerbsfähige Leistungsberechtigte, die entweder mit mindestens einem minderjährigen Kind in Bedarfsgemeinschaft leben oder die mindestens ein minderjähriges Kind haben, ein Betrag von 1 500 Euro. In den Fällen des Absatzes 2b ist Satz 2 Nummer 1 nicht anzuwenden.
+
 ### § 12 — Zu berücksichtigendes Vermögen
 
 (1) Alle verwertbaren Vermögensgegenstände sind vorbehaltlich des Satzes 2 als Vermögen zu berücksichtigen. Nicht zu berücksichtigen sind
 
-1. angemessener Hausrat; für die Beurteilung der Angemessenheit sind die Lebensumstände während des Bezugs von Bürgergeld maßgebend,
+1. angemessener Hausrat; für die Beurteilung der Angemessenheit sind die Lebensumstände während des Bezugs von Grundsicherungsgeld maßgebend,
 
 2. ein angemessenes Kraftfahrzeug für jede in der Bedarfsgemeinschaft lebende erwerbsfähige Person; die Angemessenheit wird vermutet, wenn die Antragstellerin oder der Antragsteller dies im Antrag erklärt,
 
@@ -388,15 +472,20 @@ Die gemeinsamen Einrichtungen nach § 44b und die zugelassenen kommunalen Träge
 
 7. Sachen und Rechte, soweit ihre Verwertung für die betroffene Person eine besondere Härte bedeuten würde.
 
-(2) Von dem zu berücksichtigenden Vermögen ist für jede Person in der Bedarfsgemeinschaft ein Betrag in Höhe von 15 000 Euro abzusetzen. Übersteigt das Vermögen einer Person in der Bedarfsgemeinschaft den Betrag nach Satz 1, sind nicht ausgeschöpfte Freibeträge der anderen Personen in der Bedarfsgemeinschaft auf diese Person zu übertragen.
+Abweichend von Satz 2 Nummer 5 wird ein selbstgenutztes Hausgrundstück oder eine selbstgenutzte Eigentumswohnung während der Karenzzeit nach § 22 Absatz 1 Satz 2 nicht als Vermögen berücksichtigt.
 
-(3) Für die Berücksichtigung von Vermögen gilt eine Karenzzeit von einem Jahr ab Beginn des Monats, für den erstmals Leistungen nach diesem Buch bezogen werden. Innerhalb dieser Karenzzeit wird Vermögen nur berücksichtigt, wenn es erheblich ist. Wird der Leistungsbezug in der Karenzzeit für mindestens einen Monat unterbrochen, verlängert sich die Karenzzeit um volle Monate ohne Leistungsbezug. Eine neue Karenzzeit beginnt, wenn zuvor mindestens drei Jahre keine Leistungen nach diesem oder dem Zwölften Buch bezogen worden sind.
+(2) Von dem zu berücksichtigenden Vermögen ist für jede Person der Bedarfsgemeinschaft ein Betrag abhängig vom Lebensalter abzusetzen:
 
-(4) Vermögen ist im Sinne von Absatz 3 Satz 2 erheblich, wenn es in der Summe 40 000 Euro für die leistungsberechtigte Person sowie 15 000 Euro für jede weitere mit dieser in Bedarfsgemeinschaft lebende Person übersteigt; Absatz 2 Satz 2 gilt entsprechend. Bei der Berechnung des erheblichen Vermögens ist ein selbst genutztes Hausgrundstück oder eine selbst genutzte Eigentumswohnung abweichend von Absatz 1 Satz 2 Nummer 5 nicht zu berücksichtigen. Es wird vermutet, dass kein erhebliches Vermögen vorhanden ist, wenn die Antragstellerin oder der Antragsteller dies im Antrag erklärt. Liegt erhebliches Vermögen vor, sind während der Karenzzeit Beträge nach Satz 1 an Stelle der Freibeträge nach Absatz 2 abzusetzen. Der Erklärung ist eine Selbstauskunft beizufügen; Nachweise zum vorhandenen Vermögen sind nur auf Aufforderung des Jobcenters vorzulegen.
+| Alter | Freibetrag in Euro |
+| --- | --- |
+| bis zur Vollendung des 30. Lebensjahres | 5 000 |
+| ab dem 31. Lebensjahr | 10 000 |
+| ab dem 41. Lebensjahr | 12 500 |
+| ab dem 51. Lebensjahr | 20 000 |
 
-(5) Das Vermögen ist mit seinem Verkehrswert zu berücksichtigen. Für die Bewertung ist der Zeitpunkt maßgebend, in dem der Antrag auf Bewilligung oder erneute Bewilligung der Leistungen der Grundsicherung für Arbeitsuchende gestellt wird, bei späterem Erwerb von Vermögen der Zeitpunkt des Erwerbs.
+Der erhöhte Freibetrag gilt ab Beginn des Monats, in dem die jeweilige Altersgrenze des Satzes 1 erreicht wird. Übersteigt das Vermögen einer Person in der Bedarfsgemeinschaft den Betrag nach Satz 1, sind nicht ausgeschöpfte Freibeträge der anderen Personen in der Bedarfsgemeinschaft auf diese Person zu übertragen.
 
-(6) Ist Bürgergeld unter Berücksichtigung des Einkommens nur für einen Monat zu erbringen, gilt keine Karenzzeit. Es wird vermutet, dass kein zu berücksichtigendes Vermögen vorhanden ist, wenn die Antragstellerin oder der Antragsteller dies im Antrag erklärt. Absatz 4 Satz 5 gilt entsprechend.
+(3) Das Vermögen ist mit seinem Verkehrswert zu berücksichtigen. Für die Bewertung ist der Zeitpunkt maßgebend, in dem der Antrag auf Bewilligung oder erneute Bewilligung der Leistungen der Grundsicherung für Arbeitsuchende gestellt wird, bei späterem Erwerb von Vermögen der Zeitpunkt des Erwerbs.
 
 ### § 12a — Vorrangige Leistungen
 
@@ -405,6 +494,8 @@ Leistungsberechtigte sind verpflichtet, Sozialleistungen anderer Träger in Ansp
 1. bis zur Vollendung des 63. Lebensjahres eine Rente wegen Alters vorzeitig in Anspruch zu nehmen oder
 
 2. Wohngeld nach dem Wohngeldgesetz oder Kinderzuschlag nach dem Bundeskindergeldgesetz in Anspruch zu nehmen, wenn dadurch nicht die Hilfebedürftigkeit aller Mitglieder der Bedarfsgemeinschaft für einen zusammenhängenden Zeitraum von mindestens drei Monaten beseitigt würde.
+
+Für die Zeit vom 1. Januar 2023 bis zum Ablauf des 31. Dezember 2026 findet Satz 2 Nummer 1 mit der Maßgabe Anwendung, dass Leistungsberechtigte nicht verpflichtet sind, eine Rente wegen Alters vorzeitig in Anspruch zu nehmen.
 
 ### § 13 — Verordnungsermächtigung
 
@@ -428,7 +519,7 @@ Leistungsberechtigte sind verpflichtet, Sozialleistungen anderer Träger in Ansp
 
 (1) Die Träger der Leistungen nach diesem Buch unterstützen erwerbsfähige Leistungsberechtigte umfassend und nachhaltig mit dem Ziel der Eingliederung in Arbeit und Überwindung der Hilfebedürftigkeit. Dies gilt sowohl für arbeitslose als auch für nicht arbeitslose erwerbsfähige Leistungsberechtigte.
 
-(2) Leistungsberechtigte Personen erhalten Beratung. Im Rahmen der Beratung wird gemeinsam eine individuelle Strategie zur Erreichung der in Absatz 1 genannten Ziele erarbeitet und deren schrittweise Umsetzung begleitet. Aufgabe der Beratung ist darüber hinaus die Erteilung von Auskunft und Rat, insbesondere zur Berechnung der Leistungen zur Sicherung des Lebensunterhalts, zum Eingliederungsprozess und zu den Mitwirkungspflichten und Selbsthilfeobliegenheiten sowie dem Schlichtungsverfahren, zu den Leistungen der Eingliederung nach diesem Abschnitt sowie zur Möglichkeit der Inanspruchnahme von Leistungen anderer Träger. Art und Umfang der Beratung richten sich nach dem Beratungsbedarf der leistungsberechtigten Person. Beratungsleistungen, die Leistungsberechtigte nach den §§ 29 bis 33 des Dritten Buches von den für die Arbeitsförderung zuständigen Dienststellen der Bundesagentur für Arbeit erhalten, sollen dabei Berücksichtigung finden. Hierbei arbeiten die Träger der Leistungen nach diesem Buch mit den in Satz 4 genannten Dienststellen eng zusammen.
+(2) Leistungsberechtigte Personen erhalten Beratung. Im Rahmen der Beratung wird gemeinsam eine individuelle Strategie zur Erreichung der in Absatz 1 genannten Ziele erarbeitet und deren schrittweise Umsetzung begleitet. Aufgabe der Beratung ist darüber hinaus die Erteilung von Auskunft und Rat, insbesondere zur Berechnung der Leistungen zur Sicherung des Lebensunterhalts, zum Eingliederungsprozess und zu den Mitwirkungspflichten und Selbsthilfeobliegenheiten, zu den Leistungen der Eingliederung nach diesem Abschnitt sowie zur Möglichkeit der Inanspruchnahme von Leistungen anderer Träger. Zum Erhalt oder zur Verbesserung der Erwerbsfähigkeit wird bei Bedarf frühzeitig insbesondere auch bei der Inanspruchnahme von Präventions- und Gesundheitsleistungen anderer Träger unterstützt und auf Leistungen im Sinne von § 5 des Neunten Buches verwiesen. Art und Umfang der Beratung richten sich nach dem Beratungsbedarf der leistungsberechtigten Person. Beratungsleistungen, die Leistungsberechtigte nach den §§ 29 bis 33 des Dritten Buches von den für die Arbeitsförderung zuständigen Dienststellen der Bundesagentur für Arbeit erhalten, sollen dabei Berücksichtigung finden. Hierbei arbeiten die Träger der Leistungen nach diesem Buch mit den in Satz 6 genannten Dienststellen eng zusammen.
 
 (3) Die Agentur für Arbeit soll eine persönliche Ansprechpartnerin oder einen persönlichen Ansprechpartner für jede erwerbsfähige leistungsberechtigte Person und die mit dieser in einer Bedarfsgemeinschaft lebenden Personen benennen. Die Beratung kann aufsuchend und sozialraumorientiert erfolgen.
 
@@ -438,37 +529,47 @@ Leistungsberechtigte sind verpflichtet, Sozialleistungen anderer Träger in Ansp
 
 (1) Die Agentur für Arbeit soll unverzüglich zusammen mit jeder erwerbsfähigen leistungsberechtigten Person die für die Eingliederung in Ausbildung oder Arbeit erforderlichen persönlichen Merkmale, die beruflichen Fähigkeiten und die Eignung feststellen; diese Feststellungen erstrecken sich auch auf die individuellen Stärken sowie darauf, ob und durch welche Umstände die berufliche Eingliederung voraussichtlich erschwert sein wird (Potenzialanalyse). Tatsachen, über die die Agentur für Arbeit nach § 9a Satz 2 Nummer 2 des Dritten Buches unterrichtet wird, müssen nicht erneut festgestellt werden, es sei denn, es liegen Anhaltspunkte dafür vor, dass sich Umstände, die für die Eingliederung maßgebend sind, verändert haben.
 
-(2) Die Agentur für Arbeit soll im Einvernehmen mit dem kommunalen Träger unverzüglich nach der Potenzialanalyse mit jeder erwerbsfähigen leistungsberechtigten Person unter Berücksichtigung der Feststellungen nach Absatz 1 gemeinsam einen Plan zur Verbesserung der Teilhabe (Kooperationsplan) erstellen. In diesem werden das Eingliederungsziel und die wesentlichen Schritte zur Eingliederung festgehalten, insbesondere soll festgelegt werden,
+(2) Die Agentur für Arbeit soll im Einvernehmen mit dem kommunalen Träger unverzüglich nach der Potenzialanalyse mit jeder erwerbsfähigen leistungsberechtigten Person unter Berücksichtigung der Feststellungen nach Absatz 1 gemeinsam einen Kooperationsplan erstellen. Der Kooperationsplan enthält unter Berücksichtigung der §§ 3 und 3a ein persönliches Angebot der Beratung, Unterstützung oder Vermittlung. Er hält das Eingliederungsziel und die wesentlichen Schritte zur Eingliederung fest. Insbesondere soll im Kooperationsplan festgelegt werden,
 
-1. welche Leistungen zur Eingliederung in Ausbildung oder Arbeit nach diesem Abschnitt in Betracht kommen,
+1. in welche Ausbildungen, Tätigkeiten oder Tätigkeitsbereiche die erwerbsfähige leistungsberechtigte Person vermittelt werden soll,
 
-2. welche für eine erfolgreiche Überwindung von Hilfebedürftigkeit, vor allem durch Eingliederung in Ausbildung oder Arbeit, erforderlichen Eigenbemühungen erwerbsfähige Leistungsberechtigte mindestens unternehmen und nachweisen,
+2. welche für eine erfolgreiche Überwindung der Hilfebedürftigkeit, vor allem durch Eingliederung in Ausbildung oder Arbeit, erforderlichen Eigenbemühungen die erwerbsfähige leistungsberechtigte Person mindestens zu unternehmen und nachzuweisen hat,
 
-3. eine vorgesehene Teilnahme an einem Integrationskurs nach § 43 des Aufenthaltsgesetzes oder an einer Maßnahme der berufsbezogenen Deutschsprachförderung nach § 45a des Aufenthaltsgesetzes,
+3. welche Leistungen zur Eingliederung in Ausbildung oder Arbeit nach diesem Abschnitt für die erwerbsfähige leistungsberechtigte Person in Betracht kommen,
 
-4. wie Leistungen anderer Leistungsträger in den Eingliederungsprozess einbezogen werden,
+4. dass eine Teilnahme der erwerbsfähigen leistungsberechtigten Person an einem Integrationskurs nach § 43 des Aufenthaltsgesetzes oder an einer Maßnahme der berufsbezogenen Deutschsprachförderung nach § 45a des Aufenthaltsgesetzes vorgesehen ist,
 
-5. in welche Ausbildung, Tätigkeiten oder Tätigkeitsbereiche die erwerbsfähige leistungsberechtigte Person vermittelt werden soll und
+5. ob und wie Leistungen anderer Leistungsträger in den Eingliederungsprozess einbezogen werden und
 
-6. ob ein möglicher Bedarf für Leistungen zur beruflichen oder medizinischen Rehabilitation mit dem Ziel einer entsprechenden Antragstellung in Betracht kommt.
+6. dass im Falle eines Bedarfs an Leistungen gemäß § 5 des Neunten Buches auf eine entsprechende Antragstellung hingewirkt wird.
+
+Die besonderen Bedürfnisse von Menschen mit Behinderungen und schwerbehinderten Menschen sollen angemessen berücksichtigt werden. Im Kooperationsplan kann auch festgehalten werden,
+
+1. welche Maßnahmen und Leistungen der aktiven Arbeitsförderung im Hinblick auf mögliche gesundheitliche Beeinträchtigungen, die einer Integration in den Arbeitsmarkt entgegenstehen, in Betracht kommen und welche anderen Leistungsträger im Hinblick auf diese Beeinträchtigungen voraussichtlich zu beteiligen sind und
+
+2. welche Leistungen nach diesem Abschnitt für Personen in Betracht kommen, die mit der oder dem erwerbsfähigen Leistungsberechtigten in einer Bedarfsgemeinschaft leben, um Hemmnisse der erwerbsfähigen leistungsberechtigten Person zu beseitigen oder zu verringern; diese Personen sind hierbei zu beteiligen.
 
 (3) Die erwerbsfähige leistungsberechtigte Person erhält den Kooperationsplan in Textform. Der Kooperationsplan soll spätestens nach Ablauf von jeweils sechs Monaten gemeinsam aktualisiert und fortgeschrieben werden.
 
-(4) Die erste Einladung zum Gespräch zur Erstellung der Potenzialanalyse und des Kooperationsplans erfolgt ohne Belehrung über die Rechtsfolgen bei Nichtteilnahme.
+(4) Das erste Gespräch zur Erstellung der Potenzialanalyse und des Kooperationsplans findet persönlich im Jobcenter statt. Hiervon kann nur in begründeten Ausnahmefällen abgewichen werden.
 
-(5) Die Agentur für Arbeit überprüft regelmäßig, ob die erwerbsfähige leistungsberechtigte Person die im Kooperationsplan festgehaltenen Absprachen einhält. Aufforderungen hierzu erfolgen grundsätzlich mit Rechtsfolgenbelehrung, insbesondere bei Maßnahmen gemäß §§ 16, 16d ist eine Rechtsfolgenbelehrung vorzusehen.
+### § 15a — Verpflichtung
 
-(6) Wenn ein Kooperationsplan nicht zustande kommt oder nicht fortgeschrieben werden kann, erfolgen Aufforderungen zu erforderlichen Mitwirkungshandlungen mit Rechtsfolgenbelehrung.
+(1) Wird eine Einladung zu einem Gespräch durch die erwerbsfähige leistungsberechtigte Person ohne wichtigen Grund nicht wahrgenommen, kann die Agentur für Arbeit diese Person durch schriftlichen Verwaltungsakt zu Folgendem verpflichten:
 
-### § 15a — Schlichtungsverfahren
+1. zur Vornahme von erforderlichen Eigenbemühungen,
 
-(1) Ist die Erstellung oder die Fortschreibung eines Kooperationsplans aufgrund von Meinungsverschiedenheiten zwischen Agentur für Arbeit oder kommunalem Träger und leistungsberechtigter Person nicht möglich, so soll auf Verlangen einer oder beider Seiten ein Schlichtungsverfahren eingeleitet werden. Die Agentur für Arbeit schafft im Einvernehmen mit dem kommunalen Träger die Voraussetzungen für einen Schlichtungsmechanismus unter Hinzuziehung einer bisher unbeteiligten und insofern nicht weisungsgebundenen Person innerhalb oder außerhalb der Dienststelle. Das nähere Verfahren entsprechend § 44c Absatz 2 Satz 2 Nummer 2 legt die Trägerversammlung fest.
+2. zur Aufnahme oder Fortführung einer zumutbaren Arbeit, Ausbildung oder eines nach § 16e geförderten Arbeitsverhältnisses,
 
-(2) In dem Schlichtungsverfahren soll ein gemeinsamer Lösungsvorschlag entwickelt werden. Diesen gemeinsamen Lösungsvorschlag haben die Agentur für Arbeit und der kommunale Träger zu berücksichtigen.
+3. zur Teilnahme an einer Maßnahme zur Eingliederung in Arbeit, an einem Integrationskurs nach § 43 des Aufenthaltsgesetzes oder an einer Maßnahme der berufsbezogenen Deutschsprachförderung nach § 45a des Aufenthaltsgesetzes.
 
-(3) Während des Schlichtungsverfahrens führt die Verletzung von Pflichten nach § 31 nicht zu Leistungsverminderungen nach § 31a.
+Liegt ein Kooperationsplan vor, ist dieser bei dem Erlass des Verwaltungsaktes nach Satz 1 zu berücksichtigen.
 
-(4) Das Schlichtungsverfahren endet durch eine Einigung oder spätestens mit Ablauf von vier Wochen ab Beginn.
+(2) Erbringt die erwerbsfähige leistungsberechtigte Person die aus dem Kooperationsplan folgenden Schritte zur Eingliederung in Arbeit nicht, verpflichtet die Agentur für Arbeit sie durch schriftlichen Verwaltungsakt zur Vornahme der erforderlichen Mitwirkungshandlungen.
+
+(3) Wenn ein Kooperationsplan nicht zustande kommt oder nicht fortgeschrieben werden kann, verpflichtet die Agentur für Arbeit die erwerbsfähige leistungsberechtigte Person durch schriftlichen Verwaltungsakt zur Vornahme der erforderlichen Mitwirkungshandlungen.
+
+(4) In der Verpflichtung nach Absatz 1 Satz 1 Nummer 1 hat die Agentur für Arbeit zu bestimmen, welche konkreten Eigenbemühungen die erwerbsfähige leistungsberechtigte Person in welcher Häufigkeit zu erbringen hat und in welcher Form und Frist diese nachzuweisen sind. Die nach Satz 1 bestimmte Häufigkeit und Frist müssen angemessen sein.
 
 ### § 16 — Leistungen zur Eingliederung
 
@@ -484,7 +585,9 @@ Leistungsberechtigte sind verpflichtet, Sozialleistungen anderer Träger in Ansp
 
 5. Leistungen zur Aufnahme einer sozialversicherungspflichtigen Beschäftigung nach dem Ersten Unterabschnitt des Fünften Abschnitts.
 
-(2) Soweit dieses Buch nichts Abweichendes regelt, gelten für die Leistungen nach Absatz 1 die Regelungen des Dritten Buches mit Ausnahme der Verordnungsermächtigung nach § 47 des Dritten Buches sowie der Anordnungsermächtigungen für die Bundesagentur und mit der Maßgabe, dass an die Stelle des Arbeitslosengeldes das Bürgergeld nach § 19 Absatz 1 Satz 1 tritt. § 44 Absatz 3 Satz 3 des Dritten Buches gilt mit der Maßgabe, dass die Förderung aus dem Vermittlungsbudget auch die anderen Leistungen nach dem Zweiten Buch nicht aufstocken, ersetzen oder umgehen darf.
+§ 1 Absatz 2 Nummer 4 sowie die §§ 36 und 76 des Dritten Buches sind entsprechend anzuwenden.
+
+(2) Soweit dieses Buch nichts Abweichendes regelt, gelten für die Leistungen nach Absatz 1 die Regelungen des Dritten Buches mit Ausnahme der Verordnungsermächtigung nach § 47 des Dritten Buches sowie der Anordnungsermächtigungen für die Bundesagentur und mit der Maßgabe, dass an die Stelle des Arbeitslosengeldes das Grundsicherungsgeld nach § 19 Absatz 1 Satz 1 tritt. § 44 Absatz 3 Satz 3 des Dritten Buches gilt mit der Maßgabe, dass die Förderung aus dem Vermittlungsbudget auch die anderen Leistungen nach dem Zweiten Buch nicht aufstocken, ersetzen oder umgehen darf.
 
 (3) Abweichend von § 44 Absatz 1 Satz 1 des Dritten Buches können Leistungen auch für die Anbahnung und Aufnahme einer schulischen Berufsausbildung erbracht werden.
 
@@ -532,15 +635,23 @@ Zur Verwirklichung einer ganzheitlichen und umfassenden Betreuung und Unterstüt
 
 (6) Erwerbsfähige Leistungsberechtigte dürfen innerhalb eines Zeitraums von fünf Jahren nicht länger als insgesamt 24 Monate in Arbeitsgelegenheiten zugewiesen werden. Der Zeitraum beginnt mit Eintritt in die erste Arbeitsgelegenheit. Abweichend von Satz 1 können erwerbsfähige Leistungsberechtigte nach Ablauf der 24 Monate bis zu zwölf weitere Monate in Arbeitsgelegenheiten zugewiesen werden, wenn die Voraussetzungen der Absätze 1 und 5 weiterhin vorliegen.
 
-(7) Den erwerbsfähigen Leistungsberechtigten ist während einer Arbeitsgelegenheit zuzüglich zum Bürgergeld nach § 19 Absatz 1 Satz 1 von der Agentur für Arbeit eine angemessene Entschädigung für Mehraufwendungen zu zahlen. Die Arbeiten begründen kein Arbeitsverhältnis im Sinne des Arbeitsrechts und auch kein Beschäftigungsverhältnis im Sinne des Vierten Buches; die Vorschriften über den Arbeitsschutz und das Bundesurlaubsgesetz mit Ausnahme der Regelungen über das Urlaubsentgelt sind entsprechend anzuwenden. Für Schäden bei der Ausübung ihrer Tätigkeit haften die erwerbsfähigen Leistungsberechtigten wie Arbeitnehmerinnen und Arbeitnehmer.
+(7) Den erwerbsfähigen Leistungsberechtigten ist während einer Arbeitsgelegenheit zuzüglich zum Grundsicherungsgeld nach § 19 Absatz 1 Satz 1 von der Agentur für Arbeit eine angemessene Entschädigung für Mehraufwendungen zu zahlen. Die Arbeiten begründen kein Arbeitsverhältnis im Sinne des Arbeitsrechts und auch kein Beschäftigungsverhältnis im Sinne des Vierten Buches; die Vorschriften über den Arbeitsschutz und das Bundesurlaubsgesetz mit Ausnahme der Regelungen über das Urlaubsentgelt sind entsprechend anzuwenden. Für Schäden bei der Ausübung ihrer Tätigkeit haften die erwerbsfähigen Leistungsberechtigten wie Arbeitnehmerinnen und Arbeitnehmer.
 
 (8) Auf Antrag werden die unmittelbar im Zusammenhang mit der Verrichtung von Arbeiten nach Absatz 1 erforderlichen Kosten erstattet. Hierzu können auch Personalkosten gehören, die entstehen, wenn eine besondere Anleitung, eine tätigkeitsbezogene Unterweisung oder eine sozialpädagogische Betreuung notwendig ist.
 
-### § 16e — Eingliederung von Langzeitarbeitslosen
+### § 16e — Eingliederung von Langzeitleistungsbeziehenden
 
-(1) Arbeitgeber können für die nicht nur geringfügige Beschäftigung von erwerbsfähigen Leistungsberechtigten, die trotz vermittlerischer Unterstützung nach § 16 Absatz 1 Satz 1 unter Einbeziehung der übrigen Eingliederungsleistungen nach diesem Buch seit mindestens zwei Jahren arbeitslos sind, durch Zuschüsse zum Arbeitsentgelt gefördert werden, wenn sie mit einer erwerbsfähigen leistungsberechtigten Person ein Arbeitsverhältnis für die Dauer von mindestens zwei Jahren begründen. Für die Berechnung der Dauer der Arbeitslosigkeit nach Satz 1 findet § 18 des Dritten Buches entsprechende Anwendung.
+(1) Arbeitgeber können für die nicht nur geringfügige Beschäftigung einer erwerbsfähigen leistungsberechtigten Person einen Zuschuss zum Arbeitsentgelt dieser Person erhalten, wenn
 
-(2) Der Zuschuss nach Absatz 1 wird in den ersten beiden Jahren des Bestehens des Arbeitsverhältnisses geleistet. Er beträgt im ersten Jahr des Arbeitsverhältnisses 75 Prozent des zu berücksichtigenden Arbeitsentgelts und im zweiten Jahr des Arbeitsverhältnisses 50 Prozent des zu berücksichtigenden Arbeitsentgelts. Für das zu berücksichtigende Arbeitsentgelt findet § 91 Absatz 1 des Dritten Buches mit der Maßgabe entsprechende Anwendung, dass nur der pauschalierte Anteil des Arbeitgebers am Gesamtsozialversicherungsbeitrag abzüglich des Beitrags zur Arbeitsförderung zu berücksichtigen ist. § 22 Absatz 4 Satz 1 des Mindestlohngesetzes gilt nicht für Arbeitsverhältnisse, für die der Arbeitgeber einen Zuschuss nach Absatz 1 erhält.
+1. es sich um ein Arbeitsverhältnis handelt, das für die Dauer von mindestens zwei Jahren begründet wird, und
+
+2. die erwerbsfähige leistungsberechtigte Person innerhalb der letzten 24 Monate trotz vermittlerischer Unterstützung nach § 16 Absatz 1 Satz 1 unter Einbeziehung der übrigen Eingliederungsleistungen
+
+a) für insgesamt mindestens 21 Monate Leistungen zur Sicherung des Lebensunterhalts nach diesem Buch erhalten hat und
+
+b) nicht oder nur kurzzeitig sozialversicherungspflichtig oder geringfügig beschäftigt oder selbständig tätig war.
+
+(2) Der Zuschuss nach Absatz 1 wird in den ersten beiden Jahren des Bestehens des Arbeitsverhältnisses geleistet. Er beträgt im ersten Jahr des Arbeitsverhältnisses 75 Prozent des zu berücksichtigenden Arbeitsentgelts und im zweiten Jahr des Arbeitsverhältnisses 50 Prozent des zu berücksichtigenden Arbeitsentgelts. Für das zu berücksichtigende Arbeitsentgelt ist § 91 Absatz 1 des Dritten Buches entsprechend anzuwenden. § 22 Absatz 4 Satz 1 des Mindestlohngesetzes gilt nicht für Arbeitsverhältnisse, für die der Arbeitgeber einen Zuschuss nach Absatz 1 erhält.
 
 (3) § 92 Absatz 1 des Dritten Buches findet entsprechende Anwendung. § 92 Absatz 2 Satz 1 erste Alternative, Satz 2 und 3 des Dritten Buches ist mit der Maßgabe entsprechend anzuwenden, dass abweichend von § 92 Absatz 2 Satz 3 zweiter Halbsatz des Dritten Buches der für die letzten sechs Monate bewilligte Förderbetrag zurückzuzahlen ist.
 
@@ -548,13 +659,17 @@ Zur Verwirklichung einer ganzheitlichen und umfassenden Betreuung und Unterstüt
 
 ### § 16f — Freie Förderung
 
-(1) Die Agentur für Arbeit kann die Möglichkeiten der gesetzlich geregelten Eingliederungsleistungen durch freie Leistungen zur Eingliederung in Arbeit erweitern. Die freien Leistungen müssen den Zielen und Grundsätzen dieses Buches entsprechen.
+(1) Die Agentur für Arbeit kann bis zu 10 Prozent der nach § 46 Absatz 2 auf sie entfallenden Eingliederungsmittel für Leistungen zur Eingliederung in Arbeit einsetzen und die Möglichkeiten der gesetzlich geregelten Eingliederungsleistungen durch freie Leistungen zur Eingliederung in Arbeit erweitern. Die freien Leistungen müssen den Zielen und Grundsätzen dieses Buches entsprechen.
 
-(2) Die Ziele der Leistungen sind vor Förderbeginn zu beschreiben. Eine Kombination oder Modularisierung von Inhalten ist zulässig. Die Leistungen der Freien Förderung dürfen gesetzliche Leistungen nicht umgehen oder aufstocken. Ausgenommen hiervon sind Leistungen für
+(2) Die Ziele der Leistungen sind vor Förderbeginn zu beschreiben. Eine Kombination oder Modularisierung von Inhalten ist zulässig. Freie Leistungen sind insbesondere vorgesehen für
 
-1. Langzeitarbeitslose und
+1. Langzeitarbeitslose,
 
-2. erwerbsfähige Leistungsberechtigte, die das 25. Lebensjahr noch nicht vollendet haben und deren berufliche Eingliederung auf Grund von schwerwiegenden Vermittlungshemmnissen besonders erschwert ist,
+2. erwerbsfähige Leistungsberechtigte, die das 25. Lebensjahr noch nicht vollendet haben und deren berufliche Eingliederung auf Grund von schwerwiegenden Vermittlungshemmnissen besonders erschwert sind und
+
+3. erwerbsfähige Leistungsberechtigte, bei denen im Beratungsgespräch Bedarfe an gesundheitsfördernden Maßnahmen oder Rehabilitationsbedarfe festgestellt wurden,
+
+bei denen in angemessener Zeit von in der Regel sechs Monaten nicht mit Aussicht auf Erfolg auf einzelne Gesetzesgrundlagen dieses Buches oder des Dritten Buches zurückgegriffen werden kann. Bei Leistungen an Arbeitgeber ist darauf zu achten, Wettbewerbsverfälschungen zu vermeiden. Projektförderungen im Sinne von Zuwendungen sind nach Maßgabe der §§ 23 und 44 der Bundeshaushaltsordnung zulässig. Bei längerfristig angelegten Förderungen ist der Erfolg regelmäßig zu überprüfen und zu dokumentieren.
 
 ### § 16g — Förderung bei Wegfall der Hilfebedürftigkeit
 
@@ -566,11 +681,7 @@ Zur Verwirklichung einer ganzheitlichen und umfassenden Betreuung und Unterstüt
 
 ### § 16h — Förderung schwer zu erreichender junger Menschen
 
-(1) Für Leistungsberechtigte, die das 25. Lebensjahr noch nicht vollendet haben, kann die Agentur für Arbeit Leistungen erbringen mit dem Ziel, die aufgrund der individuellen Situation der Leistungsberechtigten bestehenden Schwierigkeiten zu überwinden,
-
-1. eine schulische, ausbildungsbezogene oder berufliche Qualifikation abzuschließen oder anders ins Arbeitsleben einzumünden und
-
-2. Sozialleistungen zu beantragen oder anzunehmen.
+(1) Für Leistungsberechtigte, die das 25. Lebensjahr noch nicht vollendet haben, kann die Agentur für Arbeit Leistungen mit dem Ziel erbringen, die individuellen Schwierigkeiten der Leistungsberechtigten, eine schulische, ausbildungsbezogene oder berufliche Qualifikation abzuschließen oder anders ins Arbeitsleben einzumünden, zu überwinden. Die Förderung umfasst zusätzliche Betreuungs- und Unterstützungsleistungen mit dem Ziel, dass Sozialleistungen in Anspruch genommen werden, erforderliche therapeutische Behandlungen eingeleitet werden und an Regelangebote dieses Buches zur Aktivierung und Stabilisierung und eine frühzeitige intensive berufsorientierte Förderung herangeführt wird.
 
 (2) Leistungen nach Absatz 1 können erbracht werden, wenn die Voraussetzungen der Leistungsberechtigung mit hinreichender Wahrscheinlichkeit vorliegen oder zu erwarten sind oder eine Leistungsberechtigung dem Grunde nach besteht. Einer Leistung nach Absatz 1 steht eine fehlende Antragstellung der leistungsberechtigten Person nicht entgegen.
 
@@ -594,6 +705,8 @@ Zur Verwirklichung einer ganzheitlichen und umfassenden Betreuung und Unterstüt
 
 4. im fünften Jahr des Arbeitsverhältnisses 70 Prozent
 
+der Höhe des Mindestlohns nach § 1 Absatz 2 Satz 1 des Mindestlohngesetzes in Verbindung mit der auf der Grundlage des § 11 Absatz 1 Satz 1 des Mindestlohngesetzes jeweils erlassenen Verordnung zuzüglich des auf dieser Basis berechneten pauschalierten Anteils des Arbeitgebers am Gesamtsozialversicherungsbeitrag abzüglich des Beitrags zur Arbeitsförderung. Ist der Arbeitgeber durch oder aufgrund eines Tarifvertrages oder nach kirchlichen Arbeitsrechtsregelungen zur Zahlung eines höheren Arbeitsentgelts verpflichtet, bemisst sich der Zuschuss nach Satz 1 auf Grundlage des zu zahlenden Arbeitsentgelts. § 91 Absatz 1 des Dritten Buches findet mit der Maßgabe entsprechende Anwendung, dass nur der pauschalierte Anteil des Arbeitgebers am Gesamtsozialversicherungsbeitrag abzüglich des Beitrags zur Arbeitsförderung zu berücksichtigen ist. Der Zuschuss bemisst sich nach der im Arbeitsvertrag vereinbarten Arbeitszeit. § 22 Absatz 4 Satz 1 des Mindestlohngesetzes gilt nicht für Arbeitsverhältnisse, für die der Arbeitgeber einen Zuschuss nach Absatz 1 erhält.
+
 (3) Eine erwerbsfähige leistungsberechtigte Person kann einem Arbeitgeber zugewiesen werden, wenn
 
 1. sie das 25. Lebensjahr vollendet hat,
@@ -603,6 +716,8 @@ Zur Verwirklichung einer ganzheitlichen und umfassenden Betreuung und Unterstüt
 3. sie in dieser Zeit nicht oder nur kurzzeitig sozialversicherungspflichtig oder geringfügig beschäftigt oder selbständig tätig war und
 
 4. für sie Zuschüsse an Arbeitgeber nach Absatz 1 noch nicht für eine Dauer von fünf Jahren erbracht worden sind.
+
+In der Regel soll die erwerbsfähige leistungsberechtigte Person bereits für einen Zeitraum von mindestens zwei Monaten eine ganzheitliche Unterstützung erhalten haben. Abweichend von Satz 1 Nummer 2 kann eine erwerbsfähige leistungsberechtigte Person, die in den letzten fünf Jahren Leistungen zur Sicherung des Lebensunterhalts nach diesem Buch erhalten hat, einem Arbeitgeber zugewiesen werden, wenn sie in einer Bedarfsgemeinschaft mit mindestens einem minderjährigen Kind lebt oder schwerbehindert im Sinne des § 2 Absatz 2 und 3 des Neunten Buches ist.
 
 (4) Während einer Förderung nach Absatz 1 soll eine erforderliche ganzheitliche beschäftigungsbegleitende Betreuung durch die Agentur für Arbeit oder einen durch diese beauftragten Dritten erbracht werden. Im ersten Jahr der Beschäftigung in einem Arbeitsverhältnis nach Absatz 1 hat der Arbeitgeber die Arbeitnehmerin oder den Arbeitnehmer in angemessenem Umfang für eine ganzheitliche beschäftigungsbegleitende Betreuung nach Satz 1 unter Fortzahlung des Arbeitsentgelts freizustellen. Begründet die Arbeitnehmerin oder der Arbeitnehmer im Anschluss an eine nach Absatz 1 geförderte Beschäftigung ein sozialversicherungspflichtiges Arbeitsverhältnis bei einem anderen Arbeitgeber, so können Leistungen nach Satz 1 bis zu sechs Monate nach Aufnahme der Anschlussbeschäftigung erbracht werden, auch wenn die Hilfebedürftigkeit während der Förderung nach Absatz 1 entfallen ist, sofern sie ohne die Aufnahme der Anschlussbeschäftigung erneut eintreten würde; § 16g Absatz 2 bleibt im Übrigen unberührt.
 
@@ -648,6 +763,8 @@ Zur Verwirklichung einer ganzheitlichen und umfassenden Betreuung und Unterstüt
 
 3. die Prüfung der Wirtschaftlichkeit und Qualität der Leistungen
 
+besteht. Die Vereinbarungen müssen den Grundsätzen der Wirtschaftlichkeit, Sparsamkeit und Leistungsfähigkeit entsprechen.
+
 ### § 18 — Örtliche Zusammenarbeit
 
 (1) Die zuständigen Träger der Leistungen arbeiten im Rahmen ihrer Aufgaben und Befugnisse mit den Gemeinden, Kreisen und Bezirken sowie den weiteren Beteiligten des örtlichen Ausbildungs- und Arbeitsmarktes zusammen, insbesondere mit den
@@ -671,6 +788,12 @@ Zur Verwirklichung einer ganzheitlichen und umfassenden Betreuung und Unterstüt
 1. eine gleichmäßige oder gemeinsame Durchführung von Maßnahmen zu beraten oder zu sichern und
 
 2. Leistungsmissbrauch zu verhindern oder aufzudecken.
+
+Dies gilt insbesondere, wenn
+
+1. Hemmnisse bei der Eingliederung der erwerbsfähigen leistungsberechtigten Person in Ausbildung und Arbeit nur unter Einbeziehung der gesamten Bedarfsgemeinschaft beseitigt werden können und für die Mitglieder der Bedarfsgemeinschaft die Erbringung weiterer Leistungen erforderlich ist, oder
+
+2. zur Eingliederung insbesondere sozial benachteiligter und individuell beeinträchtigter junger Menschen zwischen den nach Absatz 1 beteiligten Stellen und Einrichtungen abgestimmte, den individuellen Bedarf deckende Leistungen erforderlich sind.
 
 (3) Die Leistungen nach diesem Buch sind in das regionale Arbeitsmarktmonitoring der Agenturen für Arbeit nach § 9 Absatz 2 des Dritten Buches einzubeziehen.
 
@@ -722,15 +845,15 @@ Bei jeder gemeinsamen Einrichtung nach § 44b wird ein Beirat gebildet. Der Beir
 
 ## Unterabschnitt 1: Leistungsanspruch
 
-### § 19 — Bürgergeld und Leistungen für Bildung und Teilhabe
+### § 19 — Grundsicherungsgeld und Leistungen für Bildung und Teilhabe
 
-(1) Erwerbsfähige Leistungsberechtigte erhalten Bürgergeld. Nichterwerbsfähige Leistungsberechtigte, die mit erwerbsfähigen Leistungsberechtigten in einer Bedarfsgemeinschaft leben, erhalten Bürgergeld, soweit sie keinen Anspruch auf Leistungen nach dem Vierten Kapitel des Zwölften Buches haben. Die Leistungen umfassen den Regelbedarf, Mehrbedarfe und den Bedarf für Unterkunft und Heizung.
+(1) Erwerbsfähige Leistungsberechtigte erhalten Grundsicherungsgeld. Nichterwerbsfähige Leistungsberechtigte, die mit erwerbsfähigen Leistungsberechtigten in einer Bedarfsgemeinschaft leben, erhalten Grundsicherungsgeld, soweit sie keinen Anspruch auf Leistungen nach dem Vierten Kapitel des Zwölften Buches haben. Die Leistungen umfassen den Regelbedarf, Mehrbedarfe und den Bedarf für Unterkunft und Heizung.
 
 (2) Leistungsberechtigte haben unter den Voraussetzungen des § 28 Anspruch auf Leistungen für Bildung und Teilhabe, soweit sie keinen Anspruch auf Leistungen nach dem Vierten Kapitel des Zwölften Buches haben. Soweit für Kinder Leistungen zur Deckung von Bedarfen für Bildung und Teilhabe nach § 6b des Bundeskindergeldgesetzes gewährt werden, haben sie keinen Anspruch auf entsprechende Leistungen zur Deckung von Bedarfen nach § 28.
 
 (3) Die Leistungen zur Sicherung des Lebensunterhalts werden in Höhe der Bedarfe nach den Absätzen 1 und 2 erbracht, soweit diese nicht durch das zu berücksichtigende Einkommen und Vermögen gedeckt sind. Zu berücksichtigendes Einkommen und Vermögen deckt zunächst die Bedarfe nach den §§ 20, 21 und 23, darüber hinaus die Bedarfe nach § 22. Sind nur noch Leistungen für Bildung und Teilhabe zu leisten, deckt weiteres zu berücksichtigendes Einkommen und Vermögen die Bedarfe in der Reihenfolge der Absätze 2 bis 7 nach § 28.
 
-## Unterabschnitt 2: Bürgergeld
+## Unterabschnitt 2: Grundsicherungsgeld
 
 ### § 20 — Regelbedarf zur Sicherung des Lebensunterhalts
 
@@ -782,19 +905,27 @@ Bei jeder gemeinsamen Einrichtung nach § 44b wird ein Beirat gebildet. Der Beir
 
 4. 0,8 Prozent des Regelbedarfs nach § 23 Nummer 1 bei Leistungsberechtigten bis zur Vollendung des sechsten Lebensjahres.
 
+Höhere Aufwendungen sind abweichend von Satz 2 nur zu berücksichtigen, soweit sie durch eine separate Messeinrichtung nachgewiesen werden.
+
 (8) Die Summe des insgesamt anerkannten Mehrbedarfs nach den Absätzen 2 bis 5 darf die Höhe des für erwerbsfähige Leistungsberechtigte maßgebenden Regelbedarfs nicht übersteigen.
 
 ### § 22 — Bedarfe für Unterkunft und Heizung
 
-(1) Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt, soweit diese angemessen sind. Für die Anerkennung der Bedarfe für Unterkunft gilt eine Karenzzeit von einem Jahr ab Beginn des Monats, für den erstmals Leistungen nach diesem Buch bezogen werden. Innerhalb dieser Karenzzeit werden die Bedarfe für Unterkunft in Höhe der tatsächlichen Aufwendungen anerkannt; Satz 6 bleibt unberührt. Wird der Leistungsbezug in der Karenzzeit für mindestens einen Monat unterbrochen, verlängert sich die Karenzzeit um volle Monate ohne Leistungsbezug. Eine neue Karenzzeit beginnt, wenn zuvor mindestens drei Jahre keine Leistungen nach diesem oder dem Zwölften Buch bezogen worden sind. Erhöhen sich nach einem nicht erforderlichen Umzug die Aufwendungen für Unterkunft und Heizung, wird nur der bisherige Bedarf anerkannt. Soweit die Aufwendungen für Heizung und, nach Ablauf der Karenzzeit, die Aufwendungen der Unterkunft den der Besonderheit des Einzelfalles angemessenen Umfang übersteigen, sind sie als Bedarf so lange anzuerkennen, wie es der oder dem alleinstehenden Leistungsberechtigten oder der Bedarfsgemeinschaft nicht möglich oder nicht zuzumuten ist, durch einen Wohnungswechsel, durch Vermieten oder auf andere Weise die Aufwendungen zu senken, in der Regel jedoch längstens für sechs Monate. Nach Ablauf der Karenzzeit ist Satz 7 mit der Maßgabe anzuwenden, dass der Zeitraum der Karenzzeit nicht auf die in Satz 7 genannte Frist anzurechnen ist. Verstirbt ein Mitglied der Bedarfs- oder Haushaltsgemeinschaft und waren die Aufwendungen für die Unterkunft und Heizung davor angemessen, ist die Senkung der Aufwendungen für die weiterhin bewohnte Unterkunft für die Dauer von mindestens zwölf Monaten nach dem Sterbemonat nicht zumutbar. Eine Absenkung der nach Satz 1 unangemessenen Aufwendungen muss nicht gefordert werden, wenn diese unter Berücksichtigung der bei einem Wohnungswechsel zu erbringenden Leistungen unwirtschaftlich wäre.
+(1) Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt, soweit diese angemessen sind. Für die Anerkennung der Bedarfe für Unterkunft gilt eine Karenzzeit von einem Jahr ab Beginn des Monats, für den erstmals Leistungen nach diesem Buch bezogen werden. Innerhalb dieser Karenzzeit werden die Bedarfe für Unterkunft in Höhe der tatsächlichen Aufwendungen anerkannt. Wird der Leistungsbezug in der Karenzzeit für mindestens einen Monat unterbrochen, verlängert sich die Karenzzeit um volle Monate ohne Leistungsbezug. Eine neue Karenzzeit beginnt, wenn zuvor mindestens drei Jahre keine Leistungen nach diesem oder dem Zwölften Buch bezogen worden sind. Abweichend von den Sätzen 1 bis 3 werden tatsächliche Aufwendungen für die Unterkunft nicht als Bedarf anerkannt, soweit sie mehr als eineinhalbmal so hoch sind wie die abstrakt als angemessen geltenden Aufwendungen; nach einer Verminderung der Anzahl der Mitglieder der Bedarfsgemeinschaft ist Satz 9 anzuwenden. In der Karenzzeit können im Einzelfall höhere Aufwendungen für die Unterkunft anerkannt werden, wenn sie unabweisbar sind oder in Bedarfsgemeinschaften mit Kindern anfallen. Tatsächliche Aufwendungen für die Unterkunft gelten als unangemessen und die Sätze 2 und 3 gelten nicht, soweit
 
-(1a) (weggefallen)
+1. in dem für die Angemessenheitsprüfung maßgeblichen Gebiet eine Obergrenze für tatsächliche Aufwendungen bezogen auf einen Quadratmeter Wohnfläche bestimmt ist und die tatsächlichen Aufwendungen darüber liegen oder
+
+2. die vereinbarte Miete die nach den §§ 556d bis 556g des Bürgerlichen Gesetzbuchs zulässige Miethöhe übersteigt; in diesem Fall ist die Mieterin oder der Mieter durch den zuständigen kommunalen Träger aufzufordern, den angenommenen Verstoß gegen die §§ 556d bis 556g des Bürgerlichen Gesetzbuchs zu rügen.
+
+Soweit die Aufwendungen für Heizung und, nach Ablauf der Karenzzeit, die Aufwendungen der Unterkunft den der Besonderheit des Einzelfalles angemessenen Umfang übersteigen, sind sie als Bedarf so lange anzuerkennen, wie es der oder dem alleinstehenden Leistungsberechtigten oder der Bedarfsgemeinschaft nicht möglich oder nicht zuzumuten ist, durch einen Wohnungswechsel, durch Vermieten oder auf andere Weise die Aufwendungen zu senken, in der Regel jedoch längstens für sechs Monate. Nach Ablauf der Karenzzeit ist Satz 9 mit der Maßgabe anzuwenden, dass der Zeitraum der Karenzzeit nicht auf die in Satz 9 genannte Frist anzurechnen ist. Verstirbt ein Mitglied der Bedarfs- oder Haushaltsgemeinschaft und waren die Aufwendungen für die Unterkunft und Heizung davor angemessen, ist die Senkung der Aufwendungen für die weiterhin bewohnte Unterkunft für die Dauer von mindestens zwölf Monaten nach dem Sterbemonat nicht zumutbar; Satz 6 ist nicht anzuwenden. Eine Absenkung der nach Satz 1 oder 8 unangemessenen Aufwendungen muss nicht gefordert werden, wenn diese unter Berücksichtigung der bei einem Wohnungswechsel zu erbringenden Leistungen unwirtschaftlich wäre.
+
+(1a) Die Angemessenheit der Aufwendungen für Unterkunft und Heizung wird für den Bewilligungszeitraum geprüft. Übersteigen die Aufwendungen für Unterkunft und Heizung den abstrakt angemessenen Umfang, teilt der kommunale Träger dies den Leistungsberechtigten mit und unterrichtet sie über die Dauer und die Voraussetzungen für die Anerkennung unangemessener Aufwendungen.
 
 (2) Als Bedarf für die Unterkunft werden auch unabweisbare Aufwendungen für Instandhaltung und Reparatur bei selbst bewohntem Wohneigentum im Sinne des § 12 Absatz 1 Satz 2 Nummer 5 anerkannt, soweit diese unter Berücksichtigung der im laufenden sowie den darauffolgenden elf Kalendermonaten anfallenden Aufwendungen insgesamt angemessen sind. Übersteigen unabweisbare Aufwendungen für Instandhaltung und Reparatur den Bedarf für die Unterkunft nach Satz 1, kann der kommunale Träger zur Deckung dieses Teils der Aufwendungen ein Darlehen erbringen, das dinglich gesichert werden soll. Für die Bedarfe nach Satz 1 gilt Absatz 1 Satz 2 bis 4 nicht.
 
 (3) Rückzahlungen und Guthaben, die dem Bedarf für Unterkunft und Heizung zuzuordnen sind, mindern die Aufwendungen für Unterkunft und Heizung nach dem Monat der Rückzahlung oder der Gutschrift; Rückzahlungen, die sich auf die Kosten für Haushaltsenergie oder nicht anerkannte Aufwendungen für Unterkunft und Heizung beziehen, bleiben außer Betracht.
 
-(4) Vor Abschluss eines Vertrages über eine neue Unterkunft soll die leistungsberechtigte Person die Zusicherung des für die neue Unterkunft örtlich zuständigen kommunalen Trägers zur Berücksichtigung der Aufwendungen für die neue Unterkunft einholen. Innerhalb der Karenzzeit nach Absatz 1 Satz 2 bis 5 werden nach einem Umzug höhere als angemessene Aufwendungen nur dann als Bedarf anerkannt, wenn der nach Satz 1 zuständige Träger die Anerkennung vorab zugesichert hat. Der kommunale Träger ist zur Zusicherung verpflichtet, wenn die Aufwendungen für die neue Unterkunft angemessen sind.
+(4) Vor Abschluss eines Vertrages über eine neue Unterkunft soll die leistungsberechtigte Person die Zusicherung des für die neue Unterkunft örtlich zuständigen kommunalen Trägers zur Berücksichtigung der Aufwendungen für die neue Unterkunft einholen. Bei einem Umzug in ein anderes für die Prüfung der Angemessenheit maßgebliches Gebiet sichert der für die neue Unterkunft örtlich zuständige kommunale Träger die Berücksichtigung der Aufwendungen für die neue Unterkunft zu, wenn diese angemessen sind. Höhere als angemessene Aufwendungen für die Unterkunft werden nach einem Umzug nur dann als Bedarf anerkannt, wenn der nach Satz 1 zuständige Träger die Anerkennung vorab schriftlich zugesichert hat. Bei einem Umzug innerhalb des für die Prüfung der Angemessenheit maßgeblichen Gebiets wird höchstens der bisherige Bedarf für die Unterkunft anerkannt, wenn der Umzug nicht erforderlich ist oder war.
 
 (5) Sofern Personen, die das 25. Lebensjahr noch nicht vollendet haben, umziehen, werden Bedarfe für Unterkunft und Heizung für die Zeit nach einem Umzug bis zur Vollendung des 25. Lebensjahres nur anerkannt, wenn der kommunale Träger dies vor Abschluss des Vertrages über die Unterkunft zugesichert hat. Der kommunale Träger ist zur Zusicherung verpflichtet, wenn
 
@@ -804,9 +935,11 @@ Bei jeder gemeinsamen Einrichtung nach § 44b wird ein Beirat gebildet. Der Beir
 
 3. ein sonstiger, ähnlich schwerwiegender Grund vorliegt.
 
+Unter den Voraussetzungen des Satzes 2 kann vom Erfordernis der Zusicherung abgesehen werden, wenn es der oder dem Betroffenen aus wichtigem Grund nicht zumutbar war, die Zusicherung einzuholen. Bedarfe für Unterkunft und Heizung werden bei Personen, die das 25. Lebensjahr noch nicht vollendet haben, nicht anerkannt, wenn diese vor der Beantragung von Leistungen in eine Unterkunft in der Absicht umziehen, die Voraussetzungen für die Gewährung der Leistungen herbeizuführen.
+
 (6) Wohnungsbeschaffungskosten und Umzugskosten können bei vorheriger Zusicherung durch den bis zum Umzug örtlich zuständigen kommunalen Träger als Bedarf anerkannt werden; Aufwendungen für eine Mietkaution und für den Erwerb von Genossenschaftsanteilen können bei vorheriger Zusicherung durch den am Ort der neuen Unterkunft zuständigen kommunalen Träger als Bedarf anerkannt werden. Die Zusicherung soll erteilt werden, wenn der Umzug durch den kommunalen Träger veranlasst oder aus anderen Gründen notwendig ist und wenn ohne die Zusicherung eine Unterkunft in einem angemessenen Zeitraum nicht gefunden werden kann. Aufwendungen für eine Mietkaution und für Genossenschaftsanteile sollen als Darlehen erbracht werden.
 
-(7) Soweit Bürgergeld für den Bedarf für Unterkunft und Heizung geleistet wird, ist es auf Antrag der leistungsberechtigten Person an den Vermieter oder andere Empfangsberechtigte zu zahlen. Es soll an den Vermieter oder andere Empfangsberechtigte gezahlt werden, wenn die zweckentsprechende Verwendung durch die leistungsberechtigte Person nicht sichergestellt ist. Das ist insbesondere der Fall, wenn
+(7) Soweit Grundsicherungsgeld für den Bedarf für Unterkunft und Heizung geleistet wird, ist es auf Antrag der leistungsberechtigten Person an den Vermieter oder andere Empfangsberechtigte zu zahlen. Es soll an den Vermieter oder andere Empfangsberechtigte gezahlt werden, wenn die zweckentsprechende Verwendung durch die leistungsberechtigte Person nicht sichergestellt ist. Das ist insbesondere der Fall, wenn
 
 1. Mietrückstände bestehen, die zu einer außerordentlichen Kündigung des Mietverhältnisses berechtigen,
 
@@ -814,9 +947,13 @@ Bei jeder gemeinsamen Einrichtung nach § 44b wird ein Beirat gebildet. Der Beir
 
 3. konkrete Anhaltspunkte für ein krankheits- oder suchtbedingtes Unvermögen der leistungsberechtigten Person bestehen, die Mittel zweckentsprechend zu verwenden, oder
 
-4. konkrete Anhaltspunkte dafür bestehen, dass die im Schuldnerverzeichnis eingetragene leistungsberechtigte Person die Mittel nicht zweckentsprechend verwendet.
+4. konkrete Anhaltspunkte dafür bestehen, dass die im Schuldnerverzeichnis eingetragene leistungsberechtigte Person die Mittel nicht zweckentsprechend verwendet,
 
-(8) Sofern Bürgergeld für den Bedarf für Unterkunft und Heizung erbracht wird, können auch Schulden übernommen werden, soweit dies zur Sicherung der Unterkunft oder zur Behebung einer vergleichbaren Notlage gerechtfertigt ist. Sie sollen übernommen werden, wenn dies gerechtfertigt und notwendig ist und sonst Wohnungslosigkeit einzutreten droht. Vermögen nach § 12 Absatz 2 Satz 1 und Absatz 4 Satz 1 ist vorrangig einzusetzen. Geldleistungen sollen als Darlehen erbracht werden.
+5. in den Fällen des § 7b Absatz 4 eine nicht erreichbare Person Leistungen erhält oder mit anderen Personen in einer Bedarfsgemeinschaft lebt.
+
+Im Fall des Satzes 3 Nummer 5 ist der auf die nicht erreichbare Person entfallende Anteil der Bedarfe für Unterkunft und Heizung auf die übrigen Mitglieder der Bedarfsgemeinschaft zu verteilen. Der kommunale Träger hat die leistungsberechtigte Person über eine Zahlung der Leistungen für die Unterkunft und Heizung an den Vermieter oder andere Empfangsberechtigte schriftlich zu unterrichten.
+
+(8) Sofern Grundsicherungsgeld für den Bedarf für Unterkunft und Heizung erbracht wird, können auch Schulden übernommen werden, soweit dies zur Sicherung der Unterkunft oder zur Behebung einer vergleichbaren Notlage gerechtfertigt ist. Sie sollen übernommen werden, wenn dies gerechtfertigt und notwendig ist und sonst Wohnungslosigkeit einzutreten droht. Vermögen nach § 12 Absatz 2 Satz 1 ist vorrangig einzusetzen. Geldleistungen sollen als Darlehen erbracht werden.
 
 (9) Geht bei einem Gericht eine Klage auf Räumung von Wohnraum im Falle der Kündigung des Mietverhältnisses nach § 543 Absatz 1, 2 Satz 1 Nummer 3 in Verbindung mit § 569 Absatz 3 des Bürgerlichen Gesetzbuchs ein, teilt das Gericht dem örtlich zuständigen Träger nach diesem Buch oder der von diesem beauftragten Stelle zur Wahrnehmung der in Absatz 8 bestimmten Aufgaben unverzüglich Folgendes mit:
 
@@ -829,6 +966,8 @@ Bei jeder gemeinsamen Einrichtung nach § 44b wird ein Beirat gebildet. Der Beir
 4. die Höhe des geltend gemachten Mietrückstandes und der geltend gemachten Entschädigung und
 
 5. den Termin zur mündlichen Verhandlung, sofern dieser bereits bestimmt ist.
+
+Außerdem kann der Tag der Rechtshängigkeit mitgeteilt werden. Die Übermittlung unterbleibt, wenn die Nichtzahlung der Miete nach dem Inhalt der Klageschrift offensichtlich nicht auf Zahlungsunfähigkeit der Mieterin oder des Mieters beruht.
 
 (10) Zur Beurteilung der Angemessenheit der Aufwendungen für Unterkunft und Heizung nach Absatz 1 Satz 1 ist die Bildung einer Gesamtangemessenheitsgrenze zulässig. Dabei kann für die Aufwendungen für Heizung der Wert berücksichtigt werden, der bei einer gesonderten Beurteilung der Angemessenheit der Aufwendungen für Unterkunft und der Aufwendungen für Heizung ohne Prüfung der Angemessenheit im Einzelfall höchstens anzuerkennen wäre. Absatz 1 Satz 6 bis 10 gilt entsprechend.
 
@@ -860,6 +999,8 @@ Bei jeder gemeinsamen Einrichtung nach § 44b wird ein Beirat gebildet. Der Beir
 
 2. in welcher Höhe Aufwendungen für die Unterkunft als angemessen anerkannt werden.
 
+In der Satzung kann auch die Höhe des als angemessen anerkannten Verbrauchswertes oder der als angemessen anerkannten Aufwendungen für die Heizung bestimmt werden. Bei einer Bestimmung nach Satz 2 kann sowohl eine Quadratmeterhöchstmiete als auch eine Gesamtangemessenheitsgrenze unter Berücksichtigung der in den Sätzen 1 und 2 genannten Werte gebildet werden. Um die Verhältnisse des einfachen Standards auf dem örtlichen Wohnungsmarkt realitätsgerecht abzubilden, können die Kreise und kreisfreien Städte ihr Gebiet in mehrere Vergleichsräume unterteilen, für die sie jeweils eigene Angemessenheitswerte bestimmen.
+
 (2) Der Satzung ist eine Begründung beizufügen. Darin ist darzulegen, wie die Angemessenheit der Aufwendungen für Unterkunft und Heizung ermittelt wird. Die Satzung ist mit ihrer Begründung ortsüblich bekannt zu machen.
 
 (3) In der Satzung soll für Personen mit einem besonderen Bedarf für Unterkunft und Heizung eine Sonderregelung getroffen werden. Dies gilt insbesondere für Personen, die einen erhöhten Raumbedarf haben wegen
@@ -876,11 +1017,13 @@ Bei jeder gemeinsamen Einrichtung nach § 44b wird ein Beirat gebildet. Der Beir
 
 2. geeignete eigene statistische Datenerhebungen und -auswertungen oder Erhebungen Dritter
 
+einzeln oder kombiniert berücksichtigen. Hilfsweise können auch die monatlichen Höchstbeträge nach § 12 Absatz 1 des Wohngeldgesetzes berücksichtigt werden. In die Auswertung sollen sowohl Neuvertrags- als auch Bestandsmieten einfließen. Die Methodik der Datenerhebung und -auswertung ist in der Begründung der Satzung darzulegen.
+
 (2) Die Kreise und kreisfreien Städte müssen die durch Satzung bestimmten Werte für die Unterkunft mindestens alle zwei Jahre und die durch Satzung bestimmten Werte für die Heizung mindestens jährlich überprüfen und gegebenenfalls neu festsetzen.
 
-### § 23 — Besonderheiten beim Bürgergeld für nicht erwerbsfähige Leistungsberechtigte
+### § 23 — Besonderheiten beim Grundsicherungsgeld für nicht erwerbsfähige Leistungsberechtigte
 
-Beim Bürgergeld nach § 19 Absatz 1 Satz 2 gelten ergänzend folgende Maßgaben:
+Beim Grundsicherungsgeld nach § 19 Absatz 1 Satz 2 gelten ergänzend folgende Maßgaben:
 
 1. Als Regelbedarf wird bis zur Vollendung des sechsten Lebensjahres ein Betrag in Höhe der Regelbedarfsstufe 6, vom Beginn des siebten bis zur Vollendung des 14. Lebensjahres ein Betrag in Höhe der Regelbedarfsstufe 5 und im 15. Lebensjahr ein Betrag in Höhe der Regelbedarfsstufe 4 anerkannt;
 
@@ -896,7 +1039,7 @@ Beim Bürgergeld nach § 19 Absatz 1 Satz 2 gelten ergänzend folgende Maßgaben
 
 (1) Kann im Einzelfall ein vom Regelbedarf zur Sicherung des Lebensunterhalts umfasster und nach den Umständen unabweisbarer Bedarf nicht gedeckt werden, erbringt die Agentur für Arbeit bei entsprechendem Nachweis den Bedarf als Sachleistung oder als Geldleistung und gewährt der oder dem Leistungsberechtigten ein entsprechendes Darlehen. Bei Sachleistungen wird das Darlehen in Höhe des für die Agentur für Arbeit entstandenen Anschaffungswertes gewährt. Weiter gehende Leistungen sind ausgeschlossen.
 
-(2) Solange sich Leistungsberechtigte, insbesondere bei Drogen- oder Alkoholabhängigkeit sowie im Falle unwirtschaftlichen Verhaltens, als ungeeignet erweisen, mit den Leistungen für den Regelbedarf nach § 20 ihren Bedarf zu decken, kann das Bürgergeld bis zur Höhe des Regelbedarfs für den Lebensunterhalt in voller Höhe oder anteilig in Form von Sachleistungen erbracht werden.
+(2) Solange sich Leistungsberechtigte, insbesondere bei Drogen- oder Alkoholabhängigkeit sowie im Falle unwirtschaftlichen Verhaltens, als ungeeignet erweisen, mit den Leistungen für den Regelbedarf nach § 20 ihren Bedarf zu decken, kann das Grundsicherungsgeld bis zur Höhe des Regelbedarfs für den Lebensunterhalt in voller Höhe oder anteilig in Form von Sachleistungen erbracht werden.
 
 (3) Nicht vom Regelbedarf nach § 20 umfasst sind Bedarfe für
 
@@ -905,6 +1048,8 @@ Beim Bürgergeld nach § 19 Absatz 1 Satz 2 gelten ergänzend folgende Maßgaben
 2. Erstausstattungen für Bekleidung und Erstausstattungen bei Schwangerschaft und Geburt sowie
 
 3. Anschaffung und Reparaturen von orthopädischen Schuhen, Reparaturen von therapeutischen Geräten und Ausrüstungen sowie die Miete von therapeutischen Geräten.
+
+Leistungen für diese Bedarfe werden gesondert erbracht. Leistungen nach Satz 2 werden auch erbracht, wenn Leistungsberechtigte keine Leistungen zur Sicherung des Lebensunterhalts einschließlich der angemessenen Kosten für Unterkunft und Heizung benötigen, den Bedarf nach Satz 1 jedoch aus eigenen Kräften und Mitteln nicht voll decken können. In diesem Fall kann das Einkommen berücksichtigt werden, das Leistungsberechtigte innerhalb eines Zeitraumes von bis zu sechs Monaten nach Ablauf des Monats erwerben, in dem über die Leistung entschieden wird. Die Leistungen für Bedarfe nach Satz 1 Nummer 1 und 2 können als Sachleistung oder Geldleistung, auch in Form von Pauschalbeträgen, erbracht werden. Bei der Bemessung der Pauschalbeträge sind geeignete Angaben über die erforderlichen Aufwendungen und nachvollziehbare Erfahrungswerte zu berücksichtigen.
 
 (4) Leistungen zur Sicherung des Lebensunterhalts können als Darlehen erbracht werden, soweit in dem Monat, für den die Leistungen erbracht werden, voraussichtlich Einnahmen anfallen. Satz 1 gilt auch, soweit Leistungsberechtigte einmalige Einnahmen nach § 11 Absatz 3 vorzeitig verbraucht haben.
 
@@ -918,7 +1063,7 @@ Haben Leistungsberechtigte dem Grunde nach Anspruch auf Verletztengeld der geset
 
 ### § 26 — Zuschüsse zu Beiträgen zur Krankenversicherung und Pflegeversicherung
 
-(1) Für Bezieherinnen und Bezieher von Bürgergeld, die gegen das Risiko Krankheit bei einem privaten Krankenversicherungsunternehmen im Rahmen von Versicherungsverträgen, die der Versicherungspflicht nach § 193 Absatz 3 des Versicherungsvertragsgesetzes genügen, versichert sind, wird für die Dauer des Leistungsbezugs ein Zuschuss zum Beitrag geleistet; der Zuschuss ist begrenzt auf die Höhe des nach § 152 Absatz 4 des Versicherungsaufsichtsgesetzes halbierten Beitrags für den Basistarif in der privaten Krankenversicherung, den Hilfebedürftige zu leisten haben. Für Bezieherinnen und Bezieher von Bürgergeld nach § 19 Absatz 1 Satz 2, die in der gesetzlichen Krankenversicherung versicherungspflichtig oder freiwillig versichert sind, wird für die Dauer des Leistungsbezugs ein Zuschuss in Höhe des Beitrags geleistet, soweit dieser nicht nach § 11b Absatz 1 Satz 1 Nummer 2 abgesetzt wird; Gleiches gilt für Bezieherinnen und Bezieher von Bürgergeld nach § 19 Absatz 1 Satz 1, die nicht nach § 5 Absatz 1 Nummer 2a des Fünften Buches versicherungspflichtig sind.
+(1) Für Bezieherinnen und Bezieher von Grundsicherungsgeld, die gegen das Risiko Krankheit bei einem privaten Krankenversicherungsunternehmen im Rahmen von Versicherungsverträgen, die der Versicherungspflicht nach § 193 Absatz 3 des Versicherungsvertragsgesetzes genügen, versichert sind, wird für die Dauer des Leistungsbezugs ein Zuschuss zum Beitrag geleistet; der Zuschuss ist begrenzt auf die Höhe des nach § 152 Absatz 4 des Versicherungsaufsichtsgesetzes halbierten Beitrags für den Basistarif in der privaten Krankenversicherung, den Hilfebedürftige zu leisten haben. Für Bezieherinnen und Bezieher von Grundsicherungsgeld nach § 19 Absatz 1 Satz 2, die in der gesetzlichen Krankenversicherung versicherungspflichtig oder freiwillig versichert sind, wird für die Dauer des Leistungsbezugs ein Zuschuss in Höhe des Beitrags geleistet, soweit dieser nicht nach § 11b Absatz 1 Satz 1 Nummer 2 abgesetzt wird; Gleiches gilt für Bezieherinnen und Bezieher von Grundsicherungsgeld nach § 19 Absatz 1 Satz 1, die nicht nach § 5 Absatz 1 Nummer 2a des Fünften Buches versicherungspflichtig sind.
 
 (2) Für Personen, die
 
@@ -926,7 +1071,9 @@ Haben Leistungsberechtigte dem Grunde nach Anspruch auf Verletztengeld der geset
 
 2. unter den Voraussetzungen des Absatzes 1 Satz 1 erster Halbsatz privat krankenversichert sind und die
 
-(3) Für Bezieherinnen und Bezieher von Bürgergeld, die gegen das Risiko Pflegebedürftigkeit bei einem privaten Versicherungsunternehmen in Erfüllung ihrer Versicherungspflicht nach § 23 des Elften Buches versichert sind, wird für die Dauer des Leistungsbezugs ein Zuschuss zum Beitrag geleistet; der Zuschuss ist begrenzt auf die Hälfte des Höchstbeitrags in der sozialen Pflegeversicherung. Für Bezieherinnen und Bezieher von Bürgergeld nach § 19 Absatz 1 Satz 2, die in der sozialen Pflegeversicherung versicherungspflichtig sind, wird für die Dauer des Leistungsbezugs ein Zuschuss in Höhe des Beitrags geleistet, soweit dieser nicht nach § 11b Absatz 1 Satz 1 Nummer 2 abgesetzt wird; Gleiches gilt für Bezieherinnen und Bezieher von Bürgergeld nach § 19 Absatz 1 Satz 1, die nicht nach § 20 Absatz 1 Satz 2 Nummer 2a des Elften Buches versicherungspflichtig sind.
+allein durch die Zahlung des Beitrags hilfebedürftig würden, wird ein Zuschuss zum Beitrag in Höhe des Betrages geleistet, der notwendig ist, um die Hilfebedürftigkeit zu vermeiden. In den Fällen des Satzes 1 Nummer 2 gilt die Begrenzung des Zuschusses nach Absatz 1 Satz 1 zweiter Halbsatz entsprechend.
+
+(3) Für Bezieherinnen und Bezieher von Grundsicherungsgeld, die gegen das Risiko Pflegebedürftigkeit bei einem privaten Versicherungsunternehmen in Erfüllung ihrer Versicherungspflicht nach § 23 des Elften Buches versichert sind, wird für die Dauer des Leistungsbezugs ein Zuschuss zum Beitrag geleistet; der Zuschuss ist begrenzt auf die Hälfte des Höchstbeitrags in der sozialen Pflegeversicherung. Für Bezieherinnen und Bezieher von Grundsicherungsgeld nach § 19 Absatz 1 Satz 2, die in der sozialen Pflegeversicherung versicherungspflichtig sind, wird für die Dauer des Leistungsbezugs ein Zuschuss in Höhe des Beitrags geleistet, soweit dieser nicht nach § 11b Absatz 1 Satz 1 Nummer 2 abgesetzt wird; Gleiches gilt für Bezieherinnen und Bezieher von Grundsicherungsgeld nach § 19 Absatz 1 Satz 1, die nicht nach § 20 Absatz 1 Satz 2 Nummer 2a des Elften Buches versicherungspflichtig sind.
 
 (4) Für Personen, die
 
@@ -934,13 +1081,15 @@ Haben Leistungsberechtigte dem Grunde nach Anspruch auf Verletztengeld der geset
 
 2. unter den Voraussetzungen des Absatzes 3 Satz 1 erster Halbsatz privat pflegeversichert sind und die
 
+allein durch die Zahlung des Beitrags hilfebedürftig würden, wird ein Zuschuss zum Beitrag in Höhe des Betrages geleistet, der notwendig ist, um die Hilfebedürftigkeit zu vermeiden. In den Fällen des Satzes 1 Nummer 2 gilt die Begrenzung des Zuschusses nach Absatz 3 Satz 1 zweiter Halbsatz entsprechend.
+
 (5) Der Zuschuss nach Absatz 1 Satz 1, nach Absatz 2 Satz 1 Nummer 2, nach Absatz 3 Satz 1 und nach Absatz 4 Satz 1 Nummer 2 ist an das private Versicherungsunternehmen zu zahlen, bei dem die leistungsberechtigte Person versichert ist. Der Zuschuss nach Absatz 1 Satz 2 und Absatz 3 Satz 2 ist an die Krankenkasse zu zahlen, bei der die leistungsberechtigte Person versichert ist.
 
-(6) Für Bezieherinnen und Bezieher von Bürgergeld, die Mitglied in einer in § 176 Absatz 1 des Fünften Buches genannten Solidargemeinschaft sind, gelten die Absätze 1 und 2 Satz 1 Nummer 2 und Satz 2 entsprechend. Für Bezieherinnen und Bezieher von Bürgergeld, die nach § 21a Absatz 1 Satz 1 des Elften Buches in der sozialen Pflegeversicherung versicherungspflichtig sind, wird für die Dauer des Leistungsbezugs ein Zuschuss in Höhe des Beitrags geleistet, soweit dieser nicht nach § 11b Absatz 1 Satz 1 Nummer 2 abgesetzt wird.
+(6) Für Bezieherinnen und Bezieher von Grundsicherungsgeld, die Mitglied in einer in § 176 Absatz 1 des Fünften Buches genannten Solidargemeinschaft sind, gelten die Absätze 1 und 2 Satz 1 Nummer 2 und Satz 2 entsprechend. Für Bezieherinnen und Bezieher von Grundsicherungsgeld, die nach § 21a Absatz 1 Satz 1 des Elften Buches in der sozialen Pflegeversicherung versicherungspflichtig sind, wird für die Dauer des Leistungsbezugs ein Zuschuss in Höhe des Beitrags geleistet, soweit dieser nicht nach § 11b Absatz 1 Satz 1 Nummer 2 abgesetzt wird.
 
 ### § 27 — Leistungen für Auszubildende
 
-(1) Auszubildende im Sinne des § 7 Absatz 5 erhalten Leistungen zur Sicherung des Lebensunterhalts nach Maßgabe der folgenden Absätze. Die Leistungen für Auszubildende im Sinne des § 7 Absatz 5 gelten nicht als Bürgergeld nach § 19 Absatz 1 Satz 1.
+(1) Auszubildende im Sinne des § 7 Absatz 5 erhalten Leistungen zur Sicherung des Lebensunterhalts nach Maßgabe der folgenden Absätze. Die Leistungen für Auszubildende im Sinne des § 7 Absatz 5 gelten nicht als Grundsicherungsgeld nach § 19 Absatz 1 Satz 1.
 
 (2) Leistungen werden in Höhe der Mehrbedarfe nach § 21 Absatz 2, 3, 5 und 6 und in Höhe der Leistungen nach § 24 Absatz 3 Nummer 2 erbracht, soweit die Mehrbedarfe nicht durch zu berücksichtigendes Einkommen oder Vermögen gedeckt sind.
 
@@ -958,6 +1107,8 @@ Haben Leistungsberechtigte dem Grunde nach Anspruch auf Verletztengeld der geset
 
 2. mehrtägige Klassenfahrten im Rahmen der schulrechtlichen Bestimmungen.
 
+Für Kinder, die eine Tageseinrichtung besuchen oder für die Kindertagespflege geleistet wird, gilt Satz 1 entsprechend.
+
 (3) Für die Ausstattung von Schülerinnen und Schülern mit persönlichem Schulbedarf ist § 34 Absatz 3 und 3a des Zwölften Buches mit der Maßgabe entsprechend anzuwenden, dass der nach § 34 Absatz 3 Satz 1 und Absatz 3a des Zwölften Buches anzuerkennende Bedarf für das erste Schulhalbjahr regelmäßig zum 1. August und für das zweite Schulhalbjahr regelmäßig zum 1. Februar zu berücksichtigen ist.
 
 (4) Bei Schülerinnen und Schülern, die für den Besuch der nächstgelegenen Schule des gewählten Bildungsgangs auf Schülerbeförderung angewiesen sind, werden die dafür erforderlichen tatsächlichen Aufwendungen berücksichtigt, soweit sie nicht von Dritten übernommen werden. Als nächstgelegene Schule des gewählten Bildungsgangs gilt auch eine Schule, die aufgrund ihres Profils gewählt wurde, soweit aus diesem Profil eine besondere inhaltliche oder organisatorische Ausgestaltung des Unterrichts folgt; dies sind insbesondere Schulen mit naturwissenschaftlichem, musischem, sportlichem oder sprachlichem Profil sowie bilinguale Schulen, und Schulen mit ganztägiger Ausrichtung.
@@ -970,6 +1121,8 @@ Haben Leistungsberechtigte dem Grunde nach Anspruch auf Verletztengeld der geset
 
 2. Kinder, die eine Tageseinrichtung besuchen oder für die Kindertagespflege geleistet wird.
 
+Für Schülerinnen und Schüler gilt dies unter der Voraussetzung, dass die Mittagsverpflegung in schulischer Verantwortung angeboten wird oder durch einen Kooperationsvertrag zwischen Schule und Tageseinrichtung vereinbart ist. In den Fällen des Satzes 2 ist für die Ermittlung des monatlichen Bedarfs die Anzahl der Schultage in dem Land zugrunde zu legen, in dem der Schulbesuch stattfindet.
+
 (7) Für die Teilhabe am sozialen und kulturellen Leben in der Gemeinschaft werden pauschal 15 Euro monatlich berücksichtigt, sofern bei Leistungsberechtigten, die das 18. Lebensjahr noch nicht vollendet haben, tatsächliche Aufwendungen entstehen im Zusammenhang mit der Teilnahme an
 
 1. Aktivitäten in den Bereichen Sport, Spiel, Kultur und Geselligkeit,
@@ -977,6 +1130,8 @@ Haben Leistungsberechtigte dem Grunde nach Anspruch auf Verletztengeld der geset
 2. Unterricht in künstlerischen Fächern (zum Beispiel Musikunterricht) und vergleichbare angeleitete Aktivitäten der kulturellen Bildung und
 
 3. Freizeiten.
+
+Neben der Berücksichtigung von Bedarfen nach Satz 1 können auch weitere tatsächliche Aufwendungen berücksichtigt werden, wenn sie im Zusammenhang mit der Teilnahme an Aktivitäten nach Satz 1 Nummer 1 bis 3 entstehen und es den Leistungsberechtigten im Einzelfall nicht zugemutet werden kann, diese aus den Leistungen nach Satz 1 und aus dem Regelbedarf zu bestreiten.
 
 ### § 29 — Erbringung der Leistungen für Bildung und Teilhabe
 
@@ -987,6 +1142,8 @@ Haben Leistungsberechtigte dem Grunde nach Anspruch auf Verletztengeld der geset
 2. Direktzahlungen an Anbieter von Leistungen zur Deckung dieser Bedarfe (Anbieter) oder
 
 3. Geldleistungen.
+
+Die kommunalen Träger bestimmen, in welcher Form sie die Leistungen erbringen. Die Leistungen zur Deckung der Bedarfe nach § 28 Absatz 3 und 4 werden jeweils durch Geldleistungen erbracht. Die kommunalen Träger können mit Anbietern pauschal abrechnen.
 
 (2) Werden die Bedarfe durch Gutscheine gedeckt, gelten die Leistungen mit Ausgabe des jeweiligen Gutscheins als erbracht. Die kommunalen Träger gewährleisten, dass Gutscheine bei geeigneten vorhandenen Anbietern oder zur Wahrnehmung ihrer eigenen Angebote eingelöst werden können. Gutscheine können für den gesamten Bewilligungszeitraum im Voraus ausgegeben werden. Die Gültigkeit von Gutscheinen ist angemessen zu befristen. Im Fall des Verlustes soll ein Gutschein erneut in dem Umfang ausgestellt werden, in dem er noch nicht in Anspruch genommen wurde.
 
@@ -1008,6 +1165,8 @@ Haben Leistungsberechtigte dem Grunde nach Anspruch auf Verletztengeld der geset
 
 3. sich die Leistungsberechtigung von den Leistungsberechtigten nachweisen lässt.
 
+Der kommunale Träger kann mit der Schule vereinbaren, dass monatliche oder schulhalbjährliche Abschlagszahlungen geleistet werden.
+
 ### § 30 — Berechtigte Selbsthilfe
 
 Geht die leistungsberechtigte Person durch Zahlung an Anbieter in Vorleistung, ist der kommunale Träger zur Übernahme der berücksichtigungsfähigen Aufwendungen verpflichtet, soweit
@@ -1016,21 +1175,25 @@ Geht die leistungsberechtigte Person durch Zahlung an Anbieter in Vorleistung, i
 
 2. zum Zeitpunkt der Selbsthilfe der Zweck der Leistung durch Erbringung als Sach- oder Dienstleistung ohne eigenes Verschulden nicht oder nicht rechtzeitig zu erreichen war.
 
+War es dem Leistungsberechtigten nicht möglich, rechtzeitig einen Antrag zu stellen, gilt dieser als zum Zeitpunkt der Selbstvornahme gestellt.
+
 ## Unterabschnitt 5: Leistungsminderungen
 
 ### § 31 — Pflichtverletzungen
 
 (1) Erwerbsfähige Leistungsberechtigte verletzen ihre Pflichten, wenn sie trotz schriftlicher Belehrung über die Rechtsfolgen oder deren Kenntnis
 
-1. sich weigern, einer Aufforderung gemäß § 15 Absatz 5 oder Absatz 6 nachzukommen,
+1. die von der Agentur für Arbeit geforderten Eigenbemühungen nicht nachweisen,
 
 2. sich weigern, eine zumutbare Arbeit, Ausbildung oder ein nach § 16e gefördertes Arbeitsverhältnis aufzunehmen, fortzuführen oder deren Anbahnung durch ihr Verhalten verhindern,
 
-3. eine zumutbare Maßnahme zur Eingliederung in Arbeit nicht antreten, abbrechen oder Anlass für den Abbruch gegeben haben.
+3. eine zumutbare Maßnahme zur Eingliederung in Arbeit, einen Integrationskurs nach § 43 des Aufenthaltsgesetzes oder eine Maßnahme der berufsbezogenen Deutschsprachförderung nach § 45a des Aufenthaltsgesetzes nicht antreten, abbrechen oder Anlass für den Abbruch gegeben haben.
+
+Dies gilt nicht, wenn erwerbsfähige Leistungsberechtigte einen wichtigen Grund für ihr Verhalten darlegen und nachweisen.
 
 (2) Eine Pflichtverletzung von erwerbsfähigen Leistungsberechtigten ist auch anzunehmen, wenn
 
-1. sie nach Vollendung des 18. Lebensjahres ihr Einkommen oder Vermögen in der Absicht vermindert haben, die Voraussetzungen für die Gewährung oder Erhöhung des Bürgergeldes nach § 19 Absatz 1 Satz 1 herbeizuführen,
+1. sie nach Vollendung des 18. Lebensjahres ihr Einkommen oder Vermögen in der Absicht vermindert haben, die Voraussetzungen für die Gewährung oder Erhöhung des Grundsicherungsgeldes nach § 19 Absatz 1 Satz 1 herbeizuführen,
 
 2. sie trotz Belehrung über die Rechtsfolgen oder deren Kenntnis ihr unwirtschaftliches Verhalten fortsetzen,
 
@@ -1040,39 +1203,39 @@ Geht die leistungsberechtigte Person durch Zahlung an Anbieter in Vorleistung, i
 
 ### § 31a — Rechtsfolgen bei Pflichtverletzungen
 
-(1) Bei einer Pflichtverletzung nach § 31 mindert sich das Bürgergeld um 10 Prozent des nach § 20 jeweils maßgebenden Regelbedarfs. Bei einer weiteren Pflichtverletzung nach § 31 mindert sich das Bürgergeld um 20 Prozent des nach § 20 jeweils maßgebenden Regelbedarfs. Bei jeder weiteren Pflichtverletzung nach § 31 mindert sich das Bürgergeld um 30 Prozent des nach § 20 jeweils maßgeblichen Regelbedarfs. Eine weitere Pflichtverletzung liegt nur vor, wenn bereits zuvor eine Minderung festgestellt wurde. Sie liegt nicht vor, wenn der Beginn des vorangegangenen Minderungszeitraums länger als ein Jahr zurückliegt. Minderungen nach den Sätzen 1 bis 3 sind aufzuheben, sobald erwerbsfähige Leistungsberechtigte diese Pflichten erfüllen oder sich nachträglich ernsthaft und nachhaltig dazu bereit erklären, diesen künftig nachzukommen. Abweichend von den Sätzen 1 bis 3 gelten bei Pflichtverletzungen nach § 31 Absatz 2 Nummer 3 in Fällen einer Sperrzeit bei Meldeversäumnis nach § 159 Absatz 1 Satz 2 Nummer 8 des Dritten Buches die Rechtsfolgen des § 32.
+(1) Bei einer Pflichtverletzung nach § 31 mindert sich das Grundsicherungsgeld um 30 Prozent des nach § 20 jeweils maßgebenden Regelbedarfs. Minderungen sind aufzuheben, sobald erwerbsfähige Leistungsberechtigte ihre Pflichten erfüllen oder sich nachträglich ernsthaft und nachhaltig dazu bereit erklären, diesen künftig nachzukommen. Abweichend von Satz 1 gelten bei Pflichtverletzungen nach § 31 Absatz 2 Nummer 3 in Fällen einer Sperrzeit bei Meldeversäumnis nach § 159 Absatz 1 Satz 2 Nummer 8 des Dritten Buches die Rechtsfolgen des § 32.
 
-(2) Vor der Feststellung der Minderung nach Absatz 1 soll auf Verlangen der erwerbsfähigen Leistungsberechtigten die Anhörung nach § 24 des Zehnten Buches persönlich erfolgen. Verletzen die erwerbsfähigen Leistungsberechtigten wiederholt ihre Pflichten oder versäumen wiederholt Meldetermine nach § 32, soll die Anhörung persönlich erfolgen.
+(2) Vor der Feststellung der Minderung nach Absatz 1 soll auf Verlangen der erwerbsfähigen Leistungsberechtigten die Anhörung nach § 24 des Zehnten Buches persönlich erfolgen. Eine persönliche Anhörung soll erfolgen, wenn der Agentur für Arbeit psychische Erkrankungen von erwerbsfähigen Leistungsberechtigten bekannt sind oder andere Anhaltspunkte dafür vorliegen, dass die erwerbsfähigen Leistungsberechtigen nicht in der Lage sind, sich zu den für die Entscheidung über die Minderung erheblichen Tatsachen in einer schriftlichen Anhörung zu äußern. Eine Gelegenheit zur persönlichen Anhörung soll erfolgen, wenn ein drittes aufeinander folgendes Meldeversäumnis geprüft wird.
 
 (3) Eine Leistungsminderung erfolgt nicht, wenn sie im Einzelfall eine außergewöhnliche Härte bedeuten würde.
 
-(4) Leistungsminderungen bei wiederholten Pflichtverletzungen oder wiederholten Meldeversäumnissen nach § 32 sind auf insgesamt 30 Prozent des nach § 20 maßgebenden Regelbedarfs begrenzt. Die sich rechnerisch ergebenden Zahlbeträge für die Kosten der Unterkunft und Heizung dürfen durch eine Leistungsminderung nicht verringert werden.
+(4) Leistungsminderungen bei wiederholten Pflichtverletzungen oder wiederholten Meldeversäumnissen nach § 32 sind auf insgesamt 30 Prozent des nach § 20 maßgebenden Regelbedarfs begrenzt. Die sich rechnerisch ergebenden Zahlbeträge für die Kosten der Unterkunft und Heizung dürfen durch eine Leistungsminderung nicht verringert werden. Sofern sich nur aufgrund einer Leistungsminderung oder wegen des Entfalls des Leistungsanspruchs in Höhe des Regelbedarfes nach Absatz 7 rechnerisch kein Leistungsanspruch ergeben würde, wird für die Dauer der Leistungsminderung, des Entfalls oder des Entzuges Grundsicherungsgeld in Höhe von monatlich 1 Euro bewilligt.
 
 (5) Für nicht erwerbsfähige Leistungsberechtigte gelten die Absätze 1 bis 4 bei Pflichtverletzungen nach § 31 Absatz 2 Nummer 1 und 2 entsprechend.
 
 (6) Erwerbsfähige Leistungsberechtigte, die das 25. Lebensjahr noch nicht vollendet haben, sollen innerhalb von vier Wochen nach Feststellung einer Leistungsminderung ein Beratungsangebot erhalten, in dem die Inhalte des Kooperationsplans überprüft und bei Bedarf fortgeschrieben werden.
 
+(7) Abweichend von Absatz 4 Satz 1 entfällt der Leistungsanspruch in Höhe des Regelbedarfes, wenn erwerbsfähige Leistungsberechtigte eine zumutbare Arbeit nicht aufnehmen. Die Arbeitsaufnahme muss tatsächlich und unmittelbar möglich sein und willentlich verweigert werden. In diesem Fall soll das Grundsicherungsgeld, soweit es für die Bedarfe für Unterkunft und Heizung erbracht wird, für die gesamte Bedarfsgemeinschaft an den Vermieter oder andere Empfangsberechtigte gezahlt werden. Absatz 1 Satz 2, die Absätze 2 und 3 sowie § 31 Absatz 1 Satz 2 finden Anwendung.
+
 ### § 31b — Beginn und Dauer der Minderung
 
 (1) Der Auszahlungsanspruch mindert sich mit Beginn des Kalendermonats, der auf das Wirksamwerden des Verwaltungsaktes folgt, der die Pflichtverletzung und den Umfang der Minderung der Leistung feststellt. In den Fällen des § 31 Absatz 2 Nummer 3 tritt die Minderung mit Beginn der Sperrzeit oder mit dem Erlöschen des Anspruchs nach dem Dritten Buch ein. Die Feststellung der Minderung ist nur innerhalb von sechs Monaten ab dem Zeitpunkt der Pflichtverletzung zulässig.
 
-(2) Der Minderungszeitraum beträgt
+(2) Der Minderungszeitraum beträgt drei Monate. In den Fällen des § 31a Absatz 1 Satz 2 ist die Minderung ab dem Zeitpunkt der Pflichterfüllung oder der Erklärung der Bereitschaft zur Pflichterfüllung aufzuheben, soweit der Minderungszeitraum mindestens einen Monat betragen hat, andernfalls nach Ablauf dieses Monats.
 
-1. in den Fällen des § 31a Absatz 1 Satz 1 einen Monat,
-
-2. in den Fällen des § 31a Absatz 1 Satz 2 zwei Monate und
-
-3. in den Fällen des § 31a Absatz 1 Satz 3 jeweils drei Monate.
-
-(3) (weggefallen)
+(3) In den Fällen des § 31a Absatz 7 wird die Minderung nach Ablauf eines Minderungszeitraums von einem Monat aufgehoben, wenn die Möglichkeit der Arbeitsaufnahme nicht mehr besteht, spätestens aber mit dem Ablauf eines Zeitraums von zwei Monaten. Absatz 1 Satz 1 und 3 ist entsprechend anzuwenden.
 
 (4) Während der Minderung des Auszahlungsanspruchs besteht kein Anspruch auf ergänzende Hilfe zum Lebensunterhalt nach den Vorschriften des Zwölften Buches.
 
 ### § 32 — Meldeversäumnisse
 
-(1) Kommen Leistungsberechtigte trotz schriftlicher Belehrung über die Rechtsfolgen oder deren Kenntnis einer Aufforderung des zuständigen Trägers, sich bei ihm zu melden oder bei einem ärztlichen oder psychologischen Untersuchungstermin zu erscheinen, nicht nach, mindert sich das Bürgergeld jeweils um 10 Prozent des für sie nach § 20 maßgebenden Regelbedarfs. Dies gilt nicht, wenn Leistungsberechtigte einen wichtigen Grund für ihr Verhalten darlegen und nachweisen.
+(1) Kommen Leistungsberechtigte trotz schriftlicher Belehrung über die Rechtsfolgen oder deren Kenntnis einer Aufforderung des zuständigen Trägers, sich bei ihm zu melden oder bei einem ärztlichen oder psychologischen Untersuchungstermin zu erscheinen, wiederholt nicht nach, mindert sich das Grundsicherungsgeld jeweils um 30 Prozent des für sie nach § 20 maßgebenden Regelbedarfs. Dies gilt nicht, wenn Leistungsberechtigte einen wichtigen Grund für ihr Verhalten darlegen und nachweisen.
 
 (2) § 31a Absatz 2 bis 5 und § 31b Absatz 1 und 4 gelten entsprechend. Der Minderungszeitraum beträgt einen Monat.
+
+(3) Eine Minderung nach Absatz 1 Satz 1 erfolgt nicht in den Fällen des § 7b Absatz 4 Satz 1. In den Fällen des § 7b Absatz 4 Satz 5 ist der Regelbedarf in der nach Absatz 1 Satz 1 und Absatz 2 Satz 2 geminderten Höhe zu erbringen.
+
+(4) Liegen zum Zeitpunkt des ersten Meldeversäumnisses nach Absatz 1 Anhaltspunkte für eine psychische Erkrankung vor, die einer Überwindung oder Verringerung der Hilfebedürftigkeit entgegensteht, kann das Jobcenter erwerbsfähige Leistungsberechtigte zu einem ärztlichen oder psychologischen Untersuchungstermin verpflichten. § 59 und § 309 des Dritten Buches bleiben unberührt.
 
 ## Unterabschnitt 6: Verpflichtungen Anderer
 
@@ -1084,9 +1247,21 @@ Geht die leistungsberechtigte Person durch Zahlung an Anbieter in Vorleistung, i
 
 1. mit der oder dem Verpflichteten in einer Bedarfsgemeinschaft lebt,
 
-2. mit der oder dem Verpflichteten verwandt ist und den Unterhaltsanspruch nicht geltend macht; dies gilt nicht für Unterhaltsansprüche a)minderjähriger Leistungsberechtigter,b)Leistungsberechtigter, die das 25. Lebensjahr noch nicht vollendet und die Erstausbildung noch nicht abgeschlossen haben,gegen ihre Eltern, minderjähriger Leistungsberechtigter, Leistungsberechtigter, die das 25. Lebensjahr noch nicht vollendet und die Erstausbildung noch nicht abgeschlossen haben,
+2. mit der oder dem Verpflichteten verwandt ist und den Unterhaltsanspruch nicht geltend macht; dies gilt nicht für Unterhaltsansprüche
 
-3. in einem Kindschaftsverhältnis zur oder zum Verpflichteten steht und a)schwanger ist oderb)ihr leibliches Kind bis zur Vollendung seines sechsten Lebensjahres betreut. schwanger ist oder ihr leibliches Kind bis zur Vollendung seines sechsten Lebensjahres betreut.
+a) minderjähriger Leistungsberechtigter,
+
+b) Leistungsberechtigter, die das 25. Lebensjahr noch nicht vollendet und die Erstausbildung noch nicht abgeschlossen haben,
+
+gegen ihre Eltern,
+
+3. in einem Kindschaftsverhältnis zur oder zum Verpflichteten steht und
+
+a) schwanger ist oder
+
+b) ihr leibliches Kind bis zur Vollendung seines sechsten Lebensjahres betreut.
+
+Der Übergang ist auch ausgeschlossen, soweit der Unterhaltsanspruch durch laufende Zahlung erfüllt wird. Der Anspruch geht nur über, soweit das Einkommen und Vermögen der unterhaltsverpflichteten Person das nach den §§ 11 bis 12 zu berücksichtigende Einkommen und Vermögen übersteigt.
 
 (3) Für die Vergangenheit können die Träger der Leistungen nach diesem Buch außer unter den Voraussetzungen des bürgerlichen Rechts nur von der Zeit an den Anspruch geltend machen, zu welcher sie der oder dem Verpflichteten die Erbringung der Leistung schriftlich mitgeteilt haben. Wenn die Leistung voraussichtlich auf längere Zeit erbracht werden muss, können die Träger der Leistungen nach diesem Buch bis zur Höhe der bisherigen monatlichen Aufwendungen auch auf künftige Leistungen klagen.
 
@@ -1172,6 +1347,8 @@ Keine aufschiebende Wirkung haben Widerspruch und Anfechtungsklage gegen einen V
 
 2. anstelle des Zeitraums von vier Jahren nach Absatz 4 Satz 1 ein Zeitraum von einem Jahr tritt.
 
+Abweichend von Satz 1 gelten die §§ 45, 47 und 48 des Zehnten Buches mit der Maßgabe, dass ein Verwaltungsakt mit Wirkung für die Vergangenheit nicht aufzuheben ist, wenn sich ausschließlich Erstattungsforderungen nach § 50 Absatz 1 des Zehnten Buches von insgesamt weniger als 50 Euro für die Gesamtheit der Mitglieder der Bedarfsgemeinschaft ergäben. Bei der Prüfung der Aufhebung nach Satz 3 sind Umstände, die bereits Gegenstand einer vorherigen Prüfung nach Satz 3 waren, nicht zu berücksichtigen. Die Sätze 3 und 4 gelten in den Fällen des § 50 Absatz 2 des Zehnten Buches entsprechend.
+
 (2) Entsprechend anwendbar sind die Vorschriften des Dritten Buches über
 
 1. (weggefallen)
@@ -1182,13 +1359,15 @@ Keine aufschiebende Wirkung haben Widerspruch und Anfechtungsklage gegen einen V
 
 4. die vorläufige Zahlungseinstellung nach § 331 mit der Maßgabe, dass die Träger auch zur teilweisen Zahlungseinstellung berechtigt sind, wenn sie von Tatsachen Kenntnis erhalten, die zu einem geringeren Leistungsanspruch führen;
 
-5. die Erstattung von Beiträgen zur Kranken-, Renten- und Pflegeversicherung (§ 335 Absatz 1, 2 und 5); § 335 Absatz 1 Satz 1 und Absatz 5 in Verbindung mit Absatz 1 Satz 1 ist nicht anwendbar, wenn in einem Kalendermonat für mindestens einen Tag rechtmäßig Bürgergeld nach § 19 Absatz 1 Satz 1 gewährt wurde; in den Fällen des § 335 Absatz 1 Satz 2 und Absatz 5 in Verbindung mit Absatz 1 Satz 2 besteht kein Beitragserstattungsanspruch.
+5. die Erstattung von Beiträgen zur Kranken-, Renten- und Pflegeversicherung (§ 335 Absatz 1, 2 und 5); § 335 Absatz 1 Satz 1 und Absatz 5 in Verbindung mit Absatz 1 Satz 1 ist nicht anwendbar, wenn in einem Kalendermonat für mindestens einen Tag rechtmäßig Grundsicherungsgeld nach § 19 Absatz 1 Satz 1 gewährt wurde; in den Fällen des § 335 Absatz 1 Satz 2 und Absatz 5 in Verbindung mit Absatz 1 Satz 2 besteht kein Beitragserstattungsanspruch.
 
 (3) Liegen die in § 44 Absatz 1 Satz 1 des Zehnten Buches genannten Voraussetzungen für die Rücknahme eines rechtswidrigen nicht begünstigenden Verwaltungsaktes vor, weil dieser auf einer Rechtsnorm beruht, die nach Erlass des Verwaltungsaktes
 
 1. durch eine Entscheidung des Bundesverfassungsgerichts für nichtig oder für unvereinbar mit dem Grundgesetz erklärt worden ist oder
 
 2. in ständiger Rechtsprechung anders als durch den für die jeweilige Leistungsart zuständigen Träger der Grundsicherung für Arbeitsuchende ausgelegt worden ist,
+
+so ist der Verwaltungsakt, wenn er unanfechtbar geworden ist, nur mit Wirkung für die Zeit nach der Entscheidung des Bundesverfassungsgerichts oder ab dem Bestehen der ständigen Rechtsprechung zurückzunehmen. Bei der Unwirksamkeit einer Satzung oder einer anderen im Rang unter einem Landesgesetz stehenden Rechtsvorschrift, die nach § 22a Absatz 1 und dem dazu ergangenen Landesgesetz erlassen worden ist, ist abweichend von Satz 1 auf die Zeit nach der Entscheidung durch das Landessozialgericht abzustellen.
 
 (4) Der Verwaltungsakt, mit dem über die Gewährung von Leistungen nach diesem Buch abschließend entschieden wurde, ist mit Wirkung für die Zukunft ganz aufzuheben, wenn in den tatsächlichen Verhältnissen der leistungsberechtigten Person Änderungen eintreten, aufgrund derer nach Maßgabe des § 41a vorläufig zu entscheiden wäre.
 
@@ -1206,7 +1385,7 @@ Keine aufschiebende Wirkung haben Widerspruch und Anfechtungsklage gegen einen V
 
 ### § 40a — Erstattungsanspruch
 
-Wird einer leistungsberechtigten Person für denselben Zeitraum, für den ein Träger der Grundsicherung für Arbeitsuchende Leistungen nach diesem Buch erbracht hat, eine andere Sozialleistung bewilligt, so steht dem Träger der Grundsicherung für Arbeitsuchende unter den Voraussetzungen des § 104 des Zehnten Buches ein Erstattungsanspruch gegen den anderen Sozialleistungsträger zu. Der Erstattungsanspruch besteht auch, soweit die Erbringung des Arbeitslosengeldes II allein auf Grund einer nachträglich festgestellten vollen Erwerbsminderung rechtswidrig war oder rückwirkend eine Rente wegen Alters oder eine Knappschaftsausgleichsleistung zuerkannt wird. Die §§ 106 bis 114 des Zehnten Buches gelten entsprechend. § 44a Absatz 3 bleibt unberührt.
+Wird einer leistungsberechtigten Person für denselben Zeitraum, für den ein Träger der Grundsicherung für Arbeitsuchende Leistungen nach diesem Buch erbracht hat, eine andere Sozialleistung bewilligt, so steht dem Träger der Grundsicherung für Arbeitsuchende unter den Voraussetzungen des § 104 des Zehnten Buches ein Erstattungsanspruch gegen den anderen Sozialleistungsträger zu. Der Erstattungsanspruch besteht auch, soweit die Erbringung des Grundsicherungsgeldes allein auf Grund einer nachträglich festgestellten vollen Erwerbsminderung rechtswidrig war oder rückwirkend eine Rente wegen Alters oder eine Knappschaftsausgleichsleistung zuerkannt wird. Die §§ 106 bis 114 des Zehnten Buches gelten entsprechend. § 44a Absatz 3 bleibt unberührt.
 
 ### § 41 — Berechnung der Leistungen und Bewilligungszeitraum
 
@@ -1220,6 +1399,8 @@ Wird einer leistungsberechtigten Person für denselben Zeitraum, für den ein Tr
 
 2. die Aufwendungen für die Unterkunft und Heizung unangemessen sind.
 
+Die Festlegung des Bewilligungszeitraums erfolgt einheitlich für die Entscheidung über die Leistungsansprüche aller Mitglieder einer Bedarfsgemeinschaft. Wird mit dem Bescheid über Leistungen zur Sicherung des Lebensunterhalts nicht auch über die Leistungen zur Deckung der Bedarfe nach § 28 Absatz 2, 4, 6 und 7 entschieden, ist die oder der Leistungsberechtigte in dem Bescheid über Leistungen zur Sicherung des Lebensunterhalts darauf hinzuweisen, dass die Entscheidung über Leistungen zur Deckung der Bedarfe nach § 28 Absatz 2, 4, 6 und 7 gesondert erfolgt.
+
 ### § 41a — Vorläufige Entscheidung
 
 (1) Über die Erbringung von Geld- und Sachleistungen ist vorläufig zu entscheiden, wenn
@@ -1228,9 +1409,11 @@ Wird einer leistungsberechtigten Person für denselben Zeitraum, für den ein Tr
 
 2. ein Anspruch auf Geld- und Sachleistungen dem Grunde nach besteht und zur Feststellung seiner Höhe voraussichtlich längere Zeit erforderlich ist.
 
+Besteht eine Bedarfsgemeinschaft aus mehreren Personen, ist unter den Voraussetzungen des Satzes 1 über den Leistungsanspruch aller Mitglieder der Bedarfsgemeinschaft vorläufig zu entscheiden. Eine vorläufige Entscheidung ergeht nicht, wenn Leistungsberechtigte die Umstände, die einer sofortigen abschließenden Entscheidung entgegenstehen, zu vertreten haben.
+
 (2) Der Grund der Vorläufigkeit ist anzugeben. Die vorläufige Leistung ist so zu bemessen, dass der monatliche Bedarf der Leistungsberechtigten zur Sicherung des Lebensunterhalts gedeckt ist; davon ist auszugehen, wenn das vorläufig berücksichtigte Einkommen voraussichtlich höchstens in Höhe des Absetzbetrages nach § 11b Absatz 1 Satz 1 Nummer 6 von dem nach Satz 3 zugrunde zu legenden Einkommen abweicht. Hierbei sind die im Zeitpunkt der Entscheidung bekannten und prognostizierten Verhältnisse zugrunde zu legen. Soweit die vorläufige Entscheidung nach Absatz 1 rechtswidrig ist, ist sie für die Zukunft zurückzunehmen. § 45 Absatz 2 des Zehnten Buches findet keine Anwendung.
 
-(3) Die Träger der Grundsicherung für Arbeitsuchende entscheiden abschließend über den monatlichen Leistungsanspruch, sofern die vorläufig bewilligte Leistung nicht der abschließend festzustellenden entspricht oder die leistungsberechtigte Person eine abschließende Entscheidung beantragt. Die leistungsberechtigte Person und die mit ihr in Bedarfsgemeinschaft lebenden Personen sind nach Ablauf des Bewilligungszeitraums verpflichtet, die von den Trägern der Grundsicherung für Arbeitsuchende zum Erlass einer abschließenden Entscheidung geforderten leistungserheblichen Tatsachen nachzuweisen; die §§ 60, 61, 65 und 65a des Ersten Buches gelten entsprechend. Kommen die leistungsberechtigte Person oder die mit ihr in Bedarfsgemeinschaft lebenden Personen ihrer Nachweis- oder Auskunftspflicht bis zur abschließenden Entscheidung nicht, nicht vollständig oder trotz angemessener Fristsetzung und schriftlicher Belehrung über die Rechtsfolgen nicht fristgemäß nach, setzen die Träger der Grundsicherung für Arbeitsuchende den Leistungsanspruch für diejenigen Kalendermonate nur in der Höhe abschließend fest, in welcher seine Voraussetzungen ganz oder teilweise nachgewiesen wurden. Für die übrigen Kalendermonate wird festgestellt, dass ein Leistungsanspruch nicht bestand.
+(3) Die Träger der Grundsicherung für Arbeitsuchende entscheiden abschließend über den monatlichen Leistungsanspruch, sofern die vorläufig bewilligte Leistung nicht der abschließend festzustellenden entspricht oder die leistungsberechtigte Person eine abschließende Entscheidung beantragt. Die leistungsberechtigte Person und die mit ihr in Bedarfsgemeinschaft lebenden Personen sind nach Ablauf des Bewilligungszeitraums verpflichtet, die von den Trägern der Grundsicherung für Arbeitsuchende zum Erlass einer abschließenden Entscheidung geforderten leistungserheblichen Tatsachen nachzuweisen; die §§ 60, 61, 65 und 65a des Ersten Buches gelten entsprechend. Kommen die leistungsberechtigte Person oder die mit ihr in Bedarfsgemeinschaft lebenden Personen ihrer Nachweis- oder Auskunftspflicht bis zur abschließenden Entscheidung nicht, nicht vollständig oder trotz angemessener Fristsetzung und schriftlicher Belehrung über die Rechtsfolgen nicht fristgemäß nach, setzen die Träger der Grundsicherung für Arbeitsuchende den Leistungsanspruch für diejenigen Kalendermonate nur in der Höhe abschließend fest, in welcher seine Voraussetzungen ganz oder teilweise nachgewiesen wurden. Für die übrigen Kalendermonate wird festgestellt, dass ein Leistungsanspruch nicht bestand. Die Berücksichtigung von Nachweisen und Auskünften, die zur abschließenden Entscheidung über den Leistungsanspruch nach Abschluss des Verwaltungsverfahrens, spätestens am Tag nach Bekanntgabe des Widerspruchsbescheides, zugegangen sind, ist ausgeschlossen.
 
 (4) Die abschließende Entscheidung nach Absatz 3 soll nach Ablauf des Bewilligungszeitraums erfolgen.
 
@@ -1247,6 +1430,8 @@ Wird einer leistungsberechtigten Person für denselben Zeitraum, für den ein Tr
 1. die Vereinbarkeit einer Vorschrift dieses Buches, von der die Entscheidung über den Antrag abhängt, mit höherrangigem Recht Gegenstand eines Verfahrens bei dem Bundesverfassungsgericht oder dem Gerichtshof der Europäischen Union ist oder
 
 2. eine entscheidungserhebliche Rechtsfrage von grundsätzlicher Bedeutung Gegenstand eines Verfahrens beim Bundessozialgericht ist.
+
+Absatz 2 Satz 1, Absatz 3 Satz 2 bis 4 sowie Absatz 6 gelten entsprechend.
 
 ### § 42 — Fälligkeit, Auszahlung und Unpfändbarkeit der Leistungen
 
@@ -1266,7 +1451,7 @@ Wird einer leistungsberechtigten Person für denselben Zeitraum, für den ein Tr
 
 ### § 42a — Darlehen
 
-(1) Darlehen werden nur erbracht, wenn ein Bedarf weder durch Vermögen nach § 12 Absatz 2 und 4 Satz 1 noch auf andere Weise gedeckt werden kann. Darlehen können an einzelne Mitglieder von Bedarfsgemeinschaften oder an mehrere gemeinsam vergeben werden. Die Rückzahlungsverpflichtung trifft die Darlehensnehmer.
+(1) Darlehen werden nur erbracht, wenn ein Bedarf weder durch Vermögen nach § 12 Absatz 2 Satz 1 noch auf andere Weise gedeckt werden kann. Darlehen können an einzelne Mitglieder von Bedarfsgemeinschaften oder an mehrere gemeinsam vergeben werden. Die Rückzahlungsverpflichtung trifft die Darlehensnehmer.
 
 (2) Solange Darlehensnehmer Leistungen zur Sicherung des Lebensunterhalts beziehen, werden Rückzahlungsansprüche aus Darlehen ab dem Monat, der auf die Auszahlung folgt, durch monatliche Aufrechnung in Höhe von 5 Prozent des maßgebenden Regelbedarfs getilgt. § 43 Absatz 3 gilt entsprechend. Die Aufrechnung ist gegenüber den Darlehensnehmern schriftlich durch Verwaltungsakt zu erklären. Satz 1 gilt nicht, soweit Leistungen zur Sicherung des Lebensunterhalts als Darlehen erbracht werden oder soweit bereits gemäß § 43 in Höhe von mehr als 20 Prozent des für die Darlehensnehmer maßgebenden Regelbedarfs gegen deren Ansprüche auf Geldleistungen zur Sicherung des Lebensunterhalts aufgerechnet wird.
 
@@ -1280,7 +1465,7 @@ Wird einer leistungsberechtigten Person für denselben Zeitraum, für den ein Tr
 
 ### § 43 — Aufrechnung
 
-(1) Die Jobcenter können gegen Ansprüche von leistungsberechtigten Personen auf Geldleistungen zur Sicherung des Lebensunterhalts aufrechnen mit
+(1) Die Jobcenter können gegen Ansprüche leistungsberechtigter Personen auf Geldleistungen zur Sicherung des Lebensunterhalts aufrechnen mit
 
 1. Erstattungsansprüchen nach § 50 des Zehnten Buches,
 
@@ -1289,6 +1474,8 @@ Wird einer leistungsberechtigten Person für denselben Zeitraum, für den ein Tr
 3. Erstattungsansprüchen nach § 34b oder
 
 4. Erstattungsansprüchen nach § 41a Absatz 6 Satz 3.
+
+Die Jobcenter rechnen gegen Ansprüche von leistungsberechtigten Personen auf Geldleistungen zur Sicherung des Lebensunterhalts mit Erstattungs- oder Ersatzansprüchen nach Satz 1 auf, wenn nach § 24 Absatz 2 Nummer 7 des Zehnten Buches von einer Anhörung abgesehen werden kann.
 
 (2) Die Höhe der Aufrechnung beträgt bei Erstattungsansprüchen, die auf § 41a oder auf § 48 Absatz 1 Satz 2 Nummer 3 in Verbindung mit § 50 des Zehnten Buches beruhen, 10 Prozent des für die leistungsberechtigte Person maßgebenden Regelbedarfs, in den übrigen Fällen 30 Prozent. Die Aufrechnung, die zusammen mit bereits laufenden Aufrechnungen nach Absatz 1 und nach § 42a Absatz 2 insgesamt 30 Prozent des maßgebenden Regelbedarfs übersteigen würde, ist unzulässig.
 
@@ -1315,6 +1502,8 @@ Die Träger von Leistungen nach diesem Buch dürfen Ansprüche erlassen, wenn de
 2. ein anderer Träger, der bei voller Erwerbsminderung zuständig wäre, oder
 
 3. die Krankenkasse, die bei Erwerbsfähigkeit Leistungen der Krankenversicherung zu erbringen hätte.
+
+Der Widerspruch ist zu begründen. Im Widerspruchsfall entscheidet die Agentur für Arbeit, nachdem sie eine gutachterliche Stellungnahme eingeholt hat. Die gutachterliche Stellungnahme erstellt der nach § 109a Absatz 4 des Sechsten Buches zuständige Träger der Rentenversicherung. Die Agentur für Arbeit ist bei der Entscheidung über den Widerspruch an die gutachterliche Stellungnahme nach Satz 5 gebunden. Bis zu der Entscheidung über den Widerspruch erbringen die Agentur für Arbeit und der kommunale Träger bei Vorliegen der übrigen Voraussetzungen Leistungen der Grundsicherung für Arbeitsuchende.
 
 (1a) Der Einholung einer gutachterlichen Stellungnahme nach Absatz 1 Satz 4 bedarf es nicht, wenn der zuständige Träger der Rentenversicherung bereits nach § 109a Absatz 2 Satz 2 des Sechsten Buches eine gutachterliche Stellungnahme abgegeben hat. Die Agentur für Arbeit ist an die gutachterliche Stellungnahme gebunden.
 
@@ -1414,6 +1603,18 @@ Die Träger von Leistungen nach diesem Buch dürfen Ansprüche erlassen, wenn de
 
 (5) Auf Beschluss der Trägerversammlung kann die Befugnis nach Absatz 1 auf die Bundesagentur zurückübertragen werden.
 
+(6) Über einen Passiv-Aktiv-Transfer können Förderungen in Höhe von 50 Prozent aus Mitteln für Leistungen nach den §§ 20 und 21 finanziert werden,
+
+1. zur Aufnahme einer sozialversicherungspflichtigen Beschäftigung nach § 16 Absatz 1 Satz 2 Nummer 5,
+
+2. zur Aufnahme einer sozialversicherungspflichtigen Beschäftigung oder selbständigen Erwerbstätigkeit nach § 16b,
+
+3. zur Eingliederung von Langzeitleistungsbeziehenden nach § 16e und
+
+4. zur Teilhabe am Arbeitsmarkt nach § 16i.
+
+Die Finanzierung nach Satz 1 ist bis zur Höhe des dadurch im konkreten Einzelfall eingesparten Grundsicherungsgeldes und Bundesanteils an den Kosten der Unterkunft und Heizung (Passiv-Aktiv-Transfer), insgesamt auf höchstens 700 Millionen Euro pro Jahr begrenzt.
+
 ### § 44g — Zuweisung von Tätigkeiten bei der gemeinsamen Einrichtung
 
 (1) Beamtinnen und Beamten sowie Arbeitnehmerinnen und Arbeitnehmern der Träger und der nach § 6 Absatz 2 Satz 1 herangezogenen Gemeinden und Gemeindeverbände können mit Zustimmung der Geschäftsführerin oder des Geschäftsführers der gemeinsamen Einrichtung nach den beamten- und tarifrechtlichen Regelungen Tätigkeiten bei den gemeinsamen Einrichtungen zugewiesen werden; diese Zuweisung kann auch auf Dauer erfolgen. Die Zuweisung ist auch ohne Zustimmung der Beamtinnen und Beamten sowie Arbeitnehmerinnen und Arbeitnehmer zulässig, wenn dringende dienstliche Interessen es erfordern.
@@ -1429,6 +1630,8 @@ Die Träger von Leistungen nach diesem Buch dürfen Ansprüche erlassen, wenn de
 1. aus dienstlichen Gründen mit einer Frist von drei Monaten,
 
 2. auf Verlangen der Beamtin, des Beamten, der Arbeitnehmerin oder des Arbeitnehmers aus wichtigem Grund jederzeit
+
+beendet werden. Die Geschäftsführerin oder der Geschäftsführer kann der Beendigung nach Nummer 2 aus zwingendem dienstlichem Grund widersprechen.
 
 ### § 44h — Personalvertretung
 
@@ -1504,9 +1707,19 @@ In der gemeinsamen Einrichtung wird eine Gleichstellungsbeauftragte bestellt. Da
 
 1. die landesspezifischen Werte nach Absatz 8 Satz 1 jährlich für das Folgejahr festzulegen und für das laufende Jahr rückwirkend anzupassen,
 
-2. die weiteren landesspezifischen Werte nach Absatz 9 a)im Jahr 2019 für das Jahr 2020 festzulegen sowie für das laufende Jahr 2019 und das Vorjahr 2018 rückwirkend anzupassen,b)im Jahr 2020 für das Jahr 2021 festzulegen sowie für das laufende Jahr 2020 und das Vorjahr 2019 rückwirkend anzupassen,c)im Jahr 2021 für das laufende Jahr 2021 und das Vorjahr 2020 rückwirkend anzupassen,d)im Jahr 2022 für das Vorjahr 2021 rückwirkend anzupassen sowie im Jahr 2019 für das Jahr 2020 festzulegen sowie für das laufende Jahr 2019 und das Vorjahr 2018 rückwirkend anzupassen, im Jahr 2020 für das Jahr 2021 festzulegen sowie für das laufende Jahr 2020 und das Vorjahr 2019 rückwirkend anzupassen, im Jahr 2021 für das laufende Jahr 2021 und das Vorjahr 2020 rückwirkend anzupassen, im Jahr 2022 für das Vorjahr 2021 rückwirkend anzupassen sowie
+2. die weiteren landesspezifischen Werte nach Absatz 9
+
+a) im Jahr 2019 für das Jahr 2020 festzulegen sowie für das laufende Jahr 2019 und das Vorjahr 2018 rückwirkend anzupassen,
+
+b) im Jahr 2020 für das Jahr 2021 festzulegen sowie für das laufende Jahr 2020 und das Vorjahr 2019 rückwirkend anzupassen,
+
+c) im Jahr 2021 für das laufende Jahr 2021 und das Vorjahr 2020 rückwirkend anzupassen,
+
+d) im Jahr 2022 für das Vorjahr 2021 rückwirkend anzupassen sowie
 
 3. die landesspezifischen Beteiligungsquoten jährlich für das Folgejahr festzulegen und für das laufende Jahr rückwirkend anzupassen sowie in den Jahren 2019 bis 2022 für das jeweilige Vorjahr rückwirkend anzupassen.
+
+Die Festlegung und Anpassung der Werte nach Satz 1 Nummer 1 erfolgen in Höhe des jeweiligen Wertes nach Absatz 8 Satz 2 des abgeschlossenen Vorjahres. Für die Festlegung und Anpassung der Werte nach Satz 1 Nummer 2 werden auf der Grundlage statistischer Daten die Vorjahresausgaben eines Landes für Leistungen nach § 22 Absatz 1 für solche Bedarfsgemeinschaften ermittelt, in denen mindestens eine erwerbsfähige leistungsberechtigte Person, die nicht vor Oktober 2015 erstmals leistungsberechtigt war, über eine Aufenthaltsgestattung, eine Duldung oder eine Aufenthaltserlaubnis aus völkerrechtlichen, humanitären oder politischen Gründen nach den §§ 22 bis 26 des Aufenthaltsgesetzes verfügt. Bei der Ermittlung der Vorjahresausgaben nach Satz 3 ist nur der Teil zu berücksichtigen, der nicht vom Bund auf Basis der geltenden landesspezifischen Werte nach Absatz 6 erstattet wurde. Die Festlegung und Anpassung der Werte nach Satz 1 Nummer 2 erfolgen in Höhe des prozentualen Verhältnisses der nach den Sätzen 3 und 4 abgegrenzten Ausgaben zu den entsprechenden Vorjahresausgaben eines Landes für die Leistungen nach § 22 Absatz 1 für alle Bedarfsgemeinschaften. Soweit die Festlegung und Anpassung nach Satz 1 Nummer 1 und 2 zu landesspezifischen Beteiligungsquoten führen, auf Grund derer sich der Bund mit mehr als 74 Prozent an den bundesweiten Gesamtausgaben für die Leistungen nach § 22 Absatz 1 beteiligt, sind die Werte nach Absatz 7 proportional in dem Umfang zu mindern, dass die Beteiligung an den bundesweiten Gesamtausgaben für die Leistungen nach § 22 Absatz 1 nicht mehr als 74 Prozent beträgt. Soweit eine vollständige Minderung nach Satz 6 nicht ausreichend ist, sind anschließend die Werte nach Absatz 9 proportional in dem Umfang zu mindern, dass die Beteiligung an den bundesweiten Gesamtausgaben für die Leistungen nach § 22 Absatz 1 nicht mehr als 74 Prozent beträgt.
 
 (11) Die Anteile des Bundes an den Leistungen nach § 22 Absatz 1 werden den Ländern erstattet. Der Abruf der Erstattungen ist höchstens zweimal monatlich zulässig. Soweit eine Bundesbeteiligung für Zahlungen geltend gemacht wird, die wegen des fristgerechten Eingangs beim Empfänger bereits am Ende eines Haushaltsjahres geleistet wurden, aber erst im folgenden Haushaltsjahr fällig werden, ist die für das folgende Haushaltsjahr geltende Bundesbeteiligung maßgeblich. Im Rahmen der rückwirkenden Anpassung nach Absatz 10 Satz 1 wird die Differenz, die sich aus der Anwendung der bis zur Anpassung geltenden landesspezifischen Beteiligungsquoten und der durch die Verordnung rückwirkend geltenden landesspezifischen Beteiligungsquoten ergibt, zeitnah im Erstattungsverfahren ausgeglichen. Die Gesamtausgaben für die Leistungen nach § 28 sowie nach § 6b des Bundeskindergeldgesetzes sowie die Gesamtausgaben für Leistungen nach § 22 Absatz 1 sind durch die Länder bis zum 31. März des Folgejahres zu ermitteln und dem Bundesministerium für Arbeit und Soziales mitzuteilen. Bei der Ermittlung ist maßgebend, dass diese Ausgaben im entsprechenden Jahr vom kommunalen Träger tatsächlich geleistet wurden; davon abweichend sind geleistete Ausgaben in Fällen des Satzes 3 den Gesamtausgaben des Jahres zuzurechnen, in dem sie fällig geworden sind. Die Ausgaben nach Satz 6 sind um entsprechende Einnahmen für die jeweiligen Leistungen im entsprechenden Jahr zu mindern. Die Länder gewährleisten, dass geprüft wird, dass die Ausgaben der kommunalen Träger nach Satz 5 begründet und belegt sind und den Grundsätzen der Wirtschaftlichkeit und Sparsamkeit entsprechen.
 
@@ -1547,6 +1760,8 @@ In der gemeinsamen Einrichtung wird eine Gleichstellungsbeauftragte bestellt. Da
 3. das Bundesministerium für Arbeit und Soziales mit der zuständigen Landesbehörde sowie
 
 4. die zuständige Landesbehörde mit den zugelassenen kommunalen Trägern
+
+Vereinbarungen ab. Die Vereinbarungen nach Satz 1 Nummer 2 bis 4 umfassen alle Leistungen dieses Buches. Die Beratungen über die Vereinbarung nach Satz 1 Nummer 3 führen die Kooperationsausschüsse nach § 18b. Im Bund-Länder-Ausschuss nach § 18c wird für die Vereinbarungen nach diesem Absatz über einheitliche Grundlagen beraten.
 
 (2) Die Vereinbarungen werden nach Beschlussfassung des Bundestages über das jährliche Haushaltsgesetz abgeschlossen.
 
@@ -1592,6 +1807,20 @@ Gemeinsame Einrichtungen und zugelassene kommunale Träger dürfen die ihnen nac
 
 3. Feststellung von Angebot und Nachfrage auf dem Ausbildungsmarkt.
 
+Die zu diesen Zwecken übermittelten Daten sind spätestens zum Ende des Kalenderjahres zu löschen.
+
+### § 50b — Zentral verwaltete Verfahren der Informationstechnik
+
+(1) Die Bundesagentur kann neue Technologien erproben, um die Wirtschaftlichkeit der Entwicklung oder Weiterentwicklung eines zentral verwalteten Verfahrens der Informationstechnik zu bewerten.
+
+(2) Die Bundesagentur verfolgt bei der Entwicklung und Weiterentwicklung zentral verwalteter Verfahren der Informationstechnik und hierfür erforderlicher Basisdienste folgende Ziele:
+
+1. nutzerinnen- und nutzerzentrierte Entwicklung und Ausgestaltung von elektronischen Verwaltungsleistungen und -abläufen;
+
+2. Ende-zu-Ende Digitalisierung und Automatisierung von Verwaltungsverfahren;
+
+3. Entwicklung und Betrieb informationstechnischer Infrastrukturen, die eine zügige Anpassung zentral verwalteter Verfahren der Informationstechnik an gesetzliche Vorgaben sicherstellen.
+
 ### § 51 — Verarbeitung von Sozialdaten durch nicht-öffentliche Stellen
 
 Die Träger der Leistungen nach diesem Buch dürfen abweichend von § 80 Absatz 3 des Zehnten Buches zur Erfüllung ihrer Aufgaben nach diesem Buch einschließlich der Erbringung von Leistungen zur Eingliederung in Arbeit und Bekämpfung von Leistungsmissbrauch nicht-öffentliche Stellen mit der Verarbeitung von Sozialdaten beauftragen.
@@ -1632,11 +1861,13 @@ Jeder Person, die Leistungen nach diesem Gesetz bezieht, wird einmalig eine eind
 
 3. ob und welche Daten nach § 45d Absatz 1 und § 45e des Einkommensteuergesetzes an das Bundeszentralamt für Steuern übermittelt worden sind,
 
-4. ob und in welcher Höhe ein Kapital nach § 12 Absatz 2 Satz 1 Nummer 2 nicht mehr dem Zweck einer geförderten zusätzlichen Altersvorsorge im Sinne des § 10a oder des Abschnitts XI des Einkommensteuergesetzes dient,
+4. ob und in welcher Höhe ein Kapital nach § 12 Absatz 1 Satz 2 Nummer 3 nicht mehr dem Zweck einer geförderten zusätzlichen Altersvorsorge im Sinne des § 10a oder des Abschnitts XI des Einkommensteuergesetzes dient,
 
 5. ob und in welcher Höhe und für welche Zeiträume von ihnen Leistungen der Bundesagentur als Träger der Arbeitsförderung nach dem Dritten Buch bezogen werden oder wurden,
 
 6. ob und in welcher Höhe und für welche Zeiträume von ihnen Leistungen anderer Träger der Grundsicherung für Arbeitsuchende bezogen werden oder wurden.
+
+Satz 1 gilt entsprechend für nicht leistungsberechtigte Personen, die mit Personen, die Leistungen nach diesem Buch beziehen, in einer Bedarfsgemeinschaft leben. Abweichend von Satz 1 können die dort genannten Träger die Überprüfung nach Satz 1 Nummer 2 zum ersten jedes Kalendermonats durchführen.
 
 (2) Zur Durchführung des automatisierten Datenabgleichs dürfen die Träger der Leistungen nach diesem Buch die folgenden Daten einer Person, die Leistungen nach diesem Buch bezieht, an die in Absatz 1 genannten Stellen übermitteln:
 
@@ -1706,6 +1937,8 @@ Jeder Person, die Leistungen nach diesem Gesetz bezieht, wird einmalig eine eind
 
 2. spätestens vor Ablauf des dritten Kalendertages nach Eintritt der Arbeitsunfähigkeit eine ärztliche Bescheinigung über die Arbeitsunfähigkeit und deren voraussichtliche Dauer vorzulegen.
 
+§ 31 Absatz 1 findet keine Anwendung. Die Agentur für Arbeit ist berechtigt, die Vorlage der ärztlichen Bescheinigung früher zu verlangen. Dauert die Arbeitsunfähigkeit länger als in der Bescheinigung angegeben, so ist der Agentur für Arbeit eine neue ärztliche Bescheinigung vorzulegen. Die Bescheinigungen müssen einen Vermerk des behandelnden Arztes darüber enthalten, dass dem Träger der Krankenversicherung unverzüglich eine Bescheinigung über die Arbeitsunfähigkeit mit Angaben über den Befund und die voraussichtliche Dauer der Arbeitsunfähigkeit übersandt wird. Zweifelt die Agentur für Arbeit an der Arbeitsunfähigkeit der oder des erwerbsfähigen Leistungsberechtigten, so gilt § 275 Absatz 1 Nummer 3b und Absatz 1a des Fünften Buches entsprechend. Zweifel an der Arbeitsunfähigkeit sind insbesondere anzunehmen, wenn Leistungsberechtigte Arbeitsunfähigkeitsbescheinigungen wiederholt zur Entschuldigung der Nichtwahrnehmung von Meldeterminen nach § 59 oder von Terminen bei potenziellen Arbeitgebern vorlegen.
+
 (2) Absatz 1 Satz 1 gilt nicht für erwerbsfähige Leistungsberechtigte, die einen Anspruch auf Arbeitslosengeld oder Teilarbeitslosengeld haben. Die Agentur für Arbeit kann erwerbsfähige Leistungsberechtigte im Einzelfall von der Verpflichtung nach Absatz 1 Satz 1 befreien. Sie soll erwerbsfähige Leistungsberechtigte befreien, sofern die Eingliederung in Arbeit oder Ausbildung hierdurch nicht gefährdet wird.
 
 (3) Die Bundesagentur erstattet den Krankenkassen die Kosten für die Begutachtung durch den Medizinischen Dienst nach Absatz 1 Satz 6. Die Bundesagentur und der Spitzenverband Bund der Krankenkassen vereinbaren das Nähere über das Verfahren und die Höhe der Kostenerstattung; der Medizinische Dienst Bund ist zu beteiligen. In der Vereinbarung kann auch eine pauschale Abgeltung der Kosten geregelt werden.
@@ -1724,7 +1957,7 @@ Arbeitgeber haben der Agentur für Arbeit auf deren Verlangen Auskunft über sol
 
 Die Vorschriften über die allgemeine Meldepflicht, § 309 des Dritten Buches, und über die Meldepflicht bei Wechsel der Zuständigkeit, § 310 des Dritten Buches, sind entsprechend anzuwenden.
 
-### § 60 — Auskunftspflicht und Mitwirkungspflicht Dritter
+### § 60 — Auskunfts-, Mitwirkungs- und Nachweispflicht Dritter
 
 (1) Wer jemandem, der Leistungen nach diesem Buch beantragt hat oder bezieht, Leistungen erbringt, die geeignet sind, diese Leistungen nach diesem Buch auszuschließen oder zu mindern, hat der Agentur für Arbeit auf Verlangen hierüber Auskunft zu erteilen, soweit es zur Durchführung der Aufgaben nach diesem Buch erforderlich ist.
 
@@ -1736,13 +1969,23 @@ Die Vorschriften über die allgemeine Meldepflicht, § 309 des Dritten Buches, u
 
 2. nach Absatz 2 zur Auskunft verpflichtet ist,
 
+beschäftigt, hat der Agentur für Arbeit auf Verlangen über die Beschäftigung, insbesondere über das Arbeitsentgelt, Auskunft zu erteilen, soweit es zur Durchführung der Aufgaben nach diesem Buch erforderlich ist.
+
 (4) Sind Einkommen oder Vermögen der Partnerin oder des Partners zu berücksichtigen, haben
 
 1. diese Partnerin oder dieser Partner,
 
 2. Dritte, die für diese Partnerin oder diesen Partner Guthaben führen oder Vermögensgegenstände verwahren,
 
+der Agentur für Arbeit auf Verlangen hierüber Auskunft zu erteilen, soweit es zur Durchführung der Aufgaben nach diesem Buch erforderlich ist. § 21 Absatz 3 Satz 4 des Zehnten Buches gilt entsprechend.
+
 (5) Wer jemanden, der Leistungen nach diesem Buch beantragt hat, bezieht oder bezogen hat, beschäftigt, hat der Agentur für Arbeit auf Verlangen Einsicht in Geschäftsbücher, Geschäftsunterlagen und Belege sowie in Listen, Entgeltverzeichnisse und Entgeltbelege für Heimarbeiterinnen oder Heimarbeiter zu gewähren, soweit es zur Durchführung der Aufgaben nach diesem Buch erforderlich ist.
+
+(6) Wer jemandem, der Leistungen nach diesem Buch beantragt hat, bezieht oder bezogen hat, eine Unterkunft zur Verfügung stellt, für die Aufwendungen als Bedarf nach § 22 Absatz 1 anerkannt werden, hat dem zuständigen Träger der Grundsicherung für Arbeitsuchende auf Verlangen hierüber Auskünfte zu erteilen, insbesondere über die Höhe etwaiger Entgelte, Dauer der Rechtsbeziehung, Anzahl der die Unterkunft Nutzenden und Abrechnungsmodalitäten, soweit dies zur Durchführung der Aufgaben nach diesem Buch erforderlich ist. Dasselbe gilt für Vermieter von Gewerberäumen oder Gewerbeflächen, die von den in Satz 1 genannten Personen zum Zwecke einer Erwerbstätigkeit angemietet werden. § 21 Absatz 3 Satz 4 des Zehnten Buches gilt entsprechend.
+
+(7) Wer Auskünfte nach den Absätzen 1 bis 6 erteilen muss, hat auf Verlangen des zuständigen Trägers entsprechende Beweismittel zu bezeichnen und vorzulegen, wenn die vorgelegten Auskünfte zur Sachverhaltsaufklärung nicht ausreichen.
+
+(8) Soweit für die in den Absätzen 1 bis 6 genannten Auskünfte Vordrucke vorgesehen sind, sollen diese benutzt werden.
 
 ### § 61 — Auskunftspflichten bei Leistungen zur Eingliederung in Arbeit
 
@@ -1754,6 +1997,14 @@ Die Vorschriften über die allgemeine Meldepflicht, § 309 des Dritten Buches, u
 
 2. eine Beurteilung ihrer Leistung und ihres Verhaltens durch den Maßnahmeträger zuzulassen.
 
+Die Maßnahmeträger sind verpflichtet,
+
+1. ihre Beurteilung der oder des Teilnehmenden unverzüglich der Agentur für Arbeit zu übermitteln,
+
+2. der für die einzelne Teilnehmerin oder den einzelnen Teilnehmer zuständigen Agentur für Arbeit kalendermonatlich die Fehltage der Teilnehmerin oder des Teilnehmers sowie die Gründe für die Fehltage mitzuteilen.
+
+Dabei haben sie jeweils die von der Agentur für Arbeit vorgegebenen Verfahren und Formate zu nutzen.
+
 ### § 62 — Schadenersatz
 
 Wer vorsätzlich oder fahrlässig
@@ -1761,6 +2012,18 @@ Wer vorsätzlich oder fahrlässig
 1. eine Einkommensbescheinigung nicht, nicht richtig oder nicht vollständig ausfüllt,
 
 2. eine Auskunft nach § 57 oder § 60 nicht, nicht richtig oder nicht vollständig erteilt,
+
+ist zum Ersatz des daraus entstehenden Schadens verpflichtet.
+
+### § 62a — Haftung des Arbeitgebers
+
+(1) Beschäftigt ein Arbeitgeber eine Person, die Leistungen nach diesem Buch erhält, ohne die Beschäftigung gemäß § 28a des Vierten Buches zu melden oder erfolgt die Meldung, ohne dass eine Beschäftigung tatsächlich ausgeübt wird oder werden soll, so ist der Arbeitgeber zum Ersatz der deswegen rechtswidrig erbrachten Leistungen verpflichtet. Die zu ersetzenden Leistungen sind schriftlich durch Verwaltungsakt festzusetzen.
+
+(2) Der zur Erstattung nach § 50 des Zehnten Buches verpflichtete Leistungsempfänger und der zum Ersatz nach Absatz 1 verpflichtete Arbeitgeber haften als Gesamtschuldner für die Leistungen, die nach § 50 des Zehnten Buches zu erstatten sind. Sachleistungen sind, auch wenn sie in Form eines Gutscheins erbracht wurden, in Geld zu ersetzen. Der Ersatzanspruch umfasst auch die geleisteten Beiträge zur Sozialversicherung entsprechend § 40 Absatz 2 Nummer 5.
+
+(3) § 34a Absatz 2 gilt entsprechend.
+
+(4) Die Absätze 1 und 2 sind entsprechend anzuwenden, wenn die Leistungen nach § 41a Absatz 6 Satz 3 zu erstatten sind.
 
 ## Kapitel 9: Straf- und Bußgeldvorschriften
 
@@ -1778,13 +2041,15 @@ Wer vorsätzlich oder fahrlässig
 
 5. entgegen § 60 Absatz 5 Einsicht nicht oder nicht rechtzeitig gewährt,
 
-6. entgegen § 60 Absatz 1 Satz 1 Nummer 1 des Ersten Buches eine Angabe nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht oder
+6. entgegen § 60 Absatz 7 ein Beweismittel nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vorlegt,
 
-7. entgegen § 60 Absatz 1 Satz 1 Nummer 2 des Ersten Buches eine Änderung in den Verhältnissen, die für einen Anspruch auf eine laufende Leistung erheblich ist, nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig mitteilt.
+7. entgegen § 60 Absatz 1 Satz 1 Nummer 1 des Ersten Buches eine Angabe nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht oder
 
-(1a) Die Bestimmungen des Absatzes 1 Nummer 1, 4, 5, 6 und 7 gelten auch in Verbindung mit § 6b Absatz 1 Satz 2 oder § 44b Absatz 1 Satz 2 erster Halbsatz.
+8. entgegen § 60 Absatz 1 Satz 1 Nummer 2 des Ersten Buches eine Änderung in den Verhältnissen, die für einen Anspruch auf eine laufende Leistung erheblich ist, nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig mitteilt.
 
-(2) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nummer 6 und 7 mit einer Geldbuße bis zu fünftausend Euro, in den übrigen Fällen mit einer Geldbuße bis zu zweitausend Euro geahndet werden.
+(1a) Die Bestimmungen des Absatzes 1 Nummer 1 und 4 bis 8 gelten auch in Verbindung mit § 6b Absatz 1 Satz 2 oder § 44b Absatz 1 Satz 2 erster Halbsatz.
+
+(2) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nummer 7 und 8 mit einer Geldbuße bis zu fünftausend Euro, in den übrigen Fällen mit einer Geldbuße bis zu zweitausend Euro geahndet werden.
 
 ### § 63a — (weggefallen)
 
@@ -1798,39 +2063,53 @@ Wer vorsätzlich oder fahrlässig
 
 (2) Verwaltungsbehörden im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten sind in den Fällen
 
-1. des § 63 Absatz 1 Nummer 1 bis 5 die gemeinsame Einrichtung oder der nach § 6a zugelassene kommunale Träger,
+1. des § 63 Absatz 1 Nummer 1 bis 6 die gemeinsame Einrichtung oder der nach § 6a zugelassene kommunale Träger,
 
-2. des § 63 Absatz 1 Nummer 6 und 7a)die gemeinsame Einrichtung oder der nach § 6a zugelassene kommunale Träger sowieb)die Behörden der Zollverwaltungjeweils für ihren Geschäftsbereich. die gemeinsame Einrichtung oder der nach § 6a zugelassene kommunale Träger sowie die Behörden der Zollverwaltung
+2. des § 63 Absatz 1 Nummer 7 und 8
 
-(3) Bei der Verfolgung und Ahndung der Ordnungswidrigkeiten nach § 63 Absatz 1 Nummer 6 und 7 arbeiten die Behörden nach Absatz 2 Nummer 2 mit den in § 2 Absatz 4 des Schwarzarbeitsbekämpfungsgesetzes genannten Behörden zusammen.
+a) die gemeinsame Einrichtung oder der nach § 6a zugelassene kommunale Träger sowie
+
+b) die Behörden der Zollverwaltung
+
+jeweils für ihren Geschäftsbereich.
+
+(3) Bei der Verfolgung und Ahndung der Ordnungswidrigkeiten nach § 63 Absatz 1 Nummer 7 und 8 arbeiten die Behörden nach Absatz 2 Nummer 2 mit den in § 2 Absatz 4 des Schwarzarbeitsbekämpfungsgesetzes genannten Behörden zusammen. Die gemeinsamen Einrichtungen und die zugelassenen kommunalen Träger unterrichten die zuständigen Behörden der Zollverwaltung, wenn sich im Einzelfall konkrete Anhaltspunkte für Schwarzarbeit im Sinne des § 1 Absatz 2 Satz 1 Nummer 3 und Satz 2 des Schwarzarbeitsbekämpfungsgesetzes oder eine Unterschreitung des gesetzlichen Mindestlohns nach dem Mindestlohngesetz ergeben. Die Aufgaben zur Zusammenarbeit mit den Behörden der Zollverwaltung nach § 6 Absatz 1 Satz 1 in Verbindung mit § 2 Absatz 4 Satz 1 Nummer 7 des Schwarzarbeitsbekämpfungsgesetzes und zur Zusammenarbeit in Bußgeldverfahren nach § 13 Absatz 2 in Verbindung mit § 8 des Schwarzarbeitsbekämpfungsgesetzes bleiben davon unberührt.
 
 (4) Soweit die gemeinsame Einrichtung Verwaltungsbehörde nach Absatz 2 ist, fließen die Geldbußen in die Bundeskasse. § 66 des Zehnten Buches gilt entsprechend. Die Bundeskasse trägt abweichend von § 105 Absatz 2 des Gesetzes über Ordnungswidrigkeiten die notwendigen Auslagen. Sie ist auch ersatzpflichtig im Sinne des § 110 Absatz 4 des Gesetzes über Ordnungswidrigkeiten.
+
+### § 64a — Unterstützung durch die Bundesagentur bei der Bekämpfung von organisiertem Leistungsmissbrauch
+
+(1) Die Bundesagentur unterstützt die gemeinsamen Einrichtungen bei der Bekämpfung des organisierten Leistungsmissbrauchs, insbesondere durch präventive, analytische und koordinierende Maßnahmen.
+
+(2) Die Zuständigkeit der Träger der Grundsicherung und die Aufgabenwahrnehmung der gemeinsamen Einrichtungen bleiben unberührt. Ergeben sich bei der Wahrnehmung der Aufgabe nach Absatz 1 Anhaltspunkte für nicht rechtmäßig erbrachte Leistungen, sind die für diese Leistungen zuständigen Stellen zu unterrichten. Die Bundesagentur kann auf regionaler oder zentraler Ebene die zuständigen Stellen im Einvernehmen bei der Wahrnehmung ihrer Aufgaben im Zusammenhang mit der Bekämpfung von organisiertem Leistungsmissbrauch unterstützen.
 
 ## Kapitel 11: Übergangs- und Schlussvorschriften
 
 ### § 65 — Übergangsregelungen aus Anlass des Zwölften Gesetzes zur Änderung des Zweiten Buches Sozialgesetzbuch und anderer Gesetze – Einführung eines Bürgergeldes
 
-(1) § 3 Absatz 2a in der bis zum 31. Dezember 2022 geltenden Fassung findet bis zur erstmaligen Erstellung eines Kooperationsplans nach § 15, spätestens bis zum Ablauf des 31. Dezember 2023, weiter Anwendung.
+(1) Sofern die Träger der Grundsicherung für Arbeitsuchende vor dem 1. Januar 2023 nach § 5 Absatz 3 Satz 1 Leistungsberechtigte aufgefordert haben, eine Rente wegen Alters vorzeitig in Anspruch zu nehmen, ist die Stellung eines entsprechenden Antrages durch die Träger nach diesem Buch nach dem 31. Dezember 2022 unzulässig.
 
-(2) Sofern die Träger der Grundsicherung für Arbeitsuchende vor dem 1. Januar 2023 nach § 5 Absatz 3 Satz 1 Leistungsberechtigte aufgefordert haben, eine Rente wegen Alters vorzeitig in Anspruch zu nehmen, ist die Stellung eines entsprechenden Antrages durch die Träger nach diesem Buch nach dem 31. Dezember 2022 unzulässig.
+(2) Zeiten eines Leistungsbezugs bis zum 31. Dezember 2022 bleiben bei den Karenzzeiten nach § 22 Absatz 1 Satz 2 unberücksichtigt.
 
-(3) Zeiten eines Leistungsbezugs bis zum 31. Dezember 2022 bleiben bei den Karenzzeiten nach § 12 Absatz 3 Satz 1 und § 22 Absatz 1 Satz 2 unberücksichtigt.
+(3) Abweichend von § 20 Absatz 1a Satz 3 SGB II ist für das Jahr 2023 auf den Betrag abzustellen, der sich aus der Tabelle in der Anlage zu § 28 SGB XII in Verbindung mit § 134 Absatz 2 SGB XII ergibt.
 
-(4) § 15 ist in der bis zum Ablauf des 30. Juni 2023 geltenden Fassung für bis zu diesem Zeitpunkt abgeschlossene Eingliederungsvereinbarungen bis zur erstmaligen Erstellung eines Kooperationsplans nach § 15, spätestens bis zum Ablauf des 31. Dezember 2023, weiter anzuwenden.
+(4) § 22 Absatz 1 Satz 2 gilt nicht in den Fällen, in denen in einem der vorangegangenen Bewilligungszeiträume für die aktuell bewohnte Unterkunft die angemessenen und nicht die tatsächlichen Aufwendungen als Bedarf anerkannt wurden.
 
-(5) Abweichend von § 20 Absatz 1a Satz 3 SGB II ist für das Jahr 2023 auf den Betrag abzustellen, der sich aus der Tabelle in der Anlage zu § 28 SGB XII in Verbindung mit § 134 Absatz 2 SGB XII ergibt.
+(4a) In den Fällen des Absatz 4 ist § 31 Absatz 1 Nummer 1 in der bis zum Ablauf des 30. Juni 2022 geltenden Fassung weiter anzuwenden.
 
-(6) § 22 Absatz 1 Satz 2 gilt nicht in den Fällen, in denen in einem der vorangegangenen Bewilligungszeiträume für die aktuell bewohnte Unterkunft die angemessenen und nicht die tatsächlichen Aufwendungen als Bedarf anerkannt wurden.
+(5) § 40 Absatz 1 Satz 3 bis 5 ist bei Prüfungen ab dem 1. Januar 2023 anzuwenden. § 41a Absatz 6 Satz 3 in der ab dem 1. Januar 2023 geltenden Fassung ist bei abschließenden Entscheidungen anzuwenden, die ab dem 1. Januar 2023 getroffen werden.
 
-(6a) In den Fällen des Absatz 4 ist § 31 Absatz 1 Nummer 1 in der bis zum Ablauf des 30. Juni 2022 geltenden Fassung weiter anzuwenden.
+(6) Erwerbsfähige Leistungsberechtigte, die am 31. Dezember 2022 aufgrund von § 53a Absatz 2 in der bis zum 31. Dezember 2022 geltenden Fassung nicht als arbeitslos galten, gelten auch weiterhin nicht als arbeitslos, sofern die Voraussetzungen des § 53a Absatz 2 in der bis zum 31. Dezember 2022 geltenden Fassung weiter vorliegen. Die Vorschrift hat keine Auswirkungen auf die Erbringung von Eingliederungsleistungen.
 
-(7) § 40 Absatz 1 Satz 3 bis 5 ist bei Prüfungen ab dem 1. Januar 2023 anzuwenden. § 41a Absatz 6 Satz 3 in der ab dem 1. Januar 2023 geltenden Fassung ist bei abschließenden Entscheidungen anzuwenden, die ab dem 1. Januar 2023 getroffen werden.
+### § 65a — Übergangsregelung aus Anlass des Dreizehnten Gesetzes zur Änderung des Zweiten Buches Sozialgesetzbuch und anderer Gesetze
 
-(8) Erwerbsfähige Leistungsberechtigte, die am 31. Dezember 2022 aufgrund von § 53a Absatz 2 in der bis zum 31. Dezember 2022 geltenden Fassung nicht als arbeitslos galten, gelten auch weiterhin nicht als arbeitslos, sofern die Voraussetzungen des § 53a Absatz 2 in der bis zum 31. Dezember 2022 geltenden Fassung weiter vorliegen. Die Vorschrift hat keine Auswirkungen auf die Erbringung von Eingliederungsleistungen.
+(1) Für Bewilligungszeiträume, die vor dem 1. Juli 2026 begonnen haben, ist § 12 in der bis einschließlich 30. Juni 2026 geltenden Fassung weiter anzuwenden.
 
-(9) Bis zum Ablauf des 30. Juni 2023 kann von den zuständigen Behörden für den Begriff Bürgergeld auch der Begriff „Arbeitslosengeld II“ oder „Sozialgeld“ verwendet werden.
+(2) Bei Pflichtverletzungen nach § 31 und Meldeversäumnissen nach § 32, die vor dem 1. Juli 2026 stattgefunden haben, gelten die Rechtsfolgen der §§ 31a, 31b sowie 32 in der bis einschließlich 30. Juni 2026 geltenden Fassung.
 
-### § 65a — (weggefallen)
+(3) § 31 Absatz 1 Satz 1 Nummer 1 ist auch nach 30. Juni 2026 weiter in der bis einschließlich 30. Juni 2026 geltenden Fassung anzuwenden, soweit die erwerbsfähigen Leistungsberechtigen zu den bis zum 30. Juni 2026 geltenden Rechtsfolgen belehrt wurden.
+
+(4) Bis zum Ablauf des 31. Dezember 2026 kann von den zuständigen Behörden für den Begriff Grundsicherungsgeld auch der Begriff Bürgergeld verwendet werden.
 
 ### § 65b — (weggefallen)
 
@@ -1880,7 +2159,7 @@ Der zuständige Träger der Leistungen nach diesem Buch kann mit Zustimmung des 
 
 ### § 68 — Abweichende Leistungserbringung in Gemeinschaftsunterkünften
 
-Ist eine leistungsberechtigte Person in einer Gemeinschaftsunterkunft ohne Selbstversorgungsmöglichkeit untergebracht, kann der Anspruch auf Bürgergeld, soweit er sich auf die Bedarfe für Ernährung und Haushaltsenergie bezieht, in Form von Sachleistungen erfüllt werden. Der Wert der Sachleistung nach Satz 1 beträgt
+Ist eine leistungsberechtigte Person in einer Gemeinschaftsunterkunft ohne Selbstversorgungsmöglichkeit untergebracht, kann der Anspruch auf Grundsicherungsgeld, soweit er sich auf die Bedarfe für Ernährung und Haushaltsenergie bezieht, in Form von Sachleistungen erfüllt werden. Der Wert der Sachleistung nach Satz 1 beträgt
 
 1. bei Erwachsenen, bei denen der Regelbedarf für eine alleinstehende Person anerkannt wird, 186 Euro,
 
@@ -1893,6 +2172,8 @@ Ist eine leistungsberechtigte Person in einer Gemeinschaftsunterkunft ohne Selbs
 5. bei Kindern von sechs bis unter 14 Jahren 131 Euro und
 
 6. bei Kindern von null bis unter 6 Jahren 98 Euro.
+
+Wird die Sachleistung im Auftrag oder mit Zustimmung der Agentur für Arbeit durch einen anderen öffentlich-rechtlichen Träger oder einen privaten Dritten erbracht, gilt dies als Leistung nach diesem Buch. Die Agentur für Arbeit hat dem öffentlich-rechtlichen Träger der Gemeinschaftsunterkunft oder, soweit ein solcher nicht vorhanden ist, dem privaten Betreiber der Gemeinschaftsunterkunft Aufwendungen für die Verpflegung einschließlich Haushaltsstrom in Höhe der in Satz 2 benannten Beträge zu erstatten.
 
 ### § 69 — Übergangsregelung zum Freibetrag für Grundrentenzeiten und vergleichbare Zeiten
 
@@ -1910,13 +2191,15 @@ Leistungsberechtigte, die für den Monat Mai 2021 Anspruch auf Arbeitslosengeld 
 
 ### § 72 — Sofortzuschlag
 
-(1) Kinder, Jugendliche und junge Erwachsene, die Anspruch auf Bürgergeld haben, dem ein Regelbedarf nach den Regelbedarfsstufen 3, 4, 5 oder 6 zu Grunde liegt, haben zusätzlich Anspruch auf einen monatlichen Sofortzuschlag in Höhe von 25 Euro. Satz 1 gilt auch für Kinder, Jugendliche und junge Erwachsene, die
+(1) Kinder, Jugendliche und junge Erwachsene, die Anspruch auf Grundsicherungsgeld haben, dem ein Regelbedarf nach den Regelbedarfsstufen 3, 4, 5 oder 6 zu Grunde liegt, haben zusätzlich Anspruch auf einen monatlichen Sofortzuschlag in Höhe von 25 Euro. Satz 1 gilt auch für Kinder, Jugendliche und junge Erwachsene, die
 
 1. nur einen Anspruch auf eine Bildungs- und Teilhabeleistung haben oder
 
-2. nur deshalb keinen Anspruch auf Bürgergeld haben, weil im Rahmen der Prüfung der Hilfebedürftigkeit Kindergeld berücksichtigt wurde (§ 11 Absatz 1 Satz 5).
+2. nur deshalb keinen Anspruch auf Grundsicherungsgeld haben, weil im Rahmen der Prüfung der Hilfebedürftigkeit Kindergeld berücksichtigt wurde (§ 11 Absatz 1 Satz 5).
 
-(2) Wird die Entscheidung über die Bewilligung von Bürgergeld oder der Bildungs- und Teilhabeleistung rückwirkend geändert oder fällt sie rückwirkend weg, erfolgt keine rückwirkende Aufhebung der Bewilligung und keine Rückforderung des Sofortzuschlages. Dies gilt auch, wenn sich aufgrund einer abschließenden Entscheidung nach § 41a Absatz 3 kein Anspruch auf Bürgergeld oder eine Bildungs- und Teilhabeleistung ergibt.
+Der Sofortzuschlag wird erstmalig für den Monat Juli 2022 erbracht.
+
+(2) Wird die Entscheidung über die Bewilligung von Grundsicherungsgeld oder der Bildungs- und Teilhabeleistung rückwirkend geändert oder fällt sie rückwirkend weg, erfolgt keine rückwirkende Aufhebung der Bewilligung und keine Rückforderung des Sofortzuschlages. Dies gilt auch, wenn sich aufgrund einer abschließenden Entscheidung nach § 41a Absatz 3 kein Anspruch auf Grundsicherungsgeld oder eine Bildungs- und Teilhabeleistung ergibt.
 
 (3) § 42 Absatz 4 gilt auch für den Anspruch auf den Sofortzuschlag.
 

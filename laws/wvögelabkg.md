@@ -1,5 +1,4 @@
-# Gesetz zu dem Abkommen vom 16. Juni 1995 zur Erhaltung der
-afrikanisch-eurasischen wandernden Wasservögel
+# Gesetz zu dem Abkommen vom 16. Juni 1995 zur Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
 
 **Abkürzung:** WVögelAbkG
 **Ausfertigungsdatum:** 1998-09-18
@@ -28,6 +27,8 @@ Das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit wird erm�
 1. die Entnahme aus der Natur wissenschaftlichen Zwecken dient oder
 
 2. außerordentliche Umstände es erfordern.
+
+Die Ausnahmen sind räumlich und zeitlich zu beschränken und dürfen die Erhaltung der betreffenden Art nicht gefährden. Maßnahmen aus Gründen der Verteidigung sind von den Verboten des Absatzes 1 ausgenommen.
 
 (3) Im Sinne dieses Gesetzes bedeutet "der Natur entnehmen"
 

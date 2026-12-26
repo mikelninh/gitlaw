@@ -18,7 +18,7 @@ Zweck dieses Gesetzes ist es, zum Schutz vor den Auswirkungen des weltweiten Kli
 
 Im Sinne dieses Gesetz ist oder sind:
 
-1. Treibhausgase: Kohlendioxid (CO2), Methan (CH4), Distickstoffoxid (N2O), Schwefelhexafluorid (SF6), Stickstofftrifluorid (NF3) sowie teilfluorierte Kohlenwasserstoffe (HFKW) und perfluorierte Kohlenwasserstoffe (PFKW) gemäß Anhang V Teil 2 der Europäischen Governance-Verordnung in der jeweils geltenden Fassung;
+1. Treibhausgase: Kohlendioxid (CO₂), Methan (CH₄), Distickstoffoxid (N₂O), Schwefelhexafluorid (SF₆), Stickstofftrifluorid (NF₃) sowie teilfluorierte Kohlenwasserstoffe (HFKW) und perfluorierte Kohlenwasserstoffe (PFKW) gemäß Anhang V Teil 2 der Europäischen Governance-Verordnung in der jeweils geltenden Fassung;
 
 2. Treibhausgasemissionen: die anthropogene Freisetzung von Treibhausgasen in Tonnen Kohlendioxidäquivalent, wobei eine Tonne Kohlendioxidäquivalent eine Tonne Kohlendioxid oder die Menge eines anderen Treibhausgases ist, die in ihrem Potenzial zur Erwärmung der Atmosphäre einer Tonne Kohlendioxid entspricht; das Potenzial richtet sich nach der Delegierten Verordnung (EU) 2020/1044 der Kommission vom 8. Mai 2020 zur Ergänzung der Verordnung (EU) 2018/1999 des Europäischen Parlaments und des Rates im Hinblick auf die Werte für Treibhauspotenziale und die Inventarleitlinien und im Hinblick auf das Inventarsystem der Union sowie zur Aufhebung der Delegierten Verordnung (EU) Nr. 666/2014 der Kommission (ABl. L 230 vom 17.7.2020, S. 1) oder nach einer aufgrund von Artikel 26 Absatz 6 Buchstabe b der Europäischen Governance-Verordnung erlassenen Nachfolgeregelung;
 
@@ -64,6 +64,8 @@ Im Sinne dieses Gesetz ist oder sind:
 
 3. auf mindestens minus 40 Millionen Tonnen Kohlendioxidäquivalent bis zum Jahr 2045.
 
+Grundlage für die Emissionsbilanzen sind die Daten nach § 5 Absatz 2 Nummer 3.
+
 (2) Für die Einhaltung der Ziele nach Absatz 1 ist das aufgrund seines Geschäftsbereichs für den Sektor Landnutzung, Landnutzungsänderung und Forstwirtschaft überwiegend zuständige Bundesministerium verantwortlich. Es hat die Aufgabe, die für die Einhaltung der Ziele nach Absatz 1 erforderlichen nationalen Maßnahmen vorzulegen und umzusetzen.
 
 (3) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf,
@@ -89,6 +91,8 @@ Zur Erreichung der nationalen Klimaschutzziele nach § 3 Absatz 2 werden Ziele f
 (3) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates die Jahresemissionsgesamtmengen in Anlage 2 mit Wirkung zum Beginn des jeweils nächsten Kalenderjahres zu ändern. Diese Veränderungen müssen im Einklang mit der Erreichung der Klimaschutzziele dieses Gesetzes und mit den unionsrechtlichen Anforderungen stehen. Die Rechtsverordnung bedarf der Zustimmung des Deutschen Bundestages. Hat sich der Deutsche Bundestag nach Ablauf von drei Sitzungswochen seit Eingang der Rechtsverordnung nicht mit ihr befasst, gilt seine Zustimmung zu der unveränderten Rechtsverordnung als erteilt.
 
 (4) Durch Rechtsverordnungen, die nicht der Zustimmung des Bundesrates bedürfen, wird die Bundesregierung die jährlichen Minderungsziele im Jahr 2024 für die Jahre 2031 bis einschließlich 2040 und im Jahr 2034 für die Jahre 2041 bis einschließlich 2045 in Jahresemissionsgesamtmengen überführen, die in grundsätzlich gleichmäßigen Schritten absinken. Die Jahresemissionsgesamtmengen müssen im Einklang stehen mit der Erreichung der nationalen Klimaschutzziele dieses Gesetzes und den unionsrechtlichen Anforderungen. Rechtsverordnungen nach Satz 1 bedürfen der Zustimmung des Deutschen Bundestages. Hat sich der Deutsche Bundestag nach Ablauf von sechs Sitzungswochen seit Eingang der Rechtsverordnung nicht mit ihr befasst, gilt seine Zustimmung zu der unveränderten Rechtsverordnung als erteilt.
+
+(5) Die Bundesregierung wird dem Deutschen Bundestag im Jahr 2028 einen Bericht zum Stand und zur weiteren Entwicklung der CO₂-Bepreisung innerhalb der Europäischen Union sowie zu technischen Entwicklungen vorlegen. In dem Bericht wird die Bundesregierung auch untersuchen, ob und gegebenenfalls welche Regelungen in diesem Gesetz zur Erreichung der Klimaziele zukünftig notwendig sind und ob angesichts der Wirkung des europäischen Emissionshandels in der Zeit ab dem Jahr 2031 auf die Zuweisung von Jahresemissionsmengen für einzelne Sektoren verzichtet werden kann. Soweit erforderlich legt die Bundesregierung einen Gesetzgebungsvorschlag vor.
 
 (6) Die Bundesregierung hat bis Ende Juni 2024 einen Bericht mit einem Vorschlag für den Übergang vom nationalen zum europäischen Brennstoffemissionshandel vorzulegen.
 
@@ -150,6 +154,8 @@ Das Umweltbundesamt erstellt jährlich auf Grundlage aktuell verfügbarer Emissi
 
 3. die Anzahl der im zurückliegenden Kalenderjahr erworbenen Emissionszuweisungen und die Anzahl der seit dem Jahr 2021 insgesamt erworbenen Emissionszuweisungen.
 
+Darüber hinaus ist eine Übersicht der aufgewendeten Haushaltsmittel für den Erwerb beizufügen.
+
 (3) Die Bundesregierung wirkt darauf hin, einen Ankauf von Emissionszuweisungen zur Erfüllung der Pflichten nach der Europäischen Klimaschutzverordnung zu vermeiden.
 
 (4) Zeigen die Projektionsdaten nach § 5a, dass die Summe der Emissionsanteile der Sektoren, die der Europäischen Klimaschutzverordnung unterliegen, die Summe der für die Jahre 2021 bis 2030 in der Europäischen Klimaschutzverordnung für Deutschland festgelegten Zuweisungen überschreitet, hat die Bundesregierung den Deutschen Bundestag innerhalb eines Monats nach der Vorlage der Bewertung der Projektionsdaten durch den Expertenrat für Klimafragen nach § 12 Absatz 1 darüber zu unterrichten und zu möglichen Auswirkungen nach Artikel 8 der Europäischen Klimaschutzverordnung Stellung zu nehmen.
@@ -181,6 +187,8 @@ Das Umweltbundesamt erstellt jährlich auf Grundlage aktuell verfügbarer Emissi
 (3) Für jedes Klimaschutzprogramm bezieht die Bundesregierung in einem öffentlichen Konsultationsverfahren Länder, Kommunen, Wirtschaftsverbände und zivilgesellschaftliche Verbände sowie wissenschaftliche Begleitgremien der Bundesregierung ein.
 
 ### § 10 — Berichterstattung
+
+Die Bundesregierung erstellt jährlich einen Klimaschutzbericht, der die Entwicklung der Treibhausgasemissionen insgesamt und in den verschiedenen Sektoren, den Stand der Umsetzung der Klimaschutzprogramme nach § 9 und der Maßnahmen nach § 8, eine Prognose der zu erwartenden Treibhausgasminderungswirkungen sowie den Stand der Umsetzung und eine Prognose der Erreichung der Ziele nach den §§ 3a und 3b enthält. Erstmals im Jahr 2024 und dann alle zwei Jahre enthält der Klimaschutzbericht eine Darstellung zum Stand und zur weiteren Entwicklung der CO₂-Bepreisung innerhalb der Europäischen Union sowie zu technischen und internationalen Entwicklungen und zu ihrer Kompatibilität mit der nationalen CO₂-Bepreisung sowie den nationalen Klimaschutzzielen einschließlich der Wirkung auf die Sektoren nach § 5 Absatz 1. Die Bundesregierung leitet den Klimaschutzbericht für das jeweilige Vorjahr bis zum 30. Juni dem Deutschen Bundestag zu.
 
 ## Abschnitt 4: Expertenrat für Klimafragen
 
@@ -222,6 +230,8 @@ Das Umweltbundesamt erstellt jährlich auf Grundlage aktuell verfügbarer Emissi
 
 ### § 13 — Berücksichtigungsgebot
 
+(1) Die Träger öffentlicher Aufgaben haben bei ihren Planungen und Entscheidungen den Zweck dieses Gesetzes und die zu seiner Erfüllung festgelegten Ziele zu berücksichtigen. Die Kompetenzen der Länder, Gemeinden und Gemeindeverbände, das Berücksichtigungsgebot innerhalb ihrer jeweiligen Verantwortungsbereiche auszugestalten, bleiben unberührt. Bei der Planung, Auswahl und Durchführung von Investitionen und bei der Beschaffung auf Bundesebene ist für die Vermeidung oder Verursachung von Treibhausgasemissionen ein CO₂-Preis, mindestens der nach § 10 Absatz 2 Brennstoff-Emissionshandelsgesetz gültige Mindestpreis oder Festpreis zugrunde zu legen.
+
 (2) Der Bund prüft bei der Planung, Auswahl und Durchführung von Investitionen und bei der Beschaffung, wie damit jeweils zum Erreichen der nationalen Klimaschutzziele nach § 3 beigetragen werden kann. Kommen mehrere Realisierungsmöglichkeiten in Frage, dann ist in Abwägung mit anderen relevanten Kriterien mit Bezug zum Ziel der jeweiligen Maßnahme solchen der Vorzug zu geben, mit denen das Ziel der Minderung von Treibhausgasemissionen über den gesamten Lebenszyklus der Maßnahme zu den geringsten Kosten erreicht werden kann. Mehraufwendungen sollen nicht außer Verhältnis zu ihrem Beitrag zur Treibhausgasminderung stehen. Soweit vergaberechtliche Bestimmungen anzuwenden sind, sind diese zu beachten.
 
 (3) Bei der Anwendung von Wirtschaftlichkeitskriterien durch den Bund sind bei vergleichenden Betrachtungen die entstehenden Kosten und Einsparungen über den jeweiligen gesamten Lebenszyklus der Investition oder Beschaffung zugrunde zu legen.
@@ -248,10 +258,56 @@ Das Umweltbundesamt erstellt jährlich auf Grundlage aktuell verfügbarer Emissi
 
 (2) Die im Jahr 2024 erstellten Projektionen gelten als Projektionsdaten nach § 5a. Der Expertenrat für Klimafragen prüft im Rahmen eines Sondergutachtens diese Projektionsdaten schnellstmöglich nach § 12 Absatz 1 und trifft eine Feststellung nach § 12 Absatz 1 Satz 4.
 
-### Anlage 1 — (zu § 5)
+### Anlage 1 — (zu § 5) Sektoren
 
-### Anlage 2 — (zu § 4 Absatz 1 Satz 2 und 3)
+(Fundstelle: BGBl. I 2019, 2519; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-### Anlage 2a — (zu § 5 Absatz 1 Satz 2)
+Die Abgrenzung der Sektoren erfolgt entsprechend der Kategorien nach den einheitlichen Berichtstabellen (Common Reporting Tables – CRT) nach der Europäischen Klimaberichterstattungsverordnung oder entsprechend einer auf der Grundlage von Artikel 26 Absatz 7 der Europäischen Governance-Verordnung erlassenen Nachfolgeregelung.
 
-### Anlage 3 — (zu § 4 Absatz 1 Satz 4)
+| Sektoren | Beschreibung der Kategorien nach den einheitlichen Berichtstabellen (Common Reporting Tables – CRT) | CRT-Kategorie |  |
+| --- | --- | --- | --- |
+| 1. | Energiewirtschaft | Verbrennung von Brennstoffen in der Energiewirtschaft; | 1.A.1 |
+| Pipelinetransport (übriger Transport); | 1.A.3.e |  |  |
+| Flüchtige Emissionen aus Brennstoffen | 1.B |  |  |
+| 2. | Industrie | Verbrennung von Brennstoffen im verarbeitenden Gewerbe und in der Bauwirtschaft; | 1.A.2 |
+| Industrieprozesse und Produktverwendung; | 2 |  |  |
+| CO₂-Transport und -Lagerung | 1.C |  |  |
+| 3. | Gebäude | Verbrennung von Brennstoffen in: |  |
+| Handel und Behörden; | 1.A.4.a |  |  |
+| Haushalten. | 1.A.4.b |  |  |
+| Sonstige Tätigkeiten im Zusammenhang mit der Verbrennung von Brennstoffen (insbesondere in militärischen Einrichtungen) | 1.A.5 |  |  |
+| 4. | Verkehr | Transport (ziviler inländischer Luftverkehr; Straßenverkehr; Schienenverkehr; inländischer Schiffsverkehr) ohne Pipelinetransport | 1.A.3.a; 1.A.3.b; 1.A.3.c; 1.A.3.d |
+| 5. | Landwirtschaft | Landwirtschaft; | 3 |
+| Verbrennung von Brennstoffen in Land- und Forstwirtschaft und in der Fischerei | 1.A.4.c |  |  |
+| 6. | Abfallwirtschaft und Sonstiges | Abfall und Abwasser; | 5 |
+| Sonstige | 6 |  |  |
+| 7. | Landnutzung, Landnutzungsänderung und Forstwirtschaft | Wald, Acker, Grünland, Feuchtgebiete, Siedlungen; Holzprodukte; Änderungen zwischen Landnutzungskategorien | 4 |
+
+### Anlage 2 — (zu § 4 Absatz 1 Satz 2 und 3) Jahresemissionsgesamtmengen für die Jahre 2020 bis 2030
+
+(Fundstelle: BGBl. 2024 I Nr. 235, S. 7)
+
+|  | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Jahresemissionsgesamtmenge in Millionen Tonnen CO₂-Äquivalent | 813 | 786 | 756 | 720 | 682 | 643 | 604 | 565 | 523 | 482 | 438 |
+
+### Anlage 2a — (zu § 5 Absatz 1 Satz 2) Jahresemissionsmengen für die Jahre 2020 bis 2030
+
+(Fundstelle: BGBl. I 2021, 3907; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| Jahresemissionsmenge in Millionen Tonnen CO₂-Äquivalent | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Energiewirtschaft | 280 |  | 257 |  |  |  |  |  |  |  | 108 |
+| Industrie | 186 | 182 | 177 | 172 | 165 | 157 | 149 | 140 | 132 | 125 | 118 |
+| Gebäude | 118 | 113 | 108 | 102 | 97 | 92 | 87 | 82 | 77 | 72 | 67 |
+| Verkehr | 150 | 145 | 139 | 134 | 128 | 123 | 117 | 112 | 105 | 96 | 85 |
+| Landwirtschaft | 70 | 68 | 67 | 66 | 65 | 63 | 62 | 61 | 59 | 57 | 56 |
+| Abfallwirtschaft und Sonstiges | 9 | 9 | 8 | 8 | 7 | 7 | 6 | 6 | 5 | 5 | 4 |
+
+### Anlage 3 — (zu § 4 Absatz 1 Satz 4) Jährliche Minderungsziele für die Jahre 2031 bis 2040
+
+(Fundstelle: BGBl. I 2021, 3907; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+|  | 2031 | 2032 | 2033 | 2034 | 2035 | 2036 | 2037 | 2038 | 2039 | 2040 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Jährliche Minderungsziele gegenüber 1990 | 67 % | 70 % | 72 % | 74 % | 77 % | 79 % | 81 % | 83 % | 86 % | 88 % |

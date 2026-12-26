@@ -1,6 +1,4 @@
-# Anordnung zur Durchführung der Bundesdisziplinarordnung bei den
-bundesunmittelbaren Körperschaften mit Dienstherrnfähigkeit im Geschäftsbereich
-des Bundesministeriums für Arbeit und Sozialordnung
+# Anordnung zur Durchführung der Bundesdisziplinarordnung bei den bundesunmittelbaren Körperschaften mit Dienstherrnfähigkeit im Geschäftsbereich des Bundesministeriums für Arbeit und Sozialordnung
 
 **Abkürzung:** BDOBuKBMinAAnO
 **Ausfertigungsdatum:** 1993-07-15
@@ -22,8 +20,7 @@ b) der Vorstand der Bundesanstalt, der seine Befugnisse auf den Präsidenten der
 
 (2) Das Bundesministerium für Arbeit und Sozialordnung behält sich vor, im Einzelfall die Befugnisse der Einleitungsbehörde an sich zu ziehen.
 
-### § 2 — *Ku Bundesversicherungsanstalt für Angestellte,
-Landesversicherungsanstalt Oldenburg-Bremen, Bundesknappschaft *KE
+### § 2 — *Ku Bundesversicherungsanstalt für Angestellte, Landesversicherungsanstalt Oldenburg-Bremen, Bundesknappschaft *KE
 
 (1) Einleitungsbehörde im Sinne der Bundesdisziplinarordnung ist für die Beamten der Bundesversicherungsanstalt für Angestellte, der Bahnversicherungsanstalt und der Bundesknappschaft
 
@@ -40,3 +37,5 @@ b) der Geschäftsführer oder die Geschäftsführung der jeweiligen Körperschaf
 Diese Anordnung tritt am 1. August 1993 in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Arbeit und Sozialordnung

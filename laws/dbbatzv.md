@@ -15,7 +15,11 @@ Auf Grund des § 3 Absatz 3 Satz 1 Nummer 4 und des § 10 Absatz 1 des Postperso
 
 1. sie bei Beginn der Altersteilzeit das 55. Lebensjahr vollendet haben,
 
-2. sie in den letzten fünf Jahren vor Beginn der Altersteilzeit drei Jahre a)mindestens teilzeitbeschäftigt waren oderb)unter Anerkennung des dienstlichen Interesses nach § 4 Absatz 2 des Postpersonalrechtsgesetzes beurlaubt waren, mindestens teilzeitbeschäftigt waren oder unter Anerkennung des dienstlichen Interesses nach § 4 Absatz 2 des Postpersonalrechtsgesetzes beurlaubt waren,
+2. sie in den letzten fünf Jahren vor Beginn der Altersteilzeit drei Jahre
+
+a) mindestens teilzeitbeschäftigt waren oder
+
+b) unter Anerkennung des dienstlichen Interesses nach § 4 Absatz 2 des Postpersonalrechtsgesetzes beurlaubt waren,
 
 3. die Altersteilzeit vor dem 1. Januar 2026 beantragt wird und
 
@@ -50,6 +54,8 @@ Auf Grund des § 3 Absatz 3 Satz 1 Nummer 4 und des § 10 Absatz 1 des Postperso
 8. das Leistungsentgelt nach § 2 der Postbankleistungsentgeltverordnung,
 
 9. die Zulagen nach § 3 der PNU-Prämien- und ‑Zulagenverordnung.
+
+§ 78 Absatz 1 des Bundesbesoldungsgesetzes ist anzuwenden. Bezügebestandteile, die nicht der anteiligen Kürzung entsprechend der Altersteilzeit unterliegen, bleiben bei der Berechnung des Deutsche-Bank-Altersteilzeitzuschlags unberücksichtigt; dies gilt nicht für Stellenzulagen im Sinne von § 6 Absatz 1a Satz 1 Nummer 3 des Bundesbesoldungsgesetzes.
 
 ### § 3 — Inkrafttreten
 

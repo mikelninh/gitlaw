@@ -48,6 +48,12 @@ Die zu den Laufbahnen des Polizeivollzugsdienstes beim Deutschen Bundestag gehö
 
 3. der Pflege naher Angehöriger (Eltern, Schwiegereltern, Ehegattin oder Ehegatte, Lebenspartnerin oder Lebenspartner, Geschwister oder Kinder), die einer Pflegestufe nach § 15 des Elften Buches Sozialgesetzbuch zugeordnet und von der Bewerberin oder dem Bewerber aus gesetzlicher oder sittlicher Verpflichtung in dem in § 15 Absatz 3 des Elften Buches Sozialgesetzbuch genannten Umfang gepflegt worden sind; das Höchstalter erhöht sich jedoch insgesamt um höchstens drei Jahre je Angehörige oder Angehörigen.
 
+Auch wenn Zeiten nach Satz 1 zu berücksichtigen sind, darf
+
+1. zur Laufbahn des mittleren Polizeivollzugsdienstes beim Deutschen Bundestag nur zugelassen werden, wer noch nicht 36 Jahre alt ist, und
+
+2. zur Laufbahn des gehobenen Polizeivollzugsdienstes beim Deutschen Bundestag nur zugelassen werden, wer noch nicht 42 Jahre alt ist.
+
 (3) Bei besonderem dienstlichen Bedürfnis kann die Verwaltung des Deutschen Bundestages Ausnahmen von Absatz 1 bis zu den Höchstaltersgrenzen nach Absatz 2 Satz 2 zulassen.
 
 (4) Für Teilnehmerinnen und Teilnehmer an Eingliederungsmaßnahmen nach § 9 Absatz 2 des Soldatenversorgungsgesetzes gelten keine Höchstaltersgrenzen.
@@ -68,6 +74,8 @@ Die zu den Laufbahnen des Polizeivollzugsdienstes beim Deutschen Bundestag gehö
 
 3. des Polizeivollzugsdienstes eines Landes.
 
+Über die Anerkennung der Laufbahnbefähigung entscheidet die Verwaltung des Deutschen Bundestages.
+
 (2) Die Befähigung für die Laufbahn des höheren Polizeivollzugsdienstes beim Deutschen Bundestag hat auch, wer die Befähigung zum Richteramt besitzt.
 
 (3) Die Polizeivollzugsbeamtin oder der Polizeivollzugsbeamte hat eine Unterweisungszeit von in der Regel sechs, mindestens aber drei Monaten zu durchlaufen.
@@ -86,7 +94,13 @@ Die Polizeivollzugsbeamtinnen und Polizeivollzugsbeamten sind verpflichtet, ihre
 
 2. erfolgreich an einem Auswahlverfahren teilgenommen haben und
 
-3. folgende Altersgrenzen noch nicht erreicht haben: a)bei Beginn des Aufstiegs in den gehobenen Polizeivollzugsdienst beim Deutschen Bundestag noch nicht 57 Jahre alt sind,b)bei der Zulassung zum Aufstieg in den höheren Polizeivollzugsdienst beim Deutschen Bundestag noch nicht 45 Jahre alt sind. bei Beginn des Aufstiegs in den gehobenen Polizeivollzugsdienst beim Deutschen Bundestag noch nicht 57 Jahre alt sind, bei der Zulassung zum Aufstieg in den höheren Polizeivollzugsdienst beim Deutschen Bundestag noch nicht 45 Jahre alt sind.
+3. folgende Altersgrenzen noch nicht erreicht haben:
+
+a) bei Beginn des Aufstiegs in den gehobenen Polizeivollzugsdienst beim Deutschen Bundestag noch nicht 57 Jahre alt sind,
+
+b) bei der Zulassung zum Aufstieg in den höheren Polizeivollzugsdienst beim Deutschen Bundestag noch nicht 45 Jahre alt sind.
+
+Im Übrigen gilt § 21 Absatz 3 der Bundeslaufbahnverordnung.
 
 (2) Für das Auswahlverfahren gilt § 44 Absatz 1, 5 und 6 der Bundeslaufbahnverordnung. § 44 Absatz 3 und 4 der Bundeslaufbahnverordnung gilt mit der Maßgabe, dass das Auswahlverfahren auch in Zusammenarbeit mit einer Behörde der Bundespolizei oder einer Polizeibehörde eines Landes durchgeführt werden kann.
 
@@ -134,6 +148,30 @@ Auf Polizeivollzugsbeamtinnen und Polizeivollzugsbeamte, die bei Inkrafttreten d
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt die Verordnung über die Laufbahnen des Polizeivollzugsdienstes beim Deutschen Bundestag vom 27. August 2003 (BGBl. I S. 1678), die zuletzt durch Artikel 3 Absatz 3 der Verordnung vom 12. Februar 2009 (BGBl. I S. 320) geändert worden ist, außer Kraft.
 
-### Anlage — (zu § 3)
+### Anlage — (zu § 3) Zu den Laufbahnen gehörende Ämter; Amtsbezeichnungen
+
+(Fundstelle: BGBl. I 2013, 3285; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| Nr. | Laufbahn | Zu der Laufbahn gehörende Ämter | Amtsbezeichnung |
+| --- | --- | --- | --- |
+|  | 1 | 2 | 3 |
+| 1 | Mittlerer Polizeivollzugsdienst beim Deutschen Bundestag |  |  |
+| 2 |  | Besoldungsgruppe A 7 | Polizeimeisterin/Polizeimeister beim Deutschen Bundestag |
+| 3 |  | Besoldungsgruppe A 8 | Polizeiobermeisterin/Polizeiobermeister beim Deutschen Bundestag |
+| 4 |  | Besoldungsgruppe A 9 | Polizeihauptmeisterin/Polizeihauptmeister beim Deutschen Bundestag |
+| 5 | Gehobener Polizeivollzugsdienst beim Deutschen Bundestag |  |  |
+| 6 |  | Besoldungsgruppe A 9 | Polizeikommissarin/Polizeikommissar beim Deutschen Bundestag |
+| 7 |  | Besoldungsgruppe A 10 | Polizeioberkommissarin/Polizeioberkommissar beim Deutschen Bundestag |
+| 8 |  | Besoldungsgruppe A 11 | Polizeihauptkommissarin/Polizeihauptkommissar beim Deutschen Bundestag |
+| 9 |  | Besoldungsgruppe A 12 | Polizeihauptkommissarin/Polizeihauptkommissar beim Deutschen Bundestag |
+| 10 |  | Besoldungsgruppe A 13 | Erste Polizeihauptkommissarin/ Erster Polizeihauptkommissar beim Deutschen Bundestag |
+| 11 | Höherer Polizeivollzugsdienst beim Deutschen Bundestag |  |  |
+| 12 |  | Besoldungsgruppe A 13 | Polizeirätin/Polizeirat beim Deutschen Bundestag |
+| 13 |  | Besoldungsgruppe A 14 | Polizeioberrätin/Polizeioberrat beim Deutschen Bundestag |
+| 14 |  | Besoldungsgruppe A 15 | Polizeidirektorin/Polizeidirektor beim Deutschen Bundestag |
+| 15 |  | Besoldungsgruppe A 16 | Leitende Polizeidirektorin/Leitender Polizeidirektor beim Deutschen Bundestag |
+| 16 |  | Besoldungsgruppe B 3 | Leitende Polizeidirektorin/Leitender Polizeidirektor beim Deutschen Bundestag |
 
 ________________
+
+Eingangsamt

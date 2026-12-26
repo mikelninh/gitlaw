@@ -3,6 +3,7 @@
 **Abkürzung:** BGSG
 **Ausfertigungsdatum:** 1972-08-18
 **Stand:** Zuletzt geändert durch Art. 4 Abs. 1 G v. 17.12.2024 I Nr. 424
+**Hinweis:** §§ 1 bis 47 u. §§ 62 bis 74 aufgeh. durch Art. 3 Abs. 1 Satz 2 G v. 19.10.1994 I 2978 mWv 1.11.1994
 
 ---
 
@@ -10,8 +11,7 @@
 
 Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:
 
-## Erster Abschnitt: Aufgaben und Verwendung des
-Bundesgrenzschutzes
+## Erster Abschnitt: Aufgaben und Verwendung des Bundesgrenzschutzes
 
 ### (XXXX) §§ 1 bis 47 — (weggefallen)
 
@@ -89,6 +89,8 @@ Die Grenzschutzdienstpflicht umfaßt neben der Verpflichtung, Grenzschutzdienst 
 
 (2) Sie bekennen sich zu ihren Pflichten durch das feierliche Gelöbnis:
 
+"Ich gelobe, der Bundesrepublik Deutschland treu zu dienen, das Grundgesetz und alle für meinen Dienst geltenden Gesetze zu wahren und meine Dienstpflichten gewissenhaft zu erfüllen."
+
 ### § 55 — Ernennungsbehörde, oberste Dienstbehörde, Vorgesetzte
 
 (1) Der Bundespräsident ernennt die Grenzschutzoffiziere der Reserve. Die übrigen Dienstleistenden ernennt der Bundesminister des Innern, für Bau und Heimat. Die Ausübung dieser Befugnis kann auf andere Behörden übertragen werden.
@@ -121,7 +123,13 @@ Die Grenzschutzdienstpflicht umfaßt neben der Verpflichtung, Grenzschutzdienst 
 
 Für die Dienstleistenden gilt § 77 des Bundesbeamtengesetzes entsprechend. Die für Polizeivollzugsbeamte im Bundesgrenzschutz geltenden disziplinarrechtlichen Vorschriften sind auf sie mit folgender Maßgabe anzuwenden:
 
-1. Disziplinarmaßnahmen sind Verweis, Geldbuße, Herabsetzung der Dienstbezeichnung.
+1. Disziplinarmaßnahmen sind
+
+Verweis,
+
+Geldbuße,
+
+Herabsetzung der Dienstbezeichnung.
 
 2. Der Grenzschutzsold gilt als Dienstbezug im Sinne der §§ 7 und 117 der Bundesdisziplinarordnung; für die Vollstreckung der Geldbuße gelten außerdem § 49 Absatz 1, §§ 51 und 58 Absatz 1 der Wehrdisziplinarordnung entsprechend.
 
@@ -139,8 +147,7 @@ Für die Dienstleistenden gilt § 77 des Bundesbeamtengesetzes entsprechend. Die
 
 (3) Bei Anwendung der Absätze 1 und 2 tritt der Bundesminister des Innern, für Bau und Heimat an die Stelle des Bundesministers der Verteidigung.
 
-### § 60 — Rechtsverordnung über Dienstbezeichnungen, Laufbahnen,
-Verwendung und Beförderung
+### § 60 — Rechtsverordnung über Dienstbezeichnungen, Laufbahnen, Verwendung und Beförderung
 
 Die Bundesregierung regelt durch Rechtsverordnung ohne Zustimmung des Bundesrates die Dienstbezeichnungen, die Laufbahnen, die Verwendung und die Beförderung der Dienstleistenden in Anlehnung an die für Polizeivollzugsbeamte im Bundesgrenzschutz geltenden Vorschriften. Für die Angehörigen der Grenzschutzreserve können dabei zusätzliche Bestimmungen über das Führen der Dienstbezeichnungen getroffen werden.
 
@@ -158,11 +165,30 @@ Die Bundesregierung regelt durch Rechtsverordnung ohne Zustimmung des Bundesrate
 
 (3) Verwaltungsbehörde im Sinne des § 36 des Gesetzes über Ordnungswidrigkeiten ist das Kreiswehrersatzamt.
 
-## Sechster Abschnitt: Wahrnehmung von Aufgaben durch
-andere Verwaltungen
+## Sechster Abschnitt: Wahrnehmung von Aufgaben durch andere Verwaltungen
 
 ### (XXXX) §§ 62 bis 74 — (weggefallen)
 
 ## Achter Abschnitt: Schluß- und Übergangsvorschriften
 
 ### Anlage — (zu § 59 Abs. 2)
+
+Fundstelle des Originaltextes: BGBl. I 1974, 2152 - 2153
+
+Grenzschutzsold
+
+| Grenzschutzsoldgruppe | Dienstbezeichnung | Tagessatz DM |
+| --- | --- | --- |
+| 1 | Grenzjäger Matrose i. BGS | 5,50 |
+| 2 | Grenztruppjäger Vormatrose i. BGS | 7,-- |
+| 3 | Grenzoberjäger Obermatrose i. BGS | 7,50 |
+| 4 | Grenzhauptjäger Hauptmatrose i. BGS | 8,50 |
+| 5 | Fahnenjunker i. BGS Oberwachtmeister i. BGS Hauptwachtmeister i. BGS Seekadett i. BGS Maat i. BGS Obermaat i. BGS | 10,-- |
+| 6 | Fähnrich i. BGS Oberfähnrich i. BGS Meister i. BGS Obermeister i. BGS Hauptmeister i. BGS Fähnrich zur See i. BGS Oberfähnrich zur See i. BGS Bootsmann i. BGS Oberbootsmann i. BGS Hauptbootsmann i. BGS | 11,-- |
+| 7 | Leutnant i. BGS Stabsmeister i. BGS Leutnant zur See i. BGS Stabsbootsmann i. BGS | 12,-- |
+| 8 | Oberleutnant i. BGS Oberstabsmeister i. BGS Oberleutnant zur See i. BGS Oberstabsbootsmann i. BGS | 13,-- |
+| 9 | Hauptmann i. BGS Kapitänleutnant i. BGS | 14,-- |
+| 10 | Major i. BGS Stabsarzt i. BGS Korvettenkapitän i. BGS | 15,-- |
+| 11 | Oberstleutnant i. BGS Oberstabsarzt i. BGS Oberfeldarzt i. BGS Fregattenkapitän i. BGS | 16,-- |
+| 12 | Oberst i. BGS Oberstarzt i. BGS | 17,-- |
+| 13 | Brigadegeneral i. BGS Generalmajor i. BGS | 19,-- |

@@ -22,11 +22,59 @@ Auf Grund des § 53 Absatz 1 in Verbindung mit Absatz 2 des Berufsbildungsgesetz
 
 (3) Durch die Erweiterung der beruflichen Handlungsfähigkeit soll der Geprüfte Industriemeister – Fachrichtung Süßwaren oder die Geprüfte Industriemeisterin – Fachrichtung Süßwaren in der Lage sein, in Betrieben unterschiedlicher Größe sowie in verschiedenen Bereichen und Tätigkeitsfeldern eines Betriebes Sach-, Organisations- und Führungsaufgaben wahrzunehmen und sich auf Änderungen von Methoden und Systemen in der Produktion, auf neue Strukturen der Arbeitsorganisation und auf neue Methoden der Organisationsentwicklung, der Personalführung und -entwicklung einzustellen sowie den technisch-organisatorischen Wandel im Betrieb mitzugestalten. Zur erweiterten beruflichen Handlungsfähigkeit gehören im Einzelnen folgende Aufgaben:
 
-1. Sachaufgaben: a)die süßwarenspezifischen Produktionsprozesse überwachen und optimieren,b)die In- und Außerbetriebnahme von Produktionsanlagen organisieren und überwachen,c)den Einsatz von Betriebs- und Produktionsmitteln koordinieren und deren Erhaltung und Betriebsbereitschaft sowie deren Werterhalt bei Transport und Lagerung sicherstellen,d)den Werterhalt von Rohwaren, Zusatz- und Hilfsstoffen sowie von Halbfabrikaten und Süßwaren bei Transport und Lagerung sicherstellen,e)Maßnahmen zur Vermeidung und Behebung von Betriebsstörungen einleiten und die Energieversorgung für die Produktionsabläufe sichern,f)bei der Einrichtung von Arbeitsstätten und der Gestaltung von Arbeitsplätzen unter Beachtung ergonomischer Gesichtspunkte und entsprechender Vorschriften mitwirken,g)technologische Weiterentwicklungen im Unternehmen umsetzen undh)bei der Entwicklung von Vorschlägen für neue technische Konzepte und Spezifikationen mitarbeiten und den kontinuierlichen Verbesserungsprozess mitgestalten, die süßwarenspezifischen Produktionsprozesse überwachen und optimieren, die In- und Außerbetriebnahme von Produktionsanlagen organisieren und überwachen, den Einsatz von Betriebs- und Produktionsmitteln koordinieren und deren Erhaltung und Betriebsbereitschaft sowie deren Werterhalt bei Transport und Lagerung sicherstellen, den Werterhalt von Rohwaren, Zusatz- und Hilfsstoffen sowie von Halbfabrikaten und Süßwaren bei Transport und Lagerung sicherstellen, Maßnahmen zur Vermeidung und Behebung von Betriebsstörungen einleiten und die Energieversorgung für die Produktionsabläufe sichern, bei der Einrichtung von Arbeitsstätten und der Gestaltung von Arbeitsplätzen unter Beachtung ergonomischer Gesichtspunkte und entsprechender Vorschriften mitwirken, technologische Weiterentwicklungen im Unternehmen umsetzen und bei der Entwicklung von Vorschlägen für neue technische Konzepte und Spezifikationen mitarbeiten und den kontinuierlichen Verbesserungsprozess mitgestalten,
+1. Sachaufgaben:
 
-2. Organisationsaufgaben: a)die Arbeitsabläufe zur Herstellung von Süßwaren einschließlich des Einsatzes von Rohwaren sowie von Zusatz- und Hilfsstoffen planen und überwachen sowie sich an der Planung und Umsetzung neuer Produktionsprozesse beteiligen,b)die Kontrollen der ein- und ausgehenden Produkte sowie die Dokumentationen der Produktionsprozesse sicherstellen,c)Kostenpläne aufstellen sowie die Kostenentwicklung überwachen und auf einen wirtschaftlichen Ablauf achten,d)bei der Auswahl und Beschaffung von Geräten, Maschinen und Produktionsanlagen mitwirken,e)Qualitäts- und Quantitätsvorgaben planen und deren fristgemäße Einhaltung gewährleisten,f)die Rückverfolgbarkeit von Produkten und Prozessen sicherstellen,g)die Instandhaltung in Abstimmung mit den zuständigen Mitarbeiterinnen und Mitarbeitern sowie mit den beteiligten betrieblichen Bereichen koordinieren und überwachen,h)die Einhaltung der Arbeitssicherheits-, Umwelt-, Gesundheits- und Hygienevorschriften sicherstellen undi)Reklamationen bearbeiten, die Arbeitsabläufe zur Herstellung von Süßwaren einschließlich des Einsatzes von Rohwaren sowie von Zusatz- und Hilfsstoffen planen und überwachen sowie sich an der Planung und Umsetzung neuer Produktionsprozesse beteiligen, die Kontrollen der ein- und ausgehenden Produkte sowie die Dokumentationen der Produktionsprozesse sicherstellen, Kostenpläne aufstellen sowie die Kostenentwicklung überwachen und auf einen wirtschaftlichen Ablauf achten, bei der Auswahl und Beschaffung von Geräten, Maschinen und Produktionsanlagen mitwirken, Qualitäts- und Quantitätsvorgaben planen und deren fristgemäße Einhaltung gewährleisten, die Rückverfolgbarkeit von Produkten und Prozessen sicherstellen, die Instandhaltung in Abstimmung mit den zuständigen Mitarbeiterinnen und Mitarbeitern sowie mit den beteiligten betrieblichen Bereichen koordinieren und überwachen, die Einhaltung der Arbeitssicherheits-, Umwelt-, Gesundheits- und Hygienevorschriften sicherstellen und Reklamationen bearbeiten,
+a) die süßwarenspezifischen Produktionsprozesse überwachen und optimieren,
 
-3. Führungsaufgaben: a)die Mitarbeiterinnen und Mitarbeiter im Sinne der Unternehmensziele führen und ihnen Aufgaben unter Berücksichtigung betrieblicher Vorgaben, nach betriebswirtschaftlichen und arbeitsrechtlichen Gesichtspunkten und unter Berücksichtigung ihrer individuellen Eignung, ihrer Kompetenzen und ihrer Interessen zuordnen, sie zu selbstständigem, verantwortlichem Handeln anleiten, ihre Motivation fördern und sie an Entscheidungsprozessen beteiligen,b)bei der Planung des Personalbedarfs und bei Stellenbesetzungen mitwirken,c)Arbeitsgruppen betreuen und moderieren,d)die zielorientierte Kooperation und Kommunikation zwischen und mit den Mitarbeiterinnen und Mitarbeitern sowie mit den Führungskräften fördern; Unterweisungen veranlassen,e)die Innovationsbereitschaft der Mitarbeiterinnen und Mitarbeiter fördern; neue Mitarbeiterinnen und Mitarbeiter in ihre Arbeitsbereiche einführen,f)die Ausbildung der zugeteilten Auszubildenden verantworten undg)Qualitätsmanagementziele umsetzen sowie das qualitätsbewusste Handeln und die Kundenorientierung der Mitarbeiterinnen und Mitarbeiter fördern. die Mitarbeiterinnen und Mitarbeiter im Sinne der Unternehmensziele führen und ihnen Aufgaben unter Berücksichtigung betrieblicher Vorgaben, nach betriebswirtschaftlichen und arbeitsrechtlichen Gesichtspunkten und unter Berücksichtigung ihrer individuellen Eignung, ihrer Kompetenzen und ihrer Interessen zuordnen, sie zu selbstständigem, verantwortlichem Handeln anleiten, ihre Motivation fördern und sie an Entscheidungsprozessen beteiligen, bei der Planung des Personalbedarfs und bei Stellenbesetzungen mitwirken, Arbeitsgruppen betreuen und moderieren, die zielorientierte Kooperation und Kommunikation zwischen und mit den Mitarbeiterinnen und Mitarbeitern sowie mit den Führungskräften fördern; Unterweisungen veranlassen, die Innovationsbereitschaft der Mitarbeiterinnen und Mitarbeiter fördern; neue Mitarbeiterinnen und Mitarbeiter in ihre Arbeitsbereiche einführen, die Ausbildung der zugeteilten Auszubildenden verantworten und Qualitätsmanagementziele umsetzen sowie das qualitätsbewusste Handeln und die Kundenorientierung der Mitarbeiterinnen und Mitarbeiter fördern.
+b) die In- und Außerbetriebnahme von Produktionsanlagen organisieren und überwachen,
+
+c) den Einsatz von Betriebs- und Produktionsmitteln koordinieren und deren Erhaltung und Betriebsbereitschaft sowie deren Werterhalt bei Transport und Lagerung sicherstellen,
+
+d) den Werterhalt von Rohwaren, Zusatz- und Hilfsstoffen sowie von Halbfabrikaten und Süßwaren bei Transport und Lagerung sicherstellen,
+
+e) Maßnahmen zur Vermeidung und Behebung von Betriebsstörungen einleiten und die Energieversorgung für die Produktionsabläufe sichern,
+
+f) bei der Einrichtung von Arbeitsstätten und der Gestaltung von Arbeitsplätzen unter Beachtung ergonomischer Gesichtspunkte und entsprechender Vorschriften mitwirken,
+
+g) technologische Weiterentwicklungen im Unternehmen umsetzen und
+
+h) bei der Entwicklung von Vorschlägen für neue technische Konzepte und Spezifikationen mitarbeiten und den kontinuierlichen Verbesserungsprozess mitgestalten,
+
+2. Organisationsaufgaben:
+
+a) die Arbeitsabläufe zur Herstellung von Süßwaren einschließlich des Einsatzes von Rohwaren sowie von Zusatz- und Hilfsstoffen planen und überwachen sowie sich an der Planung und Umsetzung neuer Produktionsprozesse beteiligen,
+
+b) die Kontrollen der ein- und ausgehenden Produkte sowie die Dokumentationen der Produktionsprozesse sicherstellen,
+
+c) Kostenpläne aufstellen sowie die Kostenentwicklung überwachen und auf einen wirtschaftlichen Ablauf achten,
+
+d) bei der Auswahl und Beschaffung von Geräten, Maschinen und Produktionsanlagen mitwirken,
+
+e) Qualitäts- und Quantitätsvorgaben planen und deren fristgemäße Einhaltung gewährleisten,
+
+f) die Rückverfolgbarkeit von Produkten und Prozessen sicherstellen,
+
+g) die Instandhaltung in Abstimmung mit den zuständigen Mitarbeiterinnen und Mitarbeitern sowie mit den beteiligten betrieblichen Bereichen koordinieren und überwachen,
+
+h) die Einhaltung der Arbeitssicherheits-, Umwelt-, Gesundheits- und Hygienevorschriften sicherstellen und
+
+i) Reklamationen bearbeiten,
+
+3. Führungsaufgaben:
+
+a) die Mitarbeiterinnen und Mitarbeiter im Sinne der Unternehmensziele führen und ihnen Aufgaben unter Berücksichtigung betrieblicher Vorgaben, nach betriebswirtschaftlichen und arbeitsrechtlichen Gesichtspunkten und unter Berücksichtigung ihrer individuellen Eignung, ihrer Kompetenzen und ihrer Interessen zuordnen, sie zu selbstständigem, verantwortlichem Handeln anleiten, ihre Motivation fördern und sie an Entscheidungsprozessen beteiligen,
+
+b) bei der Planung des Personalbedarfs und bei Stellenbesetzungen mitwirken,
+
+c) Arbeitsgruppen betreuen und moderieren,
+
+d) die zielorientierte Kooperation und Kommunikation zwischen und mit den Mitarbeiterinnen und Mitarbeitern sowie mit den Führungskräften fördern; Unterweisungen veranlassen,
+
+e) die Innovationsbereitschaft der Mitarbeiterinnen und Mitarbeiter fördern; neue Mitarbeiterinnen und Mitarbeiter in ihre Arbeitsbereiche einführen,
+
+f) die Ausbildung der zugeteilten Auszubildenden verantworten und
+
+g) Qualitätsmanagementziele umsetzen sowie das qualitätsbewusste Handeln und die Kundenorientierung der Mitarbeiterinnen und Mitarbeiter fördern.
 
 (4) Die erfolgreich abgelegte Prüfung nach § 2 Absatz 1 Nummer 1 führt zusammen mit dem erbrachten Nachweis nach § 2 Absatz 1 Nummer 2 zum anerkannten Fortbildungsabschluss Geprüfter Industriemeister – Fachrichtung Süßwaren oder Geprüfte Industriemeisterin – Fachrichtung Süßwaren.
 
@@ -172,11 +220,29 @@ Auf Grund des § 53 Absatz 1 in Verbindung mit Absatz 2 des Berufsbildungsgesetz
 
 Der Prüfungsteil „Handlungsspezifische Qualifikationen“ umfasst die folgenden Handlungsbereiche und Qualifikationsschwerpunkte:
 
-1. Handlungsbereich „Technik“ mit den Qualifikationsschwerpunkten a)Süßwarentechnologie,b)Betriebstechnik undc)Rohwarenmanagement, Süßwarentechnologie, Betriebstechnik und Rohwarenmanagement,
+1. Handlungsbereich „Technik“ mit den Qualifikationsschwerpunkten
 
-2. Handlungsbereich „Organisation“ mit den Qualifikationsschwerpunkten a)Betriebliches Kostenwesen,b)Planung, Steuerung und Kommunikation undc)Arbeits-, Umwelt- und Gesundheitsschutz sowie Lebensmittelsicherheit, Betriebliches Kostenwesen, Planung, Steuerung und Kommunikation und Arbeits-, Umwelt- und Gesundheitsschutz sowie Lebensmittelsicherheit,
+a) Süßwarentechnologie,
 
-3. Handlungsbereich „Führung und Personal“ mit den Qualifikationsschwerpunkten a)Personalführung,b)Personalentwicklung undc)Qualitätsmanagement. Personalführung, Personalentwicklung und Qualitätsmanagement.
+b) Betriebstechnik und
+
+c) Rohwarenmanagement,
+
+2. Handlungsbereich „Organisation“ mit den Qualifikationsschwerpunkten
+
+a) Betriebliches Kostenwesen,
+
+b) Planung, Steuerung und Kommunikation und
+
+c) Arbeits-, Umwelt- und Gesundheitsschutz sowie Lebensmittelsicherheit,
+
+3. Handlungsbereich „Führung und Personal“ mit den Qualifikationsschwerpunkten
+
+a) Personalführung,
+
+b) Personalentwicklung und
+
+c) Qualitätsmanagement.
 
 ### § 8 — Gliederung des Prüfungsteils
 
@@ -386,13 +452,23 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 1. in jedem Prüfungsbereich der Teilprüfung „Fachrichtungsübergreifende Basisqualifikationen“,
 
-2. in der Teilprüfung „Handlungsspezifische Qualifikationen“ a)in den schriftlichen Situationsaufgaben,b)im situationsbezogenen Fachgespräch. in den schriftlichen Situationsaufgaben, im situationsbezogenen Fachgespräch.
+2. in der Teilprüfung „Handlungsspezifische Qualifikationen“
+
+a) in den schriftlichen Situationsaufgaben,
+
+b) im situationsbezogenen Fachgespräch.
 
 (2) Ist die Prüfung bestanden, werden die folgenden Bewertungen jeweils kaufmännisch auf eine ganze Zahl gerundet:
 
 1. die Bewertung für die Teilprüfung „Fachrichtungsübergreifende Basisqualifikationen“,
 
-2. in der Teilprüfung „Handlungsspezifische Qualifikationen“ a)die Bewertungen der schriftlichen Situationsaufgaben,b)die Bewertung des situationsbezogenen Fachgesprächs sowiec)die Bewertung der Situationsaufgabe, in der eine mündliche Ergänzungsprüfung durchgeführt wurde. die Bewertungen der schriftlichen Situationsaufgaben, die Bewertung des situationsbezogenen Fachgesprächs sowie die Bewertung der Situationsaufgabe, in der eine mündliche Ergänzungsprüfung durchgeführt wurde.
+2. in der Teilprüfung „Handlungsspezifische Qualifikationen“
+
+a) die Bewertungen der schriftlichen Situationsaufgaben,
+
+b) die Bewertung des situationsbezogenen Fachgesprächs sowie
+
+c) die Bewertung der Situationsaufgabe, in der eine mündliche Ergänzungsprüfung durchgeführt wurde.
 
 (3) Der Bewertung für die Teilprüfung „Fachrichtungsübergreifende Basisqualifikationen“, der Bewertung für die schriftlichen Situationsaufgaben der Teilprüfung „Handlungsspezifische Qualifikationen“ sowie der Bewertung für das Fachgespräch in der Teilprüfung „Handlungsspezifische Qualifikationen“ ist nach Anlage 1 die jeweilige Note als Dezimalzahl zuzuordnen.
 
@@ -400,7 +476,13 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 1. dem arithmetischen Mittel der Bewertungen aller Prüfungsleistungen für die Teilprüfung „Fachrichtungsübergreifende Basisqualifikationen“,
 
-2. in der Teilprüfung „Handlungsspezifische Qualifikationen“ a)den Bewertungen der schriftlichen Situationsaufgaben undb)der Bewertung für das situationsbezogene Fachgespräch. den Bewertungen der schriftlichen Situationsaufgaben und der Bewertung für das situationsbezogene Fachgespräch.
+2. in der Teilprüfung „Handlungsspezifische Qualifikationen“
+
+a) den Bewertungen der schriftlichen Situationsaufgaben und
+
+b) der Bewertung für das situationsbezogene Fachgespräch.
+
+Die Gesamtpunktzahl ist kaufmännisch auf eine ganze Zahl zu runden. Der gerundeten Gesamtpunktzahl ist nach Anlage 1 die Note als Dezimalzahl und die Note in Worten zuzuordnen. Die zugeordnete Note ist die Gesamtnote.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
@@ -442,11 +524,71 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 Diese Verordnung tritt am 1. Juli 2016 in Kraft. Gleichzeitig tritt die Verordnung über die Prüfung zum anerkannten Abschluss Geprüfter Industriemeister/Geprüfte Industriemeisterin – Fachrichtung Süßwaren vom 12. Juli 1994 (BGBl. I S. 1596, 2263, 2858), die zuletzt durch Artikel 36 der Verordnung vom 26. März 2014 (BGBl. I S. 274) geändert worden ist, außer Kraft.
 
-### Anlage 1 — (zu den §§ 14 und 15)
+### Anlage 1 — (zu den §§ 14 und 15) Bewertungsmaßstab und -schlüssel
+
+(Fundstelle: BGBl. I 2019, 2417 – 2418)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 2 — (zu § 16)
+### Anlage 2 — (zu § 16) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2019, 2419)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -459,6 +601,8 @@ Diese Verordnung tritt am 1. Juli 2016 in Kraft. Gleichzeitig tritt die Verordnu
 5. Bezeichnung und Fundstelle dieser Fortbildungsordnung nach den Angaben im Bundesgesetzblatt unter Berücksichtigung erfolgter Änderungen dieser Verordnung,
 
 6. Datum der Ausstellung des Zeugnisses samt Unterschrift der zuständigen Stelle.
+
+Teil B – Zeugnis mit Prüfungsergebnissen:
 
 Alle Angaben des Teils A sowie zusätzlich:
 

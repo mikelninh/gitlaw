@@ -18,15 +18,13 @@ Auf Grund des § 123 der Grundbuchordnung verordne ich folgendes:
 
 (3) § 1 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit gilt auch, soweit die Grundbuchführung den Amtsgerichten noch nicht übertragen ist.
 
-## Abschnitt 1: Wiederherstellung des Grundbuchs nach
-den Grundakten oder dem Handblatt
+## Abschnitt 1: Wiederherstellung des Grundbuchs nach den Grundakten oder dem Handblatt
 
 ### § 2
 
 Sind die Grundakten oder das Handblatt des zerstörten oder abhanden gekommenen Grundbuchs vorhanden und ergibt sich aus ihnen der Inhalt des Grundbuchs zweifelsfrei, so ist das Grundbuch nach dem Inhalt der Grundakten oder des Handblatts wiederherzustellen.
 
-## Abschnitt 2: Wiederherstellung des Grundbuchs in
-anderen Fällen
+## Abschnitt 2: Wiederherstellung des Grundbuchs in anderen Fällen
 
 ### § 3
 
@@ -143,3 +141,5 @@ Wird vor der Wiederherstellung des Grundbuchs die Eintragung einer Rechtsänderu
 Die Verordnung tritt am 15. August 1940 in Kraft.
 
 ### Schlußformel
+
+Der Reichsminister der Justiz

@@ -1,5 +1,4 @@
-# Verordnung zur Abstimmung über die Aufnahme in die hüttenknappschaftliche
-Zusatzversicherung
+# Verordnung zur Abstimmung über die Aufnahme in die hüttenknappschaftliche Zusatzversicherung
 
 **Abkürzung:** HAV
 **Ausfertigungsdatum:** 1974-11-04
@@ -60,6 +59,10 @@ Die Landesversicherungsanstalt für das Saarland (Versicherungsträger) bestimmt
 
 (1) Das Stimmrecht wird durch Abgabe eines Stimmzettels in einem hierfür bestimmten Umschlag ausgeübt.
 
+(2) Der Versicherungsträger stellt die Stimmzettel nebst Umschlägen her und sendet sie dem Abstimmungsvorstand. Die Stimmzettel tragen folgenden Aufdruck:
+
+Stimmen Sie für die Aufnahme in die hüttenknappschaftliche Zusatzversicherung: ja ... nein ...
+
 (3) Der Stimmberechtigte gibt seine Stimme in der Weise ab, daß er durch ein an der dafür vorgesehenen Stelle auf den Stimmzettel gesetztes Kreuz eindeutig kenntlich macht, ob er die gestellte Frage mit "ja" oder "nein" beantworten will.
 
 (4) Stimmzettel, die mit einem besonderen Merkmal versehen sind oder aus denen sich der Wille des Stimmberechtigten nicht zweifelsfrei ergibt oder die andere Angaben als den in Absatz 2 genannten Aufdruck, einen Zusatz oder sonstige Änderungen enthalten, sind ungültig.
@@ -86,6 +89,8 @@ Die Landesversicherungsanstalt für das Saarland (Versicherungsträger) bestimmt
 
 4. ein Merkblatt über die Art und Weise der brieflichen Stimmabgabe
 
+auszuhändigen oder zu übersenden. Der Versicherungsträger hat die in den Nummern 2 bis 4 genannten Unterlagen herzustellen und die Beförderungsgebühren zu erstatten. Der Abstimmungsvorstand hat die Aushändigung oder die Übersendung der Unterlagen in der Abstimmungsliste zu vermerken.
+
 (2) Für Teile eines Unternehmens, die räumlich weit vom Sitz des Unternehmens entfernt sind, kann der Abstimmungsvorstand die briefliche Stimmabgabe beschließen. Absatz 1 gilt entsprechend.
 
 (3) Der Stimmberechtigte hat
@@ -96,15 +101,13 @@ Die Landesversicherungsanstalt für das Saarland (Versicherungsträger) bestimmt
 
 3. auf der Rückseite des freigemachten Abstimmungsbriefumschlags seinen Namen und seine Anschrift zu vermerken und diesen so rechtzeitig an den Abstimmungsvorstand abzusenden oder ihm zu übergeben, daß er dem Abstimmungsvorstand vor Abschluß der Abstimmung vorliegt.
 
-### § 10 — Behandlung der Abstimmungsbriefe durch den
-Abstimmungsvorstand
+### § 10 — Behandlung der Abstimmungsbriefe durch den Abstimmungsvorstand
 
 (1) Unmittelbar vor Abschluß der Abstimmung öffnet der Abstimmungsvorstand in öffentlicher Sitzung die bis zu diesem Zeitpunkt eingegangenen Abstimmungsbriefumschläge und entnimmt ihnen die nichtbedruckten Umschläge sowie die vorgedruckten Erklärungen. Ist die briefliche Stimmabgabe ordnungsgemäß erfolgt, legt der Abstimmungsvorstand den nichtbedruckten Umschlag nach Vermerk der Stimmabgabe in der Abstimmungsliste ungeöffnet in die Abstimmungsurne.
 
 (2) Verspätet eingehende Abstimmungsbriefumschläge hat der Abstimmungsvorstand mit einem Vermerk über den Eingangszeitpunkt ungeöffnet zu den Abstimmungsunterlagen zu nehmen.
 
-### § 11 — Ermittlung, Feststellung und Bekanntgabe des
-Abstimmungsergebnisses
+### § 11 — Ermittlung, Feststellung und Bekanntgabe des Abstimmungsergebnisses
 
 (1) Unverzüglich nach Abschluß der Abstimmung nimmt der Abstimmungsvorstand öffentlich die Auszählung der Stimmen vor.
 
@@ -147,3 +150,5 @@ Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes vom 4. Januar
 (2)
 
 ### Schlußformel
+
+Der Bundesminister für Arbeit und Sozialordnung

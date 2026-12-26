@@ -2,7 +2,8 @@
 
 **Abkürzung:** HAGDV 1
 **Ausfertigungsdatum:** 1951-08-09
-**Stand:** Neugefasst durch Bek. v. 27.1.1976 I 221;
+**Stand:** zuletzt geändert durch Art. 435 V v. 31.10.2006 I 2407
+**Hinweis:** Neugefasst durch Bek. v. 27.1.1976 I 221;
 
 ---
 
@@ -16,8 +17,7 @@
 
 (3) Im übrigen richtet sich das Verfahren der Gleichstellung, ihrer Änderung oder ihres Widerrufs sowie das Verfahren der Herausnahme einzelner Personen aus einer Gleichstellung von Personengruppen nach den §§ 5 und 7.
 
-## Zweiter Abschnitt: Errichtung von
-Heimarbeitsausschüssen
+## Zweiter Abschnitt: Errichtung von Heimarbeitsausschüssen
 
 ### § 2 — Bekanntmachung der Errichtung von Heimarbeitsausschüssen
 
@@ -43,8 +43,7 @@ Die Errichtung des Heimarbeitsausschusses ist an einer von der zuständigen Arbe
 
 (5) Sind die Beisitzer oder Stellvertreter gemäß Absatz 4 Satz 2 auf Vorschlag der Spitzenorganisation zu bestellen, so sind diese Vorschläge für Heimarbeitsausschüsse, die von den Obersten Arbeitsbehörden der Länder errichtet werden, von den bezirklichen Untergliederungen der Spitzenorganisationen einzuholen, soweit solche für den Bereich des Landes bestehen.
 
-## Dritter Abschnitt: Verfahren vor den
-Heimarbeitsausschüssen
+## Dritter Abschnitt: Verfahren vor den Heimarbeitsausschüssen
 
 ### § 5 — Verfahren vor den Heimarbeitsausschüssen allgemein
 
@@ -74,9 +73,7 @@ Ist die Oberste Arbeitsbehörde des Landes oder die von ihr bestimmte Stelle ver
 
 (3) Der Heimarbeitsausschuß hat die Zustimmung der zuständigen Arbeitsbehörde schriftlich zu beantragen. Dem Antrag sind die Niederschriften der Sitzungen, in denen über die zustimmungsbedürftige Entscheidung beraten wurde, beizufügen; das gleiche gilt für fristgerecht eingegangene Einwendungen (§ 5 Abs. 5). Ist das Bundesministerium für Arbeit und Soziales zuständig (§ 3 Abs. 1 Satz 3 HAG), so hat der Heimarbeitsausschuß die Niederschriften auch den Obersten Arbeitsbehörden der Länder zuzuleiten. Betrifft eine Gleichstellung nicht nur bestimmte einzelne Personen, so soll die zuständige Arbeitsbehörde vor ihrer Entscheidung über die Zustimmung die gleichgeordnete Wirtschaftsbehörde zur Stellungnahme auffordern.
 
-## Vierter Abschnitt: Errichtung von
-Entgeltausschüssen für fremde Hilfskräfte der Heimarbeit und
-das Verfahren vor ihnen
+## Vierter Abschnitt: Errichtung von Entgeltausschüssen für fremde Hilfskräfte der Heimarbeit und das Verfahren vor ihnen
 
 ### § 8 — Entgeltausschüsse
 
@@ -84,8 +81,7 @@ das Verfahren vor ihnen
 
 (2) Für das Verfahren vor den Entgeltausschüssen für fremde Hilfskräfte der Heimarbeit gelten die §§ 5 und 7 sinngemäß.
 
-## Fünfter Abschnitt: Durchführung der allgemeinen
-Schutzvorschriften
+## Fünfter Abschnitt: Durchführung der allgemeinen Schutzvorschriften
 
 ### § 9 — Listenführung
 
@@ -145,7 +141,13 @@ a) Vor- und Zuname, Geburtsdatum, Art der Beschäftigung und Gewerbezweig, Wohnu
 
 b) Vor- und Zuname, Firma, Gewerbezweig sowie Betriebsstätte oder Firmensitz dessen, der Heimarbeit ausgibt oder weitergibt;
 
-c) die Zahl der regelmäßigen Mitarbeiter, getrennt nachaa)Familienangehörigen, deren Namen und Geburtsdaten anzugeben sind, bb)fremden Hilfskräften, cc)Heimarbeitern. Familienangehörigen, deren Namen und Geburtsdaten anzugeben sind, fremden Hilfskräften, Heimarbeitern.
+c) die Zahl der regelmäßigen Mitarbeiter, getrennt nach
+
+aa) Familienangehörigen, deren Namen und Geburtsdaten anzugeben sind,
+
+bb) fremden Hilfskräften,
+
+cc) Heimarbeitern.
 
 (2) Die Eintragungen nach den Buchstaben a und b des Absatzes 1 obliegen dem Auftraggeber, die nach Buchstabe c dem Heimarbeiter, Hausgewerbetreibenden oder Gleichgestellten.
 
@@ -164,3 +166,5 @@ c) die Zahl der regelmäßigen Mitarbeiter, getrennt nachaa)Familienangehörigen
 (2) Absatz 1 gilt im Fall des § 11 Abs. 3 entsprechend für den Auftraggeber.
 
 ### Schlußformel
+
+Der Bundesminister für Arbeit und Sozialordnung

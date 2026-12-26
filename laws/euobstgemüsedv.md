@@ -3,6 +3,7 @@
 **Abkürzung:** EUObstGemüseDV
 **Ausfertigungsdatum:** 2011-06-22
 **Stand:** Geändert durch Art. 5 V v. 7.12.2011 I 2630
+**Hinweis:** Die V tritt gem. § 12 Satz 2 mit Ablauf des 23. Dezember 2011 außer Kraft, sofern nicht mit Zustimmung des Bundesrates etwas anderes verordnet wird. § 12 Satz 2 aufgeh. durch Art. 5 V v. 7.12.2011; dadurch ist die Geltung dieser V über den 23.12.2011 hinaus verlängert worden.
 
 ---
 
@@ -17,6 +18,10 @@ Auf Grund des § 6 Absatz 1 Nummer 1 Buchstabe s und t in Verbindung mit Absatz 
 (2) Die Bundesanstalt für Landwirtschaft und Ernährung (Bundesanstalt) ist zuständig für die Durchführung dieser Verordnung, soweit
 
 1. sie sich auf den in Absatz 1 genannten Rechtsakt hinsichtlich der der Bundesrepublik Deutschland gegenüber den Organen der Europäischen Union obliegenden Mitteilungspflichten bezieht und
+
+2. für die Anerkennung gemeinnütziger Einrichtungen oder wohltätiger Stiftungen nach Artikel 103d Absatz 4 Buchstabe a der Verordnung (EG) Nr. 1234/2007 des Rates vom 22. Oktober 2007 über eine gemeinsame Organisation der Agrarmärkte und mit Sondervorschriften für bestimmte landwirtschaftliche Erzeugnisse (Verordnung über die einheitliche GMO) (ABl. L 299 vom 16.11.2007, S. 1).
+
+Im Übrigen sind für die Durchführung des in Absatz 1 genannten Rechtsaktes und dieser Verordnung die nach Landesrecht zuständigen Stellen (Landesstellen) zuständig.
 
 (3) Für Antragsteller im Sinne des Artikels 5 Absatz 1 Satz 1 der Durchführungsverordnung (EU) Nr. 585/2011 (Nichtmitglieder) ist die Landesstelle des Landes zuständig, in dem das Nichtmitglied seinen Betriebssitz hat.
 
@@ -44,15 +49,29 @@ Der in Artikel 4 Absatz 5 Unterabsatz 4 der Durchführungsverordnung (EU) Nr. 58
 
 1. für die in Artikel 1 Absatz 1 Buchstabe a der Durchführungsverordnung (EU) Nr. 585/2011 genannten Tomaten 10 853,40 €/ha,
 
+2. für die in Artikel 1 Absatz 1 Buchstabe b der Durchführungsverordnung (EU) Nr. 585/2011 genannten Salate, krause Endivie und Eskariol 8 952,10 €/ha,
+
+3. für die in Artikel 1 Absatz 1 Buchstabe c der Durchführungsverordnung (EU) Nr. 585/2011 genannten Gurken 9 233,80 €/ha,
+
+4. für die in Artikel 1 Absatz 1 Buchtstabe d der Durchführungsverordnung (EU) Nr. 585/2011 genannte Paprika 3 833,60 €/ha,
+
+5. für die in Artikel 1 Absatz 1 Buchtstabe e der Durchführungsverordnung (EU) Nr. 585/2011 genannte Zucchini 4 628,70 €/ha.
+
 ### § 6 — Anträge
 
 (1) Anträge der Erzeugerorganisationen und der Nichtmitglieder nach Artikel 8 der Durchführungsverordnung (EU) Nr. 585/2011 müssen neben dem Namen und der Anschrift des Antragstellers sowie seiner Bankverbindung enthalten:
 
 1. Menge der vom Markt genommenen Erzeugnisse, in Tonnen und Bestimmungszweck nach § 4, jeweils getrennt für jedes Erzeugnis,
 
+2. vor der Reifung geerntete oder nicht geerntete Fläche je Erzeugnis in Hektar
+
+für die die Gewährung einer Unionsunterstützung beantragt wird.
+
 (2) Dem Antrag sind beizufügen:
 
 1. im Fall von Marktrücknahmen ein Nachweis über die Verwendung der im Antrag genannten Erzeugnisse entsprechend dem im Antrag angegebenen Bestimmungszweck,
+
+2. im Fall von Ernte vor der Reifung oder Nichternte ein Nachweis über die im Antrag angegebenen vor der Reifung geernteten oder nicht geernteten Flächen je Erzeugnis in Hektar.
 
 (3) Die Landesstelle kann weitere Angaben und Nachweise verlangen, soweit dies zur Entscheidung über den Antrag erforderlich ist.
 
@@ -77,6 +96,12 @@ Die Länder teilen der Bundesanstalt alle Angaben, die zur Erfüllung der Mittei
 (2) Zum Zwecke der Überwachung haben
 
 1. der Antragsteller,
+
+2. die Mitglieder einer Erzeugerorganisation, die einen Antrag gemäß § 6 gestellt hat und deren Erzeugnisse Gegenstand dieses Antrags sind,
+
+3. im Fall von Marktrücknahmen der Empfänger der betreffenden Erzeugnisse
+
+den Bediensteten der zuständigen Stellen im Rahmen ihrer Zuständigkeiten nach dieser Verordnung, das Betreten der Geschäfts-, Betriebs- und Lagerräume sowie der Betriebsflächen während der Geschäfts- und Betriebszeiten zu gestatten. Auf Verlangen sind die in Betracht kommenden Bücher, Aufzeichnungen, Belege, Schriftstücke, Datenträger, Karten und sonstige Unterlagen zur Einsicht zur Verfügung zu stellen, Auskunft zu erteilen und die erforderliche Unterstützung zu gewähren. Bei automatisiert geführten Aufzeichnungen sind die in Satz 1 Auskunftspflichtigen verpflichtet, auf ihre Kosten die erforderlichen Ausdrucke zu erstellen, soweit die zuständigen Stellen es verlangen.
 
 ### § 11 — Ordnungswidrigkeiten
 

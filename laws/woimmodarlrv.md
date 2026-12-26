@@ -27,13 +27,29 @@ Das Bundesministerium der Finanzen verordnet
 
 Im Sinne dieser Verordnung ist oder sind:
 
-1. gewerbliche Darlehensgeber a)Kreditinstitute im Sinne des § 1 Absatz 1 des Kreditwesengesetzes,b)Zweigniederlassungen von Unternehmen mit Sitz in einem anderen Staat des Europäischen Wirtschaftsraums, auf die die Regelung des § 48u des Kreditwesengesetzes nach § 53b Absatz 3 Nummer 8 des Kreditwesengesetzes entsprechend anzuwenden ist,c)Kapitalverwaltungsgesellschaften im Sinne des § 17 Absatz 1 Satz 1 des Kapitalanlagegesetzbuches, die für Rechnung eines Alternativen Investmentfonds (AIF) Gelddarlehen gewähren sowied)Unternehmen im Sinne des § 1 Absatz 1 des Versicherungsaufsichtsgesetzes; Kreditinstitute im Sinne des § 1 Absatz 1 des Kreditwesengesetzes, Zweigniederlassungen von Unternehmen mit Sitz in einem anderen Staat des Europäischen Wirtschaftsraums, auf die die Regelung des § 48u des Kreditwesengesetzes nach § 53b Absatz 3 Nummer 8 des Kreditwesengesetzes entsprechend anzuwenden ist, Kapitalverwaltungsgesellschaften im Sinne des § 17 Absatz 1 Satz 1 des Kapitalanlagegesetzbuches, die für Rechnung eines Alternativen Investmentfonds (AIF) Gelddarlehen gewähren sowie Unternehmen im Sinne des § 1 Absatz 1 des Versicherungsaufsichtsgesetzes;
+1. gewerbliche Darlehensgeber
+
+a) Kreditinstitute im Sinne des § 1 Absatz 1 des Kreditwesengesetzes,
+
+b) Zweigniederlassungen von Unternehmen mit Sitz in einem anderen Staat des Europäischen Wirtschaftsraums, auf die die Regelung des § 48u des Kreditwesengesetzes nach § 53b Absatz 3 Nummer 8 des Kreditwesengesetzes entsprechend anzuwenden ist,
+
+c) Kapitalverwaltungsgesellschaften im Sinne des § 17 Absatz 1 Satz 1 des Kapitalanlagegesetzbuches, die für Rechnung eines Alternativen Investmentfonds (AIF) Gelddarlehen gewähren sowie
+
+d) Unternehmen im Sinne des § 1 Absatz 1 des Versicherungsaufsichtsgesetzes;
 
 2. Wohnimmobilie eine im Inland belegene Wohnimmobilie im Sinne des Artikels 4 Absatz 1 Nummer 75 der Verordnung (EU) Nr. 575/2013 des Europäischen Parlaments und des Rates vom 26. Juni 2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012 (ABl. L 176 vom 27.6.2013, S. 1; L 208 vom 2.8.2013, S. 68; L 321 vom 30.11.2013, S. 6; L 193 vom 21.7.2015, S. 166; L 20 vom 25.1.2017, S. 3; L 13 vom 17.1.2020, S. 58; L 335 vom 13.10.2020, S. 20), die zuletzt durch die Verordnung (EU) 2020/873 (ABl. L 204 vom 26.6.2020, S. 4) geändert worden ist;
 
 3. Darlehen sämtliche entgeltlichen oder unentgeltlichen Darlehensverträge oder Finanzierungshilfen;
 
-4. Darlehen zum Bau oder Erwerb von Wohnimmobilien Darlehen, die bestimmt sind a)für den Erwerb oder für die Erhaltung von Eigentumsrechten oder dinglichen Nutzungsrechten aa)an einem zu Wohnzwecken bebaubaren Grundstück oder an einem mit einer Wohnimmobilie oder mehreren Wohnimmobilien zu bebauenden oder bebauten Grundstücken oderbb)an einer oder mehreren bestehenden oder zu errichtenden oder umzubauenden oder zu sanierenden Wohnimmobilien oderb)für den Erwerb oder für die Erhaltung von grundstücksgleichen Rechten an einem zu Wohnzwecken bebaubaren Grundstück oder an einem mit einer Wohnimmobilie oder mit mehreren Wohnimmobilien bebauten Grundstück; für den Erwerb oder für die Erhaltung von Eigentumsrechten oder dinglichen Nutzungsrechten aa)an einem zu Wohnzwecken bebaubaren Grundstück oder an einem mit einer Wohnimmobilie oder mehreren Wohnimmobilien zu bebauenden oder bebauten Grundstücken oderbb)an einer oder mehreren bestehenden oder zu errichtenden oder umzubauenden oder zu sanierenden Wohnimmobilien oder an einem zu Wohnzwecken bebaubaren Grundstück oder an einem mit einer Wohnimmobilie oder mehreren Wohnimmobilien zu bebauenden oder bebauten Grundstücken oder an einer oder mehreren bestehenden oder zu errichtenden oder umzubauenden oder zu sanierenden Wohnimmobilien oder für den Erwerb oder für die Erhaltung von grundstücksgleichen Rechten an einem zu Wohnzwecken bebaubaren Grundstück oder an einem mit einer Wohnimmobilie oder mit mehreren Wohnimmobilien bebauten Grundstück;
+4. Darlehen zum Bau oder Erwerb von Wohnimmobilien Darlehen, die bestimmt sind
+
+a) für den Erwerb oder für die Erhaltung von Eigentumsrechten oder dinglichen Nutzungsrechten
+
+aa) an einem zu Wohnzwecken bebaubaren Grundstück oder an einem mit einer Wohnimmobilie oder mehreren Wohnimmobilien zu bebauenden oder bebauten Grundstücken oder
+
+bb) an einer oder mehreren bestehenden oder zu errichtenden oder umzubauenden oder zu sanierenden Wohnimmobilien oder
+
+b) für den Erwerb oder für die Erhaltung von grundstücksgleichen Rechten an einem zu Wohnzwecken bebaubaren Grundstück oder an einem mit einer Wohnimmobilie oder mit mehreren Wohnimmobilien bebauten Grundstück;
 
 5. Darlehen zum Aus- und Umbau oder zur Sanierung von Wohnimmobilien im Eigentum des Darlehensnehmers nur solche, die nicht im Zusammenhang mit dem Erwerb des Eigentums an der Wohnimmobilie stehen;
 
@@ -60,6 +76,8 @@ Im Sinne dieser Verordnung ist oder sind:
 2. einem Wohnimmobilientransaktionswert in der notariellen Urkunde zum Bau oder Erwerb der Wohnimmobilie oder
 
 3. dem mittels anerkannter Bewertungsverfahren durch einen unabhängigen externen oder internen Sachverständigen festgelegten Marktwert.
+
+Können mehrere Werte ermittelt werden, so ist im Regelfall der niedrigste ermittelte Wert anzusetzen. Kann nur einer der drei Werte ermittelt werden, so ist dieser Wert anzusetzen.
 
 (3) Der Beleihungswert nach § 48u Absatz 3 des Kreditwesengesetzes ist der aktuelle Wert der Wohnimmobilie, der nach den Anforderungen des § 22 der Solvabilitätsverordnung ermittelt wird.
 
@@ -149,6 +167,8 @@ Im Sinne dieser Verordnung ist oder sind:
 
 ### § 11 — Unterer und oberer Schwellenwert
 
+(1) Werden durch einen gewerblichen Darlehensgeber mehrere Darlehen zum Bau oder zum Erwerb von Wohnimmobilien vergeben, fallen solche Darlehen nur dann unter diese Schwellenwertregelung, wenn die Vergabe aller Darlehen insgesamt den Bedingungen der Schwellenwertregelung nach § 48u Absatz 3 Nummer 3 und 4 des Kreditwesengesetzes genügt. Der Darlehensgeber kann insoweit die Angaben des Darlehensnehmers oder Auskünfte anderer Stellen verwenden. § 18a Absatz 3 des Kreditwesengesetzes gilt entsprechend.
+
 (2) Übersteigen die durch die Bestellung von Hypotheken oder Grundschulden an der Immobilie gesicherten Darlehensforderungen die jeweiligen Schwellenwerte oder wurde kein aktueller Beleihungswert ermittelt, kommt die jeweilige Schwellenwertregelung nicht zur Anwendung. Eine anteilige Berücksichtigung der Schwellenwertregelung erfolgt nicht.
 
 > § 11 Abs. 1 Satz 1 Kursivdruck: Wegen offensichtlicher Unrichtigkeit wurde die Angabe "des Kreditwesengesetzes" hinzugefügt.
@@ -161,7 +181,17 @@ Im Sinne dieser Verordnung ist oder sind:
 
 1. Finanzstabilitätsanalysen nach § 1 Absatz 1 Nummer 1 des Finanzstabilitätsgesetzes und
 
-2. weitere Erkenntnisse wie a)die Preisentwicklung für Wohnimmobilien,b)die Entwicklung der Neuvergabe von Darlehen,c)die Entwicklung der Kreditvergabestandards,d)die Entwicklung der Zinsen odere)Entwicklungen der Realwirtschaft, insbesondere der Bauwirtschaft, mit Blick auf mögliche wirtschaftliche Nebenwirkungen. die Preisentwicklung für Wohnimmobilien, die Entwicklung der Neuvergabe von Darlehen, die Entwicklung der Kreditvergabestandards, die Entwicklung der Zinsen oder Entwicklungen der Realwirtschaft, insbesondere der Bauwirtschaft, mit Blick auf mögliche wirtschaftliche Nebenwirkungen.
+2. weitere Erkenntnisse wie
+
+a) die Preisentwicklung für Wohnimmobilien,
+
+b) die Entwicklung der Neuvergabe von Darlehen,
+
+c) die Entwicklung der Kreditvergabestandards,
+
+d) die Entwicklung der Zinsen oder
+
+e) Entwicklungen der Realwirtschaft, insbesondere der Bauwirtschaft, mit Blick auf mögliche wirtschaftliche Nebenwirkungen.
 
 (3) Mindestens nach Abschluss jeder zweiten Überprüfung nach Absatz 1 legt die Bundesanstalt der Deutschen Bundesbank einen Überprüfungsbericht vor.
 

@@ -22,9 +22,25 @@ Wer Betäubungsmittel nach § 12 Absatz 1 des Betäubungsmittelgesetzes abgibt, 
 
 2. BtM-Nummer, Name oder Firma und Anschrift des Erwerbers; bei Erwerbern mit mehreren Betriebsstätten BtM-Nummer und Anschrift der erwerbenden Betriebsstätte,
 
-3. für jedes abgegebene Betäubungsmittel:a)Pharmazentralnummer,b)Anzahl der Packungseinheiten,c)Packungseinheit gemäß verwendeter Pharmazentralnummer (bei Stoffen und nicht abgeteilten Zubereitungen die Gewichtsmenge, bei abgeteilten Zubereitungen die Stückzahl),d)Bezeichnung des Betäubungsmittels; zusätzlich: aa)bei abgeteilten Zubereitungen die Darreichungsform und das Gewicht des enthaltenen reinen Stoffes in Milligramm je abgeteilte Form,bb)bei nicht abgeteilten Zubereitungen die Darreichungsform und das Gewicht des enthaltenen reinen Stoffes je Packungseinheit,cc)bei rohen, ungereinigten und nicht abgeteilten Betäubungsmitteln den Gewichtsvomhundertsatz des enthaltenen reinen Stoffes, Pharmazentralnummer, Anzahl der Packungseinheiten, Packungseinheit gemäß verwendeter Pharmazentralnummer (bei Stoffen und nicht abgeteilten Zubereitungen die Gewichtsmenge, bei abgeteilten Zubereitungen die Stückzahl), Bezeichnung des Betäubungsmittels; zusätzlich: aa)bei abgeteilten Zubereitungen die Darreichungsform und das Gewicht des enthaltenen reinen Stoffes in Milligramm je abgeteilte Form,bb)bei nicht abgeteilten Zubereitungen die Darreichungsform und das Gewicht des enthaltenen reinen Stoffes je Packungseinheit,cc)bei rohen, ungereinigten und nicht abgeteilten Betäubungsmitteln den Gewichtsvomhundertsatz des enthaltenen reinen Stoffes, bei abgeteilten Zubereitungen die Darreichungsform und das Gewicht des enthaltenen reinen Stoffes in Milligramm je abgeteilte Form, bei nicht abgeteilten Zubereitungen die Darreichungsform und das Gewicht des enthaltenen reinen Stoffes je Packungseinheit, bei rohen, ungereinigten und nicht abgeteilten Betäubungsmitteln den Gewichtsvomhundertsatz des enthaltenen reinen Stoffes,
+3. für jedes abgegebene Betäubungsmittel:
+
+a) Pharmazentralnummer,
+
+b) Anzahl der Packungseinheiten,
+
+c) Packungseinheit gemäß verwendeter Pharmazentralnummer (bei Stoffen und nicht abgeteilten Zubereitungen die Gewichtsmenge, bei abgeteilten Zubereitungen die Stückzahl),
+
+d) Bezeichnung des Betäubungsmittels; zusätzlich:
+
+aa) bei abgeteilten Zubereitungen die Darreichungsform und das Gewicht des enthaltenen reinen Stoffes in Milligramm je abgeteilte Form,
+
+bb) bei nicht abgeteilten Zubereitungen die Darreichungsform und das Gewicht des enthaltenen reinen Stoffes je Packungseinheit,
+
+cc) bei rohen, ungereinigten und nicht abgeteilten Betäubungsmitteln den Gewichtsvomhundertsatz des enthaltenen reinen Stoffes,
 
 4. Abgabedatum.
+
+Der Abgebende hat die Abgabemeldung mit seiner elektronischen Signatur zu versehen.
 
 (2) Ist der Abgebende oder Erwerber eine in § 4 Abs. 2 oder § 26 des Betäubungsmittelgesetzes genannte Behörde oder Einrichtung, so entfällt die Angabe der BtM-Nummer nach Absatz 1 Satz 1 Nr. 1 oder 2. Die Angabe der Pharmazentralnummer des Betäubungsmittels nach Absatz 1 Satz 1 Nr. 3 Buchstabe a entfällt, wenn eine solche vom Bundesinstitut für Arzneimittel und Medizinprodukte nicht bekannt gemacht wurde.
 
@@ -52,7 +68,11 @@ Wer Betäubungsmittel nach § 12 Absatz 1 des Betäubungsmittelgesetzes abgibt, 
 
 (2) Der Abgebende hat im Falle des Absatzes 1 Nr. 2
 
-1. auf dem Lieferscheindoppel schriftlich oder elektronischa)das Empfangsdatum der Empfangsbestätigung undb)die von dem Erwerber nach Absatz 1 Nr. 2 vermerkten Abweichungen als solche erkennbar einzutragen und sich zu ihrer Richtigkeit zu erklären und sodann das Empfangsdatum der Empfangsbestätigung und die von dem Erwerber nach Absatz 1 Nr. 2 vermerkten Abweichungen als solche erkennbar einzutragen und sich zu ihrer Richtigkeit zu erklären und sodann
+1. auf dem Lieferscheindoppel schriftlich oder elektronisch
+
+a) das Empfangsdatum der Empfangsbestätigung und
+
+b) die von dem Erwerber nach Absatz 1 Nr. 2 vermerkten Abweichungen als solche erkennbar einzutragen und sich zu ihrer Richtigkeit zu erklären und sodann
 
 2. das Lieferscheindoppel dem Bundesinstitut für Arzneimittel und Medizinprodukte binnen einer Woche nach dem Empfang der Empfangsbestätigung als elektronisches Dokument zu übersenden.
 
@@ -96,7 +116,13 @@ Bedarf der Abgebende nach § 4 Absatz 1 des Betäubungsmittelgesetzes keiner Erl
 
 ### Schlußformel
 
+Der Bundesminister für Jugend, Familie und Gesundheit
+
 ### Anlage — Vorgaben für das elektronische Belegverfahren
+
+(Fundstelle: BAnz AT 20.12.2022 V1, 2 - 3)
+
+1 Allgemeine Vorgaben zum Ausfüllen des Abgabebelegs
 
 1.1 Für jeden Teil des Abgabebelegs werden auf der Internetseite des Bundesinstituts für Arzneimittel und Medizinprodukte (BfArM) Musterdateien zur Verfügung gestellt.
 
@@ -122,6 +148,8 @@ Bedarf der Abgebende nach § 4 Absatz 1 des Betäubungsmittelgesetzes keiner Erl
 
 1.3.6 Die Packungseinheit gemäß verwendeter Pharmazentralnummer ist maximal vierstellig und ist ohne führende Nullen anzugeben.
 
+2 Allgemeine Vorgaben für die Signierung und Übermittlung von Abgabemeldungen und Lieferscheindoppeln
+
 2.1 In Abgabemeldungen sind elektronisch die Unterschrift sowie der Name der abgebenden Person in Klartext einzufügen.
 
 2.2 Abgabemeldungen sind in dem nach Nummer 2.3 zu verwendenden elektronischen Format über einen File-Transfer-Protocol-Zugang (FTP-Zugang) an das BfArM wöchentlich zu übermitteln.
@@ -134,7 +162,11 @@ Bedarf der Abgebende nach § 4 Absatz 1 des Betäubungsmittelgesetzes keiner Erl
 
 2.3.3 Die Dateigröße der Abgabemeldung darf jeweils 30 KB nicht überschreiten.
 
+3 Spezifische Vorgaben für die Übermittlung von Abgabemeldungen
+
 3.1 Vorgaben zu den PDF-Dateien
+
+3.1.1 Die Dateinamen der PDF-Dateien haben sich aus der Abgabebeleg-Nummer, einer nachfolgenden vierstelligen laufenden Nummer und der Dateinamenerweiterung „.pdf“ zusammenzusetzen (zum Beispiel 000000010001.pdf, 000000020002.pdf etc.).
 
 3.1.2 Die PDF-Dateien sind in einem Ordner zusammenzufassen.
 
@@ -155,6 +187,8 @@ Bedarf der Abgebende nach § 4 Absatz 1 des Betäubungsmittelgesetzes keiner Erl
 3.3.2 Für jeden Abgebenden wird auf dem FTP-Server des BfArM ein Konto eingerichtet, auf das mittels Benutzerkennung und Passwort nur dieser Abgebende und das BfArM Zugriff haben.
 
 3.3.3 Benutzerkennung und Passwort werden vom BfArM auf Anforderung mitgeteilt.
+
+4 Spezifische Vorgaben für die Übermittlung von Lieferscheindoppeln
 
 4.1 Vorgaben zu den PDF-Dateien
 

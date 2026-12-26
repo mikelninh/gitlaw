@@ -2,7 +2,7 @@
 
 **Abkürzung:** EhrenamtStiftG
 **Ausfertigungsdatum:** 2020-03-25
-**Stand:** Änderung durch Art. 2 G v. 29.3.2026 I Nr. 85 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+**Stand:** Geändert durch Art. 2 G v. 29.3.2026 I Nr. 85
 
 ---
 
@@ -166,6 +166,6 @@ Die Stiftung untersteht der Rechtsaufsicht des Bundeskanzleramts.
 
 Die Auflösung der Stiftung kann nur durch Gesetz erfolgen. Im Fall der Auflösung ist der Bund Anfallberechtigter für das Stiftungsvermögen.
 
-### § 14 — Inkrafttreten
+### § 13 — Inkrafttreten
 
 Dieses Gesetz tritt am Tag nach der Verkündung in Kraft.

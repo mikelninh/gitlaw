@@ -2,7 +2,8 @@
 
 **Abkürzung:** ElektroG 2015
 **Ausfertigungsdatum:** 2015-10-20
-**Stand:** Zuletzt geändert durch Art. 9 Abs. 4 G v. 30.9.2025 I Nr. 233
+**Stand:** Zuletzt geändert durch Art. 1 G v. 25.11.2025 I Nr. 286
+**Hinweis:** Ersetzt G 2129-43 v. 16.3.2005 I 762 (ElektroG)
 
 ---
 
@@ -30,11 +31,17 @@ Dieses Gesetz legt Anforderungen an die Produktverantwortung nach § 23 des Krei
 
 6. kleine Geräte der Informations- und Telekommunikationstechnik, bei denen keine der äußeren Abmessungen mehr als 50 Zentimeter beträgt.
 
+Elektro- und Elektronikgeräte im Sinne des Satzes 1 sind insbesondere die in Anlage 1 aufgeführten Geräte.
+
 (2) Dieses Gesetz gilt nicht für folgende Elektro- und Elektronikgeräte:
 
 1. Geräte, die der Wahrung der wesentlichen Sicherheitsinteressen der Bundesrepublik Deutschland dienen, einschließlich Waffen, Munition und Wehrmaterial, die nur für militärische Zwecke bestimmt sind,
 
-2. Geräte, die a)als Teil eines anderen Gerätes, das vom Geltungsbereich dieses Gesetzes ausgenommen ist oder nicht in den Geltungsbereich dieses Gesetzes fällt, in dieses eingebaut sind undb)ihre Funktion nur speziell als Teil dieses anderen Gerätes erfüllen können, als Teil eines anderen Gerätes, das vom Geltungsbereich dieses Gesetzes ausgenommen ist oder nicht in den Geltungsbereich dieses Gesetzes fällt, in dieses eingebaut sind und ihre Funktion nur speziell als Teil dieses anderen Gerätes erfüllen können,
+2. Geräte, die
+
+a) als Teil eines anderen Gerätes, das vom Geltungsbereich dieses Gesetzes ausgenommen ist oder nicht in den Geltungsbereich dieses Gesetzes fällt, in dieses eingebaut sind und
+
+b) ihre Funktion nur speziell als Teil dieses anderen Gerätes erfüllen können,
 
 3. Glühlampen,
 
@@ -58,69 +65,177 @@ Dieses Gesetz legt Anforderungen an die Produktverantwortung nach § 23 des Krei
 
 Im Sinne dieses Gesetzes sind
 
-1. Elektro- und Elektronikgeräte: Geräte, die für den Betrieb mit Wechselspannung von höchstens 1 000 Volt oder Gleichspannung von höchstens 1 500 Volt ausgelegt sind und a)zu ihrem ordnungsgemäßen Betrieb von elektrischen Strömen oder elektromagnetischen Feldern abhängig sind oderb)der Erzeugung, Übertragung und Messung von elektrischen Strömen und elektromagnetischen Feldern dienen; zu ihrem ordnungsgemäßen Betrieb von elektrischen Strömen oder elektromagnetischen Feldern abhängig sind oder der Erzeugung, Übertragung und Messung von elektrischen Strömen und elektromagnetischen Feldern dienen;
+1. Elektro- und Elektronikgeräte:
 
-2. Geräteart: Zusammenfassung von Geräten innerhalb einer Kategorie, die hinsichtlich der Art ihrer Nutzung oder ihrer Funktionen vergleichbare Merkmale aufweisen;
+Geräte, die für den Betrieb mit Wechselspannung von höchstens 1 000 Volt oder Gleichspannung von höchstens 1 500 Volt ausgelegt sind und
 
-3. Altgeräte: Elektro- und Elektronikgeräte, die Abfall im Sinne des § 3 Absatz 1 Satz 1 des Kreislaufwirtschaftsgesetzes sind, einschließlich aller Bauteile, Unterbaugruppen und Verbrauchsmaterialien, die zum Zeitpunkt des Eintritts der Abfalleigenschaft Teil des Altgerätes sind;
+a) zu ihrem ordnungsgemäßen Betrieb von elektrischen Strömen oder elektromagnetischen Feldern abhängig sind oder
 
-4. historische Altgeräte: a)Altgeräte, die vor dem 13. August 2005 in Verkehr gebracht wurden,b)Leuchten aus privaten Haushalten und Photovoltaikmodule, die Altgeräte sind und vor dem 24. Oktober 2015 in Verkehr gebracht wurden, oderc)Altgeräte, die vor dem 15. August 2018 in Verkehr gebracht wurden, soweit sie vom Anwendungsbereich dieses Gesetzes in der Fassung vom 20. Oktober 2015 nicht erfasst waren; Altgeräte, die vor dem 13. August 2005 in Verkehr gebracht wurden, Leuchten aus privaten Haushalten und Photovoltaikmodule, die Altgeräte sind und vor dem 24. Oktober 2015 in Verkehr gebracht wurden, oder Altgeräte, die vor dem 15. August 2018 in Verkehr gebracht wurden, soweit sie vom Anwendungsbereich dieses Gesetzes in der Fassung vom 20. Oktober 2015 nicht erfasst waren;
+b) der Erzeugung, Übertragung und Messung von elektrischen Strömen und elektromagnetischen Feldern dienen;
 
-5. Altgeräte aus privaten Haushalten: Altgeräte aus privaten Haushaltungen im Sinne des Kreislaufwirtschaftsgesetzes sowie Altgeräte aus sonstigen Herkunftsbereichen, soweit die Beschaffenheit und Menge der dort anfallenden Altgeräte mit der Beschaffenheit und Menge von üblicherweise in privaten Haushaltungen anfallenden Altgeräten vergleichbar ist; Elektro- und Elektronikgeräte, die potentiell sowohl von privaten Haushalten als auch von anderen Nutzern als privaten Haushalten genutzt werden, gelten, wenn sie Abfall werden, als Altgeräte aus privaten Haushalten;
+2. Geräteart:
 
-6. Anbieten: das im Rahmen einer gewerbsmäßigen Tätigkeit auf den Abschluss eines Kaufvertrages gerichtete Präsentieren oder öffentliche Zugänglichmachen von Elektro- oder Elektronikgeräten im Geltungsbereich dieses Gesetzes; dies umfasst auch die Aufforderung, ein Angebot abzugeben;
+Zusammenfassung von Geräten innerhalb einer Kategorie, die hinsichtlich der Art ihrer Nutzung oder ihrer Funktionen vergleichbare Merkmale aufweisen;
 
-7. Bereitstellung auf dem Markt: jede entgeltliche oder unentgeltliche Abgabe eines Elektro- oder Elektronikgerätes zum Vertrieb, Verbrauch oder zur Verwendung im Geltungsbereich dieses Gesetzes im Rahmen einer Geschäftstätigkeit;
+3. Altgeräte:
 
-8. Inverkehrbringen: die erstmalige Bereitstellung eines Elektro- oder Elektronikgerätes auf dem Markt im Geltungsbereich dieses Gesetzes; als Inverkehrbringen gilt auch die erste Wiederbereitstellung eines Elektro- oder Elektronikgerätes auf dem Markt im Geltungsbereich dieses Gesetzes, das nach der erstmaligen Bereitstellung auf dem Markt aus dem Geltungsbereich des Gesetzes ausgeführt worden war;
+Elektro- und Elektronikgeräte, die Abfall im Sinne des § 3 Absatz 1 Satz 1 des Kreislaufwirtschaftsgesetzes sind, einschließlich aller Bauteile, Unterbaugruppen und Verbrauchsmaterialien, die zum Zeitpunkt des Eintritts der Abfalleigenschaft Teil des Altgerätes sind;
 
-9. Hersteller: jede natürliche oder juristische Person oder rechtsfähige Personengesellschaft, die unabhängig von der Verkaufsmethode, einschließlich der Fernkommunikationsmittel im Sinne des § 312c Absatz 2 des Bürgerlichen Gesetzbuchs, a)Elektro- oder Elektronikgeräte aa)unter ihrem Namen oder ihrer Marke herstellt und innerhalb des Geltungsbereiches dieses Gesetzes anbietet oderbb)konzipieren oder herstellen lässt und sie unter ihrem Namen oder ihrer Marke innerhalb des Geltungsbereiches dieses Gesetzes anbietet,b)Elektro- oder Elektronikgeräte anderer Hersteller unter ihrem eigenen Namen oder ihrer Marke im Geltungsbereich dieses Gesetzes anbietet oder gewerbsmäßig weiterverkauft, wobei der Anbieter oder Weiterverkäufer dann nicht als Hersteller anzusehen ist, wenn der Name oder die Marke des Herstellers gemäß Buchstabe a auf dem Gerät erscheint,c)erstmals aus einem anderen Mitgliedstaat der Europäischen Union oder aus einem Drittland stammende Elektro- oder Elektronikgeräte auf dem Markt im Geltungsbereich dieses Gesetzes anbietet oderd)Elektro- oder Elektronikgeräte unter Verwendung von Fernkommunikationsmitteln direkt Endnutzern im Geltungsbereich dieses Gesetzes anbietet und in einem anderen Mitgliedstaat der Europäischen Union oder einem Drittland niedergelassen ist;als Hersteller gilt zugleich auch jeder Vertreiber nach Nummer 11, der entgegen § 6 Absatz 2 Satz 2 Nummer 1 vorsätzlich oder fahrlässig neue Elektro- oder Elektronikgeräte nicht oder nicht ordnungsgemäß registrierter Hersteller oder von Herstellern, deren Bevollmächtigte nicht oder nicht ordnungsgemäß registriert sind, zum Verkauf anbietet; in diesem Fall gilt abweichend von Nummer 8 die Bereitstellung als Inverkehrbringen; Nummer 11 bleibt unberührt; Elektro- oder Elektronikgeräte aa)unter ihrem Namen oder ihrer Marke herstellt und innerhalb des Geltungsbereiches dieses Gesetzes anbietet oderbb)konzipieren oder herstellen lässt und sie unter ihrem Namen oder ihrer Marke innerhalb des Geltungsbereiches dieses Gesetzes anbietet, unter ihrem Namen oder ihrer Marke herstellt und innerhalb des Geltungsbereiches dieses Gesetzes anbietet oder konzipieren oder herstellen lässt und sie unter ihrem Namen oder ihrer Marke innerhalb des Geltungsbereiches dieses Gesetzes anbietet, Elektro- oder Elektronikgeräte anderer Hersteller unter ihrem eigenen Namen oder ihrer Marke im Geltungsbereich dieses Gesetzes anbietet oder gewerbsmäßig weiterverkauft, wobei der Anbieter oder Weiterverkäufer dann nicht als Hersteller anzusehen ist, wenn der Name oder die Marke des Herstellers gemäß Buchstabe a auf dem Gerät erscheint, erstmals aus einem anderen Mitgliedstaat der Europäischen Union oder aus einem Drittland stammende Elektro- oder Elektronikgeräte auf dem Markt im Geltungsbereich dieses Gesetzes anbietet oder Elektro- oder Elektronikgeräte unter Verwendung von Fernkommunikationsmitteln direkt Endnutzern im Geltungsbereich dieses Gesetzes anbietet und in einem anderen Mitgliedstaat der Europäischen Union oder einem Drittland niedergelassen ist;
+4. historische Altgeräte:
 
-10. Bevollmächtigter: jede im Geltungsbereich dieses Gesetzes niedergelassene natürliche oder juristische Person oder rechtsfähige Personengesellschaft, die ein Hersteller ohne Niederlassung im Geltungsbereich dieses Gesetzes beauftragt hat, in eigenem Namen sämtliche Aufgaben wahrzunehmen, um die Herstellerpflichten nach diesem Gesetz zu erfüllen; Bevollmächtigter kann auch ein Hersteller nach Nummer 9 Buchstabe c oder ein Vertreiber nach Nummer 11, ein Betreiber eines elektronischen Marktplatzes nach Nummer 11b oder ein Fulfilment-Dienstleister nach Nummer 11c sein, sofern die Voraussetzungen nach dem ersten Halbsatz vorliegen;
+a) Altgeräte, die vor dem 13. August 2005 in Verkehr gebracht wurden,
 
-11. Vertreiber: jede natürliche oder juristische Person oder rechtsfähige Personengesellschaft, die Elektro- oder Elektronikgeräte im Geltungsbereich dieses Gesetzes anbietet oder auf dem Markt bereitstellt;
+b) Leuchten aus privaten Haushalten und Photovoltaikmodule, die Altgeräte sind und vor dem 24. Oktober 2015 in Verkehr gebracht wurden, oder
 
-11a. elektronischer Marktplatz: eine Website oder jedes andere Instrument, mit dessen Hilfe Informationen über das Internet zur Verfügung gestellt werden, die oder das es Herstellern oder Vertreibern, die nicht Betreiber des elektronischen Marktplatzes sind, ermöglicht, Elektro- und Elektronikgeräte in eigenem Namen im Geltungsbereich dieses Gesetzes anzubieten oder bereitzustellen;
+c) Altgeräte, die vor dem 15. August 2018 in Verkehr gebracht wurden, soweit sie vom Anwendungsbereich dieses Gesetzes in der Fassung vom 20. Oktober 2015 nicht erfasst waren;
 
-11b. Betreiber eines elektronischen Marktplatzes: jede natürliche oder juristische Person oder Personengesellschaft, die einen elektronischen Marktplatz unterhält und es Dritten ermöglicht, auf diesem Marktplatz Elektro- und Elektronikgeräte im Geltungsbereich dieses Gesetzes anzubieten oder bereitzustellen;
+5. Altgeräte aus privaten Haushalten:
 
-11c. Fulfilment-Dienstleister: jede natürliche oder juristische Person oder Personengesellschaft, die im Rahmen einer Geschäftstätigkeit mindestens zwei der folgenden Dienstleistungen im Geltungsbereich dieses Gesetzes anbietet: Lagerhaltung, Verpackung, Adressierung oder Versand von Elektro- oder Elektronikgeräten, an denen sie kein Eigentumsrecht hat; Post-, Paketzustell- oder sonstige Frachtverkehrsdienstleister gelten nicht als Fulfilment-Dienstleister;
+Altgeräte aus privaten Haushaltungen im Sinne des Kreislaufwirtschaftsgesetzes sowie Altgeräte aus sonstigen Herkunftsbereichen, soweit die Beschaffenheit und Menge der dort anfallenden Altgeräte mit der Beschaffenheit und Menge von üblicherweise in privaten Haushaltungen anfallenden Altgeräten vergleichbar ist; Elektro- und Elektronikgeräte, die potentiell sowohl von privaten Haushalten als auch von anderen Nutzern als privaten Haushalten genutzt werden, gelten, wenn sie Abfall werden, als Altgeräte aus privaten Haushalten;
 
-11d. Lager- und Versandfläche: alle im In- oder Ausland gelegenen Flächen, die genutzt werden, um beim Vertrieb unter Verwendung von Fernkommunikationsmitteln den Verkaufsprozess durch Lagerung, Kommissionierung oder Verpacken der Elektro- und Elektronikgeräte für den Endnutzer zu ermöglichen oder zu unterstützen; zur Lagerfläche gehört, unabhängig von der Regalgrundfläche, die gesamte Fläche der einzelnen Regalböden;
+6. Anbieten:
 
-12. öffentlich-rechtlicher Entsorgungsträger: die nach Landesrecht zur Entsorgung verpflichtete juristische Person;
+das im Rahmen einer gewerbsmäßigen Tätigkeit auf den Abschluss eines Kaufvertrages gerichtete Präsentieren oder öffentliche Zugänglichmachen von Elektro- oder Elektronikgeräten im Geltungsbereich dieses Gesetzes; dies umfasst auch die Aufforderung, ein Angebot abzugeben;
 
-13. Photovoltaikmodule: elektrische Vorrichtungen, die zur Verwendung in einem System bestimmt sind und zur Erzeugung von Strom aus solarer Strahlungsenergie entworfen, zusammengesetzt und installiert werden;
+7. Bereitstellung auf dem Markt:
 
-14. Lampen: Einrichtungen zur Erzeugung von Licht;
+jede entgeltliche oder unentgeltliche Abgabe eines Elektro- oder Elektronikgerätes zum Vertrieb, Verbrauch oder zur Verwendung im Geltungsbereich dieses Gesetzes im Rahmen einer Geschäftstätigkeit;
 
-15. Leuchten: Geräte zur Verteilung, Filterung oder Umwandlung des von einer oder mehreren Lampen übertragenen Lichts, die alle zur Aufnahme, zur Fixierung und zum Schutz der Lampen notwendigen Teile und erforderlichenfalls Hilfselemente zusammen mit den Vorrichtungen zu ihrem Anschluss an die Stromquelle umfassen; dazu gehören alle Lampen, sofern diese nicht entfernt werden können, ohne dass die Einheit dauerhaft beschädigt wird;
+8. Inverkehrbringen:
 
-16. ortsfeste industrielle Großwerkzeuge: eine groß angelegte Anordnung von industriellen Maschinen, Geräten oder Bauteilen mit einer gemeinsamen Funktion für eine bestimmte Anwendung, die a)von Fachpersonal dauerhaft an einem bestimmten Ort installiert und abgebaut wird undb)von Fachpersonal in einer industriellen Fertigungsanlage oder einer Forschungs- und Entwicklungsanlage eingesetzt und instand gehalten wird; von Fachpersonal dauerhaft an einem bestimmten Ort installiert und abgebaut wird und von Fachpersonal in einer industriellen Fertigungsanlage oder einer Forschungs- und Entwicklungsanlage eingesetzt und instand gehalten wird;
+die erstmalige Bereitstellung eines Elektro- oder Elektronikgerätes auf dem Markt im Geltungsbereich dieses Gesetzes; als Inverkehrbringen gilt auch die erste Wiederbereitstellung eines Elektro- oder Elektronikgerätes auf dem Markt im Geltungsbereich dieses Gesetzes, das nach der erstmaligen Bereitstellung auf dem Markt aus dem Geltungsbereich des Gesetzes ausgeführt worden war;
 
-17. ortsfeste Großanlagen: eine groß angelegte Kombination von Geräten unterschiedlicher Art und gegebenenfalls weiterer Einrichtungen, die a)von Fachpersonal montiert, installiert und abgebaut wird,b)dazu bestimmt ist, auf Dauer als Teil eines Gebäudes oder Bauwerks an einem vorbestimmten und eigens dafür vorgesehenen Standort betrieben zu werden, undc)nur durch die gleichen, speziell konstruierten Geräte ersetzt werden kann; von Fachpersonal montiert, installiert und abgebaut wird, dazu bestimmt ist, auf Dauer als Teil eines Gebäudes oder Bauwerks an einem vorbestimmten und eigens dafür vorgesehenen Standort betrieben zu werden, und nur durch die gleichen, speziell konstruierten Geräte ersetzt werden kann;
+9. Hersteller:
 
-18. bewegliche Maschinen: Maschinen mit eigener Energieversorgung, die a)nicht für den Straßenverkehr bestimmt sind,b)ausschließlich bei einer beruflichen Tätigkeit genutzt werden undc)beim Betrieb entweder beweglich sein müssen oder kontinuierlich oder halbkontinuierlich zu verschiedenen festen Betriebsorten bewegt werden müssen; nicht für den Straßenverkehr bestimmt sind, ausschließlich bei einer beruflichen Tätigkeit genutzt werden und beim Betrieb entweder beweglich sein müssen oder kontinuierlich oder halbkontinuierlich zu verschiedenen festen Betriebsorten bewegt werden müssen;
+jede natürliche oder juristische Person oder rechtsfähige Personengesellschaft, die unabhängig von der Verkaufsmethode, einschließlich der Fernkommunikationsmittel im Sinne des § 312c Absatz 2 des Bürgerlichen Gesetzbuchs,
 
-19. medizinisches Gerät: ein Medizinprodukt im Sinne von Artikel 2 Nummer 1 der Verordnung (EU) 2017/745 des Europäischen Parlaments und des Rates vom 5. April 2017 über Medizinprodukte, zur Änderung der Richtlinie 2001/83/EG, der Verordnung (EG) Nr. 178/2002 und der Verordnung (EG) Nr. 1223/2009 und zur Aufhebung der Richtlinien 90/385/EWG und 93/42/EWG des Rates (ABl. L 117 vom 5.5.2017, S. 1; L 117 vom 3.5.2019, S. 9; L 334 vom 27.12.2019, S. 165), die durch die Verordnung (EU) 2020/561 (ABl. L 130 vom 24.4.2020, S. 18) geändert worden ist, in der jeweils geltenden Fassung oder Zubehör eines Medizinproduktes im Sinne von Artikel 2 Nummer 2 der Verordnung (EU) 2017/745, das ein Elektro- oder Elektronikgerät ist;
+a) Elektro- oder Elektronikgeräte
 
-20. In-vitro-Diagnostikum: ein In-vitro-Diagnostikum oder dessen Zubehör im Sinne von Artikel 2 Nummer 2 oder 4 der Verordnung (EU) 2017/746 des Europäischen Parlaments und des Rates vom 5. April 2017 über In-vitro-Diagnostika und zur Aufhebung der Richtlinie 98/79/EG und des Beschlusses 2010/227/EU der Kommission (ABl. L 117 vom 5.5.2017, S. 176; L 117 vom 3.5.2019, S. 11; L 334 vom 27.12.2019, S. 167) in der jeweils geltenden Fassung, das ein Elektro- oder Elektronikgerät ist;
+aa) unter ihrem Namen oder ihrer Marke herstellt und innerhalb des Geltungsbereiches dieses Gesetzes anbietet oder
 
-21. aktives implantierbares medizinisches Gerät: ein aktives implantierbares Medizinprodukt im Sinne von Artikel 2 Nummer 4 und 5 der Verordnung (EU) 2017/745, das ein Elektro- oder Elektronikgerät ist;
+bb) konzipieren oder herstellen lässt und sie unter ihrem Namen oder ihrer Marke innerhalb des Geltungsbereiches dieses Gesetzes anbietet,
 
-21a. elektronische Zigarette: elektronische Zigarette nach Artikel 2 Nummer 16 Satz 1 der Richtlinie 2014/40 (EU);
+b) Elektro- oder Elektronikgeräte anderer Hersteller unter ihrem eigenen Namen oder ihrer Marke im Geltungsbereich dieses Gesetzes anbietet oder gewerbsmäßig weiterverkauft, wobei der Anbieter oder Weiterverkäufer dann nicht als Hersteller anzusehen ist, wenn der Name oder die Marke des Herstellers gemäß Buchstabe a auf dem Gerät erscheint,
 
-21b. elektronischer Tabakerhitzer: ein elektronisches Heizsystem, das zum Erhitzen von neuartigen Tabakerzeugnissen im Sinne des Artikels 7 Absatz 12 Unterabsatz 2 der Richtlinie 2014/40/EU geeignet und bestimmt ist;
+c) erstmals aus einem anderen Mitgliedstaat der Europäischen Union oder aus einem Drittland stammende Elektro- oder Elektronikgeräte auf dem Markt im Geltungsbereich dieses Gesetzes anbietet oder
 
-22. Erfassung die Sammlung sowie die Rücknahme von Altgeräten;
+d) Elektro- oder Elektronikgeräte unter Verwendung von Fernkommunikationsmitteln direkt Endnutzern im Geltungsbereich dieses Gesetzes anbietet und in einem anderen Mitgliedstaat der Europäischen Union oder einem Drittland niedergelassen ist;
 
-23. Behandlung: Tätigkeiten, die nach der Übergabe von Altgeräten an eine Anlage zur Vorbereitung zur Wiederverwendung, zur Entfrachtung von Schadstoffen, zur Separierung von Wertstoffen, zur Demontage, zum Schreddern, zur Verwertung oder zur Vorbereitung der Beseitigung durchgeführt werden, sowie sonstige Tätigkeiten, die der Verwertung oder Beseitigung der Altgeräte dienen;
+als Hersteller gilt zugleich auch jeder Vertreiber nach Nummer 11, der entgegen § 6 Absatz 2 Satz 2 Nummer 1 vorsätzlich oder fahrlässig neue Elektro- oder Elektronikgeräte nicht oder nicht ordnungsgemäß registrierter Hersteller oder von Herstellern, deren Bevollmächtigte nicht oder nicht ordnungsgemäß registriert sind, zum Verkauf anbietet; in diesem Fall gilt abweichend von Nummer 8 die Bereitstellung als Inverkehrbringen; Nummer 11 bleibt unberührt;
 
-24. Erstbehandlung: die erste Behandlung von Altgeräten, bei der die Altgeräte a)zur Wiederverwendung vorbereitet oderb)von Schadstoffen entfrachtet und Wertstoffe aus den Altgeräten separiertwerden, einschließlich hierauf bezogener Vorbereitungshandlungen; die Erstbehandlung umfasst auch die Verwertungsverfahren R 12 und R 13 nach Anlage 2 zum Kreislaufwirtschaftsgesetz; die zerstörungsfreie Entnahme von Lampen aus Altgeräten bei der Erfassung gilt nicht als Erstbehandlung; dies gilt auch für die zerstörungsfreie Entnahme von Altbatterien, die nicht vom Altgerät umschlossen sind, und für die zerstörungsfreie Löschung oder Vernichtung von Daten auf dem Altgerät; zur Wiederverwendung vorbereitet oder von Schadstoffen entfrachtet und Wertstoffe aus den Altgeräten separiert
+10. Bevollmächtigter:
 
-25. Entfernen: die manuelle, mechanische, chemische oder metallurgische Bearbeitung von Altgeräten, in deren Folge im Laufe des Behandlungsverfahrens gefährliche Stoffe, Gemische oder Bestandteile einen unterscheidbaren Stoffstrom oder einen unterscheidbaren Teil eines Stoffstromes bilden; Stoffe, Gemische und Bestandteile gelten dann als unterscheidbar, wenn sie überwacht werden können, um ihre umweltgerechte Behandlung oder Entsorgung zu überprüfen;
+jede im Geltungsbereich dieses Gesetzes niedergelassene natürliche oder juristische Person oder rechtsfähige Personengesellschaft, die ein Hersteller ohne Niederlassung im Geltungsbereich dieses Gesetzes beauftragt hat, in eigenem Namen sämtliche Aufgaben wahrzunehmen, um die Herstellerpflichten nach diesem Gesetz zu erfüllen; Bevollmächtigter kann auch ein Hersteller nach Nummer 9 Buchstabe c oder ein Vertreiber nach Nummer 11, ein Betreiber eines elektronischen Marktplatzes nach Nummer 11b oder ein Fulfilment-Dienstleister nach Nummer 11c sein, sofern die Voraussetzungen nach dem ersten Halbsatz vorliegen;
 
-26. gefährliche Stoffe oder gefährliche Gemische: Stoffe oder Gemische gemäß Artikel 3 der Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006 (ABl. L 353 vom 31.12.2008, S. 1), die zuletzt durch die Verordnung (EU) Nr. 286/2011 (ABl. L 83 vom 30.3.2011, S. 1) geändert worden ist, in ihrer jeweils geltenden Fassung.
+11. Vertreiber:
+
+jede natürliche oder juristische Person oder rechtsfähige Personengesellschaft, die Elektro- oder Elektronikgeräte im Geltungsbereich dieses Gesetzes anbietet oder auf dem Markt bereitstellt;
+
+11a. elektronischer Marktplatz:
+
+eine Website oder jedes andere Instrument, mit dessen Hilfe Informationen über das Internet zur Verfügung gestellt werden, die oder das es Herstellern oder Vertreibern, die nicht Betreiber des elektronischen Marktplatzes sind, ermöglicht, Elektro- und Elektronikgeräte in eigenem Namen im Geltungsbereich dieses Gesetzes anzubieten oder bereitzustellen;
+
+11b. Betreiber eines elektronischen Marktplatzes:
+
+jede natürliche oder juristische Person oder Personengesellschaft, die einen elektronischen Marktplatz unterhält und es Dritten ermöglicht, auf diesem Marktplatz Elektro- und Elektronikgeräte im Geltungsbereich dieses Gesetzes anzubieten oder bereitzustellen;
+
+11c. Fulfilment-Dienstleister:
+
+jede natürliche oder juristische Person oder Personengesellschaft, die im Rahmen einer Geschäftstätigkeit mindestens zwei der folgenden Dienstleistungen im Geltungsbereich dieses Gesetzes anbietet: Lagerhaltung, Verpackung, Adressierung oder Versand von Elektro- oder Elektronikgeräten, an denen sie kein Eigentumsrecht hat; Post-, Paketzustell- oder sonstige Frachtverkehrsdienstleister gelten nicht als Fulfilment-Dienstleister;
+
+11d. Lager- und Versandfläche:
+
+alle im In- oder Ausland gelegenen Flächen, die genutzt werden, um beim Vertrieb unter Verwendung von Fernkommunikationsmitteln den Verkaufsprozess durch Lagerung, Kommissionierung oder Verpacken der Elektro- und Elektronikgeräte für den Endnutzer zu ermöglichen oder zu unterstützen; zur Lagerfläche gehört, unabhängig von der Regalgrundfläche, die gesamte Fläche der einzelnen Regalböden;
+
+12. öffentlich-rechtlicher Entsorgungsträger:
+
+die nach Landesrecht zur Entsorgung verpflichtete juristische Person;
+
+13. Photovoltaikmodule:
+
+elektrische Vorrichtungen, die zur Verwendung in einem System bestimmt sind und zur Erzeugung von Strom aus solarer Strahlungsenergie entworfen, zusammengesetzt und installiert werden;
+
+14. Lampen:
+
+Einrichtungen zur Erzeugung von Licht;
+
+15. Leuchten:
+
+Geräte zur Verteilung, Filterung oder Umwandlung des von einer oder mehreren Lampen übertragenen Lichts, die alle zur Aufnahme, zur Fixierung und zum Schutz der Lampen notwendigen Teile und erforderlichenfalls Hilfselemente zusammen mit den Vorrichtungen zu ihrem Anschluss an die Stromquelle umfassen; dazu gehören alle Lampen, sofern diese nicht entfernt werden können, ohne dass die Einheit dauerhaft beschädigt wird;
+
+16. ortsfeste industrielle Großwerkzeuge:
+
+eine groß angelegte Anordnung von industriellen Maschinen, Geräten oder Bauteilen mit einer gemeinsamen Funktion für eine bestimmte Anwendung, die
+
+a) von Fachpersonal dauerhaft an einem bestimmten Ort installiert und abgebaut wird und
+
+b) von Fachpersonal in einer industriellen Fertigungsanlage oder einer Forschungs- und Entwicklungsanlage eingesetzt und instand gehalten wird;
+
+17. ortsfeste Großanlagen:
+
+eine groß angelegte Kombination von Geräten unterschiedlicher Art und gegebenenfalls weiterer Einrichtungen, die
+
+a) von Fachpersonal montiert, installiert und abgebaut wird,
+
+b) dazu bestimmt ist, auf Dauer als Teil eines Gebäudes oder Bauwerks an einem vorbestimmten und eigens dafür vorgesehenen Standort betrieben zu werden, und
+
+c) nur durch die gleichen, speziell konstruierten Geräte ersetzt werden kann;
+
+18. bewegliche Maschinen:
+
+Maschinen mit eigener Energieversorgung, die
+
+a) nicht für den Straßenverkehr bestimmt sind,
+
+b) ausschließlich bei einer beruflichen Tätigkeit genutzt werden und
+
+c) beim Betrieb entweder beweglich sein müssen oder kontinuierlich oder halbkontinuierlich zu verschiedenen festen Betriebsorten bewegt werden müssen;
+
+19. medizinisches Gerät:
+
+ein Medizinprodukt im Sinne von Artikel 2 Nummer 1 der Verordnung (EU) 2017/745 des Europäischen Parlaments und des Rates vom 5. April 2017 über Medizinprodukte, zur Änderung der Richtlinie 2001/83/EG, der Verordnung (EG) Nr. 178/2002 und der Verordnung (EG) Nr. 1223/2009 und zur Aufhebung der Richtlinien 90/385/EWG und 93/42/EWG des Rates (ABl. L 117 vom 5.5.2017, S. 1; L 117 vom 3.5.2019, S. 9; L 334 vom 27.12.2019, S. 165), die durch die Verordnung (EU) 2020/561 (ABl. L 130 vom 24.4.2020, S. 18) geändert worden ist, in der jeweils geltenden Fassung oder Zubehör eines Medizinproduktes im Sinne von Artikel 2 Nummer 2 der Verordnung (EU) 2017/745, das ein Elektro- oder Elektronikgerät ist;
+
+20. In-vitro-Diagnostikum:
+
+ein In-vitro-Diagnostikum oder dessen Zubehör im Sinne von Artikel 2 Nummer 2 oder 4 der Verordnung (EU) 2017/746 des Europäischen Parlaments und des Rates vom 5. April 2017 über In-vitro-Diagnostika und zur Aufhebung der Richtlinie 98/79/EG und des Beschlusses 2010/227/EU der Kommission (ABl. L 117 vom 5.5.2017, S. 176; L 117 vom 3.5.2019, S. 11; L 334 vom 27.12.2019, S. 167) in der jeweils geltenden Fassung, das ein Elektro- oder Elektronikgerät ist;
+
+21. aktives implantierbares medizinisches Gerät:
+
+ein aktives implantierbares Medizinprodukt im Sinne von Artikel 2 Nummer 4 und 5 der Verordnung (EU) 2017/745, das ein Elektro- oder Elektronikgerät ist;
+
+21a. elektronische Zigarette:
+
+elektronische Zigarette nach Artikel 2 Nummer 16 Satz 1 der Richtlinie 2014/40 (EU);
+
+21b. elektronischer Tabakerhitzer:
+
+ein elektronisches Heizsystem, das zum Erhitzen von neuartigen Tabakerzeugnissen im Sinne des Artikels 7 Absatz 12 Unterabsatz 2 der Richtlinie 2014/40/EU geeignet und bestimmt ist;
+
+22. Erfassung
+
+die Sammlung sowie die Rücknahme von Altgeräten;
+
+23. Behandlung:
+
+Tätigkeiten, die nach der Übergabe von Altgeräten an eine Anlage zur Vorbereitung zur Wiederverwendung, zur Entfrachtung von Schadstoffen, zur Separierung von Wertstoffen, zur Demontage, zum Schreddern, zur Verwertung oder zur Vorbereitung der Beseitigung durchgeführt werden, sowie sonstige Tätigkeiten, die der Verwertung oder Beseitigung der Altgeräte dienen;
+
+24. Erstbehandlung:
+
+die erste Behandlung von Altgeräten, bei der die Altgeräte
+
+a) zur Wiederverwendung vorbereitet oder
+
+b) von Schadstoffen entfrachtet und Wertstoffe aus den Altgeräten separiert
+
+werden, einschließlich hierauf bezogener Vorbereitungshandlungen; die Erstbehandlung umfasst auch die Verwertungsverfahren R 12 und R 13 nach Anlage 2 zum Kreislaufwirtschaftsgesetz; die zerstörungsfreie Entnahme von Lampen aus Altgeräten bei der Erfassung gilt nicht als Erstbehandlung; dies gilt auch für die zerstörungsfreie Entnahme von Altbatterien, die nicht vom Altgerät umschlossen sind, und für die zerstörungsfreie Löschung oder Vernichtung von Daten auf dem Altgerät;
+
+25. Entfernen:
+
+die manuelle, mechanische, chemische oder metallurgische Bearbeitung von Altgeräten, in deren Folge im Laufe des Behandlungsverfahrens gefährliche Stoffe, Gemische oder Bestandteile einen unterscheidbaren Stoffstrom oder einen unterscheidbaren Teil eines Stoffstromes bilden; Stoffe, Gemische und Bestandteile gelten dann als unterscheidbar, wenn sie überwacht werden können, um ihre umweltgerechte Behandlung oder Entsorgung zu überprüfen;
+
+26. gefährliche Stoffe oder gefährliche Gemische:
+
+Stoffe oder Gemische gemäß Artikel 3 der Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006 (ABl. L 353 vom 31.12.2008, S. 1), die zuletzt durch die Verordnung (EU) Nr. 286/2011 (ABl. L 83 vom 30.3.2011, S. 1) geändert worden ist, in ihrer jeweils geltenden Fassung.
 
 ## Abschnitt 2: Pflichten beim Inverkehrbringen von Elektro- und Elektronikgeräten
 
@@ -138,6 +253,8 @@ Im Sinne dieses Gesetzes sind
 
 2. deren oder dessen sichere Entnahme.
 
+Satz 1 gilt nicht für Elektro- und Elektronikgeräte nach Absatz 3.
+
 ### § 5 — Einrichten der Gemeinsamen Stelle
 
 (1) Die Hersteller oder im Fall der Bevollmächtigung nach § 8 deren Bevollmächtigte sind verpflichtet, eine Gemeinsame Stelle einzurichten.
@@ -151,6 +268,8 @@ Im Sinne dieses Gesetzes sind
 1. eine Garantie nach § 7 Absatz 1 Satz 1 oder
 
 2. eine Glaubhaftmachung nach § 7 Absatz 3 Satz 1 und ein Rücknahmekonzept nach § 7a
+
+beizufügen. Der Hersteller oder im Fall der Bevollmächtigung nach § 8 sein Bevollmächtigter hat der zuständigen Behörde Änderungen von im Registrierungsantrag enthaltenen Daten sowie die dauerhafte Aufgabe des Inverkehrbringens unverzüglich mitzuteilen.
 
 (2) Hersteller dürfen Elektro- oder Elektronikgeräte nicht in Verkehr bringen, wenn sie oder im Fall der Bevollmächtigung nach § 8 deren Bevollmächtigte nicht oder nicht ordnungsgemäß registriert sind. Ist ein Hersteller oder im Fall der Bevollmächtigung nach § 8 dessen Bevollmächtigter entgegen Absatz 1 Satz 1 nicht oder nicht ordnungsgemäß registriert, dürfen
 
@@ -175,6 +294,8 @@ Im Sinne dieses Gesetzes sind
 3. die Hinterlegung von Geld zur Sicherheitsleistung im Sinne von § 232 Absatz 1 des Bürgerlichen Gesetzbuchs nach näherer Maßgabe der Hinterlegungsgesetze der Länder oder
 
 4. die Teilnahme an Systemen, die für die Finanzierung der Entsorgung von Altgeräten geeignet sind; die Eignung eines solches Systems ist durch die zuständige Behörde gemäß § 37 Absatz 6 festzustellen.
+
+Eine Bürgschaft oder Garantie auf erstes Anfordern kann auch formularmäßig übernommen werden, ohne dass dadurch gegen die §§ 305 bis 310 des Bürgerlichen Gesetzbuchs verstoßen wird.
 
 (3) Absatz 1 gilt nicht für Elektro- oder Elektronikgeräte, für die der Hersteller oder im Fall der Bevollmächtigung nach § 8 dessen Bevollmächtigter glaubhaft macht, dass sie ausschließlich in anderen als privaten Haushalten genutzt werden oder dass solche Geräte gewöhnlich nicht in privaten Haushalten genutzt werden. Die Pflicht nach Absatz 1 gilt für Hersteller von Elektro- und Elektronikgeräten, die nicht vom Anwendungsbereich des Elektro- und Elektronikgerätegesetzes vom 16. März 2005 (BGBl. I S. 762), das zuletzt durch Artikel 14 des Gesetzes vom 20. September 2013 (BGBl. I S. 3642) geändert worden ist, erfasst waren, oder im Fall der Bevollmächtigung nach § 8 für ihre Bevollmächtigten nur in Bezug auf Geräte, die nach dem 24. Oktober 2015 in Verkehr gebracht wurden oder werden. Für Hersteller von Elektro- und Elektronikgeräten, die ab dem 15. August 2018 in den Anwendungsbereich dieses Gesetzes fallen, oder im Fall der Bevollmächtigung nach § 8 deren Bevollmächtigte gilt Absatz 1 in Bezug auf Geräte, die nach diesem Zeitpunkt in Verkehr gebracht werden.
 
@@ -230,6 +351,8 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 2. Anforderungen an die Zertifizierung von Betrieben, die Altgeräte zur Wiederverwendung vorbereiten,
 
+festzulegen.
+
 ## Unterabschnitt 1: Sammlung und Rücknahme von Altgeräten aus privaten Haushalten
 
 ### § 12 — Berechtigte für die Erfassung von Altgeräten aus privaten Haushalten
@@ -263,6 +386,8 @@ Die Erfassung von Altgeräten aus privaten Haushalten darf nur von öffentlich-r
 5. Gruppe 5: Kleingeräte und kleine Geräte der Informations- und Telekommunikationstechnik,
 
 6. Gruppe 6: Photovoltaikmodule.
+
+In der Gruppe 4 sind Nachtspeicherheizgeräte, die Asbest oder sechswertiges Chrom enthalten, und in den Gruppen 2, 4 und 5 batteriebetriebene Altgeräte getrennt von den anderen Altgeräten in einem eigenen Behältnis zu sammeln.
 
 (2) Die Behältnisse müssen so befüllt werden, dass ein Zerbrechen der Altgeräte, eine Freisetzung von Schadstoffen und die Entstehung von Brandrisiken vermieden werden. Die Altgeräte dürfen in den Behältnissen nicht mechanisch verdichtet werden. Die Einsortierung der Altgeräte, insbesondere der batteriebetriebenen Altgeräte, in die Behältnisse nach Absatz 1 hat an den eingerichteten Übergabestellen durch den öffentlich-rechtlichen Entsorgungsträger oder bei den in Absatz 1 genannten Gruppen 1, 4 und 6 unter seiner Aufsicht zu erfolgen.
 
@@ -306,6 +431,16 @@ Die Erfassung von Altgeräten aus privaten Haushalten darf nur von öffentlich-r
 
 2. auf Verlangen des Endnutzers Altgeräte, die in keiner äußeren Abmessung größer als 25 Zentimeter sind, im Einzelhandelsgeschäft oder in unmittelbarer Nähe hierzu unentgeltlich zurückzunehmen; die Rücknahme darf nicht an den Kauf eines Elektro- oder Elektronikgerätes geknüpft werden und ist auf drei Altgeräte pro Geräteart beschränkt.
 
+Ort der Abgabe im Sinne von Satz 1 Nummer 1 ist auch der private Haushalt, sofern dort durch Auslieferung die Abgabe erfolgt; in diesem Fall ist die Abholung des Altgerätes für den Endnutzer unentgeltlich auszugestalten. Der Vertreiber hat im Fall des Satzes 2 beim Abschluss des Kaufvertrages für das neue Elektro- oder Elektronikgerät den Endnutzer
+
+1. zu informieren über die Möglichkeit
+
+a) zur unentgeltlichen Rückgabe nach Satz 1 Nummer 1 und
+
+b) der unentgeltlichen Abholung des Altgerätes nach Satz 2 und
+
+2. nach seiner Absicht zu befragen, bei der Auslieferung des neuen Geräts ein Altgerät zurückzugeben.
+
 (1a) Vertreiber, die elektronische Zigaretten oder elektronische Tabakerhitzer im Sortiment führen oder innerhalb der letzten sechs Monate geführt haben, sind verpflichtet, elektronische Zigaretten oder elektronische Tabakerhitzer, die als Altgeräte anfallen, am Ort der Abgabe oder in unmittelbarer Nähe hierzu unentgeltlich zurückzunehmen. Die Rücknahme darf nicht an den Kauf einer elektronischen Zigarette oder eines elektronischen Tabakerhitzers geknüpft werden.
 
 (2) Die Absätze 1 und 1a gelten auch bei einem Vertrieb unter Verwendung von Fernkommunikationsmitteln. Absatz 1 Satz 2 gilt mit der Maßgabe, dass die unentgeltliche Abholung auf Elektro- und Elektronikgeräte der Kategorien 1, 2 und 4 beschränkt ist. Als Verkaufsfläche im Sinne von Absatz 1 Satz 1 erste Alternative gelten in diesem Fall alle Lager- und Versandflächen für Elektro- und Elektronikgeräte, als Gesamtverkaufsfläche im Sinne von Absatz 1 Satz 1 zweite Alternative gelten in diesem Fall alle Lager- und Versandflächen. Die Rücknahme im Fall eines Vertriebs unter Verwendung von Fernkommunikationsmitteln ist im Fall des Absatzes 1 Satz 1 Nummer 1 für Elektro- und Elektronikgeräte der Kategorien 3, 5 und 6 und Nummer 2 durch geeignete Rückgabemöglichkeiten in zumutbarer Entfernung zum jeweiligen Endnutzer zu gewährleisten.
@@ -323,6 +458,8 @@ Die Erfassung von Altgeräten aus privaten Haushalten darf nur von öffentlich-r
 1. hat er hierfür Rücknahmestellen einzurichten und
 
 2. darf er bei der Anlieferung von Altgeräten durch den Endnutzer kein Entgelt erheben.
+
+Die Rücknahme ist auf solche Altgeräte zu beschränken, für deren Behandlung das Zertifikat nach § 21 erteilt wurde.
 
 (2) Die Rücknahme nach Absatz 1 darf weder an Sammel- noch an Übergabestellen der öffentlich-rechtlichen Entsorgungsträger nach § 13 Absatz 1 erfolgen. § 14 Absatz 2 gilt entsprechend. Sofern der Betreiber der Erstbehandlungsanlage im Rahmen der Rücknahme auch eine Abholleistung beim privaten Haushalt anbietet, kann er für diese Leistung ein Entgelt verlangen.
 
@@ -382,6 +519,8 @@ Die Erfassung von Altgeräten aus privaten Haushalten darf nur von öffentlich-r
 
 7. die Bedeutung des Symbols nach Anlage 3.
 
+Vertreiber, die Elektro- oder Elektronikgeräte unter Verwendung von Fernkommunikationsmitteln anbieten, haben die Informationen nach Satz 1 ab dem Zeitpunkt des Anbietens von Elektro- oder Elektronikgeräten für die privaten Haushalte gut sichtbar und leicht auffindbar in den von ihnen verwendeten Darstellungsmedien zu veröffentlichen oder diese der Warensendung schriftlich beizufügen.
+
 (4) Hersteller oder im Fall der Bevollmächtigung nach § 8 deren Bevollmächtigte haben ab dem Zeitpunkt des Anbietens von Elektro- oder Elektronikgeräten die privaten Haushalte über Folgendes zu informieren:
 
 1. die Pflicht der Endnutzer nach § 10 Absatz 1 Satz 1,
@@ -397,6 +536,8 @@ Die Erfassung von Altgeräten aus privaten Haushalten darf nur von öffentlich-r
 6. die Eigenverantwortung der Endnutzer im Hinblick auf das Löschen der personenbezogenen Daten auf den zu entsorgenden Altgeräten und
 
 7. die Bedeutung des Symbols nach Anlage 3.
+
+Die Informationen sind den Elektro- und Elektronikgeräten in schriftlicher Form beizufügen. Hersteller oder im Fall der Bevollmächtigung nach § 8 deren Bevollmächtigte haben jährlich Informationen in Bezug auf die Erfüllung der quantitativen Zielvorgaben nach § 10 Absatz 3 und § 22 Absatz 1 zu veröffentlichen sowie diese Informationen zusätzlich auf der Website des Herstellers gut sichtbar und leicht auffindbar zu veröffentlichen. Hersteller oder im Fall der Bevollmächtigung nach § 8 deren Bevollmächtigte haben jährlich Informationen in Bezug auf die Erfüllung der quantitativen Zielvorgaben nach § 10 Absatz 3 und § 22 Absatz 1 zu veröffentlichen.
 
 ### § 18a — Kennzeichnung und Hinweispflichten an Sammel- und Rücknahmestellen
 
@@ -460,6 +601,8 @@ Jeder Hersteller oder im Fall der Bevollmächtigung nach § 8 jeder Bevollmächt
 
 3. in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum niedergelassen ist, seine Tätigkeit im Inland nur vorübergehend und gelegentlich ausüben will und seine Berufsqualifikation vor Aufnahme der Tätigkeit entsprechend den §§ 13a und 13b der Gewerbeordnung hat nachprüfen lassen; Verfahren nach dieser Nummer können über eine einheitliche Stelle abgewickelt werden.
 
+Der Betreiber einer Erstbehandlungsanlage hat sicherzustellen, dass spätestens nach fünf Jahren der durchgängigen Prüfung durch denselben Sachverständigen ein anderer Sachverständiger die Anlage zertifiziert.
+
 (3) Der Sachverständige darf das Zertifikat für die Tätigkeiten der Schadstoffentfrachtung und Wertstoffseparierung nur dann erteilen, wenn
 
 1. in der Anlage die Durchführung der Tätigkeiten einer Erstbehandlung möglich ist, wobei die Durchführung der Verwertungsverfahren R 12 und R 13 nach Anlage 2 zum Kreislaufwirtschaftsgesetz allein nicht ausreichend ist,
@@ -480,6 +623,8 @@ Jeder Hersteller oder im Fall der Bevollmächtigung nach § 8 jeder Bevollmächt
 
 3. der Betreiber der Anlage ein Behandlungskonzept vorlegt, das den Anforderungen der Anlage 5, mit Ausnahme der Nummer 4 Buchstabe b und der Nummer 5 Buchstabe b, genügt.
 
+Absatz 3 Nummer 4 gilt entsprechend. Absatz 3 Nummer 5 gilt mit der Maßgabe, dass an der Anlage alle Primärdaten nach § 22 Absatz 3 Satz 1 in nachvollziehbarer Weise zu dokumentieren sind.
+
 (5) Das Zertifikat gilt längstens 18 Monate.
 
 (6) Der Sachverständige hat bei Beanstandungen dem Betreiber zur Erfüllung der Voraussetzungen nach Absatz 3 oder 4 eine dreimonatige Frist zu setzen, die nicht verlängert werden darf.
@@ -492,21 +637,47 @@ Jeder Hersteller oder im Fall der Bevollmächtigung nach § 8 jeder Bevollmächt
 
 3. auf Grund wasserrechtlicher Vorschriften von Sachverständigen im Rahmen der Überprüfung von Anlagen zum Umgang mit wassergefährdenden Stoffen im Sinne des Wasserhaushaltsgesetzes.
 
+§ 22 Absatz 2 Satz 1, 2 und 4 und Absatz 3 Satz 2 der Entsorgungsfachbetriebeverordnung vom 2. Dezember 2016 (BGBl. I S. 2770), die durch Artikel 2 Absatz 2 des Gesetzes vom 5. Juli 2017 (BGBl. I S. 2234) geändert worden ist, gilt entsprechend. Im Zertifikat ist auszuweisen, ob die Anlage nach Absatz 3 oder Absatz 4 zertifiziert wurde. Sofern Zertifizierungen nach den Absätzen 3 und 4 für eine Anlage erteilt werden, sind jeweils getrennte Zertifikate zu erstellen.
+
 (8) Behandlungsanlagen gelten als Erstbehandlungsanlage im Sinne dieses Gesetzes zertifiziert, wenn
 
 1. der Betrieb Entsorgungsfachbetrieb ist und
 
-2. die Einhaltung der Anforderungen dieses Gesetzes a)geprüft ist undb)im Überwachungsbericht nach § 23 in Verbindung mit Anlage 2 der Entsorgungsfachbetriebeverordnung sowie im Zertifikat nach § 56 Absatz 3 des Kreislaufwirtschaftsgesetzes in Verbindung mit Anlage 3 der Entsorgungsfachbetriebeverordnung ausgewiesen ist. geprüft ist und im Überwachungsbericht nach § 23 in Verbindung mit Anlage 2 der Entsorgungsfachbetriebeverordnung sowie im Zertifikat nach § 56 Absatz 3 des Kreislaufwirtschaftsgesetzes in Verbindung mit Anlage 3 der Entsorgungsfachbetriebeverordnung ausgewiesen ist.
+2. die Einhaltung der Anforderungen dieses Gesetzes
+
+a) geprüft ist und
+
+b) im Überwachungsbericht nach § 23 in Verbindung mit Anlage 2 der Entsorgungsfachbetriebeverordnung sowie im Zertifikat nach § 56 Absatz 3 des Kreislaufwirtschaftsgesetzes in Verbindung mit Anlage 3 der Entsorgungsfachbetriebeverordnung ausgewiesen ist.
+
+Absatz 7 Satz 3 bleibt unberührt. Im Fall des Satzes 1 kann das Betriebstagebuch nach Anlage 5a gemeinsam mit dem Betriebstagebuch nach § 5 der Entsorgungsfachbetriebeverordnung geführt werden.
+
+Konformitätsbewertung – Anforderungen an Stellen, die Managementsysteme auditieren und zertifizieren, Ausgabe November 2015, zu beziehen über die Beuth Verlag GmbH, Berlin.
+
+Qualitätsmanagementsysteme – Anforderungen, Ausgabe November 2015, zu beziehen über die Beuth Verlag GmbH, Berlin.
+
+Leiten und Lenken für den nachhaltigen Erfolg einer Organisation – ein Qualitätsmanagementansatz, Ausgabe Dezember 2009, zu beziehen über die Beuth Verlag GmbH, Berlin.
 
 ### § 22 — Verwertung
 
 (1) Altgeräte sind so zu behandeln, dass
 
-1. bei Altgeräten der Kategorien 1 und 4 a)der Anteil der Verwertung mindestens 85 Prozent beträgt undb)der Anteil der Vorbereitung zur Wiederverwendung und des Recyclings mindestens 80 Prozent beträgt, der Anteil der Verwertung mindestens 85 Prozent beträgt und der Anteil der Vorbereitung zur Wiederverwendung und des Recyclings mindestens 80 Prozent beträgt,
+1. bei Altgeräten der Kategorien 1 und 4
 
-2. bei Altgeräten der Kategorie 2 a)der Anteil der Verwertung mindestens 80 Prozent beträgt undb)der Anteil der Vorbereitung zur Wiederverwendung und des Recyclings mindestens 70 Prozent beträgt, der Anteil der Verwertung mindestens 80 Prozent beträgt und der Anteil der Vorbereitung zur Wiederverwendung und des Recyclings mindestens 70 Prozent beträgt,
+a) der Anteil der Verwertung mindestens 85 Prozent beträgt und
 
-3. bei Altgeräten der Kategorien 5 und 6 a)der Anteil der Verwertung mindestens 75 Prozent beträgt undb)der Anteil der Vorbereitung zur Wiederverwendung und des Recyclings mindestens 55 Prozent beträgt und der Anteil der Verwertung mindestens 75 Prozent beträgt und der Anteil der Vorbereitung zur Wiederverwendung und des Recyclings mindestens 55 Prozent beträgt und
+b) der Anteil der Vorbereitung zur Wiederverwendung und des Recyclings mindestens 80 Prozent beträgt,
+
+2. bei Altgeräten der Kategorie 2
+
+a) der Anteil der Verwertung mindestens 80 Prozent beträgt und
+
+b) der Anteil der Vorbereitung zur Wiederverwendung und des Recyclings mindestens 70 Prozent beträgt,
+
+3. bei Altgeräten der Kategorien 5 und 6
+
+a) der Anteil der Verwertung mindestens 75 Prozent beträgt und
+
+b) der Anteil der Vorbereitung zur Wiederverwendung und des Recyclings mindestens 55 Prozent beträgt und
 
 4. bei Altgeräten der Kategorie 3 der Anteil des Recyclings mindestens 80 Prozent beträgt.
 
@@ -521,6 +692,8 @@ Jeder Hersteller oder im Fall der Bevollmächtigung nach § 8 jeder Bevollmächt
 3. der Verwertungsanlage zugeführt werden und
 
 4. die Verwertungsanlage verlassen.
+
+Die Betreiber der weiteren Behandlungs- und Verwertungsanlagen stellen zu diesem Zweck dem Betreiber der Erstbehandlungsanlage die entsprechenden Daten zur Verfügung. Der Betreiber einer Erstbehandlungsanlage ist verpflichtet, die von ihm erfassten Daten den öffentlich-rechtlichen Entsorgungsträgern, Herstellern, im Fall der Bevollmächtigung nach § 8 deren Bevollmächtigten und den Vertreibern mitzuteilen, soweit sie zur Ermittlung von Mengenströmen diese Daten für die Erfüllung ihrer Pflichten nach den §§ 26, 27 und 29 benötigen.
 
 (4) Bei den Aufzeichnungen nach Absatz 3 Satz 1 Nummer 2 bis 4 hat der Betreiber der Erstbehandlungsanlage, der nach § 21 Absatz 2 und 3 für die Schadstoffentfrachtung und Wertstoffseparierung zertifiziert ist, gesonderte Angaben zu den in den Altgeräten enthaltenen Kunststoffen und zu ihrem jeweiligen Anteil je Kategorie zu machen. Für die Aufzeichnungen nach Absatz 3 Satz 1 Nummer 2 können diejenigen Erstbehandlungsanlagen, die Altgeräte der Kategorie 4 behandeln, die hierfür erforderlichen Daten durch einheitliche Verfahren ermitteln. Die Aufzeichnungen zu Kunststoffen nach Absatz 3 Satz 1 Nummer 3 und 4 sind in Recycling und sonstige Verwertung zu differenzieren. Absatz 3 Satz 2 gilt entsprechend. Der Betreiber der Erstbehandlungsanlage übermittelt die Daten nach den Sätzen 1 und 3 jährlich bis zum Ablauf des 30. April des Folgejahres an das Umweltbundesamt. Das Umweltbundesamt kann die Übermittlungsform, eine bestimmte Verschlüsselung und einheitliche Datenformate vorgeben. Die Vorgaben sind auf den Internetseiten des Umweltbundesamtes zu veröffentlichen. Die Bundesregierung überprüft bis zum Ablauf des 31. Dezember 2026 unter Berücksichtigung des Standes der Technik und auf der Grundlage der abfallwirtschaftlichen Entwicklung, ob und inwieweit eine Recyclingquote für Kunststoffe aus Altgeräten einzuführen ist.
 
@@ -546,6 +719,8 @@ Jeder Hersteller oder im Fall der Bevollmächtigung nach § 8 jeder Bevollmächt
 
 3. ein angemessener Schutz vor Beschädigung bei der Beförderung und beim Be- und Entladen, insbesondere durch ausreichende Verpackung und eine geeignete Stapelung der Ladung, fehlt; für den angemessenen Schutz hat der Besitzer, der die Beförderung veranlasst, zu sorgen.
 
+In diesem Fall gelten die Artikel 24 und 25 der Verordnung (EG) Nr. 1013/2006.
+
 (5) Die zuständigen Behörden nach § 14 Absatz 1 und 2 Satz 1 des Abfallverbringungsgesetzes überwachen die Verbringung von Altgeräten, insbesondere Ausfuhren aus der Europäischen Union, gemäß der Verordnung (EG) Nr. 1013/2006, der Verordnung (EG) Nr. 1418/2007 und dem Abfallverbringungsgesetz. § 11 Absatz 2 Satz 2 und 3 des Abfallverbringungsgesetzes gilt entsprechend.
 
 ### § 24 — Verordnungsermächtigungen
@@ -559,6 +734,8 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 3. die näheren Anforderungen an den Nachweis nach § 22 Absatz 5 Nummer 2, insbesondere Kriterien zur Beurteilung der Frage, ob die vorgenommene Behandlung den Anforderungen nach § 20 gleichwertig ist, und
 
 4. zusätzliche Inspektions- und Überwachungsvorschriften bezüglich Verbringungen und einheitliche Bedingungen für die Durchführung von Anlage 6 Nummer 2
+
+festzulegen.
 
 ## Abschnitt 5: Anzeige-, Mitteilungs- und Informationspflichten
 
@@ -583,6 +760,8 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 4. die von ihm je Kategorie im Kalenderjahr beseitigten Altgeräte und
 
 5. die von ihm je Kategorie im Kalenderjahr in Länder der Europäischen Union oder in Drittstaaten zur Behandlung ausgeführten Altgeräte.
+
+Bei diesen Mitteilungen sind in den Kategorien 4 und 5 Photovoltaikmodule und andere Altgeräte gesondert auszuweisen. Soweit die öffentlich-rechtlichen Entsorgungsträger im jeweiligen Monat keine Altgeräte an die Erstbehandlungsanlage abgeben, ist der Betrag mit null anzugeben (Nullmenge). Die Mitteilungen in den Fällen des Satzes 1 Nummer 1 haben bis zum 15. des Monats, der auf den Monat folgt, für den die jeweiligen Angaben mitzuteilen sind, zu erfolgen. Die Mitteilungen nach Satz 1 Nummer 2 bis 5 müssen der Gemeinsamen Stelle bis zum 30. April des darauf folgenden Kalenderjahres vorliegen. Die Mitteilungen müssen die Formatvorgaben der Gemeinsamen Stelle gemäß § 33 Absatz 1 Satz 4 erfüllen.
 
 (2) Bei den Mitteilungen nach Absatz 1 ist das Gewicht anzugeben. Soweit das nicht möglich ist, genügt eine fundierte Schätzung. Die Gemeinsame Stelle kann verlangen, dass die Angaben nach Absatz 1 Satz 1 durch einen unabhängigen Sachverständigen innerhalb einer angemessenen Frist bestätigt werden. Sie ist berechtigt, für diese Bestätigung die Prüfkriterien festzulegen.
 
@@ -613,6 +792,8 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 8. die von ihm je Kategorie im Kalenderjahr beseitigten Altgeräte und
 
 9. die von ihm je Kategorie im Kalenderjahr in Länder der Europäischen Union oder in Drittstaaten zur Behandlung ausgeführten Altgeräte.
+
+Bei diesen Mitteilungen sind in den Kategorien 4 und 5 Photovoltaikmodule und andere Altgeräte gesondert auszuweisen. Soweit der Hersteller keine Geräte in Verkehr gebracht hat, ist der Betrag mit null anzugeben (Nullmenge). Bei der Mitteilung nach Satz 1 Nummer 4 ist anzugeben, ob eine Anrechnung der Mengenmitteilung nach § 31 Absatz 6 Satz 5 erfolgen soll. Die Mitteilungen müssen die Formatvorgaben der Gemeinsamen Stelle gemäß § 33 Absatz 1 Satz 4 erfüllen.
 
 (2) Die Mitteilungen in den Fällen des Absatzes 1 Satz 1 Nummer 1 haben bis zum 15. des Monats, der auf den Monat folgt, für den die jeweiligen Angaben mitzuteilen sind, zu erfolgen. Es können abweichende Mitteilungszeiträume mit der Gemeinsamen Stelle vereinbart werden. Sofern keine Garantie nach § 7 Absatz 1 Satz 1 erforderlich ist, erfolgt die Mitteilung nach Absatz 1 Satz 1 Nummer 1 und 2 jährlich bis zum 30. April des darauf folgenden Kalenderjahres. Die Mitteilungen nach Absatz 1 Satz 1 Nummer 2 und 4 bis 9 müssen der Gemeinsamen Stelle bis zum 30. April des darauf folgenden Kalenderjahres vorliegen.
 
@@ -648,6 +829,8 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 5. die von ihm je Kategorie im Kalenderjahr in Länder der Europäischen Union oder in Drittstaaten zur Behandlung ausgeführten Altgeräte.
 
+Bei diesen Mitteilungen sind in den Kategorien 4 und 5 Photovoltaikmodule und andere Altgeräte gesondert auszuweisen. Die Mitteilungen müssen die Formatvorgaben der Gemeinsamen Stelle gemäß § 33 Absatz 1 Satz 4 erfüllen.
+
 (2) Bei den Mitteilungen nach Absatz 1 ist das Gewicht anzugeben. Soweit das nicht möglich ist, genügt eine fundierte Schätzung. Die Gemeinsame Stelle kann verlangen, dass die Angaben nach Absatz 1 Satz 1 durch einen unabhängigen Sachverständigen innerhalb einer angemessenen Frist bestätigt werden. Sie ist berechtigt, für diese Bestätigung die Prüfkriterien festzulegen.
 
 (3) Jeder Vertreiber hat im Fall des § 17 Absatz 5 darüber hinaus der Gemeinsamen Stelle jährlich bis zum 30. April die im vorangegangenen Kalenderjahr bei den Erstbehandlungsanlagen zusammengefassten Mengen nach § 22 Absatz 3 nach Gewicht zu melden.
@@ -669,6 +852,8 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 5. die von ihm je Kategorie im Kalenderjahr beseitigten Altgeräte und
 
 6. die von ihm je Kategorie im Kalenderjahr in Länder der Europäischen Union oder in Drittstaaten zur Behandlung ausgeführten Altgeräte.
+
+Bei diesen Mitteilungen sind in den Kategorien 4 und 5 Photovoltaikmodule und andere Altgeräte gesondert auszuweisen. Die Mitteilungen nach Satz 1 sind nach den jeweiligen Rücknahme-, Übernahme- und Entsorgungswegen nach Satz 1 zu trennen. Die Mitteilungen müssen die Formatvorgaben der Gemeinsamen Stelle gemäß § 33 Absatz 1 Satz 4 erfüllen.
 
 (2) Bei den Mitteilungen nach Absatz 1 ist das Gewicht anzugeben. Soweit das nicht möglich ist, genügt eine fundierte Schätzung. Die Gemeinsame Stelle kann verlangen, dass die Angaben nach Absatz 1 durch einen unabhängigen Sachverständigen innerhalb einer angemessenen Frist bestätigt werden. Sie ist berechtigt, für diese Bestätigung die Prüfkriterien festzulegen.
 
@@ -746,6 +931,8 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 11. die von sämtlichen öffentlich-rechtlichen Entsorgungsträgern, Herstellern, im Fall der Bevollmächtigung nach § 8 deren Bevollmächtigten, Vertreibern und Betreibern von Erstbehandlungsanlagen je Kategorie in Länder der Europäischen Union oder in Drittstaaten zur Behandlung ausgeführten Altgeräte.
 
+Bei diesen Mitteilungen sind in den Kategorien 4 und 5 Photovoltaikmodule und andere Altgeräte gesondert auszuweisen. Bei den Mitteilungen ist das Gewicht anzugeben. Soweit das nicht möglich ist, genügt eine fundierte Schätzung.
+
 (3) Darüber hinaus meldet die Gemeinsame Stelle dem Umweltbundesamt jährlich bis zum 1. Oktober die von den öffentlich-rechtlichen Entsorgungsträgern nach § 26 Absatz 3, den Herstellern oder im Fall der Bevollmächtigung nach § 8 deren Bevollmächtigten nach § 27 Absatz 4 und den Vertreibern nach § 29 Absatz 3 gemeldeten Mengen.
 
 (4) Die Gemeinsame Stelle ist ferner befugt, anderen nach Landesrecht für den Vollzug dieses Gesetzes zuständigen Behörden und öffentlich-rechtlichen Entsorgungsträgern auf deren Verlangen die zur Erfüllung ihrer jeweiligen Aufgabe erforderlichen Auskünfte und Angaben mitzuteilen. Die Kosten für eine solche Mitteilung sind ihr zu erstatten. Für die Mitteilung solcher Auskünfte und Angaben gelten die §§ 4 bis 7 des Verwaltungsverfahrensgesetzes entsprechend.
@@ -772,6 +959,8 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 6. Einrichtung des Beirats nach § 35 Absatz 2
 
+entstehen. Dieser Anspruch richtet sich im Fall der Beleihung gegen die Beliehene. Kosten im Sinne des § 9 Absatz 1 des Bundesgebührengesetzes sind auch die nach Satz 1 zu ersetzenden Kosten.
+
 ### § 34 — Rückgriffsanspruch der Gemeinsamen Stelle
 
 (1) Sofern in einer bestimmten Geräteart die Registrierung des letzten registrierten Herstellers oder im Fall der Bevollmächtigung nach § 8 dessen Bevollmächtigten, der die Berechnung seiner Verpflichtung gemäß § 31 Absatz 5 Satz 3 Nummer 2 gewählt hat, aufgehoben wird, erstattet die Gemeinsame Stelle den öffentlich-rechtlichen Entsorgungsträgern kalenderjährlich die Kosten für die Entsorgung derjenigen Altgeräte dieser Geräteart, die keine historischen Altgeräte sind. Die Erstattungspflicht nach Satz 1 gilt nicht, soweit der öffentlich-rechtliche Entsorgungsträger nach § 14 Absatz 5 Satz 1 und § 25 Absatz 1 Satz 3 für die Gruppe optiert hat, in der Altgeräte dieser Geräteart erfasst werden.
@@ -797,6 +986,8 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 3. gewährleisten, dass sie für alle Hersteller oder im Fall der Bevollmächtigung nach § 8 für deren Bevollmächtigte zu gleichen Bedingungen zugänglich ist und alle Hersteller oder im Fall der Bevollmächtigung nach § 8 deren Bevollmächtigte an der internen Regelsetzung mitwirken können, und
 
 4. gewährleisten, dass die Vorschriften zum Schutz personenbezogener Daten sowie von Betriebs- und Geschäftsgeheimnissen eingehalten werden.
+
+Die Satzung, der Gesellschaftsvertrag oder die sonstige Regelung ist im Internet zu veröffentlichen.
 
 (2) Die Gemeinsame Stelle richtet einen Beirat ein. Dem Beirat müssen Vertreter der Hersteller, im Fall der Bevollmächtigung nach § 8 der Bevollmächtigten, der Vertreiber, der öffentlich-rechtlichen Entsorgungsträger, des Bundes und der Länder sowie der Entsorgungswirtschaft und der Umwelt- und Verbraucherschutzverbände angehören. Der Beirat gibt sich eine Geschäftsordnung.
 
@@ -832,6 +1023,8 @@ Zuständige Behörde ist das Umweltbundesamt.
 
 6. über das Vermögen des Herstellers oder im Fall der Bevollmächtigung nach § 8 des Bevollmächtigten das Insolvenzverfahren eröffnet wird oder dessen Eröffnung mangels Masse abgelehnt wird.
 
+In den Fällen der Nummer 6 sind bei der Eröffnung des Insolvenzverfahrens über das Vermögen des Herstellers die Registrierung und die Registrierungsnummer zu widerrufen, sofern der Insolvenzverwalter oder bei Anordnung der Eigenverwaltung der Hersteller nicht unverzüglich gegenüber der zuständigen Behörde verbindlich erklärt, den Herstellerpflichten nach diesem Gesetz nachzukommen. Satz 2 gilt entsprechend, soweit im Fall der Bevollmächtigung nach § 8 das Insolvenzverfahren über das Vermögen des Bevollmächtigten eröffnet wird. Die zuständige Behörde kann ferner unbeschadet des § 49 des Verwaltungsverfahrensgesetzes die Registrierung im Hinblick auf die registrierte Geräteart mit Wirkung für die Zukunft ändern, soweit dies auf Grund einer Neuzuordnung der Geräte zu den Gerätearten gemäß § 33 Absatz 1 Satz 1 erforderlich ist.
+
 (6) Die zuständige Behörde stellt auf Antrag der natürlichen oder juristischen Person oder rechtsfähigen Personengesellschaft, die Herstellern oder im Fall der Bevollmächtigung nach § 8 die Bevollmächtigten die Teilnahme an einem System im Sinne des § 7 Absatz 2 Satz 1 Nummer 4 anbieten möchte, fest, dass das System für die Finanzierung der Entsorgung von Altgeräten im Sinne des § 7 Absatz 1 Satz 1 in einem bestimmten Kalenderjahr geeignet ist. Absatz 4 gilt entsprechend. Die Feststellung ist auf der Internetseite der zuständigen Behörde zu veröffentlichen und ab der Veröffentlichung wirksam.
 
 (7) Die zuständige Behörde lässt auf Antrag einen Bevollmächtigten für mehr als 20 zeitgleich wirksame Registrierungen im Sinne des § 6 Absatz 1 Satz 1 zu, wenn der Antragsteller die notwendige Gewähr für die ordnungsgemäße Erfüllung der Herstellerpflichten bietet. Der Antragsteller bietet die notwendige Gewähr, wenn
@@ -839,6 +1032,8 @@ Zuständige Behörde ist das Umweltbundesamt.
 1. die Personen, die nach dem Gesetz, dem Gesellschaftsvertrag oder der Satzung die Geschäftsführung und Vertretung ausüben, zuverlässig sind und die für ihren Tätigkeitsbereich erforderliche Fachkunde aufweisen und
 
 2. der Antragsteller die zur ordnungsgemäßen Erfüllung der Herstellerpflichten notwendige Ausstattung und Organisation hat.
+
+Die Zulassung ist auf die nach Ausstattung und Organisation des Bevollmächtigten tragbare Höchstzahl von Registrierungen zu begrenzen.
 
 ### § 38 — Weitere Aufgaben der zuständigen Behörde
 
@@ -851,6 +1046,8 @@ Zuständige Behörde ist das Umweltbundesamt.
 2. die Anzeigen der öffentlich-rechtlichen Entsorgungsträger nach § 25 Absatz 1 und
 
 3. die Anzeigen und Übermittlungen der Betreiber von Erstbehandlungsanlagen nach § 25 Absatz 2.
+
+Für diese Meldungen und Anzeigen gilt § 37 Absatz 3 Satz 1 bis 4 entsprechend. Die zuständige Behörde teilt die Meldungen und Anzeigen der Gemeinsamen Stelle mit. Die Mitteilungen der zuständigen Behörde an die Gemeinsame Stelle sollen den Formatvorgaben nach § 33 Absatz 1 Satz 4 entsprechen. Die zuständige Behörde prüft die Anzeigen nach § 25 Absatz 1 Satz 3 auf Plausibilität, insbesondere im Hinblick auf die Zuständigkeit des öffentlich-rechtlichen Entsorgungsträgers. Die zuständige Behörde prüft die Anzeigen nach § 25 Absatz 2 auf Plausibilität, insbesondere im Hinblick auf die Gültigkeit des übermittelten Zertifikats.
 
 (3) Erhält die zuständige Behörde eine Meldung der Gemeinsamen Stelle nach § 31 Absatz 7 Satz 3, trifft sie die im Einzelfall erforderlichen Anordnungen zur Sicherstellung der Erfüllung der Pflichten nach § 16 Absatz 1 und Absatz 2; hierbei berücksichtigt sie die von ihr geprüften Berechnungen der Gemeinsamen Stelle nach § 31 Absatz 5 bis 7. Erfolgt die Abholung nicht bis zur von der zuständigen Behörde festgesetzten Frist, gilt eine Nachfrist bis zum Ablauf des folgenden Werktages. Bei der Zuweisung informiert sie den jeweiligen verpflichteten Hersteller oder dessen Bevollmächtigten über die Bereitstellung eines Behältnisses für Nachtspeicherheizgeräte in der Gruppe 4.
 
@@ -877,6 +1074,8 @@ Verwaltungsakte der zuständigen Behörde nach § 15 Absatz 4 Satz 1 und nach de
 2. sie die zur Erfüllung ihrer Aufgaben notwendige Ausstattung und Organisation hat und
 
 3. sichergestellt ist, dass die Vorschriften zum Schutz personenbezogener Daten sowie von Betriebs- oder Geschäftsgeheimnissen eingehalten werden.
+
+Die Beliehene darf nur die in diesem Gesetz genannten und durch die Beleihung übertragenen Aufgaben wahrnehmen. Sofern die Voraussetzungen für eine Beleihung nach § 37 des Batterierecht-Durchführungsgesetzes vom 30. September 2025 (BGBl. 2025 I Nr. 233) in der jeweils geltenden Fassung vorliegen, darf die nach Satz 1 Beliehene auch die im Batterierecht-Durchführungsgesetz genannten und durch die Beleihung nach dem Batterierecht-Durchführungsgesetz übertragenen Aufgaben wahrnehmen.
 
 (2) Die zuständige Behörde kann der Beliehenen die Befugnis übertragen, für die Erfüllung der in Absatz 1 genannten Aufgaben Gebühren und Auslagen nach dem Bundesgebührengesetz zu erheben und festzulegen, wie die Gebühren und Auslagen vom Gebührenschuldner zu zahlen sind. Soweit bei der Beliehenen im Rahmen der Erfüllung der Aufgaben nach Absatz 1 Aufwand für nicht individuell zurechenbare öffentliche Leistungen oder sonstiger Aufwand entsteht, der nicht durch die Gebühren- und Auslagenerhebung der Beliehenen gedeckt ist, oder die Befugnis nach Satz 1 nicht übertragen wird, ersetzt die zuständige Behörde der Beliehenen die für die Erfüllung der Aufgaben nach Absatz 1 entstehenden Kosten und Auslagen.
 
@@ -974,21 +1173,229 @@ Soweit sich die nach diesem Gesetz Verpflichteten zur Erfüllung ihrer Pflichten
 
 (4) Die Mitteilungen nach § 27 Absatz 1 Satz 1 Nummer 2 und 4 des Elektro- und Elektronikgerätegesetzes in der bis zum Ablauf des 31. Dezember 2025 geltenden Fassung haben letztmalig bis zum 15. Januar 2026 zu erfolgen.
 
-### Anlage 1 — (zu § 2 Absatz 1)
+### Anlage 1 — (zu § 2 Absatz 1) Nicht abschließende Liste mit Elektro- und Elektronikgeräten, die unter die Kategorien des § 2 Absatz 1 fallen
 
-1. Wärmeüberträger Kühlschränke Gefriergeräte Geräte zur automatischen Abgabe von Kaltprodukten Klimageräte Entfeuchter Wärmepumpen Wärmepumpentrockner ölgefüllte Radiatoren Boiler Warmwasserspeicher sonstige Wärmeüberträger, bei denen andere Flüssigkeiten als Wasser für die Wärmeübertragung verwendet werden
+(Fundstelle: BGBl. I 2021, 1155 - 1156)
 
-2. Bildschirme, Monitore und Geräte, die Bildschirme mit einer Oberfläche von mehr als 100 Quadratzentimetern enthalten Bildschirme Fernsehgeräte LCD-Fotorahmen und digitale Bilderrahmen Monitore Laptops Notebooks Tablets und Tablet-PCs
+1. Wärmeüberträger
 
-3. Lampen stabförmige Leuchtstofflampen Kompaktleuchtstofflampen Leuchtstofflampen Entladungslampen (einschließlich Hochdruck-Natriumdampflampen und Metalldampflampen) Niederdruck-Natriumdampflampen LED-Lampen
+Kühlschränke
 
-4. Großgeräte Waschmaschinen Wäschetrockner Geschirrspüler Elektroherde und Elektrobacköfen Elektrokochplatten Leuchten Ton- oder Bildwiedergabegeräte Musikausrüstung (mit Ausnahme von Kirchenorgeln) Geräte zum Stricken und Weben Großrechner Großdrucker Kopiergeräte Geldspielautomaten medizinische Großgeräte große Überwachungs- und Kontrollinstrumente große Produkt- und Geldausgabeautomaten große Photovoltaikmodule Nachtspeicherheizgeräte große Antennen Pedelecs Elektrokleinstfahrzeuge mit zwei Rädern und ohne Sitz
+Gefriergeräte
 
-5. Kleingeräte Staubsauger Teppichkehrmaschinen Nähmaschinen Leuchten Mikrowellengeräte Lüftungsgeräte Bügeleisen Toaster elektrische Messer Wasserkocher Uhren Fitness- und Gesundheitsarmbänder elektrische Rasierapparate Waagen Haar- und Körperpflegegeräte Radiogeräte Videokameras Videorekorder Hi-Fi-Anlagen Musikinstrumente Ton- oder Bildwiedergabegeräte elektrisches und elektronisches Spielzeug Sportgeräte Fahrrad-, Tauch-, Lauf-, Rudercomputer Rauchmelder Heizregler Thermostate elektrische und elektronische Kleinwerkzeuge medizinische Kleingeräte kleine Überwachungs- und Kontrollinstrumente kleine Produktausgabeautomaten Kleingeräte mit eingebauten Photovoltaikmodulen kleine Photovoltaikmodule Antennen Adapter Reisestecker Steckdosen konfektionierte Stromkabel HDMI-, Audio- und Videokabel Schmelzsicherungen elektrische Zigaretten Bekleidung mit elektrischen Funktionen (z.B. Heiz-, Massage- oder Leuchtfunktionen) Schuhe mit Leuchtfunktionen beleuchtete Fliesen Drohnen Tonerkartuschen und Druckerpatronen
+Geräte zur automatischen Abgabe von Kaltprodukten
 
-6. Kleine IT- und Telekommunikationsgeräte (keine äußere Abmessung beträgt mehr als 50 cm) Mobiltelefone GPS-Geräte Taschenrechner Router PCs Drucker Telefone Kommunikationsantennen Telefon- und Netzwerkadapter USB-Kabel Netzwerkkabel
+Klimageräte
 
-### Anlage 2 — (zu § 6 Absatz 1)
+Entfeuchter
+
+Wärmepumpen
+
+Wärmepumpentrockner
+
+ölgefüllte Radiatoren
+
+Boiler
+
+Warmwasserspeicher
+
+sonstige Wärmeüberträger, bei denen andere Flüssigkeiten als Wasser für die Wärmeübertragung verwendet werden
+
+2. Bildschirme, Monitore und Geräte, die Bildschirme mit einer Oberfläche von mehr als 100 Quadratzentimetern enthalten
+
+Bildschirme
+
+Fernsehgeräte
+
+LCD-Fotorahmen und digitale Bilderrahmen
+
+Monitore
+
+Laptops
+
+Notebooks
+
+Tablets und Tablet-PCs
+
+3. Lampen
+
+stabförmige Leuchtstofflampen
+
+Kompaktleuchtstofflampen
+
+Leuchtstofflampen
+
+Entladungslampen (einschließlich Hochdruck-Natriumdampflampen und Metalldampflampen)
+
+Niederdruck-Natriumdampflampen
+
+LED-Lampen
+
+4. Großgeräte
+
+Waschmaschinen
+
+Wäschetrockner
+
+Geschirrspüler
+
+Elektroherde und Elektrobacköfen
+
+Elektrokochplatten
+
+Leuchten
+
+Ton- oder Bildwiedergabegeräte
+
+Musikausrüstung (mit Ausnahme von Kirchenorgeln)
+
+Geräte zum Stricken und Weben
+
+Großrechner
+
+Großdrucker
+
+Kopiergeräte
+
+Geldspielautomaten
+
+medizinische Großgeräte
+
+große Überwachungs- und Kontrollinstrumente
+
+große Produkt- und Geldausgabeautomaten
+
+große Photovoltaikmodule
+
+Nachtspeicherheizgeräte
+
+große Antennen
+
+Pedelecs
+
+Elektrokleinstfahrzeuge mit zwei Rädern und ohne Sitz
+
+5. Kleingeräte
+
+Staubsauger
+
+Teppichkehrmaschinen
+
+Nähmaschinen
+
+Leuchten
+
+Mikrowellengeräte
+
+Lüftungsgeräte
+
+Bügeleisen
+
+Toaster
+
+elektrische Messer
+
+Wasserkocher
+
+Uhren
+
+Fitness- und Gesundheitsarmbänder
+
+elektrische Rasierapparate
+
+Waagen
+
+Haar- und Körperpflegegeräte
+
+Radiogeräte
+
+Videokameras
+
+Videorekorder
+
+Hi-Fi-Anlagen
+
+Musikinstrumente
+
+Ton- oder Bildwiedergabegeräte
+
+elektrisches und elektronisches Spielzeug
+
+Sportgeräte
+
+Fahrrad-, Tauch-, Lauf-, Rudercomputer
+
+Rauchmelder
+
+Heizregler
+
+Thermostate
+
+elektrische und elektronische Kleinwerkzeuge
+
+medizinische Kleingeräte
+
+kleine Überwachungs- und Kontrollinstrumente
+
+kleine Produktausgabeautomaten
+
+Kleingeräte mit eingebauten Photovoltaikmodulen
+
+kleine Photovoltaikmodule
+
+Antennen
+
+Adapter
+
+Reisestecker
+
+Steckdosen
+
+konfektionierte Stromkabel
+
+HDMI-, Audio- und Videokabel
+
+Schmelzsicherungen
+
+elektrische Zigaretten
+
+Bekleidung mit elektrischen Funktionen (z.B. Heiz-, Massage- oder Leuchtfunktionen)
+
+Schuhe mit Leuchtfunktionen
+
+beleuchtete Fliesen
+
+Drohnen
+
+Tonerkartuschen und Druckerpatronen
+
+6. Kleine IT- und Telekommunikationsgeräte (keine äußere Abmessung beträgt mehr als 50 cm)
+
+Mobiltelefone
+
+GPS-Geräte
+
+Taschenrechner
+
+Router
+
+PCs
+
+Drucker
+
+Telefone
+
+Kommunikationsantennen
+
+Telefon- und Netzwerkadapter
+
+USB-Kabel
+
+Netzwerkkabel
+
+### Anlage 2 — (zu § 6 Absatz 1) Angaben bei der Registrierung
+
+(Fundstelle: BGBl. I 2021, 1156)
 
 Bei der Registrierung zu machende Angaben:
 
@@ -1016,23 +1423,55 @@ Bei der Registrierung zu machende Angaben:
 
 ### Anlage 3 — (zu § 9 Absatz 2)
 
+(Fundstelle: BGBl. I 2015, 1763)
+
+Symbol zur Kennzeichnung von Elektro- und Elektronikgeräten
+
 Das Symbol für die getrennte Erfassung von Elektro- und Elektronikgeräten stellt eine durchgestrichene Abfalltonne auf Rädern dar (siehe unten). Dieses Symbol ist sichtbar, erkennbar und dauerhaft anzubringen.
 
-### Anlage 3a — (zu § 18a Absatz 1, 2 und 4 und § 31 Absatz 1 Satz 4 Nummer 6)
+[Abbildung: siehe amtliche Fassung]
+
+### Anlage 3a — (zu § 18a Absatz 1, 2 und 4 und § 31 Absatz 1 Satz 4 Nummer 6) Symbol zur Kennzeichnung von Sammel- und Rücknahmestellen
+
+(Fundstelle: BGBl. 2025 I Nr. 286, S. 5)
+
+[Abbildung: siehe amtliche Fassung]
 
 Technische Beschreibung:
 
-a) Das Logo ist vierfarbig auf weißem Fond abzubilden. Der Abstand vom Inhalt zum Dateirand beträgt 1,5 mal die Stärke des Pfeils. Die Buchstaben sind in Grau und das Zeichen in Grün abzubilden. Für die Farbanwendungen gilt: Vierfarbig nach Euroskala (4c): Grün-Anteil (cyan = 91 %, magenta = 18 %, yellow = 100 %, black = 4 %). Schwarz-Anteil (black = 80 %). Pantone (pant): Grün-Anteil (Pantone 3298). Schwarz-Anteil (black = 80 %). HKS (hks): Grün-Anteil (HKS 58 E). Schwarz-Anteil (black = 80 %).
+a) Das Logo ist vierfarbig auf weißem Fond abzubilden. Der Abstand vom Inhalt zum Dateirand beträgt 1,5 mal die Stärke des Pfeils.
+
+Die Buchstaben sind in Grau und das Zeichen in Grün abzubilden.
+
+Für die Farbanwendungen gilt: Vierfarbig nach Euroskala (4c): Grün-Anteil (cyan = 91 %, magenta = 18 %, yellow = 100 %, black = 4 %). Schwarz-Anteil (black = 80 %). Pantone (pant): Grün-Anteil (Pantone 3298). Schwarz-Anteil (black = 80 %). HKS (hks): Grün-Anteil (HKS 58 E). Schwarz-Anteil (black = 80 %).
 
 b) Bei einfarbiger Verwendung des Logos werden die Buchstaben und der Grünanteil in 100 % Schwarz abgebildet.
 
-### Anlage 4 — (zu § 20 Absatz 2 Satz 4)
+### Anlage 4 — (zu § 20 Absatz 2 Satz 4) Technische Anforderungen an Standorte für die Lagerung und Behandlung von Altgeräten
 
-1. Standorte für die Lagerung (einschließlich der Zwischenlagerung) von Elektro- und Elektronik-Altgeräten vor ihrer Behandlung (unbeschadet der Deponieverordnung): a)geeignete Bereiche mit undurchlässiger Oberfläche und Auffangeinrichtungen mit gegebenenfalls Abscheidern für auslaufende Flüssigkeiten und fettlösende Reinigungsmittel undb)geeignete Bereiche mit wetterbeständiger Abdeckung. geeignete Bereiche mit undurchlässiger Oberfläche und Auffangeinrichtungen mit gegebenenfalls Abscheidern für auslaufende Flüssigkeiten und fettlösende Reinigungsmittel und geeignete Bereiche mit wetterbeständiger Abdeckung.
+(Fundstelle: BGBl. I 2015, 1766; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-2. Standorte und Einrichtungen für die Behandlung von Elektro- und Elektronik-Altgeräten: a)Waagen zur Bestimmung des Gewichts der behandelten Altgeräte,b)geeignete Bereiche mit undurchlässiger Oberfläche und wasserundurchlässiger Abdeckung sowie Auffangeinrichtungen mit gegebenenfalls Abscheidern für auslaufende Flüssigkeiten und fettlösende Reinigungsmittel,c)geeigneter Lagerraum für demontierte Einzelteile, Bauteile sowie schadstoffhaltige Fraktionen; dabei sind schadstoffhaltige Fraktionen witterungsgeschützt zu lagern,d)geeignete Behälter für die Lagerung von Batterien und Akkumulatoren, PCB/PCT-haltigen Kondensatoren und anderen gefährlichen Abfällen wie beispielsweise radioaktive Abfälle,e)Ausrüstung für die Behandlung von Wasser im Einklang mit Gesundheits- und Umweltvorschriften. Waagen zur Bestimmung des Gewichts der behandelten Altgeräte, geeignete Bereiche mit undurchlässiger Oberfläche und wasserundurchlässiger Abdeckung sowie Auffangeinrichtungen mit gegebenenfalls Abscheidern für auslaufende Flüssigkeiten und fettlösende Reinigungsmittel, geeigneter Lagerraum für demontierte Einzelteile, Bauteile sowie schadstoffhaltige Fraktionen; dabei sind schadstoffhaltige Fraktionen witterungsgeschützt zu lagern, geeignete Behälter für die Lagerung von Batterien und Akkumulatoren, PCB/PCT-haltigen Kondensatoren und anderen gefährlichen Abfällen wie beispielsweise radioaktive Abfälle, Ausrüstung für die Behandlung von Wasser im Einklang mit Gesundheits- und Umweltvorschriften.
+1. Standorte für die Lagerung (einschließlich der Zwischenlagerung) von Elektro- und Elektronik-Altgeräten vor ihrer Behandlung (unbeschadet der Deponieverordnung):
 
-### Anlage 5 — (zu § 21 Absatz 3 Nummer 3 und Absatz 4 Nummer 3)
+a) geeignete Bereiche mit undurchlässiger Oberfläche und Auffangeinrichtungen mit gegebenenfalls Abscheidern für auslaufende Flüssigkeiten und fettlösende Reinigungsmittel und
+
+b) geeignete Bereiche mit wetterbeständiger Abdeckung.
+
+2. Standorte und Einrichtungen für die Behandlung von Elektro- und Elektronik-Altgeräten:
+
+a) Waagen zur Bestimmung des Gewichts der behandelten Altgeräte,
+
+b) geeignete Bereiche mit undurchlässiger Oberfläche und wasserundurchlässiger Abdeckung sowie Auffangeinrichtungen mit gegebenenfalls Abscheidern für auslaufende Flüssigkeiten und fettlösende Reinigungsmittel,
+
+c) geeigneter Lagerraum für demontierte Einzelteile, Bauteile sowie schadstoffhaltige Fraktionen; dabei sind schadstoffhaltige Fraktionen witterungsgeschützt zu lagern,
+
+d) geeignete Behälter für die Lagerung von Batterien und Akkumulatoren, PCB/PCT-haltigen Kondensatoren und anderen gefährlichen Abfällen wie beispielsweise radioaktive Abfälle,
+
+e) Ausrüstung für die Behandlung von Wasser im Einklang mit Gesundheits- und Umweltvorschriften.
+
+### Anlage 5 — (zu § 21 Absatz 3 Nummer 3 und Absatz 4 Nummer 3) Behandlungskonzept
+
+(Fundstelle: BGBl. I 2021, 1157)
 
 Der Betreiber einer Erstbehandlungsanlage hat ein Behandlungskonzept zu erstellen und bei der Zertifizierung nach § 21 dem Sachverständigen vorzulegen. Das Behandlungskonzept kann in Papierform oder elektronisch erstellt und geführt werden. Es hat folgende Angaben zu enthalten:
 
@@ -1040,13 +1479,33 @@ Der Betreiber einer Erstbehandlungsanlage hat ein Behandlungskonzept zu erstelle
 
 2. abfallwirtschaftliche Tätigkeit und behandelte Gerätekategorien nach § 2 Absatz 1 Satz 2
 
-3. bewirtschaftete Altgeräte a)Herkunft der Altgeräte (öffentlich-rechtlicher Entsorgungsträger, Hersteller, Vertreiber, Eigenrücknahme nach § 17a, Übernahme nach § 17b, Entsorgung für einen entsorgungspflichtigen Besitzer nach § 19)b)Verbleib der Altgeräte (Rückgabe an den öffentlich-rechtlichen Entsorgungsträger, Übergabe an eine zertifizierte Erstbehandlungsanlage, Übergabe an Behandlungs- und Verwertungsanlagen, Eigenvermarktung zur Wiederverwendung vorbereiteter Elektro- und Elektronikgeräte, Übergabe an Vertreiber von zur Wiederverwendung vorbereiteter Elektro- und Elektronikgeräte) Herkunft der Altgeräte (öffentlich-rechtlicher Entsorgungsträger, Hersteller, Vertreiber, Eigenrücknahme nach § 17a, Übernahme nach § 17b, Entsorgung für einen entsorgungspflichtigen Besitzer nach § 19) Verbleib der Altgeräte (Rückgabe an den öffentlich-rechtlichen Entsorgungsträger, Übergabe an eine zertifizierte Erstbehandlungsanlage, Übergabe an Behandlungs- und Verwertungsanlagen, Eigenvermarktung zur Wiederverwendung vorbereiteter Elektro- und Elektronikgeräte, Übergabe an Vertreiber von zur Wiederverwendung vorbereiteter Elektro- und Elektronikgeräte)
+3. bewirtschaftete Altgeräte
 
-4. technische und personelle Ausstattung des Standortes a)Prüf- und Arbeitsplätzeb)Anlagentechnikc)personelle Ausstattung Prüf- und Arbeitsplätze Anlagentechnik personelle Ausstattung
+a) Herkunft der Altgeräte (öffentlich-rechtlicher Entsorgungsträger, Hersteller, Vertreiber, Eigenrücknahme nach § 17a, Übernahme nach § 17b, Entsorgung für einen entsorgungspflichtigen Besitzer nach § 19)
 
-5. Verfahrensablauf a)Sichtprüfung, Funktionsprüfung, Sicherheitsprüfung, Datenlöschung und, wenn erforderlich, Reparaturmaßnahmenb)Maßnahmen für die Einhaltung der in der Rechtsverordnung nach § 24 Nummer 2 enthaltenen Anforderungenc)Darstellung der Arbeitsanweisungen einschließlich Kriterien zur Identifikation von Schad- und Wertstoffen für die jeweiligen Abläufe Sichtprüfung, Funktionsprüfung, Sicherheitsprüfung, Datenlöschung und, wenn erforderlich, Reparaturmaßnahmen Maßnahmen für die Einhaltung der in der Rechtsverordnung nach § 24 Nummer 2 enthaltenen Anforderungen Darstellung der Arbeitsanweisungen einschließlich Kriterien zur Identifikation von Schad- und Wertstoffen für die jeweiligen Abläufe
+b) Verbleib der Altgeräte (Rückgabe an den öffentlich-rechtlichen Entsorgungsträger, Übergabe an eine zertifizierte Erstbehandlungsanlage, Übergabe an Behandlungs- und Verwertungsanlagen, Eigenvermarktung zur Wiederverwendung vorbereiteter Elektro- und Elektronikgeräte, Übergabe an Vertreiber von zur Wiederverwendung vorbereiteter Elektro- und Elektronikgeräte)
 
-### Anlage 5a — (zu § 21 Absatz 3 Nummer 4 und Absatz 4 Satz 2)
+4. technische und personelle Ausstattung des Standortes
+
+a) Prüf- und Arbeitsplätze
+
+b) Anlagentechnik
+
+c) personelle Ausstattung
+
+5. Verfahrensablauf
+
+a) Sichtprüfung, Funktionsprüfung, Sicherheitsprüfung, Datenlöschung und, wenn erforderlich, Reparaturmaßnahmen
+
+b) Maßnahmen für die Einhaltung der in der Rechtsverordnung nach § 24 Nummer 2 enthaltenen Anforderungen
+
+c) Darstellung der Arbeitsanweisungen einschließlich Kriterien zur Identifikation von Schad- und Wertstoffen für die jeweiligen Abläufe
+
+Bei Änderungen der enthaltenen Angaben ist das Behandlungskonzept zu aktualisieren.
+
+### Anlage 5a — (zu § 21 Absatz 3 Nummer 4 und Absatz 4 Satz 2) Betriebstagebuch
+
+(Fundstelle: BGBl. I 2021, 1157)
 
 Der Betreiber einer Erstbehandlungsanlage hat ein Betriebstagebuch zu führen. Das Betriebstagebuch hat alle Informationen zu enthalten, die für den Nachweis einer ordnungsgemäßen Bewirtschaftung von Altgeräten wesentlich sind, insbesondere folgende Informationen:
 
@@ -1064,12 +1523,64 @@ Der Betreiber einer Erstbehandlungsanlage hat ein Betriebstagebuch zu führen. D
 
 7. kalenderjährlich: Jahresbilanz über zugeführte Altgeräte und verlassende Altgeräte, Bauteile, Werkstoffe und Stoffe, unterteilt nach Herkunft und vorgenommener abfallwirtschaftlicher Tätigkeit.
 
+§ 5 Absatz 2 und 3 der Entsorgungsfachbetriebeverordnung gilt entsprechend.
+
 ### Anlage 6 — (zu § 23 Absatz 1)
 
-1. In Fällen, in denen der Besitzer eines Gegenstands behauptet, gebrauchte Elektro- und Elektronikgeräte und nicht Elektro- und Elektronik-Altgeräte verbringen zu wollen oder zu verbringen, hat der Besitzer a)zur Unterscheidung zwischen gebrauchten Geräten und Altgeräten folgende Belege zum Nachweis dieser Behauptung zur Verfügung zu halten und auf Verlangen unverzüglich einer nach § 23 Absatz 2 zuständigen Behörde vorzulegen: aa)eine Kopie der Rechnung und des Vertrags über den Kauf der Elektro- und Elektronikgeräte oder die Übertragung des Eigentums daran, aus der hervorgeht, dass die Geräte für die direkte Wiederverwendung bestimmt und voll funktionsfähig sind,bb)den Beleg einer Bewertung oder Prüfung in Form einer Kopie der Aufzeichnungen (Prüfbescheinigung, Nachweis der Funktionalität) zu jedem Packstück innerhalb der Sendung zusammen mit einem Protokoll, das sämtliche Aufzeichnungen gemäß Nummer 3 enthält, undcc)eine Erklärung des Besitzers, der die Beförderung der Elektro- und Elektronikgeräte veranlasst, aus der hervorgeht, dass es sich bei keinem der Materialien oder Geräte in der Sendung um Abfall im Sinne von Artikel 3 Nummer 1 der Richtlinie 2008/98/EG des Europäischen Parlaments und des Rates vom 19. November 2008 über Abfälle und zur Aufhebung bestimmter Richtlinien (ABl. L 312 vom 22.11.2008, S. 3) handelt,undb)für angemessenen Schutz vor Beschädigung bei der Beförderung und beim Be- und Entladen zu sorgen, insbesondere durch ausreichende Verpackung und eine geeignete Stapelung der Ladung. zur Unterscheidung zwischen gebrauchten Geräten und Altgeräten folgende Belege zum Nachweis dieser Behauptung zur Verfügung zu halten und auf Verlangen unverzüglich einer nach § 23 Absatz 2 zuständigen Behörde vorzulegen: aa)eine Kopie der Rechnung und des Vertrags über den Kauf der Elektro- und Elektronikgeräte oder die Übertragung des Eigentums daran, aus der hervorgeht, dass die Geräte für die direkte Wiederverwendung bestimmt und voll funktionsfähig sind,bb)den Beleg einer Bewertung oder Prüfung in Form einer Kopie der Aufzeichnungen (Prüfbescheinigung, Nachweis der Funktionalität) zu jedem Packstück innerhalb der Sendung zusammen mit einem Protokoll, das sämtliche Aufzeichnungen gemäß Nummer 3 enthält, undcc)eine Erklärung des Besitzers, der die Beförderung der Elektro- und Elektronikgeräte veranlasst, aus der hervorgeht, dass es sich bei keinem der Materialien oder Geräte in der Sendung um Abfall im Sinne von Artikel 3 Nummer 1 der Richtlinie 2008/98/EG des Europäischen Parlaments und des Rates vom 19. November 2008 über Abfälle und zur Aufhebung bestimmter Richtlinien (ABl. L 312 vom 22.11.2008, S. 3) handelt,und eine Kopie der Rechnung und des Vertrags über den Kauf der Elektro- und Elektronikgeräte oder die Übertragung des Eigentums daran, aus der hervorgeht, dass die Geräte für die direkte Wiederverwendung bestimmt und voll funktionsfähig sind, den Beleg einer Bewertung oder Prüfung in Form einer Kopie der Aufzeichnungen (Prüfbescheinigung, Nachweis der Funktionalität) zu jedem Packstück innerhalb der Sendung zusammen mit einem Protokoll, das sämtliche Aufzeichnungen gemäß Nummer 3 enthält, und eine Erklärung des Besitzers, der die Beförderung der Elektro- und Elektronikgeräte veranlasst, aus der hervorgeht, dass es sich bei keinem der Materialien oder Geräte in der Sendung um Abfall im Sinne von Artikel 3 Nummer 1 der Richtlinie 2008/98/EG des Europäischen Parlaments und des Rates vom 19. November 2008 über Abfälle und zur Aufhebung bestimmter Richtlinien (ABl. L 312 vom 22.11.2008, S. 3) handelt, für angemessenen Schutz vor Beschädigung bei der Beförderung und beim Be- und Entladen zu sorgen, insbesondere durch ausreichende Verpackung und eine geeignete Stapelung der Ladung.
+(Fundstelle: BGBl. I 2015, 1767 - 1768)
 
-2. Nummer 1 Buchstabe a Doppelbuchstabe aa und bb sowie Nummer 3 gelten nicht, wenn durch schlüssige Unterlagen belegt wird, dass die Verbringung im Rahmen einer zwischenbetrieblichen Übergabevereinbarung erfolgt und dass a)Elektro- und Elektronikgeräte als fehlerhaft zur Instandsetzung im Rahmen der Gewährleistung oder Garantie mit der Absicht der Wiederverwendung an den Hersteller oder einen in seinem Namen handelnden Dritten zurückgesendet werden oderb)gebrauchte Elektro- und Elektronikgeräte für die gewerbliche Nutzung zur Überholung oder Reparatur im Rahmen eines gültigen Vertrags mit der Absicht der Wiederverwendung an den Hersteller oder einen in seinem Namen handelnden Dritten oder eine Einrichtung von Dritten in Staaten versendet werden, für die der OECD-Beschluss im Sinne von Artikel 2 Nummer 17 der Verordnung (EG) Nr. 1013/2006 gilt, oderc)fehlerhafte gebrauchte Elektro- und Elektronikgeräte für die gewerbliche Nutzung, beispielsweise medizinische Geräte oder Teile davon, im Rahmen eines gültigen Vertrags zur Fehler-Ursachen-Analyse an den Hersteller oder einen in seinem Namen handelnden Dritten versendet werden, sofern eine solche Analyse nur vom Hersteller oder von in seinem Namen handelnden Dritten durchgeführt werden kann. Elektro- und Elektronikgeräte als fehlerhaft zur Instandsetzung im Rahmen der Gewährleistung oder Garantie mit der Absicht der Wiederverwendung an den Hersteller oder einen in seinem Namen handelnden Dritten zurückgesendet werden oder gebrauchte Elektro- und Elektronikgeräte für die gewerbliche Nutzung zur Überholung oder Reparatur im Rahmen eines gültigen Vertrags mit der Absicht der Wiederverwendung an den Hersteller oder einen in seinem Namen handelnden Dritten oder eine Einrichtung von Dritten in Staaten versendet werden, für die der OECD-Beschluss im Sinne von Artikel 2 Nummer 17 der Verordnung (EG) Nr. 1013/2006 gilt, oder fehlerhafte gebrauchte Elektro- und Elektronikgeräte für die gewerbliche Nutzung, beispielsweise medizinische Geräte oder Teile davon, im Rahmen eines gültigen Vertrags zur Fehler-Ursachen-Analyse an den Hersteller oder einen in seinem Namen handelnden Dritten versendet werden, sofern eine solche Analyse nur vom Hersteller oder von in seinem Namen handelnden Dritten durchgeführt werden kann.
+Mindestanforderungen an die Verbringung von gebrauchten Elektro- und Elektronikgeräten, bei denen es sich möglicherweise um Altgeräte handelt
 
-3. Zum Nachweis dafür, dass es sich bei den in Nummer 1 genannten Gegenständen, die verbracht werden sollen oder verbracht werden, um gebrauchte Elektro- und Elektronikgeräte und nicht um Altgeräte handelt, hat der Besitzer, der die Beförderung veranlasst, dafür zu sorgen, dass gebrauchte Elektro- und Elektronikgeräte vor ihrer Verbringung die folgenden Stufen zur Prüfung und Aufzeichnung der Prüfungsergebnisse durchlaufen: Stufe 1: Prüfunga)Die Funktionsfähigkeit ist zu prüfen und das Vorhandensein gefährlicher Stoffe ist zu bewerten, wobei es von der Art des Elektro- bzw. Elektronikgerätes abhängt, welche Prüfungen durchgeführt werden. Die Prüfung und Bewertung ist durch eine Elektrofachkraft oder durch eine zertifizierte Erstbehandlungsanlage durchzuführen. Für die meisten gebrauchten Elektro- und Elektronikgeräte reicht es, die Funktionsfähigkeit der Hauptfunktionen zu prüfen.b)Die Ergebnisse der Bewertung und Prüfung sind aufzuzeichnen. Die Funktionsfähigkeit ist zu prüfen und das Vorhandensein gefährlicher Stoffe ist zu bewerten, wobei es von der Art des Elektro- bzw. Elektronikgerätes abhängt, welche Prüfungen durchgeführt werden. Die Prüfung und Bewertung ist durch eine Elektrofachkraft oder durch eine zertifizierte Erstbehandlungsanlage durchzuführen. Für die meisten gebrauchten Elektro- und Elektronikgeräte reicht es, die Funktionsfähigkeit der Hauptfunktionen zu prüfen. Die Ergebnisse der Bewertung und Prüfung sind aufzuzeichnen. Stufe 2:Aufzeichnung des Prüfungsergebnisses Aufzeichnung des Prüfungsergebnisses a)Die Aufzeichnung ist sicher, aber nicht dauerhaft entweder auf dem Elektro- bzw. Elektronikgerät selbst (falls ohne Verpackung) oder auf der Verpackung anzubringen, damit sie gelesen werden kann, ohne dass das Gerät ausgepackt werden muss.b)Die Aufzeichnung muss folgende Angaben enthalten: aa)Bezeichnung des Gerätes (wenn in Anlage 1 aufgeführt mit Angabe der Kategorie gemäß § 2 Absatz 1 Satz 1);bb)Identifikationsnummer des Gegenstands (Typennummer) (soweit vorhanden);cc)Herstellungsjahr (soweit bekannt);dd)Name und Anschrift des Unternehmens, das für den Nachweis der Funktionsfähigkeit zuständig ist;ee)Ergebnisse der unter Stufe 1 beschriebenen Prüfung (einschließlich des Datums der Funktionsfähigkeitsprüfung);ff)Art der durchgeführten Prüfung. Die Aufzeichnung ist sicher, aber nicht dauerhaft entweder auf dem Elektro- bzw. Elektronikgerät selbst (falls ohne Verpackung) oder auf der Verpackung anzubringen, damit sie gelesen werden kann, ohne dass das Gerät ausgepackt werden muss. Die Aufzeichnung muss folgende Angaben enthalten: aa)Bezeichnung des Gerätes (wenn in Anlage 1 aufgeführt mit Angabe der Kategorie gemäß § 2 Absatz 1 Satz 1);bb)Identifikationsnummer des Gegenstands (Typennummer) (soweit vorhanden);cc)Herstellungsjahr (soweit bekannt);dd)Name und Anschrift des Unternehmens, das für den Nachweis der Funktionsfähigkeit zuständig ist;ee)Ergebnisse der unter Stufe 1 beschriebenen Prüfung (einschließlich des Datums der Funktionsfähigkeitsprüfung);ff)Art der durchgeführten Prüfung. Bezeichnung des Gerätes (wenn in Anlage 1 aufgeführt mit Angabe der Kategorie gemäß § 2 Absatz 1 Satz 1); Identifikationsnummer des Gegenstands (Typennummer) (soweit vorhanden); Herstellungsjahr (soweit bekannt); Name und Anschrift des Unternehmens, das für den Nachweis der Funktionsfähigkeit zuständig ist; Ergebnisse der unter Stufe 1 beschriebenen Prüfung (einschließlich des Datums der Funktionsfähigkeitsprüfung); Art der durchgeführten Prüfung.
+1. In Fällen, in denen der Besitzer eines Gegenstands behauptet, gebrauchte Elektro- und Elektronikgeräte und nicht Elektro- und Elektronik-Altgeräte verbringen zu wollen oder zu verbringen, hat der Besitzer
 
-4. Zusätzlich zu den unter den Nummern 1 bis 3 verlangten Unterlagen muss der Besitzer, der die Beförderung veranlasst, dafür sorgen, dass jeder Ladung (z. B. Versandcontainer, Lastwagen) gebrauchter Elektro- und Elektronikgeräte Folgendes beigelegt wird: a)ein einschlägiges Beförderungsdokument, beispielsweise CMR-Frachtbrief;b)eine Erklärung des Besitzers, der die Beförderung veranlasst, zu seiner Verantwortung für die Verbringung. ein einschlägiges Beförderungsdokument, beispielsweise CMR-Frachtbrief; eine Erklärung des Besitzers, der die Beförderung veranlasst, zu seiner Verantwortung für die Verbringung.
+a) zur Unterscheidung zwischen gebrauchten Geräten und Altgeräten folgende Belege zum Nachweis dieser Behauptung zur Verfügung zu halten und auf Verlangen unverzüglich einer nach § 23 Absatz 2 zuständigen Behörde vorzulegen:
+
+aa) eine Kopie der Rechnung und des Vertrags über den Kauf der Elektro- und Elektronikgeräte oder die Übertragung des Eigentums daran, aus der hervorgeht, dass die Geräte für die direkte Wiederverwendung bestimmt und voll funktionsfähig sind,
+
+bb) den Beleg einer Bewertung oder Prüfung in Form einer Kopie der Aufzeichnungen (Prüfbescheinigung, Nachweis der Funktionalität) zu jedem Packstück innerhalb der Sendung zusammen mit einem Protokoll, das sämtliche Aufzeichnungen gemäß Nummer 3 enthält, und
+
+cc) eine Erklärung des Besitzers, der die Beförderung der Elektro- und Elektronikgeräte veranlasst, aus der hervorgeht, dass es sich bei keinem der Materialien oder Geräte in der Sendung um Abfall im Sinne von Artikel 3 Nummer 1 der Richtlinie 2008/98/EG des Europäischen Parlaments und des Rates vom 19. November 2008 über Abfälle und zur Aufhebung bestimmter Richtlinien (ABl. L 312 vom 22.11.2008, S. 3) handelt,
+
+und
+
+b) für angemessenen Schutz vor Beschädigung bei der Beförderung und beim Be- und Entladen zu sorgen, insbesondere durch ausreichende Verpackung und eine geeignete Stapelung der Ladung.
+
+2. Nummer 1 Buchstabe a Doppelbuchstabe aa und bb sowie Nummer 3 gelten nicht, wenn durch schlüssige Unterlagen belegt wird, dass die Verbringung im Rahmen einer zwischenbetrieblichen Übergabevereinbarung erfolgt und dass
+
+a) Elektro- und Elektronikgeräte als fehlerhaft zur Instandsetzung im Rahmen der Gewährleistung oder Garantie mit der Absicht der Wiederverwendung an den Hersteller oder einen in seinem Namen handelnden Dritten zurückgesendet werden oder
+
+b) gebrauchte Elektro- und Elektronikgeräte für die gewerbliche Nutzung zur Überholung oder Reparatur im Rahmen eines gültigen Vertrags mit der Absicht der Wiederverwendung an den Hersteller oder einen in seinem Namen handelnden Dritten oder eine Einrichtung von Dritten in Staaten versendet werden, für die der OECD-Beschluss im Sinne von Artikel 2 Nummer 17 der Verordnung (EG) Nr. 1013/2006 gilt, oder
+
+c) fehlerhafte gebrauchte Elektro- und Elektronikgeräte für die gewerbliche Nutzung, beispielsweise medizinische Geräte oder Teile davon, im Rahmen eines gültigen Vertrags zur Fehler-Ursachen-Analyse an den Hersteller oder einen in seinem Namen handelnden Dritten versendet werden, sofern eine solche Analyse nur vom Hersteller oder von in seinem Namen handelnden Dritten durchgeführt werden kann.
+
+3. Zum Nachweis dafür, dass es sich bei den in Nummer 1 genannten Gegenständen, die verbracht werden sollen oder verbracht werden, um gebrauchte Elektro- und Elektronikgeräte und nicht um Altgeräte handelt, hat der Besitzer, der die Beförderung veranlasst, dafür zu sorgen, dass gebrauchte Elektro- und Elektronikgeräte vor ihrer Verbringung die folgenden Stufen zur Prüfung und Aufzeichnung der Prüfungsergebnisse durchlaufen:
+
+Stufe 1: Prüfung
+
+a) Die Funktionsfähigkeit ist zu prüfen und das Vorhandensein gefährlicher Stoffe ist zu bewerten, wobei es von der Art des Elektro- bzw. Elektronikgerätes abhängt, welche Prüfungen durchgeführt werden. Die Prüfung und Bewertung ist durch eine Elektrofachkraft oder durch eine zertifizierte Erstbehandlungsanlage durchzuführen. Für die meisten gebrauchten Elektro- und Elektronikgeräte reicht es, die Funktionsfähigkeit der Hauptfunktionen zu prüfen.
+
+b) Die Ergebnisse der Bewertung und Prüfung sind aufzuzeichnen.
+
+Stufe 2: Aufzeichnung des Prüfungsergebnisses
+
+a) Die Aufzeichnung ist sicher, aber nicht dauerhaft entweder auf dem Elektro- bzw. Elektronikgerät selbst (falls ohne Verpackung) oder auf der Verpackung anzubringen, damit sie gelesen werden kann, ohne dass das Gerät ausgepackt werden muss.
+
+b) Die Aufzeichnung muss folgende Angaben enthalten:
+
+aa) Bezeichnung des Gerätes (wenn in Anlage 1 aufgeführt mit Angabe der Kategorie gemäß § 2 Absatz 1 Satz 1);
+
+bb) Identifikationsnummer des Gegenstands (Typennummer) (soweit vorhanden);
+
+cc) Herstellungsjahr (soweit bekannt);
+
+dd) Name und Anschrift des Unternehmens, das für den Nachweis der Funktionsfähigkeit zuständig ist;
+
+ee) Ergebnisse der unter Stufe 1 beschriebenen Prüfung (einschließlich des Datums der Funktionsfähigkeitsprüfung);
+
+ff) Art der durchgeführten Prüfung.
+
+4. Zusätzlich zu den unter den Nummern 1 bis 3 verlangten Unterlagen muss der Besitzer, der die Beförderung veranlasst, dafür sorgen, dass jeder Ladung (z. B. Versandcontainer, Lastwagen) gebrauchter Elektro- und Elektronikgeräte Folgendes beigelegt wird:
+
+a) ein einschlägiges Beförderungsdokument, beispielsweise CMR-Frachtbrief;
+
+b) eine Erklärung des Besitzers, der die Beförderung veranlasst, zu seiner Verantwortung für die Verbringung.

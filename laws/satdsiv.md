@@ -30,7 +30,17 @@ Auf Grund des § 2 Abs. 2 des Satellitendatensicherheitsgesetzes vom 23. Novembe
 
 1. die Daten an ein Bodensegment übermittelt werden sollen, das nicht von der NATO, der Europäischen Union, einem Mitgliedstaat der NATO oder der Europäischen Union, Australien, Japan, Neuseeland oder der Schweiz betrieben wird und sich auf dem Staatsgebiet eines Landes befindet, das in Anlage 1 aufgeführt ist, oder
 
-2. das dargestellte Zielgebiet nicht in Anlage 2 aufgeführt ist, die Daten in mindestens einer Raumrichtung eine geometrische Auflösung von 2,5 Metern oder weniger haben und a)das dargestellte Zielgebiet in Anlage 3 aufgeführt ist, oderb)die Person des Anfragenden nicht in Anlage 4 aufgeführt ist, der Zeitraum zwischen der Erzeugung der Daten und der Bedienung der Anfrage weniger als fünf Tage beträgt und aa)die Daten in mindestens einer Raumrichtung eine geometrische Auflösung von 1,2 Metern oder weniger haben oderbb)sich aus den Daten (neben der Radarintensität auch) Phaseninformation rekonstruieren lässtoder das dargestellte Zielgebiet in Anlage 3 aufgeführt ist, oder die Person des Anfragenden nicht in Anlage 4 aufgeführt ist, der Zeitraum zwischen der Erzeugung der Daten und der Bedienung der Anfrage weniger als fünf Tage beträgt und aa)die Daten in mindestens einer Raumrichtung eine geometrische Auflösung von 1,2 Metern oder weniger haben oderbb)sich aus den Daten (neben der Radarintensität auch) Phaseninformation rekonstruieren lässt die Daten in mindestens einer Raumrichtung eine geometrische Auflösung von 1,2 Metern oder weniger haben oder sich aus den Daten (neben der Radarintensität auch) Phaseninformation rekonstruieren lässt
+2. das dargestellte Zielgebiet nicht in Anlage 2 aufgeführt ist, die Daten in mindestens einer Raumrichtung eine geometrische Auflösung von 2,5 Metern oder weniger haben und
+
+a) das dargestellte Zielgebiet in Anlage 3 aufgeführt ist, oder
+
+b) die Person des Anfragenden nicht in Anlage 4 aufgeführt ist, der Zeitraum zwischen der Erzeugung der Daten und der Bedienung der Anfrage weniger als fünf Tage beträgt und
+
+aa) die Daten in mindestens einer Raumrichtung eine geometrische Auflösung von 1,2 Metern oder weniger haben oder
+
+bb) sich aus den Daten (neben der Radarintensität auch) Phaseninformation rekonstruieren lässt
+
+oder
 
 3. Daten im Spektralbereich von 8 bis 12 Mikrometern (thermisches Infrarot) oder mit einem super- oder hyperspektralen Sensor erzeugt werden.
 
@@ -40,7 +50,9 @@ Auf Grund des § 2 Abs. 2 des Satellitendatensicherheitsgesetzes vom 23. Novembe
 
 Die Verordnung tritt am Tag nach der Verkündung in Kraft.
 
-### Anlage 1 — (zu § 2 Absatz 2 Nummer 1)
+### Anlage 1 — (zu § 2 Absatz 2 Nummer 1) Bodenstationsnegativliste
+
+(Fundstelle: BGBl. 2023 I Nr. 278, S. 1 – 2)
 
 Staatsgebiet Republik Armenien
 
@@ -86,13 +98,17 @@ Staatsgebiet Republik Südsudan
 
 Staatsgebiet Arabische Republik Syrien
 
-### Anlage 2 — (zu § 2 Abs. 2 Nr. 2)
+### Anlage 2 — (zu § 2 Abs. 2 Nr. 2) Gebietspositivliste
+
+( Fundstelle: BGBl. I 2008, 509 )
 
 Antarktischer Kontinent und angrenzende Meere (alle Gebiete südlich von –60° geographischer Breite)
 
 Nordpolarer Teil der Arktis (alle Gebiete nördlich von 84° geographischer Breite)
 
-### Anlage 3 — (zu § 2 Absatz 2 Nummer 2 Buchstabe a)
+### Anlage 3 — (zu § 2 Absatz 2 Nummer 2 Buchstabe a) Gebietsnegativliste
+
+Fundstelle: BGBl. 2023 I Nr. 278, S. 2)
 
 Staatsgebiet Islamische Republik Afghanistan
 
@@ -146,12 +162,26 @@ Staatsgebiet Zentralafrikanische Republik
 
 Staatsgebiet Republik Zypern
 
-### Anlage 4 — (zu § 2 Abs. 2 Nr. 2 Buchstabe b)
+### Anlage 4 — (zu § 2 Abs. 2 Nr. 2 Buchstabe b) Empfängerpositivliste
+
+(Fundstelle: BGBl. I 2008, 510)
 
 1. Sicherheitsbehörden (militärische, nachrichtendienstliche, polizeiliche) der NATO, der Europäischen Union oder eines ihrer Mitgliedstaaten auf nationaler Ebene.
 
 2. Sicherheitsbehörden (militärische, nachrichtendienstliche, polizeiliche) von Australien, Japan, Neuseeland oder der Schweiz auf nationaler Ebene.
 
-3. Personen,a)die von einer Sicherheitsbehörde nach Nummer 1 oder 2 durch Erklärung gegenüber dem Datenanbieter ermächtigt sind, Daten in deren Auftrag anzufragen,b)deren Ermächtigung nach Buchstabe a vom Datenanbieter gegenüber der zuständigen Behörde angezeigt worden ist,c)die zusichern, die Datenanfrage innerhalb des Auftrags der jeweiligen Sicherheitsbehörde zu stellen und die Daten oder die aus ihnen abgeleiteten Dienstleistungen ausschließlich zur Weitergabe an die jeweilige Sicherheitsbehörde zu nutzen, undd)bei denen dem Datenanbieter keine tatsächlichen Anhaltspunkte für begangene oder bevorstehende Verstöße gegen ihre Zusicherung nach Buchstabe c vorliegen. die von einer Sicherheitsbehörde nach Nummer 1 oder 2 durch Erklärung gegenüber dem Datenanbieter ermächtigt sind, Daten in deren Auftrag anzufragen, deren Ermächtigung nach Buchstabe a vom Datenanbieter gegenüber der zuständigen Behörde angezeigt worden ist, die zusichern, die Datenanfrage innerhalb des Auftrags der jeweiligen Sicherheitsbehörde zu stellen und die Daten oder die aus ihnen abgeleiteten Dienstleistungen ausschließlich zur Weitergabe an die jeweilige Sicherheitsbehörde zu nutzen, und bei denen dem Datenanbieter keine tatsächlichen Anhaltspunkte für begangene oder bevorstehende Verstöße gegen ihre Zusicherung nach Buchstabe c vorliegen.
+3. Personen,
 
-### Anlage 5 — (zu § 2 Abs. 1 und 2)
+a) die von einer Sicherheitsbehörde nach Nummer 1 oder 2 durch Erklärung gegenüber dem Datenanbieter ermächtigt sind, Daten in deren Auftrag anzufragen,
+
+b) deren Ermächtigung nach Buchstabe a vom Datenanbieter gegenüber der zuständigen Behörde angezeigt worden ist,
+
+c) die zusichern, die Datenanfrage innerhalb des Auftrags der jeweiligen Sicherheitsbehörde zu stellen und die Daten oder die aus ihnen abgeleiteten Dienstleistungen ausschließlich zur Weitergabe an die jeweilige Sicherheitsbehörde zu nutzen, und
+
+d) bei denen dem Datenanbieter keine tatsächlichen Anhaltspunkte für begangene oder bevorstehende Verstöße gegen ihre Zusicherung nach Buchstabe c vorliegen.
+
+### Anlage 5 — (zu § 2 Abs. 1 und 2) Übersicht über den Prüfablauf
+
+( Fundstelle: BGBl. I 2008, 511 )
+
+[Abbildung: siehe amtliche Fassung]

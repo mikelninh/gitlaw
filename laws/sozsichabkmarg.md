@@ -1,6 +1,4 @@
-# Gesetz zu dem Abkommen vom 25. März 1981 zwischen der Bundesrepublik
-Deutschland und dem Königreich Marokko über Soziale Sicherheit und zu der
-Vereinbarung vom 19. April 1984 zur Durchführung dieses Abkommens
+# Gesetz zu dem Abkommen vom 25. März 1981 zwischen der Bundesrepublik Deutschland und dem Königreich Marokko über Soziale Sicherheit und zu der Vereinbarung vom 19. April 1984 zur Durchführung dieses Abkommens
 
 **Abkürzung:** SozSichAbkMARG
 **Ausfertigungsdatum:** 1986-04-10

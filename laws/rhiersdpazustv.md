@@ -1,5 +1,4 @@
-# Verordnung über die Zuständigkeit des Deutschen Patentamts für die
-Übermittlung von Rechtshilfeersuchen des Europäischen Patentamts
+# Verordnung über die Zuständigkeit des Deutschen Patentamts für die Übermittlung von Rechtshilfeersuchen des Europäischen Patentamts
 
 **Abkürzung:** RHiErsDPAZustV
 **Ausfertigungsdatum:** 1979-06-22
@@ -23,3 +22,5 @@ Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes in Verbindung
 Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister der Justiz

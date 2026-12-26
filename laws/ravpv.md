@@ -18,6 +18,8 @@ Auf Grund des § 31c der Bundesrechtsanwaltsordnung in Verbindung mit
 
 – § 6 Absatz 1 des Gesetzes über die Tätigkeit europäischer Rechtsanwälte in Deutschland, der durch Artikel 2 Nummer 3 des Gesetzes vom 21. Dezember 2015 (BGBl. I S. 2517) geändert worden ist,
 
+verordnet das Bundesministerium der Justiz und für Verbraucherschutz:
+
 ### Inhaltsübersicht
 
 ## Teil 1: Elektronische Verzeichnisse der Rechtsanwaltskammern
@@ -59,6 +61,8 @@ Auf Grund des § 31c der Bundesrechtsanwaltsordnung in Verbindung mit
 (8) Die Eintragung einer Vertretung muss den Zeitraum erkennen lassen, für den diese bestellt ist.
 
 (9) Im Fall der Befreiung von der Kanzleipflicht sind auch der Zeitpunkt des Beginns der Befreiung und bestehende Auflagen einzutragen.
+
+> (+++ § 2 Abs. 1 bis 4 Satz 1 u. 2: Zur Anwendung vgl. § 17 Abs. 2 +++) (+++ § 2 Abs. 5: Zur Anwendung vgl. § 17 Abs. 2 +++)
 
 ### § 3 — Eintragungen in das Verzeichnis
 
@@ -209,6 +213,8 @@ Die Einsichtnahme in das Gesamtverzeichnis erfolgt über eine Suchfunktion. § 7
 (1) Die Bundesrechtsanwaltskammer gewährleistet, dass die von den Rechtsanwaltskammern vorzunehmenden Eingaben in das Gesamtverzeichnis allein durch die jeweils zuständige Rechtsanwaltskammer erfolgen. Von der Bundesrechtsanwaltskammer vorzunehmende Eintragungen dürfen nur durch diese erfolgen. Die Bundesrechtsanwaltskammer gewährleistet zudem, dass Sprachkenntnisse und Tätigkeitsschwerpunkte nur von der eingetragenen Person eingetragen, berichtigt und gelöscht werden können.
 
 (2) Die Rechtsanwaltskammern gewährleisten, dass hinsichtlich der von ihnen vorgenommenen Eingaben in das Gesamtverzeichnis nachträglich überprüft und festgestellt werden kann, wer diese vorgenommen hat. Gleiches gilt für die Bundesrechtsanwaltskammer hinsichtlich der von ihr in das Gesamtverzeichnis eingetragenen Angaben.
+
+(3) Die Bundesrechtsanwaltskammer stellt durch geeignete organisatorische und dem aktuellen Stand entsprechende technische Maßnahmen sicher, dass die in das Gesamtverzeichnis aufgenommenen Angaben ständig einsehbar sind. Sie hat durch solche Maßnahmen zudem Vorkehrungen zu treffen, dass sie von auftretenden Fehlfunktionen des von ihr zu führenden Verzeichnisses unverzüglich Kenntnis erlangt. Schwerwiegende Fehlfunktionen hat sie unverzüglich, andere Fehlfunktionen hat sie zeitnah zu beheben.
 
 ## Teil 3: Europäisches Rechtsanwaltsverzeichnis
 

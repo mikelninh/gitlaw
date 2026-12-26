@@ -80,3 +80,5 @@ Alle Zuständigkeitsübertragungen schließen deren europäische und internation
 Die Einzelheiten des Übergangs werden zwischen den beteiligten Mitgliedern der Bundesregierung geregelt und dem Chef des Bundeskanzleramtes mitgeteilt.
 
 ### Schlussformel
+
+Der Bundeskanzler

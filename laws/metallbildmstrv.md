@@ -1,6 +1,4 @@
-# Verordnung über das Meisterprüfungsberufsbild und über die
-Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im
-Metallbildner-Handwerk
+# Verordnung über das Meisterprüfungsberufsbild und über die Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im Metallbildner-Handwerk
 
 **Abkürzung:** MetallbildMstrV
 **Ausfertigungsdatum:** 2001-09-17
@@ -80,6 +78,8 @@ Die Meisterprüfung im Metallbildner-Handwerk umfasst folgende selbständige Pr�
 
 3. es ist als Goldschlagarbeit ein Produkt aus Blattgold anzufertigen. Das Gold ist, unter Berücksichtigung kreativer Gestaltungsaspekte, zu legieren; die Goldschlagarbeit umfasst außerdem Gießen, Schmieden, Walzen, Einlegen, Schlagen, Auslegen und Reißen sowie das Beurteilen des Produkts.
 
+Die Aufgabe nach den Nummern 1 und 2 umfasst zusätzlich einen Entwurf, eine Werkstattzeichnung mit dazugehörigen Plänen, eine Kalkulation, einen Arbeitsplan und eine Dokumentation. Die Aufgabe nach Nummer 3 umfasst zusätzlich Entwurfs-, Planungs-, Berechnungs- und Kalkulationsunterlagen sowie einen Arbeitsplan und eine Dokumentation.
+
 (3) Die im Meisterprüfungsprojekt nach Absatz 2 Nr. 1 und 2 erbrachten Prüfungsleistungen des Entwurfs, der Werkstattzeichnung mit den dazugehörigen Plänen, der Kalkulation und des Arbeitsplans werden mit 30 vom Hundert, das angefertigte Produkt mit 60 vom Hundert und die Dokumentation mit 10 vom Hundert gewichtet. Die im Meisterprüfungsprojekt nach Absatz 2 Nr. 3 erbrachten Prüfungsleistungen der Entwurfs-, Planungs-, Berechnungs- und Kalkulationsunterlagen sowie des Arbeitsplans werden mit 30 vom Hundert, das angefertigte Produkt mit 60 vom Hundert und die Dokumentation mit 10 vom Hundert gewichtet.
 
 ### § 5 — Fachgespräch
@@ -106,11 +106,53 @@ Auf der Grundlage der Prüfungsleistungen im Meisterprüfungsprojekt wird ein Fa
 
 (3) In jedem der Prüfungsfächer ist mindestens eine Aufgabe zu bearbeiten, die fallorientiert sein muss:
 
-1. Technik und Gestaltung: Der Prüfling soll nachweisen, dass er in der Lage ist, gestalterische und fertigungstechnische Aufgaben und Probleme unter Beachtung wirtschaftlicher und ökologischer Aspekte in einem Metallbildnerbetrieb zu bearbeiten. Er soll fachliche Sachverhalte beurteilen und beschreiben. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:a)Informationen für den Fertigungsprozess beurteilen, Werkstoffe, Werkzeuge und Maschinen den entsprechenden Fertigungsverfahren zuordnen,b)Probleme der Füge- und Montageverfahren, insbesondere Löten und Schweißen, beschreiben, Lösungen erarbeiten, bewerten und korrigieren,c)Verfahren zur Oberflächenbehandlung und Oberflächengestaltung für die Fertigung und Gestaltung beschreiben und bewerten,d)die Bedeutung der Stilkunde, der Heraldik und der Kunstgeschichte sowie der historischen und zeitgemäßen Formensprache für die Restaurierung und Rekonstruktion von Bauteilen und Erzeugnissen auch unter Beachtung des Denkmalschutzes beschreiben,e)Freihandzeichnen, Schriftgestaltung und Modellherstellung beherrschen; Informationen für den Fertigungsprozess beurteilen, Werkstoffe, Werkzeuge und Maschinen den entsprechenden Fertigungsverfahren zuordnen, Probleme der Füge- und Montageverfahren, insbesondere Löten und Schweißen, beschreiben, Lösungen erarbeiten, bewerten und korrigieren, Verfahren zur Oberflächenbehandlung und Oberflächengestaltung für die Fertigung und Gestaltung beschreiben und bewerten, die Bedeutung der Stilkunde, der Heraldik und der Kunstgeschichte sowie der historischen und zeitgemäßen Formensprache für die Restaurierung und Rekonstruktion von Bauteilen und Erzeugnissen auch unter Beachtung des Denkmalschutzes beschreiben, Freihandzeichnen, Schriftgestaltung und Modellherstellung beherrschen;
+1. Technik und Gestaltung:
 
-2. Auftragsabwicklung: Der Prüfling soll nachweisen, dass er in der Lage ist, bei der Auftragsabwicklung die ablaufbezogenen Maßnahmen, die für den technischen und wirtschaftlichen Erfolg eines Metallbildnerbetriebs notwendig sind, kundenorientiert einzuleiten und abzuschließen. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:a)Auftragsabwicklungsprozesse planen,b)unter Berücksichtigung der Fertigungstechnik, der Montage sowie des Einsatzes von Material, Geräten und Personal Methoden und Verfahren der Arbeitsplanung und -organisation bewerten, dabei qualitätssichernde Aspekte darstellen sowie die Vor- und Nachkalkulation durchführen,c)technische Arbeitspläne, insbesondere Skizzen, Zeichnungen und Abwicklungen erarbeiten, bewerten und korrigieren, auch unter Anwendung von elektronischen Datenverarbeitungssystemen,d)Daten erfassen und bewerten sowie Prüfungsergebnisse dokumentieren; Auftragsabwicklungsprozesse planen, unter Berücksichtigung der Fertigungstechnik, der Montage sowie des Einsatzes von Material, Geräten und Personal Methoden und Verfahren der Arbeitsplanung und -organisation bewerten, dabei qualitätssichernde Aspekte darstellen sowie die Vor- und Nachkalkulation durchführen, technische Arbeitspläne, insbesondere Skizzen, Zeichnungen und Abwicklungen erarbeiten, bewerten und korrigieren, auch unter Anwendung von elektronischen Datenverarbeitungssystemen, Daten erfassen und bewerten sowie Prüfungsergebnisse dokumentieren;
+Der Prüfling soll nachweisen, dass er in der Lage ist, gestalterische und fertigungstechnische Aufgaben und Probleme unter Beachtung wirtschaftlicher und ökologischer Aspekte in einem Metallbildnerbetrieb zu bearbeiten. Er soll fachliche Sachverhalte beurteilen und beschreiben. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:
 
-3. Betriebsführung und Betriebsorganisation: Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation in einem Metallbildnerbetrieb wahrzunehmen. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:a)Arbeitspositionen zu Angebotspaketen zusammenfassen und Preise kalkulieren,b)Stundenverrechnungssätze anhand einer vorgegebenen Kostenstruktur berechnen,c)betriebliches Qualitätsmanagement planen und darstellen,d)Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden beschreiben,e)Informations- und Kommunikationssysteme in Bezug auf ihre betrieblichen Einsatzmöglichkeiten beschreiben und beurteilen,f)berufsbezogene Gesetze, Normen, Regeln und Vorschriften anwenden,g)die Haftung bei der Herstellung, der Instandhaltung, der Restaurierung und bei Dienstleistungen beurteilen,h)Erfordernisse der Arbeitssicherheit, des Gesundheitsschutzes und des Umweltschutzes darstellen; Gefahren beurteilen und Maßnahmen zur Gefahrenabwehr festlegen,i)Betriebs- und Lagerausstattung sowie Logistik planen und darstellen. Arbeitspositionen zu Angebotspaketen zusammenfassen und Preise kalkulieren, Stundenverrechnungssätze anhand einer vorgegebenen Kostenstruktur berechnen, betriebliches Qualitätsmanagement planen und darstellen, Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden beschreiben, Informations- und Kommunikationssysteme in Bezug auf ihre betrieblichen Einsatzmöglichkeiten beschreiben und beurteilen, berufsbezogene Gesetze, Normen, Regeln und Vorschriften anwenden, die Haftung bei der Herstellung, der Instandhaltung, der Restaurierung und bei Dienstleistungen beurteilen, Erfordernisse der Arbeitssicherheit, des Gesundheitsschutzes und des Umweltschutzes darstellen; Gefahren beurteilen und Maßnahmen zur Gefahrenabwehr festlegen, Betriebs- und Lagerausstattung sowie Logistik planen und darstellen.
+a) Informationen für den Fertigungsprozess beurteilen, Werkstoffe, Werkzeuge und Maschinen den entsprechenden Fertigungsverfahren zuordnen,
+
+b) Probleme der Füge- und Montageverfahren, insbesondere Löten und Schweißen, beschreiben, Lösungen erarbeiten, bewerten und korrigieren,
+
+c) Verfahren zur Oberflächenbehandlung und Oberflächengestaltung für die Fertigung und Gestaltung beschreiben und bewerten,
+
+d) die Bedeutung der Stilkunde, der Heraldik und der Kunstgeschichte sowie der historischen und zeitgemäßen Formensprache für die Restaurierung und Rekonstruktion von Bauteilen und Erzeugnissen auch unter Beachtung des Denkmalschutzes beschreiben,
+
+e) Freihandzeichnen, Schriftgestaltung und Modellherstellung beherrschen;
+
+2. Auftragsabwicklung:
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, bei der Auftragsabwicklung die ablaufbezogenen Maßnahmen, die für den technischen und wirtschaftlichen Erfolg eines Metallbildnerbetriebs notwendig sind, kundenorientiert einzuleiten und abzuschließen. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:
+
+a) Auftragsabwicklungsprozesse planen,
+
+b) unter Berücksichtigung der Fertigungstechnik, der Montage sowie des Einsatzes von Material, Geräten und Personal Methoden und Verfahren der Arbeitsplanung und -organisation bewerten, dabei qualitätssichernde Aspekte darstellen sowie die Vor- und Nachkalkulation durchführen,
+
+c) technische Arbeitspläne, insbesondere Skizzen, Zeichnungen und Abwicklungen erarbeiten, bewerten und korrigieren, auch unter Anwendung von elektronischen Datenverarbeitungssystemen,
+
+d) Daten erfassen und bewerten sowie Prüfungsergebnisse dokumentieren;
+
+3. Betriebsführung und Betriebsorganisation:
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation in einem Metallbildnerbetrieb wahrzunehmen. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:
+
+a) Arbeitspositionen zu Angebotspaketen zusammenfassen und Preise kalkulieren,
+
+b) Stundenverrechnungssätze anhand einer vorgegebenen Kostenstruktur berechnen,
+
+c) betriebliches Qualitätsmanagement planen und darstellen,
+
+d) Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden beschreiben,
+
+e) Informations- und Kommunikationssysteme in Bezug auf ihre betrieblichen Einsatzmöglichkeiten beschreiben und beurteilen,
+
+f) berufsbezogene Gesetze, Normen, Regeln und Vorschriften anwenden,
+
+g) die Haftung bei der Herstellung, der Instandhaltung, der Restaurierung und bei Dienstleistungen beurteilen,
+
+h) Erfordernisse der Arbeitssicherheit, des Gesundheitsschutzes und des Umweltschutzes darstellen; Gefahren beurteilen und Maßnahmen zur Gefahrenabwehr festlegen,
+
+i) Betriebs- und Lagerausstattung sowie Logistik planen und darstellen.
 
 (4) Die Prüfung im Teil II ist schriftlich durchzuführen. Sie soll insgesamt nicht länger als acht Stunden dauern. Eine Prüfungsdauer von sechs Stunden täglich darf nicht überschritten werden.
 

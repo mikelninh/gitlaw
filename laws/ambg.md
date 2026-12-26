@@ -3,6 +3,7 @@
 **Abkürzung:** AMbG
 **Ausfertigungsdatum:** 1996-07-19
 **Stand:** Zuletzt geändert durch Art. 4 Abs. 115 G v. 18.7.2016 I 1666
+**Hinweis:** Mittelbare Änderung durch Art. 2 G v. 18.7.2016 I 1666 ist berücksichtigt
 
 ---
 
@@ -47,6 +48,8 @@ Die Magnetschwebebahnunternehmen sind verpflichtet, ihren Betrieb sicher zu füh
 2. der Antragsteller als Unternehmer finanziell leistungsfähig ist,
 
 3. der Antragsteller als Unternehmer oder die für die Führung der Geschäfte bestellten Personen die erforderliche Fachkunde haben
+
+und damit die Gewähr für eine sichere Betriebsführung bieten.
 
 (3) Antragsteller kann jede natürliche Person sein, die Angehörige eines Mitgliedstaates der Europäischen Gemeinschaften ist. Das gleiche gilt für Gesellschaften, juristische Personen und Gebietskörperschaften, die nach den Rechtsvorschriften eines Mitgliedstaates der Europäischen Gemeinschaften gegründet wurden und ihren satzungsmäßigen Sitz, ihre Hauptverwaltung oder ihre Hauptniederlassung innerhalb der Europäischen Gemeinschaften haben.
 
@@ -138,7 +141,11 @@ Das Bundesministerium für Verkehr und digitale Infrastruktur kann im Einvernehm
 
 2. als im Unternehmen Verantwortlicher entgegen § 8 Abs. 2 Satz 1 Tarife nicht oder nicht in der dort vorgeschriebenen Weise aufstellt oder entgegen § 8 Abs. 2 Satz 2 Tarife gegenüber jedermann nicht in gleicher Weise anwendet,
 
-3. als im Unternehmen Verantwortlicher oder im Geschäftsbetrieb tätige Person einer Magnetschwebebahn entgegen § 9a)eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt, b)Unterlagen nicht oder nicht rechtzeitig aushändigt, eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt, Unterlagen nicht oder nicht rechtzeitig aushändigt,
+3. als im Unternehmen Verantwortlicher oder im Geschäftsbetrieb tätige Person einer Magnetschwebebahn entgegen § 9
+
+a) eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt,
+
+b) Unterlagen nicht oder nicht rechtzeitig aushändigt,
 
 4. einer Rechtsverordnung nach § 10 Abs. 1 Nr. 2, Abs. 2 oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
 

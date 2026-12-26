@@ -82,6 +82,28 @@ Die Zeiten des Erholungsurlaubs bestimmt
 
 ### § 9 — Bewertung der Leistungen im Studium und in den Prüfungen
 
+(1) Die Leistungen der Studierenden im Studium und in den Prüfungen werden wie folgt bewertet:
+
+|  | Prozentualer Anteil der erreichten Punktzahl an der erreichbaren Punktzahl | Rangpunkte/ Rangpunktzahl | Note | Notendefinition |
+| --- | --- | --- | --- | --- |
+|  | 1 | 2 | 3 | 4 |
+| 1 | 100,00 bis 93,70 | 15 | sehr gut (1) | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 2 | 93,69 bis 87,50 | 14 |  |  |
+| 3 | 87,49 bis 83,40 | 13 | gut (2) | eine Leistung, die den Anforderungen voll entspricht |
+| 4 | 83,39 bis 79,20 | 12 |  |  |
+| 5 | 79,19 bis 75,00 | 11 |  |  |
+| 6 | 74,99 bis 70,90 | 10 | befriedigend (3) | eine Leistung, die im Allgemeinen den Anforderungen entspricht |
+| 7 | 70,89 bis 66,70 | 9 |  |  |
+| 8 | 66,69 bis 62,50 | 8 |  |  |
+| 9 | 62,49 bis 58,40 | 7 | ausreichend (4) | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 10 | 58,39 bis 54,20 | 6 |  |  |
+| 11 | 54,19 bis 50,00 | 5 |  |  |
+| 12 | 49,99 bis 41,70 | 4 | mangelhaft (5) | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden können |
+| 13 | 41,69 bis 33,40 | 3 |  |  |
+| 14 | 33,39 bis 25,00 | 2 |  |  |
+| 15 | 24,99 bis 12,50 | 1 | ungenügend (6) | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden können |
+| 16 | 12,49 bis 0,00 | 0 |  |  |
+
 (2) Für die Bewertung schriftlicher Leistungen werden den für die Leistung maßgeblichen Anforderungen Punkte zugeordnet. Dabei sind der Schwierigkeitsgrad der Anforderungen und die erforderliche Bearbeitungszeit zu berücksichtigen. Die erreichbare Punktzahl bei schriftlichen Leistungen beträgt in der Regel 100 Punkte.
 
 (3) Bei der Bewertung werden neben der fachlichen Leistung die Gliederung und Klarheit der Darstellung sowie das Ausdrucksvermögen berücksichtigt.
@@ -135,6 +157,8 @@ Die Zeiten des Erholungsurlaubs bestimmt
 1. einer Beamtin oder einem Beamten des gehobenen oder des höheren Dienstes der Hochschule oder einer Ausbildungsbehörde und
 
 2. einer oder zwei weiteren Beamtinnen oder Beamten des gehobenen oder höheren Dienstes der Hochschule oder einer Praxisbehörde.
+
+Mitglieder der Auswahlkommission können auch vergleichbare Angehörige des öffentlichen Dienstes sein. Mindestens ein Mitglied der Auswahlkommission soll haupt- oder nebenamtliche Lehrkraft der Hochschule sein. Die Sitzungsleitung wird von der Kommission bestimmt. § 36 Absatz 3 der Bundeslaufbahnverordnung bleibt unberührt.
 
 (2a) (weggefallen)
 
@@ -252,11 +276,25 @@ Das Auswahlverfahren besteht aus einem schriftlichen und einem mündlichen Teil.
 
 (2a) (weggefallen)
 
+(3) Das Studium gliedert sich in fünf Studienabschnitte. Die Studienabschnitte verteilen sich wie folgt auf die Semester:
+
+|  | Semester | Studienabschnitt |
+| --- | --- | --- |
+|  | 1 | 2 |
+| 1 | 1. Semester | Grundstudium |
+| 2 | 2. Semester | Grundstudium |
+| 3 | 3. Semester | Berufspraktische Studienzeit I |
+| 4 | 4. Semester | Hauptstudium I |
+| 5 | 5. Semester | Berufspraktische Studienzeit II |
+| 6 | 6. Semester | Hauptstudium II |
+
 (4) Die Hochschule kann festlegen, dass
 
 1. die Studienabschnitte – abweichend von Absatz 3 – anders gegliedert werden und
 
 2. Lehrveranstaltungen der Studienabschnitte oder Teile der Lehrveranstaltungen in ein anderes Semester verschoben werden.
+
+Möglich ist die Verschiebung von Lehrveranstaltungen der Fachstudien oder Teile dieser Lehrveranstaltungen auch in ein Semester einer berufspraktischen Studienzeit.
 
 (5) Für einzelne oder alle Lehrveranstaltungen können digitale Lehrformate genutzt werden.
 
@@ -330,9 +368,21 @@ Im Hauptstudium I sind Module aus folgenden Fachgebieten zu absolvieren:
 
 Im Hauptstudium II sind Module aus folgenden Fachgebieten zu absolvieren:
 
-1. in der Vertiefungsrichtung „Digital Administration“ a)IT-gestütztes Verwaltungsmanagement und IT-Recht,b)praktische Informatik,c)angewandte Informatik und IT-gestütztes Verwaltungsmanagement und IT-Recht, praktische Informatik, angewandte Informatik und
+1. in der Vertiefungsrichtung „Digital Administration“
 
-2. in der Vertiefungsrichtung „Cyber Security“ a)rechtliche Grundlagen der Informationssicherheit,b)technische Informatik,c)praktische Informatik. rechtliche Grundlagen der Informationssicherheit, technische Informatik, praktische Informatik.
+a) IT-gestütztes Verwaltungsmanagement und IT-Recht,
+
+b) praktische Informatik,
+
+c) angewandte Informatik und
+
+2. in der Vertiefungsrichtung „Cyber Security“
+
+a) rechtliche Grundlagen der Informationssicherheit,
+
+b) technische Informatik,
+
+c) praktische Informatik.
 
 ### § 29 — Qualitätsmanagement
 
@@ -467,6 +517,34 @@ Für die Organisation und Durchführung der Laufbahnprüfung ist das Prüfungsam
 1. sie oder er 60 Prozent der erreichbaren Punkte erreicht hat oder
 
 2. die von ihr oder ihm erreichte Punktzahl die durchschnittliche Leistung aller Klausurteilnehmerinnen und Klausurteilnehmer um nicht mehr als 22 Prozent unterschreitet.
+
+(5) Überschreitet die erreichte Punktzahl die Mindestpunktzahl, werden die Rangpunkte wie folgt vergeben:
+
+|  | Überschreiten um … Prozent der Differenz zwischen erreichbarer Punktzahl und Mindestpunktzahl | Rangpunkte |
+| --- | --- | --- |
+|  | 1 | 2 |
+| 1 | 87,50 | 15 |
+| 2 | 75,00 | 14 |
+| 3 | 66,67 | 13 |
+| 4 | 58,33 | 12 |
+| 5 | 50,00 | 11 |
+| 6 | 41,67 | 10 |
+| 7 | 33,33 | 9 |
+| 8 | 25,00 | 8 |
+| 9 | 16,67 | 7 |
+| 10 | 8,33 | 6 |
+| 11 | 0 | 5 |
+
+Unterschreitet die erreichte Punktzahl die Mindestpunktzahl, werden die Rangpunkte wie folgt vergeben:
+
+|  | Unterschreiten der Mindestpunktzahl bis … Prozent | Rangpunkte |
+| --- | --- | --- |
+|  | 1 | 2 |
+| 1 | 16,67 | 4 |
+| 2 | 33,33 | 3 |
+| 3 | 50,00 | 2 |
+| 4 | 75,00 | 1 |
+| 5 | 100,00 | 0 |
 
 (6) Besteht eine Klausur sowohl aus Multiple-Choice-Aufgaben als auch aus anderen Aufgaben, werden die Lösungen der Multiple-Choice-Aufgaben entsprechend den Absätzen 2 bis 5 bewertet und die übrigen Lösungen nach § 9. Aus beiden Aufgabenteilen wird entsprechend ihrer Gewichtung die Rangpunktzahl der Klausur berechnet, und zwar auf zwei Nachkommastellen ohne Rundung.
 
@@ -624,6 +702,8 @@ Die formalen Anforderungen an die schriftliche Ausarbeitung legt das Prüfungsam
 
 3. mindestens eine Person ist hauptamtliche Lehrkraft der Hochschule.
 
+Prüfende können auch Angestellte sein.
+
 (2) Die Bewertung soll innerhalb von sechs Wochen abgeschlossen werden.
 
 ### § 64 — Betreuung und Freistellung bei der schriftlichen Ausarbeitung
@@ -649,6 +729,8 @@ Die formalen Anforderungen an die schriftliche Ausarbeitung legt das Prüfungsam
 1. die Diplomarbeit selbständig und ohne fremde Mitwirkung verfasst hat und
 
 2. nur die angegebenen Quellen und Hilfsmittel benutzt hat.
+
+Sofern die schriftliche Ausarbeitung elektronisch übermittelt wird, kann die Versicherung auch elektronisch abgegeben werden.
 
 (4) Wird die schriftliche Ausarbeitung nach dem Abgabetermin abgegeben, so gilt sie als mit null Rangpunkten bewertet.
 
@@ -786,6 +868,8 @@ Wer die Laufbahnprüfung nicht bestanden hat, erhält vom Prüfungsamt
 
 2. eine Bescheinigung über die erbrachten Studienleistungen.
 
+Aus der Bescheinigung müssen das Ergebnis der Zwischenprüfung, die absolvierten Module und deren Bewertung hervorgehen.
+
 ## Unterabschnitt 6: Weitere Prüfungsvorschriften
 
 ### § 77 — Verhinderung
@@ -848,7 +932,13 @@ Wer die Laufbahnprüfung nicht bestanden hat, erhält vom Prüfungsamt
 
 1. Studienleistungen und Prüfungsleistungen aus anderen Studiengängen staatlicher Hochschulen oder staatlich anerkannter Hochschulen sowie
 
-2. Prüfungsleistungen, die erfolgreich abgelegt worden sind a)an einer öffentlichen Bildungseinrichtung,b)an einer staatlich anerkannten Bildungseinrichtung oderc)vor einem staatlichen Prüfungsausschuss. an einer öffentlichen Bildungseinrichtung, an einer staatlich anerkannten Bildungseinrichtung oder vor einem staatlichen Prüfungsausschuss.
+2. Prüfungsleistungen, die erfolgreich abgelegt worden sind
+
+a) an einer öffentlichen Bildungseinrichtung,
+
+b) an einer staatlich anerkannten Bildungseinrichtung oder
+
+c) vor einem staatlichen Prüfungsausschuss.
 
 (2) Mit dem Antrag auf Anerkennung von Studien- oder Prüfungsleistungen hat die oder der Studierende die für die Anerkennung erforderlichen Unterlagen vorzulegen.
 

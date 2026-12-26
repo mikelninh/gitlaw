@@ -1,5 +1,4 @@
-# Gesetz zum Wiener Abkommen vom 12. Juni 1973 über den Schutz
-typographischer Schriftzeichen und ihre internationale Hinterlegung
+# Gesetz zum Wiener Abkommen vom 12. Juni 1973 über den Schutz typographischer Schriftzeichen und ihre internationale Hinterlegung
 
 **Abkürzung:** SchrZAbkG
 **Ausfertigungsdatum:** 1981-07-06

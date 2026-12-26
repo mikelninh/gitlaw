@@ -20,13 +20,15 @@
 
 ### Art 3
 
-(1) Die Bundesregierung wird ermächtigt, Rechtsverordnungen zu erlassen über 1. 3.
+(1) Die Bundesregierung wird ermächtigt, Rechtsverordnungen zu erlassen über 1.
 
-2.
+2. die Abgrenzung der Steuerpflicht sowie den Umfang der Ausnahmen von der Besteuerung und der Steuerermäßigungen, soweit dies zur Wahrung der Gleichmäßigkeit der Besteuerung und zur Beseitigung von Unbilligkeiten in Härtefällen, insbesondere in verkehrsfernen Gebieten, erforderlich ist,
 
-4.
+3.
 
-5.
+4. die Zuständigkeit, ... sowie den Steuersatz bei Einrechnung der Steuer in den Beförderungspreis,
+
+5. das Besteuerungsverfahren, insbesondere die von den Steuerpflichtigen zu erfüllenden Pflichten und die Beistandspflicht Dritter.
 
 (2) Kraftfahrzeuge, die nach ihrer Bauart und Einrichtung zur Beförderung von mehr als sieben Personen (einschließlich Kraftfahrzeugführer) geeignet und bestimmt sind, dürfen jedoch nicht als Personenkraftwagen behandelt werden.
 
@@ -48,16 +50,25 @@
 
 (2)
 
-(3) Die Mittel für Betriebsbeihilfen werden für jedes Rechnungsjahr in den Bundeshaushaltsplan eingestellt. Die Bemessungsgrundlage für die Haushaltsmittel ist der Verbrauch der begünstigten Verbrauchergruppen an Gasöl für die begünstigten Zwecke im vorangegangenen Kalenderjahr. Dabei werden für je 100 Kilogramm des Verbrauchs 
-	 angesetzt.
+(3) Die Mittel für Betriebsbeihilfen werden für jedes Rechnungsjahr in den Bundeshaushaltsplan eingestellt. Die Bemessungsgrundlage für die Haushaltsmittel ist der Verbrauch der begünstigten Verbrauchergruppen an Gasöl für die begünstigten Zwecke im vorangegangenen Kalenderjahr. Dabei werden für je 100 Kilogramm des Verbrauchs
 
-(4) Die Bundesregierung bestimmt durch Rechtsverordnung das Nähere über Dabei können die Festsetzung der Betriebsbeihilfen und das weitere Verfahren auch Selbstverwaltungsorganen, z. B. Berufsgenossenschaften, übertragen werden.
+| - | bis zum 30. Juni 1981 | 49,65 Deutsche Mark, |
+| --- | --- | --- |
+| - | bis zum 30. Juni 1982 | 33,10 Deutsche Mark, |
+|  | und |  |
+| - | bis zum 30. Juni 1983 | 16,55 Deutsche Mark |
 
-1.
+angesetzt.
 
-2.
+(4) Die Bundesregierung bestimmt durch Rechtsverordnung das Nähere über
 
-3.
+1. die Abgrenzung der Betriebe im Sinne des Absatzes 1,
+
+2. die Verteilung der Mittel und die Berechnung der Beihilfen sowie
+
+3. das Verfahren.
+
+Dabei können die Festsetzung der Betriebsbeihilfen und das weitere Verfahren auch Selbstverwaltungsorganen, z. B. Berufsgenossenschaften, übertragen werden.
 
 (5)
 
@@ -83,9 +94,9 @@ Das Bundesministerium der Finanzen wird ermächtigt, für Schuldverpflichtungen,
 
 (1) Die Gesellschaft ist durch den Vertrag nach Artikel 1 zu verpflichten,
 
-1.
+1. die ihr nach Artikel 2 zur Verfügung stehenden Mittel nur zur Finanzierung des Baues von Bundesautobahnen, zur Verzinsung und zur Tilgung der von ihr zum Zwecke der in Artikel 1 genannten Finanzierungen eingegangenen Verpflichtungen sowie zur Deckung ihrer hiermit zusammenhängenden Verwaltungskosten und
 
-2.
+2. die auf der Grundlage der Artikel 1 bis 3 aufgenommenen Darlehen zur Finanzierung des Baues von Bundesautobahnen zu verwenden.
 
 (2) Die Gesellschaft stellt die Mittel für den Bau der Bundesautobahnen den nach Artikel 90 des Grundgesetzes für die Baudurchführung zuständigen Stellen als Zuschuß zur Verfügung.
 
@@ -101,8 +112,7 @@ Das Bundesministerium der Finanzen wird ermächtigt, für Schuldverpflichtungen,
 
 (2)
 
-## Abschnitt V: Finanzierung der Erneuerung von
-Anlagen der Deutschen Bundesbahn
+## Abschnitt V: Finanzierung der Erneuerung von Anlagen der Deutschen Bundesbahn
 
 ### Art 1 — Gesellschaft für Bundesbahnfinanzierungen
 
@@ -124,9 +134,9 @@ Das Bundesministerium der Finanzen wird ermächtigt, für Schuldverpflichtungen,
 
 (1) Die Gesellschaft ist durch den Vertrag nach Artikel 1 zu verpflichten,
 
-1.
+1. die ihr nach Artikel 2 zur Verfügung stehenden Mittel nur zur Finanzierung von Verkehrsanlagen und rollendem Material der Deutschen Bundesbahn, zur Verzinsung und zur Tilgung der von ihr zum Zwecke der in Artikel 1 genannten Finanzierungen eingegangenen Verpflichtungen sowie zur Deckung ihrer hiermit zusammenhängenden Verwaltungskosten zu verwenden;
 
-2.
+2. die auf der Grundlage der Artikel 1 bis 3 aufgenommenen Darlehen der Deutschen Bundesbahn darlehnsweise für die Verbesserung von Verkehrsanlagen sowie zur Beschaffung von rollendem Material zur Verfügung zu stellen.
 
 (2) Die Deutsche Bundesbahn hat die ihr gewährten Darlehen der Gesellschaft angemessen zu verzinsen. Die Zinsbeträge fließen den Finanzierungsbeiträgen nach Artikel 2 zu.
 

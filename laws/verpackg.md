@@ -3,6 +3,7 @@
 **Abkürzung:** VerpackG
 **Ausfertigungsdatum:** 2017-07-05
 **Stand:** Zuletzt geändert durch Art. 6 G v. 25.10.2023 I Nr. 294
+**Status:** Seit 2026-08-12 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

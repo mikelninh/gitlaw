@@ -38,6 +38,8 @@ Auf Grund des § 46 Abs. 2 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 
 3. eine mindestens sechsjährige Berufspraxis im Bereich Isolierung
 
+nachweist.
+
 (2) Abweichend von Absatz 1 kann zur Industriemeisterprüfung auch zugelassen werden, wer durch Vorlage von Zeugnissen oder auf andere Weise glaubhaft macht, daß er Kenntnisse, Fertigkeiten und Erfahrungen erworben hat, die die Zulassung zur Prüfung rechtfertigen.
 
 ### § 3 — Gliederung und Inhalt der Prüfung
@@ -66,27 +68,88 @@ Auf Grund des § 46 Abs. 2 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 
 (2) Im Prüfungsfach "Grundlagen für kostenbewußtes Handeln" soll die zu prüfende Person nachweisen, daß sie wirtschaftliche Grundkenntnisse besitzt sowie wirtschaftliche Zusammenhänge erkennen und beurteilen kann. Darüber hinaus soll sie insbesondere nachweisen, daß sie Organisationsprobleme des Betriebes auch in ihrer Bedeutung als Kostenfaktoren beurteilen und notwendige Organisationstechniken anhand von Beispielen aus der Praxis anwenden kann. In diesem Rahmen können geprüft werden:
 
-1. aus der Volkswirtschaftslehre:a)Produktionsformen,b)Wirtschaftssysteme,c)nationale und internationale Unternehmens- und Organisationsformen und ihre Zusammenschlüsse,d)nationale und internationale Organisationen und Verbände der Wirtschaft; Produktionsformen, Wirtschaftssysteme, nationale und internationale Unternehmens- und Organisationsformen und ihre Zusammenschlüsse, nationale und internationale Organisationen und Verbände der Wirtschaft;
+1. aus der Volkswirtschaftslehre:
 
-2. aus der Betriebswirtschaftslehre:a)Betriebsorganisation:aa)Aufbauorganisation,bb)Arbeitsplanung,cc)Arbeitssteuerung,dd)Arbeitskontrolle,b)Organisations- und Informationstechniken,c)Kostenrechnung. Betriebsorganisation:aa)Aufbauorganisation,bb)Arbeitsplanung,cc)Arbeitssteuerung,dd)Arbeitskontrolle, Aufbauorganisation, Arbeitsplanung, Arbeitssteuerung, Arbeitskontrolle, Organisations- und Informationstechniken, Kostenrechnung.
+a) Produktionsformen,
+
+b) Wirtschaftssysteme,
+
+c) nationale und internationale Unternehmens- und Organisationsformen und ihre Zusammenschlüsse,
+
+d) nationale und internationale Organisationen und Verbände der Wirtschaft;
+
+2. aus der Betriebswirtschaftslehre:
+
+a) Betriebsorganisation:
+
+aa) Aufbauorganisation,
+
+bb) Arbeitsplanung,
+
+cc) Arbeitssteuerung,
+
+dd) Arbeitskontrolle,
+
+b) Organisations- und Informationstechniken,
+
+c) Kostenrechnung.
 
 (3) Im Prüfungsfach "Grundlagen für rechtsbewußtes Handeln" soll die zu prüfende Person rechtliche Grundkenntnisse nachweisen. Sie soll insbesondere anhand von betriebsbezogenen und praxisnahen Fällen nachweisen, daß sie die Bedeutung der Rechtsvorschriften für ihren Funktionsbereich erkennen und beurteilen kann. In diesem Rahmen können geprüft werden:
 
-1. aus dem Grundgesetz:a)Grundrechte,b)Gesetzgebung,c)Rechtsprechung; Grundrechte, Gesetzgebung, Rechtsprechung;
+1. aus dem Grundgesetz:
 
-2. aus dem Arbeits- und Sozialrecht:a)Arbeitsvertragsrecht,b)Arbeitsschutzrecht einschließlich Arbeitssicherheitsrecht,c)Betriebsverfassungsrecht, Mitbestimmungsrecht,d)Tarifvertragsrecht,e)Sozialversicherungsrecht; Arbeitsvertragsrecht, Arbeitsschutzrecht einschließlich Arbeitssicherheitsrecht, Betriebsverfassungsrecht, Mitbestimmungsrecht, Tarifvertragsrecht, Sozialversicherungsrecht;
+a) Grundrechte,
+
+b) Gesetzgebung,
+
+c) Rechtsprechung;
+
+2. aus dem Arbeits- und Sozialrecht:
+
+a) Arbeitsvertragsrecht,
+
+b) Arbeitsschutzrecht einschließlich Arbeitssicherheitsrecht,
+
+c) Betriebsverfassungsrecht, Mitbestimmungsrecht,
+
+d) Tarifvertragsrecht,
+
+e) Sozialversicherungsrecht;
 
 3. Umweltschutzrecht.
 
 (4) Im Prüfungsfach "Grundlagen für die Zusammenarbeit im Betrieb" soll die zu prüfende Person nachweisen, daß sie über soziologische Grundkenntnisse verfügt und soziologische Zusammenhänge im Betrieb erkennen und beurteilen kann. In diesem Rahmen können geprüft werden:
 
-1. Grundlagen des Sozialverhaltens der Menschen:a)Entwicklungsprozeß des einzelnen,b)Gruppenverhalten; Entwicklungsprozeß des einzelnen, Gruppenverhalten;
+1. Grundlagen des Sozialverhaltens der Menschen:
 
-2. Einflüsse des Betriebes auf das Sozialverhalten:a)Arbeitsorganisation und soziale Maßnahmen,b)Arbeitsplatz- und Betriebsgestaltung,c)Führungsgrundsätze; Arbeitsorganisation und soziale Maßnahmen, Arbeitsplatz- und Betriebsgestaltung, Führungsgrundsätze;
+a) Entwicklungsprozeß des einzelnen,
 
-3. Einflüsse des Industriemeisters auf die Zusammenarbeit im Betrieb:a)Rolle des Industriemeisters,b)Kooperation und Kommunikation,c)Führungstechniken und Führungsverhalten. Rolle des Industriemeisters, Kooperation und Kommunikation, Führungstechniken und Führungsverhalten.
+b) Gruppenverhalten;
+
+2. Einflüsse des Betriebes auf das Sozialverhalten:
+
+a) Arbeitsorganisation und soziale Maßnahmen,
+
+b) Arbeitsplatz- und Betriebsgestaltung,
+
+c) Führungsgrundsätze;
+
+3. Einflüsse des Industriemeisters auf die Zusammenarbeit im Betrieb:
+
+a) Rolle des Industriemeisters,
+
+b) Kooperation und Kommunikation,
+
+c) Führungstechniken und Führungsverhalten.
 
 (5) Die Prüfung in den in Absatz 1 genannten Prüfungsfächern ist schriftlich und in dem in Absatz 1 Nr. 3 genannten Prüfungsfach auch mündlich durchzuführen.
+
+(6) Die schriftliche Prüfung soll nicht länger als sechs Stunden dauern; sie besteht je Prüfungsfach aus einer unter Aufsicht anzufertigenden Arbeit. Die Mindestzeiten betragen im Prüfungsfach:
+
+| 1. | Grundlagen für kostenbewußtes Handeln: | 2 Stunden, |
+| --- | --- | --- |
+| 2. | Grundlagen für rechtsbewußtes Handeln: | 1 Stunde, |
+| 3. | Grundlagen für die Zusammenarbeit im Betrieb: | 2 Stunden. |
 
 (7) In der mündlichen Prüfung in dem in Absatz 1 Nr. 3 genannten Prüfungsfach soll die zu prüfende Person nachweisen, daß sie in der Lage ist, bestimmte berufstypische Situationen zu erkennen, ihre Ursachen zu klären und sachgerechte Lösungsvorschläge zu machen. Es ist von einer praxisbezogenen, betrieblichen Situationsaufgabe auszugehen. Die Prüfung soll für die zu prüfende Person nicht länger als 30 Minuten dauern.
 
@@ -110,9 +173,25 @@ Auf Grund des § 46 Abs. 2 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 
 (2) Im Prüfungsfach "Mathematische und naturwissenschaftliche Grundlagen" soll die zu prüfende Person nachweisen, daß sie grundlegende mathematische und naturwissenschaftliche Kenntnisse zur Lösung praxisrelevanter Aufgabenstellungen anwenden kann. Dies schließt ein, daß sie elementare Gesetzmäßigkeiten der Physik und der allgemeinen Chemie, die für den Bereich der Isoliertechnik von Bedeutung sind, kennt. Außerdem soll sie deutlich machen, daß sie die mit ihrer Tätigkeit zusammenhängenden Berechnungen unter Nutzung der entsprechenden Gleichungen ausführen kann. In diesem Rahmen können geprüft werden:
 
-1. Grundkenntnisse über:a)Zusammenhänge von Strom, Spannung und elektrischem Widerstand,b)physikalische Gesetzmäßigkeiten, insbesondere der Wärmeübertragung, Schallerzeugung und Schallübertragung, der Grundlagen des vorbeugenden baulichen Brandschutzes und der Wasserdampfdiffusion,c)Korrosion, insbesondere ihre Einflüsse auf die Materialien und ihre Verhütung,d)Eigenschaften und Verhalten von Materialen im Zusammenhang mit Temperatur, Schall, Feuchtigkeit und Brand; Eigenschaften und Verhalten fester, flüssiger und gasförmiger Stoffe; Schutzmaßnahmen; Zusammenhänge von Strom, Spannung und elektrischem Widerstand, physikalische Gesetzmäßigkeiten, insbesondere der Wärmeübertragung, Schallerzeugung und Schallübertragung, der Grundlagen des vorbeugenden baulichen Brandschutzes und der Wasserdampfdiffusion, Korrosion, insbesondere ihre Einflüsse auf die Materialien und ihre Verhütung, Eigenschaften und Verhalten von Materialen im Zusammenhang mit Temperatur, Schall, Feuchtigkeit und Brand; Eigenschaften und Verhalten fester, flüssiger und gasförmiger Stoffe; Schutzmaßnahmen;
+1. Grundkenntnisse über:
 
-2. Berechnen von:a)Längen, Flächen, Rauminhalten sowie Kräften und Momenten auch unter Anwendung der Winkelfunktionen,b)Wärmemengen und Maßänderungen durch Temperatureinfluß,c)Wärmeströmen durch Dämmschichten im Beharrungszustand,d)Wärmeströmen für einschlägige Wärmedämmung mit Hilfe von Diagrammen und Zahlentafeln; Längen, Flächen, Rauminhalten sowie Kräften und Momenten auch unter Anwendung der Winkelfunktionen, Wärmemengen und Maßänderungen durch Temperatureinfluß, Wärmeströmen durch Dämmschichten im Beharrungszustand, Wärmeströmen für einschlägige Wärmedämmung mit Hilfe von Diagrammen und Zahlentafeln;
+a) Zusammenhänge von Strom, Spannung und elektrischem Widerstand,
+
+b) physikalische Gesetzmäßigkeiten, insbesondere der Wärmeübertragung, Schallerzeugung und Schallübertragung, der Grundlagen des vorbeugenden baulichen Brandschutzes und der Wasserdampfdiffusion,
+
+c) Korrosion, insbesondere ihre Einflüsse auf die Materialien und ihre Verhütung,
+
+d) Eigenschaften und Verhalten von Materialen im Zusammenhang mit Temperatur, Schall, Feuchtigkeit und Brand; Eigenschaften und Verhalten fester, flüssiger und gasförmiger Stoffe; Schutzmaßnahmen;
+
+2. Berechnen von:
+
+a) Längen, Flächen, Rauminhalten sowie Kräften und Momenten auch unter Anwendung der Winkelfunktionen,
+
+b) Wärmemengen und Maßänderungen durch Temperatureinfluß,
+
+c) Wärmeströmen durch Dämmschichten im Beharrungszustand,
+
+d) Wärmeströmen für einschlägige Wärmedämmung mit Hilfe von Diagrammen und Zahlentafeln;
 
 3. Grundkenntnisse aus der Statistik.
 
@@ -142,15 +221,45 @@ Auf Grund des § 46 Abs. 2 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 
 (5) Im Prüfungsfach "Organisation der Baustelle, Arbeitssicherheit und Umweltschutz" soll die zu prüfende Person nachweisen, daß sie Aufbau, Funktionsprinzip und Einsatzmöglichkeiten der technischen Einrichtungen, der Betriebsstätte und der Anwendungsstelle im Hinblick auf einen rationellen Fertigungs- und Montageablauf beherrscht. Sie soll in der Lage sein, die einschlägigen Apparate, Geräte, Maschinen und Anlagen sowie Gerüstkonstruktionen für die Anbringung der Dämmstoffe auszuwählen und die Wartung sowie Instandhaltung sicherzustellen. Dabei sind die betrieblichen Aufgaben so zu koordinieren, daß ein möglichst reibungsloser Betriebsablauf sichergestellt wird und auftretende Probleme einer Lösung zugeführt werden, die wirtschaftlichen, sozialen, arbeitssicherheits- und umweltorientierten Erfordernissen Rechnung trägt. In diesem Rahmen können geprüft werden:
 
-1. Energieversorgung in der Betriebsstätte und der Anwendungsstelle, Arbeitssicherheit, Umweltschutz:a)Energiearten, Energieversorgungsanlagen und deren Einsatz, energiesparende und umweltschützende Maßnahmen,b)Schutzvorrichtungen und Schutzmaßnahmen, spezifische Rechtsvorschriften,c)Verhalten bei Störungen und Unfällen, Erste Hilfe und Maßnahmen zur Unfallverhütung; Energiearten, Energieversorgungsanlagen und deren Einsatz, energiesparende und umweltschützende Maßnahmen, Schutzvorrichtungen und Schutzmaßnahmen, spezifische Rechtsvorschriften, Verhalten bei Störungen und Unfällen, Erste Hilfe und Maßnahmen zur Unfallverhütung;
+1. Energieversorgung in der Betriebsstätte und der Anwendungsstelle, Arbeitssicherheit, Umweltschutz:
 
-2. Apparate, Geräte, Maschinen und Anlagen, Arbeitssicherheit und Umweltschutz:a)Funktion, Einsatz, Sicherstellung der Betriebsbereitschaft, insbesondere von Kranen, Aufzügen, Staplern, Bearbeitungsmaschinen und Verkehrsträgern im innerbetrieblichen und außerbetrieblichen Transport,b)Schutzvorrichtungen und Schutzausrüstungen,c)Umweltschutz durch Maßnahmen zur Verhinderung von Emissionen, Lärm und anderen Schadensereignissen,d)umweltgerechte Entsorgung und Wiedergewinnungskreisläufe sowie sonstige Maßnahmen zum Schutze der Umwelt; Funktion, Einsatz, Sicherstellung der Betriebsbereitschaft, insbesondere von Kranen, Aufzügen, Staplern, Bearbeitungsmaschinen und Verkehrsträgern im innerbetrieblichen und außerbetrieblichen Transport, Schutzvorrichtungen und Schutzausrüstungen, Umweltschutz durch Maßnahmen zur Verhinderung von Emissionen, Lärm und anderen Schadensereignissen, umweltgerechte Entsorgung und Wiedergewinnungskreisläufe sowie sonstige Maßnahmen zum Schutze der Umwelt;
+a) Energiearten, Energieversorgungsanlagen und deren Einsatz, energiesparende und umweltschützende Maßnahmen,
 
-3. Dämmverfahren einschließlich Kostenkalkulation, Personaleinsatz und Qualitätssicherung:a)Wärmedämm- und Kältedämmverfahren, Brandschutzmöglichkeiten und Schalldämmverfahren, Isolierung gegen Feuchtigkeit,b)Kalkulationsverfahren insbesondere Divisionskalkulation, Äquivalenzziffernrechnung und Zuschlagsrechnung zur Vor-, Zwischen- und Nachkalkulation sowie Kalkulationsfaktoren, insbesondere Sach-, Personalkosten und Investitionen, Erstellen von Leistungsbeschreibungen,c)Personaleinsatz unter Berücksichtigung von Qualifikationen und Arbeitsplatzanforderungen, Konfliktbegrenzung, Gesetze und Bestimmungen bei der Personalgewinnung,d)Qualitätssicherung und -kontrolle, insbesondere Möglichkeiten und Verfahren, Prüf- und Kontrollmethoden sowie Fehlerbeseitigung und Abnahme unter Einhaltung von Normen, Vorschriften und Bestimmungen. Wärmedämm- und Kältedämmverfahren, Brandschutzmöglichkeiten und Schalldämmverfahren, Isolierung gegen Feuchtigkeit, Kalkulationsverfahren insbesondere Divisionskalkulation, Äquivalenzziffernrechnung und Zuschlagsrechnung zur Vor-, Zwischen- und Nachkalkulation sowie Kalkulationsfaktoren, insbesondere Sach-, Personalkosten und Investitionen, Erstellen von Leistungsbeschreibungen, Personaleinsatz unter Berücksichtigung von Qualifikationen und Arbeitsplatzanforderungen, Konfliktbegrenzung, Gesetze und Bestimmungen bei der Personalgewinnung, Qualitätssicherung und -kontrolle, insbesondere Möglichkeiten und Verfahren, Prüf- und Kontrollmethoden sowie Fehlerbeseitigung und Abnahme unter Einhaltung von Normen, Vorschriften und Bestimmungen.
+b) Schutzvorrichtungen und Schutzmaßnahmen, spezifische Rechtsvorschriften,
+
+c) Verhalten bei Störungen und Unfällen, Erste Hilfe und Maßnahmen zur Unfallverhütung;
+
+2. Apparate, Geräte, Maschinen und Anlagen, Arbeitssicherheit und Umweltschutz:
+
+a) Funktion, Einsatz, Sicherstellung der Betriebsbereitschaft, insbesondere von Kranen, Aufzügen, Staplern, Bearbeitungsmaschinen und Verkehrsträgern im innerbetrieblichen und außerbetrieblichen Transport,
+
+b) Schutzvorrichtungen und Schutzausrüstungen,
+
+c) Umweltschutz durch Maßnahmen zur Verhinderung von Emissionen, Lärm und anderen Schadensereignissen,
+
+d) umweltgerechte Entsorgung und Wiedergewinnungskreisläufe sowie sonstige Maßnahmen zum Schutze der Umwelt;
+
+3. Dämmverfahren einschließlich Kostenkalkulation, Personaleinsatz und Qualitätssicherung:
+
+a) Wärmedämm- und Kältedämmverfahren, Brandschutzmöglichkeiten und Schalldämmverfahren, Isolierung gegen Feuchtigkeit,
+
+b) Kalkulationsverfahren insbesondere Divisionskalkulation, Äquivalenzziffernrechnung und Zuschlagsrechnung zur Vor-, Zwischen- und Nachkalkulation sowie Kalkulationsfaktoren, insbesondere Sach-, Personalkosten und Investitionen, Erstellen von Leistungsbeschreibungen,
+
+c) Personaleinsatz unter Berücksichtigung von Qualifikationen und Arbeitsplatzanforderungen, Konfliktbegrenzung, Gesetze und Bestimmungen bei der Personalgewinnung,
+
+d) Qualitätssicherung und -kontrolle, insbesondere Möglichkeiten und Verfahren, Prüf- und Kontrollmethoden sowie Fehlerbeseitigung und Abnahme unter Einhaltung von Normen, Vorschriften und Bestimmungen.
 
 (6) Im Prüfungsfach "Fachrichtungsspezifische Situationsaufgabe" soll die zu prüfende Person nachweisen, daß sie bei einer praxisbezogenen betrieblichen Situationsaufgabe Lösungen unter Beachtung der in den Absätzen 2 bis 5 aufgeführten Prüfungsinhalte darstellen und begründen kann. Insbesondere soll sie in der Lage sein, berufstypische Situationen zu erkennen, ihre Ursachen zu klären und sachgerechte Lösungsvorschläge zu machen und zu begründen. In der Situationsaufgabe soll die Verantwortung des Industriemeisters für die technischen, organisatorischen und sozialen Belange, die Kosten- und Zeitplanung sowie die Arbeitssicherheits- und Umweltschutzbestimmungen und -grundsätze besonders zum Ausdruck kommen.
 
 (7) Die Prüfung in den in Absatz 1 Nr. 1 bis 4 genannten Prüfungsfächern ist schriftlich und in dem in Absatz 1 Nr. 5 genannten Prüfungsfach nur mündlich durchzuführen.
+
+(8) Die schriftliche Prüfung besteht je Prüfungsfach aus einer unter Aufsicht anzufertigenden Arbeit und soll nicht länger als zwölf Stunden betragen; die Mindestzeiten betragen im Prüfungsfach:
+
+| 1. | Mathematische und naturwissenschaftliche Grundlagen: | 2 Stunden, |
+| --- | --- | --- |
+| 2. | Technische Kommunikation und Information: | 2 Stunden, |
+| 3. | Verarbeitung der Dämm- und Hilfsstoffe: | 1,5 Stunden, |
+| 4. | Organisation der Baustelle, Arbeitssicherheit und Umweltschutz: | 4 Stunden. |
 
 (9) Die mündliche Prüfung in dem in Absatz 1 Nr. 5 genannten Prüfungsfach soll für die zu prüfende Person nicht länger als 30 Minuten dauern.
 
@@ -176,6 +285,8 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 2. die mündliche Prüfung mit zwei Dritteln.
 
+Das Ergebnis ist die Bewertung für das Prüfungsfach „Grundlagen für die Zusammenarbeit im Betrieb“.
+
 (4) Aus den einzelnen Bewertungen der Prüfungsleistungen im Prüfungsfach „Grundlagen für kostenbewusstes Handeln“ und im Prüfungsfach „Grundlagen für rechtsbewusstes Handeln“ sowie der zusammengefassten Bewertung im Prüfungsfach „Grundlagen für die Zusammenarbeit im Betrieb“ wird als Bewertung für den fachrichtungsübergreifenden Prüfungsteil das arithmetische Mittel berechnet.
 
 (5) Im fachrichtungsspezifischen Teil sind als Prüfungsleistungen zu bewerten:
@@ -183,6 +294,8 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 1. die schriftlichen Prüfungen nach § 5 Absatz 2 bis 5 und
 
 2. die mündliche Prüfung nach § 5 Absatz 6.
+
+Aus den einzelnen Bewertungen wird als zusammengefasste Bewertung für den fachrichtungsspezifischen Prüfungsteil das arithmetische Mittel berechnet.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
@@ -200,6 +313,8 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 5. im Prüfungsfach „Organisation der Baustelle, Arbeitssicherheit und Umweltschutz“.
 
+Die Prüfung ist nur bestanden, wenn in den verbleibenden Prüfungsleistungen nach Satz 1 Nummer 1 und 3 jeweils mindestens 30 Punkte erreicht wurden.
+
 (2) Ist die Prüfung bestanden, werden die folgenden Bewertungen jeweils kaufmännisch auf eine ganze Zahl gerundet:
 
 1. die Bewertung für den fachrichtungsübergreifenden Prüfungsteil,
@@ -215,6 +330,8 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 1. die Bewertung für den fachrichtungsübergreifenden Prüfungsteil mit 25 Prozent,
 
 2. die zusammengefasste Bewertung für den fachrichtungsspezifischen Prüfungsteil mit 75 Prozent.
+
+Die Gesamtpunktzahl ist kaufmännisch auf eine ganze Zahl zu runden. Der gerundeten Gesamtpunktzahl wird nach Anlage 1 eine Note als Dezimalzahl und die Note in Worten zugeordnet. Die zugeordnete Note ist die Gesamtnote.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
@@ -252,11 +369,71 @@ Diese Verordnung tritt am 1. September 1993 in Kraft.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 1 — (zu den §§ 7 und 8)
+### Anlage 1 — (zu den §§ 7 und 8) Bewertungsmaßstab und -schlüssel
+
+(Fundstelle: BGBl. I 2019, 2187 - 2188)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 2 — (zu § 9)
+### Anlage 2 — (zu § 9) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2019, 2189)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -270,11 +447,29 @@ Diese Verordnung tritt am 1. September 1993 in Kraft.
 
 6. Datum der Ausstellung des Zeugnisses samt Unterschrift der zuständigen Stelle.
 
+Teil B – Zeugnis mit Prüfungsergebnissen:
+
 Alle Angaben des Teils A sowie zusätzlich:
 
-1. zum fachrichtungsübergreifenden Prüfungsteil a)Benennung dieses Prüfungsteils und Bewertung mit Note sowieb)Benennung der drei Prüfungsbereiche und Bewertung mit Noten, Benennung dieses Prüfungsteils und Bewertung mit Note sowie Benennung der drei Prüfungsbereiche und Bewertung mit Noten,
+1. zum fachrichtungsübergreifenden Prüfungsteil
 
-2. zum fachrichtungsspezifischen Prüfungsteil a)Benennung dieses Prüfungsteils und Bewertung mit Note,b)Benennung der schriftlichen Prüfung nach § 5 Absatz 2 und Bewertung mit Note,c)Benennung der schriftlichen Prüfung nach § 5 Absatz 3 und Bewertung mit Note,d)Benennung der schriftlichen Prüfung nach § 5 Absatz 4 und Bewertung mit Note,e)Benennung der schriftlichen Prüfung nach § 5 Absatz 5 und Bewertung mit Note sowief)Benennung der mündlichen Prüfung nach § 5 Absatz 6 und Bewertung mit Note, Benennung dieses Prüfungsteils und Bewertung mit Note, Benennung der schriftlichen Prüfung nach § 5 Absatz 2 und Bewertung mit Note, Benennung der schriftlichen Prüfung nach § 5 Absatz 3 und Bewertung mit Note, Benennung der schriftlichen Prüfung nach § 5 Absatz 4 und Bewertung mit Note, Benennung der schriftlichen Prüfung nach § 5 Absatz 5 und Bewertung mit Note sowie Benennung der mündlichen Prüfung nach § 5 Absatz 6 und Bewertung mit Note,
+a) Benennung dieses Prüfungsteils und Bewertung mit Note sowie
+
+b) Benennung der drei Prüfungsbereiche und Bewertung mit Noten,
+
+2. zum fachrichtungsspezifischen Prüfungsteil
+
+a) Benennung dieses Prüfungsteils und Bewertung mit Note,
+
+b) Benennung der schriftlichen Prüfung nach § 5 Absatz 2 und Bewertung mit Note,
+
+c) Benennung der schriftlichen Prüfung nach § 5 Absatz 3 und Bewertung mit Note,
+
+d) Benennung der schriftlichen Prüfung nach § 5 Absatz 4 und Bewertung mit Note,
+
+e) Benennung der schriftlichen Prüfung nach § 5 Absatz 5 und Bewertung mit Note sowie
+
+f) Benennung der mündlichen Prüfung nach § 5 Absatz 6 und Bewertung mit Note,
 
 3. die errechnete Gesamtpunktzahl für die gesamte Prüfung,
 

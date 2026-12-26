@@ -2,7 +2,7 @@
 
 **Abkürzung:** BMASErnAnO 2025
 **Ausfertigungsdatum:** 2025-01-06
-**Stand:** Ersetzt AnO 2030-11-48-19 v. 2.1.2023 I Nr. 12 (BMASErnAnO 2023)
+**Hinweis:** Ersetzt AnO 2030-11-48-19 v. 2.1.2023 I Nr. 12 (BMASErnAnO 2023)
 
 ---
 
@@ -24,6 +24,8 @@ Das Bundesministerium für Arbeit und Soziales erlässt
 
 – nach § 37 Absatz 3 des Künstlersozialversicherungsgesetzes vom 27. Juli 1981 (BGBl. I S. 705), der zuletzt durch Artikel 5a Nummer 2 des Gesetzes vom 22. März 2024 (BGBl. 2024 I Nr. 101) geändert worden ist,
 
+die folgende Anordnung:
+
 ### § 1 — Unmittelbare Bundesverwaltung
 
 Es wird übertragen
@@ -32,6 +34,8 @@ Es wird übertragen
 
 2. der Präsidentin oder dem Präsidenten des Bundesamtes für Soziale Sicherung
 
+jeweils für ihren oder seinen Geschäftsbereich die Befugnis zur Ernennung und Entlassung der Bundesbeamtinnen und Bundesbeamten der Besoldungsgruppen bis A 15.
+
 ### § 2 — Bundesgerichte
 
 Es wird übertragen
@@ -39,6 +43,8 @@ Es wird übertragen
 1. der Präsidentin oder dem Präsidenten des Bundesarbeitsgerichts,
 
 2. der Präsidentin oder dem Präsidenten des Bundessozialgerichts
+
+jeweils für ihren oder seinen Geschäftsbereich die Befugnis zur Ernennung und Entlassung der Bundesbeamtinnen und Bundesbeamten der Besoldungsgruppen bis A 15.
 
 ### § 3 — Mittelbare Bundesverwaltung
 

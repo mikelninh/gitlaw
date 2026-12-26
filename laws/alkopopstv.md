@@ -18,8 +18,7 @@ Auf Grund des § 4 Satz 3 des Alkopopsteuergesetzes vom 23. Juli 2004 (BGBl. I S
 
 (3) Für die Berechnung der Mindereinnahmen bei der Alkoholsteuer, die sich durch die Einführung der Alkopopsteuer ergeben, ist von einer jährlichen Verbrauchsmenge von Alkopops vor Einführung der Alkopopsteuer von 45 000 Hektoliter reinen Alkohols auszugehen (bisherige Verbrauchsmenge). Die Mindereinnahmen bei der Alkoholsteuer werden aus der Differenz zwischen der Alkoholsteuer für die bisherige Verbrauchsmenge und der Alkoholsteuer für die im abgelaufenen Haushaltsjahr versteuerte Alkoholmenge von Alkopops ermittelt. Dabei ist der im abgelaufenen Haushaltsjahr geltende Alkoholsteuersatz nach § 2 Absatz 1 des Alkoholsteuergesetzes zugrunde zu legen.
 
-### § 2 — Verrechnung der Differenz zwischen Soll- und Ist-Netto-Mehraufkommen
-sowie zwischen Soll- und Ist-Ausgaben für Suchtpräventionsmaßnahmen
+### § 2 — Verrechnung der Differenz zwischen Soll- und Ist-Netto-Mehraufkommen sowie zwischen Soll- und Ist-Ausgaben für Suchtpräventionsmaßnahmen
 
 (1) Bei der Aufstellung des Haushaltsplans wird der Sollansatz für das Netto-Mehraufkommen der Alkopopsteuer entsprechend dem Berechnungsverfahren nach § 1 auf der Grundlage der voraussichtlichen Verbrauchsmenge von Alkopops und unter Berücksichtigung von Absatz 2 veranschlagt.
 

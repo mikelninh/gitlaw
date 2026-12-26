@@ -9,6 +9,8 @@
 
 In dem Wunsche, den Behindertensport als ein wichtiges Mittel zur Rehabilitation behinderter Menschen hervorzuheben, stifte ich auf Grund des § 3 Abs. 1 des Gesetzes über Titel, Orden und Ehrenzeichen in der im Bundesgesetzblatt Teil III, Gliederungsnummer 1132-1, veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 33 des Gesetzes vom 2. März 1974 (BGBl. I S. 469), die
 
+Silbermedaille für den Behindertensport.
+
 ### Art I
 
 Die Silbermedaille für den Behindertensport ist ein Ehrenzeichen. Sie wird an Behinderte verliehen, die durch besondere sportliche Leistungen in hervorragender Weise die Fähigkeit bewiesen haben, ihre Behinderung zu meistern und dadurch anderen ein Beispiel zu geben.
@@ -31,4 +33,10 @@ Die Ausführungsbestimmungen erläßt der Bundesminister des Innern.
 
 ### Schlußformel
 
+Der Bundespräsident Der Bundeskanzler Der Bundesminister des Innern
+
 ### Anlage
+
+(Fundstelle: BGBl. I 1978, 589)
+
+[Abbildung: siehe amtliche Fassung]

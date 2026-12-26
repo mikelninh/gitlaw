@@ -2,7 +2,7 @@
 
 **Abkürzung:** HGBEG
 **Ausfertigungsdatum:** 1897-05-10
-**Stand:** Zuletzt geändert durch Art. 2 G v. 23.10.2024 I Nr. 323
+**Stand:** Zuletzt geändert durch Art. 8 G v. 22.10.2026 I Nr. 321
 
 ---
 
@@ -43,6 +43,8 @@ Auf Bergwerksgesellschaften, die nach den Vorschriften der Landesgesetze nicht d
 3. abweichend von § 525 des Handelsgesetzbuchs, die Verpflichtungen des Verfrachters aus den nach diesem Artikel anzuwendenden Vorschriften durch Rechtsgeschäft nicht im Voraus ausgeschlossen oder beschränkt werden können;
 
 4. abweichend von § 609 des Handelsgesetzbuchs, die Verjährung von Schadensersatzansprüchen wegen Verlust oder Beschädigung von Gut nicht erleichtert werden kann.
+
+Das Recht der Parteien, eine Rechtswahl zu treffen, bleibt unberührt.
 
 (2) Ist ein Konnossement in Deutschland ausgestellt, so ist Absatz 1 Satz 1 nur anzuwenden, wenn sich das Konnossement auf die Beförderung von Gütern von oder nach einem Hafen in einem anderen Vertragsstaat der Haager Regeln bezieht.
 
@@ -100,8 +102,7 @@ Unberührt bleiben die landesgesetzlichen Vorschriften über den Vertrag zwische
 
 (2) (gegenstandslos)
 
-## Zweiter Abschnitt: Übergangsvorschriften zum
-Bilanzrichtlinien-Gesetz
+## Zweiter Abschnitt: Übergangsvorschriften zum Bilanzrichtlinien-Gesetz
 
 ### Art 23
 
@@ -135,6 +136,8 @@ Bilanzrichtlinien-Gesetz
 
 2. von Unternehmen, die am 31. Dezember 1989 als gemeinnützige Wohnungsunternehmen oder als Organe der staatlichen Wohnungspolitik anerkannt waren und die nicht eingetragene Genossenschaften sind,
 
+ist § 319 Abs. 1 des Handelsgesetzbuchs mit der Maßgabe anzuwenden, daß diese Gesellschaften oder Unternehmen sich auch von dem Prüfungsverband prüfen lassen dürfen, dem sie als Mitglied angehören, sofern mehr als die Hälfte der geschäftsführenden Mitglieder des Vorstands dieses Prüfungsverbands Wirtschaftsprüfer sind und dem Prüfungsverband vor dem 29. Mai 2009 das Prüfungsrecht verliehen worden ist. Hat der Prüfungsverband nur zwei Vorstandsmitglieder, so muß einer von ihnen Wirtschaftsprüfer sein. § 319 Absatz 1 Satz 3 des Handelsgesetzbuchs gilt mit der Maßgabe, dass der Prüfungsverband über einen Auszug hinsichtlich seiner Eintragung nach § 40a der Wirtschaftsprüferordnung verfügen muss. § 319 Absatz 2 und 3 des Handelsgesetzbuchs ist auf die gesetzlichen Vertreter des Prüfungsverbandes und auf alle vom Prüfungsverband beschäftigten Personen, die das Ergebnis der Prüfung beeinflussen können, entsprechend anzuwenden; § 319 Abs. 3 Satz 1 Nr. 2 ist auf Mitglieder des Aufsichtsorgans des Prüfungsverbandes nicht anzuwenden, wenn sichergestellt ist, dass der Abschlussprüfer die Prüfung unabhängig von den Weisungen durch das Aufsichtsorgan durchführen kann.
+
 (2) Bei der Prüfung des Jahresabschlusses der in Absatz 1 bezeichneten Gesellschaften oder Unternehmen durch einen Prüfungsverband darf der gesetzlich vorgeschriebene Bestätigungsvermerk nur von Wirtschaftsprüfern unterzeichnet werden. Die im Prüfungsverband tätigen Wirtschaftsprüfer haben ihre Prüfungstätigkeit unabhängig, gewissenhaft, verschwiegen und eigenverantwortlich auszuüben. Sie haben sich insbesondere bei der Erstattung von Prüfungsberichten unparteiisch zu verhalten. Weisungen dürfen ihnen hinsichtlich ihrer Prüfungstätigkeit von Personen, die nicht Wirtschaftsprüfer sind, nicht erteilt werden. Die Zahl der im Verband tätigen Wirtschaftsprüfer muß so bemessen sein, daß die den Bestätigungsvermerk unterschreibenden Wirtschaftsprüfer die Prüfung verantwortlich durchführen können.
 
 (3) Ist ein am 31. Dezember 1989 als gemeinnütziges Wohnungsunternehmen oder als Organ der staatlichen Wohnungspolitik anerkanntes Unternehmen als Aktiengesellschaft, Kommanditgesellschaft auf Aktien oder als Gesellschaft mit beschränkter Haftung zur Aufstellung eines Konzernabschlusses und eines Konzernlageberichts nach dem Zweiten Unterabschnitt des Zweiten Abschnitts des Dritten Buchs des Handelsgesetzbuchs verpflichtet, so ist der Prüfungsverband, dem das Unternehmen angehört, auch Abschlußprüfer des Konzernabschlusses.
@@ -161,9 +164,7 @@ Bilanzrichtlinien-Gesetz
 
 (2) Bei Anwendung des Absatzes 1 müssen Kapitalgesellschaften die in der Bilanz nicht ausgewiesenen Rückstellungen für laufende Pensionen, Anwartschaften auf Pensionen und ähnliche Verpflichtungen jeweils im Anhang und im Konzernanhang in einem Betrag angeben.
 
-## Dritter Abschnitt: Übergangsvorschrift zum Gesetz zur
-Durchführung der EG-Richtlinie zur Koordinierung des Rechts der
-Handelsvertreter vom 23. Oktober 1989 (BGBl. I S. 1910)
+## Dritter Abschnitt: Übergangsvorschrift zum Gesetz zur Durchführung der EG-Richtlinie zur Koordinierung des Rechts der Handelsvertreter vom 23. Oktober 1989 (BGBl. I S. 1910)
 
 ### Art 29
 
@@ -173,8 +174,7 @@ Auf Handelsvertretervertragsverhältnisse, die vor dem 1. Januar 1990 begründet
 
 § 90a Abs. 2 und 3 des Handelsgesetzbuches in der ab dem 1. Juli 1998 geltenden Fassung ist auch auf Ansprüche aus vor dem 1. Juli 1998 begründeten Handelsvertretervertragsverhältnissen anzuwenden, über die noch nicht rechtskräftig entschieden worden ist.
 
-## Vierter Abschnitt: Übergangsvorschriften zum
-Bankbilanzrichtlinie-Gesetz
+## Vierter Abschnitt: Übergangsvorschriften zum Bankbilanzrichtlinie-Gesetz
 
 ### Art 30
 
@@ -196,10 +196,11 @@ Bankbilanzrichtlinie-Gesetz
 
 2. es sich um einen niedrigeren Wertansatz im Sinne des § 340f Abs. 1 Satz 1 des Handelsgesetzbuchs handelt.
 
+Nach § 26a Abs. 1 des Gesetzes über das Kreditwesen gebildete Vorsorgen können fortgeführt werden.
+
 (3) Sind bei der erstmaligen Anwendung des § 340a in Verbindung mit § 268 Abs. 2 des Handelsgesetzbuchs über die Darstellung der Entwicklung der wie Anlagevermögen behandelten Vermögensgegenstände die Anschaffungs- oder Herstellungskosten eines Vermögensgegenstands nicht ohne unverhältnismäßige Kosten oder Verzögerungen feststellbar, so dürfen die Buchwerte dieser Vermögensgegenstände aus dem Jahresabschluß des vorhergehenden Geschäftsjahrs als ursprüngliche Anschaffungs- oder Herstellungskosten übernommen und fortgeführt werden. Satz 1 darf entsprechend auf die Darstellung des Postens "Aufwendungen für die Ingangsetzung und Erweiterung des Geschäftsbetriebs" angewendet werden. Die Anwendung der Sätze 1 und 2 ist im Anhang anzugeben.
 
-## Fünfter Abschnitt: Übergangsvorschriften zum
-Versicherungsbilanzrichtlinie-Gesetz
+## Fünfter Abschnitt: Übergangsvorschriften zum Versicherungsbilanzrichtlinie-Gesetz
 
 ### Art 32
 
@@ -223,9 +224,7 @@ Versicherungsbilanzrichtlinie-Gesetz
 
 (5) (weggefallen)
 
-## Sechster Abschnitt: Übergangsvorschriften zum Gesetz zur
-Durchführung der Elften gesellschaftsrechtlichen Richtlinie vom
-22. Juli 1993
+## Sechster Abschnitt: Übergangsvorschriften zum Gesetz zur Durchführung der Elften gesellschaftsrechtlichen Richtlinie vom 22. Juli 1993
 
 ### Art 34
 
@@ -235,8 +234,7 @@ Durchführung der Elften gesellschaftsrechtlichen Richtlinie vom
 
 (3) Die §§ 289, 325a und 335 des Handelsgesetzbuchs in der ab 1. November 1993 geltenden Fassung sind erstmals auf das nach dem 31. Dezember 1992 beginnende Geschäftsjahr anzuwenden.
 
-## Siebenter Abschnitt: Übergangsvorschriften zum
-Nachhaftungsbegrenzungsgesetz
+## Siebenter Abschnitt: Übergangsvorschriften zum Nachhaftungsbegrenzungsgesetz
 
 ### Art 35
 
@@ -245,6 +243,8 @@ Nachhaftungsbegrenzungsgesetz
 1. das Ausscheiden des Gesellschafters oder sein Wechsel in die Rechtsstellung eines Kommanditisten nach dem 26. März 1994 in das Handelsregister eingetragen wird und
 
 2. die Verbindlichkeiten nicht später als vier Jahre nach der Eintragung fällig werden.
+
+Auf später fällig werdende Verbindlichkeiten im Sinne des Satzes 1 ist das bisher geltende Recht mit der Maßgabe anwendbar, daß die Verjährungsfrist ein Jahr beträgt.
 
 ### Art 36
 
@@ -260,6 +260,8 @@ Nachhaftungsbegrenzungsgesetz
 
 2. die Verbindlichkeiten nicht später als vier Jahre nach der Eintragung oder der Kundmachung fällig werden.
 
+Auf später fällig werdende Verbindlichkeiten im Sinne des Satzes 1 ist das bisher geltende Recht mit der Maßgabe anwendbar, daß die Verjährungsfrist ein Jahr beträgt.
+
 (2) Abweichend von Absatz 1 gilt § 28 Abs. 3 des Handelsgesetzbuches auch für Verbindlichkeiten im Sinne des Absatzes 1 Satz 2, wenn diese aus fortbestehenden Arbeitsverhältnissen entstanden sind. Dies gilt auch dann, wenn die Gesellschaft bereits vor dem 26. März 1994 ins Handelsregister eingetragen wurde, mit der Maßgabe, daß der 26. März 1994 als Tag der Eintragung gilt.
 
 (3) Die Enthaftung nach Absatz 2 gilt nicht für Ansprüche auf Arbeitsentgelt, für die der Arbeitnehmer bei Zahlungsunfähigkeit der Gesellschaft keinen Anspruch auf Insolvenzgeld hat. Insoweit bleibt es bei dem bisher anwendbaren Recht.
@@ -272,8 +274,7 @@ Hat die Änderung der Firma eines Einzelkaufmanns oder einer Personenhandelsgese
 
 ### (XXXX) Art 39 bis 41 — (weggefallen)
 
-## Neunter Abschnitt: Übergangsvorschriften zur
-Einführung des Euro
+## Neunter Abschnitt: Übergangsvorschriften zur Einführung des Euro
 
 ### Art 42
 
@@ -301,8 +302,7 @@ Einführung des Euro
 
 (2) Für die Anmeldung der Erhöhung des Grund- oder Stammkapitals aus Gesellschaftsmitteln oder der Herabsetzung des Kapitals auf den nächsthöheren oder nächstniedrigeren Betrag, mit dem die Nennbeträge der Aktien auf volle Euro oder die Nennbeträge der Geschäftsanteile auf einen durch zehn teilbaren Betrag in Euro gestellt werden können, zum Handelsregister ist die Hälfte des sich aus § 105 Absatz 1 Nummer 3 oder 4 des Gerichts- und Notarkostengesetzes ergebenden Wertes als Geschäftswert zugrunde zu legen.
 
-## Zehnter Abschnitt: Übergangsvorschriften zum Gesetz zur
-Kontrolle und Transparenz im Unternehmensbereich
+## Zehnter Abschnitt: Übergangsvorschriften zum Gesetz zur Kontrolle und Transparenz im Unternehmensbereich
 
 ### Art 46
 
@@ -312,15 +312,13 @@ Kontrolle und Transparenz im Unternehmensbereich
 
 (3) Sind die neuen Vorschriften nach den Absätzen 1 und 2 auf ein früheres Geschäftsjahr nicht anzuwenden und werden die neuen Vorschriften nach Absatz 1 Satz 1 nicht freiwillig angewendet, so ist für das Geschäftsjahr die am 30. April 1998 geltende Fassung der geänderten Vorschriften anzuwenden.
 
-## Elfter Abschnitt: Übergangsvorschriften zum Gesetz zur
-Verlängerung der steuerlichen und handelsrechtlichen Aufbewahrungsfristen
+## Elfter Abschnitt: Übergangsvorschriften zum Gesetz zur Verlängerung der steuerlichen und handelsrechtlichen Aufbewahrungsfristen
 
 ### Art 47
 
 § 257 Abs. 4 des Handelsgesetzbuchs in der Fassung des Artikels 4 des Gesetzes vom 19. Dezember 1998 (BGBl. I S 3816) gilt erstmals für Unterlagen, deren Aufbewahrungsfrist nach § 257 Abs. 4 des Handelsgesetzbuchs in der bis zum 23. Dezember 1998 geltenden Fassung noch nicht abgelaufen ist.
 
-## Zwölfter Abschnitt: Übergangsvorschriften zum
-Kapitalgesellschaften- und Co-Richtlinie-Gesetz
+## Zwölfter Abschnitt: Übergangsvorschriften zum Kapitalgesellschaften- und Co-Richtlinie-Gesetz
 
 ### Art 48
 
@@ -336,28 +334,35 @@ Kapitalgesellschaften- und Co-Richtlinie-Gesetz
 
 (6) Personenhandelsgesellschaften im Sinne des § 264a des Handelsgesetzbuchs haben bei Anwendung des Artikels 28 Abs. 1 die in Artikel 28 Abs. 2 vorgeschriebenen Angaben erstmals für das nach dem 31. Dezember 1999 beginnende Geschäftsjahr zu machen.
 
-## Dreizehnter Abschnitt: Übergangsvorschrift zur
-Anpassung der Abgrenzungsmerkmale für größenabhängige Befreiungen
-bei der Aufteilung des Konzernabschlusses nach den §§ 290 bis
-293 des Handelsgesetzbuchs
+## Dreizehnter Abschnitt: Übergangsvorschrift zur Anpassung der Abgrenzungsmerkmale für größenabhängige Befreiungen bei der Aufteilung des Konzernabschlusses nach den §§ 290 bis 293 des Handelsgesetzbuchs
 
 ### Art 49
 
 § 293 Abs. 1 des Handelsgesetzbuchs ist für Geschäftsjahre, die nach dem 31. Dezember 1998 beginnen und die spätestens am 31. Dezember 1999 enden, mit folgenden Maßgaben anzuwenden:
 
-1. In Nummer 1 tretena)in Buchstabe a an die Stelle des Geldbetrages "32.270.000 Deutsche Mark" der Geldbetrag von "80.670.000 Deutsche Mark", b)in Buchstabe b an die Stelle des Geldbetrages "64.540.000 Deutsche Mark" der Geldbetrag von "161.330.000 Deutsche Mark" und c)in Buchstabe c an die Stelle der Arbeitnehmerzahl "250" die Arbeitnehmerzahl "500", in Buchstabe a an die Stelle des Geldbetrages "32.270.000 Deutsche Mark" der Geldbetrag von "80.670.000 Deutsche Mark", in Buchstabe b an die Stelle des Geldbetrages "64.540.000 Deutsche Mark" der Geldbetrag von "161.330.000 Deutsche Mark" und in Buchstabe c an die Stelle der Arbeitnehmerzahl "250" die Arbeitnehmerzahl "500",
+1. In Nummer 1 treten
 
-2. In Nummer 2 tretena)in Buchstabe an die Stelle des Geldbetrages "26.890.000 Deutsche Mark" der Geldbetrag von "67.230.000 Deutsche Mark", b)in Buchstabe b an die Stelle des Geldbetrages "53.780.000 Deutsche Mark" der Geldbetrag von "134.460.000 Deutsche Mark" und c)in Buchstabe c an die Stelle der Arbeitnehmerzahl "250" die Arbeitnehmerzahl "500". in Buchstabe an die Stelle des Geldbetrages "26.890.000 Deutsche Mark" der Geldbetrag von "67.230.000 Deutsche Mark", in Buchstabe b an die Stelle des Geldbetrages "53.780.000 Deutsche Mark" der Geldbetrag von "134.460.000 Deutsche Mark" und in Buchstabe c an die Stelle der Arbeitnehmerzahl "250" die Arbeitnehmerzahl "500".
+a) in Buchstabe a an die Stelle des Geldbetrages "32.270.000 Deutsche Mark" der Geldbetrag von "80.670.000 Deutsche Mark",
 
-## Vierzehnter Abschnitt: Übergangsvorschrift zum Gesetz
-zur Änderung von Vorschriften über die Tätigkeit der Wirtschaftsprüfer
+b) in Buchstabe b an die Stelle des Geldbetrages "64.540.000 Deutsche Mark" der Geldbetrag von "161.330.000 Deutsche Mark" und
+
+c) in Buchstabe c an die Stelle der Arbeitnehmerzahl "250" die Arbeitnehmerzahl "500",
+
+2. In Nummer 2 treten
+
+a) in Buchstabe an die Stelle des Geldbetrages "26.890.000 Deutsche Mark" der Geldbetrag von "67.230.000 Deutsche Mark",
+
+b) in Buchstabe b an die Stelle des Geldbetrages "53.780.000 Deutsche Mark" der Geldbetrag von "134.460.000 Deutsche Mark" und
+
+c) in Buchstabe c an die Stelle der Arbeitnehmerzahl "250" die Arbeitnehmerzahl "500".
+
+## Vierzehnter Abschnitt: Übergangsvorschrift zum Gesetz zur Änderung von Vorschriften über die Tätigkeit der Wirtschaftsprüfer
 
 ### Art 50
 
 § 319 Abs. 2 Satz 2 Nr. 2 und Abs. 3 Nr. 7 des Handelsgesetzbuchs in der am 1. Januar 2001 geltenden Fassung sind für die Prüfung einer Aktiengesellschaft, die Aktien mit amtlicher Notierung ausgegeben hat, erstmals auf die Prüfung des Abschlusses für das nach dem 31. Dezember 2002 beginnende Geschäftsjahr anzuwenden.
 
-## Fünfzehnter Abschnitt: Übergangsvorschriften
-zum Euro-Bilanzgesetz
+## Fünfzehnter Abschnitt: Übergangsvorschriften zum Euro-Bilanzgesetz
 
 ### Art 51
 
@@ -365,15 +370,13 @@ zum Euro-Bilanzgesetz
 
 (2) § 325a Abs. 1 Satz 3 bis 5, § 340l Abs. 2 Satz 3 und 4, Abs. 4 des Handelsgesetzbuchs in der am 15. Dezember 2001 geltenden Fassung sind erstmals auf die Offenlegung des Jahres- und Konzernabschlusses, des Lageberichts und Konzernlageberichts sowie der dazugehörenden Unterlagen für das am 31. Dezember 2000 oder später endende Geschäftsjahr anzuwenden. § 325a Abs. 1 Satz 3 und 4, § 340l Abs. 2 Satz 3 und 4, Abs. 4 des Handelsgesetzbuchs in der am 14. Dezember 2001 geltenden Fassung sind letztmals auf die Offenlegung des Jahres- und Konzernabschlusses, des Lageberichts und Konzernlageberichts sowie der dazugehörenden Unterlagen für das vor dem 31. Dezember 2000 endende Geschäftsjahr anzuwenden. Sofern die Offenlegung des Jahres- und Konzernabschlusses, des Lageberichts und Konzernlageberichts sowie der dazugehörenden Unterlagen eines Geschäftsjahres, das vor dem 31. Dezember 2000 endet, bisher nicht erfolgt ist und das Unternehmen diesen Umstand nicht zu vertreten hat, können auf die Offenlegung die Vorschriften des Satzes 1 angewendet werden.
 
-## Sechzehnter Abschnitt: Übergangsvorschrift zum Gesetz
-über elektronische Register und Justizkosten für Telekommunikation
+## Sechzehnter Abschnitt: Übergangsvorschrift zum Gesetz über elektronische Register und Justizkosten für Telekommunikation
 
 ### Art 52
 
 Bei nach § 33 des Handelsgesetzbuchs eingetragenen juristischen Personen, Offenen Handelsgesellschaften und Kommanditgesellschaften muss die Anmeldung und Eintragung einer dem gesetzlichen Regelfall entsprechenden Vertretungsmacht der persönlich haftenden Gesellschafter, des Vorstandes und der Liquidatoren erst erfolgen, wenn eine vom gesetzlichen Regelfall abweichende Bestimmung des Gesellschaftsvertrages oder der Satzung über die Vertretungsmacht angemeldet und eingetragen wird oder wenn erstmals die Liquidatoren zur Eintragung angemeldet und eingetragen werden. Das Registergericht kann die Eintragung einer dem gesetzlichen Regelfall entsprechenden Vertretungsmacht auch von Amts wegen vornehmen.
 
-## Siebzehnter Abschnitt: Übergangsvorschriften zum
-Altfahrzeug-Gesetz
+## Siebzehnter Abschnitt: Übergangsvorschriften zum Altfahrzeug-Gesetz
 
 ### Art 53
 
@@ -381,8 +384,7 @@ Altfahrzeug-Gesetz
 
 (2) Soweit sich die in Absatz 1 genannten Verpflichtungen auf Fahrzeuge beziehen, die vor dem 1. Juli 2002 in Verkehr gebracht wurden, darf als Bilanzierungshilfe jeweils der Unterschiedsbetrag zwischen den hierfür nach Absatz 1 anzusetzenden Rückstellungen und dem Rückstellungsbetrag aktiviert werden, der sich bei Ansammlung dieser Rückstellungen in gleichmäßig bemessenen Jahresraten ergäbe. Dabei ist ein Ansammlungszeitraum zugrunde zu legen, der mit dem in Absatz 1 bezeichneten Geschäftsjahr beginnt und mit dem letzten vor dem 1. Januar 2007 endenden Geschäftsjahr endet. Der Posten ist in der Bilanz unter der Bezeichnung "Ausgleichsbetrag nach dem Altfahrzeug-Gesetz" vor dem Anlagevermögen auszuweisen. Artikel 44 Abs. 1 Satz 4 und 5 gilt entsprechend.
 
-## Achtzehnter Abschnitt: Übergangsvorschriften zum
-Transparenz- und Publizitätsgesetz
+## Achtzehnter Abschnitt: Übergangsvorschriften zum Transparenz- und Publizitätsgesetz
 
 ### Art 54
 
@@ -390,8 +392,7 @@ Transparenz- und Publizitätsgesetz
 
 (2) Ergibt sich bei der erstmaligen Anwendung der in Absatz 1 genannten Bestimmungen eine Erhöhung oder Verminderung des Ergebnisses, so ist der Unterschiedsbetrag in die Gewinnrücklagen einzustellen oder offen mit diesen zu verrechnen; dieser Betrag ist nicht Bestandteil des Jahresergebnisses.
 
-## Neunzehnter Abschnitt: Übergangsvorschriften zum
-Wirtschaftsprüfungsexamens-Reformgesetz
+## Neunzehnter Abschnitt: Übergangsvorschriften zum Wirtschaftsprüfungsexamens-Reformgesetz
 
 ### Art 55
 
@@ -399,8 +400,7 @@ Wirtschaftsprüfungsexamens-Reformgesetz
 
 (2) Die regelmäßige Verjährungsfrist nach § 195 des Bürgerlichen Gesetzbuchs wird vom 1. Januar 2004 an berechnet. Läuft jedoch die verjährungsfrist nach dem bis zum 31. Dezember 2003 geltenden § 323 Abs. 5 des Handelsgesetzbuchs früher als die Verjährungsfrist nach § 195 des Bürgerlichen Gesetzbuchs ab, so ist die Verjährung mit Ablauf der in § 323 Abs. 5 des Handelsgesetzbuchs in der bis zum 31. Dezember 2003 geltenden Fassung bestimmten Verjährungsfrist vollendet.
 
-## Zwanzigster Abschnitt: Übergangsvorschriften zum
-Bilanzkontrollgesetz
+## Zwanzigster Abschnitt: Übergangsvorschriften zum Bilanzkontrollgesetz
 
 ### Art 56
 
@@ -408,8 +408,7 @@ Bilanzkontrollgesetz
 
 (2) In dem ersten nach Anerkennung einer Prüfstelle gemäß § 342d des Handelsgesetzbuchs aufzustellenden Wirtschaftsplan sind auch die Kosten zu berücksichtigen, die zur Errichtung der Prüfstelle erforderlich waren, auch wenn sie bereits vor Anerkennung der Prüfstelle entstanden sind.
 
-## Einundzwanzigster Abschnitt: Übergangsvorschriften zur Verordnung (EG) Nr. 1606/2002 sowie zum
-Bilanzrechtsreformgesetz
+## Einundzwanzigster Abschnitt: Übergangsvorschriften zur Verordnung (EG) Nr. 1606/2002 sowie zum Bilanzrechtsreformgesetz
 
 ### Art 57
 
@@ -418,6 +417,8 @@ Auf Gesellschaften, von denen
 1. lediglich Schuldtitel zum Handel in einem geregelten Markt eines Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum im Sinne des Artikels 1 Nr. 13 der Richtlinie 93/22/EWG des Rates vom 10. Mai 1993 über Wertpapierdienstleistungen (ABl. EG Nr. L 141 S. 27), die zuletzt durch die Richtlinie 2002/87/EG des Europäischen Parlaments und des Rates vom 16. Dezember 2002 (ABl. EU 2003 Nr. L 35 S. 1) geändert worden ist, zugelassen sind, oder
 
 2. Wertpapiere zum öffentlichen Handel in einem Drittstaat zugelassen sind und die zu diesem Zweck seit dem Geschäftsjahr, das vor dem 11. September 2002 begann, international anerkannte Rechnungslegungsstandards anwenden,
+
+findet Artikel 4 der Verordnung (EG) Nr. 1606/2002 des Europäischen Parlaments und des Rates vom 19. Juli 2002 betreffend die Anwendung internationaler Rechnungslegungsstandards (ABl. EG Nr. L 243 S. 1) in der jeweils geltenden Fassung erst von dem Geschäftsjahr an Anwendung, das nach dem 31. Dezember 2006 beginnt. Drittstaat im Sinne des Satzes 1 Nr. 2 ist ein Staat, der weder Mitgliedstaat der Europäischen Union noch Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ist.
 
 ### Art 58
 
@@ -439,16 +440,13 @@ Auf Gesellschaften, von denen
 
 § 285 Satz 1 Nr. 9 Buchstabe a, § 286 Abs. 4, 5, § 289 Abs. 2 Nr. 5, § 314 Abs. 1 Nr. 6 Buchstabe a, Abs. 2 Satz 2, § 315 Abs. 2 Nr. 4, § 334 Abs. 3, § 340n Abs. 3 und § 341n Abs. 3 des Handelsgesetzbuchs in der Fassung des Gesetzes vom 3. August 2005 (BGBl. I S. 2267) sowie § 315a Abs. 1 und § 325 Abs. 2a des Handelsgesetzbuchs in der Fassung des Artikels 145 des Gesetzes vom 19. April 2006 (BGBl. I S. 866) sind erstmals auf Jahres- und Konzernabschlüsse für das nach dem 31. Dezember 2005 beginnende Geschäftsjahr anzuwenden. Die in Satz 1 genannten Bestimmungen sind auch auf Gesellschaften im Sinne des Artikels 57 Satz 1 Nr. 2 anzuwenden.
 
-## Dreiundzwanzigster Abschnitt: Übergangsvorschriften zum
-Übernahmerichtlinie-Umsetzungsgesetz
+## Dreiundzwanzigster Abschnitt: Übergangsvorschriften zum Übernahmerichtlinie-Umsetzungsgesetz
 
 ### Art 60
 
 § 289 Abs. 4, § 315 Abs. 4, § 334 Abs. 1 Nr. 3 und 4, § 340n Abs. 1 Nr. 3 und 4 sowie § 341n Abs. 1 Nr. 3 und 4 in der Fassung des Übernahmerichtlinie-Umsetzungsgesetzes sind erstmals auf Jahres- und Konzernabschlüsse für das nach dem 31. Dezember 2005 beginnende Geschäftsjahr anzuwenden.
 
-## Vierundzwanzigster Abschnitt: Übergangsvorschriften zum Gesetz 
-über elektronische Handelsregister und Genossenschaftsregister sowie das 
-Unternehmensregister
+## Vierundzwanzigster Abschnitt: Übergangsvorschriften zum Gesetz über elektronische Handelsregister und Genossenschaftsregister sowie das Unternehmensregister
 
 ### Art 61
 
@@ -468,8 +466,7 @@ Unternehmensregister
 
 (8) (weggefallen)
 
-## Fünfundzwanzigster Abschnitt: Übergangsvorschriften zum
-Transparenzrichtlinie-Umsetzungsgesetz
+## Fünfundzwanzigster Abschnitt: Übergangsvorschriften zum Transparenzrichtlinie-Umsetzungsgesetz
 
 ### Art 62
 
@@ -735,7 +732,7 @@ Die §§ 289f, 334 Absatz 1, § 340n Absatz 1 und § 341n Absatz 1 des Handelsge
 
 ### Art 94
 
-Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache höher als VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 abweichend von § 335 Absatz 2a und § 335a Absatz 4 des Handelsgesetzbuchs in Papierform erstellt, geführt und übermittelt werden. Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 abweichend von § 335 Absatz 2a und § 335a Absatz 4 des Handelsgesetzbuchs in Papierform übermittelt werden. Die für die Handhabung von Verschlusssachen geltenden Geheimschutzvorschriften bleiben unberührt.
+Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache höher als VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 abweichend von § 335 Absatz 2a und § 335a Absatz 4 des Handelsgesetzbuchs in Papierform erstellt, geführt und übermittelt werden. Akten, in denen Dokumente und Aktenteile enthalten sind, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache höher als VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis einschließlich 31. Dezember 2035 abweichend von § 335 Absatz 2a und § 335a Absatz 4 des Handelsgesetzbuchs in Papierform erstellt, geführt und übermittelt werden, wenn eine teilweise elektronische Aktenführung nur mit unverhältnismäßigem Aufwand möglich wäre. Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 abweichend von § 335 Absatz 2a und § 335a Absatz 4 des Handelsgesetzbuchs in Papierform übermittelt werden. Die für die Handhabung von Verschlusssachen geltenden Geheimschutzvorschriften bleiben unberührt.
 
 ## Sechsundfünfzigster Abschnitt: Übergangsvorschrift zum Vierten Bürokratieentlastungsgesetz
 
@@ -748,3 +745,5 @@ Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes od
 2. der Aufsicht nach § 1 Absatz 1 des Versicherungsaufsichtsgesetzes unterliegen oder
 
 3. Wertpapierinstitute im Sinne des § 2 Absatz 1 des Wertpapierinstitutsgesetzes sind,
+
+§ 257 Absatz 4 des Handelsgesetzbuchs in der ab dem 1. Januar 2025 geltenden Fassung erstmals auf Unterlagen anzuwenden, deren Aufbewahrungsfrist nach § 257 Absatz 4 des Handelsgesetzbuchs in der bis einschließlich 31. Dezember 2024 geltenden Fassung am 1. Januar 2026 noch nicht abgelaufen ist.

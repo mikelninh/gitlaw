@@ -12,61 +12,61 @@
 
 Im Sinne dieses Gesetzes ist oder sind
 
-1.
+1. NATO-Truppenstatut: das Abkommen vom 19. Juni 1951 zwischen den Parteien des Nordatlantikvertrags über die Rechtsstellung ihrer Truppen (BGBl. 1961 II S. 1183, 1190) in der jeweils geltenden Fassung;
 
-2.
+2. Zusatzabkommen: das Zusatzabkommen vom 3. August 1959 zu dem Abkommen zwischen den Parteien des Nordatlantikvertrages über die Rechtsstellung ihrer Truppen hinsichtlich der in der Bundesrepublik Deutschland stationierten ausländischen Truppen (BGBl. 1961 II S. 1183, 1218) in der jeweils geltenden Fassung;
 
-3.
+3. Hauptquartierprotokoll: das Protokoll vom 28. August 1952 über die Rechtsstellung der auf Grund des Nordatlantikvertrags errichteten internationalen militärischen Hauptquartiere (BGBl. 1969 II S. 2000);
 
-4.
+4. Ergänzungsabkommen: das Abkommen vom 13. März 1967 zwischen der Bundesrepublik Deutschland und dem Obersten Hauptquartier der Alliierten Mächte, Europa, über die besonderen Bedingungen für die Einrichtung und den Betrieb internationaler militärischer Hauptquartiere in der Bundesrepublik Deutschland (BGBl. 1969 II S. 2009);
 
-5.
+5. Statusübereinkommen: das Übereinkommen vom 7. Februar 1969 über die Rechtsstellung des einem internationalen militärischen Hauptquartier der NATO in der Bundesrepublik Deutschland zugeteilten Personals der Entsendestaaten (BGBl. 1969 II S. 2044);
 
-6.
+6. Gesetz zum Hauptquartierprotokoll: das Gesetz vom 17. Oktober 1969 zum Protokoll über die NATO-Hauptquartiere und zu den Ergänzungsvereinbarungen (BGBl. 1969 II S. 1997), geändert durch Artikel 8 des Gesetzes vom 24. Juni 1975 (BGBl. I S. 1509), in der durch dieses Gesetz geänderten Fassung;
 
-7.
+7. Unterzeichnungsprotokoll: das Unterzeichnungsprotokoll vom 3. August 1959 zum Zusatzabkommen (BGBl. 1961 II S. 1313; 1972 II S. 687);
 
-8.
+8. Zollkodex der Union: die Verordnung (EU) Nr. 952/2013;
 
-9.
+9. Delegierte Verordnung zum Zollkodex: die Verordnung (EU) 2015/2446;
 
-9a.
+9a. Durchführungsverordnung zum Zollkodex: die Verordnung (EU) 2015/2447;
 
-9b.
+9b. Übergangsverordnung zum Zollkodex: die Delegierte Verordnung (EU) 2016/341;
 
-10.
+10. Zollverwaltungsgesetz: das Zollverwaltungsgesetz vom 21. Dezember 1992 (BGBl. I S. 2125; 1993 I S. 2493), zuletzt geändert durch Artikel 17 Nr. 1 des Gesetzes vom 17. März 2009 (BGBl. I S. 550), in der jeweils geltenden Fassung;
 
-11.
+11. Waffengesetz: das Waffengesetz vom 11. Oktober 2002 (BGBl. I S. 3970, 4592; 2003 I S. 1957), zuletzt geändert durch Artikel 1 des Gesetzes vom 26. März 2008 (BGBl. I S. 426), in der jeweils geltenden Fassung;
 
-12.
+12. Energiesteuergesetz: das Energiesteuergesetz vom 15. Juli 2006 (BGBl. I S. 1534; 2008 I S. 660, 1007), zuletzt geändert durch Artikel 30 des Gesetzes vom 19. Dezember 2008 (BGBl. I S. 2794), in der jeweils geltenden Fassung;
 
-13.
+13. Ausländische Streitkräfte: die ausländische Truppe und deren ziviles Gefolge im Sinne des NATO-Truppenstatuts. Mitglieder der ausländischen Streitkräfte im Sinne dieses Gesetzes sind die Mitglieder einer solchen Truppe oder eines solchen zivilen Gefolges sowie deren Angehörige im Sinne des NATO-Truppenstatuts;
 
-14.
+14. Hauptquartiere: die in Deutschland errichteten internationalen militärischen Hauptquartiere nach Artikel 1 des Hauptquartierprotokolls sowie Artikel 1 des Ergänzungsabkommens. Mitglieder der Hauptquartiere im Sinne dieses Gesetzes sind die Personen, die nach Artikel 1 Abs. 2 des Statusübereinkommens, auch in Verbindung mit Artikel 5 des Gesetzes zum Hauptquartierprotokoll, als zur Truppe oder zum zivilen Gefolge gehörendes Personal oder als deren Angehörige definiert sind;
 
-15.
+15. Mitgliedstaat: jeder Staat der Europäischen Union, soweit sein Gebiet Zollgebiet der Union nach Artikel 4 des Zollkodex der Union ist;
 
-16.
+16. Drittland: jeder Staat, der kein Mitgliedstaat ist;
 
-17.
+17. nichtberechtigte Person: eine Person, die nicht zu den ausländischen Streitkräften, den Hauptquartieren, den Mitgliedern der ausländischen Streitkräfte oder der Hauptquartiere gehört;
 
-18.
+18. Einfuhrware: eine Ware, die sich in der Truppenverwendung befindet;
 
-19.
+19. Zollstelle: ein Hauptzollamt und seine Dienststellen (§ 17 Abs. 2 des Zollverwaltungsgesetzes);
 
-20.
+20. Einheitspapier: das im Anhang B-01 der Delegierten Verordnung zum Zollkodex als Einheitspapier bezeichnete Formular;
 
-21.
+21. Formblatt 302: die in Artikel XI des NATO-Truppenstatuts genannte vereinbarte Zollurkunde;
 
-22.
+22. Einfuhr-/Erwerbsgenehmigung: das von den Behörden der ausländischen Streitkräfte oder den Hauptquartieren erstellte und vom Bundesministerium der Finanzen anerkannte Formular;
 
-23.
+23. Ausfuhrgenehmigung: das von den Behörden der ausländischen Streitkräfte oder den Hauptquartieren erstellte und vom Bundesministerium der Finanzen anerkannte Formular;
 
-24.
+24. Abwicklungsschein: der in § 73 Abs. 1 Nr. 1 der Umsatzsteuer-Durchführungsverordnung als Abwicklungsschein bezeichnete Vordruck;
 
-25.
+25. Verbote und Beschränkungen: Verbote und Beschränkungen für den Warenverkehr über die Grenze, die aus Gründen der öffentlichen Sittlichkeit, Ordnung oder Sicherheit, zum Schutze der Gesundheit und des Lebens von Menschen, Tieren oder Pflanzen, des nationalen Kulturgutes von künstlerischem, geschichtlichem oder archäologischem Wert oder des gewerblichen und kommerziellen Eigentums erlassen wurden, sowie die Verbote und Beschränkungen, die sich aus dem Außenwirtschafts- und Marktordnungsrecht ergeben;
 
-26.
+26. Einfuhrabgaben: Einfuhrabgaben im Sinne des § 1 Abs. 1 Satz 3 des Zollverwaltungsgesetzes.
 
 ### § 2 — Grundsatz, Geltungsbereich, Truppenverwendung
 
@@ -78,11 +78,13 @@ Im Sinne dieses Gesetzes ist oder sind
 
 ### § 3 — Überführung von Nicht-Unionswaren in die Truppenverwendung
 
-(1) Nicht-Unionswaren, die zu ihrem ausschließlichen Gebrauch oder Verbrauch aus einem Drittland einführen, aus einem Mitgliedstaat in einem Versandverfahren einführen oder aus Freizonen oder einem Nichterhebungsverfahren beziehen, sind in die Truppenverwendung zu überführen. Waren, die nach den vorstehend genannten Vorschriften nicht abgabenbefreit sind, können nicht in die Truppenverwendung übergeführt werden.
+(1) Nicht-Unionswaren, die
 
-1.
+1. ausländische Streitkräfte oder Mitglieder der ausländischen Streitkräfte frei von Einfuhrabgaben nach Artikel XI des NATO-Truppenstatuts, nach den Artikeln 65 und 66 des Zusatzabkommens oder nach § 11 dieses Gesetzes,
 
-2.
+2. Hauptquartiere oder Mitglieder der Hauptquartiere frei von Einfuhrabgaben nach den Artikeln 2 und 8 des Hauptquartierprotokolls, Artikel 15 des Ergänzungsabkommens, Artikel 2 des Statutsübereinkommens, auch in Verbindung mit Artikel 5 des Gesetzes zum Hauptquartierprotokoll oder nach § 11 dieses Gesetzes,
+
+zu ihrem ausschließlichen Gebrauch oder Verbrauch aus einem Drittland einführen, aus einem Mitgliedstaat in einem Versandverfahren einführen oder aus Freizonen oder einem Nichterhebungsverfahren beziehen, sind in die Truppenverwendung zu überführen. Waren, die nach den vorstehend genannten Vorschriften nicht abgabenbefreit sind, können nicht in die Truppenverwendung übergeführt werden.
 
 (2) Nichtberechtigten Personen kann die Truppenverwendung zur Belieferung der ausländischen Streitkräfte mit Waren im Sinne des Absatzes 1 bewilligt werden. Mit der ordnungsgemäßen Übernahme der Waren durch die ausländischen Streitkräfte befinden sich die Waren in der Truppenverwendung der ausländischen Streitkräfte. Die Übernahme ist durch die nichtberechtigte Person nachzuweisen.
 
@@ -92,31 +94,33 @@ Im Sinne dieses Gesetzes ist oder sind
 
 (1) Die Anmeldung und die Zollabfertigung zur Truppenverwendung erfolgen im Rahmen internationaler Abkommen
 
-1.
+1. schriftlich mit dem Formblatt 302, wenn die ausländischen Streitkräfte oder Hauptquartiere Nicht-Unionswaren selbst aus einem Drittland einführen, aus einem Mitgliedstaat in einem Versandverfahren einführen oder aus Freizonen beziehen;
 
-2.
+2. schriftlich mit dem Formblatt 302, wenn nichtberechtigte Personen im Auftrag der ausländischen Streitkräfte oder Hauptquartiere Nicht-Unionswaren zur unmittelbaren und vollständigen Belieferung der ausländischen Streitkräfte oder Hauptquartiere aus einem Drittland einführen, aus einem Mitgliedstaat in einem Versandverfahren einführen oder aus Freizonen beziehen;
 
-3.
+3. schriftlich mit dem Formblatt 302 oder durch die tatsächliche Einfuhr und die Ausfertigung des Formblatts 302, wenn die ausländischen Streitkräfte oder Hauptquartiere ihre Nicht-Unionswaren selbst über einen Militärflug- oder -seehafen im Geltungsbereich dieses Gesetzes aus einem Drittland einführen;
 
-4.
+4. schriftlich mit Abwicklungsschein durch den Inhaber der Bewilligung des besonderen Verfahrens, wenn ausländische Streitkräfte, deren Entsendestaat Vertragspartei des Zusatzabkommens ist, oder Hauptquartiere Nicht-Unionswaren aus besonderen Verfahren beziehen; im Fall von ausländischen Streitkräften, deren Entsendestaat nicht Vertragspartei des Zusatzabkommens ist, erfolgt die Anmeldung zur Lieferung aus dem Zolllager jedoch schriftlich mit dem Formblatt 302;
 
-5.
+5. schriftlich mit der Einfuhr-/Erwerbsgenehmigung, wenn Mitglieder der ausländischen Streitkräfte oder der Hauptquartiere Nicht-Unionswaren, die in Absatz 3 genannt sind, aus einem Drittland einführen oder aus besonderen Verfahren beziehen;
 
-6.
+6. schriftlich mit Einfuhr-/Erwerbsgenehmigung, mündlich oder durch das Verlassen des Flugzeugs bei der Einreise über einen Militärflugplatz ohne Zollstelle oder durch das Passieren einer Zollstelle ohne Abgabe einer anderen Zollanmeldung oder durch die Benutzung eines grünen Ausgangs „anmeldefreie Waren“, wenn Mitglieder der ausländischen Streitkräfte oder der Hauptquartiere andere als die in Absatz 3 genannten Nicht-Unionswaren aus einem Drittland einführen oder aus besonderen Verfahren beziehen;
 
-7.
+7. schriftlich mit Einfuhr-/Erwerbsgenehmigung oder durch das Entgegennehmen der Militärpostsendung, wenn Mitglieder der ausländischen Streitkräfte oder der Hauptquartiere Nicht-Unionswaren zum Eigenbedarf im Militärpostverkehr aus einem Drittland einführen;
 
-8.
+8. schriftlich mit Einheitspapier, wenn nichtberechtigte Personen nach § 3 Absatz 2 Waren in anderen als den in Nummer 2 genannten Fällen aus einem Drittland einführen.
 
 (2) Nicht-Unionswaren, die durch Mitglieder der ausländischen Streitkräfte oder der Hauptquartiere aus einem Drittland eingeführt werden und die Verboten oder Beschränkungen unterliegen, sind schriftlich bei der Zollstelle anzumelden. Die Einfuhr-/Erwerbsgenehmigung ist zusammen mit den nach den Vorschriften der Verbote und Beschränkungen für die Einfuhr aus einem Drittland erforderlichen Dokumenten der Zollstelle für die Abfertigung vorzulegen.
 
-(3) Bei der Einfuhr oder dem Bezug folgender Waren ist eine Einfuhr-/Erwerbsgenehmigung vorzulegen: Die Zollstelle kann darüber hinaus eine Einfuhr-/Erwerbsgenehmigung verlangen, wenn Zweifel bestehen, dass die Waren zum persönlichen oder häuslichen Gebrauch bestimmt sind, oder ob die Person, die die Waren einführt, Mitglied der ausländischen Streitkräfte oder der Hauptquartiere ist.
+(3) Bei der Einfuhr oder dem Bezug folgender Waren ist eine Einfuhr-/Erwerbsgenehmigung vorzulegen:
 
-1.
+1. für Kraftfahrzeuge und Kraftfahrzeuganhänger sowie für Wasser- und Luftfahrzeuge,
 
-2.
+2. für Schusswaffen und den Schusswaffen gleichgestellte Gegenstände im Sinne des Waffengesetzes sowie
 
-3.
+3. für andere Waren mit einem Wert ab 1 000 Euro.
+
+Die Zollstelle kann darüber hinaus eine Einfuhr-/Erwerbsgenehmigung verlangen, wenn Zweifel bestehen, dass die Waren zum persönlichen oder häuslichen Gebrauch bestimmt sind, oder ob die Person, die die Waren einführt, Mitglied der ausländischen Streitkräfte oder der Hauptquartiere ist.
 
 (4) Im Sinne des Absatzes 1 Nummer 3, 6 und 7 gelten die betreffenden Waren als gestellt, die Zollanmeldung als angenommen und die Waren zur Truppenverwendung überlassen, wenn sie nicht schriftlich angemeldet werden.
 
@@ -142,27 +146,39 @@ Die Vorschriften des Zollkodex der Union, der Delegierten Verordnung zum Zollkod
 
 Folgende Waren der Mitglieder der ausländischen Streitkräfte und der Hauptquartiere sind einmal monatlich im persönlich mitgeführten Gepäck innerhalb folgender Höchstmengen nach Artikel 66 Absatz 2 des Zusatzabkommens, auch in Verbindung mit Artikel 2 des Statusübereinkommens, einfuhrabgabenfrei:
 
+| 1. | Zigaretten | 200 Stück, |  |
+| --- | --- | --- | --- |
+| 2. | andere Tabakerzeugnisse | 250 Gramm, |  |
+| 3. | Kaffee | 500 Gramm oder |  |
+|  | a) | Kaffee-Extrakte | 125 Gramm oder |
+|  | b) | gemischte Kaffee- Extrakte | 250 Gramm, |
+| 4. | Alkohol und alkoholhaltige Getränke | 2 Liter Spirituosen oder Schaumwein und 2 Liter Wein. |  |
+
 ### § 8 — Einfuhr von Nicht-Unionswaren aus anderen Mitgliedstaaten
 
 Nicht-Unionswaren, die ausländische Streitkräfte, Hauptquartiere oder ihre Mitglieder zu den in § 3 Absatz 1 genannten Zwecken aus anderen Mitgliedstaaten in den Geltungsbereich dieses Gesetzes einführen, gelten mit der Einfuhr als gestellt und zur Truppenverwendung angemeldet. Die Zollanmeldung gilt als angenommen und die Waren gelten als überlassen. Dies gilt nicht, wenn die Waren sich bei der Einfuhr in einem besonderen Verfahren befinden.
 
 ### § 9 — Übergang von Unionswaren in die Truppenverwendung
 
-(1) Unionswaren, die ausländischen Streitkräften zu ihrem ausschließlichen Gebrauch oder Verbrauch geliefert werden, gehen mit der Übergabe an die Streitkräfte in die Truppenverwendung über und werden wie Nicht-Unionswaren behandelt. Sie stehen ab dem Zeitpunkt der Lieferung an die Streitkräfte unter zollamtlicher Überwachung. Der Lieferung von Energieerzeugnissen an die ausländischen Streitkräfte oder Hauptquartiere steht die Abgabe an zum Bezug berechtigte Mitglieder der ausländischen Streitkräfte oder Hauptquartiere gegen besondere Gutscheine oder im Rahmen eines Tankkartenverfahrens gleich.
+(1) Unionswaren, die ausländischen Streitkräften
 
-1.
+1. nach Artikel 67 des Zusatzabkommens umsatz- oder verbrauchsteuerfrei oder unter Vergütung der Verbrauchsteuer,
 
-2.
+2. unter den Voraussetzungen des § 1c Absatz 1 des Umsatzsteuergesetzes,
 
-3.
+3. nach § 4 Nummer 7 Satz 1 Buchstabe a des Umsatzsteuergesetzes steuerfrei oder
 
-4.
+4. nach den Vorschriften des Energiesteuergesetzes und der Energiesteuer-Durchführungsverordnung unter Vergütung der Verbrauchsteuer
 
-(2) Absatz 1 gilt entsprechend für Unionswaren, die Hauptquartieren geliefert werden.
+zu ihrem ausschließlichen Gebrauch oder Verbrauch geliefert werden, gehen mit der Übergabe an die Streitkräfte in die Truppenverwendung über und werden wie Nicht-Unionswaren behandelt. Sie stehen ab dem Zeitpunkt der Lieferung an die Streitkräfte unter zollamtlicher Überwachung. Der Lieferung von Energieerzeugnissen an die ausländischen Streitkräfte oder Hauptquartiere steht die Abgabe an zum Bezug berechtigte Mitglieder der ausländischen Streitkräfte oder Hauptquartiere gegen besondere Gutscheine oder im Rahmen eines Tankkartenverfahrens gleich.
 
-1.
+(2) Absatz 1 gilt entsprechend für Unionswaren, die Hauptquartieren
 
-2.
+1. nach den Artikeln 2 und 8 des Hauptquartierprotokolls oder den Artikeln 14 und 15 des Ergänzungsübereinkommens umsatz- oder verbrauchsteuerfrei oder unter Vergütung der Verbrauchsteuer oder
+
+2. nach den Vorschriften des Energiesteuergesetzes und der Energiesteuer-Durchführungsverordnung unter Vergütung der Verbrauchsteuer
+
+geliefert werden.
 
 (3) Unionswaren, die unter Gewährung von Ausfuhrerstattung an die ausländischen Streitkräfte oder Hauptquartiere geliefert werden, gehen mit der Lieferung an die Streitkräfte in die Truppenverwendung über und werden wie Nicht-Unionswaren behandelt. Sie gelten als von den ausländischen Streitkräften oder Hauptquartieren zu ihrer ausschließlichen Verwendung frei von Einfuhrabgaben eingeführt und in die Truppenverwendung übergeführt. Sie stehen ab dem Zeitpunkt der Lieferung an die ausländischen Streitkräfte oder Hauptquartiere unter zollamtlicher Überwachung.
 
@@ -190,25 +206,25 @@ Soweit nichts anderes nachgewiesen ist, wird von Waren im Besitz der ausländisc
 
 (5) Eine Ausfuhr von Waren, die sich in der Truppenverwendung der ausländischen Streitkräfte, der Hauptquartiere oder der Inhaber einer Bewilligung nach § 3 Absatz 2 befinden, in ein Drittland hat in folgenden Fällen in einem zollrechtlichen Versandverfahren zu erfolgen:
 
-1.
+1. auf dem Landweg, wenn ein anderer Mitgliedstaat berührt wird;
 
-2.
+2. auf dem Luftweg, wenn eine Zwischenlandung in einem anderen Mitgliedstaat erfolgt;
 
-3.
+3. auf dem Wasserweg, wenn ein Hafen in einem anderen Mitgliedstaat angelaufen wird.
 
 ### § 14 — Anmeldung und Zollabfertigung zur Ausfuhr in ein Drittland
 
 (1) Die Anmeldung und die Zollabfertigung zur Ausfuhr in ein Drittland erfolgt im Rahmen internationaler Abkommen
 
-1.
+1. schriftlich mit dem Formblatt 302, wenn sich Waren in der Truppenverwendung der ausländischen Streitkräfte oder der Hauptquartiere befinden;
 
-2.
+2. schriftlich mit dem Formblatt 302 oder durch die tatsächliche Ausfuhr in ein Drittland und die Ausfertigung des Formblatts 302, wenn Waren, die sich in der Truppenverwendung der ausländischen Streitkräfte oder der Hauptquartiere befinden, über einen Militärflug- oder -seehafen im Geltungsbereich dieses Gesetzes in ein Drittland ausgeführt werden;
 
-3.
+3. schriftlich mit Ausfuhrgenehmigung oder durch die tatsächliche Ausfuhr in ein Drittland, wenn Waren, die sich in der Truppenverwendung der Mitglieder der ausländischen Streitkräfte oder der Hauptquartiere befinden, in ein Drittland ausgeführt werden;
 
-4.
+4. schriftlich mit Ausfuhrgenehmigung oder durch die Übernahme der Militärpostsendung durch die Militärpostbehörden, wenn Waren, die sich in der Truppenverwendung der Mitglieder der ausländischen Streitkräfte oder der Hauptquartiere befinden, im Militärpostverkehr in ein Drittland ausgeführt werden;
 
-5.
+5. schriftlich mit Einheitspapier, wenn nichtberechtigte Personen im Sinne des § 3 Absatz 2 Waren in ein Drittland ausführen.
 
 (2) Die Ausfuhr von Waren, die sich in der Truppenverwendung der Mitglieder der ausländischen Streitkräfte oder der Hauptquartiere befinden, ist schriftlich mit Ausfuhrgenehmigung anzumelden, wenn die Ausfuhr in ein Drittland Verboten oder Beschränkungen unterliegt. Die Ausfuhrgenehmigung ist zusammen mit den nach den Vorschriften der Verbote und Beschränkungen für die Ausfuhr in ein Drittland erforderlichen Dokumenten der Zollstelle zur Abfertigung vorzulegen.
 
@@ -236,47 +252,73 @@ Soweit nichts anderes nachgewiesen ist, wird von Waren im Besitz der ausländisc
 
 ### § 17 — Pflichten aus der Inanspruchnahme der Truppenverwendung, Zweckwidrige Verwendung
 
-(1) Einfuhrwaren dürfen nur verwendet werden, soweit nicht in der zu diesem Gesetz erlassenen Rechtsverordnung Ausnahmen zugelassen sind.
+(1) Einfuhrwaren dürfen nur
 
-1.
+1. durch die in § 3 Absatz 1 Satz 1 genannten Berechtigten zu deren ausschließlichem Ge- oder Verbrauch im Sinne des Artikels XI des NATO-Truppenstatuts, der Artikel 65 bis 67 des Zusatzabkommens, der Artikel 2 und 8 des Hauptquartierprotokolls, der Artikel 14 bis 16 des Ergänzungsabkommens oder des Artikels 2 des Statusübereinkommens, auch in Verbindung mit Artikel 5 des Gesetzes zum Hauptquartierprotokoll, oder
 
-2.
+2. durch Bewilligungsinhaber im Sinne des § 3 Absatz 2 zur Belieferung der ausländischen Streitkräfte oder der Hauptquartiere nach Maßgabe der Bewilligung
+
+verwendet werden, soweit nicht in der zu diesem Gesetz erlassenen Rechtsverordnung Ausnahmen zugelassen sind.
 
 (2) Eine Verwendung von Einfuhrwaren zu anderen als den in Absatz 1 Nummer 1 genannten Zwecken liegt insbesondere vor, wenn
 
-1.
+1. diese im Fall der Truppenverwendung der Mitglieder der ausländischen Streitkräfte oder der Hauptquartiere abweichend von dem in § 16 Absatz 1 geregelten Verfahren einer nichtberechtigten Person zu anderen Zwecken als der Veredelung (Bearbeitung, Verarbeitung und Ausbesserung) übergeben werden;
 
-2.
+2. diese im Fall der Truppenverwendung der ausländischen Streitkräfte oder der Hauptquartiere abweichend von dem in § 16 Absatz 1 geregelten Verfahren einer nichtberechtigten Person zu anderen Zwecken als der Ausbesserung übergeben werden;
 
-3.
+3. diese im Fall der Truppenverwendung der Mitglieder der ausländischen Streitkräfte oder der Hauptquartiere endgültig aus dem Geltungsbereich dieses Gesetzes in einen anderen Mitgliedstaat ausgeführt werden, ohne dass diese Ausfuhr in unmittelbarem Zusammenhang mit dem Verlust der Rechtsstellung des Mitglieds erfolgt. Dies gilt nicht, wenn unverzüglich eine ordnungsgemäße Zollabfertigung in dem anderen Mitgliedstaat erfolgt. Als endgültig in einen anderen Mitgliedstaat ausgeführt gilt auch eine Einfuhrware, die bei einer Wiedereinfuhr nicht wieder in die Truppenverwendung übergeführt werden kann;
 
-4.
+4. ein Mitglied der ausländischen Streitkräfte oder der Hauptquartiere Waren, die sich in der Truppenverwendung der ausländischen Streitkräfte oder der Hauptquartiere befinden, nach Artikel 65 Absatz 2 des Zusatzabkommens oder den Artikeln 16 und 17 des Ergänzungsabkommens über die festgelegten Rationsmengen (§ 18) hinaus bezieht, ohne die in § 16 Absatz 2 geregelte Gestellungspflicht zu erfüllen;
 
-5.
+5. eine Person ihre Berechtigung zur Inanspruchnahme der Begünstigungen nach § 3 Absatz 1 und § 11 verliert, ohne die in § 16 Absatz 2 geregelte Gestellungspflicht zu erfüllen;
 
-6.
+6. in anderen als den in den Nummern 1 und 2 genannten Fällen eine nichtberechtigte Person Besitz an Einfuhrwaren erlangt, ohne dass das in § 16 Absatz 1 geregelte Verfahren eingehalten wird.
 
 (3) Eine Verwendung von Einfuhrwaren zu anderen als in den in Absatz 1 Nummer 2 genannten Zwecken liegt insbesondere vor, wenn
 
-1.
+1. diese in den Besitz einer nichtberechtigten Person gelangen;
 
-2.
+2. diese nicht innerhalb der in der Bewilligung festgesetzten Frist den ausländischen Streitkräften oder den Hauptquartieren übergeben werden. Der Nichteingang einer Empfangsbestätigung der ausländischen Streitkräfte oder der Hauptquartiere gilt als eine nicht erfolgte Übergabe; dies gilt auch für den Nichteingang einer Empfangsbestätigung in einem zugelassenen Informatikverfahren;
 
-3.
+3. diese an einem in der Bewilligung nicht zugelassenen Ort gelagert werden.
 
 ### § 18 — Rationsmengen
 
 (1) Festgelegte Rationsmengen im Sinne des § 17 Absatz 2 Nummer 4 sind:
 
+| 1. | Zigaretten | 200 Stück je Person und Woche, |  |
+| --- | --- | --- | --- |
+| 2. | Kaffee | 2,5 Kilogramm je Person und Monat, |  |
+| 3. | Kaffee-Extrakte | 250 Gramm je Person und Monat, |  |
+| 4. | Whisky und Gin | 6 Liter je Person und Monat, |  |
+| 5. | Kraftstoff |  |  |
+|  | a) | für Kraftfahrzeuge mit einer Motorleistung von mindestens 44 kW | 400 Liter je Fahrzeug und Monat, |
+|  | b) | für andere Kraftfahrzeuge | 200 Liter je Fahrzeug und Monat, |
+|  | c) | für Motorräder, Motorfahrräder und Motorroller | 80 Liter je Fahrzeug und Monat, |
+|  | d) | für Flugzeuge | 1 600 Liter je Flugzeug und Monat. |
+
 (2) Die ausländischen Streitkräfte oder Hauptquartiere können in Absprache mit dem Bundesministerium der Finanzen die in Absatz 1 genannten Rationsmengen bis zu folgenden Mengen erhöhen:
 
-(3) Abweichend von Absatz 2 können die Behörden der Truppe oder der Hauptquartiere berechtigten Käufern zur Deckung besondere Rationserhöhungen gewähren.
+| 1. | Zigaretten | 300 Stück je Person und Woche, |  |
+| --- | --- | --- | --- |
+| 2. | Kaffee | 3,5 Kilogramm je Person und Monat, |  |
+| 3. | Kaffee-Extrakte | 350 Gramm je Person und Monat, |  |
+| 4. | Whisky und Gin | 8,5 Liter je Person und Monat, |  |
+| 5. | Kraftstoff |  |  |
+|  | a) | für Kraftfahrzeuge mit einer Motorleistung von mindestens 44 kW | 600 Liter je Fahrzeug und Monat, |
+|  | b) | für andere Kraftfahrzeuge | 300 Liter je Fahrzeug und Monat, |
+|  | c) | für Motorräder, Motorfahrräder und Motorroller | 120 Liter je Fahrzeug und Monat, |
+|  | d) | für Flugzeuge | 2 400 Liter je Flugzeug und Monat. |
 
-1.
+(3) Abweichend von Absatz 2 können die Behörden der Truppe oder der Hauptquartiere berechtigten Käufern zur Deckung
 
-2.
+1. eines erhöhten Bedarfs an rationierten Waren an Feiertagen und bei besonderen gesellschaftlichen Anlässen,
 
-3.
+2. eines erhöhten Bedarfs an rationierten Waren, in den Fällen, in denen sich die betreffende Person auf einer genehmigten Reise befindet,
+
+3. eines in Einzelfällen bestehenden höheren persönlichen Bedarfs an Zigaretten
+
+besondere Rationserhöhungen gewähren.
 
 ### § 19 — Abgabenschuld, Abgabenschuldner
 
@@ -288,13 +330,13 @@ Soweit nichts anderes nachgewiesen ist, wird von Waren im Besitz der ausländisc
 
 (4) Abgabenschuldner in den Fällen des Absatzes 2 ist
 
-1.
+1. die Person, die nicht Mitglied der ausländischen Streitkräfte oder der Hauptquartiere ist, welche die Waren, hinsichtlich derer eine Pflicht aus der Truppenverwendung verletzt wurde,
 
-a)
+a) in unmittelbarem Zusammenhang mit der Pflichtverletzung erworben oder in Besitz genommen hat oder im Zeitpunkt der Pflichtverletzung bereits im Besitz hatte, oder
 
-b)
+b) erworben oder in Besitz genommen hat, obwohl sie im Zeitpunkt des Erwerbs oder der Inbesitznahme wusste oder vernünftigerweise hätte wissen können, dass hinsichtlich dieser Ware eine Pflicht aus der Truppenverwendung verletzt wurde;
 
-2.
+2. daneben das Mitglied der ausländischen Streitkräfte oder der Hauptquartiere, das die Pflichtverletzung begangen hat.
 
 ### § 20 — Beendigung vorangegangener Zollverfahren
 
@@ -310,11 +352,13 @@ b)
 
 ### § 22 — Harmonisierungsvorschrift für Waren aus anderen Mitgliedstaaten
 
-(1) Waren der Mitglieder der ausländischen Streitkräfte oder der Hauptquartiere in einem anderen Mitgliedstaat, die dort gelten mit der Einfuhr als in die vorübergehende Verwendung unter vollständiger Befreiung von den Einfuhrabgaben nach den Bestimmungen des Zollkodex der Union, der Delegierten Verordnung zum Zollkodex, der Durchführungsverordnung zum Zollkodex und der Übergangsverordnung zum Zollkodex übergeführt. Diese vorübergehende Verwendung endet auch mit der Ausfuhr in einen anderen Mitgliedstaat.
+(1) Waren der Mitglieder der ausländischen Streitkräfte oder der Hauptquartiere in einem anderen Mitgliedstaat, die dort
 
-1.
+1. nach Artikel XI des NATO-Truppenstatuts, den Artikeln 2 und 8 des Hauptquartierprotokolls oder den Bestimmungen anderer, dem Zusatzabkommen, Ergänzungsabkommen oder dem Statusübereinkommen vergleichbarer völkerrechtlicher Vereinbarungen einfuhrabgabenbegünstigt aus einem Drittland eingeführt, aus einem Mitgliedstaat eingeführt oder bezogen wurden und
 
-2.
+2. nicht zur weiteren Verwendung nach den vorgenannten Bestimmungen in den Geltungsbereich dieses Gesetzes aus einem Mitgliedstaat eingeführt werden,
+
+gelten mit der Einfuhr als in die vorübergehende Verwendung unter vollständiger Befreiung von den Einfuhrabgaben nach den Bestimmungen des Zollkodex der Union, der Delegierten Verordnung zum Zollkodex, der Durchführungsverordnung zum Zollkodex und der Übergangsverordnung zum Zollkodex übergeführt. Diese vorübergehende Verwendung endet auch mit der Ausfuhr in einen anderen Mitgliedstaat.
 
 (2) Absatz 1 findet keine Anwendung, sofern das Recht des anderen Mitgliedstaats abweichende Regelungen für die in Absatz 1 genannten Fälle vorsieht.
 
@@ -330,17 +374,17 @@ Soweit die Artikel 71 bis 73 des Zusatzabkommens für Organisationen, Unternehme
 
 (1) Das Bundesministerium der Finanzen kann zur Durchführung dieses Gesetzes durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf,
 
-1.
+1. das Verfahren der Truppenverwendung einschließlich der Überführung, der Beendigung und des Bewilligungsverfahrens nach § 3 Absatz 2 sowie den Inhalt der Bewilligung näher regeln;
 
-2.
+2. Ausnahmen von den in den §§ 16 und 17 genannten Pflichten zulassen;
 
-3.
+3. Bedingungen definieren, unter denen Waren im Rahmen von Veranstaltungen oder aus dienstlichen oder persönlichen Gründen an nichtberechtigte Personen abgegeben werden können;
 
-4.
+4. die Pflichtverletzungen bestimmen, die sich auf die ordnungsgemäße Inanspruchnahme der Truppenverwendung nicht ausgewirkt haben;
 
-5.
+5. für Personen, die Anspruch auf Versorgung durch die ausländischen Streitkräfte haben, eine vereinfachte und pauschalierte Abgabenerhebung regeln;
 
-6.
+6. die Gleichstellung weiterer Personen oder Personengruppen mit den Personen nach Nummer 5 regeln.
 
 (2) Das Bundesministerium der Finanzen kann durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, für Waren, die im Rahmen der Pflege gesellschaftlicher und dienstlicher Beziehungen von den ausländischen Streitkräften, Hauptquartieren oder ihren Mitgliedern an andere Personen abgegeben werden, Abgabenfreiheit anordnen, wenn die Waren wegen ihrer Beschaffenheit oder ihrer besonderen Widmung nicht mehr am Wirtschaftsverkehr teilnehmen oder wenn es sich um Waren in kleinen Mengen oder von geringem Wert handelt und durch die Abgabenfreiheit schutzwürdige Interessen der inländischen Wirtschaft nicht verletzt werden.
 
@@ -348,21 +392,23 @@ Soweit die Artikel 71 bis 73 des Zusatzabkommens für Organisationen, Unternehme
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1.
+1. entgegen § 13 Absatz 2 Satz 1 eine dort genannte Ware einer neuen zollrechtlichen Bestimmung zuführt oder diese ausführt,
 
-2.
+2. entgegen § 16 Absatz 1 Satz 1, auch in Verbindung mit § 16 Absatz 2, eine Anzeige nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet oder eine Einfuhrware nicht oder nicht rechtzeitig gestellt,
 
-3.
+3. entgegen § 16 Absatz 3 eine Einfuhrware übergibt,
 
-4.
+4. entgegen § 17 Absatz 1 eine Einfuhrware verwendet oder
 
-5.
+5. einer Rechtsverordnung nach § 25 Absatz 1 Nummer 1, 3, 5 oder 6 oder einer vollziehbaren Anordnung aufgrund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
 
-(2) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Union zuwiderhandelt, die inhaltlich soweit eine Rechtsverordnung nach Absatz 4 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
+(2) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Union zuwiderhandelt, die inhaltlich
 
-1.
+1. einem in Absatz 1 Nummer 1 bis 4 bezeichneten Gebot oder Verbot entspricht oder
 
-2.
+2. einer Regelung entspricht, zu der die in Absatz 1 Nummer 5 genannten Vorschriften ermächtigen,
+
+soweit eine Rechtsverordnung nach Absatz 4 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
 
 (3) Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu dreißigtausend Euro geahndet werden.
 

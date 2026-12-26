@@ -3,6 +3,7 @@
 **Abkürzung:** FahrlPrüfV
 **Ausfertigungsdatum:** 2018-01-02
 **Stand:** Zuletzt geändert durch Art. 5 V v. 18.3.2022 I 498
+**Hinweis:** Ersetzt V 9231-7-10 v. 19.6.2012 I 1302 (FahrlPrüfO 2012); Mittelbare Änderung durch Art. 2a V v. 23.12.2019 I 2937; 2020 I 525 ist berücksichtigt
 
 ---
 
@@ -29,6 +30,8 @@ Für die Fahrlehrerprüfung (§ 2 Absatz 1 Satz 1 Nummer 9, § 8 des Fahrlehrerg
 3. ein Mitglied mit abgeschlossenem Hochschulstudium mit bildungswissenschaftlichem Schwerpunkt und Diplom oder gleichwertigem Studienabschluss und
 
 4. ein Fahrlehrer, der die Fahrlehrerlaubnis der von dem Bewerber beantragten Klasse besitzt, und mindestens drei Jahre lang hauptberuflich Fahrschüler theoretisch und praktisch ausgebildet hat.
+
+Jedes Mitglied des Prüfungsausschusses muss eine Fahrerlaubnis besitzen.
 
 (3) Abweichend von Absatz 2 Satz 1 Nummer 4 kann ein Fahrlehrer, der aus gesundheitlichen Gründen eine danach erforderliche Fahrlehrerlaubnis nicht mehr besitzt, dem Prüfungsausschuss weiterhin angehören, wenn er für diese Aufgabe körperlich und geistig geeignet ist.
 
@@ -73,6 +76,14 @@ Für die Fahrlehrerprüfung (§ 2 Absatz 1 Satz 1 Nummer 9, § 8 des Fahrlehrerg
 7. Geschwister der Eltern,
 
 8. Personen, die durch ein auf längere Dauer angelegtes Pflegeverhältnis mit häuslicher Gemeinschaft wie Eltern und Kind miteinander verbunden sind (Pflegeeltern und Pflegekinder).
+
+Angehörige sind die in Satz 1 aufgeführten Personen auch dann, wenn hinsichtlich des Satzes 1 der:
+
+1. Nummer 2, 3 oder 6 die die Beziehung begründende Ehe nicht mehr besteht,
+
+2. Nummer 3 bis 7 die Verwandtschaft oder Schwägerschaft durch Annahme als Kind erloschen ist,
+
+3. Nummer 8 die häusliche Gemeinschaft nicht mehr besteht, sofern die Personen weiterhin wie Eltern und Kind miteinander verbunden sind.
 
 (3) Hält sich ein Mitglied des Prüfungsausschusses für ausgeschlossen oder bestehen Zweifel, ob die Voraussetzungen des Absatzes 1 gegeben sind, oder behauptet ein Fahrlehreranwärter oder ein Bewerber das Vorliegen der in Absatz 1 genannten Gründe, ist dies dem vorsitzenden Mitglied des Ausschusses mitzuteilen. Der Ausschuss entscheidet über den Ausschluss. Der Betroffene darf an dieser Entscheidung nicht mitwirken.
 
@@ -162,13 +173,25 @@ In den Prüfungen und Lehrproben hat der Fahrlehreranwärter oder der Bewerber u
 
 (2) Die Dauer der Prüfung beträgt mindestens für die Fahrlehrerlaubnis der
 
-Klasse A 60 Minuten,
+Klasse A
 
-Klasse BE 60 Minuten,
+|  | 60 Minuten, |
+| --- | --- |
 
-Klasse CE 90 Minuten,
+Klasse BE
 
-Klasse DE 90 Minuten.
+|  | 60 Minuten, |
+| --- | --- |
+
+Klasse CE
+
+|  | 90 Minuten, |
+| --- | --- |
+
+Klasse DE
+
+|  | 90 Minuten. |
+| --- | --- |
 
 (3) Die Prüfungsfahrt soll beendet werden, sobald sich herausstellt, dass der Fahrlehreranwärter oder Bewerber den Anforderungen der Prüfung nicht gerecht wird.
 
@@ -180,11 +203,15 @@ a) je eine Aufgabe aus den Kompetenzbereichen „Verkehrsverhalten“, „Recht�
 
 b) eine Aufgabe aus den Kompetenzbereichen „Erziehen“ oder „Beurteilen“
 
+zu bearbeiten.
+
 (2) Bei Erweiterungsprüfungen hat der Bewerber um die Fahrlehrerlaubnisklassen A, CE und DE innerhalb von zweieinhalb Zeitstunden
 
 a) eine Aufgabe aus den Kompetenzbereichen „Verkehrsverhalten“ oder „Recht“ und
 
 b) eine Aufgabe aus den Kompetenzbereichen „Technik“, „Erziehen“, „Unterrichten, Ausbilden und Weiterbilden“ oder „Beurteilen“
+
+zu bearbeiten.
 
 (3) Die schriftlichen Arbeiten sind vom fachlich zuständigen Prüfungsausschussmitglied und einem weiteren Mitglied zu bewerten. § 19 ist anzuwenden.
 
@@ -208,6 +235,8 @@ In der Lehrprobe im fahrpraktischen Unterricht hat der Fahrlehreranwärter in et
 
 ### § 19 — Bewertung
 
+(1) Die Leistungen in den Prüfungen und Lehrproben sind nach folgenden Noten zu bewerten: Sehr gut (1), wenn die Leistung den Anforderungen in besonderem Maße entspricht, gut (2), wenn die Leistung den Anforderungen voll entspricht, befriedigend (3), wenn die Leistung im Allgemeinen den Anforderungen entspricht, ausreichend (4), wenn die Leistung zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht, mangelhaft (5), wenn die Leistung den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden können, ungenügend (6), wenn die Leistung den Anforderungen nicht entspricht und selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden können.
+
 (2) Bei der Bewertung der Leistungen sind neben Kenntnissen und Fähigkeiten auch Form und Ausdrucksweise zu berücksichtigen.
 
 (3) Ergeben die Einzelleistungen und die Bewertung bei der Fachkundeprüfung durch die Mitglieder des Prüfungsausschusses einen Mittelwert, so werden Dezimalstellen bis 0,49 abgerundet und ab 0,50 aufgerundet.
@@ -215,6 +244,8 @@ In der Lehrprobe im fahrpraktischen Unterricht hat der Fahrlehreranwärter in et
 (4) Die Leistungen in allen Prüfungen und Lehrproben (§ 14) müssen mindestens mit der Note „ausreichend“ bewertet sein.
 
 (5) Bei der Fachkundeprüfung wird eine mangelhafte Leistung im schriftlichen Teil durch eine mindestens befriedigende Leistung im mündlichen Teil, eine mangelhafte Leistung im mündlichen Teil durch eine mindestens befriedigende Leistung im schriftlichen Teil ausgeglichen.
+
+> (+++ § 19: Zur Anwendung vgl. § 16 Abs. 3 +++) (+++ § 19 Abs. 2: Zur Anwendung vgl. § 20 Abs. 2 +++)
 
 ### § 20 — Entscheidung über die Prüfungen und Lehrproben
 

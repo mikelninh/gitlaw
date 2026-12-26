@@ -2,7 +2,7 @@
 
 **Abkürzung:** BNotO
 **Ausfertigungsdatum:** 1937-02-13
-**Stand:** Zuletzt geändert durch Art. 12 G v. 23.10.2024 I Nr. 323
+**Stand:** Zuletzt geändert durch Art. 3 G v. 16.7.2026 I Nr. 212
 
 ---
 
@@ -30,11 +30,13 @@ Die Notare unterstehen, soweit nichts anderes bestimmt ist, ausschließlich den 
 
 ### § 4 — Bedürfnis für die Bestellung eines Notars
 
-Es werden so viele Notare bestellt, wie es den Erfordernissen einer geordneten Rechtspflege entspricht. Dabei sind insbesondere das Bedürfnis nach einer angemessenen Versorgung der Rechtsuchenden mit notariellen Leistungen und die Wahrung einer geordneten Altersstruktur der Angehörigen des Berufs zu berücksichtigen.
+(1) Es werden so viele Notare bestellt, wie es den Erfordernissen einer geordneten Rechtspflege entspricht. Dabei sind insbesondere das Bedürfnis nach einer angemessenen Versorgung der Rechtsuchenden mit notariellen Leistungen und die Wahrung einer geordneten Altersstruktur der Angehörigen des Berufs zu berücksichtigen.
+
+(2) Bei der Ermittlung des Bedürfnisses an Stellen für Anwaltsnotare sind auch diejenigen Stellen zu berücksichtigen, deren Amtsinhaber das 70. Lebensjahr im laufenden oder folgenden Kalenderjahr vollenden oder bei denen eine nach den §§ 48b und 48c verlängerte Amtszeit in diesem Zeitraum endet.
 
 ### § 4a — Bewerbung
 
-(1) Notarstellen sind auszuschreiben. Dies gilt nicht bei erneuten Bestellungen nach Amtsniederlegungen im Rahmen des § 48b Absatz 2 Satz 1 oder des § 48c Absatz 3 Satz 1.
+(1) Notarstellen sind auszuschreiben. Dies gilt nicht bei erneuten Bestellungen nach Amtsniederlegungen im Rahmen des § 48d Absatz 2 Satz 1 oder des § 48e Absatz 3 Satz 1.
 
 (2) Bewerbungen sind innerhalb der in der Ausschreibung gesetzten oder der von der Landesjustizverwaltung allgemein bekanntgegebenen Frist einzureichen.
 
@@ -68,17 +70,29 @@ Zum hauptberuflichen Notar soll nur bestellt werden, wer bei Ablauf der Bewerbun
 
 1. mindestens fünf Jahre in nicht unerheblichem Umfang für verschiedene Auftraggeber rechtsanwaltlich tätig war,
 
-2. die Tätigkeit nach Nummer 1 seit mindestens drei Jahren ohne Unterbrechung in dem vorgesehenen Amtsbereich ausübt,
+2. die Tätigkeit nach Nummer 1 seit mindestens zwei Jahren ohne Unterbrechung in dem vorgesehenen Amtsbereich ausübt,
 
 3. die notarielle Fachprüfung nach § 7a bestanden hat und
 
-4. ab dem auf das Bestehen der notariellen Fachprüfung folgenden Kalenderjahr im Umfang von jährlich mindestens 15 Zeitstunden an notarspezifischen Fortbildungsveranstaltungen der Notarkammern oder der Berufsorganisationen teilgenommen hat.
+4. im Umfang von mindestens 15 Zeitstunden je vollem Kalenderjahr, das auf das Bestehen der notariellen Fachprüfung gefolgt ist, an notarspezifischen Fortbildungsveranstaltungen der Notarkammern oder der Berufsorganisationen teilgenommen hat.
 
-(2) Bei der Tätigkeit nach Absatz 1 Nummer 1 und 2 bleiben Unterbrechungen auf Grund von Ereignissen des täglichen Lebens außer Betracht. Auf Antrag werden auf die Tätigkeit nach Absatz 1 Nummer 1 Unterbrechungen oder Einschränkungen der Tätigkeit wegen einer Schwangerschaft oder wegen der Betreuung von Kindern oder pflegebedürftigen nahen Angehörigen (§ 7 Absatz 3 des Pflegezeitgesetzes) bis zu einer Gesamtdauer von einem Jahr angerechnet. Für die Tätigkeit nach Absatz 1 Nummer 2 gelten die in Satz 2 genannten Zeiten für die Dauer von bis zu einem Jahr nicht als Unterbrechung.
+Sind zwischen dem Bestehen der notariellen Fachprüfung und dem Ablauf der Bewerbungsfrist mehr als fünf volle Kalenderjahre vergangen, so ist es abweichend von Satz 1 Nummer 4 ausreichend, wenn in den letzten fünf Jahren vor dem Ablauf der Bewerbungsfrist an notarspezifischen Fortbildungsveranstaltungen im Umfang von insgesamt 75 Zeitstunden teilgenommen wurde.
 
-(3) Von der Voraussetzung nach Absatz 1 Nummer 2 kann insbesondere abgesehen werden, wenn keine Bewerbung dieser Voraussetzung genügt, jedoch eine sich bewerbende Person die Tätigkeit nach Absatz 1 Nummer 1 jeweils ohne Unterbrechung entweder seit mindestens zwei Jahren in dem vorgesehenen Amtsbereich oder seit mindestens drei Jahren in einem Amtsgerichtsbezirk ausübt, der innerhalb desselben Landes an den Amtsgerichtsbezirk angrenzt, in dem die ausgeschriebene Notarstelle gelegen ist. Absatz 2 gilt entsprechend.
+(2) Bei der Tätigkeit nach Absatz 1 Nummer 1 und 2 bleiben Unterbrechungen auf Grund von Ereignissen des täglichen Lebens außer Betracht.
 
-(4) Die Bestellung zum Anwaltsnotar setzt zudem eine hinreichende Vertrautheit mit der notariellen Berufspraxis voraus. Diese ist in der Regel gegeben, wenn nach Bestehen der notariellen Fachprüfung 160 Stunden Praxisausbildung bei einem Notar durchlaufen wurden, der von der für den vorgesehenen Amtsbereich zuständigen Notarkammer bestimmt wurde. Die Praxisausbildung kann um bis zu 80 Stunden verkürzt werden, wenn vergleichbare Erfahrungen durch eine Tätigkeit als Notarvertretung oder als Notariatsverwalter oder durch die erfolgreiche Teilnahme an Praxislehrgängen der Notarkammern oder der Berufsorganisationen erworben wurden. Die Einzelheiten zu den Sätzen 1 bis 3 regelt die Notarkammer in einer Ausbildungsordnung, die der Genehmigung der Landesjustizverwaltung bedarf.
+(3) Auf Antrag werden auf die Tätigkeit nach Absatz 1 Satz 1 Nummer 1 Unterbrechungen oder Einschränkungen der Tätigkeit wegen der folgenden Zeiten bis zu einer Gesamtdauer von einem Jahr angerechnet:
+
+1. Zeiten von Beschäftigungsverboten nach den §§ 3 bis 6, 10 Absatz 1, § 13 Absatz 1 Nummer 3 und § 16 des Mutterschutzgesetzes,
+
+2. Zeiten der Betreuung von Kindern nach § 15 des Bundeselterngeld- und Elternzeitgesetzes und
+
+3. Zeiten der Betreuung von pflegebedürftigen nahen Angehörigen nach den §§ 2 und 4 Absatz 1 Satz 1 und 3 in Verbindung mit § 7 Absatz 3 des Pflegezeitgesetzes.
+
+(4) Die in Absatz 3 genannten Zeiten gelten nicht als Unterbrechung im Sinne von Absatz 1 Satz 1 Nummer 2.
+
+(5) Von der Voraussetzung nach Absatz 1 Satz 1 Nummer 2 kann insbesondere abgesehen werden, wenn keine Bewerbung diese Voraussetzung erfüllt, jedoch eine sich bewerbende Person die Tätigkeit nach Absatz 1 Satz 1 Nummer 1 seit mindestens zwei Jahren ohne Unterbrechung in einem Amtsgerichtsbezirk ausübt, der innerhalb desselben Landes an den Amtsgerichtsbezirk angrenzt, in dem die ausgeschriebene Notarstelle gelegen ist. Die Absätze 2 bis 4 gelten entsprechend.
+
+(6) Die Bestellung zum Anwaltsnotar setzt zudem eine hinreichende Vertrautheit mit der notariellen Berufspraxis voraus. Diese ist in der Regel gegeben, wenn nach Bestehen der notariellen Fachprüfung 160 Stunden Praxisausbildung bei einem Notar durchlaufen wurden, der von der für den vorgesehenen Amtsbereich zuständigen Notarkammer bestimmt wurde. An die Stelle der Praxisausbildung nach Satz 2 können Tätigkeiten als Notarvertretung oder als Notariatsverwalter treten. Die Einzelheiten zu den Sätzen 1 bis 3 regelt die Notarkammer in einer Ausbildungsordnung, die der Genehmigung der Landesjustizverwaltung bedarf.
 
 ### § 6 — Auswahl bei mehreren geeigneten Personen; Verordnungsermächtigung
 
@@ -122,7 +136,7 @@ Zum hauptberuflichen Notar soll nur bestellt werden, wer bei Ablauf der Bewerbun
 
 ### § 7a — Notarielle Fachprüfung; Verordnungsermächtigung
 
-(1) Zur notariellen Fachprüfung wird auf Antrag zugelassen, wer seit drei Jahren zur Rechtsanwaltschaft zugelassen ist und die Befähigung zum Richteramt nach dem Deutschen Richtergesetz besitzt.
+(1) Zur notariellen Fachprüfung wird auf Antrag zugelassen, wer die Befähigung zum Richteramt nach dem Deutschen Richtergesetz besitzt.
 
 (2) Die notarielle Fachprüfung dient dem Nachweis, dass und in welchem Grad ein Rechtsanwalt für die Ausübung des notariellen Amtes als Anwaltsnotar fachlich geeignet ist. Sie gliedert sich in einen schriftlichen und einen mündlichen Teil.
 
@@ -134,7 +148,7 @@ Zum hauptberuflichen Notar soll nur bestellt werden, wer bei Ablauf der Bewerbun
 
 (6) Die schriftliche Prüfung ist mit einem Anteil von 75 Prozent, die mündliche Prüfung ist mit einem Anteil von 25 Prozent bei dem Ergebnis der notariellen Fachprüfung zu berücksichtigen. Die notarielle Fachprüfung ist bestanden, wenn der Prüfling mindestens die Gesamtpunktzahl 4,00 erreicht hat.
 
-(7) Ist die Prüfung nicht bestanden oder für nicht bestanden erklärt worden, kann sie einmal wiederholt werden. Eine bestandene Prüfung kann mit dem Ziel der Notenverbesserung einmal wiederholt werden.
+(7) Ist die Prüfung nicht bestanden oder für nicht bestanden erklärt worden, kann sie zweimal wiederholt werden. Eine bestandene Prüfung kann mit dem Ziel der Notenverbesserung einmal wiederholt werden.
 
 ### § 7b — Schriftliche Prüfung
 
@@ -164,9 +178,11 @@ Zum hauptberuflichen Notar soll nur bestellt werden, wer bei Ablauf der Bewerbun
 
 ### § 7e — Rücktritt; Versäumnis
 
-(1) Die Prüfung gilt als nicht bestanden, wenn der Prüfling ohne genügende Entschuldigung nach der Zulassung zur Prüfung zurücktritt, eine Aufsichtsarbeit nicht oder nicht rechtzeitig abgibt oder zum Termin für die mündliche Prüfung nicht oder nicht rechtzeitig erscheint.
+(1) Die Prüfung gilt als abgelegt und nicht bestanden, wenn der Prüfling nach der Zulassung zur Prüfung ohne genügende Entschuldigung zurücktritt, eine Aufsichtsarbeit nicht oder nicht rechtzeitig abgibt oder zum Termin für die mündliche Prüfung nicht oder nicht rechtzeitig erscheint.
 
-(2) Wer nachweist, dass er aus einem von ihm nicht zu vertretenden Grund verhindert war, eine oder mehrere Aufsichtsarbeiten anzufertigen oder rechtzeitig abzugeben, kann die fehlenden Aufsichtsarbeiten erneut anfertigen; die bereits erbrachten Prüfungsleistungen bleiben unberührt. Wer nachweist, dass er aus einem von ihm nicht zu vertretenden Grund die mündliche Prüfung ganz oder teilweise versäumt hat, kann diese nachholen.
+(2) Die Prüfung gilt als nicht abgelegt, wenn der Prüfling nach der Zulassung zur Prüfung zurücktritt und hierfür genügende Entschuldigungsgründe nachweist. Im Fall des Satzes 1 hat der Prüfling in der Rücktrittserklärung anzugeben, ob die Teilnahme an der Prüfung im nächsten oder im übernächsten Prüfungstermin beabsichtigt ist.
+
+(3) Wer nachweist, dass er aus einem von ihm nicht zu vertretenden Grund verhindert war, eine oder mehrere Aufsichtsarbeiten anzufertigen oder rechtzeitig abzugeben, kann die fehlenden Aufsichtsarbeiten erneut anfertigen; die bereits erbrachten Prüfungsleistungen bleiben unberührt. Wer nachweist, dass er aus einem von ihm nicht zu vertretenden Grund die mündliche Prüfung ganz oder teilweise versäumt hat, kann diese nachholen.
 
 ### § 7f — Täuschungsversuche; Ordnungsverstöße
 
@@ -196,13 +212,17 @@ Zum hauptberuflichen Notar soll nur bestellt werden, wer bei Ablauf der Bewerbun
 
 3. sonstige Personen, die eine den in den Nummern 1 und 2 genannten Personen gleichwertige Befähigung haben, im Einvernehmen mit dem Bundesministerium der Justiz und für Verbraucherschutz und den Landesjustizverwaltungen, in deren Bereich Anwaltsnotare bestellt werden.
 
+Erneute Bestellungen sind möglich. Die Bestellung kann aus wichtigem Grund widerrufen werden. Mit Vollendung des 70. Lebensjahres scheiden die Prüfenden aus; unberührt hiervon bleibt die Mitwirkung in einem Widerspruchsverfahren.
+
 (7) Die Prüfenden sind bei Prüfungsentscheidungen sachlich unabhängig und an Weisungen nicht gebunden. Im Übrigen unterstehen sie in ihrer Eigenschaft als Prüfende der Aufsicht des Prüfungsamtes. Für die Prüfenden gilt Absatz 4 Satz 6 und 7 entsprechend.
 
 ### § 7h — Gebühren
 
-(1) Für die Prüfung und für das erfolglose Widerspruchsverfahren sind Gebühren an die Bundesnotarkammer zu zahlen. Die Zulassung zur Prüfung erfolgt erst, wenn die Prüfungsgebühren bei der Bundesnotarkammer eingegangen sind. Tritt der Prüfling vor Antritt der Prüfung zurück, wird die Gebühr für die Prüfung zu drei Vierteln erstattet. Tritt der Prüfling bis zum Ende der Bearbeitungszeit für die letzte Aufsichtsarbeit zurück, ist die Gebühr zur Hälfte zu erstatten. Eine Erstattung von Gebühren im Fall des § 7f ist ausgeschlossen.
+(1) Für die Prüfung und für das erfolglose Widerspruchsverfahren sind Gebühren an die Bundesnotarkammer zu zahlen. Die Zulassung zur Prüfung erfolgt erst, wenn die Prüfungsgebühren bei der Bundesnotarkammer eingegangen sind.
 
-(2) Die Bundesnotarkammer bestimmt die Höhe der Gebühren nach Absatz 1, die Einzelheiten der Gebührenerhebung, die Vergütung der Leitung und der Bediensteten des Prüfungsamtes sowie die Entschädigung und den Auslagenersatz der Mitglieder der Aufgabenkommission, der Mitglieder des Verwaltungsrats und der Prüfenden durch Satzung, die der Genehmigung des Bundesministeriums der Justiz und für Verbraucherschutz bedarf.
+(2) Tritt der Prüfling vor Antritt der Prüfung zurück, wird die Gebühr für die Prüfung zu drei Vierteln erstattet. Abweichend von Satz 1 können die Gebühren für die Prüfung einbehalten werden und mit den Gebühren für den nächsten Prüfungstermin verrechnet werden, wenn der Prüfling vor Antritt der Prüfung nach § 7e Absatz 2 Satz 1 entschuldigt zurückgetreten ist und die Rücktrittserklärung die Absichtserklärung nach § 7e Absatz 2 Satz 2 enthält. Wird in diesem Fall die Prüfung weder im nächsten noch im übernächsten Prüfungstermin abgelegt, ist Satz 1 anzuwenden. Tritt der Prüfling bis zum Ende der Bearbeitungszeit für die letzte Aufsichtsarbeit zurück, ist die Gebühr zur Hälfte zu erstatten. Eine Erstattung von Gebühren im Fall des § 7f ist ausgeschlossen.
+
+(3) Die Bundesnotarkammer bestimmt die Höhe der Gebühren nach Absatz 1, die Einzelheiten der Gebührenerhebung, die Vergütung der Leitung und der Bediensteten des Prüfungsamtes sowie die Entschädigung und den Auslagenersatz der Mitglieder der Aufgabenkommission, der Mitglieder des Verwaltungsrats und der Prüfenden durch Satzung, die der Genehmigung des Bundesministeriums der Justiz und für Verbraucherschutz bedarf.
 
 ### § 7i — Verordnungsermächtigung zur notariellen Fachprüfung
 
@@ -219,6 +239,8 @@ Das Bundesministerium der Justiz und für Verbraucherschutz regelt durch Rechtsv
 1. zur Übernahme einer Nebenbeschäftigung gegen Vergütung, insbesondere zu einer gewerblichen Tätigkeit,
 
 2. zum Eintritt in den Vorstand, Aufsichtsrat, Verwaltungsrat oder in ein sonstiges Organ einer auf Erwerb gerichteten Gesellschaft, Genossenschaft oder eines in einer anderen Rechtsform betriebenen wirtschaftlichen Unternehmens.
+
+Die Genehmigung ist zu versagen, wenn die Tätigkeit nach Satz 1 mit dem öffentlichen Amt des Notars nicht vereinbar ist oder das Vertrauen in seine Unabhängigkeit oder Unparteilichkeit gefährden kann. Vor der Entscheidung über die Genehmigung ist die Notarkammer anzuhören. Die Genehmigung kann mit Nebenbestimmungen verbunden werden.
 
 (4) Nicht genehmigungspflichtig ist die Übernahme des Amtes als Testamentsvollstrecker, Insolvenzverwalter, Schiedsrichter oder Vormund oder einer ähnlichen auf behördlicher Anordnung beruhenden Stellung sowie eine wissenschaftliche, künstlerische oder Vortragstätigkeit.
 
@@ -260,6 +282,8 @@ Das Bundesministerium der Justiz und für Verbraucherschutz regelt durch Rechtsv
 
 4. der Wohnsitz oder Sitz eines Gesellschafters der betroffenen juristischen Person oder rechtsfähigen Personengesellschaft, sofern die Eigenschaft als Gesellschafter aus dem Handelsregister oder einem vergleichbaren Register ersichtlich ist.
 
+Absatz 1 Satz 2 gilt entsprechend.
+
 (4) Urkundstätigkeiten außerhalb des Amtsbereichs hat der Notar der Aufsichtsbehörde oder nach deren Bestimmung der Notarkammer, der er angehört, unverzüglich und unter Angabe der Gründe mitzuteilen.
 
 ### § 11 — Amtsbezirk
@@ -285,6 +309,10 @@ Der Notar ist befugt, einen im Ausland bestellten Notar auf dessen Ersuchen bei 
 ### § 13 — Vereidigung
 
 (1) Nach Aushändigung der Bestellungsurkunde hat der Notar folgenden Eid zu leisten:
+
+"Ich schwöre bei Gott, dem Allmächtigen und Allwissenden, die verfassungsmäßige Ordnung zu wahren und die Amtspflichten eines Notars gewissenhaft und unparteiisch zu erfüllen, so wahr mir Gott helfe!"
+
+Wird der Eid von einer Notarin geleistet, so treten an die Stelle der Wörter "eines Notars" die Wörter "einer Notarin".
 
 (2) Gestattet ein Gesetz den Mitgliedern einer Religionsgesellschaft, an Stelle der Worte "Ich schwöre" andere Beteuerungsformeln zu gebrauchen, so kann der Notar, der Mitglied einer solchen Religionsgesellschaft ist, diese Beteuerungsformel sprechen. Der Eid kann auch ohne religiöse Beteuerung geleistet werden.
 
@@ -400,6 +428,8 @@ Der Notar ist befugt, einen im Ausland bestellten Notar auf dessen Ersuchen bei 
 
 3. Ersatzansprüche wegen Veruntreuung durch Personal des Notars, soweit nicht der Notar wegen fahrlässiger Verletzung seiner Amtspflicht zur Überwachung des Personals in Anspruch genommen wird.
 
+Ist bei Vorliegen einer Amtspflichtverletzung nur streitig, ob der Ausschlußgrund gemäß Nummer 1 vorliegt, und lehnt der Berufshaftpflichtversicherer deshalb die Regulierung ab, hat er gleichwohl bis zur Höhe der für den Versicherer, der Schäden aus vorsätzlicher Handlung deckt, geltenden Mindestversicherungssumme zu leisten. Soweit der Berufshaftpflichtversicherer den Ersatzberechtigten befriedigt, geht der Anspruch des Ersatzberechtigten gegen den Notar, die Notarkammer, den Versicherer gemäß § 67 Abs. 3 Nr. 3 oder einen sonstigen Ersatzberechtigten auf ihn über. Der Berufshaftpflichtversicherer kann von den Personen, für deren Verpflichtungen er gemäß Satz 2 einzustehen hat, wie ein Beauftragter Ersatz seiner Aufwendungen verlangen.
+
 (3) Die Mindestversicherungssumme beträgt 500.000 Euro für jeden Versicherungsfall. Die Leistungen des Versicherers für alle innerhalb eines Versicherungsjahres verursachten Schäden dürfen auf den doppelten Betrag der Mindestversicherungssumme begrenzt werden. Der Versicherungsvertrag muß dem Versicherer die Verpflichtung auferlegen, der Landesjustizverwaltung und der Notarkammer den Beginn und die Beendigung oder Kündigung des Versicherungsvertrages sowie jede Änderung des Versicherungsvertrages, die den vorgeschriebenen Versicherungsschutz beeinträchtigt, unverzüglich mitzuteilen. Im Versicherungsvertrag kann vereinbart werden, daß sämtliche Amtspflichtverletzungen bei der Erledigung eines einheitlichen Amtsgeschäftes, mögen diese auf dem Verhalten des Notars oder einer von ihm herangezogenen Hilfsperson beruhen, als ein Versicherungsfall gelten.
 
 (4) Die Vereinbarung eines Selbstbehaltes bis zu einem Prozent der Mindestversicherungssumme ist zulässig.
@@ -431,6 +461,8 @@ Der Notar ist befugt, einen im Ausland bestellten Notar auf dessen Ersuchen bei 
 1. Bescheinigungen über eine Vertretungsberechtigung sowie
 
 2. Bescheinigungen über das Bestehen oder den Sitz einer juristischen Person oder rechtsfähigen Personengesellschaft, die Änderung der Firma oder des Namens, eine Umwandlung oder sonstige rechtserhebliche Umstände auszustellen,
+
+wenn sich diese Umstände aus einer Eintragung im Handelsregister oder in einem ähnlichen Register ergeben. Die Bescheinigung hat die gleiche Beweiskraft wie ein Zeugnis des Registergerichts.
 
 (2) Der Notar darf die Bescheinigung nur ausstellen, wenn er sich zuvor über die Eintragung Gewißheit verschafft hat, die auf Einsichtnahme in das Register oder in eine beglaubigte Abschrift hiervon beruhen muß. Er hat den Tag der Einsichtnahme in das Register oder den Tag der Ausstellung der Abschrift in der Bescheinigung anzugeben.
 
@@ -540,6 +572,8 @@ Der Notar hat der Aufsichtsbehörde sowie derjenigen Notarkammer, in deren Bezir
 
 3. Wissensdaten oder andere Vorkehrungen, die zum Schutz des Zentralen Vorsorgeregisters, des Zentralen Testamentsregisters, des Elektronischen Urkundenarchivs, des Elektronischen Notariatsaktenspeichers, des besonderen elektronischen Notariatspostfachs, des Videokommunikationssystems für Urkundstätigkeiten oder des Signatursystems nach § 78 Absatz 1 Satz 2 Nummer 11 vor unbefugtem Zugang vorgesehen sind, missbraucht, manipuliert oder Unbefugten zugänglich geworden sind.
 
+Im Fall des Satzes 1 Nummer 2 hat der Notar außerdem unverzüglich eine Sperrung des qualifizierten Zertifikats bei dem Vertrauensdiensteanbieter zu veranlassen und den Nachweis über die Sperrung mit der Mitteilung nach Satz 1 vorzulegen. Im Fall des Satzes 1 Nummer 3 hat die Notarkammer unverzüglich die Bundesnotarkammer zu unterrichten, wenn die Sicherheit der dort genannten Einrichtungen auch im Hinblick auf die von anderen Stellen übermittelten oder verwahrten Daten betroffen sein könnte.
+
 ## Abschnitt 4a: Führung der Akten und Verzeichnisse
 
 ### § 35 — Führung der Akten und Verzeichnisse
@@ -574,6 +608,8 @@ Der Notar hat der Aufsichtsbehörde sowie derjenigen Notarkammer, in deren Bezir
 
 4. die Voraussetzungen, unter denen die durch oder auf Grund eines Gesetzes vorgesehene Übertragung eines in Papierform vorliegenden Schriftstücks in die elektronische Form unterbleiben kann.
 
+Bei der Bemessung der Aufbewahrungsfristen nach Satz 2 Nummer 2 ist insbesondere der Zweck der Verfügbarkeit der Akten und Verzeichnisse im Hinblick auf die Bedürfnisse einer geordneten Rechtspflege sowie der Umstand zu berücksichtigen, dass bei Amtshaftungsansprüchen die Möglichkeit der Sachaufklärung gegeben bleibt.
+
 (2) Die Rechtsverordnung kann vorsehen, dass neben den für das Auffinden von Urkunden erforderlichen Eintragungen weitere Angaben in das Urkundenverzeichnis eingetragen werden können oder sollen. Sie kann zudem nähere Bestimmungen treffen über die Verwendung der im Urkundenverzeichnis gespeicherten Daten
 
 1. im elektronischen Rechtsverkehr mit Gerichten, Behörden und Dritten,
@@ -594,7 +630,7 @@ Will sich der Notar länger als eine Woche von seinem Amtssitz entfernen oder is
 
 (1) Die Aufsichtsbehörde kann dem Notar auf seinen Antrag für die Zeit seiner Abwesenheit oder Verhinderung eine Notarvertreterin oder einen Notarvertreter (Notarvertretung) bestellen. Die Bestellung kann auch von vornherein für alle Vertretungsfälle ausgesprochen werden, die während eines bestimmten Zeitraums eintreten (ständige Vertretung). Für die Zeit der Abwesenheit oder Verhinderung auch der ständigen Vertretung kann eine weitere, auch ständige Vertretung bestellt werden. Zudem kann im Fall der Bestellung einer ständigen Vertretung ein einem Notar zugewiesener Notarassessor als weitere, auch ständige Vertretung bestellt werden.
 
-(2) Im Fall der vorläufigen Amtsenthebung kann eine Vertretung auch von Amts wegen bestellt werden. Dies gilt auch, wenn ein Notar es unterlässt, einen Antrag nach Absatz 1 oder nach § 48c zu stellen, obwohl er aus gesundheitlichen Gründen zur ordnungsgemäßen Ausübung seines Amtes vorübergehend unfähig ist.
+(2) Im Fall der vorläufigen Amtsenthebung kann eine Vertretung auch von Amts wegen bestellt werden. Dies gilt auch, wenn ein Notar es unterlässt, einen Antrag nach Absatz 1 oder nach § 48e zu stellen, obwohl er aus gesundheitlichen Gründen zur ordnungsgemäßen Ausübung seines Amtes vorübergehend unfähig ist.
 
 (3) Zur Vertretung darf nur bestellt werden, wer im Sinne des § 5 Absatz 1 und 2 persönlich und im Sinne des § 5 Absatz 5 fachlich geeignet ist. Die ständige Vertretung soll nur einem Notar, einem Notarassessor oder einem Notar außer Dienst übertragen werden. Als ständige Vertretung eines Anwaltsnotars kann nach Anhörung der Notarkammer auch ein Rechtsanwalt bestellt werden. Abgesehen von den Fällen des Absatzes 2 soll als Vertretung nur bestellt werden, wer von dem Notar vorgeschlagen wurde und zur Übernahme des Amtes bereit ist. Für den Notar kann auch ein nach § 1814 des Bürgerlichen Gesetzbuchs bestellter Betreuer oder ein nach § 1884 des Bürgerlichen Gesetzbuchs bestellter Abwesenheitspfleger den Antrag stellen und die Vertretung vorschlagen.
 
@@ -652,9 +688,9 @@ Das Amt des Notars erlischt durch
 
 1. Entlassung aus dem Amt (§ 48),
 
-2. Erreichen der Altersgrenze (§ 48a) oder Tod,
+2. Erreichen der Altersgrenze (§ 48a), sofern nicht ein Fall der §§ 48b und 48c vorliegt, oder Tod,
 
-3. Amtsniederlegung (§§ 48b, 48c),
+3. Amtsniederlegung (§§ 48d und 48e),
 
 4. bestandskräftigen Wegfall der Mitgliedschaft in einer Rechtsanwaltskammer im Fall des § 3 Absatz 2,
 
@@ -663,8 +699,6 @@ Das Amt des Notars erlischt durch
 6. bestandskräftige Amtsenthebung (§ 50),
 
 7. rechtskräftiges disziplinargerichtliches Urteil, in dem auf Entfernung aus dem Amt (§ 97 Absatz 1 Satz 1 Nummer 3, Absatz 3) erkannt worden ist.
-
-> § 47 Nr. 2 Variante 1 idF d. G v. 12.5.2017 I 1121: Nach Maßgabe der Entscheidungsformel mit Art. 12 Abs. 1 GG (100-1) unvereinbar gem. Nr. 1 BVerfGE v. 23.9.2025 I Nr. 241 - 1 BvR 1796/23 -. Gem. Nr. 2 dieser BVerfGE sind die mit dem Grundgesetz für unvereinbar erklärten Vorschriften bis zum 30.6.2026 auch auf Anwaltsnotarinnen und Anwaltsnotare weiter anwendbar.
 
 ### § 48 — Entlassung
 
@@ -676,7 +710,35 @@ Die Notare erreichen mit dem Ende des Monats, in dem sie das siebzigste Lebensja
 
 > § 48a: Eingef. durch Art. 1 Nr. 12 G v. 29.1.1991 I 150 mWv 3.2.1991; nach Maßgabe der Entscheidungsformel mit Art. 12 Abs. 1 GG (100-1) unvereinbar gem. Nr. 1 BVerfGE v. 23.9.2025 I Nr. 241 - 1 BvR 1796/23 -. Gem. Nr. 2 dieser BVerfGE sind die mit dem Grundgesetz für unvereinbar erklärten Vorschriften bis zum 30.6.2026 auch auf Anwaltsnotarinnen und Anwaltsnotare weiter anwendbar.
 
-### § 48b — Amtsniederlegung zum Zweck der Betreuung oder Pflege
+### § 48b — Antrag auf Verlängerung der Amtszeit bei Anwaltsnotaren
+
+(1) Auf Antrag eines Anwaltsnotars kann die Amtszeit nach dem Erreichen der Altersgrenze zweimal um einen Zeitraum von jeweils 3 Jahren verlängert werden.
+
+(2) Ein Antrag auf eine erste Verlängerung ist spätestens 18 Monate vor dem Erreichen der Altersgrenze zu stellen. Ein Antrag auf eine zweite Verlängerung ist frühestens nach dem Beginn der ersten verlängerten Amtszeit und spätestens 18 Monate vor deren Ablauf zu stellen. Über Anträge nach den Sätzen 1 und 2 ist eine Eingangsnachricht zu erteilen.
+
+(3) Zu Anträgen auf Verlängerung ist der Notarkammer Gelegenheit zur Stellungnahme zu geben.
+
+(4) Eine erste verlängerte Amtszeit endet mit Ablauf des Monats, in dem der Anwaltsnotar das 73. Lebensjahr vollendet. Eine zweite verlängerte Amtszeit endet mit Ablauf des Monats, in dem der Anwaltsnotar das 76. Lebensjahr vollendet. Die Sätze 1 und 2 gelten unabhängig vom Zeitpunkt der Bekanntgabe der Entscheidung gegenüber dem Antragsteller. § 48c Absatz 3 Satz 2 bleibt unberührt.
+
+### § 48c — Entscheidung über Anträge nach § 48b
+
+(1) Anträgen nach § 48b ist vorbehaltlich des Absatzes 4 zu entsprechen, wenn
+
+1. im Fall des Erlöschens des Amtes des Antragstellers durch Erreichen der Altersgrenze oder durch Ablauf einer ersten verlängerten Amtszeit in dessen Amtsbereich bei der letzten Ausschreibungsrunde, die vor dem Erreichen der Altersgrenze oder dem Ablauf einer ersten verlängerten Amtszeit erfolgt ist, ausgeschriebene Stellen mangels einer genügenden Zahl geeigneter Bewerbungen nicht besetzt werden konnten und
+
+2. kein Ablehnungsgrund nach § 5 Absatz 2 vorliegt.
+
+Nicht als ausgeschriebene Stellen im Sinne von Satz 1 Nummer 1 gelten solche Stellen, deren Ausschreibung ausschließlich zur Wahrung einer geordneten Altersstruktur der Angehörigen des Berufs erfolgt ist.
+
+(2) Wenn dies zur Entscheidung über die Voraussetzung nach Absatz 1 Satz 1 Nummer 2 in Verbindung mit § 5 Absatz 2 Nummer 2 erforderlich ist, kann eine Verlängerung der Amtszeit davon abhängig gemacht werden, dass ein amtsärztliches Gutachten über den Gesundheitszustand vorgelegt wird. § 5 Absatz 3 Satz 2 bis 5 ist entsprechend anzuwenden.
+
+(3) Über Anträge nach § 48b Absatz 2 Satz 1 und 2 soll die Landesjustizverwaltung spätestens sechs Monate vor dem Erreichen der Altersgrenze oder vor dem Ablauf der ersten verlängerten Amtszeit entscheiden. Ergeht bis zu diesem Zeitpunkt keine Entscheidung, erlischt das Amt erst mit Ablauf des sechsten auf die Bekanntgabe einer ablehnenden Entscheidung an den Antragsteller folgenden Monats. Widerspruch und Anfechtungsklage gegen die Ablehnung eines Antrags nach § 48b haben keine aufschiebende Wirkung.
+
+(4) Übersteigt die Anzahl der Anträge nach § 48b die Anzahl der ausgeschriebenen und nicht besetzten Stellen nach Absatz 1 Satz 1 Nummer 1, so hat die Landesjustizverwaltung eine Auswahlentscheidung zu treffen. Für diese gilt § 6 Absatz 1 Satz 1 und 2 und Absatz 3 mit der Maßgabe, dass im Rahmen des § 6 Absatz 3 in dem Fall, in dem einer der Antragsteller keine notarielle Fachprüfung abgelegt hat, dieses Auswahlkriterium bei einem Vergleich zwischen ihm und den übrigen Antragstellern entfällt.
+
+(5) Die §§ 48d und 48e sind nach dem Erreichen der Altersgrenze nach § 48a nicht anzuwenden.
+
+### § 48d — Amtsniederlegung zum Zweck der Betreuung oder Pflege
 
 (1) Wer als Notar ein Kind unter 18 Jahren oder einen nachweislich pflegebedürftigen nahen Angehörigen (§ 7 Absatz 3 des Pflegezeitgesetzes) tatsächlich betreut oder pflegt, kann sein Amt mit Genehmigung der Aufsichtsbehörde niederlegen. Beabsichtigt eine schwangere Notarin, ihr Amt nach Satz 1 niederzulegen, so kann sich die Zeit der Amtsniederlegung auch auf den Zeitraum nach § 3 Absatz 1 des Mutterschutzgesetzes erstrecken. Soweit möglich soll ein Antrag auf Amtsniederlegung sechs Monate im Voraus und unter Angabe des voraussichtlichen Zeitraums der Amtsniederlegung gestellt werden. Die Gesamtdauer einer oder mehrerer Amtsniederlegungen darf zwölf Jahre nicht überschreiten.
 
@@ -688,7 +750,7 @@ Die Notare erreichen mit dem Ende des Monats, in dem sie das siebzigste Lebensja
 
 (5) Bewirbt sich ein Notar nach einer Amtsniederlegung zum Zweck der Betreuung oder Pflege um eine erneute Bestellung, die nicht nach Absatz 2 Satz 1 erfolgt, so ist bei der Auswahl unter mehreren geeigneten Personen zu seinen Gunsten zu berücksichtigen, dass er bereits ein notarielles Amt ausgeübt und dieses genehmigt niedergelegt hat.
 
-### § 48c — Amtsniederlegung aus gesundheitlichen Gründen
+### § 48e — Amtsniederlegung aus gesundheitlichen Gründen
 
 (1) Der Notar kann sein Amt mit Genehmigung der Aufsichtsbehörde niederlegen, wenn ärztlich bescheinigt ist, dass
 
@@ -698,7 +760,7 @@ Die Notare erreichen mit dem Ende des Monats, in dem sie das siebzigste Lebensja
 
 (2) Im Fall des Absatzes 1 Nummer 1 soll die ärztliche Bescheinigung Angaben dazu enthalten, wann die Fähigkeit voraussichtlich wiedererlangt sein wird. Im Fall des Absatzes 1 Nummer 2 soll sie Angaben dazu enthalten, welche Dauer der Amtsniederlegung angezeigt ist. Sofern es aus ärztlicher Sicht angezeigt sein könnte, die Genehmigung mit Befristungen, Bedingungen oder Auflagen zu versehen, soll die Bescheinigung auch dazu Angaben enthalten. Die Aufsichtsbehörde kann die Vorlage einer amtsärztlichen Bescheinigung verlangen.
 
-(3) Erklärt der Notar in dem Antrag auf Amtsniederlegung, sein Amt nach dem Wegfall des Anlasses nach Absatz 1 Satz 1 am bisherigen Amtssitz wieder antreten zu wollen, so wird er innerhalb eines Jahres dort erneut bestellt. Die Dauer einer Amtsniederlegung nach Satz 1 ist auf die Gesamtdauer nach § 48b Absatz 1 Satz 4 anzurechnen. Im Übrigen gilt für eine Amtsniederlegung nach Absatz 1 § 48b Absatz 2 Satz 2 und 3 und Absatz 3 bis 5 entsprechend.
+(3) Erklärt der Notar in dem Antrag auf Amtsniederlegung, sein Amt nach dem Wegfall des Anlasses nach Absatz 1 Satz 1 am bisherigen Amtssitz wieder antreten zu wollen, so wird er innerhalb eines Jahres dort erneut bestellt. Die Dauer einer Amtsniederlegung nach Satz 1 ist auf die Gesamtdauer nach § 48d Absatz 1 Satz 4 anzurechnen. Im Übrigen gilt für eine Amtsniederlegung nach Absatz 1 § 48d Absatz 2 Satz 2 und 3 und Absatz 3 bis 5 entsprechend.
 
 ### § 49 — Strafgerichtliche Verurteilung
 
@@ -724,7 +786,13 @@ Eine strafgerichtliche Verurteilung führt bei einem Notar in gleicher Weise zum
 
 8. wenn seine wirtschaftlichen Verhältnisse, seine Art der Wirtschaftsführung oder seine Art der Durchführung von Verwahrungsgeschäften die Interessen der Rechtsuchenden gefährden;
 
-9. wenn er wiederholt grob gegen a)Mitwirkungsverbote gemäß § 3 Absatz 1 des Beurkundungsgesetzes oderb)Amtspflichten gemäß § 17 Absatz 2a Satz 2 Nummer 2 des Beurkundungsgesetzesverstößt. Mitwirkungsverbote gemäß § 3 Absatz 1 des Beurkundungsgesetzes oder Amtspflichten gemäß § 17 Absatz 2a Satz 2 Nummer 2 des Beurkundungsgesetzes
+9. wenn er wiederholt grob gegen
+
+a) Mitwirkungsverbote gemäß § 3 Absatz 1 des Beurkundungsgesetzes oder
+
+b) Amtspflichten gemäß § 17 Absatz 2a Satz 2 Nummer 2 des Beurkundungsgesetzes
+
+verstößt.
 
 (2) Der Notar ist in der Regel seines Amtes zu entheben, wenn
 
@@ -782,6 +850,8 @@ Eine strafgerichtliche Verurteilung führt bei einem Notar in gleicher Weise zum
 
 3. wenn er sich länger als zwei Monate ohne Zustimmung der Aufsichtsbehörde außerhalb seines Amtssitzes aufhält.
 
+Widerspruch und Anfechtungsklage gegen die vorläufige Amtsenthebung haben keine aufschiebende Wirkung.
+
 (2) Die Wirkungen der vorläufigen Amtsenthebung treten kraft Gesetzes ein,
 
 1. wenn gegen einen Notar im Strafverfahren die Untersuchungshaft angeordnet ist, für deren Dauer;
@@ -806,7 +876,7 @@ Eine strafgerichtliche Verurteilung führt bei einem Notar in gleicher Weise zum
 
 (2) Ist ein Anwaltsnotar durch Erlöschen des Amtes ausgeschieden, so kann an seiner Stelle zur Abwicklung der Notariatsgeschäfte bis zur Dauer eines Jahres ein Notariatsverwalter bestellt werden, wenn hierfür ein Bedürfnis besteht. In begründeten Ausnahmefällen kann diese Frist über ein Jahr hinaus verlängert werden. Ein nach Satz 1 bestellter Notariatsverwalter ist nur innerhalb der ersten drei Monate berechtigt, auch neue Notariatsgeschäfte vorzunehmen.
 
-(3) Hat ein Notar sein Amt im Rahmen des § 48b Absatz 2 Satz 1 oder des § 48c Absatz 3 Satz 1 niedergelegt, so ist für die Dauer der Amtsniederlegung ein Notariatsverwalter zu bestellen. Sofern während der Dauer der Amtsniederlegung kein geeigneter Notariatsverwalter mehr zur Verfügung steht, kann der frühere Notar aufgefordert werden, vorzeitig seine erneute Bestellung zu beantragen. Kommt er dem nicht nach, verliert er seinen Anspruch aus § 48b Absatz 2 Satz 1 oder § 48c Absatz 3 Satz 1.
+(3) Hat ein Notar sein Amt im Rahmen des § 48d Absatz 2 Satz 1 oder des § 48e Absatz 3 Satz 1 niedergelegt, so ist für die Dauer der Amtsniederlegung ein Notariatsverwalter zu bestellen. Sofern während der Dauer der Amtsniederlegung kein geeigneter Notariatsverwalter mehr zur Verfügung steht, kann der frühere Notar aufgefordert werden, vorzeitig seine erneute Bestellung zu beantragen. Kommt er dem nicht nach, verliert er seinen Anspruch aus § 48d Absatz 2 Satz 1 oder § 48e Absatz 3 Satz 1.
 
 (4) In den Fällen des § 39 Absatz 2 kann statt einer Notarvertretung ein Notariatsverwalter bestellt werden, wenn die Bestellung einer Notarvertretung nicht zweckmäßig erscheint.
 
@@ -868,9 +938,11 @@ Für vermögensrechtliche Streitigkeiten zwischen der Notarkammer und dem Notari
 
 1. ein neuer Notar bestellt worden ist,
 
-2. der Notar, der sein Amt im Rahmen des § 48b Absatz 2 Satz 1 oder des § 48c Absatz 3 Satz 1 niedergelegt hatte, erneut bestellt worden ist oder
+2. der Notar, der sein Amt im Rahmen des § 48d Absatz 2 Satz 1 oder des § 48e Absatz 3 Satz 1 niedergelegt hatte, erneut bestellt worden ist oder
 
 3. der vorläufig seines Amtes enthobene oder nach § 8 Absatz 1 Satz 2 an der persönlichen Amtsausübung verhinderte Notar sein Amt wieder übernommen hat.
+
+Im Fall des Satzes 1 dauert die Amtsbefugnis des Notariatsverwalters fort, bis ihm die Beendigung des Amtes von der Landesjustizverwaltung mitgeteilt wurde. Das Amt eines für einen hauptberuflichen Notar nach § 56 Absatz 1 Satz 2 bestellten Notariatsverwalters endet mit Ablauf des Zeitraums, für den er bestellt ist.
 
 (2) Das Amt eines für einen Anwaltsnotar nach § 56 Absatz 2 Satz 1, Absatz 3 Satz 1 oder Absatz 5 Satz 2 bestellten Notariatsverwalters endet mit Ablauf des Zeitraums, für den er bestellt ist. Das Amt endet zudem in den in Absatz 1 Satz 1 Nummer 2 und 3 genannten Fällen; in diesem Fall gilt Absatz 1 Satz 2 entsprechend.
 
@@ -911,6 +983,8 @@ Ist nach diesem Gesetz oder einer aufgrund dieses Gesetzes erlassenen Rechtsvero
 1. sie schutzwürdige Interessen einer betroffenen Person beeinträchtigen würde und das Informationsinteresse des Empfängers das Interesse der betroffenen Person an dem Unterbleiben der Übermittlung nicht überwiegt oder
 
 2. besondere gesetzliche Verwendungsregelungen entgegenstehen.
+
+Satz 1 Nummer 2 gilt nicht für die Verschwiegenheitspflichten der für eine Berufskammer eines freien Berufs im Geltungsbereich dieses Gesetzes tätigen Personen und für das Steuergeheimnis nach § 30 der Abgabenordnung.
 
 ## Abschnitt 1: Notarkammern
 
@@ -976,7 +1050,11 @@ Ist nach diesem Gesetz oder einer aufgrund dieses Gesetzes erlassenen Rechtsvero
 
 3. allein oder gemeinsam mit anderen Notarkammern Einrichtungen unterhalten, deren Zweck darin besteht, als Versicherer die in Absatz 3 Nr. 3 aufgeführten Versicherungsverträge abzuschließen, die Gefahren aus Amtspflichtverletzungen abdecken, die durch vorsätzliche Handlungen von Notaren verursacht worden sind,
 
-4. allein oder gemeinsam mit anderen Notarkammern Einrichtungen unterhalten, die ohne rechtliche Verpflichtung Leistungen bei folgenden Schäden ermöglichen: a)Schäden, die durch vorsätzliche Handlungen von Notaren entstehen und die nicht durch Versicherungsverträge nach Absatz 3 Nummer 3 gedeckt sind,b)Schäden, die durch amtlich verwahrte, aber nicht mehr aufzufindende Urkunden entstehen, die nicht durch § 19a oder durch Versicherungsverträge nach Absatz 3 Nummer 3 gedeckt sind und für die der Geschädigte auf keine andere zumutbare Weise Ersatz erlangen kann, wobei die Höhe der Leistungen auf 500 000 Euro je Urkunde beschränkt ist. Schäden, die durch vorsätzliche Handlungen von Notaren entstehen und die nicht durch Versicherungsverträge nach Absatz 3 Nummer 3 gedeckt sind, Schäden, die durch amtlich verwahrte, aber nicht mehr aufzufindende Urkunden entstehen, die nicht durch § 19a oder durch Versicherungsverträge nach Absatz 3 Nummer 3 gedeckt sind und für die der Geschädigte auf keine andere zumutbare Weise Ersatz erlangen kann, wobei die Höhe der Leistungen auf 500 000 Euro je Urkunde beschränkt ist.
+4. allein oder gemeinsam mit anderen Notarkammern Einrichtungen unterhalten, die ohne rechtliche Verpflichtung Leistungen bei folgenden Schäden ermöglichen:
+
+a) Schäden, die durch vorsätzliche Handlungen von Notaren entstehen und die nicht durch Versicherungsverträge nach Absatz 3 Nummer 3 gedeckt sind,
+
+b) Schäden, die durch amtlich verwahrte, aber nicht mehr aufzufindende Urkunden entstehen, die nicht durch § 19a oder durch Versicherungsverträge nach Absatz 3 Nummer 3 gedeckt sind und für die der Geschädigte auf keine andere zumutbare Weise Ersatz erlangen kann, wobei die Höhe der Leistungen auf 500 000 Euro je Urkunde beschränkt ist.
 
 (5) Die Notarkammer hat ferner Gutachten zu erstatten, die die Landesjustizverwaltung, ein Gericht oder eine Verwaltungsbehörde des Landes in Angelegenheiten der Notare anfordert.
 
@@ -1035,6 +1113,8 @@ Die Organe der Notarkammer sind der Vorstand und die Kammerversammlung.
 3. die offenkundig sind oder
 
 4. die ihrer Bedeutung nach keiner Geheimhaltung bedürfen.
+
+Die Sätze 1 bis 3 gelten auch für Angestellte der Notarkammern und der Einrichtungen nach § 67 Absatz 4 sowie für Personen, die von den Notarkammern oder den Mitgliedern ihres Vorstands zur Mitarbeit herangezogen werden. Die in Satz 4 genannten Personen sind in Textform über ihre Verschwiegenheitspflicht zu belehren.
 
 (2) In Verfahren vor Gerichten und Behörden dürfen die in Absatz 1 genannten Personen über Angelegenheiten, die ihrer Verschwiegenheitspflicht unterliegen, ohne Genehmigung nicht aussagen. Die Genehmigung zur Aussage erteilt der Vorstand der Notarkammer nach pflichtgemäßem Ermessen. Die Genehmigung soll nur versagt werden, wenn dies mit Rücksicht auf die Stellung oder die Aufgaben der Notarkammer oder berechtigte Belange der Personen, über welche die Tatsachen bekannt geworden sind, unabweisbar erforderlich ist. § 28 Absatz 2 des Bundesverfassungsgerichtsgesetzes bleibt unberührt.
 
@@ -1100,6 +1180,8 @@ Die Organe der Notarkammer sind der Vorstand und die Kammerversammlung.
 
 2. ausschließlich online (virtuelle Kammerversammlung).
 
+Das Nähere zu hybriden und virtuellen Kammerversammlungen bestimmt die Satzung. Die Satzung kann dabei vorsehen, dass bestimmte Gegenstände nicht in hybriden oder virtuellen Kammerversammlungen behandelt werden dürfen. In der Satzung soll insbesondere geregelt werden, ob und gegebenenfalls unter welchen Voraussetzungen eine Aufzeichnung der Versammlung zulässig ist. Sofern die Satzung keine abweichende Regelung trifft, bestimmt der Präsident die Form der Kammerversammlung bei deren Einberufung.
+
 (3) Sieht die Satzung der Notarkammer hybride oder virtuelle Kammerversammlungen vor, so dürfen diese nur abgehalten werden, wenn die folgenden Bedingungen eingehalten werden:
 
 1. in der Einberufung muss angegeben werden, wie sich die Mitglieder online zur Versammlung zuschalten können,
@@ -1109,6 +1191,8 @@ Die Organe der Notarkammer sind der Vorstand und die Kammerversammlung.
 3. die online teilnehmenden Mitglieder müssen ihr Stimmrecht entweder während der Versammlung elektronisch oder im Anschluss an die Versammlung durch schriftliche Stimmabgabe ausüben können und
 
 4. die Rechte der Mitglieder nach diesem Gesetz und nach der Satzung der Notarkammer müssen gewahrt werden.
+
+Bei einer virtuellen Kammerversammlung muss in der Einberufung darauf hingewiesen werden, dass die Versammlung ausschließlich online stattfindet.
 
 ### § 72 — Regelung durch Satzung
 
@@ -1202,25 +1286,39 @@ Die näheren Bestimmungen über die Organe der Notarkammer und ihre Zuständigke
 
 ### § 78a — Zentrales Vorsorgeregister; Verordnungsermächtigung
 
-(1) Die Bundesnotarkammer führt als Registerbehörde ein automatisiertes elektronisches Register über Vorsorgevollmachten, Betreuungsverfügungen, Patientenverfügungen und Widersprüche gegen eine Vertretung durch den Ehegatten nach § 1358 des Bürgerlichen Gesetzbuchs. Das Bundesministerium der Justiz und für Verbraucherschutz führt die Rechtsaufsicht über die Registerbehörde.
+(1) Die Bundesnotarkammer führt als Registerbehörde ein automatisiertes elektronisches Register über die folgenden Vorsorgeverfügungen:
 
-(2) In das Zentrale Vorsorgeregister dürfen Angaben aufgenommen werden über
+1. Vorsorgevollmachten,
 
-1. Vollmachtgeber,
+2. Betreuungsverfügungen,
 
-2. Bevollmächtigte,
+3. Patientenverfügungen und
 
-3. die Vollmacht und deren Inhalt,
+4. Widersprüche gegen eine Vertretung durch den Ehegatten nach § 1358 des Bürgerlichen Gesetzbuchs.
 
-4. Vorschläge zur Auswahl des Betreuers,
+Das Bundesministerium der Justiz und für Verbraucherschutz führt die Rechtsaufsicht über die Registerbehörde.
 
-5. Wünsche zur Wahrnehmung der Betreuung,
+(2) In das Zentrale Vorsorgeregister dürfen zum Zweck der Registrierung der Vorsorgeverfügungen neben Angaben zu den jeweiligen Dokumenten folgende Angaben eingetragen werden:
 
-6. den Vorschlagenden,
+1. bei Vorsorgevollmachten Angaben zu
 
-7. den einer Vertretung durch den Ehegatten nach § 1358 des Bürgerlichen Gesetzbuchs Widersprechenden und
+a) den Vollmachtgebern,
 
-8. den Ersteller einer Patientenverfügung.
+b) den Bevollmächtigten und
+
+c) dem Inhalt der Vollmachten,
+
+2. bei Betreuungsverfügungen Angaben zu
+
+a) den Vorschlagenden und
+
+b) den Vorschlägen zur Auswahl des Betreuers,
+
+3. bei Patientenverfügungen Angaben zu deren Erstellern,
+
+4. bei Widersprüchen gegen eine Vertretung durch den Ehegatten Angaben zu den Widersprechenden.
+
+Ergänzend zu der Registrierung einer in Absatz 1 Satz 1 Nummer 1 bis 3 genannten Vorsorgeverfügung darf auch eine elektronische Abschrift der Vorsorgeverfügung aufgenommen werden.
 
 (3) Das Bundesministerium der Justiz und für Verbraucherschutz hat durch Rechtsverordnung mit Zustimmung des Bundesrates die näheren Bestimmungen zu treffen über
 
@@ -1228,7 +1326,7 @@ Die näheren Bestimmungen über die Organe der Notarkammer und ihre Zuständigke
 
 2. die Auskunft aus dem Register,
 
-3. die Anmeldung, Änderung und Löschung von Registereintragungen,
+3. die Anmeldung, Änderung und Löschung von Registerinhalten,
 
 4. die Einzelheiten der Datenübermittlung und -speicherung und
 
@@ -1276,6 +1374,14 @@ Die näheren Bestimmungen über die Organe der Notarkammer und ihre Zuständigke
 
 2. von Gerichten nach Absatz 4 Satz 1 sowie nach § 347 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit zu übermitteln sind.
 
+Weiterer Inhalt des Zentralen Testamentsregisters sind
+
+1. Verwahrangaben, die nach § 1 des Testamentsverzeichnis-Überführungsgesetzes überführt worden sind, und
+
+2. Mitteilungen, die nach § 9 des Testamentsverzeichnis-Überführungsgesetzes überführt worden sind.
+
+Die gespeicherten Daten sind mit Ablauf des 30. auf die Sterbefallmitteilung folgenden Kalenderjahres zu löschen.
+
 (2) Erbfolgerelevante Urkunden sind Testamente, Erbverträge und alle Urkunden mit Erklärungen, welche die Erbfolge beeinflussen können, insbesondere Aufhebungsverträge, Rücktritts- und Anfechtungserklärungen, Erb- und Zuwendungsverzichtsverträge, Ehe- und Lebenspartnerschaftsverträge und Rechtswahlen. Verwahrangaben sind Angaben, die zum Auffinden erbfolgerelevanter Urkunden erforderlich sind.
 
 (3) Registerfähig sind nur erbfolgerelevante Urkunden, die
@@ -1294,6 +1400,8 @@ Das zuständige Standesamt hat der Registerbehörde den Tod, die Todeserklärung
 
 2. die verwahrenden Stellen über den Sterbefall und etwaige Verwahrangaben nach § 78d Absatz 1 Satz 1 und 2 Nummer 1.
 
+Die Benachrichtigung erfolgt elektronisch.
+
 ### § 78f — Auskunft aus dem Zentralen Testamentsregister
 
 (1) Die Registerbehörde erteilt auf Ersuchen
@@ -1302,11 +1410,15 @@ Das zuständige Standesamt hat der Registerbehörde den Tod, die Todeserklärung
 
 2. Notaren Auskunft über Verwahrangaben aus dem Zentralen Testamentsregister.
 
+Die Auskunft wird nur erteilt, soweit sie im Rahmen der Aufgabenerfüllung der Gerichte und Notare erforderlich ist. Auskünfte können zu Lebzeiten des Erblassers nur mit dessen Einwilligung eingeholt werden.
+
 (1a) Auf Ersuchen erteilt die Registerbehörde in Angelegenheiten, die die Rechtsnachfolge von Todes wegen betreffen, innerhalb des Anwendungsbereichs der Verordnung (EU) Nr. 650/2012 des Europäischen Parlaments und des Rates vom 4. Juli 2012 über die Zuständigkeit, das anzuwendende Recht, die Anerkennung und Vollstreckung von Entscheidungen und die Annahme und Vollstreckung öffentlicher Urkunden in Erbsachen sowie zur Einführung eines Europäischen Nachlasszeugnisses (ABl. L 201 vom 27.7.2012, S. 107; L 344 vom 14.12.2012, S. 3; L 41 vom 12.2.2013, S. 16; L 60 vom 2.3.2013, S. 140; L 363 vom 18.12.2014, S. 186) auch
 
 1. ausländischen Gerichten im Sinne des Artikels 3 Absatz 2 der Verordnung (EU) Nr. 650/2012 und ausländischen Behörden, die für die Ausstellung des Europäischen Nachlasszeugnisses zuständig sind, Auskunft aus dem Zentralen Testamentsregister sowie
 
 2. Notaren, die in einem anderen Mitgliedstaat der Europäischen Union mit Ausnahme Dänemarks und Irlands niedergelassen sind, Auskunft über Verwahrangaben aus dem Zentralen Testamentsregister.
+
+Absatz 1 Satz 2 und 3 gilt entsprechend.
 
 (2) Die Befugnis der Gerichte, Notare und Notarkammern zur Einsicht in Registrierungen, die von ihnen verwahrte oder registrierte Urkunden betreffen, bleibt unberührt.
 
@@ -1325,6 +1437,8 @@ Das zuständige Standesamt hat der Registerbehörde den Tod, die Todeserklärung
 1. im Fall des Absatzes 1 Satz 2 Nummer 1 der Erblasser,
 
 2. im Fall des Absatzes 1 Satz 2 Nummer 2 der Veranlasser des Auskunftsverfahrens.
+
+Mehrere Gebührenschuldner haften als Gesamtschuldner. Gerichte und Notare können die Gebühren für die Registerbehörde entgegennehmen.
 
 (3) Die Gebühren sind so zu bemessen, dass der mit der Einrichtung sowie der dauerhaften Führung und Nutzung des Zentralen Testamentsregisters durchschnittlich verbundene Verwaltungsaufwand einschließlich Personal- und Sachkosten gedeckt wird. Die durch die Aufnahme von Mitteilungen nach § 78d Absatz 1 Satz 2 Nummer 2 entstehenden Kosten bleiben außer Betracht.
 
@@ -1364,9 +1478,17 @@ Der Zugang zum Urkundenverzeichnis, zum Verwahrungsverzeichnis und zu den im Ele
 
 (2) Zur Zahlung der Gebühren sind verpflichtet:
 
-1. im Fall des Absatzes 1 Satz 2 Nummer 1 derjenige, der zur Zahlung der Kosten für die jeweilige notarielle Amtshandlung verpflichtet ist, abweichend hiervon a)im Fall des § 119 Absatz 1 die Staatskasse,b)im Fall des § 119 Absatz 3 der Notar,c)im Fall des § 119 Absatz 4 die Notarkammer, im Fall des § 119 Absatz 1 die Staatskasse, im Fall des § 119 Absatz 3 der Notar, im Fall des § 119 Absatz 4 die Notarkammer,
+1. im Fall des Absatzes 1 Satz 2 Nummer 1 derjenige, der zur Zahlung der Kosten für die jeweilige notarielle Amtshandlung verpflichtet ist, abweichend hiervon
+
+a) im Fall des § 119 Absatz 1 die Staatskasse,
+
+b) im Fall des § 119 Absatz 3 der Notar,
+
+c) im Fall des § 119 Absatz 4 die Notarkammer,
 
 2. im Fall des Absatzes 1 Satz 2 Nummer 2 der Notar.
+
+Mehrere Gebührenschuldner haften als Gesamtschuldner. Notare können die Gebühren für die Urkundenarchivbehörde entgegennehmen.
 
 (3) Die Gebühren sind so zu bemessen, dass der mit der Einrichtung, der Inbetriebnahme sowie der dauerhaften Führung und Nutzung des Elektronischen Urkundenarchivs durchschnittlich verbundene Verwaltungsaufwand einschließlich der Personal- und Sachkosten gedeckt wird. Bei der Bemessung der Gebühren für die Aufnahme von elektronischen Dokumenten in die elektronische Urkundensammlung kann der Umfang des elektronischen Dokuments berücksichtigt werden. Die Gebühr kann im Fall von Unterschriftsbeglaubigungen, die nicht mit der Fertigung eines Entwurfs in Zusammenhang stehen, niedriger bemessen werden.
 
@@ -1417,6 +1539,8 @@ Der Zugang zum Urkundenverzeichnis, zum Verwahrungsverzeichnis und zu den im Ele
 7. die Telekommunikationsdaten, die der Notar oder Notariatsverwalter mitgeteilt hat,
 
 8. Sprachkenntnisse, soweit der Notar oder Notariatsverwalter solche mitteilt.
+
+Die Eintragungen zu Satz 1 Nummer 1 bis 5 sind von der jeweiligen Notarkammer, die Eintragungen zu Satz 1 Nummer 6 bis 8 von der Bundesnotarkammer vorzunehmen. Eintragungen zu Notarvertretungen können auch unmittelbar durch die Aufsichtsbehörde erfolgen. Die Notarkammern, die Bundesnotarkammer und die Aufsichtsbehörde tragen die datenschutzrechtliche Verantwortung für die jeweils von ihnen in das Verzeichnis eingegebenen Daten.
 
 (4) Die zu einem Anwaltsnotar zu erhebenden Daten können auch automatisiert aus dem Gesamtverzeichnis der Bundesrechtsanwaltskammer (§ 31 der Bundesrechtsanwaltsordnung) abgerufen werden. Das Gleiche gilt bei der Bestellung eines Rechtsanwalts zum Notariatsverwalter oder zur Notarvertretung.
 
@@ -1479,6 +1603,8 @@ Der Zugang zum Urkundenverzeichnis, zum Verwahrungsverzeichnis und zu den im Ele
 3. das Auslesen eines elektronischen Speicher- und Verarbeitungsmediums nach § 16c Satz 2 des Beurkundungsgesetzes und
 
 4. das Erstellen einer qualifizierten elektronischen Signatur und das Versehen der elektronischen Urkunde mit dieser.
+
+Das Videokommunikationssystem kann weitere Funktionen umfassen, die der Anbahnung, der Vorbereitung, der Durchführung oder dem Vollzug der Urkundstätigkeit dienen.
 
 (3) Das Bundesministerium der Justiz hat im Einvernehmen mit dem Bundesministerium des Innern und für Heimat durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, die näheren Bestimmungen zu treffen über
 
@@ -1557,6 +1683,8 @@ Das Präsidium der Bundesnotarkammer besteht aus dem Präsidenten und acht weite
 3. bis zu neun Millionen Einwohner dreifach,
 
 4. über neun Millionen Einwohner vierfach.
+
+Die Einwohnerzahlen bestimmen sich für jeweils ein Kalenderjahr nach den vor Beginn des Jahres zuletzt veröffentlichten Zahlen des Statistischen Bundesamts.
 
 (3) In der Generalversammlung werden Beschlüsse mit der einfachen Mehrheit der abgegebenen Stimmen gefasst, soweit in diesem Gesetz oder in der Satzung der Bundesnotarkammer nichts anderes bestimmt ist. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag; bei Wahlen entscheidet das Los.
 
@@ -1680,6 +1808,8 @@ Liegen zureichende tatsächliche Anhaltspunkte dafür vor, dass ein Notar oder e
 
 3. Entfernung aus dem Amt.
 
+Die Disziplinarmaßnahmen des Verweises und der Geldbuße können nebeneinander verhängt werden.
+
 (2) Gegen einen hauptberuflichen Notar kann als Disziplinarmaßnahme auch auf Entfernung vom bisherigen Amtssitz erkannt werden. In diesem Fall hat die Landesjustizverwaltung dem Notar nach Rechtskraft der Entscheidung, nachdem die Notarkammer gehört worden ist, unverzüglich einen anderen Amtssitz zuzuweisen. Neben der Entfernung vom bisherigen Amtssitz kann auch eine Geldbuße verhängt werden.
 
 (3) Gegen einen Anwaltsnotar kann als Disziplinarmaßnahme auch auf Entfernung aus dem Amt auf bestimmte Zeit erkannt werden. In diesem Fall darf die erneute Bestellung zum Notar nur versagt werden, wenn sich der Notar in der Zwischenzeit eines Verhaltens schuldig gemacht hat, das ihn unwürdig erscheinen läßt, das Amt eines Notars wieder auszuüben.
@@ -1740,6 +1870,8 @@ Der Vorsitzende, der mindestens Vorsitzender Richter am Oberlandesgericht sein m
 
 3. wenn er eine Amtspflicht grob verletzt.
 
+Über den Antrag entscheidet der Erste Zivilsenat des Oberlandesgerichts oder des obersten Landesgerichts, das als Disziplinargericht zuständig ist. Bei der Entscheidung dürfen die Mitglieder des Disziplinargerichts (§ 102) nicht mitwirken. Vor der Entscheidung sind der Notar und der Vorstand der Notarkammer zu hören. Die Entscheidung ist endgültig.
+
 (3) Die Landesjustizverwaltung kann einen Beisitzer auf seinen Antrag aus dem Amt entlassen, wenn er aus gesundheitlichen Gründen auf nicht absehbare Zeit gehindert oder es ihm aus gewichtigen persönlichen Gründen nicht zuzumuten ist, sein Amt weiter auszuüben.
 
 ### § 105 — Anfechtung von Entscheidungen des Oberlandesgerichts
@@ -1784,11 +1916,21 @@ Auf das Verfahren des Bundesgerichtshofs in Disziplinarsachen gegen Notare sind 
 
 (1) Eintragungen in den über den Notar geführten Akten über die in den Sätzen 4 und 5 genannten Maßnahmen und Entscheidungen sind nach Ablauf der dort bestimmten Fristen zu tilgen. Dabei sind die über diese Maßnahmen und Entscheidungen entstandenen Vorgänge aus den Akten zu entfernen und zu vernichten. Die Sätze 1 und 2 gelten sinngemäß, wenn die Akten über den Notar elektronisch geführt werden. Die Fristen betragen
 
-1. fünf Jahre bei a)Ermahnungen durch die Notarkammer,b)Missbilligungen durch die Aufsichtsbehörde,c)Entscheidungen in Verfahren wegen der Verletzung von Berufspflichten nach diesem Gesetz, die nicht zu einer Disziplinarmaßnahme, Ermahnung oder Missbilligung geführt haben,d)Entscheidungen und nicht Satz 5 unterfallende Maßnahmen in Verfahren wegen Straftaten oder Ordnungswidrigkeiten oder in berufsaufsichtlichen Verfahren anderer Berufe; Ermahnungen durch die Notarkammer, Missbilligungen durch die Aufsichtsbehörde, Entscheidungen in Verfahren wegen der Verletzung von Berufspflichten nach diesem Gesetz, die nicht zu einer Disziplinarmaßnahme, Ermahnung oder Missbilligung geführt haben, Entscheidungen und nicht Satz 5 unterfallende Maßnahmen in Verfahren wegen Straftaten oder Ordnungswidrigkeiten oder in berufsaufsichtlichen Verfahren anderer Berufe;
+1. fünf Jahre bei
+
+a) Ermahnungen durch die Notarkammer,
+
+b) Missbilligungen durch die Aufsichtsbehörde,
+
+c) Entscheidungen in Verfahren wegen der Verletzung von Berufspflichten nach diesem Gesetz, die nicht zu einer Disziplinarmaßnahme, Ermahnung oder Missbilligung geführt haben,
+
+d) Entscheidungen und nicht Satz 5 unterfallende Maßnahmen in Verfahren wegen Straftaten oder Ordnungswidrigkeiten oder in berufsaufsichtlichen Verfahren anderer Berufe;
 
 2. zehn Jahre bei Verweisen und Geldbußen, auch wenn sie nebeneinander verhängt werden;
 
 3. 20 Jahre bei einer Entfernung vom bisherigen Amtssitz, einer Entfernung aus dem Amt auf bestimmte Zeit und einer Entfernung aus dem Amt, nach der eine Wiederbestellung erfolgt ist.
+
+Für Maßnahmen, die in Verfahren wegen Straftaten oder Ordnungswidrigkeiten oder in berufsaufsichtlichen Verfahren anderer Berufe getroffen wurden und bei denen das zugrundeliegende Verhalten zugleich die notariellen Berufspflichten verletzt hat, gelten die für die Tilgung der jeweiligen Maßnahmen geltenden Fristen entsprechend.
 
 (2) Die Frist beginnt mit dem Tag, an dem die Maßnahme oder Entscheidung unanfechtbar geworden ist. Im Fall der erneuten Bestellung nach einer Entfernung aus dem Amt nach § 97 Absatz 1 Nummer 3 beginnt die Frist mit dieser Bestellung. Nach Fristablauf kann die Entfernung und Vernichtung nach Absatz 1 Satz 2 bis zum Ende des Kalenderjahres aufgeschoben werden.
 
@@ -1843,6 +1985,8 @@ Auf das Verfahren des Bundesgerichtshofs in Disziplinarsachen gegen Notare sind 
 1. die den Verwaltungsakt erlassen hat oder zu erlassen hätte; für hoheitliche Maßnahmen, die berufsrechtliche Rechte und Pflichten der Beteiligten beeinträchtigen oder verwirklichen, gilt dies sinngemäß;
 
 2. deren Entschließung Gegenstand des Verfahrens ist.
+
+Klagen gegen Prüfungsentscheidungen und sonstige Maßnahmen des Prüfungsamtes sind gegen die Leitung des Prüfungsamtes zu richten.
 
 (2) In Verfahren zwischen einem Mitglied des Präsidiums oder Vorstandes und der Notarkammer wird die Notarkammer durch eines ihrer Mitglieder vertreten, das der Präsident des zuständigen Gerichts besonders bestellt.
 
@@ -1940,6 +2084,8 @@ Die Landesregierungen werden ermächtigt, die Aufgaben und Befugnisse, die den L
 
 6. die Grundsätze für die Vermögensanlage der Kasse.
 
+Der Verwaltungsrat fasst seine Beschlüsse mit der einfachen Mehrheit der abgegebenen Stimmen, soweit durch Satzung nichts anderes bestimmt ist.
+
 (12) Die Mitglieder des Verwaltungsrates der Notarkasse werden für die Dauer von vier Jahren durch die Notare in den jeweiligen Oberlandesgerichtsbezirken im Tätigkeitsbereich der Notarkasse gewählt. Die Notare eines Oberlandesgerichtsbezirks wählen jeweils zwei Mitglieder in den Verwaltungsrat. Übersteigt die Zahl der Einwohner in einem Oberlandesgerichtsbezirk zwei Millionen, so erhöht sich die Zahl der Verwaltungsratsmitglieder aus diesem Oberlandesgerichtsbezirk für je weitere angefangene zwei Millionen um ein Mitglied. Die Mitglieder des Verwaltungsrates müssen Notar mit Amtssitz im Bezirk des jeweiligen Oberlandesgerichts sein.
 
 (13) Die Mitglieder des Verwaltungsrates der Ländernotarkasse werden für die Dauer von vier Jahren durch die Notare in den jeweiligen Notarkammern im Tätigkeitsbereich der Ländernotarkasse gewählt. Die Notare einer Notarkammer wählen jeweils zwei Mitglieder in den Verwaltungsrat; bei mehr als drei Millionen Einwohnern in dem Bezirk einer Notarkammer sind drei Mitglieder zu wählen. Die Mitglieder des Verwaltungsrates müssen Notar mit Amtssitz im Bezirk der jeweiligen Notarkammer sein.
@@ -1963,6 +2109,8 @@ Die Landesregierungen werden ermächtigt, die Aufgaben und Befugnisse, die den L
 5. die Stundung und Verzinsung der Abgabeschuld sowie die Geltendmachung von Säumniszuschlägen und Sicherheitsleistungen,
 
 6. ob und in welcher Höhe die Bezüge von Notarassessoren (§ 7 Abs. 4 Satz 4) oder fachkundigen Beschäftigten, die einem Notar zugewiesen sind, zu erstatten sind.
+
+Fehlt eine Abgabensatzung, kann die Aufsichtsbehörde die Abgaben vorläufig festsetzen. Rückständige Abgaben können auf Grund einer vom Präsidenten ausgestellten, mit der Bescheinigung der Vollstreckbarkeit versehenen Zahlungsaufforderung nach den Vorschriften über die Vollstreckbarkeit gerichtlicher Entscheidungen in Zivilsachen eingezogen werden. Die Kasse kann die Erfüllung der Abgabepflicht einschließlich der zu Grunde liegenden Kostenberechnungen und des Kosteneinzugs durch den Notar nachprüfen. Der Notar hat den mit der Prüfung Beauftragten Einsicht in seine Urkunden, Akten, Verzeichnisse und Konten zu gestatten, diese auszuhändigen und die erforderlichen Auskünfte zu erteilen.
 
 (18) Die Kasse kann in Ausübung ihrer Befugnisse von den Notaren und Notarassessoren Auskünfte, die Vorlage von Akten und Verzeichnissen sowie das persönliche Erscheinen vor dem Präsidenten oder dem Verwaltungsrat verlangen. Der Präsident kann zur Erzwingung dieser Pflichten nach vorheriger schriftlicher Androhung, auch wiederholt, Zwangsgeld festsetzen. Das einzelne Zwangsgeld darf eintausend Euro nicht übersteigen. Das Zwangsgeld fließt der Kasse zu; es wird wie eine rückständige Abgabe beigetrieben.
 
@@ -2004,7 +2152,7 @@ Notarkammern außerhalb der Tätigkeitsbereiche der Notarkasse und Ländernotark
 
 ### § 116 — Sondervorschriften für einzelne Länder
 
-(1) Anwaltsnotare, die am 31. Dezember 2017 in Baden-Württemberg bestellt sind, bleiben im Amt. Sie können auf Antrag nach Anhörung der Notarkammer an ihrem bisherigen Amtssitz zum hauptberuflichen Notar bestellt werden. Die §§ 4a und 5 Absatz 4, § 6 Absatz 1 und 2 sowie die §§ 7 und 13 sind nicht anzuwenden. Mit der Bestellung zum hauptberuflichen Notar gilt die Zulassung zur Rechtsanwaltschaft als bestandskräftig widerrufen. Die Landesjustizverwaltung hat eine Bestellung nach Satz 4 der Rechtsanwaltskammer mitzuteilen.
+(1) Anwaltsnotare, die am 31. Dezember 2017 in Baden-Württemberg bestellt sind, bleiben im Amt. Sie können auf Antrag nach Anhörung der Notarkammer an ihrem bisherigen Amtssitz zum hauptberuflichen Notar bestellt werden. Die §§ 4a und 5 Absatz 4, § 6 Absatz 1 und 2 sowie die §§ 7, 13, 48b, 48c und 121 sind nicht anzuwenden. Mit der Bestellung zum hauptberuflichen Notar gilt die Zulassung zur Rechtsanwaltschaft als bestandskräftig widerrufen. Die Landesjustizverwaltung hat eine Bestellung nach Satz 4 der Rechtsanwaltskammer mitzuteilen.
 
 (2) In den Ländern Hamburg und Rheinland-Pfalz gilt § 3 Abs. 2 nicht.
 
@@ -2048,23 +2196,108 @@ Abweichend von § 5 Absatz 5 kann auch zum Notar bestellt werden, wer ein rechts
 
 (2) Werden Urkundensammlungen der Jahrgänge bis einschließlich 2021, die vom Amtsgericht zu verwahren sind, vom zuständigen öffentlichen Archiv aufbewahrt, so gelten für die Erteilung von Ausfertigungen und Abschriften durch das Amtsgericht die Vorschriften über die Erteilung von Ausfertigungen und Abschriften gerichtlicher Urkunden. Abweichend von § 45 Absatz 5 stehen die Kosten in diesem Fall der Staatskasse zu.
 
-### Anlage 1 — (zu § 18d Absatz 1)
+### § 121 — Übergangsvorschrift zu den §§ 48b und 48c
 
-### Anlage 2 — (zu § 111f Satz 1)
+(1) Anwaltsnotare, die am 30. Juni 2026 noch nicht das 70. Lebensjahr vollendet haben, jedoch einen Antrag nach § 48b Absatz 2 Satz 1 nicht mehr fristgerecht stellen könnten, können diesen noch in der Zeit vom 1. Juli bis 30. September 2026 stellen. War zum Zeitpunkt der Antragstellung die Bewerbungsfrist der letzten Ausschreibungsrunde vor dem Erreichen der Altersgrenze bereits abgelaufen und erklärt die Landesjustizverwaltung, den Antrag in dieser Ausschreibungsrunde nicht mehr berücksichtigen zu können, ist der Antrag in der nächstfolgenden Ausschreibungsrunde zu berücksichtigen.
+
+(2) Frühere Anwaltsnotare, deren Amt vor dem 1. Juli 2026 durch das Erreichen der Altersgrenze nach § 47 Nummer 2 in Verbindung mit § 48a in der bis zum 30. Juni 2026 geltenden Fassung erloschen ist, können sich auf in der nächsten Ausschreibungsrunde ausgeschriebene Notarstellen in ihrem letzten Amtsbereich bewerben, wenn sie in der Zeit vom 1. Juli bis 30. September 2026 schriftlich oder elektronisch gegenüber der Landesjustizverwaltung ihr Interesse an einer erneuten Bestellung zum Anwaltsnotar bekundet haben. Eine erneute Bestellung setzt dabei voraus, dass der Bewerber zum Zeitpunkt der Bestellung das 73. Lebensjahr noch nicht vollendet hat. Im Übrigen gilt für die Entscheidung der Landesjustizverwaltung § 48c Absatz 1, 2 und 4 sinngemäß mit der Maßgabe, dass im Rahmen des § 48c Absatz 4 Anträgen nach § 48b gegenüber Bewerbungen nach Satz 1 in der Regel der Vorzug zu geben ist. Erfolgt eine erneute Bestellung nach den Sätzen 1 bis 3, endet das Amt mit Ablauf des Monats, in dem der Anwaltsnotar das 76. Lebensjahr vollendet.
+
+### § 122 — Übergangsvorschrift zum Zentralen Vorsorgeregister
+
+Die Befugnis zur Verarbeitung von Angaben, die vor dem 1. Oktober 2026 in das Zentrale Vorsorgeregister aufgenommen wurden, bestimmt sich nach § 78a Absatz 2 in der am 30. September 2026 geltenden Fassung.
+
+### Anlage 1 — (zu § 18d Absatz 1) Gebührenverzeichnis (Zugang zu Inhalten notarieller Urkunden und Verzeichnisse zu Forschungszwecken)
+
+(Fundstelle: BGBl. I 2021, 2170)
+
+| Nr. | Gebührentatbestand | Gebührenbetrag |
+| --- | --- | --- |
+| 10 | Entscheidung über einen Antrag auf Gewährung des Zugangs zu Inhalten notarieller Urkunden und Verzeichnisse .......... | 25,00 bis 250,00 € |
+| 20 | Erteilung einer Auskunft aus notariellen Urkunden oder Verzeichnissen .......... Die Gebühr fällt nur einmal an, auch wenn mehrere Stellen mit der Erteilung der Auskunft befasst sind. | 20,00 bis 200,00 € |
+| 30 | Gewährung der Einsicht in notarielle Urkunden und Verzeichnisse: 1. wenn keine Anonymisierung von Inhalten erfolgt, je notarieller Urkunde oder notariellem Verzeichnis .......... 2. wenn eine Anonymisierung von Inhalten erfolgt, je notarieller Urkunde oder notariellem Verzeichnis .......... Die Gebühren betragen insgesamt höchstens 3 000,00 €, wenn die Gewährung der Einsicht aufgrund eines Antrags erfolgt. Die Höchstgebühr gilt unabhängig davon, wie viele Stellen mit der Gewährung der Einsicht befasst sind. | 10,00 € 20,00 € |
+| 40 | Entscheidung über einen Antrag auf Zustimmung zur Verwendung verschwiegenheitspflichtiger Inhalte für ein anderes Forschungsvorhaben .......... | 20,00 bis 100,00 € |
+| 50 | Entscheidung über einen Antrag auf Zustimmung zur Veröffentlichung verschwiegenheitspflichtiger Inhalte .......... | 20,00 bis 100,00 € |
+
+### Anlage 2 — (zu § 111f Satz 1) Gebührenverzeichnis (verwaltungsrechtliche Notarsachen)
 
 Gliederung
 
 Abschnitt 1 Erster Rechtszug
 
+Unterabschnitt 1 Oberlandesgericht
+
+Unterabschnitt 2 Bundesgerichtshof
+
 Abschnitt 2 Zulassung und Durchführung der Berufung
 
 Abschnitt 3 Vorläufiger Rechtsschutz
 
+Unterabschnitt 1 Oberlandesgericht
+
+Unterabschnitt 2 Bundesgerichtshof als Rechtsmittelgericht in der Hauptsache
+
+Unterabschnitt 3 Bundesgerichtshof
+
 Abschnitt 4 Rüge wegen Verletzung des Anspruchs auf rechtliches Gehör
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel III Sachgebiet A Abschnitte I
-und IV
+| Nr. | Gebührentatbestand | Gebührenbetrag oder Satz der Gebühr nach § 34 GKG |
+| --- | --- | --- |
+| Abschnitt 1 Erster Rechtszug |  |  |
+| Unterabschnitt 1 Oberlandesgericht |  |  |
+| 110 | Verfahren im Allgemeinen | 4,0 |
+| 111 | Beendigung des gesamten Verfahrens durch 1. Zurücknahme der Klage a) vor dem Schluss der mündlichen Verhandlung, b) wenn eine solche nicht stattfindet, vor Ablauf des Tages, an dem das Urteil, der Gerichtsbescheid oder der Beschluss in der Hauptsache der Geschäftsstelle übermittelt wird, c) im Fall des § 111b Abs. 1 Satz 1 BNotO i. V. m. § 93a Abs. 2 VwGO vor Ablauf der Erklärungsfrist nach § 93a Abs. 2 Satz 1 VwGO, 2. Anerkenntnis- oder Verzichtsurteil, 3. gerichtlichen Vergleich oder 4. Erledigungserklärungen nach § 111b Abs. 1 Satz 1 BNotO i. V. m. § 161 Abs. 2 VwGO, wenn keine Entscheidung über die Kosten ergeht oder die Entscheidung einer zuvor mitgeteilten Einigung der Beteiligten über die Kostentragung oder der Kostenübernahmeerklärung eines Beteiligten folgt, |  |
+|  | es sei denn, dass bereits ein anderes als eines der in Nummer 2 genannten Urteile, ein Gerichtsbescheid oder Beschluss in der Hauptsache vorausgegangen ist: Die Gebühr 110 ermäßigt sich auf Die Gebühr ermäßigt sich auch, wenn mehrere Ermäßigungstatbestände erfüllt sind. | 2,0 |
+| Unterabschnitt 2 Bundesgerichtshof |  |  |
+| 120 | Verfahren im Allgemeinen | 5,0 |
+| 121 | Beendigung des gesamten Verfahrens durch 1. Zurücknahme der Klage a) vor dem Schluss der mündlichen Verhandlung, b) wenn eine solche nicht stattfindet, vor Ablauf des Tages, an dem das Urteil oder der Gerichtsbescheid der Geschäftsstelle übermittelt wird, c) im Fall des § 111b Abs. 1 Satz 1 BNotO i. V. m. § 93a Abs. 2 VwGO vor Ablauf der Erklärungsfrist nach § 93a Abs. 2 Satz 1 VwGO, 2. Anerkenntnis- oder Verzichtsurteil, 3. gerichtlichen Vergleich oder 4. Erledigungserklärungen nach § 111b Abs. 1 Satz 1 BNotO i. V. m. § 161 Abs. 2 VwGO, wenn keine Entscheidung über die Kosten ergeht oder die Entscheidung einer zuvor mitgeteilten Einigung der Beteiligten über die Kostentragung oder der Kostenübernahmeerklärung eines Beteiligten folgt, |  |
+|  | es sei denn, dass bereits ein anderes als eines der in Nummer 2 genannten Urteile, ein Gerichtsbescheid oder Beschluss in der Hauptsache vorausgegangen ist: Die Gebühr 120 ermäßigt sich auf Die Gebühr ermäßigt sich auch, wenn mehrere Ermäßigungstatbestände erfüllt sind. | 3,0 |
+| Abschnitt 2 Zulassung und Durchführung der Berufung |  |  |
+| 200 | Verfahren über die Zulassung der Berufung: Soweit der Antrag abgelehnt wird | 1,0 |
+| 201 | Verfahren über die Zulassung der Berufung: Soweit der Antrag zurückgenommen oder das Verfahren durch anderweitige Erledigung beendet wird Die Gebühr entsteht nicht, soweit die Berufung zugelassen wird. | 0,5 |
+| 202 | Verfahren im Allgemeinen | 5,0 |
+| 203 | Beendigung des gesamten Verfahrens durch Zurücknahme der Berufung oder der Klage, bevor die Schrift zur Begründung der Berufung bei Gericht eingegangen ist: Die Gebühr 202 ermäßigt sich auf | 1,0 |
+|  | Erledigungserklärungen nach § 111b Abs. 1 Satz 1 BNotO i. V. m. § 161 Abs. 2 VwGO stehen der Zurücknahme gleich, wenn keine Entscheidung über die Kosten ergeht oder die Entscheidung einer zuvor mitgeteilten Einigung der Beteiligten über die Kostentragung oder der Kostenübernahmeerklärung eines Beteiligten folgt. |  |
+| 204 | Beendigung des gesamten Verfahrens, wenn nicht Nummer 203 erfüllt ist, durch 1. Zurücknahme der Berufung oder der Klage a) vor dem Schluss der mündlichen Verhandlung, b) wenn eine solche nicht stattfindet, vor Ablauf des Tages, an dem das Urteil oder der Beschluss in der Hauptsache der Geschäftsstelle übermittelt wird, oder c) im Fall des § 111b Abs. 1 Satz 1 BNotO i. V. m. § 93a Abs. 2 VwGO vor Ablauf der Erklärungsfrist nach § 93a Abs. 2 Satz 1 VwGO, 2. Anerkenntnis- oder Verzichtsurteil, 3. gerichtlichen Vergleich oder 4. Erledigungserklärungen nach § 111b Abs. 1 Satz 1 BNotO i. V. m. § 161 Abs. 2 VwGO, wenn keine Entscheidung über die Kosten ergeht oder die Entscheidung einer zuvor mitgeteilten Einigung der Beteiligten über die Kostentragung oder der Kostenübernahmeerklärung eines Beteiligten folgt, |  |
+|  | es sei denn, dass bereits ein anderes als eines der in Nummer 2 genannten Urteile oder ein Beschluss in der Hauptsache vorausgegangen ist: Die Gebühr 202 ermäßigt sich auf Die Gebühr ermäßigt sich auch, wenn mehrere Ermäßigungstatbestände erfüllt sind. | 3,0 |
+| Abschnitt 3 Vorläufiger Rechtsschutz |  |  |
+| Vorbemerkung 3: (1) Die Vorschriften dieses Abschnitts gelten für einstweilige Anordnungen und für Verfahren nach § 111b Abs. 1 Satz 1 BNotO i. V. m. § 80 Abs. 5 und § 80a Abs. 3 VwGO. (2) Im Verfahren über den Antrag auf Erlass und im Verfahren über den Antrag auf Aufhebung einer einstweiligen Anordnung werden die Gebühren jeweils gesondert erhoben. Mehrere Verfahren nach § 111b Abs. 1 Satz 1 BNotO i. V. m. § 80 Abs. 5 und 7 und § 80a Abs. 3 VwGO gelten innerhalb eines Rechtszugs als ein Verfahren. |  |  |
+| Unterabschnitt 1 Oberlandesgericht |  |  |
+| 310 | Verfahren im Allgemeinen | 2,0 |
+| 311 | Beendigung des gesamten Verfahrens durch 1. Zurücknahme des Antrags a) vor dem Schluss der mündlichen Verhandlung oder, b) wenn eine solche nicht stattfindet, vor Ablauf des Tages, an dem der Beschluss der Geschäftsstelle übermittelt wird, 2. gerichtlichen Vergleich oder 3. Erledigungserklärungen nach § 111b Abs. 1 Satz 1 BNotO i. V. m. § 161 Abs. 2 VwGO, wenn keine Entscheidung über die Kosten ergeht oder die Entscheidung einer zuvor mitgeteilten Einigung der Beteiligten über die Kostentragung oder der Kostenübernahmeerklärung eines Beteiligten folgt, |  |
+|  | es sei denn, dass bereits ein Beschluss über den Antrag vorausgegangen ist: Die Gebühr 310 ermäßigt sich auf | 0,75 |
+|  | Die Gebühr ermäßigt sich auch, wenn mehrere Ermäßigungstatbestände erfüllt sind. |  |
+| Unterabschnitt 2 Bundesgerichtshof als Rechtsmittelgericht in der Hauptsache |  |  |
+| 320 | Verfahren im Allgemeinen | 1,5 |
+| 321 | Beendigung des gesamten Verfahrens durch 1. Zurücknahme des Antrags a) vor dem Schluss der mündlichen Verhandlung oder, b) wenn eine solche nicht stattfindet, vor Ablauf des Tages, an dem der Beschluss der Geschäftsstelle übermittelt wird, 2. gerichtlichen Vergleich oder 3. Erledigungserklärungen nach § 111b Abs. 1 Satz 1 BNotO i. V. m. § 161 Abs. 2 VwGO, wenn keine Entscheidung über die Kosten ergeht oder die Entscheidung einer zuvor mitgeteilten Einigung der Beteiligten über die Kostentragung oder der Kostenübernahmeerklärung eines Beteiligten folgt, |  |
+|  | es sei denn, dass bereits ein Beschluss über den Antrag vorausgegangen ist: Die Gebühr 320 ermäßigt sich auf | 0,5 |
+|  | Die Gebühr ermäßigt sich auch, wenn mehrere Ermäßigungstatbestände erfüllt sind. |  |
+| Unterabschnitt 3 Bundesgerichtshof |  |  |
+| Vorbemerkung 3.3: Die Vorschriften dieses Unterabschnitts gelten, wenn der Bundesgerichtshof auch in der Hauptsache erstinstanzlich zuständig ist. |  |  |
+| 330 | Verfahren im Allgemeinen | 2,5 |
+| 331 | Beendigung des gesamten Verfahrens durch 1. Zurücknahme des Antrags a) vor dem Schluss der mündlichen Verhandlung oder, b) wenn eine solche nicht stattfindet, vor Ablauf des Tages, an dem der Beschluss der Geschäftsstelle übermittelt wird, 2. gerichtlichen Vergleich oder 3. Erledigungserklärungen nach § 111b Abs. 1 Satz 1 BNotO i. V. m. § 161 Abs. 2 VwGO, wenn keine Entscheidung über die Kosten ergeht oder die Entscheidung einer zuvor mitgeteilten Einigung der Beteiligten über die Kostentragung oder der Kostenübernahmeerklärung eines Beteiligten folgt, |  |
+|  | es sei denn, dass bereits ein Beschluss über den Antrag vorausgegangen ist: Die Gebühr 330 ermäßigt sich auf | 1,0 |
+|  | Die Gebühr ermäßigt sich auch, wenn mehrere Ermäßigungstatbestände erfüllt sind. |  |
+| Abschnitt 4 Rüge wegen Verletzung des Anspruchs auf rechtliches Gehör |  |  |
+| 400 | Verfahren über die Rüge wegen Verletzung des Anspruchs auf rechtliches Gehör: Die Rüge wird in vollem Umfang verworfen oder zurückgewiesen | 50,00 EUR |
+
+### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel III Sachgebiet A Abschnitte I und IV (BGBl. II 1990, 889, 921, 938) Abschnitt I - Vom Inkrafttreten im beigetretenen Gebiet ausgenommene Vorschriften - Abschnitt IV - Sonderregelung für das Land Berlin -
+
+Abschnitt I Von dem Inkrafttreten des Bundesrechts gemäß Artikel 8 des Vertrages sind, vorbehaltlich der Sonderregelung für das Land Berlin in Abschnitt IV, ausgenommen: ...
 
 8. Bundesnotarordnung in der im Bundesgesetzblatt Teil III, Gliederungsnummer 303-1, veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 1 des Gesetzes vom 7. August 1981 (BGBl. I S. 803).
+
+...Abschnitt IV ...
+
+1. Folgende Rechtsvorschriften gelten abweichend von Abschnitt I auch in dem beigetretenen Teil des Landes Berlin:
+
+b) Bundesnotarordnung in der im Bundesgesetzblatt Teil III, Gliederungsnummer 303-1, veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 1 des Gesetzes vom 7. August 1981 (BGBl. I S. 803),
+
+mit folgender Maßgabe:
+
+In dem Teil des Landes Berlin, in dem das Grundgesetz bisher nicht galt, werden ausschließlich Rechtsanwälte für die Dauer ihrer Zulassung bei einem Gericht als Notare zu gleichzeitiger Amtsausübung neben dem Beruf des Rechtsanwalts bestellt.
+
+Rechtsanwälte, die am Tag des Wirksamwerdens des Beitritts in dem Teil des Landes Berlin zu Anwaltsnotaren in eigener Praxis bestellt sind, werden nach ihrer Zulassung bei einem Gericht in Berlin, in dem das Grundgesetz bisher nicht galt, zu Anwaltsnotaren nach der Bundesnotarordnung bestellt. Sie gehören der Notarkammer Berlin an.
+
+...
 
 > Anhang EV Abschn. I Nr. 8 Kursivdruck: G ist in den Ländern Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen gem. Art. 13 Abs. 1 nach Maßgabe d. Abs. 2 bis 11 G v. 31.8.1998 I 2585 (BNotOuaÄndG 3) mWv 8.9.1998 in Kraft getreten

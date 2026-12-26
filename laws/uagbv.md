@@ -26,15 +26,15 @@ Auf Grund des § 28 des Umweltauditgesetzes vom 7. Dezember 1995 (BGBl. I S. 159
 
 (4) Die Beliehene ist verpflichtet, alle personellen, organisatorischen und finanziellen Voraussetzungen zur ordnungsgemäßen Erfüllung der ihr nach § 1 übertragenen Aufgaben fortlaufend sicherzustellen. Hierzu gehört auch, daß
 
-1.
+1. eine Person mit der Befähigung zum Richteramt an rechtserheblichen Entscheidungen im Rahmen der Aufgaben nach § 1 mitwirkt,
 
-2.
+2. keine Personen angestellt sind, die als Umweltgutachter, als Inhaber einer Fachkenntnisbescheinigung, für einen Umweltgutachter oder eine Umweltgutachterorganisation oder den Inhaber einer Fachkenntnisbescheinigung tätig sind.
 
 (5) Die Beliehene hat dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit
 
-1.
+1. Änderungen des Gesellschaftsvertrags, die sich auf die Wahrnehmung ihrer Aufgaben auswirken können, mitzuteilen sowie
 
-2.
+2. den festgestellten Jahresabschluß (§ 264 des Handelsgesetzbuchs) und den Lagebericht (§ 289 des Handelsgesetzbuchs) zur Kenntnis zu geben.
 
 ### § 3 — Beendigung der Beleihung
 

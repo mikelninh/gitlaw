@@ -39,12 +39,26 @@ in Erwägung nachstehender Gründe:
 
 hat folgende Verordnung erlassen:
 
-### Art 1 — Befristete Maßnahme in Bezug auf die
+Verordnung (EG) Nr. 2157/2001 des Rates vom 8. Oktober 2001 über das Statut der Europäischen Gesellschaft (SE) (ABl. L 294 vom 10.11.2001, S. 1).
 
-### Art 2 — Befristete Maßnahme
+Verordnung (EG) Nr. 1435/2003 des Rates vom 22. Juli 2003 über das Statut der Europäischen Genossenschaft (SCE) (ABl. L 207 vom 18.8.2003, S. 1).
+
+### Art 1 — Befristete Maßnahme in Bezug auf die Hauptversammlungen Europäischer Gesellschaften (SE)
+
+Europäische Gesellschaften (SE), die verpflichtet sind, im Jahr 2020 eine Hauptversammlung nach Artikel 54 Absatz 1 Satz 1 der Verordnung (EG) Nr. 2157/2001 abzuhalten, können abweichend von dieser Bestimmung die Versammlung innerhalb von 12 Monaten nach Abschluss des Geschäftsjahres abhalten, sofern die Versammlung spätestens am 31. Dezember 2020 stattfindet.
+
+### Art 2 — Befristete Maßnahme in Bezug auf die Generalversammlungen Europäischer Genossenschaften (SCE)
+
+Europäische Genossenschaften (SCE), die verpflichtet sind, im Jahr 2020 eine Generalversammlung nach Artikel 54 Absatz 1 Satz 1 der Verordnung (EG) Nr. 1435/2003 abzuhalten, können abweichend von dieser Bestimmung die Versammlung innerhalb von 12 Monaten nach Abschluss des Geschäftsjahres abhalten, sofern die Versammlung spätestens am 31. Dezember 2020 stattfindet.
 
 ### Art 3 — Inkrafttreten
 
 Diese Verordnung tritt am Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.
 
 ### Schlussformel
+
+Diese Verordnung ist in allen ihren Teilen verbindlich und gilt unmittelbar in jedem Mitgliedstaat.
+
+Geschehen zu Brüssel am ...
+
+Im Namen des Rates Der Präsident

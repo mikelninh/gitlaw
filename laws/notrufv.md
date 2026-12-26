@@ -16,7 +16,13 @@ Auf Grund des § 108 Abs. 2 des Telekommunikationsgesetzes vom 22. Juni 2004 (BG
 
 Im Sinne dieser Verordnung ist
 
-1. „E-Call” die Notrufverbindung mit Ursprung in Mobilfunknetzen,a)die mittels in Kraftfahrzeugen eingebauter Einrichtungen unter Aussendung der der Notrufnummer 112 entsprechenden Signalisierungsinformation entweder manuell oder im Falle eines erheblichen Unfalls automatisch durch die Fahrzeugelektronik eingeleitet wird,b)die durch die Notdienstkategoriewerte 6 oder 7 gekennzeichnet ist undc)zu deren Beginn ein europaeinheitlich standardisierter Datensatz an die Notrufabfragestelle übermittelt wird; die mittels in Kraftfahrzeugen eingebauter Einrichtungen unter Aussendung der der Notrufnummer 112 entsprechenden Signalisierungsinformation entweder manuell oder im Falle eines erheblichen Unfalls automatisch durch die Fahrzeugelektronik eingeleitet wird, die durch die Notdienstkategoriewerte 6 oder 7 gekennzeichnet ist und zu deren Beginn ein europaeinheitlich standardisierter Datensatz an die Notrufabfragestelle übermittelt wird;
+1. „E-Call” die Notrufverbindung mit Ursprung in Mobilfunknetzen,
+
+a) die mittels in Kraftfahrzeugen eingebauter Einrichtungen unter Aussendung der der Notrufnummer 112 entsprechenden Signalisierungsinformation entweder manuell oder im Falle eines erheblichen Unfalls automatisch durch die Fahrzeugelektronik eingeleitet wird,
+
+b) die durch die Notdienstkategoriewerte 6 oder 7 gekennzeichnet ist und
+
+c) zu deren Beginn ein europaeinheitlich standardisierter Datensatz an die Notrufabfragestelle übermittelt wird;
 
 1a. „Einzugsgebiet“ der aus einem oder mehreren Notrufursprungsbereichen bestehende örtliche Zuständigkeitsbereich einer Notrufabfragestelle;
 
@@ -24,13 +30,23 @@ Im Sinne dieser Verordnung ist
 
 2. „Notrufabfragestelle“ die nach Landesrecht zuständige Stelle zur Entgegennahme von Notrufen;
 
-3. „Notrufanschluss“ der Anschluss einer Notrufabfragestelle an ein Telekommunikationsnetz, der je nach technischer Ausgestaltung ausschließlich genutzt wird für die Entgegennahme a)von Notrufverbindungen einschließlich der zugehörigen Daten oderb)der den Notruf begleitenden Daten; von Notrufverbindungen einschließlich der zugehörigen Daten oder der den Notruf begleitenden Daten;
+3. „Notrufanschluss“ der Anschluss einer Notrufabfragestelle an ein Telekommunikationsnetz, der je nach technischer Ausgestaltung ausschließlich genutzt wird für die Entgegennahme
+
+a) von Notrufverbindungen einschließlich der zugehörigen Daten oder
+
+b) der den Notruf begleitenden Daten;
 
 4. „Notrufcodierung“ die Nummer mit mindestens einer von den Ziffern 0 bis 9 verschiedenen hexadezimalen Ziffer, mit der in öffentlichen Telekommunikationsnetzen ein Notrufanschluss adressiert wird;
 
 5. „Notrufursprungsbereich“ das geografisch zusammenhängende Gebiet, aus dem alle unter der Notrufnummer 110 oder 112 eingeleiteten Notrufverbindungen aus einem Telekommunikationsnetz zum selben der jeweiligen Notrufnummer zugeordneten Notrufanschluss gelenkt werden;
 
-6. „Notrufverbindung“ die Telefon- oder Telefaxverbindung, die zu einem Notrufanschluss über einen öffentlich zugänglichen Telekommunikationsdienst für das Führen von ausgehenden Inlandsgesprächen zu einer oder mehreren Nummern des nationalen Telefonnummernplans aufgebaut wird; die Telefon- oder Telefaxverbindung wird eingeleitet durch Wahl einer Notrufnummer oder durch Aussenden einer in den technischen Standards für die Gestaltung von Telekommunikationsnetzen ausschließlich für Notruf vorgesehenen Signalisierungsinformation, wobei das Endgerät zum Aussenden der Notrufnummer oder der entsprechenden Signalisierungsinformation veranlasst wird durch a)Eingabe einer Notrufnummer über die Zifferntasten,b)Betätigen einer ausschließlich für Notruf vorgesehenen Taste oder Tastenkombination oderc)einen entsprechenden Auslösemechanismus; Eingabe einer Notrufnummer über die Zifferntasten, Betätigen einer ausschließlich für Notruf vorgesehenen Taste oder Tastenkombination oder einen entsprechenden Auslösemechanismus;
+6. „Notrufverbindung“ die Telefon- oder Telefaxverbindung, die zu einem Notrufanschluss über einen öffentlich zugänglichen Telekommunikationsdienst für das Führen von ausgehenden Inlandsgesprächen zu einer oder mehreren Nummern des nationalen Telefonnummernplans aufgebaut wird; die Telefon- oder Telefaxverbindung wird eingeleitet durch Wahl einer Notrufnummer oder durch Aussenden einer in den technischen Standards für die Gestaltung von Telekommunikationsnetzen ausschließlich für Notruf vorgesehenen Signalisierungsinformation, wobei das Endgerät zum Aussenden der Notrufnummer oder der entsprechenden Signalisierungsinformation veranlasst wird durch
+
+a) Eingabe einer Notrufnummer über die Zifferntasten,
+
+b) Betätigen einer ausschließlich für Notruf vorgesehenen Taste oder Tastenkombination oder
+
+c) einen entsprechenden Auslösemechanismus;
 
 7. „Telefondiensteanbieter“ wer öffentlich zugängliche Telekommunikationsdienste für das Führen von ausgehenden Inlandsgesprächen zu einer oder mehreren Nummern des nationalen Telefonrufnummernplans erbringt.
 
@@ -54,6 +70,8 @@ Im Sinne dieser Verordnung ist
 
 2. die Notrufverbindung unverzüglich herzustellen.
 
+Vorgaben zur Genauigkeit und Zuverlässigkeit der Standortfeststellung werden in der Technischen Richtlinie nach § 6 unter Berücksichtigung technologischer Gegebenheiten und des Stands der Technik festgelegt.
+
 (3) Die an der Herstellung einer Notrufverbindung beteiligten Telefondiensteanbieter und Netzbetreiber haben Notrufverbindungen im Rahmen der technischen Möglichkeiten jederzeit und unabhängig davon herzustellen, in welchem Netz oder bei welchem Telefondiensteanbieter die Notrufverbindungen ihren Ursprung haben. Dies gilt auch, wenn der Telefondienst auf Grund von Zahlungsverzug gesperrt ist oder wenn bei vorbezahlten Diensten kein Guthaben mehr zur Verfügung steht, nicht jedoch nach endgültiger Aufhebung des Anschlusses oder des Zugangs zum Telefondienst. Betriebsbedingte vorhersehbare Unterbrechungen der Notrufmöglichkeiten sind auf das unvermeidbare Maß zu beschränken und dürfen nur nach rechtzeitiger Information der Bevölkerung durchgeführt werden.
 
 (4) Der Telefondiensteanbieter, der den unter einer Notrufnummer geäußerten Verbindungswunsch eines Nutzers entgegennimmt, hat der Notrufabfragestelle als Teil der Notrufverbindung zu übermitteln:
@@ -63,6 +81,8 @@ Im Sinne dieser Verordnung ist
 2. Angaben zum Standort des Endgerätes, von dem die Notrufverbindung ausgeht, auch wenn die Übermittlung von Angaben zum Standort im Einzelfall oder dauernd ausgeschlossen ist (§ 13 Absatz 3 des Telekommunikation-Digitale-Dienste-Datenschutz-Gesetzes), und
 
 3. seine Anbieterkennung.
+
+Die übrigen an der Notrufverbindung beteiligten Diensteanbieter haben dafür zu sorgen, dass diese Daten an die Notrufabfragestelle übermittelt werden. Die technischen Verfahren für die Übermittlung dieser Daten werden in der Technischen Richtlinie nach § 6 festgelegt.
 
 (5) Der Telefondiensteanbieter, in dessen Bereich die Notrufverbindung ihren Ursprung hat, hat sicherzustellen, dass die Wahl der Ziffernfolge „110“ oder „112“, der andere Ziffern vorangehen, nicht zu einer Verbindung zu einer Notrufabfragestelle führt. Dies gilt nicht für das Voranstellen von Kennzahlen zur Betreiberauswahl. Eine Notrufverbindung ist ungeachtet der Notrufnummer folgender Ziffern unverzüglich zu der zuständigen Notrufabfragestelle herzustellen. Die an der Herstellung einer Notrufverbindung beteiligten Telefondiensteanbieter und Netzbetreiber haben sicherzustellen, dass Notrufverbindungen mit einem vom Netz festgestellten Ursprung im Ausland nicht zu Notrufanschlüssen im Inland hergestellt oder weitergeleitet werden.
 
@@ -82,7 +102,13 @@ Im Sinne dieser Verordnung ist
 
 5. Abweichend von Absatz 6 ist das automatische Herstellen einer Notrufverbindung auch ohne unmittelbares Tätigwerden eines Menschen mittels dafür vorgesehener, in Kraftfahrzeugen installierter Einrichtungen für E-Call zulässig. Dies gilt auch für das automatische Herstellen von Notrufverbindungen unter der Notrufnummer 112, wenn in Kraftfahrzeugen installierte Einrichtungen, die für das Erkennen einer Unfallsituation vorgesehen sind, für das Herstellen der Notrufverbindung ein im Fahrzeug mitgeführtes Mobiltelefon nutzen und zu Beginn der Notrufverbindung die Koordinaten des Standortes des Fahrzeugs als Ansage in deutscher Sprache übermitteln können.
 
-6. Verbindungswünsche für Notrufverbindungen, bei denen das Endgerät einen Notdienstkategoriewert an das Mobilfunknetz übermittelt, sind wie folgt zu behandeln:a)bei Angabe des Notdienstkategoriewertes 1: Herstellen einer Notrufverbindung zu den für die Notrufnummer 110 festgelegten Zielen;b)bei Angabe der Notdienstkategoriewerte 2 bis 7: Herstellen einer Notrufverbindung zu den für die Notrufnummer 112 festgelegten Zielen.Zusätzlich ist im Falle der Angabe des Notdienstkategoriewertes 6 die Information „manuell ausgelöster E-Call“, im Falle der Angabe des Notdienstkategoriewertes 7 die Information „automatisch ausgelöster E-Call“ zeitgleich mit der Herstellung der Notrufverbindung an die jeweilige Notrufabfragestelle zu übermitteln. bei Angabe des Notdienstkategoriewertes 1: Herstellen einer Notrufverbindung zu den für die Notrufnummer 110 festgelegten Zielen; bei Angabe der Notdienstkategoriewerte 2 bis 7: Herstellen einer Notrufverbindung zu den für die Notrufnummer 112 festgelegten Zielen.
+6. Verbindungswünsche für Notrufverbindungen, bei denen das Endgerät einen Notdienstkategoriewert an das Mobilfunknetz übermittelt, sind wie folgt zu behandeln:
+
+a) bei Angabe des Notdienstkategoriewertes 1: Herstellen einer Notrufverbindung zu den für die Notrufnummer 110 festgelegten Zielen;
+
+b) bei Angabe der Notdienstkategoriewerte 2 bis 7: Herstellen einer Notrufverbindung zu den für die Notrufnummer 112 festgelegten Zielen.
+
+Zusätzlich ist im Falle der Angabe des Notdienstkategoriewertes 6 die Information „manuell ausgelöster E-Call“, im Falle der Angabe des Notdienstkategoriewertes 7 die Information „automatisch ausgelöster E-Call“ zeitgleich mit der Herstellung der Notrufverbindung an die jeweilige Notrufabfragestelle zu übermitteln.
 
 ### § 5 — Anforderungen an Notrufanschlüsse
 
@@ -101,6 +127,8 @@ Wer Notrufanschlüsse bereitstellt, hat
 6. auf Anforderung der Notrufabfragestelle sämtliche für sie bestimmte Notrufverbindungen an die festgelegte Ersatz-Notrufabfragestelle umzuleiten;
 
 7. technische Änderungen an Notrufanschlüssen ohne Beeinträchtigung bestehender Notrufverbindungen und der Erreichbarkeit der Notrufabfragestelle durchzuführen.
+
+Bei der Umleitung von Notrufverbindungen nach Satz 1 Nummer 5 und 6 sind der Ersatznotrufabfragestelle auch die zugehörigen Daten nach § 4 Absatz 4 Satz 1 und Absatz 8 Nummer 3 Satz 2 oder 4 zu übermitteln.
 
 ### § 6 — Technische Richtlinie
 

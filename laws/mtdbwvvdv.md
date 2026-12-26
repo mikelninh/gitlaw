@@ -3,6 +3,7 @@
 **Abkürzung:** MtDBwVVDV
 **Ausfertigungsdatum:** 2024-07-04
 **Stand:** Geändert durch Art. 2 Abs. 32 V v. 11.3.2026 I Nr. 67
+**Hinweis:** Ersetzt V 2030-7-17-3 v. 17.4.2002 I 1444 (LAP-mtDBWVV)
 
 ---
 
@@ -59,6 +60,27 @@ Der Schwerpunkt der Ausbildung liegt auf einem der folgenden wehrtechnischen Fac
 (2) Die Ausbildung kann durch Exkursionen ergänzt werden.
 
 ### § 6 — Bewertung im Vorbereitungsdienst
+
+(1) In der Ausbildung und in der Laufbahnprüfung werden die Leistungen der Anwärterinnen und Anwärter wie folgt bewertet:
+
+| Prozentualer Anteil der erreichten Leistungspunkte an den erreichbaren Leistungspunkten | Rangpunkte/ Rangpunktzahl | Note | Notendefinition |
+| --- | --- | --- | --- |
+| 93,70 bis 100,00 | 15 | sehr gut (1) | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 87,50 bis 93,69 | 14 |  |  |
+| 83,40 bis 87,49 | 13 | gut (2) | eine Leistung, die den Anforderungen voll entspricht |
+| 79,20 bis 83,39 | 12 |  |  |
+| 75,00 bis 79,19 | 11 |  |  |
+| 70,90 bis 74,99 | 10 | befriedigend (3) | eine Leistung, die im Allgemeinen den Anforderungen entspricht |
+| 66,70 bis 70,89 | 9 |  |  |
+| 62,50 bis 66,69 | 8 |  |  |
+| 58,40 bis 62,49 | 7 | ausreichend (4) | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 54,20 bis 58,39 | 6 |  |  |
+| 50,00 bis 54,19 | 5 |  |  |
+| 41,70 bis 49,99 | 4 | mangelhaft (5) | eine Leistung, die den Anforderungen nicht entspricht, die jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden können |
+| 33,40 bis 41,69 | 3 |  |  |
+| 25,00 bis 33,39 | 2 |  |  |
+| 12,50 bis 24,99 | 1 | ungenügend (6) | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden können |
+| 0,00 bis 12,49 | 0 |  |  |
 
 (2) Schriftliche Leistungen werden mit Leistungspunkten bewertet, die mit ihrem prozentualen Anteil an den erreichbaren Leistungspunkten nach Absatz 1 in Rangpunkte und Noten umgerechnet werden. Bei der Bewertung werden neben der fachlichen Leistung die Gliederung und die Klarheit der Darstellung sowie das Ausdrucksvermögen berücksichtigt.
 
@@ -304,13 +326,21 @@ Das Auswahlverfahren besteht aus
 
 2. dem Bildungszentrum der Bundeswehr.
 
+Der Ausbildungsrahmenplan bedarf der Zustimmung des Bundesministeriums der Verteidigung.
+
 (2) Im Ausbildungsrahmenplan werden festgelegt:
 
 1. der allgemeine Ablauf der Ausbildung,
 
 2. die Reihenfolge der Ausbildungsabschnitte und
 
-3. für die berufspraktische Ausbildung a)die Lerninhalte und Lernziele,b)die Ausbildungsabschnitte sowiec)deren Dauer. die Lerninhalte und Lernziele, die Ausbildungsabschnitte sowie deren Dauer.
+3. für die berufspraktische Ausbildung
+
+a) die Lerninhalte und Lernziele,
+
+b) die Ausbildungsabschnitte sowie
+
+c) deren Dauer.
 
 (3) Von der festgelegten Reihenfolge der Ausbildungsabschnitte kann die Ausbildungsleitung ausnahmsweise abweichen, wenn nur dadurch die ordnungsgemäße Ausbildung der Anwärterinnen und Anwärter sicherzustellen ist.
 
@@ -350,9 +380,15 @@ Das Auswahlverfahren besteht aus
 
 (2) Im Ausbildungsplan sind festzulegen:
 
-1. die konkreten Zeiträume für a)die Lehrgänge der fachtheoretischen Ausbildung undb)die Ausbildungsabschnitte der berufspraktischen Ausbildung sowie die Lehrgänge der fachtheoretischen Ausbildung und die Ausbildungsabschnitte der berufspraktischen Ausbildung sowie
+1. die konkreten Zeiträume für
+
+a) die Lehrgänge der fachtheoretischen Ausbildung und
+
+b) die Ausbildungsabschnitte der berufspraktischen Ausbildung sowie
 
 2. die Ausbildungsdienststellen, von denen die Ausbildungsabschnitte der berufspraktischen Ausbildung durchgeführt werden oder werden können.
+
+Die Festlegung der konkreten Zeiträume für die Ausbildungsabschnitte der fachtheoretischen Ausbildung (Lehrgänge) erfolgt im Einvernehmen mit dem Bildungszentrum der Bundeswehr.
 
 (3) Zu Beginn jedes Ausbildungsabschnitts der berufspraktischen Ausbildung informiert die oder der Ausbildungsbeauftragte die Anwärterin oder den Anwärter nachweisbar auf der Grundlage des Ausbildungsplans über den Ablauf und die wesentlichen Inhalte des Ausbildungsabschnitts.
 
@@ -376,7 +412,17 @@ Die Ausbildung vermittelt den Anwärterinnen und Anwärtern in enger Verbindung 
 
 8. die digitale Grundbefähigung mit den Themen „Umgang mit Daten im Kontext Datenschutz, Datenmanagement und Datenanalyse“, „digitale Medienkompetenz“ und „Zusammenarbeit in der digitalen Welt“,
 
-9. allgemeine berufliche Fähigkeiten, insbesondere die Fähigkeit a)zur Kommunikation,b)zur Zusammenarbeit,c)zum kritischen Überprüfen des eigenen Handelns,d)zum selbständigen Handeln unde)zum wirtschaftlichen Handeln sowie zur Kommunikation, zur Zusammenarbeit, zum kritischen Überprüfen des eigenen Handelns, zum selbständigen Handeln und zum wirtschaftlichen Handeln sowie
+9. allgemeine berufliche Fähigkeiten, insbesondere die Fähigkeit
+
+a) zur Kommunikation,
+
+b) zur Zusammenarbeit,
+
+c) zum kritischen Überprüfen des eigenen Handelns,
+
+d) zum selbständigen Handeln und
+
+e) zum wirtschaftlichen Handeln sowie
 
 10. die Fähigkeit, ihre Kompetenzen weiterzuentwickeln und selbständig neue Kompetenzen zu erwerben, um den sich ständig wandelnden Anforderungen im mittleren technischen Verwaltungsdienst im Verwendungsbereich Wehrtechnik gerecht zu werden.
 
@@ -448,9 +494,15 @@ Im Lehrgang „Datenverarbeitung“ werden den Anwärterinnen und Anwärtern Gru
 
 (2) Leistungstests können sein:
 
-1. theoretische Tests in Form von a)schriftlichen Tests undb)mündlichen Tests sowie schriftlichen Tests und mündlichen Tests sowie
+1. theoretische Tests in Form von
+
+a) schriftlichen Tests und
+
+b) mündlichen Tests sowie
 
 2. praktische Tests.
+
+Soweit Absatz 1 keine entsprechenden Festlegungen trifft, legt das Bildungszentrum der Bundeswehr fest, welche Leistungstests eingesetzt werden.
 
 (3) Die Aufgaben für die Klausuren und für die Leistungstests bestimmt das Bildungszentrum der Bundeswehr. In jeder Klausur und in jedem Leistungstest dürfen Aufgaben aus mehr als einem Lehrgebiet gestellt werden.
 
@@ -486,7 +538,13 @@ Im Lehrgang „Datenverarbeitung“ werden den Anwärterinnen und Anwärtern Gru
 
 1. nach Absatz 1 Nummer 1 sind die Rangpunkte der beiden Klausuren jeweils einfach zu gewichten und
 
-2. nach Absatz 1 Nummer 2 a)sind die Rangpunkte der drei Klausuren des Abschlusslehrgangs jeweils vierfach zu gewichten,b)ist die Rangpunktzahl der beiden Leistungstests des Lehrgangs „Datenverarbeitung“ zweifach zu gewichten undc)ist die Rangpunktzahl der Leistungstests des Einführungs- und des Abschlusslehrgangs einfach zu gewichten. sind die Rangpunkte der drei Klausuren des Abschlusslehrgangs jeweils vierfach zu gewichten, ist die Rangpunktzahl der beiden Leistungstests des Lehrgangs „Datenverarbeitung“ zweifach zu gewichten und ist die Rangpunktzahl der Leistungstests des Einführungs- und des Abschlusslehrgangs einfach zu gewichten.
+2. nach Absatz 1 Nummer 2
+
+a) sind die Rangpunkte der drei Klausuren des Abschlusslehrgangs jeweils vierfach zu gewichten,
+
+b) ist die Rangpunktzahl der beiden Leistungstests des Lehrgangs „Datenverarbeitung“ zweifach zu gewichten und
+
+c) ist die Rangpunktzahl der Leistungstests des Einführungs- und des Abschlusslehrgangs einfach zu gewichten.
 
 ### § 40 — Verhinderung bei Klausuren und Leistungstests
 
@@ -548,6 +606,8 @@ Die berufspraktische Ausbildung hat zum Ziel,
 
 2. zur Projektarbeit.
 
+Die Anwärterinnen und Anwärter lernen das in ihrem wehrtechnischen Fachgebiet eingesetzte Wehrmaterial und dessen Bedienung, Wartung, Pflege, Instandhaltung und Lagerung kennen. Die Vermittlung kann durch Informationstechnologie unterstützt werden.
+
 (3) Aufgaben, die nicht den Zielen der berufspraktischen Ausbildung entsprechen, dürfen den Anwärterinnen und Anwärtern nicht übertragen werden.
 
 ### § 46 — Bewertung der Ausbildungsabschnitte der berufspraktischen Ausbildung
@@ -590,6 +650,8 @@ In der Laufbahnprüfung müssen die Anwärterinnen und Anwärter nachweisen,
 
 2. dass sie fähig sind, die Dienstgeschäfte ihrer Laufbahn ordnungsgemäß wahrzunehmen.
 
+Die Laufbahnprüfung ist an den Lehrinhalten der Ausbildungsabschnitte auszurichten.
+
 ### § 50 — Zulassung zur Laufbahnprüfung
 
 Zur Laufbahnprüfung ist zugelassen, wer die Ausbildung durchlaufen hat.
@@ -630,9 +692,17 @@ Die Laufbahnprüfung besteht aus
 
 (1) Eine Prüfungskommission für die schriftliche Prüfung besteht
 
-1. im Lehrgebiet „Rechtsgrundlagen in der Praxis für den mittleren technischen Verwaltungsdienst“ (§ 60 Absatz 1 Nummer 1) aus a)einer Beamtin oder einem Beamten des gehobenen nichttechnischen Verwaltungsdienstes als Vorsitzender oder Vorsitzendem undb)mindestens einer Beamtin oder einem Beamten des gehobenen nichttechnischen Verwaltungsdienstes als Beisitzender oder Beisitzendem und einer Beamtin oder einem Beamten des gehobenen nichttechnischen Verwaltungsdienstes als Vorsitzender oder Vorsitzendem und mindestens einer Beamtin oder einem Beamten des gehobenen nichttechnischen Verwaltungsdienstes als Beisitzender oder Beisitzendem und
+1. im Lehrgebiet „Rechtsgrundlagen in der Praxis für den mittleren technischen Verwaltungsdienst“ (§ 60 Absatz 1 Nummer 1) aus
 
-2. in jedem der übrigen Lehrgebiete (§ 60 Absatz 1 Nummer 2 bis 4) aus a)einer Beamtin oder einem Beamten des höheren oder gehobenen technischen Verwaltungsdienstes im Verwendungsbereich Wehrtechnik als Vorsitzender oder Vorsitzendem undb)mindestens einer Beamtin oder einem Beamten des gehobenen technischen Verwaltungsdienstes im Verwendungsbereich Wehrtechnik als Beisitzender oder Beisitzendem. einer Beamtin oder einem Beamten des höheren oder gehobenen technischen Verwaltungsdienstes im Verwendungsbereich Wehrtechnik als Vorsitzender oder Vorsitzendem und mindestens einer Beamtin oder einem Beamten des gehobenen technischen Verwaltungsdienstes im Verwendungsbereich Wehrtechnik als Beisitzender oder Beisitzendem.
+a) einer Beamtin oder einem Beamten des gehobenen nichttechnischen Verwaltungsdienstes als Vorsitzender oder Vorsitzendem und
+
+b) mindestens einer Beamtin oder einem Beamten des gehobenen nichttechnischen Verwaltungsdienstes als Beisitzender oder Beisitzendem und
+
+2. in jedem der übrigen Lehrgebiete (§ 60 Absatz 1 Nummer 2 bis 4) aus
+
+a) einer Beamtin oder einem Beamten des höheren oder gehobenen technischen Verwaltungsdienstes im Verwendungsbereich Wehrtechnik als Vorsitzender oder Vorsitzendem und
+
+b) mindestens einer Beamtin oder einem Beamten des gehobenen technischen Verwaltungsdienstes im Verwendungsbereich Wehrtechnik als Beisitzender oder Beisitzendem.
 
 (2) Eine Prüfungskommission für die mündliche Prüfung besteht aus
 
@@ -920,9 +990,23 @@ Ist eine Anwärterin oder ein Anwärter an der Teilnahme an der schriftlichen od
 
 (2) Je nach Schwere des Ordnungsverstoßes kann
 
-1. bei einer Klausur das Prüfungsamt durch schriftlichen oder elektronischen Bescheid a)die Wiederholung der Klausur anordnen,b)die Klausur mit null Rangpunkten bewerten,c)die Laufbahnprüfung für nicht bestanden erklären oderd)die Laufbahnprüfung für endgültig nicht bestanden erklären und die Wiederholung der Klausur anordnen, die Klausur mit null Rangpunkten bewerten, die Laufbahnprüfung für nicht bestanden erklären oder die Laufbahnprüfung für endgültig nicht bestanden erklären und
+1. bei einer Klausur das Prüfungsamt durch schriftlichen oder elektronischen Bescheid
 
-2. bei der mündlichen Prüfung die Prüfungskommission durch schriftlichen oder elektronischen Bescheid a)die Wiederholung der mündlichen Prüfung anordnen,b)die Laufbahnprüfung für nicht bestanden erklären oderc)die Laufbahnprüfung für endgültig nicht bestanden erklären. die Wiederholung der mündlichen Prüfung anordnen, die Laufbahnprüfung für nicht bestanden erklären oder die Laufbahnprüfung für endgültig nicht bestanden erklären.
+a) die Wiederholung der Klausur anordnen,
+
+b) die Klausur mit null Rangpunkten bewerten,
+
+c) die Laufbahnprüfung für nicht bestanden erklären oder
+
+d) die Laufbahnprüfung für endgültig nicht bestanden erklären und
+
+2. bei der mündlichen Prüfung die Prüfungskommission durch schriftlichen oder elektronischen Bescheid
+
+a) die Wiederholung der mündlichen Prüfung anordnen,
+
+b) die Laufbahnprüfung für nicht bestanden erklären oder
+
+c) die Laufbahnprüfung für endgültig nicht bestanden erklären.
 
 (3) Wird eine Täuschung erst nach Abschluss der Laufbahnprüfung bekannt oder kann sie erst dann nachgewiesen werden, so kann das Prüfungsamt im Benehmen mit der Einstellungsbehörde innerhalb von fünf Jahren nach dem Tag, an dem die betroffene Person die mündliche Prüfung absolviert hat, die Laufbahnprüfung für nicht bestanden erklären.
 

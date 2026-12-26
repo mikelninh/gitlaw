@@ -9,9 +9,9 @@
 
 -
 
-### Art 3 — Änderung der Verordnung zur Einführung von
-Vordrucken für das Mahnverfahren bei Gerichten,
-die das Verfahren maschinell bearbeiten
+### Art 3 — Änderung der Verordnung zur Einführung von Vordrucken für das Mahnverfahren bei Gerichten, die das Verfahren maschinell bearbeiten
+
+(1) Die Verordnung zur Einführung von Vordrucken für das Mahnverfahren bei Gerichten, die das Verfahren maschinell bearbeiten, vom 6. Juni 1978 (BGBl. I S. 705), zuletzt geändert durch Artikel 8 Abs. 5 des Gesetzes vom 24. Juni 1994 (BGBl. I S. 1325), wird wie folgt geändert: ...
 
 (2) Die nach der Verordnung bisher eingeführten Vordrucke können bis zum Ablauf eines Jahres seit dem Inkrafttreten dieses Gesetzes weiterverwendet werden.
 

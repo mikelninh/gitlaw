@@ -1,5 +1,4 @@
-# Gesetz zur Änderung verwaltungsverfahrensrechtlicher
-Vorschriften
+# Gesetz zur Änderung verwaltungsverfahrensrechtlicher Vorschriften
 
 **Abkürzung:** VwVfRÄndG
 **Ausfertigungsdatum:** 1996-05-02

@@ -22,6 +22,8 @@ Für private Verpächter von Kleingärten findet Artikel 1 Nr. 4 Buchstabe a
 
 2. im übrigen ab 1. November 1992
 
+Anwendung. Das gilt nicht für den Anwendungsbereich des § 20a des Bundeskleingartengesetzes. § 5 Abs. 3 Satz 1 und 4 des Bundeskleingartengesetzes gilt entsprechend. Die in Textform abgegebene Erklärung des Verpächters hat die Wirkung, dass mit dem vom Verpächter genannten Zeitpunkt an die Stelle der bisherigen Pacht die erhöhte Pacht tritt.
+
 ### Art 4 — Inkrafttreten
 
 Dieses Gesetz tritt am 1. Mai 1994 in Kraft.

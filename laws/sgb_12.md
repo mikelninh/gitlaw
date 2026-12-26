@@ -2,11 +2,300 @@
 
 **Abkürzung:** SGB 12
 **Ausfertigungsdatum:** 2003-12-27
-**Stand:** Zuletzt geändert durch Art. 9 G v. 22.12.2025 I Nr. 363
+**Stand:** Zuletzt geändert durch Art. 2d G v. 24.7.2026 I Nr. 228
 
 ---
 
 ### Inhaltsverzeichnis
+
+| Erstes Kapitel |  |
+| --- | --- |
+| Allgemeine Vorschriften |  |
+| § 1 | Aufgabe der Sozialhilfe |
+| § 2 | Nachrang der Sozialhilfe |
+| § 3 | Träger der Sozialhilfe |
+| § 4 | Zusammenarbeit |
+| § 5 | Verhältnis zur freien Wohlfahrtspflege |
+| § 6 | Fachkräfte |
+| § 7 | Aufgabe der Länder |
+| Zweites Kapitel |  |
+| Leistungen der Sozialhilfe |  |
+|  | Erster Abschnitt |
+|  | Grundsätze der Leistungen |
+| § 8 | Leistungen |
+| § 9 | Sozialhilfe nach der Besonderheit des Einzelfalles |
+| § 10 | Leistungsformen |
+| § 11 | Beratung und Unterstützung |
+| § 12 | Vorbereitung für die Aufnahme einer Tätigkeit und Vereinbarung |
+| § 13 | Leistungen für Einrichtungen, Vorrang anderer Leistungen |
+| § 14 | (weggefallen) |
+| § 15 | Vorbeugende und nachgehende Leistungen |
+| § 16 | Familiengerechte Leistungen |
+|  | Zweiter Abschnitt |
+|  | Anspruch auf Leistungen |
+| § 17 | Anspruch |
+| § 18 | Einsetzen der Sozialhilfe |
+| § 19 | Leistungsberechtigte |
+| § 20 | Eheähnliche Gemeinschaft |
+| § 21 | Sonderregelung für Leistungsberechtigte nach dem Zweiten Buch |
+| § 22 | Sonderregelungen für Auszubildende |
+| § 23 | Sozialhilfe für Ausländerinnen und Ausländer |
+| § 24 | Sozialhilfe für Deutsche im Ausland |
+| § 25 | Erstattung von Aufwendungen Anderer |
+| § 26 | Einschränkung, Aufrechnung |
+| Drittes Kapitel |  |
+| Hilfe zum Lebensunterhalt |  |
+|  | Erster Abschnitt |
+|  | Leistungsberechtigte, notwendiger Lebensunterhalt, Regelbedarfe und Regelsätze |
+| § 27 | Leistungsberechtigte |
+| § 27a | Notwendiger Lebensunterhalt, Regelbedarfe und Regelsätze |
+| § 27b | Notwendiger Lebensunterhalt in Einrichtungen |
+| § 27c | Sonderregelung für den Lebensunterhalt |
+| § 28 | Ermittlung der Regelbedarfe |
+| § 28a | Fortschreibung der Regelbedarfsstufen |
+| § 29 | Festsetzung und Fortschreibung der Regelsätze |
+|  | Zweiter Abschnitt |
+|  | Zusätzliche Bedarfe |
+| § 30 | Mehrbedarf |
+| § 31 | Einmalige Bedarfe |
+| § 32 | Beiträge für die Kranken- und Pflegeversicherung |
+| § 32a | Zeitliche Zuordnung von Beiträgen |
+| § 33 | Bedarfe für die Vorsorge |
+|  | Dritter Abschnitt |
+|  | Bildung und Teilhabe |
+| § 34 | Bedarfe für Bildung und Teilhabe |
+| § 34a | Erbringung der Leistungen für Bildung und Teilhabe |
+| § 34b | Berechtigte Selbsthilfe |
+| § 34c | Zuständigkeit |
+|  | Vierter Abschnitt |
+|  | Bedarfe für Unterkunft und Heizung |
+| § 35 | Bedarfe für Unterkunft und Heizung |
+| § 35a | Aufwendungen für Instandhaltung und Reparatur, Aufwendungen bei Wohnungswechsel, Direktzahlung |
+| § 35b | Satzung |
+| § 36 | Sonstige Hilfen zur Sicherung der Unterkunft |
+|  | Fünfter Abschnitt |
+|  | Gewährung von Darlehen |
+| § 37 | Ergänzende Darlehen |
+| § 37a | Darlehen bei am Monatsende fälligen Einkünften |
+| § 38 | Darlehen bei vorübergehender Notlage |
+|  | Sechster Abschnitt |
+|  | Einschränkung von Leistungsberechtigung und -umfang |
+| § 39 | Vermutung der Bedarfsdeckung |
+|  | Siebter Abschnitt |
+|  | Verordnungsermächtigung |
+| § 40 | Verordnungsermächtigung |
+| Viertes Kapitel |  |
+| Grundsicherung im Alter und bei Erwerbsminderung |  |
+|  | Erster Abschnitt |
+|  | Grundsätze |
+| § 41 | Leistungsberechtigte |
+| § 41a | Vorübergehender Auslandsaufenthalt |
+| § 42 | Bedarfe |
+| § 42a | Bedarfe für Unterkunft und Heizung |
+| § 42b | Mehrbedarfe |
+| § 43 | Einsatz von Einkommen und Vermögen |
+|  | Zweiter Abschnitt |
+|  | Verfahrensbestimmungen |
+| § 43a | Gesamtbedarf, Zahlungsanspruch und Direktzahlung |
+| § 44 | Antragserfordernis, Erbringung von Geldleistungen, Bewilligungszeitraum |
+| § 44a | Vorläufige Entscheidung |
+| § 44b | Aufrechnung, Verrechnung |
+| § 44c | Erstattungsansprüche zwischen Trägern |
+| § 45 | Feststellung der dauerhaften vollen Erwerbsminderung |
+| § 45a | Ermittlung der durchschnittlichen Warmmiete |
+| § 46 | Zusammenarbeit mit den Trägern der Rentenversicherung |
+|  | Dritter Abschnitt |
+|  | Erstattung und Zuständigkeit |
+| § 46a | Erstattung durch den Bund |
+| § 46b | Zuständigkeit |
+| Fünftes Kapitel |  |
+| Hilfen zur Gesundheit |  |
+| § 47 | Vorbeugende Gesundheitshilfe |
+| § 48 | Hilfe bei Krankheit |
+| § 49 | Hilfe zur Familienplanung |
+| § 50 | Hilfe bei Schwangerschaft und Mutterschaft |
+| § 51 | Hilfe bei Sterilisation |
+| § 52 | Leistungserbringung, Vergütung |
+| Sechstes Kapitel (weggefallen) |  |
+| § 53 | (weggefallen) |
+| § 54 | (weggefallen) |
+| § 55 | (weggefallen) |
+| § 56 | (weggefallen) |
+| § 57 | (weggefallen) |
+| § 58 | (weggefallen) |
+| § 59 | (weggefallen) |
+| § 60 | (weggefallen) |
+| Siebtes Kapitel |  |
+| Hilfe zur Pflege |  |
+| § 61 | Leistungsberechtigte |
+| § 61a | Begriff der Pflegebedürftigkeit |
+| § 61b | Pflegegrade |
+| § 61c | Pflegegrade bei Kindern |
+| § 62 | Ermittlung des Grades der Pflegebedürftigkeit |
+| § 62a | Bindungswirkung |
+| § 63 | Leistungen für Pflegebedürftige |
+| § 63a | Notwendiger pflegerischer Bedarf |
+| § 63b | Leistungskonkurrenz |
+| § 64 | Vorrang |
+| § 64a | Pflegegeld |
+| § 64b | Häusliche Pflegehilfe |
+| § 64c | Verhinderungspflege |
+| § 64d | Pflegehilfsmittel |
+| § 64e | Maßnahmen zur Verbesserung des Wohnumfeldes |
+| § 64f | Andere Leistungen |
+| § 64g | Teilstationäre Pflege |
+| § 64h | Kurzzeitpflege |
+| § 64i | Entlastungsbetrag bei den Pflegegraden 2, 3, 4 oder 5 |
+| § 64j | Digitale Pflegeanwendungen |
+| § 64k | Ergänzende Unterstützung bei Nutzung von digitalen Pflegeanwendungen |
+| § 65 | Stationäre Pflege |
+| § 66 | Entlastungsbetrag bei Pflegegrad 1 |
+| § 66a | Sonderregelungen zum Einsatz von Vermögen |
+| Achtes Kapitel |  |
+| Hilfe zur Überwindung besonderer sozialer Schwierigkeiten |  |
+| § 67 | Leistungsberechtigte |
+| § 68 | Umfang der Leistungen |
+| § 69 | Verordnungsermächtigung |
+| Neuntes Kapitel |  |
+| Hilfe in anderen Lebenslagen |  |
+| § 70 | Hilfe zur Weiterführung des Haushalts |
+| § 71 | Altenhilfe |
+| § 72 | Blindenhilfe |
+| § 73 | Hilfe in sonstigen Lebenslagen |
+| § 74 | Bestattungskosten |
+| Zehntes Kapitel |  |
+| Vertragsrecht |  |
+| § 75 | Allgemeine Grundsätze |
+| § 76 | Inhalt der Vereinbarungen |
+| § 76a | Zugelassene Pflegeeinrichtungen |
+| § 77 | Verfahren und Inkrafttreten der Vereinbarung |
+| § 77a | Verbindlichkeit der vereinbarten Vergütung |
+| § 78 | Wirtschaftlichkeits- und Qualitätsprüfung |
+| § 79 | Kürzung der Vergütung |
+| § 79a | Außerordentliche Kündigung der Vereinbarungen |
+| § 80 | Rahmenverträge |
+| § 81 | Schiedsstelle |
+| Elftes Kapitel |  |
+| Einsatz des Einkommens und des Vermögens |  |
+|  | Erster Abschnitt |
+|  | Einkommen |
+| § 82 | Begriff des Einkommens |
+| § 82a | Freibetrag für Personen mit Grundrentenzeiten oder entsprechenden Zeiten aus anderweitigen Alterssicherungssystemen |
+| § 83 | Nach Zweck und Inhalt bestimmte Leistungen |
+| § 84 | Zuwendungen |
+|  | Zweiter Abschnitt |
+|  | Einkommensgrenzen für die Leistungen nach dem Fünften bis Neunten Kapitel |
+| § 85 | Einkommensgrenze |
+| § 86 | Abweichender Grundbetrag |
+| § 87 | Einsatz des Einkommens über der Einkommensgrenze |
+| § 88 | Einsatz des Einkommens unter der Einkommensgrenze |
+| § 89 | Einsatz des Einkommens bei mehrfachem Bedarf |
+|  | Dritter Abschnitt |
+|  | Vermögen |
+| § 90 | Einzusetzendes Vermögen |
+| § 91 | Darlehen |
+|  | Vierter Abschnitt |
+|  | Einschränkung der Anrechnung |
+| § 92 | Anrechnung bei behinderten Menschen |
+|  | Fünfter Abschnitt |
+|  | Verpflichtungen anderer |
+| § 93 | Übergang von Ansprüchen |
+| § 94 | Übergang von Ansprüchen gegen einen nach bürgerlichem Recht Unterhaltspflichtigen |
+| § 95 | Feststellung der Sozialleistungen |
+|  | Sechster Abschnitt |
+|  | Verordnungsermächtigungen |
+| § 96 | Verordnungsermächtigungen |
+| Zwölftes Kapitel |  |
+| Zuständigkeit der Träger der Sozialhilfe |  |
+|  | Erster Abschnitt |
+|  | Sachliche und örtliche Zuständigkeit |
+| § 97 | Sachliche Zuständigkeit |
+| § 98 | Örtliche Zuständigkeit |
+| § 99 | Vorbehalt abweichender Durchführung |
+|  | Zweiter Abschnitt |
+|  | Sonderbestimmungen |
+| § 100 | Zuständigkeit auf Grund der deutsch-schweizerischen Fürsorgevereinbarung |
+| § 101 | Behördenbestimmung und Stadtstaaten-Klausel |
+| Dreizehntes Kapitel |  |
+| Kosten |  |
+|  | Erster Abschnitt |
+|  | Kostenersatz |
+| § 102 | Kostenersatz durch Erben |
+| § 102a | Rücküberweisung und Erstattung im Todesfall |
+| § 103 | Kostenersatz bei schuldhaftem Verhalten |
+| § 104 | Kostenersatz für zu Unrecht erbrachte Leistungen |
+| § 105 | Kostenersatz bei Doppelleistungen |
+|  | Zweiter Abschnitt |
+|  | Kostenerstattung zwischen den Trägern der Sozialhilfe |
+| § 106 | Kostenerstattung bei Aufenthalt in einer Einrichtung |
+| § 107 | Kostenerstattung bei Unterbringung in einer anderen Familie |
+| § 108 | Kostenerstattung bei Einreise aus dem Ausland |
+| § 109 | Ausschluss des gewöhnlichen Aufenthalts |
+| § 110 | Umfang der Kostenerstattung |
+| § 111 | Verjährung |
+| § 112 | Kostenerstattung auf Landesebene |
+|  | Dritter Abschnitt |
+|  | Sonstige Regelungen |
+| § 113 | Vorrang der Erstattungsansprüche |
+| § 114 | Ersatzansprüche der Träger der Sozialhilfe nach sonstigen Vorschriften |
+| § 115 | Übergangsregelung für die Kostenerstattung bei Einreise aus dem Ausland |
+| Vierzehntes Kapitel |  |
+| Verfahrensbestimmungen |  |
+| § 116 | Beteiligung sozial erfahrener Dritter |
+| § 116a | Rücknahme von Verwaltungsakten |
+| § 117 | Pflicht zur Auskunft |
+| § 118 | Überprüfung, Verwaltungshilfe |
+| § 119 | Wissenschaftliche Forschung im Auftrag des Bundes |
+| § 120 | Verordnungsermächtigung |
+| Fünfzehntes Kapitel |  |
+| Statistik |  |
+|  | Erster Abschnitt |
+|  | Bundesstatistik für das Dritte und Fünfte bis Neunte Kapitel |
+| § 121 | Bundesstatistik für das Dritte und Fünfte bis Neunte Kapitel |
+| § 122 | Erhebungsmerkmale |
+| § 123 | Hilfsmerkmale |
+| § 124 | Periodizität, Berichtszeitraum und Berichtszeitpunkte |
+| § 125 | Auskunftspflicht |
+| § 126 | Übermittlung, Veröffentlichung |
+| § 127 | Übermittlung an Kommunen |
+| § 128 | Zusatzerhebungen |
+|  | Zweiter Abschnitt |
+|  | Bundesstatistik für das Vierte Kapitel |
+| § 128a | Bundesstatistik für das Vierte Kapitel |
+| § 128b | Persönliche Merkmale |
+| § 128c | Art und Höhe der Bedarfe |
+| § 128d | Art und Höhe der angerechneten Einkommen und abgesetzten Beträge |
+| § 128e | Hilfsmerkmale |
+| § 128f | Periodizität, Berichtszeitraum und Berichtszeitpunkte |
+| § 128g | Auskunftspflicht |
+| § 128h | Datenübermittlung, Veröffentlichung |
+|  | Dritter Abschnitt |
+|  | Verordnungsermächtigung |
+| § 129 | Verordnungsermächtigung |
+| Sechzehntes Kapitel |  |
+| Übergangs- und Schlussbestimmungen |  |
+| § 130 | Übergangsregelung für ambulant Betreute |
+| § 131 | Übergangsregelung aus Anlass des Wohngeld-Plus-Gesetzes |
+| § 132 | Übergangsregelung zur Sozialhilfegewährung für Deutsche im Ausland |
+| § 133 | Übergangsregelung für besondere Hilfen an Deutsche nach Artikel 116 Abs. 1 des Grundgesetzes |
+| § 133a | Übergangsregelung für Hilfeempfänger in Einrichtungen |
+| § 133b | Übergangsregelung zu Bedarfen für Unterkunft und Heizung |
+| § 134 | Fortschreibung der Regelbedarfsstufen zum 1. Januar 2023 |
+| § 135 | Übergangsregelung aus Anlass des Zweiten Rechtsbereinigungsgesetzes |
+| § 136 | Erstattung des Barbetrags durch den Bund in den Jahren 2017 bis 2019 |
+| § 136a | Erstattung des Barbetrages durch den Bund ab dem Jahr 2020 |
+| § 137 | Überleitung in Pflegegrade zum 1. Januar 2017 |
+| § 138 | Übergangsregelung für Pflegebedürftige aus Anlass des Dritten Pflegestärkungsgesetzes |
+| § 139 | Übergangsregelung für Bedarfe für Unterkunft und Heizung ab dem Jahr 2020 |
+| § 140 | Übergangsregelung für die Bedarfe für Unterkunft während der Karenzzeit |
+| § 141 | Übergangsregelung aus Anlass der COVID-19-Pandemie; Verordnungsermächtigung |
+| § 142 | Verpflegung in Gemeinschaftsunterkünften |
+| § 143 | Übergangsregelung zum Freibetrag für Grundrentenzeiten und vergleichbare Zeiten |
+| § 144 | Einmalzahlung für den Monat Juli 2022 |
+| § 145 | Sofortzuschlag |
+| § 146 | Sozialhilfe für Ausländerinnen und Ausländer mit einem Aufenthaltstitel nach § 24 des Aufenthaltsgesetzes oder einer entsprechenden Fiktionsbescheinigung |
+
+Anlage zu § 28
 
 Anlage zu § 34
 
@@ -79,6 +368,8 @@ Die Sozialhilfe umfasst:
 5. Hilfe zur Überwindung besonderer sozialer Schwierigkeiten (§§ 67 bis 69),
 
 6. Hilfe in anderen Lebenslagen (§§ 70 bis 74)
+
+sowie die jeweils gebotene Beratung und Unterstützung.
 
 ### § 9 — Sozialhilfe nach der Besonderheit des Einzelfalles
 
@@ -198,6 +489,18 @@ Personen, die nach dem Zweiten Buch als Erwerbsfähige oder als Angehörige dem 
 
 3. sie eingereist sind, um Sozialhilfe zu erlangen.
 
+Satz 1 Nummer 1 und 3 gilt nicht für Ausländerinnen und Ausländer, die sich mit einem Aufenthaltstitel nach Kapitel 2 Abschnitt 5 des Aufenthaltsgesetzes in der Bundesrepublik Deutschland aufhalten. Hilfebedürftigen Ausländern, die Satz 1 unterfallen, werden bis zur Ausreise, längstens jedoch für einen Zeitraum von einem Monat, einmalig innerhalb von zwei Jahren nur eingeschränkte Hilfen gewährt, um den Zeitraum bis zur Ausreise zu überbrücken (Überbrückungsleistungen); die Zweijahresfrist beginnt mit dem Erhalt der Überbrückungsleistungen nach Satz 3. Hierüber und über die Möglichkeit der Leistungen nach Absatz 3a sind die Leistungsberechtigten zu unterrichten. Die Überbrückungsleistungen umfassen:
+
+1. Leistungen zur Deckung der Bedarfe für Ernährung sowie Körper- und Gesundheitspflege,
+
+2. Leistungen zur Deckung der Bedarfe für Unterkunft und Heizung in angemessener Höhe nach § 35 und § 35a, einschließlich der Bedarfe nach § 30 Absatz 7,
+
+3. die zur Behandlung akuter Erkrankungen und Schmerzzustände erforderliche ärztliche und zahnärztliche Behandlung einschließlich der Versorgung mit Arznei- und Verbandmitteln sowie sonstiger zur Genesung, zur Besserung oder zur Linderung von Krankheiten oder Krankheitsfolgen erforderlichen Leistungen und
+
+4. Leistungen nach § 50 Nummer 1 bis 3.
+
+Soweit dies im Einzelfall besondere Umstände erfordern, werden Leistungsberechtigten nach Satz 3 zur Überwindung einer besonderen Härte andere Leistungen im Sinne von Absatz 1 gewährt; ebenso sind Leistungen über einen Zeitraum von einem Monat hinaus zu erbringen, soweit dies im Einzelfall auf Grund besonderer Umstände zur Überwindung einer besonderen Härte und zur Deckung einer zeitlich befristeten Bedarfslage geboten ist. Abweichend von Satz 1 Nummer 2 erhalten Ausländer und ihre Familienangehörigen Leistungen nach Absatz 1 Satz 1 und 2, wenn sie sich seit mindestens fünf Jahren ohne wesentliche Unterbrechung im Bundesgebiet aufhalten; dies gilt nicht, wenn der Verlust des Rechts nach § 2 Absatz 1 des Freizügigkeitsgesetzes/EU festgestellt wurde. Die Frist nach Satz 7 beginnt mit der Anmeldung bei der zuständigen Meldebehörde. Zeiten des nicht rechtmäßigen Aufenthalts, in denen eine Ausreisepflicht besteht, werden auf Zeiten des tatsächlichen Aufenthalts nicht angerechnet. Ausländerrechtliche Bestimmungen bleiben unberührt.
+
 (3a) Neben den Überbrückungsleistungen werden auf Antrag auch die angemessenen Kosten der Rückreise übernommen. Satz 1 gilt entsprechend, soweit die Personen allein durch die angemessenen Kosten der Rückreise die in Absatz 3 Satz 5 Nummer 1 und 2 genannten Bedarfe nicht aus eigenen Mitteln oder mit Hilfe Dritter decken können. Die Leistung ist als Darlehen zu erbringen.
 
 (4) Ausländer, denen Sozialhilfe geleistet wird, sind auf für sie zutreffende Rückführungs- und Weiterwanderungsprogramme hinzuweisen; in geeigneten Fällen ist auf eine Inanspruchnahme solcher Programme hinzuwirken.
@@ -236,11 +539,15 @@ Hat jemand in einem Eilfall einem Anderen Leistungen erbracht, die bei rechtzeit
 
 2. bei Leistungsberechtigten, die trotz Belehrung ihr unwirtschaftliches Verhalten fortsetzen.
 
+In den Fällen des Satzes 1 kann die monatliche Geldleistung um einen Betrag vermindert werden, der bis zu 30 Prozent der Regelbedarfsstufe 1 nach der Anlage zu § 28 entspricht.
+
 (2) Die Geldleistung nach diesem Buch kann mit Ansprüchen des Trägers der Sozialhilfe gegen eine leistungsberechtigte Person aufgerechnet werden, wenn
 
 1. es sich um Ansprüche auf Erstattung zu Unrecht erbrachter Leistungen der Sozialhilfe handelt, die die leistungsberechtigte Person oder ihr Vertreter durch vorsätzlich oder grob fahrlässig unrichtige oder unvollständige Angaben oder durch pflichtwidriges Unterlassen veranlasst hat, oder
 
 2. es sich um Ansprüche auf Kostenersatz nach den §§ 103 und 104 handelt.
+
+In den Fällen des Satzes 1 kann die Aufrechnung mit einem monatlichen Betrag vorgenommen werden, der bis zu 30 Prozent der Regelbedarfsstufe 1 nach der Anlage zu § 28 entspricht. Die Aufrechnungsmöglichkeit wegen eines Anspruchs ist auf drei Jahre beschränkt; ein neuer Anspruch des Trägers der Sozialhilfe auf Erstattung oder auf Kostenersatz kann erneut aufgerechnet werden.
 
 (3) Eine Aufrechnung nach Absatz 2 kann auch erfolgen, wenn Leistungen für einen Bedarf übernommen werden, der durch vorangegangene Leistungen der Sozialhilfe an die leistungsberechtigte Person bereits gedeckt worden war.
 
@@ -274,6 +581,8 @@ Hat jemand in einem Eilfall einem Anderen Leistungen erbracht, die bei rechtzeit
 
 2. unausweichlich in mehr als geringem Umfang oberhalb durchschnittlicher Bedarfe liegt, wie sie sich nach den bei der Ermittlung der Regelbedarfe zugrundeliegenden durchschnittlichen Verbrauchsausgaben ergeben, und die dadurch bedingten Mehraufwendungen begründbar nicht anderweitig ausgeglichen werden können.
 
+Bei einer abweichenden Regelsatzfestsetzung nach Satz 1 Nummer 1 sind für die monatlich ersparten Verbrauchsausgaben die sich nach § 5 Absatz 1 oder nach § 6 Absatz 1 des Regelbedarfs-Ermittlungsgesetzes für die jeweilige Abteilung ergebenden Beträge zugrunde zu legen. Beschränkt sich die anderweitige Bedarfsdeckung auf einzelne in die regelbedarfsrelevanten Verbrauchsausgaben je Abteilung eingegangenen Verbrauchspositionen, sind die regelbedarfsrelevanten Beträge zugrunde zu legen, auf denen die in § 5 Absatz 1 und § 6 Absatz 1 des Regelbedarfs-Ermittlungsgesetzes genannten Beträge für die einzelnen Abteilungen beruhen. Für Leistungsberechtigte, denen Bedarfe nach § 34 Absatz 4 Satz 1 und Absatz 6 Satz 1 anzuerkennen sind, ist Satz 1 Nummer 1 nicht anwendbar. Für Leistungsberechtigte, die in einer Unterkunft nach § 42a Absatz 2 Satz 1 Nummer 2 und Satz 3 leben und denen Aufwendungen für Unterkunft und Heizung nach § 42a Absatz 5 und 6 anzuerkennen sind, ist Satz 1 Nummer 1 nicht anwendbar für Bedarfe, die durch einen Vertrag über die Überlassung von Wohnraum nach § 42a Absatz 5 Satz 6 Nummer 1, 3 und 4 gedeckt werden. Für Leistungsberechtigte, denen ein Mehrbedarf nach § 42b Absatz 2 anzuerkennen ist, ist Satz 1 für die dadurch abgedeckten Aufwendungen nicht anwendbar.
+
 (5) Sind minderjährige Leistungsberechtigte in einer anderen Familie, insbesondere in einer Pflegefamilie, oder bei anderen Personen als bei ihren Eltern oder einem Elternteil untergebracht, so wird in der Regel der individuelle Bedarf abweichend von den Regelsätzen in Höhe der tatsächlichen Kosten der Unterbringung festgesetzt, sofern die Kosten einen angemessenen Umfang nicht übersteigen.
 
 ### § 27b — Notwendiger Lebensunterhalt in Einrichtungen
@@ -284,6 +593,14 @@ Hat jemand in einem Eilfall einem Anderen Leistungen erbracht, die bei rechtzeit
 
 2. in stationären Einrichtungen zusätzlich den weiteren notwendigen Lebensunterhalt.
 
+Der notwendige Lebensunterhalt in stationären Einrichtungen entspricht dem Umfang
+
+1. der Regelbedarfsstufe 3 nach der Anlage zu § 28 bei Leistungsberechtigten, die das 18. Lebensjahr vollendet haben, und den Regelbedarfsstufen 4 bis 6 nach der Anlage zu § 28 bei Leistungsberechtigten, die das 18. Lebensjahr noch nicht vollendet haben,
+
+2. der zusätzlichen Bedarfe nach dem Zweiten Abschnitt des Dritten Kapitels,
+
+3. der Bedarfe für Unterkunft und Heizung nach § 42 Nummer 4 Buchstabe b.
+
 (2) Der weitere notwendige Lebensunterhalt nach Absatz 1 Satz 1 Nummer 2 umfasst insbesondere einen Barbetrag nach Absatz 3 sowie Bekleidung und Schuhe (Bekleidungspauschale) nach Absatz 4; § 31 Absatz 2 Satz 2 ist nicht anzuwenden.
 
 (3) Der Barbetrag nach Absatz 2 steht für die Abdeckung von Bedarfen des notwendigen Lebensunterhalts nach § 27a Absatz 1 zur Verfügung, soweit diese nicht nach Absatz 1 von der stationären Einrichtung gedeckt werden. Die Höhe des Barbetrages beträgt für Leistungsberechtigte nach diesem Kapitel,
@@ -291,6 +608,8 @@ Hat jemand in einem Eilfall einem Anderen Leistungen erbracht, die bei rechtzeit
 1. die das 18. Lebensjahr vollendet haben, mindestens 27 Prozent der Regelbedarfsstufe 1 nach der Anlage zu § 28,
 
 2. haben diese das 18. Lebensjahr noch nicht vollendet, setzen die zuständigen Landesbehörden oder die von ihnen bestimmten Stellen für die in ihrem Bereich bestehenden Einrichtungen die Höhe des Barbetrages fest.
+
+Der Barbetrag ist in der sich nach Satz 2 ergebenden Höhe an die Leistungsberechtigten zu zahlen; er ist zu vermindern, wenn und soweit dessen bestimmungsgemäße Verwendung durch oder für die Leistungsberechtigten nicht möglich ist.
 
 (4) Die Höhe der Bekleidungspauschale nach Absatz 2 setzen die zuständigen Landesbehörden oder die von ihnen bestimmten Stellen für die in ihrem Bereich bestehenden Einrichtungen fest. Sie ist als Geld- oder Sachleistung zu gewähren; im Falle einer Geldleistung hat die Zahlung monatlich, quartalsweise oder halbjährlich zu erfolgen.
 
@@ -340,7 +659,11 @@ Hat jemand in einem Eilfall einem Anderen Leistungen erbracht, die bei rechtzeit
 
 (6) Das Bundesministerium für Arbeit und Soziales beauftragt das Statistische Bundesamt mit der Ermittlung der jährlichen Veränderungsrate
 
-1. für den Zeitraum nach Absatz 3 für a)die Preise aller regelbedarfsrelevanten Güter und Dienstleistungen undb)die durchschnittliche Nettolohn- und -gehaltssumme je durchschnittlich beschäftigten Arbeitnehmer, die Preise aller regelbedarfsrelevanten Güter und Dienstleistungen und die durchschnittliche Nettolohn- und -gehaltssumme je durchschnittlich beschäftigten Arbeitnehmer,
+1. für den Zeitraum nach Absatz 3 für
+
+a) die Preise aller regelbedarfsrelevanten Güter und Dienstleistungen und
+
+b) die durchschnittliche Nettolohn- und -gehaltssumme je durchschnittlich beschäftigten Arbeitnehmer,
 
 2. für den Zeitraum nach Absatz 4 für die Preise aller regelbedarfsrelevanten Güter und Dienstleistungen.
 
@@ -366,6 +689,8 @@ Hat jemand in einem Eilfall einem Anderen Leistungen erbracht, die bei rechtzeit
 
 2. die Altersgrenze nach § 41 Abs. 2 noch nicht erreicht haben und voll erwerbsgemindert nach dem Sechsten Buch sind
 
+und durch einen Bescheid der nach § 152 Absatz 4 des Neunten Buches zuständigen Behörde oder einen Ausweis nach § 152 Absatz 5 des Neunten Buches die Feststellung des Merkzeichens G nachweisen, wird ein Mehrbedarf von 17 vom Hundert der maßgebenden Regelbedarfsstufe anerkannt, soweit nicht im Einzelfall ein abweichender Bedarf besteht.
+
 (2) Für werdende Mütter nach der zwölften Schwangerschaftswoche bis zum Ende des Monats, in welchen die Entbindung fällt, wird ein Mehrbedarf von 17 vom Hundert der maßgebenden Regelbedarfsstufe anerkannt, soweit nicht im Einzelfall ein abweichender Bedarf besteht.
 
 (3) Für Personen, die mit einem oder mehreren minderjährigen Kindern zusammenleben und allein für deren Pflege und Erziehung sorgen, ist, soweit kein abweichender Bedarf besteht, ein Mehrbedarf anzuerkennen
@@ -390,6 +715,8 @@ Hat jemand in einem Eilfall einem Anderen Leistungen erbracht, die bei rechtzeit
 
 4. 0,8 Prozent der Regelbedarfsstufe 6.
 
+Höhere Aufwendungen sind abweichend von Satz 2 nur zu berücksichtigen, soweit sie durch eine separate Messeinrichtung nachgewiesen werden.
+
 (8) § 42b Absatz 2 ist entsprechend anzuwenden.
 
 (9) Soweit eine Schülerin oder ein Schüler aufgrund der jeweiligen schulrechtlichen Bestimmungen oder schulischen Vorgaben Aufwendungen zur Anschaffung oder Ausleihe von Schulbüchern oder gleichstehenden Arbeitsheften hat, sind sie als Mehrbedarf anzuerkennen.
@@ -407,6 +734,8 @@ Hat jemand in einem Eilfall einem Anderen Leistungen erbracht, die bei rechtzeit
 2. Erstausstattungen für Bekleidung und Erstausstattungen bei Schwangerschaft und Geburt sowie
 
 3. Anschaffung und Reparaturen von orthopädischen Schuhen, Reparaturen von therapeutischen Geräten und Ausrüstungen sowie die Miete von therapeutischen Geräten
+
+werden gesondert erbracht.
 
 (2) Einer Person, die Sozialhilfe beansprucht (nachfragende Person), werden, auch wenn keine Regelsätze zu gewähren sind, für einmalige Bedarfe nach Absatz 1 Leistungen erbracht, wenn sie diese nicht aus eigenen Kräften und Mitteln vollständig decken kann. In diesem Falle kann das Einkommen berücksichtigt werden, das sie innerhalb eines Zeitraums von bis zu sechs Monaten nach Ablauf des Monats erwerben, in dem über die Leistung entschieden worden ist.
 
@@ -430,13 +759,19 @@ Hat jemand in einem Eilfall einem Anderen Leistungen erbracht, die bei rechtzeit
 
 5. nach § 188 Absatz 4 des Fünften Buches oder nach § 22 Absatz 3 des Zweiten Gesetzes über die Krankenversicherung der Landwirte weiterversichert sind,
 
+gilt der monatliche Beitrag als angemessen.
+
 (3) Bei Personen, denen Beiträge nach Absatz 2 als Bedarf anerkannt werden, gilt auch der Zusatzbeitragssatz nach § 242 Absatz 1 des Fünften Buches als angemessen.
+
+(3a) Bei Personen, denen Beiträge nach Absatz 2 als Bedarf anerkannt werden, gilt auch der Beitragszuschlag nach § 242b des Fünften Buches als angemessen.
 
 (4) Bei Personen, die gegen das Risiko Krankheit bei einem privaten Krankenversicherungsunternehmen versichert sind, sind angemessene Beiträge nach den Sätzen 2 und 3 anzuerkennen. Angemessen sind Beiträge
 
 1. bis zu der Höhe des sich nach § 152 Absatz 4 des Versicherungsaufsichtsgesetzes ergebenden halbierten monatlichen Beitrags für den Basistarif, sofern die Versicherungsverträge der Versicherungspflicht nach § 193 Absatz 3 des Versicherungsvertragsgesetzes genügen, oder
 
 2. für eine Absicherung im brancheneinheitlichen Standardtarif nach § 257 Absatz 2a des Fünften Buches in der bis zum 31. Dezember 2008 geltenden Fassung.
+
+Ein höherer Beitrag kann als angemessen anerkannt werden, wenn die Leistungsberechtigung nach diesem Kapitel voraussichtlich nur für einen Zeitraum von bis zu drei Monaten besteht. Im begründeten Ausnahmefall kann auf Antrag ein höherer Beitrag auch im Fall einer Leistungsberechtigung für einen Zeitraum von bis zu sechs Monaten als angemessen anerkannt werden, wenn vor Ablauf der drei Monate oder bereits bei Antragstellung davon auszugehen ist, dass die Leistungsberechtigung nach diesem Kapitel für einen begrenzten, aber mehr als drei Monate andauernden Zeitraum bestehen wird.
 
 (4a) Für Personen, die Mitglied in einer in § 176 Absatz 1 des Fünften Buches genannten Solidargemeinschaft sind, werden angemessene Beiträge bis zur Hälfte des sich nach § 152 Absatz 3 Satz 2 des Versicherungsaufsichtsgesetzes ergebenden Höchstbeitrags der gesetzlichen Krankenversicherung anerkannt.
 
@@ -447,6 +782,8 @@ Hat jemand in einem Eilfall einem Anderen Leistungen erbracht, die bei rechtzeit
 2. § 26 des Elften Buches weiterversichert sind oder
 
 3. § 26a des Elften Buches der sozialen Pflegeversicherung beigetreten sind,
+
+gilt der monatliche Beitrag als angemessen.
 
 (6) Bei Personen, die gegen das Risiko Pflegebedürftigkeit bei einem privaten Krankenversicherungsunternehmen in Erfüllung ihrer Versicherungspflicht nach § 23 des Elften Buches versichert sind oder nach § 26a des Elften Buches der privaten Pflegeversicherung beigetreten sind, gilt bei Versicherung im brancheneinheitlichen Standardtarif nach § 257 Absatz 2a des Fünften Buches in der bis zum 31. Dezember 2008 geltenden Fassung der geschuldete Beitrag als angemessen, im Übrigen höchstens jedoch bis zu einer Höhe des nach § 110 Absatz 2 Satz 3 des Elften Buches halbierten Höchstbeitrags in der sozialen Pflegeversicherung. Für die Höhe des im Einzelfall angemessenen monatlichen Beitrags gilt Absatz 4 Satz 3 und 4 entsprechend.
 
@@ -486,6 +823,8 @@ Hat jemand in einem Eilfall einem Anderen Leistungen erbracht, die bei rechtzeit
 
 2. mehrtägige Klassenfahrten im Rahmen der schulrechtlichen Bestimmungen.
 
+Für Kinder, die eine Tageseinrichtung besuchen oder für die Kindertagespflege geleistet wird, gilt Satz 1 entsprechend.
+
 (3) Bedarfe für die Ausstattung mit persönlichem Schulbedarf werden bei Schülerinnen und Schülern für den Monat, in dem der erste Schultag eines Schuljahres liegt, in Höhe von 100 Euro und für den Monat, in dem das zweite Schulhalbjahr eines Schuljahres beginnt, in Höhe von 50 Euro anerkannt. Abweichend von Satz 1 ist Schülerinnen und Schülern für die Ausstattung mit persönlichem Schulbedarf ein Bedarf anzuerkennen
 
 1. in Höhe von 100 Euro für das erste Schulhalbjahr, wenn die erstmalige Aufnahme innerhalb des Schuljahres nach dem Monat erfolgt, in dem das erste Schulhalbjahr beginnt, aber vor Beginn des Monats, in dem das zweite Schulhalbjahr beginnt,
@@ -506,6 +845,8 @@ Hat jemand in einem Eilfall einem Anderen Leistungen erbracht, die bei rechtzeit
 
 2. Kinder, die eine Tageseinrichtung besuchen oder für die Kindertagespflege geleistet wird.
 
+Für Schülerinnen und Schüler gilt dies unter der Voraussetzung, dass die Mittagsverpflegung in schulischer Verantwortung angeboten wird oder durch einen Kooperationsvertrag zwischen Schule und Tageseinrichtung vereinbart ist. In den Fällen des Satzes 2 ist für die Ermittlung des monatlichen Bedarfs die Anzahl der Schultage in dem Land zugrunde zu legen, in dem der Schulbesuch stattfindet.
+
 (7) Für die Teilhabe am sozialen und kulturellen Leben in der Gemeinschaft werden pauschal 15 Euro monatlich berücksichtigt, sofern bei Leistungsberechtigten, die das 18. Lebensjahr noch nicht vollendet haben, tatsächliche Aufwendungen entstehen im Zusammenhang mit der Teilnahme an
 
 1. Aktivitäten in den Bereichen Sport, Spiel, Kultur und Geselligkeit,
@@ -513,6 +854,8 @@ Hat jemand in einem Eilfall einem Anderen Leistungen erbracht, die bei rechtzeit
 2. Unterricht in künstlerischen Fächern (zum Beispiel Musikunterricht) und vergleichbare angeleitete Aktivitäten der kulturellen Bildung und
 
 3. Freizeiten.
+
+Neben der Berücksichtigung von Bedarfen nach Satz 1 können auch weitere tatsächliche Aufwendungen berücksichtigt werden, wenn sie im Zusammenhang mit der Teilnahme an Aktivitäten nach Satz 1 Nummer 1 bis 3 entstehen und es den Leistungsberechtigten im Einzelfall nicht zugemutet werden kann, diese aus den Leistungen nach Satz 1 und aus dem Regelbedarf zu bestreiten.
 
 > § 34 Abs. 1, Abs. 2 Satz 1 Nr. 1, Abs. 2 Satz 2 u. Abs. 4 bis 7, jeweils idF d. Art. 3 Nr. 12 G v. 24.3.2011 I 453: IVm § 3 Abs. 2 Satz 1 idF d. G v. 27.12.2003 I 3022 nach Maßgabe der Entscheidungsformel mit Art. 28 Abs. 2 Satz 1 u. Satz 3 iVm Art. 84 Abs. 1 Satz 7 GG unvereinbar gem. BVerfGE v. 7.7.2020 I 1992 (2 BvR 696/12). Gem. Nr. 2 dieser BVerfGE sind diese Vorschriften bis zu einer Neuregelung, spätestens bis zum 31. Dezember 2021 weiter anwendbar. Zur Umsetzung der Anforderungen des BVerfG vgl. G v. 2.6.2021 I 1387 mWv 1.1.2022.
 
@@ -527,6 +870,8 @@ Hat jemand in einem Eilfall einem Anderen Leistungen erbracht, die bei rechtzeit
 2. Direktzahlungen an Anbieter von Leistungen zur Deckung dieser Bedarfe (Anbieter) oder
 
 3. Geldleistungen.
+
+Die nach § 34c Absatz 1 zuständigen Träger der Sozialhilfe bestimmen, in welcher Form sie die Leistungen erbringen. Die Leistungen zur Deckung der Bedarfe nach § 34 Absatz 3 und 4 werden jeweils durch Geldleistungen erbracht. Die nach § 34c Absatz 1 zuständigen Träger der Sozialhilfe können mit Anbietern pauschal abrechnen.
 
 (3) Werden die Bedarfe durch Gutscheine gedeckt, gelten die Leistungen mit Ausgabe des jeweiligen Gutscheins als erbracht. Die nach § 34c Absatz 1 zuständigen Träger der Sozialhilfe gewährleisten, dass Gutscheine bei geeigneten vorhandenen Anbietern oder zur Wahrnehmung ihrer eigenen Angebote eingelöst werden können. Gutscheine können für den gesamten Bewilligungszeitraum im Voraus ausgegeben werden. Die Gültigkeit von Gutscheinen ist angemessen zu befristen. Im Fall des Verlustes soll ein Gutschein erneut in dem Umfang ausgestellt werden, in dem er noch nicht in Anspruch genommen wurde.
 
@@ -548,6 +893,8 @@ Hat jemand in einem Eilfall einem Anderen Leistungen erbracht, die bei rechtzeit
 
 3. sich die Leistungsberechtigung von den Leistungsberechtigten nachweisen lässt.
 
+Der nach § 34c Absatz 1 zuständige Träger der Sozialhilfe kann mit der Schule vereinbaren, dass monatliche oder schulhalbjährliche Abschlagszahlungen geleistet werden.
+
 > § 34a idF d. Art. 3 Nr. 12 G v. 24.3.2011 I 453: IVm § 3 Abs. 2 Satz 1 idF d. G v. 27.12.2003 I 3022 nach Maßgabe der Entscheidungsformel mit Art. 28 Abs. 2 Satz 1 u. Satz 3 iVm Art. 84 Abs. 1 Satz 7 GG unvereinbar gem. BVerfGE v. 7.7.2020 I 1992 (2 BvR 696/12). Gem. Nr. 2 dieser BVerfGE ist diese Vorschrift bis zu einer Neuregelung, spätestens bis zum 31. Dezember 2021 weiter anwendbar. Zur Umsetzung der Anforderungen des BVerfG vgl. G v. 2.6.2021 I 1387 mWv 1.1.2022.
 
 ### § 34b — Berechtigte Selbsthilfe
@@ -557,6 +904,8 @@ Geht die leistungsberechtigte Person durch Zahlung an Anbieter in Vorleistung, i
 1. unbeschadet des Satzes 2 die Voraussetzungen einer Leistungsgewährung zur Deckung der Bedarfe im Zeitpunkt der Selbsthilfe nach § 34 Absatz 2 und 5 bis 7 vorlagen und
 
 2. zum Zeitpunkt der Selbsthilfe der Zweck der Leistung durch Erbringung als Sach- oder Dienstleistung ohne eigenes Verschulden nicht oder nicht rechtzeitig zu erreichen war.
+
+War es dem Leistungsberechtigten nicht möglich, rechtzeitig einen Antrag zu stellen, gilt dieser als zum Zeitpunkt der Selbstvornahme gestellt.
 
 ### § 34c — Zuständigkeit
 
@@ -568,17 +917,21 @@ Geht die leistungsberechtigte Person durch Zahlung an Anbieter in Vorleistung, i
 
 ### § 35 — Bedarfe für Unterkunft und Heizung
 
-(1) Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt, soweit diese angemessen sind. Für die Anerkennung der Bedarfe für Unterkunft gilt eine Karenzzeit von einem Jahr ab Beginn des Monats, für den erstmals Leistungen nach diesem Buch bezogen werden. Innerhalb dieser Karenzzeit werden abweichend von Satz 1 Bedarfe für Unterkunft in Höhe der tatsächlichen Aufwendungen anerkannt; § 35a Absatz 2 Satz 2 bleibt unberührt. Wird der Leistungsbezug in der Karenzzeit für mindestens einen Monat unterbrochen, verlängert sich die Karenzzeit um volle Monate ohne Leistungsbezug. Eine neue Karenzzeit beginnt nur, wenn zuvor mindestens drei Jahre keine Leistungen nach diesem Kapitel, dem Vierten Kapitel oder dem Zweiten Buch bezogen worden sind. Bei Leistungsberechtigten, die in den letzten zwei Jahren vor dem Bezug von Leistungen nach dem Dritten oder Vierten Kapitel Leistungen nach dem Zweiten Buch bezogen haben, wird die nach § 22 Absatz 1 Satz 2 bis 4 des Zweiten Buches bereits in Anspruch genommene Karenzzeit für die weitere Dauer der Karenzzeit nach den Sätzen 2 bis 5 berücksichtigt.
+(1) Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt, soweit diese angemessen sind. Für die Anerkennung der Bedarfe für Unterkunft gilt eine Karenzzeit von einem Jahr ab Beginn des Monats, für den erstmals Leistungen nach diesem Buch bezogen werden. Innerhalb dieser Karenzzeit werden abweichend von Satz 1 Bedarfe für Unterkunft in Höhe der tatsächlichen Aufwendungen anerkannt; § 35a Absatz 2 Satz 2 bleibt unberührt. Wird der Leistungsbezug in der Karenzzeit für mindestens einen Monat unterbrochen, verlängert sich die Karenzzeit um volle Monate ohne Leistungsbezug. Eine neue Karenzzeit beginnt nur, wenn zuvor mindestens drei Jahre keine Leistungen nach diesem Kapitel, dem Vierten Kapitel oder dem Zweiten Buch bezogen worden sind. Bei Leistungsberechtigten, die in den letzten zwei Jahren vor dem Bezug von Leistungen nach dem Dritten oder Vierten Kapitel Leistungen nach dem Zweiten Buch bezogen haben, wird die nach § 22 Absatz 1 Satz 2 bis 4 des Zweiten Buches bereits in Anspruch genommene Karenzzeit für die weitere Dauer der Karenzzeit nach den Sätzen 2 bis 5 berücksichtigt. Abweichend von den Sätzen 1 bis 3 werden tatsächliche Aufwendungen für die Unterkunft nicht als Bedarf anerkannt, soweit sie mehr als eineinhalbmal so hoch sind wie die abstrakt als angemessen geltenden Aufwendungen; nach einer Verminderung der Anzahl der Mitglieder der Haushaltsgemeinschaft ist Absatz 3 Satz 2 anzuwenden. In der Karenzzeit können im Einzelfall höhere Aufwendungen für die Unterkunft anerkannt werden, wenn sie unabweisbar sind oder in Haushaltsgemeinschaften mit Kindern anfallen. Tatsächliche Aufwendungen für die Unterkunft gelten als unangemessen und die Sätze 2 und 3 gelten nicht, soweit
+
+1. in dem für die Angemessenheitsprüfung maßgeblichen Gebiet eine Obergrenze für tatsächliche Aufwendungen bezogen auf einen Quadratmeter Wohnfläche bestimmt ist und die tatsächlichen Aufwendungen darüber liegen oder
+
+2. die vereinbarte Miete die nach den §§ 556d bis 556g des Bürgerlichen Gesetzbuchs zulässige Miethöhe übersteigt; in diesem Fall ist die Mieterin oder der Mieter durch den Träger der Sozialhilfe aufzufordern, den angenommenen Verstoß gegen die §§ 556d bis 556g des Bürgerlichen Gesetzbuchs zu rügen.
 
 (2) Der Träger der Sozialhilfe prüft zu Beginn der Karenzzeit nach Absatz 1 Satz 2 bis 6 die Angemessenheit der Aufwendungen für Unterkunft und Heizung. Übersteigen die Aufwendungen für Unterkunft und Heizung den der Besonderheit des Einzelfalles angemessenen Umfang, teilt der Träger der Sozialhilfe dies den Leistungsberechtigten mit dem ersten Bewilligungsbescheid mit und unterrichtet sie über die Dauer der Karenzzeit nach Absatz 1 Satz 2 bis 6 sowie über das Verfahren nach Ablauf der Karenzzeit nach Absatz 3 Satz 2.
 
-(3) Übersteigen die Aufwendungen für Unterkunft und Heizung den der Besonderheit des Einzelfalles angemessenen Umfang, sind sie in tatsächlicher Höhe als Bedarf der Personen, deren Einkommen und Vermögen nach § 27 Absatz 2 zu berücksichtigen sind, anzuerkennen. Satz 1 gilt für die Aufwendungen für Heizung und nach Ablauf der Karenzzeit nach Absatz 1 Satz 2 bis 6 für die Aufwendungen für Unterkunft so lange, bis es diesen Personen möglich oder zuzumuten ist, durch einen Wohnungswechsel, durch Vermieten oder auf andere Weise die Aufwendungen zu senken, in der Regel jedoch längstens für sechs Monate. Eine Absenkung der nach Absatz 1 Satz 1 unangemessenen Aufwendungen muss nicht gefordert werden, wenn diese unter Berücksichtigung der bei einem Wohnungswechsel zu erbringenden Leistungen unwirtschaftlich wäre. Stirbt ein Mitglied der Haushaltsgemeinschaft und waren die Aufwendungen für Unterkunft und Heizung davor angemessen, ist die Senkung der Aufwendungen für die weiterhin bewohnte Unterkunft für die Dauer von mindestens zwölf Monaten nach dem Sterbemonat nicht zumutbar.
+(3) Übersteigen die Aufwendungen für Unterkunft und Heizung den der Besonderheit des Einzelfalles angemessenen Umfang, sind sie in tatsächlicher Höhe als Bedarf der Personen, deren Einkommen und Vermögen nach § 27 Absatz 2 zu berücksichtigen sind, anzuerkennen. Satz 1 gilt für die Aufwendungen für Heizung und nach Ablauf der Karenzzeit nach Absatz 1 Satz 2 bis 6 für die Aufwendungen für Unterkunft so lange, bis es diesen Personen möglich oder zuzumuten ist, durch einen Wohnungswechsel, durch Vermieten oder auf andere Weise die Aufwendungen zu senken, in der Regel jedoch längstens für sechs Monate. Eine Absenkung der nach Absatz 1 Satz 1 unangemessenen Aufwendungen muss nicht gefordert werden, wenn diese unter Berücksichtigung der bei einem Wohnungswechsel zu erbringenden Leistungen unwirtschaftlich wäre. Stirbt ein Mitglied der Haushaltsgemeinschaft und waren die Aufwendungen für Unterkunft und Heizung davor angemessen, ist die Senkung der Aufwendungen für die weiterhin bewohnte Unterkunft für die Dauer von mindestens zwölf Monaten nach dem Sterbemonat nicht zumutbar. In den Fällen nach Satz 4 ist Absatz 1 Satz 7 nicht anzuwenden.
 
 (4) Der Träger der Sozialhilfe kann für seinen örtlichen Zuständigkeitsbereich für die Höhe der Bedarfe für Unterkunft eine monatliche Pauschale festsetzen, wenn auf dem örtlichen Wohnungsmarkt hinreichend angemessener freier Wohnraum verfügbar und in Einzelfällen die Pauschalierung nicht unzumutbar ist. Bei der Bemessung der Pauschale sind die tatsächlichen Gegebenheiten des örtlichen Wohnungsmarkts, der örtliche Mietspiegel sowie die familiären Verhältnisse der Leistungsberechtigten, insbesondere Anzahl, Alter und Gesundheitszustand der in der Unterkunft lebenden Personen, zu berücksichtigen. Absatz 3 Satz 1 gilt entsprechend.
 
 (5) Bedarfe für Heizung umfassen auch Aufwendungen für zentrale Warmwasserversorgung. Die Bedarfe können durch eine monatliche Pauschale festgesetzt werden. Bei der Bemessung der Pauschale sind die persönlichen und familiären Verhältnisse, insbesondere Anzahl, Alter und Gesundheitszustand der in der Unterkunft lebenden Personen, die Größe und Beschaffenheit der Wohnung, die vorhandenen Heizmöglichkeiten und die örtlichen Gegebenheiten zu berücksichtigen.
 
-(6) Leben Leistungsberechtigte in einer Unterkunft nach § 42a Absatz 2 Satz 1 Nummer 2 und Satz 3, so sind Aufwendungen für Unterkunft und Heizung nach § 42a Absatz 5 und 6 anzuerkennen. Leben Leistungsberechtigte in einer sonstigen Unterkunft nach § 42a Absatz 2 Satz 1 Nummer 3, so sind Aufwendungen für Unterkunft und Heizung nach § 42a Absatz 7 anzuerkennen. Für die Bedarfe nach den Sätzen 1 und 2 gilt Absatz 1 Satz 2 bis 6 nicht.
+(6) Leben Leistungsberechtigte in einer Unterkunft nach § 42a Absatz 2 Satz 1 Nummer 2 und Satz 3, so sind Aufwendungen für Unterkunft und Heizung nach § 42a Absatz 5 und 6 anzuerkennen. Leben Leistungsberechtigte in einer sonstigen Unterkunft nach § 42a Absatz 2 Satz 1 Nummer 3, so sind Aufwendungen für Unterkunft und Heizung nach § 42a Absatz 7 anzuerkennen. Für die Bedarfe nach den Sätzen 1 und 2 gilt Absatz 1 Satz 2 bis 9 nicht.
 
 (7) Zur Beurteilung der Angemessenheit der Aufwendungen für Unterkunft und Heizung nach Absatz 1 Satz 1 ist die Bildung einer Gesamtangemessenheitsgrenze zulässig. Dabei kann für die Aufwendungen für Heizung der Wert berücksichtigt werden, der bei einer gesonderten Beurteilung der Angemessenheit der Aufwendungen für Unterkunft und der Aufwendungen für Heizung ohne Prüfung der Angemessenheit im Einzelfall höchstens anzuerkennen wäre. Absatz 3 und § 35a Absatz 2 Satz 2 gelten entsprechend.
 
@@ -586,7 +939,7 @@ Geht die leistungsberechtigte Person durch Zahlung an Anbieter in Vorleistung, i
 
 ### § 35a — Aufwendungen für Instandhaltung und Reparatur, Aufwendungen bei Wohnungswechsel, Direktzahlung
 
-(1) Als Bedarf für Unterkunft werden auch die unabweisbaren Aufwendungen für Instandhaltung und Reparatur bei selbst bewohntem Wohneigentum im Sinne des § 90 Absatz 2 Nummer 8 anerkannt, soweit diese unter Berücksichtigung der im laufenden sowie in den darauffolgenden elf Kalendermonaten anfallenden Aufwendungen insgesamt angemessen sind. Übersteigen die unabweisbaren Aufwendungen für Instandhaltung und Reparatur den Bedarf für die Unterkunft nach Satz 1, kann zur Deckung dieses Teils der Aufwendungen ein Darlehen erbracht werden, das dinglich gesichert werden soll. Für die Bedarfe nach Satz 1 gilt § 35 Absatz 1 Satz 2 bis 6 nicht.
+(1) Als Bedarf für Unterkunft werden auch die unabweisbaren Aufwendungen für Instandhaltung und Reparatur bei selbst bewohntem Wohneigentum im Sinne des § 90 Absatz 2 Nummer 8 anerkannt, soweit diese unter Berücksichtigung der im laufenden sowie in den darauffolgenden elf Kalendermonaten anfallenden Aufwendungen insgesamt angemessen sind. Übersteigen die unabweisbaren Aufwendungen für Instandhaltung und Reparatur den Bedarf für die Unterkunft nach Satz 1, kann zur Deckung dieses Teils der Aufwendungen ein Darlehen erbracht werden, das dinglich gesichert werden soll. Für die Bedarfe nach Satz 1 gilt § 35 Absatz 1 Satz 2 bis 9 nicht.
 
 (2) Vor Abschluss eines Vertrages über eine neue Unterkunft haben Leistungsberechtigte den dort zuständigen Träger der Sozialhilfe über die nach § 35 Absatz 3 Satz 1 und 2 maßgeblichen Umstände in Kenntnis zu setzen. Sind die Aufwendungen für Unterkunft und Heizung für die neue Unterkunft unangemessen hoch, sind diese nur in Höhe angemessener Aufwendungen als Bedarf anzuerkennen, es sei denn, der zuständige Träger der Sozialhilfe hat den darüberhinausgehenden Aufwendungen vorher zugestimmt. Eine Zustimmung soll erteilt werden, wenn der Umzug durch den Träger der Sozialhilfe veranlasst wird oder aus anderen Gründen notwendig ist und wenn ohne die Zustimmung eine Unterkunft in einem angemessenen Zeitraum nicht gefunden werden kann. Innerhalb der Karenzzeit nach § 35 Absatz 1 Satz 2 werden nach einem Umzug höhere als angemessene Aufwendungen nur dann als Bedarf anerkannt, wenn der Träger der Sozialhilfe die Anerkennung vorab zugesichert hat. Wohnungsbeschaffungskosten, Mietkautionen, Genossenschaftsanteile und Umzugskosten können bei vorheriger Zustimmung übernommen werden; Mietkautionen und Genossenschaftsanteile sollen als Darlehen erbracht werden. Rückzahlungsansprüche aus Darlehen nach Satz 5 werden, solange Darlehensnehmer Leistungen zur Sicherung des Lebensunterhalts beziehen, ab dem Monat, der auf die Auszahlung folgt, durch monatliche Aufrechnung in Höhe von 5 Prozent der maßgebenden Regelbedarfsstufe getilgt.
 
@@ -619,6 +972,8 @@ Hat ein Kreis oder eine kreisfreie Stadt eine Satzung nach den §§ 22a bis 22c 
 4. die Höhe des geltend gemachten Mietrückstandes und der geltend gemachten Entschädigung sowie
 
 5. den Termin zur mündlichen Verhandlung, sofern dieser bereits bestimmt ist.
+
+Außerdem kann der Tag der Rechtshängigkeit mitgeteilt werden. Die Übermittlung unterbleibt, wenn die Nichtzahlung der Miete nach dem Inhalt der Klageschrift offensichtlich nicht auf Zahlungsunfähigkeit des Mieters beruht. Die übermittelten Daten dürfen auch für entsprechende Zwecke der Sozialen Entschädigung, soweit es sich um Besondere Leistungen im Einzelfall nach Kapitel 11 des Vierzehnten Buches handelt, gespeichert, verändert, genutzt, übermittelt und in der Verarbeitung eingeschränkt werden. Gleiches gilt für die Zwecke der Soldatenentschädigung nach dem Soldatenentschädigungsgesetz.
 
 ## Fünfter Abschnitt: Gewährung von Darlehen
 
@@ -664,11 +1019,36 @@ Das Bundesministerium für Arbeit und Soziales hat im Einvernehmen mit dem Bunde
 
 2. die Anlagen zu den §§ 28 und 34 um die sich durch die Fortschreibung nach Nummer 1 zum 1. Januar eines Jahres ergebenden Regelbedarfsstufen sowie um die sich aus der Fortschreibung nach § 34 Absatz 3a Satz 1 und 2 ergebenden Teilbeträge zu ergänzen.
 
+Der Prozentsatz nach Satz 1 Nummer 1 in Verbindung mit § 28a Absatz 3 ist auf zwei Dezimalstellen zu berechnen; die zweite Dezimalstelle ist um eins zu erhöhen, wenn sich in der dritten Dezimalstelle eine der Ziffern von 5 bis 9 ergibt. Der Prozentsatz nach Satz 1 Nummer 1 in Verbindung mit § 28a Absatz 4 ist auf eine Dezimalstelle zu berechnen; die erste Dezimalstelle ist um eins zu erhöhen, wenn sich in der zweiten Dezimalstelle eine der Ziffern von 5 bis 9 ergibt. Die Bestimmungen nach Satz 1 erfolgen bis spätestens zum Ablauf des 31. Oktober des jeweiligen Jahres.
+
 ## Erster Abschnitt: Grundsätze
 
 ### § 41 — Leistungsberechtigte
 
 (1) Leistungsberechtigt nach diesem Kapitel sind Personen mit gewöhnlichem Aufenthalt im Inland, die ihren notwendigen Lebensunterhalt nicht oder nicht ausreichend aus Einkommen und Vermögen nach § 43 bestreiten können, wenn sie die Voraussetzungen nach Absatz 2, 3 oder 3a erfüllen.
+
+(2) Leistungsberechtigt sind Personen nach Absatz 1 wegen Alters, wenn sie die Altersgrenze erreicht haben. Personen, die vor dem 1. Januar 1947 geboren sind, erreichen die Altersgrenze mit Vollendung des 65. Lebensjahres. Für Personen, die nach dem 31. Dezember 1946 geboren sind, wird die Altersgrenze wie folgt angehoben:
+
+| für den Geburtsjahrgang | erfolgt eine Anhebung um Monate | auf Vollendung eines Lebensalters von |
+| --- | --- | --- |
+| 1947 | 1 | 65 Jahren und 1 Monat |
+| 1948 | 2 | 65 Jahren und 2 Monaten |
+| 1949 | 3 | 65 Jahren und 3 Monaten |
+| 1950 | 4 | 65 Jahren und 4 Monaten |
+| 1951 | 5 | 65 Jahren und 5 Monaten |
+| 1952 | 6 | 65 Jahren und 6 Monaten |
+| 1953 | 7 | 65 Jahren und 7 Monaten |
+| 1954 | 8 | 65 Jahren und 8 Monaten |
+| 1955 | 9 | 65 Jahren und 9 Monaten |
+| 1956 | 10 | 65 Jahren und 10 Monaten |
+| 1957 | 11 | 65 Jahren und 11 Monaten |
+| 1958 | 12 | 66 Jahren |
+| 1959 | 14 | 66 Jahren und 2 Monaten |
+| 1960 | 16 | 66 Jahren und 4 Monaten |
+| 1961 | 18 | 66 Jahren und 6 Monaten |
+| 1962 | 20 | 66 Jahren und 8 Monaten |
+| 1963 | 22 | 66 Jahren und 10 Monaten |
+| ab 1964 | 24 | 67 Jahren. |
 
 (3) Leistungsberechtigt sind Personen nach Absatz 1 wegen einer dauerhaften vollen Erwerbsminderung, wenn sie das 18. Lebensjahr vollendet haben, unabhängig von der jeweiligen Arbeitsmarktlage voll erwerbsgemindert im Sinne des § 43 Absatz 2 des Sechsten Buches sind und bei denen unwahrscheinlich ist, dass die volle Erwerbsminderung behoben werden kann.
 
@@ -694,13 +1074,17 @@ Die Bedarfe nach diesem Kapitel umfassen:
 
 3. die Bedarfe für Bildung und Teilhabe nach dem Dritten Abschnitt des Dritten Kapitels, ausgenommen die Bedarfe nach § 34 Absatz 7,
 
-4. Bedarfe für Unterkunft und Heizung a)bei Leistungsberechtigten außerhalb von Einrichtungen nach § 42a,b)bei Leistungsberechtigten, deren notwendiger Lebensunterhalt sich nach § 27b Absatz 1 Satz 2 oder nach § 27c Absatz 1 Nummer 2 ergibt, in Höhe der nach § 45a ermittelten durchschnittlichen Warmmiete von Einpersonenhaushalten, bei Leistungsberechtigten außerhalb von Einrichtungen nach § 42a, bei Leistungsberechtigten, deren notwendiger Lebensunterhalt sich nach § 27b Absatz 1 Satz 2 oder nach § 27c Absatz 1 Nummer 2 ergibt, in Höhe der nach § 45a ermittelten durchschnittlichen Warmmiete von Einpersonenhaushalten,
+4. Bedarfe für Unterkunft und Heizung
+
+a) bei Leistungsberechtigten außerhalb von Einrichtungen nach § 42a,
+
+b) bei Leistungsberechtigten, deren notwendiger Lebensunterhalt sich nach § 27b Absatz 1 Satz 2 oder nach § 27c Absatz 1 Nummer 2 ergibt, in Höhe der nach § 45a ermittelten durchschnittlichen Warmmiete von Einpersonenhaushalten,
 
 5. ergänzende Darlehen nach § 37 Absatz 1 und Darlehen bei am Monatsende fälligen Einkommen nach § 37a.
 
 ### § 42a — Bedarfe für Unterkunft und Heizung
 
-(1) Für Leistungsberechtigte sind angemessene Bedarfe für Unterkunft und Heizung nach dem Vierten Abschnitt des Dritten Kapitels sowie nach § 42 Nummer 4 Buchstabe b anzuerkennen, soweit in den folgenden Absätzen nichts Abweichendes geregelt ist. § 35 Absatz 1 Satz 2 bis 6 gilt nicht in den Fällen der Absätze 3 und 5 bis 7.
+(1) Für Leistungsberechtigte sind angemessene Bedarfe für Unterkunft und Heizung nach dem Vierten Abschnitt des Dritten Kapitels sowie nach § 42 Nummer 4 Buchstabe b anzuerkennen, soweit in den folgenden Absätzen nichts Abweichendes geregelt ist. § 35 Absatz 1 Satz 2 bis 9 gilt nicht in den Fällen der Absätze 3 und 5 bis 7.
 
 (2) Für die Anerkennung von Bedarfen für Unterkunft und Heizung bei
 
@@ -710,11 +1094,15 @@ Die Bedarfe nach diesem Kapitel umfassen:
 
 3. Leistungsberechtigten, die weder in einer Wohnung nach Nummer 1 noch in einem persönlichen Wohnraum und zusätzlichen Räumlichkeiten nach Nummer 2 untergebracht sind und für die § 42 Nummer 4 Buchstabe b nicht anzuwenden ist, gilt Absatz 7.
 
+Wohnung ist die Zusammenfassung mehrerer Räume, die von anderen Wohnungen oder Wohnräumen baulich getrennt sind und die in ihrer Gesamtheit alle für die Führung eines Haushalts notwendigen Einrichtungen, Ausstattungen und Räumlichkeiten umfassen. Persönlicher Wohnraum ist ein Wohnraum, der Leistungsberechtigten allein oder zu zweit zur alleinigen Nutzung überlassen wird, und zusätzliche Räumlichkeiten sind Räume, die Leistungsberechtigten zusammen mit weiteren Personen zur gemeinschaftlichen Nutzung überlassen werden.
+
 (3) Lebt eine leistungsberechtigte Person
 
 1. zusammen mit mindestens einem Elternteil, mit mindestens einem volljährigen Geschwisterkind oder einem volljährigen Kind in einer Wohnung im Sinne von Absatz 2 Satz 2 und sind diese Mieter oder Eigentümer der gesamten Wohnung (Mehrpersonenhaushalt) und
 
 2. ist sie nicht vertraglich zur Tragung von Unterkunftskosten verpflichtet,
+
+sind ihr Bedarfe für Unterkunft und Heizung nach den Sätzen 2 bis 5 anzuerkennen. Als Bedarf sind leistungsberechtigten Personen nach Satz 1 diejenigen Aufwendungen für Unterkunft als Bedarf anzuerkennen, die sich aus der Differenz der angemessenen Aufwendungen für den Mehrpersonenhaushalt entsprechend der Anzahl der dort wohnenden Personen ergeben und für einen Haushalt mit einer um eins verringerten Personenzahl. Für die als Bedarf zu berücksichtigenden angemessenen Aufwendungen für Heizung ist der Anteil an den tatsächlichen Gesamtaufwendungen für die Heizung der Wohnung zu berücksichtigen, der sich für die Aufwendungen für die Unterkunft nach Satz 2 ergibt. Abweichend von § 35 kommt es auf die nachweisbare Tragung von tatsächlichen Aufwendungen für Unterkunft und Heizung nicht an. Die Sätze 2 und 3 gelten nicht, wenn die mit der leistungsberechtigten Person zusammenlebenden Personen darlegen, dass sie ihren Lebensunterhalt einschließlich der ungedeckten angemessenen Aufwendungen für Unterkunft und Heizung aus eigenen Mitteln nicht decken können; in diesen Fällen findet Absatz 4 Satz 1 Anwendung.
 
 (4) Lebt eine leistungsberechtigte Person zusammen mit anderen Personen in einer Wohnung im Sinne von Absatz 2 Satz 2 (Wohngemeinschaft) oder lebt die leistungsberechtigte Person zusammen mit in Absatz 3 Satz 1 Nummer 1 genannten Personen und ist sie vertraglich zur Tragung von Unterkunftskosten verpflichtet, sind die von ihr zu tragenden Aufwendungen für Unterkunft und Heizung bis zu dem Betrag als Bedarf anzuerkennen, der ihrem nach der Zahl der Bewohner zu bemessenden Anteil an den Aufwendungen für Unterkunft und Heizung entspricht, die für einen entsprechenden Mehrpersonenhaushalt als angemessen gelten. Satz 1 gilt nicht, wenn die leistungsberechtigte Person auf Grund einer mietvertraglichen Vereinbarung nur für konkret bestimmte Anteile des Mietzinses zur Zahlung verpflichtet ist; in diesem Fall sind die tatsächlichen Aufwendungen für Unterkunft und Heizung bis zu dem Betrag als Bedarf anzuerkennen, der für einen Einpersonenhaushalt angemessen ist, soweit der von der leistungsberechtigten Person zu zahlende Mietzins zur gesamten Wohnungsmiete in einem angemessenen Verhältnis steht. Übersteigen die tatsächlichen Aufwendungen der leistungsberechtigten Person die nach den Sätzen 1 und 2 angemessenen Aufwendungen für Unterkunft und Heizung, gilt § 35 Absatz 3 entsprechend.
 
@@ -725,6 +1113,18 @@ Die Bedarfe nach diesem Kapitel umfassen:
 2. einen Zuschlag für den persönlichen Wohnraum, der vollständig oder teilweise möbliert zur Nutzung überlassen wird, in der sich daraus ergebenden Höhe,
 
 3. die Räumlichkeiten, die vorrangig zur gemeinschaftlichen Nutzung der leistungsberechtigten Person und anderer Bewohner bestimmt sind (Gemeinschaftsräume), mit einem Anteil, der sich aus der Anzahl der vorgesehenen Nutzer bei gleicher Aufteilung ergibt.
+
+Für die tatsächlichen Aufwendungen für die Heizung werden die auf den persönlichen Wohnraum und die auf die Gemeinschaftsräume entfallenden Anteile als Bedarf anerkannt, soweit sie angemessen sind. Tatsächliche Aufwendungen für Unterkunft und Heizung nach den Sätzen 1 und 2 gelten als angemessen, wenn sie die Höhe der durchschnittlichen angemessenen tatsächlichen Aufwendungen für die Warmmiete von Einpersonenhaushalten nach § 45a nicht überschreiten. Überschreiten die tatsächlichen Aufwendungen die Angemessenheitsgrenze nach Satz 3, sind um bis zu 25 Prozent höhere als die angemessenen Aufwendungen anzuerkennen, wenn die leistungsberechtigte Person die höheren Aufwendungen durch einen Vertrag mit gesondert ausgewiesenen zusätzlichen Kosten nachweist für
+
+1. Zuschläge nach Satz 1 Nummer 2,
+
+2. Wohn- und Wohnnebenkosten, sofern diese Kosten im Verhältnis zu vergleichbaren Wohnformen angemessen sind,
+
+3. Haushaltsstrom, Instandhaltung des persönlichen Wohnraums und der Räumlichkeiten zur gemeinschaftlichen Nutzung sowie die Ausstattung mit Haushaltsgroßgeräten oder
+
+4. Gebühren für Telekommunikation sowie Gebühren für den Zugang zu Rundfunk, Fernsehen und Internet.
+
+Die zusätzlichen Aufwendungen nach Satz 4 Nummer 2 bis 4 sind nach der Anzahl der in einer baulichen Einheit lebenden Personen zu gleichen Teilen aufzuteilen.
 
 (6) Übersteigen die Aufwendungen für die Unterkunft nach Absatz 4 den der Besonderheit des Einzelfalles angemessenen Umfang und hat der für die Ausführung des Gesetzes nach diesem Kapitel zuständige Träger Anhaltspunkte dafür, dass ein anderer Leistungsträger diese Aufwendungen ganz oder teilweise zu übernehmen verpflichtet ist, wirkt er auf eine sachdienliche Antragstellung bei diesem Leistungsträger hin. Übersteigen die tatsächlichen Aufwendungen die Angemessenheitsgrenze nach Absatz 5 Satz 3 um mehr als 25 Prozent, umfassen die Leistungen nach Teil 2 des Neunten Buches auch diese Aufwendungen.
 
@@ -746,9 +1146,13 @@ Die Bedarfe nach diesem Kapitel umfassen:
 
 3. im Rahmen vergleichbarer anderer tagesstrukturierender Angebote.
 
+Dies gilt unter der Voraussetzung, dass die Mittagsverpflegung in Verantwortung eines Leistungsanbieters nach Satz 1 Nummer 1 bis 3 angeboten wird oder durch einen Kooperationsvertrag zwischen diesem und dem für die gemeinschaftliche Mittagsverpflegung an einem anderen Ort Verantwortlichen vereinbart ist. Die Mehraufwendungen je Arbeitstag sind ein Dreißigstel des Betrags, der sich nach § 2 Absatz 1 Satz 2 der Sozialversicherungsentgeltverordnung in der jeweiligen Fassung ergibt.
+
 (3) Für Leistungsberechtigte mit Behinderungen, denen Hilfen zur Schulbildung oder Hilfen zur schulischen oder hochschulischen Ausbildung nach § 112 Absatz 1 Satz 1 Nummer 1 und 2 des Neunten Buches geleistet werden, wird ein Mehrbedarf von 35 Prozent der maßgebenden Regelbedarfsstufe anerkannt. In besonderen Einzelfällen ist der Mehrbedarf nach Satz 1 über die Beendigung der dort genannten Leistungen hinaus während einer angemessenen Einarbeitungszeit von bis zu drei Monaten anzuerkennen. In den Fällen des Satzes 1 oder des Satzes 2 ist § 30 Absatz 1 Nummer 2 nicht anzuwenden.
 
 (4) Die Summe des nach Absatz 3 und § 30 Absatz 1 bis 5 insgesamt anzuerkennenden Mehrbedarfs darf die Höhe der maßgebenden Regelbedarfsstufe nicht übersteigen.
+
+> (+++ § 42b Abs. 2: Zur Anwendung vgl. § 30 Abs. 8 +++) (+++ § 42b Abs. 3: Zur Anwendung vgl. § 30 Abs. 4 +++)
 
 ### § 43 — Einsatz von Einkommen und Vermögen
 
@@ -780,7 +1184,7 @@ Die Bedarfe nach diesem Kapitel umfassen:
 
 (2) Ein Antrag nach Absatz 1 wirkt auf den Ersten des Kalendermonats zurück, in dem er gestellt wird, wenn die Voraussetzungen des § 41 innerhalb dieses Kalendermonats erfüllt werden. Leistungen zur Deckung von Bedarfen nach § 42 werden vorbehaltlich Absatz 4 Satz 2 nicht für Zeiten vor dem sich nach Satz 1 ergebenden Kalendermonat erbracht.
 
-(3) Leistungen zur Deckung von Bedarfen nach § 42 werden in der Regel für einen Bewilligungszeitraum von zwölf Kalendermonaten bewilligt. Sofern über den Leistungsanspruch nach § 44a vorläufig entschieden wird, soll der Bewilligungszeitraum nach Satz 1 auf höchstens sechs Monate verkürzt werden. Bei einer Bewilligung nach dem Bezug von Bürgergeld nach dem Zweiten Buch, der mit Erreichen der Altersgrenze nach § 7a des Zweiten Buches endet, beginnt der Bewilligungszeitraum erst mit dem Ersten des Monats, der auf den sich nach § 7a des Zweiten Buches ergebenden Monat folgt.
+(3) Leistungen zur Deckung von Bedarfen nach § 42 werden in der Regel für einen Bewilligungszeitraum von zwölf Kalendermonaten bewilligt. Sofern über den Leistungsanspruch nach § 44a vorläufig entschieden wird, soll der Bewilligungszeitraum nach Satz 1 auf höchstens sechs Monate verkürzt werden. Bei einer Bewilligung nach dem Bezug von Grundsicherungsgeld nach dem Zweiten Buch, der mit Erreichen der Altersgrenze nach § 7a des Zweiten Buches endet, beginnt der Bewilligungszeitraum erst mit dem Ersten des Monats, der auf den sich nach § 7a des Zweiten Buches ergebenden Monat folgt.
 
 (4) Leistungen zur Deckung von wiederkehrenden Bedarfen nach § 42 Nummer 1, 2 und 4 werden monatlich im Voraus erbracht. Für Leistungen zur Deckung der Bedarfe nach § 42 Nummer 3 sind die §§ 34a und 34b anzuwenden.
 
@@ -806,6 +1210,8 @@ Die Bedarfe nach diesem Kapitel umfassen:
 
 2. der Leistungsanspruch aus einem anderen als dem nach Absatz 2 anzugebenden Grund nicht oder nur in geringerer Höhe als die vorläufigen Leistungen besteht und der für die Ausführung des Gesetzes nach diesem Kapitel zuständige Träger über diesen innerhalb eines Jahres seit Kenntnis von diesen Tatsachen, spätestens aber nach Ablauf von zehn Jahren nach der Bekanntgabe der vorläufigen Entscheidung abschließend entschieden hat.
 
+Satz 2 Nummer 2 findet keine Anwendung, wenn der für die Ausführung des Gesetzes nach diesem Kapitel zuständige Träger die Unkenntnis von den entscheidungserheblichen Tatsachen zu vertreten hat.
+
 (7) Die auf Grund der vorläufigen Entscheidung erbrachten Geldleistungen sind auf die abschließend festgestellten Geldleistungen anzurechnen. Soweit im Bewilligungszeitraum in einzelnen Kalendermonaten vorläufig zu hohe Geldleistungen erbracht wurden, sind die sich daraus ergebenden Überzahlungen auf die abschließend bewilligten Geldleistungen anzurechnen, die für andere Kalendermonate dieses Bewilligungszeitraums nachzuzahlen wären. Überzahlungen, die nach der Anrechnung fortbestehen, sind zu erstatten.
 
 ### § 44b — Aufrechnung, Verrechnung
@@ -826,6 +1232,8 @@ Im Verhältnis der für die Ausführung des Gesetzes nach diesem Kapitel zustän
 
 2. dem Zweiten Abschnitt des Dritten Kapitels des Zehnten Buches
 
+für Geldleistungen nach diesem Kapitel nicht anzuwenden.
+
 ### § 45 — Feststellung der dauerhaften vollen Erwerbsminderung
 
 Der jeweils für die Ausführung des Gesetzes nach diesem Kapitel zuständige Träger ersucht den nach § 109a Absatz 2 des Sechsten Buches zuständigen Träger der Rentenversicherung, die medizinischen Voraussetzungen des § 41 Absatz 3 zu prüfen, wenn es auf Grund der Angaben und Nachweise des Leistungsberechtigten als wahrscheinlich erscheint, dass diese erfüllt sind und das zu berücksichtigende Einkommen und Vermögen nicht ausreicht, um den Lebensunterhalt vollständig zu decken. Die Entscheidung des Trägers der Rentenversicherung ist bindend für den ersuchenden Träger, der für die Ausführung des Gesetzes nach diesem Kapitel zuständig ist; dies gilt auch für eine Entscheidung des Trägers der Rentenversicherung nach § 109a Absatz 3 des Sechsten Buches. Ein Ersuchen nach Satz 1 erfolgt nicht, wenn
@@ -838,6 +1246,8 @@ Der jeweils für die Ausführung des Gesetzes nach diesem Kapitel zuständige Tr
 
 4. der Fachausschuss einer Werkstatt für behinderte Menschen über die Aufnahme in eine Werkstatt oder Einrichtung eine Stellungnahme nach den §§ 2 und 3 der Werkstättenverordnung abgegeben und dabei festgestellt hat, dass ein Mindestmaß an wirtschaftlich verwertbarer Arbeitsleistung nicht vorliegt.
 
+In Fällen des Satzes 3 Nummer 4 wird die Stellungnahme des Fachausschusses bei Durchführung eines Teilhabeplanverfahrens nach den §§ 19 bis 23 des Neunten Buches durch eine entsprechende Feststellung im Teilhabeplanverfahren ersetzt; dies gilt entsprechend, wenn ein Gesamtplanverfahren nach den §§ 117 bis 121 des Neunten Buches durchgeführt wird.
+
 ### § 45a — Ermittlung der durchschnittlichen Warmmiete
 
 (1) Die Höhe der durchschnittlichen Warmmiete von Einpersonenhaushalten ergibt sich aus den tatsächlichen Aufwendungen, die für allein in Wohnungen (§ 42a Absatz 2 Satz 1 Nummer 1 und Satz 2) lebende Leistungsberechtigte im Durchschnitt als angemessene Bedarfe für Unterkunft und Heizung anerkannt worden sind. Hierfür sind die Bedarfe derjenigen Leistungsberechtigten in Einpersonenhaushalten heranzuziehen, die im Zuständigkeitsbereich desjenigen für dieses Kapitel zuständigen Trägers der Sozialhilfe leben, in dem die nach § 42 Nummer 4 Buchstabe b oder nach § 42a Absatz 5 Satz 1 maßgebliche Unterkunft liegt. Zuständiger Träger der Sozialhilfe im Sinne des Satzes 2 ist derjenige Träger, der für in Wohnungen lebende Leistungsberechtigte zuständig ist, die zur gleichen Zeit keine Leistungen nach dem Siebten bis Neunten Kapitel oder nach Teil 2 des Neunten Buches erhalten. Hat ein nach Satz 3 zuständiger Träger innerhalb seines örtlichen Zuständigkeitsbereiches mehrere regionale Angemessenheitsgrenzen festgelegt, so sind die sich daraus ergebenden örtlichen Abgrenzungen für die Durchschnittsbildung zu Grunde zu legen.
@@ -849,6 +1259,8 @@ Der jeweils für die Ausführung des Gesetzes nach diesem Kapitel zuständige Tr
 2. unangemessen hohe Aufwendungen für Unterkunft während der Karenzzeit nach § 35 Absatz 1 Satz 2 bis 6 oder
 
 3. unangemessen hohe Aufwendungen während eines Zeitraums nach § 35 Absatz 3 für Aufwendungen für Unterkunft oder für Heizung oder für Unterkunft und Heizung.
+
+Die neu ermittelte durchschnittliche Warmmiete ist ab dem 1. Januar des jeweils folgenden Kalenderjahres für die nach § 42 Nummer 4 Buchstabe b und § 42a Absatz 5 Satz 3 anzuerkennenden Bedarfe für Unterkunft und Heizung anzuwenden.
 
 ### § 46 — Zusammenarbeit mit den Trägern der Rentenversicherung
 
@@ -872,13 +1284,23 @@ Der zuständige Träger der Rentenversicherung informiert und berät leistungsbe
 
 4. vom 1. Januar bis 28. Februar des Folgejahres
 
+zulässig (Abrufzeiträume). Werden Leistungen für Leistungszeiträume im folgenden Haushaltsjahr zur fristgerechten Auszahlung an den Leistungsberechtigten bereits im laufenden Haushaltsjahr erbracht, sind die entsprechenden Nettoausgaben im Abrufzeitraum 15. März bis 14. Mai des Folgejahres abzurufen. Der Abruf für Nettoausgaben aus Vorjahren, für die bereits ein Jahresnachweis vorliegt, ist in den darauf folgenden Jahren nach Maßgabe des Absatzes 1 jeweils nur vom 15. Juni bis 14. August zulässig.
+
 (4) Die Länder gewährleisten die Prüfung, dass die Ausgaben für Geldleistungen der für die Ausführung des Gesetzes nach diesem Kapitel zuständigen Träger begründet und belegt sind und den Grundsätzen für Wirtschaftlichkeit und Sparsamkeit entsprechen. Sie haben dies dem Bundesministerium für Arbeit und Soziales für das jeweils abgeschlossene Quartal in tabellarischer Form zu belegen (Quartalsnachweis). In den Quartalsnachweisen sind zu belegen:
 
 1. die Bruttoausgaben für Geldleistungen nach § 46a Absatz 2 sowie die darauf entfallenden Einnahmen,
 
-2. die Bruttoausgaben und Einnahmen nach Nummer 1, differenziert nach Leistungen für Leistungsberechtigte a)in Wohnungen und sonstigen Unterkünften nach § 42a Absatz 2 Satz 1 Nummer 1 und 3,b)in der besonderen Wohnform nach § 42a Absatz 2 Nummer 2,c)in Einrichtungen, für die § 42 Nummer 4 Buchstabe b anzuwenden ist, in Wohnungen und sonstigen Unterkünften nach § 42a Absatz 2 Satz 1 Nummer 1 und 3, in der besonderen Wohnform nach § 42a Absatz 2 Nummer 2, in Einrichtungen, für die § 42 Nummer 4 Buchstabe b anzuwenden ist,
+2. die Bruttoausgaben und Einnahmen nach Nummer 1, differenziert nach Leistungen für Leistungsberechtigte
+
+a) in Wohnungen und sonstigen Unterkünften nach § 42a Absatz 2 Satz 1 Nummer 1 und 3,
+
+b) in der besonderen Wohnform nach § 42a Absatz 2 Nummer 2,
+
+c) in Einrichtungen, für die § 42 Nummer 4 Buchstabe b anzuwenden ist,
 
 3. die Bruttoausgaben und Einnahmen nach Nummer 1, differenziert nach Leistungen für Leistungsberechtigte nach § 41 Absatz 2, 3 und 3a.
+
+Die Quartalsnachweise für die Abrufzeiträume nach Absatz 3 Satz 2 Nummer 1 bis 3 sind dem Bundesministerium für Arbeit und Soziales durch die Länder jeweils zwischen dem 15. und dem 20. der Monate Mai, August und November für das jeweils abgeschlossene Quartal vorzulegen, für den Abrufzeitraum nach Absatz 3 Satz 2 Nummer 4 zwischen dem 1. und 5. März des Folgejahres. Die Länder können die Quartalsnachweise auch vor den sich nach Satz 4 ergebenden Terminen vorlegen; ein weiterer Abruf in dem für das jeweilige Quartal nach Absatz 3 Satz 1 geltenden Abrufzeitraum ist nach Vorlage des Quartalsnachweises nicht zulässig.
 
 (5) Die Länder haben dem Bundesministerium für Arbeit und Soziales die Angaben nach Absatz 4 Satz 3 jeweils bis zum Ablauf des 31. März des jeweils folgenden Jahres in tabellarischer Form zu belegen (Jahresnachweis). Die Angaben nach Satz 1 sind zusätzlich für die für die Ausführung nach diesem Kapitel zuständigen Träger zu differenzieren.
 
@@ -916,6 +1338,8 @@ Bei Schwangerschaft und Mutterschaft werden
 
 4. häusliche Pflege nach den §§ 64c und 64f sowie die angemessenen Aufwendungen der Pflegeperson
 
+geleistet.
+
 ### § 51 — Hilfe bei Sterilisation
 
 Bei einer durch Krankheit erforderlichen Sterilisation werden die ärztliche Untersuchung, Beratung und Begutachtung, die ärztliche Behandlung, die Versorgung mit Arznei-, Verband- und Heilmitteln sowie die Krankenhauspflege geleistet.
@@ -948,17 +1372,149 @@ Personen, die pflegebedürftig im Sinne des § 61a sind, haben Anspruch auf Hilf
 
 (2) Maßgeblich für die Beurteilung der Beeinträchtigungen der Selbständigkeit oder Fähigkeiten sind die folgenden Bereiche mit folgenden Kriterien:
 
-1. Mobilität mit den Kriterien a)Positionswechsel im Bett,b)Halten einer stabilen Sitzposition,c)Umsetzen,d)Fortbewegen innerhalb des Wohnbereichs,e)Treppensteigen; Positionswechsel im Bett, Halten einer stabilen Sitzposition, Umsetzen, Fortbewegen innerhalb des Wohnbereichs, Treppensteigen;
+1. Mobilität mit den Kriterien
 
-2. kognitive und kommunikative Fähigkeiten mit den Kriterien a)Erkennen von Personen aus dem näheren Umfeld,b)örtliche Orientierung,c)zeitliche Orientierung,d)Erinnern an wesentliche Ereignisse oder Beobachtungen,e)Steuern von mehrschrittigen Alltagshandlungen,f)Treffen von Entscheidungen im Alltagsleben,g)Verstehen von Sachverhalten und Informationen,h)Erkennen von Risiken und Gefahren,i)Mitteilen von elementaren Bedürfnissen,j)Verstehen von Aufforderungen,k)Beteiligen an einem Gespräch; Erkennen von Personen aus dem näheren Umfeld, örtliche Orientierung, zeitliche Orientierung, Erinnern an wesentliche Ereignisse oder Beobachtungen, Steuern von mehrschrittigen Alltagshandlungen, Treffen von Entscheidungen im Alltagsleben, Verstehen von Sachverhalten und Informationen, Erkennen von Risiken und Gefahren, Mitteilen von elementaren Bedürfnissen, Verstehen von Aufforderungen, Beteiligen an einem Gespräch;
+a) Positionswechsel im Bett,
 
-3. Verhaltensweisen und psychische Problemlagen mit den Kriterien a)motorisch geprägte Verhaltensauffälligkeiten,b)nächtliche Unruhe,c)selbstschädigendes und autoaggressives Verhalten,d)Beschädigen von Gegenständen,e)physisch aggressives Verhalten gegenüber anderen Personen,f)verbale Aggression,g)andere pflegerelevante vokale Auffälligkeiten,h)Abwehr pflegerischer und anderer unterstützender Maßnahmen,i)Wahnvorstellungen,j)Ängste,k)Antriebslosigkeit bei depressiver Stimmungslage,l)sozial inadäquate Verhaltensweisen,m)sonstige pflegerelevante inadäquate Handlungen; motorisch geprägte Verhaltensauffälligkeiten, nächtliche Unruhe, selbstschädigendes und autoaggressives Verhalten, Beschädigen von Gegenständen, physisch aggressives Verhalten gegenüber anderen Personen, verbale Aggression, andere pflegerelevante vokale Auffälligkeiten, Abwehr pflegerischer und anderer unterstützender Maßnahmen, Wahnvorstellungen, Ängste, Antriebslosigkeit bei depressiver Stimmungslage, sozial inadäquate Verhaltensweisen, sonstige pflegerelevante inadäquate Handlungen;
+b) Halten einer stabilen Sitzposition,
 
-4. Selbstversorgung mit den Kriterien a)Waschen des vorderen Oberkörpers,b)Körperpflege im Bereich des Kopfes,c)Waschen des Intimbereichs,d)Duschen und Baden einschließlich Waschen der Haare,e)An- und Auskleiden des Oberkörpers,f)An- und Auskleiden des Unterkörpers,g)mundgerechtes Zubereiten der Nahrung und Eingießen von Getränken,h)Essen,i)Trinken,j)Benutzen einer Toilette oder eines Toilettenstuhls,k)Bewältigen der Folgen einer Harninkontinenz und Umgang mit Dauerkatheter und Urostoma,l)Bewältigen der Folgen einer Stuhlinkontinenz und Umgang mit Stoma,m)Ernährung parenteral oder über Sonde,n)Bestehen gravierender Probleme bei der Nahrungsaufnahme bei Kindern bis zu 18 Monaten, die einen außergewöhnlich pflegeintensiven Hilfebedarf auslösen; Waschen des vorderen Oberkörpers, Körperpflege im Bereich des Kopfes, Waschen des Intimbereichs, Duschen und Baden einschließlich Waschen der Haare, An- und Auskleiden des Oberkörpers, An- und Auskleiden des Unterkörpers, mundgerechtes Zubereiten der Nahrung und Eingießen von Getränken, Essen, Trinken, Benutzen einer Toilette oder eines Toilettenstuhls, Bewältigen der Folgen einer Harninkontinenz und Umgang mit Dauerkatheter und Urostoma, Bewältigen der Folgen einer Stuhlinkontinenz und Umgang mit Stoma, Ernährung parenteral oder über Sonde, Bestehen gravierender Probleme bei der Nahrungsaufnahme bei Kindern bis zu 18 Monaten, die einen außergewöhnlich pflegeintensiven Hilfebedarf auslösen;
+c) Umsetzen,
 
-5. Bewältigung von und selbständiger Umgang mit krankheits- oder therapiebedingten Anforderungen und Belastungen in Bezug auf a)Medikation,b)Injektionen,c)Versorgung intravenöser Zugänge,d)Absaugen und Sauerstoffgabe,e)Einreibungen sowie Kälte- und Wärmeanwendungen,f)Messung und Deutung von Körperzuständen,g)körpernahe Hilfsmittel,h)Verbandswechsel und Wundversorgung,i)Versorgung mit Stoma,j)regelmäßige Einmalkatheterisierung und Nutzung von Abführmethoden,k)Therapiemaßnahmen in häuslicher Umgebung,l)zeit- und technikintensive Maßnahmen in häuslicher Umgebung,m)Arztbesuche,n)Besuch anderer medizinischer oder therapeutischer Einrichtungen,o)zeitlich ausgedehnte Besuche medizinischer oder therapeutischer Einrichtungen,p)Besuche von Einrichtungen zur Frühförderung bei Kindern,q)Einhalten einer Diät oder anderer krankheits- oder therapiebedingter Verhaltensvorschriften; Medikation, Injektionen, Versorgung intravenöser Zugänge, Absaugen und Sauerstoffgabe, Einreibungen sowie Kälte- und Wärmeanwendungen, Messung und Deutung von Körperzuständen, körpernahe Hilfsmittel, Verbandswechsel und Wundversorgung, Versorgung mit Stoma, regelmäßige Einmalkatheterisierung und Nutzung von Abführmethoden, Therapiemaßnahmen in häuslicher Umgebung, zeit- und technikintensive Maßnahmen in häuslicher Umgebung, Arztbesuche, Besuch anderer medizinischer oder therapeutischer Einrichtungen, zeitlich ausgedehnte Besuche medizinischer oder therapeutischer Einrichtungen, Besuche von Einrichtungen zur Frühförderung bei Kindern, Einhalten einer Diät oder anderer krankheits- oder therapiebedingter Verhaltensvorschriften;
+d) Fortbewegen innerhalb des Wohnbereichs,
 
-6. Gestaltung des Alltagslebens und sozialer Kontakte mit den Kriterien a)Gestaltung des Tagesablaufs und Anpassung an Veränderungen,b)Ruhen und Schlafen,c)Sichbeschäftigen,d)Vornehmen von in die Zukunft gerichteten Planungen,e)Interaktion mit Personen im direkten Kontakt,f)Kontaktpflege zu Personen außerhalb des direkten Umfelds. Gestaltung des Tagesablaufs und Anpassung an Veränderungen, Ruhen und Schlafen, Sichbeschäftigen, Vornehmen von in die Zukunft gerichteten Planungen, Interaktion mit Personen im direkten Kontakt, Kontaktpflege zu Personen außerhalb des direkten Umfelds.
+e) Treppensteigen;
+
+2. kognitive und kommunikative Fähigkeiten mit den Kriterien
+
+a) Erkennen von Personen aus dem näheren Umfeld,
+
+b) örtliche Orientierung,
+
+c) zeitliche Orientierung,
+
+d) Erinnern an wesentliche Ereignisse oder Beobachtungen,
+
+e) Steuern von mehrschrittigen Alltagshandlungen,
+
+f) Treffen von Entscheidungen im Alltagsleben,
+
+g) Verstehen von Sachverhalten und Informationen,
+
+h) Erkennen von Risiken und Gefahren,
+
+i) Mitteilen von elementaren Bedürfnissen,
+
+j) Verstehen von Aufforderungen,
+
+k) Beteiligen an einem Gespräch;
+
+3. Verhaltensweisen und psychische Problemlagen mit den Kriterien
+
+a) motorisch geprägte Verhaltensauffälligkeiten,
+
+b) nächtliche Unruhe,
+
+c) selbstschädigendes und autoaggressives Verhalten,
+
+d) Beschädigen von Gegenständen,
+
+e) physisch aggressives Verhalten gegenüber anderen Personen,
+
+f) verbale Aggression,
+
+g) andere pflegerelevante vokale Auffälligkeiten,
+
+h) Abwehr pflegerischer und anderer unterstützender Maßnahmen,
+
+i) Wahnvorstellungen,
+
+j) Ängste,
+
+k) Antriebslosigkeit bei depressiver Stimmungslage,
+
+l) sozial inadäquate Verhaltensweisen,
+
+m) sonstige pflegerelevante inadäquate Handlungen;
+
+4. Selbstversorgung mit den Kriterien
+
+a) Waschen des vorderen Oberkörpers,
+
+b) Körperpflege im Bereich des Kopfes,
+
+c) Waschen des Intimbereichs,
+
+d) Duschen und Baden einschließlich Waschen der Haare,
+
+e) An- und Auskleiden des Oberkörpers,
+
+f) An- und Auskleiden des Unterkörpers,
+
+g) mundgerechtes Zubereiten der Nahrung und Eingießen von Getränken,
+
+h) Essen,
+
+i) Trinken,
+
+j) Benutzen einer Toilette oder eines Toilettenstuhls,
+
+k) Bewältigen der Folgen einer Harninkontinenz und Umgang mit Dauerkatheter und Urostoma,
+
+l) Bewältigen der Folgen einer Stuhlinkontinenz und Umgang mit Stoma,
+
+m) Ernährung parenteral oder über Sonde,
+
+n) Bestehen gravierender Probleme bei der Nahrungsaufnahme bei Kindern bis zu 18 Monaten, die einen außergewöhnlich pflegeintensiven Hilfebedarf auslösen;
+
+5. Bewältigung von und selbständiger Umgang mit krankheits- oder therapiebedingten Anforderungen und Belastungen in Bezug auf
+
+a) Medikation,
+
+b) Injektionen,
+
+c) Versorgung intravenöser Zugänge,
+
+d) Absaugen und Sauerstoffgabe,
+
+e) Einreibungen sowie Kälte- und Wärmeanwendungen,
+
+f) Messung und Deutung von Körperzuständen,
+
+g) körpernahe Hilfsmittel,
+
+h) Verbandswechsel und Wundversorgung,
+
+i) Versorgung mit Stoma,
+
+j) regelmäßige Einmalkatheterisierung und Nutzung von Abführmethoden,
+
+k) Therapiemaßnahmen in häuslicher Umgebung,
+
+l) zeit- und technikintensive Maßnahmen in häuslicher Umgebung,
+
+m) Arztbesuche,
+
+n) Besuch anderer medizinischer oder therapeutischer Einrichtungen,
+
+o) zeitlich ausgedehnte Besuche medizinischer oder therapeutischer Einrichtungen,
+
+p) Besuche von Einrichtungen zur Frühförderung bei Kindern,
+
+q) Einhalten einer Diät oder anderer krankheits- oder therapiebedingter Verhaltensvorschriften;
+
+6. Gestaltung des Alltagslebens und sozialer Kontakte mit den Kriterien
+
+a) Gestaltung des Tagesablaufs und Anpassung an Veränderungen,
+
+b) Ruhen und Schlafen,
+
+c) Sichbeschäftigen,
+
+d) Vornehmen von in die Zukunft gerichteten Planungen,
+
+e) Interaktion mit Personen im direkten Kontakt,
+
+f) Kontaktpflege zu Personen außerhalb des direkten Umfelds.
 
 ### § 61b — Pflegegrade
 
@@ -1002,7 +1558,23 @@ Die Entscheidung der Pflegekasse über den Pflegegrad ist für den Träger der S
 
 (1) Die Hilfe zur Pflege umfasst für Pflegebedürftige der Pflegegrade 2, 3, 4 oder 5
 
-1. häusliche Pflege in Form von a)Pflegegeld (§ 64a),b)häuslicher Pflegehilfe (§ 64b),c)Verhinderungspflege (§ 64c),d)Pflegehilfsmitteln (§ 64d),e)Maßnahmen zur Verbesserung des Wohnumfeldes (§ 64e),f)anderen Leistungen (§ 64f),g)digitalen Pflegeanwendungen (§ 64j),h)ergänzender Unterstützung bei Nutzung von digitalen Pflegeanwendungen (§ 64k), Pflegegeld (§ 64a), häuslicher Pflegehilfe (§ 64b), Verhinderungspflege (§ 64c), Pflegehilfsmitteln (§ 64d), Maßnahmen zur Verbesserung des Wohnumfeldes (§ 64e), anderen Leistungen (§ 64f), digitalen Pflegeanwendungen (§ 64j), ergänzender Unterstützung bei Nutzung von digitalen Pflegeanwendungen (§ 64k),
+1. häusliche Pflege in Form von
+
+a) Pflegegeld (§ 64a),
+
+b) häuslicher Pflegehilfe (§ 64b),
+
+c) Verhinderungspflege (§ 64c),
+
+d) Pflegehilfsmitteln (§ 64d),
+
+e) Maßnahmen zur Verbesserung des Wohnumfeldes (§ 64e),
+
+f) anderen Leistungen (§ 64f),
+
+g) digitalen Pflegeanwendungen (§ 64j),
+
+h) ergänzender Unterstützung bei Nutzung von digitalen Pflegeanwendungen (§ 64k),
 
 2. teilstationäre Pflege (§ 64g),
 
@@ -1011,6 +1583,8 @@ Die Entscheidung der Pflegekasse über den Pflegegrad ist für den Träger der S
 4. einen Entlastungsbetrag (§ 64i) und
 
 5. stationäre Pflege (§ 65).
+
+Die Hilfe zur Pflege schließt Sterbebegleitung mit ein.
 
 (2) Die Hilfe zur Pflege umfasst für Pflegebedürftige des Pflegegrades 1
 
@@ -1086,6 +1660,8 @@ Ist eine Pflegeperson im Sinne von § 64 wegen Erholungsurlaubs, Krankheit oder 
 
 3. den Pflegebedürftigen eine selbständigere Lebensführung ermöglichen.
 
+Der Anspruch umfasst die notwendige Änderung, Instandsetzung und Ersatzbeschaffung von Pflegehilfsmitteln sowie die Ausbildung in ihrem Gebrauch.
+
 (2) Technische Pflegehilfsmittel sollen den Pflegebedürftigen in geeigneten Fällen leihweise zur Verfügung gestellt werden.
 
 ### § 64e — Maßnahmen zur Verbesserung des Wohnumfeldes
@@ -1094,7 +1670,11 @@ Maßnahmen zur Verbesserung des Wohnumfeldes der Pflegebedürftigen können gew�
 
 1. soweit sie angemessen sind und
 
-2. durch sie a)die häusliche Pflege ermöglicht oder erheblich erleichtert werden kann oderb)eine möglichst selbständige Lebensführung der Pflegebedürftigen wiederhergestellt werden kann. die häusliche Pflege ermöglicht oder erheblich erleichtert werden kann oder eine möglichst selbständige Lebensführung der Pflegebedürftigen wiederhergestellt werden kann.
+2. durch sie
+
+a) die häusliche Pflege ermöglicht oder erheblich erleichtert werden kann oder
+
+b) eine möglichst selbständige Lebensführung der Pflegebedürftigen wiederhergestellt werden kann.
 
 ### § 64f — Andere Leistungen
 
@@ -1138,7 +1718,7 @@ Pflegebedürftige der Pflegegrade 2, 3, 4 oder 5 haben Anspruch auf einen Entlas
 
 ### § 64k — Ergänzende Unterstützung bei Nutzung von digitalen Pflegeanwendungen
 
-Pflegebedürftige haben bei der Nutzung digitaler Pflegeanwendungen im Sinne des § 64j Anspruch auf erforderliche ergänzende Unterstützungsleistungen, die das Bundesinstitut für Arzneimittel und Medizinprodukte nach § 78a Absatz 5 Satz 6 des Elften Buches festgelegt hat, durch nach dem Recht des Elften Buches zugelassene ambulante Pflegeeinrichtungen.
+Pflegebedürftige haben bei der Nutzung digitaler Pflegeanwendungen im Sinne des § 64j Anspruch auf erforderliche ergänzende Unterstützungsleistungen durch nach dem Recht des Elften Buches zugelassene ambulante Pflegeeinrichtungen.
 
 ### § 65 — Stationäre Pflege
 
@@ -1152,7 +1732,15 @@ Pflegebedürftige des Pflegegrades 1 haben Anspruch auf einen Entlastungsbetrag 
 
 2. Förderung der Selbständigkeit und Selbstbestimmung der Pflegebedürftigen bei der Gestaltung ihres Alltags,
 
-3. Inanspruchnahme von a)Leistungen der häuslichen Pflegehilfe im Sinne des § 64b,b)Maßnahmen zur Verbesserung des Wohnumfeldes nach § 64e,c)anderen Leistungen nach § 64f,d)Leistungen zur teilstationären Pflege im Sinne des § 64g, Leistungen der häuslichen Pflegehilfe im Sinne des § 64b, Maßnahmen zur Verbesserung des Wohnumfeldes nach § 64e, anderen Leistungen nach § 64f, Leistungen zur teilstationären Pflege im Sinne des § 64g,
+3. Inanspruchnahme von
+
+a) Leistungen der häuslichen Pflegehilfe im Sinne des § 64b,
+
+b) Maßnahmen zur Verbesserung des Wohnumfeldes nach § 64e,
+
+c) anderen Leistungen nach § 64f,
+
+d) Leistungen zur teilstationären Pflege im Sinne des § 64g,
 
 4. Inanspruchnahme von Unterstützungsangeboten im Sinne des § 45a des Elften Buches.
 
@@ -1160,8 +1748,7 @@ Pflegebedürftige des Pflegegrades 1 haben Anspruch auf einen Entlastungsbetrag 
 
 Für Personen, die Leistungen nach diesem Kapitel erhalten, gilt ein zusätzlicher Betrag von bis zu 25 000 Euro für die Lebensführung und die Alterssicherung im Sinne von § 90 Absatz 3 Satz 2 als angemessen, sofern dieser Betrag ganz oder überwiegend als Einkommen aus selbständiger und nichtselbständiger Tätigkeit der Leistungsberechtigten während des Leistungsbezugs erworben wird; § 90 Absatz 3 Satz 1 bleibt unberührt.
 
-## Achtes Kapitel: Hilfe zur Überwindung
-besonderer sozialer Schwierigkeiten
+## Achtes Kapitel: Hilfe zur Überwindung besonderer sozialer Schwierigkeiten
 
 ### § 67 — Leistungsberechtigte
 
@@ -1261,6 +1848,8 @@ Die erforderlichen Kosten einer Bestattung werden übernommen, soweit den hierzu
 
 4. die Vergütung für die Erbringung der Leistungen nicht höher ist als die Vergütung, die der Träger der Sozialhilfe mit anderen Leistungserbringern für vergleichbare Leistungen vereinbart hat.
 
+Die allgemeinen Grundsätze der Absätze 1 bis 4 und 6 sowie die Vorschriften zum Inhalt der Vereinbarung (§ 76), zur Verbindlichkeit der vereinbarten Vergütung (§ 77a), zur Wirtschaftlichkeits- und Qualitätsprüfung (§ 78), zur Kürzung der Vergütung (§ 79) und zur außerordentlichen Kündigung der Vereinbarung (§ 79a) gelten entsprechend.
+
 (6) Der Leistungserbringer hat gegen den Träger der Sozialhilfe einen Anspruch auf Vergütung der gegenüber dem Leistungsberechtigten erbrachten Leistungen.
 
 ### § 76 — Inhalt der Vereinbarungen
@@ -1293,6 +1882,8 @@ Die erforderlichen Kosten einer Bestattung werden übernommen, soweit den hierzu
 
 3. einem Betrag für betriebsnotwendige Anlagen einschließlich ihrer Ausstattung (Investitionsbetrag).
 
+Förderungen aus öffentlichen Mitteln sind anzurechnen. Die Maßnahmepauschale ist nach Gruppen für Leistungsberechtigte mit vergleichbarem Bedarf sowie bei Leistungen der häuslichen Pflegehilfe für die gemeinsame Inanspruchnahme durch mehrere Leistungsberechtigte zu kalkulieren. Abweichend von Satz 1 können andere geeignete Verfahren zur Vergütung und Abrechnung der Leistung unter Beteiligung der Interessenvertretungen der Menschen mit Behinderungen vereinbart werden.
+
 ### § 76a — Zugelassene Pflegeeinrichtungen
 
 (1) Bei zugelassenen Pflegeeinrichtungen im Sinne des § 72 des Elften Buches richten sich Art, Inhalt, Umfang und Vergütung
@@ -1306,6 +1897,8 @@ Die erforderlichen Kosten einer Bestattung werden übernommen, soweit den hierzu
 4. der Leistungen bei Unterkunft und Verpflegung und
 
 5. der Zusatzleistungen in Pflegeheimen
+
+nach dem Achten Kapitel des Elften Buches, soweit die Vereinbarungen nach dem Achten Kapitel des Elften Buches im Einvernehmen mit dem Träger der Sozialhilfe getroffen worden sind und nicht nach dem Siebten Kapitel weitergehende Leistungen zu erbringen sind.
 
 (2) Bestehen tatsächliche Anhaltspunkte, dass eine zugelassene Pflegeeinrichtung ihre vertraglichen oder gesetzlichen Pflichten nicht erfüllt, findet § 78 entsprechende Anwendung, soweit nicht eine Wirtschaftlichkeits- und Abrechnungsprüfung nach § 79 des Elften Buches erfolgt oder soweit nicht ein Auftrag für eine Anlassprüfung nach § 114 des Elften Buches durch die Landesverbände der Pflegekassen erteilt worden ist.
 
@@ -1359,6 +1952,8 @@ Der Träger der Sozialhilfe kann die Vereinbarungen mit einem Leistungserbringer
 
 5. der Leistungserbringer nicht erbrachte Leistungen gegenüber dem Leistungsträger abrechnet.
 
+Die Kündigung bedarf der Schriftform. § 59 des Zehnten Buches bleibt unberührt.
+
 ### § 80 — Rahmenverträge
 
 (1) Die überörtlichen Träger der Sozialhilfe und die örtlichen Träger der Sozialhilfe im Zuständigkeitsbereich des überörtlichen Trägers schließen mit den Vereinigungen der Leistungserbringer gemeinsam und einheitlich Rahmenverträge zu den Vereinbarungen nach § 76 ab. Die Rahmenverträge bestimmen
@@ -1372,6 +1967,8 @@ Der Träger der Sozialhilfe kann die Vereinbarungen mit einem Leistungserbringer
 4. die Grundsätze und Maßstäbe für die Wirtschaftlichkeit und Qualitätssicherung einschließlich der Wirksamkeit der Leistungen sowie Inhalt und Verfahren zur Durchführung von Wirtschaftlichkeits- und Qualitätsprüfungen und
 
 5. das Verfahren zum Abschluss von Vereinbarungen.
+
+Für Leistungserbringer, die einer Kirche oder Religionsgemeinschaft des öffentlichen Rechts oder einem sonstigen freigemeinnützigen Träger zuzuordnen sind, können die Rahmenverträge auch von der Kirche oder Religionsgemeinschaft oder von dem Wohlfahrtsverband abgeschlossen werden, dem der Leistungserbringer angehört. In den Rahmenverträgen sollen die Merkmale und Besonderheit der jeweiligen Leistungen berücksichtigt werden.
 
 (2) Die durch Landesrecht bestimmten maßgeblichen Interessenvertretungen der Menschen mit Behinderungen wirken bei der Erarbeitung und Beschlussfassung der Rahmenverträge mit.
 
@@ -1409,6 +2006,8 @@ Der Träger der Sozialhilfe kann die Vereinbarungen mit einem Leistungserbringer
 
 9. die Rechtsaufsicht
 
+zu bestimmen.
+
 ## Erster Abschnitt: Einkommen
 
 ### § 82 — Begriff des Einkommens
@@ -1427,7 +2026,15 @@ Der Träger der Sozialhilfe kann die Vereinbarungen mit einem Leistungserbringer
 
 6. Einnahmen von Schülerinnen und Schülern allgemein- oder berufsbildender Schulen, die das 25. Lebensjahr noch nicht vollendet haben, aus Erwerbstätigkeiten, die in den Schulferien ausgeübt werden; dies gilt nicht für Schülerinnen und Schüler, die einen Anspruch auf Ausbildungsvergütung haben,
 
-7. der Betrag nach § 8 Absatz 1a des Vierten Buches aus Erwerbstätigkeit bei Leistungsberechtigten, die das 15., aber noch nicht das 25. Lebensjahr vollendet haben, und die a)eine nach dem Bundesausbildungsförderungsgesetz dem Grunde nach förderungsfähige Ausbildung durchführen,b)eine nach § 57 Absatz 1 des Dritten Buches dem Grunde nach förderungsfähige Ausbildung, eine nach § 51 des Dritten Buches dem Grunde nach förderungsfähige berufsvorbereitende Bildungsmaßnahme oder eine nach § 54a des Dritten Buches geförderte Einstiegsqualifizierung durchführen,c)als Schülerinnen und Schüler allgemein- oder berufsbildender Schulen während der Schulzeit erwerbstätig sind oderd)einem Freiwilligendienst nach dem Bundesfreiwilligendienstgesetz oder dem Jugendfreiwilligendienstegesetz nachgehen, eine nach dem Bundesausbildungsförderungsgesetz dem Grunde nach förderungsfähige Ausbildung durchführen, eine nach § 57 Absatz 1 des Dritten Buches dem Grunde nach förderungsfähige Ausbildung, eine nach § 51 des Dritten Buches dem Grunde nach förderungsfähige berufsvorbereitende Bildungsmaßnahme oder eine nach § 54a des Dritten Buches geförderte Einstiegsqualifizierung durchführen, als Schülerinnen und Schüler allgemein- oder berufsbildender Schulen während der Schulzeit erwerbstätig sind oder einem Freiwilligendienst nach dem Bundesfreiwilligendienstgesetz oder dem Jugendfreiwilligendienstegesetz nachgehen,
+7. der Betrag nach § 8 Absatz 1a des Vierten Buches aus Erwerbstätigkeit bei Leistungsberechtigten, die das 15., aber noch nicht das 25. Lebensjahr vollendet haben, und die
+
+a) eine nach dem Bundesausbildungsförderungsgesetz dem Grunde nach förderungsfähige Ausbildung durchführen,
+
+b) eine nach § 57 Absatz 1 des Dritten Buches dem Grunde nach förderungsfähige Ausbildung, eine nach § 51 des Dritten Buches dem Grunde nach förderungsfähige berufsvorbereitende Bildungsmaßnahme oder eine nach § 54a des Dritten Buches geförderte Einstiegsqualifizierung durchführen,
+
+c) als Schülerinnen und Schüler allgemein- oder berufsbildender Schulen während der Schulzeit erwerbstätig sind oder
+
+d) einem Freiwilligendienst nach dem Bundesfreiwilligendienstgesetz oder dem Jugendfreiwilligendienstegesetz nachgehen,
 
 8. Aufwandsentschädigungen oder Einnahmen aus nebenberuflichen Tätigkeiten, die nach § 3 Nummer 12, Nummer 26 oder Nummer 26a des Einkommensteuergesetzes steuerfrei sind, kalenderjährlich bis zur Höhe des in § 3 Nummer 26 des Einkommensteuergesetzes genannten Betrags,
 
@@ -1439,6 +2046,8 @@ Der Träger der Sozialhilfe kann die Vereinbarungen mit einem Leistungserbringer
 
 12. Witwen- oder Witwerrente nach § 67 Nummer 5 und 6 des Sechsten Buches, nach § 23 Absatz 6 Nummer 4 des Gesetzes über die Alterssicherung der Landwirte und nach § 65 Absatz 2 Nummer 1 des Siebten Buches, soweit diese Rente bis zum Ende des dritten Kalendermonats nach Ablauf des Monats, in dem der Ehegatte verstorben ist, die anschließende Witwen- oder Witwerrente überschreitet.
 
+Satz 2 Nummer 7 Buchstabe c ist nach dem Besuch einer allgemeinbildenden Schule bis zum Ablauf des dritten auf das Ende der Schulausbildung folgenden Monats anzuwenden. Bei der Anwendung von Satz 2 Nummer 7 Buchstabe d gilt das Taschengeld nach § 2 Nummer 4 des Bundesfreiwilligendienstgesetzes und nach § 2 Absatz 1 Nummer 4 des Jugendfreiwilligendienstegesetzes als Einkommen aus Erwerbstätigkeit. Einkünfte aus Rückerstattungen, die auf Vorauszahlungen beruhen, die Leistungsberechtigte aus dem Regelsatz erbracht haben, sind kein Einkommen. Bei Minderjährigen ist das Kindergeld dem jeweiligen Kind als Einkommen zuzurechnen, soweit es bei diesem zur Deckung des notwendigen Lebensunterhaltes, mit Ausnahme der Bedarfe nach § 34, benötigt wird.
+
 (2) Von dem Einkommen sind abzusetzen
 
 1. auf das Einkommen entrichtete Steuern,
@@ -1448,6 +2057,8 @@ Der Träger der Sozialhilfe kann die Vereinbarungen mit einem Leistungserbringer
 3. Beiträge zu öffentlichen oder privaten Versicherungen oder ähnlichen Einrichtungen, soweit diese Beiträge gesetzlich vorgeschrieben oder nach Grund und Höhe angemessen sind, sowie geförderte Altersvorsorgebeiträge nach § 82 des Einkommensteuergesetzes, soweit sie den Mindesteigenbeitrag nach § 86 des Einkommensteuergesetzes nicht überschreiten, und
 
 4. die mit der Erzielung des Einkommens verbundenen notwendigen Ausgaben.
+
+Erhält eine leistungsberechtigte Person, die das 25. Lebensjahr vollendet hat, aus einer Tätigkeit Bezüge oder Einnahmen, die als Taschengeld nach § 2 Nummer 4 des Bundesfreiwilligendienstgesetzes oder nach § 2 Absatz 1 Nummer 4 des Jugendfreiwilligendienstgesetzes gezahlt werden, ist abweichend von Satz 1 Nummer 2 bis 4 und den Absätzen 3 und 6 ein Betrag von bis zu 250 Euro monatlich nicht als Einkommen zu berücksichtigen. Soweit ein Betrag nach Satz 2 in Anspruch genommen wird, gelten die Beträge nach Absatz 3 Satz 1 zweiter Halbsatz und nach Absatz 6 Satz 1 zweiter Halbsatz insoweit als ausgeschöpft.
 
 (3) Bei der Hilfe zum Lebensunterhalt und Grundsicherung im Alter und bei Erwerbsminderung ist ferner ein Betrag in Höhe von 30 vom Hundert des Einkommens aus selbständiger und nichtselbständiger Tätigkeit der Leistungsberechtigten abzusetzen, höchstens jedoch 50 vom Hundert der Regelbedarfsstufe 1 nach der Anlage zu § 28. Abweichend von Satz 1 ist bei einer Beschäftigung in einer Werkstatt für behinderte Menschen oder bei einem anderen Leistungsanbieter nach § 60 des Neunten Buches von dem Entgelt ein Achtel der Regelbedarfsstufe 1 nach der Anlage zu § 28 zuzüglich 50 vom Hundert des diesen Betrag übersteigenden Entgelts abzusetzen. Im Übrigen kann in begründeten Fällen ein anderer als in Satz 1 festgelegter Betrag vom Einkommen abgesetzt werden.
 
@@ -1460,6 +2071,8 @@ Der Träger der Sozialhilfe kann die Vereinbarungen mit einem Leistungserbringer
 2. einem nach § 5 des Altersvorsorgeverträge-Zertifizierungsgesetzes zertifizierten Altersvorsorgevertrag und
 
 3. einem nach § 5a des Altersvorsorgeverträge-Zertifizierungsgesetzes zertifizierten Basisrentenvertrag.
+
+Werden bis zu zwölf Monatsleistungen aus einer zusätzlichen Altersvorsorge, insbesondere gemäß einer Vereinbarung nach § 10 Absatz 1 Nummer 2 Satz 3 erster Halbsatz des Einkommensteuergesetzes, zusammengefasst, so ist das Einkommen gleichmäßig auf den Zeitraum aufzuteilen, für den die Auszahlung erfolgte.
 
 (6) Für Personen, die Leistungen der Hilfe zur Pflege, der Blindenhilfe oder Leistungen der Eingliederungshilfe nach dem Neunten Buch erhalten, ist ein Betrag in Höhe von 40 Prozent des Einkommens aus selbständiger und nichtselbständiger Tätigkeit der Leistungsberechtigten abzusetzen, höchstens jedoch 65 Prozent der Regelbedarfsstufe 1 nach der Anlage zu § 28.
 
@@ -1477,6 +2090,8 @@ Der Träger der Sozialhilfe kann die Vereinbarungen mit einem Leistungserbringer
 
 3. einer Versicherungspflicht in einer Versicherungs- oder Versorgungseinrichtung, die für Angehörige bestimmter Berufe errichtet ist, haben.
 
+Absatz 1 gilt auch, wenn die 33 Jahre durch die Zusammenrechnung der Zeiten nach Satz 1 Nummer 1 bis 3 und der Grundrentenzeiten nach § 76g Absatz 2 des Sechsten Buches erfüllt werden. Je Kalendermonat wird eine Grundrentenzeit oder eine nach Satz 1 vergleichbare Zeit angerechnet.
+
 ### § 83 — Nach Zweck und Inhalt bestimmte Leistungen
 
 (1) Leistungen, die auf Grund öffentlich-rechtlicher Vorschriften zu einem ausdrücklich genannten Zweck erbracht werden, sind nur so weit als Einkommen zu berücksichtigen, als die Sozialhilfe im Einzelfall demselben Zweck dient.
@@ -1489,8 +2104,7 @@ Der Träger der Sozialhilfe kann die Vereinbarungen mit einem Leistungserbringer
 
 (2) Zuwendungen, die ein anderer erbringt, ohne hierzu eine rechtliche oder sittliche Pflicht zu haben, sollen als Einkommen außer Betracht bleiben, soweit ihre Berücksichtigung für die Leistungsberechtigten eine besondere Härte bedeuten würde.
 
-## Zweiter Abschnitt: Einkommensgrenzen für die Leistungen
-nach dem Fünften bis Neunten Kapitel
+## Zweiter Abschnitt: Einkommensgrenzen für die Leistungen nach dem Fünften bis Neunten Kapitel
 
 ### § 85 — Einkommensgrenze
 
@@ -1509,6 +2123,8 @@ nach dem Fünften bis Neunten Kapitel
 2. den Aufwendungen für die Unterkunft, soweit diese den der Besonderheit des Einzelfalles angemessenen Umfang nicht übersteigen und
 
 3. einem Familienzuschlag in Höhe des auf volle Euro aufgerundeten Betrages von 70 vom Hundert der Regelbedarfsstufe 1 nach der Anlage zu § 28 für einen Elternteil, wenn die Eltern zusammenleben, sowie für die nachfragende Person und für jede Person, die von den Eltern oder der nachfragenden Person überwiegend unterhalten worden ist oder für die sie nach der Entscheidung über die Erbringung der Sozialhilfe unterhaltspflichtig werden.
+
+Leben die Eltern nicht zusammen, richtet sich die Einkommensgrenze nach dem Elternteil, bei dem die nachfragende Person lebt. Lebt sie bei keinem Elternteil, bestimmt sich die Einkommensgrenze nach Absatz 1.
 
 (3) Die Regelbedarfsstufe 1 nach der Anlage zu § 28 bestimmt sich nach dem Ort, an dem der Leistungsberechtigte die Leistung erhält. Bei der Leistung in einer Einrichtung sowie bei Unterbringung in einer anderen Familie oder bei den in § 107 genannten anderen Personen bestimmt er sich nach dem gewöhnlichen Aufenthalt des Leistungsberechtigten oder, wenn im Falle des Absatzes 2 auch das Einkommen seiner Eltern oder eines Elternteils maßgebend ist, nach deren gewöhnlichem Aufenthalt. Ist ein gewöhnlicher Aufenthalt im Inland nicht vorhanden oder nicht zu ermitteln, ist Satz 1 anzuwenden.
 
@@ -1531,6 +2147,8 @@ Die Länder und, soweit landesrechtliche Vorschriften nicht entgegenstehen, auch
 1. soweit von einem anderen Leistungen für einen besonderen Zweck erbracht werden, für den sonst Sozialhilfe zu leisten wäre,
 
 2. wenn zur Deckung des Bedarfs nur geringfügige Mittel erforderlich sind.
+
+Darüber hinaus soll in angemessenem Umfang die Aufbringung der Mittel verlangt werden, wenn eine Person für voraussichtlich längere Zeit Leistungen in einer stationären Einrichtung bedarf.
 
 (2) Bei einer stationären Leistung in einer stationären Einrichtung wird von dem Einkommen, das der Leistungsberechtigte aus einer entgeltlichen Beschäftigung erzielt, die Aufbringung der Mittel in Höhe von einem Achtel der Regelbedarfsstufe 1 nach der Anlage zu § 28 zuzüglich 50 vom Hundert des diesen Betrag übersteigenden Einkommens aus der Beschäftigung nicht verlangt. § 82 Absatz 3 und 6 ist nicht anzuwenden.
 
@@ -1610,6 +2228,8 @@ Soweit nach § 90 für den Bedarf der nachfragenden Person Vermögen einzusetzen
 
 2. der Übergang des Anspruchs eine unbillige Härte bedeuten würde.
 
+Der Träger der Sozialhilfe hat die Einschränkung des Übergangs nach Satz 1 zu berücksichtigen, wenn er von ihren Voraussetzungen durch vorgelegte Nachweise oder auf andere Weise Kenntnis hat.
+
 (4) Für die Vergangenheit kann der Träger der Sozialhilfe den übergegangenen Unterhalt außer unter den Voraussetzungen des bürgerlichen Rechts nur von der Zeit an fordern, zu welcher er dem Unterhaltspflichtigen die Erbringung der Leistung schriftlich mitgeteilt hat. Wenn die Leistung voraussichtlich auf längere Zeit erbracht werden muss, kann der Träger der Sozialhilfe bis zur Höhe der bisherigen monatlichen Aufwendungen auch auf künftige Leistungen klagen.
 
 (5) Der Träger der Sozialhilfe kann den auf ihn übergegangenen Unterhaltsanspruch im Einvernehmen mit der leistungsberechtigten Person auf diesen zur gerichtlichen Geltendmachung rückübertragen und sich den geltend gemachten Unterhaltsanspruch abtreten lassen. Kosten, mit denen die leistungsberechtigte Person dadurch selbst belastet wird, sind zu übernehmen. Über die Ansprüche nach den Absätzen 1, 2 bis 4 ist im Zivilrechtsweg zu entscheiden.
@@ -1643,6 +2263,8 @@ Der erstattungsberechtigte Träger der Sozialhilfe kann die Feststellung einer S
 3. Leistungen der Hilfe zur Überwindung besonderer sozialer Schwierigkeiten nach den §§ 67 bis 69,
 
 4. Leistungen der Blindenhilfe nach § 72
+
+sachlich zuständig.
 
 (4) Die sachliche Zuständigkeit für eine stationäre Leistung umfasst auch die sachliche Zuständigkeit für Leistungen, die gleichzeitig nach anderen Kapiteln zu erbringen sind, sowie für eine Leistung nach § 74.
 
@@ -1724,8 +2346,7 @@ Zum Ersatz der Kosten für zu Unrecht erbrachte Leistungen der Sozialhilfe ist i
 
 Hat ein vorrangig verpflichteter Leistungsträger in Unkenntnis der Leistung des Trägers der Sozialhilfe an die leistungsberechtigte Person geleistet, ist diese zur Herausgabe des Erlangten an den Träger der Sozialhilfe verpflichtet.
 
-## Zweiter Abschnitt: Kostenerstattung zwischen den Trägern
-der Sozialhilfe
+## Zweiter Abschnitt: Kostenerstattung zwischen den Trägern der Sozialhilfe
 
 ### § 106 — Kostenerstattung bei Aufenthalt in einer Einrichtung
 
@@ -1817,9 +2438,15 @@ Die Pflicht eines Trägers der Sozialhilfe zur Kostenerstattung, die nach der vo
 
 (4) Der Arbeitgeber ist verpflichtet, dem Träger der Sozialhilfe über die Art und Dauer der Beschäftigung, die Arbeitsstätte und das Arbeitsentgelt der bei ihm beschäftigten Leistungsberechtigten, Unterhaltspflichtigen und deren nicht getrennt lebenden Ehegatten oder Lebenspartner sowie Kostenersatzpflichtigen Auskunft zu geben, soweit die Durchführung dieses Buches es erfordert.
 
-(5) Die nach den Absätzen 1 bis 4 zur Erteilung einer Auskunft Verpflichteten können Angaben verweigern, die ihnen oder ihnen nahe stehenden Personen (§ 383 Abs. 1 Nr. 1 bis 3 der Zivilprozessordnung) die Gefahr zuziehen würden, wegen einer Straftat oder einer Ordnungswidrigkeit verfolgt zu werden.
+(5) Wer jemandem, der Leistungen nach diesem Buch beantragt hat, bezieht oder bezogen hat, eine Unterkunft zur Verfügung stellt, für die Aufwendungen als Bedarf anerkannt werden, hat dem Träger der Sozialhilfe auf Verlangen hierüber Auskünfte zu erteilen, insbesondere über die Höhe etwaiger Entgelte, Dauer der Rechtsbeziehung, Anzahl der Nutzenden und Abrechnungsmodalitäten, soweit es zur Durchführung der Aufgaben nach diesem Buch erforderlich ist. Dasselbe gilt für Vermieter von Gewerberäumen oder Gewerbeflächen, die von den in Satz 1 genannten Personen zum Zwecke einer Erwerbstätigkeit angemietet werden. § 21 Absatz 3 Satz 4 des Zehnten Buches gilt entsprechend.
 
-(6) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig die Auskünfte nach den Absätzen 2, 3 Satz 1 und Absatz 4 nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt. Die Ordnungswidrigkeit kann mit einer Geldbuße geahndet werden.
+(6) Wer Auskünfte nach den Absätzen 1 bis 5 erteilen muss, hat auf Verlangen des zuständigen Trägers entsprechende Beweismittel zu bezeichnen und vorzulegen, wenn die vorgelegten Auskünfte zur Sachverhaltsaufklärung nicht ausreichen.
+
+(7) Soweit für die in den Absätzen 1 bis 5 genannten Auskünfte Vordrucke vorgesehen sind, sollen diese verwendet werden.
+
+(8) Die nach den Absätzen 1 bis 5 zur Erteilung einer Auskunft Verpflichteten können Angaben verweigern, die ihnen oder ihnen nahe stehenden Personen (§ 383 Abs. 1 Nr. 1 bis 3 der Zivilprozessordnung) die Gefahr zuziehen würden, wegen einer Straftat oder einer Ordnungswidrigkeit verfolgt zu werden.
+
+(9) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig die Auskünfte nach den Absätzen 2 und 3 Satz 1 sowie den Absätzen 4 und 5 nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt. Die Ordnungswidrigkeit kann mit einer Geldbuße geahndet werden.
 
 ### § 118 — Überprüfung, Verwaltungshilfe
 
@@ -1834,6 +2461,8 @@ Die Pflicht eines Trägers der Sozialhilfe zur Kostenerstattung, die nach der vo
 4. ob und in welcher Höhe Altersvorsorgevermögen im Sinne des § 92 des Einkommensteuergesetzes nach § 10a oder Abschnitt XI des Einkommensteuergesetzes steuerlich gefördert wurde und
 
 5. ob und in welcher Höhe und für welche Zeiträume von ihnen Leistungen der Eingliederungshilfe nach Teil 2 des Neunten Buches bezogen werden oder wurden.
+
+Sie dürfen für die Überprüfung nach Satz 1 Name, Vorname (Rufname), Geburtsdatum, Geburtsort, Nationalität, Geschlecht, Anschrift und Versicherungsnummer der Personen, die Leistungen nach diesem Buch beziehen, den Auskunftsstellen übermitteln. Die Auskunftsstellen führen den Abgleich mit den nach Satz 2 übermittelten Daten durch und übermitteln die Daten über Feststellungen im Sinne des Satzes 1 an die Träger der Sozialhilfe. Die ihnen überlassenen Daten und Datenträger sind nach Durchführung des Abgleichs unverzüglich zurückzugeben, zu löschen oder zu vernichten. Die Träger der Sozialhilfe dürfen die ihnen übermittelten Daten nur zur Überprüfung nach Satz 1 nutzen. Die übermittelten Daten der Personen, bei denen die Überprüfung zu keinen abweichenden Feststellungen führt, sind unverzüglich zu löschen.
 
 (1a) Liegt ein Vermögen vor, das nach § 90 Absatz 2 Nummer 2 nicht einzusetzen ist, so melden die Träger der Sozialhilfe auf elektronischem Weg der Datenstelle der Rentenversicherung als Vermittlungsstelle, um eine Mitteilung zu einer schädlichen Verwendung nach § 94 Absatz 3 des Einkommensteuergesetzes zu erhalten, den erstmaligen Bezug nach dem Dritten und Vierten Kapitel sowie die Beendigung des jeweiligen Leistungsbezugs.
 
@@ -1854,6 +2483,8 @@ Die Pflicht eines Trägers der Sozialhilfe zur Kostenerstattung, die nach der vo
 5. Dauer und Kosten von bezogenen Leistungen über Elektrizität, Gas, Wasser, Fernwärme oder Abfallentsorgung und
 
 6. Eigenschaft als Kraftfahrzeughalter.
+
+Die in Satz 1 genannten Stellen sind verpflichtet, die in Satz 4 genannten Daten zu übermitteln. Sie haben die ihnen im Rahmen der Überprüfung übermittelten Daten nach Vorlage der Mitteilung unverzüglich zu löschen. Eine Übermittlung durch diese Stellen unterbleibt, soweit ihr besondere gesetzliche Verwendungsregelungen entgegenstehen.
 
 (5) Die für die Ausführung dieses Buches zuständigen Stellen dürfen zur Sicherstellung einer ordnungsgemäßen Leistungserbringung bei Personen, die Leistungen nach diesem Buch beantragt haben, beziehen oder bezogen haben, Auskunft aus dem Ausländerzentralregister einholen.
 
@@ -1881,9 +2512,25 @@ Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durch Rechtsver
 
 Zur Beurteilung der Auswirkungen des Dritten und Fünften bis Neunten Kapitels und zu deren Fortentwicklung werden Erhebungen über
 
-1. die Leistungsberechtigten, denena)Hilfe zum Lebensunterhalt nach dem Dritten Kapitel (§§ 27 bis 40),b)Hilfen zur Gesundheit nach dem Fünften Kapitel (§§ 47 bis 52),c)(weggefallen)d)Hilfe zur Pflege nach dem Siebten Kapitel (§§ 61 bis 66),e)Hilfe zur Überwindung besonderer sozialer Schwierigkeiten nach dem Achten Kapitel (§§ 67 bis 69) undf)Hilfe in anderen Lebenslagen nach dem Neunten Kapitel (§§ 70 bis 74) Hilfe zum Lebensunterhalt nach dem Dritten Kapitel (§§ 27 bis 40), Hilfen zur Gesundheit nach dem Fünften Kapitel (§§ 47 bis 52), (weggefallen) Hilfe zur Pflege nach dem Siebten Kapitel (§§ 61 bis 66), Hilfe zur Überwindung besonderer sozialer Schwierigkeiten nach dem Achten Kapitel (§§ 67 bis 69) und Hilfe in anderen Lebenslagen nach dem Neunten Kapitel (§§ 70 bis 74) geleistet wird,
+1. die Leistungsberechtigten, denen
+
+a) Hilfe zum Lebensunterhalt nach dem Dritten Kapitel (§§ 27 bis 40),
+
+b) Hilfen zur Gesundheit nach dem Fünften Kapitel (§§ 47 bis 52),
+
+c) (weggefallen)
+
+d) Hilfe zur Pflege nach dem Siebten Kapitel (§§ 61 bis 66),
+
+e) Hilfe zur Überwindung besonderer sozialer Schwierigkeiten nach dem Achten Kapitel (§§ 67 bis 69) und
+
+f) Hilfe in anderen Lebenslagen nach dem Neunten Kapitel (§§ 70 bis 74)
+
+geleistet wird,
 
 2. die Einnahmen und Ausgaben der Träger der Sozialhilfe nach dem Dritten und Fünften bis Neunten Kapitel
+
+als Bundesstatistik durchgeführt.
 
 ### § 122 — Erhebungsmerkmale
 
@@ -1897,7 +2544,11 @@ Zur Beurteilung der Auswirkungen des Dritten und Fünften bis Neunten Kapitels u
 
 4. bei Änderung der Zusammensetzung der Personengemeinschaft und bei Beendigung der Leistungserbringung zusätzlich zu den unter den Nummern 1 bis 3 genannten Merkmalen: Monat und Jahr der Änderung der Zusammensetzung oder der Beendigung der Leistung, bei Ende der Leistung auch Grund der Einstellung der Leistungen,
 
-5. für Leistungsberechtigte mit Bedarfen für Bildung und Teilhabe nach § 34 Absatz 2 bis 7: a)Geschlecht, Geburtsmonat und -jahr, Wohngemeinde und Gemeindeteil, Staatsangehörigkeit, bei Ausländern auch aufenthaltsrechtlicher Status,b)die in § 34 Absatz 2 bis 7 genannten Bedarfe je Monat getrennt nach Schulausflügen, mehrtägigen Klassenfahrten, Ausstattung mit persönlichem Schulbedarf, Schülerbeförderung, Lernförderung, Teilnahme an einer gemeinsamen Mittagsverpflegung sowie Teilhabe am sozialen und kulturellen Leben in der Gemeinschaft. Geschlecht, Geburtsmonat und -jahr, Wohngemeinde und Gemeindeteil, Staatsangehörigkeit, bei Ausländern auch aufenthaltsrechtlicher Status, die in § 34 Absatz 2 bis 7 genannten Bedarfe je Monat getrennt nach Schulausflügen, mehrtägigen Klassenfahrten, Ausstattung mit persönlichem Schulbedarf, Schülerbeförderung, Lernförderung, Teilnahme an einer gemeinsamen Mittagsverpflegung sowie Teilhabe am sozialen und kulturellen Leben in der Gemeinschaft.
+5. für Leistungsberechtigte mit Bedarfen für Bildung und Teilhabe nach § 34 Absatz 2 bis 7:
+
+a) Geschlecht, Geburtsmonat und -jahr, Wohngemeinde und Gemeindeteil, Staatsangehörigkeit, bei Ausländern auch aufenthaltsrechtlicher Status,
+
+b) die in § 34 Absatz 2 bis 7 genannten Bedarfe je Monat getrennt nach Schulausflügen, mehrtägigen Klassenfahrten, Ausstattung mit persönlichem Schulbedarf, Schülerbeförderung, Lernförderung, Teilnahme an einer gemeinsamen Mittagsverpflegung sowie Teilhabe am sozialen und kulturellen Leben in der Gemeinschaft.
 
 (2) (weggefallen)
 
@@ -1909,7 +2560,15 @@ Zur Beurteilung der Auswirkungen des Dritten und Fünften bis Neunten Kapitels u
 
 3. (weggefallen)
 
-4. bei Leistungsberechtigten nach dem Siebten Kapitel zusätzlich a)das Bestehen einer Pflegeversicherung,b)die Erbringung oder Gründe der Nichterbringung von Pflegeleistungen von Sozialversicherungsträgern und einer privaten Pflegeversicherung,c)die Höhe des anzurechnenden Einkommens, Bezug von Leistungen der Eingliederungshilfe nach Teil 2 des Neunten Buches. das Bestehen einer Pflegeversicherung, die Erbringung oder Gründe der Nichterbringung von Pflegeleistungen von Sozialversicherungsträgern und einer privaten Pflegeversicherung, die Höhe des anzurechnenden Einkommens, Bezug von Leistungen der Eingliederungshilfe nach Teil 2 des Neunten Buches.
+4. bei Leistungsberechtigten nach dem Siebten Kapitel zusätzlich
+
+a) das Bestehen einer Pflegeversicherung,
+
+b) die Erbringung oder Gründe der Nichterbringung von Pflegeleistungen von Sozialversicherungsträgern und einer privaten Pflegeversicherung,
+
+c) die Höhe des anzurechnenden Einkommens, Bezug von Leistungen der Eingliederungshilfe nach Teil 2 des Neunten Buches.
+
+(4) Erhebungsmerkmale bei der Erhebung nach § 121 Nummer 2 sind: Art des Trägers, Ausgaben für Leistungen in und außerhalb von Einrichtungen nach § 8, Einnahmen in und außerhalb von Einrichtungen nach Einnahmearten und Leistungen nach § 8.
 
 ### § 123 — Hilfsmerkmale
 
@@ -2001,17 +2660,67 @@ Erhebungsmerkmale nach § 128a Absatz 2 Nummer 2 sind
 
 3. einmalige Bedarfe nach Art und Höhe,
 
-4. Beiträge zur Kranken- und Pflegeversicherung, getrennt nach a)Beiträgen für eine Pflichtversicherung in der gesetzlichen Krankenversicherung,b)Beiträgen für eine freiwillige Versicherung in der gesetzlichen Krankenversicherung,c)Beiträgen, die auf Grund des Zusatzbeitragssatzes nach dem Fünften Buch gezahlt werden,d)Beiträgen für eine private Krankenversicherung,e)Beiträgen für eine soziale Pflegeversicherung,f)Beiträgen für eine private Pflegeversicherung, Beiträgen für eine Pflichtversicherung in der gesetzlichen Krankenversicherung, Beiträgen für eine freiwillige Versicherung in der gesetzlichen Krankenversicherung, Beiträgen, die auf Grund des Zusatzbeitragssatzes nach dem Fünften Buch gezahlt werden, Beiträgen für eine private Krankenversicherung, Beiträgen für eine soziale Pflegeversicherung, Beiträgen für eine private Pflegeversicherung,
+4. Beiträge zur Kranken- und Pflegeversicherung, getrennt nach
 
-5. Beiträge für die Vorsorge, getrennt nach a)Beiträgen für die Altersvorsorge,b)Aufwendungen für Sterbegeldversicherungen, Beiträgen für die Altersvorsorge, Aufwendungen für Sterbegeldversicherungen,
+a) Beiträgen für eine Pflichtversicherung in der gesetzlichen Krankenversicherung,
 
-6. Bedarfe für Bildung und Teilhabe, getrennt nach a)Schulausflügen,b)mehrtägigen Klassenfahrten,c)Ausstattung mit persönlichem Schulbedarf,d)Schulbeförderung,e)Lernförderung,f)Teilnahme an einer gemeinschaftlichen Mittagsverpflegung, Schulausflügen, mehrtägigen Klassenfahrten, Ausstattung mit persönlichem Schulbedarf, Schulbeförderung, Lernförderung, Teilnahme an einer gemeinschaftlichen Mittagsverpflegung,
+b) Beiträgen für eine freiwillige Versicherung in der gesetzlichen Krankenversicherung,
 
-7. Aufwendungen für Unterkunft und Heizung sowie sonstige Hilfen zur Sicherung der Unterkunft, getrennt nach Leistungsberechtigten, a)die in einer Wohnung aa)allein leben,bb)mit einem Ehegatten oder in eheähnlicher Gemeinschaft zusammenleben,cc)mit Verwandten ersten und zweiten Grades zusammenleben,dd)in einer Wohngemeinschaft leben,b)die in einer stationären Einrichtung oder in einem persönlichen Wohnraum und zusätzlichen Räumlichkeiten aa)allein leben,bb)mit einer oder mehreren Personen zusammenleben, die in einer Wohnung aa)allein leben,bb)mit einem Ehegatten oder in eheähnlicher Gemeinschaft zusammenleben,cc)mit Verwandten ersten und zweiten Grades zusammenleben,dd)in einer Wohngemeinschaft leben, allein leben, mit einem Ehegatten oder in eheähnlicher Gemeinschaft zusammenleben, mit Verwandten ersten und zweiten Grades zusammenleben, in einer Wohngemeinschaft leben, die in einer stationären Einrichtung oder in einem persönlichen Wohnraum und zusätzlichen Räumlichkeiten aa)allein leben,bb)mit einer oder mehreren Personen zusammenleben, allein leben, mit einer oder mehreren Personen zusammenleben,
+c) Beiträgen, die auf Grund des Zusatzbeitragssatzes nach dem Fünften Buch gezahlt werden,
+
+d) Beiträge, die auf Grund des Beitragszuschlags nach dem Fünften Buch gezahlt werden,
+
+e) Beiträgen für eine private Krankenversicherung,
+
+f) Beiträgen für eine soziale Pflegeversicherung,
+
+g) Beiträgen für eine private Pflegeversicherung,
+
+5. Beiträge für die Vorsorge, getrennt nach
+
+a) Beiträgen für die Altersvorsorge,
+
+b) Aufwendungen für Sterbegeldversicherungen,
+
+6. Bedarfe für Bildung und Teilhabe, getrennt nach
+
+a) Schulausflügen,
+
+b) mehrtägigen Klassenfahrten,
+
+c) Ausstattung mit persönlichem Schulbedarf,
+
+d) Schulbeförderung,
+
+e) Lernförderung,
+
+f) Teilnahme an einer gemeinschaftlichen Mittagsverpflegung,
+
+7. Aufwendungen für Unterkunft und Heizung sowie sonstige Hilfen zur Sicherung der Unterkunft, getrennt nach Leistungsberechtigten,
+
+a) die in einer Wohnung
+
+aa) allein leben,
+
+bb) mit einem Ehegatten oder in eheähnlicher Gemeinschaft zusammenleben,
+
+cc) mit Verwandten ersten und zweiten Grades zusammenleben,
+
+dd) in einer Wohngemeinschaft leben,
+
+b) die in einer stationären Einrichtung oder in einem persönlichen Wohnraum und zusätzlichen Räumlichkeiten
+
+aa) allein leben,
+
+bb) mit einer oder mehreren Personen zusammenleben,
 
 8. Brutto- und Nettobedarf,
 
-9. Darlehen getrennt nach a)Darlehen nach § 37 Absatz 1 undb)Darlehen bei am Monatsende fälligen Einkünften nach § 37a. Darlehen nach § 37 Absatz 1 und Darlehen bei am Monatsende fälligen Einkünften nach § 37a.
+9. Darlehen getrennt nach
+
+a) Darlehen nach § 37 Absatz 1 und
+
+b) Darlehen bei am Monatsende fälligen Einkünften nach § 37a.
 
 ### § 128d — Art und Höhe der angerechneten Einkommen und abgesetzten Beträge
 
@@ -2127,14 +2836,17 @@ Für Personen, die Leistungen der Eingliederungshilfe für behinderte Menschen o
 
 2. in dem Aufenthaltsstaat über eine dauerhafte Aufenthaltsgenehmigung verfügen,
 
+erhalten diese Leistungen bei fortdauernder Bedürftigkeit weiter. Für Deutsche, die am 31. Dezember 2003 Leistungen nach § 119 des Bundessozialhilfegesetzes in der am 31. Dezember 2003 geltenden Fassung bezogen haben und weder die Voraussetzungen nach Satz 1 noch die Voraussetzungen des § 24 Abs. 1 erfüllen, enden die Leistungen bei fortdauernder Bedürftigkeit mit Ablauf des 31. März 2004.
+
 (3) Deutsche, die die Voraussetzungen des § 1 Abs. 1 des Bundesentschädigungsgesetzes erfüllen und
 
 1. zwischen dem 30. Januar 1933 und dem 8. Mai 1945 das Gebiet des Deutschen Reiches oder der Freien Stadt Danzig verlassen haben, um sich einer von ihnen nicht zu vertretenden und durch die politischen Verhältnisse bedingten besonderen Zwangslage zu entziehen oder aus den gleichen Gründen nicht in das Gebiet des Deutschen Reiches oder der Freien Stadt Danzig zurückkehren konnten oder
 
 2. nach dem 8. Mai 1945 und vor dem 1. Januar 1950 das Gebiet des Deutschen Reiches nach dem Stande vom 31. Dezember 1937 oder das Gebiet der Freien Stadt Danzig verlassen haben,
 
-### § 133 — Übergangsregelung für besondere Hilfen an Deutsche nach
-Artikel 116 Abs. 1 des Grundgesetzes
+können, sofern sie in dem Aufenthaltsstaat über ein dauerhaftes Aufenthaltsrecht verfügen, in außergewöhnlichen Notlagen Leistungen erhalten, auch wenn sie nicht die Voraussetzungen nach den Absätzen 1 und 2 oder nach § 24 Abs. 1 erfüllen; § 24 Abs. 2 gilt.
+
+### § 133 — Übergangsregelung für besondere Hilfen an Deutsche nach Artikel 116 Abs. 1 des Grundgesetzes
 
 (1) Deutsche, die außerhalb des Geltungsbereiches dieses Gesetzes, aber innerhalb des in Artikel 116 Abs. 1 des Grundgesetzes genannten Gebiets geboren sind und dort ihren gewöhnlichen Aufenthalt haben, können in außergewöhnlichen Notlagen besondere Hilfen erhalten, auch wenn sie nicht die Voraussetzungen des § 24 Abs. 1 erfüllen. § 24 Abs. 2 gilt. Die Höhe dieser Leistungen bemisst sich nach den im Aufenthaltsstaat in vergleichbaren Lebensumständen üblichen Leistungen. Die besonderen Hilfen werden unter Übernahme der Kosten durch den Bund durch Träger der freien Wohlfahrtspflege mit Sitz im Inland geleistet.
 
@@ -2151,6 +2863,8 @@ Für Personen, die am 31. Dezember 2004 einen Anspruch auf einen zusätzlichen B
 1. dem Kopfteil an den Aufwendungen für Unterkunft und Heizung entsprechen, die für einen entsprechenden Mehrpersonenhaushalt als angemessen gelten, oder
 
 2. nach ihrer Höhe die durchschnittliche Warmmiete eines Einpersonenhaushaltes im örtlichen Zuständigkeitsbereich des für die Ausführung des Gesetzes nach diesem Kapitel zuständigen Trägers nicht übersteigen.
+
+Satz 1 findet Anwendung, solange die leistungsberechtigte Person mit mehreren Personen in derselben Wohnung lebt.
 
 ### § 134 — Fortschreibung der Regelbedarfsstufen zum 1. Januar 2023
 
@@ -2183,6 +2897,8 @@ Für Personen, die am 31. Dezember 2004 einen Anspruch auf einen zusätzlichen B
 1. der Anzahl der jeweils gemeldeten Leistungsberechtigten,
 
 2. multipliziert mit dem Anteil von 14 Prozent des für jeden Kalendermonat jeweils geltenden Betrags der Regelbedarfsstufe 1 nach der Anlage zu § 28.
+
+Der Erstattungsbetrag für den jeweiligen Meldezeitraum ergibt sich aus der Summe der Erstattungsbeträge je Kalendermonat nach Satz 1.
 
 (4) Zu zahlen ist der Erstattungsbetrag
 
@@ -2226,6 +2942,8 @@ Pflegebedürftige, deren Pflegebedürftigkeit nach den Vorschriften des Siebten 
 
 3. Pflegebedürftige mit Pflegestufe III in den Pflegegrad 4.
 
+Die Überleitung in die Pflegegrade nach § 140 des Elften Buches ist für den Träger der Sozialhilfe bindend.
+
 ### § 138 — Übergangsregelung für Pflegebedürftige aus Anlass des Dritten Pflegestärkungsgesetzes
 
 Einer Person, die am 31. Dezember 2016 einen Anspruch auf Leistungen nach dem Siebten Kapitel in der am 31. Dezember 2016 geltenden Fassung hat, sind die ihr am 31. Dezember 2016 zustehenden Leistungen über den 31. Dezember 2016 hinaus bis zum Abschluss des von Amts wegen zu betreibenden Verfahrens zur Ermittlung und Feststellung des Pflegegrades und des notwendigen pflegerischen Bedarfs nach § 63a in der ab dem 1. Januar 2017 geltenden Fassung weiter zu gewähren. Soweit eine Person zugleich Leistungen nach dem Elften Buch in der ab dem 1. Januar 2017 geltenden Fassung erhält, sind diese anzurechnen. Dies gilt nicht für die Zuschläge nach § 141 Absatz 2 des Elften Buches sowie für den Entlastungsbetrag nach § 45b des Elften Buches. Ergibt das Verfahren, dass für die Zeit ab dem 1. Januar 2017 die Leistungen für den notwendigen pflegerischen Bedarf, die nach dem Siebten Kapitel in der ab dem 1. Januar 2017 geltenden Fassung zu gewähren sind, geringer sind als die nach Satz 1 gewährten Leistungen, so sind die nach Satz 1 gewährten höheren Leistungen nicht vom Leistungsbezieher zu erstatten; § 45 des Zehnten Buches bleibt unberührt. Ergibt das Verfahren, dass für die Zeit ab dem 1. Januar 2017 die Leistungen für den notwendigen pflegerischen Bedarf, die nach dem Siebten Kapitel in der ab dem 1. Januar 2017 geltenden Fassung zu gewähren sind, höher sind als die nach Satz 1 gewährten Leistungen, so sind die Leistungen rückwirkend nach den Vorschriften des Siebten Kapitels in der ab dem 1. Januar 2017 geltenden Fassung zu gewähren.
@@ -2238,11 +2956,21 @@ Einer Person, die am 31. Dezember 2016 einen Anspruch auf Leistungen nach dem Si
 
 2. die am 31. Dezember 2019 in einer Unterkunft leben, für die Bedarfe für Unterkunft und Heizung nach § 35 anerkannt werden,
 
+sind, wenn
+
+3. sie am 1. Januar 2020 leistungsberechtigt nach dem Dritten oder Vierten Kapitel sind und zugleich Leistungen nach Teil 2 des Neunten Buches beziehen und
+
+4. die Unterkunft nach Nummer 2 am 1. Januar 2020 als persönlicher Wohnraum und zusätzliche Räumlichkeiten nach § 42a Absatz 2 Satz 1 Nummer 2 gilt,
+
+für diese Unterkunft die Bedarfe für Unterkunft und Heizung nach § 42a Absatz 2 Satz 1 Nummer 1 und Satz 2 zu berücksichtigen.
+
 (2) Leistungsberechtigten,
 
 1. die am 31. Dezember 2019 nach dem Dritten oder Vierten Kapitel und zugleich nach dem Sechsten Kapitel leistungsberechtigt sind und
 
 2. denen am 31. Dezember 2019 Bedarfe für Unterkunft und Heizung nach § 27b Absatz 1 Satz 2 in Verbindung mit § 42 Nummer 4 Buchstabe b anzuerkennen sind,
+
+sind, wenn sie am 1. Januar 2020 leistungsberechtigt nach dem Dritten oder Vierten Kapitel sind und zugleich Leistungen nach Teil 2 des Neunten Buches beziehen, für diese Unterkunft ab dem 1. Januar 2020 Bedarfe für Unterkunft und Heizung nach § 42a Absatz 2 Satz 1 Nummer 2 und Satz 3 anzuerkennen, solange sich keine Veränderung in der Unterbringung ergibt, durch die diese die Voraussetzungen einer Wohnung nach § 42a Absatz 2 Satz 1 Nummer 1 und Satz 2 erfüllt.
 
 ### § 140 — Übergangsregelung für die Bedarfe für Unterkunft während der Karenzzeit
 
@@ -2280,6 +3008,8 @@ Ist eine nach dem Dritten oder Vierten Kapitel leistungsberechtigte Person in ei
 
 5. bei Regelbedarfsstufe 6 um 98 Euro.
 
+Die Sätze 1 und 2 gelten entsprechend, wenn die Sachleistung im Auftrag oder mit Zustimmung des zuständigen Trägers der Sozialhilfe durch einen anderen öffentlich-rechtlichen Träger oder einen privaten Dritten erbracht wird. Der zuständige Träger der Sozialhilfe hat dem öffentlich-rechtlichen Träger oder privaten Betreiber der Gemeinschaftsunterkunft ohne Selbstversorgungsmöglichkeit für die anderweitige Bedarfsdeckung für Verpflegung und Haushaltsstrom Aufwendungen in Höhe der in Satz 2 benannten Beträge zu erstatten.
+
 ### § 143 — Übergangsregelung zum Freibetrag für Grundrentenzeiten und vergleichbare Zeiten
 
 Der Träger der Sozialhilfe hat über Leistungen der Hilfe zum Lebensunterhalt und der Grundsicherung im Alter und bei Erwerbsminderung ohne Berücksichtigung eines eventuellen Freibetrages nach § 82a zu entscheiden, so lange ihm nicht durch eine Mitteilung des Rentenversicherungsträgers oder berufsständischer Versicherungs- oder Versorgungseinrichtungen nachgewiesen ist, dass die Voraussetzungen für die Einräumung des Freibetrages vorliegen.
@@ -2295,6 +3025,8 @@ Leistungsberechtigte, denen für den Monat Juli 2022 Leistungen nach dem Dritten
 1. einen Anspruch auf Leistungen nach § 34 haben oder
 
 2. einen Anspruch nach Satz 1 oder Nummer 1 nur deshalb nicht haben, weil Kindergeld nach § 82 Absatz 1 Satz 4 berücksichtigt wird.
+
+Der Sofortzuschlag wird erstmalig für den Monat Juli 2022 erbracht.
 
 (2) Wird die Entscheidung über die Bewilligung der Leistungen nach Absatz 1 Satz 1 und 2 Nummer 1 rückwirkend geändert oder fällt diese rückwirkend weg, erfolgt keine rückwirkende Aufhebung der Bewilligung und keine Aufhebung des Sofortzuschlages. Dies gilt auch, wenn sich nachträglich ergibt, dass innerhalb des Bewilligungszeitraums, für den der Sofortzuschlag bereits festgesetzt ist, kein Anspruch auf Leistungen nach Absatz 1 Satz 1 und 2 Nummer 1 besteht.
 
@@ -2314,12 +3046,54 @@ Leistungsberechtigte, denen für den Monat Juli 2022 Leistungen nach dem Dritten
 
 (5) In der Zeit vom 1. Juni 2022 bis einschließlich 31. August 2022 gilt der Antrag auf Leistungen nach diesem Buch für Leistungsberechtigte nach § 18 des Asylbewerberleistungsgesetzes als gestellt. Die Leistungen nach diesem Buch sind gegenüber den Leistungen nach § 18 des Asylbewerberleistungsgesetzes vorrangig. Wenn die Träger der Leistungen nach dem Dritten oder Vierten Kapitel Leistungsberechtigten nach § 18 des Asylbewerberleistungsgesetzes laufende Leistungen zur Sicherung des Lebensunterhalts bewilligt haben, haben sie den Zeitpunkt der Aufnahme der laufenden Leistungsgewährung den für die Durchführung des Asylbewerberleistungsgesetzes zuständigen Behörden unverzüglich anzuzeigen. Der für die Durchführung des Asylbewerberleistungsgesetzes zuständigen Behörde stehen Erstattungsansprüche nach Maßgabe des § 104 des Zehnten Buches zu.
 
-### Anlage — (zu § 28)
+### Anlage — (zu § 28) Regelbedarfsstufen nach § 28 in Euro
 
-Regelbedarfsstufe 1:
+| gültig ab | Regel- bedarfsstufe 1 | Regel- bedarfsstufe 2 | Regel- bedarfsstufe 3 | Regel- bedarfsstufe 4 | Regel- bedarfsstufe 5 | Regel- bedarfsstufe 6 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1. Januar 2011 | 364 | 328 | 291 | 287 | 251 | 215 |
+| 1. Januar 2012 | 374 | 337 | 299 | 287 | 251 | 219 |
+| 1. Januar 2013 | 382 | 345 | 306 | 289 | 255 | 224 |
+| 1. Januar 2014 | 391 | 353 | 313 | 296 | 261 | 229 |
+| 1. Januar 2015 | 399 | 360 | 320 | 302 | 267 | 234 |
+| 1. Januar 2016 | 404 | 364 | 324 | 306 | 270 | 237 |
+| 1. Januar 2017 | 409 | 368 | 327 | 311 | 291 | 237 |
+| 1. Januar 2018 | 416 | 374 | 332 | 316 | 296 | 240 |
+| 1. Januar 2019 | 424 | 382 | 339 | 322 | 302 | 245 |
+| 1. Januar 2020 | 432 | 389 | 345 | 328 | 308 | 250 |
+| 1. Januar 2021 | 446 | 401 | 357 | 373 | 309 | 283 |
+| 1. Januar 2022 | 449 | 404 | 360 | 376 | 311 | 285 |
+| 1. Januar 2023 | 502 | 451 | 402 | 420 | 348 | 318 |
+| 1. Januar 2024 | 563 | 506 | 451 | 471 | 390 | 357 |
+| 1. Januar 2025 | 563 | 506 | 451 | 471 | 390 | 357 |
+| 1. Januar 2026 | 563 | 506 | 451 | 471 | 390 | 357 |
+
+Regelbedarfsstufe 1: Für jede erwachsene Person, die in einer Wohnung nach § 42a Absatz 2 Satz 2 lebt und für die nicht Regelbedarfsstufe 2 gilt.
+
+Regelbedarfsstufe 2: Für jede erwachsene Person, wenn sie
 
 1. in einer Wohnung nach § 42a Absatz 2 Satz 2 mit einem Ehegatten oder Lebenspartner oder in eheähnlicher oder lebenspartnerschaftsähnlicher Gemeinschaft mit einem Partner zusammenlebt oder
 
 2. nicht in einer Wohnung lebt, weil ihr allein oder mit einer weiteren Person ein persönlicher Wohnraum und mit weiteren Personen zusätzliche Räumlichkeiten nach § 42a Absatz 2 Satz 3 zur gemeinschaftlichen Nutzung überlassen sind.
 
-### Anlage — (zu § 34)
+Regelbedarfsstufe 3: Für eine erwachsene Person, deren notwendiger Lebensunterhalt sich nach § 27b bestimmt.
+
+Regelbedarfsstufe 4: Für eine Jugendliche oder einen Jugendlichen vom Beginn des 15. bis zur Vollendung des 18. Lebensjahres.
+
+Regelbedarfsstufe 5: Für ein Kind vom Beginn des siebten bis zur Vollendung des 14. Lebensjahres.
+
+Regelbedarfsstufe 6: Für ein Kind bis zur Vollendung des sechsten Lebensjahres.
+
+### Anlage — (zu § 34) Ausstattung mit persönlichem Schulbedarf in Euro
+
+(Fundstelle: BGBl. I 2019, 535; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| gültig im Kalenderjahr | Teilbetrag für das im jeweiligen Kalenderjahr beginnende erste Schulhalbjahr | Teilbetrag für das im jeweiligen Kalenderjahr beginnende zweite Schulhalbjahr |
+| --- | --- | --- |
+| 2019 | 100 Euro | – |
+| 2020 | 100 Euro | 50 Euro |
+| 2021 | 103 Euro | 51,50 Euro |
+| 2022 | 104 Euro | 52 Euro |
+| 2023 | 116 Euro | 58 Euro |
+| 2024 | 130 Euro | 65 Euro |
+| 2025 | 130 Euro | 65 Euro |
+| 2026 | 130 Euro | 65 Euro |

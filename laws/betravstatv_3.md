@@ -1,5 +1,4 @@
-# Dritte Verordnung zur Durchführung einer Bundesstatistik über Art und
-Umfang der betrieblichen Altersversorgung
+# Dritte Verordnung zur Durchführung einer Bundesstatistik über Art und Umfang der betrieblichen Altersversorgung
 
 **Abkürzung:** BetrAVStatV 3
 **Ausfertigungsdatum:** 1990-08-31
@@ -27,6 +26,8 @@ Auf Grund des § 5 Abs. 2 des Bundesstatistikgesetzes vom 22. Januar 1987 (BGBl.
 4. Kreditinstitute und Versicherungsgewerbe
 
 5. Dienstleistungen, soweit von Unternehmen und freien Berufen erbracht.
+
+Ausgenommen sind Körperschaften, Anstalten und Stiftungen des öffentlichen Rechts, sonstige öffentlich-rechtliche Sondervermögen sowie Unternehmen, deren Arbeitnehmer von einem der in § 18 Abs. 1 des Gesetzes zur Verbesserung der betrieblichen Altersversorgung vom 19. Dezember 1974 (BGBl. I S. 3610), zuletzt geändert durch Artikel 3 des Gesetzes vom 8. Dezember 1986 (BGBl. I S. 2317) genannten Versorgungssysteme des öffentlichen Dienstes erfaßt werden.
 
 (2) In die Erhebung im Jahr 1991 werden höchstens 25.000 repräsentativ ausgewählte Unternehmen aus der Erhebung nach Absatz 1 mit einer bestehenden betrieblichen Altersversorgung einbezogen.
 
@@ -78,11 +79,17 @@ Auf Grund des § 5 Abs. 2 des Bundesstatistikgesetzes vom 22. Januar 1987 (BGBl.
 
 12. Höhe der Aufwendungen des Unternehmens für die einzelnen Durchführungsformen der betrieblichen Altersversorgung nach: Rückstellungen für Pensionsverpflichtungen nach § 6a des Einkommensteuergesetzes zum 31. Dezember 1989 und 31. Dezember 1990, Zuwendungen an Pensions- und Unterstützungskassen, Beitragszahlungen an Direktversicherer sowie Beiträgen für die Höherversicherung in der gesetzlichen Rentenversicherung und für den Pensionssicherungsverein, bei Pensionskassen und Direktversicherern zusätzlich nach Arbeitnehmeranteil;
 
-13. Höhe der gezahlten Versorgungsleistungen der Pensions- und Unterstützungskassen, der Direktversicherungen sowie aus betrieblichen Ruhegeldzusagen zusätzlich nach Art der Finanzierung; tatsächliches Kassenvermögen der Unterstützungskassen bzw. Deckungskapital der Pensionskassen, bei überbetrieblichen Kassen der jeweils auf das befragte Unternehmen entfallende Anteil, das Deckungskapital der Direktversicherungen bezogen auf die Gesamtheit der vom befragten Unternehmen im Rahmen der betrieblichen Altersversorgung abgeschlossenen Versicherungsverträge jeweils zum 31. Dezember 1989 und 31. Dezember 1990;
+13. Höhe der gezahlten Versorgungsleistungen der Pensions- und Unterstützungskassen, der Direktversicherungen sowie aus betrieblichen Ruhegeldzusagen zusätzlich nach Art der Finanzierung;
 
-14. für jeden 1990 wegen Eintritt des Versorgungsfalls ausgeschiedenen Arbeitnehmer: Geschlecht, Geburtsjahr, Dauer der Unternehmenszugehörigkeit in Jahren, Voll- oder Teilzeitbeschäftigung, letzte Stellung im Unternehmen (leitende oder sonstige Angestellte, Arbeiter), Höhe des Bruttomonatsverdienstes, Art der Rente sowie Höhe der Brutto-Monatsrente und/oder der einmaligen Kapitalleistung jeweils nach Durchführungsform der betrieblichen Altersversorgung;
+tatsächliches Kassenvermögen der Unterstützungskassen bzw. Deckungskapital der Pensionskassen, bei überbetrieblichen Kassen der jeweils auf das befragte Unternehmen entfallende Anteil, das Deckungskapital der Direktversicherungen bezogen auf die Gesamtheit der vom befragten Unternehmen im Rahmen der betrieblichen Altersversorgung abgeschlossenen Versicherungsverträge jeweils zum 31. Dezember 1989 und 31. Dezember 1990;
 
-15. Für jeden 1990 verstorbenen Arbeitnehmer: Geschlecht, Geburtsjahr, Dauer der Unternehmenszugehörigkeit in Jahren, Voll- oder Teilzeitbeschäftigung, letzte Stellung im Unternehmen (leitende oder sonstige Angestellte, Arbeiter), Höhe des Bruttomonatsverdienstes, Art der Rente sowie Höhe der den Hinterbliebenen zustehenden Brutto-Monatsrente und/oder der einmaligen Kapitalleistung nach Durchführungsform der betrieblichen Altersversorgung.
+14. für jeden 1990 wegen Eintritt des Versorgungsfalls ausgeschiedenen Arbeitnehmer:
+
+Geschlecht, Geburtsjahr, Dauer der Unternehmenszugehörigkeit in Jahren, Voll- oder Teilzeitbeschäftigung, letzte Stellung im Unternehmen (leitende oder sonstige Angestellte, Arbeiter), Höhe des Bruttomonatsverdienstes, Art der Rente sowie Höhe der Brutto-Monatsrente und/oder der einmaligen Kapitalleistung jeweils nach Durchführungsform der betrieblichen Altersversorgung;
+
+15. Für jeden 1990 verstorbenen Arbeitnehmer:
+
+Geschlecht, Geburtsjahr, Dauer der Unternehmenszugehörigkeit in Jahren, Voll- oder Teilzeitbeschäftigung, letzte Stellung im Unternehmen (leitende oder sonstige Angestellte, Arbeiter), Höhe des Bruttomonatsverdienstes, Art der Rente sowie Höhe der den Hinterbliebenen zustehenden Brutto-Monatsrente und/oder der einmaligen Kapitalleistung nach Durchführungsform der betrieblichen Altersversorgung.
 
 ### § 4 — Hilfsmerkmale
 

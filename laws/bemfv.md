@@ -12,6 +12,26 @@ Auf Grund des § 12 und des § 16 Abs. 1 Nr. 3 des Gesetzes über Funkanlagen un
 
 ### Inhaltsübersicht
 
+| § 1 | Zweck und Anwendungsbereich |
+| --- | --- |
+| § 2 | Begriffsbestimmungen |
+| § 3 | Grenzwerte |
+| § 4 | Standortbescheinigung |
+| § 5 | Erteilen einer Standortbescheinigung |
+| § 6 | Standortmitbenutzung |
+| § 7 | Widerruf und Erlöschen einer Standortbescheinigung |
+| § 8 | Ortsfeste Amateurfunkanlagen |
+| § 9 | Anzeige ortsfester Amateurfunkanlagen |
+| § 10 | Weiterer Schutz von Trägern aktiver Körperhilfen |
+| § 11 | Inbetriebnahme und Außerbetriebnahme einer Funkanlage |
+| § 12 | Änderung der Funkanlage |
+| § 13 | Überprüfung |
+| § 14 | Anordnungen |
+| § 15 | (weggefallen) |
+| § 15a | Ordnungswidrigkeiten |
+| § 16 | Übergangsbestimmungen |
+| § 17 | Inkrafttreten |
+
 ### § 1 — Zweck und Anwendungsbereich
 
 Diese Verordnung regelt das Nachweisverfahren zur Gewährleistung des Schutzes von Personen in den durch den Betrieb von ortsfesten Funkanlagen entstehenden elektromagnetischen Feldern.
@@ -20,21 +40,37 @@ Diese Verordnung regelt das Nachweisverfahren zur Gewährleistung des Schutzes v
 
 Im Sinne dieser Verordnung
 
-1. ist eine ortsfeste Funkanlage eine Funkanlage im Sinne des § 2 Nr. 3 des Gesetzes über Funkanlagen und Telekommunikationsendeinrichtungen einschließlich Radaranlagen, die während ihres bestimmungsgemäßen Betriebes keine Ortsveränderung erfährt,
+1. ist eine ortsfeste Funkanlage
 
-2. ist eine ortsfeste Amateurfunkanlage eine ortsfeste Funkanlage im Sinne der Nummer 1, die gemäß § 2 Nr. 3 des Amateurfunkgesetzes vom 23. Juni 1997 (BGBl. I S. 1494), das zuletzt durch Artikel 48 des Gesetzes vom 10. November 2001 (BGBl. I S. 2992) geändert worden ist, betrieben wird,
+eine Funkanlage im Sinne des § 2 Nr. 3 des Gesetzes über Funkanlagen und Telekommunikationsendeinrichtungen einschließlich Radaranlagen, die während ihres bestimmungsgemäßen Betriebes keine Ortsveränderung erfährt,
 
-3. ist ein Standort ein Installationsort, an dem eine ortsfeste Funkanlage errichtet wurde oder errichtet werden soll; zum Standort gehören alle Funkanlagen, die auf demselben Mast oder in unmittelbarer Nähe (die Sicherheitsabstände der einzelnen Antennen überschneiden sich) voneinander betrieben werden,
+2. ist eine ortsfeste Amateurfunkanlage
 
-4. ist der standortbezogene Sicherheitsabstand der erforderliche Abstand zwischen der Bezugsantenne und dem Bereich, in dem die Grenzwerte nach § 3 Satz 1 unter Einbeziehung der relevanten Feldstärken umliegender ortsfester Funkanlagen eingehalten werden,
+eine ortsfeste Funkanlage im Sinne der Nummer 1, die gemäß § 2 Nr. 3 des Amateurfunkgesetzes vom 23. Juni 1997 (BGBl. I S. 1494), das zuletzt durch Artikel 48 des Gesetzes vom 10. November 2001 (BGBl. I S. 2992) geändert worden ist, betrieben wird,
 
-5. ist die Bezugsantenne die Sendeantenne mit der niedrigsten Montagehöhe über Grund, die einen systembezogenen Sicherheitsabstand erfordert oder aufgrund ihrer Charakteristik bei der Berechnung des standortbezogenen Sicherheitsabstands berücksichtigt werden muss,
+3. ist ein Standort
 
-6. ist der systembezogene Sicherheitsabstand der Abstand zwischen einer einzelnen ortsfesten Antenne und dem Bereich, in dem die Grenzwerte nach § 3 Satz 1 eingehalten werden,
+ein Installationsort, an dem eine ortsfeste Funkanlage errichtet wurde oder errichtet werden soll; zum Standort gehören alle Funkanlagen, die auf demselben Mast oder in unmittelbarer Nähe (die Sicherheitsabstände der einzelnen Antennen überschneiden sich) voneinander betrieben werden,
 
-7. ist der kontrollierbare Bereich der Bereich, in dem der Betreiber über den Zutritt oder Aufenthalt von Personen bestimmen kann oder in dem aufgrund der tatsächlichen Verhältnisse der Zutritt von Personen ausgeschlossen ist,
+4. ist der standortbezogene Sicherheitsabstand
 
-8. ist der Betreiber diejenige natürliche oder juristische Person, die die rechtliche und tatsächliche Kontrolle über die Gesamtheit der Funktionen einer Funkanlage hat.
+der erforderliche Abstand zwischen der Bezugsantenne und dem Bereich, in dem die Grenzwerte nach § 3 Satz 1 unter Einbeziehung der relevanten Feldstärken umliegender ortsfester Funkanlagen eingehalten werden,
+
+5. ist die Bezugsantenne
+
+die Sendeantenne mit der niedrigsten Montagehöhe über Grund, die einen systembezogenen Sicherheitsabstand erfordert oder aufgrund ihrer Charakteristik bei der Berechnung des standortbezogenen Sicherheitsabstands berücksichtigt werden muss,
+
+6. ist der systembezogene Sicherheitsabstand
+
+der Abstand zwischen einer einzelnen ortsfesten Antenne und dem Bereich, in dem die Grenzwerte nach § 3 Satz 1 eingehalten werden,
+
+7. ist der kontrollierbare Bereich
+
+der Bereich, in dem der Betreiber über den Zutritt oder Aufenthalt von Personen bestimmen kann oder in dem aufgrund der tatsächlichen Verhältnisse der Zutritt von Personen ausgeschlossen ist,
+
+8. ist der Betreiber
+
+diejenige natürliche oder juristische Person, die die rechtliche und tatsächliche Kontrolle über die Gesamtheit der Funktionen einer Funkanlage hat.
 
 ### § 3 — Grenzwerte
 
@@ -43,6 +79,8 @@ Zur Begrenzung der elektromagnetischen Felder (EMF) von ortsfesten Funkanlagen s
 1. die in der geltenden Fassung der Verordnung über elektromagnetische Felder - 26. BImSchV - festgesetzten Grenzwerte und
 
 2. für den Frequenzbereich 9 Kilohertz bis 50 Megahertz zusätzlich die zulässigen Werte für aktive Körperhilfen nach DIN EN 50527-1 (Ausgabe Januar 2011) und DIN EN 50527-2-1 (Ausgabe Mai 2012).
+
+Die Grenzwerte nach Satz 1 sind unter Berücksichtigung von Emissionen anderer ortsfester Funkanlagen mindestens an den Orten einzuhalten, an denen auch die Grenzwerte der Verordnung über elektromagnetische Felder - 26. BImSchV - einzuhalten sind. DIN-Normen, auf die in dieser Verordnung verwiesen wird, sind bei der VDE-Verlag GmbH, Berlin und der Beuth-Verlag GmbH, Berlin und Köln erschienen und beim Deutschen Patent- und Markenamt in München archivmäßig gesichert niedergelegt.
 
 ### § 4 — Standortbescheinigung
 
@@ -75,6 +113,8 @@ Zur Begrenzung der elektromagnetischen Felder (EMF) von ortsfesten Funkanlagen s
 1. es sich um einen Kurzwellen, Mittelwellen- oder Langwellen-Rundfunksender handelt, und
 
 2. unter Berücksichtigung der besonderen Umstände des Einzelfalls, insbesondere der Art und Dauer der Anlagenauslastung und des tatsächlichen Aufenthalts von Personen im Einwirkungsbereich der Anlage, schädliche Gesundheitseinwirkungen nicht zu erwarten sind. Der Bereich, in dem die Grenzwerte außerhalb des kontrollierbaren Bereichs nicht eingehalten werden, ist von der Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen in der Standortbescheinigung festzustellen (Ergänzungsbereich für Rundfunksendeanlagen).
+
+Zur Gewährleistung dieser Anforderungen ist die Standortbescheinigung mit Nebenbestimmungen zu versehen. Die Grenzen des Ergänzungsbereichs sind vom Betreiber zu kennzeichnen. Die Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen überprüft in regelmäßigen Abständen die Einhaltung der Anforderungen. Die Anlage darf nur betrieben werden, wenn sich innerhalb des standortbezogenen Sicherheitsabstands, der im kontrollierbaren Bereich liegt, keine Personen aufhalten, es sei denn aus betriebstechnischen Gründen.
 
 (4) Kann eine Standortbescheinigung im Sinne der Absätze 2 und 3 für eine ortsfeste Funkanlage aufgrund messtechnischer Gegebenheiten erst nach deren Errichtung und vorläufigen Inbetriebnahme erteilt werden, ist dem Antragsteller auf Verlangen zuvor eine vorläufige Standortbescheinigung zu erteilen, wenn aufgrund der vorliegenden Daten davon auszugehen ist, dass die Voraussetzungen zur Erteilung einer Standortbescheinigung gegeben sein werden. Vor der endgültigen Inbetriebnahme überprüft die Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen die Funkanlage. Liegen die Voraussetzungen aufgrund messtechnischer Gegebenheiten zur Erteilung der Standortbescheinigung nach Absatz 2 oder 3 vor, erteilt sie diese.
 

@@ -2,7 +2,7 @@
 
 **Abkürzung:** MalerArbbV 12
 **Ausfertigungsdatum:** 2025-07-24
-**Stand:** Die V tritt gem. § 2 dieser V mit Ablauf des 30.6.2027 außer Kraft
+**Hinweis:** Die V tritt gem. § 2 dieser V mit Ablauf des 30.6.2027 außer Kraft
 
 ---
 
@@ -22,4 +22,8 @@ Diese Verordnung tritt mit Ablauf des 30. Juni 2027 außer Kraft.
 
 Diese Verordnung tritt am 1. August 2025 in Kraft.
 
-### Anlage — (zu § 1)
+### Anlage — (zu § 1) Rechtsnormen des Tarifvertrags zur Regelung eines Mindestlohnes für gewerbliche Arbeitnehmer im Maler- und Lackiererhandwerk (TV Mindestlohn) vom 28. April 2025
+
+(Fundstelle: BGBl 2025 I Nr. 179, S. 3 - 7)
+
+(Text der Anlage siehe: TVMindestlohn Maler 12)

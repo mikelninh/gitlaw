@@ -10,8 +10,7 @@
 
 Auf Grund des § 13 des Ersten Gesetzes zur Überleitung von Lasten und Deckungsmitteln auf den Bund (Erstes Überleitungsgesetz) in der Fassung vom 21. August 1951 (Bundesgesetzbl. I S. 779) verordnet die Bundesregierung zur Durchführung des § 7 Abs. 2 und der §§ 8 bis 12 des Gesetzes mit Zustimmung des Bundesrates:
 
-## Abschnitt I: Personenkreis der
-Kriegsfolgenhilfe-Empfänger
+## Abschnitt I: Personenkreis der Kriegsfolgenhilfe-Empfänger
 
 ### § 1 — Heimatvertriebene
 
@@ -20,6 +19,8 @@ Heimatvertriebene (§ 7 Abs. 2 Ziff. 1 des Gesetzes) sind die nach den §§ 1, 2
 ### § 2 — Evakuierte
 
 (1) Evakuierte (§ 7 Abs. 2 Ziff. 2 des Gesetzes) sind Personen deutscher und fremder Staatsangehörigkeit und Staatenlose, die
+
+vor dem 8. Mai 1945 aus kriegsursächlichen Gründen ihren Wohnsitz freiwillig oder auf behördliche Anordnung aufgegeben und in einem anderen Ort Zuflucht gefunden haben,
 
 oder nach dem 8. Mai 1945 infolge von Maßnahmen der Militärregierungen der drei westlichen Besatzungsmächte den Ort ihres Wohnsitzes oder dauernden Aufenthaltes auf unbestimmte Zeit haben aufgeben müssen,
 
@@ -30,6 +31,8 @@ oder nach ihrer Entlassung aus der Kriegsgefangenschaft oder Internierung am Zuf
 1. wenn der Evakuierte am letzten Zufluchtsort ununterbrochen drei Jahre keine Fürsorgeleistungen, Arbeitslosenfürsorgeunterstützung, Sozialversicherungsrenten, Renten nach dem Bundesversorgungsgesetz, Unterhaltsbeihilfe für Angehörige von Kriegsgefangenen und Unterhaltshilfe nach dem Soforthilfegesetz oder dem Lastenausgleichsgesetz erhalten hat, oder
 
 2. drei Jahre nach Rückkehr in den Ort des früheren Wohnsitzes oder dauernden Aufenthalts (Ausgangsort) oder des Ersatzausgangsorts im Sinne des § 6 des Bundesevakuiertengesetzes vom 14. Juli 1953 (Bundesgesetzbl. I S. 586), sofern nicht die Aufnahme eines Hilfsbedürftigen in ein Altersheim erfolgt.
+
+Die in Satz 1 Ziff. 1 und 2 bestimmten Fristen beginnen frühestens am 1. Oktober 1951.
 
 (3) Absatz 2 gilt nicht für die Kosten der Rückführung oder Rückkehr von Evakuierten (§ 8 Abs. 2 des Bundesevakuiertengesetzes).
 
@@ -53,16 +56,19 @@ oder nach ihrer Entlassung aus der Kriegsgefangenschaft oder Internierung am Zuf
 
 2. im Bundesgebiet oder im Land Berlin Aufenthalt genommen haben,
 
+solange ihre Rückkehr in das Herkunftsland oder Heimatland nicht möglich oder nicht zumutbar oder ihre Ausweisung nicht möglich ist.
+
 (2) § 2 Abs. 2 Satz 1 Ziff. 1 und Satz 2 gilt entsprechend.
 
 ### § 5 — Angehörige von Kriegsgefangenen und Vermißten, Heimkehrer
 
 (1) Angehörige von Kriegsgefangenen (§ 7 Abs. 2 Ziff. 5 des Gesetzes) sind Personen, die nach dem Gesetz über die Unterhaltsbeihilfe für Angehörige von Kriegsgefangenen in der Fassung vom 30. April 1952 (Bundesgesetzbl. I S. 262) Unterhaltsbeihilfe beziehen.
 
+(2) Vermißte im Sinne des § 7 Abs. 2 Ziff. 5 des Gesetzes sind Personen, die seit der Ausübung eines militärischen oder militärähnlichen Dienstes im Sinne des § 1 des Gesetzes über die Verschollenheit, die Todeserklärung und die Feststellung der Todeszeit in der Fassung vom 15. Januar 1951 (Bundesgesetzbl. I S. 63) verschollen sind. Angehörige von Vermißten (§ 7 Abs. 2 Ziff. 5 des Gesetzes) sind Personen, die nach geltendem Recht als Kriegshinterbliebene des Vermißten Anspruch auf Versorgung hätten, solange sie keine Verschollenheitsrente nach dem Bundesversorgungsgesetz in der Fassung der Bekanntmachung vom 7. August 1953 (Bundesgesetzbl. I S. 866) und des Dritten Gesetzes zur Änderung und Ergänzung des Bundesversorgungsgesetzes vom 19. Januar 1955 (Bundesgesetzbl. I S. 25) beziehen.
+
 (3)
 
-### § 6 — Kriegsbeschädigte, Kriegshinterbliebene und ihnen
-gleichgestellte Personen
+### § 6 — Kriegsbeschädigte, Kriegshinterbliebene und ihnen gleichgestellte Personen
 
 Kriegsbeschädigte, Kriegshinterbliebene und ihnen gleichgestellte Personen (§ 7 Abs. 2 Ziff. 6 des Gesetzes) sind Personen, die nach dem Bundesversorgungsgesetz Versorgungsleistungen beziehen, Kriegsbeschädigte und ihnen gleichgestellte Personen jedoch nur insoweit, als die Voraussetzungen für die Gewährung der Fürsorgeleistungen auf der anerkannten Schädigung beruhen.
 
@@ -92,6 +98,8 @@ Kriegsbeschädigte, Kriegshinterbliebene und ihnen gleichgestellte Personen (§ 
 
 2. die Erholungsbedürftigkeit durch die anerkannte Schädigung bedingt ist.
 
+Die Notwendigkeit der Erholung zur Erhaltung oder Erreichung der Arbeitsfähigkeit und der ursächliche Zusammenhang der Erholungsbedürftigkeit mit der anerkannten Schädigung sind vom Gesundheitsamt zu bestätigen.
+
 (3) Die Kosten der Erholungsfürsorge für Mütter, Kinder und Jugendliche (§ 10 Ziff. 2 des Gesetzes) sind nur verrechnungsfähig, wenn die Erholungsfürsorge in Heimen durchgeführt wird, welche die Landesregierung oder die von ihr ermächtigte Stelle anerkannt hat.
 
 ### § 9 — Nichtverrechnungsfähige Kosten
@@ -118,8 +126,7 @@ Nicht verrechnungsfähig sind Kosten der Wohnungs- und Siedlungsfürsorge nach d
 
 (6) Zu den Einnahmen im Sinne des Absatzes 2 gehören insbesondere die Entgelte, welche die im Lager untergebrachten Personen und das Lagerpersonal für Unterbringung, Verpflegung und sonstige Leistungen zahlen, und die von Dritten erstatteten Beträge.
 
-## Abschnitt III: Übergangsvorschriften,
-Inkrafttreten
+## Abschnitt III: Übergangsvorschriften, Inkrafttreten
 
 ### § 11 — Übergangsvorschrift
 

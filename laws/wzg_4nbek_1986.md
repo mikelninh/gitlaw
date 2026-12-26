@@ -18,3 +18,7 @@
 Der Bundesminister der Justiz
 
 ### Anlage
+
+(Inhalt: Nicht darstellbares Warenzeichen,
+
+Fundstelle: BGBl I 1986, 87)

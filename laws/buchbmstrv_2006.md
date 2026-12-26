@@ -1,6 +1,4 @@
-# Verordnung über das Meisterprüfungsberufsbild und über die 
-Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im 
-Buchbinder-Handwerk
+# Verordnung über das Meisterprüfungsberufsbild und über die Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im Buchbinder-Handwerk
 
 **Abkürzung:** BuchBMstrV 2006
 **Ausfertigungsdatum:** 2006-05-05
@@ -128,11 +126,65 @@ Nach Durchführung des Meisterprüfungsprojekts ist hierüber das Fachgespräch 
 
 (3) In jedem Handlungsfeld ist mindestens eine Aufgabe zu bearbeiten, die fallorientiert sein muss:
 
-1. Buchbindetechnik Der Prüfling soll nachweisen, dass er in der Lage ist, buchbindetechnische Aufgaben unter Berücksichtigung wirtschaftlicher, gestalterischer, historischer und ökologischer Aspekte in einem Buchbinderbetrieb zu bearbeiten. Dabei soll er berufsbezogene Sachverhalte analysieren und bewerten. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis h aufgeführten Qualifikationen verknüpft werden:a)Arten und Eigenschaften von Werk-, Hilfs- und Betriebsstoffen beurteilen, Verwendungszwecken zuordnen und berechnen,b)Probleme der Materialbe- und -verarbeitung beschreiben, Lösungen erarbeiten, bewerten und korrigieren,c)Funktionsweise und Eigenschaften von Maschinen, Geräten und Werkzeugen beschreiben und bewerten,d)Steuerungs-, Füge- und Trenntechniken beschreiben und bewerten,e)Möglichkeiten der Ausstattung und Gestaltung, insbesondere Prägen und Handvergolden sowie das Fertigen von Farb- und Metallschnitten, von Reliefs, Lederintarsien und Buntpapieren beschreiben und bewerten,f)stilistische und historische Entwicklung von Material, Druck- und Bindetechniken darstellen und bewerten,g)Herstellungstechniken der Einzel- und Serienfertigung beschreiben,h)Printmediengestaltung und Druckverfahren beschreiben und bewerten; Arten und Eigenschaften von Werk-, Hilfs- und Betriebsstoffen beurteilen, Verwendungszwecken zuordnen und berechnen, Probleme der Materialbe- und -verarbeitung beschreiben, Lösungen erarbeiten, bewerten und korrigieren, Funktionsweise und Eigenschaften von Maschinen, Geräten und Werkzeugen beschreiben und bewerten, Steuerungs-, Füge- und Trenntechniken beschreiben und bewerten, Möglichkeiten der Ausstattung und Gestaltung, insbesondere Prägen und Handvergolden sowie das Fertigen von Farb- und Metallschnitten, von Reliefs, Lederintarsien und Buntpapieren beschreiben und bewerten, stilistische und historische Entwicklung von Material, Druck- und Bindetechniken darstellen und bewerten, Herstellungstechniken der Einzel- und Serienfertigung beschreiben, Printmediengestaltung und Druckverfahren beschreiben und bewerten;
+1. Buchbindetechnik
 
-2. Auftragsabwicklung Der Prüfling soll nachweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse, auch unter Anwendung branchenüblicher Software, erfolgs-, kunden- und qualitätsorientiert zu planen, deren Durchführung zu kontrollieren und sie abzuschließen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis h aufgeführten Qualifikationen verknüpft werden:a)Möglichkeiten der Auftragsbeschaffung darstellen,b)Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen,c)Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung von Fertigungs-, Veredelungs- und Instandsetzungstechniken sowie Gestaltungsaspekten, des Einsatzes von Material, Geräten und Personal bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen,d)berufsbezogene rechtliche Vorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden, insbesondere Haftung bei der Fertigung, Instandsetzung und bei Serviceleistungen beurteilen,e)Arbeitspläne, Skizzen und Zeichnungen erarbeiten sowie vorgegebene Arbeitspläne, Skizzen und Zeichnungen bewerten und korrigieren,f)auftragsbezogenen Einsatz von Material, Maschinen und Geräten bestimmen und begründen,g)Unteraufträge vergeben und kontrollieren,h)Vor- und Nachkalkulation durchführen; Möglichkeiten der Auftragsbeschaffung darstellen, Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen, Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung von Fertigungs-, Veredelungs- und Instandsetzungstechniken sowie Gestaltungsaspekten, des Einsatzes von Material, Geräten und Personal bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen, berufsbezogene rechtliche Vorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden, insbesondere Haftung bei der Fertigung, Instandsetzung und bei Serviceleistungen beurteilen, Arbeitspläne, Skizzen und Zeichnungen erarbeiten sowie vorgegebene Arbeitspläne, Skizzen und Zeichnungen bewerten und korrigieren, auftragsbezogenen Einsatz von Material, Maschinen und Geräten bestimmen und begründen, Unteraufträge vergeben und kontrollieren, Vor- und Nachkalkulation durchführen;
+Der Prüfling soll nachweisen, dass er in der Lage ist, buchbindetechnische Aufgaben unter Berücksichtigung wirtschaftlicher, gestalterischer, historischer und ökologischer Aspekte in einem Buchbinderbetrieb zu bearbeiten. Dabei soll er berufsbezogene Sachverhalte analysieren und bewerten. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis h aufgeführten Qualifikationen verknüpft werden:
 
-3. Betriebsführung und Betriebsorganisation Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation unter Berücksichtigung der rechtlichen Vorschriften, auch unter Anwendung von Informations- und Kommunikationssystemen, wahrzunehmen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis h aufgeführten Qualifikationen verknüpft werden:a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln,c)Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten,d)betriebliches Qualitätsmanagement planen und darstellen,e)Aufgaben der Personalverwaltung wahrnehmen; den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung darstellen,f)betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,g)Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen,h)Chancen und Risiken betrieblicher Kooperation darstellen und beurteilen. betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln, Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten, betriebliches Qualitätsmanagement planen und darstellen, Aufgaben der Personalverwaltung wahrnehmen; den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung darstellen, betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen, Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen, Chancen und Risiken betrieblicher Kooperation darstellen und beurteilen.
+a) Arten und Eigenschaften von Werk-, Hilfs- und Betriebsstoffen beurteilen, Verwendungszwecken zuordnen und berechnen,
+
+b) Probleme der Materialbe- und -verarbeitung beschreiben, Lösungen erarbeiten, bewerten und korrigieren,
+
+c) Funktionsweise und Eigenschaften von Maschinen, Geräten und Werkzeugen beschreiben und bewerten,
+
+d) Steuerungs-, Füge- und Trenntechniken beschreiben und bewerten,
+
+e) Möglichkeiten der Ausstattung und Gestaltung, insbesondere Prägen und Handvergolden sowie das Fertigen von Farb- und Metallschnitten, von Reliefs, Lederintarsien und Buntpapieren beschreiben und bewerten,
+
+f) stilistische und historische Entwicklung von Material, Druck- und Bindetechniken darstellen und bewerten,
+
+g) Herstellungstechniken der Einzel- und Serienfertigung beschreiben,
+
+h) Printmediengestaltung und Druckverfahren beschreiben und bewerten;
+
+2. Auftragsabwicklung
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse, auch unter Anwendung branchenüblicher Software, erfolgs-, kunden- und qualitätsorientiert zu planen, deren Durchführung zu kontrollieren und sie abzuschließen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis h aufgeführten Qualifikationen verknüpft werden:
+
+a) Möglichkeiten der Auftragsbeschaffung darstellen,
+
+b) Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen,
+
+c) Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung von Fertigungs-, Veredelungs- und Instandsetzungstechniken sowie Gestaltungsaspekten, des Einsatzes von Material, Geräten und Personal bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen,
+
+d) berufsbezogene rechtliche Vorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden, insbesondere Haftung bei der Fertigung, Instandsetzung und bei Serviceleistungen beurteilen,
+
+e) Arbeitspläne, Skizzen und Zeichnungen erarbeiten sowie vorgegebene Arbeitspläne, Skizzen und Zeichnungen bewerten und korrigieren,
+
+f) auftragsbezogenen Einsatz von Material, Maschinen und Geräten bestimmen und begründen,
+
+g) Unteraufträge vergeben und kontrollieren,
+
+h) Vor- und Nachkalkulation durchführen;
+
+3. Betriebsführung und Betriebsorganisation
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation unter Berücksichtigung der rechtlichen Vorschriften, auch unter Anwendung von Informations- und Kommunikationssystemen, wahrzunehmen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis h aufgeführten Qualifikationen verknüpft werden:
+
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
+
+b) betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln,
+
+c) Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten,
+
+d) betriebliches Qualitätsmanagement planen und darstellen,
+
+e) Aufgaben der Personalverwaltung wahrnehmen; den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung darstellen,
+
+f) betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,
+
+g) Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen,
+
+h) Chancen und Risiken betrieblicher Kooperation darstellen und beurteilen.
 
 (4) Die Prüfung in Teil II ist schriftlich durchzuführen. Sie soll in jedem Handlungsfeld nicht länger als drei Stunden dauern. Eine Prüfungsdauer von sechs Stunden täglich darf nicht überschritten werden.
 

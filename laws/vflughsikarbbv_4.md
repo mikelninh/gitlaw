@@ -2,7 +2,7 @@
 
 **Abkürzung:** VFlughSiKArbbV 4
 **Ausfertigungsdatum:** 2025-12-17
-**Stand:** V aufgeh. durch § 3 dieser V mit Ablauf des 31.12.2026
+**Hinweis:** V aufgeh. durch § 3 dieser V mit Ablauf des 31.12.2026
 
 ---
 
@@ -32,4 +32,8 @@ Diese Verordnung tritt mit Ablauf des 31. Dezember 2026 außer Kraft.
 
 Diese Verordnung tritt am 1. Januar 2026 in Kraft.
 
-### Anlage — (zu § 1)
+### Anlage — (zu § 1) Rechtsnormen des Entgelttarifvertrags für Sicherheitskräfte an Verkehrsflughäfen vom 8. April 2025
+
+(Fundstelle: BGBl. 2025 I Nr. 334, S. 3 - 5)
+
+(Text der Anlage siehe: TVMindestlohn VFlughSiK 4)

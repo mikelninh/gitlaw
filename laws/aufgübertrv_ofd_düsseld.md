@@ -1,5 +1,4 @@
-# Verordnung zur Übertragung von Aufgaben der Oberfinanzdirektion
-Düsseldorf
+# Verordnung zur Übertragung von Aufgaben der Oberfinanzdirektion Düsseldorf
 
 **Abkürzung:** AufgÜbertrV OFD Düsseld
 **Ausfertigungsdatum:** 1972-06-21
@@ -23,3 +22,5 @@ Diese Verordnung gilt nach Maßgabe des § 14 des Dritten Überleitungsgesetzes 
 Diese Verordnung tritt am 1. Juli 1972 in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Wirtschaft und Finanzen

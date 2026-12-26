@@ -31,6 +31,8 @@ Zur Prüfung ist zuzulassen, wer die Anerkennungsvoraussetzungen nach § 4 der E
 
 4. mindestens einem Fachprüfer für jedes der Fachgebiete, für das die Anerkennung als Prüfsachverständiger beantragt wird.
 
+Ein nicht stimmberechtigter Schriftführer unterstützt den Leiter der Prüfungskommission bei der ordnungsgemäßen Durchführung der Prüfung. Hat ein Prüfling in einem oder mehreren Fächern oder Fachgebieten die notwendigen Kenntnisse nachgewiesen, kann das Eisenbahn-Bundesamt von einer Berufung der Fachprüfer für diese Fächer oder Fachgebiete absehen.
+
 ### § 4 — Ausschluss
 
 Wer Vorgesetzter eines Prüflings ist oder in demselben Unternehmen wie der Prüfling tätig ist, darf nicht Mitglied der Prüfungskommission sein.
@@ -60,6 +62,8 @@ Die Mitglieder der Prüfungskommission sind in ihrer Entscheidung unabhängig un
 2. Grundlagen des Eisenbahnbetriebs und der Eisenbahntechnik und
 
 3. Technik der Fach- und Teilgebiete entsprechend den Fachgebieten nach § 2 Absatz 1 der Eisenbahn-Prüfsachverständigenverordnung, für die die Anerkennung als Prüfsachverständiger beantragt wird.
+
+Prüflinge, die eine Anerkennung für Tätigkeiten nach § 2 Absatz 2 Nummer 5 oder 6 der Eisenbahn-Prüfsachverständigenverordnung beantragt haben, werden zusätzlich in dem Fach Analytische Nachweise der Sicherheit geprüft.
 
 (2) Die Prüfung wird durch die Prüfungskommission abgenommen.
 
@@ -143,6 +147,40 @@ Die Prüfungsunterlagen sind nach Bekanntgabe des Prüfungsergebnisses zehn Jahr
 
 (2) Für Antragsteller, die vor dem 1. Dezember 2020 einen Antrag auf Anerkennung als Prüfsachverständiger gestellt haben, aber erst nach dem 1. Dezember 2020 zur Prüfung zugelassen werden, gelten die Regelungen dieser Verordnung.
 
-### Anlage — (§ 8 Absatz 4)
+### Anlage — (§ 8 Absatz 4) Prüfungsdauer
+
+(Fundstelle: BGBl. I 2020, 2089)
+
+| 1. | Fächer |
+| --- | --- |
+| 1.1 | Fach 1: Eisenbahn- und Verwaltungsrecht, |
+| 1.2 | Fach 2: Grundlagen des Eisenbahnbetriebs und der Eisenbahntechnik, |
+| 1.3 | Fach 3: Technik der Fach- und Teilgebiete entsprechend den Fachgebieten nach § 2 Absatz 1 der Eisenbahn-Prüfsachverständigenverordnung, für die die Anerkennung beantragt wird, |
+| 1.4 | Fach 4: Analytische Nachweise der Sicherheit (nur für Prüflinge, die eine Anerkennung für Tätigkeiten nach § 2 Absatz 2 Nummer 5 oder 6 der Eisenbahn-Prüfsachverständigenverordnung beantragen). |
+| 2. | Fachbereich Ingenieurbau, Oberbau und Hochbau |
+| Prüfungsdauer in Minuten |  |
+
+| Fach | Erstmalige Anerkennung | Erweiterung der Anerkennung auf ein weiteres Fachgebiet | Erweiterung der Anerkennung auf ein weiteres Teilgebiet im Fachgebiet | Erweiterung der Anerkennung innerhalb desselben Teilgebietes |
+| --- | --- | --- | --- | --- |
+| 1 | 45 | bis zu 15 | bis zu 15* | bis zu 15* |
+| 2 | 45 | 45 | 45 | 15 |
+| 3 | 45 | 45 | 45 | 45 |
+| 4 | 30 | 30 | 30 | 20 |
 
 _________________
+
+| Die angegebenen Zeiten können um bis zu 50 Prozent verlängert werden, wenn dies zur Feststellung der Eignung als Prüfsachverständiger erforderlich ist, und bei Prüfungen zur Erweiterung einer vorhandenen Anerkennung angemessen gekürzt werden, wenn dies zur Feststellung der Eignung als Prüfsachverständiger ausreicht. Dem Prüfling ist die festgelegte Prüfungsdauer mitzuteilen. |  |
+| --- | --- |
+| 3. | Fachbereich Signaltechnik, Telekommunikation und Elektrotechnik |
+| Prüfungsdauer in Minuten |  |
+
+| Fach | Erstmalige Anerkennung | Erweiterung der Anerkennung auf ein weiteres Fachgebiet | Erweiterung der Anerkennung auf ein weiteres Teilgebiet im Fachgebiet | Erweiterung der Anerkennung innerhalb desselben Teilgebietes |
+| --- | --- | --- | --- | --- |
+| 1 | 45 | 15 | 15 | 15 |
+| 2 | 45 | 15 | 15 | 15 |
+| 3 | 60 | 60 | 60 | 40 |
+| 4 | 30 | 30 | 30 | 20 |
+
+Die angegebenen Zeiten können um bis zu 50 Prozent verlängert werden, wenn dies zur Feststellung der Eignung als Prüfsachverständiger erforderlich ist, und bei Prüfungen zur Erweiterung einer vorhandenen Anerkennung angemessen gekürzt werden, wenn dies zur Feststellung der Eignung als Prüfsachverständiger ausreicht. Dem Prüfling ist die festgelegte Prüfungsdauer mitzuteilen.
+
+Im Einzelfall vor der Prüfung festzulegen.

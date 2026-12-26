@@ -8,9 +8,35 @@
 
 ### Inhaltsübersicht
 
+| § 1 | Errichtung der Aktiengesellschaften durch Umwandlung |
+| --- | --- |
+| § 2 | Rechtsnachfolge, Vermögensübergang und Haftung |
+| § 3 | Aktien |
+| § 4 | Eröffnungsbilanzen |
+| § 5 | Bewertung zu Buchwerten |
+| § 6 | Bewertung zu Verkehrswerten |
+| § 7 | Abwicklung von Anspruchsverrechnung |
+| § 8 | Bilanzansatz übergegangener Verpflichtungen |
+| § 9 | Vorstand und Aufsichtsrat |
+| § 10 | Steuer- und Gebührenbefreiung |
+| § 11 | Satzungen |
+| § 12 | Grundbuchvollzug |
+| § 13 | Vermögenszuweisung |
+| § 14 | Verhältnis zum Vermögenszuordnungsgesetz |
+| § 15 | Übergangsvorschriften |
+| § 16 | Überleitungsvorschrift |
+| Anhänge zu § 11 Abs. 2 |  |
+| - Satzung der Deutsche Post AG |  |
+| - Satzung der Deutsche Postbank AG |  |
+| - Satzung der Deutsche Telekom AG |  |
+
 ### § 1 — Errichtung der Aktiengesellschaften durch Umwandlung
 
 (1) Die Unternehmen der Deutschen Bundespost werden in Aktiengesellschaften umgewandelt.
+
+(2) Die Aktiengesellschaften erhalten bei Gründung folgende Namen: - Deutsche Post AG,
+
+- Deutsche Postbank AG, - Deutsche Telekom AG. Eine abweichende Namensgebung durch die Satzungen der Aktiengesellschaften ist möglich.
 
 (3) Soweit sich aus den folgenden Vorschriften nichts anderes ergibt, finden auf die Gründung der Aktiengesellschaften der Erste und Zweite Teil des Ersten Buches des Aktiengesetzes entsprechende Anwendung.
 
@@ -133,3 +159,5 @@ Auf übergegangene Verpflichtungen aus § 2 Abs. 3 und § 14 Abs. 4 des Postpers
 (3) Das Bundesministerium für Wirtschaft und Arbeit wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates in Gesetzen und Rechtsverordnungen die Bezeichnung Deutsche Bundespost POSTDIENST durch Deutsche Post AG, die Bezeichnung Deutsche Bundespost POSTBANK durch Deutsche Postbank AG und die Bezeichnung Deutsche Bundespost TELEKOM durch Deutsche Telekom AG zu ersetzen.
 
 ### Anhang — zu § 11 Abs. 2
+
+Satzung der Deutsche Post AG (s. PostAGSa) Satzung der Deutsche Postbank AG (s. PostbAGSa) Satzung der Deutsche Telekom AG (s. TelekAGSa)

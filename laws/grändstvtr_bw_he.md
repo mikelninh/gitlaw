@@ -1,12 +1,8 @@
-# Staatsvertrag zwischen dem Land Baden-Württemberg und dem Land Hessen
-über eine Änderung der Landesgrenze (Anlage zur Bekanntmachung über den
-Abschluß und das Inkrafttreten des Staatsvertrages zwischen dem Land
-Baden-Württemberg und dem Land Hessen über eine Änderung der
-Landesgrenze)
+# Staatsvertrag zwischen dem Land Baden-Württemberg und dem Land Hessen über eine Änderung der Landesgrenze (Anlage zur Bekanntmachung über den Abschluß und das Inkrafttreten des Staatsvertrages zwischen dem Land Baden-Württemberg und dem Land Hessen über eine Änderung der Landesgrenze)
 
 **Abkürzung:** GrÄndStVtr BW/HE
 **Ausfertigungsdatum:** 1983-03-18
-**Stand:** In Kraft gem. Bek. v. 14.7.1983 I 952 mWv 21.6.1983
+**Hinweis:** In Kraft gem. Bek. v. 14.7.1983 I 952 mWv 21.6.1983
 
 ---
 
@@ -23,6 +19,8 @@ Das Land Baden-Württemberg und das Land Hessen, beide vertreten durch ihre Mini
 (3) Das Land Hessen gliedert das abgetretene Gebiet in die Stadt Lampertheim, Landkreis Bergstraße, ein.
 
 ### Art 2
+
+(1) Folgende in dem abgetretenen Gebiet belegenen Gegenstände des Verwaltungsvermögens gehen entschädigungslos über: Die Flurstücke 4373/6 und 4373/7 (Landesstraße 3110) vom Land Baden-Württemberg auf das Land Hessen, das Flurstück 4510 (Landgraben) von der Stadt Hemsbach auf die Stadt Lampertheim.
 
 (2) Die von der Abtretung betroffenen Städte werden ermächtigt, für den Steuerkraftverlust der Stadt Hemsbach eine Ausgleichszahlung zu vereinbaren.
 
@@ -48,4 +46,10 @@ Die vertragschließenden Länder gehen davon aus, daß für den durch diesen Sta
 
 ### Schlußformel
 
-### Anlage — (zu Artikel 1 Abs. 2)
+Der Ministerpräsident des Landes Baden-Württemberg Der Hessische Ministerpräsident
+
+### Anlage — (zu Artikel 1 Abs. 2) Anlage zum Staatsvertrag zwischen dem Land Baden-Württemberg und dem Land Hessen über eine Änderung der Landesgrenze
+
+(Fundstelle: BGBl. I 1983, 954)
+
+[Abbildung: siehe amtliche Fassung]

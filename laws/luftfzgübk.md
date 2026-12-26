@@ -1,5 +1,4 @@
-# Mehrseitiges Übereinkommen über Lufttüchtigkeitszeugnisse eingeführter
-Luftfahrzeuge
+# Mehrseitiges Übereinkommen über Lufttüchtigkeitszeugnisse eingeführter Luftfahrzeuge
 
 **Abkürzung:** LuftFzgÜbk
 **Ausfertigungsdatum:** 1960-04-22
@@ -7,6 +6,8 @@ Luftfahrzeuge
 ---
 
 ### Eingangsformel
+
+DIE UNTERZEICHNERSTAATEN DIESES ÜBEREINKOMMENS - IN DER ERWÄGUNG, daß das in Chicago am 7. Dezember 1944 unterzeichnete Abkommen über die Internationale Zivilluftfahrt gewisse Bestimmungen über Lufttüchtigkeitszeugnisse enthält, IN DER ERWÄGUNG, daß dessenungeachtet kein mehrseitiges Übereinkommen über die Ausstellung und Gültigkeitserklärung von Lufttüchtigkeitszeugnissen für Luftfahrzeuge vorliegt, die von einem Staat in einen anderen eingeführt werden, IN DER ERWÄGUNG, daß es angebracht ist, derartige Vereinbarungen für diese Luftfahrzeuge zu treffen - HABEN FOLGENDES VEREINBART:
 
 ### Art 1
 
@@ -70,7 +71,11 @@ Ein Vertragsstaat, in dessen Hoheitsgebiet ein Luftfahrzeug hergestellt und aus 
 
 a) teilt allen anderen Vertragsstaaten Einzelheiten der vorgeschriebenen Änderungen und Nachprüfungen des Luftfahrzeugs mit, die jeweils für das entsprechende Baumuster verbindlich sind und
 
-b) übermittelt auf Ersuchen eines Vertragsstaates nach Möglichkeit Auskünfte und Stellungnahmen betreffendi)die Bedingungen für die erstmalige Ausstellung des Lufttüchtigkeitszeugnisses für dieses Luftfahrzeug und ii)größere Instandsetzungen, die nicht auf Grund der in dem Wartungshandbuch enthaltenen Instandsetzungsvorschriften für dieses Baumuster oder durch den Einbau von Ersatzteilen durchgeführt werden können. die Bedingungen für die erstmalige Ausstellung des Lufttüchtigkeitszeugnisses für dieses Luftfahrzeug und größere Instandsetzungen, die nicht auf Grund der in dem Wartungshandbuch enthaltenen Instandsetzungsvorschriften für dieses Baumuster oder durch den Einbau von Ersatzteilen durchgeführt werden können.
+b) übermittelt auf Ersuchen eines Vertragsstaates nach Möglichkeit Auskünfte und Stellungnahmen betreffend
+
+i) die Bedingungen für die erstmalige Ausstellung des Lufttüchtigkeitszeugnisses für dieses Luftfahrzeug und
+
+ii) größere Instandsetzungen, die nicht auf Grund der in dem Wartungshandbuch enthaltenen Instandsetzungsvorschriften für dieses Baumuster oder durch den Einbau von Ersatzteilen durchgeführt werden können.
 
 ### Art 9
 
@@ -130,7 +135,9 @@ Dieses Übereinkommen findet auf alle mutterländischen Hoheitsgebiete der Vertr
 
 ### Schlußformel
 
-### Anhang — des Übereinkommens
+ZU URKUND DESSEN haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben. GESCHEHEN zu Paris am 22. April 1960 in einer Urschrift in englischer, französischer und spanischer Sprache, wobei jeder Wortlaut gleichermaßen verbindlich ist. Dieses Übereinkommen wird bei der Internationalen Zivilluftfahrt-Organisation hinterlegt; der Generalsekretär der Organisation übermittelt allen Mitgliedstaaten beglaubigte Abschriften.
+
+### Anhang — des Übereinkommens Liste der Unterlagen
 
 Die Unterlagen, die in Übereinstimmung mit Artikel 3 des Übereinkommens, dem diese Liste beigefügt ist, vorgelegt werden müssen, sind
 
@@ -140,6 +147,8 @@ b) das Flughandbuch des betreffenden Luftfahrzeugs oder ein entsprechender Ersat
 
 c) das Wartungshandbuch für das betreffende Luftfahrzeug, das so zusammengestellt sein muß, daß es für die Aufrechterhaltung der Lufttüchtigkeit des Luftfahrzeugs hinreichende Auskunft gibt;
 
-d) eine Gewichtsliste, die das ermittelte "Leergewicht" des betreffenden Luftfahrzeugs und den entsprechenden Schwerpunkt zusammen mit den Grenzen, innerhalb derer der Schwerpunkt verlagert werden kann, enthält. Dieses "Leergewicht" umfaßt das Gewicht des festen Ballasts, des unverbrauchbaren Kraftstoffs, des nicht ablaßbaren Öls und der Gesamtmenge der Motor-Kühlstoffe und der hydraulischen Flüssigkeit und das Gewicht allen Zubehörs, aller Instrumente, Ausrüstung und Geräte (einschl. der Funkausrüstung und ihrer Gehäuse und anderer Teile, die als feststehend und unbeweglich angesehen werden). Die Gewichtsliste soll ferner enthalten eine Liste des Zubehörs, der Ausrüstung, der Geräte und anderer Teile, die als beweglich angesehen werden, zusammen mit Einzelheiten über ihr jeweiliges Gewicht und ihren Abstand zum angegebenen Schwerpunkt;
+d) eine Gewichtsliste, die das ermittelte "Leergewicht" des betreffenden Luftfahrzeugs und den entsprechenden Schwerpunkt zusammen mit den Grenzen, innerhalb derer der Schwerpunkt verlagert werden kann, enthält. Dieses "Leergewicht" umfaßt das Gewicht des festen Ballasts, des unverbrauchbaren Kraftstoffs, des nicht ablaßbaren Öls und der Gesamtmenge der Motor-Kühlstoffe und der hydraulischen Flüssigkeit und das Gewicht allen Zubehörs, aller Instrumente, Ausrüstung und Geräte (einschl. der Funkausrüstung und ihrer Gehäuse und anderer Teile, die als feststehend und unbeweglich angesehen werden).
+
+Die Gewichtsliste soll ferner enthalten eine Liste des Zubehörs, der Ausrüstung, der Geräte und anderer Teile, die als beweglich angesehen werden, zusammen mit Einzelheiten über ihr jeweiliges Gewicht und ihren Abstand zum angegebenen Schwerpunkt;
 
 e) solche Prüfungs- und Wartungsberichte, die notwendig sind, um es dem künftigen Eintragungsstaat zu ermöglichen festzustellen, ob das Luftfahrzeug den Lufttüchtigkeitsanforderungen dieses Staates genügen kann.

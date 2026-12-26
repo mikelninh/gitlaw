@@ -3,6 +3,7 @@
 **Abkürzung:** ButtV 1997
 **Ausfertigungsdatum:** 1997-02-03
 **Stand:** V aufgeh. durch § 19 dieser V mWv 14.7.2026
+**Status:** Seit 2026-06-14 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

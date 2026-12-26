@@ -1,5 +1,4 @@
-# Verordnung über die Prüfung zum anerkannten Abschluss
-Geprüfter Kraftwerker/Geprüfte Kraftwerkerin
+# Verordnung über die Prüfung zum anerkannten Abschluss Geprüfter Kraftwerker/Geprüfte Kraftwerkerin
 
 **Abkürzung:** KraftwPrV
 **Ausfertigungsdatum:** 2001-02-19
@@ -75,6 +74,30 @@ Auf Grund des § 46 Abs. 2 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 
 4. elektrotechnische Anlagen und Leittechnik.
 
+Dabei sind unterschiedliche betriebliche Situationen, insbesondere Anfahren, Geradeausbetrieb, Last- und Brennstoffwechsel, Abfahren, Stillstand, Störungen und Vorbereitung von Wartungs- und Instandsetzungsarbeiten, zu berücksichtigen. Es sollen insbesondere folgende Befähigungen erworben werden:
+
+1. räumliche Anordnung der Anlagenteile kennen und Anlagenteile den technischen Unterlagen zuordnen;
+
+2. Betriebszustand der Anlagen beurteilen, Messungen durchführen und Fehler erkennen;
+
+3. Anlagenteile vor Ort bedienen, Wartungsarbeiten durchführen und an Instandsetzungsarbeiten mitwirken;
+
+4. Anlagen und Anlagenteile mit Voll- und Halbautomatik sowie manuell bedienen und Reserveaggregate in Betrieb nehmen;
+
+5. Messungen und Meldungen auswerten, auf Betriebszustände und Störungen sowie deren Ursachen schließen und entsprechende Maßnahmen ergreifen und veranlassen;
+
+6. Maßnahmen zur Betriebs- und Arbeitssicherheit, zum Umweltschutz sowie zur Einhaltung von Bestimmungen und Auflagen der Aufsichtsbehörde ergreifen;
+
+7. Maßnahmen nach dem Ansprechen von Schutzvorrichtungen und Verriegelungen ergreifen;
+
+8. auf Fehler in den elektrotechnischen Anlagen, der Energieversorgung und der Leittechnik innerhalb des Kraftwerks schließen;
+
+9. Arbeitsabläufe beim Freischalten von Anlagenteilen planen und mit Mitarbeitern, Vorgesetzten und anderen Organisationseinheiten abstimmen;
+
+10. Maßnahmen bei Unfällen und Bränden ergreifen.
+
+Die Praxiszeit gemäß Absatz 2 Nr. 2 und die Zeit der gelenkten praktischen Fortbildung gemäß Absatz 3 können jeweils um bis zu zwölf Monate gekürzt werden, wenn entsprechende Inhalte während einer Berufsausbildung in einem Kraftwerk vermittelt wurden.
+
 (4) Die Dokumentation soll sich auf das Kraftwerk beziehen, in dem die zu prüfende Person ihre strukturierte praktische Fortbildung nach Absatz 3 abgeleistet hat. Die Dokumentation soll folgende Teile umfassen:
 
 1. Tätigkeitsnachweis über die strukturierte praktische Fortbildung;
@@ -84,6 +107,8 @@ Auf Grund des § 46 Abs. 2 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 3. Protokolle der zu prüfenden Person über das An- und Abfahren von Haupt-, Hilfs- und Nebenanlagen des Kraftwerks, über das Fahren eines Kraftwerks auf der Grundlage der einschlägigen Vorschriften bei unterschiedlichen Betriebsweisen unter ökonomischen und ökologischen Gesichtspunkten;
 
 4. mindestens sechs Fachberichte, aus denen hervorgeht, dass kraftwerksspezifische Probleme bearbeitet wurden.
+
+Die Protokolle nach Nummer 3 können auch beim Arbeiten an einem Kraftwerkssimulator angefertigt werden.
 
 (5) Abweichend von den Absätzen 1 und 2 kann zur Prüfung auch zugelassen werden, wer durch Vorlage von Zeugnissen oder auf andere Weise glaubhaft macht, dass er Kenntnisse, Fertigkeiten und Erfahrungen erworben hat, die die Zulassung zur Prüfung rechtfertigen.
 
@@ -123,15 +148,69 @@ h) Rauchgasreinigungsanlagen.
 
 (4) Im Prüfungsbereich "Turbinen, Kraftwerkshilfs- und Nebenanlagen" soll die zu prüfende Person nachweisen, dass sie Arbeitsverfahren und Bauarten von Dampf- und Gasturbinen, deren Hilfssysteme und -aggregate kennt. Darüber hinaus soll sie nachweisen, dass sie Kenntnisse über Aufbau und Funktion der Kraftwerkshilfs- und Nebenanlagen sowie deren Zusammenwirken besitzt. In diesem Rahmen können geprüft werden:
 
-1. Turbinen:a)Aufbau und Wirkungsweise von Dampf- und Gasturbinen,b)Ölversorgung,c)Kondensationsanlagen,d)Regelung von Turbinen,e)Überwachungs-, Begrenzungs- und Schutzeinrichtungen,f)Betrieb von Turbinen; Aufbau und Wirkungsweise von Dampf- und Gasturbinen, Ölversorgung, Kondensationsanlagen, Regelung von Turbinen, Überwachungs-, Begrenzungs- und Schutzeinrichtungen, Betrieb von Turbinen;
+1. Turbinen:
 
-2. Kraftwerkshilfs- und Nebenanlagen:a)Rohrleitungen, Armaturen,b)Pumpen, Strahler,c)Ventilatoren, Gebläse und Verdichter,d)Kupplungen, Getriebe,e)Vorwärmer,f)Kühltürme,g)Wasseraufbereitung und Abwasserbehandlung,h)Schutzeinrichtungen. Rohrleitungen, Armaturen, Pumpen, Strahler, Ventilatoren, Gebläse und Verdichter, Kupplungen, Getriebe, Vorwärmer, Kühltürme, Wasseraufbereitung und Abwasserbehandlung, Schutzeinrichtungen.
+a) Aufbau und Wirkungsweise von Dampf- und Gasturbinen,
+
+b) Ölversorgung,
+
+c) Kondensationsanlagen,
+
+d) Regelung von Turbinen,
+
+e) Überwachungs-, Begrenzungs- und Schutzeinrichtungen,
+
+f) Betrieb von Turbinen;
+
+2. Kraftwerkshilfs- und Nebenanlagen:
+
+a) Rohrleitungen, Armaturen,
+
+b) Pumpen, Strahler,
+
+c) Ventilatoren, Gebläse und Verdichter,
+
+d) Kupplungen, Getriebe,
+
+e) Vorwärmer,
+
+f) Kühltürme,
+
+g) Wasseraufbereitung und Abwasserbehandlung,
+
+h) Schutzeinrichtungen.
 
 (5) Im Prüfungsbereich "Elektrische Anlagen und Leittechnik" soll die zu prüfende Person nachweisen, dass sie die elektrischen Systeme eines Kraftwerks kennt und die Funktion und den Aufbau der elektrischen Anlagen beschreiben kann. Darüber hinaus soll sie nachweisen, dass sie unterschiedliche leittechnische Strukturen kennt und Funktionspläne lesen kann. In diesem Rahmen können geprüft werden:
 
-1. Elektrische Anlagen:a)Eigenbedarfsanlagen,b)Transformatoren,c)Synchrongeneratoren,d)Netzbetrieb,e)Motoren,f)Schaltanlagen,g)elektrotechnische Vorschriften und Schutzmaßnahmen,h)Schutzeinrichtungen; Eigenbedarfsanlagen, Transformatoren, Synchrongeneratoren, Netzbetrieb, Motoren, Schaltanlagen, elektrotechnische Vorschriften und Schutzmaßnahmen, Schutzeinrichtungen;
+1. Elektrische Anlagen:
 
-2. Leittechnik:a)Messen elektrischer und nichtelektrischer Größen im Kraftwerk,b)Messwerterfassung, -übertragung, -verarbeitung und -ausgabe,c)Steuerungstechnik, Funktionspläne,d)Regelstrecken, Regelglieder, Regelkreise,e)Leittechnikebenen. Messen elektrischer und nichtelektrischer Größen im Kraftwerk, Messwerterfassung, -übertragung, -verarbeitung und -ausgabe, Steuerungstechnik, Funktionspläne, Regelstrecken, Regelglieder, Regelkreise, Leittechnikebenen.
+a) Eigenbedarfsanlagen,
+
+b) Transformatoren,
+
+c) Synchrongeneratoren,
+
+d) Netzbetrieb,
+
+e) Motoren,
+
+f) Schaltanlagen,
+
+g) elektrotechnische Vorschriften und Schutzmaßnahmen,
+
+h) Schutzeinrichtungen;
+
+2. Leittechnik:
+
+a) Messen elektrischer und nichtelektrischer Größen im Kraftwerk,
+
+b) Messwerterfassung, -übertragung, -verarbeitung und -ausgabe,
+
+c) Steuerungstechnik, Funktionspläne,
+
+d) Regelstrecken, Regelglieder, Regelkreise,
+
+e) Leittechnikebenen.
 
 (6) Im Prüfungsbereich "Aufbau und Betrieb von Kraftwerken" soll die zu prüfende Person nachweisen, dass sie die technischen Zusammenhänge eines Kraftwerks bei unterschiedlichen Betriebsweisen und Einsatzmöglichkeiten kennt, auch unter ökonomischen und ökologischen Gesichtspunkten. Ferner soll sie nachweisen, dass sie die Grundzüge einschlägiger Arbeitssicherheits- und Umweltschutzbestimmungen kennt. In diesem Rahmen können geprüft werden:
 
@@ -247,11 +326,71 @@ Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 1 — (zu den §§ 7 und 8)
+### Anlage 1 — (zu den §§ 7 und 8) Bewertungsmaßstab und -schlüssel
+
+(Fundstelle: BGBl. I 2019, 2218 - 2219)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 2 — (zu § 9)
+### Anlage 2 — (zu § 9) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2019, 2219)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -264,6 +403,8 @@ Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 5. Bezeichnung und Fundstelle dieser Fortbildungsordnung nach den Angaben im Bundesgesetzblatt unter Berücksichtigung erfolgter Änderungen dieser Verordnung,
 
 6. Datum der Ausstellung des Zeugnisses samt Unterschrift der zuständigen Stelle.
+
+Teil B – Zeugnis mit Prüfungsergebnissen:
 
 Alle Angaben des Teils A sowie zusätzlich:
 

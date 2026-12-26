@@ -2,7 +2,7 @@
 
 **Abkürzung:** StBAPO 2022
 **Ausfertigungsdatum:** 2022-10-26
-**Stand:** Ersetzt V 2030-21-2 v. 21.7.1977 I 1353 (StBAPO 1977)
+**Hinweis:** Ersetzt V 2030-21-2 v. 21.7.1977 I 1353 (StBAPO 1977)
 
 ---
 
@@ -16,9 +16,21 @@ Auf Grund des § 8 des Steuerbeamten-Ausbildungsgesetzes vom 29. Oktober 1996 (B
 
 Diese Verordnung regelt
 
-1. den Vorbereitungsdienst in der Steuerverwaltung der Länder a)für die Laufbahn des einfachen Dienstes,b)für die Laufbahn des mittleren Dienstes undc)für die Laufbahn des gehobenen Dienstes, für die Laufbahn des einfachen Dienstes, für die Laufbahn des mittleren Dienstes und für die Laufbahn des gehobenen Dienstes,
+1. den Vorbereitungsdienst in der Steuerverwaltung der Länder
 
-2. das Verfahren für den Aufstieg in der Steuerverwaltung der Länder a)in den mittleren Dienst,b)in den gehobenen Dienst undc)in den höheren Dienst, in den mittleren Dienst, in den gehobenen Dienst und in den höheren Dienst,
+a) für die Laufbahn des einfachen Dienstes,
+
+b) für die Laufbahn des mittleren Dienstes und
+
+c) für die Laufbahn des gehobenen Dienstes,
+
+2. das Verfahren für den Aufstieg in der Steuerverwaltung der Länder
+
+a) in den mittleren Dienst,
+
+b) in den gehobenen Dienst und
+
+c) in den höheren Dienst,
 
 3. die Einführung in die Aufgaben des höheren Dienstes in der Steuerverwaltung der Länder sowie
 
@@ -42,6 +54,8 @@ Hat die Beamtin oder der Beamte die Einführung um insgesamt mehr als einen Mona
 
 2. sie oder er nicht hinreichend ausgebildet erscheint.
 
+Die Entscheidung trifft jeweils die für die Finanzverwaltung zuständige oberste Landesbehörde (oberste Landesbehörde) oder die von ihr bestimmte Stelle. Vor der Entscheidung ist die Beamtin oder der Beamte anzuhören.
+
 ## Kapitel 1: Vorschriften für beide Vorbereitungsdienste
 
 ### § 5 — Ziele der Vorbereitungsdienste
@@ -50,9 +64,13 @@ Hat die Beamtin oder der Beamte die Einführung um insgesamt mehr als einen Mona
 
 (2) Die Ziele der Vorbereitungsdienste bestimmen die Inhalte und Methoden der Lehrveranstaltungen sowie die Arbeiten, die den Beamtinnen und Beamten während der berufspraktischen Ausbildung übertragen werden. Eine Beschäftigung lediglich zur Entlastung anderer ist unzulässig.
 
+> (+++ § 5: Zur Anwendung vgl. § 78 +++) (+++ § 5: Zur Anwendung vgl. § 79 +++)
+
 ### § 6 — Gliederung der Vorbereitungsdienste
 
 Die Vorbereitungsdienste gliedern sich in fachtheoretische und berufspraktische Abschnitte. Die fachtheoretischen Abschnitte werden an den Bildungseinrichtungen der Steuerbeamtinnen und Steuerbeamten, die berufspraktischen Abschnitte an den Ausbildungsfinanzämtern durchgeführt. Die Beamtinnen und Beamten sind zum Selbststudium verpflichtet.
+
+> (+++ § 6: Zur Anwendung vgl. § 78 +++) (+++ § 6: Zur Anwendung vgl. § 79 +++)
 
 ### § 7 — Ausbildungsakte und Einsichtnahme
 
@@ -61,6 +79,8 @@ Die Vorbereitungsdienste gliedern sich in fachtheoretische und berufspraktische 
 (2) Die Beamtinnen und Beamten können auf schriftlichen oder elektronischen Antrag Einsicht in ihre Ausbildungsunterlagen nehmen. Die Einsichtnahme ist zu vermerken.
 
 (3) Nach Beendigung des Vorbereitungsdienstes wird die Ausbildungsakte mindestens fünf und längstens zehn Jahre aufbewahrt und anschließend vernichtet.
+
+> (+++ § 7: Zur Anwendung vgl. § 78 +++) (+++ § 7: Zur Anwendung vgl. § 79 +++)
 
 ### § 8 — Ausbildende
 
@@ -74,6 +94,8 @@ Die Vorbereitungsdienste gliedern sich in fachtheoretische und berufspraktische 
 
 (5) Mit der Ausbildung soll nur betraut werden, wer über die erforderlichen berufspädagogischen und fachlichen Kenntnisse und Fähigkeiten verfügt und nach seiner Persönlichkeit für diese Aufgaben geeignet ist.
 
+> (+++ § 8: Zur Anwendung vgl. § 78 +++) (+++ § 8: Zur Anwendung vgl. § 79 +++)
+
 ### § 9 — Ausbildungsplan
 
 (1) Die Ausbildungsleiterin oder der Ausbildungsleiter stellt für jede Beamtin und jeden Beamten einen Plan für die praktische Ausbildung nach dem Muster der Anlage 1 (Ausbildungsplan) auf.
@@ -81,6 +103,8 @@ Die Vorbereitungsdienste gliedern sich in fachtheoretische und berufspraktische 
 (2) Der Ausbildungsplan ist der Beamtin oder dem Beamten zur Verfügung zu stellen.
 
 (3) Abweichend vom Ausbildungsplan darf eine Beamtin oder ein Beamter nur nach Anhörung der Ausbildungsleiterin oder des Ausbildungsleiters eingesetzt werden.
+
+> (+++ § 9: Zur Anwendung vgl. § 78 +++) (+++ § 9: Zur Anwendung vgl. § 79 +++)
 
 ### § 10 — Lehrende
 
@@ -94,11 +118,15 @@ Die Vorbereitungsdienste gliedern sich in fachtheoretische und berufspraktische 
 
 2. von den vier Jahren bei der Lehrtätigkeit in einem Steuerfach mindestens zwei Jahre in der Steuerverwaltung tätig gewesen ist.
 
+Für nebenamtlich oder nebenberuflich tätige Lehrende können Ausnahmen zugelassen werden.
+
 (4) Weitergehende landesrechtliche Regelungen für die Bestellung von Lehrenden an Fachhochschulen oder gleichstehenden Bildungseinrichtungen für den gehobenen Dienst bleiben unberührt.
 
 (5) Die Lehrenden sind ungeachtet der Pflicht zur eigenen Fortbildung berufspädagogisch und fachlich zu fördern. Haben hauptamtlich Lehrende mehrere Jahre ohne Unterbrechung eine Lehrtätigkeit ausgeübt, so müssen sie danach eine berufspraktische Tätigkeit in der Steuerverwaltung wahrnehmen.
 
 (6) Absatz 5 gilt für die hauptamtlich Lehrenden an der Bundesfinanzakademie entsprechend.
+
+> (+++ § 10: Zur Anwendung vgl. § 78 +++) (+++ § 10: Zur Anwendung vgl. § 79 +++)
 
 ### § 11 — Ausbildungsarbeitsgemeinschaften, Gestaltungspläne
 
@@ -108,11 +136,58 @@ Die Vorbereitungsdienste gliedern sich in fachtheoretische und berufspraktische 
 
 (3) Die Lerninhalte in den Ausbildungsarbeitsgemeinschaften werden durch Gestaltungspläne konkretisiert, die auf der Grundlage der Stoffgliederungspläne aufgestellt werden. Die Gestaltungspläne sind von der obersten Landesbehörde oder der von ihr bestimmten Stelle zu genehmigen.
 
+> (+++ § 11: Zur Anwendung vgl. § 78 +++) (+++ § 11: Zur Anwendung vgl. § 79 +++)
+
 ### § 12 — Bewertung der Leistungen
+
+(1) Die Leistungen der Beamtin oder des Beamten werden wie folgt bewertet:
+
+| Prozentualer Anteil der erreichten Leistungspunkte an der erreichbaren Leistungspunktzahl | Notenpunktzahl | Note | Notendefinition |
+| --- | --- | --- | --- |
+| ab 96,00 | 15 | sehr gut (1) | eine den Anforderungen in besonderem Maße entsprechende Leistung |
+| ab 91,00 | 14 |  |  |
+| ab 87,00 | 13 | gut (2) | eine den Anforderungen voll entsprechende Leistung |
+| ab 82,00 | 12 |  |  |
+| ab 78,00 | 11 |  |  |
+| ab 73,00 | 10 | befriedigend (3) | eine den Anforderungen im Allgemeinen entsprechende Leistung |
+| ab 68,00 | 9 |  |  |
+| ab 64,00 | 8 |  |  |
+| ab 59,00 | 7 | ausreichend (4) | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| ab 54,00 | 6 |  |  |
+| ab 50,00 | 5 |  |  |
+| ab 40,00 | 4 | mangelhaft (5) | eine den Anforderungen nicht entsprechende Leistung, die jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden könnten |
+| ab 30,00 | 3 |  |  |
+| ab 25,00 | 2 |  |  |
+| ab 20,00 | 1 | ungenügend (6) | eine den Anforderungen nicht entsprechende Leistung, bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden könnten |
+| unter 20,00 | 0 |  |  |
 
 (2) Mit der Notenpunktzahl 5 darf eine Leistung erst bewertet werden, wenn die Anforderungen mindestens zur Hälfte erfüllt worden sind. Bei Leistungstests kann hiervon abgewichen werden.
 
+(3) Wenn die Bewertungen mehrerer Leistungen zu einer Bewertung zusammengefasst werden, wird als Bewertung eine Durchschnittsnotenpunktzahl berechnet. Die Durchschnittsnotenpunktzahlen sind auf zwei Nachkommastellen ohne Rundung zu berechnen. Diese werden folgenden Noten zugeordnet:
+
+| Durchschnittsnotenpunktzahl | Note |
+| --- | --- |
+| 13,50 bis 15,00 | sehr gut |
+| 11,00 bis 13,49 | gut |
+| 8,00 bis 10,99 | befriedigend |
+| 5,00 bis 7,99 | ausreichend |
+| 2,00 bis 4,99 | mangelhaft |
+| 0,00 bis 1,99 | ungenügend |
+
+(4) Die Endnotenpunktzahlen bei der Zwischenprüfung und bei der Laufbahnprüfung werden folgendermaßen den Prüfungsgesamtnoten zugeordnet:
+
+| Endnotenpunktzahl | Prüfungsgesamtnote |
+| --- | --- |
+| 540 bis 600 | sehr gut |
+| 440 bis 539,99 | gut |
+| 320 bis 439,99 | befriedigend |
+| 200 bis 319,99 | ausreichend |
+| 80 bis 199,99 | mangelhaft |
+| 0,00 bis 79,99 | ungenügend |
+
 (5) § 18 Absatz 1 und 2 bleibt unberührt.
+
+> (+++ § 12: Zur Anwendung vgl. § 78 +++) (+++ § 12: Zur Anwendung vgl. § 79 +++)
 
 ### § 13 — Durchführung der Zwischenprüfung und der Laufbahnprüfung
 
@@ -124,6 +199,8 @@ Die Vorbereitungsdienste gliedern sich in fachtheoretische und berufspraktische 
 
 (4) Die Anzahl der einzurichtenden Prüfungsausschüsse richtet sich nach dem Bedarf. Mehrere Länder können gemeinsame Prüfungsausschüsse bilden. Wenn die Durchführung der Zwischenprüfung oder der Laufbahnprüfung mehreren Prüfungsausschüssen übertragen wird, ist Sorge dafür zu tragen, dass ein gleichmäßiger Bewertungsmaßstab angewandt wird.
 
+> (+++ § 13: Zur Anwendung vgl. § 78 +++) (+++ § 13: Zur Anwendung vgl. § 79 +++)
+
 ### § 14 — Auswahl und Geheimhaltung der Prüfungsarbeiten
 
 (1) Die Prüfungsarbeiten werden von der obersten Landesbehörde oder der von ihr bestimmten Stelle ausgewählt. Die zugelassenen Hilfsmittel und die Bearbeitungszeit müssen auf den Prüfungsarbeiten angegeben sein.
@@ -131,6 +208,8 @@ Die Vorbereitungsdienste gliedern sich in fachtheoretische und berufspraktische 
 (2) Die Prüfungsarbeiten sind nach Prüfungsfächern getrennt bis zum Prüfungsbeginn geheim zu halten.
 
 (3) Durch geeignete Maßnahmen ist sicherzustellen, dass Unbefugte keinen Einblick in die Entwürfe der Prüfungsarbeiten erlangen können. Alle Verwaltungsangehörigen, die vom Inhalt der Entwürfe und von etwaigen Lösungshinweisen Kenntnis erhalten, sind zur Geheimhaltung verpflichtet.
+
+> (+++ § 14 Abs. 1 Satz 2 und Abs. 3: Zur Anwendung vgl. § 55 Abs. 5 Satz 1 +++) (+++ § 14 Abs. 1 Satz 2 und Abs. 3: Zur Anwendung vgl. § 56 Abs. 3 Satz 1 +++) (+++ § 14 Abs. 1 Satz 2 und Abs. 3: Zur Anwendung vgl. § 57 Abs. 2 Satz 1 +++) (+++ § 14: Zur Anwendung vgl. § 78 +++) (+++ § 14: Zur Anwendung vgl. § 79 +++)
 
 ### § 15 — Bewertungsverfahren bei Prüfungsarbeiten
 
@@ -140,9 +219,13 @@ Die Vorbereitungsdienste gliedern sich in fachtheoretische und berufspraktische 
 
 (3) Jede ohne ausreichende Entschuldigung nicht oder nicht rechtzeitig abgelieferte Prüfungsarbeit ist mit der Notenpunktzahl 0 zu bewerten.
 
+> (+++ § 15 Abs. 1 und 3: Zur Anwendung vgl. § 55 Abs. 5 Satz 1 +++) (+++ § 15 Abs. 1 und 3: Zur Anwendung vgl. § 56 Abs. 3 Satz 1 +++) (+++ § 15 Abs. 1 und 3: Zur Anwendung vgl. § 57 Abs. 2 Satz 1 +++) (+++ § 15: Zur Anwendung vgl. § 78 +++) (+++ § 15: Zur Anwendung vgl. § 79 +++)
+
 ### § 16 — Zulässigkeit des Antwort-Wahl-Verfahrens
 
 Schriftliche Leistungsnachweise können ganz oder teilweise im Antwort-Wahl-Verfahren durchgeführt werden.
+
+> (+++ § 16: Zur Anwendung vgl. § 78 +++) (+++ § 16: Zur Anwendung vgl. § 79 +++)
 
 ### § 17 — Ausgestaltung und Durchführung des Antwort-Wahl-Verfahrens
 
@@ -164,6 +247,8 @@ Schriftliche Leistungsnachweise können ganz oder teilweise im Antwort-Wahl-Verf
 
 (5) Für weitere Aufgaben gelten die Absätze 2 bis 4 sinngemäß.
 
+> (+++ § 17: Zur Anwendung vgl. § 78 +++) (+++ § 17: Zur Anwendung vgl. § 79 +++)
+
 ### § 18 — Bewertungen von Leistungen im Antwort-Wahl-Verfahren
 
 (1) Bei im Antwort-Wahl-Verfahren durchgeführten Leistungsnachweisen wird die Notenpunktzahl 5 vergeben, wenn die Mindestleistungspunktzahl erreicht worden ist. Die Mindestleistungspunktzahl entspricht einheitlich für alle Teilnehmerinnen und Teilnehmer eines Termins
@@ -172,6 +257,32 @@ Schriftliche Leistungsnachweise können ganz oder teilweise im Antwort-Wahl-Verf
 
 2. wenn die Grenze nach Nummer 1 von der um 22 Prozent geminderten durchschnittlichen Leistung aller Teilnehmerinnen und Teilnehmer des jeweiligen Termins unterschritten wird, 78 Prozent der durchschnittlichen Leistungspunkte, mindestens jedoch 50 Prozent der erreichbaren Leistungspunkte.
 
+(2) Überschreitet die erreichte Leistungspunktzahl die Mindestleistungspunktzahl, so werden die Notenpunktzahlen wie folgt vergeben:
+
+| Überschreiten um mehr als … Prozent der Differenz zwischen erreichbarer Leistungspunktzahl und Mindestleistungspunktzahl | Notenpunktzahl |
+| --- | --- |
+| 92 | 15 |
+| 82 | 14 |
+| 74 | 13 |
+| 64 | 12 |
+| 56 | 11 |
+| 46 | 10 |
+| 36 | 9 |
+| 28 | 8 |
+| 18 | 7 |
+| 8 | 6 |
+| 0 | 5 |
+
+Unterschreitet die erreichte Leistungspunktzahl die Mindestleistungspunktzahl, so werden die Notenpunktzahlen wie folgt vergeben:
+
+| Unterschreiten der Mindestleistungspunktzahl um bis zu … Prozent | Notenpunktzahl |
+| --- | --- |
+| 20 | 4 |
+| 40 | 3 |
+| 50 | 2 |
+| 60 | 1 |
+| 100 | 0 |
+
 (3) Besteht ein schriftlicher Leistungsnachweis sowohl aus Antwort-Wahl-Aufgaben als auch aus anderen Aufgaben, werden die Lösungen der Antwort-Wahl-Aufgaben entsprechend den Absätzen 1 und 2 und § 17 Absatz 2 bis 5 bewertet und die übrigen Lösungen nach den §§ 12 und 15. Aus beiden Aufgabenteilen wird entsprechend ihrer Gewichtung die erreichte Notenpunktzahl des schriftlichen Leistungsnachweises durch die zuständige Stelle festgelegt.
 
 (4) Die Frage- oder Aufgabenstellungen im Antwort-Wahl-Verfahren sowie die Bewertungen müssen von mindestens zwei Personen entwickelt und gemeinsam festgelegt werden.
@@ -179,6 +290,8 @@ Schriftliche Leistungsnachweise können ganz oder teilweise im Antwort-Wahl-Verf
 (5) Leistungen, die im Antwort-Wahl-Verfahren erbracht werden, können automatisiert bewertet werden.
 
 (6) Wird eine automatisiert erfolgte Bewertung beanstandet, so ist die Bewertung des konkreten schriftlichen Leistungsnachweises durch die Lehrende oder den Lehrenden zu überprüfen. Bei der Beanstandung einer automatisiert erfolgten Bewertung einer Prüfungsarbeit ist die Bewertung von zwei Prüferinnen oder Prüfern, von denen eine oder einer Mitglied des Prüfungsausschusses sein soll, zu überprüfen.
+
+> (+++ § 18: Zur Anwendung vgl. § 78 +++) (+++ § 18: Zur Anwendung vgl. § 79 +++)
 
 ### § 19 — E-Klausuren
 
@@ -190,11 +303,15 @@ Schriftliche Leistungsnachweise können ganz oder teilweise im Antwort-Wahl-Verf
 
 (4) Es ist sicherzustellen, dass die elektronischen Daten eindeutig identifiziert und zweifelsfrei der zu prüfenden Person zugeordnet werden können. Nach Abschluss der E-Klausur muss die Unveränderbarkeit und Sicherheit der Daten gewährleistet sein.
 
+> (+++ § 19: Zur Anwendung vgl. § 78 +++) (+++ § 19: Zur Anwendung vgl. § 79 +++)
+
 ### § 20 — Fehlerberichtigung
 
 (1) Schreibfehler, Rechenfehler und ähnliche offenbare Unrichtigkeiten bei der Ermittlung oder der Bekanntgabe der Prüfungsergebnisse können berichtigt werden.
 
 (2) Prüfungszeugnisse, die aufgrund eines Fehlers nach Absatz 1 unrichtig sind, sind zurückzugeben.
+
+> (+++ § 20: Zur Anwendung vgl. § 78 +++) (+++ § 20: Zur Anwendung vgl. § 79 +++)
 
 ### § 21 — Nachteilsausgleich
 
@@ -204,6 +321,8 @@ Schriftliche Leistungsnachweise können ganz oder teilweise im Antwort-Wahl-Verf
 
 (3) Gewährte Nachteilsausgleiche sind zu dokumentieren.
 
+> (+++ § 21: Zur Anwendung vgl. § 78 +++) (+++ § 21: Zur Anwendung vgl. § 79 +++)
+
 ### § 22 — Säumnis, Verhinderung und Rücktritt bei Prüfungsleistungen
 
 (1) Versäumt die Beamtin oder der Beamte die von ihm zu erbringenden Prüfungsleistungen ganz oder teilweise ohne ausreichende Entschuldigung, so entscheidet der Prüfungsausschuss, ob die nicht erbrachte Prüfungsleistung nachgeholt werden kann, mit ungenügend bewertet oder die gesamte Prüfung für nicht bestanden erklärt wird.
@@ -211,6 +330,8 @@ Schriftliche Leistungsnachweise können ganz oder teilweise im Antwort-Wahl-Verf
 (2) Beruht die Säumnis auf einem Grund, den die Beamtin oder der Beamte nicht zu vertreten hat, so soll die Prüfung nach Wegfall des Hinderungsgrundes unverzüglich nachgeholt werden. Der Hinderungsgrund ist unverzüglich anzuzeigen und nachzuweisen. Eine Erkrankung ist durch Vorlage eines amtsärztlichen oder betriebsärztlichen Attestes nachzuweisen. Über die Anerkennung eines privatärztlichen Attestes entscheidet der Prüfungsausschuss. Der Prüfungsausschuss bestimmt zugleich, ob und in welchem Umfang bereits abgelieferte Prüfungsarbeiten anzurechnen sind. Für die Anrechnung sind insbesondere die Zahl der bereits abgelieferten Prüfungsarbeiten sowie Dauer, Grund und Häufigkeit der Säumnis zu berücksichtigen. Anstelle des Prüfungsausschusses kann auch die oberste Landesbehörde oder eine von ihr bestimmte Stelle die Entscheidungen treffen.
 
 (3) Bei Vorliegen eines wichtigen Grundes kann die Beamtin oder der Beamte mit Genehmigung des Prüfungsausschusses von der Prüfung zurücktreten. In diesem Fall gilt die schriftliche oder die mündliche Prüfung als nicht begonnen. Durch Landesrecht kann bestimmt werden, dass anstelle des Prüfungsausschusses die oberste Landesbehörde oder eine von ihr bestimmte Stelle über die Genehmigung entscheidet.
+
+> (+++ § 22: Zur Anwendung vgl. § 78 +++) (+++ § 22: Zur Anwendung vgl. § 79 +++)
 
 ### § 23 — Ordnungsverstöße
 
@@ -224,6 +345,8 @@ Schriftliche Leistungsnachweise können ganz oder teilweise im Antwort-Wahl-Verf
 
 (5) Die Beamtin oder der Beamte ist vor einer Entscheidung anzuhören.
 
+> (+++ § 23: Zur Anwendung vgl. § 78 +++) (+++ § 23: Zur Anwendung vgl. § 79 +++)
+
 ### § 24 — Prüfungsakte und Einsichtnahme
 
 (1) Nach Abschluss der Zwischenprüfung oder der Laufbahnprüfung können die Beamtinnen und Beamten auf schriftlichen oder elektronischen Antrag Einsicht in ihre Prüfungsakte nehmen. Der Antrag ist an die oberste Landesbehörde oder die von ihr bestimmte Stelle zu richten. Der Antrag ist innerhalb eines Monats nach Bekanntgabe des Prüfungsergebnisses zu stellen. Die Einsichtnahme ist zu vermerken.
@@ -233,6 +356,8 @@ Schriftliche Leistungsnachweise können ganz oder teilweise im Antwort-Wahl-Verf
 (3) Die Prüfungsakte wird nach Beendigung des Vorbereitungsdienstes mindestens fünf Jahre und längstens zehn Jahre aufbewahrt und anschließend vernichtet. Abweichend von Satz 1 können Prüfungszeugnisse der Laufbahnprüfung bis zu 30 Jahre aufbewahrt werden; sie werden anschließend vernichtet. Die Unterlagen können bei unterschiedlichen Stellen aufbewahrt werden.
 
 (4) Absatz 1 gilt entsprechend, wenn der Vorbereitungsdienst nach Abschluss der Prüfungen beendet ist oder wenn keine Übernahme in das Beamtenverhältnis erfolgt.
+
+> (+++ § 24: Zur Anwendung vgl. § 78 +++) (+++ § 24: Zur Anwendung vgl. § 79 +++)
 
 ## Abschnitt 1: Ablauf und Dauer
 
@@ -267,6 +392,8 @@ Schriftliche Leistungsnachweise können ganz oder teilweise im Antwort-Wahl-Verf
 1. das Versäumte nicht innerhalb der verbleibenden Vorbereitungszeit nachholen kann oder
 
 2. sie oder er nicht hinreichend ausgebildet erscheint.
+
+Bei einer Unterbrechung eines Ausbildungsteilabschnitts der fachtheoretischen Ausbildung um mehr als drei Wochen schlägt die zuständige Bildungseinrichtung vor, ob die Beamtin oder der Beamte die unterbrochene Ausbildung fortsetzen oder an das Ausbildungsfinanzamt zurückkehren soll.
 
 (2) Die Verlängerung des Vorbereitungsdienstes kann darauf ausgerichtet werden, dass die Beamtin oder der Beamte zusammen mit den Beamtinnen und Beamten, die später eingestellt worden sind, die Ausbildung fortsetzen und die Laufbahnprüfung ablegen kann. Soweit Ausbildungsabschnitte ganz oder teilweise wiederholt werden, werden für die Ermittlung der Prüfungsergebnisse die neu abgegebenen Beurteilungen zugrunde gelegt.
 
@@ -391,6 +518,8 @@ Die Amtsleitung hat vor Beginn des mündlichen Teils der Laufbahnprüfung die Be
 1. eine Beamtin oder ein Beamter des höheren Dienstes als Vorsitzende oder Vorsitzender und
 
 2. mindestens zwei Beamtinnen oder Beamte des höheren oder gehobenen Dienstes als Beisitzerinnen oder Beisitzer.
+
+Dem Prüfungsausschuss können auch andere Beschäftigte des öffentlichen Dienstes angehören, wenn sie dieselben fachlichen Voraussetzungen wie die Steuerbeamtinnen und Steuerbeamten des gehobenen oder höheren Dienstes erfüllen.
 
 (3) Die Mitglieder des Prüfungsausschusses sind bei ihrer Prüfungstätigkeit unabhängig und nicht an Weisungen gebunden.
 
@@ -594,6 +723,8 @@ Die Beamtin oder der Beamte wird über das Ergebnis ihrer oder seiner schriftlic
 
 2. sie oder er nicht hinreichend ausgebildet erscheint.
 
+Bei einer Unterbrechung eines Teils der Fachstudien um mehr als drei Wochen schlägt die zuständige Bildungseinrichtung vor, ob die Beamtin oder der Beamte die unterbrochenen Fachstudien fortsetzen oder an das Ausbildungsfinanzamt zurückkehren soll.
+
 (2) Die Verlängerung des Vorbereitungsdienstes kann darauf ausgerichtet werden, dass die Beamtin oder der Beamte zusammen mit den Beamtinnen und Beamten, die später eingestellt worden sind, den Studiengang fortsetzen und die Laufbahnprüfung ablegen kann. Soweit Teile des Studiengangs ganz oder teilweise wiederholt werden, werden für die Ermittlung der Prüfungsergebnisse die neu abgegebenen Beurteilungen zugrunde gelegt.
 
 (3) Werden auf den Vorbereitungsdienst Zeiten eines förderlichen Studiums an einer Hochschule oder an einer Fachhochschule angerechnet, so sind einzelne Teile der Fachstudien oder Teilabschnitte der berufspraktischen Studienzeiten entsprechend zu kürzen. Die Anrechnung kann widerrufen werden, wenn das Studienziel gefährdet erscheint.
@@ -663,6 +794,8 @@ Während des Studiums ist der Anspruch auf Erholungsurlaub anteilig auf die Fach
 5. Bilanzsteuerrecht, Betriebliches Rechnungswesen und Außenprüfung sowie
 
 6. Privatrecht oder Privatrecht in Kombination mit Öffentlichem Recht.
+
+Die Bearbeitungszeit der Aufsichtsarbeiten während des Grundstudiums beträgt jeweils mindestens drei Zeitstunden. Nach der Zwischenprüfung kann die Bearbeitungszeit angemessen verkürzt werden, wenn die Aufgabe ganz oder teilweise als Leistungstest oder in anderer geeigneter Form gestellt wird.
 
 (2) Während des Hauptstudiums ist aus jedem Fach der Laufbahnprüfung mindestens eine Aufsichtsarbeit zu fertigen. Die Bearbeitungszeit beträgt jeweils fünf Zeitstunden.
 
@@ -770,6 +903,8 @@ Die Amtsleitung hat vor Beginn des mündlichen Teils der Laufbahnprüfung die Be
 
 2. mindestens zwei Beamtinnen oder Beamte des höheren oder gehobenen Dienstes als Beisitzerinnen oder Beisitzer.
 
+Anstelle der Beamtinnen und Beamten des höheren Dienstes können dem Prüfungsausschuss Professorinnen oder Professoren an Fachhochschulen der Verwaltung oder an gleichstehenden Bildungseinrichtungen der Verwaltung angehören. Dem Prüfungsausschuss können auch andere Beschäftigte des öffentlichen Dienstes angehören, wenn sie dieselben fachlichen Voraussetzungen wie die Steuerbeamtinnen und Steuerbeamten des gehobenen oder höheren Dienstes erfüllen.
+
 (3) Die Mitglieder des Prüfungsausschusses sind bei ihrer Prüfungstätigkeit unabhängig und nicht an Weisungen gebunden.
 
 (4) Der Prüfungsausschuss beschließt mit Stimmenmehrheit. Stimmenthaltung ist nicht zulässig. Bei Stimmengleichheit entscheidet die Stimme der oder des Vorsitzenden. Der Prüfungsausschuss kann Beschlüsse auch im schriftlichen oder elektronischen Umlaufverfahren fassen.
@@ -799,6 +934,8 @@ Die Amtsleitung hat vor Beginn des mündlichen Teils der Laufbahnprüfung die Be
 3. die Ursachen und die Dauer etwaiger Unterbrechungen der Bearbeitungszeit sowie
 
 4. festgestellte Unregelmäßigkeiten und sonstige Verstöße gegen die Prüfungsordnung.
+
+> (+++ § 62 Abs. 1 bis 5: Zur Anwendung vgl. § 55 Abs. 5 Satz 1 +++) (+++ § 62 Abs. 1 bis 5: Zur Anwendung vgl. § 56 Abs. 3 Satz 1 +++) (+++ § 62 Abs. 1 bis 3 und Abs. 5: Zur Anwendung vgl. § 57 Abs. 2 Satz 1 +++) (+++ § 62: Zur Anwendung vgl. § 79 +++)
 
 ## Unterabschnitt 2: Zwischenprüfung
 
@@ -1050,7 +1187,11 @@ Für die Einführungszeit beim Aufstieg vom mittleren Steuerverwaltungsdienst in
 
 1. ergänzende Studien von insgesamt drei Monaten Dauer an der Bundesfinanzakademie und
 
-2. eine berufspraktische Einweisung von neun Monaten Dauer a)beim Finanzamt undb)bei der Oberfinanzdirektion oder bei der Stelle, die die Aufgaben der Oberfinanzdirektion wahrnimmt. beim Finanzamt und bei der Oberfinanzdirektion oder bei der Stelle, die die Aufgaben der Oberfinanzdirektion wahrnimmt.
+2. eine berufspraktische Einweisung von neun Monaten Dauer
+
+a) beim Finanzamt und
+
+b) bei der Oberfinanzdirektion oder bei der Stelle, die die Aufgaben der Oberfinanzdirektion wahrnimmt.
 
 (2) Die ergänzenden Studien bestehen aus drei Studienabschnitten. Der erste Studienabschnitt soll spätestens nach Ablauf der ersten zwei Monate der Einführungszeit beginnen.
 
@@ -1072,13 +1213,23 @@ Für die Einführungszeit beim Aufstieg vom mittleren Steuerverwaltungsdienst in
 
 1. in die Aufgaben des höheren Dienstes beim Finanzamt eingearbeitet und
 
-2. vertraut gemacht mit den Aufgaben a)der Oberfinanzdirektion als Mittel- und Aufsichtsbehörde oderb)der Landesfinanzbehörde, die die Aufgaben der Oberfinanzdirektion als Mittel- und Aufsichtsbehörde wahrnimmt. der Oberfinanzdirektion als Mittel- und Aufsichtsbehörde oder der Landesfinanzbehörde, die die Aufgaben der Oberfinanzdirektion als Mittel- und Aufsichtsbehörde wahrnimmt.
+2. vertraut gemacht mit den Aufgaben
+
+a) der Oberfinanzdirektion als Mittel- und Aufsichtsbehörde oder
+
+b) der Landesfinanzbehörde, die die Aufgaben der Oberfinanzdirektion als Mittel- und Aufsichtsbehörde wahrnimmt.
 
 (2) Die Beamtin oder der Beamte wird eingewiesen
 
-1. fünf Monate beim Finanzamt, davon a)mindestens zwei Monate in die Aufgaben der Veranlagung undb)zwei Monate in die Aufgaben der Außenprüfung sowie mindestens zwei Monate in die Aufgaben der Veranlagung und zwei Monate in die Aufgaben der Außenprüfung sowie
+1. fünf Monate beim Finanzamt, davon
+
+a) mindestens zwei Monate in die Aufgaben der Veranlagung und
+
+b) zwei Monate in die Aufgaben der Außenprüfung sowie
 
 2. einen Monat bei der Oberfinanzdirektion oder bei der Landesfinanzbehörde, die die Aufgaben der Oberfinanzdirektion wahrnimmt.
+
+Für weitere drei Monate ist der Beamtin oder dem Beamten ein geeignetes Sachgebiet zur selbständigen Leitung unter Aufsicht der Beamtin oder des Beamten, die oder der sie oder ihn während der berufspraktischen Einweisungszeit anleitet und betreut, zu übertragen.
 
 (3) Während der Einweisungszeit beim Finanzamt hat die Amtsleitung der Beamtin oder dem Beamten Einblick in die Leitung des Finanzamts zu geben.
 
@@ -1112,13 +1263,35 @@ Für die Einführungszeit beim Aufstieg vom mittleren Steuerverwaltungsdienst in
 
 Der Koordinierungsausschuss hat insbesondere die Aufgabe,
 
-1. Richtlinien aufzustellen für a)die Stoffgliederungspläne,b)die Lehrpläne,c)die ergänzenden und fortführenden Studien an der Bundesfinanzakademie,d)die Gestaltung der berufspraktischen Ausbildungs- und Studienzeiten sowiee)die berufspädagogische Fortbildung der Lehrenden, die Stoffgliederungspläne, die Lehrpläne, die ergänzenden und fortführenden Studien an der Bundesfinanzakademie, die Gestaltung der berufspraktischen Ausbildungs- und Studienzeiten sowie die berufspädagogische Fortbildung der Lehrenden,
+1. Richtlinien aufzustellen für
 
-2. Maßnahmen zu empfehlen, die a)die Einheitlichkeit der Ausbildung, der Einführung und der Fortbildung sowie des Prüfungsverfahrens und der Prüfungsanforderungen gewährleisten sowieb)der Entwicklung bundeseinheitlicher Fortbildungsmaßnahmen von grundsätzlicher Bedeutung dienen, die Einheitlichkeit der Ausbildung, der Einführung und der Fortbildung sowie des Prüfungsverfahrens und der Prüfungsanforderungen gewährleisten sowie der Entwicklung bundeseinheitlicher Fortbildungsmaßnahmen von grundsätzlicher Bedeutung dienen,
+a) die Stoffgliederungspläne,
 
-3. Erfahrungen auszutauschen über a)die Auswahl der Laufbahnbewerberinnen und Laufbahnbewerber und der Aufstiegsbewerberinnen und Aufstiegsbewerber undb)die Durchführung der Ausbildung, der Einführung, der Prüfungen und der Fortbildung sowie die Auswahl der Laufbahnbewerberinnen und Laufbahnbewerber und der Aufstiegsbewerberinnen und Aufstiegsbewerber und die Durchführung der Ausbildung, der Einführung, der Prüfungen und der Fortbildung sowie
+b) die Lehrpläne,
 
-4. Tagungen vorzubereiten a)für die Aus- und Fortbildungsreferentinnen und Aus- und Fortbildungsreferenten der Oberfinanzdirektionen oder der Landesfinanzbehörden, die die Aufgaben der Oberfinanzdirektion wahrnehmen, undb)für die Leiterinnen und Leiter der Bildungseinrichtungen oder der Fachbereiche an Fachhochschulen der Verwaltung, soweit diese Bildungseinrichtungen und Fachbereiche der Ausbildung der Steuerbeamtinnen und Steuerbeamten dienen, sowie für die Aus- und Fortbildungsreferentinnen und Aus- und Fortbildungsreferenten der Oberfinanzdirektionen oder der Landesfinanzbehörden, die die Aufgaben der Oberfinanzdirektion wahrnehmen, und für die Leiterinnen und Leiter der Bildungseinrichtungen oder der Fachbereiche an Fachhochschulen der Verwaltung, soweit diese Bildungseinrichtungen und Fachbereiche der Ausbildung der Steuerbeamtinnen und Steuerbeamten dienen, sowie
+c) die ergänzenden und fortführenden Studien an der Bundesfinanzakademie,
+
+d) die Gestaltung der berufspraktischen Ausbildungs- und Studienzeiten sowie
+
+e) die berufspädagogische Fortbildung der Lehrenden,
+
+2. Maßnahmen zu empfehlen, die
+
+a) die Einheitlichkeit der Ausbildung, der Einführung und der Fortbildung sowie des Prüfungsverfahrens und der Prüfungsanforderungen gewährleisten sowie
+
+b) der Entwicklung bundeseinheitlicher Fortbildungsmaßnahmen von grundsätzlicher Bedeutung dienen,
+
+3. Erfahrungen auszutauschen über
+
+a) die Auswahl der Laufbahnbewerberinnen und Laufbahnbewerber und der Aufstiegsbewerberinnen und Aufstiegsbewerber und
+
+b) die Durchführung der Ausbildung, der Einführung, der Prüfungen und der Fortbildung sowie
+
+4. Tagungen vorzubereiten
+
+a) für die Aus- und Fortbildungsreferentinnen und Aus- und Fortbildungsreferenten der Oberfinanzdirektionen oder der Landesfinanzbehörden, die die Aufgaben der Oberfinanzdirektion wahrnehmen, und
+
+b) für die Leiterinnen und Leiter der Bildungseinrichtungen oder der Fachbereiche an Fachhochschulen der Verwaltung, soweit diese Bildungseinrichtungen und Fachbereiche der Ausbildung der Steuerbeamtinnen und Steuerbeamten dienen, sowie
 
 5. Veranstaltungen zur berufspädagogischen Fortbildung der Lehrenden vorzubereiten.
 
@@ -1156,62 +1329,836 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt 
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage 1 — (zu § 9)
+### Anlage 1 — (zu § 9) Ausbildungsplan für die praktische Ausbildung
 
-### Anlage 2 — (zu § 29 Absatz 1)
+(Fundstelle: BGBl. I 2022, 1931)
 
-### Anlage 3 — (zu § 33 Absatz 1)
+| Finanzamt |  |  |
+| --- | --- | --- |
 
-### Anlage 4 — (zu § 33 Absatz 1)
+Ausbildungsplan für die praktische Ausbildung
 
-### Anlage 5 — (zu § 35 Absatz 2 Satz 1)
+| von |  |  |  |
+| --- | --- | --- | --- |
+|  | Dienst- oder Amtsbezeichnung |  | Vor- und Familienname |
 
-### Anlage 6 — (zu § 41 Absatz 4)
+| geboren am |  |  |  |
+| --- | --- | --- | --- |
+
+| Besondere Bemerkungen: |  |  |  |
+| --- | --- | --- | --- |
+
+| Gesehen: |  | Aufgestellt: |
+| --- | --- | --- |
+| Ort, Datum |  | Ort, Datum |
+| Amtsleitung des Finanzamtes |  | Ausbildungsleitung |
+
+| Ausbildungsabschnitt | Ausbildungsstelle | planmäßig vorgesehene Zeit |
+| --- | --- | --- |
+| (1) | (2) | (3) |
+
+| tatsächlich eingesetzt | Bemerkungen |
+| --- | --- |
+| von __________________________ | bis __________________________ |
+| (4) | (5) |
+
+| Gesehen: |  | Abgeschlossen: |
+| --- | --- | --- |
+| Ort, Datum |  | Ort, Datum |
+| Amtsleitung des Finanzamtes |  | Ausbildungsleitung |
+
+### Anlage 2 — (zu § 29 Absatz 1) Fächer und Mindestunterrichtsstunden in der fachtheoretischen Ausbildung für den mittleren Steuerverwaltungsdienst
+
+(Fundstelle: BGBl. I 2022, 1932)
+
+|  | Fächer | Mindest- unterrichtsstunden und anteilige Übungsstunden | Unterrichtsstunden insgesamt |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | 1. | Politische Bildung, Staatskunde, Geschichte der Steuerverwaltung | 40 |  |  |
+|  | 2. | Allgemeine Verwaltungskunde, Recht des öffentlichen Dienstes |  |  |  |
+|  | 3. | Allgemeines Abgabenrecht | 75 |  |  |
+|  | 4. | Allgemeine Rechtskunde |  |  |  |
+|  | 5. | Steuern vom Einkommen und Ertrag | 180 |  |  |
+|  | 6. | Umsatzsteuer | 45 |  |  |
+|  | 7. | Buchführung und Bilanzwesen | 75 |  |  |
+|  | 8. | Bewertungsrecht und Vermögensbesteuerung |  |  |  |
+|  | 9. | Steuererhebung (Kassen- und Rechnungswesen sowie Vollstreckungswesen) |  |  |  |
+|  | 10. | Wirtschafts- und Sozialkunde |  |  |  |
+|  | 11. | Sozialwissenschaftliche Grundlagen des Verwaltungshandelns (Kommunikation, Kooperation, bürgerorientiertes Verhalten) | 35 |  |  |
+|  | 12. | Organisation (insbesondere Arbeitsabläufe, Arbeitstechnik), ökonomisches Verwaltungshandeln und Datenverarbeitung sowie moderne Steuerungsinstrumente in der Steuerverwaltung | 60 |  |  |
+|  |  | Mindestunterrichtsstunden insgesamt |  | 510 |  |
+|  | Unterrichtsstunden in den Fächern, für die keine Mindestunterrichtsstunden vorgesehen sind, zusätzliche Übungsstunden, Aufsichtsarbeiten, Dispositionsstunden |  | 290 |  |  |
+|  |  |  | Gesamtstunden | 800 |  |
+
+### Anlage 3 — (zu § 33 Absatz 1) Teilbeurteilung der Leistungen im ersten Teilabschnitt der fachtheoretischen Ausbildung des mittleren Steuerverwaltungsdienstes
+
+(Fundstelle: BGBl. I 2022, 1933)
+
+| Bildungseinrichtung |  |  |
+| --- | --- | --- |
+
+Teilbeurteilung der Leistungen
+
+| von |  |  |  |
+| --- | --- | --- | --- |
+|  | Dienst- oder Amtsbezeichnung |  | Vor- und Familienname |
+| Finanzamt |  |  |  |
+
+im ersten Teilabschnitt der fachtheoretischen Ausbildung
+
+| Fach | Notenpunktzahl der Leistungen |
+| --- | --- |
+| Politische Bildung, Staatskunde |  |
+| Allgemeines Abgabenrecht |  |
+| Allgemeine Rechtskunde |  |
+| Steuern vom Einkommen und Ertrag |  |
+| Umsatzsteuer |  |
+| Buchführung und Bilanzwesen |  |
+| Bewertungsrecht und Vermögensbesteuerung |  |
+| Steuererhebung |  |
+| Organisation (insbesondere Arbeitsabläufe, Arbeitstechnik), ökonomisches Verwaltungshandeln und Datenverarbeitung sowie moderne Steuerungsinstrumente in der Steuerverwaltung |  |
+| Summe der Notenpunktzahlen |  |
+| Durchschnittsnotenpunktzahl (§ 12 Abs. 3 StBAPO) |  |
+| Note (§ 12 Abs. 3 StBAPO) |  |
+
+|  |  | Kenntnis genommen: |
+| --- | --- | --- |
+| Ort, Datum |  | Ort, Datum |
+| Leitung der Bildungseinrichtung |  | Vor- und Familienname der beurteilten Person |
+
+### Anlage 4 — (zu § 33 Absatz 1) Teilbeurteilung der Leistungen im zweiten Teilabschnitt der fachtheoretischen Ausbildung und abschließende Beurteilung der Leistungen in der fachtheoretischen Ausbildung des mittleren Steuerverwaltungsdienstes
+
+(Fundstelle: BGBl. I 2022, 1934 - 1935)
+
+| Bildungseinrichtung |  |  |
+| --- | --- | --- |
+
+I.
+
+Teilbeurteilung der Leistungen
+
+| von |  |  |  |
+| --- | --- | --- | --- |
+|  | Dienst- oder Amtsbezeichnung |  | Vor- und Familienname |
+| Finanzamt |  |  |  |
+
+im zweiten Teilabschnitt der fachtheoretischen Ausbildung
+
+| Fach | Notenpunktzahl der Leistungen |
+| --- | --- |
+| Politische Bildung, Staatskunde |  |
+| Allgemeines Abgabenrecht |  |
+| Allgemeine Rechtskunde |  |
+| Steuern vom Einkommen und Ertrag |  |
+| Umsatzsteuer |  |
+| Buchführung und Bilanzwesen |  |
+| Bewertungsrecht und Vermögensbesteuerung |  |
+| Steuererhebung |  |
+| Sozialwissenschaftliche Grundlagen des Verwaltungshandelns (Kommunikation, Kooperation, bürgerorientiertes Verhalten) |  |
+| Organisation (insbesondere Arbeitsabläufe, Arbeitstechnik), ökonomisches Verwaltungshandeln und Datenverarbeitung sowie moderne Steuerungsinstrumente in der Steuerverwaltung |  |
+| Summe der Notenpunktzahlen |  |
+| Durchschnittsnotenpunktzahl (§ 12 Abs. 3 StBAPO) |  |
+| Note (§ 12 Abs. 3 StBAPO) |  |
+
+II.
+
+Abschließende Beurteilung der Leistungen
+
+| von |  |  |  |
+| --- | --- | --- | --- |
+|  | Dienst- oder Amtsbezeichnung |  | Vor- und Familienname |
+| Finanzamt |  |  |  |
+
+in der fachtheoretischen Ausbildung
+
+|  | Durchschnittsnotenpunktzahl der fachtheoretischen Ausbildung im |  | Dauer des Abschnitts in Monaten |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | ersten Teilabschnitt |  | x | 3 | = |  |  |
+|  | zweiten Teilabschnitt |  | x | 5 | = |  |  |
+|  |  |  |  |  |  | : 8 |  |
+|  |  |  | Durchschnittsnotenpunktzahl (§ 12 Abs. 3 StBAPO) |  |  |  |  |
+|  |  |  | Note (§12 Abs. 3 StBAPO) |  |  |  |  |
+
+|  |  | Kenntnis genommen: |
+| --- | --- | --- |
+| Ort, Datum |  | Ort, Datum |
+| Leitung der Bildungseinrichtung |  | Vor- und Familienname der beurteilten Person |
+
+### Anlage 5 — (zu § 35 Absatz 2 Satz 1) Beurteilung in der berufspraktischen Ausbildung des mittleren Steuerverwaltungsdienstes
+
+(Fundstelle: BGBl. I 2022, 1936)
+
+| Finanzamt |  |  |
+| --- | --- | --- |
+
+Beurteilung
+
+| von |  |  |  |
+| --- | --- | --- | --- |
+|  | Dienst- oder Amtsbezeichnung |  | Vor- und Familienname |
+
+in der berufspraktischen Ausbildung
+
+| 1. | Leistungen in der praktischen Ausbildung (insbesondere Brauchbarkeit der Arbeitsergebnisse, Arbeitssorgfalt, Arbeitstempo): |  |  |  |
+| --- | --- | --- | --- | --- |
+| 2. | Befähigung (insbesondere Fachkenntnisse, mündliche und schriftliche Ausdrucksfähigkeit): |  |  |  |
+| 3. | Eignung (insbesondere Initiative, Arbeitsbereitschaft): |  |  |  |
+| 4. | Leistungen in den Ausbildungsarbeitsgemeinschaften (insbesondere Mitarbeit und Fähigkeit, die theoretischen Fachkenntnisse praktisch umzusetzen): |  |  |  |
+| 5. | Ergänzende Bemerkungen (u. a. Eigenschaften, Interessen, besondere Kenntnisse, Fähigkeiten): |  |  |  |
+| 6. | Gesamturteil: |  |  |  |
+|  |  | Notenpunktzahl |  | Note |
+
+| Ort, Datum |  | Ort, Datum |
+| --- | --- | --- |
+| Amtsleitung des Finanzamtes |  | Ausbildungsleitung |
+
+| Kenntnis genommen: |  |  |
+| --- | --- | --- |
+| Ort, Datum |  |  |
+| Vor- und Familienname der beurteilten Person |  |  |
+
+### Anlage 6 — (zu § 41 Absatz 4) Mitteilung über die Nichtzulassung zum mündlichen Teil der Laufbahnprüfung für den mittleren Steuerverwaltungsdienst
+
+(Fundstelle: BGBl. I 2022, 1937 - 1938)
+
+| Der Prüfungsausschuss |  |  |  |
+| --- | --- | --- | --- |
+| bei |  |  |  |
+| Herrn/Frau |  |  |  |
+| Dienst- oder Amtsbezeichnung, Vor- und Familienname |  |  |  |
+| über die Amtsleitung des Finanzamtes |  |  |  |
+
+Laufbahnprüfung für den mittleren Steuerverwaltungsdienst
 
 Ihre Prüfungsarbeiten im schriftlichen Teil der Laufbahnprüfung sind wie folgt bewertet worden:
 
+|  | Prüfungsfach | Notenpunktzahl |  |
+| --- | --- | --- | --- |
+|  | Allgemeines Abgabenrecht |  |  |
+|  | Steuern vom Einkommen und Ertrag |  |  |
+|  | Umsatzsteuer |  |  |
+|  | Buchführung und Bilanzwesen |  |  |
+|  | Steuererhebung oder Staats- und Verwaltungskunde oder eine Kombination aus diesen beiden Fächern |  |  |
+|  | Datenverarbeitung in der Steuerverwaltung ist i. V. m. geprüft worden. |  |  |
+|  | Summe der Notenpunktzahlen |  |  |
+|  | Durchschnittsnotenpunktzahl (§ 12 Abs. 3 StBAPO) |  |  |
+|  | Note (§ 12 Abs. 3 StBAPO) |  |  |
+
+Textvorschlag A (nicht genug Prüfungsarbeiten mit der Notenpunktzahl von mindestens 5): Sie sind nicht zum mündlichen Teil der Laufbahnprüfung zugelassen und haben die Laufbahnprüfung somit nicht bestanden (§ 41 Absatz 4 StBAPO). Begründung: Sie haben in nur ______ schriftlichen Prüfungsarbeiten die Notenpunktzahl 5 oder mehr erreicht und nicht wie gefordert in mindestens drei schriftlichen Prüfungsarbeiten (§ 41 Absatz 1 Nummer 1 StBAPO). Nach § 3 Absatz 2 Satz 5 des Steuerbeamten-Ausbildungsgesetzes können Sie die Laufbahnprüfung für den mittleren Steuerverwaltungsdienst einmal wiederholen/dürfen Sie die Laufbahnprüfung für den mittleren Steuerverwaltungsdienst nicht mehr wiederholen.
+
+Textvorschlag B (zu geringe Durchschnittsnotenpunktzahl im schriftlichen Teil der Laufbahnprüfung): Sie sind nicht zum mündlichen Teil der Laufbahnprüfung zugelassen und haben die Laufbahnprüfung somit nicht bestanden (§ 41 Absatz 4 StBAPO). Begründung: Sie haben im schriftlichen Teil der Laufbahnprüfung eine Durchschnittsnotenpunktzahl von nur ______ erreicht und nicht wie gefordert von mindestens 5 (§ 41 Absatz 1 Nummer 2 StBAPO). Nach § 3 Absatz 2 Satz 5 des Steuerbeamten-Ausbildungsgesetzes können Sie die Laufbahnprüfung für den mittleren Steuerverwaltungsdienst einmal wiederholen/dürfen Sie die Laufbahnprüfung für den mittleren Steuerverwaltungsdienst nicht mehr wiederholen.
+
+Textvorschlag C (zu geringe Zulassungsnotenpunktzahl): Sie sind nicht zum mündlichen Teil der Laufbahnprüfung zugelassen und haben die Laufbahnprüfung somit nicht bestanden (§ 41 Absatz 4 StBAPO). Begründung: Ihre Leistungen in der fachtheoretischen Ausbildung sind mit der Durchschnittsnotenpunktzahl ______ und der Note ______ beurteilt worden. Die Amtsleitung Ihres Ausbildungsfinanzamtes hat Ihre Leistungen in der berufspraktischen Ausbildung mit der Notenpunktzahl ______ und der Note ______ beurteilt. Mit den Bewertungen Ihrer Prüfungsarbeiten im schriftlichen Teil der Laufbahnprüfung ergibt sich eine Zulassungsnotenpunktzahl von ______ (§ 41 Absatz 2 StBAPO). Die von Ihnen erreichte Zulassungsnotenpunktzahl liegt unter der geforderten Zulassungsnotenpunktzahl von mindestens 160 (§ 41 Absatz 1 Nummer 3 StBAPO). Nach § 3 Absatz 2 Satz 5 des Steuerbeamten-Ausbildungsgesetzes können Sie die Laufbahnprüfung für den mittleren Steuerverwaltungsdienst einmal wiederholen/dürfen Sie die Laufbahnprüfung für den mittleren Steuerverwaltungsdienst nicht mehr wiederholen.
+
+|  | Ort, Datum |  |
+| --- | --- | --- |
+|  | Die/Der Vorsitzende des Prüfungsausschusses |  |
+|  | Unterschrift |  |
+
+[Hinweis: An dieser Stelle ist eine den landesrechtlichen Bestimmungen entsprechende Rechtsbehelfsbelehrung anzufügen.]
+
 > Textvorschlag A Satz 4, Textvorschlag B Satz 3 und Textvorschlag C Satz 6 Kursivdruck: Die amtliche Langüberschrift lautet ab 11.3.2020 Steuerbeamtenausbildungsgesetz (2021 I 2442)
 
-### Anlage 7 — (zu § 42 Absatz 6 und § 43 Absatz 1)
+### Anlage 7 — (zu § 42 Absatz 6 und § 43 Absatz 1) Beurteilungsblatt für die Laufbahnprüfung für den mittleren Steuerverwaltungsdienst
 
-### Anlage 8 — (zu § 44 Absatz 2, § 66 Absatz 2 und § 74 Absatz 2)
+(Fundstelle: BGBl. I 2022, 1939 - 1940)
+
+| Vor- und Familienname |  | geboren am |
+| --- | --- | --- |
+| Dienst- oder Amtsbezeichnung |  | Finanzamt |
+
+|  |  | Notenpunktzahl | Durchschnitts- notenpunktzahl | Durchschnitts- notenpunktzahl x Multiplikator |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | I. | Beurteilung in der berufspraktischen Ausbildung (§ 35 StBAPO, Anlage 5) |  |  |  |  |  |
+|  | II. | Beurteilung in der fachtheoretischen Ausbildung (§ 33 Abs. 1 StBAPO, Anlage 4) |  |  |  |  |  |
+|  | III. | Ergebnis der schriftlichen Laufbahnprüfung (§ 40 StBAPO) |  |  |  |  |  |
+|  |  | Prüfungsfach |  |  |  |  |  |
+|  |  | Allgemeines Abgabenrecht |  |  |  |  |  |
+|  |  | Steuern vom Einkommen und Ertrag |  |  |  |  |  |
+|  |  | Umsatzsteuer |  |  |  |  |  |
+|  |  | Buchführung und Bilanzwesen |  |  |  |  |  |
+|  |  | Steuererhebung oder Staats- und Verwaltungskunde oder eine Kombination aus beiden Fächern |  |  |  |  |  |
+|  |  | Summe der Notenpunktzahlen |  |  |  |  |  |
+|  |  | Durchschnittsnotenpunktzahl (§ 12 Abs. 3 StBAPO) |  |  |  |  |  |
+|  |  | Datenverarbeitung in der Steuerverwaltung ist i. V. m. geprüft worden. |  |  |  |  |  |
+|  | IV. | Zulassungsnotenpunktzahl für die mündliche Laufbahnprüfung (§ 41 Abs. 2 StBAPO) |  |  |  |  |  |
+|  |  | Notenpunktzahl der Beurteilung in der beruflichen Ausbildung (I.) | x 6 |  |  |  |  |
+|  |  | Durchschnittsnotenpunktzahl der Beurteilung in der fachtheoretischen Ausbildung (II.) | x 6 |  |  |  |  |
+|  |  | Durchschnittsnotenpunktzahl in der schriftlichen Laufbahnprüfung (III.) | x 20 |  |  |  |  |
+|  |  | Summe = Zulassungsnotenpunktzahl |  |  |  |  |  |
+
+|  |  | Notenpunktzahl | Durchschnitts- notenpunktzahl | Durchschnitts- notenpunktzahl x Multiplikator |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | V. | Ergebnis der mündlichen Laufbahnprüfung (§ 42 Abs. 1 und 6 StBAPO) |  |  |  |  |  |
+|  |  | Prüfungsfach |  |  |  |  |  |
+|  |  | Summe der Notenpunktzahlen |  |  |  |  |  |
+|  |  | Durchschnittsnotenpunktzahl |  |  |  |  |  |
+|  | VI. | Ergebnis der Laufbahnprüfung (§ 43 Abs. 3 StBAPO) |  |  |  |  |  |
+|  |  | Notenpunktzahl der Beurteilung in der berufspraktischen Ausbildung (I.) | x 6 |  |  |  |  |
+|  |  | Durchschnittsnotenpunktzahl der Beurteilung in der fachtheoretischen Ausbildung (II.) | x 6 |  |  |  |  |
+|  |  | Durchschnittsnotenpunktzahl in der schriftlichen Laufbahnprüfung (III.) | x 20 |  |  |  |  |
+|  |  | Durchschnittsnotenpunktzahl in der mündlichen Laufbahnprüfung (V.) | x 8 |  |  |  |  |
+|  |  | Summe = Endnotenpunktzahl |  |  |  |  |  |
+|  | Prüfungsgesamtnote (§ 12 Abs. 4 StBAPO, § 43 Abs. 4 StBAPO) |  |  |  |  |  |  |
+
+|  | Ort, Datum |  |
+| --- | --- | --- |
+|  | Die/Der Vorsitzende des Prüfungsausschusses |  |
+|  | Unterschrift |  |
+
+### Anlage 8 — (zu § 44 Absatz 2, § 66 Absatz 2 und § 74 Absatz 2) Prüfungszeugnis für die Laufbahnprüfung des mittleren Steuerverwaltungsdienstes sowie für die Zwischenprüfung und Laufbahnprüfung des gehobenen Steuerverwaltungsdienstes
+
+(Fundstelle: BGBl. I 2022, 1941)
+
+| Der Prüfungsausschuss |  |  |  |
+| --- | --- | --- | --- |
+| bei |  |  |  |
+
+Prüfungszeugnis
+
+Herr/Frau
+
+Dienst- oder Amtsbezeichnung, Vor- und Familienname
 
 geboren am ____________________ hat die Laufbahnprüfung/Zwischenprüfung für den ____________________ Steuerverwaltungsdienst am ____________________ mit der Endnotenpunktzahl ______ und der Prüfungsgesamtnote ______ bestanden.
 
-### Anlage 9 — (zu § 44 Absatz 3)
+|  | Ort, Datum |  |
+| --- | --- | --- |
+|  | Die/Der Vorsitzende des Prüfungsausschusses |  |
+|  | Unterschrift |  |
+
+### Anlage 9 — (zu § 44 Absatz 3) Mitteilung über das Nichtbestehen der Laufbahnprüfung für den mittleren Steuerverwaltungsdienst
+
+(Fundstelle: BGBl. I 2022, 1942)
+
+| Der Prüfungsausschuss |  |  |  |
+| --- | --- | --- | --- |
+| bei |  |  |  |
+| Herrn/Frau |  |  |  |
+| Dienst- oder Amtsbezeichnung, Vor- und Familienname |  |  |  |
+| über die Amtsleitung des Finanzamtes |  |  |  |
+
+Laufbahnprüfung für den mittleren Steuerverwaltungsdienst
+
+Im mündlichen Teil der Laufbahnprüfung haben Sie eine Durchschnittsnotenpunktzahl von nur ________ erreicht und nicht wie gefordert von mindestens 5 (§ 42 Absatz 7 StBAPO). Sie haben den mündlichen Teil der Laufbahnprüfung und somit insgesamt die Laufbahnprüfung für den mittleren Steuerverwaltungsdienst nicht bestanden (§ 43 Absatz 3 StBAPO). Dies ist Ihnen bereits im Anschluss an die Beratung des Prüfungsausschusses, der Ihre Leistungen im mündlichen Teil der Laufbahnprüfung bewertet hat, bekannt gegeben worden.
+
+Nach § 3 Absatz 2 Satz 5 des Steuerbeamten-Ausbildungsgesetzes können Sie die Laufbahnprüfung für den mittleren Steuerverwaltungsdienst einmal wiederholen/dürfen Sie die Laufbahnprüfung für den mittleren Steuerverwaltungsdienst nicht mehr wiederholen.
+
+|  | Ort, Datum |  |
+| --- | --- | --- |
+|  | Die/Der Vorsitzende des Prüfungsausschusses |  |
+|  | Unterschrift |  |
+
+[Hinweis: An dieser Stelle ist eine den landesrechtlichen Bestimmungen entsprechende Rechtsbehelfsbelehrung anzufügen.]
 
 > Satz 4 Kursivdruck: Die amtliche Langüberschrift lautet ab 11.3.2020 Steuerbeamtenausbildungsgesetz (2021 I 2442)
 
-### Anlage 10 — (zu § 45)
+### Anlage 10 — (zu § 45) Niederschrift über die Laufbahnprüfung für den mittleren Steuerverwaltungsdienst
 
-Der Ermittlung der Endnotenpunktzahl und der Prüfungsgesamtnoten liegen die Beurteilungen aus den beigefügten Beurteilungsblättern (Anlage 7) zugrunde.
+(Fundstelle: BGBl. I 2022, 1943 - 1944)
 
-### Anlage 11 — (zu § 51 Absatz 1)
+| Der Prüfungsausschuss |  |  |  |
+| --- | --- | --- | --- |
+| bei |  |  |  |
 
-### Anlage 12 — (zu § 58 Absatz 1)
+Niederschrift über die Laufbahnprüfung für den mittleren Steuerverwaltungsdienst
 
-### Anlage 13 — (zu § 58 Absatz 1 und Absatz 2)
+Dem Prüfungsausschuss haben angehört (Dienst- oder Amtsbezeichnung, Vor- und Familienname):
 
-### Anlage 14 — (zu § 58 Absatz 1 und Absatz 3)
+| 1. |  | als Vorsitzende(r) |
+| --- | --- | --- |
+| 2. |  | als Beisitzer(in) |
+| 3. |  | als Beisitzer(in) |
+| 4. |  | als Beisitzer(in) |
+| 5. |  | als Beisitzer(in) |
+| 6. |  | als Beisitzer(in) |
+| 7. |  | als Beisitzer(in) |
+| Die folgenden Beamtinnen und Beamten sind in der heutigen Sitzung des Prüfungsausschusses nach den geltenden Bestimmungen der Ausbildungs- und Prüfungsordnung im mündlichen Teil der Laufbahnprüfung geprüft worden. |  |  |
 
-### Anlage 15 — (zu § 60)
-
-### Anlage 16 — (zu § 66 Absatz 1)
-
-> Textvorschlag B Satz 3, Textvorschlag C Satz 3 und Textvorschlag D Satz 5 Kursivdruck: Die amtliche Langüberschrift lautet ab 11.3.2020 Steuerbeamtenausbildungsgesetz (2021 I 2442)
-
-### Anlage 17 — (zu § 71 Absatz 4)
-
-> Textvorschlag A Satz 3, Textvorschlag B Satz 3 und Textvorschlag C Satz 6 Kursivdruck: Die amtliche Langüberschrift lautet ab 11.3.2020 Steuerbeamtenausbildungsgesetz (2021 I 2442)
-
-### Anlage 18 — (zu § 71 Absatz 3 und § 73 Absatz 1)
-
-### Anlage 19 — (zu § 74 Absatz 3)
-
-> Satz 4 Kursivdruck: Die amtliche Langüberschrift lautet ab 11.3.2020 Steuerbeamtenausbildungsgesetz (2021 I 2442)
-
-### Anlage 20 — (zu § 75)
+Ergebnis der Laufbahnprüfung insgesamt:
 
 Der Prüfungsausschuss hat festgesetzt:
 
+|  | Beamtin oder Beamter (Dienst- oder Amtsbezeichnung, Vor- und Familienname |  | Endnoten- punktzahl |  | Prüfungs- gesamtnote |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1. |  |  |  |  |  |  |
+| 2. |  |  |  |  |  |  |
+| 3. |  |  |  |  |  |  |
+| 4. |  |  |  |  |  |  |
+| 5. |  |  |  |  |  |  |
+| 6. |  |  |  |  |  |  |
+
+Der Ermittlung der Endnotenpunktzahl und der Prüfungsgesamtnoten liegen die Beurteilungen aus den beigefügten Beurteilungsblättern (Anlage 7) zugrunde.
+
+Feststellungen und Entscheidungen des Prüfungsausschusses:
+
+Feststellung der Beschlussfähigkeit des Prüfungsausschusses (§ 37 Absatz 2 StBAPO)
+
+Nichtteilnahme an der Laufbahnprüfung oder an einzelnen Teilen der Laufbahnprüfung – Anrechnung abgelieferter Prüfungsarbeiten aus dem schriftlichen Teil der Laufbahnprüfung (§ 22 Absatz 2 StBAPO)
+
+Ausschluss von der Laufbahnprüfung bei einem Ordnungsverstoß (§ 23 StBAPO)
+
+Die Endnotenpunktzahl, deren Ermittlung sowie die Prüfungsgesamtnote sind den genannten Beamtinnen und Beamten jeweils bekannt gegeben worden (§ 44 Absatz 1 StBAPO).
+
+|  | Ort, Datum |  |
+| --- | --- | --- |
+|  | Der Prüfungsausschuss |  |
+|  | Vorsitzende(r) |  |
+
+| Beisitzer(in) |  | Beisitzer(in) |  | Beisitzer(in) |
+| --- | --- | --- | --- | --- |
+| Beisitzer(in) |  | Beisitzer(in) |  | Beisitzer(in) |
+
+### Anlage 11 — (zu § 51 Absatz 1) Studienfächer, Unterrichtsstunden, Mindestunterrichtsstunden für den gehobenen Steuerverwaltungsdienst
+
+(Fundstelle: BGBl. I 2022, 1945 - 1946)
+
+|  | Studienfächer: Pflichtfächer | Mindestunterrichtsstunden im Grundstudium | Mindestunterrichtsstunden im Hauptstudium | Unterrichtsstunden (zu 1. bis 11. Mindestunterrichtsstunden) |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| bis zur Zwischenprüfung | bis zum Ende des Grundstudiums |  |  |  |  |  |
+| 1. | Steuerrecht |  |  |  |  |  |
+| 1.1 | Allgemeines Steuerrecht |  |  |  |  |  |
+| 1.1.1 | Abgabenrecht (Abgabenordnung, Vollstreckungsrecht, Steuerstrafrecht, Finanzgerichtsordnung) | 40 | 118 | 41 | 159 |  |
+| 1.1.2 | Bewertungsrecht und Vermögensbesteuerung | 20 | 62 | – | 62 |  |
+| 1.2 | Besonderes Steuerrecht |  |  |  |  |  |
+| 1.2.1 | Steuern vom Einkommen und Ertrag | 70 | 147 | 45 | 192 |  |
+| 1.2.2 | Umsatzsteuer | 35 | 96 | 36 | 132 |  |
+| 1.2.3 | Bilanzsteuerrecht, Betriebliches Rechnungswesen, Außenprüfung | 39 | 104 | 38 | 142 |  |
+| 1.2.4 | Internationales Steuerrecht | – | – | 25 | 25 |  |
+| 1.3 | Besteuerung der Gesellschaften *Enthält 36 Stunden Körperschaftssteuer, die alternativ unter 1.2.1 Steuer vom Einkommen und Ertrag unterrichtet und geprüft werden können. | – | 81* | 49 | 130 |  |
+| 2. | Privatrecht (Bürgerliches Recht, Insolvenzrecht) | 35 | 92 | – | 92 |  |
+| 3. | Öffentliches Recht (Staatsrecht, Europarecht, Öffentliches Dienstrecht) | 26 | 60 | – | 60 |  |
+| 4. | Wirtschaftswissenschaften (Finanzwissenschaft, Betriebswirtschaftslehre in Wirtschaft und Verwaltung, Ökonomisches Verwaltungshandeln) | – | 48 | – | 48 |  |
+| 5. | Informations- und Wissensmanagement (Risikomanagementsysteme) | – | 23 | – | 23 |  |
+| 6. | Arbeits- und Selbstorganisation sowie Verwaltungsmanagement |  | 55 |  |  |  |
+| 7. | Sozialwissenschaftliche Grundlagen des Verwaltungshandelns | 95 |  |  |  |  |
+| 8. | Methoden der Rechtsanwendung | – | 20 | – | 20 |  |
+|  | Zwischensumme Pflichtfächer |  |  |  |  | 1 235 |
+
+|  | Studienfächer: Wahlpflichtveranstaltungen (9.) Schwerpunktthema (10.) Fallstudien (11.) sowie Übungsstunden für die Studienfächer 1. bis 5. Aufsichtsarbeiten einschließlich der Abschlussklausuren Dispositionsstunden | Mindestunterrichtsstunden im Grundstudium | Mindestunterrichtsstunden im Hauptstudium | Unterrichtsstunden (zu 1. bis 11. Mindestunterrichtsstunden) |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| bis zur Zwischenprüfung | bis zum Ende des Grundstudiums |  |  |  |  |  |
+| 9. | Wahlpflichtveranstaltungen: |  |  |  |  |  |
+| 9.1 | zu ausgewählten Themen der Studienfächer 1. bis 4. und zu Fremdsprachen | 60 |  |  |  |  |
+| 9.2 | zu ausgewählten Themen der Studienfächer 6. bis 7., insbesondere zu den Themen Wissensmanagement und Umgang mit Innovationen | 60 |  |  |  |  |
+|  | Zwischensumme Wahlpflichtveranstaltungen |  |  |  |  | 120 |
+| 10. | Schwerpunktthema |  |  | 30 | 30 | 30 |
+| 11. | Fallstudien |  | 35 |  |  |  |
+|  | Übungsstunden für die Studienfächer 1. bis 5. im Grund- und Hauptstudium |  | 440 |  |  |  |
+| Aufsichtsarbeiten im Grund- und Hauptstudium (einschließlich der Abschlussklausuren) | 97 |  |  |  |  |  |
+| Dispositionsstunden im Grund- und im Hauptstudium | 243 |  |  |  |  |  |
+|  | 2 200 |  |  |  |  |  |
+
+### Anlage 12 — (zu § 58 Absatz 1) Teilbeurteilung der Leistungen im Grundstudium bis zur Zwischenprüfung für den gehobenen Steuerverwaltungsdienst
+
+(Fundstelle: BGBl. I 2022, 1947)
+
+| Bildungseinrichtung |  |  |
+| --- | --- | --- |
+
+Teilbeurteilung der Leistungen
+
+| von |  |  |  |
+| --- | --- | --- | --- |
+|  | Dienst- oder Amtsbezeichnung |  | Vor- und Familienname |
+| Finanzamt |  |  |  |
+
+im Grundstudium bis zur Zwischenprüfung
+
+| Fach | Notenpunktzahl der Leistungen |
+| --- | --- |
+| Abgabenordnung (ohne Vollstreckungs- und Steuerstrafrecht) |  |
+| Bewertungsrecht und Vermögensbesteuerung |  |
+| Steuern vom Einkommen und Ertrag |  |
+| Umsatzsteuer |  |
+| Bilanzsteuerrecht, Betriebliches Rechnungswesen |  |
+| Privatrecht |  |
+| Öffentliches Recht |  |
+| Summe der Notenpunktzahlen |  |
+| Durchschnittsnotenpunktzahl (§ 12 Abs. 3 StBAPO) |  |
+| Note (§ 12 Abs. 3 StBAPO) |  |
+
+|  |  | Kenntnis genommen: |
+| --- | --- | --- |
+| Ort, Datum |  | Ort, Datum |
+| Leitung der Bildungseinrichtung/des Fachbereichs |  | Vor- und Familienname der beurteilten Person |
+
+### Anlage 13 — (zu § 58 Absatz 1 und Absatz 2) Beurteilung der Leistungen im Grundstudium für den gehobenen Steuerverwaltungsdienst
+
+(Fundstelle: BGBl. I 2022, 1948 - 1949)
+
+| Bildungseinrichtung |  |  |
+| --- | --- | --- |
+
+Beurteilung der Leistungen
+
+| von |  |  |  |
+| --- | --- | --- | --- |
+|  | Dienst- oder Amtsbezeichnung |  | Vor- und Familienname |
+| Finanzamt |  |  |  |
+
+im Grundstudium
+
+|  | Fach*¹ | Notenpunktzahl |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | I. | Durchschnittsnotenpunktzahl der Leistungen bis zur Zwischenprüfung (Anlage 12) |  |  | (1) |  |  |  |
+|  | II. | Studienleistungen im Grundstudium nach der Zwischenprüfung bis zu den Abschlussklausuren |  |  |  |  |  |  |
+|  |  | Abgabenrecht |  |  |  |  |  |  |
+|  |  | Bewertungsrecht und Vermögensbesteuerung |  |  |  |  |  |  |
+|  |  | Steuern vom Einkommen und Ertrag |  |  |  |  |  |  |
+|  |  | Umsatzsteuer |  |  |  |  |  |  |
+|  |  | Bilanzsteuerrecht, Betriebliches Rechnungswesen und Außenprüfung |  |  |  |  |  |  |
+|  |  | Besteuerung der Gesellschaften |  |  |  |  |  |  |
+|  |  | Privatrecht |  |  |  |  |  |  |
+|  |  | Öffentliches Recht |  |  |  |  |  |  |
+|  |  | Wirtschaftswissenschaften |  |  |  |  |  |  |
+|  |  | Informations- und Wissensmanagement |  |  |  |  |  |  |
+|  |  | Arbeits- und Selbstorganisation sowie Verwaltungsmanagement*² |  |  |  |  |  |  |
+|  |  | Sozialwissenschaftliche Grundlagen des Verwaltungshandelns*² |  |  |  |  |  |  |
+|  |  | Summe der Notenpunktzahlen |  |  |  |  |  |  |
+|  |  | Durchschnittsnotenpunktzahl (§ 12 Abs. 3 StBAPO) |  |  | (2) |  |  |  |
+|  |  | Summe der Durchschnittsnotenpunktzahlen 2 x 4 |  |  |  |  | (A) |  |
+|  |  |  |  |  | (1 + 2) x 4 2 |  |  |  |
+
+|  | Fach*¹ | Notenpunktzahl |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | III. | Abschlussklausuren |  |  |  |  |  |  |
+|  |  | Abgabenrecht |  |  |  |  |  |  |
+|  |  | Umsatzsteuer |  |  |  |  |  |  |
+|  |  | Steuern von Einkommen und Ertrag |  |  |  |  |  |  |
+|  |  | Bilanzsteuerrecht, Betriebliches Rechnungswesen und Außenprüfung |  |  |  |  |  |  |
+|  |  | Privatrecht oder Privatrecht in Kombination mit Öffentlichem Recht*³ |  |  |  |  |  |  |
+|  |  | Summe der Notenpunktzahlen |  |  |  |  |  |  |
+|  |  | Durchschnittsnotenpunktzahl (§ 12 Abs. 3 StBAPO) |  |  | (3) |  |  |  |
+|  |  | Durchschnittsnotenpunktzahl x 3 |  |  |  |  | (B) |  |
+|  |  |  |  |  | (3) x 3 |  |  |  |
+|  | Summe |  |  |  |  |  |  |  |
+|  |  |  |  | A + B |  |  |  |  |
+|  | Summe : 7 |  |  |  |  |  |  |  |
+|  |  |  |  | (A + B ) : 7 |  |  |  |  |
+|  | Studiennote Grundstudium (analog § 12 Abs. 3 StBAPO) |  |  |  |  |  |  |  |
+
+Hinweise:
+
+| *¹: | Sofern Teilgebiete der nachstehenden Fächer zu einem Fach zusammengefasst werden, kann dieses Fach beurteilt werden. |
+| --- | --- |
+| *²: | Die Leistungen in den Fächern „Arbeits- und Selbstorganisation sowie Verwaltungsmanagement“ und „Sozialwissenschaftliche Grundlagen des Verwaltungshandelns“ werden zusammen bewertet (Summe der Einzelleistungen : 2). |
+| *³: | Sofern Teilgebiete der Fächer Privatrecht und Öffentliches Recht zu einem Fach zusammengefasst werden, kann dieses Fach beurteilt werden. |
+
+|  |  | Kenntnis genommen: |
+| --- | --- | --- |
+| Ort, Datum |  | Ort, Datum |
+| Leitung der Bildungseinrichtung/des Fachbereichs |  | Vor- und Familienname der beurteilten Person |
+
+### Anlage 14 — (zu § 58 Absatz 1 und Absatz 3) Beurteilung der Leistungen im Hauptstudium für den gehobenen Steuerverwaltungsdienst
+
+(Fundstelle: BGBl. I 2022, 1950 - 1951)
+
+| Bildungseinrichtung |  |  |
+| --- | --- | --- |
+
+Beurteilung der Leistungen
+
+| von |  |  |  |
+| --- | --- | --- | --- |
+|  | Dienst- oder Amtsbezeichnung |  | Vor- und Familienname |
+| Finanzamt |  |  |  |
+
+im Hauptstudium
+
+|  | Fach*¹ | Notenpunktzahl |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | I. | Studienleistungen im Hauptstudium |  |  |  |  |  |  |
+|  |  | Abgabenrecht |  |  |  |  |  |  |
+|  |  | Steuern vom Einkommen und Ertrag |  |  |  |  |  |  |
+|  |  | Umsatzsteuer |  |  |  |  |  |  |
+|  |  | Bilanzsteuerrecht, Betriebliches Rechnungswesen und Außenprüfung |  |  |  |  |  |  |
+|  |  | Besteuerung der Gesellschaften |  |  |  |  |  |  |
+|  |  | Arbeits- und Selbstorganisation sowie Verwaltungsmanagement*² |  |  |  |  |  |  |
+|  |  | Sozialwissenschaftliche Grundlagen des Verwaltungshandelns*² |  |  |  |  |  |  |
+|  |  | Summe der Notenpunktzahlen |  |  |  |  |  |  |
+|  |  | Durchschnittsnotenpunktzahl (§ 12 Abs. 3 StBAPO) |  |  | (1) |  |  |  |
+|  |  | Durchschnittsnotenpunktzahl x 5 |  |  |  |  | (A) |  |
+|  |  |  |  |  | (1) x 5 |  |  |  |
+|  | II. | Schriftliche Arbeit |  |  |  |  |  |  |
+|  |  | Leistung der schriftlichen Arbeit |  |  | (2) |  |  |  |
+|  |  | Notenpunktzahl x 2 |  |  |  |  | (B) |  |
+|  |  |  |  |  | (2) x 2 |  |  |  |
+
+|  | III. | Schwerpunktthema |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  | (3) |  |  |  |
+|  |  | Notenpunktzahl |  |  |  |  | (C) |  |
+|  |  |  |  |  | (3) |  |  |  |
+|  | Summe |  |  |  |  |  |  |  |
+|  |  |  |  | A + B + C |  |  |  |  |
+|  | Summe : 8 |  |  |  |  |  |  |  |
+|  |  |  |  | (A + B + C) : 8 |  |  |  |  |
+|  | Studiennote Hauptstudium (analog § 12 Absatz 3 StBAPO) |  |  |  |  |  |  |  |
+
+Hinweise:
+
+| *¹: | Sofern Teilgebiete der nachstehenden Fächer zu einem Fach zusammengefasst werden, kann dieses Fach beurteilt werden. |
+| --- | --- |
+| *²: | Die Leistungen in den Fächern „Arbeits- und Selbstorganisation sowie Verwaltungsmanagement“ und „Sozialwissenschaftliche Grundlagen des Verwaltungshandelns“ werden zusammen bewertet (Summe der Einzelleistungen : 2). |
+
+|  |  | Kenntnis genommen: |
+| --- | --- | --- |
+| Ort, Datum |  | Ort, Datum |
+| Leitung der Bildungseinrichtung/des Fachbereichs |  | Vor- und Familienname der beurteilten Person |
+
+### Anlage 15 — (zu § 60) Beurteilung in den berufspraktischen Studienzeiten für den gehobenen Steuerverwaltungsdienst
+
+(Fundstelle: BGBl. I 2022, 1952)
+
+| Finanzamt |  |  |
+| --- | --- | --- |
+
+Beurteilung
+
+| von |  |  |  |
+| --- | --- | --- | --- |
+|  | Dienst- oder Amtsbezeichnung |  | Vor- und Familienname |
+
+in den berufspraktischen Studienzeiten
+
+| 1. | Leistungen in der praktischen Ausbildung (insbesondere Brauchbarkeit der Arbeitsergebnisse, Arbeitssorgfalt, Arbeitstempo): |  |  |  |
+| --- | --- | --- | --- | --- |
+| 2. | Befähigung (insbesondere Fachkenntnisse, mündliche und schriftliche Ausdrucksfähigkeit): |  |  |  |
+| 3. | Eignung (insbesondere Initiative, Arbeitsbereitschaft): |  |  |  |
+| 4. | Leistungen in den Ausbildungsarbeitsgemeinschaften (insbesondere Mitarbeit und Fähigkeit, die theoretischen Fachkenntnisse praktisch umzusetzen): |  |  |  |
+| 5. | Ergänzende Bemerkungen (u. a. Eigenschaften, Interessen, besondere Kenntnisse, Fähigkeiten): |  |  |  |
+| 6. | Gesamturteil: |  |  |  |
+|  |  | Notenpunktzahl |  | Note |
+
+| Ort, Datum |  | Ort, Datum |
+| --- | --- | --- |
+| Amtsleitung des Finanzamtes |  | Ausbildungsleitung |
+
+| Kenntnis genommen: |  |  |
+| --- | --- | --- |
+| Ort, Datum |  |  |
+| Vor- und Familienname der beurteilten Person |  |  |
+
+### Anlage 16 — (zu § 66 Absatz 1) Mitteilung über das Ergebnis der Zwischenprüfung für den gehobenen Steuerverwaltungsdienst
+
+(Fundstelle: BGBl. I 2022, 1953 - 1954)
+
+| Der Prüfungsausschuss |  |  |  |
+| --- | --- | --- | --- |
+| bei |  |  |  |
+| Herrn/Frau |  |  |  |
+| Dienst- oder Amtsbezeichnung, Vor- und Familienname |  |  |  |
+
+| über die Amtsleitung des Finanzamtes |  |
+| --- | --- |
+
+|  | I. | Leistungen bis zur Zwischenprüfung |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | Durchschnittsnotenpunktzahl aus Anlage 12 |  |  | (1) |  |  |  |
+|  |  | Durchschnittsnotenpunktzahl x 10 |  |  |  |  | (A) |  |
+|  |  |  |  |  | (1) x 10 |  |  |  |
+|  | II. | Prüfungsfach | Notenpunktzahl |  |  |  |  |  |
+|  |  | Abgabenordnung (ohne Vollstreckungs- u. Steuerstrafrecht) |  |  |  |  |  |  |
+|  |  | Steuern vom Einkommen und Ertrag |  |  |  |  |  |  |
+|  |  | Umsatzsteuer |  |  |  |  |  |  |
+|  |  | Bilanzsteuerrecht, Betriebliches Rechnungswesen |  |  |  |  |  |  |
+|  |  | Öffentliches Recht oder Öffentliches Recht in Kombination mit Privatrecht |  |  |  |  |  |  |
+|  |  | Summe der Notenpunktzahlen |  |  |  |  |  |  |
+|  |  | Durchschnittsnotenpunktzahl (§ 12 Abs. 3 StBAPO) |  |  | (2) |  |  |  |
+|  |  | Durchschnittsnotenpunktzahl x 30 |  |  |  |  | (B) |  |
+|  |  |  |  |  | (2) x 30 |  |  |  |
+|  | Endnotenpunktzahl |  |  |  |  |  |  |  |
+|  |  |  |  | A + B |  |  |  |  |
+|  | Nur bei bestandener Zwischenprüfung (§ 65 Abs. 4 StBAPO): Prüfungsgesamtnote (§ 12 Abs. 4 StBAPO) |  |  |  |  |  |  |  |
+
+Textvorschlag A (Zwischenprüfung bestanden): Sie haben die Zwischenprüfung bestanden. Ihre Studienleistungen bis zur Zwischenprüfung sind mit der Durchschnittsnotenpunktzahl ______ und Ihre Prüfungsarbeiten mit der Durchschnittsnotenpunktzahl ______ bewertet worden. Daraus folgt eine Endnotenpunktzahl von ______ und die Prüfungsgesamtnote ______ (§ 65 Absatz 2 und 4 StBAPO).
+
+Textvorschlag B (Zwischenprüfung nicht bestanden, Grund: nicht genug Prüfungsarbeiten mit der Notenpunktzahl von mindestens 5): Sie haben die Zwischenprüfung nicht bestanden. Begründung: Sie haben nur in ______ Prüfungsarbeiten die Notenpunktzahl 5 oder mehr erreicht und nicht wie gefordert in mindestens drei Prüfungsarbeiten (§ 65 Absatz 3 Nummer 1 StBAPO). Nach § 4 Absatz 2 Satz 8 des Steuerbeamten-Ausbildungsgesetzes können Sie die Zwischenprüfung für den gehobenen Steuerverwaltungsdienst einmal wiederholen/dürfen Sie die Zwischenprüfung für den gehobenen Steuerverwaltungsdienst nicht mehr wiederholen.
+
+Textvorschlag C (Zwischenprüfung nicht bestanden, Grund: zu geringe Durchschnittsnotenpunktzahl in der schriftlichen Prüfung): Sie haben die Zwischenprüfung nicht bestanden. Begründung: Sie haben in der Zwischenprüfung nicht die geforderte Durchschnittsnotenpunktzahl von mindestens 5 erreicht (§ 65 Absatz 3 Nummer 2 StBAPO). Nach § 4 Absatz 2 Satz 8 des Steuerbeamten-Ausbildungsgesetzes können Sie die Zwischenprüfung für den gehobenen Steuerverwaltungsdienst einmal wiederholen/dürfen Sie die Zwischenprüfung für den gehobenen Steuerverwaltungsdienst nicht mehr wiederholen.
+
+Textvorschlag D (Zwischenprüfung nicht bestanden, Grund: zu geringe Endnotenpunktzahl): Sie haben die Zwischenprüfung nicht bestanden. Begründung: Ihre Studienleistungen bis zur Zwischenprüfung sind mit der Durchschnittsnotenpunktzahl ______ und Ihre Prüfungsarbeiten der Zwischenprüfung mit der Durchschnittsnotenpunktzahl ______ bewertet worden. Daraus folgt eine Endnotenpunktzahl nach § 65 Absatz 2 StBAPO von ______. Die von Ihnen erreichte Endnotenpunktzahl liegt unter der geforderten Endnotenpunktzahl von mindestens 200 (§ 65 Absatz 3 Nummer 3 StBAPO). Nach § 4 Absatz 2 Satz 8 des Steuerbeamten-Ausbildungsgesetzes können Sie die Zwischenprüfung für den gehobenen Steuerverwaltungsdienst einmal wiederholen/dürfen Sie die Zwischenprüfung für den gehobenen Steuerverwaltungsdienst nicht mehr wiederholen.
+
+|  | Ort, Datum |  |
+| --- | --- | --- |
+|  | Die/Der Vorsitzende des Prüfungsausschusses |  |
+|  | Unterschrift |  |
+
+[Hinweis: An dieser Stelle ist eine den landesrechtlichen Bestimmungen entsprechende Rechtsbehelfsbelehrung anzufügen.]
+
+> Textvorschlag B Satz 3, Textvorschlag C Satz 3 und Textvorschlag D Satz 5 Kursivdruck: Die amtliche Langüberschrift lautet ab 11.3.2020 Steuerbeamtenausbildungsgesetz (2021 I 2442)
+
+### Anlage 17 — (zu § 71 Absatz 4) Mitteilung über die Nichtzulassung zur mündlichen Laufbahnprüfung für den gehobenen Steuerverwaltungsdienst
+
+(Fundstelle: BGBl. I 2022, 1955 - 1956)
+
+| Der Prüfungsausschuss |  |  |  |
+| --- | --- | --- | --- |
+| bei |  |  |  |
+| Herrn/Frau |  |  |  |
+| Dienst- oder Amtsbezeichnung, Vor- und Familienname |  |  |  |
+| über die Amtsleitung des Finanzamtes |  |  |  |
+
+Laufbahnprüfung für den gehobenen Steuerverwaltungsdienst
+
+Ihre Prüfungsarbeiten im schriftlichen Teil der Laufbahnprüfung sind wie folgt bewertet worden:
+
+|  | Prüfungsfach | Notenpunktzahl |  |
+| --- | --- | --- | --- |
+|  | Abgabenrecht |  |  |
+|  | Steuern vom Einkommen und Ertrag |  |  |
+|  | Umsatzsteuer |  |  |
+|  | Bilanzsteuerrecht, Betriebliches Rechnungswesen und Außenprüfung |  |  |
+|  | Besteuerung der Gesellschaften |  |  |
+|  | Datenverarbeitung in der Steuerverwaltung ist i. V. m. geprüft worden. |  |  |
+|  | Summe der Notenpunktzahlen |  |  |
+|  | Durchschnittsnotenpunktzahl (§ 12 Abs. 3 StBAPO) |  |  |
+|  | Note (§ 12 Abs. 3 StBAPO) |  |  |
+
+Textvorschlag A (nicht genug Prüfungsarbeiten mit der Notenpunktzahl von mindestens 5): Sie sind nicht zum mündlichen Teil der Laufbahnprüfung zugelassen und haben die Laufbahnprüfung somit nicht bestanden (§ 71 Absatz 4 StBAPO). Begründung: Sie haben in nur ______ schriftlichen Prüfungsarbeiten die Notenpunktzahl 5 oder mehr erreicht und nicht wie gefordert in mindestens drei schriftlichen Prüfungsarbeiten (§ 71 Absatz 1 Nummer 1 StBAPO). Nach § 4 Absatz 2 Satz 8 des Steuerbeamten-Ausbildungsgesetzes können Sie die Laufbahnprüfung für den gehobenen Steuerverwaltungsdienst einmal wiederholen/dürfen Sie die Laufbahnprüfung für den gehobenen Steuerverwaltungsdienst nicht mehr wiederholen.
+
+Textvorschlag B (zu geringe Durchschnittsnotenpunktzahl im schriftlichen Teil der Laufbahnprüfung): Sie sind nicht zum mündlichen Teil der Laufbahnprüfung zugelassen und haben die Laufbahnprüfung somit nicht bestanden (§ 71 Absatz 4 StBAPO). Begründung: Sie haben im schriftlichen Teil der Laufbahnprüfung eine Durchschnittsnotenpunktzahl von nur ______ erreicht und nicht wie gefordert von mindestens 5 (§ 71 Absatz 1 Nummer 2 StBAPO). Nach § 4 Absatz 2 Satz 8 des Steuerbeamten-Ausbildungsgesetzes können Sie die Laufbahnprüfung für den gehobenen Steuerverwaltungsdienst einmal wiederholen/dürfen Sie die Laufbahnprüfung für den gehobenen Steuerverwaltungsdienst nicht mehr wiederholen.
+
+Textvorschlag C (zu geringe Zulassungsnotenpunktzahl): Sie sind nicht zum mündlichen Teil der Laufbahnprüfung zugelassen und haben die Laufbahnprüfung somit nicht bestanden (§ 71 Absatz 4 StBAPO). Begründung: Ihre Leistungen im Grundstudium sind mit der Durchschnittsnotenpunktzahl ______ und der Studiennote ______ und im Hauptstudium mit der Durchschnittsnotenpunktzahl ______ und der Studiennote ______ bewertet worden. Die Amtsleitung Ihres Ausbildungsfinanzamtes hat Ihre Leistungen in der berufspraktischen Ausbildung mit der Notenpunktzahl ______ und der Note ______ bewertet. Mit den Bewertungen Ihrer Prüfungsarbeiten im schriftlichen Teil der Laufbahnprüfung ergibt sich daraus eine Zulassungsnotenpunktzahl von ______ (§ 71 Absatz 2 StBAPO). Die von Ihnen erreichte Zulassungsnotenpunktzahl liegt unter der geforderten Zulassungsnotenpunktzahl von mindestens 170 (§ 71 Absatz 1 Nummer 3 StBAPO). Nach § 4 Absatz 2 Satz 8 des Steuerbeamten-Ausbildungsgesetzes können Sie die Laufbahnprüfung für den gehobenen Steuerverwaltungsdienst einmal wiederholen/dürfen Sie die Laufbahnprüfung für den gehobenen Steuerverwaltungsdienst nicht mehr wiederholen.
+
+|  | Ort, Datum |  |
+| --- | --- | --- |
+|  | Die/Der Vorsitzende des Prüfungsausschusses |  |
+|  | Unterschrift |  |
+
+[Hinweis: An dieser Stelle ist eine den landesrechtlichen Bestimmungen entsprechende Rechtsbehelfsbelehrung anzufügen.]
+
+> Textvorschlag A Satz 3, Textvorschlag B Satz 3 und Textvorschlag C Satz 6 Kursivdruck: Die amtliche Langüberschrift lautet ab 11.3.2020 Steuerbeamtenausbildungsgesetz (2021 I 2442)
+
+### Anlage 18 — (zu § 71 Absatz 3 und § 73 Absatz 1) Beurteilungsblatt für die Laufbahnprüfung für den gehobenen Steuerverwaltungsdienst
+
+(Fundstelle: BGBl. I 2022, 1957 - 1958)
+
+| Vor- und Familienname |  | geboren am |
+| --- | --- | --- |
+| Dienst- oder Amtsbezeichnung |  | Finanzamt |
+
+|  |  | Notenpunktzahl | Durchschnitts- notenpunktzahl | Durchschnitts- notenpunktzahl x Multiplikator |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | I. | Beurteilung in den berufspraktischen Studienzeiten (§ 60 StBAPO, Anlage 15) |  |  |  |  |  |
+|  | II. | Beurteilung in den Teilen der Fachstudien (§ 58 Abs. 1 StBAPO) |  |  |  |  |  |
+|  |  | Studiennote Grundstudium (§ 58 Abs. 1 und 2 StBAPO, Anlage 13) |  |  |  |  |  |
+|  |  | Studiennote Hauptstudium (§ 58 Abs. 1 und 3 StBAPO, Anlage 14) |  |  |  |  |  |
+|  | III. | Ergebnis der schriftlichen Laufbahnprüfung (§ 70 StBAPO) |  |  |  |  |  |
+|  |  | Prüfungsfach |  |  |  |  |  |
+|  |  | Abgabenrecht |  |  |  |  |  |
+|  |  | Steuern vom Einkommen und Ertrag |  |  |  |  |  |
+|  |  | Umsatzsteuer |  |  |  |  |  |
+|  |  | Bilanzsteuerrecht, Betriebliches Rechnungswesen und Außenprüfung |  |  |  |  |  |
+|  |  | Besteuerung der Gesellschaften |  |  |  |  |  |
+|  |  | Summe der Notenpunktzahlen |  |  |  |  |  |
+|  |  | Durchschnittsnotenpunktzahl (§ 12 Abs. 3 StBAPO) |  |  |  |  |  |
+|  |  | Datenverarbeitung in der Steuerverwaltung ist i. V. m. geprüft worden. |  |  |  |  |  |
+|  | IV. | Zulassungsnotenpunktzahl für die mündliche Laufbahnprüfung (§ 71 Abs. 2 StBAPO) |  |  |  |  |  |
+|  |  | Notenpunktzahl der Beurteilung in den berufspraktischen Studienzeiten (I.) | x 5 |  |  |  |  |
+|  |  | Studiennote für das Grundstudium (II.) | x 7 |  |  |  |  |
+|  |  | Studiennote für das Hauptstudium (II.) | x 8 |  |  |  |  |
+|  |  | Durchschnittsnotenpunktzahl in der schriftlichen Laufbahnprüfung (III.) | x 14 |  |  |  |  |
+|  |  | Summe |  |  |  |  |  |
+
+|  |  | Notenpunktzahl | Durchschnitts- notenpunktzahl | Durchschnitts- notenpunktzahl x Multiplikator |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | V. | Ergebnis der mündlichen Laufbahnprüfung (§ 72 Abs. 1 und 6 StBAPO) |  |  |  |  |  |
+|  |  | Prüfungsfach |  |  |  |  |  |
+|  |  | Summe der Notenpunktzahlen |  |  |  |  |  |
+|  |  | Durchschnittsnotenpunktzahl |  |  |  |  |  |
+|  | VI. | Ergebnis der Laufbahnprüfung (§ 73 Abs. 1 und 2 StBAPO) |  |  |  |  |  |
+|  |  | Notenpunktzahl der Beurteilung in den berufspraktischen Studienzeiten (I.) | x 5 |  |  |  |  |
+|  |  | Studiennote für das Grundstudium (II.) | x 7 |  |  |  |  |
+|  |  | Studiennote für das Hauptstudium (II.) | x 8 |  |  |  |  |
+|  |  | Durchschnittsnotenpunktzahl in der schriftlichen Laufbahnprüfung (III.) | x 14 |  |  |  |  |
+|  |  | Durchschnittsnotenpunktzahl in der mündlichen Laufbahnprüfung (V.) | x 6 |  |  |  |  |
+|  |  | Endnotenpunktzahl |  |  |  |  |  |
+|  | Prüfungsgesamtnote (§ 12 Abs. 4 StBAPO, § 73 Abs. 4 StBAPO) |  |  |  |  |  |  |
+
+|  | Ort, Datum |  |
+| --- | --- | --- |
+|  | Die/Der Vorsitzende des Prüfungsausschusses |  |
+|  | Unterschrift |  |
+
+### Anlage 19 — (zu § 74 Absatz 3) Mitteilung über das Nichtbestehen der Laufbahnprüfung für den gehobenen Steuerverwaltungsdienst
+
+(Fundstelle: BGBl. I 2022, 1959)
+
+| Der Prüfungsausschuss |  |  |  |
+| --- | --- | --- | --- |
+| bei |  |  |  |
+| Herrn/Frau |  |  |  |
+| Dienst- oder Amtsbezeichnung, Vor- und Familienname |  |  |  |
+| über die Amtsleitung des Finanzamtes |  |  |  |
+
+Laufbahnprüfung für den gehobenen Steuerverwaltungsdienst
+
+Im mündlichen Teil der Laufbahnprüfung haben Sie eine Durchschnittsnotenpunktzahl von ________ erreicht und nicht wie gefordert von mindestens 5 (§ 72 Absatz 7 StBAPO). Sie haben den mündlichen Teil der Laufbahnprüfung und somit insgesamt die Laufbahnprüfung für den gehobenen Steuerverwaltungsdienst nicht bestanden (§ 73 Absatz 3 StBAPO). Dies ist Ihnen im Anschluss an die Beratung des Prüfungsausschusses, der Ihre Leistungen im mündlichen Teil der Laufbahnprüfung bewertet hat, bekannt gegeben worden.
+
+Nach § 4 Absatz 2 Satz 8 des Steuerbeamten-Ausbildungsgesetzes können Sie die Laufbahnprüfung für den gehobenen Steuerverwaltungsdienst einmal wiederholen/dürfen Sie die Laufbahnprüfung für den gehobenen Steuerverwaltungsdienst nicht mehr wiederholen.
+
+|  | Ort, Datum |  |
+| --- | --- | --- |
+|  | Die/Der Vorsitzende des Prüfungsausschusses |  |
+|  | Unterschrift |  |
+
+[Hinweis: An dieser Stelle ist eine den landesrechtlichen Bestimmungen entsprechende Rechtsbehelfsbelehrung anzufügen.]
+
+> Satz 4 Kursivdruck: Die amtliche Langüberschrift lautet ab 11.3.2020 Steuerbeamtenausbildungsgesetz (2021 I 2442)
+
+### Anlage 20 — (zu § 75) Niederschrift über die Laufbahnprüfung für den gehobenen Steuerverwaltungsdienst
+
+(Fundstelle: BGBl. I 2022, 1960 - 1961)
+
+| Der Prüfungsausschuss |  |  |  |
+| --- | --- | --- | --- |
+| bei |  |  |  |
+
+Niederschrift über die Laufbahnprüfung für den gehobenen Steuerverwaltungsdienst
+
+Dem Prüfungsausschuss haben angehört (Dienst- oder Amtsbezeichnung, Vor- und Familienname):
+
+| 1. |  | als Vorsitzende(r) |
+| --- | --- | --- |
+| 2. |  | als Beisitzer(in) |
+| 3. |  | als Beisitzer(in) |
+| 4. |  | als Beisitzer(in) |
+| 5. |  | als Beisitzer(in) |
+| 6. |  | als Beisitzer(in) |
+| 7. |  | als Beisitzer(in) |
+| Die folgenden Beamtinnen und Beamten sind in der heutigen Sitzung des Prüfungsausschusses nach den geltenden Bestimmungen der Ausbildungs- und Prüfungsordnung im mündlichen Teil der Laufbahnprüfung geprüft worden. |  |  |
+
+Ergebnis der Laufbahnprüfung insgesamt:
+
+Der Prüfungsausschuss hat festgesetzt:
+
+|  | Beamtin oder Beamter (Dienst- oder Amtsbezeichnung, Vor- und Familienname) |  | Endnoten- punktzahl |  | Prüfungs- gesamtnote |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1. |  |  |  |  |  |  |
+| 2. |  |  |  |  |  |  |
+| 3. |  |  |  |  |  |  |
+| 4. |  |  |  |  |  |  |
+| 5. |  |  |  |  |  |  |
+| 6. |  |  |  |  |  |  |
+
 Der Ermittlung der Endnotenpunktzahl und der Prüfungsgesamtnoten liegen die Beurteilungen aus den beigefügten Beurteilungsblättern (Anlage 18) zugrunde.
+
+Feststellungen und Entscheidungen des Prüfungsausschusses:
+
+Feststellung der Beschlussfähigkeit des Prüfungsausschusses (§ 61 Absatz 2 StBAPO)
+
+Nichtteilnahme an der Laufbahnprüfung oder an einzelnen Teilen der Laufbahnprüfung – Anrechnung abgelieferter Prüfungsarbeiten aus dem schriftlichen Teil der Laufbahnprüfung (§ 22 Absatz 2 StBAPO)
+
+Ausschluss von der Laufbahnprüfung bei einem Ordnungsverstoß (§ 23 StBAPO)
+
+Die Endpunktzahl, deren Ermittlung sowie die Prüfungsgesamtnote sind den Prüflingen bekannt gegeben worden (§ 74 Absatz 1 StBAPO).
+
+|  | Ort, Datum |  |
+| --- | --- | --- |
+|  | Der Prüfungsausschuss |  |
+|  | Vorsitzende(r) |  |
+
+| Beisitzer(in) |  | Beisitzer(in) |  | Beisitzer(in) |
+| --- | --- | --- | --- | --- |
+| Beisitzer(in) |  | Beisitzer(in) |  | Beisitzer(in) |

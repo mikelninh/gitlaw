@@ -42,6 +42,8 @@ Im Sinne dieses Gesetzes ist
 
 4. die Einzelheiten zur Regelung des Verkehrs zu Gunsten von Fahrzeugen eines oder mehrerer bestimmter Carsharinganbieter, die ein stationsbasiertes Angebot zur Verfügung stellen, festgelegt werden, soweit der jeweilige Carsharinganbieter im Rahmen der wegerechtlichen Vorschriften zur Sondernutzung des öffentlichen Straßenraums berechtigt ist.
 
+Rechtsverordnungen mit Regelungen im Sinne des Satzes 1 erlässt das Bundesministerium für Verkehr und digitale Infrastruktur gemeinsam mit dem Bundesministerium für Wirtschaft und Energie und dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit. § 6 Absatz 7 des Straßenverkehrsgesetzes ist auf eine Rechtsverordnung mit Regelungen nach Satz 1 nicht anzuwenden.
+
 (4) In Rechtsverordnungen nach § 6a Absatz 6 Satz 2, auch in Verbindung mit Satz 4, des Straßenverkehrsgesetzes können als Bevorrechtigungen Ermäßigungen oder Befreiungen von der Gebührenpflicht vorgesehen werden.
 
 ### § 4 — Kennzeichnung
@@ -55,6 +57,8 @@ Im Sinne dieses Gesetzes ist
 2. die für das Erteilen der Kennzeichnung erforderlichen Angaben und
 
 3. das Verfahren für das Erteilen der Kennzeichnung
+
+näher bestimmen. Das Verfahren kann auch über eine einheitliche Stelle nach § 71a des Verwaltungsverfahrensgesetzes abgewickelt werden. § 6 Absatz 7 des Straßenverkehrsgesetzes ist auf Rechtsverordnungen nach Satz 1 nicht anzuwenden.
 
 (3) Für individuell zurechenbare öffentliche Leistungen nach Absatz 1 in Verbindung mit Rechtsverordnungen nach Absatz 2 werden Gebühren und Auslagen erhoben. § 6a Absatz 2 bis 5 und 8 des Straßenverkehrsgesetzes gilt entsprechend.
 
@@ -71,6 +75,8 @@ Im Sinne dieses Gesetzes ist
 1. zu einer Verringerung des motorisierten Individualverkehrs, insbesondere durch eine Vernetzung mit dem öffentlichen Personennahverkehr, und
 
 2. zu einer Entlastung von straßenverkehrsbedingten Luftschadstoffen, insbesondere durch das Vorhalten elektrisch betriebener Fahrzeuge im Sinne des Elektromobilitätsgesetzes,
+
+am besten beizutragen. Bis zum erstmaligen Inkrafttreten einer Rechtsverordnung nach Satz 1 bestimmen sich die Eignungskriterien nach der Anlage.
 
 (5) Die Bekanntmachung über das vorgesehene Auswahlverfahren muss allen interessierten Unternehmen kostenfrei und ohne Registrierung zugänglich sein. Sie ist auf der Internetseite www.bund.de und nach Maßgabe des Rechts der Europäischen Union im Amtsblatt der Europäischen Union zu veröffentlichen. Die Bekanntmachung muss alle für die Teilnahme an dem Auswahlverfahren erforderlichen Informationen enthalten, insbesondere Informationen über den vorgesehenen Ablauf des Auswahlverfahrens, Anforderungen an die Übermittlung von Unterlagen sowie die Eignungskriterien. Sie muss zudem die vorgesehene Dauer der Sondernutzung enthalten. Fristen sind angemessen zu setzen. Das Auswahlverfahren ist von Beginn an fortlaufend zu dokumentieren. Alle wesentlichen Entscheidungen sind zu begründen.
 
@@ -92,7 +98,9 @@ Das Bundesministerium für Verkehr und digitale Infrastruktur, das Bundesministe
 
 (2) Soweit dieses Gesetz zum Erlass von Rechtsverordnungen befugt, tritt es am Tag nach der Verkündung in Kraft.
 
-### Anlage — (zu § 5 Absatz 4 Satz 3)
+### Anlage — (zu § 5 Absatz 4 Satz 3) Eignungskriterien
+
+(Fundstelle: BGBl. I 2017, 2233)
 
 Teil 1 Allgemeine Anforderungen an das Angebot und die Fahrzeugflotte
 

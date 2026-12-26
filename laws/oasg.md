@@ -1,5 +1,4 @@
-# Gesetz zur Sicherung der zivilrechtlichen Ansprüche
-der Opfer von Straftaten
+# Gesetz zur Sicherung der zivilrechtlichen Ansprüche der Opfer von Straftaten
 
 **Abkürzung:** OASG
 **Ausfertigungsdatum:** 1998-05-08

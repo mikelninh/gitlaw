@@ -27,7 +27,21 @@
 
 1. die Verordnung (EU) 2024/1143;
 
-2. soweit die jeweiligen Bestimmungen ausschließlich oder auch den Agrargeoschutz betreffen: a)die Verordnung (EU) Nr. 1308/2013;b)die Verordnung (EU) 2019/787;c)die Verordnung (EU) Nr. 251/2014;d)die Verordnung (EU) 2019/1753;e)die Verordnung (EU) 2017/625;f)die Verordnung (EU) Nr. 608/2013;g)die Beschlüsse des Rates der Europäischen Union über die Unterzeichnung von Übereinkünften zwischen der Europäischen Union und Drittstaaten oder sonstigen Völkerrechtssubjekten einschließlich der betreffenden Übereinkünfte und auf die Übereinkünfte gestützten Rechtsakte; die Verordnung (EU) Nr. 1308/2013; die Verordnung (EU) 2019/787; die Verordnung (EU) Nr. 251/2014; die Verordnung (EU) 2019/1753; die Verordnung (EU) 2017/625; die Verordnung (EU) Nr. 608/2013; die Beschlüsse des Rates der Europäischen Union über die Unterzeichnung von Übereinkünften zwischen der Europäischen Union und Drittstaaten oder sonstigen Völkerrechtssubjekten einschließlich der betreffenden Übereinkünfte und auf die Übereinkünfte gestützten Rechtsakte;
+2. soweit die jeweiligen Bestimmungen ausschließlich oder auch den Agrargeoschutz betreffen:
+
+a) die Verordnung (EU) Nr. 1308/2013;
+
+b) die Verordnung (EU) 2019/787;
+
+c) die Verordnung (EU) Nr. 251/2014;
+
+d) die Verordnung (EU) 2019/1753;
+
+e) die Verordnung (EU) 2017/625;
+
+f) die Verordnung (EU) Nr. 608/2013;
+
+g) die Beschlüsse des Rates der Europäischen Union über die Unterzeichnung von Übereinkünften zwischen der Europäischen Union und Drittstaaten oder sonstigen Völkerrechtssubjekten einschließlich der betreffenden Übereinkünfte und auf die Übereinkünfte gestützten Rechtsakte;
 
 3. die auf Bestimmungen in den Rechtsakten nach den Nummern 1 und 2 gestützten Rechtsakte der Europäischen Kommission.
 
@@ -41,6 +55,8 @@
 
 3. nicht in das Unionsregister der geografischen Angaben aufgenommen sind,
 
+(vergleichbare Schutzbezeichnungen) ist dieses Gesetz nur anzuwenden, soweit es die Anwendung ausdrücklich anordnet.
+
 (6) Dieses Gesetz und die aufgrund dieses Gesetzes erlassenen Rechtsverordnungen gelten vorbehaltlich
 
 1. abweichender Bestimmungen des Unionsrechts und
@@ -51,7 +67,15 @@
 
 (1) Für dieses Gesetz gelten die folgenden Begriffsbestimmungen:
 
-1. Agrargeoschutzrecht: a)das Unionsrecht auf dem Gebiet des Agrargeoschutzes,b)dieses Gesetz,c)die aufgrund dieses Gesetzes erlassenen Rechtsverordnungen sowied)Bestimmungen anderer Gesetze und Rechtsverordnungen, insbesondere mit Geltung für den Wein- oder Spirituosenbereich, soweit die Bestimmungen ausschließlich oder auch den Agrargeoschutz betreffen; das Unionsrecht auf dem Gebiet des Agrargeoschutzes, dieses Gesetz, die aufgrund dieses Gesetzes erlassenen Rechtsverordnungen sowie Bestimmungen anderer Gesetze und Rechtsverordnungen, insbesondere mit Geltung für den Wein- oder Spirituosenbereich, soweit die Bestimmungen ausschließlich oder auch den Agrargeoschutz betreffen;
+1. Agrargeoschutzrecht:
+
+a) das Unionsrecht auf dem Gebiet des Agrargeoschutzes,
+
+b) dieses Gesetz,
+
+c) die aufgrund dieses Gesetzes erlassenen Rechtsverordnungen sowie
+
+d) Bestimmungen anderer Gesetze und Rechtsverordnungen, insbesondere mit Geltung für den Wein- oder Spirituosenbereich, soweit die Bestimmungen ausschließlich oder auch den Agrargeoschutz betreffen;
 
 2. Agrarbereich: der Bereich der von Artikel 5 Absatz 1 Unterabsatz 2 der Verordnung (EU) 2024/1143 erfassten landwirtschaftlichen Erzeugnisse;
 
@@ -65,7 +89,13 @@
 
 7. Erzeugnis: ein Erzeugnis im Sinne des Artikels 5 Absatz 1 oder des Artikels 51 Unterabsatz 2 der Verordnung (EU) 2024/1143;
 
-8. Erzeugervereinigung: a)eine antragstellende Erzeugervereinigung,b)eine allgemeine Erzeugervereinigung oderc)eine anerkannte Erzeugervereinigung; eine antragstellende Erzeugervereinigung, eine allgemeine Erzeugervereinigung oder eine anerkannte Erzeugervereinigung;
+8. Erzeugervereinigung:
+
+a) eine antragstellende Erzeugervereinigung,
+
+b) eine allgemeine Erzeugervereinigung oder
+
+c) eine anerkannte Erzeugervereinigung;
 
 9. antragstellende Erzeugervereinigung: eine Vereinigung im Sinne des Artikels 9 Absatz 1 Satz 2 oder des Artikels 56 Absatz 1 Satz 2 der Verordnung (EU) 2024/1143;
 
@@ -123,7 +153,21 @@
 
 3. das Recht bestimmter Personengruppen auf Mitgliedschaft;
 
-4. Vorgaben für die Verfasstheit der Erzeugervereinigungen, insbesondere in Bezug auf die demokratische Verfasstheit sowie a)die Rechtsform,b)die Einzelheiten über die Bestimmungen des Hauptsitzes,c)die Organisation,d)die Satzung,e)die Funktionsweise,f)die Mitgliedschaft, insbesondere deren Erwerb und Verlust, die mit ihr verbundenen Rechte und Pflichten, die Vertretung von Mitgliedern und die Nichteinhaltung von Mitgliedschaftspflichten sowieg)die finanziellen und sonstigen Beiträge zur Funktionsfähigkeit der Erzeugervereinigung und zur Erfüllung ihrer Aufgaben; die Rechtsform, die Einzelheiten über die Bestimmungen des Hauptsitzes, die Organisation, die Satzung, die Funktionsweise, die Mitgliedschaft, insbesondere deren Erwerb und Verlust, die mit ihr verbundenen Rechte und Pflichten, die Vertretung von Mitgliedern und die Nichteinhaltung von Mitgliedschaftspflichten sowie die finanziellen und sonstigen Beiträge zur Funktionsfähigkeit der Erzeugervereinigung und zur Erfüllung ihrer Aufgaben;
+4. Vorgaben für die Verfasstheit der Erzeugervereinigungen, insbesondere in Bezug auf die demokratische Verfasstheit sowie
+
+a) die Rechtsform,
+
+b) die Einzelheiten über die Bestimmungen des Hauptsitzes,
+
+c) die Organisation,
+
+d) die Satzung,
+
+e) die Funktionsweise,
+
+f) die Mitgliedschaft, insbesondere deren Erwerb und Verlust, die mit ihr verbundenen Rechte und Pflichten, die Vertretung von Mitgliedern und die Nichteinhaltung von Mitgliedschaftspflichten sowie
+
+g) die finanziellen und sonstigen Beiträge zur Funktionsfähigkeit der Erzeugervereinigung und zur Erfüllung ihrer Aufgaben;
 
 5. die Möglichkeit für Wirtschaftsbeteiligte, Vertreter von Wirtschaftszweigen und Akteuren nach Artikel 157 der Verordnung (EU) Nr. 1308/2013 sowie sonstige Personen mit einem besonderen Interesse an der Erzeugervereinigung, Mitglied einer Erzeugervereinigung zu sein;
 
@@ -149,7 +193,11 @@
 
 1. die mögliche Rechtsform der Erzeugervereinigung;
 
-2. die Erfüllung einer der folgenden Bedingungen: a)ein Mindestanteil von mehr als 50 Prozent der Erzeuger des Erzeugnisses sind Mitglieder der Erzeugervereinigung oderb)ein bestimmter Mindestanteil von Erzeugern des Erzeugnisses sind Mitglieder der Erzeugervereinigung und diese Mitglieder erzeugen eine Mindestmenge beziehungsweise einen Mindestwert von mehr als 50 Prozent der vermarktbaren Erzeugung. ein Mindestanteil von mehr als 50 Prozent der Erzeuger des Erzeugnisses sind Mitglieder der Erzeugervereinigung oder ein bestimmter Mindestanteil von Erzeugern des Erzeugnisses sind Mitglieder der Erzeugervereinigung und diese Mitglieder erzeugen eine Mindestmenge beziehungsweise einen Mindestwert von mehr als 50 Prozent der vermarktbaren Erzeugung.
+2. die Erfüllung einer der folgenden Bedingungen:
+
+a) ein Mindestanteil von mehr als 50 Prozent der Erzeuger des Erzeugnisses sind Mitglieder der Erzeugervereinigung oder
+
+b) ein bestimmter Mindestanteil von Erzeugern des Erzeugnisses sind Mitglieder der Erzeugervereinigung und diese Mitglieder erzeugen eine Mindestmenge beziehungsweise einen Mindestwert von mehr als 50 Prozent der vermarktbaren Erzeugung.
 
 (4) In einer Rechtsverordnung nach Absatz 1 Nummer 2 kann zudem insbesondere Folgendes geregelt werden:
 
@@ -157,7 +205,13 @@
 
 2. die ausschließliche Ausübung von Aufgaben einer allgemeinen Erzeugervereinigung für eine bestimmte Schutzbezeichnung durch eine anerkannte Erzeugervereinigung;
 
-3. die Anerkennungsvoraussetzungen, insbesondere a)in Ergänzung von Bestimmungen, die nach § 4 Absatz 1, auch in Verbindung mit § 4 Absatz 2 oder 3, getroffen worden sind, oder in Abweichung von diesen Bestimmungenb)eine Mindestmitgliederzahl undc)eine Mindestmenge oder einen Mindestwert vermarktbarer Erzeugnisse oder eine Kombination beider Vorgaben; in Ergänzung von Bestimmungen, die nach § 4 Absatz 1, auch in Verbindung mit § 4 Absatz 2 oder 3, getroffen worden sind, oder in Abweichung von diesen Bestimmungen eine Mindestmitgliederzahl und eine Mindestmenge oder einen Mindestwert vermarktbarer Erzeugnisse oder eine Kombination beider Vorgaben;
+3. die Anerkennungsvoraussetzungen, insbesondere
+
+a) in Ergänzung von Bestimmungen, die nach § 4 Absatz 1, auch in Verbindung mit § 4 Absatz 2 oder 3, getroffen worden sind, oder in Abweichung von diesen Bestimmungen
+
+b) eine Mindestmitgliederzahl und
+
+c) eine Mindestmenge oder einen Mindestwert vermarktbarer Erzeugnisse oder eine Kombination beider Vorgaben;
 
 4. das Anerkennungsverfahren einschließlich der örtlichen Zuständigkeit;
 
@@ -165,7 +219,13 @@
 
 6. die Geltungsdauer der Anerkennung;
 
-7. die Pflicht anerkannter Erzeugervereinigungen zur Mitteilung und zum Nachweis sie betreffender tatsächlicher oder rechtlicher Änderungen, insbesondere jeder Änderung eines Sachverhaltes, die sich nach der Anerkennung ergibt und maßgeblich ist für a)die Erfüllung der Anerkennungsvoraussetzungen,b)die örtliche Zuständigkeit für die Anerkennung oderc)die im Unionsrecht vorgesehenen Unterrichtungen; die Erfüllung der Anerkennungsvoraussetzungen, die örtliche Zuständigkeit für die Anerkennung oder die im Unionsrecht vorgesehenen Unterrichtungen;
+7. die Pflicht anerkannter Erzeugervereinigungen zur Mitteilung und zum Nachweis sie betreffender tatsächlicher oder rechtlicher Änderungen, insbesondere jeder Änderung eines Sachverhaltes, die sich nach der Anerkennung ergibt und maßgeblich ist für
+
+a) die Erfüllung der Anerkennungsvoraussetzungen,
+
+b) die örtliche Zuständigkeit für die Anerkennung oder
+
+c) die im Unionsrecht vorgesehenen Unterrichtungen;
 
 8. die Verlängerung, das Ruhen und die Aufhebung der Anerkennung sowie der Verzicht auf die Anerkennung;
 
@@ -209,6 +269,8 @@ Das Bundesministerium wird ermächtigt, durch Rechtsverordnung, die der Zustimmu
 
 2. die von den Antragstellern zu erfüllenden Nachweis- und Mitteilungspflichten.
 
+Ein Einzelerzeuger, der nicht als Erzeugervereinigung gilt, darf sich nicht als Erzeugervereinigung bezeichnen.
+
 (2) Soweit eine Behörde mit den Aufgaben einer Erzeugervereinigung betraut werden darf, obliegt die Entscheidung über die Betrauung und die Benennung entsprechender Landesbehörden den Ländern. Das Bundesministerium wird ermächtigt, durch Rechtsverordnung, die der Zustimmung des Bundesrates bedarf, das Unionsrecht konkretisierende und ergänzende Bestimmungen zur Betrauung, insbesondere im Sinne des Artikels 9 Absatz 2 oder des Artikels 32 Absatz 6 Satz 1 der Verordnung (EU) 2024/1143 zu treffen, soweit dies zur Durchführung des Agrargeoschutzrechts erforderlich oder zweckmäßig ist. In einer Rechtsverordnung nach Satz 2 kann die Ermächtigung des Satzes 2 in Bezug auf einzelne Erzeugnisbereiche oder auf einen Teil eines Erzeugnisbereichs auf die Landesregierungen übertragen werden. Landesrechtliche Regelungen nach Satz 3 gehen vorhandenen bundesrechtlichen Bestimmungen vor.
 
 (3) Für Fälle, in denen sich das geografische Gebiet von Schutzbezeichnungen auf das gesamte Hoheitsgebiet der Bundesrepublik Deutschland erstreckt, kann in einer Rechtsverordnung nach Absatz 2 Satz 2 die Entscheidung über die Betrauung abweichend von Absatz 2 Satz 1 dem Bundesministerium übertragen werden. Erfolgt eine Übertragung nach Satz 1, benennt das Bundesministerium eine Behörde des Bundes. Soweit die benannte Behörde nicht im Verantwortungsbereich des Bundesministeriums liegt, bedarf die Rechtsverordnung nach Absatz 2 Satz 2 des Einvernehmens des betreffenden Bundesministeriums. War vor der Benennung der Behörde des Bundes die Behörde eines Landes benannt, erlischt die Betrauung dieser Behörde. Für die Fälle des Satzes 4 können in einer Rechtsverordnung nach Absatz 2 Satz 2 Übergangsbestimmungen getroffen werden.
@@ -227,7 +289,11 @@ Das Bundesministerium wird ermächtigt, durch Rechtsverordnung, die der Zustimmu
 
 4. nach § 8 Absatz 2 Satz 1 in Verbindung mit Artikel 32 Absatz 6 der Verordnung (EU) 2024/1143 betraute Behörden;
 
-5. sofern die Eintragung in das Register beantragt wird, a)allgemeine Erzeugervereinigungen undb)Zusammenschlüsse von Erzeugervereinigungen. allgemeine Erzeugervereinigungen und Zusammenschlüsse von Erzeugervereinigungen.
+5. sofern die Eintragung in das Register beantragt wird,
+
+a) allgemeine Erzeugervereinigungen und
+
+b) Zusammenschlüsse von Erzeugervereinigungen.
 
 (2) Das Register trägt die Bezeichnung „Agrargeoschutz-Vereinigungenregister“ und die zugehörige Kurzbezeichnung „AgrarGeoSchVerReg“, jeweils nebst einem auf das jeweilige Land verweisenden Zusatz.
 
@@ -265,7 +331,11 @@ Das Bundesministerium wird ermächtigt, durch Rechtsverordnung, die der Zustimmu
 
 4. die in den Verfahren nach Nummer 3 zu erfüllenden Nachweis- und Mitteilungspflichten sowie die Nachweis- und Mitteilungspflichten von Eingetragenen;
 
-5. die Aufnahme weiterer den zuständigen Landesstellen vorliegenden Daten in das Register, soweit a)die Daten nicht personenbezogen sind undb)an der Veröffentlichung der Daten ein öffentliches Interesse besteht. die Daten nicht personenbezogen sind und an der Veröffentlichung der Daten ein öffentliches Interesse besteht.
+5. die Aufnahme weiterer den zuständigen Landesstellen vorliegenden Daten in das Register, soweit
+
+a) die Daten nicht personenbezogen sind und
+
+b) an der Veröffentlichung der Daten ein öffentliches Interesse besteht.
 
 (8) Macht das Bundesministerium von der Ermächtigung nach Absatz 7 Satz 2 Nummer 1 Gebrauch, haben die zuständigen Landesstellen der Bundesanstalt die erforderlichen Registerdaten zu übermitteln. In einer Rechtsverordnung nach Absatz 7 Satz 1 kann das Verfahren zur Übermittlung der Registerdaten einschließlich der Zeitpunkte, zu denen die Übermittlung erfolgt, näher geregelt werden. Die Bundesanstalt ist befugt, die ihr nach Satz 1 übermittelten Daten zur Führung des Registers nach Absatz 1 in Verbindung mit Absatz 7 Satz 2 Nummer 1 zu erheben, zu speichern und zu verwenden.
 
@@ -305,11 +375,31 @@ Das Bundesministerium wird ermächtigt, durch Rechtsverordnung, die der Zustimmu
 
 3. die Veröffentlichung eines Formblatts für den Einspruch im Bundesanzeiger und die Verpflichtung zur Nutzung dieses Formblatts;
 
-4. die Zulässigkeitsvoraussetzungen für einen Einspruch im Hinblick auf die Einspruchsgründe, insbesondere a)die entsprechende Anwendung von Einspruchsgründen, die im Unionsrecht für Einsprüche auf Unionsebene gegen Anträge auf Eintragung geregelt sind, undb)der Einspruchsgrund, dass die Einhaltung einer Anforderung, die die Produktspezifikation enthalten soll, einem Wirtschaftsbeteiligten unmöglich oder unzumutbar ist; die entsprechende Anwendung von Einspruchsgründen, die im Unionsrecht für Einsprüche auf Unionsebene gegen Anträge auf Eintragung geregelt sind, und der Einspruchsgrund, dass die Einhaltung einer Anforderung, die die Produktspezifikation enthalten soll, einem Wirtschaftsbeteiligten unmöglich oder unzumutbar ist;
+4. die Zulässigkeitsvoraussetzungen für einen Einspruch im Hinblick auf die Einspruchsgründe, insbesondere
+
+a) die entsprechende Anwendung von Einspruchsgründen, die im Unionsrecht für Einsprüche auf Unionsebene gegen Anträge auf Eintragung geregelt sind, und
+
+b) der Einspruchsgrund, dass die Einhaltung einer Anforderung, die die Produktspezifikation enthalten soll, einem Wirtschaftsbeteiligten unmöglich oder unzumutbar ist;
 
 5. ein Konsultationsverfahren zwischen antragstellender und einspruchsführender Person;
 
-6. Fachausschüsse, die bei der Prüfung beraten, insbesondere a)die Bildung, Einberufung und Organisation eines oder mehrerer Fachausschüsse, die sich auf einzelne Erzeugnisbereiche oder einen Teil eines Erzeugnisbereichs beziehen können,b)Anforderungen an die Geschäftsordnung der Fachausschüsse,c)Kriterien für die Heranziehung der Fachausschüsse undd)der Personenkreis, der in den Fachausschüssen vertreten sein kann und insbesondere folgende Stellen umfassen darf: aa)Stellen der Bundesverwaltung und der Landesverwaltungen;bb)sonstige öffentliche Körperschaften und anderweitige Einrichtungen des öffentlichen Rechts;cc)Verbände und Organisationen der Wirtschaft;dd)wissenschaftliche Einrichtungen; die Bildung, Einberufung und Organisation eines oder mehrerer Fachausschüsse, die sich auf einzelne Erzeugnisbereiche oder einen Teil eines Erzeugnisbereichs beziehen können, Anforderungen an die Geschäftsordnung der Fachausschüsse, Kriterien für die Heranziehung der Fachausschüsse und der Personenkreis, der in den Fachausschüssen vertreten sein kann und insbesondere folgende Stellen umfassen darf: aa)Stellen der Bundesverwaltung und der Landesverwaltungen;bb)sonstige öffentliche Körperschaften und anderweitige Einrichtungen des öffentlichen Rechts;cc)Verbände und Organisationen der Wirtschaft;dd)wissenschaftliche Einrichtungen; Stellen der Bundesverwaltung und der Landesverwaltungen; sonstige öffentliche Körperschaften und anderweitige Einrichtungen des öffentlichen Rechts; Verbände und Organisationen der Wirtschaft; wissenschaftliche Einrichtungen;
+6. Fachausschüsse, die bei der Prüfung beraten, insbesondere
+
+a) die Bildung, Einberufung und Organisation eines oder mehrerer Fachausschüsse, die sich auf einzelne Erzeugnisbereiche oder einen Teil eines Erzeugnisbereichs beziehen können,
+
+b) Anforderungen an die Geschäftsordnung der Fachausschüsse,
+
+c) Kriterien für die Heranziehung der Fachausschüsse und
+
+d) der Personenkreis, der in den Fachausschüssen vertreten sein kann und insbesondere folgende Stellen umfassen darf:
+
+aa) Stellen der Bundesverwaltung und der Landesverwaltungen;
+
+bb) sonstige öffentliche Körperschaften und anderweitige Einrichtungen des öffentlichen Rechts;
+
+cc) Verbände und Organisationen der Wirtschaft;
+
+dd) wissenschaftliche Einrichtungen;
 
 7. die Einholung von Stellungnahmen, insbesondere bei den in Nummer 6 Buchstabe d genannten Stellen.
 
@@ -333,7 +423,11 @@ Das Bundesministerium wird ermächtigt, durch Rechtsverordnung, die der Zustimmu
 
 (3) In einer Rechtsverordnung nach Absatz 1 kann ferner geregelt werden:
 
-1. Vorgaben zu Art und Umfang der Berücksichtigung a)des Vortrags aus zulässigen Einsprüchen undb)von Erkenntnissen aus der Anhörung von Fachausschüssen oder eingegangenen Stellungnahmen; des Vortrags aus zulässigen Einsprüchen und von Erkenntnissen aus der Anhörung von Fachausschüssen oder eingegangenen Stellungnahmen;
+1. Vorgaben zu Art und Umfang der Berücksichtigung
+
+a) des Vortrags aus zulässigen Einsprüchen und
+
+b) von Erkenntnissen aus der Anhörung von Fachausschüssen oder eingegangenen Stellungnahmen;
 
 2. die Veröffentlichung von mit der Entscheidung verbundenen Unterlagen und Informationen, insbesondere von Antragsänderungen und Einzigen Dokumenten, im Bundesanzeiger;
 
@@ -393,7 +487,15 @@ Das Bundesministerium wird ermächtigt, durch Rechtsverordnung ohne Zustimmung d
 
 (2) In einer Rechtsverordnung nach Absatz 1 kann insbesondere Folgendes bestimmt werden:
 
-1. das Einspruchsverfahren auf nationaler Ebene, insbesondere a)Form- und Fristvorgaben für die Einlegung des Einspruchs,b)die Erörterung eingelegter Einsprüche mit der einspruchsführenden Person und die Anregung von Anpassungen des Einspruchs,c)die Einholung von Stellungnahmen bei den in § 11 Absatz 3 Nummer 6 Buchstabe d genannten Stellen und die Befassung eines nach § 11 Absatz 3 Nummer 6 eingerichteten Fachausschusses,d)die Verfahrensvorgaben bezüglich der Entscheidung über den Einspruch; Form- und Fristvorgaben für die Einlegung des Einspruchs, die Erörterung eingelegter Einsprüche mit der einspruchsführenden Person und die Anregung von Anpassungen des Einspruchs, die Einholung von Stellungnahmen bei den in § 11 Absatz 3 Nummer 6 Buchstabe d genannten Stellen und die Befassung eines nach § 11 Absatz 3 Nummer 6 eingerichteten Fachausschusses, die Verfahrensvorgaben bezüglich der Entscheidung über den Einspruch;
+1. das Einspruchsverfahren auf nationaler Ebene, insbesondere
+
+a) Form- und Fristvorgaben für die Einlegung des Einspruchs,
+
+b) die Erörterung eingelegter Einsprüche mit der einspruchsführenden Person und die Anregung von Anpassungen des Einspruchs,
+
+c) die Einholung von Stellungnahmen bei den in § 11 Absatz 3 Nummer 6 Buchstabe d genannten Stellen und die Befassung eines nach § 11 Absatz 3 Nummer 6 eingerichteten Fachausschusses,
+
+d) die Verfahrensvorgaben bezüglich der Entscheidung über den Einspruch;
 
 2. Verfahrensvorgaben zur Behandlung von durch Landes- oder Bundesstellen vorgebrachte Anregungen, die die Einlegung von Einsprüchen betreffen;
 
@@ -433,6 +535,8 @@ Niemand darf
 
 3. unbeschadet der grundgesetzlichen Vorschriften über die Aufgaben und Befugnisse des Bundes und der Länder zentrale Behörde im Sinne des Artikels 4 Absatz 2 Buchstabe b der Verordnung (EU) 2017/625, auch in Verbindung mit Artikel 116a Absatz 2 der Verordnung (EU) Nr. 1308/2013, für einen oder mehrere Erzeugnisbereiche ist.
 
+(3) Macht das Bundesministerium von der Ermächtigung nach Absatz 1 in Verbindung mit Absatz 2 Gebrauch, übermitteln die Länder für ihr Hoheitsgebiet der zuständigen Stelle des Bundes die jeweils erforderlichen Informationen und teilen im Falle des Absatzes 2 Nummer 1 in angemessenen zeitlichen Abständen Änderungen mit, die sich auf Informationen nach Artikel 4 Absatz 4 Unterabsatz 1 Buchstabe a und d der Verordnung (EU) 2017/625 beziehen. In der Rechtsverordnung nach Absatz 1 Satz 1 können Art und Weise der Übermittlung, insbesondere Zeitpunkte und Datenformate, festgelegt werden.
+
 ### § 20 — Amtliche Herstellungskontrolle; Verordnungsermächtigung
 
 (1) Das Bundesministerium wird ermächtigt, durch Rechtsverordnung, die der Zustimmung des Bundesrates bedarf, die Einzelheiten über die Vornahme, Entgegennahme und Verarbeitung vorgeschriebener Mitteilungen im Zusammenhang mit der amtlichen Herstellungskontrolle gegenüber den Herstellungskontrollstellen zu regeln, soweit dies für die Durchführung des Agrargeoschutzrechts erforderlich ist.
@@ -461,7 +565,11 @@ Niemand darf
 
 3. die Voraussetzungen für eine Übertragung nach Nummer 1 und für eine Beteiligung nach Nummer 2;
 
-4. die im Fall einer Übertragung nach Nummer 1 und einer Beteiligung nach Nummer 2 a)von den nichtstaatlichen Stellen und natürlichen Personen zu erfüllenden Antrags- und Mitteilungspflichten sowieb)erforderlichen Verfahrens- und Überwachungsbestimmungen. von den nichtstaatlichen Stellen und natürlichen Personen zu erfüllenden Antrags- und Mitteilungspflichten sowie erforderlichen Verfahrens- und Überwachungsbestimmungen.
+4. die im Fall einer Übertragung nach Nummer 1 und einer Beteiligung nach Nummer 2
+
+a) von den nichtstaatlichen Stellen und natürlichen Personen zu erfüllenden Antrags- und Mitteilungspflichten sowie
+
+b) erforderlichen Verfahrens- und Überwachungsbestimmungen.
 
 (8) Das Bundesministerium wird ermächtigt, durch Rechtsverordnung, die der Zustimmung des Bundesrates bedarf, zur Durchführung des Artikels 45 Absatz 1 und des Artikels 77 Absatz 1 der Verordnung (EU) 2024/1143 festzulegen, ob die Feststellung der Einhaltung der Produktspezifikation (Konformitätsbescheinigung) entweder in Form der Ausstellung einer physischen oder digitalen Bescheinigung, jeweils auch als beglaubigte Kopie, oder in Form der Aufnahme in eine Liste, in der der betreffende Wirtschaftsbeteiligte enthalten ist, erfolgt. Bei der Festlegung kann nach Erzeugnisbereichen unterschieden werden. In einer Rechtsverordnung nach Satz 1 kann ferner Folgendes geregelt werden:
 
@@ -571,6 +679,8 @@ Niemand darf
 
 4. eine sonstige Bestimmung des Agrargeoschutzrechts, die den Schutz des geschäftlichen Verkehrs bezweckt.
 
+Der Anspruch auf Unterlassung besteht auch dann, wenn eine Zuwiderhandlung erstmalig droht.
+
 (2) Die Ansprüche nach Absatz 1 stehen folgenden Personen, Personenvereinigungen und Behörden zu, soweit ihre Interessen durch die Handlung beeinträchtigt werden oder eine solche Beeinträchtigung erstmalig droht:
 
 1. allgemeinen und anerkannten Erzeugervereinigungen;
@@ -606,6 +716,10 @@ Niemand darf
 4. den zuständigen Organen der Europäischen Union und
 
 5. den zuständigen öffentlichen Stellen in Drittstaaten nach Maßgabe des Kapitels V der Verordnung (EU) 2016/679.
+
+Die in Satz 1 genannten Stellen sind jeweils befugt, die ihnen nach Satz 1 übermittelten Daten zu dem in Satz 1 genannten Zweck zu verarbeiten.
+
+(2) Die zuständigen Stellen dürfen, soweit dies zur Durchführung des Agrargeoschutzrechts erforderlich ist, im Zusammenhang mit rechtswidrigen Online-Inhalten im Sinne des Artikels 43 Absatz 1 der Verordnung (EU) 2024/1143 Daten einschließlich personenbezogener Daten von der Bundesnetzagentur in ihrer Funktion als Koordinierungsstelle für digitale Dienste im Sinne des § 14 des Digitale-Dienste-Gesetzes verarbeiten. Die Bundesnetzagentur übermittelt die nach Satz 1 erforderlichen Daten an die zuständigen Stellen.
 
 (3) Zur Durchsetzung und Überwachung der Verordnung (EU) 2022/2065 in Bezug auf rechtswidrige Online-Inhalte im Sinne des Artikels 43 Absatz 1 der Verordnung (EU) 2024/1143 übermitteln die zuständigen Stellen im Rahmen ihrer Befugnisse rechtswidrige Online-Inhalte einschließlich personenbezogener Daten an die Bundesnetzagentur, soweit diese in ihrer Funktion als Koordinierungsstelle für digitale Dienste im Sinne des § 14 des Digitale-Dienste-Gesetzes tätig wird. Die Bundesnetzagentur darf die ihr nach Satz 1 übermittelten Daten im Rahmen der Wahrnehmung ihrer Befugnisse zu den genannten Zwecken erheben und weiterverarbeiten.
 
@@ -703,7 +817,19 @@ Alle Klagen, durch die ein Anspruch aus § 29 dieses Gesetzes geltend gemacht wi
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1. einer Rechtsverordnung nach a)§ 5 Absatz 4 Nummer 5, 7 oder 13, jeweils auch in Verbindung mit § 6 Absatz 1 Satz 1,b)§ 8 Absatz 1 Satz 2 Nummer 2, § 9 Absatz 7 Satz 2 Nummer 4,c)§ 10 Absatz 2, auch in Verbindung mit § 13 Satz 2 Nummer 1, § 14 Satz 2 Nummer 1 oder § 15 Absatz 2 Nummer 1, jeweils auch in Verbindung mit § 37 Absatz 2,d)§ 18 Absatz 2 Satz 2 oder § 21 Absatz 3 Nummer 1 odere)§ 21 Absatz 3 Nummer 2, § 28 Absatz 6 Satz 2 Nummer 3 bis 6 oder § 31 Absatz 2oder einer vollziehbaren Anordnung aufgrund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, § 5 Absatz 4 Nummer 5, 7 oder 13, jeweils auch in Verbindung mit § 6 Absatz 1 Satz 1, § 8 Absatz 1 Satz 2 Nummer 2, § 9 Absatz 7 Satz 2 Nummer 4, § 10 Absatz 2, auch in Verbindung mit § 13 Satz 2 Nummer 1, § 14 Satz 2 Nummer 1 oder § 15 Absatz 2 Nummer 1, jeweils auch in Verbindung mit § 37 Absatz 2, § 18 Absatz 2 Satz 2 oder § 21 Absatz 3 Nummer 1 oder § 21 Absatz 3 Nummer 2, § 28 Absatz 6 Satz 2 Nummer 3 bis 6 oder § 31 Absatz 2
+1. einer Rechtsverordnung nach
+
+a) § 5 Absatz 4 Nummer 5, 7 oder 13, jeweils auch in Verbindung mit § 6 Absatz 1 Satz 1,
+
+b) § 8 Absatz 1 Satz 2 Nummer 2, § 9 Absatz 7 Satz 2 Nummer 4,
+
+c) § 10 Absatz 2, auch in Verbindung mit § 13 Satz 2 Nummer 1, § 14 Satz 2 Nummer 1 oder § 15 Absatz 2 Nummer 1, jeweils auch in Verbindung mit § 37 Absatz 2,
+
+d) § 18 Absatz 2 Satz 2 oder § 21 Absatz 3 Nummer 1 oder
+
+e) § 21 Absatz 3 Nummer 2, § 28 Absatz 6 Satz 2 Nummer 3 bis 6 oder § 31 Absatz 2
+
+oder einer vollziehbaren Anordnung aufgrund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
 
 2. entgegen § 5 Absatz 5 sich als anerkannte Erzeugervereinigung bezeichnet,
 
@@ -757,6 +883,8 @@ Alle Klagen, durch die ein Anspruch aus § 29 dieses Gesetzes geltend gemacht wi
 
 2. Buchstabe d
 
+genannten Vorschriften ermächtigen, soweit eine Rechtsverordnung nach Absatz 7 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
+
 (6) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nummer 2 und des Absatzes 3 Nummer 2, 3, 4, 6, 7 oder 15 mit einer Geldbuße bis zu fünfzigtausend Euro, in den Fällen des Absatzes 1 Nummer 1 Buchstabe d, Nummer 3 und 5, des Absatzes 3 Nummer 5, 8, 9, 13, 14 und 16, des Absatzes 4 und des Absatzes 5 Nummer 2 mit einer Geldbuße bis zu dreißigtausend Euro und in den übrigen Fällen mit einer Geldbuße bis zu zehntausend Euro geahndet werden.
 
 (7) Das Bundesministerium wird ermächtigt, soweit dies zur Durchsetzung der Rechtsakte der Europäischen Union erforderlich ist, durch Rechtsverordnung ohne Zustimmung des Bundesrates die Tatbestände zu bezeichnen, die als Ordnungswidrigkeit nach Absatz 5 geahndet werden können.
@@ -768,6 +896,8 @@ Ist eine Ordnungswidrigkeit nach § 40 Absatz 1 oder 3 bis 5 begangen worden, so
 1. Gegenstände, auf die sich die Ordnungswidrigkeit bezieht, oder
 
 2. Gegenstände, die zu ihrer Begehung oder Vorbereitung gebraucht worden oder bestimmt gewesen sind,
+
+eingezogen werden. § 23 des Gesetzes über Ordnungswidrigkeiten ist anzuwenden.
 
 ## Teil 8: Schlussbestimmungen
 
@@ -781,7 +911,11 @@ Soweit in diesem Gesetz die Landesregierungen zum Erlass von Rechtsverordnungen 
 
 (2) Das Bundesministerium wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates
 
-1. den Verweis in einer innerstaatlichen Vorschrift des Agrargeoschutzrechts auf eine Vorschrift in einem Rechtsakt a)der Europäischen Union zu ändern, soweit es zur Anpassung an eine Änderung dieser Vorschrift erforderlich ist, oderb)der Europäischen Union, die durch eine inhaltsgleiche Vorschrift der Europäischen Union ersetzt worden ist, durch den Verweis auf die ersetzende Vorschrift anzupassen, der Europäischen Union zu ändern, soweit es zur Anpassung an eine Änderung dieser Vorschrift erforderlich ist, oder der Europäischen Union, die durch eine inhaltsgleiche Vorschrift der Europäischen Union ersetzt worden ist, durch den Verweis auf die ersetzende Vorschrift anzupassen,
+1. den Verweis in einer innerstaatlichen Vorschrift des Agrargeoschutzrechts auf eine Vorschrift in einem Rechtsakt
+
+a) der Europäischen Union zu ändern, soweit es zur Anpassung an eine Änderung dieser Vorschrift erforderlich ist, oder
+
+b) der Europäischen Union, die durch eine inhaltsgleiche Vorschrift der Europäischen Union ersetzt worden ist, durch den Verweis auf die ersetzende Vorschrift anzupassen,
 
 2. eine innerstaatliche Vorschrift des Agrargeoschutzrechts zu streichen oder in ihrem Wortlaut einem verbleibenden Anwendungsbereich anzupassen, soweit sie durch den Erlass entsprechenden unmittelbar anwendbaren Unionsrechts unanwendbar geworden ist, oder
 
@@ -822,6 +956,8 @@ Von den bundesrechtlichen Regelungen des Verwaltungsverfahrens, die auf der Grun
 3. im g.t.S.-Bereich: die einschlägigen Bestimmungen des Lebensmittelspezialitätengesetzes und der Lebensmittelspezialitätenverordnung;
 
 4. im Spirituosenbereich: in entsprechender Anwendung die einschlägigen Bestimmungen des Markengesetzes, der Markenverordnung und des Patentkostengesetzes.
+
+Im Agrarbereich treten an die Stelle der einschlägigen Bestimmungen der DPMA-Verordnung in ihrer bis zum 16. Januar 2026 jeweils geltenden Fassung die entsprechenden Bestimmungen des Weingesetzes und der Weinverordnung in ihrer bis zum 16. Januar 2026 jeweils geltenden Fassung. Auf Verfahren im Sinne des § 36 Absatz 1 und 2 ist im Agrar-, Wein- und Spirituosenbereich Satz 1 Nummer 1 entsprechend anzuwenden.
 
 (6) Bis zum Inkrafttreten einer Rechtsverordnung, die auf die Verordnungsermächtigung des § 4 Absatz 2 Nummer 1 gestützt ist, findet § 2 Absatz 1 Nummer 13 im Weinbereich keine Anwendung.
 

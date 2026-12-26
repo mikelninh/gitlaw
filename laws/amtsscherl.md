@@ -24,6 +24,18 @@ Auf Beschluß der Bundesregierung gebe ich folgendes bekannt:
 
 ### 3.
 
+(1) Es sind drei Größen für Amtsschilder zugelassen. Die Abmessungen betragen in Zentimetern:
+
+| Größe | I | II | III |  |
+| --- | --- | --- | --- | --- |
+| a) Breite | 42 | 29,7 | 21 |  |
+| b) Höhe |  |  |  |  |
+|  | 1. des allgemeinen Amtsschildes (Ziffer 1) | 59,4 | 42 | 29,7 |
+|  | 2. des gemeinsamen Amtsschildes mehrerer Dienststellen (Ziffer 2) | 42,4 | 30 | 21,2 |
+|  | 3. der Anhängeschilder zu Ziffer 2 |  |  |  |
+|  | bei einzeiliger Beschriftung | 17 | 12 | 8,5 |
+|  | bei zweizeiliger Beschriftung | 24 | 17 | 12 |
+
 (2) Welche der zugelassenen Größen des Amtsschildes gewählt wird, bestimmt sich nach der Größe und Gestaltung des Gebäudes und der Fläche, auf der das Amtsschild befestigt werden soll.
 
 ### 4.
@@ -44,4 +56,18 @@ Die Bestimmungen über die Amtsschilder der deutschen Vertretungen im Ausland er
 
 ### Schlußformel
 
+Der Bundesminister des Innern
+
 ### Muster
+
+(Fundstelle: BAnz AT 17.06.2021 B2)
+
+Allgemeines Amtsschild
+
+[Abbildung: siehe amtliche Fassung]
+
+Gemeinsames Amtsschild mehrerer Dienststellen mit Anhängeschildern
+
+[Abbildung: siehe amtliche Fassung]
+
+> (+++ Die Vorlage ist über das Bundesministerium des Innern, für Bau und Heimat zu beziehen +++) Muster Kursivdruck: Fehlschreibung des Wortes "Amtschild" in "Amtsschild" korrigiert

@@ -1,5 +1,4 @@
-# Gesetz über die Anpassung von Kreditverträgen an Marktbedingungen sowie
-über Ausgleichsleistungen an Kreditnehmer
+# Gesetz über die Anpassung von Kreditverträgen an Marktbedingungen sowie über Ausgleichsleistungen an Kreditnehmer
 
 **Abkürzung:** KredAAG
 **Ausfertigungsdatum:** 1991-06-24
@@ -65,16 +64,13 @@ Die Ersetzung der in den §§ 3 und 5 bezeichneten Kredite durch andere Finanzie
 
 (3) Anträge auf Zahlung eines Zinszuschusses gemäß § 3 Abs. 1 und § 5 Abs. 1 können nach dem 31. März 1996 nicht mehr gestellt werden.
 
-### § 8 — Erlöschen von Zinsen aus an Grundstücken
-gesicherten Schuldverhältnissen, die vor dem
-28. Juni 1948 entstanden sind
+### § 8 — Erlöschen von Zinsen aus an Grundstücken gesicherten Schuldverhältnissen, die vor dem 28. Juni 1948 entstanden sind
 
 (1) Rückständige Zinsen aus Darlehen und sonstigen Forderungen, die durch Grundpfandrechte an in dem in Artikel 3 des Einigungsvertrages genannten Gebiet belegenen Grundstücken gesichert sind und auf Schuldverhältnissen beruhen, die vor dem 28. Juni 1948 entstanden sind, sind für den Zeitraum bis zum 30. Juni 1990 erloschen, soweit sie durch gesetzliche Vorschriften gestundet wurden. Hat der Schuldner eine solche Zinsforderung nach dem 30. Juni 1990 erfüllt, hat er einen Anspruch auf Rückerstattung.
 
 (2) Absatz 1 gilt für die Zinsen aus den dort bezeichneten Grundpfandrechten entsprechend.
 
-### § 9 — Erlöschen von Zinsen aus Aufbaukrediten
-an private Vermieter
+### § 9 — Erlöschen von Zinsen aus Aufbaukrediten an private Vermieter
 
 (1) Rückständige Zinsen aus Darlehen, die durch Kreditinstitute der ehemaligen Deutschen Demokratischen Republik an private Vermieter von Wohn- und Gewerberaum vergeben wurden und die durch Aufbaugrundschulden oder Aufbauhypotheken an in dem in Artikel 3 des Einigungsvertrages genannten Gebiet belegenen Grundstücken gesichert sind, sind für den Zeitraum bis zum 30. Juni 1990 erloschen, soweit sie fällig oder durch gesetzliche Vorschriften gestundet wurden.
 

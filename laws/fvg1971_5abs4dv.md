@@ -1,5 +1,4 @@
-# Verordnung zur Durchführung von § 5 Abs. 4 des
-Finanzverwaltungsgesetzes
+# Verordnung zur Durchführung von § 5 Abs. 4 des Finanzverwaltungsgesetzes
 
 **Abkürzung:** FVG1971§5Abs4DV
 **Ausfertigungsdatum:** 2002-08-22

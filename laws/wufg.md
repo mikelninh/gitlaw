@@ -1,6 +1,4 @@
-# Gesetz zur Regelung der Folgen rechtswidriger Handlungen bei der
-Währungsumstellung von Mark der Deutschen Demokratischen Republik in Deutsche
-Mark
+# Gesetz zur Regelung der Folgen rechtswidriger Handlungen bei der Währungsumstellung von Mark der Deutschen Demokratischen Republik in Deutsche Mark
 
 **Abkürzung:** WUFG
 **Ausfertigungsdatum:** 1993-08-24

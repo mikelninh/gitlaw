@@ -2,7 +2,7 @@
 
 **Abkürzung:** MetallbMstrV 2025
 **Ausfertigungsdatum:** 2024-12-02
-**Stand:** Ersetzt V 7110-3-147 v. 22.3.2002 I 1224 (MetallbMstrV)
+**Hinweis:** Ersetzt V 7110-3-147 v. 22.3.2002 I 1224 (MetallbMstrV)
 
 ---
 
@@ -24,7 +24,25 @@ Diese Verordnung regelt das Meisterprüfungsberufsbild, die in der Prüfung in d
 
 (1) In den Teilen I und II der Meisterprüfung im Metallbauer-Handwerk hat der Prüfling die beruflichen Handlungskompetenzen nachzuweisen, die sich auf wesentliche Tätigkeiten seines Gewerbes und die erforderlichen fachtheoretischen Kenntnisse beziehen. Grundlage dafür sind folgende Fertigkeiten und Kenntnisse:
 
-1. einen Betrieb im Metallbauer-Handwerk führen und organisieren und dabei technische, kaufmännische und personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung a)der Kostenstrukturen,b)der Wettbewerbssituation,c)der für den Betrieb wesentlichen Aus-, Fort- und Weiterbildung des Personals,d)der Betriebsorganisation,e)des Qualitätsmanagements,f)des Arbeitsschutzrechtes,g)des Datenschutzes, der Datensicherheit und der Datenverarbeitung,h)der ökologischen Nachhaltigkeit, der ökonomischen Nachhaltigkeit und der sozialen Nachhaltigkeit sowiei)technologischer Entwicklungen sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien, der Kostenstrukturen, der Wettbewerbssituation, der für den Betrieb wesentlichen Aus-, Fort- und Weiterbildung des Personals, der Betriebsorganisation, des Qualitätsmanagements, des Arbeitsschutzrechtes, des Datenschutzes, der Datensicherheit und der Datenverarbeitung, der ökologischen Nachhaltigkeit, der ökonomischen Nachhaltigkeit und der sozialen Nachhaltigkeit sowie technologischer Entwicklungen sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
+1. einen Betrieb im Metallbauer-Handwerk führen und organisieren und dabei technische, kaufmännische und personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung
+
+a) der Kostenstrukturen,
+
+b) der Wettbewerbssituation,
+
+c) der für den Betrieb wesentlichen Aus-, Fort- und Weiterbildung des Personals,
+
+d) der Betriebsorganisation,
+
+e) des Qualitätsmanagements,
+
+f) des Arbeitsschutzrechtes,
+
+g) des Datenschutzes, der Datensicherheit und der Datenverarbeitung,
+
+h) der ökologischen Nachhaltigkeit, der ökonomischen Nachhaltigkeit und der sozialen Nachhaltigkeit sowie
+
+i) technologischer Entwicklungen sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
 
 2. Konzepte für Betriebs- und Lagerausstattung sowie für logistische Geschäfts- und Arbeitsprozesse entwickeln und umsetzen,
 
@@ -32,9 +50,37 @@ Diese Verordnung regelt das Meisterprüfungsberufsbild, die in der Prüfung in d
 
 4. Geschäfts- und Arbeitsprozesse zur Leistungserbringung, auch unter Einsatz von digitalen und vernetzten Informations- und Kommunikationstechnologien, planen, organisieren und überwachen,
 
-5. Leistungen im Metallbauer-Handwerk erbringen, insbesondere a)Herstellen von Konstruktionen, von Baugruppen und Bauteilen mittels manueller Fertigungsverfahren, maschineller Fertigungsverfahren sowie automatisierter Fertigungsverfahren und Oberflächen behandeln,b)Schadensanalysen sowie Fehlersuchen und Störungssuchen durchführen, Instandsetzungsmöglichkeiten vorschlagen sowie Instandsetzungen durchführen sowiec)Risiko- und Gefährdungsbeurteilungen durchführen und dokumentieren, Herstellen von Konstruktionen, von Baugruppen und Bauteilen mittels manueller Fertigungsverfahren, maschineller Fertigungsverfahren sowie automatisierter Fertigungsverfahren und Oberflächen behandeln, Schadensanalysen sowie Fehlersuchen und Störungssuchen durchführen, Instandsetzungsmöglichkeiten vorschlagen sowie Instandsetzungen durchführen sowie Risiko- und Gefährdungsbeurteilungen durchführen und dokumentieren,
+5. Leistungen im Metallbauer-Handwerk erbringen, insbesondere
 
-6. technische Gesichtspunkte, organisatorische Gesichtspunkte sowie rechtliche Gesichtspunkte bei der Leistungserbringung berücksichtigen, insbesondere a)die Festigkeit, die Statik und die Dynamik von Metallbauarbeiten,b)den Korrosionsschutz von Bauteilen,c)manuelle Fertigungsverfahren, maschinelle Fertigungsverfahren sowie automatisierte Fertigungsverfahren,d)die Verbindungstechniken sowie die Befestigungstechniken,e)die berufsbezogenen Rechtsvorschriften und technischen Normen,f)die allgemein anerkannten Regeln der Technik,g)die Aspekte der ökologischen Nachhaltigkeit, der ökonomischen Nachhaltigkeit sowie der sozialen Nachhaltigkeit,h)die Digitalisierung und die Vernetzung der Geschäfts- und Arbeitsprozesse,i)das Vergaberecht, das Haftungsrecht sowie die Gewährleistung,j)das einzusetzende Personal sowie die Materialien, Arbeits- und Betriebsmittel sowiek)die Möglichkeiten zum Einsatz von Auszubildenden, die Festigkeit, die Statik und die Dynamik von Metallbauarbeiten, den Korrosionsschutz von Bauteilen, manuelle Fertigungsverfahren, maschinelle Fertigungsverfahren sowie automatisierte Fertigungsverfahren, die Verbindungstechniken sowie die Befestigungstechniken, die berufsbezogenen Rechtsvorschriften und technischen Normen, die allgemein anerkannten Regeln der Technik, die Aspekte der ökologischen Nachhaltigkeit, der ökonomischen Nachhaltigkeit sowie der sozialen Nachhaltigkeit, die Digitalisierung und die Vernetzung der Geschäfts- und Arbeitsprozesse, das Vergaberecht, das Haftungsrecht sowie die Gewährleistung, das einzusetzende Personal sowie die Materialien, Arbeits- und Betriebsmittel sowie die Möglichkeiten zum Einsatz von Auszubildenden,
+a) Herstellen von Konstruktionen, von Baugruppen und Bauteilen mittels manueller Fertigungsverfahren, maschineller Fertigungsverfahren sowie automatisierter Fertigungsverfahren und Oberflächen behandeln,
+
+b) Schadensanalysen sowie Fehlersuchen und Störungssuchen durchführen, Instandsetzungsmöglichkeiten vorschlagen sowie Instandsetzungen durchführen sowie
+
+c) Risiko- und Gefährdungsbeurteilungen durchführen und dokumentieren,
+
+6. technische Gesichtspunkte, organisatorische Gesichtspunkte sowie rechtliche Gesichtspunkte bei der Leistungserbringung berücksichtigen, insbesondere
+
+a) die Festigkeit, die Statik und die Dynamik von Metallbauarbeiten,
+
+b) den Korrosionsschutz von Bauteilen,
+
+c) manuelle Fertigungsverfahren, maschinelle Fertigungsverfahren sowie automatisierte Fertigungsverfahren,
+
+d) die Verbindungstechniken sowie die Befestigungstechniken,
+
+e) die berufsbezogenen Rechtsvorschriften und technischen Normen,
+
+f) die allgemein anerkannten Regeln der Technik,
+
+g) die Aspekte der ökologischen Nachhaltigkeit, der ökonomischen Nachhaltigkeit sowie der sozialen Nachhaltigkeit,
+
+h) die Digitalisierung und die Vernetzung der Geschäfts- und Arbeitsprozesse,
+
+i) das Vergaberecht, das Haftungsrecht sowie die Gewährleistung,
+
+j) das einzusetzende Personal sowie die Materialien, Arbeits- und Betriebsmittel sowie
+
+k) die Möglichkeiten zum Einsatz von Auszubildenden,
 
 7. Pläne, Skizzen, technische Zeichnungen, auch unter Einsatz von Informations- und Kommunikationstechnologien, anfertigen, bewerten und korrigieren,
 
@@ -54,7 +100,23 @@ Diese Verordnung regelt das Meisterprüfungsberufsbild, die in der Prüfung in d
 
 2. Metallbauarbeiten der Konstruktionstechnik entwerfen, planen, herstellen, montieren, in Betrieb nehmen und instand halten, sowie
 
-3. steuerungstechnische Lösungen entwerfen, planen, herstellen, in Betrieb nehmen sowie instand halten, insbesondere mit a)elektrischen Systemen,b)elektronischen Systemen,c)hydraulischen Systemen,d)pneumatischen Systemen sowiee)mechanischen Systemen. elektrischen Systemen, elektronischen Systemen, hydraulischen Systemen, pneumatischen Systemen sowie mechanischen Systemen.
+3. steuerungstechnische Lösungen entwerfen, planen, herstellen, in Betrieb nehmen sowie instand halten, insbesondere mit
+
+a) elektrischen Systemen,
+
+b) elektronischen Systemen,
+
+c) hydraulischen Systemen,
+
+d) pneumatischen Systemen sowie
+
+e) mechanischen Systemen.
+
+Dabei sind neben den in Absatz 1 Satz 2 Nummer 6 genannten technischen, organisatorischen und rechtlichen Gesichtspunkten bei der Leistungserbringung folgende Gesichtspunkte zu berücksichtigen:
+
+1. bauphysikalische Anforderungen sowie
+
+2. bauordnungsrechtliche Vorschriften und Normen jeweils mit Bezug auf Wärmeschutz, Feuchteschutz sowie Schallschutz.
 
 (3) Im Schwerpunkt Metallgestaltung sind neben den in Absatz 1 Satz 2 Nummer 5 genannten Fertigkeiten und Kenntnissen bei der Leistungserbringung folgende Fertigkeiten und Kenntnisse zugrunde zu legen:
 
@@ -70,6 +132,14 @@ Diese Verordnung regelt das Meisterprüfungsberufsbild, die in der Prüfung in d
 
 6. traditionelle Verfahren und Techniken der Metallbearbeitung anwenden.
 
+Dabei sind neben den in Absatz 1 Satz 2 Nummer 6 genannten technischen, organisatorischen und rechtlichen Gesichtspunkten bei der Leistungserbringung folgende Gesichtspunkte zu berücksichtigen:
+
+1. bauphysikalische Anforderungen, bauordnungsrechtliche Vorschriften und Normen jeweils in Bezug auf Wärmeschutz, Feuchteschutz sowie Schallschutz,
+
+2. Rechtsvorschriften zum Urheberrecht sowie
+
+3. Rechtsvorschriften zum Denkmalschutz.
+
 (4) Im Schwerpunkt Nutz- und Sonderfahrzeugbau sind neben den in Absatz 1 Satz 2 Nummer 5 genannten Fertigkeiten und Kenntnissen bei der Leistungserbringung folgende Fertigkeiten und Kenntnisse zugrunde zu legen:
 
 1. Nutz- und Sonderfahrzeuge konstruieren, herstellen, ausrüsten, umbauen und instand halten sowie Schadensanalysen durchführen, insbesondere in Bezug auf Aufbauten sowie Anbauten, auf Anhänger, auf Krane, auf Ladebordwände und auf Ladungsträger,
@@ -80,11 +150,31 @@ Diese Verordnung regelt das Meisterprüfungsberufsbild, die in der Prüfung in d
 
 4. Metallbauarbeiten im Schwerpunkt Nutz- und Sonderfahrzeugbau entwerfen, planen, herstellen, montieren, in Betrieb nehmen sowie instand halten,
 
-5. steuerungstechnische Lösungen entwerfen, planen, herstellen, in Betrieb nehmen sowie instand halten mit a)elektrischen Systemen,b)elektronischen Systemen,c)hydraulischen Systemen,d)pneumatischen Systemen sowiee)mechanischen Systemen, elektrischen Systemen, elektronischen Systemen, hydraulischen Systemen, pneumatischen Systemen sowie mechanischen Systemen,
+5. steuerungstechnische Lösungen entwerfen, planen, herstellen, in Betrieb nehmen sowie instand halten mit
+
+a) elektrischen Systemen,
+
+b) elektronischen Systemen,
+
+c) hydraulischen Systemen,
+
+d) pneumatischen Systemen sowie
+
+e) mechanischen Systemen,
 
 6. Lösungen nach Nummer 5 mit Nutz- und Sonderfahrzeugen vernetzen sowie
 
 7. fahrzeugtechnische Datensysteme, Datenübertragungssysteme, Diagnosesysteme, Messsysteme sowie Prüfsysteme für die Vernetzung der Anbauteile mit Nutz- und Sonderfahrzeugen nutzen.
+
+Dabei sind neben den in Absatz 1 Satz 2 Nummer 6 genannten technischen, organisatorischen und rechtlichen Gesichtspunkten bei der Leistungserbringung folgende Gesichtspunkte zu berücksichtigen:
+
+1. technische Herstellervorgaben,
+
+2. Rechtsvorschriften und Normen für Straßenfahrzeuge,
+
+3. Regelungen für Sonderfahrzeuge sowie
+
+4. Regelungen für Arbeiten an Fahrzeugen mit Verbrennungsmotoren sowie mit kohlendioxidemissionsfreien Antriebssystemen.
 
 ### § 3 — Ziel und Gliederung der Prüfung in Teil I
 
@@ -180,11 +270,57 @@ Diese Verordnung regelt das Meisterprüfungsberufsbild, die in der Prüfung in d
 
 (2) Das Handlungsfeld „Anforderungen von Kundinnen und Kunden eines Betriebs im Metallbauer-Handwerk analysieren, Lösungen erarbeiten und anbieten“ besteht aus folgenden Qualifikationen:
 
-1. Kundenwünsche und die Rahmenbedingungen zu deren Erfüllung analysieren, dokumentieren sowie bewerten und daraus Anforderungen ableiten, hierzu zählen insbesondere: a)Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten,b)Ausschreibungen oder Angebotsanfragen öffentlicher Auftraggeber oder privater Auftraggeber analysieren und bewerten,c)technische Dokumente, insbesondere Bauzeichnungen sowie Konstruktionszeichnungen, Leistungsverzeichnisse, Herstellerrichtlinien und Schaltpläne, analysieren, bewerten sowie die Vorgehensweise zur auftragsbezogenen Prüfung der Voraussetzungen für die Ausführung des Kundenauftrags beschreiben,d)Mess- und Prüfverfahren zur Feststellung der Rahmenbedingungen an den Objekten des gewählten Schwerpunkts erläutern und bewerten, fehlerhafte Vorleistungen erkennen und dokumentieren,e)Vorgehensweise bei Schadensanalysen, Fehlersuchen sowie Störungssuchen an Metallbauarbeiten erläutern und Analyseergebnisse interpretieren sowief)Ergebnisse der vorstehenden Handlungsschritte dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten, Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, Ausschreibungen oder Angebotsanfragen öffentlicher Auftraggeber oder privater Auftraggeber analysieren und bewerten, technische Dokumente, insbesondere Bauzeichnungen sowie Konstruktionszeichnungen, Leistungsverzeichnisse, Herstellerrichtlinien und Schaltpläne, analysieren, bewerten sowie die Vorgehensweise zur auftragsbezogenen Prüfung der Voraussetzungen für die Ausführung des Kundenauftrags beschreiben, Mess- und Prüfverfahren zur Feststellung der Rahmenbedingungen an den Objekten des gewählten Schwerpunkts erläutern und bewerten, fehlerhafte Vorleistungen erkennen und dokumentieren, Vorgehensweise bei Schadensanalysen, Fehlersuchen sowie Störungssuchen an Metallbauarbeiten erläutern und Analyseergebnisse interpretieren sowie Ergebnisse der vorstehenden Handlungsschritte dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten,
+1. Kundenwünsche und die Rahmenbedingungen zu deren Erfüllung analysieren, dokumentieren sowie bewerten und daraus Anforderungen ableiten, hierzu zählen insbesondere:
 
-2. Lösungsmöglichkeiten entwickeln, erläutern und begründen, auch unter Berücksichtigung der berufsbezogenen Rechtsvorschriften und technischen Normen sowie der allgemein anerkannten Regeln der Technik, hierzu zählen insbesondere: a)Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Bauteilen, Beschichtungen, Maschinen, Werkzeugen, Geräten sowie Personal, auch unter Berücksichtigung einzusetzender Verfahren, der Produktlebenszyklen sowie der Möglichkeiten aus Kreislaufwirtschaftsprozessen, darstellen, erläutern und begründen,b)Sicherheitsrisiken, Gesundheitsrisiken sowie Haftungsrisiken bewerten und Konsequenzen ableiten,c)Skizzen, Entwürfe, Zeichnungen und Modelle für Metallbauarbeiten, auch unter Anwendung von Informations- und Kommunikationstechnologien, unter Berücksichtigung von Anforderungen für die Umsetzung erstellen, bewerten und korrigieren,d)Entwerfen und Planen von steuerungstechnischen Lösungen mit aa)elektrischen Systemen,bb)elektronischen Systemen,cc)hydraulischen Systemen,dd)pneumatischen Systemen sowieee)mechanischen Systemen,e)Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und von Rechtsvorschriften, darauf aufbauend Ausschreibungen oder Angebotsanfragen erstellen sowie hierauf eingehende Angebote bewerten sowief)Vorteile sowie Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostengesichtspunkte, gestalterische Gesichtspunkte, rechtliche Gesichtspunkte sowie sicherheitstechnische Gesichtspunkte erläutern und abwägen sowie daraus eine Lösung auswählen und diese Auswahl begründen sowie Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Bauteilen, Beschichtungen, Maschinen, Werkzeugen, Geräten sowie Personal, auch unter Berücksichtigung einzusetzender Verfahren, der Produktlebenszyklen sowie der Möglichkeiten aus Kreislaufwirtschaftsprozessen, darstellen, erläutern und begründen, Sicherheitsrisiken, Gesundheitsrisiken sowie Haftungsrisiken bewerten und Konsequenzen ableiten, Skizzen, Entwürfe, Zeichnungen und Modelle für Metallbauarbeiten, auch unter Anwendung von Informations- und Kommunikationstechnologien, unter Berücksichtigung von Anforderungen für die Umsetzung erstellen, bewerten und korrigieren, Entwerfen und Planen von steuerungstechnischen Lösungen mit aa)elektrischen Systemen,bb)elektronischen Systemen,cc)hydraulischen Systemen,dd)pneumatischen Systemen sowieee)mechanischen Systemen, elektrischen Systemen, elektronischen Systemen, hydraulischen Systemen, pneumatischen Systemen sowie mechanischen Systemen, Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und von Rechtsvorschriften, darauf aufbauend Ausschreibungen oder Angebotsanfragen erstellen sowie hierauf eingehende Angebote bewerten sowie Vorteile sowie Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostengesichtspunkte, gestalterische Gesichtspunkte, rechtliche Gesichtspunkte sowie sicherheitstechnische Gesichtspunkte erläutern und abwägen sowie daraus eine Lösung auswählen und diese Auswahl begründen sowie
+a) Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten,
 
-3. Angebote kalkulieren, erstellen und erläutern sowie Leistungen vereinbaren, hierzu zählen insbesondere: a)Personalkosten, Materialkosten sowie Gerätekosten auf der Grundlage der Planungen kalkulieren,b)auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen, Preise kalkulieren,c)Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen,d)Angebotsunterlagen vorbereiten, Angebote erstellen,e)Angebotspositionen und Vertragsbedingungen gegenüber Kundinnen und Kunden erläutern und begründen sowie Leistungen vereinbaren sowief)Hinweispflichten, insbesondere Hinweise auf Wartungspflichten und Sicherheitsanweisungen, erläutern. Personalkosten, Materialkosten sowie Gerätekosten auf der Grundlage der Planungen kalkulieren, auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen, Preise kalkulieren, Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen, Angebotsunterlagen vorbereiten, Angebote erstellen, Angebotspositionen und Vertragsbedingungen gegenüber Kundinnen und Kunden erläutern und begründen sowie Leistungen vereinbaren sowie Hinweispflichten, insbesondere Hinweise auf Wartungspflichten und Sicherheitsanweisungen, erläutern.
+b) Ausschreibungen oder Angebotsanfragen öffentlicher Auftraggeber oder privater Auftraggeber analysieren und bewerten,
+
+c) technische Dokumente, insbesondere Bauzeichnungen sowie Konstruktionszeichnungen, Leistungsverzeichnisse, Herstellerrichtlinien und Schaltpläne, analysieren, bewerten sowie die Vorgehensweise zur auftragsbezogenen Prüfung der Voraussetzungen für die Ausführung des Kundenauftrags beschreiben,
+
+d) Mess- und Prüfverfahren zur Feststellung der Rahmenbedingungen an den Objekten des gewählten Schwerpunkts erläutern und bewerten, fehlerhafte Vorleistungen erkennen und dokumentieren,
+
+e) Vorgehensweise bei Schadensanalysen, Fehlersuchen sowie Störungssuchen an Metallbauarbeiten erläutern und Analyseergebnisse interpretieren sowie
+
+f) Ergebnisse der vorstehenden Handlungsschritte dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten,
+
+2. Lösungsmöglichkeiten entwickeln, erläutern und begründen, auch unter Berücksichtigung der berufsbezogenen Rechtsvorschriften und technischen Normen sowie der allgemein anerkannten Regeln der Technik, hierzu zählen insbesondere:
+
+a) Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Bauteilen, Beschichtungen, Maschinen, Werkzeugen, Geräten sowie Personal, auch unter Berücksichtigung einzusetzender Verfahren, der Produktlebenszyklen sowie der Möglichkeiten aus Kreislaufwirtschaftsprozessen, darstellen, erläutern und begründen,
+
+b) Sicherheitsrisiken, Gesundheitsrisiken sowie Haftungsrisiken bewerten und Konsequenzen ableiten,
+
+c) Skizzen, Entwürfe, Zeichnungen und Modelle für Metallbauarbeiten, auch unter Anwendung von Informations- und Kommunikationstechnologien, unter Berücksichtigung von Anforderungen für die Umsetzung erstellen, bewerten und korrigieren,
+
+d) Entwerfen und Planen von steuerungstechnischen Lösungen mit
+
+aa) elektrischen Systemen,
+
+bb) elektronischen Systemen,
+
+cc) hydraulischen Systemen,
+
+dd) pneumatischen Systemen sowie
+
+ee) mechanischen Systemen,
+
+e) Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und von Rechtsvorschriften, darauf aufbauend Ausschreibungen oder Angebotsanfragen erstellen sowie hierauf eingehende Angebote bewerten sowie
+
+f) Vorteile sowie Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostengesichtspunkte, gestalterische Gesichtspunkte, rechtliche Gesichtspunkte sowie sicherheitstechnische Gesichtspunkte erläutern und abwägen sowie daraus eine Lösung auswählen und diese Auswahl begründen sowie
+
+3. Angebote kalkulieren, erstellen und erläutern sowie Leistungen vereinbaren, hierzu zählen insbesondere:
+
+a) Personalkosten, Materialkosten sowie Gerätekosten auf der Grundlage der Planungen kalkulieren,
+
+b) auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen, Preise kalkulieren,
+
+c) Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen,
+
+d) Angebotsunterlagen vorbereiten, Angebote erstellen,
+
+e) Angebotspositionen und Vertragsbedingungen gegenüber Kundinnen und Kunden erläutern und begründen sowie Leistungen vereinbaren sowie
+
+f) Hinweispflichten, insbesondere Hinweise auf Wartungspflichten und Sicherheitsanweisungen, erläutern.
 
 ### § 10 — Handlungsfeld „Leistungen eines Betriebs im Metallbauer-Handwerk erbringen, kontrollieren und übergeben“
 
@@ -192,11 +328,93 @@ Diese Verordnung regelt das Meisterprüfungsberufsbild, die in der Prüfung in d
 
 (2) Das Handlungsfeld „Leistungen eines Betriebs im Metallbauer-Handwerk erbringen, kontrollieren und übergeben“ besteht aus folgenden Qualifikationen:
 
-1. die Erbringung der Leistungen vorbereiten, hierzu zählen insbesondere: a)Methoden der Arbeitsplanung und Arbeitsorganisation erläutern, auswählen und Auswahl begründen sowie unter Berücksichtigung einzusetzender Herstellungs- und Instandsetzungsverfahren den Einsatz von Personal, Materialien, Geräten, Maschinen sowie Werkzeugen planen,b)mögliche Störungen bei der Leistungserbringung, auch in der Zusammenarbeit mit anderen an der Leistungserbringung Beteiligten, vorhersehen und Auswirkungen bewerten sowie Lösungen zu deren Vermeidung oder Behebung entwickeln,c)Handhabungshinweise, Produktinformationen und Herstellerbedingungen für Geräte, Maschinen, Werkzeuge, Fahrzeuge, Materialien, Bauteile sowie Beschichtungen leistungsbezogen auswerten und erläutern,d)technische Dokumente, insbesondere Bauzeichnungen sowie Konstruktionszeichnungen, Schaltpläne, technische Arbeitspläne, Fertigungsskizzen und Montageanweisungen, auch unter Berücksichtigung haftungsrechtlicher Aspekte, gewährleistungsrechtlicher Aspekte sowie sicherheitsbezogener Aspekte, bewerten sowie Normen und Regelwerke berücksichtigen,e)Vorgehensweise zur Feststellung der Rahmenbedingungen sowie der Aufmaßerstellung an den Objekten des gewählten Schwerpunkts erläutern und bewerten, Abweichungen von Plänen dokumentieren und Konsequenzen ableiten,f)Metallbauarbeiten konstruieren, insbesondere technische Berechnungen durchführen, zu verwendende Materialien und anzuwendende Herstellungsverfahren beschreiben, auswählen sowie die jeweilige Auswahl begründen sowie Zeichnungen, auch unter Anwendung von Informations- und Kommunikationstechnologien, erstellen,g)Bauablaufplanung erstellen und notwendige Abstimmungsprozesse beschreiben,h)Verbindungen und Befestigungen unter Berücksichtigung von Statik, Dynamik, Wärmedämmung, Schallschutz und Feuchtigkeitsschutz sowie Verbindungsmitteln und Befestigungsmitteln planen,i)Planen von steuerungstechnischen Lösungen mit aa)elektrischen Systemen,bb)elektronischen Systemen,cc)hydraulischen Systemen,dd)pneumatischen Systemen sowieee)mechanischen Systemen,j)Baustellen sowie Arbeitsplätze unter Berücksichtigung von Sicherheitsaspekten und Logistik vorbereiten und Genehmigungen einholen,k)Entsorgung der nicht-recyclebaren Materialien und der nicht-recyclebaren Hilfsstoffe planen und dokumentieren, recyclebare Materialien und recyclebare Hilfsstoffe der Wiederverwertung zuführen sowiel)Folgeprozesse organisieren, insbesondere Bestellungen auslösen und Unteraufträge vergeben, Wareneingangskontrollen festlegen, Methoden der Arbeitsplanung und Arbeitsorganisation erläutern, auswählen und Auswahl begründen sowie unter Berücksichtigung einzusetzender Herstellungs- und Instandsetzungsverfahren den Einsatz von Personal, Materialien, Geräten, Maschinen sowie Werkzeugen planen, mögliche Störungen bei der Leistungserbringung, auch in der Zusammenarbeit mit anderen an der Leistungserbringung Beteiligten, vorhersehen und Auswirkungen bewerten sowie Lösungen zu deren Vermeidung oder Behebung entwickeln, Handhabungshinweise, Produktinformationen und Herstellerbedingungen für Geräte, Maschinen, Werkzeuge, Fahrzeuge, Materialien, Bauteile sowie Beschichtungen leistungsbezogen auswerten und erläutern, technische Dokumente, insbesondere Bauzeichnungen sowie Konstruktionszeichnungen, Schaltpläne, technische Arbeitspläne, Fertigungsskizzen und Montageanweisungen, auch unter Berücksichtigung haftungsrechtlicher Aspekte, gewährleistungsrechtlicher Aspekte sowie sicherheitsbezogener Aspekte, bewerten sowie Normen und Regelwerke berücksichtigen, Vorgehensweise zur Feststellung der Rahmenbedingungen sowie der Aufmaßerstellung an den Objekten des gewählten Schwerpunkts erläutern und bewerten, Abweichungen von Plänen dokumentieren und Konsequenzen ableiten, Metallbauarbeiten konstruieren, insbesondere technische Berechnungen durchführen, zu verwendende Materialien und anzuwendende Herstellungsverfahren beschreiben, auswählen sowie die jeweilige Auswahl begründen sowie Zeichnungen, auch unter Anwendung von Informations- und Kommunikationstechnologien, erstellen, Bauablaufplanung erstellen und notwendige Abstimmungsprozesse beschreiben, Verbindungen und Befestigungen unter Berücksichtigung von Statik, Dynamik, Wärmedämmung, Schallschutz und Feuchtigkeitsschutz sowie Verbindungsmitteln und Befestigungsmitteln planen, Planen von steuerungstechnischen Lösungen mit aa)elektrischen Systemen,bb)elektronischen Systemen,cc)hydraulischen Systemen,dd)pneumatischen Systemen sowieee)mechanischen Systemen, elektrischen Systemen, elektronischen Systemen, hydraulischen Systemen, pneumatischen Systemen sowie mechanischen Systemen, Baustellen sowie Arbeitsplätze unter Berücksichtigung von Sicherheitsaspekten und Logistik vorbereiten und Genehmigungen einholen, Entsorgung der nicht-recyclebaren Materialien und der nicht-recyclebaren Hilfsstoffe planen und dokumentieren, recyclebare Materialien und recyclebare Hilfsstoffe der Wiederverwertung zuführen sowie Folgeprozesse organisieren, insbesondere Bestellungen auslösen und Unteraufträge vergeben, Wareneingangskontrollen festlegen,
+1. die Erbringung der Leistungen vorbereiten, hierzu zählen insbesondere:
 
-2. die Leistungen erbringen, hierzu zählen insbesondere: a)berufsbezogene Rechtsvorschriften, technische Normen sowie die allgemein anerkannten Regeln der Technik anwenden,b)Maßnahmen zur Gefahrenvermeidung und zur Gefahrenbeseitigung erläutern sowie Konsequenzen ableiten,c)Fehler und Mängel in der Erbringung der Leistungen erläutern sowie Maßnahmen zu deren Beseitigung ableiten,d)Vorgehensweise zur Erbringung von Leistungen im gewählten Schwerpunkt unter Berücksichtigung unterschiedlicher Herstellungsverfahren sowie Instandsetzungsverfahren erläutern und begründen sowiee)Beschreiben und Bewerten von aa)manuellen Bearbeitungsverfahren sowie manuellen Verarbeitungsverfahren,bb)maschinellen Bearbeitungsverfahren sowie maschinellen Verarbeitungsverfahren sowiecc)programmgesteuerten Bearbeitungsverfahren sowie programmgesteuerten Verarbeitungsverfahren,f)Verfahren zur Oberflächenbehandlung unter Berücksichtigung besonderer Gestaltungsmerkmale und des Korrosionsschutzes beschreiben und bewerten,g)Transport von Metallbauarbeiten unter Berücksichtigung der Ladungssicherung und damit verbundener rechtlicher Regelungen planen sowieh)Beschreiben und Bewerten der Vorgehensweise zur Instandsetzung bei Schäden, Fehlern und Störungen an Metallbauarbeiten sowie zur Umsetzung von Konstruktionen mit aa)hydraulischen Baugruppen sowie Komponenten,bb)pneumatischen Baugruppen sowie Komponenten,cc)mechanischen Baugruppen sowie Komponenten,dd)elektrischen Baugruppen sowie Komponenten sowieee)elektronischen Baugruppen sowie Komponenten sowie berufsbezogene Rechtsvorschriften, technische Normen sowie die allgemein anerkannten Regeln der Technik anwenden, Maßnahmen zur Gefahrenvermeidung und zur Gefahrenbeseitigung erläutern sowie Konsequenzen ableiten, Fehler und Mängel in der Erbringung der Leistungen erläutern sowie Maßnahmen zu deren Beseitigung ableiten, Vorgehensweise zur Erbringung von Leistungen im gewählten Schwerpunkt unter Berücksichtigung unterschiedlicher Herstellungsverfahren sowie Instandsetzungsverfahren erläutern und begründen sowie Beschreiben und Bewerten von aa)manuellen Bearbeitungsverfahren sowie manuellen Verarbeitungsverfahren,bb)maschinellen Bearbeitungsverfahren sowie maschinellen Verarbeitungsverfahren sowiecc)programmgesteuerten Bearbeitungsverfahren sowie programmgesteuerten Verarbeitungsverfahren, manuellen Bearbeitungsverfahren sowie manuellen Verarbeitungsverfahren, maschinellen Bearbeitungsverfahren sowie maschinellen Verarbeitungsverfahren sowie programmgesteuerten Bearbeitungsverfahren sowie programmgesteuerten Verarbeitungsverfahren, Verfahren zur Oberflächenbehandlung unter Berücksichtigung besonderer Gestaltungsmerkmale und des Korrosionsschutzes beschreiben und bewerten, Transport von Metallbauarbeiten unter Berücksichtigung der Ladungssicherung und damit verbundener rechtlicher Regelungen planen sowie Beschreiben und Bewerten der Vorgehensweise zur Instandsetzung bei Schäden, Fehlern und Störungen an Metallbauarbeiten sowie zur Umsetzung von Konstruktionen mit aa)hydraulischen Baugruppen sowie Komponenten,bb)pneumatischen Baugruppen sowie Komponenten,cc)mechanischen Baugruppen sowie Komponenten,dd)elektrischen Baugruppen sowie Komponenten sowieee)elektronischen Baugruppen sowie Komponenten sowie hydraulischen Baugruppen sowie Komponenten, pneumatischen Baugruppen sowie Komponenten, mechanischen Baugruppen sowie Komponenten, elektrischen Baugruppen sowie Komponenten sowie elektronischen Baugruppen sowie Komponenten sowie
+a) Methoden der Arbeitsplanung und Arbeitsorganisation erläutern, auswählen und Auswahl begründen sowie unter Berücksichtigung einzusetzender Herstellungs- und Instandsetzungsverfahren den Einsatz von Personal, Materialien, Geräten, Maschinen sowie Werkzeugen planen,
 
-3. die Leistungen unter Anwendung von Informations- und Kommunikationstechnologien kontrollieren, dokumentieren, übergeben sowie abrechnen, hierzu zählen insbesondere: a)Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern,b)Leistungen dokumentieren,c)Prüfergebnisse dokumentieren und bewerten,d)Vorgehensweise bei Übergabe der Leistungen und Information der Kundinnen und Kunden über Handhabung, Pflege sowie Wartung erläutern,e)Leistungen abrechnen,f)auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten,g)Möglichkeiten der Herstellung von Kundenzufriedenheit sowie der Kundenbindung erläutern und beurteilen sowieh)Serviceleistungen anlässlich der Übergabe, insbesondere Wartungsverträge erläutern und bewerten. Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern, Leistungen dokumentieren, Prüfergebnisse dokumentieren und bewerten, Vorgehensweise bei Übergabe der Leistungen und Information der Kundinnen und Kunden über Handhabung, Pflege sowie Wartung erläutern, Leistungen abrechnen, auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten, Möglichkeiten der Herstellung von Kundenzufriedenheit sowie der Kundenbindung erläutern und beurteilen sowie Serviceleistungen anlässlich der Übergabe, insbesondere Wartungsverträge erläutern und bewerten.
+b) mögliche Störungen bei der Leistungserbringung, auch in der Zusammenarbeit mit anderen an der Leistungserbringung Beteiligten, vorhersehen und Auswirkungen bewerten sowie Lösungen zu deren Vermeidung oder Behebung entwickeln,
+
+c) Handhabungshinweise, Produktinformationen und Herstellerbedingungen für Geräte, Maschinen, Werkzeuge, Fahrzeuge, Materialien, Bauteile sowie Beschichtungen leistungsbezogen auswerten und erläutern,
+
+d) technische Dokumente, insbesondere Bauzeichnungen sowie Konstruktionszeichnungen, Schaltpläne, technische Arbeitspläne, Fertigungsskizzen und Montageanweisungen, auch unter Berücksichtigung haftungsrechtlicher Aspekte, gewährleistungsrechtlicher Aspekte sowie sicherheitsbezogener Aspekte, bewerten sowie Normen und Regelwerke berücksichtigen,
+
+e) Vorgehensweise zur Feststellung der Rahmenbedingungen sowie der Aufmaßerstellung an den Objekten des gewählten Schwerpunkts erläutern und bewerten, Abweichungen von Plänen dokumentieren und Konsequenzen ableiten,
+
+f) Metallbauarbeiten konstruieren, insbesondere technische Berechnungen durchführen, zu verwendende Materialien und anzuwendende Herstellungsverfahren beschreiben, auswählen sowie die jeweilige Auswahl begründen sowie Zeichnungen, auch unter Anwendung von Informations- und Kommunikationstechnologien, erstellen,
+
+g) Bauablaufplanung erstellen und notwendige Abstimmungsprozesse beschreiben,
+
+h) Verbindungen und Befestigungen unter Berücksichtigung von Statik, Dynamik, Wärmedämmung, Schallschutz und Feuchtigkeitsschutz sowie Verbindungsmitteln und Befestigungsmitteln planen,
+
+i) Planen von steuerungstechnischen Lösungen mit
+
+aa) elektrischen Systemen,
+
+bb) elektronischen Systemen,
+
+cc) hydraulischen Systemen,
+
+dd) pneumatischen Systemen sowie
+
+ee) mechanischen Systemen,
+
+j) Baustellen sowie Arbeitsplätze unter Berücksichtigung von Sicherheitsaspekten und Logistik vorbereiten und Genehmigungen einholen,
+
+k) Entsorgung der nicht-recyclebaren Materialien und der nicht-recyclebaren Hilfsstoffe planen und dokumentieren, recyclebare Materialien und recyclebare Hilfsstoffe der Wiederverwertung zuführen sowie
+
+l) Folgeprozesse organisieren, insbesondere Bestellungen auslösen und Unteraufträge vergeben, Wareneingangskontrollen festlegen,
+
+2. die Leistungen erbringen, hierzu zählen insbesondere:
+
+a) berufsbezogene Rechtsvorschriften, technische Normen sowie die allgemein anerkannten Regeln der Technik anwenden,
+
+b) Maßnahmen zur Gefahrenvermeidung und zur Gefahrenbeseitigung erläutern sowie Konsequenzen ableiten,
+
+c) Fehler und Mängel in der Erbringung der Leistungen erläutern sowie Maßnahmen zu deren Beseitigung ableiten,
+
+d) Vorgehensweise zur Erbringung von Leistungen im gewählten Schwerpunkt unter Berücksichtigung unterschiedlicher Herstellungsverfahren sowie Instandsetzungsverfahren erläutern und begründen sowie
+
+e) Beschreiben und Bewerten von
+
+aa) manuellen Bearbeitungsverfahren sowie manuellen Verarbeitungsverfahren,
+
+bb) maschinellen Bearbeitungsverfahren sowie maschinellen Verarbeitungsverfahren sowie
+
+cc) programmgesteuerten Bearbeitungsverfahren sowie programmgesteuerten Verarbeitungsverfahren,
+
+f) Verfahren zur Oberflächenbehandlung unter Berücksichtigung besonderer Gestaltungsmerkmale und des Korrosionsschutzes beschreiben und bewerten,
+
+g) Transport von Metallbauarbeiten unter Berücksichtigung der Ladungssicherung und damit verbundener rechtlicher Regelungen planen sowie
+
+h) Beschreiben und Bewerten der Vorgehensweise zur Instandsetzung bei Schäden, Fehlern und Störungen an Metallbauarbeiten sowie zur Umsetzung von Konstruktionen mit
+
+aa) hydraulischen Baugruppen sowie Komponenten,
+
+bb) pneumatischen Baugruppen sowie Komponenten,
+
+cc) mechanischen Baugruppen sowie Komponenten,
+
+dd) elektrischen Baugruppen sowie Komponenten sowie
+
+ee) elektronischen Baugruppen sowie Komponenten sowie
+
+3. die Leistungen unter Anwendung von Informations- und Kommunikationstechnologien kontrollieren, dokumentieren, übergeben sowie abrechnen, hierzu zählen insbesondere:
+
+a) Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern,
+
+b) Leistungen dokumentieren,
+
+c) Prüfergebnisse dokumentieren und bewerten,
+
+d) Vorgehensweise bei Übergabe der Leistungen und Information der Kundinnen und Kunden über Handhabung, Pflege sowie Wartung erläutern,
+
+e) Leistungen abrechnen,
+
+f) auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten,
+
+g) Möglichkeiten der Herstellung von Kundenzufriedenheit sowie der Kundenbindung erläutern und beurteilen sowie
+
+h) Serviceleistungen anlässlich der Übergabe, insbesondere Wartungsverträge erläutern und bewerten.
 
 ### § 11 — Handlungsfeld „Einen Betrieb im Metallbauer-Handwerk führen und organisieren“
 
@@ -204,15 +422,65 @@ Diese Verordnung regelt das Meisterprüfungsberufsbild, die in der Prüfung in d
 
 (2) Das Handlungsfeld „Einen Betrieb im Metallbauer-Handwerk führen und organisieren“ besteht aus folgenden Qualifikationen:
 
-1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen, hierzu zählen insbesondere: a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)betriebliche Kostenstrukturen überprüfen,c)betriebliche Kennzahlen ermitteln und vergleichen,d)Maßnahmen zur Effizienzsteigerung und Ressourcenschonung ableiten sowiee)Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen, betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, betriebliche Kostenstrukturen überprüfen, betriebliche Kennzahlen ermitteln und vergleichen, Maßnahmen zur Effizienzsteigerung und Ressourcenschonung ableiten sowie Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen,
+1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen, hierzu zählen insbesondere:
 
-2. Marketingmaßnahmen zur Kundengewinnung sowie zur Kundenpflege erarbeiten, hierzu zählen insbesondere: a)Auswirkungen technologischer Entwicklungen, wirtschaftlicher Entwicklungen, rechtlicher Entwicklungen sowie gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,b)Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung sowie zur Kundenpflege entwickeln,c)Informationen über Produkte, Serviceangebote und über das Leistungsspektrum des Betriebs erstellen sowied)Ermitteln und Bewerten von Vertriebswegen, auch informations- und kommunikationsgestützte Vertriebswege, unter Berücksichtigung des Datenschutzes, der Datensicherheit und der Datenverarbeitung, Auswirkungen technologischer Entwicklungen, wirtschaftlicher Entwicklungen, rechtlicher Entwicklungen sowie gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen, Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung sowie zur Kundenpflege entwickeln, Informationen über Produkte, Serviceangebote und über das Leistungsspektrum des Betriebs erstellen sowie Ermitteln und Bewerten von Vertriebswegen, auch informations- und kommunikationsgestützte Vertriebswege, unter Berücksichtigung des Datenschutzes, der Datensicherheit und der Datenverarbeitung,
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
 
-3. betriebliches Qualitätsmanagement entwickeln, hierzu zählen insbesondere: a)Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,b)Qualitätsmanagementsysteme unterscheiden und beurteilen,c)Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen,d)Maßnahmen zur kontinuierlichen Verbesserung von Geschäfts- und Arbeitsprozessen festlegen und bewerten sowiee)Maßnahmen zur Rückverfolgbarkeit der verwendeten Produkte und Materialien aus Gewährleistungsgründen sowie Haftungsgründen, zur Sicherstellung der Ersatzteilverfügbarkeit sowie für den Nachweis ökologischer Nachhaltigkeit sowie sozialer Nachhaltigkeit erläutern, Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen, Qualitätsmanagementsysteme unterscheiden und beurteilen, Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen, Maßnahmen zur kontinuierlichen Verbesserung von Geschäfts- und Arbeitsprozessen festlegen und bewerten sowie Maßnahmen zur Rückverfolgbarkeit der verwendeten Produkte und Materialien aus Gewährleistungsgründen sowie Haftungsgründen, zur Sicherstellung der Ersatzteilverfügbarkeit sowie für den Nachweis ökologischer Nachhaltigkeit sowie sozialer Nachhaltigkeit erläutern,
+b) betriebliche Kostenstrukturen überprüfen,
 
-4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen, hierzu zählen insbesondere: a)Einsatz von Personal disponieren,b)Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,c)Methoden zur Anleitung von Personal erläutern,d)Qualifikationsbedarfe ermitteln sowiee)Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Metallbauer-Handwerk, planen sowie Einsatz von Personal disponieren, Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren, Methoden zur Anleitung von Personal erläutern, Qualifikationsbedarfe ermitteln sowie Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Metallbauer-Handwerk, planen sowie
+c) betriebliche Kennzahlen ermitteln und vergleichen,
 
-5. Betriebsausstattung sowie Lagerausstattung und Abläufe planen, hierzu zählen insbesondere: a)Durchführung der rechtlich vorgeschriebenen Gefährdungsbeurteilung erläutern, Konsequenzen aus dem Ergebnis ableiten,b)Ausstattung des Betriebes, insbesondere unter Berücksichtigung der betrieblichen Bedarfe des Gewerbes, des Arbeitsschutzes, der Gefahrgutlagerung sowie unter ökologischen Gesichtspunkten, ökonomischen Gesichtspunkten, sozialen Gesichtspunkten sowie logistischen Gesichtspunkten, planen und begründen,c)Maßnahmen zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrgutlagerung, insbesondere unter Berücksichtigung ökologischer Gesichtspunkte, ökonomischer Gesichtspunkte sowie sozialer Gesichtspunkte, planen und begründen,d)Instandhaltung von Geräten, Maschinen, Werkzeugen sowie Fahrzeugen planen,e)Betriebsabläufe planen und verbessern unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Materialien, Geräten, Maschinen, Werkzeugen sowie Fahrzeugen sowief)Möglichkeiten zur Gewinnung, Nutzung sowie Einsparung von Energie darstellen. Durchführung der rechtlich vorgeschriebenen Gefährdungsbeurteilung erläutern, Konsequenzen aus dem Ergebnis ableiten, Ausstattung des Betriebes, insbesondere unter Berücksichtigung der betrieblichen Bedarfe des Gewerbes, des Arbeitsschutzes, der Gefahrgutlagerung sowie unter ökologischen Gesichtspunkten, ökonomischen Gesichtspunkten, sozialen Gesichtspunkten sowie logistischen Gesichtspunkten, planen und begründen, Maßnahmen zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrgutlagerung, insbesondere unter Berücksichtigung ökologischer Gesichtspunkte, ökonomischer Gesichtspunkte sowie sozialer Gesichtspunkte, planen und begründen, Instandhaltung von Geräten, Maschinen, Werkzeugen sowie Fahrzeugen planen, Betriebsabläufe planen und verbessern unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Materialien, Geräten, Maschinen, Werkzeugen sowie Fahrzeugen sowie Möglichkeiten zur Gewinnung, Nutzung sowie Einsparung von Energie darstellen.
+d) Maßnahmen zur Effizienzsteigerung und Ressourcenschonung ableiten sowie
+
+e) Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen,
+
+2. Marketingmaßnahmen zur Kundengewinnung sowie zur Kundenpflege erarbeiten, hierzu zählen insbesondere:
+
+a) Auswirkungen technologischer Entwicklungen, wirtschaftlicher Entwicklungen, rechtlicher Entwicklungen sowie gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,
+
+b) Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung sowie zur Kundenpflege entwickeln,
+
+c) Informationen über Produkte, Serviceangebote und über das Leistungsspektrum des Betriebs erstellen sowie
+
+d) Ermitteln und Bewerten von Vertriebswegen, auch informations- und kommunikationsgestützte Vertriebswege, unter Berücksichtigung des Datenschutzes, der Datensicherheit und der Datenverarbeitung,
+
+3. betriebliches Qualitätsmanagement entwickeln, hierzu zählen insbesondere:
+
+a) Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,
+
+b) Qualitätsmanagementsysteme unterscheiden und beurteilen,
+
+c) Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen,
+
+d) Maßnahmen zur kontinuierlichen Verbesserung von Geschäfts- und Arbeitsprozessen festlegen und bewerten sowie
+
+e) Maßnahmen zur Rückverfolgbarkeit der verwendeten Produkte und Materialien aus Gewährleistungsgründen sowie Haftungsgründen, zur Sicherstellung der Ersatzteilverfügbarkeit sowie für den Nachweis ökologischer Nachhaltigkeit sowie sozialer Nachhaltigkeit erläutern,
+
+4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen, hierzu zählen insbesondere:
+
+a) Einsatz von Personal disponieren,
+
+b) Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,
+
+c) Methoden zur Anleitung von Personal erläutern,
+
+d) Qualifikationsbedarfe ermitteln sowie
+
+e) Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Metallbauer-Handwerk, planen sowie
+
+5. Betriebsausstattung sowie Lagerausstattung und Abläufe planen, hierzu zählen insbesondere:
+
+a) Durchführung der rechtlich vorgeschriebenen Gefährdungsbeurteilung erläutern, Konsequenzen aus dem Ergebnis ableiten,
+
+b) Ausstattung des Betriebes, insbesondere unter Berücksichtigung der betrieblichen Bedarfe des Gewerbes, des Arbeitsschutzes, der Gefahrgutlagerung sowie unter ökologischen Gesichtspunkten, ökonomischen Gesichtspunkten, sozialen Gesichtspunkten sowie logistischen Gesichtspunkten, planen und begründen,
+
+c) Maßnahmen zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrgutlagerung, insbesondere unter Berücksichtigung ökologischer Gesichtspunkte, ökonomischer Gesichtspunkte sowie sozialer Gesichtspunkte, planen und begründen,
+
+d) Instandhaltung von Geräten, Maschinen, Werkzeugen sowie Fahrzeugen planen,
+
+e) Betriebsabläufe planen und verbessern unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Materialien, Geräten, Maschinen, Werkzeugen sowie Fahrzeugen sowie
+
+f) Möglichkeiten zur Gewinnung, Nutzung sowie Einsparung von Energie darstellen.
 
 ### § 12 — Gewichtung, Bestehen der Prüfung in Teil II
 

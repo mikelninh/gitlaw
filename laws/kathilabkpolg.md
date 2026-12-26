@@ -1,6 +1,4 @@
-# Gesetz zu dem Abkommen vom 10. April 1997 zwischen der Bundesrepublik
-Deutschland und der Republik Polen über die gegenseitige Hilfeleistung
-bei Katastrophen oder schweren Unglücksfällen
+# Gesetz zu dem Abkommen vom 10. April 1997 zwischen der Bundesrepublik Deutschland und der Republik Polen über die gegenseitige Hilfeleistung bei Katastrophen oder schweren Unglücksfällen
 
 **Abkürzung:** KatHiLAbkPOLG
 **Ausfertigungsdatum:** 1998-07-07

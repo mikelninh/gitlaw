@@ -43,6 +43,8 @@ Auf Grund des § 15 Absatz 3a des Arbeitszeitgesetzes, der durch Artikel 15 des 
 
 2. 45 Minuten bei einer Arbeitszeit von mehr als neun Stunden.
 
+Sie kann in Zeitabschnitte von jeweils mindestens 15 Minuten aufgeteilt werden.
+
 ### § 5 — Ruhezeit
 
 (1) Abweichend von § 5 des Arbeitszeitgesetzes beträgt die tägliche Ruhezeit grundsätzlich elf zusammenhängende Stunden. Sie darf in höchstens zwei Zeiträume aufgeteilt werden, wovon einer mindestens sechs Stunden betragen muss.

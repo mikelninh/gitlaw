@@ -15,6 +15,8 @@
 
 2. ihren Wohnsitz in der Bundesrepublik Deutschland hatten.
 
+Als laufende dauerhafte Leistung nach Satz 1 gelten auch befristete Renten.
+
 (3) Hat eine Rentenbezieherin oder ein Rentenbezieher Anspruch auf mehrere Leistungen nach Absatz 2, besteht der Anspruch auf die Energiepreispauschale nur einmal. Besteht neben dem Anspruch auf eine Leistung aus der allgemeinen Rentenversicherung Anspruch auf eine Leistung aus der knappschaftlichen Rentenversicherung, wird die Energiepreispauschale nur wegen der Leistung aus der knappschaftlichen Rentenversicherung gewährt. Besteht neben dem Anspruch auf eine Leistung aus der gesetzlichen Rentenversicherung Anspruch auf eine Leistung aus der Alterssicherung der Landwirte, wird die Energiepreispauschale nur wegen der Leistung aus der Alterssicherung der Landwirte gewährt.
 
 ### § 2 — Auszahlung

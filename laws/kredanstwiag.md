@@ -2,7 +2,8 @@
 
 **Abkürzung:** KredAnstWiAG
 **Ausfertigungsdatum:** 1948-11-05
-**Stand:** Neugefasst durch Bek. v. 23.6.1969 I 573;
+**Stand:** Zuletzt geändert durch Art. 271 V v. 19.6.2020 I 1328
+**Hinweis:** Neugefasst durch Bek. v. 23.6.1969 I 573;
 
 ---
 
@@ -26,13 +27,43 @@ Der Bund haftet für die von der Bank aufgenommenen Darlehen und begebenen Schul
 
 (1) Die Anstalt hat die Aufgabe,
 
-1. im staatlichen Auftrag Fördermaßnahmen, insbesondere Finanzierungen, in folgenden Bereichen durchzuführen:a)Mittelstand, freie Berufe und Existenzgründungen,b)Risikokapital,c)Wohnungswirtschaft,d)Umweltschutz,e)Infrastruktur,f)technischer Fortschritt und Innovationen,g)international vereinbarte Förderprogramme,h)entwicklungspolitische Zusammenarbeit,i)in anderen in Gesetzen, Verordnungen oder veröffentlichten Richtlinien zur staatlichen Wirtschaftspolitik präzise benannten Förderbereichen, die der Anstalt vom Bund oder von einem Land übertragen werden. Mittelstand, freie Berufe und Existenzgründungen, Risikokapital, Wohnungswirtschaft, Umweltschutz, Infrastruktur, technischer Fortschritt und Innovationen, international vereinbarte Förderprogramme, entwicklungspolitische Zusammenarbeit, in anderen in Gesetzen, Verordnungen oder veröffentlichten Richtlinien zur staatlichen Wirtschaftspolitik präzise benannten Förderbereichen, die der Anstalt vom Bund oder von einem Land übertragen werden. Die jeweilige Förderaufgabe muss in Regelwerken konkretisiert sein;
+1. im staatlichen Auftrag Fördermaßnahmen, insbesondere Finanzierungen, in folgenden Bereichen durchzuführen:
+
+a) Mittelstand, freie Berufe und Existenzgründungen,
+
+b) Risikokapital,
+
+c) Wohnungswirtschaft,
+
+d) Umweltschutz,
+
+e) Infrastruktur,
+
+f) technischer Fortschritt und Innovationen,
+
+g) international vereinbarte Förderprogramme,
+
+h) entwicklungspolitische Zusammenarbeit,
+
+i) in anderen in Gesetzen, Verordnungen oder veröffentlichten Richtlinien zur staatlichen Wirtschaftspolitik präzise benannten Förderbereichen, die der Anstalt vom Bund oder von einem Land übertragen werden.
+
+Die jeweilige Förderaufgabe muss in Regelwerken konkretisiert sein;
 
 2. Darlehen und andere Finanzierungsformen an Gebietskörperschaften und öffentlich-rechtliche Zweckverbände zu gewähren;
 
 3. Maßnahmen mit rein sozialer Zielsetzung sowie Maßnahmen zur Bildungsförderung zu finanzieren;
 
-4. sonstige Finanzierungen im Interesse der deutschen und europäischen Wirtschaft zu gewähren. Dabei gehören zu den Aufgaben der Anstalta)Projekte im Gemeinschaftsinteresse, die von der Europäischen Investitionsbank oder ähnlichen europäischen Finanzierungsinstitutionen mitfinanziert werden,b)Exportfinanzierungen außerhalb der Mitgliedstaaten der Europäischen Union, der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum und der Staaten mit offiziellem Status als Beitrittskandidat zur Europäischen Unionaa)auf konsortialer Basis oderbb)in Staaten, in denen kein ausreichendes Finanzierungsangebot besteht. Projekte im Gemeinschaftsinteresse, die von der Europäischen Investitionsbank oder ähnlichen europäischen Finanzierungsinstitutionen mitfinanziert werden, Exportfinanzierungen außerhalb der Mitgliedstaaten der Europäischen Union, der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum und der Staaten mit offiziellem Status als Beitrittskandidat zur Europäischen Unionaa)auf konsortialer Basis oderbb)in Staaten, in denen kein ausreichendes Finanzierungsangebot besteht. auf konsortialer Basis oder in Staaten, in denen kein ausreichendes Finanzierungsangebot besteht. Alle übrigen Finanzierungen im Interesse der deutschen und europäischen Wirtschaft sind durch ein rechtlich selbstständiges Unternehmen ohne öffentliche Unterstützung durchzuführen, an dem die Anstalt mehrheitlich beteiligt ist. Nähere Bestimmungen enthält die Satzung.
+4. sonstige Finanzierungen im Interesse der deutschen und europäischen Wirtschaft zu gewähren. Dabei gehören zu den Aufgaben der Anstalt
+
+a) Projekte im Gemeinschaftsinteresse, die von der Europäischen Investitionsbank oder ähnlichen europäischen Finanzierungsinstitutionen mitfinanziert werden,
+
+b) Exportfinanzierungen außerhalb der Mitgliedstaaten der Europäischen Union, der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum und der Staaten mit offiziellem Status als Beitrittskandidat zur Europäischen Union
+
+aa) auf konsortialer Basis oder
+
+bb) in Staaten, in denen kein ausreichendes Finanzierungsangebot besteht.
+
+Alle übrigen Finanzierungen im Interesse der deutschen und europäischen Wirtschaft sind durch ein rechtlich selbstständiges Unternehmen ohne öffentliche Unterstützung durchzuführen, an dem die Anstalt mehrheitlich beteiligt ist. Nähere Bestimmungen enthält die Satzung.
 
 (2) Die in Absatz 1 Nr. 1 Buchstabe a und b genannten Aufgaben werden durch einen Förderbereich der Anstalt wahrgenommen, der die Bezeichnung "KfW - Mittelstandsbank" trägt. Zu diesen Aufgaben gehören insbesondere auch die Beratung sowie die Durchführung von Fördermaßnahmen im Bereich technischer Fortschritt und Innovationen.
 
@@ -45,6 +76,8 @@ Der Bund haftet für die von der Bank aufgenommenen Darlehen und begebenen Schul
 3. alle für die Risikosteuerung erforderlichen Geschäfte betreiben,
 
 4. einem in direktem Zusammenhang mit Aufgaben gemäß Absatz 1 Nr. 4 gegründeten Beteiligungsunternehmen die von diesem benötigten Refinanzierungsmittel sowie andere Leistungen zu marktgerechten Konditionen bereitstellen.
+
+Die Hereinnahme von Einlagen und das Finanzkommissionsgeschäft sind ihr nicht gestattet; dies gilt nicht für Geschäfte mit Unternehmen, an denen die Anstalt unmittelbar oder mittelbar beteiligt ist, mit von der KfW gegründeten Stiftungen, mit deutschen Gebietskörperschaften, mit sonstigen deutschen Verwaltungsträgern, mit der Europäischen Union, mit sonstigen internationalen Organisationen, mit Staaten der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung oder mit deren staatlichen Entwicklungshilfeorganisationen.
 
 (4) Die Beschränkungen des Absatzes 3 gelten nicht, soweit es sich um ein Geschäft handelt, an dem ein staatliches Interesse der Bundesrepublik Deutschland besteht und das der Anstalt im Einzelfall von der Bundesregierung zugewiesen wird.
 
@@ -167,6 +200,36 @@ Das Bundesministerium der Finanzen übt die Rechtsaufsicht über die Anstalt im 
 3. die zur Durchführung der in den Nummern 1 und 2 genannten Gesetze jeweils erlassenen Rechtsverordnungen und
 
 4. die Verordnungen der Europäischen Union.
+
+§ 2 Absatz 2 des Kreditwesengesetzes bleibt unberührt. Die Ermächtigung umfasst insbesondere die bankaufsichtsrechtlichen Vorschriften über
+
+1. das Handelsbuch,
+
+2. die Verbriefungen,
+
+3. die Eigenmittel,
+
+4. die Konsolidierung,
+
+5. die Liquidität,
+
+6. die modifizierte bilanzielle Eigenkapitalquote,
+
+7. das Kreditgeschäft,
+
+8. den bargeldlosen Zahlungsverkehr,
+
+9. die Verhinderung von Geldwäsche oder Terrorismusfinanzierung oder die Verhinderung von sonstigen strafbaren Handlungen, die zu einer Gefährdung des Vermögens des Instituts führen können,
+
+10. die besonderen, insbesondere die organisatorischen, Pflichten der Institute, der Geschäftsleiter, der Leitungsorgane von Finanzholding-Gesellschaften und gemischten Finanzholding-Gesellschaften sowie der Aufsichts- und Verwaltungsorgane sowie die Anforderungen an diese Personen und an deren Vertreter,
+
+11. die Vergütungssysteme der Institute und weiterer gruppenangehöriger Institute für deren Geschäftsleiter sowie für Mitarbeiter und Mitglieder der betreffenden Aufsichts- und Verwaltungsorgane,
+
+12. die Prüfung und Prüferbestellung sowie die besonderen Pflichten des Prüfers,
+
+13. Finanzkonglomerate.
+
+Bei der Bestimmung der entsprechend anzuwendenden bankaufsichtsrechtlichen Vorschriften ist zu berücksichtigen, dass es sich bei der Anstalt um eine Förderbank mit den ihr nach § 2 übertragenen Aufgaben handelt.
 
 (2) Durch die Rechtsverordnung nach Absatz 1 kann der Bundesanstalt für Finanzdienstleistungsaufsicht (Bundesanstalt) die Aufsicht über die Einhaltung der bankaufsichtsrechtlichen Vorschriften zugewiesen werden und kann bestimmt werden, dass die Bundesanstalt dabei mit der Deutschen Bundesbank entsprechend § 7 des Kreditwesengesetzes in der jeweils gültigen Fassung zusammenarbeitet.
 

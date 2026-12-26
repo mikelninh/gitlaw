@@ -88,7 +88,11 @@ Bieter müssen beim Bundesamt für Seeschifffahrt und Hydrographie für ihre Geb
 
 12. die Darstellung der nach einer überschlägigen Prüfung absehbaren wesentlichen Auswirkungen der sonstigen Energiegewinnungsanlagen auf die Meeresumwelt anhand der besten verfügbaren Daten, insbesondere öffentlich verfügbarer oder dem Bieter anderweitig vorliegender, möglichst aktueller Daten,
 
-13. einen Projektzeitplan in Monaten a)bis zur Einreichung der für die Durchführung des Planfeststellungsverfahrens nach § 68 des Windenergie-auf-See-Gesetzes erforderlichen Unterlagen beim Bundesamt für Seeschifffahrt und Hydrographie undb)ab der Erteilung des Planfeststellungsbeschlusses oder der Plangenehmigung durch das Bundesamt für Seeschifffahrt und Hydrographie bis zur Errichtung und zum Betrieb der Anlagen, bis zur Einreichung der für die Durchführung des Planfeststellungsverfahrens nach § 68 des Windenergie-auf-See-Gesetzes erforderlichen Unterlagen beim Bundesamt für Seeschifffahrt und Hydrographie und ab der Erteilung des Planfeststellungsbeschlusses oder der Plangenehmigung durch das Bundesamt für Seeschifffahrt und Hydrographie bis zur Errichtung und zum Betrieb der Anlagen,
+13. einen Projektzeitplan in Monaten
+
+a) bis zur Einreichung der für die Durchführung des Planfeststellungsverfahrens nach § 68 des Windenergie-auf-See-Gesetzes erforderlichen Unterlagen beim Bundesamt für Seeschifffahrt und Hydrographie und
+
+b) ab der Erteilung des Planfeststellungsbeschlusses oder der Plangenehmigung durch das Bundesamt für Seeschifffahrt und Hydrographie bis zur Errichtung und zum Betrieb der Anlagen,
 
 14. die geplante Anzahl von Kleinstunternehmen, kleinen und mittleren Unternehmen, die im Rahmen des Projekts eingesetzt werden sollen,
 
@@ -98,7 +102,13 @@ Bieter müssen beim Bundesamt für Seeschifffahrt und Hydrographie für ihre Geb
 
 17. eine Erklärung, dass kein Ausschlussgrund nach § 11 Absatz 2 vorliegt, und
 
-18. Name, Anschrift, Telefonnummer und E-MailAdresse des Bieters; sofern der Bieter eine rechtsfähige Personengesellschaft oder juristische Person ist, sind auch anzugeben: a)ihr Sitz undb)der Name einer natürlichen Person, die zur Kommunikation mit dem Bundesamt für Seeschifffahrt und Hydrographie und zur Vertretung des Bieters für alle Handlungen nach dieser Verordnung bevollmächtigt ist (Bevollmächtigter). ihr Sitz und der Name einer natürlichen Person, die zur Kommunikation mit dem Bundesamt für Seeschifffahrt und Hydrographie und zur Vertretung des Bieters für alle Handlungen nach dieser Verordnung bevollmächtigt ist (Bevollmächtigter).
+18. Name, Anschrift, Telefonnummer und E-MailAdresse des Bieters; sofern der Bieter eine rechtsfähige Personengesellschaft oder juristische Person ist, sind auch anzugeben:
+
+a) ihr Sitz und
+
+b) der Name einer natürlichen Person, die zur Kommunikation mit dem Bundesamt für Seeschifffahrt und Hydrographie und zur Vertretung des Bieters für alle Handlungen nach dieser Verordnung bevollmächtigt ist (Bevollmächtigter).
+
+Aus der Projektbeschreibung muss hervorgehen, dass das Projekt den Anforderungen aus den Begriffsbestimmungen nach § 3 Nummer 7 und 8 des Windenergie-auf-See-Gesetzes unterfällt. Das Bundesamt für Seeschifffahrt und Hydrographie kann für die vom Bieter einzureichende Projektbeschreibung zu verwendende interoperable Datenformate vorgeben.
 
 (3) Der Bieter muss für das Projekt als Bestandteil seines Gebots einen nachvollziehbaren Wirtschafts- und Finanzierungsplan einreichen. Dieser Plan muss folgende Angaben enthalten:
 
@@ -111,6 +121,8 @@ Bieter müssen beim Bundesamt für Seeschifffahrt und Hydrographie für ihre Geb
 4. eine prognostizierte Gewinn- und Verlustrechnung, und
 
 5. die Annahmen zur Projektrealisierung.
+
+Das Bundesamt für Seeschifffahrt und Hydrographie kann für den vom Bieter einzureichenden Wirtschafts- und Finanzierungsplan zu verwendende interoperable Datenformate vorgeben.
 
 ### § 9 — Bewertung der Gebote, Kriterien
 
@@ -128,6 +140,12 @@ Bieter müssen beim Bundesamt für Seeschifffahrt und Hydrographie für ihre Geb
 
 6. bereits absehbare, wesentliche Auswirkungen auf die Meeresumwelt.
 
+Die Erfüllung der Kriterien wird anhand von Punkten bewertet (Bewertungspunkte).
+
+(2) Die Berechnung der voraussichtlichen jährlichen Energiemenge nach Absatz 1 Satz 1 Nummer 1 erfolgt unter Abzug aller Verluste und des Hilfsenergiebedarfs für Umwandlung und Transport bis zum Übergabepunkt. Die maximale Punktzahl von neun Bewertungspunkten erhält das Gebot mit der größten Energiemenge des finalen Energieträgers. Die Punktzahl aller weiteren Gebote errechnet sich aus dem Anteil der gebotenen Energiemenge des finalen Energieträgers an der maximal gebotenen Energiemenge des finalen Energieträgers. Der Anteil eines Gebots an der maximalen Energiemenge des finalen Energieträgers in Prozent wird mit der maximalen Punktzahl multipliziert. Es ist nach Nummer 4.5.1 der DIN 1333, Ausgabe Februar 1992, auf zwei Stellen nach dem Komma zu runden.
+
+(3) Die Berechnung der Energieeffizienz nach Absatz 1 Satz 1 Nummer 2 erfolgt durch Multiplikation der angenommenen Nutzungsgrade der aufeinanderfolgenden wesentlichen Prozessschritte bei der Umwandlung der primären Energiemenge in den finalen Energieträger einschließlich des Transports zum Übergabepunkt nach § 8 Absatz 2 Satz 2 Nummer 4. Die maximale Punktzahl von neun Bewertungspunkten erhält das Gebot mit der höchsten Energieeffizienz. Die Punktzahl aller weiteren Gebote errechnet sich aus dem Quotienten ihrer jeweiligen Energieeffizienz zur Energieeffizienz des Gebots mit der höchsten Energieeffizienz multipliziert mit der maximalen Punktzahl. Es ist nach Nummer 4.5.1 der DIN 1333, Ausgabe Februar 1992, auf zwei Stellen nach dem Komma zu runden.
+
 (4) Die Technologiereife nach Absatz 1 Satz 1 Nummer 3 wird für die folgenden Teilsysteme bewertet:
 
 1. Umwandlung in den finalen Energieträger,
@@ -135,6 +153,8 @@ Bieter müssen beim Bundesamt für Seeschifffahrt und Hydrographie für ihre Geb
 2. Anlagendesign und
 
 3. Transport des finalen Energieträgers bis zum Übergabepunkt.
+
+Hierbei wird die Technologiereife für jedes Teilsystem einem Reifegrad auf einer Skala von eins bis neun zugeordnet und sodann Bewertungspunkte vergeben. Reifegrad 1 erfordert die Beobachtung der Grundprinzipien, Reifegrad 2 die Formulierung des Technologiekonzepts, Reifegrad 3 den experimentellen Nachweis des Konzepts, Reifegrad 4 die Überprüfung der Technologie im Labor, Reifegrad 5 die Überprüfung der Technologie in relevanter Umgebung, Reifegrad 6 die Testung der Technologie in relevanter Umgebung, Reifegrad 7 die Testung eines System-Prototyps im realen Einsatz, Reifegrad 8, dass das System komplett und qualifiziert ist und Reifegrad 9 das Funktionieren des Systems in operationeller Umgebung. Die Anzahl der Bewertungspunkte für das Teilsystem der Umwandlung in den finalen Energieträger nach Satz 1 Nummer 1 entspricht dem jeweiligen Reifegrad. Beim Teilsystem Anlagendesign nach Satz 1 Nummer 2 erhalten die Teilsysteme mit dem niedrigsten Reifegrad, der mindestens Reifegrad 5 erreichen muss, die maximale Punktzahl von neun Bewertungspunkten. Reifegrad 6 entspricht acht Bewertungspunkten, Reifegrad 7 entspricht sieben Bewertungspunkten, Reifegrad 8 entspricht sechs Bewertungspunkten und Reifegrad 9 entspricht fünf Bewertungspunkten. Beim Teilsystem Transport des finalen Energieträgers nach Satz 1 Nummer 3 erhalten die Teilsysteme, die eine Leitung nutzen oder mitnutzen neun Bewertungspunkte. Die Punktzahl aller weiteren Gebote für das Teilsystem Transport des finalen Energieträgers entspricht beginnend mit Reifegrad 8 und endend mit dem Reifegrad 1 dem jeweiligen Reifegrad. Die Gesamtpunktzahl für die Bewertung der Technologiereife ist die Summe der Bewertungspunkte aller Teilsysteme dividiert durch drei. Es ist nach Nummer 4.5.1 der DIN 1333, Ausgabe Februar 1992, auf zwei Stellen nach dem Komma zu runden.
 
 (5) Die Bewertung der Skalierbarkeit des Projekts nach Absatz 1 Satz 1 Nummer 4 erfolgt anhand der Übertragbarkeit des Projekts auf größere Flächen und die Erzeugung größerer Mengen des finalen Energieträgers. Die Bewertung erfolgt nach den folgenden Kriterien:
 
@@ -144,11 +164,23 @@ Bieter müssen beim Bundesamt für Seeschifffahrt und Hydrographie für ihre Geb
 
 3. das vorgesehene Transportkonzept des finalen Energieträgers ermöglicht eine Übertragbarkeit des Projekts auf eine Leistung von mindestens 2 Gigawatt; dies ist insbesondere gegeben, wenn durch das Projekt eine flächeneffiziente Nutzung bereits vorhandener Infrastruktur oder die Möglichkeit der nachträglichen Erweiterung der im Projekt vorgesehenen Infrastruktur vorgesehen ist.
 
+Das Bundesamt für Seeschifffahrt und Hydrographie bewertet die Erfüllung der Kriterien nach Satz 2 Nummer 1 bis 3 mit jeweils drei und damit insgesamt neun Bewertungspunkten. Die maximale Punktzahl von jeweils drei Bewertungspunkten erhält dabei das Gebot, bei welchem die Kriterien der Skalierbarkeit nach Satz 2 Nummer 1 bis 3 jeweils ohne Einschränkungen gegeben sind. Eine Skalierbarkeit des Anlagenkonzepts ist nicht oder nur eingeschränkt gegeben, wenn sich bei der Skalierung der jeweiligen Technologie keine eindeutigen Skaleneffekte bei der Wirtschaftlichkeit des Konzepts ergeben oder die Verfügbarkeit der Technologien für eine Skalierung auf absehbare Zeit nicht gegeben ist. In diesem Fall erhält das Gebot entsprechend seiner Skalierbarkeit keinen, einen oder zwei Bewertungspunkte für das jeweilige Kriterium nach Satz 2 Nummer 1 bis 3.
+
+(6) Die Berechnung der voraussichtlichen Energiebereitstellungskosten nach Absatz 1 Satz 1 Nummer 5 erfolgt auf Basis der in Absatz 1 Satz 1 Nummer 1 genannten Energiemenge und der Kosten für die Energiegewinnung, Umwandlung in den finalen Energieträger sowie des Transports des finalen Energieträgers bis zum Übergabepunkt. Die maximale Punktzahl von neun Bewertungspunkten erhält das Gebot mit den niedrigsten Kosten der Energiebereitstellung. Die Punktzahl aller weiteren Gebote errechnet sich mit dem Quotienten aus dem Wert der niedrigsten gebotenen Kosten der Energiebereitstellung und dem Wert der Kosten der Energiebereitstellung des jeweiligen Gebots multipliziert mit der maximalen Punktzahl von neun. Es ist nach Nummer 4.5.1 der DIN 1333, Ausgabe Februar 1992, auf zwei Stellen nach dem Komma zu runden.
+
 (7) Bei der Bewertung der bereits absehbaren, wesentlichen Auswirkungen auf die Meeresumwelt nach Absatz 1 Satz 1 Nummer 6 erhält das Gebot mit den geringsten absehbaren Auswirkungen auf die Meeresumwelt die maximale Punktzahl von neun Bewertungspunkten. Die Punktzahl aller weiteren Gebote ist entsprechend ihrer entsprechend größeren Auswirkungen auf die Meeresumwelt geringer anzusetzen.
 
 (8) Das Bundesamt für Seeschifffahrt und Hydrographie ist nicht an die Angaben und die Einordnung des Bieters nach § 8 Absatz 2 gebunden. Vorbehaltlich § 12 Absatz 1 ist die Gesamtpunktzahl die Summe aller Bewertungspunkte, die nach den Absätzen 2 bis 7 ermittelt worden sind. Das Bundesamt für Seeschifffahrt und Hydrographie kann zum Zwecke der Plausibilisierung und Validierung der Angaben in den Geboten Dritte beauftragen und ist zu diesem Zweck berechtigt, diesen die nach den §§ 8 und 9 erhobenen nicht personenbezogenen Daten zu übermitteln. Daten, die Betriebs- und Geschäftsgeheimnisse darstellen, dürfen an beauftragte Dritte nur übermittelt werden, wenn ein Bezug zu dem Unternehmen nicht mehr hergestellt werden kann.
 
 (9) Das Bundesamt für Seeschifffahrt und Hydrographie ist berechtigt, die nach den §§ 8 und 9 erhobenen nicht personenbezogenen Daten dem Bundesministerium für Wirtschaft und Klimaschutz zu Zwecken der Rechts- und Fachaufsicht sowie zu Zwecken der Evaluierung und Fortschreibung des Rechtsrahmens zu übermitteln. Das Bundesministerium für Wirtschaft und Klimaschutz darf die nach Satz 1 erlangten Daten an beauftragte Dritte zu Zwecken der Evaluierung nach § 99 des Erneuerbare-Energien-Gesetzes übermitteln. Absatz 8 Satz 4 ist für die Übermittlung an beauftragte Dritte nach Satz 2 entsprechend anzuwenden.
+
+Erschienen im Beuth Verlag GmbH, Berlin und beim Deutschen Patentamt archivmäßig gesichert.
+
+Erschienen im Beuth Verlag GmbH, Berlin und beim Deutschen Patentamt archivmäßig gesichert.
+
+Erschienen im Beuth Verlag GmbH, Berlin und beim Deutschen Patentamt archivmäßig gesichert.
+
+Erschienen im Beuth Verlag GmbH, Berlin und beim Deutschen Patentamt archivmäßig gesichert.
 
 ### § 10 — Ausschluss von Geboten
 
@@ -170,7 +202,11 @@ Bieter müssen beim Bundesamt für Seeschifffahrt und Hydrographie für ihre Geb
 
 (2) Ein Bieter darf nicht berücksichtigt werden, wenn
 
-1. über das Vermögen des Bieters das Insolvenzverfahren eröffnet worden und nicht a)nach den §§ 212 oder 213 der Insolvenzordnung eingestellt worden ist oderb)in diesem Verfahren ein Insolvenzplan rechtskräftig bestätigt worden ist, der eine Unternehmensfortführung vorsieht, nach den §§ 212 oder 213 der Insolvenzordnung eingestellt worden ist oder in diesem Verfahren ein Insolvenzplan rechtskräftig bestätigt worden ist, der eine Unternehmensfortführung vorsieht,
+1. über das Vermögen des Bieters das Insolvenzverfahren eröffnet worden und nicht
+
+a) nach den §§ 212 oder 213 der Insolvenzordnung eingestellt worden ist oder
+
+b) in diesem Verfahren ein Insolvenzplan rechtskräftig bestätigt worden ist, der eine Unternehmensfortführung vorsieht,
 
 2. der Bieter einen Antrag auf Eröffnung des Insolvenzverfahrens über sein Vermögen gestellt hat, über den das Insolvenzgericht noch nicht entschieden hat,
 
@@ -192,6 +228,8 @@ Bieter müssen beim Bundesamt für Seeschifffahrt und Hydrographie für ihre Geb
 
 5. es erteilt vier Monate nach dem Gebotstermin für den jeweiligen sonstigen Energiegewinnungsbereich oder Teilbereich dem Gebot mit der höchsten Bewertungspunktzahl beziehungsweise im Fall eines Punktgleichstands nach Maßgabe des Absatzes 2 die Antragsberechtigung unter dem Vorbehalt des Widerrufs nach § 15 Absatz 3.
 
+Das Bundesamt für Seeschifffahrt und Hydrographie kann vor Erteilung der Antragsberechtigung Fragen an den Bieter zu seinem Gebot stellen. Der Bieter muss die ihm gestellten Fragen innerhalb von zwei Wochen beantworten. Das Bundesamt für Seeschifffahrt und Hydrographie kann eine längere Frist gewähren, wenn die Antwort aufwendig ist. Nicht fristgemäß oder nicht ausreichend beantwortete Fragen können dazu führen, dass das Bundesamt für Seeschifffahrt und Hydrographie weniger Punkte vergibt, soweit die Erfüllung der Kriterien nach § 9 nicht hinreichend beurteilt werden kann.
+
 (2) Im Falle eines Punktgleichstands mehrerer Bieter nach den Kriterien in § 9 erfolgt eine Bewertung des Beitrags des geplanten Projekts zur wirtschaftlichen Entwicklung. Der Bieter, der die meisten Kleinstunternehmen, kleinen und mittleren Unternehmen für das Projekt zu beschäftigen plant, erhält die Antragsberechtigung.
 
 (3) Das Bundesamt für Seeschifffahrt und Hydrographie erfasst für jedes Gebot die vom Bieter übermittelten Angaben und Nachweise sowie für das Gebot mit der höchsten Bewertungspunktzahl die Antragsberechtigung.
@@ -209,6 +247,8 @@ Bieter müssen beim Bundesamt für Seeschifffahrt und Hydrographie für ihre Geb
 1. dem Gebotstermin der Ausschreibung, dem Energieträger, für den die Antragsberechtigung erteilt wird, und
 
 2. den Namen der jeweils antragsberechtigten Bieter mit Angabe des sonstigen Energiegewinnungsbereichs oder Teilbereichs.
+
+Die Antragsberechtigung ist eine Woche nach der öffentlichen Bekanntgabe nach Satz 1 als bekanntgegeben anzusehen.
 
 (5) Das Bundesamt für Seeschifffahrt und Hydrographie unterrichtet die Bieter, denen eine Antragsberechtigung erteilt wurde, unverzüglich über die Erteilung.
 
@@ -236,7 +276,11 @@ Bieter müssen beim Bundesamt für Seeschifffahrt und Hydrographie für ihre Geb
 
 2. mit dem Hersteller verbindliche Verträge über die Lieferung von Anlagen des Herstellers abgeschlossen wurden.
 
+Die Realisierungsfristen dürfen nicht um mehr als 18 Monate verlängert werden.
+
 (3) Im Fall einer Fristverlängerung nach Absatz 2 verlängern sich die Fristen nach Absatz 1 Nummer 4 und 5 um die Dauer der Fristverlängerung.
+
+Herausgegeben vom Bundesamt für Seeschifffahrt und Hydrographie (BSH), Hamburg und Rostock, unter BSH Nr. 7003 und abrufbar über die Homepage des BSH unter www.bsh.de.
 
 ### § 15 — Sanktionen bei Nichteinhaltung der Realisierungsfristen
 

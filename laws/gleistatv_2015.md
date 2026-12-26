@@ -10,15 +10,49 @@
 
 (1) Jede Dienststelle nach § 3 Nummer 5 des Bundesgleichstellungsgesetzes erfasst alle zwei Jahre die Zahl der in der Dienststelle beschäftigten Frauen und Männer nach
 
-1. Art des Dienst- oder Arbeitsverhältnisses, getrennt nach a)Beamtinnen und Beamten sowie Inhaberinnen und Inhabern öffentlich-rechtlicher Ämter, sofern sie besoldet sind oder ein außertarifliches Entgelt erhalten,b)Arbeitnehmerinnen und Arbeitnehmern, Mitgliedern der Leitungsorgane mit privatrechtlichem Dienstvertrag sowie Inhaberinnen und Inhabern öffentlich-rechtlicher Ämter, sofern sie ein tarifliches Entgelt erhalten,c)Auszubildenden sowied)Richterinnen und Richtern, Beamtinnen und Beamten sowie Inhaberinnen und Inhabern öffentlich-rechtlicher Ämter, sofern sie besoldet sind oder ein außertarifliches Entgelt erhalten, Arbeitnehmerinnen und Arbeitnehmern, Mitgliedern der Leitungsorgane mit privatrechtlichem Dienstvertrag sowie Inhaberinnen und Inhabern öffentlich-rechtlicher Ämter, sofern sie ein tarifliches Entgelt erhalten, Auszubildenden sowie Richterinnen und Richtern,
+1. Art des Dienst- oder Arbeitsverhältnisses, getrennt nach
+
+a) Beamtinnen und Beamten sowie Inhaberinnen und Inhabern öffentlich-rechtlicher Ämter, sofern sie besoldet sind oder ein außertarifliches Entgelt erhalten,
+
+b) Arbeitnehmerinnen und Arbeitnehmern, Mitgliedern der Leitungsorgane mit privatrechtlichem Dienstvertrag sowie Inhaberinnen und Inhabern öffentlich-rechtlicher Ämter, sofern sie ein tarifliches Entgelt erhalten,
+
+c) Auszubildenden sowie
+
+d) Richterinnen und Richtern,
 
 2. Vollzeitbeschäftigung und Teilzeitbeschäftigung,
 
-3. Form des Dienst- oder Arbeitsverhältnisses, getrennt nach a)unbefristeter Beschäftigung,b)befristeter Beschäftigung, unbefristeter Beschäftigung, befristeter Beschäftigung,
+3. Form des Dienst- oder Arbeitsverhältnisses, getrennt nach
 
-4. Bereichen, getrennt nach a)Besoldungs- und Entgeltgruppen,b)Laufbahnen,c)Berufsausbildungen einschließlich des Vorbereitungsdienstes sowied)Ebenen mit Führungspositionen ab Ebene der Referatsleitung einschließlich der Stellen und Planstellen Vorsitzender Richterinnen und Vorsitzender Richter,jeweils getrennt nach Vollzeitbeschäftigung und Teilzeitbeschäftigung und Besoldungs- und Entgeltgruppen, Laufbahnen, Berufsausbildungen einschließlich des Vorbereitungsdienstes sowie Ebenen mit Führungspositionen ab Ebene der Referatsleitung einschließlich der Stellen und Planstellen Vorsitzender Richterinnen und Vorsitzender Richter,
+a) unbefristeter Beschäftigung,
+
+b) befristeter Beschäftigung,
+
+4. Bereichen, getrennt nach
+
+a) Besoldungs- und Entgeltgruppen,
+
+b) Laufbahnen,
+
+c) Berufsausbildungen einschließlich des Vorbereitungsdienstes sowie
+
+d) Ebenen mit Führungspositionen ab Ebene der Referatsleitung einschließlich der Stellen und Planstellen Vorsitzender Richterinnen und Vorsitzender Richter,
+
+jeweils getrennt nach Vollzeitbeschäftigung und Teilzeitbeschäftigung und
 
 5. Inanspruchnahme einer Beurlaubung oder vollständigen Freistellung auf Grund von Familien- oder Pflegeaufgaben nach § 3 Nummer 6 und 7 des Bundesgleichstellungsgesetzes.
+
+Jede Dienststelle nach § 3 Nummer 5 Buchstabe a und b des Bundesgleichstellungsgesetzes erfasst alle zwei Jahre die Zahl der in der Dienststelle beschäftigten Frauen und Männer auch nach Anteilen an der höchsten und zweithöchsten vergebenen Note der im Erhebungszeitraum erfolgten Beurteilungsergebnisse von Regelbeurteilungen der Beschäftigten des höheren Dienstes, getrennt nach
+
+1. Frauen und Männern,
+
+2. zum Beurteilungsstichtag teilzeitbeschäftigten Frauen und Männern,
+
+3. zum Beurteilungsstichtag vollzeitbeschäftigten Frauen und Männern,
+
+4. Frauen und Männern, die zum Beurteilungsstichtag eine Führungsposition ab Ebene der Referatsleitung innehatten, sowie
+
+5. Frauen und Männern, die zum Beurteilungsstichtag keine Führungsposition ab Ebene der Referatsleitung innehatten.
 
 (2) Neben den Erhebungsmerkmalen nach Absatz 1 ist alle zwei Jahre die Zahl der Frauen und Männer zu erfassen nach
 
@@ -26,7 +60,17 @@
 
 2. Vollzeitbeschäftigung und Teilzeitbeschäftigung nach Absatz 1 Satz 1 Nummer 2, bezogen auf die Übertragung von in der Dienststelle ausgeschriebenen Funktionen mit Vorgesetzten- oder Leitungsaufgaben,
 
-3. beruflicher Aufstieg, getrennt nach a)Beförderungen,b)Höhergruppierungen,c)Übertragung von Vorgesetzten- oder Leitungsaufgaben,jeweils getrennt nach Beschäftigten, die eine Maßnahme nach Absatz 1 Satz 1 Nummer 5 in Anspruch genommen haben, und Beschäftigten, die eine solche Maßnahme nicht in Anspruch genommen haben. Beförderungen, Höhergruppierungen, Übertragung von Vorgesetzten- oder Leitungsaufgaben,
+3. beruflicher Aufstieg, getrennt nach
+
+a) Beförderungen,
+
+b) Höhergruppierungen,
+
+c) Übertragung von Vorgesetzten- oder Leitungsaufgaben,
+
+jeweils getrennt nach Beschäftigten, die eine Maßnahme nach Absatz 1 Satz 1 Nummer 5 in Anspruch genommen haben, und Beschäftigten, die eine solche Maßnahme nicht in Anspruch genommen haben.
+
+Satz 1 Nummer 1 gilt auch für Frauen und Männer, die für eine Wahl zur Bundesrichterin oder zum Bundesrichter vorgeschlagen worden sind.
 
 (3) Die Institutionen des Bundes nach § 3 Nummer 3 des Bundesgremienbesetzungsgesetzes erfassen jährlich zum 31. Dezember
 
@@ -37,6 +81,8 @@
 3. die Anzahl der Frauen und Männer, die der Bund in den jeweiligen in Nummer 1 genannten Gremien bestimmt hat, und
 
 4. die Veränderungen nach den Nummern 1 bis 3 im Vergleich zum Vorjahr.
+
+Die Daten sind für die Aufsichtsgremien und die wesentlichen Gremien getrennt zu erfassen.
 
 ### § 2 — Erhebungsmerkmale für den Gleichstellungsindex
 
@@ -81,6 +127,8 @@ Sofern nach dieser Verordnung Führungspositionen ab Ebene der Referatsleitung e
 2. die zusammengefassten Daten des jeweiligen Geschäftsbereichs sowie
 
 3. die zusammengefassten Daten der ihrer Rechtsaufsicht unterstehenden Körperschaften, Anstalten und Stiftungen des öffentlichen Rechts, getrennt nach den Gruppen Körperschaften, Anstalten und Stiftungen, bei Körperschaften der Sozialversicherung getrennt nach Zweigen der Sozialversicherung.
+
+Ist die oberste Aufsichtsbehörde nicht zugleich oberste Bundesbehörde, so meldet sie die nach Absatz 1 Satz 2 erhaltenen Daten direkt dem Statistischen Bundesamt.
 
 (3) Die Institutionen des Bundes melden dem Statistischen Bundesamt die nach § 1 Absatz 3 erfassten Daten zu ihren Aufsichts- und wesentlichen Gremien bis zum 31. März des dem Berichtsjahr folgenden Jahres.
 

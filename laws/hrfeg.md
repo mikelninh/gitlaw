@@ -1,5 +1,4 @@
-# Gesetz zur Fortentwicklung des Haushaltsrechts
-von Bund und Ländern
+# Gesetz zur Fortentwicklung des Haushaltsrechts von Bund und Ländern
 
 **Abkürzung:** HRFEG
 **Ausfertigungsdatum:** 1997-12-22

@@ -1,6 +1,4 @@
-# Gesetz zu dem Abkommen vom 24. November 1997
-zwischen der Bundesrepublik Deutschland und der
-Republik Kroatien über Soziale Sicherheit
+# Gesetz zu dem Abkommen vom 24. November 1997 zwischen der Bundesrepublik Deutschland und der Republik Kroatien über Soziale Sicherheit
 
 **Abkürzung:** SozSichAbkHRVG
 **Ausfertigungsdatum:** 1998-08-25
@@ -19,6 +17,8 @@ Den folgenden, in Bonn am 24. November 1997 unterzeichneten Übereinkünften wir
 1. Abkommen zwischen der Bundesrepublik Deutschland und der Republik Kroatien über Soziale Sicherheit,
 
 2. Vereinbarung zur Durchführung des Abkommens zwischen der Bundesrepublik Deutschland und der Republik Kroatien über Soziale Sicherheit.
+
+Das Abkommen und die Durchführungsvereinbarung werden nachstehend veröffentlicht.
 
 ### Art 2
 

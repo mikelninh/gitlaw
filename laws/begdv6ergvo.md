@@ -1,5 +1,4 @@
-# Verordnung zur Änderung und Ergänzung der Sechsten Verordnung zur
-Durchführung des Bundesentschädigungsgesetzes
+# Verordnung zur Änderung und Ergänzung der Sechsten Verordnung zur Durchführung des Bundesentschädigungsgesetzes
 
 **Abkürzung:** BEGDV6ErgVO
 **Ausfertigungsdatum:** 1970-01-10

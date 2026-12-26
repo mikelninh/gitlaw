@@ -32,6 +32,8 @@
 
 8. die Erneuerung
 
+von Bestandteilen des Eisenbahnsystems.
+
 (3) Diese Verordnung gilt für das regelspurige Eisenbahnsystem im Zuständigkeitsbereich des Eisenbahn-Bundesamtes.
 
 (4) Diese Verordnung gilt nicht für
@@ -74,7 +76,17 @@ Im Sinne dieser Verordnung ist oder sind:
 
 13. „Interoperabilitätskomponenten“ Bauteile, Bauteilgruppen, Unterbaugruppen oder komplette Materialbaugruppen, die in ein strukturelles Teilsystem eingebaut sind oder eingebaut werden sollen und von denen die Interoperabilität des Eisenbahnsystems direkt oder indirekt abhängt, wobei sowohl materielle als auch immaterielle Produkte wie Software umfasst sind;
 
-14. „Inverkehrbringen“ die erstmalige Bereitstellung a)einer Interoperabilitätskomponente,b)eines Bauprodukts,c)eines sicherungstechnischen oder elektrotechnischen Systems oder seiner Bestandteile oderd)eines Fahrzeugsin Betriebsbereitschaft; einer Interoperabilitätskomponente, eines Bauprodukts, eines sicherungstechnischen oder elektrotechnischen Systems oder seiner Bestandteile oder eines Fahrzeugs
+14. „Inverkehrbringen“ die erstmalige Bereitstellung
+
+a) einer Interoperabilitätskomponente,
+
+b) eines Bauprodukts,
+
+c) eines sicherungstechnischen oder elektrotechnischen Systems oder seiner Bestandteile oder
+
+d) eines Fahrzeugs
+
+in Betriebsbereitschaft;
 
 15. „Konformitätsbewertung“ das Verfahren zur Bewertung, ob bestimmte Anforderungen an ein Produkt, ein Verfahren, eine Dienstleistung, ein Teilsystem, eine Person oder eine Stelle erfüllt sind;
 
@@ -130,6 +142,8 @@ Das Eisenbahnsystem, seine Teilsysteme und die Interoperabilitätskomponenten ei
 
 3. Fahrzeuge, die ausschließlich auf Infrastrukturen genutzt werden, die nicht nach dem Allgemeinen Eisenbahngesetz dem übergeordneten Netz zugeordnet sind.
 
+Satz 1 gilt weder für Strecken der europäischen Schienenverkehrskorridore noch für Fahrzeuge, die auf diesen Strecken verkehren. Nach Satz 1 ausgenommene Fahrzeuge dürfen bis in den nächsten Bahnhof einer nicht ausgenommenen Infrastruktur verkehren. Satz 1 gilt nicht für die Festlegung, ob eine Aufrüstung oder Erneuerung von Fahrzeugen einer Genehmigung bedarf.
+
 (3) Funktional getrennt nach Absatz 2 Satz 1 Nummer 1 bedeutet, dass in der Regel keine Züge zwischen dem übrigen und dem davon funktional getrennten Netz übergehen. Das schließt nicht aus, dass
 
 1. Züge aus dem funktional getrennten Netz in angrenzende Bahnhöfe des übrigen Netzes fahren und in diesen Bahnhöfen Gleise gemeinsam mit Zügen aus dem übrigen Netz genutzt werden,
@@ -145,6 +159,8 @@ Das Eisenbahnsystem, seine Teilsysteme und die Interoperabilitätskomponenten ei
 2. der Verordnung (EU) Nr. 1303/2014 der Kommission vom 18. November 2014 über die technische Spezifikation für die Interoperabilität bezüglich der „Sicherheit in Eisenbahntunneln“ im Eisenbahnsystem der Europäischen Union (ABl. L 356 vom 12.12.2014, S. 394), die zuletzt durch die Durchführungsverordnung (EU) 2019/776 (ABl. L 139 I vom 27.5.2019, S. 108) geändert worden ist, in der jeweils geltenden Fassung und
 
 3. der Verordnung (EU) Nr. 1304/2014 der Kommission vom 26. November 2014 über die technische Spezifikation für die Interoperabilität des Teilsystems „Fahrzeuge – Lärm“ sowie zur Änderung der Entscheidung 2008/232/EG und Aufhebung des Beschlusses 2011/229/EU (ABl. L 356 vom 12.12.2014, S. 421), die durch die Durchführungsverordnung (EU) 2019/774 (ABl. L 139 I vom 27.5.2019, S. 89) geändert worden ist, in der jeweils geltenden Fassung.
+
+Die §§ 5 und 5a gelten entsprechend.
 
 (5) Bestehende Infrastrukturen und bestehende Fahrzeuge müssen nicht den neuen Technischen Spezifikationen für die Interoperabilität oder deren Änderungen genügen. Diese sind erst bei einer Aufrüstung oder Erneuerung anzuwenden. Satz 1 gilt nicht, sofern eine Pflicht zur Anpassung in der jeweiligen Technischen Spezifikation für die Interoperabilität ausdrücklich festgelegt ist. Im Fall von Aufrüstungen oder Erneuerungen sind die Technischen Spezifikationen für die Interoperabilität in Bezug auf die jeweilige Aufrüstung oder Erneuerung anzuwenden.
 
@@ -202,6 +218,8 @@ In den folgenden Fällen können Ausnahmen von der vollständigen oder teilweise
 
 3. zur Spezifizierung bestehender Systeme, mit denen lediglich die Bewertung der technischen Vereinbarkeit des Fahrzeugs mit dem Netz erfolgt.
 
+Es ist auch zu notifizieren, wenn die notifizierten Vorschriften nach Veröffentlichung oder Überarbeitung der entsprechenden Technischen Spezifikationen für die Interoperabilität überflüssig geworden sind.
+
 (3) Für Fahrzeuge sowie das Teilsystem fahrzeugseitige Zugsteuerung, Zugsicherung und Signalgebung sind außerdem die technischen Vorschriften zu notifizieren, die Grundlage der Prüfung der technischen Kompatibilität
 
 1. der relevanten Teilsysteme des Fahrzeugs untereinander sind und
@@ -240,6 +258,8 @@ Die Genehmigungen oder Zulassungen nach den §§ 16, 17, 20, 26 und 27 können m
 
 2. einer aufgerüsteten oder erneuerten übrigen Eisenbahninfrastruktur,
 
+wenn eine in Anlage 4 genannte Maßnahme durchgeführt werden soll. Die in Anlage 5 genannten Maßnahmen gelten als Austausch im Zuge von Instandhaltungsarbeiten, für die es keiner Inbetriebnahmegenehmigung bedarf.
+
 ### § 10 — Genehmigungsstelle
 
 (1) Die Genehmigungsstelle erteilt auf Antrag
@@ -264,6 +284,8 @@ Bestandteile der Teilsysteme Infrastruktur, Energie, streckenseitige Zugsteuerun
 
 2. betrieben werden.
 
+Satz 1 gilt nicht für Bahnübergänge und Anlagen zur Sicherung von Bahnübergängen.
+
 ## Kapitel 2: Erteilung von Genehmigungen für das Inverkehrbringen von Fahrzeugen und von Fahrzeugtypgenehmigungen
 
 ### § 11 — Voraussetzungen und Verfahren
@@ -274,13 +296,21 @@ Bestandteile der Teilsysteme Infrastruktur, Energie, streckenseitige Zugsteuerun
 
 1. Anträge auf Genehmigung für das Inverkehrbringen oder auf Fahrzeugtypgenehmigung gestellt und
 
-2. Informationen eingeholt a)über alle Anträge nach Nummer 1,b)über den Stand der entsprechenden Verfahren und ihr Ergebnis sowiec)über die Ersuchen und Entscheidungen der Beschwerdekammer. über alle Anträge nach Nummer 1, über den Stand der entsprechenden Verfahren und ihr Ergebnis sowie über die Ersuchen und Entscheidungen der Beschwerdekammer.
+2. Informationen eingeholt
+
+a) über alle Anträge nach Nummer 1,
+
+b) über den Stand der entsprechenden Verfahren und ihr Ergebnis sowie
+
+c) über die Ersuchen und Entscheidungen der Beschwerdekammer.
 
 (3) Die Genehmigung für das Inverkehrbringen bedarf keiner Änderung, wenn
 
 1. das Verwendungsgebiet des Fahrzeugs auf Bahnhöfe von Grenzbetriebsstrecken benachbarter Mitgliedstaaten der Europäischen Union mit ähnlichen Netzmerkmalen erweitert wird und
 
 2. die zuständigen Sicherheitsbehörden der betroffenen Mitgliedstaaten angehört worden sind.
+
+Satz 1 gilt auch für Durchgangsstrecken.
 
 ### § 12 — Konformität von Fahrzeugen mit genehmigtem Fahrzeugtyp
 
@@ -297,6 +327,8 @@ Bestandteile der Teilsysteme Infrastruktur, Energie, streckenseitige Zugsteuerun
 1. das oder der bestimmungsgemäß verwendet wird, und
 
 2. für das oder den eine Genehmigung für das Inverkehrbringen oder eine Typgenehmigung vorliegt,
+
+die grundlegenden Anforderungen nicht erfüllt, unterrichtet es die Eisenbahn, die das Fahrzeug oder den Fahrzeugtyp einsetzt, die Agentur und die betroffenen Sicherheitsbehörden über den Vorfall.
 
 (2) Erfüllt ein Fahrzeug oder ein Fahrzeugtyp nach Absatz 1 die grundlegenden Anforderungen nicht, fordert das Eisenbahn-Bundesamt die Eisenbahn oder den Halter des Eisenbahnfahrzeugs auf, Maßnahmen zu ergreifen, damit dieses Fahrzeug oder dieser Fahrzeugtyp die grundlegenden Anforderungen erfüllt.
 
@@ -334,6 +366,8 @@ Bestandteile der Teilsysteme Infrastruktur, Energie, streckenseitige Zugsteuerun
 
 5. zulässigen Geschwindigkeiten.
 
+Gegenstand dieser Genehmigung ist ausschließlich die Zulässigkeit der Abweichungen von den in Satz 1 genannten Parametern. Soweit eine Genehmigung nach Satz 1 vorliegt, bedarf es im genehmigten Umfang keiner anderen eisenbahnrechtlichen Ausnahmegenehmigung.
+
 (5) Die Genehmigung nach Absatz 4 ist schriftlich oder elektronisch zu beantragen.
 
 (6) Die Genehmigung nach Absatz 4 ist zu erteilen, wenn der Antragsteller
@@ -348,11 +382,23 @@ Bestandteile der Teilsysteme Infrastruktur, Energie, streckenseitige Zugsteuerun
 
 (1) Sofern Technische Spezifikationen für die Interoperabilität anzuwenden sind, ist die Inbetriebnahmegenehmigung zu erteilen, wenn der Antragsteller nachweist, dass die betreffende Infrastruktur oder Anlage die grundlegenden Anforderungen erfüllt. Hierbei hat der Antragsteller insbesondere die technische Kompatibilität und die sichere Integration nachzuweisen. Dieser Nachweis gilt als erbracht mit Vorlage folgender Unterlagen:
 
-1. einer EG-Prüferklärung nach a)Artikel 15 Absatz 2 der Richtlinie (EU) 2016/797 in Verbindung mit Artikel 5 der Durchführungsverordnung (EU) 2019/250 einschließlich eines technischen Dossiers nach Anhang IV Nummer 2.4 der Richtlinie (EU) 2016/797, nachdem eine benannte Stelle ein EG-Prüfverfahren nach Artikel 15 Absatz 1 in Verbindung mit Anhang IV Nummer 2 der Richtlinie (EU) 2016/797 durchgeführt und hierzu eine Bescheinigung über die Konformität mit den jeweiligen Technischen Spezifikationen für die Interoperabilität ausgestellt hat,b)Artikel 15 Absatz 2 der Richtlinie (EU) 2016/797 in Verbindung mit Artikel 5 der Durchführungsverordnung (EU) 2019/250 einschließlich eines technischen Dossiers nach Anhang IV Nummer 2.4 der Richtlinie (EU) 2016/797, nachdem eine bestimmte Stelle ein Prüfverfahren nach Artikel 15 Absatz 8 in Verbindung mit Anhang IV Nummer 3 der Richtlinie (EU) 2016/797 durchgeführt und hierzu eine Bescheinigung über die Konformität mit den entsprechenden notifizierten technischen Vorschriften ausgestellt hat; diese EG-Prüferklärung bezieht sich auch auf die Einhaltung derjenigen Vorschriften, die im Fall der Erteilung einer Ausnahme nach § 5 anstelle der Technischen Spezifikationen für die Interoperabilität zu beachten sind, Artikel 15 Absatz 2 der Richtlinie (EU) 2016/797 in Verbindung mit Artikel 5 der Durchführungsverordnung (EU) 2019/250 einschließlich eines technischen Dossiers nach Anhang IV Nummer 2.4 der Richtlinie (EU) 2016/797, nachdem eine benannte Stelle ein EG-Prüfverfahren nach Artikel 15 Absatz 1 in Verbindung mit Anhang IV Nummer 2 der Richtlinie (EU) 2016/797 durchgeführt und hierzu eine Bescheinigung über die Konformität mit den jeweiligen Technischen Spezifikationen für die Interoperabilität ausgestellt hat, Artikel 15 Absatz 2 der Richtlinie (EU) 2016/797 in Verbindung mit Artikel 5 der Durchführungsverordnung (EU) 2019/250 einschließlich eines technischen Dossiers nach Anhang IV Nummer 2.4 der Richtlinie (EU) 2016/797, nachdem eine bestimmte Stelle ein Prüfverfahren nach Artikel 15 Absatz 8 in Verbindung mit Anhang IV Nummer 3 der Richtlinie (EU) 2016/797 durchgeführt und hierzu eine Bescheinigung über die Konformität mit den entsprechenden notifizierten technischen Vorschriften ausgestellt hat; diese EG-Prüferklärung bezieht sich auch auf die Einhaltung derjenigen Vorschriften, die im Fall der Erteilung einer Ausnahme nach § 5 anstelle der Technischen Spezifikationen für die Interoperabilität zu beachten sind,
+1. einer EG-Prüferklärung nach
+
+a) Artikel 15 Absatz 2 der Richtlinie (EU) 2016/797 in Verbindung mit Artikel 5 der Durchführungsverordnung (EU) 2019/250 einschließlich eines technischen Dossiers nach Anhang IV Nummer 2.4 der Richtlinie (EU) 2016/797, nachdem eine benannte Stelle ein EG-Prüfverfahren nach Artikel 15 Absatz 1 in Verbindung mit Anhang IV Nummer 2 der Richtlinie (EU) 2016/797 durchgeführt und hierzu eine Bescheinigung über die Konformität mit den jeweiligen Technischen Spezifikationen für die Interoperabilität ausgestellt hat,
+
+b) Artikel 15 Absatz 2 der Richtlinie (EU) 2016/797 in Verbindung mit Artikel 5 der Durchführungsverordnung (EU) 2019/250 einschließlich eines technischen Dossiers nach Anhang IV Nummer 2.4 der Richtlinie (EU) 2016/797, nachdem eine bestimmte Stelle ein Prüfverfahren nach Artikel 15 Absatz 8 in Verbindung mit Anhang IV Nummer 3 der Richtlinie (EU) 2016/797 durchgeführt und hierzu eine Bescheinigung über die Konformität mit den entsprechenden notifizierten technischen Vorschriften ausgestellt hat; diese EG-Prüferklärung bezieht sich auch auf die Einhaltung derjenigen Vorschriften, die im Fall der Erteilung einer Ausnahme nach § 5 anstelle der Technischen Spezifikationen für die Interoperabilität zu beachten sind,
 
 2. einer Erklärung des Antragstellers, dass der Bestandteil des Eisenbahnsystems die grundlegenden Anforderungen erfüllt und insbesondere die technische Kompatibilität sowie die sichere Integration gewährleistet sind,
 
-3. einer Erklärung des Antragstellers, dass a)alle ermittelten Gefährdungen und damit verbundenen Risiken auf einem vertretbaren Niveau gehalten werden undb)eine Bewertungsstelle einen Sicherheitsbewertungsbericht nach Artikel 15 der Durchführungsverordnung (EU) Nr. 402/2013 erstellt hat, wenn aa)eine Technische Spezifikation für die Interoperabilität die Durchführung des Risikomanagementverfahrens nach Artikel 5 der Durchführungsverordnung (EU) Nr. 402/2013 vorschreibt oderbb)der Antragsteller bestätigt hat, dass eine signifikante Änderung vorliegt, alle ermittelten Gefährdungen und damit verbundenen Risiken auf einem vertretbaren Niveau gehalten werden und eine Bewertungsstelle einen Sicherheitsbewertungsbericht nach Artikel 15 der Durchführungsverordnung (EU) Nr. 402/2013 erstellt hat, wenn aa)eine Technische Spezifikation für die Interoperabilität die Durchführung des Risikomanagementverfahrens nach Artikel 5 der Durchführungsverordnung (EU) Nr. 402/2013 vorschreibt oderbb)der Antragsteller bestätigt hat, dass eine signifikante Änderung vorliegt, eine Technische Spezifikation für die Interoperabilität die Durchführung des Risikomanagementverfahrens nach Artikel 5 der Durchführungsverordnung (EU) Nr. 402/2013 vorschreibt oder der Antragsteller bestätigt hat, dass eine signifikante Änderung vorliegt,
+3. einer Erklärung des Antragstellers, dass
+
+a) alle ermittelten Gefährdungen und damit verbundenen Risiken auf einem vertretbaren Niveau gehalten werden und
+
+b) eine Bewertungsstelle einen Sicherheitsbewertungsbericht nach Artikel 15 der Durchführungsverordnung (EU) Nr. 402/2013 erstellt hat, wenn
+
+aa) eine Technische Spezifikation für die Interoperabilität die Durchführung des Risikomanagementverfahrens nach Artikel 5 der Durchführungsverordnung (EU) Nr. 402/2013 vorschreibt oder
+
+bb) der Antragsteller bestätigt hat, dass eine signifikante Änderung vorliegt,
 
 4. einer Freigabe der geprüften Planung,
 
@@ -362,11 +408,15 @@ Bestandteile der Teilsysteme Infrastruktur, Energie, streckenseitige Zugsteuerun
 
 7. der notwendigen Abnahmeprüfungen.
 
+Der Antragsteller ist für die Erstellung des technischen Dossiers verantwortlich, das der EG-Prüferklärung beiliegen muss.
+
 (2) Zusätzlich zu Absatz 1 Satz 3 ist für eine Inbetriebnahmegenehmigung des Teilsystems streckenseitige Zugsteuerung, Zugsicherung und Signalgebung, das die Ausrüstung umfasst mit
 
 1. dem Europäischen Zugsicherungs- und Zugsteuerungssystem oder
 
 2. dem Globalen Mobilfunksystem für Eisenbahnen,
+
+die Zustimmung der Agentur zu dem Vorhaben vorzulegen, nachdem das Verfahren nach Artikel 19 Absatz 3 bis 5 der Richtlinie (EU) 2016/797 durchgeführt worden ist. Wird nach der Zustimmung der Agentur der Entwurf der Leistungsentscheidung oder die Beschreibung der geplanten technischen Lösungen geändert, ist das Verfahren nach Artikel 19 Absatz 6 der Richtlinie (EU) 2016/797 in Verbindung mit Artikel 30 Absatz 2 der Verordnung (EU) 2016/796 durchzuführen. Die Übereinstimmung mit dem erzielten Ergebnis des Verfahrens nach Satz 2 ist vorzulegen.
 
 (3) Wenn der Antragsteller bestätigt, dass eine Änderung nicht signifikant ist, hat er über die Änderung Aufzeichnungen zu führen. Die Aufzeichnungen hat der Antragsteller der Genehmigungsstelle auf Verlangen vorzulegen.
 
@@ -394,6 +444,8 @@ Sofern Technische Spezifikationen für die Interoperabilität nicht anzuwenden s
 
 3. soweit erforderlich, den technischen Vorschriften.
 
+Gleichzeitig sind die stattdessen anzuwendenden Vorschriften anzugeben oder Nachweise zu führen, dass mindestens die gleiche Sicherheit gewährleistet ist.
+
 (4) Der Antragsteller hat einen Inbetriebnahmeverantwortlichen oder einen anderen geeigneten Mitarbeiter zu bestellen, der insbesondere prüft und bestätigt, dass
 
 1. sicher gebaut, insbesondere die Bauüberwachung durchgeführt worden ist,
@@ -418,13 +470,19 @@ Sofern Technische Spezifikationen für die Interoperabilität nicht anzuwenden s
 
 2. dem Globalen Mobilfunksystem für Eisenbahnen,
 
+so überprüft die Genehmigungsstelle zusätzlich zur Nachvollziehbarkeit der Antragsunterlagen, ob diese Unterlagen mit der Zustimmung der Agentur nach Artikel 19 der Richtlinie (EU) 2016/797 übereinstimmen. Gegebenenfalls überprüft die Genehmigungsstelle die Übereinstimmung der Antragsunterlagen mit dem Ergebnis des nach Artikel 30 Absatz 2 der Verordnung (EU) 2016/796 durchgeführten Verfahrens.
+
 (3) Hat die Genehmigungsstelle begründete Zweifel an der Erfüllung der grundlegenden Anforderungen, kann sie vor der Entscheidung über die Erteilung der Inbetriebnahmegenehmigung verlangen, dass der Antragsteller ergänzende Prüfungen durchführen lässt und das Ergebnis dieser Prüfungen vorlegt. Wenn begründete Zweifel zur EG-Prüferklärung nach § 16 Absatz 1 Satz 3 Nummer 1 Buchstabe a vorliegen, unterrichtet die Genehmigungsstelle die Kommission unverzüglich unter Angabe der Gründe nach Artikel 16 Absatz 3 der Richtlinie (EU) 2016/797, welche ergänzenden Prüfungen durchzuführen sind.
 
 (4) Begründete Zweifel liegen insbesondere vor, wenn vor der Erteilung der Inbetriebnahmegenehmigung
 
 1. bekannt ist, dass bei dem zu genehmigenden Bestandteil des Eisenbahnsystems oder bei einem Bestandteil des Eisenbahnsystems, der mit dem zu genehmigenden hinsichtlich der Bauweise und Funktion vergleichbar ist, die Voraussetzungen vorliegen, unter denen die zuständige Aufsichtsbehörde Maßnahmen nach § 5a Absatz 2 Satz 1 des Allgemeinen Eisenbahngesetzes treffen kann, oder
 
-2. Erkenntnisse vorliegen über die mangelhafte Aufgabenwahrnehmung a)durch benannte oder bestimmte Stellen, und diese Erkenntnisse eine Rücknahme nach § 36 Absatz 1 oder einen Widerruf nach § 36 Absatz 2 rechtfertigen können, oderb)durch Bewertungsstellen, und diese Erkenntnisse Maßnahmen nach Artikel 11 Absatz 2 der Durchführungsverordnung (EU) Nr. 402/2013 rechtfertigen können. durch benannte oder bestimmte Stellen, und diese Erkenntnisse eine Rücknahme nach § 36 Absatz 1 oder einen Widerruf nach § 36 Absatz 2 rechtfertigen können, oder durch Bewertungsstellen, und diese Erkenntnisse Maßnahmen nach Artikel 11 Absatz 2 der Durchführungsverordnung (EU) Nr. 402/2013 rechtfertigen können.
+2. Erkenntnisse vorliegen über die mangelhafte Aufgabenwahrnehmung
+
+a) durch benannte oder bestimmte Stellen, und diese Erkenntnisse eine Rücknahme nach § 36 Absatz 1 oder einen Widerruf nach § 36 Absatz 2 rechtfertigen können, oder
+
+b) durch Bewertungsstellen, und diese Erkenntnisse Maßnahmen nach Artikel 11 Absatz 2 der Durchführungsverordnung (EU) Nr. 402/2013 rechtfertigen können.
 
 (5) Erkenntnisse über die mangelhafte Aufgabenwahrnehmung bedeuten nur dann begründete Zweifel, wenn im Rahmen des Verfahrens zur Erteilung einer Inbetriebnahmegenehmigung Folgendes erstellt worden ist:
 
@@ -462,6 +520,8 @@ Die Inbetriebnahmegenehmigung eines aufgerüsteten oder erneuerten Teilsystems I
 
 6. Angaben zu Inhalt, Umfang und Zeitpunkt des baulichen Endzustands.
 
+In der Beschreibung nach Nummer 1 sind der Umfang der veränderten oder nicht übereinstimmenden Teile und die Auswirkungen der Aufrüstung oder Erneuerung auf den Bestandteil des Eisenbahnsystems darzulegen. Falls hierbei von der Anwendung der Technischen Spezifikationen für die Interoperabilität abgewichen werden soll, ist dies zu begründen.
+
 (3) Bei genehmigungspflichtigen Maßnahmen, die im laufenden Betrieb durchgeführt werden, dürfen Eisenbahninfrastrukturunternehmen vor Erteilung der Inbetriebnahmegenehmigung den Betrieb vorläufig in eigener Verantwortung nach Maßgabe des § 4 Absatz 3 des Allgemeinen Eisenbahngesetzes aufnehmen. Die Genehmigungsstelle legt in der Entscheidung nach § 22 Absatz 1 im jeweiligen Einzelfall fest, wann die vollständigen Unterlagen nach Anlage 6 spätestens vorzulegen sind.
 
 ### § 22 — Verfahren bei Aufrüstung und Erneuerung
@@ -473,6 +533,8 @@ Die Inbetriebnahmegenehmigung eines aufgerüsteten oder erneuerten Teilsystems I
 1. dem Europäischen Zugsicherungs- und Zugsteuerungssystem oder
 
 2. dem Globalen Mobilfunksystem für Eisenbahnen,
+
+so prüft die Genehmigungsstelle in enger Zusammenarbeit mit der Agentur die eingereichten Unterlagen und entscheidet, ob die angezeigte Maßnahme nach § 21 einer Inbetriebnahmegenehmigung bedarf.
 
 (3) Entscheidet die Genehmigungsstelle, dass eine Inbetriebnahmegenehmigung erforderlich ist, so gilt die Anzeige als Antrag auf Erteilung der Inbetriebnahmegenehmigung. In diesem Fall gilt der Zeitpunkt des Eingangs der Anzeige bei der Genehmigungsstelle als Zeitpunkt der Antragstellung. Die Genehmigungsstelle bestätigt dem Anzeigenden unverzüglich schriftlich oder elektronisch diesen Zeitpunkt, nachdem sie entschieden hat, dass eine Inbetriebnahmegenehmigung erforderlich ist.
 
@@ -519,6 +581,8 @@ Die Inbetriebnahmegenehmigung eines aufgerüsteten oder erneuerten Teilsystems I
 2. die in Verkehr gebracht worden ist und
 
 3. die bestimmungsgemäß verwendet wird,
+
+die grundlegenden Anforderungen nicht erfüllt, so kann das Eisenbahn-Bundesamt Maßnahmen nach § 5a Absatz 2 des Allgemeinen Eisenbahngesetzes treffen, um den Einsatzbereich dieser Interoperabilitätskomponente zu beschränken, ihre Verwendung zu verbieten, sie vom Markt zu nehmen oder zurückzurufen.
 
 (2) Im Fall des Absatzes 1 unterrichtet das Eisenbahn-Bundesamt die Kommission, die Agentur und die anderen Mitgliedstaaten der Europäischen Union unverzüglich über die getroffenen Maßnahmen und nennt die Gründe seiner Entscheidung. Das Eisenbahn-Bundesamt erläutert insbesondere, inwieweit
 
@@ -578,9 +642,17 @@ Die Inbetriebnahmegenehmigung eines aufgerüsteten oder erneuerten Teilsystems I
 
 (1) Sicherungstechnische und elektrotechnische Systeme sowie Bestandteile dieser Systeme können vom Eisenbahn-Bundesamt eine Genehmigung zum Inverkehrbringen und Verwenden erhalten, wenn sie
 
-1. in übereinstimmender Ausführung an mehreren Stellen verwendet werden sollen in a)dem Teilsystem Energie,b)dem Teilsystem Zugsteuerung, Zugsicherung und Signalgebung oderc)der übrigen Eisenbahninfrastruktur, und dem Teilsystem Energie, dem Teilsystem Zugsteuerung, Zugsicherung und Signalgebung oder der übrigen Eisenbahninfrastruktur, und
+1. in übereinstimmender Ausführung an mehreren Stellen verwendet werden sollen in
+
+a) dem Teilsystem Energie,
+
+b) dem Teilsystem Zugsteuerung, Zugsicherung und Signalgebung oder
+
+c) der übrigen Eisenbahninfrastruktur, und
 
 2. im Rahmen der Erteilung einer Inbetriebnahmegenehmigung zu prüfen wären.
+
+Gegenstand einer Genehmigung können insbesondere solche Systeme und deren Bestandteile sein, die von Anlage 7 erfasst sind.
 
 (2) Die Genehmigung kann von Eisenbahnen oder Herstellern von sicherungstechnischen oder elektrotechnischen Systemen beantragt werden.
 
@@ -591,6 +663,8 @@ Die Inbetriebnahmegenehmigung eines aufgerüsteten oder erneuerten Teilsystems I
 1. bereits eine Zulassung vorhanden ist und
 
 2. aufgrund einer Änderung nach Anlage 7 eine neue Genehmigung beantragt wird,
+
+können die Regelwerke angewendet werden, die für die vorhergehende Zulassung zugrunde gelegt worden sind, soweit diesen Regelwerken keine sicherheitlichen Erkenntnisse oder begründete Zweifel entgegenstehen.
 
 (5) Die Genehmigung gilt längstens sieben Jahre für den Neueinsatz des Systems oder von dessen Bestandteilen. Die Genehmigung kann jeweils um längstens sieben Jahre verlängert werden.
 
@@ -632,6 +706,8 @@ Die Inbetriebnahmegenehmigung eines aufgerüsteten oder erneuerten Teilsystems I
 
 2. ab dem 1. Januar 2021 in die webgestützte Anwendung des Eisenbahn-Infrastrukturregisters zu übertragen.
 
+Abweichend von Satz 1 darf für Durchgangsstrecken im Inland das Infrastrukturregister nach den Vorschriften des Staates geführt werden, in dessen Eisenbahnsystem die Durchgangsstrecke beginnt und endet.
+
 (4) Eisenbahnen, Halter und Hersteller von Eisenbahnfahrzeugen sowie für die Instandhaltung zuständige Stellen oder deren Rechtsnachfolger haben sich gegenseitig unverzüglich nach Kenntnis über sicherheitsrelevante Mängel an Fahrzeugen zu unterrichten.
 
 ### § 29a — Prüfungen vor der Nutzung eines genehmigten Fahrzeugs
@@ -660,6 +736,8 @@ Stellen auf dem Gebiet der Bundesrepublik Deutschland
 
 3. Hersteller von Interoperabilitätskomponenten oder strukturellen Teilsystemen
 
+fest, dass eine benannte Stelle oder eine bestimmte Stelle den Anforderungen nach § 35 Absatz 2 nicht entspricht oder die mit der Betrauung verbundenen Pflichten nicht erfüllt, so haben sie das Eisenbahn-Bundesamt darüber zu unterrichten. Satz 1 gilt auch, wenn eine Bewertungsstelle den Anforderungen nach Anhang II der Durchführungsverordnung (EU) Nr. 402/2013 nicht entspricht oder die mit der Betrauung verbundenen Pflichten nicht erfüllt. Sofern eine benannte Stelle betroffen ist, teilt das Eisenbahn-Bundesamt den Fall der Kommission mit.
+
 ### § 32 — Aufbewahrungs-, Weitergabe- und Aufzeichnungspflichten
 
 (1) Wer nach § 15 Absatz 6, § 16 Absatz 1 Satz 1, § 17, § 20 oder Artikel 46 Absatz 2 der Durchführungsverordnung (EU) 2018/545 eine Genehmigung erhalten hat, ist verpflichtet, die Genehmigung und die zur Erlangung der Genehmigung erforderlichen Nachweise so lange aufzubewahren, wie der genehmigte Bestandteil des Eisenbahnsystems dem Verwendungszweck dienen kann. Veräußert er den Bestandteil des Eisenbahnsystems, sind die Unterlagen nach Satz 1 spätestens bei dessen Übergabe mit auszuhändigen. Satz 1 gilt entsprechend für den Erwerber.
@@ -676,6 +754,8 @@ Stellen auf dem Gebiet der Bundesrepublik Deutschland
 
 2. führen bei strukturellen Teilsystemen eine EG-Prüfung nach Artikel 15 Absatz 1 in Verbindung mit Anhang IV Nummer 2 der Richtlinie (EU) 2016/797 und nach Maßgabe der anzuwendenden Technischen Spezifikationen für die Interoperabilität durch und stellen bei Nachweis der Konformität eine Prüfbescheinigung nach Anhang IV Nummer 2.3 der Richtlinie (EU) 2016/797 aus.
 
+Benannte Stellen dürfen eine Prüfbescheinigung nur ausstellen, wenn die Interoperabilitätskomponente oder das strukturelle Teilsystem die entsprechenden Technischen Spezifikationen für die Interoperabilität erfüllt. Sie führen die Konformitätsbewertungen unter Wahrung der Verhältnismäßigkeit durch; hierbei gehen sie so vor, wie es für die Bewertung der Übereinstimmung der Interoperabilitätskomponente oder der Übereinstimmung des strukturellen Teilsystems mit den Bestimmungen dieser Verordnung erforderlich ist.
+
 (2) Bei strukturellen Teilsystemen kann die benannte Stelle Zwischenprüfbescheinigungen nach Anhang IV Nummer 2.2 der Richtlinie (EU) 2016/797 ausstellen, die sich auf bestimmte Phasen des Prüfverfahrens oder auf bestimmte Teile des Teilsystems beziehen. Die benannte Stelle kann Konformitätsbescheinigungen für eine Serie von Teilsystemen oder für bestimmte Teile dieser Teilsysteme ausstellen, soweit dies nach den einschlägigen Technischen Spezifikationen für die Interoperabilität zulässig ist.
 
 (3) Der benannten Stelle sind die zum Nachweis der Konformität und gegebenenfalls Gebrauchstauglichkeit notwendigen Unterlagen vorzulegen.
@@ -689,6 +769,8 @@ Stellen auf dem Gebiet der Bundesrepublik Deutschland
 2. stellen bei Nachweis der Konformität eine Prüfbescheinigung entsprechend Anhang IV Nummer 3.2 der Richtlinie (EU) 2016/797 aus,
 
 3. stellen die technischen Unterlagen entsprechend Anhang IV Nummer 3.3 der Richtlinie (EU) 2016/797 zusammen und fügen diese der Prüfbescheinigung bei.
+
+Bestimmte Stellen dürfen eine Prüfbescheinigung nur ausstellen, wenn das strukturelle Teilsystem die entsprechenden notifizierten technischen Vorschriften erfüllt. § 33 Absatz 1 Satz 3 gilt entsprechend.
 
 (2) § 33 Absatz 2 und 3 gilt entsprechend.
 
@@ -718,9 +800,19 @@ Stellen auf dem Gebiet der Bundesrepublik Deutschland
 
 (1) Eine Stelle kann beim Eisenbahn-Bundesamt schriftlich oder elektronisch beantragen, als benannte Stelle tätig werden zu dürfen. Dem Antrag sind beizufügen:
 
-1. eine Beschreibung a)der Konformitätsbewertungstätigkeiten,b)der Konformitätsbewertungsverfahren undc)der strukturellen Teilsysteme einschließlich der Interoperabilitätskomponenten,für die sie Kompetenz beansprucht, und der Konformitätsbewertungstätigkeiten, der Konformitätsbewertungsverfahren und der strukturellen Teilsysteme einschließlich der Interoperabilitätskomponenten,
+1. eine Beschreibung
+
+a) der Konformitätsbewertungstätigkeiten,
+
+b) der Konformitätsbewertungsverfahren und
+
+c) der strukturellen Teilsysteme einschließlich der Interoperabilitätskomponenten,
+
+für die sie Kompetenz beansprucht, und
 
 2. alle Unterlagen, die erforderlich sind, um überprüfen, anerkennen und regelmäßig überwachen zu können, ob die Stelle die Voraussetzungen des § 35 Absatz 2 erfüllt.
+
+Das Eisenbahn-Bundesamt bestimmt die Form der Übermittlung.
 
 (2) Die beantragende Stelle kann eine von einer Akkreditierungsstelle erteilte Akkreditierungsurkunde vorlegen, um die Voraussetzungen nach § 35 Absatz 2 Nummer 1, 6, 7 und 8 nachzuweisen. Die fachliche Eignung des eingesetzten Personals nach § 35 Absatz 2 Nummer 2 und die Eignung der notwendigen Verfahren nach § 35 Absatz 2 Nummer 2 bis 5 ist auch bei Vorlage einer Akkreditierung gegenüber dem Eisenbahn-Bundesamt nachzuweisen.
 
@@ -753,6 +845,8 @@ Stellen auf dem Gebiet der Bundesrepublik Deutschland
 1. eine Beschreibung der Konformitätsbewertungstätigkeiten sowie der strukturellen Teilsysteme, für die diese Stelle Kompetenz beansprucht, und
 
 2. alle Unterlagen, die erforderlich sind, um überprüfen, anerkennen und regelmäßig überwachen zu können, ob sie die Voraussetzungen des § 35 Absatz 2 erfüllt.
+
+§ 35a Absatz 1 Satz 3 gilt entsprechend.
 
 (2) Die Anerkennung als bestimmte Stelle veröffentlicht das Eisenbahn-Bundesamt auf seiner Internetseite mit Name und Anschrift der bestimmten Stellen.
 
@@ -801,6 +895,8 @@ Stellen auf dem Gebiet der Bundesrepublik Deutschland
 3. jedes Auskunftsersuchen über Konformitätsbewertungstätigkeiten, das sie von den Marktüberwachungsbehörden erhalten haben, und
 
 4. auf Verlangen, welchen Konformitätsbewertungstätigkeiten sie nachgegangen sind und welche anderen Tätigkeiten, einschließlich grenzübergreifender Tätigkeiten und der Vergabe von Unteraufträgen, sie ausgeführt haben.
+
+Satz 1 gilt für bestimmte Stellen entsprechend.
 
 (2) Erlangt eine Konformitätsbewertungsstelle Kenntnis darüber, dass die Voraussetzungen einer Prüfbescheinigung bei deren Ausstellung nicht vorlagen, informiert sie unverzüglich das Eisenbahn-Bundesamt.
 
@@ -852,7 +948,11 @@ Stellen auf dem Gebiet der Bundesrepublik Deutschland
 
 1. das Fahrzeug in ein Fahrzeugeinstellungsregister eingetragen und die europäische Fahrzeugnummer aktiviert worden ist und
 
-2. die europäische Fahrzeugnummer am Fahrzeug angebracht worden ist a)bis zum 15. Juni 2021 nach den Vorgaben der Anlage H des Beschlusses 2012/757/EU der Kommission vom 14. November 2012 über die technische Spezifikation für die Interoperabilität des Teilsystems „Verkehrsbetrieb und Verkehrssteuerung“ des Eisenbahnsystems in der Europäischen Union und zur Änderung der Entscheidung 2007/756/EG (ABl. L 345 vom 15.12.2012, S. 1; L 101 vom 4.4.2014, S. 15), der zuletzt durch die Verordnung (EU) 2015/995 (ABl. L 165 vom 30.6.2015, S. 1; L 98 vom 11.4.2017, S. 44) geändert worden ist,b)ab dem 16. Juni 2021 nach den Vorgaben der Anlage H der Durchführungsverordnung (EU) 2019/773 der Kommission vom 16. Mai 2019 über die technische Spezifikation für die Interoperabilität des Teilsystems „Verkehrsbetrieb und Verkehrssteuerung“ des Eisenbahnsystems in der Europäischen Union und zur Aufhebung des Beschlusses 2012/757/EU (ABl. L 139 I vom 27.5.2019, S. 5) in der jeweils geltenden Fassung. bis zum 15. Juni 2021 nach den Vorgaben der Anlage H des Beschlusses 2012/757/EU der Kommission vom 14. November 2012 über die technische Spezifikation für die Interoperabilität des Teilsystems „Verkehrsbetrieb und Verkehrssteuerung“ des Eisenbahnsystems in der Europäischen Union und zur Änderung der Entscheidung 2007/756/EG (ABl. L 345 vom 15.12.2012, S. 1; L 101 vom 4.4.2014, S. 15), der zuletzt durch die Verordnung (EU) 2015/995 (ABl. L 165 vom 30.6.2015, S. 1; L 98 vom 11.4.2017, S. 44) geändert worden ist, ab dem 16. Juni 2021 nach den Vorgaben der Anlage H der Durchführungsverordnung (EU) 2019/773 der Kommission vom 16. Mai 2019 über die technische Spezifikation für die Interoperabilität des Teilsystems „Verkehrsbetrieb und Verkehrssteuerung“ des Eisenbahnsystems in der Europäischen Union und zur Aufhebung des Beschlusses 2012/757/EU (ABl. L 139 I vom 27.5.2019, S. 5) in der jeweils geltenden Fassung.
+2. die europäische Fahrzeugnummer am Fahrzeug angebracht worden ist
+
+a) bis zum 15. Juni 2021 nach den Vorgaben der Anlage H des Beschlusses 2012/757/EU der Kommission vom 14. November 2012 über die technische Spezifikation für die Interoperabilität des Teilsystems „Verkehrsbetrieb und Verkehrssteuerung“ des Eisenbahnsystems in der Europäischen Union und zur Änderung der Entscheidung 2007/756/EG (ABl. L 345 vom 15.12.2012, S. 1; L 101 vom 4.4.2014, S. 15), der zuletzt durch die Verordnung (EU) 2015/995 (ABl. L 165 vom 30.6.2015, S. 1; L 98 vom 11.4.2017, S. 44) geändert worden ist,
+
+b) ab dem 16. Juni 2021 nach den Vorgaben der Anlage H der Durchführungsverordnung (EU) 2019/773 der Kommission vom 16. Mai 2019 über die technische Spezifikation für die Interoperabilität des Teilsystems „Verkehrsbetrieb und Verkehrssteuerung“ des Eisenbahnsystems in der Europäischen Union und zur Aufhebung des Beschlusses 2012/757/EU (ABl. L 139 I vom 27.5.2019, S. 5) in der jeweils geltenden Fassung.
 
 ### § 40 — Europäisches Register genehmigter Fahrzeugtypen
 
@@ -863,6 +963,8 @@ Stellen auf dem Gebiet der Bundesrepublik Deutschland
 1. für die den Technischen Spezifikationen für die Interoperabilität entsprechenden Fahrzeuge: die in Anhang II des Beschlusses 2011/665/EU aufgeführten technischen Merkmale und
 
 2. für die nicht den Technischen Spezifikationen für die Interoperabilität entsprechenden Fahrzeuge: die in Anhang II des Beschlusses 2011/665/EU aufgeführten technischen Merkmale, die bei der Genehmigung durch die benannten und bestimmten Stellen geprüft worden sind.
+
+Die Angaben gemäß Nummer 1 müssen den Angaben in den technischen Begleitunterlagen zur Baumusterprüfbescheinigung entsprechen. Die Angaben gemäß Nummer 2 müssen den Angaben in den technischen Begleitunterlagen der Prüfbescheinigungen entsprechen.
 
 (3) Die Genehmigungsstelle setzt das Europäische Register genehmigter Fahrzeugtypen innerhalb von 20 Arbeitstagen von einer Änderung oder einer Reaktivierung einer bestehenden Genehmigung eines Fahrzeugtyps in Kenntnis.
 
@@ -916,6 +1018,8 @@ Stellen auf dem Gebiet der Bundesrepublik Deutschland
 
 2. dem Globalen Mobilfunksystem für Eisenbahnen,
 
+unterliegt bis zum 16. Juni 2031 nicht dem Verfahren nach § 16 Absatz 2, wenn die Verträge vor dem 15. Juni 2016 unterzeichnet worden sind. In diesem Fall arbeitet das Eisenbahn-Bundesamt mit der Agentur zusammen, um sicherzustellen, dass die technischen Lösungen entsprechend dem Artikel 30 Absatz 3 und dem Artikel 31 Absatz 2 der Verordnung (EU) 2016/796 in vollem Umfang interoperabel sind.
+
 (4) § 38a ist erstmals ab dem 16. Juni 2021 anzuwenden.
 
 (5) Fahrzeuge, denen aufgrund der Transeuropäische-Eisenbahn-Interoperabilitätsverordnung oder der Eisenbahn-Inbetriebnahmegenehmigungsverordnung in der Fassung vom 11. August 2018 Serienzulassungen erteilt worden sind, dürfen ab dem 16. Juni 2020 ohne eine Genehmigung für das Inverkehrbringen oder ohne eine Fahrzeugtypgenehmigung nicht mehr in Betrieb genommen werden. Serienzulassungen, die nach einer in Satz 1 genannten Verordnung erteilt worden sind, verlieren ab dem 16. Juni 2020 ihre Gültigkeit. Fahrzeuge, die bis zum 16. Juni 2020 in Betrieb genommen worden sind, dürfen weiterhin betrieben werden.
@@ -928,27 +1032,59 @@ Stellen auf dem Gebiet der Bundesrepublik Deutschland
 
 2. die am 24. Juni 2020 auf deutschem Hoheitsgebiet ausschließlich auf Grenzbetriebsstrecken betrieben werden,
 
+können abweichend von § 11 Absatz 3 weiterhin nach § 21 Absatz 1 in der Fassung vom 26. Juli 2018 (BGBl. I S. 1270) auf deutschem Hoheitsgebiet ausschließlich auf Grenzbetriebsstrecken betrieben werden.
+
 ### § 43 — Befristung
 
 § 38 tritt am 16. Juni 2021 außer Kraft.
 
-### Anlage 1 — (zu § 4 Absatz 1)
+### Anlage 1 — (zu § 4 Absatz 1) Umsetzung von Entscheidungen und Beschlüssen der Kommission über die Technischen Spezifikationen für die Interoperabilität (TSI)
+
+(Fundstelle: BGBl. I 2018, 1288 - 1293; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 1. Gemeinsame Bestimmungen
 
-1.1 Begriffsbestimmungen Im Sinne dieser Anlage sind: a)„Eisenbahnunternehmen“:die Eisenbahnverkehrsunternehmen;b)„Infrastrukturbetreiber“:die Betreiber der Schienenwege. „Eisenbahnunternehmen“: die Eisenbahnverkehrsunternehmen; „Infrastrukturbetreiber“: die Betreiber der Schienenwege.
+1.1 Begriffsbestimmungen
 
-1.2 Module zur Konformitäts- und Gebrauchstauglichkeitsbewertung sowie für die EG-Prüfung Der Beschluss 2010/713/EU ist anzuwenden auf alle Bewertungen im Rahmen von Technischen Spezifikationen für die Interoperabilität, die nach dem 31. Dezember 2010 in Kraft getreten sind oder in Kraft treten. Sofern die Technischen Spezifikationen für die Interoperabilität zu einzelnen Merkmalen Sonderfälle für die Bundesrepublik Deutschland enthalten und das zu bewertende Teilsystem die dort niedergelegten Anforderungen erfüllt, ist die Konformität des Teilsystems für dieses Merkmal gegeben und ein entsprechendes Zertifikat zu erteilen.
+Im Sinne dieser Anlage sind:
+
+a) „Eisenbahnunternehmen“:
+
+die Eisenbahnverkehrsunternehmen;
+
+b) „Infrastrukturbetreiber“:
+
+die Betreiber der Schienenwege.
+
+1.2 Module zur Konformitäts- und Gebrauchstauglichkeitsbewertung sowie für die EG-Prüfung
+
+Der Beschluss 2010/713/EU ist anzuwenden auf alle Bewertungen im Rahmen von Technischen Spezifikationen für die Interoperabilität, die nach dem 31. Dezember 2010 in Kraft getreten sind oder in Kraft treten.
+
+Sofern die Technischen Spezifikationen für die Interoperabilität zu einzelnen Merkmalen Sonderfälle für die Bundesrepublik Deutschland enthalten und das zu bewertende Teilsystem die dort niedergelegten Anforderungen erfüllt, ist die Konformität des Teilsystems für dieses Merkmal gegeben und ein entsprechendes Zertifikat zu erteilen.
 
 2. Teilsystem Infrastruktur
 
-2.1 Konventionelles Eisenbahnsystem Der mit der Verordnung (EU) Nr. 1299/2014 der Kommission vom 18. November 2014 über die technische Spezifikation für die Interoperabilität des Teilsystems „Infrastruktur“ des Eisenbahnsystems in der Europäischen Union (ABl. L 356 vom 12.12.2014, S. 1), die durch die Durchführungsverordnung (EU) 2019/776 geändert worden ist, teilweise aufgehobene Beschluss 2011/275/EU der Kommission vom 26. April 2011 über die technische Spezifikation für die Interoperabilität des Teilsystems „Infrastruktur“ des konventionellen transeuropäischen Eisenbahnsystems (ABl. L 126 vom 14.5.2011, S. 53), der durch den Beschluss 2012/464/EU (ABl. L 217 vom 14.8.2012, S. 20) geändert worden ist, ist weiterhin anzuwenden auf a)die Fortführung von Vorhaben, die nach dem Beschluss 2011/275/EU genehmigt worden sind, undb)Vorhaben, die eine neue, umzurüstende oder zu erneuernde Strecke betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Verordnung (EU) Nr. 1299/2014 in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren. die Fortführung von Vorhaben, die nach dem Beschluss 2011/275/EU genehmigt worden sind, und Vorhaben, die eine neue, umzurüstende oder zu erneuernde Strecke betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Verordnung (EU) Nr. 1299/2014 in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren.
+2.1 Konventionelles Eisenbahnsystem
+
+Der mit der Verordnung (EU) Nr. 1299/2014 der Kommission vom 18. November 2014 über die technische Spezifikation für die Interoperabilität des Teilsystems „Infrastruktur“ des Eisenbahnsystems in der Europäischen Union (ABl. L 356 vom 12.12.2014, S. 1), die durch die Durchführungsverordnung (EU) 2019/776 geändert worden ist, teilweise aufgehobene Beschluss 2011/275/EU der Kommission vom 26. April 2011 über die technische Spezifikation für die Interoperabilität des Teilsystems „Infrastruktur“ des konventionellen transeuropäischen Eisenbahnsystems (ABl. L 126 vom 14.5.2011, S. 53), der durch den Beschluss 2012/464/EU (ABl. L 217 vom 14.8.2012, S. 20) geändert worden ist, ist weiterhin anzuwenden auf
+
+a) die Fortführung von Vorhaben, die nach dem Beschluss 2011/275/EU genehmigt worden sind, und
+
+b) Vorhaben, die eine neue, umzurüstende oder zu erneuernde Strecke betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Verordnung (EU) Nr. 1299/2014 in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren.
 
 2.2 Hochgeschwindigkeitsbahnsystem
 
-2.2.1 Die mit der Verordnung (EU) Nr. 1299/2014 teilweise aufgehobene Entscheidung 2008/217/EG der Kommission vom 20. Dezember 2007 über die technische Spezifikation für die Interoperabilität des Teilsystems „Infrastruktur“ des transeuropäischen Hochgeschwindigkeitsbahnsystems (ABl. L 77 vom 19.3.2008, S. 1), die durch den Beschluss 2012/464/EU geändert worden ist, ist weiterhin anzuwenden auf a)die Fortführung von Vorhaben, die nach der Entscheidung 2008/217/EG genehmigt worden sind, undb)Vorhaben, die eine neue, umzurüstende oder zu erneuernde Strecke betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Verordnung (EU) Nr. 1299/2014 in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren. die Fortführung von Vorhaben, die nach der Entscheidung 2008/217/EG genehmigt worden sind, und Vorhaben, die eine neue, umzurüstende oder zu erneuernde Strecke betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Verordnung (EU) Nr. 1299/2014 in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren.
+2.2.1 Die mit der Verordnung (EU) Nr. 1299/2014 teilweise aufgehobene Entscheidung 2008/217/EG der Kommission vom 20. Dezember 2007 über die technische Spezifikation für die Interoperabilität des Teilsystems „Infrastruktur“ des transeuropäischen Hochgeschwindigkeitsbahnsystems (ABl. L 77 vom 19.3.2008, S. 1), die durch den Beschluss 2012/464/EU geändert worden ist, ist weiterhin anzuwenden auf
 
-2.2.2 Die mit der Entscheidung 2008/217/EG teilweise aufgehobene Entscheidung 2002/732/EG der Kommission vom 30. Mai 2002 über die technische Spezifikation für die Interoperabilität des Teilsystems „Infrastruktur“ des transeuropäischen Hochgeschwindigkeitsbahnsystems gemäß Artikel 6 Absatz 1 der Richtlinie 96/48/EG (ABl. L 245 vom 12.9.2002, S. 143; L 275 vom 11.10.2002, S. 5), die durch den Beschluss 2012/462/EU (ABl. L 217 vom 14.8.2012, S. 1) geändert worden ist, ist weiterhin anzuwenden auf a)Instandhaltungsarbeiten im Zusammenhang mit Vorhaben, die nach der Entscheidung 2002/732/EG genehmigt worden sind, undb)Vorhaben, die eine neue, umzurüstende oder zu erneuernde Strecke betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Entscheidung 2008/217/EG in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren. Instandhaltungsarbeiten im Zusammenhang mit Vorhaben, die nach der Entscheidung 2002/732/EG genehmigt worden sind, und Vorhaben, die eine neue, umzurüstende oder zu erneuernde Strecke betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Entscheidung 2008/217/EG in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren.
+a) die Fortführung von Vorhaben, die nach der Entscheidung 2008/217/EG genehmigt worden sind, und
+
+b) Vorhaben, die eine neue, umzurüstende oder zu erneuernde Strecke betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Verordnung (EU) Nr. 1299/2014 in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren.
+
+2.2.2 Die mit der Entscheidung 2008/217/EG teilweise aufgehobene Entscheidung 2002/732/EG der Kommission vom 30. Mai 2002 über die technische Spezifikation für die Interoperabilität des Teilsystems „Infrastruktur“ des transeuropäischen Hochgeschwindigkeitsbahnsystems gemäß Artikel 6 Absatz 1 der Richtlinie 96/48/EG (ABl. L 245 vom 12.9.2002, S. 143; L 275 vom 11.10.2002, S. 5), die durch den Beschluss 2012/462/EU (ABl. L 217 vom 14.8.2012, S. 1) geändert worden ist, ist weiterhin anzuwenden auf
+
+a) Instandhaltungsarbeiten im Zusammenhang mit Vorhaben, die nach der Entscheidung 2002/732/EG genehmigt worden sind, und
+
+b) Vorhaben, die eine neue, umzurüstende oder zu erneuernde Strecke betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Entscheidung 2008/217/EG in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren.
 
 2.2.3 Die nach Maßgabe der Nummern 2.2.1 und 2.2.2 geltenden Technischen Spezifikationen für die Interoperabilität des Teilsystems Infrastruktur gelten auch für Bauvorhaben, die zum Zeitpunkt der Inbetriebnahme des strukturellen Teilsystems noch nicht zur Nutzung mit Geschwindigkeiten von mindestens 200 Kilometer pro Stunde vorgesehen waren, wenn der Antragsteller die Anwendung verlangt.
 
@@ -958,21 +1094,55 @@ Stellen auf dem Gebiet der Bundesrepublik Deutschland
 
 3.1 Konventionelles Eisenbahnsystem
 
-3.1.1 Der mit der Verordnung (EU) Nr. 1304/2014 teilweise aufgehobene Beschluss 2011/229/EU der Kommission vom 4. April 2011 über die Technische Spezifikation für die Interoperabilität (TSI) zum Teilsystem „Fahrzeuge – Lärm“ des konventionellen transeuropäischen Bahnsystems (ABl. L 99 vom 13.4.2011, S. 1), der durch den Beschluss 2012/464/EU geändert worden ist, ist nach Maßgabe der Nummer 3.3 weiterhin anzuwenden auf a)die Fortführung von Vorhaben, die nach dem Beschluss 2011/229/EU genehmigt worden sind, undb)Vorhaben, die ein neues, umzurüstendes oder zu erneuerndes Fahrzeug betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Verordnung (EU) Nr. 1304/2014 in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren.Satz 1 Buchstabe b gilt nicht, wenn der Antragsteller die Anwendung der Verordnung (EU) Nr. 1304/2014 beantragt. die Fortführung von Vorhaben, die nach dem Beschluss 2011/229/EU genehmigt worden sind, und Vorhaben, die ein neues, umzurüstendes oder zu erneuerndes Fahrzeug betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Verordnung (EU) Nr. 1304/2014 in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren.
+3.1.1 Der mit der Verordnung (EU) Nr. 1304/2014 teilweise aufgehobene Beschluss 2011/229/EU der Kommission vom 4. April 2011 über die Technische Spezifikation für die Interoperabilität (TSI) zum Teilsystem „Fahrzeuge – Lärm“ des konventionellen transeuropäischen Bahnsystems (ABl. L 99 vom 13.4.2011, S. 1), der durch den Beschluss 2012/464/EU geändert worden ist, ist nach Maßgabe der Nummer 3.3 weiterhin anzuwenden auf
 
-3.1.2 Die mit dem Beschluss 2011/229/EU teilweise aufgehobene Entscheidung 2006/66/EG der Kommission vom 23. Dezember 2005 über die Technische Spezifikation für die Interoperabilität (TSI) zum Teilsystem „Fahrzeuge – Lärm“ des konventionellen transeuropäischen Bahnsystems (ABl. L 37 vom 8.2.2006, S. 1), die durch den Beschluss 2012/462/EU geändert worden ist, ist nach Maßgabe der Nummer 3.3 weiterhin anzuwenden auf a)die Fortführung von Vorhaben, die nach der Entscheidung 2006/66/EG genehmigt worden sind, undb)Vorhaben, die ein neues, umzurüstendes oder zu erneuerndes Fahrzeug betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung des Beschlusses 2011/229/EU in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren.Satz 1 Buchstabe b gilt nicht, wenn der Antragsteller die Anwendung des Beschlusses 2011/229/EU beantragt. die Fortführung von Vorhaben, die nach der Entscheidung 2006/66/EG genehmigt worden sind, und Vorhaben, die ein neues, umzurüstendes oder zu erneuerndes Fahrzeug betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung des Beschlusses 2011/229/EU in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren.
+a) die Fortführung von Vorhaben, die nach dem Beschluss 2011/229/EU genehmigt worden sind, und
 
-3.1.3 Die mit der Verordnung (EU) Nr. 321/2013 der Kommission vom 13. März 2013 über die technische Spezifikation für die Interoperabilität des Teilsystems „Fahrzeuge – Güterwagen“ des Eisenbahnsystems in der Europäischen Union und zur Aufhebung der Entscheidung 2006/861/EG der Kommission (ABl. L 104 vom 12.4.2013, S. 1), die zuletzt durch die Durchführungsverordnung (EU) 2019/776 geändert worden ist, teilweise aufgehobene Entscheidung 2006/861/EG der Kommission vom 28. Juli 2006 über die technische Spezifikation für die Interoperabilität (TSI) zum Teilsystem „Fahrzeuge – Güterwagen“ des konventionellen transeuropäischen Bahnsystems (ABl. L 344 vom 8.12.2006, S. 1; L 345 vom 29.12.2011, S. 35), die zuletzt durch den Beschluss 2012/464/EU geändert worden ist, ist nach Maßgabe der Nummer 3.3 weiterhin anzuwenden auf a)die Fortführung von Vorhaben, die nach der Entscheidung 2006/861/EG genehmigt worden sind, undb)Vorhaben, die ein neues, umzurüstendes oder zu erneuerndes Fahrzeug betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Verordnung (EU) Nr. 321/2013 in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren.Satz 1 Buchstabe b gilt nicht, wenn der Antragsteller die Anwendung der Verordnung (EU) Nr. 321/2013 beantragt. die Fortführung von Vorhaben, die nach der Entscheidung 2006/861/EG genehmigt worden sind, und Vorhaben, die ein neues, umzurüstendes oder zu erneuerndes Fahrzeug betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Verordnung (EU) Nr. 321/2013 in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren.
+b) Vorhaben, die ein neues, umzurüstendes oder zu erneuerndes Fahrzeug betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Verordnung (EU) Nr. 1304/2014 in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren.
 
-3.1.4 Der mit der Verordnung (EU) Nr. 1302/2014 der Kommission vom 18. November 2014 über eine technische Spezifikation für die Interoperabilität des Teilsystems „Fahrzeuge – Lokomotiven und Personenwagen“ des Eisenbahnsystems in der Europäischen Union (ABl. L 356 vom 12.12.2014, S. 228; L 10 vom 16.1.2015, S. 45; L 334 vom 22.12.2015, S. 65; L 103 vom 19.4.2016, S. 50), die durch die Durchführungsverordnung (EU) 2019/776 geändert worden ist, teilweise aufgehobene Beschluss 2011/291/EU der Kommission vom 26. April 2011 über eine technische Spezifikation für die Interoperabilität des Fahrzeug-Teilsystems „Lokomotiven und Personenwagen“ des konventionellen transeuropäischen Eisenbahnsystems (ABl. L 139 vom 26.5.2011, S. 1), der zuletzt durch den Beschluss 2012/464/EU geändert worden ist, ist nach Maßgabe der Nummer 3.3 weiterhin anzuwenden auf a)die Fortführung von Vorhaben, die nach dem Beschluss 2011/291/EU genehmigt worden sind, undb)Vorhaben, die ein neues, umzurüstendes oder zu erneuerndes Fahrzeug betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Verordnung (EU) Nr. 1302/2014 nach Abschnitt 7.1.1.2 des Anhangs der genannten Verordnung in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren oder auf einem vor dem 1. Januar 2015 entwickelten Baumuster beruhen.Satz 1 Buchstabe b gilt nicht, wenn der Antragsteller die Anwendung der Verordnung (EU) Nr. 1302/2014 beantragt. die Fortführung von Vorhaben, die nach dem Beschluss 2011/291/EU genehmigt worden sind, und Vorhaben, die ein neues, umzurüstendes oder zu erneuerndes Fahrzeug betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Verordnung (EU) Nr. 1302/2014 nach Abschnitt 7.1.1.2 des Anhangs der genannten Verordnung in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren oder auf einem vor dem 1. Januar 2015 entwickelten Baumuster beruhen.
+Satz 1 Buchstabe b gilt nicht, wenn der Antragsteller die Anwendung der Verordnung (EU) Nr. 1304/2014 beantragt.
+
+3.1.2 Die mit dem Beschluss 2011/229/EU teilweise aufgehobene Entscheidung 2006/66/EG der Kommission vom 23. Dezember 2005 über die Technische Spezifikation für die Interoperabilität (TSI) zum Teilsystem „Fahrzeuge – Lärm“ des konventionellen transeuropäischen Bahnsystems (ABl. L 37 vom 8.2.2006, S. 1), die durch den Beschluss 2012/462/EU geändert worden ist, ist nach Maßgabe der Nummer 3.3 weiterhin anzuwenden auf
+
+a) die Fortführung von Vorhaben, die nach der Entscheidung 2006/66/EG genehmigt worden sind, und
+
+b) Vorhaben, die ein neues, umzurüstendes oder zu erneuerndes Fahrzeug betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung des Beschlusses 2011/229/EU in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren.
+
+Satz 1 Buchstabe b gilt nicht, wenn der Antragsteller die Anwendung des Beschlusses 2011/229/EU beantragt.
+
+3.1.3 Die mit der Verordnung (EU) Nr. 321/2013 der Kommission vom 13. März 2013 über die technische Spezifikation für die Interoperabilität des Teilsystems „Fahrzeuge – Güterwagen“ des Eisenbahnsystems in der Europäischen Union und zur Aufhebung der Entscheidung 2006/861/EG der Kommission (ABl. L 104 vom 12.4.2013, S. 1), die zuletzt durch die Durchführungsverordnung (EU) 2019/776 geändert worden ist, teilweise aufgehobene Entscheidung 2006/861/EG der Kommission vom 28. Juli 2006 über die technische Spezifikation für die Interoperabilität (TSI) zum Teilsystem „Fahrzeuge – Güterwagen“ des konventionellen transeuropäischen Bahnsystems (ABl. L 344 vom 8.12.2006, S. 1; L 345 vom 29.12.2011, S. 35), die zuletzt durch den Beschluss 2012/464/EU geändert worden ist, ist nach Maßgabe der Nummer 3.3 weiterhin anzuwenden auf
+
+a) die Fortführung von Vorhaben, die nach der Entscheidung 2006/861/EG genehmigt worden sind, und
+
+b) Vorhaben, die ein neues, umzurüstendes oder zu erneuerndes Fahrzeug betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Verordnung (EU) Nr. 321/2013 in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren.
+
+Satz 1 Buchstabe b gilt nicht, wenn der Antragsteller die Anwendung der Verordnung (EU) Nr. 321/2013 beantragt.
+
+3.1.4 Der mit der Verordnung (EU) Nr. 1302/2014 der Kommission vom 18. November 2014 über eine technische Spezifikation für die Interoperabilität des Teilsystems „Fahrzeuge – Lokomotiven und Personenwagen“ des Eisenbahnsystems in der Europäischen Union (ABl. L 356 vom 12.12.2014, S. 228; L 10 vom 16.1.2015, S. 45; L 334 vom 22.12.2015, S. 65; L 103 vom 19.4.2016, S. 50), die durch die Durchführungsverordnung (EU) 2019/776 geändert worden ist, teilweise aufgehobene Beschluss 2011/291/EU der Kommission vom 26. April 2011 über eine technische Spezifikation für die Interoperabilität des Fahrzeug-Teilsystems „Lokomotiven und Personenwagen“ des konventionellen transeuropäischen Eisenbahnsystems (ABl. L 139 vom 26.5.2011, S. 1), der zuletzt durch den Beschluss 2012/464/EU geändert worden ist, ist nach Maßgabe der Nummer 3.3 weiterhin anzuwenden auf
+
+a) die Fortführung von Vorhaben, die nach dem Beschluss 2011/291/EU genehmigt worden sind, und
+
+b) Vorhaben, die ein neues, umzurüstendes oder zu erneuerndes Fahrzeug betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Verordnung (EU) Nr. 1302/2014 nach Abschnitt 7.1.1.2 des Anhangs der genannten Verordnung in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren oder auf einem vor dem 1. Januar 2015 entwickelten Baumuster beruhen.
+
+Satz 1 Buchstabe b gilt nicht, wenn der Antragsteller die Anwendung der Verordnung (EU) Nr. 1302/2014 beantragt.
 
 3.2 Hochgeschwindigkeitsbahnsystem
 
-3.2.1 Die mit der Verordnung (EU) Nr. 1302/2014 teilweise aufgehobene Entscheidung 2008/232/EG der Kommission vom 21. Februar 2008 über die technische Spezifikation für die Interoperabilität des Teilsystems „Fahrzeuge“ des transeuropäischen Hochgeschwindigkeitsbahnsystems (ABl. L 84 vom 26.3.2008, S. 132; L 104 vom 14.4.2008, S. 80; L 208 vom 3.8.2012, S. 22), die durch den Beschluss 2012/464/EU geändert worden ist, ist nach Maßgabe der Nummer 3.3 weiterhin anzuwenden auf a)die Fortführung von Vorhaben, die nach der Entscheidung 2008/232/EU genehmigt worden sind, undb)Vorhaben, die ein neues, umzurüstendes oder zu erneuerndes Fahrzeug betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Verordnung (EU) Nr. 1302/2014 nach Abschnitt 7.1.1.2 des Anhangs dieser Verordnung in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren oder auf einem vor dem 1. Januar 2015 entwickelten Baumuster beruhen.Satz 1 Buchstabe b gilt nicht, wenn der Antragsteller die Anwendung der Verordnung (EU) Nr. 1302/2014 beantragt. die Fortführung von Vorhaben, die nach der Entscheidung 2008/232/EU genehmigt worden sind, und Vorhaben, die ein neues, umzurüstendes oder zu erneuerndes Fahrzeug betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Verordnung (EU) Nr. 1302/2014 nach Abschnitt 7.1.1.2 des Anhangs dieser Verordnung in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren oder auf einem vor dem 1. Januar 2015 entwickelten Baumuster beruhen.
+3.2.1 Die mit der Verordnung (EU) Nr. 1302/2014 teilweise aufgehobene Entscheidung 2008/232/EG der Kommission vom 21. Februar 2008 über die technische Spezifikation für die Interoperabilität des Teilsystems „Fahrzeuge“ des transeuropäischen Hochgeschwindigkeitsbahnsystems (ABl. L 84 vom 26.3.2008, S. 132; L 104 vom 14.4.2008, S. 80; L 208 vom 3.8.2012, S. 22), die durch den Beschluss 2012/464/EU geändert worden ist, ist nach Maßgabe der Nummer 3.3 weiterhin anzuwenden auf
+
+a) die Fortführung von Vorhaben, die nach der Entscheidung 2008/232/EU genehmigt worden sind, und
+
+b) Vorhaben, die ein neues, umzurüstendes oder zu erneuerndes Fahrzeug betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Verordnung (EU) Nr. 1302/2014 nach Abschnitt 7.1.1.2 des Anhangs dieser Verordnung in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren oder auf einem vor dem 1. Januar 2015 entwickelten Baumuster beruhen.
+
+Satz 1 Buchstabe b gilt nicht, wenn der Antragsteller die Anwendung der Verordnung (EU) Nr. 1302/2014 beantragt.
 
 3.2.2 Die Abschnitte 4.2.6.5 und 4.2.7.6 der teilweise aufgehobenen Entscheidung 2008/232/EG sind weiterhin anzuwenden auf Zugeinheiten mit einer Höchstgeschwindigkeit von mindestens 190 Kilometer pro Stunde, die für den Betrieb im Hochgeschwindigkeitsbahnnetz ausgelegt sind.
 
-3.2.3 Die mit der Entscheidung 2008/232/EG teilweise aufgehobene Entscheidung 2002/735/EG der Kommission vom 30. Mai 2002 über die technische Spezifikation für die Interoperabilität des Teilsystems „Fahrzeuge“ des transeuropäischen Hochgeschwindigkeitsbahnsystems gemäß Artikel 6 Absatz 1 der Richtlinie 96/48/EG (ABl. L 245 vom 12.9.2002, S. 402; L 275 vom 11.10.2002, S. 13), die durch den Beschluss 2012/462/EU geändert worden ist, ist nach Maßgabe der Nummer 3.3 weiterhin anzuwenden auf a)Instandhaltungsarbeiten im Zusammenhang mit Vorhaben, die nach der Entscheidung 2002/735/EG genehmigt worden sind, undb)Vorhaben, die ein neues, umzurüstendes oder zu erneuerndes Fahrzeug betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Entscheidung 2008/232/EG in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren. Instandhaltungsarbeiten im Zusammenhang mit Vorhaben, die nach der Entscheidung 2002/735/EG genehmigt worden sind, und Vorhaben, die ein neues, umzurüstendes oder zu erneuerndes Fahrzeug betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Entscheidung 2008/232/EG in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren.
+3.2.3 Die mit der Entscheidung 2008/232/EG teilweise aufgehobene Entscheidung 2002/735/EG der Kommission vom 30. Mai 2002 über die technische Spezifikation für die Interoperabilität des Teilsystems „Fahrzeuge“ des transeuropäischen Hochgeschwindigkeitsbahnsystems gemäß Artikel 6 Absatz 1 der Richtlinie 96/48/EG (ABl. L 245 vom 12.9.2002, S. 402; L 275 vom 11.10.2002, S. 13), die durch den Beschluss 2012/462/EU geändert worden ist, ist nach Maßgabe der Nummer 3.3 weiterhin anzuwenden auf
+
+a) Instandhaltungsarbeiten im Zusammenhang mit Vorhaben, die nach der Entscheidung 2002/735/EG genehmigt worden sind, und
+
+b) Vorhaben, die ein neues, umzurüstendes oder zu erneuerndes Fahrzeug betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Entscheidung 2008/232/EG in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren.
 
 3.2.4 Ergänzend zur Entscheidung 2008/232/EG ist nach Maßgabe der Nummer 3.3 der Beschluss 2011/291/EU anzuwenden auf die in Nummer 3.2.1 aufgeführten Fahrzeuge, die auf der Infrastruktur des konventionellen transeuropäischen Eisenbahnsystems fahren.
 
@@ -986,13 +1156,47 @@ Stellen auf dem Gebiet der Bundesrepublik Deutschland
 
 4. Teilsystem Energie
 
-4.1 Konventionelles Eisenbahnsystem Der mit der Verordnung (EU) Nr. 1301/2014 der Kommission vom 18. November 2014 über die technische Spezifikation für die Interoperabilität des Teilsystems „Energie“ des Eisenbahnsystems in der Europäischen Union (ABl. L 356 vom 12.12.2014, S. 179; L 13 vom 20.1.2015, S. 13; L 154 vom 11.6.2016, S. 27), die durch die Durchführungsverordnung (EU) 2019/776 geändert worden ist, teilweise aufgehobene Beschluss 2011/274/EU der Kommission vom 26. April 2011 über die technische Spezifikation für die Interoperabilität des Teilsystems „Energie“ des konventionellen transeuropäischen Eisenbahnsystems (ABl. L 126 vom 14.5.2011, S. 1), der durch den Beschluss 2012/464/EU geändert worden ist, ist nach Maßgabe der Nummer 4.3 weiterhin anzuwenden auf a)die Fortführung von Vorhaben, die nach dem Beschluss 2011/274/EU genehmigt worden sind, undb)Vorhaben, die eine neue, umzurüstende oder zu erneuernde Strecke betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Verordnung (EU) Nr. 1301/2014 in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren. die Fortführung von Vorhaben, die nach dem Beschluss 2011/274/EU genehmigt worden sind, und Vorhaben, die eine neue, umzurüstende oder zu erneuernde Strecke betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Verordnung (EU) Nr. 1301/2014 in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren. Satz 1 betrifft a)die ortsfesten Anlagen der Bahnstromversorgung für die elektrische Zugförderung undb)das Zusammenwirken von Oberleitungen und Stromabnehmern. die ortsfesten Anlagen der Bahnstromversorgung für die elektrische Zugförderung und das Zusammenwirken von Oberleitungen und Stromabnehmern.
+4.1 Konventionelles Eisenbahnsystem
+
+Der mit der Verordnung (EU) Nr. 1301/2014 der Kommission vom 18. November 2014 über die technische Spezifikation für die Interoperabilität des Teilsystems „Energie“ des Eisenbahnsystems in der Europäischen Union (ABl. L 356 vom 12.12.2014, S. 179; L 13 vom 20.1.2015, S. 13; L 154 vom 11.6.2016, S. 27), die durch die Durchführungsverordnung (EU) 2019/776 geändert worden ist, teilweise aufgehobene Beschluss 2011/274/EU der Kommission vom 26. April 2011 über die technische Spezifikation für die Interoperabilität des Teilsystems „Energie“ des konventionellen transeuropäischen Eisenbahnsystems (ABl. L 126 vom 14.5.2011, S. 1), der durch den Beschluss 2012/464/EU geändert worden ist, ist nach Maßgabe der Nummer 4.3 weiterhin anzuwenden auf
+
+a) die Fortführung von Vorhaben, die nach dem Beschluss 2011/274/EU genehmigt worden sind, und
+
+b) Vorhaben, die eine neue, umzurüstende oder zu erneuernde Strecke betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Verordnung (EU) Nr. 1301/2014 in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren.
+
+Satz 1 betrifft
+
+a) die ortsfesten Anlagen der Bahnstromversorgung für die elektrische Zugförderung und
+
+b) das Zusammenwirken von Oberleitungen und Stromabnehmern.
 
 4.2 Hochgeschwindigkeitsbahnsystem
 
-4.2.1 Die mit der Verordnung (EU) Nr. 1301/2014 teilweise aufgehobene Entscheidung 2008/284/EG der Kommission vom 6. März 2008 über die technische Spezifikation für die Interoperabilität des Teilsystems „Energie“ des transeuropäischen Hochgeschwindigkeitsbahnsystems (ABl. L 104 vom 14.4.2008, S. 1), die durch den Beschluss 2012/464/EU geändert worden ist, ist nach Maßgabe der Nummer 4.3 weiterhin anzuwenden auf a)die Fortführung von Vorhaben, die nach der Entscheidung 2008/284/EG genehmigt worden sind, undb)Vorhaben, die eine neue, umzurüstende oder zu erneuernde Strecke betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Verordnung (EU) Nr. 1301/2014 in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren.Satz 1 betrifft a)die ortsfesten Anlagen der Bahnstromversorgung für die elektrische Zugförderung undb)das Zusammenwirken von Oberleitungen und Stromabnehmern. die Fortführung von Vorhaben, die nach der Entscheidung 2008/284/EG genehmigt worden sind, und Vorhaben, die eine neue, umzurüstende oder zu erneuernde Strecke betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Verordnung (EU) Nr. 1301/2014 in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren. die ortsfesten Anlagen der Bahnstromversorgung für die elektrische Zugförderung und das Zusammenwirken von Oberleitungen und Stromabnehmern.
+4.2.1 Die mit der Verordnung (EU) Nr. 1301/2014 teilweise aufgehobene Entscheidung 2008/284/EG der Kommission vom 6. März 2008 über die technische Spezifikation für die Interoperabilität des Teilsystems „Energie“ des transeuropäischen Hochgeschwindigkeitsbahnsystems (ABl. L 104 vom 14.4.2008, S. 1), die durch den Beschluss 2012/464/EU geändert worden ist, ist nach Maßgabe der Nummer 4.3 weiterhin anzuwenden auf
 
-4.2.2 Die mit der Entscheidung 2008/284/EG teilweise aufgehobene Entscheidung 2002/733/EG der Kommission vom 30. Mai 2002 über die technische Spezifikation für die Interoperabilität des Teilsystems „Energie“ des transeuropäischen Hochgeschwindigkeitsbahnsystems gemäß Artikel 6 Absatz 1 der Richtlinie 96/48/EG (ABl. L 245 vom 12.9.2002, S. 280; L 275 vom 11.10.2002, S. 8), die durch den Beschluss 2012/462/EU geändert worden ist, ist nach Maßgabe der Nummer 4.3 weiterhin anzuwenden auf a)Instandhaltungsarbeiten im Zusammenhang mit Vorhaben, die nach der Entscheidung 2002/733/EG genehmigt worden sind, undb)Vorhaben, die eine neue, umzurüstende oder zu erneuernde Strecke betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Entscheidung 2008/284/EG in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren. Instandhaltungsarbeiten im Zusammenhang mit Vorhaben, die nach der Entscheidung 2002/733/EG genehmigt worden sind, und Vorhaben, die eine neue, umzurüstende oder zu erneuernde Strecke betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Entscheidung 2008/284/EG in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren. Satz 1 betrifft a)die ortsfesten Anlagen der Bahnstromversorgung für die elektrische Zugförderung,b)das Zusammenwirken von Oberleitungen und Stromabnehmern undc)die Stromabnehmer. die ortsfesten Anlagen der Bahnstromversorgung für die elektrische Zugförderung, das Zusammenwirken von Oberleitungen und Stromabnehmern und die Stromabnehmer.
+a) die Fortführung von Vorhaben, die nach der Entscheidung 2008/284/EG genehmigt worden sind, und
+
+b) Vorhaben, die eine neue, umzurüstende oder zu erneuernde Strecke betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Verordnung (EU) Nr. 1301/2014 in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren.
+
+Satz 1 betrifft
+
+a) die ortsfesten Anlagen der Bahnstromversorgung für die elektrische Zugförderung und
+
+b) das Zusammenwirken von Oberleitungen und Stromabnehmern.
+
+4.2.2 Die mit der Entscheidung 2008/284/EG teilweise aufgehobene Entscheidung 2002/733/EG der Kommission vom 30. Mai 2002 über die technische Spezifikation für die Interoperabilität des Teilsystems „Energie“ des transeuropäischen Hochgeschwindigkeitsbahnsystems gemäß Artikel 6 Absatz 1 der Richtlinie 96/48/EG (ABl. L 245 vom 12.9.2002, S. 280; L 275 vom 11.10.2002, S. 8), die durch den Beschluss 2012/462/EU geändert worden ist, ist nach Maßgabe der Nummer 4.3 weiterhin anzuwenden auf
+
+a) Instandhaltungsarbeiten im Zusammenhang mit Vorhaben, die nach der Entscheidung 2002/733/EG genehmigt worden sind, und
+
+b) Vorhaben, die eine neue, umzurüstende oder zu erneuernde Strecke betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Entscheidung 2008/284/EG in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren.
+
+Satz 1 betrifft
+
+a) die ortsfesten Anlagen der Bahnstromversorgung für die elektrische Zugförderung,
+
+b) das Zusammenwirken von Oberleitungen und Stromabnehmern und
+
+c) die Stromabnehmer.
 
 4.3 Maßgaben
 
@@ -1004,39 +1208,89 @@ Stellen auf dem Gebiet der Bundesrepublik Deutschland
 
 5.1 Eisenbahnsystem
 
-5.1.1 Die folgenden Vorschriften sind nach Maßgabe der Nummer 5.2 anzuwenden auf Infrastrukturen und führende Fahrzeuge von Zügen: a)die Verordnung (EU) 2016/919 der Kommission vom 27. Mai 2016 über die technische Spezifikation für die Interoperabilität der Teilsysteme „Zugsteuerung, Zugsicherung und Signalgebung“ des Eisenbahnsystems in der Europäischen Union (ABl. L 158 vom 15.6.2016, S. 1; L 279 vom 15.10.2016, S. 94), die durch die Durchführungsverordnung (EU) 2019/776 geändert worden ist, in der jeweils geltenden Fassung,b)die Durchführungsverordnung (EU) 2017/6 der Kommission vom 5. Januar 2017 über den europäischen Bereitstellungsplan für das Europäische Eisenbahnverkehrsleitsystem (ABl. L 3 vom 6.1.2017, S. 6) in der jeweils geltenden Fassung undc)der Anhang III Nummer 7.3.2.3 des Beschlusses 2012/88/EU der Kommission vom 25. Januar 2012 über die Technische Spezifikation für die Interoperabilität der Teilsysteme „Zugsteuerung, Zugsicherung und Signalgebung“ des transeuropäischen Eisenbahnsystems (ABl. L 51 vom 23.2.2012, S. 1), der zuletzt durch die Verordnung (EU) 2016/919 geändert worden ist. die Verordnung (EU) 2016/919 der Kommission vom 27. Mai 2016 über die technische Spezifikation für die Interoperabilität der Teilsysteme „Zugsteuerung, Zugsicherung und Signalgebung“ des Eisenbahnsystems in der Europäischen Union (ABl. L 158 vom 15.6.2016, S. 1; L 279 vom 15.10.2016, S. 94), die durch die Durchführungsverordnung (EU) 2019/776 geändert worden ist, in der jeweils geltenden Fassung, die Durchführungsverordnung (EU) 2017/6 der Kommission vom 5. Januar 2017 über den europäischen Bereitstellungsplan für das Europäische Eisenbahnverkehrsleitsystem (ABl. L 3 vom 6.1.2017, S. 6) in der jeweils geltenden Fassung und der Anhang III Nummer 7.3.2.3 des Beschlusses 2012/88/EU der Kommission vom 25. Januar 2012 über die Technische Spezifikation für die Interoperabilität der Teilsysteme „Zugsteuerung, Zugsicherung und Signalgebung“ des transeuropäischen Eisenbahnsystems (ABl. L 51 vom 23.2.2012, S. 1), der zuletzt durch die Verordnung (EU) 2016/919 geändert worden ist.
+5.1.1 Die folgenden Vorschriften sind nach Maßgabe der Nummer 5.2 anzuwenden auf Infrastrukturen und führende Fahrzeuge von Zügen:
 
-5.1.2 Die mit dem Beschluss 2012/88/EU teilweise aufgehobene Entscheidung 2006/679/EG der Kommission vom 28. März 2006 über die Technische Spezifikation für die Interoperabilität (TSI) zum Teilsystem „Zugsteuerung/Zugsicherung und Signalgebung“ des konventionellen transeuropäischen Eisenbahnsystems (ABl. L 284 vom 16.10.2006, S. 1), die zuletzt durch den Beschluss 2012/463/EU (ABl. L 217 vom 14.8.2012, S. 11) geändert worden ist, ist nach Maßgabe der Nummer 5.2 weiterhin anzuwenden auf a)Instandhaltungsarbeiten an der Infrastruktur und an den führenden Fahrzeugen von Zügen des konventionellen transeuropäischen Eisenbahnsystems im Zusammenhang mit Vorhaben, die nach der Entscheidung 2006/679/EG genehmigt worden sind, undb)Vorhaben, die ein neues, umzurüstendes oder zu erneuerndes Teilsystem betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung des Beschlusses 2012/88/EU in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren. Instandhaltungsarbeiten an der Infrastruktur und an den führenden Fahrzeugen von Zügen des konventionellen transeuropäischen Eisenbahnsystems im Zusammenhang mit Vorhaben, die nach der Entscheidung 2006/679/EG genehmigt worden sind, und Vorhaben, die ein neues, umzurüstendes oder zu erneuerndes Teilsystem betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung des Beschlusses 2012/88/EU in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren.
+a) die Verordnung (EU) 2016/919 der Kommission vom 27. Mai 2016 über die technische Spezifikation für die Interoperabilität der Teilsysteme „Zugsteuerung, Zugsicherung und Signalgebung“ des Eisenbahnsystems in der Europäischen Union (ABl. L 158 vom 15.6.2016, S. 1; L 279 vom 15.10.2016, S. 94), die durch die Durchführungsverordnung (EU) 2019/776 geändert worden ist, in der jeweils geltenden Fassung,
 
-5.1.3 Die mit dem Beschluss 2012/88/EU teilweise aufgehobene Entscheidung 2006/860/EG der Kommission vom 7. November 2006 über die technische Spezifikation für die Interoperabilität des Teilsystems „Zugsteuerung, Zugsicherung und Signalgebung“ des transeuropäischen Hochgeschwindigkeitsbahnsystems und zur Änderung von Anhang A der Entscheidung 2006/679/EG vom 28. März 2006 über die technische Spezifikation für die Interoperabilität des Teilsystems „Zugsteuerung/Zugsicherung und Signalgebung“ des konventionellen transeuropäischen Eisenbahnsystems (ABl. L 342 vom 7.12.2006, S. 1), die zuletzt durch den Beschluss 2012/463/EU geändert worden ist, ist nach Maßgabe der Nummer 5.2 weiterhin anzuwenden auf a)Instandhaltungsarbeiten an der Infrastruktur und an den führenden Fahrzeugen von Zügen des Hochgeschwindigkeitsbahnsystems im Zusammenhang mit Vorhaben, die nach der Entscheidung 2006/860/EG genehmigt worden sind, undb)Vorhaben, die ein neues, umzurüstendes oder zu erneuerndes Teilsystem betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung des Beschlusses 2012/88/EU in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren. Instandhaltungsarbeiten an der Infrastruktur und an den führenden Fahrzeugen von Zügen des Hochgeschwindigkeitsbahnsystems im Zusammenhang mit Vorhaben, die nach der Entscheidung 2006/860/EG genehmigt worden sind, und Vorhaben, die ein neues, umzurüstendes oder zu erneuerndes Teilsystem betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung des Beschlusses 2012/88/EU in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren.
+b) die Durchführungsverordnung (EU) 2017/6 der Kommission vom 5. Januar 2017 über den europäischen Bereitstellungsplan für das Europäische Eisenbahnverkehrsleitsystem (ABl. L 3 vom 6.1.2017, S. 6) in der jeweils geltenden Fassung und
 
-5.1.4 Die mit der Entscheidung 2006/860/EG teilweise aufgehobene Entscheidung 2002/731/EG der Kommission vom 30. Mai 2002 über die technische Spezifikation für die Interoperabilität des Teilsystems „Zugsteuerung, Zugsicherung und Signalgebung“ des transeuropäischen Hochgeschwindigkeitsbahnsystems gemäß Artikel 6 Absatz 1 der Richtlinie 96/48/EG (ABl. L 245 vom 12.9.2002, S. 37; L 275 vom 11.10.2002, S. 3), die zuletzt durch den Beschluss 2012/462/EU geändert worden ist, ist nach Maßgabe der Nummer 5.2 weiterhin anzuwenden auf a)Instandhaltungsarbeiten an der Infrastruktur und an den führenden Fahrzeugen von Zügen des Hochgeschwindigkeitsbahnsystems im Zusammenhang mit Vorhaben, die nach der Entscheidung 2002/731/EG genehmigt worden sind, undb)Vorhaben, die eine neue, umzurüstende oder zu erneuernde Strecke betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Entscheidung 2006/860/EG in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren. Instandhaltungsarbeiten an der Infrastruktur und an den führenden Fahrzeugen von Zügen des Hochgeschwindigkeitsbahnsystems im Zusammenhang mit Vorhaben, die nach der Entscheidung 2002/731/EG genehmigt worden sind, und Vorhaben, die eine neue, umzurüstende oder zu erneuernde Strecke betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Entscheidung 2006/860/EG in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren.
+c) der Anhang III Nummer 7.3.2.3 des Beschlusses 2012/88/EU der Kommission vom 25. Januar 2012 über die Technische Spezifikation für die Interoperabilität der Teilsysteme „Zugsteuerung, Zugsicherung und Signalgebung“ des transeuropäischen Eisenbahnsystems (ABl. L 51 vom 23.2.2012, S. 1), der zuletzt durch die Verordnung (EU) 2016/919 geändert worden ist.
+
+5.1.2 Die mit dem Beschluss 2012/88/EU teilweise aufgehobene Entscheidung 2006/679/EG der Kommission vom 28. März 2006 über die Technische Spezifikation für die Interoperabilität (TSI) zum Teilsystem „Zugsteuerung/Zugsicherung und Signalgebung“ des konventionellen transeuropäischen Eisenbahnsystems (ABl. L 284 vom 16.10.2006, S. 1), die zuletzt durch den Beschluss 2012/463/EU (ABl. L 217 vom 14.8.2012, S. 11) geändert worden ist, ist nach Maßgabe der Nummer 5.2 weiterhin anzuwenden auf
+
+a) Instandhaltungsarbeiten an der Infrastruktur und an den führenden Fahrzeugen von Zügen des konventionellen transeuropäischen Eisenbahnsystems im Zusammenhang mit Vorhaben, die nach der Entscheidung 2006/679/EG genehmigt worden sind, und
+
+b) Vorhaben, die ein neues, umzurüstendes oder zu erneuerndes Teilsystem betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung des Beschlusses 2012/88/EU in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren.
+
+5.1.3 Die mit dem Beschluss 2012/88/EU teilweise aufgehobene Entscheidung 2006/860/EG der Kommission vom 7. November 2006 über die technische Spezifikation für die Interoperabilität des Teilsystems „Zugsteuerung, Zugsicherung und Signalgebung“ des transeuropäischen Hochgeschwindigkeitsbahnsystems und zur Änderung von Anhang A der Entscheidung 2006/679/EG vom 28. März 2006 über die technische Spezifikation für die Interoperabilität des Teilsystems „Zugsteuerung/Zugsicherung und Signalgebung“ des konventionellen transeuropäischen Eisenbahnsystems (ABl. L 342 vom 7.12.2006, S. 1), die zuletzt durch den Beschluss 2012/463/EU geändert worden ist, ist nach Maßgabe der Nummer 5.2 weiterhin anzuwenden auf
+
+a) Instandhaltungsarbeiten an der Infrastruktur und an den führenden Fahrzeugen von Zügen des Hochgeschwindigkeitsbahnsystems im Zusammenhang mit Vorhaben, die nach der Entscheidung 2006/860/EG genehmigt worden sind, und
+
+b) Vorhaben, die ein neues, umzurüstendes oder zu erneuerndes Teilsystem betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung des Beschlusses 2012/88/EU in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren.
+
+5.1.4 Die mit der Entscheidung 2006/860/EG teilweise aufgehobene Entscheidung 2002/731/EG der Kommission vom 30. Mai 2002 über die technische Spezifikation für die Interoperabilität des Teilsystems „Zugsteuerung, Zugsicherung und Signalgebung“ des transeuropäischen Hochgeschwindigkeitsbahnsystems gemäß Artikel 6 Absatz 1 der Richtlinie 96/48/EG (ABl. L 245 vom 12.9.2002, S. 37; L 275 vom 11.10.2002, S. 3), die zuletzt durch den Beschluss 2012/462/EU geändert worden ist, ist nach Maßgabe der Nummer 5.2 weiterhin anzuwenden auf
+
+a) Instandhaltungsarbeiten an der Infrastruktur und an den führenden Fahrzeugen von Zügen des Hochgeschwindigkeitsbahnsystems im Zusammenhang mit Vorhaben, die nach der Entscheidung 2002/731/EG genehmigt worden sind, und
+
+b) Vorhaben, die eine neue, umzurüstende oder zu erneuernde Strecke betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Entscheidung 2006/860/EG in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren.
 
 5.2 Maßgaben
 
-5.2.1 Das European Rail Traffic Management System (ERTMS) ist streckenseitig so einzurichten, dass für Züge, die ausschließlich unter ERTMS fahren, lückenlos durchgängige Streckenzüge gemäß Anhang I der Durchführungsverordnung (EU) 2017/6 entstehen, wobei die Ausrüstung an den Grenzübergangspunkten ins benachbarte Ausland beginnen sollte. Die Ausrüstung der Bahnhöfe entlang eines Korridors mit ERTMS umfasst die Zugfahrstraßen a)der durchgehenden Hauptgleise undb)der Überholungsgleise in betrieblich gebotenem Umfang zum Erhalt der Streckenkapazität und einer ausreichenden Flexibilität in der Betriebsführung; in der Regel sind pro Richtung ein Überholungsgleis mit Bahnsteig und ein Güterzugüberholungsgleis als angemessen anzusehen. der durchgehenden Hauptgleise und der Überholungsgleise in betrieblich gebotenem Umfang zum Erhalt der Streckenkapazität und einer ausreichenden Flexibilität in der Betriebsführung; in der Regel sind pro Richtung ein Überholungsgleis mit Bahnsteig und ein Güterzugüberholungsgleis als angemessen anzusehen.
+5.2.1 Das European Rail Traffic Management System (ERTMS) ist streckenseitig so einzurichten, dass für Züge, die ausschließlich unter ERTMS fahren, lückenlos durchgängige Streckenzüge gemäß Anhang I der Durchführungsverordnung (EU) 2017/6 entstehen, wobei die Ausrüstung an den Grenzübergangspunkten ins benachbarte Ausland beginnen sollte. Die Ausrüstung der Bahnhöfe entlang eines Korridors mit ERTMS umfasst die Zugfahrstraßen
+
+a) der durchgehenden Hauptgleise und
+
+b) der Überholungsgleise in betrieblich gebotenem Umfang zum Erhalt der Streckenkapazität und einer ausreichenden Flexibilität in der Betriebsführung; in der Regel sind pro Richtung ein Überholungsgleis mit Bahnsteig und ein Güterzugüberholungsgleis als angemessen anzusehen.
 
 5.2.2 Durch geeignete Maßnahmen ist sicherzustellen, dass ERTMS-Fahrzeuge über Informationen zu den spezifischen nationalen Kennwerten und den Zugsicherungssystemen desjenigen Netzes verfügen, in das sie einfahren.
 
 5.2.3 Die Eisenbahninfrastrukturunternehmen übermitteln dem Bundesministerium für Verkehr und digitale Infrastruktur eine Abschrift über die Vereinbarung nach Artikel 2 Absatz 3 der Durchführungsverordnung (EU) 2017/6 unverzüglich nach deren Abschluss.
 
-5.2.4 Die Eisenbahninfrastrukturunternehmen unterrichten unverzüglich das Bundesministerium für Verkehr und digitale Infrastruktur über Verzögerungen nach Artikel 3 Absatz 2 der Durchführungsverordnung (EU) 2017/6. Bei der Unterrichtung sind anzugeben: a)eine technische Beschreibung des Projekts,b)ein Termin für die Inbetriebnahme von ERTMS,c)Gründe für die Verzögerung undd)Angaben zu den vom Eisenbahninfrastrukturunternehmen ergriffenen Abhilfemaßnahmen. eine technische Beschreibung des Projekts, ein Termin für die Inbetriebnahme von ERTMS, Gründe für die Verzögerung und Angaben zu den vom Eisenbahninfrastrukturunternehmen ergriffenen Abhilfemaßnahmen.
+5.2.4 Die Eisenbahninfrastrukturunternehmen unterrichten unverzüglich das Bundesministerium für Verkehr und digitale Infrastruktur über Verzögerungen nach Artikel 3 Absatz 2 der Durchführungsverordnung (EU) 2017/6. Bei der Unterrichtung sind anzugeben:
+
+a) eine technische Beschreibung des Projekts,
+
+b) ein Termin für die Inbetriebnahme von ERTMS,
+
+c) Gründe für die Verzögerung und
+
+d) Angaben zu den vom Eisenbahninfrastrukturunternehmen ergriffenen Abhilfemaßnahmen.
 
 5.2.5 Die Eisenbahninfrastrukturunternehmen sind verpflichtet, dem Bundesministerium für Verkehr und digitale Infrastruktur einen schriftlichen Bericht über die in den nächsten fünf Jahren für eine ERTMS-Ausrüstung vorgesehenen Strecken spätestens bis zum 31. Dezember jeden Jahres vorzulegen.
 
-6. Teilsystem Verkehrsbetrieb und Verkehrssteuerung Der Beschluss 2012/757/EU ist nach Maßgabe der Übergangsregelungen des Artikels 6 der Durchführungsverordnung (EU) 2019/773 auf die Betriebsführung im Eisenbahnsystem anzuwenden.
+6. Teilsystem Verkehrsbetrieb und Verkehrssteuerung
+
+Der Beschluss 2012/757/EU ist nach Maßgabe der Übergangsregelungen des Artikels 6 der Durchführungsverordnung (EU) 2019/773 auf die Betriebsführung im Eisenbahnsystem anzuwenden.
 
 7. Übergreifende Bereiche des Eisenbahnsystems
 
-7.1 Sicherheit in Eisenbahntunneln Die mit der Verordnung (EU) Nr. 1303/2014 teilweise aufgehobene Entscheidung 2008/163/EG der Kommission vom 20. Dezember 2007 über die technische Spezifikation für die Interoperabilität bezüglich „Sicherheit in Eisenbahntunneln“ im konventionellen transeuropäischen Eisenbahnsystem und im transeuropäischen Hochgeschwindigkeitsbahnsystem (ABl. L 64 vom 7.3.2008, S. 1), die zuletzt durch den Beschluss 2012/464/EU geändert worden ist, ist weiterhin anzuwenden auf a)die Fortführung von Vorhaben, die nach der Entscheidung 2008/163/EG genehmigt worden sind, undb)Vorhaben, die ein neues, umzurüstendes oder zu erneuerndes Teilsystem betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Verordnung (EU) Nr. 1303/2014 in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren. die Fortführung von Vorhaben, die nach der Entscheidung 2008/163/EG genehmigt worden sind, und Vorhaben, die ein neues, umzurüstendes oder zu erneuerndes Teilsystem betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Verordnung (EU) Nr. 1303/2014 in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren.
+7.1 Sicherheit in Eisenbahntunneln
 
-7.2 Eingeschränkt mobile Personen Die mit der Verordnung (EU) Nr. 1300/2014 teilweise aufgehobene Entscheidung 2008/164/EG der Kommission vom 21. Dezember 2007 über die technische Spezifikation für die Interoperabilität bezüglich „eingeschränkt mobiler Personen“ im konventionellen transeuropäischen Eisenbahnsystem und im transeuropäischen Hochgeschwindigkeitsbahnsystem (ABl. L 64 vom 7.3.2008, S. 72), die durch den Beschluss 2012/464/EU geändert worden ist, ist weiterhin anzuwenden auf a)die Fortführung von Vorhaben, die nach der Entscheidung 2008/164/EG genehmigt worden sind,b)Vorhaben, die ein neues, umzurüstendes oder zu erneuerndes Teilsystem betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Verordnung (EU) Nr. 1300/2014 in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren, undc)Vorhaben für neue Fahrzeuge mit bestehendem Entwurf nach Abschnitt 7.1.2 des Anhangs der Verordnung (EU) Nr. 1300/2014. die Fortführung von Vorhaben, die nach der Entscheidung 2008/164/EG genehmigt worden sind, Vorhaben, die ein neues, umzurüstendes oder zu erneuerndes Teilsystem betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Verordnung (EU) Nr. 1300/2014 in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren, und Vorhaben für neue Fahrzeuge mit bestehendem Entwurf nach Abschnitt 7.1.2 des Anhangs der Verordnung (EU) Nr. 1300/2014.
+Die mit der Verordnung (EU) Nr. 1303/2014 teilweise aufgehobene Entscheidung 2008/163/EG der Kommission vom 20. Dezember 2007 über die technische Spezifikation für die Interoperabilität bezüglich „Sicherheit in Eisenbahntunneln“ im konventionellen transeuropäischen Eisenbahnsystem und im transeuropäischen Hochgeschwindigkeitsbahnsystem (ABl. L 64 vom 7.3.2008, S. 1), die zuletzt durch den Beschluss 2012/464/EU geändert worden ist, ist weiterhin anzuwenden auf
 
-### Anlage 2 — (zu § 6 Absatz 2)
+a) die Fortführung von Vorhaben, die nach der Entscheidung 2008/163/EG genehmigt worden sind, und
+
+b) Vorhaben, die ein neues, umzurüstendes oder zu erneuerndes Teilsystem betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Verordnung (EU) Nr. 1303/2014 in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren.
+
+7.2 Eingeschränkt mobile Personen
+
+Die mit der Verordnung (EU) Nr. 1300/2014 teilweise aufgehobene Entscheidung 2008/164/EG der Kommission vom 21. Dezember 2007 über die technische Spezifikation für die Interoperabilität bezüglich „eingeschränkt mobiler Personen“ im konventionellen transeuropäischen Eisenbahnsystem und im transeuropäischen Hochgeschwindigkeitsbahnsystem (ABl. L 64 vom 7.3.2008, S. 72), die durch den Beschluss 2012/464/EU geändert worden ist, ist weiterhin anzuwenden auf
+
+a) die Fortführung von Vorhaben, die nach der Entscheidung 2008/164/EG genehmigt worden sind,
+
+b) Vorhaben, die ein neues, umzurüstendes oder zu erneuerndes Teilsystem betreffen, soweit diese Vorhaben zum Zeitpunkt der Veröffentlichung der Verordnung (EU) Nr. 1300/2014 in einem fortgeschrittenen Entwicklungsstadium oder Gegenstand eines in der Durchführung befindlichen Vertrages waren, und
+
+c) Vorhaben für neue Fahrzeuge mit bestehendem Entwurf nach Abschnitt 7.1.2 des Anhangs der Verordnung (EU) Nr. 1300/2014.
+
+### Anlage 2 — (zu § 6 Absatz 2) Übrige Eisenbahninfrastruktur
+
+(Fundstelle: BGBl. I 2018, 1294 - 1296; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 1. Ingenieurbau-, Oberbau- und Hochbau-Anlagen
 
-1.1 Ingenieurbau Zum Ingenieurbau zählen bauliche Anlagen des Konstruktiven Ingenieurbaus, des allgemeinen Baus und des Erdbaus, insbesondere:
+1.1 Ingenieurbau
+
+Zum Ingenieurbau zählen bauliche Anlagen des Konstruktiven Ingenieurbaus, des allgemeinen Baus und des Erdbaus, insbesondere:
 
 1.1.1 Brücken, Tunnel, Galerien, Tröge, Querungen, Durchlässe, Hilfsbrücken einschließlich der zugehörigen Ausrüstungen (wie Lager, Fahrbahnübergänge, Geländer),
 
@@ -1056,9 +1310,15 @@ Stellen auf dem Gebiet der Bundesrepublik Deutschland
 
 1.1.9 Masten und Ausleger einschließlich deren Gründungen zur Aufnahme von Anlagen der Beleuchtungs-, Energie-, Signal- und Telekommunikationstechnik sowie elektrischer Anlagen.
 
-1.2 Oberbau Die bautechnischen Anlagen des Oberbaus werden als Oberbauanlagen bezeichnet. Oberbauanlagen bestehen aus Gleisen, Weichen, Kreuzungen, Schienenauszügen und Hemmschuhauswurfvorrichtungen. Auf ihnen wird in zusammenhängender Form auf der freien Strecke und in den Bahnhöfen der Eisenbahnbetrieb abgewickelt. Der Oberbau besteht aus Schienen, Schienenbefestigungen, Schwellen und Gleisschotter als Schotteroberbau sowie auch aus bauartbedingten (bauartspezifischen) Konstruktionen der Festen Fahrbahn. Zum Oberbau gehören ebenfalls die ab Oberkante Planum aufzubringenden Schutzschichten, wie Frostschutzschichten. Die Bahnübergänge gehören zum Fachgebiet Oberbau.
+1.2 Oberbau
 
-1.3 Hochbau Zum Hochbau zählen bauliche Anlagen, die nach ihrer Zweckbestimmung eine eigenständige Funktion besitzen, selbständig benutzbar sind, von Menschen betreten werden können, dem Schutz von Menschen, Tieren oder Sachen dienen und über einen Dachabschluss verfügen. Hochbauten brauchen nicht durch bauliche Maßnahmen vollkommen umschlossen zu sein. Zu den Hochbauten gehören insbesondere:
+Die bautechnischen Anlagen des Oberbaus werden als Oberbauanlagen bezeichnet. Oberbauanlagen bestehen aus Gleisen, Weichen, Kreuzungen, Schienenauszügen und Hemmschuhauswurfvorrichtungen. Auf ihnen wird in zusammenhängender Form auf der freien Strecke und in den Bahnhöfen der Eisenbahnbetrieb abgewickelt. Der Oberbau besteht aus Schienen, Schienenbefestigungen, Schwellen und Gleisschotter als Schotteroberbau sowie auch aus bauartbedingten (bauartspezifischen) Konstruktionen der Festen Fahrbahn. Zum Oberbau gehören ebenfalls die ab Oberkante Planum aufzubringenden Schutzschichten, wie Frostschutzschichten. Die Bahnübergänge gehören zum Fachgebiet Oberbau.
+
+1.3 Hochbau
+
+Zum Hochbau zählen bauliche Anlagen, die nach ihrer Zweckbestimmung eine eigenständige Funktion besitzen, selbständig benutzbar sind, von Menschen betreten werden können, dem Schutz von Menschen, Tieren oder Sachen dienen und über einen Dachabschluss verfügen. Hochbauten brauchen nicht durch bauliche Maßnahmen vollkommen umschlossen zu sein.
+
+Zu den Hochbauten gehören insbesondere:
 
 1.3.1 Empfangsgebäude,
 
@@ -1074,7 +1334,15 @@ Stellen auf dem Gebiet der Bundesrepublik Deutschland
 
 1.3.7 Schutzraumbauten der zivilen Verteidigung.
 
-2. Signal-, Telekommunikations- und elektrotechnische Anlagen Zu den nachstehend aufgeführten Anlagen zählen auch die Übertragungswege einschließlich der übertragungstechnischen Einrichtungen zwischen mehreren Anlagen sowie innerhalb einer Anlage, wenn die Funktion dieser Übertragungswege für die Erfüllung der Sicherheitsaufgabe erforderlich ist. Zu den nachstehend aufgeführten Anlagen zählen auch Einrichtungen und Maßnahmen zur Gewährleistung der Erdung und der elektromagnetischen Verträglichkeit sowie zur Einhaltung der Grenzwerte gemäß der Verordnung über elektromagnetische Felder. Zu den jeweiligen Anlagen zählen zentrale und dezentrale Einrichtungen, Bedien- und Abfragestationen, Endeinrichtungen, Endgeräte, Innen- und Außenanlagen, Stromversorgungsanlagen, stationäre Anlagen sowie sonstige mobile oder tragbare Anlagen. Die Übertragungswege in öffentlichen Telekommunikationsnetzen nach § 3 des Telekommunikationsgesetzes oder in diesen vom Eisenbahn-Bundesamt gleichgestellten Netzen zählen zu den Anlagen ohne Sicherheitsverantwortung.
+2. Signal-, Telekommunikations- und elektrotechnische Anlagen
+
+Zu den nachstehend aufgeführten Anlagen zählen auch die Übertragungswege einschließlich der übertragungstechnischen Einrichtungen zwischen mehreren Anlagen sowie innerhalb einer Anlage, wenn die Funktion dieser Übertragungswege für die Erfüllung der Sicherheitsaufgabe erforderlich ist.
+
+Zu den nachstehend aufgeführten Anlagen zählen auch Einrichtungen und Maßnahmen zur Gewährleistung der Erdung und der elektromagnetischen Verträglichkeit sowie zur Einhaltung der Grenzwerte gemäß der Verordnung über elektromagnetische Felder.
+
+Zu den jeweiligen Anlagen zählen zentrale und dezentrale Einrichtungen, Bedien- und Abfragestationen, Endeinrichtungen, Endgeräte, Innen- und Außenanlagen, Stromversorgungsanlagen, stationäre Anlagen sowie sonstige mobile oder tragbare Anlagen.
+
+Die Übertragungswege in öffentlichen Telekommunikationsnetzen nach § 3 des Telekommunikationsgesetzes oder in diesen vom Eisenbahn-Bundesamt gleichgestellten Netzen zählen zu den Anlagen ohne Sicherheitsverantwortung.
 
 2.1 Signalanlagen
 
@@ -1140,9 +1408,13 @@ Stellen auf dem Gebiet der Bundesrepublik Deutschland
 
 ### Anlage 3 — (weggefallen)
 
-### Anlage 4 — (zu § 9 Absatz 3 und 4 sowie § 21 Absatz 2)
+### Anlage 4 — (zu § 9 Absatz 3 und 4 sowie § 21 Absatz 2) Maßnahmen, die für die Bestandteile des Eisenbahnsystems als genehmigungspflichtige Aufrüstung oder Erneuerung einzustufen sind
 
-1. Allgemeines Als genehmigungspflichtige Aufrüstung oder Erneuerung gelten alle Maßnahmen an Bestandteilen des Eisenbahnsystems, die
+(Fundstelle: BGBl. I 2018, 1298 - 1301; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+1. Allgemeines
+
+Als genehmigungspflichtige Aufrüstung oder Erneuerung gelten alle Maßnahmen an Bestandteilen des Eisenbahnsystems, die
 
 1.1 jeweils in Kapitel 7 der Technischen Spezifikationen für die Interoperabilität als genehmigungspflichtige Aufrüstung oder Erneuerung näher bezeichnet sind,
 
@@ -1150,7 +1422,9 @@ Stellen auf dem Gebiet der Bundesrepublik Deutschland
 
 1.3 eines der nachfolgenden Kriterien erfüllen.
 
-2. Teilsystem Infrastruktur sowie die entsprechende übrige Eisenbahninfrastruktur Als genehmigungspflichtige Aufrüstung oder Erneuerung gelten:
+2. Teilsystem Infrastruktur sowie die entsprechende übrige Eisenbahninfrastruktur
+
+Als genehmigungspflichtige Aufrüstung oder Erneuerung gelten:
 
 2.1 Bauliche Änderungen, die die Anforderungen für einen anderen Verkehrscode gemäß Anlage E der Verordnung (EU) Nr. 1299/2014 erfüllen,
 
@@ -1202,7 +1476,9 @@ Stellen auf dem Gebiet der Bundesrepublik Deutschland
 
 2.13 der Neubau eines Bahnhofsgebäudes.
 
-3. Teilsystem Energie und die entsprechende übrige Eisenbahninfrastruktur Als genehmigungspflichtige Aufrüstung oder Erneuerung gelten:
+3. Teilsystem Energie und die entsprechende übrige Eisenbahninfrastruktur
+
+Als genehmigungspflichtige Aufrüstung oder Erneuerung gelten:
 
 3.1 die Erstellung oder die vollständige Erneuerung von Umrichterwerken (15 kV), Unterwerken oder Schaltposten,
 
@@ -1264,7 +1540,9 @@ Stellen auf dem Gebiet der Bundesrepublik Deutschland
 
 4.1.9 die Erstellung oder die vollständige Erneuerung von Zentralsystemen zur Gefahrenmeldung, wie dem Meldeanlagesystem 90,*
 
-4.1.10 die Erstellung oder die vollständige Erneuerung des elektroakustischen Anlagen-Ausstattungsniveaus 1 oder der elektroakustischen Anlagen-Evakuierung.* Von Nummer 4.1 ausgenommen sind Maßnahmen aufgrund von Bauteiltausch oder Softwareanpassungen ohne Auswirkung auf bestehende Funktions- und Sicherheitsanforderungen des Bestandteils des Eisenbahnsystems.
+4.1.10 die Erstellung oder die vollständige Erneuerung des elektroakustischen Anlagen-Ausstattungsniveaus 1 oder der elektroakustischen Anlagen-Evakuierung.*
+
+Von Nummer 4.1 ausgenommen sind Maßnahmen aufgrund von Bauteiltausch oder Softwareanpassungen ohne Auswirkung auf bestehende Funktions- und Sicherheitsanforderungen des Bestandteils des Eisenbahnsystems.
 
 4.2 Als genehmigungspflichtige Aufrüstung oder Erneuerung am Teilsystem fahrzeugseitige Zugsteuerung, Zugsicherung und Signalgebung der Klasse B und des Zugbeeinflussungssystems ZBS (Berliner S-Bahn) gelten:
 
@@ -1298,9 +1576,19 @@ Stellen auf dem Gebiet der Bundesrepublik Deutschland
 
 _______________
 
-### Anlage 5 — (zu § 9 Absatz 4)
+Diese Maßnahmen lösen keine EG-Prüfung aus. Empfangsgebäude und Hallen der Personenbahnhöfe fallen ab einer Nutzerzahl von 1 000 Personen pro Stunde unter die Genehmigungspflicht. Werden in diesen Gebäuden auch die zugehörigen Personenverkehrsanlagen erstellt oder vollständig erneuert oder umgerüstet, gelten für diese Verkehrsanlagen die Sätze 1 und 2 nicht.
 
-1. Allgemeines Zu den Instandhaltungsarbeiten zählt neben den in den einzelnen Teilsystemen genannten Maßnahmen der 1:1-Austausch von Bauprodukten und Bauarten in den Teilsystemen Infrastruktur, Energie und in der übrigen Eisenbahninfrastruktur. Satz 1 gilt auch für das Teilsystem streckenseitige Zugsteuerung, Zugsicherung und Signalgebung sowie Telekommunikationsanlagen der entsprechenden übrigen Eisenbahninfrastruktur, wenn:
+Diese Maßnahmen lösen keine Genehmigungspflicht aus, soweit sie nur Räume in Bahnhofsgebäuden oder Personenverkehrsanlagen betreffen, die ausschließlich dem Einzelhandel oder dem Reisebedarf dienen.
+
+Bezugsbasis für die Änderungen sind der Fahrzeugzustand oder die zugrunde liegenden Parameter der letzten eisenbahnrechtlichen Genehmigung, wie Abnahme oder Inbetriebnahmegenehmigung.
+
+### Anlage 5 — (zu § 9 Absatz 4) Maßnahmen, die für die Teilsysteme Infrastruktur, Energie, streckenseitige Zugsteuerung, Zugsicherung und Signalgebung sowie für die übrige Eisenbahninfrastruktur als Austausch im Zuge von Instandhaltungsarbeiten einzustufen sind
+
+(Fundstelle: BGBl. I 2018, 1302 - 1305; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+1. Allgemeines
+
+Zu den Instandhaltungsarbeiten zählt neben den in den einzelnen Teilsystemen genannten Maßnahmen der 1:1-Austausch von Bauprodukten und Bauarten in den Teilsystemen Infrastruktur, Energie und in der übrigen Eisenbahninfrastruktur. Satz 1 gilt auch für das Teilsystem streckenseitige Zugsteuerung, Zugsicherung und Signalgebung sowie Telekommunikationsanlagen der entsprechenden übrigen Eisenbahninfrastruktur, wenn:
 
 1.1 die anerkannten Regeln der Technik eingehalten werden,
 
@@ -1342,7 +1630,9 @@ _______________
 
 2.1.1.7 Instandsetzung von Planumsschutzschicht oder Frostschutzschicht.
 
-2.1.2 Bauzustände Einbauen von Regelhilfsbrücken auf bestehenden Widerlagern oder Einbau von Kleinhilfsbrücken.
+2.1.2 Bauzustände
+
+Einbauen von Regelhilfsbrücken auf bestehenden Widerlagern oder Einbau von Kleinhilfsbrücken.
 
 2.1.3 Weitere Maßnahmen
 
@@ -1510,7 +1800,9 @@ _______________
 
 3.3.4.4 die Änderungen nicht im Zusammenhang mit Maßnahmen der Reduzierung von Bahnanlagen stehen.
 
-3.4 Bahnstromfernleitungen Alle Maßnahmen, die keine Planentscheidung nach den §§ 18 ff. des Allgemeinen Eisenbahngesetzes erfordern.
+3.4 Bahnstromfernleitungen
+
+Alle Maßnahmen, die keine Planentscheidung nach den §§ 18 ff. des Allgemeinen Eisenbahngesetzes erfordern.
 
 4. Teilsystem streckenseitige Zugsteuerung, Zugsicherung und Signalgebung sowie die entsprechende übrige Eisenbahninfrastruktur
 
@@ -1580,7 +1872,9 @@ _______________
 
 4.2.14 Baumaßnahmen an Telekommunikationsanlagen zur Reisendeninformation nach der Verordnung (EU) Nr. 1300/2014 ohne Sicherheitsaufgaben in Bahnhofsbereichen.
 
-### Anlage 6 — (zu § 18 Absatz 1 und § 21)
+### Anlage 6 — (zu § 18 Absatz 1 und § 21) Unterlagen zum Antrag auf Inbetriebnahmegenehmigung
+
+(Fundstelle: BGBl. I 2018, 1306 - 1307; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 1. Allgemeiner Teil
 
@@ -1606,7 +1900,9 @@ _______________
 
 1.3.2 Bestätigung der korrekten Aufgabenwahrnehmung durch die Vertreter des Eisenbahninfrastrukturunternehmens (sekundäre Bauüberwachung).**
 
-1.4 Inbetriebnahmeverantwortlicher oder anderer geeigneter Mitarbeiter* Benennung des Inbetriebnahmeverantwortlichen oder eines anderen geeigneten Mitarbeiters unter Angabe des Datums der Ernennung durch das jeweilige Eisenbahnunternehmen sowie der Fachbereiche und der Zuordnung der Inbetriebnahmeverantwortlichen oder anderen geeigneten Mitarbeiter zu den konkreten Anlagen.
+1.4 Inbetriebnahmeverantwortlicher oder anderer geeigneter Mitarbeiter*
+
+Benennung des Inbetriebnahmeverantwortlichen oder eines anderen geeigneten Mitarbeiters unter Angabe des Datums der Ernennung durch das jeweilige Eisenbahnunternehmen sowie der Fachbereiche und der Zuordnung der Inbetriebnahmeverantwortlichen oder anderen geeigneten Mitarbeiter zu den konkreten Anlagen.
 
 2. Unterlagen zu den strukturellen Teilsystemen**
 
@@ -1618,7 +1914,9 @@ _______________
 
 2.4 Erklärungen und Unterlagen zur Anwendung der Durchführungsverordnung (EU) Nr. 402/2013.
 
-3. Anlagenbezogener Teil Anlagenbezogen sind folgende Angaben zu machen:
+3. Anlagenbezogener Teil
+
+Anlagenbezogen sind folgende Angaben zu machen:
 
 3.1 Anzuwendendes Regelwerk*
 
@@ -1628,7 +1926,9 @@ _______________
 
 3.2.2 Benennung der Zustimmung im Einzelfall, Zulassung von Bauprodukten und Bauarten sowie Genehmigung zum Inverkehrbringen und Verwenden von sicherungstechnischen oder elektrotechnischen Systemen und deren Bestandteilen.
 
-3.3 Benennung der Prüfer* Für genehmigungspflichtige Maßnahmen hat die Beauftragung eines Prüfsachverständigen einvernehmlich mit dem Eisenbahn-Bundesamt zu erfolgen.
+3.3 Benennung der Prüfer*
+
+Für genehmigungspflichtige Maßnahmen hat die Beauftragung eines Prüfsachverständigen einvernehmlich mit dem Eisenbahn-Bundesamt zu erfolgen.
 
 3.3.1 Benennung der Prüfsachverständigen für bautechnische Nachweise und für Nachweise des baulichen Brandschutzes und
 
@@ -1640,9 +1940,13 @@ _______________
 
 3.4.2 Vorlage der Planprüfberichte für Signal-, Telekommunikations- und elektrotechnische Anlagen.
 
-3.5 Abnahmebescheinigungen** Tabellarische Übersicht über die durchgeführten und ausstehenden Abnahmen mit Datum, Gegenstand, Abnahmeverantwortlichem und Ergebnis für Ingenieurbau-, Oberbau- und Hochbau- oder Signal-, Telekommunikations- und elektrotechnische Anlagen.
+3.5 Abnahmebescheinigungen**
 
-3.6 Erklärung der Eisenbahnen seitens eines Inbetriebnahmeverantwortlichen oder anderen geeigneten Mitarbeiters, dass
+Tabellarische Übersicht über die durchgeführten und ausstehenden Abnahmen mit Datum, Gegenstand, Abnahmeverantwortlichem und Ergebnis für Ingenieurbau-, Oberbau- und Hochbau- oder Signal-, Telekommunikations- und elektrotechnische Anlagen.
+
+3.6 Erklärung der Eisenbahnen
+
+seitens eines Inbetriebnahmeverantwortlichen oder anderen geeigneten Mitarbeiters, dass
 
 3.6.1 die Ingenieurbau-, Oberbau-, Hochbau-, Signal-, Telekommunikations- oder elektrotechnischen Anlagen entsprechend der planungsrechtlichen Zulassungsentscheidung, dem gültigen Regelwerk und den anerkannten Regeln der Technik erstellt worden sind,**
 
@@ -1658,7 +1962,9 @@ _______________
 
 3.7 Genehmigung des Eisenbahn-Bundesamtes gemäß § 27 für die verwendeten sicherungstechnischen oder elektrotechnischen Systeme oder deren Bestandteile oder eine Prüferklärung oder Erklärung der Typfreigabe durch das Eisenbahninfrastrukturunternehmen
 
-4. Anhänge Als Anhänge zu den Inbetriebnahmeunterlagen sind stets vorzulegen:
+4. Anhänge
+
+Als Anhänge zu den Inbetriebnahmeunterlagen sind stets vorzulegen:
 
 4.1 Bei Abweichung vom Regelwerk nach Nummer 3.2 Zusammenstellung der Nachweise gleicher Sicherheit, Gutachten, Erläuterungsberichte oder ähnliches
 
@@ -1670,7 +1976,15 @@ _______________
 
 ______________
 
-### Anlage 7 — (zu § 27 Absatz 1 und 4)
+Ist mit der Anzeige auf genehmigungspflichtige Inbetriebnahme vorzulegen.
+
+Ist spätestens mit der EG-Prüferklärung des Eisenbahninfrastrukturunternehmens vorzulegen.
+
+Ist spätestens zwei Werktage nach Inbetriebnahme durch das Eisenbahninfrastrukturunternehmen vorzulegen.
+
+### Anlage 7 — (zu § 27 Absatz 1 und 4) Gegenstand einer Genehmigung zum Inverkehrbringen und Verwenden von sicherungstechnischen oder elektrotechnischen Systemen und deren Bestandteilen
+
+(Fundstelle: BGBl. I 2018, 1308)
 
 1. Gegenstand einer Genehmigung nach § 27 können sicherungstechnische oder elektrotechnische Systeme oder Bestandteile dieser Systeme sein, wenn
 

@@ -1,5 +1,4 @@
-# Verordnung über das Stimmrecht der Mitglieder des
-Erdölbevorratungsverbandes
+# Verordnung über das Stimmrecht der Mitglieder des Erdölbevorratungsverbandes
 
 **Abkürzung:** ErdölBevVbdStiRV
 **Ausfertigungsdatum:** 1978-08-01
@@ -24,3 +23,5 @@ Ein Mitglied, das in dem der Mitgliederversammlung vorangegangenen Kalenderjahr 
 Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Wirtschaft

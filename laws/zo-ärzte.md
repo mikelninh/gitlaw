@@ -30,6 +30,8 @@ b) Ärzte, die die Voraussetzungen des § 3 und Psychotherapeuten, die die Vorau
 
 3. die bei Vertragsärzten angestellten Ärzte und Psychotherapeuten
 
+entsprechend.
+
 ### § 2
 
 (1) Das Arztregister muß die Angaben über die Person und die berufliche Tätigkeit des Arztes enthalten, die für die Zulassung von Bedeutung sind.
@@ -61,6 +63,8 @@ c) höchstens sechs Monate in anderen zugelassenen Einrichtungen oder Diensten d
 a) im Krankenhaus in den Gebieten Innere Medizin, Chirurgie, Frauenheilkunde und Geburtshilfe, Kinderheilkunde oder Nervenheilkunde oder
 
 b) in der Praxis eines niedergelassenen Arztes abgeleistet worden ist,
+
+wird diese auf die Weiterbildung nach Absatz 2 Buchstabe b bis zur Höchstdauer von insgesamt 18 Monaten angerechnet.
 
 ### § 4
 
@@ -128,8 +132,7 @@ d) die Voraussetzungen nach § 3 Abs. 2 Buchstabe b auf Grund falscher Angaben d
 
 (3) Die Kassenärztliche Bundesvereinigung teilt Tatsachen, die für das Arztregister von Bedeutung sind, der zuständigen Kassenärztlichen Vereinigung unverzüglich mit.
 
-## Abschnitt II: Bildung und Abgrenzung der
-Zulassungsbezirke
+## Abschnitt II: Bildung und Abgrenzung der Zulassungsbezirke
 
 ### § 11
 
@@ -158,6 +161,8 @@ Zulassungsbezirke
 - Umfang und Art der Nachfrage nach vertragsärztlichen Leistungen, ihre Deckung sowie ihre räumliche Zuordnung im Rahmen der vertragsärztlichen Versorgung,
 
 - für die vertragsärztliche Versorgung bedeutsame Verkehrsverbindungen.
+
+Ist es aufgrund regionaler Besonderheiten für eine bedarfsgerechte Versorgung erforderlich, von den Richtlinien des Gemeinsamen Bundesausschusses abzuweichen, sind die Abweichungen zu kennzeichnen und die Besonderheiten darzustellen. Sieht das Landesrecht die Einrichtung eines gemeinsamen Landesgremiums nach § 90a des Fünften Buches Sozialgesetzbuch vor und sollen dessen Empfehlungen berücksichtigt werden, sind die sich daraus ergebenden Besonderheiten ebenfalls darzustellen.
 
 (4) Der Bedarfsplan bildet auch die Grundlage für die Beratung von Ärzten, die zur Teilnahme an der vertragsärztlichen Versorgung bereit sind. Die Kassenärztlichen Vereinigungen sollen darauf hinwirken, daß die Ärzte bei der Wahl ihres Vertragsarztsitzes auf die sich aus den Bedarfsplänen ergebenden Versorgungsbedürfnisse Rücksicht nehmen.
 
@@ -283,6 +288,8 @@ c) gegebenenfalls eine Erklärung nach § 19a Abs. 2 Satz 1, mit der der aus der
 
 2. der Aufforderung der Kassenärztlichen Vereinigung nach Satz 2 nicht innerhalb einer von der Kassenärztlichen Vereinigung zu setzenden Frist nachkommt.
 
+Die Kassenärztliche Vereinigung hat den Vertragsarzt über die Höhe der Kürzung zu unterrichten. Bei wiederholtem oder fortgesetztem Verstoß eines Vertragsarztes gegen die in Absatz 1 Satz 2 oder Satz 4 genannte Pflicht hat der Zulassungsausschuss die Zulassung abhängig vom Umfang der Unterschreitung von Amts wegen zu einem Viertel, hälftig oder vollständig zu entziehen.
+
 ### § 20
 
 (1) Ein Beschäftigungsverhältnis oder eine andere nicht ehrenamtliche Tätigkeit steht der Eignung für die Ausübung der vertragsärztlichen Tätigkeit entgegen, wenn der Arzt unter Berücksichtigung der Dauer und zeitlichen Lage der anderweitigen Tätigkeit den Versicherten nicht in dem seinem Versorgungsauftrag entsprechenden Umfang persönlich zur Verfügung steht und insbesondere nicht in der Lage ist, Sprechstunden zu den in der vertragsärztlichen Versorgung üblichen Zeiten anzubieten. Ein Arzt steht auch dann für die Versorgung der Versicherten in erforderlichem Maße zur Verfügung, wenn er neben seiner vertragsärztlichen Tätigkeit im Rahmen eines Vertrages nach den §§ 73b oder 140a des Fünften Buches Sozialgesetzbuch oder im Rahmen der ambulanten spezialfachärztlichen Versorgung nach § 116b des Fünften Buches Sozialgesetzbuch tätig wird. Gleiches gilt für die Tätigkeit im Rahmen eines Vertrages, der nach den §§ 73c und 140b des Fünften Buches Sozialgesetzbuch in der am 22. Juli 2015 geltenden Fassung geschlossen wurde.
@@ -309,6 +316,8 @@ Ungeeignet für die Ausübung der vertragsärztlichen Tätigkeit ist ein Arzt, d
 
 2. die ordnungsgemäße Versorgung der Versicherten am Ort des Vertragsarztsitzes nicht beeinträchtigt wird; geringfügige Beeinträchtigungen für die Versorgung am Ort des Vertragsarztsitzes sind unbeachtlich, wenn sie durch die Verbesserung der Versorgung an dem weiteren Ort aufgewogen werden.
 
+Es ist nicht erforderlich, dass die an weiteren Orten angebotenen Leistungen in ähnlicher Weise auch am Vertragsarztsitz angeboten werden, oder dass das Fachgebiet eines in der Zweigpraxis tätigen Arztes auch am Vertragsarztsitz vertreten ist. Ausnahmen zu den in Satz 2 genannten Grundsätzen können im Bundesmantelvertrag geregelt werden. Eine Verbesserung der Versorgung nach Satz 1 Nummer 1 kann auch darin bestehen, dass eine bestehende Praxis am ursprünglichen Vertragsarztsitz als Zweigpraxis weitergeführt wird. Regelungen zur Verteilung der Tätigkeit zwischen dem Vertragsarztsitz und weiteren Orten sowie zu Mindest- und Höchstzeiten gelten bei medizinischen Versorgungszentren nicht für den einzelnen in dem medizinischen Versorgungszentrum tätigen Arzt. Sofern die weiteren Orte im Bezirk der Kassenärztlichen Vereinigung liegen, in der der Vertragsarzt Mitglied ist, hat er bei Vorliegen der Voraussetzungen nach Satz 1 Anspruch auf vorherige Genehmigung durch seine Kassenärztliche Vereinigung. Sofern die weiteren Orte außerhalb des Bezirks seiner Kassenärztlichen Vereinigung liegen, hat der Vertragsarzt bei Vorliegen der Voraussetzungen nach Satz 1 Anspruch auf Ermächtigung durch den Zulassungsausschuss, in dessen Bezirk er die Tätigkeit aufnehmen will; der Zulassungsausschuss, in dessen Bezirk er seinen Vertragsarztsitz hat, sowie die beteiligten Kassenärztlichen Vereinigungen sind vor der Beschlussfassung anzuhören. Der nach Satz 7 ermächtigte Vertragsarzt kann die für die Tätigkeit an seinem Vertragsarztsitz angestellten Ärzte auch im Rahmen seiner Tätigkeit an dem weiteren Ort beschäftigen. Er kann außerdem Ärzte für die Tätigkeit an dem weiteren Ort nach Maßgabe der Vorschriften anstellen, die für ihn als Vertragsarzt gelten würden, wenn er an dem weiteren Ort zugelassen wäre. Zuständig für die Genehmigung der Anstellung nach Satz 9 ist der für die Erteilung der Ermächtigung nach Satz 7 zuständige Zulassungsausschuss. Keiner Genehmigung bedarf die Tätigkeit eines Vertragsarztes an einem der anderen Vertragsarztsitze eines Mitglieds der überörtlichen Berufsausübungsgemeinschaft nach § 33 Abs. 2, der er angehört.
+
 (4) Die Genehmigung und die Ermächtigung zur Aufnahme weiterer vertragsärztlicher Tätigkeiten nach Absatz 3 können mit Nebenbestimmungen erteilt werden, wenn dies zur Sicherung der Erfüllung der Versorgungspflicht des Vertragsarztes am Vertragsarztsitz und an den weiteren Orten unter Berücksichtigung der Mitwirkung angestellter Ärzte erforderlich ist. Das Nähere hierzu ist einheitlich in den Bundesmantelverträgen zu regeln.
 
 (5) Erbringt der Vertragsarzt spezielle Untersuchungs- und Behandlungsleistungen an weiteren Orten in räumlicher Nähe zum Vertragsarztsitz (ausgelagerte Praxisräume), hat er Ort und Zeitpunkt der Aufnahme der Tätigkeit seiner Kassenärztlichen Vereinigung unverzüglich anzuzeigen.
@@ -323,8 +332,7 @@ Ungeeignet für die Ausübung der vertragsärztlichen Tätigkeit ist ein Arzt, d
 
 (weggefallen)
 
-## Abschnitt VII: Ruhen, Entziehung und Ende der
-Zulassung
+## Abschnitt VII: Ruhen, Entziehung und Ende der Zulassung
 
 ### § 26
 
@@ -333,6 +341,8 @@ Zulassung
 1. die Voraussetzungen des § 95 Absatz 5 des Fünften Buches Sozialgesetzbuch erfüllt sind und Gründe der Sicherstellung der vertragsärztlichen Versorgung nicht entgegenstehen oder
 
 2. die Voraussetzungen des § 95e Absatz 4 des Fünften Buches Sozialgesetzbuch erfüllt sind.
+
+In den Fällen des Satzes 1 Nummer 1 kann auch das Ruhen der Hälfte oder eines Viertels der Zulassung angeordnet werden. In dem Beschluss nach Satz 1 Nummer 2 ist der Zeitpunkt des Ablaufs der Frist nach § 95e Absatz 4 Satz 7 des Fünften Buches Sozialgesetzbuch festzusetzen.
 
 (2) Tatsachen, die das Ruhen der Zulassung bedingen können, haben der Vertragsarzt, die Kassenärztliche Vereinigung, die Krankenkassen und die Landesverbände der Krankenkassen dem Zulassungsausschuß mitzuteilen.
 
@@ -362,6 +372,8 @@ Der Zulassungsausschuß hat von Amts wegen über die vollständige Entziehung de
 
 2. einen begrenzten Personenkreis zu versorgen, beispielsweise Rehabilitanden in Einrichtungen der beruflichen Rehabilitation oder Beschäftigte eines abgelegenen oder vorübergehenden Betriebes.
 
+Ärzte mit einer für die Behandlung erforderlichen abgeschlossenen Weiterbildung sowie psychosoziale Einrichtungen mit einer fachlich-medizinischen ständigen ärztlichen Leitung sind vom Zulassungsausschuss auf Antrag zur ambulanten psychotherapeutischen und psychiatrischen Versorgung von Empfängern laufender Leistungen nach § 2 des Asylbewerberleistungsgesetzes, die Folter, Vergewaltigung oder sonstige schwere Formen psychischer, physischer oder sexueller Gewalt erlitten haben, zu ermächtigen. Ärzte mit einer für die Behandlung erforderlichen abgeschlossenen Weiterbildung sind vom Zulassungsausschuss auf Antrag zur ambulanten psychotherapeutischen und psychiatrischen Versorgung von Personen, die intellektuell beeinträchtigt sind, unter einer bestehenden Suchterkrankung leiden oder aufgrund eines erheblich eingeschränkten Funktionsniveaus sozial benachteiligt sind, zu ermächtigen. Voraussetzung für die Ermächtigung nach Satz 3 ist der Nachweis einer entsprechenden Kooperationsvereinbarung des jeweiligen Arztes mit einem nach § 119 des Fünften Buches Sozialgesetzbuch ermächtigten sozialpädiatrischen Zentrum, einem nach § 119c des Fünften Buches Sozialgesetzbuch ermächtigten medizinischen Behandlungszentrum, einer Einrichtung der Suchthilfe, der Krisenhilfe oder der sozialpsychiatrischen Dienste oder einer vergleichbaren Einrichtung.
+
 (2) Die Kassenärztliche Bundesvereinigung und der Spitzenverband Bund der Krankenkassen können im Bundesmantelvertrag Regelungen treffen, die über die Voraussetzungen des Absatzes 1 hinaus Ermächtigungen zur Erbringung bestimmter ärztlicher Leistungen im Rahmen der vertragsärztlichen Versorgung vorsehen.
 
 (3) Die Kassenärztlichen Vereinigungen können unter den Voraussetzungen des Absatzes 1 auch Ärzte, die eine Approbation nach deutschen Rechtsvorschriften nicht besitzen, zur Teilnahme an der vertragsärztlichen Versorgung ermächtigen, soweit ihnen von der zuständigen deutschen Behörde eine Erlaubnis zur vorübergehenden Ausübung des ärztlichen Berufs erteilt worden ist.
@@ -390,12 +402,13 @@ Der Zulassungsausschuß hat von Amts wegen über die vollständige Entziehung de
 
 3. nach § 119b Absatz 1 Satz 3 und 4 des Fünftens Buches Sozialgesetzbuch in einer stationären Pflegeeinrichtung
 
+tätig sind, zur Teilnahme an der vertragsärztlichen Versorgung der Versicherten ermächtigen, soweit sie über eine entsprechende abgeschlossene Weiterbildung verfügen und der Träger der Einrichtung, in der der Arzt tätig ist, zustimmt. Die Ermächtigung ist zu erteilen, soweit und solange eine ausreichende ärztliche Versorgung der Versicherten ohne die besonderen Untersuchungs- und Behandlungsmethoden oder Kenntnisse von hierfür geeigneten Ärzten nach Satz 1 nicht sichergestellt wird.
+
 (2) Der Antrag eines Arztes nach Absatz 1 Satz 1 auf Ermächtigung ist schriftlich an den Zulassungsausschuß zu richten, in dessen Bereich die Einrichtung liegt, in der der Arzt tätig ist. Ihm sind die in § 31 Abs. 6 genannten Bescheinigungen und Erklärungen, die Urkunde, aus der sich die Berechtigung zum Führen einer Gebietsbezeichnung ergibt, sowie eine schriftliche Zustimmungserklärung des Trägers der Einrichtung, in der der Arzt tätig ist, beizufügen. § 18 Abs. 3 gilt entsprechend.
 
 (3) § 31 Abs. 7 bis 10 gilt entsprechend.
 
-## Abschnitt IX: Vertreter, Assistenten, angestellte Ärzte und
-Berufsausübungsgemeinschaft
+## Abschnitt IX: Vertreter, Assistenten, angestellte Ärzte und Berufsausübungsgemeinschaft
 
 ### § 32
 
@@ -408,6 +421,8 @@ Berufsausübungsgemeinschaft
 2. während Zeiten der Erziehung von Kindern bis zu einer Dauer von 36 Monaten, wobei dieser Zeitraum nicht zusammenhängend genommen werden muss, und
 
 3. während der Pflege eines pflegebedürftigen nahen Angehörigen in häuslicher Umgebung bis zu einer Dauer von sechs Monaten.
+
+Die Beschäftigung von Ärzten als Weiterbildungsassistenten nach Satz 2 Nummer 1 erste Alternative ist bei Antrag auf Teilnahme zur vertragsärztlichen Versorgung auch nach Abschluss der Weiterbildung zulässig für die Zeit bis zur Entscheidung über den Antrag. Die Kassenärztliche Vereinigung kann die in Satz 2 Nummer 2 und 3 genannten Zeiträume verlängern. Für die Beschäftigung eines Vertreters oder Assistenten ist die vorherige Genehmigung der Kassenärztlichen Vereinigung erforderlich. Die Dauer der Beschäftigung ist zu befristen. Die Genehmigung ist zu widerrufen, wenn die Beschäftigung eines Vertreters oder Assistenten nicht mehr begründet ist; sie kann widerrufen werden, wenn in der Person des Vertreters oder Assistenten Gründe liegen, welche beim Vertragsarzt zur Entziehung der Zulassung führen können.
 
 (3) Die Beschäftigung eines Assistenten darf nicht der Vergrößerung der Kassenpraxis oder der Aufrechterhaltung eines übergroßen Praxisumfangs dienen. In den Fällen der Weiterbildung nach § 95c Absatz 1 Satz 1 Nummer 2 des Fünften Buches Sozialgesetzbuch ist eine Vergrößerung der Kassenpraxis auf das 1,5fache, bei hälftigen Versorgungsaufträgen auf das 1,0fache der Vollauslastung einer Vertragspsychotherapeutenpraxis zulässig. In den Fällen der Beschäftigung eines Assistenten im Rahmen der Weiterbildung nach § 75a des Fünften Buches Sozialgesetzbuch hat die Kassenärztliche Vereinigung im Verteilungsmaßstab nach § 87b des Fünften Buches Sozialgesetzbuch festzulegen, in welchem Umfang abweichend von Satz 1 und § 87b Absatz 2 Satz 1 des Fünften Buches Sozialgesetzbuch eine Vergrößerung der Kassenpraxis zulässig ist; bei der Festlegung ist insbesondere der von der Praxis zu zahlende Anhebungsbetrag nach § 75a Absatz 1 Satz 4 des Fünften Buches Sozialgesetzbuch zu berücksichtigen.
 
@@ -477,11 +492,15 @@ Der ermächtigte Arzt hat die in dem Ermächtigungsbeschluß bestimmte vertrags�
 
 (1) Der Zulassungsausschuß beschließt in Sitzungen. Sitzungen sind im Regelfall als Präsenzsitzungen bei persönlicher Anwesenheit aller Sitzungsteilnehmer im Sitzungszimmer durchzuführen; unter den Voraussetzungen der Absätze 3 und 4 können sie mittels Videotechnik durchgeführt werden. Zu den Sitzungen lädt der Vorsitzende unter Angabe der Tagesordnung ein.
 
+(2) In den Fällen des § 140f Abs. 3 des Fünften Buches Sozialgesetzbuch sind die Patientenvertreterinnen und -vertreter und in den Fällen des § 96 Absatz 2a des Fünften Buches Sozialgesetzbuch ist die für die Sozialversicherung zuständige oberste Landesbehörde zur Wahrnehmung ihres Mitberatungsrechts unter Einhaltung einer Frist von zwei Wochen unter Angabe der Tagesordnung zu laden. Soll die Wahrnehmung des Mitberatungsrechts im Rahmen einer Sitzung mittels Videotechnik nach Absatz 4 erfolgen, sind sie in der Ladung oder im Fall einer späteren Entscheidung für diese Sitzungsform unverzüglich über den Ablauf und die technischen Voraussetzungen zu informieren.
+
 (3) Abweichend von Absatz 1 kann eine Sitzung aus Gründen des Gesundheitsschutzes oder aus anderen gewichtigen Gründen auch ohne die persönliche Anwesenheit aller Sitzungsteilnehmer im Sitzungszimmer mittels Videotechnik durchgeführt werden. Hierüber entscheidet der Zulassungsausschuss nach pflichtgemäßem Ermessen. Dabei entscheidet er auch, ob die Sitzung durchgeführt werden soll
 
 1. als kombinierte Präsenz- und Videositzung, an der sowohl Personen im Sitzungszimmer als auch mittels Videotechnik zugeschaltete Personen teilnehmen, oder
 
 2. als Videokonferenz, an der nur mittels Videotechnik zugeschaltete Personen teilnehmen.
+
+Die Entscheidung kann nur einstimmig getroffen werden. Der Zulassungsausschuss kann die Entscheidung ohne Präsenzsitzung in einer Video- oder Telefonkonferenz treffen. Die Gründe nach Satz 1 und die Bestätigung der Einstimmigkeit der Beschlussfassung durch den Vorsitzenden sind schriftlich zu dokumentieren und der Niederschrift nach § 42 beizufügen. Die Entscheidung nach den Sätzen 2 und 3 ist nicht isoliert anfechtbar. Wird eine Sitzung mittels Videotechnik durchgeführt, so ist sie über die gesamte Sitzungsdauer zeitgleich in Bild und Ton an alle Orte, an denen sich die Mitglieder oder Beteiligten aufhalten, zu übertragen. Es ist sicherzustellen, dass Dritte vom Inhalt der Sitzung keine Kenntnis nehmen können. Eine Aufzeichnung der Übertragung ist unzulässig.
 
 (4) Hat der Zulassungsausschuss gemäß Absatz 3 Satz 2 entschieden, eine Sitzung, bei der die Patientenvertreterinnen und -vertreter oder die für die Sozialversicherung zuständige oberste Landesbehörde ein Mitberatungsrecht haben, mittels Videotechnik durchzuführen, so können diese ihr Mitberatungsrecht wahrnehmen, indem sie mittels Videotechnik an der Sitzung teilnehmen.
 
@@ -533,8 +552,7 @@ Die Sitzung ist nicht öffentlich. Sie beginnt nach dem Aufruf der Sache mit der
 
 Die Akten des Zulassungsausschusses sind fünf Jahre, Niederschriften und Urschriften von Beschlüssen zwanzig Jahre aufzubewahren.
 
-## 2.: Berufungsausschuß für Ärzte
-(Widerspruchsverfahren)
+## 2.: Berufungsausschuß für Ärzte (Widerspruchsverfahren)
 
 ### § 44
 
@@ -551,6 +569,25 @@ Der Widerspruch ist schriftlich oder zur Niederschrift der Geschäftsstelle des 
 ## Abschnitt XII: Gebühren
 
 ### § 46
+
+(1) Für das Verfahren werden nachstehende Gebühren erhoben:
+
+| a) | bei Antrag auf Eintragung des Arztes in das Arztregister ..................... | 100 Euro |
+| --- | --- | --- |
+| b) | bei Antrag des Arztes oder des medizinischen Versorgungszentrums auf Zulassung | 100 Euro |
+| c) | bei sonstigen Anträgen, mit denen der Arzt, das medizinische Versorgungszentrum oder die sonstige ärztlich geleitete Einrichtung die Beschlußfassung des Zulassungsausschusses anstrebt .......... | 120 Euro |
+| d) | bei Einlegung eines Widerspruchs, durch den der Arzt, das medizinische Versorgungszentrum oder die sonstige ärztlich geleitete Einrichtung die Änderung eines Verwaltungsaktes anstrebt ........................... | 200 Euro. |
+
+Die Gebühren sind mit der Stellung des Antrags oder Einlegung des Widerspruchs fällig. Wird einem Widerspruch ganz oder teilweise stattgegeben, so wird die nach Buchstabe d entrichtete Gebühr zurückgezahlt.
+
+(2) Außer der Gebühr nach Absatz 1 werden als Verwaltungsgebühren erhoben:
+
+| a) | nach unanfechtbar gewordener Zulassung .. | 400 Euro |
+| --- | --- | --- |
+| b) | nach erfolgter Eintragung einer auf § 31 Abs. 1 bis 3 oder § 31a Abs. 1 beruhenden Ermächtigung in das Verzeichnis nach § 31 Abs. 10 ....... | 400 Euro |
+| c) | nach erfolgter Genehmigung der Anstellung eines Arztes bei einem Vertragsarzt, in einem medizinischen Versorgungszentrum nach § 95 Abs. 2 des Fünften Buches Sozialgesetzbuch oder einer Einrichtung nach § 311 Abs. 2 des Fünften Buches Sozialgesetzbuch ......... | 400 Euro |
+| d) | nach erfolgter Eintragung einer auf § 32b Abs. 2 beruhenden Genehmigung in das Verzeichnis nach § 32b Abs. 4 ......... | 400 Euro |
+| e) | nach Beschluss des Ruhens einer Zulassung nach § 26 Absatz 1 Satz 1 Nummer 2 ......... | 400 Euro. |
 
 (3) Es sind zu zahlen
 
@@ -590,4 +627,12 @@ c) die Gebühr nach Absatz 1 Buchstabe d an die Geschäftsstelle des Berufungsau
 
 ### Schlußformel
 
+Der Bundesminister für Arbeit
+
 ### Anlage — (zu § 2 Abs. 2)
+
+(Fundstelle: BGBl. I 1988, 2574)
+
+Muster für das Arztregister
+
+Das Arztregister hat folgende Angaben zu enthalten: 1. Laufende Nummer ............................................ 2. Name und Titel ............................................. 3. Vorname .................................................... 4. Wohnort .................................................... 5. Geburtsdatum und -ort ...................................... 6. a) Wohnungsanschrift ....................................... b) Praxisanschrift ......................................... 7. Staatsangehörigkeit ........................................ 8. Fremdsprachenkenntnisse .................................... 9. Datum des Staatsexamens .................................... 10. Datum der Approbation ...................................... 11. Datum der Promotion ........................................ 12. Datum der Facharztanerkennung und Fachgebiet 13. Niedergelassen als prakt. Arzt ............................ ab ................ Arzt für ............................... ab ................ 14. Ausübung sonstiger ärztlicher Tätigkeit .................... 15. Eingetragen am ............................................. 16. Zugelassen am .............................................. 17. Zulassung beendet am ....................................... 18. Zulassung ruht seit ........................................ 19. Zulassung entzogen am ...................................... 20. Approbation entzogen am .................................... 21. Approbation ruht seit ...................................... 22. Verhängung eines Berufsverbots am .......................... 23. Im Arztregister gestrichen am .............................. 24. Bemerkungen ................................................

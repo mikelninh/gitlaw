@@ -3,6 +3,7 @@
 **Abkürzung:** FahrlG2018DV
 **Ausfertigungsdatum:** 2018-01-02
 **Stand:** Zuletzt geändert durch Art. 3 V v. 18.3.2022 I 498
+**Hinweis:** Ersetzt V 9231-7-9 v. 19.6.2012 I 1346 (FahrlGDV 2012)
 
 ---
 
@@ -52,6 +53,8 @@ b) die wesentlichen Unterschiede zwischen der bisherigen Ausbildung oder Prüfun
 
 3. einen Fahrlehrer, der die Fahrlehrerlaubnisklassen A, BE und CE oder DE besitzt und mindestens drei Jahre lang eine Fahrschule verantwortlich geführt hat.
 
+Abweichend davon dürfen auch andere Lehrkräfte eingesetzt werden, wenn diese in der Lage sind, die im Musterplan nach Anlage 1a genannten Inhalte zu vermitteln.
+
 (2) Der Lehrgang muss mindestens die Sachgebiete des Musterplans nach Anlage 1a umfassen. Die tägliche Dauer darf acht Unterrichtseinheiten zu je 45 Minuten nicht überschreiten.
 
 ### § 3 — Unterrichtsräume
@@ -98,7 +101,17 @@ Für den nach § 32 Absatz 1 des Fahrlehrergesetzes vorgeschriebenen Aushang ist
 
 3. die Fahrlehrerlaubnis aller Klassen (ausgenommen Klasse DE) besitzen und
 
-4. a)drei Jahre lang Inhaber der Fahrschulerlaubnis oder für die verantwortliche Leitung einer Fahrschule bestellte Person gewesen sein,b)drei Jahre lang hauptberufliche Lehrkraft einer Fahrlehrerausbildungsstätte gewesen sein,c)ein Studium, das ausreichende Kenntnisse des Maschinenbaus vermittelt, an einer Hochschule abgeschlossen haben,d)die Befähigung zum Richteramt besitzen odere)ein Hochschulstudium mit bildungswissenschaftlichem Schwerpunkt und Diplom- oder gleichwertigem Studienabschluss abgeschlossen haben. drei Jahre lang Inhaber der Fahrschulerlaubnis oder für die verantwortliche Leitung einer Fahrschule bestellte Person gewesen sein, drei Jahre lang hauptberufliche Lehrkraft einer Fahrlehrerausbildungsstätte gewesen sein, ein Studium, das ausreichende Kenntnisse des Maschinenbaus vermittelt, an einer Hochschule abgeschlossen haben, die Befähigung zum Richteramt besitzen oder ein Hochschulstudium mit bildungswissenschaftlichem Schwerpunkt und Diplom- oder gleichwertigem Studienabschluss abgeschlossen haben.
+4. a) drei Jahre lang Inhaber der Fahrschulerlaubnis oder für die verantwortliche Leitung einer Fahrschule bestellte Person gewesen sein,
+
+b) drei Jahre lang hauptberufliche Lehrkraft einer Fahrlehrerausbildungsstätte gewesen sein,
+
+c) ein Studium, das ausreichende Kenntnisse des Maschinenbaus vermittelt, an einer Hochschule abgeschlossen haben,
+
+d) die Befähigung zum Richteramt besitzen oder
+
+e) ein Hochschulstudium mit bildungswissenschaftlichem Schwerpunkt und Diplom- oder gleichwertigem Studienabschluss abgeschlossen haben.
+
+Außerdem dürfen keine Tatsachen vorliegen, die ihn für die Tätigkeit als unzuverlässig erscheinen lassen.
 
 (2) Besitzt die für die verantwortliche Leitung bestellte Person aus gesundheitlichen Gründen keine Fahrerlaubnis der Klasse CE, genügt es, dass sie mindestens einmal die entsprechende Fahrerlaubnis erworben hatte. Absatz 1 Satz 1 Nummer 2 bleibt unberührt.
 
@@ -113,6 +126,8 @@ Für den nach § 32 Absatz 1 des Fahrlehrergesetzes vorgeschriebenen Aushang ist
 3. ein Fahrlehrer, der die Fahrlehrerlaubnisklassen A, BE, CE und, sofern Bewerber in der Fahrlehrerlaubnisklasse DE ausgebildet werden sollen, auch die Fahrlehrerlaubnis der Klasse DE besitzt und drei Jahre lang hauptberuflich Fahrschüler theoretisch und praktisch ausgebildet hat, und
 
 4. eine Lehrkraft mit abgeschlossenem Hochschulstudium mit bildungswissenschaftlichem Schwerpunkt und Diplom oder gleichwertigem Studienabschluss.
+
+Eine Lehrkraft kann mehrere der Anforderungen nach den Nummern 1 bis 4 erfüllen. Jede Lehrkraft muss eine Fahrerlaubnis besitzen.
 
 (2) Abweichend von Absatz 1 Satz 1 Nummer 3 kann die nach Landesrecht zuständige Behörde nach § 50 Absatz 2 Nummer 4 des Fahrlehrergesetzes einer Lehrkraft, die aus gesundheitlichen Gründen die der jeweiligen Fahrlehrerlaubnisklasse zugrunde liegende Fahrerlaubnisklasse nicht mehr besitzt, gestatten, weiterhin an der Fahrlehrerausbildungsstätte theoretischen Unterricht zu erteilen, wenn sie körperlich und geistig im Sinne des § 2 Absatz 1 Satz 1 Nummer 2 des Fahrlehrergesetzes geeignet ist.
 
@@ -139,6 +154,8 @@ In der Fahrlehrerausbildungsstätte müssen folgende Lehrmittel ständig vorhand
 6. Erläuterungswerke zu den Gesetzen und Verordnungen des Straßenverkehrsrechts und
 
 7. fortlaufende Sammlung des Verkehrsblattes (Amtsblatt des Bundesministeriums für Verkehr und digitale Infrastruktur der Bundesrepublik Deutschland) und verkehrsrechtliche Entscheidungen sowie kraftfahrzeugtechnische und pädagogische Fachliteratur.
+
+Die Lehrmittel müssen dem geltenden Recht und dem Stand der Technik entsprechen.
 
 ### § 12 — Lehrfahrzeuge in der Fahrlehrerausbildungsstätte
 
@@ -168,15 +185,33 @@ Die für die Fahrlehrerausbildung zu verwendenden Fahrzeuge müssen den Anforder
 
 2. die Voraussetzungen des § 9 Absatz 1 Satz 1 Nummer 4 erfüllt, eine Fahrerlaubnis nach § 9 Absatz 1 Satz 3 besitzt sowie über Kenntnisse und Erfahrungen in gruppenorientierten Lernprozessen und der Erwachsenenbildung verfügt,
 
+und an jeweils viertägigen von der nach Landesrecht zuständigen Behörde anerkannten Einführungsseminaren für Lehrgangsleitungen in den Lehrgangsabschnitten nach § 13 Absatz 3 teilgenommen hat.
+
 ## Vierter Abschnitt: Überwachung
 
 ### § 15 — Überwachungspersonal
 
 (1) Als Überwachungsperson darf eingesetzt werden, wer
 
-1. als Inhaber einer Fahrlehrerlaubnis a)über eine mindestens vierjährige Berufserfahrung als Fahrlehrer verfügt,b)die letzten beiden Überprüfungen nach § 51 des Fahrlehrergesetzes ohne oder mit nur geringfügigen Beanstandungen absolviert hat, undc)keine verantwortliche Position in einem Verband der Fahrlehrer wahrnimmt, über eine mindestens vierjährige Berufserfahrung als Fahrlehrer verfügt, die letzten beiden Überprüfungen nach § 51 des Fahrlehrergesetzes ohne oder mit nur geringfügigen Beanstandungen absolviert hat, und keine verantwortliche Position in einem Verband der Fahrlehrer wahrnimmt, oder
+1. als Inhaber einer Fahrlehrerlaubnis
 
-2. als andere geeignete Person a)zum Zeitpunkt der Aufnahme dieser Tätigkeit ein eintragungsfreies Führungszeugnis nach § 30a Absatz 1 des Bundeszentralregistergesetzes und einen eintragungsfreien Auszug aus dem Fahreignungsregister vorlegt, die nicht älter als drei Monate sind,b)die erforderlichen grundlegenden fachlichen und pädagogisch-didaktischen Kenntnisse nachweist, undc)eine gültige Fahrerlaubnis der Klasse B besitzt, zum Zeitpunkt der Aufnahme dieser Tätigkeit ein eintragungsfreies Führungszeugnis nach § 30a Absatz 1 des Bundeszentralregistergesetzes und einen eintragungsfreien Auszug aus dem Fahreignungsregister vorlegt, die nicht älter als drei Monate sind, die erforderlichen grundlegenden fachlichen und pädagogisch-didaktischen Kenntnisse nachweist, und eine gültige Fahrerlaubnis der Klasse B besitzt, oder
+a) über eine mindestens vierjährige Berufserfahrung als Fahrlehrer verfügt,
+
+b) die letzten beiden Überprüfungen nach § 51 des Fahrlehrergesetzes ohne oder mit nur geringfügigen Beanstandungen absolviert hat, und
+
+c) keine verantwortliche Position in einem Verband der Fahrlehrer wahrnimmt,
+
+oder
+
+2. als andere geeignete Person
+
+a) zum Zeitpunkt der Aufnahme dieser Tätigkeit ein eintragungsfreies Führungszeugnis nach § 30a Absatz 1 des Bundeszentralregistergesetzes und einen eintragungsfreien Auszug aus dem Fahreignungsregister vorlegt, die nicht älter als drei Monate sind,
+
+b) die erforderlichen grundlegenden fachlichen und pädagogisch-didaktischen Kenntnisse nachweist, und
+
+c) eine gültige Fahrerlaubnis der Klasse B besitzt,
+
+oder
 
 3. qualifizierter und geeigneter Bediensteter der nach Landesrecht zuständigen Behörde ist oder durch die Dienststelle nach § 44 Absatz 2 des Fahrlehrergesetzes bestimmt wird und eine gültige Fahrerlaubnis der Klasse B besitzt.
 
@@ -193,6 +228,8 @@ Die für die Fahrlehrerausbildung zu verwendenden Fahrzeuge müssen den Anforder
 1. eine Praxisberatung über eine verkehrspädagogisch-didaktisch angemessene Gestaltung der Fahrschulausbildung,
 
 2. eine inhaltsspezifische Sonderfortbildung.
+
+Beide Maßnahmen können auch zusammen angeordnet werden.
 
 (2) Die nach Landesrecht zuständige Behörde kann zur Sicherstellung der qualitätssichernden Anordnungen nach Absatz 1 Nachkontrollen durchführen.
 
@@ -224,6 +261,8 @@ Die für die Fahrlehrerausbildung zu verwendenden Fahrzeuge müssen den Anforder
 
 4. Methoden zur Kursleitung und Moderationstechnik.
 
+Die Bereiche zu den Nummern 3 und 4 sind jeweils programmspezifisch bezogen auf die Seminare nach § 2a und 4a des Straßenverkehrsgesetzes zu gestalten.
+
 (3) Der Fortbildungslehrgang nach § 53 Absatz 3 des Fahrlehrergesetzes für Ausbildungsfahrlehrer hat folgende Bereiche zu erfassen:
 
 1. Weiterentwicklung des Fahrlehrerrechts,
@@ -246,7 +285,13 @@ Die für die Fahrlehrerausbildung zu verwendenden Fahrzeuge müssen den Anforder
 
 Im örtlichen Fahrlehrerregister sind für die Zwecke des § 58 des Fahrlehrergesetzes bei Erlaubnissen, Anwärterbefugnissen und Anerkennungen folgende Angaben einzutragen:
 
-1. a)zur Person des Inhabers der Erlaubnis, Anwärterbefugnis oder Anerkennung sowie zur Person der für die verantwortliche Leitung des Ausbildungsbetriebes einer Fahrschule oder einer Fahrlehrerausbildungsstätte bestellten Person: Familienname, Geburtsname, sonstige frühere Namen, Vornamen, Doktorgrad, Geschlecht, Geburtsdatum und Geburtsort, Anschrift und Staatsangehörigkeit,b)bei einer juristischen Person, rechtsfähigen Personengesellschaft oder Behörde: Name oder Bezeichnung und Anschrift sowie zusätzlich bei juristischen Personen und rechtsfähigen Personengesellschaften die nach Gesetz, Vertrag oder Satzung zur Vertretung berechtigten Personen mit den Angaben nach Buchstabe a,c)bei einer Vereinigung: Name oder Bezeichnung und Anschrift sowie die nach Gesetz, Vertrag oder Satzung zur Vertretung berechtigten Personen mit den Angaben nach Buchstabe a undd)bei einer Gemeinschaftsfahrschule, bei Beschäftigungs- und Ausbildungsverhältnissen, bei der Tätigkeit als Ausbildungsfahrlehrer und beim Betrieb als Ausbildungsfahrschule: Name oder Bezeichnung und Anschrift sowie Inhaber und für die verantwortliche Leitung des Ausbildungsbetriebes der betreffenden Fahrschule bestellten Person mit den Angaben nach Buchstabe a sowie die beschäftigten Fahrlehreranwärter und Fahrlehrer und die Ausbildungsfahrlehrer mit den Angaben nach Buchstabe a, zur Person des Inhabers der Erlaubnis, Anwärterbefugnis oder Anerkennung sowie zur Person der für die verantwortliche Leitung des Ausbildungsbetriebes einer Fahrschule oder einer Fahrlehrerausbildungsstätte bestellten Person: Familienname, Geburtsname, sonstige frühere Namen, Vornamen, Doktorgrad, Geschlecht, Geburtsdatum und Geburtsort, Anschrift und Staatsangehörigkeit, bei einer juristischen Person, rechtsfähigen Personengesellschaft oder Behörde: Name oder Bezeichnung und Anschrift sowie zusätzlich bei juristischen Personen und rechtsfähigen Personengesellschaften die nach Gesetz, Vertrag oder Satzung zur Vertretung berechtigten Personen mit den Angaben nach Buchstabe a, bei einer Vereinigung: Name oder Bezeichnung und Anschrift sowie die nach Gesetz, Vertrag oder Satzung zur Vertretung berechtigten Personen mit den Angaben nach Buchstabe a und bei einer Gemeinschaftsfahrschule, bei Beschäftigungs- und Ausbildungsverhältnissen, bei der Tätigkeit als Ausbildungsfahrlehrer und beim Betrieb als Ausbildungsfahrschule: Name oder Bezeichnung und Anschrift sowie Inhaber und für die verantwortliche Leitung des Ausbildungsbetriebes der betreffenden Fahrschule bestellten Person mit den Angaben nach Buchstabe a sowie die beschäftigten Fahrlehreranwärter und Fahrlehrer und die Ausbildungsfahrlehrer mit den Angaben nach Buchstabe a,
+1. a) zur Person des Inhabers der Erlaubnis, Anwärterbefugnis oder Anerkennung sowie zur Person der für die verantwortliche Leitung des Ausbildungsbetriebes einer Fahrschule oder einer Fahrlehrerausbildungsstätte bestellten Person: Familienname, Geburtsname, sonstige frühere Namen, Vornamen, Doktorgrad, Geschlecht, Geburtsdatum und Geburtsort, Anschrift und Staatsangehörigkeit,
+
+b) bei einer juristischen Person, rechtsfähigen Personengesellschaft oder Behörde: Name oder Bezeichnung und Anschrift sowie zusätzlich bei juristischen Personen und rechtsfähigen Personengesellschaften die nach Gesetz, Vertrag oder Satzung zur Vertretung berechtigten Personen mit den Angaben nach Buchstabe a,
+
+c) bei einer Vereinigung: Name oder Bezeichnung und Anschrift sowie die nach Gesetz, Vertrag oder Satzung zur Vertretung berechtigten Personen mit den Angaben nach Buchstabe a und
+
+d) bei einer Gemeinschaftsfahrschule, bei Beschäftigungs- und Ausbildungsverhältnissen, bei der Tätigkeit als Ausbildungsfahrlehrer und beim Betrieb als Ausbildungsfahrschule: Name oder Bezeichnung und Anschrift sowie Inhaber und für die verantwortliche Leitung des Ausbildungsbetriebes der betreffenden Fahrschule bestellten Person mit den Angaben nach Buchstabe a sowie die beschäftigten Fahrlehreranwärter und Fahrlehrer und die Ausbildungsfahrlehrer mit den Angaben nach Buchstabe a,
 
 2. die entscheidende Stelle, Tag der Entscheidung und Geschäftsnummer oder Aktenzeichen und
 
@@ -292,9 +337,11 @@ Im örtlichen Fahrlehrerregister sind für die Zwecke des § 58 des Fahrlehrerge
 
 2. entgegen § 12 für die Fahrlehrerausbildung Fahrzeuge verwendet oder verwenden lässt, die nicht den Vorschriften des § 5 entsprechen.
 
-### Anlage 1.1 — (zu § 2 Absatz 1)
+### Anlage 1.1 — (zu § 2 Absatz 1) Anwärterschein Fahrlehrer
 
-Zusammenhängend auf Neobondpapier in einer Stärke von 150 g/m
+(Fundstelle: BGBl. I 2018, 9)
+
+Zusammenhängend auf Neobondpapier in einer Stärke von 150 g/m² ohne optische Aufheller, Farbe weiß, Breite 222 mm, Höhe 105 mm. In das Trägermaterial sind die folgenden fälschungserschwerenden Sicherheitsmerkmale eingearbeitet:
 
 1. als Wasserzeichen das gesetzlich für die Bundesdruckerei geschützte Motiv „Stilisierter Bundesadler“,
 
@@ -306,9 +353,11 @@ Vorderseite
 
 Rückseite
 
-### Anlage 1.2 — (zu § 2 Absatz 1)
+### Anlage 1.2 — (zu § 2 Absatz 1) Fahrlehrerschein
 
-Zusammenhängend auf Neobondpapier in einer Stärke von 150 g/m
+(Fundstelle: BGBl. I 2018, 10)
+
+Zusammenhängend auf Neobondpapier in einer Stärke von 150 g/m² ohne optische Aufheller, Farbe gelb, Breite 222 mm, Höhe 105 mm. In das Trägermaterial sind die folgenden fälschungserschwerenden Sicherheitsmerkmale eingearbeitet:
 
 1. als Wasserzeichen das gesetzlich für die Bundesdruckerei geschützte Motiv „Stilisierter Bundesadler“,
 
@@ -322,9 +371,168 @@ Rückseite
 
 ### Anlage 1a — (zu § 2a)
 
-### Anlage 2 — (zu § 3)
+(Fundstelle: BGBl. I 2019, 1417 - 1420)
+
+Musterplan für den Fahrschulbetriebswirtschaftslehrgang
+
+| Abschnitt | UE | Sachgebiet | Lehrkraft |
+| --- | --- | --- | --- |
+| 1. | 1 | Einführung | Jurist, Betriebswirt, Fahrlehrer |
+| 2. | 12 | Die Fahrschule |  |
+| 2.1 |  | Eröffnung einer Fahrschule | Jurist, Betriebswirt, Fahrlehrer |
+| – | Neugründung, Übernahme einer Fahrschule |  |  |
+| – | Kauf |  |  |
+| – | Pacht |  |  |
+| 2.2 |  | Kriterien der Standortwahl | Jurist, Betriebswirt, Fahrlehrer |
+| – | Lage |  |  |
+| – | Konkurrenz |  |  |
+| – | demographische Perspektiven |  |  |
+| 2.3 |  | Rechtsformen einer Fahrschule | Jurist |
+| – | natürliche Personen (Einzelunternehmen) |  |  |
+| – | juristische Personen (GmbH, e. V., AG) |  |  |
+|  | verantwortlicher Leiter des Ausbildungsbetriebes |  |  |
+| – | BGB-Gesellschaft, Gemeinschaftsfahrschulen |  |  |
+| – | rechtsfähige Personengesellschaften |  |  |
+| – | Kooperationen |  |  |
+| 2.4 |  | Die Fahrschulerlaubnis und die Behörden | Jurist, Fahrlehrer |
+| – | Fahrschulerlaubnisbehörde, Antragsverfahren, Eröffnung, Verlegung, Erweiterung, Widerruf, Rücknahme, Ruhen, Erlöschen, Zweigstellen |  |  |
+| – | Vertrag über Gründung einer Gemeinschaftsfahrschule |  |  |
+| – | Kooperationsvertrag |  |  |
+| – | Überwachung nach § 54 FahrlG |  |  |
+| – | Ausstattung |  |  |
+| – | Gewerbebetrieb – für Arbeitsschutz nach Landesrecht zuständige Behörden |  |  |
+| – | Pflichtversicherung |  |  |
+| – | Berufsgenossenschaft |  |  |
+| – | Meldepflichten |  |  |
+| 2.5 |  | Vertragsrecht | Jurist |
+| – | Dienstvertrag |  |  |
+| – | Werkvertrag |  |  |
+| – | Kaufvertrag |  |  |
+| – | Miet-, Pacht-, Leasing- oder Nutzungsvertrag |  |  |
+| – | Allgemeine Geschäftsbedingungen (AGB) |  |  |
+| 2.6 |  | Schließung der Fahrschule | Jurist, Fahrlehrer |
+| Natürliche Personen: |  |  |  |
+| – | Verzicht, Stilllegung, Verkauf, Verpachtung |  |  |
+| – | Tod des Inhabers |  |  |
+| Juristische Personen, rechtsfähige Personengesellschaften: |  |  |  |
+| – | Gesamtvollstreckung/Konkurs, Liquidation |  |  |
+| – | Ausscheiden der für die verantwortliche Leitung des Ausbildungsbetriebes bestellten Person, Fristen |  |  |
+| 3. | 4 | Investitionen, Finanzierung |  |
+| 3.1 |  | Investitionsbedarf | Betriebswirt, Fahrlehrer |
+| – | Unterrichtsraum |  |  |
+| – | Lehrmittel |  |  |
+| – | Ausbildungsfahrzeuge |  |  |
+| 3.2 |  | Finanzbedarf | Betriebswirt |
+| – | Eigenkapitalfinanzierung |  |  |
+| – | Kreditfinanzierung |  |  |
+| – | Leasing |  |  |
+| – | Miete |  |  |
+| 4. | 20 | Management, Marketing und Werbung |  |
+| 4.1 |  | Erweiterter Raumbedarf | Jurist, Betriebswirt, Fahrlehrer |
+| – | Fahrschulbüro |  |  |
+| – | Geschäftsräume |  |  |
+| – | Annahmestellen |  |  |
+| 4.2 |  | Büromanagement | Jurist, Betriebswirt, Fahrlehrer |
+| – | Bürozeiten |  |  |
+| – | Bürobesetzung |  |  |
+| 4.3 |  | Kooperation | Jurist, Betriebswirt, Fahrlehrer |
+| – | Kooperationsmöglichkeiten |  |  |
+| – | Gemeinschaftsfahrschule |  |  |
+| 4.4 |  | Aufzeichnungen nach dem Fahrlehrerrecht | Jurist, Fahrlehrer |
+| – | Aufzeichnung der Arbeitszeit in geeigneter Form |  |  |
+| – | Ausbildungsnachweis |  |  |
+| – | Preisaushang |  |  |
+| – | Datenverarbeitung in der Fahrschule |  |  |
+| – | Aufbewahrung und Verjährung nach Fahrlehrerrecht |  |  |
+| 4.5 |  | Kundenbetreuung | Betriebswirt, Fahrlehrer |
+| – | Kundengewinnung |  |  |
+| – | Kundenberatung |  |  |
+| – | Kundenbindung |  |  |
+| 4.6 |  | Absatzorientierung | Jurist, Betriebswirt, Fahrlehrer |
+| – | Angebot und Nachfrage |  |  |
+| – | Marktforschung |  |  |
+| 4.7 |  | Wettbewerbsrecht | Jurist, Betriebswirt, Fahrlehrer |
+| – | unlauterer Wettbewerb/Irreführung |  |  |
+| – | Sittenwidrigkeit |  |  |
+| 4.8 |  | Werbung | Jurist, Betriebswirt, Fahrlehrer |
+| – | Planung |  |  |
+| – | Budget |  |  |
+| – | Werbemittel- und -medien |  |  |
+| 5. | 20 | Kalkulation und Rechnungswesen |  |
+| 5.1 |  | Kalkulation | Betriebswirt |
+| – | Kostenermittlung |  |  |
+| – | Kalkulation der Fahrschulpreise |  |  |
+| – | Marktpreise |  |  |
+| 5.2 |  | Buchführung | Betriebswirt |
+| – | Einnahmen-, Überschussrechnung |  |  |
+| – | kaufmännische Buchführung |  |  |
+| 5.3 |  | Steuerliche Aufzeichnungs- und Aufbewahrungspflichten | Betriebswirt |
+| – | Einkommensteuer |  |  |
+| – | Umsatzsteuer |  |  |
+| 5.4 |  | Bilanzen, Beratungen | Betriebswirt |
+| – | Jahresabschluss |  |  |
+| – | Steuerberatung |  |  |
+| – | Betriebsberatung |  |  |
+| 5.5 |  | Liquiditätskontrolle | Betriebswirt |
+| – | Status |  |  |
+| 5.6 |  | Finanzplan | Betriebswirt |
+| – | Schuldendienst |  |  |
+| – | Abgaben |  |  |
+| 5.7 |  | Steuervorauszahlungen | Betriebswirt |
+| – | Rentabilitätsrendite |  |  |
+| – | Umsatzrendite |  |  |
+| 5.8 |  | Rechnungsstellung | Jurist, Betriebswirt |
+| – | Geschäftsbedingungen |  |  |
+| – | Mahnverfahren |  |  |
+| – | Klage |  |  |
+| – | Verrechnungsstelle |  |  |
+| 5.9 |  | Zahlungsverkehr | Jurist, Betriebswirt |
+| – | Bareinnahmen und Barausgaben |  |  |
+| – | Überweisungen, Daueraufträge |  |  |
+| – | Homebanking |  |  |
+| 6. | 12 | Arbeits- und Sozialrecht |  |
+| 6.1 |  | Personalwesen | Jurist, Betriebswirt |
+| – | mitarbeitende/r Ehefrau/Ehemann |  |  |
+| – | angestellte Bürokraft (nebenberuflich, geringfügig oder hauptberuflich angestellt) |  |  |
+| – | angestellter Fahrlehrer |  |  |
+| – | „freier“ Mitarbeiter |  |  |
+| – | Vertretung des Inhabers im Einzelunternehmen |  |  |
+| – | Ausbildungsfahrschulen/Ausbildungsfahrlehrer |  |  |
+| 6.2 |  | Arbeitsrecht | Jurist |
+| – | Anstellungsvertrag Auflagen, Klauseln, Fristen, Lohn, Gehalt |  |  |
+| – | Arbeitszeit Arbeitszeitrechts-, Sonn- und Feiertagsgesetz |  |  |
+| – | Krankheit |  |  |
+| – | Urlaub, Weiterbildung |  |  |
+| – | Abmahnung |  |  |
+| – | Kündigung |  |  |
+| – | Arbeitsgericht |  |  |
+| 6.3 |  | Sozialrecht/Versicherung | Jurist, Betriebswirt |
+| – | Krankenversicherung |  |  |
+| – | Krankenkasse |  |  |
+| – | Altersvorsorge |  |  |
+| – | Sozialversicherung |  |  |
+| – | Risikoversicherung |  |  |
+|  | 1 | Lehrgangsabschluss | Jurist, Betriebswirt, Fahrlehrer |
+| – | Ausgabe der Teilnahmebescheinigung |  |  |
+
+Abweichend davon dürfen auch andere Lehrkräfte eingesetzt werden, wenn diese in der Lage sind, die genannten Inhalte zu vermitteln.
+
+### Anlage 2 — (zu § 3) Unterrichtsräume
+
+(Fundstelle: BGBl. I 2018, 11)
 
 Die Anforderungen an die Unterrichtsräume nach § 18 Absatz 1 Nummer 6 des Fahrlehrergesetzes und nach § 3 der Durchführungsverordnung zum Fahrlehrergesetz sind erfüllt, wenn folgenden Mindestanforderungen entsprochen wird:
+
+Mindestabmessungen des Unterrichtsraumes
+
+| Arbeitsfläche je Fahrschüler/Teilnehmer | 1 m² |
+| --- | --- |
+| Arbeitsfläche für Fahrlehrer und Platzbedarf für Lehrmittel | 8 m² |
+| Luftvolumen je Person | 3 m³. |
+
+Die Fahrschüler/Teilnehmer müssen dem Unterricht ohne Behinderung folgen können. Die nach Landesrecht zuständige Behörde bestimmt, wie viele Fahrschüler in dem Unterrichtsraum gleichzeitig unterrichtet werden dürfen. Sie kann durch Auflage einen entsprechenden Aushang in dem Unterrichtsraum verlangen.
+
+Beschaffenheit und Einrichtung des Unterrichtsraumes
 
 Im Interesse des sachgerechten Unterrichts ist sicherzustellen, dass der Unterrichtsraum
 
@@ -340,13 +548,33 @@ Im Interesse des sachgerechten Unterrichts ist sicherzustellen, dass der Unterri
 
 – gut beheizbar ist.
 
-### Anlage 2a — (zu § 4 Absatz 2)
+Eine ausreichend bemessene Kleiderablage muss vorhanden sein. In unmittelbarer Nähe des Unterrichtsraumes muss mindestens ein WC mit Waschgelegenheit zur Verfügung stehen. Für jeden Fahrschüler/Teilnehmer muss eine Sitzgelegenheit mit Rückenlehne und eine Schreibunterlage (Mindestgröße DIN A4) vorhanden sein. Weitergehende Anforderungen können sich insbesondere aus sicherheits- und ordnungsrechtlichen Vorschriften ergeben.
+
+### Anlage 2a — (zu § 4 Absatz 2) Anforderungen an die Durchführung von theoretischem Unterricht in digitaler Form
+
+(Fundstelle: BGBl. I 2022, 503)
 
 1. Es muss seitens der Fahrschule eine ausreichende Internetverbindung vorhanden sein, die eine Durchführung des digitalen Unterrichts ermöglicht.
 
-2. Die zur Durchführung des digitalen Unterrichts durch die Fahrschule eingesetzten Systeme müssen mindestens verfügen über a)einen Bildschirm oder Monitor, der durch seine Größe gewährleistet, dass der Fahrschüler jederzeit in der Lage ist, dargestellte verkehrliche Situationen detailgenau wahrnehmen zu können undb)eine Webcam mit Mikrofon und Lautsprecher oder eine Kombination aus Webcam und Headset, sofern Kamera, Lautsprecher und Mikrophon nicht bereits im System integriert sind. einen Bildschirm oder Monitor, der durch seine Größe gewährleistet, dass der Fahrschüler jederzeit in der Lage ist, dargestellte verkehrliche Situationen detailgenau wahrnehmen zu können und eine Webcam mit Mikrofon und Lautsprecher oder eine Kombination aus Webcam und Headset, sofern Kamera, Lautsprecher und Mikrophon nicht bereits im System integriert sind.
+2. Die zur Durchführung des digitalen Unterrichts durch die Fahrschule eingesetzten Systeme müssen mindestens verfügen über
 
-3. Die zur Durchführung des digitalen Unterrichts eingesetzte Software muss mindestens a)das Kamerabild aller Teilnehmer dem Kursleiter anzeigen,b)ermöglichen, dass der Kursleiter die Sprechzeit der Teilnehmer zuteilen und bei Bedarf die Mikrofone aller Teilnehmer stumm schalten kann, um insbesondere Rückkopplung und sonstige Störgeräusche zu vermeiden,c)ermöglichen, dass sich die Teilnehmer melden können, um einen Sprechwunsch zu äußern (z. B. über die Schaltfläche „Hand heben“),d)ermöglichen, dass der Kursleiter seinen Bildschirm allen Teilnehmern freigeben kann, um Schulungsmedien allen Teilnehmern anzuzeigen,e)ermöglichen, separate virtuelle Räume aus der Software zu starten, um Gruppenarbeit in Kleingruppen durchzuführen,f)die Kontrolle ermöglichen, dass und ob alle Teilnehmer des Unterrichts anwesend sind. das Kamerabild aller Teilnehmer dem Kursleiter anzeigen, ermöglichen, dass der Kursleiter die Sprechzeit der Teilnehmer zuteilen und bei Bedarf die Mikrofone aller Teilnehmer stumm schalten kann, um insbesondere Rückkopplung und sonstige Störgeräusche zu vermeiden, ermöglichen, dass sich die Teilnehmer melden können, um einen Sprechwunsch zu äußern (z. B. über die Schaltfläche „Hand heben“), ermöglichen, dass der Kursleiter seinen Bildschirm allen Teilnehmern freigeben kann, um Schulungsmedien allen Teilnehmern anzuzeigen, ermöglichen, separate virtuelle Räume aus der Software zu starten, um Gruppenarbeit in Kleingruppen durchzuführen, die Kontrolle ermöglichen, dass und ob alle Teilnehmer des Unterrichts anwesend sind.
+a) einen Bildschirm oder Monitor, der durch seine Größe gewährleistet, dass der Fahrschüler jederzeit in der Lage ist, dargestellte verkehrliche Situationen detailgenau wahrnehmen zu können und
+
+b) eine Webcam mit Mikrofon und Lautsprecher oder eine Kombination aus Webcam und Headset, sofern Kamera, Lautsprecher und Mikrophon nicht bereits im System integriert sind.
+
+3. Die zur Durchführung des digitalen Unterrichts eingesetzte Software muss mindestens
+
+a) das Kamerabild aller Teilnehmer dem Kursleiter anzeigen,
+
+b) ermöglichen, dass der Kursleiter die Sprechzeit der Teilnehmer zuteilen und bei Bedarf die Mikrofone aller Teilnehmer stumm schalten kann, um insbesondere Rückkopplung und sonstige Störgeräusche zu vermeiden,
+
+c) ermöglichen, dass sich die Teilnehmer melden können, um einen Sprechwunsch zu äußern (z. B. über die Schaltfläche „Hand heben“),
+
+d) ermöglichen, dass der Kursleiter seinen Bildschirm allen Teilnehmern freigeben kann, um Schulungsmedien allen Teilnehmern anzuzeigen,
+
+e) ermöglichen, separate virtuelle Räume aus der Software zu starten, um Gruppenarbeit in Kleingruppen durchzuführen,
+
+f) die Kontrolle ermöglichen, dass und ob alle Teilnehmer des Unterrichts anwesend sind.
 
 4. Die zur Durchführung des digitalen Unterrichts eingesetzte Software muss den datenschutzrechtlichen Anforderungen, insbesondere der Datenschutzgrundverordnung und den Anforderungen an die Datensicherheit, insbesondere den Vorgaben der Artikel 24, 25 und 32 der Datenschutzgrundverordnung, jederzeit entsprechen; ein entsprechender Nachweis hierzu muss jederzeit geführt werden können.
 
@@ -360,8 +588,61 @@ Im Interesse des sachgerechten Unterrichts ist sicherzustellen, dass der Unterri
 
 9. Die Fahrschule hat die Überwachung der fachlichen und pädagogischen Qualität des digitalen Unterrichts durch die nach Landesrecht zuständige Behörde zu ermöglichen.
 
-### Anlage 3 — (zu § 6 Absatz 1)
+### Anlage 3 — (zu § 6 Absatz 1) Ausbildungsnachweis
+
+(Fundstelle: BGBl. I 2022, 504)
+
+Ausbildungsnachweis
+
+Ausbildungsnachweis für Klasse ____________________ gemäß § 31 Absatz 1 Fahrlehrergesetz und § 6 Absatz 2 Fahrschüler-Ausbildungsordnung
+
+|  | Fahrschule |  |  |  |  |  |  |  | Fahrlehrer | Nr. |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Familienname: |  | Datum | Prakt. Ausbild. Art u. Inhalt**) | Beginn Uhrzeit | Minuten | FL*) Nr. |  |  |  |  |  |  |  |  |
+|  | Vorname: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Anschrift: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Geburtsdatum: | Beantragte Klasse(n): | Vorbesitz der Klasse(n): |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Theoretischer Grundunterricht | Klassenspezifischer Unterricht |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Datum | Thema | Minuten | FL*) Nr. | Datum | Thema | Minuten | FL*) Nr. |  |  |  |  |  |  |  |
+|  | *) FL = Fahrlehrer | **) Hier sind mindestens anzugeben: |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Grundausbildung | besondere Ausbildungsfahrten |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | - Übungsstunden i.g.O/a.g.O. | = Üst | - Fahrstunden Überlandfahrt | = UL |  |  |  |  |  |  |  |  |  |  |  |
+|  | - Grundfahraufgaben | = Gf | - Fahrstunden auf Autobahn | = AB |  |  |  |  |  |  |  |  |  |  |  |
+|  | - Unterweisung am Ausbildungsfahrzeug | = Uw | - Fahrstunden bei Dunkelheit | = NF |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | Schaltnachweis inkl. Ausbildung nach § 5a FahrschAusbO | = SN |  |  |  |  |  |  |  |  |  |  |  |
+|  | □ Die Ausbildung erfolgte in Kooperation als □ Auftrag gebende □ Auftrag nehmende Fahrschule mit folgender Fahrschule***) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | ***) falls zutreffend bitte ausfüllen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+| Ort, Datum |  | Unterschrift der/des Fahrschulinhaber/-inhabers/der verantwortlichen Leitung |  | Unterschrift der/des Fahrschülerin/Fahrschülers |
+| --- | --- | --- | --- | --- |
 
 Abweichungen vom vorstehenden Muster sind zulässig, soweit Besonderheiten des Verfahrens, insbesondere der Einsatz maschineller Datenverarbeitung, dies erfordern.
 
-### Anlage 4 — (zu § 7)
+### Anlage 4 — (zu § 7) Preisaushang nach § 32 des Fahrlehrergesetzes
+
+(Fundstelle: BGBl. I 2018, 14)
+
+|  |  |  | Klasse |  | Klasse |  | Klasse |  | Klasse |  | Klasse |  | Klasse |  | Klasse |  | Klasse |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Grundbetrag |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| für die allgemeinen Aufwendungen einschließlich des theoretischen Unterrichts |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  |
+| bei Nichtbestehen der theoretischen Prüfung und weiterer Ausbildung |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  |
+| Vorstellungsentgelte* |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| – theoretische Prüfung |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  |
+| – praktische Prüfung (komplett) |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  |
+| bei Teilprüfung** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| – nur praktisches Fahren und Grundfahraufgaben |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  |
+| – nur Abfahrtkontrolle/Handfertigkeiten*** |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  |
+| – nur Verbinden und Trennen von Fahrzeugen |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  |
+| Fahrstunde (zu je 45 Minuten) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Besondere Ausbildungsfahrten (zu je 45 Minuten) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| – auf Bundes- oder Landesstraßen |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  |
+| – auf Autobahnen |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  |
+| – bei Dämmerung und Dunkelheit |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  |
+| Unterweisung am Fahrzeug (zu je 45 Minuten)** |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  | € |  |  |
+| * | Die amtlichen Gebühren für die Prüforganisationen werden von diesem zusätzlich erhoben und können in der Fahrschule eingesehen werden. |  | Grundbetrag bei Mehrfach-Klassen |  |  |  |  | Seminare |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Klassen |  | € |  |  | Klassen |  | € |  |  | – Aufbauseminar für Fahranfänger (ASF) |  | € |  |  |  |  |  |  |  |  |  |  |  |  |
+| ** | nur für die Klassen BE, C1, C1E, C, CE, D1, D1E, D, DE und T |  | Klassen |  | € |  |  | Klassen |  | € |  |  | – Fahreignungsseminar (FES) (verkehrspädagogische Teilmaßnahme) |  | € |  |  |  |  |  |  |  |  |  |  |
+| *** | gilt nicht für die Klasse BE |  | Klassen |  | € |  |  | Klassen |  | € |  |  | Ausbildungskurs nach § 5 Absatz 2 FeV |  | € |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Ausbildungskurs nach Anlage 7a FeV (B96) |  | € |  |  |  |  |  |  |  |  |
+| Abweichungen vom vorstehenden Muster sind zulässig, soweit Besonderheiten des Verfahrens, insbesondere der Einsatz maschineller Datenverarbeitung, dies erfordern. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |

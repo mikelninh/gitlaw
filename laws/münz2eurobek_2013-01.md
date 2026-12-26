@@ -7,6 +7,8 @@
 
 ### (XXXX)
 
+Gemäß den §§ 2, 4 und 5 des Münzgesetzes vom 16. Dezember 1999 (BGBl. I S. 2402) hat die Bundesregierung beschlossen, eine 2-Euro-Gedenkmünze „Baden-Württemberg“ im Rahmen einer Serie „Bundesländer“ prägen zu lassen.
+
 Die Münze wird ab dem 1. Februar 2013 in den Verkehr gebracht.
 
 Die Wertseite der Münze, die Randschrift (Schriftzug „EINIGKEIT UND RECHT UND FREIHEIT“ sowie eine stilisierte Darstellung des Bundesadlers) und die technischen Parameter entsprechen der 2-Euro-Umlaufmünze.
@@ -21,4 +23,11 @@ Der Entwurf der nationalen Seite der Gedenkmünze stammt von dem Künstler Eugen
 
 ### Schlussformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX)
+
+(Fundstelle: BGBl. I 2013, 260)
+
+| [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| --- | --- |

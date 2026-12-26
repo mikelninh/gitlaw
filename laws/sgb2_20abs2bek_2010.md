@@ -12,3 +12,5 @@ Nach § 20 Absatz 4 Satz 3 des Zweiten Buches Sozialgesetzbuch – Grundsicherun
 Die Höhe der monatlichen Regelleistung nach § 20 Absatz 2 Satz 1 des Zweiten Buches Sozialgesetzbuch beträgt für die Zeit ab 1. Juli 2010 für Personen, die alleinstehend oder alleinerziehend sind oder deren Partner minderjährig ist, 359 Euro.
 
 ### Schlussformel
+
+Bundesministerium für Arbeit und Soziales

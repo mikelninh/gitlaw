@@ -34,6 +34,8 @@ d) der Präsident oder die Präsidentin,
 
 e) die Geschäftsführung.
 
+Der Verwaltungsbeirat ist mit den Wirtschafts- und Personalangelegenheiten der Akademie der Künste zu befassen.
+
 ### § 4 — Organe
 
 Die Organe der Akademie der Künste sind die Mitgliederversammlung, der Senat, der Präsident oder die Präsidentin.
@@ -73,6 +75,8 @@ Die Organe der Akademie der Künste sind die Mitgliederversammlung, der Senat, d
 (3) Der Präsident oder die Präsidentin und der Vizepräsident oder die Vizepräsidentin werden von der Mitgliederversammlung in geheimer Abstimmung aus dem Kreis der Mitglieder gewählt. Die Amtszeit beträgt jeweils drei Jahre. Ihre Wiederwahl ist möglich.
 
 ### § 9 — Sektionen
+
+(1) Die Akademie der Künste hat sechs Sektionen: Bildende Kunst Baukunst Musik Literatur Darstellende Kunst Film- und Medienkunst.
 
 (2) Jede Sektion hat höchstens 75 Mitglieder. Die Sektionen werden von einem Sektionsdirektor oder einer Sektionsdirektorin geleitet und im Senat vertreten. Die Sektionsdirektoren oder Sektionsdirektorinnen werden aus der Mitte der jeweiligen Sektion vorgeschlagen und von der Mitgliederversammlung für eine Amtszeit von drei Jahren gewählt. Ihre Wiederwahl ist möglich.
 

@@ -2,7 +2,7 @@
 
 **Abkürzung:** PKDBSa
 **Ausfertigungsdatum:** 2006-01-14
-**Stand:** Hinweis: Satzungsänderungen gem. § 2 PKDBV werden mangels Veröffentlichung als Bundesrecht nicht konsolidiert.
+**Hinweis:** Hinweis: Satzungsänderungen gem. § 2 PKDBV werden mangels Veröffentlichung als Bundesrecht nicht konsolidiert.
 
 ---
 
@@ -96,7 +96,13 @@ d) Rentner, deren Arbeitgeber aus der Mitgliedschaft in der Kasse ausgeschieden 
 
 2. die Höhe des für die ergänzende kapitalgedeckte betriebliche Altersversorgung nach den Bestimmungen des Altersvermögensgesetzes vom 26. Juni 2001 erbrachten Anteils an dem Gesamtjahresbeitrag,
 
-3. die Höhe des Anteils der erbrachten Beiträge, diea)aus individuell versteuertem und verbeitragtem Einkommen erbracht wurden, b)aus steuerfreiem Einkommen (§ 3 Nr. 63 EStG) erbracht wurden, c)aus pauschal versteuertem Einkommen (§ 40b EStG) erbracht wurden. aus individuell versteuertem und verbeitragtem Einkommen erbracht wurden, aus steuerfreiem Einkommen (§ 3 Nr. 63 EStG) erbracht wurden, aus pauschal versteuertem Einkommen (§ 40b EStG) erbracht wurden.
+3. die Höhe des Anteils der erbrachten Beiträge, die
+
+a) aus individuell versteuertem und verbeitragtem Einkommen erbracht wurden,
+
+b) aus steuerfreiem Einkommen (§ 3 Nr. 63 EStG) erbracht wurden,
+
+c) aus pauschal versteuertem Einkommen (§ 40b EStG) erbracht wurden.
 
 ### § 6 — Ausscheiden von Arbeitgebern
 
@@ -121,6 +127,8 @@ d) Rentner, deren Arbeitgeber aus der Mitgliedschaft in der Kasse ausgeschieden 
 a) das um 15 v. H. gekürzte Deckungskapital der durch das Ausscheiden fortfallenden laufenden Renten,
 
 b) 90 v. H. der für die mit dem Arbeitgeber ausscheidenden aktiven Arbeitnehmer entrichteten Beiträge.
+
+Wird die nach Satz 1 erforderliche Zustimmung der Arbeitnehmer verweigert, so regelt sich die Abwicklung der Versicherungsverhältnisse nach §§ 35 bis 37.
 
 (3) Werden die im Zeitpunkt des Ausscheidens zu dem Arbeitgeber gehörenden Versicherungsverhältnisse weiter durch die Kasse abgewickelt, so hat der Arbeitgeber an die Kasse zu zahlen
 
@@ -158,6 +166,8 @@ b) die Arbeitnehmer der Kasse,
 
 c) die Arbeitnehmer der für die beteiligten Arbeitgeber tätigen Verbände.
 
+Soweit Arbeitnehmer der Kasse oder von Verbänden versichert werden, haben die Kasse oder der Verband für diese Versicherungsverhältnisse die Rechte und Pflichten eines beteiligten Arbeitgebers.
+
 ### § 9 — Ende der ordentlichen Mitgliedschaft
 
 (1) Tritt ein Arbeitnehmer aus dem Dienst eines beteiligten Arbeitgebers in den Dienst eines anderen beteiligten Arbeitgebers über, so bleibt seine ordentliche Mitgliedschaft bestehen. Im Übrigen aber endet die ordentliche Mitgliedschaft mit dem Ausscheiden aus dem Dienst eines beteiligten Arbeitgebers (außer im Falle der Pensionierung) sowie mit dem Ausscheiden des Arbeitgebers aus der Kasse. Die Arbeitnehmer, die ihr Versicherungsverhältnis gemäß § 35 oder § 36 bzw. § 30c oder § 30e Abs. 2 fortsetzen sowie die Rentenempfänger, deren Arbeitgeber aus der Kasse ausgeschieden ist, sind außerordentliche Mitglieder im Sinne dieser Satzung.
@@ -190,25 +200,75 @@ c) die Arbeitnehmer der für die beteiligten Arbeitgeber tätigen Verbände.
 
 (1) Die Arbeitnehmer der Abteilung A haben einen Anspruch auf eine Rente
 
-A nach einer Wartezeit von 60 Beitragsmonaten, wenn sie das 65. Lebensjahr vollendet haben oder wenn sie einea)Regelaltersrente nach § 35 SGB VI als Vollrente, b)Altersrente für langjährig Versicherte nach § 36 oder nach § 236 SGB VI als Vollrente, c)Altersrente für Schwerbehinderte nach § 37 oder nach § 236a SGB VI als Vollrente, d)Altersrente für langjährig unter Tage beschäftigte Bergleute nach § 40 SGB VI als Vollrente, e)Altersrente wegen Arbeitslosigkeit oder nach Altersteilzeitarbeit nach § 237 SGB VI als Vollrente, f)Altersrente für Frauen nach § 237a SGB VI als Vollrente, g)Rente wegen voller oder teilweiser Erwerbsminderung nach § 43 SGB VI, h)Rente wegen teilweiser Erwerbsminderung bei Berufsunfähigkeit nach § 240 SGB VI erhalten; Regelaltersrente nach § 35 SGB VI als Vollrente, Altersrente für langjährig Versicherte nach § 36 oder nach § 236 SGB VI als Vollrente, Altersrente für Schwerbehinderte nach § 37 oder nach § 236a SGB VI als Vollrente, Altersrente für langjährig unter Tage beschäftigte Bergleute nach § 40 SGB VI als Vollrente, Altersrente wegen Arbeitslosigkeit oder nach Altersteilzeitarbeit nach § 237 SGB VI als Vollrente, Altersrente für Frauen nach § 237a SGB VI als Vollrente, Rente wegen voller oder teilweiser Erwerbsminderung nach § 43 SGB VI, Rente wegen teilweiser Erwerbsminderung bei Berufsunfähigkeit nach § 240 SGB VI erhalten;
+A nach einer Wartezeit von 60 Beitragsmonaten, wenn sie das 65. Lebensjahr vollendet haben oder wenn sie eine
 
-B nach einer Wartezeit von 60 Beitragsmonaten, wenn sie, ohne in der gesetzlichen Rentenversicherung versichert zu sein oder die Voraussetzungen für den Bezug einer Rente aus der gesetzlichen Rentenversicherung zu erfüllen,a)das 65. Lebensjahr vollendet haben, b)das 63. Lebensjahr vollendet und eine Mitgliedszeit von 35 Jahren haben, c)das 60. Lebensjahr vollendet und eine Mitgliedszeit von 35 Jahren haben und als Schwerbehinderter im Sinne des Schwerbehindertengesetzes anerkannt sind, d)das 60. Lebensjahr vollendet haben, entweder arbeitslos im Sinne des SGB sind und innerhalb der letzten eineinhalb Jahre vor der Antragstellung insgesamt 52 Wochen arbeitslos waren oder in den letzten 24 Kalendermonaten Altersteilzeitarbeit ausgeübt haben, in den letzten zehn Jahren vor der Antragstellung acht Jahre Beiträge entrichtet haben, eine Mitgliedszeit von 15 Jahren haben und vor dem 1. Januar 1952 geboren sind, e)voll oder teilweise erwerbsgemindert im Sinne der Vorschriften der gesetzlichen Rentenversicherung (vgl. § 43 SGB VI) sind, f)teilweise erwerbsgemindert wegen Berufsunfähigkeit (vgl. § 240 SGB VI) sind, g)die Voraussetzungen des § 30a des Gesetzes zur Verbesserung der betrieblichen Altersversorgung erfüllen; das 65. Lebensjahr vollendet haben, das 63. Lebensjahr vollendet und eine Mitgliedszeit von 35 Jahren haben, das 60. Lebensjahr vollendet und eine Mitgliedszeit von 35 Jahren haben und als Schwerbehinderter im Sinne des Schwerbehindertengesetzes anerkannt sind, das 60. Lebensjahr vollendet haben, entweder arbeitslos im Sinne des SGB sind und innerhalb der letzten eineinhalb Jahre vor der Antragstellung insgesamt 52 Wochen arbeitslos waren oder in den letzten 24 Kalendermonaten Altersteilzeitarbeit ausgeübt haben, in den letzten zehn Jahren vor der Antragstellung acht Jahre Beiträge entrichtet haben, eine Mitgliedszeit von 15 Jahren haben und vor dem 1. Januar 1952 geboren sind, voll oder teilweise erwerbsgemindert im Sinne der Vorschriften der gesetzlichen Rentenversicherung (vgl. § 43 SGB VI) sind, teilweise erwerbsgemindert wegen Berufsunfähigkeit (vgl. § 240 SGB VI) sind, die Voraussetzungen des § 30a des Gesetzes zur Verbesserung der betrieblichen Altersversorgung erfüllen;
+a) Regelaltersrente nach § 35 SGB VI als Vollrente,
 
-C nach einer Wartezeit von 60 Beitragsmonaten und Vollendung des 60. Lebensjahres, wenn siea)infolge eines körperlichen Gebrechens oder wegen Schwäche ihrer körperlichen oder geistigen Kräfte zu der Erfüllung ihrer zuletzt ausgeübten Dienstverpflichtungen dauernd unfähig sind und von dem beteiligten Arbeitgeber nicht anderweitig beschäftigt werden, b)infolge Stilllegung oder Einschränkung des Betriebes ihres Arbeitgebers entlassen werden, obwohl ihr Beschäftigungsverhältnis auf Grund eines Tarifvertrages oder sonstiger vertraglicher Vereinbarung nur aus wichtigem Grund gekündigt werden kann. infolge eines körperlichen Gebrechens oder wegen Schwäche ihrer körperlichen oder geistigen Kräfte zu der Erfüllung ihrer zuletzt ausgeübten Dienstverpflichtungen dauernd unfähig sind und von dem beteiligten Arbeitgeber nicht anderweitig beschäftigt werden, infolge Stilllegung oder Einschränkung des Betriebes ihres Arbeitgebers entlassen werden, obwohl ihr Beschäftigungsverhältnis auf Grund eines Tarifvertrages oder sonstiger vertraglicher Vereinbarung nur aus wichtigem Grund gekündigt werden kann.
+b) Altersrente für langjährig Versicherte nach § 36 oder nach § 236 SGB VI als Vollrente,
+
+c) Altersrente für Schwerbehinderte nach § 37 oder nach § 236a SGB VI als Vollrente,
+
+d) Altersrente für langjährig unter Tage beschäftigte Bergleute nach § 40 SGB VI als Vollrente,
+
+e) Altersrente wegen Arbeitslosigkeit oder nach Altersteilzeitarbeit nach § 237 SGB VI als Vollrente,
+
+f) Altersrente für Frauen nach § 237a SGB VI als Vollrente,
+
+g) Rente wegen voller oder teilweiser Erwerbsminderung nach § 43 SGB VI,
+
+h) Rente wegen teilweiser Erwerbsminderung bei Berufsunfähigkeit nach § 240 SGB VI erhalten;
+
+B nach einer Wartezeit von 60 Beitragsmonaten, wenn sie, ohne in der gesetzlichen Rentenversicherung versichert zu sein oder die Voraussetzungen für den Bezug einer Rente aus der gesetzlichen Rentenversicherung zu erfüllen,
+
+a) das 65. Lebensjahr vollendet haben,
+
+b) das 63. Lebensjahr vollendet und eine Mitgliedszeit von 35 Jahren haben,
+
+c) das 60. Lebensjahr vollendet und eine Mitgliedszeit von 35 Jahren haben und als Schwerbehinderter im Sinne des Schwerbehindertengesetzes anerkannt sind,
+
+d) das 60. Lebensjahr vollendet haben, entweder arbeitslos im Sinne des SGB sind und innerhalb der letzten eineinhalb Jahre vor der Antragstellung insgesamt 52 Wochen arbeitslos waren oder in den letzten 24 Kalendermonaten Altersteilzeitarbeit ausgeübt haben, in den letzten zehn Jahren vor der Antragstellung acht Jahre Beiträge entrichtet haben, eine Mitgliedszeit von 15 Jahren haben und vor dem 1. Januar 1952 geboren sind,
+
+e) voll oder teilweise erwerbsgemindert im Sinne der Vorschriften der gesetzlichen Rentenversicherung (vgl. § 43 SGB VI) sind,
+
+f) teilweise erwerbsgemindert wegen Berufsunfähigkeit (vgl. § 240 SGB VI) sind,
+
+g) die Voraussetzungen des § 30a des Gesetzes zur Verbesserung der betrieblichen Altersversorgung erfüllen;
+
+C nach einer Wartezeit von 60 Beitragsmonaten und Vollendung des 60. Lebensjahres, wenn sie
+
+a) infolge eines körperlichen Gebrechens oder wegen Schwäche ihrer körperlichen oder geistigen Kräfte zu der Erfüllung ihrer zuletzt ausgeübten Dienstverpflichtungen dauernd unfähig sind und von dem beteiligten Arbeitgeber nicht anderweitig beschäftigt werden,
+
+b) infolge Stilllegung oder Einschränkung des Betriebes ihres Arbeitgebers entlassen werden, obwohl ihr Beschäftigungsverhältnis auf Grund eines Tarifvertrages oder sonstiger vertraglicher Vereinbarung nur aus wichtigem Grund gekündigt werden kann.
+
+In sämtlichen Fällen des Absatzes 1 Buchstabe A gelten die Vorschriften der gesetzlichen Rentenversicherung (SGB VI), die eine vorzeitige Inanspruchnahme der jeweiligen Rente gestatten, sowie die Vorschriften der gesetzlichen Rentenversicherung (SGB VI) über die stufenweise Anhebung der Altersgrenzen entsprechend. Wird von dem Recht zur vorzeitigen Inanspruchnahme einer Rente Gebrauch gemacht, findet die Rentenabschlagsregelung des § 16 Abs. 1a, auch in den Fällen der stufenweisen Anhebung der Altersgrenzen, Anwendung. Ebenso findet die Rentenabschlagsregelung des § 16 Abs. 1a Anwendung, wenn eine Rente nach Satz 1 Buchstabe B b) oder Buchstabe B g) vor Vollendung des 65. Lebensjahres oder eine Rente nach Satz 1 Buchstabe B c) vor Vollendung des 63. Lebensjahres in Anspruch genommen wird. Erhält der Arbeitnehmer aus der gesetzlichen Rentenversicherung eine befristete Rente wegen verminderter Erwerbsfähigkeit (§ 102 Abs. 2 SGB VI), so ist ihm, wenn die übrigen Voraussetzungen nach Satz 1 A g), h) erfüllt sind, eine zeitlich begrenzte Rente für die voraussichtliche Dauer der Erwerbsminderung oder Dienstunfähigkeit zu gewähren, wenn diese bereits sechs Monate dauert und das Mitglied keinen Anspruch auf Lohn- oder Gehaltszahlung, Krankenbezüge oder Krankengeld hat.
 
 (2) Anspruch auf eine Rente nach Absatz 1 Satz 1 A b) bis g) 1. Alternative und B b) bis e) 1. Alternative sowie B g) besteht bis zur Vollendung des 65. Lebensjahres neben einer Beschäftigung gegen Entgelt oder neben einer Erwerbstätigkeit nur dann, wenn die Hinzuverdienstgrenze der gesetzlichen Rentenversicherung (vgl. § 34 Abs. 3 Nr. 1 SGB VI) nicht überschritten wird. Hierbei werden die Entgelte aus mehreren Beschäftigungen oder Erwerbstätigkeiten sowie die Beschäftigungen oder Erwerbstätigkeiten zusammengerechnet. Die Rente fällt mit Beginn des Monats weg, in dem die Entgelte aus Beschäftigung oder Erwerbstätigkeit bzw. die Beschäftigung oder Erwerbstätigkeit den Umfang gemäß Satz 1 überschreitet. Der Arbeitnehmer ist verpflichtet, die Aufnahme oder Ausübung einer Beschäftigung oder Erwerbstätigkeit, die den nach Satz 1 gestatteten Umfang überschreitet, der Kasse unverzüglich anzuzeigen.
 
-(2a) Auf eine Rente wegen teilweiser Erwerbsminderung (§ 12 Abs. 1 Satz 1 A g) 2. Alternative und h) sowie B e) 2. Alternative und f) wird das für denselben Zeitraum erzielte monatliche Arbeitsentgelt oder Arbeitseinkommen zur Hälfte angerechnet, soweit es den Freibetrag nach Satz 3 überschreitet. Arbeitsentgelte und Arbeitseinkommen aus mehreren Beschäftigungen werden zusammengerechnet. Der Freibetrag beträgt 50 v. H. des monatlichen versicherungsfähigen Einkommens, das der Versicherte im Durchschnitt der letzten sechs Monate vor Eintritt des Rentenfalls verdient hat; der Freibetrag wird nach Eintritt des Rentenfalls jährlich in entsprechender Anwendung der jeweils maßgeblichen Rentenanpassungsverordnung nach § 69 SGB VI (prozentuale Anpassung entsprechend Rentenwert West) angepasst.
+(2a) Auf eine Rente wegen teilweiser Erwerbsminderung (§ 12 Abs. 1 Satz 1 A g) 2. Alternative und h) sowie B e) 2. Alternative und f) wird das für denselben Zeitraum erzielte monatliche Arbeitsentgelt oder Arbeitseinkommen zur Hälfte angerechnet, soweit es den Freibetrag nach Satz 3 überschreitet. Arbeitsentgelte und Arbeitseinkommen aus mehreren Beschäftigungen werden zusammengerechnet. Der Freibetrag beträgt 50 v. H. des monatlichen versicherungsfähigen Einkommens, das der Versicherte im Durchschnitt der letzten sechs Monate vor Eintritt des Rentenfalls verdient hat; der Freibetrag wird nach Eintritt des Rentenfalls jährlich in entsprechender Anwendung der jeweils maßgeblichen Rentenanpassungsverordnung nach § 69 SGB VI (prozentuale Anpassung entsprechend Rentenwert West) angepasst. Für eine Anrechnung auf eine Rente wegen teilweiser Erwerbsminderung stehen dem Arbeitsentgelt oder Arbeitseinkommen gleich der Bezug von
 
 1. Vorruhestandsgeld,
 
-2. Krankengeld,a)das auf Grund einer Arbeitsunfähigkeit geleistet wird, die nach dem Beginn der Rente eingetreten ist, oder b)das auf Grund einer stationären Behandlung geleistet wird, die nach dem Beginn der Rente begonnen worden ist, das auf Grund einer Arbeitsunfähigkeit geleistet wird, die nach dem Beginn der Rente eingetreten ist, oder das auf Grund einer stationären Behandlung geleistet wird, die nach dem Beginn der Rente begonnen worden ist,
+2. Krankengeld,
 
-3. Versorgungskrankengeld,a)das auf Grund einer Arbeitsunfähigkeit geleistet wird, die nach dem Beginn der Rente eingetreten ist, oder b)das während einer stationären Behandlungsmaßnahme geleistet wird, wenn diesem ein nach Beginn der Rente erzieltes Arbeitsentgelt oder Arbeitseinkommen zugrunde liegt, das auf Grund einer Arbeitsunfähigkeit geleistet wird, die nach dem Beginn der Rente eingetreten ist, oder das während einer stationären Behandlungsmaßnahme geleistet wird, wenn diesem ein nach Beginn der Rente erzieltes Arbeitsentgelt oder Arbeitseinkommen zugrunde liegt,
+a) das auf Grund einer Arbeitsunfähigkeit geleistet wird, die nach dem Beginn der Rente eingetreten ist, oder
 
-4. Übergangsgeld,a)dem ein nach Beginn der Rente erzieltes Arbeitsentgelt oder Arbeitseinkommen zugrunde liegt oder b)das aus der gesetzlichen Unfallversicherung geleistet wird, und dem ein nach Beginn der Rente erzieltes Arbeitsentgelt oder Arbeitseinkommen zugrunde liegt oder das aus der gesetzlichen Unfallversicherung geleistet wird, und
+b) das auf Grund einer stationären Behandlung geleistet wird, die nach dem Beginn der Rente begonnen worden ist,
+
+3. Versorgungskrankengeld,
+
+a) das auf Grund einer Arbeitsunfähigkeit geleistet wird, die nach dem Beginn der Rente eingetreten ist, oder
+
+b) das während einer stationären Behandlungsmaßnahme geleistet wird, wenn diesem ein nach Beginn der Rente erzieltes Arbeitsentgelt oder Arbeitseinkommen zugrunde liegt,
+
+4. Übergangsgeld,
+
+a) dem ein nach Beginn der Rente erzieltes Arbeitsentgelt oder Arbeitseinkommen zugrunde liegt oder
+
+b) das aus der gesetzlichen Unfallversicherung geleistet wird, und
 
 5. den weiteren in § 18a Abs. 3 Satz 1 Nr. 1 des Vierten Sozialgesetzbuchs genannten Sozialleistungen mit Ausnahme des Arbeitslosengelds.
+
+Bei der Anrechnung ist das der Sozialleistung zugrunde liegende monatliche Arbeitsentgelt oder Arbeitseinkommen zu berücksichtigen.
 
 (3) Die Wartezeit gilt als erfüllt, wenn der Versicherungsfall durch einen Arbeitsunfall im Sinne der gesetzlichen Unfallversicherung eingetreten ist, der im Zusammenhang mit dem die Pflicht zur Versicherung begründenden Arbeitsverhältnis erlitten wurde.
 
@@ -248,13 +308,21 @@ d) die leiblichen und die an Kindes statt angenommenen Kinder des Arbeitnehmers,
 
 e) die in den Haushalt aufgenommenen Stiefkinder.
 
+Ist die Ehe erst nach Vollendung des 65. Lebensjahres des Arbeitnehmers geschlossen, so ist die Hinterbliebenenrente zu gewähren, sofern die besonderen Umstände des Falles keine völlige oder teilweise Versagung rechtfertigen. Einkünfte der Witwe sind im angemessenen Umfange anzurechnen.
+
 (2) Die Wartezeit gilt als erfüllt, wenn der Arbeitnehmer infolge eines Arbeitsunfalles im Sinne der gesetzlichen Unfallversicherung gestorben ist, der im Zusammenhang mit dem die Pflicht zur Versicherung begründeten Arbeitsverhältnis erlitten wurde.
 
 (3) Ein Anspruch auf Hinterbliebenenrente besteht nicht für diejenigen Hinterbliebenen, die den Tod des Arbeitnehmers vorsätzlich herbeigeführt haben.
 
 (4) Ein Anspruch auf Waisenrente besteht nicht,
 
-1. wenn die Waise bereits das 18. Lebensjahr vollendet hat; es sei denn, dass siea)über diesen Zeitpunkt hinaus sich in Schul- oder Berufsausbildung befindet und das 27. Lebensjahr noch nicht vollendet hat oder b)infolge körperlicher oder geistiger Gebrechen außer Stande ist, sich selbst zu unterhalten, und dieser Zustand bereits bei Vollendung des 18. Lebensjahres bestanden hat oder c)ein freiwilliges soziales Jahr nach dem Gesetz zur Förderung eines freiwilligen sozialen Jahres leistet, über diesen Zeitpunkt hinaus sich in Schul- oder Berufsausbildung befindet und das 27. Lebensjahr noch nicht vollendet hat oder infolge körperlicher oder geistiger Gebrechen außer Stande ist, sich selbst zu unterhalten, und dieser Zustand bereits bei Vollendung des 18. Lebensjahres bestanden hat oder ein freiwilliges soziales Jahr nach dem Gesetz zur Förderung eines freiwilligen sozialen Jahres leistet,
+1. wenn die Waise bereits das 18. Lebensjahr vollendet hat; es sei denn, dass sie
+
+a) über diesen Zeitpunkt hinaus sich in Schul- oder Berufsausbildung befindet und das 27. Lebensjahr noch nicht vollendet hat oder
+
+b) infolge körperlicher oder geistiger Gebrechen außer Stande ist, sich selbst zu unterhalten, und dieser Zustand bereits bei Vollendung des 18. Lebensjahres bestanden hat oder
+
+c) ein freiwilliges soziales Jahr nach dem Gesetz zur Förderung eines freiwilligen sozialen Jahres leistet,
 
 2. wenn die Waise erst für ehelich erklärt, an Kindes statt oder als Pflegekind angenommen worden ist, nachdem der Arbeitnehmer das 65. Lebensjahr vollendet hatte oder in den Ruhestand versetzt war,
 
@@ -274,6 +342,18 @@ e) die in den Haushalt aufgenommenen Stiefkinder.
 
 (3) Sind für den Arbeitnehmer freiwillige Beitragszuschläge entrichtet worden, so werden für sie jährliche Steigerungsbeträge gemäß § 36 Abs. 2 gewährt.
 
+(4) Für Arbeitnehmer, die vor dem 1. Juli 1967 aufgenommen worden sind und die Wartezeit vollendet haben, bleibt die bis zu diesem Zeitpunkt nach den alten Versicherungsbedingungen erworbene Anwartschaft erhalten, wenn diese günstiger ist als die nach § 16 Abs. 1 berechnete Anwartschaft; für Arbeitnehmer, deren anrechnungsfähige Mitgliedszeit am 30. Juni 1967 weniger als zehn Jahre beträgt, gilt jedoch Folgendes:
+
+| Die Anwartschaft beträgt bei einer Beitragszeit von weniger als ... Jahren | nur folgenden Hundertsatz der nach den alten Versicherungsbedingungen errechneten Werte |
+| --- | --- |
+| 6 | 50 |
+| 7 | 60 |
+| 8 | 70 |
+| 9 | 80 |
+| 10 | 90 |
+
+Für die Versicherungszeit nach dem 30. Juni 1967 werden zu den nach Satz 1 erhaltenen Anwartschaften monatliche Steigerungsbeträge in Höhe von 1,25 v. H. der seit dem 1. Juli 1967 entrichteten Beiträge bzw. in Höhe von 1,13 v. H. der seit dem 1. Januar 2000 entrichteten Beiträge gewährt. Ab dem 1. Januar 2002 zugeflossene Altersvorsorgezulagen (§§ 79 ff. EStG) stehen Beiträgen gleich, soweit sie nicht zurückgefordert werden.
+
 (5) Bei Arbeitnehmern, deren Versicherungsverhältnis auf Grund eines Gegenseitigkeitsabkommens nach § 3 Abs. 1 auf die Kasse übergeleitet wurde, beträgt die Monatsrente für die Versicherungszeit bei der anderen Versorgungseinrichtung
 
 a) 1,25 v. H. der Summe der auf die Kasse übergeleiteten Beiträge,
@@ -284,9 +364,13 @@ b) 0,03125 v. H. der Summe der zusatzversorgungspflichtigen Entgelte, von denen 
 
 (7) Bestand am 31. Dezember 2000 Anspruch auf eine Rente wegen Berufs- oder Erwerbsunfähigkeit, besteht der jeweilige Anspruch nach Maßgabe der einschlägigen Vorschriften in der am 31. Dezember 2000 geltenden Fassung der PK-Satzung bis zur Vollendung des 65. Lebensjahres weiter, solange die Voraussetzungen vorliegen, die für die Bewilligung der Leistung maßgebend waren. Bei befristeten Renten gilt dies auch für einen Anspruch nach Ablauf der Frist.
 
-(8) Im Falle einer Rente nach § 12 Buchstabe B g) errechnet sich die Rente lediglich aus den für den Arbeitnehmer nach dem 17. Mai 1990 entrichteten Beträgen.
+(8) Im Falle einer Rente nach § 12 Buchstabe B g) errechnet sich die Rente lediglich aus den für den Arbeitnehmer nach dem 17. Mai 1990 entrichteten Beträgen. -----
 
-*) Übergangsregelungen zu § 16 Abs. 1a:1.Für vor dem 1. Januar 1942 geborene Arbeitnehmer, die (1) bei Rentenbeginn mindestens 540 Beitragsmonate in der gesetzlichen Rentenversicherung und mindestens 300 Beitragsmonate in der Pensionskasse erfüllt haben, oder die (2) bei Rentenbeginn mindestens 480 Beitragsmonate in der Pensionskasse erfüllt haben, finden die Rentenabschläge nach § 16 Abs. 1a keine Anwendung. 2.Für Arbeitnehmer, die (1) vor dem 11. Oktober 1942 geboren worden sind und (2) am 10. Oktober 1997 anerkannt schwerbehindert, berufs- oder erwerbsunfähig waren und (3) bei Rentenbeginn mindestens 300 Beitragsmonate in der Pensionskasse erfüllt haben sowie (4) mindestens 35 Jahre mit rentenrechtlich relevanten Zeiten in der gesetzlichen Rentenversicherung belegt haben, finden die Anhebung der Altersgrenze sowie die Rentenabschlagsregelung des § 16 Abs. 1a keine Anwendung, wenn die anerkannte Schwerbehinderung, Berufs- oder Erwerbsunfähigkeit bei Rentenbeginn vorliegt. Für vor dem 1. Januar 1942 geborene Arbeitnehmer, die (1) bei Rentenbeginn mindestens 540 Beitragsmonate in der gesetzlichen Rentenversicherung und mindestens 300 Beitragsmonate in der Pensionskasse erfüllt haben, oder die (2) bei Rentenbeginn mindestens 480 Beitragsmonate in der Pensionskasse erfüllt haben, finden die Rentenabschläge nach § 16 Abs. 1a keine Anwendung. Für Arbeitnehmer, die (1) vor dem 11. Oktober 1942 geboren worden sind und (2) am 10. Oktober 1997 anerkannt schwerbehindert, berufs- oder erwerbsunfähig waren und (3) bei Rentenbeginn mindestens 300 Beitragsmonate in der Pensionskasse erfüllt haben sowie (4) mindestens 35 Jahre mit rentenrechtlich relevanten Zeiten in der gesetzlichen Rentenversicherung belegt haben, finden die Anhebung der Altersgrenze sowie die Rentenabschlagsregelung des § 16 Abs. 1a keine Anwendung, wenn die anerkannte Schwerbehinderung, Berufs- oder Erwerbsunfähigkeit bei Rentenbeginn vorliegt.
+*) Übergangsregelungen zu § 16 Abs. 1a:
+
+1. Für vor dem 1. Januar 1942 geborene Arbeitnehmer, die (1) bei Rentenbeginn mindestens 540 Beitragsmonate in der gesetzlichen Rentenversicherung und mindestens 300 Beitragsmonate in der Pensionskasse erfüllt haben, oder die (2) bei Rentenbeginn mindestens 480 Beitragsmonate in der Pensionskasse erfüllt haben, finden die Rentenabschläge nach § 16 Abs. 1a keine Anwendung.
+
+2. Für Arbeitnehmer, die (1) vor dem 11. Oktober 1942 geboren worden sind und (2) am 10. Oktober 1997 anerkannt schwerbehindert, berufs- oder erwerbsunfähig waren und (3) bei Rentenbeginn mindestens 300 Beitragsmonate in der Pensionskasse erfüllt haben sowie (4) mindestens 35 Jahre mit rentenrechtlich relevanten Zeiten in der gesetzlichen Rentenversicherung belegt haben, finden die Anhebung der Altersgrenze sowie die Rentenabschlagsregelung des § 16 Abs. 1a keine Anwendung, wenn die anerkannte Schwerbehinderung, Berufs- oder Erwerbsunfähigkeit bei Rentenbeginn vorliegt.
 
 ### § 16a — Versichertenrente auf Grund des Betriebsrentengesetzes
 
@@ -295,6 +379,12 @@ b) 0,03125 v. H. der Summe der zusatzversorgungspflichtigen Entgelte, von denen 
 a) seit mindestens zehn Jahren ununterbrochen durch denselben Arbeitgeber oder dessen Rechtsvorgänger pflichtversichert gewesen ist oder
 
 b) - wenn das Arbeitsverhältnis mindestens zwölf Jahre ohne Unterbrechung bestanden hatte - seit mindestens drei Jahren ununterbrochen durch denselben Arbeitgeber oder dessen Rechtsvorgänger pflichtversichert gewesen ist,
+
+wird die Versichertenrente, soweit keine freiwillige Weiterversicherung nach § 35 beantragt wird, für die Zeit dieses Arbeitsverhältnisses wie folgt berechnet:
+
+1. Für je zwölf der in dem nach Buchstabe a) oder Buchstabe b) maßgebenden Arbeitsverhältnis zurückgelegten Beitragsmonate (§ 60 Abs. 1) werden als monatliche Versichertenrente 0,4 v. H. des versicherungsfähigen Einkommens im Sinne von Nr. 2 gewährt. Ein verbleibender Rest von weniger als zwölf Beitragsmonaten bleibt bei der Berechnung unberücksichtigt.
+
+2. Versicherungsfähiges Einkommen im Sinne von Nummer 1 ist das versicherungsfähige Einkommen nach § 21 Abs. 2 Satz 1 im letzten Monat vor der Beendigung des Arbeitsverhältnisses.
 
 (2) Erreicht der nach Absatz 1 Nr. 1 und 2 errechnete Betrag nicht den Betrag der Rente nach § 36 Abs. 2, ist diese Rente maßgebend.
 
@@ -326,6 +416,8 @@ e) mit dem Ablauf des Monats, in dem dem Berechtigten eine Kapitalabfindung geza
 
 f) mit dem Ablauf des Monats, der dem Monat vorangeht, von dessen Beginn an eine Zusatzversorgungseinrichtung des öffentlichen Dienstes auf Grund eines Beitragsüberleitungsabkommens infolge Überleitung von Beiträgen durch die Pensionskasse zur Zahlung einer Versorgungsrente oder einer Versicherungsrente verpflichtet ist.
 
+Bleibt in den Fällen b und d das versicherungsfähige Einkommen der neuen Stellung hinter dem der alten Stellung zurück, so findet § 13 Abs. 2 Anwendung.
+
 (3) Die Rente ruht,
 
 a) wenn und solange der Rentner sich weigert, sich einer von der Kasse angeordneten ärztlichen Untersuchung oder Beobachtung zu unterziehen,
@@ -352,7 +444,13 @@ c) wenn die dem Rentner aus der gesetzlichen Rentenversicherung bewilligte Rente
 
 1a. für jede Witwe bzw. jeden Witwer außerdem mit dem Ende des Monats, in dem sie bzw. er sich verheiratet,
 
-2. für jede Waise außerdem mit Ablauf des Monats, in dem sie das 18. Lebensjahr vollendet; die Waisenrente wird jedoch weitergezahlt, wenn und solange die Waisea)über diesen Zeitpunkt hinaus sich in Schul- oder Berufsausbildung befindet und das 27. Lebensjahr noch nicht vollendet hat oder b)infolge körperlicher oder geistiger Gebrechen außer Stande ist, sich selbst zu unterhalten, und dieser Zustand bereits bei Vollendung des 18. Lebensjahres bestanden hat oder c)ein freiwilliges soziales Jahr nach dem Gesetz zur Förderung eines freiwilligen sozialen Jahres leistet, über diesen Zeitpunkt hinaus sich in Schul- oder Berufsausbildung befindet und das 27. Lebensjahr noch nicht vollendet hat oder infolge körperlicher oder geistiger Gebrechen außer Stande ist, sich selbst zu unterhalten, und dieser Zustand bereits bei Vollendung des 18. Lebensjahres bestanden hat oder ein freiwilliges soziales Jahr nach dem Gesetz zur Förderung eines freiwilligen sozialen Jahres leistet,
+2. für jede Waise außerdem mit Ablauf des Monats, in dem sie das 18. Lebensjahr vollendet; die Waisenrente wird jedoch weitergezahlt, wenn und solange die Waise
+
+a) über diesen Zeitpunkt hinaus sich in Schul- oder Berufsausbildung befindet und das 27. Lebensjahr noch nicht vollendet hat oder
+
+b) infolge körperlicher oder geistiger Gebrechen außer Stande ist, sich selbst zu unterhalten, und dieser Zustand bereits bei Vollendung des 18. Lebensjahres bestanden hat oder
+
+c) ein freiwilliges soziales Jahr nach dem Gesetz zur Förderung eines freiwilligen sozialen Jahres leistet,
 
 3. mit dem Ablauf des Monats, in dem dem Berechtigten eine Kapitalabfindung gezahlt worden ist.
 
@@ -374,7 +472,7 @@ c) wenn die dem Rentner aus der gesetzlichen Rentenversicherung bewilligte Rente
 
 (5) Mit der Zahlung der Abfindung an den Arbeitnehmer bzw. Rentenberechtigten erlöschen alle Ansprüche gegen die Kasse aus dem Versicherungsverhältnis.
 
-(6) Auf Renten, die erstmals bereits vor dem 1. Januar 2005 gezahlt worden sind, findet § 20a in seiner bis zum 31. Dezember 2005 geltenden Fassung weiterhin Anwendung.
+(6) Auf Renten, die erstmals bereits vor dem 1. Januar 2005 gezahlt worden sind, findet § 20a in seiner bis zum 31. Dezember 2005 geltenden Fassung weiterhin Anwendung. -----
 
 *) Im Jahr 2005: 24,15 EUR monatlich (West), 20,30 EUR (Ost).
 
@@ -462,17 +560,85 @@ d) bei Altersteilzeit das auf volle 5,- Euro auf- oder abgerundete regelmäßige
 
 1. Vorruhestandsgeld,
 
-2. Krankengeld,a)das auf Grund einer Arbeitsunfähigkeit geleistet wird, die nach dem Beginn der Rente eingetreten ist, oder b)das auf Grund einer stationären Behandlung geleistet wird, die nach dem Beginn der Rente begonnen worden ist, das auf Grund einer Arbeitsunfähigkeit geleistet wird, die nach dem Beginn der Rente eingetreten ist, oder das auf Grund einer stationären Behandlung geleistet wird, die nach dem Beginn der Rente begonnen worden ist,
+2. Krankengeld,
 
-3. Versorgungskrankengeld,a)das auf Grund einer Arbeitsunfähigkeit geleistet wird, die nach dem Beginn der Rente eingetreten ist, oder b)das während einer stationären Behandlungsmaßnahme geleistet wird, wenn diesem ein nach Beginn der Rente erzieltes Arbeitsentgelt oder Arbeitseinkommen zugrunde liegt, das auf Grund einer Arbeitsunfähigkeit geleistet wird, die nach dem Beginn der Rente eingetreten ist, oder das während einer stationären Behandlungsmaßnahme geleistet wird, wenn diesem ein nach Beginn der Rente erzieltes Arbeitsentgelt oder Arbeitseinkommen zugrunde liegt,
+a) das auf Grund einer Arbeitsunfähigkeit geleistet wird, die nach dem Beginn der Rente eingetreten ist, oder
 
-4. Übergangsgeld,a)dem ein nach Beginn der Rente erzieltes Arbeitsentgelt oder Arbeitseinkommen zugrunde liegt oder b)das aus der gesetzlichen Unfallversicherung geleistet wird, und dem ein nach Beginn der Rente erzieltes Arbeitsentgelt oder Arbeitseinkommen zugrunde liegt oder das aus der gesetzlichen Unfallversicherung geleistet wird, und
+b) das auf Grund einer stationären Behandlung geleistet wird, die nach dem Beginn der Rente begonnen worden ist,
+
+3. Versorgungskrankengeld,
+
+a) das auf Grund einer Arbeitsunfähigkeit geleistet wird, die nach dem Beginn der Rente eingetreten ist, oder
+
+b) das während einer stationären Behandlungsmaßnahme geleistet wird, wenn diesem ein nach Beginn der Rente erzieltes Arbeitsentgelt oder Arbeitseinkommen zugrunde liegt,
+
+4. Übergangsgeld,
+
+a) dem ein nach Beginn der Rente erzieltes Arbeitsentgelt oder Arbeitseinkommen zugrunde liegt oder
+
+b) das aus der gesetzlichen Unfallversicherung geleistet wird, und
 
 5. den weiteren in § 18a Abs. 3 Satz 1 Nr. 1 des Vierten Sozialgesetzbuchs genannten Sozialleistungen mit Ausnahme des Arbeitslosengelds.
+
+Bei der Anrechnung ist das der Sozialleistung zugrunde liegende monatliche Arbeitsentgelt oder Arbeitseinkommen zu berücksichtigen.
 
 ### § 24 — Höhe der Alters- und Erwerbsminderungsrente des Versicherten
 
 (1) Die Höhe der Monatsrente ergibt sich aus der Summe der bis zum Beginn der Rente für den Arbeitnehmer insgesamt entrichteten Beiträge einerseits und dem für den Zeitpunkt der jeweiligen Beitragseinzahlung maßgeblichen Steigerungsbetrag andererseits; zugeflossene Altersvorsorgezulagen (§§ 79 ff. EStG) stehen Beiträgen gleich, soweit sie nicht zurückgefordert werden. Freiwillige Beiträge sind Pflichtbeiträgen gleichgestellt. Die Höhe der Rente ist unabhängig davon, ob der Rentenbezug des Arbeitnehmers unmittelbar an das bei der Kasse versicherungspflichtige Beschäftigungsverhältnis des Arbeitnehmers anschließt oder ob der Arbeitnehmer zwischenzeitlich aus dem versicherungspflichtigen Beschäftigungsverhältnis ausgeschieden war.
+
+(2) Der Steigerungsbetrag beträgt für Beiträge, die für den Arbeitnehmer entrichtet worden sind, vor Vollendung von dessen
+
+| 21. Lebensjahr | 1,41 v. H., |
+| --- | --- |
+| 22. Lebensjahr | 1,37 v. H., |
+| 23. Lebensjahr | 1,34 v. H., |
+| 24. Lebensjahr | 1,30 v. H., |
+| 25. Lebensjahr | 1,27 v. H., |
+| 26. Lebensjahr | 1,23 v. H., |
+| 27. Lebensjahr | 1,20 v. H., |
+| 28. Lebensjahr | 1,17 v. H., |
+| 29. Lebensjahr | 1,14 v. H., |
+| 30. Lebensjahr | 1,11 v. H., |
+| 31. Lebensjahr | 1,08 v. H., |
+| 32. Lebensjahr | 1,05 v. H., |
+| 33. Lebensjahr | 1,02 v. H., |
+| 34. Lebensjahr | 1,00 v. H., |
+| 35. Lebensjahr | 0,97 v. H., |
+| 36. Lebensjahr | 0,94 v. H., |
+| 37. Lebensjahr | 0,92 v. H., |
+| 38. Lebensjahr | 0,89 v. H., |
+| 39. Lebensjahr | 0,87 v. H., |
+| 40. Lebensjahr | 0,85 v. H., |
+| 41. Lebensjahr | 0,82 v. H., |
+| 42. Lebensjahr | 0,80 v. H., |
+| 43. Lebensjahr | 0,78 v. H., |
+| 44. Lebensjahr | 0,76 v. H., |
+| 45. Lebensjahr | 0,74 v. H., |
+| 46. Lebensjahr | 0,72 v. H., |
+| 47. Lebensjahr | 0,70 v. H., |
+| 48. Lebensjahr | 0,68 v. H., |
+| 49. Lebensjahr | 0,66 v. H., |
+| 50. Lebensjahr | 0,64 v. H., |
+| 51. Lebensjahr | 0,63 v. H., |
+| 52. Lebensjahr | 0,61 v. H., |
+| 53. Lebensjahr | 0,59 v. H., |
+| 54. Lebensjahr | 0,58 v. H., |
+| 55. Lebensjahr | 0,56 v. H., |
+| 56. Lebensjahr | 0,54 v. H., |
+| 57. Lebensjahr | 0,53 v. H., |
+| 58. Lebensjahr | 0,51 v. H., |
+| 59. Lebensjahr | 0,50 v. H., |
+| 60. Lebensjahr | 0,48 v. H., |
+| 61. Lebensjahr | 0,47 v. H., |
+| 62. Lebensjahr | 0,45 v. H., |
+| 63. Lebensjahr | 0,44 v. H., |
+| 64. Lebensjahr | 0,42 v. H., |
+| 65. Lebensjahr | 0,41 v. H., |
+| 66. Lebensjahr | 0,40 v. H., |
+| 67. Lebensjahr | 0,40 v. H., |
+| 68. Lebensjahr | 0,39 v. H. |
+
+Die für ein Kalenderjahr entrichteten Beiträge werden einheitlich mit dem Steigerungsbetrag bewertet, der für das Lebensjahr maßgeblich ist, das der Versicherte in diesem Kalenderjahr vollendet.
 
 (3) Für jeden Kalendermonat, in dem die Altersrente nach Vollendung des 60. Lebensjahres und vor Vollendung des 68. Lebensjahres nicht in Anspruch genommen wird, erhöht sich die Rente um einen Zuschlag von 0,5 v. H.
 
@@ -570,6 +736,8 @@ b) die durch Vereinbarung mit ihrem Arbeitgeber Anspruch auf betriebliche Alters
 
 c) die durch Vereinbarung gegenüber ihrem Arbeitgeber Anspruch auf Beiträge des Arbeitgebers an die Abteilung Z 2002 der Kasse haben; dies gilt auch für Vorstandsmitglieder und Geschäftsführer.
 
+Soweit Arbeitnehmer von Verbänden oder der Kasse versichert werden, haben der Verband bzw. die Kasse für diese Versicherungsverhältnisse die Rechte und Pflichten eines beteiligten Arbeitgebers.
+
 (2) Eine Versicherungs- oder Zuführungspflicht besteht in der Abteilung Z 2002 auf Grund dieser Satzung nicht. Auch Mitglieder der Abteilungen A und A 2000 werden nur auf besonderen Antrag Mitglied der Abteilung Z 2002.
 
 (3) Die ordentliche Mitgliedschaft in der Abteilung Z 2002 erlischt mit dem Ausscheiden des Arbeitnehmers aus dem Dienst eines beteiligten Arbeitgebers sowie mit dem Ausscheiden des Arbeitgeber aus der Kasse. Satz 1 findet keine Anwendung, wenn
@@ -583,6 +751,8 @@ b) der Arbeitnehmer aus dem Dienst eines beteiligten Arbeitgebers in den Dienst 
 (5) Die ordentliche Mitgliedschaft in der Abteilung Z 2002 erlischt auch, wenn der kalenderjährliche Mindestbeitrag (§ 30 Abs. 1) trotz vorangehender schriftlicher Mahnung nicht bis zum 31. Dezember eines Kalenderjahres gezahlt worden ist; maßgeblich ist der Eingang des Beitrags bei der Kasse. Das Versicherungsverhältnis wird beitragsfrei fortgesetzt, sofern wenigstens ein Jahresmindestbeitrag geleistet wurde. Eine Beitragserstattung ist ausgeschlossen.
 
 (6) In den Fällen der Absätze 4 und 5 lebt die ordentliche Mitgliedschaft wieder auf, wenn der Arbeitnehmer dies bei der Kasse schriftlich beantragt und für das bei der Antragstellung laufende Kalenderjahr wenigstens den Jahresmindestbeitrag (§ 30 Abs. 1) entrichtet.
+
+(7) Die ordentliche Mitgliedschaft in der Abteilung Z 2002 erlischt ferner, wenn der Arbeitnehmer nach § 29d Versicherungsschutz gegen Erwerbsminderung gewählt hat und die Erwerbsminderung eintritt, bevor der Versicherungsschutz 36 Monate lang bestand und für wenigstens drei Kalenderjahre mit diesem Versicherungsschutz der Mindestbeitrag (§ 30 Abs. 1) gezahlt worden ist. Im Falle teilweiser oder voller Erwerbsminderung kann der Arbeitnehmer in entsprechender Anwendung von § 30c freiwillige Weiterversicherung mit eigenen Beiträgen beantragen; er hat dabei den gewählten Versicherungsschutz (§ 29a) um die Rente wegen Erwerbsminderung mit Wirkung zum Beginn des laufenden Kalenderjahres zu reduzieren. Wird freiwillige Weiterversicherung nicht beantragt, wird das Versicherungsverhältnis beitragsfrei fortgesetzt, sofern wenigstens ein Jahresmindestbeitrag (§ 30 Abs. 1) geleistet wurde. Eine Beitragserstattung und eine spätere freiwillige Weiterversicherung sind ausgeschlossen. Im Falle teilweiser Erwerbsminderung kann der Arbeitnehmer, sofern er im Dienst eines beteiligten Arbeitgebers bleibt, auch beantragen, die ordentliche Mitgliedschaft in der Abteilung Z 2002 fortzusetzen; er hat dabei den gewählten Versicherungsschutz (§ 29a) um die Rente wegen Erwerbsminderung mit Wirkung zum Beginn des laufenden Kalenderjahres zu reduzieren. Wird Fortsetzung der ordentlichen Mitgliedschaft nicht beantragt, wird das Versicherungsverhältnis beitragsfrei fortgesetzt, sofern wenigstens ein Jahresmindestbeitrag (§ 30 Abs. 1) geleistet wurde. Eine Beitragserstattung ist ausgeschlossen.
 
 (8) Die Mitglieder der Abteilung Z 2002, die ihr Versicherungsverhältnis mit eigenen Beiträgen freiwillig fortsetzen (§ 30c) oder deren Versicherungsverhältnis beitragsfrei fortgesetzt wird, sowie die Rentenempfänger, deren Verwaltung aus der Kasse ausgeschieden ist, sind außerordentliche Mitglieder im Sinne dieser Satzung.
 
@@ -614,11 +784,15 @@ b) der Arbeitnehmer aus dem Dienst eines beteiligten Arbeitgebers in den Dienst 
 
 (2) Die Höhe der Altersrente ergibt sich aus der Summe der bis zum Beginn der Rente für den Arbeitnehmer insgesamt entrichteten Beiträge einerseits und dem für den Zeitpunkt der jeweiligen Beitragszahlung maßgebenden Steigerungsbetrag (Verrentungsprozentsatz) andererseits. Zugeflossene Altersvorsorgezulagen (§§ 79 ff. EStG) stehen Beiträgen gleich, soweit sie nicht zurückgefordert werden.
 
+(3) Der Steigerungsbetrag (Verrentungsprozentsatz) für die entrichteten Beiträge ergibt sich aus den Tabellen 1a/1b, 2, 3a/3b und 4 (Anhang). Tabelle 1a ist auf männliche, Tabelle 1b auf weibliche Arbeitnehmer anzuwenden, deren Versicherungsschutz lediglich Altersrente umfasst (§ 29a Abs. 1). Tabelle 2 ist auf männliche und weibliche Arbeitnehmer anzuwenden, deren Versicherungsschutz Altersrente und Hinterbliebenenrente umfasst (§ 29a Abs. 2). Tabelle 3a ist auf männliche, Tabelle 3b auf weibliche Arbeitnehmer anzuwenden, deren Versicherungsschutz Altersrente und Rente wegen Erwerbsminderung umfasst (§ 29a Abs. 3). Tabelle 4 ist auf männliche und weibliche Arbeitnehmer anzuwenden, deren Versicherungsschutz Altersrente, Hinterbliebenenrente und Rente wegen Erwerbsminderung umfasst (§ 29a Abs. 4). Die in einem Kalenderjahr entrichteten Beiträge werden einheitlich mit dem Steigerungsbetrag (Verrentungsprozentsatz) bewertet, der für das Lebensjahr maßgeblich ist, das der Versicherte in diesem Kalenderjahr beginnt; dasselbe gilt für zugeflossene Altersvorsorgezulagen (§§ 79 ff. EStG), soweit sie nicht zurückgefordert werden. Maßgeblich ist der Eingang des Beitrags bzw. der Zulage bei der Kasse. Macht ein Arbeitnehmer von der Möglichkeit Gebrauch, den Umfang des Versicherungsschutzes im Laufe des Versicherungsverhältnisses auszuweiten (§ 29a Abs. 6), verbleibt es für die vor dem Wirksamwerden der Änderung liegenden Kalenderjahre bei der Anwendung der bis dahin maßgeblichen Tabelle.
+
 (4) Für jeden Kalendermonat, in dem die Altersrente nach Vollendung des 60. Lebensjahres und vor Vollendung des 68. Lebensjahres nicht in Anspruch genommen wird, erhöht sich die Rente um einen Zuschlag. Die Höhe dieses Zuschlags hängt ab von den Faktoren
 
 a) Umfang der versicherten Risiken (anwendbare Verrentungstabelle) und
 
 b) Alter des Versicherten zwischen Vollendung des 60. und des 68. Lebensjahres (für 60- bis 62-jährige, 63- bis 65-jährige und 66/67-jährige Versicherte jeweils unterschiedliche Stufen);
+
+die Höhe des Zuschlags ist aus der im Anhang abgedruckten Tabelle zu entnehmen.
 
 (4a) Soweit Altersrentenansprüche durch Beiträge erworben werden, die erst nach dem Kalenderjahr, in dem der Versicherte das 61. Lebensjahr beginnt, entrichtet werden, sind diese Rentenbausteine vor Anwendung der Zuschlagsregelung des Absatzes 4 nach Maßgabe von Satz 2 umzurechnen. Die in einem Kalenderjahr nach Satz 1 erworbenen Rentenbausteine sind einheitlich mit dem Umrechnungsfaktor zu bewerten, der für das Lebensjahr maßgeblich ist, das der Versicherte in diesem Kalenderjahr beginnt; der Umrechnungsfaktor (Prozentsatz) ist aus der im Anhang abgedruckten Tabelle zu entnehmen.
 
@@ -632,7 +806,81 @@ b) mit Ablauf des Monats, in dem dem Berechtigten eine Kapitalabfindung (§ 29f)
 
 (7) Stirbt der Arbeitnehmer vor Eintritt des Rentenfalls, so erhält diejenige natürliche Person, die die Kosten der Bestattung getragen hat, ein Sterbegeld in Höhe von zwölf Monatsbeträgen der Rente, die dem Arbeitnehmer im Zeitpunkt des Todes zugestanden hätte, höchstens aber in Höhe der gewöhnlichen Bestattungskosten. Stirbt der Arbeitnehmer als Rentner, so beträgt das Sterbegeld nach Satz 1 zwei Monatsbeträge der Rente; hat das Mitglied als Rentner noch nicht für zehn Monate Rente bezogen, so erhöht sich das Sterbegeld auf zwölf Monatsbeträge der Rente abzüglich der bereits bezogenen Rentenbeträge, höchstens jeweils aber in Höhe der gewöhnlichen Bestattungskosten. Das Sterbegeld nach diesem Absatz darf die von der Aufsichtsbehörde festgesetzte Höchstversicherungssumme bei Sterbekassen in ihrer jeweils gültigen Fassung nicht überschreiten.
 
+| Anhänge zu § 29b Abs. 3, 4 und 4a Steigerungsbeträge für den Tarif Z 2002 gemäß § 29b Abs. 3 (Verrentungsprozentsätze) |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | nur Altersrente | Alters- und Hinterbliebenenrente | Alters- und Invalidenrente | Alters-, Invaliden-und Hinterbliebenenrente |  |  |
+|  | Männer | Frauen | Männer und Frauen | Männer | Frauen | Männer und Frauen |
+| Tabelle |  |  |  |  |  |  |
+| X | 1A | 1B | 2 | 3A | 3B | 4 |
+| 21 | 1,72% | 1,45% | 1,37% | 1,58% | 1,35% | 1,28% |
+| 22 | 1,68% | 1,42% | 1,34% | 1,55% | 1,32% | 1,25% |
+| 23 | 1,65% | 1,39% | 1,31% | 1,51% | 1,29% | 1,22% |
+| 24 | 1,61% | 1,35% | 1,28% | 1,48% | 1,26% | 1,19% |
+| 25 | 1,58% | 1,32% | 1,25% | 1,45% | 1,23% | 1,16% |
+| 26 | 1,54% | 1,29% | 1,22% | 1,41% | 1,20% | 1,13% |
+| 27 | 1,51% | 1,26% | 1,19% | 1,38% | 1,17% | 1,11% |
+| 28 | 1,48% | 1,23% | 1,16% | 1,35% | 1,14% | 1,08% |
+| 29 | 1,44% | 1,20% | 1,13% | 1,32% | 1,11% | 1,05% |
+| 30 | 1,41% | 1,17% | 1,10% | 1,29% | 1,09% | 1,03% |
+| 31 | 1,38% | 1,14% | 1,07% | 1,26% | 1,06% | 1,00% |
+| 32 | 1,34% | 1,11% | 1,05% | 1,23% | 1,03% | 0,98% |
+| 33 | 1,31% | 1,09% | 1,02% | 1,20% | 1,01% | 0,95% |
+| 34 | 1,28% | 1,06% | 0,99% | 1,17% | 0,98% | 0,93% |
+| 35 | 1,25% | 1,03% | 0,97% | 1,14% | 0,96% | 0,91% |
+| 36 | 1,22% | 1,01% | 0,94% | 1,12% | 0,94% | 0,89% |
+| 37 | 1,19% | 0,98% | 0,92% | 1,09% | 0,91% | 0,86% |
+| 38 | 1,16% | 0,95% | 0,90% | 1,06% | 0,89% | 0,84% |
+| 39 | 1,13% | 0,93% | 0,87% | 1,04% | 0,87% | 0,82% |
+| 40 | 1,10% | 0,90% | 0,85% | 1,01% | 0,85% | 0,80% |
+| 41 | 1,07% | 0,88% | 0,83% | 0,99% | 0,83% | 0,78% |
+| 42 | 1,04% | 0,86% | 0,81% | 0,96% | 0,81% | 0,76% |
+| 43 | 1,02% | 0,83% | 0,78% | 0,94% | 0,78% | 0,74% |
+| 44 | 0,99% | 0,81% | 0,76% | 0,91% | 0,76% | 0,73% |
+| 45 | 0,96% | 0,79% | 0,74% | 0,89% | 0,75% | 0,71% |
+| 46 | 0,94% | 0,77% | 0,72% | 0,87% | 0,73% | 0,69% |
+| 47 | 0,91% | 0,74% | 0,70% | 0,85% | 0,71% | 0,67% |
+| 48 | 0,88% | 0,72% | 0,68% | 0,82% | 0,69% | 0,66% |
+| 49 | 0,86% | 0,70% | 0,66% | 0,80% | 0,67% | 0,64% |
+| 50 | 0,83% | 0,68% | 0,64% | 0,78% | 0,65% | 0,62% |
+| 51 | 0,81% | 0,66% | 0,63% | 0,76% | 0,64% | 0,61% |
+| 52 | 0,78% | 0,64% | 0,61% | 0,74% | 0,62% | 0,59% |
+| 53 | 0,76% | 0,62% | 0,59% | 0,72% | 0,60% | 0,58% |
+| 54 | 0,73% | 0,60% | 0,57% | 0,70% | 0,59% | 0,56% |
+| 55 | 0,71% | 0,58% | 0,56% | 0,68% | 0,57% | 0,55% |
+| 56 | 0,69% | 0,57% | 0,54% | 0,66% | 0,56% | 0,53% |
+| 57 | 0,66% | 0,55% | 0,52% | 0,64% | 0,54% | 0,52% |
+| 58 | 0,64% | 0,53% | 0,51% | 0,63% | 0,53% | 0,50% |
+| 59 | 0,62% | 0,51% | 0,49% | 0,61% | 0,51% | 0,49% |
+| 60 | 0,59% | 0,50% | 0,48% | 0,59% | 0,50% | 0,48% |
+| 61 | 0,57% | 0,48% | 0,46% | 0,57% | 0,48% | 0,46% |
+| 62 | 0,55% | 0,46% | 0,45% | 0,55% | 0,46% | 0,45% |
+| 63 | 0,54% | 0,45% | 0,43% | 0,54% | 0,45% | 0,43% |
+| 64 | 0,52% | 0,44% | 0,42% | 0,52% | 0,44% | 0,42% |
+| 65 | 0,51% | 0,43% | 0,41% | 0,51% | 0,43% | 0,41% |
+| 66 | 0,51% | 0,42% | 0,40% | 0,51% | 0,42% | 0,40% |
+| 67 | 0,50% | 0,41% | 0,40% | 0,50% | 0,41% | 0,40% |
+| 68 | 0,50% | 0,41% | 0,39% | 0,50% | 0,41% | 0,39% |
+
 X = Lebensjahr, das der Versicherte im Kalenderjahr der Beitragsentrichtung beginnt.
+
+| Tabelle für Zuschläge wegen späteren Rentenbeginns gemäß § 29b Abs. 4 |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Nichtinanspruchnahme der Rente im Alter | nur Altersrente | Alters- und Hinterbliebenenrente | Alters- und Invalidenrente | Alters-, Invaliden- und Hinterbliebenenrente |  |  |
+|  | Männer (Tab. 1A) | Frauen (Tab. 1B) | M. + F. (Tab. 2) | Männer (Tab. 3A) | Frauen (Tab. 3B) | M. + F. (Tab. 4) |
+| 60...62 | 0,61% | 0,51% | 0,49% | 0,61% | 0,51% | 0,49% |
+| 63...65 | 0,71% | 0,58% | 0,55% | 0,71% | 0,58% | 0,55% |
+| 66/67 | 0,81% | 0,65% | 0,62% | 0,81% | 0,65% | 0,62% |
+| Um den in der Tabelle jeweils genannten Prozentsatz erhöht sich die spätere Altersrente pro vollem Kalendermonat der Nichtinanspruchnahme einer zustehenden Altersrente. |  |  |  |  |  |  |
+| Tabelle für Umrechnungsfaktoren der Rentenbausteine gemäß § 29b Abs. 4a |  |  |  |  |  |  |
+| Lebensjahr, das der Versicherte im Kalenderjahr der Beitragsentrichtung beginnt | nur Altersrente | Alters- und Hinterbliebenenrente | Alters- und Invalidenrente | Alters-, Invaliden- und Hinterbliebenenrente |  |  |
+|  | Männer (Tab. 1A) | Frauen (Tab. 1B) | M. + F. (Tab. 2) | Männer (Tab. 3A) | Frauen (Tab. 3B) | M. + F. (Tab. 4) |
+| 62 | 98,77% | 99,89% | 100,11% | 98,77% | 99,89% | 100,11% |
+| 63 | 97,70% | 99,79% | 100,21% | 97,70% | 99,79% | 100,21% |
+| 64 | 96,75% | 99,70% | 100,31% | 96,75% | 99,70% | 100,31% |
+| 65 | 92,48% | 97,00% | 98,10% | 92,48% | 97,00% | 98,10% |
+| 66 | 91,16% | 96,44% | 97,74% | 91,16% | 96,44% | 97,74% |
+| 67 | 89,99% | 95,94% | 97,42% | 89,99% | 95,94% | 97,42% |
+| 68 | 84,50% | 91,85% | 93,37% | 84,50% | 91,85% | 93,37% |
 
 ### § 29c — Hinterbliebenenrente
 
@@ -648,7 +896,11 @@ b) die leiblichen und die an Kindes statt angenommenen Kinder des Arbeitnehmers.
 
 (4) Ein Anspruch auf Waisenrente besteht nicht,
 
-1. wenn die Waise bereits das 18. Lebensjahr vollendet hat; es sei denn, dass siea)über diesen Zeitpunkt hinaus sich in Schul- oder Berufsausbildung befindet und das 25. Lebensjahr noch nicht vollendet hat oder b)infolge körperlicher oder geistiger Gebrechen außer Stande ist, sich selbst zu unterhalten, dieser Zustand bereits bei Vollendung des 18. Lebensjahres bestanden hat und die Waise das 25. Lebensjahr noch nicht vollendet hat, über diesen Zeitpunkt hinaus sich in Schul- oder Berufsausbildung befindet und das 25. Lebensjahr noch nicht vollendet hat oder infolge körperlicher oder geistiger Gebrechen außer Stande ist, sich selbst zu unterhalten, dieser Zustand bereits bei Vollendung des 18. Lebensjahres bestanden hat und die Waise das 25. Lebensjahr noch nicht vollendet hat,
+1. wenn die Waise bereits das 18. Lebensjahr vollendet hat; es sei denn, dass sie
+
+a) über diesen Zeitpunkt hinaus sich in Schul- oder Berufsausbildung befindet und das 25. Lebensjahr noch nicht vollendet hat oder
+
+b) infolge körperlicher oder geistiger Gebrechen außer Stande ist, sich selbst zu unterhalten, dieser Zustand bereits bei Vollendung des 18. Lebensjahres bestanden hat und die Waise das 25. Lebensjahr noch nicht vollendet hat,
 
 2. wenn sie erst für ehelich erklärt oder an Kindes statt angenommen worden ist, nachdem der Arbeitnehmer das 60. Lebensjahr vollendet hatte.
 
@@ -658,13 +910,31 @@ b) die leiblichen und die an Kindes statt angenommenen Kinder des Arbeitnehmers.
 
 (7) War die Witwe bei Eintritt des Rentenfalls mehr als drei Jahre jünger als der Arbeitnehmer oder war der Witwer bei Eintritt des Rentenfalls weniger als vier Jahre älter als die Arbeitnehmerin, so verringert sich der Regelversorgungsprozentsatz von 60 v. H. auf
 
-a) 58 v. H.,wenndie Witwe höchstens vier Jahre jünger war bzw. der Witwer mindestens drei Jahre älter war, wenndie Witwe höchstens vier Jahre jünger war bzw. der Witwer mindestens drei Jahre älter war, wenndie Witwe höchstens vier Jahre jünger war bzw. der Witwer mindestens drei Jahre älter war, wenn die Witwe höchstens vier Jahre jünger war bzw. der Witwer mindestens drei Jahre älter war,
+a) 58 v. H.,
 
-b) 57 v. H.,wenndie Witwe höchstens fünf Jahre jünger war bzw. der Witwer mindestens zwei Jahre älter war, wenndie Witwe höchstens fünf Jahre jünger war bzw. der Witwer mindestens zwei Jahre älter war, wenndie Witwe höchstens fünf Jahre jünger war bzw. der Witwer mindestens zwei Jahre älter war, wenn die Witwe höchstens fünf Jahre jünger war bzw. der Witwer mindestens zwei Jahre älter war,
+wenn
 
-c) 55 v. H.,wenndie Witwe höchstens sechs Jahre jünger war bzw. der Witwer mindestens ein Jahr älter war, wenndie Witwe höchstens sechs Jahre jünger war bzw. der Witwer mindestens ein Jahr älter war, wenndie Witwe höchstens sechs Jahre jünger war bzw. der Witwer mindestens ein Jahr älter war, wenn die Witwe höchstens sechs Jahre jünger war bzw. der Witwer mindestens ein Jahr älter war,
+die Witwe höchstens vier Jahre jünger war bzw. der Witwer mindestens drei Jahre älter war,
 
-d) 54 v. H.,wenndie Witwe mehr als sechs Jahre jünger war bzw. der Witwer weniger als ein Jahr älter, gleichaltrig oder jünger war. wenndie Witwe mehr als sechs Jahre jünger war bzw. der Witwer weniger als ein Jahr älter, gleichaltrig oder jünger war. wenndie Witwe mehr als sechs Jahre jünger war bzw. der Witwer weniger als ein Jahr älter, gleichaltrig oder jünger war. wenn die Witwe mehr als sechs Jahre jünger war bzw. der Witwer weniger als ein Jahr älter, gleichaltrig oder jünger war.
+b) 57 v. H.,
+
+wenn
+
+die Witwe höchstens fünf Jahre jünger war bzw. der Witwer mindestens zwei Jahre älter war,
+
+c) 55 v. H.,
+
+wenn
+
+die Witwe höchstens sechs Jahre jünger war bzw. der Witwer mindestens ein Jahr älter war,
+
+d) 54 v. H.,
+
+wenn
+
+die Witwe mehr als sechs Jahre jünger war bzw. der Witwer weniger als ein Jahr älter, gleichaltrig oder jünger war.
+
+Maßgeblich ist die, ausgehend von den Geburtstagen, nach Jahren, Monaten und Tagen genau ermittelte Altersdifferenz zwischen Arbeitnehmer und Hinterbliebenem.
 
 (8) Auf die Hinterbliebenenrenten werden sonstige Einkünfte der Hinterbliebenen oder Leistungen Dritter an die Hinterbliebenen nicht angerechnet.
 
@@ -676,7 +946,11 @@ a) für jeden Bezugsberechtigten mit Ablauf des Monats, in dem er stirbt,
 
 b) für jede Witwe bzw. jeden Witwer mit dem Ende des Monats, in dem sie bzw. er sich verheiratet,
 
-c) für jede Waise mit Ablauf des Monats, in dem sie das 18. Lebensjahr vollendet; die Waisenrente wird jedoch auf Antrag weitergezahlt, wenn und solange die Waise1.über diesen Zeitpunkt hinaus sich in Schul- oder Berufsausbildung befindet und das 25. Lebensjahr noch nicht vollendet hat oder 2.infolge körperlicher oder geistiger Gebrechen außer Stande ist, sich selbst zu unterhalten, dieser Zustand bereits bei Vollendung des 18. Lebensjahres bestanden hat und die Waise das 25. Lebensjahr noch nicht vollendet hat oder über diesen Zeitpunkt hinaus sich in Schul- oder Berufsausbildung befindet und das 25. Lebensjahr noch nicht vollendet hat oder infolge körperlicher oder geistiger Gebrechen außer Stande ist, sich selbst zu unterhalten, dieser Zustand bereits bei Vollendung des 18. Lebensjahres bestanden hat und die Waise das 25. Lebensjahr noch nicht vollendet hat oder
+c) für jede Waise mit Ablauf des Monats, in dem sie das 18. Lebensjahr vollendet; die Waisenrente wird jedoch auf Antrag weitergezahlt, wenn und solange die Waise
+
+1. über diesen Zeitpunkt hinaus sich in Schul- oder Berufsausbildung befindet und das 25. Lebensjahr noch nicht vollendet hat oder
+
+2. infolge körperlicher oder geistiger Gebrechen außer Stande ist, sich selbst zu unterhalten, dieser Zustand bereits bei Vollendung des 18. Lebensjahres bestanden hat und die Waise das 25. Lebensjahr noch nicht vollendet hat oder
 
 d) mit Ablauf des Monats, in dem dem Berechtigten eine Kapitalabfindung (§ 29f) gezahlt worden ist.
 
@@ -700,15 +974,31 @@ d) mit Ablauf des Monats, in dem dem Berechtigten eine Kapitalabfindung (§ 29f)
 
 1. Vorruhestandsgeld,
 
-2. Krankengeld,a)das auf Grund einer Arbeitsunfähigkeit geleistet wird, die nach dem Beginn der Rente eingetreten ist, oder b)das auf Grund einer stationären Behandlung geleistet wird, die nach dem Beginn der Rente begonnen worden ist, das auf Grund einer Arbeitsunfähigkeit geleistet wird, die nach dem Beginn der Rente eingetreten ist, oder das auf Grund einer stationären Behandlung geleistet wird, die nach dem Beginn der Rente begonnen worden ist,
+2. Krankengeld,
 
-3. Versorgungskrankengeld,a)das auf Grund einer Arbeitsunfähigkeit geleistet wird, die nach dem Beginn der Rente eingetreten ist, oder b)das während einer stationären Behandlungsmaßnahme geleistet wird, wenn diesem ein nach Beginn der Rente erzieltes Arbeitsentgelt oder Arbeitseinkommen zugrunde liegt, das auf Grund einer Arbeitsunfähigkeit geleistet wird, die nach dem Beginn der Rente eingetreten ist, oder das während einer stationären Behandlungsmaßnahme geleistet wird, wenn diesem ein nach Beginn der Rente erzieltes Arbeitsentgelt oder Arbeitseinkommen zugrunde liegt,
+a) das auf Grund einer Arbeitsunfähigkeit geleistet wird, die nach dem Beginn der Rente eingetreten ist, oder
 
-4. Übergangsgeld,a)dem ein nach Beginn der Rente erzieltes Arbeitsentgelt oder Arbeitseinkommen zugrunde liegt oder b)das aus der gesetzlichen Unfallversicherung geleistet wird, und dem ein nach Beginn der Rente erzieltes Arbeitsentgelt oder Arbeitseinkommen zugrunde liegt oder das aus der gesetzlichen Unfallversicherung geleistet wird, und
+b) das auf Grund einer stationären Behandlung geleistet wird, die nach dem Beginn der Rente begonnen worden ist,
+
+3. Versorgungskrankengeld,
+
+a) das auf Grund einer Arbeitsunfähigkeit geleistet wird, die nach dem Beginn der Rente eingetreten ist, oder
+
+b) das während einer stationären Behandlungsmaßnahme geleistet wird, wenn diesem ein nach Beginn der Rente erzieltes Arbeitsentgelt oder Arbeitseinkommen zugrunde liegt,
+
+4. Übergangsgeld,
+
+a) dem ein nach Beginn der Rente erzieltes Arbeitsentgelt oder Arbeitseinkommen zugrunde liegt oder
+
+b) das aus der gesetzlichen Unfallversicherung geleistet wird, und
 
 5. den weiteren in § 18a Abs. 3 Satz 1 Nr. 1 des Vierten Sozialgesetzbuches genannten Sozialleistungen mit Ausnahme des Arbeitslosengeldes.
 
+Bei der Anrechnung ist das der Sozialleistung zugrunde liegende monatliche Arbeitsentgelt oder Arbeitseinkommen zu berücksichtigen.
+
 (8) Die Höhe der monatlichen Erwerbsminderungsrente ergibt sich aus der Summe der bis zum Beginn der Rente für den Arbeitnehmer entrichteten Beiträge und dem für den Zeitpunkt der jeweiligen Beitragseinzahlung maßgeblichen Steigerungsbetrag (Verrentungsprozentsatz) andererseits. Für die Rentenhöhe werden die entrichteten Beiträge und zugeflossenen Altersvorsorgezulagen (§§ 79 ff. EStG), soweit sie nicht zurückgefordert werden, nur insoweit berücksichtigt, als ihre Zahlung unter Einschluss der Rente wegen Erwerbsminderung erfolgt ist (§ 29a Abs. 3 und 4).
+
+(9) Der Steigerungsbetrag (Verrentungsprozentsatz) richtet sich nach Tabelle 3a/3b oder Tabelle 4 (Anhang). Tabelle 3a bzw. 3b findet Anwendung, soweit der Versicherungsschutz Altersrente und Rente wegen Erwerbsminderung umfasst. Tabelle 4 findet Anwendung, soweit der Versicherungsschutz Altersrente, Hinterbliebenenversorgung und Rente wegen Erwerbsminderung umfasst. Die in einem Kalenderjahr entrichteten Beiträge werden einheitlich mit dem Steigerungsbetrag bewertet, der für das Lebensjahr maßgeblich ist, das der Versicherte in diesem Kalenderjahr beginnt; dasselbe gilt für zugeflossene Altersvorsorgezulagen (§§ 79 ff. EStG), soweit sie nicht zurückgefordert werden. Maßgeblich ist der Eingang des Beitrags bzw. der Zulage bei der Kasse.
 
 (10) Im Falle einer Rente wegen teilweiser Erwerbsminderung beträgt die Höhe der Rente 50 v. H. der sich nach Absatz 8 und 9 ergebenden Rente.
 
@@ -750,7 +1040,7 @@ e) mit Ablauf des Monats, in dem dem Berechtigten eine Kapitalabfindung gezahlt 
 
 (5) Mit der Zahlung der Abfindung an den Arbeitnehmer bzw. Rentenberechtigten erlöschen alle Ansprüche gegen die Kasse aus dem Versicherungsverhältnis.
 
-(6) Auf Renten, die erstmals bereits vor dem 1. Januar 2005 gezahlt worden sind, findet § 20a in seiner bis zum 31. Dezember 2005 geltenden Fassung weiterhin Anwendung.
+(6) Auf Renten, die erstmals bereits vor dem 1. Januar 2005 gezahlt worden sind, findet § 20a in seiner bis zum 31. Dezember 2005 geltenden Fassung weiterhin Anwendung. -----
 
 *) Im Jahr 2005: 24,15 EUR monatlich (West), 20,30 EUR (Ost).
 
@@ -766,8 +1056,7 @@ Wird nach Bewilligung einer Rente durch die Kasse eine Altersvorsorgezulage (§�
 
 Der Anspruch auf Rente sowie der Anspruch auf Sterbegeld verjähren in fünf Jahren. Die Verjährung beginnt mit dem Schluss des Jahres, in welchem die Leistung verlangt werden kann. § 12 Abs. 2 und 3 des Versicherungsvertragsgesetzes gilt entsprechend.
 
-## 3.: Finanzierung der Versicherungsleistungen, 
-Altersvorsorgezulage
+## 3.: Finanzierung der Versicherungsleistungen, Altersvorsorgezulage
 
 ### § 30 — Mindest- und Höchstbeitrag, Beitragsleistung und Beitragsmeldung
 
@@ -785,11 +1074,13 @@ b) sich außerhalb dieser Satzung in sonstiger Weise zugunsten des Arbeitnehmers
 
 (5) Nach Bewilligung einer Rente durch die Kasse ist eine Beitragszahlung für das Kalenderjahr, in dem die Rente bewilligt wird, und für die folgenden Kalenderjahre nicht mehr möglich. § 29 Abs. 7 bleibt unberührt.
 
-(6) Die beteiligten Arbeitgeber sind verpflichtet, für jeden bei ihnen in einem Kalenderjahr beschäftigten Arbeitnehmer der Abteilung Z 2002 bis spätestens zum 15. Februar des Folgejahres in der von der Kasse vorgeschriebenen Form die Meldung nach § 5 Abs. 5 abzugeben.
+(6) Die beteiligten Arbeitgeber sind verpflichtet, für jeden bei ihnen in einem Kalenderjahr beschäftigten Arbeitnehmer der Abteilung Z 2002 bis spätestens zum 15. Februar des Folgejahres in der von der Kasse vorgeschriebenen Form die Meldung nach § 5 Abs. 5 abzugeben. ----- Erläuterungen zu § 30 Abs. 1 und Abs. 2:
 
 +) Im Jahr 2005: 181,13 Euro jährlich.
 
 ++) Im Jahr 2005: 4.992 Euro jährlich.
+
+Beide Werte gelten einheitlich für die alten und die neuen Bundesländer.
 
 ## 4.: Rechte der Arbeitnehmer der Abteilung Z 2002
 
@@ -820,6 +1111,8 @@ a) richtet sich die Unverfallbarkeit der Anwartschaft nach § 1b Abs. 1 und 3 Be
 b) kann für den Fall, dass der Arbeitnehmer vor Erreichen der Unverfallbarkeit seiner Anwartschaft aus dem Arbeitsverhältnis bei dem beteiligten Arbeitgeber ausscheidet, derjenige, der die Beiträge an die Kasse geleistet hat, unverzinste Erstattung der Beiträge beantragen, sofern die Kasse noch keine Renten- oder sonstigen Leistungen erbracht hat (§ 30d),
 
 c) wird dem aus dem Arbeitsverhältnis bei dem beteiligten Arbeitgeber ausgeschiedenen Arbeitnehmer, soweit kein Erstattungsantrag nach Buchstabe b) gestellt wird, das Recht zur freiwilligen Weiterversicherung in der Abteilung Z 2002 mit eigenen Beiträgen eingeräumt (§ 30c).
+
+Stellt der aus dem Arbeitsverhältnis bei dem beteiligten Arbeitgeber ausgeschiedene Arbeitnehmer weder einen Antrag auf Beitragserstattung noch einen Antrag auf freiwillige Weiterversicherung, wird das Versicherungsverhältnis mit den vom Arbeitnehmer an die Kasse geleisteten sonstigen Beiträgen beitragsfrei fortgesetzt. Dasselbe gilt für die von einem Dritten an die Kasse geleisteten sonstigen Beiträge, sofern der Dritte keinen Antrag auf Beitragserstattung stellt.
 
 ### § 30c — Freiwillige Weiterversicherung
 
@@ -933,8 +1226,7 @@ b) nur für Arbeitnehmer, die nach dem 31. Dezember 2005 durch einen an der Kass
 
 (3) Die am 31. Dezember 1975 laufenden Renten werden in gleicher Höhe weitergezahlt. Für die Gewährung und Berechnung von Hinterbliebenenrenten aus den übergeleiteten Versicherungsverhältnissen gelten die §§ 15, 19 und 20.
 
-## VI.: Bestimmungen über die Abwicklung von 
-Versicherungsverhältnissen
+## VI.: Bestimmungen über die Abwicklung von Versicherungsverhältnissen
 
 ### § 32 — Überleitungsbestimmungen und Versicherungsbedingungen der Abteilung C
 
@@ -962,8 +1254,7 @@ c) der Arbeitnehmer bei Aufnahme in die alte Abteilung C das 45. Lebensjahr bere
 
 (2) Die von der Ruhegeldkasse der Köln-Bonner Eisenbahnen AG übernommenen Versicherungsverhältnisse werden in der Abteilung H abgewickelt. Für diese Versicherungsverhältnisse gelten die in der Anlage XV festgesetzten Versicherungsbedingungen. Die Anlage ist Bestandteil dieser Satzung.
 
-## 1.: Pflichten der Versicherten und Hinterbliebenen, 
-Auskunftsanspruch und Rechte bei ruhendem Arbeitsverhältnis
+## 1.: Pflichten der Versicherten und Hinterbliebenen, Auskunftsanspruch und Rechte bei ruhendem Arbeitsverhältnis
 
 ### § 34 — Anzeige-, Abtretungs- und Auskunftspflichten
 
@@ -987,8 +1278,7 @@ Auskunftsanspruch und Rechte bei ruhendem Arbeitsverhältnis
 
 Falls der Arbeitnehmer bei fortbestehendem Arbeitsverhältnis kein Entgelt erhält, hat er das Recht, die Versicherung mit eigenen Beiträgen fortzusetzen; der Antrag auf freiwillige Weiterversicherung muss binnen drei Monaten nach Beginn des Ruhens des Arbeitsverhältnisses bei der Kasse gestellt werden; § 35 Abs. 1 Satz 2 bis 5 gilt entsprechend. Der Arbeitgeber steht auch für die Leistungen aus diesen Beiträgen ein.
 
-## 2.: Rechte der Versicherten beim Ausscheiden aus dem
-Dienst eines beteiligten Arbeitgebers
+## 2.: Rechte der Versicherten beim Ausscheiden aus dem Dienst eines beteiligten Arbeitgebers
 
 ### § 35 — Freiwillige Weiterversicherung
 
@@ -1016,13 +1306,68 @@ d) wenn sie eine Beitragszeit von 35 Jahren und das 63. Lebensjahr bzw. wenn der
 
 ### § 36 — Beitragsfreie Versicherung
 
+(1) Versicherte der Abteilung A können bei ihrem Ausscheiden aus der ordentlichen Mitgliedschaft anstelle der freiwilligen Weiterversicherung binnen drei Monaten nach dem Zugang des Informationsschreibens der Kasse (§ 37a Abs. 1) eine beitragsfreie Versicherung beantragen, sofern sie die Voraussetzungen des § 16b oder die Wartezeit von 60 Beitragsmonaten bei ihrem Ausscheiden bereits erfüllt haben. Die Wartezeit von 60 Beitragsmonaten kann auch durch freiwillige Weiterversicherung erfüllt werden. Versicherte der Abteilung A 2000, die nicht die Voraussetzungen des § 16b erfüllen, können bei ihrem Ausscheiden aus der ordentlichen Mitgliedschaft statt der freiwilligen Weiterversicherung binnen drei Monaten nach dem Zugang des Informationsschreibens der Kasse (§ 37a Abs. 1) eine beitragsfreie Versicherung beantragen.
+
 (2) In der Abteilung A errechnet sich die Jahresrente der beitragsfrei Versicherten aus Steigerungsbeiträgen. Die für ein Kalenderjahr entrichteten Beiträge werden einheitlich mit dem Steigerungsbetrag bewertet, der für das Lebensjahr maßgeblich ist, das der Versicherte in diesem Kalenderjahr beginnt; dasselbe gilt für zugeflossene Altersvorsorgezulagen (§§ 79 ff. EStG), soweit sie nicht zurückgefordert werden; maßgeblich ist das Kalenderjahr des Eingangs der Zulage bei der Kasse. Die Monatsrente dieser Versicherten ergibt sich getrennt für die Ansprüche auf Grund von Beiträgen bis zum 31. Dezember 1999 und für die Ansprüche auf Grund von Beiträgen ab dem 1. Januar 2000. Für den Zeitpunkt der Beitragsfreistellung wird der Barwert der zum 31. Dezember 1999 erreichten Anwartschaften und die Deckungsrückstellung unter Berücksichtigung der geleisteten und erwarteten Beiträge ab dem 1. Januar 2000 errechnet. Beide Teilbeträge werden einschließlich der entsprechenden erreichten Leistungserhöhungen auf Grund der Überschussbeteiligung der folgenden Tabelle in Rentenansprüche umgerechnet:
+
+|  | Rentenanspruch |  |
+| --- | --- | --- |
+|  | aus Beitragszahlung bis 31. Dezember 1999 | aus Beitragszahlung ab 1. Januar 2000 |
+| bis zum 21. Lebensjahr | 1,58 v. H. | 1,65 v. H. |
+| bis zum 22. Lebensjahr | 1,54 v. H. | 1,61 v. H. |
+| bis zum 23. Lebensjahr | 1,50 v. H. | 1,56 v. H. |
+| bis zum 24. Lebensjahr | 1,46 v. H. | 1,52 v. H. |
+| bis zum 25. Lebensjahr | 1,42 v. H. | 1,48 v. H. |
+| bis zum 26. Lebensjahr | 1,38 v. H. | 1,44 v. H. |
+| bis zum 27. Lebensjahr | 1,35 v. H. | 1,41 v. H. |
+| bis zum 28. Lebensjahr | 1,31 v. H. | 1,37 v. H. |
+| bis zum 29. Lebensjahr | 1,28 v. H. | 1,33 v. H. |
+| bis zum 30. Lebensjahr | 1,24 v. H. | 1,30 v. H. |
+| bis zum 31. Lebensjahr | 1,21 v. H. | 1,26 v. H. |
+| bis zum 32. Lebensjahr | 1,18 v. H. | 1,23 v. H. |
+| bis zum 33. Lebensjahr | 1,15 v. H. | 1,20 v. H. |
+| bis zum 34. Lebensjahr | 1,12 v. H. | 1,17 v. H. |
+| bis zum 35. Lebensjahr | 1,09 v. H. | 1,13 v. H. |
+| bis zum 36. Lebensjahr | 1,06 v. H. | 1,10 v. H. |
+| bis zum 37. Lebensjahr | 1,03 v. H. | 1,07 v. H. |
+| bis zum 38. Lebensjahr | 1,00 v. H. | 1,05 v. H. |
+| bis zum 39. Lebensjahr | 0,97 v. H. | 1,02 v. H. |
+| bis zum 40. Lebensjahr | 0,95 v. H. | 0,99 v. H. |
+| bis zum 41. Lebensjahr | 0,92 v. H. | 0,96 v. H. |
+| bis zum 42. Lebensjahr | 0,90 v. H. | 0,94 v. H. |
+| bis zum 43. Lebensjahr | 0,87 v. H. | 0,91 v. H. |
+| bis zum 44. Lebensjahr | 0,85 v. H. | 0,89 v. H. |
+| bis zum 45. Lebensjahr | 0,83 v. H. | 0,86 v. H. |
+| bis zum 46. Lebensjahr | 0,81 v. H. | 0,84 v. H. |
+| bis zum 47. Lebensjahr | 0,78 v. H. | 0,82 v. H. |
+| bis zum 48. Lebensjahr | 0,76 v. H. | 0,80 v. H. |
+| bis zum 49. Lebensjahr | 0,74 v. H. | 0,77 v. H. |
+| bis zum 50. Lebensjahr | 0,72 v. H. | 0,75 v. H. |
+| bis zum 51. Lebensjahr | 0,70 v. H. | 0,73 v. H. |
+| bis zum 52. Lebensjahr | 0,68 v. H. | 0,71 v. H. |
+| bis zum 53. Lebensjahr | 0,66 v. H. | 0,69 v. H. |
+| bis zum 54. Lebensjahr | 0,64 v. H. | 0,67 v. H. |
+| bis zum 55. Lebensjahr | 0,63 v. H. | 0,66 v. H. |
+| bis zum 56. Lebensjahr | 0,61 v. H. | 0,64 v. H. |
+| bis zum 57. Lebensjahr | 0,59 v. H. | 0,62 v. H. |
+| bis zum 58. Lebensjahr | 0,58 v. H. | 0,60 v. H. |
+| bis zum 59. Lebensjahr | 0,56 v. H. | 0,59 v. H. |
+| bis zum 60. Lebensjahr | 0,54 v. H. | 0,57 v. H. |
+| bis zum 61. Lebensjahr | 0,53 v. H. | 0,55 v. H. |
+| bis zum 62. Lebensjahr | 0,51 v. H. | 0,53 v. H. |
+| bis zum 63. Lebensjahr | 0,49 v. H. | 0,51 v. H. |
+| bis zum 64. Lebensjahr | 0,47 v. H. | 0,49 v. H. |
+| bis zum 65. Lebensjahr | 0,46 v. H. | 0,47 v. H. |
+
+Dies gilt nicht, sofern die ordentliche Mitgliedschaft dadurch beendet worden ist, dass der Versicherte
 
 a) auf Grund gesetzlicher Vorschriften oder auf Grund von Tarifverträgen, die für den gleichen Personenkreis gleichartige Regelungen treffen, aus seiner Beschäftigung ausscheiden musste, sofern er aus demselben Grund auch aus dem Arbeitsverhältnis ausgeschieden ist,
 
 b) auf Grund einer von dem beteiligten Arbeitgeber aus betrieblichen Gründen ausgesprochenen Kündigung oder auf Grund eines von dem beteiligten Arbeitgeber aus nicht verhaltensbedingten Gründen veranlassten Auflösungsvertrages aus dem Arbeitsverhältnis ausgeschieden ist, sofern er im Zeitpunkt der Beendigung des Arbeitsverhältnisses das 58. Lebensjahr vollendet und mindestens 240 Beitragsmonate zurückgelegt hatte,
 
 c) auf Grund eines für den beteiligten Arbeitgeber geltenden Tarifvertrages im Sinne des Vorruhestandsgesetzes aus dem Arbeitsverhältnis ausgeschieden ist und bis zum Vorliegen der Voraussetzungen des Rentenanspruchs (§ 12) ununterbrochen einen Anspruch auf Vorruhestandsleistungen hatte.
+
+In diesen Fällen wird die Rente gemäß § 16 berechnet.
 
 (2a) Im Falle einer Rente wegen teilweiser Erwerbsminderung (§§ 43, 240 SGB VI) beträgt die Höhe der monatlichen Rente 50 v. H. des nach Absatz 2 errechneten monatlichen Rentenanspruchs.
 
@@ -1080,7 +1425,7 @@ c) auf Grund eines für den beteiligten Arbeitgeber geltenden Tarifvertrages im 
 
 (6) Der Arbeitnehmer ist in dem Informationsschreiben der Kasse nach § 37a auch auf seine Rechte nach diesem Paragrafen und auf die Einjahresfrist hinzuweisen.
 
-(7) Eine weitergehende einvernehmliche Übertragung von Übertragungswerten von der Kasse auf einen anderen Versorgungsträger gemäß § 4 Abs. 2 BetrAVG ist ausgeschlossen.
+(7) Eine weitergehende einvernehmliche Übertragung von Übertragungswerten von der Kasse auf einen anderen Versorgungsträger gemäß § 4 Abs. 2 BetrAVG ist ausgeschlossen. -----
 
 *) Im Jahr 2005: 62.400 EUR.
 
@@ -1401,9 +1746,69 @@ Diese Fassung der Satzung tritt mit Wirkung vom 1. Januar 2006 in Kraft.
 ## XI.: Anhang
 
 
+Weitergeltende Bestimmungen der bis zum 30. Juni 1967 gültigen Satzungsfassung
+
+§ 16
+
+Höhe der Rente
+
+(1) Die Höhe der Rente ist abhängig
+
+1. von den rentenfähigen Einkommen,
+
+2. von der Dauer des Versicherungsverhältnisses,
+
+3. davon, ob das Mitglied aus der gesetzlichen Rentenversicherung
+
+a) keine Rente oder nur eine Rente wegen Berufsunfähigkeit oder
+
+b) eine Rente wegen Erwerbsunfähigkeit oder wegen Vollendung des 65. Lebensjahres erhält.
+
 (2) Das rentenfähige Einkommen ist das zuletzt versicherte Einkommen. Sind von diesem noch nicht mindestens ein Jahr lang Beiträge entrichtet, so ist das vorher versicherte Einkommen maßgebend, wenn dieses niedriger ist. Ist die letzte Einkommenserhöhung durch ein planmäßiges Aufrücken innerhalb einer bestimmten Besoldungs- oder Tarifgruppe hervorgerufen, so wird das zuletzt versicherte Einkommen bereits nach einer Beitragszeit von 6 Monaten berücksichtigt. Ist die letzte Einkommenserhöhung durch allgemeine Gehalts- oder Lohnerhöhungen hervorgerufen oder wird das Mitglied durch einen Betriebsunfall oder einen anderen unverschuldeten Unfall dienstunfähig, so wird das letzte Einkommen ohne Wartezeit berücksichtigt. Das Gleiche gilt bei der Berechnung der Hinterbliebenenrente eines im Dienst verstorbenen Mitgliedes.
 
 (3) Die Dauer des Versicherungsverhältnisses richtet sich nach der Zahl der Monate, für die Beiträge entrichtet worden sind. Es werden nur volle Beitragsjahre gerechnet. Ein Rest von mehr als 6 Monaten gilt als ein weiteres Beitragsjahr.
+
+§ 17
+
+Die Rentenstaffeln
+
+(1) Die Rente beträgt in Hundertsätzen des rentenfähigen Einkommens
+
+| Bei Aufnahme im Alter bis zu gemäß § 16 Abs. 1 Ziff. 3 nach einer Versicherungsdauer von ... Jahren | 23 | 28 | 32 | 37 | 60 Jahren |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| a) | b) | a) | b) | a) | b) | a) | b) | a) | b) |  |
+| 5 bis 10 | 10 | 5 | 8,5 | 4,25 | 7,5 | 3,75 | 7 | 3,5 | 6,6 | 3,3 |
+| 11 | 12 | 6 | 10,2 | 5,1 | 9 | 4,5 | 8,4 | 4,2 | 7,9 | 4 |
+| 12 | 14 | 7 | 11,9 | 5,95 | 10,5 | 5,25 | 9,8 | 4,9 | 9,25 | 4,6 |
+| 13 | 16 | 8 | 13,6 | 6,8 | 12 | 6 | 11,2 | 5,6 | 10,5 | 5,3 |
+| 14 | 18 | 9 | 15,3 | 7,65 | 13,5 | 6,75 | 12,6 | 6,3 | 11,9 | 5,95 |
+| 15 | 20 | 10 | 17 | 8,5 | 15 | 7,5 | 14 | 7 | 13,2 | 6,6 |
+| 16 | 21 | 11 | 17,85 | 9,35 | 15,75 | 8,25 | 14,7 | 7,7 | 13,9 | 7,25 |
+| 17 | 22 | 12 | 18,7 | 10,2 | 16,5 | 9 | 15,4 | 8,4 | 14,5 | 7,9 |
+| 18 | 23 | 13 | 19,55 | 11 | 17,25 | 9,75 | 16,1 | 9,1 | 15,2 | 8,6 |
+| 19 | 24 | 14 | 20,4 | 11,9 | 18 | 10,5 | 16,8 | 9,8 | 15,8 | 9,25 |
+| 20 | 25 | 15 | 21,25 | 12,75 | 18,75 | 11,25 | 17,5 | 10,5 | 16,5 | 9,9 |
+| 21 | 26 | 16 | 22,1 | 13,6 | 19,5 | 12 | 18,2 | 11,2 | 17,15 | 10,55 |
+| 22 | 27 | 17 | 22,95 | 14,45 | 20,25 | 12,75 | 18,9 | 11,9 | 17,8 | 11,2 |
+| 23 | 28 | 18 | 23,8 | 15,3 | 21 | 13,5 | 19,6 | 12,6 | 18,5 | 11,9 |
+| 24 | 29 | 19 | 24,65 | 16,15 | 21,75 | 14,25 | 20,3 | 13,3 | 19,15 | 12,5 |
+| 25 | 30 | 20 | 25,5 | 17 | 22,5 | 15 | 21 | 14 | 19,8 | 13,2 |
+| 26 | 31 | 21 | 26,35 | 17,85 | 23,25 | 15,75 | 21,7 | 14,7 | 20 | 13,5 |
+| 27 | 32 | 22 | 27,2 | 18,7 | 24 | 16,5 | 22,4 | 15,4 | ... | ... |
+| 28 | 33 | 23 | 28,05 | 19,55 | 24,75 | 17,25 | 23,1 | 16,1 | ... | ... |
+| 29 | 34 | 24 | 28,9 | 20,4 | 25,5 | 18 | 23,8 | 16,8 | ... | ... |
+| 30 | 35 | 25 | 29,75 | 21,25 | 26,25 | 18,75 | 24,5 | 17,5 | ... | ... |
+| 31 | 36 | 26 | 30,6 | 22,1 | 27 | 19,5 | ... | ... | ... | ... |
+| 32 | 37 | 27 | 31,45 | 22,95 | 27,75 | 20,25 | ... | ... | ... | ... |
+| 33 | 38 | 28 | 32,3 | 23,8 | 28,5 | 21 | ... | ... | ... | ... |
+| 34 | 39 | 29 | 33,15 | 24,65 | 29,25 | 21,75 | ... | ... | ... | ... |
+| 35 | 40 | 30 | 34 | 25,5 | 30 | 22,5 | ... | ... | ... | ... |
+
+§ 21
+
+Der Gesamtbeitrag bei der Aufnahme
+
+(1) Der Gesamtbeitrag beträgt 6 vom Hundert des bei der Aufnahme versicherungsfähigen Einkommens.
 
 (2) Das versicherungsfähige Einkommen ist
 
@@ -1415,23 +1820,147 @@ c) bei Lohnempfängern das auf volle 5,- DM auf- oder abgerundete Einkommen für
 
 (3) Das versicherungsfähige Einkommen kann in besonderen Fällen auf Antrag des Mitgliedes und der Verwaltung anderweitig festgesetzt werden.
 
+§ 22
+
+Der Gesamtbeitrag bei Einkommensänderungen nach der Aufnahme
+
+(1) Tritt während der Dauer des Versicherungsverhältnisses eine Erhöhung oder Herabsetzung des versicherungsfähigen Einkommens ein, so ist der Gesamtbeitrag neu festzusetzen.
+
 (2) Bei einer Erhöhung des versicherungsfähigen Einkommens ist zu dem bisherigen Gesamtbeitrag ein Zuschlag zuzuschlagen, dessen Höhe von dem Alter des Mitgliedes und der Versicherungsdauer im Zeitpunkt der Einkommenserhöhung abhängt. Die Höhe des Zuschlages wird von dem Kuratorium auf Grund eines versicherungsmathematischen Gutachtens festgesetzt. Der Beschluss bedarf der Genehmigung der Aufsichtsbehörde.
 
 (3) Bei einer Herabsetzung des versicherungsfähigen Einkommens ist der Gesamtbeitrag von dem Zeitpunkt ab, von dem ab die Einkommensherabsetzung eingetreten ist, neu zu berechnen. Ist das neue versicherungsfähige Einkommen niedriger als das bei der Aufnahme versicherungsfähige Einkommen oder diesem gleich, so beträgt der Gesamtbeitrag 6 vom Hundert des neuen versicherungsfähigen Einkommens. Ist das neue versicherungsfähige Einkommen höher als das bei der Aufnahme versicherungsfähige Einkommen, so beträgt der Gesamtbeitrag 6 vom Hundert des bei der Aufnahme versicherungsfähigen Einkommens zuzüglich eines Zuschlages nach Absatz 2, wobei das Alter des Mitgliedes und die Versicherungsdauer in dem Zeitpunkt maßgebend sind, von dem ab dasselbe Einkommen oder ein höheres Einkommen bereits früher versichert worden ist.
 
+§ 23
+
+Verteilung des Gesamtbeitrages
+
+Von dem Gesamtbeitrag trägt das Mitglied 5/12, die Verwaltung 7/12.
+
+§ 24
+
+Beschränkung des versicherungsfähigen Einkommens und Weiterversicherung eines höheren Einkommens
+
+(1) Das Mitglied oder die Verwaltung können den Ausschluss einer Erhöhung des versicherungsfähigen Einkommens von der Versicherung binnen 3 Monaten nach Eintritt der Einkommenserhöhung beantragen, wenn durch diese Erhöhung der Gesamtbeitrag auf mehr als 10 vom Hundert des versicherungsfähigen Einkommens ansteigt. Dem Antrag der Verwaltung ist nicht zu entsprechen, wenn das Mitglied sich verpflichtet, den über 10 vom Hundert des versicherungsfähigen Einkommens hinausgehenden Gesamtbeitragsteil selbst zu tragen.
+
 (2) Bei einer Herabsetzung des versicherungsfähigen Einkommens kann das Mitglied binnen drei Monaten nach Eintritt der Herabsetzung die Weiterversicherung des bisherigen Einkommens beantragen. Das Mitglied muss in diesem Falle neben dem Mitgliedsbeitrag den Unterschied zwischen dem Gesamtbeitrag von dem alten und dem neuen versicherungsfähigen Einkommen übernehmen.
+
+§ 25
+
+Nachversicherung
+
+Binnen 3 Monaten nach der Aufnahme kann die Nachversicherung von Zeiten vor der Aufnahme beantragt werden, wenn der Gesundheitszustand des Mitgliedes keinen vorzeitigen Eintritt der Dienstunfähigkeit befürchten lässt. Für die nachzuversichernde Zeit ist der bei der Aufnahme fällige Gesamtbeitrag mit Zins und Zinseszins von 4 1/2 vom Hundert nachzuzahlen.
+
+§ 26
+
+Erstattungspflichten der Verwaltungen
+
+(1) Lehnt eine Verwaltung die Beschäftigung eines dienstunfähig gewordenen Mitgliedes, das jedoch noch nicht berufsunfähig ist, in einer anderen Stellung ab, so ist sie verpflichtet, der Kasse ein Fünftel der fälligen Rente zu erstatten. Die Erstattungspflicht fällt fort, wenn das Mitglied berufs- oder erwerbsunfähig geworden ist oder das 65. Lebensjahr vollendet hat.
 
 (2) Ist von der Kasse einem Mitglied gemäß § 12 Abs. 1d eine Rente zu zahlen, so hat die Verwaltung, die das Mitglied entlassen hat, der Kasse den Kapitalwert der Rente bis zum 65. Lebensjahr des Mitgliedes zu erstatten. Die Kasse kann die laufende Erstattung der Rente durch die Verwaltung zulassen, wenn diese trotz der Stilllegung des Betriebes fortbesteht und die Erfüllung der Erstattungspflicht gesichert ist.
 
 ## XII.: Anlage zu § 57 der Satzung
 
 
+1. Beschluss der außerordentlichen Hauptversammlung vom 28. März 1973: Die am 31. Dezember 1972 in der Abteilung A erworbenen Anwartschaften und laufenden Renten werden mit Wirkung vom 1. Januar 1973 in der Weise angehoben, dass die erworbenen Anwartschaften und Rentenanteile, die durch Beiträge erdient worden sind, die vor dem 1. Juli 1967 entrichtet sind, um 15 v. H., die übrigen um 5 v. H. angehoben werden. 2. Beschluss der ordentlichen Hauptversammlung vom 6. November 1975: Die am 31. Dezember 1974 laufenden Renten und erworbenen Anwartschaften der Abteilungen A bis C und G 2 werden mit Wirkung vom 1. Januar 1976 um 6 v. H., die der Abteilung G 1 um 8 v. H. angehoben. 3. Beschluss der ordentlichen Hauptversammlung vom 13. November 1981: Mit Wirkung vom 1. Januar 1982 werden die am 31. Dezember 1980 laufenden Renten
+
 a) in der Abteilung G 1 um 25 v. H.,
 
 b) in der Abteilung G 2 um 8 v. H.
 
+angehoben. 4. Beschluss des Kuratoriums vom 16. November 1982: Mit Wirkung vom 1. Januar 1983 werden die am 31. Dezember 1982 laufenden Renten in der Abteilung A,
+
+a) soweit der Rentenbeginn vor dem 1. Januar 1978 liegt, um 22 v. H.,
+
+b) soweit der Rentenbeginn nach dem 31. Dezember 1977 und vor dem 1. Januar 1982 liegt, um 6 v. H.
+
+angehoben. 5. Beschluss der ordentlichen Hauptversammlung vom 16. November 1984:
+
+a) Die am 31. Dezember 1983 laufenden Renten und bestehenden Anwartschaften in der Abteilung A werden zum 1. Januar 1985 um 5 v. H. erhöht.
+
+b) Die am 31. Dezember 1983 laufenden Renten in der Abteilung G 1 werden zum 1. Januar 1985 um 10 v. H. erhöht.
+
+6. Beschluss der ordentlichen Hauptversammlung vom 27. November 1987:
+
+a) Die am 31. Dezember 1986 laufenden Renten und bestehenden Anwartschaften in der Abteilung A werden zum 1. Januar 1988 um 4,5 v. H. erhöht.
+
+b) Die am 31. Dezember 1986 laufenden Renten in der Abteilung G 1 werden zum 1. Januar 1988 um 16,0 v. H. erhöht.
+
+c) Die am 31. Dezember 1986 laufenden Renten und bestehenden Anwartschaften in der Abteilung G 2 werden zum 1. Januar 1988 um 2,0 v. H. erhöht.
+
+7. Beschluss der ordentlichen Hauptversammlung vom 29. November 1990:
+
+a) Die am 31. Dezember 1989 laufenden Renten und bestehenden Anwartschaften in der Abteilung A werden zum 1. Januar 1991 um 10,0 v. H. erhöht.
+
+b) Die am 31. Dezember 1989 laufenden Renten in der Abteilung G 1 werden zum 1. Januar 1991 um 10,0 v. H. erhöht.
+
+c) Die am 31. Dezember 1989 laufenden Renten und bestehenden Anwartschaften in der Abteilung G 2 werden zum 1. Januar 1991 um 10,0 v. H. erhöht.
+
+8. Beschluss der ordentlichen Hauptversammlung vom 25. November 1993:
+
+a) Die am 31. Dezember 1992 laufenden Renten und bestehenden Anwartschaften der Abteilung A werden mit Wirkung vom 1. Januar 1994 um 9,5 v. H. erhöht.
+
+b) Die am 31. Dezember 1992 laufenden Renten der Abteilung G 1 werden mit Wirkung vom 1. Januar 1993 um 14 v. H. erhöht.
+
+c) Die am 31. Dezember 1992 laufenden Renten und bestehenden Anwartschaften der Abteilung G 2 werden mit Wirkung vom 1. Januar 1993 um 14 v. H. erhöht.
+
+d) Die am 31. Dezember 1992 laufenden Renten der Abteilung H 1 werden zum 1. Januar 1994 um 8,5 v. H. erhöht.
+
+e) Die am 31. Dezember 1992 laufenden Renten und bestehenden Anwartschaften der Abteilung H 2 werden zum 1. Januar 1994 um 8,5 v. H. erhöht.
+
+9. Beschluss der ordentlichen Hauptversammlung vom 22. November 1996:
+
+a) Die am 31. Dezember 1995 bestehenden Anwartschaften der Abteilung A werden zum 1. Januar 1997 um 5,0 v. H. erhöht;
+
+b) die am 31. Januar 1995 laufenden Renten der Abteilung A werden zum 1. Januar 1997 um 6,5 v. H. erhöht;
+
+c) die am 31. Dezember 1995 laufenden Renten der Abteilung G 1 werden mit Wirkung zum 1. Januar 1997 um 13,0 v. H. erhöht;
+
+d) die am 31. Dezember 1995 laufenden Renten und bestehenden Anwartschaften der Abteilung G 2 werden mit Wirkung zum 1. Januar 1997 um 20,0 v. H. erhöht;
+
+e) die am 31. Dezember 1995 laufenden Renten der Abteilung H 1 werden zum 1. Januar 1997 um 21,0 v. H. erhöht;
+
+f) die am 31. Dezember 1995 laufenden Renten und bestehenden Anwartschaften der Abteilung H 2 werden zum 1. Januar 1997 um 12,0 v. H. erhöht.
+
+10. Beschluss der ordentlichen Hauptversammlung vom 12. November 1999:
+
+a) Die am 31. Dezember 1998 bestehenden Anwartschaften und laufenden Renten der Abteilung A werden zum 1. Januar 2000 um 1,5 v. H. erhöht;
+
+b) die am 31. Dezember 1998 laufenden Renten der Abteilung G 1 werden mit Wirkung zum 1. Januar 2000 um 23,0 v. H. erhöht;
+
+c) die am 31. Dezember 1998 laufenden Renten und bestehenden Anwartschaften der Abteilung G 2 werden mit Wirkung zum 1. Januar 2000 um 12,0 v. H. erhöht;
+
+d) die am 31. Dezember 1998 laufenden Renten der Abteilung H 1 werden zum 1. Januar 2000 um 20,0 v. H. erhöht;
+
+e) die am 31. Dezember 1998 laufenden Renten und bestehenden Anwartschaften der Abteilung H 2 werden zum 1. Januar 2000 um 15,0 v. H. erhöht.
+
+11. Beschluss der ordentlichen Hauptversammlung vom 15. November 2002:
+
+a) Die am 31. Dezember 2001 bestehenden Anwartschaften und laufenden Renten der Abteilung A werden zum 1. Januar 2003 um 3,75 v. H. erhöht;
+
+b) die am 31. Dezember 2001 bestehenden Anwartschaften der Abteilung A 2000 werden zum 1. Januar 2003 nicht erhöht;
+
+c) die am 31. Dezember 2001 laufenden Renten der Abteilung G 1 werden mit Wirkung zum 1. Januar 2003 um 9,5 v. H. erhöht;
+
+d) die am 31. Dezember 2001 laufenden Renten und bestehenden Anwartschaften der Abteilung G 2 werden mit Wirkung zum 1. Januar 2003 um 0,65 v. H. erhöht;
+
+e) die am 31. Dezember 2001 laufenden Renten der Abteilung H 1 werden zum 1. Januar 2003 um 12,5 v. H. erhöht;
+
+f) die am 31. Dezember 2001 laufenden Renten und bestehenden Anwartschaften der Abteilung H 2 werden zum 1. Januar 2003 um 5,75 v. H. erhöht.
+
 ## XIII.: Anlage zu § 20b und zu § 29g der Satzung
 
+
+Richtlinien der Pensionskasse Deutscher Eisenbahnen und Straßenbahnen zur Durchführung des Versorgungsausgleichs nach § 1 Abs. 3 des Gesetzes zur Regelung von Härten im Versorgungsausgleich - VAHRG - vom 21. Februar 1993 (BGBl. I S. 105) in Verbindung mit § 20b und mit § 29g der Satzung vom 18. November 1988
+
+1. Beginn der Kürzung Ist durch Entscheidung des Familiengerichts in sinngemäßer Anwendung des § 1587b Abs. 2 BGB eine Anwartschaft in der gesetzlichen Rentenversicherung begründet worden, wird nach Wirksamkeit der Entscheidung des Familiengerichts über den Versorgungsausgleich die Versichertenrente des ausgleichsverpflichteten Ehegatten und seiner Hinterbliebenen um den nach Maßgabe des Absatzes 2 berechneten Betrag gekürzt. Mit der Kürzung der Versichertenrente, die der ausgleichsverpflichtete Ehegatte im Zeitpunkt der Wirksamkeit der Entscheidung des Familiengerichts über den Versorgungsausgleich erhält, ist erst dann zu beginnen, wenn aus der Versicherung des ausgleichsberechtigten Ehegatten eine Rente zu gewähren ist.
+
+2. Berechnung des Kürzungsbetrages beim Ausgleich von Anwartschaften Ist die Anwartschaft auf die Versichertenrente ausgeglichen worden, ist Kürzungsbetrag der Betrag, der sich ergibt, wenn der Monatsbetrag der durch die Entscheidung des Familiengerichts begründeten Anwartschaft in der gesetzlichen Rentenversicherung in sinngemäßer Anwendung der Barwertverordnung vom 24. Juni 1977 (BGBl. I S. 1014) in Verbindung mit der Bekanntmachung der Rechengrößen zur Durchführung des Versorgungsausgleichs in der gesetzlichen Rentenversicherung (Rechengrößenbekanntmachung) ... in der jeweils gültigen Fassung ... in einen statischen Betrag umgerechnet wird. Das Endergebnis der Berechnung ist auf zwei Stellen nach dem Komma gemeinüblich zu runden.
+
+3. Berechnung des Kürzungsbetrages beim Ausgleich von Ansprüchen Ist der Anspruch auf Versichertenrente ausgeglichen worden, ist der Kürzungsbetrag entsprechend Nummer 2 zu ermitteln.
+
+4. Kürzungsbetrag für die Hinterbliebenen Der Kürzungsbetrag für die Versichertenrenten der Hinterbliebenen des ausgleichsverpflichteten Ehegatten errechnet sich aus dem Kürzungsbetrag nach Nummer 2 bzw. Nummer 3 nach den Anteilssätzen, die für die Berechnung der Versichertenrenten für Witwen und Waisen gelten. Die einer Vollwaise zu gewährende Versichertenrente wird nicht gekürzt, wenn nach dem Recht der gesetzlichen Rentenversicherung die Voraussetzungen für die Gewährung einer Waisenrente aus der Versicherung des ausgleichsberechtigten Ehegatten nicht erfüllt sind.
+
+5. Abwendung der Kürzung Der ausgleichsverpflichtete Ehegatte ist – bereits als Versicherter – berechtigt, die Kürzung der Versichertenrente ganz oder teilweise durch Zahlung eines Kapitalbetrages an die Pensionskasse abzuwenden. Als voller Kapitalbetrag ist der Betrag zu zahlen, der zur Begründung einer Rentenanwartschaft in der gesetzlichen Rentenversicherung in Höhe der durch die Entscheidung des Familiengerichts begründeten Anwartschaft am Tage dieser Entscheidung als Beitrag erforderlich gewesen wäre; Nummer 2 Satz 2 gilt entsprechend. Bei teilweiser Zahlung des Kapitalbetrages vermindert sich die Kürzung der Versichertenrente in dem Verhältnis, in dem der an die Pensionskasse gezahlte Betrag zu dem vollen Kapitalbetrag steht; der Betrag der teilweisen Zahlung darf bei einem Versicherten das monatliche Bruttoarbeitsentgelt, bei einem Rentenberechtigten das monatliche Renteneinkommen (gesetzliche Rentenversicherung und Zusatzversorgung) nicht unterschreiten. Die Kürzung der Versichertenrente entfällt oder vermindert sich vom Ersten des Monats an, in dem der Kapitalbetrag eingezahlt worden ist.
 
 6. Abfindung von Renten
 
@@ -1439,8 +1968,30 @@ b) in der Abteilung G 2 um 8 v. H.
 
 6.2 Ist nach rechtskräftiger Entscheidung des Familiengerichts über die Durchführung des Versorgungsausgleichs die Versichertenrente nach § 20 Abs. 4 oder § 20a abzufinden, errechnet sich der Abfindungsbetrag aus dem Betrag der nach Nummer 2, 3 oder 4 gekürzten Versichertenrente. Dies gilt auch dann, wenn vor Abfindung noch die ungekürzte Versichertenrente nach Nummer 1 Satz 2 gezahlt wird.
 
+7. Rückwirkender Wegfall der Kürzung bei vorzeitigem Tod des berechtigten Ehegatten Hat der ausgleichsberechtigte Ehegatte aus der in der gesetzlichen Rentenversicherung begründeten Anwartschaft vor seinem Tod keine Leistungen erhalten, so wird auf Antrag die Kürzung der Versichertenrente von Anfang an aufgehoben. Ist der ausgleichsberechtigte Ehegatte gestorben und wurden oder werden aus der in der gesetzlichen Rentenversicherung begründeten Anwartschaft Leistungen gewährt, die insgesamt zwei Jahresbeträge einer auf das Ende des Leistungsbezuges ohne Berücksichtigung des Zugangsfaktors berechneten Vollrente wegen Alters aus der Rentenversicherung der Arbeiter und der Angestellten aus der begründeten Anwartschaft nicht übersteigen, gilt Satz 1 entsprechend; jedoch sind Leistungen, die der Träger der gesetzlichen Rentenversicherung auf Grund des Versorgungsausgleichs gewährt hat, auf die sich aus dem rückwirkenden Wegfall der Kürzung ergebende Erhöhung der Versichertenrente anzurechnen. Antragsberechtigt sind der ausgleichsverpflichtete Ehegatte und seine Hinterbliebenen, soweit sie belastet sind.
+
+8. Nachträgliche Erhöhung des Abfindungs- bzw. Erstattungsbetrages Hat der ausgleichsberechtigte Ehegatte aus der in der gesetzlichen Rentenversicherung begründeten Anwartschaft vor seinem Tod keine Leistungen erhalten, wird in den Fällen des § 20 Abs. 4 und § 20a auf Antrag die Differenz zwischen dem vollen und dem gekürzten Abfindungs- bzw. Erstattungs- oder Rückzahlungsbetrag nachgezahlt. Ist der ausgleichsberechtigte Ehegatte gestorben und wurden oder werden aus der in der gesetzlichen Rentenversicherung begründeten Anwartschaft Leistungen gewährt, die insgesamt zwei Jahresbeträge einer auf das Ende des Leistungsbezugs ohne Berücksichtigung des Zugangsfaktors berechneten Vollrente wegen Alters aus der Rentenversicherung der Arbeiter und der Angestellten aus der begründeten Anwartschaft nicht übersteigen, gilt Satz 1 entsprechend; jedoch sind Leistungen, die der Träger der gesetzlichen Rentenversicherung auf Grund des Versorgungsausgleichs gewährt hat, auf die nachträgliche Erhöhung des Abfindungs- bzw. Erstattungsbetrages anzurechnen. Antragsberechtigt sind der ausgleichsverpflichtete Ehegatte und in den Fällen einer Abfindung auch seine Hinterbliebenen, soweit sie belastet sind.
+
+9. Rückwirkender Wegfall der Kürzung auf Grund von Unterhaltsverpflichtungen gegenüber dem ausgleichsberechtigten Ehegatten Solange der ausgleichsberechtigte Ehegatte aus der in der gesetzlichen Rentenversicherung begründeten Anwartschaft keine Rente erhalten kann und er gegen den ausgleichsverpflichteten Ehegatten einen Anspruch auf Unterhalt hat oder nur deshalb nicht hat, weil der ausgleichsverpflichtete Ehegatte zur Unterhaltsleistung wegen der auf dem Versorgungsausgleich beruhenden Kürzung seiner Versichertenrente außer Stande ist, wird auf Antrag die Versichertenrente des ausgleichsverpflichteten Ehegatten nicht auf Grund des Versorgungsausgleichs gekürzt. Den Antrag können der ausgleichsverpflichtete und der ausgleichsberechtigte Ehegatte stellen. Nachzahlungen, die die Pensionskasse auf Grund einer Entscheidung nach Satz 1 leistet, werden dem ausgleichsverpflichteten Ehegatten und dem ausgleichsberechtigten Ehegatten je zur Hälfte ausgezahlt. Der ausgleichsverpflichtete Ehegatte hat der Pensionskasse die Einstellung der Unterhaltsleistungen, die Wiederheirat des ausgleichsberechtigten Ehegatten sowie dessen Tod mitzuteilen.
+
+10. Rückzahlung des zur Abwendung der Kürzung eingezahlten Kapitalbetrages Ein nach Nummer 5 zur Abwendung der Kürzung eingezahlter Kapitalbetrag ist auf Antrag des ausgleichsverpflichteten Ehegatten zurückzuzahlen, wenn feststeht, dass aus der in der gesetzlichen Rentenversicherung begründeten Anwartschaft keine höheren als die in Nummer 7 Satz 2 Halbsatz 1 genannten Leistungen zu gewähren sind; jedoch sind die Leistungen, die der Träger der gesetzlichen Rentenversicherung auf Grund des Versorgungsausgleichs gewährt hat, auf den zurückzuzahlenden Kapitalbetrag anzurechnen.
+
+11. Vererblichkeit des Nachzahlungs- bzw. Rückzahlungsanspruchs Hat in den Fällen der Nummer 7 bis 10 ein Antragsberechtigter den erforderlichen Antrag gestellt, gehen die Ansprüche auf seine Erben über.
+
+12. Entsprechende Anwendung auf § 29f Die Nummern 1 bis 11 sind in Fällen der Abteilung Z 2002 gemäß § 29f entsprechend anzuwenden.
+
+Zuletzt genehmigt durch Verfügung der Bundesanstalt für Finanzdienstleistungsaufsicht vom 21. August 2002
+
+- VA 53-2248-2/02 -
+
 ## XIV.: Anlage zu § 33 Abs. 1 der Satzung
 
+
+Versicherungsbedingungen der Abteilung G
+
+§ 1
+
+(1) Die von der Werkspensionskasse (Werks-PK) der Essener Verkehrs-AG (EVAG) übernommenen Versicherungsverhältnisse werden in einer besonderen Abteilung (Abteilung G) zusammengefasst und in zwei Gruppen unterteilt. Zur Gruppe 1 gehören alle Versicherungsverhältnisse, in denen der erste Versicherungsfall vor dem 1. Januar 1970 eingetreten ist, zur Gruppe 2 alle übrigen Versicherungsverhältnisse, die am 31. Dezember 1969 bereits bestanden haben. Die erst nach dem 31. Dezember 1969 begründeten Versicherungsverhältnisse werden in die Abteilung A übergeleitet.
 
 (2) Für beide Gruppen der Abteilung G werden getrennte Rechnungen geführt, wobei die Bestimmungen anzuwenden sind, die von der Aufsichtsbehörde der Pensionskasse für die getrennte Rechnungslegung der Abteilung D vorgeschrieben sind.
 
@@ -1450,10 +2001,34 @@ b) in der Abteilung G 2 um 8 v. H.
 
 (5) Verbleibt nach dem Auslaufen einer dieser Gruppen ein Restvermögen der Gruppe, so wird dieses der anderen Gruppe zugeteilt. Nach dem Auslaufen der zweiten Gruppe geht ein Vermögensrest in das Gesamtvermögen der Pensionskasse über.
 
+§ 2
+
+Für die Versicherungsverhältnisse, in denen am 31. Dezember 1969 bereits der Versicherungsfall eingetreten war, gelten die Versicherungsbedingungen der Werks-PK der EVAG mit der Maßgabe weiter, dass alle Renten rückwirkend ab 1. Januar 1970 um 5% erhöht werden.
+
+§ 3
+
+(1) Für die übrigen am 31. Dezember 1969 bei der Werks-PK bereits bestandenen Versicherungsverhältnisse gelten ab 1. Januar 1970 die Versicherungsbedingungen der Abteilung A mit der Maßgabe, dass
+
+a) die in der Werks-PK zurückgelegten Mitgliedszeiten auf die Wartezeit angerechnet werden,
+
+b) die Rentenformel der Abteilung A nur für die nach dem 31. Dezember 1969 erworbenen Anwartschaften gilt und
+
+c) die Beiträge in bisheriger Höhe so lange weitergezahlt werden, bis für die Bediensteten der EVAG durch Abschluss eines Tarifvertrages die Altersversorgung neu geregelt wird.
+
 (2) Die am 31. Dezember 1969 erworbenen Anwartschaften errechnen sich in der Weise, dass für die ersten 5 Jahre der Mitgliedschaft je 6,75 DM und für die folgenden je 2,25 DM bis zum Höchstbetrag von 101,25 DM gutgebracht werden; dabei gilt ein am 31. Dezember 1969 noch nicht vollendetes Mitgliedsjahr als vollendet, wenn für mehr als 6 Monate Beiträge entrichtet worden sind. Die nach Satz 1 errechnete Anwartschaft wird um 5% erhöht.
+
+§ 4
+
+Die nach dem 31. Dezember 1969 begründeten Versicherungsverhältnisse der Werks-PK gelten vom Tage des Beginns der Mitgliedschaft ab als in Abteilung A begründet. Für die Zeit bis zum Inkrafttreten des Übertragungsvertrages bleibt es bei den gezahlten Beiträgen. Durch Bescheid vom 6. Januar 1971 (V A/7 – Vers 2900 – 79/70 II) hat der Herr Bundesminister der Finanzen die vorstehenden von dem Kuratorium beschlossenen Versicherungsbedingungen genehmigt.
 
 ## XV.: Anlage zu § 33 Abs. 2 der Satzung
 
+
+Versicherungsbedingungen der Abteilung H
+
+§ 1
+
+(1) Die von der Ruhegeldkasse der Köln-Bonner Eisenbahnen AG übernommenen Versicherungsverhältnisse werden in einer besonderen Abteilung (Abteilung H) zusammengefasst und in zwei Gruppen unterteilt. Zur Gruppe 1 gehören alle Versicherungsverhältnisse, bei denen der Versicherungsfall vor dem 1. Januar 1992 eingetreten ist. Zur Gruppe 2 gehören alle Versicherungsverhältnisse, bei denen der Versicherungsfall nach dem 31. Dezember 1991 eingetreten ist oder eintritt.
 
 (2) Für beide Gruppen der Abteilung H werden getrennte Rechnungen geführt. Dabei sind die Bestimmungen entsprechend anzuwenden, die von der Aufsichtsbehörde der Pensionskasse für die getrennte Rechnungslegung der Abteilung D vorgeschrieben sind.
 
@@ -1461,14 +2036,45 @@ b) in der Abteilung G 2 um 8 v. H.
 
 (4) Für beide Gruppen werden jeweils zu dem Zeitpunkt, zu dem die Pensionskasse satzungsgemäß eine versicherungstechnische Bilanz aufzustellen hat, besondere versicherungstechnische Bilanzen aufgestellt. Etwaige versicherungstechnische Überschüsse in den Bilanzen der Gruppen sind für eine gleichmäßige Anhebung der laufenden Renten und Anwartschaften beider Gruppen zu verwenden. Weist die versicherungstechnische Bilanz in einer Gruppe einen Überschuss, in der anderen Gruppe eine Unterdeckung aus, kann der Überschuss der einen Gruppe zur Verminderung oder Abdeckung der Unterdeckung der anderen Gruppe verwandt werden. Abweichungen von Satz 2 bedürfen der Genehmigung der Aufsichtsbehörde.
 
+§ 2
+
+Die Versicherten der Gruppe H 2 werden zum 1. Januar 1992 der Abteilung A der Pensionskasse zugeführt.
+
+§ 3
+
+Die Versicherungsbedingungen der Versicherten der Gruppe H 1 richten sich nach einer entsprechenden Anwendung der Satzung der Ruhegeldkasse in der am 31. Dezember 1991 geltenden Fassung. Die laufenden Renten werden von der Pensionskasse in entsprechender Anwendung der Satzung der Ruhegeldkasse in der am 31. Dezember 1991 geltenden Fassung weitergezahlt.
+
+§ 4
+
+(1) Die Versicherungsbedingungen der Versicherten der Gruppe H 2 richten sich hinsichtlich der Anwartschaften aus Zeiten bis zum 31. Dezember 1991 nach einer entsprechenden Anwendung der Satzung der Ruhegeldkasse in der am 31. Dezember 1991 geltenden Fassung. Die Versicherungsbedingungen der Versicherten der Gruppe H 2 richten sich hinsichtlich der Anwartschaften aus Zeiten nach dem 31. Dezember 1991 ausschließlich nach den Versicherungsbedingungen der Abteilung A der Pensionskasse in der jeweils gültigen Fassung.
+
 (2) Bei Eintritt des Versicherungsfalles wird, sofern die Voraussetzungen im Einzelnen gegeben sind, für die Zeit bis zum 31. Dezember 1991 eine Rente in entsprechender Anwendung der Satzung der Ruhegeldkasse in der am 31. Dezember 1991 geltenden Fassung gezahlt. Für die Zeit ab 1. Januar 1992 wird eine Rente, sofern die Voraussetzungen im Einzelnen gegeben sind, aus der Abteilung A in entsprechender Anwendung der Satzung der Pensionskasse in der jeweils gültigen Fassung gezahlt.
 
 (3) Beitragszeiten zur Ruhegeldkasse sind auf die Wartezeit nach der Satzung der Pensionskasse anzurechnen.
 
-## XVI.: Weitergeltende Bestimmungen der bis zum
-31. Dezember 2005 gültigen Satzungsfassung
+## XVI.: Weitergeltende Bestimmungen der bis zum 31. Dezember 2005 gültigen Satzungsfassung
 
+
+§ 14
+
+Sterbegeld
+
+...
 
 (2) Stirbt das Mitglied nach Vollendung der Wartezeit, ohne rentenberechtigte Angehörige zu hinterlassen, so erhält diejenige natürliche Person, die die Kosten der Bestattung getragen hat, ein Sterbegeld in Höhe von zwei Monatsbeträgen der Rente, die dem Mitglied im Zeitpunkt des Todes zugestanden hätte. Wenn die ungedeckten Kosten höher sind, kann das Sterbegeld bis zur Höhe des Jahresbetrages der Rente erhöht werden.
 
 (3) Beim Tode eines Rentenempfängers erhalten der überlebende Ehegatte, die leiblichen Abkömmlinge, die von ihm an Kindes statt angenommenen Kinder, die Verwandten der aufsteigenden Linie, seine Geschwister und Geschwisterkinder sowie seine Stiefkinder Sterbegeld, wenn sie zur Zeit des Todes zur häuslichen Gemeinschaft des Rentenempfängers gehört haben. Das Sterbegeld wird in Höhe von zwei Monatsbeträgen der im Sterbemonat zustehenden Rente in einer Summe gezahlt.
+
+§ 15
+
+Anspruchsberechtigte Hinterbliebene
+
+(1) Stirbt das Mitglied nach Vollendung der Wartezeit, so haben Anspruch auf eine Hinterbliebenenrente ...
+
+f) die den leiblichen Kindern steuerrechtlich gleichgestellten Pflegekinder, wenn das Pflegekindschaftsverhältnis vor Eintritt eines Versicherungsfalles nach § 12 begründet worden ist.
+
+§ 20a
+
+Abfindung von Kleinrenten
+
+Auf Antrag des Rentenberechtigten können Renten, deren monatlicher Zahlbetrag niedriger als 30,00 Euro ist, durch eine Kapitalabfindung abgelöst werden. Die Grundsätze für die Berechnung der Kapitalabfindung bestimmt das Kuratorium mit Genehmigung der Aufsichtsbehörde.

@@ -1,5 +1,4 @@
-# Gesetz über die Befugnisse des Petitionsausschusses des Deutschen
-Bundestages
+# Gesetz über die Befugnisse des Petitionsausschusses des Deutschen Bundestages
 
 **Abkürzung:** GGArt45cG
 **Ausfertigungsdatum:** 1975-07-19

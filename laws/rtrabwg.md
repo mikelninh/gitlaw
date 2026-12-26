@@ -6,9 +6,7 @@
 
 ---
 
-## Erster Abschnitt: Vor dem 9. Mai 1945 errichtete,
-nicht mehr bestehende öffentliche Rechtsträger mit Sitz im
-Geltungsbereich dieses Gesetzes
+## Erster Abschnitt: Vor dem 9. Mai 1945 errichtete, nicht mehr bestehende öffentliche Rechtsträger mit Sitz im Geltungsbereich dieses Gesetzes
 
 ### § 1 — Auflösung
 
@@ -62,8 +60,7 @@ Die öffentlichen Rechtsträger (§ 1) werden, soweit sie Aktivvermögen besitze
 
 Vermögensgegenstände, die einem öffentlichen Rechtsträger (§ 1) am oder nach dem 8. Mai 1945 zustanden und die auf Grund der Direktive Nr. 50 des Kontrollrats, der hierzu ergangenen Durchführungsbestimmungen der Besatzungsmächte für die Übertragung von Organisationsvermögen oder entsprechender Rechtsvorschriften der Länder auf ein Land oder eine andere juristische Person des öffentlichen Rechts übertragen worden oder übergangen sind, kann der Abwickler von diesen nach den Vorschriften über die ungerechtfertigte Bereicherung herausverlangen, soweit dies für die Erfüllung der Verbindlichkeiten des öffentlichen Rechtsträgers (§ 1) erforderlich ist. Der Verpflichtete kann die Herausgabe durch Zahlung des nach Satz 1 zur Erfüllung der Verbindlichkeiten erforderlichen Geldbetrages abwenden. Satz 1 gilt nicht für Vermögensgegenstände, die nach Artikel 135 Abs. 2 des Grundgesetzes auf den Verpflichteten übergegangen oder auf ihn nach § 16 zu übertragen wären, wenn sie nicht bereits auf Grund der in Satz 1 bezeichneten Vorschriften übertragen worden oder übergegangen wären. Sind Vermögensgegenstände eines öffentlichen Rechtsträgers (§ 1) auf verschiedene nach Satz 1 Verpflichtete übertragen worden oder übergegangen, finden die Vorschriften der §§ 421 bis 426 des Bürgerlichen Gesetzbuchs mit der Maßgabe Anwendung, daß die Verpflichteten im Verhältnis zueinander entsprechend dem im Zeitpunkt der Übernahme des Besitzes bestehenden Wert der auf sie übertragenen oder übergegangenen Vermögensgegenstände zum Ausgleich verpflichtet sind; der Ausgleich findet in Geld statt.
 
-### § 7 — Ansprüche im Zusammenhang mit der Verwaltung von ehemaligem
-Reichsvermögen
+### § 7 — Ansprüche im Zusammenhang mit der Verwaltung von ehemaligem Reichsvermögen
 
 (1) § 4 Abs. 2 Nr. 2 des Allgemeinen Kriegsfolgengesetzes vom 5. November 1957 (Bundesgesetzblatt I S. 1747) ist auf Ansprüche der öffentlichen Rechtsträger (§ 1) nicht anzuwenden.
 
@@ -87,6 +84,8 @@ Reichsvermögen
 
 4. Gläubigerstaaten, denen gegenüber das Abkommen vom 27. Februar 1953 über deutsche Auslandsschulden im Zeitpunkt des Inkrafttretens dieses Gesetzes wirksam ist.
 
+Die Bundesregierung wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, zu bestimmen, daß der Aufenthalt in anderen als in den in den Nummern 1 und 3 genannten Staaten, sofern bei diesen vergleichbare Verhältnisse vorliegen, zur Erfüllung der Aufenthaltsvoraussetzungen ausreicht.
+
 (2) Ansprüche, die zum Gesamtgut einer ehelichen Gütergemeinschaft oder zum gemeinschaftlichen Vermögen einer Erbengemeinschaft gehören, können auch dann geltend gemacht werden, wenn die Voraussetzungen des Absatzes 1 in der Person nur eines Mitberechtigten gegeben sind.
 
 (3) Ansprüche, die einer sonstigen Gemeinschaft zur gesamten Hand zustehen, können nur geltend gemacht werden, wenn die Voraussetzungen des Absatzes 1 in der Person aller Mitberechtigten gegeben sind oder wenn die Gemeinschaft zur gesamten Hand am 31. Dezember 1952 ihren Sitz oder den Ort ihrer Geschäftsleitung im Geltungsbereich dieses Gesetzes hatte. Nach ausländischem Recht errichtete vergleichbare Personenvereinigungen können Ansprüche nur geltend machen, wenn sie am 31. Dezember 1952 ihren Sitz oder den Ort der Geschäftsleitung in einem der in Absatz 1 Nr. 4 bezeichneten Gebiete hatten; im übrigen gilt für diese Personenvereinigungen Satz 1 entsprechend.
@@ -97,11 +96,27 @@ Reichsvermögen
 
 Den Beschränkungen des § 9 unterliegt nicht die Geltendmachung von
 
-1. Ansprüchen, die begründet worden sind oder begründet werdena)durch die Abwickler (§ 3) oder b)durch vor dem Inkrafttreten dieses Gesetzes zur Verwaltung oder Abwicklung bestellte Personen; durch die Abwickler (§ 3) oder durch vor dem Inkrafttreten dieses Gesetzes zur Verwaltung oder Abwicklung bestellte Personen;
+1. Ansprüchen, die begründet worden sind oder begründet werden
 
-2. Ansprüchen aus im Grundbuch eingetragenen Rechten ana)Grundstücken oder b)grundstücksgleichen Rechten, Grundstücken oder grundstücksgleichen Rechten, die im Geltungsbereich dieses Gesetzes belegen sind; das gleiche gilt für Ansprüche aus im Schiffsregister oder im Schiffsbauregister im Geltungsbereich dieses Gesetzes eingetragenen Rechten an Schiffen;
+a) durch die Abwickler (§ 3) oder
 
-3. Ansprüchen, soweit zu ihrer Sicherung ein im Geltungsbereich dieses Gesetzes belegenesa)Grundstück oder b)grundstücksgleiches Recht Grundstück oder grundstücksgleiches Recht belastet ist; das gleiche gilt für Ansprüche, soweit zu ihrer Sicherung ein im Schiffsregister oder im Schiffsbauregister im Geltungsbereich dieses Gesetzes eingetragenes Schiff belastet ist;
+b) durch vor dem Inkrafttreten dieses Gesetzes zur Verwaltung oder Abwicklung bestellte Personen;
+
+2. Ansprüchen aus im Grundbuch eingetragenen Rechten an
+
+a) Grundstücken oder
+
+b) grundstücksgleichen Rechten,
+
+die im Geltungsbereich dieses Gesetzes belegen sind; das gleiche gilt für Ansprüche aus im Schiffsregister oder im Schiffsbauregister im Geltungsbereich dieses Gesetzes eingetragenen Rechten an Schiffen;
+
+3. Ansprüchen, soweit zu ihrer Sicherung ein im Geltungsbereich dieses Gesetzes belegenes
+
+a) Grundstück oder
+
+b) grundstücksgleiches Recht
+
+belastet ist; das gleiche gilt für Ansprüche, soweit zu ihrer Sicherung ein im Schiffsregister oder im Schiffsbauregister im Geltungsbereich dieses Gesetzes eingetragenes Schiff belastet ist;
 
 4. Ansprüchen aus dinglichen Rechten an beweglichen Sachen.
 
@@ -217,9 +232,7 @@ Arreste und Zwangsvollstreckungen in das Vermögen eines öffentlichen Rechtstr�
 
 (3) Der zuständige Bundesminister gibt die Beendigung der Abwicklung im Bundesanzeiger bekannt.
 
-## Zweiter Abschnitt: Nach dem 8. Mai 1945 errichtete,
-nicht mehr bestehende öffentliche Rechtsträger mit Sitz im
-Geltungsbereich dieses Gesetzes
+## Zweiter Abschnitt: Nach dem 8. Mai 1945 errichtete, nicht mehr bestehende öffentliche Rechtsträger mit Sitz im Geltungsbereich dieses Gesetzes
 
 ### § 25 — Auflösung und Abwicklung
 
@@ -267,17 +280,330 @@ Dieses Gesetz tritt am ersten Tage des zweiten Kalendermonats nach seiner Verkü
 
 ### Anlage I — zu § 1 Abs. 1
 
+Fundstelle des Originaltextes: BGBl. I 1965, 1074 - 1079; bezgl. der einzelnen Änderungen vgl. Fußnote
+
+| A. Bundesministerium für Ernährung, Landwirtschaft und Forsten* |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| 1. | Internationale Forst-Zentrale | Gesetz über die Verleihung besonderer Rechte an die Internationale Forst-Zentrale vom 4. April 1940 (Reichsgesetzbl. I S. 614) |  |  |
+| 2. | Kleiderkasse für die Staatsforstbeamten (Forstkleiderkasse) | Runderlaß des Reichsforstmeisters vom 20. Oktober 1938 - P 16 - 142/38 -(Reichsministerialblatt der Forstverwaltung S. 358) mit Satzung der Forstkleiderkasse und Runderlaß des Reichsforstmeisters vom 20. Oktober 1938 - P 16 - 143/38 -(Reichsministerialblatt der Forstverwaltung S. 360) |  |  |
+| 3. | Landlieferungsverband Brandenburg und Grenzmark | Reichssiedlungsgesetz vom 11. August 1919 (Reichsgesetzbl. S. 1429); Preußisches Ausführungsgesetz zum Reichssiedlungsgesetz vom 15. Dezember 1919 (Preußische Gesetzsammlung 1920 S. 31) |  |  |
+| 4. | Oberste Behörde für Vollblut-Zucht und -Rennen | 1. und 2. Verordnung über die Obersten Behörden für Vollblut-Zucht und -Rennen, für Traber-Zucht und -Rennen und für die Prüfungen von Warm- und Kaltblutpferden vom 26. Januar 1937 (Reichsgesetzblatt I S. 100) und vom 1. Juli 1938 (Reichsgesetzbl. I S. 849) |  |  |
+| 5. | Oberste Behörde für Traber-Zucht und -Rennen |  |  |  |
+| 6. | Oberste Behörde für die Prüfungen von Warmblutpferden |  |  |  |
+| 7. | Oberste Behörde für die Prüfungen von Kaltblutpferden |  |  |  |
+| 8. | Reichsstellen und ähnliche Organisationen der Ernährungswirtschaft sowie Reichsstellen als Überwachungsstellen |  |  |  |
+|  | a) | Reichsstellen und ähnliche Organisationen der Ernährungswirtschaft |  |  |
+|  |  | aa) | Reichsstelle für Fette und Eier | Verordnung über die Vereinigung der Reichsstelle für Milcherzeugnisse, Öle und Fette und der Reichsstelle für Eier vom 11. Mai 1943 (Reichsgesetzbl. I S. 304) |
+|  |  | bb) | Reichsstelle für Fische | Verordnung über die Errichtung einer Reichsstelle für Fische vom 18. November 1940 (Reichsgesetzbl. I S. 1517) |
+|  |  | cc) | Reichsstelle für Forst und Holz einschließlich der Abteilung III der Forst- und Holzwirtschaftsämter | Verordnung über die Errichtung einer Reichsstelle für Holz vom 5. September 1939 (Reichsgesetzbl. I S. 1677); Verordnung über den Zusammenschluß der Forst- und Holzwirtschaft in der Reichsstelle für Holz und zur Durchführung der Verordnung über die Errichtung einer Reichsstelle für Holz vom 25. September 1939 (Reichsgesetzbl. I S. 1947); Bekanntmachung des Reichsforstmeisters über die Zusammenfassung der Kräfte und Vereinfachung der Organisation zur forst- und holzwirtschaftlichen Bedarfsdeckung vom 18. Februar 1943 (Deutscher Reichsanzeiger und Preußischer Staatsanzeiger Nr. 45); § 7 der Verordnung über die Wirtschaftsverwaltung vom 27. August 1939 (Reichsgesetzbl. I S. 1495); Artikel III Abs. 3 der Verordnung zur Durchführung der Verordnung über die Wirtschaftsverwaltung vom 1. September 1939 (Reichsgesetzbl. I S. 1569) in der Fassung der Verordnung zur Änderung der Verordnung zur Durchführung der Verordnung über die Wirtschaftsverwaltung vom 5. September 1939 (Reichsgesetzbl. I S. 1677); §§ 10 und 22 der Verordnung über die Reichsverteidigungskommissare und die Vereinheitlichung der Wirtschaftsverwaltung vom 16. November 1942 (Reichsgesetzbl. I S. 649) |
+|  |  | dd) | Reichsstelle für Garten-und Weinbauerzeugnisse | Verordnung zur Durchführung des Gesetzes über den Verkehr mit Garten- und Weinbauerzeugnissen vom 30. September 1936 (Reichsgesetzbl. I S. 857) |
+|  |  | ee) | Reichsstelle für Getreide, Futtermittel und sonstige landw. Erzeugnisse, Geschäftsabteilung | Gesetz über die Umwandlung der Reichsmaisstelle vom 30. Mai 1933 (Reichsgesetzbl. I S. 313); Verordnung zur Ausführung des Maisgesetzes vom 5. Oktober 1934 (Reichsgesetzbl. I S. 921) in der Fassung vom 31. Oktober 1935 (Reichsgesetzbl. I S. 1280) |
+|  |  | ff) | Reichsstelle für Saatgut | Verordnung über die Errichtung einer Reichsstelle für Saatgut vom 4. Mai 1943 (Reichsgesetzbl. I S. 285) |
+|  |  | gg) | Reichsstelle für Tiere und tierische Erzeugnisse | Verordnung zur Durchführung des Gesetzes über den Verkehr mit Tieren und tierischen Erzeugnissen vom 24. März 1934 (Reichsgesetzbl. I S. 228) |
+|  |  | hh) | Geschäftsabteilung der Hauptvereinigung der deutschen Kartoffelwirtschaft | Verordnung über die öffentliche Bewirtschaftung von Kartoffeln und Kartoffelerzeugnissen vom 7. September 1939 (Reichsgesetzbl. I S. 1727) in Verbindung mit § 8 der Verordnung über die öffentliche Bewirtschaftung von landwirtschaftlichen Erzeugnissen vom 27. August 1939 (Reichsgesetzbl. I S. 1521) |
+|  |  | ii) | Geschäftsabteilung der Hauptvereinigung der deutschen Zuckerwirtschaft | Verordnung über die öffentliche Bewirtschaftung von Zuckerrüben, Zucker und sonstigen Erzeugnissen aus Zuckerrüben vom 7. September 1939 (Reichsgesetzbl. I S. 1728) in Verbindung mit § 8 der Verordnung über die öffentliche Bewirtschaftung von landwirtschaftlichen Erzeugnissen vom 27. August 1939 (Reichsgesetzbl. I S. 1521) |
+|  |  | jj) | Geschäftsabteilung der Wirtschaftlichen Vereinigung der deutschen Süßwarenwirtschaft | Verordnung über die öffentliche Bewirtschaftung von Rohkakao und Süßwaren vom 7. September 1939 (Reichsgesetzbl. I S. 1735) in Verbindung mit § 8 der Verordnung über die öffentliche Bewirtschaftung von landwirtschaftlichen Erzeugnissen vom 27. August 1939 (Reichsgesetzbl. I S. 1521) |
+|  |  | kk) | Saatgutstelle | Verordnung über Saatgut vom 26. März 1934 (Reichsgesetzbl. I S. 248); Anordnung des Verwaltungsamts des Reichsbauernführers vom 26. Juni 1935 (Verkündungsblatt des Reichsnährstands Nr. 46); Verordnung über die Rechtsfähigkeit der Saatgutstelle vom 4. September 1935 (Reichsgesetzbl. I S. 1143) |
+|  | b) | Reichsstellen als Überwachungsstellen | Verordnung über den Warenverkehr vom 4. September 1934 (Reichsgesetzbl. I 5. 816) in der Fassung vom 11. Dezember 1942 (Reichsgesetzbl. I S. 686); Verordnung über die Errichtung von Überwachungsstellen vom 4. September 1934 (Deutscher Reichsanzeiger und Preußischer Staatsanzeiger Nr. 209); Bekanntmachung über die Reichsstellen zur Überwachung und Regelung des Warenverkehrs vom 18. August 1939 (Deutscher Reichsanzeiger und Preußischer Staatsanzeiger Nr. 192) |  |
+|  |  | aa) | Reichsstelle für Fette und Eier als Überwachungsstelle | Verordnung über die Vereinigung der Reichsstelle für Milcherzeugnisse, Öle und Fette und der Reichsstelle für Eier vom 11. Mai 1943 (Reichsgesetzbl. I S. 304) |
+|  |  | bb) | Reichsstelle für Garten-und Weinbauerzeugnisse als Überwachungsstelle |  |
+|  |  | cc) | Reichsstelle für Getreide, Futtermittel und sonstige landw. Erzeugnisse, Geschäftsabteilung, als Überwachungsstelle |  |
+|  |  | dd) | Reichsstelle für Tiere und tierische Erzeugnisse als Überwachungsstelle |  |
+|  |  | ee) | Reichsstelle für Fische als Überwachungsstelle | Verordnung über die Errichtung einer Reichsstelle für Fische vom 18. November 1940 (Reichsgesetzbl. I S. 1517) |
+|  |  | ff) | Reichsstelle für Saatgut als Überwachungsstelle | Verordnung über die Errichtung einer Reichsstelle für Saatgut vom 4. Mai 1943 (Reichsgesetzbl. I S. 285) |
+| 9. | Reichstierärztekammer | Reichstierärzteordnung vom 3. April 1936 (Reichsgesetzbl. I S. 347) |  |  |
+| 10. | Stiftung Schorfheide | Gesetz vom 25. Januar 1936 (Preußische Gesetzsammlung S. 19) |  |  |
+| B. Bundesministerium der Finanzen |  |  |  |  |
+| Militär-Witwen- und Waisenkassen |  |  |  |  |
+| 1. | Badische Militär-Witwenkasse | Kurbadische Militär-Witwen-Fisci-Ordnung vom 1. Juli 1804 |  |  |
+| Zu 1. bis 7.: Verordnung, betr. den Übergang des Militärpensions- und -versorgungswesens auf das Reichsarbeitsministerium vom 5. Oktober 1919 (Reichsgesetzbl. S. 1784); Verordnung betr. den Übergang der Bearbeitung von Militärpensionsund Versorgungsangelegenheiten auf den Reichsminister des Innern vom 29. Dezember 1920 (Reichsgesetzbl. 1921 S. 29); 2. Verordnung über das Reichspensionsamt für die ehemalige Wehrmacht vom 30. Juni 1923 (Reichsgesetzbl. I S. 512); Erlaß des Bundesministers der Finanzen vom 5. Mai 1955 (Bundesanzeiger Nr. 93) |  |  |  |  |
+| 2. | Bayerischer Militär-Witwen- und Waisenfonds | nicht ermittelt |  |  |
+| 3. | Vormals Hannoversche Unteroffizier-Witwenkasse | Reglement der Unteroffizier-Witwenkasse der kgl. Hannoverschen Armee vom 22. November 1850 |  |  |
+| 4. | Vormals Kurhessische Militär-Witwen- und Waisenanstalt | Edikt vom Jahre 1799 |  |  |
+| 5. | Vormals Nassauische Unteroffizier-Witwen- und Waisenkasse | Edikt vom 6. Mai 1828 |  |  |
+| 6. | Preußische Militär-Witwenkasse (Preußische Militär-Witwen-Pensionsanstalt) | Regulativ vom 3. März 1792, ergänzt durch das Gesetz vom 17. Juli 1865 (Gesetz-Sammlung für die Königlichen Preußischen Staaten S. 817) und das Gesetz vom 15. Juni 1897 (Gesetz-Sammlung für die Königlichen Preußischen Staaten S. 185) |  |  |
+| 7. | Württembergische Militär-Witwenkasse | nicht ermittelt |  |  |
+| C. Bundesministerium für das Gesundheitswesen* |  |  |  |  |
+| 1. | Reichsapothekerkammer | Reichsapothekerordnung vom 18. April 1937 (Reichsgesetzbl. I S. 457) |  |  |
+| 2. | Reichshebammenschaft | Hebammengesetz vom 21. Dezember 1938 (Reichsgesetzbl. I S. 1893) |  |  |
+| 3. | Zahnärztekammer Preußen | Gesetz vom 17. April 1923 (Preußische Gesetzsammlung S. 311) |  |  |
+| D. Bundesministerium des Innern* |  |  |  |  |
+| 1. | Amt für freiwillige Feuerwehren | 6. Durchführungsverordnung zum Gesetz über das Feuerlöschwesen (Amt für Freiwillige Feuerwehren) vom 3. Januar 1940 (Reichsgesetzbl. I S. 20); Erlaß vom 11. März 1942 (Ministerialblatt des Reichs- und Preußischen Ministeriums des Innern S. 566) |  |  |
+| 2. | Reichsforschungsrat | Erlaß des Führers über den Reichsforschungsrat vom 9. Juni 1942 (Reichsgesetzbl. I S. 389) |  |  |
+| 3. | Reichsluftschutzbund | Verordnung über den Reichsluftschutzbund vom 14. Mai 1940 (Reichsgesetzbl. I S. 784) |  |  |
+| 4. | Stiftung "Preußenhaus" | Gesetz betreffend die Errichtung der Stiftung "Preußenhaus" vom 26. Oktober 1933 (Preußische Gesetzsammlung S. 403) |  |  |
+| 5. | Dankspendenstiftung | Erlaß des Führers und Reichskanzlers über die Errichtung der "Dankspendenstiftung" vom 17. Februar 1938 (Reichsgesetzbl. I S. 205) |  |  |
+| 6. | Lothringischer Versorgungsverband | Verordnung über die Bildung des Lothringischen Versorgungsverbandes vom 9. Mai 1942 (Verordnungsblatt für Lothringen S. 279) |  |  |
+| E. Bundesministerium für Verkehr |  |  |  |  |
+| 1. | Reichsfremdenverkehrsverband | Gesetz über den Reichsfremdenverkehrsverband vom 26. März 1936 (Reichsgesetzbl. I S. 271) |  |  |
+| 2. | Reichskraftwagenbetriebsverband | Gesetz über den Güterfernverkehr mit Kraftfahrzeugen vom 26. Juni 1935 (Reichsgesetzbl. I S. 788) |  |  |
+| 3. | Schifferbetriebsverband für die mitteldeutschen Wasserstraßen | Verordnung zur Errichtung von Körperschaften des öffentlichen Rechts (Schifferbetriebsverbänden) vom 23. März 1932 (Deutscher Reichsanzeiger und Preußischer Staatsanzeiger Nr. 74 nebst Ergänzungen); Verordnung zur Durchführung der Anpassungsverordnung vom 25. April 1932 (Deutscher Reichsanzeiger und Preußischer Staatsanzeiger Nr. 99); 12. Durchführungsverordnung vom 15. September 1934 (Reichsministerialblatt S. 619) |  |  |
+| F. Bundesministerium der Verteidigung* |  |  |  |  |
+| 1. | Reichsstelle "Forschungsführung des Reichsministers der Luftfahrt und Oberbefehlshabers der Luftwaffe" | Verordnung über die Errichtung einer Reichsstelle Forschungsführung vom 30. Juni 1942 (Reichsgesetzbl. I S. 425) |  |  |
+| 2. | Offizierkleiderkasse der Kriegsmarine | Erlaß des Preußischen Staatsministeriums vom 10. April 1924 (Marineverordnungsblatt 1924 Nr. 3 S. 3) |  |  |
+| 3. | Kleiderkasse der Offiziere und Beamten des Reichsheeres (Heereskleiderkasse) | Bestimmungen für die Heereskleiderkasse vom 12. Februar 1924 und Erlaß der preußischen Landesregierung vom 10. April 1924 (Verleihung der Rechtsfähigkeit) |  |  |
+| G. Bundesministerium für Wirtschaft |  |  |  |  |
+| 1. | Hauptstelle für das Wirtschaftstreuhandwesen | § 2 der Verordnung über den Zusammenschluß auf dem Gebiet des wirtschaftlichen Prüfungs- und Treuhandwesens vom 23. März 1943 (Reichsgesetzbl. I S. 157) in Verbindung mit der Anordnung über die Hauptstelle für das Wirtschaftstreuhandwesen vom 15. Juni 1943 (Ministerialblatt des Reichswirtschaftsministeriums S. 558) |  |  |
+| 2. | Pflichtgemeinschaft der Braunkohlenindustrie | Verordnung über die Errichtung wirtschaftlicher Pflichtgemeinschaften in der Braunkohlenwirtschaft vom 28. September 1934 (Reichsgesetzbl. I S. 863); 1. Durchführungsverordnung vom 23. Oktober 1934 (Reichsgesetzbl. I S. 1068) |  |  |
+| 3. | Reichskammer der Wirtschaftstreuhänder | § 1 der Verordnung über den Zusammenschluß auf dem Gebiet des wirtschaftlichen Prüfungs- und Treuhandwesens vom 23. März 1943 (Reichsgesetzbl. I S. 157) in Verbindung mit § 1 der Anordnung über die Reichskammer der Wirtschaftstreuhänder vom 30. März 1943 (Ministerialblatt des Reichswirtschaftsministeriums S. 352) |  |  |
+| 4. | Reichsstellen für die Überwachung und Regelung des Warenverkehrs | Verordnung über den Warenverkehr vom 4. September 1934 (Reichsgesetzbl. I S. 816) in der Fassung vom 11. Dezember 1942 (Reichsgesetzbl. I 5. 686) |  |  |
+|  | a) | Reichsstelle für Chemie |  |  |
+|  | b) | Reichsstelle für Edelmetalle |  |  |
+|  | c) | Reichsstelle für Eisen und Metalle |  |  |
+|  | d) | Reichsstelle für Glas, Keramik und Holzverarbeitung |  |  |
+|  | e) | Reichsstelle für industrielle Fette und Waschmittel |  |  |
+|  | f) | Reichsstelle für Kali und Salze | Siehe auch Verordnung vom 9. September 1939 (Deutscher Reichsanzeiger und Preußischer Staatsanzeiger Nr. 211) |  |
+|  | g) | Reichsstelle für Kautschuk | Siehe auch 33. Bekanntmachung über die Änderung der Zuständigkeiten der Reichsstellen vom 23. Juni 1943 (Deutscher Reichsanzeiger und Preußischer Staatsanzeiger Nr. 151) |  |
+|  | h) | Reichsstelle für Kleidung und verwandte Gebiete |  |  |
+|  | i) | Reichsstelle für Kohle |  |  |
+|  | j) | Reichsstelle für Lederwirtschaft |  |  |
+|  | k) | Reichsstelle für Mineralöl |  |  |
+|  | l) | Reichsstelle für Papier | Siehe auch Anordnung vom 8. Februar 1943 (Deutscher Reichsanzeiger und Preußischer Staatsanzeiger Nr. 38) |  |
+|  | m) | Reichsstelle für Steine und Erden | Siehe auch Verordnung vom 15. September 1939 (Deutscher Reichsanzeiger und Preußischer Staatsanzeiger Nr. 216) |  |
+|  | n) | Reichsstelle für Tabak und Kaffee | Siehe auch Verordnung vom 11. Januar 1943 (Deutscher Reichsanzeiger und Preußischer Staatsanzeiger Nr. 9) |  |
+|  | o) | Reichsstelle für technische Erzeugnisse |  |  |
+|  | p) | Reichsstelle für Textilwirtschaft |  |  |
+| 5. | Reichsstelle für Elektrizitätswirtschaft (Reichslastverteiler) | § 13 des Gesetzes zur Förderung der Energiewirtschaft (Energiewirtschaftsgesetz) vom 13. Dezember 1935 (Reichsgesetzbl. I S. 1451); Verordnung des Generalbevollmächtigten für die Wirtschaft zur Sicherstellung der Elektrizitätsversorgung vom 3. September 1939 (Reichsgesetzbl. I S. 1607); 1. Verordnung zur Durchführung der Verordnung zur Sicherstellung der Elektrizitätsversorgung vom 30. November 1942 (Reichsgesetzbl. I S. 681) |  |  |
+| 6. | Versicherungsfonds | Verordnung über die Errichtung eines Versicherungsfonds vom 10. März 1939 (Reichsgesetzbl. I S. 569) in der Fassung der Verordnung vom 12. September 1939 (Reichsgesetzbl. I S. 1844) |  |  |
+| 7. | Werberat der Deutschen Wirtschaft | Gesetz über Wirtschaftswerbung vom 12. September 1933 (Reichsgesetzbl. I S. 625) |  |  |
+| H. Bundesministerium für Wohnungswesen, Städtebau und Raumordnung |  |  |  |  |
+| Landesplanungsgemeinschaften, jedoch mit Ausnahme der Landesplanungsgemeinschaften Rheinland und Westfalen | 1. Verordnung zur Durchführung der Reichs- und Landesplanung vom 15. Februar 1936 (Reichsgesetzbl. I S. 104) |  |  |  |
+| I. Bundesministerium für Arbeit und Sozialordnung* |  |  |  |  |
+| 1. | Reichsbetriebskrankenkasse | §§ 245ff. der Reichsversicherungsordnung |  |  |
+| 2. | Betriebskrankenkasse des Reiches |  |  |  |
+| 3. | Betriebskrankenkasse der Organisation Todt | §§ 245ff. der Reichsversicherungsordnung |  |  |
+| 4. | Arbeiter-Ersatzkasse für das Deutsche Reich von 1884 | §§ 503ff. der Reichsversicherungsordnung in Verbindung mit § 2 Abs. 1 Satz 3 der Zwölften Verordnung zum Aufbau der Sozialversicherung (Ersatzkassen der Krankenversicherung) vom 24. Dezember 1935 (Reichsgesetzbl. I S. 1537), geändert durch die Fünfzehnte Verordnung zum Aufbau der Sozialversicherung (Ersatzkassen der Krankenversicherung) vom 1. April 1937 (Reichsgesetzbl. I S. 439) |  |  |
+| 5. | Krankenkasse "Hammonia" (Ersatzkasse Hamburg) |  |  |  |
+| 6. | Vollstreckungsamt der Innungskrankenkassen Berlins | §§ 406ff. der Reichsversicherungsordnung |  |  |
+| 7. | Bau-Berufsgenossenschaft | Bekanntmachung des Reichsversicherungsamts über die Errichtung der Bau-Berufsgenossenschaft vom 7. Oktober 1940 (Amtliche Nachrichten für Reichsversicherung S. 379) |  |  |
+| 8. | Holz-Berufsgenossenschaft | Bekanntmachung des Reichsversicherungsamts über die Vereinigung der Sächsischen Holz-Berufsgenossenschaft, der Norddeutschen Holz-Berufsgenossenschaft und der Süddeutschen Holz-Berufsgenossenschaft zur Holz-Berufsgenossenschaft vom 15. Dezember 1944 (Amtliche Nachrichten für Reichsversicherung 1945 S. 7) |  |  |
+| 9. | Nordöstliche Eisen- und Stahl-Berufsgenossenschaft | Bekanntmachung des Reichsversicherungsamts betreffend die Bildung der Berufsgenossenschaften vom 22. Mai 1885 (Amtliche Nachrichten für Reichsversicherung S. 143) |  |  |
+| 10. | Schmiede-Berufsgenossenschaft | Bekanntmachung des Reichsversicherungsamts über die Errichtung der Schmiede-Berufsgenossenschaft vom 5. Oktober 1901 (Amtliche Nachrichten für Reichsversicherung S. 621) |  |  |
+| 11. | Landesversicherungsanstalt Berlin (alt), Abt. Krankenversicherung | Gesetz über den Aufbau der Sozialversicherung vom 5. Juli 1934 (Reichsgesetzblatt I S. 577) |  |  |
+| 12. | Landesversicherungsanstalt Mark Brandenburg | Gesetz betreffend die Invaliditäts- und Altersversicherung vom 22. Juni 1889 (Reichsgesetzbl. S. 97) und Rundschreiben des Reichsversicherungsamts vom 18. Oktober 1939 (Amtliche Nachrichten für Reichsversicherung S. 497) |  |  |
+| 13. | Gemeinschaftsstelle der Landesversicherungsanstalten | § 14 der Siebenten Verordnung zum Aufbau der Sozialversicherung vom 25. Mai 1935 (Reichsgesetzbl. I S. 694) i.V.m. der Anordnung des Reichs- und Preußischen Arbeitsministers vom 8. Juni 1935 (Amtliche Nachrichten für Reichsversicherung S. 247) |  |  |
+| 14. | Versorgungskasse der Träger der Reichsversicherung | § 1 der Verordnung zur Vereinheitlichung der Ruhegehaltsversicherungen vom 13. Mai 1943 (Reichsgesetzblatt I S. 307) |  |  |
+| 15. | Krankenkassenverband Organisation Todt | Erlaß des Reichsarbeitsministers vom 24. August 1943 - II 8925/43 - in Verbindung mit §§ 406ff. der Reichsversicherungsordnung |  |  |
+| 16. | Unfallversicherungskasse für die Feuerwehren der Provinz Brandenburg | § 537 Abs. 1 Nr. 4a, § 896 der Reichsversicherungsordnung a. F. in Verbindung mit Artikel 37 Abs. 1 des Dritten Gesetzes über Änderungen in der Unfallversicherung vom 20. Dezember 1928 (Reichsgesetzbl. I S. 405) und § 27 der Fünften Verordnung zum Aufbau der Sozialversicherung vom 21. Dezember 1934 (Reichsgesetzbl. I S. 1274) |  |  |
+
 ### Anlage II — zu § 25
 
-### (XXXX) — Vorschriften für die Anwendung der Tabellen I bis V zu
-§ 19 Abs. 3
+Fundstelle des Originaltextes: BGBl. I 1965, 1080
+
+| 1. | Hauptstellen der Ernährungswirtschaft | Errichtet: |
+| --- | --- | --- |
+| a) | Hauptstelle für Getreide- und Futtermittelwirtschaft | 1a bis g durch Instruction Nr. 109 der Food and Agriculture Division der britischen Militärregierung vom 10. Juli 1946 (Amtsblatt für Ernährung und Landwirtschaft Nr. 2). |
+| b) | Hauptstelle für Vieh- und Fleischwirtschaft |  |
+| c) | Hauptstelle für Milch-, Fett- und Eierwirtschaft |  |
+| d) | Hauptstelle für Gartenbauerzeugnisse | 1f (Hauptstelle für Zuckerwirtschaft) ist durch Erlaß des Ernährungs- und Landwirtschaftsrats für das amerikanische und britische Besatzungsgebiet vom 27. Mai 1947 -III A 6 - 836/47 - in die Geschäftsstelle Zuckerwirtschaft des Ernährungs- und Landwirtschaftsrates umgewandelt worden. |
+| e) | Hauptstelle für Kartoffelwirtschaft |  |
+| f) | Hauptstelle für Zuckerwirtschaft, später Geschäftsstelle Zuckerwirtschaft des Ernährungsund Landwirtschaftsrates |  |
+| g) | Hauptstelle für Fischwirtschaft, später Hauptgeschäftsstelle Fischwirtschaft des Ernährungs- und Landwirtschaftsrates | 1g (Hauptstelle für Fischwirtschaft) ist durch die Erlasse des Ernährungs- und Landwirtschaftsrats für das amerikanische und britische Besatzungsgebiet vom 3. Mai 1947 - I/2 -1808/47 - und vom 19. Juli 1947 - III A 8 - 272/47 - in Hauptgeschäftsstelle für Fischwirtschaft umgewandelt worden. |
+| h) | Hauptstelle für Wein- und Trinkbranntweinwirtschaft |  |
+| i) | Hauptstelle für Brau- und Mineralwasserwirtschaft |  |
+|  |  | 1h und i durch Anordnung des Zentralamts für Ernährung und Landwirtschaft in der britischen Zone vom 10. Oktober 1946 (Amtsblatt für Ernährung und Landwirtschaft S. 35). |
+| Aufgelöst: 1a bis e und i durch Anordnung der Food and Agriculture Division der britischen Militärregierung vom 21. Mai 1947 (nicht veröffentlicht). |  |  |
+| 1h durch Erlaß der Verwaltung für Ernährung, Landwirtschaft und Forsten vom 18. Dezember 1947 (Amtsblatt für Ernährung, Landwirtschaft und Forsten 1948 S. 23). |  |  |
+| 2. | Saatenzentrale für die britische Zone | Errichtet durch Verordnung des Zentralamts für Ernährung und Landwirtschaft in der britischen Zone Nr. 135 vom 23. Dezember 1946 (Amtsblatt für Ernährung und Landwirtschaft 1947 S. 5). |
+|  |  | Aufgelöst durch Anordnung der Verwaltung für Ernährung, Landwirtschaft und Forsten vom 16. Juli 1948 (Amtsblatt für Ernährung, Landwirtschaft und Forsten S. 111). |
+
+### (XXXX) — Vorschriften für die Anwendung der Tabellen I bis V zu § 19 Abs. 3
+
+Die Tabellen I bis V, die dazu dienen, den Schätzwert nach § 19 Abs. 3 Satz 2 von Renten und Rentenanwartschaften zu berechnen, setzen Monatsrenten voraus, auf die ein Anspruch besteht oder bei Eintritt des Versorgungsfalles bestehen würde (Rentenanwartschaft). In den Fällen, in denen hinterbliebenen-versorgungsberechtigte Ehefrau und Kinder vorhanden sind, bestehen neben dem Anspruch auf Altersversorgung des Arbeitnehmers Witwen- und Waisenrentenanwartschaften, deren Schätzwerte ebenfalls zu ermitteln und dem Schätzwert der Rente des Arbeitnehmers hinzuzurechnen sind. Vor Anwendung der Tabellen sind daher die nach den vertraglichen Vereinbarungen, den rechtskräftigen Urteilen usw. und den Vorschriften des Gesetzes (z.B. zu berücksichtigende Dienstzeiten für die Alters- und Hinterbliebenenversorgung nach § 11 Abs. 2 Satz 2, Festsetzung der Höhe der ruhegehaltsfähigen Dienstbezüge nach § 11 Abs. 2 Sätze 3 und 4) bestehende monatliche Rente des Arbeitnehmers und etwaige auf Grund vorhandener Rentenanwartschaften sich ergebende Witwen- und Waisenrenten festzustellen. Verheiratungen und Wiederverheiratungen, die nach dem Inkrafttreten dieses Gesetzes erfolgt sind, bleiben unberücksichtigt; keinen Anspruch können ferner die nach dem Inkrafttreten dieses Gesetzes geborenen Kinder geltend machen (§ 11 Abs. 2 Satz 1). Zur Berechnung des Schätzwertes der Renten und Rentenanwartschaften sind die im Einzelfall in Betracht kommenden Faktoren in den Tabellen I bis V mit der monatlichen Rente des Arbeitnehmers und, gegebenenfalls, den Witwen- und Waisenrenten zu multiplizieren. Das Alter und die Altersdifferenz in Jahren sind bei der Anwendung der Tabellen so zu berechnen, daß ein angebrochenes Jahr als voll gezählt wird, wenn mehr als sechs Monate abgelaufen sind; andernfalls bleibt es unberücksichtigt.
 
 ### Tabelle I — zu § 19 Abs. 3
 
+Fundstelle des Originaltextes: BGBl. I 1965, 1082
+
+Faktoren für aktive Anwärter (Pensionierungsalter 65)
+
+| Alter | Rentenanwartschaft | Witwenrentenanwartschaft |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Frauen | Männer | Altersdifferenz zwischen Mann und Ehefrau |  |  |  |  |  |
+| 10 Jahre und mehr | 7 bis 9 Jahre | 4 bis 6 Jahre | 1 bis 3 Jahre | gleichaltrig oder ältere Frau |  |  |  |
+| 40 | 62 | 53 | 59 | 54 | 49 | 44 | 39 |
+| 41 | 64 | 55 | 60 | 55 | 50 | 45 | 40 |
+| 42 | 66 | 57 | 61 | 56 | 51 | 45 | 40 |
+| 43 | 68 | 59 | 62 | 57 | 51 | 46 | 41 |
+| 44 | 70 | 61 | 63 | 58 | 52 | 47 | 41 |
+| 45 | 73 | 63 | 64 | 59 | 53 | 47 | 42 |
+| 46 | 75 | 65 | 65 | 60 | 54 | 48 | 42 |
+| 47 | 78 | 67 | 66 | 61 | 54 | 48 | 42 |
+| 48 | 80 | 69 | 67 | 61 | 55 | 49 | 42 |
+| 49 | 83 | 72 | 68 | 62 | 55 | 49 | 43 |
+| 50 | 86 | 74 | 69 | 63 | 56 | 49 | 43 |
+| 51 | 89 | 77 | 70 | 63 | 57 | 50 | 43 |
+| 52 | 92 | 79 | 71 | 64 | 57 | 50 | 43 |
+| 53 | 95 | 82 | 72 | 65 | 58 | 50 | 43 |
+| 54 | 98 | 84 | 73 | 66 | 58 | 51 | 44 |
+| 55 | 101 | 87 | 74 | 66 | 59 | 51 | 44 |
+| 56 | 104 | 90 | 75 | 67 | 59 | 51 | 44 |
+| 57 | 107 | 92 | 76 | 67 | 59 | 51 | 44 |
+| 58 | 110 | 95 | 76 | 68 | 60 | 51 | 44 |
+| 59 | 114 | 98 | 77 | 68 | 60 | 51 | 43 |
+| 60 | 117 | 101 | 77 | 69 | 60 | 51 | 43 |
+| 61 | 121 | 104 | 78 | 69 | 60 | 51 | 43 |
+| 62 | 125 | 108 | 79 | 69 | 60 | 51 | 43 |
+| 63 | 130 | 112 | 79 | 70 | 60 | 51 | 43 |
+| 64 | 136 | 117 | 80 | 70 | 61 | 51 | 42 |
+| 65 | 143 | 123 | 80 | 71 | 61 | 51 | 42 |
+
 ### Tabelle II — zu § 19 Abs. 3
+
+Fundstelle des Originaltextes: BGBl. I 1965, 1083
+
+| Faktoren |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| a) für Invaliditätsrentner |  |  |  |  |  |  |  |
+| b) für Renten aus einer Verletzung des Lebens, des Körpers oder der Gesundheit |  |  |  |  |  |  |  |
+|  | laufende Renten | Witwenrentenanwartschaft |  |  |  |  |  |
+| Alter |  |  | Altersdifferenz zwischen Mann und Ehefrau |  |  |  |  |
+| Frauen | Männer | 10 Jahre und mehr | 7 bis 9 Jahre | 4 bis 6 Jahre | 1 bis 3 Jahre | gleichaltrig oder ältere Frau |  |
+| 40 | 174 | 150 | 127 | 121 | 115 | 109 | 102 |
+| 41 | 175 | 151 | 124 | 118 | 112 | 105 | 98 |
+| 42 | 175 | 151 | 121 | 115 | 109 | 102 | 95 |
+| 43 | 175 | 151 | 119 | 113 | 107 | 100 | 93 |
+| 44 | 175 | 151 | 117 | 111 | 104 | 98 | 90 |
+| 45 | 175 | 151 | 115 | 109 | 102 | 95 | 88 |
+| 46 | 175 | 151 | 113 | 107 | 100 | 92 | 85 |
+| 47 | 175 | 151 | 111 | 104 | 97 | 89 | 82 |
+| 48 | 175 | 151 | 108 | 101 | 94 | 86 | 79 |
+| 49 | 175 | 151 | 106 | 98 | 91 | 84 | 76 |
+| 50 | 175 | 151 | 103 | 96 | 88 | 81 | 73 |
+| 51 | 174 | 150 | 101 | 94 | 86 | 78 | 70 |
+| 52 | 174 | 150 | 99 | 91 | 84 | 76 | 68 |
+| 53 | 173 | 149 | 97 | 89 | 81 | 73 | 65 |
+| 54 | 171 | 147 | 95 | 87 | 79 | 71 | 63 |
+| 55 | 170 | 146 | 93 | 85 | 77 | 69 | 61 |
+| 56 | 168 | 145 | 92 | 84 | 75 | 67 | 58 |
+| 57 | 166 | 143 | 90 | 82 | 73 | 65 | 56 |
+| 58 | 164 | 141 | 89 | 80 | 72 | 63 | 54 |
+| 59 | 161 | 139 | 88 | 79 | 70 | 61 | 53 |
+| 60 | 158 | 136 | 86 | 77 | 68 | 59 | 51 |
+| 61 | 155 | 134 | 85 | 76 | 67 | 58 | 49 |
+| 62 | 152 | 131 | 84 | 75 | 66 | 56 | 48 |
+| 63 | 149 | 128 | 83 | 74 | 64 | 55 | 46 |
+| 64 | 146 | 126 | 82 | 72 | 63 | 53 | 44 |
+| 65 | 143 | 123 | 80 | 71 | 61 | 51 | 42 |
 
 ### Tabelle III — zu § 19 Abs. 3
 
+Fundstelle des Originaltextes: BGBl. I 1965, 1084
+
+Faktoren für Altersrentner
+
+|  | laufende Renten | Witwenrentenanwartschaft |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Alter |  |  | Altersdifferenz zwischen Mann und Ehefrau |  |  |  |  |
+| Frauen | Männer | 10 Jahre und mehr | 7 bis 9 Jahre | 4 bis 6 Jahre | 1 bis 3 Jahre | gleichaltrig oder ältere Frau |  |
+| 60 | 166 | 145 | 79 | 70 | 61 | 53 | 44 |
+| 61 | 162 | 140 | 79 | 70 | 61 | 53 | 44 |
+| 62 | 157 | 136 | 80 | 71 | 61 | 52 | 44 |
+| 63 | 153 | 132 | 80 | 71 | 61 | 52 | 43 |
+| 64 | 148 | 128 | 80 | 71 | 61 | 52 | 43 |
+| 65 | 143 | 123 | 80 | 71 | 61 | 51 | 42 |
+| 66 | 139 | 119 | 80 | 70 | 60 | 51 | 42 |
+| 67 | 134 | 115 | 80 | 70 | 60 | 50 | 41 |
+| 68 | 129 | 111 | 80 | 70 | 59 | 50 | 40 |
+| 69 | 124 | 107 | 80 | 69 | 59 | 49 | 40 |
+| 70 | 120 | 103 | 79 | 68 | 58 | 48 | 39 |
+| 71 | 115 | 99 | 79 | 68 | 57 | 47 | 38 |
+| 72 | 110 | 95 | 78 | 67 | 56 | 46 | 37 |
+| 73 | 106 | 91 | 77 | 66 | 55 | 45 | 36 |
+| 74 | 101 | 87 | 76 | 65 | 54 | 44 | 35 |
+| 75 | 97 | 83 | 75 | 64 | 53 | 43 | 34 |
+| 76 | 92 | 80 | 74 | 63 | 52 | 41 | 32 |
+| 77 | 88 | 76 | 73 | 61 | 50 | 40 | 31 |
+| 78 | 83 | 73 | 71 | 60 | 49 | 39 | 30 |
+| 79 | 79 | 69 | 70 | 58 | 47 | 37 | 29 |
+| 80 | 75 | 66 | 68 | 57 | 46 | 36 | 28 |
+| 81 | 71 | 63 | 67 | 55 | 44 | 35 | 26 |
+| 82 | 67 | 60 | 65 | 53 | 43 | 33 | 25 |
+| 83 | 63 | 57 | 63 | 52 | 41 | 32 | 24 |
+| 84 | 59 | 54 | 61 | 50 | 39 | 30 | 23 |
+| 85 | 56 | 51 | 59 | 48 | 38 | 29 | 21 |
+| 86 | 52 | 48 | 57 | 46 | 36 | 27 | 20 |
+| 87 | 49 | 45 | 55 | 44 | 34 | 26 | 19 |
+| 88 | 46 | 43 | 53 | 42 | 33 | 24 | 18 |
+| 89 | 43 | 40 | 51 | 40 | 31 | 23 | 17 |
+| 90 | 40 | 38 | 49 | 38 | 29 | 22 | 16 |
+| 91 | 37 | 36 | 46 | 36 | 28 | 20 | 15 |
+| 92 | 35 | 34 | 44 | 34 | 26 | 19 | 14 |
+| 93 | 32 | 32 | 42 | 32 | 24 | 18 | 13 |
+| 94 | 30 | 30 | 39 | 30 | 23 | 17 | 12 |
+| 95 | 28 | 28 | 37 | 28 | 21 | 15 | 11 |
+| 96 | 26 | 26 | 34 | 26 | 20 | 14 | 10 |
+| 97 | 24 | 24 | 32 | 24 | 18 | 13 | 9 |
+| 98 | 22 | 22 | 29 | 22 | 16 | 12 | 8 |
+| 99 | 21 | 21 | 24 | 19 | 14 | 10 | 6 |
+| 100 | 20 | 20 | 16 | 12 | 10 | 7 | 4 |
+
 ### Tabelle IV — zu § 19 Abs. 3
 
+Fundstelle des Originaltextes: BGBl. I 1965, 1085
+
+Faktoren für Witwen und Waisen
+
+| Alter | laufende Witwenrente | Alter | laufende Witwenrente | Alter | laufende Waisenrente |
+| --- | --- | --- | --- | --- | --- |
+| 20 | 285 | 60 | 166 | 0 | 174 |
+| 21 | 284 | 61 | 162 | 1 | 168 |
+| 22 | 282 | 62 | 157 | 2 | 161 |
+| 23 | 280 | 63 | 153 | 3 | 155 |
+| 24 | 279 | 64 | 148 | 4 | 148 |
+| 25 | 277 | 65 | 143 | 5 | 141 |
+| 26 | 275 | 66 | 139 | 6 | 134 |
+| 27 | 273 | 67 | 134 | 7 | 126 |
+| 28 | 271 | 68 | 129 | 8 | 118 |
+| 29 | 269 | 69 | 124 | 9 | 110 |
+| 30 | 267 | 70 | 120 | 10 | 102 |
+| 31 | 265 | 71 | 115 | 11 | 93 |
+| 32 | 262 | 72 | 110 | 12 | 84 |
+| 33 | 260 | 73 | 106 | 13 | 75 |
+| 34 | 258 | 74 | 101 | 14 | 65 |
+| 35 | 255 | 75 | 97 | 15 | 55 |
+| 36 | 253 | 76 | 92 | 16 | 45 |
+| 37 | 250 | 77 | 88 | 17 | 34 |
+| 38 | 247 | 78 | 83 | 18 | 23 |
+| 39 | 244 | 79 | 79 | 19 | 12 |
+| 40 | 242 | 80 | 75 | 20 | 0 |
+| 41 | 239 | 81 | 71 |  |  |
+| 42 | 236 | 82 | 67 |  |  |
+| 43 | 232 | 83 | 63 |  |  |
+| 44 | 229 | 84 | 59 |  |  |
+| 45 | 226 | 85 | 56 |  |  |
+| 46 | 223 | 86 | 52 |  |  |
+| 47 | 219 | 87 | 49 |  |  |
+| 48 | 215 | 88 | 46 |  |  |
+| 49 | 212 | 89 | 43 |  |  |
+| 50 | 208 | 90 | 40 |  |  |
+| 51 | 204 | 91 | 37 |  |  |
+| 52 | 200 | 92 | 35 |  |  |
+| 53 | 196 | 93 | 32 |  |  |
+| 54 | 192 | 94 | 30 |  |  |
+| 55 | 188 | 95 | 28 |  |  |
+| 56 | 184 | 96 | 26 |  |  |
+| 57 | 180 | 97 | 24 |  |  |
+| 58 | 175 | 98 | 22 |  |  |
+| 59 | 171 | 99 | 21 |  |  |
+|  |  | 100 | 20 |  |  |
+
 ### Tabelle V — zu § 19 Abs. 3
+
+Fundstelle des Originaltextes: BGBl. I 1965, 1086
+
+Faktoren für Waisenrentenanwartschaften
+
+| Alter des Berechtigten | Alter des Kindes |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 bis 2 | 3 bis 5 | 6 bis 8 | 9 bis 11 | 12 bis 14 | 15 bis 17 |  |
+| bis 42 | 10 | 7 | 5 | 3 | 1 | 0 |
+| 43 bis 47 | 15 | 10 | 7 | 4 | 2 | 1 |
+| 48 bis 52 | 20 | 14 | 9 | 5 | 3 | 1 |
+| 53 bis 57 | 28 | 21 | 13 | 8 | 4 | 1 |
+| 58 bis 62 | 39 | 29 | 20 | 12 | 6 | 1 |
+| 63 bis 67 | 50 | 39 | 27 | 16 | 9 | 2 |
+| 68 bis 72 | 50 | 50 | 36 | 23 | 12 | 3 |
+| 73 bis 77 | 50 | 50 | 50 | 32 | 17 | 5 |
+| über 77 | 50 | 50 | 50 | 50 | 24 | 8 |
+| Invaliditätsrentner mit einem Alter unter 65 Jahren sind ohne Rücksicht auf das tatsächliche Alter als 65jährig zu behandeln. |  |  |  |  |  |  |

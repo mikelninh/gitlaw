@@ -18,6 +18,8 @@
 
 4. die Bezeichnungen und Kennzeichen der Weltorganisation für geistiges Eigentum (Anlage 4)
 
+von der Eintragung als Warenzeichen ausgeschlossen sind.
+
 (2) Diese Bekanntmachung ergeht im Anschluß an die Bekanntmachung vom 19. September 1969 (Bundesgesetzbl. I S. 1736).*
 
 ### Schlussformel
@@ -28,19 +30,51 @@ Der Bundesminister der Justiz
 
 Bezeichnungen
 
-- "EUROPÄISCHE ORGANISATION ZUR SICHERUNG DER LUFTFAHRT" (EUROCONTROL)
+- "EUROPÄISCHE ORGANISATION ZUR SICHERUNG DER LUFTFAHRT"
 
-- "EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION" (EUROCONTROL)
+(EUROCONTROL)
 
-- ORGANISATION EUROPEENNE POUR LA SECURITE DE LA NAVIGATION AERIENNE" (EUROCONTROL)
+- "EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION"
 
-- "EUROPESE ORGANISATIE VOOR DE VEILIGHEID VAN DE LUCHTVAART" (EUROCONTROL)
+(EUROCONTROL)
+
+- ORGANISATION EUROPEENNE POUR LA SECURITE DE LA NAVIGATION
+
+AERIENNE"
+
+(EUROCONTROL)
+
+- "EUROPESE ORGANISATIE VOOR DE VEILIGHEID VAN DE LUCHTVAART"
+
+(EUROCONTROL)
+
+Abkürzung
+
+EUROCONTROL
+
+Kennzeichen
+
+(Inhalt: Nicht darstellbares Kennzeichen,
+
+Fundstelle: BGBl. I 1971, 671)
 
 ### Anlage 2 — Kennzeichen des Internationalen Ausstellungsbüros
 
+(Fundstelle: BGBl. I 1971, 672)
+
+[Abbildung: siehe amtliche Fassung]
+
 ### Anlage 3 — Kennzeichen der Organisation der Erdöl ausführenden Staaten
 
+(Fundstelle: BGBl. I 1971, 672)
+
+[Abbildung: siehe amtliche Fassung]
+
 ### Anlage 4 — Bezeichnungen und Kennzeichen der Weltorganisation für geistiges Eigentum
+
+(Fundstelle: BGBl. I 1971, 673, bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+[Abbildung: siehe amtliche Fassung]
 
 ### Anlage 5
 

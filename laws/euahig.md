@@ -56,9 +56,19 @@
 
 3. die Auslegung oder Anwendung einer Rechts- oder Verwaltungsvorschrift der Steuergesetze der Bundesrepublik Deutschland, eines Landes oder entsprechender Regelungen einer Gemeinde oder eines Gemeindeverbandes betrifft,
 
-4. sich bezieht auf a)eine grenzüberschreitende Transaktion oderb)die Frage, ob aa)durch die Tätigkeiten, denen eine Person nicht im Inland nachgeht, eine Betriebsstätte begründet wird oderbb)eine natürliche Person in dem Mitgliedstaat, der den Vorbescheid erteilt, steuerlich ansässig ist oder nicht, und eine grenzüberschreitende Transaktion oder die Frage, ob aa)durch die Tätigkeiten, denen eine Person nicht im Inland nachgeht, eine Betriebsstätte begründet wird oderbb)eine natürliche Person in dem Mitgliedstaat, der den Vorbescheid erteilt, steuerlich ansässig ist oder nicht, und durch die Tätigkeiten, denen eine Person nicht im Inland nachgeht, eine Betriebsstätte begründet wird oder eine natürliche Person in dem Mitgliedstaat, der den Vorbescheid erteilt, steuerlich ansässig ist oder nicht, und
+4. sich bezieht auf
+
+a) eine grenzüberschreitende Transaktion oder
+
+b) die Frage, ob
+
+aa) durch die Tätigkeiten, denen eine Person nicht im Inland nachgeht, eine Betriebsstätte begründet wird oder
+
+bb) eine natürliche Person in dem Mitgliedstaat, der den Vorbescheid erteilt, steuerlich ansässig ist oder nicht, und
 
 5. vor den Transaktionen oder den Tätigkeiten im Ausland, die möglicherweise als Gründung einer Betriebstätte zu betrachten sind, oder vor Abgabe der Steuererklärung für den Zeitraum, in dem die Transaktion oder die Tätigkeiten erfolgten, erteilt wird.
+
+Dies gilt auch, wenn der Vorbescheid im Zuge einer Außenprüfung erteilt oder geändert wird. Die grenzüberschreitende Transaktion kann unter anderem Investitionen, die Bereitstellung von Waren, Dienstleistungen oder Kapital oder den Einsatz materieller oder immaterieller Güter umfassen, wobei der Empfänger des grenzüberschreitenden Vorbescheids daran nicht unmittelbar beteiligt sein muss.
 
 (4) Eine Vorabverständigung über die Verrechnungspreisgestaltung im Sinne dieses Gesetzes ist eine Vereinbarung, eine Mitteilung oder eine andere Maßnahme mit ähnlicher Wirkung, die
 
@@ -66,7 +76,13 @@
 
 2. für eine bestimmte Person oder eine Gruppe von Personen getroffen, geändert oder erneuert wird, und sofern sich diese Person oder Gruppe von Personen darauf berufen kann, und
 
-3. im Vorfeld grenzüberschreitender Transaktionen zwischen verbundenen Unternehmen a)geeignete Kriterien zur Bestimmung der Verrechnungspreise für die betreffenden Transaktionen festlegt oderb)die Zuweisung von Gewinnen an eine Betriebstätte regelt. geeignete Kriterien zur Bestimmung der Verrechnungspreise für die betreffenden Transaktionen festlegt oder die Zuweisung von Gewinnen an eine Betriebstätte regelt.
+3. im Vorfeld grenzüberschreitender Transaktionen zwischen verbundenen Unternehmen
+
+a) geeignete Kriterien zur Bestimmung der Verrechnungspreise für die betreffenden Transaktionen festlegt oder
+
+b) die Zuweisung von Gewinnen an eine Betriebstätte regelt.
+
+Dies gilt auch, wenn der Vorbescheid im Zuge einer Außenprüfung erteilt oder geändert wird.
 
 (5) Ein Unternehmen ist ein verbundenes Unternehmen im Sinne dieses Gesetzes, wenn es unmittelbar oder mittelbar an der Geschäftsleitung, der Kontrolle oder dem Kapital eines anderen Unternehmens beteiligt ist oder wenn ein und dieselben Personen unmittelbar oder mittelbar an der Geschäftsleitung, der Kontrolle oder dem Kapital beider Unternehmen beteiligt sind.
 
@@ -98,6 +114,8 @@
 
 2. im Fall der Behörden der anderen Mitgliedstaaten, in Erfüllung der ihnen nach dem Recht des jeweiligen Mitgliedstaates übertragenen Aufgaben.
 
+(14) Dividenden von Unternehmen, deren Anteile nicht in einem Bankdepotkonto verwahrt werden, sind Dividenden oder sonstige als Dividenden behandelte Einkünfte, die auf ein anderes Konto als ein Verwahrkonto im Sinne von § 19 Nummer 26 des Gesetzes zum automatischen Austausch von Informationen über Finanzkonten in Steuersachen eingezahlt oder diesem gutgeschrieben werden.
+
 (15) Lebensversicherungsprodukte im Sinne dieses Gesetzes sind Versicherungsverträge im Sinne von § 19 Nummer 28 des Gesetzes zum automatischen Austausch von Informationen über Finanzkonten in Steuersachen mit Ausnahme von gemäß § 8 des Gesetzes zum automatischen Austausch von Informationen über Finanzkonten in Steuersachen meldepflichtigen rückkaufsfähigen Versicherungsverträgen im Sinne von § 19 Nummer 30 des Gesetzes zum automatischen Austausch von Informationen über Finanzkonten in Steuersachen, bei denen Leistungen aus den Verträgen im Todesfall eines Versicherungsnehmers zu zahlen sind.
 
 ### § 3 — Zuständigkeit und Prüfungsbefugnisse
@@ -127,6 +145,8 @@
 3. des Plattformen-Steuertransparenzgesetzes oder
 
 4. des Kryptowerte-Steuertransparenz-Gesetzes.
+
+Ist eine andere Finanzbehörde für die Anwendung und Durchsetzung der in Satz 1 Nummer 1 bis 4 genannten Gesetze zuständig, darf auch diese ein Ersuchen nach Satz 1 stellen.
 
 (2) § 93 Absatz 9 der Abgabenordnung findet mit der Maßgabe Anwendung, dass ein Hinweis nach § 93 Absatz 9 Satz 1 erster Halbsatz der Abgabenordnung und eine Benachrichtigung nach § 93 Absatz 9 Satz 2 der Abgabenordnung unterbleiben, wenn eine Anhörung Beteiligter nach § 117 Absatz 4 Satz 3 zweiter Halbsatz der Abgabenordnung nicht erfolgt. § 93b Absatz 2 Satz 2 der Abgabenordnung findet mit der Maßgabe Anwendung, dass als Finanzbehörde auch die zuständige Behörde eines anderen Mitgliedstaats gilt.
 
@@ -226,6 +246,8 @@ Bezieht sich ein Ersuchen nach den §§ 4 und 6 auf eine Gruppe von Steuerpflich
 
 7. Dividenden von Unternehmen, deren Anteile nicht in einem Bankdepotkonto verwahrt werden, wenn es sich nicht um Einkünfte aus Dividenden handelt, die gemäß Artikel 4, 5 oder 6 der Richtlinie 2011/96/EU von der Körperschaftsteuer befreit sind.
 
+Das zentrale Verbindungsbüro soll unbeschadet des § 2 Absatz 2 zweiter Teilsatz bei der Übermittlung der Informationen nach Satz 1 die Steueridentifikationsnummern übermitteln, die den in anderen Mitgliedstaaten ansässigen Personen durch die jeweiligen Mitgliedstaaten zugewiesen worden sind. Das zentrale Verbindungsbüro nimmt Informationen im Sinne von Satz 1 Nummer 1 bis 7, die ihm von anderen Mitgliedstaaten systematisch auf elektronischem Weg, ohne vorheriges Ersuchen übermittelt wurden, entgegen, speichert sie und leitet sie zur Durchführung des Besteuerungsverfahrens nach Maßgabe des § 88 Absatz 3 und 4 der Abgabenordnung an die zuständige Finanzbehörde weiter.
+
 (2) Das zentrale Verbindungsbüro übermittelt an andere Mitgliedstaaten systematisch auf elektronischem Weg, ohne vorheriges Ersuchen, die Informationen über Finanzkonten gemäß § 2 des Gesetzes zum automatischen Austausch von Informationen über Finanzkonten in Steuersachen.
 
 (3) Das zentrale Verbindungsbüro übermittelt zu nach dem 31. Dezember 2016 erteilten, getroffenen, geänderten oder erneuerten grenzüberschreitenden Vorbescheiden und zu nach dem 31. Dezember 2016 erteilten, getroffenen, geänderten oder erneuerten Vorabverständigungen über die Verrechnungspreisgestaltung im Weg des automatischen Austauschs die Informationen nach Absatz 7 an die zuständigen Behörden aller anderen Mitgliedstaaten sowie der Europäischen Kommission mit der Einschränkung, die für die Fälle nach Artikel 8a Absatz 8 der Amtshilferichtlinie gilt.
@@ -236,11 +258,15 @@ Bezieht sich ein Ersuchen nach den §§ 4 und 6 auf eine Gruppe von Steuerpflich
 
 2. zu grenzüberschreitenden Vorbescheiden und Vorabverständigungen über die Verrechnungspreisgestaltung, die in der Zeit zwischen dem 1. Januar 2014 und dem 31. Dezember 2016 erteilt, getroffen, geändert oder erneuert wurden, erfolgt die Informationsübermittlung nach Satz 1, unabhängig davon, ob sie noch gültig sind oder nicht.
 
+Ausgenommen von der genannten Übermittlung sind Informationen über grenzüberschreitende Vorbescheide und Vorabverständigungen über die Verrechnungspreisgestaltung, die vor dem 1. April 2016 für eine bestimmte Person oder für eine Gruppe von Personen erteilt, getroffen, geändert oder erneuert wurden, und deren gruppenweiter Jahresnettoumsatzerlös im Sinne von Artikel 2 Absatz 5 der Richtlinie 2013/34/EU des Europäischen Parlaments und des Rates vom 26. Juni 2013 über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG des Rates (ABl. L 182 vom 29.6.2013, S. 19, L 369 vom 24.12.2014, S. 79), die zuletzt durch die Richtlinie 2014/102/EU (ABl. L 334 vom 21.11.2014, S. 86) geändert worden ist, in dem Geschäftsjahr, das vor dem Zeitpunkt liegt, zu dem der grenzüberschreitende Vorbescheid oder die Vorabverständigung über die Verrechnungspreisgestaltung erteilt, getroffen, geändert oder erneuert wird, weniger als 40 Millionen Euro oder dem entsprechenden Betrag in einer anderen Währung betragen hat. Satz 3 gilt nicht für eine bestimmte Person oder für eine Gruppe von Personen, die hauptsächlich Finanz- und Investitionstätigkeiten ausüben.
+
 (5) Bilaterale oder multilaterale Vorabverständigungen über die Verrechnungspreisgestaltung mit Drittstaaten sind vom Geltungsbereich des automatischen Informationsaustauschs gemäß § 7 ausgenommen, sofern das internationale Steuerabkommen, in dessen Rahmen die Vorabverständigung über die Verrechnungspreisgestaltung ausgehandelt wurde, eine Weitergabe an Dritte nicht erlaubt. Solche bilateralen oder multilateralen Vorabverständigungen über die Verrechnungspreisgestaltung werden nach § 8 ausgetauscht, sofern
 
 1. das internationale Steuerabkommen, in dessen Rahmen die Vorabverständigung über die Verrechnungspreisgestaltung ausgehandelt wurde, eine Weitergabe erlaubt und
 
 2. die zuständige Behörde des Drittstaates die Weitergabe der Informationen genehmigt.
+
+Wenn bilaterale oder multilaterale Vorabverständigungen über die Verrechnungspreisgestaltung vom automatischen Informationsaustausch gemäß Satz 1 ausgenommen sind, werden stattdessen die Informationen nach Absatz 7, die in dem Antrag aufgeführt sind, der zu einer solchen bilateralen oder multilateralen Vorabverständigung über die Verrechnungspreisgestaltung geführt hat, nach den Absätzen 3 und 4 ausgetauscht.
 
 (6) Die Absätze 3 und 4 gelten nicht in Fällen, in denen ein grenzüberschreitender Vorbescheid ausschließlich die Steuerangelegenheiten einer oder mehrerer natürlicher Personen betrifft, es sei denn, der grenzüberschreitende Vorbescheid wurde nach dem 1. Januar 2026 erteilt, geändert oder erneuert und
 
@@ -248,11 +274,17 @@ Bezieht sich ein Ersuchen nach den §§ 4 und 6 auf eine Gruppe von Steuerpflich
 
 2. in dem grenzüberschreitenden Vorbescheid wird festgestellt, ob eine Person in dem Mitgliedstaat, der den Vorbescheid erteilt, steuerlich ansässig ist oder nicht.
 
+Für die Zwecke des Satzes 1 Nummer 1 umfasst der Betrag des grenzüberschreitenden Vorbescheids im Falle einer Reihe von Transaktionen, die verschiedene Waren, Dienstleistungen oder Vermögenswerte betrifft, unabhängig von dem im grenzüberschreitenden Vorbescheid genannten Betrag, den zugrunde liegenden Gesamtwert. Die Beträge werden nicht aggregiert, wenn dieselben Waren, Dienstleistungen oder Vermögenswerte Gegenstand mehrerer Transaktionen sind. Entgegen Satz 1 Nummer 2 schließt der Austausch von Informationen über grenzüberschreitende Vorbescheide, die natürliche Personen betreffen, keine Vorbescheide über die Quellenbesteuerung in Bezug auf Einkünfte Gebietsfremder aus unselbständiger Arbeit, Aufsichtsrats- oder Verwaltungsratsvergütungen oder Ruhegehälter ein.
+
 (7) Die vom zentralen Verbindungsbüro gemäß den Absätzen 3 und 4 zu übermittelnden Informationen müssen Folgendes enthalten:
 
 1. Angaben zu der Person und gegebenenfalls zu der Gruppe von Personen, der sie angehört; dies gilt nicht für natürliche Personen, es sei denn, der grenzüberschreitende Vorbescheid betrifft eine natürliche Person und wird nach den Absätzen 3 und 6 übermittelt;
 
-2. eine Zusammenfassung des Inhalts des grenzüberschreitenden Vorbescheids oder der Vorabverständigung über die Verrechnungspreisgestaltung, einschließlich einer Beschreibung der relevanten Geschäftstätigkeiten oder Transaktionen oder Reihen von Transaktionen und aller anderen Informationen, die der zuständigen Behörde bei der Bewertung eines potenziellen Steuerrisikos behilflich sein könnten, sofern dies nicht a)zur Preisgabe eines Handels-, Gewerbe- oder Berufsgeheimnisses oder eines Geschäftsverfahrens führt oderb)zur Preisgabe von Informationen führt, die die öffentliche Ordnung verletzen würden; zur Preisgabe eines Handels-, Gewerbe- oder Berufsgeheimnisses oder eines Geschäftsverfahrens führt oder zur Preisgabe von Informationen führt, die die öffentliche Ordnung verletzen würden;
+2. eine Zusammenfassung des Inhalts des grenzüberschreitenden Vorbescheids oder der Vorabverständigung über die Verrechnungspreisgestaltung, einschließlich einer Beschreibung der relevanten Geschäftstätigkeiten oder Transaktionen oder Reihen von Transaktionen und aller anderen Informationen, die der zuständigen Behörde bei der Bewertung eines potenziellen Steuerrisikos behilflich sein könnten, sofern dies nicht
+
+a) zur Preisgabe eines Handels-, Gewerbe- oder Berufsgeheimnisses oder eines Geschäftsverfahrens führt oder
+
+b) zur Preisgabe von Informationen führt, die die öffentliche Ordnung verletzen würden;
 
 3. das jeweilige Datum der Erteilung oder des Abschlusses, der Änderung oder der Erneuerung des grenzüberschreitenden Vorbescheids oder der Vorabverständigung über die Verrechnungspreisgestaltung;
 
@@ -272,7 +304,13 @@ Bezieht sich ein Ersuchen nach den §§ 4 und 6 auf eine Gruppe von Steuerpflich
 
 11. gegebenenfalls Identifizierungsangaben zu allen Personen in den anderen Mitgliedstaaten, die wahrscheinlich von dem grenzüberschreitenden Vorbescheid oder der Vorabverständigung über die Verrechnungspreisgestaltung betroffen sind, sowie Angaben dazu, zu welchen Mitgliedstaaten die betreffenden Personen in Beziehung stehen; dies gilt nicht für natürliche Personen, es sei denn, der grenzüberschreitende Vorbescheid wird nach den Absätzen 3 und 6 übermittelt, und
 
-12. Angaben dazu, ob die übermittelten Informationen a)auf dem grenzüberschreitenden Vorbescheid oder der Vorabverständigung über die Verrechnungspreisgestaltung selbst beruhen oderb)auf einem Antrag gemäß Absatz 5 Satz 3 beruhen. auf dem grenzüberschreitenden Vorbescheid oder der Vorabverständigung über die Verrechnungspreisgestaltung selbst beruhen oder auf einem Antrag gemäß Absatz 5 Satz 3 beruhen.
+12. Angaben dazu, ob die übermittelten Informationen
+
+a) auf dem grenzüberschreitenden Vorbescheid oder der Vorabverständigung über die Verrechnungspreisgestaltung selbst beruhen oder
+
+b) auf einem Antrag gemäß Absatz 5 Satz 3 beruhen.
+
+Auf die praktischen Regelungen, die zur Erleichterung des Austauschs der in diesem Absatz aufgezählten Informationen von der Europäischen Kommission zur Umsetzung von Artikel 8a der Amtshilferichtlinie erlassen worden sind, wird verwiesen. Hierzu zählen auch Maßnahmen zur standardisierten Übermittlung der in diesem Absatz genannten Informationen als Teil des Verfahrens zur Festlegung des Standardformblatts, das gemäß Artikel 20 Absatz 5 der Amtshilferichtlinie vorgesehenen ist. Ab dem Zeitpunkt seiner Bereitstellung ist das Zentralverzeichnis der Mitgliedstaaten gemäß Artikel 21 Absatz 5 der Amtshilferichtlinie zu nutzen.
 
 (8) In den Fällen der Absätze 1 bis 5 und 9 bis 14c ist gemäß § 117 Absatz 4 Satz 3 der Abgabenordnung keine Anhörung der Beteiligten erforderlich.
 
@@ -293,6 +331,8 @@ Bezieht sich ein Ersuchen nach den §§ 4 und 6 auf eine Gruppe von Steuerpflich
 1. die zuständigen Behörden aller Mitgliedstaaten, in denen der jeweilige meldepflichtige Anbieter als ansässig gilt, und
 
 2. die zuständigen Behörden aller Mitgliedstaaten, in denen das unbewegliche Vermögen belegen ist, sofern der jeweilige meldepflichtige Anbieter relevante Tätigkeiten nach § 5 Absatz 1 Satz 1 Nummer 1 des Plattformen-Steuertransparenzgesetzes erbracht hat.
+
+Die Übermittlung erfolgt auf elektronischem Weg. Auf die praktischen Regelungen, die zur Erleichterung des Austauschs der in Satz 1 genannten Informationen von der Europäischen Kommission zur Umsetzung von Artikel 8ac der Amtshilferichtlinie erlassen worden sind, wird verwiesen. Hierzu zählen auch Maßnahmen zur standardisierten Übermittlung der in Satz 1 genannten Informationen als Teil des Verfahrens zur Festlegung des Standardformats, das gemäß Artikel 20 Absatz 4 der Amtshilferichtlinie vorgesehen ist.
 
 (14b) Das zentrale Verbindungsbüro übermittelt im Wege des automatischen Austauschs die ihm nach § 9 des Kryptowerte-Steuertransparenz-Gesetzes gemeldeten Informationen über zu meldende Nutzer und zu meldende beherrschende Personen an die zuständigen Behörden aller Mitgliedstaaten der Europäischen Union, in denen der jeweilige zu meldende Nutzer oder die jeweilige zu meldende beherrschende Person als ansässig gilt. Die Übermittlung erfolgt auf elektronischem Weg.
 
@@ -336,6 +376,8 @@ Das zentrale Verbindungsbüro leitet Informationen, die andere Mitgliedstaaten s
 
 3. unter Einhaltung des deutschen Verfahrensrechts im Beisein eines zuständigen inländischen Bediensteten Personen befragen und Aufzeichnungen prüfen.
 
+Sofern angezeigt, ist die Teilnahme an behördlichen Ermittlungen, einschließlich der Befragung von Personen und der Prüfung von Aufzeichnungen, mittels elektronischer Kommunikationsmittel zu gestatten; § 87a Absatz 1 Satz 4 der Abgabenordnung gilt entsprechend. Das zentrale Verbindungsbüro bestätigt dem anderen Mitgliedstaat sein Einverständnis zu Ersuchen nach den vorstehenden Sätzen innerhalb von 60 Tagen nach Erhalt des Ersuchens. Lehnt es das Ersuchen ab, sind dem anderen Mitgliedstaat die Gründe hierfür mitzuteilen.
+
 (2) Bei dem Informationsaustausch gemäß Absatz 1 stellt die Finanzbehörde sicher, dass Bediensteten der anderen Mitgliedstaaten nur solche Informationen offenbart werden, die nach § 4 übermittelt werden dürfen. Sind die erbetenen Informationen in den Unterlagen enthalten, zu denen die Finanzbehörde Zugang hat, so werden den Bediensteten des anderen Mitgliedstaats Kopien dieser Unterlagen ausgehändigt.
 
 (3) Die Befugnisse der Bediensteten der anderen Mitgliedstaaten bestimmen sich nach deutschem Verfahrensrecht; sie gehen nicht über das hinaus, was
@@ -343,6 +385,8 @@ Das zentrale Verbindungsbüro leitet Informationen, die andere Mitgliedstaaten s
 1. für die in Absatz 1 Nummer 1 bis 3 genannten Zwecke erforderlich ist und
 
 2. das Recht des jeweiligen anderen Mitgliedstaates seinen Bediensteten gestattet.
+
+Verweigert eine Person in Fällen des Absatzes 1 Satz 1 Nummer 3 die Mitwirkung, gilt diese Verweigerung wie eine Verweigerung gegenüber inländischen Bediensteten.
 
 (4) Befugte Bedienstete des anderen Mitgliedstaats müssen, wenn sie sich nach Absatz 1 auf deutschem Hoheitsgebiet aufhalten, jederzeit eine schriftliche Vollmacht vorlegen können, aus der ihre Identität und dienstliche Stellung hervorgehen.
 
@@ -472,6 +516,14 @@ Sofern die Komplexität eines Ersuchens es erfordert, können bevollmächtigte i
 
 5. zur Bekämpfung der Geldwäsche und der Terrorismusfinanzierung.
 
+Sollen Informationen für einen anderen Zweck verwendet werden, ist die Einwilligung des anderen Mitgliedstaats einzuholen. Eine Einwilligung ist entbehrlich, wenn
+
+1. der andere Mitgliedstaat der zuständigen Behörde eine Liste mit anderen als den in Satz 1 genannten Zwecken, für die Informationen und Schriftstücke gemäß seinem nationalen Recht verwendet werden dürfen, übermittelt hat und die beabsichtigte Verwendung von den in der Liste genannten Zwecken umfasst ist oder
+
+2. der Zweck der Verwendung unter einen auf Artikel 215 des Vertrags über die Arbeitsweise der Europäischen Union gestützten Rechtsakt fällt.
+
+In Fällen des Satzes 3 Nummer 2 können die erhaltenen Informationen und Schriftstücke an die Zentralstelle für Sanktionsdurchsetzung sowie das Zollkriminalamt übermittelt werden.
+
 ### § 19a — Verletzung des Schutzes personenbezogener Daten
 
 (1) Kommt es in Bezug auf Informationen, die im Rahmen dieses Gesetzes verarbeitet werden, zu einer Verletzung des Datenschutzes, unterrichtet das zentrale Verbindungsbüro unverzüglich die Europäische Kommission hierüber und über alle getroffenen Abhilfemaßnahmen. Das zentrale Verbindungsbüro veranlasst alles, um die Ursachen und die Auswirkungen der Verletzung des Datenschutzes zu ermitteln und einzudämmen sowie um notwendige Abhilfe zu schaffen. Sofern die Verletzung des Datenschutzes nicht umgehend und angemessen eingedämmt werden kann, beantragt das zentrale Verbindungsbüro schriftlich gegenüber der Europäischen Kommission, seinen Zugang zum CCN-Netz nach Artikel 3 Nummer 13 der Amtshilferichtlinie für die Zwecke der Anwendung dieses Gesetzes auszusetzen. Das zentrale Verbindungsbüro unterrichtet die Europäische Kommission unverzüglich, sobald die Verletzung des Datenschutzes behoben worden ist und beantragt die Wiederherstellung seines Zugangs zum CCN-Netz.
@@ -488,9 +540,19 @@ Sofern die Komplexität eines Ersuchens es erfordert, können bevollmächtigte i
 
 (2) Die zuständige Behörde übermittelt
 
-1. der Europäischen Kommission a)jährlich Statistiken zum Umfang des automatischen Informationsaustauschs gemäß § 7 Absatz 1, 2, 10, 11, 14a und Angaben zu den administrativen und anderen einschlägigen Kosten und Nutzen des erfolgten Austauschs und zu allen möglichen Änderungen, sowohl für die Steuerverwaltung als auch für Dritte,b)jährlich die Ergebnisse der Bewertung nach Absatz 1,c)alle sachdienlichen Informationen, die für die Bewertung der Wirksamkeit der Zusammenarbeit der Verwaltungsbehörden gemäß der Amtshilferichtlinie bei der Bekämpfung von Steuerhinterziehung und -umgehung notwendig sind,d)statistische Angaben, die der Bewertung der Amtshilferichtlinie dienen; jährlich Statistiken zum Umfang des automatischen Informationsaustauschs gemäß § 7 Absatz 1, 2, 10, 11, 14a und Angaben zu den administrativen und anderen einschlägigen Kosten und Nutzen des erfolgten Austauschs und zu allen möglichen Änderungen, sowohl für die Steuerverwaltung als auch für Dritte, jährlich die Ergebnisse der Bewertung nach Absatz 1, alle sachdienlichen Informationen, die für die Bewertung der Wirksamkeit der Zusammenarbeit der Verwaltungsbehörden gemäß der Amtshilferichtlinie bei der Bekämpfung von Steuerhinterziehung und -umgehung notwendig sind, statistische Angaben, die der Bewertung der Amtshilferichtlinie dienen;
+1. der Europäischen Kommission
+
+a) jährlich Statistiken zum Umfang des automatischen Informationsaustauschs gemäß § 7 Absatz 1, 2, 10, 11, 14a und Angaben zu den administrativen und anderen einschlägigen Kosten und Nutzen des erfolgten Austauschs und zu allen möglichen Änderungen, sowohl für die Steuerverwaltung als auch für Dritte,
+
+b) jährlich die Ergebnisse der Bewertung nach Absatz 1,
+
+c) alle sachdienlichen Informationen, die für die Bewertung der Wirksamkeit der Zusammenarbeit der Verwaltungsbehörden gemäß der Amtshilferichtlinie bei der Bekämpfung von Steuerhinterziehung und -umgehung notwendig sind,
+
+d) statistische Angaben, die der Bewertung der Amtshilferichtlinie dienen;
 
 2. den anderen betroffenen Mitgliedstaaten der Europäischen Union einmal jährlich eine Rückmeldung zum automatischen Austausch von Informationen.
+
+Bei der Übermittlung ist die Durchführungsverordnung (EU) 2015/2378 der Kommission vom 15. Dezember 2015 zur Festlegung von Durchführungsbestimmungen zu bestimmten Artikeln der Richtlinie 2011/16/EU des Rates über die Zusammenarbeit der Verwaltungsbehörden im Bereich der Besteuerung und zur Aufhebung der Durchführungsverordnung (EU) Nr. 1156/2012 (ABl. L 332 vom 18.12.2015, S. 19) zu berücksichtigen.
 
 (3) Das Bundesministerium der Finanzen legt im Einvernehmen mit den obersten Finanzbehörden der Länder die Einzelheiten zur Übermittlung im Sinne des Absatzes 1 in einem Schreiben fest. Dieses Schreiben ist im Bundessteuerblatt zu veröffentlichen.
 

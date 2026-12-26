@@ -84,7 +84,21 @@ Auf Grund des § 9 Abs. 1 Satz 1 Nr. 2 und 6 und Abs. 3 des Seeaufgabengesetzes 
 
 (2) Meldepflichtig ist:
 
-1. jedes Ereignis, das wenigstens eine der nachstehenden Folgen hat: a)den Tod oder die schwere Verletzung eines Menschen, verursacht durch oder im Zusammenhang mit dem Betrieb eines Schiffes,b)das Verschwinden eines Menschen von Bord eines Schiffes, verursacht durch oder im Zusammenhang mit dem Betrieb eines Schiffes,c)den Verlust, vermutlichen Verlust oder die Aufgabe eines Schiffes,d)einen Sachschaden an einem Schiff,e)das Aufgrundlaufen oder den Schiffbruch eines Schiffes oder die Beteiligung eines Schiffes an einem Zusammenstoß,f)einen durch oder im Zusammenhang mit dem Betrieb eines Schiffes verursachten Sachschaden,g)einen Umweltschaden als Folge einer durch oder im Zusammenhang mit dem Betrieb eines oder mehrerer Schiffe verursachten Beschädigung eines oder mehrerer Schiffe; den Tod oder die schwere Verletzung eines Menschen, verursacht durch oder im Zusammenhang mit dem Betrieb eines Schiffes, das Verschwinden eines Menschen von Bord eines Schiffes, verursacht durch oder im Zusammenhang mit dem Betrieb eines Schiffes, den Verlust, vermutlichen Verlust oder die Aufgabe eines Schiffes, einen Sachschaden an einem Schiff, das Aufgrundlaufen oder den Schiffbruch eines Schiffes oder die Beteiligung eines Schiffes an einem Zusammenstoß, einen durch oder im Zusammenhang mit dem Betrieb eines Schiffes verursachten Sachschaden, einen Umweltschaden als Folge einer durch oder im Zusammenhang mit dem Betrieb eines oder mehrerer Schiffe verursachten Beschädigung eines oder mehrerer Schiffe;
+1. jedes Ereignis, das wenigstens eine der nachstehenden Folgen hat:
+
+a) den Tod oder die schwere Verletzung eines Menschen, verursacht durch oder im Zusammenhang mit dem Betrieb eines Schiffes,
+
+b) das Verschwinden eines Menschen von Bord eines Schiffes, verursacht durch oder im Zusammenhang mit dem Betrieb eines Schiffes,
+
+c) den Verlust, vermutlichen Verlust oder die Aufgabe eines Schiffes,
+
+d) einen Sachschaden an einem Schiff,
+
+e) das Aufgrundlaufen oder den Schiffbruch eines Schiffes oder die Beteiligung eines Schiffes an einem Zusammenstoß,
+
+f) einen durch oder im Zusammenhang mit dem Betrieb eines Schiffes verursachten Sachschaden,
+
+g) einen Umweltschaden als Folge einer durch oder im Zusammenhang mit dem Betrieb eines oder mehrerer Schiffe verursachten Beschädigung eines oder mehrerer Schiffe;
 
 2. jedes durch oder im Zusammenhang mit dem Betrieb eines Schiffes verursachte Ereignis, durch das ein Schiff oder ein Mensch in Gefahr gerät, oder als dessen Folge ein schwerer Schaden an einem Schiff einem meerestechnischen Bauwerk oder der Umwelt verursacht werden könnte.
 
@@ -101,6 +115,8 @@ Auf Grund des § 9 Abs. 1 Satz 1 Nr. 2 und 6 und Abs. 3 des Seeaufgabengesetzes 
 5. Name und Kommunikationsverbindung, unter der detaillierte Informationen über die Ladung des Schiffes erhältlich sind,
 
 6. Einzelheiten des Ereignisses.
+
+Die Angaben nach Satz 1 sind auch dann zu melden, wenn auf See treibende Container, Stückgüter oder Schlämme von umweltschädlichen Stoffen beobachtet werden.
 
 (3) Unabhängig von Absatz 1 haben auch die Berufsgenossenschaft für Transport und Verkehrswirtschaft, eine vom oder für den Schiffseigner herangezogene Klassifikationsgesellschaft und die Lotsen des betroffenen Schiffes eine Meldepflicht an die Bundesstelle für Seeunfalluntersuchung für die in Absatz 2 genannten Ereignisse.
 
@@ -131,6 +147,8 @@ Der nach § 7 Absatz 2 und 2a zur Meldung eines Ereignisses verpflichtete Schiff
 2. im sonstigen Übereinkommensgebiet im Sinne des Artikels 1 Absatz 1 des Internationalen Übereinkommens von Nairobi von 2007 über die Beseitigung von Wracks (BGBl. 2013 II S. 530, 531) (Wrackbeseitigungsübereinkommen) oder,
 
 3. soweit der Geltungsbereich des Übereinkommens auf dieses erstreckt wurde, im Küstenmeer
+
+eines anderen Vertragsstaates, so ist die Meldung nach Maßgabe des Satzes 2 und des Absatzes 3 an die zuständige Behörde dieses Staates zu richten.
 
 (3) Die Meldungen nach den Absätzen 1 und 2 müssen folgende Angaben enthalten:
 
@@ -182,8 +200,7 @@ Der Betreiber eines Seeschiffes unter Bundesflagge, das den Panamakanal befahren
 
 2. die für die Durchfahrt allgemein anerkannten Regeln der Technik und der seemännischen Praxis eingehalten werden.
 
-### § 9 — Entscheidungsfreiheit des Schiffsführers
-im Interesse einer sicheren Schiffsführung
+### § 9 — Entscheidungsfreiheit des Schiffsführers im Interesse einer sicheren Schiffsführung
 
 Der Schiffsführer darf nicht durch den Reeder, den Charterer oder irgendeine andere Person daran gehindert werden, eine Entscheidung zu treffen, die nach dem fachlichen Urteil des Schiffsführers für eine sichere Schiffsführung erforderlich ist, insbesondere bei schwerem Wetter und grober See.
 

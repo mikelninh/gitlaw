@@ -43,9 +43,39 @@ Ein Antrag nach § 135 Absatz 1 Satz 1 des Fünften Buches Sozialgesetzbuch oder
 
 (4) Folgende Unterlagen und Nachweise sind nach den Grundsätzen der evidenzbasierten Medizin grundsätzlich in die Ermittlung des aktuellen Standes der medizinischen Erkenntnisse einzubeziehen und auszuwerten:
 
-1. für die Bewertung diagnostischer Methoden als Unterlagen und Nachweise der Evidenzstufe a)I a systematische Übersichtsarbeiten von Studien der Evidenzstufe I b,b)I b randomisierte kontrollierte Studien,c)I c andere Interventionsstudien,d)II a systematische Übersichtsarbeiten von Studien zur diagnostischen Testgenauigkeit der Evidenzstufe II b,e)II b Querschnitts- und Kohortenstudien, aus denen sich alle diagnostischen Kenngrößen zur Testgenauigkeit, insbesondere zu Sensitivität und Spezifität, Wahrscheinlichkeitsverhältnissen, positivem und negativem prädiktiven Wert berechnen lassen,f)III andere Studien, aus denen sich die diagnostischen Kenngrößen zur Testgenauigkeit, insbesondere zu Sensitivität und Spezifität, Wahrscheinlichkeitsverhältnissen berechnen lassen sowieg)IV Assoziationsbeobachtungen, pathophysiologische Überlegungen, deskriptive Darstellungen, Einzelfallberichte, nicht mit Studien belegte Meinungen anerkannter Expertinnen und Experten, Berichte von Expertenkomitees und Konsensuskonferenzen, I a systematische Übersichtsarbeiten von Studien der Evidenzstufe I b, I b randomisierte kontrollierte Studien, I c andere Interventionsstudien, II a systematische Übersichtsarbeiten von Studien zur diagnostischen Testgenauigkeit der Evidenzstufe II b, II b Querschnitts- und Kohortenstudien, aus denen sich alle diagnostischen Kenngrößen zur Testgenauigkeit, insbesondere zu Sensitivität und Spezifität, Wahrscheinlichkeitsverhältnissen, positivem und negativem prädiktiven Wert berechnen lassen, III andere Studien, aus denen sich die diagnostischen Kenngrößen zur Testgenauigkeit, insbesondere zu Sensitivität und Spezifität, Wahrscheinlichkeitsverhältnissen berechnen lassen sowie IV Assoziationsbeobachtungen, pathophysiologische Überlegungen, deskriptive Darstellungen, Einzelfallberichte, nicht mit Studien belegte Meinungen anerkannter Expertinnen und Experten, Berichte von Expertenkomitees und Konsensuskonferenzen,
+1. für die Bewertung diagnostischer Methoden als Unterlagen und Nachweise der Evidenzstufe
 
-2. für die Bewertung therapeutischer Methoden als Unterlagen und Nachweise der Evidenzstufe a)I a systematische Übersichtsarbeiten von Studien der Evidenzstufe I b,b)I b randomisierte klinische Studien,c)II a systematische Übersichtsarbeiten von Studien der Evidenzstufe II b,d)II b prospektive vergleichende Kohortenstudien,e)III retrospektive vergleichende Studien,f)IV Fallserien und andere nicht vergleichende Studien,g)V Assoziationsbeobachtungen, pathophysiologische Überlegungen, deskriptive Darstellungen, Einzelfallberichte, nicht mit Studien belegte Meinungen anerkannter Expertinnen und Experten, Berichte von Expertenkomitees und Konsensuskonferenzen. I a systematische Übersichtsarbeiten von Studien der Evidenzstufe I b, I b randomisierte klinische Studien, II a systematische Übersichtsarbeiten von Studien der Evidenzstufe II b, II b prospektive vergleichende Kohortenstudien, III retrospektive vergleichende Studien, IV Fallserien und andere nicht vergleichende Studien, V Assoziationsbeobachtungen, pathophysiologische Überlegungen, deskriptive Darstellungen, Einzelfallberichte, nicht mit Studien belegte Meinungen anerkannter Expertinnen und Experten, Berichte von Expertenkomitees und Konsensuskonferenzen.
+a) I a systematische Übersichtsarbeiten von Studien der Evidenzstufe I b,
+
+b) I b randomisierte kontrollierte Studien,
+
+c) I c andere Interventionsstudien,
+
+d) II a systematische Übersichtsarbeiten von Studien zur diagnostischen Testgenauigkeit der Evidenzstufe II b,
+
+e) II b Querschnitts- und Kohortenstudien, aus denen sich alle diagnostischen Kenngrößen zur Testgenauigkeit, insbesondere zu Sensitivität und Spezifität, Wahrscheinlichkeitsverhältnissen, positivem und negativem prädiktiven Wert berechnen lassen,
+
+f) III andere Studien, aus denen sich die diagnostischen Kenngrößen zur Testgenauigkeit, insbesondere zu Sensitivität und Spezifität, Wahrscheinlichkeitsverhältnissen berechnen lassen sowie
+
+g) IV Assoziationsbeobachtungen, pathophysiologische Überlegungen, deskriptive Darstellungen, Einzelfallberichte, nicht mit Studien belegte Meinungen anerkannter Expertinnen und Experten, Berichte von Expertenkomitees und Konsensuskonferenzen,
+
+2. für die Bewertung therapeutischer Methoden als Unterlagen und Nachweise der Evidenzstufe
+
+a) I a systematische Übersichtsarbeiten von Studien der Evidenzstufe I b,
+
+b) I b randomisierte klinische Studien,
+
+c) II a systematische Übersichtsarbeiten von Studien der Evidenzstufe II b,
+
+d) II b prospektive vergleichende Kohortenstudien,
+
+e) III retrospektive vergleichende Studien,
+
+f) IV Fallserien und andere nicht vergleichende Studien,
+
+g) V Assoziationsbeobachtungen, pathophysiologische Überlegungen, deskriptive Darstellungen, Einzelfallberichte, nicht mit Studien belegte Meinungen anerkannter Expertinnen und Experten, Berichte von Expertenkomitees und Konsensuskonferenzen.
+
+Der Auftrag nach Absatz 2 Satz 1 ist entsprechend auszugestalten. Auf die Einbeziehung von Unterlagen und Nachweisen niedrigerer Evidenzstufen kann verzichtet werden, wenn die Bewertungsentscheidung bereits auf Grund hinreichend aussagekräftiger Unterlagen und Nachweise einer höheren Evidenzstufe getroffen werden kann.
 
 ### § 5 — Bewertung und Abwägungsprozess zur Erstellung eines Beschlussentwurfs
 
@@ -69,6 +99,8 @@ Der Gemeinsame Bundesausschuss erstellt in einem umfassenden Abwägungsprozess e
 
 3. die Feststellung, dass die Untersuchungs- oder Behandlungsmethode nicht das Potential einer erforderlichen Behandlungsalternative bietet, insbesondere weil sie schädlich oder unwirksam ist.
 
+Die Aussetzung eines Methodenbewertungsverfahrens nach § 135 des Fünften Buches Sozialgesetzbuch ist außer in den nach § 137e Absatz 1 Satz 1 und Absatz 7 Satz 5 des Fünften Buches Sozialgesetzbuch und § 137h Absatz 4 Satz 11 des Fünften Buches Sozialgesetzbuch geregelten Fällen ausgeschlossen. Konkrete Anhaltspunkte im Sinne von § 135 Absatz 1 Satz 6 des Fünften Buches Sozialgesetzbuch dafür, dass eine fristgerechte Beschlussfassung nicht zustande kommt, liegen in der Regel insbesondere dann vor, wenn ein halbes Jahr vor Ablauf der Frist nach Satz 1 das Stellungnahmeverfahren nach § 6 noch nicht eingeleitet wurde.
+
 (3) Die Frist für die Beschlussfassung nach § 137c Absatz 1 des Fünften Buches Sozialgesetzbuch richtet sich nach § 137c Absatz 1 Satz 6 des Fünften Buches Sozialgesetzbuch. Von den Fristvorgaben für die einzelnen Verfahrensschritte in den §§ 3 bis 6 kann mit der Maßgabe abgewichen werden, dass das Methodenbewertungsverfahren in der Regel innerhalb von spätestens drei Jahren abgeschlossen ist, es sei denn, dass auch bei Straffung des Verfahrens im Einzelfall eine längere Verfahrensdauer erforderlich ist. Der Gemeinsame Bundesausschuss kann entsprechend dem Ergebnis der abschließenden Gesamtbewertung der Untersuchungs- oder Behandlungsmethode nur Folgendes beschließen:
 
 1. die Feststellung, dass der Nutzen der Methode hinreichend belegt ist und sie für eine ausreichende, zweckmäßige und wirtschaftliche Versorgung der Versicherten im Krankenhaus erforderlich ist,
@@ -76,6 +108,8 @@ Der Gemeinsame Bundesausschuss erstellt in einem umfassenden Abwägungsprozess e
 2. die Feststellung, dass die Untersuchungs- oder Behandlungsmethode das Potential einer erforderlichen Behandlungsalternative bietet, ihr Nutzen aber noch nicht hinreichend belegt ist, und die gleichzeitige Beschlussfassung einer Richtlinie zur Erprobung nach § 137e Absatz 1 und 2 des Fünften Buches Sozialgesetzbuch unter Aussetzung des Bewertungsverfahrens,
 
 3. die Feststellung, dass die Methode nicht das Potential einer erforderlichen Behandlungsalternative bietet, insbesondere weil sie schädlich oder unwirksam ist, und den Ausschluss dieser Methode aus der Krankenhausversorgung zu Lasten der Krankenkassen.
+
+Abweichend von Satz 3 kann der Gemeinsame Bundesausschuss ein Methodenbewertungsverfahren nach § 137c des Fünften Buches Sozialgesetzbuch ausnahmsweise für einen befristeten Zeitraum aussetzen, wenn der Nutzen der Methode noch nicht hinreichend belegt ist, aber zu erwarten ist, dass solche Studien in naher Zukunft vorliegen werden.
 
 ### § 8 — Tragende Gründe
 

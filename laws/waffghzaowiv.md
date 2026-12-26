@@ -2,7 +2,7 @@
 
 **Abkürzung:** WaffGHZAOWiV
 **Ausfertigungsdatum:** 1976-06-01
-**Stand:** Zuletzt geändert durch Art. 8 G v. 11.10.2002 I 3970; 2003, 1957
+**Stand:** Zuletzt geändert durch Art. 8 G v. 11.10.2002 I 3970; 2003 I 1957
 
 ---
 
@@ -23,3 +23,5 @@ Diese Verordnung gilt, soweit die Zuständigkeit zur Verfolgung und Ahndung von 
 Diese Verordnung tritt am 1. Juli 1976 in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister der Finanzen

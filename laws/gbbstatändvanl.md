@@ -1,5 +1,4 @@
-# Statut der GBB Genossenschafts-Holding Berlin (Anlage zur Verordnung zur
-Änderung des Statuts der Genossenschaftsbank Berlin und zu deren Umwandlung)
+# Statut der GBB Genossenschafts-Holding Berlin (Anlage zur Verordnung zur Änderung des Statuts der Genossenschaftsbank Berlin und zu deren Umwandlung)
 
 **Abkürzung:** GBBStatÄndVAnl
 **Ausfertigungsdatum:** 1991-11-15
@@ -59,6 +58,8 @@ Organe der Holding sind der Vorstand, der Verwaltungsrat und die Hauptversammlun
 
 3. ein Vertreter des Bundesministeriums für Ernährung und Landwirtschaft.
 
+Die Mitglieder des Verwaltungsrats werden von der Aufsichtsbehörde berufen. Die jeweilige Zahl der Verwaltungsratsmitglieder bestimmt die Aufsichtsbehörde.
+
 (2) Die Berufung der Mitglieder des Verwaltungsrats erfolgt längstens für die Zeit bis zur Beendigung der Hauptversammlung, die über die Entlastung für das vierte Geschäftsjahr nach dem Beginn der Amtszeit beschließt. Das Geschäftsjahr, in dem die Amtszeit beginnt, wird nicht mitgerechnet. Im Falle des vorzeitigen Ausscheidens eines Verwaltungsratsmitglieds wird das an seine Stelle tretende Mitglied für die Restdauer der Amtszeit des ausgeschiedenen Mitglieds bestellt.
 
 (3) Der Verwaltungsrat wählt aus seiner Mitte einen Vorsitzenden und einen stellvertretenden Vorsitzenden jeweils für die Dauer seiner Amtszeit. Wiederwahl ist zulässig.
@@ -100,6 +101,8 @@ Organe der Holding sind der Vorstand, der Verwaltungsrat und die Hauptversammlun
 1. den Erwerb, die Veräußerung und die Belastung von Grundstücken und Gebäuden,
 
 2. den Abschluß, wesentliche Änderungen oder die Aufhebung von Unternehmensverträgen.
+
+Der Verwaltungsrat kann weitere Geschäfte von seiner Zustimmung abhängig machen.
 
 ### § 9 — Beschlüsse und Sitzungen des Verwaltungsrats
 

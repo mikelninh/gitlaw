@@ -2,7 +2,8 @@
 
 **Abkürzung:** AltautoV
 **Ausfertigungsdatum:** 1997-07-04
-**Stand:** Neugefasst durch Bek. v. 21.6.2002 I 2214;
+**Stand:** zuletzt geändert durch Art. 1 V v. 18.11.2020 I 2451
+**Hinweis:** Neugefasst durch Bek. v. 21.6.2002 I 2214;
 
 ---
 
@@ -48,7 +49,15 @@
 
 12. "Beseitigung" jedes der anwendbaren in Anlage 1 des Kreislaufwirtschaftsgesetzes genannten Verfahren;
 
-13. „gefährlicher Stoff“ jeden Stoff, der die Kriterien für eine der folgenden in Anhang I der Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006 (ABl. L 353 vom 31.12.2008, S. 1) dargelegten Gefahrenklassen oder -kategorien erfüllt: a)Gefahrenklassen 2.1 bis 2.4, 2.6 und 2.7, 2.8 Typen A und B, 2.9, 2.10, 2.12, 2.13 Kategorien 1 und 2, 2.14 Kategorien 1 und 2, 2.15 Typen A bis F,b)Gefahrenklassen 3.1 bis 3.6, 3.7 mit Ausnahme von Wirkungen auf oder über die Laktation, 3.8 mit Ausnahme von narkotisierenden Wirkungen, 3.9 und 3.10,c)Gefahrenklasse 4.1,d)Gefahrenklasse 5.1; Gefahrenklassen 2.1 bis 2.4, 2.6 und 2.7, 2.8 Typen A und B, 2.9, 2.10, 2.12, 2.13 Kategorien 1 und 2, 2.14 Kategorien 1 und 2, 2.15 Typen A bis F, Gefahrenklassen 3.1 bis 3.6, 3.7 mit Ausnahme von Wirkungen auf oder über die Laktation, 3.8 mit Ausnahme von narkotisierenden Wirkungen, 3.9 und 3.10, Gefahrenklasse 4.1, Gefahrenklasse 5.1;
+13. „gefährlicher Stoff“ jeden Stoff, der die Kriterien für eine der folgenden in Anhang I der Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006 (ABl. L 353 vom 31.12.2008, S. 1) dargelegten Gefahrenklassen oder -kategorien erfüllt:
+
+a) Gefahrenklassen 2.1 bis 2.4, 2.6 und 2.7, 2.8 Typen A und B, 2.9, 2.10, 2.12, 2.13 Kategorien 1 und 2, 2.14 Kategorien 1 und 2, 2.15 Typen A bis F,
+
+b) Gefahrenklassen 3.1 bis 3.6, 3.7 mit Ausnahme von Wirkungen auf oder über die Laktation, 3.8 mit Ausnahme von narkotisierenden Wirkungen, 3.9 und 3.10,
+
+c) Gefahrenklasse 4.1,
+
+d) Gefahrenklasse 5.1;
 
 14. "Annahmestelle" Betriebe oder Betriebsteile, die Altfahrzeuge zur Bereitstellung und Weiterleitung an Demontagebetriebe annehmen, ohne selbst Demontagebetrieb zu sein;
 
@@ -68,7 +77,13 @@
 
 22. "Wirtschaftsbeteiligte" Hersteller, deren Bevollmächtigte, Vertreiber sowie Betreiber von Rücknahmestellen, Annahmestellen, Demontagebetrieben, Schredderanlagen, sonstigen Anlagen zur weiteren Behandlung, Verwertungsbetrieben und sonstigen Betrieben zur Behandlung von Altfahrzeugen einschließlich ihrer Bauteile und Werkstoffe sowie Kfz-Versicherungsgesellschaften;
 
-23. "Fahrzeugleergewicht" maßgebliches Leergewicht eines Kraftfahrzeugs zur Ermittlung der Verwertungsziele, das wie folgt bestimmt wird:-für Kraftfahrzeuge der Klasse M1, die bis zum 31. Dezember 1996 zugelassen worden sind: Leergewicht gemäß Fahrzeugbrief oder Zulassungsbescheinigung Teil I abzüglich Gewicht des Tankinhalts bei einer 90-prozentigen Füllung,-für Kraftfahrzeuge der Klasse M1, die ab dem 1. Januar 1997 zugelassen worden sind: Leergewicht gemäß Fahrzeugbrief oder Zulassungsbescheinigung Teil I abzüglich Gewicht des Tankinhalts bei einer 90-prozentigen Füllung und abzüglich Gewicht des Fahrers (75 kg),-für Kraftfahrzeuge der Klasse N1: Leergewicht gemäß Fahrzeugbrief oder Zulassungsbescheinigung Teil I abzüglich Gewicht des Tankinhalts bei einer 90-prozentigen Füllung und abzüglich Gewicht des Fahrers (75 kg). für Kraftfahrzeuge der Klasse M1, die bis zum 31. Dezember 1996 zugelassen worden sind: Leergewicht gemäß Fahrzeugbrief oder Zulassungsbescheinigung Teil I abzüglich Gewicht des Tankinhalts bei einer 90-prozentigen Füllung, für Kraftfahrzeuge der Klasse M1, die ab dem 1. Januar 1997 zugelassen worden sind: Leergewicht gemäß Fahrzeugbrief oder Zulassungsbescheinigung Teil I abzüglich Gewicht des Tankinhalts bei einer 90-prozentigen Füllung und abzüglich Gewicht des Fahrers (75 kg), für Kraftfahrzeuge der Klasse N1: Leergewicht gemäß Fahrzeugbrief oder Zulassungsbescheinigung Teil I abzüglich Gewicht des Tankinhalts bei einer 90-prozentigen Füllung und abzüglich Gewicht des Fahrers (75 kg).
+23. "Fahrzeugleergewicht" maßgebliches Leergewicht eines Kraftfahrzeugs zur Ermittlung der Verwertungsziele, das wie folgt bestimmt wird:
+
+- für Kraftfahrzeuge der Klasse M1, die bis zum 31. Dezember 1996 zugelassen worden sind: Leergewicht gemäß Fahrzeugbrief oder Zulassungsbescheinigung Teil I abzüglich Gewicht des Tankinhalts bei einer 90-prozentigen Füllung,
+
+- für Kraftfahrzeuge der Klasse M1, die ab dem 1. Januar 1997 zugelassen worden sind: Leergewicht gemäß Fahrzeugbrief oder Zulassungsbescheinigung Teil I abzüglich Gewicht des Tankinhalts bei einer 90-prozentigen Füllung und abzüglich Gewicht des Fahrers (75 kg),
+
+- für Kraftfahrzeuge der Klasse N1: Leergewicht gemäß Fahrzeugbrief oder Zulassungsbescheinigung Teil I abzüglich Gewicht des Tankinhalts bei einer 90-prozentigen Füllung und abzüglich Gewicht des Fahrers (75 kg).
 
 (2) Annahmestellen, Rücknahmestellen, Demontagebetriebe, Schredderanlagen und sonstige Anlagen zur weiteren Behandlung sind im Sinne dieser Verordnung anerkannt, wenn
 
@@ -122,9 +137,19 @@
 
 (1) Die Wirtschaftsbeteiligten stellen sicher, dass bezogen auf das durchschnittliche Fahrzeugleergewicht aller pro Jahr überlassenen Altfahrzeuge folgende Zielvorgaben erreicht werden:
 
-1. spätestens ab 1. Januar 2006a)Wiederverwendung und Verwertung mindestens 85 Gewichtsprozent,b)Wiederverwendung und stoffliche Verwertung mindestens 80 Gewichtsprozent und Wiederverwendung und Verwertung mindestens 85 Gewichtsprozent, Wiederverwendung und stoffliche Verwertung mindestens 80 Gewichtsprozent und
+1. spätestens ab 1. Januar 2006
 
-2. spätestens ab 1. Januar 2015a)Wiederverwendung und Verwertung mindestens 95 Gewichtsprozent,b)Wiederverwendung und stoffliche Verwertung mindestens 85 Gewichtsprozent. Wiederverwendung und Verwertung mindestens 95 Gewichtsprozent, Wiederverwendung und stoffliche Verwertung mindestens 85 Gewichtsprozent.
+a) Wiederverwendung und Verwertung mindestens 85 Gewichtsprozent,
+
+b) Wiederverwendung und stoffliche Verwertung mindestens 80 Gewichtsprozent und
+
+2. spätestens ab 1. Januar 2015
+
+a) Wiederverwendung und Verwertung mindestens 95 Gewichtsprozent,
+
+b) Wiederverwendung und stoffliche Verwertung mindestens 85 Gewichtsprozent.
+
+Die Hersteller von Fahrzeugen oder deren Bevollmächtigte veröffentlichen jährlich Daten über die Erreichung der Zielvorgaben nach Satz 1.
 
 (2) Betreiber von Annahmestellen, Rücknahmestellen, Demontagebetrieben, Schredderanlagen und sonstigen Anlagen zur weiteren Behandlung müssen die für sie jeweils geltenden Anforderungen des Anhangs erfüllen. Die in Satz 1 genannten Betreiber dürfen Altfahrzeuge oder Restkarossen nur annehmen oder behandeln, wenn die Betriebe im Sinne von § 2 Abs. 2 anerkannt sind.
 
@@ -172,6 +197,8 @@ Bescheinigungen nach § 5 Absatz 3 Satz 1 darf nur erteilen, wer
 
 7. Datum der Ausstellung und des Ablaufs der Bescheinigung.
 
+Bei Demontagebetrieben, die von einem oder mehreren Herstellern oder deren Bevollmächtigten für die unentgeltliche Rücknahme von Altfahrzeugen bestimmt worden sind, sind zusätzlich die Hersteller oder deren Bevollmächtigte anzugeben, die den Demontagebetrieb hierzu bestimmt haben. Die Anforderungen nach den Sätzen 1 bis 3 gelten auch für Sachverständige, technische Überwachungsorganisationen oder Entsorgergemeinschaften, die die in Satz 1 genannten Betriebe als Entsorgungsfachbetriebe anerkennen. Die in Satz 1 genannte Stelle erstellt nach den Angaben aus Satz 2 Nr. 1 bis 5 und Satz 3 regelmäßig zu aktualisierende Listen und gibt diese in geeigneter Weise öffentlich bekannt.
+
 (3) Der Sachverständige (§ 6) teilt der für die Überwachung des jeweiligen Betriebs zuständigen Behörde mindestens 14 Tage vor der Überprüfung zur Erteilung der Bescheinigung nach § 5 Abs. 3 den Überprüfungstermin mit. Satz 1 gilt entsprechend bei Betrieben gemäß § 2 Abs. 2 Nr. 2.
 
 ### § 8 — Abfallvermeidung
@@ -205,6 +232,8 @@ Bescheinigungen nach § 5 Absatz 3 Satz 1 darf nur erteilen, wer
 3. die Entwicklung und Optimierung von Möglichkeiten zur Wiederverwendung und zur stofflichen oder sonstigen Verwertung von Altfahrzeugen und ihren Bauteilen;
 
 4. die bei der stofflichen und sonstigen Verwertung erzielten Fortschritte zur Verringerung des zu entsorgenden Abfalls und zur Erhöhung der Rate der stofflichen und sonstigen Verwertung.
+
+Die jeweiligen Wirtschaftsbeteiligten sind verpflichtet, den Herstellern oder deren Bevollmächtigten die entsprechenden Informationen zu den Nummern 2 bis 4 zur Verfügung zu stellen.
 
 (2) Der Hersteller von Fahrzeugen oder dessen Bevollmächtigter hat diese Informationen den potenziellen Fahrzeugkäufern zugänglich zu machen. Die Informationen sind in die Werbeschriften für das neue Fahrzeug aufzunehmen.
 
@@ -270,7 +299,11 @@ Hersteller von Fahrzeugen, die keine Niederlassung im Geltungsbereich dieser Ver
 
 ### Anhang — Anforderungen an die Annahme und Rücknahme von Altfahrzeugen, an die ordnungsgemäße und schadlose Verwertung von Altfahrzeugen und Restkarossen sowie an die ordnungsgemäße und schadlose Entsorgung der dabei anfallenden Abfälle
 
-1. Allgemeine Anforderungen Die Vorschriften der §§ 62, 63 des Wasserhaushaltsgesetzes sowie der Rechtsverordnung nach § 23 Absatz 1 Nummer 6 in Verbindung mit § 62 Absatz 4 des Wasserhaushaltsgesetzes bleiben unberührt.
+Fundstelle des Originaltextes: BGBl. I 2002, 2221 - 2225; bzgl. der einzelnen Änderungen vgl. Fußnote
+
+1. Allgemeine Anforderungen
+
+Die Vorschriften der §§ 62, 63 des Wasserhaushaltsgesetzes sowie der Rechtsverordnung nach § 23 Absatz 1 Nummer 6 in Verbindung mit § 62 Absatz 4 des Wasserhaushaltsgesetzes bleiben unberührt.
 
 2. Anforderungen an Annahmestellen und Rücknahmestellen
 
@@ -298,15 +331,53 @@ Hersteller von Fahrzeugen, die keine Niederlassung im Geltungsbereich dieser Ver
 
 2.2.6 Im Bereich der Einfahrt ist ein Hinweisschild mit Name, Anschrift und Öffnungszeiten des Betriebes zu befestigen.
 
-2.3 Dokumentation In einem Betriebstagebuch sind sämtliche Zu- und Abgänge von Altfahrzeugen schriftlich festzuhalten. Darüber hinaus sind festzuhalten:-Durchschriften der Verwertungsnachweise für alle entgegengenommenen Altfahrzeuge,-besondere Vorkommnisse und Betriebsstörungen einschließlich der Ursachen und der durchgeführten Abhilfemaßnahmen. Durchschriften der Verwertungsnachweise für alle entgegengenommenen Altfahrzeuge, besondere Vorkommnisse und Betriebsstörungen einschließlich der Ursachen und der durchgeführten Abhilfemaßnahmen. Das Betriebstagebuch ist auf Verlangen der überwachenden Kfz-Innung, dem Sachverständigen oder der zuständigen Behörde vorzulegen. Außerdem ist die Zusammenarbeit mit den Demontagebetrieben durch Verträge zu dokumentieren.
+2.3 Dokumentation
 
-2.4 Rücknahmestellen Die Anforderungen der Nummern 2.1 bis 2.3 gelten für Rücknahmestellen entsprechend.
+In einem Betriebstagebuch sind sämtliche Zu- und Abgänge von Altfahrzeugen schriftlich festzuhalten. Darüber hinaus sind festzuhalten:
+
+- Durchschriften der Verwertungsnachweise für alle entgegengenommenen Altfahrzeuge,
+
+- besondere Vorkommnisse und Betriebsstörungen einschließlich der Ursachen und der durchgeführten Abhilfemaßnahmen.
+
+Das Betriebstagebuch ist auf Verlangen der überwachenden Kfz-Innung, dem Sachverständigen oder der zuständigen Behörde vorzulegen. Außerdem ist die Zusammenarbeit mit den Demontagebetrieben durch Verträge zu dokumentieren.
+
+2.4 Rücknahmestellen
+
+Die Anforderungen der Nummern 2.1 bis 2.3 gelten für Rücknahmestellen entsprechend.
 
 3. Anforderungen an Demontagebetriebe
 
 3.1 Anforderungen an die Errichtung und Ausrüstung
 
-3.1.1 Platzgröße und Platzaufteilung für die Altfahrzeugbehandlung müssen der Anzahl der anfallenden Altfahrzeuge und der Art ihrer Behandlung angepasst und so gewählt sein, dass die Anforderungen dieses Anhangs eingehalten werden. Die Betriebsfläche ist in folgende Bereiche zu gliedern:-Anlieferung (Annahme und Erfassung),-Eingangslager für nicht vorbehandelte Altfahrzeuge,-Betriebsteile zur Vorbehandlung von Altfahrzeuge,-Lager für vorbehandelte Altfahrzeuge,-Demontage,-Lager für gebrauchsfähige Kraftfahrzeugteile, die keine Flüssigkeiten enthalten,-Lager für gebrauchsfähige flüssigkeitstragende Kraftfahrzeugteile,-Lager für feste Abfälle zur Verwertung oder Beseitigung,-Lager für flüssige Abfälle zur Verwertung oder Beseitigung,-Lager für Restkarossen zum Abtransport,-Fläche zur Verdichtung, sofern Maßnahmen zur Verdichtung durchgeführt werden. Anlieferung (Annahme und Erfassung), Eingangslager für nicht vorbehandelte Altfahrzeuge, Betriebsteile zur Vorbehandlung von Altfahrzeuge, Lager für vorbehandelte Altfahrzeuge, Demontage, Lager für gebrauchsfähige Kraftfahrzeugteile, die keine Flüssigkeiten enthalten, Lager für gebrauchsfähige flüssigkeitstragende Kraftfahrzeugteile, Lager für feste Abfälle zur Verwertung oder Beseitigung, Lager für flüssige Abfälle zur Verwertung oder Beseitigung, Lager für Restkarossen zum Abtransport, Fläche zur Verdichtung, sofern Maßnahmen zur Verdichtung durchgeführt werden. Die verschiedenen Arbeitsbereiche sind deutlich zu kennzeichnen. Die angelieferten Altfahrzeuge dürfen vor ihrer Vorbehandlung nur auf Flächen zwischengelagert werden, die dafür geeignet sind.
+3.1.1 Platzgröße und Platzaufteilung für die Altfahrzeugbehandlung müssen der Anzahl der anfallenden Altfahrzeuge und der Art ihrer Behandlung angepasst und so gewählt sein, dass die Anforderungen dieses Anhangs eingehalten werden.
+
+Die Betriebsfläche ist in folgende Bereiche zu gliedern:
+
+- Anlieferung (Annahme und Erfassung),
+
+- Eingangslager für nicht vorbehandelte Altfahrzeuge,
+
+- Betriebsteile zur Vorbehandlung von Altfahrzeuge,
+
+- Lager für vorbehandelte Altfahrzeuge,
+
+- Demontage,
+
+- Lager für gebrauchsfähige Kraftfahrzeugteile, die keine Flüssigkeiten enthalten,
+
+- Lager für gebrauchsfähige flüssigkeitstragende Kraftfahrzeugteile,
+
+- Lager für feste Abfälle zur Verwertung oder Beseitigung,
+
+- Lager für flüssige Abfälle zur Verwertung oder Beseitigung,
+
+- Lager für Restkarossen zum Abtransport,
+
+- Fläche zur Verdichtung, sofern Maßnahmen zur Verdichtung durchgeführt werden.
+
+Die verschiedenen Arbeitsbereiche sind deutlich zu kennzeichnen.
+
+Die angelieferten Altfahrzeuge dürfen vor ihrer Vorbehandlung nur auf Flächen zwischengelagert werden, die dafür geeignet sind.
 
 3.1.2 Platzausrüstung
 
@@ -330,13 +401,43 @@ Hersteller von Fahrzeugen, die keine Niederlassung im Geltungsbereich dieser Ver
 
 3.2.1.4 Die Anforderungen nach den Nummern 3.2.1.2 und 3.2.1.3 gelten für den innerbetrieblichen Transport entsprechend.
 
-3.2.1.5 Der Betreiber hat ein Betriebstagebuch schriftlich zu führen und ein Betriebshandbuch schriftlich zu erstellen. Die Anforderungen an das Betriebstagebuch ergeben sich aus den Dokumentationspflichten nach Nummer 3.3. Das Betriebshandbuch muss insbesondere die Bestimmungen über die Behandlung und Lagerung der Altfahrzeuge sowie Arbeits- und Betriebsanweisungen enthalten. Die Anforderungen gemäß TA Abfall Nummer 5.4 (GMBl. 1991 S. 147) gelten entsprechend. An die Stelle von Nummer 5.4.3.1 der TA Abfall treten die Anforderungen nach § 5 Absatz 1 der Entsorgungsfachbetriebeverordnung vom 2. Dezember 2016 in der jeweils geltenden Fassung.
+3.2.1.5 Der Betreiber hat ein Betriebstagebuch schriftlich zu führen und ein Betriebshandbuch schriftlich zu erstellen. Die Anforderungen an das Betriebstagebuch ergeben sich aus den Dokumentationspflichten nach Nummer 3.3. Das Betriebshandbuch muss insbesondere die Bestimmungen über die Behandlung und Lagerung der Altfahrzeuge sowie Arbeits- und Betriebsanweisungen enthalten.
+
+Die Anforderungen gemäß TA Abfall Nummer 5.4 (GMBl. 1991 S. 147) gelten entsprechend. An die Stelle von Nummer 5.4.3.1 der TA Abfall treten die Anforderungen nach § 5 Absatz 1 der Entsorgungsfachbetriebeverordnung vom 2. Dezember 2016 in der jeweils geltenden Fassung.
 
 3.2.2 Vorbehandlung
 
-3.2.2.1 Betreiber von Demontagebetrieben müssen nach der Anlieferung bei jedem Altfahrzeug unverzüglich-die Batterien entnehmen,-den Flüssiggastank nach Vorgaben des Herstellers sachgerecht behandeln und-die pyrotechnischen Bauteile durch geschultes Fachpersonal nach Vorgabe der Hersteller entweder demontieren und in zugelassenen Anlagen entsorgen lassen oder durch Auslösung im eingebauten Zustand unschädlich machen. die Batterien entnehmen, den Flüssiggastank nach Vorgaben des Herstellers sachgerecht behandeln und die pyrotechnischen Bauteile durch geschultes Fachpersonal nach Vorgabe der Hersteller entweder demontieren und in zugelassenen Anlagen entsorgen lassen oder durch Auslösung im eingebauten Zustand unschädlich machen. Betreiber von Demontagebetrieben müssen vor der weiteren Behandlung folgende Betriebsflüssigkeiten und Betriebsmittel entfernen und getrennt sammeln:-Kraftstoff (dazu zählt auch Flüssiggas für den Fahrzeugantrieb),-Kühlerflüssigkeit,-Bremsflüssigkeit,-Scheibenwaschflüssigkeit,-Kältemittel aus Klimaanlagen (FCKW u. a.),-Ölfilter,-Motorenöl, Getriebeöl, Differenzialöl, Hydrauliköl und Stoßdämpferöl, sofern keine Demontage der Stoßdämpfer erfolgt; diese Öle können miteinander vermischt werden, sofern sie nach den Bestimmungen der Altölverordnung der Sammelkategorie 1 zuzuordnen sind. Kraftstoff (dazu zählt auch Flüssiggas für den Fahrzeugantrieb), Kühlerflüssigkeit, Bremsflüssigkeit, Scheibenwaschflüssigkeit, Kältemittel aus Klimaanlagen (FCKW u. a.), Ölfilter, Motorenöl, Getriebeöl, Differenzialöl, Hydrauliköl und Stoßdämpferöl, sofern keine Demontage der Stoßdämpfer erfolgt; diese Öle können miteinander vermischt werden, sofern sie nach den Bestimmungen der Altölverordnung der Sammelkategorie 1 zuzuordnen sind. Satz 2 gilt nicht für Bauteile, die als Ersatzteile wiederverwendet werden sollen, z. B. Motoren und Getriebe, wenn diese anschließend unverzüglich ausgebaut werden. Bauteile und Materialien, von denen eine Gefahr für Grund- und Oberflächenwasser ausgehen kann, sind auf den dafür vorgesehenen befestigten und überdachten Flächen zu lagern. Stoffe, die nach der Allgemeinen Verwaltungsvorschrift zum Wasserhaushaltsgesetz über die Einstufung wassergefährdender Stoffe in Wassergefährdungsklassen (VwVwS, BAnz. Nr. 98a vom 29. Mai 1999) als wassergefährdend eingestuft werden oder einzustufen sind, sind in dafür zugelassenen Behältern unter Beachtung der erlassenen Verordnungen der Länder zum Umgang mit wassergefährdenden Stoffen und über Fachbetriebe (AnlagenV - VAwS) abzufüllen und zu lagern.
+3.2.2.1 Betreiber von Demontagebetrieben müssen nach der Anlieferung bei jedem Altfahrzeug unverzüglich
 
-3.2.2.2 Die Vorbehandlung nach Nummer 3.2.2.1 hat nach dem Stand der Technik zu erfolgen. Bei der Trockenlegung ist insbesondere die Tropffreiheit aller Aggregate zu erzielen. Alle Öffnungen, aus denen Flüssigkeiten austreten können, sind dicht zu verschließen. Von Satz 3 kann abgewichen werden, wenn die Restkarossen auf einer stoffundurchlässigen Fläche gelagert werden, die den allgemein anerkannten Regeln nach Wasserrecht entspricht. Das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit kann im Einvernehmen mit dem Bundesministerium für Wirtschaft und Energie den jeweiligen Stand der Technik bekannt geben.
+- die Batterien entnehmen,
+
+- den Flüssiggastank nach Vorgaben des Herstellers sachgerecht behandeln und
+
+- die pyrotechnischen Bauteile durch geschultes Fachpersonal nach Vorgabe der Hersteller entweder demontieren und in zugelassenen Anlagen entsorgen lassen oder durch Auslösung im eingebauten Zustand unschädlich machen.
+
+Betreiber von Demontagebetrieben müssen vor der weiteren Behandlung folgende Betriebsflüssigkeiten und Betriebsmittel entfernen und getrennt sammeln:
+
+- Kraftstoff (dazu zählt auch Flüssiggas für den Fahrzeugantrieb),
+
+- Kühlerflüssigkeit,
+
+- Bremsflüssigkeit,
+
+- Scheibenwaschflüssigkeit,
+
+- Kältemittel aus Klimaanlagen (FCKW u. a.),
+
+- Ölfilter,
+
+- Motorenöl, Getriebeöl, Differenzialöl, Hydrauliköl und Stoßdämpferöl, sofern keine Demontage der Stoßdämpfer erfolgt; diese Öle können miteinander vermischt werden, sofern sie nach den Bestimmungen der Altölverordnung der Sammelkategorie 1 zuzuordnen sind.
+
+Satz 2 gilt nicht für Bauteile, die als Ersatzteile wiederverwendet werden sollen, z. B. Motoren und Getriebe, wenn diese anschließend unverzüglich ausgebaut werden.
+
+Bauteile und Materialien, von denen eine Gefahr für Grund- und Oberflächenwasser ausgehen kann, sind auf den dafür vorgesehenen befestigten und überdachten Flächen zu lagern. Stoffe, die nach der Allgemeinen Verwaltungsvorschrift zum Wasserhaushaltsgesetz über die Einstufung wassergefährdender Stoffe in Wassergefährdungsklassen (VwVwS, BAnz. Nr. 98a vom 29. Mai 1999) als wassergefährdend eingestuft werden oder einzustufen sind, sind in dafür zugelassenen Behältern unter Beachtung der erlassenen Verordnungen der Länder zum Umgang mit wassergefährdenden Stoffen und über Fachbetriebe (AnlagenV - VAwS) abzufüllen und zu lagern.
+
+3.2.2.2 Die Vorbehandlung nach Nummer 3.2.2.1 hat nach dem Stand der Technik zu erfolgen. Bei der Trockenlegung ist insbesondere die Tropffreiheit aller Aggregate zu erzielen. Alle Öffnungen, aus denen Flüssigkeiten austreten können, sind dicht zu verschließen. Von Satz 3 kann abgewichen werden, wenn die Restkarossen auf einer stoffundurchlässigen Fläche gelagert werden, die den allgemein anerkannten Regeln nach Wasserrecht entspricht.
+
+Das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit kann im Einvernehmen mit dem Bundesministerium für Wirtschaft und Energie den jeweiligen Stand der Technik bekannt geben.
 
 3.2.2.3 Für die Entnahme der Kraftstoffe sind dem Stand der Technik entsprechende, für die Entnahme von Kältemitteln geschlossene Systeme zu verwenden. Beim Umgang mit brennbaren Flüssigkeiten sind die einschlägigen Bestimmungen einzuhalten wie z. B. die Gefahrstoffverordnung, die Verordnung über brennbare Flüssigkeiten und Regelungen zum Explosionsschutz.
 
@@ -346,17 +447,55 @@ Hersteller von Fahrzeugen, die keine Niederlassung im Geltungsbereich dieser Ver
 
 3.2.3.1 Der Betrieb muss technisch, organisatorisch und personell in der Lage sein, diejenigen Kraftfahrzeugteile zerstörungsfrei auszubauen, die als ganze Bauteile oder Baugruppen wiederverwendet werden sollen.
 
-3.2.3.2 Betreiber von Demontagebetrieben müssen vor der weiteren Behandlung folgende Stoffe, Materialien und Bauteile wegen ihres Schad- und Störstoffcharakters entfernen:-den Latentwärmespeicher nach Vorgabe des Herstellers,-Stoßdämpfer, wenn nicht trockengelegt,-asbesthaltige Bauteile,-quecksilberhaltige Bauteile wie z. B. Schalter, soweit durchführbar,-nach Anhang II der Richtlinie 2000/53/EG des Europäischen Parlaments und des Rates vom 18. September 2000 über Altfahrzeuge (ABl. EG Nr. L 269 S. 34) in der jeweils geltenden Fassung gekennzeichnete Bauteile und Werkstoffe, die nach dem 1. Juli 2003 in Verkehr gebracht wurden,-kraftfahrzeugfremde Stoffe. den Latentwärmespeicher nach Vorgabe des Herstellers, Stoßdämpfer, wenn nicht trockengelegt, asbesthaltige Bauteile, quecksilberhaltige Bauteile wie z. B. Schalter, soweit durchführbar, nach Anhang II der Richtlinie 2000/53/EG des Europäischen Parlaments und des Rates vom 18. September 2000 über Altfahrzeuge (ABl. EG Nr. L 269 S. 34) in der jeweils geltenden Fassung gekennzeichnete Bauteile und Werkstoffe, die nach dem 1. Juli 2003 in Verkehr gebracht wurden, kraftfahrzeugfremde Stoffe. Bei ausgebauten Stoßdämpfern, die nicht als Bauteile wiederverwendet werden, ist vor der Verwertung der metallischen Anteile die Trockenlegung sicherzustellen.
+3.2.3.2 Betreiber von Demontagebetrieben müssen vor der weiteren Behandlung folgende Stoffe, Materialien und Bauteile wegen ihres Schad- und Störstoffcharakters entfernen:
 
-3.2.3.3 Betreiber von Demontagebetrieben müssen vor der Überlassung der Restkarosse an eine Schredderanlage oder eine sonstige Anlage zur weiteren Behandlung folgende Bauteile, Stoffe und Materialien entfernen und vorrangig der Wiederverwendung oder der stofflichen Verwertung zuführen:-Katalysatoren,-Auswuchtgewichte,-Aluminiumfelgen,-Front-, Heck- und Seitenscheiben sowie Glasdächer,-Reifen,-große Kunststoffbauteile wie z. B. Stoßfänger, Radkappen und Kühlergrille, wenn die entsprechenden Materialien beim oder nach dem Schreddern nicht in einer Weise getrennt werden, die eine stoffliche Verwertung ermöglicht,-kupfer-, aluminium- und magnesiumhaltige Metallbauteile, wenn die entsprechenden Metalle nicht beim oder nach dem Schreddern getrennt werden. Katalysatoren, Auswuchtgewichte, Aluminiumfelgen, Front-, Heck- und Seitenscheiben sowie Glasdächer, Reifen, große Kunststoffbauteile wie z. B. Stoßfänger, Radkappen und Kühlergrille, wenn die entsprechenden Materialien beim oder nach dem Schreddern nicht in einer Weise getrennt werden, die eine stoffliche Verwertung ermöglicht, kupfer-, aluminium- und magnesiumhaltige Metallbauteile, wenn die entsprechenden Metalle nicht beim oder nach dem Schreddern getrennt werden.
+- den Latentwärmespeicher nach Vorgabe des Herstellers,
+
+- Stoßdämpfer, wenn nicht trockengelegt,
+
+- asbesthaltige Bauteile,
+
+- quecksilberhaltige Bauteile wie z. B. Schalter, soweit durchführbar,
+
+- nach Anhang II der Richtlinie 2000/53/EG des Europäischen Parlaments und des Rates vom 18. September 2000 über Altfahrzeuge (ABl. EG Nr. L 269 S. 34) in der jeweils geltenden Fassung gekennzeichnete Bauteile und Werkstoffe, die nach dem 1. Juli 2003 in Verkehr gebracht wurden,
+
+- kraftfahrzeugfremde Stoffe.
+
+Bei ausgebauten Stoßdämpfern, die nicht als Bauteile wiederverwendet werden, ist vor der Verwertung der metallischen Anteile die Trockenlegung sicherzustellen.
+
+3.2.3.3 Betreiber von Demontagebetrieben müssen vor der Überlassung der Restkarosse an eine Schredderanlage oder eine sonstige Anlage zur weiteren Behandlung folgende Bauteile, Stoffe und Materialien entfernen und vorrangig der Wiederverwendung oder der stofflichen Verwertung zuführen:
+
+- Katalysatoren,
+
+- Auswuchtgewichte,
+
+- Aluminiumfelgen,
+
+- Front-, Heck- und Seitenscheiben sowie Glasdächer,
+
+- Reifen,
+
+- große Kunststoffbauteile wie z. B. Stoßfänger, Radkappen und Kühlergrille, wenn die entsprechenden Materialien beim oder nach dem Schreddern nicht in einer Weise getrennt werden, die eine stoffliche Verwertung ermöglicht,
+
+- kupfer-, aluminium- und magnesiumhaltige Metallbauteile, wenn die entsprechenden Metalle nicht beim oder nach dem Schreddern getrennt werden.
 
 3.2.4 Wiederverwendung, Verwertung und Beseitigung
 
-3.2.4.1 Die aus dem Altfahrzeug gewonnenen Bauteile und Stoffe sind vorrangig einer Wiederverwendung oder Verwertung zuzuführen. Es ist dafür Sorge zu tragen, dass ein größtmöglicher Anteil der demontierten Bauteile der Wiederverwendung zugeführt wird. Bremsflüssigkeit, Hydraulikflüssigkeit, Kältemittel aus Klimaanlagen und Kühlerflüssigkeit sind, soweit technisch möglich und wirtschaftlich zumutbar, einer Verwertung zuzuführen. Altöle sind nach Maßgabe der einschlägigen Bestimmungen der Aufarbeitung oder sonstigen Entsorgung zuzuführen. Abfälle zur Verwertung und Abfälle zur Beseitigung sind in eindeutig gekennzeichneten Behältnissen getrennt zu lagern. Betreiber von Demontagebetrieben müssen vor der Überlassung der Restkarosse an eine Schredderanlage oder eine sonstige Anlage zur weiteren Behandlung spätestens ab dem 1. Januar 2006 Bauteile, Materialien und Betriebsflüssigkeiten mit einem Anteil von durchschnittlich mindestens 10 Gewichtsprozent im Jahresmittel bezogen auf die Summe der Fahrzeugleergewichte der angenommenen Altfahrzeuge ausbauen oder entfernen und der Wiederverwendung oder der stofflichen Verwertung zuführen und belegen, dass der entsprechende Anteil stofflich verwertet wurde. Metallische Bauteile und Materialien, wie z. B. Restkarossen, Kernschrott, Ersatzteile, und Kraftstoffe dürfen bei der Berechnung nach Satz 6 nicht in Ansatz gebracht werden. Batterien dürfen bei der Berechnung nach Satz 6 in Ansatz gebracht werden, wenn sie einem für die Verwertung dieser Abfälle zertifizierten Entsorgungsfachbetrieb überlassen wurden. Altreifen dürfen bei der Berechnung nach Satz 6 in Ansatz gebracht werden, wenn die stoffliche Verwertung in nachvollziehbarer Weise dokumentiert ist. Die Pflichten nach Satz 6 gelten nicht, soweit nachgewiesen wird, dass die Anforderungen an die stoffliche Verwertung gemäß § 5 Absatz 1 Satz 1 Nummer 2 Buchstabe b im Jahresmittel bezogen auf die Summe der Fahrzeugleergewichte der angenommenen Altfahrzeuge auf andere geeignete Weise erfüllt werden. In diesem Fall ist der Nachweis der Erfüllung der Pflichten nach Satz 6 von allen beteiligten Betrieben gemeinsam zu erbringen und durch einen Sachverständigen nach § 6 zu überprüfen. Für Bauteile ist zur Berechnung nach Satz 6 die Verwendung von Richtwerten oder Angaben der Hersteller zulässig. Die Anforderungen nach Satz 6 können auch durch mehrere Demontagebetriebe gemeinsam erfüllt werden. In diesem Fall ist der Nachweis der Erfüllung der Pflichten nach Satz 6 von allen beteiligten Betrieben gemeinsam zu erbringen und durch einen Sachverständigen nach § 6 zu überprüfen.
+3.2.4.1 Die aus dem Altfahrzeug gewonnenen Bauteile und Stoffe sind vorrangig einer Wiederverwendung oder Verwertung zuzuführen. Es ist dafür Sorge zu tragen, dass ein größtmöglicher Anteil der demontierten Bauteile der Wiederverwendung zugeführt wird. Bremsflüssigkeit, Hydraulikflüssigkeit, Kältemittel aus Klimaanlagen und Kühlerflüssigkeit sind, soweit technisch möglich und wirtschaftlich zumutbar, einer Verwertung zuzuführen. Altöle sind nach Maßgabe der einschlägigen Bestimmungen der Aufarbeitung oder sonstigen Entsorgung zuzuführen.
+
+Abfälle zur Verwertung und Abfälle zur Beseitigung sind in eindeutig gekennzeichneten Behältnissen getrennt zu lagern.
+
+Betreiber von Demontagebetrieben müssen vor der Überlassung der Restkarosse an eine Schredderanlage oder eine sonstige Anlage zur weiteren Behandlung spätestens ab dem 1. Januar 2006 Bauteile, Materialien und Betriebsflüssigkeiten mit einem Anteil von durchschnittlich mindestens 10 Gewichtsprozent im Jahresmittel bezogen auf die Summe der Fahrzeugleergewichte der angenommenen Altfahrzeuge ausbauen oder entfernen und der Wiederverwendung oder der stofflichen Verwertung zuführen und belegen, dass der entsprechende Anteil stofflich verwertet wurde. Metallische Bauteile und Materialien, wie z. B. Restkarossen, Kernschrott, Ersatzteile, und Kraftstoffe dürfen bei der Berechnung nach Satz 6 nicht in Ansatz gebracht werden. Batterien dürfen bei der Berechnung nach Satz 6 in Ansatz gebracht werden, wenn sie einem für die Verwertung dieser Abfälle zertifizierten Entsorgungsfachbetrieb überlassen wurden. Altreifen dürfen bei der Berechnung nach Satz 6 in Ansatz gebracht werden, wenn die stoffliche Verwertung in nachvollziehbarer Weise dokumentiert ist. Die Pflichten nach Satz 6 gelten nicht, soweit nachgewiesen wird, dass die Anforderungen an die stoffliche Verwertung gemäß § 5 Absatz 1 Satz 1 Nummer 2 Buchstabe b im Jahresmittel bezogen auf die Summe der Fahrzeugleergewichte der angenommenen Altfahrzeuge auf andere geeignete Weise erfüllt werden. In diesem Fall ist der Nachweis der Erfüllung der Pflichten nach Satz 6 von allen beteiligten Betrieben gemeinsam zu erbringen und durch einen Sachverständigen nach § 6 zu überprüfen.
+
+Für Bauteile ist zur Berechnung nach Satz 6 die Verwendung von Richtwerten oder Angaben der Hersteller zulässig.
+
+Die Anforderungen nach Satz 6 können auch durch mehrere Demontagebetriebe gemeinsam erfüllt werden. In diesem Fall ist der Nachweis der Erfüllung der Pflichten nach Satz 6 von allen beteiligten Betrieben gemeinsam zu erbringen und durch einen Sachverständigen nach § 6 zu überprüfen.
 
 3.2.4.2 Nicht verwertbare Abfälle sind einer gemeinwohlverträglichen Beseitigung zuzuführen. Die Weitergabe von Abfall zur Beseitigung darf nur erfolgen, wenn der annehmende Betrieb eine entsprechende Zulassung nachweist.
 
-3.2.4.3 Vorbehandelte und demontierte Altfahrzeuge können zum Transport mit dafür geeigneten Anlagen verdichtet werden, wenn keine Bauteilentnahme zur weiteren Verwendung oder Verwertung mehr erfolgt. Die Altfahrzeuge dürfen zur Volumenreduzierung nur auf der dafür vorgesehenen Fläche zur Verdichtung gestaucht oder in der sonst vorgesehenen Anlage (Paketierpresse, Schrottschere) behandelt werden.
+3.2.4.3 Vorbehandelte und demontierte Altfahrzeuge können zum Transport mit dafür geeigneten Anlagen verdichtet werden, wenn keine Bauteilentnahme zur weiteren Verwendung oder Verwertung mehr erfolgt.
+
+Die Altfahrzeuge dürfen zur Volumenreduzierung nur auf der dafür vorgesehenen Fläche zur Verdichtung gestaucht oder in der sonst vorgesehenen Anlage (Paketierpresse, Schrottschere) behandelt werden.
 
 3.3 Dokumentation
 
@@ -364,7 +503,17 @@ Hersteller von Fahrzeugen, die keine Niederlassung im Geltungsbereich dieser Ver
 
 3.3.2 In diesem Betriebstagebuch sind alle für den Betrieb der Anlage wesentlichen Daten festzuhalten, die zur Transparenz und Nachvollziehbarkeit einer umweltverträglichen Altfahrzeugverwertung erforderlich sind. Sämtliche ein- und ausgehenden Mengenströme mit entsprechenden Entsorgungsnachweisen, Begleitscheinen, Anzeigen und Erlaubnissen zum Sammeln und Befördern von Abfällen und Übernahmescheinen sowie Betriebsstörungen, deren Ursache und daraus gezogene Konsequenzen müssen im Betriebstagebuch notiert werden.
 
-3.3.3 Zu den erforderlichen Dokumentationspflichten gehören insbesondere-chronologisch sortierte Durchschriften der Verwertungsnachweise sowie die jeweiligen Unterlagen nach § 7 Abs. 1 Satz 1,-Bestand und Verbleib der entnommenen Stoffe, Materialien und Teile nach Art und Menge,-Bilanzierung der Abfälle zur Verwertung und zur Beseitigung sowie Angaben über zur Wiederverwendung abgegebene Teile,-Angaben zu Materialströmen aus anderen Betriebsteilen, die gemeinsam mit den Materialströmen aus der Entsorgung von Altfahrzeugen entsorgt werden,-besondere Vorkommnisse und Betriebsstörungen, einschließlich der Ursachen und der durchgeführten Abhilfemaßnahmen. chronologisch sortierte Durchschriften der Verwertungsnachweise sowie die jeweiligen Unterlagen nach § 7 Abs. 1 Satz 1, Bestand und Verbleib der entnommenen Stoffe, Materialien und Teile nach Art und Menge, Bilanzierung der Abfälle zur Verwertung und zur Beseitigung sowie Angaben über zur Wiederverwendung abgegebene Teile, Angaben zu Materialströmen aus anderen Betriebsteilen, die gemeinsam mit den Materialströmen aus der Entsorgung von Altfahrzeugen entsorgt werden, besondere Vorkommnisse und Betriebsstörungen, einschließlich der Ursachen und der durchgeführten Abhilfemaßnahmen.
+3.3.3 Zu den erforderlichen Dokumentationspflichten gehören insbesondere
+
+- chronologisch sortierte Durchschriften der Verwertungsnachweise sowie die jeweiligen Unterlagen nach § 7 Abs. 1 Satz 1,
+
+- Bestand und Verbleib der entnommenen Stoffe, Materialien und Teile nach Art und Menge,
+
+- Bilanzierung der Abfälle zur Verwertung und zur Beseitigung sowie Angaben über zur Wiederverwendung abgegebene Teile,
+
+- Angaben zu Materialströmen aus anderen Betriebsteilen, die gemeinsam mit den Materialströmen aus der Entsorgung von Altfahrzeugen entsorgt werden,
+
+- besondere Vorkommnisse und Betriebsstörungen, einschließlich der Ursachen und der durchgeführten Abhilfemaßnahmen.
 
 4. Anforderungen an Schredderanlagen und sonstige Anlagen zur weiteren Behandlung
 
@@ -372,7 +521,15 @@ Hersteller von Fahrzeugen, die keine Niederlassung im Geltungsbereich dieser Ver
 
 4.1.1 Der Betreiber der Anlage muss im Geltungsbereich der Verordnung über die zum Errichten und zum Betrieb erforderliche Genehmigung nach dem Bundes-Immissionsschutzgesetz oder über die nach § 67 des Bundes-Immissionsschutzgesetzes erforderlichen Anzeigen verfügen und die einschlägigen rechtlichen Regelungen, insbesondere zum Umwelt- und Arbeitsschutz einhalten. Die Anlage ist so zu errichten, zu betreiben und zu unterhalten, dass die Anforderungen an die ordnungsgemäße und schadlose Verwertung sowie die gemeinwohlverträgliche Beseitigung von Abfällen eingehalten werden. Betreiber von Schredderanlagen dürfen Restkarossen nur annehmen und schreddern, wenn die Altfahrzeuge gemäß den Anforderungen nach Nummer 3.2.2.2 Satz 1 und 2, den Nummern 3.2.3.2 und 3.2.3.3 des Anhangs in anerkannten Demontagebetrieben behandelt wurden.
 
-4.1.2 Betreiber von Schredderanlagen müssen, bezogen auf die Summe des Fahrzeugleergewichtes, vom nichtmetallischen Anteil der Schredderrückstände im Jahresmittela)ab dem 1. Januar 2006 5 Gewichtsprozent einer Verwertung undb)ab dem 1. Januar 2015 5 Gewichtsprozent einer stofflichen Verwertung und weitere 10 Gewichtsprozent einer Verwertung zuführen und belegen, dass der entsprechende Anteil verwertet wurde. Die Summe des Fahrzeugleergewichtes wird ermittelt aus der Summe der Fahrzeugleergewichte, die in den Verwertungsnachweisen der einzelnen Restkarossen ausgewiesen sind, die in dem Bezugsjahr von einer Schredderanlage angenommen worden sind. ab dem 1. Januar 2006 5 Gewichtsprozent einer Verwertung und ab dem 1. Januar 2015 5 Gewichtsprozent einer stofflichen Verwertung und weitere 10 Gewichtsprozent einer Verwertung zuführen und belegen, dass der entsprechende Anteil verwertet wurde. Die Summe des Fahrzeugleergewichtes wird ermittelt aus der Summe der Fahrzeugleergewichte, die in den Verwertungsnachweisen der einzelnen Restkarossen ausgewiesen sind, die in dem Bezugsjahr von einer Schredderanlage angenommen worden sind. Wird die Schredderleichtfraktion einer qualifizierten Aufbereitung zugeführt, kann der Gewichtsanteil der dabei abgetrennten Metalle bei der Berechnung nach Satz 1 in Ansatz gebracht werden, wenn diese Metalle einer stofflichen Verwertung zugeführt werden. Die Anforderungen nach dieser Nummer können auch durch mehrere Schredderanlagen gemeinsam erfüllt werden. In diesem Fall ist der Nachweis der Erfüllung der Pflichten nach Satz 1 von allen beteiligten Betrieben gemeinsam zu erbringen und durch einen Sachverständigen nach § 6 zu überprüfen.
+4.1.2 Betreiber von Schredderanlagen müssen, bezogen auf die Summe des Fahrzeugleergewichtes, vom nichtmetallischen Anteil der Schredderrückstände im Jahresmittel
+
+a) ab dem 1. Januar 2006 5 Gewichtsprozent einer Verwertung und
+
+b) ab dem 1. Januar 2015 5 Gewichtsprozent einer stofflichen Verwertung und weitere 10 Gewichtsprozent einer Verwertung zuführen und belegen, dass der entsprechende Anteil verwertet wurde. Die Summe des Fahrzeugleergewichtes wird ermittelt aus der Summe der Fahrzeugleergewichte, die in den Verwertungsnachweisen der einzelnen Restkarossen ausgewiesen sind, die in dem Bezugsjahr von einer Schredderanlage angenommen worden sind.
+
+Wird die Schredderleichtfraktion einer qualifizierten Aufbereitung zugeführt, kann der Gewichtsanteil der dabei abgetrennten Metalle bei der Berechnung nach Satz 1 in Ansatz gebracht werden, wenn diese Metalle einer stofflichen Verwertung zugeführt werden.
+
+Die Anforderungen nach dieser Nummer können auch durch mehrere Schredderanlagen gemeinsam erfüllt werden. In diesem Fall ist der Nachweis der Erfüllung der Pflichten nach Satz 1 von allen beteiligten Betrieben gemeinsam zu erbringen und durch einen Sachverständigen nach § 6 zu überprüfen.
 
 4.2 Dokumentation
 
@@ -380,6 +537,12 @@ Hersteller von Fahrzeugen, die keine Niederlassung im Geltungsbereich dieser Ver
 
 4.2.2 In diesem Betriebstagebuch sind alle für den Betrieb der Anlage wesentlichen Daten festzuhalten, die zur Transparenz und Nachvollziehbarkeit eines umweltverträglichen Umgangs mit den angelieferten und bei der Behandlung entstandenen Abfällen erforderlich sind. Sämtliche ein- und ausgehenden Mengenströme sowie Betriebsstörungen, deren Ursachen und daraus gezogene Konsequenzen müssen im Betriebstagebuch nachprüfbar notiert werden.
 
-4.3 Anforderungen an sonstige Anlagen zur weiteren Behandlung Für die Betreiber von sonstigen Anlagen zur weiteren Behandlung gelten die Anforderungen nach den Nummern 4.1 und 4.2 entsprechend. Darüber hinaus sind die Bestimmungen der Erlaubnis nach § 4 Abs. 4 Satz 2 einzuhalten.
+4.3 Anforderungen an sonstige Anlagen zur weiteren Behandlung
 
-5. Ausnahmeregelungen Abweichungen von den in den Nummern 2 bis 4 festgelegten Anforderungen sind zulässig, wenn der Nachweis erbracht wird, dass durch andere geeignete Maßnahmen das Wohl der Allgemeinheit - gemessen an den Anforderungen dieser Verordnung - nicht beeinträchtigt wird. Über die Zulässigkeit von Abweichungen entscheidet die zuständige Behörde auf Antrag im Hinblick auf die Erteilung der Bescheinigung nach § 5 Abs. 3.
+Für die Betreiber von sonstigen Anlagen zur weiteren Behandlung gelten die Anforderungen nach den Nummern 4.1 und 4.2 entsprechend. Darüber hinaus sind die Bestimmungen der Erlaubnis nach § 4 Abs. 4 Satz 2 einzuhalten.
+
+5. Ausnahmeregelungen
+
+Abweichungen von den in den Nummern 2 bis 4 festgelegten Anforderungen sind zulässig, wenn der Nachweis erbracht wird, dass durch andere geeignete Maßnahmen das Wohl der Allgemeinheit - gemessen an den Anforderungen dieser Verordnung - nicht beeinträchtigt wird. Über die Zulässigkeit von Abweichungen entscheidet die zuständige Behörde auf Antrag im Hinblick auf die Erteilung der Bescheinigung nach § 5 Abs. 3.
+
+Zu beziehen bei Beuth-Verlag GmbH, Berlin.

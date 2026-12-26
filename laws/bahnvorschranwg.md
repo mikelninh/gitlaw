@@ -1,5 +1,4 @@
-# Gesetz betreffend die Anwendung landesgesetzlicher Vorschriften über
-Bahneinheiten
+# Gesetz betreffend die Anwendung landesgesetzlicher Vorschriften über Bahneinheiten
 
 **Abkürzung:** BahnVorschrAnwG
 **Ausfertigungsdatum:** 1934-09-26

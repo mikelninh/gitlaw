@@ -2,7 +2,7 @@
 
 **Abkürzung:** KCanG
 **Ausfertigungsdatum:** 2024-03-27
-**Stand:** Geändert durch Art. 1 G v. 20.6.2024 I Nr. 207
+**Stand:** Zuletzt geändert durch Art. 12 Abs. 2 G v. 22.10.2026 I Nr. 318
 
 ---
 
@@ -28,9 +28,35 @@ Im Sinne dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Rechtsvero
 
 7. Vermehrungsmaterial: Samen und Stecklinge von Cannabispflanzen;
 
-8. Cannabis: Pflanzen, Blüten und sonstige Pflanzenteile sowie Harz der zur Gattung Cannabis gehörenden Pflanzen einschließlich den pflanzlichen Inhaltsstoffen nach Nummer 1 und Zubereitungen aller vorgenannten Stoffe mit Ausnahme von a)Cannabis zu medizinischen Zwecken oder Cannabis zu medizinisch-wissenschaftlichen Zwecken im Sinne von § 2 Nummer 1 und 2 des Medizinal-Cannabisgesetzes,b)CBD,c)Vermehrungsmaterial,d)Nutzhanf unde)Pflanzen als Teil von bei der Rübenzüchtung gepflanzten Schutzstreifen, wenn sie vor der Blüte vernichtet werden; Cannabis zu medizinischen Zwecken oder Cannabis zu medizinisch-wissenschaftlichen Zwecken im Sinne von § 2 Nummer 1 und 2 des Medizinal-Cannabisgesetzes, CBD, Vermehrungsmaterial, Nutzhanf und Pflanzen als Teil von bei der Rübenzüchtung gepflanzten Schutzstreifen, wenn sie vor der Blüte vernichtet werden;
+8. Cannabis: Pflanzen, Blüten und sonstige Pflanzenteile sowie Harz der zur Gattung Cannabis gehörenden Pflanzen einschließlich den pflanzlichen Inhaltsstoffen nach Nummer 1 und Zubereitungen aller vorgenannten Stoffe mit Ausnahme von
 
-9. Nutzhanf: Pflanzen, Blüten und sonstige Pflanzenteile der zur Gattung Cannabis gehörenden Pflanzen, a)wenn der Verkehr mit ihnen – ausgenommen der Anbau – ausschließlich gewerblichen oder wissenschaftlichen Zwecken dient, die einen Missbrauch zu Rauschzwecken ausschließen, und aa)sie aus dem Anbau in Mitgliedstaaten der Europäischen Union mit zertifiziertem Saatgut von Hanfsorten stammen, die am 15. März des Anbaujahres im gemeinsamen Sortenkatalog für landwirtschaftliche Pflanzenarten aufgeführt sind und die nach Artikel 17 der Richtlinie 2002/53/EG des Rates vom 13. Juni 2002 über einen gemeinsamen Sortenkatalog für landwirtschaftliche Pflanzenarten (ABl. L 193 vom 20.7.2002, S. 1), die durch die Verordnung (EG) Nr. 1829/2003 (ABl. L 268 vom 18.10.2003, S. 1) geändert worden ist, in der jeweils geltenden Fassung durch die Europäische Kommission im Amtsblatt der Europäischen Union Reihe C veröffentlicht sind, oderbb)ihr Gehalt an Tetrahydrocannabinol 0,3 Prozent nicht übersteigt oderb)wenn aa)sie von Unternehmen der Landwirtschaft angebaut werden, die aaa)die Voraussetzungen des § 1 Absatz 4 des Gesetzes über die Alterssicherung der Landwirte erfüllen, mit Ausnahme von Unternehmen der Forstwirtschaft, des Garten- und Weinbaus, der Fischzucht, der Teichwirtschaft, der Imkerei, der Binnenfischerei und der Wanderschäferei, oderbbb)für eine Direktzahlung nach den Vorschriften über Direktzahlungen im Rahmen der Gemeinsamen Agrarpolitik der Europäischen Union in Betracht kommen, undbb)der Anbau ausschließlich aus zertifiziertem Saatgut von Hanfsorten erfolgt, die am 15. März des Anbaujahres im gemeinsamen Sortenkatalog für landwirtschaftliche Pflanzenarten aufgeführt sind und die nach Artikel 17 der Richtlinie 2002/53/EG in der jeweils geltenden Fassung durch die Europäische Kommission im Amtsblatt der Europäischen Union Reihe C veröffentlicht sind; wenn der Verkehr mit ihnen – ausgenommen der Anbau – ausschließlich gewerblichen oder wissenschaftlichen Zwecken dient, die einen Missbrauch zu Rauschzwecken ausschließen, und aa)sie aus dem Anbau in Mitgliedstaaten der Europäischen Union mit zertifiziertem Saatgut von Hanfsorten stammen, die am 15. März des Anbaujahres im gemeinsamen Sortenkatalog für landwirtschaftliche Pflanzenarten aufgeführt sind und die nach Artikel 17 der Richtlinie 2002/53/EG des Rates vom 13. Juni 2002 über einen gemeinsamen Sortenkatalog für landwirtschaftliche Pflanzenarten (ABl. L 193 vom 20.7.2002, S. 1), die durch die Verordnung (EG) Nr. 1829/2003 (ABl. L 268 vom 18.10.2003, S. 1) geändert worden ist, in der jeweils geltenden Fassung durch die Europäische Kommission im Amtsblatt der Europäischen Union Reihe C veröffentlicht sind, oderbb)ihr Gehalt an Tetrahydrocannabinol 0,3 Prozent nicht übersteigt oder sie aus dem Anbau in Mitgliedstaaten der Europäischen Union mit zertifiziertem Saatgut von Hanfsorten stammen, die am 15. März des Anbaujahres im gemeinsamen Sortenkatalog für landwirtschaftliche Pflanzenarten aufgeführt sind und die nach Artikel 17 der Richtlinie 2002/53/EG des Rates vom 13. Juni 2002 über einen gemeinsamen Sortenkatalog für landwirtschaftliche Pflanzenarten (ABl. L 193 vom 20.7.2002, S. 1), die durch die Verordnung (EG) Nr. 1829/2003 (ABl. L 268 vom 18.10.2003, S. 1) geändert worden ist, in der jeweils geltenden Fassung durch die Europäische Kommission im Amtsblatt der Europäischen Union Reihe C veröffentlicht sind, oder ihr Gehalt an Tetrahydrocannabinol 0,3 Prozent nicht übersteigt oder wenn aa)sie von Unternehmen der Landwirtschaft angebaut werden, die aaa)die Voraussetzungen des § 1 Absatz 4 des Gesetzes über die Alterssicherung der Landwirte erfüllen, mit Ausnahme von Unternehmen der Forstwirtschaft, des Garten- und Weinbaus, der Fischzucht, der Teichwirtschaft, der Imkerei, der Binnenfischerei und der Wanderschäferei, oderbbb)für eine Direktzahlung nach den Vorschriften über Direktzahlungen im Rahmen der Gemeinsamen Agrarpolitik der Europäischen Union in Betracht kommen, undbb)der Anbau ausschließlich aus zertifiziertem Saatgut von Hanfsorten erfolgt, die am 15. März des Anbaujahres im gemeinsamen Sortenkatalog für landwirtschaftliche Pflanzenarten aufgeführt sind und die nach Artikel 17 der Richtlinie 2002/53/EG in der jeweils geltenden Fassung durch die Europäische Kommission im Amtsblatt der Europäischen Union Reihe C veröffentlicht sind; sie von Unternehmen der Landwirtschaft angebaut werden, die aaa)die Voraussetzungen des § 1 Absatz 4 des Gesetzes über die Alterssicherung der Landwirte erfüllen, mit Ausnahme von Unternehmen der Forstwirtschaft, des Garten- und Weinbaus, der Fischzucht, der Teichwirtschaft, der Imkerei, der Binnenfischerei und der Wanderschäferei, oderbbb)für eine Direktzahlung nach den Vorschriften über Direktzahlungen im Rahmen der Gemeinsamen Agrarpolitik der Europäischen Union in Betracht kommen, und die Voraussetzungen des § 1 Absatz 4 des Gesetzes über die Alterssicherung der Landwirte erfüllen, mit Ausnahme von Unternehmen der Forstwirtschaft, des Garten- und Weinbaus, der Fischzucht, der Teichwirtschaft, der Imkerei, der Binnenfischerei und der Wanderschäferei, oder für eine Direktzahlung nach den Vorschriften über Direktzahlungen im Rahmen der Gemeinsamen Agrarpolitik der Europäischen Union in Betracht kommen, und der Anbau ausschließlich aus zertifiziertem Saatgut von Hanfsorten erfolgt, die am 15. März des Anbaujahres im gemeinsamen Sortenkatalog für landwirtschaftliche Pflanzenarten aufgeführt sind und die nach Artikel 17 der Richtlinie 2002/53/EG in der jeweils geltenden Fassung durch die Europäische Kommission im Amtsblatt der Europäischen Union Reihe C veröffentlicht sind;
+a) Cannabis zu medizinischen Zwecken oder Cannabis zu medizinisch-wissenschaftlichen Zwecken im Sinne von § 2 Nummer 1 und 2 des Medizinal-Cannabisgesetzes,
+
+b) CBD,
+
+c) Vermehrungsmaterial,
+
+d) Nutzhanf und
+
+e) Pflanzen als Teil von bei der Rübenzüchtung gepflanzten Schutzstreifen, wenn sie vor der Blüte vernichtet werden;
+
+9. Nutzhanf: Pflanzen, Blüten und sonstige Pflanzenteile der zur Gattung Cannabis gehörenden Pflanzen,
+
+a) wenn der Verkehr mit ihnen – ausgenommen der Anbau – ausschließlich gewerblichen oder wissenschaftlichen Zwecken dient, die einen Missbrauch zu Rauschzwecken ausschließen, und
+
+aa) sie aus dem Anbau in Mitgliedstaaten der Europäischen Union mit zertifiziertem Saatgut von Hanfsorten stammen, die am 15. März des Anbaujahres im gemeinsamen Sortenkatalog für landwirtschaftliche Pflanzenarten aufgeführt sind und die nach Artikel 17 der Richtlinie 2002/53/EG des Rates vom 13. Juni 2002 über einen gemeinsamen Sortenkatalog für landwirtschaftliche Pflanzenarten (ABl. L 193 vom 20.7.2002, S. 1), die durch die Verordnung (EG) Nr. 1829/2003 (ABl. L 268 vom 18.10.2003, S. 1) geändert worden ist, in der jeweils geltenden Fassung durch die Europäische Kommission im Amtsblatt der Europäischen Union Reihe C veröffentlicht sind, oder
+
+bb) ihr Gehalt an Tetrahydrocannabinol 0,3 Prozent nicht übersteigt oder
+
+b) wenn
+
+aa) sie von Unternehmen der Landwirtschaft angebaut werden, die
+
+aaa) die Voraussetzungen des § 1 Absatz 4 des Gesetzes über die Alterssicherung der Landwirte erfüllen, mit Ausnahme von Unternehmen der Forstwirtschaft, des Garten- und Weinbaus, der Fischzucht, der Teichwirtschaft, der Imkerei, der Binnenfischerei und der Wanderschäferei, oder
+
+bbb) für eine Direktzahlung nach den Vorschriften über Direktzahlungen im Rahmen der Gemeinsamen Agrarpolitik der Europäischen Union in Betracht kommen, und
+
+bb) der Anbau ausschließlich aus zertifiziertem Saatgut von Hanfsorten erfolgt, die am 15. März des Anbaujahres im gemeinsamen Sortenkatalog für landwirtschaftliche Pflanzenarten aufgeführt sind und die nach Artikel 17 der Richtlinie 2002/53/EG in der jeweils geltenden Fassung durch die Europäische Kommission im Amtsblatt der Europäischen Union Reihe C veröffentlicht sind;
 
 10. Zubereitung: ein Stoffgemisch oder die Lösung eines oder mehrerer Stoffe außer den natürlich vorkommenden Stoffgemischen und Lösungen, unabhängig von dem Aggregatzustand des Stoffgemischs oder der Lösung;
 
@@ -38,7 +64,13 @@ Im Sinne dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Rechtsvero
 
 12. privater Eigenanbau: der Eigenanbau im Bereich der Wohnung;
 
-13. Anbauvereinigungen: a)eingetragene nicht wirtschaftliche Vereine oderb)eingetragene Genossenschaften,deren ausschließlicher Zweck der gemeinschaftliche nichtgewerbliche Eigenanbau und die Weitergabe von Cannabis zum Eigenkonsum durch und an Mitglieder, die Weitergabe von Vermehrungsmaterial sowie die Information von Mitgliedern über cannabisspezifische Suchtprävention und -beratung ist; eingetragene nicht wirtschaftliche Vereine oder eingetragene Genossenschaften,
+13. Anbauvereinigungen:
+
+a) eingetragene nicht wirtschaftliche Vereine oder
+
+b) eingetragene Genossenschaften,
+
+deren ausschließlicher Zweck der gemeinschaftliche nichtgewerbliche Eigenanbau und die Weitergabe von Cannabis zum Eigenkonsum durch und an Mitglieder, die Weitergabe von Vermehrungsmaterial sowie die Information von Mitgliedern über cannabisspezifische Suchtprävention und -beratung ist;
 
 14. Werbung: jede Art von kommerzieller Kommunikation mit dem Ziel, der Wirkung oder der wahrscheinlichen Wirkung, den Konsum oder die Weitergabe von Cannabis unmittelbar oder mittelbar zu fördern, unabhängig davon, ob die Kommunikation über das gesprochene Wort persönlich oder im Hörfunk, digital, in der Presse oder in einer anderen gedruckten Veröffentlichung innerhalb oder außerhalb geschlossener Räume einschließlich Schaufensterwerbung erfolgt; als Werbung gilt auch solche kommerzielle Kommunikation, bei der davon ausgegangen werden muss, dass sie von einem nicht unerheblichen Teil der Adressatinnen und Adressaten als Werbung für Cannabis gemäß dem ersten Halbsatz wahrgenommen wird;
 
@@ -60,7 +92,11 @@ Im Sinne dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Rechtsvero
 
 23. Präventionsbeauftragter: die für den Gesundheits- und Jugendschutz sowie für Sucht- und Präventionsfragen beauftragte Person;
 
-24. Angehörige: a)Verwandte und Verschwägerte gerader Linie, der Ehegatte oder der Lebenspartner, der Verlobte, Geschwister, Ehegatten oder Lebenspartner der Geschwister, Geschwister der Ehegatten oder Lebenspartner, und zwar auch dann, wenn die Ehe oder die Lebenspartnerschaft, die die Beziehung begründet hat, nicht mehr besteht oder wenn die Verwandtschaft oder Schwägerschaft erloschen ist, sowieb)Pflegeeltern und Pflegekinder. Verwandte und Verschwägerte gerader Linie, der Ehegatte oder der Lebenspartner, der Verlobte, Geschwister, Ehegatten oder Lebenspartner der Geschwister, Geschwister der Ehegatten oder Lebenspartner, und zwar auch dann, wenn die Ehe oder die Lebenspartnerschaft, die die Beziehung begründet hat, nicht mehr besteht oder wenn die Verwandtschaft oder Schwägerschaft erloschen ist, sowie Pflegeeltern und Pflegekinder.
+24. Angehörige:
+
+a) Verwandte und Verschwägerte gerader Linie, der Ehegatte oder der Lebenspartner, der Verlobte, Geschwister, Ehegatten oder Lebenspartner der Geschwister, Geschwister der Ehegatten oder Lebenspartner, und zwar auch dann, wenn die Ehe oder die Lebenspartnerschaft, die die Beziehung begründet hat, nicht mehr besteht oder wenn die Verwandtschaft oder Schwägerschaft erloschen ist, sowie
+
+b) Pflegeeltern und Pflegekinder.
 
 ### § 2 — Umgang mit Cannabis
 
@@ -106,11 +142,13 @@ Im Sinne dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Rechtsvero
 
 4. der gemeinschaftliche Eigenanbau, die Weitergabe und Entgegennahme von Cannabis in Anbauvereinigungen nach den §§ 11 bis 23, 25, 26 und 29.
 
+Satz 1 gilt nicht in militärischen Bereichen der Bundeswehr.
+
 (4) Wer Cannabis zu wissenschaftlichen Zwecken besitzen, anbauen, herstellen, einführen, ausführen, erwerben, entgegennehmen, abgeben, weitergeben, Cannabinoide aus der Cannabispflanze extrahieren oder mit Cannabis zu wissenschaftlichen Zwecken Handel treiben will, bedarf einer Erlaubnis. Die Erlaubnis nach Satz 1 darf nur in Ausnahmefällen und nur an Personen, die das 18. Lebensjahr vollendet haben, erteilt werden. Die §§ 6 und 7 Absatz 1, 2 und 4 Satz 1, die §§ 8, 9, 11, 12, 14 bis 21 sowie § 27 des Medizinal-Cannabisgesetzes finden mit der Maßgabe entsprechende Anwendung, dass an die Stelle des Bundesinstituts für Arzneimittel und Medizinprodukte die durch Rechtsverordnung nach Satz 6 festgelegte Bundesbehörde tritt. § 7 Absatz 3 Nummer 2 des Medizinal-Cannabisgesetzes findet entsprechende Anwendung im Fall des Anbaus, Herstellens und Extrahierens. § 7 Absatz 3 Nummer 3 des Medizinal-Cannabisgesetzes findet entsprechende Anwendung im Fall der Einfuhr, Ausfuhr, des Erwerbs, der Abgabe und der Weitergabe. Das Bundesministerium für Ernährung und Landwirtschaft legt durch Rechtsverordnung ohne Zustimmung des Bundesrates die für die Erteilung der Erlaubnis nach Satz 1 und die für die Überwachung sowie für die Durchführung der in den Sätzen 3 bis 5 genannten Regelungen zuständige Bundesbehörde fest.
 
 (5) Vom Verbot nach den Absätzen 1 und 2 Satz 1 ausgenommen ist der Umgang mit Cannabis durch Bundes- oder Landesbehörden für den Bereich ihrer dienstlichen Tätigkeit sowie durch die von ihnen mit der Untersuchung von Cannabis beauftragten Behörden.
 
-(6) Die Zollbehörden können im Rahmen der Wahrnehmung ihrer Aufgaben nach § 1 Absatz 3 des Zollverwaltungsgesetzes Waren, bei denen Grund zu der Annahme besteht, dass es sich um Cannabis handelt, das entgegen Absatz 1 in den, aus dem oder durch den Geltungsbereich dieses Gesetzes verbracht worden ist oder verbracht werden soll, sicherstellen. Die §§ 48 bis 50 des Bundespolizeigesetzes gelten entsprechend. Kosten, die den Zollbehörden durch die Sicherstellung und Verwahrung entstehen, sind vom Verantwortlichen zu tragen; die §§ 17 und 18 des Bundespolizeigesetzes gelten entsprechend. Mehrere Verantwortliche haften als Gesamtschuldner. Die Kosten können im Verwaltungsvollstreckungsverfahren beigetrieben werden.
+(6) Die Zollbehörden können im Rahmen der Wahrnehmung ihrer Aufgaben nach § 1 Absatz 3 des Zollverwaltungsgesetzes Waren, bei denen Grund zu der Annahme besteht, dass es sich um Cannabis handelt, das entgegen Absatz 1 in den, aus dem oder durch den Geltungsbereich dieses Gesetzes verbracht worden ist oder verbracht werden soll, sicherstellen. Die §§ 71, 73 Absatz 1 und § 74 Absatz 1 des Bundespolizeigesetzes gelten entsprechend. Kosten, die den Zollbehörden durch die Sicherstellung und Verwahrung entstehen, sind vom Verantwortlichen zu tragen; die §§ 18 und 19 des Bundespolizeigesetzes gelten entsprechend. Mehrere Verantwortliche haften als Gesamtschuldner. Die Kosten können im Verwaltungsvollstreckungsverfahren beigetrieben werden.
 
 > (+++ § 2 Abs. 6: Zur Geltung vgl. § 4 Abs. 4 +++)
 
@@ -123,6 +161,8 @@ Im Sinne dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Rechtsvero
 1. von bis zu 50 Gramm Cannabis, bei Blüten, blütennahen Blättern oder sonstigem Pflanzenmaterial der Cannabispflanze bezogen auf das Gewicht nach dem Trocknen, und
 
 2. von bis zu drei lebenden Cannabispflanzen.
+
+In den Fällen des erlaubten Besitzes von Cannabis nach Satz 1 Nummer 1 und Absatz 1 darf die insgesamt besessene Menge 50 Gramm Cannabis, bei Blüten, blütennahen Blättern oder sonstigem Pflanzenmaterial der Cannabispflanze bezogen auf das Gewicht nach dem Trocknen, nicht übersteigen.
 
 (3) Unbeschadet von Absatz 2 ist Personen, die das 18. Lebensjahr vollendet haben, ein über Absatz 1 hinausgehender Besitz von Cannabis nur erlaubt innerhalb des befriedeten Besitztums einer Anbauvereinigung mit einer Erlaubnis nach § 11 Absatz 1 oder zum Zweck des Transports nach § 22 Absatz 3.
 
@@ -156,6 +196,8 @@ Im Sinne dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Rechtsvero
 
 6. innerhalb des befriedeten Besitztums von Anbauvereinigungen und in deren Sichtweite.
 
+Im Sinne von Satz 1 ist eine Sichtweite bei einem Abstand von mehr als 100 Metern von dem Eingangsbereich der in Satz 1 Nummer 1 bis 4 und 6 genannten Einrichtungen nicht mehr gegeben.
+
 (3) In militärischen Bereichen der Bundeswehr ist der Konsum von Cannabis verboten.
 
 ### § 6 — Allgemeines Werbe- und Sponsoringverbot
@@ -174,13 +216,25 @@ Werbung und jede Form des Sponsorings für Cannabis und für Anbauvereinigungen 
 
 (1) Die Bundeszentrale für gesundheitliche Aufklärung
 
-1. errichtet eine digitale Plattform, auf der sie Informationen nutzerfreundlich und adressatengerecht bereitstellt zu a)der Wirkung, den Risiken und dem risikoreduzierten Konsum von Cannabis,b)Angeboten für Suchtprävention, Suchtberatung und Suchtbehandlung sowiec)diesem Gesetz, der Wirkung, den Risiken und dem risikoreduzierten Konsum von Cannabis, Angeboten für Suchtprävention, Suchtberatung und Suchtbehandlung sowie diesem Gesetz,
+1. errichtet eine digitale Plattform, auf der sie Informationen nutzerfreundlich und adressatengerecht bereitstellt zu
+
+a) der Wirkung, den Risiken und dem risikoreduzierten Konsum von Cannabis,
+
+b) Angeboten für Suchtprävention, Suchtberatung und Suchtbehandlung sowie
+
+c) diesem Gesetz,
 
 2. entwickelt insbesondere ihr bestehendes Angebot an cannabisspezifischen Präventionsmaßnahmen für Kinder und Jugendliche sowie für junge Erwachsene in Bezug auf den Konsum von Cannabis evidenzbasiert weiter und baut dieses aus,
 
 3. baut ein strukturiertes, digitales zielgruppenspezifisches Beratungsangebot für Konsumentinnen und Konsumenten von Cannabis auf,
 
-4. berät und informiert zielgruppenspezifisch Konsumentinnen und Konsumenten von Cannabis zu a)Suchtpräventionsmaßnahmen,b)der Wirkung, den Risiken und dem risikoreduzierten Konsum von Cannabis sowiec)den Möglichkeiten einer weitergehenden wohnortnahen Beratung oder Hilfe und Suchtpräventionsmaßnahmen, der Wirkung, den Risiken und dem risikoreduzierten Konsum von Cannabis sowie den Möglichkeiten einer weitergehenden wohnortnahen Beratung oder Hilfe und
+4. berät und informiert zielgruppenspezifisch Konsumentinnen und Konsumenten von Cannabis zu
+
+a) Suchtpräventionsmaßnahmen,
+
+b) der Wirkung, den Risiken und dem risikoreduzierten Konsum von Cannabis sowie
+
+c) den Möglichkeiten einer weitergehenden wohnortnahen Beratung oder Hilfe und
 
 5. stellt ein Weiterbildungsangebot für Suchtpräventionsfachkräfte zu Cannabis zur Verfügung.
 
@@ -266,7 +320,17 @@ Cannabis und Vermehrungsmaterial sind am Wohnsitz und am gewöhnlichen Aufenthal
 
 4. die Anbauvereinigung das nach § 23 Absatz 6 zu erstellende Gesundheits- und Jugendschutzkonzept nicht vorgelegt hat,
 
-5. in der Satzung der Anbauvereinigung a)als Zweck der Anbauvereinigung nicht ausschließlich der gemeinschaftliche Eigenanbau und die Weitergabe des in gemeinschaftlichem Eigenanbau angebauten Cannabis durch und an ihre Mitglieder zum Eigenkonsum, die Information von Mitgliedern über cannabisspezifische Suchtprävention und -beratung sowie die Weitergabe von beim gemeinschaftlichen Eigenanbau gewonnenem Vermehrungsmaterial für den privaten Eigenanbau an ihre Mitglieder, an sonstige Personen, die das 18. Lebensjahr vollendet haben, oder an andere Anbauvereinigungen vorgesehen ist,b)keine Mindestdauer der Mitgliedschaft von drei Monaten vorgesehen ist,c)nicht vorgesehen ist, dass Mitglieder das 18. Lebensjahr vollendet und einen Wohnsitz oder gewöhnlichen Aufenthalt in Deutschland haben müssen,d)nicht vorgesehen ist, dass der Erwerb und die Fortdauer der Mitgliedschaft an einen Wohnsitz oder einen gewöhnlichen Aufenthalt in Deutschland geknüpft werden, odere)bei Genossenschaften nicht vorgesehen ist, dass der Gewinn nicht an die Mitglieder verteilt, sondern der gesetzlichen Rücklage und anderen Ergebnisrücklagen zugeschrieben wird, als Zweck der Anbauvereinigung nicht ausschließlich der gemeinschaftliche Eigenanbau und die Weitergabe des in gemeinschaftlichem Eigenanbau angebauten Cannabis durch und an ihre Mitglieder zum Eigenkonsum, die Information von Mitgliedern über cannabisspezifische Suchtprävention und -beratung sowie die Weitergabe von beim gemeinschaftlichen Eigenanbau gewonnenem Vermehrungsmaterial für den privaten Eigenanbau an ihre Mitglieder, an sonstige Personen, die das 18. Lebensjahr vollendet haben, oder an andere Anbauvereinigungen vorgesehen ist, keine Mindestdauer der Mitgliedschaft von drei Monaten vorgesehen ist, nicht vorgesehen ist, dass Mitglieder das 18. Lebensjahr vollendet und einen Wohnsitz oder gewöhnlichen Aufenthalt in Deutschland haben müssen, nicht vorgesehen ist, dass der Erwerb und die Fortdauer der Mitgliedschaft an einen Wohnsitz oder einen gewöhnlichen Aufenthalt in Deutschland geknüpft werden, oder bei Genossenschaften nicht vorgesehen ist, dass der Gewinn nicht an die Mitglieder verteilt, sondern der gesetzlichen Rücklage und anderen Ergebnisrücklagen zugeschrieben wird,
+5. in der Satzung der Anbauvereinigung
+
+a) als Zweck der Anbauvereinigung nicht ausschließlich der gemeinschaftliche Eigenanbau und die Weitergabe des in gemeinschaftlichem Eigenanbau angebauten Cannabis durch und an ihre Mitglieder zum Eigenkonsum, die Information von Mitgliedern über cannabisspezifische Suchtprävention und -beratung sowie die Weitergabe von beim gemeinschaftlichen Eigenanbau gewonnenem Vermehrungsmaterial für den privaten Eigenanbau an ihre Mitglieder, an sonstige Personen, die das 18. Lebensjahr vollendet haben, oder an andere Anbauvereinigungen vorgesehen ist,
+
+b) keine Mindestdauer der Mitgliedschaft von drei Monaten vorgesehen ist,
+
+c) nicht vorgesehen ist, dass Mitglieder das 18. Lebensjahr vollendet und einen Wohnsitz oder gewöhnlichen Aufenthalt in Deutschland haben müssen,
+
+d) nicht vorgesehen ist, dass der Erwerb und die Fortdauer der Mitgliedschaft an einen Wohnsitz oder einen gewöhnlichen Aufenthalt in Deutschland geknüpft werden, oder
+
+e) bei Genossenschaften nicht vorgesehen ist, dass der Gewinn nicht an die Mitglieder verteilt, sondern der gesetzlichen Rücklage und anderen Ergebnisrücklagen zugeschrieben wird,
 
 6. das befriedete Besitztum der Anbauvereinigung für den gemeinschaftlichen Eigenanbau und die Weitergabe des in gemeinschaftlichem Eigenanbau angebauten Cannabis zum Eigenkonsum durch und an ihre Mitglieder nicht geeignet ist, weil es in einem Bereich von 200 Metern um den Eingangsbereich von Schulen, Kinder- und Jugendeinrichtungen oder Kinderspielplätzen liegt, nicht nach § 22 Absatz 1 Satz 2 gesichert ist oder nicht nach § 23 Absatz 3 gegen eine Einsicht von außen geschützt ist,
 
@@ -274,17 +338,43 @@ Cannabis und Vermehrungsmaterial sind am Wohnsitz und am gewöhnlichen Aufenthal
 
 8. das befriedete Besitztum der Anbauvereinigung sich vollständig oder teilweise innerhalb eines militärischen Bereiches befindet.
 
+Hat die Anbauvereinigung mit dem Antrag auf Erteilung der Erlaubnis nach § 11 Absatz 1 keinen Nachweis der nach § 23 Absatz 4 Satz 5 nachzuweisenden Beratungs- und Präventionskenntnisse des von ihr nach § 23 Absatz 4 Satz 2 ernannten Präventionsbeauftragten vorgelegt, kann die zuständige Behörde abweichend von Satz 1 Nummer 3 die Erlaubnis unter der Bedingung erteilen, dass die Beratungs- und Präventionskenntnisse des Präventionsbeauftragten innerhalb einer Frist von mindestens drei Monaten nachzuweisen sind.
+
 (2) Ein Vorstandsmitglied oder eine sonstige vertretungsberechtigte Person der Anbauvereinigung besitzt die nach Absatz 1 Satz 1 Nummer 1 erforderliche Zuverlässigkeit insbesondere nicht, wenn
 
-1. die betreffende Person wegen eines Verbrechens oder eines der folgenden Vergehen, das sie in den letzten fünf Jahren vor der Antragstellung begangen hat, rechtskräftig verurteilt worden ist: a)ein Vergehen nach den §§ 181a, 232 Absatz 1, 2, 3 Satz 1 oder Absatz 4, § 232a Absatz 1, 2 oder Absatz 6, § 232b Absatz 1 oder Absatz 2, § 233a Absatz 1 oder Absatz 2, den §§ 243, 244 Absatz 1 oder Absatz 2, § 246 Absatz 2 oder Absatz 3, den §§ 253, 257 bis 260, 261, 263 Absatz 1, 2 oder Absatz 3, den §§ 263a und 264 Absatz 1, 2 oder Absatz 4, den §§ 264a, 265b bis 266a, 267 Absatz 1, 2 oder Absatz 3, den §§ 268 bis 281, 298 bis 300, 315a Absatz 1 Nummer 1 oder Absatz 2, § 315c Absatz 1 Nummer 1 Buchstabe a oder Absatz 2, den §§ 316, 323a, 331, 332 Absatz 1 oder Absatz 3 oder den §§ 333 bis 335 des Strafgesetzbuches,b)ein Vergehen nach § 27 des Jugendschutzgesetzes oder nach § 58 Absatz 5 oder Absatz 6 des Jugendarbeitsschutzgesetzes,c)ein Vergehen nach § 370 oder den §§ 372 bis 374 der Abgabenordnung,d)ein Vergehen nach § 4 Absatz 1, 2 oder Absatz 3 des Anti-Doping-Gesetzes,e)ein Vergehen nach § 1 oder § 2 des EU-Finanzschutzstärkungsgesetzes,f)ein Vergehen nach dem Neue-psychoaktive-Stoffe-Gesetz,g)ein Vergehen nach diesem Gesetz oderh)ein Vergehen nach dem Betäubungsmittelgesetz oder dem Arzneimittelgesetz mit Ausnahme von Straftaten, die nach diesem Gesetz oder dem Medizinal-Cannabisgesetz straffrei sind, oder ein Vergehen nach den §§ 181a, 232 Absatz 1, 2, 3 Satz 1 oder Absatz 4, § 232a Absatz 1, 2 oder Absatz 6, § 232b Absatz 1 oder Absatz 2, § 233a Absatz 1 oder Absatz 2, den §§ 243, 244 Absatz 1 oder Absatz 2, § 246 Absatz 2 oder Absatz 3, den §§ 253, 257 bis 260, 261, 263 Absatz 1, 2 oder Absatz 3, den §§ 263a und 264 Absatz 1, 2 oder Absatz 4, den §§ 264a, 265b bis 266a, 267 Absatz 1, 2 oder Absatz 3, den §§ 268 bis 281, 298 bis 300, 315a Absatz 1 Nummer 1 oder Absatz 2, § 315c Absatz 1 Nummer 1 Buchstabe a oder Absatz 2, den §§ 316, 323a, 331, 332 Absatz 1 oder Absatz 3 oder den §§ 333 bis 335 des Strafgesetzbuches, ein Vergehen nach § 27 des Jugendschutzgesetzes oder nach § 58 Absatz 5 oder Absatz 6 des Jugendarbeitsschutzgesetzes, ein Vergehen nach § 370 oder den §§ 372 bis 374 der Abgabenordnung, ein Vergehen nach § 4 Absatz 1, 2 oder Absatz 3 des Anti-Doping-Gesetzes, ein Vergehen nach § 1 oder § 2 des EU-Finanzschutzstärkungsgesetzes, ein Vergehen nach dem Neue-psychoaktive-Stoffe-Gesetz, ein Vergehen nach diesem Gesetz oder ein Vergehen nach dem Betäubungsmittelgesetz oder dem Arzneimittelgesetz mit Ausnahme von Straftaten, die nach diesem Gesetz oder dem Medizinal-Cannabisgesetz straffrei sind, oder
+1. die betreffende Person wegen eines Verbrechens oder eines der folgenden Vergehen, das sie in den letzten fünf Jahren vor der Antragstellung begangen hat, rechtskräftig verurteilt worden ist:
 
-2. konkrete Tatsachen die Annahme rechtfertigen, dass sie a)dem missbräuchlichen Konsum von Cannabis durch andere Personen Vorschub leistet oder leisten wird oderb)sich nicht an die in den §§ 2, 5, 6, 19 bis 23 geregelten Verbote, die in den §§ 17 bis 23, 25 oder 26 geregelten Gebote oder die in den §§ 3, 16, 17 oder 19 bis 22 geregelten Anforderungen halten wird. dem missbräuchlichen Konsum von Cannabis durch andere Personen Vorschub leistet oder leisten wird oder sich nicht an die in den §§ 2, 5, 6, 19 bis 23 geregelten Verbote, die in den §§ 17 bis 23, 25 oder 26 geregelten Gebote oder die in den §§ 3, 16, 17 oder 19 bis 22 geregelten Anforderungen halten wird.
+a) ein Vergehen nach den §§ 181a, 232 Absatz 1, 2, 3 Satz 1 oder Absatz 4, § 232a Absatz 1, 2 oder Absatz 6, § 232b Absatz 1 oder Absatz 2, § 233a Absatz 1 oder Absatz 2, den §§ 243, 244 Absatz 1 oder Absatz 2, § 246 Absatz 2 oder Absatz 3, den §§ 253, 257 bis 260, 261, 263 Absatz 1, 2 oder Absatz 3, den §§ 263a und 264 Absatz 1, 2 oder Absatz 4, den §§ 264a, 265b bis 266a, 267 Absatz 1, 2 oder Absatz 3, den §§ 268 bis 281, 298 bis 300, 315a Absatz 1 Nummer 1 oder Absatz 2, § 315c Absatz 1 Nummer 1 Buchstabe a oder Absatz 2, den §§ 316, 323a, 331, 332 Absatz 1 oder Absatz 3 oder den §§ 333 bis 335 des Strafgesetzbuches,
+
+b) ein Vergehen nach § 27 des Jugendschutzgesetzes oder nach § 58 Absatz 5 oder Absatz 6 des Jugendarbeitsschutzgesetzes,
+
+c) ein Vergehen nach § 370 oder den §§ 372 bis 374 der Abgabenordnung,
+
+d) ein Vergehen nach § 4 Absatz 1, 2 oder Absatz 3 des Anti-Doping-Gesetzes,
+
+e) ein Vergehen nach § 1 oder § 2 des EU-Finanzschutzstärkungsgesetzes,
+
+f) ein Vergehen nach dem Neue-psychoaktive-Stoffe-Gesetz,
+
+g) ein Vergehen nach diesem Gesetz oder
+
+h) ein Vergehen nach dem Betäubungsmittelgesetz oder dem Arzneimittelgesetz mit Ausnahme von Straftaten, die nach diesem Gesetz oder dem Medizinal-Cannabisgesetz straffrei sind, oder
+
+2. konkrete Tatsachen die Annahme rechtfertigen, dass sie
+
+a) dem missbräuchlichen Konsum von Cannabis durch andere Personen Vorschub leistet oder leisten wird oder
+
+b) sich nicht an die in den §§ 2, 5, 6, 19 bis 23 geregelten Verbote, die in den §§ 17 bis 23, 25 oder 26 geregelten Gebote oder die in den §§ 3, 16, 17 oder 19 bis 22 geregelten Anforderungen halten wird.
 
 (3) Die Erlaubnis nach § 11 Absatz 1 kann versagt werden, wenn
 
 1. konkrete Tatsachen die Annahme rechtfertigen, dass ein Vorstandsmitglied oder eine sonstige vertretungsberechtigte Person der Anbauvereinigung sich mit hinreichender Wahrscheinlichkeit nicht an die in den §§ 2, 5, 6 oder den §§ 19 bis 23 geregelten Verbote, die in den §§ 17 bis 23, 25 oder § 26 geregelten Gebote oder die in den §§ 3, 16, 17 oder den §§ 19 bis 22 geregelten Anforderungen halten wird, oder
 
-2. die Anbauflächen oder Gewächshäuser der Anbauvereinigung a)in einem baulichen Verbund mit Anbauflächen oder Gewächshäusern anderer Anbauvereinigungen stehen, insbesondere in einem gemeinsamen Gebäude oder Gebäudekomplex untergebracht sind, oderb)sich in unmittelbarer räumlicher Nähe zu Anbauflächen oder Gewächshäusern anderer Anbauvereinigungen befinden. in einem baulichen Verbund mit Anbauflächen oder Gewächshäusern anderer Anbauvereinigungen stehen, insbesondere in einem gemeinsamen Gebäude oder Gebäudekomplex untergebracht sind, oder sich in unmittelbarer räumlicher Nähe zu Anbauflächen oder Gewächshäusern anderer Anbauvereinigungen befinden.
+2. die Anbauflächen oder Gewächshäuser der Anbauvereinigung
+
+a) in einem baulichen Verbund mit Anbauflächen oder Gewächshäusern anderer Anbauvereinigungen stehen, insbesondere in einem gemeinsamen Gebäude oder Gebäudekomplex untergebracht sind, oder
+
+b) sich in unmittelbarer räumlicher Nähe zu Anbauflächen oder Gewächshäusern anderer Anbauvereinigungen befinden.
 
 (4) Die zuständige Behörde kann von der Anbauvereinigung Auskünfte, die Vorlage von Unterlagen und den Zutritt zum befriedeten Besitztum der Anbauvereinigung außerhalb einer Wohnung zu den üblichen Öffnungszeiten verlangen, um das Vorliegen der Erlaubnisvoraussetzungen nach § 11 Absatz 3 sowie mögliche Versagungsgründe nach Absatz 1 Satz 1 zu prüfen.
 
@@ -338,6 +428,8 @@ Die Dauer der Erlaubnis ist auf einen Zeitraum von sieben Jahren zu befristen. S
 
 2. das 18. Lebensjahr vollendet hat.
 
+Ändert sich der Wohnsitz oder der gewöhnliche Aufenthalt, so hat das Mitglied dies der Anbauvereinigung unverzüglich mitzuteilen.
+
 (5) Anbauvereinigungen, die Vereine sind, haben in ihrer Satzung eine Mindestdauer der Mitgliedschaft von drei Monaten sowie den Verlust der Mitgliedschaft für den Fall, dass sich der Wohnsitz oder der gewöhnliche Aufenthalt eines Mitglieds nicht mehr in Deutschland befindet, vorzusehen. Anbauvereinigungen, die Genossenschaften sind, haben in ihrer Satzung den Ausschluss eines Mitglieds für den Fall, dass sich der Wohnsitz oder der gewöhnliche Aufenthalt des Mitglieds nicht mehr in Deutschland befindet, vorzusehen sowie in ihrer Satzung zu regeln, dass an ein Mitglied, dessen Wohnsitz oder gewöhnlicher Aufenthalt sich nicht mehr in Deutschland befindet, kein Cannabis oder Vermehrungsmaterial abgegeben werden darf.
 
 (6) Vorstandsmitglieder und sonstige vertretungsberechtigte Personen einer Anbauvereinigung müssen Mitglieder der Anbauvereinigung sein.
@@ -352,9 +444,25 @@ Die Dauer der Erlaubnis ist auf einen Zeitraum von sieben Jahren zu befristen. S
 
 (4) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Gesundheit durch Rechtsverordnung mit Zustimmung des Bundesrates, soweit dies zum Schutz der Gesundheit erforderlich ist, Folgendes festzulegen:
 
-1. Höchstgehalte der folgenden Stoffe oder von deren Abbau-, Umwandlungs- oder Reaktionsprodukten in oder auf in Anbauvereinigungen gemeinschaftlich angebautem Cannabis oder Vermehrungsmaterial: a)Pflanzenschutzmittel im Sinne des Artikels 2 der Verordnung (EG) Nr. 1107/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 über das Inverkehrbringen von Pflanzenschutzmitteln und zur Aufhebung der Richtlinien 79/117/EWG und 91/414/EWG des Rates (ABl. L 309 vom 24.11.2009, S. 1; L 45 vom 18.2.2020, S. 81), die zuletzt durch die Verordnung (EU) 2022/1438 (ABl. L 227 vom 1.9.2022, S. 2) geändert worden ist, in der jeweils geltenden Fassung,b)Düngemittel im Sinne des Düngegesetzes,c)andere Pflanzen- oder Bodenbehandlungsmittel,d)Biozid-Produkte im Sinne des Chemikaliengesetzes, soweit sie dem Vorratsschutz oder der Schädlingsbekämpfung dienen,e)Mykotoxine, Schwermetalle oder sonstige vergleichbare gesundheitlich nicht erwünschte Stoffe undf)Mikroorganismen, Pflanzenschutzmittel im Sinne des Artikels 2 der Verordnung (EG) Nr. 1107/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 über das Inverkehrbringen von Pflanzenschutzmitteln und zur Aufhebung der Richtlinien 79/117/EWG und 91/414/EWG des Rates (ABl. L 309 vom 24.11.2009, S. 1; L 45 vom 18.2.2020, S. 81), die zuletzt durch die Verordnung (EU) 2022/1438 (ABl. L 227 vom 1.9.2022, S. 2) geändert worden ist, in der jeweils geltenden Fassung, Düngemittel im Sinne des Düngegesetzes, andere Pflanzen- oder Bodenbehandlungsmittel, Biozid-Produkte im Sinne des Chemikaliengesetzes, soweit sie dem Vorratsschutz oder der Schädlingsbekämpfung dienen, Mykotoxine, Schwermetalle oder sonstige vergleichbare gesundheitlich nicht erwünschte Stoffe und Mikroorganismen,
+1. Höchstgehalte der folgenden Stoffe oder von deren Abbau-, Umwandlungs- oder Reaktionsprodukten in oder auf in Anbauvereinigungen gemeinschaftlich angebautem Cannabis oder Vermehrungsmaterial:
 
-2. Höchstgehalte für a)Stoffe in Verpackungen und sonstigen Materialien und Gegenständen, die dazu bestimmt sind, mit Cannabis oder Vermehrungsmaterial in Berührung zu kommen, undb)den Übergang von Stoffen aus Verpackungen und sonstigen Materialien und Gegenständen, die dazu bestimmt sind, mit Cannabis oder Vermehrungsmaterial in Berührung zu kommen, in oder auf Cannabis oder Vermehrungsmaterial, Stoffe in Verpackungen und sonstigen Materialien und Gegenständen, die dazu bestimmt sind, mit Cannabis oder Vermehrungsmaterial in Berührung zu kommen, und den Übergang von Stoffen aus Verpackungen und sonstigen Materialien und Gegenständen, die dazu bestimmt sind, mit Cannabis oder Vermehrungsmaterial in Berührung zu kommen, in oder auf Cannabis oder Vermehrungsmaterial,
+a) Pflanzenschutzmittel im Sinne des Artikels 2 der Verordnung (EG) Nr. 1107/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 über das Inverkehrbringen von Pflanzenschutzmitteln und zur Aufhebung der Richtlinien 79/117/EWG und 91/414/EWG des Rates (ABl. L 309 vom 24.11.2009, S. 1; L 45 vom 18.2.2020, S. 81), die zuletzt durch die Verordnung (EU) 2022/1438 (ABl. L 227 vom 1.9.2022, S. 2) geändert worden ist, in der jeweils geltenden Fassung,
+
+b) Düngemittel im Sinne des Düngegesetzes,
+
+c) andere Pflanzen- oder Bodenbehandlungsmittel,
+
+d) Biozid-Produkte im Sinne des Chemikaliengesetzes, soweit sie dem Vorratsschutz oder der Schädlingsbekämpfung dienen,
+
+e) Mykotoxine, Schwermetalle oder sonstige vergleichbare gesundheitlich nicht erwünschte Stoffe und
+
+f) Mikroorganismen,
+
+2. Höchstgehalte für
+
+a) Stoffe in Verpackungen und sonstigen Materialien und Gegenständen, die dazu bestimmt sind, mit Cannabis oder Vermehrungsmaterial in Berührung zu kommen, und
+
+b) den Übergang von Stoffen aus Verpackungen und sonstigen Materialien und Gegenständen, die dazu bestimmt sind, mit Cannabis oder Vermehrungsmaterial in Berührung zu kommen, in oder auf Cannabis oder Vermehrungsmaterial,
 
 3. das Verfahren zur Festsetzung von Höchstgehalten sowie Vorgaben für die Datenanforderungen zur Festsetzung von Höchstgehalten und
 
@@ -406,9 +514,15 @@ Die Dauer der Erlaubnis ist auf einen Zeitraum von sieben Jahren zu befristen. S
 
 1. ihre Mitglieder,
 
-2. Nichtmitglieder, die a)das 18. Lebensjahr vollendet haben undb)ihren Wohnsitz oder gewöhnlichen Aufenthalt in Deutschland haben, oder das 18. Lebensjahr vollendet haben und ihren Wohnsitz oder gewöhnlichen Aufenthalt in Deutschland haben, oder
+2. Nichtmitglieder, die
+
+a) das 18. Lebensjahr vollendet haben und
+
+b) ihren Wohnsitz oder gewöhnlichen Aufenthalt in Deutschland haben, oder
 
 3. andere Anbauvereinigungen.
+
+Bei der Weitergabe müssen die weitergebende Person und die entgegennehmende Person persönlich anwesend sein.
 
 (2) Bei jeder Weitergabe von Vermehrungsmaterial an die in Absatz 1 Satz 1 genannten Personen haben Anbauvereinigungen sicherzustellen, dass eine strikte Kontrolle des Alters sowie des Wohnsitzes oder des gewöhnlichen Aufenthalts in Deutschland durch Vorlage eines amtlichen Lichtbildausweises erfolgt.
 
@@ -436,6 +550,8 @@ Die Dauer der Erlaubnis ist auf einen Zeitraum von sieben Jahren zu befristen. S
 
 5. sonstigen Zusätzen.
 
+Sie dürfen die in Satz 1 aufgeführten Stoffe auch nicht einzeln weitergeben.
+
 (2) Anbauvereinigungen dürfen Cannabis und Vermehrungsmaterial nur in einer neutralen Verpackung weitergeben. Bei der Weitergabe haben sie der entgegennehmenden Person einen Informationszettel mit mindestens den folgenden Angaben zum weitergegebenen Cannabis auszuhändigen:
 
 1. Gewicht in Gramm,
@@ -451,6 +567,8 @@ Die Dauer der Erlaubnis ist auf einen Zeitraum von sieben Jahren zu befristen. S
 6. durchschnittlicher CBD-Gehalt in Prozent,
 
 7. die in Absatz 3 Satz 2 genannten Hinweise.
+
+Anbauvereinigungen müssen bei der Weitergabe von Vermehrungsmaterial mindestens die in Satz 2 Nummer 3 bis 6 genannten Angaben auf einem Informationszettel machen.
 
 (3) Anbauvereinigungen haben bei der Weitergabe von Cannabis und Vermehrungsmaterial aufklärende evidenzbasierte Informationen zur Dosierung und Anwendung von Cannabis und zu den Risiken des Cannabiskonsums sowie Hinweise auf Beratungs- und Behandlungsstellen im Zusammenhang mit Cannabiskonsum zur Verfügung zu stellen. Die Anbauvereinigung hat insbesondere hinzuweisen auf
 
@@ -546,19 +664,39 @@ Für die Weitergabe von Vermehrungsmaterial an andere Anbauvereinigungen nach §
 
 4. Mengen des vernichteten Cannabis in Gramm und Stückzahl des vernichteten Vermehrungsmaterials,
 
-5. Name, Vorname und Geburtsjahr jedes Mitglieds, an das Cannabis weitergegeben wurde, sowie die folgenden Angaben zu dem weitergegebenen Cannabis: a)Menge in Gramm,b)durchschnittlicher THC-Gehalt,c)Datum der Weitergabe, Menge in Gramm, durchschnittlicher THC-Gehalt, Datum der Weitergabe,
+5. Name, Vorname und Geburtsjahr jedes Mitglieds, an das Cannabis weitergegeben wurde, sowie die folgenden Angaben zu dem weitergegebenen Cannabis:
 
-6. Name, Vorname und Geburtsjahr jedes Mitglieds, an das Vermehrungsmaterial weitergegeben wurde, sowie folgende Angaben zu dem weitergegebenen Vermehrungsmaterial: a)Stückzahl des weitergegebenen Vermehrungsmaterials,b)Datum der Weitergabe und Stückzahl des weitergegebenen Vermehrungsmaterials, Datum der Weitergabe und
+a) Menge in Gramm,
+
+b) durchschnittlicher THC-Gehalt,
+
+c) Datum der Weitergabe,
+
+6. Name, Vorname und Geburtsjahr jedes Mitglieds, an das Vermehrungsmaterial weitergegeben wurde, sowie folgende Angaben zu dem weitergegebenen Vermehrungsmaterial:
+
+a) Stückzahl des weitergegebenen Vermehrungsmaterials,
+
+b) Datum der Weitergabe und
 
 7. Mengen in Gramm und Sorten des gemäß § 22 Absatz 3 transportierten Cannabis, Name und Vorname des jeweils den Transport durchführenden oder begleitenden Mitglieds sowie Datum, Start- und Zieladresse des jeweiligen Transports.
+
+Bei der Weitergabe von Vermehrungsmaterial an die in § 20 Absatz 1 Satz 1 Nummer 2 genannten Personen haben die Anbauvereinigungen abweichend von Satz 1 Nummer 6 nur die Stückzahl und das Datum der Weitergabe zu dokumentieren.
 
 (2) Anbauvereinigungen haben die Aufzeichnungen der Angaben nach Absatz 1 fünf Jahre aufzubewahren und der zuständigen Behörde auf Verlangen elektronisch zu übermitteln. Anbauvereinigungen haben der zuständigen Behörde zum Zweck der Evaluation nach § 43 jährlich bis zum 31. Januar die im vorangegangenen Kalenderjahr dokumentierten Angaben nach Absatz 1 anonymisiert elektronisch zu übermitteln.
 
 (3) Anbauvereinigungen haben zum Nachweis der Einhaltung der nach § 13 Absatz 3 erlaubten jährlichen Eigenanbau- und Weitergabemengen der zuständigen Behörde bis zum 31. Januar eines jeden Kalenderjahres elektronisch die folgenden Angaben zu den Mengen an Cannabis in Gramm zu übermitteln, die
 
-1. im vorangegangenen Kalenderjahr von ihnen a)angebaut wurden,b)weitergegeben wurden,c)vernichtet wurden und angebaut wurden, weitergegeben wurden, vernichtet wurden und
+1. im vorangegangenen Kalenderjahr von ihnen
+
+a) angebaut wurden,
+
+b) weitergegeben wurden,
+
+c) vernichtet wurden und
 
 2. am Ende des vorangegangenen Kalenderjahres in ihrem Bestand vorhanden waren.
+
+Die Angaben sind nach Sorten von Cannabis und nach dem jeweiligen durchschnittlichen Gehalt an THC und CBD aufzugliedern.
 
 (4) Anbauvereinigungen haben unverzüglich die jeweils zuständige Behörde zu informieren, wenn sie wissen oder aufgrund der ihnen vorliegenden Informationen oder ihrer Erfahrung vermuten, dass der Konsum des von ihnen weitergegebenen Cannabis oder die Verwendung des von ihnen weitergegebenen Vermehrungsmaterials ein Risiko für die menschliche Gesundheit darstellt, das über die typischen Gefahren des Konsums von Cannabis hinausgeht, insbesondere aufgrund von Gehalten an in § 17 Absatz 4 genannten Stoffen. Die Anbauvereinigungen haben unverzüglich die erforderlichen Maßnahmen zur Beseitigung des Risikos zu treffen, insbesondere ihre Mitglieder zu informieren und das betroffene Cannabis oder Vermehrungsmaterial zurückzurufen, zurückzunehmen und zu vernichten.
 
@@ -604,6 +742,8 @@ Für die Weitergabe von Vermehrungsmaterial an andere Anbauvereinigungen nach §
 
 2. zur Verhütung dringender Gefahren für die öffentliche Sicherheit und Ordnung die in Nummer 1 bezeichneten Einrichtungen, Geräte, Fahrzeuge sowie das befriedete Besitztum auch außerhalb der dort genannten Zeiten zu betreten.
 
+Das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 des Grundgesetzes) wird insoweit eingeschränkt.
+
 (2) Die zuständige Behörde ist, soweit dies zur Erfüllung ihrer Aufgaben nach § 27 erforderlich ist, befugt, Folgendes einzusehen, zu prüfen oder prüfen zu lassen:
 
 1. Cannabis und Vermehrungsmaterial, das sich im Besitz von Anbauvereinigungen befindet,
@@ -613,6 +753,8 @@ Für die Weitergabe von Vermehrungsmaterial an andere Anbauvereinigungen nach §
 3. die von der Anbauvereinigung für den gemeinschaftlichen Eigenanbau genutzten Gerätschaften, die in § 17 Absatz 4 genannten Stoffe, Materialien und Gegenstände und
 
 4. alle geschäftlichen Schrift- und Datenträger von Anbauvereinigungen.
+
+Die zuständige Behörde darf Abschriften, Kopien, Ablichtungen und Auszüge von Unterlagen anfertigen und digitale Daten sicherstellen.
 
 (3) Die zuständige Behörde und die von ihr beauftragten Personen können die für ihre Aufgabenerfüllung nach § 27 erforderlichen Unterlagen und Informationen von der Anbauvereinigung, deren vertretungsberechtigten Personen, Mitgliedern oder entgeltlich Beschäftigten anfordern. Die betroffene Anbauvereinigung oder die betroffenen Personen sind über den Grund der Anforderung zu informieren.
 
@@ -629,6 +771,8 @@ Für die Weitergabe von Vermehrungsmaterial an andere Anbauvereinigungen nach §
 5. sonstige im befriedeten Besitztum der Anbauvereinigung angetroffene Personen oder
 
 6. Personen, die Cannabis oder Vermehrungsmaterial von der Anbauvereinigung erhalten haben.
+
+Die zuständige Behörde ist befugt, die Angaben nach § 26 Absatz 1 und 3 sowie die Aufzeichnungen nach § 26 Absatz 2 zu erheben und zu verarbeiten.
 
 (5) Die zuständige Behörde ist befugt, personenbezogene Daten, die sie im Rahmen ihrer Befugnisse nach den Absätzen 1 bis 4 sowie § 26 Absatz 2 Satz 1 erhoben oder verarbeitet hat, an andere Behörden weiterzugeben, soweit dies zum Zwecke der Verfolgung von Straftaten oder Ordnungswidrigkeiten nach diesem Gesetz oder anderen gesetzlichen Vorschriften erforderlich ist. Eine über Satz 1 und § 43 Absatz 3 hinausgehende Weitergabe von Daten an Dritte ist verboten.
 
@@ -666,6 +810,8 @@ Die Landesregierungen werden ermächtigt, durch Rechtsverordnung die Zahl der An
 
 4. die Aussaatfläche in Hektar und Ar unter Angabe der Flächenidentifikationsnummer; ist diese nicht vorhanden, können die Katasternummer oder sonstige die Aussaatfläche kennzeichnende Angaben, die von der Bundesanstalt für Landwirtschaft und Ernährung anerkannt worden sind, wie zum Beispiel Gemarkung, Flur und Flurstück, angegeben werden.
 
+Erfolgt die Aussaat von Nutzhanf nach dem 1. Juli des Anbaujahres, sind die amtlichen Etiketten nach Satz 1 Nummer 3 bis zum 1. September des Anbaujahres vorzulegen.
+
 (3) Die Bundesanstalt für Landwirtschaft und Ernährung hat eine von ihr abgezeichnete Ausfertigung der Anzeige unverzüglich nach der Abzeichnung der Ausfertigung der anzeigenden Person zu übersenden. Sie hat ferner eine Ausfertigung der Anzeige den zuständigen Polizeibehörden und Staatsanwaltschaften auf deren Ersuchen zu übersenden, wenn dies zur Verfolgung von Straftaten nach diesem Gesetz erforderlich ist. Liegen der Bundesanstalt für Landwirtschaft und Ernährung Anhaltspunkte dafür vor, dass der Anbau von Nutzhanf nicht den Anforderungen dieses Kapitels entspricht, so teilt sie dies der örtlich zuständigen Staatsanwaltschaft mit.
 
 ## Kapitel 6: Zuständigkeiten
@@ -684,9 +830,19 @@ Die Landesregierungen werden ermächtigt, durch Rechtsverordnung die Zahl der An
 
 (1) Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer
 
-1. entgegen § 2 Absatz 1 Nummer 1 a)mehr als 30 Gramm Cannabis, bei Blüten, blütennahen Blättern oder sonstigem Pflanzenmaterial der Cannabispflanze bezogen auf das Gewicht nach dem Trocknen, an einem Ort besitzt, der nicht sein Wohnsitz oder sein gewöhnlicher Aufenthalt ist,b)insgesamt mehr als 60 Gramm Cannabis, bei Blüten, blütennahen Blättern oder sonstigem Pflanzenmaterial der Cannabispflanze bezogen auf das Gewicht nach dem Trocknen, besitzt oderc)mehr als drei lebende Cannabispflanzen besitzt, mehr als 30 Gramm Cannabis, bei Blüten, blütennahen Blättern oder sonstigem Pflanzenmaterial der Cannabispflanze bezogen auf das Gewicht nach dem Trocknen, an einem Ort besitzt, der nicht sein Wohnsitz oder sein gewöhnlicher Aufenthalt ist, insgesamt mehr als 60 Gramm Cannabis, bei Blüten, blütennahen Blättern oder sonstigem Pflanzenmaterial der Cannabispflanze bezogen auf das Gewicht nach dem Trocknen, besitzt oder mehr als drei lebende Cannabispflanzen besitzt,
+1. entgegen § 2 Absatz 1 Nummer 1
 
-2. entgegen § 2 Absatz 1 Nummer 2 a)mehr als drei Cannabispflanzen gleichzeitig anbaut oderb)Cannabispflanzen nicht zum Eigenkonsum anbaut, mehr als drei Cannabispflanzen gleichzeitig anbaut oder Cannabispflanzen nicht zum Eigenkonsum anbaut,
+a) mehr als 30 Gramm Cannabis, bei Blüten, blütennahen Blättern oder sonstigem Pflanzenmaterial der Cannabispflanze bezogen auf das Gewicht nach dem Trocknen, an einem Ort besitzt, der nicht sein Wohnsitz oder sein gewöhnlicher Aufenthalt ist,
+
+b) insgesamt mehr als 60 Gramm Cannabis, bei Blüten, blütennahen Blättern oder sonstigem Pflanzenmaterial der Cannabispflanze bezogen auf das Gewicht nach dem Trocknen, besitzt oder
+
+c) mehr als drei lebende Cannabispflanzen besitzt,
+
+2. entgegen § 2 Absatz 1 Nummer 2
+
+a) mehr als drei Cannabispflanzen gleichzeitig anbaut oder
+
+b) Cannabispflanzen nicht zum Eigenkonsum anbaut,
 
 3. entgegen § 2 Absatz 1 Nummer 3 Cannabis herstellt,
 
@@ -706,7 +862,11 @@ Die Landesregierungen werden ermächtigt, durch Rechtsverordnung die Zahl der An
 
 11. entgegen § 2 Absatz 1 Nummer 11 sich Cannabis verschafft,
 
-12. entgegen § 2 Absatz 1 Nummer 12 a)mehr als 25 Gramm Cannabis pro Tag erwirbt oder entgegennimmt oderb)mehr als 50 Gramm Cannabis pro Kalendermonat erwirbt oder entgegennimmt, mehr als 25 Gramm Cannabis pro Tag erwirbt oder entgegennimmt oder mehr als 50 Gramm Cannabis pro Kalendermonat erwirbt oder entgegennimmt,
+12. entgegen § 2 Absatz 1 Nummer 12
+
+a) mehr als 25 Gramm Cannabis pro Tag erwirbt oder entgegennimmt oder
+
+b) mehr als 50 Gramm Cannabis pro Kalendermonat erwirbt oder entgegennimmt,
 
 13. entgegen § 2 Absatz 2 Cannabinoide extrahiert,
 
@@ -724,7 +884,11 @@ Die Landesregierungen werden ermächtigt, durch Rechtsverordnung die Zahl der An
 
 2. durch eine in Absatz 1 Nummer 2 bis 5, 7 bis 10 oder Nummer 13 bis 16 bezeichnete Handlung die Gesundheit mehrerer Menschen gefährdet,
 
-3. als Person über 21 Jahre a)eine in Absatz 1 Nummer 7 bis 9 genannte Handlung begeht und dabei Cannabis an ein Kind oder einen Jugendlichen ab- oder weitergibt, zum unmittelbaren Verbrauch überlässt oder verabreicht oderb)ein Kind oder einen Jugendlichen bestimmt, eine in Absatz 1 Nummer 2 Buchstabe a, Nummer 11, 12 oder Nummer 15 genannte Handlung zu begehen oder zu fördern, oder eine in Absatz 1 Nummer 7 bis 9 genannte Handlung begeht und dabei Cannabis an ein Kind oder einen Jugendlichen ab- oder weitergibt, zum unmittelbaren Verbrauch überlässt oder verabreicht oder ein Kind oder einen Jugendlichen bestimmt, eine in Absatz 1 Nummer 2 Buchstabe a, Nummer 11, 12 oder Nummer 15 genannte Handlung zu begehen oder zu fördern, oder
+3. als Person über 21 Jahre
+
+a) eine in Absatz 1 Nummer 7 bis 9 genannte Handlung begeht und dabei Cannabis an ein Kind oder einen Jugendlichen ab- oder weitergibt, zum unmittelbaren Verbrauch überlässt oder verabreicht oder
+
+b) ein Kind oder einen Jugendlichen bestimmt, eine in Absatz 1 Nummer 2 Buchstabe a, Nummer 11, 12 oder Nummer 15 genannte Handlung zu begehen oder zu fördern, oder
 
 4. eine Straftat nach Absatz 1 begeht und sich die Handlung auf eine nicht geringe Menge bezieht.
 
@@ -748,6 +912,8 @@ Das Gericht kann die Strafe nach § 49 Absatz 1 des Strafgesetzbuches mildern od
 
 2. freiwillig sein Wissen so rechtzeitig einer Dienststelle offenbart, dass eine Straftat nach § 34 Absatz 3 oder Absatz 4, die mit seiner Tat in Zusammenhang steht und von deren Planung er weiß, noch verhindert werden kann.
 
+War der Täter an der Tat beteiligt, muss sich sein Beitrag zur Aufklärung nach Satz 1 Nummer 1 über den eigenen Tatbeitrag hinaus erstrecken. § 46b Absatz 2 und 3 des Strafgesetzbuches gilt entsprechend.
+
 ### § 35a — Absehen von der Verfolgung
 
 (1) Hat das Verfahren ein Vergehen nach § 34 Absatz 1, 2 oder Absatz 5 zum Gegenstand, so kann die Staatsanwaltschaft von der Verfolgung absehen, wenn die Schuld des Täters als gering anzusehen wäre, kein öffentliches Interesse an der Strafverfolgung besteht und der Täter lediglich zum Eigenverbrauch Cannabis in geringer Menge anbaut, herstellt, einführt, ausführt, durchführt, erwirbt, sich in sonstiger Weise verschafft oder besitzt oder Cannabinoide extrahiert.
@@ -760,7 +926,13 @@ Das Gericht kann die Strafe nach § 49 Absatz 1 des Strafgesetzbuches mildern od
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1. entgegen § 2 Absatz 1 Nummer 1 a)mehr als 25 Gramm und bis zu 30 Gramm Cannabis, bei Blüten, blütennahen Blättern oder sonstigem Pflanzenmaterial der Cannabispflanze bezogen auf das Gewicht nach dem Trocknen, an einem Ort besitzt, der nicht sein Wohnsitz oder sein gewöhnlicher Aufenthalt ist,b)insgesamt mehr als 50 Gramm und bis zu 60 Gramm Cannabis, bei Blüten, blütennahen Blättern oder sonstigem Pflanzenmaterial der Cannabispflanze bezogen auf das Gewicht nach dem Trocknen, besitzt oderc)Cannabis in militärischen Bereichen besitzt, mehr als 25 Gramm und bis zu 30 Gramm Cannabis, bei Blüten, blütennahen Blättern oder sonstigem Pflanzenmaterial der Cannabispflanze bezogen auf das Gewicht nach dem Trocknen, an einem Ort besitzt, der nicht sein Wohnsitz oder sein gewöhnlicher Aufenthalt ist, insgesamt mehr als 50 Gramm und bis zu 60 Gramm Cannabis, bei Blüten, blütennahen Blättern oder sonstigem Pflanzenmaterial der Cannabispflanze bezogen auf das Gewicht nach dem Trocknen, besitzt oder Cannabis in militärischen Bereichen besitzt,
+1. entgegen § 2 Absatz 1 Nummer 1
+
+a) mehr als 25 Gramm und bis zu 30 Gramm Cannabis, bei Blüten, blütennahen Blättern oder sonstigem Pflanzenmaterial der Cannabispflanze bezogen auf das Gewicht nach dem Trocknen, an einem Ort besitzt, der nicht sein Wohnsitz oder sein gewöhnlicher Aufenthalt ist,
+
+b) insgesamt mehr als 50 Gramm und bis zu 60 Gramm Cannabis, bei Blüten, blütennahen Blättern oder sonstigem Pflanzenmaterial der Cannabispflanze bezogen auf das Gewicht nach dem Trocknen, besitzt oder
+
+c) Cannabis in militärischen Bereichen besitzt,
 
 2. entgegen § 2 Absatz 1 Nummer 2 Cannabis in militärischen Bereichen anbaut,
 
@@ -864,7 +1036,11 @@ Die §§ 35 bis 38 des Betäubungsmittelgesetzes finden auch bei cannabisbezogen
 
 1. die verurteilte Person wegen des unerlaubten Umgangs mit Cannabis oder Vermehrungsmaterial strafgerichtlich verurteilt worden ist und
 
-2. das geltende Recht a)für die der Verurteilung zugrunde liegenden Handlungen keine Strafe mehr vorsieht oderb)für die Handlungen nur noch Geldbuße allein oder Geldbuße in Verbindung mit einer Nebenfolge androht. für die der Verurteilung zugrunde liegenden Handlungen keine Strafe mehr vorsieht oder für die Handlungen nur noch Geldbuße allein oder Geldbuße in Verbindung mit einer Nebenfolge androht.
+2. das geltende Recht
+
+a) für die der Verurteilung zugrunde liegenden Handlungen keine Strafe mehr vorsieht oder
+
+b) für die Handlungen nur noch Geldbuße allein oder Geldbuße in Verbindung mit einer Nebenfolge androht.
 
 (2) Unter den Voraussetzungen des Absatzes 1 sind auch solche Eintragungen im Bundeszentralregister tilgungsfähig, die auf Entscheidungen beruhen, durch die nachträglich aus mehreren Einzelstrafen auf Grund von Verurteilungen nach § 29 des Betäubungsmittelgesetzes eine Gesamtstrafe gebildet worden ist.
 

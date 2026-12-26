@@ -2,7 +2,8 @@
 
 **Abkürzung:** BBVLG 1975
 **Ausfertigungsdatum:** 1975-05-23
-**Stand:** Neugefasst durch Bek. v. 16.5.2002 I 1778;
+**Stand:** zuletzt geändert durch Art. 39 G v. 29.3.2017 I 626
+**Hinweis:** Neugefasst durch Bek. v. 16.5.2002 I 1778;
 
 ---
 

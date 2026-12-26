@@ -1,5 +1,4 @@
-# Zweite Verordnung über eine Allgemeine Genehmigung nach dem Gesetz über
-die Kontrolle von Kriegswaffen
+# Zweite Verordnung über eine Allgemeine Genehmigung nach dem Gesetz über die Kontrolle von Kriegswaffen
 
 **Abkürzung:** KrWaffGenV 2
 **Ausfertigungsdatum:** 1975-01-29

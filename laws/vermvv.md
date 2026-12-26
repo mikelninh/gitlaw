@@ -24,29 +24,31 @@ Die Vermögensverzeichnisse werden in jedem Land von einem zentralen Vollstrecku
 
 (2) Im Vermögensverzeichnis wird auch dokumentiert,
 
-1.
+1. dass die Anforderungen des § 802f Absatz 7 Satz 2 und 3 der Zivilprozessordnung oder des § 284 Absatz 7 Satz 2 und 3 der Abgabenordnung oder der bundes- oder landesgesetzlichen Regelung, die § 284 Absatz 7 Satz 2 und 3 der Abgabenordnung gleichwertig ist, erfüllt sind,
 
-2.
+2. wann die Versicherung an Eides statt nach § 802c Absatz 3 der Zivilprozessordnung oder nach § 284 Absatz 3 der Abgabenordnung oder nach der bundes- oder landesgesetzlichen Regelung, die § 284 Absatz 3 der Abgabenordnung gleichwertig ist, erfolgt ist sowie
 
-3.
+3. an welchem Tag die Versicherung an Eides statt für das Vermögensverzeichnis erstmals erfolgt ist, wenn die Vermögensauskunft ergänzt oder nachgebessert worden ist.
 
 ### § 4 — Elektronische Übermittlung der Vermögensverzeichnisse
 
 (1) Der Gerichtsvollzieher oder die Behörde, die zur Errichtung eines Vermögensverzeichnisses befugt ist, übermittelt das Vermögensverzeichnis dem zuständigen zentralen Vollstreckungsgericht. Dies setzt eine Registrierung nach § 8 Absatz 1 voraus. Die Übermittlung der Daten erfolgt elektronisch und bundesweit einheitlich durch ein geeignetes Transportprotokoll sowie in einheitlich strukturierten Datensätzen.
 
-(2) Bei der Übermittlung der Daten an das zentrale Vollstreckungsgericht und bei der Weitergabe an eine andere Stelle im Sinne des § 802k Absatz 3 Satz 3 der Zivilprozessordnung sind geeignete technische und organisatorische Maßnahmen zur Sicherstellung von Datenschutz und Datensicherheit zu treffen, die insbesondere gewährleisten, dassWerden zur Übermittlung der Daten öffentliche Telekommunikationsnetze genutzt, ist ein geeignetes Verschlüsselungsverfahren zu verwenden.
+(2) Bei der Übermittlung der Daten an das zentrale Vollstreckungsgericht und bei der Weitergabe an eine andere Stelle im Sinne des § 802k Absatz 3 Satz 3 der Zivilprozessordnung sind geeignete technische und organisatorische Maßnahmen zur Sicherstellung von Datenschutz und Datensicherheit zu treffen, die insbesondere gewährleisten, dass
 
-1.
+1. nur Befugte personenbezogene Daten zur Kenntnis nehmen können (Vertraulichkeit),
 
-2.
+2. personenbezogene Daten während der Verarbeitung unversehrt, vollständig und aktuell bleiben (Integrität),
 
-3.
+3. personenbezogene Daten zeitgerecht zur Verfügung stehen und ordnungsgemäß verarbeitet werden können (Verfügbarkeit),
 
-4.
+4. personenbezogene Daten jederzeit ihrem Ursprung zugeordnet werden können (Authentizität),
 
-5.
+5. festgestellt werden kann, wer wann welche personenbezogenen Daten in welcher Weise verarbeitet hat (Revisionsfähigkeit), und
 
-6.
+6. die Verfahrensweisen bei der Verarbeitung personenbezogener Daten vollständig, aktuell und in einer Weise dokumentiert sind, dass sie in zumutbarer Zeit nachvollzogen werden können (Transparenz).
+
+Werden zur Übermittlung der Daten öffentliche Telekommunikationsnetze genutzt, ist ein geeignetes Verschlüsselungsverfahren zu verwenden.
 
 ### § 5 — Hinterlegung der Vermögensverzeichnisse
 
@@ -76,13 +78,13 @@ Die Vermögensverzeichnisse werden in jedem Land von einem zentralen Vollstrecku
 
 (4) Bei jeder Einsichtnahme ist der Abrufvorgang so zu protokollieren, dass feststellbar ist, ob das Datenverarbeitungssystem befugt genutzt worden ist. Zu protokollieren sind:
 
-1.
+1. das Datum und die Uhrzeit der Einsichtnahme,
 
-2.
+2. die abfragende Stelle,
 
-3.
+3. der Verwendungszweck der Abfrage mit Akten- oder Registerzeichen,
 
-4.
+4. welches hinterlegte Vermögensverzeichnis betroffen ist.
 
 (5) Die protokollierten Daten nach Absatz 4 dürfen nur zum Zweck der Datenschutzkontrolle, für gerichtliche Verfahren oder Strafverfahren verwendet werden. Die gespeicherten Abrufprotokolle werden nach sechs Monaten gelöscht. Gespeicherte Daten, die in einem eingeleiteten Verfahren zur Datenschutzkontrolle, einem gerichtlichen Verfahren oder Strafverfahren benötigt werden, sind nach dem endgültigen Abschluss dieser Verfahren zu löschen.
 
@@ -100,9 +102,9 @@ Die Vermögensverzeichnisse werden in jedem Land von einem zentralen Vollstrecku
 
 (2) Sobald ein Errichtungsberechtigter nicht mehr errichtungsberechtigt ist,
 
-1.
+1. hat er das zentrale Vollstreckungsgericht oder die nach § 802k Absatz 3 Satz 3 der Zivilprozessordnung beauftragte Stelle unverzüglich darüber zu informieren,
 
-2.
+2. ist der Dienstherr oder die für den Errichtungsberechtigten zuständige Dienstaufsichtsbehörde berechtigt, das zentrale Vollstreckungsgericht oder Stellen nach Nummer 1 darüber zu informieren.
 
 (3) Nach dem Ende der Errichtungsberechtigung nach Absatz 1 hebt das zentrale Vollstreckungsgericht die Registrierung nach § 8 Absatz 3 auf und sperrt den Zugang für die elektronische Übermittlung der Daten.
 

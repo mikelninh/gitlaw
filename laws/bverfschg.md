@@ -50,6 +50,8 @@
 
 5. bei der Geheimschutzbetreuung von nichtöffentlichen Stellen durch den Bund oder durch ein Land.
 
+Die Befugnisse des Bundesamtes für Verfassungsschutz bei der Mitwirkung nach Satz 1 Nr. 1, 2 und 4 sind im Sicherheitsüberprüfungsgesetz vom 20. April 1994 (BGBl. I S. 867) geregelt. Bei der Mitwirkung nach Satz 1 Nummer 5 ist das Bundesamt für Verfassungsschutz zur sicherheitsmäßigen Bewertung der Angaben der nichtöffentlichen Stelle unter Berücksichtigung der Erkenntnisse der Verfassungsschutzbehörden des Bundes und der Länder befugt. Sofern es im Einzelfall erforderlich erscheint, können bei der Mitwirkung nach Satz 1 Nummer 5 zusätzlich die Nachrichtendienste des Bundes sowie ausländische öffentliche Stellen um Übermittlung und Bewertung vorhandener Erkenntnisse und um Bewertung übermittelter Erkenntnisse ersucht werden.
+
 (3) Die Verfassungsschutzbehörden sind an die allgemeinen Rechtsvorschriften gebunden (Artikel 20 des Grundgesetzes).
 
 > (+++ Erster Abschn. (§§ 1 bis 7): Zur Anwendung vgl. § 36 SÜG +++)
@@ -63,6 +65,8 @@ a) Bestrebungen gegen den Bestand des Bundes oder eines Landes solche politisch 
 b) Bestrebungen gegen die Sicherheit des Bundes oder eines Landes solche politisch bestimmten, ziel- und zweckgerichteten Verhaltensweisen in einem oder für einen Personenzusammenschluß, der darauf gerichtet ist, den Bund, Länder oder deren Einrichtungen in ihrer Funktionsfähigkeit erheblich zu beeinträchtigen;
 
 c) Bestrebungen gegen die freiheitliche demokratische Grundordnung solche politisch bestimmten, ziel- und zweckgerichteten Verhaltensweisen in einem oder für einen Personenzusammenschluß, der darauf gerichtet ist, einen der in Absatz 2 genannten Verfassungsgrundsätze zu beseitigen oder außer Geltung zu setzen.
+
+Für einen Personenzusammenschluß handelt, wer ihn in seinen Bestrebungen nachdrücklich unterstützt. Bestrebungen im Sinne des § 3 Absatz 1 können auch von Einzelpersonen ausgehen, die nicht in einem oder für einen Personenzusammenschluss handeln. In diesem Fall gilt Satz 1 mit der Maßgabe, dass die Verhaltensweise der Einzelperson darauf gerichtet sein muss, die dort genannten Ziele zu verwirklichen. Voraussetzung für die Sammlung und Auswertung von Informationen im Sinne des § 3 Abs. 1 ist das Vorliegen tatsächlicher Anhaltspunkte.
 
 (2) Zur freiheitlichen demokratischen Grundordnung im Sinne dieses Gesetzes zählen:
 
@@ -96,6 +100,8 @@ g) die im Grundgesetz konkretisierten Menschenrechte.
 
 5. eine Landesbehörde für Verfassungsschutz das Bundesamt für Verfassungsschutz um ein Tätigwerden ersucht.
 
+Das Benehmen kann für eine Reihe gleichgelagerter Fälle hergestellt werden.
+
 (2) Das Bundesamt für Verfassungsschutz wertet unbeschadet der Auswertungsverpflichtungen der Landesbehörden für Verfassungsschutz zentral alle Erkenntnisse über Bestrebungen und Tätigkeiten im Sinne des § 3 Absatz 1 aus. Es unterrichtet die Landesbehörden für Verfassungsschutz nach § 6 Absatz 1, insbesondere durch Querschnittsauswertungen in Form von Struktur- und Methodikberichten sowie regelmäßig durch bundesweite Lageberichte zu den wesentlichen Phänomenbereichen unter Berücksichtigung der entsprechenden Landeslageberichte.
 
 (3) Das Bundesamt für Verfassungsschutz koordiniert die Zusammenarbeit der Verfassungsschutzbehörden. Die Koordinierung schließt insbesondere die Vereinbarung von
@@ -105,6 +111,8 @@ g) die im Grundgesetz konkretisierten Menschenrechte.
 2. allgemeinen Arbeitsschwerpunkten und arbeitsteiliger Durchführung der Aufgaben sowie
 
 3. Relevanzkriterien für Übermittlungen nach § 6 Absatz 1
+
+ein.
 
 (4) Das Bundesamt für Verfassungsschutz unterstützt als Zentralstelle die Landesbehörden für Verfassungsschutz bei der Erfüllung ihrer Aufgaben nach § 3 insbesondere durch
 
@@ -166,7 +174,19 @@ Die Bundesregierung kann, wenn ein Angriff auf die verfassungsmäßige Ordnung d
 
 4. denjenigen, die geschäftsmäßig Telekommunikationsdienste erbringen oder daran mitwirken, zu Verkehrsdaten nach § 9 Absatz 1 Satz 1 Nummer 1 bis 4 des Telekommunikation-Digitale-Dienste-Datenschutz-Gesetzes und sonstigen zum Aufbau und zur Aufrechterhaltung der Telekommunikation notwendigen Verkehrsdaten und
 
-5. denjenigen, die geschäftsmäßig Teledienste erbringen oder daran mitwirken, zua)Merkmalen zur Identifikation des Nutzers eines Teledienstes,b)Angaben über Beginn und Ende sowie über den Umfang der jeweiligen Nutzung undc)Angaben über die vom Nutzer in Anspruch genommenen Teledienste, Merkmalen zur Identifikation des Nutzers eines Teledienstes, Angaben über Beginn und Ende sowie über den Umfang der jeweiligen Nutzung und Angaben über die vom Nutzer in Anspruch genommenen Teledienste,
+5. denjenigen, die geschäftsmäßig Teledienste erbringen oder daran mitwirken, zu
+
+a) Merkmalen zur Identifikation des Nutzers eines Teledienstes,
+
+b) Angaben über Beginn und Ende sowie über den Umfang der jeweiligen Nutzung und
+
+c) Angaben über die vom Nutzer in Anspruch genommenen Teledienste,
+
+soweit dies zur Sammlung und Auswertung von Informationen erforderlich ist und Tatsachen die Annahme rechtfertigen, dass schwerwiegende Gefahren für die in § 3 Abs. 1 genannten Schutzgüter vorliegen. Für Satz 1 Nummer 1, 4 und 5 gilt dies im Fall des § 3 Absatz 1 Nummer 1 nur für Bestrebungen, die bezwecken oder auf Grund ihrer Wirkungsweise geeignet sind,
+
+1. zu Hass oder Willkürmaßnahmen gegen Teile der Bevölkerung aufzustacheln oder deren Menschenwürde durch Beschimpfen, böswilliges Verächtlichmachen oder Verleumden anzugreifen und dadurch die Bereitschaft zur Anwendung von Gewalt zu fördern und den öffentlichen Frieden zu stören oder
+
+2. Gewalt anzuwenden oder vorzubereiten, einschließlich dem Befürworten, Hervorrufen oder Unterstützen von Gewaltanwendung, auch durch Unterstützen von Vereinigungen, die Anschläge gegen Personen oder Sachen veranlassen, befürworten oder androhen.
 
 (2) Soweit dies zur Sammlung und Auswertung von Informationen erforderlich ist und Tatsachen die Annahme rechtfertigen, dass schwerwiegende Gefahren für die in § 3 Absatz 1 genannten Schutzgüter vorliegen, darf das Bundesamt für Verfassungsschutz im Einzelfall das Bundeszentralamt für Steuern ersuchen, bei den Kreditinstituten die in § 93b Absatz 1 der Abgabenordnung bezeichneten Daten abzurufen. § 93 Absatz 9 der Abgabenordnung findet keine Anwendung.
 
@@ -174,7 +194,11 @@ Die Bundesregierung kann, wenn ein Angriff auf die verfassungsmäßige Ordnung d
 
 1. tatsächliche Anhaltspunkte dafür vorliegen, dass sie die schwerwiegenden Gefahren nach den Absätzen 1 und 2 nachdrücklich fördern, oder
 
-2. auf Grund bestimmter Tatsachen anzunehmen ista)bei Auskünften nach Absatz 1 Satz 1 Nummer 1, 2 und 5 sowie nach Absatz 2, dass sie die Leistung für eine Person nach Nummer 1 in Anspruch nehmen, oderb)bei Auskünften nach Absatz 1 Satz 1 Nummer 4, dass sie für eine Person nach Nummer 1 bestimmte oder von ihr herrührende Mitteilungen entgegennehmen oder weitergeben, oder dass eine Person nach Nummer 1 ihren Anschluss benutzt. bei Auskünften nach Absatz 1 Satz 1 Nummer 1, 2 und 5 sowie nach Absatz 2, dass sie die Leistung für eine Person nach Nummer 1 in Anspruch nehmen, oder bei Auskünften nach Absatz 1 Satz 1 Nummer 4, dass sie für eine Person nach Nummer 1 bestimmte oder von ihr herrührende Mitteilungen entgegennehmen oder weitergeben, oder dass eine Person nach Nummer 1 ihren Anschluss benutzt.
+2. auf Grund bestimmter Tatsachen anzunehmen ist
+
+a) bei Auskünften nach Absatz 1 Satz 1 Nummer 1, 2 und 5 sowie nach Absatz 2, dass sie die Leistung für eine Person nach Nummer 1 in Anspruch nehmen, oder
+
+b) bei Auskünften nach Absatz 1 Satz 1 Nummer 4, dass sie für eine Person nach Nummer 1 bestimmte oder von ihr herrührende Mitteilungen entgegennehmen oder weitergeben, oder dass eine Person nach Nummer 1 ihren Anschluss benutzt.
 
 (4) Auskunft nach den Absätzen 1 und 2 darf bei Unternehmen eingeholt werden, die in Deutschland
 
@@ -183,6 +207,8 @@ Die Bundesregierung kann, wenn ein Angriff auf die verfassungsmäßige Ordnung d
 2. Leistungen erbringen oder hieran nach Absatz 2 Satz 1 Nummer 4 oder Nummer 5 mitwirken.
 
 (5) bis (9) (weggefallen)
+
+> (+++ Änderung durch Art. 7 Abs. 22 G v. 12.5.2021 I 990 aufgrund eines Bezeichnungsfehlers in § 8a Abs. 1 Satz 1 Nr. 2 ausgeführt +++) (+++ Änderung durch Art. 1 Nr. 1 Buchst. c DBuchst. aa G v. 30.3.2021 I 448 in § 8a Abs. 3 Eingangssatz ausgeführt sowie in § 8a Abs. 3 Nr. 1 entsprechend umgesetzt +++)
 
 ### § 8b — Verfahrensregelungen zu besonderen Auskunftsverlangen
 
@@ -214,6 +240,8 @@ Die Bundesregierung kann, wenn ein Angriff auf die verfassungsmäßige Ordnung d
 
 6. Tatbestände und Bemessung einer auf Grund der Auskunftserteilung an Verpflichtete zu leistenden Aufwandsentschädigung.
 
+Zur Regelung der Datenübermittlung kann in der Rechtsverordnung auf Veröffentlichungen sachverständiger Stellen verwiesen werden; hierbei sind das Datum der Veröffentlichung, die Bezugsquelle und eine Stelle zu bezeichnen, bei der die Veröffentlichung archivmäßig gesichert niedergelegt ist. Die Vorgaben für die Erteilung von Auskünften nach § 8a Absatz 1 Satz 1 Nummer 4, insbesondere ob und in welchem Umfang die Verpflichteten hierfür Vorkehrungen für die technische und organisatorische Umsetzung der Auskunftsverpflichtung zu treffen haben, bestimmen sich nach § 170 des Telekommunikationsgesetzes und der dazu erlassenen Rechtsverordnung. Die technischen Einzelheiten, die zur Auskunftserteilung sowie zur Gestaltung des Übergabepunktes zu den berechtigten Stellen erforderlich sind, insbesondere das technische Format für die Übermittlung derartiger Auskunftsverlangen an die Verpflichteten und die Rückübermittlung der zugehörigen Auskünfte an die berechtigten Stellen, richten sich nach den Festlegungen in der Technischen Richtlinie nach § 170 Absatz 6 des Telekommunikationsgesetzes.
+
 (9) Für die Erteilung von Auskünften nach § 8a Absatz 1 Satz 1 Nummer 4 hat der Verpflichtete Anspruch auf Entschädigung entsprechend § 23 des Justizvergütungs- und -entschädigungsgesetzes.
 
 (10) Die Befugnisse nach § 8a Absatz 1 Satz 1 Nummer 4 und 5 stehen den Verfassungsschutzbehörden der Länder nur dann zu, wenn das Verfahren sowie die Beteiligung der G 10-Kommission, die Verarbeitung der erhobenen Daten und die Mitteilung an den Betroffenen gleichwertig wie in Absatz 2 und ferner eine Absatz 3 gleichwertige parlamentarische Kontrolle sowie eine Verpflichtung zur Berichterstattung über die durchgeführten Maßnahmen an das Parlamentarische Kontrollgremium des Bundes unter entsprechender Anwendung des Absatzes 3 Satz 1 zweiter Halbsatz für dessen Berichte nach Absatz 3 Satz 2 durch den Landesgesetzgeber geregelt ist. Die Verpflichtungen zur gleichwertigen parlamentarischen Kontrolle nach Absatz 3 gelten auch für die Befugnisse nach § 8a Absatz 1 Satz 1 Nummer 1 und 2. Landesrecht kann für Auskünfte an die jeweilige Verfassungsschutzbehörde des Landes Regelungen vorsehen, die dem Absatz 5 entsprechen, und die auf Grund von Absatz 8 Satz 1 bis 3 erlassene Rechtsverordnung sowie die Vorgaben nach Absatz 8 Satz 4 und 5 für solche Auskünfte für anwendbar erklären.
@@ -227,6 +255,12 @@ Die Bundesregierung kann, wenn ein Angriff auf die verfassungsmäßige Ordnung d
 1. Telekommunikationsdienste erbringt oder daran mitwirkt, über Bestandsdaten nach § 3 Nummer 6 und § 172 des Telekommunikationsgesetzes,
 
 2. digitale Dienste nach § 1 Absatz 4 Nummer 1 des Digitale-Dienste-Gesetzes erbringt oder daran mitwirkt, über Bestandsdaten nach § 2 Absatz 2 Nummer 2 des Telekommunikation-Digitale-Dienste-Datenschutz-Gesetzes.
+
+Zur Auskunft sind Unternehmen verpflichtet, die in Deutschland
+
+1. eine Niederlassung haben oder
+
+2. den Dienst erbringen oder daran mitwirken.
 
 (2) Die Auskunft darf auch verlangt werden anhand einer zu einem bestimmten Zeitpunkt zugewiesenen Internetprotokoll-Adresse. Die Rechtsgrundlage und die tatsächlichen Anhaltspunkte, die das Auskunftsverlangen veranlassen, sind aktenkundig zu machen.
 
@@ -247,6 +281,8 @@ Die Bundesregierung kann, wenn ein Angriff auf die verfassungsmäßige Ordnung d
 1. auf diese Weise Erkenntnisse über Bestrebungen oder Tätigkeiten nach § 3 Abs. 1 oder die zur Erforschung solcher Erkenntnisse erforderlichen Quellen gewonnen werden können oder
 
 2. dies zum Schutz der Mitarbeiter, Einrichtungen, Gegenstände und Quellen des Bundesamtes für Verfassungsschutz gegen sicherheitsgefährdende oder geheimdienstliche Tätigkeiten erforderlich ist.
+
+Die Erhebung nach Satz 1 ist unzulässig, wenn die Erforschung des Sachverhalts auf andere, den Betroffenen weniger beeinträchtigende Weise möglich ist; eine geringere Beeinträchtigung ist in der Regel anzunehmen, wenn die Information aus allgemein zugänglichen Quellen oder durch eine Auskunft nach § 18 Abs. 3 gewonnen werden kann. Die Anwendung eines Mittels gemäß § 8 Abs. 2 darf nicht erkennbar außer Verhältnis zur Bedeutung des aufzuklärenden Sachverhaltes stehen. Die Maßnahme ist unverzüglich zu beenden, wenn ihr Zweck erreicht ist oder sich Anhaltspunkte dafür ergeben, daß er nicht oder nicht auf diese Weise erreicht werden kann.
 
 (2) Das in einer Wohnung nicht öffentlich gesprochene Wort darf mit technischen Mitteln nur heimlich mitgehört oder aufgezeichnet werden, wenn es im Einzelfall zur Abwehr einer gegenwärtigen gemeinen Gefahr oder einer gegenwärtigen Lebensgefahr für einzelne Personen unerläßlich ist und geeignete polizeiliche Hilfe für das bedrohte Rechtsgut nicht rechtzeitig erlangt werden kann. Satz 1 gilt entsprechend für einen verdeckten Einsatz technischer Mittel zur Anfertigung von Bildaufnahmen und Bildaufzeichnungen. Maßnahmen nach den Sätzen 1 und 2 werden durch den Präsidenten des Bundesamtes für Verfassungsschutz oder seinen Vertreter angeordnet, wenn eine richterliche Entscheidung nicht rechtzeitig herbeigeführt werden kann. Die richterliche Entscheidung ist unverzüglich nachzuholen. Zuständig ist das Amtsgericht, in dessen Bezirk das Bundesamt für Verfassungsschutz seinen Sitz hat. Für das Verfahren gelten die Vorschriften des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit entsprechend. Die erhobenen Informationen dürfen nur nach Maßgabe des § 4 Abs. 4 des Artikel 10-Gesetzes verwendet werden. § 4 Abs. 6 des Artikel 10-Gesetzes gilt entsprechend.
 
@@ -270,11 +306,15 @@ Die Bundesregierung kann, wenn ein Angriff auf die verfassungsmäßige Ordnung d
 
 3. nicht außer Verhältnis zur Bedeutung des aufzuklärenden Sachverhalts steht.
 
+Sofern zureichende tatsächliche Anhaltspunkte dafür bestehen, dass Verdeckte Mitarbeiter rechtswidrig einen Straftatbestand von erheblicher Bedeutung verwirklicht haben, soll der Einsatz unverzüglich beendet und die Strafverfolgungsbehörde unterrichtet werden. Über Ausnahmen nach Satz 4 entscheidet der Behördenleiter oder sein Vertreter.
+
 (3) Die Staatsanwaltschaft kann von der Verfolgung von im Einsatz begangenen Vergehen absehen oder eine bereits erhobene Klage in jeder Lage des Verfahrens zurücknehmen und das Verfahren einstellen, wenn
 
 1. der Einsatz zur Aufklärung von Bestrebungen erfolgte, die auf die Begehung von in § 3 Absatz 1 des Artikel 10-Gesetzes bezeichneten Straftaten gerichtet sind, und
 
 2. die Tat von an den Bestrebungen Beteiligten derart erwartet wurde, dass sie zur Gewinnung und Sicherung der Informationszugänge unumgänglich war.
+
+Dabei ist das Verhältnis der Bedeutung der Aufklärung der Bestrebungen zur Schwere der begangenen Straftat und Schuld des Täters zu berücksichtigen. Ein Absehen von der Verfolgung ist ausgeschlossen, wenn eine höhere Strafe als ein Jahr Freiheitsstrafe zu erwarten ist. Ein Absehen von der Verfolgung ist darüber hinaus stets ausgeschlossen, wenn zu erwarten ist, dass die Strafe nicht zur Bewährung ausgesetzt werden würde. Die Sätze 1 bis 4 gelten auch in Fällen der Landesbehörden für Verfassungsschutz.
 
 ### § 9b — Vertrauensleute
 
@@ -291,6 +331,8 @@ Die Bundesregierung kann, wenn ein Angriff auf die verfassungsmäßige Ordnung d
 4. Mitglied des Europäischen Parlaments, des Deutschen Bundestages, eines Landesparlaments oder Mitarbeiter eines solchen Mitglieds sind oder
 
 5. im Bundeszentralregister mit einer Verurteilung wegen eines Verbrechens oder zu einer Freiheitsstrafe, deren Vollstreckung nicht zur Bewährung ausgesetzt worden ist, eingetragen sind.
+
+Der Behördenleiter kann eine Ausnahme von Nummer 5 zulassen, wenn die Verurteilung nicht als Täter eines Totschlags (§§ 212, 213 des Strafgesetzbuches) oder einer allein mit lebenslanger Haft bedrohten Straftat erfolgt ist und der Einsatz zur Aufklärung von Bestrebungen, die auf die Begehung von in § 3 Absatz 1 des Artikel 10-Gesetzes bezeichneten Straftaten gerichtet sind, unerlässlich ist. Im Falle einer Ausnahme nach Satz 3 ist der Einsatz nach höchstens sechs Monaten zu beenden, wenn er zur Erforschung der in Satz 3 genannten Bestrebungen nicht zureichend gewichtig beigetragen hat. Auch im Weiteren ist die Qualität der gelieferten Informationen fortlaufend zu bewerten.
 
 ### § 10 — Speicherung, Veränderung und Nutzung personenbezogener Daten
 
@@ -350,6 +392,8 @@ Die Bundesregierung kann, wenn ein Angriff auf die verfassungsmäßige Ordnung d
 
 7. Protokollierung.
 
+Der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit ist vor Erlaß einer Dateianordnung anzuhören. Das Bundesamt für Verfassungsschutz führt ein Verzeichnis der geltenden Dateianordnungen.
+
 (2) Die Speicherung personenbezogener Daten ist auf das erforderliche Maß zu beschränken. In angemessenen Abständen ist die Notwendigkeit der Weiterführung oder Änderung der Dateien zu überprüfen.
 
 (3) Ist im Hinblick auf die Dringlichkeit der Aufgabenerfüllung die vorherige Mitwirkung der in Absatz 1 genannten Stellen nicht möglich, so kann das Bundesamt für Verfassungsschutz eine Sofortanordnung treffen. Das Verfahren nach Absatz 1 ist unverzüglich nachzuholen.
@@ -369,6 +413,8 @@ Die Bundesregierung kann, wenn ein Angriff auf die verfassungsmäßige Ordnung d
 3. die Auskunft die öffentliche Sicherheit gefährden oder sonst dem Wohl des Bundes oder eines Landes Nachteile bereiten würde oder
 
 4. die Daten oder die Tatsache der Speicherung nach einer Rechtsvorschrift oder ihrem Wesen nach, insbesondere wegen der überwiegenden berechtigten Interessen eines Dritten, geheimgehalten werden müssen.
+
+Die Entscheidung trifft der Behördenleiter oder ein von ihm besonders beauftragter Mitarbeiter.
 
 (3) Die Auskunftsverpflichtung erstreckt sich nicht auf die Herkunft der Daten und die Empfänger von Übermittlungen.
 
@@ -446,7 +492,11 @@ Die Bundesregierung kann, wenn ein Angriff auf die verfassungsmäßige Ordnung d
 
 4. zur Vorbereitung oder Stellung eines Antrags nach Artikel 21 Absatz 4 des Grundgesetzes,
 
-5. zur Durchführung einer Eignungs- oder Zuverlässigkeitsüberprüfung, a)die gesetzlich vorgesehen ist, insbesondere nach dem Waffenrecht, Jagdrecht, Sprengstoffrecht, Atomrecht, Luftsicherheitsrecht, Außenwirtschaftsrecht, Sicherheitsgewerberecht, Aufenthaltsrecht oder Staatsangehörigkeitsrecht oder den Sicherheitsüberprüfungsgesetzen,b)für gesetzliche Aufgaben des Objekt- oder Personenschutzes, die gesetzlich vorgesehen ist, insbesondere nach dem Waffenrecht, Jagdrecht, Sprengstoffrecht, Atomrecht, Luftsicherheitsrecht, Außenwirtschaftsrecht, Sicherheitsgewerberecht, Aufenthaltsrecht oder Staatsangehörigkeitsrecht oder den Sicherheitsüberprüfungsgesetzen, für gesetzliche Aufgaben des Objekt- oder Personenschutzes,
+5. zur Durchführung einer Eignungs- oder Zuverlässigkeitsüberprüfung,
+
+a) die gesetzlich vorgesehen ist, insbesondere nach dem Waffenrecht, Jagdrecht, Sprengstoffrecht, Atomrecht, Luftsicherheitsrecht, Außenwirtschaftsrecht, Sicherheitsgewerberecht, Aufenthaltsrecht oder Staatsangehörigkeitsrecht oder den Sicherheitsüberprüfungsgesetzen,
+
+b) für gesetzliche Aufgaben des Objekt- oder Personenschutzes,
 
 6. zur Vorbereitung oder Durchführung der Aufhebung eines begünstigenden Verwaltungsakts, der auf Grund einer Überprüfung im Sinne von Nummer 5 erlassen wurde,
 
@@ -455,6 +505,8 @@ Die Bundesregierung kann, wenn ein Angriff auf die verfassungsmäßige Ordnung d
 8. zur Vorbereitung oder Durchführung der Strafvollstreckung, einschließlich der Vollzugsplanung, gegen die unmittelbar betroffene Person oder zur Gewährleistung der Sicherheit des Vollzugs freiheitsentziehender Maßnahmen gegen Gefährdungen durch diese Person,
 
 9. zur Durchsetzung von im Bereich der Gemeinsamen Außen- und Sicherheitspolitik der Europäischen Union beschlossenen wirtschaftlichen Sanktionsmaßnahmen.
+
+In den Fällen des Satzes 1 Nummer 1 und 9 oder auf ein Ersuchen einer zuständigen Stelle im Rahmen eines gesetzlich besonders geregelten Anfrageverfahrens ist das Bundesamt für Verfassungsschutz zu der Übermittlung verpflichtet.
 
 (2) Das Bundesamt für Verfassungsschutz darf personenbezogene Daten, die es mit nachrichtendienstlichen Mitteln erhoben hat, an eine inländische öffentliche Stelle zur Vorbereitung, Durchführung oder Überprüfung einer begünstigenden Maßnahme übermitteln, wenn dies auf Grund tatsächlicher Anhaltspunkte im Einzelfall zum Schutz der in § 19 Absatz 3 genannten Rechtsgüter erforderlich ist. Auf ein Ersuchen einer zuständigen Stelle ist das Bundesamt für Verfassungsschutz zu einer Übermittlung nach Satz 1 verpflichtet.
 
@@ -484,6 +536,8 @@ Die Bundesregierung kann, wenn ein Angriff auf die verfassungsmäßige Ordnung d
 
 2. Verbesserung der Fachkompetenz und Organisation bei der Erforschung dieser Bedrohungen.
 
+Liegen die Voraussetzungen nach den §§ 19 und 20 nicht vor, darf der Empfänger die übermittelten Daten nicht für Maßnahmen nutzen, die die betroffene Person mit unmittelbarer Außenwirkung belasten.
+
 ### § 22a — Übermittlung an inländische nichtöffentliche Stellen
 
 Eine Übermittlung personenbezogener Daten an nichtöffentliche inländische Stellen ist unzulässig, es sei denn, es bestehen im Einzelfall tatsächliche Anhaltspunkte, dass dies zum Schutz der Rechtsgüter nach § 19 Absatz 3 erforderlich ist
@@ -492,7 +546,25 @@ Eine Übermittlung personenbezogener Daten an nichtöffentliche inländische Ste
 
 2. zur Abwendung einer zumindest konkretisierten Gefahr für ein Rechtsgut nach § 19 Absatz 3,
 
-3. zur Erreichung eines der folgenden Zwecke: a)Schutz lebenswichtiger und verteidigungsrelevanter Einrichtungen und kritischer Infrastrukturen,b)Schutz der Sicherheit in der Informationstechnik gegen erhebliche Gefährdungen,c)Schutz rechtlich gewährleisteter Geheimnisse,d)wissenschaftliche Erforschung und Bewertung von Bestrebungen und Tätigkeiten nach § 3 Absatz 1,e)Schutz konkreter Präventions-, Ausstiegs- oder Deradikalisierungsprojekte, die finanziell oder organisatorisch mit öffentlichen Stellen kooperieren,f)Schutz des Kindeswohls bei der Erbringung von Leistungen und Erfüllung der Aufgaben der Kinder- und Jugendhilfe,g)Schutz der gesetzlichen Erziehungs- und Bildungsziele der Schulen und der Einrichtungen der Kindertagesbetreuung,h)Schutz der zweckgemäßen Verwendung öffentlicher Fördermittel oder sonstiger öffentlicher Vorteilszuwendungen. Schutz lebenswichtiger und verteidigungsrelevanter Einrichtungen und kritischer Infrastrukturen, Schutz der Sicherheit in der Informationstechnik gegen erhebliche Gefährdungen, Schutz rechtlich gewährleisteter Geheimnisse, wissenschaftliche Erforschung und Bewertung von Bestrebungen und Tätigkeiten nach § 3 Absatz 1, Schutz konkreter Präventions-, Ausstiegs- oder Deradikalisierungsprojekte, die finanziell oder organisatorisch mit öffentlichen Stellen kooperieren, Schutz des Kindeswohls bei der Erbringung von Leistungen und Erfüllung der Aufgaben der Kinder- und Jugendhilfe, Schutz der gesetzlichen Erziehungs- und Bildungsziele der Schulen und der Einrichtungen der Kindertagesbetreuung, Schutz der zweckgemäßen Verwendung öffentlicher Fördermittel oder sonstiger öffentlicher Vorteilszuwendungen.
+3. zur Erreichung eines der folgenden Zwecke:
+
+a) Schutz lebenswichtiger und verteidigungsrelevanter Einrichtungen und kritischer Infrastrukturen,
+
+b) Schutz der Sicherheit in der Informationstechnik gegen erhebliche Gefährdungen,
+
+c) Schutz rechtlich gewährleisteter Geheimnisse,
+
+d) wissenschaftliche Erforschung und Bewertung von Bestrebungen und Tätigkeiten nach § 3 Absatz 1,
+
+e) Schutz konkreter Präventions-, Ausstiegs- oder Deradikalisierungsprojekte, die finanziell oder organisatorisch mit öffentlichen Stellen kooperieren,
+
+f) Schutz des Kindeswohls bei der Erbringung von Leistungen und Erfüllung der Aufgaben der Kinder- und Jugendhilfe,
+
+g) Schutz der gesetzlichen Erziehungs- und Bildungsziele der Schulen und der Einrichtungen der Kindertagesbetreuung,
+
+h) Schutz der zweckgemäßen Verwendung öffentlicher Fördermittel oder sonstiger öffentlicher Vorteilszuwendungen.
+
+Eine nichtöffentliche Stelle, die personenbezogene Daten nach Satz 1 Nummer 3 erhalten hat, darf die Daten für Handlungen, die für die betroffene Person eine nachteilige rechtliche Wirkung entfalten oder diese Person in anderer Weise erheblich beeinträchtigen, nur verwenden, wenn dies zur Abwendung einer zumindest konkretisierten Gefahr für ein Rechtsgut nach § 19 Absatz 3 erforderlich ist und das Bundesamt für Verfassungsschutz zustimmt. Bei einer unmittelbar bevorstehenden Gefahr ist die vorherige Zustimmung des Bundesamts für Verfassungsschutz entbehrlich. Die nichtöffentliche Stelle hat das Bundesamt für Verfassungsschutz unverzüglich über ihre Handlungen und deren Anlass zu unterrichten.
 
 ### § 22b — Projektbezogene gemeinsame Dateien
 
@@ -526,6 +598,8 @@ Eine Übermittlung personenbezogener Daten an nichtöffentliche inländische Ste
 
 9. die Zuständigkeit des Bundesamtes für Verfassungsschutz für Schadensersatzansprüche des Betroffenen entsprechend § 83 des Bundesdatenschutzgesetzes.
 
+Die Dateianordnung bedarf der Zustimmung des Bundesministeriums des Innern, für Bau und Heimat sowie der für die Fachaufsicht über die beteiligten Behörden zuständigen obersten Bundes- oder Landesbehörden. Der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit ist vor Erlass einer Dateianordnung anzuhören. § 6 Absatz 2 Satz 7 gilt entsprechend.
+
 ### § 22c — Errichtung gemeinsamer Dateien mit ausländischen Nachrichtendiensten
 
 (1) Das Bundesamt für Verfassungsschutz kann für die Zusammenarbeit mit ausländischen öffentlichen Stellen, die mit nachrichtendienstlichen Aufgaben betraut sind (ausländische Nachrichtendienste), zur Erforschung von Bestrebungen oder Tätigkeiten, die sich auf bestimmte Ereignisse oder Personenkreise beziehen, gemeinsame Dateien einrichten, wenn
@@ -552,7 +626,13 @@ Eine Übermittlung personenbezogener Daten an nichtöffentliche inländische Ste
 
 3. Prüfung und erforderlichenfalls unverzügliche Änderung, Berichtigung und Löschung von Daten,
 
-4. Zusage, a)die Daten ohne Zustimmung des eingebenden Nachrichtendienstes nicht für einen anderen Zweck als den nach Nummer 1 zu verwenden oder an Dritte zu übermitteln,b)Auskunft über die Verwendung der Daten zu geben, die vom Auskunft erbittenden Nachrichtendienst eingegeben worden sind. die Daten ohne Zustimmung des eingebenden Nachrichtendienstes nicht für einen anderen Zweck als den nach Nummer 1 zu verwenden oder an Dritte zu übermitteln, Auskunft über die Verwendung der Daten zu geben, die vom Auskunft erbittenden Nachrichtendienst eingegeben worden sind.
+4. Zusage,
+
+a) die Daten ohne Zustimmung des eingebenden Nachrichtendienstes nicht für einen anderen Zweck als den nach Nummer 1 zu verwenden oder an Dritte zu übermitteln,
+
+b) Auskunft über die Verwendung der Daten zu geben, die vom Auskunft erbittenden Nachrichtendienst eingegeben worden sind.
+
+§ 14 gilt mit der Maßgabe, dass die Festlegungen auf das Bundesamt für Verfassungsschutz beschränkt sind und der Dateianordnung die Festlegung nach Satz 1 als Anlage beizufügen ist.
 
 (6) Das Bundesamt für Verfassungsschutz darf personenbezogene Daten in der gemeinsamen Datei entsprechend § 10 Absatz 1 und 3, § 11 Absatz 1 eingeben, wenn es die Daten allen teilnehmenden ausländischen Nachrichtendiensten übermitteln darf. Für die vom Bundesamt für Verfassungsschutz eingegebenen Daten gelten für die Veränderung und Nutzung § 10 Absatz 1 und § 11 Absatz 1 und für die Überprüfung, Berichtigung, Löschung und Sperrung § 11 Absatz 2 und § 12 Absatz 1 bis 3 entsprechend. Für die Verantwortung des an der Datei teilnehmenden Nachrichtendienstes gilt § 6 Absatz 2 Satz 5 und 6 entsprechend.
 
@@ -566,17 +646,35 @@ Das Bundesamt für Verfassungsschutz darf an gemeinsamen Dateien, die von auslä
 
 2. das Bundesamt für Verfassungsschutz auf Ersuchen Auskunft über die vorgenommene Verwendung der Daten erhält.
 
+Das Bundesamt für Verfassungsschutz erteilt über die von ihm eingegebenen Daten entsprechend § 15 Auskunft.
+
 ### § 23 — Übermittlungsverbot
 
 (1) Personenbezogene Daten dürfen nicht nach den §§ 19 bis 22a übermittelt werden, wenn
 
 1. besondere gesetzliche Verarbeitungsregelungen entgegenstehen,
 
-2. die schutzwürdigen Interessen der betroffenen Person das Allgemeininteresse an der Übermittlung überwiegen unter Berücksichtigung a)der Art der Information,b)ihrer Wertigkeit, auch unter Berücksichtigung eines vergangenen Zeitraums und des Alters der betroffenen Person, insbesondere bei Minderjährigen,c)der Art der Erhebung, insbesondere im Falle des § 8 Absatz 2,d)drohender, insbesondere verdachtsgegründeter Anschlussmaßnahmen,e)der Verfügbarkeit vorherigen Rechtsschutzes gegen drohende Folgemaßnahmen, der Art der Information, ihrer Wertigkeit, auch unter Berücksichtigung eines vergangenen Zeitraums und des Alters der betroffenen Person, insbesondere bei Minderjährigen, der Art der Erhebung, insbesondere im Falle des § 8 Absatz 2, drohender, insbesondere verdachtsgegründeter Anschlussmaßnahmen, der Verfügbarkeit vorherigen Rechtsschutzes gegen drohende Folgemaßnahmen,
+2. die schutzwürdigen Interessen der betroffenen Person das Allgemeininteresse an der Übermittlung überwiegen unter Berücksichtigung
+
+a) der Art der Information,
+
+b) ihrer Wertigkeit, auch unter Berücksichtigung eines vergangenen Zeitraums und des Alters der betroffenen Person, insbesondere bei Minderjährigen,
+
+c) der Art der Erhebung, insbesondere im Falle des § 8 Absatz 2,
+
+d) drohender, insbesondere verdachtsgegründeter Anschlussmaßnahmen,
+
+e) der Verfügbarkeit vorherigen Rechtsschutzes gegen drohende Folgemaßnahmen,
 
 3. durch die Übermittlung der personenbezogenen Daten eine dringende Gefahr für ein Schutzgut nach § 19 Absatz 3 Nummer 4 zu besorgen ist; dies gilt nicht, wenn die Übermittlung dem Schutz solcher Rechtsgüter dient und dieses Schutzinteresse überwiegt, oder
 
-4. sonstige überwiegende Sicherheitsinteressen der Übermittlung entgegenstehen; dies ist nicht der Fall, wenn die Übermittlung unerlässlich ist zur a)Abwehr einer gegenwärtigen Gefahr für die Schutzgüter nach § 19 Absatz 3,b)Verfolgung einer auch im Einzelfall besonders schwerwiegenden Straftat, die im Höchstmaß mit einer Freiheitsstrafe von mindestens zehn Jahren bedroht ist. Abwehr einer gegenwärtigen Gefahr für die Schutzgüter nach § 19 Absatz 3, Verfolgung einer auch im Einzelfall besonders schwerwiegenden Straftat, die im Höchstmaß mit einer Freiheitsstrafe von mindestens zehn Jahren bedroht ist.
+4. sonstige überwiegende Sicherheitsinteressen der Übermittlung entgegenstehen; dies ist nicht der Fall, wenn die Übermittlung unerlässlich ist zur
+
+a) Abwehr einer gegenwärtigen Gefahr für die Schutzgüter nach § 19 Absatz 3,
+
+b) Verfolgung einer auch im Einzelfall besonders schwerwiegenden Straftat, die im Höchstmaß mit einer Freiheitsstrafe von mindestens zehn Jahren bedroht ist.
+
+Die Verpflichtung zur Wahrung gesetzlicher Geheimhaltungspflichten bleibt unberührt.
 
 (2) Das Bundesministerium des Innern und für Heimat unterrichtet das Parlamentarische Kontrollgremium mindestens einmal im Jahr über die Fälle des Absatzes 1 Satz 1 Nummer 4.
 
@@ -586,9 +684,19 @@ Das Bundesamt für Verfassungsschutz darf an gemeinsamen Dateien, die von auslä
 
 Das Bundesamt für Verfassungsschutz darf personenbezogene Daten, die sich auf das Verhalten Minderjähriger beziehen, vorbehaltlich der Sätze 2 und 3 nicht übermitteln. Es darf die personenbezogenen Daten nur übermitteln, wenn eine Weiterverarbeitung für die Vorbereitung oder Durchführung belastender Maßnahmen mit unmittelbarer Außenwirkung für die betroffene Person ausgeschlossen ist, bei einer Übermittlung nach § 22a Satz 1 Nummer 3 beschränkt auf dessen Buchstaben e bis g. Im Übrigen darf es personenbezogene Daten nur übermitteln in Bezug auf eine minderjährige Person, die
 
-1. mindestens 14 Jahre alt ist, a)zur Abwehr einer Gefahr nach § 19 Absatz 1 Satz 1,b)zum administrativen Rechtsgüterschutz nach § 20 Absatz 1 Nummer 1 und 8 oderc)zur Verfolgung einer besonders schweren Straftat nach § 21, zur Abwehr einer Gefahr nach § 19 Absatz 1 Satz 1, zum administrativen Rechtsgüterschutz nach § 20 Absatz 1 Nummer 1 und 8 oder zur Verfolgung einer besonders schweren Straftat nach § 21,
+1. mindestens 14 Jahre alt ist,
 
-2. noch nicht 14 Jahre alt ist, wenn nach den Umständen des Einzelfalls nicht ausgeschlossen werden kann, dass von der minderjährigen Person eine Gefahr ausgeht für a)Leib oder Leben einer Person oderb)Einrichtungen der Bundesrepublik Deutschland, der Europäischen Union oder des Nordatlantikvertrages. Leib oder Leben einer Person oder Einrichtungen der Bundesrepublik Deutschland, der Europäischen Union oder des Nordatlantikvertrages.
+a) zur Abwehr einer Gefahr nach § 19 Absatz 1 Satz 1,
+
+b) zum administrativen Rechtsgüterschutz nach § 20 Absatz 1 Nummer 1 und 8 oder
+
+c) zur Verfolgung einer besonders schweren Straftat nach § 21,
+
+2. noch nicht 14 Jahre alt ist, wenn nach den Umständen des Einzelfalls nicht ausgeschlossen werden kann, dass von der minderjährigen Person eine Gefahr ausgeht für
+
+a) Leib oder Leben einer Person oder
+
+b) Einrichtungen der Bundesrepublik Deutschland, der Europäischen Union oder des Nordatlantikvertrages.
 
 ### § 25 — Weiterverarbeitung durch den Empfänger
 
@@ -599,6 +707,8 @@ Das Bundesamt für Verfassungsschutz darf personenbezogene Daten, die sich auf d
 1. zu dem Zweck, zu dem sie ihm übermittelt wurden, oder
 
 2. zu einem anderen Zweck, wenn sie ihm auch zu diesem Zweck übermittelt werden dürften unter der Voraussetzung, dass das Bundesamt für Verfassungsschutz der Verarbeitung zu dem abgeänderten Zweck für den Einzelfall oder eine Reihe gleichgelagerter Fälle zustimmt.
+
+Das Bundesamt für den Verfassungsschutz hat den Empfänger auf den Zweck der Übermittlung und die Zweckbindung nach Satz 1 hinzuweisen. Dies gilt nicht für Übermittlungen im Rahmen verdeckter Ermittlungen. Der Empfänger ist verpflichtet, dem Bundesamt für Verfassungsschutz auf dessen Verlangen Auskunft über die weitere Verarbeitung zu geben.
 
 (3) Hat die Übermittlung personenbezogener Daten in einem Verfahren zur vorbeugenden Personenüberprüfung nachteilige Folgen für die betroffene Person, so schließt das Auskunftsrecht der betroffenen Person auch das Recht auf Auskunft ein, dass die Folge durch eine Übermittlung des Bundesamtes für Verfassungsschutz veranlasst ist.
 
@@ -614,11 +724,15 @@ Das Bundesamt für Verfassungsschutz darf personenbezogene Daten, die sich auf d
 
 3. überwiegende schutzwürdige Interessen einer Person.
 
+Überwiegende schutzwürdige Interessen stehen insbesondere entgegen, wenn Leib, Leben oder Freiheit einer Person oder sonstige elementare Menschenrechte gefährdet würden oder Verletzungen von elementaren rechtsstaatlichen Grundsätzen drohen. Bei der Prüfung, ob eine Übermittlung zu unterbleiben hat, berücksichtigt das Bundesamt für Verfassungsschutz insbesondere den bisherigen Umgang des Empfängers mit übermittelten Daten und die Gewährleistung eines zum Schutz der Menschenrechte angemessenen Datenschutzes. Ein die elementaren Menschenrechte wahrender Umgang mit den übermittelten Daten ist insbesondere dann nicht gewährleistet, wenn zu besorgen ist, dass die Daten zu politischer Verfolgung oder zu unmenschlicher oder erniedrigender Bestrafung oder Behandlung verwendet werden. Verbleiben auf Grund der Einschätzung Zweifel an der Vereinbarkeit der Übermittlung mit den Anforderungen nach Nummer 3, so dürfen die Daten nur auf der Grundlage einer belastbaren verbindlichen Zusicherung des Empfängers und nur mit Zustimmung des Bundesministeriums des Innern und für Heimat übermittelt werden.
+
 (3) Die übermittelten personenbezogenen Daten dürfen
 
 1. nur zu dem Zweck, zu dem sie ihm übermittelt wurden, und
 
 2. unbeschadet des Absatzes 4 nicht für Folgemaßnahmen mit unmittelbarer Außenwirkung zu Lasten der betroffenen Person
+
+weiterverarbeitet werden. Das Bundesamt für Verfassungsschutz hat den Empfänger hierauf hinzuweisen. Es hat ihn ferner darauf hinzuweisen, dass es sich vorbehält, um Auskunft über die vorgenommene Verwendung der Daten zu bitten.
 
 (4) Das Bundesamt für Verfassungsschutz darf einer Verwendung der personenbezogenen Daten für Maßnahmen mit unmittelbarer Außenwirkung zu Lasten der betroffenen Person zustimmen
 
@@ -633,6 +747,8 @@ Das Bundesamt für Verfassungsschutz darf personenbezogene Daten, die sich auf d
 1. Leib oder Leben einer Person oder
 
 2. Einrichtungen der Bundesrepublik Deutschland, der Europäischen Union oder des Nordatlantikvertrages.
+
+Bei einer Übermittlung an einen Staat, der unmittelbar an die Bundesrepublik Deutschland angrenzt oder Mitgliedstaat der Europäischen Union oder des Nordatlantikvertrages ist, ist § 24 entsprechend anzuwenden.
 
 (6) Das Bundesamt für Verfassungsschutz darf personenbezogene Daten an eine nichtöffentliche Stelle im Ausland übermitteln, wenn dies auf Grund tatsächlicher Anhaltspunkte im Einzelfall zur Abwehr einer dringenden Gefahr für ein Schutzgut nach § 19 Absatz 3 Nummer 4 unerlässlich ist und überwiegende schutzwürdige Interessen der betroffenen Person nach § 23 Absatz 1 Satz 1 Nummer 2 nicht entgegenstehen.
 
@@ -657,6 +773,8 @@ Das Bundesamt für Verfassungsschutz darf personenbezogene Daten auch übermitte
 1. zur Erfüllung seiner Aufgaben oder
 
 2. der Aufgaben der empfangenden Stelle.
+
+Eine automatisierte Übermittlung ist zulässig.
 
 (2) Absatz 1 gilt nicht für personenbezogene Daten, die aus allgemein zugänglichen Quellen systematisch erhoben oder zusammengeführt wurden. Die Übermittlung richtet sich in diesen Fällen nach den §§ 19 bis 25c.
 
@@ -698,6 +816,8 @@ Erweisen sich personenbezogene Daten nach ihrer Übermittlung nach den Vorschrif
 
 2. diese keiner bestimmten Person zuzuordnen sind und die Sicherstellung und Untersuchung zum Schutz vor einer sicherheitsgefährdenden oder geheimdienstlichen Tätigkeit erforderlich ist.
 
+Bei Geräten der Informations- und Kommunikationstechnik umfasst das Untersuchen auch das Eingreifen mit technischen Mitteln sowie das Verarbeiten der auf dem Gerät gespeicherten Informationen einschließlich personenbezogener Daten.
+
 (5) Personen, die sich im Eigensicherungsbereich aufhalten, sind verpflichtet an Maßnahmen nach den Absätzen 2 und 4 mitzuwirken. Entziehen sich Personen Maßnahmen nach den Absätzen 2 und 4 im Eigensicherungsbereich, darf das Bundesamt für Verfassungsschutz die Maßnahmen auch noch in unmittelbarer Nähe des Eigensicherungsbereichs vornehmen.
 
 (6) Das Bundesamt für Verfassungsschutz darf optisch-elektronische Einrichtungen zur offenen Überwachung des Eigensicherungsbereichs nach Maßgabe einer Dienstvorschrift einsetzen. In der Dienstvorschrift sind die Voraussetzungen, das Verfahren und Grenzen der Maßnahme zu regeln. Eine Überwachung höchstpersönlich genutzter Räume ist unzulässig.
@@ -708,7 +828,11 @@ Erweisen sich personenbezogene Daten nach ihrer Übermittlung nach den Vorschrif
 
 1. seiner Beschäftigten oder
 
-2. von Personen, die vom Bundesamt für Verfassungsschutz beauftragt sind a)im Eigensicherungsbereich tätig zu sein oderb)sonstige sicherheitsempfindliche Tätigkeiten wahrzunehmen. im Eigensicherungsbereich tätig zu sein oder sonstige sicherheitsempfindliche Tätigkeiten wahrzunehmen.
+2. von Personen, die vom Bundesamt für Verfassungsschutz beauftragt sind
+
+a) im Eigensicherungsbereich tätig zu sein oder
+
+b) sonstige sicherheitsempfindliche Tätigkeiten wahrzunehmen.
 
 (9) Bei der Durchführung von Maßnahmen nach den Absätzen 2 sowie 4 bis 8 hat das Bundesamt für Verfassungsschutz unter mehreren möglichen und geeigneten Maßnahmen diejenigen zu treffen, die den Einzelnen am wenigsten beeinträchtigen. Eine Maßnahme darf nicht zu einem Nachteil führen, der zu dem erstrebten Erfolg erkennbar außer Verhältnis steht.
 
@@ -732,6 +856,8 @@ Erweisen sich personenbezogene Daten nach ihrer Übermittlung nach den Vorschrif
 
 2. unmittelbare Einwirkung auf Gegenstände mittels körperlicher Gewalt oder durch Hilfsmittel der körperlichen Gewalt.
 
+Mittel nach Satz 1 dürfen nur durch besonders qualifizierte und geschulte Personen angewandt werden, die durch die Behördenleitung des Bundesamtes für Verfassungsschutz hierzu besonders ermächtigt wurden. Das Grundrecht auf körperliche Unversehrtheit (Artikel 2 Absatz 2 Satz 1 des Grundgesetzes) und Freiheit der Person (Artikel 2 Absatz 2 Satz 2 des Grundgesetzes) wird insoweit eingeschränkt.
+
 (8) Widerspruch und Anfechtungsklage gegen Maßnahmen nach § 26b haben keine aufschiebende Wirkung.
 
 ### § 27 — Anwendung des Bundesdatenschutzgesetzes
@@ -753,6 +879,8 @@ Bei der Erfüllung der Aufgaben nach § 3 durch das Bundesamt für Verfassungssc
 1. Auskunft zu ihren Fragen sowie Einsicht in alle Unterlagen, insbesondere in die gespeicherten Daten und in die Datenverarbeitungsprogramme, zu gewähren, die im Zusammenhang mit der Kontrolle nach Absatz 2 stehen,
 
 2. jederzeit Zutritt in alle Diensträume zu gewähren.
+
+Dies gilt nicht, soweit das Bundesministerium des Innern, für Bau und Heimat im Einzelfall feststellt, dass die Auskunft oder Einsicht die Sicherheit des Bundes oder eines Landes gefährden würde.
 
 (4) Die Absätze 1 bis 3 gelten ohne Beschränkung auf die Erfüllung der Aufgaben nach § 3. Sie gelten entsprechend für die Verarbeitung personenbezogener Daten durch andere Stellen, wenn diese der Erfüllung der Aufgaben von Verfassungsschutzbehörden nach § 3 dient. § 16 Absatz 1 und 4 des Bundesdatenschutzgesetzes findet keine Anwendung.
 

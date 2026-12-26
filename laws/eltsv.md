@@ -14,7 +14,11 @@ Auf Grund des § 1 Abs. 1 und 3, des § 2 Abs. 3, des § 3 Abs. 1 und 3 sowie de
 
 (1) Zur Deckung des lebenswichtigen Bedarfs an Elektrizität können die zuständigen Stellen als Lastverteiler Verfügungen erlassen
 
-1. an Unternehmen und Betriebe, die elektrische Energie erzeugen, weiterleiten oder verteilen, übera)die Erzeugung, den Bezug, die Umwandlung, Umspannung, Weiterleitung, Zuteilung, Abgabe, Verwendung, Einfuhr und Ausfuhr elektrischer Energie,b)die Lagerung, Abgabe und Verwendung von Brennstoffen; die Erzeugung, den Bezug, die Umwandlung, Umspannung, Weiterleitung, Zuteilung, Abgabe, Verwendung, Einfuhr und Ausfuhr elektrischer Energie, die Lagerung, Abgabe und Verwendung von Brennstoffen;
+1. an Unternehmen und Betriebe, die elektrische Energie erzeugen, weiterleiten oder verteilen, über
+
+a) die Erzeugung, den Bezug, die Umwandlung, Umspannung, Weiterleitung, Zuteilung, Abgabe, Verwendung, Einfuhr und Ausfuhr elektrischer Energie,
+
+b) die Lagerung, Abgabe und Verwendung von Brennstoffen;
 
 2. an Verbraucher über die Zuteilung, den Bezug und die Verwendung elektrischer Energie sowie den Ausschluß vom Bezug elektrischer Energie und
 
@@ -61,3 +65,17 @@ Verwaltungsbehörde im Sinne des § 16 Nr. 2 Buchstabe a des Energiesicherungsge
 2. die Anwendbarkeit durch Verordnung bestimmt.
 
 ### Anlage — (zu § 2)
+
+Fundstelle des Originaltextes: BGBl. I 1982, 516
+
+..................................... .................. (Unternehmen) (Datum)
+
+Meldung gemäß § 2 der Elektrizitätssicherungsverordnung vom 26. April 1982 (BGBl. I S. 514) für Monat ......................... 19 ......
+
+1.1 Verfügbare Bruttoleistung ................ MW 1.2 Erwartete Höchstlast der Kraftwerke ................ MW 1.3 Erforderliche Reserve ................ MW 1.4 Freie Leistung (Höhe) ................ MW 1.5 Freie Leistung (Art) ................ MW 1.6 Brennstoffvorrat der freien Leistung für ................ Tage
+
+2.1 Brennstoffbestand 2.1.1 Steinkohle ....... 10(hoch)3t SKE entsprechend ....... Tage 2.1.2 Heizöl, schwer ....... 10(hoch)3t SKE entsprechend ....... Tage 2.1.3 Heizöl, leicht ....... 10(hoch)3t SKE entsprechend ....... Tage 2.1.4 Arbeitsinhalt der Jahresspeicher .................. GWh
+
+2.2 Monatlicher Brennstoffverbrauch 2.2.1 Steinkohle .............. 10 (hoch)3t SKE 2.2.2 Heizöl, schwer .............. 10 (hoch)3t SKE 2.2.3 Heizöl, leicht .............. 10 (hoch)3t SKE 2.3 Angaben über Schwierigkeiten in der Brennstoffversorgung
+
+............................... (Unterschrift)

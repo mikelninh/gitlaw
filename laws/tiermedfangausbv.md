@@ -25,89 +25,89 @@ Die in dieser Verordnung genannten Fertigkeiten, Kenntnisse und Fähigkeiten sol
 
 Gegenstand der Berufsausbildung sind mindestens die folgenden Fertigkeiten, Kenntnisse und Fähigkeiten:
 
-1.
+1. Der Ausbildungsbetrieb:
 
-1.1
+1.1 Stellung der Tierarztpraxis im Veterinär- und im Gesundheitswesen,
 
-1.2
+1.2 Aufbau und Rechtsform,
 
-1.3
+1.3 Gesetzliche und vertragliche Regelungen der tiermedizinischen Versorgung,
 
-1.4
+1.4 Berufsbildung, Arbeits- und Tarifrecht,
 
-1.5
+1.5 Sicherheit und Gesundheitsschutz bei der Arbeit,
 
-1.6
+1.6 Umweltschutz;
 
-2.
+2. Hygiene und Infektionsschutz:
 
-2.1
+2.1 Maßnahmen der Arbeits- und Praxishygiene,
 
-2.2
+2.2 Infektionskrankheiten und Seuchenschutz;
 
-3.
+3. Tierschutz, Patientenbetreuung:
 
-3.1
+3.1 Tierschutz,
 
-3.2
+3.2 Tierartgerechte und verhaltensgemäße Haltung von Tieren; Betreuung von Patienten;
 
-4.
+4. Kommunikation:
 
-4.1
+4.1 Kommunikationsformen und -methoden,
 
-4.2
+4.2 Beratung und Betreuung von Tierhaltern und Tierhalterinnen,
 
-4.3
+4.3 Verhalten in Konfliktsituationen;
 
-5.
+5. Information und Datenschutz:
 
-5.1
+5.1 Informations- und Kommunikationssysteme,
 
-5.2
+5.2 Datenschutz und Datensicherheit;
 
-6.
+6. Betriebsorganisation und Qualitätsmanagement:
 
-6.1
+6.1 Betriebs- und Arbeitsabläufe,
 
-6.2
+6.2 Marketing,
 
-6.3
+6.3 Arbeiten im Team,
 
-6.4
+6.4 Qualitätsmanagement,
 
-6.5
+6.5 Zeitmanagement;
 
-7.
+7. Betriebsverwaltung und Abrechnung:
 
-7.1
+7.1 Verwaltungsarbeiten und Dokumentation,
 
-7.2
+7.2 Abrechnungswesen,
 
-7.3
+7.3 Materialbeschaffung und -verwaltung;
 
-8.
+8. Tierärztliche Hausapotheke:
 
-8.1
+8.1 Eingang und Lagerung von Arzneimitteln und Impfstoffen,
 
-8.2
+8.2 Abgabe von Arzneimitteln;
 
-9.
+9. Maßnahmen bei Diagnostik und Therapie unter Anleitung und Aufsicht des Tierarztes oder der Tierärztin:
 
-9.1
+9.1 Assistenz bei tierärztlicher Diagnostik,
 
-9.2
+9.2 Assistenz bei tierärztlicher Therapie;
 
-10.
+10. Prävention und Rehabilitation;
 
-11.
+11. Laborarbeiten;
 
-12.
+12. Röntgen und Strahlenschutz;
 
-13.
+13. Notfallmanagement:
 
-13.1
+13.1 Erste Hilfe beim Menschen,
 
-13.2
+13.2 Hilfeleistungen bei Notfällen am Tier.
 
 ### § 5 — Ausbildungsrahmenplan
 
@@ -129,117 +129,145 @@ Die Auszubildenden haben einen schriftlichen Ausbildungsnachweis zu führen. Ihn
 
 (3) Die Zwischenprüfung ist schriftlich anhand praxisbezogener Aufgaben in höchstens 120 Minuten in folgenden Prüfungsgebieten durchzuführen:
 
-1.
+1. Durchführen von Hygienemaßnahmen,
 
-2.
+2. Schutzmaßnahmen vor Infektionskrankheiten und Tierseuchen,
 
-3.
+3. Erste Hilfe beim Menschen,
 
-4.
+4. Materialbeschaffung und -verwaltung,
 
-5.
+5. Information und Datenschutz.
 
 ### § 9 — Abschlussprüfung
 
 (1) Die Abschlussprüfung erstreckt sich auf die in der Anlage 1 aufgeführten Fertigkeiten, Kenntnisse und Fähigkeiten sowie auf den im Berufsschulunterricht entsprechend dem Rahmenlehrplan zu vermittelnden Lehrstoff, soweit er für die Berufsausbildung wesentlich ist.
 
-(2) Im praktischen Teil der Prüfung soll der Prüfling in höchstens 75 Minuten eine komplexe Prüfungsaufgabe bearbeiten sowie während dieser Zeit in höchstens 15 Minuten hierüber ein Fachgespräch führen. Dem Prüfling ist eine angemessene Vorbereitungszeit einzuräumen. Bei der Prüfungsaufgabe soll er praxisbezogene Arbeitsabläufe simulieren, demonstrieren, dokumentieren und präsentieren. Für die Prüfungsaufgabe kommen insbesondere in Betracht: Durch die Durchführung der Prüfungsaufgabe und das Fachgespräch soll der Prüfling zeigen, dass er Arbeitsabläufe planen, Betriebsabläufe organisieren, Mittel der technischen Kommunikation nutzen, sachgerecht informieren und adressatengerecht kommunizieren, Sicherheit und Gesundheitsschutz bei der Arbeit und Belange des Umweltschutzes berücksichtigen sowie die für die Prüfungsaufgabe relevanten fachlichen Hintergründe aufzeigen und seine Vorgehensweise begründen kann. Darüber hinaus soll er nachweisen, dass er bei Notfällen am Tier erste Maßnahmen durchführen, Tierhalter und Tierhalterinnen zur Kooperation motivieren sowie tierpsychologische Aspekte berücksichtigen kann.
+(2) Im praktischen Teil der Prüfung soll der Prüfling in höchstens 75 Minuten eine komplexe Prüfungsaufgabe bearbeiten sowie während dieser Zeit in höchstens 15 Minuten hierüber ein Fachgespräch führen. Dem Prüfling ist eine angemessene Vorbereitungszeit einzuräumen. Bei der Prüfungsaufgabe soll er praxisbezogene Arbeitsabläufe simulieren, demonstrieren, dokumentieren und präsentieren. Für die Prüfungsaufgabe kommen insbesondere in Betracht:
 
-1.
+1. Assistieren bei Untersuchungs- und Behandlungsmaßnahmen einschließlich tierartgerechter Betreuung des Patienten vor, während und nach der Behandlung, Pflegen, Warten und Handhaben von Geräten und Instrumenten, Durchführen von Hygienemaßnahmen, Abrechnen und Dokumentieren von Leistungen sowie Aufklären über Möglichkeiten und Ziele der Prävention
 
-2.
+oder
+
+2. Assistieren bei Untersuchungs- und Behandlungsmaßnahmen einschließlich tierartgerechter Betreuung des Patienten vor, während und nach der Behandlung, Pflegen, Warten und Handhaben von Geräten und Instrumenten, Durchführen von Hygienemaßnahmen, Abrechnen und Dokumentieren von Leistungen sowie Durchführen von Laborarbeiten.
+
+Durch die Durchführung der Prüfungsaufgabe und das Fachgespräch soll der Prüfling zeigen, dass er Arbeitsabläufe planen, Betriebsabläufe organisieren, Mittel der technischen Kommunikation nutzen, sachgerecht informieren und adressatengerecht kommunizieren, Sicherheit und Gesundheitsschutz bei der Arbeit und Belange des Umweltschutzes berücksichtigen sowie die für die Prüfungsaufgabe relevanten fachlichen Hintergründe aufzeigen und seine Vorgehensweise begründen kann. Darüber hinaus soll er nachweisen, dass er bei Notfällen am Tier erste Maßnahmen durchführen, Tierhalter und Tierhalterinnen zur Kooperation motivieren sowie tierpsychologische Aspekte berücksichtigen kann.
 
 (3) Der schriftliche Teil der Prüfung besteht aus den Prüfungsbereichen Behandlungsassistenz, Betriebsorganisation und -verwaltung, Infektionskrankheiten und Seuchenschutz, Strahlenschutz in der Tierheilkunde sowie Wirtschafts- und Sozialkunde. Die Anforderungen in den Prüfungsbereichen sind:
 
-1.
+1. Prüfungsbereich Behandlungsassistenz:
 
-a)
+Der Prüfling soll praxisbezogene Aufgaben bearbeiten. Er soll in der Prüfung zeigen, dass er bei der Diagnostik und Therapie Arbeitsabläufe planen und die Durchführung der Behandlungsassistenz beschreiben kann. Dabei soll er gesetzliche und vertragliche Regelungen der tiermedizinischen Versorgung, tierphysiologische und tierpsychologische Aspekte, Sicherheit und Gesundheitsschutz bei der Arbeit, Umweltschutz sowie Maßnahmen der Praxishygiene berücksichtigen. Der Prüfling soll nachweisen, dass er fachliche und wirtschaftliche Zusammenhänge verstehen, Sachverhalte analysieren sowie Lösungsmöglichkeiten entwickeln und darstellen kann. Hierfür kommen insbesondere folgende Gebiete in Betracht:
 
-b)
+a) Betriebsorganisation und Qualitätsmanagement,
 
-c)
+b) Zeitmanagement,
 
-d)
+c) Kommunikation; Beratung und Betreuung von Tierhaltern und Tierhalterinnen,
 
-e)
+d) Prävention und Rehabilitation,
 
-f)
+e) Tierschutz und Patientenbetreuung,
 
-g)
+f) Diagnose- und Therapiegeräte,
 
-h)
+g) Information und Datenschutz,
 
-i)
+h) Notfallmanagement,
 
-2.
+i) Betriebsverwaltung, Abrechnungswesen und Dokumentation;
 
-a)
+2. Prüfungsbereich Betriebsorganisation und -verwaltung:
 
-b)
+Der Prüfling soll praxisbezogene Aufgaben bearbeiten. Er soll in der Prüfung zeigen, dass er Betriebsabläufe beschreiben, Arbeitsabläufe systematisch planen und im Zusammenhang mit anderen Arbeitsbereichen darstellen kann. Dabei soll er Sicherheit und Gesundheitsschutz bei der Arbeit, Umweltschutz, Maßnahmen der Qualitätssicherung sowie Informations- und Kommunikationsmöglichkeiten berücksichtigen. Hierfür kommen insbesondere folgende Gebiete in Betracht:
 
-c)
+a) Gesetzliche und vertragliche Regelungen der tiermedizinischen Versorgung,
 
-d)
+b) Arbeiten im Team,
 
-e)
+c) Verwaltungsarbeiten und Dokumentation,
 
-f)
+d) Marketing,
 
-g)
+e) Zeitmanagement,
 
-h)
+f) Tierärztliche Hausapotheke,
 
-i)
+g) Datenschutz,
 
-3.
+h) Abrechnung,
 
-a)
+i) Materialbeschaffung und -verwaltung;
 
-b)
+3. Prüfungsbereich Infektionskrankheiten und Seuchenschutz:
 
-c)
+Der Prüfling soll praxisbezogene Aufgaben bearbeiten. Dabei soll er zeigen, dass er bei Schutzmaßnahmen und Maßnahmen zur Vermeidung von Infektionskrankheiten, insbesondere von Tierseuchen unter Einhaltung rechtlicher Vorschriften Arbeitsabläufe planen und im Zusammenhang mit anderen Arbeitsbereichen darstellen kann. Hierfür kommen insbesondere folgende Gebiete in Betracht:
 
-d)
+a) Zoonosen und andere Tierseuchen,
 
-e)
+b) Immunisierung,
 
-f)
+c) Schutzmaßnahmen für sich und andere,
 
-g)
+d) Laborarbeiten,
 
-h)
+e) Arbeits- und Praxishygiene,
 
-i)
+f) Assistenz bei Diagnostik und Therapie,
 
-4.
+g) Kommunikation, Beratung und Betreuung von Tierhaltern und Tierhalterinnen,
 
-a)
+h) Prävention und Rehabilitation,
 
-b)
+i) Notfallmanagement;
 
-c)
+4. Prüfungsbereich Strahlenschutz in der Tierheilkunde:
 
-d)
+Der Prüfling soll zeigen, dass er Maßnahmen des Strahlenschutzes in der Tierheilkunde unter Berücksichtigung der rechtlichen Regelungen beschreiben kann. Hierbei sind insbesondere zu berücksichtigen:
 
-e)
+a) Strahlenbiologische Grundlagen,
 
-f)
+b) Physikalische Eigenschaften von ionisierender Strahlung und radioaktiven Stoffen,
 
-g)
+c) Grundlagen des Strahlenschutzes in der Röntgendiagnostik und bei der Anwendung offener radioaktiver Stoffe in der Tierheilkunde,
 
-h)
+d) Biologische Risiken,
 
-i)
+e) Strahlenschutz des Personals, der Tierhalter und Tierhalterinnen sowie der Umgebung,
 
-j)
+f) Strahlenschutz bei den Untersuchungsmethoden in der Tierheilkunde,
 
-k)
+g) Dosisgrößen, Einheiten und Messverfahren,
 
-5.
+h) Methoden der Qualitätssicherung,
+
+i) Verhalten bei Stör- und Unfällen,
+
+j) Dokumentation und Aufzeichnung,
+
+k) Rechtsvorschriften, Richtlinien;
+
+5. Prüfungsbereich Wirtschafts- und Sozialkunde:
+
+Der Prüfling soll praxisbezogene Aufgaben aus der Berufs- und Arbeitswelt bearbeiten und dabei zeigen, dass er allgemeine wirtschaftliche und gesellschaftliche Zusammenhänge darstellen kann.
 
 (4) Für den schriftlichen Teil der Prüfung ist von folgenden zeitlichen Höchstwerten auszugehen:
 
+| 1. | im Prüfungsbereich Behandlungsassistenz | 120 Minuten, |
+| --- | --- | --- |
+| 2. | im Prüfungsbereich Betriebsorganisation und -verwaltung | 90 Minuten, |
+| 3. | im Prüfungsbereich Infektionskrankheiten und Seuchenschutz | 45 Minuten, |
+| 4. | im Prüfungsbereich Strahlenschutz in der Tierheilkunde | 45 Minuten, |
+| 5. | im Prüfungsbereich Wirtschafts- und Sozialkunde | 60 Minuten. |
+
 (5) Innerhalb des schriftlichen Teils der Prüfung sind die Prüfungsbereiche wie folgt zu gewichten:
+
+| 1. | Prüfungsbereich Behandlungsassistenz | 40 Prozent, |
+| --- | --- | --- |
+| 2. | Prüfungsbereich Betriebsorganisation und -verwaltung | 30 Prozent, |
+| 3. | Prüfungsbereich Infektionskrankheiten und Seuchenschutz | 10 Prozent, |
+| 4. | Prüfungsbereich Strahlenschutz in der Tierheilkunde | 10 Prozent, |
+| 5. | Prüfungsbereich Wirtschafts- und Sozialkunde | 10 Prozent. |
 
 (6) Sind im schriftlichen Teil der Prüfung die Prüfungsleistungen in bis zu zwei Prüfungsbereichen mit mangelhaft und in den übrigen Prüfungsbereichen mit mindestens ausreichend bewertet worden, so ist auf Antrag des Prüflings oder nach Ermessen des Prüfungsausschusses in einem der mit mangelhaft bewerteten Prüfungsbereiche die schriftliche Prüfung durch eine mündliche Prüfung von höchstens 15 Minuten zu ergänzen, wenn diese für das Bestehen der Prüfung den Ausschlag geben kann. Der Prüfungsbereich ist vom Prüfling zu bestimmen. Bei der Ermittlung des Ergebnisses für diesen Prüfungsbereich sind das bisherige Ergebnis und das Ergebnis der mündlichen Ergänzungsprüfung im Verhältnis 2:1 zu gewichten.
 
@@ -253,510 +281,318 @@ Berufsausbildungsverhältnisse, die bei Inkrafttreten dieser Verordnung bestehen
 
 Diese Verordnung tritt am 1. August 2006 in Kraft.
 
-### Anlage 1 — (zu § 5)
+### Anlage 1 — (zu § 5) Ausbildungsrahmenplan für die Berufsausbildung zum Tiermedizinischen Fachangestellten/zur Tiermedizinischen Fachangestellten - Sachliche Gliederung -
 
 (Fundstelle: BGBl. I 2005, 2526 - 2532)
 
-a)
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten |
+| --- | --- | --- |
+| 1 | 2 | 3 |
+| 1 | Der Ausbildungsbetrieb (§ 4 Nr. 1) |  |
+| 1.1 | Stellung der Tierarztpraxis im Veterinär- und im Gesundheitswesen (§ 4 Nr. 1.1) | a) Aufgaben und Organisation des Veterinärwesens sowie des Gesundheitswesens in Grundzügen erläutern b) die soziale Aufgabenstellung eines veterinärmedizinischen Dienstleistungsberufes auch unter Berücksichtigung des Tierschutzes aufzeigen c) die Stellung des Ausbildungsbetriebes und seiner Beschäftigten im Gesellschafts- und Wirtschaftsgefüge aufzeigen |
+| 1.2 | Aufbau und Rechtsform (§ 4 Nr. 1.2) | a) Organisation, Aufgaben, Funktionsbereiche und Ausstattung des Ausbildungsbetriebes erläutern b) die Rechtsform des Ausbildungsbetriebes darstellen c) Beziehungen des Ausbildungsbetriebes und seiner Beschäftigten zu Wirtschaftsorganisationen, Berufsvertretungen, Arbeitnehmerorganisationen, Gewerkschaften und Verwaltungen beschreiben d) Kooperationsbeziehungen mit anderen Betrieben erläutern |
+| 1.3 | Gesetzliche und vertragliche Regelungen der tiermedizinischen Versorgung (§ 4 Nr. 1.3) | a) Rechtsvorschriften im Veterinärwesen beachten b) die Schweigepflicht einhalten c) bei der Entstehung und Erfüllung von Behandlungsvereinbarungen mitwirken, Rechtsfolgen beachten d) Möglichkeiten und Grenzen des selbstständigen Handelns im Rahmen rechtlicher und betrieblicher Vorgaben berücksichtigen |
+| 1.4 | Berufsbildung, Arbeits- und Tarifrecht (§ 4 Nr. 1.4) | a) Bedeutung des Ausbildungsvertrages, insbesondere Abschluss, Rechte und Pflichten, Dauer und Beendigung erklären b) Inhalte der Ausbildungsverordnung und den betrieblichen Ausbildungsplan erläutern c) die im Ausbildungsbetrieb geltenden Regelungen über Arbeitszeit, Vollmachten und Weisungsbefugnisse beachten d) wesentliche Bestimmungen der für den Ausbildungsbetrieb geltenden Tarifverträge beschreiben e) wesentliche Inhalte des Arbeitsvertrages nennen f) lebensbegleitendes Lernen als Voraussetzung für berufliche und persönliche Entwicklung nutzen, berufsbezogene Fortbildungsmöglichkeiten erläutern |
+| 1.5 | Sicherheit und Gesundheitsschutz bei der Arbeit (§ 4 Nr. 1.5) | a) Gefahren für Sicherheit und Gesundheit am Arbeitsplatz feststellen sowie Maßnahmen zu deren Vermeidung ergreifen b) berufsbezogene Arbeitsschutz- und Unfallverhütungsvorschriften anwenden c) Verhaltensweisen bei Unfällen beschreiben sowie erste Maßnahmen einleiten d) Vorschriften des vorbeugenden Brandschutzes anwenden; Verhaltensweisen bei Bränden beschreiben und Maßnahmen zur Brandbekämpfung ergreifen |
+| 1.6 | Umweltschutz (§ 4 Nr. 1.6) | Zur Vermeidung betriebsbedingter Umweltbelastungen im beruflichen Einwirkungsbereich beitragen, insbesondere a) mögliche Umweltbelastungen durch den Ausbildungsbetrieb und seinen Beitrag zum Umweltschutz an Beispielen erklären b) für den Ausbildungsbetrieb geltende Regelungen des Umweltschutzes anwenden c) Möglichkeiten der wirtschaftlichen und umweltschonenden Energie- und Materialverwendung nutzen d) Abfälle vermeiden; Stoffe und Materialien einer umweltschonenden Entsorgung zuführen |
+| 2 | Hygiene und Infektionsschutz (§ 4 Nr. 2) |  |
+| 2.1 | Maßnahmen der Arbeits- und Praxishygiene (§ 4 Nr. 2.1) | a) Bedeutung der Hygiene für Betrieb, Arbeitsplatz und eigene Person erklären b) Arbeitsmittel für Hygienemaßnahmen handhaben c) Instrumente und Geräte hygienisch vorbereiten und aufarbeiten d) Hygienemaßnahmen auf Grundlage des betrieblichen Hygieneplans, auch unter Beachtung der Hygienekette durchführen e) Abfälle und kontaminierte Materialien erfassen, sammeln, aufbereiten und entsorgen f) Tierkörper unter Berücksichtigung rechtlicher Vorschriften und Beachtung der Wünsche von Tierhaltern und Tierhalterinnen entsorgen |
+| 2.2 | Infektionskrankheiten und Seuchenschutz (§ 4 Nr. 2.2) | a) über Infektionskrankheiten und deren Krankheitsbilder, insbesondere Zoonosen, Auskunft geben, Anzeige- und Meldepflichten beachten b) Infektionsquellen, Infektionswege und Infektionsgefahren erkennen und über Schutzmaßnahmen, insbesondere zur Vermeidung von Seuchen informieren c) Hygienemaßnahmen vor, während und nach Behandlungen und bei Operationen durchführen d) Schutzmaßnahmen bei Infektionskrankheiten, insbesondere bei Tierseuchen, für sich und andere ergreifen e) Immunisierungen vor- und nachbereiten |
+| 3 | Tierschutz, Patientenbetreuung (§ 4 Nr. 3) |  |
+| 3.1 | Tierschutz (§ 4 Nr. 3.1) | a) Wesen und Aufgaben des Tierschutzgesetzes beschreiben und beim beruflichen Handeln beachten b) Tierhalter und Tierhalterinnen über tierartgerechte und verhaltensgemäße Haltung aufklären, insbesondere auf tierschutzwidrige Zustände hinweisen |
+| 3.2 | Tierartgerechte und verhaltensgemäße Haltung von Tieren; Betreuung von Patienten (§ 4 Nr. 3.2) | a) zwischen normalem und krankhaftem Tierverhalten unterscheiden; bei krankhaftem Tierverhalten Maßnahmen einleiten b) auf die Situation der Tiere und ihre Verhaltensweisen eingehen, Belastungen vermeiden c) Tiere unter Berücksichtigung ihres Verhaltens unter tierpsychologischen Aspekten vor, während und nach der Behandlung betreuen d) Tiere bei stationärer Behandlung tierartgerecht und verhaltensgemäß halten, versorgen und pflegen |
+| 4 | Kommunikation (§ 4 Nr. 4) |  |
+| 4.1 | Kommunikationsformen und -methoden (§ 4 Nr. 4.1) | a) verbale und nonverbale Kommunikationsformen anwenden b) Gespräche personenorientiert und situationsgerecht führen c) zur Vermeidung von Kommunikationsstörungen beitragen d) fremdsprachige Fachbegriffe anwenden |
+| 4.2 | Beratung und Betreuung von Tierhaltern und Tierhalterinnen (§ 4 Nr. 4.2) | a) über das Leistungsspektrum des Betriebes adressatengerecht informieren, Tierhalter und Tierhalterinnen über Einzelleistungen beraten b) Tierhalter und Tierhalterinnen unter Berücksichtigung ihrer Situation, Erwartungen und Wünsche vor, während und nach der Behandlung des Tieres betreuen c) Tierhalter und Tierhalterinnen über Möglichkeiten der Diagnostik und Behandlung, die Wiederbestellung, die Behandlungsabläufe sowie die Kosten unter Beachtung der Gebührenordnung informieren; Tierhalter und Tierhalterinnen zur Kooperation motivieren d) tierärztliche Beratungen und Anweisungen unterstützen e) Bestellung von Tierhaltern und Tierhalterinnen entgegennehmen und unter Berücksichtigung des rechtlichen Rahmens bearbeiten f) Tierhalter und Tierhalterinnen über Behandlungsmaßnahmen am Patienten, insbesondere bei häuslicher Pflege, Arzneimittelversorgung und Heilmitteleinsatz informieren g) Kennzeichnungsmöglichkeiten und Kennzeichnungspflichten bei Tieren erläutern |
+| 4.3 | Verhalten in Konfliktsituationen (§ 4 Nr. 4.3) | a) Konfliktsituationen erkennen und einordnen b) durch situationsgerechtes Verhalten zur Lösung von Konflikten beitragen c) Beschwerden entgegennehmen und Lösungsmöglichkeiten anbieten |
+| 5 | Information und Datenschutz (§ 4 Nr. 5) |  |
+| 5.1 | Informations- und Kommunikationssysteme (§ 4 Nr. 5.1) | a) Informations- und Kommunikationssysteme zur Bearbeitung von Betriebsvorgängen nutzen b) Daten mit verschiedenen Medien erfassen, pflegen und austauschen c) Informationen beschaffen und nutzen |
+| 5.2 | Datenschutz und Datensicherheit (§ 4 Nr. 5.2) | a) Vorschriften zum Datenschutz anwenden b) elektronische Daten sichern c) Dokumente und Behandlungsunterlagen vor unberechtigtem Zugriff und Zerstörung schützen |
+| 6 | Betriebsorganisation und Qualitätsmanagement (§ 4 Nr. 6) |  |
+| 6.1 | Betriebs- und Arbeitsabläufe (§ 4 Nr. 6.1) | a) bei der Planung, Organisation und Gestaltung von Betriebsabläufen mitwirken und zur Optimierung beitragen b) Arbeitsschritte kostenbewusst und zielorientiert planen, organisieren und gestalten; Ergebnisse kontrollieren c) betriebliche Arbeits- und Organisationsmittel auswählen und einsetzen |
+| 6.2 | Marketing (§ 4 Nr. 6.2) | a) an der Entwicklung und Umsetzung von Marketingkonzepten unter Beachtung wettbewerbsrechtlicher Vorschriften mitwirken; eigene Vorschläge einbringen b) durch Erscheinungsbild und Serviceangebot des Betriebes die Kundenzufriedenheit fördern c) Mittel zur Kundenbindung, insbesondere vorbeugende Maßnahmen und Pflegeangebote einsetzen |
+| 6.3 | Arbeiten im Team (§ 4 Nr. 6.3) | a) Information, Kommunikation und Kooperation für die Verbesserung von Betriebsklima, Betriebsabläufen und Arbeitsleistung nutzen b) Aufgaben im Team planen und bearbeiten; bei der Tagesplanung mitwirken c) interne Kooperation mitgestalten d) an der Teamentwicklung mitwirken e) Teambesprechungen organisieren und mitgestalten |
+| 6.4 | Qualitätsmanagement (§ 4 Nr. 6.4) | a) Bedeutung des Qualitätsmanagements für den Ausbildungsbetrieb an Beispielen erläutern b) zur Sicherung des betriebsinternen Informationsflusses beitragen c) Maßnahmen zur Qualitätssicherung im eigenen Arbeitsbereich planen, durchführen, kontrollieren, dokumentieren und bewerten d) bei der Umsetzung von Maßnahmen zur Verbesserung der Betriebs- und Behandlungsorganisation mitwirken und hierfür Vorschläge entwickeln e) Kundenzufriedenheit ermitteln und fördern |
+| 6.5 | Zeitmanagement (§ 4 Nr. 6.5) | a) Bedeutung des Zeitmanagements für den Ausbildungsbetrieb an Beispielen erklären; eigene Vorschläge zur Verbesserung einbringen b) patientenspezifische Terminplanung durchführen c) Termine zur Praxisorganisation mit Beteiligten koordinieren und Terminplanungen unter Berücksichtigung vorgeschriebener Prüf- und Überwachungstermine sowie von Informationsterminen erstellen d) notfallbedingte Terminabweichungen koordinieren e) Methoden des Selbst- und Zeitmanagements nutzen, insbesondere bei der zeitlichen Planung und Durchführung von Arbeitsabläufen Prioritäten beachten f) Zusammenhänge von Selbst- und Zeitmanagement, Leistungssteigerung und Stress beachten |
+| 7 | Betriebsverwaltung und Abrechnung (§ 4 Nr. 7) |  |
+| 7.1 | Verwaltungsarbeiten und Dokumentation (§ 4 Nr. 7.1) | a) Tierhalter- und Patientendaten aufnehmen und verarbeiten b) Posteingang und Postausgang bearbeiten c) Schriftverkehr durchführen; Vordrucke und Formulare auswählen und bearbeiten d) Ablagesysteme einrichten und Archivierungsarbeiten durchführen, Aufbewahrungsfristen beachten e) Rechtsvorschriften zur Dokumentation einhalten |
+| 7.2 | Abrechnungswesen (§ 4 Nr. 7.2) | a) Zahlungsvorgänge abwickeln b) Zahlungseingänge und -ausgänge erfassen, überprüfen und dokumentieren c) kaufmännische Mahnverfahren durchführen und gerichtliche Mahnverfahren einleiten d) Rechnungen für dokumentierte Leistungen, Verbrauchsmaterialien und sonstiger Güter nach Rechtsvorschriften erstellen; Fremdleistungen berücksichtigen e) Rechnungen für Fremdleistungen prüfen und bearbeiten |
+| 7.3 | Materialbeschaffung und-verwaltung (§ 4 Nr. 7.3) | a) Bedarf für den Einkauf von Waren und Materialien unter Berücksichtigung des betrieblichen Bestellsystems ermitteln b) Waren und Materialien unter Berücksichtigung des Kaufvertragsrechts beschaffen c) bei der Beschaffung von Waren und Materialien Bestellmengen, Lagerungszeiten und Angebote berücksichtigen; Preise und Kosten vergleichen d) Waren und Materialien annehmen, kontrollieren und lagern; Bestände überwachen |
+| 8 | Tierärztliche Hausapotheke (§ 4 Nr. 8) |  |
+| 8.1 | Eingang und Lagerung von Arzneimitteln und Impfstoffen (§ 4 Nr. 8.1) | a) Hauptindikationen von Medikamenten, insbesondere von Antibiotika, Analgetika und Antiparasitika, unterscheiden b) Betäubungsmittel, verschreibungs- und apothekenpflichtige sowie freiverkäufliche Arzneimittel unterscheiden c) Arzneimittel nach Anweisung des Tierarztes oder der Tierärztin bestellen d) Lieferungen annehmen, kontrollieren und dokumentieren e) Kennzeichnungs- und Lagerungsvorschriften sowie Verfallsdaten von Arzneimitteln berücksichtigen f) Bestände überwachen |
+| 8.2 | Abgabe von Arzneimitteln (§ 4 Nr. 8.2) | a) Arzneimittel unter Berücksichtigung der arzneimittelrechtlichen Vorschriften abgeben b) über Applikationsformen informieren c) über die Art und Anwendung von Mitteln zur Fell- und Hautpflege sowie über die Verwendung von Diätetika und Zusatzfuttermitteln informieren; Injektionstechniken demonstrieren |
+| 9 | Maßnahmen bei Diagnostik und Therapie unter Anleitung und Aufsicht des Tierarztes oder der Tierärztin (§ 4 Nr. 9) |  |
+| 9.1 | Assistenz bei tierärztlicher Diagnostik (§ 4 Nr. 9.1) | a) gebräuchliche tiermedizinische Fachbezeichnungen und Abkürzungen anwenden und erklären b) Tiere beobachten, Verhaltensveränderungen feststellen, Krankheitssymptome erkennen und Maßnahmen einleiten c) Proben für Untersuchungszwecke und Laborauswertungen gewinnen d) Untersuchungen vorbereiten; bei Diagnostik assistieren und bei diagnostischen Maßnahmen unter Berücksichtigung tierpsychologischer Aspekte mitwirken e) für die Diagnostik erforderliche Angaben, insbesondere Körpermasse und Alter sowie physiologische Daten ermitteln; Befunde dokumentieren |
+| 9.2 | Assistenz bei tierärztlicher Therapie (§ 4 Nr. 9.2) | a) Patienten für die Behandlung vorbereiten b) Narkosen vorbereiten, Narkosen und Aufwachphasen überwachen c) bei Behandlungs- und Operationsmaßnahmen assistieren, insbesondere Arzneimittel, Werkstoffe und Materialien vorbereiten und verarbeiten, Instrumente handhaben, instrumentieren, Behandlungsabläufe dokumentieren d) subkutane Injektionen durchführen e) bei anderen Injektionen assistieren und bei der Durchführung von Infusionen mitwirken f) Verbände unter Anwendung verschiedener Verbandtechniken anlegen g) Hausbesuchsausrüstung kontrollieren, fallspezifische Instrumente, Materialien und Arzneimittel ergänzen h) Diagnose- und Therapiegeräte handhaben, warten und pflegen |
+| 10 | Prävention und Rehabilitation (§ 4 Nr. 10) | a) Ziele der Prävention erklären b) über vorbeugende Maßnahmen zur Vermeidung von Infektionskrankheiten informieren c) Tierhaltern und Tierhalterinnen die Möglichkeiten der Prävention, insbesondere durch Tierernährung, Bewegung sowie Gesunderhaltung der Zähne erklären, zur tierartengerechten Haltung der Tiere motivieren d) Tierhalter und Tierhalterinnen zur Inanspruchnahme von Früherkennungsmaßnahmen motivieren e) über Möglichkeiten der aktiven und passiven Immunisierung informieren f) Ziele und Möglichkeiten der Rehabilitation erklären g) Tierhalter und Tierhalterinnen über tierartgerechte Pflegemaßnahmen zur Gesunderhaltung informieren |
+| 11 | Laborarbeiten (§ 4 Nr. 11) | a) Haut-, Blut-, Kot- und Urinproben für den Versand und zur Weiterbearbeitung aufbereiten b) hämatologische Untersuchungen durchführen und dokumentieren c) mikroskopische Untersuchungen, insbesondere des Harnsediments, durchführen und die Ergebnisse dokumentieren d) Kotproben auf Parasiten untersuchen; Ergebnisse dokumentieren e) Schnelltests durchführen und dokumentieren |
+| 12 | Röntgen und Strahlenschutz (§ 4 Nr. 12) | a) strahlenbiologische Grundlagen sowie Grundlagen des Strahlenschutzes in der Röntgendiagnostik und bei der Anwendung offener radioaktiver Stoffe in der Tierheilkunde erläutern b) physikalisch-technische Grundlagen der Erzeugung von Röntgenstrahlen und die biologischen Wirkungen und Risiken von ionisierender Strahlung und radioaktiven Stoffen erklären c) Maßnahmen des Strahlenschutzes für Personal, Tierhalter, Patienten und Umgebung unter Berücksichtigung von Rechtsvorschriften durchführen d) Maßnahmen des Strahlenschutzes bei den Untersuchungsmethoden in der Tierheilkunde durchführen e) Befragungs-, Aufzeichnungs-, Kontroll- und Dokumentationspflichten beachten; Maßnahmen durchführen f) bei Aufnahmetechniken nach Anweisung und unter Aufsicht des Tierarztes oder der Tierärztin mitwirken; Dosisgrößen und Einheiten beachten; Messverfahren einhalten g) Film- und Bildbearbeitung durchführen h) bei Maßnahmen zur Fehleranalyse mitwirken i) Methoden der Qualitätssicherung anwenden j) Maßnahmen bei Störfällen und Unfällen einleiten |
+| 13 | Notfallmanagement (§ 4 Nr. 13) |  |
+| 13.1 | Erste Hilfe beim Menschen (§ 4 Nr. 13.1) | a) bedrohliche Zustände anhand von Symptomen erkennen und Sofortmaßnahmen einleiten sowie erste Hilfe leisten b) Erste-Hilfe-Ausrüstung prüfen, ergänzen und handhaben |
+| 13.2 | Hilfeleistungen bei Notfällen am Tier (§ 4 Nr. 13.2) | a) Notfallausrüstung warten b) Notfälle erkennen und erste Maßnahmen einleiten c) bei Maßnahmen des Tierarztes oder der Tierärztin in Notfällen mitwirken d) Komplikationen, insbesondere bei operativen Eingriffen erkennen und erste Maßnahmen ergreifen sowie weitere einleiten |
 
-b)
+### Anlage 2 — (zu § 5) Ausbildungsrahmenplan für die Berufsausbildung zum Tiermedizinischen Fachangestellten/zur Tiermedizinischen Fachangestellten - Zeitliche Gliederung -
 
-c)
+(Fundstelle: BGBl. I 2005, 2533 - 2536)
 
-a)
+A.
 
-b)
+Die Fertigkeiten, Kenntnisse und Fähigkeiten zu den Berufsbildpositionen
 
-c)
+1.5 Sicherheit und Gesundheitsschutz bei der Arbeit,
 
-d)
+1.6 Umweltschutz,
 
-a)
+9.1 Assistenz bei tierärztlicher Diagnostik, Lernziel a,
 
-b)
+sind während der gesamten Ausbildungszeit zu vermitteln. Ihre Vermittlung soll insbesondere im Zusammenhang mit den Berufsbildpositionen
 
-c)
+2. Hygiene und Infektionsschutz,
 
-d)
+3.2 Tierartgerechte und verhaltensgemäße Haltung von Tieren; Betreuung von Patienten,
 
-a)
+6. Betriebsorganisation und Qualitätsmanagement,
 
-b)
+8. Tierärztliche Hausapotheke,
 
-c)
+9. Maßnahmen der Diagnostik und Therapie unter Anleitung und Aufsicht des Tierarztes oder der Tierärztin,
 
-d)
+11. Laborarbeiten,
 
-e)
+12. Röntgen und Strahlenschutz
 
-f)
+und
 
-a)
+13. Notfallmanagement
 
-b)
+erfolgen.
 
-c)
+B.
 
-d)
+Vor der Zwischenprüfung
 
-a)
+- 1. bis 18. Ausbildungsmonat -
 
-b)
+(1) In einem Zeitraum von zwei bis vier Monaten sind schwerpunktmäßig die Fertigkeiten, Kenntnisse und Fähigkeiten der Berufsbildpositionen
 
-c)
+1.1 Stellung der Tierarztpraxis im Veterinär- und im Gesundheitswesen, Lernziele a und b,
 
-d)
+1.2 Aufbau und Rechtsform, Lernziele a bis c,
 
-a)
+1.3 Gesetzliche und vertragliche Regelungen der tiermedizinischen Versorgung, Lernziele a, b und d,
 
-b)
+1.4 Berufsbildung, Arbeits- und Tarifrecht, Lernziele a bis d,
 
-c)
+zu vermitteln.
 
-d)
+(2) In einem Zeitraum von vier bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten, Kenntnisse und Fähigkeiten der Berufsbildpositionen
 
-e)
+2.1 Maßnahmen der Arbeits- und Praxishygiene,
 
-f)
+2.2 Infektionskrankheiten und Seuchenschutz,
 
-a)
+3.2 Tierartgerechte und verhaltensgemäße Haltung von Tieren; Betreuung von Patienten, Lernziele b und d,
 
-b)
+8.1 Eingang und Lagerung von Arzneimitteln und Impfstoffen, Lernziele b bis f,
 
-c)
+13.1 Erste Hilfe beim Menschen
 
-d)
+insbesondere in Verbindung mit den Fertigkeiten, Kenntnissen und Fähigkeiten der Berufsbildpositionen
 
-e)
+3.1 Tierschutz, Lernziel a,
 
-a)
+6.3 Arbeiten im Team, Lernziele c und d,
 
-b)
+zu vermitteln.
 
-a)
+(3) In einem Zeitraum von vier bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten, Kenntnisse und Fähigkeiten der Berufsbildpositionen
 
-b)
+6.1 Betriebs- und Arbeitsabläufe, Lernziel c,
 
-c)
+6.2 Marketing, Lernziel b,
 
-d)
+7.2 Abrechnungswesen, Lernziel a,
 
-a)
+7.3 Materialbeschaffung und -verwaltung,
 
-b)
+9.1 Assistenz bei tierärztlicher Diagnostik, Lernziel e,
 
-c)
+9.2 Assistenz bei tierärztlicher Therapie, Lernziele f und h,
 
-d)
+10. Prävention und Rehabilitation, Lernziel e,
 
-a)
+11. Laborarbeiten, Lernziel a,
 
-b)
+12. Röntgen und Strahlenschutz, Lernziel g,
 
-c)
+und im Zusammenhang damit insbesondere die Fertigkeiten, Kenntnisse und Fähigkeiten der Berufsbildpositionen
 
-d)
+6.3 Arbeiten im Team, Lernziel b,
 
-e)
+6.4 Qualitätsmanagement, Lernziele a und b,
 
-f)
+6.5 Zeitmanagement, Lernziel b,
 
-g)
+zu vermitteln.
 
-a)
+(4) In einem Zeitraum von fünf bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten, Kenntnisse und Fähigkeiten der Berufsbildpositionen
 
-b)
+4.1 Kommunikationsformen und -methoden, Lernziele a und b,
 
-c)
+4.3 Verhalten in Konfliktsituationen, Lernziel a,
 
-a)
+5.1 Informations- und Kommunikationssysteme,
 
-b)
+5.2 Datenschutz und Datensicherheit,
 
-c)
+6.1 Betriebs- und Arbeitsabläufe, Lernziel a,
 
-a)
+7.1 Verwaltungsarbeiten und Dokumentation, Lernziele a und b,
 
-b)
+7.2 Abrechnungswesen, Lernziel b,
 
-c)
+und im Zusammenhang damit insbesondere die Fertigkeiten, Kenntnisse und Fähigkeiten der Berufsbildposition
 
-a)
+6.3 Arbeiten im Team, Lernziel a,
 
-b)
+zu vermitteln.
 
-c)
+C.
 
-a)
+Nach der Zwischenprüfung
 
-b)
+- 19. bis 36. Ausbildungsmonat -
 
-c)
+(1) In einem Zeitraum von fünf bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten, Kenntnisse und Fähigkeiten der Berufsbildpositionen
 
-a)
+3.1 Tierschutz, Lernziel b,
 
-b)
+3.2 Tierartgerechte und verhaltensgemäße Haltung von Tieren; Betreuung von Patienten, Lernziele a und c,
 
-c)
+4.1 Kommunikationsformen und -methoden, Lernziel d,
 
-d)
+4.2 Beratung und Betreuung von Tierhaltern und Tierhalterinnen,
 
-e)
+4.3 Verhalten in Konfliktsituationen, Lernziele b und c,
 
-a)
+8.2 Abgabe von Arzneimitteln,
 
-b)
+9.1 Assistenz bei tierärztlicher Diagnostik, Lernziel d,
 
-c)
+9.2 Assistenz bei tierärztlicher Therapie, Lernziel c,
 
-d)
+insbesondere in Verbindung mit den Fertigkeiten, Kenntnissen und Fähigkeiten der Berufsbildpositionen
 
-e)
+6.1 Betriebs- und Arbeitsabläufe, Lernziel b,
 
-a)
+6.4 Qualitätsmanagement, Lernziele c und d,
 
-b)
+6.5 Zeitmanagement, Lernziele a und c bis f,
 
-c)
+7.2 Abrechnungswesen, Lernziele c bis e,
 
-d)
+zu vermitteln und im Zusammenhang damit insbesondere die Fertigkeiten, Kenntnisse und Fähigkeiten der Berufsbildpositionen
 
-e)
+1.3 Gesetzliche und vertragliche Regelungen der tiermedizinischen Versorgung, Lernziel a, b und d,
 
-f)
+2.1 Maßnahmen der Arbeits- und Praxishygiene, Lernziel d,
 
-a)
+2.2 Infektionskrankheiten und Seuchenschutz, Lernziele a bis c,
 
-b)
+3.1 Tierschutz, Lernziel a,
 
-c)
+4.1 Kommunikationsformen und -methoden, Lernziele a und b,
 
-d)
+6.1 Betriebs- und Arbeitsabläufe, Lernziel a,
 
-e)
+6.3 Arbeiten im Team, Lernziel b,
 
-a)
+7.2 Abrechnungswesen, Lernziel b,
 
-b)
+7.3 Materialbeschaffung und -verwaltung, Lernziel c,
 
-c)
+8.1 Eingang und Lagerung von Arzneimitteln und Impfstoffen, Lernziel c,
 
-d)
+9.2 Assistenz bei tierärztlicher Therapie, Lernziele f und h,
 
-e)
+zu vertiefen.
 
-a)
+(2) In einem Zeitraum von vier bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten, Kenntnisse und Fähigkeiten der Berufsbildpositionen
 
-b)
+4.1 Kommunikationsformen und -methoden, Lernziel c,
 
-c)
+9.1 Assistenz bei tierärztlicher Diagnostik, Lernziel c,
 
-d)
+9.2 Assistenz bei tierärztlicher Therapie, Lernziele d, e und g,
 
-a)
+6.2 Marketing, Lernziele a und c,
 
-b)
+6.4 Qualitätsmanagement, Lernziel e,
 
-c)
+7.1 Verwaltungsarbeiten und Dokumentation, Lernziele c bis e,
 
-d)
+12. Röntgen und Strahlenschutz, Lernziele a bis f und h bis j,
 
-e)
+insbesondere in Verbindung mit den Fertigkeiten, Kenntnissen und Fähigkeiten der Berufsbildpositionen
 
-f)
+6.3 Arbeiten im Team, Lernziel e,
 
-a)
+10. Prävention und Rehabilitation, Lernziel d,
 
-b)
+zu vermitteln und im Zusammenhang damit insbesondere die Fertigkeiten, Kenntnisse und Fähigkeiten der Berufsbildpositionen
 
-c)
+5.1 Informations- und Kommunikationssysteme,
 
-a)
+5.2 Datenschutz und Datensicherheit, Lernziele a und c,
 
-b)
+6.3 Arbeiten im Team, Lernziele c und d,
 
-c)
+10. Prävention und Rehabilitation, Lernziel e,
 
-d)
+zu vertiefen.
 
-e)
+(3) In einem Zeitraum von vier bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten, Kenntnisse und Fähigkeiten der Berufsbildpositionen
 
-a)
+8.1 Eingang und Lagerung von Arzneimitteln und Impfstoffen, Lernziel a,
 
-b)
+9.1 Assistenz bei tierärztlicher Diagnostik, Lernziel b,
 
-c)
+9.2 Assistenz bei tierärztlicher Therapie, Lernziele a und b,
 
-d)
+10. Prävention und Rehabilitation, Lernziele a bis c, f und g,
 
-e)
+13.2 Hilfestellung bei Notfällen am Tier
 
-f)
+insbesondere in Verbindung mit den Fertigkeiten, Kenntnissen und Fähigkeiten der Berufsbildposition
 
-g)
+11. Laborarbeiten, Lernziele b bis e,
 
-h)
+zu vermitteln und im Zusammenhang damit insbesondere die Fertigkeiten, Kenntnisse und Fähigkeiten der Berufsbildpositionen
 
-a)
+2.1 Maßnahmen der Arbeits- und Praxishygiene, Lernziel e,
 
-b)
+2.2 Infektionskrankheiten und Seuchenschutz, Lernziel d,
 
-c)
+3.2 Tierartgerechte und verhaltensgemäße Haltung von Tieren; Betreuung von Patienten, Lernziele b und d,
 
-d)
+5.2 Datenschutz und Datensicherheit, Lernziel b,
 
-e)
+zu vertiefen.
 
-f)
+(4) In einem Zeitraum von zwei bis vier Monaten sind schwerpunktmäßig die Fertigkeiten, Kenntnisse und Fähigkeiten der Berufsbildpositionen
 
-g)
+1.1 Stellung der Tierarztpraxis im Veterinär- und im Gesundheitswesen, Lernziel c,
 
-a)
+1.2 Aufbau und Rechtsform, Lernziel d,
 
-b)
+1.3 Gesetzliche und vertragliche Regelungen der tiermedizinischen Versorgung, Lernziel c,
 
-c)
+1.4 Berufsbildung, Arbeits- und Tarifrecht, Lernziele e und f,
 
-d)
+zu vermitteln und im Zusammenhang damit insbesondere die Fertigkeiten, Kenntnisse und Fähigkeiten der Berufsbildpositionen
 
-e)
+1.2 Aufbau und Rechtsform, Lernziel c,
 
-a)
+6.3 Arbeiten im Team, Lernziel a,
 
-b)
-
-c)
-
-d)
-
-e)
-
-f)
-
-g)
-
-h)
-
-i)
-
-j)
-
-a)
-
-b)
-
-a)
-
-b)
-
-c)
-
-d)
-
-### Anlage 2 — (zu § 5)
-
-(Fundstelle: BGBl. I 2005, 2533 - 2536)Die Fertigkeiten, Kenntnisse und Fähigkeiten zu den Berufsbildpositionen sind während der gesamten Ausbildungszeit zu vermitteln. Ihre Vermittlung soll insbesondere im Zusammenhang mit den Berufsbildpositionen und erfolgen.
-
-1.5
-
-1.6
-
-9.1
-
-2.
-
-3.2
-
-6.
-
-8.
-
-9.
-
-11.
-
-12.
-
-13.
-
-(1) In einem Zeitraum von zwei bis vier Monaten sind schwerpunktmäßig die Fertigkeiten, Kenntnisse und Fähigkeiten der Berufsbildpositionen zu vermitteln.
-
-1.1
-
-1.2
-
-1.3
-
-1.4
-
-(2) In einem Zeitraum von vier bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten, Kenntnisse und Fähigkeiten der Berufsbildpositionen insbesondere in Verbindung mit den Fertigkeiten, Kenntnissen und Fähigkeiten der Berufsbildpositionen zu vermitteln.
-
-2.1
-
-2.2
-
-3.2
-
-8.1
-
-13.1
-
-3.1
-
-6.3
-
-(3) In einem Zeitraum von vier bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten, Kenntnisse und Fähigkeiten der Berufsbildpositionen und im Zusammenhang damit insbesondere die Fertigkeiten, Kenntnisse und Fähigkeiten der Berufsbildpositionen zu vermitteln.
-
-6.1
-
-6.2
-
-7.2
-
-7.3
-
-9.1
-
-9.2
-
-10.
-
-11.
-
-12.
-
-6.3
-
-6.4
-
-6.5
-
-(4) In einem Zeitraum von fünf bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten, Kenntnisse und Fähigkeiten der Berufsbildpositionen und im Zusammenhang damit insbesondere die Fertigkeiten, Kenntnisse und Fähigkeiten der Berufsbildposition zu vermitteln.
-
-4.1
-
-4.3
-
-5.1
-
-5.2
-
-6.1
-
-7.1
-
-7.2
-
-6.3
-
-(1) In einem Zeitraum von fünf bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten, Kenntnisse und Fähigkeiten der Berufsbildpositionen insbesondere in Verbindung mit den Fertigkeiten, Kenntnissen und Fähigkeiten der Berufsbildpositionen zu vermitteln und im Zusammenhang damit insbesondere die Fertigkeiten, Kenntnisse und Fähigkeiten der Berufsbildpositionen zu vertiefen.
-
-3.1
-
-3.2
-
-4.1
-
-4.2
-
-4.3
-
-8.2
-
-9.1
-
-9.2
-
-6.1
-
-6.4
-
-6.5
-
-7.2
-
-1.3
-
-2.1
-
-2.2
-
-3.1
-
-4.1
-
-6.1
-
-6.3
-
-7.2
-
-7.3
-
-8.1
-
-9.2
-
-(2) In einem Zeitraum von vier bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten, Kenntnisse und Fähigkeiten der Berufsbildpositionen insbesondere in Verbindung mit den Fertigkeiten, Kenntnissen und Fähigkeiten der Berufsbildpositionen zu vermitteln und im Zusammenhang damit insbesondere die Fertigkeiten, Kenntnisse und Fähigkeiten der Berufsbildpositionen zu vertiefen.
-
-4.1
-
-9.1
-
-9.2
-
-6.2
-
-6.4
-
-7.1
-
-12.
-
-6.3
-
-10.
-
-5.1
-
-5.2
-
-6.3
-
-10.
-
-(3) In einem Zeitraum von vier bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten, Kenntnisse und Fähigkeiten der Berufsbildpositionen insbesondere in Verbindung mit den Fertigkeiten, Kenntnissen und Fähigkeiten der Berufsbildposition zu vermitteln und im Zusammenhang damit insbesondere die Fertigkeiten, Kenntnisse und Fähigkeiten der Berufsbildpositionen zu vertiefen.
-
-8.1
-
-9.1
-
-9.2
-
-10.
-
-13.2
-
-11.
-
-2.1
-
-2.2
-
-3.2
-
-5.2
-
-(4) In einem Zeitraum von zwei bis vier Monaten sind schwerpunktmäßig die Fertigkeiten, Kenntnisse und Fähigkeiten der Berufsbildpositionen zu vermitteln und im Zusammenhang damit insbesondere die Fertigkeiten, Kenntnisse und Fähigkeiten der Berufsbildpositionen zu vertiefen.
-
-1.1
-
-1.2
-
-1.3
-
-1.4
-
-1.2
-
-6.3
+zu vertiefen.

@@ -41,6 +41,8 @@ Als sichtbares Zeichen für die Teilnahme an Einsätzen oder besonderen Verwendu
 
 3. für die Einsatzmedaille in Gold mindestens 690 Tage.
 
+Berücksichtigt werden nur Dienstzeiten nach dem 2. Oktober 1990. Der Dienst muss nicht zusammenhängend geleistet worden sein. Die Verleihung an Personen, die die zeitlichen Voraussetzungen nicht erfüllen, ist in besonderen Ausnahmefällen im Einvernehmen mit der Chefin oder dem Chef des Bundespräsidialamtes möglich.
+
 (2) Für die Verleihung der Einsatzmedaille der Stufe „Gefecht" nach Artikel 2 Absatz 2 gelten die Maßgaben, dass
 
 1. die auszuzeichnende Person mindestens einmal aktiv an Gefechtshandlungen teilgenommen oder unter hoher persönlicher Gefährdung terroristische oder militärische Gewalt erlitten hat,
@@ -80,3 +82,5 @@ Als sichtbares Zeichen für die Teilnahme an Einsätzen oder besonderen Verwendu
 Dieser Erlass tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt der Erlass über die Stiftung der Einsatzmedaille der Bundeswehr vom 27. Januar 2022 (BGBl. I S. 679) außer Kraft.
 
 ### Schlussformel
+
+Der Bundesminister der Verteidigung

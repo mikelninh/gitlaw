@@ -1,5 +1,4 @@
-# Anordnung über die Ausstellung von Ersatzurkunden nach § 9 des Gesetzes
-über Titel, Orden und Ehrenzeichen für Berechtigte im Ausland
+# Anordnung über die Ausstellung von Ersatzurkunden nach § 9 des Gesetzes über Titel, Orden und Ehrenzeichen für Berechtigte im Ausland
 
 **Abkürzung:** OrdenErsUrkAnO
 **Ausfertigungsdatum:** 1960-02-26
@@ -19,3 +18,5 @@ Auf Grund des § 1 Abs. 2 Satz 2 des Gesetzes über die Errichtung des Bundesver
 Diese Anordnung tritt am Tage nach ihrer Verkündung im Bundesanzeiger in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister des Innern

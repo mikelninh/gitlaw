@@ -2,11 +2,312 @@
 
 **Abkürzung:** ALG
 **Ausfertigungsdatum:** 1994-07-29
-**Stand:** Zuletzt geändert durch Art. 19 Abs. 8 G v. 22.12.2025 I Nr. 369
+**Stand:** Zuletzt geändert durch Art. 7b G v. 24.7.2026 I Nr. 228
 
 ---
 
 ### Inhaltsübersicht
+
+| Erstes Kapitel |  |
+| --- | --- |
+| Versicherter Personenkreis |  |
+| § 1 | Versicherte kraft Gesetzes |
+| § 1a | Geltung für Lebenspartner |
+| § 2 | Versicherungsfreiheit |
+| § 3 | Befreiung von der Versicherungspflicht |
+| § 4 | Freiwillige Versicherung |
+| § 5 | Freiwillige Weiterversicherung |
+| § 6 | (weggefallen) |
+| Zweites Kapitel |  |
+| Leistungen |  |
+| Erster Abschnitt |  |
+| Leistungen zur Teilhabe |  |
+| Erster Unterabschnitt |  |
+| Voraussetzungen für die Leistungen |  |
+| § 7 | Aufgabe der Leistungen zur Teilhabe |
+| § 8 | Persönliche und versicherungsrechtliche Voraussetzungen |
+| § 9 | Ausschluß von Leistungen |
+| Zweiter Unterabschnitt |  |
+| Umfang und Ort der Leistungen |  |
+| § 10 | Umfang und Ort der Leistungen |
+| Zweiter Abschnitt |  |
+| Laufende Geldleistungen |  |
+| Erster Unterabschnitt |  |
+| Renten |  |
+| Erster Titel |  |
+| Anspruchsvoraussetzungen |  |
+| Erster Untertitel |  |
+| Renten wegen Alters |  |
+| § 11 | Regelaltersrente |
+| § 12 | Vorzeitige Altersrente |
+| Zweiter Untertitel |  |
+| Renten wegen Erwerbsminderung |  |
+| § 13 | Renten wegen Erwerbsminderung |
+| Dritter Untertitel |  |
+| Renten wegen Todes |  |
+| § 14 | Witwenrente und Witwerrente |
+| § 14a | (weggefallen) |
+| § 15 | Waisenrente |
+| § 16 | Renten wegen Todes bei Verschollenheit |
+| Vierter Untertitel |  |
+| Wartezeiterfüllung |  |
+| § 17 | Anrechenbare Zeiten |
+| Fünfter Untertitel |  |
+| Rentenrechtliche Zeiten |  |
+| § 18 | Beitragszeiten |
+| § 19 | Zurechnungszeit |
+| § 20 | Schadensersatz bei rentenrechtlichen Zeiten |
+| Sechster Untertitel |  |
+| (weggefallen) |  |
+| § 21 | (weggefallen) |
+| § 22 | (weggefallen) |
+| Zweiter Titel |  |
+| Berechnung der Renten |  |
+| § 23 | Berechnung der Renten |
+| § 24 | Zuschläge oder Abschläge aufgrund eines Versorgungsausgleichs |
+| Dritter Titel |  |
+| Anpassung der Renten |  |
+| § 25 | Anpassung |
+| § 26 | Verordnungsermächtigung |
+| Vierter Titel |  |
+| Zusammentreffen von Renten mit Einkommen |  |
+| § 27 | Zusammentreffen von Renten |
+| § 27a | Renten wegen Erwerbsminderung und Hinzuverdienst |
+| § 27b | (weggefallen) |
+| § 28 | Einkommensanrechnung auf Renten wegen Todes |
+| § 29 | Reihenfolge bei der Anwendung von Berechnungsvorschriften |
+| Fünfter Titel |  |
+| Beginn, Änderung, Ruhen und Ende von Renten |  |
+| § 30 | Beginn, Änderung, Ruhen und Ende von Renten |
+| Sechster Titel |  |
+| Ausschluß und Minderung von Renten |  |
+| § 31 | Ausschluß und Minderung von Renten |
+| Zweiter Unterabschnitt |  |
+| Beitragszuschüsse |  |
+| Erster Titel |  |
+| Zuschuß zum Beitrag |  |
+| § 32 | Anspruchsvoraussetzungen |
+| § 33 | Berechnung |
+| § 34 | Fälligkeit, Beginn und Änderung von Beitragszuschüssen |
+| § 35 | (weggefallen) |
+| Zweiter Titel |  |
+| Zuschuss zum Beitrag zur Krankenversicherung |  |
+| § 35a | Zuschuß zum Beitrag zur Krankenversicherung |
+| Dritter Abschnitt |  |
+| Betriebs- und Haushaltshilfe oder sonstige Leistungen zur Aufrechterhaltung des Unternehmens der Landwirtschaft |  |
+| § 36 | Betriebs- und Haushaltshilfe bei Arbeitsunfähigkeit, Schwangerschaft und medizinischen Vorsorge- und Rehabilitationsleistungen |
+| § 37 | Betriebs- und Haushaltshilfe bei Tod des Landwirts |
+| § 38 | Überbrückungsgeld |
+| § 39 | Betriebs- und Haushaltshilfe in anderen Fällen |
+| Vierter Abschnitt |  |
+| Rentenauskunft |  |
+| § 40 | Rentenauskunft |
+| Fünfter Abschnitt |  |
+| Leistungen an Berechtigte im Ausland |  |
+| § 41 | Grundsatz |
+| § 42 | Leistungen zur Teilhabe, Renten |
+| Sechster Abschnitt |  |
+| Versorgungsausgleich |  |
+| § 43 | Interne und externe Teilung |
+| Siebter Abschnitt |  |
+| Durchführung |  |
+| Erster Unterabschnitt |  |
+| Beginn und Abschluß des Verfahrens |  |
+| § 44 | Beginn und Abschluß |
+| Zweiter Unterabschnitt |  |
+| Auszahlung und Anpassung |  |
+| § 45 | Auszahlung und Anpassung |
+| § 46 | Verordnungsermächtigung |
+| Dritter Unterabschnitt |  |
+| Berechnungsgrundsätze |  |
+| § 47 | Berechnungsgrundsätze |
+| Vierter Unterabschnitt |  |
+| Rechtsweg |  |
+| § 48 | (weggefallen) |
+| Drittes Kapitel |  |
+| Organisation und Datenschutz |  |
+| Erster Abschnitt |  |
+| Organisation |  |
+| § 49 | Träger der Alterssicherung der Landwirte |
+| § 50 | Aufgaben der landwirtschaftlichen Alterskasse |
+| §§ 51 bis 58b | (weggefallen) |
+| Zweiter Abschnitt |  |
+| Datenschutz |  |
+| § 59 | Mitgliedsnummer |
+| § 60 | Datenverarbeitung bei der landwirtschaftlichen Alterskasse |
+| § 61 | Versicherungskonto |
+| § 61a | Überprüfung von Beitragszuschüssen |
+| § 62 | Dateisysteme der landwirtschaftlichen Sozialversicherung |
+| § 63 | Auskünfte der Deutschen Post AG |
+| § 64 | Verarbeitung von Daten aufgrund des Gesetzes zur Zahlung einer Energiepreispauschale für Rentnerinnen und Rentner |
+| § 65 | Verordnungsermächtigung |
+| Viertes Kapitel |  |
+| Finanzierung |  |
+| Erster Abschnitt |  |
+| Finanzierungsgrundsatz und Lagebericht |  |
+| § 66 | Finanzierungsgrundsatz |
+| § 67 | Lagebericht |
+| Zweiter Abschnitt |  |
+| Beiträge und Verfahren |  |
+| Erster Unterabschnitt |  |
+| Beitragshöhe |  |
+| § 68 | Beitragshöhe |
+| § 69 | (weggefallen) |
+| Zweiter Unterabschnitt |  |
+| Verteilung der Beitragslast und Zahlung der Beiträge |  |
+| § 70 | Verteilung der Beitragslast und Zahlung der Beiträge |
+| Dritter Unterabschnitt |  |
+| Fälligkeit und Wirksamkeit von Beiträgen |  |
+| § 71 | Fälligkeit und Wirksamkeit von Beiträgen |
+| Vierter Unterabschnitt |  |
+| Versorgungsausgleich |  |
+| § 72 | Wiederauffüllung geminderter Anrechte |
+| Fünfter Unterabschnitt |  |
+| Auskunfts- und Mitteilungspflichten |  |
+| § 73 | Auskunfts- und Mitteilungspflichten |
+| Sechster Unterabschnitt |  |
+| (weggefallen) |  |
+| § 74 | (weggefallen) |
+| Siebter Unterabschnitt |  |
+| Beitragserstattung |  |
+| § 75 | Erstattungsberechtigte |
+| § 76 | Umfang und Wirkung |
+| § 77 | Erstattung zu Unrecht entrichteter Beiträge |
+| Dritter Abschnitt |  |
+| Beteiligung des Bundes, Ausgabenbegrenzung |  |
+| Erster Unterabschnitt |  |
+| Beteiligung des Bundes |  |
+| § 78 | Beteiligung des Bundes |
+| Zweiter Unterabschnitt |  |
+| Ausgabenbegrenzung |  |
+| § 79 | Reduzierung der Kosten für Verwaltung und Verfahren |
+| § 80 | Ausgaben für Teilhabe sowie für Betriebs- und Haushaltshilfe |
+| Dritter Unterabschnitt |  |
+| (weggefallen) |  |
+| § 81 | (weggefallen) |
+| Fünftes Kapitel |  |
+| Sonderregelungen |  |
+| Erster Abschnitt |  |
+| Ergänzungen für Sonderfälle |  |
+| Erster Unterabschnitt |  |
+| Grundsatz |  |
+| § 82 | Grundsatz |
+| § 83 | Besonderheiten für das Beitrittsgebiet |
+| Zweiter Unterabschnitt |  |
+| Versicherter Personenkreis |  |
+| § 84 | Versicherungspflicht |
+| § 85 | Versicherungsfreiheit, Versicherungsbefreiung |
+| Dritter Unterabschnitt |  |
+| Teilhabe |  |
+| § 86 | Teilhabe |
+| Vierter Unterabschnitt |  |
+| Vorzeitige Wartezeiterfüllung |  |
+| § 87 | Vorzeitige Wartezeiterfüllung |
+| Fünfter Unterabschnitt |  |
+| Anspruchsvoraussetzungen für Renten |  |
+| Erster Titel |  |
+| Renten wegen Alters und Renten wegen Todes |  |
+| § 87a | Regelaltersrente |
+| § 87b | Vorzeitige Altersrente |
+| § 87c | Vorzeitige Altersrente für langjährig Versicherte |
+| § 87d | Waisenrente |
+| § 88 | Rente an frühere Ehegatten |
+| Zweiter Titel |  |
+| Hinzuverdienstgrenze |  |
+| § 89 | Hinzuverdienstgrenze |
+| Dritter Titel |  |
+| Wartezeiterfüllung |  |
+| § 90 | Wartezeit |
+| § 91 | Wartezeit für Ehegatten befreiter Landwirte |
+| Vierter Titel |  |
+| Rentenrechtliche Zeiten |  |
+| § 92 | Beitragszeiten von Ehegatten und mitarbeitenden Familienangehörigen |
+| § 92a | Zurechnungszeit |
+| Sechster Unterabschnitt |  |
+| Berechnung der Renten |  |
+| § 93 | Berechnung der Renten |
+| § 93a | Abschlag vom Rentenwert |
+| Zweiter Abschnitt |  |
+| Ausnahmen von der Anwendung neuen Rechts |  |
+| Erster Unterabschnitt |  |
+| Grundsatz |  |
+| § 94 | Grundsatz |
+| Zweiter Unterabschnitt |  |
+| Leistungen zur Teilhabe |  |
+| § 95 | Leistungen zur Teilhabe |
+| Dritter Unterabschnitt |  |
+| Anspruchsvoraussetzungen für einzelne Renten |  |
+| § 95a | Rente wegen Erwerbsunfähigkeit und wegen Todes |
+| § 96 | Anspruchsvoraussetzungen für Witwen- oder Witwerrenten |
+| Vierter Unterabschnitt |  |
+| Rentenhöhe |  |
+| § 97 | Zuschlag bei Zugangsrenten |
+| § 98 | Höhe von Bestandsrenten |
+| § 99 | Ermittlung der nach dem am 31. Dezember 1994 geltenden Recht festzustellenden Renten |
+| § 99a | Zuschlag zur Steigerungszahl bei Renten wegen Erwerbsminderung und bei Renten wegen Todes |
+| § 100 | Begrenzung der Steigerungszahl |
+| § 101 | Auswirkungen eines Versorgungsausgleichs |
+| § 102 | (weggefallen) |
+| § 102a | Allgemeiner Rentenwert für die Zeit vom 1. Januar bis 30. Juni 2002 |
+| § 102b | Abschlagsfreiheit vorzeitig in Anspruch genommener Altersrenten |
+| § 103 | Höhe der Rente wegen Erwerbsminderung |
+| § 104 | Höhe der Rente für frühere Ehegatten |
+| § 104a | Rentenartfaktor |
+| § 104b | Zuschlag bei Witwenrenten und Witwerrenten |
+| § 105 | Verordnungsermächtigung |
+| § 105a | (weggefallen) |
+| Fünfter Unterabschnitt |  |
+| Zusammentreffen von Renten mit Einkommen |  |
+| § 106 | Zusammentreffen von Renten mit Einkommen |
+| § 106a | Einkommensanrechnung auf Renten wegen Todes |
+| Sechster Unterabschnitt |  |
+| Beitragszuschüsse |  |
+| § 107 | Beitragszuschüsse |
+| § 107a | Ausfertigung von Einkommensteuerbescheiden |
+| § 107b | Neuregelung des Zuschusses zum Beitrag zum 1. April 2021 |
+| § 107c | Neuregelung der Ermittlung von Arbeitseinkommen aus Land- und Forstwirtschaft zum 1. Januar 2025 |
+| Siebter Unterabschnitt |  |
+| Rentenauskunft |  |
+| § 108 | Anspruch auf Rentenauskunft |
+| Achter Unterabschnitt |  |
+| Betriebs- und Haushaltshilfe oder sonstige Leistungen zur Aufrechterhaltung des Unternehmens der Landwirtschaft |  |
+| § 109 | Betriebs- und Haushaltshilfe sowie sonstige Leistungen zur Aufrechterhaltung des Unternehmens der Landwirtschaft |
+| § 110 | (weggefallen) |
+| Neunter Unterabschnitt |  |
+| (weggefallen) |  |
+| Zehnter Unterabschnitt |  |
+| Organisation und Datenschutz |  |
+| § 111 | (weggefallen) |
+| § 112 | Versicherungskonto |
+| Elfter Unterabschnitt |  |
+| Finanzierung |  |
+| § 113 | (weggefallen) |
+| § 114 | Beitragshöhe |
+| § 115 | Beitragstragung |
+| § 116 | Wiederauffüllung geminderter angleichungsdynamischer Anrechte |
+| § 117 | Beitragserstattung |
+| § 117a | (weggefallen) |
+| § 118 | Aufrechnung mit Beitragsentlastungen |
+| § 119 | (weggefallen) |
+| § 119a | (weggefallen) |
+| § 120 | Berechnung des Zuschusses zum Beitrag für das Beitrittsgebiet |
+| Dritter Abschnitt |  |
+| Landabgaberente |  |
+| § 121 | Anspruchsvoraussetzungen |
+| § 122 | Leistungshöhe und Anpassung |
+| § 123 | Leistungen an Berechtigte im Ausland |
+| § 124 | Zusammentreffen von Renten mit Einkommen |
+| § 125 | Beginn, Änderung, Ruhen und Ende von Landabgaberenten |
+| § 126 | Durchführende Stelle |
+| § 127 | Kostentragung |
+| Vierter Abschnitt |  |
+| Zuschuß zur Nachzahlung von Beiträgen für Landwirte zur gesetzlichen Rentenversicherung |  |
+| § 128 | Versicherungsfreiheit |
+| § 129 | Kürzung der Renten |
+| § 130 | (weggefallen) |
+| Anlage 1 | (weggefallen) |
+| Anlage 2 | Umrechnungsfaktoren |
+| Anlage 3 | Zurechnungszeiten und Abschlag vom allgemeinen Rentenwert |
 
 ## Erstes Kapitel: Versicherter Personenkreis
 
@@ -30,6 +331,8 @@
 
 3. das Unternehmen ohne die stillgelegten Flächen mindestens die Hälfte der Mindestgröße (Absatz 5) erreicht.
 
+Als Unternehmen der Landwirtschaft gelten auch die Imkerei, die Binnenfischerei und die Wanderschäferei. Betreibt ein Versicherter mehrere Unternehmen, gelten sie als ein Unternehmen.
+
 (5) Ein Unternehmen der Landwirtschaft erreicht dann die Mindestgröße, wenn das Unternehmen einen von der landwirtschaftlichen Alterskasse unter Berücksichtigung der örtlichen oder regionalen Gegebenheiten anhand des Flächenwertes oder des Arbeitsbedarfs festgesetzten Grenzwert erreicht. Ein Unternehmen der Imkerei muß grundsätzlich mindestens 100 Bienenvölker umfassen. Ein Unternehmen der Binnenfischerei muß grundsätzlich mindestens 120 Arbeitstage jährlich erfordern. Ein Unternehmen der Wanderschäferei muß grundsätzlich eine Herde von mindestens 240 Großtieren umfassen.
 
 (6) Landwirt nach Absatz 2 ist nicht, wer ein Unternehmen der Landwirtschaft ohne die Absicht der nachhaltigen Gewinnerzielung betreibt.
@@ -42,6 +345,8 @@
 
 3. Pflegekinder
 
+eines Landwirtes oder seines Ehegatten, die in seinem Unternehmen hauptberuflich tätig sind. Pflegekinder sind Personen, die mit dem Landwirt oder seinem Ehegatten durch ein auf längere Dauer angelegtes Pflegeverhältnis mit häuslicher Gemeinschaft wie Kinder mit Eltern verbunden sind.
+
 ### § 1a — Geltung für Lebenspartner
 
 Die für Ehegatten und ehemalige Ehegatten sowie Witwen und Witwer geltenden Vorschriften dieses Gesetzes gelten entsprechend für Lebenspartner, Lebenspartner, deren Lebenspartnerschaft aufgehoben wurde, und hinterbliebene Lebenspartner.
@@ -50,7 +355,13 @@ Die für Ehegatten und ehemalige Ehegatten sowie Witwen und Witwer geltenden Vor
 
 Versicherungsfrei sind
 
-1. Landwirte und mitarbeitende Familienangehörige, diea)das 18. Lebensjahr noch nicht vollendet oder die Regelaltersgrenze bereits erreicht haben,b)bei Beginn der Versicherung die Wartezeit nach § 13 Abs. 1 Nr. 3 für eine Rente wegen Erwerbsminderung nicht mehr erfüllen können oderc)bereits eine vorzeitige Rente wegen Alters oder eine Rente wegen Erwerbsminderung beziehen, und das 18. Lebensjahr noch nicht vollendet oder die Regelaltersgrenze bereits erreicht haben, bei Beginn der Versicherung die Wartezeit nach § 13 Abs. 1 Nr. 3 für eine Rente wegen Erwerbsminderung nicht mehr erfüllen können oder bereits eine vorzeitige Rente wegen Alters oder eine Rente wegen Erwerbsminderung beziehen, und
+1. Landwirte und mitarbeitende Familienangehörige, die
+
+a) das 18. Lebensjahr noch nicht vollendet oder die Regelaltersgrenze bereits erreicht haben,
+
+b) bei Beginn der Versicherung die Wartezeit nach § 13 Abs. 1 Nr. 3 für eine Rente wegen Erwerbsminderung nicht mehr erfüllen können oder
+
+c) bereits eine vorzeitige Rente wegen Alters oder eine Rente wegen Erwerbsminderung beziehen, und
 
 2. (weggefallen)
 
@@ -62,7 +373,7 @@ Versicherungsfrei sind
 
 1. regelmäßig Arbeitsentgelt, Arbeitseinkommen, vergleichbares Einkommen oder Erwerbsersatzeinkommen (Absatz 4) beziehen, das ohne Berücksichtigung des Arbeitseinkommens aus Land- und Forstwirtschaft jährlich das Zwölffache der Geringfügigkeitsgrenze nach § 8 Absatz 1a des Vierten Buches Sozialgesetzbuch überschreitet,
 
-1a. Bürgergeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches Sozialgesetzbuch beziehen, wenn sie im letzten Kalendermonat vor dem Bezug von Bürgergeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches Sozialgesetzbuch nicht versichert waren,
+1a. Grundsicherungsgeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches Sozialgesetzbuch beziehen, wenn sie im letzten Kalendermonat vor dem Bezug von Grundsicherungsgeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches Sozialgesetzbuch nicht versichert waren,
 
 2. wegen Erziehung eines Kindes in der gesetzlichen Rentenversicherung versicherungspflichtig sind oder nur deshalb nicht versicherungspflichtig sind, weil sie nach § 56 Abs. 4 des Sechsten Buches Sozialgesetzbuch von der Anrechnung von Kindererziehungszeiten ausgeschlossen sind,
 
@@ -83,6 +394,8 @@ Versicherungsfrei sind
 1. Renten aus der gesetzlichen Rentenversicherung, der gesetzlichen Unfallversicherung, einer berufsständischen Versicherungs- oder Versorgungseinrichtung oder Versorgungsbezüge nach beamtenrechtlichen Vorschriften oder Grundsätzen und vergleichbare Bezüge aus einem öffentlich-rechtlichen Dienst- oder Amtsverhältnis oder aus der Versorgung der Abgeordneten,
 
 2. Krankengeld, Krankengeld der Sozialen Entschädigung nach § 47 des Vierzehnten Buches Sozialgesetzbuch, Krankengeld der Soldatenentschädigung, Verletztengeld, soweit es nicht nach § 55a Absatz 2 des Siebten Buches Sozialgesetzbuch gewährt wird, oder Übergangsgeld, Arbeitslosengeld, Qualifizierungsgeld oder Unterhaltsgeld nach dem Dritten Buch Sozialgesetzbuch und vergleichbare Leistungen von einem Sozialleistungsträger.
+
+Erwerbsersatzeinkommen sind auch den in Satz 2 genannten Leistungen vergleichbare Leistungen, die von einer Stelle außerhalb des Geltungsbereichs dieses Gesetzes erbracht werden, sowie die Renten einer Einrichtung der betrieblichen oder überbetrieblichen Alters- und Hinterbliebenenversorgung. Kinderzuschuß, Kinderzulage und vergleichbare kindbezogene Leistungen bleiben außer Betracht. Wird eine Kapitalleistung oder anstelle einer wiederkehrenden Leistung eine Abfindung gezahlt, ist der Betrag als Einkommen zu berücksichtigen, der bei einer Verrentung der Kapitalleistung oder als Rente ohne die Abfindung zu zahlen wäre. Bei der Verletztenrente aus der gesetzlichen Unfallversicherung bleiben die Beträge nach § 93 Absatz 2 Nummer 2 Buchstabe a in Verbindung mit Absatz 2a und 2b des Sechsten Buches Sozialgesetzbuch unberücksichtigt.
 
 ### § 4 — Freiwillige Versicherung
 
@@ -124,8 +437,7 @@ Versicherungsfrei sind
 
 ### § 6 — (weggefallen)
 
-## Erster Unterabschnitt: Voraussetzungen für die
-Leistungen
+## Erster Unterabschnitt: Voraussetzungen für die Leistungen
 
 ### § 7 — Aufgabe der Leistungen zur Teilhabe
 
@@ -134,6 +446,8 @@ Leistungen
 1. den Auswirkungen einer Krankheit oder einer körperlichen, geistigen oder seelischen Behinderung auf die Erwerbsfähigkeit der Versicherten vorzubeugen, entgegenzuwirken oder sie zu überwinden und
 
 2. dadurch Beeinträchtigungen der Erwerbsfähigkeit der Versicherten oder ihr vorzeitiges Ausscheiden aus dem Erwerbsleben zu verhindern oder sie möglichst dauerhaft in das Erwerbsleben wiedereinzugliedern.
+
+Die Leistungen zur Teilhabe haben Vorrang vor Rentenleistungen, die bei erfolgreichen Leistungen zur Teilhabe nicht oder voraussichtlich erst zu einem späteren Zeitpunkt zu erbringen sind.
 
 (2) Die Leistungen nach Absatz 1 sind zu erbringen, wenn die persönlichen und versicherungsrechtlichen Voraussetzungen dafür erfüllt sind.
 
@@ -149,8 +463,7 @@ Leistungen
 
 Für den Ausschluß von Leistungen zur Teilhabe nach diesem Abschnitt gilt § 12 des Sechsten Buches Sozialgesetzbuch entsprechend.
 
-## Zweiter Unterabschnitt: Umfang und Ort der
-Leistungen
+## Zweiter Unterabschnitt: Umfang und Ort der Leistungen
 
 ### § 10 — Umfang und Ort der Leistungen
 
@@ -164,12 +477,25 @@ Leistungen
 
 3. in dem Unternehmen keine Arbeitnehmer oder mitarbeitenden Familienangehörigen ständig beschäftigt werden.
 
+Haushaltshilfe kann erbracht werden, wenn dem versicherten Landwirt wegen einer Leistung zur Prävention, einer Leistung zur medizinischen Rehabilitation, einer sonstigen Leistung oder während der Dauer einer ärztlich verordneten Schonungszeit die Weiterführung des Haushalts nicht möglich und diese auf andere Weise nicht sicherzustellen ist und
+
+1. die Leistung zur Aufrechterhaltung des Haushalts erforderlich ist und
+
+2. im Haushalt keine Arbeitnehmer oder mitarbeitenden Familienangehörigen ständig beschäftigt werden.
+
+Betriebs- oder Haushaltshilfe kann auch erbracht werden, wenn im übrigen Leistungen zur medizinischen Rehabilitation
+
+1. wegen § 9 dieses Gesetzes in Verbindung mit § 12 Abs. 1 Satz 1 Nr. 1 und 3 des Sechsten Buches Sozialgesetzbuch ausgeschlossen sind oder
+
+2. von einem Träger der gesetzlichen Rentenversicherung erbracht werden.
+
+Betriebs- oder Haushaltshilfe wird grundsätzlich bis zu einer Dauer von höchstens drei Monaten erbracht. Betriebs- oder Haushaltshilfe kann bei Inanspruchnahme einer Leistung nach § 31 Absatz 1 Nummer 2 des Sechsten Buches Sozialgesetzbuch auch an Bezieher einer Rente erbracht werden.
+
 (3) Als Betriebs- oder Haushaltshilfe wird eine Ersatzkraft gestellt. Kann eine Ersatzkraft nicht gestellt werden oder besteht Grund, davon abzusehen, werden die Kosten für eine selbstbeschaffte betriebsfremde Ersatzkraft in angemessener Höhe erstattet. Das Nähere zur Angemessenheit der Kosten für eine selbstbeschaffte betriebsfremde Ersatzkraft bestimmt die Satzung. Diese kann die Erstattungsfähigkeit der Kosten für selbstbeschaffte betriebsfremde Ersatzkräfte begrenzen. Für Verwandte und Verschwägerte bis zum zweiten Grade werden Kosten nicht erstattet; die erforderlichen Fahrkosten und der Verdienstausfall können jedoch erstattet werden, wenn die Erstattung in einem angemessenen Verhältnis zu den sonst für eine Ersatzkraft entstehenden Kosten steht.
 
 (4) (weggefallen)
 
-## Erster Untertitel: Renten wegen
-Alters
+## Erster Untertitel: Renten wegen Alters
 
 ### § 11 — Regelaltersrente
 
@@ -193,8 +519,7 @@ Alters
 
 (2) Landwirte können die Altersrente frühestens ab Vollendung des 65. Lebensjahres vorzeitig in Anspruch nehmen, wenn die Wartezeit von 35 Jahren erfüllt ist. Satz 1 gilt für mitarbeitende Familienangehörige entsprechend.
 
-## Zweiter Untertitel: Renten wegen
-Erwerbsminderung
+## Zweiter Untertitel: Renten wegen Erwerbsminderung
 
 ### § 13 — Renten wegen Erwerbsminderung
 
@@ -205,6 +530,8 @@ Erwerbsminderung
 2. sie in den letzten fünf Jahren vor Eintritt der Erwerbsminderung mindestens drei Jahre Pflichtbeiträge zur landwirtschaftlichen Alterskasse gezahlt haben und
 
 3. sie vor Eintritt der Erwerbsminderung die Wartezeit von fünf Jahren erfüllt haben.
+
+Landwirte haben Anspruch auf Rente wegen voller Erwerbsminderung, wenn sie voll erwerbsgemindert nach § 43 des Sechsten Buches Sozialgesetzbuch sind und die sonstigen Voraussetzungen nach Satz 1 erfüllt sind. § 43 Absatz 7 des Sechsten Buches Sozialgesetzbuch gilt entsprechend.
 
 (2) Der Zeitraum von fünf Jahren vor Eintritt der Erwerbsminderung verlängert sich um
 
@@ -232,8 +559,7 @@ Erwerbsminderung
 
 (4) Die Voraussetzung nach Absatz 1 Nr. 2 muß nicht erfüllt sein, wenn die Wartezeit von fünf Jahren vorzeitig erfüllt ist. Für die Erfüllung der Voraussetzung nach Absatz 1 Nr. 2 stehen Zeiten nach § 17 Abs. 1 Satz 2 Pflichtbeiträgen gleich.
 
-## Dritter Untertitel: Renten wegen
-Todes
+## Dritter Untertitel: Renten wegen Todes
 
 ### § 14 — Witwenrente und Witwerrente
 
@@ -245,7 +571,21 @@ Todes
 
 3. (weggefallen)
 
-4. der überlebende Ehegattea)ein eigenes Kind oder ein Kind des verstorbenen Ehegatten, das das 18. Lebensjahr noch nicht vollendet hat, erzieht,b)das 47. Lebensjahr vollendet hat oderc)erwerbsgemindert nach den Vorschriften des Sechsten Buches Sozialgesetzbuch ist. ein eigenes Kind oder ein Kind des verstorbenen Ehegatten, das das 18. Lebensjahr noch nicht vollendet hat, erzieht, das 47. Lebensjahr vollendet hat oder erwerbsgemindert nach den Vorschriften des Sechsten Buches Sozialgesetzbuch ist.
+4. der überlebende Ehegatte
+
+a) ein eigenes Kind oder ein Kind des verstorbenen Ehegatten, das das 18. Lebensjahr noch nicht vollendet hat, erzieht,
+
+b) das 47. Lebensjahr vollendet hat oder
+
+c) erwerbsgemindert nach den Vorschriften des Sechsten Buches Sozialgesetzbuch ist.
+
+§ 46 Abs. 2a des Sechsten Buches Sozialgesetzbuch findet entsprechende Anwendung. Als Kinder werden auch berücksichtigt
+
+1. Stiefkinder und Pflegekinder (§ 56 Abs. 2 Nr. 1 und 2 des Ersten Buches Sozialgesetzbuch), die in den Haushalt der Witwe oder des Witwers aufgenommen sind,
+
+2. Enkel und Geschwister, die in den Haushalt der Witwe oder des Witwers aufgenommen sind oder von diesen überwiegend unterhalten werden.
+
+Der Erziehung steht die in häuslicher Gemeinschaft ausgeübte Sorge für ein eigenes Kind oder ein Kind des versicherten Ehegatten, das wegen körperlicher, geistiger oder seelischer Behinderung außerstande ist, sich selbst zu unterhalten, auch nach dessen vollendetem 18. Lebensjahr gleich.
 
 (2) Überlebende Ehegatten, die wieder geheiratet haben, haben unter den sonstigen Voraussetzungen des Absatzes 1 Anspruch auf Witwenrente oder Witwerrente, wenn die erneute Ehe aufgelöst oder für nichtig erklärt ist (Witwenrente oder Witwerrente nach dem vorletzten Ehegatten).
 
@@ -273,12 +613,13 @@ Sind Ehegatten, geschiedene Ehegatten oder Elternteile verschollen, gelten sie a
 
 3. Zeiten, in denen eine Befreiung von der Versicherungspflicht nach § 6 Abs. 1 Nr. 1 bis 3 des Sechsten Buches Sozialgesetzbuch oder den vor dem 1. Januar 1992 geltenden entsprechenden rentenrechtlichen Vorschriften bestand oder die Voraussetzungen für eine Befreiung von der Versicherungspflicht nach § 6 Abs. 1 Nr. 1 des Sechsten Buches Sozialgesetzbuch erfüllt gewesen wären, wenn Versicherungspflicht nach den Vorschriften der gesetzlichen Rentenversicherung bestanden hätte.
 
+Zeiten nach Satz 2 werden nicht angerechnet, wenn diese Zeiten bereits mit Beiträgen belegt sind oder nur deshalb nicht mit Beiträgen belegt sind, weil der Versicherte von der nach § 1 Abs. 2 bestehenden Versicherungspflicht befreit worden ist.
+
 (2) Die Wartezeit von fünf Jahren ist vorzeitig erfüllt, wenn Versicherte wegen eines Arbeitsunfalls oder einer Berufskrankheit erwerbsgemindert nach den Vorschriften des Sechsten Buches Sozialgesetzbuch geworden oder gestorben sind. Satz 1 findet nur Anwendung für Versicherte, die bei Eintritt des Arbeitsunfalls oder der Berufskrankheit versicherungspflichtig waren.
 
 (3) Ist zugunsten von Versicherten ein Versorgungsausgleich durchgeführt worden, wird auf die Wartezeit die volle Anzahl an Monaten angerechnet, die sich ergibt, wenn die Steigerungszahl für übertragene oder begründete Anrechte durch die Zahl 0,0157 geteilt wird. War der Ausgleichsberechtigte zuletzt als mitarbeitender Familienangehöriger tätig, tritt an die Stelle der Zahl 0,0157 die Zahl 0,0079. Von den auf die Wartezeit nach den Sätzen 1 und 2 anrechenbaren Monaten werden die in der Ehezeit zurückgelegten Monate abgezogen, soweit sie bereits auf die Wartezeit anrechenbar sind. § 52 Abs. 1 Satz 3 und 4 des Sechsten Buches Sozialgesetzbuch gilt entsprechend.
 
-## Fünfter Untertitel: Rentenrechtliche
-Zeiten
+## Fünfter Untertitel: Rentenrechtliche Zeiten
 
 ### § 18 — Beitragszeiten
 
@@ -318,6 +659,8 @@ Durch die Berücksichtigung von rentenrechtlichen Zeiten wird ein Anspruch auf S
 
 3. der allgemeine Rentenwert
 
+mit ihrem Wert bei Rentenbeginn miteinander vervielfältigt werden.
+
 (2) Die Steigerungszahl ergibt sich, indem die Anzahl der Kalendermonate mit
 
 1. Beitragszeiten,
@@ -325,6 +668,14 @@ Durch die Berücksichtigung von rentenrechtlichen Zeiten wird ein Anspruch auf S
 2. einer Zurechnungszeit und
 
 3. Zeiten des Bezugs einer Rente wegen Erwerbsminderung, die mit einer Zurechnungszeit zusammentreffen, und der vor dem Beginn dieser Rente liegenden Zurechnungszeit
+
+mit dem nach Absatz 3 maßgebenden Faktor vervielfältigt wird. Ein zugunsten oder zu Lasten von Versicherten durchgeführter Versorgungsausgleich wird durch einen Zuschlag zur Steigerungszahl oder einen Abschlag von der Steigerungszahl berücksichtigt. Bei Renten wegen Erwerbsminderung bleiben
+
+1. Beitragszeiten, die nach Eintritt der hierfür maßgebenden Minderung der Erwerbsfähigkeit liegen, und
+
+2. freiwillige Beiträge, die nach Eintritt der hierfür maßgebenden Minderung der Erwerbsfähigkeit gezahlt worden sind,
+
+unberücksichtigt. Dies gilt nicht für freiwillige Beiträge nach Satz 3 Nr. 2, wenn die Minderung der Erwerbsfähigkeit während eines Beitragsverfahrens oder eines Verfahrens über einen Rentenanspruch eingetreten ist. Bei vorzeitigen Altersrenten werden eine Abschlagsminderung nach Absatz 10 oder Beiträge, die für Zeiten nach Beginn der Renten gezahlt worden sind, ab Beginn des Monats berücksichtigt, der auf den Monat des Erreichens der Regelaltersgrenze folgt. Beiträge, die nach Feststellung einer Rente für Zeiten vor Rentenbeginn gezahlt werden, werden ab Beginn des auf die Zahlung folgenden Kalenderjahres berücksichtigt.
 
 (3) Der Faktor beträgt
 
@@ -342,6 +693,20 @@ Durch die Berücksichtigung von rentenrechtlichen Zeiten wird ein Anspruch auf S
 
 3. der zwei verstorbenen Versicherten mit den höchsten Steigerungszahlen bei einer Vollwaisenrente.
 
+Bei einer Rente an Witwen und Witwer, für die in der gesetzlichen Rentenversicherung Zeiten der Kindererziehung berücksichtigt werden, und bei einer Vollwaisenrente ist die Steigerungszahl um einen Zuschlag zu erhöhen. Für die Ermittlung des Zuschlags zur Witwenrente oder Witwerrente findet § 78a des Sechsten Buches Sozialgesetzbuch mit der Maßgabe Anwendung, dass der Zuschlag für die ersten 36 Kalendermonate für Renten an Hinterbliebene von Landwirten jeweils 0,1010, für jeden weiteren Monat jeweils 0,0505 und für die ersten 36 Kalendermonate für Renten an Hinterbliebene von mitarbeitenden Familienangehörigen jeweils 0,0506, für jeden weiteren Monat jeweils 0,0253 beträgt. Der Zuschlag zu einer Vollwaisenrente beträgt für jeden Kalendermonat mit rentenrechtlichen Zeiten des verstorbenen Versicherten mit der höchsten Anwartschaft 0,075; auf den Zuschlag wird die Steigerungszahl des verstorbenen Versicherten mit der zweithöchsten Steigerungszahl angerechnet. Der Monatsbetrag einer nur zu einem Bruchteil zu leistenden Erwerbsminderungsrente wird ermittelt durch Anwendung des Bruchteils auf den Betrag der jeweiligen Rente, wenn sie in voller Höhe zu leisten wäre.
+
+(6) Der Rentenartfaktor beträgt bei
+
+| 1. | Renten wegen Alters | 1,0 |
+| --- | --- | --- |
+| 2. | Renten wegen voller Erwerbsminderung | 1,0 |
+| 3. | Renten wegen teilweiser Erwerbsminderung | 0,5 |
+| 4. | Witwen- und Witwerrenten bis zum Ende des dritten Kalendermonats nach Ablauf des Monats, in dem der Ehegatte verstorben ist | 1,0 |
+|  | anschließend | 0,55 |
+| 5. | Waisenrenten | 0,2. |
+
+Der Monatsbetrag einer Witwenrente und Witwerrente darf den Monatsbetrag einer Altersrente oder Rente wegen voller Erwerbsminderung des Verstorbenen unter Zugrundelegung eines ohne Abschläge ermittelten allgemeinen Rentenwerts nicht überschreiten.
+
 (7) (weggefallen)
 
 (8) Für jeden Kalendermonat,
@@ -351,6 +716,18 @@ Durch die Berücksichtigung von rentenrechtlichen Zeiten wird ein Anspruch auf S
 2. den bei einer Rente wegen Todes die Versicherten vor Ablauf des Kalendermonats der Vollendung des 65. Lebensjahres verstorben sind,
 
 3. für den eine Altersrente vorzeitig in Anspruch genommen wird,
+
+vermindert sich der allgemeine Rentenwert um 0,3 vom Hundert (Abschlag). Satz 1 gilt nicht für einen nach Absatz 5 zu gewährenden Zuschlag zu Renten wegen Todes; für vorzeitige Altersrenten nach § 12 Abs. 2 gilt Satz 1 Nr. 3 nicht, wenn für insgesamt 45 Jahre
+
+1. Pflichtbeiträge als Landwirt oder für mitarbeitende Familienangehörige nach § 1 gezahlt sind,
+
+1a. freiwillige Beiträge nach den §§ 4 oder 5, wenn für mindestens 18 Jahre Beiträge nach Nummer 1 vorhanden sind,
+
+2. nach § 51 Abs. 3a und 4 des Sechsten Buches Sozialgesetzbuch auf die Wartezeit von 45 Jahren anrechenbare Zeiten in der gesetzlichen Rentenversicherung zurückgelegt sind, soweit diese Zeiten nicht bereits mit Beiträgen nach Nummer 1 belegt sind, und
+
+3. Zeiten nach § 17 Abs. 1 Satz 2 Nr. 2 und 3 wegen einer Beschäftigung oder Tätigkeit zurückgelegt sind, soweit diese Zeiten nicht bereits mit Beiträgen nach Nummer 1 belegt sind.
+
+Bei Renten wegen Erwerbsminderung und bei Renten wegen Todes beträgt der Abschlag höchstens 10,8 vom Hundert, es sei denn, aus den diesen Renten zugrunde liegenden Steigerungszahlen wurde bereits eine vorzeitige Altersrente ermittelt. Sind bei Eintritt der Erwerbsminderung oder zum Zeitpunkt des Todes für insgesamt 40 Jahre Zeiten nach Satz 2 Nr. 1 bis 3 zurückgelegt, ist bei Renten wegen Erwerbsminderung und Renten wegen Todes Satz 1 Nr. 1 und 2 mit der Maßgabe anzuwenden, dass an die Stelle des 65. Lebensjahres das 63. Lebensjahr tritt. Der verminderte allgemeine Rentenwert gilt auch für Bezugszeiten nach Erreichen der Regelaltersgrenze.
 
 (9) Der Abschlag vom allgemeinen Rentenwert oder ein Zuschlag zum allgemeinen Rentenwert bleiben unverändert, wenn aus Zeiten nach Absatz 2 Satz 1, die bereits einer Rente zugrunde lagen, eine weitere Rente zu ermitteln ist. Dies gilt nicht,
 
@@ -363,6 +740,14 @@ Durch die Berücksichtigung von rentenrechtlichen Zeiten wird ein Anspruch auf S
 1. eine Rente wegen Erwerbsminderung zwischen Vollendung des 62. und 65. Lebensjahres nicht mehr in Anspruch genommen wurde,
 
 2. eine Altersrente nicht mehr vorzeitig in Anspruch genommen wurde,
+
+um den jeweiligen Vomhundertsatz, um den der allgemeine Rentenwert nach Absatz 8 zu vermindern war; dies gilt vorbehaltlich der Sätze 2 und 3 nicht, wenn im Anschluss an eine Rente eine weitere Rente zu ermitteln ist. Wurde während der Zeiten nach Satz 1 Nr. 1 wegen Vorliegens nur teilweiser Erwerbsminderung eine Rente wegen voller Erwerbsminderung nicht geleistet oder wegen Überschreitens einer Hinzuverdienstgrenze eine Rente wegen Erwerbsminderung nicht in voller Höhe geleistet, gilt Satz 1 mit der Maßgabe, dass sich der bisherige Abschlag vom allgemeinen Rentenwert je Kalendermonat
+
+1. der Nichtleistung einer Rente wegen voller Erwerbsminderung um 50 vom Hundert,
+
+2. der nur teilweisen nicht in voller Höhe erbrachten Leistung in dem Umfang, in dem die Rente wegen Erwerbsminderung nicht geleistet wurde,
+
+mindert. Satz 2 gilt entsprechend für Zeiten nach Satz 1 Nummer 2 wegen Überschreitens einer Hinzuverdienstgrenze, wenn dadurch eine vorzeitige Altersrente nicht in voller Höhe geleistet wurde. § 27a Absatz 1a gilt entsprechend.
 
 (11) Für Zeiten nach Absatz 2 Satz 1, die nach Beginn einer Rente, bei der ein Abschlag zu berücksichtigen ist, zurückgelegt werden, wird ein Monatsteilbetrag ermittelt. Die aus diesen Zeiten ermittelte Steigerungszahl ist mit einem nach den Absätzen 8 bis 10 verminderten allgemeinen Rentenwert zu vervielfältigen, wenn die in Absatz 8 genannten Voraussetzungen vorliegen.
 
@@ -388,8 +773,7 @@ Zum 1. Juli eines jeden Jahres werden die Renten angepaßt, indem der bisherige 
 
 Die Bundesregierung hat durch Rechtsverordnung mit Zustimmung des Bundesrates den vom 1. Juli eines jeden Jahres an maßgebenden allgemeinen Rentenwert zu bestimmen.
 
-## Vierter Titel: Zusammentreffen von Renten
-mit Einkommen
+## Vierter Titel: Zusammentreffen von Renten mit Einkommen
 
 ### § 27 — Zusammentreffen von Renten
 
@@ -405,11 +789,25 @@ mit Einkommen
 
 (2) Die Hinzuverdienstgrenze beträgt
 
-1. bei einer Rente wegen teilweiser Erwerbsminderung a)in voller Höhe das 0,88fache,b)in Höhe der Hälfte das 1,07facheder monatlichen Bezugsgröße, in voller Höhe das 0,88fache, in Höhe der Hälfte das 1,07fache
+1. bei einer Rente wegen teilweiser Erwerbsminderung
+
+a) in voller Höhe das 0,88fache,
+
+b) in Höhe der Hälfte das 1,07fache
+
+der monatlichen Bezugsgröße,
 
 2. bei einer Rente wegen voller Erwerbsminderung in voller Höhe das 0,44fache der monatlichen Bezugsgröße,
 
-3. bei einer Rente wegen voller Erwerbsminderung a)in Höhe von drei Vierteln das 0,65fache,b)in Höhe der Hälfte das 0,88fache,c)in Höhe eines Viertels das 1,07facheder monatlichen Bezugsgröße. in Höhe von drei Vierteln das 0,65fache, in Höhe der Hälfte das 0,88fache, in Höhe eines Viertels das 1,07fache
+3. bei einer Rente wegen voller Erwerbsminderung
+
+a) in Höhe von drei Vierteln das 0,65fache,
+
+b) in Höhe der Hälfte das 0,88fache,
+
+c) in Höhe eines Viertels das 1,07fache
+
+der monatlichen Bezugsgröße.
 
 ### § 27b — (weggefallen)
 
@@ -431,15 +829,15 @@ Für die Berechnung einer Rente, deren Leistung sich aufgrund eines Aufenthalts 
 
 5. Einkommensanrechnung auf Renten wegen Todes.
 
-## Fünfter Titel: Beginn, Änderung, Ruhen
-und Ende von Renten
+Mindert oder erhöht sich die Rente auch aufgrund einer internen Teilung im Rahmen des Versorgungsausgleichs, ist dies vorrangig zu berücksichtigen. Einkommen, das bei der Berechnung einer Rente aufgrund einer Regelung über das Zusammentreffen von Renten und von Einkommen bereits berücksichtigt wurde, wird bei der Berechnung dieser Rente aufgrund einer weiteren solchen Regelung nicht nochmals berücksichtigt.
+
+## Fünfter Titel: Beginn, Änderung, Ruhen und Ende von Renten
 
 ### § 30 — Beginn, Änderung, Ruhen und Ende von Renten
 
 Die §§ 99, 100 Absatz 1, 3 und 4 sowie § 102 des Sechsten Buches Sozialgesetzbuch gelten für Beginn, Änderung und Ende von Renten entsprechend. § 101 Abs. 3 bis 3b sowie § 268a des Sechsten Buches Sozialgesetzbuch gelten entsprechend, wenn eine interne Teilung im Rahmen des Versorgungsausgleichs stattgefunden hat.
 
-## Sechster Titel: Ausschluß und Minderung
-von Renten
+## Sechster Titel: Ausschluß und Minderung von Renten
 
 ### § 31 — Ausschluß und Minderung von Renten
 
@@ -459,9 +857,29 @@ Für den Ausschluß und die Minderung von Renten gelten die §§ 103 bis 105 des
 
 2. Erwerbsersatzeinkommen im Sinne des § 3 Abs. 4, wobei Renten wegen Todes als Erwerbsersatzeinkommen gelten.
 
+Maßgebend für die Feststellung des Einkommens nach Satz 3 Nr. 1 sind
+
+1. die sich aus dem sich auf das zeitnächste Veranlagungsjahr beziehenden Einkommensteuerbescheid ergebenden Einkünfte so, wie sie der Besteuerung zugrundegelegt worden sind, sofern eine Veranlagung zur Einkommensteuer für eines der letzten vier Kalenderjahre erfolgt ist, oder
+
+2. die im vorvergangenen Kalenderjahr erzielten entsprechenden Einkünfte, sofern eine Veranlagung zur Einkommensteuer für die letzten vier Kalenderjahre nicht erfolgt ist, wobei das Arbeitsentgelt um den Arbeitnehmerpauschbetrag (§ 9a Satz 1 Nr. 1 Einkommensteuergesetz) zu verringern ist.
+
+Maßgebend für die Feststellung des Einkommens nach Satz 3 Nr. 2 ist
+
+1. das Erwerbsersatzeinkommen des Jahres, auf das sich der Einkommensteuerbescheid nach Satz 4 Nr. 1 bezieht, oder
+
+2. in den Fällen des Satzes 4 Nr. 2 das im vorvergangenen Kalenderjahr bezogene Erwerbsersatzeinkommen.
+
+Die Anspruchsvoraussetzungen für den Zuschuss zum Beitrag sind in den Fällen des Satzes 4 Nr. 1 frühestens vom Kalendermonat der Ausfertigung des Einkommensteuerbescheides an erfüllt.
+
 (4) Änderungen des Einkommens sind vom Beginn des dritten Kalendermonats nach Ausfertigung des Einkommensteuerbescheides zu berücksichtigten; dies gilt entsprechend, wenn vor erstmaliger Bewilligung eines Zuschusses zum Beitrag Einkommensteuerbescheide aus unterschiedlichen Veranlagungsjahren vorliegen. Einkommensteuerbescheide, die dem Zuschuss zum Beitrag zugrunde gelegte Einkommensteuerbescheide ändern, werden mit Wirkung für die Vergangenheit berücksichtigt.
 
 ### § 33 — Berechnung
+
+(1) Bei einem jährlichen Einkommen bis zu 30 Prozent der Bezugsgröße beträgt der Zuschuss zum Beitrag 60 Prozent des Beitrags. Bei einem jährlichen Einkommen von mehr als 30 Prozent der Bezugsgröße berechnet sich der Zuschuss zum Beitrag wie folgt:
+
+[Abbildung: siehe amtliche Fassung]
+
+Der Zuschuss zum Beitrag wird auf volle Euro gerundet.
 
 (2) Der Zuschuß zum Beitrag für mitarbeitende Familienangehörige beträgt die Hälfte des Zuschusses nach Absatz 1 und bemißt sich wie der Zuschuß zum Beitrag für den Landwirt, mit dem der mitarbeitende Familienangehörige verwandt oder verschwägert ist. Ist der mitarbeitende Familienangehörige mit mehreren Mitunternehmern eines Unternehmens der Landwirtschaft verwandt oder verschwägert, berechnet sich der Beitragszuschuß für den mitarbeitenden Familienangehörigen aus dem Durchschnitt der Beitragszuschüsse der Mitunternehmer, mit denen der mitarbeitende Familienangehörige verwandt oder verschwägert ist. Der Zuschuß zum Beitrag wird auf volle Euro gerundet.
 
@@ -477,8 +895,7 @@ Für den Ausschluß und die Minderung von Renten gelten die §§ 103 bis 105 des
 
 ### § 35 — (weggefallen)
 
-## Zweiter Titel: Zuschuss zum Beitrag zur
-Krankenversicherung
+## Zweiter Titel: Zuschuss zum Beitrag zur Krankenversicherung
 
 ### § 35a — Zuschuß zum Beitrag zur Krankenversicherung
 
@@ -486,13 +903,11 @@ Krankenversicherung
 
 (2) Der monatliche Zuschuss wird in Höhe des halben Betrages geleistet, der sich aus der Anwendung des allgemeinen Beitragssatzes der gesetzlichen Krankenversicherung zuzüglich des durchschnittlichen Zusatzbeitragssatzes nach § 242a des Fünften Buches Sozialgesetzbuch auf den Zahlbetrag der Rente ergibt. Der monatliche Zuschuß wird auf die Hälfte der tatsächlichen Aufwendungen für die Krankenversicherung begrenzt; von anderen Sozialleistungsträgern gezahlte Zuschüsse sind zu berücksichtigen.
 
-## Dritter Abschnitt: Betriebs- und Haushaltshilfe
-oder sonstige Leistungen zur Aufrechterhaltung des Unternehmens
-der Landwirtschaft
+## Dritter Abschnitt: Betriebs- und Haushaltshilfe oder sonstige Leistungen zur Aufrechterhaltung des Unternehmens der Landwirtschaft
 
 ### § 36 — Betriebs- und Haushaltshilfe bei Arbeitsunfähigkeit, Schwangerschaft und medizinischen Vorsorge- und Rehabilitationsleistungen
 
-(1) Betriebshilfe kann bei Arbeitsunfähigkeit des Versicherten erbracht werden, wenn die Leistung zur Aufrechterhaltung des Unternehmens der Landwirtschaft erforderlich ist. Haushaltshilfe kann bei Arbeitsunfähigkeit des Versicherten erbracht werden, wenn die Weiterführung des Haushalts nicht möglich und diese auf andere Weise nicht sicherzustellen ist. Eine Leistung nach den Sätzen 1 und 2 ist ausgeschlossen, wenn sie durch die landwirtschaftliche Krankenkasse oder die landwirtschaftliche Berufsgenossenschaft erbracht oder nur deshalb nicht erbracht wird, weil insoweit in der Satzung die Möglichkeiten zur Ausweitung der Leistungsansprüche nicht ausgeschöpft wurden. Eine Leistung nach Satz 1 und 2 ist auch ausgeschlossen, wenn sie von einem Träger der Sozialversicherung nur deshalb nicht erbracht wird, weil der Anspruch auf Leistungen nach § 8 Abs. 2a des Zweiten Gesetzes über die Krankenversicherung der Landwirte oder nach § 16 Abs. 3a des Fünften Buches Sozialgesetzbuch ruht. Eine Leistung nach Satz 2 ist ferner ausgeschlossen, soweit sie von anderen als den in Satz 3 genannten Trägern der Sozialversicherung kraft Gesetzes oder infolge satzungsmäßiger Ausweitung der Leistungsverpflichtung erbracht wird.
+(1) Betriebshilfe kann bei Arbeitsunfähigkeit des Versicherten oder Teilarbeitsunfähigkeit des Versicherten nach § 44c Absatz 1 Satz 1 des Fünften Buches Sozialgesetzbuch erbracht werden, wenn die Leistung zur Aufrechterhaltung des Unternehmens der Landwirtschaft erforderlich ist. Haushaltshilfe kann in den in Satz 1 genannten Fällen erbracht werden, wenn dem Versicherten die Weiterführung des Haushalts nicht möglich und diese auf andere Weise nicht sicherzustellen ist. Eine Leistung nach den Sätzen 1 und 2 ist ausgeschlossen, wenn sie durch die landwirtschaftliche Krankenkasse oder die landwirtschaftliche Berufsgenossenschaft erbracht oder nur deshalb nicht erbracht wird, weil insoweit in der Satzung die Möglichkeiten zur Ausweitung der Leistungsansprüche nicht ausgeschöpft wurden. Eine Leistung nach Satz 1 und 2 ist auch ausgeschlossen, wenn sie von einem Träger der Sozialversicherung nur deshalb nicht erbracht wird, weil der Anspruch auf Leistungen nach § 8 Abs. 2a des Zweiten Gesetzes über die Krankenversicherung der Landwirte oder nach § 16 Abs. 3a des Fünften Buches Sozialgesetzbuch ruht. Eine Leistung nach Satz 2 ist ferner ausgeschlossen, soweit sie von anderen als den in Satz 3 genannten Trägern der Sozialversicherung kraft Gesetzes oder infolge satzungsmäßiger Ausweitung der Leistungsverpflichtung erbracht wird.
 
 (2) Absatz 1 gilt entsprechend bei
 
@@ -515,6 +930,8 @@ der Landwirtschaft
 1. die Leistung zur Aufrechterhaltung des Unternehmens der Landwirtschaft erforderlich ist und
 
 2. in dem Unternehmen keine Arbeitnehmer oder mitarbeitenden Familienangehörigen ständig beschäftigt werden.
+
+Haushaltshilfe kann in entsprechender Anwendung des Satzes 1 erbracht werden, wenn die Weiterführung des Haushalts nicht möglich ist und diese auf andere Weise nicht sicherzustellen ist.
 
 (2) Betriebs- oder Haushaltshilfe kann innerhalb von zwei Jahren nach dem Tode des Landwirts für insgesamt zwölf Monate erbracht werden. § 10 Abs. 3 gilt.
 
@@ -552,6 +969,8 @@ der Landwirtschaft
 
 3. in dem Unternehmen keine Arbeitnehmer oder mitarbeitenden Familienangehörigen ständig beschäftigt werden.
 
+Haushaltshilfe kann in entsprechender Anwendung des Satzes 1 erbracht werden, wenn die Weiterführung des Haushalts nicht möglich ist und diese auf andere Weise nicht sicherzustellen ist.
+
 (2) Betriebs- und Haushaltshilfe kann in entsprechender Anwendung von Absatz 1 auch erbracht werden, wenn
 
 1. ein alleinstehender versicherter Landwirt gestorben ist oder
@@ -572,8 +991,7 @@ der Landwirtschaft
 
 (4) Rentenauskünfte sind schriftlich oder elektronisch zu erteilen. Sie sind nicht rechtsverbindlich.
 
-## Fünfter Abschnitt: Leistungen an Berechtigte im
-Ausland
+## Fünfter Abschnitt: Leistungen an Berechtigte im Ausland
 
 ### § 41 — Grundsatz
 
@@ -601,8 +1019,7 @@ Ausland
 
 (3) Durch externe Teilung im Versorgungsausgleich können Anrechte nach diesem Gesetz nur begründet werden, wenn die ausgleichsberechtigte Person vor dem Ende der Ehezeit bereits Anrechte nach diesem Gesetz erworben hat und am Ende der Ehezeit eine bindende Rente wegen Alters nicht bezieht. § 187 Absatz 5 Satz 2 und 3 des Sechsten Buches Sozialgesetzbuch gilt entsprechend.
 
-## Erster Unterabschnitt: Beginn und Abschluß
-des Verfahrens
+## Erster Unterabschnitt: Beginn und Abschluß des Verfahrens
 
 ### § 44 — Beginn und Abschluß
 
@@ -612,8 +1029,7 @@ des Verfahrens
 
 (3) (weggefallen)
 
-## Zweiter Unterabschnitt: Auszahlung und
-Anpassung
+## Zweiter Unterabschnitt: Auszahlung und Anpassung
 
 ### § 45 — Auszahlung und Anpassung
 
@@ -667,6 +1083,8 @@ Träger der Alterssicherung der Landwirte ist die Sozialversicherung für Landwi
 
 2. eine Seriennummer, die auch eine Aussage über das Geschlecht einer Person enthalten darf.
 
+Es wird eine gemeinsame Mitgliedsnummer vergeben, die für die Alterssicherung der Landwirte, die landwirtschaftliche Unfallversicherung und die landwirtschaftliche Krankenversicherung gilt.
+
 (3) Jede Person, an die eine Mitgliedsnummer vergeben wird, ist unverzüglich über diese zu unterrichten.
 
 (4) Die §§ 18f und 18g des Vierten Buches Sozialgesetzbuch gelten entsprechend.
@@ -686,6 +1104,8 @@ Träger der Alterssicherung der Landwirte ist die Sozialversicherung für Landwi
 5. die Festsetzung, Zahlung, Anpassung, Überwachung, Einstellung oder Abrechnung von Renten, Beitragszuschüssen und anderen Geldleistungen sowie
 
 6. der Nachweis von Beiträgen und deren Erstattung.
+
+Für Daten, aus denen die Art einer Erkrankung erkennbar ist, gilt § 148 Absatz 2 des Sechsten Buches Sozialgesetzbuch entsprechend.
 
 (2) Die Einrichtung eines automatisierten Verfahrens, das die Übermittlung von Sozialdaten aus Dateien der landwirtschaftlichen Alterskasse durch Abruf ermöglicht, ist mit Leistungsträgern außerhalb des Geltungsbereichs des Sozialgesetzbuchs zulässig, soweit diese Daten zur Feststellung von Leistungen nach über- und zwischenstaatlichem Recht erforderlich sind und nicht Grund zur Annahme besteht, dass dadurch schutzwürdige Belange der davon betroffenen Personen beeinträchtigt werden.
 
@@ -710,6 +1130,26 @@ Für die Führung und den Inhalt des Versicherungskontos sowie die Pflichten der
 6. Identifikationsnummer nach § 139b der Abgabenordnung,
 
 7. zuständiges Finanzamt
+
+des Empfängers eines Beitragszuschusses und seines nicht dauernd von ihm getrennt lebenden Ehegatten oder Lebenspartners sowie
+
+8. Mitgliedsnummer des Empfängers eines Beitragszuschusses,
+
+9. Ausfertigungsdatum des letzten vorliegenden Einkommensteuerbescheides des Empfängers eines Beitragszuschusses und seines nicht dauern von ihm getrennt lebenden Ehegatten oder Lebenspartners und
+
+10. die nach § 32 Absatz 3 Satz 3 Nummer 1 maßgebenden Einkünfte.
+
+Diese führen den Abgleich der ihnen übermittelten Daten durch und leiten Feststellungen im Sinne des Satzes 1 an die landwirtschaftliche Alterskasse zurück. Zusätzlich teilen sie der landwirtschaftlichen Alterskasse mit,
+
+1. ob die Einkünfte aus Land- und Forstwirtschaft entweder nach § 4 des Einkommensteuergesetzes oder nach § 13a des Einkommensteuergesetzes ermittelt wurden,
+
+2. ob und welche Einkünfte nach § 22 des Einkommensteuergesetzes erzielt wurden,
+
+3. ob der Progressionsvorbehalt nach § 32b des Einkommensteuergesetzes angewendet wurde und
+
+4. ob und in welcher Höhe nach § 10 Absatz 1 Nummer 5 des Einkommensteuergesetzes abziehbare Kinderbetreuungskosten berücksichtigt wurden.
+
+Die landwirtschaftliche Alterskasse darf die ihnen übermittelten Daten nur zur Überprüfung nach Satz 1 nutzen. Sind übermittelte Daten für die Überprüfung nach Satz 1 nicht mehr erforderlich, sind sie unverzüglich zu löschen.
 
 (2) Das Bundesministerium für Arbeit und Soziales wird ermächtigt, das Nähere über das Verfahren des automatisierten Datenabgleichs durch Rechtsverordnung im Einvernehmen mit dem Bundesministerium der Finanzen und dem Bundesministerium für Ernährung und Landwirtschaft und mit Zustimmung des Bundesrates zu regeln.
 
@@ -749,8 +1189,9 @@ Das Bundesministerium für Arbeit und Soziales wird ermächtigt, im Einvernehmen
 
 7. die Behandlung von Versicherungsunterlagen einschließlich der Voraussetzungen, unter denen sie vernichtet werden können, sowie die Art, den Umfang und den Zeitpunkt ihrer Vernichtung
 
-## Erster Abschnitt: Finanzierungsgrundsatz und
-Lagebericht
+zu bestimmen.
+
+## Erster Abschnitt: Finanzierungsgrundsatz und Lagebericht
 
 ### § 66 — Finanzierungsgrundsatz
 
@@ -770,12 +1211,27 @@ Lagebericht
 
 Der monatliche Beitrag für ein Kalenderjahr ergibt sich, indem der Beitragssatz in der allgemeinen Rentenversicherung dieses Jahres, das der Ermittlung dieses Beitragssatzes zugrunde gelegte voraussichtliche Durchschnittsentgelt in der allgemeinen Rentenversicherung und der Wert 0,0346 miteinander vervielfältigt werden. Der Beitrag wird auf volle Euro aufgerundet. Er wird vom Bundesministerium für Arbeit und Soziales im Bundesgesetzblatt bekannt gemacht. Für mitarbeitende Familienangehörige beträgt der Beitrag die Hälfte des Beitrags eines Landwirts.
 
+> (+++ Hinweis: Zur Höhe des Betrages nach Satz 3
+> 
+> für das Kalenderjahr 2020 vgl. Bek. v. 17.12.2019 I 2869 (ALBeitrBek 2020)
+> 
+> für das Kalenderjahr 2021 vgl. Bek. v. 9.12.2020 I 2765 (ALBeitrBek 2021)
+> 
+> für das Kalenderjahr 2022 vgl. Bek. v. 2.12.2021 I 5202 (ALBeitrBek 2022)
+> 
+> für das Kalenderjahr 2023 vgl. Bek. v. 17.11.2022 I 2135 (ALBeitrBek 2023)
+> 
+> für das Kalenderjahr 2024 vgl. Bek. v. 23.11.2023 I Nr. 342 (ALBeitrBek 2024)
+> 
+> für das Kalenderjahr 2025 vgl. Bek. v. 5.12.2024 I Nr. 404 (ALBeitrBek 2025)
+> 
+> für das Kalenderjahr 2026 vgl. Bek. v. 5.12.2025 I Nr. 316 (ALBeitrBek 2026) +++)
+
 ### § 69 — (weggefallen)
 
 -
 
-## Zweiter Unterabschnitt: Verteilung der
-Beitragslast und Zahlung der Beiträge
+## Zweiter Unterabschnitt: Verteilung der Beitragslast und Zahlung der Beiträge
 
 ### § 70 — Verteilung der Beitragslast und Zahlung der Beiträge
 
@@ -785,14 +1241,15 @@ Beitragslast und Zahlung der Beiträge
 
 2. bei mitarbeitenden Familienangehörigen von dem Landwirt, in dessen Unternehmen sie tätig sind.
 
+Sind beide Ehegatten Landwirte, haften sie gesamtschuldnerisch. Die Beiträge werden unmittelbar an die landwirtschaftliche Alterskasse gezahlt; die Zahlung soll im Wege des Kontenabbuchungsverfahrens durchgeführt werden. Für den Tag der Zahlung, die zulässigen Zahlungsmittel und die Reihenfolge der Tilgung gelten die für den Gesamtsozialversicherungsbeitrag geltenden Bestimmungen entsprechend.
+
 (1a) (weggefallen)
 
 (2) Die landwirtschaftliche Alterskasse rechnet mit Beitragsansprüchen gegen Ansprüche auf einen Zuschuß zum Beitrag bis zur Höhe des Zahlbetrages auf.
 
 (3) Freiwillig Versicherte tragen ihre Beiträge selbst. Absatz 1 Satz 2 und 3 gilt.
 
-## Dritter Unterabschnitt: Fälligkeit und
-Wirksamkeit von Beiträgen
+## Dritter Unterabschnitt: Fälligkeit und Wirksamkeit von Beiträgen
 
 ### § 71 — Fälligkeit und Wirksamkeit von Beiträgen
 
@@ -810,8 +1267,7 @@ Wirksamkeit von Beiträgen
 
 (3) Sind Beiträge nach Absatz 1 gezahlt worden und ergeht eine Entscheidung zur Abänderung des Wertausgleichs nach der Scheidung, sind im Umfang der Abänderung zu viel gezahlte Beiträge unter Anrechnung gewährter Leistungen zurückzuzahlen.
 
-## Fünfter Unterabschnitt: Auskunfts- und
-Mitteilungspflichten
+## Fünfter Unterabschnitt: Auskunfts- und Mitteilungspflichten
 
 ### § 73 — Auskunfts- und Mitteilungspflichten
 
@@ -836,6 +1292,8 @@ Mitteilungspflichten
 8. die Anschrift der alleinigen oder der Hauptwohnung und
 
 9. die Staatsangehörigkeit.
+
+Die Datenstelle führt den Abgleich der ihr übermittelten Daten durch. Bei Eheschließung von Landwirten oder Empfängern einer Witwenrente oder Witwerrente übermittelt die Datenstelle das Datum der Eheschließung. § 196 Absatz 2a Satz 2 des Sechsten Buches Sozialgesetzbuch gilt für die Datenstelle mit der Maßgabe, dass die Daten erst gelöscht werden, nachdem der Abgleich nach den Sätzen 2 bis 4 erfolgt ist. Ist für nicht verheiratete Landwirte im Sinne des § 1 Absatz 2 sowie Empfänger einer Witwenrente oder Witwerrente eine Versicherungsnummer bei der Datenstelle der Rentenversicherung bisher nicht vergeben worden, ist dies zur Umsetzung des Abgleichs nach den Sätzen 2 bis 4 von der Datenstelle der Rentenversicherung nachzuholen. Der Datenstelle der Rentenversicherung werden hierfür vor dem Abgleich nach den Sätzen 2 bis 4 von der landwirtschaftlichen Alterskasse in einem automatisierten Verfahren die Angaben nach § 150 Absatz 2 Nummer 2 bis 4 und 6 des Sechsten Buches Sozialgesetzbuch übermittelt. Die Deutsche Rentenversicherung Bund legt das Verfahren zur Vergabe einer Versicherungsnummer in Fällen des Satzes 6 fest. Die landwirtschaftliche Alterskasse trägt die Kosten der Vergabe der Versicherungsnummer. Die Höhe der Kosten wird durch Vereinbarung zwischen der Deutschen Rentenversicherung Bund und der Sozialversicherung für Landwirtschaft, Forsten und Gartenbau geregelt.
 
 ## Sechster Unterabschnitt: (weggefallen)
 
@@ -865,8 +1323,7 @@ Beiträge werden auf Antrag erstattet
 
 Bei der Erstattung zu Unrecht entrichteter Beiträge nach § 26 des Vierten Buches Sozialgesetzbuch gilt § 76 Abs. 1 Satz 2 und Abs. 4 Satz 3 entsprechend; § 76 Abs. 3 gilt entsprechend, soweit zu Lasten der Anrechte aus den zu Unrecht entrichteten Beiträgen ein Versorgungsausgleich durchgeführt worden ist. Zu Unrecht entrichtete Beiträge, die bereits verjährt sind, gelten als zu Recht entrichtete Beiträge. § 26 Absatz 1 des Vierten Buches Sozialgesetzbuch findet keine Anwendung.
 
-## Erster Unterabschnitt: Beteiligung des
-Bundes
+## Erster Unterabschnitt: Beteiligung des Bundes
 
 ### § 78 — Beteiligung des Bundes
 
@@ -898,8 +1355,7 @@ Die Vorschriften dieses Abschnitts ergänzen die Vorschriften der vorangegangene
 
 ### § 83 — (weggefallen)
 
-## Zweiter Unterabschnitt: Versicherter
-Personenkreis
+## Zweiter Unterabschnitt: Versicherter Personenkreis
 
 ### § 84 — Versicherungspflicht
 
@@ -927,17 +1383,47 @@ Personenkreis
 
 1. vor dem 2. Januar 1945 geboren sind,
 
-2. bis zum 31. Dezember 1995 für 216 Kalendermonatea)Beiträge zur gesetzlichen Rentenversicherung gezahlt haben oderb)in der gesetzlichen Rentenversicherung nach § 5 Abs. 1 des Sechsten Buches Sozialgesetzbuch oder den vor dem 1. Januar 1992 geltenden entsprechenden rentenrechtlichen Vorschriften versicherungsfrei waren, nach § 6 Abs. 1 Nr. 1 bis 3 des Sechsten Buches Sozialgesetzbuch oder den vor dem 1. Januar 1992 geltenden entsprechenden rentenrechtlichen Vorschriften von der Versicherungspflicht befreit waren oder die Voraussetzungen für eine Befreiung von der Versicherungspflicht nach § 6 Abs. 1 Nr. 1 des Sechsten Buches Sozialgesetzbuch erfüllt hätten, wenn sie nach den Vorschriften der gesetzlichen Rentenversicherung versicherungspflichtig gewesen wären, oder Beiträge zur gesetzlichen Rentenversicherung gezahlt haben oder in der gesetzlichen Rentenversicherung nach § 5 Abs. 1 des Sechsten Buches Sozialgesetzbuch oder den vor dem 1. Januar 1992 geltenden entsprechenden rentenrechtlichen Vorschriften versicherungsfrei waren, nach § 6 Abs. 1 Nr. 1 bis 3 des Sechsten Buches Sozialgesetzbuch oder den vor dem 1. Januar 1992 geltenden entsprechenden rentenrechtlichen Vorschriften von der Versicherungspflicht befreit waren oder die Voraussetzungen für eine Befreiung von der Versicherungspflicht nach § 6 Abs. 1 Nr. 1 des Sechsten Buches Sozialgesetzbuch erfüllt hätten, wenn sie nach den Vorschriften der gesetzlichen Rentenversicherung versicherungspflichtig gewesen wären, oder
+2. bis zum 31. Dezember 1995 für 216 Kalendermonate
+
+a) Beiträge zur gesetzlichen Rentenversicherung gezahlt haben oder
+
+b) in der gesetzlichen Rentenversicherung nach § 5 Abs. 1 des Sechsten Buches Sozialgesetzbuch oder den vor dem 1. Januar 1992 geltenden entsprechenden rentenrechtlichen Vorschriften versicherungsfrei waren, nach § 6 Abs. 1 Nr. 1 bis 3 des Sechsten Buches Sozialgesetzbuch oder den vor dem 1. Januar 1992 geltenden entsprechenden rentenrechtlichen Vorschriften von der Versicherungspflicht befreit waren oder die Voraussetzungen für eine Befreiung von der Versicherungspflicht nach § 6 Abs. 1 Nr. 1 des Sechsten Buches Sozialgesetzbuch erfüllt hätten, wenn sie nach den Vorschriften der gesetzlichen Rentenversicherung versicherungspflichtig gewesen wären, oder
 
 3. vor dem 1. April 1996 mit einem öffentlichen oder privaten Versicherungsunternehmen für sich und ihre Hinterbliebenen einen Versicherungsvertrag für den Fall der Invalidität, des Todes und des Erlebens des 60. oder eines höheren Lebensjahres abgeschlossen haben und die Aufwendungen für diese Versicherung der Höhe des Beitrags zur Alterssicherung der Landwirte ohne Berücksichtigung von Zuschüssen zum Beitrag entsprechen.
+
+Satz 1 gilt nur, wenn Versicherte nach § 1 Abs. 3
+
+1. am 31. Dezember 1994 nicht beitragspflichtig waren,
+
+2. am 31. Dezember 1994 mit einem zu diesem Zeitpunkt in der Altershilfe für Landwirte beitragspflichtigen oder einem vor dem 1. Januar 1995 von der Beitragspflicht in der Altershilfe für Landwirte befreiten Landwirt verheiratet sind und
+
+3. die Befreiung bis zum 31. März 1996 bei der landwirtschaftlichen Alterskasse beantragen.
+
+Eine Wiedereinsetzung in den vorigen Stand ist ausgeschlossen.
 
 (4) Versicherte nach § 1 Abs. 3 sind ab 1. Januar 1995 von der Versicherungspflicht auch dann befreit, wenn sie
 
 1. vor dem 2. Januar 1945 geboren sind,
 
-2. bis zum 31. Dezember 1995 für 216 Kalendermonatea)Beiträge zur gesetzlichen Rentenversicherung gezahlt haben oderb)in der gesetzlichen Rentenversicherung nach § 5 Abs. 1 des Sechsten Buches Sozialgesetzbuch oder den vor dem 1. Januar 1992 geltenden entsprechenden rentenrechtlichen Vorschriften versicherungsfrei waren, nach § 6 Abs. 1 Nr. 1 bis 3 des Sechsten Buches Sozialgesetzbuch oder vor dem 1. Januar 1992 geltenden entsprechenden rentenrechtlichen Vorschriften von der Versicherungspflicht befreit waren oder die Voraussetzungen für eine Befreiung von der Versicherungspflicht nach § 6 Abs. 1 Nr. 1 des Sechsten Buches Sozialgesetzbuch erfüllt hätten, wenn sie nach den Vorschriften der gesetzlichen Rentenversicherung versicherungspflichtig gewesen wären, oder Beiträge zur gesetzlichen Rentenversicherung gezahlt haben oder in der gesetzlichen Rentenversicherung nach § 5 Abs. 1 des Sechsten Buches Sozialgesetzbuch oder den vor dem 1. Januar 1992 geltenden entsprechenden rentenrechtlichen Vorschriften versicherungsfrei waren, nach § 6 Abs. 1 Nr. 1 bis 3 des Sechsten Buches Sozialgesetzbuch oder vor dem 1. Januar 1992 geltenden entsprechenden rentenrechtlichen Vorschriften von der Versicherungspflicht befreit waren oder die Voraussetzungen für eine Befreiung von der Versicherungspflicht nach § 6 Abs. 1 Nr. 1 des Sechsten Buches Sozialgesetzbuch erfüllt hätten, wenn sie nach den Vorschriften der gesetzlichen Rentenversicherung versicherungspflichtig gewesen wären, oder
+2. bis zum 31. Dezember 1995 für 216 Kalendermonate
+
+a) Beiträge zur gesetzlichen Rentenversicherung gezahlt haben oder
+
+b) in der gesetzlichen Rentenversicherung nach § 5 Abs. 1 des Sechsten Buches Sozialgesetzbuch oder den vor dem 1. Januar 1992 geltenden entsprechenden rentenrechtlichen Vorschriften versicherungsfrei waren, nach § 6 Abs. 1 Nr. 1 bis 3 des Sechsten Buches Sozialgesetzbuch oder vor dem 1. Januar 1992 geltenden entsprechenden rentenrechtlichen Vorschriften von der Versicherungspflicht befreit waren oder die Voraussetzungen für eine Befreiung von der Versicherungspflicht nach § 6 Abs. 1 Nr. 1 des Sechsten Buches Sozialgesetzbuch erfüllt hätten, wenn sie nach den Vorschriften der gesetzlichen Rentenversicherung versicherungspflichtig gewesen wären, oder
 
 3. vor dem 1. April 1996 mit einem öffentlichen oder privaten Versicherungsunternehmen für sich und ihre Hinterbliebenen einen Versicherungsvertrag für den Fall der Invalidität, des Todes und des Erlebens des 60. oder eines höheren Lebensjahres abgeschlossen haben und die Aufwendungen für diese Versicherung der Höhe des Beitrags zur Alterssicherung der Landwirte ohne Berücksichtigung von Zuschüssen zum Beitrag entsprechen,
+
+und wenn
+
+1. sie ihren gewöhnlichen Aufenthalt im Beitrittsgebiet haben,
+
+2. der Sitz des Unternehmens der Landwirtschaft im Beitrittsgebiet liegt,
+
+3. sie am 31. Dezember 1994 mit einem Landwirt verheiratet waren, der am 31. Dezember 1994 nicht als Landwirt beitragspflichtig war und
+
+4. sie die Befreiung bis zum 31. März 1996 bei der landwirtschaftlichen Alterskasse beantragen.
+
+Eine Wiedereinsetzung in den vorigen Stand ist ausgeschlossen.
 
 (5) Personen, die vor dem 23. Dezember 1995 von der Versicherungspflicht nach den Absätzen 3 und 4 befreit worden sind, können bis zum 30. Juni 1996 erklären, daß die Befreiung von der Versicherungspflicht enden soll. Wird die Erklärung abgegeben, beseht Versicherungspflicht ab 1. Januar 1995.
 
@@ -965,8 +1451,7 @@ Sind die versicherungsrechtlichen Voraussetzungen für Leistungen zur medizinisc
 
 3. vor dem 1. Januar 1995 keine Beiträge zur Altershilfe für Landwirte gezahlt worden sind.
 
-## Vierter Unterabschnitt: Vorzeitige
-Wartezeiterfüllung
+## Vierter Unterabschnitt: Vorzeitige Wartezeiterfüllung
 
 ### § 87 — Vorzeitige Wartezeiterfüllung
 
@@ -974,16 +1459,75 @@ Die Vorschrift über die vorzeitige Wartezeiterfüllung findet nur Anwendung, we
 
 ### § 87a — Regelaltersrente
 
+Versicherte, die vor 1964 geboren sind, erreichen die Regelaltersgrenze abweichend von § 11 Abs. 3 mit Vollendung des nachstehenden Lebensalters in Jahren und Monaten:
+
+| Geburtsjahrgänge | maßgebende Regelaltersgrenze |  |
+| --- | --- | --- |
+| Jahre | Monate |  |
+| vor 1947 | 65 | 0 |
+| 1947 | 65 | 1 |
+| 1948 | 65 | 2 |
+| 1949 | 65 | 3 |
+| 1950 | 65 | 4 |
+| 1951 | 65 | 5 |
+| 1952 | 65 | 6 |
+| 1953 | 65 | 7 |
+| 1954 | 65 | 8 |
+| 1955 | 65 | 9 |
+| 1956 | 65 | 10 |
+| 1957 | 65 | 11 |
+| 1958 | 66 | 0 |
+| 1959 | 66 | 2 |
+| 1960 | 66 | 4 |
+| 1961 | 66 | 6 |
+| 1962 | 66 | 8 |
+| 1963 | 66 | 10. |
+
 ### § 87b — Vorzeitige Altersrente
 
+Bei Versicherten, die vor 1958 geboren sind, sind für die Ermittlung des Zeitpunktes, ab dem eine vorzeitige Altersrente nach § 12 Abs. 1 in Anspruch genommen werden kann, abweichend von § 11 Abs. 3 und § 87a folgende Regelaltersgrenzen zugrunde zu legen:
+
+| Geburtsjahrgänge Geburtsmonate | maßgebende Regelaltersgrenze |  |
+| --- | --- | --- |
+| Jahre | Monate |  |
+| vor 1957 | 65 | 0 |
+| 1957 |  |  |
+| Januar | 65 | 1 |
+| Februar | 65 | 2 |
+| März | 65 | 3 |
+| April | 65 | 4 |
+| Mai | 65 | 5 |
+| Juni | 65 | 6 |
+| Juli | 65 | 7 |
+| August | 65 | 8 |
+| September | 65 | 9 |
+| Oktober | 65 | 10 |
+| November und Dezember | 65 | 11. |
+
 ### § 87c — Vorzeitige Altersrente für langjährig Versicherte
+
+Versicherte, die vor 1964 geboren sind und insgesamt 45 Jahre Zeiten nach § 23 Absatz 8 Satz 2 zweiter Halbsatz zurückgelegt haben, können die vorzeitige Altersrente abweichend von § 12 Absatz 2 frühestens mit Vollendung des nachstehenden Lebensalters in Jahren und Monaten in Anspruch nehmen:
+
+| Geburtsjahrgänge | Jahre | Monate |
+| --- | --- | --- |
+| vor 1953 | 63 | 0 |
+| 1953 | 63 | 2 |
+| 1954 | 63 | 4 |
+| 1955 | 63 | 6 |
+| 1956 | 63 | 8 |
+| 1957 | 63 | 10 |
+| 1958 | 64 | 0 |
+| 1959 | 64 | 2 |
+| 1960 | 64 | 4 |
+| 1961 | 64 | 6 |
+| 1962 | 64 | 8 |
+| 1963 | 64 | 10. |
 
 ### § 87d — Waisenrente
 
 § 304 Absatz 2 des Sechsten Buches Sozialgesetzbuch gilt entsprechend.
 
-## Erster Titel: Renten wegen Alters und Renten wegen 
-Todes
+## Erster Titel: Renten wegen Alters und Renten wegen Todes
 
 ### § 88 — Rente an frühere Ehegatten
 
@@ -993,7 +1537,17 @@ Anspruch auf Witwen- oder Witwerrente besteht nach dem Tode des versicherten Lan
 
 2. der frühere Ehegatte nicht wieder geheiratet hat, und
 
-3. a)der frühere Ehegatte erwerbsgemindert nach den Vorschriften des Sechsten Buches Sozialgesetzbuch ist und der verstorbene frühere Ehegatte für fünf Jahre auf die Wartezeit für eine Rente an Landwirte anrechenbare Beiträge an die landwirtschaftliche Alterskasse gezahlt hat oderb)die Ehe vor Vollendung des 65. Lebensjahres des verstorbenen Landwirts geschlossen war und der Verstorbeneaa)Anspruch auf Altersrente hatte oderbb)Anspruch auf Rente wegen Erwerbsminderung hatte oderc)der frühere Ehegatte als Frau das 60. Lebensjahr oder als Mann das 65. Lebensjahr vollendet hat und der verstorbene frühere Ehegatte für 15 Jahre auf die Wartezeit für eine Rente an Landwirte anrechenbare Beiträge an die landwirtschaftliche Alterskasse gezahlt hat. der frühere Ehegatte erwerbsgemindert nach den Vorschriften des Sechsten Buches Sozialgesetzbuch ist und der verstorbene frühere Ehegatte für fünf Jahre auf die Wartezeit für eine Rente an Landwirte anrechenbare Beiträge an die landwirtschaftliche Alterskasse gezahlt hat oder die Ehe vor Vollendung des 65. Lebensjahres des verstorbenen Landwirts geschlossen war und der Verstorbeneaa)Anspruch auf Altersrente hatte oderbb)Anspruch auf Rente wegen Erwerbsminderung hatte oder Anspruch auf Altersrente hatte oder Anspruch auf Rente wegen Erwerbsminderung hatte oder der frühere Ehegatte als Frau das 60. Lebensjahr oder als Mann das 65. Lebensjahr vollendet hat und der verstorbene frühere Ehegatte für 15 Jahre auf die Wartezeit für eine Rente an Landwirte anrechenbare Beiträge an die landwirtschaftliche Alterskasse gezahlt hat.
+3. a) der frühere Ehegatte erwerbsgemindert nach den Vorschriften des Sechsten Buches Sozialgesetzbuch ist und der verstorbene frühere Ehegatte für fünf Jahre auf die Wartezeit für eine Rente an Landwirte anrechenbare Beiträge an die landwirtschaftliche Alterskasse gezahlt hat oder
+
+b) die Ehe vor Vollendung des 65. Lebensjahres des verstorbenen Landwirts geschlossen war und der Verstorbene
+
+aa) Anspruch auf Altersrente hatte oder
+
+bb) Anspruch auf Rente wegen Erwerbsminderung hatte oder
+
+c) der frühere Ehegatte als Frau das 60. Lebensjahr oder als Mann das 65. Lebensjahr vollendet hat und der verstorbene frühere Ehegatte für 15 Jahre auf die Wartezeit für eine Rente an Landwirte anrechenbare Beiträge an die landwirtschaftliche Alterskasse gezahlt hat.
+
+Satz 1 gilt auch nach einer Wiederheirat, wenn diese Ehe aufgelöst oder für nichtig erklärt ist. Der Anspruch auf Witwen- oder Witwerrente besteht auch, wenn das Unternehmen des verstorbenen Landwirts von dessen Witwe oder Witwer weitergeführt wird.
 
 ## Zweiter Titel: Hinzuverdienstgrenze
 
@@ -1013,7 +1567,11 @@ Bestand am 31. Dezember 1994 Anspruch auf ein vorzeitiges Altersgeld, das späte
 
 (4) Ein Anspruch auf Witwen- oder Witwerrente besteht unter den sonstigen Voraussetzungen des bis zum 31. Dezember 1994 geltenden Rechts auch dann, wenn für weniger als fünf Jahre Beiträge gezahlt sind und
 
-1. der Verstorbene vor dem 1. April 1968a)Landwirt im Saarland war undb)erwerbsunfähig nach dem bis zum 31. Dezember 2000 geltenden Recht geworden war sowie Landwirt im Saarland war und erwerbsunfähig nach dem bis zum 31. Dezember 2000 geltenden Recht geworden war sowie
+1. der Verstorbene vor dem 1. April 1968
+
+a) Landwirt im Saarland war und
+
+b) erwerbsunfähig nach dem bis zum 31. Dezember 2000 geltenden Recht geworden war sowie
 
 2. für die Zeit, in der er nach dem 31. März 1963 Landwirt im Saarland war, Beiträge gezahlt sind.
 
@@ -1037,12 +1595,17 @@ Die Wartezeit von 15 Jahren gilt für Versicherte nach § 1 Abs. 3 als erfüllt,
 
 ## Vierter Titel: Rentenrechtliche Zeiten
 
-### § 92 — Beitragszeiten von Ehegatten und mitarbeitenden
-Familienangehörigen
+### § 92 — Beitragszeiten von Ehegatten und mitarbeitenden Familienangehörigen
 
 (1) Für den Ehegatten gelten für die Ehezeit in der Zeit vom 1. Oktober 1957 bis 31. Dezember 1994, für die der andere Ehegatte Beiträge als Landwirt nach § 14 des Gesetzes über eine Altershilfe für Landwirte gezahlt hat, Beiträge als gezahlt, soweit diese Zeiten nicht vor Vollendung des 18. Lebensjahres des Ehegatten liegen und für den Ehegatten nicht bereits mit anrechenbaren Beitragszeiten als Landwirt belegt sind und sofern
 
-1. der Ehegatte nach dem 1. Januar 1930 geboren ist und, wenn der andere Ehegatte am 1. Januar 1995 Landwirt nach § 1 Abs. 2 ist,a)für Januar 1995 Pflichtbeiträge gezahlt, b)am 1. Januar 1995 nach dem zu diesem Zeitpunkt geltenden Recht unabhängig von der jeweiligen Arbeitsmarktlage erwerbsunfähig war oder c)am 1. Januar 1995 von dem anderen Ehegatten getrennt lebt, für Januar 1995 Pflichtbeiträge gezahlt, am 1. Januar 1995 nach dem zu diesem Zeitpunkt geltenden Recht unabhängig von der jeweiligen Arbeitsmarktlage erwerbsunfähig war oder am 1. Januar 1995 von dem anderen Ehegatten getrennt lebt,
+1. der Ehegatte nach dem 1. Januar 1930 geboren ist und, wenn der andere Ehegatte am 1. Januar 1995 Landwirt nach § 1 Abs. 2 ist,
+
+a) für Januar 1995 Pflichtbeiträge gezahlt,
+
+b) am 1. Januar 1995 nach dem zu diesem Zeitpunkt geltenden Recht unabhängig von der jeweiligen Arbeitsmarktlage erwerbsunfähig war oder
+
+c) am 1. Januar 1995 von dem anderen Ehegatten getrennt lebt,
 
 2. die Ehe am 31. Dezember 1994 bestanden hat,
 
@@ -1053,6 +1616,8 @@ Familienangehörigen
 5. die Beitragszeiten des Landwirts nach § 90 Abs. 1 berücksichtigt werden und
 
 6. der Ehegatte bis zum Rentenbeginn oder vor dem 1. Januar 2001 nicht nach § 3 Abs. 1 Nr. 1 von der Versicherungspflicht befreit worden ist.
+
+Beiträge gelten längstens bis zu dem Zeitpunkt als gezahlt, zu dem der Ehegatte nach dem bis zum 31. Dezember 2000 geltenden Recht unabhängig von der jeweiligen Arbeitsmarktlage erwerbsunfähig geworden ist. Für Zeiten im Saarland vor dem 1. April 1963 steht die Bewirtschaftung eines Unternehmens der Landwirtschaft nach § 1 Abs. 2 der Zahlung von Beiträgen zur Altershilfe für Landwirte gleich. Beiträge, die bei Stillegung des landwirtschaftlichen Unternehmens nach den Vorschriften des Gesetzes über die Förderung der Einstellung der landwirtschaftlichen Erwerbstätigkeit gezahlt sind, gelten bei Anwendung von Satz 1 nicht als Beiträge als Landwirt.
 
 (2) Beitragszeiten nach Absatz 1 gelten als Zeiten einer Versicherung nach § 1 Abs. 3; für diese Zeiten ist § 90 Abs. 1 bis 5 nicht anzuwenden. Diese Zeiten sowie Zurechnungszeiten nach § 19 werden bei Eintritt von Erwerbsunfähigkeit im Sinne des bis zum 31. Dezember 2000 geltenden Rechts oder Vollendung des 65. Lebensjahres bis einschließlich 1995 zu 65 vom Hundert, im Jahre 1996 zu 80 vom Hundert, im Jahre 1997 und später zu 100 vom Hundert bei der Rentenberechnung berücksichtigt; wird eine vorzeitige Altersrente in Anspruch genommen, ist das Jahr maßgebend, in dem die Rente beginnt. Ist innerhalb von 24 Kalendermonaten vor dem Beginn einer Altersrente eine Rente wegen Erwerbsminderung in Anspruch genommen worden, ist das Jahr maßgebend, in dem die Erwerbsunfähigkeit im Sinne des bis zum 31. Dezember 2000 geltenden Rechts eingetreten ist. Ist eine Witwen- oder Witwerrente für einen Berechtigten festzustellen, von dem Beitragsjahre nach den Absätzen 1 und 3 für den Verstorbenen nicht anzurechnen gewesen sind, oder ist für den Berechtigten eine Waisenrente festzustellen, ist für die Anrechnung der Beitragsjahre nach den Absätzen 1 und 3 der Zeitpunkt des Beginns der Rente an den verstorbenen Ehegatten maßgebend.
 
@@ -1080,6 +1645,8 @@ Familienangehörigen
 
 2. in der Zeit vom 1. Januar 1986 bis 31. Dezember 1994 in der Altershilfe für Landwirte als mitarbeitende Familienangehörige versichert waren,
 
+gelten für Zeiten vom 1. Mai 1980 bis 31. Dezember 1985 für jeden Kalendermonat, in dem sie mitarbeitende Familienangehörige waren, Beiträge als gezahlt.
+
 (6) Die Absätze 1 und 3 sind nicht anzuwenden, wenn eine Witwen- oder Witwerrente oder Überbrückungsgeld für den Landwirt, dessen Beitragsjahre dem verstorbenen Ehegatten nach den Absätzen 1 und 3 anzurechnen gewesen sind, festzustellen ist.
 
 ### § 92a — Zurechnungszeit
@@ -1088,12 +1655,28 @@ Familienangehörigen
 
 (2) Beginnt eine Rente wegen Erwerbsminderung im Jahr 2019 oder verstirbt die versicherte Person bei einer Rente wegen Todes im Jahr 2019, endet die Zurechnungszeit mit Vollendung des 65. Lebensjahres und acht Monaten.
 
+(3) Beginnt eine Rente wegen Erwerbsminderung nach dem 31. Dezember 2019 und vor dem 1. Januar 2031 oder verstirbt die versicherte Person bei einer Rente wegen Todes nach dem 31. Dezember 2019 und vor dem 1. Januar 2031, wird das Ende der Zurechnungszeit wie folgt angehoben:
+
+| Bei Beginn der Rente oder bei Tod der Versicherten im Jahr | Anhebung um Monate | auf Alter |  |
+| --- | --- | --- | --- |
+| Jahre | Monate |  |  |
+| 2020 | 1 | 65 | 9 |
+| 2021 | 2 | 65 | 10 |
+| 2022 | 3 | 65 | 11 |
+| 2023 | 4 | 66 | 0 |
+| 2024 | 5 | 66 | 1 |
+| 2025 | 6 | 66 | 2 |
+| 2026 | 7 | 66 | 3 |
+| 2027 | 8 | 66 | 4 |
+| 2028 | 10 | 66 | 6 |
+| 2029 | 12 | 66 | 8 |
+| 2030 | 14 | 66 | 10 |
+
 (4) Die Zurechnungszeit endet spätestens mit dem Erreichen der Regelaltersgrenze nach § 87a.
 
 (5) Hat die verstorbene versicherte Person zum Zeitpunkt des Todes Anspruch auf eine Rente wegen Erwerbsminderung, ist bei einer nachfolgenden Rente wegen Todes eine Zurechnungszeit nur insoweit zu berücksichtigen, wie sie in der vorangegangenen Rente wegen Erwerbsminderung angerechnet wurde.
 
-## Sechster Unterabschnitt: Berechnung der
-Renten
+## Sechster Unterabschnitt: Berechnung der Renten
 
 ### § 93 — Berechnung der Renten
 
@@ -1103,7 +1686,9 @@ Renten
 
 1. sie nach § 90 nicht auf die Wartezeit angerechnet werden,
 
-2. a)nach dem letztmaligen, vor dem 1. Januar 1995 erfolgten Fortfall der Beitragspflicht für weniger als 15 Jahre Beiträge ohne Berücksichtigung von Beträgen als mitarbeitender Familienangehöriger an die landwirtschaftliche Alterskasse gezahlt wurden und eine Altersrente festzustellen ist oderb)nach dem letztmaligen, vor dem 1. Januar 1995 erfolgten Fortfall der Beitragspflicht vom Verstorbenen für weniger als 5 Jahre Beiträge ohne Berücksichtigung von Beiträgen als mitarbeitender Familienangehöriger an die landwirtschaftliche Alterskasse gezahlt wurden und eine Witwen- oder Witwerrente oder eine Rente wegen Erwerbsminderung festzustellen ist und nach dem letztmaligen, vor dem 1. Januar 1995 erfolgten Fortfall der Beitragspflicht für weniger als 15 Jahre Beiträge ohne Berücksichtigung von Beträgen als mitarbeitender Familienangehöriger an die landwirtschaftliche Alterskasse gezahlt wurden und eine Altersrente festzustellen ist oder nach dem letztmaligen, vor dem 1. Januar 1995 erfolgten Fortfall der Beitragspflicht vom Verstorbenen für weniger als 5 Jahre Beiträge ohne Berücksichtigung von Beiträgen als mitarbeitender Familienangehöriger an die landwirtschaftliche Alterskasse gezahlt wurden und eine Witwen- oder Witwerrente oder eine Rente wegen Erwerbsminderung festzustellen ist und
+2. a) nach dem letztmaligen, vor dem 1. Januar 1995 erfolgten Fortfall der Beitragspflicht für weniger als 15 Jahre Beiträge ohne Berücksichtigung von Beträgen als mitarbeitender Familienangehöriger an die landwirtschaftliche Alterskasse gezahlt wurden und eine Altersrente festzustellen ist oder
+
+b) nach dem letztmaligen, vor dem 1. Januar 1995 erfolgten Fortfall der Beitragspflicht vom Verstorbenen für weniger als 5 Jahre Beiträge ohne Berücksichtigung von Beiträgen als mitarbeitender Familienangehöriger an die landwirtschaftliche Alterskasse gezahlt wurden und eine Witwen- oder Witwerrente oder eine Rente wegen Erwerbsminderung festzustellen ist und
 
 3. vor dem 1. Januar 1995 ein Beitrag als mitarbeitender Familienangehöriger gezahlt wurde.
 
@@ -1121,6 +1706,33 @@ Renten
 
 (2) Bei Versicherten, die eine vorzeitige Altersrente nach § 12 Abs. 1 nach Maßgabe von § 87b in Anspruch nehmen können, ist bei der Berechnung dieser Rente der Abschlag nach § 23 Abs. 8 unter Anwendung der in § 87b genannten Regelaltersgrenze zu ermitteln.
 
+(3) Beginnt eine Rente wegen Erwerbsminderung vor 2024 oder sind bei einer Rente wegen Todes die Versicherten vor 2024 verstorben, tritt bei der Berechnung der Abschläge bei diesen Renten nach § 23 Abs. 8 Satz 1 Nr. 1 und 2 und bei der Berechnung der Verminderung der Abschläge nach § 23 Abs. 10 Satz 1 Nr. 1 an die Stelle des 65. Lebensjahres die folgende Altersgrenze:
+
+| Rentenbeginn/Todeszeitpunkt | maßgebende Altersgrenze |  |  |
+| --- | --- | --- | --- |
+| Jahr | Monat | Jahre | Monate |
+| vor 2012 |  | 63 | 0 |
+| 2012 |  |  |  |
+|  | Januar | 63 | 1 |
+|  | Februar | 63 | 2 |
+|  | März | 63 | 3 |
+|  | April | 63 | 4 |
+|  | Mai | 63 | 5 |
+|  | Juni bis Dezember | 63 | 6 |
+| 2013 |  | 63 | 7 |
+| 2014 |  | 63 | 8 |
+| 2015 |  | 63 | 9 |
+| 2016 |  | 63 | 10 |
+| 2017 |  | 63 | 11 |
+| 2018 |  | 64 | 0 |
+| 2019 |  | 64 | 2 |
+| 2020 |  | 64 | 4 |
+| 2021 |  | 64 | 6 |
+| 2022 |  | 64 | 8 |
+| 2023 |  | 64 | 10. |
+
+An die Stelle des 62. Lebensjahres tritt bei der Berechnung der Verminderung der Abschläge nach § 23 Abs. 10 Satz 1 Nr. 1 in den in Satz 1 genannten Fällen jeweils die um 36 Kalendermonate geminderte Altersgrenze nach Satz 1. In den in Satz 1 genannten Fällen berechnen sich die Abschläge nach § 23 Abs. 8 Satz 4, wenn für insgesamt 35 Jahre Zeiten nach § 23 Abs. 8 Satz 2 Nr. 1 bis 3 zurückgelegt sind.
+
 ## Erster Unterabschnitt: Grundsatz
 
 ### § 94 — Grundsatz
@@ -1134,6 +1746,8 @@ Renten
 3. innerhalb von 24 Monaten nach Ende des Bezugs einer Rente aus eigener Versicherung des Verstorbenen eine Hinterbliebenenrente festzustellen oder
 
 4. innerhalb vom 24 Monaten nach Ende des Bezugs einer Hinterbliebenenrente erneut eine solche Rente festzustellen,
+
+ist mindestens die Steigerungszahl zugrunde zu legen, die sich bei Anwendung der bei Feststellung der bisherigen Rente geltenden Vorschriften ergeben würde.
 
 (2) Durch dieses Gesetz aufgehobene und ersetzte Vorschriften sind auch nach dem Zeitpunkt ihrer Aufhebung noch auf den bis dahin bestehenden Anspruch anzuwenden, wenn der Anspruch bis zum Ablauf von drei Kalendermonaten nach der Aufhebung geltend gemacht wird.
 
@@ -1155,15 +1769,13 @@ Renten
 
 (6) Die Absätze 1 bis 4 gelten nicht, soweit in den folgenden Vorschriften etwas anderes bestimmt ist.
 
-## Zweiter Unterabschnitt: Leistungen zur
-Teilhabe
+## Zweiter Unterabschnitt: Leistungen zur Teilhabe
 
 ### § 95 — Leistungen zur Teilhabe
 
 Für Leistungen zur Teilhabe sind bis zum Ende der Leistungen die Vorschriften weiter anzuwenden, die im Zeitpunkt der Antragstellung oder, wenn den Leistungen ein Antrag nicht vorausging, der Inanspruchnahme galten.
 
-## Dritter Unterabschnitt: Anspruchsvoraussetzungen
-für einzelne Renten
+## Dritter Unterabschnitt: Anspruchsvoraussetzungen für einzelne Renten
 
 ### § 95a — Renten wegen Erwerbsunfähigkeit und wegen Todes
 
@@ -1179,11 +1791,37 @@ für einzelne Renten
 
 2. die Ehe vor Vollendung seines 65. Lebensjahres geschlossen war.
 
+Im Saarland tritt an die Stelle des 1. Oktober 1957 der 1. April 1963.
+
 (2) Bestand am 31. Dezember 2000 Anspruch auf eine Witwen- oder Witwerrente wegen Erwerbsunfähigkeit, besteht der Anspruch weiter, solange Erwerbsunfähigkeit nach dem am 31. Dezember 2000 geltenden Recht vorliegt.
 
 (3) Anspruch auf Witwen- oder Witwerrente haben bei Erfüllung der sonstigen Voraussetzungen auch Witwen oder Witwer, die am 31. Dezember 2000 bereits erwerbsunfähig waren und dies ununterbrochen sind.
 
 (4) § 14 Abs. 1 Satz 2 findet keine Anwendung, wenn die Ehe vor dem 1. Januar 2002 geschlossen wurde.
+
+(5) Ist der Versicherte vor 2029 verstorben, besteht Anspruch auf Witwenrente oder Witwerrente abweichend von § 14 Abs. 1 Satz 1 Nr. 4 Buchstabe b ab Vollendung des nachstehenden Lebensalters in Jahren und Monaten:
+
+| Todesjahr des Versicherten | maßgebendes Lebensalter |  |
+| --- | --- | --- |
+| Jahre | Monate |  |
+| vor 2012 | 45 | 0 |
+| 2012 | 45 | 1 |
+| 2013 | 45 | 2 |
+| 2014 | 45 | 3 |
+| 2015 | 45 | 4 |
+| 2016 | 45 | 5 |
+| 2017 | 45 | 6 |
+| 2018 | 45 | 7 |
+| 2019 | 45 | 8 |
+| 2020 | 45 | 9 |
+| 2021 | 45 | 10 |
+| 2022 | 45 | 11 |
+| 2023 | 46 | 0 |
+| 2024 | 46 | 2 |
+| 2025 | 46 | 4 |
+| 2026 | 46 | 6 |
+| 2027 | 46 | 8 |
+| 2028 | 46 | 10. |
 
 ## Vierter Unterabschnitt: Rentenhöhe
 
@@ -1198,6 +1836,8 @@ für einzelne Renten
 3. ein Anspruch auf vorzeitige Altersrente nach § 12 Abs. 1 besteht oder
 
 4. eine Rente wegen teilweiser Erwerbsminderung oder eine Witwen- oder Witwerrente wegen teilweiser Erwerbsminderung zu ermitteln ist.
+
+Vollendet der Bezieher einer vorzeitigen Altersrente nach § 12 Abs. 1 vor dem 1. Juni 2009 das 65. Lebensjahr, wird eine Rente nach dem am 31. Dezember 1994 geltenden Recht ermittelt, soweit die sonstigen Voraussetzungen vorliegen.
 
 (2) Ist der Landwirt verheiratet und hat sein Ehegatte Anspruch auf eine Rente, gilt der Landwirt bei der Ermittlung einer Rente nach dem am 31. Dezember 1994 geltenden Recht als unverheiratet.
 
@@ -1237,7 +1877,13 @@ für einzelne Renten
 
 2. mit den nach § 90 Abs. 2 anrechenbaren Beiträgen des verstorbenen Ehegatten sowie den Beiträgen, die der hinterbliebene Ehegatte nach dem Tod des anderen Ehegatten gezahlt hat, für 15 Jahre Beiträge an die landwirtschaftliche Alterskasse gezahlt sind und
 
-3. die Witwe oder der Witwer Beiträge nach diesem Gesetz nicht zahlt unda)die Wartezeit von 15 Jahren bis zum Erreichen der Regelaltersgrenze nicht mehr erfüllen kann und eine Rente wegen Erwerbsminderung nicht bezieht oderb)die Wartezeit von 15 Jahren nicht erfüllt hat, eine Rente wegen Erwerbsminderung nicht bezieht und Zeiten nach § 17 Abs. 1 S 2 nicht zurücklegt. die Wartezeit von 15 Jahren bis zum Erreichen der Regelaltersgrenze nicht mehr erfüllen kann und eine Rente wegen Erwerbsminderung nicht bezieht oder die Wartezeit von 15 Jahren nicht erfüllt hat, eine Rente wegen Erwerbsminderung nicht bezieht und Zeiten nach § 17 Abs. 1 S 2 nicht zurücklegt.
+3. die Witwe oder der Witwer Beiträge nach diesem Gesetz nicht zahlt und
+
+a) die Wartezeit von 15 Jahren bis zum Erreichen der Regelaltersgrenze nicht mehr erfüllen kann und eine Rente wegen Erwerbsminderung nicht bezieht oder
+
+b) die Wartezeit von 15 Jahren nicht erfüllt hat, eine Rente wegen Erwerbsminderung nicht bezieht und Zeiten nach § 17 Abs. 1 S 2 nicht zurücklegt.
+
+Als Steigerungszahl wird der Umrechnungsfaktor (Anlage 2) zugrunde gelegt, der unter Einbeziehung aller nach dem Tod des Versicherten von der Witwe oder dem Witwer zurückgelegten vollen Beitragsjahre maßgebend ist.
 
 (4) Für eine Rente, die spätestens innerhalb von 24 Kalendermonaten nach Ende des Bezugs einer am 31. Dezember 1994 geleisteten Rente beginnt, gilt § 97 Abs. 1 bis 6 und 8 mit der Maßgabe, daß der Abschmelzungsfaktor 1 ist. Dies gilt auch, wenn eine am 31. Dezember 1994 geleistete Rente oder eine Rente nach Satz 1 neu festzustellen ist.
 
@@ -1246,6 +1892,8 @@ für einzelne Renten
 1. Witwen- oder Witwerrente oder
 
 2. Waisenrente,
+
+gilt hierfür § 97 Abs. 1, 6 und 8 mit der Maßgabe, daß der Abschmelzungsfaktor 1 ist. Dies gilt auch, wenn eine Rente nach Satz 1 neu festzustellen ist.
 
 (6) Traf im Jahr 1994 eine laufende Geldleistung mit Einkommen zusammen, sind die für dieses Jahr anzuwendenden Vorschriften über das Zusammentreffen von Renten mit Einkommen für die Zeit des Bezugs der Rente weiter anzuwenden. Dabei tritt an die Stelle der Anwendung des § 3b Abs. 1 Buchstabe e, § 4 Abs. 5 Satz 1 und § 10 Abs. 6a des Gesetzes über eine Altershilfe für Landwirte in der am 31. Dezember 1994 geltenden Fassung die Anwendung des § 106 Absatz 2; § 106 Abs. 5 bleibt unberührt. Die Sätze 1 und 2 gelten entsprechend, wenn im Jahr 1994 ein Hinterbliebenengeld wegen des Zusammentreffens mit Einkommen nicht gezahlt worden ist.
 
@@ -1289,6 +1937,8 @@ für einzelne Renten
 
 2. eine Hinterbliebenenrente folgt, bei der keine Zurechnungszeit nach § 19 Absatz 4 oder nach § 92a Absatz 5 eine Zurechnungszeit nur in begrenztem Umfang zu berücksichtigen ist.
 
+Dies gilt nicht, soweit der Steigerungszahlzuschlag auf Zeiten beruht, die nach § 92 Absatz 6 bei der weiteren Rente nach Satz 1 Nummer 1 oder 2 nicht zu berücksichtigen sind.
+
 ### § 100 — Begrenzung der Steigerungszahl
 
 (1) Die Steigerungszahl wird, soweit sie auf Zeiten nach § 92 Abs. 1 und sich hieran anschließende Zurechnungszeiten vor dem 1. Januar 1995 beruht, auf den halben Wert des Umrechnungsfaktors (Anlage 2) begrenzt (Grenzsteigerungszahl), der für unverheiratete Landwirte und die Anzahl an vollen Beitragsjahren maßgebend ist, die der Ehegatte des Berechtigten, dessen Beitragsjahre dem Berechtigten nach § 92 Abs. 1 anzurechnen sind, bis zum erstmaligen Rentenbeginn des Berechtigten, längstens bis zum Zeitpunkt der Auflösung oder Nichtigkeitserklärung der Ehe zurückgelegt hat. Hat der Ehegatte des Berechtigten bis zu dem in Satz 1 genannten Zeitpunkt weniger als 15 Beitragsjahre zurückgelegt und vor Rentenbeginn des Berechtigten nicht einen Anspruch auf Rente wegen Erwerbsminderung, wird die Grenzsteigerungszahl ermittelt, indem der halbe Wert des für unverheiratete Landwirte bis 15 Beitragsjahre maßgebenden Umrechnungsfaktors mit dem Verhältnis vervielfältigt wird, in dem die vom Ehegatten des Berechtigten bis zum erstmaligen Rentenbeginn des Berechtigten, längstens bis zum Zeitpunkt der Auflösung oder Nichtigkeitserklärung der Ehe zurückgelegte Anzahl an vollen Beitragsjahren zu 15 Beitragsjahren stehen. Hat der Berechtigte eine Rente wegen Erwerbsminderung bezogen und beginnt nicht unmittelbar nach Ende des Bezugs dieser Rente erneut eine Rente, ist bei Anwendung der Sätze 1 und 2 auf den letztmaligen Rentenbeginn des Berechtigten abzustellen.
@@ -1319,6 +1969,8 @@ In der Zeit bis zum 31. Dezember 2000 gelten für eine Rente wegen Erwerbsminder
 
 4. der Leistungsberechtigte im Beitrittsgebiet in der gesetzlichen Rentenversicherung als Landwirt nicht versicherungspflichtig ist.
 
+Die in Satz 1 genannten Beitragszeiten bleiben bei der Altersrente unberücksichtigt.
+
 ### § 104 — Höhe der Rente für frühere Ehegatten
 
 Eine Witwen- oder Witwerrente an frühere Ehegatten des Versicherten, deren Ehe mit dem verstorbenen Landwirt vor dem 1. Juli 1977 geschieden, aufgelöst oder für nichtig erklärt ist, wird wie eine Witwen- oder Witwerrente an den Ehegatten des Versicherten ermittelt. Es wird der Teil des ermittelten Betrages gezahlt, der dem Verhältnis der Dauer seiner Ehe mit dem Versicherten zu der Dauer der Ehen des Versicherten mit allen Berechtigten entspricht, höchstens jedoch der Anteil, der dem Verhältnis der in die Zeit der Ehe fallenden Zahl der Beiträge zu der Zahl der Monate, für die der verstorbene Landwirt insgesamt Beiträge gezahlt hat, entspricht. § 27 Abs. 2 gilt mit der Maßgabe, daß der Betrag der Witwen- oder Witwerrente höchstens um den an den früheren Ehegatten zu zahlenden Betrag gekürzt wird.
@@ -1335,8 +1987,7 @@ Für Witwenrenten und Witwerrenten mit einem Rentenartfaktor vor mindestens 0,6 
 
 ### § 105a — (weggefallen)
 
-## Fünfter Unterabschnitt: Zusammentreffen von
-Renten mit Einkommen
+## Fünfter Unterabschnitt: Zusammentreffen von Renten mit Einkommen
 
 ### § 106 — Zusammentreffen von Renten mit Einkommen
 
@@ -1347,6 +1998,22 @@ Renten mit Einkommen
 1. mit Arbeitsentgelt oder Arbeitseinkommen, das durchschnittlich im Monat drei Zehntel der für Monatsbezüge geltenden Beitragsbemessungsgrenze in der allgemeinen Rentenversicherung überschreitet, oder
 
 2. mit einem Anspruch auf Arbeitslosengeld oder Unterhaltsgeld nach dem Dritten Buch Sozialgesetzbuch oder Anspruch auf Krankengeld, Versorgungskrankengeld, Krankengeld der Soldatenentschädigung, Krankengeld der Sozialen Entschädigung nach § 47 des Vierzehnten Buches Sozialgesetzbuch, Verletztengeld oder Übergangsgeld gegenüber einem Sozialleistungsträger und sind diese Sozialleistungen auf der Grundlage eines Betrages berechnet, der drei Zehntel der für Monatsbezüge geltenden Beitragsbemessungsgrenze in der allgemeinen Rentenversicherung überschreitet,
+
+wird eine Rente nicht gezahlt. Dies gilt nicht, wenn
+
+1. für Zeiten nach Vollendung des 60. Lebensjahres der Witwe oder des 65. Lebensjahres des Witwers eine Witwen- oder Witwerrente bezogen wird und mit den nach § 90 Abs. 2 anrechenbaren Beiträgen des verstorbenen Ehegatten sowie den Beiträgen, die der hinterbliebene Ehegatte nach dem Tod des anderen Ehegatten gezahlt hat, für 15 Jahre Beiträge an die landwirtschaftliche Alterskasse gezahlt sind.
+
+2. eine Witwen- oder Witwerrente bezogen wird und der verstorbene Ehegatte im Zeitpunkt des Todes nach dem am 31. Dezember 1994 geltenden Recht Anspruch auf,
+
+a) Altersgeld oder
+
+b) vorzeitiges Altersgeld
+
+gehabt hätte und die Ehe vor Vollendung seines 65. Lebensjahres geschlossen war oder
+
+3. die Witwe oder der Witwer nach dem bis zum 31. Dezember 2000 geltenden Recht erwerbsunfähig ist.
+
+Trifft eine Rente an Witwen oder Witwer mit einer Rente aus der gesetzlichen Rentenversicherung oder der gesetzlichen Unfallversicherung oder Versorgungsbezügen nach beamtenrechtlichen Vorschriften oder Grundsätzen zusammen, werden diese Renten oder Bezüge bis zur Höhe eines Viertels der Rente an Witwen oder Witwer angerechnet; Satz 2 Nr. 1 und Nr. 2 Buchstabe a ist anzuwenden.
 
 (3) (weggefallen)
 
@@ -1370,11 +2037,21 @@ Renten mit Einkommen
 
 7. Überbrückungsgeld nach § 38 bezogen wird.
 
+Der Anspruch ruht während der Zeit,
+
+1. für die ein Anspruch auf Krankengeld, Versorgungskrankengeld, Krankengeld der Soldatenentschädigung, Krankengeld der Sozialen Entschädigung nach § 47 des Vierzehnten Buches Sozialgesetzbuch, Verletztengeld oder Übergangsgeld von einem Sozialleistungsträger, auf Arbeitslosengeld oder Unterhaltsgeld nach dem Dritten Buch Sozialgesetzbuch oder auf vergleichbare Leistungen zuerkannt ist, wenn diese Sozialleistungen auf der Grundlage eines Betrages berechnet werden, der drei Zehntel der für Monatsbezüge geltenden Beitragsbemessungsgrenze in der allgemeinen Rentenversicherung überschreitet,
+
+2. in der Betriebs- oder Haushaltshilfe gestellt wird.
+
+Für die Dauer des auf den Sterbemonat des Landwirts folgenden Jahres gelten Satz 1 Nr. 5 und 6 sowie Satz 2 Nr. 1 nicht.
+
 (7) Bestand am 31. Dezember 2002 Anspruch auf eine Rente wegen Erwerbsminderung und dem Arbeitsentgelt oder Arbeitseinkommen aus einer Beschäftigung oder selbständigen Tätigkeit vergleichbares Einkommen mit Ausnahme von Vorruhestandsgeld, gilt für diese Rente dieses vergleichbare Einkommen bis zum 31. Dezember 2007 nicht als Hinzuverdienst.
 
 (8) Bestand am 31. Dezember 2018 Anspruch auf eine Rente wegen Erwerbsminderung, ist § 27a in der bis zum 31. Dezember 2018 geltenden Fassung anzuwenden.
 
 (9) (weggefallen)
+
+> § 106 Abs. 2 Satz 1 Nr. 2 Kursivdruck: IdF d. Art. 66 Nr. 2 G v. 24.3.1997 I 594 mWv 1.1.1998, d. Art. 46 Nr. 2 Buchst. a G v. 9.12.2004 I 3242 mWv 1.1.2005, d. Art. 54 Nr. 4 Buchst. a G v. 12.12.2019 I 2652 mWv 1.1.2024 (hinsichtlich der Kommata sinngemäß konsolidiert) u. d. Art. 85 Nr. 3 G v. 20.8.2021 I 3932 mWv 1.1.2025 § 106 Abs. 6 Satz 2 Nr. 1 Kursivdruck: IdF d. Art. 66 Nr. 2 G v. 24.3.1997 I 594 mWv 1.1.1998, d. Art. 46 Nr. 2 Buchst. b DBuchst. bb G v. 9.12.2004 I 3242 mWv 1.1.2005, d. Art. 54 Nr. 4 Buchst. b G v. 12.12.2019 I 2652 mWv 1.1.2024 (hinsichtlich der Kommata sinngemäß konsolidiert) u. d. Art. 85 Nr. 3 G v. 20.8.2021 I 3932 mWv 1.1.2025
 
 ### § 106a — Einkommensanrechnung auf Renten wegen Todes
 
@@ -1406,13 +2083,9 @@ Personen, die am 31. Dezember 1994 unabhängig von einer Tätigkeit als Landwirt
 
 Ein Anspruch auf Rentenauskunft besteht erst ab 1. Januar 1997.
 
-## Achter Unterabschnitt: Betriebs- und
-Haushaltshilfe oder sonstige Leistungen zur Aufrechterhaltung
-des Unternehmens der Landwirtschaft
+## Achter Unterabschnitt: Betriebs- und Haushaltshilfe oder sonstige Leistungen zur Aufrechterhaltung des Unternehmens der Landwirtschaft
 
-### § 109 — Betriebs- und Haushaltshilfe
-sowie sonstige Leistungen zur Aufrechterhaltung
-des Unternehmens der Landwirtschaft
+### § 109 — Betriebs- und Haushaltshilfe sowie sonstige Leistungen zur Aufrechterhaltung des Unternehmens der Landwirtschaft
 
 Für die Erbringung von Betriebs- oder Haushaltshilfe zur Aufrechterhaltung des Unternehmens der Landwirtschaft sind bis zum Ende der Leistungen die Vorschriften weiter anzuwenden, die im Zeitpunkt der Antragstellung oder, wenn den Leistungen ein Antrag nicht vorausging, der Inanspruchnahme galten.
 
@@ -1422,8 +2095,7 @@ Für die Erbringung von Betriebs- oder Haushaltshilfe zur Aufrechterhaltung des 
 
 -
 
-## Zehnter Unterabschnitt: Organisation und
-Datenschutz
+## Zehnter Unterabschnitt: Organisation und Datenschutz
 
 ### § 111 — (weggefallen)
 
@@ -1452,6 +2124,8 @@ a) für 180 Kalendermonate Beiträge als Landwirt an die landwirtschaftliche Alt
 b) als Landwirt oder unabhängig von einer Tätigkeit als Landwirt oder mitarbeitender Familienangehöriger nicht beitragspflichtig waren und
 
 c) mit den gezahlten Beiträgen bei Vollendung des 65. Lebensjahres einen Anspruch auf Rente wegen Alters nicht gehabt hätten,
+
+werden innerhalb einer Frist von zwei Jahren nach dem Ende der Beitragspflicht auf Antrag die Beiträge, die sie als Landwirt entrichtet haben, erstattet. § 76 Abs. 1 Satz 2 und Abs. 2 bis 4 ist anzuwenden.
 
 (2) Beiträge für Zeiten vor dem 1. Januar 1995 werden nicht erstattet, soweit am 31. Dezember 1994 keine Beiträge zur Altershilfe für Landwirte gezahlt wurden und nach dem am 31. Dezember 1994 geltenden Recht eine Erstattung von Beiträgen ausgeschlossen war.
 
@@ -1513,8 +2187,7 @@ Für die Durchführung der Bestimmungen über die Landabgaberente ist die landwi
 
 Die Aufwendungen für die Landabgaberente einschließlich der Verwaltungskosten trägt der Bund.
 
-## Vierter Abschnitt: Zuschuß zur Nachzahlung
-von Beiträgen für Landwirte zur gesetzlichen Rentenversicherung
+## Vierter Abschnitt: Zuschuß zur Nachzahlung von Beiträgen für Landwirte zur gesetzlichen Rentenversicherung
 
 ### § 128 — Versicherungsfreiheit
 
@@ -1534,4 +2207,198 @@ Personen, die einen Zuschuß zur Nachzahlung von Beiträgen für Landwirte zur g
 
 ### Anlage 2
 
+Fundstelle: BGBl. I 1994, 1924 - 1925, bzgl. der einzelnen Änderungen vgl. Fußnote.
+
+| A. | Umrechnungsfaktoren für Landwirte |  |
+| --- | --- | --- |
+| I. | Umrechnungsfaktoren für Unverheiratete (Ledige, Geschiedene und Verwitwete) |  |
+|  | Beitragsjahre | Umrechnungsfaktor |
+|  | bis 15 | 22,855691 |
+|  | 16 | 23,541667 |
+|  | 17 | 24,227642 |
+|  | 18 | 24,913618 |
+|  | 19 | 25,599593 |
+|  | 20 | 26,285569 |
+|  | 21 | 26,971545 |
+|  | 22 | 27,657520 |
+|  | 23 | 28,343496 |
+|  | 24 | 29,029472 |
+|  | 25 | 29,715447 |
+|  | 26 | 30,401423 |
+|  | 27 | 31,087398 |
+|  | 28 | 31,773374 |
+|  | 29 | 32,459350 |
+|  | 30 | 33,145325 |
+|  | 31 | 33,826220 |
+|  | 32 | 34,512195 |
+|  | 33 | 35,198171 |
+|  | 34 | 35,884146 |
+|  | 35 | 36,570122 |
+|  | 36 | 37,256098 |
+|  | 37 | 37,942073 |
+|  | 38 | 38,628049 |
+|  | 39 | 39,314024 |
+|  | 40 | 40,000000 |
+|  | 41 | 40,685976 |
+|  | 42 | 41,371951 |
+|  | 43 | 42,057927 |
+|  | 44 | 42,743902 |
+|  | 45 | 43,429878 |
+|  | 46 | 44,115854 |
+|  | 47 | 44,801829 |
+|  | 48 | 45,487805 |
+|  | 49 | 46,168699 |
+|  | 50 | 46,854675 |
+|  | 51 | 47,540850 |
+|  | 52 | 48,226626 |
+| II. | Umrechnungsfaktoren für Verheiratete |  |
+|  | Beitragsjahre | Umrechnungsfaktor |
+|  | bis 15 | 34,263211 |
+|  | 16 | 35,294715 |
+|  | 17 | 36,321138 |
+|  | 18 | 37,347561 |
+|  | 19 | 38,379065 |
+|  | 20 | 39,405488 |
+|  | 21 | 40,431911 |
+|  | 22 | 41,458333 |
+|  | 23 | 42,489837 |
+|  | 24 | 43,516260 |
+|  | 25 | 44,542683 |
+|  | 26 | 45,574187 |
+|  | 27 | 46,600610 |
+|  | 28 | 47,627033 |
+|  | 29 | 48,658537 |
+|  | 30 | 49,684959 |
+|  | 31 | 50,711382 |
+|  | 32 | 51,737805 |
+|  | 33 | 52,769309 |
+|  | 34 | 53,795732 |
+|  | 35 | 54,822154 |
+|  | 36 | 55,853659 |
+|  | 37 | 56,880081 |
+|  | 38 | 57,906504 |
+|  | 39 | 58,932927 |
+|  | 40 | 59,964431 |
+|  | 41 | 60,990854 |
+|  | 42 | 62,017276 |
+|  | 43 | 63,048780 |
+|  | 44 | 64,075203 |
+|  | 45 | 65,101626 |
+|  | 46 | 66,128049 |
+|  | 47 | 67,159553 |
+|  | 48 | 68,185976 |
+|  | 49 | 69,212398 |
+|  | 50 | 70,243902 |
+|  | 51 | 71,270325 |
+|  | 52 | 72,296748 |
+| B. | Umrechnungsfaktoren für mitarbeitende Familienangehörige |  |
+| I. | Umrechnungsfaktoren für Unverheiratete (Ledige, Geschiedene und Verwitwete) |  |
+|  | Beitragsjahre | Umrechnungsfaktor |
+|  | bis 15 | 11,427846 |
+|  | 16 | 11,770833 |
+|  | 17 | 12,113821 |
+|  | 18 | 12,456809 |
+|  | 19 | 12,799797 |
+|  | 20 | 13,142785 |
+|  | 21 | 13,485772 |
+|  | 22 | 13,828760 |
+|  | 23 | 14,171748 |
+|  | 24 | 14,514736 |
+|  | 25 | 14,857724 |
+|  | 26 | 15,200711 |
+|  | 27 | 15,543699 |
+|  | 28 | 15,886687 |
+|  | 29 | 16,229675 |
+|  | 30 | 16,572663 |
+|  | 31 | 16,913110 |
+|  | 32 | 17,256098 |
+|  | 33 | 17,599085 |
+|  | 34 | 17,942073 |
+|  | 35 | 18,285061 |
+|  | 36 | 18,628049 |
+|  | 37 | 18,971037 |
+|  | 38 | 19,314024 |
+|  | 39 | 19,657012 |
+|  | 40 | 20,000000 |
+| II. | Umrechnungsfaktoren für Verheiratete |  |
+|  | Beitragsjahre | Umrechnungsfaktor |
+|  | bis 15 | 17,131606 |
+|  | 16 | 17,647358 |
+|  | 17 | 18,160569 |
+|  | 18 | 18,673780 |
+|  | 19 | 19,189533 |
+|  | 20 | 19,702744 |
+|  | 21 | 20,215955 |
+|  | 22 | 20,729167 |
+|  | 23 | 21,244919 |
+|  | 24 | 21,758130 |
+|  | 25 | 22,271341 |
+|  | 26 | 22,787093 |
+|  | 27 | 23,300305 |
+|  | 28 | 23,813516 |
+|  | 29 | 24,329268 |
+|  | 30 | 24,842480 |
+|  | 31 | 25,355691 |
+|  | 32 | 25,868902 |
+|  | 33 | 26,384654 |
+|  | 34 | 26,897866 |
+|  | 35 | 27,411077 |
+|  | 36 | 27,926829 |
+|  | 37 | 28,440041 |
+|  | 38 | 28,953252 |
+|  | 39 | 29,466463 |
+|  | 40 | 29,982215 |
+|  | 41 | 30,495427 |
+|  | 42 | 31,008638 |
+|  | 43 | 31,524390 |
+|  | 44 | 32,037602 |
+|  | 45 | 32,550813 |
+| C. | Umrechnungsfaktor für Renten an Vollwaisen: |  |
+|  | 11,427846 |  |
+| D. | Umrechnungsfaktor für Renten an Halbwaisen: |  |
+|  | 5,713923 |  |
+
 ### Anlage 3
+
+(Fundstelle: BGBl. I 2017, 2511)
+
+| Rentenbeginn/Monat nach Todesmonat | Werte nach § 93a (in Prozent) |  |
+| --- | --- | --- |
+| Jahr | Monat |  |
+| vor 2001 |  | 0,00 |
+| 2001 | Januar | 2,78 |
+|  | Februar | 5,56 |
+|  | März | 8,33 |
+|  | April | 11,11 |
+|  | Mai | 13,89 |
+|  | Juni | 16,67 |
+|  | Juli | 19,44 |
+|  | August | 22,22 |
+|  | September | 25,00 |
+|  | Oktober | 27,78 |
+|  | November | 30,56 |
+|  | Dezember | 33,33 |
+| 2002 | Januar | 36,11 |
+|  | Februar | 38,89 |
+|  | März | 41,67 |
+|  | April | 44,44 |
+|  | Mai | 47,22 |
+|  | Juni | 50,00 |
+|  | Juli | 52,78 |
+|  | August | 55,56 |
+|  | September | 58,33 |
+|  | Oktober | 61,11 |
+|  | November | 63,89 |
+|  | Dezember | 66,67 |
+| 2003 | Januar | 69,44 |
+|  | Februar | 72,22 |
+|  | März | 75,00 |
+|  | April | 77,78 |
+|  | Mai | 80,56 |
+|  | Juni | 83,33 |
+|  | Juli | 86,11 |
+|  | August | 88,89 |
+|  | September | 91,67 |
+|  | Oktober | 94,44 |
+|  | November | 97,22 |
+|  | Dezember | 100,00 |

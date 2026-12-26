@@ -3,6 +3,7 @@
 **Abkürzung:** BAFG
 **Ausfertigungsdatum:** 2009-07-29
 **Stand:** Geändert durch Art. 584 V v. 31.8.2015 I 1474
+**Status:** Seit 2026-12-12 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

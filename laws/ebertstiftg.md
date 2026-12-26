@@ -1,5 +1,4 @@
-# Gesetz über die Errichtung einer Stiftung
-Reichspräsident-Friedrich-Ebert-Gedenkstätte
+# Gesetz über die Errichtung einer Stiftung Reichspräsident-Friedrich-Ebert-Gedenkstätte
 
 **Abkürzung:** EbertStiftG
 **Ausfertigungsdatum:** 1986-12-19

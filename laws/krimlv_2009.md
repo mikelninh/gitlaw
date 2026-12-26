@@ -112,6 +112,8 @@ Zur Laufbahn des gehobenen Kriminaldienstes können bei Vorliegen eines besonder
 
 3. erfolgreich an einem Auswahlverfahren teilgenommen haben.
 
+§ 21 Absatz 3 der Bundeslaufbahnverordnung bleibt unberührt.
+
 (2) Das Auswahlverfahren wird nach den Richtlinien des Bundeskriminalamtes beim Bundeskriminalamt von einer Auswahlkommission durchgeführt.
 
 (3) Die nach Absatz 1 zugelassenen Bewerberinnen und Bewerber nehmen am Vorbereitungsdienst nach § 7 teil.
@@ -132,8 +134,28 @@ Zur Laufbahn des gehobenen Kriminaldienstes können bei Vorliegen eines besonder
 
 ### Anlage — (zu § 3 Absatz 2)
 
+(Fundstelle: BGBl. I 2009, 3045; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
 Die in § 3 Absatz 1 aufgeführten Laufbahnen umfassen die nachfolgenden Ämter:
 
-– Besoldungsgruppe A 9
+| Gehobener Kriminaldienst des Bundes |  |
+| --- | --- |
+| zu der Laufbahn gehörende Ämter: | Amtsbezeichnungen |
+| – Besoldungsgruppe A 9 | Kriminalkommissarin/Kriminalkommissar |
+| – Besoldungsgruppe A 10 | Kriminaloberkommissarin/Kriminaloberkommissar |
+| – Besoldungsgruppe A 11 | Kriminalhauptkommissarin/Kriminalhauptkommissar |
+| – Besoldungsgruppe A 12 | Kriminalhauptkommissarin/Kriminalhauptkommissar |
+| – Besoldungsgruppe A 13 | Erste Kriminalhauptkommissarin/ Erster Kriminalhauptkommissar |
 
-– Besoldungsgruppe A 13
+| Höherer Kriminaldienst des Bundes |  |
+| --- | --- |
+| zu der Laufbahn gehörende Ämter: | Amtsbezeichnungen |
+| – Besoldungsgruppe A 13 | Kriminalrätin/Kriminalrat |
+| – Besoldungsgruppe A 14 | Kriminaloberrätin/Kriminaloberrat |
+| – Besoldungsgruppe A 15 | Kriminaldirektorin/Kriminaldirektor |
+| – Besoldungsgruppe A 16 | Leitende Kriminaldirektorin/Leitender Kriminaldirektor |
+| – Besoldungsgruppe B | Die Beförderungsämter ergeben sich aus dem Bundesbesoldungsgesetz (Besoldungsordnung B). |
+
+Eingangsamt.
+
+Eingangsamt für eine Verwendung im Bereich Cyberkriminalität.

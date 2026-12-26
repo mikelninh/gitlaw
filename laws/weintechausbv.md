@@ -90,7 +90,17 @@ Die Berufsausbildung dauert drei Jahre.
 
 (4) Für den Prüfungsbereich Analyse und Behandlung bestehen folgende Vorgaben:
 
-1. Der Prüfling soll nachweisen, dass er in der Lage ist, a)Proben zu ziehen,b)analytische Untersuchungen durchzuführen,c)Filtrationen vorzubereiten,d)Behandlungsstoffe bereitzustellen unde)Erzeugnisse sensorisch zu prüfen und zu beschreiben; Proben zu ziehen, analytische Untersuchungen durchzuführen, Filtrationen vorzubereiten, Behandlungsstoffe bereitzustellen und Erzeugnisse sensorisch zu prüfen und zu beschreiben;
+1. Der Prüfling soll nachweisen, dass er in der Lage ist,
+
+a) Proben zu ziehen,
+
+b) analytische Untersuchungen durchzuführen,
+
+c) Filtrationen vorzubereiten,
+
+d) Behandlungsstoffe bereitzustellen und
+
+e) Erzeugnisse sensorisch zu prüfen und zu beschreiben;
 
 2. der Prüfling soll eine Arbeitsprobe anfertigen und währenddessen in einem situativen Fachgespräch Fragen beantworten sowie Arbeitsabläufe und Erzeugnisse erklären; das Fachgespräch kann aus mehreren Gesprächsphasen bestehen;
 
@@ -98,7 +108,19 @@ Die Berufsausbildung dauert drei Jahre.
 
 (5) Für den Prüfungsbereich rechtliche Grundlagen und Verfahren bestehen folgende Vorgaben:
 
-1. Der Prüfling soll nachweisen, dass er in der Lage ist, a)rechtliche Grundlagen anzuwenden,b)Trauben, Maische und Most zu verarbeiten,c)Mengen zu ermitteln und berufsbezogene Berechnungen durchzuführen,d)Gärprozesse einzuleiten,e)Qualitätsstufen zuzuordnen undf)Vorschriften der Lebensmittelhygiene zu beachten; rechtliche Grundlagen anzuwenden, Trauben, Maische und Most zu verarbeiten, Mengen zu ermitteln und berufsbezogene Berechnungen durchzuführen, Gärprozesse einzuleiten, Qualitätsstufen zuzuordnen und Vorschriften der Lebensmittelhygiene zu beachten;
+1. Der Prüfling soll nachweisen, dass er in der Lage ist,
+
+a) rechtliche Grundlagen anzuwenden,
+
+b) Trauben, Maische und Most zu verarbeiten,
+
+c) Mengen zu ermitteln und berufsbezogene Berechnungen durchzuführen,
+
+d) Gärprozesse einzuleiten,
+
+e) Qualitätsstufen zuzuordnen und
+
+f) Vorschriften der Lebensmittelhygiene zu beachten;
 
 2. der Prüfling soll praxisbezogene Aufgaben schriftlich bearbeiten;
 
@@ -114,6 +136,8 @@ Die Berufsausbildung dauert drei Jahre.
 
 3. mit dem im Berufsschulunterricht zu vermittelnden, für die Berufsausbildung wesentlichen Lehrstoff vertraut ist.
 
+Der Abschluss- oder Gesellenprüfung ist die Ausbildungsordnung zugrunde zu legen.
+
 (2) Die Prüfung besteht aus den Prüfungsbereichen:
 
 1. Herstellen eines Weinerzeugnisses,
@@ -126,7 +150,15 @@ Die Berufsausbildung dauert drei Jahre.
 
 (3) Für den Prüfungsbereich Herstellen eines Weinerzeugnisses bestehen folgende Vorgaben:
 
-1. Der Prüfling soll nachweisen, dass er in der Lage ist, a)Erzeugnisse unter Anwendung önologischer Verfahren zu behandeln,b)Süßreservemengen zu ermitteln und analytische Verfahren anzuwenden,c)Sterilabfüllungen vorzubereiten undd)Erzeugnisse aus Trauben nach gesetzlichen Vorschriften auszustatten; Erzeugnisse unter Anwendung önologischer Verfahren zu behandeln, Süßreservemengen zu ermitteln und analytische Verfahren anzuwenden, Sterilabfüllungen vorzubereiten und Erzeugnisse aus Trauben nach gesetzlichen Vorschriften auszustatten;
+1. Der Prüfling soll nachweisen, dass er in der Lage ist,
+
+a) Erzeugnisse unter Anwendung önologischer Verfahren zu behandeln,
+
+b) Süßreservemengen zu ermitteln und analytische Verfahren anzuwenden,
+
+c) Sterilabfüllungen vorzubereiten und
+
+d) Erzeugnisse aus Trauben nach gesetzlichen Vorschriften auszustatten;
 
 2. der Prüfling soll eine Arbeitsaufgabe durchführen und währenddessen in einem situativen Fachgespräch Fragen beantworten und Arbeitsabläufe erklären; das Fachgespräch kann aus mehreren Gesprächsphasen bestehen;
 
@@ -134,7 +166,11 @@ Die Berufsausbildung dauert drei Jahre.
 
 (4) Für den Prüfungsbereich Verkostung und Vermarktung bestehen folgende Vorgaben:
 
-1. Der Prüfling soll nachweisen, dass er in der Lage ist, a)Wein sensorisch zu prüfen und zu beschreiben sowieb)Kunden zu beraten und Erzeugnisse zu präsentieren; Wein sensorisch zu prüfen und zu beschreiben sowie Kunden zu beraten und Erzeugnisse zu präsentieren;
+1. Der Prüfling soll nachweisen, dass er in der Lage ist,
+
+a) Wein sensorisch zu prüfen und zu beschreiben sowie
+
+b) Kunden zu beraten und Erzeugnisse zu präsentieren;
 
 2. der Prüfling soll eine Arbeitsprobe anfertigen und eine Gesprächssimulation durchführen;
 
@@ -142,7 +178,23 @@ Die Berufsausbildung dauert drei Jahre.
 
 (5) Für den Prüfungsbereich Kellerwirtschaft bestehen folgende Vorgaben:
 
-1. Der Prüfling soll nachweisen, dass er in der Lage ist, a)Arbeitsabläufe zu planen,b)Trauben, Maische und Most zu verarbeiten,c)Wein auszubauen,d)Klärverfahren anzuwenden,e)Erzeugnisse abzufüllen,f)Erzeugnisse zu lagern und zu verpacken,g)Verkostungen vorzubereiten,h)nach seiner Wahl Wein entweder zu Schaum- und Perlwein oder zu einem sonstigen Weinerzeugnis zu verarbeiten; Arbeitsabläufe zu planen, Trauben, Maische und Most zu verarbeiten, Wein auszubauen, Klärverfahren anzuwenden, Erzeugnisse abzufüllen, Erzeugnisse zu lagern und zu verpacken, Verkostungen vorzubereiten, nach seiner Wahl Wein entweder zu Schaum- und Perlwein oder zu einem sonstigen Weinerzeugnis zu verarbeiten;
+1. Der Prüfling soll nachweisen, dass er in der Lage ist,
+
+a) Arbeitsabläufe zu planen,
+
+b) Trauben, Maische und Most zu verarbeiten,
+
+c) Wein auszubauen,
+
+d) Klärverfahren anzuwenden,
+
+e) Erzeugnisse abzufüllen,
+
+f) Erzeugnisse zu lagern und zu verpacken,
+
+g) Verkostungen vorzubereiten,
+
+h) nach seiner Wahl Wein entweder zu Schaum- und Perlwein oder zu einem sonstigen Weinerzeugnis zu verarbeiten;
 
 2. der Prüfling soll praxisbezogene Aufgaben schriftlich bearbeiten;
 
@@ -158,13 +210,25 @@ Die Berufsausbildung dauert drei Jahre.
 
 (7) Die einzelnen Prüfungsbereiche sind wie folgt zu gewichten:
 
-1. Herstellen eines Weinerzeugnissesmit 30 Prozent,
+1.
 
-2. Verkostung und Vermarktungmit 30 Prozent,
+| Herstellen eines Weinerzeugnisses | mit 30 Prozent, |
+| --- | --- |
 
-3. Kellerwirtschaftmit 30 Prozent,
+2.
 
-4. Wirtschafts- und Sozialkundemit 10 Prozent.
+| Verkostung und Vermarktung | mit 30 Prozent, |
+| --- | --- |
+
+3.
+
+| Kellerwirtschaft | mit 30 Prozent, |
+| --- | --- |
+
+4.
+
+| Wirtschafts- und Sozialkunde | mit 10 Prozent. |
+| --- | --- |
 
 (8) Die Abschluss- oder Gesellenprüfung ist bestanden, wenn die Leistungen wie folgt bewertet worden sind:
 
@@ -180,8 +244,48 @@ Die Berufsausbildung dauert drei Jahre.
 
 2. die mündliche Ergänzungsprüfung für das Bestehen der Abschlussprüfung den Ausschlag geben kann.
 
+Bei der Ermittlung des Ergebnisses für diesen Prüfungsbereich sind das bisherige Ergebnis und das Ergebnis der mündlichen Ergänzungsprüfung im Verhältnis von 2:1 zu gewichten.
+
 ### § 7 — Inkrafttreten, Außerkrafttreten
 
 Diese Verordnung tritt am 1. August 2013 in Kraft. Gleichzeitig tritt die Weinküfer-Ausbildungsverordnung vom 7. Dezember 1982 (BGBl. I S. 1656) außer Kraft.
 
-### Anlage — (zu § 3 Absatz 1 Satz 1)
+### Anlage — (zu § 3 Absatz 1 Satz 1) Ausbildungsrahmenplan für die Berufsausbildung zum Weintechnologen und zur Weintechnologin
+
+(Fundstelle: BGBl. I 2013, 1372 – 1375)
+
+Abschnitt A: Berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten
+
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten | Zeitliche Richtwerte in Wochen im |  |
+| --- | --- | --- | --- | --- |
+| 1. bis 18. Monat | 19. bis 36. Monat |  |  |  |
+| 1 | 2 | 3 | 4 |  |
+| 1 | Annehmen von Trauben, Maische, Most und Wein (§ 3 Absatz 3 Nummer 1) | a) Behälter und Geräte zur Annahme vorbereiten b) Beschaffenheit prüfen c) Mengen ermitteln d) Qualitätsparameter bestimmen und Qualitätsstufen zuordnen e) Annahmegut zur Weiterverarbeitung bereitstellen f) Parameter dokumentieren | 8 |  |
+| 2 | Verarbeiten von Trauben, Maische und Most (§ 3 Absatz 3 Nummer 2) | a) Trauben entrappen und einmaischen b) Trauben und Maischen, insbesondere für die Herstellung von Rosé-, Rot- und Weißwein, zur Weiterverarbeitung vorbereiten c) Maische und Most für die Herstellung von Rosé-, Rot- und Weißwein behandeln d) Maische pressen e) Most vorklären f) Most anreichern und Säure korrigieren g) Trester für die Verwertung vorbereiten, Trub aufbereiten | 10 |  |
+| h) Süßreserve für Qualitätsstufen bereiten, lagern und überwachen |  | 4 |  |  |
+| 3 | Steuern der alkoholischen Gärung (§ 3 Absatz 3 Nummer 3) | a) Gärgebinde vorbereiten und füllen b) Hefemanagement betreiben | 4 |  |
+| c) Gärprozesse überwachen, steuern und dokumentieren d) Jungwein von der Hefe trennen und Gebinde auffüllen |  | 11 |  |  |
+| 4 | Behandeln und Ausbauen von Jungwein und Wein unter Anwendung önologischer Verfahren (§ 3 Absatz 3 Nummer 4) | a) Jungwein sensorisch prüfen b) Säuregehalt korrigieren c) Jungwein schwefeln d) Sektgrundwein bereiten e) Trubstoffe durch Klärverfahren abtrennen und verwerten f) Jungwein und Wein produktspezifisch lagern | 26 |  |
+| g) Weinfehler korrigieren, Maßnahmen dokumentieren h) Stabilisierungsmaßnahmen durchführen und dokumentieren i) Wein zu Schaum- und Perlwein oder zu einem sonstigen Weinerzeugnis verarbeiten |  | 14 |  |  |
+| 5 | Durchführen von Analysen und sensorischen Bewertungen (§ 3 Absatz 3 Nummer 5) | a) Proben nehmen b) Untersuchungen zur Bestimmung von Gesamtsäure, Restsüße und schwefeliger Säure durchführen, Ergebnisse entsprechend der Ausbaustufe bewerten und dokumentieren c) sensorische Bewertungen anhand von Prüfsystemen durchführen | 6 |  |
+| d) Ergebnisse von Laboranalysen bewerten e) Weinfehler und Weinkrankheiten feststellen f) bei Abweichungen von Standards und Vorgaben Maßnahmen einleiten |  | 8 |  |  |
+| 6 | Abfüllen von Erzeugnissen (§ 3 Absatz 3 Nummer 6) | a) Süßreserve dosieren b) Sterilfiltration und keimfreie Abfüllung durchführen c) Füllgebinde, Verschlusssysteme und Etiketten produktbezogen nach Vorgaben bereitstellen und prüfen | 6 |  |
+| d) Verschnitte herstellen und Ergebnisse dokumentieren e) Produktstabilität sicherstellen und dokumentieren f) Abfüllanlagen einrichten, umrüsten, bedienen und überwachen |  | 11 |  |  |
+| 7 | Lagern von Erzeugnissen, Verpackungsmaterialien sowie Behandlungs- und Betriebsstoffen (§ 3 Absatz 3 Nummer 7) | a) Verpackungsmaterialen, Behandlungs- und Betriebsstoffe annehmen, überprüfen, lagern und bereitstellen b) Erzeugnisse lagern, auftragsbezogen kommissionieren und versandfertig machen c) Flurförderzeuge bedienen | 5 |  |
+| 8 | Vorstellen und Vermarkten von Erzeugnissen (§ 3 Absatz 3 Nummer 8) | a) produktbezogene Kundenberatungsgespräche führen b) Verkostungen vorbereiten und durchführen c) Kellerbesichtigungen vorbereiten und durchführen d) Erzeugnisse sensorisch beschreiben |  | 6 |
+| 9 | Anwenden von Informations- und Kommunikationstechniken, Kellerbuchführung (§ 3 Absatz 3 Nummer 9) | a) an der Kellerbuchführung mitwirken b) Informations- und Kommunikationssysteme anwenden; Daten erfassen, sichern und pflegen, Datenschutz beachten c) Informationen beschaffen, bewerten und dokumentieren, fremdsprachliche Fachausdrücke anwenden |  | 4 |
+| 10 | Durchführen von Hygienemaßnahmen (§ 3 Absatz 3 Nummer 10) | a) Reinigungs- und Desinfektionslösungen ansetzen und anwenden b) Produktionsanlagen, Leitungssysteme und Lagerbehältnisse reinigen, desinfizieren und sterilisieren c) Maßnahmen der Personal-, Produkt- und Betriebshygiene durchführen d) Hygienemaßnahmen dokumentieren | 7 |  |
+
+Abschnitt B: Integrative Fertigkeiten, Kenntnisse und Fähigkeiten
+
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten | Zeitliche Richtwerte in Wochen im |  |
+| --- | --- | --- | --- | --- |
+| 1. bis 18. Monat | 19. bis 36. Monat |  |  |  |
+| 1 | 2 | 3 | 4 |  |
+| 1 | Berufsbildung sowie Arbeits- und Tarifrecht (§ 3 Absatz 4 Nummer 1) | a) Bedeutung des Ausbildungsvertrages, insbesondere Abschluss, Dauer und Beendigung, erklären b) gegenseitige Rechte und Pflichten aus dem Ausbildungsvertrag nennen c) Möglichkeiten der beruflichen Fortbildung nennen d) wesentliche Teile des Arbeitsvertrages nennen e) wesentliche Bestimmungen der für den ausbildenden Betrieb geltenden Tarifverträge nennen | während der gesamten Ausbildung zu vermitteln |  |
+| 2 | Aufbau und Organisation des Ausbildungsbetriebes (§ 3 Absatz 4 Nummer 2) | a) Aufbau und Aufgaben des ausbildenden Betriebes erläutern b) Grundfunktionen des ausbildenden Betriebes wie Angebot, Beschaffung, Fertigung, Absatz und Verwaltung erklären c) Beziehungen des ausbildenden Betriebes und seiner Beschäftigten zu Wirtschaftsorganisationen, Berufsvertretungen und Gewerkschaften nennen d) Grundlagen, Aufgaben und Arbeitsweise der betriebsverfassungs- oder personalvertretungsrechtlichen Organe des ausbildenden Betriebes beschreiben |  |  |
+| 3 | Sicherheit und Gesundheitsschutz bei der Arbeit (§ 3 Absatz 4 Nummer 3) | a) Gefährdung von Sicherheit und Gesundheit am Arbeitsplatz feststellen und Maßnahmen zu ihrer Vermeidung ergreifen b) berufsbezogene Arbeitsschutz- und Unfallverhütungsvorschriften anwenden c) Verhaltensweisen bei Unfällen beschreiben sowie erste Maßnahmen einleiten d) Vorschriften des vorbeugenden Brandschutzes anwenden, Verhaltensweisen bei Bränden beschreiben und Maßnahmen zur Brandbekämpfung ergreifen |  |  |
+| 4 | Umweltschutz (§ 3 Absatz 4 Nummer 4) | Zur Vermeidung betriebsbedingter Umweltbelastungen im beruflichen Einwirkungsbereich beitragen, insbesondere a) mögliche Umweltbelastungen durch den Ausbildungsbetrieb und seinen Beitrag zum Umweltschutz an Beispielen erklären b) für den Ausbildungsbetrieb geltende Regelungen des Umweltschutzes anwenden c) Möglichkeiten der wirtschaftlichen und umweltschonenden Energie- und Materialverwendung nutzen d) Abfälle vermeiden, Stoffe und Materialien einer umweltschonenden Entsorgung zuführen |  |  |
+| 5 | Planen und Vorbereiten von Arbeitsabläufen sowie Arbeiten im Team (§ 3 Absatz 4 Nummer 5) | a) Arbeitsaufträge entgegennehmen und prüfen, Arbeitsabläufe planen und dokumentieren, Arbeitsschritte festlegen b) Gespräche mit Vorgesetzten, Mitarbeiterinnen und Mitarbeitern und im Team situationsgerecht führen c) Bedarf an Behandlungs- und Betriebsstoffen, Arbeitsmitteln und -geräten ermitteln und auswählen |  | 12 |
+| 6 | Durchführen von qualitätssichernden Maßnahmen (§ 3 Absatz 4 Nummer 6) | a) Zwischen- und Endkontrollen anhand des Arbeitsauftrages durchführen und Arbeitsergebnisse dokumentieren b) Zeitaufwand und Materialverbrauch kontrollieren und dokumentieren c) zur kontinuierlichen Verbesserung von Arbeitsvorgängen im Betriebsablauf beitragen d) technische Einrichtungen warten | 6 |  |
+| e) Maßnahmen zur Vermeidung und Behebung von Fehlern, Qualitätsmängeln und -abweichungen durchführen f) Ursachen von Fehlern und Qualitätsmängeln systematisch suchen, Fehlerberichte erstellen |  | 8 |  |  |

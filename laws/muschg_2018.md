@@ -80,6 +80,8 @@
 
 3. wenn vor Ablauf von acht Wochen nach der Entbindung bei dem Kind eine Behinderung im Sinne von § 2 Absatz 1 Satz 1 des Neunten Buches Sozialgesetzbuch ärztlich festgestellt wird.
 
+Bei vorzeitiger Entbindung verlängert sich die Schutzfrist nach der Entbindung nach Satz 1 oder nach Satz 2 um den Zeitraum der Verkürzung der Schutzfrist vor der Entbindung nach Absatz 1 Satz 4. Nach Satz 2 Nummer 3 verlängert sich die Schutzfrist nach der Entbindung nur, wenn die Frau dies beantragt. Satz 2 gilt nicht bei einer Totgeburt.
+
 (3) Die Ausbildungsstelle darf eine Frau im Sinne von § 1 Absatz 2 Satz 2 Nummer 8 bereits in der Schutzfrist nach der Entbindung im Rahmen der schulischen oder hochschulischen Ausbildung tätig werden lassen, wenn die Frau dies ausdrücklich gegenüber ihrer Ausbildungsstelle verlangt. Die Frau kann ihre Erklärung jederzeit mit Wirkung für die Zukunft widerrufen.
 
 (4) Der Arbeitgeber darf eine Frau nach dem Tod ihres Kindes bereits nach Ablauf der ersten zwei Wochen nach der Entbindung beschäftigen, wenn
@@ -88,6 +90,8 @@
 
 2. nach ärztlichem Zeugnis nichts dagegen spricht.
 
+Sie kann ihre Erklärung nach Satz 1 Nummer 1 jederzeit mit Wirkung für die Zukunft widerrufen.
+
 (5) Bei einer Fehlgeburt darf der Arbeitgeber eine Frau nicht beschäftigen, soweit sie sich nicht zur Arbeitsleistung ausdrücklich bereit erklärt,
 
 1. bis zum Ablauf von zwei Wochen bei einer Fehlgeburt ab der 13. Schwangerschaftswoche oder
@@ -95,6 +99,8 @@
 2. bis zum Ablauf von sechs Wochen bei einer Fehlgeburt ab der 17. Schwangerschaftswoche oder
 
 3. bis zum Ablauf von acht Wochen bei einer Fehlgeburt ab der 20. Schwangerschaftswoche.
+
+Sie kann ihre Erklärung nach Satz 1 jederzeit mit Wirkung für die Zukunft widerrufen. Die Absätze 1 bis 3 gelten nicht.
 
 ### § 4 — Verbot der Mehrarbeit; Ruhezeit
 
@@ -114,6 +120,8 @@
 
 3. insbesondere eine unverantwortbare Gefährdung für die schwangere Frau oder ihr Kind durch Alleinarbeit ausgeschlossen ist.
 
+Die schwangere oder stillende Frau kann ihre Erklärung nach Satz 2 Nummer 1 jederzeit mit Wirkung für die Zukunft widerrufen.
+
 ### § 6 — Verbot der Sonn- und Feiertagsarbeit
 
 (1) Der Arbeitgeber darf eine schwangere oder stillende Frau nicht an Sonn- und Feiertagen beschäftigen. Er darf sie an Sonn- und Feiertagen nur dann beschäftigen, wenn
@@ -126,6 +134,8 @@
 
 4. insbesondere eine unverantwortbare Gefährdung für die schwangere Frau oder ihr Kind durch Alleinarbeit ausgeschlossen ist.
 
+Die schwangere oder stillende Frau kann ihre Erklärung nach Satz 2 Nummer 1 jederzeit mit Wirkung für die Zukunft widerrufen.
+
 (2) Die Ausbildungsstelle darf eine schwangere oder stillende Frau im Sinne von § 1 Absatz 2 Satz 2 Nummer 8 nicht an Sonn- und Feiertagen im Rahmen der schulischen oder hochschulischen Ausbildung tätig werden lassen. Die Ausbildungsstelle darf sie an Ausbildungsveranstaltungen an Sonn- und Feiertagen teilnehmen lassen, wenn
 
 1. sich die Frau dazu ausdrücklich bereit erklärt,
@@ -135,6 +145,8 @@
 3. der Frau in jeder Woche im Anschluss an eine ununterbrochene Nachtruhezeit von mindestens elf Stunden ein Ersatzruhetag gewährt wird und
 
 4. insbesondere eine unverantwortbare Gefährdung für die schwangere Frau oder ihr Kind durch Alleinarbeit ausgeschlossen ist.
+
+Die schwangere oder stillende Frau kann ihre Erklärung nach Satz 2 Nummer 1 jederzeit mit Wirkung für die Zukunft widerrufen.
 
 ### § 7 — Freistellung für Untersuchungen und zum Stillen
 
@@ -172,7 +184,15 @@
 
 1. die Gefährdungen nach Art, Ausmaß und Dauer zu beurteilen, denen eine schwangere oder stillende Frau oder ihr Kind ausgesetzt ist oder sein kann, und
 
-2. unter Berücksichtigung des Ergebnisses der Beurteilung der Gefährdung nach Nummer 1 zu ermitteln, ob für eine schwangere oder stillende Frau oder ihr Kind voraussichtlich a)keine Schutzmaßnahmen erforderlich sein werden,b)eine Umgestaltung der Arbeitsbedingungen nach § 13 Absatz 1 Nummer 1 erforderlich sein wird oderc)eine Fortführung der Tätigkeit der Frau an diesem Arbeitsplatz nicht möglich sein wird. keine Schutzmaßnahmen erforderlich sein werden, eine Umgestaltung der Arbeitsbedingungen nach § 13 Absatz 1 Nummer 1 erforderlich sein wird oder eine Fortführung der Tätigkeit der Frau an diesem Arbeitsplatz nicht möglich sein wird.
+2. unter Berücksichtigung des Ergebnisses der Beurteilung der Gefährdung nach Nummer 1 zu ermitteln, ob für eine schwangere oder stillende Frau oder ihr Kind voraussichtlich
+
+a) keine Schutzmaßnahmen erforderlich sein werden,
+
+b) eine Umgestaltung der Arbeitsbedingungen nach § 13 Absatz 1 Nummer 1 erforderlich sein wird oder
+
+c) eine Fortführung der Tätigkeit der Frau an diesem Arbeitsplatz nicht möglich sein wird.
+
+Bei gleichartigen Arbeitsbedingungen ist die Beurteilung eines Arbeitsplatzes oder einer Tätigkeit ausreichend. Die Verpflichtung des Arbeitgebers nach Satz 1 entfällt, wenn gemäß einer zu diesem Zweck nach § 30 Absatz 4 veröffentlichten Regel oder Erkenntnis des Ausschusses für Mutterschutz eine schwangere oder stillende Frau die Tätigkeit nicht ausüben oder einer Arbeitsbedingung nicht ausgesetzt sein darf.
 
 (2) Sobald eine Frau dem Arbeitgeber mitgeteilt hat, dass sie schwanger ist oder stillt, hat der Arbeitgeber unverzüglich die nach Maßgabe der Gefährdungsbeurteilung nach Absatz 1 oder nach Maßgabe des § 13 erforderlichen Schutzmaßnahmen festzulegen. Zusätzlich hat der Arbeitgeber der Frau ein Gespräch über weitere Anpassungen ihrer Arbeitsbedingungen anzubieten.
 
@@ -182,17 +202,41 @@
 
 (1) Der Arbeitgeber darf eine schwangere Frau keine Tätigkeiten ausüben lassen und sie keinen Arbeitsbedingungen aussetzen, bei denen sie in einem Maß Gefahrstoffen ausgesetzt ist oder sein kann, dass dies für sie oder für ihr Kind eine unverantwortbare Gefährdung darstellt. Eine unverantwortbare Gefährdung im Sinne von Satz 1 liegt insbesondere vor, wenn die schwangere Frau Tätigkeiten ausübt oder Arbeitsbedingungen ausgesetzt ist, bei denen sie folgenden Gefahrstoffen ausgesetzt ist oder sein kann:
 
-1. Gefahrstoffen, die nach den Kriterien des Anhangs I zur Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006 (ABl. L 353 vom 31.12.2008, S. 1) zu bewerten sind a)als reproduktionstoxisch nach der Kategorie 1A, 1B oder 2 oder nach der Zusatzkategorie für Wirkungen auf oder über die Laktation,b)als keimzellmutagen nach der Kategorie 1A oder 1B,c)als karzinogen nach der Kategorie 1A oder 1B,d)als spezifisch zielorgantoxisch nach einmaliger Exposition nach der Kategorie 1 odere)als akut toxisch nach der Kategorie 1, 2 oder 3, als reproduktionstoxisch nach der Kategorie 1A, 1B oder 2 oder nach der Zusatzkategorie für Wirkungen auf oder über die Laktation, als keimzellmutagen nach der Kategorie 1A oder 1B, als karzinogen nach der Kategorie 1A oder 1B, als spezifisch zielorgantoxisch nach einmaliger Exposition nach der Kategorie 1 oder als akut toxisch nach der Kategorie 1, 2 oder 3,
+1. Gefahrstoffen, die nach den Kriterien des Anhangs I zur Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006 (ABl. L 353 vom 31.12.2008, S. 1) zu bewerten sind
+
+a) als reproduktionstoxisch nach der Kategorie 1A, 1B oder 2 oder nach der Zusatzkategorie für Wirkungen auf oder über die Laktation,
+
+b) als keimzellmutagen nach der Kategorie 1A oder 1B,
+
+c) als karzinogen nach der Kategorie 1A oder 1B,
+
+d) als spezifisch zielorgantoxisch nach einmaliger Exposition nach der Kategorie 1 oder
+
+e) als akut toxisch nach der Kategorie 1, 2 oder 3,
 
 2. Blei und Bleiderivaten, soweit die Gefahr besteht, dass diese Stoffe vom menschlichen Körper aufgenommen werden, oder
 
 3. Gefahrstoffen, die als Stoffe ausgewiesen sind, die auch bei Einhaltung der arbeitsplatzbezogenen Vorgaben möglicherweise zu einer Fruchtschädigung führen können.
+
+Eine unverantwortbare Gefährdung im Sinne von Satz 1 oder 2 gilt insbesondere als ausgeschlossen,
+
+1. wenn
+
+a) für den jeweiligen Gefahrstoff die arbeitsplatzbezogenen Vorgaben eingehalten werden und es sich um einen Gefahrstoff handelt, der als Stoff ausgewiesen ist, der bei Einhaltung der arbeitsplatzbezogenen Vorgaben hinsichtlich einer Fruchtschädigung als sicher bewertet wird, oder
+
+b) der Gefahrstoff nicht in der Lage ist, die Plazentaschranke zu überwinden, oder aus anderen Gründen ausgeschlossen ist, dass eine Fruchtschädigung eintritt, und
+
+2. wenn der Gefahrstoff nach den Kriterien des Anhangs I zur Verordnung (EG) Nr. 1272/2008 nicht als reproduktionstoxisch nach der Zusatzkategorie für Wirkungen auf oder über die Laktation zu bewerten ist.
+
+Die vom Ausschuss für Mutterschutz ermittelten wissenschaftlichen Erkenntnisse sind zu beachten.
 
 (2) Der Arbeitgeber darf eine schwangere Frau keine Tätigkeiten ausüben lassen und sie keinen Arbeitsbedingungen aussetzen, bei denen sie in einem Maß mit Biostoffen der Risikogruppe 2, 3 oder 4 im Sinne von § 3 Absatz 1 der Biostoffverordnung in Kontakt kommt oder kommen kann, dass dies für sie oder für ihr Kind eine unverantwortbare Gefährdung darstellt. Eine unverantwortbare Gefährdung im Sinne von Satz 1 liegt insbesondere vor, wenn die schwangere Frau Tätigkeiten ausübt oder Arbeitsbedingungen ausgesetzt ist, bei denen sie mit folgenden Biostoffen in Kontakt kommt oder kommen kann:
 
 1. mit Biostoffen, die in die Risikogruppe 4 im Sinne von § 3 Absatz 1 der Biostoffverordnung einzustufen sind, oder
 
 2. mit Rötelnvirus oder mit Toxoplasma.
+
+Die Sätze 1 und 2 gelten auch, wenn der Kontakt mit Biostoffen im Sinne von Satz 1 oder 2 therapeutische Maßnahmen erforderlich macht oder machen kann, die selbst eine unverantwortbare Gefährdung darstellen. Eine unverantwortbare Gefährdung im Sinne von Satz 1 oder 2 gilt insbesondere als ausgeschlossen, wenn die schwangere Frau über einen ausreichenden Immunschutz verfügt.
 
 (3) Der Arbeitgeber darf eine schwangere Frau keine Tätigkeiten ausüben lassen und sie keinen Arbeitsbedingungen aussetzen, bei denen sie physikalischen Einwirkungen in einem Maß ausgesetzt ist oder sein kann, dass dies für sie oder für ihr Kind eine unverantwortbare Gefährdung darstellt. Als physikalische Einwirkungen im Sinne von Satz 1 sind insbesondere zu berücksichtigen:
 
@@ -284,6 +328,8 @@
 
 3. das Angebot eines Gesprächs mit der Frau über weitere Anpassungen ihrer Arbeitsbedingungen nach § 10 Absatz 2 Satz 2 oder der Zeitpunkt eines solchen Gesprächs.
 
+Wenn die Beurteilung nach § 10 Absatz 1 ergibt, dass die schwangere oder stillende Frau oder ihr Kind keiner Gefährdung im Sinne von § 9 Absatz 2 ausgesetzt ist oder sein kann, reicht es aus, diese Feststellung in einer für den Arbeitsplatz der Frau oder für die Tätigkeit der Frau bereits erstellten Dokumentation der Beurteilung der Arbeitsbedingungen nach § 5 des Arbeitsschutzgesetzes zu vermerken.
+
 (2) Der Arbeitgeber hat alle Personen, die bei ihm beschäftigt sind, über das Ergebnis der Gefährdungsbeurteilung nach § 10 Absatz 1 Satz 1 Nummer 1 und über den Bedarf an Schutzmaßnahmen nach § 10 Absatz 1 Satz 1 Nummer 2 zu informieren.
 
 (3) Der Arbeitgeber hat eine schwangere oder stillende Frau über die Gefährdungsbeurteilung nach § 10 Absatz 1 Satz 1 Nummer 1 und über die damit verbundenen für sie erforderlichen Schutzmaßnahmen nach § 10 Absatz 2 Satz 1 in Verbindung mit § 13 zu informieren.
@@ -316,6 +362,8 @@
 
 3. bis zum Ende ihrer Schutzfrist nach der Entbindung, mindestens jedoch bis zum Ablauf von vier Monaten nach der Entbindung,
 
+wenn dem Arbeitgeber zum Zeitpunkt der Kündigung die Schwangerschaft, die Fehlgeburt nach der zwölften Schwangerschaftswoche oder die Entbindung bekannt ist oder wenn sie ihm innerhalb von zwei Wochen nach Zugang der Kündigung mitgeteilt wird. Das Überschreiten dieser Frist ist unschädlich, wenn die Überschreitung auf einem von der Frau nicht zu vertretenden Grund beruht und die Mitteilung unverzüglich nachgeholt wird. Die Sätze 1 und 2 gelten entsprechend für Vorbereitungsmaßnahmen des Arbeitgebers, die er im Hinblick auf eine Kündigung der Frau trifft.
+
 (2) Die für den Arbeitsschutz zuständige oberste Landesbehörde oder die von ihr bestimmte Stelle kann in besonderen Fällen, die nicht mit dem Zustand der Frau in der Schwangerschaft, nach einer Fehlgeburt nach der zwölften Schwangerschaftswoche oder nach der Entbindung in Zusammenhang stehen, ausnahmsweise die Kündigung für zulässig erklären. Die Kündigung bedarf der Schriftform und muss den Kündigungsgrund angeben.
 
 (3) Der Auftraggeber oder Zwischenmeister darf eine in Heimarbeit beschäftigte Frau in den Fristen nach Absatz 1 Satz 1 nicht gegen ihren Willen bei der Ausgabe von Heimarbeit ausschließen; die §§ 3, 8, 11, 12, 13 Absatz 2 und § 16 bleiben unberührt. Absatz 1 gilt auch für eine Frau, die der in Heimarbeit beschäftigten Frau gleichgestellt ist und deren Gleichstellung sich auch auf § 29 des Heimarbeitsgesetzes erstreckt. Absatz 2 gilt für eine in Heimarbeit beschäftigte Frau und eine ihr Gleichgestellte entsprechend.
@@ -333,6 +381,8 @@ Eine Frau, die wegen eines Beschäftigungsverbots außerhalb der Schutzfristen v
 (1) Eine Frau, die Mitglied einer gesetzlichen Krankenkasse ist, erhält für die Zeit der Schutzfristen vor und nach der Entbindung sowie für den Entbindungstag Mutterschaftsgeld nach den Vorschriften des Fünften Buches Sozialgesetzbuch oder nach den Vorschriften des Zweiten Gesetzes über die Krankenversicherung der Landwirte.
 
 (2) Eine Frau, die nicht Mitglied einer gesetzlichen Krankenkasse ist, erhält für die Zeit der Schutzfristen vor und nach der Entbindung sowie für den Entbindungstag Mutterschaftsgeld zu Lasten des Bundes in entsprechender Anwendung der Vorschriften des Fünften Buches Sozialgesetzbuch über das Mutterschaftsgeld, jedoch insgesamt höchstens 210 Euro. Das Mutterschaftsgeld wird dieser Frau auf Antrag vom Bundesamt für Soziale Sicherung gezahlt. Endet das Beschäftigungsverhältnis nach Maßgabe von § 17 Absatz 2 durch eine Kündigung, erhält die Frau Mutterschaftsgeld in entsprechender Anwendung der Sätze 1 und 2 für die Zeit nach dem Ende des Beschäftigungsverhältnisses.
+
+> (+++ § 19: Zur Nichtanwendung vgl. § 1 Abs. 2 Satz 2 Nr. 3, 8 +++) (+++ § 19 Abs. 2: Zur Nichtanwendung vgl. § 1 Abs. 2 Satz 2 Nr. 7 +++)
 
 ### § 20 — Zuschuss zum Mutterschaftsgeld
 
@@ -404,9 +454,21 @@ Mit dem Ende eines Beschäftigungsverbots im Sinne von § 2 Absatz 3 hat eine Fr
 
 (1) Der Arbeitgeber hat die Aufsichtsbehörde unverzüglich zu benachrichtigen,
 
-1. wenn eine Frau ihm mitgeteilt hat, a)dass sie schwanger ist oderb)dass sie stillt, es sei denn, er hat die Aufsichtsbehörde bereits über die Schwangerschaft dieser Frau benachrichtigt, oder dass sie schwanger ist oder dass sie stillt, es sei denn, er hat die Aufsichtsbehörde bereits über die Schwangerschaft dieser Frau benachrichtigt, oder
+1. wenn eine Frau ihm mitgeteilt hat,
 
-2. wenn er beabsichtigt, eine schwangere oder stillende Frau zu beschäftigen a)bis 22 Uhr nach den Vorgaben des § 5 Absatz 2 Satz 2 und 3,b)an Sonn- und Feiertagen nach den Vorgaben des § 6 Absatz 1 Satz 2 und 3 oder Absatz 2 Satz 2 und 3 oderc)mit getakteter Arbeit im Sinne von § 11 Absatz 6 Nummer 3 oder § 12 Absatz 5 Nummer 3. bis 22 Uhr nach den Vorgaben des § 5 Absatz 2 Satz 2 und 3, an Sonn- und Feiertagen nach den Vorgaben des § 6 Absatz 1 Satz 2 und 3 oder Absatz 2 Satz 2 und 3 oder mit getakteter Arbeit im Sinne von § 11 Absatz 6 Nummer 3 oder § 12 Absatz 5 Nummer 3.
+a) dass sie schwanger ist oder
+
+b) dass sie stillt, es sei denn, er hat die Aufsichtsbehörde bereits über die Schwangerschaft dieser Frau benachrichtigt, oder
+
+2. wenn er beabsichtigt, eine schwangere oder stillende Frau zu beschäftigen
+
+a) bis 22 Uhr nach den Vorgaben des § 5 Absatz 2 Satz 2 und 3,
+
+b) an Sonn- und Feiertagen nach den Vorgaben des § 6 Absatz 1 Satz 2 und 3 oder Absatz 2 Satz 2 und 3 oder
+
+c) mit getakteter Arbeit im Sinne von § 11 Absatz 6 Nummer 3 oder § 12 Absatz 5 Nummer 3.
+
+Er darf diese Informationen nicht unbefugt an Dritte weitergeben.
 
 (2) Der Arbeitgeber hat der Aufsichtsbehörde auf Verlangen die Angaben zu machen, die zur Erfüllung der Aufgaben dieser Behörde erforderlich sind. Er hat die Angaben wahrheitsgemäß, vollständig und rechtzeitig zu machen.
 
@@ -438,6 +500,8 @@ Mit dem Ende eines Beschäftigungsverbots im Sinne von § 2 Absatz 3 hat eine Fr
 
 3. insbesondere eine unverantwortbare Gefährdung für die schwangere Frau oder ihr Kind durch Alleinarbeit ausgeschlossen ist.
 
+Dem Antrag ist die Dokumentation der Beurteilung der Arbeitsbedingungen nach § 14 Absatz 1 beizufügen. Die schwangere oder stillende Frau kann ihre Erklärung nach Satz 1 Nummer 1 jederzeit mit Wirkung für die Zukunft widerrufen.
+
 (2) Solange die Aufsichtsbehörde den Antrag nicht ablehnt oder die Beschäftigung zwischen 20 Uhr und 22 Uhr nicht vorläufig untersagt, darf der Arbeitgeber die Frau unter den Voraussetzungen des Absatzes 1 beschäftigen. Die Aufsichtsbehörde hat dem Arbeitgeber nach Eingang des Antrags unverzüglich eine Mitteilung zu machen, wenn die für den Antrag nach Absatz 1 erforderlichen Unterlagen unvollständig sind. Die Aufsichtsbehörde kann die Beschäftigung vorläufig untersagen, soweit dies erforderlich ist, um den Schutz der Gesundheit der Frau oder ihres Kindes sicherzustellen.
 
 (3) Lehnt die Aufsichtsbehörde den Antrag nicht innerhalb von sechs Wochen nach Eingang des vollständigen Antrags ab, gilt die Genehmigung als erteilt. Auf Verlangen ist dem Arbeitgeber der Eintritt der Genehmigungsfiktion (§ 42a des Verwaltungsverfahrensgesetzes) zu bescheinigen.
@@ -452,9 +516,19 @@ Mit dem Ende eines Beschäftigungsverbots im Sinne von § 2 Absatz 3 hat eine Fr
 
 (3) Die Aufsichtsbehörde kann in Einzelfällen die erforderlichen Maßnahmen anordnen, die der Arbeitgeber zur Erfüllung derjenigen Pflichten zu treffen hat, die sich aus Abschnitt 2 dieses Gesetzes und aus den aufgrund des § 31 Nummer 1 bis 5 erlassenen Rechtsverordnungen ergeben. Insbesondere kann die Aufsichtsbehörde:
 
-1. in besonders begründeten Einzelfällen Ausnahmen vom Verbot der Mehrarbeit nach § 4 Absatz 1 Satz 1, 2 oder 4 sowie vom Verbot der Nachtarbeit auch zwischen 22 Uhr und 6 Uhr nach § 5 Absatz 1 Satz 1 oder Absatz 2 Satz 1 bewilligen, wenn a)sich die Frau dazu ausdrücklich bereit erklärt,b)nach ärztlichem Zeugnis nichts gegen die Beschäftigung spricht undc)in den Fällen des § 5 Absatz 1 Satz 1 oder Absatz 2 Satz 1 insbesondere eine unverantwortbare Gefährdung für die schwangere Frau oder ihr Kind durch Alleinarbeit ausgeschlossen ist, sich die Frau dazu ausdrücklich bereit erklärt, nach ärztlichem Zeugnis nichts gegen die Beschäftigung spricht und in den Fällen des § 5 Absatz 1 Satz 1 oder Absatz 2 Satz 1 insbesondere eine unverantwortbare Gefährdung für die schwangere Frau oder ihr Kind durch Alleinarbeit ausgeschlossen ist,
+1. in besonders begründeten Einzelfällen Ausnahmen vom Verbot der Mehrarbeit nach § 4 Absatz 1 Satz 1, 2 oder 4 sowie vom Verbot der Nachtarbeit auch zwischen 22 Uhr und 6 Uhr nach § 5 Absatz 1 Satz 1 oder Absatz 2 Satz 1 bewilligen, wenn
 
-2. verbieten, dass ein Arbeitgeber eine schwangere oder stillende Frau a)nach § 5 Absatz 2 Satz 2 zwischen 20 Uhr und 22 Uhr beschäftigt oderb)nach § 6 Absatz 1 Satz 2 oder nach § 6 Absatz 2 Satz 2 an Sonn- und Feiertagen beschäftigt, nach § 5 Absatz 2 Satz 2 zwischen 20 Uhr und 22 Uhr beschäftigt oder nach § 6 Absatz 1 Satz 2 oder nach § 6 Absatz 2 Satz 2 an Sonn- und Feiertagen beschäftigt,
+a) sich die Frau dazu ausdrücklich bereit erklärt,
+
+b) nach ärztlichem Zeugnis nichts gegen die Beschäftigung spricht und
+
+c) in den Fällen des § 5 Absatz 1 Satz 1 oder Absatz 2 Satz 1 insbesondere eine unverantwortbare Gefährdung für die schwangere Frau oder ihr Kind durch Alleinarbeit ausgeschlossen ist,
+
+2. verbieten, dass ein Arbeitgeber eine schwangere oder stillende Frau
+
+a) nach § 5 Absatz 2 Satz 2 zwischen 20 Uhr und 22 Uhr beschäftigt oder
+
+b) nach § 6 Absatz 1 Satz 2 oder nach § 6 Absatz 2 Satz 2 an Sonn- und Feiertagen beschäftigt,
 
 3. Einzelheiten zur Freistellung zum Stillen nach § 7 Absatz 2 und zur Bereithaltung von Räumlichkeiten, die zum Stillen geeignet sind, anordnen,
 
@@ -470,6 +544,8 @@ Mit dem Ende eines Beschäftigungsverbots im Sinne von § 2 Absatz 3 hat eine Fr
 
 9. Einzelheiten zu Art und Umfang der Dokumentation und Information nach § 14 anordnen.
 
+Die schwangere oder stillende Frau kann ihre Erklärung nach Satz 2 Nummer 1 Buchstabe a jederzeit mit Wirkung für die Zukunft widerrufen.
+
 (4) Die Aufsichtsbehörde berät den Arbeitgeber bei der Erfüllung seiner Pflichten nach diesem Gesetz sowie die bei ihm beschäftigten Personen zu ihren Rechten und Pflichten nach diesem Gesetz; dies gilt nicht für die Rechte und Pflichten nach den §§ 18 bis 22.
 
 (5) Für Betriebe und Verwaltungen im Geschäftsbereich des Bundesministeriums der Verteidigung wird die Aufsicht nach Absatz 1 durch das Bundesministerium der Verteidigung oder die von ihm bestimmte Stelle in eigener Zuständigkeit durchgeführt.
@@ -477,6 +553,8 @@ Mit dem Ende eines Beschäftigungsverbots im Sinne von § 2 Absatz 3 hat eine Fr
 (6) Die zuständigen obersten Landesbehörden haben über die Überwachungstätigkeit der ihnen unterstellten Behörden einen Jahresbericht zu veröffentlichen. Der Jahresbericht umfasst auch Angaben zur Erfüllung von Unterrichtungspflichten aus internationalen Übereinkommen oder Rechtsakten der Europäischen Union, soweit sie den Mutterschutz betreffen.
 
 ### § 30 — Ausschuss für Mutterschutz
+
+(1) Beim Bundesministerium für Familie, Senioren, Frauen und Jugend wird ein Ausschuss für Mutterschutz gebildet, in dem geeignete Personen vonseiten der öffentlichen und privaten Arbeitgeber, der Ausbildungsstellen, der Gewerkschaften, der Studierendenvertretungen und der Landesbehörden sowie weitere geeignete Personen, insbesondere aus der Wissenschaft, vertreten sein sollen. Dem Ausschuss sollen nicht mehr als 15 Mitglieder angehören. Für jedes Mitglied ist ein stellvertretendes Mitglied zu benennen.Die Mitgliedschaft im Ausschuss für Mutterschutz ist ehrenamtlich.
 
 (2) Das Bundesministerium für Familie, Senioren, Frauen und Jugend beruft im Einvernehmen mit dem Bundesministerium für Arbeit und Soziales, dem Bundesministerium für Gesundheit und dem Bundesministerium für Bildung und Forschung die Mitglieder des Ausschusses für Mutterschutz und die stellvertretenden Mitglieder. Der Ausschuss gibt sich eine Geschäftsordnung und wählt die Vorsitzende oder den Vorsitzenden aus seiner Mitte. Die Geschäftsordnung und die Wahl der oder des Vorsitzenden bedürfen der Zustimmung des Bundesministeriums für Familie, Senioren, Frauen und Jugend. Die Zustimmung erfolgt im Einvernehmen mit dem Bundesministerium für Arbeit und Soziales und dem Bundesministerium für Gesundheit.
 
@@ -487,6 +565,8 @@ Mit dem Ende eines Beschäftigungsverbots im Sinne von § 2 Absatz 3 hat eine Fr
 2. sicherheitstechnische, arbeitsmedizinische und arbeitshygienische Regeln zum Schutz der schwangeren oder stillenden Frau und ihres Kindes aufzustellen und
 
 3. das Bundesministerium für Familie, Senioren, Frauen und Jugend in allen mutterschutzbezogenen Fragen zu beraten.
+
+Der Ausschuss arbeitet eng mit den Ausschüssen nach § 18 Absatz 2 Nummer 5 des Arbeitsschutzgesetzes zusammen.
 
 (4) Nach Prüfung durch das Bundesministerium für Familie, Senioren, Frauen und Jugend, durch das Bundesministerium für Arbeit und Soziales, durch das Bundesministerium für Gesundheit und durch das Bundesministerium für Bildung und Forschung kann das Bundesministerium für Familie, Senioren, Frauen und Jugend im Einvernehmen mit den anderen in diesem Absatz genannten Bundesministerien die vom Ausschuss für Mutterschutz nach Absatz 3 aufgestellten Regeln und Erkenntnisse im Gemeinsamen Ministerialblatt veröffentlichen.
 

@@ -2,7 +2,8 @@
 
 **Abkürzung:** SoldUrlV
 **Ausfertigungsdatum:** 1957-05-20
-**Stand:** Neugefasst durch Bek. v. 14.5.1997 I 1134
+**Stand:** Zuletzt geändert durch Art. 6 G v. 20.8.2021 I 3932
+**Hinweis:** Neugefasst durch Bek. v. 14.5.1997 I 1134
 
 ---
 

@@ -1,5 +1,4 @@
-# Achter Erlass über die Genehmigung der Stiftung und Verleihung
-von Orden und Ehrenzeichen
+# Achter Erlass über die Genehmigung der Stiftung und Verleihung von Orden und Ehrenzeichen
 
 **Abkürzung:** OrdenErl 8
 **Ausfertigungsdatum:** 2002-09-22
@@ -22,8 +21,6 @@ Dieser Erlass tritt am Tag nach der Verkündung in Kraft.
 
 Der Bundespräsident
 
-### Anlage — Gemeinsamer Erlass des Bundesministers des Innern und
-des Bundesministers der Verteidigung über die Stiftung der
-Einsatzmedaille "Fluthilfe 2002"
+### Anlage — Gemeinsamer Erlass des Bundesministers des Innern und des Bundesministers der Verteidigung über die Stiftung der Einsatzmedaille "Fluthilfe 2002"
 
 Text siehe: FluthilfeMedErl

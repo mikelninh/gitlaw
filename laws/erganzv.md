@@ -1,5 +1,4 @@
-# Verordnung über die Ergänzungsanzeige von Finanzdienstleistungsinstituten
-und Wertpapierhandelsbanken nach dem Gesetz über das Kreditwesen
+# Verordnung über die Ergänzungsanzeige von Finanzdienstleistungsinstituten und Wertpapierhandelsbanken nach dem Gesetz über das Kreditwesen
 
 **Abkürzung:** ErgAnzV
 **Ausfertigungsdatum:** 1997-12-29
@@ -48,6 +47,8 @@ Der Ergänzungsanzeige nach § 1 sind in der ihr entsprechenden Zahl der Ausfert
 
 6. wesentliche Verträge mit Vertriebs- oder sonstigen Kooperationspartnern.
 
+Für die Ergänzungsanzeige gelten § 1 Abs. 1 Satz 2, 3 und 6 und § 8 Satz 2 Nr. 1 und 2 der Anzeigenverordnung entsprechend.
+
 ### § 3 — Finanzkommissionsgeschäft
 
 Anzeigepflichtige, die das Finanzkommissionsgeschäft (§ 1 Abs. 1 Satz 2 Nr. 4 KWG) betreiben, haben zusätzlich zu den Angaben und Unterlagen nach den §§ 1 und 2 einzureichen:
@@ -80,6 +81,8 @@ Anzeigepflichtige, die die Anlage- oder Abschlußvermittlung (§ 1 Abs. 1a Satz 
 
 4. Name und Sitz des kontoführenden Instituts.
 
+Anlage- oder Abschlußvermittler, die auf eigene Rechnung handeln, haben außerdem die in § 7 Nr. 1 geforderten Angaben zu machen.
+
 ### § 6 — Finanzportfolioverwaltung
 
 Anzeigepflichtige, welche die Finanzportfolioverwaltung (§ 1 Abs. 1a Satz 2 Nr. 3 KWG) anbieten, haben zusätzlich zu den Angaben und Unterlagen nach den §§ 1 und 2 einzureichen:
@@ -91,6 +94,8 @@ Anzeigepflichtige, welche die Finanzportfolioverwaltung (§ 1 Abs. 1a Satz 2 Nr.
 3. eine Aufzählung der Verwahrer der verwalteten Finanzinstrumente;
 
 4. eine Beschreibung der Form der Verwahrung.
+
+Finanzportfolioverwalter, die auf eigene Rechnung handeln, haben außerdem die in § 7 Nr. 1 geforderten Angaben zu machen.
 
 ### § 7 — Eigenhandel
 

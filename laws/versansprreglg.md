@@ -2,7 +2,8 @@
 
 **Abkürzung:** VersAnsprReglG
 **Ausfertigungsdatum:** 1955-08-05
-**Stand:** Neugefasst durch Bek. v. 3.7.1964 I 433, 806;
+**Stand:** zuletzt geändert durch Art. 2 Nr. 20 G v. 20.12.1991 I 2317
+**Hinweis:** Neugefasst durch Bek. v. 3.7.1964 I 433, 806;
 
 ---
 
@@ -12,21 +13,25 @@ Versicherungsunternehmen können wegen ihrer Verbindlichkeiten aus Lebens- und R
 
 ### § 2
 
-War der Versicherungsfall bis zum 21. Juni 1948 noch nicht eingetreten, so können Ansprüche aus der Versicherung nur geltend gemacht werden, wenn Ist der Versicherungsfall eingetreten und steht der Anspruch aus der Versicherung nicht dem Versicherungsnehmer zu, so können die Versicherungsunternehmen wegen ihrer Verbindlichkeiten auch in Anspruch genommen werden, wenn nur der sonst aus der Versicherung Berechtigte die Voraussetzungen unter Buchstabe a erfüllt, es sei denn, daß er den Anspruch aus der Versicherung durch eine von dem Versicherungsnehmer erst nach dem 31. Dezember 1952 getroffene Verfügung unter Lebenden erworben hat. § 3 der Versicherungsverordnung bleibt unberührt.
+War der Versicherungsfall bis zum 21. Juni 1948 noch nicht eingetreten, so können Ansprüche aus der Versicherung nur geltend gemacht werden, wenn
 
-a)
+a) der Versicherungsnehmer am 20. Juni 1948 seinen Wohnsitz oder dauernden Aufenthalt, Sitz oder Ort der Niederlassung im Geltungsbereich dieses Gesetzes oder in einem Staat hatte, der die Regierung der Bundesrepublik Deutschland anerkannt hat, oder wenn er einen solchen Wohnsitz oder dauernden Aufenthalt, Sitz oder Ort der Niederlassung zu einem späteren Zeitpunkt begründet hat oder begründet, oder
 
-b)
+b) nach dem 8. Mai 1945 Prämien im Geltungsbereich dieses Gesetzes gezahlt worden sind und das Versicherungsverhältnis weder spätestens zum 20. Juni 1948 gekündigt war noch nach § 3 der Dritten Durchführungsverordnung zum Umstellungsgesetz (Versicherungsverordnung) als gekündigt gilt.
+
+Ist der Versicherungsfall eingetreten und steht der Anspruch aus der Versicherung nicht dem Versicherungsnehmer zu, so können die Versicherungsunternehmen wegen ihrer Verbindlichkeiten auch in Anspruch genommen werden, wenn nur der sonst aus der Versicherung Berechtigte die Voraussetzungen unter Buchstabe a erfüllt, es sei denn, daß er den Anspruch aus der Versicherung durch eine von dem Versicherungsnehmer erst nach dem 31. Dezember 1952 getroffene Verfügung unter Lebenden erworben hat. § 3 der Versicherungsverordnung bleibt unberührt.
 
 ### § 3
 
-Ist der Versicherungsfall vor dem 21. Juni 1948 eingetreten, so können Ansprüche geltend gemacht werden, wenn § 2 Satz 2 ist in den Fällen der Buchstaben a und b entsprechend anzuwenden.
+Ist der Versicherungsfall vor dem 21. Juni 1948 eingetreten, so können Ansprüche geltend gemacht werden, wenn
 
-a)
+a) der Versicherungsnehmer bei Eintritt des Versicherungsfalls seinen Wohnsitz oder dauernden Aufenthalt, Sitz oder Ort der Niederlassung im Geltungsbereich dieses Gesetzes oder in einem Staat hatte, der die Regierung der Bundesrepublik Deutschland anerkannt hat,
 
-b)
+b) die in § 2 Satz 1 Buchstabe a bezeichneten Voraussetzungen gegeben sind, oder
 
-c)
+c) nach dem 8. Mai 1945 Prämien im Geltungsbereich dieses Gesetzes gezahlt worden sind und bei Eintritt des Versicherungsfalls das Versicherungsverhältnis weder gekündigt noch eine seit zwölf Monaten oder länger fällige Folgeprämie unbezahlt war.
+
+§ 2 Satz 2 ist in den Fällen der Buchstaben a und b entsprechend anzuwenden.
 
 ### § 4
 
@@ -48,9 +53,9 @@ c)
 
 (1) Als zum inländischen Bestand eines Versicherungsunternehmens gehörig können nach §§ 2 und 3 Ansprüche aus solchen Versicherungsverhältnissen geltend gemacht werden, die
 
-a)
+a) in einem nach dem 31. Dezember 1937 in das Deutsche Reich eingegliederten Gebiet nach der Eingliederung begründet worden sind und auf Reichsmark lautende Ansprüche gegen ein der deutschen Versicherungsaufsicht unterstehendes Versicherungsunternehmen gewährten oder
 
-b)
+b) in den unter Buchstabe a bezeichneten Gebieten vor deren Eingliederung begründet worden sind und zu einem selbständigen ausländischen Bestand gehörten, nach der Eingliederung aber auf Reichsmark umgestellt wurden und Ansprüche gegen ein der deutschen Versicherungsaufsicht unterstehendes Versicherungsunternehmen gewährten.
 
 (2) Die in Absatz 1 bezeichneten Versicherungsverhältnisse gelten ohne Rücksicht auf die Fälligkeit der nicht gezahlten Folgeprämien mit Wirkung vom 20. Juni 1948 als gekündigt. Im übrigen bleibt § 3 der Versicherungsverordnung unberührt.
 
@@ -58,9 +63,9 @@ b)
 
 Ansprüche aus einem Versicherungsverhältnis, das zu einem selbständigen ausländischen Bestand eines deutschen Versicherungsunternehmens mit Sitz oder Verwaltung im Geltungsbereich dieses Gesetzes gehört, können, soweit sie nicht bereits nach § 6 erloschen sind, nicht geltend gemacht werden, es sei denn, daß
 
-a)
+a) mit dem beteiligten Staat zweiseitige Vereinbarungen im Sinne des Artikels 23 des Abkommens über deutsche Auslandsschulden vom 27. Februar 1953 getroffen worden sind oder
 
-b)
+b) das Bundesaufsichtsamt für das Versicherungs- und Bausparwesen den Wegfall der Voraussetzungen für das Leistungsverbot festgestellt und im Einvernehmen mit dem Schuldner der Ausgleichsforderungen die Erfüllung der Verbindlichkeiten gestattet hat.
 
 ### § 9
 
@@ -72,9 +77,9 @@ Die Bestimmungen der §§ 2, 3, 5 bis 8 gelten für Gruppenversicherungen sinnge
 
 (2) Soweit ein Versicherungsunternehmen bis zum 31. Dezember 1963 noch nicht anerkannt hatte, daß es aus den in Absatz 1 Satz 1 bezeichneten Verbindlichkeiten nach den Vorschriften dieses Gesetzes in Anspruch genommen werden kann, findet eine Berichtigung der Umstellungsrechnung nicht mehr statt. Den Versicherungsunternehmen werden in Höhe des Betrags, der zur Deckung der nach Satz 1 nicht in die Umstellungsrechnung einzustellenden Verbindlichkeiten erforderlich ist, Ausgleichsforderungen gegen den Bund zugeteilt. Für diese Ausgleichsforderungen gilt folgendes:
 
-1.
+1. Die Versicherungsunternehmen haben die Ausgleichsforderungen für die in der Zeit vom 1. Januar 1964 bis zum 1. Juli 1964 anerkannten Ansprüche zum 1. Juli des auf diesen Zeitpunkt folgenden Kalenderjahrs, für die später in einem Kalenderjahr anerkannten Ansprüche jeweils bis zum 1. Juli des folgenden Kalenderjahrs zu berechnen und anzumelden. Bei der Berechnung sind bereits fällige Ansprüche mit ihrem Nennbetrag anzusetzen; als Deckungsrückstellung für noch nicht fällige Verbindlichkeiten und als Rückstellung für Verwaltungskosten sind die Beträge anzusetzen, die sich für den Tag des Entstehens der Ausgleichsforderungen nach den Grundsätzen des der Umstellungsrechnung zugrunde gelegten Geschäftsplans ergeben. Die Berechnung bedarf der Bestätigung durch die Versicherungsaufsichtsbehörde.
 
-2.
+2. Die Ausgleichsforderungen gelten als am 1. Juli des Jahres entstanden, in dem das Versicherungsunternehmen den Anspruch anerkannt hat, und sind von diesem Zeitpunkt an jährlich mit dreieinhalb vom Hundert zu verzinsen; die Zinsen sind halbjährlich zu zahlen. § 5 Abs. 4, §§ 6, 7 Abs. 1 des Rentenaufbesserungsgesetzes in der Fassung vom 15. Februar 1952 (Bundesgesetzbl. I S. 118) gelten entsprechend.
 
 (3) Soweit den Versicherungsunternehmen Ausgleichsforderungen nach § 5 Abs. 3 und § 9 Abs. 1 des Gesetzes zur Aufbesserung von Leistungen aus Renten- und Pensionsversicherungen sowie aus Kapitalzwangsversicherungen vom 24. Dezember 1956 (Bundesgesetzbl. I S. 1074) und nach § 4 Abs. 4 und § 6 Abs. 1 des Gesetzes zur weiteren Aufbesserung von Leistungen aus Renten- und Pensionsversicherungen sowie aus Kapitalzwangsversicherungen vom 19. März 1963 (Bundesgesetzbl. I S. 161) zuzuteilen sind, gilt für Anmeldung und Entstehung der Ausgleichsforderungen Absatz 2 entsprechend.
 
@@ -84,9 +89,13 @@ Die Bestimmungen der §§ 2, 3, 5 bis 8 gelten für Gruppenversicherungen sinnge
 
 (1) Die Geltendmachung von Leistungen aus Renten- und Pensionsversicherungsverhältnissen, wegen deren die Versicherungsunternehmen bisher nicht in Anspruch genommen werden konnten, nach diesem Gesetz aber in Anspruch genommen werden können, ist beschränkt,
 
-a)
+a) wenn der Anspruchsberechtigte am 1. Juli 1964 die Wohnsitzvoraussetzungen des § 2 Satz 1 Buchstabe a erfüllte:
 
-b)
+auf die nach dem 30. Juni 1963 fällig gewordenen oder werdenden Rentenleistungen;
+
+b) wenn der Anspruchsberechtigte seinen Wohnsitz oder dauernden Aufenthalt erst später in die in § 2 Satz 1 Buchstabe a bezeichneten Gebiete verlegt:
+
+auf die nach dem Tage der Begründung des Wohnsitzes oder dauernden Aufenthalts in diesen Gebieten fällig werdenden Rentenleistungen.
 
 (2) Die den Versicherungsunternehmen zuzuteilenden Rentenausgleichsforderungen gelten im Falle des Absatzes 1 Buchstabe a als am 1. Juli 1963, im Falle des Absatzes 1 Buchstabe b als am 1. Juli des Jahres entstanden, in dem der Anspruchsberechtigte seinen Wohnsitz oder dauernden Aufenthalt in die in § 2 Satz 1 Buchstabe a bezeichneten Gebiete verlegt hat. Soweit den Versicherungsunternehmen Ausgleichsforderungen zuzuteilen sind, gilt § 10 Abs. 2 mit der Maßgabe, daß im Falle des Absatzes 1 Buchstabe a die Ausgleichsforderungen bereits als am 1. Juli 1963 entstanden gelten.
 
@@ -142,13 +151,15 @@ Die in § 12 bezeichneten Ansprüche werden nicht vor Ablauf von sechs Monaten n
 
 ### § 16
 
-Dieses Gesetz gilt gemäß § 13 Abs. 1 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1) mit folgenden Maßgaben auch in Berlin (West): Die in § 13 Abs. 1 des Dritten Überleitungsgesetzes bestimmte Frist braucht bei der Übernahme des Gesetzes durch das Land Berlin nicht eingehalten zu werden.
+Dieses Gesetz gilt gemäß § 13 Abs. 1 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1) mit folgenden Maßgaben auch in Berlin (West):
 
-a)
+a) In § 2 Satz 1 Buchstaben a und b und § 7 Abs. 2 tritt an die Stelle des 20. Juni 1948 der 24. Juni 1948, in § 2 Satz 1, §§ 3, 6, 10 und 12 an die Stelle des 21. Juni 1948 der 25. Juni 1948;
 
-b)
+b) an die Stelle der in § 2 Satz 1 Buchstabe b, § 2 letzter Satz und § 7 Abs. 2 angeführten Vorschriften der Dritten Durchführungsverordnung zum Umstellungsgesetz (Versicherungsverordnung) treten die entsprechenden Vorschriften der Durchführungsbestimmung Nr. 4 zur Umstellungsverordnung (Verordnungsblatt für Groß-Berlin 1948, Teil I S. 377);
 
-c)
+c) soweit Versicherungsunternehmen auf Grund von in Berlin (West) geltenden Vorschriften über die Bestimmungen dieses Gesetzes hinaus wegen ihrer Verbindlichkeiten in Anspruch genommen werden können, behält es dabei sein Bewenden.
+
+Die in § 13 Abs. 1 des Dritten Überleitungsgesetzes bestimmte Frist braucht bei der Übernahme des Gesetzes durch das Land Berlin nicht eingehalten zu werden.
 
 ### § 17
 
@@ -158,6 +169,12 @@ Ein Unternehmen mit Sitz in Berlin hat nur dann seinen Sitz im Geltungsbereich d
 
 Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft *).
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel III Sachgebiet D Abschnitt II
+### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel III Sachgebiet D Abschnitt II (BGBl. II 1990, 889, 959) - Maßgaben für das beigetretene Gebiet (Art. 3 EinigVtr) -
 
-Abschnitt II
+Abschnitt II Bundesrecht wird wie folgt geändert und ergänzt:
+
+Gesetz zur Regelung von Ansprüchen aus Lebens- und Rentenversicherungen in der Fassung der Bekanntmachung vom 3. Juli 1964 (BGBl. I S. 433, 806),
+
+mit folgender Maßgabe:
+
+Versicherungsunternehmen können nach diesem Gesetz wegen ihrer Verbindlichkeiten aus Lebens- und Rentenversicherungen, die nach den vor Inkrafttreten des Währungsgesetzes in Geltung gewesenen Vorschriften in Reichsmark zu erfüllen gewesen wären, bis zu einer besonderen oder allgemeinen Abschlußgesetzgebung über die Regelung von Kriegsfolgen und Umstellungsansprüchen nicht in Anspruch genommen werden.

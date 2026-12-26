@@ -2,7 +2,8 @@
 
 **Abkürzung:** AsylbLG
 **Ausfertigungsdatum:** 1993-06-30
-**Stand:** Neugefasst durch Bek. v. 5.8.1997 I 2022;
+**Stand:** zuletzt geändert durch Art. 9 G v. 22.7.2026 I Nr. 222
+**Hinweis:** Neugefasst durch Bek. v. 5.8.1997 I 2022;
 
 ---
 
@@ -12,11 +13,21 @@
 
 1. eine Aufenthaltsgestattung nach dem Asylgesetz besitzen,
 
-1a. ein Asylgesuch geäußert haben und nicht die in den Nummern 1, 2 bis 5 und 7 genannten Voraussetzungen erfüllen,
+1a. einen Asylantrag gestellt haben und nicht die in den Nummern 1, 2 bis 5 und 7 genannten Voraussetzungen erfüllen,
 
-2. über einen Flughafen einreisen wollen und denen die Einreise nicht oder noch nicht gestattet ist,
+1b. ein Schutzgesuch zur Erlangung einer Aufenthaltserlaubnis nach § 24 Absatz 1 des Aufenthaltsgesetzes geäußert haben und die weder eine Aufenthaltserlaubnis nach § 24 Absatz 1 des Aufenthaltsgesetzes noch eine entsprechende Fiktionsbescheinigung nach § 81 Absatz 5 in Verbindung mit Absatz 3 oder Absatz 4 des Aufenthaltsgesetzes besitzen,
 
-3. eine Aufenthaltserlaubnis besitzen a)wegen des Krieges in ihrem Heimatland nach § 23 Absatz 1 des Aufenthaltsgesetzes,b)nach § 25 Absatz 4 Satz 1 des Aufenthaltsgesetzes oderc)nach § 25 Absatz 5 des Aufenthaltsgesetzes, sofern die Entscheidung über die Aussetzung ihrer Abschiebung noch nicht 18 Monate zurückliegt, wegen des Krieges in ihrem Heimatland nach § 23 Absatz 1 des Aufenthaltsgesetzes, nach § 25 Absatz 4 Satz 1 des Aufenthaltsgesetzes oder nach § 25 Absatz 5 des Aufenthaltsgesetzes, sofern die Entscheidung über die Aussetzung ihrer Abschiebung noch nicht 18 Monate zurückliegt,
+2. über einen Flughafen oder einen Hafen einreisen wollen und denen die Einreise noch nicht gestattet ist,
+
+2a. über einen Flughafen oder einen Hafen einreisen wollen und denen die Einreise nicht gestattet ist,
+
+3. eine Aufenthaltserlaubnis besitzen
+
+a) wegen des Krieges in ihrem Heimatland nach § 23 Absatz 1 des Aufenthaltsgesetzes,
+
+b) nach § 25 Absatz 4 Satz 1 des Aufenthaltsgesetzes oder
+
+c) nach § 25 Absatz 5 des Aufenthaltsgesetzes, sofern die Entscheidung über die Aussetzung ihrer Abschiebung noch nicht 18 Monate zurückliegt,
 
 4. eine Duldung nach § 60a des Aufenthaltsgesetzes besitzen,
 
@@ -24,9 +35,13 @@
 
 6. Ehegatten, Lebenspartner oder minderjährige Kinder der in den Nummern 1 bis 5 genannten Personen sind, ohne daß sie selbst die dort genannten Voraussetzungen erfüllen,
 
-7. einen Folgeantrag nach § 71 des Asylgesetzes oder einen Zweitantrag nach § 71a des Asylgesetzes stellen oder
+7. einen Folgeantrag nach § 71 des Asylgesetzes stellen oder
 
-8. a)eine Aufenthaltserlaubnis nach § 24 Absatz 1 des Aufenthaltsgesetzes besitzen, die ihnen nach dem 24. Februar 2022 und vor dem 1. Juni 2022 erteilt wurde, oderb)eine entsprechende Fiktionsbescheinigung nach § 81 Absatz 5 in Verbindung mit Absatz 3 oder Absatz 4 des Aufenthaltsgesetzes besitzen, die nach dem 24. Februar 2022 und vor dem 1. Juni 2022 ausgestellt wurde,und bei denen weder eine erkennungsdienstliche Behandlung nach § 49 des Aufenthaltsgesetzes oder nach § 16 des Asylgesetzes durchgeführt worden ist, noch deren Daten nach § 3 Absatz 1 des AZR-Gesetzes gespeichert wurden; das Erfordernis einer erkennungsdienstlichen Behandlung gilt nicht, soweit eine erkennungsdienstliche Behandlung nach § 49 des Aufenthaltsgesetzes nicht vorgesehen ist. eine Aufenthaltserlaubnis nach § 24 Absatz 1 des Aufenthaltsgesetzes besitzen, die ihnen nach dem 24. Februar 2022 und vor dem 1. Juni 2022 erteilt wurde, oder eine entsprechende Fiktionsbescheinigung nach § 81 Absatz 5 in Verbindung mit Absatz 3 oder Absatz 4 des Aufenthaltsgesetzes besitzen, die nach dem 24. Februar 2022 und vor dem 1. Juni 2022 ausgestellt wurde,
+8. a) eine Aufenthaltserlaubnis nach § 24 Absatz 1 des Aufenthaltsgesetzes besitzen, die ihnen nach dem 24. Februar 2022 und vor dem 1. Juni 2022 erteilt wurde, oder
+
+b) eine entsprechende Fiktionsbescheinigung nach § 81 Absatz 5 in Verbindung mit Absatz 3 oder Absatz 4 des Aufenthaltsgesetzes besitzen, die nach dem 24. Februar 2022 und vor dem 1. Juni 2022 ausgestellt wurde,
+
+und bei denen weder eine erkennungsdienstliche Behandlung nach § 49 des Aufenthaltsgesetzes oder nach § 16 des Asylgesetzes durchgeführt worden ist, noch deren Daten nach § 3 Absatz 1 des AZR-Gesetzes gespeichert wurden; das Erfordernis einer erkennungsdienstlichen Behandlung gilt nicht, soweit eine erkennungsdienstliche Behandlung nach § 49 des Aufenthaltsgesetzes nicht vorgesehen ist.
 
 (2) Die in Absatz 1 bezeichneten Ausländer sind für die Zeit, für die ihnen ein anderer Aufenthaltstitel als die in Absatz 1 Nr. 3 bezeichnete Aufenthaltserlaubnis mit einer Gesamtgeltungsdauer von mehr als sechs Monaten erteilt worden ist, nicht nach diesem Gesetz leistungsberechtigt.
 
@@ -34,29 +49,33 @@
 
 (3a) Sofern kein Fall des Absatzes 1 Nummer 8 vorliegt, sind Leistungen nach diesem Gesetz mit Ablauf des Monats ausgeschlossen, in dem Leistungsberechtigten, die gemäß § 49 des Aufenthaltsgesetzes erkennungsdienstlich behandelt worden sind und eine Aufenthaltserlaubnis nach § 24 Absatz 1 des Aufenthaltsgesetzes beantragt haben, eine entsprechende Fiktionsbescheinigung nach § 81 Absatz 5 in Verbindung mit Absatz 3 oder Absatz 4 des Aufenthaltsgesetzes ausgestellt worden ist. Der Ausschluss nach Satz 1 gilt bis zur Entscheidung der Ausländerbehörde über den Antrag auf Erteilung einer Aufenthaltserlaubnis nach § 24 Absatz 1 des Aufenthaltsgesetzes. Das Erfordernis einer erkennungsdienstlichen Behandlung in den Sätzen 1 und 2 gilt nicht, soweit eine erkennungsdienstliche Behandlung nach § 49 des Aufenthaltsgesetzes nicht vorgesehen ist.
 
-(4) Leistungsberechtigte nach Absatz 1 Nummer 5,
+(4) Leistungsberechtigte nach Absatz 1 Nummer 2a und 5,
 
 1. denen bereits von einem anderen Mitgliedstaat der Europäischen Union oder von einem am Verteilmechanismus teilnehmenden Drittstaat im Sinne von § 1a Absatz 4 Satz 1 internationaler Schutz gewährt worden ist, der fortbesteht, oder
 
-2. deren Asylantrag durch eine Entscheidung des Bundesamtes für Migration und Flüchtlinge nach § 29 Absatz 1 Nummer 1 in Verbindung mit § 31 Absatz 6 des Asylgesetzes als unzulässig abgelehnt wurde, für die eine Abschiebung nach § 34a Absatz 1 Satz 1 zweite Alternative des Asylgesetzes angeordnet wurde und für die nach der Feststellung des Bundesamtes für Migration und Flüchtlinge die Ausreise rechtlich und tatsächlich möglich ist, auch wenn die Entscheidung noch nicht unanfechtbar ist,
+2. für die eine Überstellungsentscheidung nach Artikel 42 Absatz 1 der Verordnung (EU) 2024/1351 getroffen und eine Abschiebung nach § 34a Absatz 1 Satz 1 des Asylgesetzes angeordnet wurde und somit durch das Bundesamt für Migration und Flüchtlinge auch die rechtliche und tatsächliche Möglichkeit der Ausreise bereits festgestellt wurde, auch wenn die Entscheidung noch nicht unanfechtbar ist, es sei denn, ein Gericht hat die aufschiebende Wirkung der Klage angeordnet,
+
+haben keinen Anspruch auf Leistungen nach diesem Gesetz; in den Fällen der Nummer 2 wird vermutet, dass die freiwillige Ausreise rechtlich und tatsächlich möglich ist. Hilfebedürftigen Ausländern, die Satz 1 unterfallen, werden bis zur Ausreise, längstens jedoch für einen Zeitraum von zwei Wochen, einmalig innerhalb von zwei Jahren nur eingeschränkte Hilfen gewährt, um den Zeitraum bis zur Ausreise zu überbrücken (Überbrückungsleistungen); die Zweijahresfrist beginnt mit dem Erhalt der Überbrückungsleistungen nach Satz 2. Hierüber und über den Ausnahmecharakter von Härtefallleistungen nach Satz 6 sind die Leistungsberechtigten zu unterrichten. Die Überbrückungsleistungen umfassen die Leistungen nach § 1a Absatz 1 und nach § 4 Absatz 1 Satz 1 und Absatz 2. Sie sollen als Sachleistung erbracht werden; die Gewährung von Geldleistungen ist ausgeschlossen. Soweit dies im Einzelfall besondere Umstände erfordern, werden Leistungsberechtigten nach Satz 2 zur Überwindung einer besonderen Härte andere Leistungen nach den § 3 Absatz 1 Satz 1 und § 4 oder zur Deckung besonderer Bedürfnisse von Kindern gewährt; ebenso sind Leistungen über einen Zeitraum von zwei Wochen hinaus zu erbringen, soweit dies im Einzelfall auf Grund besonderer Umstände zur Überwindung einer besonderen Härte und zur Deckung einer zeitlich befristeten Bedarfslage geboten ist. Neben den Überbrückungsleistungen werden auf Antrag auch die angemessenen Kosten der Rückreise übernommen. Satz 7 gilt entsprechend, soweit die Personen allein durch die angemessenen Kosten der Rückreise die in Satz 4 genannten Bedarfe nicht aus eigenen Mitteln oder mit Hilfe Dritter decken können. Die Leistung ist als Darlehen zu erbringen.
 
 ### § 1a — Anspruchseinschränkung
 
-(1) Leistungsberechtigte nach § 1 Absatz 1 Nummer 5, für die ein Ausreisetermin und eine Ausreisemöglichkeit feststehen, haben ab dem auf den Ausreisetermin folgenden Tag keinen Anspruch auf Leistungen nach den §§ 2, 3 und 6, es sei denn, die Ausreise konnte aus Gründen, die sie nicht zu vertreten haben, nicht durchgeführt werden. Ihnen werden bis zu ihrer Ausreise oder der Durchführung ihrer Abschiebung nur noch Leistungen zur Deckung ihres Bedarfs an Ernährung und Unterkunft einschließlich Heizung sowie Körper- und Gesundheitspflege gewährt. Nur soweit im Einzelfall besondere Umstände vorliegen, können ihnen auch andere Leistungen im Sinne von § 3 Absatz 1 Satz 1 gewährt werden. Die Leistungen sollen als Sachleistungen erbracht werden.
+(1) Leistungsberechtigte nach § 1 Absatz 1 Nummer 2a und 5, für die ein Ausreisetermin und eine Ausreisemöglichkeit feststehen, haben ab dem auf den Ausreisetermin folgenden Tag keinen Anspruch auf Leistungen nach den §§ 2, 3 und 6, es sei denn, die Ausreise konnte aus Gründen, die sie nicht zu vertreten haben, nicht durchgeführt werden. Ihnen werden bis zu ihrer Ausreise oder der Durchführung ihrer Abschiebung nur noch Leistungen zur Deckung ihres Bedarfs an Ernährung und Unterkunft einschließlich Heizung sowie Körper- und Gesundheitspflege gewährt. Nur soweit im Einzelfall besondere Umstände vorliegen, können ihnen auch andere Leistungen im Sinne von § 3 Absatz 1 Satz 1 gewährt werden. Die Leistungen sollen als Sachleistungen erbracht werden.
 
-(2) Leistungsberechtigte nach § 1 Absatz 1 Nummer 4 und 5 und Leistungsberechtigte nach § 1 Absatz 1 Nummer 6, soweit es sich um Familienangehörige der in § 1 Absatz 1 Nummer 4 und 5 genannten Personen handelt, die sich in den Geltungsbereich dieses Gesetzes begeben haben, um Leistungen nach diesem Gesetz zu erlangen, erhalten nur Leistungen entsprechend Absatz 1.
+(2) Leistungsberechtigte nach § 1 Absatz 1 Nummer 2a, 4 und 5 und Leistungsberechtigte nach § 1 Absatz 1 Nummer 6, soweit es sich um Familienangehörige der in § 1 Absatz 1 Nummer 2a, 4 und 5 genannten Personen handelt, die sich in den Geltungsbereich dieses Gesetzes begeben haben, um Leistungen nach diesem Gesetz zu erlangen, erhalten nur Leistungen entsprechend Absatz 1.
 
-(3) Leistungsberechtigte nach § 1 Absatz 1 Nummer 4 und 5, bei denen aus von ihnen selbst zu vertretenden Gründen aufenthaltsbeendende Maßnahmen nicht vollzogen werden können, erhalten ab dem auf die Vollziehbarkeit einer Abschiebungsandrohung oder Vollziehbarkeit einer Abschiebungsanordnung folgenden Tag nur Leistungen entsprechend Absatz 1. Können bei nach § 1 Absatz 1 Nummer 6 leistungsberechtigten Ehegatten, Lebenspartnern oder minderjährigen Kindern von Leistungsberechtigten nach § 1 Absatz 1 Nummer 4 oder 5 aus von ihnen selbst zu vertretenden Gründen aufenthaltsbeendende Maßnahmen nicht vollzogen werden, so gilt Satz 1 entsprechend.
+(3) Leistungsberechtigte nach § 1 Absatz 1 Nummer 2a, 4 und 5, bei denen aus von ihnen selbst zu vertretenden Gründen aufenthaltsbeendende Maßnahmen nicht vollzogen werden können, erhalten ab dem auf die Vollziehbarkeit einer Einreiseverweigerung, die Vollziehbarkeit einer Abschiebungsandrohung oder Vollziehbarkeit einer Abschiebungsanordnung folgenden Tag nur Leistungen entsprechend Absatz 1. Von Satz 1 umfasst sind insbesondere auch Leistungsberechtigte mit einer Duldung nach § 60b des Aufenthaltsgesetzes für Personen mit ungeklärter Identität, sofern nicht Tatsachen die Annahme rechtfertigen, dass Leistungsberechtigte die Gründe, auf Grund derer aufenthaltsbeendende Maßnahmen nicht vollzogen werden können, nicht oder nicht mehr selbst zu vertreten haben. Können bei nach § 1 Absatz 1 Nummer 6 leistungsberechtigten Ehegatten, Lebenspartnern oder minderjährigen Kindern von Leistungsberechtigten nach § 1 Absatz 1 Nummer 4 oder 5 aus von ihnen selbst zu vertretenden Gründen aufenthaltsbeendende Maßnahmen nicht vollzogen werden, so gilt Satz 1 entsprechend.
 
-(4) Leistungsberechtigte nach § 1 Absatz 1 Nummer 1, 1a oder 5, für die in Abweichung von der Regelzuständigkeit nach der Verordnung (EU) Nr. 604/2013 des Europäischen Parlaments und des Rates vom 26. Juni 2013 zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines von einem Drittstaatsangehörigen oder Staatenlosen in einem Mitgliedstaat gestellten Antrags auf internationalen Schutz zuständig ist (ABl. L 180 vom 29.6.2013, S. 31) nach einer Verteilung durch die Europäische Union ein anderer Mitgliedstaat oder ein am Verteilmechanismus teilnehmender Drittstaat, der die Verordnung (EU) Nr. 604/2013 anwendet, zuständig ist, erhalten ebenfalls nur Leistungen entsprechend Absatz 1. Satz 1 gilt entsprechend für Leistungsberechtigte nach § 1 Absatz 1 Nummer 1 oder 1a, denen bereits von einem anderen Mitgliedstaat der Europäischen Union oder von einem am Verteilmechanismus teilnehmenden Drittstaat im Sinne von Satz 1
+(4) Leistungsberechtigte nach § 1 Absatz 1 Nummer 1, 1a, 2 oder 5, für die in Abweichung von der Regelzuständigkeit nach der Verordnung (EU) 2024/1351 nach einer Verteilung durch die Europäische Union ein anderer Mitgliedstaat oder ein am Verteilmechanismus teilnehmender Drittstaat, der die Verordnung (EU) 2024/1351 anwendet, zuständig ist, erhalten ebenfalls nur Leistungen entsprechend Absatz 1. Satz 1 gilt entsprechend für Leistungsberechtigte nach § 1 Absatz 1 Nummer 1, 1a und 2, denen bereits von einem anderen Mitgliedstaat der Europäischen Union oder von einem am Verteilmechanismus teilnehmenden Drittstaat im Sinne von Satz 1
 
 1. internationaler Schutz oder
 
 2. aus anderen Gründen ein Aufenthaltsrecht gewährt worden ist,
 
-(5) Leistungsberechtigte nach § 1 Absatz 1 Nummer 1, 1a oder 7 erhalten nur Leistungen entsprechend Absatz 1, wenn
+wenn der internationale Schutz oder das aus anderen Gründen gewährte Aufenthaltsrecht fortbesteht. Satz 2 Nummer 2 gilt für Leistungsberechtigte nach § 1 Absatz 1 Nummer 2a und 5 entsprechend.
 
-1. sie ihrer Pflicht nach § 13 Absatz 3 Satz 3 des Asylgesetzes nicht nachkommen,
+(5) Leistungsberechtigte nach § 1 Absatz 1 Nummer 1, 1a, 2 oder 7 erhalten nur Leistungen entsprechend Absatz 1, wenn
+
+1. sie ihrer Pflicht nach Artikel 28 Absatz 1 der Verordnung (EU) 2024/1348 nicht nachkommen,
 
 2. sie ihrer Mitwirkungspflicht nach § 15 Absatz 2 Nummer 4 des Asylgesetzes nicht nachkommen,
 
@@ -70,11 +89,21 @@
 
 7. sie Angaben über ihre Identität oder Staatsangehörigkeit verweigern,
 
+es sei denn, sie haben die Verletzung der Mitwirkungspflichten oder die Nichtwahrnehmung des Termins nicht zu vertreten oder ihnen war die Einhaltung der Mitwirkungspflichten oder die Wahrnehmung des Termins aus wichtigen Gründen nicht möglich. Die Anspruchseinschränkung nach Satz 1 endet, sobald sie die fehlende Mitwirkungshandlung erbracht oder den Termin zur förmlichen Antragstellung wahrgenommen haben.
+
 (6) Leistungsberechtigte nach § 1 Absatz 1, die nach Vollendung des 18. Lebensjahres vorsätzlich oder grob fahrlässig Vermögen, das gemäß § 7 Absatz 1 und 5 vor Eintritt von Leistungen nach diesem Gesetz aufzubrauchen ist,
 
 1. entgegen § 9 Absatz 3 dieses Gesetzes in Verbindung mit § 60 Absatz 1 Satz 1 Nummer 1 des Ersten Buches Sozialgesetzbuch nicht angeben oder
 
 2. entgegen § 9 Absatz 3 dieses Gesetzes in Verbindung mit § 60 Absatz 1 Satz 1 Nummer 2 des Ersten Buches Sozialgesetzbuch nicht unverzüglich mitteilen
+
+und deshalb zu Unrecht Leistungen nach diesem Gesetz beziehen, haben nur Anspruch auf Leistungen entsprechend Absatz 1.
+
+(7) Soweit hinreichend begründet und verhältnismäßig, erhalten Leistungsberechtigte nach § 1 Absatz 1 für die Dauer von höchstens einem Monat ebenso nur Leistungen entsprechend Absatz 1, wenn sie durch ihr Verhalten die Ordnung in der Aufnahmeeinrichtung im Sinne des § 44 des Asylgesetzes oder der Gemeinschaftsunterkunft im Sinne des § 53 des Asylgesetzes schwerwiegend beeinträchtigt oder in diesen Einrichtungen Personen bedroht oder sich gewalttätig verhalten haben. Die Verstöße nach Satz 1 werden der für die Leistungsgewährung zuständigen Behörde von der Leitung der Unterkunft schriftlich oder elektronisch mitgeteilt. Bei der Bemessung der Einschränkungsdauer werden Art und Umfang des Verstoßes und die konkreten Umstände, unter denen dieser Verstoß begangen wurde, berücksichtigt.
+
+(8) Leistungsberechtigte nach § 1 Absatz 1 Nummer 1, 1a, 2, 2a oder 4 bis 7, die ihren Pflichten gemäß einer Anordnung nach § 68 Absatz 1 Satz 1 oder Absatz 6 Satz 1 oder § 68a Absatz 1 Satz 1 oder Absatz 3 Satz 1 des Asylgesetzes nicht nachkommen, erhalten nur Leistungen entsprechend Absatz 1. Die Anspruchseinschränkung nach Satz 1 endet, sobald die Leistungsberechtigten ihre Pflichten gemäß der Anordnung nach § 68 Absatz 1 Satz 1 oder Absatz 6 Satz 1 oder § 68a Absatz 1 Satz 1 oder Absatz 3 Satz 1 des Asylgesetzes erfüllen.
+
+(9) Leistungsberechtigte nach § 1 Absatz 1 Nummer 2a und 5, denen eine Überstellungsentscheidung im Sinne des Artikels 67 Absatz 10 der Verordnung (EU) 2024/1351 zugestellt wurde und für die eine Abschiebung nach § 34a Absatz 1 Satz 1 des Asylgesetzes angeordnet wurde, erhalten nur Leistungen entsprechend Absatz 1, auch wenn die Entscheidung noch nicht unanfechtbar ist. Satz 1 gilt nicht, sofern ein Gericht die aufschiebende Wirkung der Klage angeordnet hat.
 
 ### § 2 — Leistungen in besonderen Fällen
 
@@ -84,7 +113,13 @@
 
 2. Leistungsberechtigte nach § 1 Absatz 1 Nummer 3 und 4 in einer nach dem Bundesausbildungsförderungsgesetz dem Grunde nach förderungsfähigen Ausbildung, deren Bedarf sich nach den §§ 12, 13 Absatz 1 in Verbindung mit Absatz 2 Nummer 1 oder nach § 13 Absatz 1 Nummer 1 in Verbindung mit Absatz 2 Nummer 2 des Bundesausbildungsförderungsgesetzes bemisst und die Leistungen nach dem Bundesausbildungsförderungsgesetz erhalten.
 
-(2) Bei der Unterbringung von Leistungsberechtigten nach Absatz 1 in einer Gemeinschaftsunterkunft bestimmt die zuständige Behörde die Form der Leistung auf Grund der örtlichen Umstände. Unabhängig von der Art der Unterbringung ist die Leistungserbringung auch in Form der Bezahlkarte möglich. Soweit einzelne Bedarfe des monatlichen Regelbedarfs entsprechend § 27a Absatz 2 Satz 1 des Zwölften Buches Sozialgesetzbuch nicht mittels der Bezahlkarte gedeckt werden können, sind diese als Geldleistung zu erbringen.
+Bei Leistungsberechtigten nach § 1 Absatz 1 Nummer 1 in einer nach dem Bundesausbildungsförderungsgesetz dem Grunde nach förderungsfähigen Ausbildung gilt anstelle des § 22 Absatz 1 des Zwölften Buches Sozialgesetzbuch, dass die zuständige Behörde Leistungen nach dem Dritten oder Vierten Kapitel des Zwölften Buches Sozialgesetzbuch als Beihilfe oder als Darlehen gewährt. § 28 des Zwölften Buches Sozialgesetzbuch in Verbindung mit dem Regelbedarfs-Ermittlungsgesetz und den §§ 28a, 40 des Zwölften Buches Sozialgesetzbuch findet auf Leistungsberechtigte nach Satz 1 mit den Maßgaben entsprechende Anwendung, dass
+
+1. bei der Unterbringung in einer Gemeinschaftsunterkunft im Sinne von § 53 Absatz 1 des Asylgesetzes oder in einer Aufnahmeeinrichtung nach § 44 Absatz 1 des Asylgesetzes für jede erwachsene Person ein Regelbedarf in Höhe der Regelbedarfsstufe 2 anerkannt wird;
+
+2. für jede erwachsene Person, die das 25. Lebensjahr noch nicht vollendet hat, unverheiratet ist und mit mindestens einem Elternteil in einer Wohnung im Sinne von § 8 Absatz 1 Satz 2 des Regelbedarfs-Ermittlungsgesetzes zusammenlebt, ein Regelbedarf in Höhe der Regelbedarfsstufe 3 anerkannt wird.
+
+(2) Bei der Unterbringung von Leistungsberechtigten nach Absatz 1 in einer Gemeinschaftsunterkunft im Sinne des § 53 Absatz 1 des Asylgesetzes oder in einer Aufnahmeeinrichtung im Sinne des § 44 Absatz 1 des Asylgesetzes bestimmt die zuständige Behörde die Form der Leistung auf Grund der örtlichen Umstände. Unabhängig von der Art der Unterbringung ist die Leistungserbringung auch in Form der Bezahlkarte möglich. Soweit einzelne Bedarfe des monatlichen Regelbedarfs entsprechend § 27a Absatz 2 Satz 1 des Zwölften Buches Sozialgesetzbuch nicht mittels der Bezahlkarte gedeckt werden können, sind diese als Geldleistung zu erbringen.
 
 (3) Minderjährige Kinder, die mit ihren Eltern oder einem Elternteil in einer Haushaltsgemeinschaft leben, erhalten Leistungen nach Absatz 1 auch dann, wenn mindestens ein Elternteil in der Haushaltsgemeinschaft Leistungen nach Absatz 1 erhält.
 
@@ -110,9 +145,17 @@
 
 1. erwachsene Leistungsberechtigte, die in einer Wohnung im Sinne von § 8 Absatz 1 Satz 2 des Regelbedarfs-Ermittlungsgesetzes leben und für die nicht Nummer 2 Buchstabe a oder Nummer 3 Buchstabe a gelten, sowie für jugendliche Leistungsberechtigte, die nicht mit mindestens einem Elternteil in einer Wohnung leben, je 162 Euro;
 
-2. erwachsene Leistungsberechtigte je 146 Euro, wenn sie a)in einer Wohnung im Sinne von § 8 Absatz 1 Satz 2 des Regelbedarfs-Ermittlungsgesetzes mit einem Ehegatten oder Lebenspartner oder in eheähnlicher oder lebenspartnerschaftsähnlicher Gemeinschaft mit einem Partner zusammenleben;b)nicht in einer Wohnung leben, weil sie in einer Aufnahmeeinrichtung im Sinne von § 44 Absatz 1 des Asylgesetzes oder in einer Gemeinschaftsunterkunft im Sinne von § 53 Absatz 1 des Asylgesetzes oder nicht nur kurzfristig in einer vergleichbaren sonstigen Unterkunft untergebracht sind; in einer Wohnung im Sinne von § 8 Absatz 1 Satz 2 des Regelbedarfs-Ermittlungsgesetzes mit einem Ehegatten oder Lebenspartner oder in eheähnlicher oder lebenspartnerschaftsähnlicher Gemeinschaft mit einem Partner zusammenleben; nicht in einer Wohnung leben, weil sie in einer Aufnahmeeinrichtung im Sinne von § 44 Absatz 1 des Asylgesetzes oder in einer Gemeinschaftsunterkunft im Sinne von § 53 Absatz 1 des Asylgesetzes oder nicht nur kurzfristig in einer vergleichbaren sonstigen Unterkunft untergebracht sind;
+2. erwachsene Leistungsberechtigte je 146 Euro, wenn sie
 
-3. erwachsene Leistungsberechtigte je 130 Euro, wenn sie a)das 25. Lebensjahr noch nicht vollendet haben, unverheiratet sind und mit mindestens einem Elternteil in einer Wohnung im Sinne von § 8 Absatz 1 Satz 2 des Regelbedarfs-Ermittlungsgesetzes zusammenleben;b)in einer stationären Einrichtung untergebracht sind; das 25. Lebensjahr noch nicht vollendet haben, unverheiratet sind und mit mindestens einem Elternteil in einer Wohnung im Sinne von § 8 Absatz 1 Satz 2 des Regelbedarfs-Ermittlungsgesetzes zusammenleben; in einer stationären Einrichtung untergebracht sind;
+a) in einer Wohnung im Sinne von § 8 Absatz 1 Satz 2 des Regelbedarfs-Ermittlungsgesetzes mit einem Ehegatten oder Lebenspartner oder in eheähnlicher oder lebenspartnerschaftsähnlicher Gemeinschaft mit einem Partner zusammenleben;
+
+b) nicht in einer Wohnung leben, weil sie in einer Aufnahmeeinrichtung im Sinne von § 44 Absatz 1 des Asylgesetzes oder in einer Gemeinschaftsunterkunft im Sinne von § 53 Absatz 1 des Asylgesetzes oder nicht nur kurzfristig in einer vergleichbaren sonstigen Unterkunft untergebracht sind;
+
+3. erwachsene Leistungsberechtigte je 130 Euro, wenn sie
+
+a) das 25. Lebensjahr noch nicht vollendet haben, unverheiratet sind und mit mindestens einem Elternteil in einer Wohnung im Sinne von § 8 Absatz 1 Satz 2 des Regelbedarfs-Ermittlungsgesetzes zusammenleben;
+
+b) in einer stationären Einrichtung untergebracht sind;
 
 4. jugendliche Leistungsberechtigte vom Beginn des 15. bis zur Vollendung des 18. Lebensjahres 110 Euro;
 
@@ -124,9 +167,17 @@
 
 1. erwachsene Leistungsberechtigte, die in einer Wohnung im Sinne von § 8 Absatz 1 Satz 2 des Regelbedarfs-Ermittlungsgesetzes leben und für die nicht Nummer 2 Buchstabe a oder Nummer 3 Buchstabe a gelten, sowie für jugendliche Leistungsberechtigte, die nicht mit mindestens einem Elternteil in einer Wohnung leben, je 202 Euro;
 
-2. erwachsene Leistungsberechtigte je 182 Euro, wenn sie a)in einer Wohnung im Sinne von § 8 Absatz 1 Satz 2 des Regelbedarfs-Ermittlungsgesetzes mit einem Ehegatten oder Lebenspartner oder in eheähnlicher oder lebenspartnerschaftsähnlicher Gemeinschaft mit einem Partner zusammenleben;b)nicht in einer Wohnung leben, weil sie in einer Aufnahmeeinrichtung im Sinne von § 44 Absatz 1 des Asylgesetzes oder in einer Gemeinschaftsunterkunft im Sinne von § 53 Absatz 1 des Asylgesetzes oder nicht nur kurzfristig in einer vergleichbaren sonstigen Unterkunft untergebracht sind; in einer Wohnung im Sinne von § 8 Absatz 1 Satz 2 des Regelbedarfs-Ermittlungsgesetzes mit einem Ehegatten oder Lebenspartner oder in eheähnlicher oder lebenspartnerschaftsähnlicher Gemeinschaft mit einem Partner zusammenleben; nicht in einer Wohnung leben, weil sie in einer Aufnahmeeinrichtung im Sinne von § 44 Absatz 1 des Asylgesetzes oder in einer Gemeinschaftsunterkunft im Sinne von § 53 Absatz 1 des Asylgesetzes oder nicht nur kurzfristig in einer vergleichbaren sonstigen Unterkunft untergebracht sind;
+2. erwachsene Leistungsberechtigte je 182 Euro, wenn sie
 
-3. erwachsene Leistungsberechtigte je 162 Euro, wenn sie a)das 25. Lebensjahr noch nicht vollendet haben, unverheiratet sind und mit mindestens einem Elternteil in einer Wohnung im Sinne von § 8 Absatz 1 Satz 2 des Regelbedarfs-Ermittlungsgesetzes zusammenleben;b)in einer stationären Einrichtung untergebracht sind; das 25. Lebensjahr noch nicht vollendet haben, unverheiratet sind und mit mindestens einem Elternteil in einer Wohnung im Sinne von § 8 Absatz 1 Satz 2 des Regelbedarfs-Ermittlungsgesetzes zusammenleben; in einer stationären Einrichtung untergebracht sind;
+a) in einer Wohnung im Sinne von § 8 Absatz 1 Satz 2 des Regelbedarfs-Ermittlungsgesetzes mit einem Ehegatten oder Lebenspartner oder in eheähnlicher oder lebenspartnerschaftsähnlicher Gemeinschaft mit einem Partner zusammenleben;
+
+b) nicht in einer Wohnung leben, weil sie in einer Aufnahmeeinrichtung im Sinne von § 44 Absatz 1 des Asylgesetzes oder in einer Gemeinschaftsunterkunft im Sinne von § 53 Absatz 1 des Asylgesetzes oder nicht nur kurzfristig in einer vergleichbaren sonstigen Unterkunft untergebracht sind;
+
+3. erwachsene Leistungsberechtigte je 162 Euro, wenn sie
+
+a) das 25. Lebensjahr noch nicht vollendet haben, unverheiratet sind und mit mindestens einem Elternteil in einer Wohnung im Sinne von § 8 Absatz 1 Satz 2 des Regelbedarfs-Ermittlungsgesetzes zusammenleben;
+
+b) in einer stationären Einrichtung untergebracht sind;
 
 4. jugendliche Leistungsberechtigte vom Beginn des 15. bis zur Vollendung des 18. Lebensjahres 213 Euro;
 
@@ -142,6 +193,8 @@
 
 (5) Liegen die Ergebnisse einer bundesweiten neuen Einkommens- und Verbrauchsstichprobe vor, werden die Höhe des Geldbetrags für alle notwendigen persönlichen Bedarfe und die Höhe des notwendigen Bedarfs neu festgesetzt.
 
+> (+++ Hinweis: Die Beträge nach den Absätzen 1 und 2 ergeben sich für die Zeit ab 1.1.2020 aus Bek. v. 1.10.2019 I 1429 Die Beträge nach den Absätzen 1 und 2 ergeben sich für die Zeit ab 1.1.2022 aus Bek. v. 12.10.2021 I 4678 Die Beträge nach den Absätzen 1 und 2 ergeben sich für die Zeit ab 1.1.2023 aus Bek. v. 21.12.2022 I 2601 Die Beträge nach den Absätzen 1 und 2 ergeben sich für die Zeit ab 1.1.2024 aus Bek. v. 19.10.2023 I Nr. 288 Die Beträge nach den Absätzen 1 und 2 ergeben sich für die Zeit ab 1.1.2025 aus Bek. v. 23.10.2024 I Nr. 325 Die Beträge nach den Absätzen 1 und 2 ergeben sich für die Zeit ab 1.1.2026 aus Bek. v. 23.10.2025 I Nr. 251 +++)
+
 ### § 4 — Leistungen bei Krankheit, Schwangerschaft und Geburt
 
 (1) Zur Behandlung akuter Erkrankungen und Schmerzzustände sind die erforderliche ärztliche und zahnärztliche Behandlung einschließlich der Versorgung mit Arznei- und Verbandmitteln sowie sonstiger zur Genesung, zur Besserung oder zur Linderung von Krankheiten oder Krankheitsfolgen erforderlichen Leistungen zu gewähren. Zur Verhütung und Früherkennung von Krankheiten werden Schutzimpfungen entsprechend den §§ 47, 52 Absatz 1 Satz 1 des Zwölften Buches Sozialgesetzbuch und die medizinisch gebotenen Vorsorgeuntersuchungen erbracht. Eine Versorgung mit Zahnersatz erfolgt nur, soweit dies im Einzelfall aus medizinischen Gründen unaufschiebbar ist.
@@ -149,6 +202,8 @@
 (2) Werdenden Müttern und Wöchnerinnen sind ärztliche und pflegerische Hilfe und Betreuung, Hebammenhilfe, Arznei-, Verband- und Heilmittel zu gewähren.
 
 (3) Die zuständige Behörde stellt die Versorgung mit den Leistungen nach den Absätzen 1 und 2 sicher. Sie stellt auch sicher, dass den Leistungsberechtigten frühzeitig eine Vervollständigung ihres Impfschutzes angeboten wird. Soweit die Leistungen durch niedergelassene Ärzte oder Zahnärzte erfolgen, richtet sich die Vergütung nach den am Ort der Niederlassung des Arztes oder Zahnarztes geltenden Verträgen nach § 72 Absatz 2 und § 132e Absatz 1 des Fünften Buches Sozialgesetzbuch. Die zuständige Behörde bestimmt, welcher Vertrag Anwendung findet.
+
+(4) Abweichend von den Absätzen 1 bis 3 sind die §§ 47 bis 52 des Zwölften Buches Sozialgesetzbuch auf minderjährige Leistungsberechtigte entsprechend anzuwenden. Zuzahlungen und Eigenbeteiligungen sind von der zuständigen Leistungsbehörde zu übernehmen. Auf Grundlage von Satz 1 begonnene medizinische Behandlungen sind bei Eintritt der Volljährigkeit der Leistungsberechtigten ohne Unterbrechung oder Verzögerung weiter zu gewähren. Satz 3 gilt entsprechend für Personen, die vor Eintritt der Volljährigkeit Leistungen auf Grundlage des § 40 des Achten Buches Sozialgesetzbuch erhalten haben.
 
 ### § 5 — Arbeitsgelegenheiten
 
@@ -220,6 +275,8 @@ Zur Bestimmung des Zeitpunkts des Einsetzens der Leistungen nach den §§ 3, 4 u
 
 4. die mit der Erzielung des Einkommens verbundenen notwendigen Ausgaben.
 
+Übersteigt das Einkommen in den Fällen von Satz 2 den Betrag von einem Zwölftel des in § 3 Nummer 26 des Einkommensteuergesetzes genannten Betrags monatlich, findet Satz 3 Nummer 3 und 4 mit der Maßgabe Anwendung, dass eine Absetzung der dort genannten Aufwendungen nur erfolgt, soweit die oder der Leistungsberechtigte nachweist, dass die Summe dieser Aufwendungen den Betrag von einem Zwölftel des in § 3 Nummer 26 des Einkommensteuergesetzes genannten Betrags monatlich übersteigt. Die Möglichkeit zur Absetzung der Beträge nach Satz 3 von Einkommen aus Erwerbstätigkeit bleibt unberührt.
+
 (4) Hat ein Leistungsberechtigter einen Anspruch gegen einen anderen, so kann die zuständige Behörde den Anspruch in entsprechender Anwendung des § 93 des Zwölften Buches Sozialgesetzbuch auf sich überleiten.
 
 (5) Von dem Vermögen nach Absatz 1 Satz 1 ist für den Leistungsberechtigten und seine Familienangehörigen, die im selben Haushalt leben, jeweils ein Freibetrag in Höhe von 200 Euro abzusetzen. Bei der Anwendung von Absatz 1 bleiben ferner Vermögensgegenstände außer Betracht, die zur Aufnahme oder Fortsetzung der Berufsausbildung oder der Erwerbstätigkeit unentbehrlich sind. Dasselbe gilt für Entschädigungszahlungen nach Gesetzen, die eine entsprechende Anwendung des Kapitels 9 des Vierzehnten Buches Sozialgesetzbuch vorsehen.
@@ -258,6 +315,12 @@ Leistungsberechtigte, die eine unselbständige oder selbständige Erwerbstätigk
 
 3. die §§ 102 bis 114 über Erstattungsansprüche der Leistungsträger untereinander.
 
+§ 44 des Zehnten Buches Sozialgesetzbuch gilt jedoch nur mit der Maßgabe, dass
+
+1. rechtswidrige nicht begünstigende Verwaltungsakte nach den Absätzen 1 und 2 nicht später als vier Jahre nach Ablauf des Jahres, in dem der Verwaltungsakt bekanntgegeben wurde, zurückzunehmen sind; ausreichend ist, wenn die Rücknahme innerhalb dieses Zeitraums beantragt wird,
+
+2. anstelle des Zeitraums von vier Jahren nach Absatz 4 Satz 1 ein Zeitraum von einem Jahr tritt.
+
 (5) Die §§ 117 und 118 des Zwölften Buches Sozialgesetzbuch sowie die auf Grund des § 120 Abs. 1 des Zwölften Buches Sozialgesetzbuch oder des § 117 des Bundessozialhilfegesetzes erlassenen Rechtsverordnungen sind entsprechend anzuwenden.
 
 ### § 10 — Bestimmungen durch Landesregierungen
@@ -284,7 +347,7 @@ Die Landesregierungen oder die von ihnen beauftragten obersten Landesbehörden b
 
 (1) Im Rahmen von Leistungen nach diesem Gesetz ist auf die Leistungen bestehender Rückführungs- und Weiterwanderungsprogramme, die Leistungsberechtigten gewährt werden können, hinzuweisen; in geeigneten Fällen ist auf eine Inanspruchnahme solcher Programme hinzuwirken.
 
-(2) Leistungsberechtigten darf in den Teilen der Bundesrepublik Deutschland, in denen sie sich einer asyl- oder ausländerrechtlichen räumlichen Beschränkung zuwider aufhalten, von der für den tatsächlichen Aufenthaltsort zuständigen Behörde regelmäßig nur eine Reisebeihilfe zur Deckung des unabweisbaren Bedarfs für die Reise zu ihrem rechtmäßigen Aufenthaltsort gewährt werden. Leistungsberechtigten darf in den Teilen der Bundesrepublik Deutschland, in denen sie entgegen einer Wohnsitzauflage ihren gewöhnlichen Aufenthalt nehmen, von der für den tatsächlichen Aufenthaltsort zuständigen Behörde regelmäßig nur eine Reisebeihilfe zur Deckung des unabweisbaren Bedarfs für die Reise zu dem Ort gewährt werden, an dem sie entsprechend der Wohnsitzauflage ihren gewöhnlichen Aufenthalt zu nehmen haben. Die Leistungen nach den Sätzen 1 und 2 können als Sach- oder Geldleistung oder mittels Bezahlkarte erbracht werden.
+(2) Leistungsberechtigten darf in den Teilen der Bundesrepublik Deutschland, in denen sie sich einer asyl- oder ausländerrechtlichen räumlichen Beschränkung oder einer Verpflichtung nach § 68 Absatz 1 Satz 1 oder § 68a Absatz 1 Satz 1 des Asylgesetzes zuwider aufhalten, von der für den tatsächlichen Aufenthaltsort zuständigen Behörde regelmäßig nur eine Reisebeihilfe zur Deckung des unabweisbaren Bedarfs für die Reise zu ihrem rechtmäßigen Aufenthaltsort gewährt werden. Leistungsberechtigten darf in den Teilen der Bundesrepublik Deutschland, in denen sie entgegen einer Wohnsitzauflage ihren gewöhnlichen Aufenthalt nehmen, von der für den tatsächlichen Aufenthaltsort zuständigen Behörde regelmäßig nur eine Reisebeihilfe zur Deckung des unabweisbaren Bedarfs für die Reise zu dem Ort gewährt werden, an dem sie entsprechend der Wohnsitzauflage ihren gewöhnlichen Aufenthalt zu nehmen haben. Die Leistungen nach den Sätzen 1 und 2 können als Sach- oder Geldleistung oder mittels Bezahlkarte erbracht werden.
 
 (2a) Leistungsberechtigte nach § 1 Absatz 1 Nummer 1a erhalten bis zur Ausstellung eines Ankunftsnachweises nach § 63a des Asylgesetzes nur Leistungen entsprechend § 1a Absatz 1. An die Stelle der Leistungen nach Satz 1 treten die Leistungen nach den §§ 3 bis 6, auch wenn dem Leistungsberechtigten ein Ankunftsnachweis nach § 63a Absatz 1 Satz 1 des Asylgesetzes noch nicht ausgestellt wurde, sofern
 
@@ -293,6 +356,12 @@ Die Landesregierungen oder die von ihnen beauftragten obersten Landesbehörden b
 2. der Leistungsberechtigte von der Aufnahmeeinrichtung, auf die er verteilt worden ist, aufgenommen worden ist, und
 
 3. der Leistungsberechtigte die fehlende Ausstellung des Ankunftsnachweises nicht zu vertreten hat.
+
+Der Leistungsberechtigte hat die fehlende Ausstellung des Ankunftsnachweises insbesondere dann nicht zu vertreten, wenn in der für die Ausstellung seines Ankunftsnachweises zuständigen Stelle die technischen Voraussetzungen für die Ausstellung von Ankunftsnachweisen noch nicht vorliegen. Der Leistungsberechtigte hat die fehlende Ausstellung des Ankunftsnachweises zu vertreten, wenn er seine Mitwirkungspflichten nach § 15 Absatz 2 Nummer 1, 3, 4, 5 oder 7 des Asylgesetzes verletzt hat. Die Sätze 1 bis 4 gelten auch
+
+1. für Leistungsberechtigte nach § 1 Absatz 1 Nummer 5, die aus einem sicheren Drittstaat (§ 26a des Asylgesetzes) unerlaubt eingereist sind und als Asylsuchende nach den Vorschriften des Asylgesetzes oder des Aufenthaltsgesetzes erkennungsdienstlich zu behandeln sind, und
+
+2. für Leistungsberechtigte nach § 1 Absatz 1 Nummer 7, die einer Wohnverpflichtung nach § 71 Absatz 1 Satz 3 des Asylgesetzes in Verbindung mit den §§ 47 bis 50 des Asylgesetzes unterliegen.
 
 (3) Die zuständige Behörde überprüft die Personen, die Leistungen nach diesem Gesetz beziehen, auf Übereinstimmung der ihr vorliegenden Daten mit den der Ausländerbehörde über diese Personen vorliegenden Daten. Sie darf für die Überprüfung nach Satz 1 Name, Vorname (Rufname), Geburtsdatum, Geburtsort, Staatsangehörigkeiten, Geschlecht, Familienstand, Anschrift, Aufenthaltsstatus und Aufenthaltszeiten dieser Personen sowie die für diese Personen eingegangenen Verpflichtungen nach § 68 des Aufenthaltsgesetzes der zuständigen Ausländerbehörde übermitteln. Die Ausländerbehörde führt den Abgleich mit den nach Satz 2 übermittelten Daten durch und übermittelt der zuständigen Behörde die Ergebnisse des Abgleichs. Die Ausländerbehörde übermittelt der zuständigen Behörde ferner Änderungen der in Satz 2 genannten Daten. Die Überprüfungen können auch regelmäßig im Wege des automatisierten Datenabgleichs durchgeführt werden.
 
@@ -310,19 +379,69 @@ Die Landesregierungen oder die von ihnen beauftragten obersten Landesbehörden b
 
 (1) Zur Beurteilung der Auswirkungen dieses Gesetzes und zu seiner Fortentwicklung werden Erhebungen über
 
-1. die Empfängera)von Leistungen in besonderen Fällen (§ 2),b)von Grundleistungen (§ 3),c)von anderen Leistungen (§§ 4, 5 und 6), von Leistungen in besonderen Fällen (§ 2), von Grundleistungen (§ 3), von anderen Leistungen (§§ 4, 5 und 6),
+1. die Empfänger
+
+a) von Leistungen in besonderen Fällen (§ 2),
+
+b) von Grundleistungen (§ 3),
+
+c) von anderen Leistungen (§§ 4, 5 und 6),
 
 2. die Ausgaben und Einnahmen nach diesem Gesetz
 
+als Bundesstatistik durchgeführt.
+
 (2) Erhebungsmerkmale sind
 
-1. bei den Erhebungen nach Absatz 1 Nr. 1 Buchstabe a und ba)für jeden Leistungsempfänger:Geschlecht; Geburtsmonat und -jahr; Staatsangehörigkeit; aufenthaltsrechtlicher Status; Beginn der Leistungsgewährung nach Monat und Jahr;b)für Leistungsempfänger nach § 2 zusätzlich:Art und Form der Leistungen im Laufe und am Ende eines Berichtsjahres sowie die Regelbedarfsstufe;c)für Leistungsempfänger nach § 3 zusätzlich:Form der Grundleistung im Laufe und am Ende eines Berichtsjahres sowie Leistungsempfänger differenziert nach § 3a Absatz 1 Nummer 1 bis 6;d)für Haushalte:Wohngemeinde und Gemeindeteil; Art des Trägers; Art der Unterbringung; Art und Höhe des eingesetzten Einkommens und Vermögens;e)für Empfänger von Leistungen für Bildung und Teilhabe nach den §§ 2 und 3 Absatz 3 in Verbindung mit den §§ 34 bis 34b des Zwölften Buches Sozialgesetzbuch die Höhe dieser Leistungen unterteilt nach aa)Schulausflügen von Schülerinnen und Schülern sowie Kindern, die eine Kindertageseinrichtung besuchen,bb)mehrtägigen Klassenfahrten von Schülerinnen und Schülern sowie Kindern, die eine Kindertageseinrichtung besuchen,cc)Ausstattung mit persönlichem Schulbedarf,dd)Schülerbeförderung,ee)Lernförderung,ff)Mehraufwendungen für die Teilnahme an einer gemeinschaftlichen Mittagsverpflegung von Schülerinnen und Schülern in schulischer Verantwortung sowie von Kindern in einer Kindertageseinrichtung und in der Kindertagespflege,gg)Teilhabe am sozialen und kulturellen Leben in der Gemeinschaft;f)(aufgehoben)g)bei Erhebungen zum Jahresende zusätzlich zu den unter den Buchstaben a bis d genannten Merkmalen:Art und Form anderer Leistungen nach diesem Gesetz im Laufe und am Ende des Berichtsjahres; Beteiligung am Erwerbsleben; für jeden Leistungsempfänger: Geschlecht; Geburtsmonat und -jahr; Staatsangehörigkeit; aufenthaltsrechtlicher Status; Beginn der Leistungsgewährung nach Monat und Jahr; für Leistungsempfänger nach § 2 zusätzlich: Art und Form der Leistungen im Laufe und am Ende eines Berichtsjahres sowie die Regelbedarfsstufe; für Leistungsempfänger nach § 3 zusätzlich: Form der Grundleistung im Laufe und am Ende eines Berichtsjahres sowie Leistungsempfänger differenziert nach § 3a Absatz 1 Nummer 1 bis 6; für Haushalte: Wohngemeinde und Gemeindeteil; Art des Trägers; Art der Unterbringung; Art und Höhe des eingesetzten Einkommens und Vermögens; für Empfänger von Leistungen für Bildung und Teilhabe nach den §§ 2 und 3 Absatz 3 in Verbindung mit den §§ 34 bis 34b des Zwölften Buches Sozialgesetzbuch die Höhe dieser Leistungen unterteilt nach aa)Schulausflügen von Schülerinnen und Schülern sowie Kindern, die eine Kindertageseinrichtung besuchen,bb)mehrtägigen Klassenfahrten von Schülerinnen und Schülern sowie Kindern, die eine Kindertageseinrichtung besuchen,cc)Ausstattung mit persönlichem Schulbedarf,dd)Schülerbeförderung,ee)Lernförderung,ff)Mehraufwendungen für die Teilnahme an einer gemeinschaftlichen Mittagsverpflegung von Schülerinnen und Schülern in schulischer Verantwortung sowie von Kindern in einer Kindertageseinrichtung und in der Kindertagespflege,gg)Teilhabe am sozialen und kulturellen Leben in der Gemeinschaft; Schulausflügen von Schülerinnen und Schülern sowie Kindern, die eine Kindertageseinrichtung besuchen, mehrtägigen Klassenfahrten von Schülerinnen und Schülern sowie Kindern, die eine Kindertageseinrichtung besuchen, Ausstattung mit persönlichem Schulbedarf, Schülerbeförderung, Lernförderung, Mehraufwendungen für die Teilnahme an einer gemeinschaftlichen Mittagsverpflegung von Schülerinnen und Schülern in schulischer Verantwortung sowie von Kindern in einer Kindertageseinrichtung und in der Kindertagespflege, Teilhabe am sozialen und kulturellen Leben in der Gemeinschaft; (aufgehoben) bei Erhebungen zum Jahresende zusätzlich zu den unter den Buchstaben a bis d genannten Merkmalen: Art und Form anderer Leistungen nach diesem Gesetz im Laufe und am Ende des Berichtsjahres; Beteiligung am Erwerbsleben;
+1. bei den Erhebungen nach Absatz 1 Nr. 1 Buchstabe a und b
 
-2. bei den Erhebungen nach Absatz 1 Nr. 1 Buchstabe c für jeden Leistungsempfänger: Geschlecht; Geburtsmonat und -jahr; Staatsangehörigkeit; aufenthaltsrechtlicher Status; Art und Form der Leistung im Laufe und am Ende des Berichtsjahres; Typ des Leistungsempfängers nach § 3a Absatz 1 Nummer 1 bis 6; Wohngemeinde und Gemeindeteil; Art des Trägers; Art der Unterbringung;
+a) für jeden Leistungsempfänger:
+
+Geschlecht; Geburtsmonat und -jahr; Staatsangehörigkeit; aufenthaltsrechtlicher Status; Beginn der Leistungsgewährung nach Monat und Jahr;
+
+b) für Leistungsempfänger nach § 2 zusätzlich:
+
+Art und Form der Leistungen im Laufe und am Ende eines Berichtsjahres sowie die Regelbedarfsstufe;
+
+c) für Leistungsempfänger nach § 3 zusätzlich:
+
+Form der Grundleistung im Laufe und am Ende eines Berichtsjahres sowie Leistungsempfänger differenziert nach § 3a Absatz 1 Nummer 1 bis 6;
+
+d) für Haushalte:
+
+Wohngemeinde und Gemeindeteil; Art des Trägers; Art der Unterbringung; Art und Höhe des eingesetzten Einkommens und Vermögens;
+
+e) für Empfänger von Leistungen für Bildung und Teilhabe nach den §§ 2 und 3 Absatz 3 in Verbindung mit den §§ 34 bis 34b des Zwölften Buches Sozialgesetzbuch die Höhe dieser Leistungen unterteilt nach
+
+aa) Schulausflügen von Schülerinnen und Schülern sowie Kindern, die eine Kindertageseinrichtung besuchen,
+
+bb) mehrtägigen Klassenfahrten von Schülerinnen und Schülern sowie Kindern, die eine Kindertageseinrichtung besuchen,
+
+cc) Ausstattung mit persönlichem Schulbedarf,
+
+dd) Schülerbeförderung,
+
+ee) Lernförderung,
+
+ff) Mehraufwendungen für die Teilnahme an einer gemeinschaftlichen Mittagsverpflegung von Schülerinnen und Schülern in schulischer Verantwortung sowie von Kindern in einer Kindertageseinrichtung und in der Kindertagespflege,
+
+gg) Teilhabe am sozialen und kulturellen Leben in der Gemeinschaft;
+
+f) (aufgehoben)
+
+g) bei Erhebungen zum Jahresende zusätzlich zu den unter den Buchstaben a bis d genannten Merkmalen:
+
+Art und Form anderer Leistungen nach diesem Gesetz im Laufe und am Ende des Berichtsjahres; Beteiligung am Erwerbsleben;
+
+2. bei den Erhebungen nach Absatz 1 Nr. 1 Buchstabe c für jeden Leistungsempfänger:
+
+Geschlecht; Geburtsmonat und -jahr; Staatsangehörigkeit; aufenthaltsrechtlicher Status; Art und Form der Leistung im Laufe und am Ende des Berichtsjahres; Typ des Leistungsempfängers nach § 3a Absatz 1 Nummer 1 bis 6; Wohngemeinde und Gemeindeteil; Art des Trägers; Art der Unterbringung;
 
 2a. (weggefallen)
 
-3. bei der Erhebung nach Absatz 1 Nr. 2: Art des Trägers; Ausgaben nach Art und Form der Leistungen sowie Unterbringungsform; Einnahmen nach Einnahmearten und Unterbringungsform.
+3. bei der Erhebung nach Absatz 1 Nr. 2:
+
+Art des Trägers; Ausgaben nach Art und Form der Leistungen sowie Unterbringungsform; Einnahmen nach Einnahmearten und Unterbringungsform.
 
 (3) Hilfsmerkmale sind
 
@@ -331,6 +450,8 @@ Die Landesregierungen oder die von ihnen beauftragten obersten Landesbehörden b
 2. für die Erhebungen nach Absatz 2 Nummer 1 und 2 die Kenn-Nummern der Leistungsempfänger,
 
 3. Name und Kontaktdaten der für eventuelle Rückfragen zur Verfügung stehenden Person.
+
+Die Kenn-Nummern nach Satz 1 Nr. 2 dienen der Prüfung der Richtigkeit der Statistik und der Fortschreibung der jeweils letzten Bestandserhebung. Sie enthalten keine Angaben über persönliche und sachliche Verhältnisse der Leistungsempfänger und sind zum frühestmöglichen Zeitpunkt, spätestens nach Abschluß der wiederkehrenden Bestandserhebung zu löschen.
 
 (4) Die Erhebungen nach Absatz 2 Nummer 1 Buchstabe a bis d und g sowie nach Absatz 2 Nummer 2 und 3 sind jährlich durchzuführen. Die Angaben für die Erhebung
 
@@ -341,6 +462,8 @@ b) (aufgehoben)
 c) (aufgehoben)
 
 d) nach Absatz 2 Nr. 2 und 3 sind für das abgelaufene Kalenderjahr
+
+zu erteilen.
 
 (5) Die Erhebungen nach Absatz 2 Nummer 1 Buchstabe e sind quartalsweise durchzuführen, wobei gleichzeitig Geschlecht, Geburtsmonat und -jahr, Wohngemeinde und Gemeindeteil, Staatsangehörigkeit sowie aufenthaltsrechtlicher Status zu erheben sind. Dabei ist die Angabe zur Höhe der einzelnen Leistungen für jeden Monat eines Quartals gesondert zu erheben.
 
@@ -383,6 +506,8 @@ Erwachsene Leistungsberechtigte, die für den Monat Juli 2022 Anspruch auf Leist
 2. ihnen wurde nach dem 24. Februar 2022 und vor dem 1. Juni 2022 eine Aufenthaltserlaubnis nach § 24 des Aufenthaltsgesetzes erteilt oder eine Fiktionsbescheinigung gemäß § 81 Absatz 5 in Verbindung mit Absatz 3 oder Absatz 4 des Aufenthaltsgesetzes ausgestellt und
 
 3. bei ihnen wurde entweder eine erkennungsdienstliche Behandlung nach § 49 des Aufenthaltsgesetzes oder nach § 16 des Asylgesetzes durchgeführt oder ihre Daten wurden nach § 3 des AZR-Gesetzes gespeichert.
+
+Der Leistungsanspruch endet mit Ablauf des Monats, der dem Monat vorausgeht, für den der zuständige Träger der Grundsicherung für Arbeitsuchende nach § 74 Absatz 5 Satz 3 des Zweiten Buches Sozialgesetzbuch oder der zuständige Träger der Leistungen nach dem Dritten oder Vierten Kapitel des Zwölften Buches Sozialgesetzbuch nach § 146 Absatz 5 Satz 3 des Zwölften Buches Sozialgesetzbuch die Aufnahme der laufenden Leistungsgewährung gegenüber der für die Durchführung dieses Gesetzes zuständigen Behörde anzeigt.
 
 (2) Die Leistungen nach diesem Gesetz gemäß Absatz 1 sind gegenüber den Leistungen nach dem Zweiten und Zwölften Buch Sozialgesetzbuch nachrangig.
 

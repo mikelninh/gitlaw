@@ -53,8 +53,7 @@ Auf Grund des § 46 Abs. 2 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 
 (2) Die Prüfung ist nach Maßgabe der §§ 4 bis 7 praktisch, schriftlich und mündlich durchzuführen.
 
-### § 4 — Prüfungsteil Grundlagen des Naturschutzes und
-der Landschaftspflege
+### § 4 — Prüfungsteil Grundlagen des Naturschutzes und der Landschaftspflege
 
 (1) Der Prüfungsteilnehmer soll nachweisen, daß er mit den Zielen des Naturschutzes und der Landschaftspflege vertraut ist, Zusammenhänge im Naturhaushalt erkennt und Belastungen von Natur und Umwelt erfassen und beurteilen kann.
 
@@ -78,12 +77,13 @@ der Landschaftspflege
 
 2. Erfassen und Bewerten von Umweltbelastungen.
 
+Die Ergebnisse sind in einem Prüfungsgespräch zu erläutern. Für die Lösung der Aufgabe, einschließlich des Prüfungsgesprächs, stehen bis zu drei Stunden zur Verfügung. Dabei soll das Prüfungsgespräch nicht länger als 30 Minuten dauern.
+
 (5) Die schriftliche Prüfung besteht aus einer unter Aufsicht anzufertigenden Arbeit und soll nicht länger als drei Stunden dauern. Sie bezieht sich insbesondere auf die in Absatz 2 genannten Inhalte, die nicht Gegenstand der praktischen Arbeit nach Absatz 4 sind.
 
 (6) Die schriftliche Prüfung ist durch eine mündliche Prüfung zu ergänzen, wenn diese für das Bestehen der Prüfung oder für die eindeutige Beurteilung der Prüfungsleistung von wesentlicher Bedeutung ist. Die mündliche Ergänzungsprüfung soll je Prüfungsteilnehmer nicht länger als 15 Minuten dauern. Das Ergebnis geht in die Bewertung der schriftlichen Prüfungsleistung ein.
 
-### § 5 — Prüfungsteil Informationstätigkeit und
-Besucherbetreuung
+### § 5 — Prüfungsteil Informationstätigkeit und Besucherbetreuung
 
 (1) Der Prüfungsteilnehmer soll nachweisen, daß er Informationen über Bedeutung, Gefährdung, Schutz und Pflege von Natur und Umwelt zielgruppengerecht vermitteln und Maßnahmen zur Besucherbetreuung ergreifen kann.
 
@@ -99,8 +99,7 @@ Besucherbetreuung
 
 (4) Die Informationsmaßnahme ist innerhalb von sieben Tagen schriftlich vorzubereiten, sie ist in einem Prüfungsgespräch vorzutragen und zu erläutern. Bei der Auswahl des Themas sollen Vorschläge des Prüfungsteilnehmers berücksichtigt werden. Die Präsentation der Informationsmaßnahme soll nicht länger als 30 Minuten und die Erläuterung nicht länger als 15 Minuten dauern.
 
-### § 6 — Prüfungsteil Maßnahmen des Naturschutzes und
-der Landschaftspflege
+### § 6 — Prüfungsteil Maßnahmen des Naturschutzes und der Landschaftspflege
 
 (1) Der Prüfungsteilnehmer soll nachweisen, daß er Arbeiten im Naturschutz und in der Landschaftspflege unter Berücksichtigung der Arbeitssicherheit und der einschlägigen Rechtsvorschriften selbständig planen, durchführen und beurteilen kann.
 

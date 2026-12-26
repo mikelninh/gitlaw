@@ -1,8 +1,4 @@
-# Gesetz zu dem Übereinkommen vom 29. Januar 1998 zwischen der
-Regierung Kanadas, Regierungen von Mitgliedstaaten der Europäischen
-Weltraumorganisation, der Regierung Japans, der Regierung der
-Russischen Föderation und der Regierung der Vereinigten Staaten von
-Amerika über Zusammenarbeit bei der zivilen internationalen Raumstation
+# Gesetz zu dem Übereinkommen vom 29. Januar 1998 zwischen der Regierung Kanadas, Regierungen von Mitgliedstaaten der Europäischen Weltraumorganisation, der Regierung Japans, der Regierung der Russischen Föderation und der Regierung der Vereinigten Staaten von Amerika über Zusammenarbeit bei der zivilen internationalen Raumstation
 
 **Abkürzung:** IntRaumsÜbkG
 **Ausfertigungsdatum:** 1998-09-11

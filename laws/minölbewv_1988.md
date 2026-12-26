@@ -38,6 +38,8 @@ Verpflichtungen nach den §§ 1 und 2 sind nur zulässig,
 
 2. wenn eine Gefährdung der Versorgung durch marktgerechte Maßnahmen nicht, nicht rechtzeitig oder nur mit unverhältnismäßigen Mitteln zu beheben oder zu verhindern ist.
 
+Sie sind auf das unerläßliche Maß zu beschränken.
+
 ## II. Abschnitt: Allgemeine Bewirtschaftung
 
 ### § 4 — Allgemeine Verbrauchseinschränkung
@@ -72,6 +74,8 @@ Verpflichtungen nach den §§ 1 und 2 sind nur zulässig,
 
 2. die abgegebene Menge mit dem Namensstempel der Tankstelle in ein zu bestimmendes Kontrollpapier einträgt.
 
+In der Rechtsverordnung ist zu bestimmen, ob und inwieweit die Abgabe dem Halter des Kraftfahrzeugs auf seine Zuteilung nach § 6 anzurechnen ist.
+
 ### § 6 — Bezugscheine
 
 (1) Für den Bezug von nach § 4 Abs. 1 bewirtschafteten Produkten können die zuständigen Behörden zur Deckung des nach § 3 Nr. 1 bestehenden Bedarfs auf Antrag Bezugscheine im Rahmen der gegebenen Versorgungslage erteilen. In den Fällen des § 9 Abs. 1 Nr. 1 Buchstabe b kann das Bundesministerium für Wirtschaft und Energie die dort genannten obersten Bundesbehörden und Dienststellen ermächtigen, bis zur Höhe der ihnen zugewiesenen Mengen Bezugscheine selbst auszustellen. Das Bundesministerium für Wirtschaft und Energie oder die für die gewerbliche Wirtschaft zuständige oberste Landesbehörde können ein anderes Verfahren zulassen, wenn der Nachweis der Lieferung und des Bezuges bewirtschafteter Produkte sichergestellt ist.
@@ -92,11 +96,37 @@ Verpflichtungen nach den §§ 1 und 2 sind nur zulässig,
 
 (1) Um die für Zwecke der Verteidigung, insbesondere zur Deckung des Bedarfs der Zivilbevölkerung, der Bundeswehr und der verbündeten Streitkräfte erforderliche Versorgung mit Produkten sicherzustellen, haben nach § 1 Abs. 1 verpflichtete Unternehmer der zuständigen Behörde für den abgelaufenen, den laufenden und den nächsten Monat folgende Angaben zu melden:
 
-1. nach Art und Mengea)die inländische Rohölförderung,b)die Ein- und Ausfuhr von Rohöl und Produkten nach Ursprungs- und Bestimmungsländern,c)die Zugänge von Rohöl und Produkten aus dem Inland,d)den Absatz von Rohöl und Produkten im Inland nach Abnehmergruppen; gesondert auszuweisen sind die Ablieferungen an die See- und Binnenschiffahrt, die Luftfahrt, die chemische Industrie und an eigene sowie verbündete Streitkräfte,e)den Einsatz von Rohöl, von zur Verarbeitung bestimmten Produkten und sonstigen Einsatzstoffen in Verarbeitungsanlagen, den zur Herstellung von Produkten benötigten Eigenverbrauch und die Herstellung von Produkten; die inländische Rohölförderung, die Ein- und Ausfuhr von Rohöl und Produkten nach Ursprungs- und Bestimmungsländern, die Zugänge von Rohöl und Produkten aus dem Inland, den Absatz von Rohöl und Produkten im Inland nach Abnehmergruppen; gesondert auszuweisen sind die Ablieferungen an die See- und Binnenschiffahrt, die Luftfahrt, die chemische Industrie und an eigene sowie verbündete Streitkräfte, den Einsatz von Rohöl, von zur Verarbeitung bestimmten Produkten und sonstigen Einsatzstoffen in Verarbeitungsanlagen, den zur Herstellung von Produkten benötigten Eigenverbrauch und die Herstellung von Produkten;
+1. nach Art und Menge
 
-2. unterteilt nach Art und Menge der Produktea)die zur inländischen Versorgung bestimmten Bestände im Ausland oder auf See,b)die Bestände im Inland,c)die Bestände zu Erfüllung der Pflichtbevorratung im Bereich der Europäischen Gemeinschaft,d)die Bestandsveränderungen durch Verluste; die zur inländischen Versorgung bestimmten Bestände im Ausland oder auf See, die Bestände im Inland, die Bestände zu Erfüllung der Pflichtbevorratung im Bereich der Europäischen Gemeinschaft, die Bestandsveränderungen durch Verluste;
+a) die inländische Rohölförderung,
 
-3. die Kapazitätena)der Raffinerien, Konversions- und Nachverarbeitungsanlagen,b)der zur Weiterleitung von Produkten bestimmten Rohrleitungen,c)der Tanklager mit einem Fassungsvermögen ab 1 000 Kubikmeter. der Raffinerien, Konversions- und Nachverarbeitungsanlagen, der zur Weiterleitung von Produkten bestimmten Rohrleitungen, der Tanklager mit einem Fassungsvermögen ab 1 000 Kubikmeter.
+b) die Ein- und Ausfuhr von Rohöl und Produkten nach Ursprungs- und Bestimmungsländern,
+
+c) die Zugänge von Rohöl und Produkten aus dem Inland,
+
+d) den Absatz von Rohöl und Produkten im Inland nach Abnehmergruppen; gesondert auszuweisen sind die Ablieferungen an die See- und Binnenschiffahrt, die Luftfahrt, die chemische Industrie und an eigene sowie verbündete Streitkräfte,
+
+e) den Einsatz von Rohöl, von zur Verarbeitung bestimmten Produkten und sonstigen Einsatzstoffen in Verarbeitungsanlagen, den zur Herstellung von Produkten benötigten Eigenverbrauch und die Herstellung von Produkten;
+
+2. unterteilt nach Art und Menge der Produkte
+
+a) die zur inländischen Versorgung bestimmten Bestände im Ausland oder auf See,
+
+b) die Bestände im Inland,
+
+c) die Bestände zu Erfüllung der Pflichtbevorratung im Bereich der Europäischen Gemeinschaft,
+
+d) die Bestandsveränderungen durch Verluste;
+
+3. die Kapazitäten
+
+a) der Raffinerien, Konversions- und Nachverarbeitungsanlagen,
+
+b) der zur Weiterleitung von Produkten bestimmten Rohrleitungen,
+
+c) der Tanklager mit einem Fassungsvermögen ab 1 000 Kubikmeter.
+
+Als Produkte im Sinne der Nummern 1 und 2 gelten auch andere zur Herstellung von Fertigprodukten erforderliche Einsatzstoffe sowie die aus anderen Rohstoffen gewonnenen, den Produkten gleichstehende Erzeugnisse.
 
 (2) Das Bundesministerium für Wirtschaft und Energie bestimmt durch Rechtsverordnung nach § 3 des Wirtschaftssicherstellungsgesetzes, zu welchen Zeitpunkten nach § 1 Abs. 1 verpflichtete Unternehmer die Meldungen abzugeben haben.
 
@@ -126,11 +156,31 @@ Verpflichtungen nach den §§ 1 und 2 sind nur zulässig,
 
 (1) Zuständig sind
 
-1. das Bundesministerium für Wirtschaft und Energie oder die von ihm bestimmte Stelle füra)Verpflichtungen nach den §§ 1 und 2;b)die Erteilung von Bezugscheinen nach § 6 Abs. 1 andas Bundesministerium der Verteidigung für die Bundeswehr und die verbündeten Streitkräfte,das Bundesministerium des Innern, für Bau und Heimat für die Bundespolizei,das Bundesministerium für Wirtschaft und Energie für die Unternehmen, die gemäß Kapitel 12 des Postgesetzes oder Teil 10 Abschnitt 2 des Telekommunikationsgesetzes verpflichtet sind, sowie für die Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen,das Bundesministerium für Verkehr und digitale Infrastruktur für die Eisenbahnen des Bundes und das Bundesamt für Logistik und Mobilitätsowiedas Auswärtige Amt oder das Bundeskanzleramt für die diplomatischen und berufskonsularischen Vertretungen, die bevorrechtigten internationalen Organisationen und andere bevorrechtigte Vertretungen; Verpflichtungen nach den §§ 1 und 2; die Erteilung von Bezugscheinen nach § 6 Abs. 1 an das Bundesministerium der Verteidigung für die Bundeswehr und die verbündeten Streitkräfte, das Bundesministerium des Innern, für Bau und Heimat für die Bundespolizei, das Bundesministerium für Wirtschaft und Energie für die Unternehmen, die gemäß Kapitel 12 des Postgesetzes oder Teil 10 Abschnitt 2 des Telekommunikationsgesetzes verpflichtet sind, sowie für die Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen, das Bundesministerium für Verkehr und digitale Infrastruktur für die Eisenbahnen des Bundes und das Bundesamt für Logistik und Mobilität sowie das Auswärtige Amt oder das Bundeskanzleramt für die diplomatischen und berufskonsularischen Vertretungen, die bevorrechtigten internationalen Organisationen und andere bevorrechtigte Vertretungen;
+1. das Bundesministerium für Wirtschaft und Energie oder die von ihm bestimmte Stelle für
+
+a) Verpflichtungen nach den §§ 1 und 2;
+
+b) die Erteilung von Bezugscheinen nach § 6 Abs. 1 an
+
+das Bundesministerium der Verteidigung für die Bundeswehr und die verbündeten Streitkräfte,
+
+das Bundesministerium des Innern, für Bau und Heimat für die Bundespolizei,
+
+das Bundesministerium für Wirtschaft und Energie für die Unternehmen, die gemäß Kapitel 12 des Postgesetzes oder Teil 10 Abschnitt 2 des Telekommunikationsgesetzes verpflichtet sind, sowie für die Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen,
+
+das Bundesministerium für Verkehr und digitale Infrastruktur für die Eisenbahnen des Bundes und das Bundesamt für Logistik und Mobilität
+
+sowie
+
+das Auswärtige Amt oder das Bundeskanzleramt für die diplomatischen und berufskonsularischen Vertretungen, die bevorrechtigten internationalen Organisationen und andere bevorrechtigte Vertretungen;
 
 2. das Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA) für die Erhebung der Meldungen nach § 7;
 
-3. die Behörden der Wasserstraßen- und Schifffahrtsverwaltung des Bundesa)für die Erteilung von Bezugscheinen nach § 6 Abs. 1 und die Anordnung nach § 6 Abs. 5 zur Deckung des Bedarfs an Produkten für Binnen- und Seeschiffe, die auf Bundeswasserstraßen verkehren,b)gegenüber Bunkerstationen, wenn sie bewirtschaftete Produkte an Schiffe im Sinne des Buchstabens a liefern, für die Anforderung entwerteter Bezugscheine nach § 6 Abs. 6 sowie die Erhebung der Meldungen nach § 8; für die Erteilung von Bezugscheinen nach § 6 Abs. 1 und die Anordnung nach § 6 Abs. 5 zur Deckung des Bedarfs an Produkten für Binnen- und Seeschiffe, die auf Bundeswasserstraßen verkehren, gegenüber Bunkerstationen, wenn sie bewirtschaftete Produkte an Schiffe im Sinne des Buchstabens a liefern, für die Anforderung entwerteter Bezugscheine nach § 6 Abs. 6 sowie die Erhebung der Meldungen nach § 8;
+3. die Behörden der Wasserstraßen- und Schifffahrtsverwaltung des Bundes
+
+a) für die Erteilung von Bezugscheinen nach § 6 Abs. 1 und die Anordnung nach § 6 Abs. 5 zur Deckung des Bedarfs an Produkten für Binnen- und Seeschiffe, die auf Bundeswasserstraßen verkehren,
+
+b) gegenüber Bunkerstationen, wenn sie bewirtschaftete Produkte an Schiffe im Sinne des Buchstabens a liefern, für die Anforderung entwerteter Bezugscheine nach § 6 Abs. 6 sowie die Erhebung der Meldungen nach § 8;
 
 4. die für Angelegenheiten der Luftfahrt zuständigen höheren Verwaltungsbehörden der Länder - in Ländern, in denen diese nicht bestehen, die für die gewerbliche Wirtschaft zuständige oberste Landesbehörde - für die Erteilung von Bezugscheinen nach § 6 Abs. 1 sowie die Anordnung des Vorranges nach § 6 Abs. 5 zur Deckung des Bedarfs an Produkten für Luftfahrzeuge und den Flugplatzbetrieb;
 
@@ -164,6 +214,8 @@ Verpflichtungen nach den §§ 1 und 2 sind nur zulässig,
 
 7. entgegen § 8 Abs. 1 oder 2 eine Meldung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet oder einer vollziehbaren Anordnung nach § 8 Abs. 3 nicht oder nicht rechtzeitig nachkommt,
 
+begeht eine Zuwiderhandlung im Sinne des § 18 des Wirtschaftssicherstellungsgesetzes, die nach dem Wirtschaftsstrafgesetz 1954 geahndet wird.
+
 (2) Zuständige Verwaltungsbehörde im Sinne des § 21 Nr. 2 des Wirtschaftssicherstellungsgesetzes ist in den Fällen des Absatzes 1 Nr. 1 die Behörde, die den Bescheid erlassen hat, in den Fällen des Absatzes 1 Nr. 3, 6 und 7 die für die Entgegennahme des Antrags oder der Meldung zuständige Behörde, in Fällen des Absatzes 1 Nr. 2, 4 und 5, soweit die Zuwiderhandlungen mit dem Schiffsbetrieb auf Bundeswasserstraßen in Zusammenhang stehen, die Behörden der Wasserstraßen- und Schifffahrtsverwaltung des Bundes, im übrigen die Behörden der allgemeinen Verwaltung auf der Kreisstufe. Die übergeordnete Behörde ist in den Fällen des § 9 Abs. 4 zuständig.
 
 ### § 11 — Inkrafttreten und Anwendbarkeit
@@ -174,4 +226,8 @@ Verpflichtungen nach den §§ 1 und 2 sind nur zulässig,
 
 (3) § 9 Abs. 2 und 5 ist mit dem Inkrafttreten anwendbar.
 
-### Anlage — zur Mineralölbewirtschaftungs-Verordnung
+### Anlage — zur Mineralölbewirtschaftungs-Verordnung Liste der Produkte gemäß § 1 Abs. 1
+
+Fundstelle des Originaltextes: BGBl. I 1988, 534
+
+Rohöl Raffineriegas Flüssiggas Rohbenzin Vergaserkraftstoff (VK) Testbenzin Flugbenzin Spezialbenzin Flugturbinenkraftstoff, leicht Benzinkomponenten Dieselkraftstoff (DK) Heizöl, leicht (HEL) Petroleum und andere Leuchtöle Flugturbinenkraftstoff, schwer Mitteldestillatkomponenten Heizöl, schwer (HS) HS-Komponenten Bitumen Petrolkoks Andere Rückstände Wachse Paraffine Vaseline Motorenöle Turbinenöle Getriebeöle Hydrauliköle Metallbearbeitungsöle Korrosionsschutzmittel Formenöle Weißöle Elektro-Isolieröle Schmierfette Extrakte aus der Schmierölraffination Basisöle Sonstige mineralische Öle für besondere Anwendung Sonstige Schmieröle

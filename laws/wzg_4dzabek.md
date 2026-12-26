@@ -16,3 +16,7 @@
 Der Bundesminister der Justiz
 
 ### Anlage
+
+Fundstelle: BGBl. I 1973, 3)
+
+Gewährzeichen des Algerischen "Institut de la Vigne et du Vin" [Abbildung: siehe amtliche Fassung]

@@ -20,6 +20,8 @@
 
 2. die in Nummer 1 bezeichneten Wasserstraßen nur auf Grund einer besonderen schiffssicherheitsrechtlichen Genehmigung seewärts verlassen darf,
 
+gelten die in der Binnenschifffahrt anzuwendenden arbeitsrechtlichen Vorschriften.
+
 (3) Für Seeleute auf Schiffen unter ausländischer Flagge gelten die §§ 139 bis 141 sowie für Schiffe unter ausländischer Flagge die §§ 137 und 138.
 
 > (+++ § 1 Abs. 3: Zur Anwendung vgl. § 154 Abs. 1 iVm Bek v. 21.5.2014 (SeeArbG§154AnwBek) I 605 mWv 16.8.2014 +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EGRL 38/2004 (CELEX Nr: 304L0082) vgl. Bek v. 21.5.2014 I 605 +++)
@@ -83,6 +85,16 @@ Im Sinne dieses Gesetzes und soweit nicht ausdrücklich etwas anders bestimmt is
 11. Kanalsteurer auf dem Nord-Ostsee-Kanal und
 
 12. Sicherheitskräfte privater nach der Gewerbeordnung zugelassener Bewachungsunternehmen.
+
+Abweichend von Satz 1 Nummer 2 oder 3 genehmigt die Berufsgenossenschaft auf Antrag des anderen Arbeitgebers oder des Reeders, dass eine zu diesen Personengruppen gehörende Person über den jeweils dort genannten Zeitraum hinaus an Bord tätig sein kann, ohne Besatzungsmitglied zu sein, soweit
+
+1. die Tätigkeit auf einer bestimmten Schiffsreise erfolgt oder erfolgen soll,
+
+2. eine über den in Satz 1 Nummer 2 oder 3 genannten Zeitraum hinausgehende Tätigkeit an Bord für die Erfüllung einer bestimmten Aufgabe erforderlich ist, die von den nach den schiffssicherheitsrechtlichen Vorschriften an Bord tätigen Besatzungsmitgliedern nicht selbst ausgeführt werden kann oder darf, und
+
+3. der vorgesehene Einsatz drei Wochen nicht überschreitet.
+
+Die Genehmigung ist auf den für die Tätigkeit voraussichtlich erforderlichen Zeitraum zu beschränken, der drei Wochen nicht überschreiten darf. Eine Kopie der Genehmigung ist an Bord mitzuführen.
 
 (4) Für die in Absatz 3 Satz 1 bezeichneten Personengruppen gelten die §§ 10, 120 bis 126 sowie die auf Grund dieser Vorschriften erlassenen Rechtsverordnungen. Für die in Absatz 3 Satz 1 Nummer 8, 9 und 10 bezeichneten Personengruppen gelten zusätzlich zu den in Satz 1 genannten Vorschriften die §§ 11 bis 20, 42 bis 55, 73 bis 80, 93 bis 113, 117, 118, 127 und 128 sowie die auf Grund dieser Vorschriften erlassenen Rechtsverordnungen. Für die in Absatz 3 Satz 1 Nummer 11 bezeichnete Personengruppe gelten zusätzlich zu den in Satz 1 genannten Vorschriften die §§ 11 bis 20 und 36 sowie die auf Grund dieser Vorschriften erlassenen Rechtsverordnungen. Für die in Absatz 3 Satz 1 Nummer 12 bezeichneten Personengruppen gelten zusätzlich zu den in Satz 1 genannten Vorschriften die §§ 11 bis 20 sowie die auf Grund dieser Vorschriften erlassenen Rechtsverordnungen. Der Reeder hat dafür zu sorgen, dass die in Absatz 3 Satz 1 Nummer 6 bis 10 und 12 genannten Personengruppen eine Unterweisung über die gesetzlichen Arbeitsschutzvorschriften sowie die vorgeschriebene Sicherheitsunterweisung erhalten. Die in Absatz 3 Satz 1 Nummer 10 genannte Personengruppe ist vom Reeder in der gesetzlichen Unfallversicherung gegen Unfälle zu versichern.
 
@@ -184,6 +196,8 @@ Als Besatzungsmitglied darf nur tätig sein, wer für die von ihm zu verrichtend
 
 3. auf der Grundlage eines Gutachtens einer Fachärztin oder eines Facharztes.
 
+Die Berufsgenossenschaft ist befugt, Untersuchungsergebnisse über diese Person im Einzelfall von dem Arzt, der die vorhergegangene Untersuchung durchgeführt hat, anzufordern.
+
 (2) Ergibt die Überprüfung, dass die Person seediensttauglich ist, stellt die Berufsgenossenschaft ein Seediensttauglichkeitszeugnis aus.
 
 (3) Wird auf Grund der Untersuchung festgestellt, dass die untersuchte Person nicht oder nur eingeschränkt seediensttauglich ist, stellt die Berufsgenossenschaft dies durch Bescheid fest. Widerspruch und Anfechtungsklage gegen einen Bescheid nach Satz 1 haben keine aufschiebende Wirkung.
@@ -197,6 +211,8 @@ Als Besatzungsmitglied darf nur tätig sein, wer für die von ihm zu verrichtend
 2. der Notwendigkeit besonderer ärztlicher Beurteilung Rechnung zu tragen,
 
 3. die Tätigkeit der zugelassenen Ärzte zu überwachen,
+
+gegenüber einer zu untersuchenden Person anordnen, dass eine Seediensttauglichkeitsuntersuchung ausschließlich durch Ärzte des seeärztlichen Dienstes der Berufsgenossenschaft durchgeführt und das Seediensttauglichkeitszeugnis durch diese erteilt wird. Die Anordnung ist zusätzlich als Sperrvermerk in das Seediensttauglichkeitsverzeichnis einzutragen.
 
 (2) Wenn die Berufsgenossenschaft Grund zu der Annahme hat, dass ein Besatzungsmitglied die Anforderungen an die Seediensttauglichkeit nicht mehr erfüllt, kann sie anordnen, dass sich das Besatzungsmitglied binnen einer bestimmten Frist einer Untersuchung bei einem Arzt des seeärztlichen Dienstes der Berufsgenossenschaft zu unterziehen hat. In der Anordnung nach Satz 1 kann die Berufsgenossenschaft auch anordnen, dass die Untersuchung abweichend von Satz 1 bei einem vom seeärztlichen Dienst der Berufsgenossenschaft bestimmten Facharzt zu erfolgen hat. Der Facharzt ist verpflichtet, das Gutachten unverzüglich dem seeärztlichen Dienst zu übermitteln. Die Berufsgenossenschaft ist zudem befugt, Untersuchungsergebnisse über dieses Besatzungsmitglied im Einzelfall von dem Arzt, der die vorausgegangene Untersuchung durchgeführt hat, anzufordern.
 
@@ -224,6 +240,8 @@ Als Besatzungsmitglied darf nur tätig sein, wer für die von ihm zu verrichtend
 
 2. unabhängig und zuverlässig ist und dadurch die Gewähr für eine ordnungsgemäße Erfüllung der Aufgaben bietet.
 
+Im Antrag auf Zulassung sind die in § 19 Absatz 3 Nummer 8 bezeichneten Daten anzugeben. Nachträgliche Änderungen der Daten sind unverzüglich zu melden. Die Berufsgenossenschaft veröffentlicht die Zulassung unter Angabe des Namens, der Anschrift und der Telefonnummer im Verkehrsblatt und auf ihrer Internetseite.
+
 (2) Die Zulassung ist auf drei Jahre, bei erstmaliger Zulassung auf ein Jahr befristet. Die Zulassung kann, auch nachträglich, mit Nebenbestimmungen verbunden werden.
 
 (3) Die Zulassung ist zurückzunehmen, wenn die Ärztin oder der Arzt die Zulassung
@@ -231,6 +249,8 @@ Als Besatzungsmitglied darf nur tätig sein, wer für die von ihm zu verrichtend
 1. durch arglistige Täuschung, Drohung oder Bestechung oder
 
 2. vorsätzlich oder grob fahrlässig durch Angaben, die in wesentlicher Beziehung unrichtig oder unvollständig waren,
+
+erwirkt hat. Die Zulassung ist zu widerrufen, wenn die Ärztin oder der Arzt nicht mehr über die notwendigen fachlichen Kenntnisse, die erforderliche Unabhängigkeit oder Zuverlässigkeit verfügt. Im Übrigen bleiben die §§ 48 und 49 des Verwaltungsverfahrensgesetzes unberührt. Die Berufsgenossenschaft kann, auch in den Fällen der Sätze 1 und 2, anstelle der Rücknahme oder des Widerrufs bis zur Beseitigung der Rücknahme- oder Widerrufsgründe das Ruhen der Zulassung für einen bestimmten Zeitraum anordnen, soweit mit einer Beseitigung der Rücknahme- oder Widerrufsgründe binnen des bestimmten Zeitraumes zu rechnen ist.
 
 ### § 17 — Überwachung der Ärzte
 
@@ -257,6 +277,8 @@ Als Besatzungsmitglied darf nur tätig sein, wer für die von ihm zu verrichtend
 2. die zu untersuchende Person ein Heuerverhältnis im Sinne der Nummer 1 eingeht oder
 
 3. ein Mitglied der Berufsgenossenschaft die Untersuchung veranlasst hat.
+
+Die Berufsgenossenschaft kann die von ihr nach Satz 1 übernommenen Kosten nach näherer Regelung ihrer Satzung auf ihre Mitglieder umlegen.
 
 (2) Soweit die Voraussetzungen des Absatzes 1 nicht zutreffen, ist zur Zahlung der Kosten verpflichtet, wer sich hierzu durch eine vor der Berufsgenossenschaft abgegebene oder ihr mitgeteilte Erklärung zur Übernahme verpflichtet hat oder wer die Untersuchung beantragt hat.
 
@@ -348,6 +370,16 @@ Als Besatzungsmitglied darf nur tätig sein, wer für die von ihm zu verrichtend
 
 6. die näheren Einzelheiten über die Verarbeitung der Daten des Seediensttauglichkeitsverzeichnisses
 
+sowie das jeweilige Verfahren zu regeln. In Rechtsverordnungen nach Satz 1 Nummer 4 oder 5 können Regelungen über eine Prüfung der Fachkunde einschließlich der Regelungen über Ablauf und Inhalt der Prüfung, die Leistungsbewertung und die Zusammensetzung des Prüfungsausschusses getroffen werden. In Rechtsverordnungen nach Satz 1 Nummer 6 kann vorgesehen werden, dass die an die jeweiligen Empfänger jeweils zu übermittelnden Daten ihnen durch Abruf im automatisierten Verfahren übermittelt oder von ihnen direkt eingestellt werden können, soweit
+
+1. die erforderlichen technischen und organisatorischen Maßnahmen nach den Artikeln 24, 25 und 32 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2) in der jeweils geltenden Fassung zur Sicherstellung des Datenschutzes und der Datensicherheit getroffen,
+
+2. bei der Nutzung allgemein zugänglicher Netze Verschlüsselungsverfahren angewendet und
+
+3. die Zulässigkeit der Direkteinstellung oder der Abrufe kontrolliert
+
+werden.
+
 (2) Rechtsverordnungen nach Absatz 1 bedürfen des Einvernehmens des Bundesministeriums für Ernährung und Landwirtschaft, soweit die Seefischerei betroffen ist.
 
 ## Unterabschnitt 3: Besatzungsstärke, Besatzungsliste, Befähigungen
@@ -371,6 +403,8 @@ Der Reeder und der Kapitän haben unbeschadet der Vorschriften des Schiffssicher
 2. eine Kopie der Besatzungsliste oder
 
 3. ein die Besatzung des Schiffes wiedergebender Auszug aus dem Seetagebuch
+
+vorgelegt oder übermittelt wird, um die Einhaltung der sicheren Besetzung nach den dafür geltenden Vorschriften zu überprüfen. Der Kapitän und der Reeder sind verpflichtet, dem Verlangen nach Satz 1 unverzüglich nachzukommen.
 
 ### § 23 — Befähigungszeugnisse und -nachweise, Sicherheitsunterweisung
 
@@ -652,6 +686,8 @@ Verkauft der Reeder einem Besatzungsmitglied Waren oder erbringt er ihm gegenüb
 
 2. 45 Minuten bei einer Arbeitszeit von mehr als neun Stunden.
 
+Die Ruhepausen nach Satz 2 können in Zeitabschnitte von jeweils mindestens 15 Minuten aufgeteilt werden.
+
 (3) Die Ruhezeit nach § 48 Absatz 1 Nummer 2 Buchstabe a darf nur in höchstens zwei Zeiträume aufgeteilt werden, von denen einer eine Mindestdauer von sechs Stunden, der andere eine Mindestdauer von einer Stunde haben muss. Der Zeitraum zwischen zwei aufeinanderfolgenden Ruhezeiten darf 14 Stunden nicht überschreiten. Für das Servicepersonal muss in den Fällen des § 43 Absatz 3 Satz 4 auch in Verbindung mit § 44 Absatz 3 einer der Zeiträume für die Ruhezeit nach Satz 1 mindestens acht Stunden betragen.
 
 (4) Hat das Besatzungsmitglied während seiner planmäßigen Ruhezeit in Bereitschaft zu sein und wird die Ruhezeit durch Aufrufe zur Arbeit gestört, ist dem Besatzungsmitglied eine angemessene Ruhezeit als Ausgleich zu gewähren. Die Ausgleichsruhezeit muss mindestens der Dauer der Ruhezeitunterbrechungen entsprechen. Eine ununterbrochene Ruhezeit von sechs Stunden muss gewährleistet sein.
@@ -676,9 +712,19 @@ Verkauft der Reeder einem Besatzungsmitglied Waren oder erbringt er ihm gegenüb
 
 (1) Der Reeder und der Kapitän haben dafür zu sorgen, dass auf dem Schiff folgende Arbeitszeiten und Ruhezeiten der Besatzungsmitglieder eingehalten werden:
 
-1. die Höchstarbeitszeit darf nicht überschreiten: a)14 Stunden in jedem Zeitraum von 24 Stunden undb)72 Stunden in jedem Zeitraum von sieben Tagenund 14 Stunden in jedem Zeitraum von 24 Stunden und 72 Stunden in jedem Zeitraum von sieben Tagen
+1. die Höchstarbeitszeit darf nicht überschreiten:
 
-2. die Mindestruhezeit darf nicht unterschreiten: a)zehn Stunden in jedem Zeitraum von 24 Stunden undb)77 Stunden in jedem Zeitraum von sieben Tagen. zehn Stunden in jedem Zeitraum von 24 Stunden und 77 Stunden in jedem Zeitraum von sieben Tagen.
+a) 14 Stunden in jedem Zeitraum von 24 Stunden und
+
+b) 72 Stunden in jedem Zeitraum von sieben Tagen
+
+und
+
+2. die Mindestruhezeit darf nicht unterschreiten:
+
+a) zehn Stunden in jedem Zeitraum von 24 Stunden und
+
+b) 77 Stunden in jedem Zeitraum von sieben Tagen.
 
 (2) Auf einem Schiff, das in kurzer Aufeinanderfolge mehrere Häfen anläuft, kann von der Höchstarbeitszeit nach Absatz 1 Nummer 1 Buchstabe b während der Tage der häufigen Hafenfolge abgewichen werden. Eine kurze Aufeinanderfolge von Häfen liegt dann vor, wenn zwischen den seewärtigen Lotsenversetzpositionen des zu verlassenden Reviers und des anzufahrenden Reviers weniger als 36 Stunden liegen. Nachdem das Schiff das Fahrtgebiet mit häufiger Hafenfolge wieder verlassen hat, hat der Kapitän sicherzustellen, dass alle Besatzungsmitglieder, die während dieser Zeit über die nach Absatz 1 Nummer 1 Buchstabe b zulässige Höchstarbeitszeit hinaus Arbeitsstunden geleistet haben, unverzüglich eine zusätzliche Ruhezeit in Höhe der Anzahl der zusätzlich geleisteten Arbeitsstunden erhalten. Der Ausgleich kann auch in Verbindung mit Urlaub gewährt werden.
 
@@ -712,6 +758,8 @@ Verkauft der Reeder einem Besatzungsmitglied Waren oder erbringt er ihm gegenüb
 
 2. die Höchstarbeitszeiten und die Mindestruhezeiten nach § 48 sowie davon vereinbarte Abweichungen nach § 49.
 
+Der Kapitän hat dafür zu sorgen, dass die Übersicht über die Arbeitsorganisation an einem leicht zugänglichen Ort an Bord ausgehängt wird.
+
 (2) Auf jedem Schiff sind Arbeitszeitnachweise zu führen, aus denen gesondert für jedes Besatzungsmitglied die täglichen Arbeitszeiten und Ruhezeiten zu ersehen sind.
 
 (3) Zum Führen der Übersicht über die Arbeitsorganisation und der Arbeitszeitnachweise ist der Kapitän verpflichtet. Er kann damit einen Schiffsoffizier oder einen anderen Vorgesetzten beauftragen.
@@ -729,6 +777,8 @@ Verkauft der Reeder einem Besatzungsmitglied Waren oder erbringt er ihm gegenüb
 1. bei Sonntags- und Feiertagsarbeit, auf See mit Ausnahme der Arbeiten nach § 43 Absatz 3 Satz 5,
 
 2. bei Arbeiten, die an Werktagen im Falle des § 43 Absatz 1 Satz 4 zwischen 18 und 6 Uhr oder im Hafen außerhalb der in § 44 Absatz 1 Satz 3 und Absatz 3 Satz 1 bestimmten Zeiträume geleistet werden,
+
+für jede Arbeitsstunde ein Zuschlag von mindestens einem Viertel eines Zweihundertstels der Grundheuer zu zahlen. Sind Arbeiten zugleich solche nach den Nummern 1 und 2, so ist der Zuschlag nur einmal zu zahlen. Sind diese Arbeiten zugleich Mehrarbeit im Sinne des Absatzes 1, so gelten für die Vergütung die im Tarifvertrag oder in Absatz 1 Satz 2 bestimmten Sätze mit der Maßgabe, dass sich der Mindestzuschlag bei Arbeiten nach Nummer 1 jeweils um ein Viertel eines Zweihundertstels der Grundheuer erhöht.
 
 ### § 52 — Sonntags- und Feiertagsausgleich
 
@@ -756,6 +806,8 @@ Verkauft der Reeder einem Besatzungsmitglied Waren oder erbringt er ihm gegenüb
 
 2. 60 Minuten bei einer Arbeitszeit von mehr als sechs Stunden.
 
+Die Ruhepausen müssen in angemessener zeitlicher Lage gewährt werden. Länger als viereinhalb Stunden hintereinander dürfen jugendliche Besatzungsmitglieder nicht ohne Ruhepause arbeiten. Für die Einnahme aller Mahlzeiten ist genügend Zeit einzuräumen.
+
 (6) In der Zeit zwischen 20 und 6 Uhr ist die Arbeit von jugendlichen Besatzungsmitgliedern vorbehaltlich der Regelung in Absatz 4 verboten. Außerdem dürfen jugendliche Besatzungsmitglieder auf Fahrgastschiffen bei Aufführungen zur Unterhaltung der Fahrgäste bis 23 Uhr gestaltend mitwirken, wenn im Anschluss daran eine ununterbrochene Ruhezeit von mindestens neun Stunden gewährleistet ist. Die Berufsgenossenschaft kann Ausnahmen von dem Verbot des Satzes 1 zulassen, wenn
 
 1. die wirksame Ausbildung der betreffenden jugendlichen Besatzungsmitglieder nach festgelegten Programmen und Zeitplänen beeinträchtigt würde oder
@@ -780,6 +832,8 @@ Verkauft der Reeder einem Besatzungsmitglied Waren oder erbringt er ihm gegenüb
 
 5. auf Fahrgastschiffen, Fährschiffen, Bergungsfahrzeugen und See- und Bergungsschleppern abweichende Regelungen von § 53 Absatz 2 bis 8 hinsichtlich der Arbeitszeit sowie für jugendliche Besatzungsmitglieder von Fahrgastschiffen und Fährschiffen abweichende Regelungen auch hinsichtlich der Vergütung und des Ausgleichs für Sonntags- und Feiertagsarbeit sowie sonstige Mehrarbeit; dies ist auch für jugendliche Besatzungsmitglieder von Fischereifahrzeugen sinngemäß anzuwenden; hinsichtlich der Arbeitszeit jedoch nur während des Fangs und seiner Verarbeitung an Bord.
 
+Im Falle des Satzes 1 Nummer 5 sind zusätzlich nachstehende Anforderungen einzuhalten. Bei einer Abweichung von § 53 Absatz 6 muss mindestens ein Zeitraum von neun Stunden, der die Zeit zwischen 0 und 5 Uhr einschließt, arbeitsfrei sein. Abweichungen müssen in Übereinstimmung mit den allgemeinen Grundsätzen für die Sicherheit und den Gesundheitsschutz der jugendlichen Besatzungsmitglieder stehen und aus objektiven, technischen oder arbeitsorganisatorischen Gründen erforderlich sein. Sie haben so weit wie möglich den gesetzlichen Bestimmungen zu folgen, können aber häufigeren oder längeren Urlaubszeiten oder der Gewährung von Ausgleichsurlaub für die Besatzungsmitglieder Rechnung tragen.
+
 (2) Im Geltungsbereich eines Tarifvertrages, der eine Regelung nach Absatz 1 Nummer 1 bis 5 enthält, kann diese tarifvertragliche Regelung im Betrieb eines nicht tarifgebundenen Reeders durch Betriebs- oder Bordvereinbarung oder, wenn eine Arbeitnehmervertretung nicht besteht, durch schriftliche Vereinbarung zwischen dem Reeder und den Besatzungsmitgliedern übernommen werden, wenn die Anwendung des gesamten Tarifvertrages vereinbart ist.
 
 (3) Für Besatzungsmitglieder von Fahrgastschiffen, Fährschiffen oder von Fischereifahrzeugen, für die Tarifverträge üblicherweise nicht geschlossen werden, können Ausnahmen mit einer in Absatz 1 Nummer 5 vorgesehenen Regelung allgemein oder im Einzelfall durch die Berufsgenossenschaft bewilligt werden.
@@ -795,6 +849,8 @@ Das Bundesministerium für Arbeit und Soziales wird ermächtigt, im Einvernehmen
 2. weitergehende Vorschriften zu der Übersicht über die Arbeitsorganisation und den Arbeitszeitnachweisen nach § 50 zu erlassen,
 
 3. abweichend von den §§ 43, 44, 45 und 48 Regelungen zur Arbeitszeit sowie zu den Ruhepausen und zur Ruhezeit für Besatzungsmitglieder auf Schiffen, von denen aus besondere Tätigkeiten zur Errichtung, zur Änderung oder zum Betrieb von Bauwerken, künstlichen Inseln oder sonstigen Anlagen auf See durchgeführt werden (Offshore-Tätigkeiten), zuzulassen und die zum Schutz der Besatzungsmitglieder notwendigen Bedingungen zu bestimmen.
+
+Rechtsverordnungen nach Satz 1 bedürfen des Einvernehmens des Bundesministeriums für Ernährung und Landwirtschaft, soweit die Seefischerei betroffen ist.
 
 ## Unterabschnitt 5: Urlaub
 
@@ -876,6 +932,8 @@ Der Reeder trägt die Reisekosten zum Urlaubsort und vom Urlaubsort zum Ort der 
 
 2. das Besatzungsmitglied aus von seinem Willen unabhängigen Gründen nicht in der Lage ist, den Urlaub während des Zeitraums der Verlängerung zu nehmen.
 
+Der Urlaub ist im Zeitraum der Verlängerung des Heuerverhältnisses zu gewähren.
+
 (2) Besteht nach Beendigung des Heuerverhältnisses ein Arbeitsverhältnis zum Reeder, hat der Reeder den dem Besatzungsmitglied noch aus dem Heuerverhältnis zustehenden Urlaub in diesem Arbeitsverhältnis zu gewähren.
 
 (3) Der Reeder hat den Urlaub abzugelten, soweit dieser wegen Beendigung des Heuerverhältnisses nicht gewährt werden kann. Satz 1 gilt nicht, soweit die Voraussetzungen des Absatzes 1 oder 2 vorliegen.
@@ -955,6 +1013,8 @@ Der Reeder trägt die Reisekosten zum Urlaubsort und vom Urlaubsort zum Ort der 
 9. die für die Schiffsbesatzung mitgenommenen Verpflegungsvorräte oder das Trinkwasser ungenügend oder verdorben sind oder
 
 10. das Schiff unzureichend besetzt ist.
+
+Im Falle des Satzes 2 Nummer 7 bis 10 ist das Besatzungsmitglied zur außerordentlichen Kündigung jedoch nur berechtigt, wenn der Verstoß in angemessener Frist auf Beschwerde hin nicht beseitigt wird. Das Kündigungsrecht nach Satz 2 Nummer 5 oder 6 entfällt, wenn dem Besatzungsmitglied die Gründe, die zur Kündigung berechtigen, vor Antritt der Reise bekannt waren oder den Umständen nach bekannt sein mussten.
 
 (2) In den Fällen des Absatzes 1 hat das Besatzungsmitglied ab dem Zeitpunkt der Kündigung Anspruch auf Zahlung der Heuer für einen Monat. Schadensersatzansprüche auf Grund anderer Vorschriften bleiben unberührt.
 
@@ -1041,6 +1101,8 @@ Hat ein jugendliches Besatzungsmitglied während seiner ersten Auslandsreise auf
 3. die Beförderung von bis zu 30 Kilogramm persönlichem Gepäck an den Bestimmungsort der Heimschaffung und
 
 4. ärztliche Behandlung, soweit das Besatzungsmitglied dieser bedarf, um zum Bestimmungsort reisen zu können.
+
+Der Reeder trägt die notwendigen Kosten der Heimschaffung. Die Aufrechnung der Kosten der Heimschaffung mit der Heuer oder anderen Ansprüchen des Besatzungsmitglieds ist unwirksam. Eine Vorauszahlung zur Deckung der Kosten der Heimschaffung darf der Reeder nicht verlangen; eine entsprechende Vereinbarung ist unwirksam.
 
 (3) Die Wartezeit bis zur Heimschaffung und die Dauer der Heimschaffung dürfen nicht auf den Urlaub angerechnet werden.
 
@@ -1170,6 +1232,8 @@ Der Reeder darf die Berufsausbildung eines Besatzungsmitglieds für einen Beruf 
 
 15. der Ort und das Datum, an dem der Vertrag über die Berufsausbildung an Bord abgeschlossen worden ist.
 
+Den Auszubildenden ist der Ort des Dienstantritts an Bord rechtzeitig schriftlich mitzuteilen.
+
 (4) Für Besatzungsmitglieder von Fischereifahrzeugen sind
 
 1. zusätzlich zu Absatz 3 der Name und das Fischereikennzeichen des Fischereifahrzeuges oder die Namen und die Fischereikennzeichen der Fischereifahrzeuge, auf dem oder denen das Besatzungsmitglied Dienst leisten soll,
@@ -1177,6 +1241,8 @@ Der Reeder darf die Berufsausbildung eines Besatzungsmitglieds für einen Beruf 
 2. zusätzlich zu Absatz 3 die Reise oder Reisen, die unternommen werden sollen, falls sie im Zeitpunkt des Vertragsschlusses angegeben werden können,
 
 3. abweichend von Absatz 3 Satz 1 Nummer 9 die Höhe des Anteils und dessen Berechnungsart, wenn eine Beteiligung am Fangerlös gewährt wird,
+
+in den Berufsausbildungsvertrag aufzunehmen.
 
 (5) Wird die Ausbildung voraussichtlich länger als einen Monat an Bord eines Schiffes unter ausländischer Flagge durchgeführt, sind in den Vertrag zusätzlich aufzunehmen:
 
@@ -1187,6 +1253,8 @@ Der Reeder darf die Berufsausbildung eines Besatzungsmitglieds für einen Beruf 
 3. die zusätzlichen Leistungen, die mit der Ausbildung auf einem Schiff unter ausländischer Flagge verbunden sind,
 
 4. die Bedingungen für die Rückkehr des Auszubildenden.
+
+Die Vorschriften über die Eignung und die Zulassung eines Schiffes unter ausländischer Flagge als Ausbildungsstätte bleiben unberührt.
 
 (6) Die Angaben nach Absatz 3 Satz 1 Nummer 7, 9 bis 11, 13 und 14 und Absatz 4 können ersetzt werden durch die Angabe der Tarifverträge, Betriebsvereinbarungen oder Bordvereinbarungen sowie ähnlicher Regelungen, die für das Berufsausbildungsverhältnis an Bord gelten. Ist in diesen Fällen die jeweilige gesetzliche Regelung maßgebend, so kann hierauf verwiesen werden.
 
@@ -1229,6 +1297,8 @@ Das Berufsausbildungsverhältnis beginnt mit der Probezeit. Sie muss mindestens 
 1. aus einem wichtigen Grund im Sinne des § 67 Absatz 1 oder des § 68 Absatz 1 ohne Einhaltung einer Kündigungsfrist,
 
 2. von Auszubildenden mit einer Kündigungsfrist von vier Wochen, wenn sie die Berufsausbildung aufgeben oder sich für eine andere Berufstätigkeit ausbilden lassen wollen.
+
+Im Falle der Kündigung aus wichtigem Grund im Sinne des Satzes 1 Nummer 1 sind bei einer Kündigung des Reeders § 67 Absatz 3, bei einer Kündigung des Auszubildenden § 68 Absatz 2 entsprechend anzuwenden. Im Falle einer Kündigung durch den Auszubildenden nach Satz 1 Nummer 2 setzt sich das Berufsausbildungsverhältnis über den Ablauf der Kündigungsfrist bis zur Ankunft des Schiffes in einem Hafen fort, in dem eine Heimschaffung des Auszubildenden mit allgemein zugänglichen Verkehrsmitteln gewährleistet ist.
 
 (3) Die Kündigung muss schriftlich und in den Fällen des Absatzes 2 unter Angabe der Kündigungsgründe erfolgen.
 
@@ -1298,6 +1368,8 @@ Sofern betriebliche Belange sowie innerstaatliche oder internationale Rechtsvors
 
 2. sich gelegentlich von ihren Partnern auf Fahrten begleiten zu lassen.
 
+Mitreisende Partner sind verpflichtet, sich ausreichend gegen Unfall und Krankheit zu versichern. Der Reeder hat die Besatzungsmitglieder beim Abschluss einer solchen Versicherung zu unterstützen.
+
 ### § 96 — Rechtsverordnungen
 
 Das Bundesministerium für Arbeit und Soziales wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Digitales und Verkehr durch Rechtsverordnung ohne Zustimmung des Bundesrates
@@ -1305,6 +1377,12 @@ Das Bundesministerium für Arbeit und Soziales wird ermächtigt, im Einvernehmen
 1. die näheren Anforderungen an die Wohn- und Aufenthaltsräume, sanitären Anlagen, Wascheinrichtungen und Küchenräume sowie Freizeiteinrichtungen an Bord der Schiffe, einschließlich der zugehörigen Einrichtungen und Versorgungsanlagen, und deren Einsatzbereitschaft zu bestimmen,
 
 2. die näheren Anforderungen an die medizinischen Räumlichkeiten an Bord der Schiffe und deren Einsatzbereitschaft, jeweils auch zur Sicherstellung einer ausreichenden medizinischen Behandlung und Versorgung, zu bestimmen.
+
+Rechtsverordnungen nach Satz 1 bedürfen des Einvernehmens
+
+1. des Bundesministeriums für Ernährung und Landwirtschaft, soweit die Seefischerei betroffen ist,
+
+2. des Bundesministeriums für Gesundheit im Falle des Satzes 1 Nummer 1.
 
 ## Unterabschnitt 2: Verpflegung einschließlich Bedienung
 
@@ -1318,6 +1396,8 @@ Das Bundesministerium für Arbeit und Soziales wird ermächtigt, im Einvernehmen
 
 2. die Verpflegung den geltenden lebensmittelrechtlichen Vorschriften
 
+entsprechen. Er hat sicherzustellen, dass das Küchen- und Bedienungspersonal entsprechend unterwiesen wird. Insbesondere hat er dafür zu sorgen, dass das Personal, das mit den in § 42 Absatz 1 des Infektionsschutzgesetzes bezeichneten Tätigkeiten mit Lebensmitteln beschäftigt werden soll, bei Dienstantritt an Bord und im Weiteren alle zwei Jahre im Sinne des § 43 Absatz 4 des Infektionsschutzgesetzes über Tätigkeitsverbote und Mitteilungspflichten belehrt wird. Die Belehrungen sind im Seetagebuch zu dokumentieren. Bei Tätigkeiten auf wechselnden Schiffen ist eine Abschrift oder Kopie zum Seetagebuch des jeweiligen Schiffes zu nehmen. § 43 Absatz 1 des Infektionsschutzgesetzes ist nicht anzuwenden.
+
 ### § 98 — Überprüfungen
 
 Der Kapitän oder eine von ihm bestimmte Person hat dafür zu sorgen, dass Überprüfungen
@@ -1327,6 +1407,8 @@ Der Kapitän oder eine von ihm bestimmte Person hat dafür zu sorgen, dass Über
 2. aller Räume und Ausrüstungsgegenstände, die der Lagerung von Verpflegung und Trinkwasser dienen, und
 
 3. der Küchen und der anderen Ausrüstungen für die Zubereitung und das Servieren von Speisen
+
+mindestens monatlich durchgeführt und unverzüglich unter Angabe des Tages und des Ergebnisses der Überprüfung im Seetagebuch eingetragen werden.
 
 ## Unterabschnitt 1: Anspruch auf medizinische Betreuung an Bord und an Land
 
@@ -1446,6 +1528,8 @@ Weigert sich ein Besatzungsmitglied ohne berechtigten Grund, die angebotene Heil
 
 2. die Einrichtung dieser Räume, insbesondere der Apothekenschrank, sanitäre Einrichtungen und Kommunikationseinrichtungen sowie Beleuchtung und Belüftung.
 
+Der Reeder hat dafür zu sorgen, dass die medizinischen Räumlichkeiten in ständig einsatzbereitem Zustand gehalten werden.
+
 (2) Der Reeder hat dafür zu sorgen, dass nach Maßgabe der Sätze 2 und 3 das Schiff sowie die zum Schiff gehörenden Überlebensfahrzeuge und Bereitschaftsboote mit einer angemessenen medizinischen Ausstattung versehen sind, die die Anforderungen des jeweiligen Schiffstyps, des Einsatzzweckes und des Fahrtgebietes sowie die Art, die Dauer, das Ziel der Reisen und die Anzahl der Personen an Bord berücksichtigt. Zu der medizinischen Ausstattung gehören insbesondere
 
 1. die in der Schiffsapotheke, in Arzneikisten oder in Sanitätskästen aufbewahrten Arzneimittel, Medizinprodukte, Hilfsmittel und sonstige medizinische Ausrüstung,
@@ -1453,6 +1537,8 @@ Weigert sich ein Besatzungsmitglied ohne berechtigten Grund, die angebotene Heil
 2. die notwendigen Unterlagen für die täglichen oder anlassbezogenen Aufzeichnungen über die Behandlungen und die Verwendung der Schiffsapotheke und der sonstigen medizinischen Ausrüstung, insbesondere Tagebücher und ärztliche Berichtsformulare, und
 
 3. die benötigten medizinischen Anleitungen.
+
+Die medizinische Ausstattung muss hinsichtlich ihres Inhaltes, ihrer Aufbewahrung, ihrer Kennzeichnung und ihrer Anwendung, einschließlich der Aufzeichnungsmöglichkeiten, geeignet sein, den Schutz der Gesundheit der Personen an Bord und deren unverzügliche angemessene medizinische Behandlung und Versorgung an Bord zu gewährleisten. Entspricht die medizinische Ausstattung dem im Verkehrsblatt oder im Bundesanzeiger jeweils zuletzt bekannt gemachten Stand der medizinischen Anforderungen in der Seeschifffahrt (Stand der medizinischen Erkenntnisse), genügt die medizinische Ausstattung den Anforderungen des Satzes 3.
 
 ### § 108 — Ausschuss für medizinische Ausstattung in der Seeschifffahrt
 
@@ -1463,6 +1549,8 @@ Weigert sich ein Besatzungsmitglied ohne berechtigten Grund, die angebotene Heil
 2. den Stand der medizinischen Erkenntnisse zu ermitteln und festzustellen,
 
 3. Empfehlungen zur Einrichtung der medizinischen Räumlichkeiten zu geben.
+
+Bei der Feststellung des Standes der medizinischen Erkenntnisse sind insbesondere der jeweilige Schiffstyp, die Anzahl der Personen an Bord, der Einsatzzweck, das Fahrtgebiet, die Art, die Dauer und das Ziel der Reisen sowie einschlägige national und international empfohlene ärztliche Normen zu berücksichtigen.
 
 (2) Das Bundesministerium für Digitales und Verkehr hat den vom Ausschuss festgestellten Stand der medizinischen Erkenntnisse im Verkehrsblatt oder im Bundesanzeiger bekannt zu geben. Die Berufsgenossenschaft kann eine Bekanntmachung nach Satz 1 nachrichtlich auf ihrer Internetseite veröffentlichen.
 
@@ -1488,6 +1576,16 @@ Weigert sich ein Besatzungsmitglied ohne berechtigten Grund, die angebotene Heil
 
 10. der Seeleute.
 
+Ferner gehören dem Ausschuss mit beratender Stimme an:
+
+1. eine weitere Vertreterin oder ein weiterer Vertreter der Berufsgenossenschaft mit Befähigung zum Richteramt,
+
+2. zwei von der Bundesapothekerkammer benannte, in der Schiffsausrüstung erfahrene Apothekerinnen oder Apotheker,
+
+3. eine Vertreterin oder ein Vertreter der Deutschen Gesellschaft für Maritime Medizin, die oder der nicht zugleich den in Satz 1 genannten Einrichtungen angehört.
+
+Den Vorsitz führt eine Vertreterin oder ein Vertreter des Bundesministeriums für Digitales und Verkehr, die oder der kein Stimmrecht hat. Die in Satz 1 Nummer 1 bis 7 bezeichneten Personen müssen hinsichtlich der medizinischen Behandlung und Versorgung von Personen an Bord oder hinsichtlich der Zulassung und Registrierung von Arzneimitteln, Betäubungsmitteln und Medizinprodukten fachkundig sein; die in Satz 1 Nummer 8 bis 10 bezeichneten Personen müssen Inhaber eines Befähigungszeugnisses für den nautischen Dienst auf Kauffahrteischiffen sein oder über gleichwertige Seefahrterfahrung einschließlich praktischer Kenntnisse in der medizinischen Betreuung an Bord verfügen.
+
 (4) Der Ausschuss ist bei der Wahrnehmung seiner Aufgaben unabhängig. Der Ausschuss tagt nicht öffentlich. Über die Beratungen ist, mit Ausnahme der gefassten Beschlüsse, gegenüber Dritten Stillschweigen zu wahren. Der Ausschuss ist beschlussfähig, wenn mehr als die Hälfte der stimmberechtigten Mitglieder anwesend sind; er fasst seine Beschlüsse mit der Mehrheit von zwei Dritteln der anwesenden stimmberechtigten Mitglieder. Außerhalb von Sitzungen können Beschlüsse im schriftlichen Verfahren gefasst werden, wenn kein stimmberechtigtes Mitglied widerspricht; in diesem Falle bedarf ein Beschluss der Mehrheit von zwei Dritteln aller stimmberechtigten Mitglieder.
 
 (5) Das Bundesministerium für Digitales und Verkehr beruft die Mitglieder des Ausschusses auf Vorschlag der entsendungsberechtigten Behörden und sonstigen Einrichtungen für die Dauer von drei Jahren. Für jedes Mitglied ist ein Vertreter zu berufen. Wiederberufung ist zulässig. Das Bundesministerium für Digitales und Verkehr kann einen Vorschlag nur zurückweisen, wenn die vorgeschlagene Person die notwendige Fachkunde nicht besitzt. Das Bundesministerium für Digitales und Verkehr hat ferner, soweit im Einzelfall ein besonderer fachlicher Bedarf besteht, je eine Vertreterin oder einen Vertreter
@@ -1500,6 +1598,8 @@ Weigert sich ein Besatzungsmitglied ohne berechtigten Grund, die angebotene Heil
 
 4. der Bundesanstalt für Landwirtschaft und Ernährung im Hinblick auf besondere Belange der Seefischerei
 
+zu beratenden Mitgliedern des Ausschusses auf Vorschlag der genannten Einrichtungen zu berufen; die Sätze 2 und 3 gelten entsprechend. Darüber hinaus kann das Bundesministerium für Digitales und Verkehr bei sonstigem Bedarf weitere Personen benennen, die beratend an Sitzungen des Ausschusses teilnehmen können.
+
 (6) Die Geschäftsführung des Ausschusses obliegt der Berufsgenossenschaft; sie nimmt an den Sitzungen teil.
 
 ### § 109 — Durchführung der medizinischen Betreuung und Kontrollen an Bord
@@ -1510,6 +1610,8 @@ Weigert sich ein Besatzungsmitglied ohne berechtigten Grund, die angebotene Heil
 
 2. auf einem Schiff ohne Schiffsarzt oder Schiffsärztin der Kapitän
 
+zuständig. Der Kapitän kann im Falle des Satzes 1 Nummer 2 einen Schiffsoffizier mit der Wahrnehmung der Aufgaben nach Satz 1 beauftragen. Der Kapitän und für den Fall des Satzes 2 zusätzlich auch der Schiffsoffizier müssen über eine Ausbildung verfügen, die eine angemessene medizinische Behandlung und Versorgung an Bord gewährleistet. Die in Satz 3 genannten Personen müssen sich alle fünf Jahre in diesem Bereich durch die Teilnahme an einem zugelassenen medizinischen Wiederholungslehrgang fortbilden. Die Anbieter medizinischer Wiederholungslehrgänge haben sicherzustellen, dass den Teilnehmern die für die angemessene medizinische Behandlung und Versorgung an Bord aktuellen Kenntnisse und Fähigkeiten vermittelt werden. Ein medizinischer Wiederholungslehrgang wird von der Berufsgenossenschaft zugelassen, wenn gewährleistet ist, dass die Anforderungen des Satzes 5 in Verbindung mit einer Rechtsverordnung nach § 113 Satz 1 Nummer 4 erfüllt werden.
+
 (2) Der Reeder hat dafür zu sorgen, dass die in Absatz 1 Satz 1 angeführten Aufgaben von den dort genannten Personen wahrgenommen werden. Der Reeder hat ferner dafür zu sorgen, dass sein Schiff
 
 1. bei Indienststellung,
@@ -1517,6 +1619,8 @@ Weigert sich ein Besatzungsmitglied ohne berechtigten Grund, die angebotene Heil
 2. bei einem Flaggenwechsel oder
 
 3. im Rahmen der Flaggenstaatkontrolle nach Maßgabe des § 129 Absatz 2
+
+hinsichtlich der medizinischen Räumlichkeiten und der medizinischen Ausstattung durch die Berufsgenossenschaft überprüft wird. Die Berufsgenossenschaft kann sich der Mitwirkung von anerkannten Organisationen bedienen.
 
 (3) Der Reeder hat zusätzlich zu der Überprüfung durch die Berufsgenossenschaft durch betriebseigene Kontrollen mindestens alle zwölf Monate sicherzustellen, dass die medizinischen Räumlichkeiten und die medizinische Ausstattung stets in einem ordnungsgemäßen Zustand sind. Bei der Kontrolle und der notwendigen Ergänzung der medizinischen Ausstattung mit Arzneimitteln und Medizinprodukten hat sich der Reeder der Mitwirkung einer öffentlichen Apotheke zu bedienen. Die in Absatz 1 Satz 1 und 2 genannten Personen haben über die Durchführung der betriebseigenen Kontrollen und die Mitwirkung der Apotheke stets aktuelle Nachweise zu führen und mindestens fünf Jahre ab dem Tag der Ausstellung an Bord aufzubewahren.
 
@@ -1556,6 +1660,12 @@ Das Bundesministerium für Digitales und Verkehr wird ermächtigt, zur Sicherste
 
 6. das Nähere über Art, Umfang und Häufigkeit der betriebseigenen Kontrollen nach § 109 Absatz 3 sowie die erforderlichen Nachweise, Aufzeichnungen und Aufbewahrungsfristen zu regeln.
 
+In Rechtsverordnungen nach Satz 1 Nummer 3, 4 und 6 kann das Verwaltungsverfahren näher geregelt werden. Rechtsverordnungen nach Satz 1 bedürfen des Einvernehmens
+
+1. des Bundesministeriums für Ernährung und Landwirtschaft, soweit die Seefischerei betroffen ist,
+
+2. des Bundesministeriums für Gesundheit, soweit infektiologische oder hygienische Regelungsinhalte betroffen sind.
+
 ## Unterabschnitt 4: Sicherheit und Gesundheitsschutz bei der Arbeit
 
 ### § 114 — Allgemeiner Schutz gegen Betriebsgefahren
@@ -1573,6 +1683,8 @@ Das Bundesministerium für Digitales und Verkehr wird ermächtigt, zur Sicherste
 2. einem von der Bordvertretung bestimmten Mitglied der Bordvertretung und
 
 3. dem Sicherheitsbeauftragten nach § 116.
+
+Soweit eine Bordvertretung nicht besteht, ist das Mitglied nach Satz 2 Nummer 2 vom Kapitän nach Anhörung der Besatzung zu benennen.
 
 (2) Der Schiffssicherheitsausschuss hat die Aufgabe, Anliegen des Arbeitsschutzes und der Unfallverhütung zu beraten. Der Schiffssicherheitsausschuss tritt mindestens einmal vierteljährlich zusammen.
 
@@ -1605,6 +1717,16 @@ Das Bundesministerium für Digitales und Verkehr wird ermächtigt, zur Sicherste
 7. bei denen sie schädlichen Einwirkungen von biologischen Arbeitsstoffen im Sinne der Biostoffverordnung ausgesetzt sind,
 
 8. im Maschinendienst, wenn sie die Abschlussprüfung in einem für den Maschinendienst anerkannten Ausbildungsberuf noch nicht bestanden haben.
+
+Satz 1 Nummer 3 bis 8 gilt nicht für jugendliche Besatzungsmitglieder, soweit
+
+1. dies zur Erreichung ihres Ausbildungszieles erforderlich ist,
+
+2. ihr Schutz durch die Aufsicht einer fachkundigen Person gewährleistet ist,
+
+3. der Luftgrenzwert bei gefährlichen Stoffen nach Nummer 6 unterschritten wird.
+
+Satz 2 ist nicht anzuwenden auf gezielte Tätigkeiten mit biologischen Arbeitsstoffen der Risikogruppen 3 und 4 im Sinne der Biostoffverordnung sowie für die Beschäftigung von mindestens 15-jährigen Besatzungsmitgliedern auf Fischereifahrzeugen nach § 10 Absatz 3.
 
 (3) Der Kapitän hat die erforderlichen Vorkehrungen und Anordnungen zum Schutze der jugendlichen Besatzungsmitglieder gegen Gefahren für Leben und Gesundheit sowie zur Vermeidung einer Beeinträchtigung der körperlichen oder seelisch-geistigen Entwicklung zu treffen. Hierbei sind das mangelnde Sicherheitsbewusstsein, die mangelnde Erfahrung und der Entwicklungsstand der jugendlichen Besatzungsmitglieder zu berücksichtigen und die allgemein anerkannten sicherheitstechnischen und arbeitsmedizinischen Regeln sowie die sonstigen gesicherten arbeitswissenschaftlichen Erkenntnisse zu beachten. Der Kapitän hat insbesondere bei folgenden Tätigkeiten zu prüfen, ob eine Arbeit jugendlicher Besatzungsmitglieder nach den Absätzen 1 und 2 ausgeschlossen ist:
 
@@ -1756,6 +1878,8 @@ Kanalsteurer auf dem Nord-Ostsee-Kanal und Sicherheitskräfte privater nach der 
 
 5. bei anderen geeigneten externen Stellen
 
+zu beschweren.
+
 (5) Die in Absatz 4 Nummer 3 bis 5 genannten Stellen sowie die von ihnen beauftragten Personen haben die Quelle einer Beschwerde nach § 127 Absatz 1 vertraulich zu behandeln. Es ist ihnen ohne Einwilligung des Beschwerdeführers untersagt, den Reeder oder von ihm beauftragte Personen darüber zu unterrichten, dass eine Untersuchung infolge einer Beschwerde stattfindet. Satz 2 gilt nicht, soweit die Unterrichtung im Einzelfall erforderlich ist, um eine konkrete Gefahr für Leben und Gesundheit von Menschen oder das Schiff oder seine Ladung abzuwehren.
 
 (6) Erhält eine deutsche Auslandsvertretung eine Beschwerde, hat sie diese unverzüglich an die Berufsgenossenschaft weiterzuleiten.
@@ -1788,6 +1912,8 @@ Kanalsteurer auf dem Nord-Ostsee-Kanal und Sicherheitskräfte privater nach der 
 
 9. Ordnung an Bord und Beschwerdeverfahren.
 
+Die Zuständigkeit der Berufsgenossenschaft erstreckt sich auch auf Sachverhalte an Land, soweit diese einen unmittelbaren Bezug zu den Arbeits- und Lebensbedingungen an Bord aufweisen.
+
 (2) Die Berufsgenossenschaft überprüft
 
 1. zeugnispflichtige Schiffe nach § 130 regelmäßig alle fünf Jahre mit einer Zwischenüberprüfung zwischen dem zweiten und dritten Jahr der Laufzeit des Zeugnisses,
@@ -1810,11 +1936,15 @@ Kanalsteurer auf dem Nord-Ostsee-Kanal und Sicherheitskräfte privater nach der 
 
 2. Fahrten von einem Hafen oder zwischen Häfen in einem anderen Staat durchführt,
 
+und das kein Fischereifahrzeug ist, nur in Dienst stellen oder in Fahrt halten, wenn er für das Schiff ein gültiges Seearbeitszeugnis hat und sicherstellt, dass das Schiff jederzeit den Anforderungen des Zeugnisses entspricht. Ohne ein Seearbeitszeugnis darf der Kapitän mit dem Schiff aus einem Hafen nicht auslaufen oder dieses in Fahrt halten. Das Seearbeitszeugnis ist an Bord mitzuführen.
+
 (2) Das Seearbeitszeugnis wird von der Berufsgenossenschaft erteilt, wenn sie durch eine Überprüfung des Schiffes festgestellt hat, dass
 
 1. die Arbeits- und Lebensbedingungen der Besatzungsmitglieder auf dem Schiff den Anforderungen der Rechtsvorschriften entsprechen, die zum Schutz vor Gefahren für die Sicherheit und die Gesundheit oder zum sonstigen Schutz der Besatzungsmitglieder erlassen worden sind, und
 
 2. die zur Aufrechterhaltung der Anforderungen der Nummer 1 ergriffenen Maßnahmen ausreichend sind.
+
+Abweichend von Satz 1 kann die Berufsgenossenschaft auf Antrag des Reeders ein Seearbeitszeugnis auch dann erteilen, wenn ihr durch ein vom Reeder in Auftrag gegebenes Gutachten (Überprüfungsbericht) einer anerkannten Organisation nachgewiesen ist, dass die Anforderungen des Satzes 1 erfüllt sind. Unbeschadet des Satzes 2 kann sich die Berufsgenossenschaft jederzeit vorbehalten, das Seearbeitszeugnis erst nach einer durch sie selbst durchgeführten Überprüfung im Sinne des Satzes 1 zu erteilen.
 
 (3) Der Reeder darf eine anerkannte Organisation nur mit der Überprüfung und der Erstellung des Überprüfungsberichtes beauftragen, wenn er mit der anerkannten Organisation eine schriftliche Vereinbarung geschlossen hat, in der mindestens die Befugnis der anerkannten Organisation geregelt ist, dass das Abstellen eines Verstoßes verlangt und die Berufsgenossenschaft über einen festgestellten Verstoß unterrichtet werden darf.
 
@@ -1833,6 +1963,8 @@ Kanalsteurer auf dem Nord-Ostsee-Kanal und Sicherheitskräfte privater nach der 
 4. im Falle wesentlicher baulicher Veränderungen der Unterkünfte und Freizeiteinrichtungen,
 
 5. im Falle seiner Rücknahme oder seines Widerrufes.
+
+In den Fällen des Satzes 1 hat der Reeder das Seearbeitszeugnis unaufgefordert der Berufsgenossenschaft zum Zweck des Einziehens auszuhändigen.
 
 (7) Der Reeder hat dafür zu sorgen, dass das Seearbeitszeugnis jeweils in Kopie an einer den Besatzungsmitgliedern zugänglichen Stelle an Bord ausgehängt ist.
 
@@ -1862,6 +1994,8 @@ Kanalsteurer auf dem Nord-Ostsee-Kanal und Sicherheitskräfte privater nach der 
 
 2. amtlich anerkannte kurzzeitige Verlängerung der Gültigkeit des Seearbeitszeugnisses nach Absatz 2
 
+ausgestellt und tritt jeweils an die Stelle eines vorläufigen Seearbeitszeugnisses oder einer kurzzeitigen Verlängerung der Gültigkeit eines Seearbeitszeugnisses nach Absatz 2. Die anerkannte Organisation darf ein amtlich anerkanntes Seearbeitszeugnis nur ausstellen, wenn sie die Voraussetzungen für das Erteilen eines vorläufigen Seearbeitszeugnisses oder einer kurzzeitigen Verlängerung der Gültigkeit eines Seearbeitszeugnisses nach Absatz 2 als erfüllt ansieht. Die anerkannte Organisation hat die Berufsgenossenschaft unverzüglich über das Ausstellen eines amtlich anerkannten Seearbeitszeugnisses nach Satz 1 zu unterrichten und ihr eine Kopie zu übermitteln.
+
 (4) Das vorläufige Seearbeitszeugnis und das amtlich anerkannte Seearbeitszeugnis nach Absatz 3 Satz 2 Nummer 1 gelten vorbehaltlich des Absatzes 5 längstens für sechs Monate. Die kurzzeitige Verlängerung der Gültigkeit eines Seearbeitszeugnisses nach Absatz 2 und das amtlich anerkannte Seearbeitszeugnis nach Absatz 3 Satz 2 Nummer 2 gelten vorbehaltlich des Absatzes 5 längstens für fünf Monate ab dem Tag des Ablaufs des bestehenden Zeugnisses.
 
 (5) Für den Verlust der Gültigkeit und die Einziehung eines amtlich anerkannten Seearbeitszeugnisses nach Absatz 3 gilt § 130 Absatz 6 entsprechend.
@@ -1888,6 +2022,8 @@ Kanalsteurer auf dem Nord-Ostsee-Kanal und Sicherheitskräfte privater nach der 
 
 3. wenn die tatsächlichen Verhältnisse an Bord nicht mehr den vom Reeder in Teil II der Seearbeits-Konformitätserklärung aufgeführten Maßnahmen entsprechen.
 
+§ 130 Absatz 6 Satz 2 gilt entsprechend.
+
 (5) § 130 Absatz 7 und 8 gilt entsprechend.
 
 ## Unterabschnitt 3: Fischereiarbeitszeugnis
@@ -1899,6 +2035,8 @@ Kanalsteurer auf dem Nord-Ostsee-Kanal und Sicherheitskräfte privater nach der 
 1. dessen Länge 24 Meter oder mehr beträgt oder
 
 2. das regelmäßig in mehr als 200 Seemeilen Entfernung von der Küstenlinie oder jenseits des äußeren Randes des Festlandsockels eingesetzt wird, wenn diese Entfernung von der Küstenlinie größer ist,
+
+nur in Dienst stellen oder in Fahrt halten, wenn er für das Fahrzeug ein gültiges Fischereiarbeitszeugnis hat. § 130 Absatz 1 Satz 2 und 3, Absatz 2 Satz 1 Nummer 1, Absatz 5 Satz 2 und Absatz 7 gilt entsprechend. Die Berufsgenossenschaft erteilt das Fischereiarbeitszeugnis für eine Dauer von bis zu vier Jahren. Ein erneutes Erteilen des Fischereiarbeitszeugnisses ist nur unter den Voraussetzungen des § 130 Absatz 2 Satz 1 Nummer 1 möglich.
 
 (2) Ein Fischereiarbeitszeugnis verliert bei entsprechender Anwendung der Voraussetzungen des § 130 Absatz 6 Satz 1 seine Gültigkeit; § 130 Absatz 6 Satz 2 gilt entsprechend.
 
@@ -1954,6 +2092,8 @@ Der Reeder darf ein Schiff, das nicht unter § 130 Absatz 1 Satz 1 fällt und ke
 
 5. Voraussetzungen, unter denen ein Seearbeitszeugnis, eine Seearbeits-Konformitätserklärung oder ein Fischereiarbeitszeugnis ganz oder teilweise nicht erforderlich ist
 
+sowie das jeweilige Verfahren zu erlassen.
+
 (2) Das Bundesministerium für Digitales und Verkehr wird ferner ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates Bestimmungen über die näheren Einzelheiten der Voraussetzungen für die Ermächtigung einer anerkannten Organisation nach § 135 sowie das Verfahren zu erlassen.
 
 ## Unterabschnitt 1: Anforderungen an Schiffe unter ausländischer Flagge
@@ -1963,6 +2103,12 @@ Der Reeder darf ein Schiff, das nicht unter § 130 Absatz 1 Satz 1 fällt und ke
 (1) Reeder und Kapitän eines Schiffes unter ausländischer Flagge haben jeweils sicherzustellen, dass die Arbeits- und Lebensbedingungen der Besatzungsmitglieder an Bord den Anforderungen der Artikel und der Regeln in Verbindung mit Teil A des Codes des Seearbeitsübereinkommens genügen.
 
 (2) Können für ein Schiff unter ausländischer Flagge ein gültiges Seearbeitszeugnis und eine gültige Seearbeits-Konformitätserklärung nach § 132 vorgelegt werden, gelten die in Absatz 1 bezeichneten Anforderungen als erfüllt, soweit im Einzelfall kein Grund zu der Annahme besteht, dass das Schiff den Anforderungen nicht genügt.
+
+> (+++ § 137: Zur Anwendung vgl. § 154 Abs. 1 iVm Bek v. 21.5.2014 (SeeArbG§154AnwBek) I 605 mWv 16.8.2014 +++)
+> 
+> (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EGRL 38/2004 (CELEX Nr: 304L0082) vgl. Bek v. 21.5.2014 I 605 +++)
+> 
+> § 137 Abs. 2: IdF d. Art. 8 Nr. 17 G v. 25.11.2015 I 2095 mWv 3.12.2015
 
 ## Unterabschnitt 2: Hafenstaatkontrolle
 
@@ -1982,6 +2128,8 @@ Der Reeder darf ein Schiff, das nicht unter § 130 Absatz 1 Satz 1 fällt und ke
 
 4. eine Beschwerde nach § 139 vorliegt, wonach spezifische Arbeits- und Lebensbedingungen auf dem Schiff den Anforderungen des Seearbeitsübereinkommens nicht genügen,
 
+kann sie eine über die Prüfung des Seearbeitszeugnisses hinausgehende gründlichere Überprüfung durchführen, um Aufschluss über die Arbeits- und Lebensbedingungen an Bord des Schiffes zu erhalten. Eine solche Überprüfung ist insbesondere dann durchzuführen, wenn die begründete Annahme oder Behauptung mangelhafter Arbeits- und Lebensbedingungen eine Gefahr für die Sicherheit des Schiffes oder der Besatzung oder für die Gesundheit oder den Schutz der Besatzungsmitglieder darstellen könnte oder wenn Grund zu der Annahme besteht, dass der Verstoß eine schwerwiegende Verletzung der in § 137 Absatz 1 bezeichneten Anforderungen darstellt.
+
 (4) Stellt die Berufsgenossenschaft bei einer Überprüfung einen Verstoß hinsichtlich des Einhaltens der in § 137 Absatz 1 bezeichneten Anforderungen fest, hat sie hierüber unverzüglich den Kapitän zu unterrichten. Sie kann die Beseitigung des Verstoßes verlangen und dafür eine angemessene Frist setzen.
 
 (5) Hält die Berufsgenossenschaft einen Verstoß für schwerwiegend oder beruht dieser auf einer Beschwerde, hat sie über Absatz 4 hinaus die Verbände der Reeder und der Seeleute des Hafenstaates zu unterrichten. Sie kann einen Vertreter des Flaggenstaates benachrichtigen und die zuständigen Stellen des nächsten Anlaufhafens entsprechend unterrichten.
@@ -1989,6 +2137,10 @@ Der Reeder darf ein Schiff, das nicht unter § 130 Absatz 1 Satz 1 fällt und ke
 (6) Soweit eine Anordnung nach § 143 Absatz 3 ergeht, hat die Berufsgenossenschaft einen Vertreter des Flaggenstaates und die für den Hafen zuständigen Verbände der Reeder und der Seeleute unverzüglich zu unterrichten.
 
 (7) Für die Durchführung der Überprüfung gilt im Übrigen § 143.
+
+> (+++ § 138: Zur Anwendung vgl. § 154 Abs. 1 iVm Bek v. 21.5.2014 (SeeArbG§154AnwBek) I 605 mWv 16.8.2014 +++)
+> 
+> (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EGRL 38/2004 (CELEX Nr: 304L0082) vgl. Bek v. 21.5.2014 I 605 +++)
 
 ## Unterabschnitt 3: Besatzungsmitglieder auf Schiffen unter ausländischer Flagge
 
@@ -2038,6 +2190,28 @@ Bedarf ein erkranktes oder verletztes Besatzungsmitglied auf einem Schiff unter 
 
 3. anerkannte Organisationen
 
+zu überprüfen und die erforderlichen Anordnungen und Maßnahmen gegenüber den nach diesem Gesetz verpflichteten Personen, insbesondere gegenüber Reedern, Besatzungsmitgliedern, Seeleuten, Vermittlern, zugelassenen Ärzten und anerkannten Organisationen, zu treffen, die zur Feststellung eines hinreichenden Verdachts eines Verstoßes oder zur Beseitigung eines festgestellten Verstoßes oder zur Verhütung eines künftigen Verstoßes, insbesondere in den Fällen des § 129 Absatz 1 oder des § 137 Absatz 1, erforderlich sind. Zu diesen Zwecken können die Berufsgenossenschaft und die bei ihr beschäftigten Personen insbesondere
+
+1. unangekündigt während der üblichen Geschäfts- und Betriebszeiten an Bord eines Schiffes oder eines Schiffes unter ausländischer Flagge gehen sowie Geschäfts-, Dienst- und Behandlungsräume von Reedern, Vermittlern, zugelassenen Ärzten und anerkannten Organisationen betreten,
+
+2. zur Verhütung dringender Gefahren für die öffentliche Sicherheit und Ordnung
+
+a) die Räumlichkeiten an Bord eines Schiffes oder eines Schiffes unter ausländischer Flagge auch außerhalb der dort genannten Zeiten,
+
+b) Wohnräume an Bord eines Schiffes oder eines Schiffes unter ausländischer Flagge
+
+betreten; das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 des Grundgesetzes) wird insoweit eingeschränkt,
+
+3. jederzeit die Hafenanlagen mit Ausnahme der dort gelegenen Räumlichkeiten betreten,
+
+4. alle ihnen notwendig erscheinenden Prüfungen vornehmen und Feststellungen in Zusammenarbeit mit dem Reeder oder dessen Beauftragten an Bord sowie mit Vermittlern, zugelassenen Ärzten und anerkannten Organisationen treffen,
+
+5. Einsicht in alle Bücher, insbesondere Seetagebücher, Register, Zeugnisse, Arbeitszeitnachweise, Befähigungszeugnisse, und sonstigen Unterlagen, ausgenommen Krankenunterlagen, nehmen,
+
+6. alle Auskünfte verlangen, die zur Erfüllung der Zwecke nach Satz 1 erforderlich sind.
+
+Die nach diesem Gesetz verpflichteten Personen, insbesondere Reeder, Besatzungsmitglieder, Seeleute, Vermittler, zugelassene Ärzte und anerkannte Organisationen, sind verpflichtet, den mit der Überwachung betrauten Personen die Maßnahmen nach Satz 2 zu ermöglichen und die Maßnahmen zu dulden, die bei der Kontrolle benötigten Arbeitskräfte und Hilfsmittel bereitzustellen sowie auf Verlangen die erforderlichen Auskünfte zu erteilen, Unterlagen vorzulegen oder Auszüge aus elektronischen Dateien auszudrucken und vorzulegen.
+
 (2) Wer nach Absatz 1 Satz 2 Nummer 6 in Verbindung mit Absatz 1 Satz 3 zur Auskunft verpflichtet ist, kann die Auskunft auf solche Fragen verweigern, deren Beantwortung ihn selbst oder einen der in § 383 Absatz 1 Nummer 1 bis 3 der Zivilprozessordnung bezeichneten Angehörigen der Gefahr strafgerichtlicher Verfolgung oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde.
 
 (3) Wird bei einer Überprüfung festgestellt, dass ein Schiff nach § 1 Absatz 1 Satz 1 oder ein Schiff unter ausländischer Flagge nicht den Anforderungen des § 129 Absatz 1 oder des § 137 Absatz 1 entspricht und
@@ -2046,11 +2220,23 @@ Bedarf ein erkranktes oder verletztes Besatzungsmitglied auf einem Schiff unter 
 
 2. die Nichterfüllung eine schwere oder wiederholte Verletzung der Anforderungen nach § 129 Absatz 1 oder § 137 Absatz 1 darstellt,
 
+kann die Berufsgenossenschaft das Auslaufen oder die Weiterfahrt des betroffenen Schiffes untersagen, bis die erforderlichen Maßnahmen getroffen oder der Verstoß beseitigt worden ist. Weigert sich ein Reeder beharrlich oder wiederholt,
+
+1. für ein in § 130 Absatz 1 bezeichnetes Schiff das vorgeschriebene Seearbeitszeugnis und die Seearbeits-Konformitätserklärung zu beantragen oder
+
+2. für ein in § 133 Absatz 1 bezeichnetes Fischereifahrzeug das vorgeschriebene Fischereiarbeitszeugnis zu beantragen oder
+
+3. ein in Satz 1 bezeichnetes Schiff durch die Berufsgenossenschaft überprüfen zu lassen,
+
+kann die Berufsgenossenschaft das Auslaufen oder die Weiterfahrt des betroffenen Schiffes untersagen, bis das jeweils vorgeschriebene Zeugnis erteilt oder das Schiff überprüft worden ist.
+
 (4) Die Berufsgenossenschaft hat eine Bescheinigung eines Vermittlers nach § 26 Absatz 1 Satz 1 oder ein Seearbeitszeugnis nach § 130 Absatz 1 oder § 131 Absatz 1 und 2
 
 1. zurückzunehmen, wenn bekannt wird, dass die Bescheinigung oder das Zeugnis hätte versagt werden müssen,
 
 2. zu widerrufen, wenn die Voraussetzungen für die Erteilung nachträglich entfallen sind;
+
+im Übrigen bleiben die Vorschriften über Rücknahme und Widerruf von Verwaltungsakten unberührt. Die Berufsgenossenschaft kann in entsprechender Anwendung des Satzes 1 ein amtlich anerkanntes Seearbeitszeugnis nach § 131 Absatz 3 und eine bereits ausgestellte Seearbeits-Konformitätserklärung für ungültig erklären.
 
 (5) Die Berufsgenossenschaft hat eine nach Absatz 4 aufgehobene oder für ungültig erklärte Urkunde einzuziehen. Der Reeder oder der Vermittler hat der Berufsgenossenschaft eine eingezogene Urkunde der Berufsgenossenschaft auszuhändigen. Mit Eintritt der Unanfechtbarkeit der Entscheidung über die Aufhebung oder die Ungültigkeit ist die Urkunde zu vernichten.
 
@@ -2104,7 +2290,13 @@ Bedarf ein erkranktes oder verletztes Besatzungsmitglied auf einem Schiff unter 
 
 15. entgegen § 117 Absatz 5 eine dort genannte Unterweisung nicht oder nicht rechtzeitig vornimmt oder nicht oder nicht rechtzeitig wiederholt,
 
-16. einer vollziehbaren Anordnung nach a)§ 117 Absatz 8 Satz 2 oder § 143 Absatz 1 Satz 1 in Verbindung mit § 117 Absatz 2 Satz 1 oderb)§ 124 Absatz 1 Satz 2zuwiderhandelt, § 117 Absatz 8 Satz 2 oder § 143 Absatz 1 Satz 1 in Verbindung mit § 117 Absatz 2 Satz 1 oder § 124 Absatz 1 Satz 2
+16. einer vollziehbaren Anordnung nach
+
+a) § 117 Absatz 8 Satz 2 oder § 143 Absatz 1 Satz 1 in Verbindung mit § 117 Absatz 2 Satz 1 oder
+
+b) § 124 Absatz 1 Satz 2
+
+zuwiderhandelt,
 
 17. entgegen § 121 Absatz 6 eine dort genannte Eintragung in das Seetagebuch nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vornimmt oder
 
@@ -2148,9 +2340,23 @@ Bedarf ein erkranktes oder verletztes Besatzungsmitglied auf einem Schiff unter 
 
 (2) Für Selbständige sind
 
-1. in Abschnitt 3 über die Beschäftigungsbedingungen a)in Unterabschnitt 1 die Vorschriften des § 28 Absatz 2 Nummer 7, 10, 13, Absatz 3 Nummer 3, Absatz 4, 5 und 6 Satz 2, des § 29 Absatz 2 und 3 sowie die §§ 31 bis 33 über den Heuervertrag, die Anreisekosten, die Dienstleistungspflicht, Pflichtfortbildungen und die Dienstbescheinigung,b)die Vorschriften des Unterabschnitts 3 über die Heuer,c)in Unterabschnitt 4 die Vorschriften des § 42 Absatz 1, 2, 4 und 5, der §§ 43, 44 und 45 Absatz 1 und 2, der §§ 46, 47 Absatz 3 Satz 3, Absatz 4, des § 48 Absatz 1 Nummer 1 und Absatz 2, der §§ 49, 51, 52, 54 über die Arbeitszeiten und Ruhezeiten sowie die Vergütungsregelungen in § 53 Absatz 1 und 7 in Verbindung mit § 52,d)die Vorschriften des Unterabschnitts 5 über den Urlaub, es sei denn, die Personen sind wegen ihrer wirtschaftlichen Unselbständigkeit als arbeitnehmerähnliche Personen anzusehen,e)die Vorschriften des Unterabschnitts 6 über die Kündigung des Heuerverhältnisses,f)in Unterabschnitt 7 die Vorschrift des § 76 Absatz 1 Satz 4 und Absatz 5 über die Fortzahlung der Heuer bei Heimschaffung und die Erstattung der Kosten der Heimschaffung, in Unterabschnitt 1 die Vorschriften des § 28 Absatz 2 Nummer 7, 10, 13, Absatz 3 Nummer 3, Absatz 4, 5 und 6 Satz 2, des § 29 Absatz 2 und 3 sowie die §§ 31 bis 33 über den Heuervertrag, die Anreisekosten, die Dienstleistungspflicht, Pflichtfortbildungen und die Dienstbescheinigung, die Vorschriften des Unterabschnitts 3 über die Heuer, in Unterabschnitt 4 die Vorschriften des § 42 Absatz 1, 2, 4 und 5, der §§ 43, 44 und 45 Absatz 1 und 2, der §§ 46, 47 Absatz 3 Satz 3, Absatz 4, des § 48 Absatz 1 Nummer 1 und Absatz 2, der §§ 49, 51, 52, 54 über die Arbeitszeiten und Ruhezeiten sowie die Vergütungsregelungen in § 53 Absatz 1 und 7 in Verbindung mit § 52, die Vorschriften des Unterabschnitts 5 über den Urlaub, es sei denn, die Personen sind wegen ihrer wirtschaftlichen Unselbständigkeit als arbeitnehmerähnliche Personen anzusehen, die Vorschriften des Unterabschnitts 6 über die Kündigung des Heuerverhältnisses, in Unterabschnitt 7 die Vorschrift des § 76 Absatz 1 Satz 4 und Absatz 5 über die Fortzahlung der Heuer bei Heimschaffung und die Erstattung der Kosten der Heimschaffung,
+1. in Abschnitt 3 über die Beschäftigungsbedingungen
+
+a) in Unterabschnitt 1 die Vorschriften des § 28 Absatz 2 Nummer 7, 10, 13, Absatz 3 Nummer 3, Absatz 4, 5 und 6 Satz 2, des § 29 Absatz 2 und 3 sowie die §§ 31 bis 33 über den Heuervertrag, die Anreisekosten, die Dienstleistungspflicht, Pflichtfortbildungen und die Dienstbescheinigung,
+
+b) die Vorschriften des Unterabschnitts 3 über die Heuer,
+
+c) in Unterabschnitt 4 die Vorschriften des § 42 Absatz 1, 2, 4 und 5, der §§ 43, 44 und 45 Absatz 1 und 2, der §§ 46, 47 Absatz 3 Satz 3, Absatz 4, des § 48 Absatz 1 Nummer 1 und Absatz 2, der §§ 49, 51, 52, 54 über die Arbeitszeiten und Ruhezeiten sowie die Vergütungsregelungen in § 53 Absatz 1 und 7 in Verbindung mit § 52,
+
+d) die Vorschriften des Unterabschnitts 5 über den Urlaub, es sei denn, die Personen sind wegen ihrer wirtschaftlichen Unselbständigkeit als arbeitnehmerähnliche Personen anzusehen,
+
+e) die Vorschriften des Unterabschnitts 6 über die Kündigung des Heuerverhältnisses,
+
+f) in Unterabschnitt 7 die Vorschrift des § 76 Absatz 1 Satz 4 und Absatz 5 über die Fortzahlung der Heuer bei Heimschaffung und die Erstattung der Kosten der Heimschaffung,
 
 2. in Abschnitt 6 über die medizinische und soziale Betreuung die Vorschriften der §§ 104 und 105 Absatz 2 Satz 2 über die Fortzahlung der Heuer oder eines angemessenen Tagegeldes im Krankheitsfall sowie des § 117 Absatz 4 Satz 2 zur Anwendung des Arbeitsschutzgesetzes
+
+nicht anzuwenden. Soweit nach den §§ 49 und 54 abweichende Regelungen über die Arbeitszeiten und Ruhezeiten tarifvertraglich vereinbart sind, können diese auf Selbständige sinngemäß angewendet werden.
 
 (3) Soweit für Selbständige geltende Ansprüche nach diesem Gesetz auf die Dauer (§ 93 Absatz 1 Satz 1, § 97 Absatz 1 Satz 1, § 99 Absatz 1 Satz 1) oder das Ende (§ 73 Nummer 2) des Heuerverhältnisses abstellen, sind die Vorschriften mit der Maßgabe anzuwenden, dass an deren Stelle die Dauer des mit dem Reeder bestehenden Vertragsverhältnisses oder dessen Ende tritt.
 
@@ -2187,3 +2393,5 @@ Für Schiffe, die vor dem 18. Juli 1994 nach dem Übereinkommen vom 10. Juni 194
 1. wenn nicht bis zum 1. Oktober 2013 die Erteilung der Zulassung beantragt wird oder
 
 2. im Falle rechtzeitiger Antragstellung mit Eintritt der Unanfechtbarkeit der Entscheidung über den Antrag.
+
+In der Rechtsverordnung nach § 20 Absatz 1 Satz 1 Nummer 4 können für Ärztinnen oder Ärzte im Sinne des Satzes 1 Erleichterungen hinsichtlich des Nachweises der Voraussetzungen für die Zulassung vorgesehen werden.

@@ -1,5 +1,4 @@
-# Staatsvertrag zwischen dem Land Nordrhein-Westfalen und dem Land
-Rheinland-Pfalz über die Änderung der gemeinsamen Landesgrenze
+# Staatsvertrag zwischen dem Land Nordrhein-Westfalen und dem Land Rheinland-Pfalz über die Änderung der gemeinsamen Landesgrenze
 
 **Abkürzung:** GrÄndStVtr NW/RP
 **Ausfertigungsdatum:** 1991-01-30
@@ -27,3 +26,5 @@ Die betroffenen Gemeinden und Gemeindeverbände regeln die Rechtsfolgen der Änd
 (2) Der Staatsvertrag tritt am ersten Tag des auf den Austausch der Ratifikationsurkunden folgenden Monats in Kraft.
 
 ### Schlußformel
+
+Für das Land Nordrhein-Westfalen Der Ministerpräsident Für das Land Rheinland-Pfalz Der Ministerpräsident

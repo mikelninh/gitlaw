@@ -18,6 +18,8 @@ Auf Grund des § 1 Abs. 1 und 3 Satz 1 und des § 2 des Handelsklassengesetzes i
 
 2. im Sinne des Artikels 7 Absatz 1 1. Halbsatz der Delegierten Verordnung (EU) 2017/1182 der Kommission vom 20. April 2017 zur Ergänzung der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates in Bezug auf die Handelsklassenschemata der Union für Schlachtkörper von Rindern, Schweinen und Schafen und zur Meldung der Marktpreise für bestimmte Kategorien von Schlachtkörpern und lebenden Tieren (ABl. L 171 vom 4.7.2017, S. 74).
 
+Bei Verwendung von Handelsklassen ist das Schaffleisch nach Anhang IV Teil C der Verordnung (EU) Nr. 1308/2013 in Verbindung mit den Artikeln 7 und 8 der Delegierten Verordnung (EU) 2017/1182 baldmöglichst nach der Schlachtung, spätestens 60 Minuten nach dem Stechen des Tiers, durch die für die Tätigkeit vorgesehenen Bediensteten des Schlachtbetriebs zu klassifizieren, zu wiegen und zu kennzeichnen. Die Verantwortung für die ordnungsgemäße Durchführung der Klassifizierung obliegt dem Schlachtbetrieb; sie wird durch die Beauftragung eines Klassifizierungsunternehmens mit der Durchführung der Klassifizierung nicht berührt. Die Verwendung anderer als der in Satz 1 genannten Handelsklassen ist nicht zulässig.
+
 (2) (weggefallen)
 
 (3) Die Bestimmung der Kategorie von Schafschlachtkörpern kann durch Bedienstete des Schlachtbetriebs vorgenommen werden, wenn keine Einstufung in Handelsklassen erfolgt.

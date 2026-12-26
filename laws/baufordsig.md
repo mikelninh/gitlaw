@@ -20,6 +20,8 @@
 
 2. die der Empfänger von einem Dritten für eine im Zusammenhang mit der Herstellung des Baues oder Umbaues stehende Leistung, die der Empfänger dem Dritten versprochen hat, erhalten hat, wenn an dieser Leistung andere Unternehmer (§ 14 des Bürgerlichen Gesetzbuchs) auf Grund eines Werk-, Dienst- oder Kaufvertrags beteiligt waren.
 
+Beträge, die zum Zweck der Bestreitung der Kosten eines Baues oder Umbaues gewährt werden, sind insbesondere Abschlagszahlungen und solche, deren Auszahlung ohne nähere Bestimmung des Zweckes der Verwendung nach Maßgabe des Fortschrittes des Baues oder Umbaues erfolgen soll.
+
 (4) Ist die Baugeldeigenschaft oder die Verwendung des Baugeldes streitig, so trifft die Beweislast den Empfänger.
 
 ### § 2
@@ -38,8 +40,7 @@ Baugeldempfänger, welche ihre Zahlungen eingestellt haben oder über deren Verm
 
 -
 
-## Zweiter Abschnitt: Dingliche Sicherung der
-Bauforderungen
+## Zweiter Abschnitt: Dingliche Sicherung der Bauforderungen
 
 ### (XXXX) §§ 9 bis 67 — (weggefallen)
 

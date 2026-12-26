@@ -12,6 +12,49 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 ### Inhaltsübersicht
 
+| Abschnitt 1 |  |
+| --- | --- |
+|  | Allgemeine Vorschriften |
+| § 1 | Zweck und Anwendungsbereich des Gesetzes |
+| § 2 | Begriffsbestimmungen |
+| § 3 | Ermächtigung zur Änderung der Baumartenliste |
+| Abschnitt 2 |  |
+|  | Zulassung |
+| § 4 | Zulassung von Ausgangsmaterial |
+| § 5 | Herkunftsgebiete |
+| § 6 | Register und Liste über zugelassenes Ausgangsmaterial |
+| Abschnitt 3 |  |
+|  | Erzeugung |
+| § 7 | Erzeugung von forstlichem Vermehrungsgut |
+| § 8 | Stammzertifikat |
+| § 9 | Trennung, Mischung und Kennzeichnung von forstlichem Vermehrungsgut |
+| § 10 | Trennung und Kennzeichnung von sonstigem Material |
+| Abschnitt 4 |  |
+|  | Inverkehrbringen |
+| § 11 | Inverkehrbringen von forstlichem Vermehrungsgut |
+| § 12 | Anforderungen an die äußere Beschaffenheit von forstlichem Vermehrungsgut |
+| § 13 | Verkehrsbeschränkungen |
+| § 14 | Lieferpapiere |
+| Abschnitt 5 |  |
+|  | Ein- und Ausfuhr |
+| § 15 | Einfuhr von forstlichem Vermehrungsgut |
+| § 16 | Ausfuhr von forstlichem Vermehrungsgut |
+| Abschnitt 6 |  |
+|  | Herkunfts- und Identitätssicherung |
+| § 17 | Anforderungen an Forstsamen- oder Forstpflanzenbetriebe |
+| § 18 | Überwachung in den Ländern |
+| § 19 | Überwachung der Einfuhr |
+| § 20 | Zusammenarbeit zwischen den Mitgliedstaaten der Europäischen Union |
+| § 21 | Ausnahmetatbestände |
+| Abschnitt 7 |  |
+|  | Übergangs- und Schlussvorschriften |
+| § 22 | Strafvorschriften |
+| § 23 | Bußgeldvorschriften |
+| § 24 | Übergangsvorschriften |
+| § 25 | Inkrafttreten, Außerkrafttreten |
+| Anlage |  |
+| (zu § 2 Nr. 1) |  |
+
 ## Abschnitt 1: Allgemeine Vorschriften
 
 ### § 1 — Zweck und Anwendungsbereich des Gesetzes
@@ -30,25 +73,113 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 Im Sinne dieses Gesetzes sind
 
-1. Forstliches Vermehrungsgut: Vermehrungsgut der in der Anlage oder einer Rechtsverordnung nach § 3 aufgeführten Baumarten und künstlichen Hybriden, die für forstliche Zwecke in Deutschland oder in anderen Mitgliedstaaten der Europäischen Union von Bedeutung sind.
+1. Forstliches Vermehrungsgut:
 
-2. Arten von Vermehrungsgut:a)Saatgut:Zapfen, Fruchtstände, Früchte und Samen, die zur Aussaat im Wald oder zur Erzeugung von Pflanzgut bestimmt sind; b)Pflanzenteile:Spross-, Blatt- und Wurzelstecklinge, Explantate und Embryonen für die mikrovegetative Vermehrung, Knospen, Absenker, Ableger, Wurzeln, Pfropfreiser, Steckhölzer, Setzstangen sowie andere Teile von Pflanzen außer Saatgut, die zur Auspflanzung im Wald oder zur Erzeugung von Pflanzgut bestimmt sind; c)Pflanzgut:aus Saatgut oder Pflanzenteilen angezogene oder aus Naturverjüngung geworbene Pflanzen. Saatgut: Zapfen, Fruchtstände, Früchte und Samen, die zur Aussaat im Wald oder zur Erzeugung von Pflanzgut bestimmt sind; Pflanzenteile: Spross-, Blatt- und Wurzelstecklinge, Explantate und Embryonen für die mikrovegetative Vermehrung, Knospen, Absenker, Ableger, Wurzeln, Pfropfreiser, Steckhölzer, Setzstangen sowie andere Teile von Pflanzen außer Saatgut, die zur Auspflanzung im Wald oder zur Erzeugung von Pflanzgut bestimmt sind; Pflanzgut: aus Saatgut oder Pflanzenteilen angezogene oder aus Naturverjüngung geworbene Pflanzen.
+Vermehrungsgut der in der Anlage oder einer Rechtsverordnung nach § 3 aufgeführten Baumarten und künstlichen Hybriden, die für forstliche Zwecke in Deutschland oder in anderen Mitgliedstaaten der Europäischen Union von Bedeutung sind.
 
-3. Arten von Ausgangsmaterial:a)Saatgutquelle:Bäume innerhalb eines Gebiets, von denen Saatgut gewonnen wird; b)Erntebestand:Waldbestand mit abgegrenzter Population von Bäumen in ausreichend einheitlicher Zusammensetzung, der auch aus benachbarten Teilpopulationen bestehen kann; c)Samenplantage:Anpflanzung ausgelesener Klone oder Sämlinge, die so abgeschirmt oder bewirtschaftet wird, dass eine von außerhalb der Anpflanzung kommende Fremdbestäubung weitgehend vermieden wird, und die planmäßig mit dem Ziel häufiger, reicher und leicht durchführbarer Saatguternten bewirtschaftet wird; d)Familieneltern:Bäume, von denen Nachkommenschaften durch kontrollierte oder freie Bestäubung eines bestimmten Samenelters durch einen oder mehrere bestimmte oder unbestimmte Pollenelter erzeugt werden; e)Klon:vegetativ erzeugter Abkömmling, der ursprünglich von einem Ausgangsindividuum abstammt; f)Klonmischung:Mischung nach Merkmalen beschriebener Klone in festgelegten Anteilen. Saatgutquelle: Bäume innerhalb eines Gebiets, von denen Saatgut gewonnen wird; Erntebestand: Waldbestand mit abgegrenzter Population von Bäumen in ausreichend einheitlicher Zusammensetzung, der auch aus benachbarten Teilpopulationen bestehen kann; Samenplantage: Anpflanzung ausgelesener Klone oder Sämlinge, die so abgeschirmt oder bewirtschaftet wird, dass eine von außerhalb der Anpflanzung kommende Fremdbestäubung weitgehend vermieden wird, und die planmäßig mit dem Ziel häufiger, reicher und leicht durchführbarer Saatguternten bewirtschaftet wird; Familieneltern: Bäume, von denen Nachkommenschaften durch kontrollierte oder freie Bestäubung eines bestimmten Samenelters durch einen oder mehrere bestimmte oder unbestimmte Pollenelter erzeugt werden; Klon: vegetativ erzeugter Abkömmling, der ursprünglich von einem Ausgangsindividuum abstammt; Klonmischung: Mischung nach Merkmalen beschriebener Klone in festgelegten Anteilen.
+2. Arten von Vermehrungsgut:
 
-4. Autochthonie:a)autochthoner Erntebestand oder Saatgutquelle:ein Erntebestand oder eine Saatgutquelle, der oder die aus ununterbrochener natürlicher Verjüngung stammt, oder im Ausnahmefall ein Erntebestand, der künstlich mit Vermehrungsgut aus demselben Bestand oder dicht benachbarten, autochthonen Beständen begründet worden ist; b)indigener Erntebestand oder Saatgutquelle:ein Erntebestand oder eine Saatgutquelle, der oder die autochthon ist oder der oder die künstlich mit Vermehrungsgut begründet worden ist, dessen Ursprung im selben Herkunftsgebiet liegt. autochthoner Erntebestand oder Saatgutquelle: ein Erntebestand oder eine Saatgutquelle, der oder die aus ununterbrochener natürlicher Verjüngung stammt, oder im Ausnahmefall ein Erntebestand, der künstlich mit Vermehrungsgut aus demselben Bestand oder dicht benachbarten, autochthonen Beständen begründet worden ist; indigener Erntebestand oder Saatgutquelle: ein Erntebestand oder eine Saatgutquelle, der oder die autochthon ist oder der oder die künstlich mit Vermehrungsgut begründet worden ist, dessen Ursprung im selben Herkunftsgebiet liegt.
+a) Saatgut:
 
-5. Ursprung:a)bei autochthonen Erntebeständen oder Saatgutquellen: der Ort, an dem die Bäume wachsen, b)bei nicht autochthonen Erntebeständen oder Saatgutquellen oder bei anderen Arten von Ausgangsmaterial: der Ort, von dem das Ausgangsmaterial ursprünglich stammt, wobei der Ursprung unbekannt sein kann. bei autochthonen Erntebeständen oder Saatgutquellen: der Ort, an dem die Bäume wachsen, bei nicht autochthonen Erntebeständen oder Saatgutquellen oder bei anderen Arten von Ausgangsmaterial: der Ort, von dem das Ausgangsmaterial ursprünglich stammt, wobei der Ursprung unbekannt sein kann.
+Zapfen, Fruchtstände, Früchte und Samen, die zur Aussaat im Wald oder zur Erzeugung von Pflanzgut bestimmt sind;
 
-6. Herkunft: der Ort, an dem das Ausgangsmaterial wächst.
+b) Pflanzenteile:
 
-7. Herkunftsgebiet: das Gebiet oder die Gesamtheit von Gebieten mit annähernd einheitlichen ökologischen Bedingungen, in denen sich Erntebestände oder Saatgutquellen einer bestimmten Art oder Unterart befinden, die unter Berücksichtigung der Höhenlage ähnliche phänotypische oder genetische Merkmale aufweisen.
+Spross-, Blatt- und Wurzelstecklinge, Explantate und Embryonen für die mikrovegetative Vermehrung, Knospen, Absenker, Ableger, Wurzeln, Pfropfreiser, Steckhölzer, Setzstangen sowie andere Teile von Pflanzen außer Saatgut, die zur Auspflanzung im Wald oder zur Erzeugung von Pflanzgut bestimmt sind;
 
-8. Kategorien von forstlichem Vermehrungsgut:a)Quellengesichert:Vermehrungsgut von einer Saatgutquelle oder einem Erntebestand innerhalb eines Herkunftsgebiets; b)Ausgewählt:Vermehrungsgut von einem Erntebestand innerhalb eines Herkunftsgebiets, der auf der Populationsebene phänotypisch ausgelesen wurde; c)Qualifiziert:Vermehrungsgut von einer Samenplantage, Familieneltern, einem Klon oder einer Klonmischung, deren Zusammensetzung auf phänotypischer Auslese auf der Individualebene beruht; d)Geprüft:Vermehrungsgut von einem Erntebestand, einer Samenplantage, Familieneltern, einem Klon oder einer Klonmischung, wobei die Überlegenheit des Vermehrungsgutes durch Nachkommenschaftsprüfungen oder durch Prüfungen der Bestandteile des Ausgangsmaterials nachgewiesen wurde. Quellengesichert: Vermehrungsgut von einer Saatgutquelle oder einem Erntebestand innerhalb eines Herkunftsgebiets; Ausgewählt: Vermehrungsgut von einem Erntebestand innerhalb eines Herkunftsgebiets, der auf der Populationsebene phänotypisch ausgelesen wurde; Qualifiziert: Vermehrungsgut von einer Samenplantage, Familieneltern, einem Klon oder einer Klonmischung, deren Zusammensetzung auf phänotypischer Auslese auf der Individualebene beruht; Geprüft: Vermehrungsgut von einem Erntebestand, einer Samenplantage, Familieneltern, einem Klon oder einer Klonmischung, wobei die Überlegenheit des Vermehrungsgutes durch Nachkommenschaftsprüfungen oder durch Prüfungen der Bestandteile des Ausgangsmaterials nachgewiesen wurde.
+c) Pflanzgut:
 
-9. Erzeugung, Inverkehrbringen, Ein- und Ausfuhr:a)Erzeugung:alle Stufen der Gewinnung, Ernte, Lagerung, Vermehrung, Aufbereitung und Verarbeitung von Vermehrungsgut einschließlich der Anzucht und Werbung von Pflanzgut; b)Inverkehrbringen:gewerbsmäßiges Vorrätighalten oder Anbieten zum Verkauf, Verkaufen, Abgeben, Liefern, einschließlich Lieferungen im Rahmen von Dienstleistungs- und Werkverträgen, sowie das Verbringen zwischen den Mitgliedstaaten der Europäischen Union; c)Einfuhr:Verbringen aus einem Drittland in die Europäische Union; d)Ausfuhr:Verbringen in ein Drittland. Erzeugung: alle Stufen der Gewinnung, Ernte, Lagerung, Vermehrung, Aufbereitung und Verarbeitung von Vermehrungsgut einschließlich der Anzucht und Werbung von Pflanzgut; Inverkehrbringen: gewerbsmäßiges Vorrätighalten oder Anbieten zum Verkauf, Verkaufen, Abgeben, Liefern, einschließlich Lieferungen im Rahmen von Dienstleistungs- und Werkverträgen, sowie das Verbringen zwischen den Mitgliedstaaten der Europäischen Union; Einfuhr: Verbringen aus einem Drittland in die Europäische Union; Ausfuhr: Verbringen in ein Drittland.
+aus Saatgut oder Pflanzenteilen angezogene oder aus Naturverjüngung geworbene Pflanzen.
 
-10. Forstsamen- oder Forstpflanzenbetrieb: jede natürliche oder juristische Person oder Personenvereinigung, die forstliches Vermehrungsgut gewerbsmäßig und steuerrechtlich selbständig erzeugt, in Verkehr bringt, einführt oder ausführt.
+3. Arten von Ausgangsmaterial:
+
+a) Saatgutquelle:
+
+Bäume innerhalb eines Gebiets, von denen Saatgut gewonnen wird;
+
+b) Erntebestand:
+
+Waldbestand mit abgegrenzter Population von Bäumen in ausreichend einheitlicher Zusammensetzung, der auch aus benachbarten Teilpopulationen bestehen kann;
+
+c) Samenplantage:
+
+Anpflanzung ausgelesener Klone oder Sämlinge, die so abgeschirmt oder bewirtschaftet wird, dass eine von außerhalb der Anpflanzung kommende Fremdbestäubung weitgehend vermieden wird, und die planmäßig mit dem Ziel häufiger, reicher und leicht durchführbarer Saatguternten bewirtschaftet wird;
+
+d) Familieneltern:
+
+Bäume, von denen Nachkommenschaften durch kontrollierte oder freie Bestäubung eines bestimmten Samenelters durch einen oder mehrere bestimmte oder unbestimmte Pollenelter erzeugt werden;
+
+e) Klon:
+
+vegetativ erzeugter Abkömmling, der ursprünglich von einem Ausgangsindividuum abstammt;
+
+f) Klonmischung:
+
+Mischung nach Merkmalen beschriebener Klone in festgelegten Anteilen.
+
+4. Autochthonie:
+
+a) autochthoner Erntebestand oder Saatgutquelle:
+
+ein Erntebestand oder eine Saatgutquelle, der oder die aus ununterbrochener natürlicher Verjüngung stammt, oder im Ausnahmefall ein Erntebestand, der künstlich mit Vermehrungsgut aus demselben Bestand oder dicht benachbarten, autochthonen Beständen begründet worden ist;
+
+b) indigener Erntebestand oder Saatgutquelle:
+
+ein Erntebestand oder eine Saatgutquelle, der oder die autochthon ist oder der oder die künstlich mit Vermehrungsgut begründet worden ist, dessen Ursprung im selben Herkunftsgebiet liegt.
+
+5. Ursprung:
+
+a) bei autochthonen Erntebeständen oder Saatgutquellen: der Ort, an dem die Bäume wachsen,
+
+b) bei nicht autochthonen Erntebeständen oder Saatgutquellen oder bei anderen Arten von Ausgangsmaterial: der Ort, von dem das Ausgangsmaterial ursprünglich stammt, wobei der Ursprung unbekannt sein kann.
+
+6. Herkunft:
+
+der Ort, an dem das Ausgangsmaterial wächst.
+
+7. Herkunftsgebiet:
+
+das Gebiet oder die Gesamtheit von Gebieten mit annähernd einheitlichen ökologischen Bedingungen, in denen sich Erntebestände oder Saatgutquellen einer bestimmten Art oder Unterart befinden, die unter Berücksichtigung der Höhenlage ähnliche phänotypische oder genetische Merkmale aufweisen.
+
+8. Kategorien von forstlichem Vermehrungsgut:
+
+a) Quellengesichert:
+
+Vermehrungsgut von einer Saatgutquelle oder einem Erntebestand innerhalb eines Herkunftsgebiets;
+
+b) Ausgewählt:
+
+Vermehrungsgut von einem Erntebestand innerhalb eines Herkunftsgebiets, der auf der Populationsebene phänotypisch ausgelesen wurde;
+
+c) Qualifiziert:
+
+Vermehrungsgut von einer Samenplantage, Familieneltern, einem Klon oder einer Klonmischung, deren Zusammensetzung auf phänotypischer Auslese auf der Individualebene beruht;
+
+d) Geprüft:
+
+Vermehrungsgut von einem Erntebestand, einer Samenplantage, Familieneltern, einem Klon oder einer Klonmischung, wobei die Überlegenheit des Vermehrungsgutes durch Nachkommenschaftsprüfungen oder durch Prüfungen der Bestandteile des Ausgangsmaterials nachgewiesen wurde.
+
+9. Erzeugung, Inverkehrbringen, Ein- und Ausfuhr:
+
+a) Erzeugung:
+
+alle Stufen der Gewinnung, Ernte, Lagerung, Vermehrung, Aufbereitung und Verarbeitung von Vermehrungsgut einschließlich der Anzucht und Werbung von Pflanzgut;
+
+b) Inverkehrbringen:
+
+gewerbsmäßiges Vorrätighalten oder Anbieten zum Verkauf, Verkaufen, Abgeben, Liefern, einschließlich Lieferungen im Rahmen von Dienstleistungs- und Werkverträgen, sowie das Verbringen zwischen den Mitgliedstaaten der Europäischen Union;
+
+c) Einfuhr:
+
+Verbringen aus einem Drittland in die Europäische Union;
+
+d) Ausfuhr:
+
+Verbringen in ein Drittland.
+
+10. Forstsamen- oder Forstpflanzenbetrieb:
+
+jede natürliche oder juristische Person oder Personenvereinigung, die forstliches Vermehrungsgut gewerbsmäßig und steuerrechtlich selbständig erzeugt, in Verkehr bringt, einführt oder ausführt.
 
 ### § 3 — Ermächtigung zur Änderung der Baumartenliste
 
@@ -65,6 +196,8 @@ Das Bundesministerium für Ernährung und Landwirtschaft (Bundesministerium) wir
 2. Samenplantagen unter der Kategorie "Qualifiziert" und
 
 3. Erntebestände, Samenplantagen, Familieneltern, Klone und Klonmischungen unter der Kategorie "Geprüft"
+
+zugelassen werden. Das Ausgangsmaterial muss für die Nachzucht geeignet erscheinen und seine Nachkommenschaft darf keine für den Wald oder die Forstwirtschaft nachteiligen Eigenschaften erwarten lassen.
 
 (2) Abweichend von Absatz 1 Satz 2 dürfen Erntebestände und Saatgutquellen der Baumarten Hainbuche, Sommerlinde, Sandbirke, Moorbirke, Vogelkirsche, Spitzahorn und Robinie unter der Kategorie "Quellengesichert" zugelassen werden zur Erzeugung von Vermehrungsgut, das nicht für forstliche Zwecke verwendet werden soll. Die Zulassungen nach Satz 1 enden mit Ablauf des 31. Dezember 2012.
 
@@ -96,6 +229,8 @@ Das Bundesministerium für Ernährung und Landwirtschaft (Bundesministerium) wir
 
 2. Form der Register und der Liste
 
+näher zu bestimmen.
+
 ## Abschnitt 3: Erzeugung
 
 ### § 7 — Erzeugung von forstlichem Vermehrungsgut
@@ -118,6 +253,8 @@ Das Bundesministerium für Ernährung und Landwirtschaft (Bundesministerium) wir
 
 3. forstliches Vermehrungsgut nur unter Aufsicht des Wald- oder Baumbesitzers oder seines Beauftragten unmittelbar vom Ausgangsmaterial erzeugt werden darf.
 
+Die Landesregierungen können die Ermächtigung nach Satz 1 durch Rechtsverordnung auf andere Behörden übertragen.
+
 ### § 8 — Stammzertifikat
 
 (1) Material, das als forstliches Vermehrungsgut dienen kann, darf vom Ort des Ausgangsmaterials, der vegetativen Vermehrung oder der Sammelstelle nur entfernt und zum ersten Bestimmungsort gebracht werden, wenn ein Stammzertifikat beigefügt ist, das Angaben zu dem Ausgangsmaterial und der erzeugten Partie zum Zweck der Identifizierung enthält.
@@ -138,6 +275,8 @@ Das Bundesministerium für Ernährung und Landwirtschaft (Bundesministerium) wir
 
 2. die Zulässigkeit von Mischungen
 
+näher zu regeln.
+
 ### § 10 — Trennung und Kennzeichnung von sonstigem Material
 
 Zapfen, Fruchtstände, Früchte und Samen, die nicht zur Aussaat im Wald oder zur Erzeugung von Pflanzgut bestimmt sind, sowie Vermehrungsgut im Sinne des § 1 Abs. 3 und des § 21 Satz 1 müssen durch die Forstsamen- oder Forstpflanzenbetriebe vom übrigen Vermehrungsgut getrennt gehalten und unter Angabe des Verwendungszwecks und entsprechend den Nebenbestimmungen der Ausnahmeerlaubnis nach § 21 Satz 2 beim Eingang im Betrieb gekennzeichnet und dokumentiert werden. Dabei sind Eingang und Ausgang im Betrieb sowie Absender und Empfänger aufzuzeichnen.
@@ -154,8 +293,7 @@ Zapfen, Fruchtstände, Früchte und Samen, die nicht zur Aussaat im Wald oder zu
 
 (2) Saatgut darf nur in verschlossenen Verpackungen in den Verkehr gebracht werden. Der Verschluss muss so beschaffen sein, dass er beim ersten Öffnen unbrauchbar wird.
 
-### § 12 — Anforderungen an die äußere Beschaffenheit von
-forstlichem Vermehrungsgut
+### § 12 — Anforderungen an die äußere Beschaffenheit von forstlichem Vermehrungsgut
 
 (1) Partien von Früchten und Samen dürfen nur dann in den Verkehr gebracht werden, wenn sie eine Artreinheit von mindestens 99 vom Hundert der Masse oder der Stückzahl aufweisen. Abweichend von Satz 1 dürfen Partien botanisch eng verwandter Arten derselben Gattung auch dann in den Verkehr gebracht werden, wenn die Artreinheit weniger als 99 vom Hundert der Masse oder der Stückzahl beträgt und die nach allgemein anerkannten Verfahren ermittelten Anteile der einzelnen Arten an der Partie auf dem Lieferschein angegeben sind. Bei künstlichen Hybriden muss der Hybridanteil der Partie angegeben werden.
 
@@ -173,11 +311,23 @@ forstlichem Vermehrungsgut
 
 (1) Forstliches Vermehrungsgut darf nur in Partien in den Verkehr gebracht werden, die
 
-1. den Vorschriftena)des § 9 und b)einer Rechtsverordnung nach § 9 Abs. 3 des § 9 und einer Rechtsverordnung nach § 9 Abs. 3 entsprechen,
+1. den Vorschriften
+
+a) des § 9 und
+
+b) einer Rechtsverordnung nach § 9 Abs. 3
+
+entsprechen,
 
 2. jeweils mit einem Etikett gekennzeichnet sind, das die Nummer des Stammzertifikates enthält und eine eindeutige Zuordnung zum zugehörigen Lieferschein ermöglicht, und
 
-3. von einem Lieferschein begleitet sind, dera)die Nummer des Stammzertifikates und b)Angaben zu Ausgangsmaterial, Vermehrungsgut, Menge, Lieferant und Empfänger die Nummer des Stammzertifikates und Angaben zu Ausgangsmaterial, Vermehrungsgut, Menge, Lieferant und Empfänger enthält.
+3. von einem Lieferschein begleitet sind, der
+
+a) die Nummer des Stammzertifikates und
+
+b) Angaben zu Ausgangsmaterial, Vermehrungsgut, Menge, Lieferant und Empfänger
+
+enthält.
 
 (2) Bei Saatgut muss der Lieferschein zusätzlich für jede Partie Angaben zur Reinheit, Keimfähigkeit, Tausendkornmasse und Zahl der keimfähigen Samen je Kilogramm Saatgut enthalten. Diese Angaben sind im Rahmen einer vom Lieferanten zu veranlassenden Prüfung nach allgemein anerkannten Verfahren zu ermitteln. Ist die Prüfung der Keimfähigkeit noch nicht abgeschlossen, ist die Lieferung an den ersten Erwerber erlaubt. In diesem Fall hat der Lieferant die Angaben dem Erwerber unverzüglich nach Abschluss der Prüfung mitzuteilen. Bei kleinen Mengen von weniger als 10.000 Samen sind keine Angaben über die Keimfähigkeit sowie über die Zahl der keimfähigen Samen je Kilogramm Saatgut erforderlich.
 
@@ -191,6 +341,8 @@ forstlichem Vermehrungsgut
 
 3. zum Zweck der Qualitätssicherung Anforderungen an die Saatgutprüfung sowie das Verfahren der Saatgutprüfung
 
+zu regeln.
+
 ## Abschnitt 5: Ein- und Ausfuhr
 
 ### § 15 — Einfuhr von forstlichem Vermehrungsgut
@@ -200,6 +352,8 @@ forstlichem Vermehrungsgut
 1. es auf Grund einer Entscheidung des Rates dem innerhalb der Europäischen Union erzeugten und die Anforderungen der Richtlinie 1999/105/EG erfüllenden Vermehrungsgut gleichgestellt ist oder
 
 2. eine Ausnahmeerlaubnis der Bundesanstalt auf der Grundlage einer Ermächtigung der Kommission erteilt ist.
+
+Im Fall des Satzes 1 Nr. 2 wird es als Vermehrungsgut mit weniger strengen Anforderungen eingeführt. Voraussetzung für das Erteilen der Ausnahmeerlaubnis ist, dass das Vermehrungsgut zur Sicherstellung der Versorgung benötigt wird und keinen ungünstigen Einfluss auf die Forstwirtschaft und die in § 1 Abs. 1 genannten Zwecke befürchten lässt. Die Ausnahmeerlaubnis kann mit Nebenbestimmungen versehen werden, soweit dies erforderlich ist, um zu verhindern, dass ungeeignetes Vermehrungsgut zur Verwendung im Wald eingeführt wird. § 21 bleibt unberührt.
 
 (2) Forstliches Vermehrungsgut, das in den Verkehr gebracht werden soll, darf nur von angemeldeten Forstsamen- oder Forstpflanzenbetrieben eingeführt werden.
 
@@ -241,11 +395,15 @@ forstlichem Vermehrungsgut
 
 4. eine für die Leitung des Betriebs verantwortliche Person unzuverlässig ist, insbesondere gemäß § 22 strafbar handelt oder wiederholt gemäß § 23 Abs. 1 ordnungswidrig handelt.
 
+Das Verbot ist aufzuheben, wenn die ihm zugrunde liegenden Voraussetzungen nicht mehr vorliegen.
+
 (5) Das Bundesministerium wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates
 
 1. Inhalt und
 
 2. Form
+
+der Bücher festzulegen.
 
 (6) Wenn die nach diesem Gesetz vorgesehenen Kontrollen des Verkehrs mit forstlichem Vermehrungsgut zu einer wirksamen Überwachung nicht ausreichen, kann das Bundesministerium durch Rechtsverordnung mit Zustimmung des Bundesrates für einzelne oder mehrere Baumarten bestimmen, dass die Forstsamen- oder Forstpflanzenbetriebe die Erzeugung, die Vorräte, den Eingang, die Vorratsveränderungen und den Ausgang von Vermehrungsgut der Landesstelle in bestimmter Form zu melden haben. Diese Meldungen dürfen nur zur Durchführung dieses Gesetzes verwendet werden.
 
@@ -299,6 +457,8 @@ Die Bundesanstalt kann, abweichend von § 1 Abs. 2, auf Antrag Erzeugung, Inverk
 
 4. vegetatives Vermehrungsgut der Kategorie "Ausgewählt", das zur Sicherstellung der Versorgung mit geeignetem Vermehrungsgut durch Massenvermehrung aus Sämlingen erzeugt wird
 
+und das nicht die Anforderungen dieses Gesetzes erfüllt. Die Erlaubnisse der Bundesanstalt können mit Nebenbestimmungen verbunden werden, soweit dies erforderlich ist, um zu verhindern, dass ungeeignetes Vermehrungsgut zur Verwendung im Wald in Verkehr gebracht werden kann.
+
 ## Abschnitt 7: Übergangs- und Schlussvorschriften
 
 ### § 22 — Strafvorschriften
@@ -329,13 +489,25 @@ Wer entgegen § 14 Abs. 1 Nr. 3 Buchstabe a Vermehrungsgut in Verkehr bringt, wi
 
 9. entgegen § 17 Abs. 2 Satz 1, auch in Verbindung mit einer Rechtsverordnung nach Abs. 5 Nr. 1, oder Abs. 2 Satz 4 ein Buch nicht, nicht richtig oder nicht vollständig führt oder ein Buch oder einen Beleg nicht oder nicht mindestens zehn Jahre aufbewahrt,
 
-10. einer vollziehbaren Anordnung nacha)§ 17 Abs. 4 Satz 1 oder b)§ 18 Abs. 2 oder 4 § 17 Abs. 4 Satz 1 oder § 18 Abs. 2 oder 4 zuwiderhandelt,
+10. einer vollziehbaren Anordnung nach
+
+a) § 17 Abs. 4 Satz 1 oder
+
+b) § 18 Abs. 2 oder 4
+
+zuwiderhandelt,
 
 11. entgegen § 18 Abs. 3 Satz 2 eine Maßnahme nicht duldet oder eine geschäftliche Unterlage nicht oder nicht rechtzeitig vorlegt,
 
 12. einer vollziehbaren Auflage nach § 21 Satz 2 zuwiderhandelt oder
 
-13. einer Rechtsverordnung nacha)§ 7 Abs. 4 Satz 1, § 13 Abs. 2 Satz 1, § 14 Abs. 4 Nr. 3 oder § 15 Abs. 6 oder b)§ 19 Abs. 2 Satz 1 oder § 20 Abs. 3 § 7 Abs. 4 Satz 1, § 13 Abs. 2 Satz 1, § 14 Abs. 4 Nr. 3 oder § 15 Abs. 6 oder § 19 Abs. 2 Satz 1 oder § 20 Abs. 3 oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
+13. einer Rechtsverordnung nach
+
+a) § 7 Abs. 4 Satz 1, § 13 Abs. 2 Satz 1, § 14 Abs. 4 Nr. 3 oder § 15 Abs. 6 oder
+
+b) § 19 Abs. 2 Satz 1 oder § 20 Abs. 3
+
+oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
 
 (3) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 2 Nr. 7, 8, 10 Buchstabe b, Nr. 11 und 13 Buchstabe b mit einer Geldbuße bis zu zwanzigtausend Euro, in den übrigen Fällen mit einer Geldbuße bis zu fünfzigtausend Euro geahndet werden.
 
@@ -355,4 +527,57 @@ Wer entgegen § 14 Abs. 1 Nr. 3 Buchstabe a Vermehrungsgut in Verkehr bringt, wi
 
 Vorschriften, die zum Erlass von Rechtsverordnungen ermächtigen, treten am Tage nach der Verkündung in Kraft. Im Übrigen tritt dieses Gesetz am 1. Januar 2003 in Kraft.
 
-### Anlage — (zu § 2 Nr. 1)
+### Anlage — (zu § 2 Nr. 1) Liste der Baumarten und künstlichen Hybriden, die der Richtlinie 1999/105/EG unterliegen
+
+Fundstelle des Originaltextes: BGBl. I 2002, 1666
+
+| (Baumarten, die für die Forstwirtschaft im Inland keine Bedeutung haben, sind mit * markiert) |  |
+| --- | --- |
+| Botanischer Name | Deutscher Name |
+| Abies alba Mill. | Weißtanne |
+| Abies cephalonica Loud. | Griechische Tanne* |
+| Abies grandis Lindl. | Große Küstentanne |
+| Abies pinsapo Boiss. | Spanische Tanne* |
+| Acer platanoides L. | Spitzahorn |
+| Acer pseudoplatanus L. | Bergahorn |
+| Alnus glutinosa (L.) Gaertn. | Schwarzerle (Roterle) |
+| Alnus incana (L.) Moench | Grauerle |
+| Betula pendula Roth | Sandbirke |
+| Betula pubescens Ehrh. | Moorbirke |
+| Carpinus betulus L. | Hainbuche |
+| Castanea sativa Mill. | Esskastanie |
+| Cedrus atlantica (Endl.) Manetti | Atlaszeder* |
+| Cedrus libani A. Richard | Libanonzeder* |
+| Fagus sylvatica L. | Rotbuche |
+| Fraxinus angustifolia Vahl | Schmalblättrige Esche* |
+| Fraxinus excelsior L. | Esche |
+| Larix decidua Mill. | Europäische Lärche |
+| Larix kaempferi (Lamb.) Carr. | Japanische Lärche |
+| Larix sibirica (Muenchh.) Ledeb. | Sibirische Lärche* |
+| Larix x eurolepis Henry | Hybridlärche |
+| Picea abies (L.) Karst. | Fichte (Gemeine Fichte) |
+| Picea sitchensis (Bong.) Carr. | Sitkafichte |
+| Pinus brutia Ten. | Kalabrische Kiefer* |
+| Pinus canariensis C. Smith | Kanarenkiefer* |
+| Pinus cembra L. | Zirbelkiefer* |
+| Pinus contorta Dougl. ex Loud. | Drehkiefer* |
+| Pinus halepensis Mill. | Aleppokiefer (Seekiefer)* |
+| Pinus leucodermis Ant. | Schlangenhautkiefer* |
+| Pinus nigra Arnold | Schwarzkiefer |
+| Pinus pinaster Ait. | Strandkiefer* |
+| Pinus pinea L. | Pinie* |
+| Pinus radiata D. Don | Montereykiefer* |
+| Pinus sylvestris L. | Waldkiefer (Gemeine Kiefer) |
+| Populus spp. | Pappeln (alle Arten und künstlichen Hybriden) |
+| Prunus avium L. | Vogelkirsche (außer zur Verwendung im Obstbau) |
+| Pseudotsuga menziesii (Mirb.) Franco | Douglasie |
+| Quercus cerris L. | Zerreiche* |
+| Quercus ilex L. | Steineiche* |
+| Quercus petraea (Mattuschka) Liebl. | Traubeneiche |
+| Quercus pubescens Willd. | Flaumeiche* |
+| Quercus robur L. | Stieleiche |
+| Quercus rubra L. | Roteiche |
+| Quercus suber L. | Korkeiche* |
+| Robinia pseudoacacia L. | Robinie |
+| Tilia cordata Mill. | Winterlinde |
+| Tilia platyphyllos Scop. | Sommerlinde |

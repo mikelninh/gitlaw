@@ -8,7 +8,37 @@
 
 ### Gliederung
 
-a) Geltendmachung von Ansprüchen ............
+| Erster Abschnitt |  |  |
+| --- | --- | --- |
+|  | Begriffsbestimmungen ........................ | § 1 |
+| Zweiter Abschnitt |  |  |
+| Allgemeine Bestimmungen über die Durchsetzung von Ansprüchen |  |  |
+|  | a) Geltendmachung von Ansprüchen ............ | §§ 2 - 11 |
+|  | b) Ausschließung von Zahlungen und sonstigen Leistungen ............................... | § 12 |
+|  | c) Vollstreckung von Entscheidungen |  |
+|  | I. Vollstreckbarerklärung von Entscheidungen, die nach dem Inkrafttreten des Abkommens in einem Gläubigerstaat ergangen sind ........ | §§ 13 - 24 |
+|  | II. Vollstreckbarerklärung von Entscheidungen, die vor dem Inkrafttreten des Abkommens in einem Gläubigerstaat ergangen sind ........ | §§ 25, 26 |
+|  | III. Anpassung von inländischen Entscheidungen, die vor dem Inkrafttreten des Abkommens ergangen sind .. | §§ 27 - 30 |
+| Dritter Abschnitt |  |  |
+| Besondere Bestimmungen |  |  |
+|  | a) Konversionskasse ......................... | §§ 31 - 51 |
+|  | b) Goldmarkschulden mit spezifisch ausländischem Charakter |  |
+|  | I. Gemeinsame Bestimmungen ............. | §§ 52 - 54 |
+|  | II. Sonderbestimmungen über dingliche Sicherungen ......................... | §§ 55 - 62 |
+|  | III. Entschädigungsbestimmungen .......... | §§ 63 - 74 |
+|  | c) Änderung und Aufhebung von Sicherheiten für Forderungen aus Schuldverschreibungen | §§ 75 - 89 |
+|  | d) Deutsches Kreditabkommen von 1952 ........ | §§ 90 - 98 |
+|  | e) Bilanzierungsbestimmungen und sonstige steuerliche Bestimmungen ................. | §§ 99 - 101 |
+|  | f) Änderungen von Vorschriften über die Neuordnung des Geldwesens ................ | § 102 |
+|  | g) Verbindlichkeiten von Geldinstituten ..... | §§ 103 - 105 |
+|  | h) Vertragshilferecht ....................... | §§ 106, 107 |
+|  | i) Devisenrechtliche Bestimmungen ........... | § 108 |
+|  | k) Kostenrechtliche Bestimmungen ............ | § 108a |
+|  | l) Ausgabe von Schuldverschreibungen ........ | § 108b |
+| Vierter Abschnitt |  |  |
+|  | Sonderbestimmungen für Berlin ............... | §§ 109 - 115 |
+| Fünfter Abschnitt |  |  |
+|  | Schlußbestimmungen .......................... | §§ 116, 117 |
 
 ## Erster Abschnitt: Begriffsbestimmungen
 
@@ -78,8 +108,7 @@ Ein Gläubiger kann Ansprüche aus einer Verbindlichkeit, die zwar den Erfordern
 
 (4) (weggefallen)
 
-## b): Ausschließung von Zahlungen und
-sonstigen Leistungen
+## b): Ausschließung von Zahlungen und sonstigen Leistungen
 
 ### § 12
 
@@ -97,9 +126,7 @@ sonstigen Leistungen
 
 (4) Durch Absatz 1 wird die Befugnis eines Gläubigers, bei einem Gericht innerhalb des Geltungsbereichs dieses Gesetzes gemäß den Vorschriften der Zivilprozeßordnung zur Wahrung seiner Rechte ein Feststellungsurteil zu erwirken, nicht berührt.
 
-## I.: Vollstreckbarerklärung von Entscheidungen,
-die nach dem Inkrafttreten des Abkommens in einem Gläubigerstaat
-ergangen sind
+## I.: Vollstreckbarerklärung von Entscheidungen, die nach dem Inkrafttreten des Abkommens in einem Gläubigerstaat ergangen sind
 
 ### § 13
 
@@ -171,11 +198,11 @@ In dem Verfahren der Vollstreckbarerklärung kann der Schuldner auch die Einwend
 
 ### § 24
 
+Für die Berechnung der Gerichts- ... kosten gelten § 30a Abs. 2 des Gerichtskostengesetzes ... sinngemäß.
+
 > § 24 Kursivdruck: Später § 37 Abs. 2 GKG (BGBl. III Folge 5) gem. Art. 11 § 6 G v. 26.7.1957 I 861 (935), diese Fassung aufgeh. durch Art. 1 Nr. 32 G v. 20.8.1975 I 2189; vgl. jetzt Abschnitt A Unterabschnitt IV.1 Kostenverzeichnis des GKG
 
-## II.: Vollstreckbarerklärung von Entscheidungen,
-die vor dem Inkrafttreten des Abkommens in einem Gläubigerstaat
-ergangen sind
+## II.: Vollstreckbarerklärung von Entscheidungen, die vor dem Inkrafttreten des Abkommens in einem Gläubigerstaat ergangen sind
 
 ### § 25
 
@@ -191,8 +218,7 @@ ergangen sind
 
 Auf die Vollstreckbarerklärung von Schiedssprüchen über eine Schuld, die vor dem Inkrafttreten des Abkommens in einem Gläubigerstaat ergangen sind (Artikel 17 Abs. 3 Buchstabe a (ii) des Abkommens), sind die §§ 13 bis 16, 18 bis 20, 24 und 25 entsprechend anzuwenden. Im übrigen bleibt § 1061 der Zivilprozeßordnung unberührt.
 
-## III.: Anpassung von inländischen Entscheidungen,
-die vor dem Inkrafttreten des Abkommens ergangen sind
+## III.: Anpassung von inländischen Entscheidungen, die vor dem Inkrafttreten des Abkommens ergangen sind
 
 ### § 27
 
@@ -274,6 +300,8 @@ Der Bundesbeauftragte bedient sich bei der Wahrnehmung seiner Aufgaben der Konve
 
 (1) Gerichte und Behörden haben dem Bundesbeauftragten unentgeltlich Amtshilfe zu leisten.
 
+(2) Der Bundesbeauftragte kann die Gerichte um die uneidliche Vernehmung von Zeugen und Sachverständigen sowie die Erhebung sonstiger Beweise ersuchen. Für das Ersuchen gelten die §§ 157, 158, 159 Abs. 1 Satz 1, Abs. 2, §§ 160, 164 und 165 des Gerichtsverfassungsgesetzes, für die Beweisaufnahme die Vorschriften der Zivilprozeßordnung entsprechend. Das ersuchte Gericht entscheidet über die Fragen, deren Entscheidung sonst dem ersuchenden Gericht vorbehalten ist.
+
 > § 41 Abs. 2 Satz 2 Kursivdruck: Außer Kraft getreten gem. Art. X § 2 Nr. 4 G v. 26.7.1957 I 861
 
 ### § 42
@@ -305,6 +333,8 @@ Der Bundesbeauftragte kann Vorauszahlungen auf einen Erstattungsanspruch in ange
 a) eine Urkunde, auf welche die Entscheidung in Erstattungsverfahren gegründet ist, fälschlich angefertigt oder verfälscht war oder
 
 b) bei einem Zeugnis oder Gutachten, auf welche die Entscheidung im Erstattungsverfahren gegründet ist, der Zeuge oder Sachverständige sich einer strafbaren Verletzung der Wahrheitspflicht schuldig gemacht hat
+
+und daß in diesen Fällen wegen der Straftat eine rechtskräftige Verurteilung ergangen ist, oder daß die Einleitung oder Durchführung eines Strafverfahrens aus anderen Gründen als wegen Mangels an Beweis nicht erfolgen kann.
 
 (3) In den Fällen der Absätze 1 und 2 ist ein Widerruf insoweit unzulässig, als der Schuldner gegenüber dem Gläubiger zur Leistung verpflichtet bleibt und sich von dieser Verpflichtung auch nicht befreien kann.
 
@@ -350,8 +380,7 @@ Ist eine Schuld der in § 52 bezeichneten Art geregelt, so wird sie, soweit sich
 
 Steuerpflichtige, die den Gewinn nach § 4 Abs. 1 oder § 5 des Einkommensteuergesetzes ermitteln, haben eine Schuld der in § 52 bezeichneten Art mit dem sich aus der Regelung ergebenden Betrag in die steuerliche Eröffnungsbilanz für den 21. Juni 1948 einzustellen.
 
-## II.: Sonderbestimmungen über dingliche
-Sicherungen
+## II.: Sonderbestimmungen über dingliche Sicherungen
 
 ### § 55
 
@@ -473,8 +502,7 @@ Der Schuldner einer Schuld der in § 52 bezeichneten Art kann bereits vor Regelu
 
 Soweit die §§ 63 bis 73 auf Vorschriften in den §§ 56 bis 58 Bezug nehmen, gelten sie entsprechend, wenn die in § 55 bezeichnete Forderung am 20. Juni 1948 durch eine Grundschuld oder eine Rentenschuld gesichert war.
 
-## c): Änderung und Aufhebung von Sicherheiten
-für Forderungen aus Schuldverschreibungen
+## c): Änderung und Aufhebung von Sicherheiten für Forderungen aus Schuldverschreibungen
 
 ### § 75
 
@@ -484,11 +512,19 @@ a) Grundschulden, Hypotheken und andere Rechte, die zur Sicherung von Forderunge
 
 b) von dem Schuldner zur Sicherung von Forderungen aus Schuldverschreibungen im Sinne des Buchstaben a eingegangene Verpflichtungen, Vermögenswerte nicht oder unter bestimmten Bedingungen nicht zu veräußern oder zu belasten, einschließlich der Verpflichtung, keine solche Belastung zuzulassen (negative Sicherheitsklauseln),
 
+können nach Maßgabe der §§ 76 bis 89 dieses Gesetzes geändert, ausgetauscht oder aufgehoben und dabei auch einzelne Pfandgegenstände aus der Haftung entlassen werden (Änderung), wenn
+
+1. eine solche Änderung als Teil eines Regelungsangebotes auf Grund der Anlage II oder des Artikels 34 Nr. 12 der Anlage IV des Abkommens vorgesehen ist und
+
+2. die Gläubigervertreter die Annahme des Regelungsangebotes den Gläubigern empfohlen oder auf Grund einer Entscheidung des Schieds- und Vermittlungsausschusses zu empfehlen haben oder die Gläubiger auf Grund einer Entscheidung des Schieds- und Vermittlungsausschusses verpflichtet sind, die Bedingungen des Regelungsangebotes als mit den Bestimmungen des Abkommens in Einklang stehend anzuerkennen.
+
 (2) Die für die Anleihe bestehenden Sicherheiten oder die nach der Änderung vorhandenen neuen Sicherheiten dienen der Sicherung sämtlicher Gläubiger, die das Regelungsangebot anzunehmen berechtigt sind, ohne Rücksicht darauf, ob sie es annehmen. Die Rechte an einer Sicherheit für die Forderungen der Gläubiger, die das Regelungsangebot annehmen, und die Rechte an einer Sicherheit für die Forderungen der Gläubiger, die das Regelungsangebot nicht annehmen, sind - unbeschadet der sonstigen Vorschriften dieses Gesetzes - untereinander gleichrangig. Die Rechte an den Sicherheiten können nach Maßgabe des Regelungsangebotes zustehen
 
 1. entweder für beide Gläubigergruppen demselben Treuhänder oder denselben sonst nach den Anleihebedingungen Berechtigten oder
 
 2. für die Gläubiger, die das Regelungsangebot annehmen, und für die Gläubiger, die es nicht annehmen, verschiedenen Treuhändern oder verschiedenen sonst nach den Anleihebedingungen Berechtigten.
+
+Ist in dem Regelungsangebot vorgesehen, daß für die Gläubiger, die es annehmen, die Rechte an den Sicherheiten einer anderen Person als dem bisherigen Treuhänder oder sonst nach den Anleihebedingungen Berechtigten zustehen, so gehen diese Rechte mit der Annahme des Regelungsangebotes auf die in diesem bezeichnete andere Person insoweit über, als es im Regelungsangebot vorgesehen ist; der zur Berichtigung des Grundbuchs erforderliche Nachweis der Tatsachen, aus denen sich die Rechtsänderung ergibt, kann durch eine Bescheinigung der Stelle geführt werden, bei der gemäß dem Regelungsangebot die alten Schuldverschreibungen oder Zinsscheine zum Umtausch einzureichen sind. Dies gilt entsprechend, wenn in dem Regelungsangebot vorgesehen ist, daß bei einer Hypothek der in § 1187 des Bürgerlichen Gesetzbuchs bezeichneten Art für die Gläubiger, die das Regelungsangebot annehmen, an die Stelle des bisherigen Vertreters mit den in § 1189 des Bürgerlichen Gesetzbuchs bezeichneten Befugnissen ein anderer Vertreter tritt.
 
 (3) Das gleiche Rangverhältnis zwischen den Rechten der beiden Gläubigergruppen bleibt auch dann bestehen, wenn die Vorschriften des § 76 Abs. 3 Nr. 1 und 2, soweit diese anwendbar sind, nicht erfüllt werden.
 
@@ -503,6 +539,8 @@ b) von dem Schuldner zur Sicherung von Forderungen aus Schuldverschreibungen im 
 1. Das Regelungsangebot muß von Gläubigern angenommen worden sein, deren Forderungen die Mehrheit des Gesamtbetrages derjenigen Schuldverschreibungen einer Anleihe ausmachen, die bis zum vierzehnten Tage vor Stellung des Antrages nach Maßgabe des Wertpapierbereinigungsgesetzes vom 19. August 1949 (WiGBl. S. 295) oder des Bereinigungsgesetzes für deutsche Auslandsbonds vom 25. August 1952 (Bundesgesetzbl. I S. 553) anerkannt worden oder die in anderer Weise als rechtsgültig ausstehend anzusehen sind;
 
 2. soweit Gläubiger von Schuldverschreibungen, die gemäß Nummer 1 anerkannt worden oder sonst als rechtsgültig ausstehend anzusehen sind, spätestens am vierzehnten Tage vor dem Verhandlungstermin (§ 83) schriftliche Einwendungen gegen das Regelungsangebot bei der Stelle erheben, bei der gemäß dem Regelungsangebot die alten Schuldverschreibungen oder Zinsscheine zum Umtausch einzureichen sind, dürfen die Forderungen dieser Gläubiger nicht einen Betrag von 25 vom Hundert desjenigen Gesamtbetrages erreichen, für den nach Maßgabe des Regelungsangebots Sicherheiten zu bestellen oder aufrechtzuerhalten sind.
+
+Die vorstehenden Vorschriften gelten nicht, falls die Änderung von Sicherheiten, die durch die gerichtliche Entscheidung herbeigeführt werden soll, nur in einer Herabsetzung des Betrages des Grundpfandrechts oder einer sonstigen Sicherheit besteht, um die Sicherheit dem in Nummer 2 genannten Gesamtbetrag der Schuld anzupassen, oder falls die Änderung nur darin besteht, daß an die Stelle einer Sicherungshypothek der in § 1187 des Bürgerlichen Gesetzbuchs bezeichneten Art, für die ein Vertreter nach § 1189 des Bürgerlichen Gesetzbuchs bestellt ist, ein Grundpfandrecht zugunsten des Treuhänders oder eines sonst nach den Anleihebedingungen Berechtigten tritt.
 
 (4) Die in Absatz 3 erwähnte Frist endet, je nachdem, welcher Zeitpunkt der spätere ist,
 
@@ -588,15 +626,25 @@ In den Fällen der §§ 82, 83, 85 und des § 86 Abs. 2 verlängert sich die Fri
 
 ### § 89
 
+(1) Für die Gerichtskosten gelten, soweit nichts anderes bestimmt ist, die Vorschriften der Kostenordnung vom 25. November 1935 (Reichsgesetzbl. I S. 1371).
+
+(2) Für das gerichtliche Verfahren des ersten Rechtszuges wird vom Schuldner die dreifache Gebühr (§ 26 der Kostenordnung) erhoben. Der Geschäftswert bestimmt sich nach § 24 Abs. 2 der Kostenordnung; er wird in jedem Falle von Amts wegen festgesetzt.
+
+(3) Die Gebühr für das Beschwerdeverfahren (§ 86) bestimmt sich nach § 123 der Kostenordnung, jedoch wird das Sechsfache der dort vorgesehenen Sätze erhoben.
+
 (4) Entscheidungen der Oberlandesgerichte über die Kosten können nicht angefochten werden.
 
 (5) Der Schuldner hat die Kosten (einschließlich angemessener Anwaltskosten), die dem Treuhänder und einem sonstigen nach den Anleihebedingungen Berechtigten erwachsen sind, zu erstatten, soweit sie zur Wahrnehmung der Rechte dieser Beteiligten erforderlich waren. Die Kosten werden von dem Gericht des ersten Rechtszuges festgesetzt, die Vorschriften der Zivilprozeßordnung gelten entsprechend.
 
 (6)
 
+> § 89 Abs. 1 Kursivdruck: Jetzt vom 26. Juli 1957 (Bundesgesetzbl. I S. 861, 960) gem. Art. 11 § 6 G v. 26.7.1957 I 861 (935) § 89 Abs. 2 Satz 1 Kursivdruck: Jetzt (§ 32 der Kostenordnung) gem. Art. 11 § 6 G v. 26.7.1957 I 861 (935) u. gem. Art. 2 Abs. 1 Nr. 1 G v. 9.12.1986 I 2326 mWv 1.1.1987 § 89 Abs. 2 Satz 2 Kursivdruck: Jetzt § 30 Abs. 2 der Kostenordnung gem. Art. 11 § 6 G v. 26.7.1957 I 861 (935) u. § 30 Abs. 2 Satz 1 KostO gem. Art. 4 § 4 Nr. 3 G v. 20.8.1975 I 2189 mWv 15.9.1975 § 89 Abs. 3 Kursivdruck: Jetzt § 131 der Kostenordnung gem. Art. 11 § 6 G v. 26.7.1957 I 861 (935); nachfolgende Änderungen s. Fußnote zu § 131 KostO
+
 ## d): Deutsches Kreditabkommen von 1952
 
 ### § 90
+
+(1) Der bei der Bank deutscher Länder bestehende Deutsche Ausschuß für internationale finanzielle Beziehungen nimmt die Aufgaben des Deutschen Ausschusses für Stillhalteschulden im Sinne des Deutschen Kreditabkommens 1952 wahr.
 
 (2) In diesem Unterabschnitt haben die nachgenannten Ausdrücke, soweit nicht der Zusammenhang eine andere Auslegung erfordert, die nachstehende Bedeutung:
 
@@ -646,6 +694,8 @@ Die Aushändigung der in § 91 bezeichneten eigenen Wechsel an ein Kreditinstitu
 
 (1) Die durch die Vorbereitung, den Abschluß und die Inkraftsetzung des Kreditabkommens entstehenden oder damit notwendig verbundenen Kosten und Auslagen einschließlich der von den ausländischen Bankenausschüssen für Rechtsberatung oder aus anderem Anlaß vor Abschluß des Kreditabkommens, jedoch nicht vor dem 1. November 1950 und während dessen Laufzeit gemachten sachgemäßen Aufwendungen fallen den deutschen Schuldnern anteilig nach dem Verhältnis ihrer unter das Kreditabkommen fallenden Schulden zur Last.
 
+(2) Die Kosten werden durch den Deutschen Ausschuß für Stillhalteschulden eingezogen. Rechtsstreitigkeiten hieraus gehören zur Zuständigkeit der ordentlichen Gerichte. Der Deutsche Ausschuß für Stillhalteschulden kann in einem solchen Rechtsstreit klagen oder verklagt werden; er wird durch seinen Vorsitzenden vertreten, der von dem Präsidenten des Direktoriums der Bank deutscher Länder ernannt wird.
+
 > § 96 Abs. 2 Kursivdruck: Jetzt Deutsche Bundesbank gem. § 1 BBankG 7620-1
 
 ### § 97
@@ -656,8 +706,7 @@ Für die Entscheidungen des in Nummer 20 des Kreditabkommens vorgesehenen Schied
 
 Die Bestimmungen der §§ 90 bis 97 gelten sinngemäß für Abkommen, die zum Zwecke der Erneuerung oder Verlängerung des Kreditabkommens abgeschlossen werden.
 
-## e): Bilanzierungsbestimmungen und sonstige
-steuerliche Bestimmungen
+## e): Bilanzierungsbestimmungen und sonstige steuerliche Bestimmungen
 
 ### § 99
 
@@ -675,8 +724,7 @@ Ein aus der Regelung einer Auslandsschuld, die keine Valutaverpflichtung im Sinn
 
 Die Bundesregierung wird ermächtigt, mit Zustimmung des Bundesrates Vorschriften durch Rechtsverordnung zu erlassen, nach denen bei im Ausland zahlbaren Zinsen aus Anleihen zur Vermeidung einer Steuererstattung vom Steuerabzug vom Kapitalertrag abgesehen werden kann.
 
-## f): Änderung von Vorschriften über die Neuordnung
-des Geldwesens
+## f): Änderung von Vorschriften über die Neuordnung des Geldwesens
 
 ### § 102
 
@@ -728,9 +776,17 @@ des Geldwesens
 
 ### § 108
 
+(1) Das Bundesministerium für Wirtschaft und Energie erläßt im Einvernehmen mit dem Bundesministerium der Finanzen und im Benehmen mit der Bank deutscher Länder die im Hinblick auf die Beschränkungen der Devisenbewirtschaftungsgesetze zur Ausführung des Abkommens erforderlichen Rechtsverordnungen. Sie bedürfen nicht der Zustimmung des Bundesrates.
+
+(2) Die Bank deutscher Länder ... erteilen die nach den Devisenbewirtschaftungsgesetzen und nach den zu ihnen ergehenden Rechtsverordnungen erforderlichen Genehmigungen.
+
+> § 108 Abs. 1 Satz 1 erster Kursivdruck: Jetzt Deutsche Bundesbank gem. § 1 BBankG 7620-1 § 108 Abs. 1 Satz 1 zweiter Kursivdruck: Jetzt des Außenwirtschaftsgesetzes gem. § 50 Abs. 2 G v. 28.4.1961 I 481 § 108 Abs. 2 erster Kursivdruck: Jetzt Deutsche Bundesbank gem. § 1 BBankG 7620-1 § 108 Abs. 2 zweiter Kursivdruck: Jetzt dem Außenwirtschaftsgesetz gem. § 50 Abs. 2 G v. 28.4.1961 I 481
+
 ## k): Kostenrechtliche Bestimmungen
 
 ### § 108a
+
+(1) Für die Eintragung der Begründung, Veränderung oder Aufhebung von Hypotheken, Grundschulden oder Rentenschulden in das Grundbuch sowie für gerichtliche oder notarielle Beurkundungen, die diesen Geschäften dienen, wird nur die Hälfte der in der Kostenordnung bestimmten Gebühren erhoben, wenn diese Geschäfte durch die Regelung auf Grund des Abkommens veranlaßt werden oder mit dieser Regelung zusammenhängen. § 26 Abs. 3 der Kostenordnung bleibt unberührt.
 
 (2) In den Fällen des Absatzes 1 ist der Höchstbetrag der vollen Gebühr 5.000 Deutsche Mark. Dies gilt auch, wenn der Umstellungsbetrag in das Grundbuch eingetragen wird oder hierzu erforderliche Erklärungen beurkundet werden.
 
@@ -748,13 +804,19 @@ Für die Anwendung dieses Gesetzes in Berlin treten
 
 1. an die Stelle des 20. Juni 1948 der 24. Juni 1948;
 
-2. an die Stelle des 21. Juni 1948a)in den Fällen der §§ 54, 67 und 99 der Stichtag der Eröffnungsbilanz in Deutscher Mark, b)im übrigen der 25. Juni 1948; in den Fällen der §§ 54, 67 und 99 der Stichtag der Eröffnungsbilanz in Deutscher Mark, im übrigen der 25. Juni 1948;
+2. an die Stelle des 21. Juni 1948
+
+a) in den Fällen der §§ 54, 67 und 99 der Stichtag der Eröffnungsbilanz in Deutscher Mark,
+
+b) im übrigen der 25. Juni 1948;
 
 3. an die Stelle von Teil II des Umstellungsgesetzes Teil II der Berliner Umstellungsverordnung vom 4. Juli 1948 in Verbindung mit §§ 5 und 6 des Gesetzes über die Umstellung von Grundpfandrechten und über Aufbaugrundschulden in der Fassung vom 15. Januar 1953 (Gesetz- und Verordnungsblatt für Berlin S. 63), an die Stelle von § 13 Abs. 3 des Umstellungsgesetzes Artikel 11 Nr. 26 der Umstellungsverordnung und an die Stelle von § 16 des Umstellungsgesetzes Artikel 14 Nr. 32 der Umstellungsverordnung;
 
 4. an die Stelle der Sechzehnten Durchführungsverordnung zum Umstellungsgesetz die Durchführungsbestimmung Nr. 13 zur Umstellungsverordnung vom 4. Juli 1948 (Verordnungsblatt für Groß-Berlin 1949 Teil I S. 163) und an die Stelle der Fünfunddreißigsten Durchführungsverordnung zum Umstellungsgesetz die entsprechenden in Berlin einzuführenden Vorschriften;
 
 5. an die Stelle des D-Markbilanzgesetzes das Berliner D-Markbilanzgesetz vom 12. August 1950 (Verordnungsblatt für Groß-Berlin Teil I S. 329) und an die Stelle von § 7 Nr. 7 des D-Markbilanzergänzungsgesetzes § 7 Nr. 12 des Berliner D-Markbilanzergänzungsgesetzes vom 24. Mai 1951 (Gesetz- und Verordnungsblatt für Berlin S. 382);
+
+6.
 
 ### § 110
 
@@ -768,7 +830,11 @@ Für die Rechtsverhältnisse der neuen oder weiteren Hypothek gelten abweichend 
 
 2. Die weitere Hypothek tritt an die Stelle einer oder mehrerer der umgestellten Hypothek im Range nachgehenden Aufbaugrundschulden an rangbester Stelle, soweit diese im Zeitpunkt der Eintragung der weiteren Hypothek noch dem Eigentümer zustehen und nicht ein anderes Grundpfandrecht nach § 24 Abs. 1 des Grundpfandrechtsumstellungsgesetzes an ihre Stelle getreten ist. Die Aufbaugrundschulden erlöschen insoweit. Nummer 1 Satz 3 ist anzuwenden.
 
-3. Soweit die weitere Hypothek nicht nach Nummer 2 an die Stelle von Aufbaugrundschulden treten kann, kann der Gläubiger der in § 55 bezeichneten Forderung verlangen, daß der Berechtigtea)eines Rechtes, dem kein Vorrecht vor einer auf dem Grundstück ruhenden öffentlichen Last für die Hypothekengewinnabgabe nach § 150 des Lastenausgleichsgesetzes zusteht, der weiteren Hypothek den Vorrang vor seinem Recht in dem Umfang einräumt, in dem die öffentliche Last auf Grund des § 53 vermindert wird, b)eines Rechtes, das der in Nummer 1 Satz 1 bezeichneten Rangstelle nachgeht und das derjenige, der beim Inkrafttreten dieses Gesetzes der Berechtigte war, nach dem 15. Juli 1952 erworben hat, der weiteren Hypothek den Vorrang vor diesem Recht einräumt. eines Rechtes, dem kein Vorrecht vor einer auf dem Grundstück ruhenden öffentlichen Last für die Hypothekengewinnabgabe nach § 150 des Lastenausgleichsgesetzes zusteht, der weiteren Hypothek den Vorrang vor seinem Recht in dem Umfang einräumt, in dem die öffentliche Last auf Grund des § 53 vermindert wird, eines Rechtes, das der in Nummer 1 Satz 1 bezeichneten Rangstelle nachgeht und das derjenige, der beim Inkrafttreten dieses Gesetzes der Berechtigte war, nach dem 15. Juli 1952 erworben hat, der weiteren Hypothek den Vorrang vor diesem Recht einräumt.
+3. Soweit die weitere Hypothek nicht nach Nummer 2 an die Stelle von Aufbaugrundschulden treten kann, kann der Gläubiger der in § 55 bezeichneten Forderung verlangen, daß der Berechtigte
+
+a) eines Rechtes, dem kein Vorrecht vor einer auf dem Grundstück ruhenden öffentlichen Last für die Hypothekengewinnabgabe nach § 150 des Lastenausgleichsgesetzes zusteht, der weiteren Hypothek den Vorrang vor seinem Recht in dem Umfang einräumt, in dem die öffentliche Last auf Grund des § 53 vermindert wird,
+
+b) eines Rechtes, das der in Nummer 1 Satz 1 bezeichneten Rangstelle nachgeht und das derjenige, der beim Inkrafttreten dieses Gesetzes der Berechtigte war, nach dem 15. Juli 1952 erworben hat, der weiteren Hypothek den Vorrang vor diesem Recht einräumt.
 
 4. Steht ein Recht, das der in Nummer 1 Satz 1 bezeichneten Rangstelle nachgeht und das derjenige, der beim Inkrafttreten dieses Gesetzes der Berechtigte war, in der Zeit zwischen dem 25. Juni 1948 und dem 15. Juli 1952 erworben hat, dem Schuldner der in § 55 bezeichneten Forderung zu, so kann der Gläubiger dieser Forderung von dem Schuldner die Einräumung des Vorrangs vor dem Recht auch dann verlangen, wenn die Voraussetzungen der Nummer 3 Buchstabe a nicht vorliegen.
 
@@ -784,7 +850,9 @@ Für die Rechtsverhältnisse der neuen oder weiteren Hypothek gelten abweichend 
 
 § 2 Nr. 4 des Grundpfandrechtsumstellungsgesetzes erhält mit Wirkung vom 25. Juni 1948 folgende Fassung:
 
-"4 a)Hypotheken, Grundschulden und Rentenschulden, die bei Ablauf des 24. Juni 1948 Angehörigen der Vereinten Nationen (Artikel 11 Nr. 27 der Umstellungsverordnung) zustanden, sofern die durch sie gesicherte Forderung eine Schuld der in § 52 des Gesetzes zur Ausführung des Abkommens über deutsche Auslandsschulden bezeichneten Art ist; b)Hypotheken, Grundschulden und Rentenschulden, die bei Ablauf des 24. Juni 1948 an Angehörige der Vereinten Nationen zur Sicherung einer Schuld der in § 52 des Gesetzes zur Ausführung des Abkommens über deutsche Auslandsschulden bezeichneten Art abgetreten oder verpfändet waren, soweit sie aus einem Geschäft, das der Angehörige der Vereinten Nationen zu finanzieren oder zu refinanzieren beabsichtigte, herrühren und sie oder die Forderungen, zu deren Sicherung sie bestellt sind, auf Goldmark oder Reichsmark mit Goldklausel oder Goldoption lauten." Hypotheken, Grundschulden und Rentenschulden, die bei Ablauf des 24. Juni 1948 Angehörigen der Vereinten Nationen (Artikel 11 Nr. 27 der Umstellungsverordnung) zustanden, sofern die durch sie gesicherte Forderung eine Schuld der in § 52 des Gesetzes zur Ausführung des Abkommens über deutsche Auslandsschulden bezeichneten Art ist; Hypotheken, Grundschulden und Rentenschulden, die bei Ablauf des 24. Juni 1948 an Angehörige der Vereinten Nationen zur Sicherung einer Schuld der in § 52 des Gesetzes zur Ausführung des Abkommens über deutsche Auslandsschulden bezeichneten Art abgetreten oder verpfändet waren, soweit sie aus einem Geschäft, das der Angehörige der Vereinten Nationen zu finanzieren oder zu refinanzieren beabsichtigte, herrühren und sie oder die Forderungen, zu deren Sicherung sie bestellt sind, auf Goldmark oder Reichsmark mit Goldklausel oder Goldoption lauten."
+"4 a) Hypotheken, Grundschulden und Rentenschulden, die bei Ablauf des 24. Juni 1948 Angehörigen der Vereinten Nationen (Artikel 11 Nr. 27 der Umstellungsverordnung) zustanden, sofern die durch sie gesicherte Forderung eine Schuld der in § 52 des Gesetzes zur Ausführung des Abkommens über deutsche Auslandsschulden bezeichneten Art ist;
+
+b) Hypotheken, Grundschulden und Rentenschulden, die bei Ablauf des 24. Juni 1948 an Angehörige der Vereinten Nationen zur Sicherung einer Schuld der in § 52 des Gesetzes zur Ausführung des Abkommens über deutsche Auslandsschulden bezeichneten Art abgetreten oder verpfändet waren, soweit sie aus einem Geschäft, das der Angehörige der Vereinten Nationen zu finanzieren oder zu refinanzieren beabsichtigte, herrühren und sie oder die Forderungen, zu deren Sicherung sie bestellt sind, auf Goldmark oder Reichsmark mit Goldklausel oder Goldoption lauten."
 
 ### § 114
 

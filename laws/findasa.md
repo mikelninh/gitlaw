@@ -2,7 +2,7 @@
 
 **Abkürzung:** FinDASa
 **Ausfertigungsdatum:** 2002-04-29
-**Stand:** Zuletzt geändert durch Art. 61 G v. 4.2.2026 I Nr. 33
+**Stand:** Zuletzt geändert durch Art. 7 G v. 25.9.2026 I Nr. 275
 
 ---
 
@@ -10,7 +10,7 @@
 
 ### § 1 — Bezeichnung, Aufbau und Organisation der Bundesanstalt
 
-(1) Die Bundesanstalt trägt die Bezeichnung "Bundesanstalt für Finanzdienstleistungsaufsicht" (Bundesanstalt). Im Geschäftsverkehr kann zusätzlich die Abkürzung "BaFin" verwendet werden.
+(1) Die Bundesanstalt trägt die Bezeichnung "Bundesanstalt für Finanzdienstleistungsaufsicht" (Bundesanstalt).
 
 (2) Zur Wahrnehmung der gesetzlichen Aufgaben der Bundesanstalt werden Geschäftsbereiche eingerichtet. Die Geschäftsbereiche bestehen aus Abteilungen und Referaten. Die Referate können zu Gruppen zusammengefasst werden. Darüber hinaus können Einheiten für geschäftsbereichsübergreifende Aufgaben dem Präsidenten oder der Präsidentin unmittelbar zugeordnet werden. Die sich daraus ergebende Aufbauorganisation wird vom Präsidenten oder der Präsidentin mit Zustimmung des Bundesministeriums der Finanzen (Bundesministerium) festgelegt.
 
@@ -75,6 +75,8 @@
 2. der Gesamtverband der Deutschen Versicherungswirtschaft e. V. und
 
 3. der Bundesverband Investment und Asset Management e. V.
+
+Das Anhörungs- und Vorschlagsrecht gilt, solange sich die gesetzlich festgelegte Sitzverteilung des Verwaltungsrats nicht ändert.
 
 > (+++ § 3 Abs. 3, Abs. 4 Satz 7 u. Abs. 5: Zur Geltung vgl. § 8a Abs. 6 Satz 2 +++)
 
@@ -158,6 +160,8 @@ Eine Beschlussfassung des Verwaltungsrats im schriftlichen Verfahren oder in Ver
 
 2. spätestens zum 1. September eines jeden Jahres der Entwurf des Haushaltsplans für das folgende Geschäftsjahr.
 
+Fristverlängerung ist jeweils auf Antrag des Präsidenten oder der Präsidentin um bis zu einen Monat möglich. Den Zeitpunkt für die Erstellung und Vorlage des Haushaltsplans bestimmt das Bundesministerium vorbehaltlich gesetzlicher Regelungen.
+
 (3) Maßnahmen von grundsätzlicher oder erheblicher finanzieller Bedeutung sowie das Eingehen von Verpflichtungen, für die im Haushaltsplan keine Ermächtigung enthalten sind, bedürfen der Einwilligung des Verwaltungsrats.
 
 (4) (weggefallen)
@@ -170,8 +174,7 @@ Eine Beschlussfassung des Verwaltungsrats im schriftlichen Verfahren oder in Ver
 
 (3) Die Jahresrechnung ist unbeschadet der Prüfung des Bundesrechnungshofs nach § 111 der Bundeshaushaltsordnung von einem Abschlussprüfer zu prüfen, wobei mindestens alle vier Jahre ein anderer Abschlussprüfer im Einvernehmen mit dem Bundesministerium nach Ausschreibung durch den Präsidenten oder die Präsidentin zu beauftragen ist. Das Bundesministerium handelt im Einvernehmen mit dem Bundesrechnungshof. Abschlussprüfer können Wirtschaftsprüfer oder Wirtschaftsprüfungsgesellschaften sein. Der Präsident oder die Präsidentin legt dem Bundesrechnungshof die Jahresrechnung sowie den Bericht des Abschlussprüfers vor. Der Bundesrechnungshof informiert den Verwaltungsrat über Erkenntnisse, die für die Entscheidung über die Entlastung des Präsidenten oder der Präsidentin relevant sind.
 
-## Vierter Abschnitt: Übergang von Rechten und Pflichten,
-Veröffentlichung
+## Vierter Abschnitt: Übergang von Rechten und Pflichten, Veröffentlichung
 
 ### § 11 — Übergang von Rechten und Pflichten
 

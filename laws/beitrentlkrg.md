@@ -1,5 +1,4 @@
-# Gesetz zur Beitragsentlastung der
-gesetzlichen Krankenversicherung
+# Gesetz zur Beitragsentlastung der gesetzlichen Krankenversicherung
 
 **Abkürzung:** BeitrEntlKrG
 **Ausfertigungsdatum:** 1996-11-01

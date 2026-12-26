@@ -1,7 +1,4 @@
-# Allgemeine Verfahrensvorschriften für das Schiedsgericht (Anlage VIII
-zu dem Vertrag über die Schaffung einer Währungs-, Wirtschafts- und Sozialunion
-zwischen der Bundesrepublik Deutschland und der Deutschen Demokratischen
-Republik)
+# Allgemeine Verfahrensvorschriften für das Schiedsgericht (Anlage VIII zu dem Vertrag über die Schaffung einer Währungs-, Wirtschafts- und Sozialunion zwischen der Bundesrepublik Deutschland und der Deutschen Demokratischen Republik)
 
 **Abkürzung:** WWSUVtrAnl VIII
 **Ausfertigungsdatum:** 1990-05-18

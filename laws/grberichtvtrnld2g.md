@@ -1,7 +1,4 @@
-# Gesetz zu dem Vertrag vom 20. Oktober 1992
-zwischen der Bundesrepublik Deutschland und dem
-Königreich der Niederlande über Grenzberichtigungen
-(Zweiter Grenzberichtigungsvertrag)
+# Gesetz zu dem Vertrag vom 20. Oktober 1992 zwischen der Bundesrepublik Deutschland und dem Königreich der Niederlande über Grenzberichtigungen (Zweiter Grenzberichtigungsvertrag)
 
 **Abkürzung:** GrBerichtVtrNLD2G
 **Ausfertigungsdatum:** 1996-06-17
@@ -29,6 +26,8 @@ Die Regierungen der Länder Niedersachsen und Nordrhein-Westfalen werden ermäch
 1. Vorschriften darüber zu treffen, in welcher Weise Rechte, deren Inhalt sich nach niederländischem Recht bestimmt, in das Grundbuch eingetragen und in der Zwangsvollstreckung behandelt werden,
 
 2. Vorschriften zur Überleitung solcher Rechte an Grundstücken zu treffen, die in vergleichbare Einrichtungen des deutschen Rechts übergeleitet werden können.
+
+Die Regierungen der Länder Niedersachsen und Nordrhein-Westfalen können die Ermächtigung auf die Landesjustizverwaltung übertragen.
 
 ### Art 4
 

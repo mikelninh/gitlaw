@@ -1,6 +1,4 @@
-# Verordnung über das Berufsbild und über die Prüfungsanforderungen im
-praktischen und im fachtheoretischen Teil der Meisterprüfung für das
-Glasveredler-Handwerk
+# Verordnung über das Berufsbild und über die Prüfungsanforderungen im praktischen und im fachtheoretischen Teil der Meisterprüfung für das Glasveredler-Handwerk
 
 **Abkürzung:** GlasVMstrV
 **Ausfertigungsdatum:** 1994-05-02
@@ -80,11 +78,9 @@ Auf Grund des § 45 der Handwerksordnung in der Fassung der Bekanntmachung vom 2
 
 26. Rüsten, Betreiben, Überwachen und Warten von Fertigungsanlagen und Automaten.
 
-## 2. Abschnitt: Prüfungsanforderungen in den
-Teilen I und II der Meisterprüfung
+## 2. Abschnitt: Prüfungsanforderungen in den Teilen I und II der Meisterprüfung
 
-### § 2 — Gliederung, Dauer und Bestehen der praktischen
-Prüfung (Teil I)
+### § 2 — Gliederung, Dauer und Bestehen der praktischen Prüfung (Teil I)
 
 (1) In Teil I sind eine Meisterprüfungsarbeit anzufertigen und eine Arbeitsprobe auszuführen. Bei der Bestimmung der Meisterprüfungsarbeit sollen die Vorschläge des Prüflings nach Möglichkeit berücksichtigt werden.
 
@@ -140,15 +136,49 @@ Prüfung (Teil I)
 
 (1) In Teil II sind Kenntnisse in den folgenden fünf Prüfungsfächern nachzuweisen:
 
-1. Technische Mathematik und Technisches Zeichnen:a)Flächen-, Längen-, Massen-, Volumen-, Winkel- und Körperberechnungen, b)Mengen- und Massenermittlungen von Materialien, c)Entwurfs- und Werkzeichnungen, Körperdarstellungen, d)Darstellen von floralen, figuralen und ornamentalen Dekoren sowie Schriften und Wappen; Flächen-, Längen-, Massen-, Volumen-, Winkel- und Körperberechnungen, Mengen- und Massenermittlungen von Materialien, Entwurfs- und Werkzeichnungen, Körperdarstellungen, Darstellen von floralen, figuralen und ornamentalen Dekoren sowie Schriften und Wappen;
+1. Technische Mathematik und Technisches Zeichnen:
 
-2. Fachtechnologie:a)Veredlungstechniken, Geräte, Werkzeuge, Maschinen und Einrichtungen, b)Fertigungs- und Automatisierungstechnik, Materialfluß, Zeitwerte, Qualitätssicherung und Informationsverarbeitung, c)Verglasungs- und Montagetechniken, d)technische Richtlinien und berufsbezogene Normen, e)berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes, der Entsorgung sowie der rationellen Energieverwendung; Veredlungstechniken, Geräte, Werkzeuge, Maschinen und Einrichtungen, Fertigungs- und Automatisierungstechnik, Materialfluß, Zeitwerte, Qualitätssicherung und Informationsverarbeitung, Verglasungs- und Montagetechniken, technische Richtlinien und berufsbezogene Normen, berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes, der Entsorgung sowie der rationellen Energieverwendung;
+a) Flächen-, Längen-, Massen-, Volumen-, Winkel- und Körperberechnungen,
 
-3. Stilkunde und Gestaltung:a)Entwicklungsgeschichte der Architektur, der Malerei und des Glases, b)Heraldik, c)Schriftarten und Schriftgestaltung, d)Gestalten von Flächen und Körpern; Entwicklungsgeschichte der Architektur, der Malerei und des Glases, Heraldik, Schriftarten und Schriftgestaltung, Gestalten von Flächen und Körpern;
+b) Mengen- und Massenermittlungen von Materialien,
 
-4. Werkstoffkunde:a)Zusammensetzung, Aufbau, Herstellung, Eigenschaften, Anwendung und Veredlungsmöglichkeiten der Glasarten und Glaserzeugnisse, b)Arten, Eigenschaften und Anwendung der glasähnlichen Stoffe, c)Sorten, Vorkommen, Herstellung, Eigenschaften und Einsatz von Schleif-, Strahl- und Poliermitteln, Säuren, Lösungen, Farben und Klebern sowie Dicht-, Hilfs- und Kunststoffen, Halb- und Fertigfabrikaten; Zusammensetzung, Aufbau, Herstellung, Eigenschaften, Anwendung und Veredlungsmöglichkeiten der Glasarten und Glaserzeugnisse, Arten, Eigenschaften und Anwendung der glasähnlichen Stoffe, Sorten, Vorkommen, Herstellung, Eigenschaften und Einsatz von Schleif-, Strahl- und Poliermitteln, Säuren, Lösungen, Farben und Klebern sowie Dicht-, Hilfs- und Kunststoffen, Halb- und Fertigfabrikaten;
+c) Entwurfs- und Werkzeichnungen, Körperdarstellungen,
 
-5. Kalkulation: Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren.
+d) Darstellen von floralen, figuralen und ornamentalen Dekoren sowie Schriften und Wappen;
+
+2. Fachtechnologie:
+
+a) Veredlungstechniken, Geräte, Werkzeuge, Maschinen und Einrichtungen,
+
+b) Fertigungs- und Automatisierungstechnik, Materialfluß, Zeitwerte, Qualitätssicherung und Informationsverarbeitung,
+
+c) Verglasungs- und Montagetechniken,
+
+d) technische Richtlinien und berufsbezogene Normen,
+
+e) berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes, der Entsorgung sowie der rationellen Energieverwendung;
+
+3. Stilkunde und Gestaltung:
+
+a) Entwicklungsgeschichte der Architektur, der Malerei und des Glases,
+
+b) Heraldik,
+
+c) Schriftarten und Schriftgestaltung,
+
+d) Gestalten von Flächen und Körpern;
+
+4. Werkstoffkunde:
+
+a) Zusammensetzung, Aufbau, Herstellung, Eigenschaften, Anwendung und Veredlungsmöglichkeiten der Glasarten und Glaserzeugnisse,
+
+b) Arten, Eigenschaften und Anwendung der glasähnlichen Stoffe,
+
+c) Sorten, Vorkommen, Herstellung, Eigenschaften und Einsatz von Schleif-, Strahl- und Poliermitteln, Säuren, Lösungen, Farben und Klebern sowie Dicht-, Hilfs- und Kunststoffen, Halb- und Fertigfabrikaten;
+
+5. Kalkulation:
+
+Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren.
 
 (2) Die Prüfung ist schriftlich und mündlich durchzuführen.
 

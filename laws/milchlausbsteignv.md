@@ -3,6 +3,7 @@
 **Abkürzung:** MilchLAusbStEignV
 **Ausfertigungsdatum:** 2014-08-08
 **Stand:** Geändert durch Art. 6 Abs. 23 G v. 23.5.2017 I 1228
+**Hinweis:** Ersetzt V 806-21-8-9 v. 28.2.1991 I 524 (MilchLAusbStV)
 
 ---
 

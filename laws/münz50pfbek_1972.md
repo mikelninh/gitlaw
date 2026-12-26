@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 50
-Deutschen Pfennig
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 50 Deutschen Pfennig
 
 **Abkürzung:** Münz50PfBek 1972
 **Ausfertigungsdatum:** 1972-09-12
@@ -15,3 +14,5 @@ Deutschen Pfennig
 (3) Dies wird namens der Bundesregierung bekanntgemacht.
 
 ### Schlußformel
+
+Der Bundesminister für Wirtschaft und Finanzen

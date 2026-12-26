@@ -1,5 +1,4 @@
-# Verordnung über den Nachweis der Sachkenntnis im Einzelhandel mit
-freiverkäuflichen Arzneimitteln
+# Verordnung über den Nachweis der Sachkenntnis im Einzelhandel mit freiverkäuflichen Arzneimitteln
 
 **Abkürzung:** AMSachKV
 **Ausfertigungsdatum:** 1978-06-20
@@ -107,6 +106,8 @@ Folgende Prüfungszeugnisse über eine abgeleistete berufliche Ausbildung werden
 
 7. das Zeugnis zum staatlich anerkannten Ausbildungsberuf als Apothekenhelfer oder als pharmazeutisch-kaufmännischer Angestellter/pharmazeutisch-kaufmännische Angestellte.
 
+Satz 1 gilt entsprechend für Erlaubnisse als Pharmazieingenieur, Apothekenassistent, Pharmazeutischer Assistent oder Apothekenfacharbeiter, die vor dem Wirksamwerden des Beitritts nach den Vorschriften der Deutschen Demokratischen Republik erteilt worden sind oder nach Wirksamwerden des Beitritts in dem in Artikel 3 des Einigungsvertrages genannten Gebiet erteilt werden.
+
 ### § 11 — Sonstiger Nachweis der Sachkenntnis
 
 Den Nachweis der Sachkenntnis im Einzelhandel mit freiverkäuflichen Arzneimitteln hat auch erbracht, wer nachweist, daß er bis zum 1. Januar 1978 die Voraussetzungen
@@ -114,6 +115,8 @@ Den Nachweis der Sachkenntnis im Einzelhandel mit freiverkäuflichen Arzneimitte
 1. der Sachkunde für den Einzelhandel mit Arzneimitteln nach den Vorschriften des Gesetzes über die Berufsausübung im Einzelhandel und der Verordnung über den Nachweis der Sachkunde für den Einzelhandel, jeweils in ihrer bis zum 1. Januar 1978 geltenden Fassung, oder
 
 2. der Sachkenntnis als Herstellungsleiter nach § 14 Abs. 1 Nr. 2 des Arzneimittelgesetzes 1961
+
+erfüllt hat.
 
 ### § 12
 
@@ -125,4 +128,10 @@ Die §§ 10 und 11 treten mit Wirkung vom 1. Januar 1978 in Kraft. Im übrigen t
 
 ### Schlußformel
 
+Der Bundesminister für Jugend, Familie und Gesundheit
+
 ### Anlage — (zu § 7 Abs. 3)
+
+(Fundstelle des Originaltextes: BGBl. I 1978, 756)
+
+Prüfungszeugnis über die Sachkenntnis im Einzelhandel mit freiverkäuflichen Arzneimitteln nach § 50 des Arzneimittelgesetzes ............................................................................... (Familienname und Vornamen) geboren am ................. in ............................................... hat die Prüfung der Sachkenntnis im Einzelhandel mit freiverkäuflichen Arzneimitteln am ................................ bestanden. .............., den ................... .................................. ................................... (Unterschrift) (Unterschrift) (Siegel)

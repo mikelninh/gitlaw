@@ -2,7 +2,7 @@
 
 **Abkürzung:** BMFWidVertrAnO 2019
 **Ausfertigungsdatum:** 2019-11-08
-**Stand:** Ersetzt V 2030-14-216 v. 12.6.2017 I 1879 (BMFWidVertrAnO 2017)
+**Hinweis:** Ersetzt V 2030-14-216 v. 12.6.2017 I 1879 (BMFWidVertrAnO 2017)
 
 ---
 

@@ -2,7 +2,8 @@
 
 **Abkürzung:** GroMiKV 2014
 **Ausfertigungsdatum:** 2013-12-06
-**Stand:** Zuletzt geändert durch Art. 1 V v. 22.6.2021 I 1847
+**Stand:** Zuletzt geändert durch Art. 10 G v. 25.3.2026 I Nr. 81
+**Hinweis:** Ersetzt V 7610-2-31 v. 14.12.2006 I 3065
 
 ---
 
@@ -20,17 +21,45 @@ Die folgenden Risikopositionen sind in der jeweils genannten Höhe nach Berücks
 
 1. gedeckte Schuldverschreibungen im Sinne des Artikels 129 der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025 in voller Höhe;
 
-2. in Höhe von 80 Prozent ihrer Bemessungsgrundlage: a)Bilanzaktiva in Form von Forderungen an regionale oder lokale Gebietskörperschaften der Mitgliedstaaten, denen nach Artikel 115 in Verbindung mit den Artikeln 119 bis 121 der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025 ein Risikogewicht von 20 Prozent zugewiesen würde, und andere Risikopositionen gegenüber regionalen oder lokalen Gebietskörperschaften dieser Mitgliedstaaten;b)Risikopositionen gegenüber Kreditnehmern, sofern die Risikopositionen aa)durch eine regionale oder lokale Gebietskörperschaft der Mitgliedstaaten, denen nach Artikel 115 in Verbindung mit den Artikeln 119 bis 121 der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025 ein Risikogewicht von 20 Prozent zugewiesen würde, gewährleistet werden undbb)unbedingt rückzahlbar und im Fall der Insolvenz oder der Liquidation des Kreditnehmers oder des Garanten nach Doppelbuchstabe aa nicht nachrangig zu bedienen sind;c)Bilanzaktiva in Form von Forderungen an eine Kirche oder Religionsgesellschaft, die in der Rechtsform einer Körperschaft des öffentlichen Rechts verfasst ist und aufgrund des Artikels 140 des Grundgesetzes in Verbindung mit Artikel 137 Absatz 6 der Weimarer Reichsverfassung vom 11. August 1919 (RGBl. S. 1383) Steuern erheben oder am Steueraufkommen der steuererhebenden kirchlichen Körperschaften teilhaben, und andere Risikopositionen gegenüber diesen kirchlichen Körperschaften des öffentlichen Rechts; Bilanzaktiva in Form von Forderungen an regionale oder lokale Gebietskörperschaften der Mitgliedstaaten, denen nach Artikel 115 in Verbindung mit den Artikeln 119 bis 121 der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025 ein Risikogewicht von 20 Prozent zugewiesen würde, und andere Risikopositionen gegenüber regionalen oder lokalen Gebietskörperschaften dieser Mitgliedstaaten; Risikopositionen gegenüber Kreditnehmern, sofern die Risikopositionen aa)durch eine regionale oder lokale Gebietskörperschaft der Mitgliedstaaten, denen nach Artikel 115 in Verbindung mit den Artikeln 119 bis 121 der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025 ein Risikogewicht von 20 Prozent zugewiesen würde, gewährleistet werden undbb)unbedingt rückzahlbar und im Fall der Insolvenz oder der Liquidation des Kreditnehmers oder des Garanten nach Doppelbuchstabe aa nicht nachrangig zu bedienen sind; durch eine regionale oder lokale Gebietskörperschaft der Mitgliedstaaten, denen nach Artikel 115 in Verbindung mit den Artikeln 119 bis 121 der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025 ein Risikogewicht von 20 Prozent zugewiesen würde, gewährleistet werden und unbedingt rückzahlbar und im Fall der Insolvenz oder der Liquidation des Kreditnehmers oder des Garanten nach Doppelbuchstabe aa nicht nachrangig zu bedienen sind; Bilanzaktiva in Form von Forderungen an eine Kirche oder Religionsgesellschaft, die in der Rechtsform einer Körperschaft des öffentlichen Rechts verfasst ist und aufgrund des Artikels 140 des Grundgesetzes in Verbindung mit Artikel 137 Absatz 6 der Weimarer Reichsverfassung vom 11. August 1919 (RGBl. S. 1383) Steuern erheben oder am Steueraufkommen der steuererhebenden kirchlichen Körperschaften teilhaben, und andere Risikopositionen gegenüber diesen kirchlichen Körperschaften des öffentlichen Rechts;
+2. in Höhe von 80 Prozent ihrer Bemessungsgrundlage:
 
-3. Bilanzaktiva in Form von Forderungen an Institute und sonstige Risikopositionen gegenüber Instituten in voller Höhe, sofern diese Risikopositionen a)keine Eigenmittel dieser Institute darstellen,b)höchstens bis zum folgenden Geschäftstag bestehen undc)nicht auf eine wichtige Handelswährung lauten; keine Eigenmittel dieser Institute darstellen, höchstens bis zum folgenden Geschäftstag bestehen und nicht auf eine wichtige Handelswährung lauten;
+a) Bilanzaktiva in Form von Forderungen an regionale oder lokale Gebietskörperschaften der Mitgliedstaaten, denen nach Artikel 115 in Verbindung mit den Artikeln 119 bis 121 der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025 ein Risikogewicht von 20 Prozent zugewiesen würde, und andere Risikopositionen gegenüber regionalen oder lokalen Gebietskörperschaften dieser Mitgliedstaaten;
+
+b) Risikopositionen gegenüber Kreditnehmern, sofern die Risikopositionen
+
+aa) durch eine regionale oder lokale Gebietskörperschaft der Mitgliedstaaten, denen nach Artikel 115 in Verbindung mit den Artikeln 119 bis 121 der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025 ein Risikogewicht von 20 Prozent zugewiesen würde, gewährleistet werden und
+
+bb) unbedingt rückzahlbar und im Fall der Insolvenz oder der Liquidation des Kreditnehmers oder des Garanten nach Doppelbuchstabe aa nicht nachrangig zu bedienen sind;
+
+c) Bilanzaktiva in Form von Forderungen an eine Kirche oder Religionsgesellschaft, die in der Rechtsform einer Körperschaft des öffentlichen Rechts verfasst ist und aufgrund des Artikels 140 des Grundgesetzes in Verbindung mit Artikel 137 Absatz 6 der Weimarer Reichsverfassung vom 11. August 1919 (RGBl. S. 1383) Steuern erheben oder am Steueraufkommen der steuererhebenden kirchlichen Körperschaften teilhaben, und andere Risikopositionen gegenüber diesen kirchlichen Körperschaften des öffentlichen Rechts;
+
+3. Bilanzaktiva in Form von Forderungen an Institute und sonstige Risikopositionen gegenüber Instituten in voller Höhe, sofern diese Risikopositionen
+
+a) keine Eigenmittel dieser Institute darstellen,
+
+b) höchstens bis zum folgenden Geschäftstag bestehen und
+
+c) nicht auf eine wichtige Handelswährung lauten;
 
 4. Bilanzaktiva in Form von Forderungen an eine Zentralnotenbank in voller Höhe, sofern diese Bilanzaktiva auf die Währung dieser Zentralnotenbank lauten und aufgrund des Mindestreservesolls bei dieser Zentralnotenbank gehalten werden;
 
-5. Bilanzaktiva in Form von Forderungen an einen Zentralstaat, der von einer benannten externen Ratingagentur (ECAI) im Sinne des Artikels 4 Absatz 1 Nummer 99 der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025 mindestens mit einem Ratingurteil, das der Rating-Klasse 3 gemäß Artikel 114 Absatz 2 dieser EU-Verordnung zuzuordnen ist, bewertet wurde, in voller Höhe, sofern diese Forderungen a)aufgrund von Staatsschuldtiteln bestehen, die zur Erfüllung der gesetzlichen Liquiditätsanforderungen gehalten werden, undb)auf die Währung dieses Zentralstaats lauten und in dieser Währung refinanziert sind; aufgrund von Staatsschuldtiteln bestehen, die zur Erfüllung der gesetzlichen Liquiditätsanforderungen gehalten werden, und auf die Währung dieses Zentralstaats lauten und in dieser Währung refinanziert sind;
+5. Bilanzaktiva in Form von Forderungen an einen Zentralstaat, der von einer benannten externen Ratingagentur (ECAI) im Sinne des Artikels 4 Absatz 1 Nummer 99 der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025 mindestens mit einem Ratingurteil, das der Rating-Klasse 3 gemäß Artikel 114 Absatz 2 dieser EU-Verordnung zuzuordnen ist, bewertet wurde, in voller Höhe, sofern diese Forderungen
 
-6. in Höhe von 50 Prozent ihrer Bemessungsgrundlage die gemäß Anhang I der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025 a)als außerbilanzielle Posten der Unterklasse 4 eingestuften Dokumentenakkreditive undb)als außerbilanzielle Posten der Unterklasse 3 eingestuften nicht in Anspruch genommenen Kreditfazilitäten, die eine Ursprungslaufzeit von höchstens einem Jahr haben; als außerbilanzielle Posten der Unterklasse 4 eingestuften Dokumentenakkreditive und als außerbilanzielle Posten der Unterklasse 3 eingestuften nicht in Anspruch genommenen Kreditfazilitäten, die eine Ursprungslaufzeit von höchstens einem Jahr haben;
+a) aufgrund von Staatsschuldtiteln bestehen, die zur Erfüllung der gesetzlichen Liquiditätsanforderungen gehalten werden, und
 
-7. die in Anhang I der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025 als außerbilanzielle Posten für die Handelsfinanzierung in der Unterklasse 4 eingestuften Geschäfte in voller Höhe, sofern a)diese Geschäfte Risikopositionen eines Instituts gegenüber seinem Mutterunternehmen, gegenüber anderen Tochterunternehmen seines Mutterunternehmens oder gegenüber eigenen Tochterunternehmen sind undb)die Gegenpartei in die Beaufsichtigung auf konsolidierter Basis einbezogen ist, der das Institut nach der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025, nach der Richtlinie 2002/87/EG in der Fassung vom 13. Dezember 2023 oder nach gleichwertigen Normen eines Drittlandes unterliegt; diese Geschäfte Risikopositionen eines Instituts gegenüber seinem Mutterunternehmen, gegenüber anderen Tochterunternehmen seines Mutterunternehmens oder gegenüber eigenen Tochterunternehmen sind und die Gegenpartei in die Beaufsichtigung auf konsolidierter Basis einbezogen ist, der das Institut nach der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025, nach der Richtlinie 2002/87/EG in der Fassung vom 13. Dezember 2023 oder nach gleichwertigen Normen eines Drittlandes unterliegt;
+b) auf die Währung dieses Zentralstaats lauten und in dieser Währung refinanziert sind;
+
+6. in Höhe von 50 Prozent ihrer Bemessungsgrundlage die gemäß Anhang I der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025
+
+a) als außerbilanzielle Posten der Unterklasse 4 eingestuften Dokumentenakkreditive und
+
+b) als außerbilanzielle Posten der Unterklasse 3 eingestuften nicht in Anspruch genommenen Kreditfazilitäten, die eine Ursprungslaufzeit von höchstens einem Jahr haben;
+
+7. die in Anhang I der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025 als außerbilanzielle Posten für die Handelsfinanzierung in der Unterklasse 4 eingestuften Geschäfte in voller Höhe, sofern
+
+a) diese Geschäfte Risikopositionen eines Instituts gegenüber seinem Mutterunternehmen, gegenüber anderen Tochterunternehmen seines Mutterunternehmens oder gegenüber eigenen Tochterunternehmen sind und
+
+b) die Gegenpartei in die Beaufsichtigung auf konsolidierter Basis einbezogen ist, der das Institut nach der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025, nach der Richtlinie 2002/87/EG in der Fassung vom 13. Dezember 2023 oder nach gleichwertigen Normen eines Drittlandes unterliegt;
 
 8. rechtlich vorgeschriebene Garantien, die das Institut gegenüber einer Pfandbriefbank in Bezug auf einen Darlehensnehmer zu stellen hat, wenn das Institut diesem Darlehensnehmer einen grundpfandrechtlich besicherten Kredit, der über die Emission von Pfandbriefen refinanziert wird, vor der Eintragung der Hypothek oder Grundschuld im Grundbuch ausgezahlt hat, in voller Höhe, sofern die Garantie von der Pfandbriefbank nicht dazu verwendet wird, bei der Berechnung der risikogewichteten Aktiva das Risiko zu verringern;
 
@@ -46,6 +75,8 @@ Die folgenden Risikopositionen sind in der jeweils genannten Höhe nach Berücks
 
 2. eine Beteiligung oder ein sonstiger Anteil, der 25 Prozent des Kernkapitals des Instituts nach Artikel 25 der Verordnung (EU) Nr. 575/2013 überschreitet, in Höhe des Betrages, der 25 Prozent des Kernkapitals entspricht.
 
+Auf Antrag kann die zuständige Aufsichtsbehörde auch qualifizierte Beteiligungen nach Artikel 4 Absatz 1 Nummer 36 der Verordnung (EU) Nr. 575/2013 in der in Satz 1 genannten Weise von der Berechnung der Auslastung der Obergrenze für Großkredite ausnehmen, sofern die Voraussetzungen nach Satz 1 erfüllt sind.
+
 (2) Unbeschadet des Artikels 400 Absatz 1 Buchstabe f der Verordnung (EU) Nr. 575/2013 sind bei der Berechnung der Auslastung der Obergrenze für Großkredite nach Artikel 395 Absatz 1 der Verordnung (EU) Nr. 575/2013 in Höhe von 25 Prozent des Kernkapitals Risikopositionen eines Instituts gegenüber seinem Mutterunternehmen, gegenüber anderen Tochterunternehmen seines Mutterunternehmens und gegenüber eigenen Tochterunternehmen, die weder Beteiligungen noch sonstige Anteile sind, insgesamt in der jeweils nachfolgend genannten Höhe nach Berücksichtigung der Wirkung einer Kreditrisikominderung nach den Artikeln 399, 401 bis 403 der Verordnung (EU) Nr. 575/2013 ausgenommen, sofern das gruppenangehörige Unternehmen, gegenüber dem die Risikoposition besteht, in die Beaufsichtigung auf konsolidierter Basis einbezogen ist, der das Institut nach der Verordnung (EU) Nr. 575/2013, nach der Richtlinie 2002/87/EG oder nach gleichwertigen Normen eines Drittlandes unterliegt,
 
 1. in voller Höhe ihrer Bemessungsgrundlage, wenn es sich bei der Risikoposition um eine vor dem 1. Januar 2014 für ein gruppenangehöriges Unternehmen erstmals abgegebene Patronatserklärung des Instituts handelt, die zur Erfüllung konkret bestehender aufsichtlicher Anforderungen abgegeben wurde. Das Institut hat gegenüber der Bundesanstalt die Höhe sowie den erstmaligen Zeitpunkt der Abgabe als auch den jeweiligen Zeitpunkt der Bestätigung einer bereits vor dem 1. Januar 2014 bestehenden Patronatserklärung im Einzelnen anzugeben,
@@ -58,6 +89,8 @@ Die folgenden Risikopositionen sind in der jeweils genannten Höhe nach Berücks
 
 2. das Institut der Bundesanstalt nachweist, dass die Ausnahme für die Liquiditätsversorgung oder für Zwecke der zentralen Risikosteuerung innerhalb der Gruppe notwendig ist und kein unangemessenes Konzentrationsrisiko entsteht.
 
+Bei der Antragstellung hat das Institut der Bundesanstalt die Höhe der gegenüber gruppenangehörigen Unternehmen bestehenden Risikopositionen anzugeben.
+
 (4) Die Bundesanstalt kann die nach Absatz 3 gewährte Ausnahme von der Anrechnung von Risikopositionen auf die Großkreditobergrenze jederzeit überprüfen; stellt die Bundesanstalt fest, dass gegenüber dem Zeitpunkt der Antragstellung nach Absatz 3 unangemessene Konzentrationsrisiken vorliegen, kann die Bundesanstalt die nach Absatz 3 gewährte Ausnahme nach Anhörung des Instituts widerrufen.
 
 (5) Bei der Berechnung der Auslastung der Obergrenze für Großkredite nach Artikel 395 Absatz 1 der Verordnung (EU) Nr. 575/2013 in Höhe von 25 Prozent des Kernkapitals sind Risikopositionen, insbesondere direkte oder indirekte Beteiligungen oder sonstige Anteile, die bei regionalen Kreditinstituten oder Zentralkreditinstituten,
@@ -65,6 +98,8 @@ Die folgenden Risikopositionen sind in der jeweils genannten Höhe nach Berücks
 1. denen ein Kreditinstitut aufgrund von Rechts- oder Satzungsvorschriften im Rahmen eines Verbunds angeschlossen ist und
 
 2. die nach diesen Rechts- oder Satzungsvorschriften beauftragt sind, den Liquiditätsausgleich innerhalb des Verbunds vorzunehmen,
+
+Eigenmittel im Sinne von Artikel 72 der Verordnung (EU) Nr. 575/2013 begründen, in Höhe von 75 Prozent ihrer Bemessungsgrundlage nach Berücksichtigung der Wirkung einer Kreditrisikominderung nach den Artikeln 399, 401 bis 403 der Verordnung (EU) Nr. 575/2013 ausgenommen.
 
 ### § 2a — Gleichzeitige Anwendung von mehreren Ausnahmen auf eine Risikoposition
 
@@ -150,6 +185,8 @@ Die Institute und die übergeordneten Unternehmen haben die Meldungen zu den Sta
 
 9. bei den anderen außerbilanziellen Geschäften nach § 19 Absatz 1 Satz 3 des Kreditwesengesetzes der Kapitalbetrag, für den das Institut einzustehen hat, oder, falls es einen solchen Kapitalbetrag nicht gibt, der Buchwert.
 
+Anteilige Zinsen sind zu berücksichtigen, sofern diese bei der Anwendung der Artikel 387 bis 403 der Verordnung (EU) Nr. 575/2013 zu berücksichtigen wären.
+
 (2) Abweichend von Absatz 1 ist für Derivate und Pensions-, Darlehens- oder vergleichbare Geschäfte über Wertpapiere oder Waren die Bemessungsgrundlage nach den Artikeln 271 bis 293 und 299 der Verordnung (EU) Nr. 575/2013 zu ermitteln.
 
 (3) Abweichend von Absatz 1 darf ein am Millionenkreditmeldeverfahren beteiligtes Unternehmen im Sinne von § 14 Absatz 1 Satz 1 des Kreditwesengesetzes, das nicht der Verordnung (EU) Nr. 575/2013 unterliegt, für die Zwecke des Teils 2 dieser Verordnung die Bemessungsgrundlage für derivative Adressenausfallrisikopositionen nach einheitlicher Wahl gemäß Artikel 282 der Verordnung (EU) Nr. 575/2013 ermitteln (Ursprungsrisikomethode). Für bestimmte und eindeutig abgegrenzte Teilbereiche darf die Wahl unterschiedlich ausfallen. Die Festlegung von Teilbereichen kann nach verschiedenen Finanzinstrumenten oder nach unterschiedlichen organisatorisch festgelegten Bereichen des Instituts erfolgen. Die Ursprungsrisikomethode nach Artikel 282 der Verordnung (EU) Nr. 575/2013 darf mit Zustimmung der Bundesanstalt auch von Zweigstellen von Unternehmen mit Sitz in einem Drittstaat angewandt werden, die unter die Rechtsverordnung nach § 53c des Kreditwesengesetzes fallen; die Bundesanstalt kann die Zustimmung jederzeit widerrufen.
@@ -206,13 +243,23 @@ Eine auf eine fremde Währung lautende Position ist entweder zu dem Referenzkurs
 
 (3) Für die Ermittlung, ob das Volumen der Kredite, die ein am Millionenkreditmeldeverfahren beteiligtes Unternehmen einem Kreditnehmer oder einer Kreditnehmereinheit gewährt hat, die Millionenkreditmeldegrenze erreicht oder übersteigt, sind Wertpapiere des Handelsbuchs nicht zu berücksichtigen. Für die Ermittlung nach Satz 1 ist der Stand der Geschäfte täglich bei Geschäftsschluss maßgeblich; untertägige Spitzen, die bis Geschäftsschluss wieder unter die Millionenkreditmeldegrenze zurückgeführt werden, bleiben unberücksichtigt.
 
+> (+++ § 15: Zur Anwendung vgl. § 20 +++) (+++ Teil 2 u. 3: Zur Geltung vgl. § 66 Abs. 1 Satz 2 WpIG +++)
+
 ### § 16 — Stammdaten für Millionenkreditnehmer
 
 (1) Ein am Millionenkreditmeldeverfahren beteiligtes Unternehmen muss die Angaben zu den Stammdaten eines Kunden oder einer Kreditnehmereinheit der zuständigen Hauptverwaltung der Deutschen Bundesbank einfach in Papierform einreichen, wenn
 
 1. ein Kredit oder das Volumen der Kredite, den oder die ein am Millionenkreditmeldeverfahren beteiligtes Unternehmen diesem Kreditnehmer oder dieser Kreditnehmereinheit gewährt hat, erstmalig die Millionenkreditmeldegrenze im Sinne des § 14 Absatz 1 Satz 1 des Kreditwesengesetzes erreicht oder übersteigt oder
 
-2. sich die folgenden Stammdaten eines Millionenkreditnehmers ändern: a)Name oder Firma,b)Wohnsitz oder Sitz,c)Zuordnung zu einer Kreditnehmereinheit nach § 19 Absatz 2 des Kreditwesengesetzes. Name oder Firma, Wohnsitz oder Sitz, Zuordnung zu einer Kreditnehmereinheit nach § 19 Absatz 2 des Kreditwesengesetzes.
+2. sich die folgenden Stammdaten eines Millionenkreditnehmers ändern:
+
+a) Name oder Firma,
+
+b) Wohnsitz oder Sitz,
+
+c) Zuordnung zu einer Kreditnehmereinheit nach § 19 Absatz 2 des Kreditwesengesetzes.
+
+Die Meldung nach Satz 1 ist spätestens bis zum 15. Kalendertag der Monate Januar, April, Juli und Oktober, der auf den Beobachtungszeitraum im Sinne von § 14 Absatz 1 Satz 1 des Kreditwesengesetzes folgt, in dem das Ereignis nach Satz 1 Nummer 1 oder 2 eingetreten ist, einzureichen.
 
 (2) Für die Meldung nach Absatz 1 sind die folgenden Formulare zu verwenden:
 
@@ -221,6 +268,8 @@ Eine auf eine fremde Währung lautende Position ist entweder zu dem Referenzkurs
 2. Meldung über die Zusammensetzung von Gesellschaften bürgerlichen Rechts o. a. für Millionenkreditanzeigen nach § 14 KWG – GbR (Anlage 4),
 
 3. Meldung über die Zugehörigkeit eines Kreditnehmers zu mehreren Kreditnehmereinheiten für Millionenkreditanzeigen nach § 14 KWG – MKNE (Anlage 5).
+
+Wenn die anzuzeigende Änderung bereits im Datenbestand der Deutschen Bundesbank vorgenommen wurde, darf das am Millionenkreditmeldeverfahren beteiligte Unternehmen auf die Meldung nach Absatz 1 verzichten.
 
 (3) Abweichend von Absatz 2 kann die Meldung auch im Rahmen der vorgezogenen Einreichung unter Verwendung des Formulars Vorgezogene Stammdatenmeldung Kreditnehmer für Groß- und Millionenkreditanzeigen nach Artikel 394 der Verordnung (EU) Nr. 575/2013 sowie § 14 KWG – STA (Anlage 3) anstelle des Formulars nach Absatz 2 Nummer 1 (Anlage 2) erfolgen.
 
@@ -232,6 +281,8 @@ Eine auf eine fremde Währung lautende Position ist entweder zu dem Referenzkurs
 
 ### § 17 — Betragsdaten für Millionenkredite
 
+(1) Ein am Millionenkreditmeldeverfahren beteiligtes Unternehmen muss die Angaben zu den Betragsdaten der Millionenkredite der Evidenzzentrale in elektronischer Form bis zum 15. Geschäftstag der Monate Januar, April, Juli und Oktober melden. Für die Meldung nach Satz 1 sind folgende Formulare nach Maßgabe der Absätze 2 bis 6 zu verwenden: Angaben zu den Krediten nach § 14 KWG – BA, BAS, BA6, BAS6, BA7, BAS7 § 14 (Anlage 7).
+
 (2) Das Formular BA nach Absatz 1 Satz 2 (Anlage 7) ist für jeden Kreditnehmer gesondert auszufüllen. Besteht eine Kreditnehmereinheit nach § 19 Absatz 2 des Kreditwesengesetzes, ist das Formular BA nach Absatz 1 Satz 2 (Anlage 7) für jeden Kreditnehmer dieser Kreditnehmereinheit gesondert auszufüllen.
 
 (3) Bei Krediten, an denen mehrere meldepflichtige Unternehmen in der Weise beteiligt sind, dass ein beteiligtes Unternehmen den Kredit gewährt und ein anderes den Kredit durch Gewährleistung, Akzepthergabe, Avalkreditzusage oder auf andere Weise sichert, hat das kreditgebende Unternehmen zusätzlich zu den Betragspositionen des Formulars BA der Anlage 7 die Positionen 080 sowie 121 bis 123 des Formulars BA7 der Anlage 7 anzuzeigen. Das den Kredit sichernde Unternehmen hat die Gewährleistung, Akzepthergabe, Avalkreditzusage oder sonstige Art der Sicherung in den Positionen 080 sowie 121 bis 123 des Formulars BA6 der Anlage 7 anzuzeigen. Bei Bürgschaften, die durch Rückbürgschaften anderer meldepflichtiger Unternehmen gesichert sind, ist entsprechend zu verfahren. Die Sätze 1 und 2 gelten entsprechend, soweit gruppenangehörige Unternehmen im Sinne des § 14 Absatz 1 Satz 2 des Kreditwesengesetzes bei Kreditgewährungen in der in den Sätzen 1, 2 oder 3 genannten Weise beteiligt sind.
@@ -241,6 +292,8 @@ Eine auf eine fremde Währung lautende Position ist entweder zu dem Referenzkurs
 (5) Ein am Millionenkreditmeldeverfahren beteiligtes Unternehmen muss für alle mit den Formularen BA, BA6, BA7 angezeigten Kreditbeträge jeweils gesonderte Summenanzeigen mit den Formularen BAS, BAS6, BAS7 einreichen (Anlage 7).
 
 (6) Mit Zustimmung der Evidenzzentrale darf ein am Millionenkreditmeldeverfahren beteiligtes Unternehmen die Meldung von Betragsdaten abweichend von den in Absatz 1 Satz 2 vorgesehenen Formularen vornehmen, soweit es für die technische Durchführung des Meldeverfahrens zweckmäßig erscheint und der Informationsgehalt der Meldungen dadurch nicht beeinträchtigt wird.
+
+> (+++ § 17: Zur Anwendung vgl. § 20 Abs. 3 Satz 1 +++) (+++ Teil 2 u. 3: Zur Geltung vgl. § 66 Abs. 1 Satz 2 WpIG +++)
 
 ### § 18 — Aufbewahrungsfristen
 
@@ -262,9 +315,13 @@ Die am Millionenkreditmeldeverfahren beteiligten Unternehmen haben die Meldungen
 
 2. insgesamt mindestens drei am Millionenkreditmeldeverfahren beteiligte Unternehmen eine solche prognostizierte Ausfallwahrscheinlichkeit gemeldet haben.
 
+Haben mindestens vier am Millionenkreditmeldeverfahren beteiligte Unternehmen eine Ausfallwahrscheinlichkeit angezeigt, ist zusätzlich die Bandbreite als Differenz aus der geringsten und der höchsten gemeldeten prognostizierten Ausfallwahrscheinlichkeit (Maximum minus Minimum) auszuweisen.
+
 (4) Die Evidenzzentrale teilt den am Millionenkreditmeldeverfahren beteiligten Unternehmen Betragsdatenkorrekturen zu den letzten zwei Meldeterminen mit. Die Korrekturbenachrichtigung ist entsprechend der Vorgaben der Absätze 2 und 3 aufzugliedern. Die Deutsche Bundesbank ist nicht verpflichtet, Betragsdatenkorrekturen für davor liegende Meldetermine vorzunehmen und diese mitzuteilen.
 
 (5) Die Evidenzzentrale kann jedem am Millionenkreditmeldeverfahren beteiligten Unternehmen für den nächsten Meldetermin in elektronischer Form eine Rückmeldung als Grundlage für die Meldung der zum Meldetermin bestehenden Millionenkredite, die Stammdaten und weitere gemeldete Informationen zu den Kreditnehmern und Kreditnehmereinheiten enthält, die von den am Millionenkreditmeldeverfahren beteiligten Unternehmen zum vorhergehenden Meldetermin von diesen gemeldet wurden, bereitstellen.
+
+> (+++ § 19: Zur Anwendung vgl. § 20 Abs. 4 Satz 1 +++) (+++ Teil 2 u. 3: Zur Geltung vgl. § 66 Abs. 1 Satz 2 WpIG +++)
 
 ## Teil 4: Übergangs- und Schlussvorschriften
 
@@ -278,14 +335,320 @@ Diese Verordnung tritt am 1. Januar 2014 in Kraft. Gleichzeitig tritt die Großk
 
 ### Anlage 2 — Meldeformular EA
 
+(Fundstelle: BGBl. I 2019, 153 - 154; bezüglich der einzelnen Änderungen vgl. Fußnote)
+
+|  | Einzelmeldung Kreditnehmer für Millionenkreditanzeigen nach § 14 KWG |  |
+| --- | --- | --- |
+
+|  | An die Deutsche Bundesbank Hauptverwaltung |  |  | Meldetermin |  |
+| --- | --- | --- | --- | --- | --- |
+
+|  | Kreditgeber/Übergeordnetes Unternehmen – Name | – ID |  |
+| --- | --- | --- | --- |
+
+|  | Kreditgeber/Nachgeordnetes Unternehmen – Name | – ID |  |
+| --- | --- | --- | --- |
+
+|  |  | wird durch die Bundesbank ausgefüllt |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | Kreditnehmereinheit – ID |  |  |  |  |
+|  | Kreditnehmer | – Name/Firma (lt. Registereintragung) | – ID (falls bekannt) | Kreditnehmer – ID |  |  |
+|  | Postleitzahl | Sitz | Staat | ISO-Code (Staat) | Wirtschaftszweig – Code |  |
+|  | Steuernummer | Registereintragung – Art und Nummer | Registereintragung – Ort⁷ | Bundesstaat |  |  |
+|  | Geburtsdatum | Beruf⁹ | ISIN | LEI |  |  |
+
+|  | Kreditnehmereinheit | – Name/Firma | – ID (falls bekannt) | Kreditnehmerergänzungsschlüssel |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Begründung der Zuordnung – Code | Referenzschuldner – Name | – ID (falls bekannt) | Referenzschuldner – ID |  |
+|  | Kreditnehmereinheit – Begründung (z. B. Kapital- und Gesellschaftsverhältnisse) |  |  |  |  |
+
+|  |  | Laufende Nummer |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Betragsdatenidentifikation |  |  |  |  |  |  |
+|  | Melderelevanz – Code | Position BA 100 | Filiale | Zusatzangaben |  |  |  |
+
+|  | Sachbearbeiter/-in | Telefon | E-Mail |  |
+| --- | --- | --- | --- | --- |
+
+Weitere Erläuterungen sind den technischen Durchführungsbestimmungen für Millionenkredite nach § 14 KWG zu entnehmen, die unter https://www.bundesbank.de/de/service/meldewesen/bankenaufsicht-formular-center/meldungen veröffentlicht sind.
+
+Die Postleitzahl ist nur für inländische Kreditnehmer anzugeben.
+
+Als Sitz ist der juristische Sitz oder der Wohnsitz zu melden.
+
+Der Staat ist ausschließlich für ausländische Kreditnehmer anzuzeigen.
+
+Ein ISO-Code ist nur für ausländische Kreditnehmer anzugeben. Es ist die zweibuchstabige (ALPHA-2) Codierung nach ISO 3166-1, herausgegeben von der International Organization for Standardization (ISO), zu verwenden.
+
+Es ist der Wirtschaftszweig gemäß Veröffentlichung „Bankenstatistik Kundensystematik“ der Deutschen Bundesbank zu verwenden.
+
+Dieses Feld kann bei ausländischen Kreditnehmern ohne Registernummer befüllt werden.
+
+Die Registereintragung ist für eingetragene Kreditnehmer im Inland und in bestimmten anderen Ländern stets anzugeben.
+
+Bei der Anzeige eines Kreditnehmers mit Sitz in den USA (Vereinigte Staaten von Amerika) ist die Angabe des amerikanischen Bundesstaates erforderlich.
+
+Geburtsdatum und Beruf sind ausschließlich für natürliche Personen anzugeben.
+
+Bei der Anzeige eines Investmentfonds ist die Internationale Wertpapierkennnummer (ISIN) zu melden. Dies gilt auch für andere Konstrukte, für die nur eine ISIN existiert.
+
+Sofern eine einheitliche Identifikationsnummer „Legal Entity Identifier“ (LEI) existiert, ist diese anzugeben. Vorläufer der LEI, sog. Pre-LEI´s, sind ebenfalls zu berücksichtigen.
+
+Bei einer Erstanzeige oder der Veränderung einer Kreditnehmereinheit ist eine Begründung erforderlich (ggf. auf gesondertem Blatt).
+
+Die Begründung der Zuordnung gibt den Zuordnungstatbestand nach § 19 Abs. 2 KWG an. Die entsprechende Code-Tabelle ist in den technischen Durchführungsbestimmungen für Millionenkredite nach § 14 KWG definiert.
+
+Der Referenzschuldner ist der Kreditnehmer, der hierarchisch die nächsthöhere Ebene in dieser Kreditnehmereinheit darstellt.
+
+Alle Vordrucke EA sind für einen bestimmten Meldetermin eindeutig zu nummerieren.
+
+Es ist der Betrag der Position BA 100 aus dem zugehörigen Betragsdatensatz anzugeben.
+
 ### Anlage 3 — Meldeformular STA
+
+(Fundstelle: BGBl. I 2019, 155 - 156; bezüglich der einzelnen Änderungen vgl. Fußnote)
+
+|  | Vorgezogene Stammdatenmeldung Kreditnehmer für Groß- und Millionenkreditanzeigen nach Art. 394 der Verordnung (EU) Nr. 575/2013 sowie nach § 14 KWG |  |
+| --- | --- | --- |
+
+|  | An die Deutsche Bundesbank Hauptverwaltung |  |  | Tag der Abgabe/Einreichung |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  | Meldetermin |  |  |
+
+|  | Kreditgeber/Übergeordnetes Unternehmen – Name | – ID |  |
+| --- | --- | --- | --- |
+
+|  | Kreditgeber/Nachgeordnetes Unternehmen – Name | – ID |  |
+| --- | --- | --- | --- |
+
+|  | Meldepflicht nach: | wird durch die Bundesbank ausgefüllt |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | □ Art. 394 der Verordnung (EU) □ Art. 394 der Verordnung (EU) □ § 14 KWG | Kreditnehmereinheit – ID |  |  |  |  |
+|  | Nr. 575/2013 – Einzelinstitut Nr. 575/2013 – Konsolidiert |  |  |  |  |  |
+|  | Kreditnehmer | – Name/Firma (lt. Registereintragung) | – ID (falls bekannt) | Kreditnehmer – ID |  |  |
+|  | Postleitzahl | Sitz | Staat | ISO-Code (Staat) | Wirtschaftszweig – Code |  |
+|  | Steuernummer | Registereintragung – Art und Nummer | Registereintragung – Ort⁷ | Bundesstaat |  |  |
+|  | Geburtsdatum | Beruf⁹ | ISIN | LEI |  |  |
+
+|  | Kreditnehmereinheit/Gruppe verbundener Kunden – Name/Firma – ID (falls bekannt) | Kreditnehmerergänzungsschlüssel |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Begründung der Zuordnung – Code | Referenzschuldner – Name | – ID (falls bekannt) | Referenzschuldner – ID |  |
+|  | Kreditnehmereinheit – Begründung (z. B. Kapital- und Gesellschaftsverhältnisse) |  |  |  |  |
+
+|  |  | Laufende Nummer |  |
+| --- | --- | --- | --- |
+|  | Zusatzangaben |  |  |
+
+|  | Sachbearbeiter/-in | Telefon | E-Mail |  |
+| --- | --- | --- | --- | --- |
 
 Weitere Erläuterungen sind den technischen Durchführungsbestimmungen für Großkredite nach Art. 394 der Verordnung (EU) Nr. 575/2013 (nur Stammdaten) und für Millionenkredite nach § 14 KWG zu entnehmen, die unter https://www.bundesbank.de/de/service/meldewesen/bankenaufsicht-formular-center/meldungen veröffentlicht sind.
 
+Die Postleitzahl ist nur für inländische Kreditnehmer anzugeben.
+
+Als Sitz ist der juristische Sitz oder der Wohnsitz zu melden.
+
+Der Staat ist ausschließlich für ausländische Kreditnehmer anzuzeigen.
+
+Ein ISO-Code ist nur für ausländische Kreditnehmer anzugeben. Es ist die zweibuchstabige (ALPHA-2) Codierung nach ISO 3166-1, herausgegeben von der International Organization for Standardization (ISO), zu verwenden.
+
+Es ist der Wirtschaftszweig gemäß Veröffentlichung „Bankenstatistik Kundensystematik“ der Deutschen Bundesbank zu verwenden.
+
+Dieses Feld kann bei ausländischen Kreditnehmern ohne Registernummer befüllt werden.
+
+Die Registereintragung ist für eingetragene Kreditnehmer im Inland und in bestimmten anderen Ländern stets anzugeben.
+
+Bei der Anzeige eines Kreditnehmers mit Sitz in den USA (Vereinigte Staaten von Amerika) ist die Angabe des amerikanischen Bundesstaates erforderlich.
+
+Geburtsdatum und Beruf sind ausschließlich für natürliche Personen anzugeben.
+
+Bei der Anzeige eines Investmentfonds ist die Internationale Wertpapierkennnummer (ISIN) zu melden. Das gilt auch für andere Konstrukte, für die nur eine ISIN existiert.
+
+Sofern eine einheitliche Identifikationsnummer „Legal Entity Identifier“ (LEI) existiert, ist diese anzugeben. Vorläufer der LEI, sog. Pre-LEI´s sind ebenfalls zu berücksichtigen.
+
+Bei Erstanzeige oder Veränderung einer Kreditnehmereinheit ist eine Begründung erforderlich (ggf. auf gesondertem Blatt). Angaben sind nur bei Meldepflicht nach § 14 KWG erforderlich.
+
+Die Begründung der Zuordnung gibt den Zuordnungstatbestand nach § 19 Abs. 2 KWG an. Die entsprechende Code-Tabelle ist in den technischen Durchführungsbestimmungen für Millionenkredite nach § 14 KWG definiert. Angaben sind nur bei Meldepflicht nach § 14 KWG erforderlich.
+
+Der Referenzschuldner ist der Kreditnehmer, der hierarchisch die nächsthöhere Ebene in dieser Kreditnehmereinheit darstellt. Angaben sind nur bei Meldepflicht nach § 14 KWG erforderlich.
+
+Angaben sind nur bei Meldepflicht nach § 14 KWG erforderlich.
+
+Alle Vordrucke STA/STAK sind für einen bestimmten Meldetermin eindeutig zu nummerieren.
+
 ### Anlage 4 — GbR
+
+(Fundstelle: BGBl. I 2013, 4197 - 4198; bezüglich der einzelnen Änderungen vgl. Fußnote)
 
 ### Anlage 5 — MKNE
 
+(Fundstelle: BGBl. I 2013, 4199 - 4200; bezüglich der einzelnen Änderungen vgl. Fußnote)
+
 ### Anlage 6 — STAK
 
+(Fundstelle: BGBl. I 2013, 4201 - 4202; bezüglich der einzelnen Änderungen vgl. Fußnote)
+
 ### Anlage 7 — BA
+
+(Fundstelle: BGBl. I 2019, 157 - 160; bezüglich der einzelnen Änderungen vgl. Fußnote)
+
+Meldeformulare BA, BAS, BA6, BAS6, BA7, BAS7
+
+BA
+
+Betragsdatenanzeige Kreditnehmer Millionenkreditanzeigen nach § 14 KWG
+
+| Angaben zu den Krediten nach § 14 KWG |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Berichtszeitraum | 010 |  |  |  |
+| Vordruck | 015 |  |  |  |
+| Kreditgeber/Nachgeordnetes Unternehmen – ID | 030 |  |  |  |
+| Kreditnehmereinheit – ID | 040 |  |  |  |
+| Kreditnehmer – ID | 050 |  |  |  |
+| LEI des Kreditnehmers | 051 |  |  |  |
+| Laufende Nummer der EA | 060 |  |  |  |
+| Filiale | 070 |  |  |  |
+| Zusatzangaben | 071 |  |  |  |
+| Verwendeter Ansatz | 090 |  |  |  |
+| Ausfallkennzeichen | 091 |  |  |  |
+| Ausfallwahrscheinlichkeit (PD) | 092 |  |  |  |
+| Risikogewicht | 093 |  |  |  |
+| Durchschnittliche Verlustquote (LGD) | 094 |  |  |  |
+
+| Angaben zu den Krediten nach § 14 KWG (in Tsd. Euro) |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Gesamtposition Millionenkredite | 100 |  |  |  |  |  |
+|  | darunter Realkredite | 101 |  |  |  |  |
+|  |  | darunter wohnwirtschaftliche Realkredite | 102 |  |  |  |
+| Gesamtposition Millionenkredite – Notleidende Kreditforderungen (NPL) | 104 |  |  |  |  |  |
+| Gesamtposition Millionenkredite – Erwarteter Verlust (EL) | 105 |  |  |  |  |  |
+| Gesamtposition Millionenkredite – Risikoposition bei Ausfall (EaD) | 106 |  |  |  |  |  |
+| Gesamtposition Millionenkredite – Einzelwertberichtigungen (EWB) | 107 |  |  |  |  |  |
+| Gesamtposition Millionenkredite – Risikogewichteter Positionsbetrag (RWA) | 108 |  |  |  |  |  |
+| davon (Bezug 100) Bilanzielle Kreditforderungen | 110 |  |  |  |  |  |
+|  | darunter Schuldverschreibungen und andere verzinsliche Wertpapiere | 111 |  |  |  |  |
+|  |  | darunter Handelsbuch | 112 |  |  |  |
+|  | darunter Aktien, Beteiligungen, Anteile an Unternehmen | 113 |  |  |  |  |
+|  |  | darunter Handelsbuch | 114 |  |  |  |
+|  | darunter Wertpapierpensions/-darlehensgeschäfte als Pensions-/Darlehensnehmer | 115 |  |  |  |  |
+|  | darunter Wertpapierpensions/-darlehensgeschäfte als Pensions-/Darlehensgeber | 116 |  |  |  |  |
+| davon (Bezug 100) Andere außerbilanzielle Geschäfte | 120 |  |  |  |  |  |
+|  |  | darunter Bürgschaften, Garantien u. a. | 121 |  |  |  |
+|  |  | darunter offene unwiderrufliche Kreditzusagen | 122 |  |  |  |
+|  |  | darunter offene widerrufliche Kreditzusagen | 123 |  |  |  |
+| davon (Bezug 100) Derivate | 130 |  |  |  |  |  |
+|  | darunter Kontrahentenrisiko aus Kreditderivaten als Sicherungsnehmer | 131 |  |  |  |  |
+|  | darunter Kontrahentenrisiko aus Kreditderivaten als Sicherungsgeber | 132 |  |  |  |  |
+| nachrichtlich |  |  |  |  |  |  |
+| Risikoposition aus Kreditderivaten als Sicherungsnehmer | 140 |  |  |  |  |  |
+| Risikoposition aus Kreditderivaten als Sicherungsgeber | 150 |  |  |  |  |  |
+| Summe der bewerteten Sicherheiten (nach banküblichen Maßstäben) | 160 |  |  |  |  |  |
+
+BAS
+
+Betragsdatensummenanzeige Millionenkreditanzeigen nach § 14 KWG
+
+| Angaben zu allen Krediten nach § 14 KWG |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Berichtszeitraum | 010 |  |  |  |
+| Kreditgeber/Nachgeordnetes Unternehmen – ID | 030 |  |  |  |
+| Sachbearbeiter/-in | 072 |  |  |  |
+| Telefon | 073 |  |  |  |
+| E-Mail | 074 |  |  |  |
+
+| Angaben zu allen Krediten nach § 14 KWG (in Tsd. Euro) |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Gesamtposition Millionenkredite | 100 |  |  |  |  |  |
+|  | darunter Realkredite | 101 |  |  |  |  |
+|  |  | darunter wohnwirtschaftliche Realkredite | 102 |  |  |  |
+| Gesamtposition Millionenkredite – Notleidende Kreditforderungen (NPL) | 104 |  |  |  |  |  |
+| Gesamtposition Millionenkredite – Erwarteter Verlust (EL) | 105 |  |  |  |  |  |
+| Gesamtposition Millionenkredite – Risikoposition bei Ausfall (EaD) | 106 |  |  |  |  |  |
+| Gesamtposition Millionenkredite – Einzelwertberichtigungen (EWB) | 107 |  |  |  |  |  |
+| Gesamtposition Millionenkredite – Risikogewichteter Positionsbetrag (RWA) | 108 |  |  |  |  |  |
+| davon (Bezug 100) Bilanzielle Kreditforderungen | 110 |  |  |  |  |  |
+|  | darunter Schuldverschreibungen und andere verzinsliche Wertpapiere | 111 |  |  |  |  |
+|  |  | darunter Handelsbuch | 112 |  |  |  |
+|  | darunter Aktien, Beteiligungen, Anteile an Unternehmen | 113 |  |  |  |  |
+|  |  | darunter Handelsbuch | 114 |  |  |  |
+|  | darunter Wertpapierpensions/-darlehensgeschäfte als Pensions-/Darlehensnehmer | 115 |  |  |  |  |
+|  | darunter Wertpapierpensions/-darlehensgeschäfte als Pensions-/Darlehensgeber | 116 |  |  |  |  |
+| davon (Bezug 100) Andere außerbilanzielle Geschäfte | 120 |  |  |  |  |  |
+|  |  | darunter Bürgschaften, Garantien u. a. | 121 |  |  |  |
+|  |  | darunter offene unwiderrufliche Kreditzusagen | 122 |  |  |  |
+|  |  | darunter offene widerrufliche Kreditzusagen | 123 |  |  |  |
+| davon (Bezug 100) Derivate | 130 |  |  |  |  |  |
+|  | darunter Kontrahentenrisiko aus Kreditderivaten als Sicherungsnehmer | 131 |  |  |  |  |
+|  | darunter Kontrahentenrisiko aus Kreditderivaten als Sicherungsgeber | 132 |  |  |  |  |
+| nachrichtlich |  |  |  |  |  |  |
+| Risikoposition aus Kreditderivaten als Sicherungsnehmer | 140 |  |  |  |  |  |
+| Risikoposition aus Kreditderivaten als Sicherungsgeber | 150 |  |  |  |  |  |
+| Summe der bewerteten Sicherheiten (nach banküblichen Maßstäben) | 160 |  |  |  |  |  |
+
+BA6
+
+Betragsdatenanzeige Kreditnehmer Bürgschaftsverhältnisse Millionenkreditanzeigen nach § 14 KWG
+
+| Angaben zu den Krediten nach § 14 KWG |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Berichtszeitraum | 010 |  |  |  |  |
+| Vordruck | 015 |  |  |  |  |
+| Kreditgeber/Nachgeordnetes Unternehmen – ID | 030 |  |  |  |  |
+| Kreditnehmereinheit – ID | 040 |  |  |  |  |
+| Kreditnehmer – ID | 050 |  |  |  |  |
+| Laufende Nummer der EA | 060 |  |  |  |  |
+| Filiale | 070 |  |  |  |  |
+| Zusatzangaben | 071 |  |  |  |  |
+| Bereinigungsangaben (in Tsd. Euro) |  |  |  |  |  |
+| – | Bürgschaft/Garantie/Gewährleistung gegenüber |  |  |  |  |
+| – | (Aval-)Konsortialführung hat Kreditgeber – ID | 080 |  |  |  |
+|  | Bezugsfeld BA 121 – „darunter Bürgschaften, Garantien u. a.“ | 121 |  |  |  |
+|  | Bezugsfeld BA 122 – „darunter offene unwiderrufliche Kreditzusagen“ | 122 |  |  |  |
+|  | Bezugsfeld BA 123 – „darunter offene widerrufliche Kreditzusagen“ | 123 |  |  |  |
+
+BAS6
+
+Summenanzeige Kreditnehmer Bürgschaftsverhältnisse Millionenkreditanzeigen nach § 14 KWG
+
+| Angaben zu den Krediten nach § 14 KWG |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Berichtszeitraum | 010 |  |  |  |  |
+| Kreditgeber/Nachgeordnetes Unternehmen – ID | 030 |  |  |  |  |
+| Bereinigungsangaben (in Tsd. Euro) |  |  |  |  |  |
+|  | Bezugsfeld BA 121 – „darunter Bürgschaften, Garantien u. a.“ | 121 |  |  |  |
+|  | Bezugsfeld BA 122 – „darunter offene unwiderrufliche Kreditzusagen“ | 122 |  |  |  |
+|  | Bezugsfeld BA 123 – „darunter offene widerrufliche Kreditzusagen“ | 123 |  |  |  |
+
+BA7
+
+Betragsdatenanzeige Kreditnehmer Bürgschaftsverhältnisse Millionenkreditanzeigen nach § 14 KWG
+
+| Angaben zu den Krediten nach § 14 KWG |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Berichtszeitraum | 010 |  |  |  |  |
+| Vordruck | 015 |  |  |  |  |
+| Kreditgeber/Nachgeordnetes Unternehmen – ID | 030 |  |  |  |  |
+| Kreditnehmereinheit – ID | 040 |  |  |  |  |
+| Kreditnehmer – ID | 050 |  |  |  |  |
+| Laufende Nummer der EA | 060 |  |  |  |  |
+| Filiale | 070 |  |  |  |  |
+| Zusatzangaben | 071 |  |  |  |  |
+| Bereinigungsangaben (in Tsd. Euro) |  |  |  |  |  |
+| – | gesichert durch Bürgschaft/Garantie/Gewährleistung u. a. von |  |  |  |  |
+| – | (Aval-)Gemeinschaftskredit mit Kreditgeber – ID | 080 |  |  |  |
+|  | Bezugsfeld BA 121 – „darunter Bürgschaften, Garantien u. a.“ | 121 |  |  |  |
+|  | Bezugsfeld BA 122 – „darunter offene unwiderrufliche Kreditzusagen“ | 122 |  |  |  |
+|  | Bezugsfeld BA 123 – „darunter offene widerrufliche Kreditzusagen“ | 123 |  |  |  |
+
+BAS7
+
+Summenanzeige Kreditnehmer Bürgschaftsverhältnisse Millionenkreditanzeigen nach § 14 KWG
+
+| Angaben zu den Krediten nach § 14 KWG |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Berichtszeitraum | 010 |  |  |  |  |
+| Kreditgeber/Nachgeordnetes Unternehmen – ID | 030 |  |  |  |  |
+| Bereinigungsangaben (in Tsd. Euro) |  |  |  |  |  |
+|  | Bezugsfeld BA 121 – „darunter Bürgschaften, Garantien u. a.“ | 121 |  |  |  |
+|  | Bezugsfeld BA 122 – „darunter offene unwiderrufliche Kreditzusagen“ | 122 |  |  |  |
+|  | Bezugsfeld BA 123 – „darunter offene widerrufliche Kreditzusagen“ | 123 |  |  |  |

@@ -2,7 +2,7 @@
 
 **Abkürzung:** NotFV
 **Ausfertigungsdatum:** 2010-05-07
-**Stand:** Zuletzt geändert durch Art. 6 V v. 11.12.2024 I Nr. 411
+**Stand:** Zuletzt geändert durch Art. 2 G v. 18.6.2026 I Nr. 183
 
 ---
 
@@ -58,7 +58,7 @@ Auf Grund des § 7a Absatz 4 Satz 2, § 7g Absatz 2 Satz 2 und des § 7i der Bun
 
 ### § 5 — Prüfungsgebiete
 
-(1) Der Prüfungsstoff umfasst
+(1) Der Prüfungsstoff umfasst, soweit diese Rechtsgebiete für die notarielle Amtstätigkeit von Bedeutung sind,
 
 1. das bürgerliche Recht mit Nebengesetzen, insbesondere mit Wohnungseigentumsgesetz und Erbbaurechtsgesetz,
 
@@ -90,11 +90,7 @@ Auf Grund des § 7a Absatz 4 Satz 2, § 7g Absatz 2 Satz 2 und des § 7i der Bun
 
 ### § 8 — Zulassung zur Prüfung
 
-(1) Die Zulassung zur notariellen Fachprüfung ist in schriftlicher Form beim Prüfungsamt zu beantragen. Dem Antrag sind beizufügen
-
-1. eine Ablichtung des Zeugnisses über die bestandene zweite juristische Staatsprüfung der Antragstellerin oder des Antragstellers,
-
-2. eine Bescheinigung der zuständigen Rechtsanwaltskammer über die Dauer der Zulassung der Antragstellerin oder des Antragstellers zur Rechtsanwaltschaft; die Bescheinigung muss weniger als drei Monate vor Stellung des Antrags auf Zulassung zur notariellen Fachprüfung ausgestellt worden sein.
+(1) Die Zulassung zur notariellen Fachprüfung ist in schriftlicher Form beim Prüfungsamt zu beantragen. Dem Antrag ist eine Abschrift des Zeugnisses über die bestandene zweite juristische Staatsprüfung beizufügen.
 
 (2) Die Antragsfrist für die Zulassung zur Prüfung endet drei Monate vor dem Beginn des schriftlichen Teils eines Prüfungstermins. Die Frist ist spätestens fünf Monate vor Beginn der schriftlichen Prüfung auf der Internetseite des Prüfungsamtes bekanntzugeben. Maßgeblich für die Einhaltung der Antragsfrist ist das Datum des Eingangs des Antrags beim Prüfungsamt.
 
@@ -104,11 +100,13 @@ Auf Grund des § 7a Absatz 4 Satz 2, § 7g Absatz 2 Satz 2 und des § 7i der Bun
 
 2. im Falle eines Antrags auf Zulassung zur Wiederholungsprüfung die Voraussetzungen des § 7a Absatz 7 der Bundesnotarordnung nicht nach Maßgabe des § 19 Absatz 1 hinreichend nachgewiesen sind.
 
+Der Antrag kann abgelehnt werden, wenn die Antragsfrist nach Absatz 2 verstrichen ist. Die Entscheidung über die Zulassung umfasst nur die Zulassung zum schriftlichen Teil der Prüfung. Sie ist der Antragstellerin oder dem Antragsteller schriftlich mitzuteilen. Der Bescheid über eine Ablehnung der Zulassung ist mit einer Rechtsbehelfsbelehrung zu versehen und der Antragstellerin oder dem Antragsteller zuzustellen.
+
 ### § 9 — Rücktritt und Versäumnis
 
-(1) Über das Vorliegen von Rücktritt und Versäumnis und deren Rechtsfolgen gemäß § 7e der Bundesnotarordnung entscheidet die Leitung des Prüfungsamtes durch Bescheid, der mit einer Rechtsbehelfsbelehrung zu versehen und der Antragstellerin oder dem Antragsteller zuzustellen ist. Die Nachweise gemäß § 7e Absatz 2 der Bundesnotarordnung sind unverzüglich beim Prüfungsamt einzureichen. Im Fall einer Krankheit ist der Nachweis grundsätzlich durch ein Zeugnis eines Gesundheitsamtes zu erbringen, das in der Regel nicht später als am Prüfungstag ausgestellt sein darf. In offensichtlichen Fällen kann auf die Vorlage eines Zeugnisses verzichtet werden.
+(1) Über das Vorliegen von Rücktritt und Versäumnis und deren Rechtsfolgen nach § 7e der Bundesnotarordnung entscheidet die Leitung des Prüfungsamtes durch Bescheid, der mit einer Rechtsbehelfsbelehrung zu versehen und dem Antragsteller zuzustellen ist. Die Nachweise nach § 7e Absatz 2 und 3 der Bundesnotarordnung sind unverzüglich beim Prüfungsamt einzureichen. Im Fall einer Krankheit ist der Nachweis grundsätzlich durch ein Zeugnis eines Gesundheitsamtes zu erbringen, das in der Regel nicht später als am Prüfungstag ausgestellt sein darf. In offensichtlichen Fällen kann auf die Vorlage eines Zeugnisses verzichtet werden.
 
-(2) Prüfungsleistungen, die gemäß § 7e Absatz 2 der Bundesnotarordnung erneut angefertigt oder nachgeholt werden dürfen, sind in dem Prüfungstermin zu erbringen, der auf die ganz oder teilweise versäumte Prüfung folgt.
+(2) Prüfungsleistungen, die gemäß § 7e Absatz 3 der Bundesnotarordnung erneut angefertigt oder nachgeholt werden dürfen, sind in dem Prüfungstermin zu erbringen, der auf die ganz oder teilweise versäumte Prüfung folgt.
 
 ### § 10 — Vorbereitung der schriftlichen Prüfung
 
@@ -174,7 +172,7 @@ Dem Prüfling ist auf Antrag die Einsicht in seine schriftlichen Prüfungsarbeit
 
 ### § 19 — Wiederholungsprüfung
 
-(1) Für den Antrag auf Zulassung zur Wiederholungsprüfung gilt § 8. Mit dem Antrag ist zu erklären, ob eine Wiederholung gemäß § 7a Absatz 7 Satz 1 oder Satz 2 der Bundesnotarordnung beantragt wird. Bei Antragstellung innerhalb von fünf Jahren nach Abschluss des letzten Prüfungsverfahrens braucht der Nachweis gemäß § 8 Absatz 1 Nummer 1 nicht nochmals erbracht zu werden.
+(1) Für den Antrag auf Zulassung zur Wiederholungsprüfung gilt § 8. Mit dem Antrag ist zu erklären, ob eine Wiederholung gemäß § 7a Absatz 7 Satz 1 oder Satz 2 der Bundesnotarordnung beantragt wird. Bei Antragstellung innerhalb von fünf Jahren nach Abschluss des letzten Prüfungsverfahrens braucht der Nachweis gemäß § 8 Absatz 1 Satz 2 nicht nochmals erbracht zu werden.
 
 (2) Die Prüfung ist im gesamten Umfang zu wiederholen.
 

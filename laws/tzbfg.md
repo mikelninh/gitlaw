@@ -72,13 +72,13 @@ Der Arbeitgeber hat den Arbeitnehmern, auch in leitenden Positionen, Teilzeitarb
 
 Der Arbeitgeber hat einen teilzeitbeschäftigten Arbeitnehmer, der ihm in Textform den Wunsch nach einer Verlängerung seiner vertraglich vereinbarten Arbeitszeit angezeigt hat, bei der Besetzung eines Arbeitsplatzes bevorzugt zu berücksichtigen, es sei denn, dass
 
-1.
+1. es sich dabei nicht um einen entsprechenden freien Arbeitsplatz handelt oder
 
-2.
+2. der teilzeitbeschäftigte Arbeitnehmer nicht mindestens gleich geeignet ist wie ein anderer vom Arbeitgeber bevorzugter Bewerber oder
 
-3.
+3. Arbeitszeitwünsche anderer teilzeitbeschäftigter Arbeitnehmer oder
 
-4.
+4. dringende betriebliche Gründe entgegenstehen.
 
 Ein freier zu besetzender Arbeitsplatz liegt vor, wenn der Arbeitgeber die Organisationsentscheidung getroffen hat, diesen zu schaffen oder einen unbesetzten Arbeitsplatz neu zu besetzen.
 
@@ -88,29 +88,31 @@ Ein freier zu besetzender Arbeitsplatz liegt vor, wenn der Arbeitgeber die Organ
 
 (1) Ein Arbeitnehmer, dessen Arbeitsverhältnis länger als sechs Monate bestanden hat, kann verlangen, dass seine vertraglich vereinbarte Arbeitszeit für einen im Voraus zu bestimmenden Zeitraum verringert wird. Der begehrte Zeitraum muss mindestens ein Jahr und darf höchstens fünf Jahre betragen. Der Arbeitnehmer hat nur dann einen Anspruch auf zeitlich begrenzte Verringerung der Arbeitszeit, wenn der Arbeitgeber in der Regel mehr als 45 Arbeitnehmer beschäftigt.
 
-(2) Der Arbeitgeber kann das Verlangen des Arbeitnehmers nach Verringerung der Arbeitszeit ablehnen, soweit betriebliche Gründe entgegenstehen; § 8 Absatz 4 gilt entsprechend. Ein Arbeitgeber, der in der Regel mehr als 45, aber nicht mehr als 200 Arbeitnehmer beschäftigt, kann das Verlangen eines Arbeitnehmers auch ablehnen, wenn zum Zeitpunkt des begehrten Beginns der verringerten Arbeitszeit bei einer Arbeitnehmerzahl von in der Regel andere Arbeitnehmer ihre Arbeitszeit nach Absatz 1 verringert haben.
+(2) Der Arbeitgeber kann das Verlangen des Arbeitnehmers nach Verringerung der Arbeitszeit ablehnen, soweit betriebliche Gründe entgegenstehen; § 8 Absatz 4 gilt entsprechend. Ein Arbeitgeber, der in der Regel mehr als 45, aber nicht mehr als 200 Arbeitnehmer beschäftigt, kann das Verlangen eines Arbeitnehmers auch ablehnen, wenn zum Zeitpunkt des begehrten Beginns der verringerten Arbeitszeit bei einer Arbeitnehmerzahl von in der Regel
 
-1.
+1. mehr als 45 bis 60 bereits mindestens vier,
 
-2.
+2. mehr als 60 bis 75 bereits mindestens fünf,
 
-3.
+3. mehr als 75 bis 90 bereits mindestens sechs,
 
-4.
+4. mehr als 90 bis 105 bereits mindestens sieben,
 
-5.
+5. mehr als 105 bis 120 bereits mindestens acht,
 
-6.
+6. mehr als 120 bis 135 bereits mindestens neun,
 
-7.
+7. mehr als 135 bis 150 bereits mindestens zehn,
 
-8.
+8. mehr als 150 bis 165 bereits mindestens elf,
 
-9.
+9. mehr als 165 bis 180 bereits mindestens zwölf,
 
-10.
+10. mehr als 180 bis 195 bereits mindestens 13,
 
-11.
+11. mehr als 195 bis 200 bereits mindestens 14
+
+andere Arbeitnehmer ihre Arbeitszeit nach Absatz 1 verringert haben.
 
 (3) Im Übrigen gilt für den Umfang der Verringerung der Arbeitszeit und für die gewünschte Verteilung der Arbeitszeit § 8 Absatz 2 bis 5. Für den begehrten Zeitraum der Verringerung der Arbeitszeit sind § 8 Absatz 2 Satz 1, Absatz 3 Satz 1, Absatz 4 sowie Absatz 5 Satz 1 und 2 entsprechend anzuwenden.
 
@@ -160,21 +162,21 @@ Die Kündigung eines Arbeitsverhältnisses wegen der Weigerung eines Arbeitnehme
 
 (1) Die Befristung eines Arbeitsvertrages ist zulässig, wenn sie durch einen sachlichen Grund gerechtfertigt ist. Ein sachlicher Grund liegt insbesondere vor, wenn
 
-1.
+1. der betriebliche Bedarf an der Arbeitsleistung nur vorübergehend besteht,
 
-2.
+2. die Befristung im Anschluss an eine Ausbildung oder ein Studium erfolgt, um den Übergang des Arbeitnehmers in eine Anschlussbeschäftigung zu erleichtern,
 
-3.
+3. der Arbeitnehmer zur Vertretung eines anderen Arbeitnehmers beschäftigt wird,
 
-4.
+4. die Eigenart der Arbeitsleistung die Befristung rechtfertigt,
 
-5.
+5. die Befristung zur Erprobung erfolgt,
 
-6.
+6. in der Person des Arbeitnehmers liegende Gründe die Befristung rechtfertigen,
 
-7.
+7. der Arbeitnehmer aus Haushaltsmitteln vergütet wird, die haushaltsrechtlich für eine befristete Beschäftigung bestimmt sind, und er entsprechend beschäftigt wird oder
 
-8.
+8. die Befristung auf einem gerichtlichen Vergleich beruht.
 
 (2) Die kalendermäßige Befristung eines Arbeitsvertrages ohne Vorliegen eines sachlichen Grundes ist bis zur Dauer von zwei Jahren zulässig; bis zu dieser Gesamtdauer von zwei Jahren ist auch die höchstens dreimalige Verlängerung eines kalendermäßig befristeten Arbeitsvertrages zulässig. Eine Befristung nach Satz 1 ist nicht zulässig, wenn mit demselben Arbeitgeber bereits zuvor ein befristetes oder unbefristetes Arbeitsverhältnis bestanden hat. Durch Tarifvertrag kann die Anzahl der Verlängerungen oder die Höchstdauer der Befristung abweichend von Satz 1 festgelegt werden. Im Geltungsbereich eines solchen Tarifvertrages können nicht tarifgebundene Arbeitgeber und Arbeitnehmer die Anwendung der tariflichen Regelungen vereinbaren.
 

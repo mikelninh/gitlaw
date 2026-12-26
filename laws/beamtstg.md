@@ -76,11 +76,21 @@ Für die Rechtsverhältnisse der Beamtinnen auf Zeit und Beamten auf Zeit gelten
 
 (1) In das Beamtenverhältnis darf nur berufen werden, wer
 
-1. Deutsche oder Deutscher im Sinne des Artikels 116 Absatz 1 des Grundgesetzes ist oder die Staatsangehörigkeit a)eines anderen Mitgliedstaates der Europäischen Union oderb)eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oderc)eines Drittstaates, dem die Bundesrepublik Deutschland und die Europäische Union vertraglich einen entsprechenden Anspruch auf Anerkennung von Berufsqualifikationen eingeräumt haben,besitzt, eines anderen Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder eines Drittstaates, dem die Bundesrepublik Deutschland und die Europäische Union vertraglich einen entsprechenden Anspruch auf Anerkennung von Berufsqualifikationen eingeräumt haben,
+1. Deutsche oder Deutscher im Sinne des Artikels 116 Absatz 1 des Grundgesetzes ist oder die Staatsangehörigkeit
+
+a) eines anderen Mitgliedstaates der Europäischen Union oder
+
+b) eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder
+
+c) eines Drittstaates, dem die Bundesrepublik Deutschland und die Europäische Union vertraglich einen entsprechenden Anspruch auf Anerkennung von Berufsqualifikationen eingeräumt haben,
+
+besitzt,
 
 2. die Gewähr dafür bietet, jederzeit für die freiheitliche demokratische Grundordnung im Sinne des Grundgesetzes einzutreten, und
 
 3. die nach Landesrecht vorgeschriebene Befähigung besitzt.
+
+In das Beamtenverhältnis darf nicht berufen werden, wer unveränderliche Merkmale des Erscheinungsbilds aufweist, die mit der Erfüllung der Pflichten nach § 34 Absatz 2 nicht vereinbar sind.
 
 (2) Wenn die Aufgaben es erfordern, darf nur eine Deutsche oder ein Deutscher im Sinne des Artikels 116 Absatz 1 des Grundgesetzes in ein Beamtenverhältnis berufen werden.
 
@@ -130,7 +140,13 @@ Die Ernennung zur Beamtin auf Lebenszeit oder zum Beamten auf Lebenszeit ist nur
 
 2. sie von einer sachlich unzuständigen Behörde ausgesprochen wurde oder
 
-3. zum Zeitpunkt der Ernennung a)nach § 7 Absatz 1 Satz 1 Nummer 1 keine Ernennung erfolgen durfte und keine Ausnahme nach § 7 Abs. 3 zugelassen war,b)nicht die Fähigkeit zur Bekleidung öffentlicher Ämter vorlag oderc)eine ihr zu Grunde liegende Wahl unwirksam ist. nach § 7 Absatz 1 Satz 1 Nummer 1 keine Ernennung erfolgen durfte und keine Ausnahme nach § 7 Abs. 3 zugelassen war, nicht die Fähigkeit zur Bekleidung öffentlicher Ämter vorlag oder eine ihr zu Grunde liegende Wahl unwirksam ist.
+3. zum Zeitpunkt der Ernennung
+
+a) nach § 7 Absatz 1 Satz 1 Nummer 1 keine Ernennung erfolgen durfte und keine Ausnahme nach § 7 Abs. 3 zugelassen war,
+
+b) nicht die Fähigkeit zur Bekleidung öffentlicher Ämter vorlag oder
+
+c) eine ihr zu Grunde liegende Wahl unwirksam ist.
 
 (2) Die Ernennung ist von Anfang an als wirksam anzusehen, wenn
 
@@ -270,6 +286,8 @@ Das Beamtenverhältnis endet durch
 
 5. nach Erreichen der Altersgrenze berufen worden sind.
 
+Im Fall des Satzes 1 Nr. 3 ist § 26 Abs. 2 entsprechend anzuwenden.
+
 (2) Beamtinnen und Beamte können entlassen werden, wenn sie in Fällen des § 7 Abs. 2 die Eigenschaft als Deutsche oder Deutscher im Sinne des Artikels 116 Absatz 1 des Grundgesetzes verlieren.
 
 (3) Beamtinnen auf Probe und Beamte auf Probe können entlassen werden,
@@ -280,6 +298,8 @@ Das Beamtenverhältnis endet durch
 
 3. wenn ihr Aufgabengebiet bei einer Behörde von der Auflösung dieser Behörde oder einer auf landesrechtlicher Vorschrift beruhenden wesentlichen Änderung des Aufbaus oder Verschmelzung dieser Behörde mit einer anderen oder von der Umbildung einer Körperschaft berührt wird und eine andere Verwendung nicht möglich ist.
 
+Im Fall des Satzes 1 Nr. 2 ist § 26 Abs. 2 bei allein mangelnder gesundheitlicher Eignung entsprechend anzuwenden.
+
 (4) Beamtinnen auf Widerruf und Beamte auf Widerruf können jederzeit entlassen werden. Die Gelegenheit zur Beendigung des Vorbereitungsdienstes und zur Ablegung der Prüfung soll gegeben werden.
 
 ### § 24 — Verlust der Beamtenrechte
@@ -289,6 +309,8 @@ Das Beamtenverhältnis endet durch
 1. wegen einer vorsätzlichen Tat zu einer Freiheitsstrafe von mindestens einem Jahr oder
 
 2. wegen einer vorsätzlichen Tat, die nach den Vorschriften über Friedensverrat, Hochverrat und Gefährdung des demokratischen Rechtsstaates, Landesverrat und Gefährdung der äußeren Sicherheit, Volksverhetzung oder, soweit sich die Tat auf eine Diensthandlung im Hauptamt bezieht, Bestechlichkeit, strafbar ist, zu einer Freiheitsstrafe von mindestens sechs Monaten
+
+verurteilt wird, endet das Beamtenverhältnis mit der Rechtskraft des Urteils. Entsprechendes gilt, wenn die Fähigkeit zur Bekleidung öffentlicher Ämter aberkannt wird oder wenn die Beamtin oder der Beamte aufgrund einer Entscheidung des Bundesverfassungsgerichts nach Artikel 18 des Grundgesetzes ein Grundrecht verwirkt hat.
 
 (2) Wird eine Entscheidung, die den Verlust der Beamtenrechte zur Folge hat, in einem Wiederaufnahmeverfahren aufgehoben, gilt das Beamtenverhältnis als nicht unterbrochen.
 
@@ -396,6 +418,8 @@ Die Versetzung in den Ruhestand setzt die Erfüllung einer versorgungsrechtliche
 
 4. Informationen unter den Voraussetzungen des Hinweisgeberschutzgesetzes an eine zuständige Meldestelle weitergegeben oder offengelegt werden.
 
+Im Übrigen bleiben die gesetzlich begründeten Pflichten, geplante Straftaten anzuzeigen und für die Erhaltung der freiheitlichen demokratischen Grundordnung einzutreten, von Absatz 1 unberührt.
+
 (3) Beamtinnen und Beamte dürfen ohne Genehmigung über Angelegenheiten, für die Absatz 1 gilt, weder vor Gericht noch außergerichtlich aussagen oder Erklärungen abgeben. Die Genehmigung erteilt der Dienstherr oder, wenn das Beamtenverhältnis beendet ist, der letzte Dienstherr. Hat sich der Vorgang, der den Gegenstand der Äußerung bildet, bei einem früheren Dienstherrn ereignet, darf die Genehmigung nur mit dessen Zustimmung erteilt werden. Durch Landesrecht kann bestimmt werden, dass an die Stelle des in den Sätzen 2 und 3 genannten jeweiligen Dienstherrn eine andere Stelle tritt.
 
 (4) Die Genehmigung, als Zeugin oder Zeuge auszusagen, darf nur versagt werden, wenn die Aussage dem Wohl des Bundes oder eines deutschen Landes erhebliche Nachteile bereiten oder die Erfüllung öffentlicher Aufgaben ernstlich gefährden oder erheblich erschweren würde. Durch Landesrecht kann bestimmt werden, dass die Verweigerung der Genehmigung zur Aussage vor Untersuchungsausschüssen des Deutschen Bundestages oder der Volksvertretung eines Landes einer Nachprüfung unterzogen werden kann. Die Genehmigung, ein Gutachten zu erstatten, kann versagt werden, wenn die Erstattung den dienstlichen Interessen Nachteile bereiten würde.
@@ -469,6 +493,8 @@ Beamtinnen und Beamte, die vorsätzlich oder grob fahrlässig die ihnen obliegen
 2. den Antrag auf Erlass eines Strafbefehls und
 
 3. die einen Rechtszug abschließende Entscheidung mit Begründung
+
+zu übermitteln. Ist gegen die Entscheidung ein Rechtsmittel eingelegt worden, ist die Entscheidung unter Hinweis auf das eingelegte Rechtsmittel zu übermitteln. Der Erlass und der Vollzug eines Haftbefehls oder eines Unterbringungsbefehls sind mitzuteilen.
 
 (2) In Verfahren wegen fahrlässig begangener Straftaten werden die in Absatz 1 Satz 1 bestimmten Übermittlungen nur vorgenommen, wenn
 
@@ -555,6 +581,8 @@ Ruhestandsbeamtinnen und Ruhestandsbeamte, die die für Bundesbeamtinnen und Bun
 3. Dienstkleidung zu tragen und
 
 4. über die regelmäßige Arbeitszeit hinaus ohne besondere Vergütung Dienst zu tun.
+
+In den Fällen des Satzes 1 Nr. 4 wird für die Mehrbeanspruchung ein Freizeitausgleich nur gewährt, soweit es die dienstlichen Erfordernisse gestatten.
 
 (2) Sind nach Absatz 1 verwendete Beamtinnen und Beamte zum Zeitpunkt des vorgesehenen Eintritts in den Ruhestand nach den §§ 25 und 26 oder des vorgesehenen Ablaufs ihrer Amtszeit wegen Verschleppung, Gefangenschaft oder aus sonstigen mit dem Dienst zusammenhängenden Gründen, die sie nicht zu vertreten haben, dem Einflussbereich des Dienstherrn entzogen, verlängert sich das Dienstverhältnis bis zum Ablauf des auf die Beendigung dieses Zustands folgenden Monats.
 

@@ -11,17 +11,29 @@ Auf Grund des § 187 Absatz 3 Satz 2 des Sechsten Buches Sozialgesetzbuch – Ge
 
 Die auf Grund des vorläufigen Durchschnittsentgelts und des Beitragssatzes für das Jahr 2025 berechneten Faktoren betragen im Jahr 2025
 
-1.
+1. in der allgemeinen Rentenversicherung für die Umrechnung
 
 a)
 
+| von Entgeltpunkten in Beiträge | 9 391,6980, |
+| --- | --- |
+
 b)
 
-2.
+| von Beiträgen, Barwerten, Deckungskapitalien und vergleichbaren Deckungsrücklagen in Entgeltpunkte | 0,0001064770, |
+| --- | --- |
+
+2. in der knappschaftlichen Rentenversicherung für die Umrechnung
 
 a)
 
+| von Entgeltpunkten in Beiträge | 12 471,7710, |
+| --- | --- |
+
 b)
+
+| von Beiträgen in Entgeltpunkte | 0,0000801811. |
+| --- | --- |
 
 ### Schlussformel
 

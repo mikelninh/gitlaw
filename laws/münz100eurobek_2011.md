@@ -17,6 +17,8 @@ Der Entwurf stammt von dem Künstler Wolfgang Reuter aus Köln.
 
 Das Motiv überzeugt durch die Gesamtansicht der Wartburg, dargestellt als vom Wald umgebene Höhenburg mit einem deutlichen Wiedererkennungswert. Ergänzt werden im unteren Teil der Bildseite herausragende Eckdaten und Persönlichkeiten der Wartburggeschichte, die zugleich Teil der Nationalgeschichte ist. Den unteren Abschluss der spannungsvoll gestalteten Bildseite bildet als spielerischer Kontrapunkt ein Ritter zu Pferd, der die ritterliche und höfische Kultur als Element des Mittelalters symbolisiert.
 
+Die Korrespondenz der Bild- und Wertseite entspricht sich im zweitteiligen Bildaufbau in hervorragender Weise. Die Schrift im jeweils unteren Teil ist in der Größe und Klarheit gut lesbar und unterstützt das Motiv. Der Adler ist kraftvoll gestaltet und hat eine würdige Anmutung.
+
 Die Wertseite zeigt einen Adler, den Schriftzug „BUNDESREPUBLIK DEUTSCHLAND“, die zwölf Europasterne, die Wertziffer mit der Euro-Bezeichnung sowie die Jahreszahl „2011“ und – je nach Münzstätte – das Münzzeichen „A“, „D“, „F“, „G“ oder „J“.
 
 Der Münzrand wird geriffelt ausgeführt.
@@ -25,4 +27,11 @@ Der Münzrand wird geriffelt ausgeführt.
 
 ### Schlussformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX)
+
+(Fundstelle: BGBl. I 2011, 2079)
+
+| [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| --- | --- |

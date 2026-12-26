@@ -70,6 +70,8 @@ Auf Grund des § 106 Abs. 4a Satz 9 des Fünften Buches Sozialgesetzbuch - Geset
 
 8. für jedes Kalenderjahr für Zwecke des § 106c Absatz 5 Satz 2 und 3 des Fünften Buches Sozialgesetzbuch einen Bericht über die Anzahl der eröffneten und abgeschlossenen Beratungen, Prüfungen sowie der festgesetzten Maßnahmen zu erstellen. Dieser Bericht ist bis zum 15. Februar des Folgejahres den Ausschüssen vorzulegen.
 
+Die Vorlagen nach Satz 1 Nr. 1 können entweder in Papierform oder im Wege der elektronischen Datenübertragung oder maschinell verwertbar auf Datenträgern übermittelt werden. Die in § 2 Abs. 3 Satz 3 genannten Vertragspartner erhalten eine Ausfertigung des Berichtes nach Nummer 8.
+
 (2) (weggefallen)
 
 (3) Die Mitarbeiter der Prüfungsstelle sind ausschließlich dem Ausschuss sowie dem Leiter der Prüfungsstelle gegenüber fachlich weisungsgebunden. In sonstigen Angelegenheiten ist Einvernehmen mit der Organisation, bei der die Prüfungsstelle errichtet ist, herzustellen.

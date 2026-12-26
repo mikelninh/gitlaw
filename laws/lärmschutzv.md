@@ -26,7 +26,13 @@ Auf Grund des § 32 Abs. 1 Satz 1 Nr. 15 und Satz 5 des Luftverkehrsgesetzes in 
 
 1. weitere Landeplätze den Einschränkungen nach § 1 unterwerfen;
 
-2. zusätzliche Einschränkungen für propellergetriebene Flugzeuge und Motorsegler an den Landeplätzen einführen, insbesonderea)die zeitlichen Einschränkungen nach § 1 Abs. 1 und 2 ausdehnen, b)den Flugbetrieb von im Inland zum Verkehr zugelassenen propellergetriebenen Flugzeugen und Motorseglern auf diejenigen Luftfahrzeuge beschränken, für die ein Lärmzeugnis erteilt worden ist, aus dem die Einhaltung der Lärmgrenzwerte nach Anlage 2 ersichtlich ist. die zeitlichen Einschränkungen nach § 1 Abs. 1 und 2 ausdehnen, den Flugbetrieb von im Inland zum Verkehr zugelassenen propellergetriebenen Flugzeugen und Motorseglern auf diejenigen Luftfahrzeuge beschränken, für die ein Lärmzeugnis erteilt worden ist, aus dem die Einhaltung der Lärmgrenzwerte nach Anlage 2 ersichtlich ist.
+2. zusätzliche Einschränkungen für propellergetriebene Flugzeuge und Motorsegler an den Landeplätzen einführen, insbesondere
+
+a) die zeitlichen Einschränkungen nach § 1 Abs. 1 und 2 ausdehnen,
+
+b) den Flugbetrieb von im Inland zum Verkehr zugelassenen propellergetriebenen Flugzeugen und Motorseglern auf diejenigen Luftfahrzeuge beschränken, für die ein Lärmzeugnis erteilt worden ist, aus dem die Einhaltung der Lärmgrenzwerte nach Anlage 2 ersichtlich ist.
+
+Starts und Landungen von propellergetriebenen Flugzeugen und Motorseglern sind untersagt, soweit Einschränkungen nach Satz 1 angeordnet sind.
 
 (2) Die zuständigen Luftfahrtbehörden der Länder können im Einzelfall oder allgemein Ausnahmen von den zeitlichen Einschränkungen nach § 1 erteilen für Flüge:
 
@@ -74,6 +80,8 @@ Ordnungswidrig im Sinne des § 58 Abs. 1 Nr. 10 des Luftverkehrsgesetzes handelt
 
 3. für den Einsatz im Segelflugzeugschlepp und im Fallschirmspringerabsatz an Samstagnachmittagen
 
+werden für einen Zeitraum von bis zu einem Jahr nach Inkrafttreten dieser Verordnung von den zeitlichen Einschränkungen nach den §§ 1 und 2 Abs. 1 Nr. 2 Buchstabe a dieser Verordnung freigestellt, wenn für das Flugzeug oder den Motorsegler ein Lärmzeugnis oder eine ihm entsprechende Urkunde nach § 1 Abs. 2 erteilt ist.
+
 (2) Soweit innerhalb eines Zeitraumes von bis zu zwei Jahren nach Inkrafttreten dieser Verordnung Maßnahmen zur Erfüllung der erhöhten Schallschutzanforderungen nach § 4 in Auftrag gegeben und vom Halter oder Eigentümer durch Vorlage einer schriftlichen Auftragsbestätigung nachgewiesen werden, stellen die zuständigen Landesbehörden auf Antrag propellergetriebene Flugzeuge und Motorsegler
 
 1. mit einer höchstzulässigen Startmasse von mehr als 2.000 kg,
@@ -81,6 +89,8 @@ Ordnungswidrig im Sinne des § 58 Abs. 1 Nr. 10 des Luftverkehrsgesetzes handelt
 2. für den gewerblichen Einsatz mit einer höchstzulässigen Startmasse von bis zu 2.000 kg,
 
 3. für den Einsatz im Segelflugzeugschlepp und im Fallschirmspringerabsatz an Samstagnachmittagen
+
+für einen Zeitraum von bis zu vier Jahren nach Inkrafttreten dieser Verordnung von den zeitlichen Einschränkungen nach den §§ 1 und 2 Abs. 1 Nr. 2 Buchstabe a frei.
 
 (3) Eine Freistellung nach Absatz 2 kann für einen oder mehrere der unter § 1 Abs. 1 oder § 2 Abs. 1 Nr. 1 fallenden Landeplätze erfolgen.
 
@@ -94,4 +104,42 @@ Der Bundesrat hat zugestimmt.
 
 ### Anlage 1 — (zu § 1 Abs. 2 Satz 3)
 
+| (Fundstelle des Originaltextes: BGBl. I 1999, 37) |  |  |
+| --- | --- | --- |
+| Kapitel 6 - Flugzeuge: (nicht im Inland verkehrszugelassen) |  |  |
+| Höchstzulässige Startmasse (kg) | Lärmgrenzwert (dB(A)) |  |
+| 1.500 oder mehr | 80 |  |
+| 600 oder weniger | 68 |  |
+| Der Lärmgrenzwert erhöht sich linear von 600 kg bis 1.500 kg höchstzulässiger Startmasse und läßt sich wie folgt berechnen: |  |  |
+| L(tief)grenz = 68 + (M-600) | 4 | (dB(A)) |
+| --- |  |  |
+| 300 |  |  |
+| M = höchstzulässige Startmasse in kg. |  |  |
+| Kapitel 10 - Flugzeuge: (nicht im Inland verkehrszugelassen) |  |  |
+| Höchstzulässige Startmasse (kg) | Lärmgrenzwert (dB(A)) |  |
+| 1.400 bis 9.000 | 88 |  |
+| 600 oder weniger | 76 |  |
+| Der Lärmgrenzwert erhöht sich linear von 600 kg bis 1.400 kg höchstzulässiger Startmasse mit dem Logarithmus der Startmasse und läßt sich wie folgt berechnen: |  |  |
+| L(tief)grenz = 83.23 + 32.67 log M (dB(A)) |  |  |
+| M = höchstzulässige Startmasse in 1.000 kg. |  |  |
+
 ### Anlage 2 — (zu § 2 Abs. 1 Nr. 2 Buchstabe b, § 4 Abs. 2 und 3)
+
+| Fundstelle des Originaltextes: BGBl. I 1999, 38 |  |  |
+| --- | --- | --- |
+| Kapitel 6 - Flugzeuge: |  |  |
+| Höchstzulässige Startmasse (kg) | Lärmgrenzwert (dB(A)) |  |
+| 1.500 oder mehr | 76 |  |
+| 600 oder weniger | 64 |  |
+| Der Lärmgrenzwert erhöht sich linear von 600 kg bis 1.500 kg höchstzulässiger Startmasse und läßt sich wie folgt berechnen: |  |  |
+| L(tief)grenz = 64 + (M-600) | 4 | (dB(A)) |
+| --- |  |  |
+| 300 |  |  |
+| M = höchstzulässige Startmasse in kg. |  |  |
+| Kapitel 10 - Flugzeuge: |  |  |
+| Höchstzulässige Startmasse (kg) | Lärmgrenzwert (dB(A)) |  |
+| 1.500 bis 9.000 | 85 |  |
+| 500 oder weniger | 68 |  |
+| Der Lärmgrenzwert erhöht sich linear von 500 kg bis 1.500 kg höchstzulässiger Startmasse und läßt sich wie folgt berechnen: |  |  |
+| L(tief)grenz = 68 + (M-500) 0.017 (dB(A)) |  |  |
+| M = höchstzulässige Startmasse in kg. |  |  |

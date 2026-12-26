@@ -50,8 +50,7 @@ Auf Grund des § 27 des Gesetzes zur Regelung des Rechts der Allgemeinen Geschä
 
 (4) Stellt der Kunde Anforderungen an die Wärmelieferung und an die Beschaffenheit des Wärmeträgers, die über die vorgenannten Verpflichtungen hinausgehen, so obliegt es ihm selbst, entsprechende Vorkehrungen zu treffen.
 
-### § 5 — Umfang der Versorgung, Benachrichtigung bei
-Versorgungsunterbrechungen
+### § 5 — Umfang der Versorgung, Benachrichtigung bei Versorgungsunterbrechungen
 
 (1) Das Fernwärmeversorgungsunternehmen ist verpflichtet, Wärme im vereinbarten Umfang jederzeit an der Übergabestelle zur Verfügung zu stellen. Dies gilt nicht,
 
@@ -76,6 +75,8 @@ Versorgungsunterbrechungen
 2. der Beschädigung einer Sache, es sei denn, daß der Schaden weder durch Vorsatz noch durch grobe Fahrlässigkeit des Unternehmens oder eines Erfüllungs- oder Verrichtungsgehilfen verursacht worden ist,
 
 3. eines Vermögensschadens, es sei denn, daß dieser weder durch Vorsatz noch durch grobe Fahrlässigkeit des Inhabers des Unternehmens oder eines vertretungsberechtigten Organs oder Gesellschafters verursacht worden ist.
+
+§ 831 Abs. 1 Satz 2 des Bürgerlichen Gesetzbuches ist nur bei vorsätzlichem Handeln von Verrichtungsgehilfen anzuwenden.
 
 (2) Absatz 1 ist auch auf Ansprüche von Kunden anzuwenden, die diese gegen ein drittes Fernwärmeversorgungsunternehmen aus unerlaubter Handlung geltend machen. Das Fernwärmeversorgungsunternehmen ist verpflichtet, seinen Kunden auf Verlangen über die mit der Schadensverursachung durch ein drittes Unternehmen zusammenhängenden Tatsachen insoweit Auskunft zu geben, als sie ihm bekannt sind oder von ihm in zumutbarer Weise aufgeklärt werden können und ihre Kenntnis zur Geltendmachung des Schadensersatzes erforderlich ist.
 
@@ -135,6 +136,8 @@ Versorgungsunterbrechungen
 
 2. die Veränderungen des Hausanschlusses, die durch eine Änderung oder Erweiterung seiner Anlage erforderlich oder aus anderen Gründen von ihm veranlaßt werden,
 
+zu verlangen. Die Kosten können pauschal berechnet werden. § 18 Abs. 5 Satz 1 bleibt unberührt.
+
 (6) Kommen innerhalb von fünf Jahren nach Herstellung des Hausanschlusses weitere Anschlüsse hinzu und wird der Hausanschluß dadurch teilweise zum Bestandteil des Verteilungsnetzes, so hat das Fernwärmeversorgungsunternehmen die Kosten neu aufzuteilen und dem Anschlußnehmer den etwa zuviel gezahlten Betrag zu erstatten.
 
 (7) Jede Beschädigung des Hausanschlusses, insbesondere das Undichtwerden von Leitungen sowie sonstige Störungen sind dem Fernwärmeversorgungsunternehmen unverzüglich mitzuteilen.
@@ -173,8 +176,7 @@ Versorgungsunterbrechungen
 
 (3) Durch Vornahme oder Unterlassung der Überprüfung der Anlage sowie durch deren Anschluß an das Verteilungsnetz übernimmt das Fernwärmeversorgungsunternehmen keine Haftung für die Mängelfreiheit der Anlage. Dies gilt nicht, wenn es bei einer Überprüfung Mängel festgestellt hat, die eine Gefahr für Leib oder Leben darstellen.
 
-### § 15 — Betrieb, Erweiterung und Änderung von Kundenanlage und
-Verbrauchseinrichtungen, Mitteilungspflichten
+### § 15 — Betrieb, Erweiterung und Änderung von Kundenanlage und Verbrauchseinrichtungen, Mitteilungspflichten
 
 (1) Anlage und Verbrauchseinrichtungen sind so zu betreiben, daß Störungen anderer Kunden und störende Rückwirkungen auf Einrichtungen des Fernwärmeversorgungsunternehmens oder Dritter ausgeschlossen sind.
 
@@ -197,6 +199,8 @@ Der Kunde hat nach vorheriger Benachrichtigung dem mit einem Ausweis versehenen 
 1. an einem Hausanschluss, von dem aus mehrere Kunden versorgt werden, oder
 
 2. an einer sonstigen verbrauchsnah gelegenen Stelle für einzelne Gebäudegruppen, die vor dem 1. April 1980 an das Verteilungsnetz angeschlossen worden sind.
+
+Das Unternehmen bestimmt das jeweils anzuwendende Verfahren; dabei ist es berechtigt, dieses während der Vertragslaufzeit zu ändern.
 
 (2) Das Fernwärmeversorgungsunternehmen hat dafür Sorge zu tragen, daß eine einwandfreie Anwendung der in Absatz 1 genannten Verfahren gewährleistet ist. Es bestimmt Art, Zahl und Größe sowie Anbringungsort von Meß- und Regeleinrichtungen. Ebenso ist die Lieferung, Anbringung, Überwachung, Unterhaltung und Entfernung der Meß- und Regeleinrichtungen Aufgabe des Unternehmens. Es hat den Kunden und den Anschlußnehmer anzuhören und deren berechtigte Interessen zu wahren. Es ist verpflichtet, auf Verlangen des Kunden oder des Hauseigentümers Meß- oder Regeleinrichtungen zu verlegen, wenn dies ohne Beeinträchtigung einer einwandfreien Messung oder Regelung möglich ist.
 
@@ -362,4 +366,16 @@ Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes in Verbindung
 
 ### Schlußformel
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel V Sachgebiet D Abschnitt III
+Der Bundesminister für Wirtschaft
+
+### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel V Sachgebiet D Abschnitt III (BGBl. II 1990, 889, 1008) - Maßgaben für das beigetretene Gebiet (Art. 3 EinigVtr) -
+
+Abschnitt III Bundesrecht tritt in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft: ... Verordnung über Allgemeine Bedingungen für die Versorgung mit Fernwärme vom 20. Juni 1980 (BGBl. I S. 742), geändert durch Artikel 4 der Verordnung vom 19. Januar 1989 (BGBl. I S. 109), mit folgenden Maßgaben:
+
+a) Für am Tage des Wirksamwerdens des Beitritts bestehende Versorgungsverträge sind die Fernwärmeversorgungsunternehmen von der Verpflichtung nach § 2 Abs. 1 Satz 2 bis zum 30. Juni 1992 befreit.
+
+b) Abweichend von § 10 Abs. 4 bleibt das am Tage des Wirksamwerdens des Beitritts bestehende Eigentum eines Kunden an einem Hausanschluß, den er auf eigene Kosten errichtet oder erweitert hat, bestehen, solange er das Eigentum nicht auf das Fernwärmeversorgungsunternehmen überträgt.
+
+c) Die §§ 18 bis 21 finden keine Anwendung, so weit bei Kunden am Tage des Wirksamwerdens des Beitritts keine Meßeinrichtungen für die verbrauchte Wärmemenge vorhanden sind. Meßeinrichtungen sind nachträglich einzubauen, es sei denn, daß dies auch unter Berücksichtigung des Ziels der rationellen und sparsamen Wärmeverwendung wirtschaftlich nicht vertretbar ist.
+
+d) Für die am Tage des Wirksamwerdens des Beitritts bestehenden Verträge finden die §§ 45 und 47 der Energieverordnung der Deutschen Demokratischen Republik (EnVO) vom 1. Juni 1988 (GBl. I Nr. 10 S. 89), zuletzt geändert durch die Verordnung vom 25. Juli 1990 zur Änderung der Energieverordnung (GBl. I Nr. 46 S. 812), sowie der dazu ergangenen Durchführungsbestimmungen bis zum 30. Juni 1992 weiter Anwendung, soweit nicht durch Vertrag abweichende Regelungen vereinbart werden, bei denen die Vorschriften dieser Verordnung einzuhalten sind.

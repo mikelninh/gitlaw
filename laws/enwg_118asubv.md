@@ -2,7 +2,7 @@
 
 **Abkürzung:** EnWG§118aSubV
 **Ausfertigungsdatum:** 2022-11-07
-**Stand:** Die V tritt gem. § 2 Satz 2 mit Ablauf des 31.12.2027 außer Kraft
+**Hinweis:** Die V tritt gem. § 2 Satz 2 mit Ablauf des 31.12.2027 außer Kraft
 
 ---
 

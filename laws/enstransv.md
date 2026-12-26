@@ -34,6 +34,8 @@
 
 3. die Steuerentlastungen,
 
+die aufgrund des Energiesteuer- oder des Stromsteuergesetzes gewährt werden und zugleich staatliche Beihilfen im Sinne des Artikels 107 des AEUV darstellen. Steuerbegünstigungen nach Satz 1 sind der Anlage zu dieser Verordnung zu entnehmen. Das Bundesministerium der Finanzen veröffentlicht bei Änderungen der Anlage eine Übersicht der betroffenen Vorschriften des Energiesteuer- und des Stromsteuerrechts jeweils gesondert im Bundesanzeiger und im Internet auf den Seiten der Zollverwaltung unter zoll.de.
+
 (2) Begünstigt im Sinne dieser Verordnung ist, wer eine Steuerbegünstigung im Sinne des Absatzes 1 in Anspruch nimmt.
 
 (3) Einzelbeihilfe im Sinne dieser Verordnung ist jede Regelung des Energiesteuer- oder des Stromsteuergesetzes, die
@@ -242,10 +244,50 @@ Die sich aus dieser Verordnung ergebenden Verpflichtungen gelten für Steuerbeg�
 
 ### Anlage — (zu § 2 Absatz 1)
 
+(Fundstelle: BGBl. 2025 I Nr. 340, 33 – 34)
+
 Steuerbegünstigungen im Sinne dieser Verordnung sind
 
-1. die Steuerbefreiungen nach a)§ 28 Absatz 2 des Energiesteuergesetzes,b)§ 9 Absatz 1 Nummer 1 des Stromsteuergesetzes undc)§ 9 Absatz 1 Nummer 3 des Stromsteuergesetzes; § 28 Absatz 2 des Energiesteuergesetzes, § 9 Absatz 1 Nummer 1 des Stromsteuergesetzes und § 9 Absatz 1 Nummer 3 des Stromsteuergesetzes;
+1. die Steuerbefreiungen nach
 
-2. die Steuerermäßigungen nach a)den §§ 3 und 3a des Energiesteuergesetzes,b)§ 9 Absatz 2 des Stromsteuergesetzes undc)§ 9 Absatz 3 des Stromsteuergesetzes; den §§ 3 und 3a des Energiesteuergesetzes, § 9 Absatz 2 des Stromsteuergesetzes und § 9 Absatz 3 des Stromsteuergesetzes;
+a) § 28 Absatz 2 des Energiesteuergesetzes,
 
-3. die Steuerentlastungen nach a)§ 47a des Energiesteuergesetzes,b)§ 53a Absatz 1 und 4 des Energiesteuergesetzes,c)§ 53a Absatz 6 des Energiesteuergesetzes,d)§ 54 des Energiesteuergesetzes,e)§ 55 des Energiesteuergesetzes,f)§ 56 des Energiesteuergesetzes,g)§ 57 des Energiesteuergesetzes,h)§ 9b des Stromsteuergesetzes,i)§ 9c des Stromsteuergesetzes,j)§ 10 des Stromsteuergesetzes,k)§ 12c der Stromsteuer-Durchführungsverordnung,l)§ 12d der Stromsteuer-Durchführungsverordnung undm)§ 14a der Stromsteuer-Durchführungsverordnung. § 47a des Energiesteuergesetzes, § 53a Absatz 1 und 4 des Energiesteuergesetzes, § 53a Absatz 6 des Energiesteuergesetzes, § 54 des Energiesteuergesetzes, § 55 des Energiesteuergesetzes, § 56 des Energiesteuergesetzes, § 57 des Energiesteuergesetzes, § 9b des Stromsteuergesetzes, § 9c des Stromsteuergesetzes, § 10 des Stromsteuergesetzes, § 12c der Stromsteuer-Durchführungsverordnung, § 12d der Stromsteuer-Durchführungsverordnung und § 14a der Stromsteuer-Durchführungsverordnung.
+b) § 9 Absatz 1 Nummer 1 des Stromsteuergesetzes und
+
+c) § 9 Absatz 1 Nummer 3 des Stromsteuergesetzes;
+
+2. die Steuerermäßigungen nach
+
+a) den §§ 3 und 3a des Energiesteuergesetzes,
+
+b) § 9 Absatz 2 des Stromsteuergesetzes und
+
+c) § 9 Absatz 3 des Stromsteuergesetzes;
+
+3. die Steuerentlastungen nach
+
+a) § 47a des Energiesteuergesetzes,
+
+b) § 53a Absatz 1 und 4 des Energiesteuergesetzes,
+
+c) § 53a Absatz 6 des Energiesteuergesetzes,
+
+d) § 54 des Energiesteuergesetzes,
+
+e) § 55 des Energiesteuergesetzes,
+
+f) § 56 des Energiesteuergesetzes,
+
+g) § 57 des Energiesteuergesetzes,
+
+h) § 9b des Stromsteuergesetzes,
+
+i) § 9c des Stromsteuergesetzes,
+
+j) § 10 des Stromsteuergesetzes,
+
+k) § 12c der Stromsteuer-Durchführungsverordnung,
+
+l) § 12d der Stromsteuer-Durchführungsverordnung und
+
+m) § 14a der Stromsteuer-Durchführungsverordnung.

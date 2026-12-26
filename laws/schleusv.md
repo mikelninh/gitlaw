@@ -16,25 +16,106 @@ Auf Grund des § 46 Nr. 1 des Bundeswasserstraßengesetzes (WaStrG) in der Fassu
 
 (2) Die Schleusenbereiche werden begrenzt:
 
-1. Brunsbüttel landseitig durch Umzäunungen oder Hinweisschilder, wasserseitig östlich durch die Verbindungslinie vom Anleger Kreystraße über die Köpfe der Schleusenleitwerke bis zur Hafengrenze des Südkais, westlich durch die Verbindungslinie der Einfahrtsfeuer,
+1. Brunsbüttel
 
-2. Kiel-Holtenau landseitig durch Umzäunungen oder Hinweisschilder, wasserseitig östlich durch die Verbindungslinie der Einfahrtsfeuer und die Grenzen des Schutz- und Sicherheitshafens Kiel-Holtenau, westlich durch die Verbindungslinie von der westlichen Ecke des Entwässerungskanals über den Kopf des südlichen Leitwerkes der Neuen Schleusen zum Südufer,
+landseitig durch Umzäunungen oder Hinweisschilder,
 
-3. Strohbrück landseitig durch Umzäunungen oder Hinweisschilder, wasserseitig südlich durch eine Verbindungslinie vom Schreibpegel rechtwinklig zum gegenüberliegenden Ufer, nördlich durch eine Linie in Fortsetzung der geraden Uferlinie des Nord-Ostsee-Kanals,
+wasserseitig östlich durch die Verbindungslinie vom Anleger Kreystraße über die Köpfe der Schleusenleitwerke bis zur Hafengrenze des Südkais, westlich durch die Verbindungslinie der Einfahrtsfeuer,
 
-4. Gieselau landseitig durch Umzäunungen oder Hinweisschilder, wasserseitig nördlich und südlich durch Verbindungslinien von Ufer zu Ufer in Höhe der Köpfe der Leitwerke; ausgenommen ist die Straßenbrücke,
+2. Kiel-Holtenau
 
-5. Lexfähr landseitig durch Umzäunungen oder Hinweisschilder, wasserseitig östlich und westlich durch Verbindungslinien von Ufer zu Ufer in Höhe der Köpfe der Leitwerke. Ausgenommen ist die Straßenbrücke,
+landseitig durch Umzäunungen oder Hinweisschilder,
 
-6. Nordfeld landseitig durch Umzäunungen oder Hinweisschilder, wasserseitig östlich und westlich durch Verbindungslinien geradlinig vom Nordufer über die Köpfe der Leitwerke bis zum Ende der Steinböschungen,
+wasserseitig östlich durch die Verbindungslinie der Einfahrtsfeuer und die Grenzen des Schutz- und Sicherheitshafens Kiel-Holtenau, westlich durch die Verbindungslinie von der westlichen Ecke des Entwässerungskanals über den Kopf des südlichen Leitwerkes der Neuen Schleusen zum Südufer,
 
-7. Eider-Sperrwerk landseitig durch Umzäunungen oder Hinweisschilder, wasserseitig östlich durch die Verbindungslinie von der am Nordufer gekennzeichneten Schleusengrenze bis zum Kopf des Leitdammes Süd, westlich durch die Verbindungslinie vom Kopfdalben des Leitdammes Nord bis zum Kopf des Leitdammes Süd; ausgenommen ist die Landesstraße.
+3. Strohbrück
+
+landseitig durch Umzäunungen oder Hinweisschilder,
+
+wasserseitig südlich durch eine Verbindungslinie vom Schreibpegel rechtwinklig zum gegenüberliegenden Ufer,
+
+nördlich durch eine Linie in Fortsetzung der geraden Uferlinie des Nord-Ostsee-Kanals,
+
+4. Gieselau
+
+landseitig durch Umzäunungen oder Hinweisschilder,
+
+wasserseitig nördlich und südlich durch Verbindungslinien von Ufer zu Ufer in Höhe der Köpfe der Leitwerke; ausgenommen ist die Straßenbrücke,
+
+5. Lexfähr
+
+landseitig durch Umzäunungen oder Hinweisschilder,
+
+wasserseitig östlich und westlich durch Verbindungslinien von Ufer zu Ufer in Höhe der Köpfe der Leitwerke. Ausgenommen ist die Straßenbrücke,
+
+6. Nordfeld
+
+landseitig durch Umzäunungen oder Hinweisschilder,
+
+wasserseitig östlich und westlich durch Verbindungslinien geradlinig vom Nordufer über die Köpfe der Leitwerke bis zum Ende der Steinböschungen,
+
+7. Eider-Sperrwerk
+
+landseitig durch Umzäunungen oder Hinweisschilder,
+
+wasserseitig östlich durch die Verbindungslinie von der am Nordufer gekennzeichneten Schleusengrenze bis zum Kopf des Leitdammes Süd,
+
+westlich durch die Verbindungslinie vom Kopfdalben des Leitdammes Nord bis zum Kopf des Leitdammes Süd; ausgenommen ist die Landesstraße.
 
 ### § 2 — Betriebszeiten
 
 (1) Die Schleusen haben folgende Betriebszeiten:
 
 1. Brunsbüttel, Kiel-Holtenau und Eider-Sperrwerk täglich von 00.00 bis 24.00 Uhr,
+
+| 2. | Gieselau |  |
+| --- | --- | --- |
+|  | Vom 1. April bis 31. Oktober montags bis freitags | von 8.00 bis 13.00 Uhr und 14.00 bis 18.00 Uhr |
+| sonnabends, sonn- und feiertags | von 8.00 bis 12.00 Uhr und 14.00 bis 19.00 Uhr |  |
+| Vom 1. November bis 31. März montags bis freitags | von 8.00 bis 13.00 Uhr und 14.00 bis 17.00 Uhr |  |
+| sonnabends, sonn- und feiertags sowie 24. und 31. Dezember | von 8.00 bis 12.00 Uhr |  |
+|  | nur nach vorheriger Anmeldung bei der Schleusenaufsicht (Tel. 04332/995910), |  |
+| 3. | Lexfähr |  |
+|  | Vom 1. April bis 31. Oktober |  |
+| montags bis donnerstags | von 8.00 bis 18.00 Uhr |  |
+| freitags bis sonntags | von 8.00 bis 19.00 Uhr |  |
+| vom 1. November bis 31. März |  |  |
+| montags bis sonnabends | von 8.00 bis 17.00 Uhr |  |
+| sonn- und feiertags sowie |  |  |
+| 24. und 31. Dezember | von 8.00 bis 12.00 Uhr, |  |
+| 4. | Nordfeld |  |
+|  | vom 1. April bis 31. Oktober |  |
+| montags bis sonntags | von 6.00 bis 19.00 Uhr |  |
+| vom 1. November bis 31. März |  |  |
+| montags bis sonnabends | von 8.00 bis 17.00 Uhr |  |
+| sonn- und feiertags sowie |  |  |
+| 24. und 31. Dezember | von 8.00 bis 12.00 Uhr, |  |
+| 5. | Strohbrück |  |
+|  | Vom 1. Mai bis 30. September |  |
+| montags, mittwochs und freitags | von 8.00 bis 12.00 Uhr und 14.00 bis 18.00 Uhr |  |
+| sonnabends, sonn- und feiertags | von 8.00 bis 18.00 Uhr |  |
+| Vom 1. Oktober bis 30. April |  |  |
+| montags bis donnerstags | von 8.00 bis 15.00 Uhr |  |
+| und freitags | von 8.00 bis 12.00 Uhr |  |
+|  | jeweils nur nach vorheriger Anmeldung, die mindestens 24 Stunden vorher beim Außenbezirk Rendsburg des Wasser- und Schifffahrtsamtes Kiel-Holtenau (Tel. 04331/594151) zu erfolgen hat. |  |
+
+(2) Von den Schleusenbetriebszeiten kann aus Gründen des Verkehrsbedarfs oder wegen betrieblicher Erfordernisse vorübergehend abgewichen werden. Diese Änderungen werden für die Schleusen
+
+| 1. | Brunsbüttel und Gieselau durch das Wasser- und Schifffahrtsamt Brunsbüttel |
+| --- | --- |
+|  | Alte Zentrale 4 |
+| 25541 Brunsbüttel |  |
+| Tel. 04852/885-0 | Fax 04852/885-408 |
+| 2. | Kiel-Holtenau und Strohbrück durch das Wasser- und Schifffahrtsamt Kiel-Holtenau |
+|  | Schleuseninsel 2 |
+| 24159 Kiel-Holtenau |  |
+| Tel. 0431/3603-0 | Fax 0431/3603-414 |
+| 3. | Eider-Sperrwerk, Lexfähr und Nordfeld durch das Wasser- und Schifffahrtsamt Tönning |
+|  | Am Hafen 40 |
+| 25832 Tönning |  |
+| Tel. 04861/615-0 | Fax 04861/615-325 |
+
+in den Bekanntmachungen für Seefahrer (BfS) veröffentlicht. Bei besonderen Erfordernissen kann für die Berufsschifffahrt bei den Schleusen Lexfähr, Nordfeld und Strohbrück von den Schleusenbetriebszeiten abgewichen werden, wenn dies vorher während der Betriebszeit für die Schleusen Lexfähr und Nordfeld bei der Schleusenaufsicht und für die Schleuse Strohbrück beim Außenbezirk Rendsburg des Wasser- und Schifffahrtsamtes Kiel-Holtenau angemeldet worden ist.
 
 ### § 3 — Verhalten in den Schleusenbereichen
 
@@ -98,11 +179,17 @@ Auf Grund des § 46 Nr. 1 des Bundeswasserstraßengesetzes (WaStrG) in der Fassu
 
 (1) Die in den Schleusenbereichen Brunsbüttel und Kiel-Holtenau gelegenen Liegestellen werden begrenzt:
 
-1. Liegestellen Brunsbüttel im Norden und Westen durch das Ufer, im Osten durch die Verbindungslinie vom Enddalben des nördlichen Leitwerkes der Neuen Schleuse bis zum östlichen Endpunkt des Brückensteges und von dort rechtwinklig zum Ufer, im Süden durch das nördliche Leitwerk der Neuen Schleuse.
+1. Liegestellen Brunsbüttel
 
-2. Ausweich-Liegestellen im Binnenhafen Brunsbüttel (bei Kanal-km 2,7) im Norden durch das Ufer, im Osten durch die Verbindungslinie vom Dalben Nr. 36 rechtwinklig zum Ufer, im Süden durch die Verbindungslinie vom Dalben Nr. 28 bis Dalben Nr. 36, im Westen durch die Verbindungslinie vom Dalben Nr. 28 rechtwinklig zum Ufer.
+im Norden und Westen durch das Ufer, im Osten durch die Verbindungslinie vom Enddalben des nördlichen Leitwerkes der Neuen Schleuse bis zum östlichen Endpunkt des Brückensteges und von dort rechtwinklig zum Ufer, im Süden durch das nördliche Leitwerk der Neuen Schleuse.
 
-3. Liegestellen Kiel-Holtenau im Norden durch die Absperrung an der Kanalstraße, im Osten und Westen durch Verbindungslinien von den Endpunkten des Außensteges über die Endpunkte des Innensteges rechtwinklig zum Ufer, im Süden durch die Außenkante des Außensteges mit der davorliegenden Wasserfläche in einem rechtwinkligen Abstand von 20 Meter.
+2. Ausweich-Liegestellen im Binnenhafen Brunsbüttel (bei Kanal-km 2,7)
+
+im Norden durch das Ufer, im Osten durch die Verbindungslinie vom Dalben Nr. 36 rechtwinklig zum Ufer, im Süden durch die Verbindungslinie vom Dalben Nr. 28 bis Dalben Nr. 36, im Westen durch die Verbindungslinie vom Dalben Nr. 28 rechtwinklig zum Ufer.
+
+3. Liegestellen Kiel-Holtenau
+
+im Norden durch die Absperrung an der Kanalstraße, im Osten und Westen durch Verbindungslinien von den Endpunkten des Außensteges über die Endpunkte des Innensteges rechtwinklig zum Ufer, im Süden durch die Außenkante des Außensteges mit der davorliegenden Wasserfläche in einem rechtwinkligen Abstand von 20 Meter.
 
 (2) Die Liegestellen sind nur für Sportfahrzeuge zugelassen, die den Nord-Ostsee-Kanal befahren wollen oder befahren haben. Die Benutzung der Liegestellen darf vier Tage nicht überschreiten. Die Ausweich-Liegestellen im Binnenhafen Brunsbüttel dürfen von Sportfahrzeugen nur bei Überfüllung der Liegestellen Brunsbüttel und nur für eine Übernachtung genutzt werden. Die Außenliegestellen am Außensteg in Kiel-Holtenau sowie andere Liegestellen außerhalb der vorgenannten Grenzen dürfen von Sportfahrzeugen nicht benutzt werden.
 

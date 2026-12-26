@@ -1,5 +1,4 @@
-# Verordnung zur Übertragung des Vermögens der Staatsbank Berlin auf die
-Kreditanstalt für Wiederaufbau
+# Verordnung zur Übertragung des Vermögens der Staatsbank Berlin auf die Kreditanstalt für Wiederaufbau
 
 **Abkürzung:** KredAnstWiAÜV
 **Ausfertigungsdatum:** 1994-09-13

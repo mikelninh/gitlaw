@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5
-Deutschen Mark (Gedenkmünze Gotthold Ephraim Lessing)
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5 Deutschen Mark (Gedenkmünze Gotthold Ephraim Lessing)
 
 **Abkürzung:** Münz5DMBek 1981-05
 **Ausfertigungsdatum:** 1981-05-13
@@ -16,9 +15,21 @@ Deutschen Mark (Gedenkmünze Gotthold Ephraim Lessing)
 
 (4) Das Gepräge auf beiden Seiten ist erhaben und wird von einem schützenden glatten Randstab umgeben.
 
+(5) Die Bildseite zeigt das Silhouettenporträt Lessings, darunter den fein gegliederten Namenszug des Dichters und die Umschrift:
+
+"GOTTHOLD EPHRAIM LESSING . 1729 - 1781".
+
+(6) Die Wertseite trägt einen Adler und die Umschrift:
+
+"BUNDESREPUBLIK . DEUTSCHLAND .
+
+5 DEUTSCHE MARK 1981".
+
 (7) Die in "19" und "81" geteilte Jahreszahl ist beiderseits der Wertziffer 5 angebracht. Das Münzzeichen "J" der Hamburgischen Münze befindet sich im Bogen der Wertziffer 5.
 
 (8) Der glatte Münzrand enthält die vertiefte Inschrift:
+
+"SIEH ÜBERALL MIT DEINEN EIGENEN AUGEN".
 
 (9) Zwischen Ende und Anfang der Randschrift ist ein doppelblättriges Eichenblattornament mit zwei Eicheln eingeprägt.
 
@@ -28,4 +39,10 @@ Deutschen Mark (Gedenkmünze Gotthold Ephraim Lessing)
 
 ### Schlußformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Inhalt: nicht darstellbare Abbildung)
+
+Fundstelle: BGBl I 1981, 535

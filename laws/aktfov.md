@@ -12,6 +12,12 @@ Auf Grund des § 127a Abs. 5 des Aktiengesetzes, der durch Artikel 1 Nr. 7 des G
 
 ### § 1 — Einrichtung des Aktionärsforums
 
+(1) Das Aktionärsforum ist Teil des Bundesanzeigers und ist jedenfalls über die Internetseiten
+
+www.bundesanzeiger.de, www.unternehmensregister.de und www.aktionaersforum.de
+
+erreichbar.
+
 (2) Das Aktionärsforum ist so zu gestalten, dass Aktionäre, Aktionärsvereinigungen und Gesellschaften (Eintragende) die Aufforderungen und Hinweise auf Stellungnahmen nach § 127a des Aktiengesetzes (Eintragungen) nur über eine im Aktionärsforum zur Verfügung gestellte Formularmaske elektronisch eintragen können. Eintragungen sind in Deutsch oder Englisch abzufassen.
 
 ### § 2 — Inhalt und Aufbau des Aktionärsforums
@@ -59,6 +65,8 @@ Auf Grund des § 127a Abs. 5 des Aktiengesetzes, der durch Artikel 1 Nr. 7 des G
 3. irreführende oder strafbare Angaben, falsche Angaben zur Person des Auffordernden oder
 
 4. Werbung für Produkte und nicht mit der Durchführung der Aufforderung verbundene Dienstleistungen enthält.
+
+Missbräuchliche Aufforderungen werden durch den Betreiber unverzüglich gelöscht. In Zweifelsfällen hat der Betreiber den Auffordernden vorher zu befragen.
 
 ### § 4 — Hinweise auf Stellungnahmen der Gesellschaft
 

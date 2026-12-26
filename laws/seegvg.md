@@ -1,5 +1,4 @@
-# Gesetz über die Vollstreckung von Entscheidungen internationaler Gerichte
-auf dem Gebiet des Seerechts
+# Gesetz über die Vollstreckung von Entscheidungen internationaler Gerichte auf dem Gebiet des Seerechts
 
 **Abkürzung:** SeeGVG
 **Ausfertigungsdatum:** 1995-06-06
@@ -18,6 +17,10 @@ Entscheidungen der Kammer für Meeresbodenstreitigkeiten des Internationalen See
 (2) Die Bundesregierung übermittelt die ihr vom Internationalen Seegerichtshof übersandte Ausfertigung der Entscheidung an das Oberlandesgericht. Sie setzt den Antragsteller hiervon in Kenntnis und fordert ihn auf, einen Zustellungsbevollmächtigten im Inland zu benennen. § 5 des Anerkennungs- und Vollstreckungsausführungsgesetzes vom 19. Februar 2001 (BGBl. I S. 288) findet entsprechende Anwendung.
 
 (3) Vor der Erteilung der Klausel ist der Schuldner zu hören.
+
+(4) Das Gericht entscheidet durch unanfechtbaren Beschluß. Auf Grund entsprechender Anordnung in dem Beschluß erteilt der Urkundsbeamte der Geschäftsstelle die Vollstreckungsklausel in folgender Form:
+
+"Gemäß dem Beschluß des ............................................................................. (Bezeichnung des Senats des Oberlandesgerichts und des Beschlusses) ist die Zwangsvollstreckung aus ............................................................................. (Bezeichnung des Schuldtitels) zugunsten des ............................................................................. (Bezeichnung des Gläubigers) gegen den ............................................................................. (Bezeichnung des Schuldners) zulässig. Die zu vollstreckende Verpflichtung lautet: ............................................................................. (Angabe der Entscheidungsformel in deutscher Sprache, die aus dem Beschluß des Senats zu übernehmen ist)."
 
 ### § 3 — Zuständigkeit des Oberlandesgerichts als Vollstreckungsorgan
 

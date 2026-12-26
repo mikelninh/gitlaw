@@ -24,3 +24,7 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 3. die Zuständigkeit der Versicherungsträger oder anderer im Abkommen genannter Stellen und Behörden.
 
 ### Art 3
+
+(1) Dieses Gesetz tritt am Tag nach der Verkündung in Kraft.
+
+(2) Der Tag, an dem das Abkommen nach seinem Artikel 26 Absatz 2 in Kraft tritt, ist im Bundesgesetzblatt bekannt zu geben.

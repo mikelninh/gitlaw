@@ -15,6 +15,8 @@ Auf Grund
 
 – des § 26 in Verbindung mit § 23 Absatz 4 und des § 105 in Verbindung mit § 102 Absatz 4 des Gesetzes über die Alterssicherung der Landwirte, von denen § 102 Absatz 4 durch Artikel 11 Nummer 11 des Gesetzes vom 22. Dezember 2011 (BGBl. I S. 3057) geändert worden ist,
 
+verordnet die Bundesregierung:
+
 ### § 1 — Festsetzung des aktuellen Rentenwerts und des aktuellen Rentenwerts (Ost)
 
 (1) Der aktuelle Rentenwert beträgt ab dem 1. Juli 2017 31,03 Euro.
@@ -30,6 +32,8 @@ Auf Grund
 ### § 3 — Ausgleichsbedarf und Ausgleichsbedarf (Ost)
 
 (1) Der Ausgleichsbedarf beträgt ab dem 1. Juli 2017 1,0000.
+
+(2) Der Ausgleichsbedarf (Ost) beträgt ab dem 1. Juli 2017 1,0000.
 
 ### § 4 — Anpassungsfaktor in der Unfallversicherung
 

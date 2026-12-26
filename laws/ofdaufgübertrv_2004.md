@@ -1,5 +1,4 @@
-# Verordnung zur Übertragung von Aufgaben der Oberfinanzdirektionen
-Chemnitz, Cottbus, Hamburg, Hannover, Karlsruhe, Koblenz, Köln und Nürnberg
+# Verordnung zur Übertragung von Aufgaben der Oberfinanzdirektionen Chemnitz, Cottbus, Hamburg, Hannover, Karlsruhe, Koblenz, Köln und Nürnberg
 
 **Abkürzung:** OFDAufgÜbertrV 2004
 **Ausfertigungsdatum:** 2004-04-22

@@ -58,6 +58,8 @@ Die einzelnen Prüfungsteile können in beliebiger Reihenfolge geprüft werden; 
 
 3. eine mindestens vierjährige Berufspraxis
 
+nachweist.
+
 (2) Die Berufspraxis nach Absatz 1 Nr. 1 bis 3 muss wesentliche Bezüge zu den Aufgaben eines Geprüften Prozessmanagers – Mikrotechnologie oder einer Geprüften Prozessmanagerin – Mikrotechnologie im Sinne des § 1 Abs. 2 und 3 haben und eine Qualifikation eines der Mikrotechnologie-Spezialisten nach der Anlage oder eine fachlich und nach Breite und Tiefe entsprechende Qualifikation beinhalten.
 
 (3) Abweichend von den in den Absätzen 1 und 2 genannten Voraussetzungen kann zur Prüfung auch zugelassen werden, wer durch Vorlage von Zeugnissen oder auf andere Weise glaubhaft macht, Fertigkeiten, Kenntnisse und Fähigkeiten (berufliche Handlungsfähigkeit) erworben zu haben, die die Zulassung zur Prüfung rechtfertigen.
@@ -94,13 +96,47 @@ Die einzelnen Prüfungsteile können in beliebiger Reihenfolge geprüft werden; 
 
 (1) Im Prüfungsteil "Mikrotechnologie-Fachaufgaben" soll die Befähigung zur Bewältigung berufstypischer Probleme nachgewiesen werden. Insbesondere sollen folgende Befähigungen nachgewiesen werden:
 
-1. Im Qualifikationsschwerpunkt "Verfahrenstechnik der Mikrotechnologie" soll die Fähigkeit nachgewiesen werden, unter Berücksichtigung chemischer und physikalischer Hintergründe Einzelprozesse der Mikrotechnologiebereiche einschließlich des zugehörigen Produktions- und Geräteaufwands gestalten zu können; in diesem Rahmen können geprüft werden:a)Analysieren, Definieren und Strukturieren von Einzelprozessen in der Halbleitertechnik, b)Analysieren, Definieren und Strukturieren von Einzelprozessen in der Mikrosystemtechnik, c)Analysieren, Definieren und Strukturieren von Einzelprozessen in der Aufbau- und Verbindungstechnik; Analysieren, Definieren und Strukturieren von Einzelprozessen in der Halbleitertechnik, Analysieren, Definieren und Strukturieren von Einzelprozessen in der Mikrosystemtechnik, Analysieren, Definieren und Strukturieren von Einzelprozessen in der Aufbau- und Verbindungstechnik;
+1. Im Qualifikationsschwerpunkt "Verfahrenstechnik der Mikrotechnologie" soll die Fähigkeit nachgewiesen werden, unter Berücksichtigung chemischer und physikalischer Hintergründe Einzelprozesse der Mikrotechnologiebereiche einschließlich des zugehörigen Produktions- und Geräteaufwands gestalten zu können; in diesem Rahmen können geprüft werden:
 
-2. im Qualifikationsschwerpunkt "Prozessmanagement in der Mikrotechnologie" soll die Fähigkeit nachgewiesen werden, mikrotechnologische Gesamtprozesse unter Berücksichtigung der Zusammenhänge und Abhängigkeiten der Einzelprozesse optimieren und dokumentieren zu können; in diesem Rahmen können geprüft werden:a)Designen von Prozessketten, b)Integrieren von Einzelprozessen, c)Koordinieren der Prozessverantwortung, d)Verbessern und Glätten der Prozesse; Designen von Prozessketten, Integrieren von Einzelprozessen, Koordinieren der Prozessverantwortung, Verbessern und Glätten der Prozesse;
+a) Analysieren, Definieren und Strukturieren von Einzelprozessen in der Halbleitertechnik,
 
-3. im Qualifikationsschwerpunkt "Qualitätssicherung von Prozessen und Produkten" soll die Fähigkeit nachgewiesen werden, Qualitätsmanagementmaßnahmen planen, organisieren, realisieren, dokumentieren und optimieren zu können; in diesem Rahmen können geprüft werden:a)Bewerten von Lieferanten, b)Organisieren von Wareneingangsprüfungen, c)Freigeben von Produkten und Produktionsprozessen, d)Organisieren von Fertigungsprüfungen in Produktions- und Produktionsentwicklungsprozessen, e)Organisieren von produkt- und prozessbezogenen Losprüfungen, Anwenden statistischer Prozessregelung, f)Organisieren der Prüfmittelverwaltung und Prüfmittelüberwachung, Sicherstellen der Verfügbarkeit von fähigen Prüfmitteln, g)Bewerten von Messergebnissen; Bewerten von Lieferanten, Organisieren von Wareneingangsprüfungen, Freigeben von Produkten und Produktionsprozessen, Organisieren von Fertigungsprüfungen in Produktions- und Produktionsentwicklungsprozessen, Organisieren von produkt- und prozessbezogenen Losprüfungen, Anwenden statistischer Prozessregelung, Organisieren der Prüfmittelverwaltung und Prüfmittelüberwachung, Sicherstellen der Verfügbarkeit von fähigen Prüfmitteln, Bewerten von Messergebnissen;
+b) Analysieren, Definieren und Strukturieren von Einzelprozessen in der Mikrosystemtechnik,
 
-4. im Qualifikationsschwerpunkt "Betriebswirtschaftliches Handeln" soll die Fähigkeit nachgewiesen werden, betriebswirtschaftliche Zusammenhänge und kostenrelevante Einflussfaktoren projektbezogen und bereichsübergreifend zu erfassen und zu beurteilen; in diesem Rahmen können geprüft werden:a)Planen, Beurteilen und Beeinflussen von betrieblichen Abläufen und Wertschöpfungsprozessen in der Mikrotechnologie nach wirtschaftlichen Gesichtspunkten, b)Planen, Organisieren, Einleiten und Überwachen von Möglichkeiten der Kostenbeeinflussung und Maßnahmen des kostenbewussten Handelns, c)Anwenden von Kalkulationsverfahren und Deckungsbeitragsrechnungen. Planen, Beurteilen und Beeinflussen von betrieblichen Abläufen und Wertschöpfungsprozessen in der Mikrotechnologie nach wirtschaftlichen Gesichtspunkten, Planen, Organisieren, Einleiten und Überwachen von Möglichkeiten der Kostenbeeinflussung und Maßnahmen des kostenbewussten Handelns, Anwenden von Kalkulationsverfahren und Deckungsbeitragsrechnungen.
+c) Analysieren, Definieren und Strukturieren von Einzelprozessen in der Aufbau- und Verbindungstechnik;
+
+2. im Qualifikationsschwerpunkt "Prozessmanagement in der Mikrotechnologie" soll die Fähigkeit nachgewiesen werden, mikrotechnologische Gesamtprozesse unter Berücksichtigung der Zusammenhänge und Abhängigkeiten der Einzelprozesse optimieren und dokumentieren zu können; in diesem Rahmen können geprüft werden:
+
+a) Designen von Prozessketten,
+
+b) Integrieren von Einzelprozessen,
+
+c) Koordinieren der Prozessverantwortung,
+
+d) Verbessern und Glätten der Prozesse;
+
+3. im Qualifikationsschwerpunkt "Qualitätssicherung von Prozessen und Produkten" soll die Fähigkeit nachgewiesen werden, Qualitätsmanagementmaßnahmen planen, organisieren, realisieren, dokumentieren und optimieren zu können; in diesem Rahmen können geprüft werden:
+
+a) Bewerten von Lieferanten,
+
+b) Organisieren von Wareneingangsprüfungen,
+
+c) Freigeben von Produkten und Produktionsprozessen,
+
+d) Organisieren von Fertigungsprüfungen in Produktions- und Produktionsentwicklungsprozessen,
+
+e) Organisieren von produkt- und prozessbezogenen Losprüfungen, Anwenden statistischer Prozessregelung,
+
+f) Organisieren der Prüfmittelverwaltung und Prüfmittelüberwachung, Sicherstellen der Verfügbarkeit von fähigen Prüfmitteln,
+
+g) Bewerten von Messergebnissen;
+
+4. im Qualifikationsschwerpunkt "Betriebswirtschaftliches Handeln" soll die Fähigkeit nachgewiesen werden, betriebswirtschaftliche Zusammenhänge und kostenrelevante Einflussfaktoren projektbezogen und bereichsübergreifend zu erfassen und zu beurteilen; in diesem Rahmen können geprüft werden:
+
+a) Planen, Beurteilen und Beeinflussen von betrieblichen Abläufen und Wertschöpfungsprozessen in der Mikrotechnologie nach wirtschaftlichen Gesichtspunkten,
+
+b) Planen, Organisieren, Einleiten und Überwachen von Möglichkeiten der Kostenbeeinflussung und Maßnahmen des kostenbewussten Handelns,
+
+c) Anwenden von Kalkulationsverfahren und Deckungsbeitragsrechnungen.
 
 (2) Es sind drei Situationsaufgaben schriftlich zu bearbeiten. Die Situationsaufgaben sind so zu gestalten, dass jeder Qualifikationsschwerpunkt mindestens einmal thematisiert wird und Qualifikationsinhalte aus dem Prüfungsteil "Mitarbeiterführung und Personalmanagement" berücksichtigt werden. Die Prüfungsdauer der einzelnen Situationsaufgaben beträgt jeweils mindestens 150 Minuten, insgesamt jedoch nicht mehr als 540 Minuten.
 
@@ -110,13 +146,63 @@ Die einzelnen Prüfungsteile können in beliebiger Reihenfolge geprüft werden; 
 
 (1) Im Prüfungsteil "Mitarbeiterführung und Personalmanagement" sind durch die Bearbeitung der Situationsaufgaben folgende Befähigungen nachzuweisen:
 
-1. im Qualifikationsschwerpunkt "Personalplanung und -auswahl" soll die Fähigkeit nachgewiesen werden, den Personalbedarf ermitteln und den Personaleinsatz entsprechend den betrieblichen Anforderungen sicherstellen zu können; in diesem Rahmen können geprüft werden:a)Ermitteln und Bestimmen des qualitativen und quantitativen Personalbedarfs unter Berücksichtigung technischer und organisatorischer Veränderungen; Erstellen von Anforderungsprofilen,b)Planen der Personalgewinnung durch Aus- und Fortbildung und durch Rekrutierung von Fachkräften am Arbeitsmarkt,c)Vorbereiten und Durchführen von Personalauswahlgesprächen,d)Auswählen und Einstellen von Mitarbeitern, einschließlich Auszubildenden,e)Gestalten von Arbeits- und Ausbildungsverträgen; Ermitteln und Bestimmen des qualitativen und quantitativen Personalbedarfs unter Berücksichtigung technischer und organisatorischer Veränderungen; Erstellen von Anforderungsprofilen, Planen der Personalgewinnung durch Aus- und Fortbildung und durch Rekrutierung von Fachkräften am Arbeitsmarkt, Vorbereiten und Durchführen von Personalauswahlgesprächen, Auswählen und Einstellen von Mitarbeitern, einschließlich Auszubildenden, Gestalten von Arbeits- und Ausbildungsverträgen;
+1. im Qualifikationsschwerpunkt "Personalplanung und -auswahl" soll die Fähigkeit nachgewiesen werden, den Personalbedarf ermitteln und den Personaleinsatz entsprechend den betrieblichen Anforderungen sicherstellen zu können; in diesem Rahmen können geprüft werden:
 
-2. im Qualifikationsschwerpunkt "Mitarbeiter- und Teamführung" soll die Fähigkeit nachgewiesen werden, Personalmaßnahmen durchzuführen, Mitarbeiter sowie Teams zu führen, deren Entwicklung zu fördern, zu motivieren und einzusetzen; in diesem Rahmen können geprüft werden:a)Beurteilen von Mitarbeitern, einschließlich Auszubildenden,b)Anwenden von Führungsmethoden und -techniken,c)Motivieren der Mitarbeiter zur Bewältigung betrieblicher Aufgaben,d)Beurteilen und Fördern der beruflichen Entwicklung des Einzelnen unter Beachtung des bisherigen Berufsweges und unter Berücksichtigung persönlicher und sozialer Gegebenheiten,e)Anwenden von Methoden zur Lösung betrieblicher Konflikte, Berücksichtigen kultureller Unterschiede,f)Führen von Teams, insbesondereaa)gemeinsames Entwickeln von Zielen, Festlegen von Handlungsspielräumen und Ergreifen von Aktivitäten bei Zielabweichung,bb)Beurteilen von Einflüssen der Gruppenstruktur auf das Gruppenverhalten und die Zusammenarbeit sowie Entwickeln und Umsetzen von Alternativen,cc)Erkennen von Teamkonflikten und Entwickeln von Lösungen im Sinne einer gemeinsamen Teameffizienz; Beurteilen von Mitarbeitern, einschließlich Auszubildenden, Anwenden von Führungsmethoden und -techniken, Motivieren der Mitarbeiter zur Bewältigung betrieblicher Aufgaben, Beurteilen und Fördern der beruflichen Entwicklung des Einzelnen unter Beachtung des bisherigen Berufsweges und unter Berücksichtigung persönlicher und sozialer Gegebenheiten, Anwenden von Methoden zur Lösung betrieblicher Konflikte, Berücksichtigen kultureller Unterschiede, Führen von Teams, insbesondereaa)gemeinsames Entwickeln von Zielen, Festlegen von Handlungsspielräumen und Ergreifen von Aktivitäten bei Zielabweichung,bb)Beurteilen von Einflüssen der Gruppenstruktur auf das Gruppenverhalten und die Zusammenarbeit sowie Entwickeln und Umsetzen von Alternativen,cc)Erkennen von Teamkonflikten und Entwickeln von Lösungen im Sinne einer gemeinsamen Teameffizienz; gemeinsames Entwickeln von Zielen, Festlegen von Handlungsspielräumen und Ergreifen von Aktivitäten bei Zielabweichung, Beurteilen von Einflüssen der Gruppenstruktur auf das Gruppenverhalten und die Zusammenarbeit sowie Entwickeln und Umsetzen von Alternativen, Erkennen von Teamkonflikten und Entwickeln von Lösungen im Sinne einer gemeinsamen Teameffizienz;
+a) Ermitteln und Bestimmen des qualitativen und quantitativen Personalbedarfs unter Berücksichtigung technischer und organisatorischer Veränderungen; Erstellen von Anforderungsprofilen,
 
-3. im Qualifikationsschwerpunkt "Qualifizierung" soll die Fähigkeit nachgewiesen werden, Personalentwicklungspotentiale einzuschätzen, Personalentwicklungs- und Qualifizierungsziele festzulegen sowie Qualifizierungsaktivitäten durchzuführen; in diesem Rahmen können geprüft werden:a)Ermitteln von kurz- und langfristigen Qualifizierungsbedarfen,b)Mitwirken bei Qualifizierungsaktivitäten und Erstellen von Qualifizierungskonzepten,c)Planen und Organisieren von Einarbeitung, Praktika, Aus- und Fortbildung, Auswählen der Qualifizierungsorte, Gewinnen und Fortbilden der Ausbilder,d)Anwenden von Methoden der Unterweisung, der Begleitung und Beratung,e)Zusammenarbeiten mit zuständigen Stellen, Bildungsträgern und Berufsschulen,f)Vorbereiten der Mitarbeiter und Auszubildenden auf Prüfungen und den Erwerb von Qualifikationsnachweisen; Ermitteln von kurz- und langfristigen Qualifizierungsbedarfen, Mitwirken bei Qualifizierungsaktivitäten und Erstellen von Qualifizierungskonzepten, Planen und Organisieren von Einarbeitung, Praktika, Aus- und Fortbildung, Auswählen der Qualifizierungsorte, Gewinnen und Fortbilden der Ausbilder, Anwenden von Methoden der Unterweisung, der Begleitung und Beratung, Zusammenarbeiten mit zuständigen Stellen, Bildungsträgern und Berufsschulen, Vorbereiten der Mitarbeiter und Auszubildenden auf Prüfungen und den Erwerb von Qualifikationsnachweisen;
+b) Planen der Personalgewinnung durch Aus- und Fortbildung und durch Rekrutierung von Fachkräften am Arbeitsmarkt,
 
-4. im Qualifikationsschwerpunkt "Arbeitsrecht" soll die Fähigkeit nachgewiesen werden, bei personellen Einzelmaßnahmen, Veränderungen der Arbeitsorganisation und des Einsatzes von Personal, insbesondere arbeitsrechtliche und sozialrechtliche Bestimmungen, Beteiligungsrechte der Mitarbeitervertretungen und betriebliche Erfordernisse berücksichtigen zu können; in diesem Rahmen können geprüft werden:a)Anwenden des Betriebsverfassungsgesetzes, des Berufsbildungsgesetzes und des Tarifrechts,b)Berücksichtigen von Arbeitsschutzbestimmungen und Arbeitszeitordnungen,c)Berücksichtigen von Rechtsbestimmungen beim Personaleinsatz von Fremdfirmen, insbesondere des Arbeitnehmerüberlassungsgesetzes,d)Anwenden von Vorschriften des Sozialversicherungs- und Schwerbehindertenrechts,e)Beenden von Arbeits- und Ausbildungsverhältnissen, Erstellen von Zeugnissen. Anwenden des Betriebsverfassungsgesetzes, des Berufsbildungsgesetzes und des Tarifrechts, Berücksichtigen von Arbeitsschutzbestimmungen und Arbeitszeitordnungen, Berücksichtigen von Rechtsbestimmungen beim Personaleinsatz von Fremdfirmen, insbesondere des Arbeitnehmerüberlassungsgesetzes, Anwenden von Vorschriften des Sozialversicherungs- und Schwerbehindertenrechts, Beenden von Arbeits- und Ausbildungsverhältnissen, Erstellen von Zeugnissen.
+c) Vorbereiten und Durchführen von Personalauswahlgesprächen,
+
+d) Auswählen und Einstellen von Mitarbeitern, einschließlich Auszubildenden,
+
+e) Gestalten von Arbeits- und Ausbildungsverträgen;
+
+2. im Qualifikationsschwerpunkt "Mitarbeiter- und Teamführung" soll die Fähigkeit nachgewiesen werden, Personalmaßnahmen durchzuführen, Mitarbeiter sowie Teams zu führen, deren Entwicklung zu fördern, zu motivieren und einzusetzen; in diesem Rahmen können geprüft werden:
+
+a) Beurteilen von Mitarbeitern, einschließlich Auszubildenden,
+
+b) Anwenden von Führungsmethoden und -techniken,
+
+c) Motivieren der Mitarbeiter zur Bewältigung betrieblicher Aufgaben,
+
+d) Beurteilen und Fördern der beruflichen Entwicklung des Einzelnen unter Beachtung des bisherigen Berufsweges und unter Berücksichtigung persönlicher und sozialer Gegebenheiten,
+
+e) Anwenden von Methoden zur Lösung betrieblicher Konflikte, Berücksichtigen kultureller Unterschiede,
+
+f) Führen von Teams, insbesondere
+
+aa) gemeinsames Entwickeln von Zielen, Festlegen von Handlungsspielräumen und Ergreifen von Aktivitäten bei Zielabweichung,
+
+bb) Beurteilen von Einflüssen der Gruppenstruktur auf das Gruppenverhalten und die Zusammenarbeit sowie Entwickeln und Umsetzen von Alternativen,
+
+cc) Erkennen von Teamkonflikten und Entwickeln von Lösungen im Sinne einer gemeinsamen Teameffizienz;
+
+3. im Qualifikationsschwerpunkt "Qualifizierung" soll die Fähigkeit nachgewiesen werden, Personalentwicklungspotentiale einzuschätzen, Personalentwicklungs- und Qualifizierungsziele festzulegen sowie Qualifizierungsaktivitäten durchzuführen; in diesem Rahmen können geprüft werden:
+
+a) Ermitteln von kurz- und langfristigen Qualifizierungsbedarfen,
+
+b) Mitwirken bei Qualifizierungsaktivitäten und Erstellen von Qualifizierungskonzepten,
+
+c) Planen und Organisieren von Einarbeitung, Praktika, Aus- und Fortbildung, Auswählen der Qualifizierungsorte, Gewinnen und Fortbilden der Ausbilder,
+
+d) Anwenden von Methoden der Unterweisung, der Begleitung und Beratung,
+
+e) Zusammenarbeiten mit zuständigen Stellen, Bildungsträgern und Berufsschulen,
+
+f) Vorbereiten der Mitarbeiter und Auszubildenden auf Prüfungen und den Erwerb von Qualifikationsnachweisen;
+
+4. im Qualifikationsschwerpunkt "Arbeitsrecht" soll die Fähigkeit nachgewiesen werden, bei personellen Einzelmaßnahmen, Veränderungen der Arbeitsorganisation und des Einsatzes von Personal, insbesondere arbeitsrechtliche und sozialrechtliche Bestimmungen, Beteiligungsrechte der Mitarbeitervertretungen und betriebliche Erfordernisse berücksichtigen zu können; in diesem Rahmen können geprüft werden:
+
+a) Anwenden des Betriebsverfassungsgesetzes, des Berufsbildungsgesetzes und des Tarifrechts,
+
+b) Berücksichtigen von Arbeitsschutzbestimmungen und Arbeitszeitordnungen,
+
+c) Berücksichtigen von Rechtsbestimmungen beim Personaleinsatz von Fremdfirmen, insbesondere des Arbeitnehmerüberlassungsgesetzes,
+
+d) Anwenden von Vorschriften des Sozialversicherungs- und Schwerbehindertenrechts,
+
+e) Beenden von Arbeits- und Ausbildungsverhältnissen, Erstellen von Zeugnissen.
 
 (2) Es sind zwei Situationsaufgaben schriftlich zu bearbeiten sowie eine praktische Demonstration (Rollenspiel) nach Absatz 4 vorzubereiten und durchzuführen. Die Situationsaufgaben sind so zu gestalten, dass jeder Qualifikationsschwerpunkt mindestens einmal thematisiert wird. Die Prüfungsdauer der Situationsaufgaben beträgt jeweils mindestens 90 Minuten, insgesamt jedoch nicht mehr als 240 Minuten.
 
@@ -131,6 +217,8 @@ Die einzelnen Prüfungsteile können in beliebiger Reihenfolge geprüft werden; 
 3. im Anwendungsfall "Vorbereiten und Durchführen einer Ausbildungseinheit" soll die Fähigkeit nachgewiesen werden, Ausbildungseinheiten auswählen und gestalten, Methoden der Anleitung und Medien auswählen und einsetzen, Lernprozesse gestalten, auf Lernschwierigkeiten reagieren sowie Lernerfolge sicherstellen zu können,
 
 4. im Anwendungsfall "Vorbereiten und Durchführen einer Mitarbeiterqualifizierung" soll die Fähigkeit nachgewiesen werden, Qualifizierungsthemen auswählen und gestalten, Methoden der Anleitung und Medien auswählen und einsetzen, Lernprozesse gestalten, auf Lernschwierigkeiten reagieren sowie Lernerfolge sicherstellen zu können.
+
+Die zu prüfende Person wählt einen der Anwendungsfälle aus. Die praktische Demonstration soll nicht länger als 30 Minuten dauern. Die zu prüfende Person erhält Gelegenheit, sich mindestens 20 Minuten, höchstens 30 Minuten vorzubereiten.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
@@ -204,37 +292,175 @@ Diese Verordnung tritt am 1. August 2007 in Kraft.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 1 — (zu § 3 Abs. 2)
+### Anlage 1 — (zu § 3 Abs. 2) Spezialistenprofile in der Mikrotechnologie
+
+(Fundstelle: BGBl. I 2007, 1423 - 1424; bzgl. einzelner Änderungen vgl. Fußnote)
 
 Die im Bereich der beruflichen Fortbildung angesiedelten Spezialistenprofile bilden das Verbindungsglied zwischen der Ebene der beruflichen Ausbildung und der Ebene der in der beruflichen Fortbildung geregelten operativen Professionals. Die Spezialistenprofile beschreiben die inhaltlichen Standards, die für eine Zulassung zur Prüfung zum Geprüften Prozessmanager – Mikrotechnologie (Certified Process Manager – Microtechnology) und zur Geprüften Prozessmanagerin – Mikrotechnologie (Certified Process Manager – Microtechnology) erforderlich sind. Grundlage für die Spezialistenqualifikation ist die Qualifizierung in den nachfolgend beschriebenen mikrotechnologischen Arbeitsgebieten und Arbeitsprozessen. Im Rahmen dieser Qualifizierung sind die aufgeführten Arbeitsprozesse eigenständig in betrieblichen Projekten durchzuführen, eine prozessbegleitende Dokumentation anzufertigen, in einer Präsentation eine zusammenhängende Darstellung der Tätigkeiten und des Kompetenzerwerbs zu geben und darüber ein Fachgespräch zu führen.
 
 1 Spezialist/Spezialistin für Mikrotechnologie-Einzelprozesse (Unit Process Specialist-Microtechnology)
 
-1.1 Arbeitsgebiet: Spezialisten und Spezialistinnen für Mikrotechnologie-Einzelprozesse arbeiten in Produktions- oder Produktionsentwicklungsabteilungen und betreuen verfahrenstechnische Einzelprozesse innerhalb eines Gesamtprozesses zur Herstellung mikrotechnischer Produkte. Sie sorgen für die Bereitstellung der Prozessmedien und die Betriebsbereitschaft der technischen Ausrüstung, optimieren in ihrem Einsatzgebiet den zugeordneten Prozess und die technische Ausrüstung und sind zuständig für das Qualitätsmanagement.
+1.1 Arbeitsgebiet:
 
-1.2 Profiltypische Arbeitsprozesse: Spezialisten und Spezialistinnen für Mikrotechnologie-Einzelprozesse–analysieren Aufträge sowie verfahrenstechnische und andere qualitätsrelevante Probleme,–erarbeiten Konzepte und eigenständige Varianten von wirtschaftlichen Lösungen bei auftretenden Fehlerbildern und Problemen,–planen Produktions-, Versuchs- und Analyseabläufe in ihrem Einsatzgebiet,–erstellen Richtlinien, Betriebsanweisungen und Dokumentationen für die Handhabung von Equipment, Prozessmedien und Prozessgrößen,–organisieren und leiten kleinere Projekte im Bereich des Einzelprozesses und führen sie eigenverantwortlich durch,–weisen das Betriebspersonal in die Einzelprozesse, Equipment und Prozessvorschriften ein, informieren über Neuerungen und Optimierungen und koordinieren fachliche Aufgaben des Teams,–führen Mess-, Prüf- und Analyseverfahren durch, führen Schwachstellenanalysen durch, optimieren Produktionsprozesse, dokumentieren Produktions-, Versuchs- und Analyseabläufe und die Aktualisierung der Prozessvorschriften,–kommunizieren mit den abteilungsinternen Verantwortlichen, den Spezialisten der vor- und nachgelagerten Einzelprozesse sowie den Gesamtprozessspezialisten. analysieren Aufträge sowie verfahrenstechnische und andere qualitätsrelevante Probleme, erarbeiten Konzepte und eigenständige Varianten von wirtschaftlichen Lösungen bei auftretenden Fehlerbildern und Problemen, planen Produktions-, Versuchs- und Analyseabläufe in ihrem Einsatzgebiet, erstellen Richtlinien, Betriebsanweisungen und Dokumentationen für die Handhabung von Equipment, Prozessmedien und Prozessgrößen, organisieren und leiten kleinere Projekte im Bereich des Einzelprozesses und führen sie eigenverantwortlich durch, weisen das Betriebspersonal in die Einzelprozesse, Equipment und Prozessvorschriften ein, informieren über Neuerungen und Optimierungen und koordinieren fachliche Aufgaben des Teams, führen Mess-, Prüf- und Analyseverfahren durch, führen Schwachstellenanalysen durch, optimieren Produktionsprozesse, dokumentieren Produktions-, Versuchs- und Analyseabläufe und die Aktualisierung der Prozessvorschriften, kommunizieren mit den abteilungsinternen Verantwortlichen, den Spezialisten der vor- und nachgelagerten Einzelprozesse sowie den Gesamtprozessspezialisten.
+Spezialisten und Spezialistinnen für Mikrotechnologie-Einzelprozesse arbeiten in Produktions- oder Produktionsentwicklungsabteilungen und betreuen verfahrenstechnische Einzelprozesse innerhalb eines Gesamtprozesses zur Herstellung mikrotechnischer Produkte. Sie sorgen für die Bereitstellung der Prozessmedien und die Betriebsbereitschaft der technischen Ausrüstung, optimieren in ihrem Einsatzgebiet den zugeordneten Prozess und die technische Ausrüstung und sind zuständig für das Qualitätsmanagement.
 
-1.3 Berufliche Befähigungen: Die Beherrschung der profiltypischen Arbeitsprozesse setzt folgende beruflichen Befähigungen voraus:–Kommunizieren, Präsentieren,–Projektmanagement, Anwenden von Werkzeugen zum Projektmanagement,–Zeitmanagement, Planen und Priorisieren von Aufgaben,–Anwenden von Dokumentationsstandards,–Anwenden von Mess-, Prüf- und Analyseverfahren sowie von statistischen Instrumenten des Qualitätsmanagements,–Bewerten der naturwissenschaftlichen Zusammenhänge des Einzelprozesses und der Zusammenhänge mit den Prozessmedien und den technischen Ausrüstungen,–Einordnen des jeweiligen Einzelprozesses in den Gesamtprozess für die Herstellung der mikrotechnischen Produkte. Kommunizieren, Präsentieren, Projektmanagement, Anwenden von Werkzeugen zum Projektmanagement, Zeitmanagement, Planen und Priorisieren von Aufgaben, Anwenden von Dokumentationsstandards, Anwenden von Mess-, Prüf- und Analyseverfahren sowie von statistischen Instrumenten des Qualitätsmanagements, Bewerten der naturwissenschaftlichen Zusammenhänge des Einzelprozesses und der Zusammenhänge mit den Prozessmedien und den technischen Ausrüstungen, Einordnen des jeweiligen Einzelprozesses in den Gesamtprozess für die Herstellung der mikrotechnischen Produkte.
+1.2 Profiltypische Arbeitsprozesse:
 
-1.4 Nachweis der Qualifikation: Die Qualifikation ist durch ein Zeugnis einer zuständigen Stelle, durch ein Personalzertifikat, durch ein Lehrgangszertifikat oder durch eine Bescheinigung insbesondere von Arbeitgebern, die die Breite, die Tiefe und das Verfahren der Spezialistenqualifizierung abbildet, nachzuweisen.
+Spezialisten und Spezialistinnen für Mikrotechnologie-Einzelprozesse
+
+– analysieren Aufträge sowie verfahrenstechnische und andere qualitätsrelevante Probleme,
+
+– erarbeiten Konzepte und eigenständige Varianten von wirtschaftlichen Lösungen bei auftretenden Fehlerbildern und Problemen,
+
+– planen Produktions-, Versuchs- und Analyseabläufe in ihrem Einsatzgebiet,
+
+– erstellen Richtlinien, Betriebsanweisungen und Dokumentationen für die Handhabung von Equipment, Prozessmedien und Prozessgrößen,
+
+– organisieren und leiten kleinere Projekte im Bereich des Einzelprozesses und führen sie eigenverantwortlich durch,
+
+– weisen das Betriebspersonal in die Einzelprozesse, Equipment und Prozessvorschriften ein, informieren über Neuerungen und Optimierungen und koordinieren fachliche Aufgaben des Teams,
+
+– führen Mess-, Prüf- und Analyseverfahren durch, führen Schwachstellenanalysen durch, optimieren Produktionsprozesse, dokumentieren Produktions-, Versuchs- und Analyseabläufe und die Aktualisierung der Prozessvorschriften,
+
+– kommunizieren mit den abteilungsinternen Verantwortlichen, den Spezialisten der vor- und nachgelagerten Einzelprozesse sowie den Gesamtprozessspezialisten.
+
+1.3 Berufliche Befähigungen:
+
+Die Beherrschung der profiltypischen Arbeitsprozesse setzt folgende beruflichen Befähigungen voraus:
+
+– Kommunizieren, Präsentieren,
+
+– Projektmanagement, Anwenden von Werkzeugen zum Projektmanagement,
+
+– Zeitmanagement, Planen und Priorisieren von Aufgaben,
+
+– Anwenden von Dokumentationsstandards,
+
+– Anwenden von Mess-, Prüf- und Analyseverfahren sowie von statistischen Instrumenten des Qualitätsmanagements,
+
+– Bewerten der naturwissenschaftlichen Zusammenhänge des Einzelprozesses und der Zusammenhänge mit den Prozessmedien und den technischen Ausrüstungen,
+
+– Einordnen des jeweiligen Einzelprozesses in den Gesamtprozess für die Herstellung der mikrotechnischen Produkte.
+
+1.4 Nachweis der Qualifikation:
+
+Die Qualifikation ist durch ein Zeugnis einer zuständigen Stelle, durch ein Personalzertifikat, durch ein Lehrgangszertifikat oder durch eine Bescheinigung insbesondere von Arbeitgebern, die die Breite, die Tiefe und das Verfahren der Spezialistenqualifizierung abbildet, nachzuweisen.
 
 2 Spezialist/Spezialistin für Mikrotechnologie-Prozessintegration (Specialist of Microtechnology Process Integration)
 
-2.1 Arbeitsgebiet: Spezialisten und Spezialistinnen für Mikrotechnologie-Prozessintegration arbeiten in Produktions- oder Produktionsentwicklungsabteilungen und betreuen Gesamtprozesse zur Herstellung von Mikrotechnologie-Produkten. Sie sind zuständig für das Qualitätsmanagement und optimieren die verfahrenstechnischen Gesamtprozesse. Sie analysieren fehlerhafte Produkte, beurteilen die Einflüsse von Einzelprozessen auf Produkte und bestimmen Fehlerursachen.
+2.1 Arbeitsgebiet:
 
-2.2 Profiltypische Arbeitsprozesse: Spezialisten und Spezialistinnen für Mikrotechnologie-Prozessintegration–analysieren Aufträge sowie produktbezogene Probleme,–erarbeiten Konzepte und eigenständige Varianten von wirtschaftlichen Lösungen bei auftretenden Fehlerbildern und Problemen,–planen Produktions-, Versuchs- und Analyseabläufe und koordinieren Einzelprozesse in Gesamtprozessen,–weisen das Betriebspersonal in die produktbezogenen Gesamtprozesse ein und informieren über Neuerungen und Optimierungen,–analysieren produktbezogene Probleme und koordinieren zur Problemlösung Einzelprozessbereiche,–organisieren, leiten und führen kleinere Projekte im Bereich des Gesamtprozesses eigenverantwortlich durch,–kommunizieren und kooperieren mit den am Gesamtprozess Beteiligten, anderen Abteilungen und mit Spezialisten und Spezialistinnen für Mikrotechnologie-Einzelprozesse,–koordinieren fachliche Aufgaben im Team. analysieren Aufträge sowie produktbezogene Probleme, erarbeiten Konzepte und eigenständige Varianten von wirtschaftlichen Lösungen bei auftretenden Fehlerbildern und Problemen, planen Produktions-, Versuchs- und Analyseabläufe und koordinieren Einzelprozesse in Gesamtprozessen, weisen das Betriebspersonal in die produktbezogenen Gesamtprozesse ein und informieren über Neuerungen und Optimierungen, analysieren produktbezogene Probleme und koordinieren zur Problemlösung Einzelprozessbereiche, organisieren, leiten und führen kleinere Projekte im Bereich des Gesamtprozesses eigenverantwortlich durch, kommunizieren und kooperieren mit den am Gesamtprozess Beteiligten, anderen Abteilungen und mit Spezialisten und Spezialistinnen für Mikrotechnologie-Einzelprozesse, koordinieren fachliche Aufgaben im Team.
+Spezialisten und Spezialistinnen für Mikrotechnologie-Prozessintegration arbeiten in Produktions- oder Produktionsentwicklungsabteilungen und betreuen Gesamtprozesse zur Herstellung von Mikrotechnologie-Produkten. Sie sind zuständig für das Qualitätsmanagement und optimieren die verfahrenstechnischen Gesamtprozesse. Sie analysieren fehlerhafte Produkte, beurteilen die Einflüsse von Einzelprozessen auf Produkte und bestimmen Fehlerursachen.
 
-2.3 Berufliche Befähigungen: Die Beherrschung der profiltypischen Arbeitsprozesse setzt folgende beruflichen Befähigungen voraus:–Kommunizieren, Präsentieren,–Projektmanagement, Anwenden von Werkzeugen zum Projektmanagement,–Zeitmanagement, Planen und Priorisieren von Aufgaben,–Anwenden von Dokumentationsstandards,–Anwenden von Mess-, Prüf- und Analyseverfahren sowie von statistischen Instrumenten des Qualitätsmanagements,–Bewerten der Zusammenhänge zwischen Produktqualität und Gesamtprozess,–Beurteilen der Auswirkungen der Einzelprozesse auf die Gesamtprozesse. Kommunizieren, Präsentieren, Projektmanagement, Anwenden von Werkzeugen zum Projektmanagement, Zeitmanagement, Planen und Priorisieren von Aufgaben, Anwenden von Dokumentationsstandards, Anwenden von Mess-, Prüf- und Analyseverfahren sowie von statistischen Instrumenten des Qualitätsmanagements, Bewerten der Zusammenhänge zwischen Produktqualität und Gesamtprozess, Beurteilen der Auswirkungen der Einzelprozesse auf die Gesamtprozesse.
+2.2 Profiltypische Arbeitsprozesse:
 
-2.4 Nachweis der Qualifikation: Die Qualifikation ist durch ein Zeugnis einer zuständigen Stelle, durch ein Personalzertifikat, durch ein Lehrgangszertifikat oder durch eine Bescheinigung insbesondere von Arbeitgebern, die die Breite, die Tiefe und das Verfahren der Spezialistenqualifizierung abbildet, nachzuweisen.
+Spezialisten und Spezialistinnen für Mikrotechnologie-Prozessintegration
+
+– analysieren Aufträge sowie produktbezogene Probleme,
+
+– erarbeiten Konzepte und eigenständige Varianten von wirtschaftlichen Lösungen bei auftretenden Fehlerbildern und Problemen,
+
+– planen Produktions-, Versuchs- und Analyseabläufe und koordinieren Einzelprozesse in Gesamtprozessen,
+
+– weisen das Betriebspersonal in die produktbezogenen Gesamtprozesse ein und informieren über Neuerungen und Optimierungen,
+
+– analysieren produktbezogene Probleme und koordinieren zur Problemlösung Einzelprozessbereiche,
+
+– organisieren, leiten und führen kleinere Projekte im Bereich des Gesamtprozesses eigenverantwortlich durch,
+
+– kommunizieren und kooperieren mit den am Gesamtprozess Beteiligten, anderen Abteilungen und mit Spezialisten und Spezialistinnen für Mikrotechnologie-Einzelprozesse,
+
+– koordinieren fachliche Aufgaben im Team.
+
+2.3 Berufliche Befähigungen:
+
+Die Beherrschung der profiltypischen Arbeitsprozesse setzt folgende beruflichen Befähigungen voraus:
+
+– Kommunizieren, Präsentieren,
+
+– Projektmanagement, Anwenden von Werkzeugen zum Projektmanagement,
+
+– Zeitmanagement, Planen und Priorisieren von Aufgaben,
+
+– Anwenden von Dokumentationsstandards,
+
+– Anwenden von Mess-, Prüf- und Analyseverfahren sowie von statistischen Instrumenten des Qualitätsmanagements,
+
+– Bewerten der Zusammenhänge zwischen Produktqualität und Gesamtprozess,
+
+– Beurteilen der Auswirkungen der Einzelprozesse auf die Gesamtprozesse.
+
+2.4 Nachweis der Qualifikation:
+
+Die Qualifikation ist durch ein Zeugnis einer zuständigen Stelle, durch ein Personalzertifikat, durch ein Lehrgangszertifikat oder durch eine Bescheinigung insbesondere von Arbeitgebern, die die Breite, die Tiefe und das Verfahren der Spezialistenqualifizierung abbildet, nachzuweisen.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 2 — (zu den §§ 9 und 10)
+### Anlage 2 — (zu den §§ 9 und 10) Bewertungsmaßstab und -schlüssel
+
+(Fundstelle: BGBl. I 2019, 2283 – 2284)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 3 — (zu § 11)
+### Anlage 3 — (zu § 11) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2019, 2285)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -248,13 +474,31 @@ Die im Bereich der beruflichen Fortbildung angesiedelten Spezialistenprofile bil
 
 6. Datum der Ausstellung des Zeugnisses samt Unterschrift der zuständigen Stelle.
 
+Teil B – Zeugnis mit Prüfungsergebnissen:
+
 Alle Angaben des Teils A sowie zusätzlich:
 
-1. zum Prüfungsteil „Betriebliche Mikrotechnologie-Prozesse“ a)Benennung, die Bewertung und die Note des Prüfungsteils „Betriebliche Mikrotechnologie-Prozesse“ sowieb)die Themenstellung nach § 4 Absatz 2, Benennung, die Bewertung und die Note des Prüfungsteils „Betriebliche Mikrotechnologie-Prozesse“ sowie die Themenstellung nach § 4 Absatz 2,
+1. zum Prüfungsteil „Betriebliche Mikrotechnologie-Prozesse“
 
-2. zum Prüfungsteil „Mikrotechnologie-Fachaufgaben“ a)Benennung, das nach § 9 Absatz 3 Satz 1 errechnete arithmetische Mittel und die Note des Prüfungsteils „Mikrotechnologie-Fachaufgaben“ sowieb)Benennung und die jeweilige Bewertung für die drei Situationsaufgaben dieses Prüfungsteils, Benennung, das nach § 9 Absatz 3 Satz 1 errechnete arithmetische Mittel und die Note des Prüfungsteils „Mikrotechnologie-Fachaufgaben“ sowie Benennung und die jeweilige Bewertung für die drei Situationsaufgaben dieses Prüfungsteils,
+a) Benennung, die Bewertung und die Note des Prüfungsteils „Betriebliche Mikrotechnologie-Prozesse“ sowie
 
-3. zum Prüfungsteil „Mitarbeiterführung und Personalmanagement“ a)Benennung des Prüfungsteils „Mitarbeiterführung und Personalmanagement“,b)Benennung, das nach § 9 Absatz 3 Satz 2 errechnete arithmetische Mittel und die Note der beiden Situationsaufgaben,c)Benennung und die jeweilige Bewertung für die beiden Situationsaufgaben sowied)Benennung, die Bewertung und die Note der praktischen Demonstration dieses Prüfungsteils und der für die praktische Demonstration gewählte Anwendungsfall nach § 6 Absatz 4 Satz 1, Benennung des Prüfungsteils „Mitarbeiterführung und Personalmanagement“, Benennung, das nach § 9 Absatz 3 Satz 2 errechnete arithmetische Mittel und die Note der beiden Situationsaufgaben, Benennung und die jeweilige Bewertung für die beiden Situationsaufgaben sowie Benennung, die Bewertung und die Note der praktischen Demonstration dieses Prüfungsteils und der für die praktische Demonstration gewählte Anwendungsfall nach § 6 Absatz 4 Satz 1,
+b) die Themenstellung nach § 4 Absatz 2,
+
+2. zum Prüfungsteil „Mikrotechnologie-Fachaufgaben“
+
+a) Benennung, das nach § 9 Absatz 3 Satz 1 errechnete arithmetische Mittel und die Note des Prüfungsteils „Mikrotechnologie-Fachaufgaben“ sowie
+
+b) Benennung und die jeweilige Bewertung für die drei Situationsaufgaben dieses Prüfungsteils,
+
+3. zum Prüfungsteil „Mitarbeiterführung und Personalmanagement“
+
+a) Benennung des Prüfungsteils „Mitarbeiterführung und Personalmanagement“,
+
+b) Benennung, das nach § 9 Absatz 3 Satz 2 errechnete arithmetische Mittel und die Note der beiden Situationsaufgaben,
+
+c) Benennung und die jeweilige Bewertung für die beiden Situationsaufgaben sowie
+
+d) Benennung, die Bewertung und die Note der praktischen Demonstration dieses Prüfungsteils und der für die praktische Demonstration gewählte Anwendungsfall nach § 6 Absatz 4 Satz 1,
 
 4. die errechnete Gesamtpunktzahl für die gesamte Prüfung,
 

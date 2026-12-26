@@ -42,6 +42,10 @@ Auf Altverträge sind die folgenden Vorschriften des Versicherungsvertragsgesetz
 
 (3) Auf Altverträge über eine Berufsunfähigkeitsversicherung sind die §§ 172, 174 bis 177 des Versicherungsvertragsgesetzes nicht anzuwenden.
 
+### Art 4a — Fortsetzung der Lebensversicherung
+
+Wurde eine Lebensversicherung im Anwendungsbereich des § 212 des Versicherungsvertragsgesetzes bis einschließlich 30. Juni 2026 in eine prämienfreie Versicherung umgewandelt, sind insoweit § 166 Absatz 4, § 211 Absatz 1 und § 212 des Versicherungsvertragsgesetzes in der bis zum 30. Juni 2026 geltenden Fassung anzuwenden.
+
 ### Art 5 — Rechte der Gläubiger von Grundpfandrechten
 
 (1) Rechte, die Gläubigern von Grundpfandrechten gegenüber dem Versicherer nach den §§ 99 bis 107c des Gesetzes über den Versicherungsvertrag in der bis zum 31. Dezember 2007 geltenden Fassung zustehen, bestimmen sich auch nach dem 31. Dezember 2008 nach diesen Vorschriften. Die Anmeldung eines Grundpfandrechts beim Versicherer kann nur bis zum 31. Dezember 2008 erklärt werden.
@@ -53,6 +57,8 @@ Auf Altverträge sind die folgenden Vorschriften des Versicherungsvertragsgesetz
 2. für die eine Gebäudeversicherung bei einer öffentlichen Anstalt unmittelbar kraft Gesetzes oder infolge eines gesetzlichen Zwanges bei einer solchen Anstalt genommen worden ist und
 
 3. die nach der Verordnung zur Ergänzung und Änderung des Gesetzes über den Versicherungsvertrag in der im Bundesgesetzblatt Teil III, Gliederungsnummer 7632-1-1, veröffentlichten bereinigten Fassung als angemeldet im Sinn der §§ 99 bis 106 des Gesetzes über den Versicherungsvertrag gelten,
+
+sind, wenn das Versicherungsverhältnis nach Überleitung in ein vertragliches Versicherungsverhältnis auf Grund des Gesetzes zur Überleitung landesrechtlicher Gebäudeversicherungsverhältnisse vom 22. Juli 1993 (BGBl. I S. 1282, 1286) fortbesteht, zur Erhaltung der durch die Fiktion begründeten Rechte bis spätestens 31. Dezember 2008 beim Versicherer anzumelden. Die durch die Verordnung zur Ergänzung und Änderung des Gesetzes über den Versicherungsvertrag begründete Fiktion erlischt mit Ablauf des 31. Dezember 2008.
 
 ### Art 6 — Versicherungsverhältnisse nach § 190 des Gesetzes über den Versicherungsvertrag
 

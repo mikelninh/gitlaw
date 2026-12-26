@@ -2,7 +2,8 @@
 
 **Abkürzung:** JAVollzO
 **Ausfertigungsdatum:** 1966-08-12
-**Stand:** Neugefasst durch Bek. v. 30.11.1976 I 3270,
+**Stand:** zuletzt geändert durch Art. 53 G v. 8.12.2010 I 1864
+**Hinweis:** Neugefasst durch Bek. v. 30.11.1976 I 3270,
 
 ---
 

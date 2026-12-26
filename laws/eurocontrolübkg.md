@@ -1,5 +1,4 @@
-# Gesetz zu dem Internationalen Übereinkommen vom 13. Dezember 1960 über
-Zusammenarbeit zur Sicherung der Luftfahrt "EUROCONTROL"
+# Gesetz zu dem Internationalen Übereinkommen vom 13. Dezember 1960 über Zusammenarbeit zur Sicherung der Luftfahrt "EUROCONTROL"
 
 **Abkürzung:** EUROCONTROLÜbkG
 **Ausfertigungsdatum:** 1962-12-14

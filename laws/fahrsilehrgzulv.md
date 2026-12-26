@@ -22,7 +22,13 @@ Diese Verordnung regelt das Zulassungsverfahren für Basislehrgänge und für Au
 
 (2) Dem Antrag sind folgende Unterlagen beizufügen:
 
-1. ein Lehrplan für die durchzuführenden Basis- bzw. Auffrischungslehrgänge, der folgende Angaben enthält: a)eine Gliederung und die wesentlichen Inhalte der Lehrgängeb)die Art und Weise der Vermittlung der Lehrgangsinhaltec)die zeitliche Planung der Lehrgangsinhalte, eine Gliederung und die wesentlichen Inhalte der Lehrgänge die Art und Weise der Vermittlung der Lehrgangsinhalte die zeitliche Planung der Lehrgangsinhalte,
+1. ein Lehrplan für die durchzuführenden Basis- bzw. Auffrischungslehrgänge, der folgende Angaben enthält:
+
+a) eine Gliederung und die wesentlichen Inhalte der Lehrgänge
+
+b) die Art und Weise der Vermittlung der Lehrgangsinhalte
+
+c) die zeitliche Planung der Lehrgangsinhalte,
 
 2. eine Erklärung der antragsstellenden Person, ob der Lehrgang für die Öffentlichkeit oder für einen beschränkten Teilnehmerkreis angeboten werden soll,
 
@@ -130,6 +136,8 @@ Der praktische Prüfungsteil ist von einer Prüfungskommission abzunehmen und zu
 
 2. den Nachweis von 180 Fahrtagen als Mitglied der Mindestbesatzung oder als Sachkundiger für die Fahrgastschifffahrt an Bord eines Fahrgastschiffes in den vergangenen fünf Jahren.
 
+Für den Nachweis der Fahrtage von Mitgliedern der Mindestbesatzung nach Satz 1 Nummer 2 gilt § 27 der Binnenschiffspersonalverordnung. Sachkundige weisen die Fahrtage nach Satz 1 Nummer 2 durch geeignete Bescheinigungen, insbesondere durch entsprechende Arbeitszeitnachweise, nach.
+
 (2) Mitglieder einer Prüfungskommission dürfen in dem vorangegangenen Lehrgang als Lehrkraft eingesetzt gewesen sein. § 6 bleibt unberührt.
 
 ### § 14 — Inhalte und Bewertung
@@ -156,8 +164,27 @@ Die Inhalte des praktischen Prüfungsteils sowie die Bewertung der Leistungen de
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
-### Anlage — (zu § 8)
+### Anlage — (zu § 8) Bescheinigung über die erfolgreiche Teilnahme an einem Lehrgang für Sachkundige für die Fahrgastschifffahrt
+
+(Fundstelle: BGBl. 2023 I Nr. 125, S. 6)
 
 [Briefkopf des Anbieters]
 
+| Name, Vorname(n) |  |
+| --- | --- |
+| Geburtsdatum | Geburtsort |
+
+| Lehrgangsart: | ☐ | Basislehrgang |  | Kennziffer: |  |
+| --- | --- | --- | --- | --- | --- |
+|  | ☐ | Auffrischungslehrgang |  | Kennziffer: |  |
+| Lehrgangsdatum: |  |  |  | bis |  |
+
+| Datum der Theorieprüfung: |  |
+| --- | --- |
+| Datum der praktischen Prüfung: |  |
+| Mitglieder der Prüfungskommission: |  |
+
 Die oben genannte Person hat den theoretischen und den praktischen Teil der Abschlussprüfung zum Sachkundigen für die Fahrgastsicherheit nach § 49 Absatz 2 bis 5 der Binnenschiffspersonalverordnung erfolgreich abgelegt.
+
+| Unterschrift des Lehrgangsanbieters | Stempel |
+| --- | --- |

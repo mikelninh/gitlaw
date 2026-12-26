@@ -2,7 +2,7 @@
 
 **Abkürzung:** LNGV
 **Ausfertigungsdatum:** 2022-11-16
-**Stand:** Die V tritt gem. § 24 Satz 2 dieser V mit Ablauf des 31.12.2027 außer Kraft
+**Hinweis:** Die V tritt gem. § 24 Satz 2 dieser V mit Ablauf des 31.12.2027 außer Kraft
 
 ---
 
@@ -98,6 +98,8 @@ Das Buchungsjahr entspricht dem Kalenderjahr.
 
 (2) Jeder Slot muss dem Inhaber des Slots das Löschen von mindestens 150 000 Kubikmetern LNG ermöglichen.
 
+(3) Die Mindestanzahl der für die kurzfristige Vergabe vorzusehenden Slots ergibt sich aus der folgenden Formel: [Jahresdurchsatzkapazität LNG in Kubikmetern für Kurzfristvermarktung multipliziert mit 65 Prozent dividiert durch die Slotgröße nach Absatz 2]
+
 (4) Die nach Absatz 1 zu vergebenden Slots sind einmal jährlich in einer Auktion durch den Betreiber der LNG-Anlage zu vergeben. Diese Auktion kann als Aufpreisauktion oder in Form eines anderen diskriminierungsfreien und transparenten Auktionsverfahrens durchgeführt werden. Werden in der jährlichen Auktion nicht alle Kapazitäten vergeben, ist die in Absatz 7 Satz 3 bestimmte unterjährige kurzfristige Vergabe von zurückgehaltenen Kapazitäten durchzuführen. Auf den Beginn der jährlichen Auktion ist vier Wochen vor dem Beginn öffentlich in geeigneter Weise hinzuweisen. Spätestens zwei Wochen vor dem Beginn der jährlichen Auktion ist die Produktbeschreibung des Slots mit mindestens den folgenden Angaben in geeigneter Weise zu veröffentlichen:
 
 1. Datum der Entladung,
@@ -125,6 +127,8 @@ Das Buchungsjahr entspricht dem Kalenderjahr.
 1. abweichend von Absatz 2 die feste Mindestlöschmenge an LNG geringer ausfallen,
 
 2. abweichend von Absatz 4 Satz 5 Nummer 4 der Betreiber einer LNG-Anlage von der Mindest-Regasifizierungsleistung abweichen.
+
+Der Betreiber der LNG-Anlage ist im Fall des Satzes 1 Nummer 1 verpflichtet, die notwendige Reduktion der festen Mindestlöschmenge so gering wie notwendig zu halten. Der Betreiber der LNG-Anlage muss die Bundesnetzagentur vorab über die Gründe jeder Abweichung nach Satz 1 informieren.
 
 (9) Dem Betreiber einer LNG-Anlage steht es frei, Flexibilisierungsinstrumente anzubieten, die eine optimale und flexible Nutzung des Zwischenspeichers und der Regasifizierungseinheiten ermöglichen. Das Angebot muss transparent und diskriminierungsfrei erfolgen.
 
@@ -222,6 +226,8 @@ Der Betreiber einer LNG-Anlage ist verpflichtet, ungenutzte Kapazitäten von LNG
 
 2. der Bilanzwerte der betriebsnotwendigen Finanzanlagen und der Bilanzwerte des betriebsnotwendigen Umlaufvermögens unter Abzug des Steueranteils der Sonderposten mit Rücklageanteil
 
+sowie unter Abzug des Abzugskapitals und des verzinslichen Fremdkapitals. Grundstücke sind zu Anschaffungskosten anzusetzen. Es ist jeweils der Mittelwert aus Jahresanfangs- und Jahresendbestand anzusetzen. Soweit das nach den Sätzen 2 und 3 ermittelte betriebsnotwendige Eigenkapital einen Anteil von 40 Prozent des sich aus der Summe der Werte nach den Sätzen 2 und 3 ergebenden betriebsnotwendigen Vermögens übersteigt, ist der übersteigende Anteil dieses Eigenkapitals nach Absatz 4 zu verzinsen.
+
 (2) Als Abzugskapital ist das zinslos zur Verfügung stehende Kapital zu behandeln. Es muss jeweils der Mittelwert aus Jahresanfangs- und Jahresendbestand der folgenden Positionen angesetzt werden:
 
 1. Rückstellungen,
@@ -241,6 +247,8 @@ Der Betreiber einer LNG-Anlage ist verpflichtet, ungenutzte Kapazitäten von LNG
 1. Umlaufsrenditen inländischer Inhaberschuldverschreibungen – Anleihen von Unternehmen und
 
 2. Kredite an nichtfinanzielle Kapitalgesellschaften über eine Million Euro bei einer anfänglichen Zinsbindung mit einer Laufzeit von über einem Jahr bis zu fünf Jahren.
+
+Weitere Zuschläge sind unzulässig.
 
 ### § 19 — Kalkulatorische Steuern
 
@@ -266,6 +274,8 @@ Sonstige Erlöse und Erträge müssen, soweit sie sachlich dem Anlagenbetrieb zu
 
 2. den für diese Kalkulationsperiode nach Absatz 3 Satz 3 genehmigten Kosten.
 
+Liegen die Erlöse nach Satz 1 Nummer 1 über den Kosten nach Satz 1 Nummer 2, ist der Differenzbetrag zuzüglich einer Verzinsung des durchschnittlich gebundenen Differenzbetrages kostenmindernd in Ansatz zu bringen. Liegen die Erlöse nach Satz 1 Nummer 1 unter den Kosten nach Satz 1 Nummer 2, ist der Differenzbetrag zuzüglich einer Verzinsung des durchschnittlichen Differenzbetrages kostenerhöhend in Ansatz zu bringen. Die Verzinsung nach den Sätzen 2 und 3 richtet sich nach dem auf die letzten zehn abgeschlossenen Kalenderjahre bezogenen Durchschnitt der von der Deutschen Bundesbank veröffentlichten Umlaufsrendite festverzinslicher Wertpapiere inländischer Emittenten. Der durchschnittlich gebundene Betrag ergibt sich aus dem Mittelwert von Jahresanfangs- und Jahresendbestand der Differenz aus den erzielten Erlösen und den genehmigten Kosten. Die nach den Sätzen 1 bis 5 ermittelte und verzinste Differenz des letzten abgeschlossenen Kalenderjahres ist annuitätisch über bis zu fünf der auf die jeweilige Kalkulationsperiode folgenden Kalenderjahre durch Zu- und Abschläge auf die Kosten zu verteilen. Der Zeitraum, über den die Verteilung nach Satz 6 erfolgen soll, ist der Bundesnetzagentur vom Betreiber einer LNG-Anlage jeweils vor Beginn der erstmaligen Auflösung des Differenzbetrags schriftlich oder elektronisch anzuzeigen und darf nicht länger sein als die voraussichtlich verbleibende Betriebsdauer der LNG-Anlage. Die Annuitäten sind gemäß Satz 4 zu verzinsen.
+
 (2) Der Betreiber einer LNG-Anlage hat jährlich zum 30. Juni nach den §§ 15 bis 20 die für das folgende Kalenderjahr zu erwartenden Kosten des Betriebs der LNG-Anlage zu ermitteln und die Höhe dieser Kosten und deren Kalkulationsgrundlage an die Bundesnetzagentur schriftlich oder elektronisch zu übermitteln. Die Kalkulationsgrundlage ist so zu gestalten, dass ein sachkundiger Dritter ohne weitere Informationen die Ermittlung der Kosten und Kostenbestandteile nachvollziehen kann. Die Bundesnetzagentur hat die für das folgende Kalenderjahr zu erwartenden Kosten des Betriebs der LNG-Anlage zu prüfen und diese binnen sechs Monaten nach dem Eingang der vollständigen Kalkulationsgrundlage zu genehmigen, soweit sie nach den §§ 15 bis 20 berücksichtigungsfähig sind. Wird in diesem Zeitraum keine Genehmigung erteilt, darf der Betreiber der LNG-Anlage die von ihm ermittelten zu erwartenden Kosten für seine Entgeltbildung ansetzen. Abweichend von Satz 1 genügt es für die zu erwartenden Kosten für die Kalenderjahre 2022 und 2023, wenn diese Kosten spätestens mit dem Antrag nach § 23a Absatz 3 Satz 1 des Energiewirtschaftsgesetzes übermittelt werden. Für Kalenderjahre ab 2024 kann die Bundesnetzagentur einen späteren Übermittlungszeitpunkt anerkennen, wenn die Prüfung voraussichtlich weniger als sechs Monate in Anspruch nehmen wird. Wird die Kalkulationsgrundlage nach Satz 1 bis zum 30. Juni eines Kalenderjahres nicht oder nur unvollständig übermittelt, beginnt die Frist nach Satz 3 erst mit Eingang der vollständigen Kalkulationsgrundlage. Die Bundesnetzagentur kann die geltend gemachten Kosten unter Anwendung eines pauschalen Abschlags genehmigen, wenn die zu übermittelnden Unterlagen nicht rechtzeitig oder nicht vollständig vorgelegt wurden.
 
 (3) Der Betreiber einer LNG-Anlage hat jährlich zum 30. Juni nach den §§ 15 bis 20 die im vorangegangenen Kalenderjahr tatsächlich entstandenen anerkennungsfähigen Kosten zu ermitteln und die Höhe dieser Kosten und deren Kalkulationsgrundlage an die Bundesnetzagentur schriftlich oder elektronisch zu übermitteln. Die Kalkulationsgrundlage ist so zu gestalten, dass ein sachkundiger Dritter ohne weitere Informationen die Ermittlung der Kosten und Kostenbestandteile nachvollziehen kann. Die Bundesnetzagentur hat die für das vorangegangene Kalenderjahr tatsächlich entstandenen anerkennungsfähigen Kosten des Betriebs der LNG-Anlage zu prüfen und diese binnen 18 Monaten nach dem Eingang der vollständigen Kalkulationsgrundlage zu genehmigen, soweit sie nach den §§ 15 bis 20 berücksichtigungsfähig sind. Sie ist dabei an ihre Prüfungsfeststellungen in der Genehmigung der Plankosten nach Absatz 2 Satz 3 für das betreffende Kalenderjahr nicht gebunden. Wird keine Genehmigung erteilt, darf der Betreiber der LNG-Anlage die Kosten bei der Ermittlung des Differenzbetrages nach Absatz 1 ansetzen. Wird die Kalkulationsgrundlage nach Satz 1 bis zum 30. Juni eines Kalenderjahres nicht oder nur unvollständig übermittelt, beginnt die Frist nach Satz 3 erst mit Eingang der vollständigen Kalkulationsgrundlage. Die Bundesnetzagentur kann die geltend gemachten Kosten unter Anwendung eines pauschalen Abschlags genehmigen, wenn die zu übermittelnden Unterlagen nicht rechtzeitig oder nicht vollständig vorgelegt wurden.
@@ -281,6 +291,8 @@ Sonstige Erlöse und Erträge müssen, soweit sie sachlich dem Anlagenbetrieb zu
 2. eine vollständige Darstellung der Grundlagen und des Ablaufs der Ermittlung der Entgelte nach § 14 sowie sonstiger Aspekte, die aus Sicht des Betreibers der LNG-Anlage für die Entgelte von Relevanz sind, und
 
 3. einen Anhang.
+
+Die Angaben nach Satz 2 Nummer 1 und 2 müssen einen sachkundigen Dritten in die Lage versetzen, ohne weitere Informationen die Ermittlung der Entgelte vollständig nachzuvollziehen. Der Bericht ist zehn Jahre aufzubewahren.
 
 (2) Der zu dem Bericht nach Absatz 1 Satz 2 Nummer 3 zu erstellende Anhang muss enthalten:
 

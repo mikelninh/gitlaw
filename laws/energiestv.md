@@ -2,11 +2,235 @@
 
 **Abkürzung:** EnergieStV
 **Ausfertigungsdatum:** 2006-07-31
-**Stand:** Zuletzt geändert durch Art. 7 G v. 22.12.2025 I Nr. 341
+**Stand:** Zuletzt geändert durch Art. 12 G v. 25.9.2026 I Nr. 275
 
 ---
 
 ### Inhaltsübersicht
+
+| Allgemeines |  |
+| --- | --- |
+| § 1 | Begriffsbestimmungen |
+| § 1a | Zuständiges Hauptzollamt |
+| Zu den §§ 1 bis 3, 53 bis 53a und 55 des Gesetzes |  |
+| § 1b | Ergänzende Begriffsbestimmungen zum Gesetz |
+| § 1c | Steuertarif für schwefelhaltige Energieerzeugnisse |
+| Zu § 2 Abs. 3 und 4, § 27 Abs. 1, § 48 Abs. 1, § 52 Abs. 1 und § 66 Abs. 1 Nr. 12 des Gesetzes |  |
+| § 2 | Ordnungsgemäße Kennzeichnung |
+| § 3 | Antrag auf Zulassung von Kennzeichnungseinrichtungen |
+| § 4 | Zulassung von Kennzeichnungseinrichtungen |
+| § 5 | Antrag auf Bewilligung des Kennzeichnungsbetriebs |
+| § 6 | Bewilligung des Kennzeichnungsbetriebs |
+| § 7 | Pflichten des Inhabers des Kennzeichnungsbetriebs |
+| § 8 | Andere Energieerzeugnisse als Gasöle |
+| § 8a | Überprüfung und Erlöschen der Zulassung und der Bewilligung |
+| Zu § 3 Absatz 1 Satz 1 Nummer 1 und 2, § 37 Absatz 2 Satz 3 sowie zu den §§ 53 und 53a des Gesetzes |  |
+| § 9 | Anlagenbegriff |
+| Zu den §§ 3 und 53a des Gesetzes |  |
+| § 10 | Nutzungsgradermittlung |
+| Zu § 3 Absatz 1 Satz 1 Nummer 2 und Absatz 5 des Gesetzes |  |
+| § 11 | Pflichten des Anlagenbetreibers |
+| Zu § 3a des Gesetzes |  |
+| § 11a | Güterumschlag in Seehäfen |
+| Zu § 3b des Gesetzes |  |
+| § 11b | Verfahren bei offenen Rückforderungsanordnungen |
+| § 11c | Verfahren bei Unternehmen in Schwierigkeiten |
+| Zu § 6 des Gesetzes |  |
+| § 12 | Antrag auf Herstellererlaubnis |
+| § 13 | Einrichtung des Herstellungsbetriebs |
+| § 14 | Erteilung, Überprüfung und Erlöschen der Herstellererlaubnis |
+| § 15 | Pflichten des Herstellers, Steueraufsicht |
+| Zu § 7 des Gesetzes |  |
+| § 16 | Antrag auf Lagererlaubnis |
+| § 17 | Einrichtung des Lagers |
+| § 18 | Erteilung, Überprüfung und Erlöschen der Lagererlaubnis |
+| § 19 | Pflichten des Lagerinhabers, Steueraufsicht |
+| § 20 | Lagerbehandlung |
+| § 21 | Zugelassener Einlagerer, Erlaubnis und Pflichten |
+| § 22 | Lager ohne Lagerstätten |
+| Zu § 8 des Gesetzes |  |
+| § 23 | Entfernung und Entnahme von Energieerzeugnissen |
+| Zu den §§ 8, 9, 9a, 14, 16, 18c, 22 und 23 des Gesetzes |  |
+| § 23a | Steueranmeldung |
+| Zu den §§ 8, 9, 9a, 14, 15, 16, 17, 18, 18a, 20, 21, 22, 23, 30, 33, 34, 36, 37, 39, 40, 42, 43 und 44 des Gesetzes und § 61 Absatz 4 |  |
+| § 23b | Überprüfung der Steueranmeldung |
+| Zu § 9 des Gesetzes |  |
+| § 24 | Herstellung außerhalb eines Herstellungsbetriebs |
+| Zu den §§ 6 bis 9, 23, 24, 30 bis 32 und 38 des Gesetzes |  |
+| § 25 | Anzeichen für eine Gefährdung der Steuer |
+| Zu § 9a des Gesetzes |  |
+| § 26 | Registrierter Empfänger |
+| Zu § 9b des Gesetzes |  |
+| § 27 | Registrierter Versender |
+| Zu den §§ 9c und 9d Absatz 2 des Gesetzes |  |
+| § 28 | Begünstigte, Freistellungsbescheinigung |
+| Zu den §§ 9d bis 13 des Gesetzes |  |
+| § 28a | Teilnahme am EDV-gestützten Beförderungs- und Kontrollsystem |
+| § 28b | Erstellen des elektronischen Verwaltungsdokuments; Mitführen des eindeutigen Referenzcodes |
+| § 28c | Unbestimmter Empfänger |
+| § 29 | Art und Höhe der Sicherheitsleistung |
+| § 30 | Annullierung des elektronischen Verwaltungsdokuments |
+| § 31 | Änderung des Bestimmungsorts oder des Empfängers der Energieerzeugnisse bei Verwendung des elektronischen Verwaltungsdokuments |
+| § 32 | Aufteilung von Warensendungen während der Beförderung |
+| § 33 | Beförderung aus anderen Mitgliedstaaten und Beendigung von Beförderungen unter Steueraussetzung |
+| § 34 | Eingangs- und Ausfuhrmeldung bei Verwendung des elektronischen Verwaltungsdokuments |
+| § 35 | Beförderung im Steuergebiet ohne elektronisches Verwaltungsdokument |
+| § 36 | Beginn der Beförderung im Ausfallverfahren |
+| § 36a | Annullierung im Ausfallverfahren |
+| § 36b | Änderung des Bestimmungsorts oder des Empfängers der Energieerzeugnisse im Ausfallverfahren |
+| § 36c | Aufteilung im Ausfallverfahren |
+| § 36d | Eingangs- und Ausfuhrmeldung im Ausfallverfahren |
+| § 37 | Ersatznachweise für die Beendigung der Beförderung |
+| Zu § 14 des Gesetzes |  |
+| § 37a | Unregelmäßigkeiten während der Beförderung unter Steueraussetzung |
+| Zu den §§ 15, 15a, 15b und 15c des Gesetzes |  |
+| § 38 | Zertifizierter Empfänger |
+| § 38a | Zertifizierter Versender |
+| § 38b | Teilnahme am EDV-gestützten Beförderungs- und Kontrollsystem; Ausfallverfahren und vereinfachte Verfahren |
+| § 38c | Erstellen des vereinfachten elektronischen Verwaltungsdokuments |
+| § 38d | Änderung des Bestimmungsorts bei Verwendung des vereinfachten elektronischen Verwaltungsdokuments |
+| § 38e | Eingangsmeldung bei Verwendung des vereinfachten elektronischen Verwaltungsdokuments |
+| § 38f | Beförderung im Ausfallverfahren |
+| § 38g | Ersatznachweise für die Beendigung der Beförderung |
+| § 39 | (weggefallen) |
+| § 40 | (weggefallen) |
+| Zu den §§ 17, 18b, 21 und 46 des Gesetzes |  |
+| § 41 | Hauptbehälter |
+| Zu § 18 des Gesetzes |  |
+| § 42 | Versandhandel |
+| Zu § 18c des Gesetzes |  |
+| § 42a | Unregelmäßigkeiten während der Beförderung von Energieerzeugnissen des steuerrechtlich freien Verkehrs anderer Mitgliedstaaten |
+| Zu § 19b des Gesetzes |  |
+| § 43 | Einfuhr von Energieerzeugnissen aus Drittländern und Drittgebieten |
+| § 44 | (weggefallen) |
+| § 45 | (weggefallen) |
+| Zu den §§ 21, 65 Abs. 1 und § 66 Abs. 1 Nr. 12 des Gesetzes |  |
+| § 46 | Verkehrs-, Verbringungs- und Verwendungsbeschränkungen |
+| § 47 | Vermischungen in Kennzeichnungs- und anderen Betrieben |
+| § 48 | Vermischungen bei der Abgabe aus Transportmitteln |
+| § 49 | Spülvorgänge und sonstige Vermischungen, Steueranmeldung |
+| § 49a | Abgabe von sonstigen Energieerzeugnissen, Steueranmeldung |
+| § 49b | Nachweise für die Vorversteuerung |
+| Zu § 23 des Gesetzes |  |
+| § 49a | Abgabe von sonstigen Energieerzeugnissen |
+| § 50 | Anzeige |
+| § 51 | Pflichten, Steueraufsicht |
+| Zu den §§ 24 bis 30 des Gesetzes |  |
+| § 52 | Antrag auf Erlaubnis als Verwender oder Verteiler |
+| § 53 | Erteilung der Erlaubnis |
+| § 54 | Überprüfung und Erlöschen der Erlaubnis |
+| § 55 | Allgemeine Erlaubnis |
+| § 56 | Pflichten des Erlaubnisinhabers, Steueraufsicht |
+| § 57 | Bezug und Abgabe von steuerfreien Energieerzeugnissen |
+| Zu § 25 des Gesetzes |  |
+| § 58 | Verwendung zu anderen Zwecken |
+| Zu § 26 des Gesetzes |  |
+| § 59 | Eigenverbrauch |
+| Zu den §§ 17 und 27 des Gesetzes |  |
+| § 60 | Schiff- und Luftfahrt |
+| § 61 | Versteuerung von Energieerzeugnissen in Wasserfahrzeugen |
+| Zu § 31 des Gesetzes |  |
+| § 62 | Anmeldung des Kohlebetriebs |
+| § 63 | Einrichtung des Kohlebetriebs |
+| § 64 | Pflichten des Betriebsinhabers |
+| § 65 | Antrag auf Erlaubnis für Kohlebetriebe und Kohlelieferer |
+| § 66 | Erteilung, Überprüfung und Erlöschen der Erlaubnis |
+| § 67 | Pflichten des Erlaubnisinhabers |
+| § 68 | Bezug und Lagerung von unversteuerter Kohle |
+| § 69 | Lieferung von unversteuerter Kohle |
+| Zu § 34 des Gesetzes |  |
+| § 70 | Verbringen von Kohle in das Steuergebiet |
+| Zu § 35 des Gesetzes |  |
+| § 71 | Einfuhr von Kohle |
+| Zu § 37 des Gesetzes |  |
+| § 72 | Antrag auf Erlaubnis als Kohleverwender |
+| § 73 | Erteilung, Überprüfung und Erlöschen der Erlaubnis |
+| § 74 | Allgemeine Erlaubnis |
+| § 75 | Pflichten des Erlaubnisinhabers |
+| § 76 | Bezug und Lagerung von steuerfreier Kohle |
+| § 77 | Eigenverbrauch |
+| Zu § 38 des Gesetzes |  |
+| § 78 | Anmeldung für Lieferer, Entnehmer und Bezieher von Erdgas |
+| § 79 | Pflichten |
+| Zu § 39 des Gesetzes |  |
+| § 80 | Vorauszahlungen |
+| Zu § 40 des Gesetzes |  |
+| § 81 | Nicht leitungsgebundenes Verbringen |
+| Zu § 41 des Gesetzes |  |
+| § 82 | Nicht leitungsgebundene Einfuhr |
+| Zu § 44 des Gesetzes |  |
+| § 83 | Antrag auf Erlaubnis als Erdgasverwender oder als Erdgasverteiler |
+| § 84 | Erteilung, Überprüfung und Erlöschen der Erlaubnis |
+| § 84a | Allgemeine Erlaubnis |
+| § 85 | Pflichten des Erlaubnisinhabers |
+| § 86 | Eigenverbrauch |
+| Zu § 46 des Gesetzes |  |
+| § 87 | Steuerentlastung beim Verbringen aus dem Steuergebiet |
+| Zu § 47 des Gesetzes |  |
+| § 88 | Steuerentlastung bei Aufnahme in Steuerlager |
+| § 89 | Steuerentlastung für Kohlenwasserstoffanteile |
+| § 90 | Steuerentlastung bei steuerfreien Zwecken |
+| § 91 | Steuerentlastung für Kohle |
+| § 91a | Steuerentlastung für Erdgas bei Einspeisung |
+| Zu § 47a des Gesetzes |  |
+| § 91b | Steuerentlastung für den Eigenverbrauch |
+| Zu § 48 des Gesetzes |  |
+| § 92 | Steuerentlastung bei Spülvorgängen und versehentlichen Vermischungen |
+| Zu § 49 des Gesetzes |  |
+| § 93 | Steuerentlastung für zum Verheizen verwendete Energieerzeugnisse |
+| § 94 | (weggefallen) |
+| Zu § 51 des Gesetzes |  |
+| § 95 | Steuerentlastung für bestimmte Prozesse und Verfahren |
+| Zu § 52 des Gesetzes |  |
+| § 96 | Steuerentlastung für die Schifffahrt |
+| § 97 | Steuerentlastung für die Luftfahrt |
+| Zu den §§ 53 und 53a des Gesetzes |  |
+| § 98 | Steuerentlastung für die Stromerzeugung und die gekoppelte Erzeugung von Kraft und Wärme, Allgemeines |
+| Zu § 53 des Gesetzes |  |
+| § 99 | Steuerentlastung für die Stromerzeugung |
+| Zu § 53a des Gesetzes |  |
+| § 99a | Steuerentlastung für die gekoppelte Erzeugung von Kraft und Wärme |
+| § 99b | (weggefallen) |
+| § 99c | (weggefallen) |
+| § 99d | (weggefallen) |
+| Zu § 54 des Gesetzes |  |
+| § 100 | Steuerentlastung für Unternehmen |
+| § 100a | Verwendung von Wärme durch andere Unternehmen |
+| Zu § 55 des Gesetzes (weggefallen) |  |
+| § 101 | (weggefallen) |
+| Zu § 56 des Gesetzes |  |
+| § 102 | Steuerentlastung für den öffentlichen Personennahverkehr, Allgemeines |
+| § 102a | Steuerentlastung für den öffentlichen Personennahverkehr mit Schienenbahnen |
+| § 102b | Steuerentlastung für den öffentlichen Personennahverkehr mit Kraftfahrzeugen |
+| Zu § 57 des Gesetzes |  |
+| § 103 | Steuerentlastung für Betriebe der Land- und Forstwirtschaft |
+| Zu § 58 des Gesetzes |  |
+| § 103a | Steuerentlastung für ausländische Streitkräfte und Hauptquartiere (NATO) |
+| Zu § 58a des Gesetzes |  |
+| § 103b | Steuerentlastung im Zusammenhang mit der Gemeinsamen Sicherheits- und Verteidigungspolitik (GSVP) |
+| Zu § 59 des Gesetzes |  |
+| § 104 | Steuervergütung für Diplomatenbenzin und -dieselkraftstoff |
+| Zu § 66 Abs. 1 Nr. 2 des Gesetzes (weggefallen) |  |
+| § 105 | (weggefallen) |
+| Zu § 66 Absatz 1 Nummer 18 des Gesetzes (weggefallen) |  |
+| § 105a | (weggefallen) |
+| Zu den §§ 61 und 66 Abs. 1 Nr. 16 des Gesetzes |  |
+| § 106 | Steueraufsicht, Pflichten |
+| § 107 | Hinweispflichten bei Abgabe von Energieerzeugnissen |
+| Zu den §§ 65 und 66 Abs. 1 Nr. 16 des Gesetzes |  |
+| § 108 | Kontrollen, Sicherstellung |
+| Zu § 66 Abs. 1 Nr. 17 des Gesetzes |  |
+| § 109 | Vermischungen von versteuerten Energieerzeugnissen |
+| § 109a | Zeitlich begrenzte Fassungen einzelner Verordnungsvorschriften |
+| § 109b | (weggefallen) |
+| Zu § 66 Abs. 1 Nr. 13 des Gesetzes |  |
+| § 110 | Normen |
+| Zu § 156 Absatz 1 der Abgabenordnung |  |
+| § 110a | Kleinbetragsregelung |
+| Zu § 381 Abs. 1 der Abgabenordnung |  |
+| § 111 | Ordnungswidrigkeiten |
+| Schlussbestimmungen |  |
+| § 112 | Übergangsregelung |
 
 ## -: Allgemeines
 
@@ -14,19 +238,33 @@
 
 Im Sinne dieser Verordnung ist oder sind:
 
-1. zugelassene Kennzeichnungsstoffe: die in § 2 Abs. 1 genannten Rotfarbstoffe und der Markierstoff ACCUTRACETM PLUS sowie die nach § 2 Abs. 2 und 3 anzuerkennenden ausländischen Kennzeichnungsstoffe;
+1. zugelassene Kennzeichnungsstoffe:
 
-2. Kennzeichnungslösungen: Lösungen der in § 2 Abs. 1 aufgeführten Kennzeichnungsstoffe in Energieerzeugnissen oder anderen Lösungsmitteln, die zum Kennzeichnen von Gasölen oder ihnen gleichgestellten Energieerzeugnissen nach § 2 Abs. 4 des Gesetzes bestimmt sind;
+die in § 2 Abs. 1 genannten Rotfarbstoffe und der Markierstoff ACCUTRACETM PLUS sowie die nach § 2 Abs. 2 und 3 anzuerkennenden ausländischen Kennzeichnungsstoffe;
 
-3. Kennzeichnungseinrichtungen: Anlagen, in denen die Kennzeichnungslösung durch eine von einer Messeinrichtung gesteuerten Pumpe oder Regeleinrichtung in einem bestimmten Verhältnis dem zu kennzeichnenden Energieerzeugnis zugegeben oder in anderer Weise mengenproportional zugeführt und darin gleichmäßig verteilt wird. Eine Kennzeichnungseinrichtung umfasst auch das erforderliche Zubehör und Leitungen;
+2. Kennzeichnungslösungen:
 
-4. wesentliche Bauteile von Kennzeichnungseinrichtungen: Regel- und Messeinrichtungen, Mengen- und Messwerterfassungssysteme und Sicherungseinrichtungen;
+Lösungen der in § 2 Abs. 1 aufgeführten Kennzeichnungsstoffe in Energieerzeugnissen oder anderen Lösungsmitteln, die zum Kennzeichnen von Gasölen oder ihnen gleichgestellten Energieerzeugnissen nach § 2 Abs. 4 des Gesetzes bestimmt sind;
 
-5. Kennzeichnungsbetriebe: Betriebe, deren Inhabern die Kennzeichnung von Energieerzeugnissen nach § 6 bewilligt ist;
+3. Kennzeichnungseinrichtungen:
 
-6. leichtes Heizöl: Gasöle der Unterpositionen 2710 19 43 bis 2710 19 48 und der Unterpositionen 2710 20 11 bis 2710 20 19 der Kombinierten Nomenklatur (§ 1a Satz 1 Nummer 2 des Gesetzes), die nach § 2 Abs. 1 gekennzeichnet sind oder nach § 2 Abs. 2 und 3 als gekennzeichnet gelten;
+Anlagen, in denen die Kennzeichnungslösung durch eine von einer Messeinrichtung gesteuerten Pumpe oder Regeleinrichtung in einem bestimmten Verhältnis dem zu kennzeichnenden Energieerzeugnis zugegeben oder in anderer Weise mengenproportional zugeführt und darin gleichmäßig verteilt wird. Eine Kennzeichnungseinrichtung umfasst auch das erforderliche Zubehör und Leitungen;
 
-7. Lagerstätten für Energieerzeugnisse: Räume, Gefäße und Lagerplätze, in oder auf denen Energieerzeugnisse gelagert werden, sowie in den Fällen des § 7 Absatz 6 des Gesetzes die Fahrzeuge oder die Anhänger ohne Zulassung zum Straßenverkehr;
+4. wesentliche Bauteile von Kennzeichnungseinrichtungen:
+
+Regel- und Messeinrichtungen, Mengen- und Messwerterfassungssysteme und Sicherungseinrichtungen;
+
+5. Kennzeichnungsbetriebe:
+
+Betriebe, deren Inhabern die Kennzeichnung von Energieerzeugnissen nach § 6 bewilligt ist;
+
+6. leichtes Heizöl:
+
+Gasöle der Unterpositionen 2710 19 43 bis 2710 19 48 und der Unterpositionen 2710 20 11 bis 2710 20 19 der Kombinierten Nomenklatur (§ 1a Satz 1 Nummer 2 des Gesetzes), die nach § 2 Abs. 1 gekennzeichnet sind oder nach § 2 Abs. 2 und 3 als gekennzeichnet gelten;
+
+7. Lagerstätten für Energieerzeugnisse:
+
+Räume, Gefäße und Lagerplätze, in oder auf denen Energieerzeugnisse gelagert werden, sowie in den Fällen des § 7 Absatz 6 des Gesetzes die Fahrzeuge oder die Anhänger ohne Zulassung zum Straßenverkehr;
 
 8. EDV-gestütztes Beförderungs- und Kontrollsystem: System, über das Personen, die an Beförderungen von Energieerzeugnissen unter Steueraussetzung oder Lieferungen von Energieerzeugnissen zu gewerblichen Zwecken nach § 15 des Gesetzes beteiligt sind, elektronische Meldungen über Bewegungen von Energieerzeugnissen mit der Zollverwaltung austauschen; das System dient der Kontrolle dieser Bewegungen;
 
@@ -44,13 +282,23 @@ Im Sinne dieser Verordnung ist oder sind:
 
 13a. Delegierte Verordnung zum Unionszollkodex: die Delegierte Verordnung (EU) 2015/2446 der Kommission vom 28. Juli 2015 zur Ergänzung der Verordnung (EU) Nr. 952/2013 des Europäischen Parlaments und des Rates mit Einzelheiten zur Präzisierung von Bestimmungen des Zollkodex der Union (ABl. L 343 vom 29.12.2015, S. 1; L 87 vom 2.4.2016, S. 35; L 264 vom 30.9.2016, S. 44; L 101 vom 13.4.2017, S. 164), die zuletzt durch die Delegierte Verordnung (EU) 2021/234 (ABl. L 63 vom 23.2.2021, S. 1) geändert worden ist, in der jeweils geltenden Fassung;
 
-14. Stromsteuer-Durchführungsverordnung: die Stromsteuer-Durchführungsverordnung vom 31. Mai 2000 (BGBl. I S. 794), die zuletzt durch Artikel 3 der Verordnung vom 2. Januar 2018 (BGBl. I S. 84) geändert worden ist, in der jeweils geltenden Fassung;
+14. Stromsteuer-Durchführungsverordnung:
 
-15. lose Ware: unverpackte Energieerzeugnisse in einem Behältnis, das entweder Bestandteil des Beförderungsmittels oder ein ISO-Tankcontainer ist, sowie unverpackte Energieerzeugnisse in anderen Behältnissen mit einem Volumen von mehr als 210 Litern Inhalt;
+die Stromsteuer-Durchführungsverordnung vom 31. Mai 2000 (BGBl. I S. 794), die zuletzt durch Artikel 3 der Verordnung vom 2. Januar 2018 (BGBl. I S. 84) geändert worden ist, in der jeweils geltenden Fassung;
 
-16. KWK-Einheit: kleinste technisch selbständige Einrichtung zur gekoppelten Erzeugung von Kraft und Wärme (§ 1b Absatz 5);
+15. lose Ware:
 
-17. Stromerzeugungseinheit: kleinste technisch selbständige Einrichtung, mit der elektrische Energie erzeugt werden kann.
+unverpackte Energieerzeugnisse in einem Behältnis, das entweder Bestandteil des Beförderungsmittels oder ein ISO-Tankcontainer ist, sowie unverpackte Energieerzeugnisse in anderen Behältnissen mit einem Volumen von mehr als 210 Litern Inhalt;
+
+16. KWK-Einheit:
+
+kleinste technisch selbständige Einrichtung zur gekoppelten Erzeugung von Kraft und Wärme (§ 1b Absatz 5);
+
+17. Stromerzeugungseinheit:
+
+kleinste technisch selbständige Einrichtung, mit der elektrische Energie erzeugt werden kann.
+
+Die Begriffsbestimmung nach Satz 1 Nummer 1 gilt für § 21 Absatz 1 Satz 1 und § 65 Absatz 1 Satz 1 Nummer 2 und 3 des Gesetzes entsprechend und die Begriffsbestimmung nach Satz 1 Nummer 15 gilt für § 4 Nummer 3 des Gesetzes entsprechend.
 
 ### § 1a — Zuständiges Hauptzollamt
 
@@ -66,9 +314,23 @@ Soweit in dieser Verordnung oder in der Hauptzollamtszuständigkeitsverordnung n
 
 2. Siedlungsabfälle des Abfallschlüssels 20 03 nach der Anlage zu § 2 Absatz 1 der Abfallverzeichnis-Verordnung vom 10. Dezember 2001 (BGBl. I S. 3379), die zuletzt durch Artikel 7 des Gesetzes vom 15. Juli 2006 (BGBl. I S. 1619) geändert worden ist, in der jeweils geltenden Fassung,
 
-3. andere Abfälle nach der Anlage zu § 2 Absatz 1 der Abfallverzeichnis-Verordnung, in der jeweils geltenden Fassung, die im Durchschnitt einen Heizwert von höchstens 18 Megajoule je Kilogramm haben. Die Ermittlung des durchschnittlichen Heizwerts erfolgt a)monatlich je Verbrennungslinie oderb)bezogen auf einzelne oder mehrere Abfalllieferungen, wenn der Heizwert durch repräsentative Referenzanalysen nachgewiesen ist, und monatlich je Verbrennungslinie oder bezogen auf einzelne oder mehrere Abfalllieferungen, wenn der Heizwert durch repräsentative Referenzanalysen nachgewiesen ist, und
+3. andere Abfälle nach der Anlage zu § 2 Absatz 1 der Abfallverzeichnis-Verordnung, in der jeweils geltenden Fassung, die im Durchschnitt einen Heizwert von höchstens 18 Megajoule je Kilogramm haben. Die Ermittlung des durchschnittlichen Heizwerts erfolgt
 
-4. gasförmige Abfälle der Positionen 3824 und 3825 der Kombinierten Nomenklatur, die a)im Durchschnitt einen Heizwert von höchstens 18 Megajoule je Kilogramm haben undb)nach umweltrechtlichen Vorschriften behandelt werden müssen.Die Ermittlung des durchschnittlichen Heizwerts erfolgt monatlich a)je Verbrennungslinie oderb)rechnerisch auf der Grundlage von Analysen repräsentativer, durch mengenproportionale Probeentnahme gewonnener Sammelproben. im Durchschnitt einen Heizwert von höchstens 18 Megajoule je Kilogramm haben und nach umweltrechtlichen Vorschriften behandelt werden müssen. je Verbrennungslinie oder rechnerisch auf der Grundlage von Analysen repräsentativer, durch mengenproportionale Probeentnahme gewonnener Sammelproben.
+a) monatlich je Verbrennungslinie oder
+
+b) bezogen auf einzelne oder mehrere Abfalllieferungen, wenn der Heizwert durch repräsentative Referenzanalysen nachgewiesen ist, und
+
+4. gasförmige Abfälle der Positionen 3824 und 3825 der Kombinierten Nomenklatur, die
+
+a) im Durchschnitt einen Heizwert von höchstens 18 Megajoule je Kilogramm haben und
+
+b) nach umweltrechtlichen Vorschriften behandelt werden müssen.
+
+Die Ermittlung des durchschnittlichen Heizwerts erfolgt monatlich
+
+a) je Verbrennungslinie oder
+
+b) rechnerisch auf der Grundlage von Analysen repräsentativer, durch mengenproportionale Probeentnahme gewonnener Sammelproben.
 
 (2) Eine Verwendung von Energieerzeugnissen zum Verheizen im Sinn des § 1a Satz 1 Nummer 12 des Gesetzes liegt nicht vor, wenn das Energieerzeugnis ausschließlich zur Beseitigung seines Schadstoffpotenzials oder aus Sicherheitsgründen verbrannt wird oder wenn Energieerzeugnisse ausschließlich aus Sicherheitsgründen zum Betrieb von Zünd- oder Lockflammen verwendet werden.
 
@@ -88,10 +350,15 @@ Soweit in dieser Verordnung oder in der Hauptzollamtszuständigkeitsverordnung n
 
 Energieerzeugnisse nach § 2 Absatz 4 Satz 2 des Gesetzes werden bei einem Schwefelgehalt von mehr als 50 Milligramm je Kilogramm abweichend von § 2 Absatz 3 Satz 1 Nummer 1 Buchstabe a des Gesetzes ausschließlich nach dem Steuersatz des § 2 Absatz 3 Satz 1 Nummer 1 Buchstabe b des Gesetzes versteuert.
 
-## -: Zu § 2 Abs. 3 und 4, § 27 Abs. 1, § 48 Abs. 1, 
-§ 52 Abs. 1 und § 66 Abs. 1 Nr. 12 des Gesetzes
+## -: Zu § 2 Abs. 3 und 4, § 27 Abs. 1, § 48 Abs. 1, § 52 Abs. 1 und § 66 Abs. 1 Nr. 12 des Gesetzes
 
 ### § 2 — Ordnungsgemäße Kennzeichnung
+
+(1) Gasöle der Unterpositionen 2710 19 43 bis 2710 19 48 und der Unterpositionen 2710 20 11 bis 2710 20 19 der Kombinierten Nomenklatur sind dann ordnungsgemäß gekennzeichnet im Sinne von § 2 Abs. 3 Satz 1 Nr. 1, § 27 Abs. 1 Satz 2, § 48 Abs. 1 Satz 1 und § 52 Abs. 1 Satz 2 des Gesetzes, wenn sie im Steuergebiet vor der erstmaligen Abgabe in einem Kennzeichnungsbetrieb unter Verwendung von zugelassenen Kennzeichnungseinrichtungen mit 4,1 g N-Ethyl-1-(4-phenylazophenylazo)naphthyl-2-amin oder 5,3 g N-Ethylhexyl-1-(tolylazotolylazo)naphthyl-2-amin oder 6,1 g N-Tridecyl-1-(tolylazotolylazo)naphthyl-2-amin oder einem in der Farbwirkung äquivalenten Gemisch aus diesen Farbstoffen (Rotfarbstoffe) und 12,5 g ACCUTRACETM PLUS (Markierstoff – entspricht einem Gehalt von 9,5 g Butoxybenzol) auf 1 000 Liter bei 15 Grad Celsius gleichmäßig vermischt (gekennzeichnet) wurden.
+
+(2) Werden Gasöle der Unterpositionen 2710 19 43 bis 2710 19 48 und der Unterpositionen 2710 20 11 bis 2710 20 19 der Kombinierten Nomenklatur aus einem anderen Mitgliedstaat (§ 1a Satz 1 Nummer 5 des Gesetzes), einem Drittgebiet (§ 1a Satz 1 Nummer 6 des Gesetzes) oder einem Drittland (§ 1a Satz 1 Nummer 7 des Gesetzes) in das Steuergebiet verbracht oder eingeführt, gelten sie vorbehaltlich gegenteiliger Feststellung als ordnungsgemäß gekennzeichnet, wenn eine Bescheinigung in einer Amtssprache der Europäischen Union der für den Lieferer zuständigen Verbrauchsteuerverwaltung, des Herstellers oder des ausländischen Kennzeichners darüber vorgelegt wird, dass das Gasöl außerhalb des Steuergebiets gekennzeichnet worden ist und nach Art und Menge mindestens den Gehalt der in Absatz 1 genannten Kennzeichnungsstoffe und höchstens 18,75 g ACCUTRACETM PLUS (Markierstoff – entspricht einem Gehalt von höchstens 14,25 g Butoxybenzol) auf 1 000 Liter bei 15 Grad Celsius gleichmäßig verteilt enthält. Wird ein zu geringer Anteil an Kennzeichnungsstoffen festgestellt, gilt § 7 Absatz 2 Satz 6 bis 8 sinngemäß.
+
+(3) Gasöle der Unterpositionen 2710 19 43 bis 2710 19 48 und der Unterpositionen 2710 20 11 bis 2710 20 19 der Kombinierten Nomenklatur, die aus einem anderen Mitgliedstaat in das Steuergebiet verbracht werden und neben der nach Absatz 2 Satz 1 vorgeschriebenen Menge ACCUTRACETM PLUS andere als in Absatz 1 genannte Kennzeichnungsstoffe enthalten, gelten vorbehaltlich gegenteiliger Feststellung als ordnungsgemäß gekennzeichnet, wenn diese Kennzeichnungsstoffe in gleicher Weise (Rotfärbung) und mit vergleichbarer Zuverlässigkeit wie die in Absatz 1 genannten Kennzeichnungsstoffe das Erkennen als gekennzeichnetes Energieerzeugnis und die Unterscheidung von anderen Energieerzeugnissen ermöglichen. Die Generalzolldirektion bestimmt im Verwaltungswege, welche der in den anderen Mitgliedstaaten zugelassenen Kennzeichnungsverfahren die Voraussetzungen erfüllen und veröffentlicht das Ergebnis auf www.zoll.de. Weitere Voraussetzung ist, dass eine Bescheinigung in einer Amtssprache der Europäischen Union der für den Lieferer zuständigen Verbrauchsteuerverwaltung, des Herstellers oder des ausländischen Kennzeichners darüber vorgelegt wird, dass das Gasöl nach dem Recht des anderen Mitgliedstaats ordnungsgemäß gekennzeichnet ist.
 
 ### § 3 — Antrag auf Zulassung von Kennzeichnungseinrichtungen
 
@@ -122,6 +389,8 @@ Energieerzeugnisse nach § 2 Absatz 4 Satz 2 des Gesetzes werden bei einem Schwe
 6. Sie müssen sicher gegen unbefugte Eingriffe sein oder hiergegen durch Anlegen von Verschlüssen gesichert werden können,
 
 7. Sie müssen eine Vermischung von leichtem Heizöl mit nicht gekennzeichnetem Gasöl ausschließen.
+
+Die Zulassung kann mit Nebenbestimmungen nach § 120 Absatz 2 der Abgabenordnung verbunden werden. Die Zulassung ist zu widerrufen, wenn eine der in Satz 1 Nr. 1 bis 7 genannten Voraussetzungen nicht mehr erfüllt ist.
 
 (2) Das Hauptzollamt kann auf einzelne Anforderungen verzichten, wenn die Steuerbelange auf andere Weise ausreichend gesichert sind.
 
@@ -165,6 +434,8 @@ Energieerzeugnisse nach § 2 Absatz 4 Satz 2 des Gesetzes werden bei einem Schwe
 
 5. Die Kennzeichnungsstoffe müssen auch in der kleinsten nach den betrieblichen Verhältnissen in Betracht kommenden Abgabemenge an leichtem Heizöl in dem nach § 2 Abs. 1 bestimmten Mengenverhältnis gleichmäßig verteilt enthalten sein.
 
+Die Bewilligung ist zu widerrufen, wenn eine der in Satz 1 Nr. 1 bis 5 genannten Voraussetzungen nicht mehr erfüllt ist.
+
 (2) Das Hauptzollamt kann die Bewilligung der Kennzeichnung mit Nebenbestimmungen nach § 120 Absatz 2 der Abgabenordnung versehen, die eine Gefährdung der Steuerbelange ausschließen sollen.
 
 ### § 7 — Pflichten des Inhabers des Kennzeichnungsbetriebs
@@ -178,6 +449,8 @@ Energieerzeugnisse nach § 2 Absatz 4 Satz 2 des Gesetzes werden bei einem Schwe
 1. die bezogenen und verwendeten Kennzeichnungsstoffe und Kennzeichnungslösungen nach Zeitpunkt und Menge, Kennzeichnungslösungen auch nach Gehalt an Kennzeichnungsstoffen, beim Bezug, beim Mischen untereinander und bei der Verwendung zur Kennzeichnung in zugelassenen Aufzeichnungen und
 
 2. die Menge an selbst gekennzeichnetem leichten Heizöl nach Weisung des Hauptzollamts gesondert im Herstellungs- oder Lagerbuch oder in den an ihrer Stelle zugelassenen Aufzeichnungen oder - soweit er Inhaber eines Dienstleistungsbetriebs nach § 6 Abs. 1 Satz 1 ist - in anderen zugelassenen Aufzeichnungen
+
+zu erfassen.
 
 (4) Der Inhaber des Kennzeichnungsbetriebs hat Änderungen an Anlagen oder im technischen Ablauf dem Hauptzollamt vor ihrer Durchführung schriftlich anzuzeigen. Er darf geänderte Anlagen erst benutzen oder geänderte technische Abläufe erst anwenden, wenn das Hauptzollamt zugestimmt hat. Das Hauptzollamt kann hiervon Ausnahmen zulassen, wenn die Änderungen aus betrieblichen Unterlagen jederzeit erkennbar sind und die Steuerbelange nicht beeinträchtigt werden.
 
@@ -211,6 +484,8 @@ Energieerzeugnisse nach § 2 Absatz 4 Satz 2 des Gesetzes werden bei einem Schwe
 
 9. die Änderung der Firma oder des Inhabers bei einer Personenvereinigung, die Verlegung der Niederlassung an einen anderen Ort nach Ablauf von drei Monaten nach dem maßgebenden Ereignis,
 
+soweit die folgenden Absätze zum Zeitpunkt des Erlöschens nichts anderes bestimmen.
+
 (3) Teilen in den Fällen des Absatzes 2 Nummer 6 bis 8 die Erben, der Testamentsvollstrecker, der Nachlasspfleger, die Liquidatoren oder der Insolvenzverwalter dem zuständigen Hauptzollamt vor dem Erlöschen der Zulassung oder Bewilligung schriftlich mit, dass der Betrieb bis zum endgültigen Übergang auf einen anderen Inhaber oder bis zur Abwicklung des Unternehmens fortgeführt wird, so gilt die Zulassung oder Bewilligung für die Rechtsnachfolger, den Testamentsvollstrecker, den Nachlasspfleger, die Liquidatoren oder den Insolvenzverwalter bis spätestens zum Ablauf einer vom zuständigen Hauptzollamt festzusetzenden angemessenen Frist fort. Ein Widerruf nach Absatz 2 Nummer 1 bleibt hiervon unberührt. Soweit im Eröffnungsbeschluss eines Insolvenzverfahrens die Eigenverwaltung nach § 270 der Insolvenzordnung angeordnet und ein Sachwalter bestellt wurde, kann die Mitteilung nach Satz 1 ausschließlich durch den Inhaber der Zulassung oder der Bewilligung erfolgen.
 
 (4) Beantragen in den in Absatz 2 Nummer 5, 6 und 9 beschriebenen Fällen vor dem Erlöschen der Zulassung oder Bewilligung
@@ -220,6 +495,8 @@ Energieerzeugnisse nach § 2 Absatz 4 Satz 2 des Gesetzes werden bei einem Schwe
 2. die Inhaber des neuen Unternehmens oder
 
 3. die Inhaber des Unternehmens, bei dem die Änderungen eingetreten sind,
+
+eine neue Zulassung oder Bewilligung, gilt die Zulassung oder Bewilligung des Rechtsvorgängers für die Antragsteller bis zur Bestandskraft der Entscheidung über den Antrag fort. Absatz 2 Nummer 1 bleibt hiervon unberührt. Wird die neue Zulassung oder Bewilligung beantragt, kann, soweit sich keine Änderungen ergeben haben, auf die Angaben und Unterlagen Bezug genommen werden, die dem zuständigen Hauptzollamt bereits auf Grund der bisherigen Zulassung oder Bewilligung vorliegen. Mit Zustimmung des zuständigen Hauptzollamtes kann bei der Antragstellung auf die Verwendung des amtlich vorgeschriebenen Vordruckes verzichtet werden.
 
 (5) Die fortgeltende Zulassung oder Bewilligung erlischt
 
@@ -255,6 +532,8 @@ Energieerzeugnisse nach § 2 Absatz 4 Satz 2 des Gesetzes werden bei einem Schwe
 
 4. die Mengen der genutzten erzeugten thermischen und mechanischen oder elektrischen Energie.
 
+Das zuständige Hauptzollamt kann auf Antrag andere Ermittlungsmethoden zulassen, wenn steuerliche Belange nicht beeinträchtigt werden. Bei Anlagen zur gekoppelten Erzeugung von Kraft und Wärme, die ausschließlich wärmegeführt betrieben werden und weder über einen Notkühler noch über einen Bypass zur Umgehung des Abgaswärmetauschers verfügen, kann der Nutzungsgrad den technischen Beschreibungen entnommen werden. Unabhängige technische Gutachten über die individuellen Anlageneigenschaften können zur Bestimmung des Nutzungsgrads herangezogen werden.
+
 (2) Erzeugte thermische Energie gilt dann als genutzt, wenn sie außerhalb des Kraft-Wärme-Kopplungsprozesses verwendet wird, insbesondere für die Raumheizung, Warmwasserbereitung, Kälteerzeugung oder als Prozesswärme. Abwärme gilt nicht als genutzte thermische Energie im Sinn des Satzes 1.Abwärme ist insbesondere thermische Energie in Form von Strahlungswärme, die ungenutzt an die Umgebung abgegeben wird.
 
 ## -: Zu § 3 Absatz 1 Satz 1 Nummer 2 und Absatz 5 des Gesetzes
@@ -282,6 +561,8 @@ Energieerzeugnisse nach § 2 Absatz 4 Satz 2 des Gesetzes werden bei einem Schwe
 7. eine vorläufige Nutzungsgradberechnung und
 
 8. eine Darstellung der Mengenermittlung der eingesetzten Energieerzeugnisse.
+
+Der Betreiber hat auf Verlangen des Hauptzollamts weitere Angaben zu machen, wenn sie zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheinen.
 
 (4) Der Betreiber hat dem zuständigen Hauptzollamt Änderungen der nach Absatz 3 angegebenen Verhältnisse und eine endgültige Einstellung des Betriebs der Anlage innerhalb von vier Wochen schriftlich anzuzeigen.
 
@@ -347,7 +628,17 @@ Energieerzeugnisse nach § 2 Absatz 4 Satz 2 des Gesetzes werden bei einem Schwe
 
 1. eine Beschreibung der Herstellungsanlagen, der Lagerstätten, der Zapfstellen und der mit ihnen in Verbindung stehenden oder an sie angrenzenden Räume sowie in zweifacher Ausfertigung ein Lage- und Rohrleitungsplan;
 
-2. eine Betriebserklärung; darin sind allgemeinverständlich zu beschreiben a)das Herstellungsverfahren,b)die zu bearbeitenden Rohstoffe,c)die herzustellenden Erzeugnisse sowie deren für die Steuer maßgebenden Merkmale,d)die Nebenerzeugnisse und Abfälle;die Betriebserklärung ist durch eine schematische Darstellung zu ergänzen, soweit dies zu ihrem Verständnis erforderlich ist; das Herstellungsverfahren, die zu bearbeitenden Rohstoffe, die herzustellenden Erzeugnisse sowie deren für die Steuer maßgebenden Merkmale, die Nebenerzeugnisse und Abfälle;
+2. eine Betriebserklärung; darin sind allgemeinverständlich zu beschreiben
+
+a) das Herstellungsverfahren,
+
+b) die zu bearbeitenden Rohstoffe,
+
+c) die herzustellenden Erzeugnisse sowie deren für die Steuer maßgebenden Merkmale,
+
+d) die Nebenerzeugnisse und Abfälle;
+
+die Betriebserklärung ist durch eine schematische Darstellung zu ergänzen, soweit dies zu ihrem Verständnis erforderlich ist;
 
 3. eine Darstellung der Mengenermittlung und der Fabrikationsbuchführung;
 
@@ -395,6 +686,8 @@ Energieerzeugnisse nach § 2 Absatz 4 Satz 2 des Gesetzes werden bei einem Schwe
 
 9. die Änderung der Firma oder des Inhabers bei einer Personenvereinigung, die Verlegung der Niederlassung an einen anderen Ort nach Ablauf von drei Monaten nach dem maßgebenden Ereignis,
 
+soweit die folgenden Absätze zum Zeitpunkt des Erlöschens nichts anderes bestimmen.
+
 (3) Teilen in den Fällen des Absatzes 2 Nummer 6 bis 8 die Erben, der Testamentsvollstrecker, der Nachlassverwalter, der Nachlasspfleger, die Liquidatoren oder der Insolvenzverwalter dem zuständigen Hauptzollamt vor dem Erlöschen der Erlaubnis schriftlich mit, dass der Betrieb bis zum endgültigen Übergang auf einen anderen Inhaber oder bis zur Abwicklung des Unternehmens fortgeführt wird, gilt die Erlaubnis für die Rechtsnachfolger, den Testamentsvollstrecker, den Nachlasspfleger, die Liquidatoren oder den Insolvenzverwalter bis spätestens zum Ablauf einer vom zuständigen Hauptzollamt festzusetzenden angemessenen Frist fort. Ein Widerruf nach Absatz 2 Nummer 1 bleibt hiervon unberührt. Soweit im Eröffnungsbeschluss eines Insolvenzverfahrens die Eigenverwaltung nach § 270 der Insolvenzordnung angeordnet und ein Sachwalter bestellt wurde, kann die Mitteilung nach Satz 1 ausschließlich durch den Erlaubnisinhaber erfolgen.
 
 (4) Beantragen in den in Absatz 2 Nummer 5, 6 und 9 beschriebenen Fällen vor dem Erlöschen der Erlaubnis
@@ -404,6 +697,8 @@ Energieerzeugnisse nach § 2 Absatz 4 Satz 2 des Gesetzes werden bei einem Schwe
 2. die Inhaber des neuen Unternehmens oder
 
 3. die Inhaber des Unternehmens, bei dem die Änderungen eingetreten sind,
+
+eine neue Erlaubnis, gilt die Erlaubnis des Rechtsvorgängers für die Antragsteller bis zur Bestandskraft der Entscheidung über den Antrag fort. Absatz 2 Nummer 1 bleibt hiervon unberührt. Wird die neue Erlaubnis beantragt, kann, soweit sich keine Änderungen ergeben haben, auf die Angaben und Unterlagen Bezug genommen werden, die dem zuständigen Hauptzollamt auf Grund der bisherigen Erlaubnis bereits vorliegen. Mit Zustimmung des zuständigen Hauptzollamtes kann bei der Antragstellung auf die Verwendung des amtlich vorgeschriebenen Vordruckes verzichtet werden.
 
 (5) Die fortgeltende Erlaubnis erlischt
 
@@ -523,6 +818,8 @@ b) der Verladung von Energieerzeugnissen oder
 
 c) der Entgasung von Transportmitteln,
 
+dürfen im Lager verflüssigt werden. Der Lagerinhaber hat über die aufgefangenen Dämpfe und die verflüssigten Mengen Aufzeichnungen zu führen; die verflüssigten Mengen sind als Zugang im Lagerbuch zu führen.
+
 ### § 21 — Zugelassener Einlagerer, Erlaubnis und Pflichten
 
 (1) Die Erlaubnis nach § 7 Abs. 4 Satz 2 des Gesetzes ist nach amtlich vorgeschriebenem Vordruck bei dem Hauptzollamt zu beantragen, das die Erlaubnis für das Lager erteilt hat. Mit dem Antrag ist die schriftliche Zustimmung des Inhabers des Lagers zur Einlagerung vorzulegen. Der Antragsteller hat sich schriftlich damit einverstanden zu erklären, dass dem Inhaber des Lagers im Rahmen der Durchführung von Besteuerung, Außenprüfung und Steueraufsicht Sachverhalte, die für die ordnungsgemäße Besteuerung des Einlagerers erforderlich sind, bekannt werden. Im Übrigen gilt § 16 Absatz 1 Satz 2 und Absatz 2 sinngemäß; auf bereits beim Hauptzollamt vorliegende Unterlagen kann Bezug genommen werden. Das Hauptzollamt erteilt die Erlaubnis schriftlich oder elektronisch.
@@ -548,6 +845,8 @@ Für den Antrag, die Erteilung, die Überprüfung und das Erlöschen der Erlaubn
 2. zur Wartung, Reparatur oder Reinigung von Rohrleitungen und Lagerstätten oder
 
 3. als notwendige Proben zur Qualitätssicherung
+
+entnommen und anschließend wieder unmittelbar in das Steuerlager aufgenommen werden. Dies gilt auch für die in Absatz 1 genannten Fälle.
 
 (3) In den Fällen des Absatzes 2 hat der Steuerlagerinhaber Aufzeichnungen über die entnommenen und wieder aufgenommenen Energieerzeugnisse zu führen und die Wiederaufnahme in geeigneter Weise nachzuweisen. Das zuständige Hauptzollamt kann dazu Anordnungen treffen. Der Steuerlagerinhaber hat die Aufzeichnungen und Nachweise dem zuständigen Hauptzollamt auf Verlangen vorzulegen.
 
@@ -689,6 +988,8 @@ Die Generalzolldirektion legt durch eine Verfahrensanweisung fest, unter welchen
 
 3. zu einem Ort, an dem die Energieerzeugnisse das Verbrauchsteuergebiet der Europäischen Union verlassen, befördert werden oder in das externe Versandverfahren nach Artikel 226 Absatz 2 des Unionszollkodex überführt werden, sofern dies nach Artikel 189 Absatz 4 der Delegierten Verordnung zum Unionszollkodex vorgesehen ist (§ 13 Absatz 1 des Gesetzes),
 
+hat der Versender dem für ihn zuständigen Hauptzollamt vor Beginn der Beförderung unter Verwendung des EDV-gestützten Beförderungs- und Kontrollsystems den Entwurf des elektronischen Verwaltungsdokuments mit dem in Artikel 3 Absatz 1 der EMCS-Durchführungsverordnung vorgeschriebenen Datensatz zu übermitteln.
+
 (2) Das Hauptzollamt überprüft automatisiert die Angaben in dem Entwurf des elektronischen Verwaltungsdokuments. Bei Beförderungen vom Ort der Einfuhr erfolgt zusätzlich ein Abgleich mit der Zollanmeldung. Gibt es keine Beanstandungen, wird der Entwurf des elektronischen Verwaltungsdokuments mit einem eindeutigen Referenzcode versehen und dem Versender als elektronisches Verwaltungsdokument übermittelt. Beanstandungen werden dem Versender mitgeteilt.
 
 (3) Der Beförderer hat während der Beförderung den eindeutigen Referenzcode mitzuführen und auf Verlangen mitzuteilen. Das Hauptzollamt kann die Vorlage eines Ausdrucks des elektronischen Verwaltungsdokuments oder jedes anderen Handelspapiers verlangen.
@@ -747,6 +1048,8 @@ Die Generalzolldirektion legt durch eine Verfahrensanweisung fest, unter welchen
 
 3. die in der Verfahrensanweisung (§ 28a) festgelegten Bedingungen eingehalten werden.
 
+Um Energieerzeugnisse aufteilen zu können, hat der Versender dem für ihn zuständigen Hauptzollamt den Entwurf der Aufteilungsmitteilung mit dem in Artikel 6 Absatz 1 der EMCS-Durchführungsverordnung vorgeschriebenen Datensatz unter Verwendung des EDV-gestützten Beförderungs- und Kontrollsystems zu übermitteln.
+
 (2) Während der Beförderung von Energieerzeugnissen unter Steueraussetzung in andere Mitgliedstaaten (§ 11 Absatz 1 Nummer 1 des Gesetzes) kann der Versender die Energieerzeugnisse im Steuergebiet in zwei oder mehrere Warensendungen aufteilen, wenn die Voraussetzungen nach Absatz 1 Nummer 1 und 3 vorliegen. Um Energieerzeugnisse aufteilen zu können, hat der Versender dem für ihn zuständigen Hauptzollamt den Entwurf der Aufteilungsmitteilung mit dem in Artikel 6 Absatz 1 der EMCS-Durchführungsverordnung vorgeschriebenen Datensatz unter Verwendung des EDV-gestützten Beförderungs- und Kontrollsystems zu übermitteln.
 
 (3) Während der Beförderung von Energieerzeugnissen unter Steueraussetzung in andere Mitgliedstaaten (§ 11 Absatz 1 Nummer 1 des Gesetzes) kann der Versender die Energieerzeugnisse außerhalb des Steuergebiets in zwei oder mehrere Warensendungen aufteilen, wenn die Voraussetzungen nach Absatz 1 Nummer 1 und 3 vorliegen und der Mitgliedstaat, in dem die Energieerzeugnisse aufgeteilt werden, eine solche Aufteilung auf seinem Gebiet zulässt. Um Energieerzeugnisse aufteilen zu können, hat der Versender dem für ihn zuständigen Hauptzollamt den Entwurf der Aufteilungsmitteilung mit dem in Artikel 6 Absatz 1 der EMCS-Durchführungsverordnung vorgeschriebenen Datensatz unter Verwendung des EDV-gestützten Beförderungs- und Kontrollsystems zu übermitteln.
@@ -775,6 +1078,8 @@ Die Generalzolldirektion legt durch eine Verfahrensanweisung fest, unter welchen
 
 3. nach § 2 Absatz 1 Nummer 8 Buchstabe a, Absatz 2 Nummer 2 oder Absatz 3 des Gesetzes versteuert.
 
+Werden die Energieerzeugnisse außerhalb des Steuergebiets in Besitz genommen, ist die Aufnahme durch Inbesitznahme jedoch erst bewirkt, wenn der Steuerlagerinhaber erstmals im Steuergebiet Besitz an den Energieerzeugnissen ausübt. In den Fällen der Nummern 1 und 2 gilt die Inbesitznahme der Energieerzeugnisse durch den empfangenden Steuerlagerinhaber, im Fall der Nummer 3 gilt die Inbesitznahme durch denjenigen, an den die Energieerzeugnisse abgegeben werden, als Entfernung aus dem Steuerlager (§ 8 Absatz 1 Satz 1 des Gesetzes).
+
 (6) Auf Antrag kann das Hauptzollamt zulassen, dass der registrierte Empfänger Energieerzeugnisse unter Steueraussetzung nur durch Inbesitznahme in seinen Betrieb aufnimmt. Werden die Energieerzeugnisse außerhalb des Steuergebiets in Besitz genommen, ist die Aufnahme durch Inbesitznahme jedoch erst bewirkt, wenn der registrierte Empfänger erstmals im Steuergebiet Besitz an den Energieerzeugnissen ausübt. Die Sätze 1 und 2 gelten nicht für registrierte Empfänger im Einzelfall.
 
 (7) Für Lager ohne Lagerstätten (§ 7 Absatz 5 des Gesetzes) gilt die Inbesitznahme der Energieerzeugnisse durch den empfangenden Steuerlagerinhaber als Aufnahme in das Steuerlager und die Inbesitznahme durch denjenigen, an den die Energieerzeugnisse abgegeben werden, als Entfernung aus dem Steuerlager. Werden die Energieerzeugnisse außerhalb des Steuergebiets in Besitz genommen, ist die Aufnahme durch Inbesitznahme jedoch erst bewirkt, wenn der Steuerlagerinhaber erstmals im Steuergebiet Besitz an den Energieerzeugnissen ausübt.
@@ -795,6 +1100,8 @@ Die Generalzolldirektion legt durch eine Verfahrensanweisung fest, unter welchen
 
 2. in den Fällen des § 13 Absatz 1 Nummer 2 des Gesetzes in das externe Versandverfahren nach Artikel 226 Absatz 2 des Unionszollkodex überführt wurden, sofern dies nach Artikel 189 Absatz 4 der Delegierten Verordnung zum Unionszollkodex vorgesehen war.
 
+Satz 1 gilt auch bei der Ausfuhr von Teilmengen. Das Hauptzollamt übermittelt die Ausfuhrmeldung an den Steuerlagerinhaber als Versender im Steuergebiet oder an den registrierten Versender im Steuergebiet. Ausfuhrmeldungen, die von den zuständigen Behörden eines anderen Mitgliedstaats übermittelt wurden, werden durch das Hauptzollamt an den Versender im Steuergebiet weitergeleitet.
+
 (6) Die Eingangsmeldung nach Absatz 1 oder die Ausfuhrmeldung nach Absatz 5 gilt als Nachweis, dass die Beförderung der Energieerzeugnisse beendet wurde. Die Ausfuhrmeldung gilt nicht als Nachweis, wenn nachträglich festgestellt wird, dass die Energieerzeugnisse das Verbrauchsteuergebiet der Europäischen Union nicht verlassen haben oder nicht in das externe Versandverfahren nach Artikel 226 Absatz 2 des Unionszollkodex überführt wurden, sofern dies nach Artikel 189 Absatz 4 der Delegierten Verordnung zum Unionszollkodex vorgesehen war.
 
 (7) Dürfen die Energieerzeugnisse das Zollgebiet der Europäischen Union nicht verlassen, so erstellt das Hauptzollamt eine Meldung auf der Grundlage der von der Ausgangszollstelle übermittelten Informationen. Das Hauptzollamt erstellt auch eine Meldung, wenn Teilmengen das Zollgebiet der Europäischen Union nicht verlassen dürfen. Das Hauptzollamt übermittelt die Meldung über die nicht erfolgte Ausfuhr an den Steuerlagerinhaber als Versender im Steuergebiet oder an den registrierten Versender im Steuergebiet. Meldungen über die nicht erfolgte Ausfuhr, die von den zuständigen Behörden eines anderen Mitgliedstaats übermittelt wurden, werden durch das Hauptzollamt an den Versender im Steuergebiet weitergeleitet. Nach Eingang der Meldung über die nicht erfolgte Ausfuhr annulliert der Versender das elektronische Verwaltungsdokument, wenn die Beförderung noch nicht begonnen hat. Hat die Beförderung bereits begonnen, ändert der Versender den Bestimmungsort oder den Empfänger der Energieerzeugnisse.
@@ -810,6 +1117,8 @@ Auf Antrag des Versenders kann das Hauptzollamt, wenn die Steuerbelange dadurch 
 2. von Flüssiggasen, leichtem Heizöl oder Heizölen der Unterpositionen 2710 19 62 bis 2710 19 68 und der Unterpositionen 2710 20 31 bis 2710 20 39 der Kombinierten Nomenklatur im Steuergebiet,
 
 3. von Energieerzeugnissen in Rohrleitungen im Steuergebiet.
+
+Dies gilt nicht, wenn die Energieerzeugnisse über das Gebiet eines anderen Mitgliedstaats befördert werden.
 
 ### § 36 — Beginn der Beförderung im Ausfallverfahren
 
@@ -897,6 +1206,8 @@ Auf Antrag des Versenders kann das Hauptzollamt, wenn die Steuerbelange dadurch 
 
 3. das Steueraussetzungsverfahren in der Vergangenheit wiederholt für einen Teil der Beförderung nicht ordnungsgemäß beendet wurde und dem Steuerschuldner die Glaubhaftmachung von zum Beispiel Messfehlern oder Transportdifferenzen nicht möglich ist.
 
+Für die Fristen zur Abgabe der Steueranmeldung und für die Fälligkeit der Steuer gilt § 8 Absatz 3 bis 6 des Gesetzes entsprechend.
+
 (3) Einem Antrag auf Verzicht auf die sofortige Abgabe der Steueranmeldung kann nur stattgegeben werden, wenn der Antragsteller erklärt, dass er für alle im Antrag genannten Beförderungsvorgänge auf die Möglichkeit verzichtet nachzuweisen, dass eine Fehlmenge nicht auf eine Unregelmäßigkeit zurückzuführen ist. Die Steueranmeldung nach den Sätzen 1 und 2 hat unabhängig von der monatlichen Steueranmeldung zu erfolgen.
 
 (4) In den Fällen des § 14 Absatz 2 des Gesetzes gelten hinsichtlich der Nachweisführung die §§ 34 und 37 sinngemäß. Die Frist nach § 14 Absatz 2 Satz 5 des Gesetzes beginnt mit der schriftlichen oder elektronischen Bekanntgabe der Feststellung einer Unregelmäßigkeit gegenüber dem Steuerschuldner.
@@ -930,6 +1241,8 @@ Auf Antrag des Versenders kann das Hauptzollamt, wenn die Steuerbelange dadurch 
 2. die anfallende Sicherheit geleistet hat und
 
 3. an dem Verfahren nach § 38b, auch in Verbindung mit § 28a, teilnimmt.
+
+Absatz 3 Satz 2 und § 29 gelten entsprechend. Beabsichtigt der Erlaubnisinhaber zusätzlich zu den bewilligten Empfangsorten einen weiteren Empfangsort als zertifizierter Empfänger zu betreiben, gilt Absatz 5 entsprechend.
 
 (7) Der zertifizierte Empfänger hat Aufzeichnungen über die zu gewerblichen Zwecken empfangenen Energieerzeugnisse sowie ein Belegheft zu führen. Das Hauptzollamt kann dazu Anordnungen treffen. Zertifizierte Empfänger, die die empfangenen Energieerzeugnisse im Rahmen einer förmlichen Einzelerlaubnis verwenden oder verteilen, haben den Empfang nur im Verwendungsbuch oder in den an seiner Stelle zugelassenen Aufzeichnungen nachzuweisen.
 
@@ -965,6 +1278,8 @@ Auf Antrag des Versenders kann das Hauptzollamt, wenn die Steuerbelange dadurch 
 
 2. an dem Verfahren nach § 38b, auch in Verbindung mit § 28a, teilnimmt.
 
+Absatz 3 Satz 2 gilt entsprechend. Beabsichtigt er einen weiteren Versandort als zertifizierter Versender zu betreiben, gilt Absatz 5 entsprechend.
+
 (7) Der zertifizierte Versender hat Aufzeichnungen über die zu gewerblichen Zwecken in andere Mitgliedstaaten versandten Energieerzeugnisse sowie ein Belegheft zu führen. Das Hauptzollamt kann dazu Anordnungen treffen.
 
 (8) Beabsichtigt der zertifizierte Versender die nach Absatz 1 angegebenen Verhältnisse zu ändern, hat er dies dem Hauptzollamt unverzüglich schriftlich anzuzeigen.
@@ -989,6 +1304,8 @@ Auf Antrag des Versenders kann das Hauptzollamt, wenn die Steuerbelange dadurch 
 
 2. in das Steuergebiet, wenn die Beförderung durch das Gebiet eines anderen Mitgliedstaats erfolgt,
 
+so hat der zertifizierte Versender dem Hauptzollamt vor Beginn der Beförderung unter Verwendung des EDV-gestützten Beförderungs- und Kontrollsystems den Entwurf des vereinfachten elektronischen Verwaltungsdokuments nach amtlich vorgeschriebenem Datensatz zu übermitteln.
+
 (2) Für die Überprüfung der Angaben im Entwurf des vereinfachten elektronischen Verwaltungsdokuments gilt § 28b Absatz 2 entsprechend.
 
 (3) Während der Beförderung ist der eindeutige Referenzcode vom Beförderer mitzuführen und auf Anfrage mitzuteilen. Dies gilt auch bei der Beförderung von Energieerzeugnissen im Sinn des § 4 des Gesetzes aus anderen Mitgliedstaaten. In den Fällen des Absatzes 1 Nummer 2 ist ein Ausdruck des vereinfachten elektronischen Verwaltungsdokuments vom Beförderer mitzuführen.
@@ -1004,6 +1321,8 @@ Auf Antrag des Versenders kann das Hauptzollamt, wenn die Steuerbelange dadurch 
 1. in einen Lieferort, der von demselben zertifizierten Empfänger in demselben Mitgliedstaat betrieben wird, oder
 
 2. in den Abgangsort.
+
+Die Änderung in den Abgangsort ist auch möglich, wenn der zertifizierte Empfänger die Übernahme der Energieerzeugnisse ablehnt.
 
 (2) Für die Änderung des Bestimmungsorts oder des Empfängers der Energieerzeugnisse gilt § 31 Absatz 2, 3 und 6 entsprechend.
 
@@ -1053,6 +1372,8 @@ Hauptbehälter im Sinn des § 18b Absatz 2 Nummer 3, § 21 Absatz 1 Satz 3 Numme
 
 2. die vom Hersteller in alle Container desselben Typs fest eingebauten Behälter, die die unmittelbare Verwendung des Kraftstoffs für den Betrieb der Kühlanlage oder sonstiger Anlagen von Spezialcontainern während der Beförderung ermöglichen.
 
+Besteht ein Hauptbehälter aus mehr als einem Kraftstoffbehälter, ist ein Absperrventil in der Leitung zwischen zwei Kraftstoffbehältern unschädlich.
+
 ## -: Zu § 18 des Gesetzes
 
 ### § 42 — Versandhandel
@@ -1064,6 +1385,8 @@ Hauptbehälter im Sinn des § 18b Absatz 2 Nummer 3, § 21 Absatz 1 Satz 3 Numme
 1. schriftlich oder elektronisch die Unternehmensnummer mitgeteilt hat und
 
 2. der Versandhändler die erforderliche Sicherheit nach § 18 Absatz 3 des Gesetzes geleistet hat.
+
+Für die Sicherheitsleistung gilt § 29 entsprechend. Das Hauptzollamt kann auf die Sicherheitsleistung verzichten, wenn Steuerbelange dadurch nicht gefährdet werden.
 
 (3) Beauftragt der Versandhändler nach § 18 Absatz 3 des Gesetzes einen Steuervertreter, hat er diesen vor der ersten Lieferung mittels einer Anzeige nach amtlich vorgeschriebenem Vordruck bei dem für den Steuervertreter zuständigen Hauptzollamt zu benennen. Ein Antrag nach Absatz 1 ist in diesem Fall nicht erforderlich. Ist der Versandhändler bei Benennung des Steuervertreters bereits steuerlich in Erscheinung getreten, geht die Zuständigkeit auf das für den Steuervertreter zuständige Hauptzollamt über.
 
@@ -1107,6 +1430,14 @@ Energieerzeugnisse aus Drittländern und Drittgebieten sind in den Fällen des �
 
 2. das Verbringen oder die Einfuhr in das Steuergebiet in Verbindung mit einer Verwendung nach § 61 Absatz 1 Satz 1 Nummer 2 zulässig ist;
 
+das Hauptzollamt kann in besonderen Einzelfällen Ausnahmen zulassen. Abweichend von Satz 1 dürfen Energieerzeugnisse, die zugelassene Kennzeichnungsstoffe oder andere rot färbende Stoffe enthalten, als Kraftstoff in das Steuergebiet verbracht und verwendet werden, wenn sie in Hauptbehältern von Fahrzeugen, Spezialcontainern, Arbeitsmaschinen und -geräten sowie Kühl- und Klimaanlagen enthalten sind und wenn die Verwendung der Energieerzeugnisse als Kraftstoff
+
+1. in Fahrzeugen, ausgenommen Wasserfahrzeuge der privaten nicht gewerblichen Schifffahrt im Sinn des § 60 Absatz 3, in dem Land der Fahrzeugzulassung erlaubt ist,
+
+2. in Wasserfahrzeugen der privaten nicht gewerblichen Schifffahrt im Sinn des § 60 Absatz 3 in dem Land der Betankung erlaubt ist,
+
+3. in Spezialcontainern, Arbeitsmaschinen und -geräten sowie Kühl- und Klimaanlagen in dem Land, in dem der Besitzer seinen Firmensitz hat, erlaubt ist und sie nach ihrem Arbeitseinsatz regelmäßig dorthin zurückkehren.
+
 ### § 47 — Vermischungen in Kennzeichnungs- und anderen Betrieben
 
 (1) Werden aus Kennzeichnungs- oder anderen Betrieben leichtes Heizöl und nicht gekennzeichnete Gasöle der Unterpositionen 2710 19 43 bis 2710 19 48 und der Unterpositionen 2710 20 11 bis 2710 20 19 der Kombinierten Nomenklatur in wechselnder Folge abgegeben, sind Vermischungen nicht zulässig, wenn sie durch zumutbaren Aufwand vermieden werden können.
@@ -1123,11 +1454,17 @@ Energieerzeugnisse aus Drittländern und Drittgebieten sind in den Fällen des �
 
 (1) Wer leichtes Heizöl, nicht gekennzeichnete Gasöle der Unterpositionen 2710 19 43 bis 2710 19 48 und der Unterpositionen 2710 20 11 bis 2710 20 19 der Kombinierten Nomenklatur und ihnen gleichgestellte Energieerzeugnisse nach § 2 Abs. 4 des Gesetzes aus verschiedenen Kammern eines Transportmittels in wechselnder Folge oder nach Beladung eines Transportmittels mit dem jeweils anderen Energieerzeugnis abgibt, darf das Energieerzeugnis, das in den Rohrleitungen, in den Armaturen und im Abgabeschlauch oder in einzelnen dieser Teile des Transportmittels von der vorhergehenden Abgabe verblieben ist (Restmenge), nur beimischen, wenn
 
-1. folgende Mindestabgabemengen eingehalten werden:a)das Einhundertfache der Restmenge bei der Abgabe an Verwender oder an Einrichtungen, aus denen Kraftfahrzeuge oder Motoren unmittelbar mit Kraftstoff versorgt werden,b)das Zweihundertfache der Restmenge in anderen Fällen, das Einhundertfache der Restmenge bei der Abgabe an Verwender oder an Einrichtungen, aus denen Kraftfahrzeuge oder Motoren unmittelbar mit Kraftstoff versorgt werden, das Zweihundertfache der Restmenge in anderen Fällen,
+1. folgende Mindestabgabemengen eingehalten werden:
+
+a) das Einhundertfache der Restmenge bei der Abgabe an Verwender oder an Einrichtungen, aus denen Kraftfahrzeuge oder Motoren unmittelbar mit Kraftstoff versorgt werden,
+
+b) das Zweihundertfache der Restmenge in anderen Fällen,
 
 2. die Mindestabgabemenge in ein Behältnis abgegeben wird und
 
 3. das Beimischen der Restmenge zu Beginn des Abgabevorgangs erfolgt.
+
+Das Beimischen der Restmenge zu dem bereits abgegebenen Energieerzeugnis ist nicht zulässig. Bei der wechselseitigen Abgabe ist darauf zu achten, dass keine ungerechtfertigten Steuervorteile entstehen.
 
 (2) Der Beförderer hat zur Wahrung der Steuerbelange auf Verlangen des Hauptzollamts für Transportmittel Aufzeichnungen über Reihenfolge, Art, Menge und Empfänger der im einzelnen Fall abgegebenen Energieerzeugnisse zu führen, soweit sich dies nicht aus betrieblichen Unterlagen ergibt.
 
@@ -1160,6 +1497,8 @@ Energieerzeugnisse aus Drittländern und Drittgebieten sind in den Fällen des �
 1. aus dem biologisch abbaubaren Anteil von Abfällen gewonnen werden oder
 
 2. bei der Lagerung von Abfällen oder bei der Abwasserreinigung anfallen
+
+und nicht nach § 26 oder § 28 des Energiesteuergesetzes von der Steuer befreit sind, entgegen § 23 Absatz 6 Satz 2 des Energiesteuergesetzes zulassen, dass für die in einem Kalenderjahr entstandene Steuer eine Steuererklärung abzugeben ist, sofern die monatliche Steuer 200 Euro nicht übersteigt. Satz 1 gilt für Biokraft- und Bioheizstoffe, unvermischt mit anderen Energieerzeugnissen, sinngemäß.
 
 (3) Der Steuerschuldner hat die Steuererklärung nach Absatz 2 bis zum 15. Januar des folgenden Jahres abzugeben und darin die Steuer selbst zu berechnen (Steueranmeldung). Die Steuer, die in einem Kalenderjahr entstanden ist, ist am 10. Februar des auf die Entstehung folgenden Kalenderjahres fällig.
 
@@ -1201,6 +1540,8 @@ Der Steuerschuldner hat den Nachweis nach § 23 Absatz 1b des Gesetzes durch gee
 
 5. der Betrag der anzumeldenden und zu entrichtenden Steuer.
 
+Die Aufzeichnungen müssen so beschaffen sein, dass es einem sachverständigen Dritten innerhalb einer angemessenen Frist möglich ist, die Grundlagen für die Besteuerung festzustellen. Das Hauptzollamt kann weitere Aufzeichnungen vorschreiben oder besondere Anordnungen zu den Aufzeichnungen treffen, wenn dies zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheint. Es kann einfachere Aufzeichnungen zulassen oder auf Aufzeichnungen verzichten, wenn die Steuerbelange dadurch nicht beeinträchtigt werden.
+
 (3) Die mit der Steueraufsicht betrauten Amtsträger können für steuerliche Zwecke unentgeltlich Proben von Energieerzeugnissen zur Untersuchung entnehmen.
 
 (4) Der Anzeigepflichtige hat dem Hauptzollamt Änderungen der nach § 50 Abs. 2 angegebenen Verhältnisse sowie Überschuldung, drohende oder eingetretene Zahlungsunfähigkeit, Zahlungseinstellung und Stellung des Antrags auf Eröffnung eines Insolvenzverfahrens unverzüglich schriftlich anzuzeigen, soweit das Hauptzollamt nicht darauf verzichtet.
@@ -1219,7 +1560,15 @@ Der Steuerschuldner hat den Nachweis nach § 23 Absatz 1b des Gesetzes durch gee
 
 3. eine Darstellung der Buchführung über die Verwendung oder Verteilung der steuerfreien Energieerzeugnisse,
 
-4. in den Fällen des § 27 Abs. 2 Nr. 1 des Gesetzesa)in den Fällen einer gewerbsmäßigen Beförderung von Personen oder Sachen die erforderliche Genehmigung als Luftfahrtunternehmen, alle nachträglichen Änderungen und alle auf das Unternehmen bezogenen Verfügungen der Luftfahrtbehörde, in anderen Fällen eine Beschreibung des Gegenstands des Dienstleistungsbetriebs und ein Nachweis der Gewerbsmäßigkeit,b)eine Erklärung, in der anzugeben ist, welche Luftfahrzeuge, gegliedert nach Luftfahrzeugmuster und Kennzeichen, ausschließlich zu steuerfreien Zwecke nach § 27 Abs. 2 Nr. 1 des Gesetzes eingesetzt werden sollen,c)der Nachweis der Nutzungsberechtigung undd)die Lufttüchtigkeitszeugnisse der Luftfahrzeuge, in den Fällen einer gewerbsmäßigen Beförderung von Personen oder Sachen die erforderliche Genehmigung als Luftfahrtunternehmen, alle nachträglichen Änderungen und alle auf das Unternehmen bezogenen Verfügungen der Luftfahrtbehörde, in anderen Fällen eine Beschreibung des Gegenstands des Dienstleistungsbetriebs und ein Nachweis der Gewerbsmäßigkeit, eine Erklärung, in der anzugeben ist, welche Luftfahrzeuge, gegliedert nach Luftfahrzeugmuster und Kennzeichen, ausschließlich zu steuerfreien Zwecke nach § 27 Abs. 2 Nr. 1 des Gesetzes eingesetzt werden sollen, der Nachweis der Nutzungsberechtigung und die Lufttüchtigkeitszeugnisse der Luftfahrzeuge,
+4. in den Fällen des § 27 Abs. 2 Nr. 1 des Gesetzes
+
+a) in den Fällen einer gewerbsmäßigen Beförderung von Personen oder Sachen die erforderliche Genehmigung als Luftfahrtunternehmen, alle nachträglichen Änderungen und alle auf das Unternehmen bezogenen Verfügungen der Luftfahrtbehörde, in anderen Fällen eine Beschreibung des Gegenstands des Dienstleistungsbetriebs und ein Nachweis der Gewerbsmäßigkeit,
+
+b) eine Erklärung, in der anzugeben ist, welche Luftfahrzeuge, gegliedert nach Luftfahrzeugmuster und Kennzeichen, ausschließlich zu steuerfreien Zwecke nach § 27 Abs. 2 Nr. 1 des Gesetzes eingesetzt werden sollen,
+
+c) der Nachweis der Nutzungsberechtigung und
+
+d) die Lufttüchtigkeitszeugnisse der Luftfahrzeuge,
 
 5. in den Fällen des § 27 Abs. 2 Nr. 2, 3 und Abs. 3 des Gesetzes die Genehmigung des Luftfahrt-Bundesamts, der zuständigen Europäischen Agentur für Flugsicherheit oder des Bundesamts für Wehrtechnik und Beschaffung,
 
@@ -1259,6 +1608,8 @@ Das Hauptzollamt erteilt schriftlich oder elektronisch die Erlaubnis nach § 52 
 
 9. die Änderung der Firma oder des Inhabers bei einer Personenvereinigung, die Verlegung der Niederlassung an einen anderen Ort nach Ablauf von drei Monaten nach dem maßgebenden Ereignis,
 
+soweit die folgenden Absätze zum Zeitpunkt des Erlöschens nichts anderes bestimmen.
+
 (3) Teilen in den Fällen des Absatzes 2 Nummer 6 bis 8 die Erben, der Testamentsvollstrecker, der Nachlasspfleger, die Liquidatoren oder der Insolvenzverwalter dem zuständigen Hauptzollamt vor dem Erlöschen der Erlaubnis schriftlich mit, dass der Betrieb bis zum endgültigen Übergang auf einen anderen Inhaber oder bis zur Abwicklung des Unternehmens fortgeführt wird, gilt die Erlaubnis für die Rechtsnachfolger, den Testamentsvollstrecker, den Nachlasspfleger, die Liquidatoren oder den Insolvenzverwalter bis spätestens zum Ablauf einer vom zuständigen Hauptzollamt festzusetzenden angemessenen Frist fort. Ein Widerruf nach Absatz 2 Nummer 1 bleibt hiervon unberührt. Soweit im Eröffnungsbeschluss eines Insolvenzverfahrens die Eigenverwaltung nach § 270 der Insolvenzordnung angeordnet und ein Sachwalter bestellt wurde, kann die Mitteilung nach Satz 1 ausschließlich durch den Erlaubnisinhaber erfolgen.
 
 (4) Beantragen in den in Absatz 2 Nummer 5, 6 und 9 beschriebenen Fällen vor dem Erlöschen der Erlaubnis
@@ -1268,6 +1619,8 @@ Das Hauptzollamt erteilt schriftlich oder elektronisch die Erlaubnis nach § 52 
 2. die Inhaber des neuen Unternehmens oder
 
 3. die Inhaber des Unternehmens, bei dem die Änderungen eingetreten sind,
+
+eine neue Erlaubnis, gilt die Erlaubnis des Rechtsvorgängers für die Antragsteller bis zur Bestandskraft der Entscheidung über den Antrag fort. Absatz 2 Nummer 1 bleibt hiervon unberührt. Wird die neue Erlaubnis beantragt, kann, soweit sich keine Änderungen ergeben haben, auf die Angaben und Unterlagen Bezug genommen werden, die dem zuständigen Hauptzollamt bereits auf Grund der bisherigen Erlaubnis vorliegen. Mit Zustimmung des zuständigen Hauptzollamtes kann bei Antragstellung auf die Verwendung des amtlich vorgeschriebenen Vordruckes verzichtet werden.
 
 (5) Die fortgeltende Erlaubnis erlischt
 
@@ -1312,6 +1665,8 @@ Unter Verzicht auf eine förmliche Einzelerlaubnis werden nach Maßgabe der Anla
 3. als Verwender oder Verteiler aus dem Steuergebiet verbracht oder ausgeführt oder
 
 4. nach § 26 des Gesetzes zu steuerfreien Zwecken verwendet
+
+hat. Das Hauptzollamt kann Ausnahmen zulassen.
 
 (6) Der Erlaubnisinhaber hat einmal im Kalenderjahr den Bestand an steuerfreien Energieerzeugnissen aufzunehmen und ihn gleichzeitig mit dem Sollbestand dem Hauptzollamt spätestens sechs Wochen nach der Bestandsaufnahme nach amtlich vorgeschriebenem Vordruck anzumelden und dabei zu Mengenabweichungen Stellung zu nehmen. Der Erlaubnisinhaber hat den Zeitpunkt der Bestandsaufnahme dem Hauptzollamt drei Wochen vorher anzuzeigen. Das Hauptzollamt kann auf die Bestandsaufnahme, die Anmeldung und die Anzeige verzichten, wenn die Steuerbelange dadurch nicht beeinträchtigt werden. Die mit der Steueraufsicht betrauten Amtsträger können an der Bestandsaufnahme teilnehmen.
 
@@ -1373,6 +1728,8 @@ Unter Verzicht auf eine förmliche Einzelerlaubnis werden nach Maßgabe der Anla
 
 3. an andere Personen nur abgeben, wenn dies durch das Hauptzollamt zugelassen worden ist.
 
+Die Absätze 1 bis 3 gelten sinngemäß.
+
 (17) Die Absätze 4 und 7 Satz 1 sowie die Absätze 9 und 15 gelten nicht für den Inhaber einer allgemeinen Erlaubnis.
 
 ## -: Zu § 25 des Gesetzes
@@ -1402,6 +1759,8 @@ Teile des Herstellungs-, Gasgewinnungs- oder sonstigen Betriebs, in denen nach �
 5. Bewetterungs- und Entwässerungsanlagen,
 
 6. zum Betrieb gehörige Anlagen zur Energiegewinnung, die mit den Anlagen nach Nummer 1 räumlich zusammenhängen, soweit sie Energie zum Verbrauch im Betrieb abgeben; wird in den Anlagen Energie aus Energieerzeugnissen und anderen Stoffen gewonnen und den Verbrauchsstellen über ein einheitliches Leitungssystem zugeleitet, gilt die Energie aus Energieerzeugnissen als zum Verbrauch im Betrieb abgegeben.
+
+Die in den Betriebsteilen nach Satz 1 verwendeten Energieerzeugnisse sind nur insoweit von der Steuer befreit, als die weiteren Voraussetzungen des § 26 des Gesetzes gegeben sind.
 
 ## -: Zu den §§ 17 und 27 des Gesetzes
 
@@ -1465,6 +1824,8 @@ Teile des Herstellungs-, Gasgewinnungs- oder sonstigen Betriebs, in denen nach �
 
 2. zum Antrieb von Arbeitsmaschinen verwenden, die auf einem schwimmenden Arbeitsgerät nach § 60 Absatz 1a fest montiert sind und aufgrund eines eigenen Motors unabhängig vom Antriebsmotor des schwimmenden Arbeitsgeräts betrieben werden.
 
+Der Erlaubnisinhaber hat dem zuständigen Hauptzollamt die Verwendung der Energieerzeugnisse zu den nicht steuerfreien Zwecken unverzüglich anzuzeigen. Das Hauptzollamt kann davon abweichend eine Frist für die Abgabe der Anzeige bestimmen.
+
 (2) In begründeten Ausnahmefällen kann das Hauptzollamt auf Antrag zulassen, dass Inhaber von Erlaubnissen zur steuerfreien Verwendung von Energieerzeugnissen nach § 27 Abs. 1 des Gesetzes die Energieerzeugnisse unter Versteuerung nach dem jeweils zutreffenden Steuersatz des § 2 des Gesetzes zu nicht steuerfreien Zwecken verwenden.
 
 (3) Die Steuer entsteht in den Fällen der Absätze 1 und 2 mit der Verwendung der Energieerzeugnisse zu den nicht steuerfreien Zwecken. Steuerschuldner ist der Erlaubnisinhaber.
@@ -1506,6 +1867,8 @@ Der Kohlebetrieb muss so eingerichtet sein, dass die mit der Steueraufsicht betr
 2. die Menge der unversteuert an Inhaber einer Erlaubnis nach § 31 Abs. 4 oder § 37 Abs. 1 des Gesetzes gelieferten Kohle unter Angabe des Namens und der Anschrift des Empfängers sowie dessen Bezugsberechtigung,
 
 3. die Menge der unversteuert aus dem Steuergebiet verbrachten oder ausgeführten Kohle unter Angabe des Namens und der Anschrift des Empfängers.
+
+Die Aufzeichnungen müssen so beschaffen sein, dass es einem sachverständigen Dritten innerhalb einer angemessenen Frist möglich ist, die Grundlagen für die Besteuerung festzustellen. Das Hauptzollamt kann weitere Aufzeichnungen vorschreiben oder besondere Anordnungen zu den Aufzeichnungen treffen, wenn dies zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheint. Es kann einfachere Aufzeichnungen zulassen, soweit die Steuerbelange dadurch nicht beeinträchtigt werden.
 
 (3) Das Hauptzollamt kann eine Bestandsaufnahme anordnen. Es trifft in diesem Fall besondere Regelungen.
 
@@ -1552,6 +1915,8 @@ Der Kohlebetrieb muss so eingerichtet sein, dass die mit der Steueraufsicht betr
 4. die Menge der unversteuert aus dem Steuergebiet verbrachten oder ausgeführten Kohle unter Angabe des Namens und der Anschrift des Empfängers,
 
 5. der Betrag der anzumeldenden und zu entrichtenden Steuer.
+
+Die Aufzeichnungen müssen so beschaffen sein, dass es einem sachverständigen Dritten innerhalb einer angemessenen Frist möglich ist, die Grundlagen für die Besteuerung festzustellen. Das Hauptzollamt kann weitere Aufzeichnungen vorschreiben oder besondere Anordnungen zu den Aufzeichnungen treffen, wenn dies zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheint. Es kann einfachere Aufzeichnungen zulassen, soweit die Steuerbelange dadurch nicht beeinträchtigt werden.
 
 (3) Das Hauptzollamt kann eine Bestandsaufnahme anordnen. Es trifft in diesem Fall besondere Regelungen.
 
@@ -1649,6 +2014,8 @@ Unter Verzicht auf eine förmliche Einzelerlaubnis wird nach Maßgabe der Anlage
 
 3. die Menge der Kohle, für die die Steuer nach § 37 Absatz 2 Satz 4 des Gesetzes entstanden ist.
 
+Die Aufzeichnungen müssen so beschaffen sein, dass es einem sachverständigen Dritten innerhalb einer angemessenen Frist möglich ist zu prüfen, ob die Kohle zu dem in der Erlaubnis genannten Zweck verwendet wurde. Das Hauptzollamt kann weitere Aufzeichnungen vorschreiben oder besondere Anordnungen zu den Aufzeichnungen treffen, wenn dies zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheint. Es kann einfachere Aufzeichnungen zulassen, wenn die Steuerbelange dadurch nicht beeinträchtigt werden.
+
 (2a) Der Inhaber einer Erlaubnis zur steuerfreien Verwendung von Kohle nach § 37 Abs. 2 Satz 1 Nr. 4 in Verbindung mit § 51 Abs. 1 Nr. 1 des Gesetzes hat dem Hauptzollamt nach Ablauf jeden Kalenderjahres bis zum 31. März des folgenden Kalenderjahres eine Beschreibung der wirtschaftlichen Tätigkeiten nach § 72 Abs. 2 Nr. 2a für das abgelaufene Kalenderjahr erneut vorzulegen.
 
 (3) Das Hauptzollamt kann eine Bestandsaufnahme anordnen. Es trifft in diesem Fall besondere Regelungen.
@@ -1721,6 +2088,8 @@ Für die Teile des Kohlebetriebs, in denen Kohle nach § 37 Abs. 2 Satz 1 Nr. 2 
 
 6. der Betrag der anzumeldenden und zu entrichtenden Steuer.
 
+Das zuständige Hauptzollamt kann Anordnungen zu den Aufzeichnungen treffen und weitere Aufzeichnungen vorschreiben, wenn sie zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheinen. Der Anmeldepflichtige hat dem Hauptzollamt auf Verlangen die abgeschlossenen Aufzeichnungen oder die belegmäßigen Nachweise vorzulegen.
+
 (2a) Das Hauptzollamt kann anstelle der Aufzeichnungen nach amtlich vorgeschriebenem Vordruck betriebliche Aufzeichnungen, einfachere Aufzeichnungen oder einen belegmäßigen Nachweis zulassen, wenn die Steuerbelange dadurch nicht beeinträchtigt werden. Die Aufzeichnungen und der belegmäßige Nachweis müssen so beschaffen sein, dass es einem sachverständigen Dritten innerhalb einer angemessenen Frist möglich ist, die Grundlagen für die Besteuerung festzustellen. Der Anmeldepflichtige hat dem Hauptzollamt auf Verlangen die abgeschlossenen Aufzeichnungen oder die belegmäßigen Nachweise vorzulegen. Werden anstelle des amtlich vorgeschriebenen Vordrucks betriebliche Aufzeichnungen in elektronischer Form zugelassen, sind Anmeldepflichtige, die nach dem Handelsgesetzbuch oder der Abgabenordnung dazu verpflichtet sind, ordnungsmäßig kaufmännische Bücher zu führen und rechtzeitig Jahresabschlüsse aufzustellen, verpflichtet, im Hauptbuch ein oder mehrere Energiesteuerkonten für Erdgas zu führen. Ausgehend von den Aufzeichnungen in den Energiesteuerkonten für Erdgas müssen sämtliche Geschäftsvorfälle zur Ermittlung der Steuer und der Grundlagen ihrer Berechnung nachvollziehbar und nachprüfbar sein. In den Energiesteuerkonten für Erdgas sind sämtliche Geschäftsvorfälle zur Ermittlung der Steuer und der Grundlagen ihrer Berechnung zu erfassen. Wenn ein Geschäftsjahr abweichend vom Kalenderjahr endet, sind zur Feststellung der Geschäftsvorfälle eines Veranlagungsjahres zum 31. Dezember des Kalenderjahres ein Buchungsstopp sowie eine Abgrenzung der laufenden Geschäftsvorfälle durchzuführen. Für Entnahmen von Erdgas zum Selbstverbrauch sind Eigenbelege zu erstellen. Die Geschäftsvorfälle sind aus den betrieblichen Aufzeichnungen zu extrahieren, um die Anforderungen an die steuerlichen Aufzeichnungen zu erfüllen.
 
 (3) Der Anmeldepflichtige hat dem Hauptzollamt Änderungen der nach § 78 Abs. 2 angegebenen Verhältnisse sowie Überschuldung, drohende oder eingetretene Zahlungsunfähigkeit, Zahlungseinstellung und Stellung des Antrags auf Eröffnung eines Insolvenzverfahrens unverzüglich schriftlich anzuzeigen, soweit das Hauptzollamt nicht darauf verzichtet.
@@ -1733,13 +2102,25 @@ Für die Teile des Kohlebetriebs, in denen Kohle nach § 37 Abs. 2 Satz 1 Nr. 2 
 
 (2) Das Hauptzollamt kann auf Antrag bei der Festsetzung der Höhe der Vorauszahlungen dem Steuerschuldner voraussichtlich im gleichen Zeitraum zu gewährende Steuerentlastungen berücksichtigen, soweit die Steuerbelange dadurch nicht gefährdet sind. Satz 1 gilt nur dann, wenn der Entlastungsabschnitt das Kalenderjahr ist, die Festsetzung der zu entlastenden Steuer nicht vor der Festsetzung der Jahressteuerschuld erfolgt und wenn in den Fällen des
 
-1. § 51 Absatz 1 Nummer 1 des Gesetzes a)sich der maßgebende Zeitraum für die Zuordnung des Unternehmens zum Produzierenden Gewerbe nach § 15 Absatz 3 Satz 1 der Stromsteuer-Durchführungsverordnung bestimmt undb)die nach § 95 Absatz 3 erforderliche Betriebserklärung vorgelegt worden ist und die Beschreibung der wirtschaftlichen Tätigkeiten vom Antragsteller auf Verlangen des Hauptzollamts vorgelegt wird; sich der maßgebende Zeitraum für die Zuordnung des Unternehmens zum Produzierenden Gewerbe nach § 15 Absatz 3 Satz 1 der Stromsteuer-Durchführungsverordnung bestimmt und die nach § 95 Absatz 3 erforderliche Betriebserklärung vorgelegt worden ist und die Beschreibung der wirtschaftlichen Tätigkeiten vom Antragsteller auf Verlangen des Hauptzollamts vorgelegt wird;
+1. § 51 Absatz 1 Nummer 1 des Gesetzes
+
+a) sich der maßgebende Zeitraum für die Zuordnung des Unternehmens zum Produzierenden Gewerbe nach § 15 Absatz 3 Satz 1 der Stromsteuer-Durchführungsverordnung bestimmt und
+
+b) die nach § 95 Absatz 3 erforderliche Betriebserklärung vorgelegt worden ist und die Beschreibung der wirtschaftlichen Tätigkeiten vom Antragsteller auf Verlangen des Hauptzollamts vorgelegt wird;
 
 2. § 53 des Gesetzes die nach § 99 Absatz 3 erforderlichen Angaben und Unterlagen vom Antragsteller bereits vorgelegt worden sind;
 
-3. § 53a Absatz 1 oder Absatz 4 des Gesetzes a)die nach § 99a Absatz 4 erforderlichen Angaben und Unterlagen vom Antragsteller bereits vorgelegt worden sind undb)im Fall des § 53a Absatz 1 in Verbindung mit Absatz 3 des Gesetzes darüber hinaus sich der maßgebende Zeitraum für die Zuordnung des Unternehmens zum Produzierenden Gewerbe oder zur Land- und Forstwirtschaft nach § 15 Absatz 3 Satz 1 der Stromsteuer-Durchführungsverordnung bestimmt und die Beschreibung der wirtschaftlichen Tätigkeiten vom Antragsteller auf Verlangen des Hauptzollamts vorgelegt wird; die nach § 99a Absatz 4 erforderlichen Angaben und Unterlagen vom Antragsteller bereits vorgelegt worden sind und im Fall des § 53a Absatz 1 in Verbindung mit Absatz 3 des Gesetzes darüber hinaus sich der maßgebende Zeitraum für die Zuordnung des Unternehmens zum Produzierenden Gewerbe oder zur Land- und Forstwirtschaft nach § 15 Absatz 3 Satz 1 der Stromsteuer-Durchführungsverordnung bestimmt und die Beschreibung der wirtschaftlichen Tätigkeiten vom Antragsteller auf Verlangen des Hauptzollamts vorgelegt wird;
+3. § 53a Absatz 1 oder Absatz 4 des Gesetzes
 
-4. § 54 des Gesetzes a)sich der maßgebende Zeitraum für die Zuordnung des Unternehmens zum Produzierenden Gewerbe oder zur Land- und Forstwirtschaft nach § 15 Absatz 3 Satz 1 der Stromsteuer-Durchführungsverordnung bestimmt undb)die nach § 100 Absatz 3 erforderliche Beschreibung der wirtschaftlichen Tätigkeiten vom Antragsteller auf Verlangen des Hauptzollamts vorgelegt wird. sich der maßgebende Zeitraum für die Zuordnung des Unternehmens zum Produzierenden Gewerbe oder zur Land- und Forstwirtschaft nach § 15 Absatz 3 Satz 1 der Stromsteuer-Durchführungsverordnung bestimmt und die nach § 100 Absatz 3 erforderliche Beschreibung der wirtschaftlichen Tätigkeiten vom Antragsteller auf Verlangen des Hauptzollamts vorgelegt wird.
+a) die nach § 99a Absatz 4 erforderlichen Angaben und Unterlagen vom Antragsteller bereits vorgelegt worden sind und
+
+b) im Fall des § 53a Absatz 1 in Verbindung mit Absatz 3 des Gesetzes darüber hinaus sich der maßgebende Zeitraum für die Zuordnung des Unternehmens zum Produzierenden Gewerbe oder zur Land- und Forstwirtschaft nach § 15 Absatz 3 Satz 1 der Stromsteuer-Durchführungsverordnung bestimmt und die Beschreibung der wirtschaftlichen Tätigkeiten vom Antragsteller auf Verlangen des Hauptzollamts vorgelegt wird;
+
+4. § 54 des Gesetzes
+
+a) sich der maßgebende Zeitraum für die Zuordnung des Unternehmens zum Produzierenden Gewerbe oder zur Land- und Forstwirtschaft nach § 15 Absatz 3 Satz 1 der Stromsteuer-Durchführungsverordnung bestimmt und
+
+b) die nach § 100 Absatz 3 erforderliche Beschreibung der wirtschaftlichen Tätigkeiten vom Antragsteller auf Verlangen des Hauptzollamts vorgelegt wird.
 
 (3) Beträgt die Höhe der monatlichen Vorauszahlungen nicht mehr als 200 Euro, wird auf die Festsetzung von Vorauszahlungen verzichtet, wenn die Steuerbelange dadurch nicht beeinträchtigt werden.
 
@@ -1805,6 +2186,8 @@ Unter Verzicht auf eine förmliche Einzelerlaubnis werden nach Maßgabe der Anla
 
 4. die Menge des verflüssigten Erdgases, das steuerfrei aus dem Steuergebiet verbracht oder ausgeführt worden ist, unter Angabe des Namens und der Anschrift des Empfängers.
 
+Die Aufzeichnungen müssen so beschaffen sein, dass es einem sachverständigen Dritten innerhalb einer angemessenen Frist möglich ist zu prüfen, ob das Erdgas zu dem in der Erlaubnis genannten Zweck verwendet oder abgegeben wurde. Das Hauptzollamt kann weitere Aufzeichnungen vorschreiben oder besondere Anordnungen zu den Aufzeichnungen treffen, wenn dies zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheint. Es kann einfachere Aufzeichnungen zulassen, wenn die Steuerbelange dadurch nicht beeinträchtigt werden.
+
 (3) Der Erlaubnisinhaber hat dem zuständigen Hauptzollamt bis zum 15. Februar jeden Jahres das Erdgas anzumelden, das er im abgelaufenen Kalenderjahr
 
 1. als Verwender zu steuerfreien Zwecken nach § 44 Absatz 2b des Gesetzes bezogen oder zu anderen steuerfreien Zwecken verwendet hat,
@@ -1812,6 +2195,8 @@ Unter Verzicht auf eine förmliche Einzelerlaubnis werden nach Maßgabe der Anla
 2. als Verteiler zu den in der Anlage 1 zu dieser Verordnung aufgeführten steuerfreien Zwecken abgegeben hat oder
 
 3. als Verwender oder Verteiler aus dem Steuergebiet verbracht oder ausgeführt hat.
+
+Das Hauptzollamt kann Ausnahmen zulassen.
 
 (4) Der Erlaubnisinhaber hat dem Hauptzollamt Änderungen der nach § 83 Abs. 2 angegebenen Verhältnisse unverzüglich schriftlich anzuzeigen, soweit das Hauptzollamt nicht darauf verzichtet.
 
@@ -1865,6 +2250,8 @@ Für die Teile des Gasgewinnungsbetriebs (§ 44 Absatz 3 des Gesetzes), in denen
 
 2. im Fall des § 47 Absatz 1 Nummer 2 Buchstabe b des Gesetzes die Art, die Menge und die Herkunft der Gemische, aus denen Energieerzeugnisse im Sinne des § 4 des Gesetzes hergestellt worden sind, sowie die Art und die Menge der aus den Gemischen hergestellten Energieerzeugnisse.
 
+Abweichend von Satz 1 sind belegmäßige Nachweise anstelle des buchmäßigen Nachweises ausreichend, wenn die Steuerbelange dadurch nicht beeinträchtigt werden. Satz 2 gilt nicht für Antragsteller, die nach dem Handelsgesetzbuch oder der Abgabenordnung dazu verpflichtet sind, ordnungsmäßig kaufmännische Bücher zu führen und rechtzeitig Jahresabschlüsse aufzustellen.
+
 (4) Die Generalzolldirektion kann zur steuerlichen Vereinfachung im Verwaltungswege pauschale Sätze für die in den gasförmigen Gemischen enthaltenen Kohlenwasserstoffanteile festlegen und veröffentlicht das Ergebnis auf www.zoll.de.
 
 ### § 90 — Steuerentlastung bei steuerfreien Zwecken
@@ -1890,6 +2277,8 @@ Für die Teile des Gasgewinnungsbetriebs (§ 44 Absatz 3 des Gesetzes), in denen
 1. im Fall des § 47 Absatz 1 Nummer 5 Buchstabe a des Gesetzes die Art, die Menge und die Herkunft der in den Kohlebetrieb aufgenommenen Kohle,
 
 2. im Fall des § 47 Absatz 1 Nummer 5 Buchstabe b des Gesetzes die Art, die Menge, die Herkunft und der genaue Verwendungszweck der Kohle.
+
+Abweichend von Satz 1 sind belegmäßige Nachweise anstelle des buchmäßigen Nachweises ausreichend, wenn die Steuerbelange dadurch nicht beeinträchtigt werden. Satz 2 gilt nicht für Antragsteller, die nach dem Handelsgesetzbuch oder der Abgabenordnung dazu verpflichtet sind, ordnungsmäßig kaufmännische Bücher zu führen und rechtzeitig Jahresabschlüsse aufzustellen.
 
 ### § 91a — Steuerentlastung für Erdgas bei Einspeisung
 
@@ -1939,6 +2328,8 @@ Für die Teile des Gasgewinnungsbetriebs (§ 44 Absatz 3 des Gesetzes), in denen
 
 2. im Fall des § 49 Absatz 2 des Energiesteuergesetzes die Menge und die Herkunft der Energieerzeugnisse.
 
+Abweichend von Satz 1 sind belegmäßige Nachweise anstelle des buchmäßigen Nachweises ausreichend, wenn die Steuerbelange dadurch nicht beeinträchtigt werden. Satz 2 gilt nicht für Antragsteller, die nach dem Handelsgesetzbuch oder der Abgabenordnung dazu verpflichtet sind, ordnungsmäßig kaufmännische Bücher zu führen und rechtzeitig Jahresabschlüsse aufzustellen.
+
 (3a) Energieerzeugnisse, für die eine Steuerentlastung nach § 49 des Gesetzes gewährt wird, gelten als Energieerzeugnisse, die nach § 2 Absatz 3 des Gesetzes versteuert worden sind.
 
 (4) § 107 Abs. 2 gilt im Fall des § 49 Abs. 2 des Gesetzes sinngemäß.
@@ -1973,11 +2364,23 @@ Für die Teile des Gasgewinnungsbetriebs (§ 44 Absatz 3 des Gesetzes), in denen
 
 (4) Dem Antrag sind beizufügen:
 
-1. für jedes Wasserfahrzeug ein buchmäßiger Nachweis mit folgenden Angaben:a)Tag und Art der Fahrt,b)Abgangs- und Zielhafen, weitere Anlegestellen,c)Fahrtdauer und gegebenenfalls Betriebsstunden des Antriebsmotors und der Hilfsaggregate,d)gegebenenfalls Art und Mengen der außerhalb des Steuergebiets bezogenen Energieerzeugnisse,e)Art und Mengen der im Steuergebiet bezogenen und zu begünstigten Fahrten verwendeten Energieerzeugnisse, Tag und Art der Fahrt, Abgangs- und Zielhafen, weitere Anlegestellen, Fahrtdauer und gegebenenfalls Betriebsstunden des Antriebsmotors und der Hilfsaggregate, gegebenenfalls Art und Mengen der außerhalb des Steuergebiets bezogenen Energieerzeugnisse, Art und Mengen der im Steuergebiet bezogenen und zu begünstigten Fahrten verwendeten Energieerzeugnisse,
+1. für jedes Wasserfahrzeug ein buchmäßiger Nachweis mit folgenden Angaben:
+
+a) Tag und Art der Fahrt,
+
+b) Abgangs- und Zielhafen, weitere Anlegestellen,
+
+c) Fahrtdauer und gegebenenfalls Betriebsstunden des Antriebsmotors und der Hilfsaggregate,
+
+d) gegebenenfalls Art und Mengen der außerhalb des Steuergebiets bezogenen Energieerzeugnisse,
+
+e) Art und Mengen der im Steuergebiet bezogenen und zu begünstigten Fahrten verwendeten Energieerzeugnisse,
 
 2. Nachweise, dass das Wasserfahrzeug zu den in § 27 Abs. 1 des Gesetzes genannten Zwecken eingesetzt wurde,
 
 3. Unterlagen über die Versteuerung der Energieerzeugnisse.
+
+Das zuständige Hauptzollamt kann auf Antrag unter Auflagen von den Pflichten nach Satz 1 befreien, soweit die Steuerbelange dadurch nicht beeinträchtigt werden.
 
 (5) Werden versteuerte Energieerzeugnisse für die Herstellung oder im Rahmen von Instandhaltungsmaßnahmen von Wasserfahrzeugen bezogen, kann das zuständige Hauptzollamt andere als die in Absatz 4 genannten Nachweise zulassen, wenn die Steuerbelange dadurch nicht beeinträchtigt werden. Absatz 4 Satz 2 gilt sinngemäß.
 
@@ -1991,11 +2394,21 @@ Für die Teile des Gasgewinnungsbetriebs (§ 44 Absatz 3 des Gesetzes), in denen
 
 1. die in § 52 Abs. 2 Satz 2 Nr. 4 Buchstabe a, c und d bezeichneten Unterlagen,
 
-2. für jedes Luftfahrzeug ein buchmäßiger Nachweis mit folgenden Angaben:a)Tag und Art des Fluges,b)Start- und Bestimmungsflugplatz, Ort der Zwischenlandung,c)Flugdauer,d)Art und Mengen der übernommenen und verbrauchten Energieerzeugnisse, Tag und Art des Fluges, Start- und Bestimmungsflugplatz, Ort der Zwischenlandung, Flugdauer, Art und Mengen der übernommenen und verbrauchten Energieerzeugnisse,
+2. für jedes Luftfahrzeug ein buchmäßiger Nachweis mit folgenden Angaben:
+
+a) Tag und Art des Fluges,
+
+b) Start- und Bestimmungsflugplatz, Ort der Zwischenlandung,
+
+c) Flugdauer,
+
+d) Art und Mengen der übernommenen und verbrauchten Energieerzeugnisse,
 
 3. Nachweise, dass das Luftfahrzeug zu den in § 27 Abs. 2 des Gesetzes genannten Zwecken eingesetzt wurde,
 
 4. Unterlagen über die Versteuerung der Energieerzeugnisse.
+
+Das zuständige Hauptzollamt kann auf Antrag unter Auflagen von den Pflichten nach Satz 1 befreien, soweit die Steuerbelange dadurch nicht beeinträchtigt werden.
 
 (4) Werden versteuerte Energieerzeugnisse für die Entwicklung und Herstellung von Luftfahrzeugen oder im Rahmen von Instandhaltungsmaßnahmen von Luftfahrzeugen durch die in § 60 Abs. 8 genannten Betriebe bezogen, kann das zuständige Hauptzollamt andere als die in Absatz 3 genannten Nachweise zulassen, wenn die Steuerbelange dadurch nicht beeinträchtigt werden. Zusätzlich ist die in § 52 Abs. 2 Satz 2 Nr. 5 bezeichnete Genehmigung vorzulegen. Absatz 3 Satz 2 gilt sinngemäß.
 
@@ -2035,6 +2448,8 @@ Für die Teile des Gasgewinnungsbetriebs (§ 44 Absatz 3 des Gesetzes), in denen
 
 2. die nach § 80 Absatz 2 Satz 1 und 2 Nummer 3 dem Steuerschuldner voraussichtlich zu gewährende Steuerentlastung nicht bereits bei der Festsetzung der Höhe der Vorauszahlungen für den gleichen Zeitraum berücksichtigt wurde.
 
+Wird als Entlastungsabschnitt das Kalenderjahr zugrunde gelegt, ist der Jahresnutzungsgrad oder für jeden Kalendermonat des Kalenderjahres der jeweilige Monatsnutzungsgrad der Anlage nachzuweisen. Wird dagegen ein anderer Entlastungsabschnitt gewählt, ist für jeden Monat des Entlastungsabschnitts der jeweilige Monatsnutzungsgrad nachzuweisen.
+
 (3) Entlastungsabschnitt im Fall des § 53a Absatz 1 des Gesetzes in Verbindung mit § 53a Absatz 3 des Gesetzes ist das Kalenderjahr. Hiervon abweichend kann ein Antragsteller das Kalenderhalbjahr, das Kalendervierteljahr oder den Kalendermonat als Entlastungsabschnitt wählen. Das Wahlrecht kann einmalig für jeweils ein Kalenderjahr ausgeübt werden. Eine Steuerentlastung nach Satz 2 wird nur gewährt, wenn
 
 1. sich der maßgebliche Zeitraum für die Zuordnung eines Unternehmens zum Produzierenden Gewerbe oder zur Land- und Forstwirtschaft nach § 15 Absatz 3 Satz 1 der Stromsteuer-Durchführungsverordnung bestimmt,
@@ -2042,6 +2457,8 @@ Für die Teile des Gasgewinnungsbetriebs (§ 44 Absatz 3 des Gesetzes), in denen
 2. der Entlastungsbetrag bereits im jeweils ersten gewählten Entlastungsabschnitt eines Kalenderjahres mindestens 10 000 Euro beträgt und
 
 3. die nach § 80 Absatz 2 Satz 1 und 2 Nummer 3 dem Steuerschuldner voraussichtlich zu gewährende Steuerentlastung nicht bereits bei der Festsetzung der Höhe der Vorauszahlungen für den gleichen Zeitraum berücksichtigt wurde.
+
+Wird als Entlastungsabschnitt das Kalenderjahr zugrunde gelegt, ist der Jahresnutzungsgrad oder für jeden Kalendermonat des Kalenderjahres der jeweilige Monatsnutzungsgrad der Anlage nachzuweisen. Wird dagegen ein anderer Entlastungsabschnitt gewählt, ist für jeden Monat des Entlastungsabschnitts der jeweilige Monatsnutzungsgrad nachzuweisen.
 
 (4) Bei erstmaliger Antragstellung ist dem Antrag für die Anlage eine Betriebserklärung nach amtlich vorgeschriebenem Vordruck beizufügen; soweit darin Daten zu Stromerzeugungseinheiten verlangt werden, die bereits zutreffend im Marktstammdatenregister enthalten sind, ist eine Angabe nicht erneut erforderlich. Weiteren Anträgen muss eine Betriebserklärung nur beigefügt werden, wenn sich Änderungen gegenüber den dem Hauptzollamt bereits vorliegenden Angaben und Unterlagen ergeben haben und Änderungen in Bezug auf die Stromerzeugungseinheiten nicht zutreffend im Marktstammdatenregister ersichtlich sind. Das Hauptzollamt kann weitere Angaben und Unterlagen verlangen, wenn dies zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich ist. Bei mehreren an einem Standort unmittelbar miteinander verbundenen KWK-Einheiten, Stromerzeugungseinheiten oder KWK- und Stromerzeugungseinheiten sind die nach den Sätzen 1 bis 3 erforderlichen Angaben für jede zur Anlage gehörende KWK-Einheit oder Stromerzeugungseinheit vorzulegen. Der Antragsteller hat Änderungen der nach den Sätzen 1 bis 4 angegebenen Verhältnisse dem Hauptzollamt jeweils mit dem nächsten Antrag auf eine Steuerentlastung mitzuteilen.
 
@@ -2079,7 +2496,13 @@ Für die Teile des Gasgewinnungsbetriebs (§ 44 Absatz 3 des Gesetzes), in denen
 
 1. die Art, die Menge, die Herkunft und der genaue Verwendungszweck der verbrauchten Energieerzeugnisse,
 
-2. soweit die erzeugte Wärme durch ein anderes Unternehmen des Produzierenden Gewerbes oder der Land- und Forstwirtschaft verwendet worden ist (§ 100a): a)der Name und die Anschrift dieses anderen Unternehmens sowieb)die Wärmemengen, die durch dieses andere Unternehmen jeweils verwendet worden sind, sowie die Menge der für die Erzeugung der Wärme jeweils verbrauchten Energieerzeugnisse. der Name und die Anschrift dieses anderen Unternehmens sowie die Wärmemengen, die durch dieses andere Unternehmen jeweils verwendet worden sind, sowie die Menge der für die Erzeugung der Wärme jeweils verbrauchten Energieerzeugnisse.
+2. soweit die erzeugte Wärme durch ein anderes Unternehmen des Produzierenden Gewerbes oder der Land- und Forstwirtschaft verwendet worden ist (§ 100a):
+
+a) der Name und die Anschrift dieses anderen Unternehmens sowie
+
+b) die Wärmemengen, die durch dieses andere Unternehmen jeweils verwendet worden sind, sowie die Menge der für die Erzeugung der Wärme jeweils verbrauchten Energieerzeugnisse.
+
+Abweichend von Satz 1 sind belegmäßige Nachweise anstelle des buchmäßigen Nachweises ausreichend, wenn die Steuerbelange dadurch nicht beeinträchtigt werden. Satz 2 gilt nicht für Antragsteller, die nach dem Handelsgesetzbuch oder der Abgabenordnung dazu verpflichtet sind, ordnungsmäßig kaufmännische Bücher zu führen und rechtzeitig Jahresabschlüsse aufzustellen.
 
 ### § 100a — Verwendung von Wärme durch andere Unternehmen
 
@@ -2088,6 +2511,8 @@ Für die Teile des Gasgewinnungsbetriebs (§ 44 Absatz 3 des Gesetzes), in denen
 1. für jedes die Wärme verwendende andere Unternehmen des Produzierenden Gewerbes oder der Land- und Forstwirtschaft eine Selbsterklärung dieses anderen Unternehmens nach Absatz 2 und
 
 2. eine Aufstellung, in der die für die Wärmeerzeugung verwendeten Energieerzeugnisse diesen anderen Unternehmen jeweils zugeordnet werden.
+
+Die Vorlage einer Selbsterklärung nach Satz 1 Nummer 1 ist nicht erforderlich, wenn diese dem zuständigen Hauptzollamt für das Kalenderjahr, für das die Steuerentlastung beantragt wird, bereits vorliegt.
 
 (2) Die Selbsterklärung ist gemäß Satz 2 und 3 nach amtlich vorgeschriebenem Vordruck abzugeben. Darin hat das andere Unternehmen des Produzierenden Gewerbes oder der Land- und Forstwirtschaft insbesondere seine wirtschaftlichen Tätigkeiten im maßgebenden Zeitraum zu beschreiben. § 100 Absatz 3 Satz 2 gilt entsprechend. Auf die Beschreibung der wirtschaftlichen Tätigkeiten wird verzichtet, wenn dem für das andere Unternehmen des Produzierenden Gewerbes oder der Land- und Forstwirtschaft zuständigen Hauptzollamt eine Beschreibung der wirtschaftlichen Tätigkeiten für den maßgebenden Zeitraum bereits vorliegt. Die Selbsterklärung gilt als Steuererklärung im Sinn der Abgabenordnung.
 
@@ -2123,7 +2548,15 @@ Für die Teile des Gasgewinnungsbetriebs (§ 44 Absatz 3 des Gesetzes), in denen
 
 (6) Der öffentliche Personennahverkehr mit Schienenbahnen oder mit Kraftfahrzeugen umfasst auch die damit zusammenhängenden notwendigen Betriebsfahrten. Notwendige Betriebsfahrten sind
 
-1. An- und Abfahrten a)von und zu der Einsatzstelle,b)von und zu dem Betriebshof,c)von der und zu der Wohnung des Fahrzeugführers; dies umfasst auch Sammeltransporte mit Fahrzeugen, die nicht im genehmigten Linienverkehr eingesetzt sind,d)vom Endhaltepunkt einer Linie oder Strecke zum Anfangspunkt der nächsten Linie oder Strecke, von und zu der Einsatzstelle, von und zu dem Betriebshof, von der und zu der Wohnung des Fahrzeugführers; dies umfasst auch Sammeltransporte mit Fahrzeugen, die nicht im genehmigten Linienverkehr eingesetzt sind, vom Endhaltepunkt einer Linie oder Strecke zum Anfangspunkt der nächsten Linie oder Strecke,
+1. An- und Abfahrten
+
+a) von und zu der Einsatzstelle,
+
+b) von und zu dem Betriebshof,
+
+c) von der und zu der Wohnung des Fahrzeugführers; dies umfasst auch Sammeltransporte mit Fahrzeugen, die nicht im genehmigten Linienverkehr eingesetzt sind,
+
+d) vom Endhaltepunkt einer Linie oder Strecke zum Anfangspunkt der nächsten Linie oder Strecke,
 
 2. Fahrten zur Sicherstellung von Betriebsumläufen und Fahrplanwechseln, zum Beispiel Rangierfahrten,
 
@@ -2138,6 +2571,18 @@ Für die Teile des Gasgewinnungsbetriebs (§ 44 Absatz 3 des Gesetzes), in denen
 7. Lehr- und Schulungsfahrten zur Einweisung von Fahrzeugführern sowie
 
 8. Lehr- und Schulungsfahrten zur Aus-, Fort- und Weiterbildung, nicht jedoch zur Erlangung einer Fahrerlaubnis.
+
+Keine notwendigen Fahrten im Sinn des Satzes 1 sind Fahrten
+
+1. zu Dienst- und Einsatzbesprechungen,
+
+2. zum Austausch von Fahrplänen an Haltestellen,
+
+3. von Werkstatt- und Servicefahrzeugen sowie
+
+4. zur Beförderung von Personal und Material für unternehmenseigene Zwecke.
+
+Dabei ist es unerheblich, ob diese Fahrten mit Kraftfahrzeugen oder Schienenfahrzeugen durchgeführt werden. Beförderungen von Personal und Material für unternehmenseigene Zwecke sind insbesondere Fahrten für den Streckenunterhalt und zur Sicherung des Fahrbetriebs.
 
 ### § 102a — Steuerentlastung für den öffentlichen Personennahverkehr mit Schienenbahnen
 
@@ -2167,6 +2612,8 @@ Für die Teile des Gasgewinnungsbetriebs (§ 44 Absatz 3 des Gesetzes), in denen
 
 4. der Menge des getankten Kraftstoffs.
 
+Der nach Satz 1 zu führende buchmäßige Nachweis ist entsprechend dem jeweiligen Entlastungsabschnitt (§ 102 Absatz 2) abzuschließen. Werden betriebliche Aufzeichnungen geführt, die den Nachweis des begünstigten Kraftstoffverbrauchs für jeden Entlastungsabschnitt auf andere Weise erbringen, so können diese Aufzeichnungen auf Antrag vom zuständigen Hauptzollamt als buchmäßiger Nachweis zugelassen werden.
+
 ### § 102b — Steuerentlastung für den öffentlichen Personennahverkehr mit Kraftfahrzeugen
 
 (1) Der erstmalige Antrag auf Steuerentlastung muss – soweit zutreffend – folgende Angaben enthalten:
@@ -2175,7 +2622,13 @@ Für die Teile des Gasgewinnungsbetriebs (§ 44 Absatz 3 des Gesetzes), in denen
 
 2. den Namen des Betriebsinhabers (außer bei Kapitalgesellschaften) und, sofern ein solcher bestellt ist, des Betriebsleiters und seines Stellvertreters; bei juristischen Personen und Personengesellschaften sind die nach Gesetz, Gesellschaftsvertrag oder Satzung zur Vertretung berechtigten Personen anzugeben,
 
-3. ein Verzeichnis der dem Antragsteller selbst genehmigten Linien und solcher Linien, für die ihm die Rechte und Pflichten übertragen worden sind, die aus der Genehmigung erwachsen (Genehmigungsübertragung), sowie derjenigen Linien, die der Antragsteller auf Grund einer Übertragung der Betriebsführung bedient; bei sämtlichen Linien sind die Linienlänge (längster Linienweg) und die Behörde anzugeben, die a)die Genehmigung für den Linienverkehr nach den §§ 42 und 43 des Personenbeförderungsgesetzes in der Fassung der Bekanntmachung vom 8. August 1990 (BGBl. I S. 1690), das zuletzt durch Artikel 4 des Gesetzes vom 5. April 2011 (BGBl. I S. 544) geändert worden ist, in der jeweils geltenden Fassung, erteilt hat,b)die Übertragung der aus der Genehmigung erwachsenden Rechte und Pflichten genehmigt hat oderc)die Übertragung der Betriebsführung nach § 2 Absatz 2 Nummer 3 des Personenbeförderungsgesetzes bewilligt hat, die Genehmigung für den Linienverkehr nach den §§ 42 und 43 des Personenbeförderungsgesetzes in der Fassung der Bekanntmachung vom 8. August 1990 (BGBl. I S. 1690), das zuletzt durch Artikel 4 des Gesetzes vom 5. April 2011 (BGBl. I S. 544) geändert worden ist, in der jeweils geltenden Fassung, erteilt hat, die Übertragung der aus der Genehmigung erwachsenden Rechte und Pflichten genehmigt hat oder die Übertragung der Betriebsführung nach § 2 Absatz 2 Nummer 3 des Personenbeförderungsgesetzes bewilligt hat,
+3. ein Verzeichnis der dem Antragsteller selbst genehmigten Linien und solcher Linien, für die ihm die Rechte und Pflichten übertragen worden sind, die aus der Genehmigung erwachsen (Genehmigungsübertragung), sowie derjenigen Linien, die der Antragsteller auf Grund einer Übertragung der Betriebsführung bedient; bei sämtlichen Linien sind die Linienlänge (längster Linienweg) und die Behörde anzugeben, die
+
+a) die Genehmigung für den Linienverkehr nach den §§ 42 und 43 des Personenbeförderungsgesetzes in der Fassung der Bekanntmachung vom 8. August 1990 (BGBl. I S. 1690), das zuletzt durch Artikel 4 des Gesetzes vom 5. April 2011 (BGBl. I S. 544) geändert worden ist, in der jeweils geltenden Fassung, erteilt hat,
+
+b) die Übertragung der aus der Genehmigung erwachsenden Rechte und Pflichten genehmigt hat oder
+
+c) die Übertragung der Betriebsführung nach § 2 Absatz 2 Nummer 3 des Personenbeförderungsgesetzes bewilligt hat,
 
 4. ein Verzeichnis der vom Antragsteller in eigenem Namen, in eigener Verantwortung und für eigene Rechnung oder im Auftrag durchgeführten Beförderungen nach § 1 Nummer 4 Buchstabe d, g und i der Freistellungs-Verordnung in der im Bundesgesetzblatt Teil III, Gliederungsnummer 9240-1-1, veröffentlichten bereinigten Fassung, die durch Artikel 1 der Verordnung vom 30. Juni 1989 (BGBl. I S. 1273) geändert worden ist, in der jeweils geltenden Fassung, unter Angabe des Schulträgers oder der jeweiligen Einrichtung,
 
@@ -2189,9 +2642,25 @@ Für die Teile des Gasgewinnungsbetriebs (§ 44 Absatz 3 des Gesetzes), in denen
 
 (3) Die für jeden Entlastungsabschnitt nach § 102 Absatz 2 zu erstellenden Berechnungsbögen zum Antrag auf Steuerentlastung müssen folgende Angaben enthalten:
 
-1. entweder für alle Fahrzeuge, für die eine Entlastung beantragt wird, gemeinsam (Berechnungsbogen A) oder für jede Fahrzeuggruppe (Berechnungsbogen B) oder für jedes Fahrzeug einzeln (Berechnungsbogen C) a)die sich aus dem buchmäßigen Nachweis nach Absatz 4 Satz 1 ergebenden im Entlastungszeitraum insgesamt gefahrenen Kilometer und die im Rahmen von begünstigten Beförderungen zurückgelegten Kilometer,b)die Menge des insgesamt getankten Kraftstoffs in Litern, in Kilogramm oder in Kilowattstunden; Bruchteile eines Liters, eines Kilogramms oder einer Kilowattstunde sind auf den nächsten vollen Liter, das nächste volle Kilogramm oder die nächste volle Kilowattstunde aufzurunden,c)den Durchschnittsverbrauch je 100 Kilometer Fahrleistung, der sich aus den Angaben zu den Buchstaben a und b ergibt, auf drei Dezimalstellen gerundet, wobei Teile von weniger als 0,0005 entfallen und Teile von 0,0005 und mehr als ein Tausendstel anzusetzen sind,d)den Verbrauch bei den begünstigten Beförderungen, errechnet aus dem Durchschnittsverbrauch nach Buchstabe c und der Kilometerleistung für die begünstigten Beförderungen nach Buchstabe a, auf volle Liter, auf volle Kilogramm oder auf volle Kilowattstunden gerundet, wobei Teile von weniger als 0,5 entfallen und Teile von 0,5 oder mehr als volle Einheit anzusetzen sind; die sich aus dem buchmäßigen Nachweis nach Absatz 4 Satz 1 ergebenden im Entlastungszeitraum insgesamt gefahrenen Kilometer und die im Rahmen von begünstigten Beförderungen zurückgelegten Kilometer, die Menge des insgesamt getankten Kraftstoffs in Litern, in Kilogramm oder in Kilowattstunden; Bruchteile eines Liters, eines Kilogramms oder einer Kilowattstunde sind auf den nächsten vollen Liter, das nächste volle Kilogramm oder die nächste volle Kilowattstunde aufzurunden, den Durchschnittsverbrauch je 100 Kilometer Fahrleistung, der sich aus den Angaben zu den Buchstaben a und b ergibt, auf drei Dezimalstellen gerundet, wobei Teile von weniger als 0,0005 entfallen und Teile von 0,0005 und mehr als ein Tausendstel anzusetzen sind, den Verbrauch bei den begünstigten Beförderungen, errechnet aus dem Durchschnittsverbrauch nach Buchstabe c und der Kilometerleistung für die begünstigten Beförderungen nach Buchstabe a, auf volle Liter, auf volle Kilogramm oder auf volle Kilowattstunden gerundet, wobei Teile von weniger als 0,5 entfallen und Teile von 0,5 oder mehr als volle Einheit anzusetzen sind;
+1. entweder für alle Fahrzeuge, für die eine Entlastung beantragt wird, gemeinsam (Berechnungsbogen A) oder für jede Fahrzeuggruppe (Berechnungsbogen B) oder für jedes Fahrzeug einzeln (Berechnungsbogen C)
 
-2. für Kraftfahrzeuge, deren buchmäßiger Nachweis nach Absatz 4 Satz 2 geführt wird (Berechnungsbogen D für Taxen und Mietwagen im Anrufsammelverkehr, Berechnungsbogen E für sonstige im genehmigten Linienverkehr eingesetzte Kraftfahrzeuge) a)die sich aus dem buchmäßigen Nachweis nach Absatz 4 Satz 2 ergebenden Kilometer, die im Rahmen von begünstigten Beförderungen zurückgelegt wurden,b)den pauschalierten Durchschnittsverbrauch je 100 Kilometer Fahrleistung nach Absatz 4 Satz 2 Nummer 5,c)den Verbrauch bei den begünstigten Beförderungen, errechnet aus dem Durchschnittsverbrauch nach Buchstabe b und der Kilometerleistung für die begünstigten Beförderungen nach Buchstabe a, auf volle Liter, auf volle Kilogramm oder auf volle Kilowattstunden gerundet, wobei Teile von weniger als 0,5 entfallen und Teile von 0,5 oder mehr als volle Einheit anzusetzen sind. die sich aus dem buchmäßigen Nachweis nach Absatz 4 Satz 2 ergebenden Kilometer, die im Rahmen von begünstigten Beförderungen zurückgelegt wurden, den pauschalierten Durchschnittsverbrauch je 100 Kilometer Fahrleistung nach Absatz 4 Satz 2 Nummer 5, den Verbrauch bei den begünstigten Beförderungen, errechnet aus dem Durchschnittsverbrauch nach Buchstabe b und der Kilometerleistung für die begünstigten Beförderungen nach Buchstabe a, auf volle Liter, auf volle Kilogramm oder auf volle Kilowattstunden gerundet, wobei Teile von weniger als 0,5 entfallen und Teile von 0,5 oder mehr als volle Einheit anzusetzen sind.
+a) die sich aus dem buchmäßigen Nachweis nach Absatz 4 Satz 1 ergebenden im Entlastungszeitraum insgesamt gefahrenen Kilometer und die im Rahmen von begünstigten Beförderungen zurückgelegten Kilometer,
+
+b) die Menge des insgesamt getankten Kraftstoffs in Litern, in Kilogramm oder in Kilowattstunden; Bruchteile eines Liters, eines Kilogramms oder einer Kilowattstunde sind auf den nächsten vollen Liter, das nächste volle Kilogramm oder die nächste volle Kilowattstunde aufzurunden,
+
+c) den Durchschnittsverbrauch je 100 Kilometer Fahrleistung, der sich aus den Angaben zu den Buchstaben a und b ergibt, auf drei Dezimalstellen gerundet, wobei Teile von weniger als 0,0005 entfallen und Teile von 0,0005 und mehr als ein Tausendstel anzusetzen sind,
+
+d) den Verbrauch bei den begünstigten Beförderungen, errechnet aus dem Durchschnittsverbrauch nach Buchstabe c und der Kilometerleistung für die begünstigten Beförderungen nach Buchstabe a, auf volle Liter, auf volle Kilogramm oder auf volle Kilowattstunden gerundet, wobei Teile von weniger als 0,5 entfallen und Teile von 0,5 oder mehr als volle Einheit anzusetzen sind;
+
+2. für Kraftfahrzeuge, deren buchmäßiger Nachweis nach Absatz 4 Satz 2 geführt wird (Berechnungsbogen D für Taxen und Mietwagen im Anrufsammelverkehr, Berechnungsbogen E für sonstige im genehmigten Linienverkehr eingesetzte Kraftfahrzeuge)
+
+a) die sich aus dem buchmäßigen Nachweis nach Absatz 4 Satz 2 ergebenden Kilometer, die im Rahmen von begünstigten Beförderungen zurückgelegt wurden,
+
+b) den pauschalierten Durchschnittsverbrauch je 100 Kilometer Fahrleistung nach Absatz 4 Satz 2 Nummer 5,
+
+c) den Verbrauch bei den begünstigten Beförderungen, errechnet aus dem Durchschnittsverbrauch nach Buchstabe b und der Kilometerleistung für die begünstigten Beförderungen nach Buchstabe a, auf volle Liter, auf volle Kilogramm oder auf volle Kilowattstunden gerundet, wobei Teile von weniger als 0,5 entfallen und Teile von 0,5 oder mehr als volle Einheit anzusetzen sind.
+
+Bei der Ermittlung des pauschalierten Durchschnittsverbrauchs nach Satz 1 Nummer 2 Buchstabe b ist nur auf eine Dezimalstelle zu runden. Hierbei sind die kaufmännischen Rundungsregeln anzuwenden.
 
 (4) Der Antragsteller hat in den Fällen des § 56 Absatz 1 Nummer 2 und 3 des Gesetzes für jedes Fahrzeug, in dem die Energieerzeugnisse verwendet worden sind, einen buchmäßigen Nachweis mit folgenden Angaben zu führen:
 
@@ -2202,6 +2671,20 @@ Für die Teile des Gasgewinnungsbetriebs (§ 44 Absatz 3 des Gesetzes), in denen
 3. der Zahl der einsatztäglich gefahrenen Kilometer, aufgeteilt nach begünstigten und nicht begünstigten Beförderungen,
 
 4. der Menge und der Art des getankten Kraftstoffs.
+
+Der buchmäßige Nachweis kann alternativ mit folgenden Angaben geführt werden:
+
+1. dem amtlichen Kennzeichen des Kraftfahrzeugs,
+
+2. den begünstigungsfähigen Einsatztagen während des jeweiligen Entlastungsabschnitts,
+
+3. der Zahl der während des Entlastungsabschnitts im Rahmen begünstigter Beförderungen gefahrenen Kilometer,
+
+4. dem Nachweis des Einsatzes für begünstigte Beförderungen im öffentlichen Personennahverkehr,
+
+5. der Menge des während des Entlastungsabschnitts im Rahmen begünstigter Beförderungen verbrauchten Kraftstoffs; für die Mengenermittlung kann der Durchschnittsverbrauch je 100 Kilometer Fahrleistung nach den Fahrzeugunterlagen zuzüglich eines pauschalen Zuschlags in Höhe von 20 Prozent des Durchschnittsverbrauchs zugrunde gelegt werden.
+
+Der nach Satz 1 und 2 zu führende buchmäßige Nachweis ist entsprechend dem jeweiligen Entlastungsabschnitt (§ 102 Absatz 2) abzuschließen. Werden betriebliche Aufzeichnungen geführt, die den Nachweis des begünstigten Kraftstoffverbrauchs für jeden Entlastungsabschnitt auf andere Weise erbringen, so können diese Aufzeichnungen auf Antrag vom zuständigen Hauptzollamt als buchmäßiger Nachweis zugelassen werden.
 
 ## -: Zu § 57 des Gesetzes
 
@@ -2218,6 +2701,8 @@ Für die Teile des Gasgewinnungsbetriebs (§ 44 Absatz 3 des Gesetzes), in denen
 3. von Betrieben der Imkerei ein Nachweis über die Anzahl der Bienenvölker (Völkermeldung) und
 
 4. Bescheinigungen nach Absatz 6 über die im Entlastungsabschnitt von Betrieben im Sinne des § 57 Absatz 2 Nummer 5 des Energiesteuergesetzes verbrauchten Energieerzeugnisse.
+
+Bei Folgeanträgen hat der Antragsteller die in Satz 4 genannten Unterlagen lediglich auf Verlangen des Hauptzollamts vorzulegen.
 
 (3) Antragsberechtigt ist der Inhaber eines Betriebs im Sinne des § 57 Absatz 2 Nummer 1 bis 4 des Energiesteuergesetzes (Begünstigter). Wechselt innerhalb eines Entlastungsabschnitts der Inhaber eines Betriebs, so bleibt der bisherige Inhaber für die Zeit bis zum Inhaberwechsel Begünstigter.
 
@@ -2255,6 +2740,8 @@ Für die Teile des Gasgewinnungsbetriebs (§ 44 Absatz 3 des Gesetzes), in denen
 
 2. für die Steuerentlastung nach § 58a Absatz 2 des Gesetzes mindestens 50 Euro beträgt.
 
+Das Wahlrecht kann einmalig für jeweils ein Kalenderjahr ausgeübt werden.
+
 (4) Dem Antrag auf Steuerentlastung nach § 58a des Gesetzes sind Unterlagen beizufügen, die den zeitlichen und räumlichen Umfang der begünstigten Maßnahme der Gemeinsamen Sicherheits- und Verteidigungspolitik sowie die bezogene oder getankte Menge an Energieerzeugnissen belegen. Das Hauptzollamt kann weitere Unterlagen anfordern, sofern dies zur Beurteilung der Steuerbegünstigung erforderlich ist.
 
 (5) Dem Antrag auf Steuerentlastung nach § 58a Absatz 2 des Gesetzes sind die Originalrechnungen des Lieferers über die Abgabe der Kraftstoffe an den Begünstigten beizufügen. Darin müssen der Tag der Lieferung, die gelieferte Menge und die Anschrift des Lieferers angegeben sein. Ist über den Antrag entschieden worden, können für den gleichen Zeitraum keine weiteren Ansprüche geltend gemacht werden.
@@ -2272,6 +2759,8 @@ Für die Teile des Gasgewinnungsbetriebs (§ 44 Absatz 3 des Gesetzes), in denen
 1. der Antrag einer Vertretung nach § 59 Absatz 2 Nummer 1 des Gesetzes mit der Unterschrift einer unterschriftsberechtigten Person und dem Dienststempelabdruck der Vertretung versehen ist,
 
 2. der Antrag einer begünstigten Person nach § 59 Absatz 2 Nummer 2 des Gesetzes von dieser selbst unterschrieben ist, eine unterschriftsberechtigte Person mit dem Dienststempelabdruck der Vertretung bestätigt hat, dass der Antragsteller zu den nach § 59 Absatz 2 Nummer 2 des Gesetzes begünstigten Personen gehört, und keine Gründe vorliegen, die die Begünstigung nach § 59 Absatz 3 des Gesetzes ausschließen.
+
+Die unterschriftsberechtigte Person ist in der Regel der Leiter der ausländischen Vertretung oder sein Stellvertreter. Sie wird von der Vertretung gegenüber dem Auswärtigen Amt bestimmt.
 
 (4) Dem Antrag sind die Rechnungen des Lieferers über die Abgabe von Benzin oder Dieselkraftstoff an den Begünstigten beizufügen; darin müssen der Tag der Lieferung, die gelieferte Menge und die Anschrift des Lieferers angegeben sein. Das Hauptzollamt kann sich weitere für die Bearbeitung des Antrags erforderliche Unterlagen vorlegen lassen.
 
@@ -2297,6 +2786,10 @@ Wer der Steueraufsicht unterliegt (§ 61 des Gesetzes), hat auf Verlangen des Ha
 
 (2) Wer Energieerzeugnisse, für die die Steuer nach den Steuersätzen des § 2 Abs. 3 des Gesetzes entstanden ist, im Steuergebiet an Dritte abgibt, hat die für den Empfänger bestimmten Belege (Rechnungen, Lieferscheine, Lieferverträge oder dergleichen) mit folgendem Hinweis zu versehen:
 
+"Steuerbegünstigtes Energieerzeugnis! Darf nicht als Kraftstoff verwendet werden, es sei denn, eine solche Verwendung ist nach dem Energiesteuergesetz oder der Energiesteuer-Durchführungsverordnung zulässig. Jede andere Verwendung als Kraftstoff hat steuer- und strafrechtliche Folgen! In Zweifelsfällen wenden Sie sich bitte an Ihr zuständiges Hauptzollamt."
+
+Der Hinweis kann bei der Abgabe von Flüssiggasen in Kleinflaschen oder Kartuschen mit einem Füllgewicht bis 5 Kilogramm entfallen. Bei anderen Flaschen mit einem Füllgewicht bis 11 Kilogramm kann der Hinweis auch in Form eines Aufdrucks oder Aufklebers auf der Flüssiggasflasche angebracht werden.
+
 ## -: Zu den §§ 65 und 66 Abs. 1 Nr. 16 des Gesetzes
 
 ### § 108 — Kontrollen, Sicherstellung
@@ -2313,13 +2806,56 @@ In Fahrzeugen mitgeführte oder in Behältern von Antriebsanlagen enthaltene Ene
 
 1. falls das Gemisch ein Benzin nach § 2 Abs. 1 Nr. 1 Buchstabe a des Gesetzes oder ein entsprechender Kraftstoff nach § 2 Abs. 4 des Gesetzes ist,
 
+|  | a) | für 1 000 l Energieerzeugnisse nach § 2 Abs. 1 Nr. 3 des Gesetzes | 15,30 EUR, |
+| --- | --- | --- | --- |
+|  | b) | für 1 000 l Energieerzeugnisse nach § 2 Abs. 1 Nr. 4 Buchstabe a des Gesetzes | 184,10 EUR, |
+|  | c) | für 1 000 l Energieerzeugnisse nach § 2 Abs. 1 Nr. 4 Buchstabe b des Gesetzes | 199,40 EUR, |
+|  | d) | für 1 000 l Energieerzeugnisse nach § 2 Abs. 1 Nr. 6 des Gesetzes | 184,10 EUR; |
+
+2. falls das Gemisch ein Benzin nach § 2 Abs. 1 Nr. 1 Buchstabe b des Gesetzes oder ein entsprechender Kraftstoff nach § 2 Abs. 4 des Gesetzes ist,
+
+|  | a) | für 1 000 l Energieerzeugnisse nach § 2 Abs. 1 Nr. 4 Buchstabe a des Gesetzes | 168,80 EUR, |
+| --- | --- | --- | --- |
+|  | b) | für 1 000 l Energieerzeugnisse nach § 2 Abs. 1 Nr. 4 Buchstabe b des Gesetzes | 184,10 EUR, |
+|  | c) | für 1 000 l Energieerzeugnisse nach § 2 Abs. 1 Nr. 6 des Gesetzes | 168,80 EUR; |
+
+3. falls das Gemisch ein Benzin nach § 2 Abs. 1 Nr. 2 des Gesetzes oder ein entsprechender Kraftstoff nach § 2 Abs. 4 des Gesetzes ist,
+
+|  | a) | für 1 000 l Energieerzeugnisse nach § 2 Abs. 1 Nr. 1 Buchstabe a des Gesetzes | 51,20 EUR, |
+| --- | --- | --- | --- |
+|  | b) | für 1 000 l Energieerzeugnisse nach § 2 Abs. 1 Nr. 1 Buchstabe b des Gesetzes | 66,50 EUR, |
+|  | c) | für 1 000 l Energieerzeugnisse nach § 2 Abs. 1 Nr. 3 des Gesetzes | 66,50 EUR, |
+|  | d) | für 1 000 l Energieerzeugnisse nach § 2 Abs. 1 Nr. 4 Buchstabe a des Gesetzes | 235,30 EUR, |
+|  | e) | für 1 000 l Energieerzeugnisse nach § 2 Abs. 1 Nr. 4 Buchstabe b des Gesetzes | 250,60 EUR, |
+|  | f) | für 1 000 l Energieerzeugnisse nach § 2 Abs. 1 Nr. 6 des Gesetzes | 235,30 EUR. |
+
 (3) (weggefallen)
 
 (4) Steuerschuldner ist, wer die Energieerzeugnisse mischt. Dieser hat für Energieerzeugnisse, für die in einem Monat die Steuer entstanden ist, bis zum 15. Tag des folgenden Monats eine Steuererklärung abzugeben und darin die Steuer selbst zu berechnen (Steueranmeldung). Für die Fälligkeit der Steuer gilt § 8 Abs. 5 und 6 des Gesetzes sinngemäß.
 
 (5) Wer Energieerzeugnisse nach Absatz 1 Satz 1 mischen will, hat dies dem zuständigen Hauptzollamt drei Wochen vorher schriftlich anzumelden. § 12 Absatz 1 Satz 2 und Absatz 2 sowie die §§ 13 und 15 Absatz 1, 2 und 4 bis 11 gelten sinngemäß.
 
-### § 109a — (weggefallen)
+> (+++ § 109: Zur Anwendung vom 1.6.2022 bis zum 30.6.2022 vgl. § 109a F 2022-05-24 +++) (+++ § 109: Zur Anwendung vom 1.5.2026 bis zum 30.6.2026 vgl. § 109a F 2026-04-24 +++)
+
+### § 109a — Zeitlich begrenzte Fassungen einzelner Verordnungsvorschriften
+
+(1) § 109 Absatz 2 Nummer 1 Buchstabe c ist vom 1. Mai 2026 bis zum 30. Juni 2026 und vom 1. Oktober 2026 bis zum 31. Dezember 2026 mit der Maßgabe anzuwenden, dass die Steuer für 1 000 l Energieerzeugnisse nach § 2 Absatz 1 Nummer 4 Buchstabe b des Energiesteuergesetzes 339,80 Euro beträgt, falls das Gemisch ein Benzin nach § 2 Absatz 1 Nummer 1 Buchstabe a des Energiesteuergesetzes oder ein entsprechender Kraftstoff nach § 2 Absatz 4 des Energiesteuergesetzes ist.
+
+(2) § 109 Absatz 2 Nummer 2
+
+1. Buchstabe a ist vom 1. Mai 2026 bis zum 30. Juni 2026 und vom 1. Oktober 2026 bis zum 31. Dezember 2026 mit der Maßgabe anzuwenden, dass die Steuer für 1 000 l Energieerzeugnisse nach § 2 Absatz 1 Nummer 4 Buchstabe a des Energiesteuergesetzes 28,40 Euro,
+
+2. Buchstabe c ist vom 1. Mai 2026 bis zum 30. Juni 2026 und vom 1. Oktober 2026 bis zum 31. Dezember 2026 mit der Maßgabe anzuwenden, dass die Steuer für 1 000 l Energieerzeugnisse nach § 2 Absatz 1 Nummer 6 des Energiesteuergesetzes 28,40 Euro
+
+beträgt, falls das Gemisch ein Benzin nach § 2 Absatz 1 Nummer 1 Buchstabe b des Energiesteuergesetzes oder ein entsprechender Kraftstoff nach § 2 Absatz 4 des Energiesteuergesetzes ist.
+
+(3) § 109 Absatz 2 Nummer 3
+
+1. Buchstabe b ist vom 1. Mai 2026 bis zum 30. Juni 2026 und vom 1. Oktober 2026 bis zum 31. Dezember 2026 mit der Maßgabe anzuwenden, dass die Steuer für 1 000 l Energieerzeugnisse nach § 2 Absatz 1 Nummer 1 Buchstabe b des Energiesteuergesetzes 206,90 Euro,
+
+2. Buchstabe e ist vom 1. Mai 2026 bis zum 30. Juni 2026 und vom 1. Oktober 2026 bis zum 31. Dezember 2026 mit der Maßgabe anzuwenden, dass die Steuer für 1 000 l Energieerzeugnisse nach § 2 Absatz 1 Nummer 4 Buchstabe b des Energiesteuergesetzes 391,00 Euro
+
+beträgt, falls das Gemisch ein Benzin nach § 2 Absatz 1 Nummer 2 des Energiesteuergesetzes oder ein entsprechender Kraftstoff nach § 2 Absatz 4 des Energiesteuergesetzes ist.
 
 ### § 109b — (weggefallen)
 
@@ -2337,11 +2873,31 @@ Es gelten
 
 4. für die Bestimmung des Bleigehalts von Benzin nach § 2 Abs. 1 Nr. 1 und 2 des Gesetzes die DIN EN 13723 (Ausgabe Oktober 2002),
 
-5. für die Bestimmung des Schwefelgehalts von Energieerzeugnissen nach § 2 Absatz 1 Nummer 1 und 4 und Absatz 3 Satz 1 Nummer 1 des Gesetzes, in Abhängigkeit von dem in der jeweiligen Norm vorgesehenen Anwendungsbereich, a)die DIN EN ISO 8754, Ausgabe Dezember 2003,b)die DIN EN ISO 14596, Ausgabe Dezember 2007,c)die DIN EN ISO 20846, Ausgabe Dezember 2019,d)die DIN EN ISO 20884, Ausgabe Januar 2022, unde)(weggefallen)f)die DIN EN ISO 13032, Ausgabe Juni 2012, die DIN EN ISO 8754, Ausgabe Dezember 2003, die DIN EN ISO 14596, Ausgabe Dezember 2007, die DIN EN ISO 20846, Ausgabe Dezember 2019, die DIN EN ISO 20884, Ausgabe Januar 2022, und (weggefallen) die DIN EN ISO 13032, Ausgabe Juni 2012,
+5. für die Bestimmung des Schwefelgehalts von Energieerzeugnissen nach § 2 Absatz 1 Nummer 1 und 4 und Absatz 3 Satz 1 Nummer 1 des Gesetzes, in Abhängigkeit von dem in der jeweiligen Norm vorgesehenen Anwendungsbereich,
+
+a) die DIN EN ISO 8754, Ausgabe Dezember 2003,
+
+b) die DIN EN ISO 14596, Ausgabe Dezember 2007,
+
+c) die DIN EN ISO 20846, Ausgabe Dezember 2019,
+
+d) die DIN EN ISO 20884, Ausgabe Januar 2022, und
+
+e) (weggefallen)
+
+f) die DIN EN ISO 13032, Ausgabe Juni 2012,
 
 6. für die Bestimmung des Heizwerts von Energieerzeugnissen nach § 2 Absatz 1 Nummer 9 und 10 des Gesetzes die DIN 51900, Ausgabe Dezember 2023,
 
-7. für die Bestimmung des Gehalts der in § 2 Absatz 1 genannten Rotfarbstoffe a)das in der Anlage 2 dieser Verordnung genannte Verfahren (Hochdruckflüssigkeitschromatographie),b)die DIN 51426, Ausgabe September 2011, sofern die Bestimmung nicht durch Biokomponenten gestört wird, oderc)die DIN 51430, Ausgabe Februar 2018;im Streitfall ist das Ergebnis der Untersuchung nach dem in der Anlage 2 dieser Verordnung genannten Verfahren maßgeblich, das in der Anlage 2 dieser Verordnung genannte Verfahren (Hochdruckflüssigkeitschromatographie), die DIN 51426, Ausgabe September 2011, sofern die Bestimmung nicht durch Biokomponenten gestört wird, oder die DIN 51430, Ausgabe Februar 2018;
+7. für die Bestimmung des Gehalts der in § 2 Absatz 1 genannten Rotfarbstoffe
+
+a) das in der Anlage 2 dieser Verordnung genannte Verfahren (Hochdruckflüssigkeitschromatographie),
+
+b) die DIN 51426, Ausgabe September 2011, sofern die Bestimmung nicht durch Biokomponenten gestört wird, oder
+
+c) die DIN 51430, Ausgabe Februar 2018;
+
+im Streitfall ist das Ergebnis der Untersuchung nach dem in der Anlage 2 dieser Verordnung genannten Verfahren maßgeblich,
 
 8. (weggefallen)
 
@@ -2350,6 +2906,8 @@ Es gelten
 10. für die Probeentnahme nach § 1b Absatz 1 Nummer 4 die DIN EN ISO 10715, Ausgabe März 2023,
 
 11. für die Bestimmung des Gehalts des in § 2 Absatz 1 genannten Markierstoffs ACCUTRACETM PLUS das in der Anlage 5 dieser Verordnung genannte Verfahren.
+
+DIN- und ISO/IEC-Normen, auf die in dieser Verordnung verwiesen wird, sind im Beuth-Verlag GmbH, Berlin, erschienen und bei der Deutschen Nationalbibliothek archivmäßig gesichert niedergelegt.
 
 ## -: Zu § 156 Absatz 1 der Abgabenordnung
 
@@ -2453,27 +3011,212 @@ Es gelten
 
 (3) Für Anträge auf eine Steuerentlastung nach § 55 des Gesetzes in der am 31. Dezember 2012 geltenden Fassung ist § 101 in der bis zu diesem Zeitpunkt geltenden Fassung weiter anzuwenden.
 
-### Anlage 1 — (zu den §§ 55, 74 und 84a)
+### Anlage 1 — (zu den §§ 55, 74 und 84a) Verzicht auf förmliche Einzelerlaubnis
+
+(Fundstelle: BGBl. I 2011, 1902 - 1904; bezüglich der einzelnen Änderungen vgl. Fußnote)
 
 Die Verwendung und die Verteilung von steuerfreien Energieerzeugnissen oder das Verbringen und die Ausfuhr aus dem Steuergebiet ist in den nachstehenden Fällen unter Verzicht auf eine förmliche Einzelerlaubnis allgemein erlaubt:
 
-### Anlage 2 — (zu § 110 Satz 1 Nr. 7)
+| Nr. | a) Art des Energieerzeugnisses b) Personenkreis | Begünstigung | Voraussetzungen |  |
+| --- | --- | --- | --- | --- |
+| 1 | a) | Flüssiggase |  |  |
+| 1.1 | a) | Flüssiggase der Unterposition 2711 14 00 der Kombinierten Nomenklatur (KN) | Verteilung und Verwendung zu steuerfreien Zwecken nach § 25 Absatz 1 des Gesetzes, ausgenommen zur Herstellung von Kraft- oder Heizstoffen | Jeder Lieferer hat die in die Hand des Empfängers übergehenden Rechnungen, Lieferscheine, Lieferverträge oder dergleichen mit folgendem Hinweis zu versehen: „Steuerfreies Energieerzeugnis! Darf nicht als Kraft- oder Heizstoff oder zur Herstellung solcher Stoffe verwendet werden!“ |
+| b) | Verteiler, Verwender |  |  |  |
+| 1.2 | a) | wie Nummer 1 | Beförderung | nicht entleerbare Restmengen in Druckbehältern von Tankwagen, Kesselwagen und Schiffen |
+| b) | Beförderer, Empfänger |  |  |  |
+| 2 | a) | Spezialbenzine der Unterpositionen 2710 12 21 und 2710 12 25 und entsprechende Erzeugnisse der Unterpositionen 2707 10 bis 2707 30 und 2707 50 der KN; mittelschwere Öle der Position 2710 und entsprechende Erzeugnisse der Unterpositionen 2707 10 bis 2707 30 und 2707 50 der KN; Gasöle der Position 2710 der KN; Energieerzeugnisse der Unterpositionen 2901 10 und 2902 20 bis 2902 44 der KN; Energieerzeugnisse mit Pharmakopoe- oder Analysenbezeichnung |  |  |
+| 2.1 | a) | wie Nummer 2 | Verteilung und Verwendung nach § 25 Absatz 1 des Gesetzes als Schmierstoffe (auch zur Herstellung von Zweitaktergemischen), Formenöl, Stanzöl, Schalungs- und Entschalungsöl, Trennmittel, Gaswaschöl, Rostlösungs- und Korrosionsschutzmittel, Konservierungs- und Entkonservierungsmittel, Reinigungsmittel, Bindemittel, Presswasserzusatz, Imprägniermittel, Isolieröl und -mittel, Fußboden-, Leder- und Hufpflegemittel, Weichmacher – auch zur Plastifizierung der Beschichtungsmassen von Farbschichtenpapier –, Saturierungs- und Schaumdämpfungsmittel, Schädlingsbekämpfungs- und Pflanzenschutzmittel oder Trägerstoffe dafür, Vergüteöl, Materialbearbeitungsöl, Brünierungsöl, Wärmeübertragungsöl und Wärmeträgeröl, Hydrauliköl, Dichtungsschmieren, Tränköl, Schmälz-, Hechel- und Batschöl, Textil- und Lederhilfsmittel, Prüföl für Einspritzpumpen | Jeder Lieferer hat die in die Hand des Empfängers übergehenden Rechnungen, Lieferscheine, Lieferverträge oder dergleichen mit folgendem Hinweis zu versehen: „Steuerfreies Energieerzeugnis! Darf nicht als Kraft- oder Heizstoff oder zur Herstellung solcher Stoffe verwendet werden!“ Bei Packungen für den Einzelverkauf genügt der Hinweis auf den inneren Umschließungen. Er kann bei Packungen bis zu 5 l oder 5 kg entfallen. |
+| b) | Verteiler, Verwender |  |  |  |
+| 2.2 | a) | wie Nummer 2 | Verteilung und Verwendung zu anderen als den in Nummer 2.1 genannten, nach § 25 Absatz 1 des Gesetzes steuerfreien Zwecken, ausgenommen zur Herstellung von Kraft- oder Heizstoffen | Gasöl in Ampullen bis zu 250 ccm; andere in handelsüblichen Behältern bis zu 220 l Nenninhalt. Jeder Lieferer hat die in die Hand des Empfängers übergehenden Rechnungen, Lieferscheine, Lieferverträge oder dergleichen mit folgendem Hinweis zu versehen: „Steuerfreies Energieerzeugnis! Darf nicht als Kraft- oder Heizstoff oder zur Herstellung solcher Stoffe verwendet werden!“ Bei Packungen für den Einzelverkauf genügt der Hinweis auf den inneren Umschließungen. Er kann bei Packungen bis zu 5 l oder 5 kg entfallen. |
+| b) | Verteiler, Verwender |  |  |  |
+| 3 | a) | Energieerzeugnisse nach § 27 Absatz 1 des Gesetzes und verflüssigtes Erdgas der Unterposition 2711 11 der KN | Verwendung für die Schifffahrt nach § 27 Absatz 1 Satz 1 Nummer 1 des Gesetzes; auch bei Instandhaltungen nach § 27 Absatz 1 Satz 1 Nummer 2 des Gesetzes; jeweils auch in Verbindung mit § 44 Absatz 2b des Gesetzes |  |
+| 3.1 | a) | wie Nummer 3 | Verwendung in Wasserfahrzeugen ausschließlich zu den in Nummer 3 genannten Zwecken auf Meeresgewässern; ausgenommen sind Wasserfahrzeuge der Position 8903 der KN und Wasserfahrzeuge der Position 8905 der KN, auf denen die in § 60 Absatz 1 Nummer 2 genannten Arbeitsmaschinen betrieben werden | Die Energieerzeugnisse müssen sich in Tankanlagen befinden, die mit dem Wasserfahrzeug fest verbunden sind. |
+| b) | Nutzungsberechtigte nach § 60 Absatz 3 |  |  |  |
+| 3.2 | a) | wie Nummer 3 | Verwendung in Wasserfahrzeugen ausschließlich zu den in Nummer 3 genannten Zwecken auf Binnengewässern; ausgenommen sind Wasserfahrzeuge der Position 8903 der KN und Wasserfahrzeuge der Position 8905 der KN, auf denen die in § 60 Absatz 1 Nummer 2 genannten Arbeitsmaschinen betrieben werden | Die Energieerzeugnisse müssen sich in Tankanlagen befinden, die mit dem Wasserfahrzeug fest verbunden sind. |
+| b) | Nutzungsberechtigte nach § 60 Absatz 3; mit Ausnahme der Haupterwerbsfischer |  |  |  |
+| 3.3 | a) | wie Nummer 3 | Verwendung für die Schifffahrt, ausschließlich für dienstliche Zwecke, ausgenommen sind Wasserfahrzeuge der Position 8905 der KN, auf denen die in § 60 Absatz 1 Nummer 2 genannten Arbeitsmaschinen betrieben werden |  |
+| b) | Bundeswehr sowie in- und ausländische Behördenschiffe |  |  |  |
+| 4 | a) | Flugbenzin und Flugturbinenkraftstoff nach § 27 Absatz 2 des Gesetzes | Verwendung für die Luftfahrt nach § 27 Absatz 2 Nummer 1 des Gesetzes, auch bei Instandhaltungen nach § 27 Absatz 2 Nummer 2 des Gesetzes |  |
+| 4.1 | a) | wie Nummer 4 | Verwendung in Luftfahrzeugen mit einem Höchstgewicht von mehr als 12 t, ausschließlich zu den in Nummer 4 genannten Zwecken | Die Energieerzeugnisse müssen sich in Tankanlagen befinden, die mit dem Luftfahrzeug fest verbunden sind. |
+| b) | Nutzungsberechtigte nach § 60 Absatz 4 |  |  |  |
+| 4.2 | a) | wie Nummer 4 | Verwendung für Primär- und Sekundäreinsätze der Luftrettung |  |
+| b) | Luftrettungsdienste |  |  |  |
+| 4.3 | a) | wie Nummer 4 | Verwendung für die Luftfahrt, ausschließlich für dienstliche Zwecke |  |
+| b) | Bundeswehr sowie in- und ausländische Behörden |  |  |  |
+| 5 | a) | gasförmige Energieerzeugnisse nach § 28 Absatz 1 und 2 des Energiesteuergesetzes | Verteilung und Verwendung zu steuerfreien Zwecken nach § 28 des Gesetzes | Jeder Lieferer hat die in die Hand des Empfängers übergehenden Rechnungen, Lieferscheine, Lieferverträge oder dergleichen mit folgendem Hinweis zu versehen: „Steuerfreies Energieerzeugnis! Darf nicht als Kraftstoff verwendet werden, es sei denn, eine solche Verwendung ist nach dem Energiesteuergesetz oder der Energiesteuer-Durchführungsverordnung zulässig. Jede andere Verwendung als Kraftstoff hat steuer- und strafrechtliche Folgen! In Zweifelsfällen wenden Sie sich bitte an Ihr zuständiges Hauptzollamt. “ |
+| b) | Verteiler, Verwender |  |  |  |
+| 6 | a) | Erdgas, das beim Kohleabbau aufgefangen wird | Verwendung zu steuerfreien Zwecken nach § 44 Absatz 2a des Gesetzes |  |
+| b) | Verwender |  |  |  |
+| 7 | a) | Heizöle der Position 2710 der KN | Beförderung | Nicht entleerbare Restmengen (sog. Slops) in Tankschiffen. Die Restmengen sind unter der Bezeichnung „Slop“ im Schiffsbedarfsbuch aufzuführen. Sie können bei den nach dem Kreislaufwirtschaftsgesetz genehmigten oder zugelassenen Sammelstellen oder Abfallentsorgungsanlagen abgeliefert werden. Die Empfangsbescheinigung ist dem Schiffsbedarfsbuch beizufügen. Die Unterlagen sind den Bediensteten der Zollverwaltung auf Verlangen vorzulegen. Das Verbringen aus dem Steuergebiet steht dem Abliefern gleich. |
+| b) | Beförderer |  |  |  |
+| 8 | a) | Kohle | Verwendung zu steuerfreien Zwecken nach § 37 Absatz 2 Satz 1 Nummer 1 des Gesetzes | Jeder Lieferer hat die in die Hand des Empfängers übergehenden Rechnungen, Lieferscheine, Lieferverträge oder dergleichen mit folgendem Hinweis zu versehen: „Steuerfreie Kohle! Darf nicht als Kraft- oder Heizstoff oder zur Herstellung solcher Stoffe verwendet werden!“ |
+| b) | Verwender |  |  |  |
+| 9 | a) | alle Energieerzeugnisse nach § 1 Absatz 2 und 3 des Gesetzes, ausgenommen Erdgas | Verwendung als Probe nach § 25 Absatz 2 oder § 37 Absatz 2 Satz 1 Nummer 5 des Gesetzes |  |
+| b) | Verteiler, Verwender |  |  |  |
+| 10 | a) | alle Energieerzeugnisse, die nach den Nummern 1 bis 5 im Rahmen einer allgemeinen Erlaubnis verteilt oder verwendet werden dürfen | Ausfuhr und Verbringen aus dem Steuergebiet |  |
+| b) | Verteiler, Verwender |  |  |  |
+| 11 | a) | alle Energieerzeugnisse nach § 4 des Gesetzes | thermische Vernichtung im Sinn des § 1b Absatz 2 |  |
+| b) | Verteiler, Verwender |  |  |  |
 
-### Anlage 3 — (weggefallen)
+### Anlage 2 — (zu § 110 Satz 1 Nr. 7) Verfahren zur Bestimmung des Rotfarbstoffgehalts in leichtem Heizöl oder in Gemischen von leichtem Heizöl mit nicht gekennzeichnetem Gasöl mittels Hochdruckflüssigkeitschromatographie (HPLC-Verfahren)
 
-### Anlage 4 — (zu § 110 Satz 1 Nr. 9)
-
-Das Färbeäquivalent von Gemischen der in § 2 Abs. 1 genannten Rotfarbstoffe ist spektralphotometrisch durch Vergleich der Extinktionen in Toluol zu ermitteln. Äquivalenz liegt vor, wenn sich die Extinktionskurve des Farbstoffgemisches und die Extinktionskurve von 5 g N-Ethyl-1-(4-phenylazophenylazo)-naphthyl-2-amin (Standard-Farbstoff) unter gleichen Messbedingungen im Maximum decken.
-
-### Anlage 5 — (zu § 110 Satz 1 Nummer 11)
+(Fundstelle: BGBl. I 2006, 1796 - 1797; bzgl. einzelner Änderungen vgl. Fußnote)
 
 1 Zweck und Anwendungsbereich
 
-1.1 Einleitung und Hinweise Mit Durchführungsbeschluss (EU) 2022/197 der Kommission vom 17. Januar 2022 wurde ein gemeinsamer Markierstoff (ACCUTRACETM Plus) für Gasöle und Kerosin eingeführt. Im Interesse des reibungslosen Funktionierens des Binnenmarktes und insbesondere zur Verhinderung von Steuerhinterziehung wurde mit der Richtlinie 95/60/EG des Rates vom 27. November 1995 ein gemeinsames Kennzeichnungssystem zur Identifizierung von Gasölen und Kerosin, die einem ermäßigten Verbrauchsteuersatz unterliegen, eingeführt. Diese Anlage enthält eine Methode zur Bestimmung des Wirkstoffs n-Butylphenylether (BPE, Butoxybenzol) in ACCUTRACETM Plus in Gasöl und Kerosin. Sie ist für die Untersuchung von gekennzeichneten, niedrig besteuerten Mineralölen und Gemischen mit Dieselkraftstoff anzuwenden und basiert auf der Methode ILIADe 606 der Europäischen Zolllabore (CLEN). Der Markierstoff ist: ACCUTRACETM Plus, bestehend aus etwa 24 % naphthenischen Kohlenwasserstoffen als Lösungsmittel und 76 % BPE (CAS #1126-79-0, EC# 214-426-1). Abbildung 1: Strukturformel von n-Butylphenylether (BPE) Die Mitgliedstaaten legen einen Kennzeichnungsstoffgehalt von ACCUTRACE™ Plus von mindestens 12,5 Milligramm und nicht mehr als 18,75 Milligramm pro Liter Energieerzeugnis fest. Dies entspricht einem Kennzeichnungsstoffgehalt von mindestens 9,5 Milligramm BPE pro Liter und nicht mehr als 14,25 Milligramm pro Liter des Energieerzeugnisses.
+Das HPLC-Verfahren dient der quantitativen Bestimmung der in § 2 Abs. 1 genannten Rotfarbstoffe in leichtem Heizöl und in Gemischen von leichtem Heizöl mit nicht gekennzeichneten Gasölen der Unterpositionen 2710 19 43 bis 2710 19 48 und der Unterpositionen 2710 20 11 bis 2710 20 19 der Kombinierten Nomenklatur.
 
-1.2 Anwendungsbereich Diese Methode beschreibt die Analyse von BPE (Abschnitt 3.3) im linearen Konzentrationsbereich von der Nachweisgrenze bis etwa 20 mg pro Liter in Gasöl und Kerosin.
+2 Begriffsbestimmung
 
-2 Prinzip Die Quantifizierung von BPE erfolgt durch zweidimensionale Gaschromatographie in Verbindung mit einem massenselektiven Detektor (MSD). Zu diesem Zweck wird die Probe in den Trägergasstrom injiziert, auf einer ersten, unpolaren Säule gaschromatographisch vorgetrennt und durch Flammenionisationsdetektion (FID) nachgewiesen. Zum Zeitpunkt der erwarteten Elution von BPE wird ein Teil des Eluenten auf eine zweite, polarere Säule umgeleitet (so genannter Heart-Cut), und BPE wird mittels Massenspektrometrie bei m/z = 94 und 150 (SIM-Modus) nachgewiesen und quantifiziert. Nach dem Heart-Cut kann der Trägergasstrom umgekehrt werden, und die hochsiedenden Komponenten werden durch den Injektor abgeleitet (Rückspülung). Abbildung 2 zeigt ein Schema des 2D-Heart-Cut-Systems, das zur Bestimmung von BPE in Kraft- und Heizstoffen verwendet wird. Abbildung 2: Schema des 2D-Heart-Cut GC-MS-Systems für den Nachweis von BPE in Mineralölen. Grundsätzlich kann die Methode in zwei Varianten angewendet werden: Verfahren A) Injektion der unverdünnten Probe und Quantifizierung mit externem Standard; und Verfahren B) Quantifizierung nach aliquoter Verdünnung mit einer internen Standardlösung (ISTD). Der ISTD ist ein am Phenylring deuteriertes BPE (d5-BPE, Abschnitt 3.4). Der Vorteil der Verwendung des ISTD ist die Kompensation von präzisionsmindernden Faktoren wie schwankendem Injektionsvolumen und abnehmender Empfindlichkeit des Detektors. Andererseits müssen die Proben bei Verwendung des ISTD vor der Analyse verdünnt werden.
+Als Farbstoffgehalt der in Abschnitt 1 genannten Energieerzeugnisse gilt der nach dem nachstehend beschriebenen Verfahren ermittelte Gehalt an Farbstoffen.
+
+3 Kurzbeschreibung des Verfahrens
+
+Die zu untersuchende Probe wird auf eine mit Kieselgel gefüllte Säule für die Hochdruckflüssigkeitschromatographie gegeben. Durch Elution mit einem Lösemittel werden die Farbstoffe von den anderen Bestandteilen der Probe getrennt und treten am Ende der Säule aus. Die Farbintensität dieser Lösung wird mit einem Spektralphotometer bei 535 nm gemessen. Die Auswertung erfolgt mit Hilfe eines Integrators.
+
+4 Geräte
+
+4.1 Hochdruckflüssigkeitschromatographie-System, bestehend aus:
+
+4.1.1 Hochdruckpumpe,
+
+4.1.2 Injektionssystem mit Probenschleife 20 µl bis 50 µl,
+
+4.1.3 Vorsäule: Länge mindestens 30 mm, Innendurchmesser 4,0 mm oder 4,6 mm, gefüllt mit gebrochenem Kieselgel von 5 µm Korngröße,
+
+4.1.4 Trennsäule aus Stahl: Länge mindestens 100 mm, Innendurchmesser mindestens 4,0 mm, gefüllt mit sphärischem Kieselgel von 5 µm Korngröße,
+
+4.1.5 UV/VIS-Detektor für Messungen bei 535 nm,
+
+4.1.6 Integrator mit Schreiber und Einrichtung zur rechnergestützten Auswertung von Chromatogrammen,
+
+4.2 250-ml- und 1 000-ml-Messkolben der Güteklasse A, mit Konformitätszeichen,
+
+4.3 10-ml-Vollpipette der Güteklasse AS, mit Konformitätszeichen.
+
+5 Chemikalien
+
+5.1 Toluol, zur Analyse,
+
+5.2 n-Heptan, zur Analyse,
+
+5.3 Dichlormethan, zur Analyse,
+
+5.4 N-Ethyl-1-(4-phenylazophenylazo)naphthyl-2-amin (Standard-Farbstoff)
+
+5.5 Lösemittel zur Säulenregenerierung nach jeweiliger Vorschrift.
+
+6 Vorbereitung
+
+6.1 Vorbereitung der Probe
+
+Wasserhaltige Proben sind unter Verwendung von wasserfreiem Natriumsulfat zu entwässern. Verschmutzte Proben werden vor der Farbstoffgehaltsbestimmung filtriert.
+
+6.2 Herstellung der Standard-Farbstofflösung
+
+0,125 g Standard-Farbstoff (vgl. Unterabschnitt 5.4) werden auf 0,0001 g genau in den 250-ml-Messkolben eingewogen und nach dem Temperieren auf 20 Grad Celsius mit Toluol bis zur Ringmarke aufgefüllt. Von dieser Lösung werden mit der Vollpipette 10 ml in den 1 000-ml-Messkolben gegeben und mit Toluol bis zur Ringmarke aufgefüllt. Die Massenkonzentration an Farbstoff in dieser Lösung beträgt 5 mg/l.
+
+6.3 Herstellung des Elutionsmittels
+
+Als Elutionsmittel wird ein Gemisch aus vier Volumenteilen n-Heptan (vgl. Unterabschnitt 5.2) und einem Volumenteil Dichlormethan (vgl. Unterabschnitt 5.3) verwendet.
+
+6.4 Vorbereitung der Säule
+
+Zur Konditionierung lässt man durch die Säule bei einer Flussrate von 2 ml/min Elutionsmittel (vgl. Unterabschnitt 6.3) strömen. Die Konditionierung ist beendet, wenn bei drei aufeinander folgenden Messungen der Standard-Farbstofflösung (vgl. Unterabschnitt 6.2) die Retentionszeiten des Farbstoffs um nicht mehr als 5 Prozent vom Mittelwert abweichen.
+
+6.5 Ermittlung des Flächenfaktors aus den Peakflächen der Chromatogramme des Standard-Farbstoffs. Der für die Berechnung des Farbstoffgehalts in den Proben erforderliche Faktor wird ermittelt, indem mit der Standard-Farbstofflösung (vgl. Unterabschnitt 6.2) drei Messungen unter den gleichen Bedingungen wie bei der späteren Messung der Proben durchgeführt werden. Aus den dabei erhaltenen Peakflächen für den Standard-Farbstoff bildet man den Mittelwert und berechnet den Faktor nach folgender Formel:
+
+| fs = | Cs |
+| --- | --- |
+| As |  |
+
+Darin bedeuten:
+
+fs = Flächenfaktor
+
+Cs = Massenkonzentration der Standard-Farbstofflösung (5 mg/l)
+
+As = Mittelwert der Peakfläche des Standard-Farbstoffs aus drei Messungen
+
+7 Durchführung der Messung
+
+Die Probenschleife des Einlassventils der vorbereiteten Säule (vgl. Unterabschnitt 6.4) wird mit der Probe gefüllt. Durch Umschalten des Ventils wird die Probe auf die Säule gegeben. Gleichzeitig wird der Integrator gestartet. Die Flächenauswertung des Integrators ist so zu wählen, dass alle möglichen Farbstoffpeaks ausgewertet werden. Bei den zurzeit gesetzlich zugelassenen Farbstoffen können dies bis zu sieben Peaks sein. Dabei ist zu beachten, dass sowohl bei der Standard-Farbstofflösung als auch bei der zu untersuchenden Probe je nach Trennvermögen der Säule zuerst zwischen zwei bis fünf (beim Öl) Peaks auftreten, die auf den Toluol- oder Ölgehalt der Standard-Farbstofflösung oder der zu untersuchenden Probe zurückzuführen sind und nicht in die Auswertung durch den Integrator mit einbezogen werden dürfen. Nach Erscheinen des letzten Farbstoffpeaks, der vom Standard-Farbstoff hervorgerufen wird, ist die Messung beendet.
+
+8 Auswertung
+
+Zur Auswertung wird die Flächensumme aller Farbstoffpeaks gebildet. Daraus berechnet man den Farbstoffgehalt in mg/l nach der folgenden Formel:
+
+mg / l Farbstoff = Ap · fs
+
+Darin bedeuten:
+
+Ap = Flächensumme der Farbstoffpeaks
+
+fs = Flächenfaktor nach Unterabschnitt 6.5
+
+9 Angabe des Ergebnisses
+
+Der Farbstoffgehalt wird in mg/l auf 0,1 mg/l gerundet angegeben. Beim Runden auf die letzte anzugebende Stelle ist die DIN 1333 (Ausgabe Februar 1992) zu berücksichtigen.
+
+10 Präzision des Verfahrens
+
+(nach DIN 51848 Teil I, Ausgabe Dezember 1981)
+
+| Wiederholbarkeit mg/l | Vergleichbarkeit mg/l |
+| --- | --- |
+| 0,1 | 0,2 |
+
+Über die Bezugsquellen gibt Auskunft: DIN-Bezugsquellen für normgerechte Erzeugnisse im DIN Deutsches Institut für Normung e.V., Burggrafenstraße 6, 10787 Berlin.
+
+### Anlage 3 — (weggefallen)
+
+### Anlage 4 — (zu § 110 Satz 1 Nr. 9) Verfahren zur Bestimmung des Färbeäquivalents von Kennzeichnungsstoffen
+
+(Fundstelle: BGBl. I 2006, 1801)
+
+Das Färbeäquivalent von Gemischen der in § 2 Abs. 1 genannten Rotfarbstoffe ist spektralphotometrisch durch Vergleich der Extinktionen in Toluol zu ermitteln. Äquivalenz liegt vor, wenn sich die Extinktionskurve des Farbstoffgemisches und die Extinktionskurve von 5 g N-Ethyl-1-(4-phenylazophenylazo)-naphthyl-2-amin (Standard-Farbstoff) unter gleichen Messbedingungen im Maximum decken.
+
+### Anlage 5 — (zu § 110 Satz 1 Nummer 11) Bestimmung von n-Butylphenylether in Gasöl, Kerosin und steuerlich begünstigten Mineralölen mittels zweidimensionaler Gaschromatographie mit massenselektivem Detektor
+
+(Fundstelle: BGBl. 2025 I Nr. 340, 24 – 33)
+
+1 Zweck und Anwendungsbereich
+
+1.1 Einleitung und Hinweise
+
+Mit Durchführungsbeschluss (EU) 2022/197 der Kommission vom 17. Januar 2022 wurde ein gemeinsamer Markierstoff (ACCUTRACETM Plus) für Gasöle und Kerosin eingeführt. Im Interesse des reibungslosen Funktionierens des Binnenmarktes und insbesondere zur Verhinderung von Steuerhinterziehung wurde mit der Richtlinie 95/60/EG des Rates vom 27. November 1995 ein gemeinsames Kennzeichnungssystem zur Identifizierung von Gasölen und Kerosin, die einem ermäßigten Verbrauchsteuersatz unterliegen, eingeführt.
+
+Diese Anlage enthält eine Methode zur Bestimmung des Wirkstoffs n-Butylphenylether (BPE, Butoxybenzol) in ACCUTRACETM Plus in Gasöl und Kerosin. Sie ist für die Untersuchung von gekennzeichneten, niedrig besteuerten Mineralölen und Gemischen mit Dieselkraftstoff anzuwenden und basiert auf der Methode ILIADe 606 der Europäischen Zolllabore (CLEN).
+
+Der Markierstoff ist:
+
+ACCUTRACETM Plus, bestehend aus etwa 24 % naphthenischen Kohlenwasserstoffen als Lösungsmittel und 76 % BPE (CAS #1126-79-0, EC# 214-426-1).
+
+[Abbildung: siehe amtliche Fassung]
+
+Abbildung 1: Strukturformel von n-Butylphenylether (BPE)
+
+Die Mitgliedstaaten legen einen Kennzeichnungsstoffgehalt von ACCUTRACE™ Plus von mindestens 12,5 Milligramm und nicht mehr als 18,75 Milligramm pro Liter Energieerzeugnis fest. Dies entspricht einem Kennzeichnungsstoffgehalt von mindestens 9,5 Milligramm BPE pro Liter und nicht mehr als 14,25 Milligramm pro Liter des Energieerzeugnisses.
+
+1.2 Anwendungsbereich
+
+Diese Methode beschreibt die Analyse von BPE (Abschnitt 3.3) im linearen Konzentrationsbereich von der Nachweisgrenze bis etwa 20 mg pro Liter in Gasöl und Kerosin.
+
+2 Prinzip
+
+Die Quantifizierung von BPE erfolgt durch zweidimensionale Gaschromatographie in Verbindung mit einem massenselektiven Detektor (MSD). Zu diesem Zweck wird die Probe in den Trägergasstrom injiziert, auf einer ersten, unpolaren Säule gaschromatographisch vorgetrennt und durch Flammenionisationsdetektion (FID) nachgewiesen. Zum Zeitpunkt der erwarteten Elution von BPE wird ein Teil des Eluenten auf eine zweite, polarere Säule umgeleitet (so genannter Heart-Cut), und BPE wird mittels Massenspektrometrie bei m/z = 94 und 150 (SIM-Modus) nachgewiesen und quantifiziert. Nach dem Heart-Cut kann der Trägergasstrom umgekehrt werden, und die hochsiedenden Komponenten werden durch den Injektor abgeleitet (Rückspülung). Abbildung 2 zeigt ein Schema des 2D-Heart-Cut-Systems, das zur Bestimmung von BPE in Kraft- und Heizstoffen verwendet wird.
+
+[Abbildung: siehe amtliche Fassung]
+
+Abbildung 2: Schema des 2D-Heart-Cut GC-MS-Systems für den Nachweis von BPE in Mineralölen.
+
+Grundsätzlich kann die Methode in zwei Varianten angewendet werden:
+
+Verfahren A) Injektion der unverdünnten Probe und Quantifizierung mit externem Standard; und
+
+Verfahren B) Quantifizierung nach aliquoter Verdünnung mit einer internen Standardlösung (ISTD).
+
+Der ISTD ist ein am Phenylring deuteriertes BPE (d5-BPE, Abschnitt 3.4). Der Vorteil der Verwendung des ISTD ist die Kompensation von präzisionsmindernden Faktoren wie schwankendem Injektionsvolumen und abnehmender Empfindlichkeit des Detektors. Andererseits müssen die Proben bei Verwendung des ISTD vor der Analyse verdünnt werden.
 
 3 Reagenzien und Materialien
 
@@ -2485,7 +3228,9 @@ Das Färbeäquivalent von Gemischen der in § 2 Abs. 1 genannten Rotfarbstoffe i
 
 3.4 d5-BPE (Reinheit ≥ 98 %) oder kommerzielle d5-BPE-Lösung bekannter Konzentration.
 
-3.5 Gasöl mit und ohne Biodiesel (z. B. Dieselkraftstoff-B0 und -B7). Alle Reagenzien sind entsprechend den Sicherheitshinweisen zu handhaben und zu lagern.
+3.5 Gasöl mit und ohne Biodiesel (z. B. Dieselkraftstoff-B0 und -B7).
+
+Alle Reagenzien sind entsprechend den Sicherheitshinweisen zu handhaben und zu lagern.
 
 4 Analysengerät und Analysenparameter
 
@@ -2503,54 +3248,316 @@ Das Färbeäquivalent von Gemischen der in § 2 Abs. 1 genannten Rotfarbstoffe i
 
 4.7 PTFE-Spritzenfilter (z. B. Maschenweite 0,2 µm, Durchmesser 25 mm).
 
-4.8 Chromatographiebedingungen Die folgenden beispielhaften Bedingungen sind erfolgreich getestet worden. Jedes Labor muss die Methodenparameter entsprechend seiner eigenen instrumentellen Ausstattung optimieren. Die entsprechenden Druck- und Flusswerte sind mit einem PSD-Berechnungsprogramm zu ermitteln. Besonderes Augenmerk ist auf die Länge des Heart-Cut-Zeitfensters zu richten (On-Off-Ventil des PSD). Die Heart-Cut-Parameter sind mindestens monatlich und auf jeden Fall nach jeder Veränderung am Gerät durch Injektion einer BPE-Lösung in Höhe von mindestens der höchsten Standardkonzentration in Xylol oder Toluol zu ermitteln. Eine Verschiebung der BPE-Retentionszeit oder eine Verschlechterung der Peakform (z. B. Tailing) in der ersten Säule würde die Menge des in die zweite Säule geleiteten Analyten verringern, was zu einer Unterschätzung der BPE-Konzentration führen würde, wenn das Zeitfenster des PSD nicht entsprechend angepasst wird. Anstelle von Helium kann auch Wasserstoff als Trägergas verwendet werden.ModulParameterWert für SSL-EinlassWert für PTV- oder SSL-EinlassProbengeberInjektionsvolumen:1 µl (10 µl Spritze) mit 0,2 µl Luftpolster0,2 µl (1 µl Spritze) mit 0,02 µl LuftpolsterLösungsmittelreinigungszyklen:2 mal 8 µl vor und 5 mal 4 µl nach der Injektion2 mal 0,8 µl vor und 5 mal 0,4 µl nach der InjektionProbenspülzyklen:2 mal mit 2 µl Probe2 mal mit 0,4 µl ProbeReinigungslösungsmittel:ToluolViskositätsverzögerung:2 sAufziehgeschwindigkeit:Lösungsmittel 300 µl/min; Probe 100 µl/minAbgabegeschwindigkeit:3000 µl/minInjektionsgeschwindigkeit:6000 µl/minEinlasssystemLiner:Ultra-inert (900 µl, split/splitless, mit Konus und Glaswolle)Temperatur:250 °C oder 300 °C300 °C und bis 400 °C nach Heart Cut (PTV)Splitverhältnis:50:1 (mit ISTD), 100:1 (ohne ISTD)5:1 (mit ISTD), 10:1 (ohne ISTD)Anpassung des Splitverhältnisses aufgrund der Verdünnung mit ISTD.Trägergas:Helium (104 ml/min, Split 1:100 Gas Saver nach 3 min) Helium (14 ml/min, Split 1:10, Gas Saver nach 3 min)Septumspülung:3 ml/minModulParameterKonfiguration 1 (SSL-Einlass und Rückspülung)Konfiguration 2 (SSL- oder PTV-Einlass mit oder ohne Rückspülung)KapillarsäulenVorsäule:ohnez. B. deaktivierte Vorsäule (L: 5 m, ID: 0,25 mm)1. Säule:unpolare Hochtemperaturkapillarsäule mit 50 % Phenylmethylpolysiloxan (L: 15 m, ID: 0,25 mm, Film 0,15 µm)unpolare Hochtemperaturkapillarsäule mit 100 % Polydimethylsiloxan (L: 15 m, ID: 0,25 mm, Film 0,1 µm)2. Restriktor zum FID:z. B. Leerkapillare (L: 0,64 m, ID: 0,1 mm)z. B. Leerkapillare (L: 0,68 m, ID: 0,1 mm)3. Säule:GC/MS-Kapillarsäule mit polarer Polyethylenglykolphase (L: 30 m, ID: 0,25 mm, Film 1,0 µm)Kapillarsäule mit polar-ionischer Flüssigphase (L: 30 m, ID: 0,25 mm, Film 0,2 µm)Säulenflussraten1. Säule:1 ml/min für 5,15 min, dann –1 ml/min bis 15,167 min (Rückspülung)1,075 ml/min für 4,3 min, dann -3 ml/min bis 15 min (nur für Rückspülung)2. Restriktor zum FID:2,5 ml/min2,5 ml/min3. Säule:Flusskontrolle via 2. Säule (2,34 ml/min)Flusskontrolle via 2. Säule (2,48 ml/min)Säulenofen100 °C für 0,5 min, 10 °C/min bis 180 °C, 30 °C/min bis 260 °C, 260 °C halten für 4 min; Gesamtlaufzeit: 15,2 min100 °C für 1 min, 5 °C/min bis 125 °C, 100 °C/min bis 260 °C, 260 °C halten für 7,65 min; Gesamtlaufzeit: 15 min oder ohne Rückspülung: 100 °C für 1 min, 5 °C/min bis 125 °C, 100 °C/min bis 260 °C, 260 °C halten für 3 min, 10 °C/min bis 290 °C, 290 °C halten für 6,65 min; Gesamtlaufzeit: 20 minPSD/ Heart CutVentil auf:4,94 min4,00 minVentil zu:5,07 min4,20 minBestimmt und regelmäßig überprüft mit BPE-Lösung auf dem Niveau von mindestens der höchsten Standardkonzentration in Xylol oder Toluol.FIDTemperatur:285 °CAir Flow:400 ml/minH2-Flow:40 ml/minMakeup (N2)-Flow:25 ml/minDatenrate:20 HzMSDTransfer-Line-Temperatur:260 °CEI-Quellentemperatur:230 °CQuadrupoltemperatur:150 °CVerstärkungsfaktor:1,0SIM Ionen BPE:m/z = 94 and 150 (Quantifier and Qualifier)SIM Ionen d5-BPEm/z = 99 and 155 m/z (Quantifier and Qualifier)Dwell-Time:jeweils 100 msScanrate:1,562 u/sDetektor an:8,0 min6,1 minDetektor aus:9,5 min7,6 min Tabelle 1: Chromatographiebedingungen
+4.8 Chromatographiebedingungen
+
+Die folgenden beispielhaften Bedingungen sind erfolgreich getestet worden. Jedes Labor muss die Methodenparameter entsprechend seiner eigenen instrumentellen Ausstattung optimieren.
+
+Die entsprechenden Druck- und Flusswerte sind mit einem PSD-Berechnungsprogramm zu ermitteln.
+
+Besonderes Augenmerk ist auf die Länge des Heart-Cut-Zeitfensters zu richten (On-Off-Ventil des PSD). Die Heart-Cut-Parameter sind mindestens monatlich und auf jeden Fall nach jeder Veränderung am Gerät durch Injektion einer BPE-Lösung in Höhe von mindestens der höchsten Standardkonzentration in Xylol oder Toluol zu ermitteln.
+
+Eine Verschiebung der BPE-Retentionszeit oder eine Verschlechterung der Peakform (z. B. Tailing) in der ersten Säule würde die Menge des in die zweite Säule geleiteten Analyten verringern, was zu einer Unterschätzung der BPE-Konzentration führen würde, wenn das Zeitfenster des PSD nicht entsprechend angepasst wird.
+
+Anstelle von Helium kann auch Wasserstoff als Trägergas verwendet werden.
+
+| Modul | Parameter | Wert für SSL-Einlass | Wert für PTV- oder SSL-Einlass |
+| --- | --- | --- | --- |
+| Probengeber | Injektionsvolumen: | 1 µl (10 µl Spritze) mit 0,2 µl Luftpolster | 0,2 µl (1 µl Spritze) mit 0,02 µl Luftpolster |
+| Lösungsmittelreinigungszyklen: | 2 mal 8 µl vor und 5 mal 4 µl nach der Injektion | 2 mal 0,8 µl vor und 5 mal 0,4 µl nach der Injektion |  |
+| Probenspülzyklen: | 2 mal mit 2 µl Probe | 2 mal mit 0,4 µl Probe |  |
+| Reinigungslösungsmittel: | Toluol |  |  |
+| Viskositätsverzögerung: | 2 s |  |  |
+| Aufziehgeschwindigkeit: | Lösungsmittel 300 µl/min; Probe 100 µl/min |  |  |
+| Abgabegeschwindigkeit: | 3000 µl/min |  |  |
+| Injektionsgeschwindigkeit: | 6000 µl/min |  |  |
+| Einlasssystem | Liner: | Ultra-inert (900 µl, split/splitless, mit Konus und Glaswolle) |  |
+| Temperatur: | 250 °C oder 300 °C | 300 °C und bis 400 °C nach Heart Cut (PTV) |  |
+| Splitverhältnis: | 50:1 (mit ISTD), 100:1 (ohne ISTD) | 5:1 (mit ISTD), 10:1 (ohne ISTD) |  |
+| Anpassung des Splitverhältnisses aufgrund der Verdünnung mit ISTD. |  |  |  |
+| Trägergas: | Helium (104 ml/min, Split 1:100 Gas Saver nach 3 min) Helium (14 ml/min, Split 1:10, Gas Saver nach 3 min) |  |  |
+| Septumspülung: | 3 ml/min |  |  |
+
+| Modul | Parameter | Konfiguration 1 (SSL-Einlass und Rückspülung) | Konfiguration 2 (SSL- oder PTV-Einlass mit oder ohne Rückspülung) |
+| --- | --- | --- | --- |
+| Kapillarsäulen | Vorsäule: | ohne | z. B. deaktivierte Vorsäule (L: 5 m, ID: 0,25 mm) |
+| 1. Säule: | unpolare Hochtemperaturkapillarsäule mit 50 % Phenylmethylpolysiloxan (L: 15 m, ID: 0,25 mm, Film 0,15 µm) | unpolare Hochtemperaturkapillarsäule mit 100 % Polydimethylsiloxan (L: 15 m, ID: 0,25 mm, Film 0,1 µm) |  |
+| 2. Restriktor zum FID: | z. B. Leerkapillare (L: 0,64 m, ID: 0,1 mm) | z. B. Leerkapillare (L: 0,68 m, ID: 0,1 mm) |  |
+| 3. Säule: | GC/MS-Kapillarsäule mit polarer Polyethylenglykolphase (L: 30 m, ID: 0,25 mm, Film 1,0 µm) | Kapillarsäule mit polar-ionischer Flüssigphase (L: 30 m, ID: 0,25 mm, Film 0,2 µm) |  |
+| Säulenflussraten | 1. Säule: | 1 ml/min für 5,15 min, dann –1 ml/min bis 15,167 min (Rückspülung) | 1,075 ml/min für 4,3 min, dann -3 ml/min bis 15 min (nur für Rückspülung) |
+| 2. Restriktor zum FID: | 2,5 ml/min | 2,5 ml/min |  |
+| 3. Säule: | Flusskontrolle via 2. Säule (2,34 ml/min) | Flusskontrolle via 2. Säule (2,48 ml/min) |  |
+| Säulenofen |  | 100 °C für 0,5 min, 10 °C/min bis 180 °C, 30 °C/min bis 260 °C, 260 °C halten für 4 min; Gesamtlaufzeit: 15,2 min | 100 °C für 1 min, 5 °C/min bis 125 °C, 100 °C/min bis 260 °C, 260 °C halten für 7,65 min; Gesamtlaufzeit: 15 min oder ohne Rückspülung: 100 °C für 1 min, 5 °C/min bis 125 °C, 100 °C/min bis 260 °C, 260 °C halten für 3 min, 10 °C/min bis 290 °C, 290 °C halten für 6,65 min; Gesamtlaufzeit: 20 min |
+| PSD/ Heart Cut | Ventil auf: | 4,94 min | 4,00 min |
+| Ventil zu: | 5,07 min | 4,20 min |  |
+| Bestimmt und regelmäßig überprüft mit BPE-Lösung auf dem Niveau von mindestens der höchsten Standardkonzentration in Xylol oder Toluol. |  |  |  |
+| FID | Temperatur: | 285 °C |  |
+| Air Flow: | 400 ml/min |  |  |
+| H2-Flow: | 40 ml/min |  |  |
+| Makeup (N2)-Flow: | 25 ml/min |  |  |
+| Datenrate: | 20 Hz |  |  |
+| MSD | Transfer-Line-Temperatur: | 260 °C |  |
+| EI-Quellentemperatur: | 230 °C |  |  |
+| Quadrupoltemperatur: | 150 °C |  |  |
+| Verstärkungsfaktor: | 1,0 |  |  |
+| SIM Ionen BPE: | m/z = 94 and 150 (Quantifier and Qualifier) |  |  |
+| SIM Ionen d5-BPE | m/z = 99 and 155 m/z (Quantifier and Qualifier) |  |  |
+| Dwell-Time: | jeweils 100 ms |  |  |
+| Scanrate: | 1,562 u/s |  |  |
+| Detektor an: | 8,0 min | 6,1 min |  |
+| Detektor aus: | 9,5 min | 7,6 min |  |
+
+Tabelle 1: Chromatographiebedingungen
 
 5 Durchführung
 
-5.1 Allgemeines Es ist eine repräsentative Probe des zu analysierenden Produkts zu entnehmen. Für die Quantifizierung sind die Proben als Doppelbestimmung zu analysieren. Probenfiltration ist nur notwendig, wenn diese augenscheinlich Feststoffe enthalten. In diesem Fall, wird die Verwendung von Spritzenfiltern (4.7) empfohlen.
+5.1 Allgemeines
 
-5.2 Voruntersuchung Insbesondere bei hohem Probenaufkommen wird eine Voruntersuchung empfohlen, um festzustellen, ob BPE in den Proben überhaupt nachweisbar ist. Dazu können die Proben unverdünnt ohne Zugabe des ISTD und ohne Kalibrierung gemessen werden. Um zu prüfen, ob das gaschromatographische System über eine ausreichende Empfindlichkeit und Trennleistung verfügt, wird vor den Proben eine Kontrolllösung eingespritzt, die BPE in einer Gasölmatrix enthält. Es wird empfohlen, etwa 0,5 % der erforderlichen Konzentration in gekennzeichnetem, leichtem Heizöl zu verwenden (z. B. Standardlösung 9). Vorgehensweise: Die Standardlösung 9 wird in unverdünntem Zustand als Kontrollprobe analysiert. Die Proben sind ebenfalls unverdünnt zu analysieren. Wenn die Kontrolle erfolgreich ist und kein Signal für BPE in der Probe detektiert wird, kann die Probe als negativ angesehen werden und es ist keine weitere Analyse erforderlich. Die Analyse der Kontrollprobe ist nach 10 unbekannten Proben zu wiederholen.
+Es ist eine repräsentative Probe des zu analysierenden Produkts zu entnehmen. Für die Quantifizierung sind die Proben als Doppelbestimmung zu analysieren. Probenfiltration ist nur notwendig, wenn diese augenscheinlich Feststoffe enthalten. In diesem Fall, wird die Verwendung von Spritzenfiltern (4.7) empfohlen.
+
+5.2 Voruntersuchung
+
+Insbesondere bei hohem Probenaufkommen wird eine Voruntersuchung empfohlen, um festzustellen, ob BPE in den Proben überhaupt nachweisbar ist. Dazu können die Proben unverdünnt ohne Zugabe des ISTD und ohne Kalibrierung gemessen werden. Um zu prüfen, ob das gaschromatographische System über eine ausreichende Empfindlichkeit und Trennleistung verfügt, wird vor den Proben eine Kontrolllösung eingespritzt, die BPE in einer Gasölmatrix enthält. Es wird empfohlen, etwa 0,5 % der erforderlichen Konzentration in gekennzeichnetem, leichtem Heizöl zu verwenden (z. B. Standardlösung 9).
+
+Vorgehensweise:
+
+Die Standardlösung 9 wird in unverdünntem Zustand als Kontrollprobe analysiert.
+
+Die Proben sind ebenfalls unverdünnt zu analysieren.
+
+Wenn die Kontrolle erfolgreich ist und kein Signal für BPE in der Probe detektiert wird, kann die Probe als negativ angesehen werden und es ist keine weitere Analyse erforderlich.
+
+Die Analyse der Kontrollprobe ist nach 10 unbekannten Proben zu wiederholen.
 
 5.3 Verfahren A): Analyse ohne Zusatz eines internen Standards
 
-5.3.1 Probenvorbereitung für die Quantifizierung Die Proben sind in 2-ml-Fläschchen abzufüllen und gut zu verschließen.
+5.3.1 Probenvorbereitung für die Quantifizierung
 
-5.3.2 Kontrollproben BPE-freier Dieselkraftstoff wird mit BPE versetzt, um zwei Kontrollproben mit einem Gehalt von etwa 10 mg/l und 0,1 mg/l herzustellen. Die Vorbereitung kann wie bei den Standardlösungen 2 und 8 erfolgen. Alternativ kann auch ein zertifiziertes Referenzmaterial (CRM) verwendet werden.
+Die Proben sind in 2-ml-Fläschchen abzufüllen und gut zu verschließen.
+
+5.3.2 Kontrollproben
+
+BPE-freier Dieselkraftstoff wird mit BPE versetzt, um zwei Kontrollproben mit einem Gehalt von etwa 10 mg/l und 0,1 mg/l herzustellen. Die Vorbereitung kann wie bei den Standardlösungen 2 und 8 erfolgen. Alternativ kann auch ein zertifiziertes Referenzmaterial (CRM) verwendet werden.
 
 5.3.3 Standardlösungen mit BPE
 
-5.3.3.1 Stammlösungen Stammlösung I: Etwa 750 mg BPE werden mit einer Genauigkeit von 0,1 mg in einen 100-ml-Messkolben eingewogen und mit Diesel-B0 oder Diesel-B7 bis zur Marke aufgefüllt. Diese Stammlösung hat eine BPE-Konzentration von etwa 7500 mg/l. Die Reinheit der Kalibriersubstanz gemäß dem Analysenzertifikat ist zu berücksichtigen. Stammlösung II: 2000 µl der Stammlösung I werden in einen 100-ml-Messkolben überführt und bis zur Markierung mit Diesel-B0 oder Diesel-B7 aufgefüllt. Diese Stammlösung hat eine BPE-Konzentration von etwa 150 mg/l. Vor dem Auffüllen sind die Lösungen im Wasserbad (Abschnitt 4.5) mindestens für 30 Minuten auf 20 °C zu temperieren. Die Einwaagen, Zielkonzentrationen und Endvolumina sind Richtwerte. Es muss eine gleichmäßige Verteilung der Konzentrationen der Standards über den Arbeitsbereich gewährleistet sein.
+5.3.3.1 Stammlösungen
 
-5.3.3.2 Standardlösungen Die Standardlösungen können gemäß Tabelle 1 aus den in Abschnitt 5.3.3.1 beschriebenen Stammlösungen hergestellt werden.Standard- lösungZielkonzentration [mg/l]Verdünnt aus BPE-Stamm-/StandardlösungVolumen BPE-Stamm-/ Standard [ml]Endvolumen [ml]115,000 Stammlösung II10100210,5000Stammlösung II71003 7,5000Stammlösung II51004 3,7500Stammlösung II2,51005 1,0500Standardlösung 2101006 0,5250Standardlösung 251007 0,2100Standardlösung 221008 0,1050Standardlösung 5101009 0,0525Standardlösung 5510010 0,0210Standardlösung 52100 Tabelle 2: Verdünnungsreihe zur Herstellung der Standardlösungen Vor dem Auffüllen sind die Mischungen im Wasserbad (Abschnitt 4.5) mindestens 30 Minuten lang auf 20 °C zu temperieren. Die Einwaagen, Zielkonzentrationen und Endvolumina sind Richtwerte. Für die Routinekalibrierung ist die Verwendung von mindestens 6 Kalibrierpunkten (fett gedruckt) ausreichend. Die Kalibrierlösungen werden vor den Proben eingespritzt. Falls erforderlich, sind Mehrfachinjektionen der Standards möglich. Die Ausweitung des Arbeitsbereichs durch zusätzliche Standards mit höheren BPE-Konzentrationen ist möglich. In diesem Fall ist zu prüfen, ob eine lineare Regression zulässig ist. Die Kalibrierlösungen sind mindestens einmal jährlich zu überprüfen und ggf. neu anzusetzen. Die Kalibrierkurve wird durch den Koordinatenursprung gezwungen. Übliche Chromatogramme sind aus Anhang 1 ersichtlich.
+Stammlösung I: Etwa 750 mg BPE werden mit einer Genauigkeit von 0,1 mg in einen 100-ml-Messkolben eingewogen und mit Diesel-B0 oder Diesel-B7 bis zur Marke aufgefüllt. Diese Stammlösung hat eine BPE-Konzentration von etwa 7500 mg/l.
+
+Die Reinheit der Kalibriersubstanz gemäß dem Analysenzertifikat ist zu berücksichtigen.
+
+Stammlösung II: 2000 µl der Stammlösung I werden in einen 100-ml-Messkolben überführt und bis zur Markierung mit Diesel-B0 oder Diesel-B7 aufgefüllt. Diese Stammlösung hat eine BPE-Konzentration von etwa 150 mg/l.
+
+Vor dem Auffüllen sind die Lösungen im Wasserbad (Abschnitt 4.5) mindestens für 30 Minuten auf 20 °C zu temperieren.
+
+Die Einwaagen, Zielkonzentrationen und Endvolumina sind Richtwerte. Es muss eine gleichmäßige Verteilung der Konzentrationen der Standards über den Arbeitsbereich gewährleistet sein.
+
+5.3.3.2 Standardlösungen
+
+Die Standardlösungen können gemäß Tabelle 1 aus den in Abschnitt 5.3.3.1 beschriebenen Stammlösungen hergestellt werden.
+
+| Standard- lösung | Zielkonzentration [mg/l] | Verdünnt aus BPE-Stamm-/Standardlösung | Volumen BPE-Stamm-/ Standard [ml] | Endvolumen [ml] |
+| --- | --- | --- | --- | --- |
+| 1 | 15,000 | Stammlösung II | 10 | 100 |
+| 2 | 10,5000 | Stammlösung II | 7 | 100 |
+| 3 | 7,5000 | Stammlösung II | 5 | 100 |
+| 4 | 3,7500 | Stammlösung II | 2,5 | 100 |
+| 5 | 1,0500 | Standardlösung 2 | 10 | 100 |
+| 6 | 0,5250 | Standardlösung 2 | 5 | 100 |
+| 7 | 0,2100 | Standardlösung 2 | 2 | 100 |
+| 8 | 0,1050 | Standardlösung 5 | 10 | 100 |
+| 9 | 0,0525 | Standardlösung 5 | 5 | 100 |
+| 10 | 0,0210 | Standardlösung 5 | 2 | 100 |
+
+Tabelle 2: Verdünnungsreihe zur Herstellung der Standardlösungen
+
+Vor dem Auffüllen sind die Mischungen im Wasserbad (Abschnitt 4.5) mindestens 30 Minuten lang auf 20 °C zu temperieren. Die Einwaagen, Zielkonzentrationen und Endvolumina sind Richtwerte.
+
+Für die Routinekalibrierung ist die Verwendung von mindestens 6 Kalibrierpunkten (fett gedruckt) ausreichend. Die Kalibrierlösungen werden vor den Proben eingespritzt. Falls erforderlich, sind Mehrfachinjektionen der Standards möglich.
+
+Die Ausweitung des Arbeitsbereichs durch zusätzliche Standards mit höheren BPE-Konzentrationen ist möglich. In diesem Fall ist zu prüfen, ob eine lineare Regression zulässig ist.
+
+Die Kalibrierlösungen sind mindestens einmal jährlich zu überprüfen und ggf. neu anzusetzen.
+
+Die Kalibrierkurve wird durch den Koordinatenursprung gezwungen.
+
+Übliche Chromatogramme sind aus Anhang 1 ersichtlich.
 
 5.4 Verfahren B): Bestimmung mit Zusatz des internen Standards
 
-5.4.1 Probenvorbereitung für die Quantifizierung 800 µl der Standardlösung, Probe oder Kontrollprobe werden mit 800 µl der ISTD-Standardlösung III (Abschnitt 5.4.3) in einem 2-ml-GC-Fläschchen mit einer automatischen Pipette mit variabler Dosiergeschwindigkeit verdünnt. Das Fläschchen ist gut zu verschließen und gut zu durchmischen. Alternativ kann die ISTD-Lösung III durch eine so genannte 2-Lagen-Sandwich-Injektion zur unverdünnten Probe im Probengebermodul des GC zugegeben werden, vorzugsweise unter Verwendung eines kleinen Gesamtinjektionsvolumens und einer entsprechend angepassten Injektionsspritze. Wenn die Proben sichtbare Feststoffanteile aufweisen und filtriert werden müssen, ist die Filtration an der Originalprobe und nicht nach Zugabe des internen Standards vorzunehmen.
+5.4.1 Probenvorbereitung für die Quantifizierung
 
-5.4.2 Kontrollproben Siehe Abschnitt 5.3.2.
+800 µl der Standardlösung, Probe oder Kontrollprobe werden mit 800 µl der ISTD-Standardlösung III (Abschnitt 5.4.3) in einem 2-ml-GC-Fläschchen mit einer automatischen Pipette mit variabler Dosiergeschwindigkeit verdünnt. Das Fläschchen ist gut zu verschließen und gut zu durchmischen.
 
-5.4.3 Interne Standardlösung mit d5-BPE in Xylol ISTD-Stammlösung I: Etwa 500 mg d5-BPE (mit einer Genauigkeit von 0,1 mg) werden in einen 100-ml-Messkolben eingewogen und bis zur Marke mit Xylol (3.2) aufgefüllt. Diese Stammlösung hat eine d5-BPE-Konzentration von etwa 5000 mg/l. Die Reinheit der Kalibriersubstanz gemäß dem Analysenzertifikat ist zu berücksichtigen. ISTD-Stammlösung II: 1000 µl der ISTD-Stammlösung I werden in einen 50-ml-Messkolben überführt und bis zur Marke mit Xylol (3.2) aufgefüllt. Diese Stammlösung hat eine d5-BPE-Konzentration von etwa 100 mg/l. ISTD-Stammlösung III: 2000 µl der ISTD-Stammlösung II werden in einen 100-ml-Kolben überführt und bis zur Marke mit Xylol (3.2) aufgefüllt. Diese Stammlösung hat eine d5-BPE-Konzentration von etwa 2 mg/l. Vor dem Auffüllen sind die Mischungen mindestens 30 Minuten lang im Wasserbad (Abschnitt 4.5) auf 20 °C zu temperieren. Anstelle einer selbst hergestellten Lösung des internen Standards kann auch ein kommerziell erhältliches Konzentrat nach entsprechender Verdünnung verwendet werden.
+Alternativ kann die ISTD-Lösung III durch eine so genannte 2-Lagen-Sandwich-Injektion zur unverdünnten Probe im Probengebermodul des GC zugegeben werden, vorzugsweise unter Verwendung eines kleinen Gesamtinjektionsvolumens und einer entsprechend angepassten Injektionsspritze.
 
-5.4.4 Standardlösungen mit BPE Siehe Abschnitt 5.3.3. Für die Routinekalibrierung ist die Verwendung von mindestens 6 Kalibrierlösungen (fett gedruckt) ausreichend. Die Kalibrierlösungen werden vor den Proben eingespritzt. Falls erforderlich, sind Mehrfachinjektionen der Standards möglich. Die Kalibrierkurve wird durch den Koordinatenursprung gezwungen. Übliche Chromatogramme sind aus Anhang 1 ersichtlich.
+Wenn die Proben sichtbare Feststoffanteile aufweisen und filtriert werden müssen, ist die Filtration an der Originalprobe und nicht nach Zugabe des internen Standards vorzunehmen.
 
-5.5 Kalibrierung und Berechnung Bei Routineanalysen wird eine lineare 7-Punkte-Kalibrierung durchgeführt (6 Punkte und erzwungener Nullpunkt, siehe auch 5.3.3.2 und 5.4.4). Verfahren A): Die Kalibrierkurve wird erstellt, indem die Fläche des zu quantifizierenden Ions (m/z = 94) des BPE-Peaks in jedem Standardchromatogramm gegen die genaue Konzentration des jeweiligen Standards in mg/l aufgetragen wird. Es wird eine lineare Regression mit erzwungenem Nulldurchgang angewandt. Die Konzentration X (mg/l) von BPE in der Probe wird berechnet anhand der linearen Gleichung: mit a= Steigung der RegressionsgeradenY= Fläche des zu quantifizierenden Ions des BPE (m/z = 94) im Chromatogramm der Probe = Steigung der Regressionsgeraden = Fläche des zu quantifizierenden Ions des BPE (m/z = 94) im Chromatogramm der Probe Verfahren B): Die Kalibrierkurve wird konstruiert, indem das Verhältnis der Fläche des zu quantifizierenden Ions (m/z = 94) des BPE-Peaks zur Fläche des zu quantifizierenden Ions des d5-BPE-Peaks (m/z = 99) in jedem Standardchromatogramm gegen die genaue Konzentration des jeweiligen Standards in mg/l aufgetragen wird. Es wird eine lineare Regression mit erzwungenem Nulldurchgang angewandt. Mit Hilfe der Regressionsgeraden wird die Konzentration der Probe in mg/l bestimmt. Die Konzentration X (mg/l) von BPE in der Probe wird berechnet anhand der linearen Gleichung: mit a= Steigung der RegressionsgeradenY'= Verhältnis der Fläche des zu quantifizierenden Ions des BPE (m/z = 94) zur Fläche des zu quantifizierenden Ions des Peaks des d5-BPE (m/z = 99) im Chromatogramm der Probe = Steigung der Regressionsgeraden = Verhältnis der Fläche des zu quantifizierenden Ions des BPE (m/z = 94) zur Fläche des zu quantifizierenden Ions des Peaks des d5-BPE (m/z = 99) im Chromatogramm der Probe Die Kalibrierung wird regelmäßig (mindestens monatlich) und nach jeder Änderung am Gerät (z. B. MSD-Tuning, Wechsel des Liners, Änderung des Heart-Cut-Zeitfensters) oder im Falle eines Qualitätskontrollfehlers durchgeführt. Qualitätssichernde Maßnahmen: Nach jeder Kalibrierung werden eine Toluol-Leerwertprobe und die Kontrollproben (5.3.2) analysiert. Nach der Messung von 10 Proben (als Doppelbestimmung) sind die Leer- und Kontrollproben erneut zu vermessen. Die Ergebnisse sind in Regelkarten zu verzeichnen. Die Kalibrierung ist zu wiederholen, wenn die Qualitätskontrolle versagt oder ein Trend über mehr als 7 Messungen vorliegt. Die quantitative Auswertung ist nur zulässig, wenn die Signale von BPE und d5-BPE nicht gestört sind und das Verhältnis des Molekularpeaks zum Basispeak im erwarteten Bereich liegt (Qualifier-Ion).
+5.4.2 Kontrollproben
 
-6 Ergebnisangabe Der Gehalt an Kennzeichnungsstoffen wird als Massenkonzentration in mg/l angegeben. Bei Massenkonzentrationen ≤ 1,00 mg/l erfolgt die Ergebnisangabe auf 0,01 mg/l gerundet, oberhalb von 1,00 mg/l auf 0,1 mg/l gerundet. Beim Runden auf die letzte anzugebende Stelle ist DIN 1333 zu berücksichtigen.
+Siehe Abschnitt 5.3.2.
+
+5.4.3 Interne Standardlösung mit d5-BPE in Xylol
+
+ISTD-Stammlösung I: Etwa 500 mg d5-BPE (mit einer Genauigkeit von 0,1 mg) werden in einen 100-ml-Messkolben eingewogen und bis zur Marke mit Xylol (3.2) aufgefüllt. Diese Stammlösung hat eine d5-BPE-Konzentration von etwa 5000 mg/l.
+
+Die Reinheit der Kalibriersubstanz gemäß dem Analysenzertifikat ist zu berücksichtigen.
+
+ISTD-Stammlösung II: 1000 µl der ISTD-Stammlösung I werden in einen 50-ml-Messkolben überführt und bis zur Marke mit Xylol (3.2) aufgefüllt. Diese Stammlösung hat eine d5-BPE-Konzentration von etwa 100 mg/l.
+
+ISTD-Stammlösung III: 2000 µl der ISTD-Stammlösung II werden in einen 100-ml-Kolben überführt und bis zur Marke mit Xylol (3.2) aufgefüllt. Diese Stammlösung hat eine d5-BPE-Konzentration von etwa 2 mg/l.
+
+Vor dem Auffüllen sind die Mischungen mindestens 30 Minuten lang im Wasserbad (Abschnitt 4.5) auf 20 °C zu temperieren.
+
+Anstelle einer selbst hergestellten Lösung des internen Standards kann auch ein kommerziell erhältliches Konzentrat nach entsprechender Verdünnung verwendet werden.
+
+5.4.4 Standardlösungen mit BPE
+
+Siehe Abschnitt 5.3.3.
+
+Für die Routinekalibrierung ist die Verwendung von mindestens 6 Kalibrierlösungen (fett gedruckt) ausreichend. Die Kalibrierlösungen werden vor den Proben eingespritzt. Falls erforderlich, sind Mehrfachinjektionen der Standards möglich.
+
+Die Kalibrierkurve wird durch den Koordinatenursprung gezwungen.
+
+Übliche Chromatogramme sind aus Anhang 1 ersichtlich.
+
+5.5 Kalibrierung und Berechnung
+
+Bei Routineanalysen wird eine lineare 7-Punkte-Kalibrierung durchgeführt (6 Punkte und erzwungener Nullpunkt, siehe auch 5.3.3.2 und 5.4.4).
+
+Verfahren A):
+
+Die Kalibrierkurve wird erstellt, indem die Fläche des zu quantifizierenden Ions (m/z = 94) des BPE-Peaks in jedem Standardchromatogramm gegen die genaue Konzentration des jeweiligen Standards in mg/l aufgetragen wird. Es wird eine lineare Regression mit erzwungenem Nulldurchgang angewandt.
+
+Die Konzentration X (mg/l) von BPE in der Probe wird berechnet anhand der linearen Gleichung:
+
+[Abbildung: siehe amtliche Fassung]
+
+mit
+
+a = Steigung der Regressionsgeraden
+
+Y = Fläche des zu quantifizierenden Ions des BPE (m/z = 94) im Chromatogramm der Probe
+
+Verfahren B):
+
+Die Kalibrierkurve wird konstruiert, indem das Verhältnis der Fläche des zu quantifizierenden Ions (m/z = 94) des BPE-Peaks zur Fläche des zu quantifizierenden Ions des d5-BPE-Peaks (m/z = 99) in jedem Standardchromatogramm gegen die genaue Konzentration des jeweiligen Standards in mg/l aufgetragen wird. Es wird eine lineare Regression mit erzwungenem Nulldurchgang angewandt. Mit Hilfe der Regressionsgeraden wird die Konzentration der Probe in mg/l bestimmt.
+
+Die Konzentration X (mg/l) von BPE in der Probe wird berechnet anhand der linearen Gleichung:
+
+[Abbildung: siehe amtliche Fassung]
+
+mit
+
+a = Steigung der Regressionsgeraden
+
+Y' = Verhältnis der Fläche des zu quantifizierenden Ions des BPE (m/z = 94) zur Fläche des zu quantifizierenden Ions des Peaks des d5-BPE (m/z = 99) im Chromatogramm der Probe
+
+Die Kalibrierung wird regelmäßig (mindestens monatlich) und nach jeder Änderung am Gerät (z. B. MSD-Tuning, Wechsel des Liners, Änderung des Heart-Cut-Zeitfensters) oder im Falle eines Qualitätskontrollfehlers durchgeführt.
+
+Qualitätssichernde Maßnahmen:
+
+Nach jeder Kalibrierung werden eine Toluol-Leerwertprobe und die Kontrollproben (5.3.2) analysiert. Nach der Messung von 10 Proben (als Doppelbestimmung) sind die Leer- und Kontrollproben erneut zu vermessen. Die Ergebnisse sind in Regelkarten zu verzeichnen. Die Kalibrierung ist zu wiederholen, wenn die Qualitätskontrolle versagt oder ein Trend über mehr als 7 Messungen vorliegt.
+
+Die quantitative Auswertung ist nur zulässig, wenn die Signale von BPE und d5-BPE nicht gestört sind und das Verhältnis des Molekularpeaks zum Basispeak im erwarteten Bereich liegt (Qualifier-Ion).
+
+6 Ergebnisangabe
+
+Der Gehalt an Kennzeichnungsstoffen wird als Massenkonzentration in mg/l angegeben. Bei Massenkonzentrationen ≤ 1,00 mg/l erfolgt die Ergebnisangabe auf 0,01 mg/l gerundet, oberhalb von 1,00 mg/l auf 0,1 mg/l gerundet.
+
+Beim Runden auf die letzte anzugebende Stelle ist DIN 1333 zu berücksichtigen.
 
 7 Präzisionsbezogene Kennwerte
 
-7.1 Arbeitsbereich und Linearität Die Linearität der Kalibrierung wurde bis zu Konzentrationen von 20 mg/l geprüft. Der lineare Korrelationskoeffizient R² sollte besser als 0,998 sein (R > 0,999).
+7.1 Arbeitsbereich und Linearität
 
-7.2 Nachweis- und Bestimmungsgrenze Die Nachweisgrenze (LOD) und die Bestimmungsgrenze (LOQ) hängen von der Art des verwendeten Gerätes ab. Daher muss jedes Labor diese Werte selbst bestimmen. Diese Werte sind nach dem IUPAC-Verfahren durch mindestens zehnmalige Messung einer Probe mit einer bekannten niedrigen Konzentration und Multiplikation der Standardabweichung mit 3 bzw. 10 zu schätzen. Die Werte in Tabelle 3 sind Richtwerte, die mit beiden Säulenkombinationen (4.8) und einem modernen MSD erreicht werden können.Verfahren A) ohne ISTD [mg/l]Verfahren B) mit ISTD [mg/l]Nachweisgrenze (LOD)0,010,01Bestimmungsgrenze (LOQ)0,030,04 Tabelle 3: Nachweis- und Bestimmungsgrenze Die Verwendung des ISTD hat keinen signifikanten Einfluss auf die Nachweis- und Bestimmungsgrenze.
+Die Linearität der Kalibrierung wurde bis zu Konzentrationen von 20 mg/l geprüft. Der lineare Korrelationskoeffizient R² sollte besser als 0,998 sein (R > 0,999).
 
-7.3 Robustheit Die Methode ist robust. Über einen Zeitraum von 12 Monaten wurden keine signifikanten Unterschiede bei den Retentionszeiten und Konzentrationen der Kontrollproben festgestellt. Besondere Aufmerksamkeit sollte der Split-Entlüftungsleitung und dem -filter gewidmet werden, da dort Gasöl kondensiert. Sie sollten regelmäßig gereinigt oder ausgetauscht werden. Es ist darauf zu achten, dass sich die Umgebungstemperatur während der Messungen nicht wesentlich ändert.
+7.2 Nachweis- und Bestimmungsgrenze
 
-7.4 Spezifität und Selektivität Die Methode ist spezifisch und selektiv. Die Analyten werden im jeweiligen SIM-Chromatogramm basisliniengetrennt. Die Signale von BPE und d5-BPE werden nicht gestört durch Begleitsubstanzen wie Biodiesel, Rotfarbstoffe, Solvent Yellow 124 oder Basisöle in Designerkraftstoffen.
+Die Nachweisgrenze (LOD) und die Bestimmungsgrenze (LOQ) hängen von der Art des verwendeten Gerätes ab. Daher muss jedes Labor diese Werte selbst bestimmen.
 
-7.5 Wiederfindung Die Wiederfindung wurde auf verschiedenen Konzentrationsniveaus getestet. Die Wiederfindung lag im Bereich von 100 ± 4 %, unabhängig davon, ob mit oder ohne ISTD gearbeitet wurde.
+Diese Werte sind nach dem IUPAC-Verfahren durch mindestens zehnmalige Messung einer Probe mit einer bekannten niedrigen Konzentration und Multiplikation der Standardabweichung mit 3 bzw. 10 zu schätzen. Die Werte in Tabelle 3 sind Richtwerte, die mit beiden Säulenkombinationen (4.8) und einem modernen MSD erreicht werden können.
 
-7.6 Wiederholbarkeit und Vergleichbarkeit Es wurde festgestellt, dass die Wiederholbarkeit und die Vergleichbarkeit von der BPE-Konzentration abhängen und durch die folgenden linearen Funktionen ausgedrückt werden können, wobei X der Mittelwert einer Doppelbestimmung ist: Verfahren A) ohne ISTD [mg/l]Verfahren B) mit ISTD [mg/l]Wiederholbarkeit (r)r = 0,0236 X + 0,0111r = 0,0175 X + 0,0273Vergleichbarkeit (R)R = 0,1107 X + 0,0442R = 0,076 X + 0,0219Abhängigkeit der Standardabweichung nach Horwitz-PrognoseSDHorw = 0,1075 X + 0,0331 Tabelle 4: Wiederhol- und Vergleichbarkeit sowie lineare Regression der prognostizierten Standardabweichung nach Horwitz
+|  | Verfahren A) ohne ISTD [mg/l] | Verfahren B) mit ISTD [mg/l] |
+| --- | --- | --- |
+| Nachweisgrenze (LOD) | 0,01 | 0,01 |
+| Bestimmungsgrenze (LOQ) | 0,03 | 0,04 |
 
-7.7 Messunsicherheit Die Messunsicherheit ist unter Berücksichtigung von Ringversuchsdaten gemäß dem „Handbuch zur Berechnung der Messunsicherheit in Umweltlaboratorien“ vom 15. März 2005 in Verbindung mit dem „Nordtest Report TR 537“ (Handbuch zur Berechnung der Messunsicherheit in Umweltlaboratorien, Fassung vom 13. Oktober 2003) abzuschätzen.
+Tabelle 3: Nachweis- und Bestimmungsgrenze
 
-8 Anhänge Anhang 1: Chromatogramme Abbildung 3: FID-Signal (ohne ISTD) Bei der Messung von Proben mit ISTD dominiert das Lösemittelsignal von Xylol das FID-Chromatogramm. Abbildung 4: Total-Ionen-Chromatogramm des MSD (BPE ca. 0,1 mg/l, nicht genutzt für die Quantifizierung) Abbildung 5: SIM-Spuren des MSD bei einer BPE-Konzentration von 0,12 mg/l (mit ISTD, Split 1:100) Abbildung 6: Typische Routinekalibriergerade mit ISTD Anhang 2: Ringversuchsdaten zur Wiederhol- und Vergleichbarkeit Die Daten zur Wiederhol- und Vergleichbarkeit basieren auf einer CLEN-Validierungsstudie aus dem Jahr 2023. ILIADe 606 Methode Verfahren AILIADe 606 Methode Verfahren Bn-ButylphenyletherRobuster MittelwertWiederhol- barkeitVergleich- barkeitRobuster MittelwertWiederhol- barkeitVergleich- barkeitxptrRxptrRProbe 1 (B0 ≈ 0.11 mg/l BPE)0,110,000,030,120,000,03Probe 2 (B0 ≈ 1.98 mg/l BPE, 7.3 mg/l SY 124)1,980,080,251,980,080,20Probe 3 (B0 ≈ 5.00 mg/l BPE)4,910,110,424,930,140,36Probe 4 (B0 ≈ 10.00 mg/l BPE)10,310,250,8110,320,140,81Probe 5 (B0 ≈ 15.00 mg/l BPE)15,010,311,4615,220,251,15Probe 6 (B0 ≈ 0.17 mg/l BPE)0,170,000,030,180,000,00Probe 7 (B10 ≈ 7.00 mg/l BPE)7,020,200,847,070,170,36Probe 8 (B0 (85 %) + HVO (15 %), ≈ 12.00 mg/l BPE)12,190,361,6212,280,280,78Probe 9 (Kerosin ≈ 10.00 mg/l BPE, 7.3 mg/l SY 124)10,070,281,6810,110,201,09Probe 10 (Designerkraftstoff ≈ 8.00 mg/lBPE)7,920,171,158,070,220,81Probe 11 (B7 + BPE from JRC-GEEL ≈ 11.70 mg/l BPE)11,650,281,2011,690,250,87 Tabelle 5: Robuster Mittelwert, Wiederhol- und Vergleichbarkeit – mit und ohne ISTD
+Die Verwendung des ISTD hat keinen signifikanten Einfluss auf die Nachweis- und Bestimmungsgrenze.
+
+7.3 Robustheit
+
+Die Methode ist robust. Über einen Zeitraum von 12 Monaten wurden keine signifikanten Unterschiede bei den Retentionszeiten und Konzentrationen der Kontrollproben festgestellt.
+
+Besondere Aufmerksamkeit sollte der Split-Entlüftungsleitung und dem -filter gewidmet werden, da dort Gasöl kondensiert. Sie sollten regelmäßig gereinigt oder ausgetauscht werden. Es ist darauf zu achten, dass sich die Umgebungstemperatur während der Messungen nicht wesentlich ändert.
+
+7.4 Spezifität und Selektivität
+
+Die Methode ist spezifisch und selektiv. Die Analyten werden im jeweiligen SIM-Chromatogramm basisliniengetrennt. Die Signale von BPE und d5-BPE werden nicht gestört durch Begleitsubstanzen wie Biodiesel, Rotfarbstoffe, Solvent Yellow 124 oder Basisöle in Designerkraftstoffen.
+
+7.5 Wiederfindung
+
+Die Wiederfindung wurde auf verschiedenen Konzentrationsniveaus getestet. Die Wiederfindung lag im Bereich von 100 ± 4 %, unabhängig davon, ob mit oder ohne ISTD gearbeitet wurde.
+
+7.6 Wiederholbarkeit und Vergleichbarkeit
+
+Es wurde festgestellt, dass die Wiederholbarkeit und die Vergleichbarkeit von der BPE-Konzentration abhängen und durch die folgenden linearen Funktionen ausgedrückt werden können, wobei X der Mittelwert einer Doppelbestimmung ist:
+
+|  | Verfahren A) ohne ISTD [mg/l] | Verfahren B) mit ISTD [mg/l] |
+| --- | --- | --- |
+| Wiederholbarkeit (r) | r = 0,0236 X + 0,0111 | r = 0,0175 X + 0,0273 |
+| Vergleichbarkeit (R) | R = 0,1107 X + 0,0442 | R = 0,076 X + 0,0219 |
+| Abhängigkeit der Standardabweichung nach Horwitz-Prognose | SDHorw = 0,1075 X + 0,0331 |  |
+
+Tabelle 4: Wiederhol- und Vergleichbarkeit sowie lineare Regression der prognostizierten Standardabweichung nach Horwitz
+
+7.7 Messunsicherheit
+
+Die Messunsicherheit ist unter Berücksichtigung von Ringversuchsdaten gemäß dem „Handbuch zur Berechnung der Messunsicherheit in Umweltlaboratorien“ vom 15. März 2005 in Verbindung mit dem „Nordtest Report TR 537“ (Handbuch zur Berechnung der Messunsicherheit in Umweltlaboratorien, Fassung vom 13. Oktober 2003) abzuschätzen.
+
+8 Anhänge
+
+Anhang 1: Chromatogramme
+
+[Abbildung: siehe amtliche Fassung]
+
+Abbildung 3: FID-Signal (ohne ISTD)
+
+Bei der Messung von Proben mit ISTD dominiert das Lösemittelsignal von Xylol das FID-Chromatogramm.
+
+[Abbildung: siehe amtliche Fassung]
+
+Abbildung 4: Total-Ionen-Chromatogramm des MSD (BPE ca. 0,1 mg/l, nicht genutzt für die Quantifizierung)
+
+[Abbildung: siehe amtliche Fassung]
+
+Abbildung 5: SIM-Spuren des MSD bei einer BPE-Konzentration von 0,12 mg/l (mit ISTD, Split 1:100)
+
+[Abbildung: siehe amtliche Fassung]
+
+Abbildung 6: Typische Routinekalibriergerade mit ISTD
+
+Anhang 2: Ringversuchsdaten zur Wiederhol- und Vergleichbarkeit
+
+Die Daten zur Wiederhol- und Vergleichbarkeit basieren auf einer CLEN-Validierungsstudie aus dem Jahr 2023.
+
+|  | ILIADe 606 Methode Verfahren A | ILIADe 606 Methode Verfahren B |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| n-Butylphenylether | Robuster Mittelwert | Wiederhol- barkeit | Vergleich- barkeit | Robuster Mittelwert | Wiederhol- barkeit | Vergleich- barkeit |
+| xpt | r | R | xpt | r | R |  |
+| Probe 1 (B0 ≈ 0.11 mg/l BPE) | 0,11 | 0,00 | 0,03 | 0,12 | 0,00 | 0,03 |
+| Probe 2 (B0 ≈ 1.98 mg/l BPE, 7.3 mg/l SY 124) | 1,98 | 0,08 | 0,25 | 1,98 | 0,08 | 0,20 |
+| Probe 3 (B0 ≈ 5.00 mg/l BPE) | 4,91 | 0,11 | 0,42 | 4,93 | 0,14 | 0,36 |
+| Probe 4 (B0 ≈ 10.00 mg/l BPE) | 10,31 | 0,25 | 0,81 | 10,32 | 0,14 | 0,81 |
+| Probe 5 (B0 ≈ 15.00 mg/l BPE) | 15,01 | 0,31 | 1,46 | 15,22 | 0,25 | 1,15 |
+| Probe 6 (B0 ≈ 0.17 mg/l BPE) | 0,17 | 0,00 | 0,03 | 0,18 | 0,00 | 0,00 |
+| Probe 7 (B10 ≈ 7.00 mg/l BPE) | 7,02 | 0,20 | 0,84 | 7,07 | 0,17 | 0,36 |
+| Probe 8 (B0 (85 %) + HVO (15 %), ≈ 12.00 mg/l BPE) | 12,19 | 0,36 | 1,62 | 12,28 | 0,28 | 0,78 |
+| Probe 9 (Kerosin ≈ 10.00 mg/l BPE, 7.3 mg/l SY 124) | 10,07 | 0,28 | 1,68 | 10,11 | 0,20 | 1,09 |
+| Probe 10 (Designerkraftstoff ≈ 8.00 mg/lBPE) | 7,92 | 0,17 | 1,15 | 8,07 | 0,22 | 0,81 |
+| Probe 11 (B7 + BPE from JRC-GEEL ≈ 11.70 mg/l BPE) | 11,65 | 0,28 | 1,20 | 11,69 | 0,25 | 0,87 |
+
+Tabelle 5: Robuster Mittelwert, Wiederhol- und Vergleichbarkeit – mit und ohne ISTD

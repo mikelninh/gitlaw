@@ -3,6 +3,7 @@
 **Abkürzung:** DBAV
 **Ausfertigungsdatum:** 2023-03-17
 **Stand:** Geändert durch Art. 1 V v. 22.9.2023 I Nr. 259
+**Hinweis:** Die V ist gem. Art. 3 V v. 17.3.2023 I Nr. 81 mWv 22.3.2023 in Kraft getreten
 
 ---
 

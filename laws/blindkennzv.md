@@ -1,5 +1,4 @@
-# Verordnung über die Kennzeichnung von Arzneimitteln in Blindenschrift 
-bei Kleinstmengen
+# Verordnung über die Kennzeichnung von Arzneimitteln in Blindenschrift bei Kleinstmengen
 
 **Abkürzung:** BlindKennzV
 **Ausfertigungsdatum:** 2006-07-14

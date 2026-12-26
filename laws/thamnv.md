@@ -2,7 +2,7 @@
 
 **Abkürzung:** THAMNV
 **Ausfertigungsdatum:** 2015-07-17
-**Stand:** Ersetzt V 2121-51-47 v. 20.12.2006 I 3450, 3453 (ANTHV)
+**Hinweis:** Ersetzt V 2121-51-47 v. 20.12.2006 I 3450, 3453 (ANTHV)
 
 ---
 
@@ -12,21 +12,23 @@
 
 (2) Nachweise im Sinne des Absatzes 1 über den Erwerb sind im Falle von
 
-1.
+1. Fütterungsarzneimitteln die vom Hersteller mit dem Fütterungsarzneimittel übersandte erste Durchschrift der Verschreibung,
 
-2.
+2. Arzneimitteln, die von einer Tierärztin oder einem Tierarzt abgegeben wurden, der Nachweis nach § 13 Absatz 1 Satz 2 und 3 der Verordnung über tierärztliche Hausapotheken,
 
-3.
+3. Arzneimitteln, die aus Apotheken bezogen wurden und verschreibungspflichtig sind, das Original der Verschreibung,
 
-4.
+4. sonstigen Arzneimitteln, besondere Aufzeichnungen oder Belege wie tierärztliche Verschreibungen, Rechnungen, Lieferscheine oder Warenbegleitscheine, aus denen sich Lieferant, Art und Menge der erworbenen Arzneimittel ergeben.
 
 (3) Nachweis im Sinne des Absatzes 1 über die Anwendung ist die Dokumentation nach § 2.
 
-(4) Jeder, der Tiere hat über den Erwerb verschreibungspflichtiger Arzneimittel, die für die Behandlung der in den Nummern 1 und 2 bezeichneten Tiere erworben worden sind, Nachweise über den Erwerb nach Maßgabe des Absatzes 5 zu führen. Absatz 1 Satz 2 und 3 gilt entsprechend.
+(4) Jeder, der Tiere
 
-1.
+1. in einem Tierheim oder einer ähnlichen Einrichtung hält, oder
 
-2.
+2. gewerbsmäßig Wirbeltiere, ausgenommen Tiere, die der Gewinnung von Lebensmitteln dienen, züchtet oder hält oder vorübergehend für andere Betriebe oder Personen betreut,
+
+hat über den Erwerb verschreibungspflichtiger Arzneimittel, die für die Behandlung der in den Nummern 1 und 2 bezeichneten Tiere erworben worden sind, Nachweise über den Erwerb nach Maßgabe des Absatzes 5 zu führen. Absatz 1 Satz 2 und 3 gilt entsprechend.
 
 (5) Nachweise im Sinne des Absatzes 4 sind das Original der Verschreibung oder die tierärztliche Rechnung.
 
@@ -34,19 +36,19 @@
 
 Jeder, der Tiere hält, die der Gewinnung von Lebensmitteln dienen, hat jede durchgeführte Anwendung von Arzneimitteln, die nicht für den Verkehr außerhalb der Apotheken freigegeben sind, unverzüglich nach Maßgabe des Satzes 2 zu dokumentieren oder dokumentieren zu lassen. Die Dokumentation ist für jeden Bestand des Betriebes zu führen und hat folgende Angaben in übersichtlicher und allgemein verständlicher Form zu enthalten:
 
-1.
+1. Anzahl, Art und Identität der behandelten Tiere und, sofern zur Identifizierung der Tiere erforderlich, deren Standort,
 
-2.
+2. Bezeichnung des angewendeten Arzneimittels,
 
-3.
+3. außer in den Fällen des § 13 Absatz 1 Satz 7 der Verordnung über tierärztliche Hausapotheken oder des § 58 Absatz 1 Satz 2 des Arzneimittelgesetzes die Belegnummer nach § 13 Absatz 1 Satz 2 Nummer 2 der Verordnung über tierärztliche Hausapotheken,
 
-4.
+4. verabreichte Menge des Arzneimittels,
 
-5.
+5. Datum der Anwendung,
 
-6.
+6. Wartezeit in Tagen,
 
-7.
+7. Name der Person, die das Arzneimittel angewendet hat.
 
 ### § 3 — Führen von Nachweisen bei sonstigen Personen
 
@@ -70,8 +72,8 @@ Jeder, der Tiere hält, die der Gewinnung von Lebensmitteln dienen, hat jede dur
 
 Ordnungswidrig im Sinne des § 97 Absatz 2 Nummer 31 des Arzneimittelgesetzes handelt, wer vorsätzlich oder fahrlässig
 
-1.
+1. entgegen § 1 Absatz 1 Satz 1 oder Absatz 4 Satz 1 oder § 3 Absatz 1 Satz 1 einen Nachweis nicht, nicht richtig oder nicht vollständig führt oder
 
-2.
+2. entgegen § 1 Absatz 1 Satz 2 auch in Verbindung mit Absatz 4 Satz 2 einen Nachweis nicht, nicht in der vorgeschriebenen Weise oder nicht mindestens fünf Jahre aufbewahrt oder nicht oder nicht rechtzeitig vorlegt oder
 
-3.
+3. entgegen § 3 Absatz 1 Satz 4 einen Nachweis nicht oder nicht mindestens fünf Jahre aufbewahrt oder nicht oder nicht rechtzeitig vorlegt.

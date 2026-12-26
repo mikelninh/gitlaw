@@ -2,11 +2,93 @@
 
 **Abkürzung:** FinDAG
 **Ausfertigungsdatum:** 2002-04-22
-**Stand:** Zuletzt geändert durch Art. 40 G v. 4.2.2026 I Nr. 33
+**Stand:** Zuletzt geändert Art. 9 G v. 22.10.2026 I Nr. 320
+**Hinweis:** Mittelbare Änderung durch Art. 10 G v. 22.10.2026 I Nr. 320 ist berücksichtigt
 
 ---
 
 ### Inhaltsübersicht
+
+| Erster Abschnitt |  |
+| --- | --- |
+|  | Errichtung, Aufsicht, Aufgaben |
+| § 1 | Errichtung |
+| § 2 | Rechts- und Fachaufsicht |
+| § 3 | (weggefallen) |
+| § 4 | Aufgaben und Zusammenarbeit |
+| § 4a | Meinungsverschiedenheiten bei der laufenden Überwachung |
+| § 4b | Beschwerden |
+| § 4c | Aktenvorlage und Auskunftspflicht in verwaltungsgerichtlichen Verfahren |
+| § 4d | Meldung von Verstößen; Verordnungsermächtigung |
+| § 4e | Vorschriften über die Verarbeitung personenbezogener Daten |
+| § 4f | Elektronische Bekanntgabe von Verwaltungsakten durch Bereitstellung zum Abruf |
+| § 4g | Elektronische Zustellung durch Bereitstellung zum Abruf |
+| § 4h | Bekanntgabe und Zustellung im Ausland |
+| § 4i | Absehen von einer Anhörung |
+| § 4j | Anträge und Informationen in englischer Sprache |
+| Zweiter Abschnitt |  |
+|  | Organisation |
+| § 5 | Organe, Satzung |
+| § 6 | Leitung |
+| § 7 | Verwaltungsrat |
+| § 8 | (weggefallen) |
+| § 8a | Verbraucherbeirat |
+| Dritter Abschnitt |  |
+|  | Personal |
+| § 9 | Rechtsstellung der Mitglieder des Direktoriums; Verordnungsermächtigung |
+| § 9a | Beamte; Verordnungsermächtigung |
+| § 10 | Angestellte, Arbeiter und Auszubildende; Verordnungsermächtigung |
+| § 10a | Stellenzulage |
+| § 10b | Personalgewinnungszuschlag |
+| § 11 | Verschwiegenheitspflicht |
+| § 11a | Regelungen zur Integrität; Verordnungsermächtigung |
+| Vierter Abschnitt |  |
+|  | Haushaltsplan, Rechnungslegung, Deckung des Verwaltungsaufwands |
+| § 12 | Haushaltsplan, Rechnungslegung |
+| § 13 | Deckung der Kosten der Aufsicht |
+| Fünfter Abschnitt |  |
+|  | Gebühren und Umlage, Zwangsmittel, Bekanntgabe von Allgemeinverfügungen |
+| § 14 | (weggefallen) |
+| § 15 | Gesonderte Erstattung; Verordnungsermächtigung |
+| § 16 | Umlage |
+| § 16a | Umlagefähige Kosten; Umlagejahr |
+| § 16b | Kostenermittlung nach Aufgabenbereichen und Gruppen |
+| § 16c | Fehlbeträge, nicht eingegangene Beträge und Überschüsse der Vorjahre |
+| § 16d | Umlagebetrag, Umlagepflicht und Verteilungsschlüssel |
+| § 16e | Kostenermittlung und Umlagepflicht im Aufgabenbereich Banken und sonstige Finanzdienstleistungen |
+| § 16f | Bemessungsgrundlagen der Umlage im Aufgabenbereich Banken und sonstige Finanzdienstleistungen |
+| § 16g | Mindestumlagebeträge im Aufgabenbereich Banken und sonstige Finanzdienstleistungen |
+| § 16h | Aufgabenbereich Versicherungen |
+| § 16i | Kostenermittlung und Umlagepflicht im Aufgabenbereich Wertpapierhandel |
+| § 16j | Bemessungsgrundlagen der Umlage im Aufgabenbereich Wertpapierhandel |
+| § 16k | Aufgabenbereich Abwicklung |
+| § 16l | Aufgabenbereich Bilanzkontrolle |
+| § 16m | Entstehung der Umlageforderung; Festsetzung des Umlagebetrages und Fälligkeit; Verpflichtung zur elektronischen Kommunikation; Verordnungsermächtigung |
+| § 16n | Festsetzung und Fälligkeit von Umlagevorauszahlungen |
+| § 16o | Differenz zwischen Umlagebetrag und Vorauszahlung |
+| § 16p | Stundung; Erlass |
+| § 16q | Säumniszuschläge; Beitreibung |
+| § 16r | Festsetzungsverjährung |
+| § 16s | Zahlungsverjährung |
+| § 16t | Erstattung überzahlter Umlagebeträge |
+| § 17 | Zwangsmittel; Bekanntgabe von Allgemeinverfügungen |
+| Sechster Abschnitt |  |
+|  | Finanzierung gesonderter Aufgaben |
+| § 17a | Finanzierung gesonderter Aufgaben |
+| § 17b | (weggefallen) |
+| § 17c | Gesonderte Erstattung bei gesonderten Prüfungen |
+| § 17d | Gesonderte Umlage |
+| Siebenter Abschnitt |  |
+|  | Übergangs- und Schlussbestimmungen |
+| § 18 | Übergangsbestimmungen |
+| § 18a | Teilintegration der Bundesanstalt für Finanzmarktstabilisierung; Rechtsnachfolge; Verordnungsermächtigung |
+| § 18b | Übernahme der Beschäftigten des Deutsche Prüfstelle für Rechnungslegung DPR e. V. |
+| § 19 | Überleitung/Übernahme von Beschäftigten |
+| § 20 | Verteilung der Versorgungskosten |
+| § 21 | Übergang von Rechten und Pflichten |
+| § 22 | Übergangsvorschriften zum Gesetz zur Stärkung der deutschen Finanzaufsicht |
+| § 23 | Übergangsbestimmungen zur Umlageerhebung |
+| § 24 | Übergangsbestimmungen zu Kosten, Haushalt und Umlageerhebung für den Aufgabenbereich Bilanzkontrolle |
 
 ## Erster Abschnitt: Errichtung, Aufsicht, Aufgaben
 
@@ -32,13 +114,15 @@ Die Bundesanstalt untersteht der Rechts- und Fachaufsicht des Bundesministeriums
 
 (1) Die Bundesanstalt übernimmt die dem Bundesaufsichtsamt für das Kreditwesen, dem Bundesaufsichtsamt für das Versicherungswesen und dem Bundesaufsichtsamt für den Wertpapierhandel übertragenen Aufgaben. Sie nimmt darüber hinaus die ihr nach anderen Bestimmungen übertragenen Aufgaben einschließlich der Beratungstätigkeit im Zusammenhang mit dem Aufbau und der Unterstützung ausländischer Aufsichtssysteme wahr. Die Bundesanstalt wird im Wege der Organleihe für das Bundesministerium der Finanzen im Rahmen der ihm nach den Vorschriften der Anstaltssatzung obliegenden Aufsicht über die Versorgungsanstalt des Bundes und der Länder tätig. Das Nähere einschließlich des Beginns der Organleihe wird im Einvernehmen mit dem Bundesministerium des Innern in einer Verwaltungsvereinbarung zwischen dem Bundesministerium der Finanzen und der Bundesanstalt geregelt. Die Bundesanstalt nimmt außerdem die Aufgaben der Abwicklungsbehörde nach § 3 Absatz 1 des Sanierungs- und Abwicklungsgesetzes sowie die ihr auf Grundlage des Restrukturierungsfondsgesetzes übertragenen Aufgaben wahr.
 
-(1a) Die Bundesanstalt ist innerhalb ihres gesetzlichen Auftrags auch dem Schutz der kollektiven Verbraucherinteressen verpflichtet. Unbeschadet weiterer Befugnisse nach anderen Gesetzen kann die Bundesanstalt gegenüber den Instituten und anderen Unternehmen, die nach dem Kreditwesengesetz, dem Zahlungsdiensteaufsichtsgesetz, dem Versicherungsaufsichtsgesetz, dem Wertpapierhandelsgesetz, dem Kapitalanlagegesetzbuch sowie nach anderen Gesetzen beaufsichtigt werden, alle Anordnungen treffen, die geeignet und erforderlich sind, um verbraucherschutzrelevante Missstände zu verhindern oder zu beseitigen, wenn eine generelle Klärung im Interesse des Verbraucherschutzes geboten erscheint. Ein Missstand im Sinne des Satzes 2 ist ein erheblicher, dauerhafter oder wiederholter Verstoß gegen ein Verbraucherschutzgesetz, der nach seiner Art oder seinem Umfang die Interessen nicht nur einzelner Verbraucherinnen oder Verbraucher gefährden kann oder beeinträchtigt. Zur Erfüllung ihrer Aufgaben und nach Maßgabe des Satzes 2 kann die Bundesanstalt auch im Wege verdeckter Testkäufe Finanzprodukte erwerben und Finanzdienstleistungen in Anspruch nehmen.
+(1a) Die Bundesanstalt ist innerhalb ihres gesetzlichen Auftrags auch dem Schutz der kollektiven Verbraucherinteressen verpflichtet. Unbeschadet weiterer Befugnisse nach anderen Gesetzen kann die Bundesanstalt gegenüber den Instituten und anderen Unternehmen, die nach dem Kreditwesengesetz, dem Zahlungsdiensteaufsichtsgesetz, dem Versicherungsaufsichtsgesetz, dem Wertpapierhandelsgesetz, dem Kapitalanlagegesetzbuch, dem Absatzfinanzierungsaufsichtsgesetz sowie nach anderen Gesetzen beaufsichtigt werden, alle Anordnungen treffen, die geeignet und erforderlich sind, um verbraucherschutzrelevante Missstände zu verhindern oder zu beseitigen, wenn eine generelle Klärung im Interesse des Verbraucherschutzes geboten erscheint. Ein Missstand im Sinne des Satzes 2 ist ein erheblicher, dauerhafter oder wiederholter Verstoß gegen ein Verbraucherschutzgesetz, der nach seiner Art oder seinem Umfang die Interessen nicht nur einzelner Verbraucherinnen oder Verbraucher gefährden kann oder beeinträchtigt. Zur Erfüllung ihrer Aufgaben und nach Maßgabe des Satzes 2 kann die Bundesanstalt auch im Wege verdeckter Testkäufe Finanzprodukte erwerben und Finanzdienstleistungen in Anspruch nehmen.
 
 (1b) Die Bundesanstalt veröffentlicht ihre mittelfristigen strategischen Ziele. Die Übersicht enthält insbesondere
 
 1. die vorrangigen Aufsichtsschwerpunkte und deren Begründung sowie
 
 2. die abstrakten Maßnahmen zur Erreichung der Ziele.
+
+Diese sind auf der Internetseite der Bundesanstalt zugänglich zu machen.
 
 (2) Die Bundesanstalt arbeitet mit anderen Stellen und Personen im In- und Ausland nach Maßgabe der in Absatz 1 genannten Gesetze und Bestimmungen sowie nach Maßgabe
 
@@ -49,6 +133,8 @@ Die Bundesanstalt untersteht der Rechts- und Fachaufsicht des Bundesministeriums
 3. der Verordnung (EU) Nr. 1094/2010 des Europäischen Parlaments und des Rates vom 24. November 2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/79/EG der Kommission (ABl. L 331 vom 15.12.2010, S. 48) und
 
 4. der Verordnung (EU) Nr. 1095/2010 des Europäischen Parlaments und des Rates vom 24. November 2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/77/EG der Kommission (ABl. L 331 vom 15.12.2010, S. 84)
+
+zusammen.
 
 (2a) Die Bundesanstalt stellt in dem nach Artikel 32 Absatz 1 Satz 1 der Verordnung (EU) 2022/2554 des Europäischen Parlaments und des Rates vom 14. Dezember 2022 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011 (ABl. L 333 vom 27.12.2022, S. 1) eingerichteten Überwachungsforum den hochrangigen Vertreter nach Artikel 32 Absatz 4 Buchstabe b der Verordnung (EU) 2022/2554. Vertreter der Bundesanstalt wirken in den gemeinsamen Untersuchungsteams nach Artikel 40 Absatz 1 der Verordnung (EU) 2022/2554 mit.
 
@@ -97,6 +183,8 @@ Für die Vorlage von Urkunden oder Akten, die Übermittlung elektronischer Dokum
 3. ein sonstiges wichtiges Ziel des allgemeinen öffentlichen Interesses der Bundesrepublik Deutschland oder eines oder mehrerer Mitgliedstaaten des Europäischen Wirtschaftsraums, insbesondere ein wichtiges wirtschaftliches oder finanzielles Interesse, oder
 
 4. die Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder die Strafvollstreckung, einschließlich des Schutzes vor und der Abwehr von Gefahren für die öffentliche Sicherheit.
+
+Unter diesen Voraussetzungen ist die Bundesanstalt auch von den Pflichten nach den Artikeln 5, 12 bis 14, 19 und 34 der Verordnung (EU) 2016/679 befreit. Die Sätze 2 und 3 gelten entsprechend für Personen und Einrichtungen, derer sich die Bundesanstalt bei der Durchführung ihrer Aufgaben bedient, sowie für die Deutsche Bundesbank. § 4 Absatz 3 bis 5 des Sanierungs- und Abwicklungsgesetzes bleibt unberührt.
 
 (2) Die jeweils betroffene Person ist über das Ende der Beschränkung in geeigneter Form zu unterrichten, sofern dies nicht dem Zweck der Beschränkung abträglich ist. Diese Verpflichtung gilt entsprechend für Personen und Einrichtungen, derer sich die Bundesanstalt bei der Durchführung ihrer Aufgaben bedient.
 
@@ -186,7 +274,17 @@ Die Bundesanstalt kann innerhalb ihrer gesetzlichen Befugnisse die Erteilung von
 
 1. dem Vorsitzenden, seinem Stellvertreter und einem weiteren Mitglied, die vom Bundesministerium der Finanzen entsandt werden, und
 
-2. folgenden 14 weiteren Mitgliedern: a)einem Vertreter des Bundesministeriums für Wirtschaft und Energie,b)zwei Vertretern des Bundesministeriums der Justiz und für Verbraucherschutz,c)fünf Mitgliedern des Deutschen Bundestages undd)sechs Personen mit beruflicher Erfahrung oder besonderen Kenntnissen auf dem Gebiet des Kredit-, Finanzdienstleistungs-, Zahlungsdienste-, Investment-, Versicherungs-, Wertpapier- oder Bilanzwesens, die jedoch nicht der Bundesanstalt angehören dürfen. einem Vertreter des Bundesministeriums für Wirtschaft und Energie, zwei Vertretern des Bundesministeriums der Justiz und für Verbraucherschutz, fünf Mitgliedern des Deutschen Bundestages und sechs Personen mit beruflicher Erfahrung oder besonderen Kenntnissen auf dem Gebiet des Kredit-, Finanzdienstleistungs-, Zahlungsdienste-, Investment-, Versicherungs-, Wertpapier- oder Bilanzwesens, die jedoch nicht der Bundesanstalt angehören dürfen.
+2. folgenden 14 weiteren Mitgliedern:
+
+a) einem Vertreter des Bundesministeriums für Wirtschaft und Energie,
+
+b) zwei Vertretern des Bundesministeriums der Justiz und für Verbraucherschutz,
+
+c) fünf Mitgliedern des Deutschen Bundestages und
+
+d) sechs Personen mit beruflicher Erfahrung oder besonderen Kenntnissen auf dem Gebiet des Kredit-, Finanzdienstleistungs-, Zahlungsdienste-, Investment-, Versicherungs-, Wertpapier- oder Bilanzwesens, die jedoch nicht der Bundesanstalt angehören dürfen.
+
+Die Deutsche Bundesbank kann mit einem Vertreter ohne Stimmrecht an den Sitzungen des Verwaltungsrats teilnehmen. Das gleiche Teilnahmerecht haben der Vorsitz des Personalrats der Bundesanstalt und seine Stellvertreter.
 
 (4) Die Beschlüsse des Verwaltungsrats erfolgen mit einfacher Mehrheit. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
 
@@ -286,6 +384,8 @@ Die Verschwiegenheitspflicht der Beschäftigten der Bundesanstalt in Bezug auf T
 
 3. durch Unternehmen, die durch die Bundesanstalt beaufsichtigt werden oder bei welchen ein Unternehmen der Gruppe durch die Bundesanstalt beaufsichtigt wird, ausgegeben wurden,
 
+oder die sich auf Finanzinstrumente nach den Nummern 1 bis 3 beziehen. Satz 1 gilt nicht für Finanzinstrumente nach § 2 Absatz 4 Nummer 2 des Wertpapierhandelsgesetzes und für private Finanzgeschäfte, die durch Wertpapierdienstleister für Beschäftigte der Bundesanstalt im Rahmen einer Finanzportfolioverwaltung gemäß § 2 Absatz 8 Satz 1 Nummer 7 des Wertpapierhandelsgesetzes abgeschlossen werden.
+
 (1a) Das Bundesministerium kann durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, festlegen, welche privaten Finanzgeschäfte in Kryptowerte im Sinne des Artikels 3 Absatz 1 Nummer 5 der Verordnung (EU) 2023/1114 des Europäischen Parlaments und des Rates vom 31. Mai 2023 über Märkte für Kryptowerte und zur Änderung der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 1095/2010 sowie der Richtlinien 2013/36/EU und (EU) 2019/1937 (ABl. L 150 vom 9.6.2023, S. 40) die Beschäftigten der Bundesanstalt weder für eigene oder fremde Rechnung noch für einen anderen tätigen dürfen, soweit aufgrund der Art der Geschäfte, der Transaktionen oder der Tätigkeit ein Interessenkonflikt durch solche privaten Finanzgeschäfte zu befürchten ist (Handelsverbote). In einer solchen Verordnung sind Ausnahmen für private Finanzgeschäfte, die durch gewerbliche Dienstleister für Beschäftigte der Bundesanstalt im Rahmen einer Finanzportfolioverwaltung im Sinne des Artikels 3 Absatz 1 Nummer 25 der Verordnung (EU) 2023/1114 abgeschlossen werden, vorzusehen. In der Rechtsverordnung kann vorgesehen werden, dass der Bundesanstalt oder der von ihr beauftragten Person die Befugnis eingeräumt wird, durch Richtlinien nähere Konkretisierungen zu den in der Rechtsverordnung vorgenommenen Bestimmungen zu erlassen. Das Bundesministerium kann diese Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
 
 (2) Der Bundesanstalt oder der von ihr beauftragten Person wird die Befugnis eingeräumt, durch Richtlinien
@@ -296,22 +396,31 @@ Die Verschwiegenheitspflicht der Beschäftigten der Bundesanstalt in Bezug auf T
 
 (3) Die Bundesanstalt muss über angemessene interne Kontrollverfahren verfügen, die geeignet sind, Verstößen der bei der Bundesanstalt Beschäftigten gegen die Verbote nach den Absätzen 1 und 1a oder Artikel 14 der Verordnung (EU) Nr. 596/2014 oder gegen die Verbote nach Artikel 89 der Verordnung (EU) 2023/1114 entgegenzuwirken.
 
-(4) Beschäftigte sind verpflichtet, Geschäfte in Finanzinstrumenten im Sinne des Artikels 2 Absatz 1 Unterabsatz 1 der Verordnung (EU) Nr. 596/2014 und Handlungen und Geschäfte im Sinne des Artikels 2 Absatz 1 Unterabsatz 2 Satz 1 der Verordnung (EU) Nr. 596/2014, die sie für eigene oder fremde Rechnung oder für einen anderen abgeschlossen haben, unverzüglich der Bundesanstalt oder der von ihr beauftragten Person schriftlich oder elektronisch anzuzeigen. Das Bundesministerium kann durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, festlegen, welche privaten Finanzgeschäfte in Kryptowerten im Sinne des Artikels 3 Absatz 1 Nummer 5 der Verordnung (EU) 2023/1114 die Beschäftigten der Bundesanstalt oder der von der Bundesanstalt beauftragten Person unverzüglich anzuzeigen haben. In der Rechtsverordnung kann vorgesehen werden, dass der Bundesanstalt oder der von ihr beauftragten Person die Befugnis eingeräumt wird, durch Richtlinien nähere Konkretisierungen zu erlassen. Das Bundesministerium kann diese Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen. Die Bundesanstalt oder die von ihr beauftragte Person kann Richtlinien zur Ausgestaltung der Anzeigepflicht, auch unter Einbeziehung der Vorgesetzten, erlassen. Die Bundesanstalt oder die von ihr beauftragte Person kann von den Beschäftigten die Erteilung von Auskünften und die Vorlage von Unterlagen über Geschäfte in Finanzinstrumenten im Sinne des Artikels 2 Absatz 1 Unterabsatz 1 der Verordnung (EU) Nr. 596/2014 und Handlungen und Geschäfte im Sinne des Artikels 2 Absatz 1 Unterabsatz 2 Satz 1 der Verordnung (EU) Nr. 596/2014 sowie über private Finanzgeschäfte gemäß Absatz 1 verlangen, die sie für eigene oder fremde Rechnung oder für einen anderen abgeschlossen haben. § 6 Absatz 15 des Wertpapierhandelsgesetzes ist anzuwenden. Die Bundesanstalt oder die von ihr beauftragte Person kann von den Beschäftigten die Erteilung von Auskünften und die Vorlage von Unterlagen über ihre privaten Finanzgeschäfte in Kryptowerten nach Absatz 1a verlangen, die diese für eigene oder fremde Rechnung oder für einen anderen abgeschlossen haben, soweit dies für die Prüfung der Bundesanstalt oder der von ihr beauftragten Person auf Interessenkonflikte notwendig ist.
+(4) Die Beschäftigten sind verpflichtet, der Bundesanstalt oder der von ihr beauftragten Person solche Geschäfte in Finanzinstrumenten im Sinne des Artikels 2 Absatz 1 Unterabsatz 1 der Verordnung (EU) Nr. 596/2014 sowie solche Handlungen und Geschäfte im Sinne des Artikels 2 Absatz 1 Unterabsatz 2 Satz 1 der Verordnung (EU) Nr. 596/2014, die sie für eigene oder fremde Rechnung oder für einen anderen abgeschlossen haben, unverzüglich schriftlich oder elektronisch anzuzeigen. Für private Finanzgeschäfte, die durch Wertpapierdienstleister für Beschäftigte im Rahmen einer Finanzportfolioverwaltung gemäß § 2 Absatz 8 Satz 1 Nummer 7 des Wertpapierhandelsgesetzes abgeschlossen werden, gilt die Pflicht aus Satz 1 nicht. Das Bundesministerium kann durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, festlegen,
+
+1. welche privaten Finanzgeschäfte in Kryptowerten im Sinne des Artikels 3 Absatz 1 Nummer 5 der Verordnung (EU) 2023/1114 die Beschäftigten der Bundesanstalt oder der von ihr beauftragten Person unverzüglich anzuzeigen haben und
+
+2. welche Ausnahmen von der Anzeigepflicht für solche Beschäftigten zugelassen sind, die aufgrund von Elternzeit, Abordnung, Freistellung oder Sonderurlaub keine Zugangsmöglichkeit zu den Liegenschaften und den informationstechnischen Systemen der Bundesanstalt haben, wobei Ausnahmen von der Anzeigepflicht frühestens drei Monate, in der Regel sechs Monate nach dem Entfallen der Zugangsmöglichkeit zulässig sind.
+
+In der Rechtsverordnung kann vorgesehen werden, dass der Bundesanstalt oder der von ihr beauftragten Person die Befugnis eingeräumt wird, durch Richtlinien Konkretisierungen zu Satz 1 bis 3 vorzunehmen. Das Bundesministerium kann diese Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen. Die Bundesanstalt oder die von ihr beauftragte Person kann Richtlinien zur Ausgestaltung der Anzeigepflicht, auch unter Einbeziehung der Vorgesetzten, erlassen.
+
+(4a) Die Bundesanstalt oder die von ihr beauftragte Person kann von den Beschäftigten die Erteilung von Auskünften und die Vorlage von Unterlagen über solche Geschäfte in Finanzinstrumenten im Sinne des Artikels 2 Absatz 1 Unterabsatz 1 der Verordnung (EU) Nr. 596/2014, über solche Handlungen und Geschäfte im Sinne des Artikels 2 Absatz 1 Unterabsatz 2 Satz 1 der Verordnung (EU) Nr. 596/2014 sowie über solche privaten Finanzgeschäfte gemäß Absatz 1 verlangen, die sie für eigene oder fremde Rechnung oder für einen anderen abgeschlossen haben. § 6 Absatz 15 des Wertpapierhandelsgesetzes ist anzuwenden. Die Bundesanstalt oder die von ihr beauftragte Person kann von den Beschäftigten die Erteilung von Auskünften und die Vorlage von Unterlagen über solche ihrer privaten Finanzgeschäfte in Kryptowerten nach Absatz 1a verlangen, die diese für eigene oder fremde Rechnung oder für einen anderen abgeschlossen haben, soweit dies für die Prüfung der Bundesanstalt oder der von ihr beauftragten Person auf Interessenkonflikte notwendig ist.
 
 (5) Die Bundesanstalt muss angemessene interne Vorkehrungen treffen, die geeignet sind, Interessenkonflikten der Beschäftigten bei ihren dienstlichen Tätigkeiten mit ihren privaten Interessen im Hinblick auf ihre privaten Finanzgeschäfte entgegenzuwirken. Die Beschäftigten der Bundesanstalt sind zur Erteilung von Auskünften und zur Vorlage von Unterlagen über Finanzinstrumente nach Absatz 1 und Kryptowerte nach Absatz 1a und weitere Anlageprodukte nach Absatz 6 Satz 3 Nummer 1 verpflichtet, soweit diese Pflichten nicht bereits in Absatz 4 enthalten sind und es für die Prüfung der Bundesanstalt oder der von ihr beauftragten Person auf Interessenkonflikte notwendig ist. Das Bundesministerium kann durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, festlegen, dass Beschäftigte der Bundesanstalt verpflichtet werden, bei Aufnahme ihrer Tätigkeit und danach jährlich eine Interessenerklärung abzugeben, die Angaben zu den Finanzinstrumenten nach Absatz 1 und Kryptowerten nach Absatz 1a und weiteren Anlageprodukten nach Absatz 6 Satz 3 Nummer 1 enthält, die Anlass zu Bedenken wegen eines Interessenkonflikts geben könnten. Der Bundesanstalt oder der von ihr beauftragten Person wird die Befugnis eingeräumt, durch Richtlinien Konkretisierungen zu den in der Rechtsverordnung vorgenommenen Bestimmungen vorzunehmen. § 6 Absatz 15 des Wertpapierhandelsgesetzes ist anzuwenden.
 
-(6) Das Bundesministerium kann durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, die Rechtsverhältnisse der Beschäftigten der Bundesanstalt regeln, soweit die Bedürfnisse einer integren Allfinanzaufsicht es erfordern, insbesondere, um Marktmanipulation, Insidergeschäften, der Besorgnis der Befangenheit bei der Ausübung dienstlicher Tätigkeiten sowie der Ausnutzung dienstlicher Wissensvorsprünge zu privaten Zwecken entgegenzuwirken. Hierbei sind die Vorgaben der
+(6) Das Bundesministerium kann durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, die Rechtsverhältnisse der Beschäftigten der Bundesanstalt regeln, soweit die Bedürfnisse einer integren Allfinanzaufsicht es erfordern, insbesondere, um Marktmanipulation, Insidergeschäften, der Besorgnis der Befangenheit bei der Ausübung dienstlicher Tätigkeiten sowie der Ausnutzung dienstlicher Wissensvorsprünge zu privaten Zwecken entgegenzuwirken. Hierbei sind die Vorgaben der Leitlinie (EU) 2021/2556 der Europäischen Zentralbank vom 2. November 2021 zur Festlegung der Grundsätze des Ethikrahmens für den Einheitlichen Aufsichtsmechanismus (ABl. L 454 vom 17.12.2021, S. 21) entsprechend umzusetzen. Es können Regelungen getroffen werden zu
 
 1. der Ausweitung, Beschränkung und Ausgestaltung der Verbote nach Absatz 1 in Bezug auf betroffene Finanzinstrumente sowie weitere Finanzanlageprodukte und
 
 2. der Auferlegung von Verkaufspflichten hinsichtlich Finanzinstrumenten nach Absatz 1 und Kryptowerten nach Absatz 1a sowie weiteren Anlageprodukten nach Absatz 6 Satz 3 Nummer 1, soweit dies aufgrund der Art der Tätigkeit der Beschäftigten wegen eines tatsächlichen oder möglichen Interessenkonflikts unter Berücksichtigung der Belange der Bundesanstalt erforderlich ist, wobei in der Rechtsverordnung Kriterien festzulegen sind, die eine verhältnismäßige Ausgestaltung durch vorrangige Prüfung von Alternativmaßnahmen und Gewährung von angemessenen Fristen sicherstellen.
 
+In der Rechtsverordnung kann vorgesehen werden, dass der Bundesanstalt oder der von ihr beauftragten Person die Befugnis eingeräumt wird, durch Richtlinien nähere Konkretisierungen zu den in der Rechtsverordnung vorgenommenen Bestimmungen zu erlassen. Das Bundesministerium kann diese Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
+
 (7) In der Rechtsverordnung nach Absatz 6 kann für die Beamtinnen und Beamten der Bundesanstalt festgesetzt werden, dass die Beamtinnen und Beamten der Bundesanstalt zur Ausübung einer in § 100 Absatz 1 Nummer 2 des Bundesbeamtengesetzes bezeichneten Nebentätigkeit der vorherigen Genehmigung bedürfen, soweit für sie ein Entgelt oder ein geldwerter Vorteil geleistet wird.
 
 > § 11a Abs. 6 Satz 2 Kursivdruck: Aufgrund offensichtlicher Unrichtigkeit wurde die Angabe "Leitlinie (EU) 2021/2556" durch die Angabe "Leitlinie (EU) 2021/2256" ersetzt
 
-## Vierter Abschnitt: Haushaltsplan, Rechnungslegung,
-Deckung des Verwaltungsaufwands
+## Vierter Abschnitt: Haushaltsplan, Rechnungslegung, Deckung des Verwaltungsaufwands
 
 ### § 12 — Haushaltsplan, Rechnungslegung
 
@@ -343,11 +452,23 @@ Deckung des Verwaltungsaufwands
 
 (1) Die Kosten, die der Bundesanstalt entstehen
 
-1. durch mindestens eine der folgenden Maßnahmen: a)die Bestellung eines Abwicklers nach § 37 Absatz 1 Satz 2, § 38 Absatz 2 des Kreditwesengesetzes, nach § 38 Absatz 1 Satz 2 Nummer 2 oder nach § 38 Absatz 2 Satz 1 des Kreditzweitmarktgesetzes in Verbindung mit § 38 Absatz 2 des Kreditwesengesetzes,b)eine Bekanntmachung nach § 32 Absatz 4, § 37 Absatz 1 Satz 3 oder § 38 Absatz 3 des Kreditwesengesetzes oder des § 10 Absatz 8 oder des § 38 Absatz 1 Satz 3 des Kreditzweitmarktgesetzes,c)eine Prüfung, die aufgrund des § 44 Absatz 1 oder 2 auch in Verbindung mit Maßnahmen nach § 44 Absatz 6, des § 44b Absatz 2 auch in Verbindung mit Maßnahmen nach § 44b Absatz 5 oder des § 44c Absatz 2 auch in Verbindung mit Maßnahmen nach § 44c Absatz 4 des Kreditwesengesetzes oder des § 31 Absatz 2 auch in Verbindung mit Maßnahmen nach § 31 Absatz 3 des Kreditzweitmarktgesetzes in Verbindung mit § 44 Absatz 6 des Kreditwesengesetzes oder in Verbindung mit § 44b Absatz 2 auch in Verbindung mit § 44b Absatz 5 des Kreditwesengesetzes oder des § 39 Absatz 2 auch in Verbindung mit Maßnahmen nach § 39 Absatz 4 des Kreditzweitmarktgesetzes vorgenommen wird,d)eine Durchsuchung, die aufgrund des § 44 Absatz 5 auch in Verbindung mit Maßnahmen nach § 44 Absatz 6, des § 44b Absatz 4 auch in Verbindung mit Maßnahmen nach § 44b Absatz 5 oder des § 44c Absatz 3 auch in Verbindung mit Maßnahmen nach § 44c Absatz 4 des Kreditwesengesetzes oder des § 31 Absatz 3 des Kreditzweitmarktgesetzes in Verbindung mit § 44 Absatz 5 auch in Verbindung mit § 44 Absatz 6 oder des § 44b Absatz 4 auch in Verbindung mit § 44b Absatz 5 oder des § 39 Absatz 3 auch in Verbindung mit Maßnahmen nach § 39 Absatz 4 des Kreditzweitmarktgesetzes vorgenommen wird, die Bestellung eines Abwicklers nach § 37 Absatz 1 Satz 2, § 38 Absatz 2 des Kreditwesengesetzes, nach § 38 Absatz 1 Satz 2 Nummer 2 oder nach § 38 Absatz 2 Satz 1 des Kreditzweitmarktgesetzes in Verbindung mit § 38 Absatz 2 des Kreditwesengesetzes, eine Bekanntmachung nach § 32 Absatz 4, § 37 Absatz 1 Satz 3 oder § 38 Absatz 3 des Kreditwesengesetzes oder des § 10 Absatz 8 oder des § 38 Absatz 1 Satz 3 des Kreditzweitmarktgesetzes, eine Prüfung, die aufgrund des § 44 Absatz 1 oder 2 auch in Verbindung mit Maßnahmen nach § 44 Absatz 6, des § 44b Absatz 2 auch in Verbindung mit Maßnahmen nach § 44b Absatz 5 oder des § 44c Absatz 2 auch in Verbindung mit Maßnahmen nach § 44c Absatz 4 des Kreditwesengesetzes oder des § 31 Absatz 2 auch in Verbindung mit Maßnahmen nach § 31 Absatz 3 des Kreditzweitmarktgesetzes in Verbindung mit § 44 Absatz 6 des Kreditwesengesetzes oder in Verbindung mit § 44b Absatz 2 auch in Verbindung mit § 44b Absatz 5 des Kreditwesengesetzes oder des § 39 Absatz 2 auch in Verbindung mit Maßnahmen nach § 39 Absatz 4 des Kreditzweitmarktgesetzes vorgenommen wird, eine Durchsuchung, die aufgrund des § 44 Absatz 5 auch in Verbindung mit Maßnahmen nach § 44 Absatz 6, des § 44b Absatz 4 auch in Verbindung mit Maßnahmen nach § 44b Absatz 5 oder des § 44c Absatz 3 auch in Verbindung mit Maßnahmen nach § 44c Absatz 4 des Kreditwesengesetzes oder des § 31 Absatz 3 des Kreditzweitmarktgesetzes in Verbindung mit § 44 Absatz 5 auch in Verbindung mit § 44 Absatz 6 oder des § 44b Absatz 4 auch in Verbindung mit § 44b Absatz 5 oder des § 39 Absatz 3 auch in Verbindung mit Maßnahmen nach § 39 Absatz 4 des Kreditzweitmarktgesetzes vorgenommen wird,
+1. durch mindestens eine der folgenden Maßnahmen:
+
+a) die Bestellung eines Abwicklers nach § 37 Absatz 1 Satz 2, § 38 Absatz 2 des Kreditwesengesetzes, nach § 38 Absatz 1 Satz 2 Nummer 2 oder nach § 38 Absatz 2 Satz 1 des Kreditzweitmarktgesetzes in Verbindung mit § 38 Absatz 2 des Kreditwesengesetzes,
+
+b) eine Bekanntmachung nach § 32 Absatz 4, § 37 Absatz 1 Satz 3 oder § 38 Absatz 3 des Kreditwesengesetzes oder des § 10 Absatz 8 oder des § 38 Absatz 1 Satz 3 des Kreditzweitmarktgesetzes,
+
+c) eine Prüfung, die aufgrund des § 44 Absatz 1 oder 2 auch in Verbindung mit Maßnahmen nach § 44 Absatz 6, des § 44b Absatz 2 auch in Verbindung mit Maßnahmen nach § 44b Absatz 5 oder des § 44c Absatz 2 auch in Verbindung mit Maßnahmen nach § 44c Absatz 4 des Kreditwesengesetzes oder des § 31 Absatz 2 auch in Verbindung mit Maßnahmen nach § 31 Absatz 3 des Kreditzweitmarktgesetzes in Verbindung mit § 44 Absatz 6 des Kreditwesengesetzes oder in Verbindung mit § 44b Absatz 2 auch in Verbindung mit § 44b Absatz 5 des Kreditwesengesetzes oder des § 39 Absatz 2 auch in Verbindung mit Maßnahmen nach § 39 Absatz 4 des Kreditzweitmarktgesetzes vorgenommen wird,
+
+d) eine Durchsuchung, die aufgrund des § 44 Absatz 5 auch in Verbindung mit Maßnahmen nach § 44 Absatz 6, des § 44b Absatz 4 auch in Verbindung mit Maßnahmen nach § 44b Absatz 5 oder des § 44c Absatz 3 auch in Verbindung mit Maßnahmen nach § 44c Absatz 4 des Kreditwesengesetzes oder des § 31 Absatz 3 des Kreditzweitmarktgesetzes in Verbindung mit § 44 Absatz 5 auch in Verbindung mit § 44 Absatz 6 oder des § 44b Absatz 4 auch in Verbindung mit § 44b Absatz 5 oder des § 39 Absatz 3 auch in Verbindung mit Maßnahmen nach § 39 Absatz 4 des Kreditzweitmarktgesetzes vorgenommen wird,
 
 1a. durch eine auf Grund des § 4 Nummer 3 der KfW-Verordnung in Verbindung mit § 44 Absatz 1 oder Absatz 2 des Kreditwesengesetzes vorgenommene Prüfung,
 
-1b. durch mindestens eine der folgenden Maßnahmen: a)eine aufgrund des § 5 Absatz 4 Satz 2 bis 6 auch in Verbindung mit Maßnahmen nach § 5 Absatz 9 oder Absatz 5 Satz 4 bis 6 des Wertpapierinstitutsgesetzes vorgenommene Prüfung,b)eine Durchsuchung nach § 5 Absatz 8 auch in Verbindung mit Maßnahmen nach § 5 Absatz 9 des Wertpapierinstitutsgesetzes, eine aufgrund des § 5 Absatz 4 Satz 2 bis 6 auch in Verbindung mit Maßnahmen nach § 5 Absatz 9 oder Absatz 5 Satz 4 bis 6 des Wertpapierinstitutsgesetzes vorgenommene Prüfung, eine Durchsuchung nach § 5 Absatz 8 auch in Verbindung mit Maßnahmen nach § 5 Absatz 9 des Wertpapierinstitutsgesetzes,
+1b. durch mindestens eine der folgenden Maßnahmen:
+
+a) eine aufgrund des § 5 Absatz 4 Satz 2 bis 6 auch in Verbindung mit Maßnahmen nach § 5 Absatz 9 oder Absatz 5 Satz 4 bis 6 des Wertpapierinstitutsgesetzes vorgenommene Prüfung,
+
+b) eine Durchsuchung nach § 5 Absatz 8 auch in Verbindung mit Maßnahmen nach § 5 Absatz 9 des Wertpapierinstitutsgesetzes,
 
 1c. durch vor Ort im Auftrag der Europäischen Zentralbank nach Artikel 12 der Verordnung (EU) Nr. 1024/13 vorgenommene Prüfungshandlungen, soweit diese Kosten nicht durch die Europäische Zentralbank abgerechnet werden,
 
@@ -355,25 +476,79 @@ Deckung des Verwaltungsaufwands
 
 3. aufgrund einer nach § 44 Absatz 3 des Kreditwesengesetzes vorgenommenen Prüfung der Richtigkeit der für die Zusammenfassung nach § 10a Absatz 4 und 5 und § 25 Absatz 2 des Kreditwesengesetzes sowie nach Artikel 11 der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025 übermittelten Daten,
 
-4. durch mindestens eine der folgenden Maßnahmen: a)die Bestellung eines Abwicklers nach § 308 Absatz 1 Satz 2,b)eine aufgrund des § 306 Absatz 1 Nummer 1, 2 oder 3 auch in Verbindung mit § 306 Absatz 2 oder des § 306a Absatz 2 auch in Verbindung mit Maßnahmen nach § 306a Absatz 4 jeweils auch in Verbindung mit § 1 Absatz 3 und 4 Satz 1, § 65 Absatz 2 und 3, § 67 Absatz 2, § 225 Satz 3 oder § 237 Absatz 1 des Versicherungsaufsichtsgesetzes vorgenommene Prüfung,c)eine Durchsuchung nach § 306 Absatz 5 auch in Verbindung mit Maßnahmen nach § 306 Absatz 6 oder § 306a Absatz 3 auch in Verbindung mit Maßnahmen nach § 306a Absatz 4 des Versicherungsaufsichtsgesetzes, die Bestellung eines Abwicklers nach § 308 Absatz 1 Satz 2, eine aufgrund des § 306 Absatz 1 Nummer 1, 2 oder 3 auch in Verbindung mit § 306 Absatz 2 oder des § 306a Absatz 2 auch in Verbindung mit Maßnahmen nach § 306a Absatz 4 jeweils auch in Verbindung mit § 1 Absatz 3 und 4 Satz 1, § 65 Absatz 2 und 3, § 67 Absatz 2, § 225 Satz 3 oder § 237 Absatz 1 des Versicherungsaufsichtsgesetzes vorgenommene Prüfung, eine Durchsuchung nach § 306 Absatz 5 auch in Verbindung mit Maßnahmen nach § 306 Absatz 6 oder § 306a Absatz 3 auch in Verbindung mit Maßnahmen nach § 306a Absatz 4 des Versicherungsaufsichtsgesetzes,
+4. durch mindestens eine der folgenden Maßnahmen:
+
+a) die Bestellung eines Abwicklers nach § 308 Absatz 1 Satz 2,
+
+b) eine aufgrund des § 306 Absatz 1 Nummer 1, 2 oder 3 auch in Verbindung mit § 306 Absatz 2 oder des § 306a Absatz 2 auch in Verbindung mit Maßnahmen nach § 306a Absatz 4 jeweils auch in Verbindung mit § 1 Absatz 3 und 4 Satz 1, § 65 Absatz 2 und 3, § 67 Absatz 2, § 225 Satz 3 oder § 237 Absatz 1 des Versicherungsaufsichtsgesetzes vorgenommene Prüfung,
+
+c) eine Durchsuchung nach § 306 Absatz 5 auch in Verbindung mit Maßnahmen nach § 306 Absatz 6 oder § 306a Absatz 3 auch in Verbindung mit Maßnahmen nach § 306a Absatz 4 des Versicherungsaufsichtsgesetzes,
 
 5. (weggefallen)
 
 6. durch die Beantragung der Bestellung oder Abberufung eines Sachwalters nach § 22l oder § 22o des Kreditwesengesetzes,
 
-7. durch a)die Bestellung eines Abwicklers nach § 39 Absatz 4 des Kapitalanlagegesetzbuchs in Verbindung mit § 38 Absatz 2 Satz 2 oder 3 des Kreditwesengesetzes,b)eine Bekanntmachung nach § 21 Absatz 4 oder § 22 Absatz 5 oder § 39 Absatz 4 des Kapitalanlagegesetzbuchs in Verbindung mit § 38 Absatz 3 des Kreditwesengesetzes,c)die Bestellung eines Abwicklers nach § 15 des Kapitalanlagegesetzbuchs,d)eine Prüfung, die aufgrund des § 14 Absatz 2 Satz 2 bis 4 auch in Verbindung mit Maßnahmen nach § 14 Absatz 4 des Kapitalanlagengesetzbuches vorgenommen wird,e)eine Durchsuchung, die aufgrund des § 14 Absatz 3 auch in Verbindung mit Maßnahmen nach § 14 Absatz 4 des Kapitalanlagengesetzbuches vorgenommen wird, die Bestellung eines Abwicklers nach § 39 Absatz 4 des Kapitalanlagegesetzbuchs in Verbindung mit § 38 Absatz 2 Satz 2 oder 3 des Kreditwesengesetzes, eine Bekanntmachung nach § 21 Absatz 4 oder § 22 Absatz 5 oder § 39 Absatz 4 des Kapitalanlagegesetzbuchs in Verbindung mit § 38 Absatz 3 des Kreditwesengesetzes, die Bestellung eines Abwicklers nach § 15 des Kapitalanlagegesetzbuchs, eine Prüfung, die aufgrund des § 14 Absatz 2 Satz 2 bis 4 auch in Verbindung mit Maßnahmen nach § 14 Absatz 4 des Kapitalanlagengesetzbuches vorgenommen wird, eine Durchsuchung, die aufgrund des § 14 Absatz 3 auch in Verbindung mit Maßnahmen nach § 14 Absatz 4 des Kapitalanlagengesetzbuches vorgenommen wird,
+7. durch
+
+a) die Bestellung eines Abwicklers nach § 39 Absatz 4 des Kapitalanlagegesetzbuchs in Verbindung mit § 38 Absatz 2 Satz 2 oder 3 des Kreditwesengesetzes,
+
+b) eine Bekanntmachung nach § 21 Absatz 4 oder § 22 Absatz 5 oder § 39 Absatz 4 des Kapitalanlagegesetzbuchs in Verbindung mit § 38 Absatz 3 des Kreditwesengesetzes,
+
+c) die Bestellung eines Abwicklers nach § 15 des Kapitalanlagegesetzbuchs,
+
+d) eine Prüfung, die aufgrund des § 14 Absatz 2 Satz 2 bis 4 auch in Verbindung mit Maßnahmen nach § 14 Absatz 4 des Kapitalanlagengesetzbuches vorgenommen wird,
+
+e) eine Durchsuchung, die aufgrund des § 14 Absatz 3 auch in Verbindung mit Maßnahmen nach § 14 Absatz 4 des Kapitalanlagengesetzbuches vorgenommen wird,
 
 8. durch eine auf Grund des § 50 des Einlagensicherungsgesetzes oder des § 7 Absatz 3 Satz 4 des Anlegerentschädigungsgesetzes in Verbindung mit § 44 Absatz 1 des Kreditwesengesetzes, auch in Verbindung mit § 6 Absatz 3 Satz 3 des Anlegerentschädigungsgesetzes vorgenommene Prüfung,
 
 9. (weggefallen)
 
-10. durch a)die Bestellung eines Abwicklers nach § 7 Absatz 1 Satz 2 des Zahlungsdiensteaufsichtsgesetzes, nach § 13 Absatz 3 Satz 1 des Zahlungsdiensteaufsichtsgesetzes in Verbindung mit § 38 Abs. 2 Satz 2 oder 4 des Kreditwesengesetzes, nach § 26 Abs. 3 oder 4, jeweils in Verbindung mit § 7 Absatz 1 Satz 2 des Zahlungsdiensteaufsichtsgesetzes, oder einer Aufsichtsperson nach § 21 Absatz 2 Satz 2 Nummer 3 des Zahlungsdiensteaufsichtsgesetzes,b)eine Bekanntmachung nach § 7 Absatz 1 Satz 3, nach § 39 Absatz 3 oder 4, jeweils in Verbindung mit § 7 Absatz 1 Satz 3 oder eine Bekanntmachung nach § 13 Absatz 4 des Zahlungsdiensteaufsichtsgesetzes,c)eine Prüfung, die vorgenommen wurde aufgrund aa)des § 39 Absatz 3 oder Absatz 4, jeweils in Verbindung mit § 8 Absatz 2, 3 oder 4 oder § 19 Absatz 1 Satz 3 auch in Verbindung mit Maßnahmen nach § 19 Absatz 6 des Zahlungsdiensteaufsichtsgesetzes,bb)des § 8 Absatz 2, auch in Verbindung mit Maßnahmen nach Absatz 3 oder Absatz 4 oder des § 19 Absatz 1 Satz 3 auch in Verbindung mit Maßnahmen nach § 19 Absatz 6 des Zahlungsdiensteaufsichtsgesetzes,cc)des § 19 Absatz 1 Satz 3 bis 5 auch in Verbindung mit Maßnahmen nach Absatz 6 des Zahlungsdiensteaufsichtsgesetzes,d)eine Durchsuchung, die vorgenommen wurde aufgrund des § 19 Absatz 5 auch in Verbindung mit Maßnahmen nach Absatz 6 oder nach § 8 Absatz 3 auch in Verbindung mit Maßnahmen nach Absatz 4 des Zahlungsdiensteaufsichtsgesetzes, die Bestellung eines Abwicklers nach § 7 Absatz 1 Satz 2 des Zahlungsdiensteaufsichtsgesetzes, nach § 13 Absatz 3 Satz 1 des Zahlungsdiensteaufsichtsgesetzes in Verbindung mit § 38 Abs. 2 Satz 2 oder 4 des Kreditwesengesetzes, nach § 26 Abs. 3 oder 4, jeweils in Verbindung mit § 7 Absatz 1 Satz 2 des Zahlungsdiensteaufsichtsgesetzes, oder einer Aufsichtsperson nach § 21 Absatz 2 Satz 2 Nummer 3 des Zahlungsdiensteaufsichtsgesetzes, eine Bekanntmachung nach § 7 Absatz 1 Satz 3, nach § 39 Absatz 3 oder 4, jeweils in Verbindung mit § 7 Absatz 1 Satz 3 oder eine Bekanntmachung nach § 13 Absatz 4 des Zahlungsdiensteaufsichtsgesetzes, eine Prüfung, die vorgenommen wurde aufgrund aa)des § 39 Absatz 3 oder Absatz 4, jeweils in Verbindung mit § 8 Absatz 2, 3 oder 4 oder § 19 Absatz 1 Satz 3 auch in Verbindung mit Maßnahmen nach § 19 Absatz 6 des Zahlungsdiensteaufsichtsgesetzes,bb)des § 8 Absatz 2, auch in Verbindung mit Maßnahmen nach Absatz 3 oder Absatz 4 oder des § 19 Absatz 1 Satz 3 auch in Verbindung mit Maßnahmen nach § 19 Absatz 6 des Zahlungsdiensteaufsichtsgesetzes,cc)des § 19 Absatz 1 Satz 3 bis 5 auch in Verbindung mit Maßnahmen nach Absatz 6 des Zahlungsdiensteaufsichtsgesetzes, des § 39 Absatz 3 oder Absatz 4, jeweils in Verbindung mit § 8 Absatz 2, 3 oder 4 oder § 19 Absatz 1 Satz 3 auch in Verbindung mit Maßnahmen nach § 19 Absatz 6 des Zahlungsdiensteaufsichtsgesetzes, des § 8 Absatz 2, auch in Verbindung mit Maßnahmen nach Absatz 3 oder Absatz 4 oder des § 19 Absatz 1 Satz 3 auch in Verbindung mit Maßnahmen nach § 19 Absatz 6 des Zahlungsdiensteaufsichtsgesetzes, des § 19 Absatz 1 Satz 3 bis 5 auch in Verbindung mit Maßnahmen nach Absatz 6 des Zahlungsdiensteaufsichtsgesetzes, eine Durchsuchung, die vorgenommen wurde aufgrund des § 19 Absatz 5 auch in Verbindung mit Maßnahmen nach Absatz 6 oder nach § 8 Absatz 3 auch in Verbindung mit Maßnahmen nach Absatz 4 des Zahlungsdiensteaufsichtsgesetzes,
+10. durch
+
+a) die Bestellung eines Abwicklers nach § 7 Absatz 1 Satz 2 des Zahlungsdiensteaufsichtsgesetzes, nach § 13 Absatz 3 Satz 1 des Zahlungsdiensteaufsichtsgesetzes in Verbindung mit § 38 Abs. 2 Satz 2 oder 4 des Kreditwesengesetzes, nach § 26 Abs. 3 oder 4, jeweils in Verbindung mit § 7 Absatz 1 Satz 2 des Zahlungsdiensteaufsichtsgesetzes, oder einer Aufsichtsperson nach § 21 Absatz 2 Satz 2 Nummer 3 des Zahlungsdiensteaufsichtsgesetzes,
+
+b) eine Bekanntmachung nach § 7 Absatz 1 Satz 3, nach § 39 Absatz 3 oder 4, jeweils in Verbindung mit § 7 Absatz 1 Satz 3 oder eine Bekanntmachung nach § 13 Absatz 4 des Zahlungsdiensteaufsichtsgesetzes,
+
+c) eine Prüfung, die vorgenommen wurde aufgrund
+
+aa) des § 39 Absatz 3 oder Absatz 4, jeweils in Verbindung mit § 8 Absatz 2, 3 oder 4 oder § 19 Absatz 1 Satz 3 auch in Verbindung mit Maßnahmen nach § 19 Absatz 6 des Zahlungsdiensteaufsichtsgesetzes,
+
+bb) des § 8 Absatz 2, auch in Verbindung mit Maßnahmen nach Absatz 3 oder Absatz 4 oder des § 19 Absatz 1 Satz 3 auch in Verbindung mit Maßnahmen nach § 19 Absatz 6 des Zahlungsdiensteaufsichtsgesetzes,
+
+cc) des § 19 Absatz 1 Satz 3 bis 5 auch in Verbindung mit Maßnahmen nach Absatz 6 des Zahlungsdiensteaufsichtsgesetzes,
+
+d) eine Durchsuchung, die vorgenommen wurde aufgrund des § 19 Absatz 5 auch in Verbindung mit Maßnahmen nach Absatz 6 oder nach § 8 Absatz 3 auch in Verbindung mit Maßnahmen nach Absatz 4 des Zahlungsdiensteaufsichtsgesetzes,
 
 11. durch nicht gebührenpflichtige Maßnahmen nach dem Sanierungs- und Abwicklungsgesetz, dem Restrukturierungsfondsgesetz oder der Verordnung (EU) Nr. 806/2014 des Europäischen Parlaments und des Rates vom 15. Juli 2014 zur Festlegung einheitlicher Vorschriften und eines einheitlichen Verfahrens für die Abwicklung von Kreditinstituten und bestimmten Wertpapierfirmen im Rahmen eines einheitlichen Abwicklungsmechanismus und eines einheitlichen Abwicklungsfonds sowie zur Änderung der Verordnung (EU) Nr. 1093/2010 (ABl. L 225 vom 30.7.2014, S. 1, L 101 vom 18.4.2015, S. 62),
 
 12. durch eine aufgrund des § 107 Absatz 1 auch in Verbindung mit Maßnahmen nach § 107 Absatz 7 des Wertpapierhandelsgesetzes vorgenommene Prüfung,
 
-13. durch a)die Bestellung eines Abwicklers nach § 9 Absatz 1 Satz 2 Nummer 2 oder § 13 Absatz 2 Satz 2 des Kryptomärkteaufsichtsgesetzes,b)eine Bekanntmachung nach § 30 Satz 1 oder § 35 Absatz 2 Satz 1 des Kryptomärkteaufsichtsgesetzes,c)eine aufgrund des § 10 Absatz 2 auch in Verbindung mit Maßnahmen nach § 10 Absatz 4 oder des § 20 Absatz 2 auch in Verbindung mit § 25 Absatz 2 des Kryptomärkteaufsichtsgesetzes vorgenommene Prüfung,d)eine aufgrund des § 20 Absatz 3 auch in Verbindung mit Maßnahmen nach Absatz 4 oder aufgrund des § 25 Absatz 3 des Kryptomärkteaufsichtsgesetzes auch in Verbindung mit Maßnahmen nach Absatz 4 vorgenommene Durchsuchung,e)eine aufgrund des § 10 Absatz 3 auch in Verbindung mit Maßnahmen nach § 10 Absatz 4 vorgenommene Durchsuchung, die Bestellung eines Abwicklers nach § 9 Absatz 1 Satz 2 Nummer 2 oder § 13 Absatz 2 Satz 2 des Kryptomärkteaufsichtsgesetzes, eine Bekanntmachung nach § 30 Satz 1 oder § 35 Absatz 2 Satz 1 des Kryptomärkteaufsichtsgesetzes, eine aufgrund des § 10 Absatz 2 auch in Verbindung mit Maßnahmen nach § 10 Absatz 4 oder des § 20 Absatz 2 auch in Verbindung mit § 25 Absatz 2 des Kryptomärkteaufsichtsgesetzes vorgenommene Prüfung, eine aufgrund des § 20 Absatz 3 auch in Verbindung mit Maßnahmen nach Absatz 4 oder aufgrund des § 25 Absatz 3 des Kryptomärkteaufsichtsgesetzes auch in Verbindung mit Maßnahmen nach Absatz 4 vorgenommene Durchsuchung, eine aufgrund des § 10 Absatz 3 auch in Verbindung mit Maßnahmen nach § 10 Absatz 4 vorgenommene Durchsuchung,
+13. durch
+
+a) die Bestellung eines Abwicklers nach § 9 Absatz 1 Satz 2 Nummer 2 oder § 13 Absatz 2 Satz 2 des Kryptomärkteaufsichtsgesetzes,
+
+b) eine Bekanntmachung nach § 30 Satz 1 oder § 35 Absatz 2 Satz 1 des Kryptomärkteaufsichtsgesetzes,
+
+c) eine aufgrund des § 10 Absatz 2 auch in Verbindung mit Maßnahmen nach § 10 Absatz 4 oder des § 20 Absatz 2 auch in Verbindung mit § 25 Absatz 2 des Kryptomärkteaufsichtsgesetzes vorgenommene Prüfung,
+
+d) eine aufgrund des § 20 Absatz 3 auch in Verbindung mit Maßnahmen nach Absatz 4 oder aufgrund des § 25 Absatz 3 des Kryptomärkteaufsichtsgesetzes auch in Verbindung mit Maßnahmen nach Absatz 4 vorgenommene Durchsuchung,
+
+e) eine aufgrund des § 10 Absatz 3 auch in Verbindung mit Maßnahmen nach § 10 Absatz 4 vorgenommene Durchsuchung,
+
+14. durch
+
+a) eine vor Ort oder aus der Ferne nach § 11 des Gesetzes zur Marktüberwachung und Innovationsförderung von künstlicher Intelligenz in Verbindung mit Artikel 14 Absatz 1 und 4 Buchstabe d der Verordnung (EU) 2019/1020 vorgenommene Prüfungshandlung auch in Verbindung mit Maßnahmen nach § 11 des KI-Marktüberwachungs-und-Innovationsförderungs-Gesetzes in Verbindung mit Artikel 14 Absatz 1 und 4 Buchstabe e der Verordnung (EU) 2019/1020,
+
+b) eine Maßnahme nach § 11 des KI-Marktüberwachungs-und-Innovationsförderungs-Gesetzes in Verbindung mit Artikel 14 Absatz 1 und 4 Buchstabe h der Verordnung (EU) 2019/1020,
+
+15. durch
+
+a) eine aufgrund des § 3 Absatz 3 des Absatzfinanzierungsaufsichtsgesetzes vorgenommene Prüfung,
+
+b) eine Bekanntmachung nach § 9 des Absatzfinanzierungsaufsichtsgesetzes,
+
+sind in den Fällen der Nummern 1, 1b, 2, 4, 7 und 9 bis 11 sowie 13 bis 15 von dem Betroffenen, im Fall der Nummer 1a von der Kreditanstalt für Wiederaufbau, in den Fällen der Nummer 3 von dem zur Zusammenfassung verpflichteten Unternehmen, in den Fällen der Nummer 5 von dem registerführenden Unternehmen, in den Fällen der Nummer 6 von den in § 22n Absatz 5 Satz 2 und 3 des Kreditwesengesetzes genannten Unternehmen, in den Fällen der Nummer 8 von den betroffenen Einrichtungen und in den Fällen der Nummer 12 durch die Unternehmen im Sinne des § 106 des Wertpapierhandelsgesetzes der Bundesanstalt gesondert zu erstatten. Zu den Kosten nach Satz 1 gehören auch die Kosten, mit denen die Bundesanstalt von der Deutschen Bundesbank und anderen Behörden, die im Rahmen solcher Maßnahmen für die Bundesanstalt oder im Rahmen des einheitlichen Aufsichtsmechanismus im Sinne des Artikels 2 Nummer 9 der Verordnung (EU) Nr. 1024/2013 im Auftrag der Europäischen Zentralbank tätig werden, belastet wird, oder die der Bundesanstalt durch die Heranziehung dritter Personen als Verwaltungshelfer nach § 11 Absatz 2 des KI-Marktüberwachungs-und-Innovationsförderungs-Gesetzes entstehen, sowie die Kosten für den Einsatz eigener Mitarbeiter.
 
 (2) Die Bundesanstalt hat der Deutschen Bundesbank und den anderen Behörden, die im Rahmen des Absatzes 1 für sie oder im Rahmen des einheitlichen Aufsichtsmechanismus im Sinne des Artikels 2 Nummer 9 der Verordnung (EU) Nr. 1024/2013 im Auftrag der Europäischen Zentralbank tätig werden, den Personal- und Sachaufwand zu ersetzen. Die Höhe des Erstattungsbetrags, insbesondere die Stundensätze für den Einsatz von Mitarbeitern dieser Behörden, bestimmen sich nach Erstattungsrichtlinien, die das Bundesministerium erlässt.
 
@@ -394,6 +569,8 @@ Deckung des Verwaltungsaufwands
 ### § 16 — Umlage
 
 Soweit die Kosten der Bundesanstalt nicht durch Gebühren, gesonderte Erstattungen nach § 15 oder sonstige Einnahmen gedeckt werden, sind sie unter Berücksichtigung von Fehlbeträgen, nicht eingegangenen Beträgen und Überschüssen der Vorjahre anteilig auf die Kredit- und Finanzdienstleistungsinstitute, Wertpapierinstitute, Zahlungs- und E-Geld-Institute, die Kreditanstalt für Wiederaufbau, die Kapitalverwaltungsgesellschaften, extern verwalteten OGAW-Investmentaktiengesellschaften, Versicherungsunternehmen, Wertpapierdienstleistungsunternehmen und Emittenten mit Sitz im Inland, deren Wertpapiere an einer inländischen Börse zum Handel zugelassen oder in den Freiverkehr einbezogen sind, die Abwicklungsanstalten sowie die Bilanzkontrollemittenten nach Maßgabe der §§ 16a bis 16s umzulegen.
+
+> (+++ § 16 in der ab dem 26.6.2021 geltenden Fassung: Zur Anwendung vgl. § 23 Abs. 13 +++) (+++ § 16 in der ab dem 1.7.2021 geltenden Fassung: Zur erstmaligen Anwendung vgl. § 24 Abs. 7 Satz 1 +++)
 
 ### § 16a — Umlagefähige Kosten; Umlagejahr
 
@@ -419,11 +596,23 @@ Soweit die Kosten der Bundesanstalt nicht durch Gebühren, gesonderte Erstattung
 
 5. Bilanzkontrollemittenten (Aufgabenbereich Bilanzkontrolle).
 
-(2) Kosten, die zwei Aufgabenbereichen nach Absatz 1 Satz 1 gemeinsam zugerechnet werden können, sind jeweils gesondert zu erfassen. Sie sind auf die betroffenen Aufgabenbereiche entsprechend dem Verhältnis aufzuteilen, das zwischen den Kosten besteht, die den Aufgabenbereichen unmittelbar zuzurechnen sind. Die so ermittelten Kostenanteile sind jeweils den Kosten hinzuzurechnen, die auf die Aufgabenbereiche unmittelbar entfallen.
+Innerhalb des Aufgabenbereichs Banken und sonstige Finanzdienstleistungen sowie des Aufgabenbereichs Wertpapierhandel hat eine gesonderte Ermittlung nach Gruppen gemäß den §§ 16e und 16i zu erfolgen.
 
-(3) Die übrigen Kosten, die weder einem Aufgabenbereich nach Absatz 1 Satz 1 unmittelbar noch nach Absatz 2 zwei Aufgabenbereichen gemeinsam zugeordnet werden können (Gemeinkosten), sind ebenfalls gesondert zu erfassen. Sie sind auf alle Aufgabenbereiche entsprechend dem Verhältnis aufzuteilen, das zwischen den Kosten besteht, die den Aufgabenbereichen nach Durchführung der in Absatz 2 vorgegebenen Verteilung zuzurechnen sind.
+(1a) Die Kosten, die der Bundesanstalt aus ihrer Zuständigkeit nach dem KI-Marktüberwachungs-und-Innovationsförderungs-Gesetz entstehen, sind den Aufgabenbereichen nach Absatz 1 wie folgt zuzurechnen:
+
+1. soweit es sich um Kosten in Bezug auf das Kredit-, Finanzdienstleistungs-, Wertpapierinstituts-, Zahlungsdienste-, Krypto- oder das inländische Investmentwesen handelt, dem Aufgabenbereich „Banken und sonstige Finanzdienstleistungen“,
+
+2. soweit es sich um Kosten des Versicherungswesens handelt, dem Aufgabenbereich „Versicherungen“.
+
+Innerhalb des Aufgabenbereichs „Banken und sonstige Finanzdienstleistungen“ erfolgt eine gesonderte Ermittlung nach Gruppen entsprechend § 16e.
+
+(2) Kosten, die zwei Aufgabenbereichen nach Absatz 1 Satz 1 oder nach Absatz 1a Satz 1 gemeinsam zugerechnet werden können, sind jeweils gesondert zu erfassen. Sie sind auf die betroffenen Aufgabenbereiche entsprechend dem Verhältnis aufzuteilen, das zwischen den Kosten besteht, die den Aufgabenbereichen unmittelbar zuzurechnen sind. Die so ermittelten Kostenanteile sind jeweils den Kosten hinzuzurechnen, die auf die Aufgabenbereiche unmittelbar entfallen.
+
+(3) Die übrigen Kosten, die weder einem Aufgabenbereich nach Absatz 1 Satz 1 oder nach Absatz 1a Satz 1 unmittelbar noch nach Absatz 2 zwei Aufgabenbereichen gemeinsam zugeordnet werden können (Gemeinkosten), sind ebenfalls gesondert zu erfassen. Sie sind auf alle Aufgabenbereiche entsprechend dem Verhältnis aufzuteilen, das zwischen den Kosten besteht, die den Aufgabenbereichen nach Durchführung der in Absatz 2 vorgegebenen Verteilung zuzurechnen sind.
 
 (4) Die Einnahmen im Sinne des § 16 sind von den Kosten des Aufgabenbereichs abzusetzen, dem sie jeweils unmittelbar zuzurechnen sind. Einnahmen, die zwei Aufgabenbereichen gemeinsam zugerechnet werden können, sind entsprechend dem Verhältnis der Kosten, die den Aufgabenbereichen unmittelbar zuzurechnen sind, abzuziehen. Einnahmen, die keinem Aufgabenbereich unmittelbar zugerechnet werden können, sind vor Verteilung der Gemeinkosten nach Absatz 3 von diesen abzuziehen.
+
+> (+++ § 16b in der ab 26.6.2021 geltenden Fassung: Zur Anwendung vgl. § 23 Abs. 13 +++) (+++ § 16b in der ab dem 1.7.2021 geltenden Fassung: Zur erstmaligen Anwendung vgl. § 24 Abs. 7 Satz 1 +++)
 
 ### § 16c — Fehlbeträge, nicht eingegangene Beträge und Überschüsse der Vorjahre
 
@@ -443,7 +632,13 @@ Umlagebetrag ist der Anteil an den umlagefähigen Kosten, der innerhalb eines Au
 
 (1) Innerhalb des Aufgabenbereichs Banken und sonstige Finanzdienstleistungen hat eine gesonderte Ermittlung der Kosten nach folgenden Gruppen zu erfolgen:
 
-1. Gruppe Kredit- und Finanzdienstleistungsinstitute: Kreditinstitute, Finanzdienstleistungsinstitute mit einer Erlaubnis nach § 1 Absatz 1a Satz 2 Nummer 1 bis 11 oder Satz 3 des Kreditwesengesetzes und die nach § 53 Absatz 1 Satz 1 des Kreditwesengesetzes tätigen Unternehmen, soweit die Finanzdienstleistungsinstitute und Unternehmen nicht ausschließlich Finanzdienstleistungen nach § 1 Absatz 1a Satz 2 Nummer 9 oder 10 des Kreditwesengesetzes erbringen, Wertpapierinstitute, Institute im Sinne des § 1 Absatz 3 des Zahlungsdiensteaufsichtsgesetzes, die nach § 42 des Zahlungsdiensteaufsichtsgesetzes tätigen Unternehmen, Schwarmfinanzierungsdienstleister mit einer von der Bundesanstalt erteilten Erlaubnis zur Erbringung von Schwarmfinanzierungs-Dienstleistungen nach Artikel 2 Absatz 1 Buchstabe a Ziffer i oder ii der Verordnung (EU) 2020/1503 in der Fassung vom 12. Juli 2022, Institute im Sinne des § 2 Absatz 4 des Kryptomärkteaufsichtsgesetzes, Kreditdienstleistungsinstitute mit einer Erlaubnis nach § 10 Absatz 1 Satz 1 des Kreditzweitmarktgesetzes sowie die Kreditanstalt für Wiederaufbau, wobei a)Kreditinstitute und entsprechend nach § 53 des Kreditwesengesetzes tätige Unternehmen, die Bankgeschäfte und gleichzeitig das E-Geld-Geschäft betreiben oder Zahlungsdienste erbringen, ausschließlich als Kreditinstitute undb)Finanzdienstleistungsinstitute und entsprechend nach § 53 des Kreditwesengesetzes tätige Unternehmen, die Finanzdienstleistungen erbringen und gleichzeitig das E-Geld-Geschäft betreiben oder Zahlungsdienste erbringen, ausschließlich als Finanzdienstleistungsinstituteim Sinne der nachfolgenden Vorschriften gelten, Kreditinstitute und entsprechend nach § 53 des Kreditwesengesetzes tätige Unternehmen, die Bankgeschäfte und gleichzeitig das E-Geld-Geschäft betreiben oder Zahlungsdienste erbringen, ausschließlich als Kreditinstitute und Finanzdienstleistungsinstitute und entsprechend nach § 53 des Kreditwesengesetzes tätige Unternehmen, die Finanzdienstleistungen erbringen und gleichzeitig das E-Geld-Geschäft betreiben oder Zahlungsdienste erbringen, ausschließlich als Finanzdienstleistungsinstitute
+1. Gruppe Kredit- und Finanzdienstleistungsinstitute: Kreditinstitute, Finanzdienstleistungsinstitute mit einer Erlaubnis nach § 1 Absatz 1a Satz 2 Nummer 1 bis 11 oder Satz 3 des Kreditwesengesetzes und die nach § 53 Absatz 1 Satz 1 des Kreditwesengesetzes tätigen Unternehmen, soweit die Finanzdienstleistungsinstitute und Unternehmen nicht ausschließlich Finanzdienstleistungen nach § 1 Absatz 1a Satz 2 Nummer 9 oder 10 des Kreditwesengesetzes erbringen, Wertpapierinstitute, Institute im Sinne des § 1 Absatz 3 des Zahlungsdiensteaufsichtsgesetzes, die nach § 42 des Zahlungsdiensteaufsichtsgesetzes tätigen Unternehmen, Schwarmfinanzierungsdienstleister mit einer von der Bundesanstalt erteilten Erlaubnis zur Erbringung von Schwarmfinanzierungs-Dienstleistungen nach Artikel 2 Absatz 1 Buchstabe a Ziffer i oder ii der Verordnung (EU) 2020/1503 in der Fassung vom 12. Juli 2022, Institute im Sinne des § 2 Absatz 4 des Kryptomärkteaufsichtsgesetzes, Kreditdienstleistungsinstitute mit einer Erlaubnis nach § 10 Absatz 1 Satz 1 des Kreditzweitmarktgesetzes sowie die Kreditanstalt für Wiederaufbau, wobei
+
+a) Kreditinstitute und entsprechend nach § 53 des Kreditwesengesetzes tätige Unternehmen, die Bankgeschäfte und gleichzeitig das E-Geld-Geschäft betreiben oder Zahlungsdienste erbringen, ausschließlich als Kreditinstitute und
+
+b) Finanzdienstleistungsinstitute und entsprechend nach § 53 des Kreditwesengesetzes tätige Unternehmen, die Finanzdienstleistungen erbringen und gleichzeitig das E-Geld-Geschäft betreiben oder Zahlungsdienste erbringen, ausschließlich als Finanzdienstleistungsinstitute
+
+im Sinne der nachfolgenden Vorschriften gelten,
 
 2. Gruppe Factoring- und Finanzierungsleasingunternehmen: Finanzdienstleistungsinstitute mit einer Erlaubnis nach § 1 Absatz 1a Satz 2 Nummer 9 oder 10 des Kreditwesengesetzes sowie die nach § 53 Absatz 1 Satz 1 des Kreditwesengesetzes tätigen Unternehmen, soweit sie nicht unter Nummer 1 fallen,
 
@@ -452,6 +647,8 @@ Umlagebetrag ist der Anteil an den umlagefähigen Kosten, der innerhalb eines Au
 4. Gruppe Kapitalverwaltungsgesellschaften und extern verwaltete OGAW-Investmentaktiengesellschaften: Kapitalverwaltungsgesellschaften im Sinne des § 17 Absatz 1 des Kapitalanlagegesetzbuchs und extern verwaltete OGAW-Investmentaktiengesellschaften im Sinne des § 113 des Kapitalanlagegesetzbuchs,
 
 5. Gruppe Datenbereitstellungsdienste: Datenbereitstellungsdienste mit einer Zulassung für das Erbringen von Datenbereitstellungsdienstleistungen nach § 78d Absatz 1 des Wertpapierinstitutsgesetzes in Verbindung mit Artikel 27b Absatz 1 Unterabsatz 2 der Verordnung (EU) Nr. 600/2014 in der Fassung vom 23. Oktober 2024, soweit ihnen keine Erlaubnis zur Erbringung von Wertpapierdienstleistungen erteilt ist und sie nach dem Wertpapierinstitutsgesetz beaufsichtigt werden.
+
+Die Kosten des Aufgabenbereichs Banken und sonstige Finanzdienstleistungen, die keiner Gruppe nach Satz 1 unmittelbar zugeordnet werden können, sind gesondert zu erfassen. Sie sind auf die Gruppen entsprechend dem Verhältnis aufzuteilen, das zwischen den Kosten besteht, die den Gruppen unmittelbar zuzurechnen sind. Im Übrigen sind § 16b Absatz 4 Satz 1 und 3 sowie § 16c entsprechend anzuwenden.
 
 (2) Umlagepflichtig für den Aufgabenbereich Banken und sonstige Finanzdienstleistungen ist vorbehaltlich des Absatzes 3, wer einer der in Absatz 1 genannten Gruppen angehört.
 
@@ -469,6 +666,8 @@ Umlagebetrag ist der Anteil an den umlagefähigen Kosten, der innerhalb eines Au
 
 (4) Die Umlagepflicht nach Absatz 2 entsteht mit Erteilung oder der Fiktion der Erlaubnis oder der Zulassung, mit der Registrierung oder im Fall einer Abwicklungsanstalt mit deren Errichtung. Sie endet in dem Jahr des Erlöschens der Erlaubnis, der Registrierung oder der Auflösung der Abwicklungsanstalt. Ändert sich im Laufe eines Umlagejahres der Erlaubnisumfang oder wird von der Aufsichtsbehörde im Sinne des § 1 Absatz 5 des Kreditwesengesetzes eine Erlaubnis zum Betreiben eines anderen Geschäfts erteilt, wird der Umlagepflichtige nach Maßgabe der Regelungen zur Umlage herangezogen, die für das Geschäft gelten, auf das sich die zuletzt im Umlagejahr bestehende Erlaubnis bezieht. Die Umlagepflicht der Kreditanstalt für Wiederaufbau beginnt am 1. Januar 2015 und endet mit Ende der Beaufsichtigung durch die Bundesanstalt.
 
+> (+++ § 16e Abs. 1 Satz 1 Nr. 1 in der ab 10.6.2021 geltenden Fassung: Zur erstmaligen Anwendung vgl. § 23 Abs. 12 +++) (+++ § 16e in der ab dem 26.6.2021 geltenden Fassung: Zur erstmaligen Anwendung vgl. § 23 Abs. 13 +++) (+++ § 16e Abs. 1 in der ab dem 10.11.2021 geltenden Fassung: Zur erstmaligen Anwendung vgl. § 23 Abs. 14 +++) (+++ § 16e Abs. 1 u. 4: Zur erstmaligen Anwendung vgl. § 23 Abs. 15 u. 16 +++)
+
 ### § 16f — Bemessungsgrundlagen der Umlage im Aufgabenbereich Banken und sonstige Finanzdienstleistungen
 
 (1) Der Umlagebetrag für die Umlagepflichtigen im Aufgabenbereich Banken und sonstige Finanzdienstleistungen ist zu bemessen:
@@ -481,11 +680,23 @@ Umlagebetrag ist der Anteil an den umlagefähigen Kosten, der innerhalb eines Au
 
 (2) Abweichend von Absatz 1 Nummer 1 gilt als Bilanzsumme:
 
-1. für Umlagepflichtige der Gruppe Kredit- und Finanzdienstleistungsinstitute,a)die in ihrer Bilanz auf der Aktivseite zu mehr als einem Fünftel Treuhandgeschäfte im Sinne des § 6 Absatz 1 und 2 der Kreditinstituts-Rechnungslegungsverordnung ausweisen, die um die Beträge dieser Geschäfte gekürzte Bilanzsumme,b)deren erlaubnispflichtige Tätigkeit sich nach § 2 Absatz 3 oder Absatz 6 Satz 2 des Kreditwesengesetzes beurteilt, der dem Verhältnis der von ihnen betriebenen, ihnen nicht eigentümlichen Bankgeschäfte oder Finanzdienstleistungen zum Gesamtgeschäft entsprechende Bruchteil der Bilanzsumme,c)die zu mehr als einem Fünftel bankgeschäfts-, finanzdienstleistungs-, wertpapierinstituts-,zahlungsdienst-, E-Geld-geschäfts-, schwarmfinanzierungsdienstleistungsgeschäfts-, kreditdienstleistungsfremde Geschäfte oder kryptoemissions- oder kryptowertedienstleistungsfremde Geschäfte betreiben, der dem Verhältnis der erlaubnispflichtigen Geschäfte, Finanz- oder Kreditdienstleistungen zum Gesamtgeschäft entsprechende Bruchteil der Bilanzsumme,d)die in der Rechtsform des Einzelkaufmanns tätig sind, die um ein fiktives Geschäftsführergehalt, das auf die Höhe des Jahresüberschusses und die Höhe der Bilanzsumme begrenzt ist, verminderte Bilanzsumme,e)die eine Erlaubnis als Kreditdienstleistungsinstitut nach § 10 Absatz 1 Satz 1 des Kreditzweitmarktgesetzes haben, die um die Höhe der Ansprüche, die sie selbst vom Kreditgeber im Sinne des § 2 Absatz 11 des Kreditzweitmarktgesetzes aus notleidenden Kreditverträgen erworben haben, reduzierte Bilanzsumme, die in ihrer Bilanz auf der Aktivseite zu mehr als einem Fünftel Treuhandgeschäfte im Sinne des § 6 Absatz 1 und 2 der Kreditinstituts-Rechnungslegungsverordnung ausweisen, die um die Beträge dieser Geschäfte gekürzte Bilanzsumme, deren erlaubnispflichtige Tätigkeit sich nach § 2 Absatz 3 oder Absatz 6 Satz 2 des Kreditwesengesetzes beurteilt, der dem Verhältnis der von ihnen betriebenen, ihnen nicht eigentümlichen Bankgeschäfte oder Finanzdienstleistungen zum Gesamtgeschäft entsprechende Bruchteil der Bilanzsumme, die zu mehr als einem Fünftel bankgeschäfts-, finanzdienstleistungs-, wertpapierinstituts-,zahlungsdienst-, E-Geld-geschäfts-, schwarmfinanzierungsdienstleistungsgeschäfts-, kreditdienstleistungsfremde Geschäfte oder kryptoemissions- oder kryptowertedienstleistungsfremde Geschäfte betreiben, der dem Verhältnis der erlaubnispflichtigen Geschäfte, Finanz- oder Kreditdienstleistungen zum Gesamtgeschäft entsprechende Bruchteil der Bilanzsumme, die in der Rechtsform des Einzelkaufmanns tätig sind, die um ein fiktives Geschäftsführergehalt, das auf die Höhe des Jahresüberschusses und die Höhe der Bilanzsumme begrenzt ist, verminderte Bilanzsumme, die eine Erlaubnis als Kreditdienstleistungsinstitut nach § 10 Absatz 1 Satz 1 des Kreditzweitmarktgesetzes haben, die um die Höhe der Ansprüche, die sie selbst vom Kreditgeber im Sinne des § 2 Absatz 11 des Kreditzweitmarktgesetzes aus notleidenden Kreditverträgen erworben haben, reduzierte Bilanzsumme,
+1. für Umlagepflichtige der Gruppe Kredit- und Finanzdienstleistungsinstitute,
+
+a) die in ihrer Bilanz auf der Aktivseite zu mehr als einem Fünftel Treuhandgeschäfte im Sinne des § 6 Absatz 1 und 2 der Kreditinstituts-Rechnungslegungsverordnung ausweisen, die um die Beträge dieser Geschäfte gekürzte Bilanzsumme,
+
+b) deren erlaubnispflichtige Tätigkeit sich nach § 2 Absatz 3 oder Absatz 6 Satz 2 des Kreditwesengesetzes beurteilt, der dem Verhältnis der von ihnen betriebenen, ihnen nicht eigentümlichen Bankgeschäfte oder Finanzdienstleistungen zum Gesamtgeschäft entsprechende Bruchteil der Bilanzsumme,
+
+c) die zu mehr als einem Fünftel bankgeschäfts-, finanzdienstleistungs-, wertpapierinstituts-,zahlungsdienst-, E-Geld-geschäfts-, schwarmfinanzierungsdienstleistungsgeschäfts-, kreditdienstleistungsfremde Geschäfte oder kryptoemissions- oder kryptowertedienstleistungsfremde Geschäfte betreiben, der dem Verhältnis der erlaubnispflichtigen Geschäfte, Finanz- oder Kreditdienstleistungen zum Gesamtgeschäft entsprechende Bruchteil der Bilanzsumme,
+
+d) die in der Rechtsform des Einzelkaufmanns tätig sind, die um ein fiktives Geschäftsführergehalt, das auf die Höhe des Jahresüberschusses und die Höhe der Bilanzsumme begrenzt ist, verminderte Bilanzsumme,
+
+e) die eine Erlaubnis als Kreditdienstleistungsinstitut nach § 10 Absatz 1 Satz 1 des Kreditzweitmarktgesetzes haben, die um die Höhe der Ansprüche, die sie selbst vom Kreditgeber im Sinne des § 2 Absatz 11 des Kreditzweitmarktgesetzes aus notleidenden Kreditverträgen erworben haben, reduzierte Bilanzsumme,
 
 2. für Umlagepflichtige der Gruppen Kredit- und Finanzdienstleistungsinstitute sowie Factoring- und Finanzierungsleasingunternehmen, die ihre Geschäftstätigkeit im Umlagejahr erst aufnehmen, die in der Planbilanz für das erste Geschäftsjahr gemäß § 32 Absatz 1 Satz 5 Nummer 5 und Satz 6 des Kreditwesengesetzes in Verbindung mit § 14 Absatz 7 Nummer 1 der Anzeigenverordnung oder nach § 10 Absatz 2 Satz 1 Nummer 2 des Zahlungsdiensteaufsichtsgesetzes oder nach § 10 Absatz 3 Nummer 6 des Kreditzweitmarktgesetzes ausgewiesene Bilanzsumme; liegt bei der Ermittlung des jeweils zu entrichtenden Umlagebetrages nach § 16m Absatz 2 bereits eine auf der Grundlage der jeweils anzuwendenden Rechnungslegungsvorschriften aufgestellte und festgestellte Bilanz für das erste erlaubnispflichtige Geschäftsjahr vor, ist diese maßgebend,
 
 3. für Umlagepflichtige der Gruppen Kredit- und Finanzdienstleistungsinstitute, Factoring- und Finanzierungsleasingunternehmen sowie Abwicklungsanstalten, die nicht das ganze Jahr umlagepflichtig waren, ein Bruchteil der nach Absatz 1 Nummer 1, auch in Verbindung mit den Nummern 1 und 2 dieses Satzes ermittelten Bilanzsumme, wobei der Bruchteil dem Verhältnis der Anzahl der angefangenen Monate, in denen die Umlagepflicht bestand, zur Anzahl der Monate des Umlagejahres entspricht.
+
+Satz 1 Nummer 1 Buchstabe c gilt für die von der Bundesanstalt beaufsichtigten Geschäfte der Kreditanstalt für Wiederaufbau entsprechend. Die abweichenden Bilanzsummen nach Satz 1 Nummer 1 sind von der Bundesanstalt nur zu berücksichtigten, wenn der Umlagepflichtige dies vor dem 1. Juni des auf das Umlagejahr folgenden Kalenderjahres beantragt und das Vorliegen der Voraussetzungen durch Vorlage geeigneter Unterlagen nachgewiesen hat. Die entsprechende Bilanzsumme nach Satz 1 Nummer 1 ist durch eine Bescheinigung eines Wirtschaftsprüfers, einer Wirtschaftsprüfungsgesellschaft, eines vereidigten Buchprüfers, einer Buchprüfungsgesellschaft, eines genossenschaftlichen Prüfungsverbandes oder einer Prüfungsstelle der Sparkassen- und Giroverbände zu belegen. Tatsachen, die verspätet vorgetragen oder nachgewiesen werden, bleiben unberücksichtigt.
 
 (3) Für Umlagepflichtige der Gruppe Kapitalverwaltungsgesellschaften und extern verwaltete OGAW-Investmentaktiengesellschaften, die nicht das ganze Jahr umlagepflichtig waren, ist abweichend von Absatz 1 Nummer 2 der Bruchteil der jeweiligen Bemessungsgrundlage maßgeblich, der dem Verhältnis der Anzahl der angefangenen Monate, in denen die Umlagepflicht bestand, zur Anzahl der Monate des Umlagejahres entspricht.
 
@@ -493,11 +704,55 @@ Umlagebetrag ist der Anteil an den umlagefähigen Kosten, der innerhalb eines Au
 
 (5) Liegen die Bilanz oder die Daten nach Absatz 4 am 1. Juli nicht vor, schätzt die Bundesanstalt die Bilanzsumme und setzt den Umlagebetrag anhand der geschätzten Daten fest. Die Bundesanstalt kann auf Antrag eine angemessene Nachfrist von bis zu einem Monat zur Einreichung der in Absatz 4 genannten Unterlagen gewähren. Bei der Schätzung hat die Bundesanstalt im Regelfall die Bilanzdaten des Umlagepflichtigen aus vorangegangenen Geschäftsjahren zugrunde zu legen. Liegen keinerlei Daten im Sinne des Satzes 3 und auch keine entsprechenden Daten für die nachfolgenden Geschäftsjahre vor, hat die Schätzung auf der Grundlage des arithmetischen Mittels der vorliegenden Bilanzdaten der anderen Umlagepflichtigen derselben nach § 16g Absatz 1 Nummer 1 Buchstabe a bis d oder Nummer 2 bestimmten Gruppe zu erfolgen.
 
+> (+++ § 16f in der ab dem 26.6.2021 geltenden Fassung: Zur erstmaligen Anwendung vgl. § 23 Abs. 13 +++) (+++ § 16f Abs. 1 in der ab dem 10.11.2021 geltenden Fassung: Zur erstmaligen Anwendung vgl. § 23 Abs. 14 +++) (+++ § 16f Abs. 1 Nr. 1 Satz 2, Abs. 2, 4 u. 5: Zur Anwendung vgl. § 16k Abs. 2 Satz 6 +++) (+++ § 16f Abs. 1 Nr. 3: Zur Anwendung vgl. § 16j Abs. 5a +++) (+++ § 16f Abs. 2 Satz 1 Nr. 1 u. Abs. 4 Satz 2: Zur erstmaligen Anwendung vgl. § 23 Abs. 15 +++) (+++ § 16f Abs. 2 Satz 1 Nr. 1 Buchst. c: Zur erstmaligen Anwendung vgl. § 23 Abs. 16 +++)
+
 ### § 16g — Mindestumlagebeträge im Aufgabenbereich Banken und sonstige Finanzdienstleistungen
 
 (1) Der von jedem Umlagepflichtigen des Aufgabenbereichs Banken und sonstige Finanzdienstleistungen zu entrichtende Umlagebetrag beträgt
 
-1. in der Gruppe Kredit- und Finanzdienstleistungsinstitute mindestensa)7 500 Euro für Kreditinstitute und für die Kreditanstalt für Wiederaufbau, bei einer nach § 16f ermittelten Bilanzsumme von 100 Millionen Euro oder weniger jedoch nur 6 500 Euro und für Wohnungsunternehmen mit Spareinrichtung nur 4 500 Euro,b)6 500 Euro für aa)Finanzdienstleistungsinstitute mit einer Erlaubnis nach aaa)§ 1 Absatz 1a Satz 2 Nummer 6, 8 oder 11 des Kreditwesengesetzes, wenn die Erlaubnis in diesen Fällen die Befugnis umfasst, sich Eigentum oder Besitz an Geldern, Wertpapieren oder Kryptowerten von Kunden zu verschaffen, oderbbb)§ 1 Absatz 1a Satz 2 Nummer 11 des Kreditwesengesetzes, wenn die Erlaubnis in diesen Fällen die Befugnis umfasst, auf eigene Rechnung zu handeln,bb)Wertpapierinstitute mit einer Erlaubnis nach aaa)§ 2 Absatz 2 Nummer 3, 5, 8 oder 9 des Wertpapierinstitutsgesetzes, wenn die Erlaubnis in diesen Fällen die Befugnis umfasst, sich Eigentum oder Besitz an Geldern oder Wertpapieren von Kunden zu verschaffen, oderbbb)§ 2 Absatz 2 Nummer 1, 2, 6, 7 oder 10 des Wertpapierinstitutsgesetzes,cc)Institute im Sinne des § 2 Absatz 4 Nummer 3 des Kryptomärkteaufsichtsgesetzes mit einer Zulassung zum Erbringen von Kryptowerte-Dienstleistungen nach Artikel 3 Absatz 1 Nummer 16 in Verbindung mit Artikel 59 Absatz 1 Buchstabe a der Verordnung (EU) 2023/1114;dd)Schwarmfinanzierungsdienstleister mit einer von der Bundesanstalt erteilten Erlaubnis zur Erbringung von Schwarmfinanzierungs-Dienstleistungen nach Artikel 2 Absatz 1 Buchstabe a der Verordnung (EU) 2020/1503 in der Fassung vom 12. Juli 2022, wenn die Erlaubnis in diesen Fällen die Befugnis umfasst, sich Eigentum oder Besitz an Geldern oder Wertpapieren oder Kryptowerten von Kunden zu verschaffen,c)4 500 Euro für aa)Finanzdienstleistungsinstitute mit einer Erlaubnis nach aaa)§ 1 Absatz 1a Satz 2 Nummer 6 oder 11 des Kreditwesengesetzes, wenn die Erlaubnis nicht die Befugnis umfasst, sich Eigentum oder Besitz an Geldern, Wertpapieren oder Kryptowerten von Kunden zu verschaffen, oderbbb)§ 1 Absatz 1a Satz 3 des Kreditwesengesetzes,bb)Wertpapierinstitute mit einer Erlaubnis nach aaa)§ 2 Absatz 2 Nummer 3, 5, 8 oder 9 des Wertpapierinstitutsgesetzes, wenn die Erlaubnis nicht die Befugnis umfasst, sich Eigentum oder Besitz an Geldern oder Wertpapieren von Kunden zu verschaffen, oderbbb)§ 2 Absatz 2 Nummer 4 des Wertpapierinstitutsgesetzes,cc)Institute im Sinne des § 2 Absatz 4 Nummer 1 des Kryptomärkteaufsichtsgesetzes mit einer Zulassung zum öffentlichen Anbieten vermögenswertreferenzierter Token oder für die Beantragung einer Zulassung zum Handel vermögenswertreferenzierter Token nach Artikel 16 Absatz 1 Buchstabe a der Verordnung (EU) 2023/1114;dd)Schwarmfinanzierungsdienstleister mit einer von der Bundesanstalt erteilten Erlaubnis zur Erbringung von Schwarmfinanzierungs-Dienstleistungen nach Artikel 2 Absatz 1 Buchstabe a der Verordnung (EU) 2020/1503 in der Fassung vom 12. Juli 2022, wenn die Erlaubnis nicht die Befugnis umfasst, sich Eigentum oder Besitz an Geldern, Wertpapieren oder Kryptowerten von Kunden zu verschaffen,d)2 500 Euro für Finanzdienstleistungsinstitute mit einer Erlaubnis nach § 1 Absatz 1a Satz 2 Nummer 5 oder 7 des Kreditwesengesetzes, für Institute im Sinne des § 1 Absatz 3 des Zahlungsdiensteaufsichtsgesetzes und für Kreditdienstleistungsinstitute mit einer Erlaubnis nach § 10 Absatz 1 Satz 1 des Kreditzweitmarktgesetzes,e)die Hälfte des Mindestbetrages der Buchstaben b bis d für die dort genannten Unternehmen, soweit deren Bilanzsumme den Betrag von 100 000 Euro unterschreitet, 7 500 Euro für Kreditinstitute und für die Kreditanstalt für Wiederaufbau, bei einer nach § 16f ermittelten Bilanzsumme von 100 Millionen Euro oder weniger jedoch nur 6 500 Euro und für Wohnungsunternehmen mit Spareinrichtung nur 4 500 Euro, 6 500 Euro für aa)Finanzdienstleistungsinstitute mit einer Erlaubnis nach aaa)§ 1 Absatz 1a Satz 2 Nummer 6, 8 oder 11 des Kreditwesengesetzes, wenn die Erlaubnis in diesen Fällen die Befugnis umfasst, sich Eigentum oder Besitz an Geldern, Wertpapieren oder Kryptowerten von Kunden zu verschaffen, oderbbb)§ 1 Absatz 1a Satz 2 Nummer 11 des Kreditwesengesetzes, wenn die Erlaubnis in diesen Fällen die Befugnis umfasst, auf eigene Rechnung zu handeln,bb)Wertpapierinstitute mit einer Erlaubnis nach aaa)§ 2 Absatz 2 Nummer 3, 5, 8 oder 9 des Wertpapierinstitutsgesetzes, wenn die Erlaubnis in diesen Fällen die Befugnis umfasst, sich Eigentum oder Besitz an Geldern oder Wertpapieren von Kunden zu verschaffen, oderbbb)§ 2 Absatz 2 Nummer 1, 2, 6, 7 oder 10 des Wertpapierinstitutsgesetzes,cc)Institute im Sinne des § 2 Absatz 4 Nummer 3 des Kryptomärkteaufsichtsgesetzes mit einer Zulassung zum Erbringen von Kryptowerte-Dienstleistungen nach Artikel 3 Absatz 1 Nummer 16 in Verbindung mit Artikel 59 Absatz 1 Buchstabe a der Verordnung (EU) 2023/1114;dd)Schwarmfinanzierungsdienstleister mit einer von der Bundesanstalt erteilten Erlaubnis zur Erbringung von Schwarmfinanzierungs-Dienstleistungen nach Artikel 2 Absatz 1 Buchstabe a der Verordnung (EU) 2020/1503 in der Fassung vom 12. Juli 2022, wenn die Erlaubnis in diesen Fällen die Befugnis umfasst, sich Eigentum oder Besitz an Geldern oder Wertpapieren oder Kryptowerten von Kunden zu verschaffen, Finanzdienstleistungsinstitute mit einer Erlaubnis nach aaa)§ 1 Absatz 1a Satz 2 Nummer 6, 8 oder 11 des Kreditwesengesetzes, wenn die Erlaubnis in diesen Fällen die Befugnis umfasst, sich Eigentum oder Besitz an Geldern, Wertpapieren oder Kryptowerten von Kunden zu verschaffen, oderbbb)§ 1 Absatz 1a Satz 2 Nummer 11 des Kreditwesengesetzes, wenn die Erlaubnis in diesen Fällen die Befugnis umfasst, auf eigene Rechnung zu handeln, § 1 Absatz 1a Satz 2 Nummer 6, 8 oder 11 des Kreditwesengesetzes, wenn die Erlaubnis in diesen Fällen die Befugnis umfasst, sich Eigentum oder Besitz an Geldern, Wertpapieren oder Kryptowerten von Kunden zu verschaffen, oder § 1 Absatz 1a Satz 2 Nummer 11 des Kreditwesengesetzes, wenn die Erlaubnis in diesen Fällen die Befugnis umfasst, auf eigene Rechnung zu handeln, Wertpapierinstitute mit einer Erlaubnis nach aaa)§ 2 Absatz 2 Nummer 3, 5, 8 oder 9 des Wertpapierinstitutsgesetzes, wenn die Erlaubnis in diesen Fällen die Befugnis umfasst, sich Eigentum oder Besitz an Geldern oder Wertpapieren von Kunden zu verschaffen, oderbbb)§ 2 Absatz 2 Nummer 1, 2, 6, 7 oder 10 des Wertpapierinstitutsgesetzes, § 2 Absatz 2 Nummer 3, 5, 8 oder 9 des Wertpapierinstitutsgesetzes, wenn die Erlaubnis in diesen Fällen die Befugnis umfasst, sich Eigentum oder Besitz an Geldern oder Wertpapieren von Kunden zu verschaffen, oder § 2 Absatz 2 Nummer 1, 2, 6, 7 oder 10 des Wertpapierinstitutsgesetzes, Institute im Sinne des § 2 Absatz 4 Nummer 3 des Kryptomärkteaufsichtsgesetzes mit einer Zulassung zum Erbringen von Kryptowerte-Dienstleistungen nach Artikel 3 Absatz 1 Nummer 16 in Verbindung mit Artikel 59 Absatz 1 Buchstabe a der Verordnung (EU) 2023/1114; Schwarmfinanzierungsdienstleister mit einer von der Bundesanstalt erteilten Erlaubnis zur Erbringung von Schwarmfinanzierungs-Dienstleistungen nach Artikel 2 Absatz 1 Buchstabe a der Verordnung (EU) 2020/1503 in der Fassung vom 12. Juli 2022, wenn die Erlaubnis in diesen Fällen die Befugnis umfasst, sich Eigentum oder Besitz an Geldern oder Wertpapieren oder Kryptowerten von Kunden zu verschaffen, 4 500 Euro für aa)Finanzdienstleistungsinstitute mit einer Erlaubnis nach aaa)§ 1 Absatz 1a Satz 2 Nummer 6 oder 11 des Kreditwesengesetzes, wenn die Erlaubnis nicht die Befugnis umfasst, sich Eigentum oder Besitz an Geldern, Wertpapieren oder Kryptowerten von Kunden zu verschaffen, oderbbb)§ 1 Absatz 1a Satz 3 des Kreditwesengesetzes,bb)Wertpapierinstitute mit einer Erlaubnis nach aaa)§ 2 Absatz 2 Nummer 3, 5, 8 oder 9 des Wertpapierinstitutsgesetzes, wenn die Erlaubnis nicht die Befugnis umfasst, sich Eigentum oder Besitz an Geldern oder Wertpapieren von Kunden zu verschaffen, oderbbb)§ 2 Absatz 2 Nummer 4 des Wertpapierinstitutsgesetzes,cc)Institute im Sinne des § 2 Absatz 4 Nummer 1 des Kryptomärkteaufsichtsgesetzes mit einer Zulassung zum öffentlichen Anbieten vermögenswertreferenzierter Token oder für die Beantragung einer Zulassung zum Handel vermögenswertreferenzierter Token nach Artikel 16 Absatz 1 Buchstabe a der Verordnung (EU) 2023/1114;dd)Schwarmfinanzierungsdienstleister mit einer von der Bundesanstalt erteilten Erlaubnis zur Erbringung von Schwarmfinanzierungs-Dienstleistungen nach Artikel 2 Absatz 1 Buchstabe a der Verordnung (EU) 2020/1503 in der Fassung vom 12. Juli 2022, wenn die Erlaubnis nicht die Befugnis umfasst, sich Eigentum oder Besitz an Geldern, Wertpapieren oder Kryptowerten von Kunden zu verschaffen, Finanzdienstleistungsinstitute mit einer Erlaubnis nach aaa)§ 1 Absatz 1a Satz 2 Nummer 6 oder 11 des Kreditwesengesetzes, wenn die Erlaubnis nicht die Befugnis umfasst, sich Eigentum oder Besitz an Geldern, Wertpapieren oder Kryptowerten von Kunden zu verschaffen, oderbbb)§ 1 Absatz 1a Satz 3 des Kreditwesengesetzes, § 1 Absatz 1a Satz 2 Nummer 6 oder 11 des Kreditwesengesetzes, wenn die Erlaubnis nicht die Befugnis umfasst, sich Eigentum oder Besitz an Geldern, Wertpapieren oder Kryptowerten von Kunden zu verschaffen, oder § 1 Absatz 1a Satz 3 des Kreditwesengesetzes, Wertpapierinstitute mit einer Erlaubnis nach aaa)§ 2 Absatz 2 Nummer 3, 5, 8 oder 9 des Wertpapierinstitutsgesetzes, wenn die Erlaubnis nicht die Befugnis umfasst, sich Eigentum oder Besitz an Geldern oder Wertpapieren von Kunden zu verschaffen, oderbbb)§ 2 Absatz 2 Nummer 4 des Wertpapierinstitutsgesetzes, § 2 Absatz 2 Nummer 3, 5, 8 oder 9 des Wertpapierinstitutsgesetzes, wenn die Erlaubnis nicht die Befugnis umfasst, sich Eigentum oder Besitz an Geldern oder Wertpapieren von Kunden zu verschaffen, oder § 2 Absatz 2 Nummer 4 des Wertpapierinstitutsgesetzes, Institute im Sinne des § 2 Absatz 4 Nummer 1 des Kryptomärkteaufsichtsgesetzes mit einer Zulassung zum öffentlichen Anbieten vermögenswertreferenzierter Token oder für die Beantragung einer Zulassung zum Handel vermögenswertreferenzierter Token nach Artikel 16 Absatz 1 Buchstabe a der Verordnung (EU) 2023/1114; Schwarmfinanzierungsdienstleister mit einer von der Bundesanstalt erteilten Erlaubnis zur Erbringung von Schwarmfinanzierungs-Dienstleistungen nach Artikel 2 Absatz 1 Buchstabe a der Verordnung (EU) 2020/1503 in der Fassung vom 12. Juli 2022, wenn die Erlaubnis nicht die Befugnis umfasst, sich Eigentum oder Besitz an Geldern, Wertpapieren oder Kryptowerten von Kunden zu verschaffen, 2 500 Euro für Finanzdienstleistungsinstitute mit einer Erlaubnis nach § 1 Absatz 1a Satz 2 Nummer 5 oder 7 des Kreditwesengesetzes, für Institute im Sinne des § 1 Absatz 3 des Zahlungsdiensteaufsichtsgesetzes und für Kreditdienstleistungsinstitute mit einer Erlaubnis nach § 10 Absatz 1 Satz 1 des Kreditzweitmarktgesetzes, die Hälfte des Mindestbetrages der Buchstaben b bis d für die dort genannten Unternehmen, soweit deren Bilanzsumme den Betrag von 100 000 Euro unterschreitet,
+1. in der Gruppe Kredit- und Finanzdienstleistungsinstitute mindestens
+
+a) 7 500 Euro für Kreditinstitute und für die Kreditanstalt für Wiederaufbau, bei einer nach § 16f ermittelten Bilanzsumme von 100 Millionen Euro oder weniger jedoch nur 6 500 Euro und für Wohnungsunternehmen mit Spareinrichtung nur 4 500 Euro,
+
+b) 6 500 Euro für
+
+aa) Finanzdienstleistungsinstitute mit einer Erlaubnis nach
+
+aaa) § 1 Absatz 1a Satz 2 Nummer 6, 8 oder 11 des Kreditwesengesetzes, wenn die Erlaubnis in diesen Fällen die Befugnis umfasst, sich Eigentum oder Besitz an Geldern, Wertpapieren oder Kryptowerten von Kunden zu verschaffen, oder
+
+bbb) § 1 Absatz 1a Satz 2 Nummer 11 des Kreditwesengesetzes, wenn die Erlaubnis in diesen Fällen die Befugnis umfasst, auf eigene Rechnung zu handeln,
+
+bb) Wertpapierinstitute mit einer Erlaubnis nach
+
+aaa) § 2 Absatz 2 Nummer 3, 5, 8 oder 9 des Wertpapierinstitutsgesetzes, wenn die Erlaubnis in diesen Fällen die Befugnis umfasst, sich Eigentum oder Besitz an Geldern oder Wertpapieren von Kunden zu verschaffen, oder
+
+bbb) § 2 Absatz 2 Nummer 1, 2, 6, 7 oder 10 des Wertpapierinstitutsgesetzes,
+
+cc) Institute im Sinne des § 2 Absatz 4 Nummer 3 des Kryptomärkteaufsichtsgesetzes mit einer Zulassung zum Erbringen von Kryptowerte-Dienstleistungen nach Artikel 3 Absatz 1 Nummer 16 in Verbindung mit Artikel 59 Absatz 1 Buchstabe a der Verordnung (EU) 2023/1114;
+
+dd) Schwarmfinanzierungsdienstleister mit einer von der Bundesanstalt erteilten Erlaubnis zur Erbringung von Schwarmfinanzierungs-Dienstleistungen nach Artikel 2 Absatz 1 Buchstabe a der Verordnung (EU) 2020/1503 in der Fassung vom 12. Juli 2022, wenn die Erlaubnis in diesen Fällen die Befugnis umfasst, sich Eigentum oder Besitz an Geldern oder Wertpapieren oder Kryptowerten von Kunden zu verschaffen,
+
+c) 4 500 Euro für
+
+aa) Finanzdienstleistungsinstitute mit einer Erlaubnis nach
+
+aaa) § 1 Absatz 1a Satz 2 Nummer 6, 8 oder 11 des Kreditwesengesetzes, wenn die Erlaubnis nicht die Befugnis umfasst, sich Eigentum oder Besitz an Geldern, Wertpapieren oder Kryptowerten von Kunden zu verschaffen, oder
+
+bbb) § 1 Absatz 1a Satz 3 des Kreditwesengesetzes,
+
+bb) Wertpapierinstitute mit einer Erlaubnis nach
+
+aaa) § 2 Absatz 2 Nummer 3, 5, 8 oder 9 des Wertpapierinstitutsgesetzes, wenn die Erlaubnis nicht die Befugnis umfasst, sich Eigentum oder Besitz an Geldern oder Wertpapieren von Kunden zu verschaffen, oder
+
+bbb) § 2 Absatz 2 Nummer 4 des Wertpapierinstitutsgesetzes,
+
+cc) Institute im Sinne des § 2 Absatz 4 Nummer 1 des Kryptomärkteaufsichtsgesetzes mit einer Zulassung zum öffentlichen Anbieten vermögenswertreferenzierter Token oder für die Beantragung einer Zulassung zum Handel vermögenswertreferenzierter Token nach Artikel 16 Absatz 1 Buchstabe a der Verordnung (EU) 2023/1114;
+
+dd) Schwarmfinanzierungsdienstleister mit einer von der Bundesanstalt erteilten Erlaubnis zur Erbringung von Schwarmfinanzierungs-Dienstleistungen nach Artikel 2 Absatz 1 Buchstabe a der Verordnung (EU) 2020/1503 in der Fassung vom 12. Juli 2022, wenn die Erlaubnis nicht die Befugnis umfasst, sich Eigentum oder Besitz an Geldern, Wertpapieren oder Kryptowerten von Kunden zu verschaffen,
+
+d) 2 500 Euro für Finanzdienstleistungsinstitute mit einer Erlaubnis nach § 1 Absatz 1a Satz 2 Nummer 5 oder 7 des Kreditwesengesetzes, für Institute im Sinne des § 1 Absatz 3 des Zahlungsdiensteaufsichtsgesetzes und für Kreditdienstleistungsinstitute mit einer Erlaubnis nach § 10 Absatz 1 Satz 1 des Kreditzweitmarktgesetzes,
+
+e) die Hälfte des Mindestbetrages der Buchstaben b bis d für die dort genannten Unternehmen, soweit deren Bilanzsumme den Betrag von 100 000 Euro unterschreitet,
 
 2. in der Gruppe Factoring- und Finanzierungsleasingunternehmen mindestens 2 500 Euro,
 
@@ -529,6 +784,8 @@ Umlagebetrag ist der Anteil an den umlagefähigen Kosten, der innerhalb eines Au
 
 12. ab einer Bilanzsumme von 100 Millionen Euro auf 189 000 Euro.
 
+> (+++ § 16g Abs. 1 Nr. 1 Buchst. b DBuchst. aa u. Buchst. c DBuchst. aa in der ab dem 10.6.2021 geltenden Fassung: Zur erstmaligen Anwendung vgl. § 23 Abs. 12 +++) (+++ § 16g in der ab dem 26.6.2021 geltenden Fassung: Zur erstmaligen Anwendung vgl. § 23 Abs. 13 +++) (+++ § 16g Abs. 1 Nr. 1 Buchst. d: Zur erstmaligen Anwendung vgl. § 23 Abs. 15 +++) (+++ § 16g in der ab 1.7.2024 geltenden Fassung: Zur erstmaligen Anwendung vgl. § 23 Abs. 16 +++)
+
 ### § 16h — Aufgabenbereich Versicherungen
 
 (1) Umlagepflichtig im Aufgabenbereich Versicherungen ist die Gesamtheit der inländischen Versicherungsunternehmen und Pensionsfonds sowie der inländischen Niederlassungen ausländischer Versicherungsunternehmen und Pensionsfonds, welche ihren Sitz außerhalb der Mitgliedstaaten der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum haben. § 16e Absatz 4 Satz 1 und 2 gilt entsprechend.
@@ -538,6 +795,8 @@ Umlagebetrag ist der Anteil an den umlagefähigen Kosten, der innerhalb eines Au
 (3) Für Umlagepflichtige, die nicht das ganze Jahr umlagepflichtig waren, ist abweichend von Absatz 2 der Bruchteil der Bemessungsgrundlage maßgeblich, der dem Verhältnis der Anzahl der angefangenen Monate, in denen die Umlagepflicht bestand, zur Anzahl der Monate des Umlagejahres entspricht.
 
 (4) Der von jedem Umlagepflichtigen des Aufgabenbereichs Versicherungen zu entrichtende Umlagebetrag beträgt mindestens 1 225 Euro.
+
+> (+++ § 16h in der ab dem 26.6.2021 geltenden Fassung: Zur erstmaligen Anwendung vgl. § 23 Abs. 13 +++) (+++ § 16h in der ab 1.7.2024 geltenden Fassung: Zur erstmaligen Anwendung vgl. § 23 Abs. 16 +++)
 
 ### § 16i — Kostenermittlung und Umlagepflicht im Aufgabenbereich Wertpapierhandel
 
@@ -549,6 +808,8 @@ Umlagebetrag ist der Anteil an den umlagefähigen Kosten, der innerhalb eines Au
 
 3. Gruppe Datenbereitstellungsdienstleister: Betreiber von Datenbereitstellungsdiensten mit einer Erlaubnis oder einer Fiktion der Erlaubnis zum Erbringen von Datenbereitstellungsdiensten nach § 32 Absatz 1f des Kreditwesengesetzes, soweit sie nach dem Wertpapierhandelsgesetz beaufsichtigt werden.
 
+Der Bund und die Länder sind keine Emittenten im Sinne von Satz 1 Nummer 2. Die Kosten des Aufgabenbereichs Wertpapierhandel, die einer Gruppe nach Satz 1 nicht unmittelbar zugeordnet werden können, sind gesondert zu erfassen. Sie sind auf die Gruppen entsprechend dem Verhältnis aufzuteilen, das zwischen den Kosten besteht, die den Gruppen unmittelbar zuzurechnen sind. § 16b Absatz 4 Satz 1 und 3 ist entsprechend anzuwenden. § 16c ist mit der Maßgabe entsprechend anzuwenden, dass Fehlbeträge, nicht eingegangene Beträge und Überschüsse erst nach der Aufteilung der Kosten nach Satz 1 gruppenbezogen zu berücksichtigen sind.
+
 (2) Umlagepflichtig für den Aufgabenbereich Wertpapierhandel ist, wer den in Absatz 1 genannten Gruppen angehört. Die Umlagepflicht in den Gruppen Wertpapierdienstleistungsunternehmen und Anlageverwalter sowie Datenbereitstellungsdienstleister besteht mit Erteilung oder Fiktion der Erlaubnis zum Erbringen einer oder mehrerer Wertpapierdienstleistungen, mit Erteilung der Erlaubnis zum Erbringen der Dienstleistung Anlageverwaltung oder mit Erteilung oder Fiktion der Erlaubnis zum Erbringen von Datenbereitstellungsdiensten. Sie endet in dem Jahr des Erlöschens der Erlaubnis. Die Umlagepflicht besteht auch dann, wenn die Voraussetzungen nicht das ganze Jahr vorliegen. Die Umlagepflicht in der Gruppe der Emittenten erstreckt sich auf die Umlagejahre, in denen ein Emittent die in Absatz 1 Satz 1 Nummer 2 genannten Voraussetzungen erfüllt.
 
 (3) Fehlbeträge, nicht eingegangene Beträge und Überschüsse der Umlageabrechnungen für die Jahre 2009 bis 2012 in den in § 6 Absatz 2 Satz 1 Nummer 3 Buchstabe a bis c der Verordnung über die Erhebung von Gebühren und die Umlegung von Kosten nach dem Finanzdienstleistungsaufsichtsgesetz in der bis zum 31. Dezember 2012 geltenden Fassung genannten Gruppen des Aufgabenbereichs Wertpapierhandel gelten ab der Abrechnung für das Umlagejahr 2013 als Fehlbeträge, nicht eingegangene Beträge und Überschüsse der Gruppe Wertpapierdienstleistungsunternehmen und Anlageverwalter.
@@ -559,13 +820,35 @@ Umlagebetrag ist der Anteil an den umlagefähigen Kosten, der innerhalb eines Au
 
 (1) Für die Umlagepflichtigen in der Gruppe Wertpapierdienstleistungsunternehmen und Anlageverwalter ist der Umlagebetrag nach dem Verhältnis der Nettoerträge des einzelnen Umlagepflichtigen zum Gesamtbetrag der Nettoerträge aller Umlagepflichtigen der Gruppe nach Maßgabe des Satzes 2 zu bemessen. Die Nettoerträge setzen sich wie folgt zusammen:
 
-1. bei Kreditinstituten aus folgenden Positionen der Anlage 1 (zu § 70) zur Prüfungsberichtsverordnung (SON01) a)dem Provisionsergebnis (Position 033 der Anlage SON01), wenn der Betrag positiv oder null ist,b)zuzüglich des Nettoergebnisses des Handelsbestandes aus Geschäften mit Wertpapieren des Handelsbestandes (Position 034 der Anlage SON01), wenn der Saldo positiv ist,c)zuzüglich des Nettoergebnisses des Handelsbestandes aus Geschäften mit Devisen und Edelmetallen (Position 035 der Anlage SON01), wenn der Saldo positiv ist, undd)zuzüglich des Nettoergebnisses des Handelsbestandes aus Geschäften mit Derivaten (Position 036 der Anlage SON01), wenn der Saldo positiv ist, dem Provisionsergebnis (Position 033 der Anlage SON01), wenn der Betrag positiv oder null ist, zuzüglich des Nettoergebnisses des Handelsbestandes aus Geschäften mit Wertpapieren des Handelsbestandes (Position 034 der Anlage SON01), wenn der Saldo positiv ist, zuzüglich des Nettoergebnisses des Handelsbestandes aus Geschäften mit Devisen und Edelmetallen (Position 035 der Anlage SON01), wenn der Saldo positiv ist, und zuzüglich des Nettoergebnisses des Handelsbestandes aus Geschäften mit Derivaten (Position 036 der Anlage SON01), wenn der Saldo positiv ist,
+1. bei Kreditinstituten aus folgenden Positionen der Anlage 1 (zu § 70) zur Prüfungsberichtsverordnung (SON01)
 
-2. bei Finanzdienstleistungsinstituten, die mit Finanzinstrumenten auf eigene Rechnung handeln oder die Befugnis haben, sich Eigentum oder Besitz an Geldern oder Wertpapieren von Kunden zu verschaffen, aus folgenden Positionen der Anlage 1 (zu § 70) zur Prüfungsberichtsverordnung (SON01): a)dem Saldo aus den Erträgen aus Geschäften mit Wertpapieren des Handelsbestandes (Position 316 der Anlage SON01) und Aufwendungen aus Geschäften mit Wertpapieren des Handelsbestandes (Position 315 der Anlage SON01), wenn der Saldo positiv ist,b)zuzüglich des Saldos aus Erträgen aus Geschäften mit Devisen und Edelmetallen (Position 318 der Anlage SON01) und den Aufwendungen aus Geschäften mit Devisen und Edelmetallen (Position 317 der Anlage SON01), wenn der Saldo positiv ist,c)zuzüglich des Saldos aus Erträgen aus Geschäften mit Derivaten (Position 320 der Anlage SON01) und den Aufwendungen aus Geschäften mit Derivaten (Position 319 der Anlage SON01), wenn der Saldo positiv ist, dem Saldo aus den Erträgen aus Geschäften mit Wertpapieren des Handelsbestandes (Position 316 der Anlage SON01) und Aufwendungen aus Geschäften mit Wertpapieren des Handelsbestandes (Position 315 der Anlage SON01), wenn der Saldo positiv ist, zuzüglich des Saldos aus Erträgen aus Geschäften mit Devisen und Edelmetallen (Position 318 der Anlage SON01) und den Aufwendungen aus Geschäften mit Devisen und Edelmetallen (Position 317 der Anlage SON01), wenn der Saldo positiv ist, zuzüglich des Saldos aus Erträgen aus Geschäften mit Derivaten (Position 320 der Anlage SON01) und den Aufwendungen aus Geschäften mit Derivaten (Position 319 der Anlage SON01), wenn der Saldo positiv ist,
+a) dem Provisionsergebnis (Position 033 der Anlage SON01), wenn der Betrag positiv oder null ist,
 
-3. bei Wertpapierinstituten, die mit Finanzinstrumenten auf eigene Rechnung handeln oder die Befugnis haben, sich Eigentum oder Besitz an Geldern oder Wertpapieren von Kunden zu verschaffen, aus folgenden Positionen der Anlage 1 zur Wertpapierinstitut-Prüfungsberichtsverordnung (WPF-SON01): a)dem Saldo aus den Erträgen aus Geschäften mit Wertpapieren des Handelsbestandes (Position 316 der Anlage WPF-SON01) und Aufwendungen aus Geschäften mit Wertpapieren des Handelsbestandes (Position 315 der Anlage WPF-SON01), wenn der Saldo positiv ist,b)zuzüglich des Saldos aus Erträgen aus Geschäften mit Devisen und Edelmetallen (Position 318 der Anlage WPF-SON01) und den Aufwendungen aus Geschäften mit Devisen und Edelmetallen (Position 317 der Anlage WPF-SON01), wenn der Saldo positiv ist,c)zuzüglich des Saldos aus Erträgen aus Geschäften mit Derivaten (Position 320 der Anlage SON01) und den Aufwendungen aus Geschäften mit Derivaten (Position 319 der Anlage SON01), wenn der Saldo positiv ist, dem Saldo aus den Erträgen aus Geschäften mit Wertpapieren des Handelsbestandes (Position 316 der Anlage WPF-SON01) und Aufwendungen aus Geschäften mit Wertpapieren des Handelsbestandes (Position 315 der Anlage WPF-SON01), wenn der Saldo positiv ist, zuzüglich des Saldos aus Erträgen aus Geschäften mit Devisen und Edelmetallen (Position 318 der Anlage WPF-SON01) und den Aufwendungen aus Geschäften mit Devisen und Edelmetallen (Position 317 der Anlage WPF-SON01), wenn der Saldo positiv ist, zuzüglich des Saldos aus Erträgen aus Geschäften mit Derivaten (Position 320 der Anlage SON01) und den Aufwendungen aus Geschäften mit Derivaten (Position 319 der Anlage SON01), wenn der Saldo positiv ist,
+b) zuzüglich des Nettoergebnisses des Handelsbestandes aus Geschäften mit Wertpapieren des Handelsbestandes (Position 034 der Anlage SON01), wenn der Saldo positiv ist,
+
+c) zuzüglich des Nettoergebnisses des Handelsbestandes aus Geschäften mit Devisen und Edelmetallen (Position 035 der Anlage SON01), wenn der Saldo positiv ist, und
+
+d) zuzüglich des Nettoergebnisses des Handelsbestandes aus Geschäften mit Derivaten (Position 036 der Anlage SON01), wenn der Saldo positiv ist,
+
+2. bei Finanzdienstleistungsinstituten, die mit Finanzinstrumenten auf eigene Rechnung handeln oder die Befugnis haben, sich Eigentum oder Besitz an Geldern oder Wertpapieren von Kunden zu verschaffen, aus folgenden Positionen der Anlage 1 (zu § 70) zur Prüfungsberichtsverordnung (SON01):
+
+a) dem Saldo aus den Erträgen aus Geschäften mit Wertpapieren des Handelsbestandes (Position 316 der Anlage SON01) und Aufwendungen aus Geschäften mit Wertpapieren des Handelsbestandes (Position 315 der Anlage SON01), wenn der Saldo positiv ist,
+
+b) zuzüglich des Saldos aus Erträgen aus Geschäften mit Devisen und Edelmetallen (Position 318 der Anlage SON01) und den Aufwendungen aus Geschäften mit Devisen und Edelmetallen (Position 317 der Anlage SON01), wenn der Saldo positiv ist,
+
+c) zuzüglich des Saldos aus Erträgen aus Geschäften mit Derivaten (Position 320 der Anlage SON01) und den Aufwendungen aus Geschäften mit Derivaten (Position 319 der Anlage SON01), wenn der Saldo positiv ist,
+
+3. bei Wertpapierinstituten, die mit Finanzinstrumenten auf eigene Rechnung handeln oder die Befugnis haben, sich Eigentum oder Besitz an Geldern oder Wertpapieren von Kunden zu verschaffen, aus folgenden Positionen der Anlage 1 zur Wertpapierinstitut-Prüfungsberichtsverordnung (WPF-SON01):
+
+a) dem Saldo aus den Erträgen aus Geschäften mit Wertpapieren des Handelsbestandes (Position 316 der Anlage WPF-SON01) und Aufwendungen aus Geschäften mit Wertpapieren des Handelsbestandes (Position 315 der Anlage WPF-SON01), wenn der Saldo positiv ist,
+
+b) zuzüglich des Saldos aus Erträgen aus Geschäften mit Devisen und Edelmetallen (Position 318 der Anlage WPF-SON01) und den Aufwendungen aus Geschäften mit Devisen und Edelmetallen (Position 317 der Anlage WPF-SON01), wenn der Saldo positiv ist,
+
+c) zuzüglich des Saldos aus Erträgen aus Geschäften mit Derivaten (Position 320 der Anlage SON01) und den Aufwendungen aus Geschäften mit Derivaten (Position 319 der Anlage SON01), wenn der Saldo positiv ist,
 
 4. bei allen übrigen Wertpapierdienstleistungsunternehmen, die nicht auf eigene Rechnung mit Finanzinstrumenten handeln und die nicht befugt sind, sich bei der Erbringung von Finanzdienstleistungen Eigentum oder Besitz an Geldern oder Wertpapieren von Kunden zu verschaffen, aus den Provisionserträgen (Position 313 der Anlage SON04 oder der Anlage WPF-SON01) abzüglich der Provisionsaufwendungen (Position 314 der Anlage SON04 oder der Anlage WPF-SON01).
+
+Zugrunde zu legen sind die Ertragsdaten des dem Umlagejahr vorausgehenden Kalenderjahres.
 
 (2) Für die Umlagepflichtigen der Gruppe Wertpapierdienstleistungsunternehmen und Anlageverwalter sind bei der Ermittlung der umlagerelevanten Ergebnisse nach Absatz 1 auf Antrag von dem Provisionsergebnis abzuziehen
 
@@ -591,6 +874,8 @@ Umlagebetrag ist der Anteil an den umlagefähigen Kosten, der innerhalb eines Au
 
 11. Nettoerträge aus sonstigen Bearbeitungsentgelten.
 
+Die Abzugsposten nach Satz 1 sind von der Bundesanstalt nur zu berücksichtigen, wenn sie in der Summe mehr als ein Fünftel des gesamten Provisionsergebnisses betragen und der Umlagepflichtige die Nichtberücksichtigung vor dem 1. Februar des auf das Umlagejahr folgenden Kalenderjahres beantragt sowie das Vorliegen der Voraussetzungen durch Vorlage geeigneter Unterlagen nachgewiesen hat; Tatsachen, die verspätet vorgetragen oder nachgewiesen werden, bleiben unberücksichtigt. Die Beträge der Abzugsposten sind durch eine Bestätigung eines Wirtschaftsprüfers, einer Wirtschaftsprüfungsgesellschaft, eines vereidigten Buchprüfers, einer Buchprüfungsgesellschaft, eines genossenschaftlichen Prüfungsverbandes oder einer Prüfungsstelle der Sparkassen- und Giroverbände nachzuweisen.
+
 (3) Für Umlagepflichtige der Gruppe Wertpapierdienstleistungsunternehmen und Anlageverwalter, die nicht das ganze Jahr umlagepflichtig waren, ist abweichend von den Absätzen 1 und 2 der Bruchteil der ermittelten Erträge maßgeblich, der dem Verhältnis der Anzahl der angefangenen Monate, in denen die Umlagepflicht bestand, zur Anzahl der Monate des Umlagejahres entspricht.
 
 (4) In der Gruppe Wertpapierdienstleistungsunternehmen und Anlageverwalter haben die Unternehmen bis spätestens zum 30. Juni des dem Umlagejahr folgenden Kalenderjahres die für die Bemessung des Umlagebetrages notwendigen, von einem Wirtschaftsprüfer, einer Wirtschaftsprüfungsgesellschaft, einem genossenschaftlichen Prüfungsverband oder einer Prüfungsstelle der Sparkassen- und Giroverbände bestätigten Daten mitzuteilen, sofern bis zu diesem Zeitpunkt noch kein Prüfungsbericht über den Jahresabschluss für das letzte Geschäftsjahr bei der Bundesanstalt eingereicht worden ist. Bei Finanzdienstleistungsinstituten und Wertpapierinstitut, deren Bilanzsumme des letzten Geschäftsjahres 150 Millionen Euro nicht übersteigt, können die Bestätigungen nach Satz 1 auch durch vereidigte Buchprüfer oder Buchprüfungsgesellschaften vorgenommen werden. Liegen die Daten nach Satz 1 am 1. Juli nicht vor, schätzt die Bundesanstalt die Erträge und setzt den Umlagebetrag anhand der geschätzten Daten fest. Die Bundesanstalt kann auf Antrag eine angemessene Nachfrist von bis zu einem Monat zur Einreichung der in Satz 1 genannten Daten gewähren. Bei der Schätzung hat die Bundesanstalt im Regelfall Ertragsdaten des Umlagepflichtigen aus vorangegangenen Geschäftsjahren zugrunde zu legen. Liegen keinerlei Daten im Sinne des Satzes 5 und auch keine entsprechenden Daten für die nachfolgenden Geschäftsjahre vor, sind die Daten von Unternehmen der Umlagegruppe mit vergleichbarer Größe entsprechend heranzuziehen. Bei Unternehmen, denen im Umlagejahr erstmals die Erlaubnis erteilt wurde oder die ihre erste erlaubnispflichtige Geschäftstätigkeit aufgenommen haben, entspricht der Umlagebetrag dem Mindestumlagebetrag nach Absatz 6.
@@ -603,11 +888,15 @@ Umlagebetrag ist der Anteil an den umlagefähigen Kosten, der innerhalb eines Au
 
 (7) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates näher zu bestimmen, auf welchem Wege und in welcher Form der Antrag und die Nachweise nach Absatz 2 sowie die Umsätze nach Absatz 5 der Bundesanstalt zu übermitteln sind und wie sich die Umsätze nach Absatz 5 bestimmen. Das Bundesministerium kann die Ermächtigung zum Erlass der Rechtsverordnung nach Satz 1 auf die Bundesanstalt übertragen.
 
+> (+++ § 16j: Zur Anwendung vgl. § 23 +++) (+++ § 16j Abs. 5 bis 7: Zur Anwendung vgl. § 23 Abs. 10 +++) (+++ § 16j in der ab 1.7.2024 geltenden Fassung: Zur erstmaligen Anwendung vgl. § 23 Abs. 16 +++)
+
 ### § 16k — Aufgabenbereich Abwicklung
 
 (1) Die Umlagepflicht besteht für Institute im Sinne des § 2 des Restrukturierungsfondsgesetzes ab dem Zeitpunkt der Erteilung oder der Fiktion der Erlaubnis nach dem Kreditwesengesetz oder dem Wertpapierinstitutsgesetz und endet, wenn die Erlaubnis des Instituts erlischt oder aufgehoben wird.
 
 (2) Umlagepflichtige Institute, bei denen die Berechnung der Jahresbeiträge gemäß § 12 Absatz 2 des Restrukturierungsfondsgesetzes für das Umlagejahr unter Berücksichtigung des Artikels 10 der Delegierten Verordnung (EU) 2015/63 erfolgte sowie die in § 1 Absatz 1 und 2 der Restrukturierungsfondsverordnung genannten Institute zahlen einen Pauschalbetrag in Höhe von 325 Euro. Für die übrigen umlagepflichtigen Institute wird der Umlagebetrag nach einem jährlich zu ermittelnden Verteilungsschlüssel bemessen. Der Verteilungsschlüssel in einem Umlagejahr bestimmt sich für diese Institute nach dem Verhältnis der Höhe der Bilanzsumme, die in entsprechender Anwendung der Bestimmungen des Artikels 5 der Delegierten Verordnung (EU) 2015/63 angepasst wurde, zur Gesamtsumme der Bilanzsummen, die in entsprechender Anwendung der Bestimmungen des Artikels 5 der Delegierten Verordnung (EU) 2015/63 angepasst wurden, aller übrigen umlagepflichtigen Institute. Maßgebend für die Berechnung des Verteilungsschlüssels ist jeweils die in entsprechender Anwendung des Artikels 5 der Delegierten Verordnung (EU) 2015/63 angepasste Bilanzsumme, die im Umlagejahr der Berechnung der Jahresbeiträge nach § 12 Absatz 2 des Restrukturierungsfondsgesetzes zugrunde lag. Soweit für ein umlagepflichtiges Institut im Umlagejahr keine Jahresbeiträge nach § 12 Absatz 2 des Restrukturierungsfondsgesetzes zu berechnen waren und die Daten zur Berechnung der Bilanzsumme, die in entsprechender Anwendung der Bestimmung des Artikels 5 der Delegierten Verordnung (EU) 2015/63 angepasst wurde, nicht vorliegen, wird für das jeweilige Institut ein Pauschalbetrag in Höhe von 325 Euro erhoben. § 16f Absatz 1 Nummer 1 Satz 2, Absatz 2, 4 und 5 ist entsprechend anzuwenden. Der Umlagebetrag für jedes umlagepflichtige Institut beträgt mindestens 325 Euro.
+
+> (+++ § 16k: Zur Anwendung vgl. § 23 +++) (+++ § 16k in der ab 1.7.2024 geltenden Fassung: Zur erstmaligen Anwendung vgl. § 23 Abs. 16 +++)
 
 ### § 16l — Aufgabenbereich Bilanzkontrolle
 
@@ -618,6 +907,8 @@ Umlagebetrag ist der Anteil an den umlagefähigen Kosten, der innerhalb eines Au
 (3) Der von jedem Umlagepflichtigen des Aufgabenbereichs Bilanzkontrolle zu entrichtende Umlagebetrag beträgt mindestens 1 050 Euro.
 
 (4) Die inländischen Börsen haben der Bundesanstalt zur Festsetzung der Umlage und der Umlagevorauszahlung über die Börsenumsätze Auskünfte zu erteilen und Unterlagen vorzulegen. Die Bundesanstalt kann von den Unternehmen Auskünfte und die Vorlage von Unterlagen verlangen, soweit dies zur Festsetzung der Umlage und der Umlagevorauszahlung erforderlich ist. Die nach Satz 1 vorzulegenden Unterlagen umfassen Bestätigungen der gemeldeten Umsätze je Wertpapier durch einen Wirtschaftsprüfer, eine Wirtschaftsprüfungsgesellschaft, einen vereidigten Buchprüfer oder eine Buchprüfungsgesellschaft. Die entsprechenden Unterlagen sind nach Aufforderung durch die Bundesanstalt binnen drei Monaten vorzulegen.
+
+> (+++ § 16l: Zur Anwendung vgl. § 24 +++) (+++ § 16l in der ab 1.7.2024 geltenden Fassung: Zur erstmaligen Anwendung vgl. § 23 Abs. 16 +++)
 
 ### § 16m — Entstehung der Umlageforderung; Festsetzung des Umlagebetrages und Fälligkeit; Verpflichtung zur elektronischen Kommunikation; Verordnungsermächtigung
 
@@ -636,6 +927,8 @@ Umlagebetrag ist der Anteil an den umlagefähigen Kosten, der innerhalb eines Au
 (7) Die Bundesanstalt kann zulassen, dass ein Verband die Umlagebeträge der ihm angehörenden Umlagepflichtigen für diese Umlagepflichtigen in einer Summe entrichtet, wenn er sich hierzu schriftlich oder elektronisch gegenüber der Bundesanstalt verpflichtet hat. In diesem Fall werden die Festsetzungen gegenüber den verbandsangehörigen Umlagepflichtigen diesen über den Verband bekannt gegeben, soweit sich die Umlagepflichtigen damit einverstanden erklärt haben oder der Verband erklärt hat, zum Empfang der Festsetzungen ermächtigt zu sein. Eine gesonderte Bekanntgabe der Festsetzung an den einzelnen verbandsangehörigen Umlagepflichtigen ist insoweit entbehrlich.
 
 (8) Die Bundesanstalt kann anordnen, dass eine Ermächtigung zum Einzug des Umlagebetrages von einem Konto des Umlagepflichtigen oder eines Dritten bei einem Geldinstitut erteilt wird. Besteht eine Verpflichtung nach Satz 1, hat der betroffene Umlagepflichtige unter Nutzung eines durch die Bundesanstalt bereitgestellten elektronischen Kommunikationsverfahrens die Daten zur Erteilung des SEPA-Lastschrift-Mandats für den Einzug des Umlagebetrages in der von der Bundesanstalt vorgegebenen Form zu übermitteln und bei Änderungen zu aktualisieren.
+
+> (+++ § 16m: Zur Anwendung vgl. § 24 Abs. 7 +++) (+++ § 16m Abs. 3 bis 5 u. 7: Zur Geltung vgl. § 16n Abs. 1 Satz 3 +++) (+++ § 16m Abs. 6: Zur Anwendung vgl. § 16n Abs. 6 +++)
 
 ### § 16n — Festsetzung und Fälligkeit von Umlagevorauszahlungen
 
@@ -771,7 +1064,17 @@ Umlagebetrag ist der Anteil an den umlagefähigen Kosten, der innerhalb eines Au
 
 2. Sicherung der Liquidität oder Solvenz von beaufsichtigten Unternehmen oder bedeutender Vermögenswerte von Kunden oder Anlegern.
 
+Ein besonders begründeter Fall im Sinne des Satzes 4 kann darüber hinaus insbesondere auch vorliegen, wenn
+
+1. bei späterer Bekanntgabe der Allgemeinverfügung deren Umgehung durch die Adressaten zu befürchten ist,
+
+2. abgestimmte Maßnahmen mehrerer europäischer Aufsichtsbehörden erforderlich sind und eine frühere Bekanntgabe vereinbart wurde oder
+
+3. eine frühere Bekanntgabe auf Grund europäischer Rechtsvorschriften erforderlich ist.
+
 (3) Falls die für eine elektronische Bekanntmachung notwendigen Systeme nicht verfügbar sein sollten, erfolgt die öffentliche Bekanntgabe abweichend von Absatz 2 Satz 2 durch die Bekanntmachung an der hierfür durch die Bundesanstalt bestimmten allgemein zugänglichen Stelle; Absatz 2 Satz 3 bis 6 gilt entsprechend.
+
+> (+++ § 17: Zur Geltung vgl. § 169 Abs. 4 Satz 1 VAG 2016 +++) (+++ § 17: Zur Anwendung vgl. § 62 Abs. 1 Satz 2 Nr. 7 VAG 2016 +++) (+++ § 17: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 9 KredWG +++) (+++ § 17: Zur Geltung vgl. § 53b Abs. 3 Satz 2 KredWG +++) (+++ § 17: Zur Anwendung vgl. § 39 Abs. 3 Satz 1 ZAG 2018 +++) (+++ § 17: Zur Anwendung vgl § 46 Abs. 3 ZKG +++)
 
 ## Sechster Abschnitt: Finanzierung gesonderter Aufgaben
 
@@ -850,6 +1153,8 @@ Die Kosten, die der Bundesanstalt durch die Wahrnehmung der Aufgaben nach § 108
 1. diejenigen Beschäftigten, die Mitglieder der Prüfstelle im Sinne des § 6 Absatz 1 Satz 1 Nummer 3 der Satzung des Deutsche Prüfstelle für Rechnungslegung DPR e. V. sind und
 
 2. andere Beschäftigte des Deutsche Prüfstelle für Rechnungslegung DPR e. V., die nicht in Nummer 1 genannt sind.
+
+Nicht als übergehende Beschäftigte im Sinne des Absatzes 1 sowie des Satzes 1 gelten Präsident und Vizepräsident der Prüfstelle sowie der Geschäftsführer des Deutsche Prüfstelle für Rechnungslegung DPR e. V.
 
 (3) Für die übergegangenen Beschäftigten nach Absatz 2 Satz 1 Nummer 1 gelten die bisherigen Arbeitsverträge mit folgenden Maßgaben fort:
 
@@ -933,7 +1238,11 @@ Die Kosten, die der Bundesanstalt durch die Wahrnehmung der Aufgaben nach § 108
 
 (4) Für die Umlagejahre 2014 und 2015 ist § 16k Absatz 2 in Verbindung mit § 16e mit folgenden Maßgaben anzuwenden:
 
-1. Die Kosten, die der Bundesanstalt durch die Inanspruchnahme von Beratungs-, Management- oder Unterstützungsleistungen in Ausführung von Artikel 1 des Beschlusses der Europäischen Zentralbank vom 4. Februar 2014 (ECB/2014/3) in Verbindung mit Artikel 33 Absatz 4 der Verordnung (EU) Nr. 1024/2013 des Rates vom 15. Oktober 2013 zur Übertragung besonderer Aufgaben im Zusammenhang mit der Aufsicht über Kreditinstitute auf die Europäische Zentralbank (ABl. L 287 vom 29.10.2013, S. 63) entstehen, werden innerhalb der Gruppe Kredit- und Finanzdienstleistungsinstitute gesondert ermittelt und nach Maßgabe des § 16f Absatz 1 Nummer 1, Absatz 2, 4 und 5 auf diejenigen Umlagepflichtigen dieser Gruppe verteilt, die a)nach vorgenanntem Beschluss geprüft oder in eine Prüfung einbezogen werden und,b)den im Anhang des Beschlusses der Europäischen Zentralbank aufgeführten deutschen Unternehmen zuzurechnen sind oder auf die Artikel 1 Absatz 3 des Beschlusses anzuwenden ist. nach vorgenanntem Beschluss geprüft oder in eine Prüfung einbezogen werden und, den im Anhang des Beschlusses der Europäischen Zentralbank aufgeführten deutschen Unternehmen zuzurechnen sind oder auf die Artikel 1 Absatz 3 des Beschlusses anzuwenden ist.
+1. Die Kosten, die der Bundesanstalt durch die Inanspruchnahme von Beratungs-, Management- oder Unterstützungsleistungen in Ausführung von Artikel 1 des Beschlusses der Europäischen Zentralbank vom 4. Februar 2014 (ECB/2014/3) in Verbindung mit Artikel 33 Absatz 4 der Verordnung (EU) Nr. 1024/2013 des Rates vom 15. Oktober 2013 zur Übertragung besonderer Aufgaben im Zusammenhang mit der Aufsicht über Kreditinstitute auf die Europäische Zentralbank (ABl. L 287 vom 29.10.2013, S. 63) entstehen, werden innerhalb der Gruppe Kredit- und Finanzdienstleistungsinstitute gesondert ermittelt und nach Maßgabe des § 16f Absatz 1 Nummer 1, Absatz 2, 4 und 5 auf diejenigen Umlagepflichtigen dieser Gruppe verteilt, die
+
+a) nach vorgenanntem Beschluss geprüft oder in eine Prüfung einbezogen werden und,
+
+b) den im Anhang des Beschlusses der Europäischen Zentralbank aufgeführten deutschen Unternehmen zuzurechnen sind oder auf die Artikel 1 Absatz 3 des Beschlusses anzuwenden ist.
 
 2. Der nach Nummer 1 ermittelte Betrag ist dem Betrag hinzuzurechnen, der nach § 16k Absatz 2 in Verbindung mit § 16e ohne die in Nummer 1 genannten Kosten ermittelt wird.
 
@@ -957,7 +1266,7 @@ Die Kosten, die der Bundesanstalt durch die Wahrnehmung der Aufgaben nach § 108
 
 (14) § 16e Absatz 1 und § 16f Absatz 1 in der ab dem 10. November 2021 geltenden Fassung sind erstmals auf die Umlageabrechnung 2021 und die Umlagevorauszahlung 2022 anzuwenden.
 
-(15) § 16e Absatz 1 und 4, § 16f Absatz 2 Satz 1 Nummer 1 und Absatz 4 Satz 2 sowie § 16g Absatz 1 Nummer 1 Buchstabe d sind erstmals auf das Umlagejahr 2024 anzuwenden.
+(15) § 16e Absatz 1 und 4, § 16f Absatz 2 Satz 1 Nummer 1 und Absatz 4 Satz 2 sowie § 16g Absatz 1 Nummer 1 Buchstabe d in der ab dem 30. Dezember 2023 geltenden Fassung sind erstmals auf das Umlagejahr 2024 anzuwenden.
 
 (16) § 16e Absatz 1 und 4, § 16f Absatz 2 Satz 1 Nummer 1 Buchstabe c und die §§ 16g, 16h, 16j, 16k und 16l sind in der ab dem 1. Juli 2024 geltenden Fassung erstmals auf das Umlagejahr 2024 anzuwenden.
 

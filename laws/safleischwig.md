@@ -20,6 +20,8 @@ Ziele des Gesetzes sind die Sicherung von Rechten und Ansprüchen der Arbeitnehm
 
 2. juristische Personen oder rechtsfähige Personengesellschaften sind, deren Mitglieder oder Gesellschafter ausschließlich Unternehmer im Sinne des Satzes 2 Nummer 1 sind.
 
+Bei der Bestimmung der Anzahl der in der Regel tätigen Personen nach Satz 2 sind auch die bei Nachunternehmern tätigen Arbeitnehmerinnen und Arbeitnehmer, Leiharbeitnehmerinnen und Leiharbeitnehmer sowie Selbstständige mitzuzählen. Nicht berücksichtigt werden bei der Bestimmung der Anzahl der in der Regel tätigen Personen nach Satz 2 solche Personen, die ausschließlich mit dem Verkauf und damit in unmittelbarem Zusammenhang stehenden Tätigkeiten befasst sind, sowie Auszubildende in der Ausbildung zur Fachverkäuferin oder zum Fachverkäufer im Lebensmittelhandwerk mit Schwerpunkt Fleischwirtschaft.
+
 ### § 3 — Haftung für Sozialversicherungsbeiträge
 
 (1) § 28e Absatz 3a, Absatz 3b Satz 1, Absatz 3c Satz 1, Absatz 3e, Absatz 3f Satz 1 und 2 und Absatz 4 des Vierten Buches Sozialgesetzbuch gilt für Unternehmer der Fleischwirtschaft, die andere Unternehmer mit Tätigkeiten des Schlachtens oder der Fleischverarbeitung im Sinne des § 6 Absatz 9 Satz 2 bis 4 des Arbeitnehmer-Entsendegesetzes beauftragen, mit der Maßgabe entsprechend, dass der Nachweis entsprechend § 28e Absatz 3b Satz 1 des Vierten Buches Sozialgesetzbuch ausschließlich durch eine Unbedenklichkeitsbescheinigung der zuständigen Einzugsstelle für den Nachunternehmer oder den von diesem beauftragten Verleiher entsprechend § 28e Absatz 3f Satz 1 und 2 des Vierten Buches Sozialgesetzbuch erbracht werden kann.
@@ -59,6 +61,8 @@ Ziele des Gesetzes sind die Sicherung von Rechten und Ansprüchen der Arbeitnehm
 (3) Inhaber ist, wer über die Nutzung der Betriebsmittel und den Einsatz des Personals entscheidet. Wenn aufgrund der räumlichen oder funktionalen Einbindung des Betriebes in eine übergreifende Organisation die Arbeitsabläufe in dem Betrieb inhaltlich oder zeitlich im Wesentlichen vorgegeben sind, ist Inhaber, wer die übergreifende Organisation führt.
 
 (4) Eine übergreifende Organisation ist ein überbetrieblicher, nicht notwendig räumlich zusammenhängender Produktionsverbund, in dem ein Unternehmer die Arbeitsabläufe im Bereich der Schlachtung einschließlich der Zerlegung von Schlachtkörpern oder im Bereich der Fleischverarbeitung inhaltlich oder zeitlich im Wesentlichen vorgibt.
+
+> § 6a Abs. 2 Satz 1 Var. 1 u. Satz 2: IdF d. Art. 2 Nr. 5 G v. 22.12.2020 I 3334 mit dem GG vereinbar gem. BVerfGE v. 27.1.2026 (1 BvR 2637/21)
 
 ### § 6b — Prüfung und Befugnisse der Behörden der Zollverwaltung
 
@@ -103,6 +107,8 @@ Ziele des Gesetzes sind die Sicherung von Rechten und Ansprüchen der Arbeitnehm
 1. in den Fällen der Absätze 1 und 2 Nummer 2 bis 6 die Behörden der Zollverwaltung jeweils für ihren Geschäftsbereich und
 
 2. in den Fällen des Absatzes 2 Nummer 1 der Versicherungsträger.
+
+> § 7 Abs. 2 Nr. 4 u. 5 u. Abs. 3: IdF d. Art. 2 Nr. 6 G v. 22.12.2020 I 3334 mit dem GG vereinbar gem. BVerfGE v. 27.1.2026 (1 BvR 2637/21)
 
 ### § 8 — Evaluation
 

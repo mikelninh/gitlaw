@@ -2,7 +2,8 @@
 
 **Abkürzung:** WehrbBTG
 **Ausfertigungsdatum:** 1957-06-26
-**Stand:** Neugefasst durch Bek. v. 16.6.1982 I 677;
+**Stand:** zuletzt geändert Art. 17 G v. 22.12.2023 I Nr. 414
+**Hinweis:** Neugefasst durch Bek. v. 16.6.1982 I 677;
 
 ---
 
@@ -86,8 +87,7 @@ Die Justiz- und Verwaltungsbehörden des Bundes und der Länder sind verpflichte
 
 Der Bundestag wählt in geheimer Wahl mit der Mehrheit seiner Mitglieder den Wehrbeauftragten. Vorschlagsberechtigt sind der Verteidigungsausschuß, die Fraktionen und so viele Abgeordnete, wie nach der Geschäftsordnung der Stärke einer Fraktion entsprechen. Eine Aussprache findet nicht statt.
 
-### § 14 — Wählbarkeit, Amtsdauer, Verbot einer anderen Berufsausübung, Eid,
-Befreiung vom Wehrdienst
+### § 14 — Wählbarkeit, Amtsdauer, Verbot einer anderen Berufsausübung, Eid, Befreiung vom Wehrdienst
 
 (1) Zum Wehrbeauftragten ist jeder/jede Deutsche wählbar, der/die das Wahlrecht zum Bundestag besitzt und das 35. Lebensjahr vollendet hat.
 
@@ -99,8 +99,7 @@ Befreiung vom Wehrdienst
 
 (5) Der Wehrbeauftragte ist für die Dauer seines Amtes vom Wehrdienst befreit.
 
-### § 15 — Rechtsstellung des Wehrbeauftragten, Beginn und Beendigung des
-Amtsverhältnisses
+### § 15 — Rechtsstellung des Wehrbeauftragten, Beginn und Beendigung des Amtsverhältnisses
 
 (1) Der Wehrbeauftragte steht nach Maßgabe dieses Gesetzes in einem öffentlich-rechtlichen Amtsverhältnis. Der Präsident des Bundestages ernennt den Gewählten.
 

@@ -58,6 +58,8 @@
 
 3. Leitungssysteme oder Komponenten, die an die Plattform oder die Bohrungen angeschlossen sind.
 
+Angebundene Einrichtungen nach Satz 1 sind nur solche, die sich bei ihrem bestimmungsgemäßen Gebrauch innerhalb der Sicherheitszone befinden, sofern in der Verordnung nichts anderes bestimmt ist.
+
 (11) „Bohrung“ ist ein Bohrloch mitsamt der dazugehörigen Verrohrung, der Zementation, der Komplettierung und den übertägigen Absperreinrichtungen. Das Bohrloch wird von der Erdoberfläche aus zur Aufsuchung und Gewinnung von Bodenschätzen abgeteuft. Erdoberfläche ist auch der Meeresgrund und der Grund der Seewasserstraßen im Sinne des Bundeswasserstraßengesetzes in der Fassung der Bekanntmachung vom 23. Mai 2007 (BGBl. I S. 962; 2008 I S. 1980), das zuletzt durch Artikel 6 des Gesetzes vom 5. Juli 2016 (BGBl. I S. 1578) geändert worden ist.
 
 (12) „Hilfsbohrungen“ sind Bohrungen, die sekundären oder tertiären Fördermaßnahmen dienen oder die zur sonstigen Einleitung von bei der Gewinnung oder Aufbereitung anfallenden Stoffen in den Untergrund bestimmt sind.
@@ -105,6 +107,8 @@
 1. das im Zusammenhang mit der Aufsuchung, Gewinnung und Aufbereitung von Bodenschätzen anfällt oder
 
 2. das aus ölhaltigem Niederschlagswasser besteht.
+
+Er darf dieses Abwasser nur in das Meer einleiten, wenn es nach dem Stand der Technik behandelt wurde. Der Ölgehalt des behandelten Abwassers darf bei der Einleitung in die Ostsee nicht mehr als 15 Milligramm je Liter, im Übrigen nicht mehr als 30 Milligramm je Liter betragen. Kann die Anforderung nach Satz 3 für eine Einleitung in die Ostsee trotz Behandlung des Abwassers nach dem Stand der Technik nicht eingehalten werden, kann die zuständige Behörde einen höheren Ölgehalt von bis zu 30 Milligramm je Liter zulassen. Einzelheiten regeln das Übereinkommen zum Schutz der Meeresumwelt des Nordostatlantiks vom 22. September 1992 (BGBl. 1994 II S. 1360) und das Helsinki-Übereinkommen vom 9. April 1992 (BGBl. 1994 II S. 1397) in der jeweils geltenden Fassung.
 
 (3) Der Unternehmer darf Abwasser aus sanitären Einrichtungen, Küchen und Speiseräumen nur in das Meer einleiten, wenn es nach dem Stand der Technik gereinigt wurde. Bei der Reinigung müssen mindestens 90 Prozent der organischen Inhaltsstoffe abgebaut werden. Zurückgehaltene Feststoffe müssen an Land entsorgt werden. Einzuleitendes Abwasser darf nicht gechlort werden.
 
@@ -158,6 +162,8 @@ Der Unternehmer hat Bohrungen, die für eine Nutzung nicht in Betracht kommen od
 
 2. so herzurichten, dass der Meeresgrund wieder als natürlicher Lebensraum zur Verfügung steht;
 
+§ 55 Absatz 2 Satz 1 Nummer 3 des Bundesberggesetzes vom 13. August 1980 (BGBl. I S. 1310) in der jeweils geltenden Fassung bleibt unberührt.
+
 > (+++ Kapitel 1 (§§ 1 bis 39): Zur Anwendung vgl. § 69 Abs. 1 +++)
 
 ### § 9 — Maßnahmen bei der Gewinnung von Lockersedimenten
@@ -172,6 +178,8 @@ Der Unternehmer hat Bohrungen, die für eine Nutzung nicht in Betracht kommen od
 
 ### § 10 — Schifffahrtszeichen, Kennzeichnung für Luftfahrt, Anzeigepflicht
 
+(1) Der Unternehmer hat Plattformen zur Gewährleistung der Sicherheit des Schiffsverkehrs mit den erforderlichen Schifffahrtszeichen zu kennzeichnen und deren ordnungsgemäßen Betrieb sicherzustellen. Maßgebend für die Kennzeichnung ist die Empfehlung O-139 des Internationalen Verbandes der Seezeichenverwaltungen (IALA) vom 4. Dezember 2008 in der Fassung vom 13. Dezember 2013.
+
 (2) Der Unternehmer hat Ankertonnen, Bojen und sonstige Schwimmer, die im Zusammenhang mit einer Plattform ausgebracht sind und die im Fall ihres Vertreibens wegen ihrer Größe und Bauart eine Gefahr für die Schifffahrt darstellen, so zu kennzeichnen, dass sie bei Tag und Nacht gut sichtbar sind. Gesunkene oder unkontrolliert treibende Gegenstände, die eine Beeinträchtigung oder Gefährdung der Sicherheit und Leichtigkeit des Schiffsverkehrs darstellen, hat er unverzüglich zu kennzeichnen.
 
 (3) Der Unternehmer hat Bohrungen außerhalb von Plattformen so herzurichten und zu bezeichnen, dass die Sicherheit des Schiffsverkehrs gewährleistet ist. Maßgebend für die Bezeichnung ist die Seeschifffahrtsstraßen-Ordnung in der Fassung der Bekanntmachung vom 22. Oktober 1998 (BGBl. I S. 3209; 1999 I S. 193) in der jeweils geltenden Fassung.
@@ -185,6 +193,8 @@ Der Unternehmer hat Bohrungen, die für eine Nutzung nicht in Betracht kommen od
 2. neue Plattformen möglichst vier Wochen vor Beginn der Errichtung zur Veröffentlichung im Luftfahrthandbuch anzuzeigen; der Anzeige sind Angaben zur geographischen Position und Höhe der Plattform beizufügen.
 
 (6) Der Unternehmer hat die Schifffahrtszeichen und die Hinderniskennzeichnung für die Luftfahrt in betriebssicherem Zustand zu halten. Für die Aufrechterhaltung ihrer Energieversorgung hat er eine unabhängige Not-Energiequelle zur Verfügung zu stellen, die selbsttätig die Versorgung bei Ausfall der für den Normalbetrieb benutzten Energiequelle übernimmt. Bei regelmäßig mit Personen besetzten Plattformen hat der Unternehmer dafür zu sorgen, dass Funktionsstörungen der Schifffahrts- und Hinderniskennzeichnung und Störungen ihrer Stromversorgung in den Kontrollräumen der Plattform akustisch oder optisch angezeigt werden.
+
+Abrufbar unter http://www.iala-aism.org/products/publications/1507091219/marking-of-man-made-offshore-structures-139.
 
 > (+++ Kapitel 1 (§§ 1 bis 39): Zur Anwendung vgl. § 69 Abs. 1 +++)
 
@@ -264,6 +274,8 @@ Hubschrauberflugplätze auf ortsfesten Plattformen müssen den Anforderungen der
 
 (4) In dem Betrieb und der zugehörigen Landbasis hat der Unternehmer Listen zu führen, in denen die Zahl und die Namen der auf jeder Plattform anwesenden Personen enthalten sind.
 
+> (+++ Kapitel 1 (§§ 1 bis 39): Zur Anwendung vgl. § 69 Abs. 1 +++) (+++ § 17 Abs. 3: Zur Anwendung vgl. § 3 Abs. 3 +++)
+
 ### § 18 — Vorkehrungen zur Ersten Hilfe
 
 Der Unternehmer hat die Anforderungen nach § 11 Absatz 1 Nummer 4 und Anhang 1 Nummer 5 der Allgemeinen Bundesbergverordnung zu beachten und dabei dafür zu sorgen, dass:
@@ -296,6 +308,8 @@ Der Unternehmer hat die Anforderungen nach § 11 Absatz 1 Nummer 4 und Anhang 1 
 
 4. einen Nachweis über die innerbetriebliche Sicherstellung der Einhaltung aller Maßnahmen zum Schutz der Sicherheit und Gesundheit der Beschäftigten.
 
+§ 3 Absatz 1 Satz 2 der Allgemeinen Bundesbergverordnung ist anzuwenden.
+
 > (+++ Kapitel 1 (§§ 1 bis 39): Zur Anwendung vgl. § 69 Abs. 1 +++)
 
 ### § 20 — Sprachliche Verständigung
@@ -313,6 +327,8 @@ Der Unternehmer hat den Beschäftigten
 1. für Arbeiten, bei denen eine Durchnässung von Kleidung und Schuhwerk nicht auf andere Weise vermieden werden kann, wasserdichte Kleidung und wasserdichtes Schuhwerk zur Verfügung zu stellen und
 
 2. für Arbeiten, die überwiegend einen Aufenthalt im Freien erfordern, bei kaltem Wetter warme Zusatzkleidung zur Verfügung zu stellen.
+
+§ 18 der Allgemeinen Bundesbergverordnung bleibt unberührt.
 
 > (+++ Kapitel 1 (§§ 1 bis 39): Zur Anwendung vgl. § 69 Abs. 1 +++)
 
@@ -352,9 +368,23 @@ Der Unternehmer hat den Beschäftigten
 
 1. in Unterkünften, die der ständigen Unterbringung von Beschäftigten dienen, Speise- und Aufenthaltsräume eingerichtet sind, die jeweils für die Hälfte der in den Unterkünften unterzubringenden Personen Platz bieten, wobei für Raucher gesonderte Plätze zu schaffen sind,
 
-2. Räume und Sacheinrichtungen für die Zubereitung, die Aufbewahrung und die Aushändigung von Speisen a)in einem Zustand gehalten werden, der die Speisen nicht nachteilig beeinflusst,b)nicht für andere Zwecke benutzt werden,c)nicht mit See- und Brauchwasseranschlüssen versehen sind, und in einem Zustand gehalten werden, der die Speisen nicht nachteilig beeinflusst, nicht für andere Zwecke benutzt werden, nicht mit See- und Brauchwasseranschlüssen versehen sind, und
+2. Räume und Sacheinrichtungen für die Zubereitung, die Aufbewahrung und die Aushändigung von Speisen
 
-3. in Schlafräumen a)jeweils höchstens zwei Personen untergebracht werden,b)jeder Person eine Bodenfläche, einschließlich der möblierten, von mindestens sechs Quadratmetern zur Verfügung steht, auf die die der Person anteilig zur Verfügung stehende Fläche einer mit dem Schlafraum verbundenen Sanitärzelle angerechnet werden darf, undc)jeder dort untergebrachten Person ausreichend Platz zur Aufbewahrung ihrer Kleider zur Verfügung steht. jeweils höchstens zwei Personen untergebracht werden, jeder Person eine Bodenfläche, einschließlich der möblierten, von mindestens sechs Quadratmetern zur Verfügung steht, auf die die der Person anteilig zur Verfügung stehende Fläche einer mit dem Schlafraum verbundenen Sanitärzelle angerechnet werden darf, und jeder dort untergebrachten Person ausreichend Platz zur Aufbewahrung ihrer Kleider zur Verfügung steht.
+a) in einem Zustand gehalten werden, der die Speisen nicht nachteilig beeinflusst,
+
+b) nicht für andere Zwecke benutzt werden,
+
+c) nicht mit See- und Brauchwasseranschlüssen versehen sind, und
+
+3. in Schlafräumen
+
+a) jeweils höchstens zwei Personen untergebracht werden,
+
+b) jeder Person eine Bodenfläche, einschließlich der möblierten, von mindestens sechs Quadratmetern zur Verfügung steht, auf die die der Person anteilig zur Verfügung stehende Fläche einer mit dem Schlafraum verbundenen Sanitärzelle angerechnet werden darf, und
+
+c) jeder dort untergebrachten Person ausreichend Platz zur Aufbewahrung ihrer Kleider zur Verfügung steht.
+
+Abweichend von Satz 1 Nummer 3 Buchstabe a darf der Unternehmer mit Zustimmung der zuständigen Behörde für Arbeiten von kurzer Dauer je Schlafraum bis zu vier Personen unterbringen. Die Länge von Gängen ohne zweiten Ausgang in Unterkünften soll 7 Meter nicht überschreiten.
 
 (6) Für die Anforderungen an Sanitäreinrichtungen in der Nähe des Arbeitsplatzes hat der Unternehmer die Regelungen nach Anhang 1 Nummer 9.2 bis 9.2.3 der Allgemeinen Bundesbergverordnung zu beachten. Ergänzend sind folgende Anforderungen zu beachten:
 
@@ -363,6 +393,8 @@ Der Unternehmer hat den Beschäftigten
 2. zum Reinigen der Arbeitskleidung muss eine Vorrichtung zur Verfügung stehen und
 
 3. Zapfstellen für Wasser, das keine Trinkwasserqualität besitzt, müssen als solche gekennzeichnet sein.
+
+Auf Plattformen, auf denen in der Regel weniger als neun Beschäftigte ständig anwesend sind, kann abweichend von Satz 2 Nummer 1 auf getrennt eingerichtete Toiletten-, Wasch- und Umkleideräume für weibliche und männliche Beschäftigte verzichtet werden, wenn eine zeitlich getrennte Nutzung sichergestellt ist; dabei ist ein unmittelbarer Zugang zwischen Wasch- und Umkleideräumen erforderlich.
 
 > (+++ Kapitel 1 (§§ 1 bis 39): Zur Anwendung vgl. § 69 Abs. 1 +++)
 
@@ -420,6 +452,8 @@ Der Unternehmer hat den Beschäftigten
 
 11. für jede Tauchausrüstung, die eine Energieversorgung erfordert, eine von der Hauptenergieversorgung unabhängige Notenergiequelle vorhanden ist, die ausreicht, um bei Ausfall der Hauptenergieversorgung die sichere Beendigung des Tauchganges zu ermöglichen und den Betrieb der hierfür erforderlichen Einrichtungen aufrechtzuerhalten.
 
+Beim Austauchen sind die Austauchtabellen der Unfallverhütungsvorschrift Taucherarbeiten (DGUV Vorschrift 40) vom 1. Oktober 1979 in der Fassung vom 1. Januar 2012 anzuwenden; andere Austauchtabellen können nur nach Genehmigung des zuständigen Unfallversicherungsträgers angewandt werden.
+
 (2) Beim Tauchen mit schlauchversorgten Tauchgeräten hat der Unternehmer zudem dafür zu sorgen, dass
 
 1. beim Einsatz von schlauchversorgten Leichttauchgeräten geeignete Auftriebshilfen und Rettungsgeräte zur Verfügung stehen und
@@ -429,6 +463,8 @@ Der Unternehmer hat den Beschäftigten
 (3) Autonome Tauchgeräte dürfen beim Tauchen im Offshore-Bereich nicht verwendet werden.
 
 (4) Das Arbeiten in Unterwasserdruckkammern und der Einsatz solcher Kammern als Unterwasserbasen bei Taucherarbeiten bedürfen der Genehmigung der zuständigen Behörde. Die Verwendung anderer Atemgase als Druckluft bedarf der Genehmigung des zuständigen Trägers der gesetzlichen Unfallversicherung.
+
+Abrufbar unter http://publikationen.dguv.de/dguv/udt_dguv_main.aspx?QPX=TUlEPSZDSUQ9MTAwMTM=.
 
 > (+++ Kapitel 1 (§§ 1 bis 39): Zur Anwendung vgl. § 69 Abs. 1 +++)
 
@@ -472,6 +508,8 @@ Der Unternehmer hat den Beschäftigten
 
 10. den Namen des Taucheinsatzleiters.
 
+Die Angaben sind vom Taucheinsatzleiter abzuzeichnen und nach Beendigung der Taucherarbeiten mindestens zwei Jahre aufzubewahren. Der Taucher hat die Bescheinigungen über seine Aus- und Fortbildung und über seine ärztlichen Untersuchungen zusammen mit dem Taucherdienstbuch vorzuhalten.
+
 (5) Theoretische und praktische Unterweisungen von Signalpersonen und Taucherhelfern sind schriftlich zu dokumentieren und von diesen aufzubewahren.
 
 (6) Pläne für Unterwasserarbeiten, Tauchpläne, Tauchdienstbücher und die Dokumente nach Absatz 5 sind der zuständigen Behörde auf Verlangen vorzulegen.
@@ -493,6 +531,8 @@ Der Unternehmer hat den Beschäftigten
 1. in explosionsgefährdeten Bereichen Kontrollmessungen ergeben haben, dass keine explosionsfähige Atmosphäre vorhanden ist und
 
 2. in brandgefährdeten Bereichen Vorkehrungen gegen die Entstehung von Bränden getroffen worden sind.
+
+Der Unternehmer hat die Arbeiten und die zu treffenden Sicherheitsvorkehrungen nach Art und Umfang zuvor schriftlich oder elektronisch festzulegen und ständig zu überwachen.
 
 (6) Besteht bei außergewöhnlichen Stör- oder Schadensfällen die Gefahr, dass explosionsfähige Atmosphäre auch außerhalb der festgelegten explosionsgefährdeten Bereiche entsteht oder sich dorthin ausbreitet, so haben die Beschäftigten im gefährdeten Bereich alle Elemente der Plattform und alle anderen Einrichtungen, von denen Zündgefahren ausgehen können, unverzüglich außer Betrieb zu nehmen oder zu entfernen. Das Rauchen und jeglicher Umgang mit offenem Feuer sind sofort einzustellen. Zur Überwachung auf explosionsfähige Atmosphäre muss der Unternehmer Handmessgeräte zur Verfügung stellen.
 
@@ -523,6 +563,8 @@ Der Unternehmer hat den Beschäftigten
 1. Ablegestationen und Sammelpunkte gegen Wärme und Rauch und, soweit möglich, gegen Explosionswirkungen geschützt sind und
 
 2. die Fluchtwege zu und von den Ablegestationen und Sammelpunkten stets benutzbar sind.
+
+Die Maßnahmen müssen den Beschäftigten über einen ausreichend langen Zeitraum Schutz bieten und eine sichere Evakuierung, Flucht und Rettung ermöglichen. Die Anforderungen an Fluchtwege, Notausgänge, Rettungs- und Fluchteinrichtungen nach Anhang 1 Nummer 2 und 3 der Allgemeinen Bundesbergverordnung bleiben unberührt.
 
 (2) Sammelpunkte und Ablegestationen müssen von den Unterkünften und Arbeitsbereichen aus leicht zugänglich sein. Ein Sammelpunkt oder eine Ablegestation je Plattform ist mit einer Fernbedienung zur Steuerung der in § 13 Absatz 3 der Allgemeinen Bundesbergverordnung aufgeführten Systeme und mit einem System zur Kommunikation mit Küsten- und Notdienststellen zu versehen, wenn dies nach dem Ergebnis der Beurteilung von Gefahren nach § 3 Absatz 1 Satz 5 Nummer 1 der Allgemeinen Bundesbergverordnung oder nach § 19 Absatz 2 Satz 1 Nummer 1 und 2 erforderlich ist.
 
@@ -556,6 +598,8 @@ Der Unternehmer hat den Beschäftigten
 
 2. die erforderliche Fachkunde entsprechend § 9 des Sprengstoffgesetzes in der Fassung der Bekanntmachung vom 10. September 2002 (BGBl. I S. 3518) in der jeweils geltenden Fassung besitzen.
 
+Sprengberechtigte dürfen sich beim Umgang mit Sprengstoffen und Zündmitteln von anderen Personen helfen lassen, soweit ein Sprengberechtigter ständig anwesend ist und die Arbeiten überwacht.
+
 (3) Rauchen, offenes Feuer und offenes Licht sind beim Umgang mit Sprengstoffen und Zündmitteln verboten. Beim Umgang mit Sprengstoffen und Zündmitteln ist sicherzustellen, dass Sprengstoffe und Zündmittel nicht unbeabsichtigt gezündet werden können. Sind bei Sprengarbeiten Maßnahmen zur Sicherheit des Schiffsverkehrs erforderlich, ist Ort und Zeit der Sprengung mindestens 24 Stunden vorher der zuständigen Behörde und dem zuständigen Wasser- und Schifffahrtsamt anzuzeigen.
 
 (4) Sprengladungen im Bohrloch dürfen nur elektrisch gezündet werden; andere Verfahren bedürfen der Genehmigung durch die zuständige Behörde. In einem Bohrloch, in dem Sprengladungen gezündet worden sind, darf nach dem Auftreten von Versagern nur weitergebohrt werden, wenn mit den Bohrungen keine Gefahr verbunden ist.
@@ -586,6 +630,8 @@ Der Unternehmer hat den Beschäftigten
 
 3. an den Orten des beabsichtigten ortsveränderlichen Einsatzes die erforderlichen Ausrüstungen vorhanden und die Strahlenschutzmaßnahmen getroffen sind, damit die Schutzvorschriften des Strahlenschutzgesetzes und der Strahlenschutzverordnung vom 29. November 2018 (BGBl. I S. 2034, 2036) eingehalten werden.
 
+Die Genehmigung und die weiteren Unterlagen nach Satz 1 können ohne deutsche Übersetzung vorgelegt werden, wenn die zuständige Behörde auf eine Übersetzung verzichtet.
+
 (3) In den Fällen des Absatzes 1 Satz 3 und 4 kann die zuständige Behörde den ortsveränderlichen Einsatz untersagen, wenn
 
 1. Tatsachen vorliegen, aus denen sich Bedenken gegen die Zuverlässigkeit des Antragstellers oder des Strahlenschutzbeauftragten ergeben,
@@ -610,7 +656,11 @@ Der Unternehmer hat den Beschäftigten
 
 (3) Beim Niederbringen der Bohrungen hat der Unternehmer dafür zu sorgen, dass
 
-1. der Bohrlochkopf ausgerüstet ist a)mit Absperreinrichtungen, die im Falle eines Ausbruchs den Abschluss des Bohrlochs bei eingebautem und ausgebautem Bohrstrang gewährleisten, undb)mit absperrbaren Anschlüssen, durch die Gase oder Flüssigkeiten aus der Bohrung abgelassen oder in die Bohrung eingepumpt werden können, und mit Absperreinrichtungen, die im Falle eines Ausbruchs den Abschluss des Bohrlochs bei eingebautem und ausgebautem Bohrstrang gewährleisten, und mit absperrbaren Anschlüssen, durch die Gase oder Flüssigkeiten aus der Bohrung abgelassen oder in die Bohrung eingepumpt werden können, und
+1. der Bohrlochkopf ausgerüstet ist
+
+a) mit Absperreinrichtungen, die im Falle eines Ausbruchs den Abschluss des Bohrlochs bei eingebautem und ausgebautem Bohrstrang gewährleisten, und
+
+b) mit absperrbaren Anschlüssen, durch die Gase oder Flüssigkeiten aus der Bohrung abgelassen oder in die Bohrung eingepumpt werden können, und
 
 2. in sicherer Entfernung vom Bohrloch an gut zugänglicher Stelle eine mit dem Bohrlochkopf verbundene und nach dem höchsten zu erwartenden Kopfdruck auszulegende Druckentlastungseinrichtung vorhanden ist, mit der Gase und Flüssigkeiten aus dem Bohrloch gefahrlos abgeleitet werden können.
 
@@ -657,6 +707,8 @@ Der Unternehmer hat den Beschäftigten
 5. die Ergebnisse der Erkundung der zuständigen Behörde mitzuteilen.
 
 (3) Auf Bohrungen, die nicht der Aufsuchung oder Gewinnung von Erdöl oder Erdgas dienen, ist § 49 Absatz 3 und 4 entsprechend anzuwenden.
+
+> (+++ Kapitel 1 (§§ 1 bis 39): Zur Anwendung vgl. § 69 Abs. 1 +++) (+++ § 32 Abs. 1 bis 3: Zur Anwendung vgl. § 34 Abs. 2 +++)
 
 ### § 33 — Bohrungen zur Gewinnung von Erdöl und Erdgas
 
@@ -750,6 +802,8 @@ Der Unternehmer hat den Beschäftigten
 
 (2) Der Unternehmer hat den Beschäftigten die Betriebsanweisungen, soweit sie davon betroffen sind, in der Verkehrssprache und erforderlichenfalls in weiteren Sprachen auszuhändigen und die Beschäftigten erforderlichenfalls auf ihre Aufgaben bezogen zu unterweisen. Er hat die Betriebsanweisungen darüber hinaus an geeigneter Stelle im Betrieb auszuhängen oder zur Einsicht auszulegen.
 
+> (+++ Kapitel 1 (§§ 1 bis 39): Zur Anwendung vgl. § 69 Abs. 1 +++) (+++ § 37 Abs. 2: Zur Anwendung vgl. § 3 Abs. 3 +++)
+
 ### § 38 — Bereithaltungs- und Aufbewahrungspflichten für Unterlagen
 
 (1) Der Unternehmer hat die für den Betrieb und die Überwachung der Plattformen und der anderen Einrichtungen erforderlichen Unterlagen und Aufzeichnungen
@@ -759,6 +813,8 @@ Der Unternehmer hat den Beschäftigten
 2. übersichtlich und geordnet bereitzuhalten und
 
 3. den verantwortlichen Personen und den mit der Bedienung, Überwachung oder unabhängigen Überprüfung betrauten Personen im jeweils erforderlichen Umfang zur Kenntnis zu bringen und zugänglich zu machen.
+
+Weitergehende Pflichten zur Verteilung von Betriebsanweisungen nach § 37 Absatz 2 und von internen Notfallplänen nach § 48 Absatz 9 bleiben unberührt.
 
 (2) Zu den erforderlichen Unterlagen und Aufzeichnungen nach Absatz 1 zählen insbesondere
 
@@ -784,6 +840,8 @@ Der Unternehmer hat den Beschäftigten
 
 (3) Die Unterlagen nach Absatz 2 Nummer 1 bis 5, 9 und 10 sind mindestens für den Zeitraum ihrer Gültigkeit, alle anderen Unterlagen mindestens drei Jahre ab dem Zeitpunkt ihrer Erstellung aufzubewahren, soweit sich nicht aus dieser Verordnung oder anderen Rechtsvorschriften etwas anderes ergibt.
 
+> (+++ Kapitel 1 (§§ 1 bis 39): Zur Anwendung vgl. § 69 Abs. 1 +++) (+++ § 38 Abs. 3: Zur Anwendung vgl. § 49 Abs. 4 +++)
+
 ### § 39 — Anzeige von besonderen Ereignissen und Unfällen
 
 (1) Der Unternehmer hat der zuständigen Behörde unverzüglich Folgendes anzuzeigen:
@@ -792,7 +850,25 @@ Der Unternehmer hat den Beschäftigten
 
 2. unmittelbare ernste Gefahren,
 
-3. andere Unfälle oder Ereignisse folgender Art: a)Explosionen, Brände, Öl- oder Gasausbrüche, Bohrlocheinbrüche, das Freiwerden größerer Mengen gefährlicher, insbesondere wassergefährdender Stoffe und vergleichbare Ereignisse,b)Störungen oder Schäden, die eine Gefahr sind für: aa)die Sicherheit der Plattform und der angebundenen Einrichtungen,bb)die Reinhaltung des Meeres,cc)die eine Plattform bezeichnenden Schifffahrtszeichen oderdd)die Sicherheit von Tauchgeräten, Druckkammern und Atemgasversorgungsanlagen,c)Unfälle und Gesundheitsgefährdungen bei Taucherarbeiten, Auftreten von Tauchererkrankungen und notwendige Druckkammerbehandlungen oderd)Unfälle und Gefahren für Personen und Sachen beim Umgang mit explosionsgefährlichen Stoffen und radioaktiven Stoffen, die nach § 30 oder nach Teil 2 des Strahlenschutzgesetzes eingesetzt werden, sowie den Verlust oder den Fund solcher Stoffe. Explosionen, Brände, Öl- oder Gasausbrüche, Bohrlocheinbrüche, das Freiwerden größerer Mengen gefährlicher, insbesondere wassergefährdender Stoffe und vergleichbare Ereignisse, Störungen oder Schäden, die eine Gefahr sind für: aa)die Sicherheit der Plattform und der angebundenen Einrichtungen,bb)die Reinhaltung des Meeres,cc)die eine Plattform bezeichnenden Schifffahrtszeichen oderdd)die Sicherheit von Tauchgeräten, Druckkammern und Atemgasversorgungsanlagen, die Sicherheit der Plattform und der angebundenen Einrichtungen, die Reinhaltung des Meeres, die eine Plattform bezeichnenden Schifffahrtszeichen oder die Sicherheit von Tauchgeräten, Druckkammern und Atemgasversorgungsanlagen, Unfälle und Gesundheitsgefährdungen bei Taucherarbeiten, Auftreten von Tauchererkrankungen und notwendige Druckkammerbehandlungen oder Unfälle und Gefahren für Personen und Sachen beim Umgang mit explosionsgefährlichen Stoffen und radioaktiven Stoffen, die nach § 30 oder nach Teil 2 des Strahlenschutzgesetzes eingesetzt werden, sowie den Verlust oder den Fund solcher Stoffe.
+3. andere Unfälle oder Ereignisse folgender Art:
+
+a) Explosionen, Brände, Öl- oder Gasausbrüche, Bohrlocheinbrüche, das Freiwerden größerer Mengen gefährlicher, insbesondere wassergefährdender Stoffe und vergleichbare Ereignisse,
+
+b) Störungen oder Schäden, die eine Gefahr sind für:
+
+aa) die Sicherheit der Plattform und der angebundenen Einrichtungen,
+
+bb) die Reinhaltung des Meeres,
+
+cc) die eine Plattform bezeichnenden Schifffahrtszeichen oder
+
+dd) die Sicherheit von Tauchgeräten, Druckkammern und Atemgasversorgungsanlagen,
+
+c) Unfälle und Gesundheitsgefährdungen bei Taucherarbeiten, Auftreten von Tauchererkrankungen und notwendige Druckkammerbehandlungen oder
+
+d) Unfälle und Gefahren für Personen und Sachen beim Umgang mit explosionsgefährlichen Stoffen und radioaktiven Stoffen, die nach § 30 oder nach Teil 2 des Strahlenschutzgesetzes eingesetzt werden, sowie den Verlust oder den Fund solcher Stoffe.
+
+Bei der Anzeige sind die Umstände, insbesondere die Ursache, die Auswirkungen auf die Umwelt und die übrigen schweren Folgen des Ereignisses, zu beschreiben, soweit sie bekannt oder durch zumutbare Untersuchungen ermittelbar sind. § 74 Absatz 3 des Bundesberggesetzes bleibt unberührt.
 
 (2) Der Unternehmer hat in den folgenden Fällen zusätzlich unverzüglich folgende Stellen zu unterrichten:
 
@@ -801,6 +877,8 @@ Der Unternehmer hat den Beschäftigten
 2. in den Fällen des Absatzes 1 Satz 1 Nummer 3 Buchstabe b Doppelbuchstabe cc die zuständige Verkehrszentrale und
 
 3. in Fällen, in denen ein Umweltschaden oder eine unmittelbare Gefahr eines Umweltschadens vorliegt, die nach § 4 des Umweltschadensgesetzes zuständige Behörde.
+
+> (+++ Kapitel 1 (§§ 1 bis 39): Zur Anwendung vgl. § 69 Abs. 1 +++) (+++ § 39 Abs. 1: Zur Anwendung vgl. § 64 Abs. 1 +++)
 
 ## Abschnitt 1: Anforderungen an das Risikomanagement und den Betriebsplan; unabhängige Überprüfung
 
@@ -828,23 +906,45 @@ Der Unternehmer hat den Beschäftigten
 
 (3) Der Unternehmer hat im Fall eines schweren Unfalls alle geeigneten Maßnahmen zu ergreifen, um dessen Folgen für die menschliche Gesundheit und die Umwelt zu begrenzen.
 
+> (+++ Kapitel 2 (§§ 40 bis 67): Zur Anwendung vgl. § 69 Abs. 2 +++) (+++ § 40 Abs. 1 u. 2: Zur Anwendung vgl. § 72 +++)
+
 ### § 41 — Prüfung der Leistungsfähigkeit; Nachweispflicht
 
 (1) Ein Betriebsplan nach § 52 Absatz 1 des Bundesberggesetzes für Offshore-Erdöl- und -Erdgasaktivitäten ist nur zuzulassen wenn,
 
-1. der Antragsteller nachweist, dass er ausreichend Vorsorge getroffen hat, um seinen gesetzlichen Verpflichtungen nachkommen zu können, die infolge seiner bergbaulichen Tätigkeit innerhalb und außerhalb des Hoheitsgebietes der Bundesrepublik Deutschland entstehen können und sich beziehen auf a)den Ersatz von Schäden,b)das Tragen von Kosten für Vermeidungs-, Schadensbegrenzungs- und Sanierungsmaßnahmen undc)den Ersatz von Kosten der Ersatzvornahme für Gefahrenabwehr- und Wiedernutzbarmachungsmaßnahmen, und den Ersatz von Schäden, das Tragen von Kosten für Vermeidungs-, Schadensbegrenzungs- und Sanierungsmaßnahmen und den Ersatz von Kosten der Ersatzvornahme für Gefahrenabwehr- und Wiedernutzbarmachungsmaßnahmen, und
+1. der Antragsteller nachweist, dass er ausreichend Vorsorge getroffen hat, um seinen gesetzlichen Verpflichtungen nachkommen zu können, die infolge seiner bergbaulichen Tätigkeit innerhalb und außerhalb des Hoheitsgebietes der Bundesrepublik Deutschland entstehen können und sich beziehen auf
+
+a) den Ersatz von Schäden,
+
+b) das Tragen von Kosten für Vermeidungs-, Schadensbegrenzungs- und Sanierungsmaßnahmen und
+
+c) den Ersatz von Kosten der Ersatzvornahme für Gefahrenabwehr- und Wiedernutzbarmachungsmaßnahmen, und
 
 2. der Antragsteller glaubhaft macht, dass er über ausreichende finanzielle und technische Mittel verfügt, um alle Maßnahmen, die für wirksame Notfalleinsatzmaßnahmen zur Vermeidung und Schadensbegrenzung auch bei schweren Unfällen und für anschließende Sanierungsmaßnahmen erforderlich sind, unmittelbar aufnehmen und ohne Unterbrechung fortführen zu können; bei der Beurteilung der Frage, welche Mittel erforderlich sind, sind die internen Notfalleinsatzpläne nach § 48 und die externen Notfalleinsatzpläne nach § 65 zu berücksichtigen.
+
+Der Nachweis der Vorsorge nach Satz 1 Nummer 1 kann, soweit er sich auf den Ersatz von Bergschäden nach § 114 Absatz 1 des Bundesberggesetzes bezieht, auch durch den Nachweis einer Ausfallhaftung durch andere Unternehmer im Sinne des § 122 Absatz 1 Nummer 2 des Bundesberggesetzes gewährleistet werden, sofern der Antragsteller selbst eine solche Ausfallhaftung für andere Unternehmen übernimmt.
 
 (2) Bei der Bewertung der Vorsorge nach Absatz 1 Satz 1 Nummer 1 und der technischen und finanziellen Mittel nach Absatz 1 Satz 1 Nummer 2 sind insbesondere zu berücksichtigen:
 
 1. die Risiken, die Gefahren und die sonstigen für die Bewertung relevanten Informationen in Bezug auf das Gebiet, auf das sich der Antrag auf Zulassung eines Betriebsplans erstreckt; zu den sonstigen relevanten Informationen zählen auch die in § 45c Absatz 1 Satz 2 Nummer 3 des Wasserhaushaltsgesetzes genannten Kosten einer Verschlechterung des Zustandes der Meeresgewässer,
 
-2. die Umweltgefahren für Meeres- und Küstengebiete, insbesondere für a)Ökosysteme, die, wie Salzsümpfe, Salzwiesen oder Seegraswiesen, für die Anpassung an den Klimawandel und dessen Eindämmung eine wichtige Rolle spielen,b)Meeresschutzgebiete, wie die besonderen Schutzgebiete im Sinne der Richtlinie 92/43/EWG des Rates vom 21. Mai 1992 zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen (ABl. L 206 vom 22.7.1992, S. 7), die zuletzt durch die Richtlinie 2013/17/EU (ABl. L 158 vom 10.6.2013, S. 193) geändert worden ist,c)besondere Schutzgebiete im Sinne der Richtlinie 2009/147/EG des Europäischen Parlaments und des Rates vom 30. November 2009 über die Erhaltung der wildlebenden Vogelarten (ABl. L 20 vom 26.1.2010, S. 7), die zuletzt durch die Richtlinie 2013/17/EU (ABl. L 158 vom 10.6.2013, S. 193) geändert worden ist,d)die geschützten Meeresgebiete, die von der Europäischen Union oder den betroffenen Mitgliedstaaten im Rahmen internationaler oder regionaler Übereinkünfte, denen sie als Vertragspartei angehört oder als Vertragsparteien angehören, vereinbart wurden, unde)Nationalparks im Sinne von § 24 des Bundesnaturschutzgesetzes vom 29. Juli 2009 (BGBl. I S. 2542), das zuletzt durch Artikel 421 der Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist, Ökosysteme, die, wie Salzsümpfe, Salzwiesen oder Seegraswiesen, für die Anpassung an den Klimawandel und dessen Eindämmung eine wichtige Rolle spielen, Meeresschutzgebiete, wie die besonderen Schutzgebiete im Sinne der Richtlinie 92/43/EWG des Rates vom 21. Mai 1992 zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen (ABl. L 206 vom 22.7.1992, S. 7), die zuletzt durch die Richtlinie 2013/17/EU (ABl. L 158 vom 10.6.2013, S. 193) geändert worden ist, besondere Schutzgebiete im Sinne der Richtlinie 2009/147/EG des Europäischen Parlaments und des Rates vom 30. November 2009 über die Erhaltung der wildlebenden Vogelarten (ABl. L 20 vom 26.1.2010, S. 7), die zuletzt durch die Richtlinie 2013/17/EU (ABl. L 158 vom 10.6.2013, S. 193) geändert worden ist, die geschützten Meeresgebiete, die von der Europäischen Union oder den betroffenen Mitgliedstaaten im Rahmen internationaler oder regionaler Übereinkünfte, denen sie als Vertragspartei angehört oder als Vertragsparteien angehören, vereinbart wurden, und Nationalparks im Sinne von § 24 des Bundesnaturschutzgesetzes vom 29. Juli 2009 (BGBl. I S. 2542), das zuletzt durch Artikel 421 der Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist,
+2. die Umweltgefahren für Meeres- und Küstengebiete, insbesondere für
+
+a) Ökosysteme, die, wie Salzsümpfe, Salzwiesen oder Seegraswiesen, für die Anpassung an den Klimawandel und dessen Eindämmung eine wichtige Rolle spielen,
+
+b) Meeresschutzgebiete, wie die besonderen Schutzgebiete im Sinne der Richtlinie 92/43/EWG des Rates vom 21. Mai 1992 zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen (ABl. L 206 vom 22.7.1992, S. 7), die zuletzt durch die Richtlinie 2013/17/EU (ABl. L 158 vom 10.6.2013, S. 193) geändert worden ist,
+
+c) besondere Schutzgebiete im Sinne der Richtlinie 2009/147/EG des Europäischen Parlaments und des Rates vom 30. November 2009 über die Erhaltung der wildlebenden Vogelarten (ABl. L 20 vom 26.1.2010, S. 7), die zuletzt durch die Richtlinie 2013/17/EU (ABl. L 158 vom 10.6.2013, S. 193) geändert worden ist,
+
+d) die geschützten Meeresgebiete, die von der Europäischen Union oder den betroffenen Mitgliedstaaten im Rahmen internationaler oder regionaler Übereinkünfte, denen sie als Vertragspartei angehört oder als Vertragsparteien angehören, vereinbart wurden, und
+
+e) Nationalparks im Sinne von § 24 des Bundesnaturschutzgesetzes vom 29. Juli 2009 (BGBl. I S. 2542), das zuletzt durch Artikel 421 der Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist,
 
 3. das jeweilige Stadium der Offshore-Erdöl- und -Erdgasaktivitäten und
 
 4. im Hinblick auf Absatz 1 Satz 1 Nummer 2 darüber hinaus die Sicherheits- und Umweltschutzbilanz des Antragstellers, insbesondere auch in Bezug auf schwere Unfälle.
+
+> (+++ Kapitel 2 (§§ 40 bis 67): Zur Anwendung vgl. § 69 Abs. 2 +++) (+++ § 41: Zur Anwendung vgl. § 72 +++)
 
 ### § 42 — Anforderungen an den Betriebsplan
 
@@ -866,6 +966,8 @@ Der Unternehmer hat den Beschäftigten
 
 (4) Sofern eine Offshore-Erdöl- oder -Erdgasaktivität durch einen Betriebsplan zugelassen ist, der die Anforderungen des Absatzes 1 erfüllt, können die Unterlagen in den Fällen des Absatzes 1 Nummer 2 bis 5 auch im Rahmen von Sonderbetriebsplänen nach § 52 Absatz 2 Nummer 2 des Bundesberggesetzes vorgelegt werden.
 
+> (+++ Kapitel 2 (§§ 40 bis 67): Zur Anwendung vgl. § 69 Abs. 2 +++) (+++ § 42: Zur Anwendung vgl. § 72 +++)
+
 ### § 43 — Bericht über ernste Gefahren
 
 (1) Der Unternehmer hat einen Bericht über ernste Gefahren für Plattformen und angebundene Einrichtungen zu erstellen und diesen regelmäßig, spätestens bei der Vorlage eines neuen Betriebsplans und insbesondere bei Änderungen der Grundlage, auf der der ursprüngliche Bericht zugelassen wurde, einschließlich physischen Änderungen, neuen Erkenntnissen, neuen Techniken oder Änderungen am Betriebsmanagement, oder bei Abbau einer Plattform zu aktualisieren. Der Bericht enthält
@@ -882,9 +984,13 @@ Der Unternehmer hat den Beschäftigten
 
 6. gegebenenfalls die Information zu einer wesentlichen Änderung oder eines Abbaus einer Plattform nach Anlage 1 Nummer 6.
 
+Die zuständige Behörde kann anordnen, dass der Bericht oder Teile des Berichts auch Einrichtungen außerhalb der Sicherheitszone zu umfassen haben, sofern dies zur Gewährleistung der Sicherheit der Offshore-Erdöl- und -Erdgasaktivitäten erforderlich ist.
+
 (2) Für den Bericht über ernste Gefahren für Plattformen, die anderen Offshore-Erdöl- und -Erdgasaktivitäten als der Förderung dienen, ist Absatz 1 mit der Maßgabe anzuwenden, dass der Bericht anstelle der Informationen nach Anlage 1 Nummer 2 die Informationen nach Anlage 1 Nummer 3 enthält.
 
 (3) Die Vertreter der Arbeitnehmer werden in den wesentlichen Phasen der Erstellung des Berichts angehört.
+
+> (+++ Kapitel 2 (§§ 40 bis 67): Zur Anwendung vgl. § 69 Abs. 2 +++) (+++ § 43: Zur Anwendung vgl. § 72 +++)
 
 ### § 44 — Unternehmenskonzept zur Verhütung schwerer Unfälle
 
@@ -897,6 +1003,8 @@ Der Unternehmer hat den Beschäftigten
 (4) Der Unternehmer hat für das Unternehmenskonzept sämtliche möglichen Szenarien schwerer Unfälle umfassend und systematisch zu ermitteln. Dabei sind auch Szenarien für schwere Unfälle zu berücksichtigen, die nur mit geringer Wahrscheinlichkeit eintreten können oder deren Eintrittswahrscheinlichkeit sich nicht genau abschätzen lässt.
 
 (5) Der Unternehmer hat sicherzustellen, dass das Unternehmenskonzept tatsächlich umgesetzt wird. Hierzu hat er insbesondere geeignete Überwachungsregelungen einzuführen.
+
+> (+++ Kapitel 2 (§§ 40 bis 67): Zur Anwendung vgl. § 69 Abs. 2 +++) (+++ § 44: Zur Anwendung vgl. § 72 +++)
 
 ### § 45 — Sicherheits- und Umweltmanagementsystem
 
@@ -916,13 +1024,41 @@ Der Unternehmer hat den Beschäftigten
 
 (4) Der Unternehmer hat geeignete technische Mittel oder Verfahren einzusetzen, um die Zuverlässigkeit der Datenerfassung und die Aufzeichnung der relevanten Daten zu fördern und etwaige Manipulationen an den Daten zu verhindern.
 
+> (+++ Kapitel 2 (§§ 40 bis 67): Zur Anwendung vgl. § 69 Abs. 2 +++) (+++ § 45: Zur Anwendung vgl. § 72 +++)
+
 ### § 46 — Systeme zur unabhängigen Überprüfung
 
 (1) Der Unternehmer hat Systeme zur unabhängigen Überprüfung zu erstellen und diese Systeme zu beschreiben für
 
 1. Plattformen einschließlich ihrer sicherheits- und umweltkritischen Elemente, die in der Risikobewertung für die Plattform ermittelt wurden und
 
-2. die folgenden Einrichtungen und Geräte, soweit sie nicht bereits in dem System für die Plattform erfasst sind: a)elektrische Anlagen und Betriebsmittel in explosionsgefährdeten Bereichen,b)Dampfkesselanlagen, Verdichter und Druckbehälter,c)Rettungsmittel, Feuerlöscheinrichtungen, Atemschutz- und Wiederbelebungsgeräte, Ausrüstungen für Taucherarbeiten und Arbeiten in Unterwasserdruckkammern,d)Bohranlagen einschließlich Bohrlochkonstruktion, Bohrungsarbeiten und Bohrlochkontrollmaßnahmen, die auch Gegenstand der Mitteilung über Bohrungsarbeiten sind,e)Krane und andere kraftbetriebene Hebezeuge,f)Einrichtungen zur Lagerung brennbarer oder wassergefährdender Flüssigkeiten und zur Reinigung von Bohrklein sowie von Abwässern aus sanitären Einrichtungen und Speiseräumen,g)Rohrleitungen für gefährliche Gase oder Flüssigkeiten,h)Transit-Rohrleitungen,i)Werkzeuge und Vorrichtungen zum Verschrauben und Abfangen von Gestänge und Rohren,j)Absperreinrichtungen sowie Druckentlastungseinrichtungen an niederzubringenden Bohrungen,k)Bohrlochverschlüsse, Einrichtungen zur Druckbehandlung sowie die übrigen Sicherheitseinrichtungen an Gewinnungsbohrungen oder Hilfsbohrungen sowiel)andere Einrichtungen, die mit den unter den Buchstaben a bis k aufgeführten nach Art und Bedeutung für die Sicherheit vergleichbar sind.Die Systeme zur unabhängigen Überprüfung sind bei einer Förderplattform vor Fertigstellung der Auslegung und bei einer Bohrplattform vor Aufnahme des Betriebs einzurichten. elektrische Anlagen und Betriebsmittel in explosionsgefährdeten Bereichen, Dampfkesselanlagen, Verdichter und Druckbehälter, Rettungsmittel, Feuerlöscheinrichtungen, Atemschutz- und Wiederbelebungsgeräte, Ausrüstungen für Taucherarbeiten und Arbeiten in Unterwasserdruckkammern, Bohranlagen einschließlich Bohrlochkonstruktion, Bohrungsarbeiten und Bohrlochkontrollmaßnahmen, die auch Gegenstand der Mitteilung über Bohrungsarbeiten sind, Krane und andere kraftbetriebene Hebezeuge, Einrichtungen zur Lagerung brennbarer oder wassergefährdender Flüssigkeiten und zur Reinigung von Bohrklein sowie von Abwässern aus sanitären Einrichtungen und Speiseräumen, Rohrleitungen für gefährliche Gase oder Flüssigkeiten, Transit-Rohrleitungen, Werkzeuge und Vorrichtungen zum Verschrauben und Abfangen von Gestänge und Rohren, Absperreinrichtungen sowie Druckentlastungseinrichtungen an niederzubringenden Bohrungen, Bohrlochverschlüsse, Einrichtungen zur Druckbehandlung sowie die übrigen Sicherheitseinrichtungen an Gewinnungsbohrungen oder Hilfsbohrungen sowie andere Einrichtungen, die mit den unter den Buchstaben a bis k aufgeführten nach Art und Bedeutung für die Sicherheit vergleichbar sind.
+2. die folgenden Einrichtungen und Geräte, soweit sie nicht bereits in dem System für die Plattform erfasst sind:
+
+a) elektrische Anlagen und Betriebsmittel in explosionsgefährdeten Bereichen,
+
+b) Dampfkesselanlagen, Verdichter und Druckbehälter,
+
+c) Rettungsmittel, Feuerlöscheinrichtungen, Atemschutz- und Wiederbelebungsgeräte, Ausrüstungen für Taucherarbeiten und Arbeiten in Unterwasserdruckkammern,
+
+d) Bohranlagen einschließlich Bohrlochkonstruktion, Bohrungsarbeiten und Bohrlochkontrollmaßnahmen, die auch Gegenstand der Mitteilung über Bohrungsarbeiten sind,
+
+e) Krane und andere kraftbetriebene Hebezeuge,
+
+f) Einrichtungen zur Lagerung brennbarer oder wassergefährdender Flüssigkeiten und zur Reinigung von Bohrklein sowie von Abwässern aus sanitären Einrichtungen und Speiseräumen,
+
+g) Rohrleitungen für gefährliche Gase oder Flüssigkeiten,
+
+h) Transit-Rohrleitungen,
+
+i) Werkzeuge und Vorrichtungen zum Verschrauben und Abfangen von Gestänge und Rohren,
+
+j) Absperreinrichtungen sowie Druckentlastungseinrichtungen an niederzubringenden Bohrungen,
+
+k) Bohrlochverschlüsse, Einrichtungen zur Druckbehandlung sowie die übrigen Sicherheitseinrichtungen an Gewinnungsbohrungen oder Hilfsbohrungen sowie
+
+l) andere Einrichtungen, die mit den unter den Buchstaben a bis k aufgeführten nach Art und Bedeutung für die Sicherheit vergleichbar sind.
+
+Die Systeme zur unabhängigen Überprüfung sind bei einer Förderplattform vor Fertigstellung der Auslegung und bei einer Bohrplattform vor Aufnahme des Betriebs einzurichten.
 
 (2) Die Beschreibung der Systeme zur unabhängigen Überprüfung nach Absatz 1 umfasst die Informationen nach Anlage 1 Nummer 5.
 
@@ -935,6 +1071,8 @@ Der Unternehmer hat den Beschäftigten
 (4) Die Haftung des Unternehmers für das ordnungsgemäße und sichere Funktionieren der Plattformen, der anderen Einrichtungen und der Geräte, die Gegenstand der Überprüfung sind, bleibt von den Ergebnissen der unabhängigen Überprüfung unberührt.
 
 (5) Der Unternehmer hat die Sachverständigen, die nach § 47 Absatz 3 die unabhängige Überprüfung durchführen, an der Planung und Vorbereitung einer wesentlichen Änderung der Systeme der unabhängigen Prüfung zu beteiligen.
+
+> (+++ Kapitel 2 (§§ 40 bis 67): Zur Anwendung vgl. § 69 Abs. 2 +++) (+++ § 46: Zur Anwendung vgl. § 72 +++)
 
 ### § 47 — Durchführung der unabhängigen Überprüfung
 
@@ -962,6 +1100,8 @@ Der Unternehmer hat den Beschäftigten
 
 (9) Der Sachverständige hat die Befugnis, Einsicht in sämtliche Dokumente und Betriebsanweisungen zu nehmen.
 
+> (+++ Kapitel 2 (§§ 40 bis 67): Zur Anwendung vgl. § 69 Abs. 2 +++) (+++ § 47: Zur Anwendung vgl. § 72 +++)
+
 ### § 48 — Interner Notfalleinsatzplan
 
 (1) Der Unternehmer hat einen internen Notfalleinsatzplan nach Anlage 1 Nummer 10 zu erstellen für die Plattform, angebundenen Einrichtungen und, sofern sich der Bericht über ernste Gefahren nach § 43 Absatz 1 Satz 3 auf diese zu erstrecken hat, für andere Einrichtungen. Dabei hat er die nach Anlage 1 Nummer 2.5 vorgenommene Risikobewertung in Bezug auf schwere Unfälle, die bei der Erstellung des Berichts über ernste Gefahren vorgenommen wird, und das Sicherheits- und Gesundheitsschutzdokument nach § 3 der Allgemeinen Bundesbergverordnung und nach § 19 zu berücksichtigen. Der interne Notfalleinsatzplan schließt eine Analyse der Wirksamkeit von Notfallmaßnahmen bei Öl- oder Gasunfällen nach Anlage 1 Nummer 2.5 ein.
@@ -986,6 +1126,8 @@ Der Unternehmer hat den Beschäftigten
 
 (9) Der Unternehmer hat den internen Notfalleinsatzplan in der Verkehrssprache und erforderlichenfalls in weiteren Sprachen auf der Plattform an geeigneter Stelle zur Einsichtnahme auszuhängen und allen Beschäftigten eine Kurzfassung in der Verkehrssprache und erforderlichenfalls in weiteren Sprachen auszuhändigen.
 
+> (+++ Kapitel 2 (§§ 40 bis 67): Zur Anwendung vgl. § 69 Abs. 2 +++) (+++ § 48: Zur Anwendung vgl. § 72 +++)
+
 ### § 49 — Mitteilung und Berichte über Bohrungsarbeiten
 
 (1) Vor Beginn von Bohrungsarbeiten hat der Unternehmer eine Mitteilung über Bohrungsarbeiten zu erstellen. Diese enthält
@@ -1006,11 +1148,17 @@ Der Unternehmer hat den Beschäftigten
 
 2. bei allen anderen Bohrungen mindestens ein Jahr über den Zeitpunkt ihrer vollständigen Verfüllung hinaus aufzubewahren.
 
+Für die Aufbewahrung von Mitteilungen über Bohrungsarbeiten ist § 38 Absatz 3 anzuwenden.
+
+> (+++ Kapitel 2 (§§ 40 bis 67): Zur Anwendung vgl. § 69 Abs. 2 +++) (+++ § 49: Zur Anwendung vgl. § 72 +++) (+++ § 49 Abs. 3 u. 4: Zur Anwendung vgl. § 32 Abs. 3 +++)
+
 ### § 50 — Mitteilung über den kombinierten Betrieb
 
 (1) Der Unternehmer hat eine Mitteilung über den kombinierten Betrieb nach Anlage 1 Nummer 7 zu erstellen. Sind an einem kombinierten Betrieb mehrere Unternehmer beteiligt, so haben sie die Mitteilung gemeinsam zu erstellen.
 
 (2) Der Unternehmer, der die Mitteilung vorgelegt hat, hat die zuständige Behörde unverzüglich über alle Änderungen der Grundlage, auf der die ursprüngliche Mitteilung erstellt wurde, einschließlich physischer Änderungen, dem Austausch einer Plattform oder angebundenen Einrichtung, neuer Erkenntnisse, neuer Techniken oder Änderungen am Betriebsmanagement, zu unterrichten. Die zuständige Behörde prüft die Änderungen und ergreift erforderlichenfalls geeignete Maßnahmen.
+
+> (+++ Kapitel 2 (§§ 40 bis 67): Zur Anwendung vgl. § 69 Abs. 2 +++) (+++ § 50: Zur Anwendung vgl. § 72 +++)
 
 ### § 51 — Mitteilung über die Standortverlegung
 
@@ -1019,6 +1167,8 @@ Der Unternehmer hat den Beschäftigten
 (2) Der Unternehmer ist verpflichtet, der zuständigen Behörde die Mitteilung so frühzeitig zu übermitteln, dass er die Stellungnahme der zuständigen Behörde hierzu bei der Ausarbeitung des Berichts über ernste Gefahren umfassend berücksichtigen kann.
 
 (3) Über wesentliche Änderungen, die vor Einreichung des Berichts über ernste Gefahren Auswirkungen auf die Mitteilung über die Standortverlegung haben, hat der Unternehmer die zuständige Behörde unverzüglich in Kenntnis zu setzen.
+
+> (+++ Kapitel 2 (§§ 40 bis 67): Zur Anwendung vgl. § 69 Abs. 2 +++) (+++ § 51: Zur Anwendung vgl. § 72 +++)
 
 ### § 52 — Rohrleitungen
 
@@ -1032,7 +1182,15 @@ Der Unternehmer hat den Beschäftigten
 
 4. mit einem Lecküberwachungssystem ausgerüstet sind, wenn sie der Beförderung von flüssigen Stoffen dienen,
 
-5. mit Vorrichtungen ausgerüstet sind, die a)den Betriebsdruck in den Rohrleitungen messen und anzeigen,b)ein Überschreiten des zulässigen Betriebsdruckes verhindern, wenn die Rohrleitungen unter innerem Überdruck stehen,c)verhindern, dass sich der Druck in den Rohrleitungen beim Übergang auf Behälter oder andere Rohrleitungen mit niedrigeren Druckstufen auswirken kann, undd)ölhaltige, brennbare oder wassergefährdende Flüssigkeiten auffangen, die aus Molchschleusen oder anderen Betriebseinrichtungen austreten können, und den Betriebsdruck in den Rohrleitungen messen und anzeigen, ein Überschreiten des zulässigen Betriebsdruckes verhindern, wenn die Rohrleitungen unter innerem Überdruck stehen, verhindern, dass sich der Druck in den Rohrleitungen beim Übergang auf Behälter oder andere Rohrleitungen mit niedrigeren Druckstufen auswirken kann, und ölhaltige, brennbare oder wassergefährdende Flüssigkeiten auffangen, die aus Molchschleusen oder anderen Betriebseinrichtungen austreten können, und
+5. mit Vorrichtungen ausgerüstet sind, die
+
+a) den Betriebsdruck in den Rohrleitungen messen und anzeigen,
+
+b) ein Überschreiten des zulässigen Betriebsdruckes verhindern, wenn die Rohrleitungen unter innerem Überdruck stehen,
+
+c) verhindern, dass sich der Druck in den Rohrleitungen beim Übergang auf Behälter oder andere Rohrleitungen mit niedrigeren Druckstufen auswirken kann, und
+
+d) ölhaltige, brennbare oder wassergefährdende Flüssigkeiten auffangen, die aus Molchschleusen oder anderen Betriebseinrichtungen austreten können, und
 
 6. mit Rückschlagventilen oder anderen Absperreinrichtungen ausgerüstet sind, die den Rückfluss oder den Zufluss aus Leitungen, die unmittelbar mit Bohrungen nach § 33 oder nach § 34 verbunden sind, bei einem Bruch der Bohrlochverschlüsse oder der mit solchen Bohrungen unmittelbar verbundenen Betriebseinrichtungen selbsttätig unterbrechen.
 
@@ -1068,13 +1226,23 @@ Der Unternehmer hat den Beschäftigten
 
 3. bei einer Plattform, die der Gewinnung von Erdöl oder Erdgas dient, eine Konstruktionsmitteilung nach Anlage 1 Nummer 1 vorgelegt wurde, und
 
-4. bei einer beweglichen Plattform ein Sicherheitszeugnis der zuständigen Behörde des Flaggenstaates oder einer vom Flaggenstaat anerkannten Organisation vorgelegt wird, aus dem sich die Übereinstimmung mit den folgenden von der Internationalen Seeschifffahrts-Organisation (IMO) angenommen Vorschriften ergibt: a)für Plattformen, deren Kiellegung vor dem 1. Januar 2012 erfolgt ist oder die sich zu diesem Zeitpunkt in einem entsprechenden Bauzustand befanden: Code für den Bau und die Ausrüstung beweglicher Offshore-Bohrplattformen, angenommen am 19. Oktober 1989 (MODU-Code 89, Entschließung A.649(16)), der zuletzt durch die am 21. Juni 2013 angenommenen Änderungen MSC.357(92) und MSC.358(92) (VkBl. 2014 S. 387 und 389) geändert wurde,b)für Plattformen, deren Kiellegung am oder nach dem 1. Januar 2012 erfolgt oder die sich zu diesem Zeitpunkt in einem entsprechenden Bauzustand befinden: Code für den Bau und die Ausrüstung beweglicher Offshore-Bohrplattformen, angenommen am 2. Dezember 2009 (MODU-Code 2009, Entschließung A.1023(26), VkBl. 2011 S. 747, Sonderdruck B 8150), der zuletzt durch die am 21. Juni 2013 angenommenen Änderungen MSC.359(92) (VkBl. 2014 S. 387 und S. 290) geändert wurde. für Plattformen, deren Kiellegung vor dem 1. Januar 2012 erfolgt ist oder die sich zu diesem Zeitpunkt in einem entsprechenden Bauzustand befanden: Code für den Bau und die Ausrüstung beweglicher Offshore-Bohrplattformen, angenommen am 19. Oktober 1989 (MODU-Code 89, Entschließung A.649(16)), der zuletzt durch die am 21. Juni 2013 angenommenen Änderungen MSC.357(92) und MSC.358(92) (VkBl. 2014 S. 387 und 389) geändert wurde, für Plattformen, deren Kiellegung am oder nach dem 1. Januar 2012 erfolgt oder die sich zu diesem Zeitpunkt in einem entsprechenden Bauzustand befinden: Code für den Bau und die Ausrüstung beweglicher Offshore-Bohrplattformen, angenommen am 2. Dezember 2009 (MODU-Code 2009, Entschließung A.1023(26), VkBl. 2011 S. 747, Sonderdruck B 8150), der zuletzt durch die am 21. Juni 2013 angenommenen Änderungen MSC.359(92) (VkBl. 2014 S. 387 und S. 290) geändert wurde.
+4. bei einer beweglichen Plattform ein Sicherheitszeugnis der zuständigen Behörde des Flaggenstaates oder einer vom Flaggenstaat anerkannten Organisation vorgelegt wird, aus dem sich die Übereinstimmung mit den folgenden von der Internationalen Seeschifffahrts-Organisation (IMO) angenommen Vorschriften ergibt:
+
+a) für Plattformen, deren Kiellegung vor dem 1. Januar 2012 erfolgt ist oder die sich zu diesem Zeitpunkt in einem entsprechenden Bauzustand befanden: Code für den Bau und die Ausrüstung beweglicher Offshore-Bohrplattformen, angenommen am 19. Oktober 1989 (MODU-Code 89, Entschließung A.649(16)), der zuletzt durch die am 21. Juni 2013 angenommenen Änderungen MSC.357(92) und MSC.358(92) (VkBl. 2014 S. 387 und 389) geändert wurde,
+
+b) für Plattformen, deren Kiellegung am oder nach dem 1. Januar 2012 erfolgt oder die sich zu diesem Zeitpunkt in einem entsprechenden Bauzustand befinden: Code für den Bau und die Ausrüstung beweglicher Offshore-Bohrplattformen, angenommen am 2. Dezember 2009 (MODU-Code 2009, Entschließung A.1023(26), VkBl. 2011 S. 747, Sonderdruck B 8150), der zuletzt durch die am 21. Juni 2013 angenommenen Änderungen MSC.359(92) (VkBl. 2014 S. 387 und S. 290) geändert wurde.
+
+Abweichend von Satz 1 Nummer 4 kann, falls der Flaggenstaat kein Sicherheitszeugnis entsprechend dem MODU-Code ausstellt und keine Organisation anerkannt hat, die ein solches Zeugnis ausstellt, eine Bescheinigung der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation im Sinne des § 9 Absatz 6 Satz 1 der Schiffssicherheitsverordnung vom 18. September 1998 (BGBl. I S. 3013, 3023), die durch Artikel 2 der Verordnung vom 28. Juni 2016 (BGBl. I S. 1504) geändert worden ist, vorgelegt werden, mit der bestätigt wird, dass die Plattform einen Sicherheitsstandard einhält, der dem MODU-Code gleichwertig ist. Im Rahmen der nach Satz 1 Nummer 1 und 2 zu stellenden Anforderungen sind neben den Vorschriften dieser Verordnung und dem MODU-Code nach Satz 1 Nummer 4 insbesondere eventuelle Empfehlungen der Gruppe der für Offshore-Erdöl- und Erdgasaktivitäten zuständigen Behörden der Europäischen Union (EUOAG) zu berücksichtigen.
 
 (3) Die zuständige Behörde kann bei der Prüfung der im Rahmen des Genehmigungsantrages eingereichten Unterlagen einen anerkannten Sachverständigen hinzuziehen. Die hierfür entstehenden Kosten sind vom Antragsteller zu tragen.
 
 (4) Die zuständige Behörde hat im Rahmen der Genehmigung nach Absatz 1 Satz 1 oder getrennt hiervon eine Stellungnahme zur Angemessenheit der Konstruktionsmitteilung nach Absatz 2 Satz 1 Nummer 3 abzugeben. Maßgeblich sind dabei die in Absatz 2 Satz 2 genannten Vorschriften. Der Unternehmer hat der Stellungnahme der zuständigen Behörde zur Konstruktionsmitteilung im Bericht über ernste Gefahren nach Anlage 1 Nummer 2.2 Rechnung zu tragen.
 
 (5) Hat ein anderer Nordsee-Anliegerstaat, ein anderer Mitgliedstaat der Europäischen Union oder ein anderer Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum auf der Grundlage der Anforderungen nach Absatz 2 die Eignung und Verwendungsfähigkeit einer Plattform festgestellt, so gilt die Bescheinigung hierüber als Genehmigung im Sinne des Absatzes 1 Satz 1. Die Konstruktionsmitteilung nach Absatz 2 Satz 1 Nummer 3 ist gleichwohl vorzulegen und die zuständige Behörde hat hierzu eine Stellungnahme nach Absatz 4 abzugeben.
+
+Abrufbar unter http://euoag.jrc.ec.europa.eu/.
+
+> (+++ Kapitel 2 (§§ 40 bis 67): Zur Anwendung vgl. § 69 Abs. 2 +++) § 53 Abs. 2 Satz 3 Kursivdruck: Aufgrund offensichtlicher Unrichtigkeit wurde vor dem Wort "Erdgasaktivitäten" der überflüssige Bindestrich entfernt
 
 ### § 54 — Positionierung von Plattformen auf See
 
@@ -1126,6 +1294,8 @@ Der Unternehmer hat den Beschäftigten
 
 11. Brandschutzwände zur Abtrennung brandgefährdeter Bereiche.
 
+Die mit den Melde- und Schutzsystemen zusammenhängenden Notsysteme sind getrennt anzuordnen oder auf besondere Art soweit wie möglich vor Unfalleinflüssen zu schützen. Erforderlichenfalls sind diese Notsysteme so auszulegen, dass sie auch bei Ausfall eines Systems oder eines Teils des Systems weiterhin funktionieren.
+
 (3) Fernbedienungseinrichtungen nach § 13 Absatz 3 der Allgemeinen Bundesbergverordnung müssen über im Notfall einsatzbereite Kontrollstationen an geeigneten Stellen, erforderlichenfalls auch an sicheren Sammelpunkten und an Ablegestationen verfügen. Mit einer Fernbedienungseinrichtung oder mit vergleichbaren Sicherheitseinrichtungen müssen zusätzlich zu den Geräten und Anlagen nach § 13 Absatz 3 der Allgemeinen Bundesbergverordnung mindestens folgende Systeme ausgestattet sein:
 
 1. Belüftungssysteme,
@@ -1176,6 +1346,8 @@ Der Unternehmer hat den Beschäftigten
 
 (3) Die Beschäftigten müssen neben den Sicherheitsübungen nach Absatz 2 eine arbeitsplatzbezogene Schulung zur Rettung und zur Flucht nach Maßgabe der Ergebnisse der Beurteilung von Gefahren nach § 3 Absatz 1 Satz 5 Nummer 1 der Allgemeinen Bundesbergverordnung und nach § 19 Absatz 2 Satz 1 Nummer 1 und 2 erhalten. In diesen Schulungen sind die am jeweiligen Arbeitsplatz einsetzbaren Überlebenstechniken zu vermitteln.
 
+> (+++ Kapitel 2 (§§ 40 bis 67): Zur Anwendung vgl. § 69 Abs. 2 +++) (+++ § 58 Abs. 1: Zur Anwendung vgl. § 72 +++)
+
 ### § 59 — Notfallmaßnahmen
 
 (1) Der Unternehmer hat im Fall eines schweren Unfalls alle geeigneten Maßnahmen zu ergreifen, um eine Eskalation des schweren Unfalls zu verhindern und seine Folgen zu begrenzen. Er hat insbesondere unverzüglich die im internen Notfalleinsatzplan vorgesehenen Maßnahmen zu ergreifen, soweit sie der Situation angemessen sind.
@@ -1190,13 +1362,21 @@ Der Unternehmer hat den Beschäftigten
 
 ### § 60 — Leitfäden
 
+(1) Unternehmer, die Offshore-Erdöl- und Erdgasaktivitäten durchführen, haben Leitfäden zu bewährten Verfahren für die Beherrschung ernster Gefahren bei Aktivitäten für die gesamte Auslegungs- und Betriebsphase der Offshore-Erdöl- und Erdgasaktivitäten unter Berücksichtigung der in Anlage 4 genannten Aspekte zu erstellen und zu überarbeiten. Die Leitfäden können auch von den jeweiligen Unternehmensverbänden erstellt und überarbeitet werden. Die Erarbeitung hat auf der Grundlage eines Prioritätenplans zu erfolgen, der in Zusammenarbeit mit der zuständigen Behörde aufzustellen ist.
+
 (2) Bei der Erstellung und Überarbeitung der Leitfäden sind die Arbeitnehmervertreter und die zuständige Behörde einzubeziehen. Zu diesem Zwecke sind regelmäßige Treffen oder eine andere Form des regelmäßigen Austausches vorzusehen. Erfahrungen aus den anderen Mitgliedstaaten sind zu nutzen.
 
+> (+++ Kapitel 2 (§§ 40 bis 67): Zur Anwendung vgl. § 69 Abs. 2 +++) § 60 Abs. 1 Satz 1 Kursivdruck: Aufgrund offensichtlicher Unrichtigkeit wurde vor dem Wort "Erdgasaktivitäten" der überflüssige Bindestrich entfernt
+
 ### § 61 — Vertrauliche Meldung
+
+(1) Die Beschäftigten sowie andere im Betrieb eingesetzte Personen können der zuständigen Behörde Bedenken hinsichtlich der Sicherheit und des Umweltschutzes im Zusammenhang mit Offshore-Erdöl- und Erdgasaktivitäten vertraulich unter Wahrung der Anonymität melden. Sie haben zuvor zu prüfen, ob ein Gespräch mit dem Arbeitgeber als bessere Maßnahme in Betracht kommt. § 22 Satz 1 Nummer 2 der Allgemeinen Bundesbergverordnung bleibt unberührt.
 
 (2) Der Unternehmer hat seine Beschäftigten, die im Zusammenhang mit dem Betrieb beschäftigten Auftragnehmer und deren Beschäftigte über die Möglichkeit der vertraulichen Meldung zu informieren. Zudem ist in Schulungen und Bekanntmachungen auf die Möglichkeit einer vertraulichen Meldung hinzuweisen.
 
 (3) Die Kündigung oder Entlassung aus einem Dienst- oder Arbeitsverhältnis, die Versetzung an einen anderen Beschäftigungsort und sonstige berufliche Benachteiligungen einer Person aus dem Grund, dass diese sich mit einer vertraulichen Meldung an eine Behörde gewandt hat, sind unzulässig, wenn das Verhalten dieser Person nicht grob missbräuchlich gewesen ist.
+
+> (+++ Kapitel 2 (§§ 40 bis 67): Zur Anwendung vgl. § 69 Abs. 2 +++) § 61 Abs. 1 Satz 1 Kursivdruck: Aufgrund offensichtlicher Unrichtigkeit wurde vor dem Wort "Erdgasaktivitäten" der überflüssige Bindestrich entfernt
 
 ### § 62 — Informationsaustausch zwischen Unternehmer und Behörden
 
@@ -1208,13 +1388,23 @@ Der Unternehmer hat den Beschäftigten
 
 ### § 63 — Beförderungspflicht
 
+Der Unternehmer hat auf Verlangen der zuständigen Behörde Personen, die auf Weisung der zuständigen Behörde tätig sind, samt ihrer Ausrüstung zu und von Plattformen sowie zu und von Schiffen, die bei den Offshore-Erdöl- und Erdgasaktivitäten eingesetzt werden, zu befördern. Er hat diese Personen auch durch Unterbringung und Verpflegung zu unterstützen.
+
+> (+++ Kapitel 2 (§§ 40 bis 67): Zur Anwendung vgl. § 69 Abs. 2 +++) § 63 Satz 1 Kursivdruck: Aufgrund offensichtlicher Unrichtigkeit wurde vor dem Wort "Erdgasaktivitäten" der überflüssige Bindestrich entfernt
+
 ### § 64 — Bericht über Offshore-Erdöl- und -Erdgasaktivitäten außerhalb der Europäischen Union
 
+(1) Unternehmer, die ihren Sitz in der Bundesrepublik Deutschland haben und selbst oder über Tochterunternehmen Erdöl- und Erdgasaktivitäten auf See außerhalb der Europäischen Union durchführen, haben dem Bundesministerium für Wirtschaft und Energie auf Anfrage unverzüglich über die Umstände eines schweren Unfalls außerhalb der Europäischen Union zu unterrichten, wenn die Erdöl- oder Erdgasaktivität durch den Unternehmer oder deren Tochtergesellschaften oder auf dessen oder deren Rechnung durchgeführt worden ist. Hinsichtlich des Umfangs der Unterrichtung ist § 39 Absatz 1 entsprechend anzuwenden.
+
 (2) Diese Berichte werden innerhalb der Mitgliedstaaten der Europäischen Union ausgetauscht.
+
+> (+++ Kapitel 2 (§§ 40 bis 67): Zur Anwendung vgl. § 69 Abs. 2 +++) § 64 Abs. 1 Satz 1 Kursivdruck: Aufgrund offensichtlicher Unrichtigkeit wurde vor dem Wort "Erdgasaktivitäten" der überflüssige Bindestrich entfernt
 
 ## Abschnitt 4: Pflichten der Behörden
 
 ### § 65 — Externe Notfalleinsatzpläne und Notfallvorsorge
+
+(1) Die zuständige Behörde hat einen oder mehrere externe Notfalleinsatzpläne für die Plattformen oder angebundene Einrichtungen zu erstellen, die sich in ihrem Zuständigkeitsbereich befinden. Dabei hat sie das Havariekommando hinzuzuziehen, soweit dessen Aufgabenbereich betroffen ist. Der Externe Notfalleinsatzplan hat auch Einrichtungen außerhalb der Sicherheitszone zu erfassen, sofern dies zur Gewährleistung der Sicherheit der Offshore-Erdöl- oder Erdgasaktivitäten erforderlich ist. Die zuständige Behörde hat in den externen Notfalleinsatzplänen eine Strategie zur Begrenzung der Folgen eines schweren Unfalls im Zusammenhang mit Offshore-Erdöl- und Erdgasaktivitäten festzulegen und dabei die Vorgaben der Anlage 5 zu berücksichtigen. Die zuständige Behörde hat den Unternehmer, der die vom Notfallplan betroffene Plattform oder Einrichtung betreibt oder auf eigene Rechnung betreiben lässt, an der Erstellung der externen Notfalleinsatzpläne zu beteiligen und dessen Aufgaben und finanzielle Verpflichtungen festzulegen. Die externen Notfalleinsatzpläne haben der jeweils aktuellen Fassung der internen Notfalleinsatzpläne für die bestehenden oder geplanten Plattformen oder Einrichtungen in dem betroffenen Gebiet Rechnung zu tragen.
 
 (2) Ernste Gefahren, die voraussichtlich erhebliche Auswirkungen auf die Umwelt in einem anderen Mitgliedsstaat haben werden, müssen in den externen Notfallplänen so berücksichtigt werden, dass eine gemeinsame wirksame Reaktion auf einen schweren Unfall erleichtert wird.
 
@@ -1231,6 +1421,8 @@ Der Unternehmer hat den Beschäftigten
 (5) Die für die Koordinierung von Notfalleinsatzmaßnahmen zuständige Behörde hat ein Verzeichnis der Notfallgerätschaften und -vorkehrungen gemäß Anlage 6 zu führen. Dabei hat sie das Havariekommando hinzuzuziehen, soweit dessen Aufgabenbereich betroffen ist. Dieses Verzeichnis hat sie den anderen potenziell betroffenen Mitgliedstaaten und der Europäischen Kommission sowie angrenzenden Drittländern auf der Grundlage der Gegenseitigkeit zur Verfügung zu stellen.
 
 (6) Die zuständige Behörde hat Szenarios der Kooperation zwischen den betroffenen Behörden in potenziell betroffenen Mitgliedstaaten und den Unternehmern für Notfälle zu entwickeln, regelmäßig zu bewerten und zu aktualisieren. Dabei hat sie das Havariekommando hinzuzuziehen, soweit dessen Aufgabenbereich betroffen ist. Diese Szenarios sind im Rahmen der Erstellung der Notfallpläne sowie im Rahmen der Notfallübungen nach § 58 Absatz 1 und § 67 Absatz 5 zu berücksichtigen.
+
+> (+++ Kapitel 2 (§§ 40 bis 67): Zur Anwendung vgl. § 69 Abs. 2 +++) (+++ § 65: Zur Anwendung vgl. § 72 +++) § 65 Abs. 1 Satz 3 u. 4 Kursivdruck: Aufgrund offensichtlicher Unrichtigkeit wurde vor dem Wort "Erdgasaktivitäten" der überflüssige Bindestrich entfernt
 
 ### § 66 — Untersuchungen bei und nach einem schweren Unfall
 
@@ -1362,13 +1554,201 @@ Auf Plattformen und andere Einrichtungen, die am 5. August 2016 aufgrund einer G
 
 > (+++ Kapitel 3 (§§ 68 bis 72): Zur Anwendung vgl. § 69 Abs. 1 +++)
 
-### Anlage 1 — (zu § 43 Absatz 1 und 2, § 44 Absatz 2, § 45 Absatz 1 und 2, § 46 Absatz 2, § 48 Absatz 1 und 2, § 49 Absatz 1, § 50 Absatz 1, § 51 Absatz 1 und § 53 Absatz 2 Satz 1 Nummer 3)
+### Anlage 1 — (zu § 43 Absatz 1 und 2, § 44 Absatz 2, § 45 Absatz 1 und 2, § 46 Absatz 2, § 48 Absatz 1 und 2, § 49 Absatz 1, § 50 Absatz 1, § 51 Absatz 1 und § 53 Absatz 2 Satz 1 Nummer 3) Ausgestaltung der Unterlagen für den Betriebsplan und die Genehmigung von Plattformen
 
-### Anlage 2 — (zu § 49 Absatz 3)
+(Fundstelle: BGBl. I 2016,1896 - 1902
 
-### Anlage 3 — (zu den §§ 44, 45)
+| 1. | Informationen in der Konstruktionsmitteilung und der Mitteilung über die Standortverlegung für eine Förderplattform |  |  |
+| --- | --- | --- | --- |
+|  | Die Konstruktionsmitteilung und die Mitteilung über die Verlegung des Standorts einer Förderplattform enthalten zumindest die folgenden Informationen: |  |  |
+|  | 1.1 | Name und Anschrift des Unternehmers, |  |
+|  | 1.2 | eine Beschreibung des Verfahrens zur Ausgestaltung des Förderbetriebs und der Fördersysteme, vom ersten Konzept bis zu der der Behörde im Rahmen der Konstruktionsmitteilung vorgelegten Ausgestaltung oder Auswahl einer bestehenden Plattform, sowie der angewandten Normen und der Ausgestaltungskonzepte, die Teil des Verfahrens sind, |  |
+|  | 1.3 | eine Beschreibung des Ausgestaltungskonzepts in Bezug auf mögliche Szenarien ernster Gefahren für die Plattform und ihren Standort sowie der wichtigsten Mittel zur Beherrschung des Risikos, |  |
+|  | 1.4 | den Nachweis dafür, dass das Ausgestaltungskonzept dazu beiträgt, das Risiko schwerer Unfälle auf ein vertretbares Niveau zu reduzieren, |  |
+|  | 1.5 | eine Beschreibung der Plattform und der Bedingungen an ihrem vorgesehenen Standort, |  |
+|  | 1.6 | eine Beschreibung aller ökologisch, meteorologisch und durch den Meeresgrund bedingten Beschränkungen des sicheren Betriebs sowie der Vorkehrungen zur Ermittlung der Risiken, die vom Meer und Meeresgrund und von Rohrleitungen und Verankerungen benachbarter Plattformen ausgehen, |  |
+|  | 1.7 | eine Beschreibung derjenigen geplanten Arbeiten, von denen ernste Gefahren ausgehen können, |  |
+|  | 1.8 | eine allgemeine Beschreibung des Sicherheits- und Umweltmanagementsystems, das die Wirksamkeit der vorgesehenen Maßnahmen zur Beherrschung der Risiken schwerer Unfälle gewährleistet, |  |
+|  | 1.9 | eine Beschreibung des Systems zur unabhängigen Überprüfung und eine erste Liste sicherheits- und umweltkritischer Elemente und deren erforderlicher Eigenschaften, |  |
+|  | 1.10 | den Nachweis dafür, dass eine Förderplattform, die an einen neuen Standort verbracht werden soll, um bei einer anderen Förderaktivität eingesetzt zu werden, für die geplante Förderaktivität geeignet ist, |  |
+|  | 1.11 | den Nachweis dafür, dass eine Plattform, die für den Einsatz als Förderplattform umgewidmet werden soll, für diese Umwidmung geeignet ist. |  |
+| 2. | Informationen im Bericht über ernste Gefahren für eine Förderplattform |  |  |
+|  | Der Bericht über ernste Gefahren für eine Förderplattform enthält neben den in § 43 Absatz 1 genannten Inhalten zumindest die folgenden Informationen: |  |  |
+|  | 2.1 | Name und Anschrift des Unternehmers, |  |
+|  | 2.2 | eine Beschreibung, wie der Stellungnahme der zuständigen Behörde zur Konstruktionsmitteilung Rechnung getragen wurde, |  |
+|  | 2.3 | einen Überblick über die Beteiligung der Vertreter der Arbeitnehmer an der Erstellung des Berichts über ernste Gefahren, |  |
+|  | 2.4 | eine Beschreibung der Plattform und etwaiger Verbindungen zu anderen Plattformen oder angebundenen Einrichtungen einschließlich Bohrlöchern, |  |
+|  | 2.5 | den Nachweis dafür, dass alle ernsten Gefahren ermittelt sowie deren Eintrittswahrscheinlichkeit und Folgen, einschließlich aller ökologisch, meteorologisch und durch den Meeresgrund bedingten Beschränkungen des sicheren Betriebs, eingeschätzt wurden und dass die Maßnahmen zur Beherrschung dieser Gefahren, einschließlich der damit zusammenhängenden sicherheits- und umweltsicherheitskritischen Elemente, geeignet sind, das Risiko eines schweren Unfalls auf ein vertretbares Niveau zu reduzieren; dieser Nachweis schließt eine Bewertung der Wirksamkeit der Notfallmaßnahmen bei etwaigen Öl- und Gasunfällen ein, |  |
+|  | 2.6 | eine Beschreibung derjenigen geplanten Arbeiten, von denen ernste Gefahren ausgehen können, und die Angabe der Höchstzahl der Personen, die sich zu jeder Zeit auf der Plattform aufhalten können, |  |
+|  | 2.7 | eine Beschreibung der Ausrüstungen und der Vorkehrungen zur Kontrolle der Bohrungen, der Prozesssicherheit, der Gefahrstoffrückhaltung, des Brand- und Explosionsschutzes, des Schutzes der Beschäftigten vor Gefahrstoffen sowie zur Vermeidung eines schweren Umweltvorfalls, |  |
+|  | 2.8 | eine Beschreibung der Vorkehrungen zum Schutz der Personen auf der Plattform vor ernsten Gefahren und zur Gewährleistung ihrer sicheren Flucht, Evakuierung und Rettung sowie der Vorkehrungen zur Aufrechterhaltung der Kontrollsysteme zur Verhinderung von Beschädigungen der Plattform und von Umweltschäden für den Fall, dass sämtliches Personal evakuiert wird, |  |
+|  | 2.9 | eine Aufzählung der beim Bau und bei der Inbetriebnahme der Plattform verwendeten einschlägigen Normen, Leitlinien und Kodizes, |  |
+|  | 2.10 | sonstige Einzelheiten, die insbesondere bei einem kombinierten Betrieb zu einer Zunahme ernster Gefahren für eine oder mehrere der beteiligten Plattformen führen können, |  |
+|  | 2.11 | alle für andere Anforderungen dieser Verordnung relevanten Informationen, die aufgrund der Anforderungen der Allgemeinen Bundesbergverordnung und dieser Verordnung in Bezug auf die Verhütung schwerer Unfälle erlangt wurden, |  |
+|  | 2.12 | hinsichtlich der Arbeiten, die von der Plattform aus durchgeführt werden sollen, alle nach den aufgrund von Umweltverträglichkeitsprüfungen erlangten und für andere Anforderungen dieser Verordnung relevanten Informationen über die Verhütung schwerer Umweltvorfälle, |  |
+|  | 2.13 | eine Beurteilung der ermittelten potenziellen Auswirkungen eines schweren Umweltvorfalls auf die Umwelt, bei dem eine Rückhaltebarriere für Schadstoffe ausfällt, sowie eine Beschreibung der technischen und sonstigen Maßnahmen, die zur Verhütung, Verringerung oder Kompensation dieser Auswirkungen vorgesehen sind; diese Maßnahmen schließen Überwachungsmaßnahmen ein. |  |
+| 3. | Informationen im Bericht über ernste Gefahren für eine Plattform, die nicht der Förderung dient |  |  |
+|  | Der Bericht über ernste Gefahren für eine Plattform, die nicht der Förderung dient, enthält zumindest die folgenden Informationen: |  |  |
+|  | 3.1 | Name und Anschrift des Unternehmers, |  |
+|  | 3.2 | einen Überblick über eine Beteiligung der Vertreter der Arbeitnehmer an der Erstellung des Berichts über ernste Gefahren, |  |
+|  | 3.3 | eine Beschreibung der Plattform, sowie bei einer beweglichen Plattform, der Vorkehrungen für ihre Positionierung an unterschiedlichen Standorten und ihres Positionierungssystems, |  |
+|  | 3.4 | eine Beschreibung derjenigen Betriebsvorgänge, die von der Plattform aus durchgeführt werden und von denen ernste Gefahren ausgehen können, und die Angabe der Höchstzahl der Personen, die sich zu jeder Zeit auf der Plattform aufhalten können, |  |
+|  | 3.5 | den Nachweis dafür, dass alle ernsten Gefahren ermittelt sowie deren Eintrittswahrscheinlichkeit und Folgen einschließlich aller ökologischen, meteorologischen und durch den Meeresgrund bedingten Beschränkungen des sicheren Betriebs eingeschätzt wurden und dass die Maßnahmen zur Beherrschung dieser Gefahren einschließlich damit zusammenhängenden sicherheits- und umweltkritischen Elemente geeignet sind, das Risiko eines schweren Unfalls auf ein vertretbares Niveau zu reduzieren; dieser Nachweis schließt eine Bewertung der Wirksamkeit der Notfalleinsätze bei etwaigen Öl- oder Gasunfällen ein, |  |
+|  | 3.6 | eine Beschreibung der Plattform und der Vorkehrungen zur Kontrolle der Bohrungen, der Prozesssicherheit, der Gefahrstoffrückhaltung, des Brand- und Explosionsschutzes, des Schutzes der Beschäftigten vor Gefahrstoffen sowie zur Vermeidung eines schweren Umweltvorfalls, |  |
+|  | 3.7 | eine Beschreibung der Vorkehrungen zum Schutz der Personen auf der Plattform vor ernsten Gefahren und zur Gewährleistung ihrer sicheren Flucht, Evakuierung und Rettung sowie der Vorkehrungen zur Aufrechterhaltung der Kontrollsysteme zur Verhinderung von Beschädigungen der Plattform und von Umweltschäden für den Fall, dass sämtliches Personal evakuiert wird, |  |
+|  | 3.8 | eine Aufzählung der beim Bau und bei der Inbetriebnahme der Plattform verwendeten einschlägigen Normen, Leitlinien und Kodizes, |  |
+|  | 3.9 | einen Nachweis, dass alle ernsten Gefahren für alle Arbeiten, die von der Plattform aus durchgeführt werden sollen, ermittelt wurden und dass das Risiko eines schweren Unfalls auf ein vertretbares Niveau reduziert wird, |  |
+|  | 3.10 | eine Beschreibung aller ökologisch, meteorologisch und durch den Meeresgrund bedingten Beschränkungen des sicheren Betriebs sowie der Vorkehrungen zur Ermittlung der Risiken, die vom Meer und Meeresgrund und von Rohrleitungen und Verankerungen benachbarter Plattformen ausgehen, |  |
+|  | 3.11 | sonstige Einzelheiten, die insbesondere bei einem kombinierten Betrieb zu einer Zunahme ernster Gefahren für eine oder mehrere der beteiligten Plattformen führen können, |  |
+|  | 3.12 | hinsichtlich der Arbeiten, die von der Plattform aus durchgeführt werden sollen, alle nach den aufgrund von Umweltverträglichkeitsprüfungen erlangten und für andere Anforderungen dieser Verordnung relevanten Informationen über die Verhütung schwerer Umweltvorfälle, |  |
+|  | 3.13 | eine Beurteilung der ermittelten potenziellen Auswirkungen eines schweren Umweltvorfalls, bei dem eine Rückhaltebarriere für Schadstoffe ausfällt, auf die Umwelt sowie eine Beschreibung der technischen und sonstigen Maßnahmen, die zur Verhütung, Verringerung oder Kompensation dieser Auswirkungen vorgesehen sind; diese Maßnahmen schließen Überwachungsmaßnahmen ein. |  |
+| 4. | Informationen in der Mitteilung über Bohrungsarbeiten |  |  |
+|  | Die Mitteilung über Bohrungsarbeiten enthält zumindest die folgenden Informationen: |  |  |
+|  | 4.1 | Name und Anschrift des Unternehmers von Bohrungsarbeiten, |  |
+|  | 4.2 | die Bezeichnung der zu nutzenden Plattform sowie Name und Anschrift des Unternehmers der Plattform und eines Auftragnehmers im Falle, dass dieser die Bohrungsarbeiten vornimmt, |  |
+|  | 4.3 | alle Einzelheiten, die das Bohrloch eindeutig kennzeichnen, und eine Beschreibung etwaiger Verbindungen des Bohrlochs zu Plattformen oder angebundenen Einrichtungen, |  |
+|  | 4.4 | Informationen über das Programm für die Bohrungsarbeiten einschließlich des Zeitraums der Arbeiten, der Einzelheiten und der Überprüfung der Sicherheitsvorkehrungen zur Vermeidung eines Verlusts der Kontrolle über das Bohrloch (insbesondere Ausrüstung, Bohrflüssigkeit, Zement), der Richtungssteuerung des Bohrlochverlaufs und der Einschränkungen des sicheren Betriebs im Einklang mit dem Risikomanagement, |  |
+|  | 4.5 | Informationen zur Vorgeschichte und zum Zustand eines bestehenden Bohrlochs, |  |
+|  | 4.6 | alle Einzelheiten in Bezug auf vorgesehene Sicherheitsvorkehrungen, die im Bericht über ernste Gefahren für die Plattform nicht beschrieben sind, |  |
+|  | 4.7 | eine Risikobewertung mit einer Beschreibung |  |
+|  |  | 4.7.1 | der mit den Bohrungsarbeiten verbundenen besonderen Gefahren einschließlich aller ökologisch, meteorologisch und durch den Meeresgrund bedingten Beschränkungen des sicheren Betriebs, |
+|  |  | 4.7.2 | der untertägigen Gefahren, |
+|  |  | 4.7.3 | etwaiger Aktivitäten an oder unter der Wasseroberfläche, die gleichzeitig potenziell mit ernsten Gefahren verbunden sind, |
+|  |  | 4.7.4 | geeigneter Maßnahmen zur Beherrschung dieser Gefahren, |
+|  | 4.8 | eine Beschreibung der Einzelheiten der Bohrlochkonfiguration bei Beendigung der Arbeiten aufgrund zeitweiliger oder endgültiger Aufgabe des Bohrlochs und die Angabe, ob beabsichtigt ist, am Bohrloch Fördergeräte für eine künftige Nutzung anzubringen, |  |
+|  | 4.9 | im Falle der Änderung einer Mitteilung über Bohrungsarbeiten hinreichende Einzelheiten zur vollständigen Aktualisierung der Mitteilung, |  |
+|  | 4.10 | falls ein Bohrloch mittels einer Nichtförderplattform angelegt, umgebaut oder gewartet werden soll: |  |
+|  |  | 4.10.1 | eine Beschreibung aller ökologisch, meteorologisch und durch den Meeresgrund bedingten Beschränkungen des sicheren Betriebs sowie der Vorkehrungen zur Ermittlung der Risiken, die vom Meer und Meeresgrund sowie von Rohrleitungen und Verankerungen benachbarter Plattformen ausgehen, |
+|  |  | 4.10.2 | eine Beschreibung der Umweltbedingungen, denen beim internen Notfalleinsatzplan für die Plattform Rechnung getragen wurde, |
+|  |  | 4.10.3 | eine Beschreibung der Notfallvorkehrungen, einschließlich der Einsatzvorkehrungen im Falle von Umweltvorfällen, wenn diese nicht im Bericht über ernste Gefahren beschrieben sind, |
+|  |  | 4.10.4 | eine Beschreibung, wie die Managementsysteme des Unternehmers von Bohrungsarbeiten koordiniert werden sollen, um jederzeit eine wirksame Beherrschung ernster Gefahren zu gewährleisten, |
+|  | 4.11 | den Bericht des Sachverständigen mit den Ergebnissen der unabhängigen Bohrlochüberprüfung nach § 47 einschließlich einer vom Unternehmer nach Prüfung dieses Berichts abgegebenen Erklärung, dass das Risikomanagement für die Bohrlochkonstruktion und die Sicherheitsvorkehrungen zur Vermeidung eines Kontrollverlusts für alle anzunehmenden Bedingungen und Umstände geeignet sind oder sein werden, |  |
+|  | 4.12 | alle für andere Anforderungen dieser Verordnung relevanten Informationen, die aufgrund der Anforderungen der Allgemeinen Bundesbergverordnung und dieser Verordnung in Bezug auf die Verhütung schwerer Unfälle erlangt wurden, |  |
+|  | 4.13 | hinsichtlich der Bohrungsarbeiten, die von der Plattform aus durchgeführt werden sollen, alle aufgrund von Umweltverträglichkeitsprüfungen erlangten und alle für andere Anforderungen dieser Verordnung relevanten Informationen über die Verhütung schwerer Umweltvorfälle. |  |
+| 5. | Informationen zu den Systemen zur unabhängigen Überprüfung |  |  |
+|  | Die Beschreibungen der Systeme zur unabhängigen Überprüfung enthalten zumindest die folgenden Informationen: |  |  |
+|  | 5.1 | eine vom Unternehmer nach Prüfung des Berichts des Sachverständigen nach § 47 abgegebene Erklärung, dass die sicherheitskritischen Elemente und das System für deren Instandhaltung gemäß dem Bericht über ernste Gefahren für die Gewährleistung der Sicherheit der Plattform und der betroffenen Einrichtungen und Geräte geeignet sind oder sein werden, |  |
+|  | 5.2 | eine Beschreibung des Systems einschließlich |  |
+|  |  | 5.2.1 | der Auswahl der Sachverständigen, die die unabhängige Prüfung durchführen, |
+|  |  | 5.2.2 | des Umfangs der Überprüfungen sowie der Maßnahmen zur Überprüfung des einwandfreien Zustands und der Maßnahmen zur Instandhaltung der sicherheits- und umweltkritischen Elemente und jeder spezifizierten Plattform in dem System, |
+|  |  | 5.2.3 | der Fristen für regelmäßig wiederkehrende Überprüfungen einschließlich von Druckproben und |
+|  | 5.3 | eine detaillierte Beschreibung der in Nummer 5.2.2 genannten Maßnahmen zur Überprüfung des einwandfreien Zustands der sicherheits- und umweltkritischen Elemente und der Plattform; diese Beschreibung enthält Einzelheiten zu den Grundsätzen, die bei der Überprüfung angewendet werden; dies schließt Folgendes ein: |  |
+|  |  | 5.3.1 | die Untersuchung und Prüfung der sicherheits- und umweltkritischen Elemente durch unabhängige und qualifizierte Prüfer, |
+|  |  | 5.3.2 | die Überprüfung der sicherheits- und umweltkritischen Elemente in Bezug auf Auslegung, Normen, Zertifizierung oder sonstige Systeme zur Gewährleistung der Konformität, |
+|  |  | 5.3.3 | die Untersuchung laufender Arbeiten, |
+|  |  | 5.3.4 | die Meldung etwaiger Verstöße und |
+|  |  | 5.3.5 | vom Unternehmer getroffene und zu treffende Maßnahmen zur Abhilfe von Verstößen. |
+| 6. | Informationen im Bericht über ernste Gefahren zu einer wesentlichen Änderung einer Plattform, einschließlich der Entfernung ortsfester Plattformen |  |  |
+|  | Werden an einer Plattform wesentliche Änderungen vorgenommen, so enthält der Bericht über ernste Gefahren zumindest die folgenden Informationen: |  |  |
+|  | 6.1 | Name und Anschrift des Unternehmers, |  |
+|  | 6.2 | einen Überblick über die Beteiligung der Vertreter der Arbeitnehmer an der Erstellung des überarbeiteten Berichts über ernste Gefahren, |  |
+|  | 6.3 | hinreichende Einzelheiten zur vollständigen Aktualisierung des Berichts über ernste Gefahren und des internen Notfalleinsatzplans für die Plattform sowie den Nachweis, dass die Risiken ernster Gefahren auf ein vertretbares Niveau reduziert werden, und |  |
+|  | 6.4 | bei Außerbetriebnahme einer ortsfesten Förderplattform: |  |
+|  |  | 6.4.1 | Einzelheiten über die Mittel zur Isolation sämtlicher Gefahrstoffe und, falls Bohrlöcher an die Plattform angeschlossen sind, über die dauerhafte Versiegelung der Bohrlöcher und über deren Abschottung von der Plattform und der Umwelt, |
+|  |  | 6.4.2 | eine Beschreibung der mit der Stilllegung der Plattform verbundenen Risiken ernster Gefahren für Leben, Gesundheit und Umwelt sowie der Maßnahmen zur Beherrschung dieser Risiken, |
+|  |  | 6.4.3 | eine Beschreibung der Notfallvorkehrungen zum Schutz der Personen auf der Plattform vor ernsten Gefahren und zur Gewährleistung ihrer sicheren Flucht, Evakuierung und Rettung sowie zur Aufrechterhaltung der Kontrollsysteme zur Verhinderung von Beschädigungen der Plattform und von Umweltschäden für den Fall, dass sämtliches Personal evakuiert wird. |
+| 7. | Informationen in der Mitteilung über den kombinierten Betrieb |  |  |
+|  | Die Mitteilung über den kombinierten Betrieb enthält zumindest die folgenden Informationen: |  |  |
+|  | 7.1 | Name und Anschrift des Unternehmers, der die Mitteilung übermittelt, |  |
+|  | 7.2 | bei Beteiligung anderer Unternehmer am kombinierten Betrieb deren Namen und Anschriften, einschließlich der Bestätigung, dass sie dem Inhalt der Mitteilung zustimmen, |  |
+|  | 7.3 | ein von allen beteiligten Unternehmern gemeinsam erstelltes und unterzeichnetes Dokument, in dem dargelegt ist, wie die Managementsysteme der am kombinierten Betrieb beteiligten Plattformen koordiniert werden sollen, um das Risiko eines schweren Unfalls auf ein vertretbares Niveau zu senken, |  |
+|  | 7.4 | eine Beschreibung jeder Ausrüstung, die im Rahmen des kombinierten Betriebs zum Einsatz kommen soll, aber in der aktuellen Fassung des Berichts über ernste Gefahren nicht für jede der am kombinierten Betrieb beteiligten Plattformen beschrieben ist, |  |
+|  | 7.5 | eine Zusammenfassung der von allen am kombinierten Betrieb beteiligten Unternehmern vorgenommenen Risikobewertung, die Folgendes umfasst: |  |
+|  |  | 7.5.1 | eine Beschreibung jeglicher Aktivität im kombinierten Betrieb, die mit ernsten Gefahren verbunden ist, |
+|  |  | 7.5.2 | eine Beschreibung etwaiger infolge der Risikobewertung eingeführter Maßnahmen zur Beherrschung der Risiken, |
+|  | 7.6 | eine Beschreibung des kombinierten Betriebs und des Arbeitsprogramms. |  |
+| 8. | Informationen im Unternehmenskonzept zur Verhütung schwerer Unfälle |  |  |
+|  | Das Unternehmenskonzept zur Verhütung schwerer Unfälle enthält zumindest die folgenden Informationen: |  |  |
+|  | 8.1 | die Angabe, wie auf der obersten Leitungsebene des Unternehmens die Verantwortung dafür geregelt ist, dass ständig sichergestellt wird, dass das Unternehmenskonzept zur Verhütung schwerer Unfälle geeignet ist, durchgeführt wird und wie beabsichtigt funktioniert, |  |
+|  | 8.2 | eine Beschreibung der Maßnahmen für den Aufbau und die Wahrung einer starken Sicherheitskultur, die eine hohe Wahrscheinlichkeit für einen dauerhaft sicheren Betrieb bietet, |  |
+|  | 8.3 | eine Beschreibung von Ausmaß und Intensität von Überprüfungen der Prozesse, die zur Verhütung schwerer Unfälle im Unternehmen durchgeführt werden, |  |
+|  | 8.4 | eine Beschreibung der Maßnahmen zur Anerkennung und Belohnung erwünschten Verhaltens von im Betrieb eingesetzten und verantwortlichen Personen zur Verhütung schwerer Unfälle, |  |
+|  | 8.5 | eine Bewertung der Fähigkeiten und Ziele des Unternehmens, |  |
+|  | 8.6 | eine Beschreibung der Maßnahmen zur Aufrechterhaltung von Sicherheits- und Umweltschutzstandards als zentrale Werte des Unternehmens, |  |
+|  | 8.7 | eine Beschreibung der formellen Führungs- und Kontrollsysteme, die die oberste Leitungs- und Führungsebene des Unternehmens mit einbeziehen, |  |
+|  | 8.8 | eine Beschreibung des Konzepts zur Sicherstellung von Fachkompetenz zur Verhütung schwerer Unfälle auf allen Ebenen des Unternehmens, |  |
+|  | 8.9 | Angaben, inwieweit die Einzelheiten nach den Nummern 8.1 bis 8.8 auf die Offshore-Erdöl- und -Erdgasaktivitäten des Unternehmens, die außerhalb der Europäischen Union durchgeführt werden, anwendbar sind. |  |
+| 9. | Informationen zum Sicherheits- und Umweltmanagementsystem |  |  |
+|  | Die Beschreibung des Sicherheits- und Umweltmanagementsystems enthält zumindest die nachfolgenden Informationen: |  |  |
+|  | 9.1 | die Organisationsstruktur des Unternehmens sowie die Aufgaben und Zuständigkeiten des Personals, |  |
+|  | 9.2 | die Ermittlung und Bewertung ernster Gefahren sowie ihrer Eintrittswahrscheinlichkeit und möglicher Folgen, |  |
+|  | 9.3 | die Einbeziehung von Auswirkungen schwerer Umweltvorfälle in die Bewertungen des Risikos schwerer Unfälle im Bericht über ernste Gefahren, |  |
+|  | 9.4 | die Beherrschung ernster Gefahren im Normalbetrieb, |  |
+|  | 9.5 | das Änderungsmanagement, |  |
+|  | 9.6 | die Notfallplanung und die Notfallmaßnahmen, |  |
+|  | 9.7 | die Begrenzung von Umweltschäden, soweit die Informationen nicht bereits im internen Notfalleinsatzplan nach § 48 enthalten sind, |  |
+|  | 9.8 | die Überwachung der Leistungen des Unternehmens, |  |
+|  | 9.9 | die Audit- und Überprüfungsregelungen, |  |
+|  | 9.10 | die Maßnahmen, die für die Teilnahme von Arbeitnehmern und der zuständigen Behörde an Beratungen bei der Erstellung des Berichtes über ernste Gefahren getroffen wurden, und die Umsetzung der Ergebnisse dieser Beratungen. |  |
+|  | Zum Zwecke der Beschreibung des Sicherheits- und Umweltmanagementsystems kann der Unternehmer auch eine Umwelterklärung gemäß der Verordnung (EG) Nr. 1221/2009 des Europäischen Parlaments und des Rates vom 25. November 2009 über die freiwillige Teilnahme von Organisationen an einem Gemeinschaftssystem für Umweltmanagement und Umweltbetriebsprüfung und zur Aufhebung der Verordnung (EG) Nr. 761/2001, sowie der Beschlüsse der Kommission 2001/681/EG und 2006/193/EG (ABl. L 342 vom 22.12.2009, S. 1) in der jeweils geltenden Fassung vorlegen. Voraussetzung ist, dass die Umwelterklärung die Informationen nach den Nummern 9.1 bis 9.10 enthält und dass die Plattform oder andere Einrichtung als Standort für ein Umweltmanagementsystem in das EMAS-Register nach § 32 Absatz 1 Satz 1 des Umweltauditgesetzes in der Fassung der Bekanntmachung vom 4. September 2002 (BGBl. I S. 3490) in der jeweils geltenden Fassung eingetragen ist. |  |  |
+| 10. | Informationen im internen Notfalleinsatzplan |  |  |
+|  | Der interne Notfalleinsatzplan enthält zumindest folgende Informationen: |  |  |
+|  | 10.1 | Name, Rufbereitschaft, fachliche Qualifikation und Angabe der betrieblichen Stellung der Person, die die internen Notfallmaßnahmen leitet und Warnsignale auslöst, sowie der Personen, die zur Einleitung der Notfalleinsatzverfahren ermächtigt sind oder zur Behebung von Notfällen bereitstehen, |  |
+|  | 10.2 | Name, Rufbereitschaft, fachliche Qualifikation und Angabe der betrieblichen Stellung der Person, die für den Kontakt mit den für den externen Notfalleinsatzplan zuständigen Behörden verantwortlich ist, |  |
+|  | 10.3 | ein Verzeichnis der Personen, die zur Behebung von Störfällen bereitstehen, mit Angabe ihrer fachlichen Qualifikation und ihrer Rufbereitschaft, |  |
+|  | 10.4 | ein Verzeichnis der Stellen innerhalb und außerhalb des Unternehmens, die über Notfälle zu unterrichten sind, insbesondere die in § 39 genannten Stellen und die Seenotleitung Bremen mit deren Rettungsmitteln und Einsatzmöglichkeiten, sowie eine Anweisung über die Art der Unterrichtung und die für eine Meldung wesentlichen Daten, |  |
+|  | 10.5 | eine Beschreibung aller Bedingungen oder Ereignisse, die einen schweren Unfall verursachen könnten, gemäß der Beschreibung im Bericht über ernste Gefahren, |  |
+|  | 10.6 | eine Beschreibung der Maßnahmen, die zur Beherrschung der Bedingungen oder Ereignisse, die einen schweren Unfall verursachen könnten, und zur Begrenzung ihrer Folgen zu treffen sind, einschließlich der Maßnahmen, die bei unterschiedlichen Notfällen zu treffen sind, sowie ein Verzeichnis der für die Einzelfälle zu verwendenden technischen Geräte und Mittel, |  |
+|  | 10.7 | ein Verzeichnis, das mindestens die folgenden verfügbaren Einrichtungen, Geräte, Ressourcen und Angaben enthält: |  |
+|  |  | 10.7.1 | die für die Reinhaltung des Meeres einschließlich des Meeresgrundes wichtigen betrieblichen Einrichtungen, Geräte und Mittel mit Angabe der Fristen für ihre Zustands- und Funktionsprüfungen sowie einen Nachweis über die Durchführung und den Befund dieser Prüfungen, |
+|  |  | 10.7.2 | Angaben über die Möglichkeiten zur Lagerung, Beseitigung und Verwendung von aufgenommenem Öl oder von Rückständen und |
+|  |  | 10.7.3 | eine Aufzählung der technischen Geräte und Mittel, die für die einzelnen Einsatzfälle zu verwenden, sowie der Maßnahmen, die bei schweren Unfällen zu treffen sind, |
+|  | 10.8 | eine Beschreibung der Vorkehrungen, die zur Begrenzung der Risiken für Personen auf der Plattform und für die Umwelt getroffen worden sind, einschließlich der Angaben über die Art und den Zeitpunkt der Warnmeldung, die festgesetzten Warnsignale sowie das bei einer Warnmeldung erwartete Verhalten der Beschäftigten und die zu treffenden Maßnahmen, |  |
+|  | 10.9 | eine Beschreibung der Regelungen des Einsatzes von Bereitschaftsschiffen und Hubschraubern einschließlich der Kriterien für ihre Aufnahmefähigkeit und Eingreifzeit, aus der hervorgeht, dass sie den Evakuierungs- und Rettungsanforderungen genügen, |  |
+|  | 10.10 | bei einem kombinierten Betrieb eine Beschreibung der Vorkehrungen, die zur Abstimmung der Flucht-, Evakuierungs- und Rettungsmaßnahmen zwischen den Plattformen des kombinierten Betriebs getroffen worden sind und mit denen sichergestellt werden soll, dass die Gefahr für Leben und Gesundheit für die Personen, die sich während eines schweren Unfalls auf den Plattformen befinden, möglichst gering gehalten wird, |  |
+|  | 10.11 | eine Analyse der Wirksamkeit von Notfallmaßnahmen bei Öl- und Gasunfällen, die insbesondere die folgenden Umweltbedingungen berücksichtigt: |  |
+|  |  | 10.11.1 | Wetter, einschließlich Wind, Sichtverhältnisse, Niederschlag und Temperatur, |
+|  |  | 10.11.2 | Seegang, Gezeiten und Strömungen, |
+|  |  | 10.11.3 | Eis und Trümmer, |
+|  |  | 10.11.4 | die Anzahl der Stunden mit Tageslicht und |
+|  |  | 10.11.5 | sonstige bekannte Umweltbedingungen, die die Wirksamkeit der Notfallmaßnahmen und der Notfallausrüstung beeinflussen könnten, |
+|  | 10.12 | eine Beschreibung |  |
+|  |  | 10.12.1 | der Vorkehrungen, die für die frühzeitige Meldung eines schweren Unfalls an die für die Einleitung des externen Notfalleinsatzplans zuständigen Behörden getroffen worden sind, |
+|  |  | 10.12.2 | der Art der Informationen, die beim ersten Alarm mitzuteilen sind, sowie |
+|  |  | 10.12.3 | der Vorkehrungen, die zur Bereitstellung von detaillierteren Informationen getroffen worden sind, sobald diese verfügbar sind, |
+|  | 10.13 | eine Beschreibung der Maßnahmen zur Schulung des Personals in den Aufgaben, deren Wahrnehmung von ihnen erwartet wird, sowie zur Koordinierung dieser Maßnahmen mit externen Notfalldiensten, einschließlich Art, Umfang und zeitliche Abstände der Notfallübungen, sowie eines Nachweises über die Durchführung dieser Übungen, |  |
+|  | 10.14 | eine Beschreibung der Vorkehrungen, die zur Koordinierung der internen Notfallmaßnahmen mit externen Notfallmaßnahmen getroffen worden sind, |  |
+|  | 10.15 | Belege darüber, dass die Chemikalien, die gegebenenfalls als Dispersionsmittel eingesetzt werden sollen, vorab bewertet wurden, um durch entsprechende Auswahl der Chemikalien die Auswirkungen auf die öffentliche Gesundheit und die Umwelt möglichst gering zu halten. |  |
 
-### Anlage 4 — (zu § 60 Absatz 1)
+### Anlage 2 — (zu § 49 Absatz 3) Informationen in den Berichten über Bohrungsarbeiten
+
+(Fundstelle: BGBl. I 2016,1903)
+
+| Die Berichte über Bohrungsarbeiten nach § 49 Absatz 3 umfassen mindestens die folgenden Informationen: |  |  |
+| --- | --- | --- |
+| 1. | Name und Anschrift des Unternehmers von Bohrungsarbeiten, |  |
+| 2. | Bezeichnung der Plattform und Name und Anschrift ihres Unternehmers, |  |
+| 3. | eine Beschreibung der Einzelheiten, die das Bohrloch eindeutig kennzeichnen, und etwaiger Verbindungen des Bohrlochs zu Plattformen oder angebundener Infrastruktur, |  |
+| 4. | eine Zusammenfassung der seit Aufnahme des Betriebs oder seit dem vorigen Bericht durchgeführten Arbeiten, |  |
+| 5. | Durchmesser und tatsächliche sowie gemessene vertikale Tiefe für |  |
+|  | 5.1 | jedes Bohrloch und |
+|  | 5.2 | jede angebrachte Einfassung, |
+| 6. | Dichte der Bohrflüssigkeit zum Zeitpunkt des Berichts, |  |
+| 7. | bei Arbeiten an einem bereits bestehenden Bohrloch dessen aktuellen Betriebszustand. |  |
+
+### Anlage 3 — (zu den §§ 44, 45) Vorkehrungen des Unternehmers zur Verhütung schwerer Unfälle
+
+(Fundstelle: BGBl. I 2016,1904)
+
+| Der Unternehmer hat bei der Erstellung des Unternehmenskonzepts zur Verhütung schwerer Unfälle und des Umwelt- und Sicherheitsmanagementsystems, |  |  |
+| --- | --- | --- |
+| 1. | besonderes Augenmerk auf die Anforderungen an die Zuverlässigkeit und Integrität aller sicherheits- und umweltkritischer Systeme und an ihre Inspektions- und Instandhaltungssysteme zu richten, um sicherzustellen, dass das geforderten Niveau in Bezug auf die Sicherheit und Umweltintegrität gewährleistet ist, |  |
+| 2. | geeignete Maßnahmen zu treffen, um sicherzustellen, dass es zu keiner unbeabsichtigten Freisetzung von Gefahrstoffen aus den zu ihrer sicheren Einschließung bestimmten Rohrleitungen, Behältern und Systemen kommt und dass der Ausfall einzelner Rückhaltebarriere nicht zu einem schweren Unfall führen kann, |  |
+| 3. | ein Verzeichnis der verfügbaren Notfallausrüstungen zu erstellen, in dem angegeben ist, |  |
+|  | 3.1 | wem die Ausrüstungen gehören und wo sie sich befinden, |
+|  | 3.2 | wie die Ausrüstungen zur Plattform und zu anderen für die Durchführung des internen Notfalleinsatzplans relevanten Standorten verbracht werden, |
+|  | 3.3 | wie die Ausrüstungen eingesetzt werden und |
+|  | 3.4 | mit welchen Maßnahmen sichergestellt wurde, dass die Ausrüstungen stets einsatztauglich sind, |
+| 4. | die gesetzlichen Pflichten in Bezug auf die Beherrschung ernster Gefahren und den Umweltschutz in das Standardbetriebsverfahren zu integrieren, um einen geeigneten Rahmen für die Überwachung der Einhaltung aller einschlägigen gesetzlichen Bestimmungen zu gewährleisten, und |  |
+| 5. | besonderes Augenmerk auf den Aufbau und die Wahrung einer starken Sicherheitskultur zu richten, die eine hohe Wahrscheinlichkeit für dauerhaft sicheren Betrieb bietet, auch im Hinblick auf die Zusammenarbeit mit den Arbeitnehmern; die Zusammenarbeit mit den Arbeitnehmern ist unter anderem durch folgende Maßnahmen zu gewährleisten: |  |
+|  | 5.1 | sichtbares Engagement in Bezug auf Beratungen mit den Vertretern der Arbeitnehmer und der zuständigen Behörde und die dort festgelegten Maßnahmen, |
+|  | 5.2 | Ermunterung der Beschäftigten sowie weiterer im Betrieb eingesetzter Personen zur Meldung von Unfällen und Beinaheunfällen sowie die Belohnung solcher Meldungen, |
+|  | 5.3 | wirksame Zusammenarbeit mit den gewählten Vertretern für Sicherheitsfragen, |
+|  | 5.4 | Schutz von Informanten. |
+
+### Anlage 4 — (zu § 60 Absatz 1) Prioritäten für Entwicklung von Leitfäden nach § 60
+
+(Fundstelle: BGBl. I 2016,1905)
 
 Leitfäden nach § 60 Absatz 1 haben sich vorrangig auf Maßnahmen zu beziehen, die der Verhütung schwerer Unfälle und der Begrenzung der Folgen möglicher schwerer Unfälle dienen. Sie haben insbesondere folgende Aspekte zu berücksichtigen:
 
@@ -1392,8 +1772,71 @@ Leitfäden nach § 60 Absatz 1 haben sich vorrangig auf Maßnahmen zu beziehen, 
 
 10. die wirksame Integration von Sicherheits- und Umweltmanagementsystemen des Unternehmers und anderer Beteiligter an den Offshore-Erdöl- und -Erdgasaktivitäten.
 
-### Anlage 5 — (zu § 65 Absatz 1)
+### Anlage 5 — (zu § 65 Absatz 1) Informationen in den externen Notfalleinsatzplänen
 
-### Anlage 6 — (zu § 65 Absatz 5)
+(Fundstelle: BGBl. I 2016,1906)
 
-### Anlage 7 — (zu § 62 Absatz 1 und § 67 Absatz 1)
+| Der externe Notfalleinsatzplan enthält zumindest die folgenden Informationen: |  |  |
+| --- | --- | --- |
+| 1. | ein Verzeichnis mit Namen und betrieblicher Stellung der Personen, die zur Einleitung von Notfallmaßnahmen ermächtigt sind, sowie der Personen, die zur Leitung der externen Notfallmaßnahmen befugt sind, |  |
+| 2. | eine Beschreibung der Vorkehrungen, die zur Entgegennahme von Frühwarnungen über schwere Unfälle zu treffen sind sowie der damit verbundenen Alarmauslösungs- und Notfallverfahren, |  |
+| 3. | eine Beschreibung der Vorkehrungen, die zur Koordinierung der zur Durchführung des externen Notfalleinsatzplans notwendigen Einsatzmittel zu treffen sind, |  |
+| 4. | eine Beschreibung der Vorkehrungen, die zur Unterstützung des internen Notfalleinsatzplans zu treffen sind, |  |
+| 5. | eine detaillierte Beschreibung der Vorkehrungen, die für externe Notfallmaßnahmen zu treffen sind, |  |
+| 6. | eine Beschreibung der Vorkehrungen, |  |
+|  | 6.1 | die zur rechtzeitigen Meldung eines schweren Unfalls an möglicherweise betroffene Personen und Organisationen zu treffen sind sowie |
+|  | 6.2 | die zur Anleitung der von einem schweren Unfall betroffenen Personen und Organisationen zu treffen sind, |
+| 7. | eine Beschreibung der Vorkehrungen, die zu treffen sind zur Unterrichtung |  |
+|  | 7.1 | der Notfalldienste anderer Mitgliedstaaten sowie |
+|  | 7.2 | der Europäischen Kommission im Fall eines schweren Unfalls mit möglichen grenzüberschreitenden Folgen, |
+| 8. | eine Beschreibung der Vorkehrungen, die zur Verringerung der negativen Auswirkungen schwerer Unfälle auf land- und seeseits wild lebende Arten zu treffen sind, insbesondere auch für den Fall, dass ölkontaminierte Tiere die Küste früher erreichen als das ausgelaufene Öl und |  |
+| 9. | eine Beschreibung der Rolle der Behörden, der Notfalldienste, der Koordinatoren und der anderen mit Notfallmaßnahmen betrauten Akteure bei Notfällen, damit die Zusammenarbeit bei schweren Unfällen sichergestellt ist. |  |
+
+### Anlage 6 — (zu § 65 Absatz 5) Verzeichnis über Notfallgerätschaften und -vorkehrungen
+
+(Fundstelle: BGBl. I 2016,1907)
+
+| 1. | Das Verzeichnis nach § 65 Absatz 5 hat Folgendes zu enthalten: |  |  |
+| --- | --- | --- | --- |
+|  | 1.1 | ein Verzeichnis der verfügbaren Notfallausrüstungen, in dem angegeben ist, |  |
+|  |  | 1.1.1 | wem die Ausrüstungen gehören und wo sie sich befinden, |
+|  |  | 1.1.2 | wie die Ausrüstungen zum Ort des schweren Unfalls verbracht werden, |
+|  |  | 1.1.3 | wie die Ausrüstungen eingesetzt werden und |
+|  |  | 1.1.4 | mit welchen Maßnahmen sicherzustellen ist, dass die Ausrüstungen stets einsatztauglich sind, |
+|  | 1.2 | ein Verzeichnis der industrieeigenen Notfallausrüstungen, die im Notfall bereitgestellt werden können, |  |
+|  | 1.3 | eine Beschreibung der allgemeinen Vorkehrungen, die bei schweren Unfällen zu treffen sind, einschließlich der Zuständigkeiten und Verantwortlichkeiten aller am Unfall Beteiligten und der Stellen, die für die Aufrechterhaltung dieser Vorkehrungen verantwortlich sind, |  |
+|  | 1.4 | die Angabe, mit welchen Maßnahmen sicherzustellen ist, dass die Ausrüstungen, das Personal und die Verfahren jederzeit einsatzbereit und auf dem neuesten Stand sind und dass jederzeit genügend geschultes Personal zur Verfügung steht, |  |
+|  | 1.5 | Belege darüber, dass die Chemikalien, die als Dispersionsmittel eingesetzt werden sollen, vorab bewertet wurden, um durch entsprechende Auswahl der Chemikalien die Auswirkungen auf die öffentliche Gesundheit und die Umwelt möglichst gering zu halten. |  |
+| 2. | Die Vorkehrungen, die nach Nummer 1.3 zu treffen sind, müssen auch solche Unfälle berücksichtigen, die potenziell die Möglichkeiten des betreffenden Mitgliedstaats übersteigen oder sich über dessen Grenzen hinaus erstrecken können. Hierzu sind folgende Maßnahmen vorzusehen: |  |  |
+|  | 2.1 | der Austausch externer Notfalleinsatzpläne mit benachbarten Mitgliedstaaten und der Europäischen Kommission, |  |
+|  | 2.2 | die von Behörden der betroffenen Mitgliedstaaten gemeinsam vorgenommene Erstellung von grenzüberschreitenden Verzeichnissen der industrieeigenen und der im öffentlichen Eigentum stehenden Notfallinstrumente sowie sämtliche Anpassungen, die zur Sicherstellung der Kompatibilität der Notfallausrüstungen und Verfahren der Mitgliedstaaten und benachbarter Staaten notwendig sind, |  |
+|  | 2.3 | Maßnahmen, die zur Aktivierung des Katastrophenschutzverfahrens der Europäischen Union durchzuführen sind, |  |
+|  | 2.4 | die Durchführung grenzüberschreitender Übungen im Rahmen externer Notfalleinsatzpläne. |  |
+
+### Anlage 7 — (zu § 62 Absatz 1 und § 67 Absatz 1) Informationsaustausch und Jahresbericht
+
+(Fundstelle: BGBl. I 2016,1908)
+
+| 1. | Der Unternehmer hat nach § 62 Absatz 1 unter anderem Angaben über Folgendes zu machen: |  |
+| --- | --- | --- |
+|  | 1.1 | die unabsichtliche Freisetzung von Erdöl, Erdgas oder anderen Gefahrstoffen, |
+|  | 1.2 | den Verlust der Bohrlochkontrolle, der den Einsatz von Bohrlochkontrollgerät erfordert, oder den Ausfall einer Bohrlochbarriere, die daher instand gesetzt oder ersetzt werden muss, |
+|  | 1.3 | den Ausfall eines sicherheits- und umweltkritischen Elements, |
+|  | 1.4 | den erheblichen Verlust an struktureller Integrität, den Verlust des Schutzes vor den Auswirkungen von Feuer oder Explosionen und den Verlust der Lagestabilität einer mobilen Plattform, |
+|  | 1.5 | ein Schiff auf Kollisionskurs und die Kollision eines Schiffes mit einer Plattform, |
+|  | 1.6 | Hubschrauberunfälle auf oder in der Nähe einer Plattform, |
+|  | 1.7 | jeden Unfall mit Todesfolge, |
+|  | 1.8 | jede schwere Verletzung von fünf oder mehr Personen bei demselben Unfall, |
+|  | 1.9 | jede Evakuierung des Personals, |
+|  | 1.10 | jeden schweren Umweltvorfall. |
+| 2. | Der von der zuständigen Behörde vorzulegende Jahresbericht nach § 67 Absatz 1 umfasst mindestens die folgenden Informationen: |  |
+|  | 2.1 | Zahl, Alter und Standort der Plattformen, |
+|  | 2.2 | Zahl und Art der durchgeführten Inspektionen und Untersuchungen und der etwaigen durchgeführten Zwangsmaßnahmen oder Verurteilungen, |
+|  | 2.3 | alle Daten über Vorfälle, die im Rahmen des Informationsaustausches nach § 62 gemeldet wurden, |
+|  | 2.4 | alle wesentlichen Änderungen am Offshore-Regulierungsrahmen, |
+|  | 2.5 | die Durchführung von Offshore-Erdöl- und -Erdgasaktivitäten unter dem Aspekt der Verhütung schwerer Unfälle und der Begrenzung der Folgen möglicher schwerer Unfälle. |
+| 3. | Die in Nummer 1 genannten Informationen umfassen faktische Informationen und analytische Daten zu Offshore-Erdöl- und -Erdgasaktivitäten. Sie müssen eindeutig sein und einen Vergleich der Leistungen der Unternehmer der Bundesrepublik Deutschland einerseits und aller Branchenakteure in der Europäischen Union andererseits ermöglichen. |  |
+| 4. | Die in Nummer 1 genannten Informationen müssen so erfasst und zusammengestellt werden, dass die zuständige Behörde in die Lage versetzt wird, |  |
+|  | 4.1 | vor einer potenziellen Beeinträchtigung sicherheits- und umweltkritischer Barrieren warnen zu können und |
+|  | 4.2 | geeignete Präventivmaßnahmen ergreifen zu können. |
+|  | Die Informationen müssen auch die Gesamtwirksamkeit aller Maßnahmen und Kontrollen, die von den Unternehmen und der Offshore-Erdöl- und -Erdgasindustrie durchgeführt worden sind, insbesondere im Hinblick auf die Verhütung schwerer Unfälle und zur Minimierung der Risiken für die Umwelt, belegen. |  |

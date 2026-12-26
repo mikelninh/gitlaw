@@ -1,5 +1,4 @@
-# Dritte Verordnung zur Änderung der Sechsten Verordnung zur Durchführung
-des Bundesentschädigungsgesetzes
+# Dritte Verordnung zur Änderung der Sechsten Verordnung zur Durchführung des Bundesentschädigungsgesetzes
 
 **Abkürzung:** BEGDV6ÄndV 3
 **Ausfertigungsdatum:** 1982-11-24

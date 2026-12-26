@@ -1,5 +1,4 @@
-# Verordnung über die Gewährung von Vorrechten und Befreiungen an
-internationale Bedienstete der Nordatlantikvertrags-Organisation
+# Verordnung über die Gewährung von Vorrechten und Befreiungen an internationale Bedienstete der Nordatlantikvertrags-Organisation
 
 **Abkürzung:** NATOVorRV 1962
 **Ausfertigungsdatum:** 1962-03-29
@@ -25,3 +24,5 @@ Auf Grund des Artikels 3 des Gesetzes vom 22. Juni 1954 über den Beitritt der B
 (3) Der Tag des ... Außerkrafttretens ist im Bundesgesetzblatt bekanntzugeben.
 
 ### Schlußformel
+
+Der Stellvertreter des Bundeskanzlers Der Bundesminister der Verteidigung Der Bundesminister des Auswärtigen Der Bundesminister des Innern Der Bundesminister der Justiz Der Bundesminister der Finanzen Der Bundesminister für Wirtschaft

@@ -2,7 +2,8 @@
 
 **Abkürzung:** BewachV 2019
 **Ausfertigungsdatum:** 2019-05-03
-**Stand:** Ersetzt V 7104-7 v. 7.12.1995 I 1602 (BewachV 1996)
+**Stand:** Geändert durch Art. 2 V v. 24.6.2019 I 882
+**Hinweis:** Ersetzt V 7104-7 v. 7.12.1995 I 1602 (BewachV 1996)
 
 ---
 
@@ -38,13 +39,49 @@ In Strafsachen gegen Gewerbetreibende im Sinne des § 34a Absatz 1 Satz 1 der Ge
 
 4. die das Verfahren abschließende Entscheidung mit Begründung.
 
+Die Übermittlung von Informationen nach Satz 1 soll in einem elektronischen Verfahren erfolgen.
+
 ### § 3 — Angaben bei der Antragstellung
 
 (1) Mit einem Antrag auf Erteilung einer Erlaubnis nach § 34a Absatz 1 der Gewerbeordnung hat die den Antrag stellende Person der zuständigen Behörde folgende Angaben zu übermitteln:
 
-1. Angaben zu natürlichen Personen; auch zu den mit der Leitung des Betriebs oder einer Zweigniederlassung zu beauftragenden Personen; bei Antragstellung für eine juristische Person Angaben zur Person jedes gesetzlichen Vertreters, bei Personengesellschaften Angaben zu jedem zur Geschäftsführung berufenen Gesellschafter: a)persönliche Daten: aa)Familienname, Geburtsname, frühere Namen, Vornamen,bb)Geschlecht,cc)Geburtsdatum, Geburtsort, Geburtsland, Staat,dd)Staatsangehörigkeiten,ee)Meldeanschrift bestehend aus Straße, Hausnummer, Postleitzahl, Ort, wenn vorhanden Zusatz, Land, Staat,ff)Telefonnummer, E-Mail-Adresse,b)wenn vorhanden, Identifikationsnummer, die für die antragsstellende Person im Bewacherregister eingetragen ist (Bewacherregisteridentifikationsnummer),c)Art des Ausweisdokuments mit ausstellender Behörde, ausstellendem Staat, Datum der Ausstellung, Ausweisnummer, Ablaufdatum, maschinenlesbarem Namen sowie Inhalt der maschinenlesbaren Zone,d)Wohnorte in den letzten fünf Jahren unter Angabe des Zeitraums sowie Straße, Hausnummer, Postleitzahl, Ort, wenn vorhanden Zusatz, Land, Staat,e)Betriebsanschrift bestehend aus Straße, Hausnummer, Postleitzahl, Ort, wenn vorhanden Zusatz, Land, Staat, sowie Anschriften von Zweigniederlassungen und unselbstständigen Zweigstellen bestehend aus Straße, Hausnummer, Postleitzahl, Ort, wenn vorhanden Zusatz, Land, Staat, persönliche Daten: aa)Familienname, Geburtsname, frühere Namen, Vornamen,bb)Geschlecht,cc)Geburtsdatum, Geburtsort, Geburtsland, Staat,dd)Staatsangehörigkeiten,ee)Meldeanschrift bestehend aus Straße, Hausnummer, Postleitzahl, Ort, wenn vorhanden Zusatz, Land, Staat,ff)Telefonnummer, E-Mail-Adresse, Familienname, Geburtsname, frühere Namen, Vornamen, Geschlecht, Geburtsdatum, Geburtsort, Geburtsland, Staat, Staatsangehörigkeiten, Meldeanschrift bestehend aus Straße, Hausnummer, Postleitzahl, Ort, wenn vorhanden Zusatz, Land, Staat, Telefonnummer, E-Mail-Adresse, wenn vorhanden, Identifikationsnummer, die für die antragsstellende Person im Bewacherregister eingetragen ist (Bewacherregisteridentifikationsnummer), Art des Ausweisdokuments mit ausstellender Behörde, ausstellendem Staat, Datum der Ausstellung, Ausweisnummer, Ablaufdatum, maschinenlesbarem Namen sowie Inhalt der maschinenlesbaren Zone, Wohnorte in den letzten fünf Jahren unter Angabe des Zeitraums sowie Straße, Hausnummer, Postleitzahl, Ort, wenn vorhanden Zusatz, Land, Staat, Betriebsanschrift bestehend aus Straße, Hausnummer, Postleitzahl, Ort, wenn vorhanden Zusatz, Land, Staat, sowie Anschriften von Zweigniederlassungen und unselbstständigen Zweigstellen bestehend aus Straße, Hausnummer, Postleitzahl, Ort, wenn vorhanden Zusatz, Land, Staat,
+1. Angaben zu natürlichen Personen; auch zu den mit der Leitung des Betriebs oder einer Zweigniederlassung zu beauftragenden Personen; bei Antragstellung für eine juristische Person Angaben zur Person jedes gesetzlichen Vertreters, bei Personengesellschaften Angaben zu jedem zur Geschäftsführung berufenen Gesellschafter:
 
-2. Angaben zu juristischen Personen: a)Name des Unternehmens,b)nach Maßgabe der Nummer 1 die persönlichen Daten der zur Vertretung berufenen Person oder Personen,c)Rechtsform,d)Eintrag im Handels-, Genossenschafts- oder Vereinsregister, Registergericht sowie Nummer der Eintragung,e)Anschrift der Hauptniederlassung und sonstiger Betriebsstätten unter Angabe der Straße, Hausnummer, Postleitzahl, Ort, wenn vorhanden Zusatz, Land, Staat,f)Telefonnummer, E-Mail-Adresse. Name des Unternehmens, nach Maßgabe der Nummer 1 die persönlichen Daten der zur Vertretung berufenen Person oder Personen, Rechtsform, Eintrag im Handels-, Genossenschafts- oder Vereinsregister, Registergericht sowie Nummer der Eintragung, Anschrift der Hauptniederlassung und sonstiger Betriebsstätten unter Angabe der Straße, Hausnummer, Postleitzahl, Ort, wenn vorhanden Zusatz, Land, Staat, Telefonnummer, E-Mail-Adresse.
+a) persönliche Daten:
+
+aa) Familienname, Geburtsname, frühere Namen, Vornamen,
+
+bb) Geschlecht,
+
+cc) Geburtsdatum, Geburtsort, Geburtsland, Staat,
+
+dd) Staatsangehörigkeiten,
+
+ee) Meldeanschrift bestehend aus Straße, Hausnummer, Postleitzahl, Ort, wenn vorhanden Zusatz, Land, Staat,
+
+ff) Telefonnummer, E-Mail-Adresse,
+
+b) wenn vorhanden, Identifikationsnummer, die für die antragsstellende Person im Bewacherregister eingetragen ist (Bewacherregisteridentifikationsnummer),
+
+c) Art des Ausweisdokuments mit ausstellender Behörde, ausstellendem Staat, Datum der Ausstellung, Ausweisnummer, Ablaufdatum, maschinenlesbarem Namen sowie Inhalt der maschinenlesbaren Zone,
+
+d) Wohnorte in den letzten fünf Jahren unter Angabe des Zeitraums sowie Straße, Hausnummer, Postleitzahl, Ort, wenn vorhanden Zusatz, Land, Staat,
+
+e) Betriebsanschrift bestehend aus Straße, Hausnummer, Postleitzahl, Ort, wenn vorhanden Zusatz, Land, Staat, sowie Anschriften von Zweigniederlassungen und unselbstständigen Zweigstellen bestehend aus Straße, Hausnummer, Postleitzahl, Ort, wenn vorhanden Zusatz, Land, Staat,
+
+2. Angaben zu juristischen Personen:
+
+a) Name des Unternehmens,
+
+b) nach Maßgabe der Nummer 1 die persönlichen Daten der zur Vertretung berufenen Person oder Personen,
+
+c) Rechtsform,
+
+d) Eintrag im Handels-, Genossenschafts- oder Vereinsregister, Registergericht sowie Nummer der Eintragung,
+
+e) Anschrift der Hauptniederlassung und sonstiger Betriebsstätten unter Angabe der Straße, Hausnummer, Postleitzahl, Ort, wenn vorhanden Zusatz, Land, Staat,
+
+f) Telefonnummer, E-Mail-Adresse.
 
 (2) Mit dem Antrag auf Erteilung einer Erlaubnis hat die den Antrag stellende Person zudem folgende Unterlagen beizubringen:
 
@@ -100,7 +137,19 @@ Die Unterrichtung umfasst nach näherer Bestimmung der Anlage 2 für alle Arten 
 
 Bei Vorliegen folgender Nachweise ist der Nachweis einer Unterrichtung nicht erforderlich:
 
-1. Nachweis einer mit Erfolg abgelegten Abschlussprüfung a)als geprüfte Werkschutzfachkraft,b)als geprüfte Schutz- und Sicherheitskraft,c)als Servicekraft für Schutz und Sicherheit,d)als Fachkraft für Schutz und Sicherheit,e)als geprüfter Meister für Schutz und Sicherheit oder als geprüfte Meisterin für Schutz und Sicherheit,f)als geprüfter Werkschutzmeister oder als geprüfte Werkschutzmeisterin, als geprüfte Werkschutzfachkraft, als geprüfte Schutz- und Sicherheitskraft, als Servicekraft für Schutz und Sicherheit, als Fachkraft für Schutz und Sicherheit, als geprüfter Meister für Schutz und Sicherheit oder als geprüfte Meisterin für Schutz und Sicherheit, als geprüfter Werkschutzmeister oder als geprüfte Werkschutzmeisterin,
+1. Nachweis einer mit Erfolg abgelegten Abschlussprüfung
+
+a) als geprüfte Werkschutzfachkraft,
+
+b) als geprüfte Schutz- und Sicherheitskraft,
+
+c) als Servicekraft für Schutz und Sicherheit,
+
+d) als Fachkraft für Schutz und Sicherheit,
+
+e) als geprüfter Meister für Schutz und Sicherheit oder als geprüfte Meisterin für Schutz und Sicherheit,
+
+f) als geprüfter Werkschutzmeister oder als geprüfte Werkschutzmeisterin,
 
 2. Prüfungszeugnis über den erfolgreichen Abschluss im Rahmen einer Laufbahnprüfung mindestens für den mittleren Dienst im Bereich der Ausbildung für den Polizeivollzugsdienst eines Landes oder des Bundes, für den Justizvollzugsdienst, für den waffentragenden Bereich des Zolldienstes und für den Feldjägerdienst der Bundeswehr,
 
@@ -144,6 +193,8 @@ Bei Vorliegen folgender Nachweise ist der Nachweis einer Unterrichtung nicht erf
 
 5. Personen, die dafür vorgesehen sind, in einen Prüfungsausschuss berufen zu werden.
 
+Diese Personen dürfen nicht in die laufende Prüfung eingreifen oder in die Beratung über das Prüfungsergebnis einbezogen werden.
+
 (6) Die Prüfung darf wiederholt werden.
 
 (7) Die Industrie- und Handelskammer stellt eine Bescheinigung nach Anlage 3 aus, wenn die geprüfte Person die Prüfung erfolgreich abgelegt hat.
@@ -177,6 +228,8 @@ Inhaber der in § 8 Nummer 1 bis 3 genannten Nachweise bedürfen nicht der Prüf
 3. für das Abhandenkommen bewachter Sachen 15 000 Euro,
 
 4. für reine Vermögensschäden 12 500 Euro.
+
+Die Leistungen des Versicherungsunternehmens für alle innerhalb eines Versicherungsjahres verursachten Schäden können auf den doppelten Betrag der Mindestversicherungssumme begrenzt werden. Die in Satz 1 Nummer 3 und 4 genannten Risiken sind von der Versicherungspflicht ausgenommen, soweit der Gewerbetreibende nur für Auftraggeber tätig wird, die sich mit dieser Einschränkung der Versicherungspflicht nachweislich einverstanden erklärt haben.
 
 (3) Der Versicherungsvertrag muss Deckung für die sich aus der gewerblichen Tätigkeit nach § 34a Absatz 1 Satz 1 der Gewerbeordnung ergebenden Haftpflichtgefahren für Personen-, Sach- und Vermögensschäden gewähren. Der Versicherungsvertrag muss sich auch auf solche Schäden erstrecken, für die der Versicherungspflichtige nach § 278 oder § 831 des Bürgerlichen Gesetzbuchs einzustehen hat, soweit Erfüllungsgehilfen oder Verrichtungsgehilfen nicht selbst zum Abschluss einer solchen Berufshaftpflichtversicherung verpflichtet sind. Ist der Gewerbetreibende in einer oder mehreren Personenhandelsgesellschaften als geschäftsführender Gesellschafter tätig, so muss für die jeweilige Personenhandelsgesellschaft jeweils ein Versicherungsvertrag abgeschlossen werden; der Versicherungsvertrag kann auch die Tätigkeit des Gewerbetreibenden nach Satz 1 abdecken.
 
@@ -212,6 +265,26 @@ Inhaber der in § 8 Nummer 1 bis 3 genannten Nachweise bedürfen nicht der Prüf
 
 2. die er mit der Leitung des Betriebs oder einer Zweigniederlassung beauftragen will, vor der Beauftragung mit der Leitung des Betriebs oder einer Zweigniederlassung
 
+über das Bewacherregister anzumelden. Der Gewerbetreibende hat mit der Anmeldung neben den durch das Hochladen der Ausweiskopie nach § 11b Absatz 2 Nummer 1 Buchstabe h und Nummer 3 Buchstabe g in Verbindung mit Absatz 5 der Gewerbeordnung gemeldeten Angaben folgende Angaben zur zu meldenden Person zu übermitteln:
+
+1. Familienname, Geburtsname, frühere Namen, Vornamen,
+
+2. Geschlecht,
+
+3. Geburtsdatum, Geburtsort, Geburtsland, Staat,
+
+4. Staatsangehörigkeiten,
+
+5. Meldeanschrift bestehend aus Straße, Hausnummer, Postleitzahl, Ort, wenn vorhanden Zusatz, Land, Staat,
+
+6. Wohnorte in den letzten fünf Jahren unter Angabe des Zeitraums sowie Straße, Hausnummer, Postleitzahl, Ort, wenn vorhanden Zusatz, Land, Staat,
+
+7. bei einer Wachperson die Angabe der beabsichtigten Tätigkeit der Wachperson nach § 34a Absatz 1a Satz 2 und Satz 5 der Gewerbeordnung,
+
+8. Daten zu Sachkunde- und Unterrichtungsnachweisen oder anderen anerkennungsfähigen Nachweisen bestehend aus Art der Qualifikation, Unterrichtungszeitraum oder Datum der Sachkundeprüfung, Ausstellungsdatum des Qualifikationsnachweises, wenn vorhanden Identifikationsnummer der Industrie- und Handelskammer, sowie eine Kopie des Nachweisdokuments oder Bescheinigungen des Gewerbetreibenden nach § 23.
+
+Die nach § 1 zuständige Behörde teilt dem Gewerbetreibenden das Ergebnis der Überprüfung der Qualifikation und der Zuverlässigkeit unter Angabe des Datums der letzten Zuverlässigkeitsüberprüfung und der Registeridentifikationsnummer der gemeldeten Person aus dem Bewacherregister sowie die zulässigen Einsatzmöglichkeiten mit. Der Gewerbetreibende hat die gemeldete Person über die Mitteilung nach Satz 3 zu unterrichten.
+
 (3) Hat die anzumeldende Wachperson oder mit der Leitung des Betriebs oder einer Zweigniederlassung beauftragte Person eine gültige Bewacherregisteridentifikationsnummer, sind bei der Anmeldung durch den Gewerbetreibenden folgende Angaben über das Register zu übermitteln:
 
 1. Bewacherregisteridentifikationsnummer der anzumeldenden Person,
@@ -227,6 +300,8 @@ Inhaber der in § 8 Nummer 1 bis 3 genannten Nachweise bedürfen nicht der Prüf
 6. bei einer Wachperson die Angabe der beabsichtigten Tätigkeit der Wachperson gemäß § 34a Absatz 1a Satz 2 und Satz 5 der Gewerbeordnung,
 
 7. bei Vorliegen einer neuen Qualifikation oder, wenn die beabsichtigte Tätigkeit der Wachperson eine höhere Qualifikation erforderlich macht, Daten zu Sachkunde- und Unterrichtungsnachweisen oder anderen anerkennungsfähigen Nachweisen bestehend aus Art der Qualifikation, Unterrichtungszeitraum oder Datum der Sachkundeprüfung, Ausstellungsdatum des Qualifikationsnachweises, wenn vorhanden Identifikationsnummer der Industrie- und Handelskammer, sowie eine Kopie des Nachweisdokuments oder Bescheinigungen des Gewerbetreibenden nach § 23.
+
+Der Gewerbetreibende erhält vom Bewacherregister eine elektronische Bestätigung der Anmeldung sowie der zulässigen Einsatzmöglichkeiten, wenn die Angaben den im Bewacherregister hinterlegten Angaben entsprechen.
 
 (4) Absatz 2 gilt entsprechend für die Regelüberprüfung der Zuverlässigkeit nach § 34a Absatz 1 Satz 10, auch in Verbindung mit Absatz 1a Satz 7 der Gewerbeordnung.
 
@@ -255,6 +330,8 @@ Inhaber der in § 8 Nummer 1 bis 3 genannten Nachweise bedürfen nicht der Prüf
 4. Unterschriften der Wachperson sowie des Gewerbetreibenden, seines Vertreters oder seines Bevollmächtigten,
 
 5. Bewacherregisteridentifikationsnummern der Wachperson und des Bewachungsunternehmens.
+
+Der Ausweis muss so beschaffen sein, dass er sich von amtlichen Ausweisen deutlich unterscheidet.
 
 (2) Jede Wachperson ist verpflichtet, den Ausweis in Verbindung mit dem im Bewacherregister angegebenen Ausweis- oder Identifizierungsdokument während des Wachdienstes mitzuführen und auf Verlangen den Beauftragten der Vollzugsbehörden, insbesondere Ordnungsämter, Polizei- oder Zollbehörden, vorzuzeigen.
 
@@ -368,7 +445,16 @@ Diese Verordnung tritt am 1. Juni 2019 in Kraft. Gleichzeitig tritt die Bewachun
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage 1 — (zu § 6 Absatz 2)
+### Anlage 1 — (zu § 6 Absatz 2) Bescheinigung über die Unterrichtung nach § 34a Absatz 1a Satz 1 Nummer 2 der Gewerbeordnung
+
+(Fundstelle: BGBl. I 2019, 700)
+
+| (Familienname und Vorname) |  |
+| --- | --- |
+| geboren am | in |
+| wohnhaft in |  |
+| ist in der Zeit vom | bis |
+| von der Industrie- und Handelskammer |  |
 
 über die für die Ausübung des Gewerbes notwendigen rechtlichen Vorschriften unterrichtet worden und ist mit ihnen vertraut.
 
@@ -388,25 +474,85 @@ Die Unterrichtung umfasste insbesondere die fachspezifischen Pflichten und Befug
 
 7. Grundzüge der Sicherheitstechnik.
 
+(Stempel/Siegel)
+
+| (Ort und Datum) | (Unterschrift) |
+| --- | --- |
+
 Fußzeile: Identifikationsnummer und Validierungscode der Industrie- und Handelskammer
 
-### Anlage 2 — (zu § 7)
+### Anlage 2 — (zu § 7) Sachgebiete für das Unterrichtungsverfahren im Bewachungsgewerbe Bewachungspersonal (40 Unterrichtsstunden)
 
-1. Recht der öffentlichen Sicherheit und Ordnung einschließlich Gewerberecht –Aufgaben sowie Abgrenzung der Tätigkeit von Bewachungsunternehmen zu den Aufgaben der Polizei- und Ordnungsbehörden–§ 34a Gewerbeordnung, Bewachungsverordnung Aufgaben sowie Abgrenzung der Tätigkeit von Bewachungsunternehmen zu den Aufgaben der Polizei- und Ordnungsbehörden § 34a Gewerbeordnung, Bewachungsverordnung
+(Fundstelle: BGBl. I 2019, 701)
 
-2. Datenschutzrecht insgesamt zu Nummer 1 und 2 etwa 6 Unterrichtsstunden
+1. Recht der öffentlichen Sicherheit und Ordnung einschließlich Gewerberecht
 
-3. Bürgerliches Gesetzbuch –Notwehr (§ 227 BGB), Notstand (§§ 228, 904 BGB), Selbsthilfe (§§ 229, 859 BGB), verbotene Eigenmacht (§ 858 BGB), Haftungs- und Deliktsrecht (§§ 823 ff. BGB), Eigentum und Besitz (§§ 903, 854 BGB), Schikaneverbot (§ 226 BGB), wobei Abgrenzungsfragen zu den einschlägigen Vorschriften des StGB (§§ 32 bis 35) aufgezeigt werden Notwehr (§ 227 BGB), Notstand (§§ 228, 904 BGB), Selbsthilfe (§§ 229, 859 BGB), verbotene Eigenmacht (§ 858 BGB), Haftungs- und Deliktsrecht (§§ 823 ff. BGB), Eigentum und Besitz (§§ 903, 854 BGB), Schikaneverbot (§ 226 BGB), wobei Abgrenzungsfragen zu den einschlägigen Vorschriften des StGB (§§ 32 bis 35) aufgezeigt werden insgesamt etwa 6 Unterrichtsstunden
+– Aufgaben sowie Abgrenzung der Tätigkeit von Bewachungsunternehmen zu den Aufgaben der Polizei- und Ordnungsbehörden
 
-4. Straf- und Verfahrensrecht, Umgang mit Waffen –einzelne Straftatbestände (z. B. § 123, §§ 185 ff., §§ 223 ff., § 239, § 240, §§ 244 ff. StGB)–vorläufige Festnahme (§ 127 StPO)–Grundzüge der Aufgaben von Staatsanwaltschaft und Polizei (§§ 152, 163 StPO)–Umgang mit Waffen (Schlagstöcke, Reizstoffsprühgeräte usw.) einzelne Straftatbestände (z. B. § 123, §§ 185 ff., §§ 223 ff., § 239, § 240, §§ 244 ff. StGB) vorläufige Festnahme (§ 127 StPO) Grundzüge der Aufgaben von Staatsanwaltschaft und Polizei (§§ 152, 163 StPO) Umgang mit Waffen (Schlagstöcke, Reizstoffsprühgeräte usw.) insgesamt etwa 6 Unterrichtsstunden
+– § 34a Gewerbeordnung, Bewachungsverordnung
 
-5. Unfallverhütung insgesamt etwa 6 Unterrichtsstunden
+2. Datenschutzrecht
 
-6. Umgang mit Menschen, insbesondere Verhalten in Gefahrensituationen und Deeskalationstechniken in Konfliktsituationen sowie interkulturelle Kompetenz unter besonderer Beachtung von Diversität und gesellschaftlicher Vielfalt –Selbstwertgefühl (Voraussetzungen für richtigen Umgang mit sich selbst und seinen Mitmenschen)–Übersteigerte Selbstwert-/Minderwertigkeitsgefühle (Ursachen und Maßstabsverlust)–Konflikt/Stress (Entstehung, Konfliktebenen, schwierige Situationen, Lösungshilfen)–richtiges Ansprechen und Führung im Gespräch (Grundregeln für richtiges/falsches Verhalten)–interkulturelle Kompetenz unter besonderer Beachtung der Diversität–Umgang mit und Schutz von besonders schutzbedürftigen Geflüchteten (wie beispielsweise allein reisende Frauen, Homosexuelle, transgeschlechtliche Personen, Menschen mit Behinderung, Opfer schwerer Gewalt) Selbstwertgefühl (Voraussetzungen für richtigen Umgang mit sich selbst und seinen Mitmenschen) Übersteigerte Selbstwert-/Minderwertigkeitsgefühle (Ursachen und Maßstabsverlust) Konflikt/Stress (Entstehung, Konfliktebenen, schwierige Situationen, Lösungshilfen) richtiges Ansprechen und Führung im Gespräch (Grundregeln für richtiges/falsches Verhalten) interkulturelle Kompetenz unter besonderer Beachtung der Diversität Umgang mit und Schutz von besonders schutzbedürftigen Geflüchteten (wie beispielsweise allein reisende Frauen, Homosexuelle, transgeschlechtliche Personen, Menschen mit Behinderung, Opfer schwerer Gewalt) insgesamt etwa 11 Unterrichtsstunden
+insgesamt zu Nummer 1 und 2 etwa 6 Unterrichtsstunden
 
-7. Grundzüge der Sicherheitstechnik –Mechanische Sicherungstechnik–Gefahrenmeldeanlagen; Alarmverfolgung–Brandschutz Mechanische Sicherungstechnik Gefahrenmeldeanlagen; Alarmverfolgung Brandschutz insgesamt etwa 5 Unterrichtsstunden
+3. Bürgerliches Gesetzbuch
 
-### Anlage 3 — (zu § 11 Absatz 7)
+– Notwehr (§ 227 BGB), Notstand (§§ 228, 904 BGB), Selbsthilfe (§§ 229, 859 BGB), verbotene Eigenmacht (§ 858 BGB), Haftungs- und Deliktsrecht (§§ 823 ff. BGB), Eigentum und Besitz (§§ 903, 854 BGB), Schikaneverbot (§ 226 BGB), wobei Abgrenzungsfragen zu den einschlägigen Vorschriften des StGB (§§ 32 bis 35) aufgezeigt werden
+
+insgesamt etwa 6 Unterrichtsstunden
+
+4. Straf- und Verfahrensrecht, Umgang mit Waffen
+
+– einzelne Straftatbestände (z. B. § 123, §§ 185 ff., §§ 223 ff., § 239, § 240, §§ 244 ff. StGB)
+
+– vorläufige Festnahme (§ 127 StPO)
+
+– Grundzüge der Aufgaben von Staatsanwaltschaft und Polizei (§§ 152, 163 StPO)
+
+– Umgang mit Waffen (Schlagstöcke, Reizstoffsprühgeräte usw.)
+
+insgesamt etwa 6 Unterrichtsstunden
+
+5. Unfallverhütung
+
+insgesamt etwa 6 Unterrichtsstunden
+
+6. Umgang mit Menschen, insbesondere Verhalten in Gefahrensituationen und Deeskalationstechniken in Konfliktsituationen sowie interkulturelle Kompetenz unter besonderer Beachtung von Diversität und gesellschaftlicher Vielfalt
+
+– Selbstwertgefühl (Voraussetzungen für richtigen Umgang mit sich selbst und seinen Mitmenschen)
+
+– Übersteigerte Selbstwert-/Minderwertigkeitsgefühle (Ursachen und Maßstabsverlust)
+
+– Konflikt/Stress (Entstehung, Konfliktebenen, schwierige Situationen, Lösungshilfen)
+
+– richtiges Ansprechen und Führung im Gespräch (Grundregeln für richtiges/falsches Verhalten)
+
+– interkulturelle Kompetenz unter besonderer Beachtung der Diversität
+
+– Umgang mit und Schutz von besonders schutzbedürftigen Geflüchteten (wie beispielsweise allein reisende Frauen, Homosexuelle, transgeschlechtliche Personen, Menschen mit Behinderung, Opfer schwerer Gewalt)
+
+insgesamt etwa 11 Unterrichtsstunden
+
+7. Grundzüge der Sicherheitstechnik
+
+– Mechanische Sicherungstechnik
+
+– Gefahrenmeldeanlagen; Alarmverfolgung
+
+– Brandschutz
+
+insgesamt etwa 5 Unterrichtsstunden
+
+### Anlage 3 — (zu § 11 Absatz 7) Bescheinigung über die erfolgreiche Ablegung einer Sachkundeprüfung nach § 34a Absatz 1 Satz 3 Nummer 3 und Absatz 1a Satz 2 der Gewerbeordnung
+
+(Fundstelle: BGBl. I 2019, 702)
+
+| (Familienname und Vorname) |  |
+| --- | --- |
+| geboren am | in |
+| wohnhaft in |  |
+| hat am |  |
+| vor der Industrie- und Handelskammer |  |
 
 die Sachkundeprüfung für die Ausübung des Wach- und Sicherheitsgewerbes erfolgreich abgelegt.
 
@@ -425,5 +571,10 @@ Die Prüfung erstreckte sich insbesondere auf die fachspezifischen Pflichten und
 6. Umgang mit Menschen, insbesondere Verhalten in Gefahrensituationen und Deeskalationstechniken in Konfliktsituationen sowie interkulturelle Kompetenz unter besonderer Beachtung von Diversität und gesellschaftlicher Vielfalt,
 
 7. Grundzüge der Sicherheitstechnik.
+
+(Stempel/Siegel)
+
+| (Ort und Datum) | (Unterschrift) |
+| --- | --- |
 
 Fußzeile: Identifikationsnummer und Validierungscode der Industrie- und Handelskammer

@@ -32,6 +32,8 @@ Die Meisterprüfung im handwerksähnlichen Bestattungsgewerbe umfasst folgende s
 
 3. die Ausbildung durchzuführen und
 
+seine berufliche Handlungskompetenz eigenverantwortlich umzusetzen und an neue Bedarfslagen in diesen Bereichen anzupassen.
+
 (2) Im Bestattungsgewerbe sind zum Zwecke der Meisterprüfung folgende Fertigkeiten und Kenntnisse als Qualifikationen zu berücksichtigen:
 
 1. Kundenwünsche ermitteln, Kunden beraten, Serviceleistungen anbieten, Auftragsverhandlungen führen und Auftragsziele festlegen, Leistungen kalkulieren und Angebote erstellen, Verträge schließen,
@@ -86,6 +88,8 @@ Der Teil I der Meisterprüfung umfasst folgende Prüfungsbereiche:
 
 3. eine Exhumierung oder Umbettung unter Berücksichtigung behördlicher Vorgaben
 
+zu planen, durchzuführen und zu dokumentieren.
+
 (4) Die Entwurfs-, Planungs-, Kalkulations- und Dokumentationsunterlagen werden aufgabenbezogen mit insgesamt 50 Prozent und die durchgeführten Arbeiten ebenfalls mit 50 Prozent gewichtet.
 
 ### § 5 — Fachgespräch
@@ -110,6 +114,8 @@ Der Teil I der Meisterprüfung umfasst folgende Prüfungsbereiche:
 
 3. Exhumierung oder Umbettung.
 
+Auf dieser Grundlage ist eine Dokumentation zu erstellen, die insbesondere Maßnahmen zur Beseitigung der Mängel aufzeigt.
+
 (3) Die Situationsaufgabe ist aus einem Bereich nach Absatz 2 Satz 1 Nummer 1, 2 oder 3 vorzugeben, der nicht Gegenstand des Meisterprüfungsprojekts nach § 4 Absatz 3 war.
 
 ### § 7 — Prüfungsdauer und Bestehen des Teils I
@@ -126,13 +132,79 @@ Der Teil I der Meisterprüfung umfasst folgende Prüfungsbereiche:
 
 (2) In jedem Handlungsfeld ist mindestens eine Aufgabe zu bearbeiten, die fallorientiert sein muss.
 
-1. Bestattungsberatung Der Prüfling soll nachweisen, dass er in der Lage ist, Beratungsaufgaben unter Berücksichtigung wirtschaftlicher und ökologischer Aspekte sowie ethischer, religiöser und kultureller Anforderungen in einem Bestattungsbetrieb zu bearbeiten. Dabei soll er berufsbezogene Sachverhalte analysieren und bewerten. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis g aufgeführten Qualifikationen verknüpft werden: a)Konzepte für die Durchführung von Kundengesprächen zu Bestattungen sowie zur Bestattungsvorsorge und deren Finanzierung entwickeln; Voraussetzungen für die Entgegennahme des Bestattungsauftrages prüfen,b)Beratungskonzepte für trauerpsychologische Hilfestellungen entwickeln,c)Ablauf von Trauerfeiern unter Berücksichtigung ethischer und kultureller Aspekte planen und bewerten,d)Trauermedien entwerfen und beurteilen,e)Produkt- und Leistungspräsentationen auch unter Einsatz von modernen Präsentationstechniken und -medien entwickeln,f)ethische sowie hygienische Anforderungen an Planung und Durchführung von Bestattungen beschreiben und bewerten,g)die Bedeutung religiöser Grundlagen sowie regionaler, sozialer und weltanschaulicher Besonderheiten der Bestattungs-, Trauer-, Erinnerungs- und Friedhofskultur darstellen und bewerten. Konzepte für die Durchführung von Kundengesprächen zu Bestattungen sowie zur Bestattungsvorsorge und deren Finanzierung entwickeln; Voraussetzungen für die Entgegennahme des Bestattungsauftrages prüfen, Beratungskonzepte für trauerpsychologische Hilfestellungen entwickeln, Ablauf von Trauerfeiern unter Berücksichtigung ethischer und kultureller Aspekte planen und bewerten, Trauermedien entwerfen und beurteilen, Produkt- und Leistungspräsentationen auch unter Einsatz von modernen Präsentationstechniken und -medien entwickeln, ethische sowie hygienische Anforderungen an Planung und Durchführung von Bestattungen beschreiben und bewerten, die Bedeutung religiöser Grundlagen sowie regionaler, sozialer und weltanschaulicher Besonderheiten der Bestattungs-, Trauer-, Erinnerungs- und Friedhofskultur darstellen und bewerten.
+1. Bestattungsberatung
 
-2. Friedhofs- und Krematoriumsbetrieb Der Prüfling soll nachweisen, dass er in der Lage ist, technische und organisatorische Aufgaben unter Berücksichtigung wirtschaftlicher und ökologischer Aspekte zu bearbeiten. Dabei soll er berufsbezogene Sachverhalte analysieren und bewerten. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis e aufgeführten Qualifikationen verknüpft werden: a)Anforderungen an Anlagen und Maschinen für den Friedhofs- und Krematoriumsbetrieb beschreiben und beurteilen,b)Arbeits- und Montageverfahren, insbesondere beim Einbringen von Schalungen sowie beim Herrichten und Überbauen von Gräbern, darstellen und bewerten,c)Ofen- und Filtertechniken für Krematorien darstellen und auswählen sowie die Auswahl begründen,d)ethische Anforderungen an den Betrieb von Friedhöfen und Krematorien beschreiben und bewerten, insbesondere bei der Behandlung von Aschen Verstorbener,e)den umweltgerechten und hygienischen Betrieb von Friedhöfen und Krematorien darstellen und bewerten. Anforderungen an Anlagen und Maschinen für den Friedhofs- und Krematoriumsbetrieb beschreiben und beurteilen, Arbeits- und Montageverfahren, insbesondere beim Einbringen von Schalungen sowie beim Herrichten und Überbauen von Gräbern, darstellen und bewerten, Ofen- und Filtertechniken für Krematorien darstellen und auswählen sowie die Auswahl begründen, ethische Anforderungen an den Betrieb von Friedhöfen und Krematorien beschreiben und bewerten, insbesondere bei der Behandlung von Aschen Verstorbener, den umweltgerechten und hygienischen Betrieb von Friedhöfen und Krematorien darstellen und bewerten.
+Der Prüfling soll nachweisen, dass er in der Lage ist, Beratungsaufgaben unter Berücksichtigung wirtschaftlicher und ökologischer Aspekte sowie ethischer, religiöser und kultureller Anforderungen in einem Bestattungsbetrieb zu bearbeiten. Dabei soll er berufsbezogene Sachverhalte analysieren und bewerten. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis g aufgeführten Qualifikationen verknüpft werden:
 
-3. Auftragsabwicklung Der Prüfling soll nachweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse, auch unter Anwendung branchenüblicher Software, erfolgs-, kunden- und qualitätsorientiert zu planen, durchzuführen und zu kontrollieren. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis h aufgeführten Qualifikationen verknüpft werden: a)Möglichkeiten der Auftragsbeschaffung darstellen, Kundenwünsche ermitteln, Auftragsdaten erfassen,b)Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen,c)Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung des Bestattungsauftrages, des Einsatzes von Personal, Material und Geräten bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen,d)berufsbezogene rechtliche Vorschriften und technische Normen sowie anerkannte Regeln der Technik anwenden, insbesondere Fragen der Haftung bei Dienstleistungen beurteilen,e)Arbeitspläne erstellen, dabei auch Informations- und Kommunikationssysteme anwenden,f)den auftragsbezogenen Einsatz von Material, Maschinen und Geräten bestimmen und begründen,g)Angebote externer Dienstleister prüfen und bewerten sowie Leistungen Dritter vermitteln,h)Nachkalkulation durchführen. Möglichkeiten der Auftragsbeschaffung darstellen, Kundenwünsche ermitteln, Auftragsdaten erfassen, Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen, Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung des Bestattungsauftrages, des Einsatzes von Personal, Material und Geräten bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen, berufsbezogene rechtliche Vorschriften und technische Normen sowie anerkannte Regeln der Technik anwenden, insbesondere Fragen der Haftung bei Dienstleistungen beurteilen, Arbeitspläne erstellen, dabei auch Informations- und Kommunikationssysteme anwenden, den auftragsbezogenen Einsatz von Material, Maschinen und Geräten bestimmen und begründen, Angebote externer Dienstleister prüfen und bewerten sowie Leistungen Dritter vermitteln, Nachkalkulation durchführen.
+a) Konzepte für die Durchführung von Kundengesprächen zu Bestattungen sowie zur Bestattungsvorsorge und deren Finanzierung entwickeln; Voraussetzungen für die Entgegennahme des Bestattungsauftrages prüfen,
 
-4. Betriebsführung und Betriebsorganisation Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation unter Berücksichtigung der rechtlichen Vorschriften, auch unter Anwendung von Informations- und Kommunikationssystemen, wahrzunehmen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis i aufgeführten Qualifikationen verknüpft werden: a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln,c)Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten,d)betriebliches Qualitätsmanagement planen und darstellen,e)Aufgaben der Personalverwaltung wahrnehmen, den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung darstellen,f)Maßnahmen zur psychischen Verarbeitung beruflicher Eindrücke und Erlebnisse entwickeln und bewerten,g)betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,h)Betriebs- sowie Lagerausstattung und logistische Prozesse planen und darstellen,i)Chancen und Risiken betrieblicher Kooperation, auch unter Berücksichtigung von Betreibermodellen, darstellen und beurteilen. betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln, Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten, betriebliches Qualitätsmanagement planen und darstellen, Aufgaben der Personalverwaltung wahrnehmen, den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung darstellen, Maßnahmen zur psychischen Verarbeitung beruflicher Eindrücke und Erlebnisse entwickeln und bewerten, betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen, Betriebs- sowie Lagerausstattung und logistische Prozesse planen und darstellen, Chancen und Risiken betrieblicher Kooperation, auch unter Berücksichtigung von Betreibermodellen, darstellen und beurteilen.
+b) Beratungskonzepte für trauerpsychologische Hilfestellungen entwickeln,
+
+c) Ablauf von Trauerfeiern unter Berücksichtigung ethischer und kultureller Aspekte planen und bewerten,
+
+d) Trauermedien entwerfen und beurteilen,
+
+e) Produkt- und Leistungspräsentationen auch unter Einsatz von modernen Präsentationstechniken und -medien entwickeln,
+
+f) ethische sowie hygienische Anforderungen an Planung und Durchführung von Bestattungen beschreiben und bewerten,
+
+g) die Bedeutung religiöser Grundlagen sowie regionaler, sozialer und weltanschaulicher Besonderheiten der Bestattungs-, Trauer-, Erinnerungs- und Friedhofskultur darstellen und bewerten.
+
+2. Friedhofs- und Krematoriumsbetrieb
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, technische und organisatorische Aufgaben unter Berücksichtigung wirtschaftlicher und ökologischer Aspekte zu bearbeiten. Dabei soll er berufsbezogene Sachverhalte analysieren und bewerten. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis e aufgeführten Qualifikationen verknüpft werden:
+
+a) Anforderungen an Anlagen und Maschinen für den Friedhofs- und Krematoriumsbetrieb beschreiben und beurteilen,
+
+b) Arbeits- und Montageverfahren, insbesondere beim Einbringen von Schalungen sowie beim Herrichten und Überbauen von Gräbern, darstellen und bewerten,
+
+c) Ofen- und Filtertechniken für Krematorien darstellen und auswählen sowie die Auswahl begründen,
+
+d) ethische Anforderungen an den Betrieb von Friedhöfen und Krematorien beschreiben und bewerten, insbesondere bei der Behandlung von Aschen Verstorbener,
+
+e) den umweltgerechten und hygienischen Betrieb von Friedhöfen und Krematorien darstellen und bewerten.
+
+3. Auftragsabwicklung
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse, auch unter Anwendung branchenüblicher Software, erfolgs-, kunden- und qualitätsorientiert zu planen, durchzuführen und zu kontrollieren. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis h aufgeführten Qualifikationen verknüpft werden:
+
+a) Möglichkeiten der Auftragsbeschaffung darstellen, Kundenwünsche ermitteln, Auftragsdaten erfassen,
+
+b) Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen,
+
+c) Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung des Bestattungsauftrages, des Einsatzes von Personal, Material und Geräten bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen,
+
+d) berufsbezogene rechtliche Vorschriften und technische Normen sowie anerkannte Regeln der Technik anwenden, insbesondere Fragen der Haftung bei Dienstleistungen beurteilen,
+
+e) Arbeitspläne erstellen, dabei auch Informations- und Kommunikationssysteme anwenden,
+
+f) den auftragsbezogenen Einsatz von Material, Maschinen und Geräten bestimmen und begründen,
+
+g) Angebote externer Dienstleister prüfen und bewerten sowie Leistungen Dritter vermitteln,
+
+h) Nachkalkulation durchführen.
+
+4. Betriebsführung und Betriebsorganisation
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation unter Berücksichtigung der rechtlichen Vorschriften, auch unter Anwendung von Informations- und Kommunikationssystemen, wahrzunehmen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis i aufgeführten Qualifikationen verknüpft werden:
+
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
+
+b) betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln,
+
+c) Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten,
+
+d) betriebliches Qualitätsmanagement planen und darstellen,
+
+e) Aufgaben der Personalverwaltung wahrnehmen, den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung darstellen,
+
+f) Maßnahmen zur psychischen Verarbeitung beruflicher Eindrücke und Erlebnisse entwickeln und bewerten,
+
+g) betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,
+
+h) Betriebs- sowie Lagerausstattung und logistische Prozesse planen und darstellen,
+
+i) Chancen und Risiken betrieblicher Kooperation, auch unter Berücksichtigung von Betreibermodellen, darstellen und beurteilen.
 
 (3) Die Prüfung in Teil II ist schriftlich durchzuführen. Sie soll in jedem Handlungsfeld nicht länger als zwei Stunden und an einem Tag nicht länger als sechs Stunden dauern.
 

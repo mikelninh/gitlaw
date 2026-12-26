@@ -55,6 +55,8 @@
 
 5. die jederzeitige Widerruflichkeit der Einwilligung sowie darüber, dass die Rechtmäßigkeit der aufgrund der Einwilligung bis zum Widerruf erfolgten Zugriffe und Speicherungen im Sinne des § 25 Absatz 1 des Telekommunikation-Digitale-Dienste-Datenschutz-Gesetzes von dem Widerruf nicht berührt wird.
 
+Weitergehende Informationspflichten der Anbieter von digitalen Diensten bleiben unberührt.
+
 (3) Erteilt der Endnutzer die nach § 25 Absatz 1 des Telekommunikation-Digitale-Dienste-Datenschutz-Gesetzes erforderliche Einwilligung, müssen die Informationen, die der Einwilligungserklärung zugrunde lagen, mit der Einwilligungserklärung in einer für den Endnutzer leicht zugänglichen Weise dokumentiert werden.
 
 ### § 4 — Anforderungen an ein nutzerfreundliches Verfahren
@@ -87,7 +89,11 @@ Ein Verfahren zur Einwilligungsverwaltung ist wettbewerbskonform, wenn
 
 2. keinem Anbieter von digitalen Diensten, der den anerkannten Dienst zur Einwilligungsverwaltung einbindet, die Übermittlung der hierzu getroffenen Einstellungen der Endnutzer verweigert wird und
 
-3. in den Voreinstellungen der Benutzerschnittstelle des anerkannten Dienstes zur Einwilligungsverwaltung a)die Anbieter von digitalen Diensten in einer Liste einheitlich dargestellt werden, entweder alphabetisch geordnet nach den von dem Anbieter von digitalen Diensten gemäß § 5 Absatz 1 Nummer 1 des Digitale-Dienste-Gesetzes verfügbar gehaltenen Namen oder chronologisch geordnet nach der Reihenfolge der vom anerkannten Dienst zur Einwilligungsverwaltung gespeicherten Einstellungen zu den Anfragen von Anbietern von digitalen Diensten, undb)die Einstellungen der Endnutzer und die dafür erforderlichen Informationen einheitlich dargestellt werden. die Anbieter von digitalen Diensten in einer Liste einheitlich dargestellt werden, entweder alphabetisch geordnet nach den von dem Anbieter von digitalen Diensten gemäß § 5 Absatz 1 Nummer 1 des Digitale-Dienste-Gesetzes verfügbar gehaltenen Namen oder chronologisch geordnet nach der Reihenfolge der vom anerkannten Dienst zur Einwilligungsverwaltung gespeicherten Einstellungen zu den Anfragen von Anbietern von digitalen Diensten, und die Einstellungen der Endnutzer und die dafür erforderlichen Informationen einheitlich dargestellt werden.
+3. in den Voreinstellungen der Benutzerschnittstelle des anerkannten Dienstes zur Einwilligungsverwaltung
+
+a) die Anbieter von digitalen Diensten in einer Liste einheitlich dargestellt werden, entweder alphabetisch geordnet nach den von dem Anbieter von digitalen Diensten gemäß § 5 Absatz 1 Nummer 1 des Digitale-Dienste-Gesetzes verfügbar gehaltenen Namen oder chronologisch geordnet nach der Reihenfolge der vom anerkannten Dienst zur Einwilligungsverwaltung gespeicherten Einstellungen zu den Anfragen von Anbietern von digitalen Diensten, und
+
+b) die Einstellungen der Endnutzer und die dafür erforderlichen Informationen einheitlich dargestellt werden.
 
 ### § 7 — Anforderungen an Technologien und Konfigurationen für das Zusammenwirken mit Anbietern von digitalen Diensten und mit Abruf- und Darstellungssoftware
 
@@ -137,7 +143,13 @@ Ein Dienst zur Einwilligungsverwaltung wird auf Antrag anerkannt, wenn er
 
 5. seine Telefonnummer und seine E-Mail-Adresse oder andere vorhandene von ihm zur Verfügung gestellte Online-Kommunikationsmittel, sofern diese gewährleisten, dass der Endnutzer seine Korrespondenz mit ihm, einschließlich Datum und Uhrzeit der Korrespondenz, auf einem dauerhaften Datenträger speichern kann,
 
-6. Angaben zu seiner wirtschaftlichen und organisatorischen Struktur einschließlich Angaben zu seiner Finanzierung sowie Angaben, aus denen sich ergibt, dass er a)kein wirtschaftliches Eigeninteresse an der Einwilligung der Endnutzer und an den verwalteten Daten hat undb)rechtlich und organisatorisch unabhängig von Unternehmen ist, die ein solches Interesse haben können. kein wirtschaftliches Eigeninteresse an der Einwilligung der Endnutzer und an den verwalteten Daten hat und rechtlich und organisatorisch unabhängig von Unternehmen ist, die ein solches Interesse haben können.
+6. Angaben zu seiner wirtschaftlichen und organisatorischen Struktur einschließlich Angaben zu seiner Finanzierung sowie Angaben, aus denen sich ergibt, dass er
+
+a) kein wirtschaftliches Eigeninteresse an der Einwilligung der Endnutzer und an den verwalteten Daten hat und
+
+b) rechtlich und organisatorisch unabhängig von Unternehmen ist, die ein solches Interesse haben können.
+
+Bedient sich der Anbieter eines Dienstes zur Einwilligungsverwaltung Auftragsverarbeitern nach Artikel 28 der Verordnung (EU) 2016/679, so muss der Antrag die Angaben nach Satz 1 Nummer 1 bis 6 entsprechend für diese Auftragsverarbeiter enthalten.
 
 (4) Dem Antrag sind beizufügen:
 
@@ -159,7 +171,11 @@ Das nach § 26 Absatz 1 Nummer 4 des Telekommunikation-Digitale-Dienste-Datensch
 
 3. zu den technischen und organisatorischen Maßnahmen, mit denen sichergestellt wird, dass personenbezogene Daten und die Einstellungen der Endnutzer ausschließlich für die Funktionen des Dienstes zur Einwilligungsverwaltung verarbeitet werden,
 
-4. zu den erforderlichen technischen und organisatorischen Maßnahmen, die getroffen werden, a)um personenbezogene Daten vor unbefugten Zugriffen zu schützen undb)um die Verfügbarkeit der personenbezogenen Daten und den Zugang zu ihnen zu gewährleisten, und um personenbezogene Daten vor unbefugten Zugriffen zu schützen und um die Verfügbarkeit der personenbezogenen Daten und den Zugang zu ihnen zu gewährleisten, und
+4. zu den erforderlichen technischen und organisatorischen Maßnahmen, die getroffen werden,
+
+a) um personenbezogene Daten vor unbefugten Zugriffen zu schützen und
+
+b) um die Verfügbarkeit der personenbezogenen Daten und den Zugang zu ihnen zu gewährleisten, und
 
 5. zu den technischen und organisatorischen Maßnahmen, mit denen Risiken für die Integrität, Vertraulichkeit und Verfügbarkeit des angebotenen Dienstes erkannt und so weit wie möglich minimiert werden können.
 

@@ -1,5 +1,4 @@
-# Verordnung zur Festsetzung des Ausgleichs für die
-Erfüllung bahnpolizeilicher Aufgaben der Bundespolizei
+# Verordnung zur Festsetzung des Ausgleichs für die Erfüllung bahnpolizeilicher Aufgaben der Bundespolizei
 
 **Abkürzung:** BGSAAusglV
 **Ausfertigungsdatum:** 2000-12-06

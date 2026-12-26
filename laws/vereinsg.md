@@ -24,27 +24,31 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 (2) Vereine im Sinne dieses Gesetzes sind nicht
 
-1.
+1. politische Parteien im Sinne des Artikels 21 des Grundgesetzes,
 
-2.
+2. Fraktionen des Deutschen Bundestages und der Parlamente der Länder.
 
 ## Zweiter Abschnitt: Verbot von Vereinen
 
 ### § 3 — Verbot
 
-(1) Ein Verein darf erst dann als verboten (Artikel 9 Abs. 2 des Grundgesetzes) behandelt werden, wenn durch Verfügung der Verbotsbehörde festgestellt ist, daß seine Zwecke oder seine Tätigkeit den Strafgesetzen zuwiderlaufen oder daß er sich gegen die verfassungsmäßige Ordnung oder den Gedanken der Völkerverständigung richtet; in der Verfügung ist die Auflösung des Vereins anzuordnen (Verbot). Mit dem Verbot ist in der Regel die Beschlagnahme und die Einziehung zu verbinden.
+(1) Ein Verein darf erst dann als verboten (Artikel 9 Abs. 2 des Grundgesetzes) behandelt werden, wenn durch Verfügung der Verbotsbehörde festgestellt ist, daß seine Zwecke oder seine Tätigkeit den Strafgesetzen zuwiderlaufen oder daß er sich gegen die verfassungsmäßige Ordnung oder den Gedanken der Völkerverständigung richtet; in der Verfügung ist die Auflösung des Vereins anzuordnen (Verbot). Mit dem Verbot ist in der Regel die Beschlagnahme und die Einziehung
 
-1.
+1. des Vereinsvermögens,
 
-2.
+2. von Forderungen Dritter, soweit die Einziehung in § 12 Abs. 1 vorgesehen ist, und
 
-3.
+3. von Sachen Dritter, soweit der Berechtigte durch die Überlassung der Sachen an den Verein dessen verfassungswidrige Bestrebungen vorsätzlich gefördert hat oder die Sachen zur Förderung dieser Bestrebungen bestimmt sind,
 
-(2) Verbotsbehörde ist Die oberste Landesbehörde oder die nach Landesrecht zuständige Behörde entscheidet im Benehmen mit dem Bundesministerium des Innern, für Bau und Heimat, wenn sich das Verbot gegen den Teilverein eines Vereins richtet, für dessen Verbot nach Satz 1 Nr. 2 das Bundesministerium des Innern, für Bau und Heimat zuständig ist. Das Bundesministerium des Innern, für Bau und Heimat entscheidet im Benehmen mit Behörden, die nach Satz 1 Nr. 1 für das Verbot von Teilvereinen zuständig gewesen wären.
+zu verbinden.
 
-1.
+(2) Verbotsbehörde ist
 
-2.
+1. die obersten Landesbehörde oder die nach Landesrecht zuständige Behörde für Vereine und Teilvereine, deren erkennbare Organisation und Tätigkeit sich auf das Gebiet eines Landes beschränken;
+
+2. das Bundesministerium des Innern, für Bau und Heimat für Vereine und Teilvereine, deren Organisation oder Tätigkeit sich über das Gebiet eines Landes hinaus erstreckt.
+
+Die oberste Landesbehörde oder die nach Landesrecht zuständige Behörde entscheidet im Benehmen mit dem Bundesministerium des Innern, für Bau und Heimat, wenn sich das Verbot gegen den Teilverein eines Vereins richtet, für dessen Verbot nach Satz 1 Nr. 2 das Bundesministerium des Innern, für Bau und Heimat zuständig ist. Das Bundesministerium des Innern, für Bau und Heimat entscheidet im Benehmen mit Behörden, die nach Satz 1 Nr. 1 für das Verbot von Teilvereinen zuständig gewesen wären.
 
 (3) Das Verbot erstreckt sich, wenn es nicht ausdrücklich beschränkt wird, auf alle Organisationen, die dem Verein derart eingegliedert sind, daß sie nach dem Gesamtbild der tatsächlichen Verhältnisse als Gliederung dieses Vereins erscheinen (Teilorganisationen). Auf nichtgebietliche Teilorganisationen mit eigener Rechtspersönlichkeit erstreckt sich das Verbot nur, wenn sie in der Verbotsverfügung ausdrücklich benannt sind.
 
@@ -52,11 +56,11 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 (5) Die Verbotsbehörde kann das Verbot auch auf Handlungen von Mitgliedern des Vereins stützen, wenn
 
-1.
+1. ein Zusammenhang zur Tätigkeit im Verein oder zu seiner Zielsetzung besteht,
 
-2.
+2. die Handlungen auf einer organisierten Willensbildung beruhen und
 
-3.
+3. nach den Umständen anzunehmen ist, daß sie vom Verein geduldet werden.
 
 ### § 4 — Ermittlungen
 
@@ -82,8 +86,7 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 (2) Widerspruch und Anfechtungsklage gegen Maßnahmen zum Vollzug des Verbots haben keine aufschiebende Wirkung.
 
-### § 7 — Unanfechtbarkeit des Verbots, Eintragung in öffentliche
-Register
+### § 7 — Unanfechtbarkeit des Verbots, Eintragung in öffentliche Register
 
 (1) Ist das Verbot unanfechtbar geworden, so ist sein verfügender Teil nochmals unter Hinweis auf die Unanfechtbarkeit im Bundesanzeiger und in dem in § 3 Abs. 4 Satz 2 genannten Mitteilungsblatt zu veröffentlichen.
 
@@ -97,11 +100,13 @@ Register
 
 ### § 9 — Kennzeichenverbot
 
-(1) Kennzeichen des verbotenen Vereins dürfen für die Dauer der Vollziehbarkeit des Verbots nicht mehr verwendet werden. Ausgenommen ist eine Verwendung von Kennzeichen im Rahmen der staatsbürgerlichen Aufklärung, der Abwehr verfassungswidriger Bestrebungen und ähnlicher Zwecke.
+(1) Kennzeichen des verbotenen Vereins dürfen für die Dauer der Vollziehbarkeit des Verbots nicht mehr
 
-1.
+1. öffentlich, in einer Versammlung oder
 
-2.
+2. in einem Inhalt (§ 11 Absatz 3 des Strafgesetzbuches), der verbreitet wird oder zur Verbreitung bestimmt ist,
+
+verwendet werden. Ausgenommen ist eine Verwendung von Kennzeichen im Rahmen der staatsbürgerlichen Aufklärung, der Abwehr verfassungswidriger Bestrebungen und ähnlicher Zwecke.
 
 (2) Kennzeichen im Sinne des Absatzes 1 sind insbesondere Fahnen, Abzeichen, Uniformstücke, Parolen und Grußformen. Den in Satz 1 genannten Kennzeichen stehen solche gleich, die ihnen zum Verwechseln ähnlich sind.
 
@@ -109,8 +114,7 @@ Register
 
 (4) Diese Vorschriften gelten auch für die Verwendung von Kennzeichen einer Ersatzorganisation für die Dauer der Vollziehbarkeit einer Verfügung nach § 8 Abs. 2 Satz 1.
 
-## Dritter Abschnitt: Beschlagnahme und Einziehung des
-Vermögens verbotener Vereine
+## Dritter Abschnitt: Beschlagnahme und Einziehung des Vermögens verbotener Vereine
 
 ### § 10 — Vermögensbeschlagnahme
 
@@ -136,11 +140,13 @@ Vermögens verbotener Vereine
 
 ### § 12 — Einziehung von Gegenständen Dritter
 
-(1) Die Verbotsbehörde oder die Einziehungsbehörde zieht Forderungen Dritter gegen den Verein ein, wenn Hat der Gläubiger eine solche Forderung durch Abtretung erworben, so kann sie nur eingezogen werden, wenn der Gläubiger die in Satz 1 bezeichneten Tatsachen bei dem Erwerb kannte.
+(1) Die Verbotsbehörde oder die Einziehungsbehörde zieht Forderungen Dritter gegen den Verein ein, wenn
 
-1.
+1. sie aus Beziehungen entstanden sind, die sich nach Art, Umfang oder Zweck als eine vorsätzliche Förderung der verfassungswidrigen Bestrebungen des Vereins darstellen, oder
 
-2.
+2. sie begründet wurden, um Vermögenswerte des Vereins dem behördlichen Zugriff zu entziehen oder den Wert des Vereinsvermögens zu mindern.
+
+Hat der Gläubiger eine solche Forderung durch Abtretung erworben, so kann sie nur eingezogen werden, wenn der Gläubiger die in Satz 1 bezeichneten Tatsachen bei dem Erwerb kannte.
 
 (2) Sachen Dritter werden eingezogen, wenn der Berechtigte durch die Überlassung der Sachen an den Verein dessen verfassungswidrige Bestrebungen vorsätzlich gefördert hat oder die Sachen zur Förderung dieser Bestrebungen bestimmt sind.
 
@@ -168,15 +174,15 @@ Vermögens verbotener Vereine
 
 (2) Ausländervereine können verboten werden, soweit ihr Zweck oder ihre Tätigkeit
 
-1.
+1. die politische Willensbildung in der Bundesrepublik Deutschland oder das friedliche Zusammenleben von Deutschen und Ausländern oder von verschiedenen Ausländergruppen im Bundesgebiet, die öffentliche Sicherheit oder Ordnung oder sonstige erhebliche Interessen der Bundesrepublik Deutschland beeinträchtigt oder gefährdet,
 
-2.
+2. den völkerrechtlichen Verpflichtungen der Bundesrepublik Deutschland zuwiderläuft,
 
-3.
+3. Bestrebungen außerhalb des Bundesgebiets fördert, deren Ziele oder Mittel mit den Grundwerten einer die Würde des Menschen achtenden staatlichen Ordnung unvereinbar sind,
 
-4.
+4. Gewaltanwendung als Mittel zur Durchsetzung politischer, religiöser oder sonstiger Belange unterstützt, befürwortet oder hervorrufen soll oder
 
-5.
+5. Vereinigungen innerhalb oder außerhalb des Bundesgebiets unterstützt, die Anschläge gegen Personen oder Sachen veranlassen, befürworten oder androhen.
 
 (3) Anstelle des Vereinsverbots kann die Verbotsbehörde gegenüber Ausländervereinen Betätigungsverbote erlassen, die sie auch auf bestimmte Handlungen oder bestimmte Personen beschränken kann. Im übrigen bleiben Ausländervereinen gegenüber die gesetzlichen Vorschriften zur Wahrung der öffentlichen Sicherheit oder Ordnung unberührt.
 
@@ -200,13 +206,13 @@ Vermögens verbotener Vereine
 
 Die Vorschriften dieses Gesetzes sind auf Aktiengesellschaften, Kommanditgesellschaften auf Aktien, Gesellschaften mit beschränkter Haftung, konzessionierte Wirtschaftsvereine nach § 22 des Bürgerlichen Gesetzbuches, Europäische Gesellschaften, Genossenschaften, Europäische Genossenschaften und Versicherungsvereine auf Gegenseitigkeit nur anzuwenden,
 
-1.
+1. wenn sie sich gegen die verfassungsmäßige Ordnung oder gegen den Gedanken der Völkerverständigung richten oder
 
-2.
+2. wenn ihre Zwecke oder ihre Tätigkeit den in § 74a Abs. 1 oder § 120 Abs. 1 und 2 des Gerichtsverfassungsgesetzes genannten Strafgesetzen oder dem § 130 des Strafgesetzbuches zuwiderlaufen oder
 
-3.
+3. wenn sie von einem Verbot, das aus einem der in Nummer 1 oder 2 genannten Gründe erlassen wurde, nach § 3 Abs. 3 als Teilorganisation erfaßt werden, oder
 
-4.
+4. wenn sie Ersatzorganisation eines Vereins sind, der aus einem der in Nummer 1 oder 2 genannten Gründe verboten wurde.
 
 ### § 18 — Räumlicher Geltungsbereich von Vereinsverboten
 
@@ -218,33 +224,35 @@ Verbote von Vereinen, die ihren Sitz außerhalb des räumlichen Geltungsbereichs
 
 Die Bundesregierung kann durch Rechtsverordnung mit Zustimmung des Bundesrates
 
-1.
+1. Bestimmungen über den Vollzug des Verbotes, insbesondere die Durchführung der Auflösung eines Vereins, die Durchführung und Aufhebung der Beschlagnahme sowie die Verwaltung des Vereinsvermögens während der Beschlagnahme erlassen,
 
-2.
+2. Bestimmungen über das Verfahren der Einziehung, die Ausschlußfrist (§ 13 Abs. 1 Satz 1), die vorzeitige Befriedigung von Gläubigern (§ 13 Abs. 1 Satz 2), die Anwendung des § 13 Abs. 2 oder die Berichtigung des Grundbuchs treffen und das Insolvenzverfahren über die besondere Vermögensmasse in Anpassung an die besonderen Gegebenheiten bei der Einziehung näher regeln,
 
-3.
+3. nähere Vorschriften über die Verwendung des eingezogenen Vermögens treffen,
 
-4.
+4. Ausländervereine und ausländische Vereine einer Anmelde- und Auskunftspflicht unterwerfen, Vorschriften über Inhalt, Form und Verfahren der Anmeldung erlassen und die Auskunftspflicht näher regeln.
 
 ### § 20 — Zuwiderhandlungen gegen Verbote
 
-(1) Wer im räumlichen Geltungsbereichs dieses Gesetzes durch eine darin ausgeübte Tätigkeit wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft, wenn die Tat nicht in den §§ 84, 85, 86a oder den §§ 129 bis 129b des Strafgesetzbuches mit Strafe bedroht ist. In den Fällen der Nummer 5 gilt § 9 Absatz 1 Satz 2, Absatz 2 oder 3 entsprechend.
+(1) Wer im räumlichen Geltungsbereichs dieses Gesetzes durch eine darin ausgeübte Tätigkeit
 
-1.
+1. den organisatorischen Zusammenhalt eines Vereins entgegen einem vollziehbaren Verbot oder entgegen einer vollziehbaren Feststellung, daß er Ersatzorganisation eines verbotenen Vereins ist, aufrechterhält oder sich in einem solchen Verein als Mitglied betätigt,
 
-2.
+2. den organisatorischen Zusammenhalt einer Partei oder eines Vereins entgegen einer vollziehbaren Feststellung, daß sie Ersatzorganisation einer verbotenen Partei sind (§ 33 Abs. 3 des Parteiengesetzes), aufrechterhält oder sich in einer solchen Partei oder in einem solchen Verein als Mitglied betätigt,
 
-3.
+3. den organisatorischen Zusammenhalt eines Vereines oder einer Partei der in den Nummern 1 und 2 bezeichneten Art oder deren weitere Betätigung unterstützt,
 
-4.
+4. einem vollziehbaren Verbot nach § 14 Abs. 3 Satz 1 oder § 18 Satz 2 zuwiderhandelt oder
 
-5.
+5. Kennzeichen einer der in den Nummern 1 und 2 bezeichneten Vereine oder Parteien oder eines von einem Betätigungsverbot nach § 15 Abs. 1 in Verbindung mit § 14 Abs. 3 Satz 1 betroffenen Vereins während der Vollziehbarkeit des Verbots oder der Feststellung verbreitet oder öffentlich oder in einer Versammlung verwendet,
+
+wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft, wenn die Tat nicht in den §§ 84, 85, 86a oder den §§ 129 bis 129b des Strafgesetzbuches mit Strafe bedroht ist. In den Fällen der Nummer 5 gilt § 9 Absatz 1 Satz 2, Absatz 2 oder 3 entsprechend.
 
 (2) Das Gericht kann von einer Bestrafung nach Absatz 1 absehen, wenn
 
-1.
+1. bei Beteiligten die Schuld gering oder deren Mitwirkung von untergeordneter Bedeutung ist oder
 
-2.
+2. der Täter sich freiwillig und ernsthaft bemüht, das Fortbestehen der Partei oder des Vereins zu verhindern; erreicht er dieses Ziel oder wird es ohne sein Bemühen erreicht, so wird der Täter nicht bestraft.
 
 (3) Kennzeichen, auf die sich eine Straftat nach Absatz 1 Nr. 5 bezieht, können eingezogen werden.
 
@@ -266,15 +274,15 @@ Die Bundesregierung kann durch Rechtsverordnung mit Zustimmung des Bundesrates
 
 (2) Unberührt bleiben
 
-1.
+1. § 39 Abs. 2 des Gesetzes über das Bundesverfassungsgericht,
 
-2.
+2. die §§ 43 und 44 des Bürgerlichen Gesetzbuches,
 
-3.
+3. § 62 des Gesetzes betreffend die Gesellschaften mit beschränkter Haftung, §§ 288 bis 293 des Aktiengesetzes, § 81 des Gesetzes betreffend die Erwerbs- und Wirtschaftsgenossenschaften, § 304 des Versicherungsaufsichtsgesetzes und § 38 Abs. 1 des Gesetzes über das Kreditwesen,
 
-4.
+4. § 13 des Gesetzes über die Rechtsstellung heimatloser Ausländer im Bundesgebiet vom 25. April 1951 (Bundesgesetzbl. I S. 269) und
 
-5.
+5. die in zwischenstaatlichen Vereinbarungen getroffenen Sonderregelungen über Ausländervereine und ausländische Vereine.
 
 ### § 30a — Zuständige Stelle zur Ausführung der Verordnung (EU, Euratom) Nr. 1141/2014
 

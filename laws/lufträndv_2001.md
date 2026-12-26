@@ -1,6 +1,4 @@
-# Verordnung zur Änderung luftrechtlicher Vorschriften über den
-Transport gefährlicher Güter und die Zulassung von Luftsportgeräten
-und Flugmodellen
+# Verordnung zur Änderung luftrechtlicher Vorschriften über den Transport gefährlicher Güter und die Zulassung von Luftsportgeräten und Flugmodellen
 
 **Abkürzung:** LuftRÄndV 2001
 **Ausfertigungsdatum:** 2001-06-13

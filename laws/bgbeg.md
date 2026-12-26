@@ -2,7 +2,8 @@
 
 **Abkürzung:** BGBEG
 **Ausfertigungsdatum:** 1896-08-18
-**Stand:** Neugefasst durch Bek. v. 21.9.1994 I 2494; 1997, 1061;
+**Stand:** zuletzt geändert durch Art. 16 G v. 22.10.2026 I Nr. 321
+**Hinweis:** Neugefasst durch Bek. v. 21.9.1994 I 2494; 1997, 1061;
 
 ---
 
@@ -21,9 +22,25 @@ Gesetz im Sinne des Bürgerlichen Gesetzbuchs und dieses Gesetzes ist jede Recht
 
 Soweit nicht
 
-1. unmittelbar anwendbare Regelungen der Europäischen Union in ihrer jeweils geltenden Fassung, insbesondere a)die Verordnung (EG) Nr. 864/2007 des Europäischen Parlaments und des Rates vom 11. Juli 2007 über das auf außervertragliche Schuldverhältnisse anzuwendende Recht (Rom II),b)die Verordnung (EG) Nr. 593/2008 des Europäischen Parlaments und des Rates vom 17. Juni 2008 über das auf vertragliche Schuldverhältnisse anzuwendende Recht (Rom I),c)Artikel 15 der Verordnung (EG) Nr. 4/2009 des Rates vom 18. Dezember 2008 über die Zuständigkeit, das anwendbare Recht, die Anerkennung und Vollstreckung von Entscheidungen und die Zusammenarbeit in Unterhaltssachen in Verbindung mit dem Haager Protokoll vom 23. November 2007 über das auf Unterhaltspflichten anzuwendende Recht,d)die Verordnung (EU) Nr. 1259/2010 des Rates vom 20. Dezember 2010 zur Durchführung einer Verstärkten Zusammenarbeit im Bereich des auf die Ehescheidung und Trennung ohne Auflösung des Ehebandes anzuwendenden Rechts,e)die Verordnung (EU) Nr. 650/2012 des Europäischen Parlaments und des Rates vom 4. Juli 2012 über die Zuständigkeit, das anzuwendende Recht, die Anerkennung und Vollstreckung von Entscheidungen und die Annahme und Vollstreckung öffentlicher Urkunden in Erbsachen sowie zur Einführung eines Europäischen Nachlasszeugnisses,f)die Verordnung (EU) 2016/1103 des Rates vom 24. Juni 2016 zur Durchführung einer Verstärkten Zusammenarbeit im Bereich der Zuständigkeit, des anzuwendenden Rechts und der Anerkennung und Vollstreckung von Entscheidungen in Fragen des ehelichen Güterstands sowieg)die Verordnung (EU) 2016/1104 des Rates vom 24. Juni 2016 zur Durchführung der Verstärkten Zusammenarbeit im Bereich der Zuständigkeit, des anzuwendenden Rechts und der Anerkennung und Vollstreckung von Entscheidungen in Fragen güterrechtlicher Wirkungen eingetragener Partnerschaften oder die Verordnung (EG) Nr. 864/2007 des Europäischen Parlaments und des Rates vom 11. Juli 2007 über das auf außervertragliche Schuldverhältnisse anzuwendende Recht (Rom II), die Verordnung (EG) Nr. 593/2008 des Europäischen Parlaments und des Rates vom 17. Juni 2008 über das auf vertragliche Schuldverhältnisse anzuwendende Recht (Rom I), Artikel 15 der Verordnung (EG) Nr. 4/2009 des Rates vom 18. Dezember 2008 über die Zuständigkeit, das anwendbare Recht, die Anerkennung und Vollstreckung von Entscheidungen und die Zusammenarbeit in Unterhaltssachen in Verbindung mit dem Haager Protokoll vom 23. November 2007 über das auf Unterhaltspflichten anzuwendende Recht, die Verordnung (EU) Nr. 1259/2010 des Rates vom 20. Dezember 2010 zur Durchführung einer Verstärkten Zusammenarbeit im Bereich des auf die Ehescheidung und Trennung ohne Auflösung des Ehebandes anzuwendenden Rechts, die Verordnung (EU) Nr. 650/2012 des Europäischen Parlaments und des Rates vom 4. Juli 2012 über die Zuständigkeit, das anzuwendende Recht, die Anerkennung und Vollstreckung von Entscheidungen und die Annahme und Vollstreckung öffentlicher Urkunden in Erbsachen sowie zur Einführung eines Europäischen Nachlasszeugnisses, die Verordnung (EU) 2016/1103 des Rates vom 24. Juni 2016 zur Durchführung einer Verstärkten Zusammenarbeit im Bereich der Zuständigkeit, des anzuwendenden Rechts und der Anerkennung und Vollstreckung von Entscheidungen in Fragen des ehelichen Güterstands sowie die Verordnung (EU) 2016/1104 des Rates vom 24. Juni 2016 zur Durchführung der Verstärkten Zusammenarbeit im Bereich der Zuständigkeit, des anzuwendenden Rechts und der Anerkennung und Vollstreckung von Entscheidungen in Fragen güterrechtlicher Wirkungen eingetragener Partnerschaften oder
+1. unmittelbar anwendbare Regelungen der Europäischen Union in ihrer jeweils geltenden Fassung, insbesondere
+
+a) die Verordnung (EG) Nr. 864/2007 des Europäischen Parlaments und des Rates vom 11. Juli 2007 über das auf außervertragliche Schuldverhältnisse anzuwendende Recht (Rom II),
+
+b) die Verordnung (EG) Nr. 593/2008 des Europäischen Parlaments und des Rates vom 17. Juni 2008 über das auf vertragliche Schuldverhältnisse anzuwendende Recht (Rom I),
+
+c) Artikel 15 der Verordnung (EG) Nr. 4/2009 des Rates vom 18. Dezember 2008 über die Zuständigkeit, das anwendbare Recht, die Anerkennung und Vollstreckung von Entscheidungen und die Zusammenarbeit in Unterhaltssachen in Verbindung mit dem Haager Protokoll vom 23. November 2007 über das auf Unterhaltspflichten anzuwendende Recht,
+
+d) die Verordnung (EU) Nr. 1259/2010 des Rates vom 20. Dezember 2010 zur Durchführung einer Verstärkten Zusammenarbeit im Bereich des auf die Ehescheidung und Trennung ohne Auflösung des Ehebandes anzuwendenden Rechts,
+
+e) die Verordnung (EU) Nr. 650/2012 des Europäischen Parlaments und des Rates vom 4. Juli 2012 über die Zuständigkeit, das anzuwendende Recht, die Anerkennung und Vollstreckung von Entscheidungen und die Annahme und Vollstreckung öffentlicher Urkunden in Erbsachen sowie zur Einführung eines Europäischen Nachlasszeugnisses,
+
+f) die Verordnung (EU) 2016/1103 des Rates vom 24. Juni 2016 zur Durchführung einer Verstärkten Zusammenarbeit im Bereich der Zuständigkeit, des anzuwendenden Rechts und der Anerkennung und Vollstreckung von Entscheidungen in Fragen des ehelichen Güterstands sowie
+
+g) die Verordnung (EU) 2016/1104 des Rates vom 24. Juni 2016 zur Durchführung der Verstärkten Zusammenarbeit im Bereich der Zuständigkeit, des anzuwendenden Rechts und der Anerkennung und Vollstreckung von Entscheidungen in Fragen güterrechtlicher Wirkungen eingetragener Partnerschaften oder
 
 2. Regelungen in völkerrechtlichen Vereinbarungen, soweit sie unmittelbar anwendbares innerstaatliches Recht geworden sind,
+
+maßgeblich sind, bestimmt sich das anzuwendende Recht bei Sachverhalten mit einer Verbindung zu einem ausländischen Staat nach den Vorschriften dieses Kapitels (Internationales Privatrecht).
 
 ## Art 4: Verweisung
 
@@ -101,6 +118,8 @@ Die Todeserklärung, die Feststellung des Todes und des Todeszeitpunkts sowie Le
 
 2. in dem einer von ihnen seinen gewöhnlichen Aufenthalt hat.
 
+Nach der Eheschließung abgegebene Erklärungen müssen öffentlich beglaubigt werden.
+
 (3) Der Inhaber der elterlichen Sorge kann durch Erklärung gegenüber dem Standesamt bestimmen, dass ein Kind den Namen erhalten soll
 
 1. nach dem Recht des Staates, dem ein Elternteil oder das Kind angehört,
@@ -108,6 +127,8 @@ Die Todeserklärung, die Feststellung des Todes und des Todeszeitpunkts sowie Le
 2. nach deutschem Recht, wenn ein Elternteil seinen gewöhnlichen Aufenthalt im Inland hat, oder
 
 3. nach dem Recht des Staates, dem ein den Namen Erteilender angehört.
+
+Nach der Beurkundung der Geburt abgegebene Erklärungen müssen öffentlich beglaubigt werden.
 
 (4) Im Übrigen kann eine Person durch Erklärung gegenüber dem Standesamt für ihren Namen das Recht des Staates wählen, dem sie angehört. Die Erklärung muss öffentlich beglaubigt werden.
 
@@ -162,6 +183,8 @@ Wird ein Vertrag zwischen Personen geschlossen, die sich in demselben Staat befi
 2. das Recht des Staates, in dem beide Ehegatten ihren gewöhnlichen Aufenthalt während der Ehe zuletzt hatten, wenn einer von ihnen im Zeitpunkt der Rechtswahl dort noch seinen gewöhnlichen Aufenthalt hat, oder
 
 3. ungeachtet des Artikels 5 Absatz 1 das Recht des Staates, dem ein Ehegatte im Zeitpunkt der Rechtswahl angehört.
+
+Die Rechtswahl muss notariell beurkundet werden. Wird sie nicht im Inland vorgenommen, so genügt es, wenn sie den Formerfordernissen für einen Ehevertrag nach dem gewählten Recht oder am Ort der Rechtswahl entspricht.
 
 (2) Sofern die Ehegatten keine Rechtswahl getroffen haben, gilt
 
@@ -341,7 +364,13 @@ Für Ansprüche aus beeinträchtigenden Einwirkungen, die von einem Grundstück 
 
 2. bei Wasserfahrzeugen der Staat der Registereintragung, sonst des Heimathafens oder des Heimatorts,
 
-3. bei Schienenfahrzeugen a)der Staat der Zulassung,b)mangels Zulassung der Staat der Registrierung oderc)bei Registrierung in einem supranationalen Register der Staat, dem das Schienenfahrzeug in diesem Register zugeordnet ist. der Staat der Zulassung, mangels Zulassung der Staat der Registrierung oder bei Registrierung in einem supranationalen Register der Staat, dem das Schienenfahrzeug in diesem Register zugeordnet ist.
+3. bei Schienenfahrzeugen
+
+a) der Staat der Zulassung,
+
+b) mangels Zulassung der Staat der Registrierung oder
+
+c) bei Registrierung in einem supranationalen Register der Staat, dem das Schienenfahrzeug in diesem Register zugeordnet ist.
 
 (2) Die Entstehung gesetzlicher Sicherungsrechte an diesen Fahrzeugen unterliegt dem Recht, das auf die zu sichernde Forderung anzuwenden ist. Für die Rangfolge mehrerer Sicherungsrechte gilt Artikel 43 Abs. 1.
 
@@ -358,7 +387,7 @@ Die geschädigte Person kann das ihr nach Artikel 7 der Verordnung (EG) Nr. 864/
 ## Art 46b: Verbraucherschutz für besondere Gebiete
 
 
-(1) Unterliegt ein Vertrag auf Grund einer Rechtswahl nicht dem Recht eines Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum, weist der Vertrag jedoch einen engen Zusammenhang mit dem Gebiet eines dieser Staaten auf, so sind die im Gebiet dieses Staates geltenden Bestimmungen zur Umsetzung der Verbraucherschutzrichtlinien gleichwohl anzuwenden.
+(1) Unterliegt ein Vertrag auf Grund einer Rechtswahl nicht dem Recht eines Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum, weist der Vertrag jedoch einen engen Zusammenhang mit dem Gebiet eines dieser Staaten auf, so sind die im Gebiet dieses Staates geltenden Bestimmungen zur Umsetzung der Verbraucherschutzrichtlinie gleichwohl anzuwenden.
 
 (2) Ein enger Zusammenhang ist insbesondere anzunehmen, wenn der Unternehmer
 
@@ -366,13 +395,9 @@ Die geschädigte Person kann das ihr nach Artikel 7 der Verordnung (EG) Nr. 864/
 
 2. eine solche Tätigkeit auf irgendeinem Wege auf diesen Mitgliedstaat der Europäischen Union oder einen anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder auf mehrere Staaten, einschließlich dieses Staates, ausrichtet
 
-(3) Verbraucherschutzrichtlinien im Sinne dieser Vorschrift sind in ihrer jeweils geltenden Fassung:
+und der Vertrag in den Bereich dieser Tätigkeit fällt.
 
-1. die Richtlinie 93/13/EWG des Rates vom 5. April 1993 über missbräuchliche Klauseln in Verbraucherverträgen (ABl. L 95 vom 21.4.1993, S. 29);
-
-2. die Richtlinie 2002/65/EG des Europäischen Parlaments und des Rates vom 23. September 2002 über den Fernabsatz von Finanzdienstleistungen an Verbraucher und zur Änderung der Richtlinie 90/619/EWG des Rates und der Richtlinien 97/7/EG und 98/27/EG (ABl. L 271 vom 9.10.2002, S. 16);
-
-3. die Richtlinie 2008/48/EG des Europäischen Parlaments und des Rates vom 23. April 2008 über Verbraucherkreditverträge und zur Aufhebung der Richtlinie 87/102/EWG des Rates (ABl. L 133 vom 22.5.2008, S. 66).
+(3) Verbraucherschutzrichtlinie im Sinne dieser Vorschrift ist die Richtlinie 93/13/EWG.
 
 (4) Unterliegt ein Teilzeitnutzungsvertrag, ein Vertrag über ein langfristiges Urlaubsprodukt, ein Wiederverkaufsvertrag oder ein Tauschvertrag im Sinne von Artikel 2 Absatz 1 Buchstabe a bis d der Richtlinie 2008/122/EG des Europäischen Parlaments und des Rates vom 14. Januar 2009 über den Schutz der Verbraucher im Hinblick auf bestimmte Aspekte von Teilzeitnutzungsverträgen, Verträgen über langfristige Urlaubsprodukte sowie Wiederverkaufs- und Tauschverträgen (ABl. L 33 vom 3.2.2009, S. 10) nicht dem Recht eines Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum, so darf Verbrauchern der in Umsetzung dieser Richtlinie gewährte Schutz nicht vorenthalten werden, wenn
 
@@ -389,11 +414,15 @@ Die geschädigte Person kann das ihr nach Artikel 7 der Verordnung (EG) Nr. 864/
 
 2. richtet der Reiseveranstalter seine Tätigkeit im Sinne der Nummer 1 auf einen Mitgliedstaat der Europäischen Union oder einen anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum aus,
 
+so sind die sachrechtlichen Vorschriften anzuwenden, die der in Nummer 1 oder Nummer 2 genannte Staat zur Umsetzung des Artikels 17 der Richtlinie (EU) 2015/2302 des Europäischen Parlaments und des Rates vom 25. November 2015 über Pauschalreisen und verbundene Reiseleistungen, zur Änderung der Verordnung (EG) Nr. 2006/2004 und der Richtlinie 2011/83/EU des Europäischen Parlaments und des Rates sowie zur Aufhebung der Richtlinie 90/314/EWG des Rates (ABl. L 326 vom 11.12.2015, S. 1) erlassen hat, sofern der Vertrag in den Bereich dieser Tätigkeit fällt.
+
 (2) Hat der Vermittler verbundener Reiseleistungen im Zeitpunkt des Vertragsschlusses seine Niederlassung im Sinne des § 4 Absatz 3 der Gewerbeordnung weder in einem Mitgliedstaat der Europäischen Union noch einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum und
 
 1. vermittelt er verbundene Reiseleistungen in einem Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder bietet er sie dort zur Vermittlung an oder
 
 2. richtet er seine Vermittlungstätigkeit auf einen Mitgliedstaat der Europäischen Union oder einen anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum aus,
+
+so sind die sachrechtlichen Vorschriften anzuwenden, die der in Nummer 1 oder Nummer 2 genannte Staat zur Umsetzung des Artikels 19 Absatz 1 in Verbindung mit Artikel 17 und des Artikels 19 Absatz 3 der Richtlinie (EU) 2015/2302 erlassen hat, sofern der Vertrag in den Bereich dieser Tätigkeit fällt.
 
 (3) Hat der Vermittler verbundener Reiseleistungen in dem nach Artikel 251 § 1 maßgeblichen Zeitpunkt seine Niederlassung im Sinne des § 4 Absatz 3 der Gewerbeordnung weder in einem Mitgliedstaat der Europäischen Union noch in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum und richtet er seine Vermittlungstätigkeit auf einen Mitgliedstaat der Europäischen Union oder einen anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum aus, so sind die sachrechtlichen Vorschriften anzuwenden, die der Staat, auf den die Vermittlungstätigkeit ausgerichtet ist, zur Umsetzung des Artikels 19 Absatz 2 und 3 der Richtlinie (EU) 2015/2302 erlassen hat, sofern der in Aussicht genommene Vertrag in den Bereich dieser Tätigkeit fällt.
 
@@ -425,6 +454,8 @@ Die geschädigte Person kann das ihr nach Artikel 7 der Verordnung (EG) Nr. 864/
 4. die ursprüngliche Form eines nach dem Geschlecht oder dem Verwandtschaftsverhältnis abgewandelten Namens annehmen,
 
 5. eine deutschsprachige Form ihres Vor- oder ihres Familiennamens annehmen; gibt es eine solche Form des Vornamens nicht, so kann sie neue Vornamen annehmen.
+
+Ist der Name Ehename oder Lebenspartnerschaftsname, so kann die Erklärung während des Bestehens der Ehe oder Lebenspartnerschaft nur von beiden Ehegatten oder Lebenspartnern abgegeben werden.
 
 (2) Absatz 1 gilt entsprechend für die Bildung eines Namens nach deutschem Recht, wenn dieser von einem Namen abgeleitet werden soll, der nach einem anwendbaren ausländischen Recht erworben worden ist.
 
@@ -500,6 +531,9 @@ Unberührt bleiben die landesgesetzlichen Vorschriften, welche dem Deich- und Si
 
 
 Unberührt bleiben die landesgesetzlichen Vorschriften, welche die Belastung eines Grundstücks mit dem vererblichen und veräußerlichen Recht zur Gewinnung eines den bergrechtlichen Vorschriften nicht unterliegenden Minerals gestatten und den Inhalt dieses Rechtes näher bestimmen. Die Vorschriften der §§ 874, 875, 876, 1015, 1017 des Bürgerlichen Gesetzbuchs finden entsprechende Anwendung.
+
+
+Unberührt bleiben die landesgesetzlichen Vorschriften über Jagd und Fischerei, unbeschadet der Vorschrift des § 958 Abs. 2 des Bürgerlichen Gesetzbuchs und der Vorschriften des Bürgerlichen Gesetzbuchs über den Ersatz des Wildschadens.
 
 ## Art 70 bis 72: (weggefallen)
 
@@ -606,6 +640,11 @@ Unberührt bleiben die landesgesetzlichen Vorschriften, welche den Bundesstaat o
 
 
 Unberührt bleiben die landesgesetzlichen Vorschriften über den Anspruch auf Rückerstattung mit Unrecht erhobener öffentlicher Abgaben oder Kosten eines Verfahrens.
+
+
+Unberührt bleiben die landesgesetzlichen Vorschriften, nach welchen der Unternehmer eines Eisenbahnbetriebs oder eines anderen mit gemeiner Gefahr verbundenen Betriebs für den aus dem Betrieb entstehenden Schaden in weiterem Umfang als nach den Vorschriften des Bürgerlichen Gesetzbuchs verantwortlich ist.
+
+> Art. 105 Kursivdruck: Außer Kraft gesetzt durch § 12 Abs. 2 G v. 29.4.1940 I 691 mWv 1.4.1940, soweit er die Haftpflicht der Eisenbahnen und Straßenbahnen betrifft
 
 
 Unberührt bleiben die landesgesetzlichen Vorschriften, nach welchen, wenn ein dem öffentlichen Gebrauch dienendes Grundstück zu einer Anlage oder zu einem Betrieb benutzt werden darf, der Unternehmer der Anlage oder des Betriebs für den Schaden verantwortlich ist, der bei dem öffentlichen Gebrauch des Grundstücks durch die Anlage oder den Betrieb verursacht wird.
@@ -782,6 +821,8 @@ Wird eine Sache, die zur Zeit des Inkrafttretens des Bürgerlichen Gesetzbuchs v
 Auf eine zur Zeit des Inkrafttretens des Bürgerlichen Gesetzbuchs bestehende Gemeinschaft nach Bruchteilen finden von dieser Zeit an die Vorschriften des Bürgerlichen Gesetzbuchs Anwendung.
 
 
+(1) Von dem Inkrafttreten des Bürgerlichen Gesetzbuchs an gelten für die vorher ausgestellten Schuldverschreibungen auf den Inhaber die Vorschriften der §§ 798 bis 800, 802 und 804 und des § 806 Satz 1 des Bürgerlichen Gesetzbuchs. Bei den auf Sicht zahlbaren unverzinslichen Schuldverschreibungen sowie bei Zins, Renten- und Gewinnanteilscheinen bleiben jedoch für die Kraftloserklärung und die Zahlungssperre die bisherigen Gesetze maßgebend.
+
 (2) Die Verjährung der Ansprüche aus den vor dem Inkrafttreten des Bürgerlichen Gesetzbuchs ausgestellten Schuldverschreibungen auf den Inhaber bestimmt sich, unbeschadet der Vorschriften des § 802 des Bürgerlichen Gesetzbuchs, nach den bisherigen Gesetzen.
 
 > Art. 174 Abs. 1 Satz 2 Kursivdruck: Muß richtig "Zins-, Renten- und Gewinnanteilscheinen" lauten
@@ -817,6 +858,11 @@ Zugunsten eines Grundstücks, das zur Zeit des Inkrafttretens des Bürgerlichen 
 
 
 Rechte, mit denen eine Sache oder ein Recht zur Zeit des Inkrafttretens des Bürgerlichen Gesetzbuchs belastet ist, bleiben mit dem sich aus den bisherigen Gesetzen ergebenden Inhalt und Rang bestehen, soweit sich nicht aus den Artikeln 192 bis 195 ein anderes ergibt. Von dem Inkrafttreten des Bürgerlichen Gesetzbuchs an gelten jedoch für ein Erbbaurecht die Vorschriften des § 1017, für eine Grunddienstbarkeit die Vorschriften der §§ 1020 bis 1028 des Bürgerlichen Gesetzbuchs.
+
+
+Ist zur Zeit des Inkrafttretens des Bürgerlichen Gesetzbuchs die Ersitzung des Eigentums oder Nießbrauchs an einer beweglichen Sache noch nicht vollendet, so finden auf die Ersitzung die Vorschriften des Artikel 169 entsprechende Anwendung.
+
+> Art. 185 Kursivdruck: Muß richtig "des Artikels" lauten
 
 
 (1) Das Verfahren, in welchem die Anlegung der Grundbücher erfolgt, sowie der Zeitpunkt, in welchem das Grundbuch für einen Bezirk als angelegt anzusehen ist, werden für jeden Bundesstaat durch landesherrliche Verordnung bestimmt.
@@ -946,8 +992,7 @@ Für die erbrechtlichen Verhältnisse bleiben, wenn der Erblasser vor dem Inkraf
 
 Soweit nach den Vorschriften dieses Abschnitts die bisherigen Landesgesetze maßgebend bleiben, können sie nach dem Inkrafttreten des Bürgerlichen Gesetzbuchs durch Landesgesetz auch geändert werden.
 
-## Art 219: Übergangsvorschrift zum Gesetz vom
-8. November 1985 zur Neuordnung des landwirtschaftlichen Pachtrechts
+## Art 219: Übergangsvorschrift zum Gesetz vom 8. November 1985 zur Neuordnung des landwirtschaftlichen Pachtrechts
 
 
 (1) Pachtverhältnisse auf Grund von Verträgen, die vor dem 1. Juli 1986 geschlossen worden sind, richten sich von da an nach der neuen Fassung der §§ 581 bis 597 des Bürgerlichen Gesetzbuchs. Beruhen vertragliche Bestimmungen über das Inventar auf bis dahin geltendem Recht, so hat jeder Vertragsteil das Recht, bis zum 30. Juni 1986 zu erklären, daß für den Pachtvertrag insoweit das alte Recht fortgelten soll. Die Erklärung ist gegenüber dem anderen Vertragsteil abzugeben. Sie bedarf der schriftlichen Form.
@@ -971,13 +1016,13 @@ Soweit nach den Vorschriften dieses Abschnitts die bisherigen Landesgesetze maß
 
 3. dem Recht des Staates, dem der Ehemann bei der Eheschließung angehörte.
 
+Für die Zeit nach dem 8. April 1983 ist Artikel 15 in der bis einschließlich 28. Januar 2019 geltenden Fassung anzuwenden. Dabei tritt für Ehen, auf die vorher Satz 1 Nr. 3 anzuwenden war, an die Stelle des Zeitpunkts der Eheschließung der 9. April 1983. Soweit sich allein aus einem Wechsel des anzuwendenden Rechts zum Ablauf des 8. April 1983 Ansprüche wegen der Beendigung des früheren Güterstands ergeben würden, gelten sie bis zu dem in Absatz 1 genannten Tag als gestundet. Auf die güterrechtlichen Wirkungen von Ehen, die nach dem 8. April 1983 geschlossen worden sind, ist Artikel 15 in der bis einschließlich 28. Januar 2019 geltenden Fassung anzuwenden. Die güterrechtlichen Wirkungen von Ehen, die vor dem 1. April 1953 geschlossen worden sind, bleiben unberührt; die Ehegatten können jedoch eine Rechtswahl nach Artikel 15 Absatz 2 und 3 in der bis einschließlich 28. Januar 2019 geltenden Fassung treffen.
+
 (4) (weggefallen)
 
 (5) (weggefallen)
 
-## Art 221: Übergangsvorschrift zum Gesetz vom 26. Juni 1990
-zur Änderung des Arbeitsgerichtsgesetzes und anderer arbeitsrechtlicher
-Vorschriften
+## Art 221: Übergangsvorschrift zum Gesetz vom 26. Juni 1990 zur Änderung des Arbeitsgerichtsgesetzes und anderer arbeitsrechtlicher Vorschriften
 
 
 Bei einer vor dem 1. Juli 1990 zugegangenen Kündigung werden bei der Berechnung der Beschäftigungsdauer auch Zeiten, die zwischen der Vollendung des fünfundzwanzigsten Lebensjahres und der Vollendung des fünfunddreißigsten Lebensjahres liegen, berücksichtigt, wenn am 1. Juli 1990
@@ -986,18 +1031,20 @@ Bei einer vor dem 1. Juli 1990 zugegangenen Kündigung werden bei der Berechnung
 
 2. ein Rechtsstreit über den Zeitpunkt der Beendigung des Arbeitsverhältnisses anhängig ist.
 
-## Art 222: Übergangsvorschrift zum Kündigungsfristengesetz
-vom 7. Oktober 1993
+## Art 222: Übergangsvorschrift zum Kündigungsfristengesetz vom 7. Oktober 1993
 
 
 Bei einer vor dem 15. Oktober 1993 zugegangenen Kündigung gilt Artikel 1 des Kündigungsfristengesetzes vom 7. Oktober 1993 (BGBl. I S. 1668), wenn am 15. Oktober 1993
 
 1. das Arbeitsverhältnis noch nicht beendet ist und die Vorschriften des Artikels 1 des Kündigungsfristengesetzes vom 7. Oktober 1993 für den Arbeitnehmer günstiger als die vor dem 15. Oktober 1993 geltenden gesetzlichen Vorschriften sind oder
 
-2. ein Rechtsstreit anhängig ist, bei dem die Entscheidung über den Zeitpunkt der Beendigung des Arbeitsverhältnisses abhängt vona)der Vorschrift des § 622 Abs. 2 Satz 1 und Satz 2 erster Halbsatz des Bürgerlichen Gesetzbuchs in der Fassung des Artikels 2 Nr. 4 des Ersten Arbeitsrechtsbereinigungsgesetzes vom 14. August 1969 (BGBl. I S. 1106) oderb)der Vorschrift des § 2 Abs. 1 Satz 1 des Gesetzes über die Fristen für die Kündigung von Angestellten in der im Bundesgesetzblatt Teil III, Gliederungsnummer 800-1, veröffentlichten bereinigten Fassung, das zuletzt durch Artikel 30 des Gesetzes vom 18. Dezember 1989 (BGBl. I S. 2261) geändert worden ist, soweit danach die Beschäftigung von in der Regel mehr als zwei Angestellten durch den Arbeitgeber Voraussetzung für die Verlängerung der Fristen für die Kündigung von Angestellten ist. der Vorschrift des § 622 Abs. 2 Satz 1 und Satz 2 erster Halbsatz des Bürgerlichen Gesetzbuchs in der Fassung des Artikels 2 Nr. 4 des Ersten Arbeitsrechtsbereinigungsgesetzes vom 14. August 1969 (BGBl. I S. 1106) oder der Vorschrift des § 2 Abs. 1 Satz 1 des Gesetzes über die Fristen für die Kündigung von Angestellten in der im Bundesgesetzblatt Teil III, Gliederungsnummer 800-1, veröffentlichten bereinigten Fassung, das zuletzt durch Artikel 30 des Gesetzes vom 18. Dezember 1989 (BGBl. I S. 2261) geändert worden ist, soweit danach die Beschäftigung von in der Regel mehr als zwei Angestellten durch den Arbeitgeber Voraussetzung für die Verlängerung der Fristen für die Kündigung von Angestellten ist.
+2. ein Rechtsstreit anhängig ist, bei dem die Entscheidung über den Zeitpunkt der Beendigung des Arbeitsverhältnisses abhängt von
 
-## Art 223: Übergangsvorschrift zum Beistandschaftsgesetz
-vom 4. Dezember 1997
+a) der Vorschrift des § 622 Abs. 2 Satz 1 und Satz 2 erster Halbsatz des Bürgerlichen Gesetzbuchs in der Fassung des Artikels 2 Nr. 4 des Ersten Arbeitsrechtsbereinigungsgesetzes vom 14. August 1969 (BGBl. I S. 1106) oder
+
+b) der Vorschrift des § 2 Abs. 1 Satz 1 des Gesetzes über die Fristen für die Kündigung von Angestellten in der im Bundesgesetzblatt Teil III, Gliederungsnummer 800-1, veröffentlichten bereinigten Fassung, das zuletzt durch Artikel 30 des Gesetzes vom 18. Dezember 1989 (BGBl. I S. 2261) geändert worden ist, soweit danach die Beschäftigung von in der Regel mehr als zwei Angestellten durch den Arbeitgeber Voraussetzung für die Verlängerung der Fristen für die Kündigung von Angestellten ist.
+
+## Art 223: Übergangsvorschrift zum Beistandschaftsgesetz vom 4. Dezember 1997
 
 
 (1) Bestehende gesetzliche Amtspflegschaften nach den §§ 1706 bis 1710 des Bürgerlichen Gesetzbuchs werden am 1. Juli 1998 zu Beistandschaften nach den §§ 1712 bis 1717 des Bürgerlichen Gesetzbuchs. Der bisherige Amtspfleger wird Beistand. Der Aufgabenkreis des Beistands entspricht dem bisherigen Aufgabenkreis; vom 1. Januar 1999 an fallen andere als die in § 1712 Abs. 1 des Bürgerlichen Gesetzbuchs bezeichneten Aufgaben weg. Dies gilt nicht für die Abwicklung laufender erbrechtlicher Verfahren nach § 1706 Nr. 3 des Bürgerlichen Gesetzbuchs.
@@ -1006,8 +1053,7 @@ vom 4. Dezember 1997
 
 (3) Soweit anderen Beiständen als Jugendämtern Aufgaben nach § 1690 Abs. 1 des Bürgerlichen Gesetzbuchs übertragen wurden, werden diese Beistandschaften am 1. Juli 1998 zu Beistandschaften nach den §§ 1712 bis 1717 des Bürgerlichen Gesetzbuchs. Absatz 1 Satz 3 Halbsatz 1 gilt entsprechend. Diese Beistandschaften enden am 1. Januar 1999.
 
-## Art 223a: Übergangsvorschrift aus Anlaß der Aufhebung von
-§ 419 des Bürgerlichen Gesetzbuchs
+## Art 223a: Übergangsvorschrift aus Anlaß der Aufhebung von § 419 des Bürgerlichen Gesetzbuchs
 
 
 § 419 des Bürgerlichen Gesetzbuchs ist in seiner bis zum Ablauf des 31. Dezember 1998 geltenden Fassung auf Vermögensübernahmen anzuwenden, die bis zu diesem Zeitpunkt wirksam werden.
@@ -1048,14 +1094,12 @@ vom 4. Dezember 1997
 
 (6) Die Absätze 3 bis 5 gelten nicht, wenn mehrere vor dem 1. April 1994 geborene Kinder derselben Eltern unterschiedliche Geburtsnamen führen.
 
-## Art 225: Überleitungsvorschrift zum
-Wohnraummodernisierungssicherungsgesetz
+## Art 225: Überleitungsvorschrift zum Wohnraummodernisierungssicherungsgesetz
 
 
 Artikel 231 § 8 Abs. 2 ist nicht anzuwenden, wenn vor dem 24. Juli 1997 über den Bestand des Vertrages ein rechtskräftiges Urteil ergangen oder eine wirksame Vereinbarung geschlossen worden ist. Artikel 233 § 2 Abs. 2, § 11 Abs. 3 Satz 5 und Abs. 4 Satz 3 und §§ 13 und 14 sowie Artikel 237 § 1 gelten nicht, soweit am 24. Juli 1997 in Ansehung der dort bezeichneten Rechtsverhältnisse ein rechtskräftiges Urteil ergangen oder eine Einigung der Beteiligten erfolgt ist.
 
-## Art 226: Überleitungsvorschrift zum Gesetz vom 4. Mai 1998
-zur Neuordnung des Eheschließungsrechts
+## Art 226: Überleitungsvorschrift zum Gesetz vom 4. Mai 1998 zur Neuordnung des Eheschließungsrechts
 
 
 (1) Die Aufhebung einer vor dem 1. Juli 1998 geschlossenen Ehe ist ausgeschlossen, wenn die Ehe nach dem bis dahin geltenden Recht nicht hätte aufgehoben oder für nichtig erklärt werden können.
@@ -1064,8 +1108,7 @@ zur Neuordnung des Eheschließungsrechts
 
 (3) Im übrigen finden auf die vor dem 1. Juli 1998 geschlossenen Ehen die Vorschriften in ihrer ab dem 1. Juli 1998 geltenden Fassung Anwendung.
 
-## Art 227: Übergangsvorschrift zum Gesetz zur
-erbrechtlichen Gleichstellung nichtehelicher Kinder vom 16. Dezember 1997
+## Art 227: Übergangsvorschrift zum Gesetz zur erbrechtlichen Gleichstellung nichtehelicher Kinder vom 16. Dezember 1997
 
 
 (1) Die bis zum 1. April 1998 geltenden Vorschriften über das Erbrecht des nichtehelichen Kindes sind weiter anzuwenden, wenn vor diesem Zeitpunkt
@@ -1076,8 +1119,7 @@ erbrechtlichen Gleichstellung nichtehelicher Kinder vom 16. Dezember 1997
 
 (2) Ist ein Erbausgleich nicht zustande gekommen, so gelten für Zahlungen, die der Vater dem Kinde im Hinblick auf den Erbausgleich geleistet und nicht zurückgefordert hat, die Vorschriften des § 2050 bs. 1, des § 2051 Abs. 1 und des § 2315 des Bürgerlichen Gesetzbuchs entsprechend.
 
-## Art 228: Übergangsvorschrift zum
-Überweisungsgesetz
+## Art 228: Übergangsvorschrift zum Überweisungsgesetz
 
 
 (1) Die §§ 675a bis 676g des Bürgerlichen Gesetzbuchs gelten nicht für Überweisungen, Übertragungs- und Zahlungsverträge, mit deren Abwicklung vor dem 14. August 1999 begonnen wurde.
@@ -1135,6 +1177,8 @@ Die §§ 241a, 361a, 361b, 661a und 676h des Bürgerlichen Gesetzbuchs sind nur 
 
 2. des Gesetzes über eine Sozialklausel in Gebieten mit gefährdeter Wohnungsversorgung vom 22. April 1993 (BGBl. I S. 466, 487)
 
+bestimmt ist, sind die am 31. August 2001 geltenden vorstehend genannten Bestimmungen über Beschränkungen des Kündigungsrechts des Vermieters bis zum 31. August 2004 weiter anzuwenden. Ein am 1. September 2001 bereits verstrichener Teil einer Frist nach den vorstehend genannten Bestimmungen wird auf die Frist nach § 577a des Bürgerlichen Gesetzbuchs angerechnet. § 577a des Bürgerlichen Gesetzbuchs ist jedoch nicht anzuwenden im Falle einer Kündigung des Erwerbers nach § 573 Abs. 2 Nr. 3 jenes Gesetzes, wenn die Veräußerung vor dem 1. September 2001 erfolgt ist und sich die veräußerte Wohnung nicht in einem nach Satz 1 bezeichneten Gebiet befindet.
+
 (7) § 548 Abs. 3 des Bürgerlichen Gesetzbuchs ist nicht anzuwenden, wenn das selbständige Beweisverfahren vor dem 1. September 2001 beantragt worden ist.
 
 (8) § 551 Abs. 3 Satz 1 des Bürgerlichen Gesetzbuchs ist nicht anzuwenden, wenn die Verzinsung vor dem 1. Januar 1983 durch Vertrag ausgeschlossen worden ist.
@@ -1148,6 +1192,8 @@ Die §§ 241a, 361a, 361b, 661a und 676h des Bürgerlichen Gesetzbuchs sind nur 
 1. bis zum 31. Dezember 1997 nach § 3 oder § 13 des Gesetzes zur Regelung der Miethöhe in der bis zum 31. August 2001 geltenden Fassung geändert oder nach § 13 in Verbindung mit § 17 jenes Gesetzes in der bis zum 31. August 2001 geltenden Fassung vereinbart oder
 
 2. bei der Wiedervermietung in einer der Nummer 1 entsprechenden Höhe vereinbart
+
+worden sind. Für Zwecke des Satzes 1 bleiben die hier genannten Bestimmungen weiterhin anwendbar.
 
 ### § 4 — Übergangsvorschrift zum Zweiten Gesetz zur Änderung reiserechtlicher Vorschriften
 
@@ -1199,7 +1245,15 @@ Auf Schuldverhältnisse, die vor dem 1. Januar 2002 entstanden sind, sind das B�
 
 6. an die Stelle des "Frankfurt Interbank Offered Rate"-Satzes für die Beschaffung von Tagesgeld ("Overnight") von ersten Adressen auf dem deutschen Markt ("FIBOR-Overnight"-Satz) der "EURO Overnight Index Average"-Satz für die Beschaffung von Tagesgeld ("Overnight") von ersten Adressen in den Teilnehmerstaaten der Europäischen Währungsunion (EONIA-Satz) und
 
-7. bei Verwendung der "Frankfurt Interbank Offered Rate"-Sätze für die Geldbeschaffung von ersten Adressen auf dem deutschen Markt auf ihrer seit dem 12. August 1985 geltenden Grundlage (FIBOR-alt-Sätze)a)an die Stelle des FIBOR-alt-Satzes für Dreimonatsgeld der EURIBOR-Satz für Dreimonatsgeld, multipliziert mit der Anzahl der Tage der jeweiligen Dreimonatsperiode und dividiert durch 90,b)an die Stelle des FIBOR-alt-Satzes für Sechsmonatsgeld der EURIBOR-Satz für Sechsmonatsgeld, multipliziert mit der Anzahl der Tage der jeweiligen Sechsmonatsperiode und dividiert durch 180 undc)wenn eine Anpassung der Bestimmungen über die Berechnung unterjähriger Zinsen nach § 5 Satz 1 Nr. 3 des Gesetzes zur Umstellung von Schuldverschreibungen auf Euro vom 9. Juni 1998 (BGBl. I S. 1242, 1250) erfolgt, an die Stelle aller FIBOR-alt-Sätze die EURIBOR-Sätze für die entsprechende Laufzeit. an die Stelle des FIBOR-alt-Satzes für Dreimonatsgeld der EURIBOR-Satz für Dreimonatsgeld, multipliziert mit der Anzahl der Tage der jeweiligen Dreimonatsperiode und dividiert durch 90, an die Stelle des FIBOR-alt-Satzes für Sechsmonatsgeld der EURIBOR-Satz für Sechsmonatsgeld, multipliziert mit der Anzahl der Tage der jeweiligen Sechsmonatsperiode und dividiert durch 180 und wenn eine Anpassung der Bestimmungen über die Berechnung unterjähriger Zinsen nach § 5 Satz 1 Nr. 3 des Gesetzes zur Umstellung von Schuldverschreibungen auf Euro vom 9. Juni 1998 (BGBl. I S. 1242, 1250) erfolgt, an die Stelle aller FIBOR-alt-Sätze die EURIBOR-Sätze für die entsprechende Laufzeit.
+7. bei Verwendung der "Frankfurt Interbank Offered Rate"-Sätze für die Geldbeschaffung von ersten Adressen auf dem deutschen Markt auf ihrer seit dem 12. August 1985 geltenden Grundlage (FIBOR-alt-Sätze)
+
+a) an die Stelle des FIBOR-alt-Satzes für Dreimonatsgeld der EURIBOR-Satz für Dreimonatsgeld, multipliziert mit der Anzahl der Tage der jeweiligen Dreimonatsperiode und dividiert durch 90,
+
+b) an die Stelle des FIBOR-alt-Satzes für Sechsmonatsgeld der EURIBOR-Satz für Sechsmonatsgeld, multipliziert mit der Anzahl der Tage der jeweiligen Sechsmonatsperiode und dividiert durch 180 und
+
+c) wenn eine Anpassung der Bestimmungen über die Berechnung unterjähriger Zinsen nach § 5 Satz 1 Nr. 3 des Gesetzes zur Umstellung von Schuldverschreibungen auf Euro vom 9. Juni 1998 (BGBl. I S. 1242, 1250) erfolgt, an die Stelle aller FIBOR-alt-Sätze die EURIBOR-Sätze für die entsprechende Laufzeit.
+
+Satz 1 Nr. 5 bis 7 ist auf Zinsperioden nicht anzuwenden, die auf einen vor Ablauf des 31. Dezember 1998 festgestellten FIBOR-Satz Bezug nehmen; insoweit verbleibt es bei den zu Beginn der Zinsperiode vereinbarten FIBOR-Sätzen. Soweit Zinsen für einen Zeitraum vor dem 1. Januar 1999 geltend gemacht werden, bezeichnet eine Bezugnahme auf den Basiszinssatz den Diskontsatz der Deutschen Bundesbank in der in diesem Zeitraum maßgebenden Höhe. Die in den vorstehenden Sätzen geregelte Ersetzung von Zinssätzen begründet keinen Anspruch auf vorzeitige Kündigung, einseitige Aufhebung oder Abänderung von Verträgen und Abänderung von Vollstreckungstiteln. Das Recht der Parteien, den Vertrag einvernehmlich zu ändern, bleibt unberührt.
 
 (2) Für die Zeit vor dem 1. Januar 2002 sind das Diskontsatz-Überleitungs-Gesetz vom 9. Juni 1998 (BGBl. I S. 1242) und die auf seiner Grundlage erlassenen Rechtsverordnungen in der bis zu diesem Tag geltenden Fassung anzuwenden.
 
@@ -1210,6 +1264,8 @@ Auf Schuldverhältnisse, die vor dem 1. Januar 2002 entstanden sind, sind das B�
 1. die Bezugsgröße für den Basiszinssatz gemäß § 247 des Bürgerlichen Gesetzbuchs und
 
 2. den SRF-Zinssatz als Ersatz für den Lombardsatz der Deutschen Bundesbank
+
+durch einen anderen Zinssatz der Europäischen Zentralbank zu ersetzen, der dem Basiszinssatz, den durch diesen ersetzten Zinssätzen und dem Lombardsatz in ihrer Funktion als Bezugsgrößen für Zinssätze eher entspricht.
 
 ### § 8 — Übergangsvorschriften zum Zweiten Gesetz zur Änderung schadensersatzrechtlicher Vorschriften vom 19. Juli 2002
 
@@ -1249,6 +1305,8 @@ Auf Schuldverhältnisse, die vor dem 1. Januar 2002 entstanden sind, sind das B�
 
 17. Pflichtversicherungsgesetz und
 
+in der Luftverkehrs-Zulassungs-Ordnung geänderten Vorschriften sind mit Ausnahme des durch Artikel 1 Nr. 2 des Zweiten Gesetzes zur Änderung schadensersatzrechtlicher Vorschriften eingefügten § 84a des Arzneimittelgesetzes und des durch Artikel 1 Nr. 4 des Zweiten Gesetzes zur Änderung schadensersatzrechtlicher Vorschriften geänderten § 88 des Arzneimittelgesetzes anzuwenden, wenn das schädigende Ereignis nach dem 31. Juli 2002 eingetreten ist.
+
 (2) Der durch Artikel 1 Nr. 2 des Zweiten Gesetzes zur Änderung schadensersatzrechtlicher Vorschriften eingefügte § 84a des Arzneimittelgesetzes ist auch auf Fälle anzuwenden, in denen das schädigende Ereignis vor dem 1. August 2002 eingetreten ist, es sei denn, dass zu diesem Zeitpunkt über den Schadensersatz durch rechtskräftiges Urteil entschieden war oder Arzneimittelanwender und pharmazeutischer Unternehmer sich über den Schadensersatz geeinigt hatten.
 
 (3) Der durch Artikel 1 Nr. 4 des Zweiten Gesetzes zur Änderung schadensersatzrechtlicher Vorschriften geänderte § 88 des Arzneimittelgesetzes ist erst auf Fälle anzuwenden, in denen das schädigende Ereignis nach dem 31. Dezember 2002 eingetreten ist.
@@ -1260,6 +1318,8 @@ Auf Schuldverhältnisse, die vor dem 1. Januar 2002 entstanden sind, sind das B�
 1. Haustürgeschäfte, die nach dem 1. August 2002 abgeschlossen worden sind, einschließlich ihrer Rückabwicklung und
 
 2. andere Schuldverhältnisse, die nach dem 1. November 2002 entstanden sind.
+
+§ 355 Abs. 3 des Bürgerlichen Gesetzbuchs in der in Satz 1 genannten Fassung ist jedoch auch auf Haustürgeschäfte anzuwenden, die nach dem 31. Dezember 2001 abgeschlossen worden sind, einschließlich ihrer Rückabwicklung.
 
 (2) § 355 Abs. 2 ist in der in Absatz 1 Satz 1 genannten Fassung auch auf Verträge anzuwenden, die vor diesem Zeitpunkt geschlossen worden sind, wenn die erforderliche Belehrung über das Widerrufs- oder Rückgaberecht erst nach diesem Zeitpunkt erteilt wird.
 
@@ -1316,6 +1376,8 @@ Im Fall der Anfechtung nach § 1600 Abs. 1 Nr. 2 des Bürgerlichen Gesetzbuchs b
 19. in der Telekommunikations-Kundenschutzverordnung und
 
 20. in der Verordnung über die Allgemeinen Beförderungsbedingungen für den Straßenbahn- und Obusverkehr sowie für den Linienverkehr mit Kraftfahrzeugen
+
+ist § 6 entsprechend anzuwenden, soweit nicht ein anderes bestimmt ist. An die Stelle des 1. Januar 2002 tritt der 15. Dezember 2004, an die Stelle des 31. Dezember 2001 der 14. Dezember 2004.
 
 (2) Noch nicht verjährte Ansprüche, deren Verjährung sich nach Maßgabe des bis zum 14. Dezember 2004 geltenden Rechts nach den Regelungen über die regelmäßige Verjährung nach dem Bürgerlichen Gesetzbuch bestimmt hat und für die durch das Gesetz zur Anpassung von Verjährungsvorschriften an das Gesetz zur Modernisierung des Schuldrechts längere Verjährungsfristen bestimmt werden, verjähren nach den durch dieses Gesetz eingeführten Vorschriften. Der Zeitraum, der vor dem 15. Dezember 2004 abgelaufen ist, wird in die Verjährungsfrist eingerechnet.
 
@@ -1476,6 +1538,8 @@ Auf Verfahren zur Erteilung von Erbscheinen nach einem Erblasser, der vor dem 17
 1. Verbraucherdarlehensverträge und Verträge über entgeltliche Finanzierungshilfen,
 
 2. Verträge über die Vermittlung von Verträgen gemäß Nummer 1.
+
+Für Verbraucherdarlehensverträge gemäß § 504 des Bürgerlichen Gesetzbuchs ist der Zeitpunkt des Abschlusses des Vertrags maßgeblich, mit dem der Darlehensgeber dem Darlehensnehmer das Recht einräumt, sein laufendes Konto in bestimmter Höhe zu überziehen. Für Verbraucherdarlehensverträge gemäß § 505 Absatz 1 des Bürgerlichen Gesetzbuchs ist der Zeitpunkt des Abschlusses des Vertrags maßgeblich, mit dem der Unternehmer mit dem Verbraucher ein Entgelt für den Fall vereinbart, dass er eine Überziehung seines laufenden Kontos duldet.
 
 (2) Die §§ 504a und 505 Absatz 2 des Bürgerlichen Gesetzbuchs sind auf Verbraucherdarlehensverträge gemäß den §§ 504 und 505 des Bürgerlichen Gesetzbuchs auch dann anzuwenden, wenn diese Verträge vor dem 21. März 2016 abgeschlossen wurden.
 
@@ -1705,6 +1769,8 @@ Auf ein Schuldverhältnis, das vor dem 15. Dezember 2023 entstanden ist, ist § 
 
 2. die Bestimmung des Ehenamens durch Erklärung gegenüber dem Standesamt, die öffentlich zu beglaubigen ist, widerrufen.
 
+In den Fällen des Satzes 1 Nummer 2 können Ehegatten den Geburtsnamen ihrer minderjährigen Kinder nach Absatz 2 neu bestimmen. Ein volljähriges Kind kann seinen Geburtsnamen entsprechend § 1617d Absatz 3 Satz 1 Nummer 2, Satz 2 des Bürgerlichen Gesetzbuchs neu bestimmen; § 1617c Absatz 3 gilt entsprechend.
+
 (2) Der Geburtsname vor dem 1. Mai 2025 geborener minderjähriger Kinder von Eltern ohne Ehenamen kann durch Wahl eines aus den Namen beider Elternteile gebildeten Doppelnamens nach § 1617 Absatz 1 Satz 1 Nummer 2 in Verbindung mit Satz 2, Absatz 2 Nummer 2, Absatz 3 und 5 des Bürgerlichen Gesetzbuchs, auch in Verbindung mit den §§ 1617a und 1617b des Bürgerlichen Gesetzbuchs, neu bestimmt werden. Hat das Kind das fünfte Lebensjahr vollendet, so bedarf die Neubestimmung seines Geburtsnamens seiner Einwilligung. Für die Einwilligung gilt § 1617c Absatz 1 Satz 2 und 3 des Bürgerlichen Gesetzbuchs entsprechend.
 
 (3) § 1617e Absatz 4 des Bürgerlichen Gesetzbuchs ist auf Kinder anzuwenden, die
@@ -1736,6 +1802,16 @@ Auf vor dem 1. Juli 2024 erfolgte Verfügungen eines nicht wirksam Verheirateten
 (1) Auf Mietverhältnisse gemäß § 578 des Bürgerlichen Gesetzbuchs, die vor dem 1. Januar 2025 entstanden sind, ist § 578 Absatz 1 des Bürgerlichen Gesetzbuchs in der bis einschließlich 31. Dezember 2024 geltenden Fassung bis einschließlich 1. Januar 2026 weiter anzuwenden. Abweichend von Satz 1 ist auf Mietverhältnisse nach Satz 1, deren Änderung ab dem 1. Januar 2025 vereinbart wird, bereits ab dem Zeitpunkt der Änderungsvereinbarung § 578 des Bürgerlichen Gesetzbuchs in der Fassung vom 1. Januar 2025 anzuwenden.
 
 (2) Auf Landpachtverhältnisse gemäß § 585a des Bürgerlichen Gesetzbuchs, die vor dem 1. Januar 2025 entstanden sind, ist § 585a des Bürgerlichen Gesetzbuchs in der bis einschließlich 31. Dezember 2024 geltenden Fassung bis einschließlich 1. Juli 2026 weiter anzuwenden. Abweichend von Satz 1 ist auf Landpachtverhältnisse nach Satz 1, deren Änderung ab dem 1. Januar 2025 vereinbart wird, bereits ab dem Zeitpunkt der Änderungsvereinbarung § 585a des Bürgerlichen Gesetzbuchs in der Fassung vom 1. Januar 2025 anzuwenden.
+
+### § 71 — Übergangsvorschrift zum Gesetz zur Umsetzung der Richtlinie (EU) 2023/2225 über Verbraucherkreditverträge und zur Regelung der Förderung klimaneutraler Mobilität
+
+(1) Auf Schuldverhältnisse, die ein Verbraucherdarlehen, eine Finanzierungshilfe, die damit verbundene Lieferung einer Ware oder damit verbundene Erbringung einer anderen Leistung, die Vermittlung von Verbraucherdarlehensverträgen und Finanzierungshilfen oder Beratungsleistungen zu solchen Verträgen zum Gegenstand haben und die vor dem 20. November 2026 bestanden, sind dieses Gesetz und das Bürgerliche Gesetzbuch jeweils in der vor dem 20. November 2026 geltenden Fassung weiter anzuwenden. Für Verbraucherdarlehensverträge gemäß § 504 des Bürgerlichen Gesetzbuchs ist für das Bestehen des Vertrages auf den Zeitpunkt des Abschlusses des Vertrags abzustellen, mit dem der Darlehensgeber dem Darlehensnehmer das Recht einräumt, sein laufendes Konto in bestimmter Höhe zu überziehen. Für Verbraucherdarlehensverträge gemäß § 505 Absatz 1 des Bürgerlichen Gesetzbuchs ist auf den Zeitpunkt des Abschlusses des Vertrags abzustellen, mit dem der Unternehmer mit dem Verbraucher ein Entgelt für den Fall vereinbart, dass er eine Überziehung seines laufenden Kontos duldet.
+
+(2) Abweichend von Absatz 1 Satz 1 sind auf unbefristete Allgemein-Verbraucherdarlehensverträge und entsprechende Finanzierungshilfen, die vor dem 20. November 2026 bestanden, Artikel 247 § 15 und 17 dieses Gesetzes sowie § 492 Absatz 1 und 5 in Verbindung mit § 493 Absatz 3, § 499 Absatz 1 und 2 und § 504 Absatz 1 Satz 1 und 3 sowie die §§ 496, 504, 504a und 505 Absatz 1 und 2 des Bürgerlichen Gesetzbuchs in ihrer ab dem 20. November 2026 geltenden Fassung anzuwenden.
+
+### § 72 — Übergangsvorschrift zum Gesetz zur Umsetzung der Richtlinie (EU) 2024/1799 zur Förderung der Reparatur von Waren sowie zur Verbesserung der Verfügbarkeit von Vorsorgeverfügungen
+
+Auf einen Kaufvertrag, der vor dem 31. Juli 2026 geschlossen worden ist, sind die Vorschriften dieses Gesetzes und die §§ 434 bis 479 des Bürgerlichen Gesetzbuchs in der bis einschließlich 22. Juli 2026 geltenden Fassung anzuwenden. Die Neuregelung in § 434 Absatz 3 Satz 2 des Bürgerlichen Gesetzbuchs, wonach die Reparierbarkeit zu den sonstigen Merkmalen der Sache gehört, ist erst auf Kaufverträge zwischen Unternehmern anzuwenden, die nach dem 31. Dezember 2027 geschlossen werden.
 
 ## Art 230: Inkrafttreten
 
@@ -1818,9 +1894,23 @@ Die §§ 31 und 89 des Bürgerlichen Gesetzbuchs sind nur auf solche Handlungen 
 
 (2) Im Sinne des Absatzes 1 Satz 1 sind:
 
-1. Betriebe der kommunalen Wohnungswirtschaft:a)ehemals volkseigene Betriebe Kommunale Wohnungsverwaltung,b)ehemals volkseigene Betriebe Gebäudewirtschaft oderc)aus solchen Betrieben hervorgegangene kommunale Regie- oder Eigenbetriebe; ehemals volkseigene Betriebe Kommunale Wohnungsverwaltung, ehemals volkseigene Betriebe Gebäudewirtschaft oder aus solchen Betrieben hervorgegangene kommunale Regie- oder Eigenbetriebe;
+1. Betriebe der kommunalen Wohnungswirtschaft:
 
-2. Umwandlungsvorschriften:a)die Verordnung zur Umwandlung von volkseigenen Kombinaten, Betrieben und Einrichtungen in Kapitalgesellschaften vom 1. März 1990 (GBl. I Nr. 14 S. 107),b)das Treuhandgesetz,c)das Gesetz über die Umwandlung volkseigener Wohnungswirtschaftsbetriebe in gemeinnützige Wohnungsbaugesellschaften und zur Übertragung des Grundeigentums an die Wohnungsgenossenschaften vom 22. Juli 1990 (GBl. I Nr. 49 S. 901) oderd)das Umwandlungsgesetz in der Fassung der Bekanntmachung vom 6. November 1969 (BGBl. I S. 2081). die Verordnung zur Umwandlung von volkseigenen Kombinaten, Betrieben und Einrichtungen in Kapitalgesellschaften vom 1. März 1990 (GBl. I Nr. 14 S. 107), das Treuhandgesetz, das Gesetz über die Umwandlung volkseigener Wohnungswirtschaftsbetriebe in gemeinnützige Wohnungsbaugesellschaften und zur Übertragung des Grundeigentums an die Wohnungsgenossenschaften vom 22. Juli 1990 (GBl. I Nr. 49 S. 901) oder das Umwandlungsgesetz in der Fassung der Bekanntmachung vom 6. November 1969 (BGBl. I S. 2081).
+a) ehemals volkseigene Betriebe Kommunale Wohnungsverwaltung,
+
+b) ehemals volkseigene Betriebe Gebäudewirtschaft oder
+
+c) aus solchen Betrieben hervorgegangene kommunale Regie- oder Eigenbetriebe;
+
+2. Umwandlungsvorschriften:
+
+a) die Verordnung zur Umwandlung von volkseigenen Kombinaten, Betrieben und Einrichtungen in Kapitalgesellschaften vom 1. März 1990 (GBl. I Nr. 14 S. 107),
+
+b) das Treuhandgesetz,
+
+c) das Gesetz über die Umwandlung volkseigener Wohnungswirtschaftsbetriebe in gemeinnützige Wohnungsbaugesellschaften und zur Übertragung des Grundeigentums an die Wohnungsgenossenschaften vom 22. Juli 1990 (GBl. I Nr. 49 S. 901) oder
+
+d) das Umwandlungsgesetz in der Fassung der Bekanntmachung vom 6. November 1969 (BGBl. I S. 2081).
 
 (3) Durch einen solchen Bescheid kann auch ein durch die Umwandlung eines der in Absatz 1 Satz 1 bezeichneten Unternehmen eingetretener Übergang ehemals volkseigenen Vermögens geändert werden.
 
@@ -1890,7 +1980,9 @@ Mietverhältnisse aufgrund von Verträgen, die vor dem Wirksamwerden des Beitrit
 
 1. Innerhalb des bezeichneten Zeitraums ist auf eine Betriebsübertragung im Gesamtvollstreckungsverfahren § 613a des Bürgerlichen Gesetzbuchs nicht anzuwenden.
 
-2. Anstelle des Absatzes 4 Satz 2 gilt folgende Vorschrift: "Satz 1 läßt das Recht zur Kündigung aus wirtschaftlichen, technischen oder organisatorischen Gründen, die Änderungen im Bereich der Beschäftigung mit sich bringen, unberührt."
+2. Anstelle des Absatzes 4 Satz 2 gilt folgende Vorschrift:
+
+"Satz 1 läßt das Recht zur Kündigung aus wirtschaftlichen, technischen oder organisatorischen Gründen, die Änderungen im Bereich der Beschäftigung mit sich bringen, unberührt."
 
 ### § 6 — Verträge über wiederkehrende Dienstleistungen
 
@@ -1938,6 +2030,8 @@ c) wer über ein bei Abschluß des Vertrages bereits mit einem Wohnhaus bebautes
 
 d) wer ein auf einem Grundstück errichtetes Gebäude gekauft oder den Kauf beantragt hat.
 
+Das Recht nach Satz 1 besteht bis zur Bereinigung der genannten Rechtsverhältnisse durch besonderes Gesetz längstens bis zum Ablauf des 31. Dezember 1994; die Frist kann durch Rechtsverordnung des Bundesministers der Justiz und für Verbraucherschutz einmal verlängert werden. In den in § 3 Abs. 3 und den §§ 4 und 121 des Sachenrechtsbereinigungsgesetzes bezeichneten Fällen besteht das in Satz 1 bezeichnete Recht zum Besitz bis zur Bereinigung dieser Rechtsverhältnisse nach jenem Gesetz fort. Für die Zeit vom 22. Juli 1992 bis 31. März 1995 kann der jeweilige Grundstückseigentümer vom jeweiligen Nutzer ein Entgelt in Höhe des nach § 51 Abs. 1 Satz 2 Nr. 1, §§ 43, 45 des Sachenrechtsbereinigungsgesetzes zu zahlenden Erbbauzinses verlangen, für die Zeit ab 1. Januar 1995 jedoch nur, wenn er kein Entgelt nach Satz 8 verlangen kann. Für die Zeit vom 1. Januar 1995 bis zum 31. März 1995 kann der Grundstückseigentümer das Entgelt nach Satz 4 nicht verlangen, wenn er sich in einem bis zum 31. März 1995 eingeleiteten notariellen Vermittlungsverfahren nach den §§ 87 bis 102 des Sachenrechtsbereinigungsgesetzes oder Bodenordnungsverfahren nach dem Achten Abschnitt des Landwirtschaftsanpassungsgesetzes nicht unverzüglich auf eine Verhandlung zur Begründung dinglicher Rechte oder eine Übereignung eingelassen hat. Für die Bestimmung des Entgeltes sind der Bodenwert und der Restwert eines überlassenen Gebäudes zum 22. Juli 1992 maßgebend. Der Anspruch nach Satz 4 verjährt in zwei Jahren vom 8. November 2000 an. Der Grundstückseigentümer kann vom 1. Januar 1995 an vom Nutzer ein Entgelt bis zur Höhe des nach dem Sachenrechtsbereinigungsgesetz zu zahlenden Erbbauzinses verlangen, wenn ein Verfahren zur Bodenneuordnung nach dem Bodensonderungsgesetz eingeleitet wird, er ein notarielles Vermittlungsverfahren nach den §§ 87 bis 102 des Sachenrechtsbereinigungsgesetzes oder ein Bodenordnungsverfahren nach dem Achten Abschnitt des Landwirtschaftsanpassungsgesetzes beantragt oder sich in den Verfahren auf eine Verhandlung zur Begründung dinglicher Rechte oder eine Übereignung eingelassen hat. Vertragliche oder gesetzliche Regelungen, die ein abweichendes Nutzungsentgelt oder einen früheren Beginn der Zahlungspflicht begründen, bleiben unberührt. Umfang und Inhalt des Rechts bestimmen sich im übrigen nach der bisherigen Ausübung. In den Fällen des § 20b Abs. 3 des Parteiengesetzes vom 21. Februar 1990 (GBl. I Nr. 9 S. 66), das zuletzt durch Artikel 1 des Gesetzes vom 19. Dezember 2006 (BGBl. I S. 3230) geändert worden ist, kann das Recht nach Satz 1 allein von der Bundesanstalt für vereinigungsbedingte Sonderaufgaben oder deren Rechtsnachfolger geltend gemacht werden.
+
 (2) Das Recht zum Besitz nach Absatz 1 wird durch eine Übertragung oder einen Übergang des Eigentums oder eine sonstige Verfügung über das Grundstück nicht berührt. Das Recht kann übertragen werden; die Übertragung ist gegenüber dem Grundstückseigentümer nur wirksam, wenn sie diesem vom Veräußerer angezeigt wird.
 
 (3) Während des in Absatz 8 Satz 1 genannten Zeitraums kann Ersatz für gezogene Nutzungen oder vorgenommene Verwendungen nur auf einvernehmlicher Grundlage verlangt werden. Der Eigentümer eines Grundstücks ist während der Dauer des Rechts zum Besitz nach Absatz 1 verpflichtet, das Grundstück nicht mit Rechten zu belasten, es sei denn, er ist zu deren Bestellung gesetzlich oder aufgrund der Entscheidung einer Behörde verpflichtet.
@@ -1948,11 +2042,17 @@ d) wer ein auf einem Grundstück errichtetes Gebäude gekauft oder den Kauf bean
 
 (6) Bestehende Rechte des gemäß Absatz 1 Berechtigten werden nicht berührt. In Ansehung der Nutzung des Grundstücks getroffene Vereinbarungen bleiben außer in den Fällen des Absatzes 1 Satz 1 Buchstabe c unberührt. Sie sind in allen Fällen auch weiterhin möglich. Das Recht nach Absatz 1 kann ohne Einhaltung einer Frist durch einseitige Erklärung des Grundeigentümers beendet werden, wenn
 
-a) der Nutzeraa)im Sinne der §§ 20a und 20b des Parteiengesetzes der Deutschen Demokratischen Republik eine Massenorganisation, eine Partei, eine ihr verbundene Organisation oder eine juristische Person ist und die treuhänderische Verwaltung über den betreffenden Vermögenswert beendet worden ist oderbb)dem Bereich der Kommerziellen Koordinierung zuzuordnen ist oder im Sinne der §§ 20a und 20b des Parteiengesetzes der Deutschen Demokratischen Republik eine Massenorganisation, eine Partei, eine ihr verbundene Organisation oder eine juristische Person ist und die treuhänderische Verwaltung über den betreffenden Vermögenswert beendet worden ist oder dem Bereich der Kommerziellen Koordinierung zuzuordnen ist oder
+a) der Nutzer
+
+aa) im Sinne der §§ 20a und 20b des Parteiengesetzes der Deutschen Demokratischen Republik eine Massenorganisation, eine Partei, eine ihr verbundene Organisation oder eine juristische Person ist und die treuhänderische Verwaltung über den betreffenden Vermögenswert beendet worden ist oder
+
+bb) dem Bereich der Kommerziellen Koordinierung zuzuordnen ist oder
 
 b) die Rechtsverhältnisse des Nutzers an dem fraglichen Grund und Boden Gegenstand eines gerichtlichen Strafverfahrens gegen den Nutzer sind oder
 
 c) es sich um ein ehemals volkseigenes Grundstück handelt und seine Nutzung am 2. Oktober 1990 auf einer Rechtsträgerschaft beruhte, es sei denn, der Nutzer ist eine landwirtschaftliche Produktionsgenossenschaft, ein ehemals volkseigener Betrieb der Wohnungswirtschaft, eine Arbeiter-Wohnungsbaugenossenschaft oder eine gemeinnützige Wohnungsgenossenschaft oder deren jeweiliger Rechtsnachfolger.
+
+In den Fällen des Satzes 4 Buchstabe a und c ist § 1000 des Bürgerlichen Gesetzbuchs nicht anzuwenden. Das Recht zum Besitz nach dieser Vorschrift erlischt, wenn eine Vereinbarung nach den Sätzen 2 und 3 durch den Nutzer gekündigt wird.
 
 (7) Die vorstehenden Regelungen gelten nicht für Nutzungen zur Erholung, Freizeitgestaltung oder zu ähnlichen persönlichen Bedürfnissen einschließlich der Nutzung innerhalb von Kleingartenanlagen. Ein Miet- oder Pachtvertrag ist nicht als Überlassungsvertrag anzusehen.
 
@@ -1997,6 +2097,8 @@ c) es sich um ein ehemals volkseigenes Grundstück handelt und seine Nutzung am 
 (1) Für das Gebäudeeigentum nach § 288 Abs. 4 oder § 292 Abs. 3 des Zivilgesetzbuchs der Deutschen Demokratischen Republik gelten von dem Wirksamwerden des Beitritts an die sich auf Grundstücke beziehenden Vorschriften des Bürgerlichen Gesetzbuchs mit Ausnahme der §§ 927 und 928 entsprechend. Vor der Anlegung eines Gebäudegrundbuchblatts ist das dem Gebäudeeigentum zugrundeliegende Nutzungsrecht von Amts wegen im Grundbuch des belasteten Grundstücks einzutragen. Der Erwerb eines selbständigen Gebäudeeigentums oder eines dinglichen Rechts am Gebäude der in Satz 1 genannten Art aufgrund der Vorschriften über den öffentlichen Glauben des Grundbuchs ist nur möglich, wenn auch das zugrundeliegende Nutzungsrecht bei dem belasteten Grundstück eingetragen ist.
 
 (2) Ein Nutzungsrecht nach den §§ 287 bis 294 des Zivilgesetzbuchs der Deutschen Demokratischen Republik, das nicht im Grundbuch des belasteten Grundstücks eingetragen ist, wird durch die Vorschriften des Bürgerlichen Gesetzbuchs über den öffentlichen Glauben des Grundbuchs nicht beeinträchtigt, wenn ein aufgrund des Nutzungsrechts zulässiges Eigenheim oder sonstiges Gebäude in dem für den öffentlichen Glauben maßgebenden Zeitpunkt ganz oder teilweise errichtet ist und der dem Erwerb zugrundeliegende Eintragungsantrag vor dem 1. Januar 2001 gestellt worden ist. Der Erwerber des Eigentums oder eines sonstigen Rechts an dem belasteten Grundstück kann in diesem Fall die Aufhebung oder Änderung des Nutzungsrechts gegen Ausgleich der dem Nutzungsberechtigten dadurch entstehenden Vermögensnachteile verlangen, wenn das Nutzungsrecht für ihn mit Nachteilen verbunden ist, welche erheblich größer sind als der dem Nutzungsberechtigten durch die Aufhebung oder Änderung seines Rechts entstehende Schaden; dies gilt nicht, wenn er beim Erwerb des Eigentums oder sonstigen Rechts in dem für den öffentlichen Glauben des Grundbuchs maßgeblichen Zeitpunkt das Vorhandensein des Nutzungsrechts kannte.
+
+(3) Der Untergang des Gebäudes läßt den Bestand des Nutzungsrechts unberührt. Aufgrund des Nutzungsrechts kann ein neues Gebäude errichtet werden; Belastungen des Gebäudeeigentums setzen sich an dem Nutzungsrecht und dem neu errichteten Gebäude fort. Ist ein Nutzungsrecht nur auf die Gebäudegrundfläche verliehen worden, so umfaßt das Nutzungsrecht auch die Nutzung des Grundstücks in dem für Gebäude der errichteten Art zweckentsprechenden ortsüblichen Umfang, bei Eigenheimen nicht mehr als eine Fläche von 500 qm. Auf Antrag ist das Grundbuch entsprechend zu berichtigen. Absatz 2 gilt entsprechend.
 
 (4) Besteht am Gebäude selbständiges Eigentum nach § 288 Abs. 4 und § 292 Abs. 3 des Zivilgesetzbuchs der Deutschen Demokratischen Republik, so bleibt bei bis zum Ablauf des 31. Dezember 2000 angeordneten Zwangsversteigerungen ein nach jenem Recht begründetes Nutzungsrecht am Grundstück bei dessen Versteigerung auch dann bestehen, wenn es bei der Feststellung des geringsten Gebots nicht berücksichtigt ist.
 
@@ -2064,6 +2166,8 @@ Soweit Rechtsverhältnisse und Ansprüche aufgrund des früheren § 459 des Zivi
 
 2. wenn bei Ablauf des 15. März 1990 eine verstorbene natürliche Person als Eigentümer eingetragen war oder die in Nummer 1 genannte Person nach dem 15. März 1990 verstorben ist, derjenigen Person, die sein Erbe ist, oder einer Gemeinschaft, die aus den Erben des zuletzt im Grundbuch eingetragenen Eigentümers gebildet wird.
 
+Auf die Gemeinschaft sind die Vorschriften des Fünfzehnten Titels des Zweiten Buchs des Bürgerlichen Gesetzbuchs anzuwenden, die Bruchteile bestimmen sich jedoch nach den Erbteilen, sofern nicht die Teilhaber übereinstimmend eine andere Aufteilung der Bruchteile bewilligen.
+
 (3) Der nach § 12 Berechtigte kann von demjenigen, dem das Eigentum an einem Grundstück aus der Bodenreform nach Absatz 2 übertragen worden ist, Zug um Zug gegen Übernahme der Verbindlichkeiten nach § 15 Abs. 1 Satz 2 die unentgeltliche Auflassung des Grundstücks verlangen. Die Übertragung ist gebührenfrei. Jeder Beteiligte trägt seine Auslagen selbst; die Kosten einer Beurkundung von Rechtsgeschäften, zu denen der Eigentümer nach Satz 1 verpflichtet ist, trägt der Berechtigte. Als Ersatz für die Auflassung kann der Berechtigte auch Zahlung des Verkehrswertes des Grundstücks verlangen; maßgeblich ist der Zeitpunkt des Verlangens. Der Anspruch nach Satz 4 kann nur geltend gemacht werden, wenn der Eigentümer zur Zahlung aufgefordert worden ist und nicht innerhalb von 2 Wochen von dem Eingang der Zahlungsaufforderung an darauf bestanden hat, den Anspruch durch Auflassung des Grundstücks erfüllen zu können.
 
 (4) Auf den Anspruch nach Absatz 3 sind die Vorschriften des Bürgerlichen Gesetzbuchs über Schuldverhältnisse anzuwenden. Der Eigentümer nach Absatz 2 gilt bis zum Zeitpunkt der Übereignung aufgrund eines Anspruchs nach Absatz 3 dem Berechtigten gegenüber als mit der Verwaltung des Grundstücks beauftragt. Für Klagen nach den Absätzen 3, 4 und 6 ist das Gericht ausschließlich zuständig, in dessen Bezirk das Grundstück ganz oder überwiegend liegt.
@@ -2086,9 +2190,23 @@ Soweit Rechtsverhältnisse und Ansprüche aufgrund des früheren § 459 des Zivi
 
 (2) Berechtigter ist in den Fällen des § 11 Abs. 2 Satz 1 Nr. 2 Fall 1 in nachfolgender Reihenfolge:
 
-1. bei nicht im wesentlichen gewerblich genutzten, zum Ablauf des 15. März 1990 noch vorhandenen Häusern und den dazugehörenden Gärtena)diejenige Person, der das Grundstück oder der Grundstücksteil, auf dem sie sich befinden, nach den Vorschriften über die Bodenreform oder den Besitzwechsel bei Grundstücken aus der Bodenreform förmlich zugewiesen oder übergeben worden ist, auch wenn der Besitzwechsel nicht im Grundbuch eingetragen worden ist,b)diejenige Person, die das Grundstück oder den Grundstücksteil, auf dem sie sich befinden, auf Veranlassung einer staatlichen Stelle oder mit deren ausdrücklicher Billigung wie ein Eigentümer in Besitz genommen, den Besitzwechsel beantragt hat und zuteilungsfähig ist,c)der Erbe des zuletzt im Grundbuch aufgrund einer Entscheidung nach den Vorschriften über die Bodenreform oder über die Durchführung des Besitzwechsels eingetragenen Eigentümers, der das Haus am Ende des 15. März 1990 bewohnte,d)abweichend von den Vorschriften der Dritten Durchführungsverordnung zum Treuhandgesetz vom 29. August 1990 (GBl. I Nr. 57 S. 1333) der Fiskus des Landes, in dem das Hausgrundstück liegt, wenn dieses am 15. März 1990 weder zu Wohnzwecken noch zu gewerblichen Zwecken genutzt wurde. diejenige Person, der das Grundstück oder der Grundstücksteil, auf dem sie sich befinden, nach den Vorschriften über die Bodenreform oder den Besitzwechsel bei Grundstücken aus der Bodenreform förmlich zugewiesen oder übergeben worden ist, auch wenn der Besitzwechsel nicht im Grundbuch eingetragen worden ist, diejenige Person, die das Grundstück oder den Grundstücksteil, auf dem sie sich befinden, auf Veranlassung einer staatlichen Stelle oder mit deren ausdrücklicher Billigung wie ein Eigentümer in Besitz genommen, den Besitzwechsel beantragt hat und zuteilungsfähig ist, der Erbe des zuletzt im Grundbuch aufgrund einer Entscheidung nach den Vorschriften über die Bodenreform oder über die Durchführung des Besitzwechsels eingetragenen Eigentümers, der das Haus am Ende des 15. März 1990 bewohnte, abweichend von den Vorschriften der Dritten Durchführungsverordnung zum Treuhandgesetz vom 29. August 1990 (GBl. I Nr. 57 S. 1333) der Fiskus des Landes, in dem das Hausgrundstück liegt, wenn dieses am 15. März 1990 weder zu Wohnzwecken noch zu gewerblichen Zwecken genutzt wurde.
+1. bei nicht im wesentlichen gewerblich genutzten, zum Ablauf des 15. März 1990 noch vorhandenen Häusern und den dazugehörenden Gärten
 
-2. bei für die Land- oder Forstwirtschaft genutzten Grundstücken (Schlägen)a)diejenige Person, der das Grundstück oder der Grundstücksteil nach den Vorschriften über die Bodenreform oder den Besitzwechsel bei Grundstücken aus der Bodenreform förmlich zugewiesen oder übergeben worden ist, auch wenn der Besitzwechsel nicht im Grundbuch eingetragen worden ist,b)der Erbe des zuletzt im Grundbuch aufgrund einer Entscheidung nach den Vorschriften über die Bodenreform oder über die Durchführung des Besitzwechsels eingetragenen Eigentümers, der zuteilungsfähig ist,c)abweichend von den Vorschriften der Dritten Durchführungsverordnung zum Treuhandgesetz der Fiskus des Landes, in dem das Grundstück liegt. diejenige Person, der das Grundstück oder der Grundstücksteil nach den Vorschriften über die Bodenreform oder den Besitzwechsel bei Grundstücken aus der Bodenreform förmlich zugewiesen oder übergeben worden ist, auch wenn der Besitzwechsel nicht im Grundbuch eingetragen worden ist, der Erbe des zuletzt im Grundbuch aufgrund einer Entscheidung nach den Vorschriften über die Bodenreform oder über die Durchführung des Besitzwechsels eingetragenen Eigentümers, der zuteilungsfähig ist, abweichend von den Vorschriften der Dritten Durchführungsverordnung zum Treuhandgesetz der Fiskus des Landes, in dem das Grundstück liegt.
+a) diejenige Person, der das Grundstück oder der Grundstücksteil, auf dem sie sich befinden, nach den Vorschriften über die Bodenreform oder den Besitzwechsel bei Grundstücken aus der Bodenreform förmlich zugewiesen oder übergeben worden ist, auch wenn der Besitzwechsel nicht im Grundbuch eingetragen worden ist,
+
+b) diejenige Person, die das Grundstück oder den Grundstücksteil, auf dem sie sich befinden, auf Veranlassung einer staatlichen Stelle oder mit deren ausdrücklicher Billigung wie ein Eigentümer in Besitz genommen, den Besitzwechsel beantragt hat und zuteilungsfähig ist,
+
+c) der Erbe des zuletzt im Grundbuch aufgrund einer Entscheidung nach den Vorschriften über die Bodenreform oder über die Durchführung des Besitzwechsels eingetragenen Eigentümers, der das Haus am Ende des 15. März 1990 bewohnte,
+
+d) abweichend von den Vorschriften der Dritten Durchführungsverordnung zum Treuhandgesetz vom 29. August 1990 (GBl. I Nr. 57 S. 1333) der Fiskus des Landes, in dem das Hausgrundstück liegt, wenn dieses am 15. März 1990 weder zu Wohnzwecken noch zu gewerblichen Zwecken genutzt wurde.
+
+2. bei für die Land- oder Forstwirtschaft genutzten Grundstücken (Schlägen)
+
+a) diejenige Person, der das Grundstück oder der Grundstücksteil nach den Vorschriften über die Bodenreform oder den Besitzwechsel bei Grundstücken aus der Bodenreform förmlich zugewiesen oder übergeben worden ist, auch wenn der Besitzwechsel nicht im Grundbuch eingetragen worden ist,
+
+b) der Erbe des zuletzt im Grundbuch aufgrund einer Entscheidung nach den Vorschriften über die Bodenreform oder über die Durchführung des Besitzwechsels eingetragenen Eigentümers, der zuteilungsfähig ist,
+
+c) abweichend von den Vorschriften der Dritten Durchführungsverordnung zum Treuhandgesetz der Fiskus des Landes, in dem das Grundstück liegt.
 
 (3) Zuteilungsfähig im Sinne der Absätze 1 und 2 ist, wer bei Ablauf des 15. März 1990 in dem in Artikel 3 des Einigungsvertrages genannten Gebiet in der Land-, Forst- oder Nahrungsgüterwirtschaft tätig war oder wer vor Ablauf des 15. März 1990 in dem in Artikel 3 des Einigungsvertrages genannten Gebiet in der Land-, Forst- oder Nahrungsgüterwirtschaft insgesamt mindestens zehn Jahre lang tätig war und im Anschluß an diese Tätigkeit keiner anderen Erwerbstätigkeit nachgegangen ist und einer solchen voraussichtlich auf Dauer nicht nachgehen wird.
 
@@ -2172,6 +2290,8 @@ Für den Unterhaltsanspruch eines Ehegatten, dessen Ehe vor dem Wirksamwerden de
 
 2. die Barwert-Verordnung vom 24. Juni 1977 (BGBl. I S. 1014), zuletzt geändert durch die Verordnung vom 26. Mai 2003 (BGBl. I S. 728),
 
+in der jeweils geltenden Fassung.
+
 ### § 7 — Abstammung
 
 (1) Entscheidungen, die vor dem Wirksamwerden des Beitritts ergangen sind und feststellen, daß der Ehemann der Mutter nicht der Vater des Kindes ist, wer der Vater des Kindes ist oder daß eine Anerkennung der Vaterschaft unwirksam ist, bleiben unberührt. Dasselbe gilt für eine Anerkennung der Vaterschaft, die nach dem 31. März 1966 und vor dem Wirksamwerden des Beitritts wirksam geworden ist.
@@ -2209,6 +2329,8 @@ Die Frist nach § 1740e Abs. 1 Satz 1 des Bürgerlichen Gesetzbuchs beginnt nich
 2. diesem Elternteil das Erziehungsrecht entzogen war oder
 
 3. der Aufenthalt dieses Elternteils nicht ermittelt werden konnte,
+
+so kann das Annahmeverhältnis gleichwohl auf Antrag dieses Elternteils aufgehoben werden. § 1761 des Bürgerlichen Gesetzbuchs gilt entsprechend.
 
 (5) Ist ein Annahmeverhältnis vor dem Wirksamwerden des Beitritts begründet worden und ist die Einwilligung eines Elternteils ersetzt worden, so gilt Absatz 4 entsprechend.
 
@@ -2300,17 +2422,47 @@ Die güterrechtlichen Wirkungen von Ehen, die vor dem Wirksamwerden des Beitritt
 
 5. Namen und Anschriften der Wohnungsgeber.
 
+Das Ersuchen kann nur alle zwei Jahre gestellt werden. Die nach Landesrecht zuständigen Behörden dürfen die in Satz 1 genannten Daten in dem zur Erstellung eines qualifizierten Mietspiegels erforderlichen Umfang erheben und in sonstiger Weise verarbeiten.
+
 (3) Die in den Absätzen 1 und 2 Satz 1 genannten Daten dürfen auch von Stellen verarbeitet werden, die von der nach Landesrecht zuständigen Behörde damit beauftragt wurden, wenn die Datenverarbeitung auf der Grundlage einer Vereinbarung nach Artikel 28 Absatz 3 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2) erfolgt.
 
 (4) Die nach Landesrecht zuständige Behörde und die in Absatz 3 bezeichneten Stellen haben die nach den Absätzen 1 und 2 erhobenen Daten unverzüglich zu löschen, sobald sie für die Erstellung des qualifizierten Mietspiegels nicht mehr erforderlich sind, es sei denn, sie werden für eine Anpassung mittels Stichprobe nach § 558d Absatz 2 Satz 2 des Bürgerlichen Gesetzbuchs benötigt. Die nach den Absätzen 1 und 2 erhobenen Daten sind spätestens drei Jahre nach ihrer Erhebung zu löschen.
 
 (5) Zur Erstellung eines qualifizierten Mietspiegels dürfen die Statistikstellen der Gemeinden und der Gemeindeverbände, sofern sie das Statistikgeheimnis gewährleisten, von den Statistischen Ämtern des Bundes und der Länder folgende Daten aus der Gebäude- und Wohnungszählung des Zensus, bezogen auf das Gebiet, für das der Mietspiegel erstellt werden soll, erheben und in sonstiger Weise verarbeiten:
 
-1. Erhebungsmerkmale für Gebäude mit Wohnraum und bewohnte Unterkünfte: a)Gemeinde, Postleitzahl und amtlicher Gemeindeschlüssel,b)Art des Gebäudes,c)Eigentumsverhältnisse,d)Gebäudetyp,e)Baujahr,f)Heizungsart und Energieträger,g)Zahl der Wohnungen, Gemeinde, Postleitzahl und amtlicher Gemeindeschlüssel, Art des Gebäudes, Eigentumsverhältnisse, Gebäudetyp, Baujahr, Heizungsart und Energieträger, Zahl der Wohnungen,
+1. Erhebungsmerkmale für Gebäude mit Wohnraum und bewohnte Unterkünfte:
 
-2. Erhebungsmerkmale für Wohnungen: a)Art der Nutzung,b)Leerstandsdauer,c)Fläche der Wohnung,d)Zahl der Räume,e)Nettokaltmiete, Art der Nutzung, Leerstandsdauer, Fläche der Wohnung, Zahl der Räume, Nettokaltmiete,
+a) Gemeinde, Postleitzahl und amtlicher Gemeindeschlüssel,
 
-3. Hilfsmerkmale: Straße und Hausnummer der Wohnung.
+b) Art des Gebäudes,
+
+c) Eigentumsverhältnisse,
+
+d) Gebäudetyp,
+
+e) Baujahr,
+
+f) Heizungsart und Energieträger,
+
+g) Zahl der Wohnungen,
+
+2. Erhebungsmerkmale für Wohnungen:
+
+a) Art der Nutzung,
+
+b) Leerstandsdauer,
+
+c) Fläche der Wohnung,
+
+d) Zahl der Räume,
+
+e) Nettokaltmiete,
+
+3. Hilfsmerkmale:
+
+Straße und Hausnummer der Wohnung.
+
+Die Statistikstellen der Gemeinden und Gemeindeverbände haben die nach Satz 1 Nummer 3 erhobenen Hilfsmerkmale zum frühestmöglichen Zeitpunkt, spätestens jedoch zwei Jahre nach Erhebung, zu löschen.
 
 ### § 2 — Auskunftspflichten
 
@@ -2318,9 +2470,25 @@ Die güterrechtlichen Wirkungen von Ehen, die vor dem Wirksamwerden des Beitritt
 
 (2) Zur Erstellung eines qualifizierten Mietspiegels und zu seiner Anpassung mittels Stichprobe sind Vermieter und Mieter von Wohnraum verpflichtet, der nach Landesrecht zuständigen Behörde auf Verlangen Auskunft über folgende Merkmale zu erteilen:
 
-1. Erhebungsmerkmale: a)Beginn des Mietverhältnisses,b)Zeitpunkt und Art der letzten Mieterhöhung mit Ausnahme von Erhöhungen nach § 560 des Bürgerlichen Gesetzbuchs,c)Festlegungen der Miethöhe durch Gesetz oder im Zusammenhang mit einer Förderzusage,d)Art der Miete und Miethöhe,e)Art, Größe, Ausstattung, Beschaffenheit und Lage des vermieteten Wohnraums einschließlich seiner energetischen Ausstattung und Beschaffenheit (§ 558 Absatz 2 Satz 1 des Bürgerlichen Gesetzbuchs),f)Vorliegen besonderer Umstände, die zu einer Ermäßigung der Miethöhe geführt haben, insbesondere Verwandtschaft zwischen Vermieter und Mieter, ein zwischen Vermieter und Mieter bestehendes Beschäftigungsverhältnis oder die Übernahme besonderer Pflichten durch den Mieter, Beginn des Mietverhältnisses, Zeitpunkt und Art der letzten Mieterhöhung mit Ausnahme von Erhöhungen nach § 560 des Bürgerlichen Gesetzbuchs, Festlegungen der Miethöhe durch Gesetz oder im Zusammenhang mit einer Förderzusage, Art der Miete und Miethöhe, Art, Größe, Ausstattung, Beschaffenheit und Lage des vermieteten Wohnraums einschließlich seiner energetischen Ausstattung und Beschaffenheit (§ 558 Absatz 2 Satz 1 des Bürgerlichen Gesetzbuchs), Vorliegen besonderer Umstände, die zu einer Ermäßigung der Miethöhe geführt haben, insbesondere Verwandtschaft zwischen Vermieter und Mieter, ein zwischen Vermieter und Mieter bestehendes Beschäftigungsverhältnis oder die Übernahme besonderer Pflichten durch den Mieter,
+1. Erhebungsmerkmale:
 
-2. Hilfsmerkmale: a)Anschrift der Wohnung,b)Namen und Anschriften der Mieter und Vermieter. Anschrift der Wohnung, Namen und Anschriften der Mieter und Vermieter.
+a) Beginn des Mietverhältnisses,
+
+b) Zeitpunkt und Art der letzten Mieterhöhung mit Ausnahme von Erhöhungen nach § 560 des Bürgerlichen Gesetzbuchs,
+
+c) Festlegungen der Miethöhe durch Gesetz oder im Zusammenhang mit einer Förderzusage,
+
+d) Art der Miete und Miethöhe,
+
+e) Art, Größe, Ausstattung, Beschaffenheit und Lage des vermieteten Wohnraums einschließlich seiner energetischen Ausstattung und Beschaffenheit (§ 558 Absatz 2 Satz 1 des Bürgerlichen Gesetzbuchs),
+
+f) Vorliegen besonderer Umstände, die zu einer Ermäßigung der Miethöhe geführt haben, insbesondere Verwandtschaft zwischen Vermieter und Mieter, ein zwischen Vermieter und Mieter bestehendes Beschäftigungsverhältnis oder die Übernahme besonderer Pflichten durch den Mieter,
+
+2. Hilfsmerkmale:
+
+a) Anschrift der Wohnung,
+
+b) Namen und Anschriften der Mieter und Vermieter.
 
 (3) Die Auskunftspflichten nach den Absätzen 1 und 2 bestehen auch gegenüber Stellen, die von der nach Landesrecht zuständigen Behörde mit der Erstellung oder Anpassung eines qualifizierten Mietspiegels nach § 1 Absatz 3 beauftragt wurden.
 
@@ -2392,10 +2560,70 @@ Das Bundesministerium für Wirtschaft und Energie kann im Einvernehmen mit dem B
 
 3. die Rechte und Pflichten der Vertragsparteien festlegen.
 
+Satz 1 gilt entsprechend für Bedingungen öffentlich-rechtlich gestalteter Ver- und Entsorgungsverhältnisse mit Ausnahme der Regelung des Verwaltungsverfahrens.
+
 ## Art 244: Abschlagszahlungen beim Hausbau
 
 
 Das Bundesministerium der Justiz und für Verbraucherschutz wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Wirtschaft und Energie durch Rechtsverordnung ohne Zustimmung des Bundesrates auch unter Abweichung von § 632a oder § 650m des Bürgerlichen Gesetzbuchs zu regeln, welche Abschlagszahlungen bei Werkverträgen verlangt werden können, die die Errichtung oder den Umbau eines Hauses oder eines vergleichbaren Bauwerks zum Gegenstand haben, insbesondere wie viele Abschläge vereinbart werden können, welche erbrachten Gewerke hierbei mit welchen Prozentsätzen der Gesamtbausumme angesetzt werden können, welcher Abschlag für eine in dem Vertrag enthaltene Verpflichtung zur Verschaffung des Eigentums angesetzt werden kann und welche Sicherheit dem Besteller hierfür zu leisten ist.
+
+## Art 245: Europäisches Formular für Reparaturinformationen
+
+### § 1 — Freiwillige Verwendung
+
+(1) Reparaturbetriebe können für den Abschluss eines Reparaturvertrags mit einem Verbraucher das Europäische Formular für Reparaturinformationen (Anlage 19) gemäß den Vorschriften dieses Artikels nutzen.
+
+(2) Reparaturbetrieb ist jeder Unternehmer, der eine Reparaturleistung erbringt, einschließlich des Herstellers und des Unternehmers, der die Ware verkauft hat.
+
+### § 2 — Übermittlung, Zeitpunkt und Kosten
+
+(1) Bei Verwendung des Europäischen Formulars für Reparaturinformationen ist dieses dem Verbraucher auf einem dauerhaften Datenträger und innerhalb einer angemessenen Frist nach seiner Anfrage wegen der Reparatur der Ware und bevor der Verbraucher durch seine Vertragserklärung über einen Vertrag über die Erbringung von Reparaturleistungen gebunden ist, kostenlos zur Verfügung zu stellen.
+
+(2) Wenn eine Diagnosedienstleistung einschließlich einer Überprüfung vor Ort oder einer Fernüberprüfung erforderlich ist, um die Art des Defekts und die Art der Reparatur zu bestimmen und die Kosten für die Reparatur zu schätzen, kann der Reparaturbetrieb vom Verbraucher verlangen, dass dieser die erforderlichen Kosten für diese Dienstleistung trägt. Der Reparaturbetrieb informiert den Verbraucher vor der Erbringung der Diagnosedienstleistung und vor der Bereitstellung des Europäischen Formulars für Reparaturinformationen über die Kosten der Diagnosedienstleistung.
+
+### § 3 — Inhalt und Wirkung
+
+(1) Im Europäischen Formular für Reparaturinformationen ist klar und verständlich Folgendes anzugeben:
+
+1. die Identität des Reparaturbetriebs;
+
+2. die Anschrift, an der der Reparaturbetrieb niedergelassen ist, sowie seine Telefonnummer und E-Mail-Adresse und gegebenenfalls andere Online-Kommunikationsmittel, die es dem Verbraucher ermöglichen, schnell, effizient und auf zugängliche Weise mit dem Reparaturbetrieb Kontakt aufzunehmen und mit ihm zu kommunizieren;
+
+3. die zu reparierende Ware;
+
+4. die Art des Defekts und die Art der vorgeschlagenen Reparatur;
+
+5. der Preis oder, falls der Preis vernünftigerweise nicht im Voraus berechnet werden kann, die Art und Weise, wie der Preis berechnet wird, und der Höchstpreis für die Reparatur;
+
+6. die Dauer der Reparatur;
+
+7. die Verfügbarkeit vorübergehender Ersatzwaren während der Reparatur und gegebenenfalls die Kosten des vorübergehenden Ersatzes für den Verbraucher;
+
+8. der Ort, an dem der Verbraucher die Waren zur Reparatur übergibt;
+
+9. gegebenenfalls die Verfügbarkeit der vom Reparaturbetrieb angebotenen Nebenleistungen, wie Ausbau, Montage und Transport, und gegebenenfalls die Aufstellung der Kosten dieser Dienstleistungen für den Verbraucher;
+
+10. die Gültigkeitsdauer des Europäischen Formulars für Reparaturinformationen;
+
+11. gegebenenfalls zusätzliche Informationen.
+
+(2) Ein Europäisches Formular für Reparaturinformationen, das die Angaben nach Absatz 1 enthält, ist ein Antrag zur Schließung eines Reparaturvertrags mit dem im Formular angegebenen Inhalt. An den Antrag ist der Reparaturbetrieb nach dem Zugang beim Verbraucher 30 Kalendertage gebunden. Der Reparaturbetrieb kann eine längere Gültigkeitsdauer für den Antrag bestimmen.
+
+### § 4 — Erfüllung von Informationspflichten
+
+Hat der Reparaturbetrieb dem Verbraucher ein vollständiges und korrektes Europäisches Formular für Reparaturinformationen zur Verfügung gestellt, so gelten die folgenden Informationspflichten als erfüllt:
+
+1. Informationspflichten in Bezug auf die wesentlichen Merkmale der Reparaturleistung gemäß Artikel 246 Absatz 1 Nummer 1 und Artikel 246a § 1 Absatz 1 Satz 1 Nummer 1 sowie gemäß § 2 Absatz 1 Nummer 10 der Dienstleistungs-Informationspflichten-Verordnung;
+
+2. Informationspflichten in Bezug auf die Identität des Reparaturbetriebs und die Kontaktdaten gemäß Artikel 246 Absatz 1 Nummer 2 und Artikel 246a § 1 Absatz 1 Satz 1 Nummer 2 und 3 sowie gemäß § 2 Absatz 1 Nummer 1 und 2 der Dienstleistungs-Informationspflichten-Verordnung;
+
+3. Informationspflichten in Bezug auf den Preis gemäß Artikel 246 Absatz 1 Nummer 3 und Artikel 246a § 1 Absatz 1 Satz 1 Nummer 5 sowie der Preisangabenverordnung;
+
+4. Informationspflichten in Bezug auf die Modalitäten der Leistung und den Zeitpunkt der Erbringung der Reparaturleistung gemäß Artikel 246 Absatz 1 Nummer 4 und Artikel 246a § 1 Absatz 1 Satz 1 Nummer 10.
+
+### § 5 — Abweichende Vereinbarungen
+
+Stellt ein Reparaturbetrieb das Europäische Formular für Reparaturinformationen freiwillig zur Verfügung, kann er sich nicht auf eine Vereinbarung berufen, die zum Nachteil des Verbrauchers von den §§ 2 und 3 abweicht.
 
 ## Art 246: Informationspflichten beim Verbrauchervertrag
 
@@ -2410,13 +2638,25 @@ Das Bundesministerium der Justiz und für Verbraucherschutz wird ermächtigt, im
 
 4. gegebenenfalls die Zahlungs-, Liefer- und Leistungsbedingungen, den Termin, bis zu dem sich der Unternehmer verpflichtet hat, die Waren zu liefern oder die Dienstleistungen zu erbringen, sowie das Verfahren des Unternehmers zum Umgang mit Beschwerden,
 
-5. das Bestehen eines gesetzlichen Mängelhaftungsrechts für die Waren oder die digitalen Produkte sowie gegebenenfalls das Bestehen und die Bedingungen von Kundendienstleistungen und Garantien,
+5. das Bestehen eines gesetzlichen Gewährleistungsrechts für Waren und seine wichtigsten Elemente, einschließlich seiner Mindestdauer von zwei Jahren, in hervorgehobener Weise unter Verwendung der harmonisierten Mitteilung nach Anhang I der Durchführungsverordnung (EU) 2025/1960 in der Fassung vom 25. September 2025,
+
+5a. wenn der Hersteller dem Verbraucher eine gewerbliche Haltbarkeitsgarantie für die gesamte Ware ohne zusätzliche Kosten und mit einer Dauer von mehr als zwei Jahren gewährt und diese Informationen dem Unternehmer zur Verfügung stellt, die Information, dass für diese Ware eine solche Garantie gilt, deren Dauer und einen Hinweis auf das Bestehen des gesetzlichen Gewährleistungsrechts in hervorgehobener Weise unter Verwendung der harmonisierten Kennzeichnung nach Anhang II der Durchführungsverordnung (EU) 2025/1960 in der Fassung vom 25. September 2025,
+
+5b. das Bestehen des gesetzlichen Gewährleistungsrechts für digitale Inhalte und digitale Dienstleistungen,
+
+5c. gegebenenfalls das Bestehen und die Bedingungen von Kundendienstleistungen und gewerblichen Garantien,
+
+5d. für Waren mit digitalen Elementen, für digitale Inhalte und für digitale Dienstleistungen die Mindestdauer, ausgedrückt als Zeitraum oder durch Angabe eines Datums, für die der Hersteller oder der Anbieter Softwareaktualisierungen bereitstellt, sofern der Hersteller oder der Anbieter dem Unternehmer diese Informationen zur Verfügung stellt,
 
 6. gegebenenfalls die Laufzeit des Vertrags oder die Bedingungen der Kündigung unbefristeter Verträge oder sich automatisch verlängernder Verträge,
 
-7. gegebenenfalls die Funktionalität der Waren mit digitalen Elementen oder der digitalen Produkte, einschließlich anwendbarer technischer Schutzmaßnahmen, und
+7. gegebenenfalls die Funktionalität der Waren mit digitalen Elementen oder der digitalen Produkte, einschließlich anwendbarer technischer Schutzmaßnahmen,
 
-8. gegebenenfalls, soweit wesentlich, die Kompatibilität und die Interoperabilität der Waren mit digitalen Elementen oder der digitalen Produkte, soweit diese Informationen dem Unternehmer bekannt sind oder bekannt sein müssen.
+8. gegebenenfalls, soweit wesentlich, die Kompatibilität und die Interoperabilität der Waren mit digitalen Elementen oder der digitalen Produkte, soweit diese Informationen dem Unternehmer bekannt sind oder bekannt sein müssen,
+
+9. gegebenenfalls den auf der Grundlage von auf Unionsebene festgelegten harmonisierten Anforderungen ermittelten Reparierbarkeitswert der Waren und
+
+10. wenn Nummer 9 nicht anwendbar ist und sofern der Hersteller dem Unternehmer diese Informationen zur Verfügung stellt, Informationen über die Verfügbarkeit, die geschätzten Kosten und das Verfahren für die Bestellung von Ersatzteilen, die für den Erhalt der Vertragsmäßigkeit der Waren erforderlich sind, über die Verfügbarkeit von Reparatur- und Wartungsanleitungen sowie über Reparatureinschränkungen.
 
 (2) Absatz 1 ist nicht anzuwenden auf Verträge, die Geschäfte des täglichen Lebens zum Gegenstand haben und bei Vertragsschluss sofort erfüllt werden.
 
@@ -2454,9 +2694,15 @@ Das Bundesministerium der Justiz und für Verbraucherschutz wird ermächtigt, im
 
 9. die Kosten für den Einsatz des für den Vertragsabschluss genutzten Fernkommunikationsmittels, sofern dem Verbraucher Kosten berechnet werden, die über die Kosten für die bloße Nutzung des Fernkommunikationsmittels hinausgehen,
 
-10. die Zahlungs-, Liefer- und Leistungsbedingungen, den Termin, bis zu dem der Unternehmer die Waren liefern oder die Dienstleistung erbringen muss, und gegebenenfalls das Verfahren des Unternehmers zum Umgang mit Beschwerden,
+10. die Zahlungs-, Liefer- und Leistungsbedingungen, einschließlich, sofern verfügbar, umweltfreundlicher Liefermöglichkeiten, den Termin, bis zu dem sich der Unternehmer verpflichtet, die Waren zu liefern oder die Dienstleistung zu erbringen, und gegebenenfalls das Verfahren des Unternehmers zum Umgang mit Beschwerden,
 
-11. das Bestehen eines gesetzlichen Mängelhaftungsrechts für die Waren oder die digitalen Produkte,
+11. das Bestehen eines gesetzlichen Gewährleistungsrechts für Waren und seine wichtigsten Elemente, einschließlich seiner Mindestdauer von zwei Jahren, in hervorgehobener Weise unter Verwendung der harmonisierten Mitteilung nach Anhang I der Durchführungsverordnung (EU) 2025/1960 in der Fassung vom 25. September 2025,
+
+11a. wenn der Hersteller dem Verbraucher eine gewerbliche Haltbarkeitsgarantie ohne zusätzliche Kosten für die gesamte Ware und mit einer Dauer von mehr als zwei Jahren gewährt und diese Informationen dem Unternehmer zur Verfügung stellt, die Information, dass für diese Ware eine solche Garantie gilt, deren Dauer und einen Hinweis auf das Bestehen des gesetzlichen Gewährleistungsrechts, in hervorgehobener Weise unter Verwendung der harmonisierten Kennzeichnung nach Anhang II der Durchführungsverordnung (EU) 2025/1960 in der Fassung vom 25. September 2025,
+
+11b. einen Hinweis auf das Bestehen des gesetzlichen Gewährleistungsrechts für digitale Inhalte und digitale Dienstleistungen,
+
+11c. für Waren mit digitalen Elementen, für digitale Inhalte und für digitale Dienstleistungen die Mindestdauer, ausgedrückt als Zeitraum oder durch Angabe eines Datums, für die der Hersteller oder der Anbieter Softwareaktualisierungen bereitstellt, sofern der Hersteller oder der Anbieter dem Unternehmer diese Informationen zur Verfügung stellt,
 
 12. gegebenenfalls das Bestehen und die Bedingungen von Kundendienst, Kundendienstleistungen und Garantien,
 
@@ -2470,23 +2716,35 @@ Das Bundesministerium der Justiz und für Verbraucherschutz wird ermächtigt, im
 
 17. gegebenenfalls die Funktionalität der Waren mit digitalen Elementen oder der digitalen Produkte, einschließlich anwendbarer technischer Schutzmaßnahmen,
 
-18. gegebenenfalls, soweit wesentlich, die Kompatibilität und die Interoperabilität der Waren mit digitalen Elementen oder der digitalen Produkte, soweit diese Informationen dem Unternehmer bekannt sind oder bekannt sein müssen, und
+18. gegebenenfalls, soweit wesentlich, die Kompatibilität und die Interoperabilität der Waren mit digitalen Elementen oder der digitalen Produkte, soweit diese Informationen dem Unternehmer bekannt sind oder bekannt sein müssen,
 
-19. gegebenenfalls, dass der Verbraucher ein außergerichtliches Beschwerde- und Rechtsbehelfsverfahren, dem der Unternehmer unterworfen ist, nutzen kann, und dessen Zugangsvoraussetzungen.
+19. gegebenenfalls, dass der Verbraucher ein außergerichtliches Beschwerde- und Rechtsbehelfsverfahren, dem der Unternehmer unterworfen ist, nutzen kann, und dessen Zugangsvoraussetzungen,
+
+20. Gegebenenfalls den auf der Grundlage von auf Unionsebene festgelegten harmonisierten Anforderungen ermittelten Reparierbarkeitswert der Waren und
+
+21. wenn Nummer 20 nicht anwendbar ist und sofern der Hersteller dem Unternehmer diese Informationen zur Verfügung stellt, Informationen über die Verfügbarkeit, die geschätzten Kosten und das Verfahren für die Bestellung von Ersatzteilen, die für den Erhalt der Vertragsmäßigkeit der Waren erforderlich sind, über die Verfügbarkeit von Reparatur- und Wartungsanleitungen sowie über Reparatureinschränkungen.
+
+Wird der Vertrag im Rahmen einer öffentlich zugänglichen Versteigerung geschlossen, können anstelle der Angaben nach Satz 1 Nummer 2 bis 4 die entsprechenden Angaben des Versteigerers zur Verfügung gestellt werden.
 
 (2) Steht dem Verbraucher ein Widerrufsrecht nach § 312g Absatz 1 des Bürgerlichen Gesetzbuchs zu, ist der Unternehmer verpflichtet, den Verbraucher zu informieren
 
-1. über die Bedingungen, die Fristen und das Verfahren für die Ausübung des Widerrufsrechts nach § 355 Absatz 1 des Bürgerlichen Gesetzbuchs sowie das Muster-Widerrufsformular in der Anlage 2,
+1. über die Bedingungen, die Fristen und das Verfahren für die Ausübung des Widerrufsrechts nach § 355 Absatz 1 des Bürgerlichen Gesetzbuchs sowie das Muster-Widerrufsformular in der Anlage 2 sowie gegebenenfalls über das Bestehen und die Platzierung der Widerrufsfunktion nach § 356a des Bürgerlichen Gesetzbuchs,
 
 2. gegebenenfalls darüber, dass der Verbraucher im Widerrufsfall die Kosten für die Rücksendung der Waren zu tragen hat, und bei Fernabsatzverträgen zusätzlich über die Kosten für die Rücksendung der Waren, wenn die Waren auf Grund ihrer Beschaffenheit nicht auf dem normalen Postweg zurückgesendet werden können, und
 
-3. darüber, dass der Verbraucher dem Unternehmer bei einem Vertrag über die Erbringung von Dienstleistungen, für die die Zahlung eines Preises vorgesehen ist, oder über die nicht in einem bestimmten Volumen oder in einer bestimmten Menge vereinbarte Lieferung von Wasser, Gas, Strom oder die Lieferung von Fernwärme einen angemessenen Betrag nach § 357a Absatz 2 des Bürgerlichen Gesetzbuchs für die vom Unternehmer erbrachte Leistung schuldet, wenn der Verbraucher das Widerrufsrecht ausübt, nachdem er auf Aufforderung des Unternehmers von diesem ausdrücklich den Beginn der Leistung vor Ablauf der Widerrufsfrist verlangt hat.
+3. darüber, dass der Verbraucher, wenn er das Widerrufsrecht ausübt, nachdem er vom Unternehmer ausdrücklich schon die Erbringung vertraglicher Leistungen vor Ablauf der Widerrufsfrist verlangt hat, dem Unternehmer einen angemessenen Betrag nach § 357a Absatz 2 des Bürgerlichen Gesetzbuchs schuldet
+
+a) für die bis zum Widerruf erbrachten Dienstleistungen, für die der Vertrag die Zahlung eines Preises vorsieht, oder
+
+b) für die bis zum Widerruf erfolgte Lieferung von Wasser, Gas oder Strom in nicht bestimmten Mengen oder in nicht begrenztem Umfang oder von Fernwärme.
+
+Der Unternehmer kann diese Informationspflichten dadurch erfüllen, dass er das in der Anlage 1 vorgesehene Muster für die Widerrufsbelehrung zutreffend ausgefüllt in Textform übermittelt.
 
 (3) Der Unternehmer hat den Verbraucher auch zu informieren, wenn
 
 1. dem Verbraucher nach § 312g Absatz 2 Nummer 1, 2, 5 und 7 bis 13 des Bürgerlichen Gesetzbuchs ein Widerrufsrecht nicht zusteht, dass der Verbraucher seine Willenserklärung nicht widerrufen kann, oder
 
-2. das Widerrufsrecht des Verbrauchers nach § 312g Absatz 2 Nummer 3, 4 und 6 sowie § 356 Absatz 4 und 5 des Bürgerlichen Gesetzbuchs vorzeitig erlöschen kann, über die Umstände, unter denen der Verbraucher ein zunächst bestehendes Widerrufsrecht verliert.
+2. das Widerrufsrecht des Verbrauchers nach § 312g Absatz 2 Nummer 3, 4 und 6 sowie § 356 Absatz 5 und 6 des Bürgerlichen Gesetzbuchs vorzeitig erlöschen kann, über die Umstände, unter denen der Verbraucher ein zunächst bestehendes Widerrufsrecht verliert.
 
 ### § 2 — Erleichterte Informationspflichten bei Reparatur- und Instandhaltungsarbeiten
 
@@ -2520,6 +2778,8 @@ Soll ein Fernabsatzvertrag mittels eines Fernkommunikationsmittels geschlossen w
 
 5. gegebenenfalls die Vertragslaufzeit und die Bedingungen für die Kündigung eines Dauerschuldverhältnisses.
 
+Die weiteren Angaben nach § 1 hat der Unternehmer dem Verbraucher in geeigneter Weise unter Beachtung von § 4 Absatz 3 zugänglich zu machen.
+
 ### § 4 — Formale Anforderungen an die Erfüllung der Informationspflichten
 
 (1) Der Unternehmer muss dem Verbraucher die Informationen nach den §§ 1 bis 3 vor Abgabe von dessen Vertragserklärung in klarer und verständlicher Weise zur Verfügung stellen.
@@ -2528,73 +2788,97 @@ Soll ein Fernabsatzvertrag mittels eines Fernkommunikationsmittels geschlossen w
 
 (3) Bei einem Fernabsatzvertrag muss der Unternehmer dem Verbraucher die Informationen in einer den benutzten Fernkommunikationsmitteln angepassten Weise zur Verfügung stellen. Soweit die Informationen auf einem dauerhaften Datenträger zur Verfügung gestellt werden, müssen sie lesbar sein, und die Person des erklärenden Unternehmers muss genannt sein. Abweichend von Satz 1 kann der Unternehmer dem Verbraucher die in § 3 Satz 2 genannten Informationen in geeigneter Weise zugänglich machen.
 
-## Art 246b: Informationspflichten bei außerhalb von Geschäftsräumen geschlossenen Verträgen und Fernabsatzverträgen über Finanzdienstleistungen
+## Art 246b: Informationspflichten bei außerhalb von Geschäftsräumen geschlossenen Verträgen und Fernabsatzverträgen über Finanzdienstleistungen; Gestaltung der Online-Benutzeroberfläche
 
 ### § 1 — Informationspflichten
 
-(1) Der Unternehmer ist nach § 312d Absatz 2 des Bürgerlichen Gesetzbuchs verpflichtet, dem Verbraucher rechtzeitig vor Abgabe von dessen Vertragserklärung klar und verständlich und unter Angabe des geschäftlichen Zwecks, bei Fernabsatzverträgen in einer dem benutzten Fernkommunikationsmittel angepassten Weise, folgende Informationen zur Verfügung zu stellen:
+(1) Der Unternehmer ist nach § 312d Absatz 2 des Bürgerlichen Gesetzbuchs verpflichtet, dem Verbraucher rechtzeitig vor Abgabe von dessen Willenserklärung folgende Informationen zur Verfügung zu stellen:
 
-1. seine Identität, anzugeben ist auch das öffentliche Unternehmensregister, bei dem der Rechtsträger eingetragen ist, und die zugehörige Registernummer oder gleichwertige Kennung,
+1. die Identität und die Hauptgeschäftstätigkeit des Unternehmers, gegebenenfalls die Identität und die Hauptgeschäftstätigkeit des Unternehmers, in dessen Auftrag er handelt,
 
-2. die Hauptgeschäftstätigkeit des Unternehmers und die für seine Zulassung zuständige Aufsichtsbehörde,
+2. die Anschrift des Ortes, an dem der Unternehmer niedergelassen ist, sowie seine Telefonnummer und E-Mail-Adresse oder Angaben zu anderen Kommunikationsmitteln, die der Unternehmer beziehungsweise gegebenenfalls der Unternehmer, in dessen Auftrag er handelt, anbietet,
 
-3. die Identität des Vertreters des Unternehmers in dem Mitgliedstaat, in dem der Verbraucher seinen Wohnsitz hat, wenn es einen solchen Vertreter gibt, oder die Identität einer anderen gewerblich tätigen Person als dem Anbieter, wenn der Verbraucher mit dieser Person geschäftlich zu tun hat, und die Eigenschaft, in der diese Person gegenüber dem Verbraucher tätig wird,
+3. einschlägige Kontaktangaben, die es dem Verbraucher ermöglichen, Beschwerden an den Unternehmer sowie gegebenenfalls an den Unternehmer, in dessen Auftrag er handelt, zu richten,
 
-4. die ladungsfähige Anschrift des Unternehmers und jede andere Anschrift, die für die Geschäftsbeziehung zwischen diesem, seinem Vertreter oder einer anderen gewerblich tätigen Person nach Nummer 3 und dem Verbraucher maßgeblich ist, bei juristischen Personen, Personenvereinigungen oder Personengruppen auch den Namen des Vertretungsberechtigten,
+4. wenn der Unternehmer in ein Handelsregister oder ein vergleichbares öffentliches Register eingetragen ist, das Register, in das er eingetragen ist, und die Registernummer oder eine gleichwertige in diesem Register verwendete Kennung,
 
-5. die wesentlichen Merkmale der Finanzdienstleistung sowie Informationen darüber, wie der Vertrag zustande kommt,
+5. soweit für die Tätigkeit des Unternehmers eine Zulassung erforderlich ist, den Namen, die Anschrift, die Website und etwaige andere Kontaktangaben der zuständigen Aufsichtsbehörde,
 
-6. den Gesamtpreis der Finanzdienstleistung einschließlich aller damit verbundenen Preisbestandteile sowie alle über den Unternehmer abgeführten Steuern oder, wenn kein genauer Preis angegeben werden kann, seine Berechnungsgrundlage, die dem Verbraucher eine Überprüfung des Preises ermöglicht,
+6. eine Beschreibung der wesentlichen Merkmale der Finanzdienstleistung,
 
-7. gegebenenfalls zusätzlich anfallende Kosten sowie einen Hinweis auf mögliche weitere Steuern oder Kosten, die nicht über den Unternehmer abgeführt oder von ihm in Rechnung gestellt werden,
+7. den Gesamtpreis, den der Verbraucher dem Unternehmer für die Finanzdienstleistung schuldet, einschließlich aller damit verbundenen Provisionen, Gebühren, und Abgaben sowie aller über den Unternehmer abgeführten Steuern, oder, wenn kein genauer Preis angegeben werden kann, die Grundlage für seine Berechnung, die dem Verbraucher eine Überprüfung des Preises ermöglicht,
 
-8. gegebenenfalls den Hinweis, dass sich die Finanzdienstleistung auf Finanzinstrumente bezieht, die wegen ihrer spezifischen Merkmale oder der durchzuführenden Vorgänge mit speziellen Risiken behaftet sind oder deren Preis Schwankungen auf dem Finanzmarkt unterliegt, auf die der Unternehmer keinen Einfluss hat, und dass in der Vergangenheit erwirtschaftete Erträge kein Indikator für künftige Erträge sind,
+8. gegebenenfalls Informationen zu den Konsequenzen bei Zahlungsverzug oder Zahlungsausfall,
 
-9. gegebenenfalls eine Befristung der Gültigkeitsdauer der zur Verfügung gestellten Informationen, beispielsweise die Gültigkeitsdauer befristeter Angebote, insbesondere hinsichtlich des Preises,
+9. gegebenenfalls den Hinweis, dass der Preis auf der Grundlage einer automatisierten Entscheidungsfindung personalisiert worden ist,
 
-10. Einzelheiten hinsichtlich der Zahlung und der Erfüllung,
+10. gegebenenfalls einen Hinweis, dass sich die Finanzdienstleistung auf Finanzinstrumente bezieht, die wegen ihrer spezifischen Merkmale oder der durchzuführenden Vorgänge mit speziellen Risiken behaftet sind oder deren Preis Schwankungen auf dem Finanzmarkt unterliegt, auf die der Unternehmer keinen Einfluss hat, und einen Hinweis, dass in der Vergangenheit erwirtschaftete Erträge kein Indikator für künftige Erträge sind,
 
-11. alle spezifischen zusätzlichen Kosten, die der Verbraucher für die Benutzung des Fernkommunikationsmittels zu tragen hat, wenn solche zusätzlichen Kosten durch den Unternehmer in Rechnung gestellt werden,
+11. einen Hinweis auf mögliche weitere Steuern oder Kosten, die nicht über den Unternehmer abgeführt oder von ihm in Rechnung gestellt werden,
 
-12. das Bestehen oder Nichtbestehen eines Widerrufsrechts sowie die Bedingungen, Einzelheiten der Ausübung, insbesondere Name und Anschrift desjenigen, gegenüber dem der Widerruf zu erklären ist, und die Rechtsfolgen des Widerrufs einschließlich Informationen über den Betrag, den der Verbraucher im Falle des Widerrufs nach § 357b des Bürgerlichen Gesetzbuchs für die erbrachte Leistung zu zahlen hat,
+12. etwaige Beschränkungen des Zeitraums, währenddessen die gemäß diesem Absatz zur Verfügung gestellten Informationen gültig sind,
 
-13. die Mindestlaufzeit des Vertrags, wenn dieser eine dauernde oder regelmäßig wiederkehrende Leistung zum Inhalt hat,
+13. Einzelheiten hinsichtlich der Zahlung und der Erfüllung,
 
-14. gegebenenfalls die vertraglichen Kündigungsbedingungen einschließlich etwaiger Vertragsstrafen,
+14. etwaige spezifische zusätzliche Kosten, die der Verbraucher für die Benutzung des Fernkommunikationsmittels zu tragen hat, wenn solche zusätzlichen Kosten in Rechnung gestellt werden,
 
-15. die Mitgliedstaaten der Europäischen Union, deren Recht der Unternehmer der Aufnahme von Beziehungen zum Verbraucher vor Abschluss des Vertrags zugrunde legt,
+15. wenn ökologische oder soziale Faktoren in die Anlagestrategie der Finanzdienstleistung eingebunden werden, Informationen über ökologische oder soziale Ziele, die mit der Finanzdienstleistung verfolgt werden,
 
-16. gegebenenfalls eine Vertragsklausel über das auf den Vertrag anwendbare Recht oder über das zuständige Gericht,
+16. das Bestehen oder Nichtbestehen eines Widerrufsrechts und für den Fall, dass ein Widerrufsrecht besteht, Angaben zur Widerrufsfrist und zu den Modalitäten für die Ausübung des Widerrufsrechts, einschließlich des Betrags, den der Verbraucher gegebenenfalls zu entrichten hat, sowie die Folgen der Nichtausübung dieses Rechts,
 
-17. die Sprachen, in welchen die Vertragsbedingungen und die in dieser Vorschrift genannten Vorabinformationen mitgeteilt werden, sowie die Sprachen, in welchen sich der Unternehmer verpflichtet, mit Zustimmung des Verbrauchers die Kommunikation während der Laufzeit dieses Vertrags zu führen,
+17. die Mindestlaufzeit des Fernabsatzvertrags, wenn dieser die Erbringung einer dauerhaften oder regelmäßig wiederkehrenden Finanzdienstleistung zum Inhalt hat,
 
-18. den Hinweis, ob der Verbraucher ein außergerichtliches Beschwerde- und Rechtsbehelfsverfahren, dem der Unternehmer unterworfen ist, nutzen kann, und gegebenenfalls dessen Zugangsvoraussetzungen,
+18. Angaben zum Recht der Parteien, den Fernabsatzvertrag vorzeitig oder einseitig aufgrund der Vertragsbedingungen zu kündigen, einschließlich aller Vertragsstrafen, die in einem solchen Fall auferlegt werden,
 
-19. gegebenenfalls das Bestehen eines Garantiefonds oder anderer Entschädigungsregelungen, die weder unter die Richtlinie 2014/49/EU des Europäischen Parlaments und des Rates vom 16. April 2014 über Einlagensicherungssysteme (ABl. L 173 vom 12.6.2014, S. 149; L 212 vom 18.7.2014, S. 47; L 309 vom 30.10.2014, S. 37) noch unter die Richtlinie 97/9/EG des Europäischen Parlaments und des Rates vom 3. März 1997 über Systeme für die Entschädigung der Anleger (ABl. L 84 vom 26.3.1997, S. 22) fallen.
+19. praktische Hinweise und Verfahren zur Ausübung des Widerrufsrechts nach § 355 des Bürgerlichen Gesetzbuchs, darunter Telefonnummer und E-Mail-Adresse des Unternehmers oder Angaben zu anderen einschlägigen Kommunikationsmitteln für die Übermittlung der Widerrufserklärung, und bei über eine Online-Benutzeroberfläche geschlossenen Finanzdienstleistungsverträgen Informationen über das Bestehen und die Platzierung der Widerrufsfunktion nach § 356a des Bürgerlichen Gesetzbuchs,
 
-(2) Bei Telefongesprächen hat der Unternehmer nur folgende Informationen zur Verfügung zu stellen:
+20. etwaige Vertragsklauseln, die das auf den Fernabsatzvertrag anwendbare Recht oder das zuständige Gericht bestimmen,
 
-1. die Identität der Kontaktperson des Verbrauchers und deren Verbindung zum Unternehmer,
+21. in welcher Sprache oder in welchen Sprachen die Vertragsbedingungen und die in diesem Artikel genannten Vorabinformationen mitgeteilt werden sowie über die Sprache oder die Sprachen, zu deren Benutzung sich der Unternehmer mit Zustimmung des Verbrauchers für die Kommunikation während der Laufzeit des Fernabsatzvertrags verpflichtet,
 
-2. die Beschreibung der Hauptmerkmale der Finanzdienstleistung,
+22. gegebenenfalls die Möglichkeit des Zugangs zu einem außergerichtlichen Beschwerde- und Rechtsbehelfsverfahren, dem der Unternehmer unterworfen ist, und die Voraussetzungen für diesen Zugang,
 
-3. den Gesamtpreis, den der Verbraucher dem Unternehmer für die Finanzdienstleistung schuldet, einschließlich aller über den Unternehmer abgeführten Steuern, oder, wenn kein genauer Preis angegeben werden kann, die Grundlage für die Berechnung des Preises, die dem Verbraucher eine Überprüfung des Preises ermöglicht,
+23. das Bestehen eines Garantiefonds oder anderer Entschädigungsregelungen, die nicht unter die Richtlinie 2014/49/EU in der Fassung vom 16. April 2014 und die Richtlinie 97/9/EG in der Fassung vom 3. März 1997 fallen.
 
-4. mögliche weitere Steuern und Kosten, die nicht über den Unternehmer abgeführt oder von ihm in Rechnung gestellt werden, und
+(2) Die Pflichten nach Absatz 1 bestehen nicht, wenn in Bezug auf den abzuschließenden Vertrag über Finanzdienstleistungen bereits in anderen Vorschriften Bestimmungen zu vorvertraglichen Informationspflichten enthalten sind. Informationspflichten nach dem Vermögensanlagengesetz und der Finanzanlagenvermittlungsverordnung sind keine Informationspflichten nach Satz 1. Enthalten die anderen Vorschriften keine Informationen zum Widerrufsrecht, ist der Unternehmer verpflichtet, den Verbraucher nach Maßgabe von Absatz 1 Nummer 16 über das Bestehen oder Nichtbestehen eines solchen Rechts zu informieren.
 
-5. das Bestehen oder Nichtbestehen eines Widerrufsrechts sowie für den Fall, dass ein Widerrufsrecht besteht, auch die Widerrufsfrist und die Bedingungen, Einzelheiten der Ausübung und die Rechtsfolgen des Widerrufs einschließlich Informationen über den Betrag, den der Verbraucher im Falle des Widerrufs nach § 357b des Bürgerlichen Gesetzbuchs für die erbrachte Leistung zu zahlen hat.
+(3) Bei einem Telefongespräch hat der Unternehmer nur die Informationen nach Absatz 1 Nummer 1, 6, 7, 11 und 16 zur Verfügung zu stellen, bevor der Verbraucher durch den Vertrag gebunden ist. Er hat den Verbraucher über Art und Verfügbarkeit der übrigen in Absatz 1 genannten Informationen zu unterrichten. Die Sätze 1 und 2 gelten nur, wenn der Verbraucher ausdrücklich zugestimmt hat.
 
-### § 2 — Weitere Informationspflichten
+### § 2 — Formale Anforderungen
 
-(1) Der Unternehmer hat dem Verbraucher rechtzeitig vor Abgabe von dessen Vertragserklärung die folgenden Informationen auf einem dauerhaften Datenträger mitzuteilen:
+(1) Der Unternehmer hat dem Verbraucher die Informationen nach § 1 Absatz 1 in klarer und verständlicher Sprache leicht lesbar auf einem dauerhaften Datenträger zur Verfügung zu stellen. Verbrauchern mit Behinderungen, einschließlich Sehbehinderungen, sind bei Fernabsatzverträgen diese Informationen auf Verlangen in einem geeigneten und barrierefreien Format zur Verfügung zu stellen. Im Falle des § 1 Absatz 3 sind dem Verbraucher die übrigen Informationen nach § 1 Absatz 1 unverzüglich nach Abschluss des Vertrages auf einem dauerhaften Datenträger zur Verfügung zu stellen.
 
-1. die Vertragsbestimmungen einschließlich der Allgemeinen Geschäftsbedingungen und
+(2) Werden bei einem Fernabsatzvertrag die Informationen nach § 1 Absatz 1 weniger als einen Tag vor dem Zeitpunkt, zu dem der Verbraucher durch den Vertrag gebunden ist, bereitgestellt, hat der Unternehmer den Verbraucher an die Möglichkeit des Widerrufs nach § 355 des Bürgerlichen Gesetzbuchs sowie an das Verfahren für den Widerruf zu erinnern. Diese Erinnerung ist dem Verbraucher zwischen einem Tag und sieben Tagen nach Abschluss des Fernabsatzvertrages auf einem dauerhaften Datenträger zu übermitteln.
 
-2. die in § 1 Absatz 1 genannten Informationen.
+(3) Werden die Informationen nach § 1 Absatz 1 auf elektronischem Wege bereitgestellt, kann der Unternehmer diese schichten; dies gilt nicht für die in § 1 Absatz 1 Nummer 1, 6, 7, 11 und 16 genannten Informationen. Im Falle der Schichtung muss es möglich sein, die in § 1 Absatz 1 genannten Informationen in einem einzigen Dokument einzusehen, zu speichern und auszudrucken. Der Unternehmer hat dem Verbraucher alle in § 1 Absatz 1 genannten Informationen vor Abschluss des Vertrages zur Verfügung zu stellen.
 
-(2) Der Verbraucher kann während der Laufzeit des Vertrags vom Unternehmer jederzeit verlangen, dass dieser ihm die Vertragsbedingungen einschließlich der Allgemeinen Geschäftsbedingungen in Papierform zur Verfügung stellt.
+### § 3 — Angemessene Erläuterungen
 
-(3) Zur Erfüllung seiner Informationspflicht nach Absatz 1 Satz 1 Nummer 2 in Verbindung mit § 1 Absatz 1 Nummer 12 über das Bestehen eines Widerrufsrechts kann der Unternehmer dem Verbraucher das jeweils einschlägige, in der Anlage 3, der Anlage 3a oder der Anlage 3b vorgesehene Muster für die Widerrufsbelehrung bei Finanzdienstleistungsverträgen zutreffend ausgefüllt in Textform übermitteln. In Fällen des Artikels 247 § 1 Absatz 2 Satz 6 kann der Unternehmer zur Erfüllung seiner Informationspflicht nach Artikel 246b § 2 Absatz 1 Satz 1 Nummer 2 in Verbindung mit Artikel 246b § 1 Absatz 1 Nummer 12 über das Bestehen eines Widerrufsrechts dem Verbraucher das in der Anlage 6 vorgesehene Muster für das ESIS-Merkblatt zutreffend ausgefüllt in Textform übermitteln. Zur Erfüllung seiner Informationspflichten nach den Sätzen 1 und 2 kann der Unternehmer bis zum Ablauf des 31. Dezember 2021 auch das Muster der Anlage 3 in der Fassung von Artikel 2 Nummer 7 des Gesetzes zur Umsetzung der Verbraucherrechterichtlinie und zur Änderung des Gesetzes zur Regelung der Wohnungsvermittlung vom 20. September 2013 (BGBl. I S. 3642) verwenden.
+(1) Bei Fernabsatzverträgen ist der Unternehmer verpflichtet, dem Verbraucher vor Abschluss des Vertrages kostenfrei auf einem dauerhaften Datenträger angemessene Erläuterungen zur Verfügung zu stellen, damit der Verbraucher in die Lage versetzt wird zu beurteilen, ob der angebotene Vertrag und die Nebenleistungen seinen Bedürfnissen und seiner finanziellen Situation entsprechen. Hierzu hat der Unternehmer
+
+1. die erforderlichen vorvertraglichen Informationen zu übermitteln,
+
+2. die Hauptmerkmale des angebotenen Vertrags, einschließlich möglicher Nebenleistungen, zu erläutern sowie
+
+3. auf die besonderen Folgen hinzuweisen, die sich aus dem angebotenen Vertrag für den Verbraucher ergeben können, gegebenenfalls einschließlich der Folgen bei Zahlungsausfall und Zahlungsverzug.
+
+Bei einem Telefongespräch findet § 1 Absatz 3 entsprechende Anwendung.
+
+(2) Die Pflichten nach Absatz 1 bestehen nicht, wenn für den abzuschließenden Vertrag über Finanzdienstleistungen bereits in anderen Vorschriften Bestimmungen zu angemessenen Erläuterungen enthalten sind.
+
+(3) Verwendet der Unternehmer bei Fernabsatzverträgen über Finanzdienstleistungen Online-Tools, hat der Unternehmer auf Verlangen des Verbrauchers vor Vertragsschluss sowie in begründeten Fällen auch nach Vertragsschluss menschliches Eingreifen bereitzustellen.
+
+### § 4 — Gestaltung der Online-Benutzeroberfläche
+
+(1) Der Unternehmer hat seine Online-Benutzeroberfläche so zu konzipieren, organisieren und betreiben, dass der Verbraucher beim Abschluss eines Fernabsatzvertrages über Finanzdienstleistungen nicht manipuliert oder anderweitig in seiner Fähigkeit, eine freie und informierte Entscheidung zu treffen, maßgeblich beeinträchtigt oder behindert wird.
+
+(2) Insbesondere ist unzulässig:
+
+1. eine stärkere Hervorhebung bestimmter Auswahlmöglichkeiten, wenn der Verbraucher, der Empfänger der Dienstleistung ist, aufgefordert wird, eine Entscheidung zu treffen,
+
+2. die wiederholte Aufforderung an den Verbraucher, der Empfänger der Dienstleistung ist, eine Auswahl zu treffen, wenn eine solche Auswahl bereits getroffen wurde, insbesondere durch die Einblendung eines Pop-up-Fensters, mit der die Nutzererfahrung beeinträchtigt wird, und
+
+3. die Erschwerung des Verfahrens zur Beendigung eines Dienstes im Vergleich zur Anmeldung bei diesem Dienst.
 
 ## Art 246c: Informationspflichten bei Verträgen im elektronischen Geschäftsverkehr
 
@@ -2617,7 +2901,11 @@ Bei Verträgen im elektronischen Geschäftsverkehr muss der Unternehmer den Kund
 
 Der Betreiber eines Online-Marktplatzes muss den Verbraucher informieren
 
-1. zum Ranking der Waren, Dienstleistungen oder digitalen Inhalte, die dem Verbraucher als Ergebnis seiner Suchanfrage auf dem Online-Marktplatz präsentiert werden, allgemein über a)die Hauptparameter zur Festlegung des Rankings undb)die relative Gewichtung der Hauptparameter zur Festlegung des Rankings im Vergleich zu anderen Parametern, die Hauptparameter zur Festlegung des Rankings und die relative Gewichtung der Hauptparameter zur Festlegung des Rankings im Vergleich zu anderen Parametern,
+1. zum Ranking der Waren, Dienstleistungen oder digitalen Inhalte, die dem Verbraucher als Ergebnis seiner Suchanfrage auf dem Online-Marktplatz präsentiert werden, allgemein über
+
+a) die Hauptparameter zur Festlegung des Rankings und
+
+b) die relative Gewichtung der Hauptparameter zur Festlegung des Rankings im Vergleich zu anderen Parametern,
 
 2. falls dem Verbraucher auf dem Online-Marktplatz das Ergebnis eines Vergleichs von Waren, Dienstleistungen oder digitalen Inhalten präsentiert wird, über die Anbieter, die bei der Erstellung des Vergleichs einbezogen wurden,
 
@@ -2641,39 +2929,111 @@ Der Betreiber eines Online-Marktplatzes muss den Verbraucher informieren
 
 ### § 1 — Verbotene Verletzung von Verbraucherinteressen im Zusammenhang mit Verbraucherverträgen
 
-(1) Die Verletzung von Verbraucherinteressen im Zusammenhang mit Verbraucherverträgen, bei der es sich um einen weitverbreiteten Verstoß gemäß Artikel 3 Nummer 3 oder einen weitverbreiteten Verstoß mit Unions-Dimension gemäß Artikel 3 Nummer 4 der Verordnung (EU) 2017/2394 des Europäischen Parlaments und des Rates vom 12. Dezember 2017 über die Zusammenarbeit zwischen den für die Durchsetzung der Verbraucherschutzgesetze zuständigen nationalen Behörden und zur Aufhebung der Verordnung (EG) Nr. 2006/2004 (ABl. L 345 vom 27.12.2017, S. 1), die zuletzt durch die Richtlinie (EU) 2019/771 (ABl. L 136 vom 22.5.2019, S. 28) geändert worden ist, handelt, ist verboten.
+(1) Die Verletzung von Verbraucherinteressen im Zusammenhang mit Verbraucherverträgen, bei der es sich um einen weitverbreiteten Verstoß gemäß Artikel 3 Nummer 3 oder um einen weitverbreiteten Verstoß mit Unions-Dimension gemäß Artikel 3 Nummer 4 der Verordnung (EU) 2017/2394 in der Fassung vom 19. Dezember 2024 handelt, ist verboten.
 
 (2) Eine Verletzung von Verbraucherinteressen im Zusammenhang mit Verbraucherverträgen im Sinne des Absatzes 1 liegt vor, wenn
 
 1. gegenüber dem Verbraucher ein nach § 241a Absatz 1 des Bürgerlichen Gesetzbuchs nicht begründeter Anspruch geltend gemacht wird,
 
-2. von einem Unternehmer in seinen Allgemeinen Geschäftsbedingungen eine Bestimmung empfohlen oder verwendet wird, a)die nach § 309 des Bürgerlichen Gesetzbuchs unwirksam ist oderb)deren Empfehlung oder Verwendung gegenüber Verbrauchern dem Unternehmer durch rechtskräftiges Urteil untersagt wurde, die nach § 309 des Bürgerlichen Gesetzbuchs unwirksam ist oder deren Empfehlung oder Verwendung gegenüber Verbrauchern dem Unternehmer durch rechtskräftiges Urteil untersagt wurde,
+2. von einem Unternehmer in seinen Allgemeinen Geschäftsbedingungen eine Bestimmung empfohlen oder verwendet wird,
 
-3. eine Identität oder der geschäftliche Zweck eines Anrufs nicht nach § 312a Absatz 1 des Bürgerlichen Gesetzbuchs offengelegt wird,
+a) die nach § 309 des Bürgerlichen Gesetzbuchs unwirksam ist oder
 
-4. der Verbraucher nicht nach § 312a Absatz 2 Satz 1 oder § 312d Absatz 1 des Bürgerlichen Gesetzbuchs informiert wird,
+b) deren Empfehlung oder Verwendung gegenüber Verbrauchern dem Unternehmer durch rechtskräftiges Urteil untersagt wurde,
+
+3. eine Identität oder der geschäftliche Zweck eines Anrufs nicht nach § 312a Absatz 1 Satz 1 des Bürgerlichen Gesetzbuchs offengelegt wird,
+
+3a. der Verbraucher nicht nach § 312a Absatz 1 Satz 2 des Bürgerlichen Gesetzbuchs in Kenntnis gesetzt wird,
+
+4. der Verbraucher nicht nach § 312a Absatz 2 Satz 1 oder § 312d Absatz 1 und 2 Satz 1 des Bürgerlichen Gesetzbuchs informiert wird oder der Unternehmer seine Online-Benutzeroberfläche nicht nach § 312d Absatz 2 Satz 2 des Bürgerlichen Gesetzbuchs konzipiert, organisiert oder betreibt,
 
 5. eine Vereinbarung nach § 312a Absatz 3 Satz 1, auch in Verbindung mit Satz 2, des Bürgerlichen Gesetzbuchs nicht ausdrücklich getroffen wird,
 
 6. eine nach § 312a Absatz 4 Nummer 2 oder Absatz 5 Satz 1 des Bürgerlichen Gesetzbuchs unwirksame Vereinbarung abgeschlossen wird,
 
+6a. dem Verbraucher entgegen Artikel 246b § 3 Absatz 3 kein menschliches Eingreifen bereitgestellt wird,
+
 7. von dem Verbraucher entgegen § 312e des Bürgerlichen Gesetzbuchs die Erstattung der Kosten verlangt wird,
 
 8. eine Abschrift oder eine Bestätigung des Vertrags nach § 312f Absatz 1 Satz 1, auch in Verbindung mit Satz 2, oder nach Absatz 2 Satz 1 des Bürgerlichen Gesetzbuchs nicht zur Verfügung gestellt wird,
 
-9. im elektronischen Geschäftsverkehr gegenüber Verbrauchern a)eine zusätzliche Angabe nicht nach den Vorgaben des § 312j Absatz 1 des Bürgerlichen Gesetzbuchs gemacht wird,b)eine Information nicht nach den Vorgaben des § 312j Absatz 2 des Bürgerlichen Gesetzbuchs zur Verfügung gestellt wird oderc)die Bestellsituation nicht nach den Vorgaben des § 312j Absatz 3 des Bürgerlichen Gesetzbuchs gestaltet wird, eine zusätzliche Angabe nicht nach den Vorgaben des § 312j Absatz 1 des Bürgerlichen Gesetzbuchs gemacht wird, eine Information nicht nach den Vorgaben des § 312j Absatz 2 des Bürgerlichen Gesetzbuchs zur Verfügung gestellt wird oder die Bestellsituation nicht nach den Vorgaben des § 312j Absatz 3 des Bürgerlichen Gesetzbuchs gestaltet wird,
+9. im elektronischen Geschäftsverkehr gegenüber Verbrauchern
+
+a) eine zusätzliche Angabe nicht nach den Vorgaben des § 312j Absatz 1 des Bürgerlichen Gesetzbuchs gemacht wird,
+
+b) eine Information nicht nach den Vorgaben des § 312j Absatz 2 des Bürgerlichen Gesetzbuchs zur Verfügung gestellt wird oder
+
+c) die Bestellsituation nicht nach den Vorgaben des § 312j Absatz 3 des Bürgerlichen Gesetzbuchs gestaltet wird,
 
 10. der Verbraucher nicht nach § 312l Absatz 1 des Bürgerlichen Gesetzbuchs informiert wird,
 
 11. eine Sache bei einem Verbrauchsgüterkauf nicht innerhalb einer dem Unternehmer nach § 323 Absatz 1 des Bürgerlichen Gesetzbuchs gesetzten angemessenen Frist geliefert wird,
 
-12. nach einem wirksamen Widerruf des Vertrags durch den Verbraucher a)Inhalte entgegen § 327p Absatz 2 Satz 1 in Verbindung mit § 357 Absatz 8 des Bürgerlichen Gesetzbuchs genutzt werden,b)Inhalte nicht nach § 327p Absatz 3 Satz 1 in Verbindung mit § 357 Absatz 8 des Bürgerlichen Gesetzbuchs bereitgestellt werden,c)eine empfangene Leistung dem Verbraucher nicht nach § 355 Absatz 3 Satz 1 in Verbindung mit § 357 Absatz 1 bis 3 des Bürgerlichen Gesetzbuchs zurückgewährt wird oderd)Ware nicht nach § 357 Absatz 7 des Bürgerlichen Gesetzbuchs auf eigene Kosten abgeholt wird, Inhalte entgegen § 327p Absatz 2 Satz 1 in Verbindung mit § 357 Absatz 8 des Bürgerlichen Gesetzbuchs genutzt werden, Inhalte nicht nach § 327p Absatz 3 Satz 1 in Verbindung mit § 357 Absatz 8 des Bürgerlichen Gesetzbuchs bereitgestellt werden, eine empfangene Leistung dem Verbraucher nicht nach § 355 Absatz 3 Satz 1 in Verbindung mit § 357 Absatz 1 bis 3 des Bürgerlichen Gesetzbuchs zurückgewährt wird oder Ware nicht nach § 357 Absatz 7 des Bürgerlichen Gesetzbuchs auf eigene Kosten abgeholt wird,
+12. nach einem wirksamen Widerruf des Vertrags durch den Verbraucher
+
+a) Inhalte entgegen § 327p Absatz 2 Satz 1 in Verbindung mit § 357 Absatz 8 des Bürgerlichen Gesetzbuchs genutzt werden,
+
+b) Inhalte nicht nach § 327p Absatz 3 Satz 1 in Verbindung mit § 357 Absatz 8 des Bürgerlichen Gesetzbuchs bereitgestellt werden,
+
+c) eine empfangene Leistung dem Verbraucher nicht nach § 355 Absatz 3 Satz 1 in Verbindung mit § 357 Absatz 1 bis 3 oder mit § 357b Absatz 1 und 2 Satz 1 des Bürgerlichen Gesetzbuchs zurückgewährt wird oder
+
+d) Ware nicht nach § 357 Absatz 7 des Bürgerlichen Gesetzbuchs auf eigene Kosten abgeholt wird,
 
 13. im Falle eines Rücktritts des Verbrauchers von einem Verbrauchsgüterkauf eine Leistung des Verbrauchers nicht nach § 346 Absatz 1 des Bürgerlichen Gesetzbuchs zurückgewährt wird,
 
-14. der Zugang eines Widerrufs nicht nach § 356 Absatz 1 Satz 2 des Bürgerlichen Gesetzbuchs bestätigt wird oder
+14. der Zugang eines Widerrufs nicht nach § 356 Absatz 1 Satz 2 des Bürgerlichen Gesetzbuchs bestätigt wird,
 
-15. eine Sache dem Verbraucher nicht innerhalb der nach § 433 Absatz 1 Satz 1 in Verbindung mit § 475 Absatz 1 Satz 1 und 2 des Bürgerlichen Gesetzbuchs maßgeblichen Leistungszeit übergeben wird.
+14a. eine elektronische Widerrufsfunktion nach § 356a des Bürgerlichen Gesetzbuchs, auch in Verbindung mit § 8 Absatz 1 Satz 3 des Versicherungsvertragsgesetzes, nicht oder nicht nach Maßgabe von § 356a Absatz 1 bis 3 des Bürgerlichen Gesetzbuchs zur Verfügung gestellt wird oder wenn dem Verbraucher keine Eingangsbestätigung nach Maßgabe von § 356a Absatz 4 des Bürgerlichen Gesetzbuchs übermittelt wird,
+
+15. eine Sache dem Verbraucher nicht innerhalb der nach § 433 Absatz 1 Satz 1 in Verbindung mit § 475 Absatz 1 Satz 1 und 2 des Bürgerlichen Gesetzbuchs maßgeblichen Leistungszeit übergeben wird,
+
+16. der Verbraucher im Falle eines Allgemein-Verbraucherdarlehensvertrags oder einer Finanzierungshilfe nach § 506 Absatz 1 des Bürgerlichen Gesetzbuchs nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig nach § 491a Absatz 1 oder Absatz 5, § 493 Absatz 7 oder § 505 Absatz 1 des Bürgerlichen Gesetzbuchs oder Artikel 247a § 2 informiert wird,
+
+17. dem Verbraucher im Falle eines Allgemein-Verbraucherdarlehensvertrags oder einer Finanzierungshilfe nach § 506 Absatz 1 des Bürgerlichen Gesetzbuchs entgegen § 491a Absatz 2 des Bürgerlichen Gesetzbuchs kein Vertragsentwurf ausgehändigt oder übermittelt wird,
+
+18. dem Verbraucher im Falle eines Allgemein-Verbraucherdarlehensvertrags oder einer Finanzierungshilfe nach § 506 Absatz 1 des Bürgerlichen Gesetzbuchs entgegen § 491a Absatz 3 des Bürgerlichen Gesetzbuchs keine angemessenen Erläuterungen gegeben werden,
+
+19. eine Vereinbarung eines Allgemein-Verbraucherdarlehensvertrags oder einer Finanzierungshilfe nach § 506 Absatz 1 des Bürgerlichen Gesetzbuchs nicht gemäß § 492 Absatz 1 des Bürgerlichen Gesetzbuchs zumindest in Textform abgeschlossen wird,
+
+20. eine Vereinbarung eines Allgemein-Verbraucherdarlehensvertrags oder einer Finanzierungshilfe nach § 506 Absatz 1 des Bürgerlichen Gesetzbuchs entgegen § 492 Absatz 1a des Bürgerlichen Gesetzbuchs mittels einer Voreinstellung für die Erklärung des Verbrauchers abgeschlossen wird,
+
+21. eine Vereinbarung eines Allgemein-Verbraucherdarlehensvertrags oder einer Finanzierungshilfe nach § 506 Absatz 1 des Bürgerlichen Gesetzbuchs entgegen § 492 Absatz 2 oder § 505 Absatz 1 des Bürgerlichen Gesetzbuchs die erforderlichen Angaben nicht, nicht richtig, nicht vollständig oder nicht in der vorgeschriebenen Weise enthält,
+
+22. nach Abschluss eines Allgemein-Verbraucherdarlehensvertrags oder einer Finanzierungshilfe nach § 506 Absatz 1 des Bürgerlichen Gesetzbuchs dem Verbraucher entgegen § 492 Absatz 3 Satz 1 des Bürgerlichen Gesetzbuchs keine Abschrift des Vertrags oder entgegen § 492 Absatz 3 Satz 2 des Bürgerlichen Gesetzbuchs kein Tilgungsplan zur Verfügung gestellt wird,
+
+23. der Verbraucher im Falle eines Allgemein-Verbraucherdarlehensvertrags oder einer Finanzierungshilfe nach § 506 Absatz 1 des Bürgerlichen Gesetzbuchs nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig nach § 493 Absatz 3, § 496 Absatz 2, § 499 Absatz 2 Satz 2, § 504 Absatz 1, § 505 Absatz 2 und § 505a Absatz 1 Satz 3 des Bürgerlichen Gesetzbuchs unterrichtet wird,
+
+24. dem Verbraucher Geldmittel zum Zwecke der Vereinbarung eines Allgemein-Verbraucherdarlehens oder einer Finanzierungshilfe nach § 506 Absatz 1 des Bürgerlichen Gesetzbuchs entgegen § 492 Absatz 8 Satz 1 des Bürgerlichen Gesetzbuchs zur Verfügung gestellt werden, ohne dass dieser die Gewährung vorher angefordert oder ihrer Erbringung ausdrücklich zugestimmt hat,
+
+25. ein Allgemein-Verbraucherdarlehensvertrag oder eine Finanzierungshilfe nach § 506 Absatz 1 des Bürgerlichen Gesetzbuchs entgegen § 492 Absatz 9 des Bürgerlichen Gesetzbuchs mit einem auffälligen Missverhältnis zwischen dem vertraglichen effektiven Jahreszinssatz und dem marktüblichen effektiven Jahreszinssatz abgeschlossen wird,
+
+26. der Abschluss eines Allgemein-Verbraucherdarlehensvertrags oder einer Finanzierungshilfe nach § 506 Absatz 1 des Bürgerlichen Gesetzbuchs entgegen § 492a Absatz 1 des Bürgerlichen Gesetzbuchs davon abhängig gemacht wird, dass der Verbraucher oder ein Dritter weitere Finanzprodukte oder -dienstleistungen erwirbt,
+
+27. im Falle eines Allgemein-Verbraucherdarlehensvertrags oder einer Finanzierungshilfe nach § 506 Absatz 1 des Bürgerlichen Gesetzbuchs dem Verbraucher entgegen § 496 Absatz 1 des Bürgerlichen Gesetzbuchs ein Einwendungsverzicht entgegengehalten wird, dem Verbraucher entgegen der in § 499 Absatz 1 des Bürgerlichen Gesetzbuchs vorgeschriebenen Weise gekündigt wird oder dem Verbraucher entgegen § 500 Absatz 1 des Bürgerlichen Gesetzbuchs verwehrt wird, einen unbefristeten Vertrag jederzeit oder bei Vereinbarung einer Kündigungsfrist mit einer längeren Kündigungsfrist als einem Monat zu kündigen,
+
+28. der Verbraucher entgegen § 497a Absatz 1 des Bürgerlichen Gesetzbuchs nicht an Schuldnerberatungsdienste verwiesen wird,
+
+29. gegenüber dem Verbraucher entgegen § 497a Absatz 2 bis 4 des Bürgerlichen Gesetzbuchs keine angemessene Nachsicht walten gelassen wird oder entgegen § 504 Absatz 2 Satz 2 des Bürgerlichen Gesetzbuchs keine Rückzahlung in Raten angeboten wird,
+
+30. im Falle eines Allgemein-Verbraucherdarlehensvertrags oder einer Finanzierungshilfe nach § 506 Absatz 1 des Bürgerlichen Gesetzbuchs entgegen § 499 Absatz 3 des Bürgerlichen Gesetzbuchs durch den Unternehmer ein Vertrag beendet oder seine Änderung verlangt wird,
+
+31. im Falle einer vorzeitigen Rückzahlung eines Allgemein-Verbraucherdarlehensvertrags oder einer Finanzierungshilfe nach § 506 Absatz 1 des Bürgerlichen Gesetzbuchs vom Verbraucher eine nicht den Vorgaben des § 502 des Bürgerlichen Gesetzbuchs entsprechende Vorfälligkeitsentschädigung verlangt wird,
+
+32. im Falle einer Kündigung oder Teilkündigung einer eingeräumten Überziehungsmöglichkeit oder Überschreitungsmöglichkeit der Verbraucher entgegen § 504 Absatz 2 Satz 1 des Bürgerlichen Gesetzbuchs nicht, nicht in der vereinbarten Weise oder nicht rechtzeitig über diese informiert wird,
+
+33. im Falle einer regelmäßigen geduldeten Überziehung gemäß § 505 Absatz 2 Satz 2 des Bürgerlichen Gesetzbuchs entgegen § 504a Absatz 1, 2 und Absatz 3 Satz 1 des Bürgerlichen Gesetzbuchs dem Verbraucher keine Beratung angeboten wird,
+
+34. vor Abschluss eines Allgemein-Verbraucherdarlehensvertrags oder einer Finanzierungshilfe nach § 506 Absatz 1 des Bürgerlichen Gesetzbuchs entgegen den §§ 505a und 505b des Bürgerlichen Gesetzbuchs die Kreditwürdigkeitsprüfung nicht oder nicht richtig durchgeführt wird,
+
+35. bei einem Allgemein-Verbraucherdarlehensvertrag oder einer Finanzierungshilfe nach § 506 Absatz 1 des Bürgerlichen Gesetzbuchs bei Beratungsleistungen nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig gemäß § 511 Absatz 1 des Bürgerlichen Gesetzbuchs informiert wird,
+
+36. bei Erbringung einer Beratungsleistung bei einem Allgemein-Verbraucherdarlehensvertrag oder einer Finanzierungshilfe nach § 506 Absatz 1 des Bürgerlichen Gesetzbuchs eine Empfehlung entgegen § 511 Absatz 3 des Bürgerlichen Gesetzbuchs abgegeben wird,
+
+37. bei Erbringung einer Beratungsleistung bei einem Allgemein-Verbraucherdarlehensvertrag oder einer Finanzierungshilfe nach § 506 Absatz 1 des Bürgerlichen Gesetzbuchs entgegen § 511 Absatz 4 des Bürgerlichen Gesetzbuchs nicht gewarnt wird,
+
+38. der Verbraucher bei der Vermittlung eines Allgemein-Verbraucherdarlehensvertrags oder einer Finanzierungshilfe nach § 506 Absatz 1 des Bürgerlichen Gesetzbuchs nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig gemäß § 655a Absatz 2 des Bürgerlichen Gesetzbuchs informiert wird oder
+
+39. der Verbraucher entgegen Artikel 247a § 3 durch die Bedingungen für die Gewährung eines Allgemein-Verbraucherdarlehensvertrags oder einer Finanzierungshilfe nach § 506 Absatz 1 des Bürgerlichen Gesetzbuchs benachteiligt wird.
 
 (3) Eine Verletzung von Verbraucherinteressen im Zusammenhang mit Verbraucherverträgen nach Absatz 1 liegt auch vor, wenn
 
@@ -2683,133 +3043,193 @@ Der Betreiber eines Online-Marktplatzes muss den Verbraucher informieren
 
 ### § 2 — Bußgeldvorschriften
 
-(1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig entgegen § 1 Absatz 1 Verbraucherinteressen im Zusammenhang mit Verbraucherverträgen nach § 1 Absatz 2 oder 3 verletzt.
+(1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig entgegen § 1 Absatz 1 Verbraucherinteressen im Zusammenhang mit Verbraucherverträgen nach § 1 Absatz 2
 
-(2) Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu fünfzigtausend Euro geahndet werden. Gegenüber einem Unternehmer, der in den von dem Verstoß betroffenen Mitgliedstaaten der Europäischen Union in dem der Behördenentscheidung vorausgegangenen Geschäftsjahr mehr als eine Million zweihundertfünfzigtausend Euro Jahresumsatz erzielt hat, kann eine höhere Geldbuße verhängt werden; diese darf 4 Prozent des Jahresumsatzes nicht übersteigen. Die Höhe des Jahresumsatzes kann geschätzt werden. Liegen keine Anhaltspunkte für eine Schätzung des Jahresumsatzes vor, beträgt das Höchstmaß der Geldbuße zwei Millionen Euro. Abweichend von den Sätzen 2 bis 4 gilt gegenüber einem Täter oder einem Beteiligten, der im Sinne des § 9 des Gesetzes über Ordnungswidrigkeiten für einen Unternehmer handelt, und gegenüber einem Beteiligten im Sinne von § 14 Absatz 1 Satz 2 des Gesetzes über Ordnungswidrigkeiten, der kein Unternehmer ist, der Bußgeldrahmen des Satzes 1. Das für die Ordnungswidrigkeit angedrohte Höchstmaß der Geldbuße im Sinne von § 30 Absatz 2 Satz 2 des Gesetzes über Ordnungswidrigkeiten ist das nach den Sätzen 1 bis 4 anwendbare Höchstmaß.
+1. Nummer 1 bis 14a oder Nummer 15 oder
 
-(3) Die Ordnungswidrigkeit kann nur im Rahmen einer koordinierten Durchsetzungsmaßnahme nach Artikel 21 der Verordnung (EU) 2017/2394 geahndet werden.
+2. Nummer 16 bis 38 oder Nummer 39,
 
-(4) Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten ist das Bundesamt für Justiz.
+jeweils auch in Verbindung mit § 1 Absatz 3, verletzt.
 
-## Art 247: Informationspflichten bei Verbraucherdarlehensverträgen, entgeltlichen Finanzierungshilfen und Darlehensvermittlungsverträgen
+(2) Die Ordnungswidrigkeit nach Absatz 1 kann mit einer Geldbuße bis zu fünfzigtausend Euro geahndet werden.
+
+(3) Gegenüber einem Unternehmer mit einem Jahresumsatz von mehr als 1,25 Millionen Euro kann in den Fällen des Absatzes 1 Nummer 1 abweichend von Absatz 2, auch in Verbindung mit § 30 Absatz 2 Satz 2 des Gesetzes über Ordnungswidrigkeiten, die Ordnungswidrigkeit nach Absatz 1 mit einer Geldbuße bis zu 4 Prozent des Jahresumsatzes geahndet werden. Jahresumsatz nach Satz 1 ist die Summe aller Umsatzerlöse, die der Unternehmer in dem der Behördenentscheidung vorausgegangenen Geschäftsjahr in den Mitgliedstaaten der Europäischen Union erzielt hat, die von dem Verstoß betroffen sind. Der Jahresumsatz kann geschätzt werden. Liegen keine Anhaltspunkte für eine Schätzung des Jahresumsatzes vor, beträgt das Höchstmaß der Geldbuße zwei Millionen Euro.
+
+(4) § 17 Absatz 2 des Gesetzes über Ordnungswidrigkeiten ist auf die Festsetzung der Geldbuße gegen einen Unternehmer nicht anzuwenden.
+
+(5) Die Ordnungswidrigkeit kann nur im Rahmen einer koordinierten Durchsetzungsmaßnahme nach Artikel 21 der Verordnung (EU) 2017/2394 in der Fassung vom 19. Dezember 2024 geahndet werden.
+
+(6) Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten ist das Bundesamt für Justiz.
+
+## Art 247: Informationspflichten bei Verbraucherdarlehensverträgen, Finanzierungshilfen und Darlehensvermittlungsverträgen
 
 ### § 1 — Vorvertragliche Informationen bei Immobiliar-Verbraucherdarlehensverträgen
 
 (1) Bei einem Immobiliar-Verbraucherdarlehensvertrag muss der Darlehensgeber dem Darlehensnehmer mitteilen, welche Informationen und Nachweise er innerhalb welchen Zeitraums von ihm benötigt, um eine ordnungsgemäße Kreditwürdigkeitsprüfung durchführen zu können. Er hat den Darlehensnehmer darauf hinzuweisen, dass eine Kreditwürdigkeitsprüfung für den Abschluss des Darlehensvertrags zwingend ist und nur durchgeführt werden kann, wenn die hierfür benötigten Informationen und Nachweise richtig sind und vollständig beigebracht werden.
 
-(2) Der Darlehensgeber muss dem Darlehensnehmer die vorvertraglichen Informationen in Textform übermitteln, und zwar unverzüglich nachdem er die Angaben gemäß Absatz 1 erhalten hat und rechtzeitig vor Abgabe der Vertragserklärung des Darlehensnehmers. Dafür muss der Darlehensgeber das entsprechend ausgefüllte Europäische Standardisierte Merkblatt gemäß dem Muster in Anlage 6 (ESIS-Merkblatt) verwenden. Der Darlehensgeber hat das ESIS-Merkblatt auch jedem Vertragsangebot und jedem Vertragsvorschlag, an dessen Bedingungen er sich bindet, beizufügen. Dies gilt nicht, wenn der Darlehensnehmer bereits ein Merkblatt erhalten hat, das über die speziellen Bedingungen des Vertragsangebots oder Vertragsvorschlags informiert. Jeder bindende Vertragsvorschlag ist dem Darlehensnehmer in Textform zur Verfügung zu stellen. Ist der Darlehensvertrag zugleich ein außerhalb von Geschäftsräumen geschlossener Vertrag oder ein Fernabsatzvertrag, gelten mit der Übermittlung des ESIS-Merkblatts auch die Anforderungen des § 312d Absatz 2 des Bürgerlichen Gesetzbuchs als erfüllt.
+(2) Der Darlehensgeber muss dem Darlehensnehmer die vorvertraglichen Informationen in Textform übermitteln, und zwar unverzüglich nachdem er die Angaben gemäß Absatz 1 erhalten hat und rechtzeitig vor Abgabe der Vertragserklärung des Darlehensnehmers. Dafür muss der Darlehensgeber das entsprechend ausgefüllte Europäische Standardisierte Merkblatt gemäß dem Muster in Anlage 6 (ESIS-Merkblatt) verwenden. Der Darlehensgeber hat das ESIS-Merkblatt auch jedem Vertragsangebot und jedem Vertragsvorschlag, an dessen Bedingungen er sich bindet, beizufügen. Dies gilt nicht, wenn der Darlehensnehmer bereits ein Merkblatt erhalten hat, das über die speziellen Bedingungen des Vertragsangebots oder Vertragsvorschlags informiert. Jeder bindende Vertragsvorschlag ist dem Darlehensnehmer in Textform zur Verfügung zu stellen.
 
 (3) Weitere vorvertragliche Informationen sind, soweit nichts anderes bestimmt ist, in einem gesonderten Dokument zu erteilen, das dem ESIS-Merkblatt beigefügt werden kann. Die weiteren vorvertraglichen Informationen müssen auch einen deutlich gestalteten Hinweis darauf enthalten, dass der Darlehensgeber Forderungen aus dem Darlehensvertrag ohne Zustimmung des Darlehensnehmers abtreten und das Vertragsverhältnis auf einen Dritten übertragen darf, soweit nicht die Abtretung im Vertrag ausgeschlossen wird oder der Darlehensnehmer der Übertragung zustimmen muss.
 
-(4) Wenn der Darlehensgeber entscheidet, den Darlehensvertrag nicht abzuschließen, muss er dies dem Darlehensnehmer unverzüglich mitteilen.
+(4) (weggefallen)
 
 ### § 2 — Form, Zeitpunkt und Muster der vorvertraglichen Informationen bei Allgemein-Verbraucherdarlehensverträgen
 
-(1) Bei einem Allgemein-Verbraucherdarlehensvertrag muss der Darlehensgeber den Darlehensnehmer über die Einzelheiten nach den §§ 3 bis 5 und 8 bis 13 unterrichten, und zwar rechtzeitig vor Abgabe der Vertragserklärung des Darlehensnehmers. Die Unterrichtung erfolgt in Textform.
+(1) Bei einem Allgemein-Verbraucherdarlehensvertrag muss der Darlehensgeber den Darlehensnehmer über die Einzelheiten nach den §§ 3 bis 5 und 8 bis 13 unterrichten, und zwar rechtzeitig vor Abgabe der Vertragserklärung des Darlehensnehmers. Die Unterrichtung erfolgt auf Papier oder auf einem anderen dauerhaften Datenträger nach Wahl des Darlehensnehmers.
 
-(2) Für die Unterrichtung nach Absatz 1 ist vorbehaltlich des Absatzes 3 die Europäische Standardinformation für Verbraucherkredite gemäß dem Muster in Anlage 4 zu verwenden.
+(2) Für die vorvertragliche Unterrichtung nach Absatz 1 ist vorbehaltlich des Absatzes 3 die Europäische Standardinformation für Verbraucherkredite gemäß dem Muster in Anlage 4 zu verwenden. Alle Informationen in dem Muster sind in gleicher Weise hervorzuheben, müssen kohärent und gut lesbar sein und den technischen Einschränkungen des Datenträgers, auf dem sie dargestellt werden, Rechnung tragen. Die Informationen sind auf den verschiedenen Kanälen angemessen und in geeigneter Weise darzustellen, wobei der Interoperabilität Rechnung zu tragen ist.
 
-(3) Soll ein Allgemein-Verbraucherdarlehensvertrag gemäß § 495 Absatz 2 Nummer 1 oder § 504 Absatz 2 des Bürgerlichen Gesetzbuchs abgeschlossen werden, kann der Darlehensgeber zur Unterrichtung die Europäische Verbraucherkreditinformation gemäß dem Muster in Anlage 5 verwenden. Verwendet der Darlehensgeber das Muster nicht, hat er bei der Unterrichtung alle nach den §§ 3 bis 5 und 8 bis 13 erforderlichen Angaben gleichartig zu gestalten und hervorzuheben.
+(3) Soll ein Allgemein-Verbraucherdarlehensvertrag gemäß § 491 Absatz 5 des Bürgerlichen Gesetzbuchs abgeschlossen werden, sind für die vorvertragliche Unterrichtung nach Absatz 1 die Europäischen Informationen für Verbraucherkredite gemäß dem Muster in Anlage 5 zu verwenden. Absatz 2 Satz 2 und 3 ist entsprechend anzuwenden.
 
-(4) Die Verpflichtung zur Unterrichtung nach § 491a Abs. 1 des Bürgerlichen Gesetzbuchs gilt als erfüllt, wenn der Darlehensgeber dem Darlehensnehmer das ordnungsgemäß ausgefüllte Muster in Textform übermittelt hat. Ist der Darlehensvertrag zugleich ein Fernabsatzvertrag oder ein außerhalb von Geschäftsräumen geschlossener Vertrag, gelten mit der Übermittlung des entsprechenden ausgefüllten Musters auch die Anforderungen des § 312d Absatz 2 des Bürgerlichen Gesetzbuchs als erfüllt. Die in diesem Absatz genannten Verpflichtungen gelten bis 31. Dezember 2010 auch bei Übermittlung des Musters in den Anlagen 4 und 5 in der Fassung des Gesetzes zur Umsetzung der Verbraucherkreditrichtlinie, des zivilrechtlichen Teils der Zahlungsdiensterichtlinie sowie zur Neuordnung der Vorschriften über das Widerrufs- und Rückgaberecht vom 29. Juli 2009 (BGBl. I S. 2355) als erfüllt.
+(4) Erfolgt die vorvertragliche Unterrichtung nach Absatz 1 weniger als einen Tag vor Abgabe der bindenden Vertragserklärung des Darlehensnehmers, hat der Darlehensgeber den Darlehensnehmer auf Papier oder auf einem anderen im Darlehensvertrag benannten dauerhaften Datenträger nach Wahl des Darlehensnehmers innerhalb von einem bis sieben Tagen nach Zugang der bindenden Vertragserklärung des Darlehensnehmers an die Möglichkeit des Widerrufs gemäß § 495 Absatz 1 des Bürgerlichen Gesetzbuchs sowie an das Verfahren für den Widerruf zu erinnern.
 
 ### § 3 — Inhalt der vorvertraglichen Information bei Allgemein-Verbraucherdarlehensverträgen
 
-(1) Die Unterrichtung vor Vertragsschluss muss folgende Informationen enthalten:
+(1) Die Unterrichtung vor Vertragsschluss muss folgende klare und verständliche Informationen enthalten:
 
-1. den Namen und die Anschrift des Darlehensgebers,
+1. den Namen, die Anschrift, die Telefonnummer und die E-Mail-Adresse des Darlehensgebers,
 
-2. die Art des Darlehens,
+2. den Nettodarlehensbetrag,
 
-3. den effektiven Jahreszins,
+3. die Vertragslaufzeit,
 
-4. den Nettodarlehensbetrag,
+4. den Sollzinssatz oder gegebenenfalls die Sollzinssätze, falls unter verschiedenen Umständen unterschiedliche Sollzinssätze gelten,
 
-5. den Sollzinssatz,
+5. den effektiven Jahreszins,
 
-6. die Vertragslaufzeit,
+6. den Gesamtbetrag,
 
-7. Betrag, Zahl und Fälligkeit der einzelnen Teilzahlungen,
+7. den Verzugszinssatz und die Art und Weise seiner etwaigen Anpassung sowie gegebenenfalls anfallende Verzugskosten,
 
-8. den Gesamtbetrag,
+8. den Betrag, die Zahl und die Fälligkeit der einzelnen Teilzahlungen sowie gegebenenfalls die Information, in welcher Reihenfolge die ausstehenden Forderungen des Darlehensgebers, für die unterschiedliche Sollzinssätze gelten, durch die Teilzahlungen getilgt werden,
 
-9. die Auszahlungsbedingungen,
+9. einen Warnhinweis zu den Folgen ausbleibender oder verspäteter Zahlungen,
 
-10. alle sonstigen Kosten, insbesondere in Zusammenhang mit der Auszahlung oder der Verwendung eines Zahlungsinstruments, mit dem sowohl Zahlungsvorgänge als auch Abhebungen getätigt werden können, sowie die Bedingungen, unter denen die Kosten angepasst werden können,
+10. das Bestehen oder Nichtbestehen eines Widerrufsrechts und gegebenenfalls die Widerrufsfrist,
 
-11. den Verzugszinssatz und die Art und Weise seiner etwaigen Anpassung sowie gegebenenfalls anfallende Verzugskosten,
+11. das Bestehen eines Rechts des Darlehensnehmers, das Darlehen vorzeitig zurückzuzahlen und gegebenenfalls Informationen zum Anspruch des Darlehensgebers auf eine angemessene Vorfälligkeitsentschädigung,
 
-12. einen Warnhinweis zu den Folgen ausbleibender Zahlungen,
+12. die Art des Darlehens,
 
-13. das Bestehen oder Nichtbestehen eines Widerrufsrechts,
+13. die Auszahlungsbedingungen,
 
-14. das Recht des Darlehensnehmers, das Darlehen vorzeitig zurückzuzahlen,
+14. falls unter verschiedenen Umständen unterschiedliche Sollzinssätze gelten, die Bedingungen für die Anwendung jedes Sollzinssatzes und, soweit vorhanden, Indizes oder Referenzzinssätze, die auf jeden anfänglichen Sollzinssatz Anwendung finden, sowie die Zeiträume, die Bedingungen und die Art und Weise der Anpassung jedes Sollzinssatzes,
 
-15. die sich aus § 491a Abs. 2 des Bürgerlichen Gesetzbuchs ergebenden Rechte,
+15. sofern der Darlehensvertrag mehrere Auszahlungsmöglichkeiten mit unterschiedlichen Kosten oder Sollzinssätzen vorsieht und die Berechnung des effektiven Jahreszinses auf der Vermutung beruht, dass die für die Art des Darlehens übliche Auszahlungsmöglichkeit vereinbart werde, einen Hinweis, dass die Nutzung anderer Auszahlungsmöglichkeiten den effektiven Jahreszins erhöhen kann,
 
-16. die sich aus § 29 Abs. 7 des Bundesdatenschutzgesetzes ergebenden Rechte.
+16. gegebenenfalls alle sonstigen Kosten, insbesondere für einen Kontoführungsvertrag, dessen Abschluss der Darlehensgeber vom Darlehensnehmer für die Buchung der Zahlungsvorgänge verlangt, oder für die Verwendung eines Zahlungsinstruments, mit dem sowohl Zahlungsvorgänge als auch Abhebungen getätigt werden können, sowie die Bedingungen, unter denen die Kosten angepasst werden können,
+
+17. ein repräsentatives Beispiel zur Veranschaulichung des Gesamtbetrags und des effektiven Jahreszinses unter Angabe sämtlicher in die Berechnung des effektiven Jahreszinses einfließender Annahmen und unter Berücksichtigung der vom Darlehensnehmer genannten Wünsche zu einzelnen Vertragsbedingungen,
+
+18. falls zutreffend, einen Hinweis, dass der Darlehensnehmer infolge des Vertragsabschlusses Notarkosten zu tragen hat,
+
+19. gegebenenfalls die Verpflichtung, zusätzlich zum Abschluss des Darlehensvertrags einen zusammenhängenden Vertrag über eine Leistung abzuschließen, wenn der Darlehensgeber den Abschluss des Darlehensvertrags vom Abschluss dieses anderen Vertrags abhängig macht oder wenn die Bedingungen für den Darlehensvertrag von denen abweichen, zu denen er zusammen mit diesem angeboten wird,
+
+20. falls zutreffend, die Sicherheiten, die der Darlehensgeber verlangt,
+
+21. Informationen zur Art der Berechnung des Anspruchs auf Vorfälligkeitsentschädigung des Darlehensgebers, soweit der Darlehensgeber diesen Anspruch geltend machen will, falls der Darlehensnehmer das Darlehen vorzeitig zurückzahlt,
+
+22. die sich aus § 30 Absatz 7 Satz 1 des Bundesdatenschutzgesetzes ergebenden Rechte,
+
+23. die sich aus § 491a Absatz 2 des Bürgerlichen Gesetzbuchs ergebenden Rechte,
+
+24. gegebenenfalls den Hinweis, dass der Preis auf Grundlage einer automatisierten Datenverarbeitung, einschließlich Profiling im Sinne von Artikel 4 Nummer 4 der Verordnung (EU) 2016/679 in der Fassung vom 27. April 2016, personalisiert worden ist,
+
+25. gegebenenfalls den Zeitraum, für den sich der Darlehensgeber an die übermittelten Informationen bindet,
+
+26. die für den Darlehensnehmer bestehende Möglichkeit des Zugangs zu einem außergerichtlichen Beschwerde- und Rechtsbehelfsverfahren und die Voraussetzungen für diesen Zugang,
+
+27. einen Warnhinweis und eine Erläuterung der rechtlichen und finanziellen Folgen der Nichteinhaltung der sonstigen mit dem Darlehensvertrag verbundenen Verpflichtungen und
+
+28. einen Tilgungsplan mit allen Zahlungen und Rückzahlungen während der Vertragslaufzeit, falls zutreffend, auch für Leistungen, die gleichzeitig im Zusammenhang mit dem Darlehensvertrag angeboten werden, wobei die Angaben, falls unter verschiedenen Umständen unterschiedliche Sollzinssätze gelten, auf angemessenen Erhöhungen des Sollzinssatzes beruhen müssen.
+
+Die Informationen nach Satz 1 Nummer 1 bis 11 sind in auffallender Art und Weise unter dem Titel „Wesentliche Angaben“ im ersten Teil des Musters der Anlage 4 auf einer Seite und vor den weiteren Informationen darzustellen und von diesen erkennbar zu trennen. Falls die Informationen nach Satz 1 Nummer 1 bis 11 nicht in auffallender Art und Weise auf einer Seite dargestellt werden können, sind sie im ersten Teil des Musters der Anlage 4 auf höchstens zwei Seiten darzustellen. In diesem Fall sind die Informationen nach Satz 1 Nummer 1 hinsichtlich des Namens und Satz 1 Nummer 2 bis 7 auf der ersten Seite darzustellen. Die Unterrichtung beschränkt sich auf Informationen nach Satz 1 Nummer 1 bis 11 bei Allgemein-Verbraucherdarlehensverträgen und Finanzierungshilfen gemäß § 506 Absatz 1 des Bürgerlichen Gesetzbuchs,
+
+1. die unentgeltlich mit lediglich begrenzten Kosten, die vom Darlehensnehmer bei Zahlungsverzug zu zahlen sind, gewährt werden,
+
+2. bei denen der Nettodarlehensbetrag weniger als 200 Euro beträgt oder
+
+3. bei denen der Darlehensnehmer das Darlehen innerhalb von drei Monaten zurückzuzahlen hat und nur geringe Kosten anfallen.
 
 (2) Gesamtbetrag ist die Summe aus Nettodarlehensbetrag und Gesamtkosten. Nettodarlehensbetrag ist der Höchstbetrag, auf den der Darlehensnehmer aufgrund des Darlehensvertrags Anspruch hat. Die Gesamtkosten und der effektive Jahreszins sind nach § 16 der Preisangabenverordnung zu berechnen.
 
-(3) Der Gesamtbetrag und der effektive Jahreszins sind anhand eines repräsentativen Beispiels zu erläutern. Dabei sind sämtliche in die Berechnung des effektiven Jahreszinses einfließenden Annahmen anzugeben und die vom Darlehensnehmer genannten Wünsche zu einzelnen Vertragsbedingungen zu berücksichtigen. Der Darlehensgeber hat darauf hinzuweisen, dass sich der effektive Jahreszins unter Umständen erhöht, wenn der Verbraucherdarlehensvertrag mehrere Auszahlungsmöglichkeiten mit unterschiedlichen Kosten oder Sollzinssätzen vorsieht und die Berechnung des effektiven Jahreszinses auf der Vermutung beruht, dass die für die Art des Darlehens übliche Auszahlungsmöglichkeit vereinbart werde.
+(3) (weggefallen)
 
-(4) Die Angabe zum Sollzinssatz muss die Bedingungen und den Zeitraum für seine Anwendung sowie die Art und Weise seiner Anpassung enthalten. Ist der Sollzinssatz von einem Index oder Referenzzinssatz abhängig, sind diese anzugeben. Sieht der Verbraucherdarlehensvertrag mehrere Sollzinssätze vor, sind die Angaben für alle Sollzinssätze zu erteilen. Sind im Fall des Satzes 3 Teilzahlungen vorgesehen, ist anzugeben, in welcher Reihenfolge die ausstehenden Forderungen des Darlehensgebers, für die unterschiedliche Sollzinssätze gelten, durch die Teilzahlungen getilgt werden.
+(4) (weggefallen)
 
 ### § 4 — Weitere Angaben bei der vorvertraglichen Information bei Allgemein-Verbraucherdarlehensverträgen
 
-(1) Die Unterrichtung muss bei Allgemein-Verbraucherdarlehensverträgen folgende Angaben enthalten, soweit sie für den in Betracht kommenden Vertragsabschluss erheblich sind:
+(1) Etwaige weitere Informationen des Darlehensgebers im Rahmen der vorvertraglichen Unterrichtung über den Allgemein-Verbraucherdarlehensvertrag müssen gut lesbar sein und in einem Dokument erteilt werden, das von dem Formular, das die Angaben gemäß den §§ 3 und 8 bis 13a enthält, getrennt ist, ihm jedoch beigefügt werden kann.
 
-1. einen Hinweis, dass der Darlehensnehmer infolge des Vertragsabschlusses Notarkosten zu tragen hat,
-
-2. Sicherheiten, die der Darlehensgeber verlangt,
-
-3. den Anspruch auf Vorfälligkeitsentschädigung und dessen Berechnungsmethode, soweit der Darlehensgeber diesen Anspruch geltend macht, falls der Darlehensnehmer das Darlehen vorzeitig zurückzahlt,
-
-4. gegebenenfalls den Zeitraum, für den sich der Darlehensgeber an die übermittelten Informationen bindet.
-
-(2) Weitere Hinweise des Darlehensgebers müssen räumlich getrennt von den Angaben nach Absatz 1 und nach den §§ 3 und 8 bis 13a übermittelt werden.
-
-(3) Wird in einem Allgemein-Verbraucherdarlehensvertrag auf einen Referenzwert im Sinne des Artikels 3 Absatz 1 Nummer 3 der Verordnung (EU) 2016/1011 des Europäischen Parlaments und des Rates vom 8. Juni 2016 über Indizes, die bei Finanzinstrumenten und Finanzkontrakten als Referenzwert oder zur Messung der Wertentwicklung eines Investmentfonds verwendet werden, und zur Änderung der Richtlinien 2008/48/EG und 2014/17/EU sowie der Verordnung (EU) Nr. 596/2014 (ABl. L 171 vom 29.6.2016, S. 1) Bezug genommen, teilt der Darlehensgeber dem Darlehensnehmer in einem gesonderten Dokument, das dem Formular „Europäische Standardinformationen für Verbraucherkredite“ beigefügt werden kann, die Bezeichnung des Referenzwerts und den Namen des Administrators sowie die möglichen Auswirkungen auf den Darlehensnehmer mit.
+(2) Wird in einem Allgemein-Verbraucherdarlehensvertrag auf einen Referenzwert im Sinne des Artikels 3 Absatz 1 Nummer 3 der Verordnung (EU) 2016/1011 Bezug genommen, teilt der Darlehensgeber dem Darlehensnehmer in einem gesonderten Dokument, das dem Formular „Europäische Standardinformationen für Verbraucherkredite“ beigefügt werden kann, die Bezeichnung des Referenzwerts und den Namen des Administrators sowie die möglichen Auswirkungen auf den Darlehensnehmer mit. Satz 1 gilt nicht bei Allgemein-Verbraucherdarlehensverträgen und Finanzierungshilfen im Sinne von § 3 Absatz 1 Satz 5.
 
 ### § 5 — Information bei besonderen Kommunikationsmitteln
 
-(1) Wählt der Darlehensnehmer für die Vertragsanbahnung bei Allgemein-Verbraucherdarlehensverträgen Kommunikationsmittel, die die Übermittlung der vorstehenden Informationen in der in § 2 vorgesehenen Form nicht gestatten, ist die vollständige Unterrichtung nach § 2 unverzüglich nachzuholen. Bei Telefongesprächen muss die Beschreibung der wesentlichen Merkmale nach Artikel 246b § 1 Absatz 1 Nummer 5 zumindest die Angaben nach § 3 Abs. 1 Nr. 3 bis 9, Abs. 3 und 4 enthalten.
+(1) Bei Telefongesprächen zur Vertragsanbahnung bei Allgemein-Verbraucherdarlehensverträgen muss die Beschreibung der wesentlichen Merkmale nach Artikel 246b § 1 Absatz 1 Nummer 6 zumindest die Angaben nach § 3 Absatz 1 Satz 1 Nummer 1 bis 11 und gegebenenfalls § 12 Absatz 1 Satz 2 Nummer 1 und § 13a Absatz 1 Satz 1 enthalten. In diesem Fall ist die vollständige Unterrichtung gemäß § 2 unverzüglich nach Vertragsschluss auf einem dauerhaften Datenträger nachzuholen.
 
-(2) Bei Telefongesprächen, die sich auf Immobiliar-Verbraucherdarlehensverträge beziehen, muss die Beschreibung der wesentlichen Merkmale nach Artikel 246b § 1 Absatz 1 Nummer 5 zumindest die Angaben nach Teil A Abschnitt 3 bis 6 des ESIS-Merkblatts gemäß dem Muster in Anlage 6 enthalten.
+(2) Bei Telefongesprächen, die sich auf Immobiliar-Verbraucherdarlehensverträge beziehen, muss die Beschreibung der wesentlichen Merkmale nach Artikel 246b § 1 Absatz 1 Nummer 6 zumindest die Angaben nach Teil A Abschnitt 3 bis 6 des ESIS-Merkblatts gemäß dem Muster in Anlage 6 enthalten.
 
 ### § 6 — Vertragsinhalt
 
-(1) Der Verbraucherdarlehensvertrag muss klar und verständlich folgende Angaben enthalten:
+(1) Der Verbraucherdarlehensvertrag muss klar und prägnant folgende Angaben enthalten:
 
-1. die in § 3 Abs. 1 Nr. 1 bis 14 und Abs. 4 genannten Angaben,
+1. die Art des Darlehens,
 
-2. den Namen und die Anschrift des Darlehensnehmers,
+2. den Namen, die Anschrift, die Telefonnummer und die E-Mail-Adresse des Darlehensgebers,
 
-3. die für den Darlehensgeber zuständige Aufsichtsbehörde,
+3. den Namen, die Anschrift, die Telefonnummer und die E-Mail-Adresse des Darlehensnehmers,
 
-4. einen Hinweis auf den Anspruch des Darlehensnehmers auf einen Tilgungsplan nach § 492 Abs. 3 Satz 2 des Bürgerlichen Gesetzbuchs,
+4. den Nettodarlehensbetrag,
 
-5. das einzuhaltende Verfahren bei der Kündigung des Vertrags,
+5. die Auszahlungsbedingungen,
 
-6. sämtliche weitere Vertragsbedingungen.
+6. die Vertragslaufzeit,
 
-(2) Besteht ein Widerrufsrecht nach § 495 des Bürgerlichen Gesetzbuchs, müssen im Vertrag Angaben zur Frist und zu anderen Umständen für die Erklärung des Widerrufs sowie ein Hinweis auf die Verpflichtung des Darlehensnehmers enthalten sein, ein bereits ausbezahltes Darlehen zurückzuzahlen und Zinsen zu vergüten. Der pro Tag zu zahlende Zinsbetrag ist anzugeben. Enthält der Verbraucherdarlehensvertrag eine Vertragsklausel in hervorgehobener und deutlich gestalteter Form, die bei Allgemein-Verbraucherdarlehensverträgen dem Muster in Anlage 7 und bei Immobiliar-Verbraucherdarlehensverträgen dem Muster in Anlage 8 entspricht, genügt diese Vertragsklausel den Anforderungen der Sätze 1 und 2. Dies gilt bis zum Ablauf des 4. November 2011 auch bei entsprechender Verwendung dieses Musters in der Fassung des Gesetzes zur Einführung einer Musterwiderrufsinformation für Verbraucherdarlehensverträge, zur Änderung der Vorschriften über das Widerrufsrecht bei Verbraucherdarlehensverträgen und zur Änderung des Darlehensvermittlungsrechts vom 24. Juli 2010 (BGBl. I S. 977). Der Darlehensgeber darf unter Beachtung von Satz 3 in Format und Schriftgröße jeweils von dem Muster abweichen.
+7. den Sollzinssatz oder gegebenenfalls die Sollzinssätze, falls unter verschiedenen Umständen unterschiedliche Sollzinssätze gelten, die Bedingungen für die Anwendung jedes Sollzinssatzes und, soweit vorhanden, Indizes oder Referenzzinssätze, die auf jeden anfänglichen Sollzinssatz Anwendung finden, sowie die Zeiträume, die Bedingungen und die Art und Weise der Anpassung jedes Sollzinssatzes,
+
+8. den effektiven Jahreszins,
+
+9. den Gesamtbetrag,
+
+10. den Betrag, die Zahl und die Fälligkeit der einzelnen Teilzahlungen sowie gegebenenfalls die Angabe, in welcher Reihenfolge die ausstehenden Forderungen des Darlehensgebers, für die unterschiedliche Sollzinssätze gelten, durch die Teilzahlungen getilgt werden,
+
+11. im Falle der Darlehenstilgung bei einem Darlehen mit fester Laufzeit einen Hinweis auf den Anspruch des Darlehensnehmers, kostenlos und zu jedem beliebigen Zeitpunkt während der Vertragslaufzeit, einen Tilgungsplan nach § 492 Absatz 3 Satz 2 des Bürgerlichen Gesetzbuchs zu erhalten,
+
+12. gegebenenfalls alle sonstigen Kosten, insbesondere für einen Kontoführungsvertrag, dessen Abschluss der Darlehensgeber vom Darlehensnehmer für die Buchung der Zahlungsvorgänge verlangt, oder für die Verwendung eines Zahlungsinstruments, mit dem sowohl Zahlungsvorgänge als auch Abhebungen getätigt werden können, sowie die Bedingungen, unter denen die Kosten angepasst werden können,
+
+13. den Verzugszinssatz und die Art und Weise seiner etwaigen Anpassung sowie gegebenenfalls anfallende Verzugskosten,
+
+14. einen Warnhinweis zu den Folgen ausbleibender oder verspäteter Zahlungen,
+
+15. soweit zutreffend, einen Hinweis, dass der Darlehensnehmer Notarkosten zu tragen hat,
+
+16. soweit zutreffend, die Sicherheiten und Versicherungen, die der Darlehensgeber verlangt,
+
+17. das Bestehen oder Nichtbestehen eines Widerrufsrechts,
+
+18. die Art des dauerhaften Datenträgers, die der Darlehensnehmer für die Übermittlung von Informationen und Erklärungen gemäß § 492 Absatz 5 Satz 2 in Verbindung mit § 493 Absatz 3 oder 7 oder gegebenenfalls mit § 499 Absatz 1 oder 2 oder mit § 504 Absatz 1 Satz 1 oder 3 des Bürgerlichen Gesetzbuchs oder gegebenenfalls gemäß § 2 Absatz 4 auswählt,
+
+19. einen Hinweis auf das Recht des Darlehensnehmers, das Darlehen vorzeitig zurückzuzahlen, das Verfahren für die vorzeitige Rückzahlung und gegebenenfalls Informationen zum Anspruch des Darlehensgebers nach § 502 des Bürgerlichen Gesetzbuchs auf eine angemessene Vorfälligkeitsentschädigung sowie eine transparente und verständliche Erläuterung, wie dieser Anspruch zu berechnen ist,
+
+20. das einzuhaltende Verfahren bei der Kündigung des Vertrags,
+
+21. die für den Darlehensnehmer bestehende Möglichkeit des Zugangs zu einem außergerichtlichen Beschwerde- und Rechtsbehelfsverfahren und die Voraussetzungen für diesen Zugang,
+
+22. sämtliche weitere Vertragsbedingungen,
+
+23. den Namen und die Anschrift der für den Darlehensgeber zuständigen Aufsichtsbehörde und
+
+24. die einschlägigen Kontaktdaten von Anbietern von Schuldnerberatungsdiensten nach dem Gesetz über den Zugang zu Schuldnerberatungsdiensten für Verbraucher und eine Empfehlung, sich im Falle von Rückzahlungsschwierigkeiten an diese zu wenden.
+
+Die Angaben nach Satz 1 müssen gut lesbar sein, den technischen Einschränkungen des Datenträgers, auf dem sie dargestellt werden, Rechnung tragen und sind auf den verschiedenen Kanälen angemessen und in geeigneter Weise darzustellen. Bei einem Immobiliar-Verbraucherdarlehensvertrag sind abweichend von Satz 1 nur die in Satz 1 Nummer 1, 2, 4, 6, 7, 8, 10, 12 und 17 genannten Angaben zwingend. Abweichend von Satz 1 Nummer 10 ist die Anzahl der Teilzahlungen nicht anzugeben, wenn die Laufzeit des Darlehensvertrags von dem Zeitpunkt der Zuteilung eines Bausparvertrags abhängt.
+
+(2) Besteht ein Widerrufsrecht nach § 495 des Bürgerlichen Gesetzbuchs, müssen im Vertrag Angaben zur Frist und zu anderen Umständen für die Erklärung des Widerrufs, bei Allgemein-Verbraucherdarlehensverträgen einschließlich des für die Erklärung zu verwendenden dauerhaften Datenträgers gemäß § 356b Absatz 1a des Bürgerlichen Gesetzbuchs, den der Darlehensnehmer im Vertrag wählt, sowie ein Hinweis auf die Verpflichtung des Darlehensnehmers enthalten sein, ein bereits ausbezahltes Darlehen unverzüglich, spätestens innerhalb von 30 Tagen zurückzuzahlen und Zinsen zu vergüten. Der pro Tag zu zahlende Zinsbetrag ist anzugeben. Enthält ein Immobiliar-Verbraucherdarlehensvertrag eine Vertragsklausel in hervorgehobener und deutlich gestalteter Form, die dem Muster in Anlage 8 entspricht, so genügt diese Vertragsklausel den Anforderungen der Sätze 1 und 2. Der Darlehensgeber darf unter Beachtung von Satz 3 in Format und Schriftgröße jeweils von dem Muster abweichen.
 
 (3) Bei Allgemein-Verbraucherdarlehensverträgen hat die Angabe des Gesamtbetrags und des effektiven Jahreszinses unter Angabe der Annahmen zu erfolgen, die zum Zeitpunkt des Abschlusses des Vertrags bekannt sind und die in die Berechnung des effektiven Jahreszinses einfließen.
 
-### § 7 — Weitere Angaben im Vertrag
+### § 7 — Weitere Angaben bei Immobiliar-Verbraucherdarlehensverträgen
 
-(1) Der Allgemein-Verbraucherdarlehensvertrag muss folgende klar und verständlich formulierte weitere Angaben enthalten, soweit sie für den Vertrag bedeutsam sind:
-
-1. einen Hinweis, dass der Darlehensnehmer Notarkosten zu tragen hat,
-
-2. die vom Darlehensgeber verlangten Sicherheiten und Versicherungen, im Fall von entgeltlichen Finanzierungshilfen insbesondere einen Eigentumsvorbehalt,
-
-3. die Berechnungsmethode des Anspruchs auf Vorfälligkeitsentschädigung, soweit der Darlehensgeber beabsichtigt, diesen Anspruch geltend zu machen, falls der Darlehensnehmer das Darlehen vorzeitig zurückzahlt,
-
-4. den Zugang des Darlehensnehmers zu einem außergerichtlichen Beschwerde- und Rechtsbehelfsverfahren und gegebenenfalls die Voraussetzungen für diesen Zugang.
-
-(2) Der Immobiliar-Verbraucherdarlehensvertrag muss folgende klar und verständlich formulierte weitere Angaben enthalten, soweit sie für den Vertrag bedeutsam sind:
+Der Immobiliar-Verbraucherdarlehensvertrag muss folgende klar und verständlich formulierte weitere Angaben enthalten, soweit sie für den Vertrag bedeutsam sind:
 
 1. die Voraussetzungen und die Berechnungsmethode für den Anspruch auf Vorfälligkeitsentschädigung, soweit der Darlehensgeber beabsichtigt, diesen Anspruch geltend zu machen, falls der Darlehensnehmer das Darlehen vorzeitig zurückzahlt, und die sich aus § 493 Absatz 5 des Bürgerlichen Gesetzbuchs ergebenden Pflichten,
 
@@ -2817,51 +3237,59 @@ Der Betreiber eines Online-Marktplatzes muss den Verbraucher informieren
 
 ### § 8 — Verträge mit Zusatzleistungen
 
-(1) Verlangt der Darlehensgeber zum Abschluss eines Allgemein-Verbraucherdarlehensvertrags, dass der Darlehensnehmer zusätzliche Leistungen des Darlehensgebers annimmt oder einen weiteren Vertrag abschließt, insbesondere einen Versicherungsvertrag oder Kontoführungsvertrag, hat der Darlehensgeber dies zusammen mit der vorvertraglichen Information anzugeben. In der vorvertraglichen Information sind Kontoführungsgebühren sowie die Bedingungen, unter denen sie angepasst werden können, anzugeben.
-
-(2) Werden im Zusammenhang mit einem Verbraucherdarlehensvertrag Kontoführungsgebühren erhoben, so sind diese sowie die Bedingungen, unter denen die Gebühren angepasst werden können, im Vertrag anzugeben.
-
-(3) Dienen die vom Darlehensnehmer geleisteten Zahlungen nicht der unmittelbaren Darlehenstilgung, sind die Zeiträume und Bedingungen für die Zahlung der Sollzinsen und der damit verbundenen wiederkehrenden und nicht wiederkehrenden Kosten im Verbraucherdarlehensvertrag aufzustellen. Verpflichtet sich der Darlehensnehmer mit dem Abschluss eines Verbraucherdarlehensvertrags auch zur Vermögensbildung, muss aus der vorvertraglichen Information und aus dem Verbraucherdarlehensvertrag klar und verständlich hervorgehen, dass weder die während der Vertragslaufzeit fälligen Zahlungsverpflichtungen noch die Ansprüche, die der Darlehensnehmer aus der Vermögensbildung erwirbt, die Tilgung des Darlehens gewährleisten, es sei denn, dies wird vertraglich vereinbart.
+Dienen die vom Darlehensnehmer geleisteten Zahlungen nicht der unmittelbaren Darlehenstilgung, sind die Zeiträume und Bedingungen für die Zahlung der Sollzinsen und der damit verbundenen wiederkehrenden und nicht wiederkehrenden Kosten im Verbraucherdarlehensvertrag aufzustellen. Verpflichtet sich der Darlehensnehmer mit dem Abschluss eines Verbraucherdarlehensvertrags auch zur Vermögensbildung, muss aus der vorvertraglichen Information und aus dem Verbraucherdarlehensvertrag klar und verständlich hervorgehen, dass weder die während der Vertragslaufzeit fälligen Zahlungsverpflichtungen noch die Ansprüche, die der Darlehensnehmer aus der Vermögensbildung erwirbt, die Tilgung des Darlehens gewährleisten, es sei denn, dies wird vertraglich vereinbart. Bei Allgemein-Verbraucherdarlehensverträgen und Finanzierungshilfen im Sinne von § 3 Absatz 1 Satz 5 muss der Vertrag die Angaben nach Satz 2 nicht enthalten.
 
 ### § 9 — (weggefallen)
 
-### § 10 — Abweichende Mitteilungspflichten bei Überziehungsmöglichkeiten gemäß § 504 Abs. 2 des Bürgerlichen Gesetzbuchs
+### § 10 — (weggefallen)
 
-(1) Bei Überziehungsmöglichkeiten im Sinne des § 504 Abs. 2 des Bürgerlichen Gesetzbuchs sind abweichend von den §§ 3, 4 und 6 nur anzugeben:
+### § 11 — Abweichende Mitteilungspflichten bei Allgemein-Verbraucherdarlehensverträgen zur Umschuldung gemäß § 491 Absatz 5 des Bürgerlichen Gesetzbuchs
 
-1. in der vorvertraglichen Information a)die Angaben nach § 3 Absatz 1 Nummer 1 bis 6, 10, 11 und 16, Absatz 3 und 4 sowie gegebenenfalls nach § 4 Abs. 1 Nr. 4,b)die Bedingungen zur Beendigung des Darlehensverhältnisses undc)der Hinweis, dass der Darlehensnehmer jederzeit zur Rückzahlung des gesamten Darlehensbetrags aufgefordert werden kann, falls ein entsprechendes Kündigungsrecht für den Darlehensgeber vereinbart werden soll; die Angaben nach § 3 Absatz 1 Nummer 1 bis 6, 10, 11 und 16, Absatz 3 und 4 sowie gegebenenfalls nach § 4 Abs. 1 Nr. 4, die Bedingungen zur Beendigung des Darlehensverhältnisses und der Hinweis, dass der Darlehensnehmer jederzeit zur Rückzahlung des gesamten Darlehensbetrags aufgefordert werden kann, falls ein entsprechendes Kündigungsrecht für den Darlehensgeber vereinbart werden soll;
+(1) Bei Allgemein-Verbraucherdarlehensverträgen zur Umschuldung gemäß § 491 Absatz 5 des Bürgerlichen Gesetzbuchs sind abweichend von § 2 Absatz 4, § 3 Absatz 1 und den §§ 4, 6 und 8 nur zu übermitteln:
 
-2. im Vertrag a)die Angaben nach § 6 Abs. 1 Nr. 1 in Verbindung mit § 3 Abs. 1 Nr. 1 bis 6, 9 und 10, Abs. 4,b)die Angaben nach § 6 Abs. 1 Nr. 2 und 5,c)die Gesamtkosten sowied)gegebenenfalls der Hinweis nach Nummer 1 Buchstabe c. die Angaben nach § 6 Abs. 1 Nr. 1 in Verbindung mit § 3 Abs. 1 Nr. 1 bis 6, 9 und 10, Abs. 4, die Angaben nach § 6 Abs. 1 Nr. 2 und 5, die Gesamtkosten sowie gegebenenfalls der Hinweis nach Nummer 1 Buchstabe c.
+1. in den vorvertraglichen Informationen klar und verständlich
 
-(2) In den Fällen des § 5 Absatz 1 muss die Beschreibung der wesentlichen Merkmale nach Artikel 246b § 1 Absatz 1 Nummer 5 zumindest die Angaben nach § 3 Absatz 1 Nummer 3 bis 5, 10, Absatz 3 und 4 sowie nach Absatz 1 Nr. 1 Buchstabe c enthalten.
+a) die Angaben nach § 3 Absatz 1 Satz 1 Nummer 1 bis 9 und 11,
 
-(3) Die Angabe des effektiven Jahreszinses ist entbehrlich, wenn der Darlehensgeber außer den Sollzinsen keine weiteren Kosten verlangt und die Sollzinsen nicht in kürzeren Zeiträumen als drei Monaten fällig werden.
+b) die Angaben nach § 3 Absatz 1 Satz 1 Nummer 12, 21, 22, 24 bis 28,
 
-### § 11 — Abweichende Mitteilungspflichten bei Allgemein-Verbraucherdarlehensverträgen zur Umschuldung gemäß § 495 Absatz 2 Nummer 1 des Bürgerlichen Gesetzbuchs
+c) die Angabe zum Bestehen oder Nichtbestehen eines Widerrufsrechts,
 
-(1) Bei Allgemein-Verbraucherdarlehensverträgen zur Umschuldung gemäß § 495 Absatz 2 Nummer 1 des Bürgerlichen Gesetzbuchs sind abweichend von den §§ 3, 4 und 6 nur anzugeben:
+d) falls unter verschiedenen Umständen unterschiedliche Sollzinssätze gelten, die Bedingungen für die Anwendung jedes Sollzinssatzes und, soweit vorhanden, die Indizes oder Referenzzinssätze, die auf den anfänglichen Sollzinssatz Anwendung finden, die vom Zeitpunkt des Vertragsschlusses an zu zahlenden Entgelte und gegebenenfalls die Bedingungen, unter denen diese Entgelte geändert werden können,
 
-1. in der vorvertraglichen Information a)die Angaben nach § 3 Abs. 1 Nr. 1 bis 7, 10, 11, 14 und 16, Abs. 3 und 4,b)die Angaben nach § 4 Abs. 1 Nr. 3,c)die Angaben nach § 10 Abs. 1 Nr. 1 Buchstabe b sowied)gegebenenfalls die Angaben nach § 4 Abs. 1 Nr. 4; die Angaben nach § 3 Abs. 1 Nr. 1 bis 7, 10, 11, 14 und 16, Abs. 3 und 4, die Angaben nach § 4 Abs. 1 Nr. 3, die Angaben nach § 10 Abs. 1 Nr. 1 Buchstabe b sowie gegebenenfalls die Angaben nach § 4 Abs. 1 Nr. 4;
+e) ein repräsentatives Beispiel zur Veranschaulichung des Gesamtbetrags und des effektiven Jahreszinses unter Angabe sämtlicher in die Berechnung des effektiven Jahreszinses einfließender Annahmen,
 
-2. im Vertrag a)die Angaben nach § 6 Abs. 1 Nr. 1 in Verbindung mit § 3 Abs. 1 Nr. 1 bis 9, 11 und 14, Abs. 3 und 4 sowieb)die Angaben nach § 6 Abs. 1 Nr. 2 bis 4 und 6. die Angaben nach § 6 Abs. 1 Nr. 1 in Verbindung mit § 3 Abs. 1 Nr. 1 bis 9, 11 und 14, Abs. 3 und 4 sowie die Angaben nach § 6 Abs. 1 Nr. 2 bis 4 und 6.
+f) die Bedingungen und das Verfahren zur Beendigung des Darlehensvertrags und
 
-(2) In den Fällen des § 5 Absatz 1 muss die Beschreibung der wesentlichen Merkmale nach Artikel 246b § 1 Absatz 1 Nummer 5 zumindest die Angaben nach § 3 Abs. 1 Nr. 3 bis 6, 10 sowie Abs. 3 und 4 enthalten.
+g) falls ein entsprechendes Kündigungsrecht für den Darlehensgeber vereinbart werden soll, der Hinweis, dass der Darlehensnehmer jederzeit zur Rückzahlung des gesamten Darlehensbetrags aufgefordert werden kann,
 
-(3) Wird ein Verbraucherdarlehensvertrag gemäß § 495 Absatz 2 Nummer 1 des Bürgerlichen Gesetzbuchs als Überziehungsmöglichkeit im Sinne des § 504 Abs. 2 Satz 1 des Bürgerlichen Gesetzbuchs abgeschlossen, gilt § 10. Die Absätze 1 und 2 sind nicht anzuwenden.
+2. im Vertrag klar und prägnant die Angaben nach § 6 Absatz 1 Satz 1 Nummer 1 bis 10 und 13 und nach § 8 Satz 2.
 
-### § 12 — Verbundene Verträge und entgeltliche Finanzierungshilfen
+Die Informationen nach Satz 1 Nummer 1 Buchstabe a und c sind in auffallender Art und Weise unter dem Titel „Wesentliche Angaben“ im ersten Teil des Musters der Anlage 5 auf einer Seite und vor den weiteren Informationen darzustellen und von diesen erkennbar zu trennen. Falls die Informationen nach Satz 2 nicht in auffallender Art und Weise auf einer Seite dargestellt werden können, sind sie im ersten Teil des Musters der Anlage 5 auf höchstens zwei Seiten darzustellen. In diesem Fall sind die Informationen nach Satz 1 Nummer 1 Buchstabe a in Verbindung mit § 3 Absatz 1 Satz 1 Nummer 1 hinsichtlich des Namens und nach Satz 1 Nummer 1 Buchstabe a in Verbindung mit § 3 Absatz 1 Satz 1 Nummer 2 bis 7 auf der ersten Seite darzustellen. Bei Allgemein-Verbraucherdarlehensverträgen und Finanzierungshilfen im Sinne von § 3 Absatz 1 Satz 5 beschränkt sich die Unterrichtung nach Satz 1 Nummer 1 auf die Informationen nach Satz 1 Nummer 1 Buchstabe a und c.
 
-(1) Die §§ 1 bis 11 gelten entsprechend für die in § 506 Absatz 1 des Bürgerlichen Gesetzbuchs bezeichneten Verträge über entgeltliche Finanzierungshilfen. Bei diesen Verträgen oder Verbraucherdarlehensverträgen, die mit einem anderen Vertrag gemäß § 358 des Bürgerlichen Gesetzbuchs verbunden sind oder in denen eine Ware oder Leistung gemäß § 360 Absatz 2 Satz 2 des Bürgerlichen Gesetzbuchs angegeben ist, muss enthalten:
+(2) In den Fällen des § 5 Absatz 1 muss die Beschreibung der wesentlichen Merkmale nach Artikel 246b § 1 Absatz 1 Nummer 6 zumindest die Angaben nach Absatz 1 Satz 1 Nummer 1 Buchstabe a und c und gegebenenfalls § 12 Absatz 1 Satz 2 Nummer 1 und § 13a Absatz 1 Satz 1 enthalten.
 
-1. die vorvertragliche Information, auch in den Fällen des § 5, den Gegenstand und den Barzahlungspreis,
+(3) (weggefallen)
 
-2. der Vertrag a)den Gegenstand und den Barzahlungspreis sowieb)Informationen über die sich aus den §§ 358 und 359 oder § 360 des Bürgerlichen Gesetzbuchs ergebenden Rechte und über die Bedingungen für die Ausübung dieser Rechte. den Gegenstand und den Barzahlungspreis sowie Informationen über die sich aus den §§ 358 und 359 oder § 360 des Bürgerlichen Gesetzbuchs ergebenden Rechte und über die Bedingungen für die Ausübung dieser Rechte.
+### § 12 — Verbundene Verträge und Finanzierungshilfen
 
-(2) Bei Verträgen gemäß § 506 Absatz 2 Satz 1 Nummer 3 des Bürgerlichen Gesetzbuchs sind die Angaben nach § 3 Abs. 1 Nr. 14, § 4 Abs. 1 Nr. 3 und § 7 Nummer 3 entbehrlich. § 14 Abs. 1 Satz 2 ist nicht anzuwenden. Hat der Unternehmer den Gegenstand für den Verbraucher erworben, tritt an die Stelle des Barzahlungspreises der Anschaffungspreis.
+(1) Die §§ 1 bis 11 gelten entsprechend für die in § 506 Absatz 1 und 1a des Bürgerlichen Gesetzbuchs bezeichneten Verträge über Finanzierungshilfen. Bei diesen Verträgen oder Verbraucherdarlehensverträgen, die mit einem anderen Vertrag gemäß § 358 des Bürgerlichen Gesetzbuchs verbunden sind oder in denen eine Ware oder Leistung gemäß § 360 Absatz 2 Satz 2 des Bürgerlichen Gesetzbuchs angegeben ist, muss
+
+1. die vorvertragliche Information, auch in den Fällen des § 5, den Gegenstand und den Barzahlungspreis enthalten,
+
+2. der Vertrag folgende Angaben enthalten:
+
+a) den Gegenstand und den Barzahlungspreis sowie
+
+b) Informationen über die sich aus den §§ 358 und 359 oder § 360 des Bürgerlichen Gesetzbuchs ergebenden Rechte und über die Bedingungen für die Ausübung dieser Rechte.
+
+Die Information nach Satz 2 Nummer 1 ist zusätzlich zu den Informationen nach § 3 Absatz 1 Satz 2 oder § 11 Absatz 1 Satz 2 in auffallender Art und Weise unter dem Titel „Wesentliche Angaben“ im ersten Teil des Musters der Anlage 4 oder Anlage 5 auf einer Seite, vor und erkennbar getrennt von den weiteren Informationen darzustellen. Falls die Informationen nach Satz 3 nicht in auffallender Art und Weise auf einer Seite dargestellt werden können, sind sie im ersten Teil des Musters der Anlage 4 oder der Anlage 5 auf höchstens zwei Seiten darzustellen. In diesem Fall ist zusätzlich zu den Informationen nach § 3 Absatz 1 Satz 4 oder § 11 Absatz 1 Satz 4 auch die Information nach Satz 2 Nummer 1 auf der ersten Seite darzustellen. Enthält der Verbraucherdarlehensvertrag eine Vertragsklausel in hervorgehobener und deutlich gestalteter Form, die bei Immobiliar-Verbraucherdarlehensverträgen dem Muster in Anlage 8 entspricht, genügt diese Vertragsklausel bei verbundenen Verträgen sowie Geschäften gemäß § 360 Absatz 2 Satz 2 des Bürgerlichen Gesetzbuchs den in Satz 2 Nummer 2 Buchstabe b gestellten Anforderungen. Bei Verträgen über eine entgeltliche Finanzierungshilfe gemäß § 506 Absatz 1a des Bürgerlichen Gesetzbuchs treten diese Rechtsfolgen nur ein, wenn die Informationen dem im Einzelfall vorliegenden Vertragstyp angepasst sind. Der Darlehensgeber darf unter Beachtung von Satz 6 in Format und Schriftgröße von dem Muster abweichen.
+
+(2) Bei Verträgen gemäß § 506 Absatz 2 Satz 1 Nummer 3 des Bürgerlichen Gesetzbuchs sind die Angaben nach § 3 Absatz 1 Satz 1 Nummer 11 und 21 und § 6 Absatz 1 Satz 1 Nummer 19 entbehrlich. § 14 Abs. 1 Satz 2 ist nicht anzuwenden. Hat der Unternehmer den Gegenstand für den Verbraucher erworben, tritt an die Stelle des Barzahlungspreises der Anschaffungspreis.
 
 ### § 13 — Darlehensvermittler bei Verbraucherdarlehensverträgen
 
-(1) Ist bei der Anbahnung oder beim Abschluss eines Verbraucherdarlehensvertrags oder eines Vertrags über eine entgeltliche Finanzierungshilfe ein Darlehensvermittler beteiligt, so ist der Vertragsinhalt nach § 6 Abs. 1 um den Namen und die Anschrift des beteiligten Darlehensvermittlers zu ergänzen.
+(1) Ist bei der Anbahnung oder beim Abschluss eines Verbraucherdarlehensvertrags oder eines Vertrags über eine Finanzierungshilfe gemäß § 506 des Bürgerlichen Gesetzbuchs ein Darlehensvermittler beteiligt, so ist der Vertragsinhalt nach § 6 Abs. 1 um den Namen und die Anschrift des beteiligten Darlehensvermittlers zu ergänzen.
 
 (2) Wird der Darlehensvermittlungsvertrag im Sinne des § 655a des Bürgerlichen Gesetzbuchs mit einem Verbraucher abgeschlossen, so hat der Darlehensvermittler den Verbraucher rechtzeitig vor Abschluss des Darlehensvermittlungsvertrags auf einem dauerhaften Datenträger zu unterrichten über
 
@@ -2869,17 +3297,21 @@ Der Betreiber eines Online-Marktplatzes muss den Verbraucher informieren
 
 2. die Tatsache, ob er für die Vermittlung von einem Dritten ein Entgelt oder sonstige Anreize erhält sowie gegebenenfalls die Höhe,
 
-3. den Umfang seiner Befugnisse, insbesondere, ob er ausschließlich für einen oder mehrere bestimmte Darlehensgeber oder unabhängig tätig wird, und
+3. den Umfang seiner Befugnisse und darüber, ob er ausschließlich für einen oder mehrere bestimmte Darlehensgeber oder unabhängig tätig wird, und
 
 4. gegebenenfalls weitere vom Verbraucher verlangte Nebenentgelte sowie deren Höhe, soweit diese zum Zeitpunkt der Unterrichtung bekannt ist, andernfalls einen Höchstbetrag.
 
+Wird der Darlehensvermittlungsvertrag im Sinne des § 655a des Bürgerlichen Gesetzbuchs ausschließlich mit einem Dritten abgeschlossen, so hat der Darlehensvermittler den Verbraucher rechtzeitig vor Abschluss eines vermittelten Vertrags im Sinne von Absatz 1 auf einem dauerhaften Datenträger über die Einzelheiten gemäß Satz 1 Nummer 2 und 3 zu unterrichten.
+
 (3) Der Darlehensvermittler hat dem Darlehensgeber die Höhe der von ihm verlangten Vergütung vor der Annahme des Auftrags mitzuteilen. Darlehensvermittler und Darlehensgeber haben sicherzustellen, dass die andere Partei eine Abschrift des Vertrags im Sinne von Absatz 1 erhält.
 
-(4) Wirbt der Darlehensvermittler gegenüber einem Verbraucher für den Abschluss eines Verbraucherdarlehensvertrags oder eines Vertrags über eine entgeltliche Finanzierungshilfe, so hat er hierbei die Angaben nach Absatz 2 Satz 1 Nummer 3 einzubeziehen.
+(4) Wirbt der Darlehensvermittler gegenüber einem Verbraucher für den Abschluss eines Verbraucherdarlehensvertrags oder eines Vertrags über eine Finanzierungshilfe gemäß § 506 des Bürgerlichen Gesetzbuchs, so hat er hierbei die Angaben nach Absatz 2 Satz 1 Nummer 3 einzubeziehen.
 
 ### § 13a — Besondere Regelungen für Darlehensvermittler bei Allgemein-Verbraucherdarlehensverträgen
 
-Ist bei der Anbahnung oder beim Abschluss eines Allgemein-Verbraucherdarlehensvertrags oder eines Vertrags über eine entsprechende entgeltliche Finanzierungshilfe ein Darlehensvermittler beteiligt, so sind die vorvertraglichen Informationen nach § 3 Absatz 1 Nummer 1 um den Namen und die Anschrift des beteiligten Darlehensvermittlers zu ergänzen.
+(1) Ist bei der Anbahnung oder beim Abschluss eines Allgemein-Verbraucherdarlehensvertrags oder eines Vertrags über eine entsprechende Finanzierungshilfe gemäß § 506 Absatz 1 des Bürgerlichen Gesetzbuchs ein Darlehensvermittler beteiligt, so sind die vorvertraglichen Informationen nach § 3 Absatz 1 Satz 1 Nummer 1 um den Namen, die Anschrift, die Telefonnummer und die E-Mail-Adresse des beteiligten Darlehensvermittlers zu ergänzen. § 3 Absatz 1 Satz 2 bis 4 und § 11 Absatz 1 Satz 2 bis 4 sind mit der Maßgabe anzuwenden, dass die Regelungen zu den Angaben über den Darlehensgeber entsprechend auch für den Darlehensvermittler gelten.
+
+(2) Bei Allgemein-Verbraucherdarlehensverträgen hat der Darlehensvermittler dem Darlehensgeber die erforderlichen Informationen, die er von dem Darlehensnehmer erhalten hat, zum Zweck der Kreditwürdigkeitsprüfung richtig und vollständig zu übermitteln.
 
 ### § 13b — Besondere Regelungen für Darlehensvermittler bei Immobiliar-Verbraucherdarlehensverträgen
 
@@ -2899,9 +3331,11 @@ Ist bei der Anbahnung oder beim Abschluss eines Allgemein-Verbraucherdarlehensve
 
 7. ob ihm für seine im Zusammenhang mit dem Darlehensvertrag stehende Dienstleistung Provisionen oder sonstige Anreize von einem Dritten gewährt werden, und wenn ja, in welcher Höhe; ist die Höhe noch nicht bekannt, so ist mitzuteilen, dass der tatsächliche Betrag zu einem späteren Zeitpunkt im ESIS-Merkblatt angegeben wird.
 
+Beginnt der Darlehensvermittler seine Vermittlungstätigkeit vor Abschluss des Vermittlungsvertrags, so sind die Informationspflichten gemäß Satz 1 rechtzeitig vor Ausübung der Vermittlungstätigkeit zu erteilen.
+
 (2) Bei Immobiliar-Verbraucherdarlehensverträgen hat der Darlehensvermittler dem Darlehensgeber die Informationen gemäß § 1 Absatz 1, die er von dem Darlehensnehmer erhalten hat, zum Zweck der Kreditwürdigkeitsprüfung richtig und vollständig zu übermitteln.
 
-(3) Bietet der Darlehensvermittler im Zusammenhang mit der Vermittlung eines Immobiliar-Verbraucherdarlehensvertrags Beratungsleistungen an, gilt § 18 entsprechend.
+(3) (weggefallen)
 
 ### § 14 — Tilgungsplan
 
@@ -2913,15 +3347,15 @@ Ist bei der Anbahnung oder beim Abschluss eines Allgemein-Verbraucherdarlehensve
 
 ### § 15 — Unterrichtungen bei Zinsanpassungen
 
-(1) Eine Zinsanpassung in einem Verbraucherdarlehensvertrag oder einem Vertrag über eine entgeltliche Finanzierungshilfe wird erst wirksam, nachdem der Darlehensgeber den Darlehensnehmer über
+(1) Eine Zinsanpassung in einem Verbraucherdarlehensvertrag oder einem Vertrag über eine Finanzierungshilfe gemäß § 506 des Bürgerlichen Gesetzbuchs wird erst wirksam, nachdem der Darlehensgeber den Darlehensnehmer rechtzeitig über Folgendes unterrichtet hat:
 
 1. den angepassten Sollzinssatz,
 
 2. die angepasste Höhe der Teilzahlungen und
 
-3. die Zahl und die Fälligkeit der Teilzahlungen, sofern sich diese ändern,
+3. die Zahl und die Fälligkeit der Teilzahlungen, sofern sich diese ändern.
 
-(2) Geht die Anpassung des Sollzinssatzes auf die Änderung eines Referenzzinssatzes zurück, können die Vertragsparteien einen von Absatz 1 abweichenden Zeitpunkt für die Wirksamkeit der Zinsanpassung vereinbaren. In diesen Fällen muss der Vertrag eine Pflicht des Darlehensgebers vorsehen, den Darlehensnehmer nach Absatz 1 in regelmäßigen Zeitabständen zu unterrichten. Bei einem Immobiliar-Verbraucherdarlehensvertrag muss der Vertrag ferner die Pflicht vorsehen, auch über den neuen Referenzzinssatz zu unterrichten. Außerdem muss der Darlehensnehmer die Höhe des Referenzzinssatzes in den Geschäftsräumen des Darlehensgebers einsehen können.
+(2) Geht die Anpassung des Sollzinssatzes auf die Änderung eines Referenzzinssatzes zurück, können die Vertragsparteien einen von Absatz 1 abweichenden Zeitpunkt für die Wirksamkeit der Zinsanpassung vereinbaren. In diesen Fällen muss der Vertrag eine Pflicht des Darlehensgebers vorsehen, den Darlehensnehmer nach Absatz 1 in regelmäßigen Zeitabständen zu unterrichten. Bei einem Immobiliar-Verbraucherdarlehensvertrag muss der Vertrag ferner die Pflicht vorsehen, auch über den neuen Referenzzinssatz zu unterrichten. Außerdem muss der Darlehensnehmer eines Verbraucherdarlehens die Höhe des Referenzzinssatzes in den Geschäftsräumen des Darlehensgebers sowie, sofern der Darlehensgeber über einen Internetauftritt verfügt, in diesem Internetauftritt und, sofern der Darlehensgeber über eine mobile Anwendung verfügt, über diese mobile Anwendung einsehen können.
 
 (3) Werden bei einem Immobiliar-Verbraucherdarlehensvertrag Änderungen des Sollzinssatzes im Wege der Versteigerung auf den Kapitalmärkten festgelegt und kann der Darlehensgeber den Darlehensnehmer daher nicht vor dem Wirksamwerden der Änderung über diese in Kenntnis setzen, so hat der Darlehensgeber den Darlehensnehmer abweichend von Absatz 1 rechtzeitig vor der Versteigerung über das bevorstehende Verfahren zu unterrichten und darauf hinzuweisen, wie sich die Versteigerung auf den Sollzinssatz auswirken könnte.
 
@@ -2959,21 +3393,29 @@ Die Unterrichtung nach § 504 Abs. 1 Satz 1 des Bürgerlichen Gesetzbuchs muss f
 
 2. den Betrag der Überziehung,
 
-3. den Sollzinssatz und
+3. den Sollzinssatz,
 
-4. etwaige Vertragsstrafen, Kosten und Verzugszinsen.
+4. etwaige Vertragsstrafen, Kosten und Verzugszinsen und
 
-### § 18 — Vorvertragliche Informationen bei Beratungsleistungen für Immobiliar-Verbraucherdarlehensverträge
+5. den Rückzahlungstermin.
 
-(1) Bevor der Darlehensgeber Beratungsleistungen für einen Immobiliar-Verbraucherdarlehensvertrag erbringt oder einen entsprechenden Beratungsvertrag schließt, hat er den Darlehensnehmer darüber zu informieren,
+### § 18 — Vorvertragliche Informationen bei Beratungsleistungen für Verbraucherdarlehensverträge
+
+(1) Bevor der Darlehensgeber Beratungsleistungen für einen Verbraucherdarlehensvertrag erbringt oder einen entsprechenden Beratungsvertrag schließt, hat er den Darlehensnehmer darüber zu informieren,
 
 1. wie hoch das Entgelt ist, sofern ein solches für die Beratungsleistungen verlangt wird,
 
-2. ob der Darlehensgeber seiner Empfehlung a)nur oder im Wesentlichen eigene Produkte zugrunde legt oderb)neben eigenen Produkten auch eine größere Anzahl von Produkten anderer Anbieter zugrunde legt. nur oder im Wesentlichen eigene Produkte zugrunde legt oder neben eigenen Produkten auch eine größere Anzahl von Produkten anderer Anbieter zugrunde legt.
+2. ob der Darlehensgeber seiner Empfehlung
 
-(2) Die Informationen sind auf einem dauerhaften Datenträger zu übermitteln; sie können in der gleichen Art und Weise wie weitere vorvertragliche Informationen gemäß § 1 Absatz 3 Satz 1 erteilt werden.
+a) nur oder im Wesentlichen eigene Produkte zugrunde legt oder
 
-## Art 247a: Allgemeine Informationspflichten bei Verbraucherdarlehensverträgen, Verträgen über entgeltliche Finanzierungshilfen und deren Vermittlung
+b) neben eigenen Produkten auch eine größere Anzahl von Produkten anderer Anbieter zugrunde legt.
+
+Lässt sich die Höhe des Entgelts nach Satz 1 Nummer 1 noch nicht bestimmen, ist über die Methode zu informieren, die für die Berechnung verwendet wird.
+
+(2) Die Informationen sind bei Immobiliar-Verbraucherdarlehensverträgen auf einem dauerhaften Datenträger und bei Allgemein-Verbraucherdarlehensverträgen auf Papier oder auf einem anderen dauerhaften Datenträger nach Wahl des Darlehensnehmers zu übermitteln; sie können in der gleichen Art und Weise wie weitere vorvertragliche Informationen gemäß § 1 Absatz 3 Satz 1 oder § 4 Absatz 1 erteilt werden.
+
+## Art 247a: Allgemeine Pflichten bei Verbraucherdarlehensverträgen, Verträgen über Finanzierungshilfen und deren Vermittlung
 
 ### § 1 — Allgemeine Informationspflichten bei Immobiliar-Verbraucherdarlehensverträgen und entsprechenden Finanzierungshilfen
 
@@ -3009,21 +3451,37 @@ Die Unterrichtung nach § 504 Abs. 1 Satz 1 des Bürgerlichen Gesetzbuchs muss f
 
 14. falls Verträge angeboten werden, in denen auf einen Referenzwert im Sinne des Artikels 3 Absatz 1 Nummer 3 der Verordnung (EU) 2016/1011 Bezug genommen wird, die Bezeichnungen der Referenzwerte und die Namen der Administratoren sowie die möglichen Auswirkungen auf den Darlehensnehmer.
 
-(3) Die Absätze 1 und 2 gelten entsprechend, wenn der Abschluss von Verträgen über entgeltliche Finanzierungshilfen gemäß § 506 Absatz 1 Satz 2 und 3 des Bürgerlichen Gesetzbuchs oder deren Vermittlung durch gebundene Darlehensvermittler gemäß § 655a Absatz 3 Satz 3 des Bürgerlichen Gesetzbuchs angeboten wird.
+Werden Verträge in einer anderen Währung als der Landeswährung des Darlehensnehmers nach § 503 Absatz 1 Satz 1 des Bürgerlichen Gesetzbuchs angeboten, so sind die in Betracht kommenden ausländischen Währungen anzugeben sowie die möglichen Konsequenzen eines Darlehens in Fremdwährung für den Darlehensnehmer zu erläutern.
 
-### § 2 — Allgemeine Informationspflichten bei Überziehungsmöglichkeiten und Entgeltvereinbarungen für die Duldung einer Überziehung
+(3) Die Absätze 1 und 2 gelten entsprechend, wenn der Abschluss von Verträgen über entgeltliche Finanzierungshilfen gemäß § 506 Absatz 1a Satz 1 und 2 des Bürgerlichen Gesetzbuchs oder deren Vermittlung durch gebundene Darlehensvermittler gemäß § 655a Absatz 3 Satz 3 des Bürgerlichen Gesetzbuchs angeboten wird.
 
-(1) Unternehmer, die den Abschluss von Verträgen über die Einräumung von Überziehungsmöglichkeiten gemäß § 504 des Bürgerlichen Gesetzbuchs oder deren Vermittlung durch gebundene Darlehensvermittler gemäß § 655a Absatz 3 Satz 3 des Bürgerlichen Gesetzbuchs anbieten, stellen für Standardgeschäfte nach § 675a des Bürgerlichen Gesetzbuchs in Textform unentgeltlich Informationen über Entgelte und Auslagen der Geschäftsbesorgung zur Verfügung, soweit nicht eine Preisfestsetzung nach § 315 des Bürgerlichen Gesetzbuchs erfolgt oder die Entgelte und Auslagen gesetzlich verbindlich geregelt sind.
+### § 2 — Allgemeine Informationspflichten bei Allgemein-Verbraucherdarlehensverträgen und entsprechenden Finanzierungshilfen
 
-(2) Der Sollzinssatz, der für die Überziehungsmöglichkeit berechnet wird, ist in den nach Absatz 1 zur Verfügung zu stellenden Informationen klar, eindeutig und in auffallender Weise anzugeben. Verfügt derjenige, der gemäß Absatz 1 Informationen bereitzustellen hat, über einen Internetauftritt, so ist der Sollzinssatz in entsprechender Weise auch dort anzugeben.
+(1) Unternehmer, die Allgemein-Verbraucherdarlehensverträge anbieten oder vermitteln, stellen auf Papier oder auf einem anderen dauerhaften Datenträger nach Wahl des Verbrauchers jederzeit unentgeltlich allgemeine Informationen über die von ihnen angebotenen oder zu vermittelnden Allgemein-Verbraucherdarlehensverträge gemäß Absatz 2 zur Verfügung. In den Geschäftsräumen des Unternehmers sind diese Informationen zumindest auf Papier zur Verfügung zu stellen.
 
-(3) Die Absätze 1 und 2 gelten entsprechend für Unternehmer, die den Abschluss von Entgeltvereinbarungen für die Duldung von Überziehungen gemäß § 505 des Bürgerlichen Gesetzbuchs anbieten.
+(2) Die Informationen nach Absatz 1 müssen klar und verständlich sein und zumindest folgende Angaben enthalten:
+
+1. die Identität, Anschrift, Telefonnummer und E-Mail-Adresse des Urhebers der Informationen,
+
+2. eine Beschreibung des Widerrufsrechts und
+
+3. die Angaben gemäß § 1 Absatz 2 Satz 1 Nummer 2, 4 bis 8, 10, 12 und 13.
+
+(3) Die Absätze 1 und 2 gelten nicht im Hinblick auf die Duldung von Überziehungen gemäß § 505 des Bürgerlichen Gesetzbuchs und Umschuldungen gemäß § 491 Absatz 5 des Bürgerlichen Gesetzbuchs.
+
+(4) Die Absätze 1 bis 3 gelten entsprechend für das Angebot von Finanzierungshilfen gemäß § 506 Absatz 1 des Bürgerlichen Gesetzbuchs und deren Vermittlung.
+
+### § 3 — Bedingungen für Allgemein-Verbraucherdarlehensverträge und entsprechende Finanzierungshilfen
+
+(1) Ein Verbraucher, der seinen rechtmäßigen Aufenthalt in der Europäischen Union hat, darf durch die für die Gewährung eines Allgemein-Verbraucherdarlehensvertrags zu erfüllenden Bedingungen nicht aus Gründen seiner Staatsangehörigkeit oder seines Wohnsitzes oder aus einem der in Artikel 21 der Charta der Grundrechte der Europäischen Union genannten Gründe benachteiligt werden, wenn er einen Allgemein-Verbraucherdarlehensvertrag abschließen will, abschließt oder abgeschlossen hat. Die Möglichkeit, den Zugang zu einem Darlehen unter unterschiedlichen Bedingungen zu gewähren, die durch objektive Kriterien hinreichend gerechtfertigt sind, bleibt von Satz 1 unberührt.
+
+(2) Absatz 1 gilt entsprechend für Finanzierungshilfen gemäß § 506 Absatz 1 des Bürgerlichen Gesetzbuchs.
 
 ## Abschnitt 1: Allgemeine Vorschriften
 
 ### § 1 — Konkurrierende Informationspflichten
 
-Ist der Zahlungsdienstevertrag zugleich ein Fernabsatzvertrag oder ein außerhalb von Geschäftsräumen geschlossener Vertrag, so werden die Informationspflichten nach Artikel 246b § 1 Absatz 1 durch die Informationspflichten nach den §§ 2 bis 13 und 14 bis 16 ersetzt. Dies gilt bei Fernabsatzverträgen nicht für die in Artikel 246b § 1 Absatz 1 Nummer 7 bis 12, 15 und 19 und bei außerhalb von Geschäftsräumen geschlossenen Verträgen nicht für die in Artikel 246b § 1 Absatz 1 Nummer 12 genannten Informationspflichten.
+Ist der Zahlungsdienstevertrag zugleich ein Fernabsatzvertrag oder ein außerhalb von Geschäftsräumen geschlossener Vertrag, so werden die Informationspflichten nach Artikel 246b § 1 Absatz 1 durch die Informationspflichten nach den §§ 2 bis 13 und 14 bis 16 ersetzt. Dies gilt bei Fernabsatzverträgen nicht für die in Artikel 246b § 1 Absatz 1 Nummer 10 bis 14, 16 und 23 und bei außerhalb von Geschäftsräumen geschlossenen Verträgen nicht für die in Artikel 246b § 1 Absatz 1 Nummer 16 genannten Informationspflichten.
 
 ### § 2 — Allgemeine Form
 
@@ -3039,17 +3497,69 @@ Bei Zahlungsdiensterahmenverträgen (§ 675f Abs. 2 des Bürgerlichen Gesetzbuch
 
 (1) Die folgenden vorvertraglichen Informationen und Vertragsbedingungen müssen rechtzeitig vor Abgabe der Vertragserklärung des Zahlungsdienstnutzers mitgeteilt werden:
 
-1. zum Zahlungsdienstleister a)den Namen, die ladungsfähige Anschrift seiner Hauptverwaltung und gegebenenfalls seines Agenten oder seiner Zweigniederlassung in dem Mitgliedstaat, in dem der Zahlungsdienst angeboten wird, sowie alle anderen Anschriften einschließlich E-Mail-Adresse, die für die Kommunikation mit dem Zahlungsdienstleister von Belang sind, undb)die für den Zahlungsdienstleister zuständigen Aufsichtsbehörden und das bei der Bundesanstalt für Finanzdienstleistungsaufsicht geführte Register oder jedes andere relevante öffentliche Register, in das der Zahlungsdienstleister als zugelassen eingetragen ist, sowie seine Registernummer oder eine gleichwertige in diesem Register verwendete Kennung, den Namen, die ladungsfähige Anschrift seiner Hauptverwaltung und gegebenenfalls seines Agenten oder seiner Zweigniederlassung in dem Mitgliedstaat, in dem der Zahlungsdienst angeboten wird, sowie alle anderen Anschriften einschließlich E-Mail-Adresse, die für die Kommunikation mit dem Zahlungsdienstleister von Belang sind, und die für den Zahlungsdienstleister zuständigen Aufsichtsbehörden und das bei der Bundesanstalt für Finanzdienstleistungsaufsicht geführte Register oder jedes andere relevante öffentliche Register, in das der Zahlungsdienstleister als zugelassen eingetragen ist, sowie seine Registernummer oder eine gleichwertige in diesem Register verwendete Kennung,
+1. zum Zahlungsdienstleister
 
-2. zur Nutzung des Zahlungsdienstes a)eine Beschreibung der wesentlichen Merkmale des zu erbringenden Zahlungsdienstes,b)Informationen oder Kundenkennungen, die für die ordnungsgemäße Auslösung oder Ausführung eines Zahlungsauftrags erforderlich sind,c)die Art und Weise der Zustimmung zur Auslösung eines Zahlungsauftrags oder zur Ausführung eines Zahlungsvorgangs und des Widerrufs eines Zahlungsauftrags gemäß den §§ 675j und 675p des Bürgerlichen Gesetzbuchs,d)den Zeitpunkt, ab dem ein Zahlungsauftrag gemäß § 675n Abs. 1 des Bürgerlichen Gesetzbuchs als zugegangen gilt, und gegebenenfalls den vom Zahlungsdienstleister gemäß § 675n Abs. 1 Satz 3 festgelegten Zeitpunkt,e)die maximale Ausführungsfrist für die zu erbringenden Zahlungsdienste,f)die Angabe, ob die Möglichkeit besteht, Betragsobergrenzen für die Nutzung eines Zahlungsinstruments gemäß § 675k Abs. 1 des Bürgerlichen Gesetzbuchs zu vereinbaren, undg)im Falle von kartengebundenen Zahlungsinstrumenten, die mehrere Zahlungsmarken tragen, die Rechte des Zahlungsdienstnutzers gemäß Artikel 8 der Verordnung (EU) 2015/751 des Europäischen Parlaments und des Rates vom 29. April 2015 über Interbankenentgelte für kartengebundene Zahlungsvorgänge (ABl. L 123 vom 19.5.2015, S. 1), eine Beschreibung der wesentlichen Merkmale des zu erbringenden Zahlungsdienstes, Informationen oder Kundenkennungen, die für die ordnungsgemäße Auslösung oder Ausführung eines Zahlungsauftrags erforderlich sind, die Art und Weise der Zustimmung zur Auslösung eines Zahlungsauftrags oder zur Ausführung eines Zahlungsvorgangs und des Widerrufs eines Zahlungsauftrags gemäß den §§ 675j und 675p des Bürgerlichen Gesetzbuchs, den Zeitpunkt, ab dem ein Zahlungsauftrag gemäß § 675n Abs. 1 des Bürgerlichen Gesetzbuchs als zugegangen gilt, und gegebenenfalls den vom Zahlungsdienstleister gemäß § 675n Abs. 1 Satz 3 festgelegten Zeitpunkt, die maximale Ausführungsfrist für die zu erbringenden Zahlungsdienste, die Angabe, ob die Möglichkeit besteht, Betragsobergrenzen für die Nutzung eines Zahlungsinstruments gemäß § 675k Abs. 1 des Bürgerlichen Gesetzbuchs zu vereinbaren, und im Falle von kartengebundenen Zahlungsinstrumenten, die mehrere Zahlungsmarken tragen, die Rechte des Zahlungsdienstnutzers gemäß Artikel 8 der Verordnung (EU) 2015/751 des Europäischen Parlaments und des Rates vom 29. April 2015 über Interbankenentgelte für kartengebundene Zahlungsvorgänge (ABl. L 123 vom 19.5.2015, S. 1),
+a) den Namen, die ladungsfähige Anschrift seiner Hauptverwaltung und gegebenenfalls seines Agenten oder seiner Zweigniederlassung in dem Mitgliedstaat, in dem der Zahlungsdienst angeboten wird, sowie alle anderen Anschriften einschließlich E-Mail-Adresse, die für die Kommunikation mit dem Zahlungsdienstleister von Belang sind, und
 
-3. zu Entgelten, Zinsen und Wechselkursen a)alle Entgelte, die der Zahlungsdienstnutzer an den Zahlungsdienstleister zu entrichten hat, einschließlich derjenigen, die sich danach richten, wie und wie oft über die geforderten Informationen zu unterrichten ist, sowie gegebenenfalls eine Aufschlüsselung dieser Entgelte,b)gegebenenfalls die zugrunde gelegten Zinssätze und Wechselkurse oder, bei Anwendung von Referenzzinssätzen und -wechselkursen, die Methode für die Berechnung der tatsächlichen Zinsen sowie der maßgebliche Stichtag und der Index oder die Grundlage für die Bestimmung des Referenzzinssatzes oder -wechselkurses, undc)soweit vereinbart, das unmittelbare Wirksamwerden von Änderungen des Referenzzinssatzes oder -wechselkurses gemäß § 675g Absatz 3 des Bürgerlichen Gesetzbuchs, alle Entgelte, die der Zahlungsdienstnutzer an den Zahlungsdienstleister zu entrichten hat, einschließlich derjenigen, die sich danach richten, wie und wie oft über die geforderten Informationen zu unterrichten ist, sowie gegebenenfalls eine Aufschlüsselung dieser Entgelte, gegebenenfalls die zugrunde gelegten Zinssätze und Wechselkurse oder, bei Anwendung von Referenzzinssätzen und -wechselkursen, die Methode für die Berechnung der tatsächlichen Zinsen sowie der maßgebliche Stichtag und der Index oder die Grundlage für die Bestimmung des Referenzzinssatzes oder -wechselkurses, und soweit vereinbart, das unmittelbare Wirksamwerden von Änderungen des Referenzzinssatzes oder -wechselkurses gemäß § 675g Absatz 3 des Bürgerlichen Gesetzbuchs,
+b) die für den Zahlungsdienstleister zuständigen Aufsichtsbehörden und das bei der Bundesanstalt für Finanzdienstleistungsaufsicht geführte Register oder jedes andere relevante öffentliche Register, in das der Zahlungsdienstleister als zugelassen eingetragen ist, sowie seine Registernummer oder eine gleichwertige in diesem Register verwendete Kennung,
 
-4. zur Kommunikation a)die Kommunikationsmittel, deren Nutzung zwischen den Parteien für die Informationsübermittlung und Anzeigepflichten vereinbart wird, einschließlich der technischen Anforderungen an die Ausstattung und die Software des Zahlungsdienstnutzers,b)Angaben dazu, wie und wie oft die nach diesem Artikel geforderten Informationen mitzuteilen oder zugänglich zu machen sind,c)die Sprache oder Sprachen, in der oder in denen der Vertrag zu schließen ist und in der oder in denen die Kommunikation für die Dauer des Vertragsverhältnisses erfolgen soll, undd)einen Hinweis auf das Recht des Zahlungsdienstnutzers gemäß § 5, Informationen und Vertragsbedingungen in einer Urkunde zu erhalten, die Kommunikationsmittel, deren Nutzung zwischen den Parteien für die Informationsübermittlung und Anzeigepflichten vereinbart wird, einschließlich der technischen Anforderungen an die Ausstattung und die Software des Zahlungsdienstnutzers, Angaben dazu, wie und wie oft die nach diesem Artikel geforderten Informationen mitzuteilen oder zugänglich zu machen sind, die Sprache oder Sprachen, in der oder in denen der Vertrag zu schließen ist und in der oder in denen die Kommunikation für die Dauer des Vertragsverhältnisses erfolgen soll, und einen Hinweis auf das Recht des Zahlungsdienstnutzers gemäß § 5, Informationen und Vertragsbedingungen in einer Urkunde zu erhalten,
+2. zur Nutzung des Zahlungsdienstes
 
-5. zu den Schutz- und Abhilfemaßnahmen a)gegebenenfalls eine Beschreibung, wie der Zahlungsdienstnutzer ein Zahlungsinstrument sicher aufbewahrt und wie er seine Anzeigepflicht gegenüber dem Zahlungsdienstleister gemäß § 675l Absatz 1 Satz 2 des Bürgerlichen Gesetzbuchs erfüllt,b)eine Beschreibung des sicheren Verfahrens zur Unterrichtung des Zahlungsdienstnutzers durch den Zahlungsdienstleister im Falle vermuteten oder tatsächlichen Betrugs oder bei Sicherheitsrisiken,c)soweit vereinbart, die Bedingungen, unter denen sich der Zahlungsdienstleister das Recht vorbehält, ein Zahlungsinstrument gemäß § 675k Abs. 2 des Bürgerlichen Gesetzbuchs zu sperren,d)Informationen zur Haftung des Zahlers gemäß § 675v des Bürgerlichen Gesetzbuchs einschließlich Angaben zum Höchstbetrag,e)Angaben dazu, wie und innerhalb welcher Frist der Zahlungsdienstnutzer dem Zahlungsdienstleister nicht autorisierte oder fehlerhaft ausgelöste oder ausgeführte Zahlungsvorgänge gemäß § 676b des Bürgerlichen Gesetzbuchs anzeigen muss, sowie Informationen über die Haftung des Zahlungsdienstleisters bei nicht autorisierten Zahlungsvorgängen gemäß § 675u des Bürgerlichen Gesetzbuchs,f)Informationen über die Haftung des Zahlungsdienstleisters bei der Auslösung oder Ausführung von Zahlungsvorgängen gemäß § 675y des Bürgerlichen Gesetzbuchs undg)die Bedingungen für Erstattungen gemäß § 675x des Bürgerlichen Gesetzbuchs, gegebenenfalls eine Beschreibung, wie der Zahlungsdienstnutzer ein Zahlungsinstrument sicher aufbewahrt und wie er seine Anzeigepflicht gegenüber dem Zahlungsdienstleister gemäß § 675l Absatz 1 Satz 2 des Bürgerlichen Gesetzbuchs erfüllt, eine Beschreibung des sicheren Verfahrens zur Unterrichtung des Zahlungsdienstnutzers durch den Zahlungsdienstleister im Falle vermuteten oder tatsächlichen Betrugs oder bei Sicherheitsrisiken, soweit vereinbart, die Bedingungen, unter denen sich der Zahlungsdienstleister das Recht vorbehält, ein Zahlungsinstrument gemäß § 675k Abs. 2 des Bürgerlichen Gesetzbuchs zu sperren, Informationen zur Haftung des Zahlers gemäß § 675v des Bürgerlichen Gesetzbuchs einschließlich Angaben zum Höchstbetrag, Angaben dazu, wie und innerhalb welcher Frist der Zahlungsdienstnutzer dem Zahlungsdienstleister nicht autorisierte oder fehlerhaft ausgelöste oder ausgeführte Zahlungsvorgänge gemäß § 676b des Bürgerlichen Gesetzbuchs anzeigen muss, sowie Informationen über die Haftung des Zahlungsdienstleisters bei nicht autorisierten Zahlungsvorgängen gemäß § 675u des Bürgerlichen Gesetzbuchs, Informationen über die Haftung des Zahlungsdienstleisters bei der Auslösung oder Ausführung von Zahlungsvorgängen gemäß § 675y des Bürgerlichen Gesetzbuchs und die Bedingungen für Erstattungen gemäß § 675x des Bürgerlichen Gesetzbuchs,
+a) eine Beschreibung der wesentlichen Merkmale des zu erbringenden Zahlungsdienstes,
 
-6. zu Änderungen der Bedingungen und Kündigung des Zahlungsdiensterahmenvertrags a)soweit vereinbart, die Angabe, dass die Zustimmung des Zahlungsdienstnutzers zu einer Änderung der Vertragsbedingungen gemäß § 675g des Bürgerlichen Gesetzbuchs als erteilt gilt, wenn er dem Zahlungsdienstleister seine Ablehnung nicht vor dem Zeitpunkt angezeigt hat, zu dem die geänderten Vertragsbedingungen in Kraft treten sollen,b)die Laufzeit des Zahlungsdiensterahmenvertrags undc)einen Hinweis auf das Recht des Zahlungsdienstnutzers, den Vertrag zu kündigen, sowie auf sonstige kündigungsrelevante Vereinbarungen gemäß § 675g Abs. 2 und § 675h des Bürgerlichen Gesetzbuchs, soweit vereinbart, die Angabe, dass die Zustimmung des Zahlungsdienstnutzers zu einer Änderung der Vertragsbedingungen gemäß § 675g des Bürgerlichen Gesetzbuchs als erteilt gilt, wenn er dem Zahlungsdienstleister seine Ablehnung nicht vor dem Zeitpunkt angezeigt hat, zu dem die geänderten Vertragsbedingungen in Kraft treten sollen, die Laufzeit des Zahlungsdiensterahmenvertrags und einen Hinweis auf das Recht des Zahlungsdienstnutzers, den Vertrag zu kündigen, sowie auf sonstige kündigungsrelevante Vereinbarungen gemäß § 675g Abs. 2 und § 675h des Bürgerlichen Gesetzbuchs,
+b) Informationen oder Kundenkennungen, die für die ordnungsgemäße Auslösung oder Ausführung eines Zahlungsauftrags erforderlich sind,
+
+c) die Art und Weise der Zustimmung zur Auslösung eines Zahlungsauftrags oder zur Ausführung eines Zahlungsvorgangs und des Widerrufs eines Zahlungsauftrags gemäß den §§ 675j und 675p des Bürgerlichen Gesetzbuchs,
+
+d) den Zeitpunkt, ab dem ein Zahlungsauftrag gemäß § 675n Abs. 1 des Bürgerlichen Gesetzbuchs als zugegangen gilt, und gegebenenfalls den vom Zahlungsdienstleister gemäß § 675n Abs. 1 Satz 3 festgelegten Zeitpunkt,
+
+e) die maximale Ausführungsfrist für die zu erbringenden Zahlungsdienste,
+
+f) die Angabe, ob die Möglichkeit besteht, Betragsobergrenzen für die Nutzung eines Zahlungsinstruments gemäß § 675k Abs. 1 des Bürgerlichen Gesetzbuchs zu vereinbaren, und
+
+g) im Falle von kartengebundenen Zahlungsinstrumenten, die mehrere Zahlungsmarken tragen, die Rechte des Zahlungsdienstnutzers gemäß Artikel 8 der Verordnung (EU) 2015/751 des Europäischen Parlaments und des Rates vom 29. April 2015 über Interbankenentgelte für kartengebundene Zahlungsvorgänge (ABl. L 123 vom 19.5.2015, S. 1),
+
+3. zu Entgelten, Zinsen und Wechselkursen
+
+a) alle Entgelte, die der Zahlungsdienstnutzer an den Zahlungsdienstleister zu entrichten hat, einschließlich derjenigen, die sich danach richten, wie und wie oft über die geforderten Informationen zu unterrichten ist, sowie gegebenenfalls eine Aufschlüsselung dieser Entgelte,
+
+b) gegebenenfalls die zugrunde gelegten Zinssätze und Wechselkurse oder, bei Anwendung von Referenzzinssätzen und -wechselkursen, die Methode für die Berechnung der tatsächlichen Zinsen sowie der maßgebliche Stichtag und der Index oder die Grundlage für die Bestimmung des Referenzzinssatzes oder -wechselkurses, und
+
+c) soweit vereinbart, das unmittelbare Wirksamwerden von Änderungen des Referenzzinssatzes oder -wechselkurses gemäß § 675g Absatz 3 des Bürgerlichen Gesetzbuchs,
+
+4. zur Kommunikation
+
+a) die Kommunikationsmittel, deren Nutzung zwischen den Parteien für die Informationsübermittlung und Anzeigepflichten vereinbart wird, einschließlich der technischen Anforderungen an die Ausstattung und die Software des Zahlungsdienstnutzers,
+
+b) Angaben dazu, wie und wie oft die nach diesem Artikel geforderten Informationen mitzuteilen oder zugänglich zu machen sind,
+
+c) die Sprache oder Sprachen, in der oder in denen der Vertrag zu schließen ist und in der oder in denen die Kommunikation für die Dauer des Vertragsverhältnisses erfolgen soll, und
+
+d) einen Hinweis auf das Recht des Zahlungsdienstnutzers gemäß § 5, Informationen und Vertragsbedingungen in einer Urkunde zu erhalten,
+
+5. zu den Schutz- und Abhilfemaßnahmen
+
+a) gegebenenfalls eine Beschreibung, wie der Zahlungsdienstnutzer ein Zahlungsinstrument sicher aufbewahrt und wie er seine Anzeigepflicht gegenüber dem Zahlungsdienstleister gemäß § 675l Absatz 1 Satz 2 des Bürgerlichen Gesetzbuchs erfüllt,
+
+b) eine Beschreibung des sicheren Verfahrens zur Unterrichtung des Zahlungsdienstnutzers durch den Zahlungsdienstleister im Falle vermuteten oder tatsächlichen Betrugs oder bei Sicherheitsrisiken,
+
+c) soweit vereinbart, die Bedingungen, unter denen sich der Zahlungsdienstleister das Recht vorbehält, ein Zahlungsinstrument gemäß § 675k Abs. 2 des Bürgerlichen Gesetzbuchs zu sperren,
+
+d) Informationen zur Haftung des Zahlers gemäß § 675v des Bürgerlichen Gesetzbuchs einschließlich Angaben zum Höchstbetrag,
+
+e) Angaben dazu, wie und innerhalb welcher Frist der Zahlungsdienstnutzer dem Zahlungsdienstleister nicht autorisierte oder fehlerhaft ausgelöste oder ausgeführte Zahlungsvorgänge gemäß § 676b des Bürgerlichen Gesetzbuchs anzeigen muss, sowie Informationen über die Haftung des Zahlungsdienstleisters bei nicht autorisierten Zahlungsvorgängen gemäß § 675u des Bürgerlichen Gesetzbuchs,
+
+f) Informationen über die Haftung des Zahlungsdienstleisters bei der Auslösung oder Ausführung von Zahlungsvorgängen gemäß § 675y des Bürgerlichen Gesetzbuchs und
+
+g) die Bedingungen für Erstattungen gemäß § 675x des Bürgerlichen Gesetzbuchs,
+
+6. zu Änderungen der Bedingungen und Kündigung des Zahlungsdiensterahmenvertrags
+
+a) soweit vereinbart, die Angabe, dass die Zustimmung des Zahlungsdienstnutzers zu einer Änderung der Vertragsbedingungen gemäß § 675g des Bürgerlichen Gesetzbuchs als erteilt gilt, wenn er dem Zahlungsdienstleister seine Ablehnung nicht vor dem Zeitpunkt angezeigt hat, zu dem die geänderten Vertragsbedingungen in Kraft treten sollen,
+
+b) die Laufzeit des Zahlungsdiensterahmenvertrags und
+
+c) einen Hinweis auf das Recht des Zahlungsdienstnutzers, den Vertrag zu kündigen, sowie auf sonstige kündigungsrelevante Vereinbarungen gemäß § 675g Abs. 2 und § 675h des Bürgerlichen Gesetzbuchs,
 
 7. die Vertragsklauseln über das auf den Zahlungsdiensterahmenvertrag anwendbare Recht oder über das zuständige Gericht und
 
@@ -3124,6 +3634,8 @@ Für die in den §§ 7, 8 und 9 Nr. 2 genannten Informationen können Zahlungsdi
 3. die anfallenden Entgelte und
 
 4. die anderen für den Zahlungsdienstnutzer wesentlichen Vertragsinformationen.
+
+Ferner gibt der Zahlungsdienstleister an, wo die weiteren gemäß § 4 vorgeschriebenen Informationen und Vertragsbedingungen in leicht zugänglicher Form zur Verfügung gestellt sind.
 
 (2) Bei Verträgen nach Absatz 1 können die Vertragsparteien abweichend von den §§ 7 und 8 vereinbaren, dass der Zahlungsdienstleister dem Zahlungsdienstnutzer nach Ausführung eines Zahlungsvorgangs
 
@@ -3291,7 +3803,27 @@ Der Unternehmer ist nach § 650j des Bürgerlichen Gesetzbuchs verpflichtet, dem
 
 Die Unterrichtung muss folgende Informationen enthalten, soweit sie für die in Betracht kommende Pauschalreise erheblich sind:
 
-1. die wesentlichen Eigenschaften der Reiseleistungen, und zwar a)Bestimmungsort oder, wenn die Pauschalreise mehrere Aufenthalte umfasst, die einzelnen Bestimmungsorte sowie die einzelnen Zeiträume (Datumsangaben und Anzahl der Übernachtungen),b)Reiseroute,c)Transportmittel (Merkmale und Klasse),d)Ort, Tag und Zeit der Abreise und der Rückreise oder, sofern eine genaue Zeitangabe noch nicht möglich ist, ungefähre Zeit der Abreise und Rückreise, ferner Orte und Dauer von Zwischenstationen sowie die dort zu erreichenden Anschlussverbindungen,e)Unterkunft (Lage, Hauptmerkmale und gegebenenfalls touristische Einstufung der Unterkunft nach den Regeln des jeweiligen Bestimmungslandes),f)Mahlzeiten,g)Besichtigungen, Ausflüge oder sonstige im Reisepreis inbegriffene Leistungen,h)sofern dies nicht aus dem Zusammenhang hervorgeht, die Angabe, ob eine der Reiseleistungen für den Reisenden als Teil einer Gruppe erbracht wird, und wenn dies der Fall ist, sofern möglich, die Angabe der ungefähren Gruppengröße,i)sofern die Nutzung touristischer Leistungen im Sinne des § 651a Absatz 3 Satz 1 Nummer 4 des Bürgerlichen Gesetzbuchs durch den Reisenden von einer wirksamen mündlichen Kommunikation abhängt, die Sprache, in der diese Leistungen erbracht werden, undj)die Angabe, ob die Pauschalreise im Allgemeinen für Personen mit eingeschränkter Mobilität geeignet ist, sowie auf Verlangen des Reisenden genaue Informationen über eine solche Eignung unter Berücksichtigung der Bedürfnisse des Reisenden, Bestimmungsort oder, wenn die Pauschalreise mehrere Aufenthalte umfasst, die einzelnen Bestimmungsorte sowie die einzelnen Zeiträume (Datumsangaben und Anzahl der Übernachtungen), Reiseroute, Transportmittel (Merkmale und Klasse), Ort, Tag und Zeit der Abreise und der Rückreise oder, sofern eine genaue Zeitangabe noch nicht möglich ist, ungefähre Zeit der Abreise und Rückreise, ferner Orte und Dauer von Zwischenstationen sowie die dort zu erreichenden Anschlussverbindungen, Unterkunft (Lage, Hauptmerkmale und gegebenenfalls touristische Einstufung der Unterkunft nach den Regeln des jeweiligen Bestimmungslandes), Mahlzeiten, Besichtigungen, Ausflüge oder sonstige im Reisepreis inbegriffene Leistungen, sofern dies nicht aus dem Zusammenhang hervorgeht, die Angabe, ob eine der Reiseleistungen für den Reisenden als Teil einer Gruppe erbracht wird, und wenn dies der Fall ist, sofern möglich, die Angabe der ungefähren Gruppengröße, sofern die Nutzung touristischer Leistungen im Sinne des § 651a Absatz 3 Satz 1 Nummer 4 des Bürgerlichen Gesetzbuchs durch den Reisenden von einer wirksamen mündlichen Kommunikation abhängt, die Sprache, in der diese Leistungen erbracht werden, und die Angabe, ob die Pauschalreise im Allgemeinen für Personen mit eingeschränkter Mobilität geeignet ist, sowie auf Verlangen des Reisenden genaue Informationen über eine solche Eignung unter Berücksichtigung der Bedürfnisse des Reisenden,
+1. die wesentlichen Eigenschaften der Reiseleistungen, und zwar
+
+a) Bestimmungsort oder, wenn die Pauschalreise mehrere Aufenthalte umfasst, die einzelnen Bestimmungsorte sowie die einzelnen Zeiträume (Datumsangaben und Anzahl der Übernachtungen),
+
+b) Reiseroute,
+
+c) Transportmittel (Merkmale und Klasse),
+
+d) Ort, Tag und Zeit der Abreise und der Rückreise oder, sofern eine genaue Zeitangabe noch nicht möglich ist, ungefähre Zeit der Abreise und Rückreise, ferner Orte und Dauer von Zwischenstationen sowie die dort zu erreichenden Anschlussverbindungen,
+
+e) Unterkunft (Lage, Hauptmerkmale und gegebenenfalls touristische Einstufung der Unterkunft nach den Regeln des jeweiligen Bestimmungslandes),
+
+f) Mahlzeiten,
+
+g) Besichtigungen, Ausflüge oder sonstige im Reisepreis inbegriffene Leistungen,
+
+h) sofern dies nicht aus dem Zusammenhang hervorgeht, die Angabe, ob eine der Reiseleistungen für den Reisenden als Teil einer Gruppe erbracht wird, und wenn dies der Fall ist, sofern möglich, die Angabe der ungefähren Gruppengröße,
+
+i) sofern die Nutzung touristischer Leistungen im Sinne des § 651a Absatz 3 Satz 1 Nummer 4 des Bürgerlichen Gesetzbuchs durch den Reisenden von einer wirksamen mündlichen Kommunikation abhängt, die Sprache, in der diese Leistungen erbracht werden, und
+
+j) die Angabe, ob die Pauschalreise im Allgemeinen für Personen mit eingeschränkter Mobilität geeignet ist, sowie auf Verlangen des Reisenden genaue Informationen über eine solche Eignung unter Berücksichtigung der Bedürfnisse des Reisenden,
 
 2. die Firma oder den Namen des Reiseveranstalters, die Anschrift des Ortes, an dem er niedergelassen ist, die Telefonnummer und gegebenenfalls die E-Mail-Adresse; diese Angaben sind gegebenenfalls auch bezüglich des Reisevermittlers zu erteilen,
 
@@ -3331,17 +3863,31 @@ Der Pauschalreisevertrag muss in einfacher und verständlicher Sprache abgefasst
 
 1. besondere Vorgaben des Reisenden, denen der Reiseveranstalter zugestimmt hat,
 
-2. den Hinweis, dass der Reiseveranstalter a)gemäß § 651i des Bürgerlichen Gesetzbuchs für die ordnungsgemäße Erbringung aller von dem Vertrag umfassten Reiseleistungen verantwortlich ist undb)gemäß § 651q des Bürgerlichen Gesetzbuchs zum Beistand verpflichtet ist, wenn sich der Reisende in Schwierigkeiten befindet, gemäß § 651i des Bürgerlichen Gesetzbuchs für die ordnungsgemäße Erbringung aller von dem Vertrag umfassten Reiseleistungen verantwortlich ist und gemäß § 651q des Bürgerlichen Gesetzbuchs zum Beistand verpflichtet ist, wenn sich der Reisende in Schwierigkeiten befindet,
+2. den Hinweis, dass der Reiseveranstalter
+
+a) gemäß § 651i des Bürgerlichen Gesetzbuchs für die ordnungsgemäße Erbringung aller von dem Vertrag umfassten Reiseleistungen verantwortlich ist und
+
+b) gemäß § 651q des Bürgerlichen Gesetzbuchs zum Beistand verpflichtet ist, wenn sich der Reisende in Schwierigkeiten befindet,
 
 3. den Namen des Absicherers sowie dessen Kontaktdaten einschließlich der Anschrift des Ortes, an dem er niedergelassen ist; im Fall des § 651s des Bürgerlichen Gesetzbuchs sind diese Angaben zu erteilen in Bezug auf die Einrichtung, die den Insolvenzschutz bietet, und gegebenenfalls in Bezug auf die zuständige Behörde,
 
-4. Namen, Anschrift, Telefonnummer, E-Mail-Adresse und gegebenenfalls Faxnummer des Vertreters des Reiseveranstalters vor Ort, einer Kontaktstelle oder eines anderen Dienstes, an den oder die sich der Reisende wenden kann, um schnell mit dem Reiseveranstalter Verbindung aufzunehmen, wenn der Reisende a)Beistand nach § 651q des Bürgerlichen Gesetzbuchs benötigt oderb)einen aufgetretenen Reisemangel anzeigen will, Beistand nach § 651q des Bürgerlichen Gesetzbuchs benötigt oder einen aufgetretenen Reisemangel anzeigen will,
+4. Namen, Anschrift, Telefonnummer, E-Mail-Adresse und gegebenenfalls Faxnummer des Vertreters des Reiseveranstalters vor Ort, einer Kontaktstelle oder eines anderen Dienstes, an den oder die sich der Reisende wenden kann, um schnell mit dem Reiseveranstalter Verbindung aufzunehmen, wenn der Reisende
+
+a) Beistand nach § 651q des Bürgerlichen Gesetzbuchs benötigt oder
+
+b) einen aufgetretenen Reisemangel anzeigen will,
 
 5. den Hinweis auf die Obliegenheit des Reisenden, dem Reiseveranstalter einen aufgetretenen Reisemangel unverzüglich anzuzeigen,
 
 6. bei Minderjährigen, die ohne Begleitung durch einen Elternteil oder eine andere berechtigte Person reisen, Angaben darüber, wie eine unmittelbare Verbindung zu dem Minderjährigen oder zu dem an dessen Aufenthaltsort für ihn Verantwortlichen hergestellt werden kann; dies gilt nicht, wenn der Vertrag keine Beherbergung des Minderjährigen umfasst,
 
-7. Informationen a)zu bestehenden internen Beschwerdeverfahren,b)gemäß § 36 des Verbraucherstreitbeilegungsgesetzes zur Teilnahme an alternativen Streitbeilegungsverfahren undc)zur Online-Streitbeilegungsplattform gemäß Artikel 14 der Verordnung (EU) Nr. 524/2013 des Europäischen Parlaments und des Rates vom 21. Mai 2013 über die Online-Beilegung verbraucherrechtlicher Streitigkeiten und zur Änderung der Verordnung (EG) Nr. 2006/2004 und der Richtlinie 2009/22/EG (ABl. L 165 vom 18.6.2013, S. 1), zu bestehenden internen Beschwerdeverfahren, gemäß § 36 des Verbraucherstreitbeilegungsgesetzes zur Teilnahme an alternativen Streitbeilegungsverfahren und zur Online-Streitbeilegungsplattform gemäß Artikel 14 der Verordnung (EU) Nr. 524/2013 des Europäischen Parlaments und des Rates vom 21. Mai 2013 über die Online-Beilegung verbraucherrechtlicher Streitigkeiten und zur Änderung der Verordnung (EG) Nr. 2006/2004 und der Richtlinie 2009/22/EG (ABl. L 165 vom 18.6.2013, S. 1),
+7. Informationen
+
+a) zu bestehenden internen Beschwerdeverfahren,
+
+b) gemäß § 36 des Verbraucherstreitbeilegungsgesetzes zur Teilnahme an alternativen Streitbeilegungsverfahren und
+
+c) zur Online-Streitbeilegungsplattform gemäß Artikel 14 der Verordnung (EU) Nr. 524/2013 des Europäischen Parlaments und des Rates vom 21. Mai 2013 über die Online-Beilegung verbraucherrechtlicher Streitigkeiten und zur Änderung der Verordnung (EG) Nr. 2006/2004 und der Richtlinie 2009/22/EG (ABl. L 165 vom 18.6.2013, S. 1),
 
 8. den Hinweis auf das Recht des Reisenden, den Vertrag gemäß § 651e des Bürgerlichen Gesetzbuchs auf einen anderen Reisenden zu übertragen.
 
@@ -3371,7 +3917,11 @@ Der Pauschalreisevertrag muss in einfacher und verständlicher Sprache abgefasst
 
 Beabsichtigt der Reiseveranstalter eine Vertragsänderung nach § 651g Absatz 1 des Bürgerlichen Gesetzbuchs, hat er den Reisenden unverzüglich nach Kenntnis von dem Änderungsgrund auf einem dauerhaften Datenträger klar, verständlich und in hervorgehobener Weise zu informieren über
 
-1. die angebotene Vertragsänderung, die Gründe hierfür sowie a)im Fall einer Erhöhung des Reisepreises über deren Berechnung,b)im Fall einer sonstigen Vertragsänderung über die Auswirkungen dieser Änderung auf den Reisepreis gemäß § 651g Absatz 3 Satz 2 des Bürgerlichen Gesetzbuchs, im Fall einer Erhöhung des Reisepreises über deren Berechnung, im Fall einer sonstigen Vertragsänderung über die Auswirkungen dieser Änderung auf den Reisepreis gemäß § 651g Absatz 3 Satz 2 des Bürgerlichen Gesetzbuchs,
+1. die angebotene Vertragsänderung, die Gründe hierfür sowie
+
+a) im Fall einer Erhöhung des Reisepreises über deren Berechnung,
+
+b) im Fall einer sonstigen Vertragsänderung über die Auswirkungen dieser Änderung auf den Reisepreis gemäß § 651g Absatz 3 Satz 2 des Bürgerlichen Gesetzbuchs,
 
 2. die Frist, innerhalb derer der Reisende ohne Zahlung einer Entschädigung vom Vertrag zurücktreten oder das Angebot zur Vertragsänderung annehmen kann,
 
@@ -3389,9 +3939,19 @@ Die Unterrichtung des Reisenden nach § 651w Absatz 2 des Bürgerlichen Gesetzbu
 
 Dem Reisenden ist gemäß den in den Anlagen 14 bis 17 enthaltenen Mustern ein zutreffend ausgefülltes Formblatt zur Verfügung zu stellen, und zwar
 
-1. sofern der Vermittler verbundener Reiseleistungen ein Beförderer ist, mit dem der Reisende einen die Rückbeförderung umfassenden Beförderungsvertrag geschlossen hat: a)ein Formblatt gemäß dem Muster in Anlage 14, wenn die Vermittlung nach § 651w Absatz 1 Satz 1 Nummer 1 des Bürgerlichen Gesetzbuchs erfolgt,b)ein Formblatt gemäß dem Muster in Anlage 15, wenn die Vermittlung nach § 651w Absatz 1 Satz 1 Nummer 2 des Bürgerlichen Gesetzbuchs erfolgt, ein Formblatt gemäß dem Muster in Anlage 14, wenn die Vermittlung nach § 651w Absatz 1 Satz 1 Nummer 1 des Bürgerlichen Gesetzbuchs erfolgt, ein Formblatt gemäß dem Muster in Anlage 15, wenn die Vermittlung nach § 651w Absatz 1 Satz 1 Nummer 2 des Bürgerlichen Gesetzbuchs erfolgt,
+1. sofern der Vermittler verbundener Reiseleistungen ein Beförderer ist, mit dem der Reisende einen die Rückbeförderung umfassenden Beförderungsvertrag geschlossen hat:
 
-2. sofern es sich bei dem Vermittler verbundener Reiseleistungen nicht um einen Beförderer handelt, mit dem der Reisende einen die Rückbeförderung umfassenden Beförderungsvertrag geschlossen hat: a)ein Formblatt gemäß dem Muster in Anlage 16, wenn die Vermittlung nach § 651w Absatz 1 Satz 1 Nummer 1 des Bürgerlichen Gesetzbuchs erfolgt,b)ein Formblatt gemäß dem Muster in Anlage 17, wenn die Vermittlung nach § 651w Absatz 1 Satz 1 Nummer 2 des Bürgerlichen Gesetzbuchs erfolgt. ein Formblatt gemäß dem Muster in Anlage 16, wenn die Vermittlung nach § 651w Absatz 1 Satz 1 Nummer 1 des Bürgerlichen Gesetzbuchs erfolgt, ein Formblatt gemäß dem Muster in Anlage 17, wenn die Vermittlung nach § 651w Absatz 1 Satz 1 Nummer 2 des Bürgerlichen Gesetzbuchs erfolgt.
+a) ein Formblatt gemäß dem Muster in Anlage 14, wenn die Vermittlung nach § 651w Absatz 1 Satz 1 Nummer 1 des Bürgerlichen Gesetzbuchs erfolgt,
+
+b) ein Formblatt gemäß dem Muster in Anlage 15, wenn die Vermittlung nach § 651w Absatz 1 Satz 1 Nummer 2 des Bürgerlichen Gesetzbuchs erfolgt,
+
+2. sofern es sich bei dem Vermittler verbundener Reiseleistungen nicht um einen Beförderer handelt, mit dem der Reisende einen die Rückbeförderung umfassenden Beförderungsvertrag geschlossen hat:
+
+a) ein Formblatt gemäß dem Muster in Anlage 16, wenn die Vermittlung nach § 651w Absatz 1 Satz 1 Nummer 1 des Bürgerlichen Gesetzbuchs erfolgt,
+
+b) ein Formblatt gemäß dem Muster in Anlage 17, wenn die Vermittlung nach § 651w Absatz 1 Satz 1 Nummer 2 des Bürgerlichen Gesetzbuchs erfolgt.
+
+Erfolgt die Vermittlung verbundener Reiseleistungen in den Fällen von Satz 1 Nummer 1 und 2 Buchstabe b bei gleichzeitiger körperlicher Anwesenheit des Reisenden und des Vermittlers verbundener Reiseleistungen, hat der Vermittler verbundener Reiseleistungen abweichend von Satz 1 die in den betreffenden Formblättern enthaltenen Informationen in einer der Vermittlungssituation angepassten Weise zur Verfügung zu stellen. Entsprechendes gilt, wenn die Vermittlung verbundener Reiseleistungen weder bei gleichzeitiger körperlicher Anwesenheit des Reisenden und des Vermittlers verbundener Reiseleistungen noch online erfolgt.
 
 ## Art 252: Sicherungsschein; Mitteilungspflicht des Absicherers
 
@@ -3426,43 +3986,271 @@ Das Bundesamt für Justiz leitet Auskunftsersuchen der zuständigen Behörden zu
 
 (3) Sofern das Ersuchen innerhalb von 15 Arbeitstagen nach Eingang noch nicht abschließend beantwortet werden kann, erteilt das Bundesamt für Justiz der zentralen Kontaktstelle des anderen Staats innerhalb dieser Frist eine erste Antwort.
 
-### Anlage 1 — (zu Artikel 246a § 1 Absatz 2 Satz 2)
+### Anlage 1 — (zu Artikel 246a § 1 Absatz 2 Satz 2) Muster für die Widerrufsbelehrung bei außerhalb von Geschäftsräumen geschlossenen Verträgen und bei Fernabsatzverträgen mit Ausnahme von Verträgen über Finanzdienstleistungen
 
-### Anlage 2 — (zu Artikel 246a § 1 Absatz 2 Satz 1 Nummer 1 und § 2 Absatz 2 Nummer 2)
+(Fundstelle: BGBl. I 2013, S. 3663 – 3664; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-### Anlage 3 — (zu Artikel 246b § 2 Absatz 3 Satz 1) Muster für die Widerrufsbelehrung bei im Fernabsatz und außerhalb von Geschäftsräumen geschlossenen Verträgen über Finanzdienstleistungen mit Ausnahme von Verträgen über die Erbringung von Zahlungsdiensten und Immobiliarförderdarlehensverträgen
+Widerrufsbelehrung
 
-### Anlage 3a — (zu Artikel 246b § 2 Absatz 3 Satz 1)
+Widerrufsrecht
 
-### Anlage 3b — (zu Artikel 246b § 2 Absatz 3 Satz 1)
+Sie haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen.
+
+Die Widerrufsfrist beträgt vierzehn Tage ab dem Tag .
+
+Um Ihr Widerrufsrecht auszuüben, müssen Sie uns ( ) mittels einer eindeutigen Erklärung (z. B. ein mit der Post versandter Brief oder eine E-Mail) über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren. Sie können dafür das beigefügte Muster-Widerrufsformular verwenden, das jedoch nicht vorgeschrieben ist.
+
+Zur Wahrung der Widerrufsfrist reicht es aus, dass Sie die Mitteilung über die Ausübung des Widerrufsrechts vor Ablauf der Widerrufsfrist absenden.
+
+Folgen des Widerrufs
+
+Wenn Sie diesen Vertrag widerrufen, haben wir Ihnen alle Zahlungen, die wir von Ihnen erhalten haben, einschließlich der Lieferkosten (mit Ausnahme der zusätzlichen Kosten, die sich daraus ergeben, dass Sie eine andere Art der Lieferung als die von uns angebotene, günstigste Standardlieferung gewählt haben), unverzüglich und spätestens binnen vierzehn Tagen ab dem Tag zurückzuzahlen, an dem die Mitteilung über Ihren Widerruf dieses Vertrags bei uns eingegangen ist. Für diese Rückzahlung verwenden wir dasselbe Zahlungsmittel, das Sie bei der ursprünglichen Transaktion eingesetzt haben, es sei denn, mit Ihnen wurde ausdrücklich etwas anderes vereinbart; in keinem Fall werden Ihnen wegen dieser Rückzahlung Entgelte berechnet.
+
+Gestaltungshinweise:
+
+Fügen Sie einen der folgenden in Anführungszeichen gesetzten Textbausteine ein:
+
+a) im Falle eines Dienstleistungsvertrags oder eines Vertrags über die Lieferung von Wasser, Gas oder Strom, wenn sie nicht in einem begrenzten Volumen oder in einer bestimmten Menge zum Verkauf angeboten werden, von Fernwärme oder von digitalen Inhalten, die nicht auf einem körperlichen Datenträger geliefert werden: „des Vertragsabschlusses.“;
+
+b) im Falle eines Kaufvertrags: „, an dem Sie oder ein von Ihnen benannter Dritter, der nicht der Beförderer ist, die Waren in Besitz genommen haben bzw. hat.“;
+
+c) im Falle eines Vertrags über mehrere Waren, die der Verbraucher im Rahmen einer einheitlichen Bestellung bestellt hat und die getrennt geliefert werden: „, an dem Sie oder ein von Ihnen benannter Dritter, der nicht der Beförderer ist, die letzte Ware in Besitz genommen haben bzw. hat.“;
+
+d) im Falle eines Vertrags über die Lieferung einer Ware in mehreren Teilsendungen oder Stücken: „, an dem Sie oder ein von Ihnen benannter Dritter, der nicht der Beförderer ist, die letzte Teilsendung oder das letzte Stück in Besitz genommen haben bzw. hat.“;
+
+e) im Falle eines Vertrags zur regelmäßigen Lieferung von Waren über einen festgelegten Zeitraum hinweg: „, an dem Sie oder ein von Ihnen benannter Dritter, der nicht der Beförderer ist, die erste Ware in Besitz genommen haben bzw. hat.“
+
+Fügen Sie Ihren Namen, Ihre Anschrift, Ihre Telefonnummer und Ihre E-Mail-Adresse ein.
+
+Wenn Sie dazu verpflichtet sind, eine Funktion bereitzustellen, mit der der Verbraucher den online geschlossenen Vertrag widerrufen kann, fügen Sie Folgendes ein: „Sie können Ihr Widerrufsrecht auch online unter … [Internetadresse oder anderen geeigneten Hinweis darüber eingeben, wo die Widerrufsfunktion verfügbar ist] ausüben. Wenn Sie diese Online-Funktion nutzen, übermitteln wir Ihnen auf einem dauerhaften Datenträger (z. B. durch eine E-Mail) unverzüglich eine Eingangsbestätigung mit Informationen zum Inhalt der Widerrufserklärung sowie dem Datum und der Uhrzeit ihres Eingangs. “ Wenn Sie dem Verbraucher die Wahl einräumen, die Information über seinen Widerruf des Vertrags auf Ihrer Webseite elektronisch auszufüllen und zu übermitteln, fügen Sie Folgendes ein: „Sie können das Muster-Widerrufsformular oder eine andere eindeutige Erklärung auch auf unserer Webseite … [Internet-Adresse einfügen] elektronisch ausfüllen und übermitteln. Machen Sie von dieser Möglichkeit Gebrauch, so werden wir Ihnen unverzüglich (z. B. per E-Mail) eine Bestätigung über den Eingang eines solchen Widerrufs übermitteln. “
+
+Im Falle von Kaufverträgen, in denen Sie nicht angeboten haben, im Falle des Widerrufs die Waren selbst abzuholen, fügen Sie Folgendes ein: „Wir können die Rückzahlung verweigern, bis wir die Waren wieder zurückerhalten haben oder bis Sie den Nachweis erbracht haben, dass Sie die Waren zurückgesandt haben, je nachdem, welches der frühere Zeitpunkt ist.“
+
+Wenn der Verbraucher Waren im Zusammenhang mit dem Vertrag erhalten hat:
+
+a) Fügen Sie ein:
+
+– „Wir holen die Waren ab.“ oder
+
+– „Sie haben die Waren unverzüglich und in jedem Fall spätestens binnen vierzehn Tagen ab dem Tag, an dem Sie uns über den Widerruf dieses Vertrags unterrichten, an … uns oder an [hier sind gegebenenfalls der Name und die Anschrift der von Ihnen zur Entgegennahme der Waren ermächtigten Person einzufügen] zurückzusenden oder zu übergeben. Die Frist ist gewahrt, wenn Sie die Waren vor Ablauf der Frist von vierzehn Tagen absenden.“
+
+b) fügen Sie ein:
+
+– „Wir tragen die Kosten der Rücksendung der Waren.“;
+
+– „Sie tragen die unmittelbaren Kosten der Rücksendung der Waren.“;
+
+– Wenn Sie bei einem Fernabsatzvertrag nicht anbieten, die Kosten der Rücksendung der Waren zu tragen, und die Waren aufgrund ihrer Beschaffenheit nicht normal mit der Post zurückgesandt werden können: „Sie tragen die unmittelbaren Kosten der Rücksendung der Waren in Höhe von … EUR [Betrag einfügen].“, oder, wenn die Kosten vernünftigerweise nicht im Voraus berechnet werden können: „Sie tragen die unmittelbaren Kosten der Rücksendung der Waren. Die Kosten werden auf höchstens etwa … EUR [Betrag einfügen] geschätzt.“ oder
+
+– Wenn die Waren bei einem außerhalb von Geschäftsräumen geschlossenen Vertrag aufgrund ihrer Beschaffenheit nicht normal mit der Post zurückgesandt werden können und zum Zeitpunkt des Vertragsschlusses zur Wohnung des Verbrauchers gebracht worden sind: „Wir holen die Waren auf unsere Kosten ab.“ und
+
+c) fügen Sie ein: „Sie müssen für einen etwaigen Wertverlust der Waren nur aufkommen, wenn dieser Wertverlust auf einen zur Prüfung der Beschaffenheit, Eigenschaften und Funktionsweise der Waren nicht notwendigen Umgang mit ihnen zurückzuführen ist.“
+
+Im Falle eines Vertrags, der die Erbringung von Dienstleistungen oder die Lieferung von Wasser, Gas oder Strom, wenn sie nicht in einem begrenzten Volumen oder in einer bestimmten Menge zum Verkauf angeboten werden, oder von Fernwärme zum Gegenstand hat, fügen Sie Folgendes ein: „Haben Sie verlangt, dass die Dienstleistungen oder Lieferung von Wasser/Gas/Strom/Fernwärme [Unzutreffendes streichen] während der Widerrufsfrist beginnen soll, so haben Sie uns einen angemessenen Betrag zu zahlen, der dem Anteil der bis zu dem Zeitpunkt, zu dem Sie uns von der Ausübung des Widerrufsrechts hinsichtlich dieses Vertrags unterrichten, bereits erbrachten Dienstleistungen im Vergleich zum Gesamtumfang der im Vertrag vorgesehenen Dienstleistungen entspricht. “
+
+### Anlage 2 — (zu Artikel 246a § 1 Absatz 2 Satz 1 Nummer 1 und § 2 Absatz 2 Nummer 2) Muster für das Widerrufsformular
+
+(Fundstelle: BGBl. I 2013, S. 3665; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Muster-Widerrufsformular
+
+(Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück.)
+
+– An [hier ist der Name, die Anschrift und die E-Mail-Adresse des Unternehmers durch den Unternehmer einzufügen]: – Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über den Kauf der folgenden Waren (*)/die Erbringung der folgenden Dienstleistung (*) – Bestellt am (*)/erhalten am (*) – Name des/der Verbraucher(s) – Anschrift des/der Verbraucher(s) – Unterschrift des/der Verbraucher(s) (nur bei Mitteilung auf Papier) – Datum
+
+(*) Unzutreffendes streichen.
+
+### Anlage 3 — (weggefallen)
+
+### Anlage 3a — (weggefallen)
+
+### Anlage 3b — (weggefallen)
 
 ### Anlage 4 — (zu Artikel 247 § 2)
 
-1. Name und Kontaktangaben des Kreditgebers/Kreditvermittlers Kreditgeber Anschrift Telefon*) E-Mail*) Fax*) Internet-Adresse*)[Name] [Ladungsfähige Anschrift für Kontakte des Verbrauchers](falls zutreffend) Kreditvermittler Anschrift Telefon*) E-Mail*) Fax*) Internet-Adresse*) [Name] [Anschrift für Kontakte mit dem Verbraucher]-----*) Freiwillige Angaben des Kreditgebers In allen Fällen, in denen „falls zutreffend“ angegeben ist, muss der Kreditgeber das betreffende Kästchen ausfüllen, wenn die Information für den Kreditvertrag relevant ist, oder die betreffende Information bzw. die gesamte Zeile streichen, wenn die Information für die in Frage kommende Kreditart nicht relevant ist. Die Vermerke in eckigen Klammern dienen zur Erläuterung und sind durch die entsprechenden Angaben zu ersetzen.
+(Fundstelle: BGBl. 2026 I Nr. 139, S. 39 – 43)
 
-2. Beschreibung der wesentlichen Merkmale des Kredits KreditartGesamtkreditbetrag Obergrenze oder Summe aller Beträge, die aufgrund des Kreditvertrags zur Verfügung gestellt wirdBedingungen für die Inanspruchnahme Gemeint ist, wie und wann Sie das Geld erhaltenLaufzeit des KreditvertragsTeilzahlungen und gegebenenfalls Reihenfolge, in der die Teilzahlungen angerechnet werdenSie müssen folgende Zahlungen leisten: [Betrag, Anzahl und Periodizität der vom Verbraucher zu leistenden Zahlungen] Zinsen und/oder Kosten sind wie folgt zu entrichten:Von Ihnen zu zahlender Gesamtbetrag Betrag des geliehenen Kapitals zuzüglich Zinsen und etwaiger Kosten im Zusammenhang mit Ihrem Kredit[Summe des Gesamtkreditbetrags und der Gesamtkosten des Kredits](falls zutreffend) Der Kredit wird in Form eines Zahlungsaufschubs für eine Ware oder Dienstleistung gewährt oder ist mit der Lieferung bestimmter Waren oder der Erbringung einer Dienstleistung verbunden. Bezeichnung der Ware oder Dienstleistung Barzahlungspreis(falls zutreffend) Verlangte Sicherheiten Beschreibung der von Ihnen im Zusammenhang mit dem Kreditvertrag zu stellenden Sicherheiten [Art der Sicherheiten](falls zutreffend) Zahlungen dienen nicht der unmittelbaren Kapitaltilgung
+Formular „Europäische Standardinformationen für Verbraucherkredite“
 
-3. Kreditkosten Sollzinssatz oder gegebenenfalls die verschiedenen Sollzinssätze, die für den Kreditvertrag gelten[% – gebunden oder – veränderlich (mit dem Index oder Referenzzinssatz für den anfänglichen Sollzinssatz) – Zeiträume]Effektiver Jahreszins Gesamtkosten ausgedrückt als jährlicher Prozentsatz des Gesamtkreditbetrags Diese Angabe hilft Ihnen dabei, unterschiedliche Angebote zu vergleichen.[% Repräsentatives Beispiel unter Angabe sämtlicher in die Berechnung des Jahreszinses einfließender Annahmen]Ist – der Abschluss einer Kreditversicherung oder – die Inanspruchnahme einer anderen mit dem Kreditvertrag zusammenhängenden Nebenleistung zwingende Voraussetzung dafür, dass der Kredit überhaupt oder nach den vorgesehenen Vertragsbedingungen gewährt wird? Falls der Kreditgeber die Kosten dieser Dienstleistungen nicht kennt, sind sie nicht im effektiven Jahreszins enthalten. Ja/Nein [Falls ja, Art der Versicherung:] Ja/Nein [Falls ja, Art der Nebenleistung:]Kosten im Zusammenhang mit dem Kredit(falls zutreffend) Die Führung eines oder mehrerer Konten ist für die Buchung der Zahlungsvorgänge und der in Anspruch genommenen Kreditbeträge erforderlich.(falls zutreffend) Höhe der Kosten für die Verwendung eines bestimmten Zahlungsmittels (z. B. einer Kreditkarte)(falls zutreffend) Sonstige Kosten im Zusammenhang mit dem Kreditvertrag(falls zutreffend) Bedingungen, unter denen die vorstehend genannten Kosten im Zusammenhang mit dem Kreditvertrag geändert werden können(falls zutreffend) Verpflichtung zur Zahlung von NotarkostenKosten bei Zahlungsverzug Ausbleibende Zahlungen können schwer wiegende Folgen für Sie haben (z. B. Zwangsverkauf) und die Erlangung eines Kredits erschweren. Bei Zahlungsverzug wird Ihnen [… (anwendbarer Zinssatz und Regelungen für seine Anpassung sowie gegebenenfalls Verzugskosten)] berechnet.
+Wesentliche Angaben
 
-4. Andere wichtige rechtliche Aspekte Widerrufsrecht Sie haben das Recht, innerhalb von 14 Kalendertagen den Kreditvertrag zu widerrufen.Ja/NeinVorzeitige Rückzahlung Sie haben das Recht, den Kredit jederzeit ganz oder teilweise vorzeitig zurückzuzahlen. (falls zutreffend) Dem Kreditgeber steht bei vorzeitiger Rückzahlung eine Entschädigung zu [Festlegung der Entschädigung (Berechnungsmethode) gemäß § 502 BGB]Datenbankabfrage Der Kreditgeber muss Sie unverzüglich und unentgeltlich über das Ergebnis einer Datenbankabfrage unterrichten, wenn ein Kreditantrag aufgrund einer solchen Abfrage abgelehnt wird. Dies gilt nicht, wenn eine entsprechende Unterrichtung durch die Rechtsvorschriften der Europäischen Union untersagt ist oder den Zielen der öffentlichen Ordnung oder Sicherheit zuwiderläuft.Recht auf einen Kreditvertragsentwurf Sie haben das Recht, auf Verlangen unentgeltlich eine Kopie des Kreditvertragsentwurfs zu erhalten. Diese Bestimmung gilt nicht, wenn der Kreditgeber zum Zeitpunkt der Beantragung nicht zum Abschluss eines Kreditvertrags mit Ihnen bereit ist.(falls zutreffend) Zeitraum, während dessen der Kreditgeber an die vorvertraglichen Informationen gebunden ist Diese Informationen gelten vom … bis … (falls zutreffend)
+Teil I [immer auf der ersten Seite des Formulars]
 
-5. Zusätzliche Informationen beim Fernabsatz von Finanzdienstleistungen a) zum Kreditgeber(falls zutreffend) Vertreter des Kreditgebers in dem Mitgliedstaat, in dem Sie Ihren Wohnsitz haben Anschrift Telefon*) E-Mail*) Fax*) Internet-Adresse*) *) Freiwillige Angaben des Kreditgebers [Name] [Ladungsfähige Anschrift für Kontakte des Verbrauchers](falls zutreffend) Eintrag im Handelsregister [Handelsregister, in das der Kreditgeber eingetragen ist, und seine Handelsregisternummer oder eine gleichwertige in diesem Register verwendete Kennung](falls zutreffend) Zuständige Aufsichtsbehördeb) zum Kreditvertrag(falls zutreffend) Ausübung des Widerrufsrechts [Praktische Hinweise zur Ausübung des Widerrufsrechts, darunter Widerrufsfrist, Angabe der Anschrift, an die die Widerruferklärung zu senden ist, sowie Folgen bei Nichtausübung dieses Rechts](falls zutreffend) Recht, das der Kreditgeber der Aufnahme von Beziehungen zu Ihnen vor Abschluss des Kreditvertrags zugrunde legt(falls zutreffend) Klauseln über das auf den Kreditvertrag anwendbare Recht und/oder das zuständige Gericht [Entsprechende Klauseln hier wiedergeben](falls zutreffend) Wahl der SpracheDie Informationen und Vertragsbedingungen werden in [Angabe der Sprache] vorgelegt. Mit Ihrer Zustimmung werden wir während der Laufzeit des Kreditvertrags in [Angabe der Sprache(n)] mit Ihnen Kontakt halten.c) zu den RechtsmittelnVerfügbarkeit außergerichtlicher Beschwerde- und Rechtsbehelfsverfahren und Zugang dazu[Angabe, ob der Verbraucher, der Vertragspartei eines Fernabsatzvertrags ist, Zugang zu einem außergerichtlichen Beschwerde- und Rechtsbehelfsverfahren hat, und gegebenenfalls die Voraussetzungen für diesen Zugang]
+| Kreditgeber Falls zutreffend Kreditvermittler | [Name] [Name] |
+| --- | --- |
+| Gesamtkreditbetrag Dies ist die Obergrenze oder Gesamtsumme, die im Rahmen des Kreditvertrags zur Verfügung gestellt wird. |  |
+| Laufzeit des Kreditvertrags |  |
+| Sollzinssatz oder gegebenenfalls die verschiedenen Sollzinssätze, die für den Kreditvertrag gelten | [% – fest oder – variabel, – Zeiträume] |
+| Effektiver Jahreszins Dies sind die Gesamtkosten, ausgedrückt als jährlicher Prozentsatz des Gesamtkreditbetrags. Der effektive Jahreszins soll Ihnen dabei helfen, mehrere Angebote zu vergleichen. |  |
+| Gesamtbetrag, den Sie zu zahlen haben Dies ist der Betrag des zur Verfügung gestellten Kapitals zuzüglich Zinsen und etwaiger Kosten im Zusammenhang mit Ihrem Kredit. | [Summe des Gesamtkreditbetrags und der Gesamtkosten des Kredits für den Verbraucher] |
+| Falls zutreffend Der Kredit wird in Form eines Zahlungsaufschubs für bestimmte Waren oder bestimmte Dienstleistungen gewährt oder ist mit der Lieferung bestimmter Waren oder der Erbringung bestimmter Dienstleistungen verbunden. Bezeichnung der Ware/Dienstleistung Barzahlungspreis |  |
+| Kosten bei Zahlungsverzug | Bei Zahlungsverzug wird Ihnen [... (anwendbarer Zinssatz und Regelungen für seine Anpassung sowie gegebenenfalls Verzugskosten)] berechnet. |
+
+__________
+
+Teil II [Falls die folgenden Elemente nicht auf einer Seite deutlich sichtbar dargestellt werden können, werden sie im ersten Teil des Formulars auf der zweiten Seite dargestellt]:
+
+| Raten und gegebenenfalls Reihenfolge, in der die Raten angerechnet werden | Sie müssen folgende Zahlungen leisten: [Betrag, Anzahl und Periodizität der vom Verbraucher zu leistenden Zahlungen] Zinsen und/oder Gebühren sind wie folgt zu entrichten: |
+| --- | --- |
+| Warnhinweis zu den Folgen ausbleibender oder verspäteter Zahlungen Ausbleibende oder verspätete Zahlungen können schwerwiegende Folgen für Sie haben (zum Beispiel Zwangsverkauf) und es Ihnen erschweren, in Zukunft Kredite zu erhalten. |  |
+| Widerrufsrecht Sie haben das Recht, den Kreditvertrag innerhalb von 14 Kalendertagen zu widerrufen. | Ja/Nein |
+| Vorzeitige Rückzahlung Sie haben das Recht, den Kredit jederzeit ganz oder teilweise vorzeitig zurückzuzahlen. Falls zutreffend Dem Kreditgeber steht bei vorzeitiger Rückzahlung eine Entschädigung zu. | Ja |
+| Kreditgeber Anschrift Telefon E-Mail Website |  |
+| Falls zutreffend Kreditvermittler Anschrift Telefon E-Mail Website |  |
+
+__________
+
+Zusätzliche Informationen zum Kreditvertrag
+
+1. Beschreibung der wesentlichen Merkmale des Kreditprodukts
+
+| Kreditart |  |
+| --- | --- |
+| Bedingungen für die Inanspruchnahme Hier ist beschrieben, wie und wann Sie das Geld erhalten. Falls zutreffend Andere Mechanismen für die Inanspruchnahme des Vertrags zu der betreffenden Kreditart können zu einem höheren effektiven Jahreszins führen. | [Sofern der Kreditvertrag verschiedene Arten der Inanspruchnahme mit unterschiedlichen Kosten oder Sollzinssätzen vorsieht und der Kreditgeber die Annahme nach Nummer 2 Buchstabe b der Anlage zu § 16 der Preisangabenverordnung zugrunde legt, ist ein Hinweis darauf aufzunehmen, dass andere Mechanismen der Inanspruchnahme bei einem Vertrag zu der betreffenden Kreditart zu einem höheren effektiven Jahreszins führen können] |
+| Falls zutreffend Verlangte Sicherheiten Hier sind die von Ihnen im Zusammenhang mit dem Kreditvertrag zu stellenden Sicherheiten beschrieben. | [Art der Sicherheiten] |
+| Falls zutreffend Zahlungen dienen nicht der unmittelbaren Kapitaltilgung. |  |
+| Falls zutreffend Der Preis wurde auf der Grundlage einer automatisierten Entscheidungsfindung personalisiert. |  |
+
+2. Kreditkosten
+
+| Falls zutreffend Die verschiedenen Sollzinssätze, die für den Kreditvertrag gelten | [% – fest oder – variabel (mit dem Index oder Referenzzinssatz für den anfänglichen Sollzinssatz), – Zeiträume, – Bedingungen für die Anwendung jedes Sollzinssatzes, – Zeiträume, Bedingungen und Art und Weise der Anpassung jedes Sollzinssatzes] |
+| --- | --- |
+| Repräsentatives Beispiel zur Veranschaulichung des effektiven Jahreszinses und des vom Verbraucher zu zahlenden Gesamtbetrags | [% Repräsentatives Beispiel unter Angabe sämtlicher in die Berechnung des effektiven Jahreszinses einfließender Annahmen] |
+| Ist es für den Erhalt des Kredits oder für den Erhalt des Kredits zu den vorgegebenen Vertragsbedingungen zwingend erforderlich, Folgendes abzuschließen: |  |
+| – eine Kreditversicherung oder – einen anderen Vertrag über eine Nebenleistung? Falls der Kreditgeber die Kosten dieser Dienstleistungen nicht kennt, sind sie nicht im effektiven Jahreszins enthalten. | Ja/Nein [falls ja, Art der Versicherung:] Ja/Nein [falls ja, Art der Nebenleistung:] |
+
+Damit verbundene Kosten
+
+| Falls zutreffend Entgelte für die Führung eines oder mehrerer Konten, die für die Buchung der Zahlungsvorgänge und der in Anspruch genommenen Kreditbeträge erforderlich sind |  |
+| --- | --- |
+| Falls zutreffend Höhe der Kosten für die Verwendung eines bestimmten Zahlungsmittels (zum Beispiel einer Kreditkarte) |  |
+| Falls zutreffend Aus dem Kreditvertrag entstehende sonstige Kosten |  |
+| Falls zutreffend Bedingungen, unter denen die oben genannten Kosten im Zusammenhang mit dem Kreditvertrag geändert werden können |  |
+| Falls zutreffend Verpflichtung zur Zahlung von Notargebühren |  |
+
+3. Andere wichtige rechtliche Aspekte
+
+| Falls zutreffend Dem Kreditgeber steht bei vorzeitiger Rückzahlung eine Entschädigung zu. | [Festlegung der Entschädigung (Berechnungsmethode) gemäß § 502 des Bürgerlichen Gesetzbuchs] |
+| --- | --- |
+| Datenbankabfrage Der Kreditgeber muss Sie unverzüglich und unentgeltlich über das Ergebnis einer Datenbankabfrage unterrichten, wenn ein Kreditantrag aufgrund einer solchen Abfrage abgelehnt wird. |  |
+| Recht auf einen Kreditvertragsentwurf Sie haben das Recht, auf Verlangen unentgeltlich eine Kopie des Kreditvertragsentwurfs zu erhalten. Diese Bestimmung gilt, wenn der Kreditgeber zum Zeitpunkt Ihres Antrags zum Abschluss eines Kreditvertrags mit Ihnen bereit ist. |  |
+| Falls zutreffend Zeitraum, während dessen der Kreditgeber an die vorvertraglichen Informationen gebunden ist | Die Angaben in diesem Formular gelten vom [...] bis zum [...]. |
+| Zu den Rechtsbehelfen Sie haben das Recht auf Zugang zu einem außergerichtlichen Beschwerde- und Rechtsbehelfsverfahren. | [Das außergerichtliche Beschwerde- und Rechtsbehelfsverfahren für den Verbraucher und wie er es in Anspruch nehmen kann] |
+| Warnhinweis zu den rechtlichen und finanziellen Folgen der Nichteinhaltung Die Nichteinhaltung der mit dem Kreditvertrag verbundenen Verpflichtungen, bei der es sich nicht um verspätete oder nicht geleistete Zahlungen handelt, könnte schwerwiegende Folgen für Sie haben. |  |
+| Tilgungsplan | [Tilgungsplan mit allen vom Verbraucher während der Laufzeit des Kreditvertrags zu leistenden Zahlungen und Rückzahlungen, einschließlich der Zahlungen für Nebenleistungen] |
+
+Falls zutreffend
+
+4. Zusätzliche Informationen beim Fernabsatz von Finanzdienstleistungen
+
+| a) Zum Kreditgeber |  |
+| --- | --- |
+| Falls zutreffend Vertreter des Kreditgebers in dem Mitgliedstaat, in dem Sie Ihren Wohnsitz haben Anschrift Telefon E-Mail Website | [Name] [Anschrift, an die sich der Verbraucher wenden kann] |
+| Falls zutreffend Eintrag im Handelsregister | [Handelsregister, in das der Kreditgeber eingetragen ist, und seine Handelsregisternummer oder eine gleichwertige in diesem Register verwendete Kennung] |
+| Falls zutreffend Aufsichtsbehörde |  |
+| b) Zum Kreditvertrag |  |
+| Falls zutreffend Ausübung des Widerrufsrechts | [Praktische Hinweise zur Ausübung des Widerrufsrechts, darunter Widerrufsfrist, Angabe der Anschrift, an die die Mitteilung über den Widerruf zu senden ist, sowie Folgen bei Nichtausübung des Widerrufsrechts] |
+| Falls zutreffend Recht, das der Kreditgeber der Aufnahme von Beziehungen zu Ihnen vor Abschluss des Kreditvertrags zugrunde legt |  |
+| Falls zutreffend Klauseln über das auf den Kreditvertrag anwendbare Recht und/oder die zuständige Gerichtsbarkeit | [entsprechende Klausel hier wiedergeben] |
+| Falls zutreffend Sprachenregelung | Die Informationen und Vertragsbedingungen werden auf [Angabe der Sprache] vorgelegt. Mit Ihrer Zustimmung werden wir während der Laufzeit des Kreditvertrags auf [Angabe der Sprache(n)] mit Ihnen kommunizieren. |
+
+__________
+
+In allen Fällen, in denen „Falls zutreffend“ angegeben ist, muss der Kreditgeber das betreffende Feld ausfüllen, wenn die Information für die Kreditart relevant ist, oder die Information beziehungsweise die gesamte Zeile streichen, wenn die Information für die betreffende Kreditart nicht relevant ist. Die kursiv gedruckten Erläuterungen sollten dem Verbraucher helfen, die Zahlen besser zu verstehen. Die Vermerke in eckigen Klammern enthalten Erläuterungen für den Kreditgeber oder den Kreditvermittler und sind durch die entsprechenden Informationen zu ersetzen.
+
+Diese Angabe ist freiwillig.
+
+Freiwillige Angabe des Kreditgebers.
 
 ### Anlage 5 — (zu Artikel 247 § 2)
 
-1. Name und Kontaktangaben des Kreditgebers/Kreditvermittlers Kreditgeber Anschrift Telefon*) E-Mail*) Fax*) Internet-Adresse*)[Name] [Ladungsfähige Anschrift für Kontakte des Verbrauchers](falls zutreffend) Kreditvermittler Anschrift Telefon*) E-Mail*) Fax*) Internet-Adresse*) [Name] [Ladungsfähige Anschrift für Kontakte des Verbrauchers]-----*) Freiwillige Angaben des Kreditgebers In allen Fällen, in denen „falls zutreffend" angegeben ist, muss der Kreditgeber das betreffende Kästchen ausfüllen, wenn die Information für den Kreditvertrag relevant ist, oder die betreffende Information bzw. die gesamte Zeile streichen, wenn die Information für die in Frage kommende Kreditart nicht relevant ist. Die Vermerke in eckigen Klammern dienen zur Erläuterung und sind durch die entsprechenden Angaben zu ersetzen.
+(Fundstelle: BGBl. 2026 I Nr. 139, S. 44 – 47)
 
-2. Beschreibung der wesentlichen Merkmale des Kredits KreditartGesamtkreditbetrag Obergrenze oder Summe aller Beträge, die aufgrund des Kreditvertrags zur Verfügung gestellt wirdLaufzeit des Kreditvertrags(falls zutreffend) Sie können jederzeit zur Rückzahlung des gesamten Kreditbetrags aufgefordert werden.
+Formular „Europäische Informationen für Verbraucherkredite“
 
-3. Kreditkosten Sollzinssatz oder gegebenenfalls die verschiedenen Sollzinssätze, die für den Kreditvertrag gelten[% – gebunden oder – veränderlich (mit dem Index oder Referenzzinssatz für den anfänglichen Sollzinssatz)](falls zutreffend) Effektiver Jahreszins*) Gesamtkosten ausgedrückt als jährlicher Prozentsatz des Gesamtkreditbetrags Diese Angabe hilft Ihnen dabei, unterschiedliche Angebote zu vergleichen.[%. Repräsentatives Beispiel unter Angabe sämtlicher in die Berechnung des Jahreszinses einfließender Annahmen](falls zutreffend) Kosten (falls zutreffend) Bedingungen, unter denen diese Kosten geändert werden können[Sämtliche vom Zeitpunkt des Vertragsabschlusses des Kreditvertrags an zu zahlende Kosten]Kosten bei ZahlungsverzugBei Zahlungsverzug wird Ihnen [… (anwendbarer Zinssatz und Regelungen für seine Anpassung sowie gegebenenfalls Verzugskosten)] berechnet.-----*) Bei Überziehungsmöglichkeiten nach § 504 Abs. 2 des Bürgerlichen Gesetzbuchs, bei denen der Kredit jederzeit vom Kreditgeber gekündigt werden kann oder binnen drei Monaten zurückgezahlt werden muss, muss der effektive Jahreszins nicht angegeben werden, wenn der Kreditgeber außer den Sollzinsen keine weiteren Kosten verlangt.
+Umschuldungen (§ 491 Absatz 5 des Bürgerlichen Gesetzbuchs)
 
-4. Andere wichtige rechtliche Aspekte Beendigung des Kreditvertrags[Bedingungen und Verfahren zur Beendigung des Kreditvertrags]Datenbankabfrage Der Kreditgeber muss Sie unverzüglich und unentgeltlich über das Ergebnis einer Datenbankabfrage unterrichten, wenn ein Kreditantrag aufgrund einer solchen Abfrage abgelehnt wird. Dies gilt nicht, wenn eine entsprechende Unterrichtung durch die Rechtsvorschriften der Europäischen Union untersagt ist oder den Zielen der öffentlichen Ordnung oder Sicherheit zuwiderläuft.(falls zutreffend) Zeitraum, während dessen der Kreditgeber an die vorvertraglichen Informationen gebunden istDiese Informationen gelten vom … bis … (falls zutreffend)
+Wesentliche Angaben
 
-5. Zusätzliche Informationen, die zu liefern sind, wenn die vorvertraglichen Informationen einen Verbraucherkredit für eine Umschuldung betreffen Teilzahlungen und gegebenenfalls Reihenfolge, in der die Teilzahlungen angerechnet werdenSie müssen folgende Zahlungen leisten: [Repräsentatives Beispiel für einen Ratenzahlungsplan unter Angabe des Betrags, der Anzahl und der Periodizität der vom Verbraucher zu leistenden Zahlungen]Von Ihnen zu zahlender GesamtbetragVorzeitige Rückzahlung Sie haben das Recht, den Kredit jederzeit ganz oder teilweise vorzeitig zurückzuzahlen. (falls zutreffend) Dem Kreditgeber steht bei vorzeitiger Rückzahlung eine Entschädigung zu. [Festlegung der Entschädigung (Berechnungsmethode) gemäß § 502 BGB]
+Teil I [immer auf der ersten Seite des Formulars]:
 
-6. Zusätzlich zu gebende Informationen beim Fernabsatz von Finanzdienstleistungen a) zum Kreditgeber(falls zutreffend) Vertreter des Kreditgebers in dem Mitgliedstaat, in dem Sie Ihren Wohnsitz haben Anschrift Telefon*) E-Mail*) Fax*) Internet-Adresse*) *) Freiwillige Angaben des Kreditgebers.[Name][Ladungsfähige Anschrift für Kontakte des Verbrauchers](falls zutreffend) Eintrag im Handelsregister [Handelsregister, in das der Kreditgeber eingetragen ist, und seine Handelsregisternummer oder eine gleichwertige in diesem Register verwendete Kennung](falls zutreffend) zuständige Aufsichtsbehördeb) zum KreditvertragWiderrufsrecht Sie haben das Recht, innerhalb von 14 Kalendertagen den Kreditvertrag zu widerrufen. (falls zutreffend) Ausübung des WiderrufsrechtsJa/Nein [Praktische Hinweise zur Ausübung des Widerrufsrechts, u. a. Anschrift, an die die Widerrufserklärung zu senden ist, sowie Folgen bei Nichtausübung dieses Rechts](falls zutreffend) Recht, das der Kreditgeber der Aufnahme von Beziehungen zu Ihnen vor Abschluss des Kreditvertrags zugrunde legt(falls zutreffend) Klauseln über das auf den Kreditvertrag anwendbare Recht und/oder das zuständige Gericht [Entsprechende Klauseln hier wiedergeben](falls zutreffend) Wahl der Sprache Die Informationen und Vertragsbedingungen werden in [Angabe der Sprache] vorgelegt. Mit Ihrer Zustimmung werden wir während der Laufzeit des Kreditvertrags in [Angabe der Sprache(n)] mit Ihnen Kontakt halten.c) zu den RechtsmittelnVerfügbarkeit außergerichtlicher Beschwerde- und Rechtsbehelfsverfahren und Zugang zu ihnen[Angabe, ob der Verbraucher, der Vertragspartei eines Fernabsatzvertrags ist, Zugang zu einem außergerichtlichen Beschwerde- und Rechtsbehelfsverfahren hat, und gegebenenfalls die Voraussetzungen für diesen Zugang]
+| Kreditgeber Falls zutreffend Kreditvermittler | [Name] [Name] |
+| --- | --- |
+| Gesamtkreditbetrag Dies ist die Obergrenze oder Gesamtsumme, die im Rahmen des Kreditvertrags zur Verfügung gestellt wird. |  |
+| Laufzeit des Kreditvertrags |  |
+| Sollzinssatz oder gegebenenfalls die verschiedenen Sollzinssätze, die für den Kreditvertrag gelten | [% – fest oder – variabel, – Zeiträume] |
+| Effektiver Jahreszins Dies sind die Gesamtkosten, ausgedrückt als jährlicher Prozentsatz des Gesamtkreditbetrags. Der effektive Jahreszins soll Ihnen dabei helfen, mehrere Angebote zu vergleichen. |  |
+| Gesamtbetrag, den Sie zu zahlen haben Dies ist der Betrag des zur Verfügung gestellten Kapitals zuzüglich Zinsen und etwaiger Kosten im Zusammenhang mit Ihrem Kredit. | [Summe des Gesamtkreditbetrags und der Gesamtkosten des Kredits für den Verbraucher] |
+| Falls zutreffend Der Kredit wird in Form eines Zahlungsaufschubs für bestimmte Waren oder bestimmte Dienstleistungen gewährt oder ist mit der Lieferung bestimmter Waren oder der Erbringung bestimmter Dienstleistungen verbunden. Bezeichnung der Ware/Dienstleistung Barzahlungspreis |  |
+| Kosten bei Zahlungsverzug | Bei Zahlungsverzug wird Ihnen [... (anwendbarer Zinssatz und Regelungen für seine Anpassung sowie gegebenenfalls Verzugskosten)] berechnet. |
 
-### Anlage 6 — (zu Artikel 247 § 1 Absatz 2)
+__________
+
+Teil II [Falls die folgenden Elemente nicht auf einer Seite deutlich sichtbar dargestellt werden können, werden sie im ersten Teil des Formulars auf der zweiten Seite dargestellt]:
+
+| Raten und gegebenenfalls Reihenfolge, in der die Raten angerechnet werden | Sie müssen folgende Zahlungen leisten: [Betrag, Anzahl und Periodizität der vom Verbraucher zu leistenden Zahlungen] Zinsen und/oder Gebühren sind wie folgt zu entrichten: |
+| --- | --- |
+| Warnhinweis zu den Folgen ausbleibender oder verspäteter Zahlungen Ausbleibende oder verspätete Zahlungen können schwerwiegende Folgen für Sie haben (zum Beispiel Zwangsverkauf) und es Ihnen erschweren, in Zukunft Kredite zu erhalten. |  |
+| Widerrufsrecht | Ja/Nein |
+| Vorzeitige Rückzahlung Sie haben das Recht, den Kredit jederzeit ganz oder teilweise vorzeitig zurückzuzahlen. Falls zutreffend Dem Kreditgeber steht bei vorzeitiger Rückzahlung eine Entschädigung zu. |  |
+| Kreditgeber Anschrift Telefon E-Mail Website |  |
+| Falls zutreffend Kreditvermittler Anschrift Telefon E-Mail Website |  |
+
+__________
+
+Zusätzliche Informationen zum Kreditvertrag
+
+1. Beschreibung der wesentlichen Merkmale des Kreditprodukts
+
+| Kreditart |  |
+| --- | --- |
+| Falls zutreffend Hinweis, dass der Verbraucher jederzeit zur Rückzahlung des gesamten Kreditbetrags aufgefordert werden kann. |  |
+| Falls zutreffend Der Preis wurde auf der Grundlage einer automatisierten Entscheidungsfindung personalisiert. |  |
+
+2. Kreditkosten
+
+| Falls zutreffend Die verschiedenen Sollzinssätze, die für den Kreditvertrag gelten | [% – fest oder – variabel (mit dem Index oder Referenzzinssatz für den anfänglichen Sollzinssatz), – Zeiträume, – Bedingungen für die Anwendung jedes Sollzinssatzes] |
+| --- | --- |
+| Repräsentatives Beispiel zur Veranschaulichung des effektiven Jahreszinses und des vom Verbraucher zu zahlenden Gesamtbetrags | [% Repräsentatives Beispiel unter Angabe sämtlicher in die Berechnung des effektiven Jahreszinses einfließender Annahmen] |
+| Falls zutreffend Kosten Falls zutreffend Bedingungen, unter denen diese Kosten geändert werden können | [Sämtliche vom Zeitpunkt des Abschlusses des Kreditvertrags an zu zahlende Kosten] |
+
+3. Andere wichtige rechtliche Aspekte
+
+| Beendigung des Kreditvertrags | [Bedingungen und Verfahren zur Beendigung des Kreditvertrags] |
+| --- | --- |
+| Falls zutreffend Dem Kreditgeber steht bei vorzeitiger Rückzahlung eine Entschädigung zu. | [Festlegung der Entschädigung (Berechnungsmethode) gemäß § 502 des Bürgerlichen Gesetzbuchs] |
+| Datenbankabfrage Der Kreditgeber muss Sie unverzüglich und unentgeltlich über das Ergebnis einer Datenbankabfrage unterrichten, wenn ein Kreditantrag aufgrund einer solchen Abfrage abgelehnt wird. |  |
+| Falls zutreffend Zeitraum, während dessen der Kreditgeber an die vorvertraglichen Informationen gebunden ist. | Diese Angaben in diesem Formular gelten vom [...] bis zum [...]. |
+| Zu den Rechtsbehelfen Sie haben das Recht auf Zugang zu einem außergerichtlichen Beschwerde- und Rechtsbehelfsverfahren. | [Das außergerichtliche Beschwerde- und Rechtsbehelfsverfahren für den Verbraucher und wie er es in Anspruch nehmen kann] |
+| Warnhinweis zu den rechtlichen und finanziellen Folgen der Nichteinhaltung Die Nichteinhaltung der mit dem Kreditvertrag verbundenen Verpflichtungen, bei der es sich nicht um verspätete oder nicht geleistete Zahlungen handelt, könnte schwerwiegende Folgen für Sie haben. |  |
+| Tilgungsplan | [Tilgungsplan mit allen vom Verbraucher während der Laufzeit des Vertrags zu leistenden Zahlungen und Rückzahlungen, einschließlich der Zahlungen für Nebenleistungen] |
+
+Falls zutreffend
+
+4. Zusätzliche Informationen beim Fernabsatz von Finanzdienstleistungen
+
+| a) Zum Kreditgeber |  |
+| --- | --- |
+| Falls zutreffend Vertreter des Kreditgebers in dem Mitgliedstaat, in dem Sie Ihren Wohnsitz haben Anschrift Telefon E-Mail Website | [Name] [Anschrift, an die sich der Verbraucher wenden kann] |
+| Falls zutreffend Eintrag im Handelsregister | [Handelsregister, in das der Kreditgeber eingetragen ist, und seine Handelsregisternummer oder eine gleichwertige in diesem Register verwendete Kennung] |
+| Falls zutreffend Aufsichtsbehörde |  |
+| b) Zum Kreditvertrag |  |
+| Falls zutreffend Ausübung des Widerrufsrechts | [Praktische Hinweise zur Ausübung des Widerrufsrechts, darunter Widerrufsfrist, Angabe der Anschrift, an die die Mitteilung über den Widerruf zu senden ist, sowie Folgen bei Nichtausübung des Widerrufsrechts] |
+| Falls zutreffend Recht, das der Kreditgeber der Aufnahme von Beziehungen zu Ihnen vor Abschluss des Kreditvertrags zugrunde legt |  |
+| Falls zutreffend Klauseln über das auf den Kreditvertrag anwendbare Recht und/oder die zuständige Gerichtsbarkeit | [entsprechende Klausel hier wiedergeben] |
+| Falls zutreffend Sprachenregelung | Die Informationen und Vertragsbedingungen werden auf [Angabe der Sprache] vorgelegt. Mit Ihrer Zustimmung werden wir während der Laufzeit des Kreditvertrags auf [Angabe der Sprache(n)] mit Ihnen kommunizieren. |
+
+In allen Fällen, in denen „Falls zutreffend“ angegeben ist, muss der Kreditgeber das betreffende Feld ausfüllen, wenn die Information für die Kreditart relevant ist, oder die Information beziehungsweise die gesamte Zeile streichen, wenn die Information für die betreffende Kreditart nicht relevant ist. Die kursiv gedruckten Erläuterungen sollten dem Verbraucher helfen, die Zahlen besser zu verstehen. Die Vermerke in eckigen Klammern enthalten Erläuterungen für den Kreditgeber oder den Kreditvermittler und sind durch die entsprechenden Informationen zu ersetzen.
+
+Diese Angabe ist freiwillig.
+
+Freiwillige Angabe des Kreditgebers.
+
+### Anlage 6 — (zu Artikel 247 § 1 Absatz 2) Europäisches Standardisiertes Merkblatt (ESIS-Merkblatt)
+
+(Fundstelle: BGBl. I 2016, S. 420 - 429; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Teil A
 
 Das folgende Muster ist im selben Wortlaut in das ESIS-Merkblatt zu übernehmen. Text in eckigen Klammern ist durch die entsprechende Angabe zu ersetzen. Hinweise für den Kreditgeber oder gegebenenfalls den Kreditvermittler zum Ausfüllen des ESIS-Merkblatts finden sich in Teil B.
 
@@ -3470,19 +4258,91 @@ Bei Angaben, denen der Text „falls zutreffend“ vorangestellt ist, hat der Kr
 
 Die nachstehenden Informationen müssen in einem einzigen Dokument enthalten sein. Es ist eine gut lesbare Schriftgröße zu wählen. Zur Hervorhebung sind Fettdruck, Schattierung oder eine größere Schriftgröße zu verwenden. Sämtliche Warnhinweise sind optisch hervorzuheben.
 
+Muster für das ESIS-Merkblatt
+
+(Vorbemerkungen)
+
+Dieses Dokument wurde am [Datum] für [Name des Verbrauchers] erstellt. Das Dokument wurde auf der Grundlage der bereits von Ihnen gemachten Angaben sowie der aktuellen Bedingungen am Finanzmarkt erstellt. Die nachstehenden Informationen bleiben bis [Gültigkeitsdatum] gültig, (falls zutreffend) mit Ausnahme des Zinssatzes und anderer Kosten. Danach können sie sich je nach Marktbedingungen ändern. (falls zutreffend) Die Ausfertigung dieses Dokuments begründet für [Name des Kreditgebers] keinerlei Verpflichtung zur Gewährung eines Kredits.
+
+1. Kreditgeber
+
+[Name] [Telefon] [Anschrift] (Fakultativ) [E-Mail] (Fakultativ) [Faxnummer] (Fakultativ) [Internetadresse] (Fakultativ) [Kontaktperson/-stelle] (falls zutreffend, Informationen darüber, ob Beratungsdienstleistungen erbracht werden:) [Wir empfehlen nach Analyse Ihres Bedarfs und Ihrer Situation, dass Sie diesen Kredit aufnehmen. / Wir empfehlen Ihnen keinen bestimmten Kredit. Auf Grund Ihrer Antworten auf einige der Fragen erhalten Sie von uns jedoch Informationen zu diesem Kredit, damit Sie Ihre eigene Entscheidung treffen können.]
+
+2. (falls zutreffend) Kreditvermittler
+
+[Name] [Telefon] [Anschrift] (Fakultativ) [E-Mail] (Fakultativ) [Faxnummer] (Fakultativ) [Internetadresse] (Fakultativ) [Kontaktperson/-stelle] (falls zutreffend, Informationen darüber, ob Beratungsdienstleistungen erbracht werden:) [Wir empfehlen nach Analyse Ihres Bedarfs und Ihrer Situation, dass Sie diesen Kredit aufnehmen. / Wir empfehlen Ihnen keinen bestimmten Kredit. Auf Grund Ihrer Antworten auf einige der Fragen erhalten Sie von uns jedoch Informationen zu diesem Kredit, damit Sie Ihre eigene Entscheidung treffen können.] [Vergütung]
+
+3. Hauptmerkmale des Kredits
+
+Kreditbetrag und Währung: [Wert] [Währung] (falls zutreffend) Dieser Kredit lautet nicht auf [Landeswährung des Kreditnehmers]. (falls zutreffend) Der Wert Ihres Kredits in [Landeswährung des Kreditnehmers] kann sich ändern. (falls zutreffend) Wenn beispielsweise [Landeswährung des Kreditnehmers] gegenüber [Kreditwährung] um 20 % an Wert verliert, würde sich der Wert Ihres Kredits um [Betrag in der Landeswährung des Kreditnehmers] erhöhen. Allerdings könnte es sich auch um einen höheren Betrag handeln, falls [Landeswährung des Kreditnehmers] um mehr als 20 % an Wert verliert. (falls zutreffend) Der Wert Ihres Kredits beläuft sich auf maximal [Betrag in der Landeswährung des Kreditnehmers]. (falls zutreffend) Sie erhalten einen Warnhinweis, falls der Kreditbetrag [Betrag in der Landeswährung des Kreditnehmers] erreicht. (falls zutreffend) Sie haben die Möglichkeit, [Recht auf Neuverhandlung eines Fremdwährungskreditvertrags oder Recht, den Kredit in [einschlägige Währung] umzuwandeln, und Bedingungen]. Laufzeit des Kredits: [Laufzeit] [Kreditart] [Art des anwendbaren Zinssatzes] Zurückzuzahlender Gesamtbetrag: Dies bedeutet, dass Sie [Betrag] je geliehene(n) [Währungseinheit] zurückzuzahlen haben. (falls zutreffend) Bei dem gewährten Kredit/einem Teil des gewährten Kredits handelt es sich um einen endfälligen Kredit. Ihre Schuld nach Ablauf der Laufzeit des Kredits beträgt [Kreditbetrag nach Endfälligkeit]. (falls zutreffend) Für dieses Merkblatt zugrunde gelegter Schätzwert der Immobilie: [Betrag] (falls zutreffend) Beleihungsgrenze (maximale Höhe des Kredits im Verhältnis zum Wert der Immobilie): [Verhältnis] oder Mindestwert der Immobilie als Voraussetzung für die Aufnahme eines Kredits in der angegebenen Höhe: [Betrag] (falls zutreffend) [Sicherheit]
+
+4. Zinssatz und andere Kosten
+
+Der effektive Jahreszins entspricht den Gesamtkosten des Kredits, ausgedrückt als jährlicher Prozentsatz. Der effektive Jahreszins erleichtert den Vergleich verschiedener Angebote. Der für Ihren Kredit geltende effektive Jahreszins beträgt [effektiver Jahreszins]. Er setzt sich zusammen aus: Zinssatz: [Wert in Prozent oder, falls zutreffend, Angabe eines Referenzzinssatzes und Prozentwerts der Zinsmarge des Kreditgebers] [sonstige Komponenten des effektiven Jahreszinses] Einmalige Kosten: (falls zutreffend) Für die Eintragung der Hypothek bzw. Grundschuld wird eine Gebühr fällig. [Gebühr, sofern bekannt, oder Grundlage für die Berechnung.] Regelmäßig anfallende Kosten: (falls zutreffend) Dieser effektive Jahreszins wird anhand des angenommenen Zinssatzes berechnet. (falls zutreffend) Da es sich bei Ihrem Kredit [einem Teil Ihres Kredits] um einen Kredit mit variablem Zinssatz handelt, kann der tatsächliche effektive Jahreszins von dem angegebenen effektiven Jahreszins abweichen, falls sich der Zinssatz Ihres Kredits ändert. Falls sich der Zinssatz beispielsweise auf [unter Teil B beschriebenes Szenario] erhöht, kann der effektive Jahreszins auf [Beispiel für den gemäß diesem Szenario fälligen effektiven Jahreszins] ansteigen. (falls zutreffend) Beachten Sie bitte, dass bei der Berechnung dieses effektiven Jahreszinses davon ausgegangen wird, dass der Zinssatz während der gesamten Vertragslaufzeit auf dem für den Anfangszeitraum festgelegten Niveau bleibt. (falls zutreffend) Die folgenden Kosten sind dem Kreditgeber nicht bekannt und sind daher im effektiven Jahreszins nicht enthalten: [Kosten] (falls zutreffend) Für die Eintragung der Hypothek bzw. Grundschuld wird eine Gebühr fällig. Bitte vergewissern Sie sich, dass Sie alle im Zusammenhang mit Ihrem Kredit anfallenden Kosten und Gebühren bedacht haben.
+
+5. Häufigkeit und Anzahl der Ratenzahlungen
+
+Häufigkeit der Ratenzahlungen: [Zahlungsintervall] Anzahl der Zahlungen: [Anzahl]
+
+6. Höhe der einzelnen Raten
+
+[Betrag] [Währung] Ihre Einkommenssituation kann sich ändern. Prüfen Sie bitte, ob Sie Ihre [Zahlungsintervall] Raten auch dann noch zahlen können, wenn sich Ihr Einkommen verringern sollte. (falls zutreffend) Da es sich bei dem [gewährten Kredit/einem Teil des gewährten Kredits] um einen endfälligen Kredit handelt, müssen Sie eine gesonderte Regelung für die Tilgung der Schuld von [Kreditbetrag nach Endfälligkeit] nach Ablauf der Laufzeit des Kredits treffen. Berücksichtigen Sie dabei auch alle Zahlungen, die Sie zusätzlich zu der hier angegebenen Ratenhöhe leisten müssen. (falls zutreffend) Der Zinssatz dieses Kredits oder eines Teils davon kann sich ändern. Daher kann die Höhe Ihrer Raten steigen oder sinken. Falls sich der Zinssatz beispielsweise auf [unter Teil B beschriebenes Szenario] erhöht, können Ihre Ratenzahlungen auf [Angabe der Höhe der gemäß diesem Szenario fälligen Rate] ansteigen. (falls zutreffend) Die Höhe der [Zahlungsintervall] in [Landeswährung des Kreditnehmers] fälligen Zahlungen kann sich ändern. (falls zutreffend) Ihre pro [Zahlungsperiode] fälligen Zahlungen können sich auf [Höchstbetrag in der Landeswährung des Kreditnehmers] erhöhen. (falls zutreffend) Wenn beispielsweise [Landeswährung des Kreditnehmers] gegenüber [Kreditwährung] um 20 % an Wert verliert, müssten Sie pro [Zeitraum] [Betrag in der Landeswährung des Kreditnehmers] mehr zahlen. Ihre Zahlungen könnten auch um einen höheren Betrag ansteigen. (falls zutreffend) Bei der Umrechnung Ihrer in [Kreditwährung] geleisteten Rückzahlungen in [Landeswährung des Kreditnehmers] wird der von [Name der den Wechselkurs veröffentlichenden Einrichtung] am [Datum] veröffentlichte oder auf der Grundlage von [Bezeichnung der Bezugsgrundlage oder der Berechnungsmethode] am [Datum] errechnete Wechselkurs zugrunde gelegt. (falls zutreffend) [Spezifische Angaben zu verbundenen Sparprodukten und Krediten mit abgegrenztem Zins]
+
+7. (falls zutreffend) Beispiel eines Tilgungsplans
+
+Der folgenden Tabelle ist die Höhe des pro [Zahlungsintervall] zu zahlenden Betrags zu entnehmen. Die Raten (Spalte [Nummer]) setzen sich aus zu zahlenden Zinsen (Spalte [Nummer]) und, falls zutreffend, zu zahlender Tilgung (Spalte [Nummer]) sowie, falls zutreffend, sonstigen Kosten (Spalte [Nummer]) zusammen. (falls zutreffend) Die in der Spalte „sonstige Kosten“ angegebenen Kosten betreffen [Aufzählung der Kosten]. Das Restkapital (Spalte [Nummer]) ist der nach einer Ratenzahlung noch verbleibende zurückzuzahlende Kreditbetrag. [Tabelle]
+
+8. Zusätzliche Auflagen
+
+Der Kreditnehmer muss folgende Auflagen erfüllen, um in den Genuss der im vorliegenden Dokument genannten Kreditkonditionen zu kommen. [Auflagen] (falls zutreffend) Beachten Sie bitte, dass sich die in diesem Dokument genannten Kreditkonditionen (einschließlich Zinssatz) ändern können, falls Sie diese Auflagen nicht erfüllen. (falls zutreffend) Beachten Sie bitte die möglichen Konsequenzen einer späteren Kündigung der mit dem Kredit verbundenen Nebenleistungen: [Konsequenzen]
+
+9. Vorzeitige Rückzahlung
+
+Sie können den Kredit ganz oder teilweise vorzeitig zurückzahlen. (falls zutreffend) [Bedingungen] (falls zutreffend) Ablösungsentschädigung: [Betrag oder, sofern keine Angabe möglich ist, Berechnungsmethode] (falls zutreffend) Sollten Sie beschließen, den Kredit vorzeitig zurückzuzahlen, setzen Sie sich bitte mit uns in Verbindung, um die genaue Höhe der Ablösungsentschädigung zum betreffenden Zeitpunkt in Erfahrung zu bringen.
+
+10. Flexible Merkmale
+
+(falls zutreffend) [Information über Übertragbarkeit/Abtretung] Sie können den Kredit auf [einen anderen Kreditnehmer] [oder] [eine andere Immobilie] übertragen. [Bedingungen] (falls zutreffend) Sie können den Kredit nicht auf [einen anderen Kreditnehmer] [oder] [eine andere Immobilie] übertragen. (falls zutreffend) Zusätzliche Merkmale: [Erläuterung der in Teil B aufgelisteten zusätzlichen Merkmale und – fakultativ – aller weiteren Merkmale, die der Kreditgeber im Rahmen des Kreditvertrags anbietet und die nicht in den vorausgehenden Abschnitten genannt sind.]
+
+11. Sonstige Rechte des Kreditnehmers
+
+(falls zutreffend) Bevor Sie sich für die Aufnahme des Kredits entscheiden, haben Sie ab dem [Zeitpunkt, zu dem die Bedenkzeit beginnt] [Dauer der Bedenkzeit] Bedenkzeit. (falls zutreffend) Sobald Sie den Kreditvertrag vom Kreditgeber erhalten haben, können Sie diesen nicht vor Ablauf einer Frist von [Zeitraum der Bedenkzeit] annehmen. (falls zutreffend) Sie können während eines Zeitraums von [Dauer der Widerrufsfrist] ab [Zeitpunkt, zu dem die Widerruffrist beginnt] von Ihrem Widerrufsrecht Gebrauch machen. [Bedingungen] [Verfahren] (falls zutreffend) Sie können Ihr Widerrufsrecht verlieren, wenn Sie innerhalb dieses Zeitraums eine Immobilie erwerben oder veräußern, die im Zusammenhang mit diesem Kreditvertrag steht. (falls zutreffend) Sollten Sie beschließen, von Ihrem Recht auf Widerruf [des Kreditvertrags] Gebrauch zu machen, so prüfen Sie bitte, ob Sie durch andere [, in Abschnitt 8 genannte] Auflagen im Zusammenhang mit dem Kredit [einschließlich der mit dem Kredit verbundenen Nebenleistungen] weiter gebunden bleiben.
+
+12. Beschwerden
+
+Im Fall einer Beschwerde wenden Sie sich bitte an [interne Kontaktstelle und Informationsquelle zum weiteren Verfahren]. (falls zutreffend) Maximale Frist für die Bearbeitung der Beschwerde: [Zeitraum] (falls zutreffend) Sollten wir die Beschwerde nicht intern zu Ihrer Zufriedenheit beilegen, so können Sie sich auch an [Name der externen Stelle für außergerichtliche Beschwerde- und Rechtsbehelfsverfahren] wenden (falls zutreffend) oder Sie können weitere Informationen bei FIN-NET oder der entsprechenden Stelle in Ihrem eigenen Land erfragen.
+
+13. Nichteinhaltung der aus dem Kreditvertrag erwachsenden Verpflichtungen: Konsequenzen für den Kreditnehmer
+
+[Arten eines Verstoßes gegen die Verpflichtungen] [finanzielle und/oder rechtliche Folgen] Sollten Sie Schwierigkeiten haben, die [Zahlungsintervall] Zahlungen zu leisten, so nehmen Sie bitte umgehend Kontakt mit uns auf, damit nach möglichen Lösungen gesucht werden kann. (falls zutreffend) Kommen Sie Ihren Zahlungsverpflichtungen nicht nach, kann als letztes Mittel Ihre Immobilie zwangsversteigert werden.
+
+(falls zutreffend) 14. Zusätzliche Informationen
+
+(falls zutreffend) [auf den Kreditvertrag anwendbares Recht] (Sofern der Kreditgeber eine Sprache verwenden möchte, die sich von der Sprache des ESIS-Merkblatts unterscheidet:) Informationen und Vertragsbedingungen werden in [Angabe der Sprache] vorgelegt. Mit Ihrer Zustimmung werden wir während der Laufzeit des Kreditvertrags mit Ihnen in [Angabe der Sprache(n)] kommunizieren. [Hinweis betreffend das Recht, dass der Kreditvertrag gegebenenfalls im Entwurf vorgelegt oder dies angeboten wird].
+
+15. Aufsichtsbehörde
+
+Die Aufsicht über diesen Kreditgeber obliegt: [Bezeichnung(en) und Internetadresse(n) der Aufsichtsbehörde(n)]. (falls zutreffend) Die Aufsicht über diesen Kreditvermittler obliegt: [Bezeichnung und Internetadresse der Aufsichtsbehörde].
+
+Teil B Hinweise zum Ausfüllen des ESIS-Merkblatts
+
 Beim Ausfüllen des ESIS-Merkblatts sind die folgenden Hinweise zu beachten:
 
 Abschnitt „Vorbemerkungen“
 
 Das Datum, bis zu dem die Angaben gelten, ist optisch angemessen hervorzuheben. Für die Zwecke dieses Abschnitts bezeichnet der Begriff „Gültigkeitsdatum“ den Zeitraum, innerhalb dessen die im ESIS-Merkblatt enthaltenen Angaben, etwa der Sollzinssatz, unverändert bleiben und zur Anwendung kommen werden, falls der Kreditgeber beschließt, den Kredit innerhalb dieser Frist zu bewilligen. Hängt die Festlegung des anwendbaren Sollzinssatzes und anderer Kosten vom Ergebnis des Verkaufs zugrunde liegender Wertpapiere ab, so können der vertraglich vereinbarte Sollzinssatz und andere Kosten gegebenenfalls von diesen Angaben abweichen. Ausschließlich unter diesen Umständen ist auf die Tatsache, dass sich das Gültigkeitsdatum nicht auf den Sollzinssatz und andere Kosten bezieht, mit folgender Angabe hinzuweisen: „mit Ausnahme des Zinssatzes und anderer Kosten“.
 
+Abschnitt „1. Kreditgeber“
+
 (1) Name, Telefonnummer und Anschrift des Kreditgebers müssen diejenigen Kontaktdaten sein, die der Verbraucher in der künftigen Kommunikation verwenden kann.
 
 (2) Angaben zu E-Mail-Adresse, Faxnummer, Internetadresse und Kontaktperson oder -stelle sind fakultativ.
 
-(3) Wird der Kreditvertrag im Rahmen eines Fernabsatzgeschäfts gemäß § 312c des Bürgerlichen Gesetzbuchs angeboten, muss der Kreditgeber hier gegebenenfalls gemäß Artikel 246b § 1 Absatz 1 Nummer 3 und 4 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche Namen und Anschrift seines Vertreters in dem Mitgliedstaat der Europäischen Union, in dem der Verbraucher seinen Wohnsitz hat, angeben. Die Angabe von Telefonnummer, E-Mail-Adresse und Internetadresse des Vertreters des Kreditgebers ist fakultativ.
+(3) Wird der Kreditvertrag im Rahmen eines Fernabsatzgeschäfts gemäß § 312c des Bürgerlichen Gesetzbuchs angeboten, muss der Kreditgeber hier gegebenenfalls gemäß Artikel 246b § 1 Absatz 1 Nummer 1 und 2 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche Namen und Anschrift seines Vertreters in dem Mitgliedstaat der Europäischen Union, in dem der Verbraucher seinen Wohnsitz hat, angeben. Die Angabe von Telefonnummer, E-Mail-Adresse und Internetadresse des Vertreters des Kreditgebers ist fakultativ.
 
 (4) Kommt Abschnitt 2 nicht zur Anwendung, so unterrichtet der Kreditgeber unter Verwendung der Formulierungen in Teil A den Verbraucher darüber, ob und auf welcher Grundlage Beratungsdienstleistungen (Beratungsleistungen gemäß § 511 des Bürgerlichen Gesetzbuchs) erbracht werden.
+
+(falls zutreffend) Abschnitt „2. Kreditvermittler“
 
 Erhält der Verbraucher die Produktinformationen von einem Kreditvermittler, so erteilt dieser die folgenden Informationen:
 
@@ -3494,6 +4354,8 @@ Erhält der Verbraucher die Produktinformationen von einem Kreditvermittler, so 
 
 (4) Erläuterungen zur Art und Weise der Vergütung des Kreditvermittlers. Erhält dieser eine Provision vom Kreditgeber, so sind der Betrag und – sofern abweichend von der Angabe unter Abschnitt 1 – der Name des Kreditgebers anzugeben.
 
+Abschnitt „3. Hauptmerkmale des Kredits“
+
 (1) In diesem Abschnitt sind die Hauptmerkmale des Kredits, einschließlich des Wertes, der Währung und der potenziellen Risiken, die mit dem Sollzinssatz (darunter die unter Nummer 8 genannten Risiken) und der Amortisationsstruktur verbunden sind, klar darzulegen.
 
 (2) Handelt es sich bei der Kreditwährung nicht um die Landeswährung des Verbrauchers, so weist der Kreditgeber darauf hin, dass der Verbraucher einen regelmäßigen Warnhinweis erhält, sobald der Wechselkurs um mehr als 20 % schwankt, und dass er das Recht hat, die Währung des Kreditvertrags in seine Landeswährung umzuwandeln. Er weist auch auf alle sonstigen Regelungen, die dem Verbraucher zur Begrenzung des Wechselkursrisikos zur Verfügung stehen, hin. Ist im Kreditvertrag eine Bestimmung zur Begrenzung des Wechselkursrisikos vorgesehen, so gibt der Kreditgeber den Höchstbetrag an, den der Verbraucher gegebenenfalls zurückzuzahlen hat. Ist im Kreditvertrag keine Bestimmung vorgesehen, wonach das Wechselkursrisiko für den Verbraucher auf eine Wechselkursschwankung von weniger als 20 % begrenzt wird, so gibt der Kreditgeber ein anschauliches Beispiel dafür, wie sich ein Kursverfall der Landeswährung des Verbrauchers von 20 % gegenüber der Kreditwährung auf den Wert des Kredits auswirkt.
@@ -3504,7 +4366,9 @@ Erhält der Verbraucher die Produktinformationen von einem Kreditvermittler, so 
 
 (5) Handelt es sich bei dem gewährten Kredit oder einem Teil davon um einen endfälligen Kredit, so ist ein diesbezüglicher eindeutiger Hinweis unter Verwendung der Formulierung in Teil A deutlich sichtbar am Ende dieses Abschnitts einzufügen.
 
-(6) In der Rubrik [Art des anwendbaren Zinssatzes] ist anzugeben, ob der Sollzinssatz fest oder variabel ist, sowie gegebenenfalls die Zeiträume, für die der Zinssatz festgeschrieben ist, wie häufig der Zinssatz in der Folge überprüft wird und inwieweit die Variabilität des Sollzinssatzes nach oben oder nach unten hin begrenzt ist. Die Formel für die Überprüfung des Sollzinssatzes und ihrer einzelnen Bestandteile (z. B. Referenzzinssatz, Zinsmarge) ist zu erläutern. Der Kreditgeber hat anzugeben, etwa mittels einer Internetadresse, wo weitere Informationen zu den in der Formel zugrunde gelegten Indizes oder Zinssätzen zu finden sind, z. B. EURIBOR-Satz oder Referenzzinssatz der Zentralbank.
+(6) In der Rubrik [Art des anwendbaren Zinssatzes] ist anzugeben, ob der Sollzinssatz fest oder variabel ist, sowie gegebenenfalls die Zeiträume, für die der Zinssatz festgeschrieben ist, wie häufig der Zinssatz in der Folge überprüft wird und inwieweit die Variabilität des Sollzinssatzes nach oben oder nach unten hin begrenzt ist.
+
+Die Formel für die Überprüfung des Sollzinssatzes und ihrer einzelnen Bestandteile (z. B. Referenzzinssatz, Zinsmarge) ist zu erläutern. Der Kreditgeber hat anzugeben, etwa mittels einer Internetadresse, wo weitere Informationen zu den in der Formel zugrunde gelegten Indizes oder Zinssätzen zu finden sind, z. B. EURIBOR-Satz oder Referenzzinssatz der Zentralbank.
 
 (7) Gelten unter bestimmten Umständen unterschiedliche Sollzinssätze, so sind diese Angaben für alle anzuwendenden Sollzinssätze zu machen.
 
@@ -3512,27 +4376,51 @@ Erhält der Verbraucher die Produktinformationen von einem Kreditvermittler, so 
 
 (9) Wird der Kredit durch eine Hypothek auf die Immobilie oder durch eine andere vergleichbare Sicherheit oder ein Recht an einer Immobilie gesichert, hat der Kreditgeber den Verbraucher darauf hinzuweisen. Der Kreditgeber hat gegebenenfalls den geschätzten Wert der Immobilie oder der sonstigen Sicherheiten zu nennen, die zur Erstellung dieses Merkblatts herangezogen wurden.
 
-(10) Der Kreditgeber gibt gegebenenfalls Folgendes an: a)die „Beleihungsgrenze“ (maximale Höhe des Kredits im Verhältnis zum Wert der Immobilie), die das Verhältnis zwischen Kredithöhe und Objektwert angibt; neben der entsprechenden Angabe ist ein konkretes Zahlenbeispiel für die Ermittlung des Höchstbetrags zu nennen, der bei einem bestimmten Immobilienwert als Kredit aufgenommen werden kann oderb)den „Mindestwert der Immobilie, den der Kreditgeber für die Vergabe eines Kredits in der angegebenen Höhe voraussetzt“. die „Beleihungsgrenze“ (maximale Höhe des Kredits im Verhältnis zum Wert der Immobilie), die das Verhältnis zwischen Kredithöhe und Objektwert angibt; neben der entsprechenden Angabe ist ein konkretes Zahlenbeispiel für die Ermittlung des Höchstbetrags zu nennen, der bei einem bestimmten Immobilienwert als Kredit aufgenommen werden kann oder den „Mindestwert der Immobilie, den der Kreditgeber für die Vergabe eines Kredits in der angegebenen Höhe voraussetzt“.
+(10) Der Kreditgeber gibt gegebenenfalls Folgendes an:
+
+a) die „Beleihungsgrenze“ (maximale Höhe des Kredits im Verhältnis zum Wert der Immobilie), die das Verhältnis zwischen Kredithöhe und Objektwert angibt; neben der entsprechenden Angabe ist ein konkretes Zahlenbeispiel für die Ermittlung des Höchstbetrags zu nennen, der bei einem bestimmten Immobilienwert als Kredit aufgenommen werden kann oder
+
+b) den „Mindestwert der Immobilie, den der Kreditgeber für die Vergabe eines Kredits in der angegebenen Höhe voraussetzt“.
 
 (11) Bei mehrteiligen Krediten (z. B. zum Teil mit festem und zum Teil mit variablem Zinssatz) muss dies aus den Angaben zur Art des Kredits hervorgehen und die vorgeschriebenen Informationen müssen für jeden Teil des Kredits angegeben werden.
 
+Abschnitt „4. Zinssatz und andere Kosten“
+
 (1) Der Begriff „Zinssatz“ bezeichnet den Sollzinssatz oder die Sollzinssätze.
 
-(2) Der Sollzinssatz ist als Prozentwert anzugeben. Handelt es sich um einen variablen Sollzinssatz auf Basis eines Referenzzinssatzes, so kann der Kreditgeber den Sollzinssatz in Form eines Referenzzinssatzes und eines Prozentwerts seiner Zinsmarge angeben. Der Kreditgeber muss allerdings den am Tag der Ausstellung des ESIS-Merkblatts geltenden Wert des Referenzzinssatzes angeben. Im Falle eines variablen Sollzinssatzes ist Folgendes anzugeben: a)die der Berechnung des effektiven Jahreszinses zugrunde gelegten Annahmen,b)gegebenenfalls die geltenden Ober- und Untergrenzen sowiec)ein Warnhinweis, dass sich die Variabilität negativ auf die tatsächliche Höhe des effektiven Jahreszinses auswirken könnte. die der Berechnung des effektiven Jahreszinses zugrunde gelegten Annahmen, gegebenenfalls die geltenden Ober- und Untergrenzen sowie ein Warnhinweis, dass sich die Variabilität negativ auf die tatsächliche Höhe des effektiven Jahreszinses auswirken könnte. Der Warnhinweis hat in größerer Schrift deutlich sichtbar im Hauptteil des ESIS-Merkblatts zu erscheinen, damit die Aufmerksamkeit der Verbraucher darauf gelenkt wird. Der Warnhinweis ist durch ein anschauliches Beispiel zum effektiven Jahreszins zu ergänzen. Besteht eine Obergrenze für den Sollzinssatz, so basiert das Beispiel auf der Annahme, dass der Sollzinssatz bei frühestmöglicher Gelegenheit auf das höchste im Kreditvertrag vorgesehene Niveau ansteigt. Besteht keine Obergrenze, so bildet das Beispiel den effektiven Jahreszins beim höchsten Sollzinssatz der mindestens letzten 20 Jahre ab oder – falls die der Berechnung des Sollzinssatzes zugrunde liegenden Daten nur für einen Zeitraum von weniger als 20 Jahren vorliegen – des längsten Zeitraums, für den solche Daten vorliegen, und zwar ausgehend vom Höchststand des jeweiligen externen Referenzsatzes, der gegebenenfalls für die Berechnung des Sollzinssatzes herangezogen wurde oder vom Höchststand eines Benchmarkzinssatzes, der von einer zuständigen Behörde oder der Europäischen Bankenaufsichtsbehörde (EBA) festgesetzt wird, sofern der Kreditgeber keinen externen Referenzsatz verwendet. Diese Anforderung gilt nicht für Kreditverträge, bei denen für einen konkreten Anfangszeitraum von mindestens fünf Jahren ein fester Sollzinssatz vereinbart wurde, der anschließend nach Verhandlungen zwischen Kreditgeber und Verbraucher für einen weiteren Zeitraum festgeschrieben werden kann. Im Falle von Kreditverträgen, bei denen für einen konkreten Anfangszeitraum von mindestens fünf Jahren ein fester Sollzinssatz vereinbart wurde, der anschließend nach Verhandlungen zwischen Kreditgeber und Verbraucher für einen weiteren Zeitraum festgeschrieben werden kann, muss das Merkblatt einen Warnhinweis enthalten, dass der effektive Jahreszins auf der Grundlage des Sollzinssatzes für den Anfangszeitraum berechnet worden ist. Der Warnhinweis ist durch ein zusätzliches anschauliches Beispiel für den gemäß § 16 Absatz 2 bis 6 und 8 der Preisangabenverordnung errechneten effektiven Jahreszins zu ergänzen. Bei mehrteiligen Krediten (z. B. zugleich zum Teil mit festem und zum Teil mit variablem Zinssatz) sind die entsprechenden Informationen für jeden einzelnen Teil des Kredits zu erteilen.
+(2) Der Sollzinssatz ist als Prozentwert anzugeben. Handelt es sich um einen variablen Sollzinssatz auf Basis eines Referenzzinssatzes, so kann der Kreditgeber den Sollzinssatz in Form eines Referenzzinssatzes und eines Prozentwerts seiner Zinsmarge angeben. Der Kreditgeber muss allerdings den am Tag der Ausstellung des ESIS-Merkblatts geltenden Wert des Referenzzinssatzes angeben.
 
-(3) In der Rubrik „sonstige Komponenten des effektiven Jahreszinses“ sind alle sonstigen im effektiven Jahreszins enthaltenen Kosten aufzuführen, einschließlich einmaliger Kosten – etwa Verwaltungsgebühren – sowie regelmäßige Kosten wie jährliche Verwaltungsgebühren. Der Kreditgeber listet die einzelnen Kosten nach Kategorien auf (einmalige Kosten, in den Raten enthaltene regelmäßig anfallende Kosten, in den Raten nicht enthaltene regelmäßig anfallende Kosten) und gibt die jeweiligen Beträge, den Zahlungsempfänger und den Zeitpunkt der Fälligkeit an. Dabei müssen die für Vertragsverletzungen anfallenden Kosten nicht enthalten sein. Ist die Höhe der Kosten nicht bekannt, so gibt der Kreditgeber, falls möglich, einen Näherungswert an; ist dies nicht möglich, so erläutert er, wie sich der Betrag berechnen wird, wobei ausdrücklich anzugeben ist, dass der genannte Betrag lediglich Hinweischarakter hat. Sind einzelne Kosten im effektiven Jahreszins nicht enthalten, weil sie dem Kreditgeber nicht bekannt sind, so ist dies optisch hervorzuheben. Hat der Verbraucher dem Kreditgeber seine Wünsche in Bezug auf eines oder mehrere Elemente seines Kredits mitgeteilt, beispielsweise in Bezug auf die Laufzeit des Kreditvertrags oder den Gesamtkreditbetrag, so muss der Kreditgeber diese Elemente soweit möglich aufgreifen; sofern ein Kreditvertrag unterschiedliche Verfahren der Inanspruchnahme mit jeweils unterschiedlichen Gebühren oder Sollzinssätzen vorsieht und der Kreditgeber die Annahmen nach der Anlage zu § 16 der Preisangabenverordnung zugrunde legt, so weist er darauf hin, dass andere Mechanismen der Inanspruchnahme bei dieser Art des Kreditvertrags zu einem höheren effektiven Jahreszins führen können. Falls die Bedingungen für die Inanspruchnahme in die Berechnung des effektiven Jahreszinses einfließen, hebt der Kreditgeber die Gebühren optisch hervor, die mit anderen Mechanismen der Inanspruchnahme verbunden sein können, welche nicht notwendigerweise diejenigen sind, anhand deren der effektive Jahreszins berechnet worden ist.
+Im Falle eines variablen Sollzinssatzes ist Folgendes anzugeben:
+
+a) die der Berechnung des effektiven Jahreszinses zugrunde gelegten Annahmen,
+
+b) gegebenenfalls die geltenden Ober- und Untergrenzen sowie
+
+c) ein Warnhinweis, dass sich die Variabilität negativ auf die tatsächliche Höhe des effektiven Jahreszinses auswirken könnte.
+
+Der Warnhinweis hat in größerer Schrift deutlich sichtbar im Hauptteil des ESIS-Merkblatts zu erscheinen, damit die Aufmerksamkeit der Verbraucher darauf gelenkt wird. Der Warnhinweis ist durch ein anschauliches Beispiel zum effektiven Jahreszins zu ergänzen. Besteht eine Obergrenze für den Sollzinssatz, so basiert das Beispiel auf der Annahme, dass der Sollzinssatz bei frühestmöglicher Gelegenheit auf das höchste im Kreditvertrag vorgesehene Niveau ansteigt. Besteht keine Obergrenze, so bildet das Beispiel den effektiven Jahreszins beim höchsten Sollzinssatz der mindestens letzten 20 Jahre ab oder – falls die der Berechnung des Sollzinssatzes zugrunde liegenden Daten nur für einen Zeitraum von weniger als 20 Jahren vorliegen – des längsten Zeitraums, für den solche Daten vorliegen, und zwar ausgehend vom Höchststand des jeweiligen externen Referenzsatzes, der gegebenenfalls für die Berechnung des Sollzinssatzes herangezogen wurde oder vom Höchststand eines Benchmarkzinssatzes, der von einer zuständigen Behörde oder der Europäischen Bankenaufsichtsbehörde (EBA) festgesetzt wird, sofern der Kreditgeber keinen externen Referenzsatz verwendet. Diese Anforderung gilt nicht für Kreditverträge, bei denen für einen konkreten Anfangszeitraum von mindestens fünf Jahren ein fester Sollzinssatz vereinbart wurde, der anschließend nach Verhandlungen zwischen Kreditgeber und Verbraucher für einen weiteren Zeitraum festgeschrieben werden kann. Im Falle von Kreditverträgen, bei denen für einen konkreten Anfangszeitraum von mindestens fünf Jahren ein fester Sollzinssatz vereinbart wurde, der anschließend nach Verhandlungen zwischen Kreditgeber und Verbraucher für einen weiteren Zeitraum festgeschrieben werden kann, muss das Merkblatt einen Warnhinweis enthalten, dass der effektive Jahreszins auf der Grundlage des Sollzinssatzes für den Anfangszeitraum berechnet worden ist. Der Warnhinweis ist durch ein zusätzliches anschauliches Beispiel für den gemäß § 16 Absatz 2 bis 6 und 8 der Preisangabenverordnung errechneten effektiven Jahreszins zu ergänzen. Bei mehrteiligen Krediten (z. B. zugleich zum Teil mit festem und zum Teil mit variablem Zinssatz) sind die entsprechenden Informationen für jeden einzelnen Teil des Kredits zu erteilen.
+
+(3) In der Rubrik „sonstige Komponenten des effektiven Jahreszinses“ sind alle sonstigen im effektiven Jahreszins enthaltenen Kosten aufzuführen, einschließlich einmaliger Kosten – etwa Verwaltungsgebühren – sowie regelmäßige Kosten wie jährliche Verwaltungsgebühren. Der Kreditgeber listet die einzelnen Kosten nach Kategorien auf (einmalige Kosten, in den Raten enthaltene regelmäßig anfallende Kosten, in den Raten nicht enthaltene regelmäßig anfallende Kosten) und gibt die jeweiligen Beträge, den Zahlungsempfänger und den Zeitpunkt der Fälligkeit an. Dabei müssen die für Vertragsverletzungen anfallenden Kosten nicht enthalten sein. Ist die Höhe der Kosten nicht bekannt, so gibt der Kreditgeber, falls möglich, einen Näherungswert an; ist dies nicht möglich, so erläutert er, wie sich der Betrag berechnen wird, wobei ausdrücklich anzugeben ist, dass der genannte Betrag lediglich Hinweischarakter hat. Sind einzelne Kosten im effektiven Jahreszins nicht enthalten, weil sie dem Kreditgeber nicht bekannt sind, so ist dies optisch hervorzuheben.
+
+Hat der Verbraucher dem Kreditgeber seine Wünsche in Bezug auf eines oder mehrere Elemente seines Kredits mitgeteilt, beispielsweise in Bezug auf die Laufzeit des Kreditvertrags oder den Gesamtkreditbetrag, so muss der Kreditgeber diese Elemente soweit möglich aufgreifen; sofern ein Kreditvertrag unterschiedliche Verfahren der Inanspruchnahme mit jeweils unterschiedlichen Gebühren oder Sollzinssätzen vorsieht und der Kreditgeber die Annahmen nach der Anlage zu § 16 der Preisangabenverordnung zugrunde legt, so weist er darauf hin, dass andere Mechanismen der Inanspruchnahme bei dieser Art des Kreditvertrags zu einem höheren effektiven Jahreszins führen können. Falls die Bedingungen für die Inanspruchnahme in die Berechnung des effektiven Jahreszinses einfließen, hebt der Kreditgeber die Gebühren optisch hervor, die mit anderen Mechanismen der Inanspruchnahme verbunden sein können, welche nicht notwendigerweise diejenigen sind, anhand deren der effektive Jahreszins berechnet worden ist.
 
 (4) Fällt eine Gebühr für die Eintragung einer Hypothek oder vergleichbaren Sicherheit an, so ist diese zusammen mit dem Betrag (sofern bekannt) in diesem Abschnitt anzugeben oder – falls dies nicht möglich ist – ist die Grundlage für die Festsetzung dieses Betrags anzugeben. Ist die Gebühr bekannt und wurde sie in den effektiven Jahreszins eingerechnet, so sind das Anfallen der Gebühr und deren Höhe unter „einmalige Kosten“ auszuweisen. Ist dem Kreditgeber die Gebühr nicht bekannt und wurde diese daher nicht in den effektiven Jahreszins eingerechnet, so muss das Anfallen einer Gebühr klar und deutlich in der Liste der dem Kreditgeber nicht bekannten Kosten aufgeführt werden. In beiden Fällen ist die Standardformulierung gemäß Teil A unter der entsprechenden Rubrik zu verwenden.
+
+Abschnitt „5. Häufigkeit und Anzahl der Ratenzahlungen“
 
 (1) Sind regelmäßige Zahlungen zu leisten, ist das Zahlungsintervall (z. B. monatlich) anzugeben. Sind Zahlungen in unregelmäßigen Abständen vorgesehen, ist dies dem Verbraucher klar zu erläutern.
 
 (2) Es sind alle über die gesamte Kreditlaufzeit zu leistenden Zahlungen aufzuführen.
 
+Abschnitt „6. Höhe der einzelnen Raten“
+
 (1) Es ist klar anzugeben, in welcher Währung der Kredit bereitgestellt wird und die Raten gezahlt werden.
 
 (2) Kann sich die Höhe der Raten während der Kreditlaufzeit ändern, hat der Kreditgeber anzugeben, für welchen Zeitraum die anfängliche Ratenhöhe unverändert bleibt und wann und wie häufig sie sich in der Folge ändern wird.
 
-(3) Handelt es sich bei dem gewährten Kredit oder einem Teil davon um einen endfälligen Kredit, so ist ein diesbezüglicher eindeutiger Hinweis unter Verwendung der Formulierung in Teil A deutlich sichtbar am Ende dieses Abschnitts einzufügen. Muss der Verbraucher ein damit verbundenes Sparprodukt aufnehmen, um einen durch eine Hypothek oder eine vergleichbare Sicherheit gesicherten endfälligen Kredit zu erhalten, sind Betrag und Häufigkeit von Zahlungen für dieses Produkt anzugeben.
+(3) Handelt es sich bei dem gewährten Kredit oder einem Teil davon um einen endfälligen Kredit, so ist ein diesbezüglicher eindeutiger Hinweis unter Verwendung der Formulierung in Teil A deutlich sichtbar am Ende dieses Abschnitts einzufügen.
+
+Muss der Verbraucher ein damit verbundenes Sparprodukt aufnehmen, um einen durch eine Hypothek oder eine vergleichbare Sicherheit gesicherten endfälligen Kredit zu erhalten, sind Betrag und Häufigkeit von Zahlungen für dieses Produkt anzugeben.
 
 (4) Im Falle eines variablen Sollzinssatzes muss das Merkblatt einen diesbezüglichen Hinweis enthalten, wobei die Formulierung unter Teil A zu verwenden und ein anschauliches Beispiel für die maximale Zahlungsrate anzuführen ist. Besteht eine Obergrenze, so muss in dem Beispiel die Höhe der Raten aufgezeigt werden, die fällig sind, falls der Sollzinssatz die Obergrenze erreicht. Besteht keine Obergrenze, so bildet der ungünstigste denkbare Verlauf die Höhe der Ratenzahlungen beim höchsten Sollzinssatz der letzten 20 Jahre ab oder – falls die der Berechnung des Sollzinssatzes zugrunde liegenden Daten nur für einen Zeitraum von weniger als 20 Jahren vorliegen – des längsten Zeitraums, für den solche Daten vorliegen, und zwar ausgehend vom Höchststand des jeweiligen externen Referenzsatzes, der gegebenenfalls für die Berechnung des Sollzinssatzes herangezogen wurde oder vom Höchststand eines Benchmarkzinssatzes, der von einer zuständigen Behörde oder der EBA festgesetzt wird, sofern der Kreditgeber keinen externen Referenzsatz verwendet. Die Anforderung, ein anschauliches Beispiel anzuführen, gilt nicht für Kreditverträge, bei denen ein fester Sollzinssatz für einen konkreten Anfangszeitraum von mindestens fünf Jahren vereinbart wurde, der anschließend nach Verhandlungen zwischen Kreditgeber und Verbraucher für einen weiteren Zeitraum festgelegt werden kann. Bei mehrteiligen Krediten (d. h. zugleich zum Teil mit festem und zum Teil mit variablem Zinssatz) sind die entsprechenden Informationen für jeden einzelnen Teil des Kredits und für den Gesamtkredit anzugeben.
 
@@ -3544,6 +4432,8 @@ Erhält der Verbraucher die Produktinformationen von einem Kreditvermittler, so 
 
 (8) Handelt es sich um einen Kredit mit abgegrenztem Zins, bei dem der fällige Zins durch die Raten nicht vollständig zurückbezahlt und zum ausstehenden Gesamtkreditbetrag hinzuaddiert wird, so ist zu erläutern, wie und wann der abgegrenzte Zins als Barbetrag zu dem Kredit hinzuaddiert wird und wie sich dies auf die Restschuld des Verbrauchers auswirkt.
 
+Abschnitt „7. Beispiel eines Tilgungsplans“
+
 (1) Dieser Abschnitt ist aufzunehmen, falls es sich um einen Kredit mit abgegrenztem Zins handelt, bei dem der fällige Zins durch die Raten nicht vollständig zurückbezahlt und zum ausstehenden Gesamtkreditbetrag hinzuaddiert wird, oder falls der Sollzinssatz für die Laufzeit des Kreditvertrags festgeschrieben ist. Der Abschnitt ist ferner aufzunehmen, wenn im Kreditvertrag ein Zeitpunkt für die Rückzahlung des Kredits bestimmt werden soll. Soll im Kreditvertrag ein Zeitpunkt für die Rückzahlung des Kredits bestimmt werden, ist der Verbraucher darauf hinzuweisen, dass er vom Kreditgeber jederzeit einen Tilgungsplan nach Artikel 247 § 14 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche verlangen kann.
 
 (2) Kann der Sollzinssatz während der Kreditlaufzeit variieren, so muss der Kreditgeber nach Angabe des Sollzinssatzes den Zeitraum nennen, während dessen der Anfangszinssatz unverändert bleibt, wenn dieser bekannt ist.
@@ -3554,33 +4444,67 @@ Erhält der Verbraucher die Produktinformationen von einem Kreditvermittler, so 
 
 (5) Ist der Sollzinssatz Gegenstand einer Überprüfung und ist die Ratenhöhe nach einer solchen Überprüfung nicht bekannt, kann der Kreditgeber im Tilgungsplan für die gesamte Kreditlaufzeit dieselbe Ratenhöhe angeben. In diesem Fall macht der Kreditgeber den Verbraucher darauf aufmerksam, indem er den Unterschied zwischen bereits feststehenden Beträgen und hypothetischen Beträgen optisch verdeutlicht (z. B. durch Schriftgröße, Rahmen oder Schattierung). Außerdem ist in leicht verständlicher Form zu erläutern, für welche Zeiträume und aus welchen Gründen sich die in der Tabelle angegebenen Beträge ändern können.
 
+Abschnitt „8. Zusätzliche Auflagen“
+
 (1) Der Kreditgeber nennt in diesem Abschnitt die mit der Kreditvergabe verbundenen Auflagen, so die Auflage, die Immobilie zu versichern, eine Lebensversicherung abzuschließen, das Gehalt auf ein bei dem Kreditgeber geführtes Konto überweisen zu lassen oder ein anderes Produkt oder eine andere Dienstleistung zu erwerben. Für jede dieser Auflagen gibt der Kreditgeber an, wem gegenüber die Verpflichtung besteht und bis wann ihr nachzukommen ist.
 
 (2) Der Kreditgeber gibt die Dauer der Auflage an, z. B. bis zum Ablauf des Kreditvertrags. Der Kreditgeber gibt für jede Verpflichtung die dem Verbraucher entstehenden Kosten an, die im effektiven Jahreszins nicht berücksichtigt wurden.
 
-(3) Der Kreditgeber teilt mit, ob der Verbraucher zum Erwerb etwaiger Nebenleistungen verpflichtet ist, um den Kredit zu den genannten Bedingungen zu erhalten, und ob der Verbraucher gegebenenfalls verpflichtet ist, diese vom bevorzugten Anbieter des Kreditgebers zu erwerben oder ob er diese von einem Anbieter seiner Wahl erwerben kann. Hängt eine solche Möglichkeit davon ab, dass die Nebenleistungen bestimmte Mindestmerkmale aufweisen, so sind diese in dieser Rubrik zu beschreiben. Sofern der Kreditvertrag mit anderen Produkten gebündelt angeboten wird, nennt der Kreditgeber die wichtigsten Merkmale dieser anderen Produkte und gibt eindeutig an, ob der Verbraucher das Recht hat, den Kreditvertrag oder die an ihn geknüpften Produkte voneinander getrennt zu kündigen und zu welchen Bedingungen und mit welchen Folgen dies möglich ist sowie gegebenenfalls die möglichen Folgen der Kündigung der in Verbindung mit dem Kreditvertrag vorgeschriebenen Nebenleistungen.
+(3) Der Kreditgeber teilt mit, ob der Verbraucher zum Erwerb etwaiger Nebenleistungen verpflichtet ist, um den Kredit zu den genannten Bedingungen zu erhalten, und ob der Verbraucher gegebenenfalls verpflichtet ist, diese vom bevorzugten Anbieter des Kreditgebers zu erwerben oder ob er diese von einem Anbieter seiner Wahl erwerben kann. Hängt eine solche Möglichkeit davon ab, dass die Nebenleistungen bestimmte Mindestmerkmale aufweisen, so sind diese in dieser Rubrik zu beschreiben.
+
+Sofern der Kreditvertrag mit anderen Produkten gebündelt angeboten wird, nennt der Kreditgeber die wichtigsten Merkmale dieser anderen Produkte und gibt eindeutig an, ob der Verbraucher das Recht hat, den Kreditvertrag oder die an ihn geknüpften Produkte voneinander getrennt zu kündigen und zu welchen Bedingungen und mit welchen Folgen dies möglich ist sowie gegebenenfalls die möglichen Folgen der Kündigung der in Verbindung mit dem Kreditvertrag vorgeschriebenen Nebenleistungen.
+
+Abschnitt „9. Vorzeitige Rückzahlung“
 
 (1) Der Kreditgeber nennt die etwaigen Bedingungen für eine vorzeitige vollständige oder teilweise Rückzahlung des Kredits.
 
 (2) In der Rubrik „Ablöseentschädigung“ weist der Kreditgeber den Verbraucher auf die im Falle einer vorzeitigen Rückzahlung mögliche Vorfälligkeitsentschädigung hin und gibt sofern möglich deren Höhe an. Der Kreditgeber erläutert, wie die Vorfälligkeitsentschädigung berechnet wird, und gibt den potenziellen Höchstbetrag der Entschädigung an oder – falls dies nicht möglich ist – macht dem Verbraucher in einem anschaulichen Beispiel deutlich, wie hoch die Entschädigung bei Zugrundelegung unterschiedlicher möglicher Szenarien ausfällt.
 
+Abschnitt „10. Flexible Merkmale“
+
 (1) Gegebenenfalls erläutert der Kreditgeber die Möglichkeit und die Bedingungen für die Übertragung des Kredits auf einen anderen Kreditnehmer oder eine andere Immobilie.
 
-(2) (falls zutreffend) Zusätzliche Merkmale: Wenn Produkte eines der unten unter Nummer 5 aufgelisteten Merkmale enthalten, muss dieser Abschnitt diese Merkmale auflisten und eine knappe Erläuterung der folgenden Punkte enthalten: –die Bedingungen, unter denen der Verbraucher dieses Merkmal nutzen kann;–jegliche mit dem Merkmal verbundenen Bedingungen;–ob gewöhnlich mit dem Merkmal verbundene gesetzliche oder andere Schutzvorkehrungen für den Verbraucher wegfallen, wenn das Merkmal Bestandteil des durch eine Hypothek oder vergleichbare Sicherheit gesicherten Kredits ist, und–die Firma, die das Merkmal anbietet (sofern mit dem Kreditgeber nicht identisch). die Bedingungen, unter denen der Verbraucher dieses Merkmal nutzen kann; jegliche mit dem Merkmal verbundenen Bedingungen; ob gewöhnlich mit dem Merkmal verbundene gesetzliche oder andere Schutzvorkehrungen für den Verbraucher wegfallen, wenn das Merkmal Bestandteil des durch eine Hypothek oder vergleichbare Sicherheit gesicherten Kredits ist, und die Firma, die das Merkmal anbietet (sofern mit dem Kreditgeber nicht identisch).
+(2) (falls zutreffend) Zusätzliche Merkmale: Wenn Produkte eines der unten unter Nummer 5 aufgelisteten Merkmale enthalten, muss dieser Abschnitt diese Merkmale auflisten und eine knappe Erläuterung der folgenden Punkte enthalten:
+
+– die Bedingungen, unter denen der Verbraucher dieses Merkmal nutzen kann;
+
+– jegliche mit dem Merkmal verbundenen Bedingungen;
+
+– ob gewöhnlich mit dem Merkmal verbundene gesetzliche oder andere Schutzvorkehrungen für den Verbraucher wegfallen, wenn das Merkmal Bestandteil des durch eine Hypothek oder vergleichbare Sicherheit gesicherten Kredits ist, und
+
+– die Firma, die das Merkmal anbietet (sofern mit dem Kreditgeber nicht identisch).
 
 (3) Wenn das Merkmal zusätzliche Kredite umfasst, müssen dem Verbraucher in diesem Abschnitt die folgenden Punkte erläutert werden: der Gesamtkreditbetrag (einschließlich des Kredits, der durch die Hypothek oder vergleichbare Sicherheit gesichert ist); ob der zusätzliche Kredit besichert ist; die entsprechenden Sollzinssätze und ob er einer Regulierung unterliegt. Dieser zusätzliche Kreditbetrag ist entweder im Rahmen der ursprünglichen Kreditwürdigkeitsprüfung enthalten oder – wenn dies nicht der Fall ist – es wird in diesem Abschnitt klargestellt, dass die Verfügbarkeit des zusätzlichen Betrags von einer weiteren Prüfung der Fähigkeit des Verbrauchers, den Kredit zurückzuzahlen, abhängt.
 
 (4) Wenn das Merkmal einen Träger für Spareinlagen umfasst, sind die entsprechenden Zinssätze zu erläutern.
 
-(5) Die möglichen weiteren Merkmale sind: –„Überzahlungen/Unterzahlungen“ [es wird mehr oder weniger zurückgezahlt als die im Rahmen der Amortisationsstruktur vereinbarte normale Rate];–„Zahlungsunterbrechungen“ [Zeiträume, während denen der Verbraucher keine Zahlungen leisten muss];–„Rückdarlehen“ [Möglichkeit für den Verbraucher, Beträge, die bereits in Anspruch genommen und zurückbezahlt wurden, erneut aufzunehmen];–„verfügbare zusätzliche Kreditaufnahme ohne weitere Genehmigung“;–„zusätzliche besicherte oder unbesicherte Kreditaufnahme [in Übereinstimmung mit Nummer 3 oben] „Kreditkarte“;–„damit verbundenes Girokonto“ sowie–„damit verbundenes Sparkonto“. „Überzahlungen/Unterzahlungen“ [es wird mehr oder weniger zurückgezahlt als die im Rahmen der Amortisationsstruktur vereinbarte normale Rate]; „Zahlungsunterbrechungen“ [Zeiträume, während denen der Verbraucher keine Zahlungen leisten muss]; „Rückdarlehen“ [Möglichkeit für den Verbraucher, Beträge, die bereits in Anspruch genommen und zurückbezahlt wurden, erneut aufzunehmen]; „verfügbare zusätzliche Kreditaufnahme ohne weitere Genehmigung“; „zusätzliche besicherte oder unbesicherte Kreditaufnahme [in Übereinstimmung mit Nummer 3 oben] „Kreditkarte“; „damit verbundenes Girokonto“ sowie „damit verbundenes Sparkonto“.
+(5) Die möglichen weiteren Merkmale sind:
+
+– „Überzahlungen/Unterzahlungen“ [es wird mehr oder weniger zurückgezahlt als die im Rahmen der Amortisationsstruktur vereinbarte normale Rate];
+
+– „Zahlungsunterbrechungen“ [Zeiträume, während denen der Verbraucher keine Zahlungen leisten muss];
+
+– „Rückdarlehen“ [Möglichkeit für den Verbraucher, Beträge, die bereits in Anspruch genommen und zurückbezahlt wurden, erneut aufzunehmen];
+
+– „verfügbare zusätzliche Kreditaufnahme ohne weitere Genehmigung“;
+
+– „zusätzliche besicherte oder unbesicherte Kreditaufnahme [in Übereinstimmung mit Nummer 3 oben] „Kreditkarte“;
+
+– „damit verbundenes Girokonto“ sowie
+
+– „damit verbundenes Sparkonto“.
 
 (6) Der Kreditgeber kann alle weiteren Merkmale erläutern, die er als Teil des Kreditvertrags anbietet und die nicht in den vorausgehenden Abschnitten genannt sind.
+
+Abschnitt „11. Sonstige Rechte des Kreditnehmers“
 
 (1) Der Kreditgeber weist auf die bestehenden Rechte hin wie etwa ein Recht auf Widerruf oder Bedenkzeit oder gegebenenfalls andere Rechte wie etwa ein Recht auf Übertragbarkeit (einschließlich Abtretung), spezifiziert die Voraussetzungen für ihre Ausübung, die bei ihrer Ausübung vom Verbraucher einzuhaltenden Verfahren – unter anderem die Adresse, an die die Mitteilung über den Widerruf zu richten ist – sowie die entsprechenden Gebühren (falls zutreffend).
 
 (2) Falls der Verbraucher ein Recht auf Bedenkzeit oder Widerruf hat, so wird deutlich darauf hingewiesen. Bei einem Widerrufsrecht nach § 495 des Bürgerlichen Gesetzbuchs kann für die Information zu dem „Zeitpunkt, zu dem die Frist beginnt“, die Formulierung aus Satz 2 (gegebenenfalls mit Gestaltungshinweis [2]) des Musters in Anlage 8 zu Artikel 247 § 6 Absatz 2 und Artikel 247 § 12 Absatz 1 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche verwandt werden.
 
-(3) Wird der Kreditvertrag im Rahmen eines Fernabsatzgeschäfts angeboten und besteht kein Widerrufsrecht nach § 495 des Bürgerlichen Gesetzbuchs, ist der Verbraucher darüber zu unterrichten, ob er über ein Widerrufsrecht nach § 312g des Bürgerlichen Gesetzbuchs verfügt oder nicht. Im Fall des Bestehens eines solchen Widerrufsrechts ist Artikel 246b § 2 Absatz 3 Satz 2 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche nur unter der Voraussetzung anwendbar, dass der Verbraucher wie folgt unterrichtet wird: a)Für die Information zur [Dauer der Widerrufsfrist] ist folgende Formulierung zu verwenden:„Die Vertragserklärung kann innerhalb von 14 Tagen widerrufen werden. “b)Für die Information zum [Zeitpunkt, zu dem die Widerrufsfrist beginnt] ist folgende Formulierung zu verwenden:„Die Widerrufsfrist beginnt nach Abschluss des Vertrags und nachdem Sie die Vertragsbestimmungen einschließlich der Allgemeinen Geschäftsbedingungen sowie dieses ESIS-Merkblatt auf einem dauerhaften Datenträger (z. B. Brief, Telefax, E-Mail) erhalten haben. “c)Für die Information zu [Bedingungen] und [Verfahren] ist folgende Formulierung zu verwenden:„Die Vertragserklärung kann ohne Angabe von Gründen mittels einer eindeutigen Erklärung widerrufen werden. Zur Wahrung der Widerrufsfrist genügt die rechtzeitige Absendung des Widerrufs, wenn die Erklärung auf einem dauerhaften Datenträger erfolgt.Der Widerruf ist zu richten an: [Einsetzen: Namen/Firma und ladungsfähige Anschrift des Widerrufsadressaten. Zusätzlich können angegeben werden: Telefaxnummer, E-Mail-Adresse und/oder, wenn der Kreditnehmer eine Bestätigung seiner Widerrufserklärung an den Unternehmer erhält, auch eine Internetadresse.]Im Fall eines wirksamen Widerrufs sind die beiderseits empfangenen Leistungen zurückzugewähren. Sie sind zur Zahlung von Wertersatz für die bis zum Widerruf erbrachte Dienstleistung verpflichtet, wenn Sie vor Abgabe Ihrer Vertragserklärung auf diese Rechtsfolge hingewiesen wurden und ausdrücklich zugestimmt haben, dass vor dem Ende der Widerrufsfrist mit der Ausführung der Gegenleistung begonnen werden kann. Besteht eine Verpflichtung zur Zahlung von Wertersatz, kann dies dazu führen, dass Sie die vertraglichen Zahlungsverpflichtungen für den Zeitraum bis zum Widerruf dennoch erfüllen müssen. Ihr Widerrufsrecht erlischt vorzeitig, wenn der Vertrag von beiden Seiten auf Ihren ausdrücklichen Wunsch vollständig erfüllt ist, bevor Sie Ihr Widerrufsrecht ausgeübt haben. Verpflichtungen zur Erstattung von Zahlungen müssen innerhalb von 30 Tagen erfüllt werden. Diese Frist beginnt für Sie mit der Absendung Ihrer Widerrufserklärung, für uns mit deren Empfang. “Wenn ein verbundenes Geschäft (§ 358 des Bürgerlichen Gesetzbuchs) oder zusammenhängendes Geschäft (§ 360 des Bürgerlichen Gesetzbuchs) vorliegt, sind hier Hinweise über die sich daraus ergebenden Rechtsfolgen des Widerrufs einzufügen. Für die sich aus § 360 des Bürgerlichen Gesetzbuchs ergebenden Rechtsfolgen kann die Formulierung aus Gestaltungshinweis des Musters in Anlage 3 zu Artikel 246b § 2 Absatz 3 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche verwendet werden. Für die Information zur [Dauer der Widerrufsfrist] ist folgende Formulierung zu verwenden: „Die Vertragserklärung kann innerhalb von 14 Tagen widerrufen werden. “ Für die Information zum [Zeitpunkt, zu dem die Widerrufsfrist beginnt] ist folgende Formulierung zu verwenden: „Die Widerrufsfrist beginnt nach Abschluss des Vertrags und nachdem Sie die Vertragsbestimmungen einschließlich der Allgemeinen Geschäftsbedingungen sowie dieses ESIS-Merkblatt auf einem dauerhaften Datenträger (z. B. Brief, Telefax, E-Mail) erhalten haben. “ Für die Information zu [Bedingungen] und [Verfahren] ist folgende Formulierung zu verwenden: „Die Vertragserklärung kann ohne Angabe von Gründen mittels einer eindeutigen Erklärung widerrufen werden. Zur Wahrung der Widerrufsfrist genügt die rechtzeitige Absendung des Widerrufs, wenn die Erklärung auf einem dauerhaften Datenträger erfolgt. Der Widerruf ist zu richten an: [Einsetzen: Namen/Firma und ladungsfähige Anschrift des Widerrufsadressaten. Zusätzlich können angegeben werden: Telefaxnummer, E-Mail-Adresse und/oder, wenn der Kreditnehmer eine Bestätigung seiner Widerrufserklärung an den Unternehmer erhält, auch eine Internetadresse.] Im Fall eines wirksamen Widerrufs sind die beiderseits empfangenen Leistungen zurückzugewähren. Sie sind zur Zahlung von Wertersatz für die bis zum Widerruf erbrachte Dienstleistung verpflichtet, wenn Sie vor Abgabe Ihrer Vertragserklärung auf diese Rechtsfolge hingewiesen wurden und ausdrücklich zugestimmt haben, dass vor dem Ende der Widerrufsfrist mit der Ausführung der Gegenleistung begonnen werden kann. Besteht eine Verpflichtung zur Zahlung von Wertersatz, kann dies dazu führen, dass Sie die vertraglichen Zahlungsverpflichtungen für den Zeitraum bis zum Widerruf dennoch erfüllen müssen. Ihr Widerrufsrecht erlischt vorzeitig, wenn der Vertrag von beiden Seiten auf Ihren ausdrücklichen Wunsch vollständig erfüllt ist, bevor Sie Ihr Widerrufsrecht ausgeübt haben. Verpflichtungen zur Erstattung von Zahlungen müssen innerhalb von 30 Tagen erfüllt werden. Diese Frist beginnt für Sie mit der Absendung Ihrer Widerrufserklärung, für uns mit deren Empfang. “ Wenn ein verbundenes Geschäft (§ 358 des Bürgerlichen Gesetzbuchs) oder zusammenhängendes Geschäft (§ 360 des Bürgerlichen Gesetzbuchs) vorliegt, sind hier Hinweise über die sich daraus ergebenden Rechtsfolgen des Widerrufs einzufügen. Für die sich aus § 360 des Bürgerlichen Gesetzbuchs ergebenden Rechtsfolgen kann die Formulierung aus Gestaltungshinweis des Musters in Anlage 3 zu Artikel 246b § 2 Absatz 3 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche verwendet werden.
+(3) Wird der Kreditvertrag im Rahmen eines Fernabsatzgeschäfts angeboten und besteht kein Widerrufsrecht nach § 495 des Bürgerlichen Gesetzbuchs, ist der Verbraucher darüber zu unterrichten, ob er über ein Widerrufsrecht nach § 312g des Bürgerlichen Gesetzbuchs verfügt oder nicht.
+
+Abschnitt „12. Beschwerden“
 
 (1) In diesem Abschnitt werden die interne Kontaktstelle [Bezeichnung der einschlägigen Abteilung] und ein Weg zur Kontaktaufnahme mit dieser Beschwerdestelle [Anschrift] oder [Telefonnummer] oder [eine Kontaktperson] [Kontaktangaben] sowie ein Link zu einem Beschwerdeverfahren auf der entsprechenden Seite einer Website oder ähnlichen Informationsquelle angegeben.
 
@@ -3588,40 +4512,507 @@ Erhält der Verbraucher die Produktinformationen von einem Kreditvermittler, so 
 
 (3) Bei Kreditverträgen mit einem Verbraucher, der seinen Wohnsitz in einem anderen Mitgliedstaat hat, macht der Kreditgeber diesen auf das FIN-NET aufmerksam (http://ec.europa.eu/internal_market/fin-net/).
 
+Abschnitt „13. Nichteinhaltung der aus dem Kreditvertrag erwachsenden Verpflichtungen: Konsequenzen für den Kreditnehmer“
+
 (1) Kann die Nichteinhaltung einer aus dem Kredit erwachsenden Verpflichtung durch den Verbraucher für diesen finanzielle oder rechtliche Konsequenzen haben, erläutert der Kreditgeber in diesem Abschnitt die wichtigsten Fälle (z. B. Zahlungsverzug/Zahlungsausfall, Nichteinhaltung der in Abschnitt 8 – „Zusätzliche Auflagen“ – genannten Verpflichtungen) und gibt an, wo weitere Informationen hierzu eingeholt werden können.
 
 (2) Der Kreditgeber gibt für jeden dieser Fälle in klarer, leicht verständlicher Form an, welche Sanktionen oder Konsequenzen daraus erwachsen können. Hinweise auf schwerwiegende Konsequenzen sind optisch hervorzuheben.
 
 (3) Kann die zur Besicherung des Kredits verwendete Immobilie an den Kreditgeber zurückgegeben oder übertragen werden, falls der Verbraucher seinen Verpflichtungen nicht nachkommt, so ist in diesem Abschnitt unter Verwendung der Formulierung in Teil A auf diesen Umstand hinzuweisen.
 
+Abschnitt „14. Weitere Angaben“
+
 (1) Im Falle von im Fernabsatz geschlossenen Verträgen enthält dieser Abschnitt sämtliche Angaben zu dem auf den Kreditvertrag anwendbaren Recht oder zur zuständigen Gerichtsbarkeit.
 
-(2) Beabsichtigt der Kreditgeber, während der Vertragslaufzeit mit dem Verbraucher in einer anderen Sprache als der des ESIS-Merkblatts zu kommunizieren, wird dies ebenfalls erwähnt und die Sprache angegeben, in der kommuniziert werden soll. Die Verpflichtung zur vorvertraglichen Information bei Fernabsatzverträgen über die verwendete Sprache gemäß § 312d des Bürgerlichen Gesetzbuchs und Artikel 246b § 1 Absatz 1 Nummer 17 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche bleibt hiervon unberührt.
+(2) Beabsichtigt der Kreditgeber, während der Vertragslaufzeit mit dem Verbraucher in einer anderen Sprache als der des ESIS-Merkblatts zu kommunizieren, wird dies ebenfalls erwähnt und die Sprache angegeben, in der kommuniziert werden soll. Die Verpflichtung zur vorvertraglichen Information bei Fernabsatzverträgen über die verwendete Sprache gemäß § 312d des Bürgerlichen Gesetzbuchs und Artikel 246b § 1 Absatz 1 Nummer 21 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche bleibt hiervon unberührt.
 
 (3) Der Kreditgeber oder der Kreditvermittler weisen auf das Recht des Verbrauchers hin, dass er gegebenenfalls zumindest zum Zeitpunkt der Vorlage eines für den Kreditgeber verbindlichen Angebots eine Ausfertigung des Kreditvertragsentwurfs erhält oder ihm dies angeboten wird.
 
+Abschnitt „15. Aufsichtsbehörde“
+
 Es sind die Behörden anzugeben, die für die Überwachung des vorvertraglichen Stadiums der Kreditvergabe zuständig sind.
 
-### Anlage 7 — (zu Artikel 247 § 6 Absatz 2 und § 12 Absatz 1)
+### Anlage 7 — (weggefallen)
 
-### Anlage 8 — (zu Artikel 247 § 6 Absatz 2 und § 12 Absatz 1)
+### Anlage 8 — (zu Artikel 247 § 6 Absatz 2 und § 12 Absatz 1) Muster für eine Widerrufsinformation für Immobiliar-Verbraucherdarlehensverträge
 
-### Anlage 9 — (zu Artikel 246 Absatz 3)
+(Fundstelle: BGBl. I 2016, S. 433 - 435; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-### Anlage 10 — (zu Artikel 249 § 3)
+Widerrufsinformation
 
-### Anlage 11 — (zu Artikel 250 § 2 Absatz 1)
+Widerrufsrecht
 
-### Anlage 12 — (zu Artikel 250 § 2 Absatz 2)
+Der Darlehensnehmer* kann seine Vertragserklärung innerhalb von 14 Tagen ohne Angabe von Gründen widerrufen. Die Frist beginnt nach Abschluss des Vertrags, aber erst, nachdem der Darlehensnehmer diese Widerrufsinformation erhalten hat. Der Darlehensnehmer hat diese Widerrufsinformation erhalten, wenn sie in der für den Darlehensnehmer bestimmten Ausfertigung seines Antrags oder in der für den Darlehensnehmer bestimmten Ausfertigung der Vertragsurkunde oder in einer für den Darlehensnehmer bestimmten Abschrift seines Antrags oder der Vertragsurkunde enthalten ist und dem Darlehensnehmer eine solche Unterlage zur Verfügung gestellt worden ist. Über eine in den Vertragstext nicht aufgenommene Angabe zum Widerrufsrecht kann der Darlehensnehmer nachträglich auf einem dauerhaften Datenträger informiert werden; die Widerrufsfrist beträgt dann einen Monat. Der Darlehensnehmer ist mit der nachgeholten Widerrufsinformation nochmals auf den Beginn der Widerrufsfrist hinzuweisen. Zur Wahrung der Widerrufsfrist genügt die rechtzeitige Absendung des Widerrufs, wenn die Erklärung auf einem dauerhaften Datenträger (z. B. Brief, Telefax, E-Mail) erfolgt. Der Widerruf ist zu richten an:
 
-### Anlage 13 — (zu Artikel 250 § 4)
+Information über das Erlöschen des Widerrufsrechts
 
-### Anlage 14 — (zu Artikel 251 § 2 Satz 1 Nummer 1 Buchstabe a)
+Das Widerrufsrecht erlischt spätestens zwölf Monate und 14 Tage nach dem Zeitpunkt des Vertragsschlusses oder, sofern dieser Zeitpunkt nach dem Vertragsschluss liegt, dem Zeitpunkt zu dem dem Darlehensnehmer eine für ihn bestimmte Ausfertigung oder Abschrift seines Antrags oder der Vertragsurkunde zur Verfügung gestellt worden ist. Das Widerrufsrecht erlischt auch dann, wenn die Widerrufsinformation oder die Angaben hierzu im Vertrag fehlerhaft waren oder ganz unterblieben sind.
 
-### Anlage 15 — (zu Artikel 251 § 2 Satz 1 Nummer 1 Buchstabe b)
+Widerrufsfolgen
 
-### Anlage 16 — (zu Artikel 251 § 2 Satz 1 Nummer 2 Buchstabe a)
+Der Darlehensnehmer hat innerhalb von 30 Tagen das Darlehen, soweit es bereits ausbezahlt wurde, zurückzuzahlen und für den Zeitraum zwischen der Auszahlung und der Rückzahlung des Darlehens den vereinbarten Sollzins zu entrichten. Die Frist beginnt mit der Absendung der Widerrufserklärung. Für den Zeitraum zwischen Auszahlung und Rückzahlung ist bei vollständiger Inanspruchnahme des Darlehens pro Tag ein Zinsbetrag in Höhe von Euro zu zahlen. Dieser Betrag verringert sich entsprechend, wenn das Darlehen nur teilweise in Anspruch genommen wurde. Wenn der Darlehensnehmer nachweist, dass der Wert seines Gebrauchsvorteils niedriger war als der Vertragszins, muss er nur den niedrigeren Betrag zahlen. Dies kann z. B. in Betracht kommen, wenn der marktübliche Zins geringer war als der Vertragszins.
 
-### Anlage 17 — (zu Artikel 251 § 2 Satz 1 Nummer 2 Buchstabe b)
+Gestaltungshinweise:
 
-### Anlage 18 — (zu Artikel 252 Absatz 1 Satz 1)
+|  | Hier sind einzufügen: Name/Firma und ladungsfähige Anschrift des Widerrufsadressaten. Zusätzlich können angegeben werden: Telefaxnummer, E-Mail-Adresse und/oder, wenn der Darlehensnehmer eine Bestätigung seiner Widerrufserklärung an den Darlehensgeber erhält, auch eine Internet-Adresse. |  |  |
+| --- | --- | --- | --- |
+|  | Bei Anwendung der Gestaltungshinweise , oder ist hier folgende Unterüberschrift einzufügen: |  |  |
+|  | „Besonderheiten bei weiteren Verträgen”. |  |  |
+|  | Bei einem verbundenen Vertrag nach § 358 BGB ist hier einzufügen: |  |  |
+|  | a) | Wenn der Vertrag nicht den Erwerb von Finanzinstrumenten zum Gegenstand hat: |  |
+|  |  | „– | Widerruft der Darlehensnehmer diesen Darlehensvertrag, so ist er auch an den [einsetzen: Bezeichnung des verbundenen Vertrags] (im Folgenden: verbundener Vertrag)** nicht mehr gebunden. |
+|  |  | – | Steht dem Darlehensnehmer in Bezug auf den [einsetzen***: verbundenen Vertrag] ein Widerrufsrecht zu, so ist er mit wirksamem Widerruf des [einsetzen***: verbundenen Vertrags] auch an den Darlehensvertrag nicht mehr gebunden. Für die Rechtsfolgen des Widerrufs sind die in dem [einsetzen***: verbundenen Vertrag] getroffenen Regelungen und die hierfür erteilte Widerrufsbelehrung maßgeblich.“ |
+|  | b) | Wenn der Vertrag den Erwerb von Finanzinstrumenten zum Gegenstand hat: |  |
+|  |  | „– | Widerruft der Darlehensnehmer den [einsetzen: Bezeichnung des verbundenen Vertrags], so ist er auch an den Darlehensvertrag nicht mehr gebunden.“ |
+|  | Bei einem Geschäft, dessen Vertragsgegenstand (die Leistung des Unternehmers) in dem Verbraucherdarlehensvertrag genau angegeben ist und das nicht gleichzeitig die Voraussetzungen eines verbundenen Vertrags gemäß § 358 BGB erfüllt, obwohl das Darlehen ausschließlich zu dessen Finanzierung dient (angegebenes Geschäft gemäß § 360 Absatz 2 Satz 2 BGB), ist hier Folgendes einzufügen: |  |  |
+|  | „– | Steht dem Darlehensnehmer in Bezug auf das [einsetzen: Bezeichnung des im Darlehensvertrag angegebenen Geschäfts] (im Folgenden: angegebenes Geschäft)** ein Widerrufsrecht zu, so ist er mit wirksamem Widerruf des angegebenen Geschäfts auch an diesen Darlehensvertrag nicht mehr gebunden.“ |  |
+|  | Bei einem mit einem Verbraucherdarlehensvertrag zusammenhängenden Vertrag (§ 360 BGB), der nicht gleichzeitig die Voraussetzungen eines verbundenen Vertrags gemäß § 358 BGB erfüllt, kann hier Folgendes eingefügt werden: |  |  |
+|  | „– | Steht dem Darlehensnehmer in Bezug auf diesen Darlehensvertrag ein Widerrufsrecht zu, so ist er mit wirksamem Widerruf des Darlehensvertrags auch an den [einsetzen: Bezeichnung des mit dem Darlehensvertrag zusammenhängenden Vertrags] (im Folgenden: zusammenhängender Vertrag)** nicht mehr gebunden.“ |  |
+|  | Hier ist der genaue Zinsbetrag in Euro pro Tag einzufügen. Centbeträge sind als Dezimalstellen anzugeben. |  |  |
+|  | Erbringt der Darlehensgeber gegenüber öffentlichen Stellen Aufwendungen gemäß § 357b Absatz 3 Satz 5 BGB und will er sich für den Fall des Widerrufs die Geltendmachung dieses Anspruchs vorbehalten, ist hier Folgendes einzufügen: |  |  |
+|  | „– | Der Darlehensnehmer hat dem Darlehensgeber auch die Aufwendungen zu ersetzen, die der Darlehensgeber gegenüber öffentlichen Stellen erbracht hat und nicht zurückverlangen kann.“ |  |
+|  | Bei Anwendung der Gestaltungshinweise , , , , , oder ist hier als Unterüberschrift einzufügen: |  |  |
+|  | „Besonderheiten bei weiteren Verträgen.” |  |  |
+|  | Dies gilt nicht, wenn bei einer entgeltlichen Finanzierungshilfe ausschließlich der Hinweis verwandt wird und weitere Verträge nicht vorliegen. |  |  |
+|  | Liegen mehrere weitere Verträge nebeneinander vor, kann im Folgenden die Unterrichtung gemäß den anwendbaren Gestaltungshinweisen auch durch eine entsprechende, jeweils auf den konkreten Vertrag bezogene, wiederholte Nennung der Hinweise erfolgen. |  |  |
+|  | Bei einem verbundenen Vertrag nach § 358 BGB, der nicht den Erwerb von Finanzinstrumenten zum Gegenstand hat, ist hier Folgendes einzufügen: |  |  |
+|  | „– | Steht dem Darlehensnehmer in Bezug auf [einsetzen***: den verbundenen Vertrag] ein Widerrufsrecht zu, sind im Fall des wirksamen Widerrufs [einsetzen***: des verbundenen Vertrags] Ansprüche des Darlehensgebers auf Zahlung von Zinsen und Kosten aus der Rückabwicklung des Darlehensvertrags gegen den Darlehensnehmer ausgeschlossen.“ |  |
+|  | Bei einem verbundenen Vertrag nach § 358 BGB, der nicht den Erwerb von Finanzinstrumenten zum Gegenstand hat, oder bei einem zusammenhängenden Vertrag, wenn von Gestaltungshinweis Gebrauch gemacht wurde, ist hier Folgendes einzufügen: |  |  |
+|  | „– | Ist der Darlehensnehmer auf Grund des Widerrufs dieses Darlehensvertrags an [einsetzen***: den verbundenen Vertrag und/oder den zusammenhängenden Vertrag] nicht mehr gebunden, sind insoweit die beiderseits empfangenen Leistungen zurückzugewähren.“ |  |
+|  | Bei einem verbundenen Vertrag nach § 358 BGB über die Überlassung einer Sache oder bei einem zusammenhängenden Vertrag, gerichtet auf die Überlassung einer Sache, wenn von Gestaltungshinweis Gebrauch gemacht wurde, ist hier nachstehender Unterabsatz einzufügen: |  |  |
+|  | „– | Der Darlehensnehmer ist nicht verpflichtet, die Sache zurückzusenden, wenn der an [einsetzen***: dem verbundenen Vertrag oder dem zusammenhängenden Vertrag] beteiligte Unternehmer angeboten hat, die Sachen abzuholen. Grundsätzlich trägt der Darlehensnehmer die unmittelbaren Kosten der Rücksendung der Waren. Dies gilt nicht, wenn der an [einsetzen***: dem verbundenen Vertrag oder dem zusammenhängenden Vertrag] beteiligte Unternehmer sich bereit erklärt hat, diese Kosten zu tragen, oder er es unterlassen hat, den Verbraucher über die Pflicht, die unmittelbaren Kosten der Rücksendung zu tragen, zu unterrichten. Bei außerhalb von Geschäftsräumen geschlossenen Verträgen, bei denen die Waren zum Zeitpunkt des Vertragsschlusses zur Wohnung des Verbrauchers gebracht worden sind, ist der Unternehmer verpflichtet, die Waren auf eigene Kosten abzuholen, wenn die Waren so beschaffen sind, dass sie nicht per Post zurückgesandt werden können.“ |  |
+|  | Der Unterabsatz kann wie folgt ergänzt werden: |  |  |
+|  | „Wenn der Darlehensnehmer die auf Grund [einsetzen***: des verbundenen Vertrags oder des zusammenhängenden Vertrags] überlassene Sache nicht oder teilweise nicht oder nur in verschlechtertem Zustand zurückgewähren kann, hat er insoweit Wertersatz zu leisten. Dies kommt allerdings nur in Betracht, wenn der Wertverlust auf einen Umgang mit den Waren zurückzuführen ist, der zur Prüfung der Beschaffenheit, der Eigenschaften und der Funktionsweise der Waren nicht notwendig war.” |  |  |
+|  | Bei einem Vertrag über eine entgeltliche Finanzierungshilfe gilt Folgendes: |  |  |
+|  | a) | Ist Vertragsgegenstand die Überlassung einer Sache mit Ausnahme der Lieferung von Wasser, Gas oder Strom, die nicht in einem begrenzten Volumen oder in einer bestimmten Menge zum Verkauf angeboten werden, sind hier die konkreten Hinweise entsprechend Gestaltungshinweis Buchstabe a und b der Anlage 1 zu Artikel 246a § 1 Absatz 2 Satz 2 EGBGB zu geben. |  |
+|  |  | Diese können durch die konkreten Hinweise entsprechend Gestaltungshinweis Buchstabe c der Anlage 1 zu Artikel 246a § 1 Absatz 2 Satz 2 EGBGB ergänzt werden. |  |
+|  | b) | Ist Vertragsgegenstand die Erbringung einer Finanzdienstleistung, kann hier folgender Hinweis gegeben werden: |  |
+|  |  | „Der Darlehensnehmer ist zur Zahlung von Wertersatz für die bis zum Widerruf erbrachte Dienstleistung verpflichtet, wenn er ausdrücklich zugestimmt hat, dass vor dem Ende der Widerrufsfrist mit der Ausführung der Gegenleistung begonnen wird. Besteht eine Verpflichtung zur Zahlung von Wertersatz, kann dies dazu führen, dass der Darlehensnehmer die vertraglichen Zahlungsverpflichtungen für den Zeitraum bis zum Widerruf dennoch erfüllen muss.” |  |
+|  | c) | Ist Vertragsgegenstand die Erbringung einer Dienstleistung, die nicht in der Überlassung einer Sache gemäß Buchstabe a oder in einer Finanzdienstleistung besteht, oder die Lieferung von Wasser, Gas oder Strom, wenn sie nicht in einem begrenzten Volumen oder in einer bestimmten Menge zum Verkauf angeboten werden, oder die Lieferung von Fernwärme, können hier die konkreten Hinweise entsprechend Gestaltungshinweis der Anlage 1 zu Artikel 246a § 1 Absatz 2 Satz 2 EGBGB gegeben werden. |  |
+|  | d) | Ist Vertragsgegenstand die Lieferung von nicht auf einem körperlichen Datenträger befindlichen digitalen Inhalten, kann hier folgender Hinweis gegeben werden: |  |
+|  |  | „Der Darlehensnehmer ist zur Zahlung von Wertersatz für die bis zum Widerruf gelieferten digitalen Inhalte verpflichtet, wenn er ausdrücklich zugestimmt hat, dass vor dem Ende der Widerrufsfrist mit der Lieferung der digitalen Inhalte begonnen wird.” |  |
+|  | Bei einem angegebenen Geschäft nach § 360 Absatz 2 Satz 2 BGB ist hier Folgendes einzufügen: |  |  |
+|  | „– | Ist der Darlehensnehmer auf Grund des Widerrufs des [einsetzen***: angegebenen Geschäfts] an den Darlehensvertrag nicht mehr gebunden, führt das hinsichtlich des Darlehensvertrags zu den gleichen Folgen, die eintreten würden, wenn der Darlehensvertrag selbst widerrufen worden wäre (vgl. oben unter „Widerrufsfolgen“).“ |  |
+|  | Bei einem verbundenen Vertrag nach § 358 BGB, der nicht den Erwerb von Finanzinstrumenten zum Gegenstand hat, ist hier Folgendes einzufügen: |  |  |
+|  | „– | Wenn der Darlehensnehmer infolge des Widerrufs des Darlehensvertrags nicht mehr an den weiteren Vertrag gebunden ist oder infolge des Widerrufs des weiteren Vertrags nicht mehr an den Darlehensvertrag gebunden ist, gilt ergänzend Folgendes: Ist das Darlehen bei Wirksamwerden des Widerrufs dem Vertragspartner des Darlehensnehmers aus [einsetzen***: dem verbundenen Vertrag] bereits zugeflossen, tritt der Darlehensgeber im Verhältnis zum Darlehensnehmer hinsichtlich der Rechtsfolgen des Widerrufs in die Rechte und Pflichten des Vertragspartners aus dem weiteren Vertrag ein.“ |  |
+|  | Dieser Hinweis entfällt, wenn der Darlehensgeber zugleich Vertragspartner des Darlehensnehmers aus dem weiteren Vertrag ist. |  |  |
+|  | Bei einem verbundenen Vertrag nach § 358 BGB, der nicht den Erwerb von Finanzinstrumenten zum Gegenstand hat, sind hier folgende Überschrift und folgender Hinweis einzufügen: |  |  |
+|  | „Einwendungen bei verbundenen Verträgen.“ |  |  |
+|  | „Der Darlehensnehmer kann die Rückzahlung des Darlehens verweigern, soweit ihn Einwendungen berechtigen würden, seine Leistung gegenüber dem Vertragspartner aus dem verbundenen Vertrag zu verweigern. Dies gilt nicht, wenn der Rechtsgrund für die Einwendung auf einer Vereinbarung beruht, die zwischen dem Darlehensnehmer und dem anderen Vertragspartner nach dem Abschluss des Darlehensvertrags getroffen wurde. Kann der Darlehensnehmer von dem anderen Vertragspartner Nacherfüllung verlangen, so kann er die Rückzahlung des Darlehens erst verweigern, wenn die Nacherfüllung fehlgeschlagen ist.“ |  |  |
+|  | Dieser Hinweis und die Überschrift können entfallen, wenn der Darlehensgeber weiß, dass das finanzierte Entgelt weniger als 200 Euro beträgt. |  |  |
+| * | Die Vertragsparteien können auch direkt angesprochen werden (z. B. „Sie“, „Wir“). Es kann auch die weibliche Form der jeweiligen Bezeichnung und/oder die genaue Bezeichnung der Vertragsparteien verwendet werden. Es können auch die Bezeichnungen „Kreditnehmer“ und „Kreditgeber“ verwendet werden. Bei entgeltlichen Finanzierungshilfen sind die Bezeichnungen entsprechend anzupassen, beispielsweise mit „Leasinggeber“ und „Leasingnehmer“. |  |  |
+| ** | Dieser Klammerzusatz entfällt bei durchgängiger genauer Bezeichnung des Vertrags/Geschäfts. |  |  |
+| *** | Die Bezugnahme auf den betreffenden Vertrag/auf das betreffende Geschäft kann nach erstmaliger genauer Bezeichnung im Weiteren durch Verwendung der allgemeinen Bezeichnung des jeweiligen Vertrags/Geschäfts (verbundener Vertrag, angegebenes Geschäft, zusammenhängender Vertrag) erfolgen. |  |  |
+
+### Anlage 9 — (weggefallen)
+
+### Anlage 10 — (zu Artikel 249 § 3) Muster für die Widerrufsbelehrung bei Verbraucherbauverträgen
+
+(Fundstelle: BGBl. I 2017, 979)
+
+Widerrufsbelehrung
+
+Widerrufsrecht
+
+Sie haben das Recht, binnen 14 Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen.
+
+Die Widerrufsfrist beträgt 14 Tage ab dem Tag des Vertragsabschlusses. Sie beginnt nicht zu laufen, bevor Sie diese Belehrung in Textform erhalten haben.
+
+Um Ihr Widerrufsrecht auszuüben, müssen Sie uns (*) mittels einer eindeutigen Erklärung (z. B. Brief, Telefax oder E-Mail) über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren.
+
+Zur Wahrung der Widerrufsfrist reicht es aus, dass Sie die Erklärung über die Ausübung des Widerrufsrechts vor Ablauf der Widerrufsfrist absenden.
+
+Folgen des Widerrufs
+
+Wenn Sie diesen Vertrag widerrufen, haben wir Ihnen alle Zahlungen, die wir von Ihnen erhalten haben, unverzüglich zurückzuzahlen.
+
+Sie müssen uns im Falle des Widerrufs alle Leistungen zurückgeben, die Sie bis zum Widerruf von uns erhalten haben. Ist die Rückgewähr einer Leistung ihrer Natur nach ausgeschlossen, lassen sich etwa verwendete Baumaterialien nicht ohne Zerstörung entfernen, müssen Sie Wertersatz dafür bezahlen.
+
+| Gestaltungshinweis: |  |
+| --- | --- |
+| * | Fügen Sie Ihren Namen oder den Namen Ihres Unternehmens, Ihre Anschrift und Ihre Telefonnummer ein. Sofern verfügbar sind zusätzlich anzugeben: Ihre Telefaxnummer und E-Mail-Adresse. |
+
+### Anlage 11 — (zu Artikel 250 § 2 Absatz 1) Muster für das Formblatt zur Unterrichtung des Reisenden bei einer Pauschalreise nach § 651a des Bürgerlichen Gesetzbuchs
+
+(Fundstelle: BGBl. I 2017, 2409 — 2410; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Bei der Ihnen angebotenen Kombination von Reiseleistungen handelt es sich um eine Pauschalreise im Sinne der Richtlinie (EU) 2015/2302.
+
+Daher können Sie alle EU-Rechte in Anspruch nehmen, die für Pauschalreisen gelten. Das Unternehmen trägt die volle Verantwortung für die ordnungsgemäße Durchführung der gesamten Pauschalreise.
+
+Zudem verfügt das Unternehmen über die gesetzlich vorgeschriebene Absicherung für die Rückzahlung Ihrer Zahlungen und, falls der Transport in der Pauschalreise inbegriffen ist, zur Sicherstellung Ihrer Rückbeförderung im Fall seiner Insolvenz.
+
+Wichtigste Rechte nach der Richtlinie (EU) 2015/2302 – Die Reisenden erhalten alle wesentlichen Informationen über die Pauschalreise vor Abschluss des Pauschalreisevertrags. – Es haftet immer mindestens ein Unternehmer für die ordnungsgemäße Erbringung aller im Vertrag inbegriffenen Reiseleistungen. – Die Reisenden erhalten eine Notruftelefonnummer oder Angaben zu einer Kontaktstelle, über die sie sich mit dem Reiseveranstalter oder dem Reisebüro in Verbindung setzen können. – Die Reisenden können die Pauschalreise – innerhalb einer angemessenen Frist und unter Umständen unter zusätzlichen Kosten – auf eine andere Person übertragen. – Der Preis der Pauschalreise darf nur erhöht werden, wenn bestimmte Kosten (zum Beispiel Treibstoffpreise) sich erhöhen und wenn dies im Vertrag ausdrücklich vorgesehen ist, und in jedem Fall bis spätestens 20 Tage vor Beginn der Pauschalreise. Wenn die Preiserhöhung 8 % des Pauschalreisepreises übersteigt, kann der Reisende vom Vertrag zurücktreten. Wenn sich ein Reiseveranstalter das Recht auf eine Preiserhöhung vorbehält, hat der Reisende das Recht auf eine Preissenkung, wenn die entsprechenden Kosten sich verringern. – Die Reisenden können ohne Zahlung einer Rücktrittsgebühr vom Vertrag zurücktreten und erhalten eine volle Erstattung aller Zahlungen, wenn einer der wesentlichen Bestandteile der Pauschalreise mit Ausnahme des Preises erheblich geändert wird. Wenn der für die Pauschalreise verantwortliche Unternehmer die Pauschalreise vor Beginn der Pauschalreise absagt, haben die Reisenden Anspruch auf eine Kostenerstattung und unter Umständen auf eine Entschädigung. – Die Reisenden können bei Eintritt außergewöhnlicher Umstände vor Beginn der Pauschalreise ohne Zahlung einer Rücktrittsgebühr vom Vertrag zurücktreten, beispielsweise wenn am Bestimmungsort schwerwiegende Sicherheitsprobleme bestehen, die die Pauschalreise voraussichtlich beeinträchtigen. – Zudem können die Reisenden jederzeit vor Beginn der Pauschalreise gegen Zahlung einer angemessenen und vertretbaren Rücktrittsgebühr vom Vertrag zurücktreten. – Können nach Beginn der Pauschalreise wesentliche Bestandteile der Pauschalreise nicht vereinbarungsgemäß durchgeführt werden, so sind dem Reisenden angemessene andere Vorkehrungen ohne Mehrkosten anzubieten. Der Reisende kann ohne Zahlung einer Rücktrittsgebühr vom Vertrag zurücktreten (in der Bundesrepublik Deutschland heißt dieses Recht „Kündigung“), wenn Leistungen nicht gemäß dem Vertrag erbracht werden und dies erhebliche Auswirkungen auf die Erbringung der vertraglichen Pauschalreiseleistungen hat und der Reiseveranstalter es versäumt, Abhilfe zu schaffen. – Der Reisende hat Anspruch auf eine Preisminderung und/oder Schadenersatz, wenn die Reiseleistungen nicht oder nicht ordnungsgemäß erbracht werden. – Der Reiseveranstalter leistet dem Reisenden Beistand, wenn dieser sich in Schwierigkeiten befindet. – Im Fall der Insolvenz des Reiseveranstalters oder – in einigen Mitgliedstaaten – des Reisevermittlers werden Zahlungen zurückerstattet. Tritt die Insolvenz des Reiseveranstalters oder, sofern einschlägig, des Reisevermittlers nach Beginn der Pauschalreise ein und ist die Beförderung Bestandteil der Pauschalreise, so wird die Rückbeförderung der Reisenden gewährleistet. hat eine Insolvenzabsicherung mit abgeschlossen.* Die Reisenden können diese Einrichtung oder gegebenenfalls die zuständige Behörde ( ) kontaktieren, wenn ihnen Leistungen aufgrund der Insolvenz von verweigert werden.*
+
+Gestaltungshinweise:
+
+Bei Tagesreisen, deren Reisepreis 500 Euro übersteigt, ist anstelle des vorangegangenen Satzes der folgende Satz einzufügen: „Bei der Ihnen angebotenen Kombination von Reiseleistungen handelt es sich um eine Tagesreise, die nach den Vorschriften des Bürgerlichen Gesetzbuchs wie eine Pauschalreise im Sinne der Richtlinie (EU) 2015/2302 behandelt wird.“
+
+Hier ist die Firma/der Name des Reiseveranstalters einzufügen.
+
+Werden die Informationen auf einer Webseite für den elektronischen Geschäftsverkehr zur Verfügung gestellt, ist hier die mit den Wörtern „Weiterführende Informationen zu Ihren wichtigsten Rechten nach der Richtlinie (EU) 2015/2302“ beschriftete Hyperlink-Schaltfläche einzufügen, nach deren Betätigung die Informationen zu zur Verfügung gestellt werden.
+
+Die Informationen über die wichtigsten Rechte nach der Richtlinie (EU) 2015/2302 werden entweder nach Betätigung der Hyperlink-Schaltfläche zu zur Verfügung gestellt oder, wenn die Informationen nicht auf einer Webseite für den elektronischen Geschäftsverkehr zur Verfügung gestellt werden, den Informationen im ersten Kasten unmittelbar unterhalb des Kastens angefügt.
+
+Hier ist einzufügen:
+
+a) wenn ein Fall des § 651s des Bürgerlichen Gesetzbuchs vorliegt: Name der Einrichtung, die den Insolvenzschutz bietet,
+
+b) in allen anderen Fällen: Name des Absicherers (§ 651r Absatz 3 des Bürgerlichen Gesetzbuchs).
+
+Hier sind einzufügen:
+
+a) wenn ein Fall des § 651s des Bürgerlichen Gesetzbuchs vorliegt: Kontaktdaten der Einrichtung, die den Insolvenzschutz bietet, und gegebenenfalls Name und Kontaktdaten der zuständigen Behörde, jeweils einschließlich der Anschrift des Ortes, an dem sie ihren Sitz hat, der E-Mail-Adresse und der Telefonnummer,
+
+b) in allen anderen Fällen: Kontaktdaten des Absicherers (§ 651r Absatz 3 des Bürgerlichen Gesetzbuchs) einschließlich der Anschrift des Ortes, an dem er niedergelassen ist, der E-Mail-Adresse und der Telefonnummer.
+
+Hier ist einzufügen:
+
+a) wenn die Informationen auf einer Webseite für den elektronischen Geschäftsverkehr zur Verfügung gestellt werden: die mit den Wörtern „Richtlinie (EU) 2015/2302 in der in das nationale Recht umgesetzten Form“ beschriftete Hyperlink-Schaltfläche, nach deren Betätigung eine Weiterleitung auf die Webseite www.umsetzung-richtlinie-eu2015-2302.de erfolgt,
+
+b) wenn die Informationen nicht auf einer Webseite für den elektronischen Geschäftsverkehr zur Verfügung gestellt werden: „Webseite, auf der die Richtlinie (EU) 2015/2302 in der in das nationale Recht umgesetzten Form zu finden ist: www.umsetzung-richtlinie-eu2015-2302.de“.
+
+Besteht gemäß § 651r Absatz 1 des Bürgerlichen Gesetzbuchs keine Verpflichtung des Reiseveranstalters zur Insolvenzsicherung, weil der Reiseveranstalter vor Beendigung der Pauschalreise keine Zahlungen des Reisenden auf den Reisepreis annimmt und der Vertrag keine Rückbeförderung des Reisenden umfasst, entfallen diese Sätze.
+
+### Anlage 12 — (zu Artikel 250 § 2 Absatz 2) Muster für das Formblatt zur Unterrichtung des Reisenden bei Verträgen über Gastschulaufenthalte nach § 651u des Bürgerlichen Gesetzbuchs
+
+(Fundstelle: BGBl. I 2017, 2411 — 2412; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Auf den Ihnen angebotenen Vertrag finden die Vorschriften des Bürgerlichen Gesetzbuchs über Pauschalreisen entsprechende Anwendung.
+
+Daher können Sie Rechte in Anspruch nehmen, die für Pauschalreisen gelten. Bei einem Gastschulaufenthalt gelten darüber hinaus die besonderen Bestimmungen des § 651u Absatz 2 bis 4 des Bürgerlichen Gesetzbuchs, insbesondere für den Rücktritt vom Vertrag vor Reisebeginn und für die Kündigung.
+
+Das Unternehmen verfügt über die gesetzlich vorgeschriebene Absicherung für den Fall seiner Insolvenz. Die Absicherung umfasst die Rückzahlung Ihrer Zahlungen und, falls der Vertrag die Beförderung umfasst, die Sicherstellung der Rückbeförderung.*
+
+Ihre wichtigsten Rechte nach den Vorschriften des Bürgerlichen Gesetzbuchs – Die Reisenden, d. h. in aller Regel nicht die Gastschüler selbst, sondern die Vertragspartner des Reiseveranstalters, erhalten alle wesentlichen Informationen über die Pauschalreise vor Abschluss des Vertrags. – Es haftet immer mindestens ein Unternehmer für die ordnungsgemäße Erbringung der von dem Vertrag umfassten Reiseleistungen. – Die Reisenden erhalten eine Notruftelefonnummer oder Angaben zu einer Kontaktstelle, über die sie sich mit dem Reiseveranstalter oder dem Reisebüro in Verbindung setzen können. – Die Reisenden können die Pauschalreise – innerhalb einer angemessenen Frist und unter Umständen unter zusätzlichen Kosten – auf eine andere Person übertragen. – Der Reisepreis darf nur erhöht werden, wenn bestimmte Kosten (zum Beispiel Treibstoffpreise) sich erhöhen und die Preiserhöhung im Vertrag ausdrücklich vorgesehen ist. Eine Preiserhöhung ist nur wirksam, wenn die Unterrichtung des Reisenden nicht später als 20 Tage vor Reisebeginn erfolgt. Übersteigt die Preiserhöhung 8 % des Reisepreises, kann der Reisende vom Vertrag zurücktreten. Wenn sich ein Reiseveranstalter das Recht auf eine Preiserhöhung vorbehält, hat der Reisende das Recht auf eine Preissenkung, wenn die entsprechenden Kosten sich verringern. – Die Reisenden können ohne Zahlung einer Rücktrittsgebühr vom Vertrag zurücktreten und erhalten eine volle Erstattung aller Zahlungen, wenn einer der wesentlichen Bestandteile der Pauschalreise mit Ausnahme des Preises erheblich geändert wird. Wenn der Reiseveranstalter die Pauschalreise vor Reisebeginn absagt, haben die Reisenden Anspruch auf eine Kostenerstattung und unter Umständen auf eine Entschädigung. – Die Reisenden können bei Eintritt außergewöhnlicher Umstände vor Reisebeginn ohne Zahlung einer Rücktrittsgebühr vom Vertrag zurücktreten, beispielsweise wenn am Bestimmungsort schwerwiegende Sicherheitsprobleme bestehen, die die Pauschalreise voraussichtlich beeinträchtigen. – Zudem können die Reisenden vor Reisebeginn jederzeit, d. h. ohne weitere Voraussetzungen, vom Vertrag zurücktreten, gegebenenfalls gegen Zahlung einer angemessenen Rücktrittsgebühr. – Der Reisende kann den Vertrag bis zur Beendigung der Reise auch jederzeit kündigen. Der Reiseveranstalter ist dann berechtigt, den vereinbarten Reisepreis abzüglich ersparter Aufwendungen zu verlangen. Der Reiseveranstalter ist verpflichtet, die infolge der Kündigung notwendigen Maßnahmen zu treffen. Er hat insbesondere, falls der Vertrag die Beförderung des Gastschülers umfasst, für dessen Rückbeförderung zu sorgen. Die Mehrkosten trägt in diesem Fall der Reisende. – Kann nach Reisebeginn ein erheblicher Teil der Reiseleistungen nicht vereinbarungsgemäß durchgeführt werden, so sind dem Reisenden ohne Mehrkosten angemessene Ersatzleistungen anzubieten. Der Reisende kann den Vertrag kostenfrei kündigen, wenn Leistungen nicht gemäß dem Vertrag erbracht werden, die Pauschalreise hierdurch erheblich beeinträchtigt wird und der Reiseveranstalter es versäumt, Abhilfe zu schaffen. In diesem Fall trägt der Reiseveranstalter die Mehrkosten für eine gegebenenfalls zu veranlassende Rückbeförderung des Gastschülers. – Der Reisende hat Anspruch auf eine Preisminderung und/oder Schadenersatz, wenn die Leistungen nicht oder nicht ordnungsgemäß erbracht werden. – Der Reiseveranstalter leistet dem Reisenden bzw. dem Gastschüler Beistand, wenn dieser sich in Schwierigkeiten befindet. – Im Fall der Insolvenz des Reiseveranstalters werden Zahlungen zurückerstattet. Tritt die Insolvenz des Reiseveranstalters nach Reisebeginn ein und ist die Beförderung Bestandteil der Pauschalreise, so wird die Rückbeförderung des Gastschülers gewährleistet. hat eine Insolvenzabsicherung mit abgeschlossen.* Die Reisenden können diese Einrichtung oder gegebenenfalls die zuständige Behörde ( ) kontaktieren, wenn ihnen Leistungen aufgrund der Insolvenz von verweigert werden.*
+
+Gestaltungshinweise:
+
+Hier ist die Firma/der Name des Reiseveranstalters einzufügen.
+
+Werden die Informationen auf einer Webseite für den elektronischen Geschäftsverkehr zur Verfügung gestellt, ist hier die mit den Wörtern „Weiterführende Informationen zu Ihren wichtigsten Rechten nach den Vorschriften des Bürgerlichen Gesetzbuchs“ beschriftete Hyperlink-Schaltfläche einzufügen, nach deren Betätigung die Informationen zu zur Verfügung gestellt werden.
+
+Die Informationen über die wichtigsten Rechte werden entweder nach Betätigung der Hyperlink-Schaltfläche zu zur Verfügung gestellt oder, wenn die Informationen nicht auf einer Webseite für den elektronischen Geschäftsverkehr zur Verfügung gestellt werden, den Informationen im ersten Kasten unmittelbar unterhalb des Kastens angefügt.
+
+Hier ist einzufügen:
+
+a) wenn ein Fall des § 651s des Bürgerlichen Gesetzbuchs vorliegt: Name der Einrichtung, die den Insolvenzschutz bietet,
+
+b) in allen anderen Fällen: Name des Absicherers (§ 651r Absatz 3 des Bürgerlichen Gesetzbuchs).
+
+Hier sind einzufügen:
+
+a) wenn ein Fall des § 651s des Bürgerlichen Gesetzbuchs vorliegt: Kontaktdaten der Einrichtung, die den Insolvenzschutz bietet, und gegebenenfalls Name und Kontaktdaten der zuständigen Behörde, jeweils einschließlich der Anschrift des Ortes, an dem sie ihren Sitz hat, der E-Mail-Adresse und der Telefonnummer,
+
+b) in allen anderen Fällen: Kontaktdaten des Absicherers (§ 651r Absatz 3 des Bürgerlichen Gesetzbuchs) einschließlich der Anschrift des Ortes, an dem er niedergelassen ist, der E-Mail-Adresse und der Telefonnummer.
+
+Hier ist einzufügen:
+
+a) wenn die Informationen auf einer Webseite für den elektronischen Geschäftsverkehr zur Verfügung gestellt werden: die mit den Wörtern „Weiterleitung zur Gesamtausgabe des Bürgerlichen Gesetzbuchs“ beschriftete Hyperlink-Schaltfläche, nach deren Betätigung eine Weiterleitung auf die Webseite www.gesetze-im-internet.de/bgb erfolgt,
+
+b) wenn die Informationen nicht auf einer Webseite für den elektronischen Geschäftsverkehr zur Verfügung gestellt werden: „Webseite, auf welcher die Gesamtausgabe des Bürgerlichen Gesetzbuchs zu finden ist: www.gesetze-im-internet.de/bgb“.
+
+Besteht gemäß § 651r Absatz 1 des Bürgerlichen Gesetzbuchs keine Verpflichtung des Reiseveranstalters zur Insolvenzsicherung, weil der Reiseveranstalter vor Beendigung der Pauschalreise keine Zahlungen des Reisenden auf den Reisepreis annimmt und der Vertrag keine Rückbeförderung des Reisenden umfasst, entfallen diese Sätze.
+
+### Anlage 13 — (zu Artikel 250 § 4) Muster für das Formblatt zur Unterrichtung des Reisenden bei einer Pauschalreise nach § 651c des Bürgerlichen Gesetzbuchs
+
+(Fundstelle: BGBl. I 2017, 2413 — 2414; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Wenn Sie innerhalb von 24 Stunden ab Eingang der Buchungsbestätigung des Unternehmens einen Vertrag mit dem Unternehmen schließen, handelt es sich bei den von und zu erbringenden Reiseleistungen um eine Pauschalreise im Sinne der Richtlinie (EU) 2015/2302.
+
+Daher können Sie alle EU-Rechte in Anspruch nehmen, die für Pauschalreisen gelten. Das Unternehmen trägt die volle Verantwortung für die ordnungsgemäße Durchführung der gesamten Pauschalreise.
+
+Zudem verfügt das Unternehmen über die gesetzlich vorgeschriebene Absicherung für die Rückzahlung Ihrer Zahlungen und, falls der Transport in der Pauschalreise inbegriffen ist, zur Sicherstellung Ihrer Rückbeförderung im Fall seiner Insolvenz.
+
+Wichtigste Rechte nach der Richtlinie (EU) 2015/2302 – Die Reisenden erhalten alle wesentlichen Informationen über die Pauschalreise vor Abschluss des Pauschalreisevertrags. – Es haftet immer mindestens ein Unternehmer für die ordnungsgemäße Erbringung aller im Vertrag inbegriffenen Reiseleistungen. – Die Reisenden erhalten eine Notruftelefonnummer oder Angaben zu einer Kontaktstelle, über die sie sich mit dem Reiseveranstalter oder dem Reisebüro in Verbindung setzen können. – Die Reisenden können die Pauschalreise – innerhalb einer angemessenen Frist und unter Umständen unter zusätzlichen Kosten – auf eine andere Person übertragen. – Der Preis der Pauschalreise darf nur erhöht werden, wenn bestimmte Kosten (zum Beispiel Treibstoffpreise) sich erhöhen und wenn dies im Vertrag ausdrücklich vorgesehen ist, und in jedem Fall bis spätestens 20 Tage vor Beginn der Pauschalreise. Wenn die Preiserhöhung 8 % des Pauschalreisepreises übersteigt, kann der Reisende vom Vertrag zurücktreten. Wenn sich ein Reiseveranstalter das Recht auf eine Preiserhöhung vorbehält, hat der Reisende das Recht auf eine Preissenkung, wenn die entsprechenden Kosten sich verringern. – Die Reisenden können ohne Zahlung einer Rücktrittsgebühr vom Vertrag zurücktreten und erhalten eine volle Erstattung aller Zahlungen, wenn einer der wesentlichen Bestandteile der Pauschalreise mit Ausnahme des Preises erheblich geändert wird. Wenn der für die Pauschalreise verantwortliche Unternehmer die Pauschalreise vor Beginn der Pauschalreise absagt, haben die Reisenden Anspruch auf eine Kostenerstattung und unter Umständen auf eine Entschädigung. – Die Reisenden können bei Eintritt außergewöhnlicher Umstände vor Beginn der Pauschalreise ohne Zahlung einer Rücktrittsgebühr vom Vertrag zurücktreten, beispielsweise wenn am Bestimmungsort schwerwiegende Sicherheitsprobleme bestehen, die die Pauschalreise voraussichtlich beeinträchtigen. – Zudem können die Reisenden jederzeit vor Beginn der Pauschalreise gegen Zahlung einer angemessenen und vertretbaren Rücktrittsgebühr vom Vertrag zurücktreten. – Können nach Beginn der Pauschalreise wesentliche Bestandteile der Pauschalreise nicht vereinbarungsgemäß durchgeführt werden, so sind dem Reisenden angemessene andere Vorkehrungen ohne Mehrkosten anzubieten. Der Reisende kann ohne Zahlung einer Rücktrittsgebühr vom Vertrag zurücktreten (in der Bundesrepublik Deutschland heißt dieses Recht „Kündigung“), wenn Leistungen nicht gemäß dem Vertrag erbracht werden und dies erhebliche Auswirkungen auf die Erbringung der vertraglichen Pauschalreiseleistungen hat und der Reiseveranstalter es versäumt, Abhilfe zu schaffen. – Der Reisende hat Anspruch auf eine Preisminderung und/oder Schadenersatz, wenn die Reiseleistungen nicht oder nicht ordnungsgemäß erbracht werden. – Der Reiseveranstalter leistet dem Reisenden Beistand, wenn dieser sich in Schwierigkeiten befindet. – Im Fall der Insolvenz des Reiseveranstalters oder – in einigen Mitgliedstaaten – des Reisevermittlers werden Zahlungen zurückerstattet. Tritt die Insolvenz des Reiseveranstalters oder, sofern einschlägig, des Reisevermittlers nach Beginn der Pauschalreise ein und ist die Beförderung Bestandteil der Pauschalreise, so wird die Rückbeförderung der Reisenden gewährleistet. hat eine Insolvenzabsicherung mit abgeschlossen.* Die Reisenden können diese Einrichtung oder gegebenenfalls die zuständige Behörde ( ) kontaktieren, wenn ihnen Leistungen aufgrund der Insolvenz von verweigert werden.*
+
+Gestaltungshinweise:
+
+Hier ist die Firma/der Name des als Reiseveranstalter anzusehenden Unternehmers (§ 651c Absatz 1 des Bürgerlichen Gesetzbuchs) einzufügen.
+
+Hier ist die Firma/der Name jedes anderen Unternehmers einzutragen, dem nach § 651c Absatz 1 Nummer 2 des Bürgerlichen Gesetzbuchs Daten übermittelt werden.
+
+Hier ist die mit den Wörtern „Weiterführende Informationen zu Ihren wichtigsten Rechten nach der Richtlinie (EU) 2015/2302“ beschriftete Hyperlink-Schaltfläche einzufügen, nach deren Betätigung die Informationen zu zur Verfügung gestellt werden.
+
+Die Informationen über die wichtigsten Rechte nach der Richtlinie (EU) 2015/2302 werden nach Betätigung der Hyperlink-Schaltfläche zu zur Verfügung gestellt.
+
+Hier ist einzufügen:
+
+a) wenn ein Fall des § 651s des Bürgerlichen Gesetzbuchs vorliegt: Name der Einrichtung, die den Insolvenzschutz bietet,
+
+b) in allen anderen Fällen: Name des Absicherers (§ 651r Absatz 3 des Bürgerlichen Gesetzbuchs).
+
+Hier sind einzufügen:
+
+a) wenn ein Fall des § 651s des Bürgerlichen Gesetzbuchs vorliegt: Kontaktdaten der Einrichtung, die den Insolvenzschutz bietet, und gegebenenfalls Name und Kontaktdaten der zuständigen Behörde, jeweils einschließlich der Anschrift des Ortes, an dem sie ihren Sitz hat, der E-Mail-Adresse und der Telefonnummer,
+
+b) in allen anderen Fällen: Kontaktdaten des Absicherers (§ 651r Absatz 3 des Bürgerlichen Gesetzbuchs) einschließlich der Anschrift des Ortes, an dem er niedergelassen ist, der E-Mail-Adresse und der Telefonnummer.
+
+Hier ist die mit den Wörtern „Richtlinie (EU) 2015/2302 in der in das nationale Recht umgesetzten Form“ beschriftete Hyperlink-Schaltfläche einzufügen, nach deren Betätigung eine Weiterleitung auf die Webseite www.umsetzung-richtlinie-eu2015-2302.de erfolgt.
+
+Besteht gemäß § 651r Absatz 1 des Bürgerlichen Gesetzbuchs keine Verpflichtung des als Reiseveranstalter anzusehenden Unternehmers zur Insolvenzsicherung, weil der als Reiseveranstalter anzusehende Unternehmer vor Beendigung der Pauschalreise keine Zahlungen des Reisenden auf den Reisepreis annimmt und der Vertrag keine Rückbeförderung des Reisenden umfasst, entfallen diese Sätze.
+
+### Anlage 14 — (zu Artikel 251 § 2 Satz 1 Nummer 1 Buchstabe a) Muster für das Formblatt zur Unterrichtung des Reisenden, wenn der Vermittler verbundener Reiseleistungen ein Beförderer ist, mit dem der Reisende einen die Rückbeförderung umfassenden Vertrag geschlossen hat, und die Vermittlung nach § 651w Absatz 1 Satz 1 Nummer 1 des Bürgerlichen Gesetzbuchs erfolgt
+
+(Fundstelle: BGBl. I 2017, 2415; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Bei Buchung zusätzlicher Reiseleistungen für Ihre Reise über im Anschluss an die Auswahl und Zahlung einer Reiseleistung können Sie die nach der Richtlinie (EU) 2015/2302 für Pauschalreisen geltenden Rechte NICHT in Anspruch nehmen.
+
+Daher ist nicht für die ordnungsgemäße Erbringung solcher zusätzlichen Reiseleistungen verantwortlich. Bei Problemen wenden Sie sich bitte an den jeweiligen Leistungserbringer.
+
+Bei Buchung zusätzlicher Reiseleistungen bei demselben Besuch des Buchungsportals werden diese Reiseleistungen jedoch Teil verbundener Reiseleistungen. In diesem Fall verfügt über die nach dem EU-Recht vorgeschriebene Absicherung für die Erstattung Ihrer Zahlungen an für Dienstleistungen, die aufgrund der Insolvenz von nicht erbracht wurden, sowie erforderlichenfalls für Ihre Rückbeförderung an den Abreiseort. Beachten Sie bitte, dass dies im Fall einer Insolvenz des betreffenden Leistungserbringers keine Erstattung bewirkt.
+
+hat eine Insolvenzabsicherung mit abgeschlossen.
+
+Die Reisenden können diese Einrichtung oder gegebenenfalls die zuständige Behörde ( ) kontaktieren, wenn ihnen Reiseleistungen aufgrund der Insolvenz von verweigert werden.
+
+Hinweis: Diese Insolvenzabsicherung gilt nicht für Verträge mit anderen Parteien als , die trotz der Insolvenz des Unternehmens erfüllt werden können.
+
+Gestaltungshinweise:
+
+Hier ist entweder „unser Unternehmen“ oder „das Unternehmen (einsetzen: Firma/Name des Vermittlers verbundener Reiseleistungen)“ einzufügen.
+
+Hier ist entweder „unseres Unternehmens“ oder „des Unternehmens (einsetzen: Firma/Name des Vermittlers verbundener Reiseleistungen)“ einzufügen.
+
+Hier ist die Firma/der Name des Vermittlers verbundener Reiseleistungen einzufügen.
+
+Hier ist die mit den Wörtern „Weiterführende Informationen zum Insolvenzschutz“ beschriftete Hyperlink-Schaltfläche einzufügen, nach deren Betätigung die Informationen im zweiten Kasten zur Verfügung gestellt werden.
+
+Hier ist einzufügen:
+
+a) wenn ein Fall des § 651w Absatz 3 Satz 4 in Verbindung mit § 651s des Bürgerlichen Gesetzbuchs vorliegt: Name der Einrichtung, die den Insolvenzschutz bietet,
+
+b) in allen anderen Fällen: Name des Absicherers (§ 651r Absatz 3 des Bürgerlichen Gesetzbuchs).
+
+Hier sind einzufügen:
+
+a) wenn ein Fall des § 651w Absatz 3 Satz 4 in Verbindung mit § 651s des Bürgerlichen Gesetzbuchs vorliegt: Kontaktdaten der Einrichtung, die den Insolvenzschutz bietet, und gegebenenfalls Name und Kontaktdaten der zuständigen Behörde, jeweils einschließlich der Anschrift des Ortes, an dem sie ihren Sitz hat, der E-Mail-Adresse und der Telefonnummer,
+
+b) in allen anderen Fällen: Kontaktdaten des Absicherers (§ 651r Absatz 3 des Bürgerlichen Gesetzbuchs) einschließlich der Anschrift des Ortes, an dem er niedergelassen ist, der E-Mail-Adresse und der Telefonnummer.
+
+Hier ist die mit den Wörtern „Richtlinie (EU) 2015/2302 in der in das nationale Recht umgesetzten Form“ beschriftete Hyperlink-Schaltfläche einzufügen, nach deren Betätigung eine Weiterleitung auf die Webseite www.umsetzung-richtlinie-eu2015-2302.de erfolgt.
+
+### Anlage 15 — (zu Artikel 251 § 2 Satz 1 Nummer 1 Buchstabe b) Muster für das Formblatt zur Unterrichtung des Reisenden, wenn der Vermittler verbundener Reiseleistungen ein Beförderer ist, mit dem der Reisende einen die Rückbeförderung umfassenden Vertrag geschlossen hat, und die Vermittlung nach § 651w Absatz 1 Satz 1 Nummer 2 des Bürgerlichen Gesetzbuchs erfolgt
+
+(Fundstelle: BGBl. I 2017, 2416; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Bei Buchung zusätzlicher Reiseleistungen für Ihre Reise über diesen Link oder diese Links können Sie die nach der Richtlinie (EU) 2015/2302 für Pauschalreisen geltenden Rechte NICHT in Anspruch nehmen.
+
+Daher ist nicht für die ordnungsgemäße Erbringung solcher zusätzlichen Reiseleistungen verantwortlich. Bei Problemen wenden Sie sich bitte an den jeweiligen Leistungserbringer.
+
+Bei der Buchung zusätzlicher Reiseleistungen über diesen Link oder diese Links innerhalb von 24 Stunden nach Bestätigung Ihrer Buchung durch werden diese Reiseleistungen jedoch Teil verbundener Reiseleistungen. In diesem Fall verfügt über die nach dem EU-Recht vorgeschriebene Absicherung für die Erstattung Ihrer Zahlungen an für Dienstleistungen, die aufgrund der Insolvenz von nicht erbracht wurden, sowie erforderlichenfalls für Ihre Rückbeförderung an den Abreiseort. Beachten Sie bitte, dass dies im Fall einer Insolvenz des betreffenden Leistungserbringers keine Erstattung bewirkt.
+
+hat eine Insolvenzabsicherung mit abgeschlossen.
+
+Die Reisenden können diese Einrichtung oder gegebenenfalls die zuständige Behörde ( ) kontaktieren, wenn ihnen Reiseleistungen aufgrund der Insolvenz von verweigert werden.
+
+Hinweis: Diese Insolvenzabsicherung gilt nicht für Verträge mit anderen Parteien als , die trotz der Insolvenz des Unternehmens erfüllt werden können.
+
+Gestaltungshinweise:
+
+Hier ist entweder „unser Unternehmen“ oder „das Unternehmen (einsetzen: Firma/Name des Vermittlers verbundener Reiseleistungen)“ einzufügen.
+
+Hier ist die Firma/der Name des Vermittlers verbundener Reiseleistungen einzufügen.
+
+Hier ist die mit den Wörtern „Weiterführende Informationen zum Insolvenzschutz“ beschriftete Hyperlink-Schaltfläche einzufügen, nach deren Betätigung die Informationen im zweiten Kasten zur Verfügung gestellt werden.
+
+Hier ist einzufügen:
+
+a) wenn ein Fall des § 651w Absatz 3 Satz 4 in Verbindung mit § 651s des Bürgerlichen Gesetzbuchs vorliegt: Name der Einrichtung, die den Insolvenzschutz bietet,
+
+b) in allen anderen Fällen: Name des Absicherers (§ 651r Absatz 3 des Bürgerlichen Gesetzbuchs).
+
+Hier sind einzufügen:
+
+a) wenn ein Fall des § 651w Absatz 3 Satz 4 in Verbindung mit § 651s des Bürgerlichen Gesetzbuchs vorliegt: Kontaktdaten der Einrichtung, die den Insolvenzschutz bietet, und gegebenenfalls Name und Kontaktdaten der zuständigen Behörde, jeweils einschließlich der Anschrift des Ortes, an dem sie ihren Sitz hat, der E-Mail-Adresse und der Telefonnummer,
+
+b) in allen anderen Fällen: Kontaktdaten des Absicherers (§ 651r Absatz 3 des Bürgerlichen Gesetzbuchs) einschließlich der Anschrift des Ortes, an dem er niedergelassen ist, der E-Mail-Adresse und der Telefonnummer.
+
+Hier ist die mit den Wörtern „Richtlinie (EU) 2015/2302 in der in das nationale Recht umgesetzten Form“ beschriftete Hyperlink-Schaltfläche einzufügen, nach deren Betätigung eine Weiterleitung auf die Webseite www.umsetzung-richtlinie-eu2015-2302.de erfolgt.
+
+### Anlage 16 — (zu Artikel 251 § 2 Satz 1 Nummer 2 Buchstabe a) Muster für das Formblatt zur Unterrichtung des Reisenden, wenn der Vermittler verbundener Reiseleistungen kein Beförderer ist, mit dem der Reisende einen die Rückbeförderung umfassenden Vertrag geschlossen hat, und die Vermittlung nach § 651w Absatz 1 Satz 1 Nummer 1 des Bürgerlichen Gesetzbuchs erfolgt
+
+(Fundstelle: BGBl. I 2017, 2417 — 2418; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Bei Buchung zusätzlicher Reiseleistungen für Ihre Reise über im Anschluss an die Auswahl und Zahlung einer Reiseleistung können Sie die nach der Richtlinie (EU) 2015/2302 für Pauschalreisen geltenden Rechte NICHT in Anspruch nehmen.
+
+Daher ist nicht für die ordnungsgemäße Erbringung solcher zusätzlichen Reiseleistungen verantwortlich. Bei Problemen wenden Sie sich bitte an den jeweiligen Leistungserbringer.
+
+Bei Buchung zusätzlicher Reiseleistungen bei demselben Besuch werden diese Reiseleistungen jedoch Teil verbundener Reiseleistungen. In diesem Fall verfügt über die nach dem EU-Recht vorgeschriebene Absicherung für die Erstattung Ihrer Zahlungen an für Dienstleistungen, die aufgrund der Insolvenz von nicht erbracht wurden. Beachten Sie bitte, dass dies im Fall einer Insolvenz des betreffenden Leistungserbringers keine Erstattung bewirkt.
+
+*
+
+hat eine Insolvenzabsicherung mit abgeschlossen.*
+
+Die Reisenden können diese Einrichtung oder gegebenenfalls die zuständige Behörde ( ) kontaktieren, wenn ihnen Reiseleistungen aufgrund der Insolvenz von verweigert werden.*
+
+Hinweis: Diese Insolvenzabsicherung gilt nicht für Verträge mit anderen Parteien als , die trotz der Insolvenz des Unternehmens erfüllt werden können.*
+
+*
+
+Gestaltungshinweise:
+
+Hier ist entweder „unser Unternehmen“ oder „das Unternehmen (einsetzen: Firma/Name des Vermittlers verbundener Reiseleistungen)“ einzufügen.
+
+Hier ist einzufügen:
+
+a) wenn die Informationen auf einer Webseite für den elektronischen Geschäftsverkehr zur Verfügung gestellt werden: entweder „des Buchungsportals unseres Unternehmens“ oder „des Buchungsportals des Unternehmens (einsetzen: Firma/Name des Vermittlers verbundener Reiseleistungen)“,
+
+b) wenn die Informationen bei gleichzeitiger körperlicher Anwesenheit des Reisenden und des Vermittlers verbundener Reiseleistungen zur Verfügung gestellt werden: entweder „unseres Unternehmens oder bei demselben Kontakt mit diesem“ oder „des Unternehmens (einsetzen: Firma/Name des Vermittlers verbundener Reiseleistungen) oder bei demselben Kontakt mit diesem“.
+
+Hier ist die Firma/der Name des Vermittlers verbundener Reiseleistungen einzufügen.
+
+Werden die Informationen auf einer Webseite für den elektronischen Geschäftsverkehr zur Verfügung gestellt, ist hier die mit den Wörtern „Weiterführende Informationen zum Insolvenzschutz“ beschriftete Hyperlink-Schaltfläche einzufügen, nach deren Betätigung die Informationen im zweiten Kasten zur Verfügung gestellt werden. Werden die Informationen bei gleichzeitiger körperlicher Anwesenheit des Reisenden und des Vermittlers verbundener Reiseleistungen zur Verfügung gestellt, werden die Informationen im zweiten Kasten unmittelbar unterhalb des ersten Kastens angefügt.
+
+Hier ist einzufügen:
+
+a) wenn ein Fall des § 651w Absatz 3 Satz 4 in Verbindung mit § 651s des Bürgerlichen Gesetzbuchs vorliegt: Name der Einrichtung, die den Insolvenzschutz bietet,
+
+b) in allen anderen Fällen: Name des Absicherers (§ 651r Absatz 3 des Bürgerlichen Gesetzbuchs).
+
+Hier sind einzufügen:
+
+a) wenn ein Fall des § 651w Absatz 3 Satz 4 in Verbindung mit § 651s des Bürgerlichen Gesetzbuchs vorliegt: Kontaktdaten der Einrichtung, die den Insolvenzschutz bietet, und gegebenenfalls Name und Kontaktdaten der zuständigen Behörde, jeweils einschließlich der Anschrift des Ortes, an dem sie ihren Sitz hat, der E-Mail-Adresse und der Telefonnummer,
+
+b) in allen anderen Fällen: Kontaktdaten des Absicherers (§ 651r Absatz 3 des Bürgerlichen Gesetzbuchs) einschließlich der Anschrift des Ortes, an dem er niedergelassen ist, der E-Mail-Adresse und der Telefonnummer.
+
+Hier ist einzufügen:
+
+a) wenn die Informationen auf einer Webseite für den elektronischen Geschäftsverkehr zur Verfügung gestellt werden: die mit den Wörtern „Richtlinie (EU) 2015/2302 in der in das nationale Recht umgesetzten Form“ beschriftete Hyperlink-Schaltfläche, nach deren Betätigung eine Weiterleitung auf die Webseite www.umsetzung-richtlinie-eu2015-2302.de erfolgt,
+
+b) wenn die Informationen bei gleichzeitiger körperlicher Anwesenheit des Reisenden und des Vermittlers verbundener Reiseleistungen zur Verfügung gestellt werden: „Webseite, auf der die Richtlinie (EU) 2015/2302 in der in das nationale Recht umgesetzten Form zu finden ist: www.umsetzung-richtlinie-eu2015-2302.de“.
+
+Besteht gemäß § 651w Absatz 3 des Bürgerlichen Gesetzbuchs keine Verpflichtung des Vermittlers verbundener Reiseleistungen zur Insolvenzsicherung, weil er Zahlungen des Reisenden auf Vergütungen für Reiseleistungen nicht oder erst nach deren Erbringung annimmt, entfallen diese Absätze. Gleiches gilt, soweit solche Zahlungen aufgrund einer vom Leistungserbringer erteilten Inkassovollmacht des Vermittlers verbundener Reiseleistungen auf einem insolvenzfesten Treuhandkonto gutgeschrieben werden.
+
+### Anlage 17 — (zu Artikel 251 § 2 Satz 1 Nummer 2 Buchstabe b) Muster für das Formblatt zur Unterrichtung des Reisenden, wenn der Vermittler verbundener Reiseleistungen kein Beförderer ist, mit dem der Reisende einen die Rückbeförderung umfassenden Vertrag geschlossen hat, und die Vermittlung nach § 651w Absatz 1 Satz 1 Nummer 2 des Bürgerlichen Gesetzbuchs erfolgt
+
+(Fundstelle: BGBl. I 2017, 2419; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Bei Buchung zusätzlicher Reiseleistungen für Ihre Reise über diesen Link oder diese Links können Sie die nach der Richtlinie (EU) 2015/2302 für Pauschalreisen geltenden Rechte NICHT in Anspruch nehmen.
+
+Daher ist nicht für die ordnungsgemäße Erbringung solcher zusätzlichen Reiseleistungen verantwortlich. Bei Problemen wenden Sie sich bitte an den jeweiligen Leistungserbringer.
+
+Bei der Buchung zusätzlicher Reiseleistungen über diesen Link oder diese Links innerhalb von 24 Stunden nach Bestätigung Ihrer Buchung durch werden diese Reiseleistungen jedoch Teil verbundener Reiseleistungen. In diesem Fall verfügt über die nach dem EU-Recht vorgeschriebene Absicherung für die Erstattung Ihrer Zahlungen an für Dienstleistungen, die aufgrund der Insolvenz von nicht erbracht wurden. Beachten Sie bitte, dass dies im Fall einer Insolvenz des betreffenden Leistungserbringers keine Erstattung bewirkt.
+
+*
+
+hat eine Insolvenzabsicherung mit abgeschlossen.*
+
+Die Reisenden können diese Einrichtung oder gegebenenfalls die zuständige Behörde ( ) kontaktieren, wenn ihnen Reiseleistungen aufgrund der Insolvenz von verweigert werden.*
+
+Hinweis: Diese Insolvenzabsicherung gilt nicht für Verträge mit anderen Parteien als , die trotz der Insolvenz des Unternehmens erfüllt werden können.*
+
+*
+
+Gestaltungshinweise:
+
+Hier ist entweder „unser Unternehmen“ oder „das Unternehmen (einsetzen: Firma/Name des Vermittlers verbundener Reiseleistungen)“ einzufügen.
+
+Hier ist die Firma/der Name des Vermittlers verbundener Reiseleistungen einzufügen.
+
+Hier ist die mit den Wörtern „Weiterführende Informationen zum Insolvenzschutz“ beschriftete Hyperlink-Schaltfläche einzufügen, nach deren Betätigung die Informationen im zweiten Kasten zur Verfügung gestellt werden.
+
+Hier ist einzufügen:
+
+a) wenn ein Fall des § 651w Absatz 3 Satz 4 in Verbindung mit § 651s des Bürgerlichen Gesetzbuchs vorliegt: Name der Einrichtung, die den Insolvenzschutz bietet,
+
+b) in allen anderen Fällen: Name des Absicherers (§ 651r Absatz 3 des Bürgerlichen Gesetzbuchs).
+
+Hier sind einzufügen:
+
+a) wenn ein Fall des § 651w Absatz 3 Satz 4 in Verbindung mit § 651s des Bürgerlichen Gesetzbuchs vorliegt: Kontaktdaten der Einrichtung, die den Insolvenzschutz bietet, und gegebenenfalls Name und Kontaktdaten der zuständigen Behörde, jeweils einschließlich der Anschrift des Ortes, an dem sie ihren Sitz hat, der E-Mail-Adresse und der Telefonnummer,
+
+b) in allen anderen Fällen: Kontaktdaten des Absicherers (§ 651r Absatz 3 des Bürgerlichen Gesetzbuchs) einschließlich der Anschrift des Ortes, an dem er niedergelassen ist, der E-Mail-Adresse und der Telefonnummer.
+
+Hier ist die mit den Wörtern „Richtlinie (EU) 2015/2302 in der in das nationale Recht umgesetzten Form“ beschriftete Hyperlink-Schaltfläche einzufügen, nach deren Betätigung eine Weiterleitung auf die Webseite www.umsetzung-richtlinie-eu2015-2302.de erfolgt.
+
+Besteht gemäß § 651w Absatz 3 des Bürgerlichen Gesetzbuchs keine Verpflichtung des Vermittlers verbundener Reiseleistungen zur Insolvenzsicherung, weil er Zahlungen des Reisenden auf Vergütungen für Reiseleistungen nicht oder erst nach deren Erbringung annimmt, entfallen diese Absätze. Gleiches gilt, soweit solche Zahlungen aufgrund einer vom Leistungserbringer erteilten Inkassovollmacht des Vermittlers verbundener Reiseleistungen auf einem insolvenzfesten Treuhandkonto gutgeschrieben werden.
+
+### Anlage 18 — (zu Artikel 252 Absatz 1 Satz 1) Muster für den Sicherungsschein
+
+(Fundstelle: BGBl. I 2021, 2121; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+(gegebenenfalls einsetzen Sicherungsscheinnummer)
+
+Sicherungsschein für Pauschalreisen
+
+gemäß § 651r des Bürgerlichen Gesetzbuchs
+
+für ..................................................
+
+(einsetzen: Namen des Reisenden, die Wörter „den umseitig bezeichneten Reisenden“ oder die Buchungsnummer)
+
+(gegebenenfalls einsetzen: Geltungsdauer des Sicherungsscheins)
+
+Dem Reisenden steht im Fall der Insolvenz gegenüber dem unten angegebenen Absicherer unter den gesetzlichen Voraussetzungen ein unmittelbarer Anspruch nach § 651r Absatz 4 des Bürgerlichen Gesetzbuchs zu.
+
+Die Einstandspflicht des Absicherers für die zu erbringenden Leistungen ist auf 1 Million Euro für jeden Insolvenzfall begrenzt. Sollte diese Summe nicht für alle Reisenden ausreichen, so verringern sich die einzelnen Leistungsansprüche der Reisenden in dem Verhältnis, in dem der Gesamtbetrag ihrer Ansprüche zum Höchstbetrag steht.
+
+Bei Rückfragen wenden Sie sich an: (mindestens einsetzen: Namen, Anschrift und Telefonnummer der anzusprechenden Stelle; falls diese nicht für die Schadensabwicklung zuständig ist, auch Namen, Anschrift und Telefonnummer der dafür zuständigen Stelle).
+
+(einsetzen: Namen, ladungsfähige Anschrift des Absicherers)
+
+Absicherer
+
+Gestaltungshinweise:
+
+Hier ist bei einer Vermittlung verbundener Reiseleistungen (§ 651w des Bürgerlichen Gesetzbuchs) anstelle des nachfolgenden Wortes „Pauschalreisen“ Folgendes einzufügen: „verbundene Reiseleistungen“.
+
+Hier ist bei einer Vermittlung verbundener Reiseleistungen (§ 651w des Bürgerlichen Gesetzbuchs) anstelle der nachfolgenden Angabe „§ 651r“ Folgendes einzufügen: „den §§ 651r und 651w“.
+
+Diese Angaben können entfallen. In diesem Fall ist folgender Satz einzufügen: „Dieser Sicherungsschein gilt für den Buchenden und alle Reiseteilnehmer.“
+
+Falls der Sicherungsschein befristet ist, muss die Frist mindestens den Zeitraum vom Vertragsschluss bis zur Beendigung der Reise umfassen.
+
+Hier ist einzufügen:
+
+a) wenn ein Pauschalreisevertrag vorliegt: entweder die Wörter „des umseitig bezeichneten Reiseveranstalters“ oder „der“/„des“ und sodann Firma/Name und Anschrift des Reiseveranstalters.
+
+b) wenn eine Vermittlung verbundener Reiseleistungen (§ 651w des Bürgerlichen Gesetzbuchs) vorliegt: „der“/„des“ und sodann Firma/Name und Anschrift des Vermittlers verbundener Reiseleistungen.
+
+Diese Angabe entfällt, wenn
+
+a) die Absicherung durch den Reisesicherungsfonds erfolgt,
+
+b) der Reiseveranstalter oder Vermittler verbundener Reiseleistungen im letzten abgeschlossenen Geschäftsjahr einen Umsatz nach § 1 Nummer 2 des Reisesicherungsfondsgesetzes von mindestens 3 Millionen Euro erzielt hat oder
+
+c) ein Versicherer oder Kreditinstitut in allen anderen Fällen keine Beschränkung der Einstandspflicht nach § 651r Absatz 3 Satz 3 des Bürgerlichen Gesetzbuchs vereinbart.
+
+### Anlage 19 — (zu Artikel 245 § 1 Absatz 1)
+
+(Fundstelle: BGBl. 2026 I Nr. 212, S. 8)
+
+Anhang
+
+EUROPÄISCHES FORMULAR FÜR REPARATURINFORMATIONEN
+
+Teil I
+
+Identität und Kontaktdaten des Reparaturbetriebs, der die Reparaturleistung erbringt
+
+| Reparaturbetrieb | [Name] |
+| --- | --- |
+| Anschrift | [Geografische Anschrift, an die sich Verbraucher wenden können] |
+| Telefonnummer |  |
+| E-Mail |  |
+| Andere Online-Kommunikationsmittel, sofern sie vom Reparaturbetrieb bereitgestellt werden, die es den Verbrauchern ermöglichen, schnell und effizient mit dem Reparaturbetrieb Kontakt aufzunehmen und mit ihm zu kommunizieren |  |
+
+Teil II
+
+Angaben zur Reparaturleistung
+
+| Zu reparierende Ware | [Bezeichnung der Ware] |
+| --- | --- |
+| Art des Defekts | [Beschreibung des Defekts] |
+| Art der vorgeschlagenen Reparatur | [Welche Maßnahmen werden ergriffen, um den Defekt zu beheben] |
+| Preis für die Reparatur bzw., falls dieser nicht ermittelt werden kann, die anwendbare Berechnungsmethode und die Preisobergrenze für die Reparatur | [Gesamtbetrag bzw., falls dies nicht möglich ist, die Berechnungsmethode und die Obergrenze für die Reparaturleistung in EUR/Landeswährung] |
+| Dauer der Reparatur | [Zeit, innerhalb welcher der Reparaturbetrieb sich verpflichtet, die Leistung zu erbringen, in Tagen] |
+| Verfügbarkeit vorübergehender Ersatzwaren | [Vorübergehende Ersatzware bedeutet, dass der Verbraucher eine gleichwertige Ware zur Verwendung während der Dauer der Reparatur erhält; der Reparaturbetrieb gibt dies mit „Ja“ oder „Nein“ an] |
+| Falls ja, führen Sie gegebenenfalls die entsprechenden Kosten an: | [EUR/Landeswährung] |
+| Ort der Übergabe der Waren | [Ort, an dem der Verbraucher die Waren zur Reparatur übergibt] |
+| Verfügbarkeit von Nebenleistungen, falls zutreffend | [Geben Sie an, ob und in welchem Umfang Nebenleistungen wie Ausbau, Montage und Transport angeboten werden, bzw. „Keine“, wenn für die betreffende Reparatur keine Nebenleistung angeboten wird] |
+| Falls ja, führen Sie gegebenenfalls die entsprechenden Kosten an: | [EUR/Landeswährung, je angebotener Dienst] |
+| Gültigkeitsdauer des Europäischen Formulars für Reparaturinformationen | [Gültigkeitsdauer von mindestens 30 Tagen] |
+| Gegebenenfalls zusätzliche Informationen |  |
+
+Die Hinweise in den eckigen Klammern enthalten Erläuterungen für den Reparaturbetrieb und sind durch die entsprechenden Angaben zu ersetzen.

@@ -70,6 +70,8 @@ Der Fonds ist nicht rechtsfähig. Er kann unter seinem Namen im rechtsgeschäftl
 
 6. kraft Gesetzes für die Verwertung dieser Tatsachen zuständige Behörden, Gerichte oder andere Stellen,
 
+soweit diese die Informationen zur Erfüllung ihrer Aufgaben benötigen. Für die bei diesen Stellen beschäftigten Personen gilt die Verschwiegenheitspflicht nach Absatz 1 entsprechend.
+
 (3) § 10a bleibt unberührt.
 
 (4) Die Finanzagentur im Rahmen ihrer Tätigkeit nach diesem Gesetz, das Bundesministerium der Finanzen, die Deutsche Bundesbank im Rahmen ihrer Tätigkeit nach dem Kreditwesengesetz und die Bundesanstalt für Finanzdienstleistungsaufsicht haben sich Beobachtungen, Feststellungen und Einschätzungen, einschließlich personenbezogener Daten und Betriebs- und Geschäftsgeheimnissen, mitzuteilen, die zur Erfüllung ihrer jeweiligen Aufgaben erforderlich sind, im Fall der Finanzagentur insbesondere zur Prüfung von Anträgen auf Gewährung von Stabilisierungsmaßnahmen sowie zur Überwachung der Unternehmen, denen Stabilisierungsmaßnahmen gewährt worden sind, und zur Überwachung der Abwicklungsanstalten nach § 8a. Die in § 9 Absatz 1 Satz 1 des Kreditwesengesetzes, in § 32 Satz 1 des Gesetzes über die Deutsche Bundesbank, in § 21 des Wertpapierhandelsgesetzes und in § 5 Absatz 1 und 2 des Sanierungs- und Abwicklungsgesetzes sowie die in Absatz 1 genannten Personen sind insoweit von ihren jeweiligen Verschwiegenheitspflichten befreit. Die Finanzagentur ist berechtigt, Informationen im Sinne von Satz 1 auch bei der Europäischen Zentralbank anzufragen. Im Übrigen richtet sich der Informationsaustausch mit der Europäischen Zentralbank und anderen Behörden der Europäischen Union sowie anderer Mitgliedstaaten nach der Richtlinie 2014/59/EU des Europäischen Parlaments und des Rates vom 15. Mai 2014 zur Festlegung eines Rahmens für die Sanierung und Abwicklung von Kreditinstituten und Wertpapierfirmen und zur Änderung der Richtlinie 82/891/EWG des Rates, der Richtlinien 2001/24/EG, 2002/47/EG, 2004/25/EG, 2005/56/EG, 2007/36/EG, 2011/35/EU, 2012/30/EU und 2013/36/EU sowie der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates (ABl. L 173 vom 12.6.2014, S. 190), der Verordnung (EU) Nr. 806/2014, der Verordnung (EU) Nr. 1024/2013 des Rates vom 15. Oktober 2013 zur Übertragung besonderer Aufgaben im Zusammenhang mit der Aufsicht über Kreditinstitute auf die Europäische Zentralbank (ABl. L 287 vom 29.10.2013, S. 63), der Verordnung (EU) Nr. 468/2014 der Europäischen Zentralbank vom 16. April 2014 zur Einrichtung eines Rahmenwerks für die Zusammenarbeit zwischen der Europäischen Zentralbank und den nationalen zuständigen Behörden und den nationalen benannten Behörden innerhalb des einheitlichen Aufsichtsmechanismus (SSM-Rahmenverordnung) (EZB/2014/17) (ABl. L 141 vom 14.5.2014, S. 1) sowie den sonstigen auf Grundlage der vorgenannten Verordnungen und Richtlinien ergangenen Rechtsakte.
@@ -139,6 +141,8 @@ Der Fonds ist berechtigt, im Zusammenhang mit der Stabilisierung eines Unternehm
 2. dürfen die Inhaber ihre Forderungen nicht durch Arrest oder Zwangsvollstreckung gegenüber dem Emittenten geltend machen. § 394 Satz 1 des Bürgerlichen Gesetzbuchs ist entsprechend anzuwenden,
 
 3. nehmen die Inhaber am Insolvenzverfahren über das Vermögen des Schuldners nicht teil.
+
+In einem Insolvenzverfahren über das Vermögen des Schuldners der Forderungen kann der Fonds seine Rückgriffsforderungen gegen den Schuldner als Insolvenzforderung anmelden. § 41 Absatz 2 der Insolvenzordnung findet insoweit keine Anwendung.
 
 (2) § 39 Abs. 2 und 3 der Bundeshaushaltsordnung findet keine Anwendung.
 
@@ -300,6 +304,8 @@ Der Fonds ist berechtigt, im Zusammenhang mit der Stabilisierung eines Unternehm
 
 8. Für Institute, die Maßnahmen nach § 8a in Anspruch nehmen, gelten die Auflagen aus § 5 Absatz 2 Nummer 1 bis 5, Absatz 5 bis 9 der Finanzmarktstabilisierungsfonds-Verordnung in der am 1. Januar 2015 geltenden Fassung entsprechend. Das Bundesministerium der Finanzen kann nach Anhörung der Finanzagentur sonstige Bedingungen festlegen, die auch an Stabilisierungsmaßnahmen nach § 8 geknüpft werden können.
 
+Die Bedingungen können in den Statuten der Abwicklungsanstalten gemäß Absatz 2 und durch vertragliche Regelungen sichergestellt werden. § 6a Absatz 5 Nummer 1 Satz 2 bis 5 gilt entsprechend.
+
 (5) Die Abwicklungsanstalten gelten nicht als Kreditinstitute oder Finanzdienstleistungsinstitute im Sinne des Kreditwesengesetzes, als Wertpapierdienstleistungsunternehmen im Sinne des Wertpapierhandelsgesetzes oder als Versicherungsunternehmen im Sinne des Versicherungsaufsichtsgesetzes; § 3a Absatz 6a Satz 1 gilt entsprechend. Auf die Abwicklungsanstalten sind die §§ 3 und 6 Absatz 2 und 3, die §§ 6a, 7 bis 8e, 9, 14, 22a bis 22o, 24 Absatz 1 Nummer 6, 8, 11 bis 13 sowie Absatz 1a, 2 und 4, die §§ 25, 25a Absatz 1 Satz 1 und Absatz 2 Satz 2, die §§ 25g bis 25m, 26 Absatz 1 Satz 1 bis 3, § 29 Absatz 2 Satz 1 und Absatz 3, die §§ 37, 39 bis 44a, 44c, 46g, 46h, 49, 54, 55a, 55b, 56, 59, 60 und 60a des Kreditwesengesetzes sowie § 23 des Wertpapierhandelsgesetzes entsprechend anzuwenden; sie gelten als Verpflichtete im Sinne des § 2 Absatz 1 des Geldwäschegesetzes. Insoweit unterliegen sie der Aufsicht der Bundesanstalt für Finanzdienstleistungsaufsicht. § 15 des Finanzdienstleistungsaufsichtsgesetzes ist entsprechend anzuwenden. Auf Abwicklungsanstalten, deren Statut das Betreiben von Bankgeschäften und das Erbringen von Finanzdienstleistungen im Sinne des Kreditwesengesetzes untersagt, sind die Sätze 2 bis 4 nicht anzuwenden.
 
 (5a) Soweit eine Abwicklungsanstalt wegen der Art und des Umfangs der von ihr betriebenen Geschäfte nicht mehr der Aufsicht bedarf, kann die Bundesanstalt für Finanzdienstleistungsaufsicht auf Antrag der Abwicklungsanstalt im Einzelfall bestimmen, dass die in Absatz 5 Satz 2 Halbsatz 1 genannten Regelungen ganz oder teilweise nicht anzuwenden sind.
@@ -328,6 +334,8 @@ Der Fonds ist berechtigt, im Zusammenhang mit der Stabilisierung eines Unternehm
 
 9. Das Nähere über die Spaltung ist in den Statuten der Abwicklungsanstalten gemäß Absatz 2 zu regeln. Spaltungen nach diesem Absatz sind Ausgliederungen und Abspaltungen, jeweils zur Aufnahme, im Sinne des Umwandlungsgesetzes vom 28. Oktober 1994 in der Fassung vom 17. Dezember 2008 (BGBl. I S. 2586) in Verbindung mit Nummer 1 dieses Absatzes, auf die die Vorschriften des Umwandlungsgesetzes entsprechend anzuwenden sind, soweit dieses Gesetz und die Statuten der Abwicklungsanstalten gemäß Absatz 2 nicht etwas anderes bestimmen.
 
+Die Abwicklungsanstalten können im In- und Ausland Gesellschaften gründen und Beteiligungen an Gesellschaften erwerben. Die Gründung einer Gesellschaft oder ein Beteiligungserwerb soll nur erfolgen, wenn dies unmittelbar der Umsetzung des Abwicklungsplans gemäß Absatz 4 Satz 1 Nummer 6 dient. § 65 Absatz 1 Nummer 3 und 4 der Bundeshaushaltsordnung ist entsprechend anzuwenden. Es ist sicherzustellen, dass der Bundesrechnungshof in Bezug auf Gesellschaften und Beteiligungen im Sinne des Satzes 2 die Unterlagen und Auskünfte erhält, die er für die Erfüllung seiner Aufgaben für erforderlich hält. Die näheren Einzelheiten zur Gründung einer Gesellschaft und zum Beteiligungserwerb werden in den Statuten der Abwicklungsanstalten geregelt.
+
 (8a) Die Abwicklungsanstalten können als übertragende Rechtsträger an Ausgliederungen und Abspaltungen nach Maßgabe der folgenden Bestimmungen beteiligt sein:
 
 1. die Ausgliederung oder Abspaltung bedarf der Zustimmung der Haftungsbeteiligten und der Finanzagentur als Vertreterin des Fonds;
@@ -337,6 +345,8 @@ Der Fonds ist berechtigt, im Zusammenhang mit der Stabilisierung eines Unternehm
 3. zum Zeitpunkt des Wirksamwerdens der Ausgliederung oder Abspaltung bestehende Gewährträgerhaftungen sowie eine für übertragene Verbindlichkeiten bestehende Haftung des Fonds gemäß Absatz 4 Satz 1 Nummer 1b werden durch die Ausgliederung oder Abspaltung nicht berührt;
 
 4. das Nähere über die Ausgliederung oder Abspaltung ist in den Statuten der Abwicklungsanstalten gemäß Absatz 2 zu regeln.
+
+Ausgliederungen und Abspaltungen nach diesem Absatz sind Ausgliederungen und Abspaltungen im Sinne des Umwandlungsgesetzes vom 28. Oktober 1994 (BGBl. I S. 3210; 1995 I S. 428), das zuletzt durch Artikel 22 des Gesetzes vom 24. April 2015 (BGBl. I S. 642) geändert worden ist, auf die die Vorschriften des Umwandlungsgesetzes entsprechend anzuwenden sind, soweit dieses Gesetz und die Statuten der Abwicklungsanstalten von Absatz 2 Satz 4 und 5 nicht etwas anderes bestimmen.
 
 (8b) Sollen im Rahmen der Ausgliederung oder Abspaltung nach Absatz 8a Verbindlichkeiten übertragen werden, darf die Finanzagentur die Zustimmung nach Absatz 8a Satz 1 Nummer 1 nur erteilen, soweit es sich um Verbindlichkeiten handelt, die in unmittelbarem Zusammenhang mit einem zu übertragenden Grundgeschäft stehen oder durch den weiteren Fortgang des Grundgeschäfts bedingt sind. Die Finanzagentur darf die Zustimmung zu einer Abspaltung nur erteilen, wenn die Abwicklungsanstalt nachweist, dass eine Ausgliederung wirtschaftlich nicht sinnvoll wäre und die Risiken für den Fonds durch die Abspaltung nicht erhöht werden. Solange die Abwicklungsanstalten nach einer Ausgliederung Anteile an einem übernehmenden Rechtsträger halten, gelten für den übernehmenden Rechtsträger die Absätze 2 und 2a entsprechend. Die übernehmenden Rechtsträger sind in diesem Fall auch dazu verpflichtet, einen Abwicklungsplan aufzustellen. Satz 3 und 4 gelten auch, solange die Abwicklungsanstalten nach einer Abspaltung für Verbindlichkeiten des übernehmenden Rechtsträgers haften, es sei denn, die Träger der Abwicklungsanstalten verpflichten sich, die Abwicklungsanstalt von den Nachhaftungsansprüchen freizustellen.
 
@@ -399,6 +409,8 @@ Der Fonds ist berechtigt, im Zusammenhang mit der Stabilisierung eines Unternehm
 9. eine von dem vertretungsberechtigten Organ mit Zustimmung des Aufsichtsorgans abzugebende und zu veröffentlichende Verpflichtungserklärung zur Einhaltung der in den Nummern 1 bis 8 einzuhaltenden Anforderungen,
 
 10. sonstige Bedingungen, die zur Sicherstellung des Zweckes dieses Gesetzes nach Absatz 1 erforderlich sind.
+
+Die Anforderungen können sich nach Art und Adressaten der Stabilisierungsmaßnahme unterscheiden. Sie werden auf der Grundlage dieses Gesetzes und der hierzu ergangenen Rechtsverordnung durch Vertrag, Selbstverpflichtung oder Verwaltungsakt festgelegt. In der nach Satz 1 zu erlassenden Rechtsverordnung können auch Rechtsfolgen einer Nichtbeachtung der vorgenannten Anforderungen geregelt werden.
 
 (2a) In einem Unternehmen des Finanzsektors, das Stabilisierungsmaßnahmen nach § 7 dieses Gesetzes in Anspruch nimmt und bei dem der Fonds unmittelbar oder mittelbar über ein oder mehrere Tochterunternehmen mindestens 75 Prozent der Anteile hält, darf die monetäre Vergütung der Organmitglieder und Angestellten jeweils 500 000 Euro pro Jahr nicht übersteigen. Variable Vergütungen sind nicht zulässig.
 
@@ -490,6 +502,8 @@ Die Kosten für die Verwaltung des Fonds trägt der Bund.
 
 2. Zahlungen im Sinne des § 8a Absatz 4 Satz 1 Nummer 2 an die Abwicklungsanstalt, wenn der Anteilsinhaber oder das Mitglied des übertragenden Unternehmens im Sinne des § 8a Absatz 4 Satz 1 Nummer 2 an der Abwicklungsanstalt nicht beteiligt ist.
 
+Die Zahlungen mindern auch die Bemessungsgrundlage im Sinne des § 43a Absatz 1 Satz 1 Nummer 1 und 2 des Einkommensteuergesetzes für den Kapitalertrag aus der Beteiligung an dem übertragenden Unternehmen; die Zahlungen gelten auch bei der Anwendung des Investmentsteuergesetzes als negative Einnahmen. Ist der Ausgleichsverpflichtete im Sinne des § 8a Absatz 4 Satz 1 Nummer 1 und 2 an der Abwicklungsanstalt beteiligt, sind Zahlungen im Sinne des § 8a Absatz 4 Satz 1 Nummer 1 und 2 an die Abwicklungsanstalt als Einlagen zu behandeln.
+
 (2) § 8b des Körperschaftsteuergesetzes ist nicht anzuwenden auf die Einnahmen
 
 1. im Sinne des § 6b Absatz 1 der Zweckgesellschaft und
@@ -505,6 +519,14 @@ Die Kosten für die Verwaltung des Fonds trägt der Bund.
 1. als Einnahmen im Sinne des § 20 Absatz 1 Nummer 1 des Einkommensteuergesetzes, wenn der Berechtigte keine juristische Person des öffentlichen Rechts ist,
 
 2. als inländische Einnahmen im Sinne des § 20 Absatz 1 Nummer 10 Buchstabe a des Einkommensteuergesetzes, wenn der Berechtigte eine juristische Person des öffentlichen Rechts ist.
+
+Für Leistungen der Abwicklungsanstalt im Sinne des § 8a Absatz 4 Satz 1 Nummer 3, die Anteilseignern im Sinne des § 8a Absatz 4 Satz 1 Nummer 3 zustehen, ohne dass sie an der Abwicklungsanstalt beteiligt sind, ist Satz 1 entsprechend anzuwenden, wenn
+
+1. der Begünstigte Zahlungen im Sinne des § 8a Absatz 4 Satz 1 Nummer 1 an die Abwicklungsanstalt geleistet hat, soweit die Leistungen die Summe der Zahlungen (vermindert um Rückflüsse) an die Abwicklungsanstalt übersteigen. Dies ist vom Anteilseigner nachzuweisen; Absatz 3 ist vom Anteilseigner entsprechend anzuwenden,
+
+2. der Begünstigte Zahlungen im Sinne des § 8a Absatz 4 Satz 1 Nummer 2 an die Abwicklungsanstalt geleistet hat;
+
+ist in diesen Fällen das übertragende Unternehmen im Sinne des § 8a Absatz 1 Satz 2 das zur Weiterleitung der Kapitalerträge verpflichtete Unternehmen, ist es für Zwecke von Abschnitt VI Teil 3 des Einkommensteuergesetzes Schuldner dieser Kapitalerträge. Werden Leistungen, die mit Leistungen im Sinne des § 8a Absatz 4 Satz 1 Nummer 3 wirtschaftlich vergleichbar sind, vor dem in § 8a Absatz 4 Satz 1 Nummer 3 genannten Zeitpunkt erbracht, sind die Sätze 1 und 2 im Sinne des § 8b entsprechend anzuwenden. Hat der nicht an der Abwicklungsanstalt beteiligte Begünstigte Zahlungen im Sinne des § 8a Absatz 4 Satz 1 Nummer 1 und 2 geleistet, ist auf Leistungen der Abwicklungsanstalt im Sinne des § 8a Absatz 4 Satz 1 Nummer 3 bis zur Höhe dieser Zahlungen zunächst Satz 2 Nummer 2 anzuwenden. Dies ist vom Anteilseigner nachzuweisen; Absatz 3 ist vom Anteilseigner entsprechend anzuwenden.
 
 ### § 14d — Steuerrechtliche Sonderregelungen im Zusammenhang mit landesrechtlichen Abwicklungsanstalten
 
@@ -547,6 +569,8 @@ Es wird ein Fonds des Bundes unter der Bezeichnung „Wirtschaftsstabilisierungs
 2. mehr als 50 Millionen Euro Umsatzerlöse sowie
 
 3. mehr als 249 Arbeitnehmer im Jahresdurchschnitt.
+
+Der Unternehmensbegriff nach Satz 1 gilt für Abschnitt 2 Teil 1 und 2 dieses Gesetzes.
 
 (3) Unabhängig von der Erfüllung der Voraussetzungen von Absatz 2 Nummer 1 bis 3 gelten als Unternehmen der Realwirtschaft auch die in § 23 Absatz 2 genannten Unternehmen.
 
@@ -599,6 +623,8 @@ Der Wirtschaftsstabilisierungsfonds ist nicht rechtsfähig. Er kann unter seinem
 3. der Auswirkungen auf den Arbeitsmarkt und den Wettbewerb und
 
 4. des Grundsatzes des möglichst sparsamen und wirtschaftlichen Einsatzes der Mittel des Wirtschaftsstabilisierungsfonds.
+
+Soweit es sich um Grundsatzfragen, Angelegenheiten von besonderer Bedeutung sowie um Entscheidungen über wesentliche Maßnahmen und Auflagen nach Maßgabe einer nach § 25 Absatz 3 erlassenen Rechtsverordnung handelt, entscheidet einvernehmlich ein interministerieller Ausschuss (Wirtschaftsstabilisierungsfonds-Ausschuss). Der Wirtschaftsstabilisierungsfonds-Ausschuss kann ein Expertengremium berufen. Ein Rechtsanspruch auf Leistungen des Wirtschaftsstabilisierungsfonds besteht nicht.
 
 (2) Die Leistungen sollen von Bedingungen und Auflagen nach § 25 Absatz 2 abhängig gemacht werden; dabei sind Beschlüsse des Europäischen Rates und des Rates der Europäischen Union und Vorgaben der Europäischen Kommission und die Vereinbarkeit mit den Artikeln 107 und 108 des Vertrages über die Arbeitsweise der Europäischen Union zu berücksichtigen.
 
@@ -692,6 +718,8 @@ Der Wirtschaftsstabilisierungsfonds ist nicht rechtsfähig. Er kann unter seinem
 
 10. sonstige Bedingungen, die zur Sicherstellung des Zweckes dieses Abschnitts nach Absatz 2 zweckmäßig sind.
 
+Die Anforderungen können sich nach Art und Adressaten der Stabilisierungsmaßnahme unterscheiden. Sie werden auf der Grundlage dieses Abschnitts und der hierzu ergangenen Rechtsverordnung durch Vertrag, Selbstverpflichtung oder Verwaltungsakt festgelegt. In der nach Satz 1 erlassenen Rechtsverordnung können auch Rechtsfolgen einer Nichtbeachtung der vorgenannten Anforderungen geregelt werden.
+
 (4) Der Haushaltsausschuss des Deutschen Bundestages ist über Erlass und Änderungen der Rechtsverordnung nach Absatz 2 unverzüglich zu unterrichten.
 
 (5) Die §§ 10a und 11 gelten entsprechend. Die Kosten für die Verwaltung des Wirtschaftsstabilisierungsfonds werden durch diesen getragen.
@@ -721,6 +749,8 @@ Der Wirtschaftsstabilisierungsfonds ist nicht rechtsfähig. Er kann unter seinem
 4. die Finanzierung von Programmen zur Abfederung von Preissteigerungen für private Verbraucherinnen und Verbraucher, soweit sie aufgrund der Nutzung anderer Brennstoffe wie beispielsweise Heizöl, Pellets oder Flüssiggas nicht in ausreichendem Ausmaß von der Strom- und Gaspreisbremse oder anderen Entlastungsmaßnahmen erfasst werden, sowie
 
 5. die Darlehensgewährung an die Kreditanstalt für Wiederaufbau zur Refinanzierung von Programmen und Stützungsmaßnahmen nach den Nummern 1 bis 4, soweit ihr entsprechende Geschäfte von der Bundesregierung auf Grund des § 2 Absatz 4 des Gesetzes über die Kreditanstalt für Wiederaufbau zugewiesen werden; die näheren Bedingungen der Darlehensgewährung legt der Wirtschaftsstabilisierungsfonds im Einzelfall fest.
+
+Die Programme und Maßnahmen nach Satz 1 können insbesondere die Möglichkeit der Gewährung von Zuschüssen, Rekapitalisierungsmaßnahmen und Krediten umfassen. Die Finanzierung nach Satz 1 schließt Regelungen für Härtefälle nicht aus.
 
 (2) Das Bundesministerium der Finanzen wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Wirtschaft und Klimaschutz durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen zu erlassen über die formalen und materiellen Voraussetzungen der Weiterreichung der Mittel des Wirtschaftsstabilisierungsfonds an die mit der Administration und Durchführung der Programme und Maßnahmen nach Absatz 1 Satz 1 Nummer 1 bis 4 betrauten Behörden und sonstigen Stellen, insbesondere über
 
@@ -798,4 +828,57 @@ Ein Widerspruch ist ausgeschlossen. Die Anfechtungsklage gegen Maßnahmen nach d
 
 Das Bundesverwaltungsgericht entscheidet im ersten und letzten Rechtszug über öffentlich-rechtliche Streitigkeiten nicht verfassungsrechtlicher Art nach diesem Gesetz. Im Übrigen bleibt die Zuständigkeit der ordentlichen Gerichte unberührt. Dabei entscheidet der Bundesgerichtshof in erster und letzter Instanz.
 
-### Anlage — Wirtschaftsplan des Wirtschaftsstabilisierungsfonds
+### Anlage — Wirtschaftsplan des Wirtschaftsstabilisierungsfonds Abschnitt 2 Teil 3: Abfederung der Folgen der Energiekrise
+
+(Fundstelle: BGBl. I 2022, 1906 — 1908)
+
+Veranschlagt sind die Einnahmen und Ausgaben des Bundes aus den Maßnahmen zur Abfederung der Folgen der Energiekrise im Zusammenhang mit dem russischen Krieg gegen die Ukraine beim Bezug von Strom und Gas in Deutschland gemäß § 16 Absatz 4 und § 26a des Stabilisierungsfondsgesetzes. Aus dem Wirtschaftsplan können Maßnahmen nach § 26a Absatz 1 Satz 1 Nummer 1 bis 4 finanziert werden. Das Bundesministerium für Wirtschaft und Klimaschutz bewirtschaftet Teil 3 des Sondervermögens und stellt den Beauftragten für den Haushalt gemäß § 9 in Verbindung mit § 113 der Bundeshaushaltsordnung.
+
+| Überblick zur Anlage | Soll 2022 1 000 € | Soll 2021 1 000 € | Veränderung gegenüber 2021 1 000 € | Ausgabereste 2021 1 000 € | Ist 2020 1 000 € |
+| --- | --- | --- | --- | --- | --- |
+| Einnahmen |  |  |  |  |  |
+| Verwaltungseinnahmen .......... |  |  |  |  |  |
+| Übrige Einnahmen .......... |  |  |  |  |  |
+| Gesamteinnahmen .......... |  |  |  |  |  |
+| Ausgaben |  |  |  |  |  |
+| Schuldendienst .......... |  |  |  |  |  |
+| Zuweisungen und Zuschüsse (ohne Investitionen) .......... |  |  |  |  |  |
+| Ausgaben für Investitionen .......... |  |  |  |  |  |
+| Besondere Finanzierungsausgaben .......... |  |  |  |  |  |
+| Gesamtausgaben .......... |  |  |  |  |  |
+| davon nicht flexibilisiert .......... |  |  |  |  |  |
+| Verpflichtungsermächtigung im Haushalt 2022 |  |  |  |  |  |
+| Verpflichtungsermächtigung .......... |  |  |  |  |  |
+| davon fällig: |  |  |  |  |  |
+| im Haushaltsjahr 20XX bis zu .......... |  |  |  |  |  |
+
+| Titel Funktion | Zweckbestimmung | Soll 2022 1 000 € | Soll 2021 1 000 € | Ist 2020 1 000 € |
+| --- | --- | --- | --- | --- |
+|  | Einnahmen |  |  |  |
+|  | Haushaltsvermerk: Mehreinnahmen dienen zur Leistung von Mehrausgaben. |  |  |  |
+|  | Verwaltungseinnahmen |  |  |  |
+| 119 99 -860 | Vermischte Einnahmen | – | – |  |
+|  | Übrige Einnahmen |  |  |  |
+| 325 01 -830 | Einnahmen aus Krediten vom Kreditmarkt | 200 000 000 | – |  |
+| 359 01 -850 | Entnahme aus Rücklage | – | – |  |
+|  | Ausgaben |  |  |  |
+|  | Haushaltsvermerk: 1. Die Ausgaben und Verpflichtungsermächtigungen bei Titel 671 01, 683 02, 683 03, 683 04 und 831 01, 861 01, 862 01 sind gesperrt. Die Aufhebung der Sperren bedarf jeweils der Einwilligung des Haushaltsausschusses des Deutschen Bundestages. Voraussetzung für die Aufhebung ist jeweils eine konkrete Darlegung der beabsichtigten Maßnahmen. 2. Die Ausgaben sind übertragbar. § 45 Absatz 3 BHO ist nicht anzuwenden. 3. Die Ausgaben und Verpflichtungsermächtigungen sind gegenseitig deckungsfähig. 4. Mehrausgaben dürfen bis zur Höhe der Mehreinnahmen geleistet werden. 5. Rückzahlungen (auch aus Vorjahren) fließen den Ausgaben zu. 6. Für die Maßnahmen nach § 26a Absatz 1 Satz 1 Nummer 1 bis 3 StFG ist eine Erfolgskontrolle durchzuführen. Näheres bestimmt ein Maßgabebeschluss des Haushaltsausschusses des Deutschen Bundestages. |  |  |  |
+|  | Erläuterungen: |  |  |  |
+|  | Projektträger- und Beratungskosten sowie sonstige Umsetzungskosten für die Durchführung der Maßnahmen können nach Maßgabe des Haushaltsführungs-Rundschreibens aus den jeweiligen Programmausgaben geleistet werden. |  |  |  |
+|  | Schuldendienst |  |  |  |
+| 575 01 -830 | Zinsen für Kreditaufnahmen am Geld- und Kapitalmarkt | – | – |  |
+|  | Zuweisungen und Zuschüsse (ohne Investitionen) |  |  |  |
+| 671 01 -649 | Maßnahmen für aufgrund des Krieges in Schwierigkeiten geratene und für die Marktstabilität relevante Gasimporteure | – | – |  |
+|  | Verpflichtungsermächtigung in künftigen Haushaltsjahren bis zu .......... 50 000 000 T€ |  |  |  |
+| 683 02 -649 | Finanzierung der Gaspreisbremse | – | – |  |
+|  | Verpflichtungsermächtigung in künftigen Haushaltsjahren bis zu .......... T€ |  |  |  |
+| 683 03 -649 | Liquidität und Zuschüsse für die Strompreisbremse | – | – |  |
+|  | Verpflichtungsermächtigung in künftigen Haushaltsjahren bis zu .......... T€ |  |  |  |
+| 683 04 -649 | Finanzierung weiterer Stützungsmaßnahmen (u. a. Liquiditäts- und Eigenkapitalhilfen sowie Härtefallhilfen) | – | – |  |
+|  | Verpflichtungsermächtigung in künftigen Haushaltsjahren bis zu .......... T€ |  |  |  |
+|  | Ausgaben für Investitionen |  |  |  |
+| 831 01 -649 | Beteiligungserwerb | – | – |  |
+| 861 01 -649 | Darlehen an öffentliche Unternehmen und Einrichtungen | – | – |  |
+| 862 01 -649 | Darlehen an private Unternehmen | – | – |  |
+|  | Besondere Finanzierungsausgaben |  |  |  |
+| 919 01 -850 | Zuführung an Rücklage | 200 000 000 | – |  |

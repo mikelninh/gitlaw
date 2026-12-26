@@ -3,6 +3,7 @@
 **Abkürzung:** ProdSG2011V 10
 **Ausfertigungsdatum:** 2016-11-29
 **Stand:** Geändert durch Art. 24 G v. 27.7.2021 I 3146
+**Hinweis:** Ersetzt V 8053-4-13-1 v. 9.7.2004 I 1605 (GPSGV 10)
 
 ---
 
@@ -26,11 +27,61 @@
 
 (2) Diese Verordnung gilt nicht für folgende Produkte:
 
-1. hinsichtlich der in Anhang I Teil A der Richtlinie 2013/53/EU aufgeführten Anforderungen für Entwurf und Bau: a)ausschließlich für Rennen bestimmte und vom Hersteller entsprechend gekennzeichnete Wasserfahrzeuge, einschließlich Rennruderbooten und Trainingsruderbooten,b)Kanus und Kajaks, die für den Vortrieb ausschließlich durch Muskelkraft ausgelegt sind, sowie Gondeln und Tretboote,c)Surfbretter, die ausschließlich für den Vortrieb durch Wind ausgelegt sind und von einer oder mehreren stehenden Personen bedient werden,d)Surfbretter,e)historische Original-Wasserfahrzeuge und vorwiegend mit Originalmaterialien angefertigte und vom Hersteller entsprechend gekennzeichnete einzelne Nachbauten von vor 1950 entworfenen historischen Wasserfahrzeugen,f)Versuchszwecken dienende Wasserfahrzeuge, sofern sie nicht auf dem Unionsmarkt in Verkehr gebracht werden,g)für den Eigengebrauch gebaute Wasserfahrzeuge, sofern sie während eines Zeitraums von fünf Jahren, gerechnet ab der Inbetriebnahme des Wasserfahrzeugs, nicht nachfolgend auf dem Unionsmarkt in Verkehr gebracht werden,h)Wasserfahrzeuge für den speziellen Zweck, mit einer Mannschaft besetzt zu werden und Fahrgäste gewerblich zu befördern, unabhängig von der Zahl der Fahrgäste und unbeschadet des Absatzes 3,i)Tauchfahrzeuge,j)Luftkissenfahrzeuge,k)Tragflügelboote,l)Wasserfahrzeuge mit auf äußerer Verbrennung beruhendem Dampfantrieb, die mit Kohle, Koks, Öl oder Gas betrieben werden undm)Amphibienfahrzeuge, das heißt auf Rädern oder Gleisketten fahrende Fahrzeuge, die sowohl im Wasser als auch auf Land betrieben werden können, ausschließlich für Rennen bestimmte und vom Hersteller entsprechend gekennzeichnete Wasserfahrzeuge, einschließlich Rennruderbooten und Trainingsruderbooten, Kanus und Kajaks, die für den Vortrieb ausschließlich durch Muskelkraft ausgelegt sind, sowie Gondeln und Tretboote, Surfbretter, die ausschließlich für den Vortrieb durch Wind ausgelegt sind und von einer oder mehreren stehenden Personen bedient werden, Surfbretter, historische Original-Wasserfahrzeuge und vorwiegend mit Originalmaterialien angefertigte und vom Hersteller entsprechend gekennzeichnete einzelne Nachbauten von vor 1950 entworfenen historischen Wasserfahrzeugen, Versuchszwecken dienende Wasserfahrzeuge, sofern sie nicht auf dem Unionsmarkt in Verkehr gebracht werden, für den Eigengebrauch gebaute Wasserfahrzeuge, sofern sie während eines Zeitraums von fünf Jahren, gerechnet ab der Inbetriebnahme des Wasserfahrzeugs, nicht nachfolgend auf dem Unionsmarkt in Verkehr gebracht werden, Wasserfahrzeuge für den speziellen Zweck, mit einer Mannschaft besetzt zu werden und Fahrgäste gewerblich zu befördern, unabhängig von der Zahl der Fahrgäste und unbeschadet des Absatzes 3, Tauchfahrzeuge, Luftkissenfahrzeuge, Tragflügelboote, Wasserfahrzeuge mit auf äußerer Verbrennung beruhendem Dampfantrieb, die mit Kohle, Koks, Öl oder Gas betrieben werden und Amphibienfahrzeuge, das heißt auf Rädern oder Gleisketten fahrende Fahrzeuge, die sowohl im Wasser als auch auf Land betrieben werden können,
+1. hinsichtlich der in Anhang I Teil A der Richtlinie 2013/53/EU aufgeführten Anforderungen für Entwurf und Bau:
 
-2. hinsichtlich der in Anhang I Teil B der Richtlinie 2013/53/EU aufgeführten Anforderungen für Abgasemissionen: a)bei folgenden Produkten eingebaute oder speziell zum Einbau bestimmte Antriebsmotoren: aa)ausschließlich für Rennen bestimmte und vom Hersteller entsprechend gekennzeichnete Wasserfahrzeuge,bb)Versuchszwecken dienende Wasserfahrzeuge, sofern sie nicht auf dem Unionsmarkt in Verkehr gebracht werden,cc)Wasserfahrzeuge für den speziellen Zweck, mit einer Mannschaft besetzt zu werden und Fahrgäste gewerblich zu befördern, unabhängig von der Zahl der Fahrgäste und unbeschadet des Absatzes 1 Nummer 6,dd)Tauchfahrzeuge,ee)Luftkissenfahrzeuge,ff)Tragflügelboote undgg)Amphibienfahrzeuge, das heißt auf Rädern oder Gleisketten fahrende Fahrzeuge, die sowohl im Wasser als auch auf Land betrieben werden können,b)Originalmotoren und einzelne Nachbauten von vor 1950 entworfenen historischen Antriebsmotoren, die nicht in Serie hergestellt wurden und in Wasserfahrzeugen gemäß Nummer 1 Buchstabe e oder g eingebaut sind,c)für den Eigengebrauch gebaute Antriebsmotoren, solange sie während eines Zeitraums von fünf Jahren, gerechnet ab der Inbetriebnahme des Wasserfahrzeugs, nicht nachfolgend auf dem Unionsmarkt in Verkehr gebracht werden, bei folgenden Produkten eingebaute oder speziell zum Einbau bestimmte Antriebsmotoren: aa)ausschließlich für Rennen bestimmte und vom Hersteller entsprechend gekennzeichnete Wasserfahrzeuge,bb)Versuchszwecken dienende Wasserfahrzeuge, sofern sie nicht auf dem Unionsmarkt in Verkehr gebracht werden,cc)Wasserfahrzeuge für den speziellen Zweck, mit einer Mannschaft besetzt zu werden und Fahrgäste gewerblich zu befördern, unabhängig von der Zahl der Fahrgäste und unbeschadet des Absatzes 1 Nummer 6,dd)Tauchfahrzeuge,ee)Luftkissenfahrzeuge,ff)Tragflügelboote undgg)Amphibienfahrzeuge, das heißt auf Rädern oder Gleisketten fahrende Fahrzeuge, die sowohl im Wasser als auch auf Land betrieben werden können, ausschließlich für Rennen bestimmte und vom Hersteller entsprechend gekennzeichnete Wasserfahrzeuge, Versuchszwecken dienende Wasserfahrzeuge, sofern sie nicht auf dem Unionsmarkt in Verkehr gebracht werden, Wasserfahrzeuge für den speziellen Zweck, mit einer Mannschaft besetzt zu werden und Fahrgäste gewerblich zu befördern, unabhängig von der Zahl der Fahrgäste und unbeschadet des Absatzes 1 Nummer 6, Tauchfahrzeuge, Luftkissenfahrzeuge, Tragflügelboote und Amphibienfahrzeuge, das heißt auf Rädern oder Gleisketten fahrende Fahrzeuge, die sowohl im Wasser als auch auf Land betrieben werden können, Originalmotoren und einzelne Nachbauten von vor 1950 entworfenen historischen Antriebsmotoren, die nicht in Serie hergestellt wurden und in Wasserfahrzeugen gemäß Nummer 1 Buchstabe e oder g eingebaut sind, für den Eigengebrauch gebaute Antriebsmotoren, solange sie während eines Zeitraums von fünf Jahren, gerechnet ab der Inbetriebnahme des Wasserfahrzeugs, nicht nachfolgend auf dem Unionsmarkt in Verkehr gebracht werden,
+a) ausschließlich für Rennen bestimmte und vom Hersteller entsprechend gekennzeichnete Wasserfahrzeuge, einschließlich Rennruderbooten und Trainingsruderbooten,
 
-3. hinsichtlich der in Anhang I Teil C der Richtlinie 2013/53/EU aufgeführten Anforderungen für Geräuschemissionen: a)für alle in Nummer 2 genannten Wasserfahrzeuge,b)für den Eigengebrauch gebaute Wasserfahrzeuge, solange sie während eines Zeitraums von fünf Jahren, gerechnet ab der Inbetriebnahme des Wasserfahrzeugs, nicht nachfolgend auf dem Unionsmarkt in Verkehr gebracht werden. für alle in Nummer 2 genannten Wasserfahrzeuge, für den Eigengebrauch gebaute Wasserfahrzeuge, solange sie während eines Zeitraums von fünf Jahren, gerechnet ab der Inbetriebnahme des Wasserfahrzeugs, nicht nachfolgend auf dem Unionsmarkt in Verkehr gebracht werden.
+b) Kanus und Kajaks, die für den Vortrieb ausschließlich durch Muskelkraft ausgelegt sind, sowie Gondeln und Tretboote,
+
+c) Surfbretter, die ausschließlich für den Vortrieb durch Wind ausgelegt sind und von einer oder mehreren stehenden Personen bedient werden,
+
+d) Surfbretter,
+
+e) historische Original-Wasserfahrzeuge und vorwiegend mit Originalmaterialien angefertigte und vom Hersteller entsprechend gekennzeichnete einzelne Nachbauten von vor 1950 entworfenen historischen Wasserfahrzeugen,
+
+f) Versuchszwecken dienende Wasserfahrzeuge, sofern sie nicht auf dem Unionsmarkt in Verkehr gebracht werden,
+
+g) für den Eigengebrauch gebaute Wasserfahrzeuge, sofern sie während eines Zeitraums von fünf Jahren, gerechnet ab der Inbetriebnahme des Wasserfahrzeugs, nicht nachfolgend auf dem Unionsmarkt in Verkehr gebracht werden,
+
+h) Wasserfahrzeuge für den speziellen Zweck, mit einer Mannschaft besetzt zu werden und Fahrgäste gewerblich zu befördern, unabhängig von der Zahl der Fahrgäste und unbeschadet des Absatzes 3,
+
+i) Tauchfahrzeuge,
+
+j) Luftkissenfahrzeuge,
+
+k) Tragflügelboote,
+
+l) Wasserfahrzeuge mit auf äußerer Verbrennung beruhendem Dampfantrieb, die mit Kohle, Koks, Öl oder Gas betrieben werden und
+
+m) Amphibienfahrzeuge, das heißt auf Rädern oder Gleisketten fahrende Fahrzeuge, die sowohl im Wasser als auch auf Land betrieben werden können,
+
+2. hinsichtlich der in Anhang I Teil B der Richtlinie 2013/53/EU aufgeführten Anforderungen für Abgasemissionen:
+
+a) bei folgenden Produkten eingebaute oder speziell zum Einbau bestimmte Antriebsmotoren:
+
+aa) ausschließlich für Rennen bestimmte und vom Hersteller entsprechend gekennzeichnete Wasserfahrzeuge,
+
+bb) Versuchszwecken dienende Wasserfahrzeuge, sofern sie nicht auf dem Unionsmarkt in Verkehr gebracht werden,
+
+cc) Wasserfahrzeuge für den speziellen Zweck, mit einer Mannschaft besetzt zu werden und Fahrgäste gewerblich zu befördern, unabhängig von der Zahl der Fahrgäste und unbeschadet des Absatzes 1 Nummer 6,
+
+dd) Tauchfahrzeuge,
+
+ee) Luftkissenfahrzeuge,
+
+ff) Tragflügelboote und
+
+gg) Amphibienfahrzeuge, das heißt auf Rädern oder Gleisketten fahrende Fahrzeuge, die sowohl im Wasser als auch auf Land betrieben werden können,
+
+b) Originalmotoren und einzelne Nachbauten von vor 1950 entworfenen historischen Antriebsmotoren, die nicht in Serie hergestellt wurden und in Wasserfahrzeugen gemäß Nummer 1 Buchstabe e oder g eingebaut sind,
+
+c) für den Eigengebrauch gebaute Antriebsmotoren, solange sie während eines Zeitraums von fünf Jahren, gerechnet ab der Inbetriebnahme des Wasserfahrzeugs, nicht nachfolgend auf dem Unionsmarkt in Verkehr gebracht werden,
+
+3. hinsichtlich der in Anhang I Teil C der Richtlinie 2013/53/EU aufgeführten Anforderungen für Geräuschemissionen:
+
+a) für alle in Nummer 2 genannten Wasserfahrzeuge,
+
+b) für den Eigengebrauch gebaute Wasserfahrzeuge, solange sie während eines Zeitraums von fünf Jahren, gerechnet ab der Inbetriebnahme des Wasserfahrzeugs, nicht nachfolgend auf dem Unionsmarkt in Verkehr gebracht werden.
 
 ### § 2 — Begriffsbestimmungen
 
@@ -82,6 +133,8 @@ Die in § 1 Absatz 1 genannten Produkte dürfen nur dann auf dem Markt bereitges
 
 3. in Wasserfahrzeuge eingebaute und nach der Verordnung (EG) Nr. 595/2009 des Europäischen Parlaments und des Rates vom 18. Juni 2009 über die Typgenehmigung von Kraftfahrzeugen und Motoren hinsichtlich der Emissionen von schweren Nutzfahrzeugen (Euro VI) und über den Zugang zu Fahrzeugreparatur- und -wartungsinformationen, zur Änderung der Verordnung (EG) Nr. 715/2007 und der Richtlinie 2007/46/EG sowie zur Aufhebung der Richtlinien 80/1269/EWG, 2005/55/EG und 2005/78/EG (ABl. L 188 vom 18.7.2009, S. 1) typengenehmigte Motoren, die der vorliegenden Verordnung entsprechen, ausgenommen die Anforderungen in Bezug auf Abgasemissionen in Anhang I Teil B der Richtlinie 2013/53/EU.
 
+(4) Wird im Falle des Absatzes 3 Nummer 2 und 3 ein Motor zwecks Einbau in ein Wasserfahrzeug angepasst, so hat derjenige, der die Anpassung vornimmt, sicherzustellen, dass dabei die Daten und anderen Informationen des Motorenherstellers in vollem Umfang berücksichtigt werden, um zu gewährleisten, dass der Motor, wenn er nach seinen Einbauvorschriften eingebaut wird, weiterhin die Anforderungen für Abgasemissionen entweder nach der Richtlinie 97/68/EG oder nach der Verordnung (EG) Nr. 595/2009 entsprechend der Erklärung des Motorenherstellers erfüllt. Die in Satz 1 genannte Person hat nach Maßgabe des § 13 zu erklären, dass der Motor, wenn er nach seinen Einbauvorschriften eingebaut wird, weiterhin die Anforderungen für Abgasemissionen entweder nach der Richtlinie 97/68/EG oder nach der Verordnung (EG) Nr. 595/2009 entsprechend der Erklärung des Motorenherstellers erfüllt.
+
 ## Abschnitt 2: Pflichten der Wirtschaftsakteure
 
 ### § 5 — Allgemeine Pflichten der Hersteller
@@ -98,6 +151,8 @@ Die in § 1 Absatz 1 genannten Produkte dürfen nur dann auf dem Markt bereitges
 
 (6) Hat ein Hersteller Grund zu der Annahme, dass ein von ihm in den Verkehr gebrachtes Produkt nicht den Anforderungen dieser Verordnung entspricht, hat er unverzüglich die erforderlichen Maßnahmen zu ergreifen, um die Konformität mit den Anforderungen nach dieser Verordnung herzustellen, oder er hat das Produkt zurückzunehmen oder zurückzurufen. Sind mit dem Produkt Risiken verbunden, so hat der Hersteller außerdem unverzüglich die Marktüberwachungsbehörden der Mitgliedstaaten, in denen er das Produkt auf dem Markt bereitgestellt hat, darüber zu unterrichten und dabei die erforderlichen Angaben, insbesondere über die Art der Nichtkonformität und zu den ergriffenen Maßnahmen, zu machen.
 
+> (+++ § 5 Abs. 2 S. 1 u. Abs. 3: Zur Anwendung vgl. § 11 Abs. 1 +++) (+++ § 5 Abs. 5 u. 6: Zur Anwendung vgl. § 8 Abs. 7 +++) (+++ § 5 Abs. 6 S. 2: Zur Anwendung vgl. § 9 Abs. 4 +++)
+
 ### § 6 — Besondere Kennzeichnungs- und Informationspflichten des Herstellers
 
 (1) Jeder Hersteller hat dafür zu sorgen, dass seine Produkte beim Inverkehrbringen eine Typen-, Chargen- oder Seriennummer oder eine andere Information zu ihrer Identifikation tragen. Soweit dies aufgrund der Größe oder Art des Produkts nicht möglich ist, muss die zur Identifikation erforderliche Information nach Satz 1 auf der Verpackung oder in den dem Produkt beigefügten Unterlagen angegeben werden.
@@ -107,6 +162,8 @@ Die in § 1 Absatz 1 genannten Produkte dürfen nur dann auf dem Markt bereitges
 (3) Jeder Hersteller hat dem Produkt die Gebrauchsanleitung und die Sicherheitsinformationen nach Maßgabe des Satzes 2 im Eignerhandbuch in deutscher Sprache beim Inverkehrbringen beizufügen. Die Gebrauchsanleitung und die Sicherheitsinformationen müssen klar und leicht verständlich sein.
 
 (4) Jeder Hersteller ist verpflichtet, der nach Landesrecht zuständigen Behörde (zuständige Behörde) auf Verlangen alle Informationen und Unterlagen nach Maßgabe des Satzes 2 auf Papier oder in elektronischer Form zur Verfügung zu stellen, die für den Nachweis der Konformität des Produkts mit den Anforderungen dieser Verordnung erforderlich sind. Die Informationen und Unterlagen müssen in deutscher Sprache oder in einer Sprache, die von dieser Behörde leicht verstanden werden kann, abgefasst sein. Jeder Hersteller hat mit der zuständigen Behörde auf deren Verlangen bei allen Maßnahmen zur Abwendung von Risiken zusammenzuarbeiten, die mit dem Produkt verbunden sind, das er in Verkehr gebracht hat.
+
+> (+++ § 6 Abs. 3 u. 4: Zur Anwendung vgl. § 11 Abs. 1 +++) (+++ § 6 Abs. 4: Zur Anwendung vgl. § 8 Abs. 7 +++) (+++ § 6 Abs. 4 S. 3: Zur Anwendung vgl. § 9 Abs. 6 +++)
 
 ### § 7 — Bevollmächtigter des Herstellers
 
@@ -140,7 +197,11 @@ Die in § 1 Absatz 1 genannten Produkte dürfen nur dann auf dem Markt bereitges
 
 5. der Hersteller die Pflichten nach § 6 Absatz 1 und 2 erfüllt hat.
 
+Liegen die Voraussetzungen nach Satz 1 vor, hat der Einführer seinen Namen, seinen eingetragenen Handelsnamen oder seine eingetragene Handelsmarke sowie seine Postanschrift entsprechend § 6 Absatz 2 auf dem Produkt anzubringen.
+
 (3) Hat ein Einführer Grund zu der Annahme, dass ein Produkt nicht den Anforderungen nach § 3 und Anhang I der Richtlinie 2013/53/EU entspricht, darf er dieses Produkt erst in Verkehr bringen, wenn die Konformität hergestellt ist. Ist mit dem Produkt ein Risiko verbunden, so hat der Einführer den Hersteller und die zuständigen Behörden darüber zu unterrichten.
+
+(4) Solange sich ein Produkt im Verantwortungsbereich des Einführers befindet, hat dieser sicherzustellen, dass die Lagerungs- oder Transportbedingungen die Übereinstimmung des Produkts mit den Anforderungen nach § 3 und Anhang I der Richtlinie 2013/53/EU nicht beeinträchtigen.
 
 (5) Der Einführer hat nach dem Inverkehrbringen des Produkts zehn Jahre lang eine Abschrift der Erklärung gemäß § 13 für die zuständigen Behörden bereitzuhalten und dafür zu sorgen, dass er auf deren Verlangen die technischen Unterlagen vorlegen kann.
 
@@ -210,6 +271,8 @@ Ein Einführer oder Händler gilt als Hersteller, wenn er
 
 2. im Falle des Verfahrens nach Anhang V der Richtlinie 2013/53/EU die dort vorgesehenen Angaben.
 
+Sie ist auf dem neuesten Stand zu halten. Die EU-Konformitätserklärung ist nach dem Muster in Anhang IV der Richtlinie 2013/53/EU und in deutscher Sprache auszustellen.
+
 (3) Mit der Ausstellung der EU-Konformitätserklärung übernimmt deren Aussteller, der den Motor einbaut, die Verantwortung für die Konformität des Produkts.
 
 (4) Die EU-Konformitätserklärung ist folgenden Produkten beizufügen, wenn diese auf dem Markt bereitgestellt oder erstmals verwendet werden:
@@ -244,15 +307,57 @@ Ein Einführer oder Händler gilt als Hersteller, wenn er
 
 ### § 16 — Entwurf und Bau
 
-(1) Für den Entwurf und Bau von Sportbooten sind folgende, in Anhang II des Beschlusses Nr.
+(1) Für den Entwurf und Bau von Sportbooten sind folgende, in Anhang II des Beschlusses Nr. 768/2008/EG genannte Konformitätsbewertungsverfahren anwendbar:
 
-1. für die Entwurfskategorien A und B im Sinne des Anhangs I Teil A Nummer 1 der Richtlinie 2013/53/EU a)für Sportboote mit einer Rumpflänge von 2,5 Meter bis weniger als 12 Meter eines der folgenden Module: aa)Modul A1 (interne Fertigungskontrolle mit überwachten Produktprüfungen),bb)Modul B (EU-Baumusterprüfung) zusammen mit Modul C, D, E oder F,cc)Modul G (Konformität auf der Grundlage einer Einzelprüfung),dd)Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung),b)für Sportboote mit einer Rumpflänge von 12 Meter bis 24 Meter eines der folgenden Module: aa)Modul B (EU-Baumusterprüfung) zusammen mit Modul C, D, E oder F,bb)Modul G (Konformität auf der Grundlage einer Einzelprüfung),cc)Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung), für Sportboote mit einer Rumpflänge von 2,5 Meter bis weniger als 12 Meter eines der folgenden Module: aa)Modul A1 (interne Fertigungskontrolle mit überwachten Produktprüfungen),bb)Modul B (EU-Baumusterprüfung) zusammen mit Modul C, D, E oder F,cc)Modul G (Konformität auf der Grundlage einer Einzelprüfung),dd)Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung), Modul A1 (interne Fertigungskontrolle mit überwachten Produktprüfungen), Modul B (EU-Baumusterprüfung) zusammen mit Modul C, D, E oder F, Modul G (Konformität auf der Grundlage einer Einzelprüfung), Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung), für Sportboote mit einer Rumpflänge von 12 Meter bis 24 Meter eines der folgenden Module: aa)Modul B (EU-Baumusterprüfung) zusammen mit Modul C, D, E oder F,bb)Modul G (Konformität auf der Grundlage einer Einzelprüfung),cc)Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung), Modul B (EU-Baumusterprüfung) zusammen mit Modul C, D, E oder F, Modul G (Konformität auf der Grundlage einer Einzelprüfung), Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung),
+1. für die Entwurfskategorien A und B im Sinne des Anhangs I Teil A Nummer 1 der Richtlinie 2013/53/EU
 
-2. für die Entwurfskategorie C im Sinne des Anhangs I Teil A Nummer 1 der Richtlinie 2013/53/EU a)für Sportboote mit einer Rumpflänge von 2,5 Meter bis weniger als 12 Meter eines der folgenden Module: aa)bei Übereinstimmung mit den harmonisierten Normen in Bezug auf Anhang I Teil A Nummer 3.2 und 3.3 der Richtlinie 2013/53/EU: Modul A (interne Fertigungskontrolle), Modul A1 (interne Fertigungskontrolle mit überwachten Produktprüfungen), Modul B (EU-Baumusterprüfung) zusammen mit Modul C,D, E oder F, Modul G (Konformität auf der Grundlage einer Einzelprüfung) oder Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung),bb)bei Nichtübereinstimmung mit den harmonisierten Normen in Bezug auf Anhang I Teil A Nummer 3.2 und 3.3 der Richtlinie 2013/53/EU: Modul A1 (interne Fertigungskontrolle mit überwachten Produktprüfungen), Modul B (EU-Baumusterprüfung) zusammen mit Modul C, D, E oder F, Modul G (Konformität auf der Grundlage einer Einzelprüfung) oder Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung),b)für Sportboote mit einer Rumpflänge von 12 Meter bis 24 Meter eines der folgenden Module: aa)Modul B (EU-Baumusterprüfung) zusammen mit Modul C, D, E oder F,bb)Modul G (Konformität auf der Grundlage einer Einzelprüfung),cc)Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung), für Sportboote mit einer Rumpflänge von 2,5 Meter bis weniger als 12 Meter eines der folgenden Module: aa)bei Übereinstimmung mit den harmonisierten Normen in Bezug auf Anhang I Teil A Nummer 3.2 und 3.3 der Richtlinie 2013/53/EU: Modul A (interne Fertigungskontrolle), Modul A1 (interne Fertigungskontrolle mit überwachten Produktprüfungen), Modul B (EU-Baumusterprüfung) zusammen mit Modul C,D, E oder F, Modul G (Konformität auf der Grundlage einer Einzelprüfung) oder Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung),bb)bei Nichtübereinstimmung mit den harmonisierten Normen in Bezug auf Anhang I Teil A Nummer 3.2 und 3.3 der Richtlinie 2013/53/EU: Modul A1 (interne Fertigungskontrolle mit überwachten Produktprüfungen), Modul B (EU-Baumusterprüfung) zusammen mit Modul C, D, E oder F, Modul G (Konformität auf der Grundlage einer Einzelprüfung) oder Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung), bei Übereinstimmung mit den harmonisierten Normen in Bezug auf Anhang I Teil A Nummer 3.2 und 3.3 der Richtlinie 2013/53/EU: Modul A (interne Fertigungskontrolle), Modul A1 (interne Fertigungskontrolle mit überwachten Produktprüfungen), Modul B (EU-Baumusterprüfung) zusammen mit Modul C,D, E oder F, Modul G (Konformität auf der Grundlage einer Einzelprüfung) oder Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung), bei Nichtübereinstimmung mit den harmonisierten Normen in Bezug auf Anhang I Teil A Nummer 3.2 und 3.3 der Richtlinie 2013/53/EU: Modul A1 (interne Fertigungskontrolle mit überwachten Produktprüfungen), Modul B (EU-Baumusterprüfung) zusammen mit Modul C, D, E oder F, Modul G (Konformität auf der Grundlage einer Einzelprüfung) oder Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung), für Sportboote mit einer Rumpflänge von 12 Meter bis 24 Meter eines der folgenden Module: aa)Modul B (EU-Baumusterprüfung) zusammen mit Modul C, D, E oder F,bb)Modul G (Konformität auf der Grundlage einer Einzelprüfung),cc)Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung), Modul B (EU-Baumusterprüfung) zusammen mit Modul C, D, E oder F, Modul G (Konformität auf der Grundlage einer Einzelprüfung), Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung),
+a) für Sportboote mit einer Rumpflänge von 2,5 Meter bis weniger als 12 Meter eines der folgenden Module:
 
-3. für die Entwurfskategorie D im Sinne des Anhangs I Teil A Nummer 1 der Richtlinie 2013/53/EU für Sportboote mit einer Rumpflänge von 2,5 Meter bis 24 Meter eines der folgenden Module: a)Modul A (interne Fertigungskontrolle),b)Modul A1 (interne Fertigungskontrolle mit überwachten Produktprüfungen),c)Modul B (EU-Baumusterprüfung) zusammen mit Modul C, D, E oder F,d)Modul G (Konformität auf der Grundlage einer Einzelprüfung),e)Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung). Modul A (interne Fertigungskontrolle), Modul A1 (interne Fertigungskontrolle mit überwachten Produktprüfungen), Modul B (EU-Baumusterprüfung) zusammen mit Modul C, D, E oder F, Modul G (Konformität auf der Grundlage einer Einzelprüfung), Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung).
+aa) Modul A1 (interne Fertigungskontrolle mit überwachten Produktprüfungen),
 
-(2) Für den Entwurf und Bau von Wassermotorrädern sind folgende, in Anhang II des Beschlusses Nr.
+bb) Modul B (EU-Baumusterprüfung) zusammen mit Modul C, D, E oder F,
+
+cc) Modul G (Konformität auf der Grundlage einer Einzelprüfung),
+
+dd) Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung),
+
+b) für Sportboote mit einer Rumpflänge von 12 Meter bis 24 Meter eines der folgenden Module:
+
+aa) Modul B (EU-Baumusterprüfung) zusammen mit Modul C, D, E oder F,
+
+bb) Modul G (Konformität auf der Grundlage einer Einzelprüfung),
+
+cc) Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung),
+
+2. für die Entwurfskategorie C im Sinne des Anhangs I Teil A Nummer 1 der Richtlinie 2013/53/EU
+
+a) für Sportboote mit einer Rumpflänge von 2,5 Meter bis weniger als 12 Meter eines der folgenden Module:
+
+aa) bei Übereinstimmung mit den harmonisierten Normen in Bezug auf Anhang I Teil A Nummer 3.2 und 3.3 der Richtlinie 2013/53/EU: Modul A (interne Fertigungskontrolle), Modul A1 (interne Fertigungskontrolle mit überwachten Produktprüfungen), Modul B (EU-Baumusterprüfung) zusammen mit Modul C,D, E oder F, Modul G (Konformität auf der Grundlage einer Einzelprüfung) oder Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung),
+
+bb) bei Nichtübereinstimmung mit den harmonisierten Normen in Bezug auf Anhang I Teil A Nummer 3.2 und 3.3 der Richtlinie 2013/53/EU: Modul A1 (interne Fertigungskontrolle mit überwachten Produktprüfungen), Modul B (EU-Baumusterprüfung) zusammen mit Modul C, D, E oder F, Modul G (Konformität auf der Grundlage einer Einzelprüfung) oder Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung),
+
+b) für Sportboote mit einer Rumpflänge von 12 Meter bis 24 Meter eines der folgenden Module:
+
+aa) Modul B (EU-Baumusterprüfung) zusammen mit Modul C, D, E oder F,
+
+bb) Modul G (Konformität auf der Grundlage einer Einzelprüfung),
+
+cc) Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung),
+
+3. für die Entwurfskategorie D im Sinne des Anhangs I Teil A Nummer 1 der Richtlinie 2013/53/EU für Sportboote mit einer Rumpflänge von 2,5 Meter bis 24 Meter eines der folgenden Module:
+
+a) Modul A (interne Fertigungskontrolle),
+
+b) Modul A1 (interne Fertigungskontrolle mit überwachten Produktprüfungen),
+
+c) Modul B (EU-Baumusterprüfung) zusammen mit Modul C, D, E oder F,
+
+d) Modul G (Konformität auf der Grundlage einer Einzelprüfung),
+
+e) Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung).
+
+(2) Für den Entwurf und Bau von Wassermotorrädern sind folgende, in Anhang II des Beschlusses Nr. 768/2008/EG genannte Konformitätsbewertungsverfahren anwendbar:
 
 1. Modul A (interne Fertigungskontrolle),
 
@@ -276,23 +381,51 @@ Ein Einführer oder Händler gilt als Hersteller, wenn er
 
 Für die Bewertung der Abgasemissionen von in § 1 Absatz 1 Nummer 3 und 4 genannten Produkten sind vom Hersteller folgende, in Anhang II des Beschlusses Nr. 768/2008/EG genannte Konformitätsbewertungsverfahren anwendbar:
 
-1. bei Prüfungen unter Verwendung der harmonisierten Normen eines der folgenden Module: a)Modul B (EU-Baumusterprüfung) zusammen mit Modul C, D, E oder F,b)Modul G (Konformität auf der Grundlage einer Einzelprüfung) oderc)Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung), Modul B (EU-Baumusterprüfung) zusammen mit Modul C, D, E oder F, Modul G (Konformität auf der Grundlage einer Einzelprüfung) oder Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung),
+1. bei Prüfungen unter Verwendung der harmonisierten Normen eines der folgenden Module:
 
-2. bei Prüfungen ohne Verwendung der harmonisierten Normen eines der folgenden Module: a)Modul B (EU-Baumusterprüfung) zusammen mit Modul C1,b)Modul G (Konformität auf der Grundlage einer Einzelprüfung). Modul B (EU-Baumusterprüfung) zusammen mit Modul C1, Modul G (Konformität auf der Grundlage einer Einzelprüfung).
+a) Modul B (EU-Baumusterprüfung) zusammen mit Modul C, D, E oder F,
+
+b) Modul G (Konformität auf der Grundlage einer Einzelprüfung) oder
+
+c) Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung),
+
+2. bei Prüfungen ohne Verwendung der harmonisierten Normen eines der folgenden Module:
+
+a) Modul B (EU-Baumusterprüfung) zusammen mit Modul C1,
+
+b) Modul G (Konformität auf der Grundlage einer Einzelprüfung).
 
 ### § 18 — Geräuschemissionen
 
 (1) Für die Bewertung der Geräuschemissionen von Sportbooten mit Antriebsmotoren mit Z-Antrieb ohne integriertes Abgassystem oder Innenbordantriebsaggregaten sowie von Sportbooten mit Antriebsmotoren mit Z-Antrieb ohne integriertes Abgassystem oder mit Innenbordantriebsaggregaten, an denen ein größerer Umbau des Wasserfahrzeugs vorgenommen wird und die innerhalb von fünf Jahren nach dem Umbau auf dem Markt in den Verkehr gebracht werden, sind vom Hersteller folgende, in Anhang II des Beschlusses Nr. 768/2008/EG genannte Konformitätsbewertungsverfahren anwendbar:
 
-1. bei Prüfungen unter Verwendung der harmonisierten Norm für Geräuschmessungen eines der folgenden Module: a)Modul A1 (interne Fertigungskontrolle mit überwachten Produktprüfungen),b)Modul G (Konformität auf der Grundlage einer Einzelprüfung),c)Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung), Modul A1 (interne Fertigungskontrolle mit überwachten Produktprüfungen), Modul G (Konformität auf der Grundlage einer Einzelprüfung), Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung),
+1. bei Prüfungen unter Verwendung der harmonisierten Norm für Geräuschmessungen eines der folgenden Module:
+
+a) Modul A1 (interne Fertigungskontrolle mit überwachten Produktprüfungen),
+
+b) Modul G (Konformität auf der Grundlage einer Einzelprüfung),
+
+c) Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung),
 
 2. bei Prüfungen ohne Verwendung der harmonisierten Norm für Geräuschmessungen Modul G (Konformität auf der Grundlage einer Einzelprüfung),
 
-3. bei Verwendung des Verfahrens mit Froude-Zahl und Leistungs-/Verdrängungsverhältnis für die Bewertung eines der folgenden Module: a)Modul A (interne Fertigungskontrolle),b)Modul G (Konformität auf der Grundlage einer Einzelprüfung),c)Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung). Modul A (interne Fertigungskontrolle), Modul G (Konformität auf der Grundlage einer Einzelprüfung), Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung).
+3. bei Verwendung des Verfahrens mit Froude-Zahl und Leistungs-/Verdrängungsverhältnis für die Bewertung eines der folgenden Module:
+
+a) Modul A (interne Fertigungskontrolle),
+
+b) Modul G (Konformität auf der Grundlage einer Einzelprüfung),
+
+c) Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung).
 
 (2) Für die Bewertung der Geräuschemissionen von Wassermotorrädern und Außenbordantriebsmotoren sowie Antriebsmotoren mit Z-Antrieb und integriertem Abgassystem zum Anbau bei Sportbooten sind vom Hersteller des Wassermotorrads oder des Motors folgende, in Anhang II des Beschlusses Nr. 768/2008/EG genannte Konformitätsbewertungsverfahren anzuwenden:
 
-1. bei Prüfungen unter Verwendung der harmonisierten Norm für Geräuschmessungen eines der folgenden Module: a)Modul A1 (interne Fertigungskontrolle mit überwachten Produktprüfungen),b)Modul G (Konformität auf der Grundlage einer Einzelprüfung),c)Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung), Modul A1 (interne Fertigungskontrolle mit überwachten Produktprüfungen), Modul G (Konformität auf der Grundlage einer Einzelprüfung), Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung),
+1. bei Prüfungen unter Verwendung der harmonisierten Norm für Geräuschmessungen eines der folgenden Module:
+
+a) Modul A1 (interne Fertigungskontrolle mit überwachten Produktprüfungen),
+
+b) Modul G (Konformität auf der Grundlage einer Einzelprüfung),
+
+c) Modul H (Konformität auf der Grundlage einer umfassenden Qualitätssicherung),
 
 2. bei Prüfungen ohne Verwendung der harmonisierten Norm für Geräuschmessungen Modul G (Konformität auf der Grundlage einer Einzelprüfung).
 
@@ -313,6 +446,8 @@ Das in § 15 Absatz 2 bis 4 in Bezug genommene Konformitätsbewertungsverfahren 
 (3) Die Möglichkeit der Inanspruchnahme akkreditierter interner Stellen nach den Modulen A1 und C1 des Anhangs II des Beschlusses Nr. 768/2008/EG ist ausgeschlossen.
 
 (4) Bei Verwendung des Moduls F des Anhangs II des Beschlusses Nr. 768/2008/EG ist das in Anhang VII der Richtlinie 2013/53/EU beschriebene Verfahren für die Bewertung der Konformität mit den Anforderungen in Bezug auf Abgasemissionen anzuwenden.
+
+(5) Wird Modul C des Anhangs II des Beschlusses Nr. 768/2008/EG für die Bewertung der Konformität mit den Anforderungen dieser Verordnung für Abgasemissionen verwendet und arbeitet der Hersteller nicht nach einem einschlägigen Qualitätssystem des Moduls H des Anhangs II des Beschlusses Nr. 768/2008/EG, so hat eine vom Hersteller ausgewählte notifizierte Stelle in von ihr festgelegten unregelmäßigen Abständen die Produktprüfungen durchzuführen oder durchführen zu lassen, um die Qualität der internen Produktprüfungen zu überprüfen. Wird das Qualitätsniveau als unzureichend beurteilt oder scheint es erforderlich, die Richtigkeit der vom Hersteller vorgelegten Angaben zu überprüfen, ist das Verfahren des Anhangs VIII der Richtlinie 2013/53/EU anzuwenden.
 
 ### § 21 — Technische Unterlagen
 
@@ -411,5 +546,7 @@ Wer eine in § 25 Absatz 1 bezeichnete vorsätzliche Handlung beharrlich wiederh
 1. Verordnung über die Bereitstellung von Sportbooten und den Verkehr mit Sportbooten vom 9. Juli 2004 (BGBl. I S. 1605), die zuletzt durch Artikel 2 § 4 der Verordnung vom 20. Dezember 2012 (BGBl. I S. 2802) geändert worden ist, oder
 
 2. entsprechenden Bestimmungen der anderen Mitgliedstaaten zur Umsetzung der Richtlinie 94/25/EG des Europäischen Parlaments und des Rates vom 16. Juni 1994 zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über Sportboote (ABl. L 164 vom 30.6.1994, S. 15), die durch die Richtlinie 2003/44/EG (ABl. L 214 vom 26.8.2003, S. 18) geändert worden ist, genügen
+
+und die vor dem 18. Januar 2017 in Verkehr gebracht oder erstmalig verwendet werden, dürfen auf dem Markt bereitgestellt oder in Betrieb genommen werden.
 
 (2) Fremdzündungs-Außenbordmotoren mit einer Leistung kleiner oder gleich 15 Kilowatt, die den in Anhang I Teil B Nummer 2.1 der Richtlinie 2013/53/EU festgelegten Grenzwerten für Abgasemissionen entsprechen, die von kleinen und mittleren Unternehmen im Sinne der Begriffsbestimmungen in der Empfehlung 2003/361/EG der Kommission vom 6. Mai 2003 betreffend die Definition der Kleinstunternehmen sowie der kleinen und mittleren Unternehmen (ABl. L 124 vom 20.5.2003, S. 36) hergestellt wurden und vor dem 18. Januar 2020 in Verkehr gebracht werden, dürfen auf dem Markt bereitgestellt oder in Betrieb genommen werden.

@@ -18,6 +18,8 @@
 
 4. ihr Vermögen in Geld umgesetzt und dieses nach Maßgabe des § 2 Absatz 2 übergegangen ist.
 
+Neue Verbindlichkeiten können nur eingegangen werden, soweit sie dem Zweck der Abwicklung dienen.
+
 (2) Die Beendigung der Abwicklung ist vom Bundesministerium für Ernährung und Landwirtschaft im Bundesanzeiger bekannt zu geben.
 
 ### § 2 — Kostentragung und Vermögensüberschussverteilung

@@ -3,6 +3,7 @@
 **Abkürzung:** KapMuG 2024
 **Ausfertigungsdatum:** 2024-07-16
 **Stand:** Geändert durch Art. 62 Abs. 11 G v. 4.2.2026 I Nr. 33
+**Hinweis:** Ersetzt G 310-24 v. 19.10.2012 I 2182 (KapMuG 2012)
 
 ---
 
@@ -284,6 +285,8 @@ Abweichend von § 298a Absatz 1a Satz 1 der Zivilprozessordnung werden die Proze
 
 2. Musterkläger und Beigeladene ihre Ansprüche oder Rechtsverhältnisse zu dieser Verbandsklage anmelden können.
 
+Eine im Fall des Satzes 1 ohne vorherige Rücknahme der Klage erklärte Anmeldung zu einer Verbandsklage bewirkt keine Bindung nach § 11 Absatz 3 Satz 1 des Verbraucherrechtedurchsetzungsgesetzes.
+
 (3) Die Klagerücknahme eines Beigeladenen hat auf den Fortgang des Musterverfahrens keinen Einfluss.
 
 (4) Nimmt der Musterkläger im Laufe des Musterverfahrens seine Klage im Ausgangsverfahren zurück oder wurde über das Vermögen des Musterklägers ein Insolvenzverfahren eröffnet, so bestimmt das Oberlandesgericht nach billigem Ermessen einen neuen Musterkläger nach Maßgabe von § 9 Absatz 3 Satz 2.
@@ -315,6 +318,8 @@ Abweichend von § 298a Absatz 1a Satz 1 der Zivilprozessordnung werden die Proze
 1. dem Gericht einen schriftlichen Vergleichsvorschlag zur Beendigung des Musterverfahrens und der Ausgangsverfahren unterbreiten oder
 
 2. einen schriftlichen Vergleichsvorschlag des Gerichts durch Schriftsatz gegenüber dem Gericht annehmen.
+
+Den Beigeladenen ist Gelegenheit zur Stellungnahme zu geben.
 
 (2) Der Vergleichsvorschlag soll auch die folgenden Regelungen enthalten:
 

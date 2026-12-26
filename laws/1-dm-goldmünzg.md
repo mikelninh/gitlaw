@@ -1,13 +1,11 @@
-# Gesetz über die Ausprägung einer 1-DM-Goldmünze
-und die Errichtung der Stiftung "Geld und Währung"
+# Gesetz über die Ausprägung einer 1-DM-Goldmünze und die Errichtung der Stiftung "Geld und Währung"
 
 **Abkürzung:** 1-DM-GoldmünzG
 **Ausfertigungsdatum:** 2000-12-27
 
 ---
 
-## Erster Abschnitt: Ausgabe einer
-1-DM Goldmünze
+## Erster Abschnitt: Ausgabe einer 1-DM Goldmünze
 
 ### § 1 — Ausgabe durch die Deutsche Bundesbank
 
@@ -59,8 +57,7 @@ Die Deutsche Bundesbank bestimmt den Ausgabepreis der 1-DM-Goldmünze nach dem M
 
 § 13 des Münzgesetzes vom 16. Dezember 1999 (BGBl. I S. 2402) gilt nicht für die 1-DM-Goldmünzen.
 
-## Zweiter Abschnitt: Stiftung "Geld und
-Währung"
+## Zweiter Abschnitt: Stiftung "Geld und Währung"
 
 ### § 10 — Errichtung der Stiftung
 

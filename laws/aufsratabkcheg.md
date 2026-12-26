@@ -1,7 +1,4 @@
-# Gesetz zu dem Vertrag zwischen der Bundesrepublik Deutschland und der
-Schweizerischen Eidgenossenschaft über die Regelung von Fragen, welche die
-Aufsichtsräte der in der Bundesrepublik Deutschland zum Betrieb von
-Grenzkraftwerken am Rhein errichteten Aktiengesellschaften betreffen
+# Gesetz zu dem Vertrag zwischen der Bundesrepublik Deutschland und der Schweizerischen Eidgenossenschaft über die Regelung von Fragen, welche die Aufsichtsräte der in der Bundesrepublik Deutschland zum Betrieb von Grenzkraftwerken am Rhein errichteten Aktiengesellschaften betreffen
 
 **Abkürzung:** AufsRatAbkCHEG
 **Ausfertigungsdatum:** 1957-05-13

@@ -1,5 +1,4 @@
-# Verordnung über die Zuständigkeit für die Verfolgung und Ahndung von
-Ordnungswidrigkeiten nach § 124 des Gesetzes über Ordnungswidrigkeiten
+# Verordnung über die Zuständigkeit für die Verfolgung und Ahndung von Ordnungswidrigkeiten nach § 124 des Gesetzes über Ordnungswidrigkeiten
 
 **Abkürzung:** OWiG§124V
 **Ausfertigungsdatum:** 1975-01-02
@@ -23,3 +22,5 @@ Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes vom 4. Januar
 Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister des Innern

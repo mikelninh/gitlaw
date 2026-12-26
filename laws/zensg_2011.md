@@ -47,6 +47,8 @@
 
 2. die im Ausland tätigen Angehörigen der Bundeswehr, der Polizeibehörden und des Auswärtigen Dienstes (§ 2 des Gesetzes über den Auswärtigen Dienst) sowie ihre dort ansässigen Familien.
 
+Nicht zur Bevölkerung zählen Angehörige ausländischer Streitkräfte, diplomatischer und berufskonsularischer Vertretungen. Einen Haushalt bilden alle Personen, die gemeinsam wohnen. Wer allein wohnt, bildet einen eigenen Haushalt. Personen mit mehreren Wohnungen werden an jedem Wohnort erfasst und einem Haushalt zugeordnet.
+
 (2) Die amtliche Einwohnerzahl einer Gemeinde ist die Gesamtzahl der Personen, die ihren üblichen Aufenthaltsort in der Gemeinde haben. Der übliche Aufenthaltsort einer Person ist der Ort, an dem sie nach den melderechtlichen Vorschriften mit nur einer alleinigen Wohnung oder mit ihrer Hauptwohnung gemeldet sein sollte. Bei den im Ausland tätigen Angehörigen der Bundeswehr, der Polizeibehörden und des Auswärtigen Dienstes sowie ihrer dort ansässigen Familien ist anstelle des Aufenthaltsortes der Staat des Aufenthaltes anzugeben.
 
 (3) Erhebungseinheiten der Gebäude- und Wohnungszählung sind Gebäude mit Wohnraum, bewohnte Unterkünfte und Wohnungen. Ausgenommen sind Gebäude, Unterkünfte und Wohnungen, die von ausländischen Staaten oder Angehörigen ausländischer Streitkräfte, diplomatischer oder berufskonsularischer Vertretungen genutzt werden und auf Grund internationaler Vereinbarungen unverletzlich sind.
@@ -125,6 +127,8 @@
 
 3. zum Stichtag 9. August 2011
 
+jeweils innerhalb von vier Wochen nach den genannten Zeitpunkten.
+
 (3) Für die in das Ausland entsandten
 
 1. Angehörigen der Bundeswehr,
@@ -134,6 +138,18 @@
 3. Angehörigen der Polizeibehörden,
 
 4. Angehörigen des Auswärtigen Dienstes mit Ausnahme der in den Nummern 1 bis 3 genannten Personen
+
+sowie für ihre dort ansässigen in Deutschland nicht gemeldeten Familienangehörigen sind dem Statistischen Bundesamt innerhalb von zwölf Wochen nach dem Berichtszeitpunkt elektronisch folgende personenbezogene Daten zu übermitteln:
+
+1. Familienname, frühere Namen, Vornamen,
+
+2. Geschlecht,
+
+3. Tag der Geburt,
+
+4. Staat des gegenwärtigen Aufenthalts,
+
+5. Tag des Beginns des Auslandsaufenthaltes seit Versetzung aus dem Inland.
 
 (4) Für die Übermittlung der Angaben nach Absatz 3 Satz 1 Nummer 1 und 2 ist das Bundesministerium der Verteidigung zuständig, für die Angaben nach Absatz 3 Satz 1 Nummer 3 das Bundesministerium des Innern und für die Angaben nach Absatz 3 Satz 1 Nummer 4 das Auswärtige Amt.
 
@@ -147,21 +163,79 @@
 
 Zur Durchführung des Zensus übermittelt die Bundesagentur für Arbeit dem Statistischen Bundesamt zu dem Berichtstag, der dem Berichtszeitpunkt am nächsten liegt, aus ihrem Datenbestand elektronisch die folgenden Daten:
 
-1. für jede sozialversicherungspflichtig beschäftigte Person sowie für jede geringfügig entlohnt beschäftigte Person bis spätestens sieben Monate nach dem Berichtszeitpunkt als Erhebungsmerkmale: a)Arbeitsort (amtlicher Gemeindeschlüssel),b)Wirtschaftszweig,c)Betriebsnummer der Arbeitsstätte,d)Ausbildung,e)ausgeübter Beruf,f)Status der Beschäftigten (beschäftigt oder geringfügig beschäftigt), Arbeitsort (amtlicher Gemeindeschlüssel), Wirtschaftszweig, Betriebsnummer der Arbeitsstätte, Ausbildung, ausgeübter Beruf, Status der Beschäftigten (beschäftigt oder geringfügig beschäftigt),
+1. für jede sozialversicherungspflichtig beschäftigte Person sowie für jede geringfügig entlohnt beschäftigte Person bis spätestens sieben Monate nach dem Berichtszeitpunkt als Erhebungsmerkmale:
 
-2. für jede als arbeitslos oder Arbeit suchend gemeldete oder nicht zu aktivierende Person bis spätestens drei Monate nach dem Berichtszeitpunkt als Erhebungsmerkmale: a)Status (arbeitslos, nicht arbeitslos aber Arbeit suchend, nicht zu aktivieren),b)höchster erreichter Schulabschluss,c)letzte abgeschlossene Berufsausbildung, Status (arbeitslos, nicht arbeitslos aber Arbeit suchend, nicht zu aktivieren), höchster erreichter Schulabschluss, letzte abgeschlossene Berufsausbildung,
+a) Arbeitsort (amtlicher Gemeindeschlüssel),
 
-3. für jede Person, die als Teilnehmer oder Teilnehmerin an Maßnahmen der Arbeitsförderung geführt wird, bis spätestens drei Monate nach dem Berichtszeitpunkt als Erhebungsmerkmale: a)Art der Maßnahme (soweit von Bedeutung für die Erfassung der Erwerbstätigkeit),b)höchster erreichter Schulabschluss,c)letzte abgeschlossene Berufsausbildung, Art der Maßnahme (soweit von Bedeutung für die Erfassung der Erwerbstätigkeit), höchster erreichter Schulabschluss, letzte abgeschlossene Berufsausbildung,
+b) Wirtschaftszweig,
 
-4. für jede in den Nummern 1 bis 3 genannte Person als Hilfsmerkmale innerhalb der in den Nummern 1 bis 3 für die jeweilige Personengruppe genannten Fristen: a)Wohnort, Postleitzahl und amtlicher Gemeindeschlüssel,b)Straße, Hausnummer und Anschriftenzusätze,c)Familienname und Vornamen,d)Geschlecht,e)Tag der Geburt. Wohnort, Postleitzahl und amtlicher Gemeindeschlüssel, Straße, Hausnummer und Anschriftenzusätze, Familienname und Vornamen, Geschlecht, Tag der Geburt.
+c) Betriebsnummer der Arbeitsstätte,
+
+d) Ausbildung,
+
+e) ausgeübter Beruf,
+
+f) Status der Beschäftigten (beschäftigt oder geringfügig beschäftigt),
+
+2. für jede als arbeitslos oder Arbeit suchend gemeldete oder nicht zu aktivierende Person bis spätestens drei Monate nach dem Berichtszeitpunkt als Erhebungsmerkmale:
+
+a) Status (arbeitslos, nicht arbeitslos aber Arbeit suchend, nicht zu aktivieren),
+
+b) höchster erreichter Schulabschluss,
+
+c) letzte abgeschlossene Berufsausbildung,
+
+3. für jede Person, die als Teilnehmer oder Teilnehmerin an Maßnahmen der Arbeitsförderung geführt wird, bis spätestens drei Monate nach dem Berichtszeitpunkt als Erhebungsmerkmale:
+
+a) Art der Maßnahme (soweit von Bedeutung für die Erfassung der Erwerbstätigkeit),
+
+b) höchster erreichter Schulabschluss,
+
+c) letzte abgeschlossene Berufsausbildung,
+
+4. für jede in den Nummern 1 bis 3 genannte Person als Hilfsmerkmale innerhalb der in den Nummern 1 bis 3 für die jeweilige Personengruppe genannten Fristen:
+
+a) Wohnort, Postleitzahl und amtlicher Gemeindeschlüssel,
+
+b) Straße, Hausnummer und Anschriftenzusätze,
+
+c) Familienname und Vornamen,
+
+d) Geschlecht,
+
+e) Tag der Geburt.
 
 ### § 5 — Übermittlung von Daten durch die nach dem Finanz- und Personalstatistikgesetz auskunftspflichtigen Stellen
 
 Die nach § 11 Absatz 2 Nummer 3 des Finanz- und Personalstatistikgesetzes auskunftspflichtigen Stellen des Bundes, soweit es sich dabei um Bundesbehörden oder Erhebungseinheiten nach § 2 Absatz 1 Nummer 10 des Finanz- und Personalstatistikgesetzes handelt, an denen der Bund unmittelbar oder mittelbar mit mehr als der Hälfte des Nennkapitals oder Stimmrechts beteiligt ist, übermitteln dem Statistischen Bundesamt für das in einem unmittelbaren Dienst- oder Dienstordnungsverhältnis stehende Personal der in § 12 Absatz 2 des Finanz- und Personalstatistikgesetzes genannten Erhebungseinheiten zum Berichtszeitpunkt innerhalb von drei Monaten elektronisch die folgenden Daten:
 
-1. als Erhebungsmerkmale: a)amtlicher Gemeindeschlüssel des Arbeitsorts,b)die für Datenübermittlungen an die Bundesagentur für Arbeit vergebene Betriebsnummer oder den Wirtschaftszweig der Betriebsstätte,c)staatlicher Aufgabenbereich, kommunaler Aufgabenbereich oder Produktnummer der kommunalen Haushaltssystematik,d)Name oder Bezeichnung der Erhebungseinheit, amtlicher Gemeindeschlüssel des Arbeitsorts, die für Datenübermittlungen an die Bundesagentur für Arbeit vergebene Betriebsnummer oder den Wirtschaftszweig der Betriebsstätte, staatlicher Aufgabenbereich, kommunaler Aufgabenbereich oder Produktnummer der kommunalen Haushaltssystematik, Name oder Bezeichnung der Erhebungseinheit,
+1. als Erhebungsmerkmale:
 
-2. als Hilfsmerkmale: a)Wohnort, Postleitzahl und amtlicher Gemeindeschlüssel,b)Straße, Hausnummer und Anschriftenzusätze,c)Familienname und Vornamen,d)Tag der Geburt,e)Geschlecht,f)Umfang des Dienst- oder Dienstordnungsverhältnisses,g)Berichts- oder Dienststellennummer. Wohnort, Postleitzahl und amtlicher Gemeindeschlüssel, Straße, Hausnummer und Anschriftenzusätze, Familienname und Vornamen, Tag der Geburt, Geschlecht, Umfang des Dienst- oder Dienstordnungsverhältnisses, Berichts- oder Dienststellennummer.
+a) amtlicher Gemeindeschlüssel des Arbeitsorts,
+
+b) die für Datenübermittlungen an die Bundesagentur für Arbeit vergebene Betriebsnummer oder den Wirtschaftszweig der Betriebsstätte,
+
+c) staatlicher Aufgabenbereich, kommunaler Aufgabenbereich oder Produktnummer der kommunalen Haushaltssystematik,
+
+d) Name oder Bezeichnung der Erhebungseinheit,
+
+2. als Hilfsmerkmale:
+
+a) Wohnort, Postleitzahl und amtlicher Gemeindeschlüssel,
+
+b) Straße, Hausnummer und Anschriftenzusätze,
+
+c) Familienname und Vornamen,
+
+d) Tag der Geburt,
+
+e) Geschlecht,
+
+f) Umfang des Dienst- oder Dienstordnungsverhältnisses,
+
+g) Berichts- oder Dienststellennummer.
+
+Die statistischen Ämter der Länder übermitteln für das in einem unmittelbaren Dienst- oder Dienstordnungsverhältnis stehende Personal der übrigen in § 2 Absatz 1 des Finanz- und Personalstatistikgesetzes genannten Erhebungseinheiten jeweils zu den in Satz 1 genannten Fristen die dort genannten Daten elektronisch an das Statistische Bundesamt.
 
 ### § 6 — Gebäude- und Wohnungszählung
 
@@ -169,9 +243,37 @@ Die nach § 11 Absatz 2 Nummer 3 des Finanz- und Personalstatistikgesetzes ausku
 
 (2) Erhebungsmerkmale sind:
 
-1. für Gebäude: a)Gemeinde, Postleitzahl und amtlicher Gemeindeschlüssel,b)Art des Gebäudes,c)Eigentumsverhältnisse,d)Gebäudetyp,e)Baujahr,f)Heizungsart,g)Zahl der Wohnungen, Gemeinde, Postleitzahl und amtlicher Gemeindeschlüssel, Art des Gebäudes, Eigentumsverhältnisse, Gebäudetyp, Baujahr, Heizungsart, Zahl der Wohnungen,
+1. für Gebäude:
 
-2. für Wohnungen: a)Art der Nutzung,b)Eigentumsverhältnisse,c)Wohnung nicht meldepflichtiger Personen, soweit bekannt,d)Fläche der Wohnung,e)WC,f)Badewanne oder Dusche,g)Zahl der Räume. Art der Nutzung, Eigentumsverhältnisse, Wohnung nicht meldepflichtiger Personen, soweit bekannt, Fläche der Wohnung, WC, Badewanne oder Dusche, Zahl der Räume.
+a) Gemeinde, Postleitzahl und amtlicher Gemeindeschlüssel,
+
+b) Art des Gebäudes,
+
+c) Eigentumsverhältnisse,
+
+d) Gebäudetyp,
+
+e) Baujahr,
+
+f) Heizungsart,
+
+g) Zahl der Wohnungen,
+
+2. für Wohnungen:
+
+a) Art der Nutzung,
+
+b) Eigentumsverhältnisse,
+
+c) Wohnung nicht meldepflichtiger Personen, soweit bekannt,
+
+d) Fläche der Wohnung,
+
+e) WC,
+
+f) Badewanne oder Dusche,
+
+g) Zahl der Räume.
 
 (3) Hilfsmerkmale sind:
 
@@ -192,6 +294,8 @@ Die nach § 11 Absatz 2 Nummer 3 des Finanz- und Personalstatistikgesetzes ausku
 1. in Gemeinden mit mindestens 10 000 Einwohnern sowie in Städten mit mindestens 400 000 Einwohnern für Teile der Stadt mit durchschnittlich etwa 200 000 Einwohnern der Feststellung, ob Personen, die im Melderegister verzeichnet sind, an der angegebenen Anschrift wohnen oder ob an einer Wohnanschrift Personen wohnen, die nicht im Melderegister verzeichnet sind, und damit der Ermittlung der amtlichen Einwohnerzahl mit einer angestrebten Genauigkeit eines einfachen relativen Standardfehlers von höchstens 0,5 Prozent,
 
 2. in Gemeinden mit mindestens 10 000 Einwohnern in allen Kreisen sowie in Städten mit mindestens 400 000 Einwohnern für Teile der Stadt mit durchschnittlich etwa 200 000 Einwohnern der Erhebung von Zensusmerkmalen, die nicht aus Verwaltungsregistern gewonnen werden können, mit einer angestrebten Genauigkeit eines einfachen absoluten Standardfehlers von höchstens 1 Prozent der Einwohnerzahl der betreffenden Gemeinde oder der betreffenden Gebietseinheit; als Gemeinden im Sinne dieser Vorschrift gelten auch die Verbandsgemeinden in Rheinland-Pfalz.
+
+Die Feststellung umfasst nicht die Berichtigung der aus den Melderegistern übernommenen Angaben zum Wohnungsstatus der Person.
 
 (2) Der auf Grund der Qualitätsvorgaben des Absatzes 1 Satz 2 erforderliche Stichprobenumfang soll 10 Prozent der Bevölkerung nicht überschreiten. Die Bundesregierung legt zur Erreichung der Ziele des § 1 Absatz 3 und der Qualitätsvorgaben des § 7 Absatz 1 durch Rechtsverordnung mit Zustimmung des Bundesrates das Stichprobenverfahren sowie den konkreten Stichprobenumfang fest. Der Entwurf dieser Rechtsverordnung ist dem Bundesrat bis zum 15. März 2010 zuzuleiten.
 
@@ -257,9 +361,31 @@ Die nach § 11 Absatz 2 Nummer 3 des Finanz- und Personalstatistikgesetzes ausku
 
 (1) Die statistischen Ämter der Länder stellen für alle Anschriften mit Sonderbereichen die dort wohnenden Personen fest. Dafür werden für jede dort wohnende Person folgende Daten erhoben:
 
-1. als Erhebungsmerkmale: a)Monat und Jahr der Geburt,b)Geschlecht,c)Familienstand,d)Staatsangehörigkeiten,e)Tag des Bezugs der Wohnung oder des Beginns der Unterbringung,f)Geburtsstaat,g)ob die Person unter der Anschrift in einem Haushalt nach § 2 Absatz 1 Satz 4 bis 6 lebt,h)Wohnungsstatus, Monat und Jahr der Geburt, Geschlecht, Familienstand, Staatsangehörigkeiten, Tag des Bezugs der Wohnung oder des Beginns der Unterbringung, Geburtsstaat, ob die Person unter der Anschrift in einem Haushalt nach § 2 Absatz 1 Satz 4 bis 6 lebt, Wohnungsstatus,
+1. als Erhebungsmerkmale:
 
-2. als Hilfsmerkmale: a)Familienname, frühere Namen und Vornamen,b)Tag der Geburt (Tag ohne Monats- und Jahresangabe),c)Geburtsort. Familienname, frühere Namen und Vornamen, Tag der Geburt (Tag ohne Monats- und Jahresangabe), Geburtsort.
+a) Monat und Jahr der Geburt,
+
+b) Geschlecht,
+
+c) Familienstand,
+
+d) Staatsangehörigkeiten,
+
+e) Tag des Bezugs der Wohnung oder des Beginns der Unterbringung,
+
+f) Geburtsstaat,
+
+g) ob die Person unter der Anschrift in einem Haushalt nach § 2 Absatz 1 Satz 4 bis 6 lebt,
+
+h) Wohnungsstatus,
+
+2. als Hilfsmerkmale:
+
+a) Familienname, frühere Namen und Vornamen,
+
+b) Tag der Geburt (Tag ohne Monats- und Jahresangabe),
+
+c) Geburtsort.
 
 (2) Für die nach Absatz 1 festgestellten Personen findet ein Abgleich mit den nach § 3 Absatz 1 übermittelten Daten statt. Die statistischen Ämter der Länder klären anhand der Merkmale nach § 8 Absatz 1, an welchem Ort die Personen mit Haupt- und Nebenwohnung zu zählen sind. Eine Rückmeldung an die Meldebehörden ist unzulässig.
 
@@ -279,9 +405,55 @@ Die nach § 11 Absatz 2 Nummer 3 des Finanz- und Personalstatistikgesetzes ausku
 
 (3) Die statistischen Ämter der Länder führen die aus der Gebäude- und Wohnungszählung übermittelten Datensätze (§ 6) sowie die kombinierten Datensätze (Absätze 1 und 2) mittels der Anschrift gebäudeweise unter Beachtung des § 12 Absatz 2 und 4 bis 7 zusammen. Sie übermitteln die zusammengeführten Daten an das Bayerische Landesamt für Statistik und Datenverarbeitung. Dieses ordnet die zusammengeführten Daten mittels der folgenden Merkmale personenweise den Wohnungen zu und führt die Datensätze zu Haushalten zusammen:
 
-1. Merkmale aus der Gebäude- und Wohnungszählung: a)Name und Vornamen von bis zu zwei Wohnungsnutzern je Wohnung,b)Zahl der Bewohner je Wohnung, soweit bekannt,c)Art der Nutzung,d)Fläche der Wohnung,e)Zahl der Räume, Name und Vornamen von bis zu zwei Wohnungsnutzern je Wohnung, Zahl der Bewohner je Wohnung, soweit bekannt, Art der Nutzung, Fläche der Wohnung, Zahl der Räume,
+1. Merkmale aus der Gebäude- und Wohnungszählung:
 
-2. Merkmale aus den Melderegistern: a)Ordnungsnummer der Person im Melderegister,b)Familienname, frühere Namen und Vornamen,c)Tag der Geburt,d)Geschlecht,e)Staatsangehörigkeiten,f)Familienstand,g)Wohnungsstatus (nur eine Wohnung, Haupt- oder Nebenwohnung),h)Anschrift und Wohnungsstatus in der Gemeinde, aus der die Person zugezogen ist,i)Anschrift der zuletzt bewohnten Wohnung in der Gemeinde,j)Tag des Beziehens der Wohnung,k)Tag des Zuzugs in die Gemeinde,l)Zuzug aus dem Ausland,m)Familienname, frühere Namen, Vornamen, Tag der Geburt und Ordnungsnummer des Ehegatten oder des eingetragenen Lebenspartners oder der eingetragenen Lebenspartnerin,n)Familienname, frühere Namen, Vornamen und Tag der Geburt und Ordnungsnummer der Kinder sowie Familienname, frühere Namen, Vornamen, Tag der Geburt, Schlüssel und Ordnungsnummer des gesetzlichen Vertreters,o)Tag der letzten Eheschließung oder Begründung der letzten eingetragenen Lebenspartnerschaft,p)Tag der Auflösung der letzten Ehe oder letzten eingetragenen Lebenspartnerschaft,q)Anschrift der wohnungsgebenden Person,r)Information über freiwillige Anmeldung im Melderegister. Ordnungsnummer der Person im Melderegister, Familienname, frühere Namen und Vornamen, Tag der Geburt, Geschlecht, Staatsangehörigkeiten, Familienstand, Wohnungsstatus (nur eine Wohnung, Haupt- oder Nebenwohnung), Anschrift und Wohnungsstatus in der Gemeinde, aus der die Person zugezogen ist, Anschrift der zuletzt bewohnten Wohnung in der Gemeinde, Tag des Beziehens der Wohnung, Tag des Zuzugs in die Gemeinde, Zuzug aus dem Ausland, Familienname, frühere Namen, Vornamen, Tag der Geburt und Ordnungsnummer des Ehegatten oder des eingetragenen Lebenspartners oder der eingetragenen Lebenspartnerin, Familienname, frühere Namen, Vornamen und Tag der Geburt und Ordnungsnummer der Kinder sowie Familienname, frühere Namen, Vornamen, Tag der Geburt, Schlüssel und Ordnungsnummer des gesetzlichen Vertreters, Tag der letzten Eheschließung oder Begründung der letzten eingetragenen Lebenspartnerschaft, Tag der Auflösung der letzten Ehe oder letzten eingetragenen Lebenspartnerschaft, Anschrift der wohnungsgebenden Person, Information über freiwillige Anmeldung im Melderegister.
+a) Name und Vornamen von bis zu zwei Wohnungsnutzern je Wohnung,
+
+b) Zahl der Bewohner je Wohnung, soweit bekannt,
+
+c) Art der Nutzung,
+
+d) Fläche der Wohnung,
+
+e) Zahl der Räume,
+
+2. Merkmale aus den Melderegistern:
+
+a) Ordnungsnummer der Person im Melderegister,
+
+b) Familienname, frühere Namen und Vornamen,
+
+c) Tag der Geburt,
+
+d) Geschlecht,
+
+e) Staatsangehörigkeiten,
+
+f) Familienstand,
+
+g) Wohnungsstatus (nur eine Wohnung, Haupt- oder Nebenwohnung),
+
+h) Anschrift und Wohnungsstatus in der Gemeinde, aus der die Person zugezogen ist,
+
+i) Anschrift der zuletzt bewohnten Wohnung in der Gemeinde,
+
+j) Tag des Beziehens der Wohnung,
+
+k) Tag des Zuzugs in die Gemeinde,
+
+l) Zuzug aus dem Ausland,
+
+m) Familienname, frühere Namen, Vornamen, Tag der Geburt und Ordnungsnummer des Ehegatten oder des eingetragenen Lebenspartners oder der eingetragenen Lebenspartnerin,
+
+n) Familienname, frühere Namen, Vornamen und Tag der Geburt und Ordnungsnummer der Kinder sowie Familienname, frühere Namen, Vornamen, Tag der Geburt, Schlüssel und Ordnungsnummer des gesetzlichen Vertreters,
+
+o) Tag der letzten Eheschließung oder Begründung der letzten eingetragenen Lebenspartnerschaft,
+
+p) Tag der Auflösung der letzten Ehe oder letzten eingetragenen Lebenspartnerschaft,
+
+q) Anschrift der wohnungsgebenden Person,
+
+r) Information über freiwillige Anmeldung im Melderegister.
 
 ## Abschnitt 3: Organisation
 
@@ -367,9 +539,27 @@ Die nach § 11 Absatz 2 Nummer 3 des Finanz- und Personalstatistikgesetzes ausku
 
 (4) Zur Feststellung des Wohnungsstatus nach Absatz 3 erheben die statistischen Ämter der Länder bei den betroffenen Personen folgende Angaben:
 
-1. Erhebungsmerkmale: a)Monat und Jahr der Geburt,b)Geschlecht,c)Familienstand,d)Staatsangehörigkeiten,e)Wohnungsstatus der betroffenen Person in Bezug auf jede Anschrift, Monat und Jahr der Geburt, Geschlecht, Familienstand, Staatsangehörigkeiten, Wohnungsstatus der betroffenen Person in Bezug auf jede Anschrift,
+1. Erhebungsmerkmale:
 
-2. Hilfsmerkmale: a)Familienname, frühere Namen und Vornamen,b)Tag der Geburt (Tag ohne Monats- und Jahresangabe),c)Geburtsort,d)Anschriften aller Haupt- und Nebenwohnungen der betroffenen Person. Familienname, frühere Namen und Vornamen, Tag der Geburt (Tag ohne Monats- und Jahresangabe), Geburtsort, Anschriften aller Haupt- und Nebenwohnungen der betroffenen Person.
+a) Monat und Jahr der Geburt,
+
+b) Geschlecht,
+
+c) Familienstand,
+
+d) Staatsangehörigkeiten,
+
+e) Wohnungsstatus der betroffenen Person in Bezug auf jede Anschrift,
+
+2. Hilfsmerkmale:
+
+a) Familienname, frühere Namen und Vornamen,
+
+b) Tag der Geburt (Tag ohne Monats- und Jahresangabe),
+
+c) Geburtsort,
+
+d) Anschriften aller Haupt- und Nebenwohnungen der betroffenen Person.
 
 > § 15 Abs. 2 u. 3: Mit dem GG vereinbar, BVerfGE v. 19.9.2018 I 1713 - 2 BvF 1/15, 2 BvF 2/15 -
 
@@ -377,9 +567,27 @@ Die nach § 11 Absatz 2 Nummer 3 des Finanz- und Personalstatistikgesetzes ausku
 
 Die statistischen Ämter der Länder bereinigen Unstimmigkeiten, die in Bezug auf Anschriften mit nur einer bewohnten Wohnung in Gemeinden mit weniger als 10 000 Einwohnern bestehen. Dazu erheben sie an den betroffenen Anschriften für jede dort wohnende Person folgende Angaben:
 
-1. Erhebungsmerkmale: a)Monat und Jahr der Geburt,b)Geschlecht,c)Familienstand,d)Wohnungsstatus,e)Staatsangehörigkeiten,f)Zahl der in der Wohnung wohnhaften Personen, Monat und Jahr der Geburt, Geschlecht, Familienstand, Wohnungsstatus, Staatsangehörigkeiten, Zahl der in der Wohnung wohnhaften Personen,
+1. Erhebungsmerkmale:
 
-2. Hilfsmerkmale: a)Familienname, frühere Namen und Vornamen,b)Tag der Geburt (Tag ohne Monats- und Jahresangabe),c)Anschrift. Familienname, frühere Namen und Vornamen, Tag der Geburt (Tag ohne Monats- und Jahresangabe), Anschrift.
+a) Monat und Jahr der Geburt,
+
+b) Geschlecht,
+
+c) Familienstand,
+
+d) Wohnungsstatus,
+
+e) Staatsangehörigkeiten,
+
+f) Zahl der in der Wohnung wohnhaften Personen,
+
+2. Hilfsmerkmale:
+
+a) Familienname, frühere Namen und Vornamen,
+
+b) Tag der Geburt (Tag ohne Monats- und Jahresangabe),
+
+c) Anschrift.
 
 ### § 17 — Bewertung der Qualität der Zensusergebnisse
 
@@ -391,9 +599,27 @@ Die statistischen Ämter der Länder bereinigen Unstimmigkeiten, die in Bezug au
 
 (4) Zu den nach den Absätzen 2 und 3 ausgewählten Anschriften werden für jede dort wohnende Person folgende Angaben erhoben:
 
-1. Erhebungsmerkmale: a)Monat und Jahr der Geburt,b)Geschlecht,c)Familienstand,d)Wohnungsstatus,e)Staatsangehörigkeiten,f)Zahl der in der Wohnung wohnhaften Personen, Monat und Jahr der Geburt, Geschlecht, Familienstand, Wohnungsstatus, Staatsangehörigkeiten, Zahl der in der Wohnung wohnhaften Personen,
+1. Erhebungsmerkmale:
 
-2. Hilfsmerkmale: a)Familienname, frühere Namen und Vornamen,b)Tag der Geburt (Tag ohne Monats- und Jahresangabe),c)Anschrift. Familienname, frühere Namen und Vornamen, Tag der Geburt (Tag ohne Monats- und Jahresangabe), Anschrift.
+a) Monat und Jahr der Geburt,
+
+b) Geschlecht,
+
+c) Familienstand,
+
+d) Wohnungsstatus,
+
+e) Staatsangehörigkeiten,
+
+f) Zahl der in der Wohnung wohnhaften Personen,
+
+2. Hilfsmerkmale:
+
+a) Familienname, frühere Namen und Vornamen,
+
+b) Tag der Geburt (Tag ohne Monats- und Jahresangabe),
+
+c) Anschrift.
 
 (5) Das Statistische Bundesamt erstellt im Benehmen mit den statistischen Ämtern der Länder bis zum 31. Dezember 2015 einen Qualitätsbericht über die Durchführung des Zensus und dessen Ergebnisse. In dem Bericht ist darzustellen, wie die Qualitätsvorgaben des § 7 Absatz 1 erfüllt worden sind. Insbesondere ist darzustellen
 
@@ -402,6 +628,8 @@ Die statistischen Ämter der Länder bereinigen Unstimmigkeiten, die in Bezug au
 2. nach welchen wissenschaftlichen Standards das Stichprobenverfahren ausgestaltet worden ist,
 
 3. ob und inwieweit die Ergebnisse der Stichprobe Anlass gaben, das Hochrechnungsverfahren zur Sicherung der Ergebnisqualität an neue Erkenntnisse anzupassen.
+
+Für diesen Qualitätsbericht stellen die statistischen Ämter der Länder jeweils für ihren Zuständigkeitsbereich dem Statistischen Bundesamt Qualitätsberichte über die Durchführung des Zensus bis spätestens zum 1. März 2015 zur Verfügung. Diese Berichte enthalten insbesondere einen Bericht über die Schulung und Aufgabenerledigung der Erhebungsbeauftragten sowie die Ergebnisse der Überprüfungen nach den Absätzen 2 und 3.
 
 ## Abschnitt 5: Auskunftspflicht und Datenschutz
 
@@ -426,6 +654,8 @@ Die statistischen Ämter der Länder bereinigen Unstimmigkeiten, die in Bezug au
 (1) Die Hilfsmerkmale sind von den Erhebungsmerkmalen zum frühestmöglichen Zeitpunkt zu trennen und gesondert aufzubewahren. Sie sind, soweit sich nicht aus § 22 Absatz 2 und § 23 etwas anderes ergibt, zu löschen, sobald bei den statistischen Ämtern die Überprüfung der Erhebungs- und Hilfsmerkmale auf ihre Schlüssigkeit und Vollständigkeit abgeschlossen ist. Sie sind spätestens vier Jahre nach dem Berichtszeitpunkt zu löschen.
 
 (2) Die Erhebungsunterlagen sind nach Abschluss der Aufbereitung des Zensus, spätestens vier Jahre nach dem Berichtszeitpunkt zu vernichten.
+
+> § 19: Mit dem GG vereinbar; die einstweilige Anordnung v. 26.8.2015, zuletzt verlängert durch Beschluss v. 14.5.2018, wird damit gegenstandslos, BVerfGE v. 19.9.2018 I 1713 - 2 BvF 1/15, 2 BvF 2/15 - § 19: Wurde gem. BVerfGE v. 26.8.2015; 2016 I 492 (2 BvF 1/15) bis zur Entscheidung in der Hauptsache, längstens für die Dauer von sechs Monaten, außer Vollzug gesetzt. Die einstweilige Anordnung v. 26.8.2015; 2016 I 492 (2 BvF 1/15) wurde gem. BVerfGE v. 15.2.2016 I 492 (2 BvF 1/15) für die Dauer von weiteren sechs Monaten, längstens jedoch bis zur Entscheidung in der Hauptsache, wiederholt. Die einstweilige Anordnung v. 26.8.2015; 2016 I 492 (2 BvF 1/15) wurde gem. BVerfGE v. 20.7.2016 I 2030 (2 BvF 1/15) für die Dauer von weiteren sechs Monaten, längstens jedoch bis zur Entscheidung in der Hauptsache, wiederholt. Die einstweilige Anordnung v. 26.8.2015; 2016 I 492 (2 BvF 1/15) wurde gem. BVerfGE v. 22.12.2016; 2017 I 134 (2 BvF 1/15) für die Dauer von weiteren sechs Monaten, längstens jedoch bis zur Entscheidung in der Hauptsache, wiederholt. Die einstweilige Anordnung v. 26.8.2015; 2016 I 492 (2 BvF 1/15) wurde gem. BVerfGE v. 13.6.2017 I 2202 (2 BvF 1/15) für die Dauer von weiteren sechs Monaten, längstens jedoch bis zur Entscheidung in der Hauptsache, wiederholt. Die einstweilige Anordnung v. 26.8.2015; 2016 I 492 (2 BvF 1/15) wurde gem. BVerfGE v. 1.12.2017 I 4042 (2 BvF 1/15) für die Dauer von weiteren sechs Monaten, längstens jedoch bis zur Entscheidung in der Hauptsache, wiederholt. Die einstweilige Anordnung v. 26.8.2015; 2016 I 492 (2 BvF 1/15) wurde gem. BVerfGE v. 14.5.2018 I 854 (2 BvF 1/15) für die Dauer von weiteren sechs Monaten, längstens jedoch bis zur Entscheidung in der Hauptsache, wiederholt.
 
 ### § 20 — Datenübermittlungen
 

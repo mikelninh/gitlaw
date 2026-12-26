@@ -2,7 +2,8 @@
 
 **Abkürzung:** ProdSG 2021
 **Ausfertigungsdatum:** 2021-07-27
-**Stand:** Geändert durch Art. 2 G v. 27.7.2021 I 3146
+**Stand:** Zuletzt geändert durch Art. 1 G v. 3.2.2026 I Nr. 29
+**Hinweis:** Ersetzt V 8053-8 v. 8.11.2011 I 2178, 2179; 2012 I 131 (ProdSG 2011)
 
 ---
 
@@ -64,7 +65,11 @@
 
 4. Bereitstellung auf dem Markt jede entgeltliche oder unentgeltliche Abgabe eines Produkts zum Vertrieb, zum Verbrauch oder zur Verwendung auf dem Unionsmarkt im Rahmen einer Geschäftstätigkeit,
 
-5. bestimmungsgemäße Verwendung a)die Verwendung, für die ein Produkt nach den Angaben derjenigen Person, die es in den Verkehr bringt, vorgesehen ist oderb)die übliche Verwendung, die sich aus der Bauart und der Ausführung des Produkts ergibt, die Verwendung, für die ein Produkt nach den Angaben derjenigen Person, die es in den Verkehr bringt, vorgesehen ist oder die übliche Verwendung, die sich aus der Bauart und der Ausführung des Produkts ergibt,
+5. bestimmungsgemäße Verwendung
+
+a) die Verwendung, für die ein Produkt nach den Angaben derjenigen Person, die es in den Verkehr bringt, vorgesehen ist oder
+
+b) die übliche Verwendung, die sich aus der Bauart und der Ausführung des Produkts ergibt,
 
 6. Bevollmächtigter jede in der Europäischen Union ansässige natürliche oder juristische Person, die vom Hersteller schriftlich beauftragt wurde, in seinem Namen bestimmte Aufgaben in Erfüllung der einschlägigen Harmonisierungsrechtsvorschriften der Europäischen Union oder der Anforderungen dieses Gesetzes wahrzunehmen,
 
@@ -82,7 +87,11 @@
 
 13. harmonisierte Norm eine Norm im Sinne des Artikels 2 Nummer 1 Buchstabe c der Verordnung (EU) Nr. 1025/2012,
 
-14. Hersteller jede natürliche oder juristische Person, die ein Produkt herstellt oder entwickeln oder herstellen lässt und dieses Produkt in ihrem eigenen Namen oder unter ihrer eigenen Handelsmarke vermarktet; als Hersteller gilt auch jeder, der a)geschäftsmäßig seinen Namen, seine Handelsmarke oder ein anderes unterscheidungskräftiges Kennzeichen an einem Produkt anbringt und sich dadurch als Hersteller ausgibt oderb)ein Produkt wiederaufarbeitet oder die Sicherheitseigenschaften eines Verbraucherprodukts beeinflusst und dieses anschließend auf dem Markt bereitstellt, geschäftsmäßig seinen Namen, seine Handelsmarke oder ein anderes unterscheidungskräftiges Kennzeichen an einem Produkt anbringt und sich dadurch als Hersteller ausgibt oder ein Produkt wiederaufarbeitet oder die Sicherheitseigenschaften eines Verbraucherprodukts beeinflusst und dieses anschließend auf dem Markt bereitstellt,
+14. Hersteller jede natürliche oder juristische Person, die ein Produkt herstellt oder entwickeln oder herstellen lässt und dieses Produkt in ihrem eigenen Namen oder unter ihrer eigenen Handelsmarke vermarktet; als Hersteller gilt auch jeder, der
+
+a) geschäftsmäßig seinen Namen, seine Handelsmarke oder ein anderes unterscheidungskräftiges Kennzeichen an einem Produkt anbringt und sich dadurch als Hersteller ausgibt oder
+
+b) ein Produkt wiederaufarbeitet oder die Sicherheitseigenschaften eines Verbraucherprodukts beeinflusst und dieses anschließend auf dem Markt bereitstellt,
 
 15. Inverkehrbringen die erstmalige Bereitstellung eines Produkts auf dem Unionsmarkt,
 
@@ -90,7 +99,11 @@
 
 17. Konformitätsbewertungsstelle eine Stelle, die Konformitätsbewertungstätigkeiten einschließlich Kalibrierungen, Prüfungen, Zertifizierungen und Inspektionen durchführt,
 
-18. notifizierte Stelle eine Konformitätsbewertungsstelle, a)der die Befugnis erteilende Behörde die Befugnis erteilt hat, Konformitätsbewertungsaufgaben nach den Rechtsverordnungen nach § 8 Absatz 1, die erlassen wurden, um Rechtsvorschriften der Europäischen Union umzusetzen oder durchzuführen, wahrzunehmen, und die von der Befugnis erteilenden Behörde der Europäischen Kommission und den anderen Mitgliedstaaten der Europäischen Union notifiziert worden ist oderb)die der Europäischen Kommission und den anderen Mitgliedstaaten der Europäischen Union von einem Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum auf Grund eines europäischen Rechtsaktes als notifizierte Stelle mitgeteilt worden ist, der die Befugnis erteilende Behörde die Befugnis erteilt hat, Konformitätsbewertungsaufgaben nach den Rechtsverordnungen nach § 8 Absatz 1, die erlassen wurden, um Rechtsvorschriften der Europäischen Union umzusetzen oder durchzuführen, wahrzunehmen, und die von der Befugnis erteilenden Behörde der Europäischen Kommission und den anderen Mitgliedstaaten der Europäischen Union notifiziert worden ist oder die der Europäischen Kommission und den anderen Mitgliedstaaten der Europäischen Union von einem Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum auf Grund eines europäischen Rechtsaktes als notifizierte Stelle mitgeteilt worden ist,
+18. notifizierte Stelle eine Konformitätsbewertungsstelle,
+
+a) der die Befugnis erteilende Behörde die Befugnis erteilt hat, Konformitätsbewertungsaufgaben nach den Rechtsverordnungen nach § 8 Absatz 1, die erlassen wurden, um Rechtsvorschriften der Europäischen Union umzusetzen oder durchzuführen, wahrzunehmen, und die von der Befugnis erteilenden Behörde der Europäischen Kommission und den anderen Mitgliedstaaten der Europäischen Union notifiziert worden ist oder
+
+b) die der Europäischen Kommission und den anderen Mitgliedstaaten der Europäischen Union von einem Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum auf Grund eines europäischen Rechtsaktes als notifizierte Stelle mitgeteilt worden ist,
 
 19. Notifizierung die Mitteilung der Befugnis erteilenden Behörde an die Europäische Kommission und die anderen Mitgliedstaaten der Europäischen Union, dass eine Konformitätsbewertungsstelle Konformitätsbewertungsaufgaben gemäß den nach § 8 Absatz 1 zur Umsetzung oder Durchführung von Rechtsvorschriften der Europäischen Union erlassenen Rechtsverordnungen wahrnehmen kann,
 
@@ -102,7 +115,13 @@
 
 23. Rückruf jede Maßnahme, die auf Erwirkung der Rückgabe eines dem Endnutzer bereits bereitgestellten Produkts abzielt,
 
-24. verwendungsfertig, wenn ein Produkt bestimmungsgemäß verwendet werden kann, ohne dass weitere Teile eingefügt werden müssen; verwendungsfertig ist ein Produkt auch, wenn a)alle Teile, aus denen es zusammengesetzt werden soll, zusammen von einer Person in den Verkehr gebracht werden,b)es nur noch aufgestellt oder angeschlossen werden muss oderc)es ohne die Teile in den Verkehr gebracht wird, die üblicherweise gesondert beschafft und bei der bestimmungsgemäßen Verwendung eingefügt werden, alle Teile, aus denen es zusammengesetzt werden soll, zusammen von einer Person in den Verkehr gebracht werden, es nur noch aufgestellt oder angeschlossen werden muss oder es ohne die Teile in den Verkehr gebracht wird, die üblicherweise gesondert beschafft und bei der bestimmungsgemäßen Verwendung eingefügt werden,
+24. verwendungsfertig, wenn ein Produkt bestimmungsgemäß verwendet werden kann, ohne dass weitere Teile eingefügt werden müssen; verwendungsfertig ist ein Produkt auch, wenn
+
+a) alle Teile, aus denen es zusammengesetzt werden soll, zusammen von einer Person in den Verkehr gebracht werden,
+
+b) es nur noch aufgestellt oder angeschlossen werden muss oder
+
+c) es ohne die Teile in den Verkehr gebracht wird, die üblicherweise gesondert beschafft und bei der bestimmungsgemäßen Verwendung eingefügt werden,
 
 25. vorhersehbare Verwendung die Verwendung eines Produkts in einer Weise, die von derjenigen Person, die es in den Verkehr bringt, nicht vorgesehen, jedoch nach vernünftigem Ermessen vorhersehbar ist,
 
@@ -129,6 +148,8 @@
 3. die Aufmachung des Produkts, seine Kennzeichnung, die Warnhinweise, die Gebrauchs- und Bedienungsanleitung, die Angaben zu seiner Beseitigung sowie alle sonstigen produktbezogenen Angaben oder Informationen,
 
 4. die Gruppen von Verwendern, die bei der Verwendung des Produkts stärker gefährdet sind als andere.
+
+Die Möglichkeit, einen höheren Sicherheitsgrad zu erreichen, oder die Verfügbarkeit anderer Produkte, die ein geringeres Risiko darstellen, ist kein ausreichender Grund, ein Produkt als gefährlich anzusehen.
 
 (3) Wenn der Schutz der Sicherheit und Gesundheit von Personen erst durch die Art der Aufstellung eines Produkts gewährleistet wird, ist hierauf bei der Bereitstellung auf dem Markt ausreichend hinzuweisen, sofern in den Rechtsverordnungen nach § 8 keine anderen Regelungen vorgesehen sind.
 
@@ -186,11 +207,25 @@ Bei Produkten nach Artikel 2 der Verordnung (EU) 2023/988 sind in deutscher Spra
 
 (1) Das Bundesministerium des Innern, das Bundesministerium der Verteidigung, das Bundesministerium für Wirtschaft und Energie, das Bundesministerium für Arbeit und Soziales, das Bundesministerium für Verkehr, das Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit, das Bundesministerium für Landwirtschaft, Ernährung und Heimat sowie das Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen werden ermächtigt, jeweils für Produkte in ihrem Zuständigkeitsbereich im Einvernehmen mit den anderen zuvor genannten Bundesministerien Rechtsverordnungen zu erlassen. Rechtsverordnungen nach Satz 1 bedürfen der Anhörung des Ausschusses für Produktsicherheit und der Zustimmung des Bundesrates. Rechtsverordnungen nach Satz 1 dürfen erlassen werden zum Schutz der Sicherheit und Gesundheit von Personen, zum Schutz der Umwelt und sonstiger Rechtsgüter vor Risiken, die von Produkten ausgehen, insbesondere auch um Verpflichtungen aus zwischenstaatlichen Vereinbarungen zu erfüllen oder um die von der Europäischen Union erlassenen Rechtsvorschriften umzusetzen oder durchzuführen. Durch diese Rechtsverordnungen können geregelt werden:
 
-1. Anforderungen an a)die Beschaffenheit von Produkten,b)das Inverkehrbringen von Produkten oder das Bereitstellen von Produkten auf dem Markt,c)das Ausstellen von Produkten,d)die erstmalige Verwendung von Produkten,e)die Kennzeichnung von Produkten,f)Konformitätsbewertungsstellen, die Beschaffenheit von Produkten, das Inverkehrbringen von Produkten oder das Bereitstellen von Produkten auf dem Markt, das Ausstellen von Produkten, die erstmalige Verwendung von Produkten, die Kennzeichnung von Produkten, Konformitätsbewertungsstellen,
+1. Anforderungen an
+
+a) die Beschaffenheit von Produkten,
+
+b) das Inverkehrbringen von Produkten oder das Bereitstellen von Produkten auf dem Markt,
+
+c) das Ausstellen von Produkten,
+
+d) die erstmalige Verwendung von Produkten,
+
+e) die Kennzeichnung von Produkten,
+
+f) Konformitätsbewertungsstellen,
 
 2. produktbezogene Aufbewahrungs- und Mitteilungspflichten und
 
 3. Handlungspflichten von Konformitätsbewertungsstellen.
+
+Die Rechtsverordnungen können auch die mit Satz 3 Nummer 1 bis 3 verbundenen behördlichen Maßnahmen und Zuständigkeiten regeln, die erforderlich sind, um die von der Europäischen Union erlassenen Rechtsakte umzusetzen oder durchzuführen.
 
 (2) Die Bundesregierung wird ermächtigt, mit Zustimmung des Bundesrates durch Rechtsverordnung die Beschränkung und das Verbot der Bereitstellung sowie des Inverkehrbringens von Produkten zu regeln, die ein hohes Risiko für die Sicherheit oder Gesundheit von Personen, für Tiere, für Pflanzen, für den Boden, für das Wasser, für die Atmosphäre oder für bedeutende Sachwerte darstellen.
 
@@ -260,6 +295,8 @@ Bei Produkten nach Artikel 2 der Verordnung (EU) 2023/988 sind in deutscher Spra
 
 3. Verfahren zur Durchführung von Tätigkeiten unter gebührender Berücksichtigung der Größe eines Unternehmens, der Branche, in der es tätig ist, der Struktur des Unternehmens, des Grades an Komplexität der jeweiligen Produkttechnologie und der Tatsache, dass es sich bei dem Produktionsprozess um eine Massenfertigung oder Serienproduktion handelt.
 
+Die Konformitätsbewertungsstelle muss über die erforderlichen Mittel zur angemessenen Erledigung der technischen und administrativen Aufgaben, die mit der Konformitätsbewertung verbunden sind, verfügen. Sie muss Zugang zu allen benötigten Ausrüstungen oder Einrichtungen haben.
+
 (6) Die Konformitätsbewertungsstelle stellt sicher, dass das Personal, das für die Durchführung der Konformitätsbewertungstätigkeiten zuständig ist,
 
 1. eine Fach- und Berufsausbildung besitzt, die es für alle Konformitätsbewertungstätigkeiten qualifiziert, für die die Konformitätsbewertungsstelle einen Antrag nach § 12 gestellt hat,
@@ -291,6 +328,8 @@ Bei Produkten nach Artikel 2 der Verordnung (EU) 2023/988 sind in deutscher Spra
 1. innerhalb von zwei Wochen nach der Notifizierung, sofern eine Akkreditierungsurkunde nach § 12 Absatz 2 vorliegt, oder
 
 2. innerhalb von zwei Monaten nach der Notifizierung, sofern keine Akkreditierungsurkunde nach § 12 Absatz 2 vorliegt.
+
+Die Befugnis kann unter weiteren Bedingungen erteilt und mit Auflagen verbunden werden. Sie kann befristet und mit dem Vorbehalt des Widerrufs sowie dem Vorbehalt nachträglicher Auflagen erteilt werden.
 
 (3) Beruht die Bestätigung der Kompetenz nicht auf einer Akkreditierungsurkunde gemäß § 12 Absatz 2, legt die Befugnis erteilende Behörde der Europäischen Kommission und den anderen Mitgliedstaaten der Europäischen Union die Unterlagen, die die Kompetenz der Konformitätsbewertungsstelle bestätigen, als Nachweis vor. Sie legt ferner die Vereinbarungen vor, die getroffen wurden, um sicherzustellen, dass die Konformitätsbewertungsstelle regelmäßig überwacht wird und stets den Anforderungen nach § 13 genügt.
 
@@ -380,7 +419,17 @@ Bei Produkten nach Artikel 2 der Verordnung (EU) 2023/988 sind in deutscher Spra
 
 2. in einem Verfahren zur Erteilung einer Befugnis festgestellt wurde, dass die Anforderungen der grenzüberschreitenden Behördenvereinbarung nach Nummer 1 erfüllt sind.
 
+In der grenzüberschreitenden Behördenvereinbarung nach Satz 3 Nummer 1 müssen geregelt sein:
+
+1. die Anforderungen an die GS-Stelle entsprechend Absatz 2 sowie § 22 Absatz 1 bis 6,
+
+2. die Beteiligung der Befugnis erteilenden Behörde an dem Verfahren zur Erteilung einer Befugnis, das im jeweiligen Mitgliedstaat der Europäischen Union oder der Europäischen Freihandelszone durchgeführt wird, und
+
+3. eine den Grundsätzen des § 9 Absatz 3 entsprechende Überwachung der GS-Stelle.
+
 ### § 22 — Pflichten der GS-Stellen
+
+(1) Die GS-Stelle hat eine Liste aller ausgestellten Bescheinigungen über die Zuerkennung des GS-Zeichens zu veröffentlichen. Dabei sind zu jeder Bescheinigung alle Daten anzugeben, die zur eindeutigen Identifizierung des jeweils mit dem GS-Zeichen versehenen Produktes erforderlich sind. Die GS-Stellen sollen dazu auch geeignete Abbildungen veröffentlichen.
 
 (2) Erhält die GS-Stelle Kenntnis davon, dass ein Produkt ihr GS-Zeichen ohne gültige Zuerkennung trägt, trifft sie die erforderlichen Maßnahmen. Sie unterrichtet außerdem die anderen GS-Stellen und die Befugnis erteilende Behörde unverzüglich über den Missbrauch des GS-Zeichens.
 
@@ -389,6 +438,10 @@ Bei Produkten nach Artikel 2 der Verordnung (EU) 2023/988 sind in deutscher Spra
 (4) Zum Nachweis, dass Produkte, die mit dem GS-Zeichen versehen sind, dem geprüften Baumuster entsprechen, hat die GS-Stelle ab der Aufnahme der Produktion des Produktes regelmäßige Kontrollmaßnahmen durchzuführen. Zu den Kontrollmaßnahmen zählen zum Beispiel wiederkehrende Besichtigungen der Produktion oder Produktentnahmen aus der Produktion, aus dem Markt oder aus einem Lager.
 
 (5) Kann der Nachweis nach Absatz 4 nicht erbracht werden oder sind die Voraussetzungen für die Zuerkennung des GS-Zeichens nach § 20 Absatz 3 nachweislich nicht mehr erfüllt, hat die GS-Stelle die Zuerkennung zu entziehen.
+
+(6) Die GS-Stelle unterrichtet die anderen GS-Stellen und die Befugnis erteilende Behörde vom Entzug der Zuerkennung.
+
+(7) Die GS-Stelle kann die Zuerkennung eines GS-Zeichens aussetzen, sofern begründete Zweifel an der rechtmäßigen Zuerkennung des GS-Zeichens bestehen.
 
 (8) Wurde die Zuerkennung eines GS-Zeichens für ein Produkt ausgesetzt oder wurde das GS-Zeichen für ein Produkt entzogen und sind dem Hersteller weitere GS-Zeichen zuerkannt, so ist die rechtmäßige Verwendung dieser GS-Zeichen unmittelbar zu überprüfen.
 
@@ -508,6 +561,8 @@ Bei Produkten nach Artikel 2 der Verordnung (EU) 2023/988 sind in deutscher Spra
 
 2. für jedes Mitglied einen Stellvertreter oder eine Stellvertreterin.
 
+Der Ausschuss gibt sich eine Geschäftsordnung und wählt den Vorsitzenden oder die Vorsitzende aus seiner Mitte. Die Zahl der Mitglieder soll 21 nicht überschreiten. Die Geschäftsordnung und die Wahl des oder der Vorsitzenden bedürfen der Zustimmung des Bundesministeriums für Arbeit und Soziales.
+
 (5) Die Bundesministerien sowie die für Sicherheit, Gesundheit und Umwelt zuständigen obersten Landesbehörden und Bundesoberbehörden haben das Recht, in Sitzungen des Ausschusses vertreten zu sein und gehört zu werden.
 
 (6) Die Geschäfte des Ausschusses führt die Bundesanstalt für Arbeitsschutz und Arbeitsmedizin.
@@ -530,7 +585,13 @@ Bei Produkten nach Artikel 2 der Verordnung (EU) 2023/988 sind in deutscher Spra
 
 6. entgegen § 7 Absatz 2 ein Produkt auf dem Markt bereitstellt,
 
-7. einer Rechtsverordnung nach a)§ 8 Absatz 1 Satz 4 Nummer 1 oder 3 oder Absatz 2,b)§ 8 Absatz 1 Satz 4 Nummer 2,oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, § 8 Absatz 1 Satz 4 Nummer 1 oder 3 oder Absatz 2, § 8 Absatz 1 Satz 4 Nummer 2,
+7. einer Rechtsverordnung nach
+
+a) § 8 Absatz 1 Satz 4 Nummer 1 oder 3 oder Absatz 2,
+
+b) § 8 Absatz 1 Satz 4 Nummer 2,
+
+oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
 
 8. einer vollziehbaren Anordnung nach § 11 Absatz 1 Satz 1 oder § 25 Absatz 6 oder 8 zuwiderhandelt,
 
@@ -542,7 +603,13 @@ Bei Produkten nach Artikel 2 der Verordnung (EU) 2023/988 sind in deutscher Spra
 
 12. einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union zuwiderhandelt, die inhaltlich einem in Nummer 1 bis 6, 8 oder 11 bezeichneten Gebot oder Verbot entspricht, soweit eine Rechtsverordnung nach Absatz 4 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, oder
 
-13. einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union zuwiderhandelt, die inhaltlich einer Regelung entspricht, zu der die in a)Nummer 7 Buchstabe a oderb)Nummer 7 Buchstabe bgenannten Vorschriften ermächtigen, soweit eine Rechtsverordnung nach Absatz 4 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist. Nummer 7 Buchstabe a oder Nummer 7 Buchstabe b
+13. einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union zuwiderhandelt, die inhaltlich einer Regelung entspricht, zu der die in
+
+a) Nummer 7 Buchstabe a oder
+
+b) Nummer 7 Buchstabe b
+
+genannten Vorschriften ermächtigen, soweit eine Rechtsverordnung nach Absatz 4 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
 
 (2) Ordnungswidrig handelt, wer gegen die Verordnung (EU) 2023/988 in der Fassung vom 10. Mai 2023 verstößt, indem er vorsätzlich oder fahrlässig
 
@@ -631,6 +698,8 @@ Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer ein
 2. der Europäischen Gemeinschaft oder der Europäischen Union, die durch eine inhaltsgleiche Vorschrift der Europäischen Union ersetzt worden ist, durch den Verweis auf die ersetzende Vorschrift anpassen.
 
 ### Anlage — Gestaltung des GS-Zeichens
+
+(Fundstelle: BGBl. I 2021, 3161)
 
 1. Das GS-Zeichen besteht aus der Beschriftung und der Umrandung.
 

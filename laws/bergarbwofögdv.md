@@ -1,5 +1,4 @@
-# Verordnung zur Durchführung des Gesetzes zur Förderung des
-Bergarbeiterwohnungsbaues im Kohlenbergbau
+# Verordnung zur Durchführung des Gesetzes zur Förderung des Bergarbeiterwohnungsbaues im Kohlenbergbau
 
 **Abkürzung:** BergArbWoFöGDV
 **Ausfertigungsdatum:** 1966-08-31
@@ -10,14 +9,15 @@ Bergarbeiterwohnungsbaues im Kohlenbergbau
 
 Auf Grund des § 4 Abs. 1 Buchstabe d Satz 3 des Gesetzes zur Förderung des Bergarbeiterwohnungsbaus im Kohlenbergbau in der Fassung des Dritten Gesetzes zur Änderung des Gesetzes zur Förderung des Bergarbeiterwohnungsbaus im Kohlenbergbau vom 24. August 1965 (Bundesgesetzbl. I S. 909) verordnet der Bundesminister für Wohnungswesen und Städtebau im Einvernehmen mit dem Bundesminister für Wirtschaft und dem Bundesminister für Arbeit und Sozialordnung sowie mit Zustimmung des Bundesrates:
 
-### § 1 — Zumutbare Bedingungen für eine Weiterbeschäftigung im
-Kohlenbergbau zur Erhaltung der Wohnungsberechtigung
+### § 1 — Zumutbare Bedingungen für eine Weiterbeschäftigung im Kohlenbergbau zur Erhaltung der Wohnungsberechtigung
 
 (1) Die Wohnungsberechtigung für Bergarbeiterwohnungen bleibt einem ehemaligen sozialversicherten Arbeitnehmer des Kohlenbergbaus, der wegen einer im Zuge der Rationalisierung angeordneten oder durchgeführten Stillegung oder Teilstillegung des Kohlenbergwerks aus der Beschäftigung im Kohlenbergbau ausgeschieden ist, und dessen Witwe erhalten, wenn ihm nicht eine Weiterbeschäftigung im Kohlenbergbau zu zumutbaren Bedingungen angeboten worden ist.
 
 (2) Zumutbare Bedingungen im Sinne des Absatzes 1 liegen vor, wenn
 
-1. dem Arbeitnehmer bei dem Kohlenbergbauunternehmen, bei dem er beschäftigt war, oder bei einem anderen Kohlenbergbauunternehmen eine Beschäftigung zu vergleichbaren Arbeitsbedingungen, mit denen eine wesentliche Schlechterstellung des Arbeitnehmers nicht verbunden ist, angeboten wird und
+1. dem Arbeitnehmer bei dem Kohlenbergbauunternehmen, bei dem er beschäftigt war, oder bei einem anderen Kohlenbergbauunternehmen eine Beschäftigung zu vergleichbaren Arbeitsbedingungen, mit denen eine wesentliche Schlechterstellung des Arbeitnehmers nicht verbunden ist, angeboten wird
+
+und
 
 2. der Zeitaufwand für den Weg von der Wohnung zum angebotenen Arbeitsplatz und zurück bei Benutzung der günstigsten Verkehrsverbindung die Zeit von einer Stunde nicht übersteigt. Überschreitet der Zeitaufwand für den Hin- und Rückweg die angegebene Zeit, so ist dies unerheblich, wenn der übersteigende Zeitaufwand auf Grund einer besonderen Vereinbarung angemessen abgegolten wird.
 

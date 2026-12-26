@@ -2,7 +2,8 @@
 
 **Abkürzung:** KSchG
 **Ausfertigungsdatum:** 1951-08-10
-**Stand:** Neugefasst durch Bek. v. 25.8.1969 I 1317
+**Stand:** Zuletzt geändert durch Art. 2 G v. 14.6.2021 I 1762
+**Hinweis:** Neugefasst durch Bek. v. 25.8.1969 I 1317
 
 ---
 
@@ -14,9 +15,23 @@
 
 (2) Sozial ungerechtfertigt ist die Kündigung, wenn sie nicht durch Gründe, die in der Person oder in dem Verhalten des Arbeitnehmers liegen, oder durch dringende betriebliche Erfordernisse, die einer Weiterbeschäftigung des Arbeitnehmers in diesem Betrieb entgegenstehen, bedingt ist. Die Kündigung ist auch sozial ungerechtfertigt, wenn
 
-1. in Betrieben des privaten Rechtsa)die Kündigung gegen eine Richtlinie nach § 95 des Betriebsverfassungsgesetzes verstößt, b)der Arbeitnehmer an einem anderen Arbeitsplatz in demselben Betrieb oder in einem anderen Betrieb des Unternehmens weiterbeschäftigt werden kann die Kündigung gegen eine Richtlinie nach § 95 des Betriebsverfassungsgesetzes verstößt, der Arbeitnehmer an einem anderen Arbeitsplatz in demselben Betrieb oder in einem anderen Betrieb des Unternehmens weiterbeschäftigt werden kann und der Betriebsrat oder eine andere nach dem Betriebsverfassungsgesetz insoweit zuständige Vertretung der Arbeitnehmer aus einem dieser Gründe der Kündigung innerhalb der Frist des § 102 Abs. 2 Satz 1 des Betriebsverfassungsgesetzes schriftlich widersprochen hat,
+1. in Betrieben des privaten Rechts
 
-2. in Betrieben und Verwaltungen des öffentlichen Rechtsa)die Kündigung gegen eine Richtlinie über die personelle Auswahl bei Kündigungen verstößt, b)der Arbeitnehmer an einem anderen Arbeitsplatz in derselben Dienststelle oder in einer anderen Dienststelle desselben Verwaltungszweigs an demselben Dienstort einschließlich seines Einzugsgebiets weiterbeschäftigt werden kann die Kündigung gegen eine Richtlinie über die personelle Auswahl bei Kündigungen verstößt, der Arbeitnehmer an einem anderen Arbeitsplatz in derselben Dienststelle oder in einer anderen Dienststelle desselben Verwaltungszweigs an demselben Dienstort einschließlich seines Einzugsgebiets weiterbeschäftigt werden kann und die zuständige Personalvertretung aus einem dieser Gründe fristgerecht gegen die Kündigung Einwendungen erhoben hat, es sei denn, daß die Stufenvertretung in der Verhandlung mit der übergeordneten Dienststelle die Einwendungen nicht aufrechterhalten hat.
+a) die Kündigung gegen eine Richtlinie nach § 95 des Betriebsverfassungsgesetzes verstößt,
+
+b) der Arbeitnehmer an einem anderen Arbeitsplatz in demselben Betrieb oder in einem anderen Betrieb des Unternehmens weiterbeschäftigt werden kann
+
+und der Betriebsrat oder eine andere nach dem Betriebsverfassungsgesetz insoweit zuständige Vertretung der Arbeitnehmer aus einem dieser Gründe der Kündigung innerhalb der Frist des § 102 Abs. 2 Satz 1 des Betriebsverfassungsgesetzes schriftlich widersprochen hat,
+
+2. in Betrieben und Verwaltungen des öffentlichen Rechts
+
+a) die Kündigung gegen eine Richtlinie über die personelle Auswahl bei Kündigungen verstößt,
+
+b) der Arbeitnehmer an einem anderen Arbeitsplatz in derselben Dienststelle oder in einer anderen Dienststelle desselben Verwaltungszweigs an demselben Dienstort einschließlich seines Einzugsgebiets weiterbeschäftigt werden kann
+
+und die zuständige Personalvertretung aus einem dieser Gründe fristgerecht gegen die Kündigung Einwendungen erhoben hat, es sei denn, daß die Stufenvertretung in der Verhandlung mit der übergeordneten Dienststelle die Einwendungen nicht aufrechterhalten hat.
+
+Satz 2 gilt entsprechend, wenn die Weiterbeschäftigung des Arbeitnehmers nach zumutbaren Umschulungs- oder Fortbildungsmaßnahmen oder eine Weiterbeschäftigung des Arbeitnehmers unter geänderten Arbeitsbedingungen möglich ist und der Arbeitnehmer sein Einverständnis hiermit erklärt hat. Der Arbeitgeber hat die Tatsachen zu beweisen, die die Kündigung bedingen.
 
 (3) Ist einem Arbeitnehmer aus dringenden betrieblichen Erfordernissen im Sinne des Absatzes 2 gekündigt worden, so ist die Kündigung trotzdem sozial ungerechtfertigt, wenn der Arbeitgeber bei der Auswahl des Arbeitnehmers die Dauer der Betriebszugehörigkeit, das Lebensalter, die Unterhaltspflichten und die Schwerbehinderung des Arbeitnehmers nicht oder nicht ausreichend berücksichtigt hat; auf Verlangen des Arbeitnehmers hat der Arbeitgeber dem Arbeitnehmer die Gründe anzugeben, die zu der getroffenen sozialen Auswahl geführt haben. In die soziale Auswahl nach Satz 1 sind Arbeitnehmer nicht einzubeziehen, deren Weiterbeschäftigung, insbesondere wegen ihrer Kenntnisse, Fähigkeiten und Leistungen oder zur Sicherung einer ausgewogenen Personalstruktur des Betriebes, im berechtigten betrieblichen Interesse liegt. Der Arbeitnehmer hat die Tatsachen zu beweisen, die die Kündigung als sozial ungerechtfertigt im Sinne des Satzes 1 erscheinen lassen.
 
@@ -66,8 +81,7 @@ Wird die Rechtsunwirksamkeit einer Kündigung nicht rechtzeitig geltend gemacht 
 
 Stellt das Gericht im Falle des § 2 fest, daß die Änderung der Arbeitsbedingungen sozial ungerechtfertigt ist, so gilt die Änderungskündigung als von Anfang an rechtsunwirksam.
 
-### § 9 — Auflösung des Arbeitsverhältnisses durch Urteil des
-Gerichts, Abfindung des Arbeitnehmers
+### § 9 — Auflösung des Arbeitsverhältnisses durch Urteil des Gerichts, Abfindung des Arbeitnehmers
 
 (1) Stellt das Gericht fest, daß das Arbeitsverhältnis durch die Kündigung nicht aufgelöst ist, ist jedoch dem Arbeitnehmer die Fortsetzung des Arbeitsverhältnisses nicht zuzumuten, so hat das Gericht auf Antrag des Arbeitnehmers das Arbeitsverhältnis aufzulösen und den Arbeitgeber zur Zahlung einer angemessenen Abfindung zu verurteilen. Die gleiche Entscheidung hat das Gericht auf Antrag des Arbeitgebers zu treffen, wenn Gründe vorliegen, die eine den Betriebszwecken dienliche weitere Zusammenarbeit zwischen Arbeitgeber und Arbeitnehmer nicht erwarten lassen. Arbeitnehmer und Arbeitgeber können den Antrag auf Auflösung des Arbeitsverhältnisses bis zum Schluß der letzten mündlichen Verhandlung in der Berufungsinstanz stellen.
 
@@ -91,8 +105,7 @@ Besteht nach der Entscheidung des Gerichts das Arbeitsverhältnis fort, so muß 
 
 3. was ihm an öffentlich-rechtlichen Leistungen infolge Arbeitslosigkeit aus der Sozialversicherung, der Arbeitslosenversicherung, der Sicherung des Lebensunterhalts nach dem Zweiten Buch Sozialgesetzbuch oder der Sozialhilfe für die Zwischenzeit gezahlt worden ist. Diese Beträge hat der Arbeitgeber der Stelle zu erstatten, die sie geleistet hat.
 
-### § 12 — Neues Arbeitsverhältnis des Arbeitnehmers, Auflösung des
-alten Arbeitsverhältnisses
+### § 12 — Neues Arbeitsverhältnis des Arbeitnehmers, Auflösung des alten Arbeitsverhältnisses
 
 Besteht nach der Entscheidung des Gerichts das Arbeitsverhältnis fort, ist jedoch der Arbeitnehmer inzwischen ein neues Arbeitsverhältnis eingegangen, so kann er binnen einer Woche nach der Rechtskraft des Urteils durch Erklärung gegenüber dem alten Arbeitgeber die Fortsetzung des Arbeitsverhältnisses bei diesem verweigern. Die Frist wird auch durch eine vor ihrem Ablauf zur Post gegebene schriftliche Erklärung gewahrt. Mit dem Zugang der Erklärung erlischt das Arbeitsverhältnis. Macht der Arbeitnehmer von seinem Verweigerungsrecht Gebrauch, so ist ihm entgangener Verdienst nur für die Zeit zwischen der Entlassung und dem Tag des Eintritts in das neue Arbeitsverhältnis zu gewähren. § 11 findet entsprechende Anwendung.
 
@@ -114,8 +127,7 @@ Besteht nach der Entscheidung des Gerichts das Arbeitsverhältnis fort, ist jedo
 
 (2) Auf Geschäftsführer, Betriebsleiter und ähnliche leitende Angestellte, soweit diese zur selbständigen Einstellung oder Entlassung von Arbeitnehmern berechtigt sind, finden die Vorschriften dieses Abschnitts mit Ausnahme des § 3 Anwendung. § 9 Abs. 1 Satz 2 findet mit der Maßgabe Anwendung, daß der Antrag des Arbeitgebers auf Auflösung des Arbeitsverhältnisses keiner Begründung bedarf.
 
-## Zweiter Abschnitt: Kündigungsschutz im Rahmen der
-Betriebsverfassung und Personalvertretung
+## Zweiter Abschnitt: Kündigungsschutz im Rahmen der Betriebsverfassung und Personalvertretung
 
 ### § 15 — Unzulässigkeit der Kündigung
 
@@ -149,6 +161,8 @@ Stellt das Gericht die Unwirksamkeit der Kündigung einer der in § 15 Absatz 1 
 
 3. in Betrieben mit in der Regel mindestens 500 Arbeitnehmern mindestens 30 Arbeitnehmer
 
+innerhalb von 30 Kalendertagen entläßt. Den Entlassungen stehen andere Beendigungen des Arbeitsverhältnisses gleich, die vom Arbeitgeber veranlaßt werden.
+
 (2) Beabsichtigt der Arbeitgeber, nach Absatz 1 anzeigepflichtige Entlassungen vorzunehmen, hat er dem Betriebsrat rechtzeitig die zweckdienlichen Auskünfte zu erteilen und ihn schriftlich insbesondere zu unterrichten über
 
 1. die Gründe für die geplanten Entlassungen,
@@ -162,6 +176,8 @@ Stellt das Gericht die Unwirksamkeit der Kündigung einer der in § 15 Absatz 1 
 5. die vorgesehenen Kriterien für die Auswahl der zu entlassenden Arbeitnehmer,
 
 6. die für die Berechnung etwaiger Abfindungen vorgesehenen Kriterien.
+
+Arbeitgeber und Betriebsrat haben insbesondere die Möglichkeiten zu beraten, Entlassungen zu vermeiden oder einzuschränken und ihre Folgen zu mildern.
 
 (3) Der Arbeitgeber hat gleichzeitig der Agentur für Arbeit eine Abschrift der Mitteilung an den Betriebsrat zuzuleiten; sie muß zumindest die in Absatz 2 Satz 1 Nr. 1 bis 5 vorgeschriebenen Angaben enthalten. Die Anzeige nach Absatz 1 ist schriftlich unter Beifügung der Stellungnahme des Betriebsrats zu den Entlassungen zu erstatten. Liegt eine Stellungnahme des Betriebsrats nicht vor, so ist die Anzeige wirksam, wenn der Arbeitgeber glaubhaft macht, daß er den Betriebsrat mindestens zwei Wochen vor Erstattung der Anzeige nach Absatz 2 Satz 1 unterrichtet hat, und er den Stand der Beratungen darlegt. Die Anzeige muß Angaben über den Namen des Arbeitgebers, den Sitz und die Art des Betriebes enthalten, ferner die Gründe für die geplanten Entlassungen, die Zahl und die Berufsgruppen der zu entlassenden und der in der Regel beschäftigten Arbeitnehmer, den Zeitraum, in dem die Entlassungen vorgenommen werden sollen und die vorgesehenen Kriterien für die Auswahl der zu entlassenden Arbeitnehmer. In der Anzeige sollen ferner im Einvernehmen mit dem Betriebsrat für die Arbeitsvermittlung Angaben über Geschlecht, Alter, Beruf und Staatsangehörigkeit der zu entlassenden Arbeitnehmer gemacht werden. Der Arbeitgeber hat dem Betriebsrat eine Abschrift der Anzeige zuzuleiten. Der Betriebsrat kann gegenüber der Agentur für Arbeit weitere Stellungnahmen abgeben. Er hat dem Arbeitgeber eine Abschrift der Stellungnahme zuzuleiten.
 

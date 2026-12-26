@@ -2,7 +2,7 @@
 
 **Abkürzung:** ZollDKlZustAnO
 **Ausfertigungsdatum:** 2015-12-17
-**Stand:** Ersetzt V 2030-12-5 v. 4.4.1957 I 369 (BPräsKldgZollVwAnO)
+**Hinweis:** Ersetzt V 2030-12-5 v. 4.4.1957 I 369 (BPräsKldgZollVwAnO)
 
 ---
 
@@ -19,3 +19,5 @@ Die Bestimmungen über die Dienstkleidung der Beamtinnen und Beamten der Zollver
 Diese Anordnung tritt am 1. Januar 2016 in Kraft. Gleichzeitig tritt die Anordnung des Bundespräsidenten über den Erlass von Bestimmungen für die Dienstkleidung von Beamten der Bundeszollverwaltung vom 4. April 1957 (BGBl. I S. 369) außer Kraft.
 
 ### Schlussformel
+
+Der Bundespräsident

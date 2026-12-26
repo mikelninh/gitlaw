@@ -2,7 +2,7 @@
 
 **Abkürzung:** ERPVwG
 **Ausfertigungsdatum:** 1953-08-31
-**Stand:** G aufgeh. durch Art. 4 Satz 2 G v. 26.6.2007 I 1160 mWv 30.6.2007
+**Hinweis:** G aufgeh. durch Art. 4 Satz 2 G v. 26.6.2007 I 1160 mWv 30.6.2007
 
 ---
 

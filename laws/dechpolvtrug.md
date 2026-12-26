@@ -2,7 +2,7 @@
 
 **Abkürzung:** DECHPolVtrUG
 **Ausfertigungsdatum:** 2023-12-14
-**Stand:** Das G ist gem. Bek. v. 14.5.2024 I Nr. 165 mWv 1.5.2024 in Kraft getreten
+**Hinweis:** Das G ist gem. Bek. v. 14.5.2024 I Nr. 165 mWv 1.5.2024 in Kraft getreten
 
 ---
 

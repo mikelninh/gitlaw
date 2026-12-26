@@ -3,6 +3,7 @@
 **Abkürzung:** SysStabV
 **Ausfertigungsdatum:** 2012-07-20
 **Stand:** Zuletzt geändert durch Art. 14 G v. 18.12.2025 I Nr. 347
+**Hinweis:** Die V ist gem. Art. 3 V v. 20.7.2012 I 1635 am 26.7.2012 in Kraft getreten
 
 ---
 
@@ -16,59 +17,59 @@ Zweck dieser Verordnung ist es, eine Gefährdung der Systemstabilität des Elekt
 
 (1) Diese Verordnung gilt für die Nachrüstung von Anlagen zur Erzeugung von Strom aus solarer Strahlungsenergie
 
-1.
+1. im Niederspannungsnetz mit einer installierten maximalen Leistung
 
-a)
+a) von mehr als 10 Kilowatt, die nach dem 31. August 2005 und vor dem 1. Januar 2012 in Betrieb genommen wurden, sowie
 
-b)
+b) von mehr als 100 Kilowatt, die nach dem 30. April 2001 und vor dem 1. Januar 2012 in Betrieb genommen wurden,
 
-2.
+2. im Mittelspannungsnetz mit einer installierten maximalen Leistung von mehr als 30 Kilowatt, die nach dem 30. April 2001 und vor dem 1. Januar 2009 in Betrieb genommen wurden.
 
 (2) Diese Verordnung ist nach Maßgabe von Satz 2 außerdem anzuwenden auf die Nachrüstung von:
 
-1.
+1. KWK-Anlagen
 
-a)
+a) mit einer installierten maximalen elektrischen Leistung von mehr als 5 000 Kilowatt,
 
-b)
+b) mit einer installierten maximalen elektrischen Leistung von mehr als 100 Kilowatt bis einschließlich 5 000 Kilowatt, die nach dem 31. Dezember 1999 in Betrieb genommen wurden,
 
-2.
+2. Anlagen zur Erzeugung von Strom aus Windenergie mit einer installierten maximalen Leistung von mehr als 450 Kilowatt,
 
-3.
+3. Anlagen zur Erzeugung von Strom aus fester Biomasse mit einer installierten maximalen Leistung von mehr als 100 Kilowatt,
 
-4.
+4. Anlagen zur Erzeugung von Strom aus gasförmiger und flüssiger Biomasse, einschließlich Biomethan und Deponie-, Klär- sowie Grubengas, mit einer installierten maximalen Leistung von mehr als 100 Kilowatt, die nach dem 31. Dezember 1999 in Betrieb genommen wurden,
 
-5.
+5. Anlagen zur Erzeugung von Strom aus Wasserkraft mit einer installierten maximalen Leistung von mehr als 100 Kilowatt.
 
 Satz 1 ist anzuwenden für die Nachrüstung von Anlagen
 
-1.
+1. im Höchstspannungsnetz, wenn die Anlagen vor dem 1. September 2004 in Betrieb genommen wurden,
 
-2.
+2. im Hochspannungsnetz, wenn die Anlagen vor dem 1. September 2004 in Betrieb genommen wurden,
 
-3.
+3. im Mittelspannungsnetz, wenn die Anlagen vor dem 1. Januar 2009 in Betrieb genommen wurden, und
 
-4.
+4. im Niederspannungsnetz, wenn die Anlagen vor dem 1. Juli 2012 in Betrieb genommen wurden.
 
 ### § 3 — Begriffsbestimmungen
 
 Im Sinne dieser Verordnung ist
 
-1.
+1. „Anlage“ eine Anlage im Sinne von § 3 Nummer 1 des Erneuerbare-Energien-Gesetzes vom 25. Oktober 2008 (BGBl. I S. 2074) in der am 31. Dezember 2011 geltenden Fassung und eine KWK-Anlage im Sinne von § 3 Absatz 2 des Kraft-Wärme-Kopplungsgesetzes vom 19. März 2002 (BGBl. I S.1092) in der am 31. Dezember 2011 geltenden Fassung; § 6 Absatz 3 des Erneuerbare-Energien-Gesetzes vom 25. Oktober 2008 (BGBl. I S. 2074) in der am 20. Dezember 2012 geltenden Fassung ist auf Anlagen im Sinne von § 2 Absatz 1 entsprechend anzuwenden; mehrere unmittelbar miteinander verbundene KWK-Anlagen an einem Standort gelten in Bezug auf die in § 2 Absatz 2 Satz 1 Nummer 1 genannten Leistungsgrenzen als eine KWK-Anlage, soweit sie innerhalb von zwölf aufeinanderfolgenden Kalendermonaten in Dauerbetrieb genommen worden sind,
 
-2.
+2. „Betreiber einer Anlage,“ wer unabhängig vom Eigentum eine Anlage nach § 2 nutzt,
 
-3.
+3. „Entkupplungsschutzeinrichtung“ eine Einrichtung, die die Anlage bei unzulässigen Spannungs- und Frequenzabweichungen vom Netz trennt,
 
-4.
+4. „Inbetriebnahme“
 
-a)
+a) bei KWK-Anlagen: der Zeitpunkt der Zulassung im Sinne des § 6 Absatz 2 Satz 1 des Kraft-Wärme-Kopplungsgesetzes vom 19. März 2002 (BGBl. I S. 1092), das zuletzt durch Artikel 13 des Gesetzes vom 21. Juli 2014 (BGBl. I S. 1066) geändert worden ist, und
 
-b)
+b) bei sonstigen Anlagen im Sinne von § 2: die Inbetriebnahme einer Anlage gemäß § 3 Nummer 5 des Erneuerbare-Energien-Gesetzes vom 25. Oktober 2008 (BGBl. I S. 2074) in der am 31. Dezember 2011 geltenden Fassung,
 
-5.
+5. „Netzbetreiber“ in Abweichung von § 3 Nummer 77 des Energiewirtschaftsgesetzes, wer ein Elektrizitätsverteilernetz oder ein Übertragungsnetz betreibt, an das Anlagen im Sinne von § 2 Absatz 2 unmittelbar angeschlossen sind,
 
-6.
+6. „Betreiber von Entkupplungsschutzeinrichtungen“, wer unabhängig vom Eigentum eine Entkupplungsschutzeinrichtung betreibt.
 
 ## Abschnitt 2: Nachrüstung von Anlagen zur Erzeugung von Strom aus solarer Strahlungsenergie
 
@@ -78,15 +79,23 @@ b)
 
 (2) Für den Fall, dass eine Nachrüstung nach Absatz 1 den Austausch des Wechselrichters erforderlich machen würde, beschränkt sich die Pflicht zur Nachrüstung darauf, dafür zu sorgen, dass bei dem Wechselrichter die Kennlinie „Frequenzabhängige Wirkleistungsreduktion“ der Wechselrichter entsprechend der Richtlinie des Bundesverbandes der Energie- und Wasserwirtschaft e. V. „Erzeugungsanlagen am Mittelspannungsnetz“, Kapitel 2.5.3 und Bild 2.5.3-1 sowie Kapitel 5.7.1 in der Fassung von Juni 2008 eingestellt ist. Für die Unterfrequenzabschaltung ist ein Wert von 47,5 Hertz einzustellen.
 
-(3) Für den Fall, dass auch die Nachrüstung nach Absatz 2 den Austausch des Wechselrichters erforderlich machen würde, beschränkt sich die Pflicht zur Nachrüstung darauf, dafür zu sorgen, dass die Überfrequenzabschaltung des Wechselrichters wie folgt eingestellt wird:Der Frequenzwert ist für jeden Wechselrichter so festzulegen, dass sich eine gleichmäßige Verteilung der Abschaltfrequenzen über die gesamte Leistung des betroffenen Anlagenbestandes einer Regelzone ergibt. Für die Unterfrequenzabschaltung ist ein Wert von 47,5 Hertz einzustellen. Die Wiederzuschaltung muss bei Erreichen oder Unterschreiten der jeweiligen Abschaltfrequenz erfolgen, das heißt wenn die Einschaltfrequenz der Ausschaltfrequenz entspricht. Um ein wiederholtes Ein- und Ausschalten zu verhindern, muss die Wiedereinschaltung um mindestens 30 Sekunden verzögert erfolgen.
+(3) Für den Fall, dass auch die Nachrüstung nach Absatz 2 den Austausch des Wechselrichters erforderlich machen würde, beschränkt sich die Pflicht zur Nachrüstung darauf, dafür zu sorgen, dass die Überfrequenzabschaltung des Wechselrichters wie folgt eingestellt wird:
 
-1.
+1. Ist bei dem Wechselrichter eine Frequenzeinstellung mit einer Auflösung von weniger als 0,1 Hertz nicht möglich, muss einer der folgenden Frequenzwerte in Hertz eingestellt werden: 50,30; 50,40; 50,50; 50,60; 50,70; 50,80; 50,90 oder 51,00.
 
-2.
+2. Ist bei dem Wechselrichter eine Frequenzeinstellung mit einer Auflösung von weniger als 0,1 Hertz möglich, muss einer der folgenden Frequenzwerte in Hertz eingestellt werden: 50,25; 50,35; 50,45; 50,55; 50,65; 50,75; 50,85 oder 50,95.
+
+Der Frequenzwert ist für jeden Wechselrichter so festzulegen, dass sich eine gleichmäßige Verteilung der Abschaltfrequenzen über die gesamte Leistung des betroffenen Anlagenbestandes einer Regelzone ergibt. Für die Unterfrequenzabschaltung ist ein Wert von 47,5 Hertz einzustellen. Die Wiederzuschaltung muss bei Erreichen oder Unterschreiten der jeweiligen Abschaltfrequenz erfolgen, das heißt wenn die Einschaltfrequenz der Ausschaltfrequenz entspricht. Um ein wiederholtes Ein- und Ausschalten zu verhindern, muss die Wiedereinschaltung um mindestens 30 Sekunden verzögert erfolgen.
 
 (4) Für den Fall, dass auch die Nachrüstung nach Absatz 3 den Austausch des Wechselrichters erforderlich machen würde, besteht keine Pflicht zur Nachrüstung.
 
 (5) Eine Pflicht zur Nachrüstung besteht auch dann nicht, wenn die Wechselrichter nach den Vorschriften des technischen Hinweises „Rahmenbedingungen für eine Übergangsregelung zur frequenzabhängigen Wirkleistungssteuerung von PV-Anlagen am NS-Netz“ in der Fassung von März 2011 angeschlossen wurden.
+
+Zu beziehen bei VDE Verlag GmbH, Berlin (www.vde-verlag.de) und archivmäßig gesichert niedergelegt bei der Deutschen Nationalbibliothek in Leipzig.
+
+Zu beziehen bei Forum Netztechnik / Netzbetrieb im VDE (FNN), Berlin (http://www.vde.com/de/fnn/dokumente/Seiten/technRichtlinien.aspx) und archivmäßig gesichert niedergelegt bei der Deutschen Nationalbibliothek in Leipzig (http://d-nb.info/993475817).
+
+Zu beziehen bei Forum Netztechnik / Netzbetrieb im VDE (FNN), Berlin (http://www.vde.com/de/fnn/dokumente/Seiten/Hinweise.aspx) und archivmäßig gesichert niedergelegt bei der Deutschen Nationalbibliothek in Leipzig.
 
 > § 4 Fußnote 1 Kursivdruck: Das Wort "Nationlbiliothek" wurde zutreffend in "Nationalbibliothek" korrigiert
 
@@ -94,13 +103,17 @@ b)
 
 (1) Die Betreiber von Elektrizitätsverteilernetzen müssen vorbehaltlich der Absätze 2 und 3 durch entsprechende Nachrüstung dafür sorgen, dass die an ihr Netz angeschlossenen Wechselrichter von Anlagen zur Erzeugung von Strom aus solarer Strahlungsenergie im Mittelspannungsnetz nach § 2 Absatz 1 Nummer 2 die Anforderungen der technischen Richtlinie des Bundesverbandes der Energie- und Wasserwirtschaft e. V. „Erzeugungsanlagen am Mittelspannungsnetz“, Kapitel 2.5.3 und Bild 2.5.3-1 sowie Kapitel 5.7.1 in der Fassung von Juni 2008 erfüllen. Für die Unterfrequenzabschaltung ist ein Wert von 47,5 Hertz einzustellen.
 
-(2) Für den Fall, dass eine Nachrüstung nach Absatz 1 den Austausch des Wechselrichters erforderlich machen würde, beschränkt sich die Pflicht zur Nachrüstung darauf, dafür zu sorgen, dass die Überfrequenzabschaltung des Wechselrichters wie folgt eingestellt wird:Der Frequenzwert ist für jeden Wechselrichter so festzulegen, dass sich eine gleichmäßige Verteilung der Abschaltfrequenzen über die gesamte Leistung des betroffenen Anlagenbestandes einer Regelzone ergibt. Für die Unterfrequenzabschaltung ist ein Wert von 47,5 Hertz einzustellen. Die Wiederzuschaltung muss bei Erreichen oder Unterschreiten der jeweiligen Abschaltfrequenz erfolgen, das heißt wenn die Einschaltfrequenz der Ausschaltfrequenz entspricht. Um ein wiederholtes Ein- und Ausschalten zu verhindern, muss die Wiedereinschaltung um mindestens 30 Sekunden verzögert erfolgen.
+(2) Für den Fall, dass eine Nachrüstung nach Absatz 1 den Austausch des Wechselrichters erforderlich machen würde, beschränkt sich die Pflicht zur Nachrüstung darauf, dafür zu sorgen, dass die Überfrequenzabschaltung des Wechselrichters wie folgt eingestellt wird:
 
-1.
+1. Ist bei dem Wechselrichter eine Frequenzeinstellung mit einer Auflösung von weniger als 0,1 Hertz nicht möglich, muss einer der folgenden Frequenzwerte in Hertz eingestellt werden: 51,10; 51,20; 51,30; 51,40 oder 51,50.
 
-2.
+2. Ist bei dem Wechselrichter eine Frequenzeinstellung mit einer Auflösung von weniger als 0,1 Hertz möglich, muss einer der folgenden Frequenzwerte in Hertz eingestellt werden: 51,05; 51,15; 51,25; 51,35 oder 51,45.
+
+Der Frequenzwert ist für jeden Wechselrichter so festzulegen, dass sich eine gleichmäßige Verteilung der Abschaltfrequenzen über die gesamte Leistung des betroffenen Anlagenbestandes einer Regelzone ergibt. Für die Unterfrequenzabschaltung ist ein Wert von 47,5 Hertz einzustellen. Die Wiederzuschaltung muss bei Erreichen oder Unterschreiten der jeweiligen Abschaltfrequenz erfolgen, das heißt wenn die Einschaltfrequenz der Ausschaltfrequenz entspricht. Um ein wiederholtes Ein- und Ausschalten zu verhindern, muss die Wiedereinschaltung um mindestens 30 Sekunden verzögert erfolgen.
 
 (3) Für den Fall, dass auch die Nachrüstung nach Absatz 2 den Austausch des Wechselrichters erforderlich machen würde, besteht keine Pflicht zur Nachrüstung.
+
+Zu beziehen bei Forum Netztechnik / Netzbetrieb im VDE (FNN), Berlin (http://www.vde.com/de/fnn/dokumente/Seiten/technRichtlinien.aspx) und archivmäßig gesichert niedergelegt bei der Deutschen Nationalbibliothek in Leipzig (http://d-nb.info/993475817).
 
 ### § 6 — Informationspflicht der Übertragungsnetzbetreiber
 
@@ -112,11 +125,13 @@ Für den Fall, dass zwischen der nach § 2 Absatz 1 betroffenen Anlage und dem N
 
 ### § 8 — Durchführung der Nachrüstung; Fristen
 
-(1) Die Betreiber von Elektrizitätsverteilernetzen sind verpflichtet, die Nachrüstung nach den §§ 4, 5 und 7 durch eine Elektrofachkraft nach DIN VDE 1000-10 (VDE 1000-10):2009-01, die(fachkundige Person) durchführen zu lassen. Die Eintragung in das Installateurverzeichnis nach Satz 1 Nummer 1 darf der Netzbetreiber nur von dem Nachweis einer ausreichenden fachlichen Qualifikation für die Durchführung der jeweiligen Arbeiten abhängig machen. Wünsche des Betreibers der Anlage gemäß § 2 Absatz 1 bei der Auswahl der fachkundigen Person sind angemessen zu berücksichtigen, sofern die Anforderungen des Satzes 1 erfüllt werden und sofern der Wunsch innerhalb der von dem Betreiber des Elektrizitätsverteilernetzes nach Absatz 2 gesetzten Frist mitgeteilt wurde. Wird dem Wunsch des Betreibers der Anlage nach Satz 3 entsprochen, sind die durch die Beauftragung der betreffenden fachkundigen Person zusätzlich entstehenden Kosten von dem Betreiber der Anlage zu tragen.
+(1) Die Betreiber von Elektrizitätsverteilernetzen sind verpflichtet, die Nachrüstung nach den §§ 4, 5 und 7 durch eine Elektrofachkraft nach DIN VDE 1000-10 (VDE 1000-10):2009-01, die
 
-1.
+1. als Installateurin oder Installateur oder Angestellte oder Angestellter eines Installationsunternehmens, in das Installateurverzeichnis eines Betreibers von Elektrizitätsverteilernetzen eingetragen ist, oder
 
-2.
+2. Angestellte oder Angestellter oder Beauftragte oder Beauftragter von Wechselrichterherstellern ist,
+
+(fachkundige Person) durchführen zu lassen. Die Eintragung in das Installateurverzeichnis nach Satz 1 Nummer 1 darf der Netzbetreiber nur von dem Nachweis einer ausreichenden fachlichen Qualifikation für die Durchführung der jeweiligen Arbeiten abhängig machen. Wünsche des Betreibers der Anlage gemäß § 2 Absatz 1 bei der Auswahl der fachkundigen Person sind angemessen zu berücksichtigen, sofern die Anforderungen des Satzes 1 erfüllt werden und sofern der Wunsch innerhalb der von dem Betreiber des Elektrizitätsverteilernetzes nach Absatz 2 gesetzten Frist mitgeteilt wurde. Wird dem Wunsch des Betreibers der Anlage nach Satz 3 entsprochen, sind die durch die Beauftragung der betreffenden fachkundigen Person zusätzlich entstehenden Kosten von dem Betreiber der Anlage zu tragen.
 
 (2) Falls zur Vorbereitung der Nachrüstung Informationen des Betreibers der Anlage gemäß § 2 Absatz 1 in Bezug auf den Wechselrichter erforderlich sind, hat der Betreiber des Elektrizitätsverteilernetzes den Betreiber der Anlage schriftlich aufzufordern, diese Informationen innerhalb einer Frist von mindestens vier Kalenderwochen nach Zugang der Aufforderung zu übermitteln.
 
@@ -124,11 +139,13 @@ Für den Fall, dass zwischen der nach § 2 Absatz 1 betroffenen Anlage und dem N
 
 (4) Wechselrichter von Anlagen nach § 2 Absatz 1
 
-1.
+1. mit einer installierten maximalen Leistung von mehr als 100 Kilowatt sind bis zum 31. August 2013 nachzurüsten,
 
-2.
+2. mit einer installierten maximalen Leistung von mehr als 30 Kilowatt sind bis zum 31. Mai 2014 nachzurüsten,
 
-3.
+3. mit einer installierten maximalen Leistung von mehr als 10 Kilowatt sind bis zum 31. Dezember 2014 nachzurüsten.
+
+Zu beziehen bei Beuth Verlag GmbH, Berlin oder bei VDE Verlag GmbH, Berlin und archivmäßig gesichert niedergelegt bei der Deutschen Nationalbibliothek in Leipzig.
 
 ### § 9 — Pflichten der Betreiber von Anlagen zur Erzeugung von Strom aus solarer Strahlungsenergie
 
@@ -154,15 +171,17 @@ Für den Fall, dass zwischen der nach § 2 Absatz 1 betroffenen Anlage und dem N
 
 ### § 12 — Aufforderung zur Nachrüstung
 
-Netzbetreiber müssen innerhalb von zehn Wochen nach der Übermittlung der Daten durch den Betreiber des Übertragungsnetzes gemäß § 11 Absatz 3 die Betreiber von Anlagen im Sinne von § 2 Absatz 2, deren Anlagen unmittelbar an ihr Netz angeschlossen sind, unter Verweis auf diese Verordnung schriftlich oder elektronisch zur Nachrüstung auffordern (Nachrüstungsaufforderung). Die Nachrüstungsaufforderung hat mindestens Folgendes zu enthalten:Die Formularvordrucke sind von den Netzbetreibern zur Verfügung zu stellen.
+Netzbetreiber müssen innerhalb von zehn Wochen nach der Übermittlung der Daten durch den Betreiber des Übertragungsnetzes gemäß § 11 Absatz 3 die Betreiber von Anlagen im Sinne von § 2 Absatz 2, deren Anlagen unmittelbar an ihr Netz angeschlossen sind, unter Verweis auf diese Verordnung schriftlich oder elektronisch zur Nachrüstung auffordern (Nachrüstungsaufforderung). Die Nachrüstungsaufforderung hat mindestens Folgendes zu enthalten:
 
-1.
+1. die an der Anlage vorzunehmenden Frequenzschutzeinstellungen, die sich aus den nach § 11 Absatz 3 übermittelten Daten ergeben,
 
-2.
+2. einen Formularvordruck für die Bestätigung des Zugangs der Nachrüstungsaufforderung und für die Kenntnisnahme der Fristen nach § 18 und möglicher Sanktionen gemäß § 23 dieser Verordnung und § 100 Absatz 4 des Erneuerbare-Energien-Gesetzes vom 21. Juli 2014 (BGBl. I S. 1066), das zuletzt durch Artikel 4 des Gesetzes vom 22. Juli 2014 (BGBl. I S. 1218) geändert worden ist, (Zugangsbestätigung),
 
-3.
+3. einen Formularvordruck für den Nachweis der Nachrüstung (Nachrüstungsbestätigung) sowie
 
-4.
+4. einen Formularvordruck für die Geltendmachung und den Nachweis eines Ausnahmefalles gemäß § 15 (Ausnahmebegehren).
+
+Die Formularvordrucke sind von den Netzbetreibern zur Verfügung zu stellen.
 
 ### § 13 — Pflichten der Betreiber von Anlagen gemäß § 2 Absatz 2
 
@@ -176,6 +195,8 @@ Netzbetreiber müssen innerhalb von zehn Wochen nach der Übermittlung der Daten
 
 (5) Wenn die Frequenzschutzeinstellungen der Anlage bereits den Vorgaben des Netzbetreibers gemäß § 12 Satz 2 Nummer 1 oder den geltenden technischen Richtlinien gemäß § 15 Absatz 1 Nummer 3 entsprechen, beschränkt sich die Verpflichtung darauf, das Erfüllen der Vorgaben durch die Bestätigung einer Fachkraft gemäß Absatz 3 Satz 1 nachzuweisen.
 
+Zu beziehen über den Beuth-Verlag.
+
 ### § 14 — Verpflichtung zur Nachrüstung von Entkupplungsschutzeinrichtungen
 
 (1) Für den Fall, dass zwischen Anlagen gemäß § 2 Absatz 2 und dem Netzanschluss eine zusätzliche übergeordnete Entkupplungsschutzeinrichtung mit einem Frequenzschutz installiert ist, muss der Betreiber der Entkupplungsschutzeinrichtung diese innerhalb der Frist gemäß § 18 Absatz 1 in der Weise nachrüsten, dass für die untere Abschaltfrequenz ein Wert von 47,50 Hertz und für die obere Abschaltfrequenz ein Wert von 51,50 Hertz eingestellt wird.
@@ -186,25 +207,37 @@ Netzbetreiber müssen innerhalb von zehn Wochen nach der Übermittlung der Daten
 
 ### § 15 — Ausnahmefälle
 
-(1) Eine eingeschränkte Nachrüstungspflicht besteht für den Fall, dass der Betreiber einer Anlage gemäß § 2 Absatz 2 nachweist, dass eine Nachrüstung gemäß § 13 Absatz 2 In den Fällen nach Satz 1 Nummer 1 und 2 sind nicht die gemäß § 12 Satz 2 Nummer 1 geforderten Werte einzustellen, sondern die gemäß § 17 Absatz 1 von den Betreibern der Übertragungsnetze vorgegebenen Werte. Ein Fall nach Satz 1 Nummer 3 liegt vor, wenn die Einstellung der Werte den nachfolgenden Anforderungen entspricht:
+(1) Eine eingeschränkte Nachrüstungspflicht besteht für den Fall, dass der Betreiber einer Anlage gemäß § 2 Absatz 2 nachweist, dass eine Nachrüstung gemäß § 13 Absatz 2
 
-1.
+1. den Austausch des Antriebsstrangs, des Generators oder der Leistungselektronik gemäß DIN IEC 60050-551:1999 „Internationales Elektrotechnisches Wörterbuch – Teil 551: Leistungselektronik (IEC 60050-551:1998)“ erforderlich machen würde,
 
-2.
+2. eine mit den in Nummer 1 aufgeführten Fällen vergleichbare finanzielle Belastung ergeben würde oder
 
-3.
+3. nicht zu geringeren Kosten führt, als die Nachrüstung der Frequenzschutzeinstellungen nach den allgemeinen anerkannten Regeln der Technik im Sinne des § 49 des Energiewirtschaftsgesetzes.
 
-1.
+In den Fällen nach Satz 1 Nummer 1 und 2 sind nicht die gemäß § 12 Satz 2 Nummer 1 geforderten Werte einzustellen, sondern die gemäß § 17 Absatz 1 von den Betreibern der Übertragungsnetze vorgegebenen Werte. Ein Fall nach Satz 1 Nummer 3 liegt vor, wenn die Einstellung der Werte den nachfolgenden Anforderungen entspricht:
 
-2.
+1. bei Anlagen, die im Niederspannungsnetz angeschlossen sind, die Anforderung der Anwendungsregel VDE-AR-N 4105:2011-08, Abschnitte 5.7.3.3, 5.7.3.4 und 8.3.1 des Verbandes der Elektrotechnik Elektronik Informationstechnik e.V. (VDE),
 
-3.
+2. bei Anlagen, die im Mittelspannungsnetz angeschlossen sind, die Anforderung der Richtlinie des Bundesverbandes der Energie- und Wasserwirtschaft e. V. Erzeugungsanlagen am Mittelspannungsnetz, Kapitel 2.5.3 und Bild 2.5.3-1 sowie Kapitel 5.7.1 in der Fassung von Juni 2008 oder
+
+3. bei Anlagen, die am Hoch- und Höchstspannungsnetz angeschlossen sind, die Anforderung des Leitfadens des Verbandes der Netzbetreiber e. V. EEG-Erzeugungsanlagen am Hoch- und Höchstspannungsnetz, Kapitel 9 in der Fassung von August 2004.
 
 (2) Keine Nachrüstungspflicht besteht, wenn der Betreiber der Anlage nachweist, dass
 
-1.
+1. auch die Einstellung anderer als der in § 12 Satz 2 Nummer 1 vorgegebenen Werte die in Absatz 1 Nummer 1 oder Nummer 2 genannten Folgen hätte oder
 
-2.
+2. die betreffende Anlage als Notstromaggregat gemäß der VDN-Richtlinie „Notstromaggregate – Richtlinie für Planung, Errichtung und Betrieb von Anlagen mit Notstromaggregaten“, 5. Auflage 2004, genutzt wird.
+
+Zu beziehen über den Beuth-Verlag.
+
+Zu beziehen über den VDE-Verlag und archivmäßig gesichert niedergelegt bei der Deutschen Nationalbibliothek in Leipzig.
+
+Zu beziehen bei Forum Netztechnik/Netzbetrieb im VDE (FNN), Berlin (http://www.vde.com/de/fnn/dokumente/Seiten/technRichtlinien.aspx) und archivmäßig gesichert niedergelegt bei der Deutschen Nationalbibliothek in Leipzig (http://d-nb.info/993475817).
+
+Zu beziehen bei Forum Netztechnik/Netzbetrieb im VDE (FNN), Berlin (http://www.vde.com/de/fnn/dokumente/Seiten/technRichtlinien.aspx) und archivmäßig gesichert niedergelegt bei der Deutschen Nationalbibliothek in Leipzig.
+
+Zu beziehen über den VDE-Verlag und archivmäßig gesichert niedergelegt bei der Deutschen Nationalbibliothek in Leipzig.
 
 > § 13 Abs. 1 Satz 1 Nr. 3 Kursivdruck: Das Wort "annerkannten" wurde korrekt in "anerkannten" berichtigt
 
@@ -234,11 +267,11 @@ Netzbetreiber müssen innerhalb von zehn Wochen nach der Übermittlung der Daten
 
 (2) Die Frist zur Nachrüstung verlängert sich auf 18 Monate, wenn der Betreiber der Anlage
 
-1.
+1. einen Ausnahmefall gemäß § 15 Absatz 1 Satz 1 oder Absatz 2 geltend macht,
 
-2.
+2. nachweist, dass der Wartungstermin innerhalb von sechs Monaten nach Ablauf der Frist nach Absatz 1 stattfinden und die Nachrüstung im Rahmen des Wartungstermins vorgenommen wird, oder
 
-3.
+3. nachweist, dass die zur Beurteilung der Nachrüstbarkeit seiner Anlage notwendigen Unterlagen nicht innerhalb der in Absatz 1 vorgegebenen Frist beigebracht werden können.
 
 (3) Die Frist ist gehemmt im Zeitraum vom Zugang des vollständigen Ausnahmebegehrens bei dem Netzbetreiber gemäß § 16 Absatz 1 Satz 1 bis zum Zugang der Mitteilung der Entscheidung gemäß § 17 Absatz 1 durch den Netzbetreiber an den Betreiber der Anlage sowie während der Prüffrist der Betreiber von Übertragungsnetzen gemäß § 21 Absatz 3 und der Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen (Bundesnetzagentur) gemäß § 21 Absatz 5.
 
@@ -247,6 +280,8 @@ Netzbetreiber müssen innerhalb von zehn Wochen nach der Übermittlung der Daten
 (1) Die Betreiber von Übertragungsnetzen sind verpflichtet, eine stichprobenweise Kontrolle der Nachrüstung durchzuführen oder durchführen zu lassen. Die Betreiber von Elektrizitätsverteilernetzen sind verpflichtet, den Betreiber des Übertragungsnetzes, an dessen Netz sie angeschlossen sind, bei der Durchführung der Kontrolle zu unterstützen, insbesondere die Stichproben vorzunehmen.
 
 (2) Betreiber von Anlagen gemäß § 2 Absatz 2 sind verpflichtet, dem Netzbetreiber, an dessen Netz sie unmittelbar oder mittelbar angeschlossen sind, zum Zwecke der Prüfung, ob eine Nachrüstung erfolgt ist, vier Wochen nach entsprechender Aufforderung Zugang zu der betreffenden Anlage zu gewähren. Übersendet der Betreiber der Anlage innerhalb dieser Frist ein nach der Nachrüstung angefertigtes Prüfungsprotokoll nach Anhang F Ziffer 3.3 der Technischen Richtlinien für Erzeugungseinheiten und -anlagen Teil 8 „Zertifizierung der Elektrischen Eigenschaften von Erzeugungseinheiten und -anlagen am Mittel-, Hoch- und Höchstspannungsnetz“, Revision 06, Stand 01.05.2013, an den Netzbetreiber, ist er zur Gewährung des Zugangs nach Satz 1 nicht verpflichtet.
+
+Zu beziehen über die Internetseite des FGW (http://www.wind-fgw.de/Bestellung_TR.html) und archivmäßig gesichert niedergelegt bei der Deutschen Nationalbibliothek in Leipzig.
 
 ### § 20 — Information der Bundesnetzagentur
 
@@ -260,21 +295,21 @@ Netzbetreiber müssen innerhalb von zehn Wochen nach der Übermittlung der Daten
 
 (2) Die Betreiber von Anlagen können die Erstattung der in Absatz 1 Satz 1 bezeichneten Kosten bei den Betreibern von Übertragungsnetzen verlangen, wenn
 
-1.
+1. die Kosten durch Vorlage einer Rechnung nachgewiesen werden und
 
-2.
+2. entsprechende Kostenvoranschläge der geltend gemachten Kosten, die vor Beauftragung der Maßnahme bei dem jeweiligen Betreiber eines Übertragungsnetzes eingereicht worden sind, nicht gemäß Absatz 3 beanstandet wurden oder die Beanstandung durch die Bundesnetzagentur gemäß Absatz 5 als unbegründet angesehen wurde.
 
 (3) Der Betreiber des Übertragungsnetzes ist berechtigt, einen gemäß Absatz 2 Nummer 2 vorab übersandten Kostenvoranschlag innerhalb von vier Wochen ab Zugang durch eine schriftliche oder elektronische Mitteilung an den Betreiber der Anlage zu beanstanden, wenn
 
-1.
+1. die Höhe des Kostenvoranschlags die Kosten für entsprechende Maßnahmen an vergleichbaren Anlagen in der Regelzone im Sinne von § 3 Nummer 88 des Energiewirtschaftsgesetzes des Betreibers des Übertragungsnetzes deutlich übersteigt oder
 
-2.
+2. der Kostenvoranschlag aus anderen Gründen nicht nachvollziehbar ist.
 
 (4) Für den Fall, dass der Betreiber des Übertragungsnetzes den Kostenvoranschlag beanstandet, kann der Betreiber der Anlage den Kostenvoranschlag
 
-1.
+1. nachbessern und bei dem Betreiber des Übertragungsnetzes erneut einreichen oder
 
-2.
+2. zusammen mit der Beanstandung des Betreibers des Übertragungsnetzes an die Bundesnetzagentur zur Entscheidung über die Erstattungsfähigkeit der veranschlagten Kosten übersenden.
 
 (5) Die Bundesnetzagentur prüft den Kostenvoranschlag entsprechend den in Absatz 3 genannten Maßstäben. Sie teilt dem Betreiber der Anlage sowie dem Betreiber des Übertragungsnetzes ihre Entscheidung innerhalb von sechs Wochen nach Erhalt der Unterlagen gemäß Absatz 4 Nummer 2 mit. Für den Fall, dass die Bundesnetzagentur die Beanstandung des Betreibers des Übertragungsnetzes als begründet ansieht, gilt die Voraussetzung des Absatzes 2 Nummer 2 als nicht erfüllt.
 
@@ -288,14 +323,14 @@ Netzbetreiber müssen innerhalb von zehn Wochen nach der Übermittlung der Daten
 
 Ordnungswidrig im Sinne des § 95 Absatz 1 Nummer 5 Buchstabe c des Energiewirtschaftsgesetzes handelt, wer vorsätzlich oder fahrlässig
 
-1.
+1. entgegen § 13 Absatz 1 Satz 1 eine Zugangsbestätigung nicht oder nicht rechtzeitig übersendet,
 
-2.
+2. entgegen § 13 Absatz 2 nicht dafür sorgt, dass die Frequenzschutzeinstellungen den dort genannten Vorgaben entsprechen,
 
-3.
+3. entgegen § 13 Absatz 3 Satz 1 eine Nachrüstung nicht, nicht richtig oder nicht rechtzeitig durchführen lässt,
 
-4.
+4. entgegen § 14 Absatz 1 eine Entkupplungsschutzeinrichtung nicht, nicht richtig oder nicht rechtzeitig nachrüstet,
 
-5.
+5. entgegen § 18 Absatz 1 einen Nachweis nicht oder nicht rechtzeitig erbringt oder
 
-6.
+6. entgegen § 19 Absatz 2 Satz 1 einem Netzbetreiber Zugang zu einer Anlage nicht gewährt.

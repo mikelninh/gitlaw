@@ -106,8 +106,7 @@ Der Vorsitzende der Schiedsstelle führt ein Protokollbuch und ein Kassenbuch so
 
 (4) Bilden mehrere Gemeinden eine gemeinsame Schiedsstelle oder werden gemeindefreie Gebiete dem Bereich einer Schiedsstelle angeschlossen, so werden die Sachkosten der Schiedsstelle nach Maßgabe der Einwohnerzahl geteilt.
 
-## Zweiter Abschnitt: Das Schlichtungsverfahren
-in bürgerlichen Rechtsstreitigkeiten
+## Zweiter Abschnitt: Das Schlichtungsverfahren in bürgerlichen Rechtsstreitigkeiten
 
 ### § 13
 
@@ -131,9 +130,17 @@ Das Schlichtungsverfahren wird in deutscher Sprache geführt; mit Einvernehmen d
 
 ### § 17
 
+Die Schiedsperson ist von der Ausübung ihres Amtes kraft Gesetzes ausgeschlossen: in Angelegenheiten, in denen sie selbst Partei ist oder bei denen sie zu einer Partei in dem Verhältnis einer Mitberechtigten, Mitverpflichteten oder Regreßpflichtigen steht; in Angelegenheiten ihres Ehegatten oder früherer Ehegatten; in Angelegenheiten einer Person, die mit ihr in gerader Linie verwandt oder verschwägert ist; in Angelegenheiten, in welchen sie als Prozeßbevollmächtigte oder Beistand einer Partei bestellt ist oder war.
+
 ### § 18
 
+(1) Die Schiedsstelle wird nicht oder nicht weiter tätig, wenn die zu protokollierende Vereinbarung nur in notarieller Form gültig ist; die Parteien auch nach Unterbrechung oder Vertagung der Schlichtungsverhandlung ihre Identität nicht nachweisen; Bedenken gegen die Geschäftsfähigkeit oder Verfügungsfähigkeit der Parteien oder gegen die Legitimation ihrer Vertreter bestehen.
+
+(2) Die Schiedsperson soll nicht tätig werden, wenn der Rechtsstreit bei Gericht anhängig ist; der Rechtsstreit bei einer von berufsständigen Körperschaften oder von vergleichbaren Organisationen eingerichteten Schieds-, Schlichtungs- oder Einigungsstellen anhängig ist.
+
 ### § 19
+
+Die Schiedsstelle kann den Antrag auf Einleitung eines Schlichtungsverfahrens ablehnen, wenn die streitige Angelegenheit sachlich oder rechtlich schwierig zu beurteilen ist; wegen der Person eines Verfahrensbeteiligten eine besonders schwierige Verfahrensgestaltung zu erwarten ist; der Antrag erkennbar ohne Einigungsabsicht oder sonst offensichtlich mißbräuchlich gestellt ist.
 
 ### § 20
 
@@ -253,8 +260,7 @@ Jede Partei kann vor der Schiedsstelle mit einem Beistand erscheinen. In der Sch
 
 (3) Auf der Urschrift des Protokolls ist zu vermerken, wann und von wem sowie für und gegen wen die Vollstreckungsklausel erteilt worden ist. Das Kreisgericht benachrichtigt die Schiedsstelle von der Erteilung der Vollstreckungsklausel, wenn es das Protokoll nicht verwahrt.
 
-## -: Das Sühneverfahren vor Erhebung
-der Privatklage
+## -: Das Sühneverfahren vor Erhebung der Privatklage
 
 ### § 35
 
@@ -284,10 +290,11 @@ Hat der Antragsgegner oder die Antragsgegnerin einen gesetzlichen Vertreter, so 
 
 2. allein der Antragsgegner oder die Antragsgegnerin dem Schlichtungstermin unentschuldigt ferngeblieben ist oder sich vor dem Schluß der Schlichtungsverhandlung unentschuldigt entfernt hat; wohnen die Parteien in demselben Gemeindebezirk, in dem die Schlichtungsverhandlung stattzufinden hat, so tritt diese Wirkung erst dann ein, wenn die beschuldigte Partei auch in einem zweiten Termin ausbleibt.
 
+Wurde im Falle des Satzes 1 Nr. 2 gegen den Antragsgegner ein Ordnungsgeld verhängt, so wird die Bescheinigung erst ausgestellt, wenn die Frist zur Anfechtung des Bescheids über das Ordnungsgeld abgelaufen ist und der Bescheid nicht angefochten worden ist, oder die Anfechtung erfolglos geblieben ist.
+
 (2) Die Bescheinigung ist von der Schiedsperson zu unterschreiben und mit einem Dienstsiegel zu versehen. Sie hat die Straftat und den Zeitpunkt ihrer Begehung, das Datum der Antragstellung sowie Ort und Datum der Ausstellung zu enthalten.
 
-## -: Das Schlichtungsverfahren zur
-außergerichtlichen Erledigung einer Strafsache
+## -: Das Schlichtungsverfahren zur außergerichtlichen Erledigung einer Strafsache
 
 ### (XXXX) §§ 40 bis 45 — (weggefallen)
 
@@ -365,8 +372,7 @@ außergerichtlichen Erledigung einer Strafsache
 
 (3) Die Ordnungsgelder stehen der Gemeinde zu.
 
-## Fünfter Abschnitt: Übergangs- und
-Schlußvorschriften
+## Fünfter Abschnitt: Übergangs- und Schlußvorschriften
 
 ### § 55
 

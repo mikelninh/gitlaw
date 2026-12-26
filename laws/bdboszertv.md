@@ -26,7 +26,17 @@ Gegenstand der Zertifizierung sind Endgeräte mit bestimmten, das Endgerät iden
 
 4. Name und Anschrift eines Ansprechpartners des Antragstellers, der über die erforderliche Sachkunde zur Erteilung von technischen Auskünften über das zu zertifizierende Endgerät verfügt,
 
-5. genaue Bezeichnung des zu zertifizierenden Endgerätes, insbesondere a)Endgerätetyp gemäß BOS-Interoperabilitätsrichtlinien (BOS-IOP-Richtlinien) nach § 5 Absatz 2,b)Endgerätename gemäß Herstellerproduktbezeich-nung,c)Name und Anschrift des Herstellers, sofern abweichend von Nummer 1,d)Hardware-Versionsnummer,e)Software-Versionsnummer, Endgerätetyp gemäß BOS-Interoperabilitätsrichtlinien (BOS-IOP-Richtlinien) nach § 5 Absatz 2, Endgerätename gemäß Herstellerproduktbezeich-nung, Name und Anschrift des Herstellers, sofern abweichend von Nummer 1, Hardware-Versionsnummer, Software-Versionsnummer,
+5. genaue Bezeichnung des zu zertifizierenden Endgerätes, insbesondere
+
+a) Endgerätetyp gemäß BOS-Interoperabilitätsrichtlinien (BOS-IOP-Richtlinien) nach § 5 Absatz 2,
+
+b) Endgerätename gemäß Herstellerproduktbezeich-nung,
+
+c) Name und Anschrift des Herstellers, sofern abweichend von Nummer 1,
+
+d) Hardware-Versionsnummer,
+
+e) Software-Versionsnummer,
 
 6. Angaben zu den gemäß BOS-IOP-Richtlinien optionalen Leistungsmerkmalen, die von dem Endgerät unterstützt werden,
 
@@ -59,6 +69,8 @@ Gegenstand der Zertifizierung sind Endgeräte mit bestimmten, das Endgerät iden
 3. bei einer von der Bundesanstalt geforderten Anpassung, insbesondere zur Behebung von Sicherheitsmängeln, oder
 
 4. bei einer Fehlerkorrektur
+
+und sofern gleichzeitig sichergestellt ist, dass das Endgerät auch weiterhin die Anforderungen nach § 15a Absatz 1 Satz 3 des BDBOS-Gesetzes erfüllt. Fehlerkorrektur ist das Herstellen eines Zustands des Endgerätes, der auf Grund der Kundendokumentation des Herstellers bereits zum Zeitpunkt der Zertifizierung vom Endgerät erwartet werden konnte.
 
 (2) Neben den in § 2 genannten Angaben ist in einem Antrag auf Änderungszertifizierung zusätzlich die Angabe erforderlich, welcher Änderungstatbestand im Sinne des Absatzes 1 Satz 1 Nummer 1 bis 4 vorliegt, welche Änderung an dem Endgerät vorgenommen wurde und welche technischen Auswirkungen mit der Änderung verbunden sind. Der Antrag auf Änderungszertifizierung ist vor Durchführung der Überprüfung nach § 7 zu stellen. Es ist nicht erforderlich, dem Antrag die in § 2 Absatz 1 Satz 4 Nummer 9 bis 11 genannten Unterlagen beizufügen.
 
@@ -97,6 +109,8 @@ Gegenstand der Zertifizierung sind Endgeräte mit bestimmten, das Endgerät iden
 2. verbindliche Vorgaben für die Anzeige unwesentlicher Änderungen nach § 4 Absatz 1 und
 
 3. BOS-IOP-Richtlinien im Sinne des § 5 Absatz 2.
+
+Auf die erstmalige Veröffentlichung und jede Änderung der in Satz 1 aufgeführten Informationen weist die Bundesanstalt im Bundesanzeiger und auf ihrer Internetseite hin.
 
 (2) Für die Behörden und Organisationen mit Sicherheitsaufgaben, die nach § 3 Absatz 2 der Bestimmungen für Frequenzzuteilungen zur Nutzung für das Betreiben von digitalen Funkanlagen der Behörden und Organisationen mit Sicherheitsaufgaben (BOS) im Frequenzbereich 380 – 385 MHz sowie 390 – 395 MHz (Funkrichtlinie Digitalfunk BOS) in Verbindung mit § 4 Absatz 1 der Bestimmungen für Frequenzzuteilungen zur Nutzung für das Betreiben von Funkanlagen der Behörden und Organisationen mit Sicherheitsaufgaben (BOS) (BOS-Funkrichtlinie) in der jeweils geltenden Fassung zur Nutzung des Digitalfunks BOS berechtigt sind, erfolgt der Zugang zu den in Absatz 1 genannten Informationen über zuvor benannte Ansprechstellen von Bund und Ländern. Der Bund und jedes der Länder können der Bundesanstalt hierfür jeweils bis zu drei Ansprechstellen benennen. Die Bundesanstalt kann die Benennung von weiteren Ansprechstellen zulassen, wenn dies auf Grund besonderer Umstände erforderlich ist. Hersteller, Lieferanten und sachverständige Prüfstellen erhalten Zugang zu den in Absatz 1 genannten Informationen, wenn sie ein berechtigtes Interesse und die Einhaltung der notwendigen Sicherheitsvorkehrungen, insbesondere die Berechtigung zur Einsicht in Verschlusssachen, nachweisen. Ein Zugang ist ausgeschlossen, wenn ihm überwiegende öffentliche Interessen, insbesondere sicherheitspolitische Belange der Bundesrepublik Deutschland, entgegenstehen.
 

@@ -22,6 +22,19 @@ Die Konsularbeamten (Berufskonsularbeamte oder Honorarkonsularbeamte) sind beruf
 
 ### § 2 — Übertragene konsularische Aufgaben
 
+Die Konsularbeamten sind berufen, die Aufgaben und Befugnisse wahrzunehmen, die ihnen durch dieses Gesetz oder andere Rechts- und Verwaltungsvorschriften übertragen werden, insbesondere auf folgenden Gebieten,
+
+| - | Staatsangehörigkeitsangelegenheiten, |
+| --- | --- |
+| - | Paß- und Sichtvermerksangelegenheiten, |
+| - | Personenstandsangelegenheiten, |
+| - | Mitwirkung bei der Erledigung von Familiensachen, Angelegenheiten der freiwilligen Gerichtsbarkeit und bei Nachlaßangelegenheiten, |
+| - | Beurkundungen, Legalisation ausländischer und Echtheitsbestätigung inländischer öffentlicher Urkunden, |
+| - | Schiffahrtssachen und Seemannsangelegenheiten, |
+| - | Erledigung oder Übermittlung von Rechtshilfeersuchen, |
+| - | Zustellungen, |
+| - | Überwachung der Einhaltung von Verträgen. |
+
 ### § 3 — Wahrnehmung konsularischer Aufgaben
 
 (1) Für die Wahrnehmung konsularischer Aufgaben gelten die allgemeinen Rechtsvorschriften, soweit dieses Gesetz keine besonderen Regelungen enthält.
@@ -34,8 +47,7 @@ Die Konsularbeamten (Berufskonsularbeamte oder Honorarkonsularbeamte) sind beruf
 
 Bei ihrer Amtstätigkeit haben die Konsularbeamten die Schranken zu berücksichtigen, die sich aus dem in ihrem Konsularbezirk geltenden Recht ergeben. Sie haben insbesondere das Wiener Übereinkommen vom 24. April 1963 über konsularische Beziehungen (Bundesgesetzbl. II 1969 S. 1585) und sonstige Verträge zu beachten, soweit diese zwischen der Bundesrepublik Deutschland und dem Empfangsstaat in Kraft sind.
 
-## 2. Abschnitt: Einzelne Konsularische Aufgaben und
-Befugnisse
+## 2. Abschnitt: Einzelne Konsularische Aufgaben und Befugnisse
 
 ### § 5 — Hilfeleistung an einzelne
 
@@ -145,9 +157,9 @@ Die Konsularbeamten sind befugt,
 
 2. einer anderen Methode, die nach Einschätzung des Konsularbeamten ein gleichwertiges Sicherheitsniveau gewährleistet.
 
-(6) Urkunden, die gemäß zwei- oder mehrseitiger völkerrechtlicher Übereinkunft von der Legalisation befreit sind, sollen nicht legalisiert werden.
+Der elektronische Vermerk soll Ort und Tag seiner Ausstellung nennen und das Ergebnis der Prüfung der elektronischen Sicherheitsmerkmale dokumentieren. Der elektronische Vermerk ist mit einer qualifizierten elektronischen Signatur, aus der die Amtsträgereigenschaft des Konsularbeamten hervorgeht, zu versehen. Bei der Legalisierung ist der Bezug zwischen dem elektronischen Vermerk und der zu legalisierenden ausländischen elektronischen Urkunde durch kryptografische Verfahren nach dem Stand der Technik herzustellen. Die elektronischen Sicherheitsmerkmale der ausländischen elektronischen Urkunde sollen dabei erhalten bleiben.
 
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 10.12.2025 I Nr. 320 +++)
+(6) Urkunden, die gemäß zwei- oder mehrseitiger völkerrechtlicher Übereinkunft von der Legalisation befreit sind, sollen nicht legalisiert werden.
 
 ### § 14 — Bestätigung der Echtheit inländischer öffentlicher Urkunden
 
@@ -197,6 +209,16 @@ Die Konsularbeamten sind befugt, Verklarungen aufzunehmen.
 
 3. Versicherungen an Eides statt abnehmen,
 
+wenn sie hierzu vom Auswärtigen Amt besonders ermächtigt sind. Sie können nur dann
+
+1. Vernehmungen und Anhörungen, durch die eine richterliche Vernehmung ersetzt werden soll, vornehmen,
+
+2. Verklarungen aufnehmen und
+
+3. Eide abnehmen,
+
+wenn sie hierzu vom Auswärtigen Amt besonders ermächtigt sind.
+
 (3) Die Ermächtigung nach Absatz 2 Satz 2 kann nur Berufskonsularbeamten des höheren Auswärtigen Dienstes erteilt werden. Sie setzt ebenso wie die Ermächtigung nach Absatz 2 Satz 1 voraus, daß der betreffende Berufskonsularbeamte auf Grund seiner Ausbildung und beruflichen Erfahrung die erforderlichen Fähigkeiten für eine sachgemäße Erledigung der ihm anzuvertrauenden Amtsgeschäfte besitzt.
 
 (4) Die Ermächtigung kann auf die Wahrnehmung einzelner der in Absatz 2 genannten Amtsgeschäfte beschränkt werden.
@@ -211,7 +233,9 @@ Honorarkonsularbeamte sind Ehrenbeamte im Sinne des Beamtenrechts, die mit der W
 
 (1) Zu Honorarkonsularbeamten können sowohl Deutsche wie Ausländer ernannt werden.
 
-(2) Vor der Ernennung zum Honorarkonsularbeamten ist insbesondere zu prüfen, ob der Bewerber nach seiner Persönlichkeit, seiner beruflichen Erfahrung, seiner Stellung im Empfangsstaat, seiner Vertrautheit mit den Verhältnissen in dem für ihn vorgesehenen Konsularbezirk und seinen Sprachkenntnissen für das Amt geeignet erscheint.
+(2) Vor der Ernennung zum Honorarkonsularbeamten ist insbesondere zu prüfen, ob der Bewerber nach seiner Persönlichkeit, seiner beruflichen Erfahrung, seiner Stellung im Empfangsstaat, seiner Vertrautheit mit den Verhältnissen in dem für ihn vorgesehenen Konsularbezirk und seinen Sprachkenntnissen für das Amt geeignet erscheint. Wird ein Ausländer ernannt, so hat er folgendes Gelöbnis zu leisten:
+
+"Ich gelobe, meine Amtspflichten als Honorarkonsularbeamter der Bundesrepublik Deutschland nach den für mein Amt maßgebenden Gesetzen und Weisungen treu und gewissenhaft zu erfüllen."
 
 ### § 22 — Besondere Pflichten
 

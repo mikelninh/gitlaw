@@ -3,6 +3,7 @@
 **Abkürzung:** HörAkMstrV
 **Ausfertigungsdatum:** 2022-02-17
 **Stand:** Geändert durch Art. 1 V v. 22.6.2022 I 984
+**Hinweis:** Ersetzt V 7110-3-110 v. 26.4.1994 I 895 (HörgAkMstrV)
 
 ---
 
@@ -18,7 +19,29 @@ Diese Verordnung regelt das Meisterprüfungsberufsbild, die in der Prüfung in d
 
 In den Teilen I und II der Meisterprüfung im Hörakustiker-Handwerk hat der Prüfling die beruflichen Handlungskompetenzen nachzuweisen, die sich auf wesentliche Tätigkeiten seines Gewerbes und die erforderlichen fachtheoretischen Kenntnisse beziehen. Grundlage dafür sind folgende berufsbezogene Fertigkeiten und Kenntnisse:
 
-1. einen Betrieb im Hörakustiker-Handwerk führen und organisieren und dabei technische, kaufmännische und personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung a)der Kostenstrukturen,b)der Wettbewerbssituation,c)der für den Betrieb wesentlichen Aus-, Fort- und Weiterbildung des Personals,d)der Betriebsorganisation,e)des Qualitätsmanagements,f)des Arbeitsschutzrechtes,g)des Handwerksrechts,h)des Sozial- und Medizinprodukterechts,i)des Datenschutzes, der Datensicherheit und der Datenverarbeitung,j)der ökologischen, ökonomischen und sozialen Nachhaltigkeit sowiek)technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien, der Kostenstrukturen, der Wettbewerbssituation, der für den Betrieb wesentlichen Aus-, Fort- und Weiterbildung des Personals, der Betriebsorganisation, des Qualitätsmanagements, des Arbeitsschutzrechtes, des Handwerksrechts, des Sozial- und Medizinprodukterechts, des Datenschutzes, der Datensicherheit und der Datenverarbeitung, der ökologischen, ökonomischen und sozialen Nachhaltigkeit sowie technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
+1. einen Betrieb im Hörakustiker-Handwerk führen und organisieren und dabei technische, kaufmännische und personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung
+
+a) der Kostenstrukturen,
+
+b) der Wettbewerbssituation,
+
+c) der für den Betrieb wesentlichen Aus-, Fort- und Weiterbildung des Personals,
+
+d) der Betriebsorganisation,
+
+e) des Qualitätsmanagements,
+
+f) des Arbeitsschutzrechtes,
+
+g) des Handwerksrechts,
+
+h) des Sozial- und Medizinprodukterechts,
+
+i) des Datenschutzes, der Datensicherheit und der Datenverarbeitung,
+
+j) der ökologischen, ökonomischen und sozialen Nachhaltigkeit sowie
+
+k) technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
 
 2. Konzepte für Betriebs- und Lagerausstattung sowie für logistische Geschäfts- und Arbeitsprozesse entwickeln und umsetzen,
 
@@ -26,9 +49,37 @@ In den Teilen I und II der Meisterprüfung im Hörakustiker-Handwerk hat der Pr�
 
 4. Geschäfts- und Arbeitsprozesse zur Leistungserstellung planen, organisieren und überwachen,
 
-5. Leistungen im Hörakustiker-Handwerk erbringen, insbesondere die Versorgung von Kindern, Jugendlichen und Erwachsenen mit Hörgeräten, Teil- und Vollimplantaten, Sonderhörversorgungen einschließlich Tinnitusversorgungen, Hörassistenzsystemen und anderen Systemen zur Verbesserung des Hörvermögens (Hörsysteme), mit Gehörschutz oder mit Zubehör, auch im Wege der Teleaudiologie und dabei a)otoskopische Befunde erheben und bewerten sowie über das weitere Vorgehen entscheiden und ohrreinigende Maßnahmen einleiten,b)audiometrische und hördiagnostische Kenndaten ermitteln und beurteilen, Hörprofile bestimmen sowie auf dieser Grundlage Hörsysteme auswählen und anpassen,c)Indikationen und Kontraindikationen für die Versorgung mit Hörsystemen feststellen und beurteilen,d)Beratung und Versorgung von Kunden mit differenzierten sowie postoperativen Versorgungsanforderungen,e)Anamnese aufnehmen, Hörprofil erstellen, Mess-, Anpass-, Fertigungs- und Montagetechniken anwenden, Rehabilitationsmaßnahmen, Hörtraining und Audiotherapie durchführen, Herstellungsverfahren anwenden, Gestaltungsgesichtspunkte berücksichtigen,f)dreidimensionale Abbilder des äußeren Ohres erstellen und auf dieser Basis individuelle Ohrpassstücke (Otoplastiken), Sonderotoplastiken und Gehörschutz herstellen,g)spezifische Anforderungen im pädakustischen Bereich beachten, pädaudiometrische Messungen durchführen und interpretieren sowie pädakustische Gesichtspunkte in der Anpassung von Hörsystemen anwenden und beurteilen,h)die gesetzlich Vertretungsberechtigten des zu versorgenden Kindes oder Jugendlichen beraten und auf weiterführende Rehabilitationsmaßnahmen hinweisen,i)Hörsysteme, insbesondere Teil- und Vollimplantate, auch in Kombination miteinander, anpassen, einstellen und programmieren sowie Maßnahmen zur Nachsorge und Reparatur durchführen, otoskopische Befunde erheben und bewerten sowie über das weitere Vorgehen entscheiden und ohrreinigende Maßnahmen einleiten, audiometrische und hördiagnostische Kenndaten ermitteln und beurteilen, Hörprofile bestimmen sowie auf dieser Grundlage Hörsysteme auswählen und anpassen, Indikationen und Kontraindikationen für die Versorgung mit Hörsystemen feststellen und beurteilen, Beratung und Versorgung von Kunden mit differenzierten sowie postoperativen Versorgungsanforderungen, Anamnese aufnehmen, Hörprofil erstellen, Mess-, Anpass-, Fertigungs- und Montagetechniken anwenden, Rehabilitationsmaßnahmen, Hörtraining und Audiotherapie durchführen, Herstellungsverfahren anwenden, Gestaltungsgesichtspunkte berücksichtigen, dreidimensionale Abbilder des äußeren Ohres erstellen und auf dieser Basis individuelle Ohrpassstücke (Otoplastiken), Sonderotoplastiken und Gehörschutz herstellen, spezifische Anforderungen im pädakustischen Bereich beachten, pädaudiometrische Messungen durchführen und interpretieren sowie pädakustische Gesichtspunkte in der Anpassung von Hörsystemen anwenden und beurteilen, die gesetzlich Vertretungsberechtigten des zu versorgenden Kindes oder Jugendlichen beraten und auf weiterführende Rehabilitationsmaßnahmen hinweisen, Hörsysteme, insbesondere Teil- und Vollimplantate, auch in Kombination miteinander, anpassen, einstellen und programmieren sowie Maßnahmen zur Nachsorge und Reparatur durchführen,
+5. Leistungen im Hörakustiker-Handwerk erbringen, insbesondere die Versorgung von Kindern, Jugendlichen und Erwachsenen mit Hörgeräten, Teil- und Vollimplantaten, Sonderhörversorgungen einschließlich Tinnitusversorgungen, Hörassistenzsystemen und anderen Systemen zur Verbesserung des Hörvermögens (Hörsysteme), mit Gehörschutz oder mit Zubehör, auch im Wege der Teleaudiologie und dabei
 
-6. technische, organisatorische und rechtliche Gesichtspunkte bei der Leistungserstellung berücksichtigen, insbesondere a)die berufsbezogenen Rechtsvorschriften, insbesondere des Sozial- und Medizinprodukterechts sowie des Handwerksrechts, und technischen Normen,b)Vorgaben zur Hygiene und Kundensicherheit,c)die allgemein anerkannten Regeln der Technik,d)das benötigte Fachpersonal sowie die Materialien, fachspezifische Arbeits- und Betriebsmittel sowie räumliche Voraussetzungen unde)die Möglichkeiten zum Einsatz von Auszubildenden, die berufsbezogenen Rechtsvorschriften, insbesondere des Sozial- und Medizinprodukterechts sowie des Handwerksrechts, und technischen Normen, Vorgaben zur Hygiene und Kundensicherheit, die allgemein anerkannten Regeln der Technik, das benötigte Fachpersonal sowie die Materialien, fachspezifische Arbeits- und Betriebsmittel sowie räumliche Voraussetzungen und die Möglichkeiten zum Einsatz von Auszubildenden,
+a) otoskopische Befunde erheben und bewerten sowie über das weitere Vorgehen entscheiden und ohrreinigende Maßnahmen einleiten,
+
+b) audiometrische und hördiagnostische Kenndaten ermitteln und beurteilen, Hörprofile bestimmen sowie auf dieser Grundlage Hörsysteme auswählen und anpassen,
+
+c) Indikationen und Kontraindikationen für die Versorgung mit Hörsystemen feststellen und beurteilen,
+
+d) Beratung und Versorgung von Kunden mit differenzierten sowie postoperativen Versorgungsanforderungen,
+
+e) Anamnese aufnehmen, Hörprofil erstellen, Mess-, Anpass-, Fertigungs- und Montagetechniken anwenden, Rehabilitationsmaßnahmen, Hörtraining und Audiotherapie durchführen, Herstellungsverfahren anwenden, Gestaltungsgesichtspunkte berücksichtigen,
+
+f) dreidimensionale Abbilder des äußeren Ohres erstellen und auf dieser Basis individuelle Ohrpassstücke (Otoplastiken), Sonderotoplastiken und Gehörschutz herstellen,
+
+g) spezifische Anforderungen im pädakustischen Bereich beachten, pädaudiometrische Messungen durchführen und interpretieren sowie pädakustische Gesichtspunkte in der Anpassung von Hörsystemen anwenden und beurteilen,
+
+h) die gesetzlich Vertretungsberechtigten des zu versorgenden Kindes oder Jugendlichen beraten und auf weiterführende Rehabilitationsmaßnahmen hinweisen,
+
+i) Hörsysteme, insbesondere Teil- und Vollimplantate, auch in Kombination miteinander, anpassen, einstellen und programmieren sowie Maßnahmen zur Nachsorge und Reparatur durchführen,
+
+6. technische, organisatorische und rechtliche Gesichtspunkte bei der Leistungserstellung berücksichtigen, insbesondere
+
+a) die berufsbezogenen Rechtsvorschriften, insbesondere des Sozial- und Medizinprodukterechts sowie des Handwerksrechts, und technischen Normen,
+
+b) Vorgaben zur Hygiene und Kundensicherheit,
+
+c) die allgemein anerkannten Regeln der Technik,
+
+d) das benötigte Fachpersonal sowie die Materialien, fachspezifische Arbeits- und Betriebsmittel sowie räumliche Voraussetzungen und
+
+e) die Möglichkeiten zum Einsatz von Auszubildenden,
 
 7. Arten und Eigenschaften von zu bearbeitenden und zu verarbeitenden Materialien berücksichtigen,
 
@@ -102,6 +153,36 @@ In den Teilen I und II der Meisterprüfung im Hörakustiker-Handwerk hat der Pr�
 
 2. ein individuelles Hörprofil zu erstellen sowie audiologische Kenndaten zu ermitteln.
 
+Daneben sind durch den Meisterprüfungsausschuss zwei weitere Aufgaben aus den folgenden Arbeiten auszuwählen:
+
+1. Hörsysteme programmieren und verifizieren,
+
+2. Tinnitus bestimmen und versorgen,
+
+3. Hörassistenzsysteme anpassen und überprüfen,
+
+4. Lärmmessung zur Bestimmung der Lärmdosis in einer vorgegebenen Umgebung und Gehörschutzversorgung durchführen,
+
+5. Hörsystemtechnik in individuell gefertigte Ohrpassstücke einbauen,
+
+6. BiCROS oder CROS-Messungen durchführen,
+
+7. Fehlfunktionen an Hörsystemen erkennen, Fehlerdiagnosen durchführen und Fehlfunktionen beheben,
+
+8. Überwachung der Messmittel entsprechend der gesetzlichen Vorschriften sicherstellen und überwachen,
+
+9. psychoakustische Messverfahren anwenden, auswerten und zielorientiert einsetzen,
+
+10. Teil- und Vollimplantate programmieren und in deren Gebrauch einweisen,
+
+11. objektive Messverfahren anwenden, auswerten und zielorientiert einsetzen,
+
+12. Insitu-Messungen durchführen und bewerten,
+
+13. auf Basis eines vorgegebenen Audiogrammes dreidimensionale Abbilder des äußeren Ohres erstellen oder
+
+14. Otoplastiken, auch als Sonderformen anfertigen.
+
 (3) Für die Bearbeitung der Situationsaufgabe stehen dem Prüfling 3 Stunden zur Verfügung.
 
 (4) Jede Arbeit nach Absatz 2 Satz 2 Nummer 1 und 2 sowie Satz 3 Nummer 1 bis 14 wird als Teilleistung gesondert bewertet. Die Gesamtbewertung der Situationsaufgabe entspricht dem arithmetischen Mittel der Bewertungen der ausgeführten Arbeiten nach Absatz 2 Satz 2 Nummer 1 und 2 sowie Satz 3 Nummer 1 bis 14.
@@ -138,9 +219,45 @@ In den Teilen I und II der Meisterprüfung im Hörakustiker-Handwerk hat der Pr�
 
 (2) Das Handlungsfeld „Anforderungen von Kunden eines Betriebs im Hörakustiker-Handwerk analysieren, Lösungen erarbeiten und anbieten“ besteht aus folgenden Qualifikationen:
 
-1. Kundenwünsche und die Rahmenbedingungen zu deren Erfüllung analysieren, dokumentieren sowie bewerten und daraus Anforderungen ableiten, hierzu zählen insbesondere: a)Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, insbesondere unter Anwendung psychologischer, psychosozialer Kompetenzen,b)spezielle Wünsche und Bedürfnisse bei der Versorgung von Kindern und Jugendlichen analysieren,c)Kundenwünsche und -bedürfnisse bei der Versorgung von hörbeeinträchtigten Menschen mit differenzierten und postoperativen Versorgungsanforderungen analysieren,d)Plausibilitätsprüfung durchführen, hierbei insbesondere Unstimmigkeiten, wie fehlerhafte Vormessungen und Angaben der Kunden erkennen,e)Beurteilung des gesundheitlichen Gefährdungspotentials beim Kunden und Folgen aus dem Ergebnis ableiten,f)spezifische Anforderungen im pädakustischen Bereich beachten, pädaudiometrische Messungen durchführen und interpretieren sowie pädakustische Gesichtspunkte in der Anpassung von Hörsystemen anwenden und beurteilen,g)die gesetzlich Vertretungsberechtigten des zu versorgenden Kindes oder Jugendlichen beraten und auf weiterführende Rehabilitationsmaßnahmen hinweisen,h)medizinische und rechtliche Sonderfälle erkennen, entsprechende Maßnahmen ableiten,i)Voraussetzungen für die Anpassung, Nachsorge und Reparatur von Voll- und Teilimplantaten berücksichtigen,j)Kostenträger sowie vertragliche und rechtliche Rahmenbedingungen berücksichtigen,k)Ergebnisse dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten sowie Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, insbesondere unter Anwendung psychologischer, psychosozialer Kompetenzen, spezielle Wünsche und Bedürfnisse bei der Versorgung von Kindern und Jugendlichen analysieren, Kundenwünsche und -bedürfnisse bei der Versorgung von hörbeeinträchtigten Menschen mit differenzierten und postoperativen Versorgungsanforderungen analysieren, Plausibilitätsprüfung durchführen, hierbei insbesondere Unstimmigkeiten, wie fehlerhafte Vormessungen und Angaben der Kunden erkennen, Beurteilung des gesundheitlichen Gefährdungspotentials beim Kunden und Folgen aus dem Ergebnis ableiten, spezifische Anforderungen im pädakustischen Bereich beachten, pädaudiometrische Messungen durchführen und interpretieren sowie pädakustische Gesichtspunkte in der Anpassung von Hörsystemen anwenden und beurteilen, die gesetzlich Vertretungsberechtigten des zu versorgenden Kindes oder Jugendlichen beraten und auf weiterführende Rehabilitationsmaßnahmen hinweisen, medizinische und rechtliche Sonderfälle erkennen, entsprechende Maßnahmen ableiten, Voraussetzungen für die Anpassung, Nachsorge und Reparatur von Voll- und Teilimplantaten berücksichtigen, Kostenträger sowie vertragliche und rechtliche Rahmenbedingungen berücksichtigen, Ergebnisse dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten sowie
+1. Kundenwünsche und die Rahmenbedingungen zu deren Erfüllung analysieren, dokumentieren sowie bewerten und daraus Anforderungen ableiten, hierzu zählen insbesondere:
 
-2. Lösungsmöglichkeiten entwickeln, erläutern und begründen sowie Leistungen vereinbaren, auch unter Berücksichtigung der berufsbezogenen Rechtsvorschriften und technischen Normen sowie allgemein anerkannten Regeln der Technik, hierzu zählen insbesondere: a)Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Rohstoffen, Bauteilen, Werkzeugen, Geräten und Personal, auch unter Berücksichtigung einzusetzender Verfahren darstellen, erläutern und begründen,b)altersgerechte Lösungsmöglichkeiten unter Anwendung von audiologischen, anatomischen, physikalischen, chemischen, signalverarbeitungstheoretischen, pathologischen, akustischen, physio- und psychoakustischen, psychologischen, otoskopischen und medizinischen Kompetenzen entwickeln,c)objektive und erweiterte subjektive Messverfahren beurteilen, entsprechende Fertigungs- und Anpassverfahren auswählen, erläutern und bewerten,d)Sicherheits-, Gesundheits- und Haftungsrisiken bewerten und Konsequenzen ableiten,e)Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostengesichtspunkte sowie rechtliche und technische Gesichtspunkte erläutern und abwägen, Lösung auswählen sowie Auswahl begründen,f)auf der Grundlage entwickelter Lösungsmöglichkeiten Angebote und Kostenvoranschläge für die Hörsystemversorgung, den Gehörschutz sowie das Zubehör nach vorheriger Kostenermittlung erstellen und dabei unterschiedliche Leistungen der Kostenträger berücksichtigen sowieg)Abrechnungsbegründungen für Spezialanpassungen und Zusatzgeräte erstellen. Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Rohstoffen, Bauteilen, Werkzeugen, Geräten und Personal, auch unter Berücksichtigung einzusetzender Verfahren darstellen, erläutern und begründen, altersgerechte Lösungsmöglichkeiten unter Anwendung von audiologischen, anatomischen, physikalischen, chemischen, signalverarbeitungstheoretischen, pathologischen, akustischen, physio- und psychoakustischen, psychologischen, otoskopischen und medizinischen Kompetenzen entwickeln, objektive und erweiterte subjektive Messverfahren beurteilen, entsprechende Fertigungs- und Anpassverfahren auswählen, erläutern und bewerten, Sicherheits-, Gesundheits- und Haftungsrisiken bewerten und Konsequenzen ableiten, Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostengesichtspunkte sowie rechtliche und technische Gesichtspunkte erläutern und abwägen, Lösung auswählen sowie Auswahl begründen, auf der Grundlage entwickelter Lösungsmöglichkeiten Angebote und Kostenvoranschläge für die Hörsystemversorgung, den Gehörschutz sowie das Zubehör nach vorheriger Kostenermittlung erstellen und dabei unterschiedliche Leistungen der Kostenträger berücksichtigen sowie Abrechnungsbegründungen für Spezialanpassungen und Zusatzgeräte erstellen.
+a) Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, insbesondere unter Anwendung psychologischer, psychosozialer Kompetenzen,
+
+b) spezielle Wünsche und Bedürfnisse bei der Versorgung von Kindern und Jugendlichen analysieren,
+
+c) Kundenwünsche und -bedürfnisse bei der Versorgung von hörbeeinträchtigten Menschen mit differenzierten und postoperativen Versorgungsanforderungen analysieren,
+
+d) Plausibilitätsprüfung durchführen, hierbei insbesondere Unstimmigkeiten, wie fehlerhafte Vormessungen und Angaben der Kunden erkennen,
+
+e) Beurteilung des gesundheitlichen Gefährdungspotentials beim Kunden und Folgen aus dem Ergebnis ableiten,
+
+f) spezifische Anforderungen im pädakustischen Bereich beachten, pädaudiometrische Messungen durchführen und interpretieren sowie pädakustische Gesichtspunkte in der Anpassung von Hörsystemen anwenden und beurteilen,
+
+g) die gesetzlich Vertretungsberechtigten des zu versorgenden Kindes oder Jugendlichen beraten und auf weiterführende Rehabilitationsmaßnahmen hinweisen,
+
+h) medizinische und rechtliche Sonderfälle erkennen, entsprechende Maßnahmen ableiten,
+
+i) Voraussetzungen für die Anpassung, Nachsorge und Reparatur von Voll- und Teilimplantaten berücksichtigen,
+
+j) Kostenträger sowie vertragliche und rechtliche Rahmenbedingungen berücksichtigen,
+
+k) Ergebnisse dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten sowie
+
+2. Lösungsmöglichkeiten entwickeln, erläutern und begründen sowie Leistungen vereinbaren, auch unter Berücksichtigung der berufsbezogenen Rechtsvorschriften und technischen Normen sowie allgemein anerkannten Regeln der Technik, hierzu zählen insbesondere:
+
+a) Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Rohstoffen, Bauteilen, Werkzeugen, Geräten und Personal, auch unter Berücksichtigung einzusetzender Verfahren darstellen, erläutern und begründen,
+
+b) altersgerechte Lösungsmöglichkeiten unter Anwendung von audiologischen, anatomischen, physikalischen, chemischen, signalverarbeitungstheoretischen, pathologischen, akustischen, physio- und psychoakustischen, psychologischen, otoskopischen und medizinischen Kompetenzen entwickeln,
+
+c) objektive und erweiterte subjektive Messverfahren beurteilen, entsprechende Fertigungs- und Anpassverfahren auswählen, erläutern und bewerten,
+
+d) Sicherheits-, Gesundheits- und Haftungsrisiken bewerten und Konsequenzen ableiten,
+
+e) Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostengesichtspunkte sowie rechtliche und technische Gesichtspunkte erläutern und abwägen, Lösung auswählen sowie Auswahl begründen,
+
+f) auf der Grundlage entwickelter Lösungsmöglichkeiten Angebote und Kostenvoranschläge für die Hörsystemversorgung, den Gehörschutz sowie das Zubehör nach vorheriger Kostenermittlung erstellen und dabei unterschiedliche Leistungen der Kostenträger berücksichtigen sowie
+
+g) Abrechnungsbegründungen für Spezialanpassungen und Zusatzgeräte erstellen.
 
 > § 9 Abs. 2 Nr 1 Buchstabe f Kursivdruck: Auf Grund offensichtlicher Unrichtigkeit wurde das Wort "spezifischen" durch das Wort "spezifische" ersetzt
 
@@ -150,11 +267,61 @@ In den Teilen I und II der Meisterprüfung im Hörakustiker-Handwerk hat der Pr�
 
 (2) Das Handlungsfeld „Leistungen eines Betriebs im Hörakustiker-Handwerk erbringen, kontrollieren und übergeben“ besteht aus folgenden Qualifikationen:
 
-1. die Erstellung der Leistungen vorbereiten, hierzu zählen insbesondere: a)Methoden der Arbeitsplanung und -organisation erläutern, auswählen und Auswahl begründen sowie dabei unter Berücksichtigung einzusetzender Fertigungs-, Herstellungs- und Instandsetzungsverfahren den Einsatz von Personal, Material und Technik planen,b)mögliche Störungen bei der Leistungserbringung, auch in der interdisziplinären Zusammenarbeit bei der Versorgung der Kunden vorhersehen und Auswirkungen bewerten sowie Lösungen zu deren Vermeidung oder Behebung entwickeln,c)Handhabungshinweise und Produktinformationen für Material und Technik leistungsbezogen auswerten und erläutern, Methoden der Arbeitsplanung und -organisation erläutern, auswählen und Auswahl begründen sowie dabei unter Berücksichtigung einzusetzender Fertigungs-, Herstellungs- und Instandsetzungsverfahren den Einsatz von Personal, Material und Technik planen, mögliche Störungen bei der Leistungserbringung, auch in der interdisziplinären Zusammenarbeit bei der Versorgung der Kunden vorhersehen und Auswirkungen bewerten sowie Lösungen zu deren Vermeidung oder Behebung entwickeln, Handhabungshinweise und Produktinformationen für Material und Technik leistungsbezogen auswerten und erläutern,
+1. die Erstellung der Leistungen vorbereiten, hierzu zählen insbesondere:
 
-2. die Leistungen erbringen, hierzu zählen insbesondere: a)otoskopische Befunde bewerten,b)audiometrische und hördiagnostische Kenndaten und Hörprofile beurteilen sowie auf dieser Grundlage Hörsysteme beschreiben, auswählen und bewerten,c)Anamnese des Kunden aufnehmen und auswerten, Mess-, Anpass-, Fertigungs- und Montagetechniken, Rehabilitationsmaßnahmen sowie Herstellungsverfahren beschreiben und auswählen, Ergebnisse bewerten,d)Verfahren der bimodalen und elektroakustischen Stimulation sowie weitere Sonderversorgungsformen erläutern und bewerten,e)Tinnitustherapie, Hyperakusistherapie, Hörtraining und Audiotherapie beschreiben, auswählen und konkrete Maßnahmen einleiten,f)Art und Ausführung von Otoplastiken und Sonderotoplastiken beschreiben, auswählen und bewerten,g)Arten und Eigenschaften von zu bearbeitenden und zu verarbeitenden Materialien berücksichtigen,h)fortlaufende Qualitätskontrollen durchführen, Störungen analysieren und beseitigen, Ergebnisse daraus ableiten,i)Service-, Nachsorge- und Instandhaltungsmaßnahmen an Hörsystemen, Gehörschutz und Zubehör empfehlen und beschreiben,j)Lärmmessungen und Lärmanalysen beschreiben, auswählen und bewerten,k)Auswahl und Anpassung von individuellen Gehörschutzsystemen, auch als Teil der persönlichen Schutzausrüstung beschreiben,l)berufsbezogene Rechtsvorschriften, insbesondere des Medizinprodukterechts, und technische Normen sowie allgemein anerkannte Regeln der Technik beurteilen,m)Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern und umsetzen,n)Fehler und Mängel bei der Erstellung der Leistungen erläutern sowie Maßnahmen zur Beseitigung ableiten undo)audiologische, anatomische, pathologische, akustische, physio- und psychoakustische, psychologische, otoskopische und medizinische Befunde sowie physikalische, chemische, signalverarbeitungstheoretische Eigenschaften berücksichtigen und otoskopische Befunde bewerten, audiometrische und hördiagnostische Kenndaten und Hörprofile beurteilen sowie auf dieser Grundlage Hörsysteme beschreiben, auswählen und bewerten, Anamnese des Kunden aufnehmen und auswerten, Mess-, Anpass-, Fertigungs- und Montagetechniken, Rehabilitationsmaßnahmen sowie Herstellungsverfahren beschreiben und auswählen, Ergebnisse bewerten, Verfahren der bimodalen und elektroakustischen Stimulation sowie weitere Sonderversorgungsformen erläutern und bewerten, Tinnitustherapie, Hyperakusistherapie, Hörtraining und Audiotherapie beschreiben, auswählen und konkrete Maßnahmen einleiten, Art und Ausführung von Otoplastiken und Sonderotoplastiken beschreiben, auswählen und bewerten, Arten und Eigenschaften von zu bearbeitenden und zu verarbeitenden Materialien berücksichtigen, fortlaufende Qualitätskontrollen durchführen, Störungen analysieren und beseitigen, Ergebnisse daraus ableiten, Service-, Nachsorge- und Instandhaltungsmaßnahmen an Hörsystemen, Gehörschutz und Zubehör empfehlen und beschreiben, Lärmmessungen und Lärmanalysen beschreiben, auswählen und bewerten, Auswahl und Anpassung von individuellen Gehörschutzsystemen, auch als Teil der persönlichen Schutzausrüstung beschreiben, berufsbezogene Rechtsvorschriften, insbesondere des Medizinprodukterechts, und technische Normen sowie allgemein anerkannte Regeln der Technik beurteilen, Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern und umsetzen, Fehler und Mängel bei der Erstellung der Leistungen erläutern sowie Maßnahmen zur Beseitigung ableiten und audiologische, anatomische, pathologische, akustische, physio- und psychoakustische, psychologische, otoskopische und medizinische Befunde sowie physikalische, chemische, signalverarbeitungstheoretische Eigenschaften berücksichtigen und
+a) Methoden der Arbeitsplanung und -organisation erläutern, auswählen und Auswahl begründen sowie dabei unter Berücksichtigung einzusetzender Fertigungs-, Herstellungs- und Instandsetzungsverfahren den Einsatz von Personal, Material und Technik planen,
 
-3. die Leistungen kontrollieren, dokumentieren, übergeben und abrechnen, hierzu zählen insbesondere: a)Kriterien zur Erfassung und Validierung der erbrachten Leistungen erläutern,b)Leistungen dokumentieren und Ergebnisse beurteilen,c)Vorgehensweise zur Übergabe der Leistungen erläutern und den Kunden über Handhabung, Pflege, Wartung und Nachsorge informieren, den weiteren Versorgungsablauf und Serviceleistungen erläutern,d)Leistungen gegenüber dem Kunden oder dem Kostenträger abrechnen,e)auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten,f)Möglichkeiten des Aufbaus und Erhalts von Kundenzufriedenheit sowie der Kundenbindung erläutern und beurteilen sowieg)Lösungen für Reklamationen und Kundeneinwände unter Berücksichtigung rechtlicher Gesichtspunkte erarbeiten und erläutern. Kriterien zur Erfassung und Validierung der erbrachten Leistungen erläutern, Leistungen dokumentieren und Ergebnisse beurteilen, Vorgehensweise zur Übergabe der Leistungen erläutern und den Kunden über Handhabung, Pflege, Wartung und Nachsorge informieren, den weiteren Versorgungsablauf und Serviceleistungen erläutern, Leistungen gegenüber dem Kunden oder dem Kostenträger abrechnen, auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten, Möglichkeiten des Aufbaus und Erhalts von Kundenzufriedenheit sowie der Kundenbindung erläutern und beurteilen sowie Lösungen für Reklamationen und Kundeneinwände unter Berücksichtigung rechtlicher Gesichtspunkte erarbeiten und erläutern.
+b) mögliche Störungen bei der Leistungserbringung, auch in der interdisziplinären Zusammenarbeit bei der Versorgung der Kunden vorhersehen und Auswirkungen bewerten sowie Lösungen zu deren Vermeidung oder Behebung entwickeln,
+
+c) Handhabungshinweise und Produktinformationen für Material und Technik leistungsbezogen auswerten und erläutern,
+
+2. die Leistungen erbringen, hierzu zählen insbesondere:
+
+a) otoskopische Befunde bewerten,
+
+b) audiometrische und hördiagnostische Kenndaten und Hörprofile beurteilen sowie auf dieser Grundlage Hörsysteme beschreiben, auswählen und bewerten,
+
+c) Anamnese des Kunden aufnehmen und auswerten, Mess-, Anpass-, Fertigungs- und Montagetechniken, Rehabilitationsmaßnahmen sowie Herstellungsverfahren beschreiben und auswählen, Ergebnisse bewerten,
+
+d) Verfahren der bimodalen und elektroakustischen Stimulation sowie weitere Sonderversorgungsformen erläutern und bewerten,
+
+e) Tinnitustherapie, Hyperakusistherapie, Hörtraining und Audiotherapie beschreiben, auswählen und konkrete Maßnahmen einleiten,
+
+f) Art und Ausführung von Otoplastiken und Sonderotoplastiken beschreiben, auswählen und bewerten,
+
+g) Arten und Eigenschaften von zu bearbeitenden und zu verarbeitenden Materialien berücksichtigen,
+
+h) fortlaufende Qualitätskontrollen durchführen, Störungen analysieren und beseitigen, Ergebnisse daraus ableiten,
+
+i) Service-, Nachsorge- und Instandhaltungsmaßnahmen an Hörsystemen, Gehörschutz und Zubehör empfehlen und beschreiben,
+
+j) Lärmmessungen und Lärmanalysen beschreiben, auswählen und bewerten,
+
+k) Auswahl und Anpassung von individuellen Gehörschutzsystemen, auch als Teil der persönlichen Schutzausrüstung beschreiben,
+
+l) berufsbezogene Rechtsvorschriften, insbesondere des Medizinprodukterechts, und technische Normen sowie allgemein anerkannte Regeln der Technik beurteilen,
+
+m) Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern und umsetzen,
+
+n) Fehler und Mängel bei der Erstellung der Leistungen erläutern sowie Maßnahmen zur Beseitigung ableiten und
+
+o) audiologische, anatomische, pathologische, akustische, physio- und psychoakustische, psychologische, otoskopische und medizinische Befunde sowie physikalische, chemische, signalverarbeitungstheoretische Eigenschaften berücksichtigen und
+
+3. die Leistungen kontrollieren, dokumentieren, übergeben und abrechnen, hierzu zählen insbesondere:
+
+a) Kriterien zur Erfassung und Validierung der erbrachten Leistungen erläutern,
+
+b) Leistungen dokumentieren und Ergebnisse beurteilen,
+
+c) Vorgehensweise zur Übergabe der Leistungen erläutern und den Kunden über Handhabung, Pflege, Wartung und Nachsorge informieren, den weiteren Versorgungsablauf und Serviceleistungen erläutern,
+
+d) Leistungen gegenüber dem Kunden oder dem Kostenträger abrechnen,
+
+e) auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten,
+
+f) Möglichkeiten des Aufbaus und Erhalts von Kundenzufriedenheit sowie der Kundenbindung erläutern und beurteilen sowie
+
+g) Lösungen für Reklamationen und Kundeneinwände unter Berücksichtigung rechtlicher Gesichtspunkte erarbeiten und erläutern.
 
 ### § 11 — Handlungsfeld „Einen Betrieb im Hörakustiker-Handwerk führen und organisieren“
 
@@ -162,15 +329,77 @@ In den Teilen I und II der Meisterprüfung im Hörakustiker-Handwerk hat der Pr�
 
 (2) Das Handlungsfeld „Einen Betrieb im Hörakustiker-Handwerk führen und organisieren“ besteht aus folgenden Qualifikationen:
 
-1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen, hierzu zählen insbesondere: a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)Nachkalkulation durchführen und Konsequenzen daraus ableiten,c)betriebliche Kostenstrukturen überprüfen,d)betriebliche Kennzahlen ermitteln und vergleichen,e)Maßnahmen zur Effizienzsteigerung aus der Kostenanalyse ableiten,f)Personal-, Material- und Gerätekosten für standardisierte Leistungen kalkulieren,g)Preise für standardisierte Leistungen ermitteln und anpassen undh)Preise und Stundenverrechnungssätze für individuelle und dienstleistungsintensive Leistungen ermitteln, überprüfen und wenn notwendig anpassen, betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, Nachkalkulation durchführen und Konsequenzen daraus ableiten, betriebliche Kostenstrukturen überprüfen, betriebliche Kennzahlen ermitteln und vergleichen, Maßnahmen zur Effizienzsteigerung aus der Kostenanalyse ableiten, Personal-, Material- und Gerätekosten für standardisierte Leistungen kalkulieren, Preise für standardisierte Leistungen ermitteln und anpassen und Preise und Stundenverrechnungssätze für individuelle und dienstleistungsintensive Leistungen ermitteln, überprüfen und wenn notwendig anpassen,
+1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen, hierzu zählen insbesondere:
 
-2. Marketingmaßnahmen zur Kundengewinnung und -pflege erarbeiten, hierzu zählen insbesondere: a)Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,b)Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen unter Berücksichtigung wettbewerbsrechtlicher Vorschriften zur Kundengewinnung und -pflege entwickeln,c)ein Konzept entwickeln, insbesondere unter Berücksichtigung von Gesichtspunkten der Kundenberatung,d)Informationen über Produkte und das Leistungsspektrum des Betriebs erstellen sowiee)Vertriebswege, auch informations- und kommunikationsgestützt, ermitteln und unter Berücksichtigung der rechtlichen Rahmenbedingungen bewerten, Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen, Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen unter Berücksichtigung wettbewerbsrechtlicher Vorschriften zur Kundengewinnung und -pflege entwickeln, ein Konzept entwickeln, insbesondere unter Berücksichtigung von Gesichtspunkten der Kundenberatung, Informationen über Produkte und das Leistungsspektrum des Betriebs erstellen sowie Vertriebswege, auch informations- und kommunikationsgestützt, ermitteln und unter Berücksichtigung der rechtlichen Rahmenbedingungen bewerten,
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
 
-3. betriebliches Qualitätsmanagement entwickeln, hierzu zählen insbesondere: a)Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,b)Qualitätsmanagementsysteme unterscheiden und beurteilen,c)Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen,d)Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten,e)Verfahren zur Überwachung von Messmitteln beschreiben undf)Maßnahmen zur Rückverfolgbarkeit von abgegebenen Medizinprodukten erläutern, Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen, Qualitätsmanagementsysteme unterscheiden und beurteilen, Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen, Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten, Verfahren zur Überwachung von Messmitteln beschreiben und Maßnahmen zur Rückverfolgbarkeit von abgegebenen Medizinprodukten erläutern,
+b) Nachkalkulation durchführen und Konsequenzen daraus ableiten,
 
-4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen, hierzu zählen insbesondere: a)Einsatz von Personal disponieren und dabei die Vorschriften des Arbeits-, Handwerks- und Sozialrechts berücksichtigen,b)Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,c)Methoden zur Anleitung von Personal erläutern,d)Qualifikationsbedarfe ermitteln,e)Maßnahmen zur fortlaufenden Qualifizierung planen undf)Maßnahmen zur Mitarbeiterbindung beschreiben und Einsatz von Personal disponieren und dabei die Vorschriften des Arbeits-, Handwerks- und Sozialrechts berücksichtigen, Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren, Methoden zur Anleitung von Personal erläutern, Qualifikationsbedarfe ermitteln, Maßnahmen zur fortlaufenden Qualifizierung planen und Maßnahmen zur Mitarbeiterbindung beschreiben und
+c) betriebliche Kostenstrukturen überprüfen,
 
-5. Betriebs- und Lagerausstattung sowie Abläufe planen, hierzu zählen insbesondere: a)Durchführung der rechtlich vorgeschriebenen Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten,b)Ausstattung des Betriebs, insbesondere unter Berücksichtigung der Vorschriften der betrieblichen Bedarfe des Gewerbes, des Arbeitsschutzes, sowie unter sowohl ökologischer, ökonomischer, sozialer als auch logistischer Gesichtspunkte planen und begründen,c)Maßnahmen zur Unfallverhütung und zum Arbeitsschutz, insbesondere unter Berücksichtigung sowohl ökologischer, ökonomischer als auch sozialer Gesichtspunkte, planen und begründen,d)Instandhaltung und Überwachung von Werkzeugen, Geräten, Materialien und Prüfmitteln planen,e)Betriebsabläufe planen und verbessern, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material und Technik undf)Verfahren zur regelmäßigen Prüfung von Betriebsabläufen auf Konformität mit rechtlichen Rahmenbedingungen und allgemeinen technischen Regeln beschreiben. Durchführung der rechtlich vorgeschriebenen Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten, Ausstattung des Betriebs, insbesondere unter Berücksichtigung der Vorschriften der betrieblichen Bedarfe des Gewerbes, des Arbeitsschutzes, sowie unter sowohl ökologischer, ökonomischer, sozialer als auch logistischer Gesichtspunkte planen und begründen, Maßnahmen zur Unfallverhütung und zum Arbeitsschutz, insbesondere unter Berücksichtigung sowohl ökologischer, ökonomischer als auch sozialer Gesichtspunkte, planen und begründen, Instandhaltung und Überwachung von Werkzeugen, Geräten, Materialien und Prüfmitteln planen, Betriebsabläufe planen und verbessern, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material und Technik und Verfahren zur regelmäßigen Prüfung von Betriebsabläufen auf Konformität mit rechtlichen Rahmenbedingungen und allgemeinen technischen Regeln beschreiben.
+d) betriebliche Kennzahlen ermitteln und vergleichen,
+
+e) Maßnahmen zur Effizienzsteigerung aus der Kostenanalyse ableiten,
+
+f) Personal-, Material- und Gerätekosten für standardisierte Leistungen kalkulieren,
+
+g) Preise für standardisierte Leistungen ermitteln und anpassen und
+
+h) Preise und Stundenverrechnungssätze für individuelle und dienstleistungsintensive Leistungen ermitteln, überprüfen und wenn notwendig anpassen,
+
+2. Marketingmaßnahmen zur Kundengewinnung und -pflege erarbeiten, hierzu zählen insbesondere:
+
+a) Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,
+
+b) Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen unter Berücksichtigung wettbewerbsrechtlicher Vorschriften zur Kundengewinnung und -pflege entwickeln,
+
+c) ein Konzept entwickeln, insbesondere unter Berücksichtigung von Gesichtspunkten der Kundenberatung,
+
+d) Informationen über Produkte und das Leistungsspektrum des Betriebs erstellen sowie
+
+e) Vertriebswege, auch informations- und kommunikationsgestützt, ermitteln und unter Berücksichtigung der rechtlichen Rahmenbedingungen bewerten,
+
+3. betriebliches Qualitätsmanagement entwickeln, hierzu zählen insbesondere:
+
+a) Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,
+
+b) Qualitätsmanagementsysteme unterscheiden und beurteilen,
+
+c) Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen,
+
+d) Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten,
+
+e) Verfahren zur Überwachung von Messmitteln beschreiben und
+
+f) Maßnahmen zur Rückverfolgbarkeit von abgegebenen Medizinprodukten erläutern,
+
+4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen, hierzu zählen insbesondere:
+
+a) Einsatz von Personal disponieren und dabei die Vorschriften des Arbeits-, Handwerks- und Sozialrechts berücksichtigen,
+
+b) Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,
+
+c) Methoden zur Anleitung von Personal erläutern,
+
+d) Qualifikationsbedarfe ermitteln,
+
+e) Maßnahmen zur fortlaufenden Qualifizierung planen und
+
+f) Maßnahmen zur Mitarbeiterbindung beschreiben und
+
+5. Betriebs- und Lagerausstattung sowie Abläufe planen, hierzu zählen insbesondere:
+
+a) Durchführung der rechtlich vorgeschriebenen Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten,
+
+b) Ausstattung des Betriebs, insbesondere unter Berücksichtigung der Vorschriften der betrieblichen Bedarfe des Gewerbes, des Arbeitsschutzes, sowie unter sowohl ökologischer, ökonomischer, sozialer als auch logistischer Gesichtspunkte planen und begründen,
+
+c) Maßnahmen zur Unfallverhütung und zum Arbeitsschutz, insbesondere unter Berücksichtigung sowohl ökologischer, ökonomischer als auch sozialer Gesichtspunkte, planen und begründen,
+
+d) Instandhaltung und Überwachung von Werkzeugen, Geräten, Materialien und Prüfmitteln planen,
+
+e) Betriebsabläufe planen und verbessern, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material und Technik und
+
+f) Verfahren zur regelmäßigen Prüfung von Betriebsabläufen auf Konformität mit rechtlichen Rahmenbedingungen und allgemeinen technischen Regeln beschreiben.
 
 ### § 12 — Gewichtung, Bestehen der Prüfung in Teil II
 

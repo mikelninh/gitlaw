@@ -2,15 +2,58 @@
 
 **Abkürzung:** GGArt91cVtr
 **Ausfertigungsdatum:** 2009-11-20
-**Stand:** Neugefasst durch Bek. v. 13.12.2019 I 2852
+**Stand:** Geändert durch Vertrag v. 31.12.2023; 2024 I Nr. 326 iVm Art. 1 G v. 23.10.2024 I Nr. 326
+**Hinweis:** Neugefasst durch Bek. v. 13.12.2019 I 2852; Der Vertrag tritt nach seinem § 7 Abs. 1 iVm Art. 2 Abs. 2 Satz 1 G v. 27.5.2010 I 662 nach Maßgaben mWv 1.4.2010 in Kraft
 
 ---
 
 ### Inhaltsübersicht
 
+### Präambel
+
 Präambel
 
-### Präambel
+Das Land Baden-Württemberg,
+
+der Freistaat Bayern,
+
+das Land Berlin,
+
+das Land Brandenburg,
+
+die Freie Hansestadt Bremen,
+
+die Freie und Hansestadt Hamburg,
+
+das Land Hessen,
+
+das Land Mecklenburg-Vorpommern,
+
+das Land Niedersachsen,
+
+das Land Nordrhein-Westfalen,
+
+das Land Rheinland-Pfalz,
+
+das Saarland,
+
+der Freistaat Sachsen,
+
+das Land Sachsen-Anhalt,
+
+das Land Schleswig-Holstein und
+
+der Freistaat Thüringen
+
+sowie die Bundesrepublik Deutschland (im Weiteren „der Bund“ genannt) (im Folgenden „Vertragspartner“) sehen übereinstimmend die wachsenden Herausforderungen als Folge der Entwicklungen in der Informationstechnik. Der reibungslose und sichere Betrieb informationstechnischer Systeme stellt eine wesentliche Anforderung an die Aufrechterhaltung geordneter Abläufe in den Verwaltungen der Vertragspartner dar. Der Bund und die Länder haben mit der Erarbeitung des im Anhang zu diesem Vertrag wiedergegebenen „Gemeinsamen Grundverständnis der technischen und organisatorischen Ausgestaltung der Bund-Länder-Zusammenarbeit bei dem Verbindungsnetz und der IT-Steuerung“ die Grundlage für ein neues System der Bund-Länder-IT-Koordinierung erarbeitet und in die Beratungen der Kommission zur Modernisierung der Bund-Länder-Finanzbeziehungen (Föderalismuskommission II) eingebracht (Arbeitsunterlage AG 3 – 08). Hieraus hat die Föderalismuskommission II mit Artikel 91c des Grundgesetzes eine Grundlage für die IT-Koordinierung von Bund und Ländern entwickelt und beschlossen. Die Vertragspartner treffen daher auf der Grundlage des Artikel 91c des Grundgesetzes
+
+– zur Einrichtung und Regelung der Arbeitsweise eines IT-Planungsrats als Steuerungsgremium der allgemeinen IT-Kooperation nach Artikel 91c Absatz 1 und 2 des Grundgesetzes,
+
+– zu Planung, Errichtung, Betrieb und Weiterentwicklung von informationstechnischen Infrastrukturen, insbesondere auch zur Verbindung der informationstechnischen Netze von Bund und Ländern nach Maßgabe des gemäß Artikel 91c des Grundgesetzes erlassenen Bundesgesetzes, sowie
+
+– zum Verfahren nach Artikel 91c Absatz 2 des Grundgesetzes zur Festlegung von IT-Standards und IT-Sicherheitsanforderungen, soweit dies der zur Erfüllung ihrer Aufgaben notwendige Datenaustausch erfordert,
+
+folgende Vereinbarung:
 
 ## Abschnitt I: Der IT-Planungsrat
 
@@ -28,11 +71,15 @@ Präambel
 
 5. übernimmt die in § 3 genannten Aufgaben für das Verbindungsnetz nach Maßgabe des dort angeführten Gesetzes.
 
+Der IT-Planungsrat berichtet grundsätzlich an die Konferenz des Chefs des Bundeskanzleramtes mit den Chefs der Staats- und Senatskanzleien. Er vereint die bisherigen Gremien und Untergremien der gemeinsamen IT-Steuerung. Der IT-Planungsrat bedient sich zu seiner Unterstützung nach Maßgabe der §§ 5 bis 10 einer gemeinsamen Einrichtung.
+
 (2) Dem IT-Planungsrat gehören als Mitglieder an:
 
 1. der Beauftragte der Bundesregierung für Informationstechnik,
 
 2. jeweils ein für Informationstechnik zuständiger Vertreter jedes Landes.
+
+Der Bund und die Länder stellen sicher, dass ihre Vertreter über die erforderliche Entscheidungskompetenz verfügen. Drei Vertreter der Gemeinden und Gemeindeverbände, die von den kommunalen Spitzenverbänden auf Bundesebene entsandt werden, sowie der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit können an den Sitzungen des IT-Planungsrats beratend teilnehmen.
 
 (3) Den Vorsitz im IT-Planungsrat übernehmen im jährlichen Wechsel der Bund und die Länder. Die Länder regeln die Reihenfolge ihres Vorsitzes untereinander.
 
@@ -148,7 +195,23 @@ Ein Insolvenzverfahren über das Vermögen der gemeinsamen Anstalt ist unzuläss
 
 A. Verbindungsnetz
 
-1. Bund und Länder tragen gemeinsam die Verantwortung für ein künftiges Verbindungsnetz.a)Gemeinsam werden festgelegt: –die Anforderungen (z. B. hinsichtlich Datenschutz, Sicherheit), die vom Verbindungsnetz zu erfüllen sind,–die anzubietenden Anschlussklassen (inklusive beispielsweise Bandbreiten, Verfügbarkeiten),–das Minimum anzubietender Dienste,–die Anschlussbedingungen,–die Kostenhöhe und -verteilung,–das Verfahren bei Eilentscheidungen.b)In diesem Rahmen betreibt der Bund das Verbindungsnetz und setzt dabei die gemeinsamen Festlegungen um. Gemeinsam werden festgelegt: –die Anforderungen (z. B. hinsichtlich Datenschutz, Sicherheit), die vom Verbindungsnetz zu erfüllen sind,–die anzubietenden Anschlussklassen (inklusive beispielsweise Bandbreiten, Verfügbarkeiten),–das Minimum anzubietender Dienste,–die Anschlussbedingungen,–die Kostenhöhe und -verteilung,–das Verfahren bei Eilentscheidungen. die Anforderungen (z. B. hinsichtlich Datenschutz, Sicherheit), die vom Verbindungsnetz zu erfüllen sind, die anzubietenden Anschlussklassen (inklusive beispielsweise Bandbreiten, Verfügbarkeiten), das Minimum anzubietender Dienste, die Anschlussbedingungen, die Kostenhöhe und -verteilung, das Verfahren bei Eilentscheidungen. In diesem Rahmen betreibt der Bund das Verbindungsnetz und setzt dabei die gemeinsamen Festlegungen um.
+1. Bund und Länder tragen gemeinsam die Verantwortung für ein künftiges Verbindungsnetz.
+
+a) Gemeinsam werden festgelegt:
+
+– die Anforderungen (z. B. hinsichtlich Datenschutz, Sicherheit), die vom Verbindungsnetz zu erfüllen sind,
+
+– die anzubietenden Anschlussklassen (inklusive beispielsweise Bandbreiten, Verfügbarkeiten),
+
+– das Minimum anzubietender Dienste,
+
+– die Anschlussbedingungen,
+
+– die Kostenhöhe und -verteilung,
+
+– das Verfahren bei Eilentscheidungen.
+
+b) In diesem Rahmen betreibt der Bund das Verbindungsnetz und setzt dabei die gemeinsamen Festlegungen um.
 
 2. Die Länder haben gemeinsam mit dem Bund den DOI-Netz e. V. gegründet. Von diesem wird gegenwärtig ein Verbindungsnetz vergeben. Diese Lösung soll zum nächstmöglichen Zeitpunkt in die neuen Strukturen überführt werden.
 
@@ -174,12 +237,30 @@ B. IT-Steuerung
 
 4. Die bisherige Geschäftsstelle Deutschland-Online im Bundesministerium des Innern wird Geschäftsstelle des IT-Planungsrates. Die Finanzierung der Geschäftsstelle übernimmt zur Hälfte der Bund, zur Hälfte übernehmen sie die Länder nach dem Königsteiner Schlüssel.
 
-5. Der IT-Planungsrat hat folgende Aufgaben: a)Koordinierung der Zusammenarbeit von Bund und Ländern in Fragen der Informationstechnik,b)Beschlussfassung über fachunabhängige oder fachübergreifende IT-Interoperabilitäts- und IT-Sicherheitsstandards,c)Steuerung von E-Government-Projekten, die dem IT-Planungsrat von der Konferenz der Regierungschefs von Bund und Ländern zugewiesen werden,d)Planung und Weiterentwicklung des Verbindungsnetzes inklusive gemeinsamer Festlegung gemäß Ziffer A. 1 a) und Überwachung der Umsetzung der gemeinsamen Festlegungen,e)Einsetzen eines Arbeitsgremiums zur Befassung mit Vergabeunterlagen (Einzelheiten unter A. 6) und grundsätzlicher Steuerung (A. 9). Koordinierung der Zusammenarbeit von Bund und Ländern in Fragen der Informationstechnik, Beschlussfassung über fachunabhängige oder fachübergreifende IT-Interoperabilitäts- und IT-Sicherheitsstandards, Steuerung von E-Government-Projekten, die dem IT-Planungsrat von der Konferenz der Regierungschefs von Bund und Ländern zugewiesen werden, Planung und Weiterentwicklung des Verbindungsnetzes inklusive gemeinsamer Festlegung gemäß Ziffer A. 1 a) und Überwachung der Umsetzung der gemeinsamen Festlegungen, Einsetzen eines Arbeitsgremiums zur Befassung mit Vergabeunterlagen (Einzelheiten unter A. 6) und grundsätzlicher Steuerung (A. 9).
+5. Der IT-Planungsrat hat folgende Aufgaben:
 
-6. IT-Interoperabilitäts- und IT-Sicherheitsstandards –werden vom IT-Planungsrat mit einfacher Mehrheit als Empfehlung für die öffentliche Verwaltung beschlossen;–werden vom IT-Planungsrat mit noch auszugestaltender, qualifizierter Mehrheit beschlossen, soweit sie zum bund-länderübergreifenden Datenaustausch oder zur Vereinheitlichung des Datenaustausches der öffentlichen Verwaltung mit Bürgern und Wirtschaft erforderlich sind; sie entfalten Bindungswirkung, welche vom Bund und von den Ländern innerhalb von jeweils vom IT-Planungsrat festzusetzenden Fristen in ihren jeweiligen Verwaltungsräumen umgesetzt wird. werden vom IT-Planungsrat mit einfacher Mehrheit als Empfehlung für die öffentliche Verwaltung beschlossen; werden vom IT-Planungsrat mit noch auszugestaltender, qualifizierter Mehrheit beschlossen, soweit sie zum bund-länderübergreifenden Datenaustausch oder zur Vereinheitlichung des Datenaustausches der öffentlichen Verwaltung mit Bürgern und Wirtschaft erforderlich sind; sie entfalten Bindungswirkung, welche vom Bund und von den Ländern innerhalb von jeweils vom IT-Planungsrat festzusetzenden Fristen in ihren jeweiligen Verwaltungsräumen umgesetzt wird.
+a) Koordinierung der Zusammenarbeit von Bund und Ländern in Fragen der Informationstechnik,
+
+b) Beschlussfassung über fachunabhängige oder fachübergreifende IT-Interoperabilitäts- und IT-Sicherheitsstandards,
+
+c) Steuerung von E-Government-Projekten, die dem IT-Planungsrat von der Konferenz der Regierungschefs von Bund und Ländern zugewiesen werden,
+
+d) Planung und Weiterentwicklung des Verbindungsnetzes inklusive gemeinsamer Festlegung gemäß Ziffer A. 1 a) und Überwachung der Umsetzung der gemeinsamen Festlegungen,
+
+e) Einsetzen eines Arbeitsgremiums zur Befassung mit Vergabeunterlagen (Einzelheiten unter A. 6) und grundsätzlicher Steuerung (A. 9).
+
+6. IT-Interoperabilitäts- und IT-Sicherheitsstandards
+
+– werden vom IT-Planungsrat mit einfacher Mehrheit als Empfehlung für die öffentliche Verwaltung beschlossen;
+
+– werden vom IT-Planungsrat mit noch auszugestaltender, qualifizierter Mehrheit beschlossen, soweit sie zum bund-länderübergreifenden Datenaustausch oder zur Vereinheitlichung des Datenaustausches der öffentlichen Verwaltung mit Bürgern und Wirtschaft erforderlich sind; sie entfalten Bindungswirkung, welche vom Bund und von den Ländern innerhalb von jeweils vom IT-Planungsrat festzusetzenden Fristen in ihren jeweiligen Verwaltungsräumen umgesetzt wird.
 
 7. Der IT-Planungsrat beteiligt die jeweilige Fachministerkonferenz, soweit deren Fachplanungen betroffen sind.
 
 8. Vor der Beschlussfassung im IT-Planungsrat stimmen die Vertreter von Bund und Ländern die zu fassenden Beschlüsse innerhalb ihrer Regierung ab bzw. führen – soweit erforderlich – eine Befassung des jeweiligen Kabinetts herbei.
 
 9. Vor einer Beschlussfassung über verbindliche Standards wird grundsätzlich der Bedarf für einen solchen Beschluss sowie die IT-fachliche Qualität und Widerspruchsfreiheit des vorgesehenen Standards durch eine vom IT-Planungsrat bestimmte unabhängige Einrichtung geprüft, diese kann in ihre Prüfung Wirtschaft und Wissenschaft einbeziehen. Der IT-Planungsrat entscheidet unter Einbeziehung der Ergebnisse der Prüfung; er ist dabei nicht an die Ergebnisse der Prüfung gebunden.
+
+„Leseräume“ stellen angesichts der Zahl der Beteiligten sicher, dass die vertraulichen Dokumente nicht vor der Veröffentlichung bekannt werden und so das Vergabeverfahren gefährden.
+
+Das Antragsrecht zur Durchführung dieses Verfahrens haben der Bund oder drei Länder.

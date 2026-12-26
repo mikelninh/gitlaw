@@ -2,7 +2,7 @@
 
 **Abkürzung:** FABaumPflPrV
 **Ausfertigungsdatum:** 2020-12-02
-**Stand:** Ersetzt V 806-21-7-39 v. 29.6.1993 I 1114 (FAgrPrV)
+**Hinweis:** Ersetzt V 806-21-7-39 v. 29.6.1993 I 1114 (FAgrPrV)
 
 ---
 
@@ -30,13 +30,93 @@ Auf Grund des § 53 Absatz 1 in Verbindung mit Absatz 2 und Absatz 3 Nummer 1 un
 
 3. Personal und Qualifizierung
 
+nach Absatz 2 Nummer 1 bis 3 jeweils zugeordneten Fach- und Führungsfunktionen in unterschiedlich strukturierten Unternehmen, in Behörden und in Einrichtungen des Naturschutzes und der Landschaftspflege zu übernehmen, in denen zu verantwortende Leitungsprozesse eigenständig gesteuert werden, eigenständig ausgeführt werden und dafür Mitarbeiter und Mitarbeiterinnen geführt werden. Der Fachagrarwirt oder die Fachagrarwirtin soll auch die in Satz 1 bezeichneten Unternehmen, Behörden und Einrichtungen oder Teile von ihnen eigenverantwortlich führen können sowie auf sich verändernde Anforderungen und Rahmenbedingungen reagieren können.
+
 (2) Die Qualifizierungsbereiche umfassen jeweils folgende Fach- und Führungsfunktionen:
 
-1. Baumpflege: a)Bäume botanisch sowie hinsichtlich ihres Alters und ihrer Entwicklung erfassen und ihren Zustand einschließlich des Umfeldes unter Berücksichtigung der Verkehrssicherheit beurteilen und dokumentieren,b)Schaderreger, Krankheiten, Schäden und deren Ursachen analysieren, bewerten und dokumentieren,c)natur- und artenschutzrechtliche sowie planungsrechtliche Aspekte prüfen und beurteilen,d)Sachwerte von Bäumen ermitteln,e)Bäume und Pflanzen des Baumumfeldes unter Berücksichtigung der Standort- und Pflegeansprüche, der Funktionen sowie der klimatischen Anforderungen verwenden,f)baumpflegerische Maßnahmen unter Berücksichtigung der Nachhaltigkeit und der anerkannten Regeln der Technik und des Umweltrechts, insbesondere des Natur- und Artenschutzes, planen, umsetzen und bewerten,g)Maßnahmen des Arbeits- und Gesundheitsschutzes und der Verkehrssicherheit von Baustellen vorbereiten und durchführen,h)Pflanzungen beurteilen und Maßnahmen zur Baumumfeldverbesserung planen, umsetzen und bewerten,i)betriebliche Qualitätsstandards umsetzen,j)Möglichkeiten der Digitalisierung in betrieblichen Abläufen nutzen,k)Produkte und Dienstleistungen kalkulieren und vermarkten,l)Auftraggeber informieren und beraten sowiem)Öffentlichkeitsarbeit im Zusammenhang mit baumpflegerischen Vorhaben und Maßnahmen planen und durchführen; Bäume botanisch sowie hinsichtlich ihres Alters und ihrer Entwicklung erfassen und ihren Zustand einschließlich des Umfeldes unter Berücksichtigung der Verkehrssicherheit beurteilen und dokumentieren, Schaderreger, Krankheiten, Schäden und deren Ursachen analysieren, bewerten und dokumentieren, natur- und artenschutzrechtliche sowie planungsrechtliche Aspekte prüfen und beurteilen, Sachwerte von Bäumen ermitteln, Bäume und Pflanzen des Baumumfeldes unter Berücksichtigung der Standort- und Pflegeansprüche, der Funktionen sowie der klimatischen Anforderungen verwenden, baumpflegerische Maßnahmen unter Berücksichtigung der Nachhaltigkeit und der anerkannten Regeln der Technik und des Umweltrechts, insbesondere des Natur- und Artenschutzes, planen, umsetzen und bewerten, Maßnahmen des Arbeits- und Gesundheitsschutzes und der Verkehrssicherheit von Baustellen vorbereiten und durchführen, Pflanzungen beurteilen und Maßnahmen zur Baumumfeldverbesserung planen, umsetzen und bewerten, betriebliche Qualitätsstandards umsetzen, Möglichkeiten der Digitalisierung in betrieblichen Abläufen nutzen, Produkte und Dienstleistungen kalkulieren und vermarkten, Auftraggeber informieren und beraten sowie Öffentlichkeitsarbeit im Zusammenhang mit baumpflegerischen Vorhaben und Maßnahmen planen und durchführen;
+1. Baumpflege:
 
-2. Betriebswirtschaft: a)Einordnen und Beurteilen der Rahmenbedingungen und Strukturen von Unternehmen sowie von Behörden und Einrichtungen des Naturschutzes und der Landschaftspflege, die baumpflegerische Arbeiten durchführen, vergeben und überwachen,b)Märkte beobachten, bewerten und erschließen,c)Unternehmensziele formulieren,d)Marketingkonzepte entwickeln und umsetzen,e)Maßnahmen des Qualitätsmanagements planen und umsetzen,f)Betriebs- und Arbeitsorganisation planen, bewerten und fortschreiben,g)Möglichkeiten der Digitalisierung betriebswirtschaftlicher Prozesse prüfen und umsetzen,h)Vorschriften zum Datenschutz und zur Datensicherheit anwenden,i)betriebswirtschaftliche Kalkulationen durchführen,j)Betriebsergebnisse erfassen, analysieren und bewerten,k)Betriebsentwicklung, Investitionen, Finanzierung und Liquidität planen,l)Steuerarten und Steuerverfahren unterscheiden, steuerliche Buchführung anwenden,m)Ausschreibungs- und Vergabearten unterscheiden, Ausschreibungen und Angebote erstellen und prüfen,n)Verträge unter Beachtung des Vertrags- und Haftungsrechts abschließen sowieo)Abnahme von Dienstleistungen durchführen und Mängelansprüche abwickeln; Einordnen und Beurteilen der Rahmenbedingungen und Strukturen von Unternehmen sowie von Behörden und Einrichtungen des Naturschutzes und der Landschaftspflege, die baumpflegerische Arbeiten durchführen, vergeben und überwachen, Märkte beobachten, bewerten und erschließen, Unternehmensziele formulieren, Marketingkonzepte entwickeln und umsetzen, Maßnahmen des Qualitätsmanagements planen und umsetzen, Betriebs- und Arbeitsorganisation planen, bewerten und fortschreiben, Möglichkeiten der Digitalisierung betriebswirtschaftlicher Prozesse prüfen und umsetzen, Vorschriften zum Datenschutz und zur Datensicherheit anwenden, betriebswirtschaftliche Kalkulationen durchführen, Betriebsergebnisse erfassen, analysieren und bewerten, Betriebsentwicklung, Investitionen, Finanzierung und Liquidität planen, Steuerarten und Steuerverfahren unterscheiden, steuerliche Buchführung anwenden, Ausschreibungs- und Vergabearten unterscheiden, Ausschreibungen und Angebote erstellen und prüfen, Verträge unter Beachtung des Vertrags- und Haftungsrechts abschließen sowie Abnahme von Dienstleistungen durchführen und Mängelansprüche abwickeln;
+a) Bäume botanisch sowie hinsichtlich ihres Alters und ihrer Entwicklung erfassen und ihren Zustand einschließlich des Umfeldes unter Berücksichtigung der Verkehrssicherheit beurteilen und dokumentieren,
 
-3. Personal und Qualifizierung: a)Vorgaben des Arbeitsrechts, insbesondere des Tarifrechts, und des Sozialrechts umsetzen,b)Konzepte der Mitarbeiterführung und der Personalplanung anwenden sowie Führungsverhalten reflektieren,c)Mitarbeiter und Mitarbeiterinnen auswählen, einstellen und einarbeiten,d)Eignung, Leistungsfähigkeit und Qualifikation von Mitarbeitern und Mitarbeiterinnen beurteilen und diese entsprechend einsetzen,e)Mitarbeiter und Mitarbeiterinnen anleiten und motivieren,f)Teamarbeit unterstützen und fördern,g)Leistungen und Verhalten von Mitarbeitern und Mitarbeiterinnen feststellen und beurteilen,h)Mitarbeitergespräche führen und den Mitarbeitern und Mitarbeiterinnen Entwicklungsmöglichkeiten aufzeigen,i)Mitarbeiter und Mitarbeiterinnen qualifizieren und fördern,j)Konflikte erkennen und gezielt lösen sowiek)Konzepte und Maßnahmen zur Arbeitssicherheit und zum Gesundheitsschutz in Abstimmung mit den hierfür zuständigen Stellen planen und umsetzen. Vorgaben des Arbeitsrechts, insbesondere des Tarifrechts, und des Sozialrechts umsetzen, Konzepte der Mitarbeiterführung und der Personalplanung anwenden sowie Führungsverhalten reflektieren, Mitarbeiter und Mitarbeiterinnen auswählen, einstellen und einarbeiten, Eignung, Leistungsfähigkeit und Qualifikation von Mitarbeitern und Mitarbeiterinnen beurteilen und diese entsprechend einsetzen, Mitarbeiter und Mitarbeiterinnen anleiten und motivieren, Teamarbeit unterstützen und fördern, Leistungen und Verhalten von Mitarbeitern und Mitarbeiterinnen feststellen und beurteilen, Mitarbeitergespräche führen und den Mitarbeitern und Mitarbeiterinnen Entwicklungsmöglichkeiten aufzeigen, Mitarbeiter und Mitarbeiterinnen qualifizieren und fördern, Konflikte erkennen und gezielt lösen sowie Konzepte und Maßnahmen zur Arbeitssicherheit und zum Gesundheitsschutz in Abstimmung mit den hierfür zuständigen Stellen planen und umsetzen.
+b) Schaderreger, Krankheiten, Schäden und deren Ursachen analysieren, bewerten und dokumentieren,
+
+c) natur- und artenschutzrechtliche sowie planungsrechtliche Aspekte prüfen und beurteilen,
+
+d) Sachwerte von Bäumen ermitteln,
+
+e) Bäume und Pflanzen des Baumumfeldes unter Berücksichtigung der Standort- und Pflegeansprüche, der Funktionen sowie der klimatischen Anforderungen verwenden,
+
+f) baumpflegerische Maßnahmen unter Berücksichtigung der Nachhaltigkeit und der anerkannten Regeln der Technik und des Umweltrechts, insbesondere des Natur- und Artenschutzes, planen, umsetzen und bewerten,
+
+g) Maßnahmen des Arbeits- und Gesundheitsschutzes und der Verkehrssicherheit von Baustellen vorbereiten und durchführen,
+
+h) Pflanzungen beurteilen und Maßnahmen zur Baumumfeldverbesserung planen, umsetzen und bewerten,
+
+i) betriebliche Qualitätsstandards umsetzen,
+
+j) Möglichkeiten der Digitalisierung in betrieblichen Abläufen nutzen,
+
+k) Produkte und Dienstleistungen kalkulieren und vermarkten,
+
+l) Auftraggeber informieren und beraten sowie
+
+m) Öffentlichkeitsarbeit im Zusammenhang mit baumpflegerischen Vorhaben und Maßnahmen planen und durchführen;
+
+2. Betriebswirtschaft:
+
+a) Einordnen und Beurteilen der Rahmenbedingungen und Strukturen von Unternehmen sowie von Behörden und Einrichtungen des Naturschutzes und der Landschaftspflege, die baumpflegerische Arbeiten durchführen, vergeben und überwachen,
+
+b) Märkte beobachten, bewerten und erschließen,
+
+c) Unternehmensziele formulieren,
+
+d) Marketingkonzepte entwickeln und umsetzen,
+
+e) Maßnahmen des Qualitätsmanagements planen und umsetzen,
+
+f) Betriebs- und Arbeitsorganisation planen, bewerten und fortschreiben,
+
+g) Möglichkeiten der Digitalisierung betriebswirtschaftlicher Prozesse prüfen und umsetzen,
+
+h) Vorschriften zum Datenschutz und zur Datensicherheit anwenden,
+
+i) betriebswirtschaftliche Kalkulationen durchführen,
+
+j) Betriebsergebnisse erfassen, analysieren und bewerten,
+
+k) Betriebsentwicklung, Investitionen, Finanzierung und Liquidität planen,
+
+l) Steuerarten und Steuerverfahren unterscheiden, steuerliche Buchführung anwenden,
+
+m) Ausschreibungs- und Vergabearten unterscheiden, Ausschreibungen und Angebote erstellen und prüfen,
+
+n) Verträge unter Beachtung des Vertrags- und Haftungsrechts abschließen sowie
+
+o) Abnahme von Dienstleistungen durchführen und Mängelansprüche abwickeln;
+
+3. Personal und Qualifizierung:
+
+a) Vorgaben des Arbeitsrechts, insbesondere des Tarifrechts, und des Sozialrechts umsetzen,
+
+b) Konzepte der Mitarbeiterführung und der Personalplanung anwenden sowie Führungsverhalten reflektieren,
+
+c) Mitarbeiter und Mitarbeiterinnen auswählen, einstellen und einarbeiten,
+
+d) Eignung, Leistungsfähigkeit und Qualifikation von Mitarbeitern und Mitarbeiterinnen beurteilen und diese entsprechend einsetzen,
+
+e) Mitarbeiter und Mitarbeiterinnen anleiten und motivieren,
+
+f) Teamarbeit unterstützen und fördern,
+
+g) Leistungen und Verhalten von Mitarbeitern und Mitarbeiterinnen feststellen und beurteilen,
+
+h) Mitarbeitergespräche führen und den Mitarbeitern und Mitarbeiterinnen Entwicklungsmöglichkeiten aufzeigen,
+
+i) Mitarbeiter und Mitarbeiterinnen qualifizieren und fördern,
+
+j) Konflikte erkennen und gezielt lösen sowie
+
+k) Konzepte und Maßnahmen zur Arbeitssicherheit und zum Gesundheitsschutz in Abstimmung mit den hierfür zuständigen Stellen planen und umsetzen.
 
 (3) Für den Erwerb der in Absatz 2 bezeichneten Fertigkeiten, Kenntnisse und Fähigkeiten bedarf es in der Regel eines Lernumfangs von insgesamt mindestens 1 200 Stunden. Der Lerninhalt bestimmt sich nach den Anforderungen der jeweiligen Prüfungsteile nach § 4 in Verbindung mit den Anforderungen und Prüfungsinhalten der §§ 6, 11 und 15.
 
@@ -290,6 +370,8 @@ Die Prüfung besteht aus
 
 (2) Der Prüfling hat die vorgegebene Situation zu analysieren, Handlungsoptionen zu entwickeln, diese schriftlich zu dokumentieren und in einem Fachgespräch zu erläutern.
 
+(3) Für die Bearbeitung der Fallstudie stehen 180 Minuten zur Verfügung. Das Fachgespräch soll nicht länger als 30 Minuten dauern.
+
 ### § 18 — Schriftliche Prüfung
 
 (1) Die schriftliche Prüfung besteht aus einer unter Aufsicht anzufertigenden Arbeit mit komplexen fallbezogenen Aufgaben aus den Prüfungsinhalten nach § 15 Absatz 2.
@@ -302,6 +384,14 @@ Die Prüfung besteht aus
 
 (1) Jede Leistung in den sieben Prüfungsbestandteilen nach § 7 Nummer 1 bis 3, § 12 Nummer 1 und 2 sowie § 16 Nummer 1 und 2 ist gesondert mit einer Note als Dezimalzahl nach Anlage 1 zu bewerten.
 
+(2) Die Bewertung der Leistung des Prüfungsteils „Baumdiagnose und Baumpflegemaßnahmen“ errechnet sich aus den Noten der Prüfungsbestandteile Arbeitsprojekt (§ 8), Arbeitsprobe (§ 9) und schriftliche Prüfung (§ 10) nach folgender Formel: [Abbildung: siehe amtliche Fassung]
+
+(3) Die Bewertung der Leistung des Prüfungsteils „Betriebs- und Unternehmensführung“ errechnet sich aus den Noten der Prüfungsbestandteile Fallstudie (§ 13) und schriftliche Prüfung (§ 14) nach folgender Formel: [Abbildung: siehe amtliche Fassung]
+
+(4) Die Bewertung der Leistung des Prüfungsteils „Mitarbeiterführung und Personalmanagement“ errechnet sich aus den Noten der Prüfungsbestandteile Fallstudie (§ 17) und schriftliche Prüfung (§ 18) nach folgender Formel: [Abbildung: siehe amtliche Fassung]
+
+(5) Die Bewertung der Gesamtleistung in der Prüfung errechnet sich aus den Bewertungen der Prüfungsteile „Baumdiagnose und Baumpflegemaßnahmen“ (Absatz 2), „Betriebs- und Unternehmensführung“ (Absatz 3) und „Mitarbeiterführung und Personalmanagement“ (Absatz 4) nach folgender Formel: [Abbildung: siehe amtliche Fassung]
+
 ### § 20 — Befreiung von Prüfungsbestandteilen
 
 (1) Für die Befreiung von einzelnen Prüfungsbestandteilen nach
@@ -312,6 +402,8 @@ Die Prüfung besteht aus
 
 3. § 16 Nummer 1 oder 2
 
+ist § 56 Absatz 2 des Berufsbildungsgesetzes anzuwenden.
+
 (2) Wird der Prüfling nach § 56 Absatz 2 des Berufsbildungsgesetzes befreit von der Ablegung einzelner Prüfungsbestandteile nach
 
 1. § 7 Nummer 1, 2 oder 3,
@@ -319,6 +411,8 @@ Die Prüfung besteht aus
 2. § 12 Nummer 1 oder 2 sowie
 
 3. § 16 Nummer 1 oder 2
+
+bleiben diese Prüfungsbestandteile für die Anwendung des § 19 außer Betracht. Für die übrigen Prüfungsbestandteile erhöhen sich die Anteile nach § 19 Absatz 2 bis 5 entsprechend ihrem Verhältnis zueinander. Allein diese Prüfungsbestandteile sind den Entscheidungen des Prüfungsausschusses zu Grunde zu legen.
 
 ### § 21 — Bestehen der Prüfung
 
@@ -341,6 +435,8 @@ Die Prüfung besteht aus
 2. jeden Prüfungsbestandteil nach den §§ 7, 12 und 16 sowie
 
 3. die Gesamtleistung.
+
+Jede Befreiung nach § 20 Absatz 1 ist mit Ort, Datum und der Bezeichnung des Prüfungsgremiums der anderen vergleichbaren Prüfung anzugeben.
 
 (3) Die Zeugnisse können zusätzliche nicht amtliche Bemerkungen zur Information (Bemerkungen) enthalten, insbesondere
 
@@ -380,9 +476,27 @@ Die Prüfung besteht aus
 
 Diese Verordnung tritt am 1. Januar 2021 in Kraft. Gleichzeitig tritt die Verordnung über die Prüfung zum anerkannten Abschluss Geprüfter Fachagrarwirt/Geprüfte Fachagrarwirtin – Baumpflege und Baumsanierung vom 29. Juni 1993 (BGBl. I S. 1114) außer Kraft.
 
-### Anlage 1 — (zu § 5)
+### Anlage 1 — (zu § 5) Bewertungsmaßstab für die Leistungen
 
-### Anlage 2 — (zu § 22)
+(Fundstelle: BGBl. I 2020, 2650)
+
+Für die Bewertung der Leistungen in der Prüfung, den Prüfungsteilen und den Prüfungsbestandteilen ist der folgende Bewertungsmaßstab anzuwenden.
+
+| Benotung | Definition des Leistungsniveaus der beruflichen Handlungsfähigkeit |  |
+| --- | --- | --- |
+| Note als Dezimalzahl | Note in Worten |  |
+| 1,0 bis 1,4 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maße entspricht |
+| 1,5 bis 2,4 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 2,5 bis 3,4 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 3,5 bis 4,4 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 4,5 bis 5,4 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass notwendige Grundlagen für die berufliche Handlungsfähigkeit vorhanden sind |
+| 5,5 bis 6,0 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundlagen für die berufliche Handlungsfähigkeit fehlen |
+
+### Anlage 2 — (zu § 22) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2020, 2651)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -395,6 +509,8 @@ Diese Verordnung tritt am 1. Januar 2021 in Kraft. Gleichzeitig tritt die Verord
 5. Bezeichnung und Fundstelle dieser Fortbildungsordnung nach den Angaben im Bundesgesetzblatt unter Berücksichtigung erfolgter Änderungen dieser Verordnung,
 
 6. Datum der Ausstellung des Zeugnisses samt Unterschrift der zuständigen Stelle.
+
+Teil B – Zeugnis mit Prüfungsergebnissen:
 
 Alle Angaben des Teils A sowie zusätzlich:
 

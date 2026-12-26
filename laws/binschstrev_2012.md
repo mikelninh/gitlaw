@@ -42,6 +42,8 @@ Der Generaldirektion Wasserstraßen und Schifffahrt wird die Befugnis nach § 3 
 
 2. zu Versuchszwecken, durch die die Sicherheit und Leichtigkeit des Schiffsverkehrs nicht beeinträchtigt werden,
 
+bis zur Dauer von drei Jahren von der Binnenschifffahrtsstraßen-Ordnung abweichende schifffahrtspolizeiliche Maßnahmen zu treffen.
+
 ### § 4 — Auflagen
 
 Liegen die Voraussetzungen der §§ 48 oder 49 des Verwaltungsverfahrensgesetzes in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das zuletzt durch Artikel 2 Absatz 1 des Gesetzes vom 14. August 2009 (BGBl. I S. 2827) geändert worden ist, in der jeweils geltenden Fassung vor, kann die zuständige Behörde an Stelle der Rücknahme oder des Widerrufs eine Erlaubnis nach der Binnenschifffahrtsstraßen-Ordnung auch nachträglich befristen oder mit Auflagen versehen.
@@ -55,6 +57,8 @@ Liegen die Voraussetzungen der §§ 48 oder 49 des Verwaltungsverfahrensgesetzes
 1. einer vollziehbaren Auflage nach § 1.21 Nummer 2 Satz 2 oder § 7.01 Nummer 2 der Binnenschifffahrtsstraßen-Ordnung, auch in Verbindung mit § 4, oder
 
 2. einer mit einer Erlaubnis nach § 1.23 Satz 2, §§ 3.28, 3.29 Nummer 2 Satz 1 Buchstabe b, § 6.19 Nummer 1, § 6.28 Nummer 15 oder § 8.05 Nummer 2 der Binnenschifffahrtsstraßen-Ordnung, jeweils auch in Verbindung mit § 4, verbundenen vollziehbaren Auflage
+
+zuwiderhandelt.
 
 (2) Ordnungswidrig im Sinne des § 7 Absatz 1 des Binnenschifffahrtsaufgabengesetzes handelt, wer gegen eine Vorschrift der Binnenschifffahrtsstraßen-Ordnung verstößt, indem er vorsätzlich oder fahrlässig
 
@@ -96,7 +100,11 @@ Liegen die Voraussetzungen der §§ 48 oder 49 des Verwaltungsverfahrensgesetzes
 
 (4) Ordnungswidrig im Sinne des § 7 Absatz 1 des Binnenschifffahrtsaufgabengesetzes handelt, wer gegen eine Vorschrift der Binnenschifffahrtsstraßen-Ordnung verstößt, indem er vorsätzlich oder fahrlässig als Schiffsführer oder nach § 1.03 Nummer 3 für Kurs und Geschwindigkeit verantwortliche Person
 
-1. entgegen § 1.07 Nummer 6 nicht sicherstellt, dass a)ein Fahrzeug nicht tiefer als bis zur Unterkante der Einsenkungsmarken abgeladen ist oderb)ein Fahrzeug, das zur Beförderung von Fahrgästen bestimmt ist, nicht mehr als die in seiner Fahrtauglichkeitsbescheinigung eingetragene Anzahl von Fahrgästen an Bord hat, ein Fahrzeug nicht tiefer als bis zur Unterkante der Einsenkungsmarken abgeladen ist oder ein Fahrzeug, das zur Beförderung von Fahrgästen bestimmt ist, nicht mehr als die in seiner Fahrtauglichkeitsbescheinigung eingetragene Anzahl von Fahrgästen an Bord hat,
+1. entgegen § 1.07 Nummer 6 nicht sicherstellt, dass
+
+a) ein Fahrzeug nicht tiefer als bis zur Unterkante der Einsenkungsmarken abgeladen ist oder
+
+b) ein Fahrzeug, das zur Beförderung von Fahrgästen bestimmt ist, nicht mehr als die in seiner Fahrtauglichkeitsbescheinigung eingetragene Anzahl von Fahrgästen an Bord hat,
 
 2. entgegen § 5.01 Nummer 2 ein Ge- oder Verbot, das durch ein Schifffahrtszeichen nach § 5.01 Nummer 1 erteilt wird, nicht befolgt,
 
@@ -170,7 +178,11 @@ Liegen die Voraussetzungen der §§ 48 oder 49 des Verwaltungsverfahrensgesetzes
 
 (6) Ordnungswidrig im Sinne des § 7 Absatz 1 des Binnenschifffahrtsaufgabengesetzes handelt, wer gegen eine Vorschrift der Binnenschifffahrtsstraßen-Ordnung verstößt, indem er vorsätzlich oder fahrlässig als Eigentümer oder Ausrüster
 
-1. entgegen § 1.02 Nummer 9 nicht sicherstellt, dass a)ein Fahrzeug oder ein Schwimmkörper unter der Führung einer hierfür geeigneten Person steht oderb)der vorgeschriebene Führer eines Verbandes nicht oder nicht rechtzeitig bestimmt wird, ein Fahrzeug oder ein Schwimmkörper unter der Führung einer hierfür geeigneten Person steht oder der vorgeschriebene Führer eines Verbandes nicht oder nicht rechtzeitig bestimmt wird,
+1. entgegen § 1.02 Nummer 9 nicht sicherstellt, dass
+
+a) ein Fahrzeug oder ein Schwimmkörper unter der Führung einer hierfür geeigneten Person steht oder
+
+b) der vorgeschriebene Führer eines Verbandes nicht oder nicht rechtzeitig bestimmt wird,
 
 2. entgegen § 1.07 Nummer 8 Buchstabe a die Inbetriebnahme eines Fahrzeugs anordnet oder zulässt, das tiefer als bis zur Unterkante der Einsenkungsmarken abgeladen ist,
 
@@ -184,7 +196,11 @@ Liegen die Voraussetzungen der §§ 48 oder 49 des Verwaltungsverfahrensgesetzes
 
 4. entgegen § 1.21 Nummer 2 Satz 3 für einen Sondertransport einen Schiffsführer nicht bestimmt,
 
-5. entgegen § 1.25 Nummer 3 anordnet oder zulässt, dass ein Fahrzeug ohne Erlaubnis der zuständigen Behörde a)an Stellen geladen, gelöscht oder geleichtert wird, an denen die Schifffahrt behindert oder gefährdet werden kann oderb)auf Schifffahrtskanälen oder in Schleusenkanälen außerhalb der Häfen und Umschlagstellen geladen, gelöscht oder geleichtert wird, an Stellen geladen, gelöscht oder geleichtert wird, an denen die Schifffahrt behindert oder gefährdet werden kann oder auf Schifffahrtskanälen oder in Schleusenkanälen außerhalb der Häfen und Umschlagstellen geladen, gelöscht oder geleichtert wird,
+5. entgegen § 1.25 Nummer 3 anordnet oder zulässt, dass ein Fahrzeug ohne Erlaubnis der zuständigen Behörde
+
+a) an Stellen geladen, gelöscht oder geleichtert wird, an denen die Schifffahrt behindert oder gefährdet werden kann oder
+
+b) auf Schifffahrtskanälen oder in Schleusenkanälen außerhalb der Häfen und Umschlagstellen geladen, gelöscht oder geleichtert wird,
 
 6. entgegen § 8.15 Nummer 12 die Inbetriebnahme eines Fahrzeugs nach § 8.09 Nummer 1 Satz 1 Buchstabe a oder b anordnet oder zulässt, obwohl es nicht entsprechend ausgerüstet ist, um das Bleib-weg-Signal nach § 8.09 Nummer 2 geben zu können, oder
 
@@ -234,7 +250,13 @@ Ordnungswidrig im Sinne des § 7 Absatz 1 des Binnenschifffahrtsaufgabengesetzes
 
 15. entgegen § 22.29 Nummer 2 Buchstabe a Doppelbuchstabe aa Dreifachbuchstabe aaa nicht sicherstellt, dass das von ihm geführte Fahrzeug oder der von ihm geführte Verband die zugelassenen Höchstabmessungen nach § 22.02 Nummer 1 oder § 22.22 Nummer 1 Satz 1 oder Nummer 2 Satz 1 Buchstabe a, jeweils auch in Verbindung mit Nummer 6, oder die zugelassenen Abladetiefen nach § 22.02 Nummer 1.1.3, 1.1.4.2, 1.1.5 bis 1.1.10 oder 1.2 oder § 22.22 Nummer 4 Satz 3 Halbsatz 1, auch in Verbindung mit Nummer 6, nicht überschreitet,
 
-16. entgegen § 23.29 Nummer 2 Buchstabe a Doppelbuchstabe aa Dreifachbuchstabe aaa nicht sicherstellt, dass das von ihm geführte Fahrzeug oder der von ihm geführte Verband a)die zugelassenen Höchstabmessungen oder Abladetiefen nach § 23.02 Nummer 1.1.1 bis 1.1.7 oder Nummer 1.1.11 bis 1.1.15 oderb)die zugelassenen Höchstabmessungen nach § 23.02 Nummer 1.1.8 bis 1.1.10 oder Nummer 1.1.16 bis 1.1.19nicht überschreitet, die zugelassenen Höchstabmessungen oder Abladetiefen nach § 23.02 Nummer 1.1.1 bis 1.1.7 oder Nummer 1.1.11 bis 1.1.15 oder die zugelassenen Höchstabmessungen nach § 23.02 Nummer 1.1.8 bis 1.1.10 oder Nummer 1.1.16 bis 1.1.19
+16. entgegen § 23.29 Nummer 2 Buchstabe a Doppelbuchstabe aa Dreifachbuchstabe aaa nicht sicherstellt, dass das von ihm geführte Fahrzeug oder der von ihm geführte Verband
+
+a) die zugelassenen Höchstabmessungen oder Abladetiefen nach § 23.02 Nummer 1.1.1 bis 1.1.7 oder Nummer 1.1.11 bis 1.1.15 oder
+
+b) die zugelassenen Höchstabmessungen nach § 23.02 Nummer 1.1.8 bis 1.1.10 oder Nummer 1.1.16 bis 1.1.19
+
+nicht überschreitet,
 
 17. entgegen § 24.29 Nummer 2 Buchstabe a Doppelbuchstabe aa Dreifachbuchstabe aaa nicht sicherstellt, dass das von ihm geführte Fahrzeug oder der von ihm geführte Verband die zugelassenen Höchstabmessungen nach § 24.02 Nummer 1 oder die zugelassenen Abladetiefen nach § 24.02 Nummer 1.4 nicht überschreitet,
 
@@ -414,7 +436,11 @@ Ordnungswidrig im Sinne des § 7 Absatz 1 des Binnenschifffahrtsaufgabengesetzes
 
 (1) Ordnungswidrig im Sinne des § 7 Absatz 1 des Binnenschifffahrtsaufgabengesetzes handelt, wer gegen eine Vorschrift der Binnenschifffahrtsstraßen-Ordnung verstößt, indem er vorsätzlich oder fahrlässig
 
-1. entgegen § 3.05 Nummer 1 a)ein anderes als die vorgesehenen Lichter oder Sichtzeichen gebraucht oderb)ein Licht oder Sichtzeichen unter Umständen gebraucht, für die es nicht vorgeschrieben oder zugelassen ist, ein anderes als die vorgesehenen Lichter oder Sichtzeichen gebraucht oder ein Licht oder Sichtzeichen unter Umständen gebraucht, für die es nicht vorgeschrieben oder zugelassen ist,
+1. entgegen § 3.05 Nummer 1
+
+a) ein anderes als die vorgesehenen Lichter oder Sichtzeichen gebraucht oder
+
+b) ein Licht oder Sichtzeichen unter Umständen gebraucht, für die es nicht vorgeschrieben oder zugelassen ist,
 
 2. entgegen § 3.07 Nummer 1 ein Licht, einen Scheinwerfer, ein Sichtzeichen oder einen anderen Gegenstand in einer Weise gebraucht, dass es oder er mit den vorgesehenen Bezeichnungen verwechselt wird, deren Sichtbarkeit beeinträchtigt oder deren Erkennbarkeit erschwert,
 
@@ -434,13 +460,61 @@ Ordnungswidrig im Sinne des § 7 Absatz 1 des Binnenschifffahrtsaufgabengesetzes
 
 2. entgegen § 3.34 Nummer 2 nicht sicherstellt, dass auf dem Fahrzeug, dem Verband, dem Vorspann, dem Schwimmkörper oder der schwimmenden Anlage eine dort genannte Bezeichnung geführt wird,
 
-3. entgegen § 3.34 Nummer 3 nicht sicherstellt, dass auf dem Fahrzeug, dem Verband, dem Vorspann, dem Schwimmkörper oder der schwimmenden Anlage in dem oder den in a)§ 3.09 Nummer 1 Buchstabe a Satz 1, auch in Verbindung mit Satz 2, genannten Fällen während der Fahrt bei Nacht die dort jeweils vorgeschriebene Bezeichnung geführt wird,b)§ 3.09 Nummer 2 Satz 1 Buchstabe a, auch in Verbindung mit Satz 2, genannten Fällen während der Fahrt bei Nacht die dort jeweils vorgeschriebene Bezeichnung geführt wird,c)§ 3.09 Nummer 3 Satz 1 Buchstabe a, auch in Verbindung mit Satz 2 bis 4, genannten Fällen während der Fahrt bei Nacht die dort jeweils vorgeschriebene Bezeichnung geführt wird,d)§ 3.09 Nummer 4 Satz 1, auch in Verbindung mit Satz 2, genannten Fällen während der Fahrt bei Nacht die dort jeweils vorgeschriebene Bezeichnung geführt wird,e)§ 3.10 Nummer 1, auch in Verbindung mit Nummer 3, genannten Fällen während der Fahrt bei Nacht die dort jeweils vorgeschriebene Bezeichnung geführt wird,f)§ 3.10 Nummer 2 genannten Fall während der Fahrt bei Nacht die dort vorgeschriebene Bezeichnung geführt wird,g)§ 3.13 Nummer 1, 2, 3 Satz 1, Nummer 4 oder 5 genannten Fällen während der Fahrt bei Nacht die dort jeweils vorgeschriebene Bezeichnung geführt wird,h)§ 3.14 Nummer 1 Satz 1 Buchstabe a in Verbindung mit Satz 2 oder 3 und mit Nummer 8 genannten Fall während der Fahrt bei Nacht die dort jeweils vorgeschriebene Bezeichnung geführt wird,i)§ 3.14 Nummer 2 Satz 1 Buchstabe a in Verbindung mit Satz 2, 3 oder 4 und mit Nummer 8 genannten Fall während der Fahrt bei Nacht die dort jeweils vorgeschriebene Bezeichnung geführt wird,j)§ 3.14 Nummer 3 Satz 1 Buchstabe a in Verbindung mit Satz 2, 3 oder 4 und mit Nummer 8 genannten Fall während der Fahrt bei Nacht die dort jeweils vorgeschriebene Bezeichnung geführt wird,k)§ 3.14 Nummer 4 bis 7, jeweils auch in Verbindung mit Nummer 8, genannten Fällen während der Fahrt bei Nacht die dort jeweils vorgeschriebene Bezeichnung geführt wird oderl)§ 3.16 Nummer 1 bis 3 genannten Fällen während der Fahrt bei Nacht die dort jeweils vorgeschriebene Bezeichnung geführt wird, § 3.09 Nummer 1 Buchstabe a Satz 1, auch in Verbindung mit Satz 2, genannten Fällen während der Fahrt bei Nacht die dort jeweils vorgeschriebene Bezeichnung geführt wird, § 3.09 Nummer 2 Satz 1 Buchstabe a, auch in Verbindung mit Satz 2, genannten Fällen während der Fahrt bei Nacht die dort jeweils vorgeschriebene Bezeichnung geführt wird, § 3.09 Nummer 3 Satz 1 Buchstabe a, auch in Verbindung mit Satz 2 bis 4, genannten Fällen während der Fahrt bei Nacht die dort jeweils vorgeschriebene Bezeichnung geführt wird, § 3.09 Nummer 4 Satz 1, auch in Verbindung mit Satz 2, genannten Fällen während der Fahrt bei Nacht die dort jeweils vorgeschriebene Bezeichnung geführt wird, § 3.10 Nummer 1, auch in Verbindung mit Nummer 3, genannten Fällen während der Fahrt bei Nacht die dort jeweils vorgeschriebene Bezeichnung geführt wird, § 3.10 Nummer 2 genannten Fall während der Fahrt bei Nacht die dort vorgeschriebene Bezeichnung geführt wird, § 3.13 Nummer 1, 2, 3 Satz 1, Nummer 4 oder 5 genannten Fällen während der Fahrt bei Nacht die dort jeweils vorgeschriebene Bezeichnung geführt wird, § 3.14 Nummer 1 Satz 1 Buchstabe a in Verbindung mit Satz 2 oder 3 und mit Nummer 8 genannten Fall während der Fahrt bei Nacht die dort jeweils vorgeschriebene Bezeichnung geführt wird, § 3.14 Nummer 2 Satz 1 Buchstabe a in Verbindung mit Satz 2, 3 oder 4 und mit Nummer 8 genannten Fall während der Fahrt bei Nacht die dort jeweils vorgeschriebene Bezeichnung geführt wird, § 3.14 Nummer 3 Satz 1 Buchstabe a in Verbindung mit Satz 2, 3 oder 4 und mit Nummer 8 genannten Fall während der Fahrt bei Nacht die dort jeweils vorgeschriebene Bezeichnung geführt wird, § 3.14 Nummer 4 bis 7, jeweils auch in Verbindung mit Nummer 8, genannten Fällen während der Fahrt bei Nacht die dort jeweils vorgeschriebene Bezeichnung geführt wird oder § 3.16 Nummer 1 bis 3 genannten Fällen während der Fahrt bei Nacht die dort jeweils vorgeschriebene Bezeichnung geführt wird,
+3. entgegen § 3.34 Nummer 3 nicht sicherstellt, dass auf dem Fahrzeug, dem Verband, dem Vorspann, dem Schwimmkörper oder der schwimmenden Anlage in dem oder den in
 
-4. entgegen § 3.34 Nummer 3 nicht sicherstellt, dass auf dem Fahrzeug, dem Verband, dem Vorspann, dem Schwimmkörper oder der schwimmenden Anlage in dem oder den in a)§ 3.09 Nummer 1 Buchstabe b Satz 1, auch in Verbindung mit Satz 2, genannten Fällen während der Fahrt bei Tag die dort jeweils vorgeschriebene Bezeichnung geführt wird,b)§ 3.09 Nummer 2 Satz 1 Buchstabe b, auch in Verbindung mit Satz 2, genannten Fällen während der Fahrt bei Tag die dort jeweils vorgeschriebene Bezeichnung geführt wird,c)§ 3.09 Nummer 3 Satz 1 Buchstabe b, auch in Verbindung mit Satz 2, Satz 3 Buchstabe b und Satz 4, genannten Fällen während der Fahrt bei Tag die dort jeweils vorgeschriebene Bezeichnung geführt wird,d)§ 3.10 Nummer 4 genannten Fall während der Fahrt bei Tag die dort vorgeschriebene Bezeichnung geführt wird,e)§ 3.13 Nummer 6 genannten Fall während der Fahrt bei Tag die dort vorgeschriebene Bezeichnung geführt wird,f)§ 3.14 Nummer 1 Satz 1 Buchstabe b in Verbindung mit Satz 2 oder 3 genannten Fall während der Fahrt bei Tag die dort jeweils vorgeschriebene Bezeichnung geführt wird,g)§ 3.14 Nummer 2 Satz 1 Buchstabe b in Verbindung mit Satz 2, 3 oder 4 genannten Fall während der Fahrt bei Tag die dort jeweils vorgeschriebene Bezeichnung geführt wird,h)§ 3.14 Nummer 3 Satz 1 Buchstabe b in Verbindung mit Satz 2, 3 oder 4 genannten Fall während der Fahrt bei Tag die dort jeweils vorgeschriebene Bezeichnung geführt wird oderi)§ 3.14 Nummer 4 bis 7 genannten Fällen während der Fahrt bei Tag die dort jeweils vorgeschriebene Bezeichnung geführt wird, § 3.09 Nummer 1 Buchstabe b Satz 1, auch in Verbindung mit Satz 2, genannten Fällen während der Fahrt bei Tag die dort jeweils vorgeschriebene Bezeichnung geführt wird, § 3.09 Nummer 2 Satz 1 Buchstabe b, auch in Verbindung mit Satz 2, genannten Fällen während der Fahrt bei Tag die dort jeweils vorgeschriebene Bezeichnung geführt wird, § 3.09 Nummer 3 Satz 1 Buchstabe b, auch in Verbindung mit Satz 2, Satz 3 Buchstabe b und Satz 4, genannten Fällen während der Fahrt bei Tag die dort jeweils vorgeschriebene Bezeichnung geführt wird, § 3.10 Nummer 4 genannten Fall während der Fahrt bei Tag die dort vorgeschriebene Bezeichnung geführt wird, § 3.13 Nummer 6 genannten Fall während der Fahrt bei Tag die dort vorgeschriebene Bezeichnung geführt wird, § 3.14 Nummer 1 Satz 1 Buchstabe b in Verbindung mit Satz 2 oder 3 genannten Fall während der Fahrt bei Tag die dort jeweils vorgeschriebene Bezeichnung geführt wird, § 3.14 Nummer 2 Satz 1 Buchstabe b in Verbindung mit Satz 2, 3 oder 4 genannten Fall während der Fahrt bei Tag die dort jeweils vorgeschriebene Bezeichnung geführt wird, § 3.14 Nummer 3 Satz 1 Buchstabe b in Verbindung mit Satz 2, 3 oder 4 genannten Fall während der Fahrt bei Tag die dort jeweils vorgeschriebene Bezeichnung geführt wird oder § 3.14 Nummer 4 bis 7 genannten Fällen während der Fahrt bei Tag die dort jeweils vorgeschriebene Bezeichnung geführt wird,
+a) § 3.09 Nummer 1 Buchstabe a Satz 1, auch in Verbindung mit Satz 2, genannten Fällen während der Fahrt bei Nacht die dort jeweils vorgeschriebene Bezeichnung geführt wird,
+
+b) § 3.09 Nummer 2 Satz 1 Buchstabe a, auch in Verbindung mit Satz 2, genannten Fällen während der Fahrt bei Nacht die dort jeweils vorgeschriebene Bezeichnung geführt wird,
+
+c) § 3.09 Nummer 3 Satz 1 Buchstabe a, auch in Verbindung mit Satz 2 bis 4, genannten Fällen während der Fahrt bei Nacht die dort jeweils vorgeschriebene Bezeichnung geführt wird,
+
+d) § 3.09 Nummer 4 Satz 1, auch in Verbindung mit Satz 2, genannten Fällen während der Fahrt bei Nacht die dort jeweils vorgeschriebene Bezeichnung geführt wird,
+
+e) § 3.10 Nummer 1, auch in Verbindung mit Nummer 3, genannten Fällen während der Fahrt bei Nacht die dort jeweils vorgeschriebene Bezeichnung geführt wird,
+
+f) § 3.10 Nummer 2 genannten Fall während der Fahrt bei Nacht die dort vorgeschriebene Bezeichnung geführt wird,
+
+g) § 3.13 Nummer 1, 2, 3 Satz 1, Nummer 4 oder 5 genannten Fällen während der Fahrt bei Nacht die dort jeweils vorgeschriebene Bezeichnung geführt wird,
+
+h) § 3.14 Nummer 1 Satz 1 Buchstabe a in Verbindung mit Satz 2 oder 3 und mit Nummer 8 genannten Fall während der Fahrt bei Nacht die dort jeweils vorgeschriebene Bezeichnung geführt wird,
+
+i) § 3.14 Nummer 2 Satz 1 Buchstabe a in Verbindung mit Satz 2, 3 oder 4 und mit Nummer 8 genannten Fall während der Fahrt bei Nacht die dort jeweils vorgeschriebene Bezeichnung geführt wird,
+
+j) § 3.14 Nummer 3 Satz 1 Buchstabe a in Verbindung mit Satz 2, 3 oder 4 und mit Nummer 8 genannten Fall während der Fahrt bei Nacht die dort jeweils vorgeschriebene Bezeichnung geführt wird,
+
+k) § 3.14 Nummer 4 bis 7, jeweils auch in Verbindung mit Nummer 8, genannten Fällen während der Fahrt bei Nacht die dort jeweils vorgeschriebene Bezeichnung geführt wird oder
+
+l) § 3.16 Nummer 1 bis 3 genannten Fällen während der Fahrt bei Nacht die dort jeweils vorgeschriebene Bezeichnung geführt wird,
+
+4. entgegen § 3.34 Nummer 3 nicht sicherstellt, dass auf dem Fahrzeug, dem Verband, dem Vorspann, dem Schwimmkörper oder der schwimmenden Anlage in dem oder den in
+
+a) § 3.09 Nummer 1 Buchstabe b Satz 1, auch in Verbindung mit Satz 2, genannten Fällen während der Fahrt bei Tag die dort jeweils vorgeschriebene Bezeichnung geführt wird,
+
+b) § 3.09 Nummer 2 Satz 1 Buchstabe b, auch in Verbindung mit Satz 2, genannten Fällen während der Fahrt bei Tag die dort jeweils vorgeschriebene Bezeichnung geführt wird,
+
+c) § 3.09 Nummer 3 Satz 1 Buchstabe b, auch in Verbindung mit Satz 2, Satz 3 Buchstabe b und Satz 4, genannten Fällen während der Fahrt bei Tag die dort jeweils vorgeschriebene Bezeichnung geführt wird,
+
+d) § 3.10 Nummer 4 genannten Fall während der Fahrt bei Tag die dort vorgeschriebene Bezeichnung geführt wird,
+
+e) § 3.13 Nummer 6 genannten Fall während der Fahrt bei Tag die dort vorgeschriebene Bezeichnung geführt wird,
+
+f) § 3.14 Nummer 1 Satz 1 Buchstabe b in Verbindung mit Satz 2 oder 3 genannten Fall während der Fahrt bei Tag die dort jeweils vorgeschriebene Bezeichnung geführt wird,
+
+g) § 3.14 Nummer 2 Satz 1 Buchstabe b in Verbindung mit Satz 2, 3 oder 4 genannten Fall während der Fahrt bei Tag die dort jeweils vorgeschriebene Bezeichnung geführt wird,
+
+h) § 3.14 Nummer 3 Satz 1 Buchstabe b in Verbindung mit Satz 2, 3 oder 4 genannten Fall während der Fahrt bei Tag die dort jeweils vorgeschriebene Bezeichnung geführt wird oder
+
+i) § 3.14 Nummer 4 bis 7 genannten Fällen während der Fahrt bei Tag die dort jeweils vorgeschriebene Bezeichnung geführt wird,
 
 5. entgegen § 15.29 Nummer 1 Buchstabe c nicht sicherstellt, dass auf einem in einen Schleppverband eingestellten Anhang während der Fahrt bei Nacht die in § 15.21 Nummer 2 vorgeschriebene Bezeichnung geführt wird oder
 
-6. entgegen § 16.29 Nummer 1 Buchstabe a Doppelbuchstabe bb nicht sicherstellt, dass auf dem Fahrzeug oder Verband a)während der Fahrt bei Nacht die in § 16.21 Nummer 1 Buchstabe b oderb)während der Fahrt bei Tag die in § 16.21 Nummer 1 Buchstabe a, auch in Verbindung mit Nummer 2,vorgeschriebene Bezeichnung geführt wird. während der Fahrt bei Nacht die in § 16.21 Nummer 1 Buchstabe b oder während der Fahrt bei Tag die in § 16.21 Nummer 1 Buchstabe a, auch in Verbindung mit Nummer 2,
+6. entgegen § 16.29 Nummer 1 Buchstabe a Doppelbuchstabe bb nicht sicherstellt, dass auf dem Fahrzeug oder Verband
+
+a) während der Fahrt bei Nacht die in § 16.21 Nummer 1 Buchstabe b oder
+
+b) während der Fahrt bei Tag die in § 16.21 Nummer 1 Buchstabe a, auch in Verbindung mit Nummer 2,
+
+vorgeschriebene Bezeichnung geführt wird.
 
 (4) Ordnungswidrig im Sinne des § 7 Absatz 1 des Binnenschifffahrtsaufgabengesetzes handelt, wer gegen eine Vorschrift der Binnenschifffahrtsstraßen-Ordnung verstößt, indem er vorsätzlich oder fahrlässig als Schiffsführer
 
@@ -450,15 +524,43 @@ Ordnungswidrig im Sinne des § 7 Absatz 1 des Binnenschifffahrtsaufgabengesetzes
 
 3. entgegen § 3.34 Nummer 4 Buchstabe c das Fahrzeug führt, obwohl dessen Nachtbezeichnung nicht die Tragweite nach § 3.02 Nummer 3 hat,
 
-4. entgegen § 3.34 Nummer 5 nicht sicherstellt, dass die auf dem Fahrzeug verwendeten a)Flaggen, Tafeln oder Wimpel den Anforderungen nach § 3.03 Nummer 1, 2 oder 3, § 3.31 Nummer 1 Satz 3 oder § 3.32 Nummer 1 Satz 3 oderb)Zylinder, Bälle oder Kegel den Anforderungen nach § 3.04 Nummer 2 oder 3entsprechen, Flaggen, Tafeln oder Wimpel den Anforderungen nach § 3.03 Nummer 1, 2 oder 3, § 3.31 Nummer 1 Satz 3 oder § 3.32 Nummer 1 Satz 3 oder Zylinder, Bälle oder Kegel den Anforderungen nach § 3.04 Nummer 2 oder 3
+4. entgegen § 3.34 Nummer 5 nicht sicherstellt, dass die auf dem Fahrzeug verwendeten
 
-5. entgegen § 3.34 Nummer 6 nicht sicherstellt, dass auf dem Fahrzeug oder Verband in dem oder den in a)§ 3.20 Nummer 1 oder 2 genannten Fällen die dort jeweils vorgeschriebene Bezeichnung während des Stillliegens geführt wird,b)§ 3.21 in Verbindung mit § 3.14 Nummer 1 bis 7 genannten Fällen die dort jeweils vorgeschriebene Bezeichnung während des Stillliegens geführt wird,c)§ 3.22 Nummer 1 oder 2 Satz 1 genannten Fällen die dort jeweils vorgeschriebene Bezeichnung während des Stillliegens geführt wird,d)§ 3.24 Nummer 1 oder 2 genannten Fällen die dort jeweils vorgeschriebene Bezeichnung während des Stillliegens geführt wird,e)§ 3.25 Nummer 1 Satz 1 oder 2, jeweils auch in Verbindung mit Satz 3 oder 4, genannten Fällen die dort jeweils vorgeschriebene Bezeichnung während des Stillliegens geführt wird,f)§ 3.25 Nummer 2 genannten Fällen die dort vorgeschriebene Bezeichnung während des Stillliegens geführt wird oderg)§ 3.26 Nummer 1 genannten Fall die dort vorgeschriebene Bezeichnung während des Stillliegens geführt wird, § 3.20 Nummer 1 oder 2 genannten Fällen die dort jeweils vorgeschriebene Bezeichnung während des Stillliegens geführt wird, § 3.21 in Verbindung mit § 3.14 Nummer 1 bis 7 genannten Fällen die dort jeweils vorgeschriebene Bezeichnung während des Stillliegens geführt wird, § 3.22 Nummer 1 oder 2 Satz 1 genannten Fällen die dort jeweils vorgeschriebene Bezeichnung während des Stillliegens geführt wird, § 3.24 Nummer 1 oder 2 genannten Fällen die dort jeweils vorgeschriebene Bezeichnung während des Stillliegens geführt wird, § 3.25 Nummer 1 Satz 1 oder 2, jeweils auch in Verbindung mit Satz 3 oder 4, genannten Fällen die dort jeweils vorgeschriebene Bezeichnung während des Stillliegens geführt wird, § 3.25 Nummer 2 genannten Fällen die dort vorgeschriebene Bezeichnung während des Stillliegens geführt wird oder § 3.26 Nummer 1 genannten Fall die dort vorgeschriebene Bezeichnung während des Stillliegens geführt wird,
+a) Flaggen, Tafeln oder Wimpel den Anforderungen nach § 3.03 Nummer 1, 2 oder 3, § 3.31 Nummer 1 Satz 3 oder § 3.32 Nummer 1 Satz 3 oder
+
+b) Zylinder, Bälle oder Kegel den Anforderungen nach § 3.04 Nummer 2 oder 3
+
+entsprechen,
+
+5. entgegen § 3.34 Nummer 6 nicht sicherstellt, dass auf dem Fahrzeug oder Verband in dem oder den in
+
+a) § 3.20 Nummer 1 oder 2 genannten Fällen die dort jeweils vorgeschriebene Bezeichnung während des Stillliegens geführt wird,
+
+b) § 3.21 in Verbindung mit § 3.14 Nummer 1 bis 7 genannten Fällen die dort jeweils vorgeschriebene Bezeichnung während des Stillliegens geführt wird,
+
+c) § 3.22 Nummer 1 oder 2 Satz 1 genannten Fällen die dort jeweils vorgeschriebene Bezeichnung während des Stillliegens geführt wird,
+
+d) § 3.24 Nummer 1 oder 2 genannten Fällen die dort jeweils vorgeschriebene Bezeichnung während des Stillliegens geführt wird,
+
+e) § 3.25 Nummer 1 Satz 1 oder 2, jeweils auch in Verbindung mit Satz 3 oder 4, genannten Fällen die dort jeweils vorgeschriebene Bezeichnung während des Stillliegens geführt wird,
+
+f) § 3.25 Nummer 2 genannten Fällen die dort vorgeschriebene Bezeichnung während des Stillliegens geführt wird oder
+
+g) § 3.26 Nummer 1 genannten Fall die dort vorgeschriebene Bezeichnung während des Stillliegens geführt wird,
 
 6. entgegen § 3.34 Nummer 7 nicht sicherstellt, dass ein ausgeworfener Anker des Fahrzeugs während des Stillliegens in dem in § 3.26 Nummer 1 genannten Fall nach § 3.26 Nummer 3 bezeichnet ist,
 
 7. entgegen § 3.34 Nummer 8 nicht sicherstellt, dass in dem in § 3.22 Nummer 2 Satz 2 genannten Fall die dort genannte Bezeichnung gelöscht ist,
 
-8. entgegen § 3.34 Nummer 9 nicht sicherstellt, dass auf dem Fahrzeug auf das Verbot a)des Betretens nach § 3.31 Nummer 1 Satz 1, auch in Verbindung mit Nummer 2,b)zu rauchen und ungeschütztes Licht oder Feuer zu verwenden nach § 3.32 Nummer 1, auch in Verbindung mit Nummer 2, oderc)des Stillliegens seitlich nebeneinander nach § 3.33 Nummer 1, auch in Verbindung mit Nummer 2,in der jeweils vorgeschriebenen Weise hingewiesen wird, des Betretens nach § 3.31 Nummer 1 Satz 1, auch in Verbindung mit Nummer 2, zu rauchen und ungeschütztes Licht oder Feuer zu verwenden nach § 3.32 Nummer 1, auch in Verbindung mit Nummer 2, oder des Stillliegens seitlich nebeneinander nach § 3.33 Nummer 1, auch in Verbindung mit Nummer 2,
+8. entgegen § 3.34 Nummer 9 nicht sicherstellt, dass auf dem Fahrzeug auf das Verbot
+
+a) des Betretens nach § 3.31 Nummer 1 Satz 1, auch in Verbindung mit Nummer 2,
+
+b) zu rauchen und ungeschütztes Licht oder Feuer zu verwenden nach § 3.32 Nummer 1, auch in Verbindung mit Nummer 2, oder
+
+c) des Stillliegens seitlich nebeneinander nach § 3.33 Nummer 1, auch in Verbindung mit Nummer 2,
+
+in der jeweils vorgeschriebenen Weise hingewiesen wird,
 
 9. entgegen § 8.15 Nummer 6 nicht sicherstellt, dass auf dem Fahrzeug, von dem aus Taucherarbeiten durchgeführt werden, die Bezeichnung nach § 8.12 geführt wird,
 
@@ -492,9 +594,17 @@ Ordnungswidrig im Sinne des § 7 Absatz 1 des Binnenschifffahrtsaufgabengesetzes
 
 (1) Ordnungswidrig im Sinne des § 7 Absatz 1 des Binnenschifffahrtsaufgabengesetzes handelt, wer gegen eine Vorschrift der Binnenschifffahrtsstraßen-Ordnung verstößt, indem er vorsätzlich oder fahrlässig
 
-1. entgegen § 4.01 Nummer 3 ein vorgeschriebenes Schallzeichen a)von einem Fahrzeug gibt, auf dem sich der Führer des Verbandes nicht befindet, oderb)bei einem Schleppverband von einem anderen Fahrzeug als dem motorisierten Fahrzeug an der Spitze des Verbandes gibt oder von einem Fahrzeug gibt, auf dem sich der Führer des Verbandes nicht befindet, oder bei einem Schleppverband von einem anderen Fahrzeug als dem motorisierten Fahrzeug an der Spitze des Verbandes gibt oder
+1. entgegen § 4.01 Nummer 3 ein vorgeschriebenes Schallzeichen
 
-2. entgegen § 4.03 Nummer 1 a)ein anderes als die vorgesehenen Schallzeichen gebraucht oderb)ein Schallzeichen unter Umständen gebraucht, für die es nicht vorgeschrieben oder zugelassen ist. ein anderes als die vorgesehenen Schallzeichen gebraucht oder ein Schallzeichen unter Umständen gebraucht, für die es nicht vorgeschrieben oder zugelassen ist.
+a) von einem Fahrzeug gibt, auf dem sich der Führer des Verbandes nicht befindet, oder
+
+b) bei einem Schleppverband von einem anderen Fahrzeug als dem motorisierten Fahrzeug an der Spitze des Verbandes gibt oder
+
+2. entgegen § 4.03 Nummer 1
+
+a) ein anderes als die vorgesehenen Schallzeichen gebraucht oder
+
+b) ein Schallzeichen unter Umständen gebraucht, für die es nicht vorgeschrieben oder zugelassen ist.
 
 (2) Ordnungswidrig im Sinne des § 7 Absatz 1 des Binnenschifffahrtsaufgabengesetzes handelt, wer gegen eine Vorschrift der Binnenschifffahrtsstraßen-Ordnung verstößt, indem er vorsätzlich oder fahrlässig als Schiffsführer oder nach § 1.03 Nummer 3 für Kurs und Geschwindigkeit verantwortliche Person
 
@@ -574,7 +684,31 @@ Ordnungswidrig im Sinne des § 7 Absatz 1 des Binnenschifffahrtsaufgabengesetzes
 
 (2) Ordnungswidrig im Sinne des § 7 Absatz 1 des Binnenschifffahrtsaufgabengesetzes handelt, wer gegen eine Vorschrift der Binnenschifffahrtsstraßen-Ordnung verstößt, indem er vorsätzlich oder fahrlässig als Schiffsführer oder nach § 1.03 Nummer 3 für Kurs und Geschwindigkeit verantwortliche Person
 
-1. entgegen § 6.35 Nummer 1 a)die in § 6.12 vorgesehenen oder auf Grund dieser Vorschrift angeordneten Gebote oder Verbote über das Verhalten bei der Fahrt auf Strecken mit vorgeschriebenem Kurs nicht einhält oder nicht sicherstellt, dass diese eingehalten werden,b)die in § 6.14 vorgesehenen Gebote über das Verhalten oder die Zeichengebung bei der Abfahrt vom Liege- oder Ankerplatz nicht einhält oder nicht sicherstellt, dass diese eingehalten werden,c)das in § 6.15 vorgesehene Verbot des Hineinfahrens in die Abstände zwischen Teilen eines Schleppverbandes nicht einhält oder nicht sicherstellt, dass dieses eingehalten wird,d)die in § 6.16 Nummer 1 Satz 1 oder 2, Nummer 2, 3 oder 5 Satz 2 oder Nummer 6 vorgesehenen oder auf Grund dieser Vorschriften angeordneten Gebote über das Verhalten oder die Zeichengebung beim Überqueren der Wasserstraße oder der Einfahrt in oder Ausfahrt aus einem Hafen oder einer Nebenwasserstraße nicht einhält oder nicht sicherstellt, dass diese eingehalten werden,e)das in § 6.17 Nummer 1 vorgesehene Verbot über das Verhalten bei der Fahrt auf gleicher Höhe nicht einhält oder nicht sicherstellt, dass dieses eingehalten wird,f)das in § 6.17 Nummer 2 vorgesehene Verbot über das Verhalten bei der Annäherung an ein Fahrzeug oder an einen Verband, das oder der eine Bezeichnung nach § 3.14 Nummer 2 oder 3 führt, nicht einhält oder nicht sicherstellt, dass dieses eingehalten wird,g)das in § 6.18 Nummer 1, auch in Verbindung mit Nummer 2 Satz 2, vorgesehene oder auf Grund dieser Vorschriften angeordnete Verbot, einen Anker, eine Trosse oder eine Kette schleifen zu lassen, nicht einhält oder nicht sicherstellt, dass dieses eingehalten wird,h)das in § 6.19 Nummer 1 vorgesehene Verbot, ein Fahrzeug treiben zu lassen, nicht einhält oder nicht sicherstellt, dass dieses eingehalten wird,i)die in § 6.20 Nummer 1 oder 3 vorgesehenen oder auf Grund dieser Vorschriften angeordneten Gebote über das Verhalten zur Vermeidung von Wellenschlag oder Sogwirkungen nicht einhält oder nicht sicherstellt, dass diese eingehalten werden,j)das in § 6.22 Nummer 1 vorgesehene oder auf Grund dieser Vorschrift angeordnete Gebot, vor dem dort genannten Verbotszeichen anzuhalten, nicht einhält oder nicht sicherstellt, dass dieses eingehalten wird,k)die in § 6.22 Nummer 2 oder 3 vorgesehenen oder auf Grund dieser Vorschriften angeordneten Verbote, eine durch die dort genannten Schifffahrtszeichen gekennzeichnete Wasserfläche zu befahren, nicht einhält oder nicht sicherstellt, dass diese eingehalten werden, oderl)das in § 6.22a vorgesehene oder auf Grund dieser Vorschrift angeordnete Verbot, an einem schwimmenden Gerät bei der Arbeit oder an einem festgefahrenen oder gesunkenen Fahrzeug vorbeizufahren, nicht einhält oder nicht sicherstellt, dass dieses eingehalten wird, die in § 6.12 vorgesehenen oder auf Grund dieser Vorschrift angeordneten Gebote oder Verbote über das Verhalten bei der Fahrt auf Strecken mit vorgeschriebenem Kurs nicht einhält oder nicht sicherstellt, dass diese eingehalten werden, die in § 6.14 vorgesehenen Gebote über das Verhalten oder die Zeichengebung bei der Abfahrt vom Liege- oder Ankerplatz nicht einhält oder nicht sicherstellt, dass diese eingehalten werden, das in § 6.15 vorgesehene Verbot des Hineinfahrens in die Abstände zwischen Teilen eines Schleppverbandes nicht einhält oder nicht sicherstellt, dass dieses eingehalten wird, die in § 6.16 Nummer 1 Satz 1 oder 2, Nummer 2, 3 oder 5 Satz 2 oder Nummer 6 vorgesehenen oder auf Grund dieser Vorschriften angeordneten Gebote über das Verhalten oder die Zeichengebung beim Überqueren der Wasserstraße oder der Einfahrt in oder Ausfahrt aus einem Hafen oder einer Nebenwasserstraße nicht einhält oder nicht sicherstellt, dass diese eingehalten werden, das in § 6.17 Nummer 1 vorgesehene Verbot über das Verhalten bei der Fahrt auf gleicher Höhe nicht einhält oder nicht sicherstellt, dass dieses eingehalten wird, das in § 6.17 Nummer 2 vorgesehene Verbot über das Verhalten bei der Annäherung an ein Fahrzeug oder an einen Verband, das oder der eine Bezeichnung nach § 3.14 Nummer 2 oder 3 führt, nicht einhält oder nicht sicherstellt, dass dieses eingehalten wird, das in § 6.18 Nummer 1, auch in Verbindung mit Nummer 2 Satz 2, vorgesehene oder auf Grund dieser Vorschriften angeordnete Verbot, einen Anker, eine Trosse oder eine Kette schleifen zu lassen, nicht einhält oder nicht sicherstellt, dass dieses eingehalten wird, das in § 6.19 Nummer 1 vorgesehene Verbot, ein Fahrzeug treiben zu lassen, nicht einhält oder nicht sicherstellt, dass dieses eingehalten wird, die in § 6.20 Nummer 1 oder 3 vorgesehenen oder auf Grund dieser Vorschriften angeordneten Gebote über das Verhalten zur Vermeidung von Wellenschlag oder Sogwirkungen nicht einhält oder nicht sicherstellt, dass diese eingehalten werden, das in § 6.22 Nummer 1 vorgesehene oder auf Grund dieser Vorschrift angeordnete Gebot, vor dem dort genannten Verbotszeichen anzuhalten, nicht einhält oder nicht sicherstellt, dass dieses eingehalten wird, die in § 6.22 Nummer 2 oder 3 vorgesehenen oder auf Grund dieser Vorschriften angeordneten Verbote, eine durch die dort genannten Schifffahrtszeichen gekennzeichnete Wasserfläche zu befahren, nicht einhält oder nicht sicherstellt, dass diese eingehalten werden, oder das in § 6.22a vorgesehene oder auf Grund dieser Vorschrift angeordnete Verbot, an einem schwimmenden Gerät bei der Arbeit oder an einem festgefahrenen oder gesunkenen Fahrzeug vorbeizufahren, nicht einhält oder nicht sicherstellt, dass dieses eingehalten wird,
+1. entgegen § 6.35 Nummer 1
+
+a) die in § 6.12 vorgesehenen oder auf Grund dieser Vorschrift angeordneten Gebote oder Verbote über das Verhalten bei der Fahrt auf Strecken mit vorgeschriebenem Kurs nicht einhält oder nicht sicherstellt, dass diese eingehalten werden,
+
+b) die in § 6.14 vorgesehenen Gebote über das Verhalten oder die Zeichengebung bei der Abfahrt vom Liege- oder Ankerplatz nicht einhält oder nicht sicherstellt, dass diese eingehalten werden,
+
+c) das in § 6.15 vorgesehene Verbot des Hineinfahrens in die Abstände zwischen Teilen eines Schleppverbandes nicht einhält oder nicht sicherstellt, dass dieses eingehalten wird,
+
+d) die in § 6.16 Nummer 1 Satz 1 oder 2, Nummer 2, 3 oder 5 Satz 2 oder Nummer 6 vorgesehenen oder auf Grund dieser Vorschriften angeordneten Gebote über das Verhalten oder die Zeichengebung beim Überqueren der Wasserstraße oder der Einfahrt in oder Ausfahrt aus einem Hafen oder einer Nebenwasserstraße nicht einhält oder nicht sicherstellt, dass diese eingehalten werden,
+
+e) das in § 6.17 Nummer 1 vorgesehene Verbot über das Verhalten bei der Fahrt auf gleicher Höhe nicht einhält oder nicht sicherstellt, dass dieses eingehalten wird,
+
+f) das in § 6.17 Nummer 2 vorgesehene Verbot über das Verhalten bei der Annäherung an ein Fahrzeug oder an einen Verband, das oder der eine Bezeichnung nach § 3.14 Nummer 2 oder 3 führt, nicht einhält oder nicht sicherstellt, dass dieses eingehalten wird,
+
+g) das in § 6.18 Nummer 1, auch in Verbindung mit Nummer 2 Satz 2, vorgesehene oder auf Grund dieser Vorschriften angeordnete Verbot, einen Anker, eine Trosse oder eine Kette schleifen zu lassen, nicht einhält oder nicht sicherstellt, dass dieses eingehalten wird,
+
+h) das in § 6.19 Nummer 1 vorgesehene Verbot, ein Fahrzeug treiben zu lassen, nicht einhält oder nicht sicherstellt, dass dieses eingehalten wird,
+
+i) die in § 6.20 Nummer 1 oder 3 vorgesehenen oder auf Grund dieser Vorschriften angeordneten Gebote über das Verhalten zur Vermeidung von Wellenschlag oder Sogwirkungen nicht einhält oder nicht sicherstellt, dass diese eingehalten werden,
+
+j) das in § 6.22 Nummer 1 vorgesehene oder auf Grund dieser Vorschrift angeordnete Gebot, vor dem dort genannten Verbotszeichen anzuhalten, nicht einhält oder nicht sicherstellt, dass dieses eingehalten wird,
+
+k) die in § 6.22 Nummer 2 oder 3 vorgesehenen oder auf Grund dieser Vorschriften angeordneten Verbote, eine durch die dort genannten Schifffahrtszeichen gekennzeichnete Wasserfläche zu befahren, nicht einhält oder nicht sicherstellt, dass diese eingehalten werden, oder
+
+l) das in § 6.22a vorgesehene oder auf Grund dieser Vorschrift angeordnete Verbot, an einem schwimmenden Gerät bei der Arbeit oder an einem festgefahrenen oder gesunkenen Fahrzeug vorbeizufahren, nicht einhält oder nicht sicherstellt, dass dieses eingehalten wird,
 
 2. entgegen § 6.35 Nummer 2 nicht sicherstellt, dass die Tafel oder die Leuchte des Funkellichts nach § 6.04 Nummer 3 Satz 1 Buchstabe a oder b jeweils den Anforderungen nach § 6.04 Nummer 3 Satz 2 entspricht,
 
@@ -676,7 +810,19 @@ Ordnungswidrig im Sinne des § 7 Absatz 1 des Binnenschifffahrtsaufgabengesetzes
 
 1. entgegen § 6.35 Nummer 1 die in § 6.24 Nummer 1 oder 2 Buchstabe a, § 6.25 Nummer 1 oder 2 Satz 2 Halbsatz 2, § 6.26 Nummer 1 bis 3 oder Nummer 5 oder § 6.27 Nummer 1 Satz 1, Nummer 2 Satz 1, auch in Verbindung mit Satz 2, Nummer 3 oder 4 vorgesehenen oder auf Grund dieser Vorschriften angeordneten Gebote oder Verbote über die Durchfahrt und das Verhalten beim Durchfahren einer Brücke oder eines Wehres nicht einhält oder nicht sicherstellt, dass diese eingehalten werden,
 
-2. entgegen § 6.35 Nummer 1 die in a)§ 6.28 Nummer 2 bis 7, 8 Satz 1 bis 3, 6 oder 7, Nummer 9 Satz 1, Nummer 10 bis 15, jeweils auch in Verbindung mit § 6.29a,b)§ 6.28a Nummer 1, auch in Verbindung mit § 6.29a,c)§ 6.28a Nummer 2 Satz 7, Nummer 3 Satz 2 oder 3, jeweils auch in Verbindung mit Nummer 4 oder § 6.29a,d)§ 6.28a Nummer 5, auch in Verbindung mit § 6.29a, odere)§ 6.29 Nummer 1 Satz 2, Nummer 2 Satz 2, 4 oder 7, Nummer 3 Satz 1, Nummer 5 Satz 2 oder Nummer 6 Satz 6, jeweils auch in Verbindung mit § 6.29a,vorgesehenen oder auf Grund dieser Vorschriften angeordneten Gebote oder Verbote über das Verhalten beim Durchfahren eines Schleusenvorhafens, einer Schleuse, eines Schleusenbereichs oder eines Schiffshebewerkes nicht einhält oder nicht sicherstellt, dass diese eingehalten werden, § 6.28 Nummer 2 bis 7, 8 Satz 1 bis 3, 6 oder 7, Nummer 9 Satz 1, Nummer 10 bis 15, jeweils auch in Verbindung mit § 6.29a, § 6.28a Nummer 1, auch in Verbindung mit § 6.29a, § 6.28a Nummer 2 Satz 7, Nummer 3 Satz 2 oder 3, jeweils auch in Verbindung mit Nummer 4 oder § 6.29a, § 6.28a Nummer 5, auch in Verbindung mit § 6.29a, oder § 6.29 Nummer 1 Satz 2, Nummer 2 Satz 2, 4 oder 7, Nummer 3 Satz 1, Nummer 5 Satz 2 oder Nummer 6 Satz 6, jeweils auch in Verbindung mit § 6.29a,
+2. entgegen § 6.35 Nummer 1 die in
+
+a) § 6.28 Nummer 2 bis 7, 8 Satz 1 bis 3, 6 oder 7, Nummer 9 Satz 1, Nummer 10 bis 15, jeweils auch in Verbindung mit § 6.29a,
+
+b) § 6.28a Nummer 1, auch in Verbindung mit § 6.29a,
+
+c) § 6.28a Nummer 2 Satz 7, Nummer 3 Satz 2 oder 3, jeweils auch in Verbindung mit Nummer 4 oder § 6.29a,
+
+d) § 6.28a Nummer 5, auch in Verbindung mit § 6.29a, oder
+
+e) § 6.29 Nummer 1 Satz 2, Nummer 2 Satz 2, 4 oder 7, Nummer 3 Satz 1, Nummer 5 Satz 2 oder Nummer 6 Satz 6, jeweils auch in Verbindung mit § 6.29a,
+
+vorgesehenen oder auf Grund dieser Vorschriften angeordneten Gebote oder Verbote über das Verhalten beim Durchfahren eines Schleusenvorhafens, einer Schleuse, eines Schleusenbereichs oder eines Schiffshebewerkes nicht einhält oder nicht sicherstellt, dass diese eingehalten werden,
 
 3. entgegen § 11.29 Nummer 1 Buchstabe b Doppelbuchstabe cc Dreifachbuchstabe aaa die Vorschriften über das Durchfahren der Friedensbrücke in Würzburg nach § 11.18 Nummer 1 Satz 1 oder 3 in Verbindung mit Satz 2 nicht einhält oder nicht sicherstellt, dass diese eingehalten werden,
 
@@ -788,7 +934,19 @@ Ordnungswidrig im Sinne des § 7 Absatz 1 des Binnenschifffahrtsaufgabengesetzes
 
 (1) Ordnungswidrig im Sinne des § 7 Absatz 1 des Binnenschifffahrtsaufgabengesetzes handelt, wer gegen eine Vorschrift der Binnenschifffahrtsstraßen-Ordnung verstößt, indem er vorsätzlich oder fahrlässig als Schiffsführer
 
-1. entgegen § 8.15 Nummer 3 a)das in § 8.02 Nummer 1 Satz 1 vorgesehene Verbot, einen Schubverband zu schleppen,b)das in § 8.02 Nummer 2 Satz 1 vorgesehene Verbot, mit einem Schubverband zu schleppen,c)das in § 8.03 vorgesehene Gebot über das Mitführen anderer Fahrzeuge als Schubleichter in einem Schubverband,d)die in § 8.04 Nummer 1 vorgesehenen Gebote über das Mitführen eines Trägerschiffsleichters odere)das in § 8.04 Nummer 2 Halbsatz 1 vorgesehene Gebot über das Versehen der Spitze eines Schubverbandes nach § 8.04 Nummer 1 mit Ankern nach der Binnenschiffsuntersuchungsordnungnicht einhält oder nicht sicherstellt, dass dieses oder diese eingehalten wird oder werden, das in § 8.02 Nummer 1 Satz 1 vorgesehene Verbot, einen Schubverband zu schleppen, das in § 8.02 Nummer 2 Satz 1 vorgesehene Verbot, mit einem Schubverband zu schleppen, das in § 8.03 vorgesehene Gebot über das Mitführen anderer Fahrzeuge als Schubleichter in einem Schubverband, die in § 8.04 Nummer 1 vorgesehenen Gebote über das Mitführen eines Trägerschiffsleichters oder das in § 8.04 Nummer 2 Halbsatz 1 vorgesehene Gebot über das Versehen der Spitze eines Schubverbandes nach § 8.04 Nummer 1 mit Ankern nach der Binnenschiffsuntersuchungsordnung
+1. entgegen § 8.15 Nummer 3
+
+a) das in § 8.02 Nummer 1 Satz 1 vorgesehene Verbot, einen Schubverband zu schleppen,
+
+b) das in § 8.02 Nummer 2 Satz 1 vorgesehene Verbot, mit einem Schubverband zu schleppen,
+
+c) das in § 8.03 vorgesehene Gebot über das Mitführen anderer Fahrzeuge als Schubleichter in einem Schubverband,
+
+d) die in § 8.04 Nummer 1 vorgesehenen Gebote über das Mitführen eines Trägerschiffsleichters oder
+
+e) das in § 8.04 Nummer 2 Halbsatz 1 vorgesehene Gebot über das Versehen der Spitze eines Schubverbandes nach § 8.04 Nummer 1 mit Ankern nach der Binnenschiffsuntersuchungsordnung
+
+nicht einhält oder nicht sicherstellt, dass dieses oder diese eingehalten wird oder werden,
 
 2. entgegen § 8.15 Nummer 4 die in § 8.05 vorgesehenen Gebote über die Fortbewegung eines Schubleichters außerhalb eines Schubverbandes nicht einhält oder nicht sicherstellt, dass diese eingehalten werden,
 
@@ -808,7 +966,21 @@ Ordnungswidrig im Sinne des § 7 Absatz 1 des Binnenschifffahrtsaufgabengesetzes
 
 (2) Ordnungswidrig im Sinne des § 7 Absatz 1 des Binnenschifffahrtsaufgabengesetzes handelt, wer gegen eine Vorschrift der Binnenschifffahrtsstraßen-Ordnung verstößt, indem er vorsätzlich oder fahrlässig als Eigentümer oder Ausrüster
 
-1. entgegen § 8.15 Nummer 10 die Fortbewegung eines Fahrzeugs oder Verbandes anordnet oder zulässt, obwohl a)das in § 8.02 Nummer 1 Satz 1 vorgesehene Verbot, einen Schubverband zu schleppen,b)das in § 8.02 Nummer 2 Satz 1 vorgesehene Verbot, mit einem Schubverband zu schleppen,c)das in § 8.03 vorgesehene Gebot über das Mitführen anderer Fahrzeuge als Schubleichter in einem Schubverband,d)die in § 8.04 Nummer 1 vorgesehenen Gebote über das Mitführen eines Trägerschiffsleichters,e)das in § 8.04 Nummer 2 Halbsatz 1 vorgesehene Gebot über das Versehen der Spitze eines Schubverbandes nach § 8.04 Nummer 1 mit Ankern nach der Binnenschiffsuntersuchungsordnung oderf)die in § 8.06 Nummer 1, auch in Verbindung mit Nummer 4, Nummer 2 oder 3 vorgesehenen Gebote über die Kupplungen eines Schubverbandesnicht eingehalten wird oder werden oder das in § 8.02 Nummer 1 Satz 1 vorgesehene Verbot, einen Schubverband zu schleppen, das in § 8.02 Nummer 2 Satz 1 vorgesehene Verbot, mit einem Schubverband zu schleppen, das in § 8.03 vorgesehene Gebot über das Mitführen anderer Fahrzeuge als Schubleichter in einem Schubverband, die in § 8.04 Nummer 1 vorgesehenen Gebote über das Mitführen eines Trägerschiffsleichters, das in § 8.04 Nummer 2 Halbsatz 1 vorgesehene Gebot über das Versehen der Spitze eines Schubverbandes nach § 8.04 Nummer 1 mit Ankern nach der Binnenschiffsuntersuchungsordnung oder die in § 8.06 Nummer 1, auch in Verbindung mit Nummer 4, Nummer 2 oder 3 vorgesehenen Gebote über die Kupplungen eines Schubverbandes
+1. entgegen § 8.15 Nummer 10 die Fortbewegung eines Fahrzeugs oder Verbandes anordnet oder zulässt, obwohl
+
+a) das in § 8.02 Nummer 1 Satz 1 vorgesehene Verbot, einen Schubverband zu schleppen,
+
+b) das in § 8.02 Nummer 2 Satz 1 vorgesehene Verbot, mit einem Schubverband zu schleppen,
+
+c) das in § 8.03 vorgesehene Gebot über das Mitführen anderer Fahrzeuge als Schubleichter in einem Schubverband,
+
+d) die in § 8.04 Nummer 1 vorgesehenen Gebote über das Mitführen eines Trägerschiffsleichters,
+
+e) das in § 8.04 Nummer 2 Halbsatz 1 vorgesehene Gebot über das Versehen der Spitze eines Schubverbandes nach § 8.04 Nummer 1 mit Ankern nach der Binnenschiffsuntersuchungsordnung oder
+
+f) die in § 8.06 Nummer 1, auch in Verbindung mit Nummer 4, Nummer 2 oder 3 vorgesehenen Gebote über die Kupplungen eines Schubverbandes
+
+nicht eingehalten wird oder werden oder
 
 2. entgegen § 8.15 Nummer 11 die Fortbewegung eines Schubleichters außerhalb eines Schubverbandes anordnet oder zulässt, obwohl die in § 8.05 vorgesehenen Gebote über die Fortbewegung eines Schubleichters außerhalb eines Schubverbandes nicht eingehalten werden.
 
@@ -826,11 +998,17 @@ Ordnungswidrig im Sinne des § 7 Absatz 1 des Binnenschifffahrtsaufgabengesetzes
 
 2. den Ausschluss von Fahrgästen nach § 9.05, auch in Verbindung mit § 9.08,
 
+zuwiderhandelt.
+
 (3) Ordnungswidrig im Sinne des § 7 Absatz 1 des Binnenschifffahrtsaufgabengesetzes handelt, wer gegen eine Vorschrift der Binnenschifffahrtsstraßen-Ordnung verstößt, indem er vorsätzlich oder fahrlässig als Schiffsführer
 
 1. entgegen § 9.02, auch in Verbindung mit § 9.08, ein Fahrgastschiff festmacht oder festmachen lässt,
 
-2. entgegen § 9.03 ein anderes Fahrzeug als ein Fahrgastschiff an einer Anlegestelle der Fahrgastschiffe a)ohne Erlaubnis des Berechtigten festmacht oder festmachen lässt oderb)stillliegen lässt, obwohl der Verkehr der Fahrgastschiffe behindert wird, ohne Erlaubnis des Berechtigten festmacht oder festmachen lässt oder stillliegen lässt, obwohl der Verkehr der Fahrgastschiffe behindert wird,
+2. entgegen § 9.03 ein anderes Fahrzeug als ein Fahrgastschiff an einer Anlegestelle der Fahrgastschiffe
+
+a) ohne Erlaubnis des Berechtigten festmacht oder festmachen lässt oder
+
+b) stillliegen lässt, obwohl der Verkehr der Fahrgastschiffe behindert wird,
 
 3. entgegen § 9.06 Nummer 2, auch in Verbindung mit § 9.08, nicht dafür sorgt, dass die Fahrgäste auf dem Fahrzeug richtig verteilt sind oder der Zugang zu den Aussteigestellen nicht behindert wird, oder
 
@@ -1081,3 +1259,7 @@ Mit Ablauf des 31. Januar 2012 werden aufgehoben:
 Diese Verordnung tritt am 1. Februar 2012 in Kraft.
 
 ### Anlage
+
+(Fundstelle: BGBl. I 2012, Anlageband zu Nr. 1, S. 3 - 271)
+
+Text siehe: BinSchStrO 2012

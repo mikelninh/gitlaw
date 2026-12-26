@@ -2,7 +2,8 @@
 
 **Abkürzung:** BergArbWoFöG
 **Ausfertigungsdatum:** 1951-10-23
-**Stand:** Neugefasst durch Bek. v. 25.7.1997 I 1942;
+**Stand:** zuletzt geändert durch Art. 160 V v. 19.6.2020 I 1328
+**Hinweis:** Neugefasst durch Bek. v. 25.7.1997 I 1942;
 
 ---
 
@@ -53,6 +54,8 @@ d) ehemalige sozialversicherte Arbeitnehmer des Kohlenbergbaues, die wegen einer
 a) wenn dies für die Betreuung der Bergarbeiter erforderlich ist, die in größerer Entfernung von vorhandenen geschlossenen Wohngebieten wohnen, und wenn die Vermietung nur vorübergehend erfolgt; die für das Wohnungs- und Siedlungswesen zuständigen obersten Landesbehörden können den Anteil dieser Wohnungen allgemein oder im Einzelfall bestimmen;
 
 b) wenn hierdurch für einen nach § 4 Abs. 1 Buchstabe a wohnungsberechtigten Arbeitnehmer eine andere Wohnung freigemacht wird, die für Arbeitnehmer des Kohlenbergbaues bestimmt oder nach Gesetz oder Rechtsgeschäft zur Verfügung zu halten ist.
+
+Die Zweckbindung nach § 5 ruht in diesen Fällen nur, solange die Bergarbeiterwohnung einem Wohnungsberechtigten im Sinne des § 4 Abs. 1 Buchstabe d oder dem Nichtwohnungsberechtigten vermietet ist.
 
 (3) Die Eigentümer von Bergarbeiterwohnungen und die sonstigen Verfügungsberechtigten können die Wohnungen an Wohnungsuchende, die wohnungsberechtigt im Sinne des § 4 Abs. 1 Buchstabe d oder nicht wohnungsberechtigt sind, vermieten oder überlassen, wenn ein örtlicher Wohnungsbedarf für Wohnungsberechtigte nicht mehr vorhanden ist, namentlich wenn in zumutbarer Entfernung von den Bergarbeiterwohnungen eine Gelegenheit zur Beschäftigung im Kohlenbergbau wegfällt.
 

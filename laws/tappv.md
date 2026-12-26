@@ -14,39 +14,43 @@ Auf Grund des § 5 Satz 1 der Bundes-Tierärzteordnung in der Fassung der Bekann
 
 ### § 1 — Ziele und Gliederung der tierärztlichen Ausbildung
 
-(1) Ziel der Ausbildung sind wissenschaftlich und praktisch ausgebildete Tierärztinnen oder Tierärzte, die zur eigenverantwortlichen und selbständigen tierärztlichen Berufsausübung im Sinne des § 1 der Bundes-Tierärzteordnung, zur Weiterbildung und zu ständiger Fortbildung befähigt sind. Es sollen vermittelt werden, derer es bedarf, den tierärztlichen Beruf in seiner gesamten Breite verantwortlich unter besonderer Berücksichtigung der Qualitätssicherung auszuüben.
+(1) Ziel der Ausbildung sind wissenschaftlich und praktisch ausgebildete Tierärztinnen oder Tierärzte, die zur eigenverantwortlichen und selbständigen tierärztlichen Berufsausübung im Sinne des § 1 der Bundes-Tierärzteordnung, zur Weiterbildung und zu ständiger Fortbildung befähigt sind. Es sollen
 
-1.
+1. die grundlegenden veterinärmedizinischen, naturwissenschaftlichen, fächerübergreifenden und methodischen Kenntnisse,
 
-2.
+2. praktische Fertigkeiten,
 
-3.
+3. geistige und ethische Grundlagen und
 
-4.
+4. die dem Wohle von Mensch, Tier und Umwelt verpflichtete berufliche Einstellung
 
-(2) Die tierärztliche Ausbildung umfasst Die Regelstudienzeit im Sinne des § 10 Abs. 2 des Hochschulrahmengesetzes beträgt für die gesamte Ausbildung fünf Jahre und sechs Monate.
+vermittelt werden, derer es bedarf, den tierärztlichen Beruf in seiner gesamten Breite verantwortlich unter besonderer Berücksichtigung der Qualitätssicherung auszuüben.
 
-1.
+(2) Die tierärztliche Ausbildung umfasst
 
-2.
+1. einen wissenschaftlich-theoretischen Studienteil der Veterinärmedizin von viereinhalb Jahren mit 3.850 Stunden Pflichtlehr- und Wahlpflichtveranstaltungen, die nicht überschritten werden dürfen, an einer Universität oder an einer gleichgestellten Hochschule (Universität), in der die im Hinblick auf die spätere Anwendung im veterinärmedizinischen Bereich notwendigen Grundkenntnisse einschließlich der erforderlichen Bezüge zum innerstaatlichen und europäischen Recht vermittelt werden;
 
-a)
+2. einen praktischen Studienteil von 1.170 Stunden mit
 
-b)
+a) 70 Stunden über Landwirtschaft, Tierzucht und Tierhaltung,
 
-c)
+b) 150 Stunden in der kurativen Praxis einer Tierärztin, eines Tierarztes oder in einer unter tierärztlicher Leitung stehenden Tierklinik,
 
-d)
+c) 75 Stunden in der Hygienekontrolle und Lebensmittelüberwachung und -untersuchung,
 
-e)
+d) 100 Stunden in der Schlachttier- und Fleischuntersuchung,
 
-f)
+e) 75 Stunden im öffentlichen Veterinärwesen,
 
-3.
+f) 700 Stunden in der kurativen tierärztlichen Praxis, in einer unter tierärztlicher Leitung stehenden Tierklinik oder in einem Wahlpraktikum;
 
-a)
+3. folgende Prüfungen:
 
-b)
+a) die Tierärztliche Vorprüfung,
+
+b) die Tierärztliche Prüfung.
+
+Die Regelstudienzeit im Sinne des § 10 Abs. 2 des Hochschulrahmengesetzes beträgt für die gesamte Ausbildung fünf Jahre und sechs Monate.
 
 (3) Die tierärztliche Ausbildung stellt ferner sicher, dass die Kenntnisse und Fähigkeiten nach Artikel 38 Absatz 3 der Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. L 255 vom 30.9.2005, S. 22) in der jeweils geltenden Fassung erworben werden.
 
@@ -68,13 +72,13 @@ b)
 
 (3) Die Abweichungen nach Absatz 1 setzen voraus, dass
 
-1.
+1. die Ausbildungsziele nach § 1 Abs. 1 als Grundlage der Approbation nach § 4 Abs. 1 der Bundes-Tierärzteordnung nicht gefährdet werden,
 
-2.
+2. sichergestellt ist, dass den Anforderungen des Artikels 38 der Richtlinie 2005/36/EG Genüge getan wird,
 
-3.
+3. die Voraussetzungen, unter denen die Universität die Abweichungen rückgängig machen kann, geregelt sind,
 
-4.
+4. ein Wechsel der Universität für Studierende weiterhin möglich bleibt.
 
 (4) Die Universitäten, die von der Abweichung nach Absatz 1 Gebrauch machen, teilen dieses der zuständigen Behörde mit einer Beschreibung des Erprobungsziels und der erwarteten qualitativen Verbesserungen für die tiermedizinische Ausbildung mit. Sie legen auf Anforderung der zuständigen Behörde einen Bericht über die gewonnenen Erfahrungen vor.
 
@@ -84,21 +88,21 @@ b)
 
 (2) Die Zulassung als Modellstudiengang setzt voraus, dass
 
-1.
+1. das Erprobungsziel beschrieben wird und erkennen lässt, welche qualitativen Verbesserungen für die tiermedizinische Ausbildung vom Modellstudiengang erwartet werden,
 
-2.
+2. eine von der Universität zu erlassende besondere Studienordnung besteht,
 
-3.
+3. sichergestellt ist, dass die in der Tierärztlichen Vorprüfung und der Tierärztlichen Prüfung nachzuweisenden Kenntnisse, Fertigkeiten und Fähigkeiten im Modellstudiengang in einer dem Regelstudiengang gleichwertigen Weise geprüft werden,
 
-4.
+4. eine sachgerechte begleitende und abschließende Beurteilung des Modellstudiengangs durch die Universität unter Heranziehung externen Sachverstandes gewährleistet ist,
 
-5.
+5. Mindest- und Höchstdauer des Modellstudiengangs festgelegt sind und Verlängerungsanträge anhand von Beurteilungsergebnissen zu begründen sind,
 
-6.
+6. die Voraussetzungen, unter denen die Universität den Modellstudiengang abbrechen kann, benannt sind,
 
-7.
+7. geregelt ist, wie beim Übergang vom Modellstudiengang in den Regelstudiengang hinsichtlich des Weiterstudiums, der Anrechnung von Studienzeiten und Prüfungen und anderen Studienleistungen verfahren wird, und
 
-8.
+8. festgelegt ist, wie die Anforderungen des Regelstudiums an die Tierärztliche Vorprüfung und die Tierärztliche Prüfung im Modellstudiengang erfüllt werden.
 
 ## Unterabschnitt 1: Allgemeine Vorschriften
 
@@ -116,13 +120,15 @@ Die Studierenden legen die Abschnitte der Tierärztlichen Vorprüfung und die Ti
 
 ### § 7 — Meldung zur Prüfung
 
-(1) Für die Prüfungen der Tierärztlichen Vorprüfung nach den §§ 19 und 22 und vor den Prüfungen der Tierärztlichen Prüfung nach § 29 ist ein Antrag auf Zulassung an den oder die Vorsitzenden des Prüfungsausschusses zu richten. Dem Antrag sind beizufügen: Die Nachweise nach Satz 2 Nr. 1 und 2 sind nur vor der erstmaligen Prüfung an einer Universität beizufügen.
+(1) Für die Prüfungen der Tierärztlichen Vorprüfung nach den §§ 19 und 22 und vor den Prüfungen der Tierärztlichen Prüfung nach § 29 ist ein Antrag auf Zulassung an den oder die Vorsitzenden des Prüfungsausschusses zu richten. Dem Antrag sind beizufügen:
 
-1.
+1. der Personalausweis,
 
-2.
+2. der Nachweis der Hochschulzugangsberechtigung, bei Zeugnissen, die außerhalb des Geltungsbereichs dieser Verordnung erworben wurden, auch der Anerkennungsbescheid der zuständigen Behörde sowie
 
-3.
+3. die erforderlichen Ausbildungsnachweise nach den §§ 20, 23 und 31.
+
+Die Nachweise nach Satz 2 Nr. 1 und 2 sind nur vor der erstmaligen Prüfung an einer Universität beizufügen.
 
 (2) Die Nachweise sind in Urschrift oder in amtlich beglaubigter Ablichtung vorzulegen. Sie können in anderer Form vorgelegt werden, soweit diese im Einzelfall durch den oder die Vorsitzende des Prüfungsausschusses als gleichwertig anerkannt wird. Die Nachweise werden bis zum Abschluss des betreffenden Prüfungsabschnitts zu den Prüfungsakten genommen und anschließend wieder zurückgegeben.
 
@@ -176,17 +182,19 @@ Die Studierenden legen die Abschnitte der Tierärztlichen Vorprüfung und die Ti
 
 ### § 14 — Bewertung der Prüfungsleistungen
 
-(1) Über den Verlauf der mündlichen Prüfung hat der Prüfer oder die Prüferin oder ein von dem oder der Vorsitzenden bestimmter Protokollführer oder bestimmte Protokollführerin jeweils eine Niederschrift nach dem Muster der Anlage 2 anzufertigen, aus der der Gegenstand der Prüfung und die Bewertung der Leistungen ersichtlich sind. Die Prüfungsleistungen werden von den Prüfern oder Prüferinnen mit folgenden Prüfungsnoten bewertet: Die Prüfungsnote "nicht ausreichend" darf vorbehaltlich des § 15 bei einer mündlichen Prüfung nur erteilt werden, wenn die Studierenden mindestens 20 Minuten geprüft worden sind. Sie ist in der Niederschrift nachvollziehbar zu begründen.
+(1) Über den Verlauf der mündlichen Prüfung hat der Prüfer oder die Prüferin oder ein von dem oder der Vorsitzenden bestimmter Protokollführer oder bestimmte Protokollführerin jeweils eine Niederschrift nach dem Muster der Anlage 2 anzufertigen, aus der der Gegenstand der Prüfung und die Bewertung der Leistungen ersichtlich sind. Die Prüfungsleistungen werden von den Prüfern oder Prüferinnen mit folgenden Prüfungsnoten bewertet:
 
-1.
+1. "sehr gut" (1) = eine hervorragende Leistung,
 
-2.
+2. "gut" (2) = eine Leistung, die erheblich über den durchschnittlichen Anforderungen liegt,
 
-3.
+3. "befriedigend" (3) = eine Leistung, die in jeder Hinsicht durchschnittlichen Anforderungen gerecht wird,
 
-4.
+4. "ausreichend" (4) = eine Leistung, die trotz ihrer Mängel noch den Anforderungen genügt,
 
-5.
+5. "nicht ausreichend" (5) = eine Leistung, die wegen erheblicher Mängel den Anforderungen nicht mehr genügt.
+
+Die Prüfungsnote "nicht ausreichend" darf vorbehaltlich des § 15 bei einer mündlichen Prüfung nur erteilt werden, wenn die Studierenden mindestens 20 Minuten geprüft worden sind. Sie ist in der Niederschrift nachvollziehbar zu begründen.
 
 (2) Die Universität legt für Prüfungen, die durch Lösung schriftlich oder elektronisch gestellter Aufgaben, bei denen anzugeben ist, welche der mit den Aufgaben vorgelegten Antworten für zutreffend gehalten werden (Multiple Choice), durchgeführt werden, vor der Prüfung einen verbindlichen Bewertungsrahmen fest.
 
@@ -206,13 +214,13 @@ Stören Studierende den ordnungsgemäßen Ablauf der Prüfung oder unternehmen s
 
 (4) Das Gesamtergebnis der Tierärztlichen Vorprüfung und der Tierärztlichen Prüfung ergibt sich jeweils aus dem Durchschnitt der in den zugehörigen Prüfungen erzielten Prüfungsnoten für die Prüfungsfächer. Die Durchschnittsnote ist auf zwei Dezimalstellen zu berechnen, dabei bleibt die dritte Dezimalstelle unberücksichtigt. Die Gesamtnote lautet:
 
-1.
+1. "sehr gut" bei einem Zahlenwert bis 1,49
 
-2.
+2. "gut" bei einem Zahlenwert von 1,50 bis 2,49
 
-3.
+3. "befriedigend" bei einem Zahlenwert von 2,50 bis 3,49
 
-4.
+4. "ausreichend" bei einem Zahlenwert von 3,50 bis 4,00.
 
 (5) Über das Bestehen der Tierärztlichen Vorprüfung wird ein Zeugnis nach dem Muster der Anlage 4 und über das Bestehen der Tierärztlichen Prüfung ein Zeugnis nach dem Muster der Anlage 5 erstellt, in dem jeweils neben dem Gesamtergebnis der Zahlenwert in Klammern anzugeben ist. Haben Studierende die Tierärztliche Vorprüfung oder die Tierärztliche Prüfung nicht bestanden, wird ein Gesamtergebnis nicht ermittelt; sind nach § 65 Prüfungen angerechnet worden, so wird ein Gesamtergebnis nicht ermittelt, es sei denn, der oder die Vorsitzende des Prüfungsausschusses stellt fest, dass die im Übrigen erzielten Prüfungsnoten die Ermittlung eines aussagekräftigen Gesamtergebnisses zulassen.
 
@@ -228,36 +236,37 @@ Stören Studierende den ordnungsgemäßen Ablauf der Prüfung oder unternehmen s
 
 Der oder die Vorsitzende teilt nach Abschluss der Tierärztlichen Prüfung der zuständigen Stelle die Namen der Studierenden und die Prüfungsergebnisse mit.
 
-## Unterabschnitt 2: Naturwissenschaftlicher Abschnitt der
-Tierärztlichen Vorprüfung (Vorphysikum)
+## Unterabschnitt 2: Naturwissenschaftlicher Abschnitt der Tierärztlichen Vorprüfung (Vorphysikum)
 
 ### § 19 — Prüfungsfächer
 
-Das Vorphysikum umfasst die Prüfungsfächer Die Prüfungen sollen bis zum Ende des ersten Studienjahres abgelegt werden.
+Das Vorphysikum umfasst die Prüfungsfächer
 
-1.
+1. Physik einschließlich der Grundlagen des physikalischen Strahlenschutzes,
 
-2.
+2. Chemie,
 
-3.
+3. Zoologie und
 
-4.
+4. Botanik der Futter-, Gift- und Heilpflanzen.
+
+Die Prüfungen sollen bis zum Ende des ersten Studienjahres abgelegt werden.
 
 ### § 20 — Nachweise
 
 (1) Für die Zulassung zu den Prüfungen sind folgende Nachweise erforderlich:
 
-1.
+1. Bescheinigung über die regelmäßige und erfolgreiche Teilnahme an den von der Universität für das Prüfungsfach festgelegten Seminaren oder Übungen in
 
-a)
+a) Physik einschließlich der Grundlagen des physikalischen Strahlenschutzes,
 
-b)
+b) Chemie,
 
-c)
+c) Zoologie und
 
-d)
+d) Botanik der Futter-, Gift- und Heilpflanzen;
 
-2.
+2. Bescheinigung über die regelmäßige und erfolgreiche Teilnahme an einem von der Universität durchgeführten oder von der oder dem Vorsitzenden des Prüfungsausschusses als gleichwertig anerkannten Kursus der medizinischen Terminologie; dieser Nachweis kann dadurch ersetzt werden, dass Lateinkenntnisse oder Griechischkenntnisse nach der Maßgabe des Beschlusses der Kultusministerkonferenz vom 26. Oktober 1979 (GMBl 1980 S. 642) nachgewiesen werden.
 
 (2) Die Universität kann den Studierenden anbieten, innerhalb des ersten Monats nach Beginn des ersten Studiensemesters in einer mündlichen Prüfung nachzuweisen, dass sie über ausreichende Kenntnisse in den in Absatz 1 Nr. 1 Buchstabe a bis d genannten Fächern verfügen. Der Nachweis der ausreichenden Kenntnisse gemäß § 21 in einem oder mehreren dieser Fächer gilt als bestandene Prüfung im Sinne des § 19 und als Nachweis im Sinne von Absatz 1. Bei Nichtbestehen der Prüfung in einem Fach oder in mehreren Fächern nach Satz 1 gilt die Prüfung als nicht abgelegt.
 
@@ -265,46 +274,47 @@ d)
 
 Die Prüfungen in den Prüfungsfächern Physik einschließlich der Grundlagen des physikalischen Strahlenschutzes, Chemie, Zoologie und Botanik der Futter-, Gift- und Heilpflanzen erstrecken sich auf die für das Verständnis naturwissenschaftlicher Vorgänge und für die spätere Anwendung im veterinärmedizinischen Bereich wesentlichen Grundkenntnisse.
 
-## Unterabschnitt 3: Anatomisch-physiologischer Abschnitt der
-Tierärztlichen Vorprüfung (Physikum)
+## Unterabschnitt 3: Anatomisch-physiologischer Abschnitt der Tierärztlichen Vorprüfung (Physikum)
 
 ### § 22 — Prüfungsfächer
 
-Das Physikum umfasst die Prüfungsfächer Die Prüfungen sollen bis zum Ende des zweiten Studienjahres abgelegt werden.
+Das Physikum umfasst die Prüfungsfächer
 
-1.
+1. Anatomie,
 
-2.
+2. Histologie und Embryologie,
 
-3.
+3. Physiologie,
 
-4.
+4. Biochemie und
 
-5.
+5. Tierzucht und Genetik einschließlich Tierbeurteilung.
+
+Die Prüfungen sollen bis zum Ende des zweiten Studienjahres abgelegt werden.
 
 ### § 23 — Nachweise
 
 (1) Für die Zulassung zu Prüfungen sind folgende Nachweise erforderlich:
 
-1.
+1. das Zeugnis über das Bestehen des Vorphysikums vor nicht mehr als eineinhalb Studienjahren;
 
-2.
+2. Bescheinigung über die regelmäßige und erfolgreiche Teilnahme an den von der Universität für das jeweilige Prüfungsfach festgelegten Seminaren oder Übungen in
 
-a)
+a) Anatomie,
 
-b)
+b) Histologie,
 
-c)
+c) Embryologie,
 
-d)
+d) Physiologie,
 
-e)
+e) Biochemie und
 
-f)
+f) Tierzucht und Genetik einschließlich Tierbeurteilung;
 
-3.
+3. Bescheinigung der Universität über eine 70-stündige Übung innerhalb von zwei aufeinander folgenden Wochen über Landwirtschaft, Tierzucht und Tierhaltung auf einem Lehrgut;
 
-4.
+4. Bescheinigung der Universität über die regelmäßige und erfolgreiche Teilnahme von mindestens 84 Stunden an Wahlpflichtveranstaltungen in Fächern nach Nummer 2.
 
 (2) Die Voraussetzung nach Absatz 1 Nr. 3 gilt auch als erfüllt, wenn eine abgeschlossene landwirtschaftliche Ausbildung, ein vierwöchiges landwirtschaftliches Praktikum in einem anerkannten Lehrbetrieb oder eine andere vergleichbare und von der Universität anerkannte Ausbildung absolviert wurde.
 
@@ -334,45 +344,45 @@ In dem Prüfungsfach Tierzucht und Genetik einschließlich Tierbeurteilung haben
 
 Die Tierärztliche Prüfung umfasst die Prüfungen in den Fächern:
 
-1.
+1. Tierhaltung und Tierhygiene,
 
-2.
+2. Tierschutz und Ethologie,
 
-3.
+3. Tierernährung,
 
-4.
+4. Klinische Propädeutik,
 
-5.
+5. Virologie,
 
-6.
+6. Bakteriologie und Mykologie,
 
-7.
+7. Parasitologie,
 
-8.
+8. Tierseuchenbekämpfung und Infektionsepidemiologie,
 
-9.
+9. Pharmakologie und Toxikologie,
 
-10.
+10. Arznei- und Betäubungsmittelrecht,
 
-11.
+11. Geflügelkrankheiten,
 
-12.
+12. Radiologie,
 
-13.
+13. Allgemeine Pathologie und Spezielle pathologische Anatomie und Histologie,
 
-14.
+14. Lebensmittelkunde einschließlich Lebensmittelhygiene,
 
-15.
+15. Fleischhygiene,
 
-16.
+16. Milchkunde,
 
-17.
+17. Reproduktionsmedizin,
 
-18.
+18. Innere Medizin,
 
-19.
+19. Chirurgie und Anästhesiologie und
 
-20.
+20. Gerichtliche Veterinärmedizin, Berufs- und Standesrecht.
 
 ### § 30 — Besondere Vorschriften für die Abschlussprüfungen
 
@@ -382,19 +392,19 @@ Die Prüfungen in den Fächern Allgemeine Pathologie und Spezielle pathologische
 
 (1) Für die Zulassung zu Prüfungen sind folgende Nachweise erforderlich:
 
-1.
+1. Zeugnis über die Tierärztliche Vorprüfung;
 
-2.
+2. Bescheinigungen über die regelmäßige und erfolgreiche Teilnahme an den von der Universität für das jeweilige Prüfungsfach der Tierärztlichen Prüfung festgelegten Seminaren oder Übungen;
 
-3.
+3. Bescheinigung über die Teilnahme an einem für das jeweilige Prüfungsfach erforderlichen praktischen Studienteil nach den §§ 54 bis 62 oder eine andere vergleichbare, von der Universität anerkannte Ersatzausbildung.
 
 (2) Vor Abschluss der Prüfungen nach § 30 sind außerdem folgende Nachweise erforderlich:
 
-1.
+1. Bescheinigung über die regelmäßige und erfolgreiche Teilnahme an den Lehrveranstaltungen der Biometrie, Futtermittelkunde, Immunologie,
 
-2.
+2. Bescheinigung über ein Studium der Tiermedizin von mindestens insgesamt fünfeinhalb Studienjahren, davon mindesten drei Studienjahren nach dem Bestehen der Tierärztlichen Vorprüfung und
 
-3.
+3. Bescheinigung über die regelmäßige und erfolgreiche Teilnahme an mindestens 224 Stunden Wahlpflichtveranstaltungen, wobei Stunden aus Wahlpflichtveranstaltungen nach § 23 Abs. 1 Nr. 4 nicht berücksichtigt werden.
 
 ## Unterabschnitt 5: Lehrinhalte und Studienfächer
 
@@ -446,28 +456,27 @@ In dem Prüfungsfach Geflügelkrankheiten haben die Studierenden ihre Kenntnisse
 
 (1) Die Prüfung in dem Prüfungsfach Radiologie erstreckt sich auf
 
-1.
+1. die Eigenschaften und Wirkungen ionisierender Strahlen,
 
-2.
+2. Grundlagen der Strahlenbiologie,
 
-3.
+3. Wirkungen ionisierender Strahlen auf Menschen, Tiere, Lebensmittel, Futtermittel und die Umwelt,
 
-4.
+4. Methoden zum Nachweis der Strahlenwirkungen und zur Dosisermittlung bei Beschäftigten und Tier-Betreuungspersonen,
 
-5.
+5. Nachweismethoden über Kontamination mit radioaktiven Stoffen,
 
-6.
+6. physikalisch-technische Prinzipien und Anwendungsgrundsätze bildgebender diagnostischer Verfahren einschließlich der Darstellung von Alternativen zur Anwendung ionisierender Strahlen,
 
-7.
+7. Grundlagen der Strahlentherapie sowie
 
-8.
+8. den gesetzlichen, praktischen und technischen Strahlenschutz der Beschäftigten und der Tier-Betreuungspersonen (Prüfungsinhalte aus den Nummern 4 bis 8 des Grundkurses im Strahlenschutz nach Anlage 1 der Richtlinie Strahlenschutz in der Tierheilkunde; GMBl 2005 S. 666).
 
 (2) Die erfolgreich abgelegte Prüfung nach Absatz 1 wird als Grundkurs im Strahlenschutz nach Anlage 1 der Richtlinie Strahlenschutz in der Tierheilkunde anerkannt, wenn die zuständige Stelle vorher festgestellt hat, dass die Voraussetzungen (Lehrinhalte aus Anlage 1 der Richtlinie Strahlenschutz in der Tierheilkunde) erfüllt sind.
 
 (3) Der Erwerb der Sachkunde für den Bereich der Röntgendiagnostik kann erst nach erfolgreich abgelegter Prüfung in dem Prüfungsfach Radiologie während der klinischen Ausbildung begonnen werden und richtet sich nach den Vorgaben der Richtlinie Strahlenschutz in der Tierheilkunde.
 
-### § 44 — Allgemeine Pathologie und Spezielle pathologische Anatomie und
-Histologie
+### § 44 — Allgemeine Pathologie und Spezielle pathologische Anatomie und Histologie
 
 In dem Prüfungsfach Allgemeine Pathologie und Spezielle pathologische Anatomie und Histologie haben die Studierenden nachzuweisen, dass sie sich die grundlegenden Kenntnisse über die Entstehung und den Verlauf, die Merkmale und die Benennung krankhafter Prozesse angeeignet haben. Ferner haben sie pathologisch-histologische Präparate zu bestimmen und zu erläutern, die Obduktion eines Tierkörpers auszuführen oder ein Organ oder mehrere Organe zu untersuchen, die Befunde zu erläutern und anschließend niederzuschreiben sowie ihre Kenntnisse über feststellbare Krankheitsprozesse und ihre Pathogenese nachzuweisen.
 
@@ -515,9 +524,7 @@ In dem Querschnittsunterricht sind die Studierenden auf der Grundlage der währe
 
 Die Praktika nach diesem Abschnitt werden außerhalb der Vorlesungszeit und in der Regel ganztägig entsprechend dem Arbeitsanfall in angemessenem Umfang an allen Wochentagen in den jeweiligen Einrichtungen abgeleistet. Der Zeitpunkt der Ableistung wird von der Universität festgelegt.
 
-## Unterabschnitt 1: Die Ausbildung in Kontrolltätigkeiten, 
--methoden und -techniken für den Lebensmittelbereich einschließlich der 
-Überprüfung von Frischfleisch
+## Unterabschnitt 1: Die Ausbildung in Kontrolltätigkeiten, -methoden und -techniken für den Lebensmittelbereich einschließlich der Überprüfung von Frischfleisch
 
 ### § 55 — Ausbildungsstätten, Dauer
 
@@ -535,8 +542,7 @@ Die Praktika nach diesem Abschnitt werden außerhalb der Vorlesungszeit und in d
 
 (3) Die Studierenden erhalten über die Ausbildung nach § 55 Abs. 1 und 2 Bescheinigungen nach den Anlagen 6 und 7.
 
-## Unterabschnitt 2: Die Ausbildung in der kurativen 
-tierärztlichen Praxis oder in einer Tierklinik
+## Unterabschnitt 2: Die Ausbildung in der kurativen tierärztlichen Praxis oder in einer Tierklinik
 
 ### § 57 — Ausbildungsstätten, Dauer
 
@@ -550,11 +556,11 @@ tierärztlichen Praxis oder in einer Tierklinik
 
 (1) Die Ausbildung in der kurativen tierärztlichen Praxis darf nur bei Tierärztinnen oder Tierärzten abgeleistet werden, die
 
-1.
+1. seit mindestens zwei Jahren eine Praxis selbständig ausüben,
 
-2.
+2. eine tierärztliche Hausapotheke betreiben und
 
-3.
+3. in den vor Beginn der Ausbildung liegenden zwei Jahren berufsrechtlich nicht bestraft worden sind.
 
 (2) Während der praktischen Ausbildung nach § 57 haben sich die Studierenden unter der Aufsicht, Leitung und Verantwortung des Praxisinhabers auf allen Gebieten des betreffenden tierärztlichen Tätigkeitsbereichs einzubringen.
 
@@ -572,24 +578,25 @@ tierärztlichen Praxis oder in einer Tierklinik
 
 ### § 60 — Ausbildungsstätten, Dauer
 
-Ein Teil des Praktikums nach § 57 Abs. 2 von mindestens 75 Stunden innerhalb von zwei Wochen und höchstens 350 Stunden innerhalb von acht Wochen kann abgeleistet werden Die Studierenden erhalten über die Ausbildung eine Bescheinigung nach Anlage 11.
+Ein Teil des Praktikums nach § 57 Abs. 2 von mindestens 75 Stunden innerhalb von zwei Wochen und höchstens 350 Stunden innerhalb von acht Wochen kann abgeleistet werden
 
-1.
+1. in einem Institut einer Universität einer naturwissenschaftlich-medizinischen Fachrichtung,
 
-2.
+2. in einer Forschungsanstalt des Bundes und der Länder mit naturwissenschaftlich-medizinischer Aufgabenstellung,
 
-3.
+3. in einer Veterinäruntersuchungseinrichtung,
 
-4.
+4. in einer Dienststelle der Veterinärverwaltung,
 
-5.
+5. bei einem staatlichen oder staatlich geförderten Tiergesundheitsdienst, bei einem Tiergesundheitsamt oder bei einer Besamungsstation,
 
-6.
+6. in der pharmazeutischen Industrie in der Entwicklung, Herstellung und Prüfung von Arzneimitteln, in der Lebensmittelindustrie in der Herstellung und Prüfung von Lebensmitteln tierischer Herkunft oder in der Futtermittelindustrie in der Herstellung und Prüfung von Mischfuttermitteln oder
 
-7.
+7. in wissenschaftlich geleiteten zoologischen Gärten.
 
-## Unterabschnitt 4: Die praktische Ausbildung im öffentlichen 
-Veterinärwesen
+Die Studierenden erhalten über die Ausbildung eine Bescheinigung nach Anlage 11.
+
+## Unterabschnitt 4: Die praktische Ausbildung im öffentlichen Veterinärwesen
 
 ### § 61 — Ausbildungsstätten, Dauer
 
@@ -605,19 +612,21 @@ Die praktische Ausbildung im öffentlichen Veterinärwesen dauert 75 Stunden inn
 
 ### § 63 — Antrag auf Approbation
 
-(1) Der Antrag auf Approbation als Tierärztin oder Tierarzt ist an die zuständige Behörde des Landes zu richten, in dem der Antragsteller oder die Antragstellerin die Tierärztliche Prüfung bestanden hat. Dem Antrag sind beizufügen: Ist ein Antragsteller oder eine Antragstellerin, der oder die nicht Staatsangehöriger oder Staatsangehörige eines der übrigen Mitgliedstaaten der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder eines Vertragsstaates, dem Deutschland und die Europäische Gemeinschaft oder Deutschland und die Europäische Union vertraglich einen entsprechenden Rechtsanspruch eingeräumt haben, ist, weniger als zwei Jahre im Inland polizeilich gemeldet, so hat er oder sie dem Antrag ferner eine Bescheinigung nach Absatz 3 Satz 1 oder, sofern eine solche nicht beigebracht werden kann, eine Erklärung beizufügen, aus der hervorgeht, ob er oder sie in dem Staat seines oder ihres bisherigen Aufenthalts vorbestraft ist, ob dort gegen ihn oder sie ein gerichtliches Strafverfahren oder staatsanwaltliches Ermittlungsverfahren anhängig ist oder ob ihm oder ihr dort auf Grund von Disziplinar- oder Verwaltungsmaßnahmen die Ausübung des tierärztlichen Berufs untersagt worden ist.
+(1) Der Antrag auf Approbation als Tierärztin oder Tierarzt ist an die zuständige Behörde des Landes zu richten, in dem der Antragsteller oder die Antragstellerin die Tierärztliche Prüfung bestanden hat. Dem Antrag sind beizufügen:
 
-1.
+1. der Personalausweis oder bei Ausländern oder Ausländerinnen der Reisepass oder ein sonstiger Identitätsnachweis des Antragstellers oder der Antragstellerin,
 
-2.
+2. eine Erklärung darüber, ob gegen den Antragsteller oder die Antragstellerin ein gerichtliches Strafverfahren oder ein staatsanwaltschaftliches Ermittlungsverfahren anhängig ist,
 
-3.
+3. eine ärztliche Bescheinigung, die nicht älter als einen Monat sein darf, aus der hervorgeht, dass der Antragsteller oder die Antragstellerin nicht in gesundheitlicher Hinsicht zur Ausübung des Berufs ungeeignet ist,
 
-4.
+4. (weggefallen)
 
-5.
+5. ein amtliches Führungszeugnis, das nicht früher als einen Monat vor der Vorlage ausgestellt sein darf,
 
-6.
+6. das Zeugnis über die Tierärztliche Prüfung.
+
+Ist ein Antragsteller oder eine Antragstellerin, der oder die nicht Staatsangehöriger oder Staatsangehörige eines der übrigen Mitgliedstaaten der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder eines Vertragsstaates, dem Deutschland und die Europäische Gemeinschaft oder Deutschland und die Europäische Union vertraglich einen entsprechenden Rechtsanspruch eingeräumt haben, ist, weniger als zwei Jahre im Inland polizeilich gemeldet, so hat er oder sie dem Antrag ferner eine Bescheinigung nach Absatz 3 Satz 1 oder, sofern eine solche nicht beigebracht werden kann, eine Erklärung beizufügen, aus der hervorgeht, ob er oder sie in dem Staat seines oder ihres bisherigen Aufenthalts vorbestraft ist, ob dort gegen ihn oder sie ein gerichtliches Strafverfahren oder staatsanwaltliches Ermittlungsverfahren anhängig ist oder ob ihm oder ihr dort auf Grund von Disziplinar- oder Verwaltungsmaßnahmen die Ausübung des tierärztlichen Berufs untersagt worden ist.
 
 (1a) Bestehen begründete Zweifel an der Identität des Antragstellers, insbesondere auf Grund unterschiedlicher Namensbezeichnungen in den eingereichten Unterlagen, hat der Antragsteller seine Identität zudem durch die Vorlage einer beglaubigten Kopie der Geburtsurkunde oder eines Auszugs aus dem Familienbuch der Eltern, bei Verheirateten auch der Heiratsurkunde oder eines Auszugs aus dem für die Ehe geführten Familienbuch nachzuweisen.
 
@@ -641,9 +650,9 @@ Die Approbationsurkunde wird nach dem Muster der Anlage 13 erteilt. Sie ist dem 
 
 (1) Auf Studienzeiten werden, soweit Gleichwertigkeit gegeben ist, ganz oder teilweise angerechnet
 
-1.
+1. Zeiten eines im Inland betriebenen verwandten Studiums an einer Universität,
 
-2.
+2. Zeiten eines im Ausland betriebenen veterinärmedizinischen Studiums oder eines verwandten Studiums an einer Universität.
 
 (2) Unter den Voraussetzungen des Absatzes 1 sind Prüfungen anzuerkennen, die im Rahmen eines Studiums nach Absatz 1 Nr. 1 und 2 abgelegt worden sind.
 
@@ -653,27 +662,31 @@ Die Approbationsurkunde wird nach dem Muster der Anlage 13 erteilt. Sie ist dem 
 
 ### § 66 — Zuständige Stelle
 
-(1) Die Entscheidungen nach § 65 trifft die Universität des Landes, in dem der Antragsteller oder die Antragstellerin im Geltungsbereich dieser Verordnung Im Falle des Satzes 1 Nr. 2 ist der Antrag nach § 65 mit dem Antrag auf Einschreibung oder Zulassung zu stellen; eine Entscheidung nach § 65 ist mit der Entscheidung über die Einschreibung oder Zulassung zu verbinden.
+(1) Die Entscheidungen nach § 65 trifft die Universität des Landes, in dem der Antragsteller oder die Antragstellerin im Geltungsbereich dieser Verordnung
 
-1.
+1. für das Studium der Veterinärmedizin eingeschrieben oder zugelassen ist oder
 
-2.
+2. einen Antrag auf Einschreibung oder Zulassung für das Studium der Veterinärmedizin gestellt hat.
+
+Im Falle des Satzes 1 Nr. 2 ist der Antrag nach § 65 mit dem Antrag auf Einschreibung oder Zulassung zu stellen; eine Entscheidung nach § 65 ist mit der Entscheidung über die Einschreibung oder Zulassung zu verbinden.
 
 (2) Der Antragsteller oder die Antragstellerin erhält über die getroffene Entscheidung eine Bescheinigung. Die Bescheinigung gilt nach Maßgabe ihres Inhalts als Nachweis im Sinne der §§ 20, 23 und 31.
 
 ### § 67 — Ausnahmen
 
-Die Universität, an der der oder die Studierende eingeschrieben ist, kann auf Antrag Ausnahmen zulassen von soweit dies zur Vermeidung einer unbeabsichtigten Härte erforderlich ist und das Ziel der Ausbildung nicht beeinträchtigt wird. Nach Satz 1 Nr. 2 bis 5 erteilte Ausnahmen gelten nach Maßgabe ihres Inhalts als Nachweis auch für die Zulassung zu den nachfolgenden Prüfungen.
+Die Universität, an der der oder die Studierende eingeschrieben ist, kann auf Antrag Ausnahmen zulassen von
 
-1.
+1. § 6,
 
-2.
+2. § 20 Abs. 2 Satz 1 im Hinblick auf den vorgeschriebenen Zeitraum zur Ablegung der Prüfung,
 
-3.
+3. § 23 Abs. 1 Nr. 1, dass der Bewerber oder die Bewerberin für die Zulassung zur Prüfung das Vorphysikum vor nicht mehr als eineinhalb Studienjahren bestanden haben muss,
 
-4.
+4. § 31 Abs. 2 Nr. 2, dass der Bewerber oder die Bewerberin für die Zulassung zur Prüfung nach dem Bestehen der Tierärztlichen Vorprüfung mindestens drei Studienjahre Veterinärmedizin studiert haben muss,
 
-5.
+5. § 58 Abs. 1 Nr. 1 im Hinblick auf die Dauer der selbständigen Praxisausübung,
+
+soweit dies zur Vermeidung einer unbeabsichtigten Härte erforderlich ist und das Ziel der Ausbildung nicht beeinträchtigt wird. Nach Satz 1 Nr. 2 bis 5 erteilte Ausnahmen gelten nach Maßgabe ihres Inhalts als Nachweis auch für die Zulassung zu den nachfolgenden Prüfungen.
 
 ### § 68 — Übergangsvorschriften
 
@@ -693,122 +706,482 @@ Die Universität, an der der oder die Studierende eingeschrieben ist, kann auf A
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage 1 — (zu § 2 Abs. 1, 2 und 3)
+### Anlage 1 — (zu § 2 Abs. 1, 2 und 3) Fachgebiete und Gesamtstundenzahlen *)
 
-(Fundstelle des Originaltextes: BGBl. I 2006, 1841 - 1842)-----
+(Fundstelle des Originaltextes: BGBl. I 2006, 1841 - 1842)
 
-*)
+| 1. | Physik einschließlich Grundlagen der Strahlenphysik | 56 Std. |
+| --- | --- | --- |
+| 2. | Chemie | 126 Std. |
+| 3. | Zoologie | 70 Std. |
+| 4. | Botanik der Futter-, Gift- und Heilpflanzen | 70 Std. |
+| 5. | Biometrie | 28 Std. |
+| 6. | Berufsfelderkundung (Medizinische Terminologie, Geschichte der Veterinärmedizin, Berufskunde) | 42 Std. |
+| 7. | Anatomie | 224 Std. |
+| 8. | Histologie und Embryologie | 98 Std. |
+| 9. | Landwirtschaftslehre | 28 Std. |
+| 10. | Tierhaltung und Tierhygiene | 56 Std. |
+| 11. | Allgemeine und Klinische Radiologie | 42 Std. |
+| 12. | Physiologie; Biochemie | 280 Std. |
+| 13. | Tierzucht und Genetik einschließlich Tierbeurteilung | 84 Std. |
+| 14. | Klinische Propädeutik | 98 Std. |
+| 15. | Tierschutz und Ethologie | 84 Std. |
+| 16. | Labortierkunde | 14 Std. |
+| 17. | Tierernährung und Futtermittelkunde | 98 Std. |
+| 18. | Gerichtliche Veterinärmedizin, Tierärztliches Berufs- und Standesrecht | 28 Std. |
+| 19. | Geflügelkrankheiten | 28 Std. |
+| 20. | Pharmakologie und Toxikologie einschließlich Klinischer Pharmakologie; Arznei- und Betäubungsmittelrecht, Arzneiverordnungs- und anfertigungslehre, Rückstandsbildung und -vermeidung, Risikoerfassung | 126 Std. |
+| 21. | Bakteriologie, Mykologie, Virologie, Parasitologie, Immunologie, Tierseuchenbekämpfung, Epidemiologie | 266 Std. |
+| 22. | Krankheiten der Reptilien, Amphibien, Fische sowie der Bienen | 28 Std. |
+| 23. | Allgemeine Pathologie, Spezielle pathologische Anatomie und Histologie einschließlich Obduktionen | 182 Std. |
+| 24. | Innere Medizin einschließlich Laboratoriumsdiagnostik, Diätetik Reproduktionsmedizin einschließlich Neugeborenen- und Euterkrankheiten Chirurgie und Anästhesiologie, Augenkrankheiten, Zahnheilkunde, Huf- und Klauenkrankheiten Bestandsbetreuung und Ambulatorik | 420 Std. |
+| 25. | Lebensmittelkunde einschließlich Lebensmittelhygiene, Technologie und Qualitätssicherung, Lebensmitteltoxikologie, Rückstandsbeurteilung, Lebensmittelrecht und Untersuchung von Lebensmitteln; Milchkunde einschließlich Technologie und Qualitätssicherung, Mikrobiologie der Milch und Milchuntersuchungen; Fleisch- und Geflügelfleischhygiene einschließlich Technologie und Qualitätssicherung | 252 Std. |
+| 26. | Klinische Ausbildung in den Fächern Nr.19, 22 und 24 | 518 Std. |
+| 27. | Querschnittsunterricht | 196 Std. |
+| 28. | Übungen in Landwirtschaft, Tierzucht und Tierhaltung | 70 Std. |
+| 29. | Praktische Ausbildung in einer tierärztlichen Praxis oder tierärztlichen Klinik | 850 Std. |
+| 30. | Praktische Ausbildung in der Hygienekontrolle, Lebensmittelüberwachung und -untersuchung sowie in der Schlachttier- und Fleischuntersuchung | 175 Std. |
+| 31. | Praktische Ausbildung im öffentlichen Veterinärwesen | 75 Std. |
+| 32. | Wahlpflichtveranstaltungen, an denen der oder die Studierende zusätzlich teilzunehmen hat | 308 Std. |
+|  |  | ----------- |
+|  |  | 5.020 Std. |
+
+-----
+
+*) Die Bezeichnung der Lehrveranstaltungen und eine etwaige Zusammenfassung verschiedener Fachgebiete zu gemeinsamen Lehrveranstaltungen werden durch diese Anlage nicht berührt.
 
 ### Anlage 2 — (zu § 14 Abs. 1)
 
 Fundstelle des Originaltextes: BGBl. I 2006, 1843 - 1844
 
+Prüfungsausschuss für die – Tierärztliche Vorprüfung – Tierärztliche Prüfung –
+
+Prüfer/in: ...................................................................
+
+Institut oder Klinik: ........................................................
+
+Niederschrift über die Prüfung
+
+in ..............................................................(Prüfungsfach)
+
+Der/Die Studierende der Veterinärmedizin
+
+.............................................................................. (Vor- und Zuname)
+
+ist am .........................in dem oben bezeichneten Prüfungsfach geprüft worden.
+
+Nach § 9 Abs. 2 der Verordnung zur Approbation von Tierärztinnen und Tierärzten beteiligte Prüfer/innen:
+
+..........................................
+
+..........................................
+
+Gegenstand der Prüfung: *) ...................................................
+
+..............................................................................
+
+..............................................................................
+
+Bewertung der Leistung: ......................................................
+
+..............................................................................
+
+..............................................................................
+
+.................., den ..................
+
+................................... .................................... (Unterschrift Protokollführer/in, (Unterschrift Prüfer/in) soweit nicht Prüfer/in die Niederschrift gefertigt hat) ----- *) Hier ist der Prüfungsablauf stichwortartig oder dem Inhalt nach wiederzugeben.
+
+Wiederholungsprüfung
+
+am ...........................................
+
+Nach § 17 Abs. 3 Satz 1 der Verordnung zur Approbation von Tierärztinnen und Tierärzten beteiligte Prüfer/innen:
+
+.............................................................................
+
+............................................................................. Bei der Prüfung waren nach § 9 Abs. 3 Satz 2 der Verordnung zur Approbation von Tierärztinnen und Tierärzten zugelassene Studierende – ein/e Vertreter/in der zuständigen Tierärztekammer – nicht – zugegen (falls solche Personen zugegen waren: Der/Die Studierende hat sich mit der Anwesenheit dieser Personen einverstanden erklärt.).
+
+Gegenstand der Prüfung: *)
+
+.............................................................................
+
+.............................................................................
+
+.............................................................................
+
+Bewertung der Leistung:
+
+.............................................................................
+
+.............................................................................
+
+.............................................................................
+
+......................, den .....................
+
+.............................................. .............................. (Unterschrift des weiteren Ausschussmitglieds) (Unterschrift Prüfer/in)
+
+................................................... (Unterschrift Protokollführer/in, soweit nicht Prüfer/in die Niederschrift gefertigt hat)
+
 -----
 
-*)
+*) Hier ist der Prüfungsablauf stichwortartig oder dem Inhalt nach wiederzugeben.
 
 ### Anlage 3 — (zu § 16 Abs. 1)
 
-Fundstelle des Originaltextes: BGBl. I 2006, 1845Der/Die Vorsitzende des Prüfungsausschusses für die Tierärztliche Vorprüfungerhalten und somit am ................*) den naturwissenschaftlichen Abschnitt -----
+Fundstelle des Originaltextes: BGBl. I 2006, 1845
 
-1.
+Der/Die Vorsitzende des Prüfungsausschusses für die Tierärztliche Vorprüfung
 
-2.
+an der ..............................................(Universität)
 
-3.
+in ..................................................(Ort)
 
-4.
+Zeugnis über das Ergebnis des naturwissenschaftlichen Abschnitts der Tierärztlichen Vorprüfung (Vorphysikum)
 
-*)
+Der/Die Studierende der Veterinärmedizin
 
-++)
+.............................................................................. (Vor- und Zuname)
+
+geboren am .................................in................................
+
+hat im naturwissenschaftlichen Abschnitt der Tierärztlichen Vorprüfung
+
+1. in Physik einschließlich der Grundlagen des Strahlenschutzes die Note .....
+
+2. in Chemie die Note ........................................................
+
+3. in Zoologie die Note ......................................................
+
+4. in Botanik der Futter-, Gift- und Heilpflanzen die Note ...................
+
+erhalten und somit am ................*) den naturwissenschaftlichen Abschnitt der Tierärztlichen Vorprüfung bestanden/nicht bestanden ++).
+
+Angerechnete Prüfungen: ......................................................
+
+....................., den ..................... Der/Die Vorsitzende des Prüfungsausschusses
+
+(Siegel)
+
+................................................ (Unterschrift)
+
+-----
+
+*) Datum der letzten Prüfung (bzw. Wiederholungsprüfung).
+
+++) Nichtzutreffendes streichen.
 
 ### Anlage 4 — (zu § 16 Abs. 1 und 4)
 
 Fundstelle des Originaltextes: BGBl. I 2006, 1846
 
-1.
+Der/Die Vorsitzende des Prüfungsausschusses für die Tierärztliche Vorprüfung
 
-2.
+an der ....................................... (Universität)
 
-3.
+in ........................................... (Ort)
 
-4.
+Zeugnis über das Ergebnis des anatomisch-physiologischen Abschnitts der Tierärztlichen Vorprüfung (Physikum) und über das Gesamtergebnis der Tierärztlichen Vorprüfung
 
-5.
+Der/Die Studierende der Veterinärmedizin
+
+............................................................................. (Vor- und Zuname)
+
+geboren am ............................ in ..................................
+
+hat im anatomisch-physiologischen Abschnitt der Tierärztlichen Vorprüfung
+
+1. in Anatomie die Note .....................................................
+
+2. in Histologie und Embryologie die Note ...................................
+
+3. in Physiologie die Note ..................................................
+
+4. in Biochemie die Note ....................................................
+
+5. in Tierzucht und Genetik einschließlich Tierbeurteilung die Note .........
+
+erhalten und somit – unter Berücksichtigung der Prüfungsnoten des Zeugnisses über das Ergebnis im naturwissenschaftlichen Abschnitt der Tierärztlichen Vorprüfung am ................. *) die Tierärztliche Vorprüfung mit dem Gesamtergebnis ..................... bestanden/den anatomisch-physiologischen Abschnitt der Tierärztlichen Vorprüfung nicht bestanden ++).
+
+Angerechnete Prüfungen: .....................................................
+
+..............., den ..................... Der/Die Vorsitzende des Prüfungsausschusses
+
+(Siegel)
+
+.......................................... (Unterschrift) ----- *) Datum der letzten Prüfung (bzw. Wiederholungsprüfung). ++) Nichtzutreffendes streichen.
 
 ### Anlage 5 — (zu § 16 Abs. 1)
 
 Fundstelle des Originaltextes: BGBl. I 2006, 1847 - 1848
 
-1.
+Der/Die Vorsitzende des Prüfungsausschusses für die Tierärztliche Prüfung
 
-2.
+an der ................................(Universität)
 
-3.
+in ....................................(Ort)
 
-4.
+Zeugnis über das Ergebnis der Tierärztlichen Prüfung und das Gesamtergebnis der Tierärztlichen Prüfung
 
-5.
+Der/Die Studierende der Veterinärmedizin
 
-6.
+.............................................................................. (Vor- und Zuname)
 
-7.
+geboren am ........................in ........................................
 
-8.
+hat in der Tierärztlichen Prüfung
 
-9.
+1. in Tierhaltung und Tierhygiene die Note ...................................
 
-10.
+2. in Tierschutz und Ethologie die Note ......................................
 
-11.
+3. in Tierernährung die Note .................................................
 
-12.
+4. in Klinischer Propädeutik die Note ........................................
 
-13.
+5. in Virologie die Note .....................................................
 
-14.
+6. in Bakteriologie und Mykologie die Note ...................................
 
-15.
+7. in Parasitologie die Note .................................................
 
-16.
+8. in Tierseuchenbekämpfung und Infektionsepidemiologie die Note .............
 
-17.
+9. in Pharmakologie und Toxikologie die Note .................................
 
-18.
+10. in Arznei- und Betäubungsmittelrecht die Note .............................
 
-19.
+11. in Geflügelkrankheiten die Note ...........................................
 
-20.
+12. in Radiologie die Note ....................................................
+
+13. in Allgemeiner Pathologie und Spezieller pathologischer Anatomie und Histologie die Note ..........................................................
+
+14. in Lebensmittelkunde einschließlich Lebensmittelhygiene die Note ..........
+
+15. in Fleischhygiene die Note ................................................
+
+16. in Milchkunde die Note ....................................................
+
+17. in Reproduktionsmedizin die Note ..........................................
+
+18. in Innerer Medizin die Note ...............................................
+
+19. in Chirurgie und Anästhesiologie die Note .................................
+
+20. in Gerichtlicher Veterinärmedizin, Berufs- und Standesrecht die Note ......
+
+erhalten und somit am ................*) die Tierärztliche Prüfung mit dem Gesamtergebnis ...............bestanden/die Tierärztliche Prüfung nicht bestanden ++).
+
+Angerechnete Prüfungen: ..........................................
+
+......................., den .................... Der/Die Vorsitzende des Prüfungsausschusses
+
+(Siegel)
+
+.......................... (Unterschrift)
+
+----- *) Datum der letzten Prüfung (bzw. Wiederholungsprüfung). ++) Nichtzutreffendes streichen.
 
 ### Anlage 6 — (zu § 56 Abs. 3)
 
-(Fundstelle des Originaltextes: BGBl. I 2006, 1849;
+(Fundstelle des Originaltextes: BGBl. I 2006, 1849; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+............................................................................. (Bezeichnung der nach § 55 Abs. 1 zuständigen Stelle)
+
+Bescheinigung über die praktische Ausbildung in Kontrolltätigkeiten, -methoden und -techniken für den Lebensmittelbereich
+
+Der/Die Studierende der Veterinärmedizin
+
+............................................................................. (Vor- und Zuname)
+
+hat in der Zeit vom ...................... bis ..............................
+
+die praktische Ausbildung in Kontrolltätigkeiten, -methoden und -techniken für den Lebensmittelbereich abgeleistet.
+
+Er/Sie hat sich während dieser Zeit unter meiner Aufsicht und Leitung in ..... Stunden in der Beurteilung des Hygienezustandes der Räumlichkeiten und der Anlagen der Betriebe, in der Beurteilung der Verarbeitungstechnologie geübt. Er/Sie hatte ferner Gelegenheit, sich mit Methoden zur Kontrolle des Hygienestatus der Betriebe vertraut zu machen. Darüber hinaus hat er/sie sich unter meiner Leitung in der Überwachung und Untersuchung von Lebensmitteln geübt.
+
+.................., den ........................
+
+(Siegel oder Stempel)
+
+................................................ (Unterschrift der/des ausbildenden Tierärztin/Tierarztes)
 
 ### Anlage 7 — (zu § 56 Abs. 3)
 
-(Fundstelle des Originaltextes: BGBl. I 2016, 3343;
+(Fundstelle des Originaltextes: BGBl. I 2016, 3343; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| (Bezeichnung der zuständigen Behörde) |  |  |  |
+| --- | --- | --- | --- |
+| Bescheinigung über die praktische Ausbildung in der Schlachttier- und Fleischuntersuchung |  |  |  |
+| Der/Die Studierende der Veterinärmedizin (Vor- und Zuname) |  |  |  |
+| hat |  |  |  |
+| 1. | in der Zeit vom | bis |  |
+|  | in dem Schlachthof in, | Tierart:, |  |
+| 2. | in der Zeit vom | bis |  |
+|  | in dem Schlachthof in, | Tierart:, |  |
+| 3. | in der Zeit vom | bis |  |
+|  | in dem Schlachthof in, | Tierart:, |  |
+| die praktische Ausbildung in der Schlachttier- und Fleischuntersuchung abgeleistet. |  |  |  |
+| Zu oben Nummer 1.: Er/Sie hat sich während dieser Zeit Stunden unter meiner Aufsicht und Leitung in der Beurteilung der Schlachttiere und deren Fleisch geübt. Er/Sie hatte ferner Gelegenheit, sich mit dem technischen Ablauf eines Schlachthofes vertraut zu machen. Der Schlachthof entspricht den Voraussetzungen des § 55 Absatz 3 Satz 1 der Verordnung zur Approbation von Tierärztinnen und Tierärzten. |  |  |  |
+|  |  | , | den |
+| (Siegel oder Stempel) | (Unterschrift der/des ausbildenden Tierärztin/Tierarztes) |  |  |
+| Zu oben Nummer 2.: Er/Sie hat sich während dieser Zeit Stunden unter meiner Aufsicht und Leitung in der Beurteilung der Schlachttiere und deren Fleisch geübt. Er/Sie hatte ferner Gelegenheit, sich mit dem technischen Ablauf eines Schlachthofes vertraut zu machen. Der Schlachthof entspricht den Voraussetzungen des § 55 Absatz 3 Satz 1 der Verordnung zur Approbation von Tierärztinnen und Tierärzten. |  |  |  |
+|  |  | , | den |
+| (Siegel oder Stempel) | (Unterschrift der/des ausbildenden Tierärztin/Tierarztes) |  |  |
+| Zu oben Nummer 3.: Er/Sie hat sich während dieser Zeit Stunden unter meiner Aufsicht und Leitung in der Beurteilung der Schlachttiere und deren Fleisch geübt. Er/Sie hatte ferner Gelegenheit, sich mit dem technischen Ablauf eines Schlachthofes vertraut zu machen. Der Schlachthof entspricht den Voraussetzungen des § 55 Absatz 3 Satz 1 der Verordnung zur Approbation von Tierärztinnen und Tierärzten. |  |  |  |
+|  |  | , | den |
+| (Siegel oder Stempel) | (Unterschrift der/des ausbildenden Tierärztin/Tierarztes) |  |  |
 
 ### Anlage 8 — (zu § 58 Abs. 3)
 
 Fundstelle des Originaltextes: BGBl. I 2006, 1851
 
+.............................................................................. (Name und Anschrift Praxisinhaber/in)
+
+Bescheinigung über den ersten Abschnitt der praktischen Ausbildung in der kurativen tierärztlichen Praxis (§ 57 Abs. 1 TAppV)
+
+Der/Die Studierende der Veterinärmedizin
+
+.............................................................................. (Vor- und Zuname)
+
+hat in der Zeit vom ......................... bis ............................
+
+in meiner Praxis die praktische Ausbildung abgeleistet.
+
+Er/Sie ist während dieser Zeit .........Stunden unter meiner Aufsicht, Leitung und Verantwortung auf allen Gebieten meines tierärztlichen Tätigkeitsbereiches unterrichtet und zu regelmäßiger Mitarbeit herangezogen worden.
+
+Ich versichere, dass ich die Voraussetzungen des § 58 Abs. 1 der Verordnung zur Approbation von Tierärztinnen und Tierärzten erfülle.
+
+........................., den ...............
+
+(Stempel)
+
+.............................................. (Unterschrift Praxisinhaber/in)
+
 ### Anlage 9 — (zu § 58 Abs. 3)
 
 Fundstelle des Originaltextes: BGBl. I 2006, 1852
+
+.............................................................................. (Name und Anschrift Praxisinhaber/in)
+
+Bescheinigung über den zweiten Abschnitt der praktischen Ausbildung in der kurativen tierärztlichen Praxis (§ 57 Abs. 2 TAppV)
+
+Der/Die Studierende der Veterinärmedizin
+
+.............................................................................. (Vor- und Zuname)
+
+hat in der Zeit vom .................... bis .................................
+
+(.........Stunden) in meiner Praxis die praktische Ausbildung nach § 58 abgeleistet.
+
+Ich versichere, dass ich die Voraussetzungen des § 58 Abs. 1 der Verordnung zur Approbation von Tierärztinnen und Tierärzten erfülle.
+
+..................., den ...................
+
+(Stempel)
+
+............................................ (Unterschrift Praxisinhaber/in)
 
 ### Anlage 10 — (zu § 59 Abs. 3)
 
 Fundstelle des Originaltextes: BGBl. I 2006, 1853
 
+.............................................................................. (Bezeichnung der Tierklinik)
+
+Bescheinigung über die praktische Ausbildung in einer Tierklinik
+
+Der/Die Studierende der Veterinärmedizin
+
+.............................................................................. (Vor- und Zuname)
+
+hat in der Zeit vom .................... bis ...............(.........Stunden)
+
+in ........................................................................... (Bezeichnung der Tierklinik)
+
+die praktische Ausbildung nach § 59 der Verordnung zur Approbation von Tierärztinnen und Tierärzten abgeleistet.
+
+...................., den .....................
+
+(Siegel oder Stempel)
+
+............................................... (Unterschrift Leiter/in der Tierklinik)
+
 ### Anlage 11 — (zu § 60 Satz 2)
 
 Fundstelle des Originaltextes: BGBl. I 2006, 1854
 
+.............................................................................. (Bezeichnung der Ausbildungsstätte)
+
+Bescheinigung über die praktische Ausbildung im Wahlpraktikum
+
+Der/Die Studierende der Veterinärmedizin
+
+.............................................................................. (Vor- und Zuname)
+
+hat in der Zeit vom ...................... bis ...............................
+
+in ........................................................................... (Bezeichnung der Ausbildungsstätte)
+
+die praktische Ausbildung im Wahlpraktikum nach § 60 der Verordnung zur Approbation von Tierärztinnen und Tierärzten abgeleistet.
+
+Die Ausbildung hat sich insbesondere auf folgende Tätigkeitsbereiche erstreckt: ..............................................................................
+
+Er/Sie hatte während ....... Stunden in ........Wochen Gelegenheit, seine/ihre Kenntnisse in den vorstehend genannten Tätigkeitsbereichen zu vertiefen, zu erweitern und praktisch anzuwenden.
+
+........................, den ................
+
+(Siegel oder Stempel)
+
+............................................... (Unterschrift ausbildende/r Tierärztin/Tierarzt)
+
 ### Anlage 12 — (zu § 62 Abs. 2)
 
-Fundstelle des Originaltextes: BGBl. I 2006, 1855;
+Fundstelle des Originaltextes: BGBl. I 2006, 1855; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+.............................................................................. (Bezeichnung der Dienststelle)
+
+Bescheinigung über die praktische Ausbildung im öffentlichen Veterinärwesen
+
+Der/Die Studierende der Veterinärmedizin
+
+.............................................................................. (Vor- und Zuname)
+
+hat in der Zeit vom ....................... bis ..............................
+
+in unserer Dienststelle
+
+..............................................................................
+
+die praktische Ausbildung im öffentlichen Veterinärwesen abgeleistet.
+
+Er/Sie hatte während dieser Zeit ....... Stunden in zwei aufeinander folgenden Wochen unter meiner Aufsicht und Leitung Gelegenheit, sich mit den Gebieten des öffentlichen Veterinärwesens vertraut zu machen.
+
+..................., den ....................
+
+(Siegel oder Stempel)
+
+............................................. (Unterschrift Ausbilder/in)
 
 ### Anlage 13 — (zu § 64)
 
 Fundstelle des Originaltextes: BGBl. I 2006, 1856
+
+Approbationsurkunde
+
+Herr/Frau ....................................................................
+
+geboren am ...................................................................
+
+in ...........................................................................
+
+erfüllt die Voraussetzungen der Bundes-Tierärzteordnung.
+
+Mit Wirkung vom heutigen Tage wird ihm/ihr die Approbation als Tierarzt/Tierärztin erteilt. Die Approbation berechtigt zur Führung der Berufsbezeichnung Tierarzt/Tierärztin und zur Ausübung des tierärztlichen Berufes.
+
+..................., den .................
+
+(Siegel oder Stempel)
+
+.......................................... (Unterschrift)

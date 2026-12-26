@@ -24,6 +24,8 @@ Im Geltungsbereich des Gesetzes über das Seelotswesen werden die Seelotsreviere
 
 (4) Das Seelotsrevier Elbe umfaßt alle Fahrtstrecken zwischen Hamburg und der Lotsenversetzposition beim Feuerschiff "GB".
 
+(5) Das Seelotsrevier Nord-Ostsee-Kanal I umfaßt alle Fahrtstrecken zwischen den Schleusen Brunsbüttel und der Lotsenwechselstation in Rüsterbergen im Nord-Ostsee-Kanal sowie auf der Elbe die Fahrtstrecken zu den Schleusen Brunsbüttel auf einem Gebiet, das im Osten durch die Ostgrenze der Nord-Ost-Reede von Brunsbüttel und deren südliche Verlängerung, im Westen durch den Längengrad 09 Grad 03' 55" Ost und im Süden durch das Südufer der Elbe begrenzt wird.
+
 (6) Das Seelotsrevier Nord-Ostsee-Kanal II/Kieler Förde/Trave/Flensburger Förde umfaßt alle Fahrtstrecken zwischen der Lotsenwechselstation in Rüsterbergen im Nord-Ostsee-Kanal und dem Leuchtturm Kiel, alle übrigen Fahrtstrecken auf der Kieler Förde, alle Fahrtstrecken auf der Trave zwischen Lübeck und der Leuchttonne 1 vor Travemünde sowie alle Fahrtstrecken auf der Flensburger Förde zwischen Flensburg und der Tonne "Flensburger Förde".
 
 (7) Das Seelotsrevier Wismar/Rostock/Stralsund umfaßt alle Fahrtstrecken zwischen dem Hafen Wismar und den seewärtigen Lotsenversetzpositionen, zwischen den Rostocker Häfen und den seewärtigen Lotsenversetzpositionen, zwischen dem Hafen Stralsund, den Häfen an den Boddengewässern und der Lotsenversetzposition bei der Tonne "Gellen" sowie zwischen dem Hafen Stralsund, dem Hafen Saßnitz und den Häfen an den Boddengewässern und dem Peenestrom und den Lotsenversetzpositionen bei den Tonnen "Landtief B" und "Osttief 2".
@@ -34,8 +36,7 @@ Im Geltungsbereich des Gesetzes über das Seelotswesen werden die Seelotsreviere
 
 Aufsichtsbehörde für die Seelotsreviere ist die Generaldirektion Wasserstraßen und Schifffahrt.
 
-### § 4 — Ermächtigung der Aufsichtsbehörden zum Erlaß
-von Lotsverordnungen
+### § 4 — Ermächtigung der Aufsichtsbehörden zum Erlaß von Lotsverordnungen
 
 Die Ermächtigungen nach § 5 Abs. 1 Nr. 3 bis 5 des Gesetzes über das Seelotswesen werden auf die Aufsichtsbehörden übertragen, soweit die folgenden Vorschriften nicht bereits Regelungen treffen.
 
@@ -109,7 +110,15 @@ Geht der Seelotse, wenn ein Schiff die Fahrt unterbricht, nicht von Bord oder ka
 
 (1) Ordnungswidrig im Sinne des § 47 Abs. 1 Nr. 7 des Gesetzes über das Seelotswesen handelt, wer vorsätzlich oder fahrlässig
 
-1. als Seelotse entgegena)§ 8 Abs. 1 Satz 1 eine Lotsung nicht durchführt, b)§ 10 Unterlagen nicht bei sich führt oder keine Einsicht gewährt, c)§ 12 Abs. 1 Satz 3 eine Meldung nicht, nicht richtig nicht vollständig oder nicht rechtzeitig macht oder d)§ 12 Abs. 2 die Vollständigkeit der Ausfüllung der Prüfliste nicht oder nicht rechtzeitig überprüft, einen Hinweis nicht oder nicht rechtzeitig gibt oder eine Ausfertigung der Prüfliste nicht oder nicht rechtzeitig zuleitet, § 8 Abs. 1 Satz 1 eine Lotsung nicht durchführt, § 10 Unterlagen nicht bei sich führt oder keine Einsicht gewährt, § 12 Abs. 1 Satz 3 eine Meldung nicht, nicht richtig nicht vollständig oder nicht rechtzeitig macht oder § 12 Abs. 2 die Vollständigkeit der Ausfüllung der Prüfliste nicht oder nicht rechtzeitig überprüft, einen Hinweis nicht oder nicht rechtzeitig gibt oder eine Ausfertigung der Prüfliste nicht oder nicht rechtzeitig zuleitet,
+1. als Seelotse entgegen
+
+a) § 8 Abs. 1 Satz 1 eine Lotsung nicht durchführt,
+
+b) § 10 Unterlagen nicht bei sich führt oder keine Einsicht gewährt,
+
+c) § 12 Abs. 1 Satz 3 eine Meldung nicht, nicht richtig nicht vollständig oder nicht rechtzeitig macht oder
+
+d) § 12 Abs. 2 die Vollständigkeit der Ausfüllung der Prüfliste nicht oder nicht rechtzeitig überprüft, einen Hinweis nicht oder nicht rechtzeitig gibt oder eine Ausfertigung der Prüfliste nicht oder nicht rechtzeitig zuleitet,
 
 2. als Kapitän oder dessen Vertreter entgegen § 12 Abs. 1 Satz 5 eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt oder
 
@@ -120,6 +129,8 @@ Geht der Seelotse, wenn ein Schiff die Fahrt unterbricht, nicht von Bord oder ka
 1. Absatz 1,
 
 2. § 47 Abs. 1 Nr. 1 bis 6 des Gesetzes über das Seelotswesen und Verordnungen nach § 4, soweit sie auf § 47 Abs. 1 Nr. 7 des Gesetzes über das Seelotswesen verweisen,
+
+wird auf die Aufsichtsbehörde übertragen.
 
 ### § 16
 
@@ -133,12 +144,30 @@ Geht der Seelotse, wenn ein Schiff die Fahrt unterbricht, nicht von Bord oder ka
 
 ### Schlußformel
 
-### Anlage 1 — (zu § 2 Abs. 8)
+Der Bundesminister für Verkehr
 
-### Anlage 2 — (zu § 2 Abs. 8)
+### Anlage 1 — (zu § 2 Abs. 8) Bereich Nordsee
 
-### Anlage 3 — (zu § 2 Abs. 8)
+(Inhalt: Nicht darstellbare geographische Karte, Fundstelle: BGBl. I 1995, 939)
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel XI Sachgebiet D Abschnitt III
+### Anlage 2 — (zu § 2 Abs. 8) Bereich Ostsee, Teil 1
 
-5. Allgemeine Lotsverordnung vom 21. April 1987 (BGBl. I S. 1290) mit folgenden Maßgaben:a)§ 6 findet in dem in Artikel 3 genannten Gebiet keine Anwendung. b)Während eines Zeitraums von zwei Jahren ab Wirksamwerden des Beitritts wird der Lotsversetzbetrieb von dem bisherigen Unternehmen fortgeführt. § 6 findet in dem in Artikel 3 genannten Gebiet keine Anwendung. Während eines Zeitraums von zwei Jahren ab Wirksamwerden des Beitritts wird der Lotsversetzbetrieb von dem bisherigen Unternehmen fortgeführt.
+(Inhalt: Nicht darstellbare geographische Karte, Fundstelle: BGBl. I 1995, 940)
+
+### Anlage 3 — (zu § 2 Abs. 8) Bereich Ostsee, Teil 2
+
+(Inhalt: Nicht darstellbare geographische Karte, Fundstelle: BGBl. I 1995, 941)
+
+### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel XI Sachgebiet D Abschnitt III (BGBl. II 1990, 889, 1108)
+
+Bundesrecht tritt in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft: 1. - 4. ...
+
+5. Allgemeine Lotsverordnung vom 21. April 1987 (BGBl. I S. 1290)
+
+mit folgenden Maßgaben:
+
+a) § 6 findet in dem in Artikel 3 genannten Gebiet keine Anwendung.
+
+b) Während eines Zeitraums von zwei Jahren ab Wirksamwerden des Beitritts wird der Lotsversetzbetrieb von dem bisherigen Unternehmen fortgeführt.
+
+...

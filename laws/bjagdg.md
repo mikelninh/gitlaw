@@ -2,7 +2,8 @@
 
 **Abkürzung:** BJagdG
 **Ausfertigungsdatum:** 1952-11-29
-**Stand:** Neugefasst durch Bek. v. 29.9.1976 I 2849;
+**Stand:** zuletzt geändert durch Art. 1 G v. 29.3.2026 I Nr. 87
+**Hinweis:** Neugefasst durch Bek. v. 29.9.1976 I 2849;
 
 ---
 
@@ -26,9 +27,107 @@
 
 (1) Tierarten, die dem Jagdrecht unterliegen, sind:
 
-1. Haarwild: Wisent (Bison bonasus L.), Elchwild (Alces alces L.), Rotwild (Cervus elaphus L.), Damwild (Dama dama L.), Sikawild (Cervus nippon TEMMINCK), Rehwild (Capreolus capreolus L.), Gamswild (Rupicapra rupicapra L.), Steinwild (Capra ibex L.), Muffelwild (Ovis ammon musimon PALLAS), Schwarzwild (Sus scrofa L.), Feldhase (Lepus europaeus PALLAS), Schneehase (Lepus timidus L.), Wildkaninchen (Oryctolagus cuniculus L.), Murmeltier (Marmota marmota L.), Wolf (Canis lupus L.), Wildkatze (Felis silvestris SCHREBER), Luchs (Lynx lynx L.), Fuchs (Vulpes vulpes L.), Steinmarder (Martes foina ERXLEBEN), Baummarder (Martes martes L.), Iltis (Mustela putorius L.), Hermelin (Mustela erminea L.), Mauswiesel (Mustela nivalis L.), Dachs (Meles meles L.), Fischotter (Lutra lutra L.), Seehund (Phoca vitulina L.);
+1. Haarwild:
 
-2. Federwild: Rebhuhn (Perdix perdix L.), Fasan (Phasianus colchicus L.), Wachtel (Coturnix coturnix L.), Auerwild (Tetrao urogallus L.), Birkwild (Lyrurus tetrix L.), Rackelwild (Lyrus tetrix x Tetrao urogallus), Haselwild (Tetrastes bonasia L.), Alpenschneehuhn (Lagopus mutus MONTIN), Wildtruthuhn (Meleagris gallopavo L.), Wildtauben (Columbidae), Höckerschwan (Cygnus olor GMEL.), Wildgänse (Gattungen Anser BRISSON und Branta SCOPOLI), Wildenten (Anatinae), Säger (Gattung Mergus L.), Waldschnepfe (Scolopax rusticola L.), Bläßhuhn (Fulica atra L.), Möwen (Laridae), Haubentaucher (Podiceps cristatus L.), Großtrappe (Otis tarda L.), Graureiher (Ardea cinerea L.), Greife (Accipitridae), Falken (Falconidae), Kolkrabe (Corvus corax L.).
+Wisent (Bison bonasus L.),
+
+Elchwild (Alces alces L.),
+
+Rotwild (Cervus elaphus L.),
+
+Damwild (Dama dama L.),
+
+Sikawild (Cervus nippon TEMMINCK),
+
+Rehwild (Capreolus capreolus L.),
+
+Gamswild (Rupicapra rupicapra L.),
+
+Steinwild (Capra ibex L.),
+
+Muffelwild (Ovis ammon musimon PALLAS),
+
+Schwarzwild (Sus scrofa L.),
+
+Feldhase (Lepus europaeus PALLAS),
+
+Schneehase (Lepus timidus L.),
+
+Wildkaninchen (Oryctolagus cuniculus L.),
+
+Murmeltier (Marmota marmota L.),
+
+Wolf (Canis lupus L.),
+
+Wildkatze (Felis silvestris SCHREBER),
+
+Luchs (Lynx lynx L.),
+
+Fuchs (Vulpes vulpes L.),
+
+Steinmarder (Martes foina ERXLEBEN),
+
+Baummarder (Martes martes L.),
+
+Iltis (Mustela putorius L.),
+
+Hermelin (Mustela erminea L.),
+
+Mauswiesel (Mustela nivalis L.),
+
+Dachs (Meles meles L.),
+
+Fischotter (Lutra lutra L.),
+
+Seehund (Phoca vitulina L.);
+
+2. Federwild:
+
+Rebhuhn (Perdix perdix L.),
+
+Fasan (Phasianus colchicus L.),
+
+Wachtel (Coturnix coturnix L.),
+
+Auerwild (Tetrao urogallus L.),
+
+Birkwild (Lyrurus tetrix L.),
+
+Rackelwild (Lyrus tetrix x Tetrao urogallus),
+
+Haselwild (Tetrastes bonasia L.),
+
+Alpenschneehuhn (Lagopus mutus MONTIN),
+
+Wildtruthuhn (Meleagris gallopavo L.),
+
+Wildtauben (Columbidae),
+
+Höckerschwan (Cygnus olor GMEL.),
+
+Wildgänse (Gattungen Anser BRISSON und Branta SCOPOLI),
+
+Wildenten (Anatinae),
+
+Säger (Gattung Mergus L.),
+
+Waldschnepfe (Scolopax rusticola L.),
+
+Bläßhuhn (Fulica atra L.),
+
+Möwen (Laridae),
+
+Haubentaucher (Podiceps cristatus L.),
+
+Großtrappe (Otis tarda L.),
+
+Graureiher (Ardea cinerea L.),
+
+Greife (Accipitridae),
+
+Falken (Falconidae),
+
+Kolkrabe (Corvus corax L.).
 
 (2) Die Länder können weitere Tierarten bestimmen, die dem Jagdrecht unterliegen.
 
@@ -74,6 +173,14 @@ Auf Grundflächen, die zu keinem Jagdbezirk gehören, und in befriedeten Bezirke
 
 5. der Abwendung sonstiger Gefahren für die öffentliche Sicherheit und Ordnung
 
+gefährdet. Ethische Gründe nach Satz 1 liegen insbesondere nicht vor, wenn der Antragsteller
+
+1. selbst die Jagd ausübt oder die Ausübung der Jagd durch Dritte auf einem ihm gehörenden Grundstück duldet oder
+
+2. zum Zeitpunkt der behördlichen Entscheidung einen Jagdschein gelöst oder beantragt hat.
+
+Der Antrag ist schriftlich oder zur Niederschrift bei der zuständigen Behörde zu stellen. Der Entscheidung über den Antrag hat neben der Anhörung des Antragstellers eine Anhörung der Jagdgenossenschaft, des Jagdpächters, angrenzender Grundeigentümer, des Jagdbeirats sowie der Träger öffentlicher Belange vorauszugehen.
+
 (2) Die Befriedung soll mit Wirkung zum Ende des Jagdpachtvertrages erfolgen. Sofern dies dem Antragsteller unter Abwägung mit den schutzwürdigen Belangen der Jagdgenossenschaft nicht zuzumuten ist, kann die Behörde einen früheren Zeitpunkt, der jedoch nicht vor Ende des Jagdjahres liegt, bestimmen. In den Fällen des Satzes 2 kann die Jagdgenossenschaft vom Grundeigentümer den Ersatz des Schadens verlangen, der ihr durch die vorzeitige Befriedung entsteht.
 
 (3) Die Befriedung kann räumlich auf einen Teil der Antragsfläche sowie zeitlich beschränkt werden, soweit dies zur Wahrung der Belange nach Absatz 1 Satz 2 erforderlich ist.
@@ -83,6 +190,8 @@ Auf Grundflächen, die zu keinem Jagdbezirk gehören, und in befriedeten Bezirke
 1. der Grundeigentümer schriftlich gegenüber der zuständigen Behörde den Verzicht auf die Befriedung erklärt oder
 
 2. der Grundeigentümer die Jagd ausübt, einen Jagdschein löst oder die Ausübung der Jagd durch Dritte auf einem ihm gehörenden Grundstück duldet.
+
+Die Befriedung ist in der Regel zu widerrufen, wenn Tatsachen bekannt werden, die den Anspruch auf Erklärung zum befriedeten Bezirk entfallen lassen. Die Befriedung ist unter den Vorbehalt des Widerrufs zu stellen für den Fall, dass ein oder mehrere weitere begründete Anträge auf Befriedung in demselben Jagdbezirk gestellt werden und nicht allen Anträgen insgesamt ohne Gefährdung der Belange nach Absatz 1 Satz 2 stattgegeben werden kann. Im Übrigen gelten die verwaltungsverfahrensrechtlichen Vorschriften über Rücknahme und Widerruf von Verwaltungsakten.
 
 (5) Die zuständige Behörde kann eine beschränkte Jagdausübung auf den für befriedet erklärten Grundflächen anordnen, soweit dies erforderlich ist
 
@@ -95,6 +204,8 @@ Auf Grundflächen, die zu keinem Jagdbezirk gehören, und in befriedeten Bezirke
 4. zur Abwendung ernster land-, forst-, fischerei- oder wasserwirtschaftlicher oder sonstiger ernster wirtschaftlicher Schäden oder
 
 5. im Interesse der Gesundheit des Menschen.
+
+Widerspruch und Klage gegen die Anordnung haben keine aufschiebende Wirkung. Kommt der Grundeigentümer der Anordnung nicht nach, so kann die zuständige Behörde für dessen Rechnung die Jagd ausüben lassen.
 
 (6) Wildschäden an Grundstücken, die zum gemeinschaftlichen Jagdbezirk gehören, hat der Grundeigentümer der befriedeten Grundfläche nach dem Verhältnis des Flächenanteils seiner Grundfläche an der Gesamtfläche des gemeinschaftlichen Jagdbezirks anteilig zu ersetzen. Dies gilt nicht, sofern das schädigende Wild auf der befriedeten Grundfläche nicht vorkommt oder der Schaden auch ohne die Befriedung der Grundfläche eingetreten wäre.
 
@@ -160,8 +271,7 @@ Auf Grundflächen, die zu keinem Jagdbezirk gehören, und in befriedeten Bezirke
 
 (3) Das Nähere regeln die Länder.
 
-## III. Abschnitt: Beteiligung Dritter an der Ausübung
-des Jagdrechts
+## III. Abschnitt: Beteiligung Dritter an der Ausübung des Jagdrechts
 
 ### § 11 — Jagdpacht
 
@@ -221,6 +331,8 @@ Sind mehrere Pächter an einem Jagdpachtvertrag beteiligt (Mitpächter), so blei
 
 (7) Die erste Erteilung eines Falknerjagdscheines ist davon abhängig, daß der Bewerber im Geltungsbereich dieses Gesetzes zusätzlich zur Jägerprüfung eine Falknerprüfung bestanden hat; er muß darin ausreichende Kenntnisse des Haltens, der Pflege und des Abtragens von Beizvögeln, des Greifvogelschutzes sowie der Beizjagd nachweisen. Für Bewerber, die vor dem 1. April 1977 mindestens fünf Falknerjagdscheine besessen haben, entfällt die Jägerprüfung; gleiches gilt für Bewerber, die vor diesem Zeitpunkt mindestens fünf Jahresjagdscheine besessen und während deren Geltungsdauer die Beizjagd ausgeübt haben. Das Nähere hinsichtlich der Erteilung des Falknerjagdscheines regeln die Länder. Eine vor dem Tag des Wirksamwerdens des Beitritts in der Deutschen Demokratischen Republik abgelegte Jagdprüfung für Falkner steht der Falknerprüfung im Sinne des Satzes 1 gleich.
 
+> § 15 Abs. 7 Satz 1 iVm Abs. 5 Satz 1: Nach Maßgabe der Entscheidungsformel mit GG unvereinbar und nichtig, BVerfGE v. 5.11.1980; 1981 I 41 - 1 BvR 290/78 -
+
 ### § 16 — Jugendjagdschein
 
 (1) Personen, die das sechzehnte Lebensjahr vollendet haben, aber noch nicht achtzehn Jahre alt sind, darf nur ein Jugendjagdschein erteilt werden.
@@ -243,6 +355,8 @@ Sind mehrere Pächter an einem Jagdpachtvertrag beteiligt (Mitpächter), so blei
 
 4. Personen, die keine ausreichende Jagdhaftpflichtversicherung (fünfhunderttausend Euro für Personenschäden und fünfzigtausend Euro für Sachschäden) nachweisen; die Versicherung kann nur bei einem Versicherungsunternehmen mit Sitz in der Europäischen Union oder mit Niederlassung im Geltungsbereich des Versicherungsaufsichtsgesetzes genommen werden; die Länder können den Abschluß einer Gemeinschaftsversicherung ohne Beteiligungszwang zulassen.
 
+Die zuständige Behörde hat bei der nach § 48 Absatz 1 Satz 1 und Absatz 2 des Waffengesetzes für die Ausführung des Waffengesetzes zuständigen Behörde (Waffenbehörde) eine Auskunft einzuholen, ob die Zuverlässigkeit und die persönliche Eignung im Sinne der §§ 5 und 6 des Waffengesetzes gegeben sind. Die Waffenbehörde teilt der Jagdbehörde das Ergebnis der Prüfung der Zuverlässigkeit und der persönlichen Eignung sowie tragende Gründe mit. Fehlen die Zuverlässigkeit oder die persönliche Eignung im Sinne der §§ 5 und 6 des Waffengesetzes, darf nur ein Jagdschein nach § 15 Abs. 7 erteilt werden.
+
 (2) Der Jagdschein kann versagt werden
 
 1. Personen, die noch nicht achtzehn Jahre alt sind;
@@ -263,7 +377,15 @@ Sind mehrere Pächter an einem Jagdpachtvertrag beteiligt (Mitpächter), so blei
 
 (4) Die erforderliche Zuverlässigkeit besitzen in der Regel Personen nicht, die
 
-1. a)wegen eines Verbrechens,b)wegen eines vorsätzlichen Vergehens, das eine der Annahmen im Sinne des Absatzes 3 Nr. 1 bis 3 rechtfertigt,c)wegen einer fahrlässigen Straftat im Zusammenhang mit dem Umgang mit Waffen, Munition oder Sprengstoff,d)wegen einer Straftat gegen jagdrechtliche, tierschutzrechtliche oder naturschutzrechtliche Vorschriften, das Waffengesetz, das Gesetz über die Kontrolle von Kriegswaffen oder das Sprengstoffgesetz wegen eines Verbrechens, wegen eines vorsätzlichen Vergehens, das eine der Annahmen im Sinne des Absatzes 3 Nr. 1 bis 3 rechtfertigt, wegen einer fahrlässigen Straftat im Zusammenhang mit dem Umgang mit Waffen, Munition oder Sprengstoff, wegen einer Straftat gegen jagdrechtliche, tierschutzrechtliche oder naturschutzrechtliche Vorschriften, das Waffengesetz, das Gesetz über die Kontrolle von Kriegswaffen oder das Sprengstoffgesetz zu einer Freiheitsstrafe, Jugendstrafe, Geldstrafe von mindestens 60 Tagessätzen oder mindestens zweimal zu einer geringeren Geldstrafe rechtskräftig verurteilt worden sind, wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung fünf Jahre nicht verstrichen sind; in die Frist wird die Zeit eingerechnet, die seit der Vollziehbarkeit des Widerrufs oder der Rücknahme eines Jagdscheines oder eines Waffenbesitzverbotes nach § 41 des Waffengesetzes wegen der Tat, die der letzten Verurteilung zugrunde liegt, verstrichen ist; in die Frist nicht eingerechnet wird die Zeit, in welcher der Beteiligte auf behördliche oder richterliche Anordnung in einer Anstalt verwahrt worden ist;
+1. a) wegen eines Verbrechens,
+
+b) wegen eines vorsätzlichen Vergehens, das eine der Annahmen im Sinne des Absatzes 3 Nr. 1 bis 3 rechtfertigt,
+
+c) wegen einer fahrlässigen Straftat im Zusammenhang mit dem Umgang mit Waffen, Munition oder Sprengstoff,
+
+d) wegen einer Straftat gegen jagdrechtliche, tierschutzrechtliche oder naturschutzrechtliche Vorschriften, das Waffengesetz, das Gesetz über die Kontrolle von Kriegswaffen oder das Sprengstoffgesetz
+
+zu einer Freiheitsstrafe, Jugendstrafe, Geldstrafe von mindestens 60 Tagessätzen oder mindestens zweimal zu einer geringeren Geldstrafe rechtskräftig verurteilt worden sind, wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung fünf Jahre nicht verstrichen sind; in die Frist wird die Zeit eingerechnet, die seit der Vollziehbarkeit des Widerrufs oder der Rücknahme eines Jagdscheines oder eines Waffenbesitzverbotes nach § 41 des Waffengesetzes wegen der Tat, die der letzten Verurteilung zugrunde liegt, verstrichen ist; in die Frist nicht eingerechnet wird die Zeit, in welcher der Beteiligte auf behördliche oder richterliche Anordnung in einer Anstalt verwahrt worden ist;
 
 2. wiederholt oder gröblich gegen eine in Nummer 1 Buchstabe d genannte Vorschrift verstoßen haben;
 
@@ -291,13 +413,21 @@ Die erstmalige Erteilung oder Verlängerung einer Erlaubnis nach den §§ 15 und
 
 1. mit Schrot, Posten, gehacktem Blei, Bolzen oder Pfeilen, auch als Fangschuss, auf Schalenwild, Wölfe und Seehunde zu schießen; das Verbot umfasst nicht das Töten von in Fallen gefangenen Wölfen mit Schrot und den Fangschuss auf Wölfe mit Schrot;
 
-2. a)auf Rehwild und Seehunde mit Büchsenpatronen zu schießen, deren Auftreffenergie auf 100 m (E 100) weniger als 1 000 Joule beträgt;b)auf alles übrige Schalenwild und auf Wölfe mit Büchsenpatronen unter einem Kaliber von 6,5 mm zu schießen; im Kaliber 6,5 mm und darüber müssen die Büchsenpatronen eine Auftreffenergie auf 100 m (E 100) von mindestens 2 000 Joule haben;c)mit halbautomatischen Langwaffen, die mit insgesamt mehr als drei Patronen geladen sind, sowie mit automatischen Waffen auf Wild zu schießen;d)auf Wild mit Pistolen oder Revolvern zu schießen, ausgenommen im Falle der Bau- und Fallenjagd sowie zur Abgabe von Fangschüssen, wenn die Mündungsenergie der Geschosse mindestens 200 Joule beträgt; auf Rehwild und Seehunde mit Büchsenpatronen zu schießen, deren Auftreffenergie auf 100 m (E 100) weniger als 1 000 Joule beträgt; auf alles übrige Schalenwild und auf Wölfe mit Büchsenpatronen unter einem Kaliber von 6,5 mm zu schießen; im Kaliber 6,5 mm und darüber müssen die Büchsenpatronen eine Auftreffenergie auf 100 m (E 100) von mindestens 2 000 Joule haben; mit halbautomatischen Langwaffen, die mit insgesamt mehr als drei Patronen geladen sind, sowie mit automatischen Waffen auf Wild zu schießen; auf Wild mit Pistolen oder Revolvern zu schießen, ausgenommen im Falle der Bau- und Fallenjagd sowie zur Abgabe von Fangschüssen, wenn die Mündungsenergie der Geschosse mindestens 200 Joule beträgt;
+2. a) auf Rehwild und Seehunde mit Büchsenpatronen zu schießen, deren Auftreffenergie auf 100 m (E 100) weniger als 1 000 Joule beträgt;
+
+b) auf alles übrige Schalenwild und auf Wölfe mit Büchsenpatronen unter einem Kaliber von 6,5 mm zu schießen; im Kaliber 6,5 mm und darüber müssen die Büchsenpatronen eine Auftreffenergie auf 100 m (E 100) von mindestens 2 000 Joule haben;
+
+c) mit halbautomatischen Langwaffen, die mit insgesamt mehr als drei Patronen geladen sind, sowie mit automatischen Waffen auf Wild zu schießen;
+
+d) auf Wild mit Pistolen oder Revolvern zu schießen, ausgenommen im Falle der Bau- und Fallenjagd sowie zur Abgabe von Fangschüssen, wenn die Mündungsenergie der Geschosse mindestens 200 Joule beträgt;
 
 3. die Lappjagd innerhalb einer Zone von 300 Metern von der Bezirksgrenze, die Jagd durch Abklingeln der Felder und die Treibjagd bei Mondschein auszuüben;
 
 4. Schalenwild, ausgenommen Schwarzwild, sowie Federwild zur Nachtzeit zu erlegen; als Nachtzeit gilt die Zeit von eineinhalb Stunden nach Sonnenuntergang bis eineinhalb Stunden vor Sonnenaufgang; das Verbot umfaßt nicht die Jagd auf Möwen, Waldschnepfen, Auer-, Birk- und Rackelwild;
 
-5. a)künstliche Lichtquellen, Spiegel, Vorrichtungen zum Anstrahlen oder Beleuchten des Zieles, Nachtzielgeräte, die einen Bildwandler oder eine elektronische Verstärkung besitzen und für Schußwaffen bestimmt sind, Tonbandgeräte oder elektrische Schläge erteilende Geräte beim Fang oder Erlegen von Wild aller Art zu verwenden oder zu nutzen sowie zur Nachtzeit an Leuchttürmen oder Leuchtfeuern Federwild zu fangen;b)Vogelleim, Fallen, Angelhaken, Netze, Reusen oder ähnliche Einrichtungen sowie geblendete oder verstümmelte Vögel beim Fang oder Erlegen von Federwild zu verwenden; künstliche Lichtquellen, Spiegel, Vorrichtungen zum Anstrahlen oder Beleuchten des Zieles, Nachtzielgeräte, die einen Bildwandler oder eine elektronische Verstärkung besitzen und für Schußwaffen bestimmt sind, Tonbandgeräte oder elektrische Schläge erteilende Geräte beim Fang oder Erlegen von Wild aller Art zu verwenden oder zu nutzen sowie zur Nachtzeit an Leuchttürmen oder Leuchtfeuern Federwild zu fangen; Vogelleim, Fallen, Angelhaken, Netze, Reusen oder ähnliche Einrichtungen sowie geblendete oder verstümmelte Vögel beim Fang oder Erlegen von Federwild zu verwenden;
+5. a) künstliche Lichtquellen, Spiegel, Vorrichtungen zum Anstrahlen oder Beleuchten des Zieles, Nachtzielgeräte, die einen Bildwandler oder eine elektronische Verstärkung besitzen und für Schußwaffen bestimmt sind, Tonbandgeräte oder elektrische Schläge erteilende Geräte beim Fang oder Erlegen von Wild aller Art zu verwenden oder zu nutzen sowie zur Nachtzeit an Leuchttürmen oder Leuchtfeuern Federwild zu fangen;
+
+b) Vogelleim, Fallen, Angelhaken, Netze, Reusen oder ähnliche Einrichtungen sowie geblendete oder verstümmelte Vögel beim Fang oder Erlegen von Federwild zu verwenden;
 
 6. Belohnungen für den Abschuß oder den Fang von Federwild auszusetzen, zu geben oder zu empfangen;
 
@@ -349,6 +479,8 @@ Verboten ist, Wild, insbesondere soweit es in seinem Bestand gefährdet oder bed
 
 (4) Den Abschuß in den Staatsforsten regeln die Länder.
 
+> § 21 Abs. 2 idF d. Bek. v. 29.9.1976 I 2849: Baden-Württemberg - Abweichung durch § 27 Abs. 8 des Landesjagdgesetzes (LJagdG) idF d. G v. 11.10.2007 GBl. BW 2007, 473 mWv 1.4.2007 § 21 Abs. 2 idF d. Bek. v. 29.9.1976 I 2849: Nordrhein-Westfalen - Abweichung durch § 22 Abs. 14 des Landesjagdgesetzes (LJG-NRW) idF d. G v. 19.6.2007 GV. NRW 2007, 226 mWv 5.7.2007 § 21 Abs. 2 Satz 1 idF d. Bek. v. 29.9.1976 I 2849: Sachsen-Anhalt - Abweichung durch § 26 Abs. 1 Satz 2 u. Abs. 9 des Landesjagdgesetzes für Sachsen-Anhalt (LJagdG) v. 23.7.1991 GVBl. LSA S 186, zuletzt geändert durch Art. 1 des G v. 18.1.2011 GVBl. LSA S. 6 mWv 1.2.2011 (vgl. BGBl. I 2011, 1943)
+
 ### § 22 — Jagd- und Schonzeiten
 
 (1) Nach den in § 1 Abs. 2 bestimmten Grundsätzen der Hege bestimmt das Bundesministerium durch Rechtsverordnung mit Zustimmung des Bundesrates die Zeiten, in denen die Jagd auf Wild ausgeübt werden darf (Jagdzeiten). Außerhalb der Jagdzeiten ist Wild mit der Jagd zu verschonen (Schonzeiten). Die Länder können die Jagdzeiten abkürzen oder aufheben; sie können die Schonzeiten für bestimmte Gebiete oder für einzelne Jagdbezirke aus besonderen Gründen, insbesondere aus Gründen der Wildseuchenbekämpfung und Landeskultur, zur Beseitigung kranken oder kümmernden Wildes, zur Vermeidung von übermäßigen Wildschäden, zu wissenschaftlichen, Lehr- und Forschungszwecken, bei Störung des biologischen Gleichgewichts oder der Wildhege aufheben. Für den Lebendfang von Wild können die Länder in Einzelfällen Ausnahmen von Satz 2 zulassen.
@@ -359,12 +491,13 @@ Verboten ist, Wild, insbesondere soweit es in seinem Bestand gefährdet oder bed
 
 (4) In den Setz- und Brutzeiten dürfen bis zum Selbständigwerden der Jungtiere die für die Aufzucht notwendigen Elterntiere, auch die von Wild ohne Schonzeit, nicht bejagt werden. Die Länder können für Schwarzwild, Wildkaninchen, Fuchs, Ringel- und Türkentaube, Silber- und Lachmöwe sowie für nach Landesrecht dem Jagdrecht unterliegende Tierarten aus den in Absatz 2 Satz 2 und Absatz 3 genannten Gründen sowie zur Bekämpfung von Tierseuchen Ausnahmen bestimmen. Die nach Landesrecht zuständige Behörde kann im Einzelfall das Aushorsten von Nestlingen und Ästlingen der Habichte für Beizzwecke aus den in Artikel 9 Absatz 1 Buchstabe c der Richtlinie 2009/147/EG genannten Gründen und nach den in Artikel 9 Absatz 2 der Richtlinie 2009/147/EG genannten Maßgaben genehmigen. Das Ausnehmen der Gelege von Federwild ist verboten. Die Länder können zulassen, daß Gelege in Einzelfällen zu wissenschaftlichen, Lehr- und Forschungszwecken oder für Zwecke der Aufzucht ausgenommen werden. Die Länder können ferner das Sammeln der Eier von Ringel- und Türkentauben sowie von Silber- und Lachmöwen aus den in Artikel 9 Absatz 1 der Richtlinie 2009/147/EG genannten Gründen und nach den in Artikel 9 Absatz 2 der Richtlinie 2009/147/EG genannten Maßgaben erlauben.
 
-### § 22a — Verhinderung von vermeidbaren Schmerzen oder Leiden
-des Wildes
+> § 22 Abs. 1 idF d. Bek. v. 29.9.1976 I 2849: Nordrhein-Westfalen - Abweichung durch § 1 der Landesjagdzeitenverordnung für Nordrhein-Westfalen (JagdzeitV NW 2015)v. 28.5.2015 GV. NRW S 468 mWv 29.5.2015 (vgl. BGBl. I 2015, 1040) § 22 Abs. 1 Satz 1 idF d. Bek. v. 29.9.1976 I 2849: Sachsen-Anhalt - Abweichung durch § 27 Abs. 1 Nr. 4 des Landesjagdgesetzes für Sachsen-Anhalt (LJagdG)v. 23.7.1991 GVBl. LSA S 186, zuletzt geändert durch Art. 1 des G v. 18.1.2011 GVBl. LSA S. 6 mWv 1.2.2011 (vgl. BGBl. I 2011, 1943)
+
+### § 22a — Verhinderung von vermeidbaren Schmerzen oder Leiden des Wildes
 
 (1) Um krankgeschossenes Wild vor vermeidbaren Schmerzen oder Leiden zu bewahren, ist dieses unverzüglich zu erlegen; das gleiche gilt für schwerkrankes Wild, es sei denn, daß es genügt und möglich ist, es zu fangen und zu versorgen.
 
-(2) Krankgeschossenes oder schwerkrankes Wild, das in einem fremden Jagdbezirk wechselt, darf nur verfolgt werden (Wildfolge), wenn mit dem Jagdausübungsberechtigten dieses Jagdbezirkes eine schriftliche Vereinbarung über die Wildfolge abgeschlossen worden ist. Die Länder erlassen nähere Bestimmungen, insbesondere über die Verpflichtung der Jagdausübungsberechtigten benachbarter Jagdbezirke, Vereinbarungen über die Wildfolge zu treffen; sie können darüber hinaus die Vorschriften über die Wildfolge ergänzen oder erweitern.
+(2) Krankgeschossenes oder schwerkrankes Wild, das in einen fremden Jagdbezirk wechselt, darf nur verfolgt werden (Wildfolge), wenn mit dem Jagdausübungsberechtigten dieses Jagdbezirkes eine schriftliche Vereinbarung über die Wildfolge abgeschlossen worden ist. Die Länder erlassen nähere Bestimmungen, insbesondere über die Verpflichtung der Jagdausübungsberechtigten benachbarter Jagdbezirke, Vereinbarungen über die Wildfolge zu treffen; sie können darüber hinaus die Vorschriften über die Wildfolge ergänzen oder erweitern.
 
 ## 2.: Zusätzliche Regelungen für die Tierart Wolf
 
@@ -390,6 +523,8 @@ des Wildes
 
 2. kranke oder verletzte Wölfe aufzunehmen, um sie gesundzupflegen.
 
+Ausgenommen von Satz 1 sind Maßnahmen der zuständigen Behörde.
+
 (2) Über § 19 Absatz 1 hinaus ist es verboten, bei der Jagd auf Wölfe Folgendes zu verwenden:
 
 1. elektronische Vorrichtungen, die töten oder betäuben können,
@@ -412,21 +547,43 @@ des Wildes
 
 3. aus anderen zwingenden Gründen des überwiegenden öffentlichen Interesses.
 
+Ist ein Schaden an einem nicht wildlebenden Tier eingetreten, so ist zur Abwendung der in Satz 1 Nummer 1 genannten Schäden die Jagd auf den Wolf ohne Genehmigung der zuständigen Behörde zulässig, wenn ein von der zuständigen Behörde oder dem Land bestellter Sachverständiger für Wolfsrisse festgestellt hat, dass der Schaden
+
+1. von einem Wolf verursacht worden ist und
+
+2. trotz zumutbar ergriffener Herdenschutzmaßnahmen, die geeignet sind, Tiere vor Angriffen durch den Wolf zu schützen, eingetreten ist.
+
+Die Jagd darf in den Fällen des Satzes 2 nur in einem Radius von nicht mehr als 20 Kilometern um den festgestellten Schadensort und nicht länger als sechs Wochen nach dem festgestellten Schaden erfolgen. Die Jagd endet, sobald im Radius von 20 Kilometern um den festgestellten Schadensort ein Wolf erlegt worden ist. Die zuständige Behörde kann abweichend von Satz 3 nach pflichtgemäßem Ermessen den Radius verkleinern oder erweitern oder die zulässige Dauer der Jagd verlängern oder verkürzen.
+
 (4) Die zuständige Behörde kann
 
 1. anordnen, dass der Jagdausübungsberechtigte, sofern die Jagd auf den Wolf zulässig und im Rahmen der Jagdausübung mit zulässigen jagdlichen Methoden und Mitteln möglich und zumutbar ist, die Jagd auf den Wolf auszuüben hat,
 
-2. anordnen, dass ein Einzeltier, einzelne Individuen eines Rudels oder ein gesamtes Wolfsrudel auch ohne Zuordnung eines Schadens zu einem bestimmten Einzeltier unabhängig von einer Schonzeit zu erlegen ist, sofern dies erforderlich ist, a)zur Abwendung land-, forst-, fischerei- oder wasserwirtschaftlicher oder sonstiger wirtschaftlicher Schäden,b)im Interesse der Gesundheit des Menschen oder der öffentlichen Sicherheit oderc)aus anderen zwingenden Gründen des überwiegenden öffentlichen Interesses, zur Abwendung land-, forst-, fischerei- oder wasserwirtschaftlicher oder sonstiger wirtschaftlicher Schäden, im Interesse der Gesundheit des Menschen oder der öffentlichen Sicherheit oder aus anderen zwingenden Gründen des überwiegenden öffentlichen Interesses,
+2. anordnen, dass ein Einzeltier, einzelne Individuen eines Rudels oder ein gesamtes Wolfsrudel auch ohne Zuordnung eines Schadens zu einem bestimmten Einzeltier unabhängig von einer Schonzeit zu erlegen ist, sofern dies erforderlich ist,
 
-3. Weidegebiete bestimmen, in denen eine Bejagung des Wolfs auch bei einem ungünstigen Erhaltungszustand der Tierart Wolf zulässig ist, wenn a)eine solche Bestimmung erforderlich ist zur Abwendung ernster land-, forst-, fischerei- oder wasserwirtschaftlicher oder sonstiger ernster wirtschaftlicher Schäden undb)die Weidegebiete auf Grund der Geländebedingungen nicht schützbar sind oder sie auf Grund der naturräumlichen Gegebenheiten nicht zumutbar wolfsabweisend zäunbar sind, eine solche Bestimmung erforderlich ist zur Abwendung ernster land-, forst-, fischerei- oder wasserwirtschaftlicher oder sonstiger ernster wirtschaftlicher Schäden und die Weidegebiete auf Grund der Geländebedingungen nicht schützbar sind oder sie auf Grund der naturräumlichen Gegebenheiten nicht zumutbar wolfsabweisend zäunbar sind,
+a) zur Abwendung land-, forst-, fischerei- oder wasserwirtschaftlicher oder sonstiger wirtschaftlicher Schäden,
+
+b) im Interesse der Gesundheit des Menschen oder der öffentlichen Sicherheit oder
+
+c) aus anderen zwingenden Gründen des überwiegenden öffentlichen Interesses,
+
+3. Weidegebiete bestimmen, in denen eine Bejagung des Wolfs auch bei einem ungünstigen Erhaltungszustand der Tierart Wolf zulässig ist, wenn
+
+a) eine solche Bestimmung erforderlich ist zur Abwendung ernster land-, forst-, fischerei- oder wasserwirtschaftlicher oder sonstiger ernster wirtschaftlicher Schäden und
+
+b) die Weidegebiete auf Grund der Geländebedingungen nicht schützbar sind oder sie auf Grund der naturräumlichen Gegebenheiten nicht zumutbar wolfsabweisend zäunbar sind,
 
 4. im Einzelfall für die Jagd auf den Wolf Nachtsichtvorsätze und Nachtsichtaufsätze nach Anlage 2 Abschnitt 1 Nummer 1.2.4.2 des Waffengesetzes zulassen.
+
+Im Fall des Satzes 1 Nummer 1 kann der Jagdausübungsberechtigte einen Dritten mit der Ausübung der Jagd beauftragen. Kommt der Jagdausübungsberechtigte einer Anordnung nach Satz 1 Nummer 1 nicht binnen einer von der zuständigen Behörde im pflichtgemäßen Ermessen zu setzenden Frist nach, so kann die zuständige Behörde die Jagd selbst übernehmen oder einen Dritten mit der Durchführung der Jagd beauftragen.
 
 (5) Soweit eine Anordnung nach Absatz 4 Satz 1 Nummer 1 oder 2
 
 1. eine militärisch genutzte Fläche des Bundes betrifft, bedarf die Anordnung des Einvernehmens mit den zuständigen Dienststellen der Bundeswehr und dem für die Jagdausübung auf der betreffenden Fläche zuständigen Bundesforstbetrieb der Bundesanstalt für Immobilienaufgaben,
 
 2. eine Fläche des Nationalen Naturerbes im Eigentum des Bundes betrifft, bedarf die Anordnung des Einvernehmens mit dem für die Jagdausübung auf der betreffenden Fläche zuständigen Bundesforstbetrieb der Bundesanstalt für Immobilienaufgaben.
+
+Absatz 4 Satz 1 Nummer 3 gilt nicht für militärisch genutzte Flächen des Bundes und für Flächen des nationalen Naturerbes im Eigentum des Bundes.
 
 (6) Das Bundesministerium für Landwirtschaft, Ernährung und Heimat wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates, Näheres zur Durchführung der Absätze 2 bis 4 zu bestimmen, insbesondere hinsichtlich der Anforderungen an den revierübergreifenden Managementplan nach Absatz 2 sowie der Einzelheiten der Voraussetzungen für die Zulässigkeit der Jagd nach Absatz 3 Satz 1 Nummer 1.
 
@@ -544,9 +701,17 @@ Die Länder können in Wild- und Jagdschadenssachen das Beschreiten des ordentli
 
 1. die Anwendung von Ursprungszeichen bei der Verbringung von erlegtem Schalenwild aus dem Erlegungsbezirk und der Verbringung von erlegtem Schalenwild in den Geltungsbereich dieses Gesetzes,
 
-2. den Besitz von a)Wild, das nach Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union aus Gründen des Erhalts der Arten streng oder besonders geschützt oder von den Mitgliedstaaten der Europäischen Union zu schützen ist, oderb)sonstigem Wild, Wild, das nach Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union aus Gründen des Erhalts der Arten streng oder besonders geschützt oder von den Mitgliedstaaten der Europäischen Union zu schützen ist, oder sonstigem Wild,
+2. den Besitz von
 
-2a. den gewerbsmäßigen Ankauf, Verkauf oder Tausch von a)Wild, das nach Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union aus Gründen des Erhalts der Arten streng oder besonders geschützt oder von den Mitgliedstaaten der Europäischen Union zu schützen ist, oderb)sonstigem Wild, Wild, das nach Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union aus Gründen des Erhalts der Arten streng oder besonders geschützt oder von den Mitgliedstaaten der Europäischen Union zu schützen ist, oder sonstigem Wild,
+a) Wild, das nach Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union aus Gründen des Erhalts der Arten streng oder besonders geschützt oder von den Mitgliedstaaten der Europäischen Union zu schützen ist, oder
+
+b) sonstigem Wild,
+
+2a. den gewerbsmäßigen Ankauf, Verkauf oder Tausch von
+
+a) Wild, das nach Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union aus Gründen des Erhalts der Arten streng oder besonders geschützt oder von den Mitgliedstaaten der Europäischen Union zu schützen ist, oder
+
+b) sonstigem Wild,
 
 2b. den sonstigen Erwerb, die Ausübung der tatsächlichen Gewalt oder das sonstige Verwenden, die Abgabe, das Anbieten zum Verkauf oder den Tausch, die Zucht, die Beförderung, das Veräußern oder das sonstige Inverkehrbringen von Wild,
 
@@ -658,6 +823,8 @@ Die Länder können in Wild- und Jagdschadenssachen das Beschreiten des ordentli
 
 2. Gegenstände, die zu ihrer Begehung oder Vorbereitung gebraucht worden oder bestimmt gewesen sind,
 
+eingezogen werden.
+
 (2) § 74a des Strafgesetzbuches und § 23 des Gesetzes über Ordnungswidrigkeiten sind anzuwenden.
 
 ### § 41 — Anordnung der Entziehung des Jagdscheines
@@ -670,6 +837,8 @@ Die Länder können in Wild- und Jagdschadenssachen das Beschreiten des ordentli
 
 3. nach den §§ 292 bis 294 des Strafgesetzbuches
 
+verurteilt oder nur deshalb nicht verurteilt, weil seine Schuldunfähigkeit erwiesen oder nicht auszuschließen ist, so ordnet das Gericht die Entziehung des Jagdscheines an, wenn sich aus der Tat ergibt, daß die Gefahr besteht, er werde bei weiterem Besitz des Jagdscheines erhebliche rechtswidrige Taten der bezeichneten Art begehen.
+
 (2) Ordnet das Gericht die Entziehung des Jagdscheines an, so bestimmt es zugleich, daß für die Dauer von einem Jahr bis zu fünf Jahren kein neuer Jagdschein erteilt werden darf (Sperre). Die Sperre kann für immer angeordnet werden, wenn zu erwarten ist, daß die gesetzliche Höchstfrist zur Abwehr der von dem Täter drohenden Gefahr nicht ausreicht. Hat der Täter keinen Jagdschein, so wird nur die Sperre angeordnet. Die Sperre beginnt mit der Rechtskraft des Urteils.
 
 (3) Ergibt sich nach der Anordnung Grund zu der Annahme, daß die Gefahr, der Täter werde erhebliche rechtswidrige Taten der in Absatz 1 bezeichneten Art begehen, nicht mehr besteht, so kann das Gericht die Sperre vorzeitig aufheben.
@@ -681,6 +850,8 @@ Die Länder können in Wild- und Jagdschadenssachen das Beschreiten des ordentli
 1. wegen einer Straftat, die er bei oder im Zusammenhang mit der Jagdausübung begangen hat, eine Strafe verhängt oder
 
 2. wegen einer Ordnungswidrigkeit nach § 39, die er unter grober oder beharrlicher Verletzung der Pflichten bei der Jagdausübung begangen hat, eine Geldbuße festgesetzt,
+
+so kann ihm in der Entscheidung für die Dauer von einem Monat bis zu sechs Monaten verboten werden, die Jagd auszuüben.
 
 (2) Das Verbot der Jagdausübung wird mit der Rechtskraft der Entscheidung wirksam. Für seine Dauer wird ein erteilter Jagdschein, solange er nicht abgelaufen ist, amtlich verwahrt; das gleiche gilt für einen nach Ablauf des Jagdjahres neu erteilten Jagdschein. Wird er nicht freiwillig herausgegeben, so ist er zu beschlagnahmen.
 
@@ -715,3 +886,5 @@ Vorschriften des Lebensmittelrechts, Seuchenrechts, Fleischhygienerechts und Tie
 (1) (Inkrafttreten der ursprünglichen Fassung des Gesetzes)
 
 (2) (Aufhebung von Vorschriften)
+
+(3) Verweisungen auf Vorschriften, die nach Absatz 2 außer Kraft getreten sind, gelten als Verweisungen auf die entsprechenden Vorschriften dieses Gesetzes oder die entsprechenden landesrechtlichen Vorschriften.

@@ -2,7 +2,8 @@
 
 **Abkürzung:** StVollzG
 **Ausfertigungsdatum:** 1976-03-16
-**Stand:** Zuletzt geändert durch Art. 8 G v. 8.12.2025 I Nr. 319
+**Stand:** Zuletzt geändert durch Art. 6 G v. 22.10.2026 I Nr. 321
+**Hinweis:** Mittelbare Änderung durch Art. 15 Nr. 7 G v. 22.10.2026 I Nr. 321 ist berücksichtigt
 
 ---
 
@@ -11,6 +12,289 @@
 Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:
 
 ### Inhaltsübersicht
+
+| Erster Abschnitt |  |  |  |
+| --- | --- | --- | --- |
+|  | Anwendungsbereich |  |  |
+|  |  | § 1 |  |
+| Zweiter Abschnitt |  |  |  |
+|  | Vollzug der Freiheitsstrafe |  |  |
+|  |  | Erster Titel |  |
+|  |  |  | Grundsätze |
+|  |  | § 2 | Aufgaben des Vollzuges |
+|  |  | § 3 | Gestaltung des Vollzuges |
+|  |  | § 4 | Stellung des Gefangenen |
+|  |  | Zweiter Titel |  |
+|  |  |  | Planung des Vollzuges |
+|  |  | § 5 | Aufnahmeverfahren |
+|  |  | § 6 | Behandlungsuntersuchung, Beteiligung des Gefangenen |
+|  |  | § 7 | Vollzugsplan |
+|  |  | § 8 | Verlegung, Überstellung |
+|  |  | § 9 | Verlegung in eine sozialtherapeutische Anstalt |
+|  |  | § 10 | Offener und geschlossener Vollzug |
+|  |  | § 11 | Lockerungen des Vollzuges |
+|  |  | § 12 | Ausführung aus besonderen Gründen |
+|  |  | § 13 | Urlaub aus der Haft |
+|  |  | § 14 | Weisungen, Aufhebung von Lockerungen und Urlaub |
+|  |  | § 15 | Entlassungsvorbereitung |
+|  |  | § 16 | Entlassungszeitpunkt |
+|  |  | Dritter Titel |  |
+|  |  |  | Unterbringung und Ernährung des Gefangenen |
+|  |  | § 17 | Unterbringung während der Arbeit und Freizeit |
+|  |  | § 18 | Unterbringung während der Ruhezeit |
+|  |  | § 19 | Ausstattung des Haftraumes durch den Gefangenen und sein persönlicher Besitz |
+|  |  | § 20 | Kleidung |
+|  |  | § 21 | Anstaltsverpflegung |
+|  |  | § 22 | Einkauf |
+|  |  | Vierter Titel |  |
+|  |  |  | Besuche, Schriftwechsel sowie Urlaub, Ausgang und Ausführung aus besonderem Anlaß |
+|  |  | § 23 | Grundsatz |
+|  |  | § 24 | Recht auf Besuch |
+|  |  | § 25 | Besuchsverbot |
+|  |  | § 26 | Besuche von Verteidigern, Rechtsanwälten und Notaren |
+|  |  | § 27 | Überwachung der Besuche |
+|  |  | § 28 | Recht auf Schriftwechsel |
+|  |  | § 29 | Überwachung des Schriftwechsels |
+|  |  | § 30 | Weiterleitung von Schreiben, Aufbewahrung |
+|  |  | § 31 | Anhalten von Schreiben |
+|  |  | § 32 | Ferngespräche und Telegramme |
+|  |  | § 33 | Pakete |
+|  |  | § 34 | (aufgehoben) |
+|  |  | § 35 | Urlaub, Ausgang und Ausführung aus wichtigem Anlaß |
+|  |  | § 36 | Gerichtliche Termine |
+|  |  | Fünfter Titel |  |
+|  |  |  | Arbeit, Ausbildung und Weiterbildung |
+|  |  | § 37 | Zuweisung |
+|  |  | § 38 | Unterricht |
+|  |  | § 39 | Freies Beschäftigungsverhältnis, Selbstbeschäftigung |
+|  |  | § 40 | Abschlußzeugnis |
+|  |  | § 41 | Arbeitspflicht |
+|  |  | § 42 | Freistellung von der Arbeitspflicht |
+|  |  | § 43 | Arbeitsentgelt, Arbeitsurlaub und Anrechnung der Freistellung auf den Entlassungszeitpunkt |
+|  |  | § 44 | Ausbildungsbeihilfe |
+|  |  | § 45 | Ausfallentschädigung |
+|  |  | § 46 | Taschengeld |
+|  |  | § 47 | Hausgeld |
+|  |  | § 48 | Rechtsverordnung |
+|  |  | § 49 | Unterhaltsbeitrag |
+|  |  | § 50 | Haftkostenbeitrag |
+|  |  | § 51 | Überbrückungsgeld |
+|  |  | § 52 | Eigengeld |
+|  |  | Sechster Titel |  |
+|  |  |  | Religionsausübung |
+|  |  | § 53 | Seelsorge |
+|  |  | § 54 | Religiöse Veranstaltungen |
+|  |  | § 55 | Weltanschauungsgemeinschaften |
+|  |  | Siebter Titel |  |
+|  |  |  | Gesundheitsfürsorge |
+|  |  | § 56 | Allgemeine Regeln |
+|  |  | § 57 | Gesundheitsuntersuchungen, medizinische Vorsorgeleistungen |
+|  |  | § 58 | Krankenbehandlung |
+|  |  | § 59 | Versorgung mit Hilfsmitteln |
+|  |  | § 60 | Krankenbehandlung im Urlaub |
+|  |  | § 61 | Art und Umfang der Leistungen |
+|  |  | § 62 | Zuschüsse zu Zahnersatz und Zahnkronen |
+|  |  | § 62a | Ruhen der Ansprüche |
+|  |  | § 63 | Ärztliche Behandlung zur sozialen Eingliederung |
+|  |  | § 64 | Aufenthalt im Freien |
+|  |  | § 65 | Verlegung |
+|  |  | § 66 | Benachrichtigung bei Erkrankung oder Todesfall |
+|  |  | Achter Titel |  |
+|  |  |  | Freizeit |
+|  |  | § 67 | Allgemeines |
+|  |  | § 68 | Zeitungen und Zeitschriften |
+|  |  | § 69 | Hörfunk und Fernsehen |
+|  |  | § 70 | Besitz von Gegenständen für die Freizeitbeschäftigung |
+|  |  | Neunter Titel |  |
+|  |  |  | Soziale Hilfe |
+|  |  | § 71 | Grundsatz |
+|  |  | § 72 | Hilfe bei der Aufnahme |
+|  |  | § 73 | Hilfe während des Vollzuges |
+|  |  | § 74 | Hilfe zur Entlassung |
+|  |  | § 75 | Entlassungsbeihilfe |
+|  |  | Zehnter Titel |  |
+|  |  |  | Besondere Vorschriften für den Frauenstrafvollzug |
+|  |  | § 76 | Leistungen bei Schwangerschaft und Mutterschaft |
+|  |  | § 77 | Arznei-, Verband- und Heilmittel |
+|  |  | § 78 | Art, Umfang und Ruhen der Leistungen bei Schwangerschaft und Mutterschaft |
+|  |  | § 79 | Geburtsanzeige |
+|  |  | § 80 | Mütter mit Kindern |
+|  |  | Elfter Titel |  |
+|  |  |  | Sicherheit und Ordnung |
+|  |  | § 81 | Grundsatz |
+|  |  | § 82 | Verhaltensvorschriften |
+|  |  | § 83 | Persönlicher Gewahrsam, Eigengeld |
+|  |  | § 84 | Durchsuchung |
+|  |  | § 85 | Sichere Unterbringung |
+|  |  | § 86 | Erkennungsdienstliche Maßnahmen |
+|  |  | § 86a | Lichtbilder |
+|  |  | § 87 | Festnahmerecht |
+|  |  | § 88 | Besondere Sicherungsmaßnahmen |
+|  |  | § 89 | Einzelhaft |
+|  |  | § 90 | Fesselung |
+|  |  | § 91 | Anordnung besonderer Sicherungsmaßnahmen |
+|  |  | § 92 | Ärztliche Überwachung |
+|  |  | § 93 | Ersatz für Aufwendungen |
+|  |  | Zwölfter Titel |  |
+|  |  |  | Unmittelbarer Zwang |
+|  |  | § 94 | Allgemeine Voraussetzungen |
+|  |  | § 95 | Begriffsbestimmungen |
+|  |  | § 96 | Grundsatz der Verhältnismäßigkeit |
+|  |  | § 97 | Handeln auf Anordnung |
+|  |  | § 98 | Androhung |
+|  |  | § 99 | Allgemeine Vorschriften für den Schußwaffengebrauch |
+|  |  | § 100 | Besondere Vorschriften für den Schußwaffengebrauch |
+|  |  | § 101 | Zwangsmaßnahmen auf dem Gebiet der Gesundheitsfürsorge |
+|  |  | Dreizehnter Titel |  |
+|  |  |  | Disziplinarmaßnahmen |
+|  |  | § 102 | Voraussetzungen |
+|  |  | § 103 | Arten der Disziplinarmaßnahmen |
+|  |  | § 104 | Vollzug der Disziplinarmaßnahmen, Aussetzung zur Bewährung |
+|  |  | § 105 | Disziplinarbefugnis |
+|  |  | § 106 | Verfahren |
+|  |  | § 107 | Mitwirkung des Arztes |
+|  |  | Vierzehnter Titel |  |
+|  |  |  | Rechtsbehelfe und gerichtliches Verfahren |
+|  |  | § 108 | Beschwerderecht |
+|  |  | § 109 | Antrag auf gerichtliche Entscheidung |
+|  |  | § 110 | Zuständigkeit |
+|  |  | § 110a | Elektronische Aktenführung; Verordnungsermächtigungen |
+|  |  | § 111 | Beteiligte |
+|  |  | § 112 | Antragsfrist, Wiedereinsetzung |
+|  |  | § 113 | Vornahmeantrag |
+|  |  | § 114 | Aussetzung der Maßnahme |
+|  |  | § 115 | Gerichtliche Entscheidung |
+|  |  | § 116 | Rechtsbeschwerde |
+|  |  | § 117 | Zuständigkeit für die Rechtsbeschwerde |
+|  |  | § 118 | Form, Frist, Begründung |
+|  |  | § 119 | Entscheidung über die Rechtsbeschwerde |
+|  |  | § 119a | Strafvollzugsbegleitende gerichtliche Kontrolle bei angeordneter oder vorbehaltener Sicherungsverwahrung |
+|  |  | § 120 | Entsprechende Anwendung anderer Vorschriften |
+|  |  | § 121 | Kosten des Verfahrens |
+|  |  | § 121a | Gerichtliche Zuständigkeit bei dem Richtervorbehalt unterliegenden Maßnahmen |
+|  |  | § 121b | Gerichtliches Verfahren bei dem Richtervorbehalt unterliegenden Maßnahmen |
+|  |  | Fünfzehnter Titel |  |
+|  |  |  | Strafvollstreckung und Untersuchungshaft |
+|  |  | § 122 | (weggefallen) |
+|  |  | Sechzehnter Titel |  |
+|  |  |  | Sozialtherapeutische Anstalten |
+|  |  | § 123 | Sozialtherapeutische Anstalten und Abteilungen |
+|  |  | § 124 | Urlaub zur Vorbereitung der Entlassung |
+|  |  | § 125 | Aufnahme auf freiwilliger Grundlage |
+|  |  | § 126 | Nachgehende Betreuung |
+|  |  | § 127 | (aufgehoben) |
+|  |  | § 128 | (aufgehoben) |
+| Dritter Abschnitt |  |  |  |
+|  | Besondere Vorschriften über den Vollzug der freiheitsentziehenden Maßregeln der Besserung und Sicherung |  |  |
+|  |  | Erster Titel |  |
+|  |  |  | Sicherungsverwahrung |
+|  |  | § 129 | Ziel der Unterbringung |
+|  |  | § 130 | Anwendung anderer Vorschriften |
+|  |  | § 131 | Ausstattung |
+|  |  | § 132 | Kleidung |
+|  |  | § 133 | Selbstbeschäftigung, Taschengeld |
+|  |  | § 134 | Entlassungsvorbereitung |
+|  |  | § 135 | Sicherungsverwahrung in Frauenanstalten |
+|  |  | Zweiter Titel |  |
+|  |  |  | Unterbringung in einem psychiatrischen Krankenhaus und in einer Entziehungsanstalt |
+|  |  | § 136 | Unterbringung in einem psychiatrischen Krankenhaus |
+|  |  | § 137 | Unterbringung in einer Entziehungsanstalt |
+|  |  | § 138 | Anwendung anderer Vorschriften |
+| Vierter Abschnitt |  |  |  |
+|  | Vollzugsbehörden |  |  |
+|  |  | Erster Titel |  |
+|  |  |  | Arten und Einrichtung der Justizvollzugsanstalten |
+|  |  | § 139 | Justizvollzugsanstalten |
+|  |  | § 140 | Trennung des Vollzuges |
+|  |  | § 141 | Differenzierung |
+|  |  | § 142 | Einrichtungen für Mütter mit Kindern |
+|  |  | § 143 | Größe und Gestaltung der Anstalten |
+|  |  | § 144 | Größe und Ausgestaltung der Räume |
+|  |  | § 145 | Festsetzung der Belegungsfähigkeit |
+|  |  | § 146 | Verbot der Überbelegung |
+|  |  | § 147 | Einrichtungen für die Entlassung |
+|  |  | § 148 | Arbeitsbeschaffung, Gelegenheit zur beruflichen Bildung |
+|  |  | § 149 | Arbeitsbetriebe, Einrichtungen zur beruflichen Bildung |
+|  |  | § 150 | Vollzugsgemeinschaften |
+|  |  | Zweiter Titel |  |
+|  |  |  | Aufsicht über die Justizvollzugsanstalten |
+|  |  | § 151 | Aufsichtsbehörden |
+|  |  | § 152 | Vollstreckungsplan |
+|  |  | § 153 | Zuständigkeit für Verlegungen |
+|  |  | Dritter Titel |  |
+|  |  |  | Innerer Aufbau der Justizvollzugsanstalten |
+|  |  | § 154 | Zusammenarbeit |
+|  |  | § 155 | Vollzugsbedienstete |
+|  |  | § 156 | Anstaltsleitung |
+|  |  | § 157 | Seelsorge |
+|  |  | § 158 | Ärztliche Versorgung |
+|  |  | § 159 | Konferenzen |
+|  |  | § 160 | Gefangenenmitverantwortung |
+|  |  | § 161 | Hausordnung |
+|  |  | Vierter Titel |  |
+|  |  |  | Anstaltsbeiräte |
+|  |  | § 162 | Bildung der Beiräte |
+|  |  | § 163 | Aufgabe der Beiräte |
+|  |  | § 164 | Befugnisse |
+|  |  | § 165 | Pflicht zur Verschwiegenheit |
+|  |  | Fünfter Titel |  |
+|  |  |  | Kriminologische Forschung im Strafvollzug |
+|  |  | § 166 |  |
+| Fünfter Abschnitt |  |  |  |
+|  | Vollzug weiterer freiheitsentziehender Maßnahmen in Justizvollzugsanstalten, Datenschutz beim Vollzug von Ordnungs-, Sicherungs-, Zwangs- und Erzwingungshaft, Sozial- und Arbeitslosenversicherung, Schlußvorschriften |  |  |
+|  |  | Erster Titel |  |
+|  |  |  | Vollzug des Strafarrestes in Justizvollzugsanstalten |
+|  |  | § 167 | Grundsatz |
+|  |  | § 168 | Unterbringung, Besuche und Schriftverkehr |
+|  |  | § 169 | Kleidung, Wäsche und Bettzeug |
+|  |  | § 170 | Einkauf |
+|  |  | Zweiter Titel |  |
+|  |  |  | Vollzug von Ordnungs-, Sicherungs-, Zwangs- und Erzwingungshaft |
+|  |  | § 171 | Grundsatz |
+|  |  | § 171a | Fixierung |
+|  |  | § 172 | Unterbringung |
+|  |  | § 173 | Kleidung, Wäsche und Bettzeug |
+|  |  | § 174 | Einkauf |
+|  |  | § 175 | Arbeit |
+|  |  | Dritter Titel |  |
+|  |  |  | Arbeitsentgelt in Jugendstrafanstalten und im Vollzug der Untersuchungshaft |
+|  |  | § 176 | Jugendstrafanstalten |
+|  |  | § 177 | Untersuchungshaft |
+|  |  | Vierter Titel |  |
+|  |  |  | Unmittelbarer Zwang in Justizvollzugsanstalten |
+|  |  | § 178 |  |
+|  |  | Fünfter Titel |  |
+|  |  |  | Datenschutz beim Vollzug von Ordnungs-, Sicherungs-, Zwangs- und Erzwingungshaft |
+|  |  | § 179 | Datenerhebung |
+|  |  | § 180 | Verarbeitung |
+|  |  | § 181 | Zweckbindung bei Übermittlungen |
+|  |  | § 182 | Schutz besonderer Kategorien personenbezogener Daten |
+|  |  | § 183 | Schutz der Daten in Akten und Dateisystemen |
+|  |  | § 184 | Berichtigung, Löschung, Einschränkung der Verarbeitung |
+|  |  | § 185 | Auskunft an die betroffene Person, Akteneinsicht |
+|  |  | § 186 | Auskunft und Akteneinsicht für wissenschaftliche Zwecke und zur Wahrnehmung der Aufgaben des Europäischen Ausschusses zur Verhütung von Folter und unmenschlicher oder erniedrigender Behandlung oder Strafe |
+|  |  | § 187 | (weggefallen) |
+|  |  | Sechster Titel |  |
+|  |  |  | Anpassung des Bundesrechts |
+|  |  | § 188 | (gestrichen) |
+|  |  | § 189 | Verordnung über Kosten im Bereich der Justizverwaltung |
+|  |  | Siebter Titel |  |
+|  |  |  | Sozial- und Arbeitslosenversicherung |
+|  |  | § 190 | Reichsversicherungsordnung |
+|  |  | § 191 | Angestelltenversicherungsgesetz |
+|  |  | § 192 | Reichsknappschaftsgesetz |
+|  |  | § 193 | Gesetz über die Krankenversicherung der Landwirte |
+|  |  | § 194 | (gestrichen) |
+|  |  | § 195 | Einbehaltung von Beitragsteilen |
+|  |  | Achter Titel |  |
+|  |  |  | Einschränkung von Grundrechten, Inkrafttreten |
+|  |  | § 196 | Einschränkung von Grundrechten |
+|  |  | § 197 | (gestrichen) |
+|  |  | § 198 | Inkrafttreten |
+|  |  | § 199 | Übergangsfassung |
+|  |  | § 200 | Höhe des Arbeitsentgelts |
+|  |  | § 201 | Übergangsbestimmungen für bestehende Anstalten |
+|  |  | § 202 | Freiheitsstrafe und Jugendhaft der Deutschen Demokratischen Republik |
 
 ## Erster Abschnitt: Anwendungsbereich
 
@@ -48,7 +332,7 @@ Im Vollzug der Freiheitsstrafe soll der Gefangene fähig werden, künftig in soz
 
 (3) Nach der Aufnahme wird der Gefangene alsbald ärztlich untersucht und dem Leiter der Anstalt oder der Aufnahmeabteilung vorgestellt.
 
-### § 6 — Behandlungsuntersuchung.
+### § 6 — Behandlungsuntersuchung. Beteiligung des Gefangenen
 
 (1) Nach dem Aufnahmeverfahren wird damit begonnen, die Persönlichkeit und die Lebensverhältnisse des Gefangenen zu erforschen. Hiervon kann abgesehen werden, wenn dies mit Rücksicht auf die Vollzugsdauer nicht geboten erscheint.
 
@@ -144,6 +428,8 @@ Ein Gefangener darf auch ohne seine Zustimmung ausgeführt werden, wenn dies aus
 
 3. der Gefangene Weisungen nicht nachkommt.
 
+Er kann Lockerungen und Urlaub mit Wirkung für die Zukunft zurücknehmen, wenn die Voraussetzungen für ihre Bewilligung nicht vorgelegen haben.
+
 ### § 15 — Entlassungsvorbereitung
 
 (1) Um die Entlassung vorzubereiten, soll der Vollzug gelockert werden (§ 11).
@@ -162,8 +448,7 @@ Ein Gefangener darf auch ohne seine Zustimmung ausgeführt werden, wenn dies aus
 
 (3) Der Entlassungszeitpunkt kann bis zu zwei Tagen vorverlegt werden, wenn dringende Gründe dafür vorliegen, daß der Gefangene zu seiner Eingliederung hierauf angewiesen ist.
 
-## Dritter Titel: Unterbringung und Ernährung des
-Gefangenen
+## Dritter Titel: Unterbringung und Ernährung des Gefangenen
 
 ### § 17 — Unterbringung während der Arbeit und Freizeit
 
@@ -187,8 +472,7 @@ Gefangenen
 
 (2) Im offenen Vollzug dürfen Gefangene mit ihrer Zustimmung während der Ruhezeit gemeinsam untergebracht werden, wenn eine schädliche Beeinflussung nicht zu befürchten ist. Im geschlossenen Vollzug ist eine gemeinschaftliche Unterbringung zur Ruhezeit außer in den Fällen des Absatzes 1 nur vorübergehend und aus zwingenden Gründen zulässig.
 
-### § 19 — Ausstattung des Haftraumes durch den Gefangenen und sein
-persönlicher Besitz
+### § 19 — Ausstattung des Haftraumes durch den Gefangenen und sein persönlicher Besitz
 
 (1) Der Gefangene darf seinen Haftraum in angemessenem Umfang mit eigenen Sachen ausstatten. Lichtbilder nahestehender Personen und Erinnerungsstücke von persönlichem Wert werden ihm belassen.
 
@@ -212,8 +496,7 @@ Zusammensetzung und Nährwert der Anstaltsverpflegung werden ärztlich überwach
 
 (3) Verfügt der Gefangene ohne eigenes Verschulden nicht über Haus- oder Taschengeld, wird ihm gestattet, in angemessenem Umfang vom Eigengeld einzukaufen.
 
-## Vierter Titel: Besuche, Schriftwechsel sowie
-Urlaub, Ausgang und Ausführung aus besonderem Anlaß
+## Vierter Titel: Besuche, Schriftwechsel sowie Urlaub, Ausgang und Ausführung aus besonderem Anlaß
 
 ### § 23 — Grundsatz
 
@@ -331,8 +614,7 @@ Dem Gefangenen kann gestattet werden, Ferngespräche zu führen oder Telegramme 
 
 (3) Die Vollzugsbehörde unterrichtet das Gericht über das Veranlaßte.
 
-## Fünfter Titel: Arbeit, Ausbildung und
-Weiterbildung
+## Fünfter Titel: Arbeit, Ausbildung und Weiterbildung
 
 ### § 37 — Zuweisung
 
@@ -384,8 +666,7 @@ Aus dem Abschlußzeugnis über eine ausbildende oder weiterbildende Maßnahme da
 
 (4) Urlaubsregelungen der Beschäftigungsverhältnisse außerhalb des Strafvollzuges bleiben unberührt.
 
-### § 43 — Arbeitsentgelt, Arbeitsurlaub und Anrechnung der Freistellung
-auf den Entlassungszeitpunkt
+### § 43 — Arbeitsentgelt, Arbeitsurlaub und Anrechnung der Freistellung auf den Entlassungszeitpunkt
 
 (1) Die Arbeit des Gefangenen wird anerkannt durch Arbeitsentgelt und eine Freistellung von der Arbeit, die auch als Urlaub aus der Haft (Arbeitsurlaub) genutzt oder auf den Entlassungszeitpunkt angerechnet werden kann.
 
@@ -458,6 +739,8 @@ Das Bundesministerium der Justiz und für Verbraucherschutz wird ermächtigt, im
 2. ohne sein Verschulden nicht arbeiten kann oder
 
 3. nicht arbeitet, weil er nicht zur Arbeit verpflichtet ist.
+
+Hat der Gefangene, der ohne sein Verschulden während eines zusammenhängenden Zeitraumes von mehr als einem Monat nicht arbeiten kann oder nicht arbeitet, weil er nicht zur Arbeit verpflichtet ist, auf diese Zeit entfallende Einkünfte, so hat er den Haftkostenbeitrag für diese Zeit bis zur Höhe der auf sie entfallenden Einkünfte zu entrichten. Dem Gefangenen muss ein Betrag verbleiben, der dem mittleren Arbeitsentgelt in den Vollzugsanstalten des Landes entspricht. Von der Geltendmachung des Anspruchs ist abzusehen, soweit dies notwendig ist, um die Wiedereingliederung des Gefangenen in die Gemeinschaft nicht zu gefährden.
 
 (2) Der Haftkostenbeitrag wird in Höhe des Betrages erhoben, der nach § 17 Abs. 1 Nr. 4 des Vierten Buches Sozialgesetzbuch durchschnittlich zur Bewertung der Sachbezüge festgesetzt ist. Das Bundesministerium der Justiz und für Verbraucherschutz stellt den Durchschnittsbetrag für jedes Kalenderjahr nach den am 1. Oktober des vorhergehenden Jahres geltenden Bewertungen der Sachbezüge, jeweils getrennt für das in Artikel 3 des Einigungsvertrages genannte Gebiet und für das Gebiet, in dem das Strafvollzugsgesetz schon vor dem Wirksamwerden des Beitritts gegolten hat, fest und macht ihn im Bundesanzeiger bekannt. Bei Selbstverpflegung entfallen die für die Verpflegung vorgesehenen Beträge. Für den Wert der Unterkunft ist die festgesetzte Belegungsfähigkeit maßgebend. Der Haftkostenbeitrag darf auch von dem unpfändbaren Teil der Bezüge, nicht aber zu Lasten des Hausgeldes und der Ansprüche unterhaltsberechtigter Angehöriger angesetzt werden.
 
@@ -651,8 +934,7 @@ Um die Entlassung vorzubereiten, ist der Gefangene bei der Ordnung seiner persö
 
 (3) Der Anspruch auf Beihilfe zu den Reisekosten und die ausgezahlte Reisebeihilfe sind unpfändbar. Für den Anspruch auf Überbrückungsbeihilfe und für Bargeld nach Auszahlung einer Überbrückungsbeihilfe an den Gefangenen gilt § 51 Abs. 4 Satz 1 und 3, Abs. 5 entsprechend.
 
-## Zehnter Titel: Besondere Vorschriften für den
-Frauenstrafvollzug
+## Zehnter Titel: Besondere Vorschriften für den Frauenstrafvollzug
 
 ### § 76 — Leistungen bei Schwangerschaft und Mutterschaft
 
@@ -666,8 +948,7 @@ Frauenstrafvollzug
 
 Bei Schwangerschaftsbeschwerden und im Zusammenhang mit der Entbindung werden Arznei-, Verband- und Heilmittel geleistet.
 
-### § 78 — Art, Umfang und Ruhen der Leistungen bei Schwangerschaft und
-Mutterschaft
+### § 78 — Art, Umfang und Ruhen der Leistungen bei Schwangerschaft und Mutterschaft
 
 Die §§ 60, 61, 62a und 65 gelten für die Leistungen nach den §§ 76 und 77 entsprechend.
 
@@ -745,7 +1026,11 @@ Ein Gefangener kann in eine Anstalt verlegt werden, die zu seiner sicheren Unter
 
 1. genutzt werden von Justizvollzugsbediensteten, wenn eine Überprüfung der Identität der Gefangenen im Rahmen ihrer Aufgabenwahrnehmung erforderlich ist,
 
-2. übermittelt werdena)an die Polizeivollzugsbehörden des Bundes und der Länder, soweit dies zur Abwehr einer gegenwärtigen Gefahr für erhebliche Rechtsgüter innerhalb der Anstalt erforderlich ist, b)nach Maßgabe des § 87 Abs. 2. an die Polizeivollzugsbehörden des Bundes und der Länder, soweit dies zur Abwehr einer gegenwärtigen Gefahr für erhebliche Rechtsgüter innerhalb der Anstalt erforderlich ist, nach Maßgabe des § 87 Abs. 2.
+2. übermittelt werden
+
+a) an die Polizeivollzugsbehörden des Bundes und der Länder, soweit dies zur Abwehr einer gegenwärtigen Gefahr für erhebliche Rechtsgüter innerhalb der Anstalt erforderlich ist,
+
+b) nach Maßgabe des § 87 Abs. 2.
 
 (3) Die Lichtbilder sind nach der Entlassung der Gefangenen aus dem Vollzug oder nach ihrer Verlegung in eine andere Anstalt zu vernichten oder zu löschen.
 
@@ -867,6 +1152,8 @@ Unmittelbarer Zwang ist vorher anzudrohen. Die Androhung darf nur dann unterblei
 
 3. um ihre Flucht zu vereiteln oder um sie wiederzuergreifen.
 
+Um die Flucht aus einer offenen Anstalt zu vereiteln, dürfen keine Schußwaffen gebraucht werden.
+
 (2) Gegen andere Personen dürfen Schußwaffen gebraucht werden, wenn sie es unternehmen, Gefangene gewaltsam zu befreien oder gewaltsam in eine Anstalt einzudringen.
 
 ### § 101 — Zwangsmaßnahmen auf dem Gebiet der Gesundheitsfürsorge
@@ -915,7 +1202,7 @@ Unmittelbarer Zwang ist vorher anzudrohen. Die Androhung darf nur dann unterblei
 
 (4) Die Maßnahmen nach Absatz 1 Nr. 3 bis 8 sollen möglichst nur angeordnet werden, wenn die Verfehlung mit den zu beschränkenden oder zu entziehenden Befugnissen im Zusammenhang steht. Dies gilt nicht bei einer Verbindung mit Arrest.
 
-### § 104 — Vollzug der Disziplinarmaßnahmen.
+### § 104 — Vollzug der Disziplinarmaßnahmen. Aussetzung zur Bewährung
 
 (1) Disziplinarmaßnahmen werden in der Regel sofort vollstreckt.
 
@@ -975,9 +1262,9 @@ Unmittelbarer Zwang ist vorher anzudrohen. Die Androhung darf nur dann unterblei
 
 (1) Die Gerichtsakten werden elektronisch geführt. Akten, die in Papierform angelegt wurden, können in Papierform weitergeführt werden. Sie können auch ab einem bestimmten Stichtag oder Ereignis in elektronischer Form weitergeführt werden. Der Beginn der Weiterführung der Akten in elektronischer Form ist aktenkundig zu machen.
 
-(1a) Die Landesregierungen können jeweils für ihren Bereich durch Rechtsverordnung bestimmen, dass Akten abweichend von Absatz 1 Satz 1 und 2 bis einschließlich 31. Dezember 2026 in Papierform angelegt sowie von anderer Stelle bis einschließlich 31. Dezember 2026 übermittelte elektronische Akten in Papierform geführt oder weitergeführt werden. Die Bestimmung kann auf einzelne Gerichte oder allgemein bestimmte Verfahren beschränkt werden; wird von dieser Möglichkeit Gebrauch gemacht, so kann in der Rechtsverordnung bestimmt werden, dass durch Verwaltungsvorschrift, die öffentlich bekanntzumachen ist, geregelt wird, in welchen Verfahren Akten in Papierform angelegt oder elektronisch übermittelte Akten in Papierform geführt oder weitergeführt werden. Die Landesregierungen können die in Satz 1 genannte Ermächtigung durch Rechtsverordnung auf die zuständigen Landesministerien übertragen.
+(1a) Die Landesregierungen können durch Rechtsverordnung bestimmen, dass Akten abweichend von Absatz 1 Satz 1 und 2 bis einschließlich 31. Dezember 2029 in Papierform angelegt sowie von anderer Stelle bis einschließlich 31. Dezember 2029 übermittelte elektronische Akten in Papierform geführt oder weitergeführt werden. Die Bestimmung kann auf einzelne Gerichte oder allgemein bestimmte Verfahren beschränkt werden; wird von dieser Möglichkeit Gebrauch gemacht, so kann in der Rechtsverordnung bestimmt werden, dass durch Verwaltungsvorschrift, die öffentlich bekanntzumachen ist, geregelt wird, in welchen Verfahren Akten in Papierform angelegt oder elektronisch übermittelte Akten in Papierform geführt oder weitergeführt werden. Die Landesregierungen können die in Satz 1 genannte Ermächtigung durch Rechtsverordnung auf die zuständigen Landesministerien übertragen.
 
-(1b) Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache höher als VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 in Papierform erstellt, geführt und übermittelt werden. Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 in Papierform übermittelt werden. Die für die Handhabung von Verschlusssachen geltenden Geheimschutzvorschriften bleiben unberührt.
+(1b) Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache höher als VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 in Papierform erstellt, geführt und übermittelt werden. Akten, in denen Dokumente und Aktenteile enthalten sind, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache höher als VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis einschließlich 31. Dezember 2035 in Papierform erstellt, geführt und übermittelt werden, wenn eine teilweise elektronische Aktenführung nur mit unverhältnismäßigem Aufwand möglich wäre. Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 in Papierform übermittelt werden. Die für die Handhabung von Verschlusssachen geltenden Geheimschutzvorschriften bleiben unberührt.
 
 (2) Die Landesregierungen bestimmen durch Rechtsverordnung die für die elektronische Aktenführung geltenden organisatorischen und dem Stand der Technik entsprechenden technischen Rahmenbedingungen einschließlich der einzuhaltenden Anforderungen des Datenschutzes, der Datensicherheit und der Barrierefreiheit. Sie können die Ermächtigung durch Rechtsverordnung auf die zuständigen Landesministerien übertragen.
 
@@ -1187,8 +1474,7 @@ Um die Entlassung zu erproben und vorzubereiten, kann der Vollzug gelockert und 
 
 Die Sicherungsverwahrung einer Frau kann auch in einer für den Vollzug der Freiheitsstrafe bestimmten Frauenanstalt durchgeführt werden, wenn diese Anstalt für die Sicherungsverwahrung eingerichtet ist.
 
-## Zweiter Titel: Unterbringung in einem psychiatrischen
-Krankenhaus und in einer Entziehungsanstalt
+## Zweiter Titel: Unterbringung in einem psychiatrischen Krankenhaus und in einer Entziehungsanstalt
 
 ### § 136 — Unterbringung in einem psychiatrischen Krankenhaus
 
@@ -1208,8 +1494,7 @@ Ziel der Behandlung des Untergebrachten in einer Entziehungsanstalt ist es, ihn 
 
 (4) Soweit nach den Vollzugsgesetzen eine Maßnahme der vorherigen gerichtlichen Anordnung oder gerichtlichen Genehmigung bedarf, gelten die §§ 121a und 121b entsprechend.
 
-## Erster Titel: Arten und Einrichtung der
-Justizvollzugsanstalten
+## Erster Titel: Arten und Einrichtung der Justizvollzugsanstalten
 
 ### § 139 — Justizvollzugsanstalten
 
@@ -1383,8 +1668,7 @@ Die Mitglieder des Beirats wirken bei der Gestaltung des Vollzuges und bei der B
 
 Die Mitglieder des Beirats sind verpflichtet, außerhalb ihres Amtes über alle Angelegenheiten, die ihrer Natur nach vertraulich sind, besonders über Namen und Persönlichkeit der Gefangenen und Untergebrachten, Verschwiegenheit zu bewahren. Dies gilt auch nach Beendigung ihres Amtes.
 
-## Fünfter Titel: Kriminologische Forschung im
-Strafvollzug
+## Fünfter Titel: Kriminologische Forschung im Strafvollzug
 
 ### § 166
 
@@ -1392,8 +1676,7 @@ Strafvollzug
 
 (2) § 186 Absatz 1 gilt entsprechend.
 
-## Erster Titel: Vollzug des Strafarrestes in
-Justizvollzugsanstalten
+## Erster Titel: Vollzug des Strafarrestes in Justizvollzugsanstalten
 
 ### § 167 — Grundsatz
 
@@ -1415,8 +1698,7 @@ Der Gefangene darf eigene Kleidung, Wäsche und eigenes Bettzeug benutzen, wenn 
 
 Der Gefangene darf Nahrungs- und Genußmittel sowie Mittel zur Körperpflege in angemessenem Umfang durch Vermittlung der Anstalt auf eigene Kosten erwerben.
 
-## Zweiter Titel: Vollzug von Ordnungs-, Sicherungs-,
-Zwangs- und Erzwingungshaft
+## Zweiter Titel: Vollzug von Ordnungs-, Sicherungs-, Zwangs- und Erzwingungshaft
 
 ### § 171 — Grundsatz
 
@@ -1452,8 +1734,7 @@ Der Gefangene darf Nahrungs- und Genußmittel sowie Mittel zur Körperpflege in 
 
 Der Gefangene ist zu einer Arbeit, Beschäftigung oder Hilfstätigkeit nicht verpflichtet.
 
-## Dritter Titel: Arbeitsentgelt in Jugendstrafanstalten
-und im Vollzug der Untersuchungshaft
+## Dritter Titel: Arbeitsentgelt in Jugendstrafanstalten und im Vollzug der Untersuchungshaft
 
 ### § 176 — Jugendstrafanstalten
 
@@ -1469,8 +1750,7 @@ und im Vollzug der Untersuchungshaft
 
 Übt der Untersuchungsgefangene eine ihm zugewiesene Arbeit, Beschäftigung oder Hilfstätigkeit aus, so erhält er ein nach § 43 Abs. 2 bis 5 zu bemessendes und bekannt zu gebendes Arbeitsentgelt. Der Bemessung des Arbeitsentgelts ist abweichend von § 200 fünf vom Hundert der Bezugsgröße nach § 18 des Vierten Buches Sozialgesetzbuch zu Grunde zu legen (Eckvergütung). § 43 Abs. 6 bis 11 findet keine Anwendung. Für junge und heranwachsende Untersuchungsgefangene gilt § 176 Abs. 1 Satz 1 und 2 entsprechend.
 
-## Vierter Titel: Unmittelbarer Zwang in
-Justizvollzugsanstalten
+## Vierter Titel: Unmittelbarer Zwang in Justizvollzugsanstalten
 
 ### § 178
 
@@ -1490,7 +1770,13 @@ Justizvollzugsanstalten
 
 1. wenn eine Rechtsvorschrift dies vorsieht oder zwingend voraussetzt oder
 
-2. wenn a)die zu erfüllende Aufgabe ihrer Art nach eine Erhebung bei anderen Personen oder Stellen erforderlich macht oderb)die Erhebung bei der betroffenen Person einen unverhältnismäßigen Aufwand erfordern würdeund keine Anhaltspunkte dafür bestehen, dass überwiegende schutzwürdige Interessen der betroffenen Person beeinträchtigt werden. die zu erfüllende Aufgabe ihrer Art nach eine Erhebung bei anderen Personen oder Stellen erforderlich macht oder die Erhebung bei der betroffenen Person einen unverhältnismäßigen Aufwand erfordern würde
+2. wenn
+
+a) die zu erfüllende Aufgabe ihrer Art nach eine Erhebung bei anderen Personen oder Stellen erforderlich macht oder
+
+b) die Erhebung bei der betroffenen Person einen unverhältnismäßigen Aufwand erfordern würde
+
+und keine Anhaltspunkte dafür bestehen, dass überwiegende schutzwürdige Interessen der betroffenen Person beeinträchtigt werden.
 
 (2a) Werden personenbezogene Daten bei der betroffenen Person auf Grund einer Rechtsvorschrift erhoben, die zur Auskunft verpflichtet, oder ist die Erteilung der Auskunft Voraussetzung für die Gewährung von Rechtsvorteilen, so ist die betroffene Person hierauf, sonst auf die Freiwilligkeit ihrer Angaben hinzuweisen. Soweit nach den Umständen des Einzelfalls erforderlich oder auf Verlangen, ist sie über die Rechtsvorschrift und über die Folgen der Verweigerung von Angaben aufzuklären. Werden personenbezogene Daten statt bei der betroffenen Person bei einer nicht-öffentlichen Stelle erhoben, so ist die Stelle auf die Rechtsvorschrift, die zur Auskunft verpflichtet, sonst auf die Freiwilligkeit ihrer Angaben hinzuweisen.
 
@@ -1522,11 +1808,15 @@ Justizvollzugsanstalten
 
 6. die Durchführung der Besteuerung.
 
+Eine Übermittlung für andere Zwecke ist auch zulässig, soweit eine andere gesetzliche Vorschrift dies vorsieht und sich dabei ausdrücklich auf personenbezogene Daten über Gefangene bezieht.
+
 (4) Öffentlichen und nicht-öffentlichen Stellen darf die Vollzugsbehörde auf schriftlichen Antrag mitteilen, ob sich eine Person in Haft befindet sowie ob und wann ihre Entlassung voraussichtlich innerhalb eines Jahres bevorsteht, soweit
 
 1. die Mitteilung zur Erfüllung der in der Zuständigkeit der öffentlichen Stelle liegenden Aufgaben erforderlich ist oder
 
 2. von nicht-öffentlichen Stellen ein berechtigtes Interesse an dieser Mitteilung glaubhaft dargelegt wird und der Gefangene kein schutzwürdiges Interesse an dem Ausschluß der Übermittlung hat.
+
+Der Gefangene wird vor der Mitteilung gehört, es sei denn, es ist zu besorgen, daß dadurch die Verfolgung des Interesses des Antragstellers vereitelt oder wesentlich erschwert werden würde, und eine Abwägung ergibt, daß dieses Interesse des Antragstellers das Interesse des Gefangenen an seiner vorherigen Anhörung überwiegt. Ist die Anhörung unterblieben, wird der betroffene Gefangene über die Mitteilung der Vollzugsbehörde nachträglich unterrichtet.
 
 (5) Akten mit personenbezogenen Daten dürfen nur anderen Vollzugsbehörden, den zur Dienst- oder Fachaufsicht oder zu dienstlichen Weisungen befugten Stellen sowie den für Haftentscheidungen zuständigen Gerichten sowie den Strafvollstreckungs- und Strafverfolgungsbehörden überlassen werden; die Überlassung an andere öffentliche Stellen ist zulässig, soweit die Erteilung einer Auskunft einen unvertretbaren Aufwand erfordert oder nach Darlegung der Akteneinsicht begehrenden Stellen für die Erfüllung der Aufgabe nicht ausreicht. Entsprechendes gilt für die Überlassung von Akten an die von der Vollzugsbehörde mit Gutachten beauftragten Stellen.
 
@@ -1577,6 +1867,16 @@ Justizvollzugsanstalten
 3. zur Behebung einer bestehenden Beweisnot,
 
 4. zur Feststellung, Durchsetzung oder Abwehr von Rechtsansprüchen im Zusammenhang mit dem Vollzug einer Haft nach § 171
+
+unerläßlich ist. Diese Verwendungsbeschränkungen enden, wenn der Gefangene erneut zum Vollzug einer Haft nach § 171 aufgenommen wird oder die betroffene Person eingewilligt hat.
+
+(3) Bei der Aufbewahrung von Akten mit nach Absatz 2 der eingeschränkten Verarbeitung unterliegenden Daten dürfen folgende Fristen nicht überschritten werden:
+
+| Gefangenenpersonalakten, Gesundheitsakten und Krankenblätter | 20 Jahre, |
+| --- | --- |
+| Gefangenenbücher | 30 Jahre. |
+
+es gilt nicht, wenn aufgrund bestimmter Tatsachen anzunehmen ist, daß die Aufbewahrung für die in Absatz 2 Satz 1 genannten Zwecke weiterhin erforderlich ist. Die Aufbewahrungsfrist beginnt mit dem auf das Jahr der aktenmäßigen Weglegung folgenden Kalenderjahr. Die archivrechtlichen Vorschriften des Bundes und der Länder bleiben unberührt.
 
 (4) Wird festgestellt, daß unrichtige Daten übermittelt worden sind, ist dies dem Empfänger mitzuteilen, wenn dies zur Wahrung schutzwürdiger Interessen der betroffenen Person erforderlich ist.
 
@@ -1630,8 +1930,7 @@ Das Recht auf Auskunft der betroffenen Person gemäß Artikel 15 der Verordnung 
 
 Soweit die Vollzugsbehörde Beiträge zur Kranken- und Rentenversicherung sowie zur Bundesagentur für Arbeit zu entrichten hat, kann sie von dem Arbeitsentgelt, der Ausbildungsbeihilfe oder der Ausfallentschädigung einen Betrag einbehalten, der dem Anteil des Gefangenen am Beitrag entsprechen würde, wenn er diese Bezüge als Arbeitnehmer erhielte.
 
-## Achter Titel: Einschränkung von Grundrechten,
-Inkrafttreten
+## Achter Titel: Einschränkung von Grundrechten, Inkrafttreten
 
 ### § 196 — Einschränkung von Grundrechten
 
@@ -1645,23 +1944,58 @@ Durch dieses Gesetz werden die Grundrechte aus Artikel 2 Abs. 2 Satz 1 und 2 (k�
 
 (1) Dieses Gesetz tritt unbeschadet der §§ 199 und 201 am 1. Januar 1977 in Kraft, soweit die Absätze 2 und 3 nichts anderes bestimmen.
 
+| (2) | 1. | Am 1. Januar 1980 treten folgende Vorschriften in Kraft: |  |
+| --- | --- | --- | --- |
+|  |  | § 37 | - Arbeitszuweisung - |
+|  |  | § 39 Abs. 1 | - Freies Beschäftigungsverhältnis - |
+|  |  | § 41 Abs. 2 | - Zustimmungsbedürftigkeit bei weiterbildenden Maßnahmen - |
+|  |  | § 42 | - Freistellung von der Arbeitspflicht - |
+|  |  | § 149 Abs. 1 | - Arbeitsbetriebe, Einrichtungen zur beruflichen Bildung - |
+|  |  | § 162 Abs. 1 | - Beiräte -. |
+|  | 2. | (weggefallen) |  |
+|  | 3. | (weggefallen) |  |
+| (3) |  | Durch besonderes Bundesgesetz werden die folgenden Vorschriften an inzwischen vorgenommene Gesetzesänderungen angepaßt und in Kraft gesetzt: |  |
+|  |  | § 41 Abs. 3 | - Zustimmungsbedürftigkeit bei Beschäftigung in Unternehmerbetrieben - |
+|  |  | § 45 | - Ausfallentschädigung - |
+|  |  | § 46 | - Taschengeld - |
+|  |  | § 47 | - Hausgeld - |
+|  |  | § 49 | - Unterhaltsbeitrag - |
+|  |  | § 50 | - Haftkostenbeitrag - |
+|  |  | § 65 Abs. 2 Satz 2 | - Krankenversicherungsleistungen bei Krankenhausaufenthalt - |
+|  |  | § 93 Abs. 2 | - Inanspruchnahme des Hausgeldes - |
+|  |  | § 176 Abs. 2 und 3 | - Ausfallentschädigung und Taschengeld im Jugendstrafvollzug - |
+|  |  | § 189 | - Verordnung über Kosten - |
+|  |  | § 190 Nr. 1 bis 10 und 13 bis 18, §§ 191 bis 193 | - Sozialversicherung -. |
+
 (4) Über das Inkrafttreten des § 41 Abs. 3 - Zustimmungsbedürftigkeit bei Beschäftigung in Unternehmerbetrieben - wird zum 31. Dezember 1983 und über die Fortgeltung des § 201 Nr. 1 - Unterbringung im offenen Vollzug - wird zum 31. Dezember 1985 befunden.
 
 ### § 199 — Übergangsfassungen
 
 (1) Bis zum Inkrafttreten des besonderen Bundesgesetzes nach § 198 Abs. 3 gilt folgendes:
 
-1. § 46 - Taschengeld - erhält folgende Fassung: "Wenn ein Gefangener ohne sein Verschulden kein Arbeitsentgelt und keine Ausbildungsbeihilfe erhält, wird ihm ein angemessenes Taschengeld gewährt, falls er bedürftig ist."
+1. § 46 - Taschengeld - erhält folgende Fassung:
 
-2. § 47 - Hausgeld - erhält folgende Fassung: "(1) Der Gefangene darf von seinen in diesem Gesetz geregelten Bezügen drei Siebtel monatlich (Hausgeld) und das Taschengeld (§ 46) für den Einkauf (§ 22 Abs. 1) oder anderweitig verwenden. (2) Für Gefangene, die in einem freien Beschäftigungsverhältnis stehen (§ 39 Abs. 1) oder denen gestattet ist, sich selbst zu beschäftigen (§ 39 Abs. 2), wird aus ihren Bezügen ein angemessenes Hausgeld festgesetzt."
+"Wenn ein Gefangener ohne sein Verschulden kein Arbeitsentgelt und keine Ausbildungsbeihilfe erhält, wird ihm ein angemessenes Taschengeld gewährt, falls er bedürftig ist."
+
+2. § 47 - Hausgeld - erhält folgende Fassung:
+
+"(1) Der Gefangene darf von seinen in diesem Gesetz geregelten Bezügen drei Siebtel monatlich (Hausgeld) und das Taschengeld (§ 46) für den Einkauf (§ 22 Abs. 1) oder anderweitig verwenden.
+
+(2) Für Gefangene, die in einem freien Beschäftigungsverhältnis stehen (§ 39 Abs. 1) oder denen gestattet ist, sich selbst zu beschäftigen (§ 39 Abs. 2), wird aus ihren Bezügen ein angemessenes Hausgeld festgesetzt."
 
 3. (weggefallen)
 
-4. § 93 Abs. 2 - Inanspruchnahme des Hausgeldes - erhält folgende Fassung: "(2) Bei der Geltendmachung dieser Forderungen kann auch ein den dreifachen Tagessatz der Eckvergütung nach § 43 Abs. 2 übersteigender Teil des Hausgeldes (§ 47) in Anspruch genommen werden."
+4. § 93 Abs. 2 - Inanspruchnahme des Hausgeldes - erhält folgende Fassung:
 
-5. § 176 Abs. 3 - Taschengeld im Jugendstrafvollzug - erhält folgende Fassung: "(3) Wenn ein Gefangener ohne sein Verschulden kein Arbeitsentgelt und keine Ausbildungsbeihilfe erhält, wird ihm ein angemessenes Taschengeld gewährt, falls er bedürftig ist."
+"(2) Bei der Geltendmachung dieser Forderungen kann auch ein den dreifachen Tagessatz der Eckvergütung nach § 43 Abs. 2 übersteigender Teil des Hausgeldes (§ 47) in Anspruch genommen werden."
+
+5. § 176 Abs. 3 - Taschengeld im Jugendstrafvollzug - erhält folgende Fassung:
+
+"(3) Wenn ein Gefangener ohne sein Verschulden kein Arbeitsentgelt und keine Ausbildungsbeihilfe erhält, wird ihm ein angemessenes Taschengeld gewährt, falls er bedürftig ist."
 
 6. (weggefallen)
+
+(2) Bis zum 31. Dezember 2002 gilt § 9 Abs. 1 Satz 1 in der folgenden Fassung: "Ein Gefangener soll in eine sozialtherapeutische Anstalt verlegt werden, wenn er wegen einer Straftat nach den §§ 174 bis 180 oder 182 des Strafgesetzbuches zu zeitiger Freiheitsstrafe von mehr als zwei Jahren verurteilt worden ist und die Behandlung in einer sozialtherapeutischen Anstalt nach § 6 Abs. 2 Satz 2 oder § 7 Abs. 4 angezeigt ist."
 
 ### § 200 — Höhe des Arbeitsentgelts
 
@@ -1681,8 +2015,7 @@ Für Anstalten, mit deren Errichtung vor Inkrafttreten dieses Gesetzes begonnen 
 
 5. Abweichend von § 145 kann die Belegungsfähigkeit einer Anstalt nach Maßgabe der Nummern 2 und 3 festgesetzt werden.
 
-### § 202 — Freiheitsstrafe und Jugendhaft der
-Deutschen Demokratischen Republik
+### § 202 — Freiheitsstrafe und Jugendhaft der Deutschen Demokratischen Republik
 
 (1) Für den Vollzug der nach dem Strafgesetzbuch der Deutschen Demokratischen Republik gegen Jugendliche und Heranwachsende erkannten Freiheitsstrafe gelten die Vorschriften für den Vollzug der Jugendstrafe, für den Vollzug der Jugendhaft die Vorschriften über den Vollzug des Jugendarrestes.
 

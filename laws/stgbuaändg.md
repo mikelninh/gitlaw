@@ -26,6 +26,8 @@ Artikel 1 bis 4
 
 3. gemeingefährliche Straftaten in den Fällen der §§ 306 bis 308, 310b Abs. 1, des § 311 Abs. 1, des § 311a Abs. 1, der §§ 312, 316c Abs. 1 oder des § 319
 
+zu begehen.
+
 (3) (weggefallen)
 
 ### Art 7

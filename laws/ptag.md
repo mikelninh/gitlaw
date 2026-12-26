@@ -2,7 +2,8 @@
 
 **Abkürzung:** PTAG
 **Ausfertigungsdatum:** 2020-01-13
-**Stand:** Zuletzt geändert durch Art. 10 G v. 20.7.2022 I 1174
+**Stand:** Zuletzt geändert durch Art. 4 G v. 26.6.2026 I Nr. 195
+**Hinweis:** Ersetzt G 2124-8 v. 18.3.1968 I 228 (PharmTAG)
 
 ---
 
@@ -72,7 +73,27 @@ Wer die Berufsbezeichnung „pharmazeutisch-technische Assistentin“ oder „ph
 
 Die Ausübung des Berufs der pharmazeutisch-technischen Assistentin und des pharmazeutisch-technischen Assistenten umfasst insbesondere
 
-1. folgende Tätigkeiten in Apotheken: a)die Herstellung von Arzneimitteln, die zur Anwendung beim Menschen bestimmt sind, und Tierarzneimitteln (Arzneimittel),b)die Prüfung von Ausgangsstoffen und Arzneimitteln,c)die Abgabe von Arzneimitteln auf Verschreibung einschließlich der erforderlichen Information und Beratung,d)die Abgabe von Arzneimitteln im Rahmen der Selbstmedikation einschließlich der erforderlichen Information und Beratung,e)die Abgabe apothekenüblicher Waren einschließlich der erforderlichen Information und Beratung und die Erbringung apothekenüblicher Dienstleistungen,f)die Mitwirkung an Maßnahmen, die die Arzneimitteltherapiesicherheit verbessern,g)die Nutzung digitaler Technologien und die Abwicklung digitaler Prozesse bei der Erbringung pharmazeutischer Leistungen,h)die Mitwirkung an der Erfassung von Arzneimittelrisiken und Medikationsfehlern sowie an der Durchführung von Maßnahmen zur Risikoabwehr,i)die Beratung zu allgemeinen Gesundheitsfragen undj)die Mitwirkung an der Pflege und Weiterentwicklung des Qualitätsmanagementsystems, die Herstellung von Arzneimitteln, die zur Anwendung beim Menschen bestimmt sind, und Tierarzneimitteln (Arzneimittel), die Prüfung von Ausgangsstoffen und Arzneimitteln, die Abgabe von Arzneimitteln auf Verschreibung einschließlich der erforderlichen Information und Beratung, die Abgabe von Arzneimitteln im Rahmen der Selbstmedikation einschließlich der erforderlichen Information und Beratung, die Abgabe apothekenüblicher Waren einschließlich der erforderlichen Information und Beratung und die Erbringung apothekenüblicher Dienstleistungen, die Mitwirkung an Maßnahmen, die die Arzneimitteltherapiesicherheit verbessern, die Nutzung digitaler Technologien und die Abwicklung digitaler Prozesse bei der Erbringung pharmazeutischer Leistungen, die Mitwirkung an der Erfassung von Arzneimittelrisiken und Medikationsfehlern sowie an der Durchführung von Maßnahmen zur Risikoabwehr, die Beratung zu allgemeinen Gesundheitsfragen und die Mitwirkung an der Pflege und Weiterentwicklung des Qualitätsmanagementsystems,
+1. folgende Tätigkeiten in Apotheken:
+
+a) die Herstellung von Arzneimitteln, die zur Anwendung beim Menschen bestimmt sind, und Tierarzneimitteln (Arzneimittel),
+
+b) die Prüfung von Ausgangsstoffen und Arzneimitteln,
+
+c) die Abgabe von Arzneimitteln auf Verschreibung einschließlich der erforderlichen Information und Beratung,
+
+d) die Abgabe von Arzneimitteln im Rahmen der Selbstmedikation einschließlich der erforderlichen Information und Beratung,
+
+e) die Abgabe apothekenüblicher Waren einschließlich der erforderlichen Information und Beratung und die Erbringung apothekenüblicher Dienstleistungen,
+
+f) die Mitwirkung an Maßnahmen, die die Arzneimitteltherapiesicherheit verbessern,
+
+g) die Nutzung digitaler Technologien und die Abwicklung digitaler Prozesse bei der Erbringung pharmazeutischer Leistungen,
+
+h) die Mitwirkung an der Erfassung von Arzneimittelrisiken und Medikationsfehlern sowie an der Durchführung von Maßnahmen zur Risikoabwehr,
+
+i) die Beratung zu allgemeinen Gesundheitsfragen und
+
+j) die Mitwirkung an der Pflege und Weiterentwicklung des Qualitätsmanagementsystems,
 
 2. Tätigkeiten in der pharmazeutischen Industrie, in Prüflaboratorien, im pharmazeutischen Großhandel, bei Behörden, bei Krankenkassen und bei Verbänden.
 
@@ -86,7 +107,7 @@ Die Ausübung des Berufs der pharmazeutisch-technischen Assistentin und des phar
 
 2. die Voraussetzungen, unter denen eine pharmazeutisch-technische Assistentin oder ein pharmazeutisch-technischer Assistent pharmazeutische Tätigkeiten ganz oder teilweise selbständig ausüben kann, insbesondere die dafür erforderlichen persönlich-fachlichen Voraussetzungen der pharmazeutisch-technischen Assistentin oder des pharmazeutisch-technischen Assistenten.
 
-(3) Zur Vertretung in der Leitung einer Apotheke sind pharmazeutisch-technische Assistentinnen und pharmazeutisch-technische Assistenten nicht befugt.
+(3) Zur Vertretung der Leitung einer Apotheke sind pharmazeutisch-technische Assistentinnen und pharmazeutisch-technische Assistenten nicht befugt, sofern nicht in § 29 des Apothekengesetzes Abweichendes geregelt ist.
 
 ## Abschnitt 3: Ausbildung
 
@@ -102,7 +123,11 @@ Die Ausbildung zur pharmazeutisch-technischen Assistentin oder zum pharmazeutisc
 
 Die Ausbildung zur pharmazeutisch-technischen Assistentin oder zum pharmazeutisch-technischen Assistenten darf nur absolvieren, wer
 
-1. mindestens einen der folgenden Abschlüsse besitzt: a)den mittleren Schulabschluss oder einen anderen gleichwertigen Schulabschluss oderb)einen Hauptschulabschluss oder einen anderen als gleichwertig anerkannten Abschluss zusammen mit dem Nachweis einer erfolgreich abgeschlossenen, mindestens zweijährigen Berufsausbildung, den mittleren Schulabschluss oder einen anderen gleichwertigen Schulabschluss oder einen Hauptschulabschluss oder einen anderen als gleichwertig anerkannten Abschluss zusammen mit dem Nachweis einer erfolgreich abgeschlossenen, mindestens zweijährigen Berufsausbildung,
+1. mindestens einen der folgenden Abschlüsse besitzt:
+
+a) den mittleren Schulabschluss oder einen anderen gleichwertigen Schulabschluss oder
+
+b) einen Hauptschulabschluss oder einen anderen als gleichwertig anerkannten Abschluss zusammen mit dem Nachweis einer erfolgreich abgeschlossenen, mindestens zweijährigen Berufsausbildung,
 
 2. sich nicht eines Verhaltens schuldig gemacht hat, aus dem sich die Unzuverlässigkeit zur Absolvierung der Ausbildung ergibt,
 
@@ -138,7 +163,11 @@ Die zuständige Behörde kann auf Antrag eine erfolgreich abgeschlossene Ausbild
 
 1. Urlaub, einschließlich Bildungsurlaub, oder Ferien,
 
-2. Fehlzeiten wegen Krankheit oder aus anderen, von der Auszubildenden oder dem Auszubildenden nicht zu vertretenden Gründen a)bis zu 10 Prozent des theoretischen und praktischen Unterrichts undb)bis zu 10 Prozent der Stunden der praktischen Ausbildung nach Maßgabe der Ausbildungs- und Prüfungsverordnung sowie bis zu 10 Prozent des theoretischen und praktischen Unterrichts und bis zu 10 Prozent der Stunden der praktischen Ausbildung nach Maßgabe der Ausbildungs- und Prüfungsverordnung sowie
+2. Fehlzeiten wegen Krankheit oder aus anderen, von der Auszubildenden oder dem Auszubildenden nicht zu vertretenden Gründen
+
+a) bis zu 10 Prozent des theoretischen und praktischen Unterrichts und
+
+b) bis zu 10 Prozent der Stunden der praktischen Ausbildung nach Maßgabe der Ausbildungs- und Prüfungsverordnung sowie
 
 3. Fehlzeiten der Auszubildenden aufgrund mutterschutzrechtlicher Beschäftigungsverbote, die einschließlich der Fehlzeiten nach Nummer 2 eine Gesamtdauer von 18 Wochen nicht überschreiten.
 
@@ -186,11 +215,13 @@ Die zuständige Behörde kann auf Antrag eine erfolgreich abgeschlossene Ausbild
 
 2. in der Krankenhausapotheke der Träger des Krankenhauses.
 
-(3) Der Träger der praktischen Ausbildung hat für eine ordnungsgemäße praktische Ausbildung, insbesondere für eine ausreichende Praxisanleitung der oder des Auszubildenden, zu sorgen. Der zeitliche Anteil der Praxisanleitung muss mindestens 10 Prozent der Dauer der praktischen Ausbildung betragen. Die Zahl der Auszubildenden zum Beruf der pharmazeutisch-technischen Assistentin und des pharmazeutisch-technischen Assistenten soll in einem angemessenen Verhältnis zum Umfang des Apothekenbetriebs, insbesondere zur Zahl der in der Apotheke tätigen Apothekerinnen und Apotheker, stehen.
+(3) Der Träger der praktischen Ausbildung hat für eine ordnungsgemäße praktische Ausbildung, insbesondere für eine ausreichende Praxisanleitung der oder des Auszubildenden, zu sorgen. Der zeitliche Anteil der Praxisanleitung muss mindestens 10 Prozent der Dauer der praktischen Ausbildung betragen. Die Zahl der Auszubildenden zum Beruf der pharmazeutisch-technischen Assistentin und des pharmazeutisch-technischen Assistenten soll in einem angemessenen Verhältnis zum Umfang des Apothekenbetriebs, insbesondere zur Zahl der in der Apotheke tätigen Apothekerinnen und Apotheker, stehen. Die Praxisanleitung kann durchgeführt werden durch
 
 1. Apothekerinnen und Apotheker und
 
 2. weitere Angehörige des pharmazeutischen Personals, die über eine pädagogische Zusatzqualifikation und über eine Berufserfahrung von mindestens zwei Jahren verfügen.
+
+Die Länder können befristet bis zum 31. Dezember 2030 von Satz 4 abweichende Regelungen treffen.
 
 (4) Die ausbildende Apotheke kooperiert mit der Schule, an der die Auszubildende oder der Auszubildende die schulische Ausbildung absolviert hat; sie hat insbesondere den Ausbildungsplan für die Auszubildende oder den Auszubildenden im Benehmen mit der Schule festzulegen.
 
@@ -292,6 +323,8 @@ Die zuständige Behörde kann auf Antrag eine erfolgreich abgeschlossene Ausbild
 
 2. ohne eigenes Verschulden die staatliche Prüfung nicht zum vorgesehenen Termin ablegen kann.
 
+Das Ausbildungsverhältnis verlängert sich bis zum Termin der nächstmöglichen staatlichen Prüfung.
+
 ### § 25 — Kündigung des Ausbildungsverhältnisses
 
 (1) Während der Probezeit kann das Ausbildungsverhältnis von jedem Vertragspartner jederzeit ohne Einhalten einer Kündigungsfrist gekündigt werden.
@@ -303,6 +336,8 @@ Die zuständige Behörde kann auf Antrag eine erfolgreich abgeschlossene Ausbild
 2. die oder der Auszubildende in gesundheitlicher Hinsicht dauerhaft oder längerfristig nicht oder nicht mehr zur Absolvierung der Ausbildung geeignet ist oder
 
 3. ein sonstiger wichtiger Grund vorliegt.
+
+In diesen Fällen ist die Kündigung zu begründen.
 
 (3) Nach der Probezeit kann die oder der Auszubildende mit einer Kündigungsfrist von vier Wochen das Ausbildungsverhältnis ohne Angabe des Kündigungsgrundes kündigen.
 
@@ -372,7 +407,11 @@ Das Berufsqualifikationsfeststellungsgesetz findet mit Ausnahme des § 17 des Be
 
 2. Europäischer Berufsausweis für den Beruf der pharmazeutisch-technischen Assistentin und des pharmazeutisch-technischen Assistenten,
 
-3. ein Ausbildungsnachweis, a)der dem Niveau entspricht, das genannt ist in Artikel 11 Buchstabe a der Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. L 255 vom 30.9.2005, S. 22; L 271 vom 16.10.2007, S. 18; L 93 vom 4.4.2008, S. 28; L 33 vom 3.2.2009, S. 49; L 305 vom 24.10.2014, S. 115), die zuletzt durch den Delegierten Beschluss (EU) 2019/608 (ABl. L 104 vom 15.4.2019, S. 1) geändert worden ist, in der jeweils geltenden Fassung, undb)aus dem hervorgeht, dass die antragstellende Person eine Ausbildung erworben hat, die in diesem Staat erforderlich ist für den unmittelbaren Zugang zu einem Beruf, der dem Beruf der pharmazeutisch-technischen Assistentin und des pharmazeutisch-technischen Assistenten entspricht, oder der dem Niveau entspricht, das genannt ist in Artikel 11 Buchstabe a der Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. L 255 vom 30.9.2005, S. 22; L 271 vom 16.10.2007, S. 18; L 93 vom 4.4.2008, S. 28; L 33 vom 3.2.2009, S. 49; L 305 vom 24.10.2014, S. 115), die zuletzt durch den Delegierten Beschluss (EU) 2019/608 (ABl. L 104 vom 15.4.2019, S. 1) geändert worden ist, in der jeweils geltenden Fassung, und aus dem hervorgeht, dass die antragstellende Person eine Ausbildung erworben hat, die in diesem Staat erforderlich ist für den unmittelbaren Zugang zu einem Beruf, der dem Beruf der pharmazeutisch-technischen Assistentin und des pharmazeutisch-technischen Assistenten entspricht, oder
+3. ein Ausbildungsnachweis,
+
+a) der dem Niveau entspricht, das genannt ist in Artikel 11 Buchstabe a der Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. L 255 vom 30.9.2005, S. 22; L 271 vom 16.10.2007, S. 18; L 93 vom 4.4.2008, S. 28; L 33 vom 3.2.2009, S. 49; L 305 vom 24.10.2014, S. 115), die zuletzt durch den Delegierten Beschluss (EU) 2019/608 (ABl. L 104 vom 15.4.2019, S. 1) geändert worden ist, in der jeweils geltenden Fassung, und
+
+b) aus dem hervorgeht, dass die antragstellende Person eine Ausbildung erworben hat, die in diesem Staat erforderlich ist für den unmittelbaren Zugang zu einem Beruf, der dem Beruf der pharmazeutisch-technischen Assistentin und des pharmazeutisch-technischen Assistenten entspricht, oder
 
 4. ein Diplom, aus dem hervorgeht, dass die antragstellende Person eine Ausbildung erworben hat, die in diesem Staat erforderlich ist für den unmittelbaren Zugang zu einem Beruf, der dem Beruf der pharmazeutisch-technischen Assistentin und des pharmazeutisch-technischen Assistenten entspricht.
 
@@ -380,7 +419,13 @@ Das Berufsqualifikationsfeststellungsgesetz findet mit Ausnahme des § 17 des Be
 
 (3) Als Diplome gelten auch
 
-1. Ausbildungsnachweise oder eine Gesamtheit von Ausbildungsnachweisen, die von einer zuständigen Behörde des Herkunftsstaates ausgestellt worden sind, sofern die Ausbildungsnachweise a)den erfolgreichen Abschluss einer Ausbildung bescheinigen, die in einem Mitgliedstaat, einem Vertragsstaat oder einem gleichgestellten Staat auf Vollzeitbasis oder Teilzeitbasis im Rahmen formaler oder nichtformaler Ausbildungsprogramme erworben worden ist,b)von diesem Herkunftsstaat als gleichwertig anerkannt worden sind undc)in Bezug auf die Aufnahme oder Ausübung des Berufs der pharmazeutisch-technischen Assistentin und des pharmazeutisch-technischen Assistenten dieselben Rechte verleihen oder auf die Ausübung dieses Berufs vorbereiten, und den erfolgreichen Abschluss einer Ausbildung bescheinigen, die in einem Mitgliedstaat, einem Vertragsstaat oder einem gleichgestellten Staat auf Vollzeitbasis oder Teilzeitbasis im Rahmen formaler oder nichtformaler Ausbildungsprogramme erworben worden ist, von diesem Herkunftsstaat als gleichwertig anerkannt worden sind und in Bezug auf die Aufnahme oder Ausübung des Berufs der pharmazeutisch-technischen Assistentin und des pharmazeutisch-technischen Assistenten dieselben Rechte verleihen oder auf die Ausübung dieses Berufs vorbereiten, und
+1. Ausbildungsnachweise oder eine Gesamtheit von Ausbildungsnachweisen, die von einer zuständigen Behörde des Herkunftsstaates ausgestellt worden sind, sofern die Ausbildungsnachweise
+
+a) den erfolgreichen Abschluss einer Ausbildung bescheinigen, die in einem Mitgliedstaat, einem Vertragsstaat oder einem gleichgestellten Staat auf Vollzeitbasis oder Teilzeitbasis im Rahmen formaler oder nichtformaler Ausbildungsprogramme erworben worden ist,
+
+b) von diesem Herkunftsstaat als gleichwertig anerkannt worden sind und
+
+c) in Bezug auf die Aufnahme oder Ausübung des Berufs der pharmazeutisch-technischen Assistentin und des pharmazeutisch-technischen Assistenten dieselben Rechte verleihen oder auf die Ausübung dieses Berufs vorbereiten, und
 
 2. Berufsqualifikationen, die zwar nicht den Erfordernissen der Rechts- oder Verwaltungsvorschriften des Herkunftsstaates für die Aufnahme oder Ausübung des Berufs der pharmazeutisch-technischen Assistentin und des pharmazeutisch-technischen Assistenten entsprechen, ihrer Inhaberin oder ihrem Inhaber jedoch Rechte verleihen, die nach dem Recht des Herkunftsstaates erworben worden sind.
 
@@ -438,7 +483,11 @@ Eine Berufsqualifikation, die außerhalb des Geltungsbereichs dieses Gesetzes ab
 
 1. eine Berufsqualifikation nachweist, die in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat erworben worden ist, oder
 
-2. eine Berufsqualifikation nachweist, die a)in einem Drittstaat, der kein gleichgestellter Staat ist, erworben worden ist undb)bereits in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat anerkannt worden ist. in einem Drittstaat, der kein gleichgestellter Staat ist, erworben worden ist und bereits in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat anerkannt worden ist.
+2. eine Berufsqualifikation nachweist, die
+
+a) in einem Drittstaat, der kein gleichgestellter Staat ist, erworben worden ist und
+
+b) bereits in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat anerkannt worden ist.
 
 (2) Die antragstellende Person hat das Recht, zwischen dem Ablegen der Eignungsprüfung oder dem Absolvieren eines Anpassungslehrgangs zu wählen.
 
@@ -496,11 +545,19 @@ Eine Staatsangehörige oder ein Staatsangehöriger eines anderen Mitgliedstaates
 
 2. ein Nachweis der Berufsqualifikation,
 
-3. eine Bescheinigung über eine zum Zeitpunkt der Vorlage bestehende rechtmäßige Niederlassung in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat a)für die Tätigkeit in einem reglementierten Beruf, der dem in diesem Gesetz geregelten Beruf entspricht, oderb)für die Tätigkeit in einem Beruf, der dem in diesem Gesetz geregelten Beruf entspricht und der nicht reglementiert ist, sowie zusätzlich ein Nachweis in beliebiger Form, dass die Tätigkeit in dem Beruf während der vorhergehenden zehn Jahre mindestens ein Jahr lang in einem oder in mehreren Mitgliedstaaten, Vertragsstaaten oder gleichgestellten Staaten rechtmäßig ausgeübt worden ist, für die Tätigkeit in einem reglementierten Beruf, der dem in diesem Gesetz geregelten Beruf entspricht, oder für die Tätigkeit in einem Beruf, der dem in diesem Gesetz geregelten Beruf entspricht und der nicht reglementiert ist, sowie zusätzlich ein Nachweis in beliebiger Form, dass die Tätigkeit in dem Beruf während der vorhergehenden zehn Jahre mindestens ein Jahr lang in einem oder in mehreren Mitgliedstaaten, Vertragsstaaten oder gleichgestellten Staaten rechtmäßig ausgeübt worden ist,
+3. eine Bescheinigung über eine zum Zeitpunkt der Vorlage bestehende rechtmäßige Niederlassung in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat
+
+a) für die Tätigkeit in einem reglementierten Beruf, der dem in diesem Gesetz geregelten Beruf entspricht, oder
+
+b) für die Tätigkeit in einem Beruf, der dem in diesem Gesetz geregelten Beruf entspricht und der nicht reglementiert ist, sowie zusätzlich ein Nachweis in beliebiger Form, dass die Tätigkeit in dem Beruf während der vorhergehenden zehn Jahre mindestens ein Jahr lang in einem oder in mehreren Mitgliedstaaten, Vertragsstaaten oder gleichgestellten Staaten rechtmäßig ausgeübt worden ist,
 
 4. eine Erklärung, dass die meldende Person über die Kenntnisse der deutschen Sprache verfügt, die zur Ausübung des Berufs erforderlich sind, und
 
-5. eine Bescheinigung, aus der sich ergibt, dass a)die Ausübung dieser Tätigkeit nicht, auch nicht vorübergehend, untersagt ist undb)keine Vorstrafen der meldenden Person vorliegen. die Ausübung dieser Tätigkeit nicht, auch nicht vorübergehend, untersagt ist und keine Vorstrafen der meldenden Person vorliegen.
+5. eine Bescheinigung, aus der sich ergibt, dass
+
+a) die Ausübung dieser Tätigkeit nicht, auch nicht vorübergehend, untersagt ist und
+
+b) keine Vorstrafen der meldenden Person vorliegen.
 
 (3) Die erstmalige Meldung ist an die zuständige Behörde des Landes zu richten, in dem die Dienstleistung erbracht werden soll.
 
@@ -512,7 +569,11 @@ Zur Dienstleistungserbringung ist nur berechtigt, wer
 
 1. über eine zur Dienstleistungserbringung berechtigende Berufsqualifikation verfügt,
 
-2. in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat rechtmäßig niedergelassen ist und a)die Ausübung des Berufs, der dem Beruf, in dem die Dienstleistungserbringung angestrebt wird, entspricht, in diesem anderen Mitgliedstaat, in diesem anderen Vertragsstaat oder in dem gleichgestellten Staat reglementiert ist oderb)die Ausübung des Berufs oder die Ausbildung zu dem Beruf, der dem Beruf, in dem die Dienstleistungserbringung angestrebt wird, entspricht, in diesem anderen Mitgliedstaat, in diesem anderen Vertragsstaat oder in dem gleichgestellten Staat nicht reglementiert ist und die meldende Person den Beruf während der vorhergehenden zehn Jahre mindestens ein Jahr lang in einem oder in mehreren Mitgliedstaaten, Vertragsstaaten oder gleichgestellten Staaten ausgeübt hat, die Ausübung des Berufs, der dem Beruf, in dem die Dienstleistungserbringung angestrebt wird, entspricht, in diesem anderen Mitgliedstaat, in diesem anderen Vertragsstaat oder in dem gleichgestellten Staat reglementiert ist oder die Ausübung des Berufs oder die Ausbildung zu dem Beruf, der dem Beruf, in dem die Dienstleistungserbringung angestrebt wird, entspricht, in diesem anderen Mitgliedstaat, in diesem anderen Vertragsstaat oder in dem gleichgestellten Staat nicht reglementiert ist und die meldende Person den Beruf während der vorhergehenden zehn Jahre mindestens ein Jahr lang in einem oder in mehreren Mitgliedstaaten, Vertragsstaaten oder gleichgestellten Staaten ausgeübt hat,
+2. in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat rechtmäßig niedergelassen ist und
+
+a) die Ausübung des Berufs, der dem Beruf, in dem die Dienstleistungserbringung angestrebt wird, entspricht, in diesem anderen Mitgliedstaat, in diesem anderen Vertragsstaat oder in dem gleichgestellten Staat reglementiert ist oder
+
+b) die Ausübung des Berufs oder die Ausbildung zu dem Beruf, der dem Beruf, in dem die Dienstleistungserbringung angestrebt wird, entspricht, in diesem anderen Mitgliedstaat, in diesem anderen Vertragsstaat oder in dem gleichgestellten Staat nicht reglementiert ist und die meldende Person den Beruf während der vorhergehenden zehn Jahre mindestens ein Jahr lang in einem oder in mehreren Mitgliedstaaten, Vertragsstaaten oder gleichgestellten Staaten ausgeübt hat,
 
 3. sich nicht eines Verhaltens schuldig gemacht hat, aus dem sich die Unzuverlässigkeit zur Ausübung des Berufs der pharmazeutisch-technischen Assistentin und des pharmazeutisch-technischen Assistenten ergibt,
 
@@ -526,7 +587,13 @@ Zur Dienstleistungserbringung ist nur berechtigt, wer
 
 1. eine abgeschlossene Ausbildung nach diesem Gesetz oder
 
-2. eine Berufsqualifikation, die a)in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat erworben worden ist,b)in dem Staat, in dem sie erworben worden ist, erforderlich ist für den unmittelbaren Zugang zu einem Beruf, der dem Beruf der pharmazeutisch-technischen Assistentin und des pharmazeutisch-technischen Assistenten entspricht, undc)entweder nach den §§ 33 bis 35 mit der in diesem Gesetz geregelten Ausbildung gleichwertig ist oder wesentliche Unterschiede nur in einem Umfang aufweist, der nicht zu einer Gefährdung der öffentlichen Gesundheit führt. in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat erworben worden ist, in dem Staat, in dem sie erworben worden ist, erforderlich ist für den unmittelbaren Zugang zu einem Beruf, der dem Beruf der pharmazeutisch-technischen Assistentin und des pharmazeutisch-technischen Assistenten entspricht, und entweder nach den §§ 33 bis 35 mit der in diesem Gesetz geregelten Ausbildung gleichwertig ist oder wesentliche Unterschiede nur in einem Umfang aufweist, der nicht zu einer Gefährdung der öffentlichen Gesundheit führt.
+2. eine Berufsqualifikation, die
+
+a) in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat erworben worden ist,
+
+b) in dem Staat, in dem sie erworben worden ist, erforderlich ist für den unmittelbaren Zugang zu einem Beruf, der dem Beruf der pharmazeutisch-technischen Assistentin und des pharmazeutisch-technischen Assistenten entspricht, und
+
+c) entweder nach den §§ 33 bis 35 mit der in diesem Gesetz geregelten Ausbildung gleichwertig ist oder wesentliche Unterschiede nur in einem Umfang aufweist, der nicht zu einer Gefährdung der öffentlichen Gesundheit führt.
 
 (2) Weist eine Berufsqualifikation wesentliche Unterschiede in einem Umfang auf, der zu einer Gefährdung der öffentlichen Gesundheit führt, so kann die meldende Person zum Erwerb einer zur Dienstleistung berechtigenden Berufsqualifikation eine Eignungsprüfung ablegen, die sich auf diese wesentlichen Unterschiede erstreckt.
 
@@ -561,6 +628,8 @@ Zur Dienstleistungserbringung ist nur berechtigt, wer
 4. die Tatsache, dass bei ihr eine Vorstrafe vorliegt, oder
 
 5. die Tatsache, dass sie in gesundheitlicher Hinsicht nicht mehr geeignet ist zur Ausübung des Berufs der pharmazeutisch-technischen Assistentin und des pharmazeutisch-technischen Assistenten.
+
+Die Änderungsmeldung ist der zuständigen Behörde des Landes zu machen, in dem die Dienstleistung erbracht wird.
 
 ### § 48 — Pflicht zur erneuten Meldung
 
@@ -600,7 +669,13 @@ Zur Dienstleistungserbringung ist nur berechtigt, wer
 
 1. gegen diese Person eine Sanktion verhängt worden ist, weil sie sich eines Verhaltens schuldig gemacht hat, aus dem sich die Unzuverlässigkeit zur Berufsausübung ergibt,
 
-2. bei dieser Person a)die Erlaubnis zum Führen der Berufsbezeichnung zurückgenommen worden ist,b)die Erlaubnis zum Führen der Berufsbezeichnung widerrufen worden ist oderc)das Ruhen der Erlaubnis zum Führen der Berufsbezeichnung angeordnet worden ist, die Erlaubnis zum Führen der Berufsbezeichnung zurückgenommen worden ist, die Erlaubnis zum Führen der Berufsbezeichnung widerrufen worden ist oder das Ruhen der Erlaubnis zum Führen der Berufsbezeichnung angeordnet worden ist,
+2. bei dieser Person
+
+a) die Erlaubnis zum Führen der Berufsbezeichnung zurückgenommen worden ist,
+
+b) die Erlaubnis zum Führen der Berufsbezeichnung widerrufen worden ist oder
+
+c) das Ruhen der Erlaubnis zum Führen der Berufsbezeichnung angeordnet worden ist,
 
 3. dieser Person die Ausübung der Tätigkeit der pharmazeutisch-technischen Assistentin oder des pharmazeutisch-technischen Assistenten untersagt worden ist oder
 
@@ -620,6 +695,8 @@ Zur Dienstleistungserbringung ist nur berechtigt, wer
 
 2. die Behörden, die die Anträge annehmen und Entscheidungen treffen können, die im Zusammenhang mit der Richtlinie 2005/36/EG stehen.
 
+Das Bundesministerium für Gesundheit unterrichtet die anderen Mitgliedstaaten und die Europäische Kommission unverzüglich über die Benennung.
+
 (4) Die für die Entscheidungen nach diesem Gesetz zuständigen Behörden und Stellen übermitteln dem Bundesministerium für Gesundheit statistische Aufstellungen über die getroffenen Entscheidungen, die die Europäische Kommission für den nach Artikel 60 Absatz 2 der Richtlinie 2005/36/EG erforderlichen Bericht benötigt. Das Bundesministerium für Gesundheit leitet die ihm übermittelten statistischen Aufstellungen an die Europäische Kommission weiter.
 
 ### § 52 — Warnmitteilung
@@ -638,7 +715,13 @@ Zur Dienstleistungserbringung ist nur berechtigt, wer
 
 (2) Die Warnmitteilung enthält folgende Angaben:
 
-1. die zur Identifizierung der betroffenen Person erforderlichen Angaben, insbesondere deren a)Namen und Vornamen,b)Geburtsdatum undc)Geburtsort, Namen und Vornamen, Geburtsdatum und Geburtsort,
+1. die zur Identifizierung der betroffenen Person erforderlichen Angaben, insbesondere deren
+
+a) Namen und Vornamen,
+
+b) Geburtsdatum und
+
+c) Geburtsort,
 
 2. den Beruf der betroffenen Person,
 
@@ -662,7 +745,13 @@ Ist die Entscheidung, die die Warnmitteilung ausgelöst hat, aufgehoben worden, 
 
 (1) Wird gerichtlich festgestellt, dass eine Person bei ihrem Antrag auf Erteilung der Erlaubnis zum Führen der Berufsbezeichnung oder auf Anerkennung der Gleichwertigkeit einer außerhalb des Geltungsbereichs dieses Gesetzes abgeschlossenen Ausbildung gefälschte Ausbildungsnachweise vorgelegt hat, so unterrichtet die zuständige Behörde die zuständigen Behörden der anderen Mitgliedstaaten, der anderen Vertragsstaaten und der gleichgestellten Staaten über
 
-1. die Identität dieser Person, insbesondere über deren a)Namen und Vornamen,b)Geburtsdatum undc)Geburtsort und Namen und Vornamen, Geburtsdatum und Geburtsort und
+1. die Identität dieser Person, insbesondere über deren
+
+a) Namen und Vornamen,
+
+b) Geburtsdatum und
+
+c) Geburtsort und
 
 2. den Umstand, dass diese Person gefälschte Ausbildungsnachweise vorgelegt hat.
 
@@ -706,7 +795,11 @@ Ist die Entscheidung, die die Warnmitteilung ausgelöst hat, aufgehoben worden, 
 
 (2) In der Rechtsverordnung nach Absatz 1 kann für antragstellende Personen mit einer außerhalb des Geltungsbereichs dieses Gesetzes erworbenen Berufsqualifikation, die eine Erlaubnis zur Führung der Berufsbezeichnung nach § 1 in Verbindung mit Abschnitt 5 beantragen, sowie für Personen, die den Beruf der pharmazeutisch-technischen Assistentin oder des pharmazeutisch-technischen Assistenten im Wege der Dienstleistungserbringung nach Abschnitt 6 in Deutschland ausüben wollen, das Nähere geregelt werden
 
-1. zum Verfahren bei der Prüfung der Voraussetzungen nach § 2 Absatz 1 Nummer 2 und 3, insbesondere a)zur Vorlage der von der antragstellenden Person vorzulegenden Nachweise undb)zu den Ermittlungen durch die zuständige Behörde entsprechend Artikel 50 Absatz 1 bis 3a in Verbindung mit Anhang VII der Richtlinie 2005/36/EG, zur Vorlage der von der antragstellenden Person vorzulegenden Nachweise und zu den Ermittlungen durch die zuständige Behörde entsprechend Artikel 50 Absatz 1 bis 3a in Verbindung mit Anhang VII der Richtlinie 2005/36/EG,
+1. zum Verfahren bei der Prüfung der Voraussetzungen nach § 2 Absatz 1 Nummer 2 und 3, insbesondere
+
+a) zur Vorlage der von der antragstellenden Person vorzulegenden Nachweise und
+
+b) zu den Ermittlungen durch die zuständige Behörde entsprechend Artikel 50 Absatz 1 bis 3a in Verbindung mit Anhang VII der Richtlinie 2005/36/EG,
 
 2. zur Pflicht von Inhaberinnen und Inhabern solcher Ausbildungsnachweise, nach Maßgabe des Artikels 52 Absatz 1 der Richtlinie 2005/36/EG die in Deutschland geltende Berufsbezeichnung zu führen und deren etwaige Abkürzung zu verwenden,
 

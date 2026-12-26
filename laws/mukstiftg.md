@@ -2,7 +2,8 @@
 
 **Abkürzung:** MuKStiftG
 **Ausfertigungsdatum:** 1984-07-13
-**Stand:** Neugefasst durch Bek. v. 19.3.1993 I 406
+**Stand:** zuletzt geändert durch Art. 3 Abs. 1 G v. 22.11.2020 I 2466
+**Hinweis:** Neugefasst durch Bek. v. 19.3.1993 I 406
 
 ---
 

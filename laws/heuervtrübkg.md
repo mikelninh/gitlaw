@@ -1,5 +1,4 @@
-# Gesetz betreffend das Internationale Übereinkommen über den Heuervertrag
-der Schiffsleute
+# Gesetz betreffend das Internationale Übereinkommen über den Heuervertrag der Schiffsleute
 
 **Abkürzung:** HeuerVtrÜbkG
 **Ausfertigungsdatum:** 1930-07-24
@@ -11,6 +10,8 @@ der Schiffsleute
 -
 
 ### § 2
+
+... Für die Durchführung des Übereinkommens ist die Seemannsordnung maßgebend. ...
 
 > § 2 Satz 2 Kursivdruck: Siehe jetzt Seemannsgesetz 9513-1
 

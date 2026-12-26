@@ -2,7 +2,7 @@
 
 **Abkürzung:** HADVDV
 **Ausfertigungsdatum:** 2025-03-18
-**Stand:** Ersetzt V 2030-7-6-4 v. 15.6.2004 I 1088 (LAP-hADV 2004)
+**Hinweis:** Ersetzt V 2030-7-6-4 v. 15.6.2004 I 1088 (LAP-hADV 2004)
 
 ---
 
@@ -112,6 +112,8 @@ Der Vorbereitungsdienst für den höheren Auswärtigen Dienst dauert mindestens 
 
 5. höchstens sieben definierte Schlüsselkompetenzen, die im mündlichen Teil bewertet werden.
 
+Das Auswärtige Amt kann in der Bewertungs- und Gewichtungssystematik festlegen, unter welchen Voraussetzungen eine geringfügige Unterschreitung einer Mindestpunktzahl nach Nummer 4 durch eine besonders gute Leistung in einem oder mehreren anderen Abschnitten des schriftlichen Teils ausgeglichen werden kann. Es muss eine Mindestpunktzahl für den Gesamtwert aller Schlüsselkompetenzen nach Nummer 5 festlegen. Es kann außerdem eine für eine Einstellungszusage erforderliche Mindestpunktzahl für jede Schlüsselkompetenz gesondert festlegen.
+
 (3) Das Auswärtige Amt unterrichtet die Bewerberinnen und Bewerber mit einer Einladung jeweils zum mündlichen und zum schriftlichen Teil des Auswahlverfahrens über die Dauer und den Ablauf des jeweiligen Teils.
 
 ### § 8 — Schriftlicher Teil des Auswahlverfahrens
@@ -129,6 +131,8 @@ Der Vorbereitungsdienst für den höheren Auswärtigen Dienst dauert mindestens 
 4. Sprachprüfungen in der englischen und einer weiteren Sprache eines vom Auswärtigen Amt festgelegten Sprachenkanons und
 
 5. Aufsätze zu aktuellen Fragestellungen.
+
+Bei Bedarf kann der schriftliche Teil durch weitere Auswahlinstrumente ergänzt werden.
 
 (3) Der schriftliche Teil ist bestanden, wenn die Bewerberin oder der Bewerber die nach der Bewertungs- und Gewichtungssystematik festgelegten Mindestpunktzahl für jeden Abschnitt erreicht hat oder, soweit vorgesehen, die Unterschreitung einer Mindestpunktzahl ausgleichen konnte.
 
@@ -170,9 +174,31 @@ Der Vorbereitungsdienst für den höheren Auswärtigen Dienst dauert mindestens 
 
 (3) Eine Auswahlkommission besteht
 
-1. aus einer der folgenden Personen als Vorsitzender oder Vorsitzendem: a)der Leiterin oder dem Leiter der Akademie Auswärtiger Dienst,b)der stellvertretenden Leiterin oder dem stellvertretenden Leiter der Akademie Auswärtiger Dienst,c)der Leiterin oder dem Leiter der Zentralabteilung des Auswärtigen Amts,d)der oder dem Beauftragten für Personal im Auswärtigen Amt,e)der Leiterin oder dem Leiter eines Personalreferats des Auswärtigen Amts oder der Stellvertreterin oder dem Stellvertreter,f)der Ausbildungsleiterin oder dem Ausbildungsleiter für den höheren Auswärtigen Dienst oderg)der Ausbildungsleiterin oder dem Ausbildungsleiter für den gehobenen Auswärtigen Dienst und der Leiterin oder dem Leiter der Akademie Auswärtiger Dienst, der stellvertretenden Leiterin oder dem stellvertretenden Leiter der Akademie Auswärtiger Dienst, der Leiterin oder dem Leiter der Zentralabteilung des Auswärtigen Amts, der oder dem Beauftragten für Personal im Auswärtigen Amt, der Leiterin oder dem Leiter eines Personalreferats des Auswärtigen Amts oder der Stellvertreterin oder dem Stellvertreter, der Ausbildungsleiterin oder dem Ausbildungsleiter für den höheren Auswärtigen Dienst oder der Ausbildungsleiterin oder dem Ausbildungsleiter für den gehobenen Auswärtigen Dienst und
+1. aus einer der folgenden Personen als Vorsitzender oder Vorsitzendem:
 
-2. aus mindestens zwei und höchstens vier der folgenden Personen als Beisitzerinnen und Beisitzer: a)die Leiterin oder der Leiter des Personalreferats für den höheren Auswärtigen Dienst; vertreten wird sie oder er durch Beschäftigte der Personalreferate für den gehobenen oder höheren Dienst, die dem gehobenen oder höheren Auswärtigen Dienst angehören oder vergleichbare Tarifbeschäftigte sind,b)die Ausbildungsleiterin oder der Ausbildungsleiter für den höheren Auswärtigen Dienst; vertreten wird sie oder er durch Beschäftigte der Ausbildungsleitungen für den mittleren, gehobenen oder höheren Dienst, die dem gehobenen oder höheren Auswärtigen Dienst angehören oder vergleichbare Tarifbeschäftigte sind,c)Bediensteten des gehobenen oder höheren Auswärtigen Dienstes oder vergleichbare Tarifbeschäftigte, die mindestens eine Inlands- und eine Auslandsstandzeit absolviert haben.Soweit erforderlich, können abweichend von Satz 1 Nummer 1 auch sonstige Beamtinnen oder Beamte des höheren Auswärtigen Dienstes, die mindestens eine Inlands- und eine Auslandsstandzeit absolviert haben, Vorsitzende oder Vorsitzender sein. Die Auswahlkommission soll mit mindestens einem Beisitzer oder einer Beisitzerin nach Satz 1 Nummer 2 Buchstabe c besetzt sein. Ist eine solche Besetzung aus wichtigem Grund nicht möglich, ist dieser Grund aktenkundig zu machen. die Leiterin oder der Leiter des Personalreferats für den höheren Auswärtigen Dienst; vertreten wird sie oder er durch Beschäftigte der Personalreferate für den gehobenen oder höheren Dienst, die dem gehobenen oder höheren Auswärtigen Dienst angehören oder vergleichbare Tarifbeschäftigte sind, die Ausbildungsleiterin oder der Ausbildungsleiter für den höheren Auswärtigen Dienst; vertreten wird sie oder er durch Beschäftigte der Ausbildungsleitungen für den mittleren, gehobenen oder höheren Dienst, die dem gehobenen oder höheren Auswärtigen Dienst angehören oder vergleichbare Tarifbeschäftigte sind, Bediensteten des gehobenen oder höheren Auswärtigen Dienstes oder vergleichbare Tarifbeschäftigte, die mindestens eine Inlands- und eine Auslandsstandzeit absolviert haben.
+a) der Leiterin oder dem Leiter der Akademie Auswärtiger Dienst,
+
+b) der stellvertretenden Leiterin oder dem stellvertretenden Leiter der Akademie Auswärtiger Dienst,
+
+c) der Leiterin oder dem Leiter der Zentralabteilung des Auswärtigen Amts,
+
+d) der oder dem Beauftragten für Personal im Auswärtigen Amt,
+
+e) der Leiterin oder dem Leiter eines Personalreferats des Auswärtigen Amts oder der Stellvertreterin oder dem Stellvertreter,
+
+f) der Ausbildungsleiterin oder dem Ausbildungsleiter für den höheren Auswärtigen Dienst oder
+
+g) der Ausbildungsleiterin oder dem Ausbildungsleiter für den gehobenen Auswärtigen Dienst und
+
+2. aus mindestens zwei und höchstens vier der folgenden Personen als Beisitzerinnen und Beisitzer:
+
+a) die Leiterin oder der Leiter des Personalreferats für den höheren Auswärtigen Dienst; vertreten wird sie oder er durch Beschäftigte der Personalreferate für den gehobenen oder höheren Dienst, die dem gehobenen oder höheren Auswärtigen Dienst angehören oder vergleichbare Tarifbeschäftigte sind,
+
+b) die Ausbildungsleiterin oder der Ausbildungsleiter für den höheren Auswärtigen Dienst; vertreten wird sie oder er durch Beschäftigte der Ausbildungsleitungen für den mittleren, gehobenen oder höheren Dienst, die dem gehobenen oder höheren Auswärtigen Dienst angehören oder vergleichbare Tarifbeschäftigte sind,
+
+c) Bediensteten des gehobenen oder höheren Auswärtigen Dienstes oder vergleichbare Tarifbeschäftigte, die mindestens eine Inlands- und eine Auslandsstandzeit absolviert haben.
+
+Soweit erforderlich, können abweichend von Satz 1 Nummer 1 auch sonstige Beamtinnen oder Beamte des höheren Auswärtigen Dienstes, die mindestens eine Inlands- und eine Auslandsstandzeit absolviert haben, Vorsitzende oder Vorsitzender sein. Die Auswahlkommission soll mit mindestens einem Beisitzer oder einer Beisitzerin nach Satz 1 Nummer 2 Buchstabe c besetzt sein. Ist eine solche Besetzung aus wichtigem Grund nicht möglich, ist dieser Grund aktenkundig zu machen.
 
 (4) Eine Auswahlkommission soll geschlechterparitätisch besetzt sein. Ist eine geschlechterparitätische Besetzung aus wichtigem Grund nicht möglich, ist dieser Grund aktenkundig zu machen.
 
@@ -337,6 +363,26 @@ Sieht sich eine Anwärterin oder ein Anwärter während einer Prüfung durch äu
 ### § 22 — Bewertung der Leistungen
 
 (1) Die Leistungen der Anwärterinnen und Anwärter im Rahmen der Ausbildung sowie der Laufbahnprüfung werden wie folgt bewertet:
+
+|  | Prozentualer Anteil der erreichten Punktzahl an der erreichbaren Punktzahl | Rangpunkte | Note | Erläuterung |
+| --- | --- | --- | --- | --- |
+|  | 1 | 2 | 3 | 4 |
+| 1 | 100,00 bis 93,70 | 15 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maße entspricht |
+| 2 | 93,69 bis 87,50 | 14 |  |  |
+| 3 | 87,49 bis 83,40 | 13 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 4 | 83,39 bis 79,20 | 12 |  |  |
+| 5 | 79,19 bis 75,00 | 11 |  |  |
+| 6 | 74,99 bis 70,90 | 10 | befriedigend | eine Leistung, die im Allgemeinen den Anforderungen entspricht |
+| 7 | 70,89 bis 66,70 | 9 |  |  |
+| 8 | 66,69 bis 62,50 | 8 |  |  |
+| 9 | 62,49 bis 58,40 | 7 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 10 | 58,39 bis 54,20 | 6 |  |  |
+| 11 | 54,19 bis 50,00 | 5 |  |  |
+| 12 | 49,99 bis 41,70 | 4 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden können |
+| 13 | 41,69 bis 33,40 | 3 |  |  |
+| 14 | 33,39 bis 25,00 | 2 |  |  |
+| 15 | 24,99 bis 12,50 | 1 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden können |
+| 16 | 12,49 bis 0,00 | 0 |  |  |
 
 (2) Bei der Bewertung sind neben der fachlichen Leistung auch die Gliederung sowie das Ausdrucksvermögen zu berücksichtigen.
 

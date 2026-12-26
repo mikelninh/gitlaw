@@ -1,5 +1,4 @@
-# Gesetz zur Änderung des Beamtenversorgungsgesetzes und sonstiger dienst-
-und versorgungsrechtlicher Vorschriften
+# Gesetz zur Änderung des Beamtenversorgungsgesetzes und sonstiger dienst- und versorgungsrechtlicher Vorschriften
 
 **Abkürzung:** BeamtVGÄndG
 **Ausfertigungsdatum:** 1989-12-18
@@ -13,8 +12,7 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 ### (XXXX) Art 1 bis 15 — (weggefallen)
 
-### Art 16 — Gesetz über die Gewährung eines Kindererziehungszuschlags
-(Kindererziehungszuschlagsgesetz - KEZG)
+### Art 16 — Gesetz über die Gewährung eines Kindererziehungszuschlags (Kindererziehungszuschlagsgesetz - KEZG)
 
 -
 

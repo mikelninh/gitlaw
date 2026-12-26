@@ -110,6 +110,8 @@ Zu früheren Amtspersonen, die nach § 1 Absatz 2 eingetragen sind, werden nur d
 
 5. eine Telefonnummer.
 
+Die Angaben nach Satz 1 sind zu löschen, wenn die eingetragene Person dies verlangt oder nicht mehr davon auszugehen ist, dass eine Bestellung der Person als Notarvertretung, Notariatsverwalter oder Notar erfolgen wird.
+
 ### § 6 — Eintragungen
 
 (1) Die Notarkammern nehmen die ihnen obliegenden Eintragungen in das Notarverzeichnis unverzüglich vor, nachdem sie von den einzutragenden Inhalten Kenntnis erhalten haben. Die Bundesnotarkammer stellt ihnen hierfür eine Webanwendung zur Verfügung.

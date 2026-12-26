@@ -14,7 +14,13 @@ Die Digitale Rentenübersicht dient der Verbesserung des Kenntnisstandes der Bü
 
 Für dieses Gesetz gelten die folgenden Begriffsbestimmungen:
 
-1. Altersvorsorgeprodukte: alle Versicherungen, Zusagen und Verträge, auf deren Grundlage Leistungen der gesetzlichen, betrieblichen oder privaten Altersvorsorge in der Zukunft erbracht werden; dabei a)sind zur gesetzlichen Altersvorsorge die gesetzliche Rentenversicherung, die Alterssicherung der Landwirte, die berufsständische Versorgung und die Versorgung der Beamten, Richter und Soldaten zu zählen,b)ist betriebliche Altersvorsorge als betriebliche Altersversorgung im Sinne des § 1 des Betriebsrentengesetzes zu verstehen undc)sind zur privaten Altersvorsorge insbesondere die nach den §§ 5 und 5a des Altersvorsorgeverträge-Zertifizierungsgesetzes zertifizierten Altersvorsorge- und Basisrentenverträge zu zählen sowie private Lebensversicherungsverträge, die einmalige oder wiederkehrende Erlebensfallleistungen mit rentennahem Beginn des Leistungsbezugs erbringen, sind zur gesetzlichen Altersvorsorge die gesetzliche Rentenversicherung, die Alterssicherung der Landwirte, die berufsständische Versorgung und die Versorgung der Beamten, Richter und Soldaten zu zählen, ist betriebliche Altersvorsorge als betriebliche Altersversorgung im Sinne des § 1 des Betriebsrentengesetzes zu verstehen und sind zur privaten Altersvorsorge insbesondere die nach den §§ 5 und 5a des Altersvorsorgeverträge-Zertifizierungsgesetzes zertifizierten Altersvorsorge- und Basisrentenverträge zu zählen sowie private Lebensversicherungsverträge, die einmalige oder wiederkehrende Erlebensfallleistungen mit rentennahem Beginn des Leistungsbezugs erbringen,
+1. Altersvorsorgeprodukte: alle Versicherungen, Zusagen und Verträge, auf deren Grundlage Leistungen der gesetzlichen, betrieblichen oder privaten Altersvorsorge in der Zukunft erbracht werden; dabei
+
+a) sind zur gesetzlichen Altersvorsorge die gesetzliche Rentenversicherung, die Alterssicherung der Landwirte, die berufsständische Versorgung und die Versorgung der Beamten, Richter und Soldaten zu zählen,
+
+b) ist betriebliche Altersvorsorge als betriebliche Altersversorgung im Sinne des § 1 des Betriebsrentengesetzes zu verstehen und
+
+c) sind zur privaten Altersvorsorge insbesondere die nach den §§ 5 und 5a des Altersvorsorgeverträge-Zertifizierungsgesetzes zertifizierten Altersvorsorge- und Basisrentenverträge zu zählen sowie private Lebensversicherungsverträge, die einmalige oder wiederkehrende Erlebensfallleistungen mit rentennahem Beginn des Leistungsbezugs erbringen,
 
 2. Vorsorgeeinrichtungen: alle Anbieter, Träger oder Stellen, die gesetzliche, betriebliche oder private Altersvorsorgeprodukte anbieten,
 

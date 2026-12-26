@@ -48,6 +48,8 @@ b) ein vor dem Ende des Jahres 1964 eingeleitetes Umstellungsverfahren anhängig
 
 c) die Voraussetzungen vorliegen oder noch eintreten können, unter denen die Umstellung der Hypothek sich nach § 2 Nr. 4 der Vierzigsten Durchführungsverordnung zum Umstellungsgesetz richtet, es sei denn, daß ein Eintragungsantrag des in § 1 bezeichneten Inhalts keinen Erfolg mehr haben könnte.
 
+Ein Antrag auf Eintragung eines Umstellungsschutzvermerkes darf nicht aus dem Grund zurückgewiesen werden, weil er vor Erledigung eines Eintragungsantrags des in § 1 bezeichneten Inhalts für den Fall der Zurückweisung dieses Antrags gestellt worden ist. Wird vor Erledigung eines Eintragungsantrags des in § 1 bezeichneten Inhalts ein Antrag auf Eintragung eines Umstellungsbetrages, der sich auf eine Deutsche Mark für je zehn Reichsmark beläuft, gestellt, so wird der spätere Antrag erst erledigt, wenn auf den ersten Antrag der Umstellungsbetrag eingetragen oder der erste Antrag rechtskräftig zurückgewiesen worden oder anderweitig erledigt ist.
+
 (3) Zum Nachweis der Voraussetzungen des Absatzes 2 Satz 1 Buchstaben a und b genügt ein Zeugnis des Gerichts, bei dem das Verfahren anhängig ist oder war, in der Form des § 29 Abs. 3 der Grundbuchordnung. Im Falle des Absatzes 2 Satz 1 Buchstabe c bedarf es lediglich des Nachweises, daß der, dem die Hypothek bei Ablauf des 20. Juni 1948 zustand oder zur Sicherung abgetreten oder verpfändet war, Angehöriger der Vereinten Nationen im Sinne des § 13 Abs. 4 des Umstellungsgesetzes in der Fassung des Gesetzes Nr. 55 der ehemaligen Alliierten Hohen Kommission ist.
 
 (4) Wird der Antrag auf Eintragung eines Umstellungsschutzvermerkes zurückgewiesen, so gilt § 2 Abs. 1, 2 entsprechend.
@@ -67,6 +69,8 @@ a) der Umstellungsbetrag eingetragen wird oder
 b) der Antrag des in § 1 bezeichneten Inhalts oder der Antrag auf Wiedereinsetzung in den vorigen Stand zurückgenommen oder rechtskräftig zurückgewiesen worden ist oder
 
 c) das Umstellungsverfahren auf andere Weise als durch die rechtskräftige Entscheidung, daß der Umstellungsbetrag sich auf mehr als eine Deutsche Mark für je zehn Reichsmark beläuft, beendet ist oder der Antrag auf Wiedereinsetzung in den vorigen Stand zurückgenommen oder rechtskräftig zurückgewiesen worden ist,
+
+jedoch in den Fällen der Buchstaben b und c nicht, wenn der Umstellungsschutzvermerk auf Grund des § 4 Abs. 2 Satz 1 Buchstabe c eingetragen ist.
 
 (2) Sind die in Absatz 1 Buchstabe c bezeichneten Voraussetzungen eingetreten, so hat das Amtsgericht dies dem Grundbuchamt mitzuteilen.
 
@@ -152,8 +156,7 @@ Eine im Grundbuch nicht eingetragene Umstellungsgrundschuld, die auf den Eigent�
 
 Ein durch Rangrücktritt der Umstellungsgrundschuld dem vortretenden Recht eingeräumter Rang geht nicht dadurch verloren, daß die Umstellungsgrundschuld erlischt.
 
-## Dritter Abschnitt: Löschung umgestellter
-Grundpfandrechte und Schiffshypotheken
+## Dritter Abschnitt: Löschung umgestellter Grundpfandrechte und Schiffshypotheken
 
 ### § 18
 
@@ -173,8 +176,7 @@ Die Vorschriften des § 18 gelten für eine umgestellte Schiffshypothek, deren G
 
 -
 
-## Fünfter Abschnitt: Abgeltungshypotheken und
-Abgeltungslasten
+## Fünfter Abschnitt: Abgeltungshypotheken und Abgeltungslasten
 
 ### § 22
 
@@ -202,8 +204,7 @@ Abgeltungslasten (§ 2 Abs. 2 der Verordnung über die Aufhebung der Gebäudeent
 
 Die Forderung aus dem Abgeltungsdarlehen wird nicht dadurch berührt, daß die Abgeltungslast oder die Abgeltungshypothek nach den Vorschriften dieses Abschnitts erlischt.
 
-## Sechster Abschnitt: Zusätzliche Vorschriften des
-Grundbuchrechts
+## Sechster Abschnitt: Zusätzliche Vorschriften des Grundbuchrechts
 
 ### § 26
 

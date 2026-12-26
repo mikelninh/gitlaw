@@ -2,7 +2,7 @@
 
 **Abkürzung:** SVwHKVorRV
 **Ausfertigungsdatum:** 2009-02-24
-**Stand:** Diese V tritt nach ihrem Art. 20 mit Ablauf des Jahres außer Kraft, in dem das Büro geschlossen wird. Der Tag des Außterkrafttretens ist im Bundesgesetzblatt bekannt zu geben.
+**Hinweis:** Diese V tritt nach ihrem Art. 20 mit Ablauf des Jahres außer Kraft, in dem das Büro geschlossen wird. Der Tag des Außterkrafttretens ist im Bundesgesetzblatt bekannt zu geben.
 
 ---
 
@@ -16,25 +16,25 @@ Auf Grund des Artikels 3 des Gesetzes vom 22. Juni 1954 über den Beitritt der B
 
 (2) Im Sinne dieser Verordnung haben die nachstehenden Ausdrücke folgende Bedeutung:
 
-a)
+a) Der Ausdruck „Büro“ bezeichnet das Wirtschafts- und Handelsbüro der Sonderverwaltungsregion Hongkong der Volksrepublik China in Berlin.
 
-b)
+b) Der Ausdruck „Geschäftsräume des Büros“ bezeichnet ungeachtet der Eigentumsverhältnisse die Gebäude oder Gebäudeteile und die dazu gehörenden Gelände, die ausschließlich für Zwecke des Büros genutzt werden.
 
-c)
+c) Der Ausdruck „Behörden“ bezeichnet Bundes-, Landes- oder Kommunalbehörden nach den Gesetzen, sonstigen Vorschriften und Gepflogenheiten der Bundesrepublik Deutschland.
 
-d)
+d) Der Ausdruck „Leiter des Büros“ bezeichnet den in dieser Funktion von der Regierung der Sonderverwaltungsregion Hongkong entsandten Beamten.
 
-e)
+e) Der Ausdruck „entsandter Mitarbeiter des Büros“ bezeichnet im Range mit Berufskonsularbeamten vergleichbare, von der Regierung der Sonderverwaltungsregion Hongkong entsandte Beamte, einschließlich des Leiters des Büros, die weder deutsche Staatsangehörige noch in der Bundesrepublik Deutschland ständig ansässig sind.
 
 ### Art 2 — Rechtsstellung
 
 (1) Das Büro besitzt in der Bundesrepublik Deutschland volle Rechtspersönlichkeit und kann insbesondere
 
-a)
+a) Verträge schließen,
 
-b)
+b) bewegliches und unbewegliches Vermögen erwerben und veräußern,
 
-c)
+c) vor Gericht stehen.
 
 (2) Für die Zwecke dieses Artikels wird das Büro durch seinen Leiter vertreten.
 
@@ -66,9 +66,9 @@ Die amtlichen Archive und Schriftstücke des Büros sind jederzeit unverletzlich
 
 (2) Absatz 1 wird jedoch nicht angewendet bei Zivilklagen,
 
-a)
+a) wenn diese aus einem Vertrag entstehen, den ein Mitarbeiter geschlossen hat, ohne dabei ausdrücklich oder erkennbar im Auftrag des Büros zu handeln, oder
 
-b)
+b) wenn diese von einem Dritten wegen eines Schadens angestrengt werden, der aus einem durch ein Land-, Wasser- oder Luftfahrzeug verursachten Unfall entstanden ist.
 
 ### Art 7 — Zeugnispflicht
 
@@ -96,9 +96,9 @@ Die Dienstfahrzeuge des Büros und bis zu zwei Privatfahrzeuge jedes entsandten 
 
 (1) Nach Maßgabe der in der Bundesrepublik Deutschland jeweils geltenden Gesetze und sonstigen Rechtsvorschriften ist die Einfuhr der nachstehend genannten Gegenstände gestattet. Sie sind von allen Zöllen, Steuern und ähnlichen Abgaben mit Ausnahme von Gebühren für Einlagerung, Beförderung und ähnliche Dienstleistungen befreit:
 
-a)
+a) Gegenstände für den amtlichen Gebrauch des Büros,
 
-b)
+b) Gegenstände für den persönlichen Gebrauch der entsandten Mitarbeiter des Büros und der mit ihnen im gemeinsamen Haushalt lebenden Familienmitglieder, einschließlich der für die Einrichtung des Haushalts vorgesehenen Gegenstände. Die zum Verbrauch bestimmten Gegenstände dürfen die für die unmittelbare Verwendung durch die Beteiligten erforderliche Menge nicht überschreiten.
 
 (2) Die entsandten Mitarbeiter des Büros und die mit ihnen im gemeinsamen Haushalt lebenden Familienangehörigen genießen Befreiung von der Zollkontrolle ihres mitgeführten persönlichen Gepäcks. Es darf nur kontrolliert werden, wenn triftige Gründe für die Vermutung vorliegen, dass es Gegenstände enthält, die in Absatz 1 Buchstabe b nicht bezeichnet sind oder deren Ein- oder Ausfuhr nach den jeweils geltenden Gesetzen und sonstigen Rechtsvorschriften in der Bundesrepublik Deutschland verboten ist oder die der Quarantäne unterliegen. In solchen Fällen darf die Kontrolle nur in Anwesenheit des Mitarbeiters oder des betreffenden Familienangehörigen stattfinden.
 

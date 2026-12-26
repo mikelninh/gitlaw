@@ -3,6 +3,7 @@
 **Abkürzung:** DIMDIAMV
 **Ausfertigungsdatum:** 2010-02-24
 **Stand:** Zuletzt geändert durch Art. 9 G v. 27.9.2021 I 4530
+**Hinweis:** Mittelbare Änderung durch Art. 4 Nr. 2 G v. 27.9.2021 I 4530 ist berücksichtigt
 
 ---
 
@@ -18,11 +19,47 @@ Es verordnen
 
 (1) In dem zentralen Arzneimittel-Informationssystem nach § 67a des Arzneimittelgesetzes werden unbeschadet der Anforderungen anderer gesetzlicher Bestimmungen gespeichert:
 
-1. Daten, auch personenbezogener Art, über a)den Zulassungs- und Registrierungsstatus von Arzneimitteln, Entscheidungen nach § 21 Absatz 4 des Arzneimittelgesetzes, Angaben, die im Rahmen der Zulassung oder Registrierung erhoben worden sind, einschließlich Angaben zu Änderungsanzeigen und den medizinischen, pharmazeutischen und pharmakologischen Eigenschaften von Arzneimitteln, Wirkstoffen oder sonstigen Bestandteilen,b)Wirkstoffe und sonstige Bestandteile, die bei der Arzneimittelherstellung verwendet werden oder früher verwendet worden sind,c)Stufenplanverfahren,d)staatliche Chargenprüfungen nach § 32 des Arzneimittelgesetzes,e)klinische Prüfungen mit Arzneimitteln zur Anwendung bei Menschen nach dem Sechsten Abschnitt des Arzneimittelgesetzes,f)Genehmigungen und Bescheinigungen über Gewebezubereitungen nach § 21a des Arzneimittelgesetzes; den Zulassungs- und Registrierungsstatus von Arzneimitteln, Entscheidungen nach § 21 Absatz 4 des Arzneimittelgesetzes, Angaben, die im Rahmen der Zulassung oder Registrierung erhoben worden sind, einschließlich Angaben zu Änderungsanzeigen und den medizinischen, pharmazeutischen und pharmakologischen Eigenschaften von Arzneimitteln, Wirkstoffen oder sonstigen Bestandteilen, Wirkstoffe und sonstige Bestandteile, die bei der Arzneimittelherstellung verwendet werden oder früher verwendet worden sind, Stufenplanverfahren, staatliche Chargenprüfungen nach § 32 des Arzneimittelgesetzes, klinische Prüfungen mit Arzneimitteln zur Anwendung bei Menschen nach dem Sechsten Abschnitt des Arzneimittelgesetzes, Genehmigungen und Bescheinigungen über Gewebezubereitungen nach § 21a des Arzneimittelgesetzes;
+1. Daten, auch personenbezogener Art, über
 
-2. Daten, auch personenbezogener Art, über a)Erlaubnisse nach § 13 des Arzneimittelgesetzes,b)Erlaubnisse nach den §§ 20b und 20c des Arzneimittelgesetzes,c)Erlaubnisse nach § 43 Absatz 1 Satz 1 des Arzneimittelgesetzes,d)Erlaubnisse nach § 52a Absatz 1 des Arzneimittelgesetzes,e)Inspektionsergebnisse nach § 64 Absatz 3e und die Ausstellung, Versagung, Rücknahme oder den Widerruf von Zertifikaten nach § 64 Absatz 3g,f)Anzeigen nach § 67 Absatz 1 und 5 des Arzneimittelgesetzes von pharmazeutischen Unternehmern, Großhändlern, Prüflaboren und Wirkstoffhändlern,g)Erlaubnisse nach § 72 des Arzneimittelgesetzes,h)Zertifikate, Erlaubnisse oder Bescheinigungen nach § 72a Absatz 1 Satz 1 Nummer 1 und 2 und § 72b Absatz 1 und 2 Satz 1 Nummer 2 und 3 des Arzneimittelgesetzes für die Einfuhr von Arzneimitteln oder Wirkstoffen aus Drittstaaten,i)behördliche Maßnahmen nach den §§ 69 und 69a des Arzneimittelgesetzes, die für die Überwachung des Arzneimittelverkehrs von Bedeutung sind; Erlaubnisse nach § 13 des Arzneimittelgesetzes, Erlaubnisse nach den §§ 20b und 20c des Arzneimittelgesetzes, Erlaubnisse nach § 43 Absatz 1 Satz 1 des Arzneimittelgesetzes, Erlaubnisse nach § 52a Absatz 1 des Arzneimittelgesetzes, Inspektionsergebnisse nach § 64 Absatz 3e und die Ausstellung, Versagung, Rücknahme oder den Widerruf von Zertifikaten nach § 64 Absatz 3g, Anzeigen nach § 67 Absatz 1 und 5 des Arzneimittelgesetzes von pharmazeutischen Unternehmern, Großhändlern, Prüflaboren und Wirkstoffhändlern, Erlaubnisse nach § 72 des Arzneimittelgesetzes, Zertifikate, Erlaubnisse oder Bescheinigungen nach § 72a Absatz 1 Satz 1 Nummer 1 und 2 und § 72b Absatz 1 und 2 Satz 1 Nummer 2 und 3 des Arzneimittelgesetzes für die Einfuhr von Arzneimitteln oder Wirkstoffen aus Drittstaaten, behördliche Maßnahmen nach den §§ 69 und 69a des Arzneimittelgesetzes, die für die Überwachung des Arzneimittelverkehrs von Bedeutung sind;
+a) den Zulassungs- und Registrierungsstatus von Arzneimitteln, Entscheidungen nach § 21 Absatz 4 des Arzneimittelgesetzes, Angaben, die im Rahmen der Zulassung oder Registrierung erhoben worden sind, einschließlich Angaben zu Änderungsanzeigen und den medizinischen, pharmazeutischen und pharmakologischen Eigenschaften von Arzneimitteln, Wirkstoffen oder sonstigen Bestandteilen,
 
-3. Daten nach § 47 Absatz 1c Satz 1 des Arzneimittelgesetzes über die Abgabe von Arzneimitteln, die a)Stoffe mit antimikrobieller Wirkung oderb)Stoffe, die in einer der Anlagen der Verordnung über Stoffe mit pharmakologischer Wirkung in der Fassung der Bekanntmachung vom 8. Juli 2009 (BGBl. I S. 1768) in der jeweils geltenden Fassung aufgeführt werden, als Wirkstoffeenthalten, an Tierärzte, auch soweit die Daten personenbezogen sind. Stoffe mit antimikrobieller Wirkung oder Stoffe, die in einer der Anlagen der Verordnung über Stoffe mit pharmakologischer Wirkung in der Fassung der Bekanntmachung vom 8. Juli 2009 (BGBl. I S. 1768) in der jeweils geltenden Fassung aufgeführt werden, als Wirkstoffe
+b) Wirkstoffe und sonstige Bestandteile, die bei der Arzneimittelherstellung verwendet werden oder früher verwendet worden sind,
+
+c) Stufenplanverfahren,
+
+d) staatliche Chargenprüfungen nach § 32 des Arzneimittelgesetzes,
+
+e) klinische Prüfungen mit Arzneimitteln zur Anwendung bei Menschen nach dem Sechsten Abschnitt des Arzneimittelgesetzes,
+
+f) Genehmigungen und Bescheinigungen über Gewebezubereitungen nach § 21a des Arzneimittelgesetzes;
+
+2. Daten, auch personenbezogener Art, über
+
+a) Erlaubnisse nach § 13 des Arzneimittelgesetzes,
+
+b) Erlaubnisse nach den §§ 20b und 20c des Arzneimittelgesetzes,
+
+c) Erlaubnisse nach § 43 Absatz 1 Satz 1 des Arzneimittelgesetzes,
+
+d) Erlaubnisse nach § 52a Absatz 1 des Arzneimittelgesetzes,
+
+e) Inspektionsergebnisse nach § 64 Absatz 3e und die Ausstellung, Versagung, Rücknahme oder den Widerruf von Zertifikaten nach § 64 Absatz 3g,
+
+f) Anzeigen nach § 67 Absatz 1 und 5 des Arzneimittelgesetzes von pharmazeutischen Unternehmern, Großhändlern, Prüflaboren und Wirkstoffhändlern,
+
+g) Erlaubnisse nach § 72 des Arzneimittelgesetzes,
+
+h) Zertifikate, Erlaubnisse oder Bescheinigungen nach § 72a Absatz 1 Satz 1 Nummer 1 und 2 und § 72b Absatz 1 und 2 Satz 1 Nummer 2 und 3 des Arzneimittelgesetzes für die Einfuhr von Arzneimitteln oder Wirkstoffen aus Drittstaaten,
+
+i) behördliche Maßnahmen nach den §§ 69 und 69a des Arzneimittelgesetzes, die für die Überwachung des Arzneimittelverkehrs von Bedeutung sind;
+
+3. Daten nach § 47 Absatz 1c Satz 1 des Arzneimittelgesetzes über die Abgabe von Arzneimitteln, die
+
+a) Stoffe mit antimikrobieller Wirkung oder
+
+b) Stoffe, die in einer der Anlagen der Verordnung über Stoffe mit pharmakologischer Wirkung in der Fassung der Bekanntmachung vom 8. Juli 2009 (BGBl. I S. 1768) in der jeweils geltenden Fassung aufgeführt werden, als Wirkstoffe
+
+enthalten, an Tierärzte, auch soweit die Daten personenbezogen sind.
 
 (2) In dem Arzneimittel-Informationssystem können weitere arzneimittelbezogene Daten, wie Daten zu Arzneimittelrisiken, Absatzmengen, Verschreibungsvolumen und in Verkehr gebrachte Packungsgrößen von Arzneimitteln gespeichert werden, soweit dies zur Wahrnehmung der Aufgaben des Bundesinstituts für Arzneimittel und Medizinprodukte oder der anderen in § 3 Absatz 1 genannten Behörden erforderlich ist.
 
@@ -40,6 +77,8 @@ Es verordnen
 
 2. die Zulassungsnummer des jeweils abgegebenen Arzneimittels.
 
+Die Angaben sind spätestens zum 31. März des Folgejahres, erstmals zum 31. März 2012 für das Jahr 2011 zu übermitteln. Das Bundesinstitut für Arzneimittel und Medizinprodukte bestimmt im Einvernehmen mit dem Bundesamt für Verbraucherschutz und Lebensmittelsicherheit sowie den sonstigen zuständigen Behörden des Bundes die näheren technischen oder funktionsbedingten Anforderungen an die Datenübermittlung, wie Eingabemasken, Formate, Vokabulare oder zu verwendende Datenträger, und macht diese Anforderungen im Bundesanzeiger bekannt; das Bundesamt für Sicherheit in der Informationstechnik ist zu beteiligen.
+
 (3) Die nach den Absätzen 1 und 2 zur Übermittlung der Daten an das Bundesinstitut für Arzneimittel und Medizinprodukte Verpflichteten sind für die Richtigkeit und Vollständigkeit der übermittelten Daten verantwortlich. Bei der Übermittlung der Daten sind dem jeweiligen Stand der Technik entsprechende Maßnahmen zur Sicherstellung des Datenschutzes und der Datensicherheit zu treffen. Im Fall der Nutzung allgemein zugänglicher Netze sind Verschlüsselungsverfahren anzuwenden, die dem jeweiligen Stand der Technik entsprechen.
 
 ### § 3 — Bereitstellung von Daten und Nutzung des Informationssystems
@@ -49,6 +88,14 @@ Es verordnen
 1. nach § 1 Absatz 1 Nummer 3 Buchstabe a gespeicherten Daten werden der in § 77 Absatz 3 des Arzneimittelgesetzes genannten Bundesoberbehörde zum Abruf bereitgestellt,
 
 2. nach § 1 Absatz 1 Nummer 3 Buchstabe a und b gespeicherten Daten werden der zuständigen obersten Landesbehörde zum Abruf bereitgestellt.
+
+Im Fall des Satzes 2 Nummer 2 erfasst bei Arzneimitteln, die ausschließlich für Geflügel zugelassen sind, die Bereitstellung zum Abruf nicht die Aufschlüsselung nach den Ziffern der Postleitzahl der Anschrift des jeweiligen Tierarztes. Abweichend von Satz 3 kann die Bereitstellung zum Abruf auch die Aufschlüsselung nach den Ziffern der Postleitzahl der Anschrift des jeweiligen Tierarztes erfassen, sofern jederzeit sichergestellt ist, dass die Daten
+
+1. ausschließlich zum Zweck des in § 67a Absatz 3a des Arzneimittelgesetzes genannten Tierarzneimittel-Monitoring verwendet und
+
+2. nicht für Überwachungszwecke genutzt
+
+werden. Der Abruf durch die genannten Stellen ist zulässig, soweit dies zur Wahrnehmung ihrer Aufgaben erforderlich ist.
 
 (2) Das Bundesinstitut für Arzneimittel und Medizinprodukte übermittelt der Europäischen Arzneimittel-Agentur die Daten nach § 1 Absatz 1 Nummer 2 Buchstabe a, d, e, g und f im Hinblick auf die Anzeigen von Wirkstoffimporteuren, -herstellern und -händlern. Die Daten nach § 1 Absatz 1 Nummer 2 Buchstabe a werden nicht übermittelt, soweit die Herstellungserlaubnis nur für Fütterungsarzneimittel erteilt wurde.
 

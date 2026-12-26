@@ -2,7 +2,8 @@
 
 **Abkürzung:** StrÄndG 4
 **Ausfertigungsdatum:** 1957-06-11
-**Stand:** Neugefasst durch Bek. v. 27.3.2008 I 490;
+**Stand:** zuletzt geändert durch Art. 2 Abs. 1 G v. 23.5.2017 I 1226
+**Hinweis:** Neugefasst durch Bek. v. 27.3.2008 I 490;
 
 ---
 

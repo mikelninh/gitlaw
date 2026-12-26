@@ -2,7 +2,8 @@
 
 **Abkürzung:** PflVG
 **Ausfertigungsdatum:** 1965-04-05
-**Stand:** Zuletzt geändert durch Art. 1 G v. 11.4.2024 I Nr. 119
+**Stand:** Zuletzt geändert durch Art. 9 Abs. 4 G v. 25.9.2026 I Nr. 275
+**Hinweis:** Neufassung durch Art. 1 G v. 5.4.1965 I 213 udB "Gesetz über die Pflichtversicherung für Kraftfahrzeughalter (Pflichtversicherungsgesetz)"
 
 ---
 
@@ -20,7 +21,13 @@ Der Halter eines Fahrzeugs im Sinne des § 1a Absatz 1 Nummer 1, das seinen rege
 
 (1) Im Sinne dieses Gesetzes bezeichnet
 
-1. „Fahrzeug“ a)jedes Kraftfahrzeug, das ausschließlich maschinell an Land angetrieben wird, jedoch nicht auf Schienen fährt und dessen durch die Bauart bedingte Höchstgeschwindigkeit 6 Kilometer pro Stunde übersteigt,b)jedes Landfahrzeug, das durch Muskelkraft fortbewegt wird und mit einem elektromotorischen Hilfsantrieb ausgestattet ist, sofern es unter Berücksichtigung des § 1 Absatz 2 und 3 des Straßenverkehrsgesetzes als Kraftfahrzeug anzusehen ist,c)jeden Anhänger, der mit einem in Buchstabe a genannten Fahrzeug zu verwenden ist, unabhängig davon, ob er angekuppelt oder abgekuppelt ist; jedes Kraftfahrzeug, das ausschließlich maschinell an Land angetrieben wird, jedoch nicht auf Schienen fährt und dessen durch die Bauart bedingte Höchstgeschwindigkeit 6 Kilometer pro Stunde übersteigt, jedes Landfahrzeug, das durch Muskelkraft fortbewegt wird und mit einem elektromotorischen Hilfsantrieb ausgestattet ist, sofern es unter Berücksichtigung des § 1 Absatz 2 und 3 des Straßenverkehrsgesetzes als Kraftfahrzeug anzusehen ist, jeden Anhänger, der mit einem in Buchstabe a genannten Fahrzeug zu verwenden ist, unabhängig davon, ob er angekuppelt oder abgekuppelt ist;
+1. „Fahrzeug“
+
+a) jedes Kraftfahrzeug, das ausschließlich maschinell an Land angetrieben wird, jedoch nicht auf Schienen fährt und dessen durch die Bauart bedingte Höchstgeschwindigkeit 6 Kilometer pro Stunde übersteigt,
+
+b) jedes Landfahrzeug, das durch Muskelkraft fortbewegt wird und mit einem elektromotorischen Hilfsantrieb ausgestattet ist, sofern es unter Berücksichtigung des § 1 Absatz 2 und 3 des Straßenverkehrsgesetzes als Kraftfahrzeug anzusehen ist,
+
+c) jeden Anhänger, der mit einem in Buchstabe a genannten Fahrzeug zu verwenden ist, unabhängig davon, ob er angekuppelt oder abgekuppelt ist;
 
 2. „regelmäßiger Standort“ den regelmäßigen Standort im Sinne des § 46 Absatz 1 Satz 1, Absatz 2 und Absatz 3 Satz 1 der Fahrzeug-Zulassungsverordnung;
 
@@ -41,6 +48,8 @@ Der Halter eines Fahrzeugs im Sinne des § 1a Absatz 1 Nummer 1, das seinen rege
 2. sofern es für eine Fahrzeugart keine Zulassung gibt, das betreffende Fahrzeug jedoch eine Versicherungsplakette oder ein dem amtlichen Kennzeichen ähnliches Unterscheidungszeichen trägt, den Staat, in dem diese Plakette oder dieses Unterscheidungszeichen verliehen wurde, oder,
 
 3. sofern es für bestimmte Fahrzeugarten weder eine Zulassung noch eine Versicherungsplakette noch ein unterscheidendes Kennzeichen gibt, den Staat, in dem der Fahrzeughalter seinen Wohnsitz hat.
+
+Für die Zwecke der Schadenregulierung gemäß Artikel 10 der Richtlinie 2009/103/EG und der Schadenregulierung durch die nationalen Versicherungsbüros gilt jedoch abweichend von Satz 1 bei einem Fahrzeug, das in einen Unfall verwickelt wurde und das kein amtliches Kennzeichen trägt oder ein amtliches Kennzeichen trägt, das ihm nicht oder nicht mehr zugeordnet ist, der Staat, in dem sich der Unfall ereignet hat, als Staat, in dem das Fahrzeug seinen gewöhnlichen Standort hat.
 
 (3) Im Sinne dieses Gesetzes umfasst der Gebrauch eines Fahrzeugs insbesondere jede Verwendung des Fahrzeugs, die seiner Funktion als Beförderungsmittel zum Zeitpunkt eines Unfalls entspricht, unabhängig von
 
@@ -96,6 +105,8 @@ Ist der Versicherer gegenüber dem Versicherungsnehmer nicht zur Leistung verpfl
 
 2. eine mit Gründen versehene Antwort auf die in dem Antrag enthaltenen Darlegungen zu erteilen, sofern die Eintrittspflicht bestritten wird oder nicht eindeutig feststeht oder der Schaden nicht oder nicht vollständig beziffert worden ist.
 
+Die Frist beginnt mit Zugang des Antrags bei dem Versicherer oder dem Schadenregulierungsbeauftragten.
+
 (2) Wird das Schadensersatzangebot (Absatz 1 Satz 1 Nummer 1) nicht binnen drei Monaten vorgelegt, so ist der Anspruch des Dritten mit dem sich nach § 288 Absatz 1 Satz 2 des Bürgerlichen Gesetzbuchs ergebenden Zinssatz zu verzinsen. Weitergehende Ansprüche des Dritten bleiben unberührt.
 
 ### § 4 — Mindestumfang des Versicherungsschutzes; Verordnungsermächtigungen
@@ -107,6 +118,8 @@ Ist der Versicherer gegenüber dem Versicherungsnehmer nicht zur Leistung verpfl
 1. bei einer Änderung der wirtschaftlichen Verhältnisse oder der verkehrstechnischen Umstände einen hinreichenden Schutz der Geschädigten sicherzustellen oder
 
 2. die Mindesthöhen der Versicherungssummen an die nach Artikel 9 Absatz 2 der Richtlinie 2009/103/EG erhöhten Beträge anzupassen.
+
+Ergeben sich auf Grund der Platzzahl des Personenfahrzeugs, auf das sich die Versicherung bezieht, erhöhte Mindestversicherungssummen, so haftet der Versicherer in den Fällen des § 117 Abs. 1 und 2 des Versicherungsvertragsgesetzes für den einer einzelnen Person zugefügten Schaden nur im Rahmen der nicht erhöhten Mindestversicherungssummen.
 
 (3) Die Versicherung muss die Haftpflicht mindestens folgender Personen decken:
 
@@ -157,6 +170,8 @@ Ist der Versicherer gegenüber dem Versicherungsnehmer nicht zur Leistung verpfl
 1. wenn es am ersten Tag eines Monats begonnen hat, spätestens ein Jahr nach diesem Zeitpunkt,
 
 2. wenn es zu einem anderen als dem in Nummer 1 genannten Zeitpunkt begonnen hat, spätestens an dem nach Ablauf eines Jahres folgenden Monatsersten.
+
+Es verlängert sich um jeweils ein Jahr, wenn es nicht spätestens einen Monat vor Ablauf schriftlich gekündigt wird. Gleiches gilt, wenn die Vertragslaufzeit nur deshalb weniger als ein Jahr beträgt, weil als Beginn der nächsten Versicherungsperiode ein vor Ablauf eines Jahres nach Versicherungsbeginn liegender Zeitpunkt vereinbart worden ist. Ist in anderen Fällen eine kürzere Vertragslaufzeit als ein Jahr vereinbart, so bedarf es zur Beendigung des Versicherungsverhältnisses keiner Kündigung.
 
 (2) Schließt der Erwerber eines veräußerten Fahrzeugs eine neue Kraftfahrzeug-Haftpflichtversicherung ab, ohne das auf ihn übergegangene Versicherungsverhältnis zu kündigen, so gilt dieses mit Beginn des neuen Versicherungsverhältnisses als gekündigt.
 
@@ -252,6 +267,8 @@ Das Bundesministerium für Digitales und Verkehr wird ermächtigt, zur Durchfüh
 
 4. Namen und Anschrift des eingetragenen Fahrzeughalters oder, soweit die Auskunftsstelle diese Informationen nach Absatz 2 erlangen kann, des Fahrzeugeigentümers oder des gewöhnlichen Fahrers; § 39 Abs. 1 des Straßenverkehrsgesetzes gilt entsprechend.
 
+Geschädigte sind berechtigt, sich an die Auskunftsstelle zu wenden, wenn sie ihren Wohnsitz in der Bundesrepublik Deutschland haben, wenn das Fahrzeug, das den Unfall verursacht haben soll, seinen gewöhnlichen Standort in der Bundesrepublik Deutschland hat oder wenn sich der Unfall in der Bundesrepublik Deutschland ereignet hat.
+
 (2) Die Auskunftsstelle ersucht die Zulassungsbehörden oder das Kraftfahrt-Bundesamt sowie die in den anderen Staaten des Europäischen Wirtschaftsraums nach Artikel 23 Absatz 1 der Richtlinie 2009/103/EG errichteten oder anerkannten Auskunftsstellen im Einzelfall um Übermittlung der Informationen nach Absatz 1 Satz 1. Sie übermittelt den in diesen Staaten nach Artikel 23 Absatz 1 der Richtlinie 2009/103/EG errichteten oder anerkannten Auskunftsstellen auf Ersuchen die Informationen nach Absatz 1 Satz 1, soweit dies zur Erteilung von Auskünften an Geschädigte erforderlich ist, insbesondere in Fällen, in denen ein Fahrzeug von einem Staat des Europäischen Wirtschaftsraums in einen anderen Staat des Europäischen Wirtschaftsraums überführt wird.
 
 (3) Die Aufgaben und Befugnisse der Auskunftsstelle nach den Absätzen 1 und 2 werden von der GDV Dienstleistungs-GmbH & Co. KG - "Zentralruf der Autoversicherer" - in Hamburg wahrgenommen, sobald und soweit diese schriftlich gegenüber dem Bundesministerium der Justiz ihre Bereitschaft dazu erklärt hat. Das Bundesministerium der Justiz gibt die Erklärung und den Zeitpunkt, ab dem die betroffenen Aufgaben von dem Zentralruf der Autoversicherer wahrgenommen werden, im Bundesanzeiger bekannt. Der Zentralruf der Autoversicherer untersteht, soweit er die übertragenen Aufgaben wahrnimmt, der Aufsicht des Bundesministeriums der Justiz. Das Bundesministerium der Justiz wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates die Aufgaben und Befugnisse der Auskunftsstelle nach den Absätzen 1 und 2 der in § 23 genannten Anstalt zu übertragen, soweit die Wahrnehmung der Aufgaben durch den Zentralruf der Autoversicherer nicht gewährleistet ist oder dieser nicht mehr zur Wahrnehmung der Aufgaben bereit ist.
@@ -302,11 +319,21 @@ Das Bundesministerium der Finanzen wird ermächtigt, im Einvernehmen mit dem Bun
 
 6. wenn das Fahrzeug nach einer in Umsetzung des Artikels 5 Absatz 2 bis 5 der Richtlinie 2009/103/EG erlassenen Bestimmung eines anderen Staates des Europäischen Wirtschaftsraums nicht der Versicherungspflicht unterliegt.
 
+Das gilt nur, soweit der Ersatzberechtigte glaubhaft macht, dass er weder von dem Halter, dem Eigentümer oder dem Fahrer des Fahrzeugs noch von einem Schadensversicherer oder vom Deutschen Büro Grüne Karte Ersatz seines Schadens zu erlangen vermag. Die Leistungspflicht des Entschädigungsfonds entfällt, soweit der Ersatzberechtigte in der Lage ist, Ersatz seines Schadens nach den Vorschriften über die Amtspflichtverletzung zu erlangen, oder soweit der Schaden durch Leistungen eines Sozialversicherungsträgers, durch Fortzahlung von Dienst- oder Amtsbezügen, Vergütung oder Lohn oder durch Gewährung von Versorgungsbezügen ausgeglichen wird. Im Falle einer fahrlässigen Amtspflichtverletzung geht abweichend von § 839 Abs. 1 Satz 2 des Bürgerlichen Gesetzbuches die Ersatzpflicht auf Grund der Vorschriften über die Amtspflichtverletzung der Leistungspflicht des Entschädigungsfonds vor. Die Leistungspflicht des Entschädigungsfonds entfällt ferner bei Ansprüchen des Bundes, der Länder, der Gemeinden und der Gemeindeverbände als Straßenbaulastträger. Satz 1 Nummer 4 bis 6 ist nicht anzuwenden auf den erlaubten Gebrauch eines Fahrzeugs nach § 6 Absatz 3 Nummer 2.
+
 (2) In den Fällen des Absatzes 1 Satz 1 Nummer 1 können gegen den Entschädigungsfonds Ansprüche nach § 253 Absatz 2 des Bürgerlichen Gesetzbuchs nur geltend gemacht werden, wenn und soweit die Leistung einer Entschädigung wegen der besonderen Schwere der Verletzung zur Vermeidung einer groben Unbilligkeit erforderlich ist. Für Sachschäden beschränkt sich in den Fällen des Absatzes 1 Satz 1 Nr. 1 die Leistungspflicht des Entschädigungsfonds auf den Betrag, der 500 Euro übersteigt. Darüber hinaus können in den Fällen des Absatzes 1 Satz 1 Nummer 1 Ansprüche auf Ersatz folgender Sachschäden nur geltend gemacht werden, wenn der Entschädigungsfonds auf Grund desselben Ereignisses zur Leistung einer Entschädigung wegen der Tötung oder der erheblichen Verletzung des Körpers oder der Gesundheit einer Person verpflichtet ist oder eine solche Entschädigung geleistet hat:
 
 1. Sachschäden an einem Fahrzeug,
 
-2. Sachschäden an folgenden Einrichtungen, einschließlich der mit diesen Einrichtungen verbundenen Sachen, a)Einrichtungen des Bahnverkehrs,b)Einrichtungen des Luftverkehrs,c)Einrichtungen des Straßenverkehrs,d)Einrichtungen des Verkehrs auf Binnenwasserstraßen, Einrichtungen des Bahnverkehrs, Einrichtungen des Luftverkehrs, Einrichtungen des Straßenverkehrs, Einrichtungen des Verkehrs auf Binnenwasserstraßen,
+2. Sachschäden an folgenden Einrichtungen, einschließlich der mit diesen Einrichtungen verbundenen Sachen,
+
+a) Einrichtungen des Bahnverkehrs,
+
+b) Einrichtungen des Luftverkehrs,
+
+c) Einrichtungen des Straßenverkehrs,
+
+d) Einrichtungen des Verkehrs auf Binnenwasserstraßen,
 
 3. Sachschäden an Einrichtungen der Energieversorgung oder
 
@@ -338,6 +365,8 @@ Das Bundesministerium der Finanzen wird ermächtigt, im Einvernehmen mit dem Bun
 
 3. eine sonstige ersatzpflichtige Person, insbesondere auch gegen einen sonstigen nach § 115 Absatz 1 Satz 1 des Versicherungsvertragsgesetzes leistungspflichtigen Haftpflichtversicherer.
 
+Der Übergang der Ersatzansprüche kann nicht zum Nachteil des Ersatzberechtigten geltend gemacht werden. Gibt der Ersatzberechtigte seinen Ersatzanspruch oder ein zur Sicherung des Anspruchs dienendes Recht auf, so entfällt die Leistungspflicht des Entschädigungsfonds insoweit, als er aus dem Anspruch oder dem Recht hätte Ersatz erlangen können.
+
 ### § 14 — Erstattungspflicht des Entschädigungsfonds, Forderungsübergang und Rückgriff
 
 (1) Der Entschädigungsfonds ist verpflichtet, einem Entschädigungsfonds im Sinne des Artikels 10 Absatz 1 der Richtlinie 2009/103/EG eines anderen Staates des Europäischen Wirtschaftsraums denjenigen Betrag zu erstatten, den dieser als Entschädigung wegen eines Personen- oder Sachschadens zahlt, der auf dem Gebiet dieses Staates durch ein Fahrzeug verursacht wurde, dessen Halter nach § 2a Absatz 1 oder 2 von der Versicherungspflicht befreit ist.
@@ -357,6 +386,8 @@ Das Bundesministerium der Finanzen wird ermächtigt, im Einvernehmen mit dem Bun
 2. wenn das Versicherungsunternehmen entgegen Artikel 21 Absatz 1 der Richtlinie 2009/103/EG in der Bundesrepublik Deutschland keinen Schadenregulierungsbeauftragten bestellt hat, es sei denn, dass der Geschädigte einen Antrag auf Erstattung direkt beim Versicherungsunternehmen eingereicht hat und von diesem innerhalb von drei Monaten eine mit Gründen versehene Antwort auf das Schadenersatzbegehren erteilt oder ein begründetes Angebot vorgelegt worden ist oder
 
 3. wenn das Fahrzeug nicht oder das Versicherungsunternehmen nicht innerhalb von zwei Monaten nach dem Unfall ermittelt werden kann.
+
+Ein Antrag auf Erstattung ist nicht zulässig, wenn der Geschädigte unmittelbar gegen das Versicherungsunternehmen gerichtliche Schritte eingeleitet hat.
 
 (2) Die Entschädigungsstelle unterrichtet unverzüglich
 
@@ -394,17 +425,27 @@ Soweit die Entschädigungsstelle nach § 15 dem Ersatzberechtigten den Schaden e
 
 2. der Versicherer Gegenstand eines Insolvenzverfahrens oder eines Liquidationsverfahrens im Sinne des Artikels 268 Absatz 1 Buchstabe d der Richtlinie 2009/138/EG des Europäischen Parlaments und des Rates vom 25. November 2009 betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) (ABl. L 335 vom 17.12.2009, S. 1), die zuletzt durch die Richtlinie (EU) 2022/2556 (ABl. L 333 vom 27.12.2022, S. 153) geändert worden ist, ist.
 
+Ein Versicherer mit Sitz im Inland ist Gegenstand eines Insolvenzverfahrens, sobald die Versicherungsaufsichtsbehörde den Antrag auf Eröffnung eines Insolvenzverfahrens über das Vermögen des Versicherers stellt.
+
 (2) Wem Ansprüche gegen den Versicherer auf Ersatz eines durch den Gebrauch eines Fahrzeugs verursachten Personen- oder Sachschadens zustehen, kann diese Ersatzansprüche unter den weiteren Voraussetzungen des Absatzes 1 gegen den Insolvenzfonds geltend machen, wenn
 
 1. der Geschädigte seinen Wohnsitz im Inland hat und
 
-2. der Unfall sich a)im Inland ereignet hat,b)in einem anderen Staat des Europäischen Wirtschaftsraums ereignet hat oderc)in einem Drittstaat ereignet hat, dessen nationales Versicherungsbüro dem System der Grünen Karte beigetreten ist, wenn das Fahrzeug seinen gewöhnlichen Standort in einem Staat des Europäischen Wirtschaftsraums hat. im Inland ereignet hat, in einem anderen Staat des Europäischen Wirtschaftsraums ereignet hat oder in einem Drittstaat ereignet hat, dessen nationales Versicherungsbüro dem System der Grünen Karte beigetreten ist, wenn das Fahrzeug seinen gewöhnlichen Standort in einem Staat des Europäischen Wirtschaftsraums hat.
+2. der Unfall sich
+
+a) im Inland ereignet hat,
+
+b) in einem anderen Staat des Europäischen Wirtschaftsraums ereignet hat oder
+
+c) in einem Drittstaat ereignet hat, dessen nationales Versicherungsbüro dem System der Grünen Karte beigetreten ist, wenn das Fahrzeug seinen gewöhnlichen Standort in einem Staat des Europäischen Wirtschaftsraums hat.
 
 (3) Wem Ansprüche gegen den Versicherer auf Ersatz eines durch den Gebrauch eines Fahrzeugs verursachten Personen- oder Sachschadens zustehen, kann diese Ersatzansprüche unter den weiteren Voraussetzungen des Absatzes 1 gegen den Insolvenzfonds geltend machen, wenn
 
 1. der Geschädigte keinen Wohnsitz in einem Staat des Europäischen Wirtschaftsraums hat und
 
 2. der Unfall sich im Inland ereignet hat.
+
+Der Insolvenzfonds erbringt in diesem Fall Leistungen an ausländische Staatsangehörige nur bei Vorliegen der Gegenseitigkeit, soweit nicht unionsrechtliche oder völkerrechtliche Verpflichtungen der Bundesrepublik Deutschland dem entgegenstehen.
 
 (4) Wem Ansprüche gegen den Versicherer auf Ersatz eines durch den Gebrauch eines Fahrzeugs verursachten Personen- oder Sachschadens zustehen, kann diese Ersatzansprüche unter den weiteren Voraussetzungen des Absatzes 1 gegen den Insolvenzfonds geltend machen, wenn
 
@@ -419,6 +460,8 @@ Soweit die Entschädigungsstelle nach § 15 dem Ersatzberechtigten den Schaden e
 1. der Ersatzberechtigte in der Lage ist, Ersatz seines Schadens nach den Vorschriften über die Amtspflichtverletzung zu erlangen, oder
 
 2. der Schaden durch Leistungen eines Sozialversicherungsträgers, durch Fortzahlung von Dienst- oder Amtsbezügen, Vergütung oder Lohn oder durch Gewährung von Versorgungsbezügen ausgeglichen wird.
+
+Die Sätze 1 und 2 sind nicht anzuwenden, soweit ihre Anwendung dazu führen würde, dass der Ersatzberechtigte darauf verwiesen wird, vorrangig andere als die in Satz 1 oder Satz 2 genannten Schuldner oder Leistungen in Anspruch zu nehmen.
 
 (2) Der Anspruch des Ersatzberechtigten gegen den Insolvenzfonds verjährt in drei Jahren. Die Verjährung beginnt mit dem Zeitpunkt, in dem der Ersatzberechtigte Kenntnis von den den Anspruch gegen den Insolvenzfonds begründenden Umständen erlangt. Ist der Anspruch des Ersatzberechtigten bei dem Insolvenzfonds angemeldet worden, so ist die Verjährung bis zum Eingang der schriftlichen Entscheidung des Insolvenzfonds gehemmt. Die gegenüber dem leistungspflichtigen Versicherer verstrichene Verjährungsfrist kommt dem Insolvenzfonds zugute. War der Anspruch des Geschädigten gegen den leistungspflichtigen Versicherer zu dem Zeitpunkt, zu dem der Anspruch des Geschädigten gegen den Insolvenzfonds nach § 17 entstanden ist, noch nicht verjährt, so verjährt der Anspruch des Ersatzberechtigten gegen den Insolvenzfonds jedoch frühestens sechs Monate nach dem in Satz 2 bezeichneten Zeitpunkt. Der Anspruch des Ersatzberechtigten gegen den Insolvenzfonds verjährt zudem nicht vor dem Zeitpunkt, zu dem der Anspruch des Ersatzberechtigten gegen den leistungspflichtigen Versicherer verjährt.
 
@@ -452,7 +495,11 @@ Soweit die Entschädigungsstelle nach § 15 dem Ersatzberechtigten den Schaden e
 
 (3) Geht ein Antrag des Geschädigten auf Schadensersatz nach § 17 Absatz 2 beim Insolvenzfonds ein, so unterrichtet dieser hierüber die folgenden Stellen:
 
-1. diejenige Stelle im Herkunftsstaat des Versicherungsunternehmens, die a)in den Fällen des § 17 Absatz 2 Nummer 2 Buchstabe a in Umsetzung des Artikels 10a Absatz 1 der Richtlinie 2009/103/EG zugelassen oder errichtet wurde,b)in den Fällen des § 17 Absatz 2 Nummer 2 Buchstabe b oder c in Umsetzung des Artikels 25a Absatz 1 der Richtlinie 2009/103/EG zugelassen oder errichtet wurde, in den Fällen des § 17 Absatz 2 Nummer 2 Buchstabe a in Umsetzung des Artikels 10a Absatz 1 der Richtlinie 2009/103/EG zugelassen oder errichtet wurde, in den Fällen des § 17 Absatz 2 Nummer 2 Buchstabe b oder c in Umsetzung des Artikels 25a Absatz 1 der Richtlinie 2009/103/EG zugelassen oder errichtet wurde,
+1. diejenige Stelle im Herkunftsstaat des Versicherungsunternehmens, die
+
+a) in den Fällen des § 17 Absatz 2 Nummer 2 Buchstabe a in Umsetzung des Artikels 10a Absatz 1 der Richtlinie 2009/103/EG zugelassen oder errichtet wurde,
+
+b) in den Fällen des § 17 Absatz 2 Nummer 2 Buchstabe b oder c in Umsetzung des Artikels 25a Absatz 1 der Richtlinie 2009/103/EG zugelassen oder errichtet wurde,
 
 2. in den Fällen des § 17 Absatz 2 Nummer 2 Buchstabe b oder c die Entschädigungsstelle nach § 24 Absatz 1 Nummer 2,
 
@@ -462,9 +509,25 @@ Soweit die Entschädigungsstelle nach § 15 dem Ersatzberechtigten den Schaden e
 
 1. mit gemäß Artikel 10a Absatz 1, Artikel 24 oder Artikel 25a Absatz 1 der Richtlinie 2009/103/EG eingerichteten oder zugelassenen Stellen in allen Staaten des Europäischen Wirtschaftsraums,
 
-2. mit nicht in Nummer 1 genannten Beteiligten, insbesondere a)mit dem Versicherungsunternehmen, das Gegenstand eines Insolvenz- oder Liquidationsverfahrens ist,b)mit einem nach Artikel 152 Absatz 1 der Richtlinie 2009/138/EG bestellten Vertreter,c)mit dem Schadenregulierungsbeauftragten,d)mit dem vorläufigen Insolvenzverwalter (§ 22 Absatz 1 Satz 1 der Insolvenzordnung) ebenso wie dem Insolvenzverwalter (§ 56 der Insolvenzordnung) oder einem sonstigen Verwalter,e)mit dem Liquidator,f)mit dem von der Aufsicht bestellten Sonderbeauftragten,g)mit allen Personen, die mit der Verwaltung der Kraftfahrzeug-Haftpflichtversicherungsverträge einschließlich der Regulierung der diesen Verträgen zuzurechnenden Schadensfälle betraut sind, mit dem Versicherungsunternehmen, das Gegenstand eines Insolvenz- oder Liquidationsverfahrens ist, mit einem nach Artikel 152 Absatz 1 der Richtlinie 2009/138/EG bestellten Vertreter, mit dem Schadenregulierungsbeauftragten, mit dem vorläufigen Insolvenzverwalter (§ 22 Absatz 1 Satz 1 der Insolvenzordnung) ebenso wie dem Insolvenzverwalter (§ 56 der Insolvenzordnung) oder einem sonstigen Verwalter, mit dem Liquidator, mit dem von der Aufsicht bestellten Sonderbeauftragten, mit allen Personen, die mit der Verwaltung der Kraftfahrzeug-Haftpflichtversicherungsverträge einschließlich der Regulierung der diesen Verträgen zuzurechnenden Schadensfälle betraut sind,
+2. mit nicht in Nummer 1 genannten Beteiligten, insbesondere
+
+a) mit dem Versicherungsunternehmen, das Gegenstand eines Insolvenz- oder Liquidationsverfahrens ist,
+
+b) mit einem nach Artikel 152 Absatz 1 der Richtlinie 2009/138/EG bestellten Vertreter,
+
+c) mit dem Schadenregulierungsbeauftragten,
+
+d) mit dem vorläufigen Insolvenzverwalter (§ 22 Absatz 1 Satz 1 der Insolvenzordnung) ebenso wie dem Insolvenzverwalter (§ 56 der Insolvenzordnung) oder einem sonstigen Verwalter,
+
+e) mit dem Liquidator,
+
+f) mit dem von der Aufsicht bestellten Sonderbeauftragten,
+
+g) mit allen Personen, die mit der Verwaltung der Kraftfahrzeug-Haftpflichtversicherungsverträge einschließlich der Regulierung der diesen Verträgen zuzurechnenden Schadensfälle betraut sind,
 
 3. mit den zuständigen nationalen Behörden der Staaten des Europäischen Wirtschaftsraums.
+
+Diese Zusammenarbeit umfasst die Anforderung, Entgegennahme und Übermittlung von Informationen, gegebenenfalls auch über die Einzelheiten konkreter Ansprüche.
 
 (5) Die in Absatz 4 Satz 1 Nummer 1 und 2 genannten Stellen und Personen sowie die zuständigen deutschen Behörden sind verpflichtet, dem Insolvenzfonds die für die Erfüllung seiner Aufgaben erforderlichen Auskünfte zu erteilen, die benötigten Unterlagen zu überlassen und ihn bei der Abwicklung zu unterstützen. Das Versicherungsunternehmen, das Gegenstand eines Insolvenz- oder Liquidationsverfahrens ist, oder sein Verwalter oder Liquidator ist insbesondere verpflichtet, den Insolvenzfonds zu unterrichten, wenn es für einen Anspruch, der auch beim Insolvenzfonds eingegangen ist, Entschädigung leistet oder die Eintrittspflicht bestreitet. Ist der Anspruch bei einer nach Artikel 10a Absatz 1 oder Artikel 25a Absatz 1 der Richtlinie 2009/103/EG zugelassenen oder eingerichteten Stelle eines anderen Staates des Europäischen Wirtschaftsraum eingegangen, so bestehen die Pflichten nach den Sätzen 1 und 2 gegenüber dieser Stelle.
 
@@ -492,11 +555,17 @@ Soweit die Entschädigungsstelle nach § 15 dem Ersatzberechtigten den Schaden e
 
 (2) Soweit der Anstalt Aufgaben nach § 8a Absatz 3 Satz 4 oder § 28 Absatz 1 übertragen werden, sind zur Leistung von Beiträgen an die Anstalt verpflichtet:
 
-1. zur Deckung der Verwaltungskosten für die Wahrnehmung der Aufgaben der Auskunftsstelle und zur Deckung der Entschädigungsleistungen und der Verwaltungskosten für die Wahrnehmung der Aufgaben des Entschädigungsfonds a)die im Geltungsbereich dieses Gesetzes zum Betrieb der Kraftfahrzeug-Haftpflichtversicherung befugten Versicherungsunternehmen unter Berücksichtigung ihres Anteils an den gebuchten Prämienbeträgen und der Anzahl der versicherten Risiken bezüglich der von ihnen in der Bundesrepublik Deutschland nach diesem Gesetz getätigten Kraftfahrzeug-Haftpflichtversicherungen,b)die nach § 2 Absatz 1 Nummer 1 bis 4 von der Versicherungspflicht befreiten Halter nichtversicherter Fahrzeuge sowie die Haftpflichtschadenausgleiche im Sinne des § 3 Absatz 1 Nummer 4 des Versicherungsaufsichtsgesetzes jeweils unter Berücksichtigung ihres Anteils am Gesamtbestand der Fahrzeuge und der Art dieser Fahrzeuge; die im Geltungsbereich dieses Gesetzes zum Betrieb der Kraftfahrzeug-Haftpflichtversicherung befugten Versicherungsunternehmen unter Berücksichtigung ihres Anteils an den gebuchten Prämienbeträgen und der Anzahl der versicherten Risiken bezüglich der von ihnen in der Bundesrepublik Deutschland nach diesem Gesetz getätigten Kraftfahrzeug-Haftpflichtversicherungen, die nach § 2 Absatz 1 Nummer 1 bis 4 von der Versicherungspflicht befreiten Halter nichtversicherter Fahrzeuge sowie die Haftpflichtschadenausgleiche im Sinne des § 3 Absatz 1 Nummer 4 des Versicherungsaufsichtsgesetzes jeweils unter Berücksichtigung ihres Anteils am Gesamtbestand der Fahrzeuge und der Art dieser Fahrzeuge;
+1. zur Deckung der Verwaltungskosten für die Wahrnehmung der Aufgaben der Auskunftsstelle und zur Deckung der Entschädigungsleistungen und der Verwaltungskosten für die Wahrnehmung der Aufgaben des Entschädigungsfonds
+
+a) die im Geltungsbereich dieses Gesetzes zum Betrieb der Kraftfahrzeug-Haftpflichtversicherung befugten Versicherungsunternehmen unter Berücksichtigung ihres Anteils an den gebuchten Prämienbeträgen und der Anzahl der versicherten Risiken bezüglich der von ihnen in der Bundesrepublik Deutschland nach diesem Gesetz getätigten Kraftfahrzeug-Haftpflichtversicherungen,
+
+b) die nach § 2 Absatz 1 Nummer 1 bis 4 von der Versicherungspflicht befreiten Halter nichtversicherter Fahrzeuge sowie die Haftpflichtschadenausgleiche im Sinne des § 3 Absatz 1 Nummer 4 des Versicherungsaufsichtsgesetzes jeweils unter Berücksichtigung ihres Anteils am Gesamtbestand der Fahrzeuge und der Art dieser Fahrzeuge;
 
 2. zur Deckung der Entschädigungsleistungen und der Verwaltungskosten für die Wahrnehmung der Aufgaben der Entschädigungsstelle die im Geltungsbereich dieses Gesetzes zum Betrieb der Kraftfahrzeug-Haftpflichtversicherung befugten Versicherungsunternehmen unter Berücksichtigung ihres Anteils an den gebuchten Prämienbeträgen und der Anzahl der versicherten Risiken bezüglich der von ihnen in der Bundesrepublik Deutschland nach diesem Gesetz getätigten Kraftfahrzeug-Haftpflichtversicherungen;
 
 3. zur Deckung der Entschädigungsleistungen und der Verwaltungskosten für die Wahrnehmung der Aufgaben des Insolvenzfonds die Versicherungsunternehmen, die in Deutschland zum Betrieb der Kraftfahrzeug-Haftpflichtversicherung zugelassen wurden, unter Berücksichtigung ihres Anteils an den gebuchten Prämienbeträgen und der Anzahl der versicherten Risiken bezüglich der von ihnen in der Bundesrepublik Deutschland und in den übrigen Staaten des Europäischen Wirtschaftsraums getätigten Kraftfahrzeug-Haftpflichtversicherungen.
+
+Das Nähere über die Beitragspflicht bestimmt das Bundesministerium der Justiz im Einvernehmen mit dem Bundesministerium für Digitales und Verkehr, dem Bundesministerium für Wirtschaft und Klimaschutz und dem Bundesministerium der Finanzen durch Rechtsverordnung mit Zustimmung des Bundesrates.
 
 ### § 24 — Wahrnehmung der Aufgaben durch die Verkehrsopferhilfe
 
@@ -612,9 +681,33 @@ Das Bundesministerium der Justiz wird ermächtigt, im Einvernehmen mit dem Bunde
 
 ### Anlage — zu § 4 Abs. 2
 
-1. Die Mindesthöhe der Versicherungssumme beträgt bei Kraftfahrzeugen einschließlich der Anhänger je Schadensfall a)für Personenschäden siebeneinhalb Millionen Euro,b)für Sachschäden 1 300 000 Euro,c)für die weder mittelbar noch unmittelbar mit einem Personen- oder Sachschaden zusammenhängenden Vermögensschäden (reine Vermögensschäden) 50 000 Euro. für Personenschäden siebeneinhalb Millionen Euro, für Sachschäden 1 300 000 Euro, für die weder mittelbar noch unmittelbar mit einem Personen- oder Sachschaden zusammenhängenden Vermögensschäden (reine Vermögensschäden) 50 000 Euro.
+(Fundstelle: BGBl. I 1965, 221; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-2. Bei Kraftfahrzeugen, die der Beförderung von Personen dienen und mehr als neun Plätze (ohne den Fahrersitz) aufweisen, erhöhen sich diese Beträge für das Kraftfahrzeug unter Ausschluss der Anhängera)für den 10. und jeden weiteren Platz umaa)50 000 Eurofür Personenschäden,bb)500 Eurofür reine Vermögensschäden,b)vom 81. Platz ab für jeden weiteren Platz umaa)25 000 Eurofür Personenschäden,bb)250 Eurofür reine Vermögensschäden. für den 10. und jeden weiteren Platz um aa)50 000 Eurofür Personenschäden,bb)500 Eurofür reine Vermögensschäden, vom 81. Platz ab für jeden weiteren Platz um aa)25 000 Eurofür Personenschäden,bb)250 Eurofür reine Vermögensschäden. Dies gilt nicht für Kraftomnibusse, die ausschließlich zu Lehr- und Prüfungszwecken gebraucht werden.
+Mindestversicherungssummen
+
+1. Die Mindesthöhe der Versicherungssumme beträgt bei Kraftfahrzeugen einschließlich der Anhänger je Schadensfall
+
+a) für Personenschäden siebeneinhalb Millionen Euro,
+
+b) für Sachschäden 1 300 000 Euro,
+
+c) für die weder mittelbar noch unmittelbar mit einem Personen- oder Sachschaden zusammenhängenden Vermögensschäden (reine Vermögensschäden) 50 000 Euro.
+
+2. Bei Kraftfahrzeugen, die der Beförderung von Personen dienen und mehr als neun Plätze (ohne den Fahrersitz) aufweisen, erhöhen sich diese Beträge für das Kraftfahrzeug unter Ausschluss der Anhänger
+
+a) für den 10. und jeden weiteren Platz um
+
+| aa) | 50 000 Euro | für Personenschäden, |
+| --- | --- | --- |
+| bb) | 500 Euro | für reine Vermögensschäden, |
+
+b) vom 81. Platz ab für jeden weiteren Platz um
+
+| aa) | 25 000 Euro | für Personenschäden, |
+| --- | --- | --- |
+| bb) | 250 Euro | für reine Vermögensschäden. |
+
+Dies gilt nicht für Kraftomnibusse, die ausschließlich zu Lehr- und Prüfungszwecken gebraucht werden.
 
 3. Bei Anhängern entspricht die Mindesthöhe der Versicherungssumme für Schäden, die nicht mit dem Betrieb des Kraftfahrzeugs im Sinne des § 7 des Straßenverkehrsgesetzes im Zusammenhang stehen, und für die den Insassen des Anhängers zugefügten Schäden den in Nummer 1, bei Personenanhängern mit mehr als neun Plätzen den in Nummern 1 und 2 genannten Beträgen.
 

@@ -2,7 +2,8 @@
 
 **Abkürzung:** HaftPflG
 **Ausfertigungsdatum:** 1871-06-07
-**Stand:** Neugefasst durch Bek. v. 4.1.1978 I 145;
+**Stand:** Zuletzt geändert durch Art. 9 G v. 17.7.2017 I 2421
+**Hinweis:** Neugefasst durch Bek. v. 4.1.1978 I 145;
 
 ---
 

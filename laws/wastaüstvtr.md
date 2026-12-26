@@ -2,7 +2,7 @@
 
 **Abkürzung:** WAStAÜStVtr
 **Ausfertigungsdatum:** 2018-05-30
-**Stand:** Der Staatsvertrag ist gem. § 3 iVm Bek. v. 12.4.2019 I 496 am 1.1.2019 in Kraft getreten
+**Hinweis:** Der Staatsvertrag ist gem. § 3 iVm Bek. v. 12.4.2019 I 496 am 1.1.2019 in Kraft getreten
 
 ---
 
@@ -48,6 +48,5 @@ Dieser Staatsvertrag bedarf der Ratifikation. Er tritt am ersten Tag des auf den
 
 ### Schlussformel
 
-Berlin, den 30. Mai 2018
-
-Berlin, den 12. Oktober 2018
+| Für das Land Berlin Der Regierende Bürgermeister vertreten durch die Senatorin für Integration, Arbeit und Soziales Elke Breitenbach Berlin, den 30. Mai 2018 | Für die Bundesrepublik Deutschland Die Beauftragte der Bundesregierung für Kultur und Medien Monika Grütters Berlin, den 12. Oktober 2018 |
+| --- | --- |

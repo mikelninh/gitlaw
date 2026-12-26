@@ -16,11 +16,33 @@
 
 Im Sinne dieses Gesetzes sind
 
-1. Windenergiegebiete: folgende Ausweisungen von Flächen für die Windenergie an Land in Raumordnungs- oder Bauleitplänen: a)Vorranggebiete und mit diesen vergleichbare Gebiete in Raumordnungsplänen sowie Sonderbauflächen, Sondergebiete und mit diesen vergleichbare Ausweisungen in Flächennutzungsplänen und Bebauungsplänen;b)für die Flächenbeitragswerte nach der Anlage Spalte 1 zusätzlich Eignungs- und Vorbehaltsgebiete in Raumordnungsplänen, wenn der Raumordnungsplan spätestens am 1. Februar 2024 wirksam geworden ist; Vorranggebiete und mit diesen vergleichbare Gebiete in Raumordnungsplänen sowie Sonderbauflächen, Sondergebiete und mit diesen vergleichbare Ausweisungen in Flächennutzungsplänen und Bebauungsplänen; für die Flächenbeitragswerte nach der Anlage Spalte 1 zusätzlich Eignungs- und Vorbehaltsgebiete in Raumordnungsplänen, wenn der Raumordnungsplan spätestens am 1. Februar 2024 wirksam geworden ist;
+1. Windenergiegebiete:
 
-2. Rotor-innerhalb-Flächen: Flächen im Sinne der Nummer 1, die in einem Raumordnungsplan oder Bauleitplan ausgewiesen wurden, der bestimmt, dass die Rotorblätter von Windenergieanlagen innerhalb der ausgewiesenen Fläche liegen müssen, oder, solange der Planungsträger nicht einen Beschluss nach § 5 Absatz 4 gefasst und öffentlich bekannt gegeben oder verkündet hat, der keine Bestimmung im Hinblick auf die Platzierung der Rotorblätter außerhalb einer ausgewiesenen Fläche trifft;
+folgende Ausweisungen von Flächen für die Windenergie an Land in Raumordnungs- oder Bauleitplänen:
 
-3. Windenergieanlagen an Land: jede Anlage zur Erzeugung von Strom aus Windenergie, die keine Windenergieanlage auf See im Sinne des § 3 Nummer 11 des Windenergie-auf-See-Gesetzes ist;
+a) Vorranggebiete und mit diesen vergleichbare Gebiete in Raumordnungsplänen sowie Sonderbauflächen, Sondergebiete und mit diesen vergleichbare Ausweisungen in Flächennutzungsplänen und Bebauungsplänen;
+
+b) für die Flächenbeitragswerte nach der Anlage Spalte 1 zusätzlich Eignungs- und Vorbehaltsgebiete in Raumordnungsplänen, wenn der Raumordnungsplan spätestens am 1. Februar 2024 wirksam geworden ist;
+
+2. Rotor-innerhalb-Flächen:
+
+Flächen im Sinne der Nummer 1, die in einem Raumordnungsplan oder Bauleitplan ausgewiesen wurden, der bestimmt, dass die Rotorblätter von Windenergieanlagen innerhalb der ausgewiesenen Fläche liegen müssen, oder, solange der Planungsträger nicht einen Beschluss nach § 5 Absatz 4 gefasst und öffentlich bekannt gegeben oder verkündet hat, der keine Bestimmung im Hinblick auf die Platzierung der Rotorblätter außerhalb einer ausgewiesenen Fläche trifft;
+
+3. Windenergieanlagen an Land:
+
+jede Anlage zur Erzeugung von Strom aus Windenergie, die keine Windenergieanlage auf See im Sinne des § 3 Nummer 11 des Windenergie-auf-See-Gesetzes ist;
+
+4. Beschleunigungsgebiete für die Windenergie an Land:
+
+Gebiete nach § 249c des Baugesetzbuchs, nach § 28 des Raumordnungsgesetzes oder nach § 6a dieses Gesetzes;
+
+5. Regeln für Minderungsmaßnahmen:
+
+Regeln, die bei der planerischen Ausweisung eines Beschleunigungsgebietes für die Windenergie an Land nach § 249c Absatz 3 des Baugesetzbuchs dargestellt oder nach § 28 Absatz 4 des Raumordnungsgesetzes aufgestellt werden;
+
+6. Energiespeicheranlage am selben Standort:
+
+Anlage zur Speicherung von Strom oder Wärme, die weder planfeststellungsbedürftig noch plangenehmigungsbedürftig ist, im räumlich-funktionalen Zusammenhang mit einer Windenergieanlage an Land steht und gegenüber dieser Anlage eine dienende Funktion aufweist, wobei Anlagen zur Speicherung von Wärme mit Bohrung ins Erdreich nicht erfasst sind.
 
 ### § 3 — Verpflichtungen der Länder
 
@@ -31,6 +53,8 @@ Im Sinne dieses Gesetzes sind
 1. die zur Erreichung der Flächenbeitragswerte notwendigen Flächen selbst in landesweiten oder regionalen Raumordnungsplänen ausweisen oder
 
 2. eine Ausweisung der zur Erreichung der Flächenbeitragswerte notwendigen Flächen durch von ihnen abweichende regionale oder kommunale Planungsträger sicherstellen; dabei legt das jeweilige Land hierzu regionale oder kommunale Teilflächenziele fest, die in Summe den Flächenbeitragswert erreichen, und macht diese durch ein Landesgesetz oder als Ziele der Raumordnung verbindlich.
+
+Im Fall des Satzes 1 Nummer 1 kann das Land durch ein Landesgesetz oder als Ziele der Raumordnung regionale Teilflächenziele für eigene regionale Raumordnungspläne festlegen, die in Summe die Flächenbeitragswerte erreichen.
 
 (3) Die Länder sind außerdem verpflichtet, bis zum 31. Mai 2024 im Rahmen ihrer Berichterstattung nach § 98 Absatz 1 des Erneuerbare-Energien-Gesetzes einmalig Folgendes nachzuweisen:
 
@@ -68,6 +92,14 @@ Im Sinne dieses Gesetzes sind
 
 2. soweit das Windenergiegebiet nicht in einem Natura 2000-Gebiet, einem Naturschutzgebiet oder einem Nationalpark liegt.
 
+Die zuständige Behörde hat auf Grundlage vorhandener Daten geeignete und verhältnismäßige Minderungsmaßnahmen in den Windenergiegebieten anzuordnen, um die Einhaltung der Vorschriften des § 44 Absatz 1 des Bundesnaturschutzgesetzes zu gewährleisten, sofern die Daten eine ausreichende räumliche Genauigkeit aufweisen und zum Zeitpunkt der Entscheidung über den Genehmigungsantrag nicht älter als fünf Jahre sind. Geeignete Minderungsmaßnahmen nach Satz 4 zum Schutz von Fledermäusen hat die Behörde insbesondere in Form einer Abregelung der Windenergieanlage anzuordnen, die auf Grundlage einer zweijährigen akustischen Erfassung der Fledermausaktivität im Gondelbereich anzupassen ist. Soweit geeignete und verhältnismäßige Maßnahmen nicht verfügbar oder Daten nicht vorhanden sind, hat der Betreiber eine Zahlung in Geld zu leisten. Die Zahlung ist von der zuständigen Behörde zusammen mit der Genehmigung für die Dauer des Betriebes als jährlich zu leistender Betrag festzusetzen. Die Höhe der Zahlung beträgt:
+
+1. 450 Euro je Megawatt installierter Leistung, sofern Schutzmaßnahmen für Vögel angeordnet werden, die die Abregelung von Windenergieanlagen betreffen, oder Schutzmaßnahmen, deren Investitionskosten höher als 17 000 Euro je Megawatt liegen,
+
+2. ansonsten 3 000 Euro je Megawatt installierter Leistung.
+
+Sie ist von dem Betreiber der Windenergieanlage als zweckgebundene Abgabe an den Bund zu leisten. Die Mittel werden vom Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit bewirtschaftet. Sie sind für Maßnahmen nach § 45d Absatz 1 des Bundesnaturschutzgesetzes zu verwenden, für die nicht bereits nach anderen Vorschriften eine rechtliche Verpflichtung besteht und die der Sicherung oder Verbesserung des Erhaltungszustandes der durch den Betrieb von Windenergieanlagen betroffenen Arten dienen. Eine Ausnahme nach § 45 Absatz 7 des Bundesnaturschutzgesetzes ist nicht erforderlich.
+
 (2) Absatz 1 ist auf Genehmigungsverfahren anzuwenden, bei denen der Antragsteller den Antrag bis zum Ablauf des 30. Juni 2025 stellt. Der Antragsteller hat bei der Antragstellung nachzuweisen, dass er das Grundstück, auf dem die Windenergieanlage errichtet werden soll, für die Errichtung und den Betrieb vertraglich gesichert hat. Absatz 1 ist auch auf bereits laufende Genehmigungsverfahren anzuwenden, bei denen der Antragsteller den Antrag vor dem 29. März 2023 gestellt hat und bei denen noch keine endgültige Entscheidung ergangen ist, wenn der Antragsteller dies gegenüber der zuständigen Behörde verlangt. Die Sätze 1 bis 3 sind für das gesamte Genehmigungsverfahren anzuwenden, ungeachtet dessen, ob es bis zum Ablauf des 30. Juni 2025 abgeschlossen wird. Windenergiegebiete im Sinne von Absatz 1 sind abweichend von § 2 Nummer 1 Buchstabe b auch Eignungs- und Vorbehaltsgebiete in Raumordnungsplänen, wenn der Raumordnungsplan nach dem 1. Februar 2024 wirksam geworden ist.
 
 ### § 6a — Erklärung bestehender Windenergiegebiete zu Beschleunigungsgebieten für die Windenergie an Land
@@ -100,6 +132,8 @@ Im Sinne dieses Gesetzes sind
 
 4. abweichend von § 27 des Wasserhaushaltsgesetzes keine Prüfung der dort genannten Bewirtschaftungsziele durchzuführen.
 
+Die Zulassungsbehörde führt im Rahmen des Zulassungsverfahrens anstelle der nach Satz 1 nicht durchzuführenden Prüfungen eine Überprüfung der Umweltauswirkungen (Überprüfung) nach den Absätzen 3 bis 7 durch. Inhalte der Prüfungen, die nach Satz 1 Nummer 2 und 3 nicht zu prüfen sind, sind bei der Anwendung der §§ 13 bis 17 des Bundesnaturschutzgesetzes nur zu berücksichtigen, soweit dies zur Ermittlung und Bewertung eines Eingriffs in Natur und Landschaft zwingend erforderlich ist. Satz 1 Nummer 1 ist nicht auf Vorhaben anzuwenden, wenn das Vorhaben voraussichtlich erhebliche Auswirkungen auf die Umwelt eines anderen Staates hat oder ein anderer Staat, der von dem Vorhaben voraussichtlich erheblich betroffen ist, eine Beteiligung wünscht.
+
 (3) Die Überprüfung wird auf Grundlage vorhandener Daten durchgeführt. Es dürfen dabei nur Daten berücksichtigt werden, die eine ausreichende räumliche Genauigkeit zur Anordnung von Maßnahmen aufweisen und zum Zeitpunkt der Entscheidung über den Zulassungsantrag in der Regel nicht älter als fünf Jahre sind. Ältere Daten dürfen berücksichtigt werden, wenn sie Bestandteil systematisch und fortlaufend aktualisierter behördlicher Fachdatenbanken sind oder im Einzelfall hinreichend validiert wurden. Der Antragsteller hat der Zulassungsbehörde aufgrund der im Plan bestimmten Regeln für Minderungsmaßnahmen und etwaiger weiterer eigener Vorschläge Maßnahmen vorzulegen und darzulegen, wie mit diesen Maßnahmen den Umweltauswirkungen begegnet werden soll. Diese Unterlagen sind zusätzlich zu den nach sonstigen Vorschriften des Fachrechts erforderlichen Unterlagen vorzulegen. Die Zulassungsbehörde überprüft unter Berücksichtigung der Daten nach Satz 1 sowie der Unterlagen nach Satz 4, ob eindeutige Nachweise vorliegen, dass das Vorhaben bei Durchführung der Maßnahmen nach Satz 4 höchstwahrscheinlich erhebliche unvorhergesehene nachteilige Umweltauswirkungen angesichts der ökologischen Empfindlichkeit des Gebiets nach Anlage 3 Nummer 2 des Gesetzes über die Umweltverträglichkeitsprüfung haben wird, die bei der Umweltprüfung nach § 8 des Raumordnungsgesetzes oder nach § 2 Absatz 4 des Baugesetzbuchs oder bei der etwaigen Verträglichkeitsprüfung nach § 7 Absatz 6 des Raumordnungsgesetzes oder nach § 1a Absatz 4 des Baugesetzbuchs nicht ermittelt wurden und dadurch die Einhaltung der Vorschriften der §§ 34 und 44 Absatz 1 des Bundesnaturschutzgesetzes oder des § 27 des Wasserhaushaltsgesetzes nicht gewährleistet ist.
 
 (4) Die Überprüfung ist innerhalb von 45 Tagen ab Eingang der vollständigen Unterlagen abzuschließen, bei Anträgen zur Modernisierung einer Windenergieanlage oder bei Windenergieanlagen mit einer Stromerzeugungskapazität unter 150 Kilowatt innerhalb von 30 Tagen. Die Unterlagen für die Überprüfung sind vollständig, wenn sie sich zu allen relevanten Aspekten der Überprüfung verhalten und die Zulassungsbehörde in die Lage versetzen, die Überprüfung durchzuführen. Fachliche Einwände und Nachfragen stehen der Vollständigkeit nicht entgegen, sofern die Unterlagen eine fachliche Überprüfung ermöglichen. Gibt eine zu beteiligende Behörde innerhalb einer von der Zulassungsbehörde gesetzten, angemessenen Frist gegenüber der Zulassungsbehörde keine begründete Stellungnahme ab, ob eindeutige Nachweise nach Absatz 3 Satz 6 vorliegen, so ist davon auszugehen, dass sich die zu beteiligende Behörde diesbezüglich nicht äußern will.
@@ -110,9 +144,21 @@ Im Sinne dieses Gesetzes sind
 
 (7) Soweit geeignete und verhältnismäßige Minderungsmaßnahmen und geeignete und verhältnismäßige Ausgleichsmaßnahmen zum Schutz von Arten nach Absatz 6 Satz 3 und 4 erforderlich, aber nicht verfügbar sind oder keine Daten nach Absatz 3 Satz 1 vorhanden sind, auf deren Grundlage Maßnahmen angeordnet werden können, hat der Betreiber der Anlage eine Zahlung in Geld zu leisten. Die Zahlung ist von der Zulassungsbehörde zusammen mit der Zulassung für die Dauer des Betriebes der jeweiligen Anlage als jährlich zu leistender Betrag festzusetzen. Zur Festlegung des jährlich zu leistenden Betrages sind die Beträge nach Satz 4 Nummer 1 und 2 und nach Satz 5 Nummer 1 und 2 durch die Zahl zu teilen, die der jeweils anzunehmenden Betriebsdauer der Anlage in Jahren entspricht. Bei Windenergieanlangen an Land ist von einer Betriebsdauer von 20 Jahren auszugehen, bei Energiespeicheranlagen von einer Betriebsdauer von zehn Jahren. Soweit Maßnahmen erforderlich, aber nicht verfügbar sind, beträgt die Höhe der Zahlung:
 
-1. für Windenergieanlagen an Land: a)7 800 Euro je Megawatt installierter Leistung, sofern Schutzmaßnahmen für Vögel angeordnet werden, die die Abregelung von Windenergieanlagen betreffen, oder Schutzmaßnahmen, deren Investitionskosten höher als 17 000 Euro je Megawatt liegen,b)52 000 Euro je Megawatt installierter Leistung, wenn keine der Schutzmaßnahmen nach Buchstabe a angeordnet wird, 7 800 Euro je Megawatt installierter Leistung, sofern Schutzmaßnahmen für Vögel angeordnet werden, die die Abregelung von Windenergieanlagen betreffen, oder Schutzmaßnahmen, deren Investitionskosten höher als 17 000 Euro je Megawatt liegen, 52 000 Euro je Megawatt installierter Leistung, wenn keine der Schutzmaßnahmen nach Buchstabe a angeordnet wird,
+1. für Windenergieanlagen an Land:
+
+a) 7 800 Euro je Megawatt installierter Leistung, sofern Schutzmaßnahmen für Vögel angeordnet werden, die die Abregelung von Windenergieanlagen betreffen, oder Schutzmaßnahmen, deren Investitionskosten höher als 17 000 Euro je Megawatt liegen,
+
+b) 52 000 Euro je Megawatt installierter Leistung, wenn keine der Schutzmaßnahmen nach Buchstabe a angeordnet wird,
 
 2. für Energiespeicheranlagen 160 Euro je Quadratmeter der durch den Energiespeicher versiegelten Fläche.
+
+Sofern keine Daten nach Absatz 3 Satz 1 vorhanden sind, auf deren Grundlage Maßnahmen angeordnet werden können, beträgt die Höhe der Zahlung:
+
+3. für Windenergieanlagen an Land 20 000 Euro je Megawatt installierter Leistung,
+
+4. für Energiespeicheranlagen 60 Euro je Quadratmeter der durch den Energiespeicher versiegelten Fläche.
+
+Die Zahlung ist von dem Betreiber der jeweiligen Anlage ab Inbetriebnahme der Anlage als zweckgebundene Abgabe an den Bund zu leisten. Die Mittel werden vom Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit bewirtschaftet. Sie sind für Maßnahmen nach § 45d Absatz 1 des Bundesnaturschutzgesetzes zu verwenden, für die nicht bereits nach anderen Vorschriften eine rechtliche Verpflichtung besteht und die der Sicherung oder Verbesserung des Erhaltungszustandes der durch den Betrieb von Windenergieanlagen an Land und Energiespeicheranlagen betroffenen Arten dienen.
 
 (8) Mit der Anordnung von Maßnahmen nach Absatz 5 Satz 1 und 2, von Maßnahmen nach Absatz 6 Satz 3 oder 4 oder mit Festsetzung der Zahlung nach Absatz 7 Satz 2 ist keine über die Überprüfung hinausgehende Prüfung der Einhaltung der Vorschriften der §§ 34 und 44 Absatz 1 des Bundesnaturschutzgesetzes und des § 27 des Wasserhaushaltsgesetzes durchzuführen. Eine Ausnahme nach § 34 Absatz 3 bis 5 des Bundesnaturschutzgesetzes oder nach § 45 Absatz 7 des Bundesnaturschutzgesetzes ist bei der Zulassung des Vorhabens nicht erforderlich. Die Anforderungen nach sonstigen Vorschriften des Fachrechts bleiben unberührt.
 
@@ -134,4 +180,29 @@ Im Sinne dieses Gesetzes sind
 
 (6) Die Bundesregierung evaluiert spätestens bis zum 30. Juni 2028 den Stand des Windenergieausbaus auf den in § 4 Absatz 4 genannten Flächen. Kommt sie hierbei zu dem Ergebnis, dass der Ausbau von Windenergieanlagen an Land auf diesen Flächen dem vorhandenen oder noch zu erwartenden Ausbau von Windenergieanlagen in Windenergiegebieten im Sinne des § 2 Nummer 1 Buchstabe a im Wesentlichen entspricht, soll sie einen Gesetzentwurf zur Anrechenbarkeit der in § 4 Absatz 4 genannten Flächen auf die Flächenbeitragswerte gemäß Anlage Spalte 2 vorlegen.
 
-### Anlage — (zu § 3 Absatz 1)
+### Anlage — (zu § 3 Absatz 1) Flächenbeitragswerte
+
+(Fundstelle: BGBl. I 2022, 1356)
+
+| Bundesland | Spalte 1: Flächenbeitragswert, der bis zum 31. Dezember 2027 zu erreichen ist (Anteil der Landesfläche in Prozent) | Spalte 2: Flächenbeitragswert, der bis zum 31. Dezember 2032 zu erreichen ist (Anteil der Landesfläche in Prozent) | Spalte 3: Landesflächen (in km²) |
+| --- | --- | --- | --- |
+| Baden-Württemberg | 1,1 | 1,8 | 35 747,82 |
+| Bayern | 1,1 | 1,8 | 70 541,57 |
+| Berlin | 0,25 | 0,50 | 891,12 |
+| Brandenburg | 1,8 | 2,2 | 29 654,35 |
+| Bremen | 0,25 | 0,50 | 419,62 |
+| Hamburg | 0,25 | 0,50 | 755,09 |
+| Hessen | 1,8 | 2,2 | 21 115,64 |
+| Mecklenburg-Vorpommern | 1,4 | 2,1 | 23 295,45 |
+| Niedersachsen | 1,7 | 2,2 | 47 709,82 |
+| Nordrhein-Westfalen | 1,1 | 1,8 | 34 112,44 |
+| Rheinland-Pfalz | 1,4 | 2,2 | 19 858,00 |
+| Saarland | 1,1 | 1,8 | 2 571,11 |
+| Sachsen | 1,3 | 2,0 | 18 449,93 |
+| Sachsen-Anhalt | 1,8 | 2,2 | 20 459,12 |
+| Schleswig-Holstein | 1,3 | 2,0 | 15 804,30 |
+| Thüringen | 1,8 | 2,2 | 16 202,39 |
+
+In den Fällen des § 3 Absatz 4 ersetzen die durch Landesrecht erhöhten Flächenbeitragswerte und vorgezogenen Stichtage die entsprechenden in den Spalten 1 und 2 genannten Flächenbeitragswerte und Stichtage.
+
+Quelle: Statistisches Bundesamt, Daten aus dem Gemeindeverzeichnis: Bundesländer mit Hauptstädten nach Fläche, Bevölkerung und Bevölkerungsdichte, Gebietsstand: 31.12.2020, Erscheinungsmonat: September 2021.

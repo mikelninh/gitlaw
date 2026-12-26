@@ -8,6 +8,68 @@
 
 ### Inhaltsübersicht
 
+| Teil 1 |  |
+| --- | --- |
+| Allgemeine Vorschriften |  |
+| § 1 | Zielsetzung des Gesetzes |
+| § 2 | Begriffsbestimmungen |
+| § 3 | Geltungsbereich |
+| § 4 | Anwendung des Rechts des Sitzstaats |
+| § 5 | Anwendung der Regelungen über die Mitbestimmung der Arbeitnehmer kraft Vereinbarung oder kraft Gesetzes |
+| Teil 2 |  |
+| Besonderes Verhandlungsgremium |  |
+| Kapitel 1 |  |
+| Bildung und Zusammensetzung |  |
+| § 6 | Information der Leitungen |
+| § 7 | Zusammensetzung des besonderen Verhandlungsgremiums |
+| § 8 | Persönliche Voraussetzungen der auf das Inland entfallenden Mitglieder des besonderen Verhandlungsgremiums |
+| § 9 | Verteilung der auf das Inland entfallenden Sitze des besonderen Verhandlungsgremiums |
+| Kapitel 2 |  |
+| Wahlgremium |  |
+| § 10 | Zusammensetzung des Wahlgremiums; Urwahl |
+| § 11 | Einberufung des Wahlgremiums |
+| § 12 | Wahl der Mitglieder des besonderen Verhandlungsgremiums |
+| Kapitel 3 |  |
+| Verhandlungsverfahren |  |
+| § 13 | Information über die Mitglieder des besonderen Verhandlungsgremiums |
+| § 14 | Sitzungen; Geschäftsordnung |
+| § 15 | Zusammenarbeit zwischen besonderem Verhandlungsgremium und Leitungen |
+| § 16 | Sachverständige und Vertreter von geeigneten außenstehenden Organisationen |
+| § 17 | Beschlussfassung im besonderen Verhandlungsgremium |
+| § 18 | Nichtaufnahme oder Abbruch der Verhandlungen |
+| § 19 | Niederschrift |
+| § 19a | Information über das Verhandlungsergebnis |
+| § 20 | Kosten des besonderen Verhandlungsgremiums |
+| § 21 | Dauer der Verhandlungen |
+| Teil 3 |  |
+| Mitbestimmung der Arbeitnehmer |  |
+| Kapitel 1 |  |
+| Mitbestimmung kraft Vereinbarung |  |
+| § 22 | Inhalt der Vereinbarung |
+| Kapitel 2 |  |
+| Mitbestimmung kraft Gesetzes |  |
+| § 23 | Voraussetzung |
+| § 24 | Umfang der Mitbestimmung |
+| § 25 | Sitzverteilung |
+| § 26 | Abberufung und Anfechtung |
+| § 27 | Rechtsstellung; Innere Ordnung |
+| § 28 | Tendenzunternehmen |
+| Kapitel 3 |  |
+| Ergänzende Vorschriften |  |
+| § 29 | Fortbestehen nationaler Arbeitnehmervertretungsstrukturen |
+| § 30 | Nachfolgende innerstaatliche Umwandlungen |
+| § 30a | Nachfolgende grenzüberschreitende Umwandlungen |
+| Teil 4 |  |
+| Schutzbestimmungen |  |
+| § 31 | Geheimhaltung; Vertraulichkeit |
+| § 32 | Schutz der Arbeitnehmervertreter |
+| § 33 | Errichtungs- und Tätigkeitsschutz |
+| Teil 5 |  |
+| Straf- und Bußgeldvorschriften, Übergangsvorschrift |  |
+| § 34 | Strafvorschriften |
+| § 35 | Bußgeldvorschriften |
+| § 36 | Übergangsvorschrift |
+
 ## Teil 1: Allgemeine Vorschriften
 
 ### § 1 — Zielsetzung des Gesetzes
@@ -58,7 +120,15 @@ Die nachfolgenden Regelungen über die Mitbestimmung der Arbeitnehmer kraft Vere
 
 1. mindestens eine der beteiligten Gesellschaften in den sechs Monaten vor der Offenlegung des Verschmelzungsplans eine durchschnittliche Zahl von Arbeitnehmern beschäftigt, die mindestens vier Fünfteln des im Recht des Mitgliedstaats dieser Gesellschaft festgelegten Schwellenwerts entspricht, der die Mitbestimmung der Arbeitnehmer auslöst;
 
-2. das für die aus einer grenzüberschreitenden Verschmelzung hervorgehende Gesellschaft maßgebende innerstaatliche Recht nicht mindestens den gleichen Umfang an Mitbestimmung der Arbeitnehmer vorsieht, wie er in den jeweiligen an der Verschmelzung beteiligten Gesellschaften bestand; der Umfang an Mitbestimmung der Arbeitnehmer bemisst sich nach dem Anteil der Arbeitnehmervertretera)im Verwaltungs- oder Aufsichtsorgan,b)in Ausschüssen, in denen die Mitbestimmung der Arbeitnehmer erfolgt oderc)im Leitungsgremium, das für die Ergebniseinheiten der Gesellschaften zuständig ist; im Verwaltungs- oder Aufsichtsorgan, in Ausschüssen, in denen die Mitbestimmung der Arbeitnehmer erfolgt oder im Leitungsgremium, das für die Ergebniseinheiten der Gesellschaften zuständig ist; oder
+2. das für die aus einer grenzüberschreitenden Verschmelzung hervorgehende Gesellschaft maßgebende innerstaatliche Recht nicht mindestens den gleichen Umfang an Mitbestimmung der Arbeitnehmer vorsieht, wie er in den jeweiligen an der Verschmelzung beteiligten Gesellschaften bestand; der Umfang an Mitbestimmung der Arbeitnehmer bemisst sich nach dem Anteil der Arbeitnehmervertreter
+
+a) im Verwaltungs- oder Aufsichtsorgan,
+
+b) in Ausschüssen, in denen die Mitbestimmung der Arbeitnehmer erfolgt oder
+
+c) im Leitungsgremium, das für die Ergebniseinheiten der Gesellschaften zuständig ist;
+
+oder
 
 3. das für die aus einer grenzüberschreitenden Verschmelzung hervorgehende Gesellschaft maßgebende innerstaatliche Recht für Arbeitnehmer in Betrieben dieser Gesellschaft, die sich in anderen Mitgliedstaaten befinden, nicht den gleichen Anspruch auf Ausübung von Mitbestimmung vorsieht, wie sie den Arbeitnehmern in demjenigen Mitgliedstaat gewährt werden, in dem die aus der grenzüberschreitenden Verschmelzung hervorgehende Gesellschaft ihren Sitz hat.
 
@@ -106,8 +176,7 @@ Die nachfolgenden Regelungen über die Mitbestimmung der Arbeitnehmer kraft Vere
 
 (4) Gehören dem besonderen Verhandlungsgremium mehr als sechs Mitglieder aus dem Inland an, ist mindestens jedes siebte Mitglied ein leitender Angestellter.
 
-### § 9 — Verteilung der auf das Inland entfallenden Sitze des besonderen
-Verhandlungsgremiums
+### § 9 — Verteilung der auf das Inland entfallenden Sitze des besonderen Verhandlungsgremiums
 
 (1) Die Wahl oder Bestellung der Mitglieder des besonderen Verhandlungsgremiums nach § 7 erfolgt nach den jeweiligen Bestimmungen der Mitgliedstaaten.
 
@@ -195,7 +264,15 @@ Verhandlungsgremiums
 
 (4) Minderung der Mitbestimmungsrechte bedeutet, dass
 
-1. der Anteil der Arbeitnehmervertretera)im Verwaltungs- oder Aufsichtsorgan,b)in Ausschüssen, in denen die Mitbestimmung der Arbeitnehmer erfolgt, oderc)im Leitungsgremium, das für die Ergebniseinheiten der Gesellschaften zuständig ist, im Verwaltungs- oder Aufsichtsorgan, in Ausschüssen, in denen die Mitbestimmung der Arbeitnehmer erfolgt, oder im Leitungsgremium, das für die Ergebniseinheiten der Gesellschaften zuständig ist, geringer ist als der höchste in den beteiligten Gesellschaften bestehende Anteil oder
+1. der Anteil der Arbeitnehmervertreter
+
+a) im Verwaltungs- oder Aufsichtsorgan,
+
+b) in Ausschüssen, in denen die Mitbestimmung der Arbeitnehmer erfolgt, oder
+
+c) im Leitungsgremium, das für die Ergebniseinheiten der Gesellschaften zuständig ist,
+
+geringer ist als der höchste in den beteiligten Gesellschaften bestehende Anteil oder
 
 2. das Recht, Mitglieder des Aufsichts- oder Verwaltungsorgans der Gesellschaft zu wählen, zu bestellen, zu empfehlen oder abzulehnen, beseitigt oder eingeschränkt wird.
 
@@ -212,6 +289,8 @@ In eine Niederschrift, die vom Vorsitzenden und einem weiteren Mitglied des beso
 2. ein Beschluss über die Nichtaufnahme oder den Abbruch der Verhandlungen nach § 18 und
 
 3. die jeweiligen Mehrheiten, mit denen die Beschlüsse gefasst worden sind.
+
+Eine Abschrift der Niederschrift ist den Leitungen zu übermitteln.
 
 ### § 19a — Information über das Verhandlungsergebnis
 
@@ -261,6 +340,12 @@ Die durch die Bildung und Tätigkeit des besonderen Verhandlungsgremiums entsteh
 
 3. die Leitungen der an der Verschmelzung beteiligten Gesellschaften entscheiden, diese Regelungen ohne vorhergehende Verhandlung unmittelbar ab dem Zeitpunkt der Eintragung anzuwenden.
 
+In den Fällen des Satzes 1 Nr. 2 und 3 muss vor der Eintragung der aus der grenzüberschreitenden Verschmelzung hervorgehenden Gesellschaft in einer oder mehreren der beteiligten Gesellschaften eine oder mehrere Formen der Mitbestimmung bestanden haben, die
+
+1. sich auf mindestens ein Drittel der Gesamtzahl der Arbeitnehmer aller beteiligten Gesellschaften und betroffenen Tochtergesellschaften erstreckte oder
+
+2. sich auf weniger als ein Drittel der Gesamtzahl der Arbeitnehmer aller beteiligten Gesellschaften und betroffenen Tochtergesellschaften erstreckte und das besondere Verhandlungsgremium einen entsprechenden Beschluss fasst.
+
 (2) Bestand in den Fällen von Absatz 1 mehr als eine Form der Mitbestimmung im Sinne des § 2 Abs. 7 in den verschiedenen beteiligten Gesellschaften, so entscheidet das besondere Verhandlungsgremium, welche von ihnen in der aus der grenzüberschreitenden Verschmelzung hervorgehenden Gesellschaft eingeführt wird. Wenn das besondere Verhandlungsgremium keinen solchen Beschluss fasst und eine inländische Gesellschaft, deren Arbeitnehmern Mitbestimmungsrechte zustehen, an der Verschmelzung beteiligt ist, ist die Mitbestimmung nach § 2 Abs. 7 Nr. 1 maßgeblich. Ist keine inländische Gesellschaft, deren Arbeitnehmern Mitbestimmungsrechte zustehen, beteiligt, findet die Form der Mitbestimmung nach § 2 Abs. 7 Anwendung, die sich auf die höchste Zahl der in den beteiligten Gesellschaften beschäftigten Arbeitnehmer erstreckt.
 
 (3) Das besondere Verhandlungsgremium unterrichtet die Leitungen über die Beschlüsse, die es nach Absatz 1 Satz 2 Nr. 2 und Absatz 2 Satz 1 gefasst hat.
@@ -293,6 +378,8 @@ Die durch die Bildung und Tätigkeit des besonderen Verhandlungsgremiums entsteh
 
 4. für ein Mitglied nach § 8 Abs. 4 nur der Sprecherausschuss, der das Mitglied vorgeschlagen hat.
 
+Für das Abberufungsverfahren gelten die §§ 10 bis 12 entsprechend mit der Maßgabe, dass an die Stelle der beteiligten Gesellschaften, betroffenen Tochtergesellschaften und betroffenen Betriebe die aus der grenzüberschreitenden Verschmelzung hervorgehende Gesellschaft, ihre Tochtergesellschaften und Betriebe treten; abweichend von § 10 Abs. 5 und § 12 Abs. 1 Satz 3 bedarf der Beschluss einer Mehrheit von drei Vierteln der abgegebenen Stimmen.
+
 (2) Die Wahl eines Mitglieds oder eines Ersatzmitglieds der Arbeitnehmer aus dem Inland im Aufsichts- oder Verwaltungsorgan kann angefochten werden, wenn gegen wesentliche Vorschriften über das Wahlrecht, die Wählbarkeit oder das Wahlverfahren verstoßen worden und eine Berichtigung nicht erfolgt ist, es sei denn, dass durch den Verstoß das Wahlergebnis nicht geändert oder beeinflusst werden konnte. Zur Anfechtung berechtigt sind die in Absatz 1 Satz 2 Genannten und die Leitung der aus der grenzüberschreitenden Verschmelzung hervorgegangenen Gesellschaft. Die Klage muss innerhalb eines Monats nach der Bekanntgabe gemäß § 25 Abs. 3 Satz 3 oder 4 erhoben werden.
 
 ### § 27 — Rechtsstellung; Innere Ordnung
@@ -310,6 +397,8 @@ Auf eine aus einer grenzüberschreitenden Verschmelzung hervorgehende Gesellscha
 1. politischen, koalitionspolitischen, konfessionellen, karitativen, erzieherischen, wissenschaftlichen oder künstlerischen Bestimmungen oder
 
 2. Zwecken der Berichterstattung oder Meinungsäußerung, auf die Artikel 5 Abs. 1 Satz 2 des Grundgesetzes anzuwenden ist,
+
+dient, findet Kapitel 2 keine Anwendung.
 
 ## Kapitel 3: Ergänzende Vorschriften
 
@@ -362,6 +451,14 @@ Bei der Wahrnehmung ihrer Aufgaben genießen
 1. die Mitglieder des besonderen Verhandlungsgremiums und
 
 2. die Arbeitnehmervertreter im Aufsichts- oder Verwaltungsorgan der aus der grenzüberschreitenden Verschmelzung hervorgehenden Gesellschaft,
+
+die Beschäftigte der aus einer grenzüberschreitenden Verschmelzung hervorgehenden Gesellschaft, ihrer Tochtergesellschaften oder Betriebe oder einer der beteiligten Gesellschaften, betroffenen Tochtergesellschaften oder betroffenen Betriebe sind, den gleichen Schutz und die gleichen Sicherheiten wie die Arbeitnehmervertreter nach den Gesetzen und Gepflogenheiten des Mitgliedstaats, in dem sie beschäftigt sind. Dies gilt insbesondere für
+
+1. den Kündigungsschutz,
+
+2. die Teilnahme an den Sitzungen der jeweiligen in Satz 1 genannten Gremien und
+
+3. die Entgeltfortzahlung.
 
 ### § 33 — Errichtungs- und Tätigkeitsschutz
 

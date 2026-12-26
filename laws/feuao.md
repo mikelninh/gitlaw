@@ -1,5 +1,4 @@
-# Anordnung über Feuerungsanlagen, Anlagen zur Verteilung von Wärme und zur
-Warmwasserversorgung sowie Brennstofflagerung
+# Anordnung über Feuerungsanlagen, Anlagen zur Verteilung von Wärme und zur Warmwasserversorgung sowie Brennstofflagerung
 
 **Abkürzung:** FeuAO
 **Ausfertigungsdatum:** 1990-09-10
@@ -11,6 +10,24 @@ Warmwasserversorgung sowie Brennstofflagerung
 Auf Grund § 82 Abs. 1 des Gesetzes vom 20. Juli 1990 über die Bauordnung (BauO) (GBl. I Nr. 50 S. 929) in Verbindung mit § 2 Abs. 2 des Gesetzes vom 20. Juli 1990 zur Einführung des Gesetzes vom 20. Juli 1990 über die Bauordnung (BauO) (GBl. I Nr. 50 S. 950) wird folgendes angeordnet:
 
 ### Inhaltsverzeichnis
+
+§ 1 Geltungsbereich, Begriffe
+
+§ 2 Feuerstätten, Anlagen zur Verteilung von Wärme und zur Warmwasserversorgung
+
+§ 3 Verbindungsstücke
+
+§ 4 Schornsteine und andere Abgasanlagen
+
+§ 5 Ableitung der Abgase
+
+§ 6 Rohrleitungen
+
+§ 7 Aufstellräume von Feuerstätten
+
+§ 8 Feuerungsanlagen besonderer Art
+
+§ 9 Inkrafttreten
 
 ### § 1 — Geltungsbereich, Begriffe
 
@@ -30,12 +47,17 @@ Auf Grund § 82 Abs. 1 des Gesetzes vom 20. Juli 1990 über die Bauordnung (BauO
 
 (3) Im Sinne dieser Anordnung sind
 
-1. Nennwärmeleistunga)die auf dem Typenschild der Feuerstätte angegebene Leistung oder b)die in den Grenzen des auf dem Typenbild angegebenen Wärmeleistungsbereiches fest eingestellte höchste Leistung, im übrigen c)die aus dem Brennstoffdurchsatz und einem Wirkungsgrad von 80 vom Hundert ermittelte Leistung, die auf dem Typenschild der Feuerstätte angegebene Leistung oder die in den Grenzen des auf dem Typenbild angegebenen Wärmeleistungsbereiches fest eingestellte höchste Leistung, im übrigen die aus dem Brennstoffdurchsatz und einem Wirkungsgrad von 80 vom Hundert ermittelte Leistung,
+1. Nennwärmeleistung
+
+a) die auf dem Typenschild der Feuerstätte angegebene Leistung oder
+
+b) die in den Grenzen des auf dem Typenbild angegebenen Wärmeleistungsbereiches fest eingestellte höchste Leistung, im übrigen
+
+c) die aus dem Brennstoffdurchsatz und einem Wirkungsgrad von 80 vom Hundert ermittelte Leistung,
 
 2. höchstmögliche Wärmeleistung in den Fällen der Nr. 1 Buchstabe a und c die Nennwärmeleistung, im Falle der Nr. 1 Buchstabe b die obere Grenze des Leistungsbereiches.
 
-### § 2 — Feuerstätten, Anlagen zur Verteilung von
-Wärme und zur Warmwasserversorgung
+### § 2 — Feuerstätten, Anlagen zur Verteilung von Wärme und zur Warmwasserversorgung
 
 (1) Feuerstätten sind mit Verbindungsstücken und Schornsteinen oder anderen Abgasanlagen so aufeinander abzustimmen, daß Gefahren und unzumutbare Belästigungen nicht entstehen.
 
@@ -55,6 +77,8 @@ Wärme und zur Warmwasserversorgung
 
 6. die Wärmedämmung, wenn die Dämmstoffe allseits mit nichtbrennbaren Baustoffen abgedeckt sind, keinen höheren Temperaturen als 85 Grad C ausgesetzt werden können und bis 120 Grad C ihre Wärmedämmeigenschaften und ihr Brandverhalten nicht nachteilig verändern.
 
+Für weitere Bau- und Zubehörteile können brennbare Baustoffe zugelassen werden, wenn wegen der Brandsicherheit der Feuerstätten keine Bedenken bestehen.
+
 (4) Feuerstätten mit flüssigen Wärmeträgern und Feuerstätten zur Warmwasserversorgung, deren Flüssigkeitsräume nicht ständig mit der Atmosphäre in ausreichend großer offener Verbindung stehen, müssen Sicherheitseinrichtungen haben, die das Entstehen gefährlicher Flüssigkeitsdrücke verhindern.
 
 (5) Sicherheitseinrichtungen, aus denen Flüssigkeiten, Gase oder Dämpfe austreten können, müssen so ausgebildet und angeordnet sein, daß diese Stoffe gefahrlos abgeführt werden.
@@ -66,6 +90,12 @@ Wärme und zur Warmwasserversorgung
 2. das EG-Zeichen oder
 
 3. nach Technischen Güte- und Lieferbedingungen (TGL) hergestellt sind und das TGL-Zeichen sowie die Standardnummer tragen.
+
+Ferner gelten als beschaffen nach den Absätzen 2 und 3
+
+1. Feuerstätten oder ihre Teile, wenn sie nach den auf Grund der Gewerbeordnung erlassenen Vorschriften über Dampfkessel der Bauart nach geprüft und entsprechend gekennzeichnet sind,
+
+2. Sicherheitseinrichtungen, wenn sie als Bauteil geprüft und entsprechend mit dem Bauteilkennzeichen TÜV versehen sind.
 
 (7) Für Wärmetauscher von Anlagen zur Verteilung von Wärme und Wärmetauscher von Anlagen zur Warmwasserversorgung, die mit Flüssigkeiten, Gasen oder Dämpfen beheizt werden, gelten die Absätze 2 und 4 bis 6 entsprechend. Wärmetauscher von Anlagen zur Warmwasserversorgung, die durch Wasser oder Wasserdampf mit gesundheitsgefährdenden Zusatzstoffen oder durch andere flüssige Wärmeträger oder Kältemittel beheizt werden, müssen außerdem so beschaffen sein, daß durch undichte Wärmetauscherwände die Wärmeträger oder Kältemittel nicht in gefahrdrohender Menge in die Warmwasserversorgungsanlage eindringen können.
 
@@ -93,6 +123,12 @@ Wärme und zur Warmwasserversorgung
 
 5. die abgeführten Abgase nicht zu Gefahren oder unzumutbaren Belästigungen führen.
 
+Abgasventilatoren, die die Abgasförderung unterstützen, sind zulässig, wenn bei Ausfall der Ventilatoren Gefahren nicht entstehen können. Abweichend von Satz 1 Nr. 3 darf Überdruck auftreten in
+
+1. Verbindungsstücken mit Schalldämpfern oder Abgasfiltern bei Anordnung in einem Heizraum nach § 7 Abs. 9 und
+
+2. Schornsteinen und Verbindungsstücken in gewerblichen Betriebsgebäuden, freistehenden Kesselhäusern und Dachheizzentralen, wenn diese Bauteile so dicht sind, daß Abgase nicht austreten. Die Sätze 1 bis 3 gelten für andere, über Dach führende Abgasanlagen entsprechend.
+
 (2) Schornsteine müssen aus nichtbrennbaren Baustoffen bestehen. Sie müssen widerstandsfähig gegen Abgas aller Brennstoffe und gegen die bei einer bestimmungsgemäßen Abgaskondensation entstehenden Stoffe sein. Sie müssen so hergestellt und angeordnet sein, daß
 
 1. durch den Betrieb der Feuerstätten, mindestens aber durch Abgas mit einer Temperatur von 500 Grad C, die freien Außenseiten der Schornsteine in Räumen nicht auf mehr als 100 Grad C erwärmt werden,
@@ -100,6 +136,8 @@ Wärme und zur Warmwasserversorgung
 2. durch Schornsteinbrände Gefahren nicht entstehen und
 
 3. durch Brandbelastung von außen während einer Branddauer von 90 Minuten Feuer und Rauch durch sie nicht in andere Geschosse übertragen werden.
+
+Für Schornsteine, an die nur Gasfeuerstätten mit Feuerungseinrichtung ohne Gebläse und einer höchstmöglichen Wärmeleistung von nicht mehr als 30 kW angeschlossen werden sollen, gelten lediglich die Anforderungen nach den Sätzen 1, 2 und 3 Nr. 1 und 3 mit der Maßgabe, daß nur von Abgasen von Gasfeuerstätten mit einer Temperatur von 350 Grad C auszugehen ist (Schornsteine mit begrenzter Temperaturbeständigkeit).
 
 (3) Für andere Abgasanlagen, durch die nur Abgase mit niedrigen Temperaturen abgeführt werden, dürfen brennbare Baustoffe verwendet werden, wenn die Baustoffe gegen die Abgase und die bei einer bestimmungsgemäßen Abgaskondensation entstehenden Stoffe widerstandsfähig sind und der Brandschutz gewährleistet ist.
 
@@ -127,7 +165,11 @@ Wärme und zur Warmwasserversorgung
 
 3. Aufbauten des Daches, die den Schornsteinen oder anderen Abgasanlagen näher liegen, als deren 1,5fache Höhe über Dach beträgt, um mindestens 1 m
 
+überragen. Bei Dächern mit Brüstungen ist durch Höherführung der Mündungen und durch Brüstungsöffnungen sicherzustellen, daß ein gefährliches Ansammeln von Abgasen nicht eintritt.
+
 (3) Abweichend von Absatz 2 genügt bei raumluftunabhängigen Gasfeuerstätten mit einer Nennwärmeleistung bis 30 kW, deren Abgase mit Hilfe eines Ventilators abgeführt werden, ein Abstand der Mündung von der Dachfläche von mindestens 40 cm.
+
+(4) Die Anforderungen nach Absatz 1 gelten bei Feuerstätten mit einer Gesamtnennwärmeleistung von mehr als 1 MW als erfüllt, wenn die Mündungen der Schornsteine und der anderen über Dach führenden Abgasanlagen die höchste Kante des Daches mit einer Neigung von 20 Grad oder mehr um mindestens 3 m überragen und mindestens 10 m über der Geländeoberfläche liegen. Bei einer Dachneigung von weniger als 20 Grad ist die Höhe der Mündung auf einen fiktiven Dachfirst zu beziehen, dessen Höhe unter Zugrundelegung einer Dachneigung von 20 Grad berechnet wird.
 
 (5) Die Mündungen von Schornsteinen und anderen Abgasanlagen müssen zu Lüftungsöffnungen und Fenstern so angeordnet sein, daß Gefahren oder unzumutbare Belästigungen, auch für Nachbarn, nicht entstehen.
 
@@ -147,6 +189,8 @@ Rohrleitungen in Gebäuden einschließlich der Formstücke und Armaturen sowie d
 
 3. in Räumen, in denen explosionsfähige Stoffe verarbeitet, gelagert oder hergestellt werden oder in denen solche Stoffe entstehen können.
 
+Ausnahmen von Satz 1 Nr. 2 und 3 können gestattet werden, wenn es der Betrieb erfordert und sichergestellt ist, daß die Stoffe durch die Feuerstätte nicht entzündet oder zur Explosion gebracht werden können.
+
 (3) In Wohnungen und vergleichbaren Nutzungseinheiten dürfen Feuerstätten mit einer Nennwärmeleistung von mehr als 11 kW nur aufgestellt werden, wenn durch die Bauart der Feuerstätten, wie bei raumluftunabhängigen Feuerstätten (entsprechend § 39 Abs. 4 Satz 2 BauO) oder durch besondere Einrichtungen an den Feuerstätten sichergestellt ist, daß Abgase in gefahrdrohender Menge nicht in den Aufstellraum eintreten können. Das gilt nicht für Feuerstätten, deren Aufstellräume durch dichte Bauteile und dicht- und selbstschließende Türen von den anderen Räumen der Wohnung oder Nutzungseinheit getrennt oder ausreichend gelüftet sind, sowie nicht für offene Kamine.
 
 (4) Feuerstätten müssen von Bauteilen und Einrichtungen mit brennbaren Baustoffen so weit entfernt oder ihnen gegenüber so geschützt sein, daß der Brandschutz gewährleistet ist.
@@ -158,6 +202,8 @@ Rohrleitungen in Gebäuden einschließlich der Formstücke und Armaturen sowie d
 1. sichergestellt ist, daß bei abgeschalteter Feuerungseinrichtung die Zufuhr von Flüssiggas in die Brennstoffleitungen im Aufstellraum verhindert wird und die unter dem Überdruck in diesen Leitungen aus einer Leckstelle noch ausströmende Gasmenge 0,2 v.H. des Rauminhaltes des Aufstellraumes nicht überschreiten kann oder
 
 2. wenn der Raum Lüftungsanlagen wie für Heizräume (Abs. 11) hat, bezogen auf eine Gesamtnennwärmeleistung von 50 kW.
+
+Die Lüftungsanlagen nach Satz 1 Nr. 2 müssen mindestens für einen eineinhalbfachen Luftwechsel je Stunde bemessen und ständig wirksam sein.
 
 (7) Feuerstätten, die nicht in einem Heizraum nach Abs. 9 aufgestellt werden müssen und die die Verbrennungsluft dem Aufstellraum entnehmen, dürfen nicht in Räumen, Wohnungen oder ähnlichen Nutzungseinheiten aufgestellt werden, aus denen Lüftungsanlagen oder Warmluftheizungsanlagen Luft mit Hilfe von Ventilatoren absaugen. Dies gilt nicht für Gasfeuerstätten, deren Abgase in Lüftungsanlagen mit Ventilatoren eingeleitet werden. Im übrigen können Ausnahmen von Satz 1 gestattet werden, wenn ein gefahrloser Betrieb gesichert ist. Die Sätze 1 bis 3 sind nicht anzuwenden in den Fällen, in denen nach § 39 Abs. 4 Sätze 4 und 5 BauO ein Anschluß an eine Abgasanlage nicht erforderlich und auch nicht vorhanden ist.
 
@@ -188,3 +234,5 @@ Rohrleitungen in Gebäuden einschließlich der Formstücke und Armaturen sowie d
 Diese Anordnung tritt am 1. März 1991 in Kraft. § 7 Abs. 3 tritt am Tage nach der Veröffentlichung im Gesetzblatt in Kraft.
 
 ### Schlußformel
+
+Der Minister für Bauwesen, Städtebau und Wohnungswirtschaft

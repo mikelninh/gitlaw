@@ -38,6 +38,8 @@ Schiffseigner im Sinne dieses Gesetzes ist der Eigentümer eines zur Schiffahrt 
 
 3. sonstige Vermögensschäden wegen der Verletzung nichtvertraglicher Rechte.
 
+Ansprüche wegen Sachschäden sind ferner Ansprüche einer anderen Person als des Schuldners wegen Maßnahmen zur Abwendung oder Verringerung von Personen- oder Sachschäden, für die der Schuldner seine Haftung nach den Absätzen 1, 2 und 3 Satz 1 beschränken kann.
+
 (4) Ansprüche aus Wrackbeseitigung sind solche auf Erstattung der Kosten für die Hebung, Beseitigung, Vernichtung oder Unschädlichmachung eines gesunkenen, havarierten, festgefahrenen oder verlassenen Schiffes samt allem, was sich an Bord befindet oder befunden hat, sowie für die Beseitigung, Vernichtung oder Unschädlichmachung der Ladung des Schiffes. Ansprüche aus Wrackbeseitigung sind ferner Ansprüche einer anderen Person als des Schuldners wegen Maßnahmen zur Abwendung oder Verringerung der in Satz 1 genannten Kosten, für die der Schuldner seine Haftung beschränken kann.
 
 (5) Als Schiff im Sinne dieser Vorschrift sind auch Kleinfahrzeuge anzusehen.
@@ -161,6 +163,8 @@ Für die Gesamtheit der aus demselben Ereignis entstandenen Ansprüche aus Wrack
 1. auf Grund eines Personenbeförderungsvertrages oder
 
 2. mit Zustimmung des Beförderers in Begleitung eines auf Grund eines Güterbeförderungsvertrages mit dem Schiff beförderten Fahrzeugs oder lebenden Tieres
+
+mit dem Schiff befördert worden sind (Reisende), gilt ein gesonderter Haftungshöchstbetrag. Dieser steht ausschließlich zur Befriedigung von Ansprüchen der Reisenden zur Verfügung.
 
 (2) Der Haftungshöchstbetrag für Ansprüche wegen Personenschäden von Reisenden nach Absatz 1 beträgt 112 600 Rechnungseinheiten, multipliziert mit der Anzahl der Reisenden, die das Schiff nach dem Schiffszeugnis befördern darf. Ist die Anzahl der Reisenden, die befördert werden dürfen, nicht vorgegeben, so bestimmt sich der Haftungshöchstbetrag nach der Anzahl der Reisenden, die das Schiff im Zeitpunkt des haftungsbegründenden Ereignisses tatsächlich befördert hat. Der Haftungshöchstbetrag beträgt jedoch mindestens 2,252 Millionen Rechnungseinheiten.
 
@@ -350,8 +354,7 @@ Auf das Frachtgeschäft zur Beförderung von Gütern auf Binnengewässern finden
 
 ### (XXXX) §§ 28 bis 76 — (weggefallen)
 
-## Fünfter Abschnitt: Beförderung von Reisenden und ihrem
-Gepäck
+## Fünfter Abschnitt: Beförderung von Reisenden und ihrem Gepäck
 
 ### § 77
 
@@ -563,6 +566,14 @@ In bürgerlichen Rechtsstreitigkeiten, in welchen durch Klage oder Widerklage ei
 
 (weggefallen)
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel III Sachgebiet D Abschnitt III
+### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel III Sachgebiet D Abschnitt III (BGBl. II 1990, 889, 960) - Maßgaben für das beigetretene Gebiet (Art. 3 EinigVtr) -
 
-4. Binnenschiffahrtsgesetz in der im Bundesgesetzblatt Teil III, Gliederungsnummer 4103-1, veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 2 des Gesetzes vom 25. Juli 1986 (BGBl. I S. 1120), mit folgender Maßgabe: Durch den gesamtdeutschen Gesetzgeber sollte für die gewerbliche Binnenschiffahrt bereits vor dem völkerrechtlichen Inkrafttreten des Straßburger Übereinkommens vom 4. November 1988 über die Beschränkung der Haftung in der Binnenschiffahrt (CLNI) die summenmäßige Haftungsbeschränkung eingeführt werden.
+Abschnitt III Bundesrecht tritt in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft: ...
+
+4. Binnenschiffahrtsgesetz in der im Bundesgesetzblatt Teil III, Gliederungsnummer 4103-1, veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 2 des Gesetzes vom 25. Juli 1986 (BGBl. I S. 1120),
+
+mit folgender Maßgabe:
+
+Durch den gesamtdeutschen Gesetzgeber sollte für die gewerbliche Binnenschiffahrt bereits vor dem völkerrechtlichen Inkrafttreten des Straßburger Übereinkommens vom 4. November 1988 über die Beschränkung der Haftung in der Binnenschiffahrt (CLNI) die summenmäßige Haftungsbeschränkung eingeführt werden.
+
+...

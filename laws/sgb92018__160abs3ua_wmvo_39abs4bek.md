@@ -7,7 +7,15 @@
 
 ### (XXXX)
 
-1. Gemäß § 160 Absatz 3 SGB IX erhöhen sich die monatlichen Sätze der Ausgleichsabgabe (§ 160 Absatz 2 SGB IX) ab dem 1. Januar 2021 wie folgt: bisheriger Satzneuer Satz125 Euro140 Euro220 Euro245 Euro320 Euro360 EuroDie neuen Sätze gelten für Arbeitsplätze, die ab dem 1. Januar 2021 unbesetzt sind. Sie sind erstmals zum 31. März 2022 zu zahlen, wenn die Ausgleichsabgabe für das Jahr 2021 fällig wird.
+1. Gemäß § 160 Absatz 3 SGB IX erhöhen sich die monatlichen Sätze der Ausgleichsabgabe (§ 160 Absatz 2 SGB IX) ab dem 1. Januar 2021 wie folgt:
+
+| bisheriger Satz | neuer Satz |
+| --- | --- |
+| 125 Euro | 140 Euro |
+| 220 Euro | 245 Euro |
+| 320 Euro | 360 Euro |
+
+Die neuen Sätze gelten für Arbeitsplätze, die ab dem 1. Januar 2021 unbesetzt sind. Sie sind erstmals zum 31. März 2022 zu zahlen, wenn die Ausgleichsabgabe für das Jahr 2021 fällig wird.
 
 2. Gemäß § 228 Absatz 2 Satz 2 in Verbindung mit § 160 Absatz 3 SGB IX beträgt die Eigenbeteiligung für die unentgeltliche Beförderung schwerbehinderter Menschen ab dem 1. Januar 2021 91 Euro für ein Jahr oder 46 Euro für ein halbes Jahr.
 
@@ -16,3 +24,5 @@
 4. Gemäß § 39 Absatz 4 Satz 1 der Werkstätten-Mitwirkungsverordnung in Verbindung mit § 160 Absatz 3 SGB IX beträgt der Überweisungsbetrag an die Interessenvertretung der Werkstatträte auf Bundesebene an dem 1. Januar 2021 1,81 Euro.
 
 ### Schlussformel
+
+Bundesministerium für Arbeit und Soziales

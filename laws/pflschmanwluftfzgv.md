@@ -51,6 +51,8 @@
 
 5. die besonderen Risikominderungsmaßnahmen zum Schutz der Gesundheit von Mensch und Tier sowie zum Schutz des Naturhaushaltes, einschließlich Maßnahmen zur rechtzeitigen Information von Anrainern und anderen Personen, die sich in unmittelbarer Nähe der Anwendungsflächen aufhalten können.
 
+Die Genehmigung ist zu befristen.
+
 (2) Eine Genehmigung darf nicht erteilt werden für ein Pflanzenschutzmittel, dessen Zulassung ruht.
 
 (3) Auflagen im Sinne des § 18 Absatz 2 Satz 3 sind insbesondere die Pflicht zur Information der zuständigen Behörde über den Anwendungszeitpunkt und über Anhaltspunkte, die auf eine Gefahr für Mensch, Tier oder Naturhaushalt schließen lassen, sowie der Vorbehalt der nachträglichen Aufnahme, Änderung oder Ergänzung von Auflagen.

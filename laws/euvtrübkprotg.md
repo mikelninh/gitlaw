@@ -14,6 +14,8 @@ Den folgenden in Brüssel am 19. Dezember 1988 von der Bundesrepublik Deutschlan
 
 2. dem Zweiten Protokoll zur Übertragung bestimmter Zuständigkeiten für die Auslegung des am 19. Juni 1980 in Rom zur Unterzeichnung aufgelegten Übereinkommens über das auf vertragliche Schuldverhältnisse anzuwendende Recht auf den Gerichtshof der Europäischen Gemeinschaften (im folgenden: Zweites Protokoll).
 
+Die Protokolle werden nachstehend veröffentlicht.
+
 ### Art 2
 
 (1) In dem Vorlagebeschluß an den Gerichtshof zur Vorabentscheidung ist die zu klärende Auslegungsfrage darzulegen und

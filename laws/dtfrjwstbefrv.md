@@ -1,5 +1,4 @@
-# Verordnung über die Gewährung von Steuerbefreiungen an das
-Deutsch-Französische Jugendwerk
+# Verordnung über die Gewährung von Steuerbefreiungen an das Deutsch-Französische Jugendwerk
 
 **Abkürzung:** DtFrJWStBefrV
 **Ausfertigungsdatum:** 1983-06-21

@@ -2,7 +2,7 @@
 
 **Abkürzung:** KfzMechaAusbErprobV
 **Ausfertigungsdatum:** 2003-07-09
-**Stand:** Die V tritt mit Ausnahme von § 3 Abs. 2 am 31.7.2007 außer Kraft
+**Hinweis:** Die V tritt mit Ausnahme von § 3 Abs. 2 am 31.7.2007 außer Kraft
 
 ---
 

@@ -1,5 +1,4 @@
-# Verordnung über die einmalige Unfallentschädigung nach § 43 Abs. 3 des
-Beamtenversorgungsgesetzes
+# Verordnung über die einmalige Unfallentschädigung nach § 43 Abs. 3 des Beamtenversorgungsgesetzes
 
 **Abkürzung:** BeamtVG§43Abs3V
 **Ausfertigungsdatum:** 1977-06-24
@@ -19,7 +18,11 @@ Auf Grund des § 43 Abs. 3 Satz 2 und 3 des Beamtenversorgungsgesetzes vom 24. A
 
 (3) Zum Flugdienst gehören auch
 
-1. bei Luftfahrzeugen mit Strahl- oder Turbinenantrieba)das Rollen, Schweben oder Anschwimmen von der Park- zur Startposition und das Rollen, Schweben oder Abschwimmen nach dem Verlassen der Start- und Landebahn oder des Landepunktes zur Parkposition, b)der Betrieb im Stand vom Anlassen des Triebwerkes bis zum Stillstand des Triebwerkes sowie die Bewegung bei laufendem Triebwerk zum Zwecke von Funktionsprüfungen oder Positionswechsel, das Rollen, Schweben oder Anschwimmen von der Park- zur Startposition und das Rollen, Schweben oder Abschwimmen nach dem Verlassen der Start- und Landebahn oder des Landepunktes zur Parkposition, der Betrieb im Stand vom Anlassen des Triebwerkes bis zum Stillstand des Triebwerkes sowie die Bewegung bei laufendem Triebwerk zum Zwecke von Funktionsprüfungen oder Positionswechsel,
+1. bei Luftfahrzeugen mit Strahl- oder Turbinenantrieb
+
+a) das Rollen, Schweben oder Anschwimmen von der Park- zur Startposition und das Rollen, Schweben oder Abschwimmen nach dem Verlassen der Start- und Landebahn oder des Landepunktes zur Parkposition,
+
+b) der Betrieb im Stand vom Anlassen des Triebwerkes bis zum Stillstand des Triebwerkes sowie die Bewegung bei laufendem Triebwerk zum Zwecke von Funktionsprüfungen oder Positionswechsel,
 
 2. bei Starrflüglern mit Kolbentriebwerk das Rollen auf nicht ordnungsgemäß ausgebauter und befestigter Oberfläche, die nicht durch Angehörige des Flugbetriebspersonals oder durch einen Luftfahrzeugführer vorher erkundet ist,
 
@@ -42,6 +45,8 @@ Auf Grund des § 43 Abs. 3 Satz 2 und 3 des Beamtenversorgungsgesetzes vom 24. A
 5. einen besonders gefährlichen Auftrag (§ 3 Abs. 1) durchführen,
 
 6. zur Besatzung eines Luftfahrzeuges gehören, das sich in einem besonders gefährlichen Flug- oder Betriebszustand (§ 3 Abs. 3) befindet,
+
+sind Angehörige des besonders gefährdeten fliegenden Personals.
 
 (2) Für Beamte, die auf Grund eines dienstlich erteilten Auftrages in einem Luftfahrzeug des Bundes, eines Landes oder der verbündeten Streitkräfte mitfliegen, gilt Absatz 1 sinngemäß.
 
@@ -101,6 +106,8 @@ Auf Grund des § 43 Abs. 3 Satz 2 und 3 des Beamtenversorgungsgesetzes vom 24. A
 
 4. Ausbildungspersonal für die Fels- und Eisausbildung sind,
 
+sind während der Dienstverrichtung nach Absatz 2 Beamte im Bergrettungsdienst.
+
 (2) Bergrettungsdienst ist jede Dienstverrichtung, die beim Einsatz oder bei der Ausbildung zur Bergnothilfe ausgeübt wird, und zwar im Felsklettern ab Schwierigkeitsgrad III, im Eisgehen ab Schwierigkeitsgrad II oder unter sonstigen Bedingungen, mit denen eine besondere Lebensgefahr verbunden ist. Ausbildung sind auch alle Dienstverrichtungen im Sinne des Satzes 1, die notwendig sind, um den Beamten für die Bergnothilfe in Übung zu halten.
 
 ### § 6 — Munitionsuntersuchungspersonal
@@ -111,15 +118,13 @@ Auf Grund des § 43 Abs. 3 Satz 2 und 3 des Beamtenversorgungsgesetzes vom 24. A
 
 (3) Dienstlicher Umgang mit Munition ist das dienstlich angeordnete Untersuchen (Prüfen und Feststellen des Zustandes) von Munition, deren Zustand zweifelhaft oder deren Herkunft unbekannt ist. Dazu gehören alle Dienstverrichtungen, die mit der Untersuchung im Zusammenhang stehen, insbesondere das Suchen, Markieren, Freilegen, Befördern, Zerlegen und Vernichten sowie das Entfernen, Auswechseln und Hinzufügen von Teilen.
 
-### § 7 — Angehörige von Verbänden für besondere polizeiliche
-Einsätze
+### § 7 — Angehörige von Verbänden für besondere polizeiliche Einsätze
 
 (1) Polizeivollzugsbeamte, die in den zur Bekämpfung schwerer Gewaltkriminalität gebildeten Verbänden der Bundespolizei und entsprechenden Polizeiverbänden der Länder dienstlich eingesetzt oder ausgebildet werden, sind Angehörige von Verbänden für besondere polizeiliche Einsätze. Entsprechendes gilt für andere Beamte, die gemeinsam mit den in Satz 1 bezeichneten Beamten oder wie diese besonders zur Bekämpfung schwerer Gewaltkriminalität eingesetzt oder ausgebildet werden.
 
 (2) Besonders gefährlich ist eine Diensthandlung, die beim besonderen polizeilichen Einsatz zur Bekämpfung schwerer Gewaltkriminalität oder in einer Sonderausbildung dazu vorgenommen wird und nach der Art des Einsatzes oder der Sonderausbildung über die im Polizeidienst übliche Gefährdung hinausgeht.
 
-### § 8 — Einsatz beim Ein- oder Aushängen von Außenlasten bei einem
-Drehflügelflugzeug
+### § 8 — Einsatz beim Ein- oder Aushängen von Außenlasten bei einem Drehflügelflugzeug
 
 Beamte, die unter einem schwebenden Drehflügelflugzeug Außenlasten an diesem Flugzeug ein- oder aushängen oder die Verbindung einer Steuerleitung zwischen Flugzeug und Außenlast herstellen oder lösen, befinden sich im Einsatz im Sinne des § 43 Abs. 3 Satz 1 Nr. 6 des Beamtenversorgungsgesetzes. Der Einsatz umfaßt auch die Ausbildung und Erprobung.
 

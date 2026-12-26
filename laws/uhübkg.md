@@ -1,5 +1,4 @@
-# Gesetz zu dem Übereinkommen vom 24. Oktober 1956 über das auf
-Unterhaltsverpflichtungen gegenüber Kindern anzuwendende Recht
+# Gesetz zu dem Übereinkommen vom 24. Oktober 1956 über das auf Unterhaltsverpflichtungen gegenüber Kindern anzuwendende Recht
 
 **Abkürzung:** UhÜbkG
 **Ausfertigungsdatum:** 1961-07-18

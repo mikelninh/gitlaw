@@ -28,11 +28,25 @@
 
 3. soweit sie zugelassene Krankenhäuser sind.
 
+Satz 3 Nummer 1 ist nicht anzuwenden auf Entnahmestellen von Letztverbrauchern,
+
+1. die das Erdgas weit überwiegend im Zusammenhang mit der Vermietung von Wohnraum oder als Wohnungseigentümergemeinschaft im Sinne des Wohnungseigentumsgesetzes beziehen,
+
+2. die zugelassene Pflege-, Vorsorge- oder Rehabilitationseinrichtungen sowie Kindertagesstätten und andere Einrichtungen der Kinder- und Jugendhilfe sind, die im Aufgabenbereich des Sozialgesetzbuchs soziale Leistungen erbringen,
+
+3. die staatliche, staatlich anerkannte oder gemeinnützige Einrichtungen des Bildungs-, Wissenschafts- und Forschungsbereichs oder Bildungseinrichtungen der Selbstverwaltung der Wirtschaft in der Rechtsform von Körperschaften des öffentlichen Rechts oder als eingetragener Verein organisiert sind oder
+
+4. die Einrichtungen der medizinischen Rehabilitation, Einrichtungen der beruflichen Rehabilitation, Werkstätten für Menschen mit Behinderungen, anderer Leistungsanbieter oder Leistungserbringer der Eingliederungshilfe nach Teil 2 des Neunten Buches Sozialgesetzbuch sind.
+
+Letztverbraucher, die im Wege einer registrierenden Leistungsmessung beliefert werden und deren Entnahmestellen nicht nach Satz 3 in Verbindung mit Satz 4 ausgenommen sind, müssen dem Erdgaslieferanten zur Klärung ihrer Berechtigung spätestens bis zum 31. Dezember 2022 in Textform mitteilen, dass die Voraussetzungen hierfür vorliegen.
+
 (2) Der Entlastungsbetrag nach Absatz 1 Satz 1 entspricht der Summe aus
 
 1. dem arbeitsbezogenen Preiselement nach den Sätzen 2 bis 5 und
 
 2. allen anderen Preiselementen, soweit diese nach dem Erdgasliefervertrag anteilig für den Monat Dezember 2022 anfallen.
+
+Das arbeitsbezogene Preiselement nach Satz 1 Nummer 1 ergibt sich bei Letztverbrauchern, die über ein Standardlastprofil beliefert werden, aus der Multiplikation von einem Zwölftel des Jahresverbrauchs, den der Erdgaslieferant für die Entnahmestelle im Monat September 2022 prognostiziert hat, mit dem Arbeitspreis in Cent pro Kilowattstunde, der zum Stichtag 1. Dezember für den Monat Dezember 2022 im jeweiligen Lieferverhältnis vereinbart ist. Verfügt der Erdgaslieferant nicht über die in Satz 2 genannte Verbrauchsprognose, hat er ersatzweise ein Zwölftel des am 30. September 2022 nach § 24 Absatz 1 und 4 der Gasnetzzugangsverordnung geltenden und dem Erdgaslieferanten mitgeteilten prognostizierten Jahresverbrauchs der Entnahmestelle anzusetzen. Bei Letztverbrauchern, die im Wege einer registrierenden Leistungsmessung beliefert werden, hat der Erdgaslieferant für die Ermittlung des Verbrauchs, der in die Kalkulation des arbeitsbezogenen Preiselements nach Satz 1 Nummer 1 einfließt, abzustellen auf ein Zwölftel der vom Messstellenbetreiber gemessenen Netzentnahme der Monate November 2021 bis einschließlich Oktober 2022. Bei Letztverbrauchern im Sinne des Satzes 4, über deren Entnahmestelle nach dem 1. November 2021 erstmalig leitungsgebundenes Erdgas bezogen wurde, ist ein Zwölftel eines typischen Jahresverbrauchs bei der Ermittlung des arbeitsbezogenen Preiselements zugrunde zu legen.
 
 (3) Der nach Absatz 2 durch den Erdgaslieferanten ermittelte einmalige Entlastungsbetrag ist, sofern § 3 keine andere Regelung trifft, zugunsten des Letztverbrauchers spätestens mit der ersten Rechnung des Erdgaslieferanten nach den §§ 40 bis 40c des Energiewirtschaftsgesetzes zu verrechnen, deren Abrechnungszeitraum den Monat Dezember 2022 umfasst. Der Entlastungsbetrag ist von dem Erdgaslieferanten auf dieser Rechnung entsprechend § 40 Absatz 3 des Energiewirtschaftsgesetzes als Kostenentlastung gesondert auszuweisen.
 
@@ -56,7 +70,7 @@
 
 ### § 4 — Verpflichtung des Wärmeversorgungsunternehmens gegenüber seinen Kunden
 
-(1) Wärmeversorgungsunternehmen sind verpflichtet, ihren Kunden für deren im Dezember 2022 zu leistende Zahlungen für Wärmelieferungen in der Bundesrepublik Deutschland eine finanzielle Kompensation nach Maßgabe des Absatzes 3 bis spätestens zum 31. Dezember 2022 zu leisten. Das Wärmeversorgungsunternehmen ist berechtigt, bei der Leistung der finanziellen Kompensation zwischen dem Verzicht auf eine im Dezember fällige Voraus- oder Abschlagszahlung des Kunden, einer Zahlung an den Kunden oder einer Kombination aus beiden Elementen zu wählen. Die Verpflichtung nach Satz 1 gilt nicht gegenüber Kunden, deren Jahresverbrauch je Entnahmestelle
+(1) Wärmeversorgungsunternehmen sind verpflichtet, ihren Kunden für deren im Dezember 2022 zu leistende Zahlungen für Wärmelieferungen in der Bundesrepublik Deutschland eine finanzielle Kompensation nach Maßgabe des Absatzes 3 bis spätestens zum 31. Dezember 2022 zu leisten. Das Wärmeversorgungsunternehmen ist berechtigt, bei der Leistung der finanziellen Kompensation zwischen dem Verzicht auf eine im Dezember fällige Voraus- oder Abschlagszahlung des Kunden, einer Zahlung an den Kunden oder einer Kombination aus beiden Elementen zu wählen. Die Verpflichtung nach Satz 1 gilt nicht gegenüber Kunden, deren Jahresverbrauch je Entnahmestelle 1 500 000 Kilowattstunden übersteigt sowie gegenüber zugelassen Krankenhäusern, es sei denn,
 
 1. der Kunde bezieht die Wärme im Zusammenhang mit der Vermietung von Wohnraum oder als Wohnungseigentümergesellschaft im Sinne des Wohnungseigentumsgesetzes,
 
@@ -65,6 +79,8 @@
 3. es handelt sich um die Entnahmestelle einer staatlichen, staatlich anerkannten oder gemeinnützigen Einrichtung des Bildungs-, Wissenschafts- und Forschungsbereichs oder Bildungseinrichtungen der Selbstverwaltung der Wirtschaft in der Rechtsform von Körperschaften des öffentlichen Rechts oder als eingetragener Verein,
 
 4. es handelt sich um Einrichtungen der medizinischen Rehabilitation, Einrichtungen der beruflichen Rehabilitation, Werkstätten für Menschen mit Behinderungen, anderer Leistungsanbieter oder Leistungserbringer der Eingliederungshilfe nach Teil 2 des Neunten Buches Sozialgesetzbuch sind.
+
+Eine Aufrechnung mit offenen Forderungen gegen ihre Kunden ist den Wärmeversorgungsunternehmen nicht gestattet.
 
 (2) Mit der nächsten, den Monat Dezember 2022 erfassenden Abrechnung hat das Wärmeversorgungsunternehmen die nach § 6 erfolgte Erstattung der Bundesrepublik Deutschland gesondert auszuweisen.
 
@@ -86,6 +102,8 @@
 
 2. der Mieter, für den in diesem Zeitraum eine Vorauszahlung von Betriebskosten für leitungsgebundenes Erdgas erstmalig vereinbart wurde, in Höhe eines Betrags von 25 Prozent seiner Betriebskostenvorauszahlung für den Monat Dezember 2022.
 
+Die Informationspflicht des Vermieters nach Absatz 2 umfasst auch die Pflicht, auf eine mögliche Befreiung nach Satz 1 hinzuweisen.
+
 (5) Die Absätze 1 und 2 Satz 1 und 2 sind auf Pachtverhältnisse entsprechend anwendbar.
 
 ### § 6 — Erstattungsanspruch der Lieferanten
@@ -105,6 +123,8 @@ Erdgaslieferanten haben in Höhe der Entlastungsbeträge nach § 2 Absatz 2 Satz
 1. die Höhe der beantragten Vorauszahlung,
 
 2. die IBAN eines auf den Namen des Erdgaslieferanten lautenden Zahlungskontos bei einem Kreditinstitut mit Sitz oder Niederlassung in Deutschland.
+
+Dem Vorauszahlungsantrag ist der Ergebnisbericht nach Absatz 4 Satz 3 beizufügen.
 
 (3) Die Auszahlung soll zum 1. Dezember 2022, spätestens jedoch zwei Wochen nach Eingang des vollständigen Vorauszahlungsantrags bei der Kreditanstalt für Wiederaufbau erfolgen, sofern der Ergebnisbericht nach Absatz 4 Satz 3 das Vorliegen der Voraussetzungen bestätigt. Im Einzelfall kann die Kreditanstalt für Wiederaufbau vor Auszahlung von den Erdgaslieferanten die Abgabe darüberhinausgehender Compliance-relevanter Bestätigungen verlangen, insbesondere zur Einhaltung sanktionsrechtlicher Vorgaben. Diese Zahlungen sind von § 70 Satz 1 und 2 der Bundeshaushaltsordnung ausgenommen. Die Auszahlung erfolgt mit schuldbefreiender Wirkung für den Bund an das in Absatz 2 Satz 1 Nummer 2 bezeichnete Kreditinstitut oder dessen Zentralinstitut durch die Kreditanstalt für Wiederaufbau. Ergibt sich aus einer Änderung eines Vorauszahlungsantrags eine Überzahlung, hat der Erdgaslieferant den Betrag innerhalb eines Monats nach Aufforderung durch den Beauftragten auf das im Rückforderungsschreiben ausgewiesene Konto zurückzuzahlen.
 
@@ -135,6 +155,8 @@ Erdgaslieferanten haben in Höhe der Entlastungsbeträge nach § 2 Absatz 2 Satz
 1. die Höhe der beantragten Erstattung,
 
 2. die IBAN eines auf den Namen des Wärmeversorgungsunternehmens lautenden Zahlungskontos bei einem Kreditinstitut mit Sitz oder Niederlassung in Deutschland.
+
+Dem Auszahlungsantrag ist der Ergebnisbericht nach Absatz 4 Satz 4 beizufügen.
 
 (3) Die Auszahlung soll zum 1. Dezember 2022, spätestens jedoch zwei Wochen nach Eingang des vollständigen Antrags bei der Kreditanstalt für Wiederaufbau erfolgen, sofern der Ergebnisbericht nach Absatz 4 Satz 3 das Vorliegen der Voraussetzungen bestätigt. Im Einzelfall kann die Kreditanstalt für Wiederaufbau vor Auszahlung von den Wärmeversorgungsunternehmen die Abgabe darüberhinausgehender Compliance-relevanter Bestätigungen verlangen, insbesondere zur Einhaltung sanktionsrechtlicher Vorgaben. Diese Zahlungen sind von § 70 Satz 1 und 2 der Bundeshaushaltsordnung ausgenommen. Die Auszahlung erfolgt mit schuldbefreiender Wirkung für den Bund an das in Absatz 2 Satz 1 Nummer 2 bezeichnete Kreditinstitut oder dessen Zentralinstitut durch die Kreditanstalt für Wiederaufbau. Ergibt sich aus einer Änderung eines Auszahlungsantrags eine Überzahlung, hat das Wärmeversorgungsunternehmen den Betrag innerhalb eines Monats nach Aufforderung durch den Beauftragten auf das im Rückforderungsschreiben ausgewiesene Konto zurückzuzahlen.
 
@@ -184,11 +206,17 @@ Erdgaslieferanten haben in Höhe der Entlastungsbeträge nach § 2 Absatz 2 Satz
 
 Unpfändbar sind:
 
-1. Ansprüche der Letztverbraucher a)auf Gutschrift des einmaligen Entlastungsbetrages nach § 2 undb)auf die vorläufige Leistung auf diesen Entlastungsanspruch nach § 3, auf Gutschrift des einmaligen Entlastungsbetrages nach § 2 und auf die vorläufige Leistung auf diesen Entlastungsanspruch nach § 3,
+1. Ansprüche der Letztverbraucher
+
+a) auf Gutschrift des einmaligen Entlastungsbetrages nach § 2 und
+
+b) auf die vorläufige Leistung auf diesen Entlastungsanspruch nach § 3,
 
 2. Ansprüche der Kunden auf Kompensation nach § 4 sowie
 
 3. Ansprüche der Mieter und Wohnungseigentümer auf Weitergabe der Entlastung im Rahmen der Heizkostenabrechnung oder Jahresabrechnung nach § 5.
+
+Eine Saldierung durch Lieferanten, Wohnungseigentümergemeinschaften und Vermieter im Rahmen der jeweiligen Kostenabrechnungen mit den in Satz 1 Nummer 1 bis 3 genannten Ansprüchen ist zulässig.
 
 ### § 13 — Mitwirkung der Kreditinstitute
 

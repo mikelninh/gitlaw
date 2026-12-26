@@ -1,6 +1,4 @@
-# Gesetz über die Beendigung der Zahlungsmitteleigenschaft der auf
-Deutsche Mark lautenden Banknoten und der auf Deutsche Mark oder
-Deutsche Pfennig lautenden Bundesmünzen
+# Gesetz über die Beendigung der Zahlungsmitteleigenschaft der auf Deutsche Mark lautenden Banknoten und der auf Deutsche Mark oder Deutsche Pfennig lautenden Bundesmünzen
 
 **Abkürzung:** DMBeEndG
 **Ausfertigungsdatum:** 1999-12-16

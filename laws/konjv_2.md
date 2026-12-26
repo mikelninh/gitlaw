@@ -9,10 +9,7 @@
 
 Auf Grund des § 51 Abs. 2 des Einkommensteuergesetzes in der Fassung der Bekanntmachung vom 12. Dezember 1969 (Bundesgesetzbl. I S. 2265) verordnet die Bundesregierung mit Zustimmung des Bundestages und des Bundesrates:
 
-### § 1 — Vorübergehender Ausschluß der Absetzung für Abnutzung in
-fallenden Jahresbeträgen bei beweglichen Wirtschaftsgütern des
-Anlagevermögens und bei zum Anlagevermögen gehörenden Gebäuden
-mit Ausnahme der Wohngebäude
+### § 1 — Vorübergehender Ausschluß der Absetzung für Abnutzung in fallenden Jahresbeträgen bei beweglichen Wirtschaftsgütern des Anlagevermögens und bei zum Anlagevermögen gehörenden Gebäuden mit Ausnahme der Wohngebäude
 
 (1) Bei beweglichen Wirtschaftsgütern des Anlagevermögens, die vom Steuerpflichtigen nach dem 5. Juli 1970 und vor dem 1. Februar 1971 (Ausschlußzeitraum) angeschafft oder hergestellt worden sind, finden die Vorschriften des § 7 Abs. 2 des Einkommensteuergesetzes und des § 11a der Einkommensteuer-Durchführungsverordnung keine Anwendung. Satz 1 gilt nicht für bewegliche Wirtschaftsgüter des Anlagevermögens, die vom Steuerpflichtigen nachweislich vor dem Ausschlußzeitraum bestellt worden sind oder mit deren Herstellung der Steuerpflichtige vor diesem Zeitraum begonnen hat. Der Nachweis der Bestellung ist insbesondere durch eine Anzahlung vor dem Ausschlußzeitraum als erbracht anzusehen.
 

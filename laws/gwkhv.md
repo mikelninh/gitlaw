@@ -2,6 +2,7 @@
 
 **Abkürzung:** GWKHV
 **Ausfertigungsdatum:** 2024-04-25
+**Stand:** Geändert durch Art. 8 Abs. 9 G v. 23.7.2026 I Nr. 226
 
 ---
 
@@ -91,9 +92,31 @@ Bei der Durchführung dieser Verordnung unterliegt das Umweltbundesamt der Recht
 
 (1) Im Antrag auf Kontoeröffnung sind folgende Daten an das Umweltbundesamt zu übermitteln:
 
-1. wenn der Antragsteller eine natürliche Person ist, a)sein Vorname und sein Nachname,b)seine Wohnanschrift bestehend aus Straße, Hausnummer, Postleitzahl, Ort und Staat unter Angabe von Landkreis und Bundesland,c)seine Telefonnummer,d)seine E-Mail-Adresse unde)die Umsatzsteuer-Identifikationsnummer oder die Wirtschafts-Identifikationsnummer, soweit eine solche vergeben ist; sein Vorname und sein Nachname, seine Wohnanschrift bestehend aus Straße, Hausnummer, Postleitzahl, Ort und Staat unter Angabe von Landkreis und Bundesland, seine Telefonnummer, seine E-Mail-Adresse und die Umsatzsteuer-Identifikationsnummer oder die Wirtschafts-Identifikationsnummer, soweit eine solche vergeben ist;
+1. wenn der Antragsteller eine natürliche Person ist,
 
-2. wenn der Antragsteller eine juristische Person oder rechtsfähige Personengesellschaft ist, a)sein Name oder die Firma,b)sein Sitz,c)seine Telefonnummer,d)seine E-Mail-Adresse,e)die Angabe der gesetzlichen Vertreter und, sofern der Antragsteller im Handels-, Genossenschafts-, Partnerschafts- oder Vereinsregister oder in einem ähnlichen Register eingetragen ist, die Registernummer sowie die Angabe, bei welcher Stelle das Register geführt wird, undf)die Umsatzsteuer-Identifikationsnummer oder die Wirtschafts-Identifikationsnummer, soweit eine solche vergeben ist. sein Name oder die Firma, sein Sitz, seine Telefonnummer, seine E-Mail-Adresse, die Angabe der gesetzlichen Vertreter und, sofern der Antragsteller im Handels-, Genossenschafts-, Partnerschafts- oder Vereinsregister oder in einem ähnlichen Register eingetragen ist, die Registernummer sowie die Angabe, bei welcher Stelle das Register geführt wird, und die Umsatzsteuer-Identifikationsnummer oder die Wirtschafts-Identifikationsnummer, soweit eine solche vergeben ist.
+a) sein Vorname und sein Nachname,
+
+b) seine Wohnanschrift bestehend aus Straße, Hausnummer, Postleitzahl, Ort und Staat unter Angabe von Landkreis und Bundesland,
+
+c) seine Telefonnummer,
+
+d) seine E-Mail-Adresse und
+
+e) die Umsatzsteuer-Identifikationsnummer oder die Wirtschafts-Identifikationsnummer, soweit eine solche vergeben ist;
+
+2. wenn der Antragsteller eine juristische Person oder rechtsfähige Personengesellschaft ist,
+
+a) sein Name oder die Firma,
+
+b) sein Sitz,
+
+c) seine Telefonnummer,
+
+d) seine E-Mail-Adresse,
+
+e) die Angabe der gesetzlichen Vertreter und, sofern der Antragsteller im Handels-, Genossenschafts-, Partnerschafts- oder Vereinsregister oder in einem ähnlichen Register eingetragen ist, die Registernummer sowie die Angabe, bei welcher Stelle das Register geführt wird, und
+
+f) die Umsatzsteuer-Identifikationsnummer oder die Wirtschafts-Identifikationsnummer, soweit eine solche vergeben ist.
 
 (2) Ein Kontoinhaber kann einen Dienstleister beauftragen, ein bestehendes Konto zu führen.
 
@@ -125,9 +148,17 @@ Auf Antrag des Anlagenbetreibers registriert das Umweltbundesamt jede Anlage zur
 
 (2) Im Antrag auf Registrierung einer Anlage zur Erzeugung von Gas muss der Anlagenbetreiber dem Umweltbundesamt zusätzlich die folgenden Angaben übermitteln:
 
-1. bei einer Anlage mit Netzanschluss an ein Gasversorgungsnetz oder an ein Wasserstoffnetz a)die Nummer der Messeinrichtung oder der Messstelle am Netzverknüpfungspunkt sowieb)die Bezeichnung und den Ort der Zählpunkte, über die das in der Anlage erzeugte Gas bei der Einspeisung in das Gas- oder Wasserstoffnetz zähltechnisch erfasst wird; die Nummer der Messeinrichtung oder der Messstelle am Netzverknüpfungspunkt sowie die Bezeichnung und den Ort der Zählpunkte, über die das in der Anlage erzeugte Gas bei der Einspeisung in das Gas- oder Wasserstoffnetz zähltechnisch erfasst wird;
+1. bei einer Anlage mit Netzanschluss an ein Gasversorgungsnetz oder an ein Wasserstoffnetz
 
-2. bei einer Anlage ohne Netzanschluss an ein Gasversorgungsnetz oder an ein Wasserstoffnetz a)die Nummer der Messeinrichtung oder der Messstelle am Übergabepunkt sowieb)den Ort des Übergabepunkts, über den das in der Anlage erzeugte Gas beim Inverkehrbringen über ein nicht leitungsgebundenes Transportsystem zähltechnisch erfasst wird. die Nummer der Messeinrichtung oder der Messstelle am Übergabepunkt sowie den Ort des Übergabepunkts, über den das in der Anlage erzeugte Gas beim Inverkehrbringen über ein nicht leitungsgebundenes Transportsystem zähltechnisch erfasst wird.
+a) die Nummer der Messeinrichtung oder der Messstelle am Netzverknüpfungspunkt sowie
+
+b) die Bezeichnung und den Ort der Zählpunkte, über die das in der Anlage erzeugte Gas bei der Einspeisung in das Gas- oder Wasserstoffnetz zähltechnisch erfasst wird;
+
+2. bei einer Anlage ohne Netzanschluss an ein Gasversorgungsnetz oder an ein Wasserstoffnetz
+
+a) die Nummer der Messeinrichtung oder der Messstelle am Übergabepunkt sowie
+
+b) den Ort des Übergabepunkts, über den das in der Anlage erzeugte Gas beim Inverkehrbringen über ein nicht leitungsgebundenes Transportsystem zähltechnisch erfasst wird.
 
 (3) Im Antrag auf Registrierung einer Anlage zur Erzeugung thermischer Energie muss der Anlagenbetreiber zusätzlich zu den Angaben des Absatzes 1 die folgenden Angaben übermitteln:
 
@@ -141,9 +172,13 @@ Auf Antrag des Anlagenbetreibers registriert das Umweltbundesamt jede Anlage zur
 
 (1) Das Umweltbundesamt prüft die Plausibilität der übermittelten Daten und kann zu diesem Zwecke vom Anlagenbetreiber Erläuterungen zu den übermittelten Daten oder die Vorlage weiterer Unterlagen verlangen. Bei der Entscheidung über die Anforderung von Erläuterungen ist der Aufwand für Anlagen zur Erzeugung von Gas oder von thermischer Energie mit einer installierten Leistung von weniger als 50 Kilowatt zu berücksichtigen.
 
+(2) Bei begründeten Zweifeln kann das Umweltbundesamt im Einzelfall die Bestätigung der übermittelten Daten durch einen qualifizierten und unabhängigen Gutachter verlangen. Die Bestätigung der übermittelten Daten kann auch durch eine fachkundige interne Person des Anlagenbetreibers erfolgen, die als Energiemanagementbeauftragte nach DIN EN ISO 50001, Ausgabe Dezember 2018, oder als Umweltmanagementbeauftragte nach der Verordnung (EG) Nr. 1221/2009 des Europäischen Parlaments und des Rates vom 25. November 2009 über die freiwillige Teilnahme von Organisationen an einem Gemeinschaftssystem für Umweltmanagement und Umweltbetriebsprüfung und zur Aufhebung der Verordnung (EG) Nr. 761/2001, sowie der Beschlüsse der Kommission 2001/681/EG und 2006/193/EG (ABl. L 342 vom 22.12.2009, S. 1) in der jeweils geltenden Fassung zertifiziert ist.
+
 (3) Abweichend von Absatz 1 kann das Umweltbundesamt entscheiden, die Registrierung einer Anlage zur Erzeugung thermischer Energie erst nach Vorlage geeigneter Unterlagen vorzunehmen, durch die die Richtigkeit der übermittelten Daten bestätigt wird. Das Umweltbundesamt kann Anlagentypen bestimmen, bei denen die Richtigkeit der vorgelegten Dokumente durch einen Gutachter bestätigt werden muss oder die Bestätigung der Richtigkeit der übermittelten Daten durch eine fachkundige interne Person nach Absatz 2 Satz 2 ausreichend ist.
 
 (4) Die vom Umweltbundesamt angeforderten Erläuterungen und Unterlagen oder Bestätigungen nach den Absätzen 1 bis 3 sind unverzüglich nach der Anforderung zu übermitteln. Das Umweltbundesamt soll über die Registrierung der Anlage binnen eines Monats nach Eingang der vollständigen Antragsunterlagen entscheiden.
+
+Die Norm ist bei der Beuth Verlag GmbH, Berlin, erschienen und bei der Deutschen Nationalbibliothek archivmäßig gesichert niedergelegt.
 
 ### § 13 — Anlagenkennnummer
 
@@ -175,7 +210,13 @@ Das Umweltbundesamt vergibt nach der Registrierung eine Anlagenkennnummer für d
 
 2. die eingespeiste Energiemenge,
 
-3. die Angabe, ob für die Energieeinheit bereits a)ein Herkunftsnachweis für Gas oder ein Herkunftsnachweis für Wärme oder Kälte oder ein sonstiger Nachweis der Kennzeichnung ausgestellt wurde oderb)ein sonstiger Nachweis ausgestellt wurde, der der Kennzeichnung oder einem anderen Verfahren zum Ausweis einer Energielieferung im Inland oder Ausland dient,c)eine Erfassung in einem massenbilanzierten Verfahren erfolgt ist, ein Herkunftsnachweis für Gas oder ein Herkunftsnachweis für Wärme oder Kälte oder ein sonstiger Nachweis der Kennzeichnung ausgestellt wurde oder ein sonstiger Nachweis ausgestellt wurde, der der Kennzeichnung oder einem anderen Verfahren zum Ausweis einer Energielieferung im Inland oder Ausland dient, eine Erfassung in einem massenbilanzierten Verfahren erfolgt ist,
+3. die Angabe, ob für die Energieeinheit bereits
+
+a) ein Herkunftsnachweis für Gas oder ein Herkunftsnachweis für Wärme oder Kälte oder ein sonstiger Nachweis der Kennzeichnung ausgestellt wurde oder
+
+b) ein sonstiger Nachweis ausgestellt wurde, der der Kennzeichnung oder einem anderen Verfahren zum Ausweis einer Energielieferung im Inland oder Ausland dient,
+
+c) eine Erfassung in einem massenbilanzierten Verfahren erfolgt ist,
 
 4. die Herstellungsweise der Energie,
 
@@ -185,7 +226,13 @@ Das Umweltbundesamt vergibt nach der Registrierung eine Anlagenkennnummer für d
 
 7. die Angaben nach § 11 Absatz 1 und die von dem Umweltbundesamt vergebene Anlagenkennnummer sowie
 
-8. die Angabe, ob und in welcher Weise a)für die Anlage Investitionsbeihilfen geleistet wurden,b)für die Erzeugung von Energie aus der Anlage Betriebsbeihilfen geleistet wurden,c)die Erzeugung der Energieeinheit in sonstiger Weise gefördert wurde. für die Anlage Investitionsbeihilfen geleistet wurden, für die Erzeugung von Energie aus der Anlage Betriebsbeihilfen geleistet wurden, die Erzeugung der Energieeinheit in sonstiger Weise gefördert wurde.
+8. die Angabe, ob und in welcher Weise
+
+a) für die Anlage Investitionsbeihilfen geleistet wurden,
+
+b) für die Erzeugung von Energie aus der Anlage Betriebsbeihilfen geleistet wurden,
+
+c) die Erzeugung der Energieeinheit in sonstiger Weise gefördert wurde.
 
 (4) Bei einem Antrag auf Ausstellung eines Herkunftsnachweises für Gas sind zusätzlich zu den Angaben der Absätze 1 und 3 folgende Angaben zu übermitteln:
 
@@ -267,6 +314,8 @@ Das Umweltbundesamt vergibt nach der Registrierung eine Anlagenkennnummer für d
 
 2. Energie direkt ein- oder ausgeführt wird.
 
+Das Umweltbundesamt kann auf Antrag eines Kontoinhabers zusätzliche Angaben eines Herkunftsnachweises anerkennen.
+
 (3) Die Anerkennung nach Absatz 1 oder Absatz 2 kann verweigert werden, wenn begründete Zweifel an der Richtigkeit, der Zuverlässigkeit oder der Wahrhaftigkeit des ausländischen Herkunftsnachweises bestehen. Das Umweltbundesamt kann im Falle des Satzes 1 zusätzliche Erläuterungen oder die Vorlage weiterer Unterlagen verlangen.
 
 ### § 20 — Übertragung
@@ -319,6 +368,8 @@ Das Umweltbundesamt vergibt nach der Registrierung eine Anlagenkennnummer für d
 
 2. die Anforderungen an kohlenstoffarmes Gas nach § 2 Nummer 10 des Herkunftsnachweisregistergesetzes erfüllt.
 
+Das Umweltbundesamt stellt nach Satz 1 Nummer 2 einen Herkunftsnachweis für Gas für kohlenstoffarmen Wasserstoff in Form von blauem Wasserstoff nach § 3 Absatz 1 Nummer 4 des Wärmeplanungsgesetzes vom 20. Dezember 2023 (BGBl. 2023 I Nr. 394), orangem Wasserstoff nach § 3 Absatz 1 Nummer 8 des Wärmeplanungsgesetzes oder türkisem Wasserstoff nach § 3 Absatz 1 Nummer 12 des Wärmeplanungsgesetzes aus.
+
 (2) Sofern ein Herkunftsnachweis für Gas zur Vermarktung verwendet wird und für die dem vermarkteten Gas zugrunde liegende Anlage Investitionsbeihilfen oder sonstige Förderung für die Erzeugung des Gases nach Artikel 2 Nummer 5 der Richtlinie (EU) 2018/2001 geleistet werden, ist der Marktwert dieser Herkunftsnachweise bei der Berechnung der finanziellen Förderung zu berücksichtigen. Der Anlagenbetreiber muss die Absicht zur Vermarktung bei der für die Förderung zuständigen Stelle unverzüglich nach Antragstellung anzeigen.
 
 > (+++ § 23: Zur Anwendung vgl. § 14 Abs. 1 +++)
@@ -357,6 +408,8 @@ Das Umweltbundesamt stellt auf Antrag des Anlagenbetreibers einen Herkunftsnachw
 
 4. aus anderen Energiequellen erzeugt worden ist.
 
+Ein Herkunftsnachweis für Wärme oder Kälte kann abweichend von § 4 Absatz 2 des Herkunftsnachweisregistergesetzes für thermische Energie ausgestellt werden, die der Anlagenbetreiber selbst nutzt. Der Herkunftsnachweis für Wärme oder Kälte weist die Art der thermischen Energie aus.
+
 > (+++ § 28: Zur Anwendung vgl. § 14 Abs. 1 +++)
 
 ### § 29 — Ausstellung eines Herkunftsnachweises für Wärme oder Kälte für strombasierte thermische Energie
@@ -377,7 +430,13 @@ Ein Herkunftsnachweis für Wärme oder Kälte wird nach § 14 Absatz 1 und § 16
 
 (1) Ein Herkunftsnachweis für Wärme oder Kälte wird ausgestellt für
 
-1. thermische Energie aus oder auf Basis von Gas nach § 14 Absatz 1, die im Sinne des § 28 Satz 1 Nummer 1 aus oder auf Basis von erneuerbarer Energie erzeugt wurde, sofern für die Erzeugung der thermischen Energie a)Biogas verbraucht wurde,b)Gas verbraucht wurde und Herkunftsnachweise für Gas nach § 23 Absatz 1 Satz 1 Nummer 1 in entsprechendem Umfang entwertet wurden oderc)Gas verbraucht wurde und Massenbilanzierungsnachweise in entsprechendem Umfang vorgelegt wurden, Biogas verbraucht wurde, Gas verbraucht wurde und Herkunftsnachweise für Gas nach § 23 Absatz 1 Satz 1 Nummer 1 in entsprechendem Umfang entwertet wurden oder Gas verbraucht wurde und Massenbilanzierungsnachweise in entsprechendem Umfang vorgelegt wurden,
+1. thermische Energie aus oder auf Basis von Gas nach § 14 Absatz 1, die im Sinne des § 28 Satz 1 Nummer 1 aus oder auf Basis von erneuerbarer Energie erzeugt wurde, sofern für die Erzeugung der thermischen Energie
+
+a) Biogas verbraucht wurde,
+
+b) Gas verbraucht wurde und Herkunftsnachweise für Gas nach § 23 Absatz 1 Satz 1 Nummer 1 in entsprechendem Umfang entwertet wurden oder
+
+c) Gas verbraucht wurde und Massenbilanzierungsnachweise in entsprechendem Umfang vorgelegt wurden,
 
 2. die Menge an aus oder auf Basis von Gas erzeugter thermischer Energie im Sinne des § 28 Satz 1 Nummer 1, die abzüglich der Energiemenge des zur Erzeugung verbrauchten Gases aus Umgebungsenergie oder Geothermie erzeugt wurde,
 
@@ -417,9 +476,21 @@ Ein Herkunftsnachweis für Wärme oder Kälte enthält auf Antrag des Anlagenbet
 
 4. das Kennzeichnungssystem, nach dem eine Anlage oder ein Anlagenelement zertifiziert ist,
 
-5. für thermische Energie nach § 28 Satz 1 Nummer 2 aus unvermeidbarer Abwärme a)die Art der unvermeidbaren Abwärme,b)die Angabe, ob die unvermeidbare Abwärme aus erneuerbaren Energien stammt,c)den Nachweis über die Erfüllung der Voraussetzungen nach Artikel 2 Nummer 9 der Richtlinie (EU) 2018/2001, die Art der unvermeidbaren Abwärme, die Angabe, ob die unvermeidbare Abwärme aus erneuerbaren Energien stammt, den Nachweis über die Erfüllung der Voraussetzungen nach Artikel 2 Nummer 9 der Richtlinie (EU) 2018/2001,
+5. für thermische Energie nach § 28 Satz 1 Nummer 2 aus unvermeidbarer Abwärme
 
-6. für die thermische Energie, die in einer hocheffizienten Kraft-Wärme-Kopplungs-Anlage nach § 2 Nummer 8a des Kraft-Wärme-Kopplungsgesetzes vom 21. Dezember 2015 (BGBl. I S. 2498), das zuletzt durch Artikel 9 des Gesetzes vom 20. Dezember 2022 (BGBl. I S. 2512) geändert worden ist, erzeugt worden ist, a)die elektrische Leistung der Kraft-Wärme-Kopplungs-Anlage,b)den elektrischen Nutzungsgrad der Kraft-Wärme-Kopplungs-Anlage bezogen auf den Brennwert oder ersatzweise einen vergleichbaren Kennwert für die elektrische Effizienz der Anlage undc)den thermischen Nutzungsgrad der Anlage bezogen auf den Brennwert oder ersatzweise einen vergleichbaren Kennwert für die thermische Effizienz der Anlage. die elektrische Leistung der Kraft-Wärme-Kopplungs-Anlage, den elektrischen Nutzungsgrad der Kraft-Wärme-Kopplungs-Anlage bezogen auf den Brennwert oder ersatzweise einen vergleichbaren Kennwert für die elektrische Effizienz der Anlage und den thermischen Nutzungsgrad der Anlage bezogen auf den Brennwert oder ersatzweise einen vergleichbaren Kennwert für die thermische Effizienz der Anlage.
+a) die Art der unvermeidbaren Abwärme,
+
+b) die Angabe, ob die unvermeidbare Abwärme aus erneuerbaren Energien stammt,
+
+c) den Nachweis über die Erfüllung der Voraussetzungen nach Artikel 2 Nummer 9 der Richtlinie (EU) 2018/2001,
+
+6. für die thermische Energie, die in einer hocheffizienten Kraft-Wärme-Kopplungs-Anlage nach § 2 Nummer 8a des Kraft-Wärme-Kopplungsgesetzes vom 21. Dezember 2015 (BGBl. I S. 2498), das zuletzt durch Artikel 9 des Gesetzes vom 20. Dezember 2022 (BGBl. I S. 2512) geändert worden ist, erzeugt worden ist,
+
+a) die elektrische Leistung der Kraft-Wärme-Kopplungs-Anlage,
+
+b) den elektrischen Nutzungsgrad der Kraft-Wärme-Kopplungs-Anlage bezogen auf den Brennwert oder ersatzweise einen vergleichbaren Kennwert für die elektrische Effizienz der Anlage und
+
+c) den thermischen Nutzungsgrad der Anlage bezogen auf den Brennwert oder ersatzweise einen vergleichbaren Kennwert für die thermische Effizienz der Anlage.
 
 ### § 34 — Vermarktung thermischer Energie
 
@@ -452,6 +523,8 @@ Das Umweltbundesamt verarbeitet Daten, soweit diese erforderlich sind für
 3. den Vollzug dieser Verordnung durch das Umweltbundesamt oder
 
 4. energiestatistische Zwecke.
+
+Das Umweltbundesamt verarbeitet personenbezogene Daten, insbesondere die Daten nach § 9 Absatz 1, soweit diese für die Zwecke nach Satz 1 Nummer 1 bis 3 erforderlich sind.
 
 ### § 38 — Löschung von Daten
 
@@ -491,9 +564,11 @@ Das Umweltbundesamt löscht Daten, die nicht mehr erforderlich sind für
 
 8. das Bundesamt für Wirtschaft und Ausfuhrkontrolle im Rahmen der Durchführung seiner Aufgaben nach dem Kraft-Wärme-Kopplungsgesetz oder nach der Richtlinie für die Bundesförderung für effiziente Wärmenetze „BEW“ vom 1. August 2022 (Banz AT 18.08.2022 B1) erhoben und gespeichert hat.
 
+Das Umweltbundesamt kann Daten nach den Sätzen 3 und 4 mit dem Betreiber eines Registers oder einer Datenbank austauschen, soweit dies zur Gewährleistung der Sicherheit, der Richtigkeit oder der Zuverlässigkeit der Herkunftsnachweisregister nach § 3 erforderlich ist. Zu diesem Zwecke darf das Umweltbundesamt Daten aus einem Register oder einer Datenbank nach Satz 1 erheben, speichern und verwenden, soweit diesbezüglich eine Mitteilungspflicht eines Registerteilnehmers nach dieser Verordnung besteht. Das Umweltbundesamt darf Daten an den Betreiber eines Registers oder einer Datenbank nach Satz 1 übermitteln, soweit die Daten dem Umweltbundesamt und in dem Register oder der Datenbank nach Satz 1 vorliegen und diesbezüglich eine Mitteilungspflicht des Registerteilnehmers im Zusammenhang mit dem Betrieb des jeweiligen Registers oder der jeweiligen Datenbank nach Satz 1 besteht.
+
 (3) Soweit es zur Durchführung dieser Verordnung erforderlich ist, darf das Umweltbundesamt Daten aus dem Herkunftsnachweisregister für Gas oder dem Herkunftsnachweisregister für Wärme oder Kälte übermitteln an
 
-1. das Bundesministerium für Wirtschaft und Klimaschutz,
+1. das Bundesministerium für Wirtschaft und Energie,
 
 2. das Bundesministerium für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz,
 
@@ -515,7 +590,9 @@ Das Umweltbundesamt löscht Daten, die nicht mehr erforderlich sind für
 
 4. die abgerufenen Daten.
 
-(5) Das Umweltbundesamt richtet eine elektronische Schnittstelle ein, die es ermöglicht, Daten an die nach Landesrecht zuständigen Behörden zu übermitteln, soweit es für den Vollzug des Gebäudeenergiegesetzes vom 8. August 2020 (BGBl. I S. 1728), das durch Artikel 1 des Gesetzes vom 16. Oktober 2023 (BGBl. 2023 I Nr. 280) geändert worden ist, erforderlich ist. Absatz 4 Satz 2 bis 5 ist entsprechend anzuwenden.
+Die protokollierten Daten dürfen nur für Zwecke der Datenschutzkontrolle oder Datensicherung oder zur Sicherstellung eines ordnungsgemäßen Betriebs der Datenverarbeitungsanlage verwendet werden. Die protokollierten Daten sind durch geeignete Vorkehrungen gegen zweckfremde Verwendung und gegen sonstigen Missbrauch zu schützen. Die protokollierten Daten sind sechs Monate nach der Protokollierung zu löschen.
+
+(5) Das Umweltbundesamt richtet eine elektronische Schnittstelle ein, die es ermöglicht, Daten an die nach Landesrecht zuständigen Behörden zu übermitteln, soweit es für den Vollzug des Gebäudemodernisierungsgesetzes vom 8. August 2020 (BGBl. I S. 1728), das zuletzt durch Artikel 4 des Gesetzes vom 23. Juli 2026 (BGBl. 2026 I Nr. 226) geändert worden ist, in der jeweils geltenden Fassung erforderlich ist. Absatz 4 Satz 2 bis 5 ist entsprechend anzuwenden.
 
 > (+++ § 39 Abs. 4: Zur Anwendung vgl. § 11 Abs. 4 +++)
 
@@ -529,17 +606,43 @@ Das Umweltbundesamt wird ermächtigt, durch Rechtsverordnung im Einvernehmen mit
 
 2. das Verfahren zur Übermittlung von Daten, die zur Nachweisführung unabdingbar sind, durch Registerteilnehmer an das Umweltbundesamt, nähere Anforderungen an die Bestätigung dieser Daten und an die dazu befugte Person sowie die zur Datenübermittlung Verpflichteten, soweit dies jeweils zur Durchführung dieser Verordnung erforderlich ist,
 
-3. ergänzende Anforderungen an die Zulässigkeit der Nutzung vorhandener Digitalisierungs- und Messtechnik, insbesondere kaufmännisch validierter Daten im Rahmen der Handhabung von Energieaudits und Energiemanagementsystemen im Zusammenhang mit a)der Anlagenregistrierung sowieb)der Ausstellung eines Herkunftsnachweises für Gas oder eines Herkunftsnachweises für Wärme oder Kälte, der Anlagenregistrierung sowie der Ausstellung eines Herkunftsnachweises für Gas oder eines Herkunftsnachweises für Wärme oder Kälte,
+3. ergänzende Anforderungen an die Zulässigkeit der Nutzung vorhandener Digitalisierungs- und Messtechnik, insbesondere kaufmännisch validierter Daten im Rahmen der Handhabung von Energieaudits und Energiemanagementsystemen im Zusammenhang mit
+
+a) der Anlagenregistrierung sowie
+
+b) der Ausstellung eines Herkunftsnachweises für Gas oder eines Herkunftsnachweises für Wärme oder Kälte,
 
 4. die nähere Ausgestaltung der Herkunftsnachweisregister nach § 3,
 
-5. nähere Anforderungen an a)die Ausstellung, Übertragung, Entwertung und Verwendung von Herkunftsnachweisen für Gas oder von Herkunftsnachweisen für Wärme oder Kälte,b)die Anerkennung von Herkunftsnachweisen für Gas oder von Herkunftsnachweisen für Wärme oder Kälte,c)die Form des Herkunftsnachweises für Gas oder des Herkunftsnachweises für Wärme oder Kälte sowie die verwendeten Datenformate und Schnittstellen zu anderen informationstechnischen Systemen,d)die ausnahmsweise Ausstellung von Herkunftsnachweisen für Gas, die für strombasiertes Gas ausgestellt werden, oder von Herkunftsnachweisen für Wärme oder Kälte für strombasierte thermische Energie, ohne dass Herkunftsnachweise nach § 79 Absatz 1 Nummer 3 des Erneuerbare-Energien-Gesetzes entwertet wurden,e)zusätzliche Angaben in Herkunftsnachweisen für Gas oder Herkunftsnachweisen für Wärme oder Kälte, die auf Antrag aufgenommen werden können,f)die Ausstellung und Entwertung von Herkunftsnachweisen für Wärme oder Kälte, wenn die thermische Energie nicht an einen Kunden oder Endnutzer geliefert wird,g)die Verwendung von Herkunftsnachweisen für Wärme oder Kälte für die Kennzeichnung von Netzverlusten nach § 35 Absatz 1, die Ausstellung, Übertragung, Entwertung und Verwendung von Herkunftsnachweisen für Gas oder von Herkunftsnachweisen für Wärme oder Kälte, die Anerkennung von Herkunftsnachweisen für Gas oder von Herkunftsnachweisen für Wärme oder Kälte, die Form des Herkunftsnachweises für Gas oder des Herkunftsnachweises für Wärme oder Kälte sowie die verwendeten Datenformate und Schnittstellen zu anderen informationstechnischen Systemen, die ausnahmsweise Ausstellung von Herkunftsnachweisen für Gas, die für strombasiertes Gas ausgestellt werden, oder von Herkunftsnachweisen für Wärme oder Kälte für strombasierte thermische Energie, ohne dass Herkunftsnachweise nach § 79 Absatz 1 Nummer 3 des Erneuerbare-Energien-Gesetzes entwertet wurden, zusätzliche Angaben in Herkunftsnachweisen für Gas oder Herkunftsnachweisen für Wärme oder Kälte, die auf Antrag aufgenommen werden können, die Ausstellung und Entwertung von Herkunftsnachweisen für Wärme oder Kälte, wenn die thermische Energie nicht an einen Kunden oder Endnutzer geliefert wird, die Verwendung von Herkunftsnachweisen für Wärme oder Kälte für die Kennzeichnung von Netzverlusten nach § 35 Absatz 1,
+5. nähere Anforderungen an
+
+a) die Ausstellung, Übertragung, Entwertung und Verwendung von Herkunftsnachweisen für Gas oder von Herkunftsnachweisen für Wärme oder Kälte,
+
+b) die Anerkennung von Herkunftsnachweisen für Gas oder von Herkunftsnachweisen für Wärme oder Kälte,
+
+c) die Form des Herkunftsnachweises für Gas oder des Herkunftsnachweises für Wärme oder Kälte sowie die verwendeten Datenformate und Schnittstellen zu anderen informationstechnischen Systemen,
+
+d) die ausnahmsweise Ausstellung von Herkunftsnachweisen für Gas, die für strombasiertes Gas ausgestellt werden, oder von Herkunftsnachweisen für Wärme oder Kälte für strombasierte thermische Energie, ohne dass Herkunftsnachweise nach § 79 Absatz 1 Nummer 3 des Erneuerbare-Energien-Gesetzes entwertet wurden,
+
+e) zusätzliche Angaben in Herkunftsnachweisen für Gas oder Herkunftsnachweisen für Wärme oder Kälte, die auf Antrag aufgenommen werden können,
+
+f) die Ausstellung und Entwertung von Herkunftsnachweisen für Wärme oder Kälte, wenn die thermische Energie nicht an einen Kunden oder Endnutzer geliefert wird,
+
+g) die Verwendung von Herkunftsnachweisen für Wärme oder Kälte für die Kennzeichnung von Netzverlusten nach § 35 Absatz 1,
 
 6. nähere Vorgaben zum Verfahren für die Ausstellung, Anerkennung, Übertragung und Entwertung von Herkunftsnachweisen für Gas oder Herkunftsnachweisen für Wärme oder Kälte, ohne jedoch zusätzliche materielle Entscheidungskriterien, die über die §§ 7 bis 39 dieser Verordnung hinausgehen oder von diesen abweichen, neu zu definieren,
 
-7. vereinfachte Vorgaben für die Ausstellung von Herkunftsnachweisen vorzusehen, wenn sonst ein unverhältnismäßiger Verfahrensaufwand entstünde für den Betreiber einer a)Anlage zur Erzeugung von Gas mit einer installierten Leistung von weniger als 50 Kilowatt,b)Anlage zur Erzeugung von Wärme oder Kälte mit einer installierten thermischen Leistung von weniger als 50 Kilowatt, Anlage zur Erzeugung von Gas mit einer installierten Leistung von weniger als 50 Kilowatt, Anlage zur Erzeugung von Wärme oder Kälte mit einer installierten thermischen Leistung von weniger als 50 Kilowatt,
+7. vereinfachte Vorgaben für die Ausstellung von Herkunftsnachweisen vorzusehen, wenn sonst ein unverhältnismäßiger Verfahrensaufwand entstünde für den Betreiber einer
 
-8. den Abgleich von den in den Herkunftsnachweisregistern nach § 3 eingetragenen Daten, mit den Daten, die gespeichert sind a)in anderen internationalen Registern und Datenbanken mit energiewirtschaftlichem Bezug, die nicht bereits in § 39 Absatz 2 Satz 1 aufgeführt sind, oderb)in weiteren nationalen behördlichen Registern mit energiewirtschaftlichem Bezug, mit Ausnahme der bereits in § 39 Absatz 2 Satz 1 aufgeführten Register oder des Regionalnachweisregisters nach § 79a des Erneuerbare-Energien-Gesetzes. in anderen internationalen Registern und Datenbanken mit energiewirtschaftlichem Bezug, die nicht bereits in § 39 Absatz 2 Satz 1 aufgeführt sind, oder in weiteren nationalen behördlichen Registern mit energiewirtschaftlichem Bezug, mit Ausnahme der bereits in § 39 Absatz 2 Satz 1 aufgeführten Register oder des Regionalnachweisregisters nach § 79a des Erneuerbare-Energien-Gesetzes.
+a) Anlage zur Erzeugung von Gas mit einer installierten Leistung von weniger als 50 Kilowatt,
+
+b) Anlage zur Erzeugung von Wärme oder Kälte mit einer installierten thermischen Leistung von weniger als 50 Kilowatt,
+
+8. den Abgleich von den in den Herkunftsnachweisregistern nach § 3 eingetragenen Daten, mit den Daten, die gespeichert sind
+
+a) in anderen internationalen Registern und Datenbanken mit energiewirtschaftlichem Bezug, die nicht bereits in § 39 Absatz 2 Satz 1 aufgeführt sind, oder
+
+b) in weiteren nationalen behördlichen Registern mit energiewirtschaftlichem Bezug, mit Ausnahme der bereits in § 39 Absatz 2 Satz 1 aufgeführten Register oder des Regionalnachweisregisters nach § 79a des Erneuerbare-Energien-Gesetzes.
 
 ### § 41 — Beleihung
 

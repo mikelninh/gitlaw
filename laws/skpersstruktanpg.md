@@ -26,6 +26,8 @@
 
 2. für eine Tätigkeit als Tarifbeschäftigte oder Tarifbeschäftigter in dem von § 68 Absatz 4 Satz 2 und 3 des Soldatenversorgungsgesetzes erfassten Bereich.
 
+Auf Antrag ist die Beurlaubung zu widerrufen, wenn seine Fortsetzung der Berufssoldatin oder dem Berufssoldaten nicht zugemutet werden kann. Die Zeit der Beurlaubung nach Satz 1 ist nicht ruhegehaltfähig.
+
 (5) In den Fällen der Beurlaubung nach Absatz 4 Satz 1 übernimmt der Bund laufende freiwillige Beiträge (§ 7 des Sechsten Buches Sozialgesetzbuch) für so viele Monate, wie zur Erfüllung der allgemeinen Wartezeit nach § 50 Absatz 1 des Sechsten Buches Sozialgesetzbuch noch erforderlich sind. Das gilt auch in den Fällen der Rückkehr nach Absatz 4 Satz 2. Als Beitragsbemessungsgrundlage sind für jeden Monat die Bezüge zugrunde zu legen, die die Berufssoldatin oder der Berufssoldat im letzten Kalendermonat vor der Beurlaubung erhalten hat.
 
 (6) Bei einer Nachzahlung von freiwilligen Beiträgen nach § 282 Absatz 3 des Sechsten Buches Sozialgesetzbuch übernimmt der Bund die freiwilligen Beiträge für so viele Monate, wie zur Erfüllung der allgemeinen Wartezeit nach § 50 Absatz 1 des Sechsten Buches Sozialgesetzbuch noch erforderlich sind. Für die Beitragsbemessungsgrundlage gilt Absatz 5 Satz 3 entsprechend.
@@ -41,6 +43,8 @@
 3. sonstige dienstliche Gründe einer Versetzung in den Ruhestand nicht entgegenstehen und
 
 4. die Berufssoldatinnen und Berufssoldaten das 40. Lebensjahr vollendet und eine Dienstzeit von mindestens 20 Jahren abgeleistet haben;
+
+stellt das Bundesministerium der Verteidigung nach dem 30. September 2014 einen unabweisbaren Bedarf für weitere Zurruhesetzungen fest, kann es unbeschadet des § 11 zulassen, dass unter den Voraussetzungen der Nummern 1 bis 4 bis zum 31. Dezember 2017 insgesamt bis zu 3 100 Berufssoldatinnen und Berufssoldaten mit ihrer Zustimmung in den Ruhestand versetzt werden. Für Berufsunteroffiziere, die das 50. Lebensjahr vollendet haben, und Berufsoffiziere, die das 52. Lebensjahr vollendet haben, gilt Satz 1 mit der Maßgabe, dass eine Versetzung in den Ruhestand abweichend von Satz 1 Nummer 1 auch zur Verjüngung des Personalkörpers erfolgen kann.
 
 (2) Als Dienstzeit im Sinne des Absatzes 1 werden Zeiten im Sinne des § 27 Absatz 2 und des § 35 Absatz 1 des Soldatenversorgungsgesetzes berücksichtigt, soweit sie ruhegehaltfähig sind.
 
@@ -82,6 +86,8 @@ Die Versorgung
 
 4. der Soldatinnen auf Zeit und Soldaten auf Zeit, deren Anträgen auf Verkürzung der Dienstzeit nach § 40 Absatz 7 des Soldatengesetzes bis zum 31. Dezember 2017 stattgegeben wird,
 
+sowie ihrer Hinterbliebenen bestimmt sich nach dem Soldatenversorgungsgesetz nach Maßgabe der folgenden Vorschriften.
+
 ### § 6 — Versorgung bei Versetzung in den Ruhestand nach § 2 Absatz 1 Satz 1
 
 (1) Eine Berufssoldatin oder ein Berufssoldat, die oder der nach § 2 Absatz 1 Satz 1 in den Ruhestand versetzt worden ist, erhält neben dem Ruhegehalt einen einmaligen Ausgleich in Höhe von 10 000 Euro für jedes Jahr, um das die Versetzung in den Ruhestand vor dem Zeitpunkt liegt, zu dem sie oder er ohne diese Regelung frühestens nach § 44 Absatz 2 Satz 1 des Soldatengesetzes in den Ruhestand hätte versetzt werden können. Wenn für die Berufssoldatin oder den Berufssoldaten nach § 96 Absatz 2 Nummer 1 des Soldatengesetzes keine besondere Altersgrenze festgesetzt ist, beträgt der einmalige Ausgleich 10 000 Euro für jedes Jahr, um das die Versetzung in den Ruhestand vor dem Zeitpunkt liegt, zu dem die Berufssoldatin oder der Berufssoldat ohne die Regelung des § 2 Absatz 1 Satz 1 nach § 44 Absatz 1 Satz 1 in Verbindung mit § 45 Absatz 1 des Soldatengesetzes in den Ruhestand getreten wäre. Bei der Anwendung der Sätze 1 und 2 wird für restliche Kalendermonate jeweils ein Zwölftel von 10 000 Euro gewährt.
@@ -90,7 +96,11 @@ Die Versorgung
 
 1. § 28 des Soldatenversorgungsgesetzes ist mit der Maßgabe anzuwenden, dass als ruhegehaltfähige Dienstzeit die Zeiten berücksichtigt werden, die als Dienstzeit im Sinne des § 27 Absatz 2 des Soldatenversorgungsgesetzes angerechnet werden, zuzüglich der Zeiten, die nach § 35 Absatz 1 des Soldatenversorgungsgesetzes ruhegehaltfähig sind.
 
-2. § 41 des Soldatenversorgungsgesetzes ist mit folgenden Maßgaben entsprechend anzuwenden: a)Die Versetzung in den Ruhestand nach § 2 Absatz 1 Satz 1 gilt als Eintritt in den Ruhestand wegen Erreichens einer Altersgrenze.b)Nur Erwerbseinkommen aus einer Verwendung im öffentlichen Dienst im Sinne des § 68 Absatz 4 des Soldatenversorgungsgesetzes wird berücksichtigt. Die Versetzung in den Ruhestand nach § 2 Absatz 1 Satz 1 gilt als Eintritt in den Ruhestand wegen Erreichens einer Altersgrenze. Nur Erwerbseinkommen aus einer Verwendung im öffentlichen Dienst im Sinne des § 68 Absatz 4 des Soldatenversorgungsgesetzes wird berücksichtigt.
+2. § 41 des Soldatenversorgungsgesetzes ist mit folgenden Maßgaben entsprechend anzuwenden:
+
+a) Die Versetzung in den Ruhestand nach § 2 Absatz 1 Satz 1 gilt als Eintritt in den Ruhestand wegen Erreichens einer Altersgrenze.
+
+b) Nur Erwerbseinkommen aus einer Verwendung im öffentlichen Dienst im Sinne des § 68 Absatz 4 des Soldatenversorgungsgesetzes wird berücksichtigt.
 
 3. § 68 des Soldatenversorgungsgesetzes ist mit der Maßgabe anzuwenden, dass nur Erwerbseinkommen aus einer Verwendung im öffentlichen Dienst im Sinne des § 68 Absatz 4 des Soldatenversorgungsgesetzes berücksichtigt wird.
 
@@ -102,7 +112,11 @@ Die Versorgung
 
 1. § 40 Absatz 2 und 3 des Soldatenversorgungsgesetzes ist entsprechend anzuwenden.
 
-2. § 41 des Soldatenversorgungsgesetzes ist mit folgenden Maßgaben entsprechend anzuwenden: a)Die Versetzung in den Ruhestand nach § 2 Absatz 1 Satz 2 gilt als Eintritt in den Ruhestand wegen Erreichens einer Altersgrenze.b)Nur Erwerbseinkommen aus einer Verwendung im öffentlichen Dienst im Sinne des § 68 Absatz 4 des Soldatenversorgungsgesetzes wird berücksichtigt. Die Versetzung in den Ruhestand nach § 2 Absatz 1 Satz 2 gilt als Eintritt in den Ruhestand wegen Erreichens einer Altersgrenze. Nur Erwerbseinkommen aus einer Verwendung im öffentlichen Dienst im Sinne des § 68 Absatz 4 des Soldatenversorgungsgesetzes wird berücksichtigt.
+2. § 41 des Soldatenversorgungsgesetzes ist mit folgenden Maßgaben entsprechend anzuwenden:
+
+a) Die Versetzung in den Ruhestand nach § 2 Absatz 1 Satz 2 gilt als Eintritt in den Ruhestand wegen Erreichens einer Altersgrenze.
+
+b) Nur Erwerbseinkommen aus einer Verwendung im öffentlichen Dienst im Sinne des § 68 Absatz 4 des Soldatenversorgungsgesetzes wird berücksichtigt.
 
 3. § 53 des Soldatenversorgungsgesetzes gilt entsprechend. Bei der Anwendung des § 53 Absatz 4 Satz 1 des Soldatenversorgungsgesetzes ist die Berufssoldatin oder der Berufssoldat so zu behandeln, als hätte sie oder er zum Zeitpunkt der Versetzung in den Ruhestand nach § 2 Absatz 1 Satz 2 das für eine Versetzung in den Ruhestand nach § 44 Absatz 2 Satz 1 des Soldatengesetzes erforderliche Lebensjahr vollendet. Soweit das nach Satz 2 maßgebliche Lebensjahr zum Zeitpunkt der Versetzung in den Ruhestand nach § 2 Absatz 1 Satz 2 die Regelaltersgrenze für Polizeivollzugsbeamtinnen und Polizeivollzugsbeamte nach § 5 des Bundespolizeibeamtengesetzes übersteigt oder nach § 96 Absatz 2 Nummer 1 des Soldatengesetzes keine besondere Altersgrenze festgesetzt ist, steht ein Erhöhungsbetrag nach § 53 Absatz 4 Satz 1 des Soldatenversorgungsgesetzes nicht zu.
 

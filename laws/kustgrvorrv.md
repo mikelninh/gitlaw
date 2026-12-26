@@ -1,5 +1,4 @@
-# Verordnung über die Gewährung von Vorrechten und Immunitäten an die
-Internationale Kupferstudiengruppe
+# Verordnung über die Gewährung von Vorrechten und Immunitäten an die Internationale Kupferstudiengruppe
 
 **Abkürzung:** KuStGrVorRV
 **Ausfertigungsdatum:** 1992-08-03

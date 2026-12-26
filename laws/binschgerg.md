@@ -30,6 +30,12 @@ f) Ansprüche wegen Zahlung der Lotsen-, Kran-, Waage-, Hafen- und Bohlwerksgeb�
 
 g) (weggefallen)
 
+Dies gilt nicht für Rechtsstreitigkeiten über Ansprüche aus einem Vorfall, an dem ein Seeschiff beteiligt ist, wenn
+
+1. der Vorfall sich auf Binnengewässern, auf denen die Seeschiffahrtsstraßenordnung gilt, auf dem Nord-Ostsee-Kanal oder in einem Seehafen ereignet hat,
+
+2. der Vorfall sich auf anderen Binnengewässern außer dem Rhein und der Mosel ereignet hat, sofern der Anspruch auf Ersatz des Schadens gerichtet ist, der den Schiffen oder den an Bord befindlichen Personen oder Sachen durch einen Schiffszusammenstoß oder durch ein unter § 572 des Handelsgesetzbuchs fallendes Ereignis zugefügt worden ist.
+
 (2) Binnenschiffahrtssachen im Sinne dieses Gesetzes sind ferner bürgerliche Rechtsstreitigkeiten, die mit der Benutzung von Binnengewässern durch Schiffahrt zusammenhängen und Ansprüche zum Gegenstand haben, für deren Verhandlung und Entscheidung die Parteien die Zuständigkeit eines Schiffahrtsgerichts vereinbart haben.
 
 (3) Binnenschiffahrtssachen im Sinne dieses Gesetzes sind:
@@ -38,11 +44,21 @@ a) Strafsachen wegen Taten, die auf oder an Binnengewässern unter Verletzung vo
 
 b) Bußgeldsachen wegen Zuwiderhandlungen gegen schiffahrtspolizeiliche Vorschriften, die auf oder an Binnengewässern begangen sind.
 
+Als Binnenschiffahrtssachen gelten jedoch diese Straf- und Bußgeldsachen nicht, wenn die Tat außerhalb eines Seehafens auf oder an Binnenwasserstraßen, auf denen die Seeschiffahrtstraßen-Ordnung gilt, begangen ist. Steht eine in Satz 1 bezeichnete Tat mit einer anderen Straftat oder Ordnungswidrigkeit in Zusammenhang, so ist das für Binnenschiffahrtssachen bestimmte Gericht zuständig, wenn das Schwergewicht bei der zuerst genannten Tat liegt.
+
 > § 2 Abs. 1 Satz 1 Buchst. d, Abs. 3, Abs. 4: Änd. durch G v. 26.6.1981 I 553, gem. BVerfGE v. 19.10.1982 I 1493 mit Art. 70 GG unvereinbar und daher nichtig
 
 ### § 3
 
 (1) In bürgerlichen Rechtsstreitigkeiten, die Binnenschiffahrtssachen sind, sind die Amtsgerichte auch soweit sachlich zuständig, wie nach den Vorschriften des Gerichtsverfassungsgesetzes die Landgerichte zuständig wären. Vorbehaltlich einer abweichenden Vereinbarung ist örtlich zuständig
+
+in den Fällen des § 2 Abs. 1 Buchstaben a bis d und g nur das Gericht, in dessen Bezirk sich die den Anspruch begründende Tatsache ereignet hat;
+
+in den Fällen des § 2 Abs. 1 Buchstabe e nur das Gericht, in dessen Bezirk die Bergung bewirkt worden ist;
+
+in den Fällen des § 2 Abs. 1 Buchstabe f nur das Gericht des Erfüllungsortes.
+
+Hat sich die den Anspruch begründende Tatsache auf einem Gewässer zwischen zwei deutschen Ufern ereignet, die zum Bezirk verschiedener Gericht gehören, so sind die Gerichte beider Ufer zuständig.
 
 (2) Für Mahnverfahren gelten die allgemeinen Vorschriften über die Zuständigkeit. Die Abgabe nach §§ 696, 700 Abs. 3 der Zivilprozeßordnung erfolgt an das nach Absatz 1 zuständige Gericht, das entsprechend § 690 Abs. 1 Nr. 5 der Zivilprozeßordnung in dem Antrag auf Erlaß des Mahnbescheids anzugeben ist.
 
@@ -100,12 +116,13 @@ Für die Verhandlung und Entscheidung über Berufungen und Beschwerden gegen die
 
 In bürgerlichen Rechtsstreitigkeiten wird die Zulässigkeit des Rechtsmittels nicht dadurch berührt, daß es statt bei dem Oberlandesgericht bei dem dem Schiffahrtsgericht übergeordneten Landgericht eingelegt wird; die Sache wird von Amts wegen an das Oberlandesgericht abgegeben.
 
-## Zweiter Abschnitt: Besondere Verfahrensvorschriften für
-Rheinschiffahrtssachen
+## Zweiter Abschnitt: Besondere Verfahrensvorschriften für Rheinschiffahrtssachen
 
 ### § 14
 
 (1) In Binnenschiffahrtssachen, die Rheinschiffahrtssachen sind, gelten die Vorschriften des ersten Abschnitts dieses Gesetzes nur, soweit sich aus den Bestimmungen der Revidierten Rheinschiffahrtsakte vom 17. Oktober 1868 und den §§ 15 bis 18 dieses Gesetzes nichts anderes ergibt.
+
+(2) Rheinschiffahrtssachen sind nur die in den Artikeln 34 und 34 * Kl bis der Revidierten Rheinschiffahrtsakte bezeichneten bürgerlichen Rechtsstreitigkeiten und Straf- sowie Bußgeldsachen, die sich auf Vorgänge auf dem Rhein abwärts von der deutsch-schweizerischen Grenze bei Basel beziehen. Ein bürgerlicher Rechtsstreit gilt nicht als Rheinschiffahrtssache, wenn die Parteien die Zuständigkeit eines Gerichts vereinbaren, das für Rheinschiffahrtssachen nicht zuständig ist.
 
 ### § 15
 
@@ -125,8 +142,7 @@ Die Berufung in bürgerlichen Rechtsstreitigkeiten und die Rechtsbeschwerde in B
 
 In bürgerlichen Rechtsstreitigkeiten und Bußgeldsachen, die Rheinschiffahrtssachen sind, ist unter der in Artikel 37 Abs. 1 der Revidierten Rheinschiffahrtsakte vorgesehenen Beschränkung statt der Berufung oder der Rechtsbeschwerde an das Rheinschiffahrtsobergericht auch die Anrufung der Zentralkommission in Straßburg zulässig.
 
-## Dritter Abschnitt: Besondere Verfahrensvorschriften für
-Moselschiffahrtssachen
+## Dritter Abschnitt: Besondere Verfahrensvorschriften für Moselschiffahrtssachen
 
 ### § 18a
 

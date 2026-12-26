@@ -1,6 +1,4 @@
-# Gemeinsamer Erlass des Bundesministers des Innern und des
-Bundesministers der Verteidigung über die Stiftung der
-Einsatzmedaille "Fluthilfe 2002"
+# Gemeinsamer Erlass des Bundesministers des Innern und des Bundesministers der Verteidigung über die Stiftung der Einsatzmedaille "Fluthilfe 2002"
 
 **Abkürzung:** FluthilfeMedErl
 **Ausfertigungsdatum:** 2002-09-20
@@ -10,6 +8,8 @@ Einsatzmedaille "Fluthilfe 2002"
 ### Art 1 — Stiftung
 
 Als Dank und in Anerkennung für besonders aufopferungsvolle Hilfe bei der Abwehr von Gefahren und der Beseitigung von Schäden anlässlich der Flutkatastrophe im August 2002 in der Bundesrepublik Deutschland stiften der Bundesminister des Innern und der Bundesminister der Verteidigung für haupt- und ehrenamtliche Einsatzkräfte des Technischen Hilfswerkes, Angehörige des Bundesgrenzschutzes und der Bundeswehr sowie für Dritte aufgrund ihrer besonderen Verdienste in der Zusammenarbeit mit dem Technischen Hilfswerk, dem Bundesgrenzschutz und der Bundeswehr gemeinsam die
+
+Einsatzmedaille "Fluthilfe 2002".
 
 ### Art 2 — Gestaltung
 
@@ -55,10 +55,31 @@ Als Dank und in Anerkennung für besonders aufopferungsvolle Hilfe bei der Abweh
 
 5. Wohnanschrift
 
+in Listenform zuzuleiten. Alle Vorgänge zur Verleihung des Ehrenzeichens sind vertraulich.
+
 (2) Die Verleihung wird nach Maßgabe der Listen gemäß Absatz 1 durch jeweiligen Erlass des Bundesministers des Innern und des Bundesministers der Verteidigung vollzogen.
 
 (3) Die Namen der Ausgezeichneten werden den Vorschlagsberechtigten unter Beifügung der Ehrenzeichen und der Verleihungsurkunden mitgeteilt. Diese veranlassen die Aushändigung der Auszeichnung in würdiger Form.
 
 ### Schlussformel
 
+Der Bundesminister des Innern Der Bundesminister der Verteidigung
+
 ### Anlage
+
+(Fundstelle des Originaltextes: BGBl. I 2002, 3751 - 3753)
+
+| Im Namen der Bundesrepublik Deutschland verleihe ich |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  | Emil Mustermann |  |  |  |
+|  | als Dank und in Anerkennung für besonders aufopferungsvolle |  |  |  |  |
+|  | Hilfe bei der Abwehr von Gefahren und der Beseitigung von |  |  |  |  |
+|  | Schäden anlässlich der Flutkatastrophe im |  |  |  |  |
+|  | August 2002 |  |  |  |  |
+|  | die |  |  |  |  |
+|  | Einsatzmedaille "Fluthilfe 2002". |  |  |  |  |
+|  | Berlin, den |  |  |  |  |
+|  | Bundesminister des Innern/der Verteidigung |  |  |  |  |
+|  | Prägesiegel (Bundesadler) |  | Faksimile (Unterschrift) |  |  |
+| [Abbildung: siehe amtliche Fassung] |  |  |  |  |  |
+| [Abbildung: siehe amtliche Fassung] |  |  |  |  |  |

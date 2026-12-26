@@ -2,7 +2,7 @@
 
 **Abkürzung:** eKFV
 **Ausfertigungsdatum:** 2019-06-06
-**Stand:** Zuletzt geändert durch Art. 3 V v. 10.6.2024 I Nr. 191
+**Stand:** Zuletzt geändert durch Art. 2 V v. 30.1.2026 I Nr. 32
 
 ---
 
@@ -24,6 +24,10 @@
 
 (3) Elektrokleinstfahrzeuge im Sinne der Absätze 1 und 2 dürfen nur nach Maßgabe der folgenden Vorschriften auf öffentlichen Straßen verwendet werden.
 
+Die Norm „DIN EN 15194 Fahrräder – Elektromotorisch unterstützte Räder – EPAC; Deutsche Fassung EN 15194:2017+A1:2023“ ist bei der DIN Media GmbH, Berlin, zu beziehen.
+
+> (+++ § 1: Zur Anwendung vgl. § 15 +++)
+
 ### § 2 — Anforderungen an das Inbetriebsetzen
 
 (1) Ein Elektrokleinstfahrzeug darf auf öffentlichen Straßen nur in Betrieb gesetzt werden, wenn
@@ -34,13 +38,27 @@
 
 3. es entsprechend der Anlage 1 dieser Verordnung mit einer Fahrzeug-Identifizierungsnummer sowie mit einem Fabrikschild gekennzeichnet ist und
 
-4. es a)den Anforderungen an die Verzögerungseinrichtung nach § 4,b)den Anforderungen an die lichttechnischen Einrichtungen nach § 5 Absatz 1 Satz 1 und 2, Absatz 3 Satz 1 und 2 sowie Absatz 4 Satz 1,c)den Anforderungen an die Einrichtung für Schallzeichen nach § 6 Satz 1 sowied)den sonstigen Sicherheitsanforderungen nach § 7entspricht. den Anforderungen an die Verzögerungseinrichtung nach § 4, den Anforderungen an die lichttechnischen Einrichtungen nach § 5 Absatz 1 Satz 1 und 2, Absatz 3 Satz 1 und 2 sowie Absatz 4 Satz 1, den Anforderungen an die Einrichtung für Schallzeichen nach § 6 Satz 1 sowie den sonstigen Sicherheitsanforderungen nach § 7
+4. es
+
+a) den Anforderungen an die Verzögerungseinrichtung nach § 4,
+
+b) den Anforderungen an die lichttechnischen Einrichtungen nach § 5 Absatz 1 Satz 1 und 2, Absatz 3 Satz 1 und 2 sowie Absatz 4 Satz 1,
+
+c) den Anforderungen an die Einrichtung für Schallzeichen nach § 6 Satz 1 sowie
+
+d) den sonstigen Sicherheitsanforderungen nach § 7
+
+entspricht.
+
+Die Datenbestätigung nach § 20 Absatz 3a Satz 1 bis 3 der Straßenverkehrs-Zulassungs-Ordnung oder die Bescheinigung über die Einzelbetriebserlaubnis muss für eine Inbetriebnahme aufbewahrt und zuständigen Personen auf Verlangen zur Prüfung ausgehändigt werden.
 
 (2) Für Elektrokleinstfahrzeuge richtet sich die Erteilung
 
 1. einer Allgemeinen Betriebserlaubnis nach den Anforderungen des § 20 der Straßenverkehrs-Zulassungs-Ordnung,
 
 2. einer Einzelbetriebserlaubnis nach den Anforderungen des § 21 der Straßenverkehrs-Zulassungs-Ordnung.
+
+Die in Satz 1 bezeichneten Erlaubnisse werden erteilt, wenn das Fahrzeug die Anforderungen des § 1 Absatz 1 und der §§ 4 bis 7 erfüllt.
 
 (3) Für die Wirksamkeit der Allgemeinen Betriebserlaubnis oder der Einzelbetriebserlaubnis gilt § 19 Absatz 2 und 3 der Straßenverkehrs-Zulassungs-Ordnung. Ist die Betriebserlaubnis nach § 19 Absatz 2 Satz 2 der Straßenverkehrs-Zulassungs-Ordnung erloschen, so darf das Elektrokleinstfahrzeug nicht auf öffentlichen Straßen in Betrieb gesetzt werden.
 
@@ -56,6 +74,8 @@ Elektrokleinstfahrzeuge, die weder ihren gewöhnlichen Standort noch ihren regel
 
 3. sie abweichend von § 2 Absatz 1 Satz 1 Nummer 3 und 4 die Bedingungen erfüllen, die der Mitgliedstaat der Europäischen Union oder der Vertragsstaat des Abkommens über den europäischen Wirtschaftsraum mit der von ihm erteilten Erlaubnis aufgestellt hat.
 
+Die ausländische Erlaubnis zum Betrieb ist von der das Fahrzeug führenden Person mitzuführen und zuständigen Personen auf Verlangen zur Prüfung auszuhändigen.
+
 ### § 3 — Berechtigung zum Führen
 
 Zum Führen eines Elektrokleinstfahrzeugs sind Personen berechtigt, die das 14. Lebensjahr vollendet haben.
@@ -68,11 +88,17 @@ Zum Führen eines Elektrokleinstfahrzeugs sind Personen berechtigt, die das 14. 
 
 2. bis zur Maximalgeschwindigkeit wirken,
 
-3. mindestens einen Verzögerungswert von 3,5 m/s2 erreichen und
+3. mindestens einen Verzögerungswert von 3,5 m/s² erreichen und
 
 4. jeweils einzeln bei Ausfall der jeweils anderen Bremse eine Mindestverzögerung von 44 Prozent der Bremswirkung nach Nummer 3 erreichen, ohne dass das Kraftfahrzeug seine Spur verlässt.
 
+(2) Ein drei- oder vierrädriges Elektrokleinstfahrzeug muss mit einer fest angebrachten Einrichtung ausgerüstet sein, die das Elektrokleinstfahrzeug festzustellen vermag und den Anforderungen der DIN EN 17128:2021-01 Kapitel 15.4.2.6 entspricht.
+
 (3) Mehrachsige Elektrokleinstfahrzeuge müssen mit einer voneinander unabhängigen Vorderrad- und Hinterradbremse ausgestattet sein.
+
+Die Norm „DIN EN 17128:2021-01 Nicht-typzugelassene leicht motorisierte Fahrzeuge für den Transport von Personen und Gütern und damit verbundene Einrichtungen – Persönliche leichte Elektrofahrzeuge (PLEV) – Anforderungen und Prüfverfahren; Deutsche Fassung EN 17128:2020“ ist bei der DIN Media GmbH, Berlin, zu beziehen.
+
+> (+++ § 4: Zur Anwendung vgl. § 15 +++)
 
 ### § 5 — Anforderungen an die lichttechnischen Einrichtungen
 
@@ -100,6 +126,8 @@ Zum Führen eines Elektrokleinstfahrzeugs sind Personen berechtigt, die das 14. 
 
 (5) Äußere Zustandsanzeiger dürfen eine senkrecht gemessene Lichtstärke von 0,1 Candela und eine sichtbar leuchtende Fläche von 6 cm² nicht überschreiten. Es gelten die Begriffsbestimmungen und Messregeln der im Verkehrsblatt bekannt gemachten Technischen Anforderungen vom 6. Oktober 2024 (VkBl. S. 742).
 
+> (+++ § 5: Zur Anwendung vgl. § 15 +++)
+
 ### § 6 — Anforderungen an die Einrichtung für Schallzeichen
 
 Elektrokleinstfahrzeuge müssen mit mindestens einer helltönenden Glocke ausgerüstet sein. Es dürfen auch andere Einrichtungen für Schallzeichen angebracht sein, die der Regelung Nr. 28 der Wirtschaftskommission der Vereinten Nationen für Europa (UN/ECE) – Einheitliche Vorschriften für die Genehmigung der Vorrichtungen für Schallzeichen und der Kraftfahrzeuge hinsichtlich ihrer Schallzeichen (ABl. L 323 vom 6.12.2011, S. 33) – Teil II, für Fahrzeugklasse L3 mit einer Leistung von nicht mehr als 7 kW, sowie dem Anhang II der delegierten Verordnung (EU) Nr. 3/2014 der Kommission vom 24. Oktober 2013 zur Ergänzung der Verordnung (EU) Nr. 168/2013 des Europäischen Parlaments und des Rates hinsichtlich der Anforderungen an die funktionale Sicherheit von Fahrzeugen für die Genehmigung von zwei-oder dreirädrigen und vierrädrigen Fahrzeugen entsprechen. Nicht zulässig sind Radlaufglocken, Sirenen oder andere akustische Signalgeber.
@@ -126,9 +154,13 @@ Elektrokleinstfahrzeuge müssen
 
 9. so beschaffen sein, dass vorhandene Standflächen aufgrund ihrer rutschhemmenden Oberfläche ausreichend Halt bieten,
 
-10. bei Ausfall der Spannungsversorgung unabhängig von der Spannungsversorgung bremsen oder mit einem Verzögerungswert von mindestens 1,54 m/s2 zum Stillstand abbremsen können, sofern es sich um ein nicht selbstbalancierendes Fahrzeug handelt, und
+10. bei Ausfall der Spannungsversorgung unabhängig von der Spannungsversorgung bremsen oder mit einem Verzögerungswert von mindestens 1,54 m/s² zum Stillstand abbremsen können, sofern es sich um ein nicht selbstbalancierendes Fahrzeug handelt, und
 
 11. den Prüfverfahren und Anforderungen des Anhangs XVI der Delegierten Verordnung (EU) Nr. 44/2014 entsprechen, sofern es sich um ein einspuriges Fahrzeug handelt, das mit einem Ständer ausgerüstet ist, wobei bei der Tabelle 14-1 die Werte für ein Kleinkraftrad anzuwenden sind.
+
+Die Norm „Lithium-Sekundärbatterien für Anwendungen in leichten Elektrofahrzeugen – Teil 1: Allgemeine Sicherheitsanforderungen und Prüfverfahren; Deutsche Fassung EN 50604-1:2016 + A1:2021“ ist bei der DIN Media GmbH, Berlin, zu beziehen.
+
+> (+++ § 7: Zur Anwendung vgl. § 15 +++)
 
 ### § 8 — Personenbeförderung und Anhängerbetrieb
 
@@ -143,6 +175,14 @@ Wer ein Elektrokleinstfahrzeug im Straßenverkehr führt, unterliegt den Vorschr
 (1) Innerhalb geschlossener Ortschaften dürfen Elektrokleinstfahrzeuge nur baulich angelegte Radwege, darunter auch gemeinsame Geh- und Radwege (Zeichen 240 der Anlage 2 zur Straßenverkehrs-Ordnung) und die dem Radverkehr zugeteilte Verkehrsfläche getrennter Rad- und Gehwege (Zeichen 241 der Anlage 2 zur Straßenverkehrs-Ordnung), sowie Radfahrstreifen (Zeichen 237 in Verbindung mit Zeichen 295 der Anlage 2 zur Straßenverkehrs-Ordnung) und Fahrradstraßen (Zeichen 244.1 der Anlage 2 zur Straßenverkehrs-Ordnung) befahren. Wenn solche nicht vorhanden sind, darf auf Fahrbahnen oder in verkehrsberuhigten Bereichen (Zeichen 325.1 der Anlage 3 zur Straßenverkehrs-Ordnung) gefahren werden. Anlage 3 laufende Nummer 22 Nummer 2 der Straßenverkehrs-Ordnung findet keine Anwendung.
 
 (2) Außerhalb geschlossener Ortschaften dürfen Elektrokleinstfahrzeuge nur baulich angelegte Radwege, darunter auch gemeinsame Geh- und Radwege (Zeichen 240 der Anlage 2 zur Straßenverkehrs-Ordnung) und die dem Radverkehr zugeteilte Verkehrsfläche getrennter Rad- und Gehwege (Zeichen 241 der Anlage 2 zur Straßenverkehrs-Ordnung), sowie Radfahrstreifen (Zeichen 237 in Verbindung mit Zeichen 295 der Anlage 2 zur Straßenverkehrs-Ordnung), Fahrradstraßen (Zeichen 244.1 der Anlage 2 zur Straßenverkehrs-Ordnung) und Seitenstreifen befahren. Wenn solche nicht vorhanden sind, darf auf Fahrbahnen gefahren werden.
+
+(3) Für das Befahren von anderen Verkehrsflächen können die Straßenverkehrsbehörden abweichend von Absatz 1 und 2 Ausnahmen für bestimmte Einzelfälle oder allgemein für bestimmte Antragsteller zulassen. Eine allgemeine Zulassung von Elektrokleinstfahrzeugen auf solchen Verkehrsflächen kann durch Anordnung des Zusatzzeichens
+
+[Abbildung: siehe amtliche Fassung]
+
+„Elektrokleinstfahrzeuge frei“
+
+bekannt gegeben werden.
 
 ### § 11 — Allgemeine Verhaltensregeln
 
@@ -202,7 +242,9 @@ Ordnungswidrig im Sinne des § 24 Absatz 1 des Straßenverkehrsgesetzes handelt,
 
 (4) Für Elektrokleinstfahrzeuge, die vor dem 1. Januar 2027 erstmals in den Verkehr gebracht wurden und für die eine Genehmigung vor dem 1. April 2026 erteilt worden ist, werden § 1 Absatz 1 Nummer 3, § 4, § 5 Absatz 4 und § 7 bis zum Ablauf des 31. Dezember 2026 in der bis zum Ablauf des 31. März 2026 geltenden Fassung weiter angewandt. Für diese Fahrzeuge können § 1 Absatz 1 Nummer 3, § 4, § 5 Absatz 4 und § 7 in der Fassung dieser Verordnung weiter angewandt werden, sofern dies beantragt wird.
 
-### Anlage 1 — (zu § 2 Absatz 1 Satz 1 Nummer 3)
+### Anlage 1 — (zu § 2 Absatz 1 Satz 1 Nummer 3) Fahrzeug-Identifizierungsnummer und Fabrikschild
+
+(Fundstelle: BGBl. 2026 I Nr. 32, S. 4 – 5)
 
 1. Allgemeine Anforderungen an die Fahrzeugkennzeichnung
 
@@ -232,7 +274,19 @@ Ordnungswidrig im Sinne des § 24 Absatz 1 des Straßenverkehrsgesetzes handelt,
 
 2.1 Das Fabrikschild muss an einer gut sichtbaren und leicht zugänglichen Stelle fest an einem Teil auf der rechten Seite des Fahrzeugs angebracht werden, bei dem es unwahrscheinlich ist, dass es bei normaler Verwendung, regelmäßiger Instandhaltung oder Reparatur des Fahrzeugs (z. B. aufgrund von Unfallschäden) ersetzt werden muss.
 
-2.2 Die Angaben auf dem Fabrikschild müssen von einem Rechteck umfasst, deutlich lesbar und dauerhaft sein und die nachstehenden Informationen in der unten stehenden Reihenfolge enthalten, wobei soweit möglich für keine der Informationen mehr als eine Zeile in Anspruch genommen werden soll: a)Hersteller des Fahrzeugs;b)als Fahrzeugtyp die Angabe „Elektrokleinstfahrzeug“;c)Baujahr;d)FIN entsprechend den Anforderungen des Abschnitts 3 dieser Anlage;e)bauartbedingte Höchstgeschwindigkeit;f)Genehmigungsnummer der Allgemeinen Betriebserlaubnis oder der Einzelbetriebserlaubnis für das Fahrzeug. Hersteller des Fahrzeugs; als Fahrzeugtyp die Angabe „Elektrokleinstfahrzeug“; Baujahr; FIN entsprechend den Anforderungen des Abschnitts 3 dieser Anlage; bauartbedingte Höchstgeschwindigkeit; Genehmigungsnummer der Allgemeinen Betriebserlaubnis oder der Einzelbetriebserlaubnis für das Fahrzeug.
+2.2 Die Angaben auf dem Fabrikschild müssen von einem Rechteck umfasst, deutlich lesbar und dauerhaft sein und die nachstehenden Informationen in der unten stehenden Reihenfolge enthalten, wobei soweit möglich für keine der Informationen mehr als eine Zeile in Anspruch genommen werden soll:
+
+a) Hersteller des Fahrzeugs;
+
+b) als Fahrzeugtyp die Angabe „Elektrokleinstfahrzeug“;
+
+c) Baujahr;
+
+d) FIN entsprechend den Anforderungen des Abschnitts 3 dieser Anlage;
+
+e) bauartbedingte Höchstgeschwindigkeit;
+
+f) Genehmigungsnummer der Allgemeinen Betriebserlaubnis oder der Einzelbetriebserlaubnis für das Fahrzeug.
 
 2.3 Weitere Angaben auf dem Fabrikschild sind unzulässig.
 
@@ -254,7 +308,13 @@ Ordnungswidrig im Sinne des § 24 Absatz 1 des Straßenverkehrsgesetzes handelt,
 
 3.2 Zusammensetzung der FIN
 
-3.2.1 Die FIN muss aus den folgenden drei Gruppen bestehen: a)dreistelliger Welt-Hersteller-Code (WMI – world manufacturer identification);b)sechsstelliger fahrzeugbeschreibender Teil (VDS – vehicle descriptor section);c)achtstelliger fahrzeugunterscheidender Teil (VIS – vehicle indicator section). dreistelliger Welt-Hersteller-Code (WMI – world manufacturer identification); sechsstelliger fahrzeugbeschreibender Teil (VDS – vehicle descriptor section); achtstelliger fahrzeugunterscheidender Teil (VIS – vehicle indicator section).
+3.2.1 Die FIN muss aus den folgenden drei Gruppen bestehen:
+
+a) dreistelliger Welt-Hersteller-Code (WMI – world manufacturer identification);
+
+b) sechsstelliger fahrzeugbeschreibender Teil (VDS – vehicle descriptor section);
+
+c) achtstelliger fahrzeugunterscheidender Teil (VIS – vehicle indicator section).
 
 3.2.2 Welt-Hersteller-Code
 
@@ -268,7 +328,9 @@ Ordnungswidrig im Sinne des § 24 Absatz 1 des Straßenverkehrsgesetzes handelt,
 
 3.2.3 Der fahrzeugbeschreibende Teil (VDS) muss aus 6 alphanumerischen Zeichen bestehen, die die allgemeinen Fahrzeugmerkmale angeben. Nutzt der Hersteller eines oder mehrere dieser Zeichen nicht, ist der Zwischenraum nach Wahl des Herstellers mit alphanumerischen Zeichen aufzufüllen, damit die vorgeschriebenen 6 Stellen erreicht werden.
 
-3.2.4 Der fahrzeugunterscheidende Teil (VIS) muss aus 8 alphanumerischen Zeichen bestehen, von denen die letzten vier Ziffern sein müssen. Diese Gruppe muss in Verbindung mit WMI und VDS eine eindeutige Identifizierung eines bestimmten Fahrzeugs ermöglichen. An allen ungenutzten Stellen ist die Ziffer „0“ einzusetzen, damit die vorgeschriebenen 8 Stellen erreicht werden.
+3.2.4 Der fahrzeugunterscheidende Teil (VIS) muss aus 8 alphanumerischen Zeichen bestehen, von denen die letzten vier Ziffern sein müssen.
+
+Diese Gruppe muss in Verbindung mit WMI und VDS eine eindeutige Identifizierung eines bestimmten Fahrzeugs ermöglichen. An allen ungenutzten Stellen ist die Ziffer „0“ einzusetzen, damit die vorgeschriebenen 8 Stellen erreicht werden.
 
 3.2.5 VDS und VIS müssen den Anforderungen der ISO 3779: 2009-10 entsprechen.
 
@@ -294,7 +356,13 @@ Ordnungswidrig im Sinne des § 24 Absatz 1 des Straßenverkehrsgesetzes handelt,
 
 4.6 Ist eine Fahrzeug-Identifizierungsnummer nicht vorhanden oder lässt sie sich nicht mit Sicherheit feststellen, so kann die Genehmigungsbehörde eine Nummer zuteilen. Abschnitt 3 und Nummer 4.1 gelten für diese Nummer entsprechend.
 
-### Anlage 2 — (zu § 7 Nummer 1)
+Die Norm „ISO 3780:2009-10 Straßenfahrzeuge – Weltherstellerkennung (WMI)-Code“ ist bei der DIN Media GmbH, Berlin, zu beziehen.
+
+Die Norm „ISO 3779:2009-10 Straßenfahrzeuge – Fahrzeugidentifizierungsnummer (VIN) – Inhalt und Aufbau“ ist bei der DIN Media GmbH, Berlin, zu beziehen.
+
+### Anlage 2 — (zu § 7 Nummer 1) Prüfanforderungen und Anforderungen an die Fahrdynamik
+
+(Fundstelle: BGBl. I 2019, 761 - 763)
 
 1. Allgemeine Prüfbedingungen
 
@@ -332,9 +400,21 @@ Ordnungswidrig im Sinne des § 24 Absatz 1 des Straßenverkehrsgesetzes handelt,
 
 2.2.3 Die Messung ist in mindestens fünf aufeinanderfolgenden Prüfungen zu wiederholen.
 
-2.2.4 Mit der nachfolgenden Formel wird die erreichte Durchschnittsverzögerung berechnet. Die Verzögerung des Fahrzeugs wird in m/s2 durch eine Dezimalzahl mit einer Nachkommastelle ausgedrückt.a= Durchschnittsverzögerung [m/s2]v= Ausgangsgeschwindigkeit [m/s]s= Anhalteweg [m]Der Wert für die jeweilige Verzögerung wird auf die erste Stelle nach dem Komma gerundet.
+2.2.4 Mit der nachfolgenden Formel wird die erreichte Durchschnittsverzögerung berechnet. Die Verzögerung des Fahrzeugs wird in m/s² durch eine Dezimalzahl mit einer Nachkommastelle ausgedrückt.
 
-2.2.5 Zur Überprüfung der Mindestverzögerung bei Ausfall einer Bremseinrichtung wird: a)bei unabhängig voneinander bedienbaren Bremsen der obige Fahrversuch wiederholt, jedoch mit dem Unterschied, dass jeweils nur eine Bremse jeweils in mindestens drei aufeinanderfolgenden Prüfungen betätigt wird;b)bei kombinierten Bremseinrichtungen je eine der Bremsen geeignet außer Funktion gesetzt und der obige Fahrversuch wiederholt. bei unabhängig voneinander bedienbaren Bremsen der obige Fahrversuch wiederholt, jedoch mit dem Unterschied, dass jeweils nur eine Bremse jeweils in mindestens drei aufeinanderfolgenden Prüfungen betätigt wird; bei kombinierten Bremseinrichtungen je eine der Bremsen geeignet außer Funktion gesetzt und der obige Fahrversuch wiederholt.
+| [Abbildung: siehe amtliche Fassung] |  |
+| --- | --- |
+| a | = Durchschnittsverzögerung [m/s²] |
+| v | = Ausgangsgeschwindigkeit [m/s] |
+| s | = Anhalteweg [m] |
+
+Der Wert für die jeweilige Verzögerung wird auf die erste Stelle nach dem Komma gerundet.
+
+2.2.5 Zur Überprüfung der Mindestverzögerung bei Ausfall einer Bremseinrichtung wird:
+
+a) bei unabhängig voneinander bedienbaren Bremsen der obige Fahrversuch wiederholt, jedoch mit dem Unterschied, dass jeweils nur eine Bremse jeweils in mindestens drei aufeinanderfolgenden Prüfungen betätigt wird;
+
+b) bei kombinierten Bremseinrichtungen je eine der Bremsen geeignet außer Funktion gesetzt und der obige Fahrversuch wiederholt.
 
 2.2.6 Die Messungen sind unter Nassbedingungen zu wiederholen.
 
@@ -348,25 +428,49 @@ Ordnungswidrig im Sinne des § 24 Absatz 1 des Straßenverkehrsgesetzes handelt,
 
 2.3.4 Prüfung 1 (Vertiefung)
 
-2.3.4.1 Aufbau des Fahrbahnelements: Eine Vertiefung zur Fahrebene mit den Maßen von mindestens 100 cm x 100 cm x 5 cm (L x B x H) mit senkrechten Wänden und einer Ausfahrrampe im Winkel von 45 Grad.Bild 1: Vertiefung (rechts) mit Ausfahrrampe (links)
+2.3.4.1 Aufbau des Fahrbahnelements:
+
+Eine Vertiefung zur Fahrebene mit den Maßen von mindestens 100 cm x 100 cm x 5 cm (L x B x H) mit senkrechten Wänden und einer Ausfahrrampe im Winkel von 45 Grad.
+
+[Abbildung: siehe amtliche Fassung]
+
+Bild 1: Vertiefung (rechts) mit Ausfahrrampe (links)
 
 2.3.4.2 Mit dem zu prüfenden Fahrzeug ist die Vertiefung gerade über die Kante in Richtung Rampe parallel zur eingezeichneten Fahrtrichtung zu durchfahren. Bei einem mehrspurigen zu prüfenden Fahrzeug ist die Versuchsfahrt zusätzlich mit nur einer Spur durch die Vertiefung zu wiederholen.
 
 2.3.5 Prüfung 2 (Ab- und Auffahrstufe)
 
-2.3.5.1 Aufbau des Fahrbahnelements: Eine Ab- und Auffahrstufe mit 2 cm Höhendifferenz zur Fahrebene (Größe 100 cm x 100 cm).Bild 2: Ab- und Auffahrstufe (von rechts nach links)
+2.3.5.1 Aufbau des Fahrbahnelements:
+
+Eine Ab- und Auffahrstufe mit 2 cm Höhendifferenz zur Fahrebene (Größe 100 cm x 100 cm).
+
+[Abbildung: siehe amtliche Fassung]
+
+Bild 2: Ab- und Auffahrstufe (von rechts nach links)
 
 2.3.5.2 Mit dem zu prüfenden Fahrzeug ist die Vertiefung gerade über die Kante in Richtung Auffahrstufe parallel zur eingezeichneten Fahrtrichtung zu durchfahren. Bei einem mehrspurigen zu prüfenden Fahrzeug ist die Versuchsfahrt zusätzlich mit nur einer Spur durch die Vertiefung zu wiederholen.
 
 2.3.6 Prüfung 3 (Einseitige Absenkung)
 
-2.3.6.1 Aufbau des Fahrbahnelements: Eine Wegstrecke, auf der die Fahrebene in Fahrtrichtung linksseitig auf einer Länge von 100 cm um 10 cm abfällt bzw. rechtsseitig ansteigt (einseitige Absenkung bzw. Auffahrt).Bild 3: Einseitige Absenkung
+2.3.6.1 Aufbau des Fahrbahnelements:
+
+Eine Wegstrecke, auf der die Fahrebene in Fahrtrichtung linksseitig auf einer Länge von 100 cm um 10 cm abfällt bzw. rechtsseitig ansteigt (einseitige Absenkung bzw. Auffahrt).
+
+[Abbildung: siehe amtliche Fassung]
+
+Bild 3: Einseitige Absenkung
 
 2.3.6.2 Mit dem zu prüfenden Fahrzeug ist die einseitig abfallende Wegstrecke ab- und aufwärts parallel zur eingezeichneten Fahrtrichtung zu befahren. Das Kantenprofil des Fahrbahnelements mit einer Höhe von 10 cm muss dabei nicht überfahren werden.
 
 2.3.7 Prüfung 4 (Bordsteinprofil)
 
-2.3.7.1 Aufbau des Fahrbahnelements: Eine Bordsteinkante mit Profil wie in Bild 4 dargestellt und einem Höhenunterschied zwischen Fahrbahnniveau und Bordsteinoberkante von 3 cm.Bild 4: Bordsteinprofil
+2.3.7.1 Aufbau des Fahrbahnelements:
+
+Eine Bordsteinkante mit Profil wie in Bild 4 dargestellt und einem Höhenunterschied zwischen Fahrbahnniveau und Bordsteinoberkante von 3 cm.
+
+[Abbildung: siehe amtliche Fassung]
+
+Bild 4: Bordsteinprofil
 
 2.3.7.2 Mit dem zu prüfenden Fahrzeug ist die Bordsteinkante aufwärts und abwärts unter einem Winkel von 90 Grad und unter einem Winkel von 45 Grad zu überfahren.
 

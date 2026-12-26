@@ -2,7 +2,7 @@
 
 **Abkürzung:** WahlkostenV
 **Ausfertigungsdatum:** 2016-11-08
-**Stand:** Ersetzt V 111-1-7 v. 29.9.2009 I 3220 (WahlKErstV)
+**Hinweis:** Ersetzt V 111-1-7 v. 29.9.2009 I 3220 (WahlKErstV)
 
 ---
 

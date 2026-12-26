@@ -16,3 +16,7 @@
 Der Bundesminister der Justiz
 
 ### Anlage — Prüf- und Gewährzeichen des Königreichs Spanien für gewerbliche Waren
+
+(Inhalt: Nicht darstellbare Abbildung,
+
+Fundstelle: BGBl. I 1983, 936)

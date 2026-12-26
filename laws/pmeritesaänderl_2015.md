@@ -14,3 +14,5 @@ Nach Artikel 6 Absatz 1 des Erlasses über die Genehmigung der Stiftung und Verl
 Die Neufassung der Satzung wird vom Bundesministerium des Innern im Bundesanzeiger veröffentlicht.
 
 ### Schlussformel
+
+Der Bundespräsident

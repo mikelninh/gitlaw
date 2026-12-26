@@ -2,7 +2,8 @@
 
 **Abkürzung:** WaStrG
 **Ausfertigungsdatum:** 1968-04-02
-**Stand:** Neugefasst durch Bek. v. 23.5.2007 I 962; 2008, 1980;
+**Stand:** zuletzt geändert durch Art. 3 G v. 12.8.2025 I Nr. 189
+**Hinweis:** Neugefasst durch Bek. v. 23.5.2007 I 962; 2008, 1980;; Änderung durch Art. 6 G v. 22.7.2026 I Nr. 224 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 
 ---
 
@@ -12,7 +13,13 @@
 
 (1) Bundeswasserstraßen nach diesem Gesetz sind
 
-1. die Binnenwasserstraßen des Bundes, die dem Verkehr mit Güter- und Fahrgastschiffen oder der Sport- und Freizeitschifffahrt mit Wasserfahrzeugen dienen; als solche gelten die in der Anlage 1 aufgeführten Wasserstraßen, dazu gehören auch alle Gewässerteile, a)die mit der Bundeswasserstraße in ihrem Erscheinungsbild als natürliche Einheit anzusehen sind,b)die mit der Bundeswasserstraße durch einen Wasserzufluss oder Wasserabfluss in Verbindung stehen undc)die im Eigentum des Bundes stehen, die mit der Bundeswasserstraße in ihrem Erscheinungsbild als natürliche Einheit anzusehen sind, die mit der Bundeswasserstraße durch einen Wasserzufluss oder Wasserabfluss in Verbindung stehen und die im Eigentum des Bundes stehen,
+1. die Binnenwasserstraßen des Bundes, die dem Verkehr mit Güter- und Fahrgastschiffen oder der Sport- und Freizeitschifffahrt mit Wasserfahrzeugen dienen; als solche gelten die in der Anlage 1 aufgeführten Wasserstraßen, dazu gehören auch alle Gewässerteile,
+
+a) die mit der Bundeswasserstraße in ihrem Erscheinungsbild als natürliche Einheit anzusehen sind,
+
+b) die mit der Bundeswasserstraße durch einen Wasserzufluss oder Wasserabfluss in Verbindung stehen und
+
+c) die im Eigentum des Bundes stehen,
 
 2. die Seewasserstraßen.
 
@@ -28,6 +35,8 @@
 
 2. zur Ausübung des Jagdrechts, der Muschelfischerei, der Schillgewinnung, der Landwirtschaft sowie der aus dem Eigentum sich ergebenden Befugnisse zur Nutzung von Bodenschätzen.
 
+Das Land wird Eigentümer der nach Nummer 1 gewonnenen Land- und Hafenflächen und errichteten Bauwerke. Es kann die Nutzungsbefugnisse nach Nummer 1 und 2 im Einzelfall auf einen Dritten übertragen. Rechte Dritter bleiben unberührt.
+
 (6) Zu den Bundeswasserstraßen gehören auch
 
 1. die bundeseigenen Schifffahrtsanlagen, besonders Schleusen, Schiffshebewerke, Wehre, Schutz-, Liege- und Bauhäfen sowie bundeseigene Talsperren, Speicherbecken und andere Speisungs- und Entlastungsanlagen,
@@ -36,13 +45,13 @@
 
 3. bundeseigene Einrichtungen oder Gewässerteile, die der Erhaltung oder Wiederherstellung der Durchgängigkeit bei Stauanlagen, die von der Wasserstraßen- und Schifffahrtsverwaltung des Bundes errichtet oder betrieben werden, dienen.
 
-(7) Das Bundesministerium für Digitales und Verkehr wird vorbehaltlich des § 2 ermächtigt, die Anlage 1 durch Rechtsverordnung mit Zustimmung des Bundesrates so zu ändern, dass dort aufgeführte Bundeswasserstraßen ganz oder teilweise zusammengefasst oder getrennt, Bezeichnungen für sie festgesetzt oder geändert werden.
+(7) Das Bundesministerium für Verkehr wird vorbehaltlich des § 2 ermächtigt, die Anlage 1 durch Rechtsverordnung mit Zustimmung des Bundesrates so zu ändern, dass dort aufgeführte Bundeswasserstraßen ganz oder teilweise zusammengefasst oder getrennt, Bezeichnungen für sie festgesetzt oder geändert werden.
 
 > (+++ § 1 Abs. 4: Zur Anwendung vgl § 4 Abs. 2 BBPlG +++)
 
 ### § 2 — Bestandsänderung
 
-(1) Soll ein Gewässer Bundeswasserstraße werden oder soll ein Gewässer die Eigenschaft als Bundeswasserstraße verlieren, bedarf es einer Vereinbarung zwischen dem Bund, dem Land und dem bisherigen oder dem künftigen Eigentümer. Den Übergang bewirkt ein Bundesgesetz; das Bundesministerium für Digitales und Verkehr wird ermächtigt, im Einvernehmen mit dem Bundesministerium der Finanzen den Übergang von Gewässern oder Gewässerstrecken mit nur örtlicher Bedeutung durch Rechtsverordnung zu bewirken.
+(1) Soll ein Gewässer Bundeswasserstraße werden oder soll ein Gewässer die Eigenschaft als Bundeswasserstraße verlieren, bedarf es einer Vereinbarung zwischen dem Bund, dem Land und dem bisherigen oder dem künftigen Eigentümer. Den Übergang bewirkt ein Bundesgesetz; das Bundesministerium für Verkehr wird ermächtigt, im Einvernehmen mit dem Bundesministerium der Finanzen den Übergang von Gewässern oder Gewässerstrecken mit nur örtlicher Bedeutung durch Rechtsverordnung zu bewirken.
 
 (2) In Rechtsvorschriften nach Absatz 1 ist die Anlage 1 zu ändern.
 
@@ -54,26 +63,23 @@
 
 (3) Die Absätze 1 und 2 gelten auch für Durchstiche an Bundeswasserstraßen.
 
-## Abschnitt 2: Wahrung der Bedürfnisse der Landeskultur
-und der Wasserwirtschaft
+## Abschnitt 2: Wahrung der Bedürfnisse der Landeskultur und der Wasserwirtschaft
 
 ### § 4 — Einvernehmen mit den Ländern
 
 Bei der Verwaltung, dem Ausbau und dem Neubau von Bundeswasserstraßen sind die Bedürfnisse der Landeskultur und der Wasserwirtschaft im Einvernehmen mit den Ländern zu wahren.
 
-## Abschnitt 3: Befahren mit Wasserfahrzeugen und
-Gemeingebrauch
+## Abschnitt 3: Befahren mit Wasserfahrzeugen und Gemeingebrauch
 
 ### § 5 — Befahren mit Wasserfahrzeugen
 
-Jedermann darf im Rahmen der Vorschriften des Schifffahrtsrechts sowie der Vorschriften dieses Gesetzes die Bundeswasserstraßen mit Wasserfahrzeugen befahren. Das Befahren der bundeseigenen Talsperren und Speicherbecken ist nur zulässig, soweit es durch Rechtsverordnung nach § 46 Nr. 2 gestattet wird. Das Befahren der Bundeswasserstraßen in Naturschutzgebieten und Nationalparken nach den §§ 23 und 24 des Bundesnaturschutzgesetzes kann durch Rechtsverordnung, die das Bundesministerium für Digitales und Verkehr im Einvernehmen mit dem Bundesministerium für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz erlässt, geregelt, eingeschränkt oder untersagt werden, soweit dies zur Erreichung des Schutzzweckes erforderlich ist.
+Jedermann darf im Rahmen der Vorschriften des Schifffahrtsrechts sowie der Vorschriften dieses Gesetzes die Bundeswasserstraßen mit Wasserfahrzeugen befahren. Das Befahren der bundeseigenen Talsperren und Speicherbecken ist nur zulässig, soweit es durch Rechtsverordnung nach § 46 Nr. 2 gestattet wird. Das Befahren der Bundeswasserstraßen in Naturschutzgebieten und Nationalparken nach den §§ 23 und 24 des Bundesnaturschutzgesetzes kann durch Rechtsverordnung, die das Bundesministerium für Verkehr im Einvernehmen mit dem Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit erlässt, geregelt, eingeschränkt oder untersagt werden, soweit dies zur Erreichung des Schutzzweckes erforderlich ist.
 
 ### § 6 — Gemeingebrauch
 
 Durch Rechtsverordnung nach § 46 Nr. 3 kann der Gemeingebrauch geregelt, beschränkt oder untersagt werden, soweit es zur Erhaltung der Bundeswasserstraßen in einem für die Schifffahrt erforderlichen Zustand notwendig ist. Unter der gleichen Voraussetzung können die Behörden der Wasserstraßen- und Schifffahrtsverwaltung des Bundes durch Verfügung den Gemeingebrauch regeln, beschränken oder untersagen.
 
-## Abschnitt 4: Unterhaltung der Bundeswasserstraßen
-und Betrieb der bundeseigenen Schifffahrtsanlagen
+## Abschnitt 4: Unterhaltung der Bundeswasserstraßen und Betrieb der bundeseigenen Schifffahrtsanlagen
 
 ### § 7 — Allgemeine Vorschriften über Unterhaltung und Betrieb
 
@@ -87,7 +93,11 @@ und Betrieb der bundeseigenen Schifffahrtsanlagen
 
 ### § 8 — Umfang der Unterhaltung
 
-(1) Die Unterhaltung der Binnenwasserstraßen (§ 1 Abs. 1 Nr. 1) umfasst die Erhaltung eines ordnungsgemäßen Zustandes für den Wasserabfluss und die Erhaltung der Schiffbarkeit. Zur Unterhaltung gehört auch die Erhaltung von Einrichtungen und Gewässerteilen im Sinne des § 1 Absatz 6 Nummer 3. Bei der Unterhaltung ist den Belangen des Naturhaushalts Rechnung zu tragen; Bild und Erholungswert der Gewässerlandschaft sind zu berücksichtigen. Die natürlichen Lebensgrundlagen sind zu bewahren. Unterhaltungsmaßnahmen müssen die nach §§ 27 bis 31 des Wasserhaushaltsgesetzes maßgebenden Bewirtschaftungsziele beachten und werden so durchgeführt, dass mehr als nur geringfügige Auswirkungen auf den Hochwasserschutz vermieden werden.
+(1) Die Unterhaltung der Binnenwasserstraßen (§ 1 Abs. 1 Nr. 1) umfasst die Erhaltung eines ordnungsgemäßen Zustandes für den Wasserabfluss und die Erhaltung der Schiffbarkeit. Zur Unterhaltung gehört auch die Erhaltung von Einrichtungen und Gewässerteilen im Sinne des § 1 Absatz 6 Nummer 3. Bei der Unterhaltung ist den Belangen des Naturhaushalts Rechnung zu tragen; Bild und Erholungswert der Gewässerlandschaft sind zu berücksichtigen. Die natürlichen Lebensgrundlagen sind zu bewahren. Unterhaltungsmaßnahmen müssen die nach §§ 27 bis 31 des Wasserhaushaltsgesetzes maßgebenden Bewirtschaftungsziele beachten und werden so durchgeführt, dass mehr als nur geringfügige Auswirkungen auf den Hochwasserschutz vermieden werden. Veränderungen im Rahmen eines vollständigen oder teilweisen Ersatzes bundeseigener Schifffahrtsanlagen, die auf den Stand der Technik zurückzuführen sind, stellen keinen Ausbau dar. Unterhaltungsmaßnahmen, welche dem vollständigen oder teilweisen Ersatz bundeseigener Schifffahrtsanlagen dienen, die einen kritischen Bauwerkszustand aufweisen oder bei denen im Hinblick auf das Alter und die standardisierte technische Nutzungsdauer einer derartigen Schifffahrtsanlage statistisch von einem zeitnahen Erfordernis eines vollständigen oder teilweisen Ersatzes auszugehen ist, liegen im überragenden öffentlichen Interesse und dienen der öffentlichen Sicherheit, wenn
+
+1. die Schifffahrtsanlage nicht gesperrt werden kann und ihr Versagen oder der Ausfall ihrer Funktion zu einer Gefährdung der Sicherheit bis hin zu einer Gefahr für Leib und Leben führen kann oder
+
+2. das Versagen der Schifffahrtsanlage oder ihr Ausfall die Verkehrsfunktion von Teilen des Bundeswasserstraßennetzes mit erheblicher verkehrlicher Relevanz unterbrechen oder maßgeblich beeinträchtigen kann.
 
 (2) Wenn es die Erhaltung des ordnungsgemäßen Zustands nach Absatz 1 erfordert, gehören zur Unterhaltung besonders die Räumung, die Freihaltung, der Schutz und die Pflege des Gewässerbettes mit seinen Ufern. Dabei ist auf die Belange der Fischerei Rücksicht zu nehmen.
 
@@ -133,6 +143,8 @@ Anlagen und Einrichtungen in, über oder unter einer Bundeswasserstraße oder an
 
 3. zur wesentlichen Umgestaltung einer Binnenwasserstraße des Bundes (§ 1 Absatz 1 Nummer 1) oder ihrer Ufer (§ 1 Absatz 3) im Sinne des § 67 Absatz 2 Satz 1 und 2 des Wasserhaushaltsgesetzes, soweit die Maßnahmen erforderlich sind, um die Bewirtschaftungsziele nach Maßgabe der §§ 27 bis 31 des Wasserhaushaltsgesetzes zu erreichen; hierzu gehören nicht Maßnahmen, die überwiegend zum Zwecke des Hochwasserschutzes oder der Verbesserung der physikalischen oder chemischen Beschaffenheit des Wassers durchgeführt werden.
 
+Zu den Maßnahmen nach Satz 1 Nummer 3 gehören auch solche Maßnahmen, bei denen Gewässerteile nach § 1 Absatz 1 Nummer 1 letzter Halbsatz entstehen, die einen räumlichen Zusammenhang mit der Binnenwasserstraße aufweisen, auch wenn sie sich vor der Ausbaumaßnahme außerhalb des Ufers der Binnenwasserstraße befanden. Ausbaumaßnahmen nach Satz 1 Nummer 3 sind durchzuführen, soweit es die dort genannten Bewirtschaftungsziele nach Maßgabe der §§ 27 bis 31 des Wasserhaushaltsgesetzes erfordern. Für die Beseitigung einer Bundeswasserstraße gelten die Vorschriften über den Ausbau entsprechend.
+
 (3) Gesetzliche oder vertragliche Bestimmungen, die zum Ausbau oder Neubau Beitragsleistungen Dritter vorsehen oder nach denen die Leistungen Dritten auferlegt werden können, bleiben unberührt.
 
 (4) Ausbauverpflichtungen des Bundes nach dem Nachtrag zu dem Gesetz über den Staatsvertrag betreffend den Übergang der Wasserstraßen von den Ländern auf das Reich vom 18. Februar 1922 (RGBl. I S. 222) bleiben unberührt.
@@ -145,7 +157,7 @@ Anlagen und Einrichtungen in, über oder unter einer Bundeswasserstraße oder an
 
 ### § 13 — Planungen
 
-(1) Das Bundesministerium für Digitales und Verkehr bestimmt im Einvernehmen mit der zuständigen Landesbehörde die Planung und Linienführung der Bundeswasserstraßen. Bei der Bestimmung der Linienführung sind die von dem Vorhaben berührten öffentlichen Belange einschließlich der Umweltverträglichkeit im Rahmen der Abwägung zu berücksichtigen.
+(1) Das Bundesministerium für Verkehr bestimmt im Einvernehmen mit der zuständigen Landesbehörde die Planung und Linienführung der Bundeswasserstraßen. Bei der Bestimmung der Linienführung sind die von dem Vorhaben berührten öffentlichen Belange einschließlich der Umweltverträglichkeit im Rahmen der Abwägung zu berücksichtigen.
 
 (2) (weggefallen)
 
@@ -157,47 +169,31 @@ Anlagen und Einrichtungen in, über oder unter einer Bundeswasserstraße oder an
 
 (1a) und (1b) (weggefallen)
 
-(2) Ist das Planfeststellungsverfahren eingeleitet, kann die Generaldirektion Wasserstraßen und Schifffahrt nach Anhörung der zuständigen Landesbehörde und der anliegenden Gemeinden und Gemeindeverbände eine vorläufige Anordnung erlassen, in der vorbereitende Maßnahmen oder Teilmaßnahmen zum Ausbau oder Neubau festgesetzt werden,
+(2) Ist das Planfeststellungs- oder Plangenehmigungsverfahren eingeleitet, kann die Planfeststellungsbehörde nach Anhörung der zuständigen Landesbehörde und der betroffenen Gemeinden und Gemeindeverbände eine vorläufige Anordnung erlassen, in der vorbereitende Maßnahmen oder Teilmaßnahmen zum Ausbau oder Neubau festgesetzt werden, wenn
 
-1. soweit es sich um reversible Maßnahmen handelt,
+1. an dem vorzeitigen Beginn ein öffentliches Interesse besteht und
 
-2. wenn Gründe des Wohls der Allgemeinheit den alsbaldigen Beginn der Arbeiten erfordern,
+2. die nach § 74 Absatz 2 des Verwaltungsverfahrensgesetzes und die nach § 14b Absatz 1 Nummer 1 zu berücksichtigenden Interessen gewahrt werden.
 
-3. wenn mit einer Entscheidung zugunsten des Trägers des Vorhabens gerechnet werden kann und
+In der vorläufigen Anordnung sind die Auflagen zur Sicherung dieser Interessen und der Umfang der vorläufig zulässigen Maßnahmen festzulegen. Die vorläufige Anordnung berechtigt nicht zu einer wesentlichen Veränderung des Wasserstandes oder der Strömungsverhältnisse. Sie ist den betroffenen Gemeinden und Gemeindeverbänden sowie den Beteiligten zuzustellen oder ihr Inhalt ist öffentlich bekannt zu machen. Im Fall der Bekanntmachung im Internet gilt die vorläufige Anordnung zwei Wochen nach der elektronischen Veröffentlichung als bekannt gegeben; hierauf ist bei der Veröffentlichung hinzuweisen. Die vorläufige Anordnung ersetzt nicht die Planfeststellung. Soweit Maßnahmen durch die Planfeststellung für unzulässig erklärt sind, ist ein mit dem früheren Zustand im Wesentlichen gleichartiger Zustand herzustellen. Dies gilt auch, wenn der Antrag auf Planfeststellung zurückgenommen wurde. Der Betroffene ist zu entschädigen, soweit ein Schaden eingetreten ist, der durch die Herstellung eines mit dem früheren Zustand im Wesentlichen gleichartigen Zustands nicht ausgeglichen wird. Rechtsbehelfe gegen die vorläufige Anordnung haben keine aufschiebende Wirkung; ein Vorverfahren findet nicht statt. § 14e gilt entsprechend.
 
-4. wenn die nach § 74 Absatz 2 des Verwaltungsverfahrensgesetzes und nach § 14b Nummer 1 zu berücksichtigenden Interessen gewahrt werden.
-
-(3) Soweit das Vorhaben Belange der Landeskultur oder der Wasserwirtschaft berührt, bedürfen die Feststellung des Planes, die Genehmigung und die vorläufige Anordnung des Einvernehmens mit der zuständigen Landesbehörde. Über die Erteilung des Einvernehmens ist innerhalb von drei Monaten nach Übermittlung des Entscheidungsentwurfs zu entscheiden.
+(3) Soweit das Vorhaben Belange der Landeskultur oder der Wasserwirtschaft berührt, bedürfen die Feststellung des Planes, die Genehmigung und die vorläufige Anordnung des Einvernehmens mit der zuständigen Landesbehörde. Über die Erteilung des Einvernehmens ist innerhalb von drei Monaten nach Übermittlung des Entscheidungsentwurfs zu entscheiden. Eine Verlängerung dieser Frist ist ausgeschlossen. Wird das Einvernehmen nicht innerhalb dieser Frist ausdrücklich verweigert, gilt es als erteilt. Für eine vorläufige Anordnung kann die Planfeststellungsbehörde eine kürzere Frist bestimmen; die Sätze 3 und 4 gelten entsprechend.
 
 ### § 14a — Anhörungsverfahren
 
-(1) Für das Anhörungsverfahren und das Beteiligungsverfahren gelten § 73 des Verwaltungsverfahrensgesetzes und die §§ 17 bis 19 sowie 21 des Gesetzes über die Umweltverträglichkeitsprüfung nach Maßgabe der folgenden Absätze. Das Gleiche gilt für die Behörden- und Öffentlichkeitsbeteiligung nach den §§ 58 und 59 sowie den §§ 62 und 63 des Gesetzes über die Umweltverträglichkeitsprüfung.
+(1) Für das Anhörungsverfahren und das Beteiligungsverfahren gelten die §§ 27a, 27b, 27c und 72 bis 73c des Verwaltungsverfahrensgesetzes und die §§ 17 bis 19 sowie 21 des Gesetzes über die Umweltverträglichkeitsprüfung nach Maßgabe des Absatzes 2. Das Gleiche gilt für die Behörden- und Öffentlichkeitsbeteiligung nach den §§ 58, 59 sowie 62 und 63 des Gesetzes über die Umweltverträglichkeitsprüfung.
 
-(2) Die Anhörungsbehörde soll
-
-1. von dem Träger des Vorhabens verlangen, den Plan ausschließlich oder ergänzend in einem verkehrsüblichen und von der Anhörungsbehörde vorgegebenen elektronischen Format einzureichen;
-
-2. den Behörden, deren Aufgabenbereich durch das Vorhaben berührt wird, den Plan auch ausschließlich elektronisch zugänglich machen;
-
-3. von den Behörden, deren Aufgabenbereich durch das Vorhaben berührt wird, verlangen, ihre Stellungnahmen nach § 73 Absatz 2 und 3a des Verwaltungsverfahrensgesetzes sowie nach § 17 Absatz 2 des Gesetzes über die Umweltverträglichkeitsprüfung elektronisch zu übermitteln.
-
-(3) Die Anhörungsbehörde soll die Auslegung des Plans und der Unterlagen nach § 19 Absatz 2 des Gesetzes über die Umweltverträglichkeitsprüfung durch die Veröffentlichung der Unterlagen auf ihrer Internetseite bewirken. Auf Verlangen eines Beteiligten, das während der Dauer der Beteiligung an die Anhörungsbehörde zu richten ist, ist ihm eine leicht zu erreichende Zugangsmöglichkeit zur Verfügung zu stellen. Abweichend von § 73 Absatz 5 Satz 1 des Verwaltungsverfahrensgesetzes erfolgt die Bekanntmachung durch die Anhörungsbehörde; Satz 1 gilt entsprechend. Die Bekanntmachung erfolgt zusätzlich in örtlichen Tageszeitungen, in deren Verbreitungsgebiet sich das Vorhaben voraussichtlich auswirken wird. Die Anhörungsbehörde hat in der Bekanntmachung darauf hinzuweisen, dass und wo der Plan elektronisch veröffentlicht wird und dass eine leicht zu erreichende Zugangsmöglichkeit zur Verfügung gestellt werden kann.
-
-(4) Einwendungen und Stellungnahmen sind gegenüber der Anhörungsbehörde abzugeben. Sie sollen elektronisch übermittelt werden. Eine schriftliche Übermittlung ist ebenfalls möglich. Die Anhörungsbehörde hat in der Bekanntmachung darauf hinzuweisen.
-
-(5) Die Anhörungsbehörde kann auf eine Erörterung nach § 73 Absatz 6 des Verwaltungsverfahrensgesetzes und § 18 Absatz 1 Satz 4 des Gesetzes über die Umweltverträglichkeitsprüfung verzichten. Soll ein im Internet veröffentlichter oder ausgelegter Plan geändert werden, so soll von der Erörterung im Sinne des § 73 Absatz 6 des Verwaltungsverfahrensgesetzes und des § 18 Absatz 1 Satz 4 des Gesetzes über die Umweltverträglichkeitsprüfung abgesehen werden.
-
-(6) Die Anhörungsbehörde kann eine Erörterung nach § 73 Absatz 6 des Verwaltungsverfahrensgesetzes und § 18 Absatz 1 Satz 4 des Gesetzes über die Umweltverträglichkeitsprüfung ganz oder teilweise in digitalen Formaten durchführen. In diesem Fall hat sie in der Bekanntmachung darauf hinzuweisen, dass und wie die Erörterung in einem digitalen Format durchgeführt wird.
-
-(7) Soweit Stellungnahmen, Einwendungen oder sonstige Erklärungen elektronisch übermittelt werden können oder der Plan oder sonstige Unterlagen in einem elektronischen Format veröffentlicht oder zugänglich gemacht werden, haben die Anhörungsbehörde und die Planfeststellungsbehörde die technische Ausgestaltung zu bestimmen.
-
-(8) Die Durchführung informeller Beteiligungsformate ist möglich. Diese Beteiligungsformate sind von dem Planfeststellungsverfahren unabhängig und dürfen sein Ergebnis nicht vorwegnehmen.
+(2) Die Planfeststellungsbehörde kann auf eine Erörterung nach § 73b des Verwaltungsverfahrensgesetzes und § 18 Absatz 1 Satz 4 des Gesetzes über die Umweltverträglichkeitsprüfung verzichten. Soll ein ausgelegter Plan geändert werden, so soll von der Erörterung im Sinne des § 73b des Verwaltungsverfahrensgesetzes und des § 18 Absatz 1 Satz 4 des Gesetzes über die Umweltverträglichkeitsprüfung abgesehen werden.
 
 ### § 14b — Planfeststellungsbeschluss, Plangenehmigung
 
-(1) Für Planfeststellungsbeschluss und Plangenehmigung gilt § 74 des Verwaltungsverfahrensgesetzes mit folgenden Maßgaben:
+Für Planfeststellungsbeschluss und Plangenehmigung gelten die §§ 74 und 74a des Verwaltungsverfahrensgesetzes mit folgenden Maßgaben:
 
-1. Die Planfeststellungsbehörde hat dem Träger des Vorhabens Vorkehrungen oder die Errichtung und Unterhaltung von Anlagen auch dann aufzuerlegen, wenn erhebliche Nachteile dadurch zu erwarten sind, dassa)der Wasserstand verändert wird oderb)eine Gewässerbenutzung, die auf einer Erlaubnis oder anderen Befugnis beruht, beeinträchtigt wird. der Wasserstand verändert wird oder eine Gewässerbenutzung, die auf einer Erlaubnis oder anderen Befugnis beruht, beeinträchtigt wird.
+1. Die Planfeststellungsbehörde hat dem Träger des Vorhabens Vorkehrungen oder die Errichtung und Unterhaltung von Anlagen auch dann aufzuerlegen, wenn erhebliche Nachteile dadurch zu erwarten sind, dass
+
+a) der Wasserstand verändert wird oder
+
+b) eine Gewässerbenutzung, die auf einer Erlaubnis oder anderen Befugnis beruht, beeinträchtigt wird.
 
 2. Die Regelung einer Entschädigung bleibt dem Entschädigungsverfahren vorbehalten.
 
@@ -205,29 +201,21 @@ Anlagen und Einrichtungen in, über oder unter einer Bundeswasserstraße oder an
 
 4. Zur Sicherung des Beweises von Tatsachen, die für den Planfeststellungsbeschluss oder eine Plangenehmigung von Bedeutung sein können, besonders zur Feststellung des Zustandes einer Sache, kann die Planfeststellungsbehörde – auch vor Erlass des Planfeststellungsbeschlusses oder der Plangenehmigung – durch eine selbständige Beweissicherungsanordnung die erforderlichen Maßnahmen anordnen, wenn sonst die Feststellung unmöglich oder wesentlich erschwert werden würde.
 
-5. Für Anträge auf Fortsetzung des Verfahrens bei vorbehaltenen Entscheidungen ist § 75 Abs. 3 des Verwaltungsverfahrensgesetzes anzuwenden.
+5. Für Anträge auf Fortsetzung des Verfahrens bei vorbehaltenen Entscheidungen ist § 75 Absatz 5 des Verwaltungsverfahrensgesetzes anzuwenden.
 
-6. Die Planfeststellung ist zu versagen, wenn von dem Ausbau oder Neubaua)eine Beeinträchtigung des Wohls der Allgemeinheit zu erwarten ist, die nicht durch Auflagen verhütet oder ausgeglichen werden kann, oderb)nachteilige Wirkungen auf das Recht eines anderen oder der in Nummer 1 bezeichneten Art zu erwarten sind, die nicht durch Auflagen verhütet oder ausgeglichen werden können, der Berechtigte fristgemäß Einwendungen erhoben hat und der Ausbau oder Neubau nicht dem Wohl der Allgemeinheit dient. eine Beeinträchtigung des Wohls der Allgemeinheit zu erwarten ist, die nicht durch Auflagen verhütet oder ausgeglichen werden kann, oder nachteilige Wirkungen auf das Recht eines anderen oder der in Nummer 1 bezeichneten Art zu erwarten sind, die nicht durch Auflagen verhütet oder ausgeglichen werden können, der Berechtigte fristgemäß Einwendungen erhoben hat und der Ausbau oder Neubau nicht dem Wohl der Allgemeinheit dient.
+6. Die Planfeststellung ist zu versagen, wenn von dem Ausbau oder Neubau
 
-(2) Abweichend von § 74 Absatz 6 Satz 1 Nummer 3 des Verwaltungsverfahrensgesetzes kann für ein Vorhaben, für das nach dem Gesetz über die Umweltverträglichkeitsprüfung eine Umweltverträglichkeitsprüfung durchzuführen ist, an Stelle eines Planfeststellungsbeschlusses eine Plangenehmigung erteilt werden. § 14a gilt entsprechend. Im Übrigen findet das Gesetz über die Umweltverträglichkeitsprüfung mit Ausnahme des § 21 Absatz 3 Anwendung.
+a) eine Beeinträchtigung des Wohls der Allgemeinheit zu erwarten ist, die nicht durch Auflagen verhütet oder ausgeglichen werden kann, oder
 
-(3) Abweichend von § 74 Absatz 4, 5 und 6 Satz 2 dritter Halbsatz des Verwaltungsverfahrensgesetzes und § 27 Absatz 1 Satz 1 des Gesetzes über die Umweltverträglichkeitsprüfung können die Zustellung, Auslegung und Bekanntmachung der Auslegung des Planfeststellungsbeschlusses oder der Plangenehmigung dadurch erfolgen, dass die Entscheidung mit einer Rechtsbehelfsbelehrung und dem festgestellten Plan für zwei Wochen auf der Internetseite der Planfeststellungsbehörde veröffentlicht wird. Zusätzlich ist der verfügende Teil des Planfeststellungsbeschlusses, die Rechtsbehelfsbelehrung und ein Hinweis auf die Veröffentlichung auf der Internetseite der Planfeststellungsbehörde verbunden mit dem Hinweis auf leicht zu erreichende Zugangsmöglichkeiten in den örtlichen Tageszeitungen bekanntzumachen, in deren Verbreitungsgebiet sich das Vorhaben voraussichtlich auswirken wird; auf Auflagen ist hinzuweisen. Auf Verlangen eines Beteiligten, das bis zum Ablauf der Rechtsbehelfsfrist an die Planfeststellungsbehörde zu richten ist, ist ihm eine leicht zu erreichende Zugangsmöglichkeit zur Verfügung zu stellen. Im Fall des elektronischen Zugänglichmachens gilt mit dem Ende der Veröffentlichungsfrist die Entscheidung dem Träger des Vorhabens, den Betroffenen und denjenigen gegenüber, die Einwendungen erhoben haben, als zugestellt; hierauf ist in der Bekanntmachung hinzuweisen. Die Unterlagen nach Satz 1 sollen nach Ablauf der Veröffentlichungsfrist bis zum Ende der Rechtsbehelfsfrist zur Information im Internet veröffentlicht werden.
+b) nachteilige Wirkungen auf das Recht eines anderen oder der in Nummer 1 bezeichneten Art zu erwarten sind, die nicht durch Auflagen verhütet oder ausgeglichen werden können, der Berechtigte fristgemäß Einwendungen erhoben hat und der Ausbau oder Neubau nicht dem Wohl der Allgemeinheit dient.
 
-### § 14c — Rechtswirkungen der Planfeststellung und der Plangenehmigung
+Die Planfeststellung für einen Ausbau nach § 12 Absatz 2 Satz 1 Nummer 3 darf im Übrigen nur erfolgen, wenn die Voraussetzungen des § 68 Absatz 3 des Wasserhaushaltsgesetzes vorliegen.
 
-Für die Rechtswirkungen der Planfeststellung und Plangenehmigung gilt § 75 des Verwaltungsverfahrensgesetzes mit folgenden Maßgaben:
-
-1. Wird mit der Durchführung des Plans nicht innerhalb von zehn Jahren nach Eintritt der Unanfechtbarkeit begonnen, so tritt er außer Kraft, es sei denn, er wird vorher auf Antrag des Trägers des Vorhabens von der Planfeststellungsbehörde um höchstens fünf Jahre verlängert.
-
-2. Vor der Entscheidung nach Nummer 1 ist eine auf den Antrag begrenzte Anhörung nach dem für die Planfeststellung oder für die Plangenehmigung vorgeschriebenen Verfahren durchzuführen.
-
-3. Für die Zustellung, Veröffentlichung im Internet oder Auslegung sowie die Anfechtung der Entscheidung über die Verlängerung sind die Bestimmungen über den Planfeststellungsbeschluss entsprechend anzuwenden.
-
-4. Wird eine Planergänzung oder ein ergänzendes Verfahren nach § 75 Absatz 1a Satz 2 des Verwaltungsverfahrensgesetzes erforderlich und wird diese Planergänzung oder dieses ergänzende Verfahren unverzüglich betrieben, so bleibt die Durchführung des Vorhabens zulässig, soweit es von der Planergänzung oder dem Ergebnis des ergänzenden Verfahrens offensichtlich nicht berührt ist.
+### § 14c — (weggefallen)
 
 ### § 14d — Planänderung vor Fertigstellung des Vorhabens
 
-Für die Planergänzung und das ergänzende Verfahren im Sinne des § 75 Abs. 1a Satz 2 des Verwaltungsverfahrensgesetzes und für die Planänderung vor Fertigstellung des Vorhabens gilt § 76 des Verwaltungsverfahrensgesetzes mit der Maßgabe, dass im Falle des § 76 Abs. 1 des Verwaltungsverfahrensgesetzes von einer Erörterung im Sinne des § 73 Abs. 6 des Verwaltungsverfahrensgesetzes und des § 18 Absatz 1 Satz 4 des Gesetzes über die Umweltverträglichkeitsprüfung abgesehen werden kann. Im Übrigen gelten für das neue Verfahren die Vorschriften dieses Gesetzes.
+Für die Planergänzung und das ergänzende Verfahren im Sinne des § 75 Absatz 2 des Verwaltungsverfahrensgesetzes und für die Planänderung vor Fertigstellung des Vorhabens gilt § 76 des Verwaltungsverfahrensgesetzes mit der Maßgabe, dass im Falle des § 76 Absatz 1 des Verwaltungsverfahrensgesetzes von einer Erörterung im Sinne des § 73b des Verwaltungsverfahrensgesetzes und des § 18 Absatz 1 Satz 4 des Gesetzes über die Umweltverträglichkeitsprüfung abgesehen werden kann. Im Übrigen gelten für das neue Verfahren die Vorschriften dieses Gesetzes.
 
 ### § 14e — Rechtsbehelfe
 
@@ -243,29 +231,21 @@ Für die Planergänzung und das ergänzende Verfahren im Sinne des § 75 Abs. 1a
 
 5. der besonderen Funktion zur Beseitigung schwerwiegender Verkehrsengpässe
 
+in der Anlage 2 aufgeführt sind.
+
 (2) Der Antrag auf Anordnung der aufschiebenden Wirkung der Anfechtungsklage gegen einen Planfeststellungsbeschluss oder eine Plangenehmigung nach § 80 Absatz 5 Satz 1 der Verwaltungsgerichtsordnung kann nur innerhalb eines Monats nach der Zustellung des Planfeststellungsbeschlusses oder der Plangenehmigung gestellt und begründet werden. Darauf ist in der Rechtsbehelfsbelehrung hinzuweisen. § 58 der Verwaltungsgerichtsordnung gilt entsprechend. Treten später Tatsachen ein, die die Anordnung der aufschiebenden Wirkung rechtfertigen, so kann der durch den Planfeststellungsbeschluss oder die Plangenehmigung Beschwerte einen hierauf gestützten Antrag nach § 80 Absatz 5 Satz 1 der Verwaltungsgerichtsordnung innerhalb einer Frist von einem Monat stellen und begründen. Die Frist beginnt mit dem Zeitpunkt, in dem der Beschwerte von den Tatsachen Kenntnis erlangt.
 
-(3) Der Kläger hat innerhalb einer Frist von zehn Wochen ab Klageerhebung die zur Begründung seiner Klage dienenden Tatsachen und Beweismittel anzugeben. Erklärungen und Beweismittel, die erst nach Ablauf dieser Frist vorgebracht werden, sind nur zuzulassen, wenn der Kläger die Verspätung genügend entschuldigt. Der Entschuldigungsgrund ist auf Verlangen des Gerichts glaubhaft zu machen. Satz 2 gilt nicht, wenn es mit geringem Aufwand möglich ist, den Sachverhalt auch ohne Mitwirkung des Klägers zu ermitteln. Die Frist nach Satz 1 kann durch den Vorsitzenden oder den Berichterstatter auf Antrag verlängert werden, wenn der Kläger in dem Verfahren, in dem die angefochtene Entscheidung ergangen ist, keine Möglichkeit der Beteiligung hatte. § 6 des Umwelt-Rechtsbehelfsgesetzes ist nicht anzuwenden.
+(2a) Der gesetzliche Sofortvollzug kann mit der Begründung, dass sich der Baubeginn verzögert, nur dann von der Planfeststellungsbehörde oder dem Gericht ausgesetzt werden, wenn sich der Baubeginn um mindestens vier Jahre verzögert. Der gesetzliche Sofortvollzug kann nicht mit der Begründung, dass noch keine Haushaltsmittel für das Vorhaben bereitgestellt wurden oder dies nicht absehbar ist, von der Planfeststellungsbehörde oder dem Gericht ausgesetzt werden.
+
+(3) Der Kläger hat innerhalb einer Frist von zehn Wochen ab Klageerhebung die zur Begründung seiner Klage dienenden Tatsachen und Beweismittel anzugeben. Erklärungen und Beweismittel, die erst nach Ablauf dieser Frist vorgebracht werden, sind nur zuzulassen, wenn der Kläger die Verspätung genügend entschuldigt. Der Entschuldigungsgrund ist auf Verlangen des Gerichts glaubhaft zu machen. Satz 2 gilt nicht, wenn es mit geringem Aufwand möglich ist, den Sachverhalt auch ohne Mitwirkung des Klägers zu ermitteln. Die Frist kann durch den Vorsitzenden oder den Berichterstatter auf Antrag verlängert werden, wenn der Kläger in dem Verfahren, in dem die angefochtene Entscheidung ergangen ist, keine Möglichkeit der Beteiligung hatte. § 6 des Umwelt-Rechtsbehelfsgesetzes ist nicht anzuwenden. Die Sätze 1 bis 6 gelten entsprechend für Fälle, in denen das gerichtliche Verfahren zur Durchführung eines Planergänzungs- oder Planänderungsverfahrens ausgesetzt wurde und später fortgesetzt wird; die Frist läuft ab Fortsetzung des gerichtlichen Verfahrens.
 
 ### § 14f — Projektmanager
 
-Die Generaldirektion Wasserstraßen und Schifffahrt kann einen Dritten mit der Vorbereitung und Durchführung von Verfahrensschritten, insbesondere
-
-1. der Erstellung von Verfahrensleitplänen unter Bestimmung von Verfahrensabschnitten und Zwischenterminen,
-
-2. der Fristenkontrolle,
-
-3. der Koordinierung von erforderlichen Sachverständigengutachten,
-
-4. der ersten Auswertung der eingereichten Stellungnahmen,
-
-5. der organisatorischen Vorbereitung eines Erörterungstermins und
-
-6. der Leitung eines Erörterungstermins,
+§ 73d des Verwaltungsverfahrensgesetzes gilt mit der Maßgabe, dass der Träger des Vorhabens die Kosten der Beauftragung eines Dritten trägt, wenn die Beauftragung auf seinen Vorschlag oder mit seiner Zustimmung erfolgt.
 
 ### § 15 — Veränderungssperre, Vorkaufsrecht
 
-(1) Sobald der Plan auf der Internetseite der Planfeststellungsbehörde veröffentlicht, ausgelegt oder andere Gelegenheit gegeben ist, den Plan einzusehen (§ 73 Absatz 3 des Verwaltungsverfahrensgesetzes), dürfen auf den vom Plan betroffenen Flächen bis zu ihrer Inanspruchnahme wesentlich wertsteigernde oder die geplanten Baumaßnahmen erheblich erschwerende Veränderungen nicht vorgenommen werden (Veränderungssperre). Veränderungen, die in rechtlich zulässiger Weise vorher begonnen worden sind, Unterhaltungsarbeiten und die Fortführung einer bisher ausgeübten Nutzung werden davon nicht berührt. Unzulässige Veränderungen bleiben bei der Anordnung von Vorkehrungen und Anlagen (§ 74 Absatz 2 des Verwaltungsverfahrensgesetzes) und im Entschädigungsverfahren unberücksichtigt.
+(1) Sobald der Plan ausgelegt ist oder andere Gelegenheit gegeben ist, den Plan einzusehen (§ 73 Absatz 1 des Verwaltungsverfahrensgesetzes), dürfen auf den vom Plan betroffenen Flächen bis zu ihrer Inanspruchnahme wesentlich wertsteigernde oder die geplanten Baumaßnahmen erheblich erschwerende Veränderungen nicht vorgenommen werden (Veränderungssperre). Veränderungen, die in rechtlich zulässiger Weise vorher begonnen worden sind, Unterhaltungsarbeiten und die Fortführung einer bisher ausgeübten Nutzung werden davon nicht berührt. Unzulässige Veränderungen bleiben bei der Anordnung von Vorkehrungen und Anlagen (§ 74 Absatz 2 des Verwaltungsverfahrensgesetzes) und im Entschädigungsverfahren unberücksichtigt.
 
 (2) Dauert die Veränderungssperre über vier Jahre, können die Eigentümer für die dadurch entstandenen Vermögensnachteile Entschädigung verlangen.
 
@@ -275,27 +255,29 @@ Die Generaldirektion Wasserstraßen und Schifffahrt kann einen Dritten mit der V
 
 (1) Eigentümer und sonstige Nutzungsberechtigte haben zur Vorbereitung der Planung und der Baudurchführung notwendige Kampfmittelräumungen, archäologische Untersuchungen und Bergungen sowie Vermessungen, Boden- und Grundwasseruntersuchungen einschließlich der vorübergehenden Anbringung von Markierungszeichen und sonstige Vorarbeiten durch den Träger des Vorhabens oder von ihm Beauftragte zu dulden. Wohnungen dürfen nur mit Zustimmung des Wohnungsinhabers betreten werden. Satz 2 gilt nicht für Arbeits-, Betriebs- oder Geschäftsräume während der jeweiligen Arbeits-, Geschäfts- oder Aufenthaltszeiten.
 
-(2) Die Absicht, Vorarbeiten im Sinne des Absatzes 1 Satz 1 auszuführen, ist dem Eigentümer oder sonstigen Nutzungsberechtigten mindestens zwei Wochen vorher unmittelbar oder durch ortsübliche Bekanntmachung in den Gemeinden, in deren Bereich die Vorarbeiten durchzuführen sind, bekannt zu geben.
+(2) Die Absicht, Vorarbeiten im Sinne des Absatzes 1 Satz 1 auszuführen, ist durch den Träger des Vorhabens dem Eigentümer oder sonstigen Nutzungsberechtigten mindestens zwei Wochen vorher unmittelbar oder durch öffentliche Bekanntmachung bekannt zu geben.
 
 (3) Ein Eigentümer oder sonstiger Nutzungsberechtigter kann eine Entschädigung verlangen, wenn ihm durch eine Maßnahme nach Absatz 1 unmittelbare Vermögensnachteile entstehen.
 
 (4) § 11 Abs. 4 gilt entsprechend.
 
-### § 17 — Veröffentlichung im Internet
+(5) Ein Rechtsbehelf gegen eine Duldungsanordnung einschließlich damit verbundener Vollstreckungsmaßnahmen nach dem Verwaltungsvollstreckungsgesetz hat keine aufschiebende Wirkung; ein Vorverfahren findet nicht statt. Der Antrag auf Anordnung der aufschiebenden Wirkung nach § 80 Absatz 5 Satz 1 der Verwaltungsgerichtsordnung kann nur innerhalb eines Monats nach der Bekanntgabe der Duldungsanordnung gestellt und begründet werden. Darauf ist in der Rechtsbehelfsbelehrung hinzuweisen. § 58 der Verwaltungsgerichtsordnung ist entsprechend anzuwenden.
 
-Wird der Plan nicht nach § 14a Absatz 3 Satz 1 dieses Gesetzes, § 27a Absatz 1 des Verwaltungsverfahrensgesetzes oder § 20 des Gesetzes über die Umweltverträglichkeitsprüfung im Internet veröffentlicht, ist dieser vom Träger des Vorhabens auf seiner Internetseite zu veröffentlichen. § 23 des Gesetzes über die Umweltverträglichkeitsprüfung gilt entsprechend. Maßgeblich ist der Inhalt des im Rahmen des Genehmigungsverfahrens zur Einsicht ausgelegten Plans. Hierauf ist bei der Veröffentlichung hinzuweisen.
+### § 17 — (weggefallen)
 
 ### § 18 — Planfeststellungsverfahren bei Vorhaben im transeuropäischen Verkehrsnetz
 
-(1) Wird ein Planfeststellungsverfahren oder ein Plangenehmigungsverfahren für ein Vorhaben durchgeführt, das
+(1) Ein Planfeststellungsverfahren oder ein Plangenehmigungsverfahren ist innerhalb von vier Jahren abzuschließen, wenn das Vorhaben
 
-1. im Kernnetzkorridor nach Anlage 3 gelegen ist, oder
+1. auf den von der Europäischen Union vorermittelten Abschnitten grenzüberschreitender oder fehlender Verbindungen nach Anlage 3 gelegen ist oder
 
-2. im Kernnetzkorridor nach Anlage 4 gelegen ist und dessen geschätzte Gesamtkosten zum Zeitpunkt der Einleitung des Planfeststellungsverfahrens oder des Plangenehmigungsverfahrens 300 000 000 Euro überschreiten,
+2. in einem Europäischen Verkehrskorridor nach Anhang III zu der Verordnung (EU) 2024/1679 gelegen ist und seine geschätzten Gesamtkosten zum Zeitpunkt der Einleitung des Verfahrens 300 000 000 Euro überschreiten.
 
-(2) Die Planfeststellungsbehörde hat dem Vorhabenträger auf dessen Antrag Auskunft über die bei Vorlage des Plans nach § 73 Absatz 1 des Verwaltungsverfahrensgesetzes beizubringenden Informationen und Unterlagen zu erteilen. Weist das Vorhaben bei Eingang des Plans nach § 73 Absatz 1 des Verwaltungsverfahrensgesetzes nicht die erforderliche Reife auf, so ist der Antrag auf Einleitung des Verfahrens zur Planfeststellung oder Plangenehmigung spätestens vier Monate nach seinem Eingang bei der zuständigen Behörde abzulehnen.
+Die Frist beginnt mit dem Eingang des Plans nach § 72a Absatz 1 des Verwaltungsverfahrensgesetzes bei der Planfeststellungsbehörde. Die Planfeststellungsbehörde sowie alle am Verfahren beteiligten Behörden des Bundes und der Länder sind bestrebt, dem Verfahren nach Satz 1 Vorrang bei der Bearbeitung einzuräumen. Dabei ist das Beschleunigungsinteresse anderer Vorhaben, die im überragenden öffentlichen Interesse liegen, zu beachten. Vorhaben nach Satz 1 liegen im überragenden öffentlichen Interesse und dienen der öffentlichen Sicherheit. Die Verwirklichung eines Vorhabens nach Satz 1 ist von militärischer Relevanz und daher als vorrangiger Belang in die jeweils durchzuführenden Schutzgüterabwägungen einzubringen.
 
-(3) Auf Antrag der Planfeststellungsbehörde kann das Bundesministerium für Digitales und Verkehr die Frist nach Absatz 1 Satz 1 verlängern. Im Antrag sind die Gründe für die Fristüberschreitung darzulegen. Eine weitere Verlängerung kann unter denselben Bedingungen einmal gewährt werden.
+(2) Die Planfeststellungsbehörde hat dem Vorhabenträger auf dessen Antrag Auskunft über die bei Vorlage des Plans nach § 72a Absatz 1 des Verwaltungsverfahrensgesetzes beizubringenden Informationen und Unterlagen zu erteilen. Weist das Vorhaben bei Eingang des Plans nach § 72a Absatz 1 des Verwaltungsverfahrensgesetzes nicht die erforderliche Reife auf, so ist der Antrag auf Einleitung des Verfahrens zur Planfeststellung oder Plangenehmigung spätestens vier Monate nach seinem Eingang bei der zuständigen Behörde abzulehnen.
+
+(3) Auf Antrag der Planfeststellungsbehörde kann das Bundesministerium für Verkehr die Frist nach Absatz 1 Satz 1 verlängern. Im Antrag sind die Gründe für die Fristüberschreitung darzulegen. Eine weitere Verlängerung kann unter denselben Bedingungen einmal gewährt werden.
 
 (4) Die Absätze 1 bis 3 finden keine Anwendung auf Vorhaben, deren Plan vor dem 10. August 2023 bei der Anhörungsbehörde und Planfeststellungsbehörde eingereicht wurde.
 
@@ -303,13 +285,13 @@ Wird der Plan nicht nach § 14a Absatz 3 Satz 1 dieses Gesetzes, § 27a Absatz 1
 
 (1) Bei grenzüberschreitenden Vorhaben nach § 18 Absatz 1 Satz 1 sollen die zuständigen Behörden zusammenarbeiten, erforderliche Informationen, Unterlagen und Dokumente austauschen und die nationalen Zeitpläne ihrer Genehmigungsverfahren abstimmen.
 
-(2) Das Bundesministerium für Digitales und Verkehr hat die nach Artikel 45 der Verordnung (EU) Nr. 1315/2013 des Europäischen Parlaments und des Rates vom 11. Dezember 2013 über Leitlinien der Union für den Aufbau eines transeuropäischen Verkehrsnetzes und zur Aufhebung des Beschlusses Nr. 661/2010/EU (ABl. L 348 vom 20.12.2013, S. 1) benannten Europäischen Koordinatoren auf deren Ersuchen über den Sachstand des grenzüberscheitenden Vorhabens zu unterrichten.
+(2) Das Bundesministerium für Verkehr hat die nach Artikel 52 der Verordnung (EU) 2024/1679 benannten Europäischen Koordinatoren auf deren Ersuchen über den Sachstand des grenzüberscheitenden Vorhabens zu unterrichten.
 
-(3) Wird die Frist nach § 18 Absatz 1 Satz 1 und 2 nicht eingehalten, hat das Bundesministerium für Digitales und Verkehr bei grenzüberschreitenden Vorhaben nach Absatz 1 die Europäischen Koordinatoren auf deren Ersuchen über Maßnahmen zum zügigen Abschluss des Planfeststellungsverfahren oder Plangenehmigungsverfahrens zu unterrichten.
+(3) Wird die Frist nach § 18 Absatz 1 Satz 1 und 2 nicht eingehalten, hat das Bundesministerium für Verkehr bei grenzüberschreitenden Vorhaben nach Absatz 1 die Europäischen Koordinatoren auf deren Ersuchen über Maßnahmen zum zügigen Abschluss des Planfeststellungsverfahren oder Plangenehmigungsverfahrens zu unterrichten.
 
 ### § 18b — Berichterstattung an die Europäische Kommission
 
-Zur Vorbereitung der Berichterstattung an die Europäische Kommission hat die Planfeststellungsbehörde dem Bundesministerium für Digitales und Verkehr erstmals zum 30. April 2026 und sodann alle zwei Jahre für ihren Zuständigkeitsbereich folgende Angaben aus dem Berichtszeitraum mitzuteilen:
+Zur Vorbereitung der Berichterstattung an die Europäische Kommission hat die Planfeststellungsbehörde dem Bundesministerium für Verkehr erstmals zum 30. April 2026 und sodann alle zwei Jahre für ihren Zuständigkeitsbereich folgende Angaben aus dem Berichtszeitraum mitzuteilen:
 
 1. Die Anzahl der laufenden sowie abgeschlossenen Planfeststellungsverfahren oder Plangenehmigungsverfahren nach § 18 Absatz 1 und § 18a Absatz 1,
 
@@ -327,7 +309,7 @@ Zur Vorbereitung der Berichterstattung an die Europäische Kommission hat die Pl
 
 (1) Ist der sofortige Beginn von Bauarbeiten geboten und weigert sich der Eigentümer oder Besitzer, den Besitz eines für den Neubau oder den Ausbau einer Bundeswasserstraße benötigten Grundstücks durch Vereinbarung unter Vorbehalt aller Entschädigungsansprüche zu überlassen, so hat die Enteignungsbehörde den Träger des Vorhabens auf Antrag nach Feststellung des Planes oder Erteilung der Plangenehmigung in den Besitz einzuweisen. Der Planfeststellungsbeschluss oder die Plangenehmigung müssen vollziehbar sein. Weiterer Voraussetzungen bedarf es nicht.
 
-(1a) Der Träger des Vorhabens kann verlangen, dass bereits nach Ablauf der Einwendungsfrist nach § 73 Absatz 4 des Verwaltungsverfahrensgesetzes das Verfahren zur vorzeitigen Besitzeinweisung in das Grundstück eines Dritten durchgeführt wird. In diesem Fall ist die nach dem Verfahrensstand zu erwartende Feststellung des Plans oder die zu erwartende Plangenehmigung dem Verfahren zur vorzeitigen Besitzeinweisung zugrunde zu legen. Der Besitzeinweisungsbeschluss ist mit der aufschiebenden Bedingung zu verbinden, dass sein Ergebnis durch den Planfeststellungsbeschluss oder die Plangenehmigung bestätigt wird. Wird das Ergebnis des Besitzeinweisungsbeschlusses durch den Planfeststellungsbeschluss oder die Plangenehmigung nicht bestätigt, ist die vorzeitige Besitzeinweisung auf der Grundlage des ergangenen Planfeststellungsbeschlusses oder der ergangenen Plangenehmigung herbeizuführen.
+(1a) Der Träger des Vorhabens kann verlangen, dass bereits nach Ablauf der Einwendungsfrist nach § 73 Absatz 2 des Verwaltungsverfahrensgesetzes das Verfahren zur vorzeitigen Besitzeinweisung in das Grundstück eines Dritten durchgeführt wird. In diesem Fall ist die nach dem Verfahrensstand zu erwartende Feststellung des Plans oder die zu erwartende Plangenehmigung dem Verfahren zur vorzeitigen Besitzeinweisung zugrunde zu legen. Der Besitzeinweisungsbeschluss ist mit der aufschiebenden Bedingung zu verbinden, dass sein Ergebnis durch den Planfeststellungsbeschluss oder die Plangenehmigung bestätigt wird. Wird das Ergebnis des Besitzeinweisungsbeschlusses durch den Planfeststellungsbeschluss oder die Plangenehmigung nicht bestätigt, ist die vorzeitige Besitzeinweisung auf der Grundlage des ergangenen Planfeststellungsbeschlusses oder der ergangenen Plangenehmigung herbeizuführen.
 
 (2) Die Enteignungsbehörde hat spätestens sechs Wochen nach Eingang des Antrags auf Besitzeinweisung mit den Beteiligten mündlich zu verhandeln. Hierzu sind der Träger des Vorhabens und die Betroffenen zu laden. Dabei ist den Betroffenen der Antrag auf Besitzeinweisung mitzuteilen. Die Ladungsfrist beträgt drei Wochen. Mit der Ladung sind die Betroffenen aufzufordern, etwaige Einwendungen gegen den Antrag vor der mündlichen Verhandlung bei der Enteignungsbehörde einzureichen. Sie sind außerdem darauf hinzuweisen, dass auch bei Nichterscheinen über den Antrag auf Besitzeinweisung und andere im Verfahren zu erledigende Anträge entschieden werden kann.
 
@@ -340,6 +322,8 @@ Zur Vorbereitung der Berichterstattung an die Europäische Kommission hat die Pl
 (6) Wird der festgestellte Plan oder die Plangenehmigung aufgehoben, so ist auch die vorzeitige Besitzeinweisung aufzuheben und der vorherige Besitzer wieder in den Besitz einzuweisen. Der Träger des Vorhabens hat für alle durch die Besitzeinweisung entstandenen besonderen Nachteile Entschädigung zu leisten.
 
 (7) Ein Rechtsbehelf gegen eine vorzeitige Besitzeinweisung hat keine aufschiebende Wirkung. Der Antrag auf Anordnung der aufschiebenden Wirkung nach § 80 Abs. 5 Satz 1 der Verwaltungsgerichtsordnung kann nur innerhalb eines Monats nach der Zustellung des Besitzeinweisungsbeschlusses gestellt und begründet werden.
+
+(8) Die Absätze 1 bis 7 gelten entsprechend für Grundstücke, die für Unterhaltungsmaßnahmen benötigt werden. Die in den Absätzen 2 und 4 genannten Fristen gelten nicht. Bei Unterhaltungsmaßnahmen bedarf es nicht der vorherigen Planfeststellung oder Plangenehmigung.
 
 ### § 21 — Ausschluss von Ansprüchen
 
@@ -383,13 +367,15 @@ b) Maßnahmen durch die Behörden der Wasserstraßen- und Schifffahrtsverwaltung
 
 c) die heranzuziehenden Personen ohne erhebliche eigene Gefahr oder Verletzung überwiegender anderweitiger Verpflichtungen in Anspruch genommen werden können.
 
+Der Betroffene kann für den ihm durch die Maßnahme entstandenen Schaden eine angemessene Entschädigung in Geld verlangen.
+
 (2) Maßnahmen nach Absatz 1 dürfen nur solange und soweit getroffen und aufrechterhalten werden, als nicht andere Maßnahmen zur Beseitigung der Gefahr oder der Störung getroffen werden können.
 
 ### § 27 — Strompolizeiverordnungen
 
-(1) Das Bundesministerium für Digitales und Verkehr wird ermächtigt, Rechtsverordnungen zur Gefahrenabwehr nach § 24 Abs. 1 (Strompolizeiverordnungen) zu erlassen.
+(1) Das Bundesministerium für Verkehr wird ermächtigt, Rechtsverordnungen zur Gefahrenabwehr nach § 24 Abs. 1 (Strompolizeiverordnungen) zu erlassen.
 
-(2) Das Bundesministerium für Digitales und Verkehr kann durch Rechtsverordnung die Ermächtigung nach Absatz 1 auf die Generaldirektion Wasserstraßen und Schifffahrt übertragen.
+(2) Das Bundesministerium für Verkehr kann durch Rechtsverordnung die Ermächtigung nach Absatz 1 auf die Generaldirektion Wasserstraßen und Schifffahrt übertragen.
 
 (3) Strompolizeiverordnungen müssen in ihrem Inhalt bestimmt sein.
 
@@ -441,6 +427,8 @@ c) die heranzuziehenden Personen ohne erhebliche eigene Gefahr oder Verletzung �
 
 2. der nach § 25 Abs. 3 Verantwortliche, sofern es sich bei dem beseitigten Gegenstand um ein Schiff handelt und der Verantwortliche Schiffseigentümer, Schiffseigner, Charterer, Reeder oder Ausrüster des Schiffes ist.
 
+Mehrere Verpflichtete haften als Gesamtschuldner. Die Vorschriften der §§ 611 bis 617 des Handelsgesetzbuchs sowie der §§ 4 bis 5n des Binnenschifffahrtsgesetzes bleiben unberührt.
+
 ### § 31 — Strom- und schifffahrtspolizeiliche Genehmigung
 
 (1) Einer strom- und schifffahrtspolizeilichen Genehmigung des Wasserstraßen- und Schifffahrtsamtes bedürfen
@@ -448,6 +436,8 @@ c) die heranzuziehenden Personen ohne erhebliche eigene Gefahr oder Verletzung �
 1. Benutzungen (§ 9 des Wasserhaushaltsgesetzes) einer Bundeswasserstraße,
 
 2. die Errichtung, die Veränderung und der Betrieb von Anlagen einschließlich des Verlegens, der Veränderung und des Betriebs von Seekabeln in, über oder unter einer Bundeswasserstraße oder an ihrem Ufer,
+
+wenn durch die beabsichtigte Maßnahme eine Beeinträchtigung des für die Schifffahrt erforderlichen Zustandes der Bundeswasserstraße oder der Sicherheit und Leichtigkeit des Verkehrs zu erwarten ist.
 
 (1a) (weggefallen)
 
@@ -462,6 +452,8 @@ c) die heranzuziehenden Personen ohne erhebliche eigene Gefahr oder Verletzung �
 3. für Anlagen, die beim Inkrafttreten dieses Gesetzes rechtmäßig vorhanden sind,
 
 4. für Maßnahmen im Rahmen des Gemeingebrauchs.
+
+Eine Anzeige oder eine strom- und schifffahrtspolizeiliche Genehmigung ist ebenfalls nicht erforderlich für Benutzungen und für Anlagen an den Bundeswasserstraßen, welche am 9. Juni 2021 erstmals in Anlage 1 aufgenommen wurden, soweit die Benutzung oder Anlage vor dem 9. Juni 2021 in zulässiger Weise ausgeübt wurde oder rechtmäßig vorhanden war.
 
 (4) Die Genehmigung kann unter Bedingungen und Auflagen erteilt werden, die eine Beeinträchtigung des für die Schifffahrt erforderlichen Zustandes der Bundeswasserstraße oder der Sicherheit und Leichtigkeit des Verkehrs verhüten oder ausgleichen.
 
@@ -505,7 +497,7 @@ c) die heranzuziehenden Personen ohne erhebliche eigene Gefahr oder Verletzung �
 
 (5) Für Maßnahmen zum Setzen, zur Unterhaltung oder zum Betrieb von Schifffahrtszeichen gelten § 7 Abs. 3 und § 16 entsprechend.
 
-(6) Für die Ablieferung besitzlos gewordener bundeseigener Schifffahrtszeichen einschließlich Zubehör und Anlageteile sowie bundeseigener meereskundlicher Messgeräte setzt das zuständige Wasserstraßen- und Schifffahrtsamt auf Antrag des Bergers dieser Gegenstände einen von dem Amt zu erstattenden Bergelohn nach Maßgabe der vom Bundesministerium für Digitales und Verkehr im Einvernehmen mit dem Bundesministerium der Finanzen und dem Bundesministerium für Wirtschaft und Klimaschutz festgelegten Vergütungssätze fest.
+(6) Für die Ablieferung besitzlos gewordener bundeseigener Schifffahrtszeichen einschließlich Zubehör und Anlageteile sowie bundeseigener meereskundlicher Messgeräte setzt das zuständige Wasserstraßen- und Schifffahrtsamt auf Antrag des Bergers dieser Gegenstände einen von dem Amt zu erstattenden Bergelohn nach Maßgabe der vom Bundesministerium für Verkehr im Einvernehmen mit dem Bundesministerium der Finanzen und dem Bundesministerium für Wirtschaft und Energie festgelegten Vergütungssätze fest.
 
 ### § 35 — Wasserstands- und Hochwassermeldedienst, Eisbekämpfung und Feuerschutz
 
@@ -533,6 +525,8 @@ c) die heranzuziehenden Personen ohne erhebliche eigene Gefahr oder Verletzung �
 
 3. die Erklärungen der Beteiligten.
 
+Die Niederschrift ist den Beteiligten vorzulesen oder zur Durchsicht vorzulegen. In der Niederschrift ist zu vermerken, dass es geschehen und die Genehmigung erteilt ist.
+
 (2) Kommt keine Einigung zustande, setzt die Generaldirektion Wasserstraßen und Schifffahrt die Entschädigung fest. In den Festsetzungsbescheid sind die Angaben nach Absatz 1 Satz 4 Nr. 2 aufzunehmen. Er ist zu begründen und den Beteiligten mit einer Belehrung über den Rechtsweg (§ 39) zuzustellen; § 58 der Verwaltungsgerichtsordnung gilt entsprechend.
 
 ### § 38 — Vollstreckung
@@ -549,7 +543,7 @@ c) die heranzuziehenden Personen ohne erhebliche eigene Gefahr oder Verletzung �
 
 ### § 39 — Rechtsweg
 
-(1) Wegen der Festsetzung der Entschädigung können die Beteiligten binnen einer Frist von drei Monaten nach Zustellung des Bescheides Klage vor den ordentlichen Gerichten erheben. Diese Frist ist eine Notfrist im Sinne der Zivilprozessordnung. Die Klage kann auch erhoben werden, wenn die Generaldirektion Wasserstraßen und Schifffahrt binnen sechs Monaten nach Erlass des Verwaltungsaktes oder nach dem Vorgang, der die Beeinträchtigung herbeigeführt hat, eine Entschädigung nicht festgesetzt hat; ist eine Entschädigung nach § 75 Absatz 2 Satz 4 des Verwaltungsverfahrensgesetzes festzusetzen, beginnt die Frist von sechs Monaten mit der Antragstellung.
+(1) Wegen der Festsetzung der Entschädigung können die Beteiligten binnen einer Frist von drei Monaten nach Zustellung des Bescheides Klage vor den ordentlichen Gerichten erheben. Diese Frist ist eine Notfrist im Sinne der Zivilprozessordnung. Die Klage kann auch erhoben werden, wenn die Generaldirektion Wasserstraßen und Schifffahrt binnen sechs Monaten nach Erlass des Verwaltungsaktes oder nach dem Vorgang, der die Beeinträchtigung herbeigeführt hat, eine Entschädigung nicht festgesetzt hat; ist eine Entschädigung nach § 75 Absatz 4 Satz 4 des Verwaltungsverfahrensgesetzes festzusetzen, beginnt die Frist von sechs Monaten mit der Antragstellung.
 
 (2) Für die Klage ist das Landgericht ohne Rücksicht auf den Wert des Streitgegenstandes ausschließlich zuständig. Örtlich zuständig ist ausschließlich das Landgericht, in dessen Bezirk die Beeinträchtigung eintritt; § 36 Absatz 1 Nr. 4 der Zivilprozessordnung gilt entsprechend.
 
@@ -581,13 +575,13 @@ c) die heranzuziehenden Personen ohne erhebliche eigene Gefahr oder Verletzung �
 
 (4) Werden eine Bundeswasserstraße und ein öffentlicher Verkehrsweg gleichzeitig neu angelegt, haben die Beteiligten die Kosten der Kreuzungsanlage je zur Hälfte zu tragen.
 
-(5) Wird eine Bundeswasserstraße ausgebaut und wird gleichzeitig ein öffentlicher Verkehrsweg geändert, haben die beiden Beteiligten die dadurch entstehenden Kosten in dem Verhältnis zu tragen, in dem die Kosten bei getrennter Durchführung der Maßnahmen zueinander stehen würden. Als gleichzeitig gelten die Maßnahmen, wenn beide Beteiligte sie verlangen oder hätten verlangen müssen.
+(5) Wird eine Bundeswasserstraße ausgebaut und wird gleichzeitig ein öffentlicher Verkehrsweg geändert, haben die beiden Beteiligten die dadurch entstehenden Kosten ohne Vorteilsausgleich je zur Hälfte zu tragen. Als gleichzeitig gelten die Maßnahmen, wenn beide Beteiligte sie verlangen oder hätten verlangen müssen. Eine Erstattung von Unterhaltungsmehrkosten findet nicht statt.
 
-(5a) Vorteile, die dem anderen Beteiligten durch Änderungen im Sinne der Absätze 1, 2 oder 5 erwachsen, sind auszugleichen (Vorteilsausgleich).
+(5a) Vorteile, die dem anderen Beteiligten durch Änderungen im Sinne der Absätze 1 oder 2 erwachsen, sind auszugleichen (Vorteilsausgleich).
 
 (6) Zu den Kosten der Kreuzungsanlage gehören die Kosten, die mit der Herstellung oder Änderung des Kreuzungsbauwerks, sowie die Kosten, die mit der durch die Kreuzung notwendig gewordenen Änderung oder Beseitigung öffentlicher Verkehrswege verbunden sind. Kommt über die Aufteilung der Kosten keine Einigung zustande, so ist hierüber im Planfeststellungsbeschluss (§ 14b) zu entscheiden.
 
-(7) Das Bundesministerium für Digitales und Verkehr kann mit Zustimmung des Bundesrates Rechtsverordnungen erlassen, durch die
+(7) Das Bundesministerium für Verkehr kann mit Zustimmung des Bundesrates Rechtsverordnungen erlassen, durch die
 
 1. der Umfang der Kosten näher bestimmt wird und für die Verwaltungskosten Pauschalbeträge festgesetzt werden;
 
@@ -597,13 +591,13 @@ c) die heranzuziehenden Personen ohne erhebliche eigene Gefahr oder Verletzung �
 
 (1) Die Kreuzungsanlagen im Zuge öffentlicher Verkehrswege hat der Beteiligte zu unterhalten, der die Kosten der Herstellung der Kreuzungsanlage ganz oder überwiegend getragen hat. Die Unterhaltung umfasst auch spätere Erneuerungen und den Betrieb der beweglichen Bestandteile der Kreuzungsanlagen.
 
-(2) Hat ein Beteiligter nach § 41 Abs. 4 Herstellungskosten anteilig getragen, ist er verpflichtet, im Verhältnis seines Anteils zu den Unterhaltungskosten beizutragen. Hat ein Beteiligter nach § 41 Abs. 1 oder 2 Änderungskosten getragen, ist er verpflichtet, dem anderen Beteiligten die Mehrkosten für die Unterhaltung zu erstatten, die diesem durch die Änderung entstehen. Hat ein Beteiligter nach § 41 Abs. 5 Änderungskosten anteilig getragen, ist er verpflichtet, dem anderen Beteiligten im Verhältnis seines Anteils die Mehrkosten für die Unterhaltung zu erstatten, die diesem durch die Änderung entstehen.
+(2) Hat ein Beteiligter nach § 41 Abs. 4 Herstellungskosten anteilig getragen, ist er verpflichtet, im Verhältnis seines Anteils zu den Unterhaltungskosten beizutragen. Hat ein Beteiligter nach § 41 Abs. 1 oder 2 Änderungskosten getragen, ist er verpflichtet, dem anderen Beteiligten die Mehrkosten für die Unterhaltung zu erstatten, die diesem durch die Änderung entstehen.
 
 (3) Der nach Absatz 1 Satz 1 zur Unterhaltung Verpflichtete hat die Mehrkosten zu erstatten, die anderen bei der Erfüllung ihrer Unterhaltungsaufgaben durch die Kreuzungsanlagen erwachsen.
 
 (4) Ist die Wasserstraßen- und Schifffahrtsverwaltung des Bundes zur Unterhaltung nach Absatz 1 verpflichtet, erstreckt sich ihre Verpflichtung nur auf das Kreuzungsbauwerk. Die übrigen Teile der Kreuzungsanlagen haben die Beteiligten zu unterhalten, zu deren öffentlichen Verkehrswegen sie gehören. Die Wasserstraßen- und Schifffahrtsverwaltung des Bundes hat den Beteiligten die Mehrkosten der Unterhaltung an den Kreuzungsanlagen außerhalb des Kreuzungsbauwerks zu erstatten.
 
-(4a) In den Fällen der Absätze 2, 3 und 4 Satz 3 sind die Mehrkosten und die anteiligen Unterhaltungskosten auf Verlangen eines Beteiligten abzulösen. Das Bundesministerium für Digitales und Verkehr wird ermächtigt, mit Zustimmung des Bundesrates durch Rechtsverordnung die Berechnung und die Zahlung von Ablösungsbeträgen näher zu bestimmen sowie dazu ein Verfahren zur gütlichen Beilegung von Streitigkeiten festzulegen.
+(4a) In den Fällen der Absätze 2, 3 und 4 Satz 3 sind die Mehrkosten und die anteiligen Unterhaltungskosten auf Verlangen eines Beteiligten abzulösen. Das Bundesministerium für Verkehr wird ermächtigt, mit Zustimmung des Bundesrates durch Rechtsverordnung die Berechnung und die Zahlung von Ablösungsbeträgen näher zu bestimmen sowie dazu ein Verfahren zur gütlichen Beilegung von Streitigkeiten festzulegen.
 
 (5) Die Absätze 1 bis 4 gelten nicht, wenn bei dem Inkrafttreten dieses Gesetzes die Tragung der Kosten nach bestehenden Rechtsverhältnissen anders geregelt ist oder wenn etwas anderes vereinbart wird.
 
@@ -637,7 +631,7 @@ c) die heranzuziehenden Personen ohne erhebliche eigene Gefahr oder Verletzung �
 
 (2) (weggefallen)
 
-(3) Als fachtechnische Behörden stehen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes die Bundesanstalt für Wasserbau, die Bundesanstalt für Gewässerkunde und, soweit Fragen der Fischerei berührt werden, auch das Johann Heinrich von Thünen-Institut, Bundesforschungsinstitut für Ländliche Räume, Wald und Fischerei, eine selbständige Bundesoberbehörde im Geschäftsbereich des Bundesministeriums für Ernährung und Landwirtschaft, zur Verfügung.
+(3) Als fachtechnische Behörden stehen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes die Bundesanstalt für Wasserbau, die Bundesanstalt für Gewässerkunde und, soweit Fragen der Fischerei berührt werden, auch das Johann Heinrich von Thünen-Institut, Bundesforschungsinstitut für Ländliche Räume, Wald und Fischerei, eine selbständige Bundesoberbehörde im Geschäftsbereich des Bundesministeriums für Landwirtschaft, Ernährung und Heimat, zur Verfügung.
 
 (4) Die nach diesem Gesetz begründeten Zuständigkeiten bestehen auch in den Teilen einer Bundeswasserstraße, die in einen Hafen einbezogen sind, der nicht vom Bund betrieben wird. Die Zuständigkeiten für die Hafenaufsicht (Hafenpolizei) bleiben unberührt.
 
@@ -645,7 +639,7 @@ c) die heranzuziehenden Personen ohne erhebliche eigene Gefahr oder Verletzung �
 
 ### § 46 — Rechtsverordnungen
 
-Das Bundesministerium für Digitales und Verkehr wird ermächtigt, Rechtsverordnungen zu erlassen über
+Das Bundesministerium für Verkehr wird ermächtigt, Rechtsverordnungen zu erlassen über
 
 1. die Regelung des Betriebs von Anlagen nach § 1 Absatz 6 Nummer 1,
 
@@ -654,6 +648,8 @@ Das Bundesministerium für Digitales und Verkehr wird ermächtigt, Rechtsverordn
 3. die Regelung, Beschränkung oder Untersagung des Gemeingebrauchs im Rahmen des § 6,
 
 4. die Zuständigkeiten der Behörden der Wasserstraßen- und Schifffahrtsverwaltung des Bundes, wenn ihre Zuständigkeiten nicht bereits im Gesetz festgelegt sind.
+
+Das Bundesministerium für Verkehr kann durch Rechtsverordnung diese Ermächtigung auf die Generaldirektion Wasserstraßen und Schifffahrt übertragen.
 
 ### § 47 — (weggefallen)
 
@@ -679,7 +675,13 @@ Die Wasserstraßen- und Schifffahrtsverwaltung des Bundes ist dafür verantwortl
 
 4. entgegen § 31 Abs. 1 ohne strom- und schifffahrtspolizeiliche Genehmigung eine Bundeswasserstraße benutzt oder Anlagen errichtet, verändert oder betreibt oder einer nach § 31 Abs. 4 erteilten Auflage nicht nachkommt,
 
-5. entgegen der Vorschrift des § 33 Abs. 1a)das Betreten von Grundstücken nicht gestattet, Anlagen oder Einrichtungen nicht zugänglich macht oder technische Ermittlungen oder Prüfungen nicht duldet,b)die erforderlichen Arbeitskräfte, Unterlagen oder Werkzeuge nicht zur Verfügung stellt oderc)die Auskunft nicht, unrichtig, unvollständig oder nicht rechtzeitig erteilt, das Betreten von Grundstücken nicht gestattet, Anlagen oder Einrichtungen nicht zugänglich macht oder technische Ermittlungen oder Prüfungen nicht duldet, die erforderlichen Arbeitskräfte, Unterlagen oder Werkzeuge nicht zur Verfügung stellt oder die Auskunft nicht, unrichtig, unvollständig oder nicht rechtzeitig erteilt,
+5. entgegen der Vorschrift des § 33 Abs. 1
+
+a) das Betreten von Grundstücken nicht gestattet, Anlagen oder Einrichtungen nicht zugänglich macht oder technische Ermittlungen oder Prüfungen nicht duldet,
+
+b) die erforderlichen Arbeitskräfte, Unterlagen oder Werkzeuge nicht zur Verfügung stellt oder
+
+c) die Auskunft nicht, unrichtig, unvollständig oder nicht rechtzeitig erteilt,
 
 6. ohne die nach § 34 Abs. 2 erforderliche Genehmigung ein Schifffahrtszeichen setzt oder betreibt oder
 
@@ -695,7 +697,19 @@ Die Wasserstraßen- und Schifffahrtsverwaltung des Bundes ist dafür verantwortl
 
 (2) Zu den in Absatz 1 genannten Zwecken können folgende Daten gespeichert werden:
 
-1. zum Betroffenen: a)Familienname, Geburtsname und Vornamen,b)Tag und Ort der Geburt,c)Anschrift,d)gegebenenfalls Name und Anschrift des gesetzlichen Vertreters,e)gegebenenfalls Name und Anschrift des Unternehmens sowief)gegebenenfalls Name und Anschrift des Zustellungsbevollmächtigten, Familienname, Geburtsname und Vornamen, Tag und Ort der Geburt, Anschrift, gegebenenfalls Name und Anschrift des gesetzlichen Vertreters, gegebenenfalls Name und Anschrift des Unternehmens sowie gegebenenfalls Name und Anschrift des Zustellungsbevollmächtigten,
+1. zum Betroffenen:
+
+a) Familienname, Geburtsname und Vornamen,
+
+b) Tag und Ort der Geburt,
+
+c) Anschrift,
+
+d) gegebenenfalls Name und Anschrift des gesetzlichen Vertreters,
+
+e) gegebenenfalls Name und Anschrift des Unternehmens sowie
+
+f) gegebenenfalls Name und Anschrift des Zustellungsbevollmächtigten,
 
 2. die zuständige Bußgeldstelle und das Aktenzeichen,
 
@@ -707,7 +721,7 @@ Die Wasserstraßen- und Schifffahrtsverwaltung des Bundes ist dafür verantwortl
 
 6. die für die ordnungsgemäße Vorgangsverwaltung erforderlichen Daten, insbesondere die Höhe der Geldbuße.
 
-(3) Das Bundesministerium für Digitales und Verkehr wird ermächtigt, durch Rechtsverordnung Folgendes zu bestimmen:
+(3) Das Bundesministerium für Verkehr wird ermächtigt, durch Rechtsverordnung Folgendes zu bestimmen:
 
 1. das Nähere über Art und Umfang der zu speichernden Daten nach Absatz 2 Nummer 3 bis 6,
 
@@ -715,7 +729,13 @@ Die Wasserstraßen- und Schifffahrtsverwaltung des Bundes ist dafür verantwortl
 
 (4) Die nach Absatz 2 gespeicherten personenbezogenen Daten dürfen, soweit dies erforderlich ist, zu folgenden Zwecken folgenden Stellen auch in elektronischer Form übermittelt werden:
 
-1. zur Durchführung von Verwaltungsaufgaben a)nach diesem Gesetz oderb)nach Rechtsvorschriften, die auf Grund dieses Gesetzes erlassen wurden,den Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes und der Wasserschutzpolizeien der Länder sowie der Bundeskasse, nach diesem Gesetz oder nach Rechtsvorschriften, die auf Grund dieses Gesetzes erlassen wurden,
+1. zur Durchführung von Verwaltungsaufgaben
+
+a) nach diesem Gesetz oder
+
+b) nach Rechtsvorschriften, die auf Grund dieses Gesetzes erlassen wurden,
+
+den Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes und der Wasserschutzpolizeien der Länder sowie der Bundeskasse,
 
 2. zur Verfolgung von Straftaten oder Ordnungswidrigkeiten, die im Zusammenhang mit der als Ordnungswidrigkeit verfolgten Tat stehen, den Gerichten, Staatsanwaltschaften sowie den Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes und der Wasserschutzpolizeien der Länder oder
 
@@ -735,15 +755,17 @@ Die Wasserstraßen- und Schifffahrtsverwaltung des Bundes ist dafür verantwortl
 
 (4) Die der Rhein-Main-Donau Aktiengesellschaft in Durchführung des Main-Donau-Staatsvertrages vom 13. Juni 1921 übertragene Aufgabe wird durch die Aufhebung des Rhein-Main-Donau-Gesetzes vom 11. Mai 1938 (§ 57 Abs. 1 Nr. 5) nicht berührt.
 
-(5) Vor dem 17. Dezember 2006 beantragte Planfeststellungsverfahren und Plangenehmigungsverfahren werden nach den Vorschriften dieses Gesetzes in der ab dem 17. Dezember 2006 geltenden Fassung weitergeführt. § 11 Abs. 2 des Verkehrswegeplanungsbeschleunigungsgesetzes bleibt unberührt.
+(5) (weggefallen)
 
-(6) § 14c gilt auch für Planfeststellungsbeschlüsse und Plangenehmigungen, die vor dem 17. Dezember 2006 erlassen worden sind, soweit der Plan noch nicht außer Kraft getreten ist.
+(6) (weggefallen)
 
 (7) Wurde für eine Maßnahme nach § 12 Absatz 2 Satz 1 Nummer 3 vor dem 9. Juni 2021 ein Verfahren zur Unterrichtung über den Untersuchungsrahmen nach § 15 des Gesetzes über die Umweltverträglichkeitsprüfung oder ein Planfeststellungs- oder Plangenehmigungsverfahren nach § 68 des Wasserhaushaltsgesetzes eingeleitet, so führt die zuständige Landesbehörde dieses Verfahren nach dem bis zum 9. Juni 2021 geltenden Recht fort.
 
 (8) Sind dem bisherigen Träger einer Maßnahme nach § 12 Absatz 2 Satz 1 Nummer 3, für die vor dem 9. Juni 2021 noch kein Verfahren zur Unterrichtung über den Untersuchungsrahmen nach § 15 des Gesetzes über die Umweltverträglichkeitsprüfung oder kein Planfeststellungs- oder Plangenehmigungsverfahren nach § 68 des Wasserhaushaltsgesetzes eingeleitet worden ist, Kosten entstanden, so kann er hierfür keine Erstattung vom Bund verlangen.
 
-(9) Für das Planfeststellungsverfahren gilt das Verwaltungsverfahrensgesetz in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das zuletzt durch Artikel 24 Absatz 3 des Gesetzes vom 25. Juni 2021 (BGBl. I S. 2154) geändert worden ist, das nach Maßgabe dieses Gesetzes anzuwenden ist. Satz 1 gilt entsprechend, wenn das Gesetz über die Umweltverträglichkeitsprüfung anzuwenden ist und dieses auf das Verwaltungsverfahrensgesetz verweist.
+(9) Für Kreuzungsvereinbarungen, die bis einschließlich 28. Oktober 2026 geschlossen werden, gelten die Vorschriften dieses Gesetzes in der bis einschließlich 28. Juli 2026 geltenden Fassung.
+
+(10) Für vor dem 29. Juli 2026 und bis zum 31. Dezember 2028 beantragte Planfeststellungs- oder Plangenehmigungsverfahren kann die Planfeststellungsbehörde für alle oder einzelne Verfahrensschritte das Verwaltungsverfahrensgesetz in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das zuletzt durch Artikel 24 Absatz 3 des Gesetzes vom 25. Juni 2021 (BGBl. I S. 2154) geändert worden ist, nach Maßgabe dieses Gesetzes in der bis einschließlich 28. Juli 2026 geltenden Fassung anwenden. Satz 1 gilt entsprechend, wenn das Gesetz über die Umweltverträglichkeitsprüfung anzuwenden ist und dieses auf das Verwaltungsverfahrensgesetz verweist.
 
 ### § 57
 
@@ -757,14 +779,123 @@ Die Wasserstraßen- und Schifffahrtsverwaltung des Bundes ist dafür verantwortl
 
 (Inkrafttreten)
 
-### Anlage 1 — (zu § 1 Absatz 1 Nummer 1 und Absatz 7 und § 2 Absatz 2)
+### Anlage 1 — (zu § 1 Absatz 1 Nummer 1 und Absatz 7 und § 2 Absatz 2) Verzeichnis der dem allgemeinen Verkehr dienenden Binnenwasserstraßen des Bundes
 
-### Anlage 2 — (zu § 14e Abs. 1)
+Fundstelle: (BGBl. I 2021, 1298 - 1305)
 
-### Anlage 3 — (zu § 18 Absatz 1 Satz 1)
+| Lfd. Nr. | Bezeichnung der Wasserstraße | Endpunkte der Wasserstraße |  |
+| --- | --- | --- | --- |
+| 1 | Aller | Mühlenwehr in Celle (km 0,25) | Weser |
+| 2 | Altmühl | 90 m oberhalb der Brückenachse des Wehres Dietfurt | Main-Donau-Kanal |
+| 3 | Berlin-Spandauer Schifffahrtskanal mit Westhafen-Verbindungskanal, Westhafenkanal nebst Charlottenburger Verbindungskanal (zur Spree) | Havel-Oder-Wasserstraße [Spandauer Havel] | Spree-Oder-Wasserstraße, Humboldthafen |
+| 4 | Dahme-Wasserstraße [Dolgensee, Krüpelsee, Krimnicksee, Sellenzugsee, Zeuthener See] mit Teupitzer Gewässer [Teupitzer See, Schweriner See, Zemminsee, Schulzensee, Gr. und Kl. Moddersee, Klein Köriser See, Hölzerner See, Schmöldesee, Huschsee], Storkower Gewässer [Scharmützelsee, Storkower See, Storkower Kanal, Wolziger See, Langer See], Zernsdorfer Lanke (von Kablow-Ziegelei (km 3,07) bis zum Krüpelsee), Notte (vom Hafen Königs Wusterhausen (km 0,99) bis zur Dahme-Wasserstraße (Niederlehme)), Möllenzugsee, Wernsdorfer Seenkette [Wernsdorfer See nördlich (km 8,20) und südlich Oder-Spree-Kanal, Krossinsee, Gr. Zug] | oberhalb der Einmündung der Teupitzer Gewässer (km 26,04) | Spree-Oder-Wasserstraße, Schmöckwitz |
+| 5 | Datteln-Hamm-Kanal | Dortmund-Ems-Kanal, Datteln | Schmehausen (km 47,20) |
+| 6 | Donau [Regen vom Schleusenkanal Regensburg bis zum Donau-Nordarm] mit Donau-Südarm in Regensburg | Kelheim (km 2 414,72) | deutsch-österreichische Grenze bei Jochenstein |
+| 7 | Dortmund-Ems-Kanal [Ems von Gleesen bis Hanekenfähr, Hase vom Dortmund-Ems-Kanal bis zur Ems, Ems von Meppen bis Papenburg] mit Ersten Fahrten mit Altkanal Ems-Hase-Kanal Hanekenfähr, Altkanal Ems-Hase-Kanal Meppen (von 164,75 bis zur Hase) | Hafen Dortmund (km 1,44) und Einmündung des Rhein-Herne-Kanals bei Henrichenburg (km 15,45) | Ems, Verbindungslinie bei Papenburg zwischen dem Diemer Schöpfwerk und dem Deichdurchlass bei Halte |
+| 8 | Eider | Rendsburg (km 0,12) | Nordsee, Verbindungslinie zwischen der Mitte der Burg (Tränke) und dem Kirchturm von Vollerwiek |
+| 9 | Elbe [Norderelbe] mit Süderelbe und Köhlbrand, Bützflether Süderelbe (von km 0,69 bis zur Elbe), Ruthenstrom (von km 3,75 bis zur Elbe), Wischhafener Süderelbe (von km 8,03 bis zur Elbe) | deutsch-tschechische Grenze bei Schöna | Nordsee, Verbindungslinie zwischen der Kugelbake bei Döse und der westlichen Kante des Deichs des Friedrichskoogs (Dieksand) |
+| 10 | Elbe-Havel-Kanal [Gr. Wendsee] mit Niegripper Verbindungskanal (zur Elbe), Niegripper Altkanal (vom Elbe-Havel-Kanal bis km 0,45), Pareyer Verbindungskanal nebst Baggerelbe (von km 2,02 bis zum Pareyer Verbindungskanal), Bergzower Altkanal (Unterhaupt der ehem. Schleuse (km 28,62) bis Elbe-Havel-Kanal), Altenplathower Altkanal, Roßdorfer Altkanal, Woltersdorfer Altkanal, Wasserstraße Kl. Wendsee-Wusterwitzer See | Mittellandkanal, Ende des unteren Schleusenvorhafens Hohenwarthe | Untere Havel-Wasserstraße [Plauer See] |
+| 11 | Elbe-Lübeck-Kanal | Trave, 71 m nordöstlich der Achse der Geniner Straßenbrücke | Elbe |
+| 12 | Elbe-Seitenkanal | Mittellandkanal | Elbe |
+| 13 | Elisabethfehnkanal | Küstenkanal bei Kampe | Sagter Ems |
+| 14 | Ems (ohne Abschnitt des Dortmund-Ems-Kanals von Gleesen bis Hanekenfähr und von Meppen bis Papenburg) | oberhalb der Eisenbahnbrücke südlich Rheine (km 44,77) | Nordsee, Verbindungslinie der nordöstlichen Deichecke bei Het Oude Schip (geografische Koordinaten im Bezugssystem WGS84: 53° 25' 59" N/006° 52' 01" E) und der vorspringenden Deichecke westlich Pilsum (geografische Koordinaten im Bezugssystem WGS84: 53° 29' 02" N/007° 01' 49" E) |
+| 15 | Ems-Seitenkanal | Ems, Oldersum | Unterhaupt der Borßumer Schleuse in Emden |
+| 16 | Ems-Jade-Kanal nebst Auslasskanal Mariensiel | Ostkante der Autobahnbrücke bei Sande (km 61,96) | Unterwasser der Schleuse Mariensiel (km 67,40) |
+| 17 | Este | Unterwasser der Schleuse Buxtehude (km 0,25) | Elbe [Mühlenberger Loch] |
+| 18 | Freiburger Hafenpriel | Ostkante der Deichschleuse in Freiburg an der Elbe | Elbe |
+| 19 | Fulda | Mecklar (km 0,00) | Weser |
+| 20 | Gieselaukanal | Nord-Ostsee-Kanal | Eider |
+| 21 | Hase | oberhalb der Einmündung des Ems-Hase-Kanals in Meppen (km 165,02) | Dortmund-Ems-Kanal |
+| 22 | Havelkanal | Havel-Oder-Wasserstraße, Nieder Neuendorf | Untere Havel-Wasserstraße, Paretz |
+| 23 | Havel-Oder-Wasserstraße [Spandauer Havel (Spandauer See, Nieder Neuendorfer See), Oder-Havel-Kanal (Lehnitzsee), Oderberger Gewässer (Lieper See, Oderberger See, Alte Oder), Hohensaaten-Friedrichsthaler Wasserstraße, Westoder von der Einmündung der Hohensaaten- Friedrichsthaler Wasserstraße] mit Tegeler See, Veltener Stichkanal, Oranienburger Kanal, Oranienburger Havel nebst Gr. Wehrarm Sachsenhausen, Friedrichsthaler Havel, Malzer Kanal (bei Malz), Schnelle Havel, Finowkanal nebst Mäckerseekanal [Mäckersee], Werbelliner Gewässer [Werbellinsee, Werbellinkanal nördlich und südlich Oder-Havel-Kanal, Rosenbeckersee, Pechteichsee], Wriezener Alte Oder (von km 2,53 bis zur Havel-Oder-Wasserstraße), Verbindungskanal Hohensaaten Ost (zur Oder), Verbindungskanal Schwedter Querfahrt (zur Oder), Westoder (von der Oder bis zur Hohensaaten- Friedrichsthaler Wasserstraße) | Spreemündung, Spandau | deutsch-polnische Grenze bei Mescherin |
+| 24 | Hunte | 140 m unterhalb der Amalienbrücke in Oldenburg | Weser |
+| 25 | Ilmenau | Nordwestkante der Brausebrücke an der Abtsmühle in Lüneburg | Elbe |
+| 26 | Krückau | Südwestkante der im Verlauf der Straße Wedenkamp liegenden Straßenbrücke in Elmshorn | Elbe [Pagensander Nebenelbe] |
+| 27 | Küstenkanal [Hunte von 140 m unterhalb der Amalienbrücke in Oldenburg bis zur Einmündung des Landesgewässers Hunte] mit Stichkanal Dörpen (bis km 64,47) | 140 m unterhalb der Amalienbrücke in Oldenburg | Dortmund-Ems-Kanal [Ems] |
+| 28 | Lahn | Unterwasser des ehem. Wehres Badenburg nördlich Gießens (km - 11,08) | Rhein |
+| 29 | Leda und Sagter Ems (vom Elisabethfehnkanal bis zum Zusammenfluss mit dem Dreyschloot) | Einmündung des Elisabethfehnkanals in die Sagter Ems | Ems |
+| 30 | Leine, Ihme und Schneller Graben [Schneller Graben von km 16,76 bis zur Einmündung in die Ihme (km 17,31), Ihme km 17,31 bis zur Einmündung in die Leine km 20,89, Leine bis zur Aller] | Unterwasser des Wehres im Schnellen Graben in Hannover (km 16,76) | Aller |
+| 31 | Lesum | Zusammenfluss von Hamme und Wümme (km 0,00) | Weser |
+| 32 | Lühe | Nordkante der Marschdammbrücke in Horneburg (km 0,26) | Elbe |
+| 33 | Main | oberhalb der Eisenbahnbrücke bei Hallstadt (km 387,69) | Rhein |
+| 34 | Main-Donau-Kanal [Regnitz vom Main bis unterhalb der Schleuse Bamberg und von oberhalb des Hochwassersperrtores Neuses bis unterhalb der Schleuse Hausen, Altmühl von unterhalb der Schleuse Dietfurt bis zur Donau] | Main | Donau |
+| 35 | Mittellandkanal mit Ersten Fahrten, Stichkanal Ibbenbüren (bis km 1,11), Stichkanal Osnabrück (bis km 13,00), Verbindungskanal Nord zur Weser, Verbindungskanal Süd zur Weser, Stichkanal Hannover-Linden (bis km 10,75) nebst Verbindungskanal zur Leine, Stichkanal Misburg (bis km 0,92), Stichkanal Hildesheim (bis km 14,40), Stichkanal Salzgitter (bis km 17,96), Rothenseer Verbindungskanal (zur Elbe) | Dortmund-Ems-Kanal | Elbe-Havel-Kanal, Ende des unteren Schleusenvorhafens Hohenwarthe |
+| 36 | Mosel | deutsch-französische Grenze bei Apach | Rhein |
+| 37 | Müritz-Elde-Wasserstraße [Mecklenburgische Oberseen (Müritz, Kölpinsee, Fleesensee, Malchower See, Petersdorfer See, Plauer See), Elde-Seitenkanal] mit Verbindungskanal Elde-Dreieck, Stör-Wasserstraße [Schweriner See, Störkanal] nebst Ziegelsee | Buchholz (km 180,00) | Elbe |
+| 38 | Müritz-Havel-Wasserstraße [Mirower Kanal (Sumpfsee, Ragunsee), Zotzensee, Mössensee, Vilzsee Ostteil, Kl. Peetschsee, Labussee, Canower See, Kl. Pälitzsee Ostteil, Gr. Pälitzsee Nordteil, Ellbogensee Westteil] mit Bolter Kanal (von der Müritz bis Oberwasser der ehem. Schleuse Bolt (km 1,97)), Mirower See, Mirower Adlersee und Vilzsee Westteil, Gr. Peetschsee, Rheinsberger Gewässer [Kl. Pälitzsee Südteil, Wolfsbrucher Kanal, Tietzowsee, Schlabornsee, Gr. Rheinsberger See, Grienericksee] nebst Gr. Prebelowsee, Zechliner Gewässer [Schwarzer See, Gr. Zechliner See, Zootzensee, Zootzenkanal], Dollgowsee [Dollgowkanal], Gr. Pälitzsee Südwestteil | Müritz-Elde-Wasserstraße [Kl. Müritz] | Obere Havel-Wasserstraße, Priepert |
+| 39 | Neckar | Gemeindegrenze Wernau – Plochingen | Rhein |
+| 40 | Nord-Ostsee-Kanal [Audorfer See, Schirnauer See] mit Borgstedter See mit Enge, Flemhuder See, Stichkanal Achterwehrer Schifffahrtskanal | Elbe, Verbindungslinie zwischen den Molenköpfen in Brunsbüttel | Ostsee [Kieler Förde], Verbindungslinie zwischen den Einfahrtsfeuern in Kiel-Holtenau |
+| 41 | Obere Havel-Wasserstraße [Kammerkanal (Zierker See), Obere Havel (Woblitzsee, Finowsee, Kl. und Gr. Priepertsee, Ellbogensee Ostteil, Ziernsee, Röblinsee, Baalensee, Stolpsee), Voßkanal, Malzer Kanal] mit Quassower Havel [Gr. Labussee], Wangnitzsee Westteil, Menowsee, Schwedtsee, Lychener Gewässer [Stadtsee, Gr. Lychensee, Woblitz, Haussee], Templiner Gewässer [Zaarsee, Fährsee, Bruchsee, Templiner See, Templiner Kanal, Röddelinsee, Kl. Lankensee, Kuhwallsee, Templiner Wasser] nebst Gleuensee [Gleuenfließ] und Gr. Lankensee, Wentow-Gewässer [Kl. und Gr. Wentowsee, Wentowkanal] nebst Tornowfließ | Zierker See, Neustrelitz | Havel-Oder-Wasserstraße |
+| 42 | Oder mit Lausitzer Neiße (Mündungsstrecke von km 0,45 bis zur Oder bei Ratzdorf) | deutsch-polnische Grenze bei Ratzdorf | deutsch-polnische Grenze an der Abzweigung der Westoder |
+| 43 | Oste | 210 m oberhalb der Achse der Straßenbrücke über das Ostesperrwerk (km 69,360) | Elbe |
+| 44 | Peene [Westpeene, Kummerower See, Richtgraben] mit Mündungsstrecke Peene | Einmündung des Malchiner Peenekanals in die Westpeene (km 2,50) | Ostsee [Peenestrom], Verbindungslinie zwischen dem Oberfeuer Jahnkenort und dem Unterfeuer Pinnow |
+| 45 | Pinnau | Westkante der im Verlauf der Elmshorner Straße liegenden Straßenbrücke in Pinneberg (km – 0,36) | Elbe [Pagensander Nebenelbe] |
+| 46 | Regen | (km 0,44) | Schleusenkanal Regensburg |
+| 47 | Regnitz | 270 m oberhalb der Brückenachse des Wehres Hausen | Main-Donau-Kanal |
+|  |  | Main-Donau-Kanal | 150 m unterhalb des Wehres Neuses (km 21,79) |
+|  |  | 170 m oberhalb der Brückenachse des Wehres Bamberg | Main-Donau-Kanal |
+| 48 | Rhein mit Lampertheimer Altrhein (von km 4,75 bis zum Rhein), Altrhein Stockstadt-Erfelden (von km 9,80 bis zum Rhein) | deutsch-schweizerische Grenze bei Basel | deutsch-niederländische Grenze bei Millingen |
+| 49 | Rhein-Herne-Kanal mit Verbindungskanal zur Ruhr | Ruhrorter Hafen, Einmündung des Beckens C (km 0,16) | Dortmund-Ems-Kanal, unterer Vorhafen des alten Hebewerks Henrichenburg |
+| 50 | Rüdersdorfer Gewässer [Strausberger Mühlenfließ, Hohler See, Stolpgraben, Kalksee, Flakensee, Dämeritzsee] mit Stichkanal Langerhanskanal [Kriensee], Löcknitz [Möllensee, Peetzsee, Werlsee] | Tasdorf (km 10,48) | Gosener Kanal |
+| 51 | Ruhr | oberhalb der Schlossbrücke in Mülheim (km 12,21) | Rhein |
+| 52 | Ryck | Ostkante der Steinbecker Brücke in Greifswald | Ostsee [Greifswalder Bodden], Verbindungslinie der Seekanten der Molenköpfe |
+| 53 | Saale | Bad Dürrenberg (km 124,16) | Elbe |
+| 54 | Saale-Leipzig-Kanal | Sicherheitstor West (km 7,74) | Hafen Leipzig (km 18,93) |
+| 55 | Saar | deutsch-französische Grenze bei Saargemünd | Mosel |
+| 56 | Schifffahrtsweg Rhein-Kleve [Spoykanal vom Hafen Kleve bis zum Unterwasser der Schleuse Brienen (km 4,57), Griethauser Altrhein vom Unterwasser der Schleuse Brienen bis zum Rhein] mit Griethauser Altrhein (km 1,45 bis km 2,02) | Hafen Kleve (km 1,78) | Rhein |
+| 57 | Schwinge | Nordkante der Salztorschleuse in Stade | Elbe |
+| 58 | Sorge | Südwestkante der im Verlauf der Bundesstraße 202 liegenden Straßenbrücke an der Sandschleuse (km 0,00) | Eider |
+| 59 | Spree-Oder-Wasserstraße [Untere Spree, Berliner Spree, Treptower Spree, Dahme (Langer See), Oder-Spree-Kanal, Fürstenwalder Spree] mit Ruhlebener Altarm, Landwehrkanal, Spreekanal, Rummelsburger See, Müggelspree [Gr. Müggelsee] (von Köpenick bis km 11,85 und vom Unterwasser des Wehres Gr. Tränke (km 44,85) bis zur Spree-Oder-Wasserstraße), Gr. Krampe, Wasserstraße Seddinsee und Gosener Kanal, Gosener Graben, Drahendorfer Spree (Mündungsstrecke von km 0,38 bis zur Spree-Oder-Wasserstraße) Neuhauser Speisekanal (bis zum Ende des unteren Schleusenvorhafens Neuhaus), Kl. Müllroser See (von der Schlaube bis zur Spree-Oder-Wasserstraße), Brieskower Kanal ((ehem. Friedrich-Wilhelm-Kanal) von der Altstrecke Schlaubehammer Ost bis zur Abdämmung westl. der ehem. Schleuse Schlaubehammer (km 0,55)) | Havel-Oder-Wasserstraße, Spandau | Oder |
+| 60 | Stör | Pegel Rensing | Elbe |
+| 61 | Teltowkanal [Glienicker Lake, Griebnitzsee, Kleinmachnower See] mit Griebnitzkanal [Stölpchensee, Pohlesee, Kl. Wannsee], Zehlendorfer Stichkanal, Britzer Verbindungskanal (zur Spree) | Potsdamer Havel | Spree-Oder-Wasserstraße [Dahme] |
+| 62 | Trave [Kanaltrave, Untertrave] mit Nebenarm Stadttrave (von der Abzweigung aus der Kanaltrave bis zur Südkante der Wipperbrücke), Dassower See, Pötenitzer Wiek | Elbe-Lübeck-Kanal, 71 m nordöstlich der Achse der Geniner Straßenbrücke | Ostsee [Lübecker Bucht], Verbindungslinie der Köpfe der Süderinnenmole und Norderaußenmole |
+| 63 | Uecker | Südwestkante der Straßenbrücke in Ueckermünde | Ostsee [Stettiner Haff], Verbindungslinie der Seekanten der Molenköpfe |
+| 64 | Untere Havel-Wasserstraße [Pichelsdorfer Havel (Pichelssee), Kladower Seestrecke, Jungfernsee, Sacrow-Paretzer Kanal (Weißer See), Brandenburger Oberhavel (Trebelsee), Silokanal, Quenzsee, Plauer See] mit Gr. Wannsee, Potsdamer Havel [Tiefer See, Templiner See, Gr. und Kl. Zernsee] nebst Schwielowsee, Petziensee, Glindowsee und Wublitz [Schlänitzsee ohne Fahrwasser des Sacrow-Paretzer Kanals], Nedlitzer Alte Fahrt nebst Lehnitzsee und Krampnitzsee, Ketziner Havel, Brandenburger Stadtkanal, Beetzsee-Riewendsee-Wasserstraße (Ostende des Riewendsees, Klinkgraben (km 21,80) bis zur Unteren Havel-Wasserstraße), Brandenburger Niederhavel, Breitlingsee und Möserscher See, Rathenower Havel [Rathenower Stadtkanal], Hohennauener Wasserstraße [Ferchesarer See, Hohennauener See, Hohennauener Kanal], Mündungsstrecke Untere Havel (bis km 156,75) | Spreemündung, Spandau | Einmündung des Havelberger Schleusenkanals in die Elbe |
+| 65 | Warnow (ohne Nebenarm westlich der Badewieseninsel in Rostock) | Südkante der Eisenbahnbrücke Rostock – Stralsund | Ostsee [Unterwarnow], Verbindungslinie zwischen der nördlichen Böschungsunterkante auf der Landzunge zwischen Osthafen und Warnow (geografische Koordinaten im Bezugssystem WGS84: 54° 05' 40" N/012° 09' 03" E) und der nordwestlichen Böschungsunterkante am östlichen Ende des Stadthafens Rostock (geografische Koordinaten im Bezugssystem WGS84: 54° 05' 45" N/012° 09' 07" E) |
+| 66 | Werra | 2 km oberhalb des Ortes Falken (km 0,78) | Weser |
+| 67 | Wesel-Datteln-Kanal | Rhein | Dortmund-Ems-Kanal, Datteln |
+| 68 | Weser mit den Nebenarmen: Kleine Weser in Bremen (von der unterstromigen Kante der Wehranlage am Teerhof bis zur Weser), Westergate, Rekumer Loch, Rechter Nebenarm, Schweiburg | Zusammenfluss von Fulda und Werra | Nordsee, Verbindungslinie zwischen dem Kirchturm von Langwarden und der Mündung des Arenschen Baches |
+| 69 | Wümme | östlich der Franzosenbrücke in Borgfeld (km 0,00) | Lesum |
 
-### Anlage 4 — (zu § 18 Absatz 1 Satz 2)
+### Anlage 2 — (zu § 14e Abs. 1) Bundeswasserstraßen mit erstinstanzlicher Zuständigkeit des Bundesverwaltungsgerichts
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel XI Sachgebiet E Abschnitt III
+(Fundstelle des Originaltextes: BGBl. I 2007, 985, bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-7. Bundeswasserstraßengesetz in der Fassung der Bekanntmachung vom 23. August 1990 (BGBl. I S. 1818) mit folgenden Maßgaben:a)§ 56 Abs. 2 gilt entsprechend für die Fortführung der beim Wirksamwerden des Beitritts anhängigen Verfahren und Maßnahmen zum Ausbau oder Neubau von in dem in Artikel 3 des Vertrages genannten Gebiet gelegenen Wasserstraßen.b)Der Bundesminister für Verkehr wird ermächtigt, zur Überleitung des Bundesrechts im Einvernehmen mit dem Bundesminister der Finanzen die in dem in Artikel 3 des Vertrages genannten Gebiet gelegenen Wasserstraßen durch Rechtsverordnung zu Bundeswasserstraßen zu erklären, die als Binnenwasserstraßen dem allgemeinen Verkehr dienen. In der Rechtsverordnung ist die Anlage zum Gesetz zu ändern. § 2 des Bundeswasserstraßengesetzes findet keine Anwendung. § 56 Abs. 2 gilt entsprechend für die Fortführung der beim Wirksamwerden des Beitritts anhängigen Verfahren und Maßnahmen zum Ausbau oder Neubau von in dem in Artikel 3 des Vertrages genannten Gebiet gelegenen Wasserstraßen. Der Bundesminister für Verkehr wird ermächtigt, zur Überleitung des Bundesrechts im Einvernehmen mit dem Bundesminister der Finanzen die in dem in Artikel 3 des Vertrages genannten Gebiet gelegenen Wasserstraßen durch Rechtsverordnung zu Bundeswasserstraßen zu erklären, die als Binnenwasserstraßen dem allgemeinen Verkehr dienen. In der Rechtsverordnung ist die Anlage zum Gesetz zu ändern. § 2 des Bundeswasserstraßengesetzes findet keine Anwendung.
+| Lfd. Nr. | Bezeichnung |
+| --- | --- |
+| 1 | Mittellandkanal (Hannover - Magdeburg)/Elbe-Havel-Kanal/Untere Havel-Wasserstraße/Berliner Wasserstraßen |
+| 2 | Havel-Oder-Wasserstraße und Hohensaaten-Friedrichsthaler Wasserstraße |
+| 3 | Dortmund-Ems-Kanal (Südstrecke) |
+| 4 | Main-Donau-Wasserstraße |
+| 5 | Unter- und Außenelbe |
+| 6 | Unter- und Außenweser |
+| 7 | Elbe-Seitenkanal |
+| 8 | Rhein |
+| 9 | Nord-Ostsee-Kanal |
+| 10 | Wesel-Datteln-Kanal |
+
+### Anlage 3 — (zu § 18 Absatz 1 Satz 1 Nummer 1)
+
+(Fundstelle: BGBl. 2023 I Nr. 409, S. 30)
+
+| Lfd. Nr. | Bezeichnung |
+| --- | --- |
+| 1 | (Świnoujście/Szczecin –) Grenze PL/DE–Berlin |
+| 2 | Nord-Ostsee-Kanal |
+| 3 | Berlin – Magdeburg – Hannover; Mittellandkanal; westdeutsche Kanäle |
+| 4 | Rhein – Grenze DE/NL (– Waal) |
+| 5 | Hamburg – Dresden – Grenze DE/CZ (– Praha) |
+| 6 | (Basel –) – Grenze CH/DE – Grenze DE/NL (– Antwerpen/Rotterdam) |
+| 7 | Donau (Kehlheim – Grenze DE/AT (– Constanţa/Midia/Sulina)) |
+
+### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel XI Sachgebiet E Abschnitt III (BGBl. II 1990, 889, 1111) - Maßgaben für das beigetretene Gebiet (Art. 3 EinigVtr) -
+
+Abschnitt III Bundesrecht tritt in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft: . ...
+
+7. Bundeswasserstraßengesetz in der Fassung der Bekanntmachung vom 23. August 1990 (BGBl. I S. 1818)
+
+mit folgenden Maßgaben:
+
+a) § 56 Abs. 2 gilt entsprechend für die Fortführung der beim Wirksamwerden des Beitritts anhängigen Verfahren und Maßnahmen zum Ausbau oder Neubau von in dem in Artikel 3 des Vertrages genannten Gebiet gelegenen Wasserstraßen.
+
+b) Der Bundesminister für Verkehr wird ermächtigt, zur Überleitung des Bundesrechts im Einvernehmen mit dem Bundesminister der Finanzen die in dem in Artikel 3 des Vertrages genannten Gebiet gelegenen Wasserstraßen durch Rechtsverordnung zu Bundeswasserstraßen zu erklären, die als Binnenwasserstraßen dem allgemeinen Verkehr dienen. In der Rechtsverordnung ist die Anlage zum Gesetz zu ändern. § 2 des Bundeswasserstraßengesetzes findet keine Anwendung.

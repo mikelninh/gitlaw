@@ -49,7 +49,6 @@ Es findet nur eine Beratung statt. Diese ist auf Beschluß des Bundestages oder 
 
 (5) Lehnt der Bundesrat einen Gesetzesbeschluß, der nicht seiner Zustimmung bedarf, ab, so wird die Beratung wieder eröffnet. Der Bundestag kann das Gesetz mit der Mehrheit seiner Mitglieder bestätigen.
 
-### § 6 — Entsprechende Anwendung der Geschäftsordnungen des
-Bundestages und des Bundesrates
+### § 6 — Entsprechende Anwendung der Geschäftsordnungen des Bundestages und des Bundesrates
 
 Im übrigen findet auf das Verfahren die Geschäftsordnung des Bundestages entsprechende Anwendung. Für die Abstimmungen der Mitglieder des Bundesrates und für die Abstimmungen der Vertreter in den Ausschüssen gelten die entsprechenden Bestimmungen der Geschäftsordnung des Bundesrates.

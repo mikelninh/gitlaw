@@ -3,6 +3,7 @@
 **Abkürzung:** ResKV
 **Ausfertigungsdatum:** 2013-06-27
 **Stand:** Zuletzt geändert durch Art. 8 G v. 22.12.2023 I Nr. 405
+**Hinweis:** Die V tritt gem. § 14 Abs. 2 mit Ablauf des 31.12.2017 außer Kraft; die Geltung dieser V ist durch Aufhebung d. § 12 (früher § 14) gem. Art. 6 Nr. 14 G v. 26.7.2016 I 1786 über den 31.12.2017 hinaus verlängert worden
 
 ---
 
@@ -35,6 +36,8 @@ Auf Grund des § 13b Absatz 1 und 2 des Energiewirtschaftsgesetzes, der durch Ar
 2. der wahrscheinlichen Entwicklung der verfügbaren gesicherten Erzeugungskapazitäten im Hinblick auf das jeweils folgende Winterhalbjahr sowie mindestens eines der weiteren darauf folgenden vier Betrachtungsjahre (Systemanalyse) und
 
 3. des eventuellen Bedarfs an Netzreserve.
+
+Ein Betrachtungsjahr umfasst jeweils den Zeitraum vom 1. April eines Jahres bis zum 31. März des jeweiligen Folgejahres. Ergänzend erstellen die Betreiber von Übertragungsnetzen im Einvernehmen mit der Bundesnetzagentur bis zum 30. November 2016 eine Analyse des Winterhalbjahres 2021/2022 und des Winterhalbjahres 2022/2023; darüber hinaus kann die Bundesnetzagentur verlangen, dass die Betreiber von Übertragungsnetzen zusätzlich zu der Systemanalyse nach Satz 1 eine Analyse im Hinblick auf ein weiteres Betrachtungsjahr erstellen, das einen Untersuchungszeitraum nach dem in Satz 1 genannten Zeitraum abdeckt (Langfristanalyse). Die Entscheidung über weitere Untersuchungszeiträume nach Satz 3 bedarf der Zustimmung durch die Bundesnetzagentur. Die der Systemanalyse zu Grunde liegenden Annahmen, Parameter, Szenarien und Methoden sind bis spätestens zum 1. Dezember eines jeden Jahres mit der Bundesnetzagentur abzustimmen. Die Systemanalyse ist ihr bis spätestens zum 1. März eines jeden Jahres zu übermitteln.
 
 (3) Maßstab der Analysen der Übertragungsnetzbetreiber und der Prüfung der Bundesnetzagentur ist die Vermeidung einer Gefährdung der Sicherheit und Zuverlässigkeit des Elektrizitätsversorgungssystems im Sinne von § 2 Absatz 2 durch Vorhaltung von Erzeugungskapazitäten insbesondere als Redispatchpotential. Bei den Analysen sind insbesondere bestehende Netzengpässe und mögliche Entwicklungen im Hinblick auf den Netzausbau zu berücksichtigen.
 

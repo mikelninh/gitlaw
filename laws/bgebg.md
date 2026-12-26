@@ -2,7 +2,7 @@
 
 **Abkürzung:** BGebG
 **Ausfertigungsdatum:** 2013-08-07
-**Stand:** Zuletzt geändert durch Art. 7 G v. 21.11.2023 I Nr. 315
+**Stand:** Zuletzt geändert durch Art. 11 G v. 3.7.2026 I Nr. 199
 
 ---
 
@@ -47,6 +47,8 @@ Der Gebührengläubiger erhebt für individuell zurechenbare öffentliche Leistu
 3. Überwachungsmaßnahmen, Prüfungen und Untersuchungen sowie
 
 4. sonstige Handlungen, die im Rahmen einer öffentlich-rechtlichen Verwaltungstätigkeit erbracht werden,
+
+soweit ihnen Außenwirkung zukommt.
 
 (2) Individuell zurechenbar ist eine Leistung,
 
@@ -170,6 +172,8 @@ Gebühren werden nicht erhoben
 
 (6) Unterliegt die individuell zurechenbare öffentliche Leistung der Umsatzsteuer, kann diese der Gebühr hinzugerechnet werden.
 
+> (+++ § 9 Abs. 1 bis 3: Zur Anwendung vgl. § 13 Abs. 2 +++) (+++ § 9 Abs. 3: Zur Anwendung vgl. § 59 Abs. 2 Satz 5 MessEG +++)
+
 ### § 10 — Gebühren in besonderen Fällen
 
 (1) Die Gebühren sind nach Maßgabe der Absätze 2 bis 7 festzusetzen, wenn
@@ -183,6 +187,8 @@ Gebühren werden nicht erhoben
 4. eine individuell zurechenbare öffentliche Leistung aus Gründen, die der Betroffene zu vertreten hat, nicht zum festgesetzten Termin erbracht werden kann oder aus diesen Gründen abgebrochen werden muss und
 
 5. ein Verwaltungsakt nach Ablauf einer bestimmten Frist auf Grund einer Rechtsvorschrift als erlassen gilt.
+
+Bemessungsgrundlage sind die Kosten nach § 9 Absatz 1. Aus Gründen des öffentlichen Interesses oder der Billigkeit kann eine niedrigere Gebühr oder eine Gebührenbefreiung bestimmt werden.
 
 (2) Wird ein Antrag ganz oder teilweise abgelehnt, ist eine Gebühr bis zu der Höhe zu erheben, die für die beantragte individuell zurechenbare öffentliche Leistung vorgesehen ist. Wird der Antrag allein wegen Unzuständigkeit der Behörde abgelehnt, wird keine Gebühr erhoben.
 
@@ -222,6 +228,8 @@ Die Gebühren sind wie folgt zu bestimmen:
 
 5. Ausfertigungen und Papierkopien, die auf besonderen Antrag erstellt werden.
 
+Auslagen sind auch dann zu erheben, wenn die individuell zurechenbare öffentliche Leistung nach den §§ 7, 8, 9 Absatz 4 oder 5, § 10 Absatz 2 bis 6 gebührenfrei oder die Gebühr ermäßigt ist.
+
 (2) Abweichend von Absatz 1 kann bestimmt werden, dass
 
 1. bestimmte Auslagen nach Absatz 1 Satz 1 nicht gesondert erhoben werden,
@@ -238,7 +246,7 @@ Die Gebühren sind wie folgt zu bestimmen:
 
 ### § 13 — Gebührenfestsetzung
 
-(1) Gebühren werden von Amts wegen schriftlich oder elektronisch festgesetzt. Die Gebührenfestsetzung soll zusammen mit der Sachentscheidung erfolgen. Gebühren, die bei richtiger Behandlung der Sache durch die Behörde nicht entstanden wären, werden nicht erhoben.
+(1) Gebühren werden von Amts wegen schriftlich oder elektronisch festgesetzt. Die Gebührenfestsetzung soll zusammen mit der Sachentscheidung erfolgen. Gebühren, die bei richtiger Behandlung der Sache durch die Behörde nicht entstanden wären, werden nicht erhoben. Bei turnusmäßig anfallenden Gebühren soll dem Gebührenschuldner mit erstmaliger Festsetzung die Erteilung eines SEPA-Lastschriftmandats angeboten werden.
 
 (2) Bei Festsetzung einer Rahmengebühr nach § 11 Nummer 3 ist § 9 Absatz 1 bis 3 anzuwenden.
 
@@ -270,7 +278,7 @@ Die Gebühr wird zehn Tage nach der Bekanntgabe der Gebührenfestsetzung an den 
 
 2. bei Überweisung oder Einzahlung auf ein Konto der zuständigen Kasse und bei Einzahlung mit Zahlschein oder Postanweisung an dem Tag, an dem der Betrag der Kasse gutgeschrieben wird, oder
 
-3. bei Vorliegen einer Einzugsermächtigung am Fälligkeitstag.
+3. bei Vorliegen eines SEPA-Lastschriftmandats am Fälligkeitstag.
 
 (4) In den Fällen der Gesamtschuld entstehen Säumniszuschläge gegenüber jedem säumigen Gesamtschuldner. Insgesamt ist jedoch kein höherer Säumniszuschlag zu entrichten, als verwirkt worden wäre, wenn die Säumnis nur bei einem Gesamtschuldner eingetreten wäre.
 

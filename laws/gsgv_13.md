@@ -14,9 +14,19 @@
 
 1. Aerosolpackungen mit Metallbehältern, deren Gesamtfassungsvermögen 1 000 Milliliter übersteigt,
 
-2. Aerosolpackungen mit Glasbehältern, deren Gesamtfassungsvermögena)220 Milliliter übersteigt, sofern der Behälter mit einem dauerhaften Schutzüberzug versehen ist,b)150 Milliliter übersteigt, sofern der Behälter aus ungeschütztem Glas besteht, 220 Milliliter übersteigt, sofern der Behälter mit einem dauerhaften Schutzüberzug versehen ist, 150 Milliliter übersteigt, sofern der Behälter aus ungeschütztem Glas besteht, und
+2. Aerosolpackungen mit Glasbehältern, deren Gesamtfassungsvermögen
 
-3. Aerosolpackungen mit Kunststoffbehältern, deren Gesamtfassungsvermögena)220 Milliliter übersteigt, sofern der Behälter beim Bruch keine Splitter bilden kann,b)150 Milliliter übersteigt, sofern der Behälter beim Bruch Splitter bilden kann. 220 Milliliter übersteigt, sofern der Behälter beim Bruch keine Splitter bilden kann, 150 Milliliter übersteigt, sofern der Behälter beim Bruch Splitter bilden kann.
+a) 220 Milliliter übersteigt, sofern der Behälter mit einem dauerhaften Schutzüberzug versehen ist,
+
+b) 150 Milliliter übersteigt, sofern der Behälter aus ungeschütztem Glas besteht,
+
+und
+
+3. Aerosolpackungen mit Kunststoffbehältern, deren Gesamtfassungsvermögen
+
+a) 220 Milliliter übersteigt, sofern der Behälter beim Bruch keine Splitter bilden kann,
+
+b) 150 Milliliter übersteigt, sofern der Behälter beim Bruch Splitter bilden kann.
 
 ### § 2 — Begriffsbestimmung
 
@@ -30,7 +40,15 @@ Aerosolpackungen dürfen nur auf dem Markt bereitgestellt werden, wenn sie den S
 
 Aerosolpackungen dürfen nur auf dem Markt bereitgestellt werden, wenn
 
-1. die Aerosolpackung zusätzlich zu den Kennzeichnungen gemäß den Artikeln 8 und 9a sowie dem Anhang der Richtlinie 75/324/EWG mit der Konformitätskennzeichnung nach § 5 Abs. 1 und 2 versehen ist, wodurch der für das Inverkehrbringen der Aerosolpackung Verantwortliche bestätigt, dassa)die Aerosolpackung den Sicherheitsanforderungen des § 3 entspricht,b)die in Artikel 3 der Richtlinie 75/324/EWG vorgeschriebenen Verfahren nach dem Anhang der Richtlinie 75/324/EWG eingehalten sind undc)er eine Kopie der Unterlagen zur Verfügung hält, sofern er nach Durchführung geeigneter Versuche oder Analysen die Bestimmungen der Nummer 2.2 Buchstabe b und Nummer 2.3 Buchstabe b des Anhangs der Richtlinie 75/324/EWG nicht anwendet, die Aerosolpackung den Sicherheitsanforderungen des § 3 entspricht, die in Artikel 3 der Richtlinie 75/324/EWG vorgeschriebenen Verfahren nach dem Anhang der Richtlinie 75/324/EWG eingehalten sind und er eine Kopie der Unterlagen zur Verfügung hält, sofern er nach Durchführung geeigneter Versuche oder Analysen die Bestimmungen der Nummer 2.2 Buchstabe b und Nummer 2.3 Buchstabe b des Anhangs der Richtlinie 75/324/EWG nicht anwendet, und
+1. die Aerosolpackung zusätzlich zu den Kennzeichnungen gemäß den Artikeln 8 und 9a sowie dem Anhang der Richtlinie 75/324/EWG mit der Konformitätskennzeichnung nach § 5 Abs. 1 und 2 versehen ist, wodurch der für das Inverkehrbringen der Aerosolpackung Verantwortliche bestätigt, dass
+
+a) die Aerosolpackung den Sicherheitsanforderungen des § 3 entspricht,
+
+b) die in Artikel 3 der Richtlinie 75/324/EWG vorgeschriebenen Verfahren nach dem Anhang der Richtlinie 75/324/EWG eingehalten sind und
+
+c) er eine Kopie der Unterlagen zur Verfügung hält, sofern er nach Durchführung geeigneter Versuche oder Analysen die Bestimmungen der Nummer 2.2 Buchstabe b und Nummer 2.3 Buchstabe b des Anhangs der Richtlinie 75/324/EWG nicht anwendet,
+
+und
 
 2. der Text der Etikettierung in deutscher Sprache abgefasst ist.
 

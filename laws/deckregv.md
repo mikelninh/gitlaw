@@ -2,7 +2,7 @@
 
 **Abkürzung:** DeckRegV
 **Ausfertigungsdatum:** 2006-08-25
-**Stand:** Zuletzt geändert durch Art. 4 V v. 4.10.2022 I 1614
+**Stand:** Zuletzt geändert durch Art. 24 G v. 25.3.2026 I Nr. 81
 
 ---
 
@@ -44,14 +44,15 @@ Deckungsregister sind vor unberechtigtem Zugriff sowie vor Beschädigung oder Ze
 
 3. ist in der nach § 8 Absatz 3 für Bemerkungen vorzusehenden Spalte zu vermerken, dass es sich um einen Übertrag aus dem bezeichneten Unterregister handelt; hierbei sind laufende Nummern und Datumsangaben sämtlicher Eintragungen des Unterregisters anzugeben, anhand derer sich der Bestand des eingetragenen Deckungswerts zum Zeitpunkt der Übertragung in das Hauptregister nachvollziehen lässt.
 
+Nach vollständiger Übertragung der Eintragungen eines Unterregisters ist der Hinweis auf dieses Unterregister im Hauptregister zu löschen. Das Unterregister zum Stand der Übertragung in das Hauptregister ist dann als Anlage zum Deckungsregister zu den Akten zu nehmen und mindestens für zehn Jahre aufzubewahren.
+
 ### § 5 — Vollständigkeit des Deckungsregisters
 
 (1) Eintragungen dürfen, sofern es sich nicht um Schreibfehler, Rechnungsfehler oder ähnliche offenbare Unrichtigkeiten handelt, nicht nachträglich verändert werden.
 
 (2) Eintragungen sind in der Weise dauerhaft vorzunehmen, dass etwaig vorgenommene spätere Änderungen jederzeit erkennbar sind. Durch technische und organisatorische Maßnahmen ist sicherzustellen, dass der ursprüngliche Inhalt weiterhin feststellbar bleibt. Die Sätze 1 und 2 gelten mit Ausnahme der in Spalte 1 enthaltenen Angaben und mit Ausnahme von Löschungsvermerken nicht für die Eintragungen von Deckungswerten, bei denen seit der ordnungsgemäßen vollständigen Löschung mindestens zehn Jahre verstrichen sind.
 
-## Teil 2: Zusätzliche Anforderungen bei elektronischer 
-Registerführung
+## Teil 2: Zusätzliche Anforderungen bei elektronischer Registerführung
 
 ### § 6 — Allgemeine Anforderungen
 
@@ -133,13 +134,13 @@ Eintragungen von Deckungswerten nach § 20 Abs. 1 des Pfandbriefgesetzes sind en
 
 5. Ansprüche auf Schadlosstellung nach § 20 Absatz 3 Satz 3 des Pfandbriefgesetzes sind bei der betreffenden Forderung unter Benennung des zur Schadlosstellung Verpflichteten (Name, Anschrift) in Spalte 5 einzutragen.
 
-### § 12 — Eintragung von Deckungswerten nach § 21 und § 26 Absatz 1 Satz 1 Nummer 1 des Pfandbriefgesetzes
+### § 12 — Eintragung von Deckungswerten nach § 21 und § 26 Absatz 1 Satz 1 Nummer 1 des Pfandbriefgesetzes
 
 (1) Eintragungen von Deckungswerten nach § 21 und § 26 Absatz 1 Satz 1 Nummer 1 des Pfandbriefgesetzes sind vorbehaltlich des Absatzes 2 entsprechend den §§ 9 und 10 vorzunehmen.
 
 (2) In der Überschrift tritt anstelle des Zusatzes (Hypotheken) der Zusatz (Schiffshypotheken). In Spalte 2a tritt an die Stelle der Bezeichnung des belasteten Grundstücks die Bezeichnung des beliehenen Schiffes oder Schiffsbauwerks im öffentlichen Register sowie die Bezeichnung des Registers und der Registerstelle. Im Fall von dinglichen Sicherungsrechten nach § 22 Abs. 5 des Pfandbriefgesetzes, die nicht zur Sicherung einer persönlichen Forderung dienen, sowie im Fall von abstrakten Schuldversprechen oder Schuldanerkenntnissen, die durch Schiffshypotheken gesichert sind, sind die zugrunde liegenden Darlehensforderungen in Spalte 4 einzutragen. § 9 Nr. 4 Satz 2 gilt entsprechend. In den Fällen des § 23 Absatz 4 des Pfandbriefgesetzes ist das Sicherungsverhältnis über Ansprüche aus der Schiffsversicherung in Spalte 6 einzutragen.
 
-### § 12a — Eintragung von Deckungswerten nach den §§ 26a und § 26f Absatz 1 Satz 1 Nummer 1 des Pfandbriefgesetzes
+### § 12a — Eintragung von Deckungswerten nach den §§ 26a und § 26f Absatz 1 Satz 1 Nummer 1 des Pfandbriefgesetzes
 
 (1) Die Eintragung von Deckungswerten nach den §§ 26a und 26f Absatz 1 Satz 1 Nummer 1 des Pfandbriefgesetzes ist vorbehaltlich Absatz 2 entsprechend den §§ 9 und 10 vorzunehmen.
 
@@ -195,12 +196,30 @@ Diese Verordnung tritt am Tag nach Verkündung in Kraft.
 
 ### Anlage 1 — (zu § 9)
 
-a) lfd. Nr.
+(Fundstelle: BGBl. I 2006, 2078
 
-b) AZ
-
-c) Datum
+| Bezeichnung des Deckungswerts | Löschungen |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2a | 2b | 3 | 4 | 5 | 6 |  |  |
+| a) lfd. Nr. b) AZ c) Datum | Bezeichnung des belasteten Grundstücks oder des grundstücksgleichen Rechts | Beleihungswert bei Indeckungnahme | Dingliche Sicherheit (Grundpfandrecht) | Gesicherte persönliche Forderung(en) (entbehrlich bei Hypothek) a), b) etc. | Spaltennummer der zu löschenden Eintragung | Betrag | Datum Unterschrift des Treuhänders | Bemerkungen |
+| lfd. Nr. in Abt. III | Währung | Nennbetrag | Schuldner | Währung | Betrag | ggf. Darl. Nr. |  |  |
 
 ### Anlage 2 — (zu § 11)
 
-### Anlage 3 — (zu § 13)
+(Fundstelle: BGBl. I 2006, 2078)
+
+| Bezeichnung des Deckungswerts | Löschungen |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 2 | 3 | 4 | 5 |  |
+| a) lfd. Nr. b) AZ c) Datum | Schuldner und Darlehensnummer bzw. Wertpapierkennnummer | Währung und Nennbetrag des Darlehens | ggf. Gewährleistung durch | a) gelöscht am b) Unterschrift des Treuhänders | Bemerkungen |
+| Währung | Betrag |  |  |  |  |
+
+### Anlage 3 — (zu § 13) Formular DR 3 Unterregister zum Deckungsregister (Hypotheken)/(Kommunal)/(Schiffshypotheken)/(Flugzeughypotheken) Unterregister für Ansprüche aus Derivategeschäften
+
+(Fundstelle: BGBl. I 2006, 2078; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| Bezeichnung der Derivate | Löschungen |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| a) lfd. Nr. b) Datum | bankinterne Registrierungsnummer bei der Pfandbriefbank | Name und Anschrift des Vertragspartners | Bezeichnung des Produktes Produktspezifische Angaben | interne Registrierungsnummer beim Vertragspartner der Pfandbriefbank | a) Rahmenvertrag vom b) Einzelabschluss vom c) Ursprungslaufzeit Einzelabschluss d) Fälligkeitsdatum Einzelabschluss | Sicherheiten | Unterschrift des Treuhänders | Datum Unterschrift des Treuhänders | Bemerkungen |
+|  |  |  | * Beträge und Währungen des Kapitaltausches * Höhe der Zinssätze * ggf. weitere Angaben |  |  |  |  |  |  |

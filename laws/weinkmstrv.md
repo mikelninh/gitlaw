@@ -1,6 +1,4 @@
-# Verordnung über das Berufsbild und über die Prüfungsanforderungen
-im praktischen und im fachtheoretischen Teil der Meisterprüfung
-für das Weinküfer-Handwerk
+# Verordnung über das Berufsbild und über die Prüfungsanforderungen im praktischen und im fachtheoretischen Teil der Meisterprüfung für das Weinküfer-Handwerk
 
 **Abkürzung:** WeinkMstrV
 **Ausfertigungsdatum:** 1995-10-16
@@ -24,8 +22,71 @@ Auf Grund des § 45 der Handwerksordnung in der Fassung der Bekanntmachung vom 2
 
 3. Brennen von Getränken, Maischen und Trester.
 
-## 2. Abschnitt: Prüfungsanforderungen in den Teilen I und II
-der Meisterprüfung
+(2) Dem Weinküfer-Handwerk sind folgende Kenntnisse und Fertigkeiten zuzurechnen:
+
+1. Kenntnisse über Obst- und Weinbau,
+
+2. Kenntnisse der Herstellung von Wein, Sekt, Obstwein, Bränden, Obstmost, Süßmost, Säften, Nektar und artverwandten Getränken,
+
+3. Kenntnisse der biologischen und chemischen Zusammensetzung sowie der biologischen Veränderungen der Weine, Sekte, Obstweine, Brände, Obstmoste, Süßmoste, Säfte, Nektare und artverwandter Getränke,
+
+4. Kenntnisse der Kellereimaschinen und Geräte,
+
+5. Kenntnisse der berufsbezogenen Roh- und Hilfsstoffe sowie ihrer Lagerung,
+
+6. Kenntnisse der Flaschen, Fässer und anderer Behälter,
+
+7. Kenntnisse der berufsbezogenen Berechnungen,
+
+8. Kenntnisse der berufsbezogenen Vorschriften der Arbeitssicherheit und des Arbeitsschutzes,
+
+9. Kenntnisse der berufsbezogenen Vorschriften des Lebensmittelrechts, insbesondere des Wein- und des Lebensmittelgesetzes,
+
+10. Kenntnisse der berufsbezogenen Hygienevorschriften,
+
+11. Kenntnisse der berufsbezogenen Vorschriften des Umweltschutzes,
+
+12. Kenntnisse der Kellerbuchführung,
+
+13. Kenntnisse der Etikettierung, Ausstattung und Vermarktung,
+
+14. Bereiten und Keltern von Maische für Most und Wein,
+
+15. biologische und chemische Untersuchungen,
+
+16. Einlagern und Verbessern der Moste,
+
+17. Ansetzen und Zusetzen von Reinzuchthefen,
+
+18. Leiten und Überwachen des Gärvorganges,
+
+19. Probieren von Wein,
+
+20. Ablassen von Wein,
+
+21. Schwefeln der Moste und Weine,
+
+22. Durchführen von Schönungen,
+
+23. Entsäuern von Most und Wein,
+
+24. Klären von Weinen,
+
+25. Behandeln von kranken und fehlerhaften Weinen,
+
+26. Brennen von Getränken, Maischen und Trestern,
+
+27. Abfüllen, insbesondere Sterilabfüllen,
+
+28. Verkosten, Bewerten und Vorstellen von Wein und Sekt,
+
+29. Lagern der Weine und artverwandter Getränke,
+
+30. Pflegen und Warten von Lager- und Transportbehältern der Kellereiwirtschaft,
+
+31. Pflegen und Warten der Kellereimaschinen.
+
+## 2. Abschnitt: Prüfungsanforderungen in den Teilen I und II der Meisterprüfung
 
 ### § 2 — Gliederung, Dauer und Bestehen der praktischen Prüfung (Teil I)
 
@@ -42,6 +103,8 @@ der Meisterprüfung
 1. Ausbauen eines Weines,
 
 2. Versekten eines Grundweines;
+
+dabei sollte das Volumen jeweils zwischen 200 und 5.000 Liter liegen.
 
 (2) Bei jeder Arbeit ist ein Bericht über die Auswahl, die Herkunft, die Ausbauanalyse, die Kelterung, den Verlauf der Gärung, den Zuckerabbau, die Alkoholentwicklung, die Behandlungsmaßnahmen, die Klärung, die Abstiche und die Abfüllung zu erstellen. Der Bericht umfaßt ferner die Abschlußanalyse, die Zusammenstellung der Ausbaukosten und die Eintragungen im Kellerbuch.
 
@@ -77,15 +140,47 @@ der Meisterprüfung
 
 (1) In Teil II sind Kenntnisse in den folgenden fünf Prüfungsfächern nachzuweisen:
 
-1. Fachrechnen:a)Flächen-, Volumen- und Gewichtsberechnungen, b)Mischungs-, Anreicherungs- und Entsäuerungsberechnungen; Flächen-, Volumen- und Gewichtsberechnungen, Mischungs-, Anreicherungs- und Entsäuerungsberechnungen;
+1. Fachrechnen:
 
-2. Wein- und Lebensmittelrecht: berufsbezogene Vorschriften des Lebensmittelrechts, insbesondere Wein- und Lebensmittelgesetz;
+a) Flächen-, Volumen- und Gewichtsberechnungen,
 
-3. Fachtechnologie:a)Obst- und Weinbau, b)Most- und Weinbehandlung, c)Gärung, d)Weinausbau, e)Fehler und Krankheiten des Weins, f)Inhaltsstoffe des Mostes und des Weins, g)Verwertung und Entsorgung von Verarbeitungsrückständen, h)Kellereimaschinen und Geräte, i)Herstellung und Behandlung von Wein, Sekt, Bränden, Saft, Obst- und Fruchtweinen und artverwandten Getränken, k)Abfüllung, l)Etikettierung, Ausstattung und Vermarktung; Obst- und Weinbau, Most- und Weinbehandlung, Gärung, Weinausbau, Fehler und Krankheiten des Weins, Inhaltsstoffe des Mostes und des Weins, Verwertung und Entsorgung von Verarbeitungsrückständen, Kellereimaschinen und Geräte, Herstellung und Behandlung von Wein, Sekt, Bränden, Saft, Obst- und Fruchtweinen und artverwandten Getränken, Abfüllung, Etikettierung, Ausstattung und Vermarktung;
+b) Mischungs-, Anreicherungs- und Entsäuerungsberechnungen;
 
-4. Roh- und Hilfsstoffe: Arten, Eigenschaften, Verwendung, Verarbeitung und Lagerung der berufsbezogenen Roh- und Hilfsstoffe;
+2. Wein- und Lebensmittelrecht:
 
-5. Kalkulation: Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren.
+berufsbezogene Vorschriften des Lebensmittelrechts, insbesondere Wein- und Lebensmittelgesetz;
+
+3. Fachtechnologie:
+
+a) Obst- und Weinbau,
+
+b) Most- und Weinbehandlung,
+
+c) Gärung,
+
+d) Weinausbau,
+
+e) Fehler und Krankheiten des Weins,
+
+f) Inhaltsstoffe des Mostes und des Weins,
+
+g) Verwertung und Entsorgung von Verarbeitungsrückständen,
+
+h) Kellereimaschinen und Geräte,
+
+i) Herstellung und Behandlung von Wein, Sekt, Bränden, Saft, Obst- und Fruchtweinen und artverwandten Getränken,
+
+k) Abfüllung,
+
+l) Etikettierung, Ausstattung und Vermarktung;
+
+4. Roh- und Hilfsstoffe:
+
+Arten, Eigenschaften, Verwendung, Verarbeitung und Lagerung der berufsbezogenen Roh- und Hilfsstoffe;
+
+5. Kalkulation:
+
+Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren.
 
 (2) Die Prüfung ist schriftlich und mündlich durchzuführen.
 

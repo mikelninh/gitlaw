@@ -2,7 +2,8 @@
 
 **Abkürzung:** BMinG
 **Ausfertigungsdatum:** 1953-06-17
-**Stand:** Neugefasst durch Bek. v. 27.7.1971 I 1166;
+**Stand:** zuletzt geändert Art. 4 G v. 22.12.2023 I Nr. 414
+**Hinweis:** Neugefasst durch Bek. v. 27.7.1971 I 1166;
 
 ---
 
@@ -55,6 +56,8 @@ Ein Mitglied der Bundesregierung kann nicht zugleich Mitglied einer Landesregier
 1. in Angelegenheiten oder Bereichen ausgeübt werden soll, in denen das ehemalige Mitglied der Bundesregierung während seiner Amtszeit tätig war, oder
 
 2. das Vertrauen der Allgemeinheit in die Integrität der Bundesregierung beeinträchtigen kann.
+
+Die Untersagung ist zu begründen.
 
 (2) Eine Untersagung soll in der Regel die Dauer von einem Jahr nicht überschreiten. In Fällen, in denen öffentliche Interessen schwer beeinträchtigt wären, kann eine Untersagung für die Dauer von bis zu 18 Monaten ausgesprochen werden.
 
@@ -110,15 +113,36 @@ Im Falle der Beendigung des Amtsverhältnisses der Mitglieder der Bundesregierun
 
 (1) Die Mitglieder der Bundesregierung erhalten vom Beginn des Kalendermonats an, in dem das Amtsverhältnis beginnt, bis zum Schluß des Kalendermonats, in dem das Amtsverhältnis endet, folgende Amtsbezüge:
 
-a) ein Amtsgehalt, und zwar der Bundeskanzler in Höhe von einzweidrittel, die Bundesminister in Höhe von eineindrittel des Grundgehalts der Besoldungsgruppe B 11 einschließlich zum Grundgehalt allgemein gewährter Zulagen,
+a) ein Amtsgehalt, und zwar
+
+der Bundeskanzler in Höhe von einzweidrittel,
+
+die Bundesminister in Höhe von eineindrittel
+
+des Grundgehalts der Besoldungsgruppe B 11 einschließlich zum Grundgehalt allgemein gewährter Zulagen,
 
 b) einen Ortszuschlag in Höhe von eineindrittel des in der Besoldungsgruppe B 11 zustehenden Ortszuschlags,
 
-c) eine Dienstaufwandsentschädigung, und zwar der Bundeskanzler von
+c) eine Dienstaufwandsentschädigung,
+
+und zwar der Bundeskanzler von
+
+| jährlich | 24 000 DM, |
+| --- | --- |
+| die Bundesminister von jährlich | 7 200 DM, |
+
+d) bei Unmöglichkeit der Verlegung des eigenen Hausstandes nach dem Sitz der Bundesregierung für die Dauer seiner Fortführung am bisherigen Wohnort eine Entschädigung von
+
+| jährlich | 3 600 DM. |
+| --- | --- |
+
+Die Amtsbezüge werden monatlich im voraus gezahlt.
 
 (2) Für den gleichen Zeitraum werden Amtsbezüge nur einmal gewährt. Sind die Bezüge nicht gleich hoch, so stehen die höheren Bezüge zu.
 
 (3) Wird ein Mitglied der Bundesregierung nach Artikel 69 Abs. 3 des Grundgesetzes ersucht, die Geschäfte weiterzuführen, so werden die Amtsbezüge bis zum Schluß des Kalendermonats weitergewährt, in dem die Geschäftsführung endet.
+
+(4) § 83a des Bundesbeamtengesetzes einschließlich der dazu ergangenen Übergangsvorschriften und § 87a des Bundesbeamtengesetzes sind sinngemäß anzuwenden.
 
 (5) (weggefallen)
 
@@ -156,6 +180,8 @@ c) eine Dienstaufwandsentschädigung, und zwar der Bundeskanzler von
 
 2. für den Rest der Bezugsdauer die Hälfte dieser Bezüge.
 
+Das Übergangsgeld wird monatlich im voraus gezahlt.
+
 (4) Bei mehreren unterbrochenen Amtszeiten eines Mitgliedes der Bundesregierung wird das Übergangsgeld für jede zusammenhängende Amtszeit besonders berechnet. Wird ein ehemaliges Mitglied der Bundesregierung vor Ablauf der Zeit, für die ihm Übergangsgeld zusteht, wieder ernannt, so wird nach der Wiederentlassung an Stelle des sich aus der späteren Amtszeit ergebenden Übergangsgeldes das frühere Übergangsgeld gewährt, wenn dieses noch für eine längere Dauer zustand als das Übergangsgeld aus der späteren Amtszeit. Die Höhe des früheren Übergangsgeldes bestimmt sich für die auf die Wiederentlassung folgenden ersten sechs Monate nach Absatz 3 Nr. 1 und 2, und zwar stets nach den Amtsbezügen des letzten Amtes, für die anschließende Zeit jedoch nur dann, wenn das letzte Amt höher war als das frühere Amt.
 
 (5) Die Absätze 2 und 4 gelten bei einem Wechsel zwischen dem Amt eines Mitgliedes der Bundesregierung und dem eines Parlamentarischen Staatssekretärs bei einem Mitglied der Bundesregierung entsprechend. Eine Zeit im Amt eines Parlamentarischen Staatssekretärs vor dem 15. Dezember 1972 wird nicht berücksichtigt.
@@ -173,6 +199,8 @@ c) eine Dienstaufwandsentschädigung, und zwar der Bundeskanzler von
 1. die für Beamte geltende Regelaltersgrenze erreicht oder
 
 2. das Ruhegehalt auf Antrag vorzeitig ab Vollendung des 60. Lebensjahres in Anspruch genommen
+
+wird. Das Ruhegehalt beträgt nach Vollendung einer Amtszeit von vier Jahren 27,74 vom Hundert des Amtsgehalts und des Ortszuschlags. Es steigt mit jedem weiteren Amtsjahr um 2,39167 vom Hundert bis zum Höchstsatz von 71,75 vom Hundert. In den Fällen des Satzes 1 Nr. 2 vermindert sich das Ruhegehalt um 3,6 vom Hundert für jedes Jahr, um das das ehemalige Mitglied der Bundesregierung das Ruhegehalt vor Ende des Monats, in dem es die für Beamte geltende Regelaltersgrenze erreicht, vorzeitig in Anspruch nimmt. Die Minderung des Ruhegehalts darf 14,4 vom Hundert nicht überschreiten.
 
 (3a) Ein ehemaliges Mitglied der Bundesregierung, das die Voraussetzung des Absatzes 1 nicht erfüllt, wird auf Antrag in sinngemäßer Anwendung der Vorschriften des Sechsten Buches Sozialgesetzbuch über die Nachversicherung für die Dauer seiner Amtszeit nachversichert. Dies gilt nicht, wenn und soweit die Amtszeit in einer öffentlich-rechtlichen Versicherung oder in einer Versorgung nach dienstrechtlichen Grundsätzen berücksichtigt ist oder berücksichtigt wird.
 
@@ -234,6 +262,8 @@ Bezieht ein Mitglied der Bundesregierung für einen Zeitraum, für den Amtsbezü
 
 (3) Die Absätze 1 bis 2a finden auf die Hinterbliebenen (§ 16) entsprechende Anwendung. § 54 Abs. 3 und Abs. 4 Satz 2 des Beamtenversorgungsgesetzes gilt sinngemäß.
 
+(4) Für ein ehemaliges Mitglied der Bundesregierung oder seine Hinterbliebenen gilt § 160b des Bundesbeamtengesetzes einschließlich der dazu ergangenen Übergangsvorschriften sinngemäß.
+
 (5) (weggefallen)
 
 > § 20 Abs. 4 Kursivdruck: Aufgeh. durch § 92 Abs. 1 Nr. 5 G v. 24.8.1976 I 2485 mWv 1.1.1977; vgl. jetzt § 56 iVm § 90 Beamtenversorgungsgesetz 2030-25
@@ -244,11 +274,13 @@ Bezieht ein Mitglied der Bundesregierung für einen Zeitraum, für den Amtsbezü
 
 (2) Ist ein ehemaliges Mitglied des Verwaltungsrates des Vereinigten Wirtschaftsgebietes im unmittelbaren Anschluß an seine Amtszeit zum Mitglied der Bundesregierung ernannt worden, so gelten die Amtszeiten als Mitglied des Verwaltungsrates und als Mitglied der Bundesregierung im Sinne des § 15 Abs. 1 bis 4 als einheitliche Amtszeit.
 
-(3) Dieses Gesetz ist auf die Mitglieder des Ministerrats der ehemaligen Deutschen Demokratischen Republik, die diesem im Zeitraum ab dem 12. April 1990 angehört haben, mit folgenden Maßgaben anzuwenden:
+(3) Dieses Gesetz ist auf die Mitglieder des Ministerrats der ehemaligen Deutschen Demokratischen Republik, die diesem im Zeitraum ab dem 12. April 1990 angehört haben, mit folgenden Maßgaben anzuwenden: Das Ruhegehalt wird vom Ende des Monats, in dem das ehemalige Mitglied des Ministerrats das 55. Lebensjahr vollendet hat, gewährt. Es beträgt für die Zeit der Zugehörigkeit zum Ministerrat in dem Zeitraum ab dem 12. April 1990 für
 
 1. den Ministerpräsidenten fünf vom Hundert des Amtsgehalts und des Ortszuschlags des Bundeskanzlers,
 
 2. die Minister fünf vom Hundert des Amtsgehalts und des Ortszuschlags eines Bundesministers
+
+nach § 11 in Verbindung mit dem Gesetz über die Nichtanpassung von Amtsgehalt und Ortszuschlag der Mitglieder der Bundesregierung und der Parlamentarischen Staatssekretäre. § 20 Abs. 2a ist nur hinsichtlich der Berücksichtigung von Renten anzuwenden. Versorgungsbezüge werden auf Antrag ab dem 1. November 2008 gewährt. Die Sätze 1 bis 5 gelten nicht, wenn der Berechtigte oder derjenige, von dem er seine Berechtigung herleitet, gegen die Grundsätze der Menschlichkeit und Rechtsstaatlichkeit verstoßen oder in schwerwiegendem Maße die Stellung zum eigenen Vorteil oder Nachteil anderer missbraucht hat.
 
 (4) Für ehemalige Mitglieder der Bundesregierung, die die Voraussetzungen des Absatzes 3 erfüllen, gilt die Zeit der Zugehörigkeit zum Ministerrat als volles Amtsjahr.
 

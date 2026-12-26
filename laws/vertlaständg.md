@@ -1,5 +1,4 @@
-# Gesetz zur Änderung des Gesetzes zum NATO-Truppenstatut
-und anderer Gesetze
+# Gesetz zur Änderung des Gesetzes zum NATO-Truppenstatut und anderer Gesetze
 
 **Abkürzung:** VertLastÄndG
 **Ausfertigungsdatum:** 2002-09-19
@@ -14,8 +13,7 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 -
 
-### Art 7 — Rechtsstellung der Beamten, Versorgungsempfänger und
-anderen Beschäftigten
+### Art 7 — Rechtsstellung der Beamten, Versorgungsempfänger und anderen Beschäftigten
 
 Der Übertritt kraft Gesetzes der bisher mit der Verteidigungslastenverwaltung befassten Beamten und anderen Beschäftigten in den Dienst des Bundes und die Übernahme der Versorgungsempfänger aus dem Bereich der Verteidigungslastenverwaltung durch den Bund werden ausgeschlossen.
 

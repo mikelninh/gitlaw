@@ -1,5 +1,4 @@
-# Gemeinsame Geschäftsordnung des Bundestages und des Bundesrates für den
-Ausschuß nach Artikel 77 des Grundgesetzes (Vermittlungsausschuß)
+# Gemeinsame Geschäftsordnung des Bundestages und des Bundesrates für den Ausschuß nach Artikel 77 des Grundgesetzes (Vermittlungsausschuß)
 
 **Abkürzung:** BTBRGGO
 **Ausfertigungsdatum:** 1951-04-19
@@ -59,8 +58,7 @@ Der Ausschuß kann Unterausschüsse einsetzen.
 
 (3) Sieht der Einigungsvorschlag mehrere Änderungen des Gesetzesbeschlusses vor, so ist in ihm zu bestimmen, ob und inwieweit im Bundestag über Änderungen gemeinsam abzustimmen ist. Enthält der Einigungsvorschlag Änderungen des Grundgesetzes, ist jede Abweichung des Einigungsvorschlages vom Wortlaut des vom Bundestag gemäß Artikel 79 Abs. 2 des Grundgesetzes beschlossenen Gesetzes einzeln abzustimmen. Erfolgt eine Einzelabstimmung über mehrere Änderungen, so ist eine Schlußabstimmung über den Einigungsvorschlag im ganzen erforderlich.
 
-### § 11 — Verfahren im Falle eines Einigungsvorschlages auf
-Bestätigung des Gesetzesbeschlusses
+### § 11 — Verfahren im Falle eines Einigungsvorschlages auf Bestätigung des Gesetzesbeschlusses
 
 Sieht der Einigungsvorschlag eine Bestätigung des vom Bundestag beschlossenen Gesetzes vor, so bedarf es keiner erneuten Beschlußfassung durch den Bundestag. Der Vorsitzende des Ausschusses hat den Vorschlag unverzüglich dem Präsidenten des Bundestages und des Bundesrates mitzuteilen.
 

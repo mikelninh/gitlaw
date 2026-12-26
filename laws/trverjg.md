@@ -1,5 +1,4 @@
-# Gesetz zur Regelung der Verjährung von Ansprüchen wegen unberechtigter
-oder rechtswidriger Erlangung von Gegenwerten aus Transferrubelgeschäften
+# Gesetz zur Regelung der Verjährung von Ansprüchen wegen unberechtigter oder rechtswidriger Erlangung von Gegenwerten aus Transferrubelgeschäften
 
 **Abkürzung:** TrVerjG
 **Ausfertigungsdatum:** 1993-06-23

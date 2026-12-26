@@ -2,7 +2,7 @@
 
 **Abkürzung:** NotAktVV
 **Ausfertigungsdatum:** 2020-10-13
-**Stand:** Zuletzt geändert durch Art. 6 G v. 21.12.2021 II 1282
+**Stand:** Zuletzt geändert durch Art. 7 G v. 10.12.2025 I Nr. 320
 
 ---
 
@@ -76,9 +76,23 @@ Die Bundesnotarkammer präzisiert durch Verhaltensregeln nach Artikel 40 Absatz 
 
 2. elektronische Niederschriften (§ 8 Absatz 2, §§ 16b und 36 Absatz 2 des Beurkundungsgesetzes),
 
-3. Vermerke im Sinne des § 39 des Beurkundungsgesetzes, die Folgendes enthalten: a)die Beglaubigung einer Unterschrift oder eines Handzeichens,b)die Beglaubigung der Zeichnung einer Namensunterschrift,c)die Feststellung des Zeitpunkts, zu dem eine Privaturkunde vorgelegt worden ist,d)sonstige einfache Zeugnisse im Sinne des § 39 des Beurkundungsgesetzes, die Beglaubigung einer Unterschrift oder eines Handzeichens, die Beglaubigung der Zeichnung einer Namensunterschrift, die Feststellung des Zeitpunkts, zu dem eine Privaturkunde vorgelegt worden ist, sonstige einfache Zeugnisse im Sinne des § 39 des Beurkundungsgesetzes,
+3. Vermerke im Sinne des § 39 des Beurkundungsgesetzes, die Folgendes enthalten:
 
-4. elektronische Vermerke im Sinne des § 39a des Beurkundungsgesetzes, die Folgendes enthalten: a)die Beglaubigung einer qualifizierten elektronischen Signatur, einer elektronischen Unterschrift oder eines elektronischen Handzeichens,b)die Feststellung des Zeitpunkts, zu dem eine Privaturkunde vorgelegt worden ist,c)sonstige einfache Zeugnisse im Sinne des § 39 des Beurkundungsgesetzes, die Beglaubigung einer qualifizierten elektronischen Signatur, einer elektronischen Unterschrift oder eines elektronischen Handzeichens, die Feststellung des Zeitpunkts, zu dem eine Privaturkunde vorgelegt worden ist, sonstige einfache Zeugnisse im Sinne des § 39 des Beurkundungsgesetzes,
+a) die Beglaubigung einer Unterschrift oder eines Handzeichens,
+
+b) die Beglaubigung der Zeichnung einer Namensunterschrift,
+
+c) die Feststellung des Zeitpunkts, zu dem eine Privaturkunde vorgelegt worden ist,
+
+d) sonstige einfache Zeugnisse im Sinne des § 39 des Beurkundungsgesetzes,
+
+4. elektronische Vermerke im Sinne des § 39a des Beurkundungsgesetzes, die Folgendes enthalten:
+
+a) die Beglaubigung einer qualifizierten elektronischen Signatur, einer elektronischen Unterschrift oder eines elektronischen Handzeichens,
+
+b) die Feststellung des Zeitpunkts, zu dem eine Privaturkunde vorgelegt worden ist,
+
+c) sonstige einfache Zeugnisse im Sinne des § 39 des Beurkundungsgesetzes,
 
 5. Vollstreckbarerklärungen nach § 796c Absatz 1 und § 1053 Absatz 4 der Zivilprozessordnung und
 
@@ -88,9 +102,17 @@ Die Bundesnotarkammer präzisiert durch Verhaltensregeln nach Artikel 40 Absatz 
 
 1. Niederschriften über Wechsel- und Scheckproteste,
 
-2. Vermerke im Sinne des § 39 des Beurkundungsgesetzes, die im Zusammenhang mit einer anderen Beurkundung erstellt werden und a)die auf die betreffende Urschrift oder eine Ausfertigung der Urkunde oder ein damit zu verbindendes Blatt gesetzt werden oderb)deren elektronische Fassung zusammen mit einer elektronischen Urschrift verwahrt wird, und die auf die betreffende Urschrift oder eine Ausfertigung der Urkunde oder ein damit zu verbindendes Blatt gesetzt werden oder deren elektronische Fassung zusammen mit einer elektronischen Urschrift verwahrt wird, und
+2. Vermerke im Sinne des § 39 des Beurkundungsgesetzes, die im Zusammenhang mit einer anderen Beurkundung erstellt werden und
 
-3. elektronische Vermerke im Sinne des § 39a des Beurkundungsgesetzes, die im Zusammenhang mit einer anderen Beurkundung erstellt werden und a)deren Ausdruck mit einer Urschrift oder einer Ausfertigung der Urkunde verbunden wird oderb)die zusammen mit einer elektronischen Urschrift verwahrt werden. deren Ausdruck mit einer Urschrift oder einer Ausfertigung der Urkunde verbunden wird oder die zusammen mit einer elektronischen Urschrift verwahrt werden.
+a) die auf die betreffende Urschrift oder eine Ausfertigung der Urkunde oder ein damit zu verbindendes Blatt gesetzt werden oder
+
+b) deren elektronische Fassung zusammen mit einer elektronischen Urschrift verwahrt wird, und
+
+3. elektronische Vermerke im Sinne des § 39a des Beurkundungsgesetzes, die im Zusammenhang mit einer anderen Beurkundung erstellt werden und
+
+a) deren Ausdruck mit einer Urschrift oder einer Ausfertigung der Urkunde verbunden wird oder
+
+b) die zusammen mit einer elektronischen Urschrift verwahrt werden.
 
 ### § 8 — Führung des Urkundenverzeichnisses
 
@@ -146,6 +168,8 @@ Zur Amtsperson sind anzugeben
 
 5. bei allen übrigen Beurkundungen (§§ 36, 39, 39a und 43 des Beurkundungsgesetzes) diejenigen, welche die Beurkundung veranlasst haben.
 
+Sind mehr als 20 Beteiligte einzutragen, genügt auch eine zusammenfassende Bezeichnung, es sei denn, dass die Beteiligten in den Fällen der §§ 8 oder 16b des Beurkundungsgesetzes Erklärungen zur Niederschrift abgegeben haben.
+
 (2) Zu den Beteiligten sind anzugeben
 
 1. der Vorname oder die Vornamen,
@@ -157,6 +181,8 @@ Zur Amtsperson sind anzugeben
 4. das Geburtsdatum und
 
 5. der Wohnort.
+
+Sofern dies zur Unterscheidung der Beteiligten erforderlich ist, sind weitere Angaben aufzunehmen. Haben Beteiligte in Vertretung für eine andere Person gehandelt und wurde dabei in eine Niederschrift oder elektronische Niederschrift statt des Wohnorts eines Beteiligten ein Dienst- oder Geschäftsort aufgenommen, so tritt dieser auch im Urkundenverzeichnis an die Stelle des Wohnorts. Bei Beteiligten, die keine natürlichen Personen sind, sind statt der in Satz 1 genannten Angaben ihr Name und ihr Sitz anzugeben.
 
 (3) Zu den Beteiligten kann angegeben werden
 
@@ -189,6 +215,8 @@ Der Geschäftsgegenstand ist stichwortartig und hinreichend unterscheidungskräf
 4. Vermittlungen von Auseinandersetzungen und
 
 5. sonstige Beurkundungen und Beschlüsse.
+
+Ist die Beurkundung mittels Videokommunikation oder im Wege der gemischten Beurkundung (§ 16e des Beurkundungsgesetzes) erfolgt, so ist dies anzugeben.
 
 (2) Die Bundesnotarkammer kann innerhalb der in Absatz 1 Satz 1 genannten Urkundenarten weitere Differenzierungen vorsehen.
 
@@ -238,13 +266,21 @@ Eintragungen in das Urkundenverzeichnis sind zeitnah, spätestens 14 Tage nach d
 
 2. Angaben zu Ausfertigungen (§ 15), unabhängig davon, wann diese erteilt werden.
 
+Der Inhalt von Änderungen oder Zusätzen und das Datum ihrer Vornahme müssen dauerhaft dokumentiert werden.
+
 (2) Einer persönlichen Bestätigung nach Absatz 1 bedürfen nicht
 
 1. die Löschung von Verzeichnisinhalten nach Ablauf der Aufbewahrungsfrist,
 
 2. die Hinzufügung von weiteren Angaben zu Verfügungen von Todes wegen nach § 9 Nummer 7, soweit es sich um Angaben nach § 16 Absatz 1 handelt, und von weiteren Angaben nach § 9 Nummer 8 oder
 
-3. Änderungen und Zusätze sowie Angaben zu Ausfertigungen, bei denen aus dem Urkundenverzeichnis jederzeit nachvollziehbar ist, a)durch wen sie erfolgt sind,b)wann sie erfolgt sind undc)welchen Inhalt sie haben. durch wen sie erfolgt sind, wann sie erfolgt sind und welchen Inhalt sie haben.
+3. Änderungen und Zusätze sowie Angaben zu Ausfertigungen, bei denen aus dem Urkundenverzeichnis jederzeit nachvollziehbar ist,
+
+a) durch wen sie erfolgt sind,
+
+b) wann sie erfolgt sind und
+
+c) welchen Inhalt sie haben.
 
 ## Abschnitt 3: Verwahrungsverzeichnis
 
@@ -350,7 +386,13 @@ Für die zu den Beteiligten einzutragenden Angaben gilt § 12 Absatz 2 und 3 ent
 
 2. die Hinzufügung eines Verweises auf eine andere Einnahme oder Ausgabe und
 
-3. Änderungen und Zusätze, bei denen aus dem Verwahrungsverzeichnis jederzeit nachvollziehbar ist, a)durch wen sie erfolgt sind,b)wann sie erfolgt sind undc)welchen Inhalt sie haben. durch wen sie erfolgt sind, wann sie erfolgt sind und welchen Inhalt sie haben.
+3. Änderungen und Zusätze, bei denen aus dem Verwahrungsverzeichnis jederzeit nachvollziehbar ist,
+
+a) durch wen sie erfolgt sind,
+
+b) wann sie erfolgt sind und
+
+c) welchen Inhalt sie haben.
 
 ## Abschnitt 4: Urkundensammlung, Erbvertragssammlung
 
@@ -358,15 +400,31 @@ Für die zu den Beteiligten einzutragenden Angaben gilt § 12 Absatz 2 und 3 ent
 
 (1) In der Urkundensammlung sind zu verwahren
 
-1. bei Niederschriften über eine Verfügung von Todes wegen a)eine beglaubigte Abschrift, wenn die Beteiligten dies wünschen, undb)ein Ausdruck der Bestätigung oder der Bestätigungen über die Registrierung im Zentralen Testamentsregister, eine beglaubigte Abschrift, wenn die Beteiligten dies wünschen, und ein Ausdruck der Bestätigung oder der Bestätigungen über die Registrierung im Zentralen Testamentsregister,
+1. bei Niederschriften über eine Verfügung von Todes wegen
+
+a) eine beglaubigte Abschrift, wenn die Beteiligten dies wünschen, und
+
+b) ein Ausdruck der Bestätigung oder der Bestätigungen über die Registrierung im Zentralen Testamentsregister,
 
 2. bei sonstigen Niederschriften, die in das Urkundenverzeichnis einzutragen sind, die Urschrift,
 
 3. bei elektronischen Niederschriften ein beglaubigter Ausdruck des elektronischen Dokuments,
 
-4. bei Vermerken im Sinne des § 39 des Beurkundungsgesetzes, die in das Urkundenverzeichnis einzutragen sind, a)die Urschrift, wenn diese in notarieller Verwahrung verbleibt,b)eine Abschrift, wenn die Urschrift ausgehändigt wird und der Notar die Urkunde entworfen hat,c)in den übrigen Fällen nach Ermessen des Notars eine Abschrift, die Urschrift, wenn diese in notarieller Verwahrung verbleibt, eine Abschrift, wenn die Urschrift ausgehändigt wird und der Notar die Urkunde entworfen hat, in den übrigen Fällen nach Ermessen des Notars eine Abschrift,
+4. bei Vermerken im Sinne des § 39 des Beurkundungsgesetzes, die in das Urkundenverzeichnis einzutragen sind,
 
-5. bei einfachen elektronischen Zeugnissen im Sinne des § 39a des Beurkundungsgesetzes, die in das Urkundenverzeichnis einzutragen sind, a)ein beglaubigter Ausdruck des elektronischen Dokuments, wenn dieses in notarieller Verwahrung verbleibt,b)ein Ausdruck des elektronischen Dokuments, wenn dieses ausgehändigt wird und der Notar die Urkunde entworfen hat,c)in den übrigen Fällen nach Ermessen des Notars ein Ausdruck des elektronischen Dokuments, ein beglaubigter Ausdruck des elektronischen Dokuments, wenn dieses in notarieller Verwahrung verbleibt, ein Ausdruck des elektronischen Dokuments, wenn dieses ausgehändigt wird und der Notar die Urkunde entworfen hat, in den übrigen Fällen nach Ermessen des Notars ein Ausdruck des elektronischen Dokuments,
+a) die Urschrift, wenn diese in notarieller Verwahrung verbleibt,
+
+b) eine Abschrift, wenn die Urschrift ausgehändigt wird und der Notar die Urkunde entworfen hat,
+
+c) in den übrigen Fällen nach Ermessen des Notars eine Abschrift,
+
+5. bei einfachen elektronischen Zeugnissen im Sinne des § 39a des Beurkundungsgesetzes, die in das Urkundenverzeichnis einzutragen sind,
+
+a) ein beglaubigter Ausdruck des elektronischen Dokuments, wenn dieses in notarieller Verwahrung verbleibt,
+
+b) ein Ausdruck des elektronischen Dokuments, wenn dieses ausgehändigt wird und der Notar die Urkunde entworfen hat,
+
+c) in den übrigen Fällen nach Ermessen des Notars ein Ausdruck des elektronischen Dokuments,
 
 6. bei Vollstreckbarerklärungen nach § 796c Absatz 1 der Zivilprozessordnung die Urschrift mit der Urschrift des Vergleichs,
 
@@ -439,6 +497,8 @@ Erbverträge, deren besondere amtliche Verwahrung ausgeschlossen wurde, werden n
 1. auf einem gesonderten Blatt niederzulegen, welches mit der in der Urkundensammlung verwahrten Urschrift oder Abschrift zu verbinden ist, wenn die betreffende Urkunde in Papierform errichtet wurde, oder
 
 2. in einem gesonderten elektronischen Dokument niederzulegen, welches zusammen mit der in der elektronischen Urkundensammlung verwahrten Urkunde zu verwahren ist, wenn die betreffende Urkunde in elektronischer Form errichtet wurde.
+
+Von einem elektronischen Vermerk, der zusammen mit einer elektronischen Urkunde in der elektronischen Urkundensammlung verwahrt wird, ist ein Ausdruck mit dem in der Urkundensammlung verwahrten Ausdruck der elektronischen Urkunde zu verbinden.
 
 (4) Die Einstellung von Dokumenten in die elektronische Urkundensammlung hat in einer für die Langzeitarchivierung geeigneten Variante des PDF-Formats zu erfolgen. Hat die Bundesnotarkammer in ihrem Verkündungsblatt weitere Vorgaben zu dem Dateiformat, das bei der Einstellung in die elektronische Urkundensammlung zu verwenden ist, bekannt gemacht, so sind diese zu beachten.
 
@@ -606,6 +666,8 @@ Hilfsmittel dürfen so lange wie die dazugehörigen Unterlagen aufbewahrt werden
 
 9. für die in der Generalakte verwahrten Dokumente 30 Jahre.
 
+Satz 1 Nummer 3 bis 6 ist auf vom 1. Januar bis zum 30. Juni 2022 erstellte Unterlagen nicht anzuwenden.
+
 (2) Die Aufbewahrungsfristen beginnen:
 
 1. für Eintragungen im Urkundenverzeichnis mit dem Kalenderjahr, das auf die Eintragung folgt,
@@ -633,6 +695,8 @@ Hilfsmittel dürfen so lange wie die dazugehörigen Unterlagen aufbewahrt werden
 5. für die in Sammelbänden für Wechsel- und Scheckproteste verwahrten Dokumente 7 Jahre und
 
 6. für die in der Generalakte verwahrten Dokumente 30 Jahre.
+
+Satz 1 Nummer 3 gilt auch für die dort bezeichneten Dokumente, die vom 1. Januar bis zum 30. Juni 2022 erstellt wurden.
 
 (2) Die Aufbewahrungsfristen beginnen
 
@@ -668,6 +732,8 @@ Ist die Zuständigkeit für die Verwahrung von Akten und Verzeichnissen auf eine
 
 3. für den Fall, dass die Zuständigkeit an die Stelle zurückfällt, die ursprünglich für die Verwahrung zuständig war.
 
+Fällt die Zuständigkeit an eine sonstige Stelle zurück, die bereits einmal für die Verwahrung zuständig war, so reduziert sich für diese die Frist nach Satz 1 um die Zeit, die sie bereits für die Verwahrung zuständig war.
+
 ## Unterabschnitt 1: Allgemeine Vorschriften
 
 ### § 54 — Funktionen des Elektronischen Urkundenarchivs und des Elektronischen Notariatsaktenspeichers
@@ -677,6 +743,8 @@ Ist die Zuständigkeit für die Verwahrung von Akten und Verzeichnissen auf eine
 1. diejenigen Eintragungen in das Urkundenverzeichnis und das Verwahrungsverzeichnis, zu denen die zuständige Stelle verpflichtet ist, und
 
 2. die Aufnahme derjenigen elektronischen Dokumente, die die zuständige Stelle in der elektronischen Urkundensammlung aufzubewahren hat.
+
+Die Bundesnotarkammer kann weitere Eintragungen in das Urkundenverzeichnis und das Verwahrungsverzeichnis sowie die Aufnahme weiterer elektronischer Dokumente in die elektronische Urkundensammlung zulassen.
 
 (2) Die Bundesnotarkammer kann über die Funktion des Elektronischen Notariatsaktenspeichers nach § 78k Absatz 1 der Bundesnotarordnung hinaus weitere ergänzende Funktionen anbieten, insbesondere
 
@@ -760,7 +828,11 @@ Das Elektronische Urkundenarchiv und der Elektronische Notariatsaktenspeicher si
 
 3. für den Fall, dass Eintragungen im Urkundenverzeichnis oder im Verwahrungsverzeichnis geändert werden, Inhalt und Datum der Änderung nachvollziehbar bleiben,
 
-4. für den Fall, dass Dokumente aus der elektronischen Urkundensammlung vor Ablauf der Aufbewahrungsfrist gelöscht werden sollen, a)die Dokumente unverzüglich gesperrt und 150 Tage nach Erteilung des Löschungsbefehls gelöscht werden undb)die Tatsache der Löschung und deren Datum nachvollziehbar bleiben, die Dokumente unverzüglich gesperrt und 150 Tage nach Erteilung des Löschungsbefehls gelöscht werden und die Tatsache der Löschung und deren Datum nachvollziehbar bleiben,
+4. für den Fall, dass Dokumente aus der elektronischen Urkundensammlung vor Ablauf der Aufbewahrungsfrist gelöscht werden sollen,
+
+a) die Dokumente unverzüglich gesperrt und 150 Tage nach Erteilung des Löschungsbefehls gelöscht werden und
+
+b) die Tatsache der Löschung und deren Datum nachvollziehbar bleiben,
 
 5. die im Elektronischen Urkundenarchiv gespeicherten Daten in angemessenen Intervallen in Datensicherungen aufgenommen werden, welche ohne Anbindung an informationstechnische Netze aufbewahrt werden, und
 
@@ -775,6 +847,8 @@ Das Elektronische Urkundenarchiv und der Elektronische Notariatsaktenspeicher si
 3. die Wahrung der Integrität, Authentizität, Verkehrsfähigkeit, Verfügbarkeit, Lesbarkeit und Vertraulichkeit sowie
 
 4. die Umsetzung der Vorgaben dieser Verordnung.
+
+Das Funktions- und Sicherheitskonzept und dessen Umsetzung sind durch die Bundesnotarkammer regelmäßig zu überprüfen.
 
 (3) Die Bundesnotarkammer hat in dem Funktions- und Sicherheitskonzept geeignete technische und organisatorische Maßnahmen festzulegen, um die Übermittlung und Speicherung der im Elektronischen Urkundenarchiv zu speichernden Daten zu ermöglichen. Bei der Festlegung der Struktur, der technischen Architektur, der Datenformate, der maximalen Dateigrößen, der Schnittstellen und der Speichermedien für das Elektronische Urkundenarchiv hat die Bundesnotarkammer insbesondere zu berücksichtigen, welche Auswirkungen die genannten Faktoren auf die Datenübermittlung und die Funktionsfähigkeit des Elektronischen Urkundenarchivs sowie auf die Transparenz, die dauerhafte Verfügbarkeit, die Integrität, die Authentizität und die Verkehrsfähigkeit der gespeicherten Daten haben. Hat die Bundesnotarkammer in dem Funktions- und Sicherheitskonzept bestimmte Dateiformate oder maximale Dateigrößen oder damit verbundene Verfahren für das Elektronische Urkundenarchiv festgelegt, so sind diese Vorgaben im Verkündungsblatt der Bundesnotarkammer bekanntzumachen. Die von der Bundesnotarkammer bekanntgemachten Vorgaben sind bei der Nutzung des Elektronischen Urkundenarchivs zu beachten.
 

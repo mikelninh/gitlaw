@@ -2,11 +2,83 @@
 
 **Abkürzung:** AMWHV
 **Ausfertigungsdatum:** 2006-11-03
-**Stand:** Zuletzt geändert durch Art. 9 G v. 23.10.2024 I Nr. 324
+**Stand:** Zuletzt geändert durch Art. 2 Abs. 5 G v. 12.5.2026 I Nr. 143
 
 ---
 
 ### Inhaltsübersicht
+
+| Abschnitt 1 |  |
+| --- | --- |
+| Anwendungsbereich und Begriffsbestimmungen |  |
+| § 1 | Anwendungsbereich |
+| § 2 | Begriffsbestimmungen |
+| Abschnitt 2 |  |
+| Allgemeine Anforderungen |  |
+| § 3 | Qualitätsmanagementsystem, Gute Herstellungspraxis und Gute fachliche Praxis |
+| § 4 | Personal |
+| § 5 | Betriebsräume und Ausrüstungen |
+| § 6 | Hygienemaßnahmen |
+| § 7 | Lagerung und Transport |
+| § 8 | Tierhaltung |
+| § 9 | Tätigkeiten im Auftrag |
+| § 10 | Allgemeine Dokumentation |
+| § 11 | Selbstinspektionen und Lieferantenqualifizierung |
+| Abschnitt 3 |  |
+| Arzneimittel, Blutprodukte und andere Blutbestandteile sowie Produkte menschlicher Herkunft |  |
+| § 12 | Personal in leitender und in verantwortlicher Stellung |
+| § 13 | Herstellung |
+| § 14 | Prüfung |
+| § 15 | Kennzeichnung |
+| § 16 | Freigabe zum Inverkehrbringen |
+| § 17 | Inverkehrbringen und Einfuhr |
+| § 18 | Rückstellmuster |
+| § 19 | Beanstandungen und Rückruf |
+| § 20 | Aufbewahrung der Dokumentation |
+| Abschnitt 4 |  |
+| Wirkstoffe nicht menschlicher Herkunft |  |
+| § 21 | Organisationsstruktur |
+| § 22 | Herstellung |
+| § 23 | Prüfung |
+| § 24 | Kennzeichnung |
+| § 25 | Freigabe zum Inverkehrbringen |
+| § 26 | Inverkehrbringen und Einfuhr |
+| § 27 | Rückstellmuster |
+| § 28 | Beanstandungen und Rückruf |
+| § 29 | Aufbewahrung der Dokumentation |
+| Abschnitt 5 |  |
+| Sondervorschriften |  |
+| § 30 | Ergänzende Regelungen für Fütterungsarzneimittel |
+| § 31 | Ergänzende Regelungen für Blutspendeeinrichtungen |
+| Abschnitt 5a |  |
+| Sondervorschriften für Entnahme- und Gewebeeinrichtungen sowie für Gewebespenderlabore |  |
+| § 32 | Ergänzende allgemeine Anforderungen |
+| § 33 | Feststellung der Spendereignung und für die Gewinnung erforderliche Laboruntersuchungen |
+| § 34 | Gewinnung von Gewebe durch die Entnahmeeinrichtung |
+| § 35 | Transport zur Be- oder Verarbeitung und Entgegennahme in der Gewebeeinrichtung |
+| § 36 | Be- oder Verarbeitung und Lagerung durch die Gewebeeinrichtung |
+| § 37 | Prüfung von Gewebe und Gewebezubereitungen |
+| § 38 | Freigabe durch die Gewebeeinrichtung |
+| § 39 | Inverkehrbringen, Einfuhr und Transport durch die Gewebeeinrichtung |
+| § 40 | Meldung schwerwiegender unerwünschter Reaktionen und schwerwiegender Zwischenfälle und Rückruf |
+| § 41 | Aufbewahrung der Dokumentation |
+| Abschnitt 5b |  |
+| Ergänzende Vorschriften für die Kodierung von Gewebe und Gewebezubereitungen |  |
+| § 41a | Europäisches Kodierungssystem für Gewebe und Gewebezubereitungen |
+| § 41b | Bestimmungen für die Verwendung des Einheitlichen Europäischen Codes; Meldepflichten |
+| § 41c | Kodierung in anderen Fällen und sonstige Pflichten der Gewebeeinrichtungen |
+| § 41d | Format des Einheitlichen Europäischen Codes |
+| Abschnitt 5c |  |
+| Sondervorschriften für Einrichtungen mit einer Erlaubnis nach § 13 des Arzneimittelgesetzes oder § 72 des Arzneimittelgesetzes |  |
+| § 41e | Ergänzende Anforderungen an die Gewebevigilanz |
+| § 41f | Ergänzende Anforderungen zur Kennzeichnung |
+| § 41g | Ergänzende Anforderungen zur Einfuhr |
+| Abschnitt 6 |  |
+| Ordnungswidrigkeiten |  |
+| § 42 | Ordnungswidrigkeiten |
+| Abschnitt 7 |  |
+| Schlussvorschriften |  |
+| § 43 | Übergangsvorschrift aus Anlass des Gesetzes zur Umsetzung der Richtlinien (EU) 2015/566 und (EU) 2015/565 zur Einfuhr und zur Kodierung menschlicher Gewebe und Gewebezubereitungen |
 
 ## Abschnitt 1: Anwendungsbereich und Begriffsbestimmungen
 
@@ -25,6 +97,8 @@
 4. andere als die in Nummer 2 genannten Wirkstoffe, die zur Herstellung von Arzneimitteln bestimmt sind, oder
 
 5. andere als die in Nummer 3 genannten und zur Herstellung von Arzneimitteln zur Anwendung bei Menschen bestimmte Stoffe, soweit sie die nach den Regelungen einer angemessenen guten Herstellungspraxis entsprechend den Leitlinien der Europäischen Kommission nach Artikel 47 Absatz 5 der Richtlinie 2001/83/EG des Europäischen Parlaments und des Rates vom 6. November 2001 zur Schaffung eines Gemeinschaftskodexes für Humanarzneimittel (ABl. L 311 vom 28.11.2001, S. 67), die zuletzt durch die Richtlinie 2011/62/EU (ABl. L 174 vom 1.7.2011, S. 74) geändert worden ist, herzustellen sind (Hilfsstoffe),
+
+gewerbsmäßig herstellen, prüfen, lagern, in den Verkehr bringen, in den oder aus dem Geltungsbereich des Arzneimittelgesetzes verbringen, einführen oder ausführen. Sie findet auch Anwendung auf Personen, die diese Tätigkeiten berufsmäßig ausüben.
 
 (1a) Auf Entnahme- und Gewebeeinrichtungen sowie Gewebespenderlabore findet Abschnitt 3 dieser Verordnung keine Anwendung.
 
@@ -51,6 +125,8 @@
 6. Wirkstoffe für Ektoparasitika zur Anwendung an Tieren sowie
 
 7. Wirkstoffe für Arzneimittel, die ausschließlich zur Anwendung bei Heimtieren nach § 60 des Arzneimittelgesetzes bestimmt sind und für den Verkehr außerhalb der Apotheken zugelassen sind.
+
+Im Falle des Satzes 1 ist durch die Einhaltung vergleichbarer Standards und Verfahren sicherzustellen, dass die Qualität der Herstellung und Prüfung gleichwertig zu den in den Abschnitten 2 bis 4 festgelegten Anforderungen ist.
 
 (4) Die Verordnung findet keine Anwendung auf Betriebe und Einrichtungen, die einer Erlaubnis nach § 72 Abs. 2 des Arzneimittelgesetzes bedürfen. Die Verordnung gilt nicht für Personen und Einrichtungen, die Arzneimittel sammeln.
 
@@ -108,7 +184,11 @@ Im Sinne dieser Verordnung
 
 22. ist Produktkennungssequenz der zweite Teil des Einheitlichen Europäischen Codes, bestehend aus dem Produktcode, der Splitnummer und dem Verfallsdatum,
 
-23. ist Produktcode die Kennung der spezifischen Art der Gewebe oder Gewebezubereitung im EU-Kompendium der Gewebe- und Zellprodukte gemäß § 4 Absatz 30d des Arzneimittelgesetzes; der Produktcode besteht aus a)der Kennung des Systems für die Produktkodierung, das die Einrichtung verwendet („E“ für EUTC, „A“ für ISBT128, „B“ für Eurocode), undb)der Produktnummer für Gewebe oder Gewebezubereitungen im betreffenden Produktkodierungssystem für das Gewebe oder die Gewebezubereitungsart, der Kennung des Systems für die Produktkodierung, das die Einrichtung verwendet („E“ für EUTC, „A“ für ISBT128, „B“ für Eurocode), und der Produktnummer für Gewebe oder Gewebezubereitungen im betreffenden Produktkodierungssystem für das Gewebe oder die Gewebezubereitungsart,
+23. ist Produktcode die Kennung der spezifischen Art der Gewebe oder Gewebezubereitung im EU-Kompendium der Gewebe- und Zellprodukte gemäß § 4 Absatz 30d des Arzneimittelgesetzes; der Produktcode besteht aus
+
+a) der Kennung des Systems für die Produktkodierung, das die Einrichtung verwendet („E“ für EUTC, „A“ für ISBT128, „B“ für Eurocode), und
+
+b) der Produktnummer für Gewebe oder Gewebezubereitungen im betreffenden Produktkodierungssystem für das Gewebe oder die Gewebezubereitungsart,
 
 24. ist Splitnummer die Nummer gemäß Anhang VII der Richtlinie 2006/86/EG, die der Unterscheidung und eindeutigen Kennzeichnung von Geweben oder Gewebezubereitungen dient, die mit derselben eindeutigen Spendennummer und demselben Produktcode gekennzeichnet sind und aus derselben Einrichtung stammen,
 
@@ -155,6 +235,8 @@ Im Sinne dieser Verordnung
 3. sofern zutreffend, die Art und Weise der Probenahme für die Überprüfung der Effektivität der Maßnahmen und
 
 4. die mit der Aufsicht betrauten Personen
+
+festgelegt sind. Die Wirksamkeit von Reinigungs- und Sterilisationsverfahren ist zu validieren, soweit es das Herstellungsverfahren oder das Produkt erfordert.
 
 (2) Unbeschadet des Hygieneplans nach Absatz 1 müssen schriftliche oder elektronische Hygieneprogramme vorhanden sein, die den durchzuführenden Tätigkeiten angepasst sind. Sie sollen insbesondere Vorschriften zur Gesundheit, über hygienisches Verhalten und zur Schutzkleidung des Personals enthalten.
 
@@ -230,14 +312,15 @@ Im Sinne dieser Verordnung
 
 2. die Überprüfungen beinhalten, dass der Hersteller des Wirkstoffs zur Herstellung von Arzneimitteln zur Anwendung bei Menschen, sofern dieser seinen Sitz in einem Land, das Mitgliedstaat der Europäischen Union oder anderer Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ist, bei der zuständigen Behörde registriert ist.
 
+Satz 1 Nummer 1 und 2 gilt auch für Importeure und Vertreiber, soweit es sich um Wirkstoffe zur Herstellung von Arzneimitteln, die zur Anwendung am Menschen bestimmt sind, handelt.
+
 (4) Zur Sicherstellung der Geeignetheit der Hilfsstoffe für die Herstellung von Arzneimitteln, die zur Anwendung beim Menschen bestimmt sind, muss das Verfahren nach Absatz 2 eine formalisierte Risikobewertung durch den Arzneimittelhersteller vorsehen. Die Risikobewertung muss insbesondere die Nachprüfung der Einhaltung der Regelungen einer angemessenen guten Herstellungspraxis bei der Herstellung der Hilfsstoffe, deren Herkunft und die beabsichtigte Verwendung sowie etwaige Kenntnisse über Vorkommnisse der Vergangenheit beinhalten.
 
 (5) Die Spezifikationen der Arzneimittel und Wirkstoffe sollen die betriebsintern akzeptierten Hersteller und Lieferanten wiedergeben.
 
 (6) Die Absätze 2, 3 Nummer 1 und Absatz 5 gelten für andere kritische Ausgangsmaterialien für die Wirkstoffherstellung entsprechend.
 
-## Abschnitt 3: Arzneimittel, Blutprodukte und andere
-Blutbestandteile sowie Produkte menschlicher Herkunft
+## Abschnitt 3: Arzneimittel, Blutprodukte und andere Blutbestandteile sowie Produkte menschlicher Herkunft
 
 ### § 12 — Personal in leitender und in verantwortlicher Stellung
 
@@ -252,6 +335,24 @@ Blutbestandteile sowie Produkte menschlicher Herkunft
 4. Sicherstellung, dass die notwendigen Validierungen der Herstellungsverfahren durchgeführt werden, und
 
 5. Sicherstellung der erforderlichen anfänglichen und fortlaufenden Schulung des Personals, das im Bereich der Herstellung tätig ist.
+
+Zu den Aufgaben der Leitung der Qualitätskontrolle gehören insbesondere
+
+1. Billigung oder Zurückweisung von Ausgangsstoffen, Verpackungsmaterial und Zwischenprodukten,
+
+2. Genehmigung von Spezifikationen, Anweisungen zur Probenahme und von Prüfanweisungen nach § 14 Abs. 1 sowie Sicherstellung, dass diese eingehalten werden,
+
+3. Sicherstellung, dass alle erforderlichen Prüfungen durchgeführt wurden,
+
+4. Zustimmung zur Beauftragung sowie Überwachung der Analysenlabors, die im Auftrag tätig werden,
+
+5. Kontrolle der Wartung, der Räumlichkeiten und der Ausrüstung für die Durchführung der Prüfungen,
+
+6. Sicherstellung, dass die notwendigen Validierungen der Prüfverfahren durchgeführt werden, und
+
+7. Sicherstellung der erforderlichen anfänglichen und fortlaufenden Schulung des Personals, das im Bereich der Prüfung tätig ist.
+
+Die Leitung der Herstellung und die Leitung der Qualitätskontrolle muss voneinander unabhängig sein.
 
 (2) Soweit Fertigarzneimittel in den Verkehr gebracht werden, sind zusätzlich die Verantwortungsbereiche von Stufenplanbeauftragten nach Maßgabe des § 63a des Arzneimittelgesetzes und von Informationsbeauftragten nach Maßgabe des § 74a des Arzneimittelgesetzes festzulegen.
 
@@ -323,6 +424,8 @@ Blutbestandteile sowie Produkte menschlicher Herkunft
 
 6. besondere Transport- oder Lagerbedingungen, soweit für die Aufrechterhaltung der Qualität des Produkts erforderlich.
 
+In begründeten Fällen kann die zuständige Behörde Ausnahmen über die Kennzeichnung zulassen.
+
 ### § 16 — Freigabe zum Inverkehrbringen
 
 (1) Die Freigabe einer Charge zum Inverkehrbringen darf von der sachkundigen Person nach § 14 des Arzneimittelgesetzes, die mit dem Produkt und mit den für dessen Herstellung und Prüfung eingesetzten Verfahren vertraut ist, nur nach von ihr vorher erstellten schriftlichen oder elektronischen Anweisungen und Verfahrensbeschreibungen nach Absatz 2 oder 3 Satz 2 vorgenommen werden.
@@ -368,6 +471,8 @@ Blutbestandteile sowie Produkte menschlicher Herkunft
 3. bei Abgabe von zur Anwendung bei Tieren bestimmten verschreibungspflichtigen Arzneimitteln sowie
 
 4. im Falle von Arzneimitteln, die Sicherheitsmerkmale im Sinne von § 10 Absatz 1c des Arzneimittelgesetzes tragen müssen.
+
+Die nach den Sätzen 3 bis 6 beizufügenden Unterlagen und erforderlichen Angaben können dem Empfänger auch elektronisch übermittelt werden. Bei einer elektronischen Übermittlung hat der Absender sicherzustellen, dass die elektronischen Unterlagen und Angaben für die jeweiligen Empfänger jederzeit abrufbar sind und dass sie in hinreichender Weise vor Manipulationen geschützt sind.
 
 ### § 18 — Rückstellmuster
 
@@ -418,6 +523,8 @@ Blutbestandteile sowie Produkte menschlicher Herkunft
 6. zum Datum der Abgabe und
 
 7. über den Namen oder die Firma des Empfängers
+
+in lesbarer Form in einem geeigneten Speichermedium mindestens 30 Jahre und die anderen Aufzeichnungen über die Spendenentnahme und die damit verbundenen Maßnahmen gemäß § 11 Abs. 1 des Transfusionsgesetzes mindestens 15 Jahre aufzubewahren oder zu speichern. Die Angaben müssen gelöscht werden, wenn die Aufbewahrung oder Speicherung nicht mehr erforderlich ist. Werden die Aufzeichnungen länger als 30 Jahre aufbewahrt oder gespeichert, sind sie zu anonymisieren. Ist kein pharmazeutischer Unternehmer vorhanden, hat der Erlaubnisinhaber die Vorsorge nach Absatz 1 Satz 4 zu treffen.
 
 (3) Die Absätze 1 und 2 gelten entsprechend für Hilfspräparate im Sinne von Artikel 2 Absatz 2 Nummer 8 und 10 der Verordnung (EU) Nr. 536/2014.
 
@@ -511,6 +618,8 @@ Blutbestandteile sowie Produkte menschlicher Herkunft
 
 5. die Rückverfolgbarkeit bis zum Originalhersteller des Produkts gewährleistet wird.
 
+Wenn die Zwischenprodukte oder Wirkstoffe in Primärbehältnisse anderen als des ursprünglichen Materials gefüllt oder gepackt werden, ist das vom Originalhersteller vorgegebene Verfalldatum oder das Nachtestdatum anhand von zusätzlichen Stabilitätsdaten zu überprüfen und erforderlichenfalls entsprechend anzupassen. Bei Zwischenprodukten und Wirkstoffen, die ausschließlich freigegeben werden, darf die Freigabe nach Absatz 1 nur erfolgen, wenn die Anforderungen von Satz 1 Nr. 3 bis 5 erfüllt sind. Bei einer ausschließlichen Freigabe ist eine zusätzliche Kennzeichnung nach § 24 Absatz 3 Satz 1 nicht erforderlich.
+
 ### § 26 — Inverkehrbringen und Einfuhr
 
 (1) Wirkstoffe oder Zwischenprodukte, die im Geltungsbereich des Arzneimittelgesetzes hergestellt und geprüft wurden oder die in den Geltungsbereich des Arzneimittelgesetzes verbracht oder eingeführt wurden, dürfen nur in den Verkehr gebracht werden, wenn sie gemäß § 25 freigegeben wurden. Die §§ 72 und 72a Abs. 1 und 2 des Arzneimittelgesetzes bleiben unberührt.
@@ -589,6 +698,8 @@ Blutbestandteile sowie Produkte menschlicher Herkunft
 
 7. sicherstellen, dass ein schriftlicher Vertrag nach Maßgabe des Absatzes 1c geschlossen wurde.
 
+Zur Auslegung der gemeinschaftlichen Standards und Spezifikationen im Anhang der Richtlinie 2005/62/EG berücksichtigen die Blutspendeeinrichtungen die Leitlinien für bewährte Verfahren des Anhangs der Empfehlung Nr. R (95) 15 des Ministerkomitees des Europarats betreffend die Zubereitung, Anwendung und Qualitätssicherung von Blutbestandteilen vom 12. Oktober 1995 in der jeweils vom Bundesministerium für Gesundheit in deutscher Sprache im Bundesanzeiger bekannt gemachten Fassung. Strengere Anforderungen, die durch Gesetz oder aufgrund eines Gesetzes bestehen, bleiben unberührt. Die mit der Qualitätssicherung beauftragte Person kann mit der sachkundigen Person nach § 14 des Arzneimittelgesetzes identisch sein, soweit diese nicht gleichzeitig Leitung der Herstellung ist. Soweit Blutprodukte oder andere Blutbestandteile aus Blutspendeeinrichtungen in Ländern bezogen werden, die nicht Mitgliedstaaten der Europäischen Union oder andere Vertragsstaaten über den Europäischen Wirtschaftsraum sind, muss sich die sachkundige Person nach § 14 des Arzneimittelgesetzes rückversichern, dass diese Blutspendeeinrichtungen über ein QM-System verfügen, das nach Standards eingerichtet ist, die den von der Europäischen Union festgelegten Standards zumindest gleichwertig sind.
+
 (1a) Für die Einfuhr von hämatopoetischen Stammzellen oder Stammzellzubereitungen aus dem peripheren Blut oder aus dem Nabelschnurblut aus Staaten, die weder Mitgliedstaaten der Europäischen Union noch andere Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum sind, hat die einführende Einrichtung einen schriftlichen Vertrag mit dem jeweiligen Drittstaatlieferanten zu schließen, wenn dieser Tätigkeiten im Zusammenhang mit der Herstellung oder Ausfuhr in die Europäische Union von hämatopoetischen Stammzellen oder Stammzellzubereitungen aus dem peripheren Blut oder aus dem Nabelschnurblut, die in die Europäische Union eingeführt werden sollen, durchführt. In dem Vertrag sind die Qualitäts- und Sicherheitsanforderungen festzulegen, die zu erfüllen sind, damit sichergestellt ist, dass die Standards der Guten Herstellungspraxis bei den einzuführenden Stammzellen oder Stammzellzubereitungen eingehalten wurden. § 32 Absatz 2a Satz 3 und 4 ist entsprechend anzuwenden.
 
 (1b) Absatz 1 Satz 1 Nummer 6 und Absatz 1a gelten nicht für die einmalige Einfuhr nach § 72c des Arzneimittelgesetzes.
@@ -625,6 +736,8 @@ Blutbestandteile sowie Produkte menschlicher Herkunft
 
 7. Bedingungen der Lagerung und des Transports der Blutzubereitungen oder anderen Blutbestandteile nach Maßgabe von Anhang IV der Richtlinie 2004/33/EG.
 
+Unbeschadet des § 13 Abs. 7 muss das Herstellungsprotokoll eine vollständige Rückverfolgbarkeit sicherstellen zwischen spendender Person und Spende sowie daraus gewonnener Zwischenprodukte und Blutzubereitungen einschließlich der für die Gewinnung und Verarbeitung eingesetzten sterilen Einmalsysteme und deren Chargenbezeichnungen sowie der verwendeten Geräte und der aus der Probe erhaltenen Testergebnisse, unabhängig vom Verwendungszweck der Spenden. Der Spendenentnahme- und Verarbeitungsprozess ist angemessen mikrobiologisch zu überwachen. Für die Gewinnung von Eigenblutspenden findet darüber hinaus der allgemein anerkannte Stand der medizinischen Wissenschaft und Technik Anwendung.
+
 (4a) Bei hämatopoetischen Stammzellen aus dem peripheren Blut oder aus dem Nabelschnurblut ist über die Entnahme ein Entnahmebericht zu erstellen. § 34 Absatz 7 Satz 2 bis 6 ist entsprechend anzuwenden.
 
 (5) Die Prüfanweisung nach § 14 Abs. 1 muss den Besonderheiten der Blutspenden und Blutzubereitungen Rechnung tragen und insbesondere festlegen, dass
@@ -638,6 +751,8 @@ Blutbestandteile sowie Produkte menschlicher Herkunft
 4. bei blutgruppenserologischen Untersuchungen auch Verfahren zur Testung spezifischer Spendergruppen vorzusehen sind und
 
 5. die Blutzubereitungen die Qualitätsanforderungen nach Maßgabe von Anhang V der Richtlinie 2004/33/EG erfüllen müssen.
+
+Von den Spezifikationen abweichende Ergebnisse, insbesondere bei einem wiederholt reaktiven oder positiven Testergebnis nach Satz 1 Nummer 2 sind umgehend aufzuklären und entsprechende Maßnahmen zur Bestätigung der Ergebnisse und zum Ausschluss der Verwendung der betroffenen Produkte zu ergreifen. Für die Prüfung von Eigenblutspenden findet darüber hinaus der allgemein anerkannte Stand der medizinischen Wissenschaft und Technik Anwendung.
 
 (6) Für die Prüfung der Spenden und der Spenderproben dürfen nur Laborreagenzien und andere Materialien von betriebsintern akzeptierten Lieferanten verwendet werden. Die Laborreagenzien müssen für ihre Zwecke geeignet sein und vor ihrer Verwendung von einer dafür qualifizierten Person freigegeben werden. Die Qualität der Prüfverfahren ist regelmäßig durch Teilnahme an einem formalen Leistungstestsystem zu überprüfen.
 
@@ -658,6 +773,8 @@ Blutbestandteile sowie Produkte menschlicher Herkunft
 1. die Erstmeldung alle notwendigen Angaben enthalten, insbesondere zur Identifizierung der Blutspendeeinrichtung, der betroffenen spendenden Person und der Spende, zum Meldedatum und der Spende, zum Transfusionsdatum, zur Art der vermuteten Reaktion nach Maßgabe von Anhang II der Richtlinie 2005/61/EG der Kommission vom 30. September 2005 zur Durchführung der Richtlinie 2002/98/EG des Europäischen Parlaments und des Rates in Bezug auf die Anforderungen an die Rückverfolgbarkeit und die Meldung ernster Zwischenfälle und ernster unerwünschter Reaktionen (ABl. L 256 vom 1.10.2005, S. 32) in der jeweils geltenden Fassung; sie muss auch den Grad der Wahrscheinlichkeit für einen Zusammenhang zwischen Verabreichung der Blutzubereitung und der Empfängerreaktion (Zuordnungsstufe) angeben,
 
 2. die Erstmeldung konkretisiert werden, sobald ausreichende Erkenntnisse dafür vorliegen; insbesondere ist anzugeben, ob die Erstmeldung und ihre Zuordnungsstufe hinsichtlich der Wahrscheinlichkeit für einen Zusammenhang zu bestätigen oder ob und gegebenenfalls in welcher Weise eine Änderung der ersten Einstufung zu vermelden ist; soweit bekannt, ist dabei auch der klinische Verlauf beim Empfänger anzugeben. Bei der Zuordnungsstufe soll insbesondere unterschieden werden, ob ein Zusammenhang ausgeschlossen, unwahrscheinlich, möglich, wahrscheinlich oder sicher ist oder nicht bewertet werden kann.
+
+Die näheren Einzelheiten, insbesondere zu den technischen Spezifikationen und Formaten der Meldungen an die zuständige Bundesoberbehörde, können in einer Bekanntmachung der zuständigen Bundesoberbehörde geregelt werden.
 
 (13) Absatz 12 gilt entsprechend für schwerwiegende Zwischenfälle:
 
@@ -689,6 +806,8 @@ Blutbestandteile sowie Produkte menschlicher Herkunft
 
 9. den Namen und die Anschrift des Krankenhauses, der Ärztin oder des Arztes, an die oder den das Arzneimittel abgegeben wird.
 
+Soweit aus Gründen der Arzneimittelsicherheit besondere Hinweise geboten sind, sind diese bei der Abgabe mitzuteilen. Diese Mitteilung ist aufzuzeichnen.
+
 (2) Die Abgabe erfolgt unter der Verantwortung der sachkundigen Person nach § 14 des Arzneimittelgesetzes oder der verantwortlichen Person nach § 20c des Arzneimittelgesetzes. § 41 gilt entsprechend.
 
 ## Abschnitt 5a: Sondervorschriften für Entnahme- und Gewebeeinrichtungen sowie für Gewebespenderlabore
@@ -713,6 +832,8 @@ Blutbestandteile sowie Produkte menschlicher Herkunft
 
 8. sicherstellen, dass ein schriftlicher Vertrag nach Maßgabe des Absatzes 2c geschlossen wurde.
 
+Wenn Gewebe oder Gewebezubereitungen aus Einrichtungen in Ländern bezogen werden, die nicht Mitgliedstaaten der Europäischen Union oder andere Vertragsstaaten über den Europäischen Wirtschaftsraum sind, muss sich die verantwortliche Person nach § 20c des Arzneimittelgesetzes rückversichern, dass diese Einrichtungen über ein Qualitätssystem verfügen, das nach Standards eingerichtet ist, die den von der Europäischen Union festgelegten Standards zumindest gleichwertig sind. Abweichend von § 3 Abs. 1 Satz 1 müssen Entnahmeeinrichtungen und Gewebespenderlabore über ein an ihre Tätigkeiten angepasstes System der Qualitätssicherung nach den Grundsätzen der guten fachlichen Praxis verfügen. Damit muss insbesondere die Einhaltung der unter den Nummern 1, 3 und 4 aufgeführten Anforderungen gewährleistet werden.
+
 (2) Der Vertrag nach § 9 Abs. 1 einer Gewebeeinrichtung mit der Entnahmeeinrichtung muss insbesondere Einzelheiten über die Spenderauswahlkriterien und die Gewebeentnahme und mit dem Gewebespenderlabor und, soweit verwendet, anderen Laboren, die durchzuführenden Laboruntersuchungen und Prüfungen sowie die erforderliche Dokumentation nach dieser Verordnung und nach § 3 oder § 6 der TPG-Gewebeverordnung beinhalten. Satz 1 gilt entsprechend für die Verfahren zur unverzüglichen Meldung über Verdachtsfälle schwerwiegender unerwünschter Reaktionen und schwerwiegender Zwischenfälle. Die Verträge sind in der be- oder verarbeitenden Gewebeeinrichtung in einer vollständigen Liste zu führen und auf Verlangen der zuständigen Behörde vorzulegen.
 
 (2a) Für die Einfuhr von Geweben oder Gewebezubereitungen aus Staaten, die weder Mitgliedstaaten der Europäischen Union noch andere Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum sind, hat die Gewebeeinrichtung einen schriftlichen Vertrag mit dem jeweiligen Drittstaatlieferanten zu schließen, wenn dieser Tätigkeiten im Zusammenhang mit der Entnahme oder Gewinnung, mit den für die Gewinnung erforderlichen Laboruntersuchungen, mit der Be- und Verarbeitung, Konservierung, Prüfung, Lagerung oder Ausfuhr in die Europäische Union von Geweben und Gewebezubereitungen, die in die Europäische Union eingeführt werden sollen, durchführt. In dem Vertrag sind die Qualitäts- und Sicherheitsanforderungen festzulegen, die zu erfüllen sind, damit sichergestellt ist, dass die Standards der Guten fachlichen Praxis bei den einzuführenden Geweben und Gewebezubereitungen eingehalten wurden. Der Vertrag entspricht mindestens den Anforderungen, die in Anhang IV der Richtlinie (EU) 2015/566 der Kommission vom 8. April 2015 zur Durchführung der Richtlinie 2004/23/EG hinsichtlich der Verfahren zur Prüfung der Gleichwertigkeit von Qualitäts- und Sicherheitsstandards bei eingeführten Geweben und Zellen (ABl. L 93 vom 9.4.2015, S. 56) in der jeweils geltenden Fassung aufgeführt sind. In dem Vertrag ist das Recht der zuständigen Behörde festzulegen, während der Laufzeit des Vertrages und für die Dauer von zwei Jahren nach Beendigung des Vertrages die Einrichtungen des Drittstaatlieferanten einschließlich seiner Tätigkeiten durch Inspektion zu überprüfen.
@@ -730,6 +851,8 @@ Blutbestandteile sowie Produkte menschlicher Herkunft
 3. die Gewebe oder Gewebezubereitungen nur dann für die Be- oder Verarbeitung weitergegeben oder zum Inverkehrbringen freigegeben werden, wenn sie allen Anforderungen in den jeweiligen Spezifikationen entsprochen haben,
 
 4. die Aufzeichnungen zuverlässig sind und nur Unterlagen Verwendung finden, die von dafür autorisierten Personen genehmigt wurden, und die versehentliche Verwendung überholter Fassungen eines Dokuments durch geeignete Maßnahmen verhindert wird.
+
+Das Dokumentationssystem muss von der verantwortlichen Person nach § 20c des Arzneimittelgesetzes regelmäßig auf Aktualität und Effizienz überprüft werden.
 
 (4) Die Selbstinspektionen nach § 11 Abs. 1 sind in Gewebeeinrichtungen mindestens alle zwei Jahre von dafür geschulten und kompetenten Personen durchzuführen, § 11 Abs. 2 findet keine Anwendung.
 
@@ -757,6 +880,8 @@ Blutbestandteile sowie Produkte menschlicher Herkunft
 
 4. Gewebeentnahmen bei verstorbenen Spendern in sauberen Räumen unter Abdeckung des Entnahmebereichs mit sterilen Tüchern vorzunehmen.
 
+Auf die Gewebeentnahme durch von der Entnahmeeinrichtung entsandtes Personal nach § 20b Absatz 1 Satz 5 des Arzneimittelgesetzes findet Satz 2 entsprechende Anwendung.
+
 (3) Die Gewebeentnahme einschließlich aller Maßnahmen, die dazu bestimmt sind, das Gewebe in einem be- oder verarbeitungsfähigen Zustand zu erhalten, zu kennzeichnen und zu transportieren, ist nach vorher erstellter Standardarbeitsanweisung (Entnahmeanweisung) unter Beachtung der Anforderungen des § 2 der TPG-Gewebeverordnung und in Übereinstimmung mit der guten fachlichen Praxis durchzuführen.
 
 (4) Bei Gewebezubereitungen, die nach § 21a des Arzneimittelgesetzes genehmigt wurden, muss die Entnahmeanweisung nach Absatz 3 den Genehmigungsunterlagen entsprechen.
@@ -765,13 +890,21 @@ Blutbestandteile sowie Produkte menschlicher Herkunft
 
 1. zur Überprüfung der Identität und Feststellung der Spendereignung,
 
-2. zur Entnahme der Spenden und der Proben für die Laboruntersuchung sowie zum Umgang mit dem entnommenen Material, einschließlich a)der einzusetzenden Ausrüstung,b)des Verfahrens zur Entnahme und zur Verhinderung einer bakteriellen oder sonstigen Kontamination bei der Entnahme, sowie erforderlichenfalls weiterer Maßnahmen zur Minimierung von Kontaminationen der Gewebe,c)zur Angabe des Entnahmeortes, soweit dieser außerhalb der von der Erlaubnis erfassten Räume liegt, und dort erforderlichenfalls einzuhaltender Bedingungen, sowie bei verstorbenen Spendern zur Dokumentation des Zeitraums zwischen Eintritt des Todes und der Entnahme der Spende, der einzusetzenden Ausrüstung, des Verfahrens zur Entnahme und zur Verhinderung einer bakteriellen oder sonstigen Kontamination bei der Entnahme, sowie erforderlichenfalls weiterer Maßnahmen zur Minimierung von Kontaminationen der Gewebe, zur Angabe des Entnahmeortes, soweit dieser außerhalb der von der Erlaubnis erfassten Räume liegt, und dort erforderlichenfalls einzuhaltender Bedingungen, sowie bei verstorbenen Spendern zur Dokumentation des Zeitraums zwischen Eintritt des Todes und der Entnahme der Spende,
+2. zur Entnahme der Spenden und der Proben für die Laboruntersuchung sowie zum Umgang mit dem entnommenen Material, einschließlich
+
+a) der einzusetzenden Ausrüstung,
+
+b) des Verfahrens zur Entnahme und zur Verhinderung einer bakteriellen oder sonstigen Kontamination bei der Entnahme, sowie erforderlichenfalls weiterer Maßnahmen zur Minimierung von Kontaminationen der Gewebe,
+
+c) zur Angabe des Entnahmeortes, soweit dieser außerhalb der von der Erlaubnis erfassten Räume liegt, und dort erforderlichenfalls einzuhaltender Bedingungen, sowie bei verstorbenen Spendern zur Dokumentation des Zeitraums zwischen Eintritt des Todes und der Entnahme der Spende,
 
 3. zu Anforderungen an die Spenden- und Probenbehältnisse sowie an die verwendeten Aufbewahrungs- und Transportlösungen und anderen Produkte und Materialien, die mit den Spenden in Berührung kommen und Auswirkungen auf ihre Qualität und Sicherheit haben können,
 
 4. zur Kennzeichnung der Spenden und der Proben nach Absatz 6,
 
 5. zu Bedingungen einer Zwischenlagerung der Spenden oder der Proben bis zu ihrem Transport zur Be- oder Verarbeitung oder zur Laboruntersuchung, die geeignet ist, deren Merkmale und biologischen Funktionen zu erhalten.
+
+Das Entnahmeverfahren muss der spendenden Person und der Art der Spende angemessen sein, die für ihre Verwendung erforderlichen Eigenschaften der Gewebe bewahren sowie das Risiko einer Verunreinigung, insbesondere einer mikrobiellen Verunreinigung, der Spende minimieren.
 
 (6) Die Gewebespenden sind zum Zeitpunkt ihrer Entnahme mindestens mit folgenden Angaben zu versehen:
 
@@ -787,7 +920,9 @@ Blutbestandteile sowie Produkte menschlicher Herkunft
 
 6. sofern erforderlich, der Spendenkennungssequenz nach § 41b Absatz 1 oder der eindeutigen Spendennummer nach § 41b Absatz 2.
 
-(7) Die Gewebeentnahme und die Probenahme sind gemäß der Entnahmeanweisung nach Absatz 3 durchzuführen und unbeschadet der ärztlichen Dokumentationspflichten nach § 8d Abs. 2 des Transplantationsgesetzes vollständig aufzuzeichnen (Entnahmebericht). Der Entnahmebericht muss mindestens folgende Angaben enthalten:
+Sofern die Angaben nach Satz 1 Nr. 2 bis 5 nicht auf dem Behältnis gemacht werden können, sind sie in einem Begleitdokument aufzuführen, das dem Behältnis beigefügt wird. Aus der Kennzeichnung der Proben für die Laboruntersuchung müssen insbesondere die Zuordnung zur spendenden Person zweifelsfrei möglich sein und Angaben über Ort und Zeit der Probenahme hervorgehen.
+
+(7) Die Gewebeentnahme und die Probenahme sind gemäß der Entnahmeanweisung nach Absatz 3 durchzuführen und unbeschadet der ärztlichen Dokumentationspflichten nach § 8e Abs. 2 des Transplantationsgesetzes vollständig aufzuzeichnen (Entnahmebericht). Der Entnahmebericht muss mindestens folgende Angaben enthalten:
 
 1. Name und Anschrift der Gewebeeinrichtung, die das Gewebe erhalten soll;
 
@@ -802,6 +937,8 @@ Blutbestandteile sowie Produkte menschlicher Herkunft
 6. bei verstorbenen Spendern Zeitpunkt des Todes, Beschreibung der Bedingungen, unter denen die Leiche aufbewahrt wird; sofern eine Kühlung durchgeführt wird, Zeitpunkt des Beginns und des Endes der Kühlung;
 
 7. Identifizierung/Chargennummer der verwendeten Aufbewahrungs- und Transportlösungen.
+
+Alle Abweichungen im Prozess und von der Festlegung der Spezifikation sind zu dokumentieren und gründlich zu untersuchen. Gegebenenfalls während der Entnahme aufgetretene Zwischenfälle sind einschließlich der daraufhin erfolgten Untersuchungen ebenfalls zu dokumentieren. Die für die Entnahme verantwortliche Person hat im Entnahmebericht mit Datum und Unterschrift zu bestätigen, dass die Entnahme entsprechend der Entnahmeanweisung durchgeführt worden ist und die Gewebe für die Aufbereitung, Be- oder Verarbeitung, Konservierung oder Aufbewahrung im Sinne des § 8e Abs. 1 Satz 2 Nr. 4 des Transplantationsgesetzes freigegeben sind. Der Entnahmebericht ist der Gewebeeinrichtung, die das entnommene Gewebe be- oder verarbeitet, zu übermitteln. Die Anforderungen an die Spenderakte gemäß § 5 der TPG-Gewebeverordnung bleiben unberührt.
 
 ### § 35 — Transport zur Be- oder Verarbeitung und Entgegennahme in der Gewebeeinrichtung
 
@@ -827,6 +964,8 @@ Blutbestandteile sowie Produkte menschlicher Herkunft
 
 4. der mitgelieferten Dokumentation und, soweit zutreffend, mitgelieferter Proben
 
+erfassen. Die Gewebe sind in Quarantäne zu halten, bis über ihre Verwendungsfähigkeit entschieden worden ist. Soweit sie den Anforderungen nicht entsprechen, sind sie zu verwerfen. Die Annahme oder Ablehnung entgegengenommener Gewebe ist zu dokumentieren. Wurde das Gewebe einem Spender entnommen, bei dem auch Organe zum Zwecke der Übertragung entnommen worden sind, unterrichtet die Gewebeeinrichtung die Koordinierungsstelle nach § 11 Absatz 1 des Transplantationsgesetzes unverzüglich über die Spenderidentität nach § 34 Absatz 7 Satz 2 Nummer 2; dabei ist anzugeben, ob das entgegengenommene Gewebe angenommen oder abgelehnt worden ist.
+
 ### § 36 — Be- oder Verarbeitung und Lagerung durch die Gewebeeinrichtung
 
 (1) Unbeschadet des § 4 Abs. 1 muss das Personal unter Verantwortung der verantwortlichen Person nach § 20c des Arzneimittelgesetzes über den rechtlichen und ethischen Zusammenhang seiner Tätigkeit unterrichtet werden. Abweichend von § 4 Abs. 2 Satz 1 sind Arbeitsplatzbeschreibungen für das gesamte Personal vorzuhalten.
@@ -835,7 +974,17 @@ Blutbestandteile sowie Produkte menschlicher Herkunft
 
 1. Soweit die Gewebe während ihrer Be- oder Verarbeitung der Umgebung ausgesetzt werden, muss dies in einer Umgebung mit festgelegter Luftqualität und Sauberkeit erfolgen. Die Wirksamkeit dieser Maßnahmen ist zu validieren und zu überwachen.
 
-2. Sofern die Gewebe nach Nummer 1 keinem Inaktivierungs- oder Sterilisationsverfahren unterzogen werden, ist während der Be- oder Verarbeitung ein Luftreinheitsgrad für Keimzahl und Partikelzahl entsprechend Klasse A der Definition des EU-GMP-Leitfadens, Anhang 1 (Bekanntmachung vom 12. März 2008, BAnz. S. 1217), mit einer für die Be- oder Verarbeitung des Gewebes geeigneten Hintergrundumgebung, die in Bezug auf Partikel- und Keimzahl mindestens der Klasse D des Anhangs 1 des Leitfadens entspricht, erforderlich. Von den Anforderungen an die Umgebung kann abgewichen werden, wenn a)ein validiertes Verfahren zur Inaktivierung der Keime oder zur Endsterilisation angewendet wird oderb)nachgewiesen wird, dass die Exposition gegenüber einer Umgebung der Klasse A schädliche Auswirkungen auf die erforderlichen Eigenschaften der Gewebe hat, oderc)nachgewiesen wird, dass mit der Art und Weise der Verwendung der Gewebe beim Empfänger oder bei der Empfängerin ein erheblich geringeres Risiko der Übertragung einer bakteriellen oder Pilzinfektion auf den Empfänger oder die Empfängerin einhergeht als bei der Gewebetransplantation, oderd)es technisch nicht möglich ist, das erforderliche Verfahren in einer Umgebung der Klasse A durchzuführen. ein validiertes Verfahren zur Inaktivierung der Keime oder zur Endsterilisation angewendet wird oder nachgewiesen wird, dass die Exposition gegenüber einer Umgebung der Klasse A schädliche Auswirkungen auf die erforderlichen Eigenschaften der Gewebe hat, oder nachgewiesen wird, dass mit der Art und Weise der Verwendung der Gewebe beim Empfänger oder bei der Empfängerin ein erheblich geringeres Risiko der Übertragung einer bakteriellen oder Pilzinfektion auf den Empfänger oder die Empfängerin einhergeht als bei der Gewebetransplantation, oder es technisch nicht möglich ist, das erforderliche Verfahren in einer Umgebung der Klasse A durchzuführen.
+2. Sofern die Gewebe nach Nummer 1 keinem Inaktivierungs- oder Sterilisationsverfahren unterzogen werden, ist während der Be- oder Verarbeitung ein Luftreinheitsgrad für Keimzahl und Partikelzahl entsprechend Klasse A der Definition des EU-GMP-Leitfadens, Anhang 1 (Bekanntmachung vom 12. März 2008, BAnz. S. 1217), mit einer für die Be- oder Verarbeitung des Gewebes geeigneten Hintergrundumgebung, die in Bezug auf Partikel- und Keimzahl mindestens der Klasse D des Anhangs 1 des Leitfadens entspricht, erforderlich. Von den Anforderungen an die Umgebung kann abgewichen werden, wenn
+
+a) ein validiertes Verfahren zur Inaktivierung der Keime oder zur Endsterilisation angewendet wird oder
+
+b) nachgewiesen wird, dass die Exposition gegenüber einer Umgebung der Klasse A schädliche Auswirkungen auf die erforderlichen Eigenschaften der Gewebe hat, oder
+
+c) nachgewiesen wird, dass mit der Art und Weise der Verwendung der Gewebe beim Empfänger oder bei der Empfängerin ein erheblich geringeres Risiko der Übertragung einer bakteriellen oder Pilzinfektion auf den Empfänger oder die Empfängerin einhergeht als bei der Gewebetransplantation, oder
+
+d) es technisch nicht möglich ist, das erforderliche Verfahren in einer Umgebung der Klasse A durchzuführen.
+
+Es ist nachzuweisen und zu dokumentieren, dass mit der gewählten Umgebung die erforderliche Qualität und Sicherheit des Gewebes oder der Gewebezubereitung erreicht wird, mindestens unter Berücksichtigung des Bestimmungszwecks, der Art der Verwendung und des Immunstatus des Empfängers oder der Empfängerin.
 
 (3) Alle kritischen Ausrüstungen und Geräte sind nach vorher erstellten Standardarbeitsanweisungen, die auch Maßnahmen bei eventuellen Fehlfunktionen festlegen, zu qualifizieren sowie regelmäßigen Inspektionen zu unterziehen. Sie sind nach den Anweisungen des Herstellers vorbeugend zu warten. Ausrüstungen mit einer kritischen Messfunktion sind zu kalibrieren. Neue und reparierte Ausrüstungen sind bei der Installation zu testen und vor Gebrauch freizugeben. Die durchgeführten Tätigkeiten sind zu dokumentieren.
 
@@ -864,6 +1013,8 @@ Blutbestandteile sowie Produkte menschlicher Herkunft
 7. soweit zutreffend, Vorliegen potenziell schädlicher Rückstände,
 
 8. bei eingeführten Geweben und Gewebezubereitungen der Staat, in dem sie entnommen wurden, sowie der Ausfuhrstaat, sofern dieser nicht der Staat der Entnahme ist.
+
+Darüber hinaus ist für die Empfänger der Gewebe oder Gewebezubereitungen eine Anleitung zur Meldung schwerwiegender unerwünschter Reaktionen oder schwerwiegender Zwischenfälle entsprechend § 40 beizufügen.
 
 (9) Die Be- oder Verarbeitung ist gemäß der Anweisung nach Absatz 4 durchzuführen und vollständig zu protokollieren (Be- oder Verarbeitungsprotokoll). Alle Abweichungen im Prozess und von der Festlegung der Spezifikation sind zu dokumentieren und gründlich zu untersuchen. Die für die Be- oder Verarbeitung verantwortliche Person hat im Protokoll mit Datum und Unterschrift zu bestätigen, dass die Be- oder Verarbeitung entsprechend der Anweisung durchgeführt worden ist. Das Be- oder Verarbeitungsprotokoll muss eine vollständige Rückverfolgbarkeit zwischen spendender Person und Spende sowie daraus gewonnener Zwischen- und Endprodukte einschließlich der dafür eingesetzten Materialien und deren Chargenbezeichnungen sowie der jeweiligen Testergebnisse sicherstellen, soweit diese Auswirkungen auf die Qualität und Sicherheit der Gewebe oder Gewebezubereitungen haben.
 
@@ -955,6 +1106,8 @@ Blutbestandteile sowie Produkte menschlicher Herkunft
 
 4. Gewebezubereitungen, die aufgrund eines Notfalls eingeführt werden; Notfall ist eine unvorhergesehene Situation, in der es keine andere Möglichkeit gibt, als schnellstmöglich eine Gewebezubereitung einzuführen, um diese unverzüglich bei einer bestimmten Person anzuwenden, deren Gesundheit ohne eine solche Einfuhr erheblich gefährdet wäre.
 
+Innerhalb derselben Einrichtung nach Satz 1 Nummer 2 und 3 bedeutet, dass alle Tätigkeiten von der Gewinnung oder der Einfuhr bis zur Anwendung beim Menschen unter der Verantwortung derselben verantwortlichen Person und im Rahmen desselben Systems für das Qualitätsmanagement und desselben Systems für die Rückverfolgbarkeit in einer Einrichtung der Krankenversorgung durchgeführt werden. Unbeschadet von Satz 1 können Einrichtungen diese Gewebe und Gewebezubereitungen mit der Spendenkennungssequenz oder mit dem Einheitlichen Europäischen Code kennzeichnen.
+
 ### § 41b — Bestimmungen für die Verwendung des Einheitlichen Europäischen Codes; Meldepflichten
 
 (1) Sofern Gewebe oder Gewebezubereitungen gemäß § 41a mit einem Einheitlichen Europäischen Code zu kennzeichnen sind, sind Gewebespenden unbeschadet des § 34 Absatz 6 zum Zeitpunkt ihrer Entnahme mit einer eindeutigen Spendennummer zu kennzeichnen. Die Entnahmeeinrichtung legt das Zuteilungssystem, das für die Kennzeichnung mit der eindeutigen Spendennummer erforderlich ist, in einer vorher erstellten Standardarbeitsanweisung fest. Sie ergänzt die eindeutige Spendennummer mit ihrem EU-Gewebeeinrichtungs-Code gemäß § 4 Absatz 30b des Arzneimittelgesetzes zu einer Spendenkennungssequenz. Der an die Gewebeeinrichtung zu übermittelnde Entnahmebericht ist mit der Spendenkennungssequenz zu versehen.
@@ -976,6 +1129,8 @@ Blutbestandteile sowie Produkte menschlicher Herkunft
 3. für den zweiten Teil des Einheitlichen Europäischen Codes wird aus dem EU-Kompendium der Gewebe- und Zellprodukte gemäß § 4 Absatz 30d des Arzneimittelgesetzes mit dem festgelegten Produktkodierungssystem die Produktnummer für das Gewebe oder die Gewebezubereitung ermittelt und mit der Kennung des Produktkodierungssystems zum Produktcode als ersten Teil der Produktkennungssequenz vervollständigt,
 
 4. die Produktkennungssequenz wird durch eine geeignete Splitnummer und das Verfallsdatum vervollständigt; bei Geweben oder Gewebezubereitungen, für die kein Verfallsdatum erforderlich ist, ist spätestens vor ihrem Inverkehrbringen zur Anwendung beim Menschen als Verfallsdatum „00000000“ anzugeben.
+
+Der Einheitliche Europäische Code wird unlöschbar auf dem Etikett des Gewebes oder der Gewebezubereitung dauerhaft angebracht. Dieser Einheitliche Europäische Code wird außerdem in dem Begleitdokument nach § 36 Absatz 8 Satz 1 vermerkt. Kann der Einheitliche Europäische Code aus Platzmangel nicht auf dem Etikett untergebracht werden, muss er durch das Begleitdokument eindeutig den mit diesem Etikett verpackten Geweben oder Gewebezubereitungen zuzuordnen sein.
 
 (6) Die Spendenkennungssequenz darf nach der Freigabe zum Inverkehrbringen der Gewebe oder Gewebezubereitungen nicht mehr geändert werden. Dies gilt nicht für die Berichtigung eines Kodierungsfehlers. Jede Berichtigung ist vollständig zu dokumentieren.
 

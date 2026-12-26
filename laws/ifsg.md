@@ -2,11 +2,122 @@
 
 **Abkürzung:** IfSG
 **Ausfertigungsdatum:** 2000-07-20
-**Stand:** Zuletzt geändert durch Art. 3 Abs. 1 G v. 4.3.2026 I Nr. 60
+**Stand:** Zuletzt geändert durch Art. 7 G v. 26.6.2026 I Nr. 195
 
 ---
 
 ### Inhaltsübersicht
+
+| 1. Abschnitt - Allgemeine Vorschriften |  |
+| --- | --- |
+| § 1 | Zweck des Gesetzes |
+| § 1a | (weggefallen) |
+| § 2 | Begriffsbestimmungen |
+| § 3 | Prävention durch Aufklärung |
+| 2. Abschnitt – Koordinierung und Sicherstellung der öffentlichen Gesundheit in besonderen Lagen |  |
+| § 4 | Aufgaben des Robert Koch-Instituts |
+| § 5 | Epidemische Lage von nationaler Tragweite |
+| § 5a | Ausübung heilkundlicher Tätigkeiten bei Vorliegen einer epidemischen Lage von nationaler Tragweite, Verordnungsermächtigung |
+| § 5b | Schutzmasken in der Nationalen Reserve Gesundheitsschutz |
+| § 5c | Verfahren bei aufgrund einer übertragbaren Krankheit nicht ausreichend vorhandenen überlebenswichtigen intensivmedizinischen Behandlungskapazitäten |
+| 3. Abschnitt - Überwachung |  |
+| § 6 | Meldepflichtige Krankheiten |
+| § 7 | Meldepflichtige Nachweise von Krankheitserregern |
+| § 8 | Zur Meldung verpflichtete Personen |
+| § 9 | Namentliche Meldung |
+| § 10 | Nichtnamentliche Meldung |
+| § 11 | Übermittlung an die zuständige Landesbehörde und an das Robert Koch-Institut |
+| § 12 | Übermittlungen und Mitteilungen auf Grund völker- und unionsrechtlicher Vorschriften |
+| § 12a | (weggefallen) |
+| § 13 | Weitere Formen der epidemiologischen Überwachung; Verordnungsermächtigung |
+| § 14 | Elektronisches Melde- und Informationssystem; Verordnungsermächtigung |
+| § 15 | Anpassung der Meldepflicht an die epidemische Lage |
+| § 15a | Durchführung der infektionshygienischen und hygienischen Überwachung |
+| 4. Abschnitt - Verhütung übertragbarer Krankheiten |  |
+| § 16 | Allgemeine Maßnahmen zur Verhütung übertragbarer Krankheiten |
+| § 17 | Besondere Maßnahmen zur Verhütung übertragbarer Krankheiten, Verordnungsermächtigung |
+| § 18 | Behördlich angeordnete Maßnahmen zur Desinfektion und zur Bekämpfung von Gesundheitsschädlingen, Krätzmilben und Kopfläusen; Verordnungsermächtigung |
+| § 19 | Aufgaben des Gesundheitsamtes in besonderen Fällen |
+| § 20 | Schutzimpfungen und andere Maßnahmen der spezifischen Prophylaxe |
+| § 20a | (weggefallen) |
+| § 20b | (weggefallen) |
+| § 20c | Durchführung von Schutzimpfungen durch Apotheker |
+| § 21 | Impfstoffe |
+| § 22 | Impf-, Genesenen- und Testdokumentation |
+| § 22a | Impf-, Genesenen- und Testnachweis bei COVID-19; COVID-19-Zertifikate; Verordnungsermächtigung |
+| § 23 | Nosokomiale Infektionen; Resistenzen; Rechtsverordnungen durch die Länder |
+| § 23a | Personenbezogene Daten über den Impf- und Serostatus von Beschäftigten |
+| 5. Abschnitt - Bekämpfung übertragbarer Krankheiten |  |
+| § 24 | Feststellung und Heilbehandlung übertragbarer Krankheiten, Verordnungsermächtigung |
+| § 25 | Ermittlungen |
+| § 26 | Teilnahme des behandelnden Arztes |
+| § 27 | Gegenseitige Unterrichtung |
+| § 28 | Schutzmaßnahmen |
+| § 28a | Besondere Schutzmaßnahmen zur Verhinderung der Verbreitung der Coronavirus-Krankheit-2019 (COVID-19) bei epidemischer Lage von nationaler Tragweite |
+| § 28b | Besondere Schutzmaßnahmen zur Verhinderung der Verbreitung der Coronavirus-Krankheit-2019 (COVID-19) unabhängig von einer epidemischen Lage von nationaler Tragweite bei saisonal hoher Dynamik |
+| § 28c | Verordnungsermächtigung für besondere Regelungen für Geimpfte, Getestete und vergleichbare Personen |
+| § 29 | Beobachtung |
+| § 30 | Absonderung |
+| § 31 | Berufliches Tätigkeitsverbot |
+| § 32 | Erlass von Rechtsverordnungen |
+| 6. Abschnitt - Infektionsschutz bei bestimmten Einrichtungen, Unternehmen und Personen |  |
+| § 33 | Gemeinschaftseinrichtungen |
+| § 34 | Gesundheitliche Anforderungen, Mitwirkungspflichten, Aufgaben des Gesundheitsamtes |
+| § 35 | Infektionsschutz in Einrichtungen und Unternehmen der Pflege und Eingliederungshilfe, Verordnungsermächtigung |
+| § 36 | Infektionsschutz bei bestimmten Einrichtungen, Unternehmen und Personen; Verordnungsermächtigung |
+| 7. Abschnitt - Wasser |  |
+| § 37 | Beschaffenheit von Wasser für den menschlichen Gebrauch sowie von Wasser zum Schwimmen oder Baden in Becken oder Teichen, Überwachung |
+| § 38 | Verordnungsermächtigung |
+| § 39 | Untersuchungen, Maßnahmen der zuständigen Behörde |
+| § 40 | Aufgaben des Umweltbundesamtes |
+| § 41 | Abwasser |
+| 8. Abschnitt - Gesundheitliche Anforderungen an das Personal beim Umgang mit Lebensmitteln |  |
+| § 42 | Tätigkeits- und Beschäftigungsverbote |
+| § 43 | Belehrung, Bescheinigung des Gesundheitsamtes |
+| 9. Abschnitt - Tätigkeiten mit Krankheitserregern |  |
+| § 44 | Erlaubnispflicht für Tätigkeiten mit Krankheitserregern |
+| § 45 | Ausnahmen |
+| § 46 | Tätigkeit unter Aufsicht |
+| § 47 | Versagungsgründe, Voraussetzungen für die Erlaubnis |
+| § 48 | Rücknahme und Widerruf |
+| § 49 | Anzeigepflichten |
+| § 50 | Veränderungsanzeige |
+| § 50a | Laborcontainment und Ausrottung des Poliovirus; Verordnungsermächtigung |
+| § 51 | Aufsicht |
+| § 52 | Abgabe |
+| § 53 | Anforderungen an Räume und Einrichtungen, Gefahrenvorsorge |
+| § 53a | Verfahren über eine einheitliche Stelle, Entscheidungsfrist |
+| 10. Abschnitt - Vollzug des Gesetzes und zuständige Behörden |  |
+| § 54 | Vollzug durch die Länder |
+| § 54a | Vollzug durch die Bundeswehr |
+| § 54b | Vollzug durch das Eisenbahn-Bundesamt |
+| 11. Abschnitt - Angleichung an Gemeinschaftsrecht |  |
+| § 55 | Angleichung an Gemeinschaftsrecht |
+| 12. Abschnitt - Entschädigung in besonderen Fällen |  |
+| § 56 | Entschädigung |
+| § 57 | Verhältnis zur Sozialversicherung und zur Arbeitsförderung |
+| § 58 | Aufwendungserstattung |
+| § 59 | Arbeits- und sozialrechtliche Sondervorschriften |
+| § 60 | (weggefallen) |
+| § 61 | (weggefallen) |
+| § 62 | (weggefallen) |
+| § 63 | (weggefallen) |
+| § 64 | (weggefallen) |
+| § 65 | Entschädigung bei behördlichen Maßnahmen |
+| § 66 | Zahlungsverpflichteter |
+| § 67 | Pfändung |
+| 13. Abschnitt - Rechtsweg und Kosten |  |
+| § 68 | Rechtsweg |
+| § 69 | Kosten |
+| §§ 70 – 72 | (weggefallen) |
+| 14. Abschnitt - Straf- und Bußgeldvorschriften |  |
+| § 73 | Bußgeldvorschriften |
+| § 74 | Strafvorschriften |
+| § 75 | Weitere Strafvorschriften |
+| § 75a | Weitere Strafvorschriften |
+| § 76 | Einziehung |
+| 15. Abschnitt - Übergangsvorschriften |  |
+| § 77 | Übergangsvorschriften |
 
 ## 1. Abschnitt: Allgemeine Vorschriften
 
@@ -22,45 +133,91 @@
 
 Im Sinne dieses Gesetzes ist
 
-1. Krankheitserreger ein vermehrungsfähiges Agens (Virus, Bakterium, Pilz, Parasit) oder ein sonstiges biologisches transmissibles Agens, das bei Menschen eine Infektion oder übertragbare Krankheit verursachen kann,
+1. Krankheitserreger
 
-2. Infektion die Aufnahme eines Krankheitserregers und seine nachfolgende Entwicklung oder Vermehrung im menschlichen Organismus,
+ein vermehrungsfähiges Agens (Virus, Bakterium, Pilz, Parasit) oder ein sonstiges biologisches transmissibles Agens, das bei Menschen eine Infektion oder übertragbare Krankheit verursachen kann,
 
-3. übertragbare Krankheit eine durch Krankheitserreger oder deren toxische Produkte, die unmittelbar oder mittelbar auf den Menschen übertragen werden, verursachte Krankheit,
+2. Infektion
 
-3a. bedrohliche übertragbare Krankheit eine übertragbare Krankheit, die auf Grund klinisch schwerer Verlaufsformen oder ihrer Ausbreitungsweise eine schwerwiegende Gefahr für die Allgemeinheit verursachen kann,
+die Aufnahme eines Krankheitserregers und seine nachfolgende Entwicklung oder Vermehrung im menschlichen Organismus,
 
-4. Kranker eine Person, die an einer übertragbaren Krankheit erkrankt ist,
+3. übertragbare Krankheit
 
-5. Krankheitsverdächtiger eine Person, bei der Symptome bestehen, welche das Vorliegen einer bestimmten übertragbaren Krankheit vermuten lassen,
+eine durch Krankheitserreger oder deren toxische Produkte, die unmittelbar oder mittelbar auf den Menschen übertragen werden, verursachte Krankheit,
 
-6. Ausscheider eine Person, die Krankheitserreger ausscheidet und dadurch eine Ansteckungsquelle für die Allgemeinheit sein kann, ohne krank oder krankheitsverdächtig zu sein,
+3a. bedrohliche übertragbare Krankheit
 
-7. Ansteckungsverdächtiger eine Person, von der anzunehmen ist, dass sie Krankheitserreger aufgenommen hat, ohne krank, krankheitsverdächtig oder Ausscheider zu sein,
+eine übertragbare Krankheit, die auf Grund klinisch schwerer Verlaufsformen oder ihrer Ausbreitungsweise eine schwerwiegende Gefahr für die Allgemeinheit verursachen kann,
 
-8. nosokomiale Infektion eine Infektion mit lokalen oder systemischen Infektionszeichen als Reaktion auf das Vorhandensein von Erregern oder ihrer Toxine, die im zeitlichen Zusammenhang mit einer stationären oder einer ambulanten medizinischen Maßnahme steht, soweit die Infektion nicht bereits vorher bestand,
+4. Kranker
 
-9. Schutzimpfung die Gabe eines Impfstoffes mit dem Ziel, vor einer übertragbaren Krankheit zu schützen,
+eine Person, die an einer übertragbaren Krankheit erkrankt ist,
 
-10. andere Maßnahme der spezifischen Prophylaxe die Gabe von Antikörpern (passive Immunprophylaxe) oder die Gabe von Medikamenten (Chemoprophylaxe) zum Schutz vor Weiterverbreitung bestimmter übertragbarer Krankheiten,
+5. Krankheitsverdächtiger
+
+eine Person, bei der Symptome bestehen, welche das Vorliegen einer bestimmten übertragbaren Krankheit vermuten lassen,
+
+6. Ausscheider
+
+eine Person, die Krankheitserreger ausscheidet und dadurch eine Ansteckungsquelle für die Allgemeinheit sein kann, ohne krank oder krankheitsverdächtig zu sein,
+
+7. Ansteckungsverdächtiger
+
+eine Person, von der anzunehmen ist, dass sie Krankheitserreger aufgenommen hat, ohne krank, krankheitsverdächtig oder Ausscheider zu sein,
+
+8. nosokomiale Infektion
+
+eine Infektion mit lokalen oder systemischen Infektionszeichen als Reaktion auf das Vorhandensein von Erregern oder ihrer Toxine, die im zeitlichen Zusammenhang mit einer stationären oder einer ambulanten medizinischen Maßnahme steht, soweit die Infektion nicht bereits vorher bestand,
+
+9. Schutzimpfung
+
+die Gabe eines Impfstoffes mit dem Ziel, vor einer übertragbaren Krankheit zu schützen,
+
+10. andere Maßnahme der spezifischen Prophylaxe
+
+die Gabe von Antikörpern (passive Immunprophylaxe) oder die Gabe von Medikamenten (Chemoprophylaxe) zum Schutz vor Weiterverbreitung bestimmter übertragbarer Krankheiten,
 
 11. (weggefallen)
 
-12. Gesundheitsschädling ein Tier, durch das Krankheitserreger auf Menschen übertragen werden können,
+12. Gesundheitsschädling
 
-13. Sentinel-Erhebung eine epidemiologische Methode zur stichprobenartigen Erfassung der Verbreitung bestimmter übertragbarer Krankheiten und der Immunität gegen bestimmte übertragbare Krankheiten in ausgewählten Bevölkerungsgruppen,
+ein Tier, durch das Krankheitserreger auf Menschen übertragen werden können,
 
-14. Gesundheitsamt die nach Landesrecht für die Durchführung dieses Gesetzes bestimmte und mit einem Amtsarzt besetzte Behörde,
+13. Sentinel-Erhebung
 
-15. Einrichtung oder Unternehmen eine juristische Person, eine Personengesellschaft oder eine natürliche Person, in deren unmittelbarem Verantwortungsbereich natürliche Personen behandelt, betreut, gepflegt oder untergebracht werden,
+eine epidemiologische Methode zur stichprobenartigen Erfassung der Verbreitung bestimmter übertragbarer Krankheiten und der Immunität gegen bestimmte übertragbare Krankheiten in ausgewählten Bevölkerungsgruppen,
 
-15a. Leitung der Einrichtung a)die natürliche Person oder die natürlichen Personen, die im Verantwortungsbereich einer Einrichtung durch diese mit den Aufgaben nach diesem Gesetz betraut ist oder sind,b)sofern eine Aufgabenübertragung nach Buchstabe a nicht erfolgt ist, die natürliche Person oder die natürlichen Personen, die für die Geschäftsführung zuständig ist oder sind, oderc)sofern die Einrichtung von einer einzelnen natürlichen Person betrieben wird, diese selbst, die natürliche Person oder die natürlichen Personen, die im Verantwortungsbereich einer Einrichtung durch diese mit den Aufgaben nach diesem Gesetz betraut ist oder sind, sofern eine Aufgabenübertragung nach Buchstabe a nicht erfolgt ist, die natürliche Person oder die natürlichen Personen, die für die Geschäftsführung zuständig ist oder sind, oder sofern die Einrichtung von einer einzelnen natürlichen Person betrieben wird, diese selbst,
+14. Gesundheitsamt
 
-15b. Leitung des Unternehmens a)die natürliche Person oder die natürlichen Personen, die im Verantwortungsbereich eines Unternehmens durch dieses mit den Aufgaben nach diesem Gesetz betraut ist oder sind,b)sofern eine Aufgabenübertragung nach Buchstabe a nicht erfolgt ist, die natürliche Person oder die natürlichen Personen, die für die Geschäftsführung zuständig ist oder sind, oderc)sofern das Unternehmen von einer einzelnen natürlichen Person betrieben wird, diese selbst, die natürliche Person oder die natürlichen Personen, die im Verantwortungsbereich eines Unternehmens durch dieses mit den Aufgaben nach diesem Gesetz betraut ist oder sind, sofern eine Aufgabenübertragung nach Buchstabe a nicht erfolgt ist, die natürliche Person oder die natürlichen Personen, die für die Geschäftsführung zuständig ist oder sind, oder sofern das Unternehmen von einer einzelnen natürlichen Person betrieben wird, diese selbst,
+die nach Landesrecht für die Durchführung dieses Gesetzes bestimmte und mit einem Amtsarzt besetzte Behörde,
 
-16. personenbezogene Angabe Name und Vorname, Geschlecht, Geburtsdatum, Anschrift der Hauptwohnung oder des gewöhnlichen Aufenthaltsortes und, falls abweichend, Anschrift des derzeitigen Aufenthaltsortes der betroffenen Person sowie, soweit vorliegend, Telefonnummer und E-Mail-Adresse,
+15. Einrichtung oder Unternehmen
 
-17. Risikogebiet ein Gebiet außerhalb der Bundesrepublik Deutschland, für das vom Bundesministerium für Gesundheit im Einvernehmen mit dem Auswärtigen Amt und dem Bundesministerium des Innern, für Bau und Heimat ein erhöhtes Risiko für eine Infektion mit einer bestimmten bedrohlichen übertragbaren Krankheit festgestellt wurde; die Einstufung als Risikogebiet erfolgt erst mit Ablauf des ersten Tages nach Veröffentlichung der Feststellung durch das Robert Koch-Institut im Internet unter der Adresse https://www.rki.de/risikogebiete.
+eine juristische Person, eine Personengesellschaft oder eine natürliche Person, in deren unmittelbarem Verantwortungsbereich natürliche Personen behandelt, betreut, gepflegt oder untergebracht werden,
+
+15a. Leitung der Einrichtung
+
+a) die natürliche Person oder die natürlichen Personen, die im Verantwortungsbereich einer Einrichtung durch diese mit den Aufgaben nach diesem Gesetz betraut ist oder sind,
+
+b) sofern eine Aufgabenübertragung nach Buchstabe a nicht erfolgt ist, die natürliche Person oder die natürlichen Personen, die für die Geschäftsführung zuständig ist oder sind, oder
+
+c) sofern die Einrichtung von einer einzelnen natürlichen Person betrieben wird, diese selbst,
+
+15b. Leitung des Unternehmens
+
+a) die natürliche Person oder die natürlichen Personen, die im Verantwortungsbereich eines Unternehmens durch dieses mit den Aufgaben nach diesem Gesetz betraut ist oder sind,
+
+b) sofern eine Aufgabenübertragung nach Buchstabe a nicht erfolgt ist, die natürliche Person oder die natürlichen Personen, die für die Geschäftsführung zuständig ist oder sind, oder
+
+c) sofern das Unternehmen von einer einzelnen natürlichen Person betrieben wird, diese selbst,
+
+16. personenbezogene Angabe
+
+Name und Vorname, Geschlecht, Geburtsdatum, Anschrift der Hauptwohnung oder des gewöhnlichen Aufenthaltsortes und, falls abweichend, Anschrift des derzeitigen Aufenthaltsortes der betroffenen Person sowie, soweit vorliegend, Telefonnummer und E-Mail-Adresse,
+
+17. Risikogebiet
+
+ein Gebiet außerhalb der Bundesrepublik Deutschland, für das vom Bundesministerium für Gesundheit im Einvernehmen mit dem Auswärtigen Amt und dem Bundesministerium des Innern, für Bau und Heimat ein erhöhtes Risiko für eine Infektion mit einer bestimmten bedrohlichen übertragbaren Krankheit festgestellt wurde; die Einstufung als Risikogebiet erfolgt erst mit Ablauf des ersten Tages nach Veröffentlichung der Feststellung durch das Robert Koch-Institut im Internet unter der Adresse https://www.rki.de/risikogebiete.
 
 ### § 3 — Prävention durch Aufklärung
 
@@ -80,7 +237,25 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 
 2. wertet die Daten zu meldepflichtigen Krankheiten und meldepflichtigen Nachweisen von Krankheitserregern, die ihm nach diesem Gesetz und nach § 11 Absatz 5, § 16 Absatz 4 des IGV-Durchführungsgesetzes übermittelt worden sind, infektionsepidemiologisch aus,
 
-3. stellt die Ergebnisse der infektionsepidemiologischen Auswertungen den folgenden Behörden und Institutionen zur Verfügung: a)den jeweils zuständigen Bundesbehörden,b)dem Kommando Sanitätsdienst der Bundeswehr,c)den obersten Landesgesundheitsbehörden,d)den Gesundheitsämtern,e)den Landesärztekammern,f)dem Spitzenverband Bund der Krankenkassen,g)der Kassenärztlichen Bundesvereinigung,h)dem Institut für Arbeitsschutz der Deutschen Gesetzlichen Unfallversicherung undi)der Deutschen Krankenhausgesellschaft, den jeweils zuständigen Bundesbehörden, dem Kommando Sanitätsdienst der Bundeswehr, den obersten Landesgesundheitsbehörden, den Gesundheitsämtern, den Landesärztekammern, dem Spitzenverband Bund der Krankenkassen, der Kassenärztlichen Bundesvereinigung, dem Institut für Arbeitsschutz der Deutschen Gesetzlichen Unfallversicherung und der Deutschen Krankenhausgesellschaft,
+3. stellt die Ergebnisse der infektionsepidemiologischen Auswertungen den folgenden Behörden und Institutionen zur Verfügung:
+
+a) den jeweils zuständigen Bundesbehörden,
+
+b) dem Kommando Sanitätsdienst der Bundeswehr,
+
+c) den obersten Landesgesundheitsbehörden,
+
+d) den Gesundheitsämtern,
+
+e) den Landesärztekammern,
+
+f) dem Spitzenverband Bund der Krankenkassen,
+
+g) der Kassenärztlichen Bundesvereinigung,
+
+h) dem Institut für Arbeitsschutz der Deutschen Gesetzlichen Unfallversicherung und
+
+i) der Deutschen Krankenhausgesellschaft,
 
 4. veröffentlicht die Ergebnisse der infektionsepidemiologischen Auswertungen periodisch und
 
@@ -96,6 +271,8 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 
 2. eine dynamische Ausbreitung einer bedrohlichen übertragbaren Krankheit über mehrere Länder in der Bundesrepublik Deutschland droht oder stattfindet.
 
+Solange eine epidemische Lage von nationaler Tragweite festgestellt ist, unterrichtet die Bundesregierung den Deutschen Bundestag regelmäßig mündlich über die Entwicklung der epidemischen Lage von nationaler Tragweite.
+
 (2) Das Bundesministerium für Gesundheit wird im Rahmen der epidemischen Lage von nationaler Tragweite unbeschadet der Befugnisse der Länder ermächtigt,
 
 1. (weggefallen)
@@ -104,19 +281,115 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 
 3. (weggefallen)
 
-4. durch Rechtsverordnung ohne Zustimmung des Bundesrates Maßnahmen zur Sicherstellung der Versorgung mit Arzneimitteln einschließlich Impfstoffen und Betäubungsmitteln, mit Medizinprodukten, Labordiagnostik, Hilfsmitteln, Gegenständen der persönlichen Schutzausrüstung und Produkten zur Desinfektion sowie zur Sicherstellung der Versorgung mit Wirk-, Ausgangs- und Hilfsstoffen, Materialien, Behältnissen und Verpackungsmaterialien, die zur Herstellung und zum Transport der zuvor genannten Produkte erforderlich sind, zu treffen unda)Ausnahmen von den Vorschriften des Arzneimittelgesetzes, des Betäubungsmittelgesetzes, des Apothekengesetzes, des Fünften Buches Sozialgesetzbuch, des Transfusionsgesetzes, des Heilmittelwerbegesetzes sowie der auf ihrer Grundlage erlassenen Rechtsverordnungen, der medizinprodukterechtlichen Vorschriften und der die persönliche Schutzausrüstung betreffenden Vorschriften zum Arbeitsschutz, die die Herstellung, Kennzeichnung, Zulassung, klinische Prüfung, Anwendung, Verschreibung und Abgabe, Ein- und Ausfuhr, das Verbringen und die Haftung, sowie den Betrieb von Apotheken einschließlich Leitung und Personaleinsatz regeln, zuzulassen,b)die zuständigen Behörden zu ermächtigen, im Einzelfall Ausnahmen von den in Buchstabe a genannten Vorschriften zu gestatten, insbesondere Ausnahmen von den Vorschriften zur Herstellung, Kennzeichnung, Anwendung, Verschreibung und Abgabe, zur Ein- und Ausfuhr und zum Verbringen sowie zum Betrieb von Apotheken einschließlich Leitung und Personaleinsatz zuzulassen,c)Maßnahmen zum Bezug, zur Beschaffung, Bevorratung, Verteilung und Abgabe solcher Produkte durch den Bund zu treffen sowie Regelungen zu Melde- und Anzeigepflichten vorzusehen,d)Regelungen zur Sicherstellung und Verwendung der genannten Produkte sowie bei enteignender Wirkung Regelungen über eine angemessene Entschädigung hierfür vorzusehen,e)ein Verbot, diese Produkte zu verkaufen, sich anderweitig zur Überlassung zu verpflichten oder bereits eingegangene Verpflichtungen zur Überlassung zu erfüllen sowie Regelungen über eine angemessene Entschädigung hierfür vorzusehen,f)Regelungen zum Vertrieb, zur Abgabe, Preisbildung und -gestaltung, Erstattung, Vergütung sowie für den Fall beschränkter Verfügbarkeit von Arzneimitteln einschließlich Impfstoffen zur Priorisierung der Abgabe und Anwendung der Arzneimittel oder der Nutzung der Arzneimittel durch den Bund und die Länder zu Gunsten bestimmter Personengruppen vorzusehen,g)Maßnahmen zur Aufrechterhaltung, Umstellung, Eröffnung oder Schließung von Produktionsstätten oder einzelnen Betriebsstätten von Unternehmen, die solche Produkte produzieren sowie Regelungen über eine angemessene Entschädigung hierfür vorzusehen; Ausnahmen von den Vorschriften des Arzneimittelgesetzes, des Betäubungsmittelgesetzes, des Apothekengesetzes, des Fünften Buches Sozialgesetzbuch, des Transfusionsgesetzes, des Heilmittelwerbegesetzes sowie der auf ihrer Grundlage erlassenen Rechtsverordnungen, der medizinprodukterechtlichen Vorschriften und der die persönliche Schutzausrüstung betreffenden Vorschriften zum Arbeitsschutz, die die Herstellung, Kennzeichnung, Zulassung, klinische Prüfung, Anwendung, Verschreibung und Abgabe, Ein- und Ausfuhr, das Verbringen und die Haftung, sowie den Betrieb von Apotheken einschließlich Leitung und Personaleinsatz regeln, zuzulassen, die zuständigen Behörden zu ermächtigen, im Einzelfall Ausnahmen von den in Buchstabe a genannten Vorschriften zu gestatten, insbesondere Ausnahmen von den Vorschriften zur Herstellung, Kennzeichnung, Anwendung, Verschreibung und Abgabe, zur Ein- und Ausfuhr und zum Verbringen sowie zum Betrieb von Apotheken einschließlich Leitung und Personaleinsatz zuzulassen, Maßnahmen zum Bezug, zur Beschaffung, Bevorratung, Verteilung und Abgabe solcher Produkte durch den Bund zu treffen sowie Regelungen zu Melde- und Anzeigepflichten vorzusehen, Regelungen zur Sicherstellung und Verwendung der genannten Produkte sowie bei enteignender Wirkung Regelungen über eine angemessene Entschädigung hierfür vorzusehen, ein Verbot, diese Produkte zu verkaufen, sich anderweitig zur Überlassung zu verpflichten oder bereits eingegangene Verpflichtungen zur Überlassung zu erfüllen sowie Regelungen über eine angemessene Entschädigung hierfür vorzusehen, Regelungen zum Vertrieb, zur Abgabe, Preisbildung und -gestaltung, Erstattung, Vergütung sowie für den Fall beschränkter Verfügbarkeit von Arzneimitteln einschließlich Impfstoffen zur Priorisierung der Abgabe und Anwendung der Arzneimittel oder der Nutzung der Arzneimittel durch den Bund und die Länder zu Gunsten bestimmter Personengruppen vorzusehen, Maßnahmen zur Aufrechterhaltung, Umstellung, Eröffnung oder Schließung von Produktionsstätten oder einzelnen Betriebsstätten von Unternehmen, die solche Produkte produzieren sowie Regelungen über eine angemessene Entschädigung hierfür vorzusehen;
+4. durch Rechtsverordnung ohne Zustimmung des Bundesrates Maßnahmen zur Sicherstellung der Versorgung mit Arzneimitteln einschließlich Impfstoffen und Betäubungsmitteln, mit Medizinprodukten, Labordiagnostik, Hilfsmitteln, Gegenständen der persönlichen Schutzausrüstung und Produkten zur Desinfektion sowie zur Sicherstellung der Versorgung mit Wirk-, Ausgangs- und Hilfsstoffen, Materialien, Behältnissen und Verpackungsmaterialien, die zur Herstellung und zum Transport der zuvor genannten Produkte erforderlich sind, zu treffen und
+
+a) Ausnahmen von den Vorschriften des Arzneimittelgesetzes, des Betäubungsmittelgesetzes, des Apothekengesetzes, des Fünften Buches Sozialgesetzbuch, des Transfusionsgesetzes, des Heilmittelwerbegesetzes sowie der auf ihrer Grundlage erlassenen Rechtsverordnungen, der medizinprodukterechtlichen Vorschriften und der die persönliche Schutzausrüstung betreffenden Vorschriften zum Arbeitsschutz, die die Herstellung, Kennzeichnung, Zulassung, klinische Prüfung, Anwendung, Verschreibung und Abgabe, Ein- und Ausfuhr, das Verbringen und die Haftung, sowie den Betrieb von Apotheken einschließlich Leitung und Personaleinsatz regeln, zuzulassen,
+
+b) die zuständigen Behörden zu ermächtigen, im Einzelfall Ausnahmen von den in Buchstabe a genannten Vorschriften zu gestatten, insbesondere Ausnahmen von den Vorschriften zur Herstellung, Kennzeichnung, Anwendung, Verschreibung und Abgabe, zur Ein- und Ausfuhr und zum Verbringen sowie zum Betrieb von Apotheken einschließlich Leitung und Personaleinsatz zuzulassen,
+
+c) Maßnahmen zum Bezug, zur Beschaffung, Bevorratung, Verteilung und Abgabe solcher Produkte durch den Bund zu treffen sowie Regelungen zu Melde- und Anzeigepflichten vorzusehen,
+
+d) Regelungen zur Sicherstellung und Verwendung der genannten Produkte sowie bei enteignender Wirkung Regelungen über eine angemessene Entschädigung hierfür vorzusehen,
+
+e) ein Verbot, diese Produkte zu verkaufen, sich anderweitig zur Überlassung zu verpflichten oder bereits eingegangene Verpflichtungen zur Überlassung zu erfüllen sowie Regelungen über eine angemessene Entschädigung hierfür vorzusehen,
+
+f) Regelungen zum Vertrieb, zur Abgabe, Preisbildung und -gestaltung, Erstattung, Vergütung sowie für den Fall beschränkter Verfügbarkeit von Arzneimitteln einschließlich Impfstoffen zur Priorisierung der Abgabe und Anwendung der Arzneimittel oder der Nutzung der Arzneimittel durch den Bund und die Länder zu Gunsten bestimmter Personengruppen vorzusehen,
+
+g) Maßnahmen zur Aufrechterhaltung, Umstellung, Eröffnung oder Schließung von Produktionsstätten oder einzelnen Betriebsstätten von Unternehmen, die solche Produkte produzieren sowie Regelungen über eine angemessene Entschädigung hierfür vorzusehen;
 
 5. nach § 13 Absatz 1 des Patentgesetzes anzuordnen, dass eine Erfindung in Bezug auf eines der in Nummer 4 vor der Aufzählung genannten Produkte im Interesse der öffentlichen Wohlfahrt oder im Interesse der Sicherheit des Bundes benutzt werden soll; das Bundesministerium für Gesundheit kann eine nachgeordnete Behörde beauftragen, diese Anordnung zu treffen;
 
-6. die notwendigen Anordnungen a)zur Durchführung der Maßnahmen nach Nummer 4 Buchstabe a undb)zur Durchführung der Maßnahmen nach Nummer 4 Buchstabe c bis gzu treffen; das Bundesministerium für Gesundheit kann eine nachgeordnete Behörde beauftragen, diese Anordnung zu treffen; zur Durchführung der Maßnahmen nach Nummer 4 Buchstabe a und zur Durchführung der Maßnahmen nach Nummer 4 Buchstabe c bis g
+6. die notwendigen Anordnungen
 
-7. durch Rechtsverordnung ohne Zustimmung des Bundesrates Maßnahmen zur Aufrechterhaltung der Gesundheitsversorgung in ambulanten Praxen, Apotheken, Krankenhäusern, Laboren, Vorsorge- und Rehabilitationseinrichtungen und in sonstigen Gesundheitseinrichtungen in Abweichung von bestehenden gesetzlichen Vorgaben vorzusehen und a)untergesetzliche Richtlinien, Regelungen, Vereinbarungen und Beschlüsse der Selbstverwaltungspartner nach dem Fünften Buch Sozialgesetzbuch und nach Gesetzen, auf die im Fünften Buch Sozialgesetzbuch Bezug genommen wird, anzupassen, zu ergänzen oder auszusetzen,b)abweichend von der Approbationsordnung für Ärzte die Regelstudienzeit, die Zeitpunkte und die Anforderungen an die Durchführung der einzelnen Abschnitte der Ärztlichen Prüfung und der Eignungs- und Kenntnisprüfung, der Famulatur und der praktischen Ausbildung festzulegen und alternative Lehrformate vorzusehen, um die Fortführung des Studiums zu gewährleisten,c)abweichend von der Approbationsordnung für Zahnärzte, sofern sie nach § 133 der Approbationsordnung für Zahnärzte und Zahnärztinnen weiter anzuwenden ist, die Regelstudienzeit, die Anforderungen an die Durchführung der naturwissenschaftlichen Vorprüfung, der zahnärztlichen Vorprüfung und der zahnärztlichen Prüfung festzulegen und alternative Lehrformate vorzusehen, um die Fortführung des Studiums zu gewährleisten,d)abweichend von der Approbationsordnung für Apotheker die Regelstudienzeit, die Zeitpunkte und die Anforderungen an die Durchführung der einzelnen Prüfungsabschnitte der pharmazeutischen Prüfung sowie die Anforderungen an die Durchführung der Famulatur und der praktischen Ausbildung festzulegen und alternative Lehrformate vorzusehen, um die Fortführung des Studiums zu gewährleisten,e)abweichend von der Approbationsordnung für Psychotherapeutinnen und Psychotherapeuten die Regelstudienzeit festzulegen,f)abweichend von der Approbationsordnung für Zahnärzte und Zahnärztinnen die Regelstudienzeit, die Zeitpunkte und die Anforderungen an die Durchführung der einzelnen Abschnitte der Zahnärztlichen Prüfung und der Eignungs- und Kenntnisprüfung, des Krankenpflegedienstes und der Famulatur festzulegen und alternative Lehrformate vorzusehen, um die Fortführung des Studiums und die Durchführung der Prüfungen zu gewährleisten;g)(weggefallen) untergesetzliche Richtlinien, Regelungen, Vereinbarungen und Beschlüsse der Selbstverwaltungspartner nach dem Fünften Buch Sozialgesetzbuch und nach Gesetzen, auf die im Fünften Buch Sozialgesetzbuch Bezug genommen wird, anzupassen, zu ergänzen oder auszusetzen, abweichend von der Approbationsordnung für Ärzte die Regelstudienzeit, die Zeitpunkte und die Anforderungen an die Durchführung der einzelnen Abschnitte der Ärztlichen Prüfung und der Eignungs- und Kenntnisprüfung, der Famulatur und der praktischen Ausbildung festzulegen und alternative Lehrformate vorzusehen, um die Fortführung des Studiums zu gewährleisten, abweichend von der Approbationsordnung für Zahnärzte, sofern sie nach § 133 der Approbationsordnung für Zahnärzte und Zahnärztinnen weiter anzuwenden ist, die Regelstudienzeit, die Anforderungen an die Durchführung der naturwissenschaftlichen Vorprüfung, der zahnärztlichen Vorprüfung und der zahnärztlichen Prüfung festzulegen und alternative Lehrformate vorzusehen, um die Fortführung des Studiums zu gewährleisten, abweichend von der Approbationsordnung für Apotheker die Regelstudienzeit, die Zeitpunkte und die Anforderungen an die Durchführung der einzelnen Prüfungsabschnitte der pharmazeutischen Prüfung sowie die Anforderungen an die Durchführung der Famulatur und der praktischen Ausbildung festzulegen und alternative Lehrformate vorzusehen, um die Fortführung des Studiums zu gewährleisten, abweichend von der Approbationsordnung für Psychotherapeutinnen und Psychotherapeuten die Regelstudienzeit festzulegen, abweichend von der Approbationsordnung für Zahnärzte und Zahnärztinnen die Regelstudienzeit, die Zeitpunkte und die Anforderungen an die Durchführung der einzelnen Abschnitte der Zahnärztlichen Prüfung und der Eignungs- und Kenntnisprüfung, des Krankenpflegedienstes und der Famulatur festzulegen und alternative Lehrformate vorzusehen, um die Fortführung des Studiums und die Durchführung der Prüfungen zu gewährleisten; (weggefallen)
+a) zur Durchführung der Maßnahmen nach Nummer 4 Buchstabe a und
 
-8. durch Rechtsverordnung ohne Zustimmung des Bundesrates Maßnahmen zur Aufrechterhaltung der pflegerischen Versorgung in ambulanten und stationären Pflegeeinrichtungen in Abweichung von bestehenden gesetzlichen Vorgaben vorzusehen und a)bundesgesetzliche oder vertragliche Anforderungen an Pflegeeinrichtungen auszusetzen oder zu ändern,b)untergesetzliche Richtlinien, Regelungen, Vereinbarungen und Beschlüsse der Selbstverwaltungspartner nach dem Elften Buch Sozialgesetzbuch und nach Gesetzen, auf die im Elften Buch Sozialgesetzbuch Bezug genommen wird, anzupassen, zu ergänzen oder auszusetzen,c)Aufgaben, die über die Durchführung von körperbezogenen Pflegemaßnahmen, pflegerischen Betreuungsmaßnahmen und Hilfen bei der Haushaltsführung bei Pflegebedürftigen hinaus regelmäßig von Pflegeeinrichtungen, Pflegekassen und Medizinischen Diensten zu erbringen sind, auszusetzen oder einzuschränken; bundesgesetzliche oder vertragliche Anforderungen an Pflegeeinrichtungen auszusetzen oder zu ändern, untergesetzliche Richtlinien, Regelungen, Vereinbarungen und Beschlüsse der Selbstverwaltungspartner nach dem Elften Buch Sozialgesetzbuch und nach Gesetzen, auf die im Elften Buch Sozialgesetzbuch Bezug genommen wird, anzupassen, zu ergänzen oder auszusetzen, Aufgaben, die über die Durchführung von körperbezogenen Pflegemaßnahmen, pflegerischen Betreuungsmaßnahmen und Hilfen bei der Haushaltsführung bei Pflegebedürftigen hinaus regelmäßig von Pflegeeinrichtungen, Pflegekassen und Medizinischen Diensten zu erbringen sind, auszusetzen oder einzuschränken;
+b) zur Durchführung der Maßnahmen nach Nummer 4 Buchstabe c bis g
+
+zu treffen; das Bundesministerium für Gesundheit kann eine nachgeordnete Behörde beauftragen, diese Anordnung zu treffen;
+
+7. durch Rechtsverordnung ohne Zustimmung des Bundesrates Maßnahmen zur Aufrechterhaltung der Gesundheitsversorgung in ambulanten Praxen, Apotheken, Krankenhäusern, Laboren, Vorsorge- und Rehabilitationseinrichtungen und in sonstigen Gesundheitseinrichtungen in Abweichung von bestehenden gesetzlichen Vorgaben vorzusehen und
+
+a) untergesetzliche Richtlinien, Regelungen, Vereinbarungen und Beschlüsse der Selbstverwaltungspartner nach dem Fünften Buch Sozialgesetzbuch und nach Gesetzen, auf die im Fünften Buch Sozialgesetzbuch Bezug genommen wird, anzupassen, zu ergänzen oder auszusetzen,
+
+b) abweichend von der Approbationsordnung für Ärzte die Regelstudienzeit, die Zeitpunkte und die Anforderungen an die Durchführung der einzelnen Abschnitte der Ärztlichen Prüfung und der Eignungs- und Kenntnisprüfung, der Famulatur und der praktischen Ausbildung festzulegen und alternative Lehrformate vorzusehen, um die Fortführung des Studiums zu gewährleisten,
+
+c) abweichend von der Approbationsordnung für Zahnärzte, sofern sie nach § 133 der Approbationsordnung für Zahnärzte und Zahnärztinnen weiter anzuwenden ist, die Regelstudienzeit, die Anforderungen an die Durchführung der naturwissenschaftlichen Vorprüfung, der zahnärztlichen Vorprüfung und der zahnärztlichen Prüfung festzulegen und alternative Lehrformate vorzusehen, um die Fortführung des Studiums zu gewährleisten,
+
+d) abweichend von der Approbationsordnung für Apotheker die Regelstudienzeit, die Zeitpunkte und die Anforderungen an die Durchführung der einzelnen Prüfungsabschnitte der pharmazeutischen Prüfung sowie die Anforderungen an die Durchführung der Famulatur und der praktischen Ausbildung festzulegen und alternative Lehrformate vorzusehen, um die Fortführung des Studiums zu gewährleisten,
+
+e) abweichend von der Approbationsordnung für Psychotherapeutinnen und Psychotherapeuten die Regelstudienzeit festzulegen,
+
+f) abweichend von der Approbationsordnung für Zahnärzte und Zahnärztinnen die Regelstudienzeit, die Zeitpunkte und die Anforderungen an die Durchführung der einzelnen Abschnitte der Zahnärztlichen Prüfung und der Eignungs- und Kenntnisprüfung, des Krankenpflegedienstes und der Famulatur festzulegen und alternative Lehrformate vorzusehen, um die Fortführung des Studiums und die Durchführung der Prüfungen zu gewährleisten;
+
+g) (weggefallen)
+
+8. durch Rechtsverordnung ohne Zustimmung des Bundesrates Maßnahmen zur Aufrechterhaltung der pflegerischen Versorgung in ambulanten und stationären Pflegeeinrichtungen in Abweichung von bestehenden gesetzlichen Vorgaben vorzusehen und
+
+a) bundesgesetzliche oder vertragliche Anforderungen an Pflegeeinrichtungen auszusetzen oder zu ändern,
+
+b) untergesetzliche Richtlinien, Regelungen, Vereinbarungen und Beschlüsse der Selbstverwaltungspartner nach dem Elften Buch Sozialgesetzbuch und nach Gesetzen, auf die im Elften Buch Sozialgesetzbuch Bezug genommen wird, anzupassen, zu ergänzen oder auszusetzen,
+
+c) Aufgaben, die über die Durchführung von körperbezogenen Pflegemaßnahmen, pflegerischen Betreuungsmaßnahmen und Hilfen bei der Haushaltsführung bei Pflegebedürftigen hinaus regelmäßig von Pflegeeinrichtungen, Pflegekassen und Medizinischen Diensten zu erbringen sind, auszusetzen oder einzuschränken;
 
 9. Finanzhilfen gemäß Artikel 104b Absatz 1 des Grundgesetzes für Investitionen der Länder, Gemeinden und Gemeindeverbände zur technischen Modernisierung der Gesundheitsämter und zum Anschluss dieser an das elektronische Melde- und Informationssystem nach § 14 sowie zum Aufbau oder zur Aufrechterhaltung von Kernkapazitäten im Sinne der Anlage 1 Teil B der Internationalen Gesundheitsvorschriften (2005) (BGBl. 2007 II S. 930, 932), auf Flughäfen, in Häfen und bei Landübergängen, soweit dies in die Zuständigkeit der Länder fällt, zur Verfügung zu stellen; das Nähere wird durch Verwaltungsvereinbarungen mit den Ländern geregelt;
 
-10. durch Rechtsverordnung ohne Zustimmung des Bundesrates unbeschadet des jeweiligen Ausbildungsziels und der Patientensicherheit abweichende Regelungen von den Berufsgesetzen der Gesundheitsfachberufe und den auf deren Grundlage erlassenen Rechtsverordnungen zu treffen, hinsichtlich a)der Dauer der Ausbildungen,b)des theoretischen und praktischen Unterrichts, einschließlich der Nutzung von digitalen Unterrichtsformen,c)der praktischen Ausbildung,d)der Besetzung der Prüfungsausschüsse,e)der staatlichen Prüfungen undf)der Durchführung der Eignungs- und Kenntnisprüfungen. der Dauer der Ausbildungen, des theoretischen und praktischen Unterrichts, einschließlich der Nutzung von digitalen Unterrichtsformen, der praktischen Ausbildung, der Besetzung der Prüfungsausschüsse, der staatlichen Prüfungen und der Durchführung der Eignungs- und Kenntnisprüfungen.
+10. durch Rechtsverordnung ohne Zustimmung des Bundesrates unbeschadet des jeweiligen Ausbildungsziels und der Patientensicherheit abweichende Regelungen von den Berufsgesetzen der Gesundheitsfachberufe und den auf deren Grundlage erlassenen Rechtsverordnungen zu treffen, hinsichtlich
+
+a) der Dauer der Ausbildungen,
+
+b) des theoretischen und praktischen Unterrichts, einschließlich der Nutzung von digitalen Unterrichtsformen,
+
+c) der praktischen Ausbildung,
+
+d) der Besetzung der Prüfungsausschüsse,
+
+e) der staatlichen Prüfungen und
+
+f) der Durchführung der Eignungs- und Kenntnisprüfungen.
+
+Die Ermächtigung nach Satz 1 Nummer 10 umfasst die folgenden Ausbildungen:
+
+1. zur Altenpflegerin oder zum Altenpfleger nach § 58 Absatz 2 des Pflegeberufegesetzes,
+
+2. zur Altenpflegerin oder zum Altenpfleger nach § 66 Absatz 2 des Pflegeberufegesetzes,
+
+3. zur Diätassistentin oder zum Diätassistenten nach dem Diätassistentengesetz,
+
+4. zur Ergotherapeutin oder zum Ergotherapeuten nach dem Ergotherapeutengesetz,
+
+5. zur Gesundheits- und Krankenpflegerin oder zum Gesundheits- und Krankenpfleger nach § 66 Absatz 1 Satz 1 Nummer 1 des Pflegeberufegesetzes,
+
+6. zur Gesundheits- und Kinderkrankenpflegerin oder zum Gesundheits- und Kinderkrankenpfleger nach § 58 Absatz 1 Satz 1 des Pflegeberufegesetzes,
+
+7. zur Gesundheits- und Kinderkrankenpflegerin oder zum Gesundheits- und Kinderkrankenpfleger nach § 66 Absatz 1 Satz 1 Nummer 2 des Pflegeberufegesetzes,
+
+8. zur Hebamme oder zum Entbindungspfleger nach § 77 Absatz 1 und § 78 des Hebammengesetzes,
+
+9. zur Hebamme nach dem Hebammengesetz,
+
+10. zur Logopädin oder zum Logopäden nach dem Gesetz über den Beruf des Logopäden,
+
+11. zur Masseurin und medizinischen Bademeisterin oder zum Masseur und medizinischen Bademeister nach dem Masseur- und Physiotherapeutengesetz,
+
+12. zur Medizinisch-technischen Laboratoriumsassistentin oder zum Medizinisch-technischen Laboratoriumsassistenten nach dem MTA-Gesetz,
+
+13. zur Medizinisch-technischen Radiologieassistentin oder zum Medizinisch-technischen Radiologieassistenten nach dem MTA-Gesetz,
+
+14. zur Medizinisch-technischen Assistentin für Funktionsdiagnostik oder zum Medizinisch-technischen Assistenten für Funktionsdiagnostik nach dem MTA-Gesetz,
+
+15. zur Notfallsanitäterin oder zum Notfallsanitäter nach dem Notfallsanitätergesetz,
+
+16. zur Orthoptistin oder zum Orthoptisten nach dem Orthoptistengesetz,
+
+17. zur Pflegefachfrau oder zum Pflegefachmann nach dem Pflegeberufegesetz,
+
+18. zur pharmazeutisch-technischen Assistentin oder zum pharmazeutisch-technischen Assistenten nach dem Gesetz über den Beruf des pharmazeutisch-technischen Assistenten,
+
+19. zur Physiotherapeutin oder zum Physiotherapeuten nach dem Masseur- und Physiotherapeutengesetz,
+
+20. zur Podologin oder zum Podologen nach dem Podologengesetz,
+
+21. zur Veterinärmedizinisch-technischen Assistentin oder zum Veterinärmedizinisch-technischen Assistenten nach dem MTA-Gesetz.
 
 (3) Rechtsverordnungen nach Absatz 2, insbesondere nach Nummer 3, 4, 7 und 8, bedürfen des Einvernehmens mit dem Bundesministerium für Arbeit und Soziales, soweit sie sich auf das Arbeitsrecht oder den Arbeitsschutz beziehen. Rechtsverordnungen nach Absatz 2 Nummer 4 und Anordnungen nach Absatz 2 Nummer 6 ergehen im Benehmen mit dem Bundesministerium für Wirtschaft und Energie. Rechtsverordnungen nach Absatz 2 Nummer 10 werden im Benehmen mit dem Bundesministerium für Bildung und Forschung erlassen und bedürfen, soweit sie sich auf die Pflegeberufe beziehen, des Einvernehmens mit dem Bundesministerium für Familie, Senioren, Frauen und Jugend. Bei Gefahr im Verzug kann auf das Einvernehmen nach Satz 1 verzichtet werden.
 
@@ -129,6 +402,8 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 3. tritt eine auf Grund des Absatzes 2 Satz 1 Nummer 4 Buchstabe f und Nummer 7 Buchstabe a erlassene Rechtsverordnung spätestens mit Ablauf des 7. April 2023 außer Kraft und
 
 4. tritt eine auf Grund des Absatzes 2 Satz 1 Nummer 4 Buchstabe a bis e und g erlassene Rechtsverordnung spätestens mit Ablauf des 31. Dezember 2023 außer Kraft.
+
+Bis zu ihrem jeweiligen Außerkrafttreten kann eine auf Grund des Absatzes 2 Satz 1 Nummer 4 Buchstabe f und Nummer 7 Buchstabe a oder eine auf Grund des Absatzes 2 Satz 1 Nummer 10 erlassene Rechtsverordnung im Einvernehmen mit dem Bundesministerium der Finanzen geändert werden. Das Bundesministerium für Gesundheit wird ermächtigt, im Einvernehmen mit dem Bundesministerium der Finanzen durch Rechtsverordnung ohne Zustimmung des Bundesrates ausschließlich zur Abwicklung einer auf Grund des Absatzes 2 Satz 1 Nummer 4 Buchstabe f und Nummer 7 Buchstabe a erlassenen Rechtsverordnung zu bestimmen, dass Regelungen dieser Rechtsverordnung, die die Abrechnung und die Prüfung bereits erbrachter Leistungen, die Zahlung aus der Liquiditätsreserve des Gesundheitsfonds sowie die Erstattung dieser Zahlungen aus Bundesmitteln betreffen, bis zum 7. April 2024 fortgelten. Nach Absatz 2 Satz 1 getroffene Anordnungen gelten mit Aufhebung der Feststellung der epidemischen Lage von nationaler Tragweite als aufgehoben. Abweichend von Satz 5 gilt eine Anordnung nach Absatz 2 Satz 1 Nummer 6 spätestens mit Ablauf des 31. Dezember 2023 als aufgehoben. Nach Absatz 2 Satz 1 Nummer 6 getroffene Anordnungen können auch bis spätestens 31. Dezember 2023 geändert werden. Eine Anfechtungsklage gegen Anordnungen nach Absatz 2 Satz 1 hat keine aufschiebende Wirkung.
 
 (5) Das Grundrecht der körperlichen Unversehrtheit (Artikel 2 Absatz 2 Satz 1 des Grundgesetzes) wird im Rahmen des Absatzes 2 insoweit eingeschränkt.
 
@@ -154,6 +429,14 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 
 5. Pflegefachfrauen und Pflegefachmännern.
 
+Die Ausübung heilkundlicher Tätigkeiten ist während der epidemischen Lage von nationaler Tragweite gestattet, wenn
+
+1. die Person auf der Grundlage der in der jeweiligen Ausbildung erworbenen Kompetenzen und ihrer persönlichen Fähigkeiten in der Lage ist, die jeweils erforderliche Maßnahme eigenverantwortlich durchzuführen und
+
+2. der Gesundheitszustand der Patientin oder des Patienten nach seiner Art und Schwere eine ärztliche Behandlung im Ausnahmefall einer epidemischen Lage von nationaler Tragweite nicht zwingend erfordert, die jeweils erforderliche Maßnahme aber eine ärztliche Beteiligung voraussetzen würde, weil sie der Heilkunde zuzurechnen ist.
+
+Die durchgeführte Maßnahme ist in angemessener Weise zu dokumentieren. Sie soll unverzüglich der verantwortlichen Ärztin oder dem verantwortlichen Arzt oder einer sonstigen die Patientin oder den Patienten behandelnden Ärztin oder einem behandelnden Arzt mitgeteilt werden.
+
 (2) Das Bundesministerium für Gesundheit wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates weiteren Personen mit Erlaubnis zum Führen der Berufsbezeichnung eines reglementierten Gesundheitsfachberufs während einer epidemischen Lage von nationaler Tragweite die Ausübung heilkundlicher Tätigkeiten nach Absatz 1 Satz 2 zu gestatten.
 
 ### § 5b — Schutzmasken in der Nationalen Reserve Gesundheitsschutz
@@ -168,9 +451,19 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 
 ### § 5c — Verfahren bei aufgrund einer übertragbaren Krankheit nicht ausreichend vorhandenen überlebenswichtigen intensivmedizinischen Behandlungskapazitäten
 
+(1) Niemand darf bei einer ärztlichen Entscheidung über die Zuteilung aufgrund einer übertragbaren Krankheit nicht ausreichend vorhandener überlebenswichtiger intensivmedizinischer Behandlungskapazitäten (Zuteilungsentscheidung) benachteiligt werden, insbesondere nicht wegen einer Behinderung, des Grades der Gebrechlichkeit, des Alters, der ethnischen Herkunft, der Religion oder Weltanschauung, des Geschlechts oder der sexuellen Orientierung. Überlebenswichtige intensivmedizinische Behandlungskapazitäten sind im Sinne des Satzes 1 in einem Krankenhaus nicht ausreichend vorhanden, wenn
+
 1. der überlebenswichtige intensivmedizinische Behandlungsbedarf der Patientinnen und Patienten des Krankenhauses mit den dort vorhandenen überlebenswichtigen intensivmedizinischen Behandlungskapazitäten nicht gedeckt werden kann und
 
-2. eine anderweitige intensivmedizinische Behandlung der betroffenen Patientinnen und Patienten nicht möglich ist, insbesondere, weil eine Verlegung nicht in Betracht kommt a)aus gesundheitlichen Gründen oderb)da die regionalen und überregionalen intensivmedizinischen Behandlungskapazitäten nach den dem Krankenhaus vorliegenden Erkenntnissen ausgeschöpft sind. aus gesundheitlichen Gründen oder da die regionalen und überregionalen intensivmedizinischen Behandlungskapazitäten nach den dem Krankenhaus vorliegenden Erkenntnissen ausgeschöpft sind.
+2. eine anderweitige intensivmedizinische Behandlung der betroffenen Patientinnen und Patienten nicht möglich ist, insbesondere, weil eine Verlegung nicht in Betracht kommt
+
+a) aus gesundheitlichen Gründen oder
+
+b) da die regionalen und überregionalen intensivmedizinischen Behandlungskapazitäten nach den dem Krankenhaus vorliegenden Erkenntnissen ausgeschöpft sind.
+
+(2) Eine Zuteilungsentscheidung darf nur aufgrund der aktuellen und kurzfristigen Überlebenswahrscheinlichkeit der betroffenen Patientinnen und Patienten getroffen werden. Komorbiditäten dürfen bei der Beurteilung der aktuellen und kurzfristigen Überlebenswahrscheinlichkeit nur berücksichtigt werden, soweit sie aufgrund ihrer Schwere oder Kombination die auf die aktuelle Krankheit bezogene kurzfristige Überlebenswahrscheinlichkeit erheblich verringern. Kriterien, die sich auf die aktuelle und kurzfristige Überlebenswahrscheinlichkeit nicht auswirken, wie insbesondere eine Behinderung, das Alter, die verbleibende mittel- oder langfristige Lebenserwartung, der Grad der Gebrechlichkeit und die Lebensqualität, dürfen bei der Beurteilung der aktuellen und kurzfristigen Überlebenswahrscheinlichkeit nicht berücksichtigt werden. Bereits zugeteilte überlebenswichtige intensivmedizinische Behandlungskapazitäten sind von der Zuteilungsentscheidung ausgenommen.
+
+(3) Die Zuteilungsentscheidung ist einvernehmlich von zwei Ärztinnen oder Ärzten zu treffen, die
 
 1. Fachärztinnen oder Fachärzte sind,
 
@@ -180,17 +473,33 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 
 4. die von der Zuteilungsentscheidung betroffenen Patientinnen und Patienten unabhängig voneinander begutachtet haben.
 
+Besteht kein Einvernehmen, sind die von der Zuteilungsentscheidung betroffenen Patientinnen und Patienten von einer weiteren gleich qualifizierten Ärztin oder einem weiteren gleich qualifizierten Arzt zu begutachten und ist die Zuteilungsentscheidung mehrheitlich zu treffen. Von den an der Zuteilungsentscheidung beteiligten Ärztinnen und Ärzten darf nur eine Ärztin oder ein Arzt in die unmittelbare Behandlung der von der Zuteilungsentscheidung betroffenen Patientinnen oder Patienten eingebunden sein. Ist eine Patientin oder ein Patient mit einer Behinderung oder einer Komorbidität von der Zuteilungsentscheidung betroffen, muss die Einschätzung einer hinzuzuziehenden Person berücksichtigt werden, durch deren Fachexpertise den besonderen Belangen dieser Patientin oder dieses Patienten Rechnung getragen werden kann. Die Begutachtung der von der Zuteilungsentscheidung betroffenen Patientinnen und Patienten, die Mitwirkung an der Zuteilungsentscheidung sowie die Hinzuziehung nach Satz 4 kann in Form einer telemedizinischen Konsultation erfolgen.
+
+(4) Die oder der im Zeitpunkt der Zuteilungsentscheidung für die Behandlung der betroffenen Patientinnen und Patienten verantwortliche Ärztin oder Arzt hat Folgendes zu dokumentieren:
+
 1. die der Zuteilungsentscheidung zugrunde gelegten Umstände sowie
 
 2. welche Personen an der Zuteilungsentscheidung mitgewirkt haben und hinzugezogen wurden und wie sie abgestimmt oder Stellung genommen haben.
+
+Die §§ 630f und 630g des Bürgerlichen Gesetzbuchs finden entsprechende Anwendung.
+
+(5) Krankenhäuser mit intensivmedizinischen Behandlungskapazitäten sind verpflichtet, in einer Verfahrensanweisung mindestens Folgendes festzulegen:
 
 1. ein Verfahren zur Benennung der Ärztinnen und Ärzte, die für die Mitwirkung an der Zuteilungsentscheidung zuständig sind, und
 
 2. die organisatorische Umsetzung der Entscheidungsabläufe nach Absatz 3.
 
+Sie haben die Einhaltung der Verfahrensanweisung sicherzustellen und müssen die Verfahrensanweisungen mindestens einmal im Jahr auf Weiterentwicklungsbedarf überprüfen und anpassen.
+
+(6) Krankenhäuser sind verpflichtet, eine Zuteilungsentscheidung unverzüglich der für die Krankenhausplanung zuständigen Landesbehörde anzuzeigen und ihr mitzuteilen, weshalb im Zeitpunkt der Zuteilungsentscheidung überlebenswichtige intensivmedizinische Behandlungskapazitäten nicht ausreichend vorhanden waren, um die für die Krankenhausplanung zuständige Landesbehörde in die Lage zu versetzen, im Rahmen ihrer Zuständigkeit tätig zu werden.
+
+(7) Das Bundesministerium für Gesundheit beauftragt innerhalb von sechs Monaten, nachdem erstmals einer für die Krankenhausplanung zuständigen Landesbehörde eine Zuteilungsentscheidung angezeigt wurde, spätestens jedoch bis zum 31. Dezember 2025, eine externe Evaluation dieser Vorschrift. Gegenstand der Evaluation sind insbesondere
+
 1. die Erreichung der Ziele, Vorkehrungen zum Schutz vor Diskriminierung zu schaffen und Rechtssicherheit für die handelnden Ärztinnen und Ärzte zu gewährleisten, und
 
 2. die Auswirkungen der Vorschrift und der nach Absatz 5 Satz 1 zu erstellenden Verfahrensanweisungen auf die medizinische Praxis unter Berücksichtigung der praktischen Umsetzbarkeit.
+
+Die Evaluation wird interdisziplinär insbesondere auf Grundlage rechtlicher, medizinischer und ethischer Erkenntnisse durch unabhängige Sachverständige durchgeführt, die jeweils zur Hälfte von dem Bundesministerium für Gesundheit und dem Deutschen Bundestag benannt werden. Die Sachverständigen haben bundesweite Verbände, Fachkreise und Selbstvertretungsorganisationen, deren Belange von der Vorschrift besonders berührt sind, angemessen zu beteiligen. Das Bundesministerium für Gesundheit übermittelt dem Deutschen Bundestag spätestens ein Jahr nach der Beauftragung das Ergebnis der Evaluation sowie eine Stellungnahme des Bundesministeriums für Gesundheit zu diesem Ergebnis.
 
 > § 5c idF d. G v. 8.12.2022 I 2235: Nach Maßgabe der Entscheidungsformel und Gründe gem. BVerfGE v. 23.9.2025 I Nr. 290 - 1 BvR 2284/23 u. 1 BvR 2285/23 - mit Art. 12 Abs. 1 GG (100-1) unvereinbar und nichtig
 
@@ -200,11 +509,69 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 
 (1) Namentlich ist zu melden:
 
-1. der Verdacht einer Erkrankung, die Erkrankung sowie der Tod in Bezug auf die folgenden Krankheiten: a)Botulismus,b)Cholera,c)Diphtherie,d)humane spongiforme Enzephalopathie, außer familiär-hereditärer Formen,e)akute Virushepatitis,f)enteropathisches hämolytisch-urämisches Syndrom (HUS),g)virusbedingtes hämorrhagisches Fieber,h)Keuchhusten,i)Masern,j)Meningokokken-Meningitis oder -Sepsis,k)Milzbrand,l)Mumps,m)Pest,n)Poliomyelitis,o)Röteln einschließlich Rötelnembryopathie,p)Tollwut,q)Typhus abdominalis oder Paratyphus,r)Windpocken,s)zoonotische Influenza,t)Coronavirus-Krankheit-2019 (COVID-19),u)durch Orthopockenviren verursachte Krankheiten, Botulismus, Cholera, Diphtherie, humane spongiforme Enzephalopathie, außer familiär-hereditärer Formen, akute Virushepatitis, enteropathisches hämolytisch-urämisches Syndrom (HUS), virusbedingtes hämorrhagisches Fieber, Keuchhusten, Masern, Meningokokken-Meningitis oder -Sepsis, Milzbrand, Mumps, Pest, Poliomyelitis, Röteln einschließlich Rötelnembryopathie, Tollwut, Typhus abdominalis oder Paratyphus, Windpocken, zoonotische Influenza, Coronavirus-Krankheit-2019 (COVID-19), durch Orthopockenviren verursachte Krankheiten,
+1. der Verdacht einer Erkrankung, die Erkrankung sowie der Tod in Bezug auf die folgenden Krankheiten:
 
-1a. die Erkrankung und der Tod in Bezug auf folgende Krankheiten: a)behandlungsbedürftige Tuberkulose, auch wenn ein bakteriologischer Nachweis nicht vorliegt,b)Clostridioides-difficile-Infektion mit klinisch schwerem Verlauf; ein klinisch schwerer Verlauf liegt vor, wenn aa)der Erkrankte zur Behandlung einer ambulant erworbenen Clostridioides-difficile-Infektion in eine medizinische Einrichtung aufgenommen wird,bb)der Erkrankte zur Behandlung der Clostridioides-difficile-Infektion oder ihrer Komplikationen auf eine Intensivstation verlegt wird,cc)ein chirurgischer Eingriff, zum Beispiel Kolektomie, auf Grund eines Megakolons, einer Perforation oder einer refraktären Kolitis erfolgt oderdd)der Erkrankte innerhalb von 30 Tagen nach der Feststellung der Clostridioides-difficile-Infektion verstirbt und die Infektion als direkte Todesursache oder als zum Tode beitragende Erkrankung gewertet wurde, behandlungsbedürftige Tuberkulose, auch wenn ein bakteriologischer Nachweis nicht vorliegt, Clostridioides-difficile-Infektion mit klinisch schwerem Verlauf; ein klinisch schwerer Verlauf liegt vor, wenn aa)der Erkrankte zur Behandlung einer ambulant erworbenen Clostridioides-difficile-Infektion in eine medizinische Einrichtung aufgenommen wird,bb)der Erkrankte zur Behandlung der Clostridioides-difficile-Infektion oder ihrer Komplikationen auf eine Intensivstation verlegt wird,cc)ein chirurgischer Eingriff, zum Beispiel Kolektomie, auf Grund eines Megakolons, einer Perforation oder einer refraktären Kolitis erfolgt oderdd)der Erkrankte innerhalb von 30 Tagen nach der Feststellung der Clostridioides-difficile-Infektion verstirbt und die Infektion als direkte Todesursache oder als zum Tode beitragende Erkrankung gewertet wurde, der Erkrankte zur Behandlung einer ambulant erworbenen Clostridioides-difficile-Infektion in eine medizinische Einrichtung aufgenommen wird, der Erkrankte zur Behandlung der Clostridioides-difficile-Infektion oder ihrer Komplikationen auf eine Intensivstation verlegt wird, ein chirurgischer Eingriff, zum Beispiel Kolektomie, auf Grund eines Megakolons, einer Perforation oder einer refraktären Kolitis erfolgt oder der Erkrankte innerhalb von 30 Tagen nach der Feststellung der Clostridioides-difficile-Infektion verstirbt und die Infektion als direkte Todesursache oder als zum Tode beitragende Erkrankung gewertet wurde,
+a) Botulismus,
 
-2. der Verdacht auf und die Erkrankung an einer mikrobiell bedingten Lebensmittelvergiftung oder an einer akuten infektiösen Gastroenteritis, wenna)eine Person betroffen ist, die eine Tätigkeit im Sinne des § 42 Abs. 1 ausübt,b)zwei oder mehr gleichartige Erkrankungen auftreten, bei denen ein epidemischer Zusammenhang wahrscheinlich ist oder vermutet wird, eine Person betroffen ist, die eine Tätigkeit im Sinne des § 42 Abs. 1 ausübt, zwei oder mehr gleichartige Erkrankungen auftreten, bei denen ein epidemischer Zusammenhang wahrscheinlich ist oder vermutet wird,
+b) Cholera,
+
+c) Diphtherie,
+
+d) humane spongiforme Enzephalopathie, außer familiär-hereditärer Formen,
+
+e) akute Virushepatitis,
+
+f) enteropathisches hämolytisch-urämisches Syndrom (HUS),
+
+g) virusbedingtes hämorrhagisches Fieber,
+
+h) Keuchhusten,
+
+i) Masern,
+
+j) Meningokokken-Meningitis oder -Sepsis,
+
+k) Milzbrand,
+
+l) Mumps,
+
+m) Pest,
+
+n) Poliomyelitis,
+
+o) Röteln einschließlich Rötelnembryopathie,
+
+p) Tollwut,
+
+q) Typhus abdominalis oder Paratyphus,
+
+r) Windpocken,
+
+s) zoonotische Influenza,
+
+t) (weggefallen)
+
+u) durch Orthopockenviren verursachte Krankheiten,
+
+1a. die Erkrankung und der Tod in Bezug auf folgende Krankheiten:
+
+a) behandlungsbedürftige Tuberkulose, auch wenn ein bakteriologischer Nachweis nicht vorliegt,
+
+b) Clostridioides-difficile-Infektion mit klinisch schwerem Verlauf; ein klinisch schwerer Verlauf liegt vor, wenn
+
+aa) der Erkrankte zur Behandlung einer ambulant erworbenen Clostridioides-difficile-Infektion in eine medizinische Einrichtung aufgenommen wird,
+
+bb) der Erkrankte zur Behandlung der Clostridioides-difficile-Infektion oder ihrer Komplikationen auf eine Intensivstation verlegt wird,
+
+cc) ein chirurgischer Eingriff, zum Beispiel Kolektomie, auf Grund eines Megakolons, einer Perforation oder einer refraktären Kolitis erfolgt oder
+
+dd) der Erkrankte innerhalb von 30 Tagen nach der Feststellung der Clostridioides-difficile-Infektion verstirbt und die Infektion als direkte Todesursache oder als zum Tode beitragende Erkrankung gewertet wurde,
+
+2. der Verdacht auf und die Erkrankung an einer mikrobiell bedingten Lebensmittelvergiftung oder an einer akuten infektiösen Gastroenteritis, wenn
+
+a) eine Person betroffen ist, die eine Tätigkeit im Sinne des § 42 Abs. 1 ausübt,
+
+b) zwei oder mehr gleichartige Erkrankungen auftreten, bei denen ein epidemischer Zusammenhang wahrscheinlich ist oder vermutet wird,
 
 3. der Verdacht einer über das übliche Ausmaß einer Impfreaktion hinausgehenden gesundheitlichen Schädigung,
 
@@ -212,9 +579,11 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 
 5. der Verdacht einer Erkrankung, die Erkrankung sowie der Tod, in Bezug auf eine bedrohliche übertragbare Krankheit, die nicht bereits nach den Nummern 1 bis 4 meldepflichtig ist.
 
+Die Meldung nach Satz 1 hat gemäß § 8 Absatz 1 Nummer 1, 3 bis 8, § 9 Absatz 1, 2, 3 Satz 1 oder 3 zu erfolgen.
+
 (2) Dem Gesundheitsamt ist über die Meldung nach Absatz 1 Satz 1 Nummer 1 Buchstabe i hinaus zu melden, wenn Personen an einer subakuten sklerosierenden Panenzephalitis infolge einer Maserninfektion erkranken oder versterben. Dem Gesundheitsamt ist über die Meldung nach Absatz 1 Satz 1 Nummer 1a Buchstabe a hinaus zu melden, wenn Personen, die an einer behandlungsbedürftigen Lungentuberkulose erkrankt sind, eine Behandlung verweigern oder abbrechen. Die Meldung nach den Sätzen 1 und 2 hat gemäß § 8 Absatz 1 Nummer 1, § 9 Absatz 1 und 3 Satz 1 oder 3 zu erfolgen.
 
-(3) Nichtnamentlich ist das Auftreten von zwei oder mehr nosokomialen Infektionen zu melden, bei denen ein epidemischer Zusammenhang wahrscheinlich ist oder vermutet wird. Die Meldung nach Satz 1 hat gemäß § 8 Absatz 1 Nummer 1, 3 oder 5, § 10 Absatz 1 zu erfolgen.
+(3) Namentlich ist das Auftreten von zwei oder mehr nosokomialen Infektionen zu melden, bei denen ein epidemischer Zusammenhang wahrscheinlich ist oder vermutet wird. Die Meldung nach Satz 1 hat gemäß § 8 Absatz 1 Nummer 1, 3 oder 5 und gemäß § 9 Absatz 1, 2, 3 Satz 1 oder 3 zu erfolgen.
 
 ### § 7 — Meldepflichtige Nachweise von Krankheitserregern
 
@@ -234,7 +603,7 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 
 6. Campylobacter sp., darmpathogen
 
-6a. Candida auris; Meldepflicht nur für den direkten Nachweis aus Blut oder anderen normalerweise sterilen Substraten
+6a. Candidozyma auris; Meldepflicht nur für den direkten Nachweis bei Infektion oder Kolonisation
 
 6b. Chikungunya-Virus
 
@@ -252,7 +621,9 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 
 12. Ebolavirus
 
-13. a)Escherichia coli, enterohämorrhagische Stämme (EHEC)b)Escherichia coli, sonstige darmpathogene Stämme Escherichia coli, enterohämorrhagische Stämme (EHEC) Escherichia coli, sonstige darmpathogene Stämme
+13. a) Escherichia coli, enterohämorrhagische Stämme (EHEC)
+
+b) Escherichia coli, sonstige darmpathogene Stämme
 
 14. Francisella tularensis
 
@@ -346,7 +717,15 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 
 51. andere Erreger hämorrhagischer Fieber
 
-52. der direkte Nachweis folgender Krankheitserreger: a)Staphylococcus aureus, Methicillin-resistente Stämme; Meldepflicht nur für den Nachweis aus Blut oder Liquorb)Enterobacterales bei Nachweis einer Carbapenemase-Determinante oder mit verminderter Empfindlichkeit gegenüber Carbapenemen außer bei natürlicher Resistenz; Meldepflicht nur bei Infektion oder Kolonisationc)Acinetobacter spp. bei Nachweis einer Carbapenemase-Determinante oder mit verminderter Empfindlichkeit gegenüber Carbapenemen außer bei natürlicher Resistenz; Meldepflicht nur bei Infektion oder Kolonisation. Staphylococcus aureus, Methicillin-resistente Stämme; Meldepflicht nur für den Nachweis aus Blut oder Liquor Enterobacterales bei Nachweis einer Carbapenemase-Determinante oder mit verminderter Empfindlichkeit gegenüber Carbapenemen außer bei natürlicher Resistenz; Meldepflicht nur bei Infektion oder Kolonisation Acinetobacter spp. bei Nachweis einer Carbapenemase-Determinante oder mit verminderter Empfindlichkeit gegenüber Carbapenemen außer bei natürlicher Resistenz; Meldepflicht nur bei Infektion oder Kolonisation.
+52. der direkte Nachweis folgender Krankheitserreger:
+
+a) Staphylococcus aureus, Methicillin-resistente Stämme; Meldepflicht nur für den Nachweis aus Blut oder Liquor
+
+b) Enterobacterales bei Nachweis einer Carbapenemase-Determinante oder mit Resistenz gegenüber Meropenem; Meldepflicht nur bei Infektion oder Kolonisation
+
+c) Acinetobacter spp. bei Nachweis einer Carbapenemase-Determinante oder mit Resistenz gegenüber Meropenem; Meldepflicht nur bei Infektion oder Kolonisation.
+
+Die Meldung nach Satz 1 hat gemäß § 8 Absatz 1 Nummer 2, 3, 4 oder Absatz 4, § 9 Absatz 1, 2, 3 Satz 1 oder 3 zu erfolgen.
 
 (2) Namentlich sind in Bezug auf Infektionen und Kolonisationen Nachweise von in dieser Vorschrift nicht genannten Krankheitserregern zu melden, wenn unter Berücksichtigung der Art der Krankheitserreger und der Häufigkeit ihres Nachweises Hinweise auf eine schwerwiegende Gefahr für die Allgemeinheit bestehen. Die Meldung nach Satz 1 hat gemäß § 8 Absatz 1 Nummer 2, 3 oder Absatz 4, § 9 Absatz 2, 3 Satz 1 oder 3 zu erfolgen.
 
@@ -364,15 +743,17 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 
 6. Chlamydia trachomatis, sofern es sich um einen der Serotypen L1 bis L3 handelt.
 
+Die Meldung nach Satz 1 hat gemäß § 8 Absatz 1 Nummer 2, 3 oder Absatz 4, § 10 Absatz 2 zu erfolgen.
+
 (4) Bei Untersuchungen zum direkten Nachweis des Severe-Acute-Respiratory-Syndrome-Coronavirus-2 (SARS-CoV-2) mittels Nukleinsäureamplifikationstechnik ist das Untersuchungsergebnis nichtnamentlich zu melden. Die Meldung nach Satz 1 hat gemäß § 8 Absatz 1 Nummer 2, 3 oder Absatz 4, § 10 Absatz 3 zu erfolgen.
 
 ### § 8 — Zur Meldung verpflichtete Personen
 
 (1) Zur Meldung sind verpflichtet:
 
-1. im Falle des § 6 der feststellende Arzt sowie bei der Anwendung patientennaher Schnelltests bei Dritten die feststellende Person, wenn sie nach § 24 Satz 2 oder aufgrund einer Rechtsverordnung nach § 24 Satz 3 Nummer 1 zu solchen Schnelltests befugt ist; in Einrichtungen nach § 23 Absatz 5 Satz 1 ist für die Einhaltung der Meldepflicht neben dem feststellenden Arzt auch der leitende Arzt, in Krankenhäusern mit mehreren selbständigen Abteilungen der leitende Abteilungsarzt, in Einrichtungen ohne leitenden Arzt der behandelnde Arzt verantwortlich,
+1. im Fall des § 6 der feststellende Arzt sowie bei der berufs- oder gewerbsmäßigen Anwendung von In-vitro-Diagnostika, die für patientennahe Schnelltests bei Dritten verwendet werden, die feststellende Person, wenn ihr nach § 24 Absatz 1 Satz 2 oder aufgrund einer Rechtsverordnung nach § 24 Absatz 2 Satz 1 Nummer 1 die Anwendung der In-vitro-Diagnostika gestattet ist; in Einrichtungen nach § 23 Absatz 5 Satz 1 ist für die Einhaltung der Meldepflicht neben dem feststellenden Arzt auch der leitende Arzt, in Krankenhäusern mit mehreren selbständigen Abteilungen der leitende Abteilungsarzt, in Einrichtungen ohne leitenden Arzt der behandelnde Arzt verantwortlich,
 
-2. im Falle des § 7 die Leiter von Medizinaluntersuchungsämtern und sonstigen privaten oder öffentlichen Untersuchungsstellen einschließlich von Arztpraxen mit Infektionserregerdiagnostik und Krankenhauslaboratorien sowie Zahnärzte und Tierärzte, wenn sie aufgrund einer Rechtsverordnung nach § 24 Satz 3 Nummer 2 befugt sind, im Rahmen einer Labordiagnostik den direkten oder indirekten Nachweis eines Krankheitserregers zu führen,
+2. im Fall des § 7 die Leiter von Medizinaluntersuchungsämtern und sonstigen privaten oder öffentlichen Untersuchungsstellen einschließlich der Leiter von Arztpraxen mit Infektionserregerdiagnostik und Krankenhauslaboratorien sowie Zahnärzte und Tierärzte, wenn sie aufgrund einer Rechtsverordnung nach § 24 Absatz 2 Satz 1 Nummer 2 befugt sind, im Rahmen einer Labordiagnostik den direkten oder indirekten Nachweis eines Krankheitserregers zu führen,
 
 3. im Falle der §§ 6 und 7 auch die Leiter von Einrichtungen der pathologisch-anatomischen Diagnostik,
 
@@ -398,7 +779,43 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 
 (1) Die namentliche Meldung durch eine der in § 8 Absatz 1 Nummer 1 und 4 bis 8 genannten Personen muss, soweit vorliegend, folgende Angaben enthalten:
 
-1. zur betroffenen Person: a)Name und Vorname,b)Geschlecht,c)Geburtsdatum,d)Anschrift der Hauptwohnung oder des gewöhnlichen Aufenthaltsortes und, falls abweichend: Anschrift des derzeitigen Aufenthaltsortes,e)weitere Kontaktdaten,f)Tätigkeit in Einrichtungen und Unternehmen nach § 23 Absatz 3 Satz 1 oder nach § 35 Absatz 1 Satz 1 oder § 36 Absatz 1 oder Absatz 2 mit Namen, Anschrift und weiteren Kontaktdaten der Einrichtung oder des Unternehmens,g)Tätigkeit nach § 42 Absatz 1 bei akuter Gastroenteritis, bei akuter Virushepatitis, bei Typhus abdominalis oder Paratyphus und bei Cholera mit Namen, Anschrift und weiteren Kontaktdaten der Einrichtung oder des Unternehmens,h)Betreuung oder Unterbringung in oder durch Einrichtungen oder Unternehmen nach § 23 Absatz 5 Satz 1 oder § 35 Absatz 1 Satz 1 oder § 36 Absatz 1 oder Absatz 2 mit Name, Anschrift und weiteren Kontaktdaten der Einrichtungen oder Unternehmen sowie der Art der Einrichtung oder des Unternehmens,i)Diagnose oder Verdachtsdiagnose,j)Tag der Erkrankung, Tag der Diagnose, gegebenenfalls Tag des Todes und wahrscheinlicher Zeitpunkt oder Zeitraum der Infektion,k)wahrscheinlicher Infektionsweg, einschließlich Umfeld, in dem die Übertragung wahrscheinlich stattgefunden hat, mit Name, Anschrift und weiteren Kontaktdaten der Infektionsquelle und wahrscheinliches Infektionsrisiko,l)in Deutschland: Landkreis oder kreisfreie Stadt, in dem oder in der die Infektion wahrscheinlich erworben worden ist, ansonsten Staat, in dem die Infektion wahrscheinlich erworben worden ist,m)bei Tuberkulose, Hepatitis B und Hepatitis C: Geburtsstaat, Staatsangehörigkeit und gegebenenfalls Jahr der Einreise nach Deutschland,n)bei Coronavirus-Krankheit-2019 (COVID-19): Angaben zum Behandlungsergebnis und zum Serostatus in Bezug auf diese Krankheit,o)Überweisung, Aufnahme und Entlassung aus einer Einrichtung nach § 23 Absatz 5 Satz 1, gegebenenfalls intensivmedizinische Behandlung und deren Dauer,p)Spender für eine Blut-, Organ-, Gewebe- oder Zellspende in den letzten sechs Monaten,q)bei impfpräventablen Krankheiten Angaben zum diesbezüglichen Impfstatus,r)Zugehörigkeit zu den in § 54a Absatz 1 Nummer 1 bis 5 genannten Personengruppen, Name und Vorname, Geschlecht, Geburtsdatum, Anschrift der Hauptwohnung oder des gewöhnlichen Aufenthaltsortes und, falls abweichend: Anschrift des derzeitigen Aufenthaltsortes, weitere Kontaktdaten, Tätigkeit in Einrichtungen und Unternehmen nach § 23 Absatz 3 Satz 1 oder nach § 35 Absatz 1 Satz 1 oder § 36 Absatz 1 oder Absatz 2 mit Namen, Anschrift und weiteren Kontaktdaten der Einrichtung oder des Unternehmens, Tätigkeit nach § 42 Absatz 1 bei akuter Gastroenteritis, bei akuter Virushepatitis, bei Typhus abdominalis oder Paratyphus und bei Cholera mit Namen, Anschrift und weiteren Kontaktdaten der Einrichtung oder des Unternehmens, Betreuung oder Unterbringung in oder durch Einrichtungen oder Unternehmen nach § 23 Absatz 5 Satz 1 oder § 35 Absatz 1 Satz 1 oder § 36 Absatz 1 oder Absatz 2 mit Name, Anschrift und weiteren Kontaktdaten der Einrichtungen oder Unternehmen sowie der Art der Einrichtung oder des Unternehmens, Diagnose oder Verdachtsdiagnose, Tag der Erkrankung, Tag der Diagnose, gegebenenfalls Tag des Todes und wahrscheinlicher Zeitpunkt oder Zeitraum der Infektion, wahrscheinlicher Infektionsweg, einschließlich Umfeld, in dem die Übertragung wahrscheinlich stattgefunden hat, mit Name, Anschrift und weiteren Kontaktdaten der Infektionsquelle und wahrscheinliches Infektionsrisiko, in Deutschland: Landkreis oder kreisfreie Stadt, in dem oder in der die Infektion wahrscheinlich erworben worden ist, ansonsten Staat, in dem die Infektion wahrscheinlich erworben worden ist, bei Tuberkulose, Hepatitis B und Hepatitis C: Geburtsstaat, Staatsangehörigkeit und gegebenenfalls Jahr der Einreise nach Deutschland, bei Coronavirus-Krankheit-2019 (COVID-19): Angaben zum Behandlungsergebnis und zum Serostatus in Bezug auf diese Krankheit, Überweisung, Aufnahme und Entlassung aus einer Einrichtung nach § 23 Absatz 5 Satz 1, gegebenenfalls intensivmedizinische Behandlung und deren Dauer, Spender für eine Blut-, Organ-, Gewebe- oder Zellspende in den letzten sechs Monaten, bei impfpräventablen Krankheiten Angaben zum diesbezüglichen Impfstatus, Zugehörigkeit zu den in § 54a Absatz 1 Nummer 1 bis 5 genannten Personengruppen,
+1. zur betroffenen Person und im Fall des § 6 Absatz 3 auch zu Personen, die von einer Kolonisation betroffen sind, die mit den nosokomialen Infektionen wahrscheinlich oder vermutlich in einem epidemischen Zusammenhang steht:
+
+a) Name und Vorname,
+
+b) Geschlecht,
+
+c) Geburtsdatum,
+
+d) Anschrift der Hauptwohnung oder des gewöhnlichen Aufenthaltsortes und, falls abweichend: Anschrift des derzeitigen Aufenthaltsortes,
+
+e) weitere Kontaktdaten,
+
+f) Tätigkeit in Einrichtungen und Unternehmen nach § 23 Absatz 3 Satz 1 oder nach § 35 Absatz 1 Satz 1 oder § 36 Absatz 1 oder Absatz 2 mit Namen, Anschrift und weiteren Kontaktdaten der Einrichtung oder des Unternehmens,
+
+g) Tätigkeit nach § 42 Absatz 1 bei akuter Gastroenteritis, bei akuter Virushepatitis, bei Typhus abdominalis oder Paratyphus und bei Cholera mit Namen, Anschrift und weiteren Kontaktdaten der Einrichtung oder des Unternehmens,
+
+h) Betreuung oder Unterbringung in oder durch Einrichtungen oder Unternehmen nach § 23 Absatz 5 Satz 1 oder § 35 Absatz 1 Satz 1 oder § 36 Absatz 1 oder Absatz 2 mit Name, Anschrift und weiteren Kontaktdaten der Einrichtungen oder Unternehmen sowie der Art der Einrichtung oder des Unternehmens,
+
+i) Diagnose oder Verdachtsdiagnose,
+
+j) Tag der Erkrankung, Tag der Diagnose, gegebenenfalls Tag des Todes und wahrscheinlicher Zeitpunkt oder Zeitraum der Infektion,
+
+k) wahrscheinlicher Infektionsweg, einschließlich Umfeld, in dem die Übertragung wahrscheinlich stattgefunden hat, mit Name, Anschrift und weiteren Kontaktdaten der Infektionsquelle und wahrscheinliches Infektionsrisiko,
+
+l) in Deutschland: Landkreis oder kreisfreie Stadt, in dem oder in der die Infektion wahrscheinlich erworben worden ist, ansonsten Staat, in dem die Infektion wahrscheinlich erworben worden ist,
+
+m) bei Tuberkulose, Hepatitis B und Hepatitis C: Geburtsstaat, Staatsangehörigkeit und gegebenenfalls Jahr der Einreise nach Deutschland,
+
+n) bei Coronavirus-Krankheit-2019 (COVID-19): Angaben zum Behandlungsergebnis und zum Serostatus in Bezug auf diese Krankheit,
+
+o) Überweisung, Aufnahme und Entlassung aus einer Einrichtung nach § 23 Absatz 5 Satz 1, gegebenenfalls intensivmedizinische Behandlung und deren Dauer,
+
+p) Spender für eine Blut-, Organ-, Gewebe- oder Zellspende in den letzten sechs Monaten,
+
+q) bei impfpräventablen Krankheiten Angaben zum diesbezüglichen Impfstatus,
+
+r) Zugehörigkeit zu den in § 54a Absatz 1 Nummer 1 bis 5 genannten Personengruppen,
 
 2. Name, Anschrift und weitere Kontaktdaten der Untersuchungsstelle, die mit der Erregerdiagnostik beauftragt ist,
 
@@ -408,11 +825,35 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 
 (2) Die namentliche Meldung durch eine in § 8 Absatz 1 Nummer 2 und 3 genannte Person muss, soweit vorliegend, folgende Angaben enthalten:
 
-1. zur betroffenen Person: a)Name und Vorname,b)Geschlecht,c)Geburtsdatum,d)Anschrift der Hauptwohnung oder des gewöhnlichen Aufenthaltsortes und, falls abweichend: Anschrift des derzeitigen Aufenthaltsortes,e)weitere Kontaktdaten,f)Art des Untersuchungsmaterials,g)Entnahmedatum oder Eingangsdatum des Untersuchungsmaterials,h)Nachweismethode,i)Untersuchungsbefund, einschließlich Typisierungsergebnissen, undj)erkennbare Zugehörigkeit zu einer Erkrankungshäufung,k)bei Plasmodium spp.: Angaben zu einer zum wahrscheinlichen Zeitpunkt der Infektion erfolgten Maßnahme der spezifischen Prophylaxe, Name und Vorname, Geschlecht, Geburtsdatum, Anschrift der Hauptwohnung oder des gewöhnlichen Aufenthaltsortes und, falls abweichend: Anschrift des derzeitigen Aufenthaltsortes, weitere Kontaktdaten, Art des Untersuchungsmaterials, Entnahmedatum oder Eingangsdatum des Untersuchungsmaterials, Nachweismethode, Untersuchungsbefund, einschließlich Typisierungsergebnissen, und erkennbare Zugehörigkeit zu einer Erkrankungshäufung, bei Plasmodium spp.: Angaben zu einer zum wahrscheinlichen Zeitpunkt der Infektion erfolgten Maßnahme der spezifischen Prophylaxe,
+1. zur betroffenen Person:
+
+a) Name und Vorname,
+
+b) Geschlecht,
+
+c) Geburtsdatum,
+
+d) Anschrift der Hauptwohnung oder des gewöhnlichen Aufenthaltsortes und, falls abweichend: Anschrift des derzeitigen Aufenthaltsortes,
+
+e) weitere Kontaktdaten,
+
+f) Art des Untersuchungsmaterials,
+
+g) Entnahmedatum oder Eingangsdatum des Untersuchungsmaterials,
+
+h) Nachweismethode,
+
+i) Untersuchungsbefund, einschließlich Typisierungsergebnissen, und
+
+j) erkennbare Zugehörigkeit zu einer Erkrankungshäufung,
+
+k) bei Plasmodium spp.: Angaben zu einer zum wahrscheinlichen Zeitpunkt der Infektion erfolgten Maßnahme der spezifischen Prophylaxe,
 
 2. Name, Anschrift und weitere Kontaktdaten des Einsenders und
 
 3. Name, Anschrift und weitere Kontaktdaten sowie die lebenslange Arztnummer (LANR) und die Betriebsstättennummer (BSNR) des Meldenden sowie Zuordnungsmerkmale für weitere Untersuchungen.
+
+Der Einsender hat den Meldenden bei dessen Angaben nach Satz 1 zu unterstützen und diese Angaben gegebenenfalls zu vervollständigen. Bei einer Untersuchung auf Hepatitis C hat der Einsender dem Meldenden mitzuteilen, ob ihm eine chronische Hepatitis C bei der betroffenen Person bekannt ist.
 
 (3) Die namentliche Meldung muss unverzüglich erfolgen und dem zuständigen Gesundheitsamt nach Absatz 4 spätestens 24 Stunden, nachdem der Meldende Kenntnis erlangt hat, vorliegen. Eine Meldung darf wegen einzelner fehlender Angaben nicht verzögert werden. Die Nachmeldung oder Korrektur von Angaben hat unverzüglich nach deren Vorliegen an das Gesundheitsamt zu erfolgen, das die ursprüngliche Meldung erhalten hat. Das Gesundheitsamt ist befugt, von dem Meldenden Auskunft über Angaben zu verlangen, die die Meldung zu enthalten hat. Der Meldende hat dem Gesundheitsamt unverzüglich anzugeben, wenn sich eine Verdachtsmeldung nicht bestätigt hat.
 
@@ -428,11 +869,7 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 
 ### § 10 — Nichtnamentliche Meldung
 
-(1) Die nichtnamentliche Meldung nach § 6 Absatz 3 Satz 1 muss unverzüglich erfolgen und dem Gesundheitsamt, in dessen Bezirk sich die Einrichtung befindet, spätestens 24 Stunden nach der Feststellung des Ausbruchs vorliegen. Die Meldung muss, soweit vorliegend, folgende Angaben enthalten:
-
-1. Name, Anschrift und weitere Kontaktdaten a)der betroffenen Einrichtung,b)des Meldenden,c)der mit der Erregerdiagnostik beauftragten Untersuchungsstelle und der betroffenen Einrichtung, des Meldenden, der mit der Erregerdiagnostik beauftragten Untersuchungsstelle und
-
-2. folgende einzelfallbezogene Angaben zu den aufgetretenen nosokomialen Infektionen sowie zu allen damit wahrscheinlich oder vermutlich in epidemischem Zusammenhang stehenden Kolonisationen: a)Geschlecht der betroffenen Person,b)Monat und Jahr der Geburt der betroffenen Person,c)Untersuchungsbefund, einschließlich Typisierungsergebnissen,d)Diagnose,e)Datum der Diagnose,f)wahrscheinlicher Infektionsweg, einschließlich Umfeld, in dem die Übertragung wahrscheinlich stattgefunden hat, mit Name, Anschrift und weiteren Kontaktdaten der Infektionsquelle und wahrscheinliches Infektionsrisiko. Geschlecht der betroffenen Person, Monat und Jahr der Geburt der betroffenen Person, Untersuchungsbefund, einschließlich Typisierungsergebnissen, Diagnose, Datum der Diagnose, wahrscheinlicher Infektionsweg, einschließlich Umfeld, in dem die Übertragung wahrscheinlich stattgefunden hat, mit Name, Anschrift und weiteren Kontaktdaten der Infektionsquelle und wahrscheinliches Infektionsrisiko.
+(1) (weggefallen)
 
 (2) Die nichtnamentliche Meldung nach § 7 Absatz 3 Satz 1 muss innerhalb von zwei Wochen, nachdem der Meldende Kenntnis erlangt hat, an das Robert Koch-Institut erfolgen. Das Robert Koch-Institut bestimmt die technischen Übermittlungsstandards. Die Meldung muss folgende Angaben enthalten:
 
@@ -462,6 +899,8 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 
 13. Name, Anschrift und weitere Kontaktdaten des Meldenden.
 
+Der Einsender hat den Meldenden bei den Angaben nach Satz 3 zu unterstützen und diese Angaben gegebenenfalls zu vervollständigen. § 9 Absatz 3 Satz 2 bis 4 gilt entsprechend.
+
 (3) Die nichtnamentliche Meldung nach § 7 Absatz 4 Satz 1 muss spätestens 24 Stunden, nachdem der Meldende Kenntnis von dem Untersuchungsergebnis erlangt hat, an das Robert Koch-Institut erfolgen. Die Meldung muss folgende Angaben enthalten:
 
 1. Geschlecht der betroffenen Person,
@@ -484,11 +923,41 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 
 (1) Die verarbeiteten Daten zu meldepflichtigen Krankheiten und Nachweisen von Krankheitserregern werden anhand der Falldefinitionen nach Absatz 2 bewertet und spätestens am folgenden Arbeitstag durch das nach Absatz 3 zuständige Gesundheitsamt vervollständigt, gegebenenfalls aus verschiedenen Meldungen zum selben Fall zusammengeführt und der zuständigen Landesbehörde sowie von dort spätestens am folgenden Arbeitstag dem Robert Koch-Institut mit folgenden Angaben übermittelt:
 
-1. zur betroffenen Person: a)Geschlecht,b)Monat und Jahr der Geburt,c)Tag der Verdachtsmeldung, Angabe, wenn sich ein Verdacht nicht bestätigt hat, Tag der Erkrankung, Tag der Diagnose, gegebenenfalls Tag des Todes und wahrscheinlicher Zeitpunkt oder Zeitraum der Infektion,d)Untersuchungsbefund, einschließlich Typisierungsergebnissen,e)wahrscheinlicher Infektionsweg, einschließlich Umfeld, in dem die Übertragung wahrscheinlich stattgefunden hat; wahrscheinliches Infektionsrisiko, Impf- und Serostatus und erkennbare Zugehörigkeit zu einer Erkrankungshäufung,f)gegebenenfalls Informationen zur Art der Einrichtung bei Tätigkeit, Betreuung oder Unterbringung in Einrichtungen und Unternehmen nach § 23 Absatz 3 Satz 1, Absatz 5 Satz 1 oder § 35 Absatz 1 Satz 1 oder § 36 Absatz 1 oder Absatz 2,g)in Deutschland: Gemeinde mit zugehörigem amtlichem achtstelligem Gemeindeschlüssel, in der die Infektion wahrscheinlich erfolgt ist, ansonsten Staat, in dem die Infektion wahrscheinlich erfolgt ist,h)bei reiseassoziierter Legionellose: Name und Anschrift der Unterkunft,i)bei Tuberkulose, Hepatitis B und Hepatitis C: Geburtsstaat, Staatsangehörigkeit und gegebenenfalls Jahr der Einreise nach Deutschland,j)bei Coronavirus-Krankheit-2019 (COVID-19): durchgeführte Maßnahmen nach dem 5. Abschnitt; gegebenenfalls Behandlungsergebnis und Angaben zur Anzahl der Kontaktpersonen, und jeweils zu diesen Angaben zu Monat und Jahr der Geburt, Geschlecht, zuständigem Gesundheitsamt, Beginn und Ende der Absonderung und darüber, ob bei diesen eine Infektion nachgewiesen wurde,k)Überweisung, Aufnahme und Entlassung aus einer Einrichtung nach § 23 Absatz 5 Satz 1, gegebenenfalls intensivmedizinische Behandlung und deren Dauer,l)Zugehörigkeit zu den in § 54a Absatz 1 Nummer 1 bis 5 genannten Personengruppen,m)Gemeinde mit zugehörigem amtlichem achtstelligem Gemeindeschlüssel der Hauptwohnung oder des gewöhnlichen Aufenthaltsortes und, falls abweichend, des derzeitigen Aufenthaltsortes,n)bei Plasmodium spp.: Angaben zu einer zum wahrscheinlichen Zeitpunkt der Infektion erfolgten Maßnahme der spezifischen Prophylaxe, Geschlecht, Monat und Jahr der Geburt, Tag der Verdachtsmeldung, Angabe, wenn sich ein Verdacht nicht bestätigt hat, Tag der Erkrankung, Tag der Diagnose, gegebenenfalls Tag des Todes und wahrscheinlicher Zeitpunkt oder Zeitraum der Infektion, Untersuchungsbefund, einschließlich Typisierungsergebnissen, wahrscheinlicher Infektionsweg, einschließlich Umfeld, in dem die Übertragung wahrscheinlich stattgefunden hat; wahrscheinliches Infektionsrisiko, Impf- und Serostatus und erkennbare Zugehörigkeit zu einer Erkrankungshäufung, gegebenenfalls Informationen zur Art der Einrichtung bei Tätigkeit, Betreuung oder Unterbringung in Einrichtungen und Unternehmen nach § 23 Absatz 3 Satz 1, Absatz 5 Satz 1 oder § 35 Absatz 1 Satz 1 oder § 36 Absatz 1 oder Absatz 2, in Deutschland: Gemeinde mit zugehörigem amtlichem achtstelligem Gemeindeschlüssel, in der die Infektion wahrscheinlich erfolgt ist, ansonsten Staat, in dem die Infektion wahrscheinlich erfolgt ist, bei reiseassoziierter Legionellose: Name und Anschrift der Unterkunft, bei Tuberkulose, Hepatitis B und Hepatitis C: Geburtsstaat, Staatsangehörigkeit und gegebenenfalls Jahr der Einreise nach Deutschland, bei Coronavirus-Krankheit-2019 (COVID-19): durchgeführte Maßnahmen nach dem 5. Abschnitt; gegebenenfalls Behandlungsergebnis und Angaben zur Anzahl der Kontaktpersonen, und jeweils zu diesen Angaben zu Monat und Jahr der Geburt, Geschlecht, zuständigem Gesundheitsamt, Beginn und Ende der Absonderung und darüber, ob bei diesen eine Infektion nachgewiesen wurde, Überweisung, Aufnahme und Entlassung aus einer Einrichtung nach § 23 Absatz 5 Satz 1, gegebenenfalls intensivmedizinische Behandlung und deren Dauer, Zugehörigkeit zu den in § 54a Absatz 1 Nummer 1 bis 5 genannten Personengruppen, Gemeinde mit zugehörigem amtlichem achtstelligem Gemeindeschlüssel der Hauptwohnung oder des gewöhnlichen Aufenthaltsortes und, falls abweichend, des derzeitigen Aufenthaltsortes, bei Plasmodium spp.: Angaben zu einer zum wahrscheinlichen Zeitpunkt der Infektion erfolgten Maßnahme der spezifischen Prophylaxe,
+1. zur betroffenen Person:
+
+a) Geschlecht,
+
+b) Monat und Jahr der Geburt,
+
+c) Tag der Verdachtsmeldung, Angabe, wenn sich ein Verdacht nicht bestätigt hat, Tag der Erkrankung, Tag der Diagnose, gegebenenfalls Tag des Todes und wahrscheinlicher Zeitpunkt oder Zeitraum der Infektion,
+
+d) Untersuchungsbefund, einschließlich Typisierungsergebnissen,
+
+e) wahrscheinlicher Infektionsweg, einschließlich Umfeld, in dem die Übertragung wahrscheinlich stattgefunden hat; wahrscheinliches Infektionsrisiko, Impf- und Serostatus und erkennbare Zugehörigkeit zu einer Erkrankungshäufung,
+
+f) gegebenenfalls Informationen zur Art der Einrichtung bei Tätigkeit, Betreuung oder Unterbringung in Einrichtungen und Unternehmen nach § 23 Absatz 3 Satz 1, Absatz 5 Satz 1 oder § 35 Absatz 1 Satz 1 oder § 36 Absatz 1 oder Absatz 2,
+
+g) in Deutschland: Gemeinde mit zugehörigem amtlichem achtstelligem Gemeindeschlüssel, in der die Infektion wahrscheinlich erfolgt ist, ansonsten Staat, in dem die Infektion wahrscheinlich erfolgt ist,
+
+h) bei reiseassoziierter Legionellose: Name und Anschrift der Unterkunft,
+
+i) bei Tuberkulose, Hepatitis B und Hepatitis C: Geburtsstaat, Staatsangehörigkeit und gegebenenfalls Jahr der Einreise nach Deutschland,
+
+j) bei Coronavirus-Krankheit-2019 (COVID-19): durchgeführte Maßnahmen nach dem 5. Abschnitt; gegebenenfalls Behandlungsergebnis und Angaben zur Anzahl der Kontaktpersonen, und jeweils zu diesen Angaben zu Monat und Jahr der Geburt, Geschlecht, zuständigem Gesundheitsamt, Beginn und Ende der Absonderung und darüber, ob bei diesen eine Infektion nachgewiesen wurde,
+
+k) Überweisung, Aufnahme und Entlassung aus einer Einrichtung nach § 23 Absatz 5 Satz 1, gegebenenfalls intensivmedizinische Behandlung und deren Dauer,
+
+l) Zugehörigkeit zu den in § 54a Absatz 1 Nummer 1 bis 5 genannten Personengruppen,
+
+m) Gemeinde mit zugehörigem amtlichem achtstelligem Gemeindeschlüssel der Hauptwohnung oder des gewöhnlichen Aufenthaltsortes und, falls abweichend, des derzeitigen Aufenthaltsortes,
+
+n) bei Plasmodium spp.: Angaben zu einer zum wahrscheinlichen Zeitpunkt der Infektion erfolgten Maßnahme der spezifischen Prophylaxe,
 
 2. zuständige Gesundheitsämter oder zuständige Stellen nach § 54a und
 
 3. Datum der Meldung.
+
+In den Fällen der Meldung nach § 6 Absatz 3 Satz 1 sind nur die Angaben nach Satz 1 Nummer 2 und 3 sowie zu den aufgetretenen nosokomialen Infektionen und den damit zusammenhängenden Kolonisationen jeweils nur die Angaben nach Satz 1 Nummer 1 Buchstabe a bis e erforderlich. Für die Übermittlungen von den zuständigen Landesbehörden an das Robert Koch-Institut bestimmt das Robert Koch-Institut die technischen Übermittlungsstandards. Frühere Übermittlungen sind gegebenenfalls zu berichtigen und zu ergänzen, insoweit gelten die Sätze 1 bis 3 entsprechend.
 
 (2) Das Robert Koch-Institut erstellt entsprechend den jeweiligen epidemiologischen Erfordernissen die Falldefinitionen für die Bewertung von Verdachts-, Erkrankungs- oder Todesfällen und Nachweisen von Krankheitserregern und schreibt sie fort.
 
@@ -505,6 +974,20 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 2. die getroffenen Maßnahmen und
 
 3. sonstige Informationen, die für die Bewertung der Tatsachen und für die Verhütung und Bekämpfung der übertragbaren Krankheit von Bedeutung sind.
+
+Die zuständige Behörde darf im Rahmen dieser Vorschrift die folgenden personenbezogenen Daten übermitteln
+
+1. zur betroffenen Person:
+
+a) den Namen und Vornamen,
+
+b) Tag der Geburt und
+
+c) Anschrift der Hauptwohnung oder des gewöhnlichen Aufenthaltsortes und
+
+2. den Namen des Meldenden.
+
+Die zuständige Landesbehörde übermittelt die in den Sätzen 1 und 2 genannten Angaben unverzüglich dem Robert Koch-Institut. Darüber hinaus übermittelt die zuständige Landesbehörde dem Robert Koch-Institut auf dessen Anforderung unverzüglich alle ihr vorliegenden Informationen, die für Mitteilungen an die Weltgesundheitsorganisation im Sinne der Artikel 6 bis 12 und 19 Buchstabe c der Internationalen Gesundheitsvorschriften (2005) erforderlich sind. Für die Übermittlungen von den zuständigen Landesbehörden an das Robert Koch-Institut kann das Robert Koch-Institut die technischen Übermittlungsstandards bestimmen. Das Robert Koch-Institut bewertet die ihm übermittelten Angaben nach der Anlage 2 der Internationalen Gesundheitsvorschriften (2005) und nimmt die Aufgaben nach § 4 Absatz 1 Nummer 1 des IGV-Durchführungsgesetzes wahr.
 
 (2) Im Hinblick auf Gefahren biologischen oder unbekannten Ursprungs nach Artikel 2 Absatz 1 Buchstabe a oder d der Verordnung (EU) 2022/2371 des Europäischen Parlaments und des Rates vom 23. November 2022 zu schwerwiegenden grenzüberschreitenden Gesundheitsgefahren und zur Aufhebung des Beschlusses Nr. 1082/2013/EU (ABl. L 314 vom 6.12.2022, S. 26) übermittelt die zuständige Behörde der zuständigen Landesbehörde unverzüglich alle Angaben, die für Übermittlungen nach den Artikeln 13, 14 und 17 bis 19 der Verordnung (EU) 2022/2371 erforderlich sind. Die zuständige Landesbehörde übermittelt diese Angaben unverzüglich dem Robert Koch-Institut. Für die Übermittlung an das Robert Koch-Institut kann das Robert Koch-Institut die technischen Übermittlungsstandards bestimmen. Das Robert Koch-Institut ist in dem in Satz 1 genannten Bereich der Gefahren biologischen oder unbekannten Ursprungs die zuständige nationale Behörde im Sinne der Artikel 13 und 18 bis 20 der Verordnung (EU) 2022/2371.
 
@@ -528,11 +1011,23 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 
 4. in welchem Verfahren und in welcher Höhe die durch die Ablieferungspflicht entstehenden Kosten für die Vorbereitung, die Verpackung und den Versand der Proben erstattet werden und welcher Kostenträger diese Kosten übernimmt.
 
+Die Länder können zusätzliche Maßnahmen der molekularen und virologischen Surveillance treffen.
+
 (4) Für Zwecke der Überwachung der Verbreitung von Krankheitserregern, insbesondere solcher mit Resistenzen, und der entsprechenden Therapie- und Bekämpfungsmaßnahmen können die in Absatz 3 Satz 1 genannten Einrichtungen untereinander pseudonymisierte Falldaten übermitteln. Das Bundesministerium für Gesundheit wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates festzulegen, dass bestimmte in Absatz 3 Satz 1 genannte Einrichtungen verpflichtet sind, dem Robert Koch-Institut in pseudonymisierter Form einzelfallbezogen folgende Angaben zu übermitteln:
 
 1. Angaben über von ihnen untersuchte Proben in Bezug auf bestimmte Krankheitserreger (Krankheitserregersurveillance) oder
 
 2. Angaben über das gemeinsame Vorliegen von verschiedenen Krankheitszeichen (syndromische Surveillance).
+
+In der Rechtsverordnung kann insbesondere bestimmt werden,
+
+1. welche Angaben innerhalb welcher Fristen zu übermitteln sind,
+
+2. welche Verfahren bei der Bildung der Pseudonymisierung anzuwenden sind und
+
+3. in welchem Verfahren und in welcher Höhe die durch die Übermittlungspflicht entstehenden Kosten erstattet werden und wer diese Kosten trägt.
+
+Eine Wiederherstellung des Personenbezugs der nach Satz 1 oder der auf Grund der Rechtsverordnung nach Satz 2 übermittelten pseudonymisierten Daten ist für den jeweiligen Empfänger der Daten auszuschließen.
 
 (5) Die Kassenärztlichen Vereinigungen und, soweit die Angaben bei ihnen vorliegen, die für die Durchführung von Schutzimpfungen verantwortlichen Einrichtungen und Personen haben für Zwecke der Feststellung der Inanspruchnahme von Schutzimpfungen und von Impfeffekten (Impfsurveillance) dem Robert Koch-Institut und für Zwecke der Überwachung der Sicherheit von Impfstoffen (Pharmakovigilanz) dem Paul-Ehrlich-Institut in von diesen festgelegten Zeitabständen folgende Angaben zu übermitteln:
 
@@ -556,6 +1051,14 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 
 10. bei Schutzimpfungen gegen Severe-Acute-Respiratory-Syndrome-Coronavirus-2 (SARS-CoV-2) zusätzlich die impfstoffspezifische Dokumentationsnummer, die Chargennummer, die Indikation sowie die genaue Stellung der Impfung in der Impfserie.
 
+Die Kassenärztlichen Vereinigungen und die zur Durchführung von Schutzimpfungen verantwortlichen Einrichtungen und Personen dürfen personenbezogene Daten verarbeiten, soweit es erforderlich ist, um ihre Verpflichtung nach Satz 1 zu erfüllen. Das Bundesministerium für Gesundheit wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates Folgendes festzulegen:
+
+1. das Nähere zum Verfahren der Übermittlung der Angaben nach Satz 1,
+
+2. Ausnahmen zu den nach Satz 1 zu übermittelnden Angaben.
+
+Das Robert Koch-Institut bestimmt die technischen Übermittlungsstandards für die im Rahmen der Impfsurveillance und der Pharmakovigilanz zu übermittelnden Daten sowie das Verfahren zur Bildung des Patienten-Pseudonyms nach Satz 1 Nummer 1. Eine Wiederherstellung des Personenbezugs der übermittelten pseudonymisierten Daten ist für das Robert Koch-Institut und das Paul-Ehrlich-Institut auszuschließen.
+
 (6) (weggefallen)
 
 (7) Für Zwecke der Feststellung der Auslastung der Krankenhauskapazitäten (Krankenhauskapazitätssurveillance) sind Krankenhäuser verpflichtet, folgende Angaben an das Robert Koch-Institut zu übermitteln:
@@ -565,6 +1068,18 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 2. sofern das Krankenhaus intensivmedizinische Behandlungskapazitäten vorhält, nach Maßgabe der Rechtsverordnung nach Satz 4 die für die Ermittlung der intensivmedizinischen Behandlungskapazitäten erforderlichen Angaben und
 
 3. sofern das Krankenhaus eine Notaufnahme vorhält, nach Maßgabe der Rechtsverordnung nach Satz 4 die für die Ermittlung der somatischen Behandlungskapazitäten der Notaufnahme erforderlichen Angaben.
+
+Die Übermittlung nach Satz 1 Nummer 1 und 3 hat über das elektronische Melde- und Informationssystem nach § 14 zu erfolgen. Die Übermittlung nach Satz 1 Nummer 2 hat an das vom Robert Koch-Institut geführte DIVI IntensivRegister zu erfolgen. Das Bundesministerium für Gesundheit wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates Folgendes festzulegen:
+
+1. die für die Ermittlung der nichtintensivmedizinischen somatischen Behandlungskapazitäten erforderlichen Angaben,
+
+2. die für die Ermittlung der intensivmedizinischen Behandlungskapazitäten erforderlichen Angaben,
+
+3. die für die Ermittlung der somatischen Behandlungskapazitäten der Notaufnahme erforderlichen Angaben,
+
+4. wie oft Krankenhäuser verpflichtet sind, Übermittlungen nach Satz 1 vorzunehmen, und
+
+5. ein von den Sätzen 2 und 3 abweichendes Verfahren der Übermittlung.
 
 ### § 14 — Elektronisches Melde- und Informationssystem; Verordnungsermächtigung
 
@@ -614,7 +1129,7 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 
 4. welche notwendigen Test-, Authentifizierungs- und Zertifizierungsmaßnahmen sicherzustellen sind und
 
-5. welches Verfahren bei der Bildung der fallbezogenen Pseudonymisierung nach Absatz 3 Nummer 1 anzuwenden ist; hierzu kann festgelegt werden, dass bei nichtnamentlichen Meldungen andere als die in § 10 Absatz 1 und 2 genannten Angaben übermittelt werden, die sofort nach Herstellung der fallbezogenen Pseudonymisierung zu löschen sind.
+5. welches Verfahren bei der Bildung der fallbezogenen Pseudonymisierung nach Absatz 3 Nummer 1 anzuwenden ist; hierzu kann festgelegt werden, dass bei nichtnamentlichen Meldungen andere als die in § 10 Absatz 2 genannten Angaben übermittelt werden, die sofort nach Herstellung der fallbezogenen Pseudonymisierung zu löschen sind.
 
 (10) Abweichungen von den in dieser Vorschrift getroffenen Regelungen des Verwaltungsverfahrens durch Landesrecht sind ausgeschlossen.
 
@@ -625,6 +1140,14 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 1. einen Bedarf an technischen, semantischen und syntaktischen Standards, Profilen und Leitfäden zu identifizieren sowie zu priorisieren,
 
 2. technische, semantische und syntaktische Standards, Profile und Leitfäden zu prüfen, in dem gebotenen Umfang selbst zu entwickeln und weiterzuentwickeln, den Herstellern und Anwendern von informationstechnischen Systemen zu empfehlen und auf der Wissensplattform nach § 7 Absatz 1 Satz 1 der IOP-Governance-Verordnung zu veröffentlichen.
+
+Das Bundesministerium für Gesundheit kann in der Rechtsverordnung nach Satz 1 festlegen, dass Empfehlungen nach Satz 1 Nummer 2 im Anwendungsbereich dieses Gesetzes von Anwendern von informationstechnischen Systemen verbindlich zu beachten sind. Anwender im Sinne von Satz 2 sind Gesundheitsämter und die zuständigen Landesbehörden. In der Rechtsverordnung nach Satz 1 ist das Nähere zu regeln zu
+
+1. den Modalitäten der Abstimmung mit dem Expertengremium nach § 4 Absatz 1 der IOP-Governance-Verordnung,
+
+2. den weiteren Einzelheiten der Wahrnehmung der nach Satz 1 zugewiesenen Aufgabe und den hierbei anzuwendenden Verfahren.
+
+Bei der Gesellschaft für Telematik unmittelbar für die Erfüllung der nach Satz 1 zugewiesenen Aufgabe entstehende Kosten werden vom Robert Koch-Institut getragen. Das Robert Koch-Institut legt die Einzelheiten der Kostenerstattung im Einvernehmen mit der Gesellschaft für Telematik fest.
 
 (2) Zum Zwecke der Förderung der Interoperabilität zwischen informationstechnischen Systemen und von offenen Standards für informationstechnische Systeme und der Integration von Schnittstellen in informationstechnischen Systemen sowie zum Zwecke der Optimierung des nach § 14 Absatz 1 Satz 1 eingerichteten elektronischen Melde- und Informationssystems sammeln und konsolidieren die Länder auf Anforderung des Robert Koch-Instituts technische und funktionale Anforderungen an nach § 14 Absatz 1 Satz 9 bereitzustellende kostenlose Software-Lösungen und übermitteln diese einheitlich abgestimmt an das Robert Koch-Institut, soweit die Anforderungen nicht ausschließlich in die Zuständigkeit der Länder fallen.
 
@@ -662,6 +1185,8 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 
 5. Proben zur Untersuchung zu fordern oder zu entnehmen.
 
+Der Inhaber der tatsächlichen Gewalt ist verpflichtet, den Beauftragten der zuständigen Behörde oder des Gesundheitsamtes die Grundstücke, Räume, Anlagen, Einrichtungen und Verkehrsmittel sowie sonstigen Gegenstände zugänglich zu machen. Das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 Absatz 1 des Grundgesetzes) wird insoweit eingeschränkt.
+
 (4) Weitergehende Pflichten und Befugnisse, insbesondere unter den Voraussetzungen der §§ 16 oder 17 oder nach den Vorschriften des 5. Abschnitts, bleiben unberührt.
 
 ## 4. Abschnitt: Verhütung übertragbarer Krankheiten
@@ -696,11 +1221,25 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 
 (5) Die Landesregierungen können zur Verhütung und Bekämpfung übertragbarer Krankheiten Rechtsverordnungen über die Feststellung und die Bekämpfung von Gesundheitsschädlingen, Krätzmilben und Kopfläusen erlassen. Sie können die Ermächtigung durch Rechtsverordnung auf andere Stellen übertragen. Die Rechtsverordnungen können insbesondere Bestimmungen treffen über
 
-1. die Verpflichtung der Eigentümer von Gegenständen, der Nutzungsberechtigten oder der Inhaber der tatsächlichen Gewalt an Gegenständen sowie der zur Unterhaltung von Gegenständen Verpflichteten,a)den Befall mit Gesundheitsschädlingen festzustellen oder feststellen zu lassen und der zuständigen Behörde anzuzeigen,b)Gesundheitsschädlinge zu bekämpfen oder bekämpfen zu lassen, den Befall mit Gesundheitsschädlingen festzustellen oder feststellen zu lassen und der zuständigen Behörde anzuzeigen, Gesundheitsschädlinge zu bekämpfen oder bekämpfen zu lassen,
+1. die Verpflichtung der Eigentümer von Gegenständen, der Nutzungsberechtigten oder der Inhaber der tatsächlichen Gewalt an Gegenständen sowie der zur Unterhaltung von Gegenständen Verpflichteten,
+
+a) den Befall mit Gesundheitsschädlingen festzustellen oder feststellen zu lassen und der zuständigen Behörde anzuzeigen,
+
+b) Gesundheitsschädlinge zu bekämpfen oder bekämpfen zu lassen,
 
 2. die Befugnis und die Verpflichtung der Gemeinden oder der Gemeindeverbände, Gesundheitsschädlinge, auch am Menschen, festzustellen, zu bekämpfen und das Ergebnis der Bekämpfung festzustellen,
 
-3. die Feststellung und Bekämpfung, insbesondere übera)die Art und den Umfang der Bekämpfung,b)den Einsatz von Fachkräften,c)die zulässigen Bekämpfungsmittel und -verfahren,d)die Minimierung von Rückständen und die Beseitigung von Bekämpfungsmitteln unde)die Verpflichtung, Abschluss und Ergebnis der Bekämpfung der zuständigen Behörde mitzuteilen und das Ergebnis durch Fachkräfte feststellen zu lassen, die Art und den Umfang der Bekämpfung, den Einsatz von Fachkräften, die zulässigen Bekämpfungsmittel und -verfahren, die Minimierung von Rückständen und die Beseitigung von Bekämpfungsmitteln und die Verpflichtung, Abschluss und Ergebnis der Bekämpfung der zuständigen Behörde mitzuteilen und das Ergebnis durch Fachkräfte feststellen zu lassen,
+3. die Feststellung und Bekämpfung, insbesondere über
+
+a) die Art und den Umfang der Bekämpfung,
+
+b) den Einsatz von Fachkräften,
+
+c) die zulässigen Bekämpfungsmittel und -verfahren,
+
+d) die Minimierung von Rückständen und die Beseitigung von Bekämpfungsmitteln und
+
+e) die Verpflichtung, Abschluss und Ergebnis der Bekämpfung der zuständigen Behörde mitzuteilen und das Ergebnis durch Fachkräfte feststellen zu lassen,
 
 4. die Mitwirkungs- und Duldungspflichten, insbesondere im Sinne des § 16 Abs. 2, die den in Nummer 1 genannten Personen obliegen.
 
@@ -716,6 +1255,8 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 
 2. Bekämpfung von Gesundheitsschädlingen, Krätzmilben oder Kopfläusen
 
+nur Mittel und Verfahren verwendet werden, die von der zuständigen Bundesoberbehörde anerkannt worden sind. Bei Maßnahmen nach Satz 1 Nummer 2 kann die anordnende Behörde mit Zustimmung der zuständigen Bundesoberbehörde zulassen, dass andere Mittel oder Verfahren als die behördlich anerkannten verwendet werden.
+
 (2) Die Mittel und Verfahren werden von der zuständigen Bundesoberbehörde auf Antrag oder von Amts wegen nur anerkannt, wenn sie hinreichend wirksam sind und keine unvertretbaren Auswirkungen auf die menschliche Gesundheit und die Umwelt haben.
 
 (3) Zuständige Bundesoberbehörde für die Anerkennung von Mitteln und Verfahren zur Desinfektion ist das Robert Koch-Institut. Im Anerkennungsverfahren prüft:
@@ -725,6 +1266,8 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 2. die Auswirkungen der Mittel und Verfahren auf die menschliche Gesundheit das Bundesinstitut für Arzneimittel und Medizinprodukte und
 
 3. die Auswirkungen der Mittel und Verfahren auf die Umwelt das Umweltbundesamt.
+
+Das Robert Koch-Institut erteilt die Anerkennung im Einvernehmen mit dem Bundesinstitut für Arzneimittel und Medizinprodukte und mit dem Umweltbundesamt.
 
 (4) Zuständige Bundesoberbehörde für die Anerkennung von Mitteln und Verfahren zur Bekämpfung von Gesundheitsschädlingen, Krätzmilben und Kopfläusen ist das Umweltbundesamt. Im Anerkennungsverfahren prüft:
 
@@ -736,6 +1279,8 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 
 4. die Auswirkungen der Mittel und Verfahren auf die Gesundheit von anderen als den in Nummer 3 genannten Personen das Bundesinstitut für Risikobewertung, wenn die Prüfung nicht nach Nummer 2 dem Bundesinstitut für Arzneimittel und Medizinprodukte zugewiesen ist.
 
+Das Umweltbundesamt erteilt die Anerkennung im Einvernehmen mit den nach Satz 2 Nummer 2 bis 4 prüfenden Behörden. Sofern Mittel Wirkstoffe enthalten, die in zugelassenen Pflanzenschutzmitteln oder in der Zulassungsprüfung befindlichen Pflanzenschutzmitteln enthalten sind, erfolgt die Anerkennung zusätzlich im Benehmen mit dem Bundesamt für Verbraucherschutz und Lebensmittelsicherheit.
+
 (5) Die Prüfungen können durch eigene Untersuchungen der zuständigen Bundesbehörde oder auf der Grundlage von Sachverständigengutachten, die im Auftrag der zuständigen Bundesbehörde durchgeführt werden, erfolgen.
 
 (6) Die Prüfung der Wirksamkeit der Mittel und Verfahren nach Absatz 1 Satz 1 Nummer 2 ist an den betreffenden Schädlingen unter Einbeziehung von Wirtstieren bei parasitären Nichtwirbeltieren vorzunehmen. Die Prüfung der Wirksamkeit von Mitteln nach Absatz 1 Satz 1 Nummer 2 unterbleibt, sofern die Mittel nach einer der folgenden Vorschriften nach dem Tilgungsprinzip gleichwertig geprüft und zugelassen sind:
@@ -745,6 +1290,8 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 2. Verordnung (EG) Nr. 1107/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 über das Inverkehrbringen von Pflanzenschutzmitteln und zur Aufhebung der Richtlinien 79/117/EWG und 91/414/EWG des Rates (ABl. L 309 vom 24.11.2009, S. 1), die zuletzt durch die Verordnung (EU) Nr. 652/2014 (ABl. L 189 vom 27.6.2014, S. 1) geändert worden ist, oder
 
 3. Arzneimittelgesetz.
+
+Die Prüfung der Auswirkungen von Mitteln nach Absatz 1 Satz 1 Nummer 1 und 2 auf die menschliche Gesundheit und die Prüfung ihrer Auswirkungen auf die Umwelt unterbleibt, sofern die Mittel oder ihre Biozidwirkstoffe nach einer der in Satz 2 genannten Vorschriften geprüft und zugelassen sind.
 
 (7) Die Anerkennung ist zu widerrufen, wenn die zuständige Bundesoberbehörde davon Kenntnis erlangt, dass eine nach anderen Gesetzen erforderliche Verkehrsfähigkeit für das Mittel oder Verfahren nicht mehr besteht. Sie kann widerrufen werden, insbesondere wenn nach aktuellen Erkenntnissen und Bewertungsmaßstäben die Voraussetzungen nach Absatz 2 nicht mehr erfüllt sind. Die zuständige Bundesoberbehörde führt die jeweils anerkannten Mittel und Verfahren in einer Liste und veröffentlicht die Liste.
 
@@ -774,6 +1321,8 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 
 5. Aufrechterhaltung zentraler staatlicher Funktionen, von Kritischen Infrastrukturen, von zentralen Bereichen der Daseinsvorsorge und des öffentlichen Lebens.
 
+Die auf Grund des § 5 Absatz 2 Satz 1 Nummer 4 Buchstabe f sowie des § 20i Absatz 3 Satz 2 Nummer 1 Buchstabe a, auch in Verbindung mit Nummer 2, des Fünften Buches Sozialgesetzbuch erlassenen Rechtsverordnungen haben sich an den in Satz 1 genannten Impfzielen im Fall beschränkter Verfügbarkeit von Impfstoffen bei notwendigen Priorisierungen auszurichten.
+
 (3) Die obersten Landesgesundheitsbehörden sollen öffentliche Empfehlungen für Schutzimpfungen oder andere Maßnahmen der spezifischen Prophylaxe auf der Grundlage der jeweiligen Empfehlungen der Ständigen Impfkommission aussprechen.
 
 (4) Zur Durchführung von Schutzimpfungen ist jeder Arzt berechtigt. Fachärzte dürfen Schutzimpfungen unabhängig von den Grenzen der Ausübung ihrer fachärztlichen Tätigkeit durchführen. Die Berechtigung zur Durchführung von Schutzimpfungen nach anderen bundesrechtlichen Vorschriften bleibt unberührt.
@@ -788,9 +1337,15 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 
 1. Personen, die in einer Gemeinschaftseinrichtung nach § 33 Nummer 1 bis 3 betreut werden,
 
-2. Personen, die bereits vier Wochen a)in einer Gemeinschaftseinrichtung nach § 33 Nummer 4 betreut werden oderb)in einer Einrichtung nach § 36 Absatz 1 Nummer 4 untergebracht sind, und in einer Gemeinschaftseinrichtung nach § 33 Nummer 4 betreut werden oder in einer Einrichtung nach § 36 Absatz 1 Nummer 4 untergebracht sind, und
+2. Personen, die bereits vier Wochen
+
+a) in einer Gemeinschaftseinrichtung nach § 33 Nummer 4 betreut werden oder
+
+b) in einer Einrichtung nach § 36 Absatz 1 Nummer 4 untergebracht sind, und
 
 3. Personen, die in Einrichtungen nach § 23 Absatz 3 Satz 1, § 33 Nummer 1 bis 4 oder § 36 Absatz 1 Nummer 4 tätig sind.
+
+Ein ausreichender Impfschutz gegen Masern besteht, wenn ab der Vollendung des ersten Lebensjahres mindestens eine Schutzimpfung und ab der Vollendung des zweiten Lebensjahres mindestens zwei Schutzimpfungen gegen Masern bei der betroffenen Person durchgeführt wurden. Satz 1 gilt auch, wenn zur Erlangung von Impfschutz gegen Masern ausschließlich Kombinationsimpfstoffe zur Verfügung stehen, die auch Impfstoffkomponenten gegen andere Krankheiten enthalten. Satz 1 gilt nicht für Personen, die auf Grund einer medizinischen Kontraindikation nicht geimpft werden können.
 
 (9) Personen, die in Gemeinschaftseinrichtungen nach § 33 Nummer 1 bis 3 betreut oder in Einrichtungen nach § 23 Absatz 3 Satz 1, § 33 Nummer 1 bis 4 oder § 36 Absatz 1 Nummer 4 tätig werden sollen, haben der Leitung der jeweiligen Einrichtung vor Beginn ihrer Betreuung oder ihrer Tätigkeit folgenden Nachweis vorzulegen:
 
@@ -799,6 +1354,16 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 2. ein ärztliches Zeugnis darüber, dass bei ihnen eine Immunität gegen Masern vorliegt oder sie aufgrund einer medizinischen Kontraindikation nicht geimpft werden können oder
 
 3. eine Bestätigung einer staatlichen Stelle oder der Leitung einer anderen in Absatz 8 Satz 1 genannten Einrichtung darüber, dass ein Nachweis nach Nummer 1 oder Nummer 2 bereits vorgelegen hat.
+
+Wenn der Nachweis nach Satz 1 von einer Person, die auf Grund einer nach Satz 8 zugelassenen Ausnahme oder nach Satz 9 in Gemeinschaftseinrichtungen nach § 33 Nummer 1 bis 3 betreut oder in Einrichtungen nach § 23 Absatz 3 Satz 1, § 33 Nummer 1 bis 4 oder § 36 Absatz 1 Nummer 4 beschäftigt oder tätig werden darf, nicht vorgelegt wird oder wenn Zweifel an der Echtheit oder inhaltlichen Richtigkeit des vorgelegten Nachweises bestehen, hat die Leitung der jeweiligen Einrichtung unverzüglich das Gesundheitsamt, in dessen Bezirk sich die Einrichtung befindet, darüber zu benachrichtigen und dem Gesundheitsamt personenbezogene Angaben zu übermitteln. Die oberste Landesgesundheitsbehörde oder die von ihr bestimmte Stelle kann bestimmen, dass
+
+1. der Nachweis nach Satz 1 nicht der Leitung der jeweiligen Einrichtung, sondern dem Gesundheitsamt oder einer anderen staatlichen Stelle gegenüber zu erbringen ist,
+
+2. die Benachrichtigung nach Satz 2 nicht durch die Leitung der jeweiligen Einrichtung, sondern durch die nach Nummer 1 bestimmte Stelle zu erfolgen hat,
+
+3. die Benachrichtigung nach Satz 2 nicht gegenüber dem Gesundheitsamt, in dessen Bezirk sich die jeweilige Einrichtung befindet, sondern gegenüber einer anderen staatlichen Stelle zu erfolgen hat.
+
+Die Behörde, die für die Erteilung der Erlaubnis nach § 43 Absatz 1 des Achten Buches Sozialgesetzbuch zuständig ist, kann bestimmen, dass vor dem Beginn der Tätigkeit im Rahmen der Kindertagespflege der Nachweis nach Satz 1 ihr gegenüber zu erbringen ist; in diesen Fällen hat die Benachrichtigung nach Satz 2 durch sie zu erfolgen. Eine Benachrichtigungspflicht nach Satz 2 besteht nicht, wenn der Leitung der jeweiligen Einrichtung oder der anderen nach Satz 3 Nummer 2 oder Satz 4 bestimmten Stelle bekannt ist, dass das Gesundheitsamt oder die andere nach Satz 3 Nummer 3 bestimmte Stelle über den Fall bereits informiert ist. Eine Person, die ab der Vollendung des ersten Lebensjahres keinen Nachweis nach Satz 1 vorlegt, darf nicht in Gemeinschaftseinrichtungen nach § 33 Nummer 1 bis 3 betreut oder in Einrichtungen nach § 23 Absatz 3 Satz 1, § 33 Nummer 1 bis 4 oder § 36 Absatz 1 Nummer 4 beschäftigt werden. Eine Person, die über keinen Nachweis nach Satz 1 verfügt oder diesen nicht vorlegt, darf in Einrichtungen nach § 23 Absatz 3 Satz 1, § 33 Nummer 1 bis 4 oder § 36 Absatz 1 Nummer 4 nicht tätig werden. Die oberste Landesgesundheitsbehörde oder die von ihr bestimmte Stelle kann allgemeine Ausnahmen von den Sätzen 6 und 7 zulassen, wenn das Paul-Ehrlich-Institut auf seiner Internetseite einen Lieferengpass zu allen Impfstoffen mit einer Masernkomponente, die für das Inverkehrbringen in Deutschland zugelassen oder genehmigt sind, bekannt gemacht hat; parallel importierte und parallel vertriebene Impfstoffe mit einer Masernkomponente bleiben unberücksichtigt. Eine Person, die einer gesetzlichen Schulpflicht unterliegt, darf in Abweichung von Satz 6 in Gemeinschaftseinrichtungen nach § 33 Nummer 3 betreut werden.
 
 (9a) Sofern sich ergibt, dass ein Impfschutz gegen Masern erst zu einem späteren Zeitpunkt möglich ist oder vervollständigt werden kann oder ein Nachweis nach Absatz 9 Satz 1 Nummer 2 seine Gültigkeit auf Grund Zeitablaufs verliert, haben Personen, die in Gemeinschaftseinrichtungen nach § 33 Nummer 1 bis 3 betreut werden oder in Einrichtungen nach § 23 Absatz 3 Satz 1, § 33 Nummer 1 bis 4 oder § 36 Absatz 1 Nummer 4 tätig sind, der Leitung der jeweiligen Einrichtung einen Nachweis nach Absatz 9 Satz 1 innerhalb eines Monats, nachdem es ihnen möglich war, einen Impfschutz gegen Masern zu erlangen oder zu vervollständigen, oder innerhalb eines Monats nach Ablauf der Gültigkeit des bisherigen Nachweises nach Absatz 9 Satz 1 Nummer 2 vorzulegen. Wenn der Nachweis nach Satz 1 nicht innerhalb dieses Monats vorgelegt wird oder wenn Zweifel an der Echtheit oder inhaltlichen Richtigkeit des vorgelegten Nachweises bestehen, hat die Leitung der jeweiligen Einrichtung unverzüglich das Gesundheitsamt, in dessen Bezirk sich die jeweilige Einrichtung befindet, darüber zu benachrichtigen und dem Gesundheitsamt personenbezogene Angaben zu übermitteln. Absatz 9 Satz 3 gilt entsprechend.
 
@@ -810,13 +1375,21 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 
 2. wenn sie am 1. März 2020 bereits betreut wurden und noch werden oder untergebracht waren und noch sind, bis zum Ablauf des 31. Juli 2022.
 
+Wenn der Nachweis nach Absatz 9 Satz 1 in den Fällen des Satzes 1 Nummer 1 nicht innerhalb von vier weiteren Wochen oder in den Fällen von Satz 1 Nummer 2 nicht bis zum Ablauf des 31. Juli 2022 vorgelegt wird oder wenn Zweifel an der Echtheit oder inhaltlichen Richtigkeit des vorgelegten Nachweises bestehen, hat die Leitung der jeweiligen Einrichtung unverzüglich das Gesundheitsamt, in dessen Bezirk sich die Einrichtung befindet, darüber zu benachrichtigen und dem Gesundheitsamt personenbezogene Angaben zu übermitteln. Absatz 9 Satz 3 findet entsprechende Anwendung.
+
 (12) Folgende Personen haben dem Gesundheitsamt, in dessen Bezirk sich die jeweilige Einrichtung befindet, auf Anforderung einen Nachweis nach Absatz 9 Satz 1 vorzulegen:
 
 1. Personen, die in Gemeinschaftseinrichtungen nach § 33 Nummer 1 bis 3 betreut werden,
 
-2. Personen, die bereits acht Wochen a)in Gemeinschaftseinrichtungen nach § 33 Nummer 4 betreut werden oderb)in Einrichtungen nach § 36 Absatz 1 Nummer 4 untergebracht sind und in Gemeinschaftseinrichtungen nach § 33 Nummer 4 betreut werden oder in Einrichtungen nach § 36 Absatz 1 Nummer 4 untergebracht sind und
+2. Personen, die bereits acht Wochen
+
+a) in Gemeinschaftseinrichtungen nach § 33 Nummer 4 betreut werden oder
+
+b) in Einrichtungen nach § 36 Absatz 1 Nummer 4 untergebracht sind und
 
 3. Personen, die in Einrichtungen nach § 23 Absatz 3 Satz 1, § 33 Nummer 1 bis 4 oder § 36 Absatz 1 Nummer 4 tätig sind.
+
+Bestehen Zweifel an der Echtheit oder inhaltlichen Richtigkeit des vorgelegten Nachweises, so kann das Gesundheitsamt eine ärztliche Untersuchung dazu anordnen, ob die betroffene Person auf Grund einer medizinischen Kontraindikation nicht gegen Masern geimpft werden kann; Personen, die über die Echtheit oder inhaltliche Richtigkeit des vorgelegten Nachweises Auskunft geben können, sind verpflichtet, auf Verlangen des Gesundheitsamtes die erforderlichen Auskünfte insbesondere über die dem Nachweis zugrundeliegenden Tatsachen zu erteilen, Unterlagen vorzulegen und Einsicht zu gewähren; § 15a Absatz 2 Satz 2 gilt entsprechend. Wenn der Nachweis nach Absatz 9 Satz 1 nicht innerhalb einer angemessenen Frist vorgelegt wird, kann das Gesundheitsamt die zur Vorlage des Nachweises verpflichtete Person zu einer Beratung laden und hat diese zu einer Vervollständigung des Impfschutzes gegen Masern aufzufordern. Das Gesundheitsamt kann einer Person, die trotz der Anforderung nach Satz 1 keinen Nachweis innerhalb einer angemessenen Frist vorlegt oder der Anordnung einer ärztlichen Untersuchung nach Satz 2 nicht Folge leistet, untersagen, dass sie die dem Betrieb einer in Absatz 8 Satz 1 genannten Einrichtung dienenden Räume betritt oder in einer solchen Einrichtung tätig wird. Einer Person, die einer gesetzlichen Schulpflicht unterliegt, kann in Abweichung von Satz 4 nicht untersagt werden, die dem Betrieb einer Einrichtung nach § 33 Nummer 3 dienenden Räume zu betreten. Einer Person, die einer Unterbringungspflicht unterliegt, kann in Abweichung von Satz 4 nicht untersagt werden, die dem Betrieb einer Gemeinschaftseinrichtung nach § 33 Nummer 4 oder einer Einrichtung nach § 36 Absatz 1 Nummer 4 dienenden Räume zu betreten. Widerspruch und Anfechtungsklage gegen eine vom Gesundheitsamt nach Satz 1 oder Satz 2 erlassene Anordnung oder ein von ihm nach Satz 4 erteiltes Verbot haben keine aufschiebende Wirkung. Sobald ein Nachweis nach Absatz 9 Satz 1 vorgelegt wird, ist die Maßnahme nach Satz 4 aufzuheben und das Verwaltungszwangsverfahren mit sofortiger Wirkung einzustellen.
 
 (13) Wenn eine nach den Absätzen 9 bis 12 verpflichtete Person minderjährig ist, so hat derjenige für die Einhaltung der diese Person nach den Absätzen 9 bis 12 treffenden Verpflichtungen zu sorgen, dem die Sorge für diese Person zusteht. Die gleiche Verpflichtung trifft den Betreuer einer von Verpflichtungen nach den Absätzen 9 bis 12 betroffenen Person, soweit die Erfüllung dieser Verpflichtungen zu seinem Aufgabenkreis gehört.
 
@@ -828,23 +1401,53 @@ Die Information und Aufklärung der Allgemeinheit über die Gefahren übertragba
 
 ### § 20b — (weggefallen)
 
-### § 20c — Durchführung von Grippeschutzimpfungen und Schutzimpfungen gegen das Coronavirus SARS-CoV-2 durch Apotheker
+### § 20c — Durchführung von Schutzimpfungen durch Apotheker
 
-(1) Abweichend von § 20 Absatz 4 Satz 1 sind Apotheker zur Durchführung von Grippeschutzimpfungen bei Personen, die das 18. Lebensjahr vollendet haben, und zur Durchführung von Schutzimpfungen gegen das Coronavirus SARS-CoV-2 bei Personen, die das zwölfte Lebensjahr vollendet haben, berechtigt, wenn
+(1) Abweichend von § 20 Absatz 4 Satz 1 sind Apotheker zur Durchführung von Schutzimpfungen mit Impfstoffen, die keine Lebendimpfstoffe sind, berechtigt, wenn sie
 
-1. sie hierfür ärztlich geschult wurden und ihnen die erfolgreiche Teilnahme an der Schulung bestätigt wurde und
+1. hierfür ärztlich geschult wurden und ihnen die erfolgreiche Teilnahme an der Schulung bestätigt wurde,
 
-2. sie die Schutzimpfungen für eine öffentliche Apotheke, zu deren Personal sie gehören, durchführen.
+2. die Schutzimpfungen für eine öffentliche Apotheke, zu deren Personal sie gehören, durchführen und
+
+3. die Schutzimpfungen bei einer Person durchführen, die das 18. Lebensjahr vollendet hat.
+
+Abweichend von Satz 1 Nummer 1 sind Apotheker, die eine in Satz 1 Nummer 1, Satz 2 oder 3 jeweils in der bis zum 1. Juli 2026 geltenden Fassung genannte ärztliche Schulung erfolgreich absolviert haben, berechtigt,
+
+1. Grippeschutzimpfungen und Schutzimpfungen gegen das Coronavirus SARS-CoV-2 ohne weitere Schulung durchzuführen und
+
+2. weitere Schutzimpfungen mit Impfstoffen durchzuführen, die keine Lebendimpfstoffe sind, wenn sie an einer Ergänzungsschulung erfolgreich teilgenommen haben, die Informationen vermittelt zur Durchführung der weiteren Schutzimpfungen mit Impfstoffen, die keine Lebendimpfstoffe sind.
 
 (2) Die ärztliche Schulung nach Absatz 1 Satz 1 Nummer 1 hat insbesondere die Vermittlung der folgenden Kenntnisse, Fähigkeiten und Fertigkeiten zu umfassen:
 
-1. Kenntnisse, Fähigkeiten und Fertigkeiten zur Durchführung von Grippeschutzimpfungen und Schutzimpfungen gegen das Coronavirus SARS-CoV-2, insbesondere zur a)Aufklärung,b)Erhebung der Anamnese einschließlich der Impfanamnese und der Feststellung der aktuellen Befindlichkeit zum Ausschluss akuter Erkrankungen oder Allergien,c)weiteren Impfberatung undd)Einholung der Einwilligung der zu impfenden Person, Aufklärung, Erhebung der Anamnese einschließlich der Impfanamnese und der Feststellung der aktuellen Befindlichkeit zum Ausschluss akuter Erkrankungen oder Allergien, weiteren Impfberatung und Einholung der Einwilligung der zu impfenden Person,
+1. Kenntnisse, Fähigkeiten und Fertigkeiten zur Durchführung der in Absatz 1 Satz 1 genannten Schutzimpfungen, insbesondere zur
 
-2. Kenntnis von Kontraindikationen sowie Fähigkeiten und Fertigkeiten zu deren Beachtung und
+a) Aufklärung,
+
+b) Erhebung der Anamnese einschließlich der Impfanamnese und der Feststellung der aktuellen Befindlichkeit zum Ausschluss akuter Erkrankungen oder Allergien,
+
+c) weiteren Impfberatung und
+
+d) Einholung der Einwilligung der zu impfenden Person,
+
+2. Kenntnis von Kontraindikationen in Bezug auf die jeweilige Schutzimpfung sowie Fähigkeiten und Fertigkeiten zu deren Beachtung und
 
 3. Kenntnis von Notfallmaßnahmen bei eventuellen akuten Impfreaktionen sowie Fähigkeiten und Fertigkeiten zur Durchführung dieser Notfallmaßnahmen.
 
-(3) Die Bundesapothekerkammer entwickelt bis zum 1. Februar 2023 in Zusammenarbeit mit der Bundesärztekammer auf Basis von bereits bestehenden Mustercurricula nach diesem Absatz und nach § 20b Absatz 3 Nummer 1 jeweils in der bis zum 31. Dezember 2022 geltenden Fassung ein Mustercurriculum für die ärztliche Schulung der Apotheker nach Absatz 1 Satz 1 Nummer 1.
+(3) Die Bundesapothekerkammer entwickelt bis zum 2. September 2026 in Zusammenarbeit mit der Bundesärztekammer
+
+1. ein Mustercurriculum für die in Absatz 1 Satz 1 Nummer 1 genannte ärztliche Schulung der Apotheker und
+
+2. ein Mustercurriculum für die in Absatz 1 Satz 2 Nummer 2 genannte Ergänzungsschulung.
+
+Die in Absatz 1 Satz 1 Nummer 1 und Satz 2 Nummer 2 genannten Schulungen können, soweit möglich, in digitaler Form abgehalten werden.
+
+(4) Apotheker, die nach Absatz 1 zur Durchführung von Schutzimpfungen berechtigt sind, dürfen die Verabreichung des Impfstoffs an Personen, die sich in der praktischen Ausbildung zum Apotheker befinden, an pharmazeutisch-technische Assistenten und an Pharmazieingenieure delegieren, sofern sie diese Personen dabei beaufsichtigen und diese Personen zur Verabreichung des Impfstoffs ärztlich geschult wurden und ihnen die erfolgreiche Teilnahme an der Schulung bestätigt wurde. Die Aufklärung, die Anamnese, die Einholung der Einwilligung der zu impfenden Person und die Impfdokumentation nach § 22 dürfen Apotheker nicht an die in Satz 1 genannten Personen delegieren. Die ärztliche Schulung nach Satz 1 hat insbesondere die Vermittlung der folgenden Inhalte zu umfassen:
+
+1. Kenntnisse, Fähigkeiten und Fertigkeiten zur Verabreichung der in Absatz 1 Satz 1 genannten Impfstoffe und
+
+2. Kenntnis von Notfallmaßnahmen bei eventuellen akuten Impfreaktionen sowie Fähigkeiten und Fertigkeiten zur Durchführung dieser Notfallmaßnahmen.
+
+Die Bundesapothekerkammer entwickelt bis zum 2. November 2026 in Zusammenarbeit mit der Bundesärztekammer ein Mustercurriculum für die ärztliche Schulung.
 
 ### § 21 — Impfstoffe
 
@@ -865,6 +1468,8 @@ Bei einer auf Grund dieses Gesetzes angeordneten oder einer von der obersten Lan
 4. Name der geimpften Person, deren Geburtsdatum und Name und Anschrift der für die Durchführung der Schutzimpfung verantwortlichen Person sowie
 
 5. Bestätigung in Schriftform oder in elektronischer Form mit einer qualifizierten elektronischen Signatur oder einem qualifizierten elektronischen Siegel durch die für die Durchführung der Schutzimpfung verantwortliche Person.
+
+Das Bundesministerium für Gesundheit wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates festzulegen, dass abweichend von Satz 1 Nummer 5 die Bestätigung in elektronischer Form auch mit einem fortgeschrittenen elektronischen Siegel erfolgen kann, wenn das Siegel der zur Durchführung der Schutzimpfung verantwortlichen Person eindeutig zugeordnet werden kann. Bei Nachtragungen in einen Impfausweis kann jeder Arzt oder Apotheker die Bestätigung nach Satz 1 Nummer 5 vornehmen oder hat das zuständige Gesundheitsamt die Bestätigung nach Satz 1 Nummer 5 vorzunehmen, wenn dem Arzt, dem Apotheker oder dem Gesundheitsamt eine frühere Impfdokumentation über die nachzutragende Schutzimpfung vorgelegt wird.
 
 (3) In der Impfdokumentation ist hinzuweisen auf
 
@@ -906,11 +1511,35 @@ Bei einer auf Grund dieses Gesetzes angeordneten oder einer von der obersten Lan
 
 (1) Ein Impfnachweis ist ein Nachweis hinsichtlich des Vorliegens eines vollständigen Impfschutzes gegen das Coronavirus SARS-CoV-2 in deutscher, englischer, französischer, italienischer oder spanischer Sprache in verkörperter oder digitaler Form. Ein vollständiger Impfschutz gegen das Coronavirus SARS-CoV-2 liegt vor, wenn
 
-1. die zugrundeliegenden Einzelimpfungen mit einem oder verschiedenen Impfstoffen erfolgt sind, diea)von der Europäischen Union zugelassen sind oderb)im Ausland zugelassen sind und die von ihrer Formulierung her identisch mit einem in der Europäischen Union zugelassenen Impfstoff sind oderc)von der Weltgesundheitsorganisation im Rahmen des Emergency Use Listing anerkannt wurden und mindestens eine Einzelimpfung mit einem mRNA-Impfstoff erfolgt ist, der die Voraussetzungen nach Buchstabe a oder Buchstabe b erfüllt, von der Europäischen Union zugelassen sind oder im Ausland zugelassen sind und die von ihrer Formulierung her identisch mit einem in der Europäischen Union zugelassenen Impfstoff sind oder von der Weltgesundheitsorganisation im Rahmen des Emergency Use Listing anerkannt wurden und mindestens eine Einzelimpfung mit einem mRNA-Impfstoff erfolgt ist, der die Voraussetzungen nach Buchstabe a oder Buchstabe b erfüllt,
+1. die zugrundeliegenden Einzelimpfungen mit einem oder verschiedenen Impfstoffen erfolgt sind, die
+
+a) von der Europäischen Union zugelassen sind oder
+
+b) im Ausland zugelassen sind und die von ihrer Formulierung her identisch mit einem in der Europäischen Union zugelassenen Impfstoff sind oder
+
+c) von der Weltgesundheitsorganisation im Rahmen des Emergency Use Listing anerkannt wurden und mindestens eine Einzelimpfung mit einem mRNA-Impfstoff erfolgt ist, der die Voraussetzungen nach Buchstabe a oder Buchstabe b erfüllt,
 
 2. insgesamt drei Einzelimpfungen erfolgt sind und
 
 3. die letzte Einzelimpfung mindestens drei Monate nach der zweiten Einzelimpfung erfolgt ist.
+
+Abweichend von Satz 2 Nummer 2 liegt ein vollständiger Impfschutz bis zum 30. September 2022 auch bei zwei Einzelimpfungen vor und ab dem 1. Oktober 2022 bei zwei Einzelimpfungen nur vor, wenn
+
+1. die betroffene Person einen bei ihr durchgeführten spezifischen positiven Antikörpertest in deutscher, englischer, französischer, italienischer oder spanischer Sprache in verkörperter oder digitaler Form nachweisen kann und dieser Antikörpertest zu einer Zeit erfolgt ist, zu der die betroffene Person noch keine Einzelimpfung gegen das Coronavirus SARS-CoV-2 erhalten hatte,
+
+2. die betroffene Person mit dem Coronavirus SARS-CoV-2 infiziert gewesen ist, sie diese Infektion mit einem Testnachweis über einen direkten Erregernachweis nachweisen kann und die dem Testnachweis zugrundeliegende Testung
+
+a) auf einer Labordiagnostik mittels Nukleinsäurenachweis (PCR oder weitere Methoden der Nukleinsäureamplifikationstechnik) beruht sowie
+
+b) zu einer Zeit erfolgt ist, zu der die betroffene Person noch nicht die zweite Impfdosis gegen das Coronavirus SARS-CoV-2 erhalten hat, oder
+
+3. die betroffene Person sich nach Erhalt der zweiten Impfdosis mit dem Coronavirus SARS-CoV-2 infiziert hat, sie diese Infektion mit einem Testnachweis über einen direkten Erregernachweis nachweisen kann und die dem Testnachweis zugrundeliegende Testung
+
+a) auf einer Labordiagnostik mittels Nukleinsäurenachweis (PCR oder weitere Methoden der Nukleinsäureamplifikationstechnik) beruht sowie
+
+b) seit dem Tag der Durchführung der dem Testnachweis zugrundeliegenden Testung 28 Tage vergangen sind.
+
+Abweichend von Satz 3 liegt in den in Satz 3 Nummer 1 bis 3 genannten Fällen ein vollständiger Impfschutz bis zum 30. September 2022 auch bei einer Einzelimpfung vor; an die Stelle der zweiten Einzelimpfung tritt die erste Einzelimpfung.
 
 (2) Ein Genesenennachweis ist ein Nachweis hinsichtlich des Vorliegens eines durch vorherige Infektion erworbenen Immunschutzes gegen das Coronavirus SARS-CoV-2 in deutscher, englischer, französischer, italienischer oder spanischer Sprache in verkörperter oder digitaler Form, wenn
 
@@ -928,11 +1557,29 @@ Bei einer auf Grund dieses Gesetzes angeordneten oder einer von der obersten Lan
 
 (4) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates nach dem aktuellen Stand der Wissenschaft und Forschung von den Absätzen 1 bis 3 abweichende Anforderungen an einen Impf-, einen Genesenen- und einen Testnachweis zu regeln. In der Rechtsverordnung darf die Bundesregierung
 
-1. hinsichtlich des Impfnachweises abweichend von Absatz 1 regeln:a)die Intervallzeiten,aa)die nach jeder Einzelimpfung für einen vollständigen Impfschutz abgewartet werden müssen undbb)die höchstens zwischen den Einzelimpfungen liegen dürfen,b)die Zahl und mögliche Kombination der Einzelimpfungen für einen vollständigen Impfschutz undc)Impfstoffe, deren Verwendung für einen Impfnachweis im Sinne des Absatzes 1 anerkannt wird, die Intervallzeiten,aa)die nach jeder Einzelimpfung für einen vollständigen Impfschutz abgewartet werden müssen undbb)die höchstens zwischen den Einzelimpfungen liegen dürfen, die nach jeder Einzelimpfung für einen vollständigen Impfschutz abgewartet werden müssen und die höchstens zwischen den Einzelimpfungen liegen dürfen, die Zahl und mögliche Kombination der Einzelimpfungen für einen vollständigen Impfschutz und Impfstoffe, deren Verwendung für einen Impfnachweis im Sinne des Absatzes 1 anerkannt wird,
+1. hinsichtlich des Impfnachweises abweichend von Absatz 1 regeln:
 
-2. hinsichtlich des Genesenennachweises abweichend von Absatz 2 regeln:a)Nachweismöglichkeiten, mit denen die vorherige Infektion nachgewiesen werden kann,b)die Zeit, die nach der Testung zum Nachweis der vorherigen Infektion vergangen sein muss,c)die Zeit, die die Testung zum Nachweis der vorherigen Infektion höchstens zurückliegen darf, Nachweismöglichkeiten, mit denen die vorherige Infektion nachgewiesen werden kann, die Zeit, die nach der Testung zum Nachweis der vorherigen Infektion vergangen sein muss, die Zeit, die die Testung zum Nachweis der vorherigen Infektion höchstens zurückliegen darf,
+a) die Intervallzeiten,
+
+aa) die nach jeder Einzelimpfung für einen vollständigen Impfschutz abgewartet werden müssen und
+
+bb) die höchstens zwischen den Einzelimpfungen liegen dürfen,
+
+b) die Zahl und mögliche Kombination der Einzelimpfungen für einen vollständigen Impfschutz und
+
+c) Impfstoffe, deren Verwendung für einen Impfnachweis im Sinne des Absatzes 1 anerkannt wird,
+
+2. hinsichtlich des Genesenennachweises abweichend von Absatz 2 regeln:
+
+a) Nachweismöglichkeiten, mit denen die vorherige Infektion nachgewiesen werden kann,
+
+b) die Zeit, die nach der Testung zum Nachweis der vorherigen Infektion vergangen sein muss,
+
+c) die Zeit, die die Testung zum Nachweis der vorherigen Infektion höchstens zurückliegen darf,
 
 3. hinsichtlich des Testnachweises abweichend von Absatz 3 Nachweismöglichkeiten regeln, mit denen die mögliche Infektion nachgewiesen werden kann.
+
+In der Rechtsverordnung sind angemessene Übergangsfristen für die Anwendung der von den Absätzen 1 bis 3 abweichenden Anforderungen an einen Impf-, einen Genesenen- oder einen Testnachweis vorzusehen.
 
 (5) Zusätzlich zu der Impfdokumentation ist auf Wunsch der geimpften Person die Durchführung einer Schutzimpfung gegen das Coronavirus SARS-CoV-2 in einem digitalen Zertifikat (COVID-19-Impfzertifikat) durch folgende Personen zu bescheinigen:
 
@@ -940,11 +1587,23 @@ Bei einer auf Grund dieses Gesetzes angeordneten oder einer von der obersten Lan
 
 2. nachträglich von jedem Arzt oder Apotheker.
 
+Die Verpflichtung nach Satz 1 Nummer 2 besteht nur, wenn dem Arzt oder Apotheker eine Impfdokumentation über eine Schutzimpfung gegen das Coronavirus SARS-CoV-2 vorgelegt wird und er sich zum Nachtrag unter Verwendung geeigneter Maßnahmen zur Vermeidung der Ausstellung eines unrichtigen COVID-19-Impfzertifikats, insbesondere, um die Identität der geimpften Person und die Authentizität der Impfdokumentation nachzuprüfen, bereit erklärt hat. Zur Erstellung des COVID-19-Impfzertifikats übermittelt die zur Bescheinigung der Schutzimpfung gegen das Coronavirus SARSCoV-2 verpflichtete Person die in § 22 Absatz 2 Satz 1 und Absatz 4 genannten personenbezogenen Daten an das Robert Koch-Institut, das das COVID-19-Impfzertifikat technisch generiert. Das Robert Koch-Institut ist befugt, die zur Erstellung und Bescheinigung des COVID-19-Impfzertifikats erforderlichen personenbezogenen Daten zu verarbeiten.
+
 (6) Die Durchführung oder Überwachung einer Testung in Bezug auf einen positiven Erregernachweis des Coronavirus SARS-CoV-2 ist auf Wunsch der betroffenen Person in einem digitalen Zertifikat (COVID-19-Genesenenzertifikat) zu bescheinigen:
 
 1. durch die zur Durchführung oder Überwachung der Testung berechtigte Person oder
 
 2. nachträglich von jedem Arzt oder Apotheker.
+
+Die Verpflichtung nach Satz 1 Nummer 2 besteht nur, wenn dem Arzt oder Apotheker eine Testdokumentation in Bezug auf einen positiven Erregernachweis des Coronavirus SARS-CoV-2 vorgelegt wird und er sich zum Nachtrag unter Verwendung geeigneter Maßnahmen zur Vermeidung der Ausstellung eines unrichtigen COVID-19-Genesenenzertifikats, insbesondere, um die Identität der getesteten Person und die Authentizität der Testdokumentation nachzuprüfen, bereit erklärt hat. Zur Erstellung des COVID-19-Genesenenzertifikats übermittelt die zur Bescheinigung der Testung in Bezug auf einen positiven Erregernachweis des Coronavirus SARS-CoV-2 verpflichtete Person folgende Daten an das Robert Koch-Institut, das das COVID-19-Genesenenzertifikat technisch generiert:
+
+1. den Namen der getesteten Person, ihr Geburtsdatum,
+
+2. das Datum der Testung und
+
+3. Angaben zur Testung, einschließlich der Art der Testung, und zum Aussteller.
+
+Absatz 5 Satz 4 gilt entsprechend.
 
 (7) Die Durchführung oder Überwachung einer Testung in Bezug auf einen negativen Erregernachweis des Coronavirus SARS-CoV-2 ist auf Wunsch der getesteten Person durch die zur Durchführung oder Überwachung der Testung berechtigte Person in einem digitalen Zertifikat (COVID-19-Testzertifikat) zu bescheinigen. Zur Erstellung des COVID-19-Testzertifikats übermittelt die zur Bescheinigung verpflichtete Person folgende Daten an das Robert Koch-Institut, das das COVID-19-Testzertifikat technisch generiert:
 
@@ -953,6 +1612,8 @@ Bei einer auf Grund dieses Gesetzes angeordneten oder einer von der obersten Lan
 2. das Datum der Testung und
 
 3. Angaben zur Testung, einschließlich der Art der Testung, und zum Aussteller.
+
+Absatz 5 Satz 4 gilt entsprechend.
 
 (8) Zur Sperrung von entgegen Absatz 5 Satz 1, Absatz 6 Satz 1 oder Absatz 7 Satz 1 nicht richtig bescheinigten COVID-19-Impfzertifikaten, COVID-19-Genesenenzertifikaten oder COVID-19-Testzertifikaten übermitteln die Bundespolizei und die zur Gefahrenabwehr zuständigen Behörden der Länder dem Robert Koch-Institut auf das Zertifikat bezogene Daten sowie unmittelbar im Zertifikat enthaltene Daten. Angaben zu Namen, Geburtsdaten oder der eindeutigen Zertifikatkennung gemäß Nummer 1 Buchstabe a, b und k, Nummer 2 Buchstabe a, b und l und Nummer 3 Buchstabe a, b und i des Anhangs zur Verordnung (EU) 2021/953 des Europäischen Parlaments und des Rates vom 14. Juni 2021 über einen Rahmen für die Ausstellung, Überprüfung und Anerkennung interoperabler Zertifikate zur Bescheinigung von COVID-19-Impfungen und -Tests sowie der Genesung von einer COVID-19-Infektion (digitales COVID-Zertifikat der EU) mit der Zielsetzung der Erleichterung der Freizügigkeit während der COVID-19-Pandemie (ABl. L 211 vom 15.6.2021, S. 1), die zuletzt durch die Verordnung (EU) 2022/256 (ABl. L 42 vom 23.2.2022, S. 4) geändert worden ist, werden nicht übermittelt. Das Robert Koch-Institut führt die Sperrung durch Aufnahme des jeweiligen Zertifikats in eine Zertifikatssperrliste aus. Das Robert Koch-Institut ist befugt, die für die Durchführung der Sperrung eines Zertifikats erforderlichen personenbezogenen Daten zu verarbeiten.
 
@@ -990,6 +1651,8 @@ Bei einer auf Grund dieses Gesetzes angeordneten oder einer von der obersten Lan
 
 11. Rettungsdienste und Einrichtungen des Zivil- und Katastrophenschutzes.
 
+Die Einhaltung des Standes der medizinischen Wissenschaft auf diesem Gebiet wird vermutet, wenn jeweils die veröffentlichten Empfehlungen der Kommission für Krankenhaushygiene und Infektionsprävention beim Robert Koch-Institut und der Kommission Antiinfektiva, Resistenz und Therapie beim Robert Koch-Institut beachtet worden sind.
+
 (4) Die Leiter von Einrichtungen nach Absatz 3 Satz 1 Nummer 1 bis 3 haben sicherzustellen, dass die nach Absatz 4a festgelegten nosokomialen Infektionen und das Auftreten von Krankheitserregern mit speziellen Resistenzen und Multiresistenzen fortlaufend in einer gesonderten Niederschrift aufgezeichnet, bewertet und sachgerechte Schlussfolgerungen hinsichtlich erforderlicher Präventionsmaßnahmen gezogen werden und dass die erforderlichen Präventionsmaßnahmen dem Personal mitgeteilt und umgesetzt werden. Darüber hinaus haben die Leiter sicherzustellen, dass die nach Absatz 4a festgelegten Daten zu Art und Umfang des Antibiotika-Verbrauchs fortlaufend in zusammengefasster Form aufgezeichnet, unter Berücksichtigung der lokalen Resistenzsituation bewertet und sachgerechte Schlussfolgerungen hinsichtlich des Einsatzes von Antibiotika gezogen werden und dass die erforderlichen Anpassungen des Antibiotikaeinsatzes dem Personal mitgeteilt und umgesetzt werden. Die Aufzeichnungen nach den Sätzen 1 und 2 sind zehn Jahre nach deren Anfertigung aufzubewahren. Dem zuständigen Gesundheitsamt ist auf Verlangen Einsicht in die Aufzeichnungen, Bewertungen und Schlussfolgerungen zu gewähren.
 
 (4a) Das Robert Koch-Institut hat entsprechend den jeweiligen epidemiologischen Erkenntnissen die nach Absatz 4 zu erfassenden nosokomialen Infektionen und Krankheitserreger mit speziellen Resistenzen und Multiresistenzen sowie Daten zu Art und Umfang des Antibiotikaverbrauchs festzulegen. Die Festlegungen hat es in einer Liste im Bundesgesundheitsblatt zu veröffentlichen. Die Liste ist an den aktuellen Stand anzupassen.
@@ -1011,6 +1674,8 @@ Bei einer auf Grund dieses Gesetzes angeordneten oder einer von der obersten Lan
 7. Behandlungs- oder Versorgungseinrichtungen, die mit einer der in den Nummern 1 bis 6 genannten Einrichtungen vergleichbar sind,
 
 8. Rettungsdienste und Einrichtungen des Zivil- und Katastrophenschutzes.
+
+Die Landesregierungen können durch Rechtsverordnung vorsehen, dass Leiter von Zahnarztpraxen sowie Leiter von Arztpraxen und Praxen sonstiger humanmedizinischer Heilberufe, in denen invasive Eingriffe vorgenommen werden, sicherzustellen haben, dass innerbetriebliche Verfahrensweisen zur Infektionshygiene in Hygieneplänen festgelegt sind. Die Landesregierungen können die Ermächtigung durch Rechtsverordnung auf andere Stellen übertragen.
 
 (6) Einrichtungen nach Absatz 5 Satz 1 unterliegen der infektionshygienischen Überwachung durch das Gesundheitsamt. Einrichtungen nach Absatz 5 Satz 2 können durch das Gesundheitsamt infektionshygienisch überwacht werden.
 
@@ -1040,6 +1705,8 @@ Bei einer auf Grund dieses Gesetzes angeordneten oder einer von der obersten Lan
 
 10. die Information von aufnehmenden Einrichtungen und niedergelassenen Ärzten bei der Verlegung, Überweisung oder Entlassung von Patienten über Maßnahmen, die zur Verhütung und Bekämpfung von nosokomialen Infektionen und von Krankheitserregern mit Resistenzen erforderlich sind.
 
+Für Rettungsdienste können die Landesregierungen erforderliche Maßnahmen nach den Sätzen 1 und 2 regeln. Die Landesregierungen können die Ermächtigung durch Rechtsverordnung auf andere Stellen übertragen.
+
 ### § 23a — Personenbezogene Daten über den Impf- und Serostatus von Beschäftigten
 
 Soweit es zur Erfüllung von Verpflichtungen aus § 23 Absatz 3 in Bezug auf übertragbare Krankheiten erforderlich ist, darf der Arbeitgeber personenbezogene Daten eines Beschäftigten über dessen Impf- und Serostatus verarbeiten, um über die Begründung eines Beschäftigungsverhältnisses oder über die Art und Weise einer Beschäftigung zu entscheiden. Dies gilt nicht in Bezug auf übertragbare Krankheiten, die im Rahmen einer leitliniengerechten Behandlung nach dem Stand der medizinischen Wissenschaft nicht mehr übertragen werden können. § 22 Absatz 2 des Bundesdatenschutzgesetzes gilt entsprechend. Die Bestimmungen des allgemeinen Datenschutzrechts bleiben unberührt.
@@ -1048,11 +1715,19 @@ Soweit es zur Erfüllung von Verpflichtungen aus § 23 Absatz 3 in Bezug auf üb
 
 ### § 24 — Feststellung und Heilbehandlung übertragbarer Krankheiten, Verordnungsermächtigung
 
-Die Feststellung oder die Heilbehandlung einer in § 6 Absatz 1 Satz 1 Nummer 1, 2 und 5 oder in § 34 Absatz 1 Satz 1 genannten Krankheit oder einer Infektion mit einem in § 7 genannten Krankheitserreger oder einer sonstigen sexuell übertragbaren Krankheit darf nur durch einen Arzt erfolgen. Abweichend von Satz 1 ist Personen unabhängig von ihrer beruflichen Qualifikation die Anwendung von In-vitro-Diagnostika, die für patientennahe Schnelltests bei Testung auf HIV, das Hepatitis-C-Virus, das Severe-Acute-Respiratory-Syndrome-Coronavirus-2 (SARS-CoV-2) und Treponema pallidum verwendet werden, gestattet. Das Bundesministerium für Gesundheit wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates festzulegen, dass
+(1) Die Feststellung oder die Heilbehandlung einer in § 6 Absatz 1 Satz 1 Nummer 1, 2 oder 5 oder einer in § 34 Absatz 1 Satz 1 genannten Krankheit oder einer Infektion mit einem in § 7 genannten Krankheitserreger oder einer sonstigen sexuell übertragbaren Krankheit darf nur durch einen Arzt erfolgen. Abweichend von Satz 1 ist
 
-1. Satz 1 auch nicht für die Anwendung von In-vitro-Diagnostika gilt, die für patientennahe Schnelltests bei Testung auf weitere Krankheiten oder Krankheitserreger verwendet werden, sowie
+1. Apothekern und dem in einer Apotheke tätigen pharmazeutischen Personal sowie Pflegefachpersonen die Anwendung von In-vitro-Diagnostika, die für patientennahe Schnelltests bei Testung auf Adenoviren, Influenzaviren, das Norovirus, Respiratorische Synzytial Viren und das Rotavirus verwendet werden, gestattet, wenn sie die Testung für eine Apotheke oder eine zugelassene Pflegeeinrichtung im Sinne von § 72 Absatz 1 Satz 1 des Elften Buches Sozialgesetzbuch durchführen, zu deren Personal sie gehören, und
 
-2. abweichend von Satz 1 auch ein Zahnarzt oder ein Tierarzt im Rahmen einer Labordiagnostik den direkten oder indirekten Nachweis eines in § 7 genannten Krankheitserregers führen kann.
+2. Personen unabhängig von ihrer beruflichen Qualifikation die Anwendung von In-vitro-Diagnostika, die für patientennahe Schnelltests bei Testung auf HIV, das Hepatitis-C-Virus, das Severe-Acute-Respiratory-Syndrome-Coronavirus-2 (SARS-CoV-2) und Treponema pallidum verwendet werden, gestattet.
+
+(2) Das Bundesministerium für Gesundheit wird ermächtigt, soweit dies zur Verhinderung der Verbreitung von Krankheiten oder Krankheitserregern erforderlich ist, durch Rechtsverordnung mit Zustimmung des Bundesrates festzulegen, dass abweichend von Absatz 1 Satz 1
+
+1. Personen unabhängig von ihrer beruflichen Qualifikation die Anwendung von In-vitro-Diagnostika gestattet ist, die für patientennahe Schnelltests bei Testung auf die in Absatz 1 genannten Krankheiten und Krankheitserreger, auch soweit sie nicht in Absatz 1 Satz 2 Nummer 2 genannt sind, verwendet werden, und
+
+2. auch ein Zahnarzt oder ein Tierarzt im Rahmen einer Labordiagnostik den direkten oder indirekten Nachweis eines in § 7 genannten Krankheitserregers führen darf.
+
+In der Rechtsverordnung nach Satz 1 kann auch geregelt werden, dass Medizinische Technologen für Veterinärmedizin bei der Durchführung laboranalytischer Untersuchungen zum Nachweis eines in § 7 genannten Krankheitserregers die in § 5 Absatz 1 Satz 1 Nummer 1 des MT-Berufe-Gesetzes genannten Tätigkeiten ausüben dürfen und dass in diesem Fall der Vorbehalt der Ausübung dieser Tätigkeiten durch Medizinische Technologen für Laboratoriumsanalytik nicht gilt.
 
 ### § 25 — Ermittlungen
 
@@ -1066,9 +1741,13 @@ Die Feststellung oder die Heilbehandlung einer in § 6 Absatz 1 Satz 1 Nummer 1,
 
 2. das erforderliche Untersuchungsmaterial auf Verlangen bereitzustellen.
 
+Darüber hinausgehende invasive Eingriffe sowie Eingriffe, die eine Betäubung erfordern, dürfen nur mit Einwilligung des Betroffenen vorgenommen werden; § 16 Absatz 5 gilt nur entsprechend, wenn der Betroffene einwilligungsunfähig ist. Die bei den Untersuchungen erhobenen personenbezogenen Daten dürfen nur für Zwecke dieses Gesetzes verarbeitet werden.
+
 (4) Den Ärzten des Gesundheitsamtes und dessen ärztlichen Beauftragten ist vom Gewahrsamsinhaber die Untersuchung der in Absatz 1 genannten Verstorbenen zu gestatten. Die zuständige Behörde soll gegenüber dem Gewahrsamsinhaber die innere Leichenschau anordnen, wenn dies vom Gesundheitsamt für erforderlich gehalten wird.
 
 (5) Die Grundrechte der körperlichen Unversehrtheit (Artikel 2 Absatz 2 Satz 1 des Grundgesetzes), der Freiheit der Person (Artikel 2 Absatz 2 Satz 2 des Grundgesetzes) und der Unverletzlichkeit der Wohnung (Artikel 13 Absatz 1 des Grundgesetzes) werden insoweit eingeschränkt.
+
+> § 25 Abs. 1: Baden-Württemberg - Abweichung durch § 60 Abs. 4 Polizeigesetz (PolG BW) idF d. G v. 20.11.2012 GBl. BW 2012, 625 mWv 29.11.2012 (vgl. BGBl. I 2012, 2726) § 25 Abs. 1 bis 3: Bremen - Abweichung durch § 2 des Gesetzes zur Behandlungseinleitung bei Infektionen mit übertragbaren Krankheiten durch Dritte (BremBlüKDG) v. 24.3.2015 Brem. GBl. S. 118 mWv 26.3.2015 (vgl. BGBl. I 2015, 700)
 
 ### § 26 — Teilnahme des behandelnden Arztes
 
@@ -1086,11 +1765,31 @@ Der behandelnde Arzt ist berechtigt, mit Zustimmung des Patienten an den Untersu
 
 2. dass Krankheitserreger auf Lebensmittel übertragen wurden und deshalb eine Weiterverbreitung der Krankheit durch Lebensmittel zu befürchten ist.
 
+Das Gesundheitsamt stellt folgende Angaben zur Verfügung, soweit sie ihm vorliegen und die Angaben für die von der zuständigen Lebensmittelüberwachungsbehörde zu treffenden Maßnahmen erforderlich sind:
+
+1. Zahl der Kranken, Krankheitsverdächtigen, Ansteckungsverdächtigen und Ausscheider, auf Ersuchen der Lebensmittelüberwachungsbehörde auch Namen und Erreichbarkeitsdaten,
+
+2. betroffenes Lebensmittel,
+
+3. an Endverbraucher abgegebene Menge des Lebensmittels,
+
+4. Ort und Zeitraum seiner Abgabe,
+
+5. festgestellter Krankheitserreger und
+
+6. von Personen entgegen § 42 ausgeübte Tätigkeit sowie Ort der Ausübung.
+
 (3) Das Gesundheitsamt unterrichtet unverzüglich die für Maßnahmen nach § 5 des Tiergesundheitsgesetzes zuständige Behörde, wenn
 
-1. aufgrund von Tatsachen feststeht oder der Verdacht besteht, dassa)Erreger einer übertragbaren Krankheit unmittelbar oder mittelbar von Tieren auf eine betroffene Person übertragen wurden oderb)Erreger von einer betroffenen Person auf Tiere übertragen wurden, und Erreger einer übertragbaren Krankheit unmittelbar oder mittelbar von Tieren auf eine betroffene Person übertragen wurden oder Erreger von einer betroffenen Person auf Tiere übertragen wurden, und
+1. aufgrund von Tatsachen feststeht oder der Verdacht besteht, dass
+
+a) Erreger einer übertragbaren Krankheit unmittelbar oder mittelbar von Tieren auf eine betroffene Person übertragen wurden oder
+
+b) Erreger von einer betroffenen Person auf Tiere übertragen wurden, und
 
 2. es sich um Erreger einer nach einer aufgrund des Tiergesundheitsgesetzes erlassenen Rechtsverordnung mitteilungspflichtigen oder meldepflichtigen Seuche handelt.
+
+Das Gesundheitsamt übermittelt der für Maßnahmen nach § 5 des Tiergesundheitsgesetzes zuständigen Behörde Angaben zum festgestellten Erreger, zur Tierart und zum Standort der Tiere, sofern ihm die Angaben vorliegen.
 
 (4) Das Gesundheitsamt unterrichtet unverzüglich die für den Immissionsschutz zuständige Behörde, wenn im Fall einer örtlichen oder zeitlichen Häufung von Infektionen mit Legionella sp. der Verdacht besteht, dass Krankheitserreger durch Aerosole in der Außenluft auf den Menschen übertragen wurden. Das Gesundheitsamt übermittelt der für den Immissionsschutz zuständigen Behörde Angaben zu den wahrscheinlichen Orten und Zeitpunkten der Infektionen, sofern ihm die Angaben vorliegen.
 
@@ -1154,6 +1853,8 @@ Der behandelnde Arzt ist berechtigt, mit Zustimmung des Patienten an den Untersu
 
 3. Untersagung des Betretens oder des Besuchs von Einrichtungen im Sinne von Absatz 1 Nummer 16, wie zum Beispiel Alten- oder Pflegeheimen, Einrichtungen der Behindertenhilfe, Entbindungseinrichtungen oder Krankenhäusern für enge Angehörige von dort behandelten, gepflegten oder betreuten Personen.
 
+Schutzmaßnahmen nach Absatz 1 Nummer 16 dürfen nicht zur vollständigen Isolation von einzelnen Personen oder Gruppen führen; ein Mindestmaß an sozialen Kontakten muss gewährleistet bleiben.
+
 (3) Entscheidungen über Schutzmaßnahmen zur Verhinderung der Verbreitung der Coronavirus-Krankheit-2019 (COVID-19) nach Absatz 1 in Verbindung mit § 28 Absatz 1, nach § 28 Absatz 1 Satz 1 und 2 und den §§ 29 bis 32 sind insbesondere an dem Schutz von Leben und Gesundheit und der Funktionsfähigkeit des Gesundheitssystems auszurichten; dabei sind absehbare Änderungen des Infektionsgeschehens durch ansteckendere, das Gesundheitssystem stärker belastende Virusvarianten zu berücksichtigen. Zum präventiven Infektionsschutz können insbesondere die in Absatz 1 Nummer 1, 2, 3, 5 und 18 genannten Schutzmaßnahmen ergriffen werden. Weitergehende Schutzmaßnahmen sollen unter Berücksichtigung des jeweiligen regionalen und überregionalen Infektionsgeschehens mit dem Ziel getroffen werden, eine drohende Überlastung der regionalen und überregionalen stationären Versorgung zu vermeiden. Wesentlicher Maßstab für die weitergehenden Schutzmaßnahmen ist insbesondere die Anzahl der in Bezug auf die Coronavirus-Krankheit-2019 (COVID-19) in ein Krankenhaus aufgenommenen Personen je 100 000 Einwohner innerhalb von sieben Tagen. Weitere Indikatoren wie die unter infektionsepidemiologischen Aspekten differenzierte Anzahl der Neuinfektionen mit dem Coronavirus SARS-CoV-2 je 100 000 Einwohner innerhalb von sieben Tagen, die verfügbaren intensivmedizinischen Behandlungskapazitäten und die Anzahl der gegen die Coronavirus-Krankheit-2019 (COVID-19) geimpften Personen sollen bei der Bewertung des Infektionsgeschehens berücksichtigt werden. Die Landesregierungen können im Rahmen der Festlegung der Schutzmaßnahmen unter Berücksichtigung der jeweiligen stationären Versorgungskapazitäten in einer Rechtsverordnung nach § 32 Schwellenwerte für die Indikatoren nach den Sätzen 4 und 5 festsetzen; entsprechend können die Schutzmaßnahmen innerhalb eines Landes regional differenziert werden. Das Robert Koch-Institut veröffentlicht im Internet unter https://www.rki.de/covid-19-trends werktäglich nach Altersgruppen differenzierte und mindestens auf einzelne Länder und auf das Bundesgebiet bezogene Daten zu Indikatoren nach den Sätzen 4 und 5. Die Länder können die Indikatoren nach den Sätzen 4 und 5 landesweit oder regional differenziert auch statt bezogen auf 100 000 Einwohner bezogen auf das Land oder die jeweilige Region als Maßstab verwenden.
 
 (4) Im Rahmen der Kontaktdatenerhebung nach Absatz 1 Nummer 18 dürfen von den Verantwortlichen nur personenbezogene Angaben sowie Angaben zum Zeitraum und zum Ort des Aufenthaltes erhoben und verarbeitet werden, soweit dies zur Nachverfolgung von Kontaktpersonen zwingend notwendig ist. Die Verantwortlichen haben sicherzustellen, dass eine Kenntnisnahme der erfassten Daten durch Unbefugte ausgeschlossen ist. Die Daten dürfen nicht zu einem anderen Zweck als der Aushändigung auf Anforderung an die nach Landesrecht für die Erhebung der Daten zuständigen Stellen verwendet werden und sind vier Wochen nach Erhebung zu löschen. Die zuständigen Stellen nach Satz 3 sind berechtigt, die erhobenen Daten anzufordern, soweit dies zur Kontaktnachverfolgung nach § 25 Absatz 1 erforderlich ist. Die Verantwortlichen nach Satz 1 sind in diesen Fällen verpflichtet, den zuständigen Stellen nach Satz 3 die erhobenen Daten zu übermitteln. Eine Weitergabe der übermittelten Daten durch die zuständigen Stellen nach Satz 3 oder eine Weiterverwendung durch diese zu anderen Zwecken als der Kontaktnachverfolgung ist ausgeschlossen. Die den zuständigen Stellen nach Satz 3 übermittelten Daten sind von diesen unverzüglich irreversibel zu löschen, sobald die Daten für die Kontaktnachverfolgung nicht mehr benötigt werden.
@@ -1172,25 +1873,77 @@ Der behandelnde Arzt ist berechtigt, mit Zustimmung des Patienten an den Untersu
 
 2. das Kontroll- und Servicepersonal und das Fahr- und Steuerpersonal in Verkehrsmitteln des öffentlichen Personenfernverkehrs, soweit tätigkeitsbedingt physische Kontakte zu anderen Personen bestehen, sowie Fahrgäste in Verkehrsmitteln des öffentlichen Personenfernverkehrs, die das sechste, aber noch nicht das 14. Lebensjahr vollendet haben, sind verpflichtet, eine medizinische Gesichtsmaske (Mund-Nasen-Schutz) oder eine Atemschutzmaske (FFP2 oder vergleichbar) zu tragen,
 
-3. die folgenden Einrichtungen dürfen nur von Personen betreten werden, die eine Atemschutzmaske (FFP2 oder vergleichbar) tragen sowie einen Testnachweis nach § 22a Absatz 3 vorlegen: a)Krankenhäuser und Rehabilitationseinrichtungen, in denen eine den Krankenhäusern vergleichbare medizinische Versorgung erfolgt,b)voll- oder teilstationäre Einrichtungen zur Betreuung und Unterbringung älterer, behinderter oder pflegebedürftiger Menschen und vergleichbare Einrichtungen;Beschäftigte in diesen Einrichtungen müssen einen Testnachweis nach § 22a Absatz 3 abweichend von § 22a Absatz 3 mindestens dreimal pro Kalenderwoche vorlegen, Krankenhäuser und Rehabilitationseinrichtungen, in denen eine den Krankenhäusern vergleichbare medizinische Versorgung erfolgt, voll- oder teilstationäre Einrichtungen zur Betreuung und Unterbringung älterer, behinderter oder pflegebedürftiger Menschen und vergleichbare Einrichtungen;
+3. die folgenden Einrichtungen dürfen nur von Personen betreten werden, die eine Atemschutzmaske (FFP2 oder vergleichbar) tragen sowie einen Testnachweis nach § 22a Absatz 3 vorlegen:
 
-4. in folgenden Einrichtungen oder Unternehmen dürfen in der Pflege nur Personen tätig werden, die eine Atemschutzmaske (FFP2 oder vergleichbar) tragen sowie mindestens dreimal pro Kalenderwoche einen Testnachweis nach § 22a Absatz 3 vorlegen: a)ambulante Pflegedienste, die ambulante Intensivpflege in Einrichtungen, Wohngruppen oder sonstigen gemeinschaftlichen Wohnformen oder in der eigenen Häuslichkeit der pflegebedürftigen Person erbringen sowieb)ambulante Pflegedienste und Unternehmen, die vergleichbare Dienstleistungen wie voll- oder teilstationäre Einrichtungen zur Betreuung und Unterbringung älterer, behinderter oder pflegebedürftiger Menschen erbringen; Angebote zur Unterstützung im Alltag im Sinne von § 45a Absatz 1 Satz 2 des Elften Buches Sozialgesetzbuch zählen nicht zu diesen Dienstleistungen. Gleiches gilt für Personen, die diese Leistungen im Rahmen eines Persönlichen Budgets nach § 29 des Neunten Buches Sozialgesetzbuch erbringen, ambulante Pflegedienste, die ambulante Intensivpflege in Einrichtungen, Wohngruppen oder sonstigen gemeinschaftlichen Wohnformen oder in der eigenen Häuslichkeit der pflegebedürftigen Person erbringen sowie ambulante Pflegedienste und Unternehmen, die vergleichbare Dienstleistungen wie voll- oder teilstationäre Einrichtungen zur Betreuung und Unterbringung älterer, behinderter oder pflegebedürftiger Menschen erbringen; Angebote zur Unterstützung im Alltag im Sinne von § 45a Absatz 1 Satz 2 des Elften Buches Sozialgesetzbuch zählen nicht zu diesen Dienstleistungen. Gleiches gilt für Personen, die diese Leistungen im Rahmen eines Persönlichen Budgets nach § 29 des Neunten Buches Sozialgesetzbuch erbringen,
+a) Krankenhäuser und Rehabilitationseinrichtungen, in denen eine den Krankenhäusern vergleichbare medizinische Versorgung erfolgt,
 
-5. die folgenden Einrichtungen dürfen von Patienten und Besuchern nur betreten werden, wenn sie eine Atemschutzmaske (FFP2 oder vergleichbar) tragen: a)Arztpraxen, Zahnarztpraxen, psychotherapeutische Praxen,b)Praxen sonstiger humanmedizinischer Heilberufe,c)Einrichtungen für ambulantes Operieren,d)Dialyseeinrichtungen,e)Tageskliniken,f)Behandlungs- oder Versorgungseinrichtungen, die mit einer der in den Buchstaben a bis e genannten Einrichtungen vergleichbar sind,g)Einrichtungen des öffentlichen Gesundheitsdienstes, in denen medizinische Untersuchungen, Präventionsmaßnahmen oder ambulante Behandlungen durchgeführt werden,h)Rettungsdienste. Arztpraxen, Zahnarztpraxen, psychotherapeutische Praxen, Praxen sonstiger humanmedizinischer Heilberufe, Einrichtungen für ambulantes Operieren, Dialyseeinrichtungen, Tageskliniken, Behandlungs- oder Versorgungseinrichtungen, die mit einer der in den Buchstaben a bis e genannten Einrichtungen vergleichbar sind, Einrichtungen des öffentlichen Gesundheitsdienstes, in denen medizinische Untersuchungen, Präventionsmaßnahmen oder ambulante Behandlungen durchgeführt werden, Rettungsdienste.
+b) voll- oder teilstationäre Einrichtungen zur Betreuung und Unterbringung älterer, behinderter oder pflegebedürftiger Menschen und vergleichbare Einrichtungen;
+
+Beschäftigte in diesen Einrichtungen müssen einen Testnachweis nach § 22a Absatz 3 abweichend von § 22a Absatz 3 mindestens dreimal pro Kalenderwoche vorlegen,
+
+4. in folgenden Einrichtungen oder Unternehmen dürfen in der Pflege nur Personen tätig werden, die eine Atemschutzmaske (FFP2 oder vergleichbar) tragen sowie mindestens dreimal pro Kalenderwoche einen Testnachweis nach § 22a Absatz 3 vorlegen:
+
+a) ambulante Pflegedienste, die ambulante Intensivpflege in Einrichtungen, Wohngruppen oder sonstigen gemeinschaftlichen Wohnformen oder in der eigenen Häuslichkeit der pflegebedürftigen Person erbringen sowie
+
+b) ambulante Pflegedienste und Unternehmen, die vergleichbare Dienstleistungen wie voll- oder teilstationäre Einrichtungen zur Betreuung und Unterbringung älterer, behinderter oder pflegebedürftiger Menschen erbringen; Angebote zur Unterstützung im Alltag im Sinne von § 45a Absatz 1 Satz 2 des Elften Buches Sozialgesetzbuch zählen nicht zu diesen Dienstleistungen. Gleiches gilt für Personen, die diese Leistungen im Rahmen eines Persönlichen Budgets nach § 29 des Neunten Buches Sozialgesetzbuch erbringen,
+
+5. die folgenden Einrichtungen dürfen von Patienten und Besuchern nur betreten werden, wenn sie eine Atemschutzmaske (FFP2 oder vergleichbar) tragen:
+
+a) Arztpraxen, Zahnarztpraxen, psychotherapeutische Praxen,
+
+b) Praxen sonstiger humanmedizinischer Heilberufe,
+
+c) Einrichtungen für ambulantes Operieren,
+
+d) Dialyseeinrichtungen,
+
+e) Tageskliniken,
+
+f) Behandlungs- oder Versorgungseinrichtungen, die mit einer der in den Buchstaben a bis e genannten Einrichtungen vergleichbar sind,
+
+g) Einrichtungen des öffentlichen Gesundheitsdienstes, in denen medizinische Untersuchungen, Präventionsmaßnahmen oder ambulante Behandlungen durchgeführt werden,
+
+h) Rettungsdienste.
+
+Die Bundesregierung wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates anzuordnen, dass Fluggäste sowie Service- und Steuerpersonal in den Verkehrsmitteln des Luftverkehrs verpflichtet sind, eine Atemschutzmaske (FFP2 oder vergleichbar) oder eine medizinische Gesichtsmaske (Mund-Nasen-Schutz) zu tragen. Eine Atemschutzmaske (FFP2 oder vergleichbar) oder eine medizinische Gesichtsmaske (Mund-Nasen-Schutz) muss nicht getragen werden von
+
+1. Kindern, die das sechste Lebensjahr noch nicht vollendet haben,
+
+2. Personen, die ärztlich bescheinigt auf Grund einer gesundheitlichen Beeinträchtigung, einer ärztlich bescheinigten chronischen Erkrankung oder einer Behinderung keine Atemschutzmaske oder medizinische Gesichtsmaske tragen können, und
+
+3. gehörlosen und schwerhörigen Menschen und Personen, die mit ihnen kommunizieren, sowie ihren Begleitpersonen.
+
+Beförderer sind verpflichtet, die Einhaltung der Verpflichtungen nach Satz 1 Nummer 1 und 2 sowie auf Grund einer Rechtsverordnung nach Satz 2 durch stichprobenhafte Kontrollen zu überwachen; Einrichtungen und Unternehmen nach Satz 1 Nummer 3 bis 5 sind verpflichtet, die Einhaltung der Verpflichtungen nach Satz 1 Nummer 3 bis 5 durch stichprobenhafte Kontrollen zu überwachen. Personen, die die Verpflichtungen nach Satz 1 oder auf Grund einer Rechtsverordnung nach Satz 2 nicht erfüllen, können von der Beförderung oder dem Betreten der Einrichtung oder des Unternehmens ausgeschlossen werden. Die Verpflichtung zum Tragen einer Atemschutzmaske (FFP2 oder vergleichbar) nach Satz 1 Nummer 3 bis 5 gilt nicht, wenn die Erbringung oder Entgegennahme einer medizinischen oder vergleichbaren Behandlung dem Tragen einer Atemschutzmaske entgegensteht, sowie für in den Einrichtungen und Unternehmen behandelte, betreute, untergebrachte oder gepflegte Personen in den für ihren dauerhaften Aufenthalt bestimmten Räumlichkeiten. Die Verpflichtung zur Vorlage eines Testnachweises nach Satz 1 Nummer 3 und 4 gilt nicht für Personen, die in oder von den in Satz 1 Nummer 3 und 4 genannten Einrichtungen und Unternehmen behandelt, betreut, untergebracht oder gepflegt werden. Bei Personen, die in einer oder einem in Satz 1 Nummer 4 genannten Einrichtung oder Unternehmen tätig sind und die ihre Tätigkeit von ihrer Wohnung aus antreten, kann die dem Testnachweis zugrundeliegende Testung abweichend von § 22a Absatz 3 auch durch Antigen-Tests zur Eigenanwendung ohne Überwachung erfolgen. Die Landesregierungen werden ermächtigt, durch Rechtsverordnung weitere Personengruppen von der Nachweispflicht eines Testes nach Satz 1 Nummer 3 und 4 auszunehmen. Die Landesregierungen können die Ermächtigung durch Rechtsverordnung auf andere Stellen übertragen.
 
 (2) Soweit dies zur Verhinderung der Verbreitung der Coronavirus-Krankheit-2019 (COVID-19) und zur Gewährleistung der Funktionsfähigkeit des Gesundheitssystems oder der sonstigen Kritischen Infrastrukturen erforderlich ist, können in der Zeit vom 1. Oktober 2022 bis zum 7. April 2023 folgende Maßnahmen notwendige Schutzmaßnahmen im Sinne des § 28 Absatz 1 Satz 1 und 2 sein:
 
-1. die Verpflichtung zum Tragen einer medizinischen Gesichtsmaske (Mund-Nasen-Schutz) oder einer Atemschutzmaske (FFP2 oder vergleichbar) a)in öffentlich zugänglichen Innenräumen, in denen sich mehrere Personen aufhalten,b)in Verkehrsmitteln des öffentlichen Personennahverkehrs für Fahrgäste,c)in Obdachlosenunterkünften und Einrichtungen zur gemeinschaftlichen Unterbringung von Asylbewerbern, vollziehbar Ausreisepflichtigen, Flüchtlingen und Spätaussiedlern, in öffentlich zugänglichen Innenräumen, in denen sich mehrere Personen aufhalten, in Verkehrsmitteln des öffentlichen Personennahverkehrs für Fahrgäste, in Obdachlosenunterkünften und Einrichtungen zur gemeinschaftlichen Unterbringung von Asylbewerbern, vollziehbar Ausreisepflichtigen, Flüchtlingen und Spätaussiedlern,
+1. die Verpflichtung zum Tragen einer medizinischen Gesichtsmaske (Mund-Nasen-Schutz) oder einer Atemschutzmaske (FFP2 oder vergleichbar)
+
+a) in öffentlich zugänglichen Innenräumen, in denen sich mehrere Personen aufhalten,
+
+b) in Verkehrsmitteln des öffentlichen Personennahverkehrs für Fahrgäste,
+
+c) in Obdachlosenunterkünften und Einrichtungen zur gemeinschaftlichen Unterbringung von Asylbewerbern, vollziehbar Ausreisepflichtigen, Flüchtlingen und Spätaussiedlern,
 
 2. die Verpflichtung zum Tragen einer medizinischen Gesichtsmaske (Mund-Nasen-Schutz) für das Kontroll- und Servicepersonal und das Fahr- und Steuerpersonal in Verkehrsmitteln des öffentlichen Personennahverkehrs, soweit tätigkeitsbedingt physische Kontakte zu anderen Personen bestehen,
 
-3. die Verpflichtung zur Testung auf das Vorliegen einer Infektion mit dem Coronavirus SARS-CoV-2 in a)Einrichtungen zur gemeinschaftlichen Unterbringung von Asylbewerbern, vollziehbar Ausreisepflichtigen, Flüchtlingen und Spätaussiedlern, Obdachlosen- und Wohnungslosenunterkünften sowie sonstigen Massenunterkünften,b)Schulen, Kindertageseinrichtungen undc)Justizvollzugsanstalten, Abschiebungshafteinrichtungen, Maßregelvollzugseinrichtungen sowie anderen Abteilungen oder Einrichtungen, wenn und soweit dort dauerhaft freiheitsentziehende Unterbringungen erfolgen, insbesondere psychiatrische Krankenhäuser, Heime der Jugendhilfe und für Senioren. Einrichtungen zur gemeinschaftlichen Unterbringung von Asylbewerbern, vollziehbar Ausreisepflichtigen, Flüchtlingen und Spätaussiedlern, Obdachlosen- und Wohnungslosenunterkünften sowie sonstigen Massenunterkünften, Schulen, Kindertageseinrichtungen und Justizvollzugsanstalten, Abschiebungshafteinrichtungen, Maßregelvollzugseinrichtungen sowie anderen Abteilungen oder Einrichtungen, wenn und soweit dort dauerhaft freiheitsentziehende Unterbringungen erfolgen, insbesondere psychiatrische Krankenhäuser, Heime der Jugendhilfe und für Senioren.
+3. die Verpflichtung zur Testung auf das Vorliegen einer Infektion mit dem Coronavirus SARS-CoV-2 in
+
+a) Einrichtungen zur gemeinschaftlichen Unterbringung von Asylbewerbern, vollziehbar Ausreisepflichtigen, Flüchtlingen und Spätaussiedlern, Obdachlosen- und Wohnungslosenunterkünften sowie sonstigen Massenunterkünften,
+
+b) Schulen, Kindertageseinrichtungen und
+
+c) Justizvollzugsanstalten, Abschiebungshafteinrichtungen, Maßregelvollzugseinrichtungen sowie anderen Abteilungen oder Einrichtungen, wenn und soweit dort dauerhaft freiheitsentziehende Unterbringungen erfolgen, insbesondere psychiatrische Krankenhäuser, Heime der Jugendhilfe und für Senioren.
+
+Absatz 1 Satz 3 gilt entsprechend. Bei Freizeit-, Kultur- und Sportveranstaltungen, in Freizeit- und Kultureinrichtungen sowie in gastronomischen Einrichtungen und bei der Sportausübung ist vorzusehen, dass Personen, die über einen Testnachweis nach § 22a Absatz 3 verfügen, von der Verpflichtung zum Tragen einer Atemschutzmaske (FFP2 oder vergleichbar) oder einer medizinischen Gesichtsmaske (Mund-Nasen-Schutz) ausgenommen sind. Den Personen, die über einen Testnachweis nach § 22a Absatz 3 verfügen, können Personen gleichgestellt werden, die über einen Impfnachweis nach § 22a Absatz 1 verfügen und bei denen die letzte Einzelimpfung höchstens drei Monate zurückliegt, und Personen, die über einen Genesenennachweis nach § 22a Absatz 2 verfügen. Das Hausrecht der Betreiber oder Veranstalter, entsprechende Zugangsvoraussetzungen festzulegen, bleibt unberührt.
 
 (3) Soweit dies zur Verhinderung der Verbreitung der Coronavirus-Krankheit-2019 (COVID-19) und zur Aufrechterhaltung eines geregelten Präsenz-Unterrichtsbetriebs erforderlich ist, kann in der Zeit vom 1. Oktober 2022 bis zum 7. April 2023 für folgende Personen die Verpflichtung zum Tragen einer medizinischen Gesichtsmaske (Mund-Nasen-Schutz) eine notwendige Schutzmaßnahme im Sinne des § 28 Absatz 1 Satz 1 und 2 sein:
 
 1. Kinder und Schülerinnen und Schüler ab dem fünften Schuljahr in Schulen und Kinderhorten, in sonstigen Ausbildungseinrichtungen, in Heimen und in Ferienlagern und
 
 2. Beschäftigte in Schulen und Kinderhorten, in sonstigen Ausbildungseinrichtungen, in Heimen, in Ferienlagern, in Kindertageseinrichtungen sowie in einer nach § 43 Absatz 1 des Achten Buches Sozialgesetzbuch erlaubnispflichtigen Kindertagespflege.
+
+Bei der Entscheidung über Schutzmaßnahmen nach Satz 1 sind insbesondere das Recht auf schulische Bildung, auf soziale Teilhabe und die sonstigen besonderen Belange von Kindern und Jugendlichen zu berücksichtigen. Absatz 1 Satz 3 gilt entsprechend.
 
 (4) Unabhängig von einer durch den Deutschen Bundestag nach § 5 Absatz 1 Satz 1 festgestellten epidemischen Lage von nationaler Tragweite können in einem Land oder in einer oder mehreren konkret zu benennenden Gebietskörperschaften eines Landes in der Zeit vom 1. Oktober 2022 bis zum 7. April 2023 zusätzlich zu den in den Absätzen 2 und 3 genannten Maßnahmen folgende Maßnahmen notwendige Schutzmaßnahmen im Sinne des § 28 Absatz 1 Satz 1 und 2 sein, sofern in dem Land oder in der oder den konkret zu benennenden Gebietskörperschaften eine konkrete Gefahr für die Funktionsfähigkeit des Gesundheitssystems oder der sonstigen Kritischen Infrastrukturen besteht und das Parlament des betroffenen Landes dies für das Land oder eine oder mehrere konkret zu benennende Gebietskörperschaften festgestellt hat:
 
@@ -1203,6 +1956,8 @@ Der behandelnde Arzt ist berechtigt, mit Zustimmung des Patienten an den Untersu
 4. die Anordnung eines Abstandsgebots mit einem Abstand von 1,5 Metern (Mindestabstand) im öffentlichen Raum, insbesondere in öffentlich zugänglichen Innenräumen,
 
 5. die Festlegung von Personenobergrenzen für Veranstaltungen in öffentlich zugänglichen Innenräumen.
+
+Absatz 1 Satz 3 gilt entsprechend. Die Feststellung nach Satz 1 gilt als aufgehoben, sofern das Parlament in dem betroffenen Land nicht spätestens drei Monate nach der Feststellung nach Satz 1 die Feststellung erneut trifft; dies gilt entsprechend, sofern das Parlament in dem betroffenen Land nicht spätestens drei Monate nach der erneuten Feststellung erneut die Feststellung trifft.
 
 (5) Rechtsverordnungen, die nach § 32 in Verbindung mit § 28 Absatz 1 und den Absätzen 2 bis 4 erlassen werden, sind mit einer allgemeinen Begründung zu versehen. Schutzmaßnahmen nach den Absätzen 2 bis 4 in Verbindung mit § 28 Absatz 1 und nach § 28 Absatz 1 Satz 1 und 2 und nach den §§ 29 bis 31 können jeweils auch kumulativ angeordnet werden. Individuelle Schutzmaßnahmen gegenüber Kranken, Krankheitsverdächtigen, Ansteckungsverdächtigen oder Ausscheidern nach § 28 Absatz 1 Satz 1 sowie die Schließung von Einrichtungen und Betrieben im Einzelfall nach § 28 Absatz 1 Satz 1 und 2 bleiben unberührt. Bei Entscheidungen über Schutzmaßnahmen sind soziale, gesellschaftliche und wirtschaftliche Auswirkungen auf den Einzelnen und die Allgemeinheit einzubeziehen und zu berücksichtigen, soweit dies mit der Erreichung der in Absatz 6 genannten Ziele vereinbar ist. Die besonderen Belange von Kindern und Jugendlichen sind zu berücksichtigen.
 
@@ -1314,6 +2069,8 @@ Gemeinschaftseinrichtungen im Sinne dieses Gesetzes sind Einrichtungen, in denen
 
 22. Windpocken
 
+erkrankt oder dessen verdächtig oder die verlaust sind, dürfen in den in § 33 genannten Gemeinschaftseinrichtungen keine Lehr-, Erziehungs-, Pflege-, Aufsichts- oder sonstige Tätigkeiten ausüben, bei denen sie Kontakt zu den dort Betreuten haben, bis nach ärztlichem Urteil eine Weiterverbreitung der Krankheit oder der Verlausung durch sie nicht mehr zu befürchten ist. Satz 1 gilt entsprechend für die in der Gemeinschaftseinrichtung Betreuten mit der Maßgabe, dass sie die dem Betrieb der Gemeinschaftseinrichtung dienenden Räume nicht betreten, Einrichtungen der Gemeinschaftseinrichtung nicht benutzen und an Veranstaltungen der Gemeinschaftseinrichtung nicht teilnehmen dürfen. Satz 2 gilt auch für Kinder, die das 6. Lebensjahr noch nicht vollendet haben und an infektiöser Gastroenteritis erkrankt oder dessen verdächtig sind.
+
 (2) Ausscheider von
 
 1. Vibrio cholerae O 1 und O 139
@@ -1327,6 +2084,8 @@ Gemeinschaftseinrichtungen im Sinne dieses Gesetzes sind Einrichtungen, in denen
 5. Shigella sp.
 
 6. enterohämorrhagischen E. coli (EHEC)
+
+dürfen nur mit Zustimmung des Gesundheitsamtes und unter Beachtung der gegenüber dem Ausscheider und der Gemeinschaftseinrichtung verfügten Schutzmaßnahmen die dem Betrieb der Gemeinschaftseinrichtung dienenden Räume betreten, Einrichtungen der Gemeinschaftseinrichtung benutzen und an Veranstaltungen der Gemeinschaftseinrichtung teilnehmen.
 
 (3) Absatz 1 Satz 1 und 2 gilt entsprechend für Personen, in deren Wohngemeinschaft nach ärztlichem Urteil eine Erkrankung an oder ein Verdacht auf
 
@@ -1364,6 +2123,8 @@ Gemeinschaftseinrichtungen im Sinne dieses Gesetzes sind Einrichtungen, in denen
 
 16. Windpocken
 
+aufgetreten ist.
+
 (4) Wenn die nach den Absätzen 1 bis 3 verpflichteten Personen geschäftsunfähig oder in der Geschäftsfähigkeit beschränkt sind, so hat derjenige für die Einhaltung der diese Personen nach den Absätzen 1 bis 3 treffenden Verpflichtungen zu sorgen, dem die Sorge für diese Person zusteht. Die gleiche Verpflichtung trifft den Betreuer einer von Verpflichtungen nach den Absätzen 1 bis 3 betroffenen Person, soweit die Erfüllung dieser Verpflichtungen zu seinem Aufgabenkreis gehört.
 
 (5) Wenn einer der in den Absätzen 1, 2 oder 3 genannten Tatbestände bei den in Absatz 1 genannten Personen auftritt, so haben diese Personen oder in den Fällen des Absatzes 4 der Sorgeinhaber der Gemeinschaftseinrichtung hiervon unverzüglich Mitteilung zu machen. Die Leitung der Gemeinschaftseinrichtung hat jede Person, die in der Gemeinschaftseinrichtung neu betreut wird, oder deren Sorgeberechtigte über die Pflichten nach Satz 1 zu belehren.
@@ -1394,6 +2155,20 @@ Gemeinschaftseinrichtungen im Sinne dieses Gesetzes sind Einrichtungen, in denen
 
 3. ambulante Pflegedienste und Unternehmen, die den Einrichtungen nach Nummer 1 oder Nummer 2 vergleichbare Dienstleistungen anbieten; Angebote zur Unterstützung im Alltag im Sinne von § 45a Absatz 1 Satz 2 des Elften Buches Sozialgesetzbuch zählen nicht zu den Dienstleistungen, die mit Angeboten in Einrichtungen nach Nummer 1 oder Nummer 2 vergleichbar sind.
 
+Die Einhaltung des Standes der medizinischen Wissenschaft oder der Pflegewissenschaft im Hinblick auf die Infektionsprävention im Rahmen der Durchführung medizinischer oder pflegerischer Maßnahmen wird vermutet, wenn jeweils die veröffentlichten Empfehlungen der Kommission für Infektionsprävention in medizinischen Einrichtungen und in Einrichtungen und Unternehmen der Pflege und Eingliederungshilfe nach § 23 Absatz 1 beachtet worden sind. Die in Satz 1 genannten Einrichtungen und Unternehmen müssen in Hygieneplänen innerbetriebliche Verfahrensweisen zur Infektionshygiene festlegen und unterliegen der infektionshygienischen Überwachung durch das Gesundheitsamt. Die infektionshygienische Überwachung von ambulanten Pflegediensten, die ambulante Intensivpflege erbringen, erstreckt sich auch auf Orte, an denen die Intensivpflege erbracht wird. Die ambulanten Pflegedienste nach Satz 4 haben dem Gesundheitsamt auf dessen Anforderung die Namen und Kontaktdaten der von ihnen versorgten Personen und der vertretungsberechtigten Personen mitzuteilen. In den in Satz 1 Nummer 1 und 2 genannten Einrichtungen haben die Einrichtungsleitungen für den Zeitraum vom 1. Oktober 2022 bis einschließlich 7. April 2023 eine oder mehrere verantwortliche Personen zur Sicherstellung der Einhaltung der in Satz 7 genannten Anforderungen, Abläufe und Maßnahmen zu benennen; die Benennung setzt die Zustimmung der betreffenden Personen voraus. Die benannten Personen stellen sicher,
+
+1. dass Hygieneanforderungen unter Berücksichtigung der Empfehlungen nach Satz 2 und der Hygienepläne nach Satz 3 eingehalten werden,
+
+2. dass festgelegte Organisations- und Verfahrensabläufe im Zusammenhang mit dem
+
+a) Impfen von Bewohnern sowie Gästen gegen das Coronavirus SARS-CoV-2, insbesondere die regelmäßige Kontrolle des Impfstatus sowie die organisatorische und praktische Unterstützung von Impfungen durch niedergelassene Ärzte und mobile Impfteams und
+
+b) Testen von Bewohnern sowie Gästen, von in der Einrichtung tätigen Personen und von Besuchern auf das Coronavirus SARS-CoV-2 gemäß dem einrichtungsspezifischen Testkonzept und unter Berücksichtigung der Teststrategie der Bundesregierung, der Empfehlungen des Robert Koch-Instituts für Pflegeeinrichtungen und Einrichtungen der Eingliederungshilfe sowie landesspezifischer Vorgaben und der Vorgaben der Coronavirus-Testverordnung beachtet werden sowie
+
+3. dass Maßnahmen zur Unterstützung der Versorgung von Bewohnern von vollstationären Pflegeeinrichtungen mit antiviralen COVID-19-Arzneimitteln, insbesondere die Benachrichtigung von behandelnden Ärzten im Fall eines positiven Testergebnisses von Bewohnern auf das Coronavirus SARS-CoV-2 sowie die Bevorratung von antiviralen COVID-19-Arzneimitteln in der jeweiligen Einrichtung vorgesehen werden.
+
+Der Qualitätsausschuss Pflege nach § 113b des Elften Buches Sozialgesetzbuch erstellt in Abstimmung mit dem Bundesministerium für Gesundheit bis zum 15. Oktober 2022 pflegefachlich orientierte Grundlagen und Verfahrenshinweise für die Sicherstellung der Einhaltung der in Satz 7 genannten Anforderungen, Abläufe und Maßnahmen durch nach Satz 7 in voll- und teilstationären Pflegeeinrichtungen benannte Personen. Unter Berücksichtigung dieser Grundlagen und Verfahrenshinweise legen die voll- und teilstationären Pflegeeinrichtungen ihre Organisations- und Verfahrensabläufe nach Satz 7 bis zum 1. November 2022 fest und dokumentieren in diesen Festlegungen auch die Benennung nach Satz 6. Die Umsetzung der in Satz 7 genannten Anforderungen, Abläufe und Maßnahmen gemäß den Grundlagen und Verfahrenshinweisen des Qualitätsausschusses Pflege nach Satz 8 von den voll- und teilstationären Pflegeeinrichtungen in Verantwortung der nach Satz 6 zu benennenden Personen sind zu dokumentieren. Das Gesundheitsamt überwacht, ob die Leitungen der Einrichtungen nach Satz 1 Nummer 1 und 2 Personen nach Satz 6 benannt haben. Es überwacht auch, ob voll- und teilstationäre Pflegeeinrichtungen die in Satz 7 genannten Anforderungen, Abläufe und Maßnahmen entsprechend den nach Satz 8 erstellten Grundlagen und Verfahrenshinweisen umsetzen und die Festlegungen nach Satz 9 getroffen haben.
+
 (2) Soweit es zur Erfüllung von Verpflichtungen nach Absatz 1 in Bezug auf übertragbare Krankheiten erforderlich ist, darf der Arbeitgeber personenbezogene Daten eines Beschäftigten über dessen Impf- und Serostatus verarbeiten, um über die Begründung eines Beschäftigungsverhältnisses oder über die Art und Weise einer Beschäftigung zu entscheiden. Dies gilt nicht in Bezug auf übertragbare Krankheiten, die im Rahmen einer leitliniengerechten Behandlung nach dem Stand der medizinischen Wissenschaft nicht mehr übertragen werden können. § 22 Absatz 2 des Bundesdatenschutzgesetzes gilt entsprechend. Die Bestimmungen des allgemeinen Datenschutzrechts bleiben unberührt.
 
 (3) Die Landesregierungen haben durch Rechtsverordnung für die in Absatz 1 Satz 1 Nummer 1 genannten Einrichtungen die jeweils erforderlichen Maßnahmen zur Verhütung, Erkennung, Erfassung und Bekämpfung von übertragbaren Krankheiten zu regeln. Dabei sind insbesondere Regelungen zu treffen über
@@ -1407,6 +2182,8 @@ Gemeinschaftseinrichtungen im Sinne dieses Gesetzes sind Einrichtungen, in denen
 4. die erforderliche Qualifikation und Schulung des Personals hinsichtlich der Infektionsprävention,
 
 5. die Information des Personals über Maßnahmen, die zur Verhütung und Bekämpfung von übertragbaren Krankheiten erforderlich sind.
+
+Die Landesregierungen können die Ermächtigung durch Rechtsverordnung auf andere Stellen übertragen.
 
 (4) Die Leiter von in Absatz 1 Satz 1 Nummer 1 und 2 genannten Einrichtungen haben das Gesundheitsamt, in dessen Bezirk sich die Einrichtung befindet, unverzüglich zu benachrichtigen und die nach diesem Gesetz erforderlichen krankheits- und personenbezogenen Angaben zu machen, wenn eine in der Einrichtung tätige oder untergebrachte Person an Skabies erkrankt ist oder bei ihr der Verdacht besteht, dass sie an Skabies erkrankt ist.
 
@@ -1450,25 +2227,71 @@ Gemeinschaftseinrichtungen im Sinne dieses Gesetzes sind Einrichtungen, in denen
 
 4. die Frist, innerhalb der das ärztliche Zeugnis nach der Einreise in die Bundesrepublik Deutschland vorzulegen ist.
 
+Das Robert Koch-Institut kann zu den Einzelheiten nach Satz 3 Nummer 1 Empfehlungen abgeben. Die Landesregierungen können die Ermächtigung nach Satz 1 durch Rechtsverordnung auf andere Stellen übertragen.
+
 (7) Das Bundesministerium für Gesundheit wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates festzulegen, dass Personen, die in die Bundesrepublik Deutschland einreisen wollen oder eingereist sind und die wahrscheinlich einem erhöhten Infektionsrisiko für eine bestimmte bedrohliche übertragbare Krankheit ausgesetzt waren, vor oder nach ihrer Einreise ein ärztliches Zeugnis darüber vorzulegen haben, dass bei ihnen keine Anhaltspunkte für das Vorliegen einer solchen bedrohlichen übertragbaren Krankheit vorhanden sind, sofern dies zum Schutz der Bevölkerung vor einer Gefährdung durch bedrohliche übertragbare Krankheiten erforderlich ist; § 34 Absatz 4 gilt entsprechend. Personen, die kein auf Grund der Rechtsverordnung erforderliches ärztliches Zeugnis vorlegen, sind verpflichtet, eine ärztliche Untersuchung auf Ausschluss einer bedrohlichen übertragbaren Krankheit im Sinne des Satzes 1 zu dulden; Absatz 5 Satz 5 gilt entsprechend. In der Rechtsverordnung können nähere Einzelheiten insbesondere zu den betroffenen Personengruppen und zu den Anforderungen an das ärztliche Zeugnis nach Satz 1 und zu der ärztlichen Untersuchung nach Satz 2 bestimmt werden. Das Robert Koch-Institut kann zu den Einzelheiten nach Satz 3 Empfehlungen abgeben. In dringenden Fällen kann zum Schutz der Bevölkerung die Rechtsverordnung ohne Zustimmung des Bundesrates erlassen werden. Eine auf der Grundlage des Satzes 5 erlassene Verordnung tritt ein Jahr nach ihrem Inkrafttreten außer Kraft; ihre Geltungsdauer kann mit Zustimmung des Bundesrates verlängert werden.
 
 (8) Die Bundesregierung wird, sofern der Deutsche Bundestag nach § 5 Absatz 1 Satz 1 eine epidemische Lage von nationaler Tragweite festgestellt hat, ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates festzulegen, dass Personen, die in die Bundesrepublik Deutschland einreisen wollen oder eingereist sind und bei denen die Möglichkeit besteht, dass sie einem erhöhten Infektionsrisiko für die Krankheit ausgesetzt waren, die zur Feststellung der epidemischen Lage von nationaler Tragweite geführt hat, insbesondere, weil sie sich in einem entsprechenden Risikogebiet aufgehalten haben, ausschließlich zur Feststellung und Verhinderung der Verbreitung dieser Krankheit verpflichtet sind,
 
 1. sich unverzüglich nach der Einreise für einen bestimmten Zeitraum in geeigneter Weise auf eigene Kosten abzusondern sowie
 
-2. der zuständigen Behörde durch Nutzung des vom Robert Koch-Institut nach Absatz 9 eingerichteten elektronischen Melde- und Informationssystems folgende Angaben mitzuteilen: a)ihre personenbezogenen Angaben,b)das Datum ihrer voraussichtlichen Einreise,c)ihre Aufenthaltsorte bis zu zehn Tage vor und nach der Einreise,d)das für die Einreise genutzte Reisemittel und vorliegende Informationen zum Sitzplatz,e)Angaben, ob eine Impfdokumentation hinsichtlich der Krankheit vorliegt, die zur Feststellung der epidemischen Lage von nationaler Tragweite geführt hat,f)Angaben, ob ein ärztliches Zeugnis oder ein Testergebnis hinsichtlich des Nichtvorliegens der Krankheit vorliegt, die zur Feststellung der epidemischen Lage von nationaler Tragweite geführt hat, undg)Angaben, ob bei ihr Anhaltspunkte für die Krankheit vorliegen, die zur Feststellung der epidemischen Lage von nationaler Tragweite geführt hat; ihre personenbezogenen Angaben, das Datum ihrer voraussichtlichen Einreise, ihre Aufenthaltsorte bis zu zehn Tage vor und nach der Einreise, das für die Einreise genutzte Reisemittel und vorliegende Informationen zum Sitzplatz, Angaben, ob eine Impfdokumentation hinsichtlich der Krankheit vorliegt, die zur Feststellung der epidemischen Lage von nationaler Tragweite geführt hat, Angaben, ob ein ärztliches Zeugnis oder ein Testergebnis hinsichtlich des Nichtvorliegens der Krankheit vorliegt, die zur Feststellung der epidemischen Lage von nationaler Tragweite geführt hat, und Angaben, ob bei ihr Anhaltspunkte für die Krankheit vorliegen, die zur Feststellung der epidemischen Lage von nationaler Tragweite geführt hat;
+2. der zuständigen Behörde durch Nutzung des vom Robert Koch-Institut nach Absatz 9 eingerichteten elektronischen Melde- und Informationssystems folgende Angaben mitzuteilen:
+
+a) ihre personenbezogenen Angaben,
+
+b) das Datum ihrer voraussichtlichen Einreise,
+
+c) ihre Aufenthaltsorte bis zu zehn Tage vor und nach der Einreise,
+
+d) das für die Einreise genutzte Reisemittel und vorliegende Informationen zum Sitzplatz,
+
+e) Angaben, ob eine Impfdokumentation hinsichtlich der Krankheit vorliegt, die zur Feststellung der epidemischen Lage von nationaler Tragweite geführt hat,
+
+f) Angaben, ob ein ärztliches Zeugnis oder ein Testergebnis hinsichtlich des Nichtvorliegens der Krankheit vorliegt, die zur Feststellung der epidemischen Lage von nationaler Tragweite geführt hat, und
+
+g) Angaben, ob bei ihr Anhaltspunkte für die Krankheit vorliegen, die zur Feststellung der epidemischen Lage von nationaler Tragweite geführt hat;
+
+in der Rechtsverordnung kann auch festgelegt werden, dass eine Impfdokumentation im Sinne des Buchstabens e oder ein ärztliches Zeugnis oder ein Testergebnis im Sinne des Buchstabens f über das nach Absatz 9 eingerichtete Melde- und Informationssystem der zuständigen Behörde zu übermitteln sind. In der Rechtsverordnung ist auch zu bestimmen, in welchen Fällen Ausnahmen von den Verpflichtungen nach Satz 1 bestehen. Personen nach Satz 1 können einer Beobachtung nach § 29 unterworfen werden, auch wenn die in § 29 Absatz 1 genannten Voraussetzungen nicht vorliegen. Es kann festgelegt werden, in welchen Fällen anstelle der Nutzung des vom Robert Koch-Institut nach Absatz 9 eingerichteten elektronischen Melde- und Informationssystems eine schriftliche Ersatzmitteilung gegenüber der zuständigen Behörde vorzunehmen ist. § 34 Absatz 4 gilt für die durch die Rechtsverordnung nach den Sätzen 1 und 4 festgelegten Verpflichtungen entsprechend.
 
 (9) Das Robert Koch-Institut richtet für die Zwecke des Absatzes 8 Satz 1 ein elektronisches Melde- und Informationssystem ein und ist verantwortlich für dessen technischen Betrieb. Das Robert Koch-Institut kann einen IT-Dienstleister mit der technischen Umsetzung beauftragen. Die aufgrund einer Rechtsverordnung nach Absatz 8 Satz 1 erhobenen Daten dürfen von der zuständigen Behörde nur für Zwecke der Erfüllung und Überwachung der Verpflichtungen, die sich aus der Rechtsverordnung nach Absatz 8 Satz 1 ergeben, und der Kontaktnachverfolgung verarbeitet werden. Sie sind spätestens 14 Tage nach dem mitgeteilten Datum der Einreise der jeweils betroffenen Person zu löschen. Eine Übermittlung der auf Grund einer Rechtsverordnung nach Absatz 8 Satz 1 Nummer 2 erhobenen Daten durch die zuständigen Behörden an andere Stellen oder eine Weiterverwendung dieser Daten durch die zuständigen Behörden zu anderen als den in Satz 3 genannten Zwecken ist unzulässig.
 
 (10) Die Bundesregierung wird, sofern der Deutsche Bundestag nach § 5 Absatz 1 Satz 1 eine epidemische Lage von nationaler Tragweite festgestellt hat, ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates festzulegen,
 
-1. dass die in einer Rechtsverordnung nach Absatz 8 Satz 1 genannten Personen verpflichtet sind, gegenüber den Beförderern, gegenüber der zuständigen Behörde oder gegenüber den diese Behörde nach Maßgabe des Absatzes 11 Satz 1 unterstützenden, mit der polizeilichen Kontrolle des grenzüberschreitenden Verkehrs beauftragten Behörden a)einen Nachweis über die Erfüllung der in einer Rechtsverordnung nach Absatz 8 Satz 1 Nummer 2 festgelegten Verpflichtungen oder die Ersatzmitteilung nach Absatz 8 Satz 4 vorzulegen oder auszuhändigen,b)eine Impfdokumentation hinsichtlich der in Absatz 8 Satz 1 genannten Krankheit vorzulegen,c)ein ärztliches Zeugnis oder ein Testergebnis hinsichtlich des Nichtvorliegens der in Absatz 8 Satz 1 genannten Krankheit vorzulegen,d)Auskunft darüber zu geben, ob bei ihnen Anhaltspunkte für die in Absatz 8 Satz 1 genannte Krankheit vorhanden sind; einen Nachweis über die Erfüllung der in einer Rechtsverordnung nach Absatz 8 Satz 1 Nummer 2 festgelegten Verpflichtungen oder die Ersatzmitteilung nach Absatz 8 Satz 4 vorzulegen oder auszuhändigen, eine Impfdokumentation hinsichtlich der in Absatz 8 Satz 1 genannten Krankheit vorzulegen, ein ärztliches Zeugnis oder ein Testergebnis hinsichtlich des Nichtvorliegens der in Absatz 8 Satz 1 genannten Krankheit vorzulegen, Auskunft darüber zu geben, ob bei ihnen Anhaltspunkte für die in Absatz 8 Satz 1 genannte Krankheit vorhanden sind;
+1. dass die in einer Rechtsverordnung nach Absatz 8 Satz 1 genannten Personen verpflichtet sind, gegenüber den Beförderern, gegenüber der zuständigen Behörde oder gegenüber den diese Behörde nach Maßgabe des Absatzes 11 Satz 1 unterstützenden, mit der polizeilichen Kontrolle des grenzüberschreitenden Verkehrs beauftragten Behörden
+
+a) einen Nachweis über die Erfüllung der in einer Rechtsverordnung nach Absatz 8 Satz 1 Nummer 2 festgelegten Verpflichtungen oder die Ersatzmitteilung nach Absatz 8 Satz 4 vorzulegen oder auszuhändigen,
+
+b) eine Impfdokumentation hinsichtlich der in Absatz 8 Satz 1 genannten Krankheit vorzulegen,
+
+c) ein ärztliches Zeugnis oder ein Testergebnis hinsichtlich des Nichtvorliegens der in Absatz 8 Satz 1 genannten Krankheit vorzulegen,
+
+d) Auskunft darüber zu geben, ob bei ihnen Anhaltspunkte für die in Absatz 8 Satz 1 genannte Krankheit vorhanden sind;
 
 1a. dass auf Grund eines bei Reisen allgemein gesteigerten Infektionsrisikos in Bezug auf die Krankheit, die zur Feststellung der epidemischen Lage von nationaler Tragweite geführt hat, alle Personen, die in die Bundesrepublik Deutschland einreisen wollen oder eingereist sind, ausschließlich zur Feststellung und Verhinderung der Verbreitung der Krankheit, die zur Feststellung der epidemischen Lage von nationaler Tragweite geführt hat, verpflichtet sind, über einen Nachweis oder ein Dokument nach Nummer 1 Buchstabe b oder Buchstabe c zu verfügen und den Nachweis oder das Dokument gegenüber den Beförderern oder den in Nummer 1 genannten Behörden vorzulegen;
 
-2. dass Unternehmen, die im Eisenbahn-, Bus-, Schiffs- oder Flugverkehr Reisende befördern, Betreiber von Flugplätzen, Häfen, Personenbahnhöfen und Omnibusbahnhöfen im Rahmen ihrer betrieblichen und technischen Möglichkeiten ausschließlich zur Feststellung und Verhinderung der Verbreitung der in Absatz 8 Satz 1 genannten Krankheit, bei der Durchführung der Rechtsverordnung nach Nummer 1 oder Nummer 1a mitzuwirken haben, und verpflichtet sind, a)Beförderungen im Fall eines erhöhten Infektionsrisikos im Sinne von Absatz 8 Satz 1 in die Bundesrepublik Deutschland zu unterlassen, sofern eine Rückreise von Personen mit Wohnsitz in Deutschland weiterhin möglich ist, deren Einreise nicht aus aufenthaltsrechtlichen Gründen zu untersagen ist,b)Beförderungen in die Bundesrepublik Deutschland nur dann durchzuführen, wenn die zu befördernden Personen den nach Nummer 1 oder Nummer 1a auferlegten Verpflichtungen vor der Beförderung nachgekommen sind,c)Reisende über die geltenden Einreise- und Infektionsschutzbestimmungen und -maßnahmen in der Bundesrepublik Deutschland und die Gefahren der in Absatz 8 Satz 1 genannten Krankheit sowie die Möglichkeiten zu deren Verhütung und Bekämpfung barrierefrei zu informieren und in diesem Rahmen auf die Reise- und Sicherheitshinweise des Auswärtigen Amts hinzuweisen,d)die zur Identifizierung einer Person oder zur Früherkennung von Kranken, Krankheitsverdächtigen, Ansteckungsverdächtigen und Ausscheidern notwendigen personenbezogenen Angaben zu erheben und an die für den Aufenthaltsort der betreffenden Person nach diesem Gesetz zuständige Behörde zu übermitteln,e)bestimmte Schutzmaßnahmen zur Verhinderung der Übertragung der in Absatz 8 Satz 1 genannten Krankheit im Rahmen der Beförderung vorzunehmen,f)die Beförderung von Kranken, Krankheitsverdächtigen, Ansteckungsverdächtigen und Ausscheidern der zuständigen Behörde zu melden,g)Passagierlisten und Sitzpläne auf Nachfrage der zuständigen Behörde zu übermitteln,h)den Transport von Kranken, Krankheitsverdächtigen, Ansteckungsverdächtigen oder Ausscheidern, in ein Krankenhaus oder in eine andere geeignete Einrichtung durch Dritte zu ermöglichen,i)gegenüber dem Robert Koch-Institut eine für Rückfragen der zuständigen Behörden erreichbare Kontaktstelle zu benennen; Beförderungen im Fall eines erhöhten Infektionsrisikos im Sinne von Absatz 8 Satz 1 in die Bundesrepublik Deutschland zu unterlassen, sofern eine Rückreise von Personen mit Wohnsitz in Deutschland weiterhin möglich ist, deren Einreise nicht aus aufenthaltsrechtlichen Gründen zu untersagen ist, Beförderungen in die Bundesrepublik Deutschland nur dann durchzuführen, wenn die zu befördernden Personen den nach Nummer 1 oder Nummer 1a auferlegten Verpflichtungen vor der Beförderung nachgekommen sind, Reisende über die geltenden Einreise- und Infektionsschutzbestimmungen und -maßnahmen in der Bundesrepublik Deutschland und die Gefahren der in Absatz 8 Satz 1 genannten Krankheit sowie die Möglichkeiten zu deren Verhütung und Bekämpfung barrierefrei zu informieren und in diesem Rahmen auf die Reise- und Sicherheitshinweise des Auswärtigen Amts hinzuweisen, die zur Identifizierung einer Person oder zur Früherkennung von Kranken, Krankheitsverdächtigen, Ansteckungsverdächtigen und Ausscheidern notwendigen personenbezogenen Angaben zu erheben und an die für den Aufenthaltsort der betreffenden Person nach diesem Gesetz zuständige Behörde zu übermitteln, bestimmte Schutzmaßnahmen zur Verhinderung der Übertragung der in Absatz 8 Satz 1 genannten Krankheit im Rahmen der Beförderung vorzunehmen, die Beförderung von Kranken, Krankheitsverdächtigen, Ansteckungsverdächtigen und Ausscheidern der zuständigen Behörde zu melden, Passagierlisten und Sitzpläne auf Nachfrage der zuständigen Behörde zu übermitteln, den Transport von Kranken, Krankheitsverdächtigen, Ansteckungsverdächtigen oder Ausscheidern, in ein Krankenhaus oder in eine andere geeignete Einrichtung durch Dritte zu ermöglichen, gegenüber dem Robert Koch-Institut eine für Rückfragen der zuständigen Behörden erreichbare Kontaktstelle zu benennen;
+2. dass Unternehmen, die im Eisenbahn-, Bus-, Schiffs- oder Flugverkehr Reisende befördern, Betreiber von Flugplätzen, Häfen, Personenbahnhöfen und Omnibusbahnhöfen im Rahmen ihrer betrieblichen und technischen Möglichkeiten ausschließlich zur Feststellung und Verhinderung der Verbreitung der in Absatz 8 Satz 1 genannten Krankheit, bei der Durchführung der Rechtsverordnung nach Nummer 1 oder Nummer 1a mitzuwirken haben, und verpflichtet sind,
+
+a) Beförderungen im Fall eines erhöhten Infektionsrisikos im Sinne von Absatz 8 Satz 1 in die Bundesrepublik Deutschland zu unterlassen, sofern eine Rückreise von Personen mit Wohnsitz in Deutschland weiterhin möglich ist, deren Einreise nicht aus aufenthaltsrechtlichen Gründen zu untersagen ist,
+
+b) Beförderungen in die Bundesrepublik Deutschland nur dann durchzuführen, wenn die zu befördernden Personen den nach Nummer 1 oder Nummer 1a auferlegten Verpflichtungen vor der Beförderung nachgekommen sind,
+
+c) Reisende über die geltenden Einreise- und Infektionsschutzbestimmungen und -maßnahmen in der Bundesrepublik Deutschland und die Gefahren der in Absatz 8 Satz 1 genannten Krankheit sowie die Möglichkeiten zu deren Verhütung und Bekämpfung barrierefrei zu informieren und in diesem Rahmen auf die Reise- und Sicherheitshinweise des Auswärtigen Amts hinzuweisen,
+
+d) die zur Identifizierung einer Person oder zur Früherkennung von Kranken, Krankheitsverdächtigen, Ansteckungsverdächtigen und Ausscheidern notwendigen personenbezogenen Angaben zu erheben und an die für den Aufenthaltsort der betreffenden Person nach diesem Gesetz zuständige Behörde zu übermitteln,
+
+e) bestimmte Schutzmaßnahmen zur Verhinderung der Übertragung der in Absatz 8 Satz 1 genannten Krankheit im Rahmen der Beförderung vorzunehmen,
+
+f) die Beförderung von Kranken, Krankheitsverdächtigen, Ansteckungsverdächtigen und Ausscheidern der zuständigen Behörde zu melden,
+
+g) Passagierlisten und Sitzpläne auf Nachfrage der zuständigen Behörde zu übermitteln,
+
+h) den Transport von Kranken, Krankheitsverdächtigen, Ansteckungsverdächtigen oder Ausscheidern, in ein Krankenhaus oder in eine andere geeignete Einrichtung durch Dritte zu ermöglichen,
+
+i) gegenüber dem Robert Koch-Institut eine für Rückfragen der zuständigen Behörden erreichbare Kontaktstelle zu benennen;
 
 3. dass Anbieter von Telekommunikationsdiensten und Betreiber öffentlicher Mobilfunknetze verpflichtet sind, Einreisende barrierefrei über elektronische Nachrichten über die geltenden Einreise- und Infektionsschutzbestimmungen und -maßnahmen in der Bundesrepublik Deutschland zu informieren.
+
+Personen, die keinen auf Grund der Rechtsverordnung nach Satz 1 Nummer 1 und 1a erforderlichen Nachweis oder kein auf Grund der Rechtsverordnung nach Satz 1 Nummer 1 und 1a erforderliches Dokument vorlegen, sind verpflichtet, eine ärztliche Untersuchung auf Ausschluss der in Absatz 8 Satz 1 genannten Krankheit zu dulden. § 34 Absatz 4 gilt für die durch die Rechtsverordnung nach Satz 1 Nummer 1 oder Nummer 1a festgelegten Verpflichtungen entsprechend.
 
 (11) Die mit der polizeilichen Kontrolle des grenzüberschreitenden Verkehrs beauftragten Behörden können anlässlich der grenzpolizeilichen Aufgabenwahrnehmung als unterstützende Behörde nach Absatz 10 Satz 1 Nummer 1 stichprobenhaft von den in der Rechtsverordnung nach Absatz 8 Satz 1 genannten Personen verlangen, dass sie ihnen die in Absatz 10 Satz 1 Nummer 1 Buchstabe a bis c genannten Nachweise oder Dokumente vorlegen oder ihnen Auskunft nach Absatz 10 Satz 1 Nummer 1 Buchstabe d erteilen. Die unterstützenden Behörden nach Absatz 10 Satz 1 Nummer 1 unterrichten bei Kenntnis unverzüglich die zuständigen Behörden über die Einreise der in der Rechtsverordnung nach Absatz 8 Satz 1 genannten Personen, soweit diese ihren den unterstützenden Behörden gegenüber bestehenden in der Rechtsverordnung nach Absatz 10 Satz 1 Nummer 1 festgelegten Verpflichtungen bei der Einreise nicht nachkommen. Zu diesem Zweck dürfen bei den in der Rechtsverordnung nach Absatz 8 Satz 1 genannten Personen ihre personenbezogenen Angaben, Angaben zu ihren Aufenthaltsorten bis zu zehn Tage vor und nach der Einreise und Angaben zu dem von ihnen genutzten Reisemittel erhoben und der zuständigen Behörde übermittelt werden. Die Sätze 1 bis 3 gelten in Bezug auf die in der Rechtsverordnung nach Absatz 10 Satz 1 Nummer 1a genannten Personen mit den Maßgaben entsprechend, dass nur die in Absatz 10 Satz 1 Nummer 1a genannten Nachweise oder Dokumente vorgelegt werden müssen und nur die personenbezogenen Angaben erhoben und übermittelt werden dürfen. Die nach § 71 Absatz 1 Satz 1 des Aufenthaltsgesetzes zuständigen Behörden und die unterstützenden Behörden nach Absatz 10 Satz 1 Nummer 1 unterrichten bei Kenntnis unverzüglich die zuständigen Behörden über die Einreise der in der Rechtsverordnung nach Absatz 6 Satz 1 oder nach Absatz 7 Satz 1 genannten Personen. Zu diesem Zweck dürfen bei diesen Personen ihre personenbezogenen Angaben erhoben und der zuständigen Behörde übermittelt werden. Die von den Behörden nach den Sätzen 1, 3, 4 und 6 erhobenen Daten dürfen mit den Daten vorgelegter Reisedokumente abgeglichen werden.
 
@@ -1488,6 +2311,8 @@ Gemeinschaftseinrichtungen im Sinne dieses Gesetzes sind Einrichtungen, in denen
 
 2. in Schwimm- oder Badeteichen, die nicht Badegewässer im Sinne der Richtlinie 2006/7/EG des Europäischen Parlaments und des Rates vom 15. Februar 2006 über die Qualität der Badegewässer und deren Bewirtschaftung und zur Aufhebung der Richtlinie 76/160/EWG (ABl. L 64 vom 4.3.2006, S. 37; L 359 vom 29.12.2012, S. 77), die zuletzt durch die Richtlinie 2013/64/EU (ABl. L 353 vom 28.12.2013, S. 8) geändert worden ist, sind,
 
+muss so beschaffen sein, dass durch seinen Gebrauch eine Schädigung der menschlichen Gesundheit, insbesondere durch Krankheitserreger, nicht zu besorgen ist. Bei Schwimm- oder Badebecken muss die Aufbereitung des Wassers eine Desinfektion einschließen. Bei Schwimm- oder Badeteichen hat die Aufbereitung des Wassers durch biologische und mechanische Verfahren, die mindestens den allgemein anerkannten Regeln der Technik entsprechen, zu erfolgen.
+
 (3) Wasserversorgungsanlagen, Schwimm- oder Badebecken und Schwimm- oder Badeteiche einschließlich ihrer Wasseraufbereitungsanlagen unterliegen hinsichtlich der in den Absätzen 1 und 2 genannten Anforderungen der Überwachung durch das Gesundheitsamt und, soweit es sich um die Überwachung radioaktiver Stoffe im Wasser für den menschlichen Gebrauch handelt, durch die sonst zuständige Behörde.
 
 ### § 38 — Verordnungsermächtigung
@@ -1500,17 +2325,59 @@ Gemeinschaftseinrichtungen im Sinne dieses Gesetzes sind Einrichtungen, in denen
 
 3. dass und wie die Wasserversorgungsanlagen und das Wasser in hygienischer Hinsicht zu überwachen sind,
 
-4. dass die Betreiber von Wasserversorgungsanlagen a)Anzeigepflichten in Bezug auf die Wasserversorgungsanlagen und ihren Betrieb unterliegen,b)bei der Planung, der Errichtung und dem Betrieb von Wasserversorgungsanlagen, insbesondere bei der Aufbereitung des Wassers, bestimmte Anforderungen und allgemein anerkannte Regeln der Technik einzuhalten haben,c)Wasser auf bestimmte Parameter hin zu untersuchen und zu bewerten und die Ergebnisse aufzuzeichnen, aufzubewahren, dem Gesundheitsamt oder der sonst zuständigen Behörde zu übermitteln oder auf deren Verlangen zur Verfügung zu stellen haben,d)ein Risikomanagement der Wasserversorgungsanlage zu betreiben haben,e)im Fall der Nichteinhaltung von Anforderungen die Ursache zu klären und Abhilfe zu schaffen haben,f)Maßnahmenpläne aufzustellen haben,g)an Überwachungsmaßnahmen des Gesundheitsamtes oder der sonst zuständigen Behörde mitzuwirken und diese zu dulden haben, Anzeigepflichten in Bezug auf die Wasserversorgungsanlagen und ihren Betrieb unterliegen, bei der Planung, der Errichtung und dem Betrieb von Wasserversorgungsanlagen, insbesondere bei der Aufbereitung des Wassers, bestimmte Anforderungen und allgemein anerkannte Regeln der Technik einzuhalten haben, Wasser auf bestimmte Parameter hin zu untersuchen und zu bewerten und die Ergebnisse aufzuzeichnen, aufzubewahren, dem Gesundheitsamt oder der sonst zuständigen Behörde zu übermitteln oder auf deren Verlangen zur Verfügung zu stellen haben, ein Risikomanagement der Wasserversorgungsanlage zu betreiben haben, im Fall der Nichteinhaltung von Anforderungen die Ursache zu klären und Abhilfe zu schaffen haben, Maßnahmenpläne aufzustellen haben, an Überwachungsmaßnahmen des Gesundheitsamtes oder der sonst zuständigen Behörde mitzuwirken und diese zu dulden haben,
+4. dass die Betreiber von Wasserversorgungsanlagen
+
+a) Anzeigepflichten in Bezug auf die Wasserversorgungsanlagen und ihren Betrieb unterliegen,
+
+b) bei der Planung, der Errichtung und dem Betrieb von Wasserversorgungsanlagen, insbesondere bei der Aufbereitung des Wassers, bestimmte Anforderungen und allgemein anerkannte Regeln der Technik einzuhalten haben,
+
+c) Wasser auf bestimmte Parameter hin zu untersuchen und zu bewerten und die Ergebnisse aufzuzeichnen, aufzubewahren, dem Gesundheitsamt oder der sonst zuständigen Behörde zu übermitteln oder auf deren Verlangen zur Verfügung zu stellen haben,
+
+d) ein Risikomanagement der Wasserversorgungsanlage zu betreiben haben,
+
+e) im Fall der Nichteinhaltung von Anforderungen die Ursache zu klären und Abhilfe zu schaffen haben,
+
+f) Maßnahmenpläne aufzustellen haben,
+
+g) an Überwachungsmaßnahmen des Gesundheitsamtes oder der sonst zuständigen Behörde mitzuwirken und diese zu dulden haben,
 
 5. welche Handlungs-, Unterlassungs-, Mitwirkungs- und Duldungspflichten den Betreibern von Wasserversorgungsanlagen über Nummer 4 hinaus obliegen,
 
-6. welche Anforderungen an Stoffe, Verfahren und Materialien bei der Gewinnung, Aufbereitung oder Verteilung einschließlich Speicherung des Wassers für den menschlichen Gebrauch bestehen, soweit die Stoffe, Verfahren und Materialien nicht den Vorschriften des Lebensmittel- und Futtermittelgesetzbuches unterliegen, und insbesondere, a)dass nur Aufbereitungsstoffe und Desinfektionsverfahren verwendet werden dürfen, die hinreichend wirksam sind, keine vermeidbaren oder unvertretbaren Auswirkungen auf Gesundheit und Umwelt haben und für die das Umweltbundesamt geprüft und festgestellt hat, dass die Aufbereitungsstoffe und Desinfektionsverfahren diese Anforderungen unter bestimmten einzuhaltenden Einsatzbedingungen und bei Beachtung bestimmter Dokumentations- und Untersuchungspflichten erfüllen, undb)welche Anforderungen an Werkstoffe und Materialien, die Kontakt mit dem Wasser für den menschlichen Gebrauch haben, bestehen und dass Werkstoffe und Materialien nur verwendet werden dürfen, wenn das Umweltbundesamt geprüft und in Bewertungsgrundlagen mit Prüfvorschriften und Positivlisten festgestellt hat, dass die Werkstoffe und Materialien diese Anforderungen erfüllen, dass nur Aufbereitungsstoffe und Desinfektionsverfahren verwendet werden dürfen, die hinreichend wirksam sind, keine vermeidbaren oder unvertretbaren Auswirkungen auf Gesundheit und Umwelt haben und für die das Umweltbundesamt geprüft und festgestellt hat, dass die Aufbereitungsstoffe und Desinfektionsverfahren diese Anforderungen unter bestimmten einzuhaltenden Einsatzbedingungen und bei Beachtung bestimmter Dokumentations- und Untersuchungspflichten erfüllen, und welche Anforderungen an Werkstoffe und Materialien, die Kontakt mit dem Wasser für den menschlichen Gebrauch haben, bestehen und dass Werkstoffe und Materialien nur verwendet werden dürfen, wenn das Umweltbundesamt geprüft und in Bewertungsgrundlagen mit Prüfvorschriften und Positivlisten festgestellt hat, dass die Werkstoffe und Materialien diese Anforderungen erfüllen,
+6. welche Anforderungen an Stoffe, Verfahren und Materialien bei der Gewinnung, Aufbereitung oder Verteilung einschließlich Speicherung des Wassers für den menschlichen Gebrauch bestehen, soweit die Stoffe, Verfahren und Materialien nicht den Vorschriften des Lebensmittel- und Futtermittelgesetzbuches unterliegen, und insbesondere,
+
+a) dass nur Aufbereitungsstoffe und Desinfektionsverfahren verwendet werden dürfen, die hinreichend wirksam sind, keine vermeidbaren oder unvertretbaren Auswirkungen auf Gesundheit und Umwelt haben und für die das Umweltbundesamt geprüft und festgestellt hat, dass die Aufbereitungsstoffe und Desinfektionsverfahren diese Anforderungen unter bestimmten einzuhaltenden Einsatzbedingungen und bei Beachtung bestimmter Dokumentations- und Untersuchungspflichten erfüllen, und
+
+b) welche Anforderungen an Werkstoffe und Materialien, die Kontakt mit dem Wasser für den menschlichen Gebrauch haben, bestehen und dass Werkstoffe und Materialien nur verwendet werden dürfen, wenn das Umweltbundesamt geprüft und in Bewertungsgrundlagen mit Prüfvorschriften und Positivlisten festgestellt hat, dass die Werkstoffe und Materialien diese Anforderungen erfüllen,
 
 7. welche Voraussetzungen, Inhalte und Verfahren für die Prüfungen und Feststellungen des Umweltbundesamtes nach Nummer 6 gelten,
 
+7a. nach welchem Verfahren Konformitätsbewertungsstellen nach der Delegierten Verordnung (EU) 2024/370 notifiziert werden,
+
 8. in welchen Fällen das Wasser für den menschlichen Gebrauch, das den Anforderungen nach Nummer 1 oder Nummer 6 nicht entspricht, nicht oder nur eingeschränkt abgegeben oder anderen nicht oder nur eingeschränkt zur Verfügung gestellt werden darf,
 
-9. in welchen Fällen und wie die zuständige Behörde oder die Betreiber von Wasserversorgungsanlagen die Bevölkerung zu informieren haben über a)den Namen, die Adresse und die Eigentumsstruktur des Betreibers sowie Angaben zu einer Kontaktstelle,b)die Wasserversorgung,c)die Beschaffenheit des Wassers für den menschlichen Gebrauch im Hinblick auf die in § 37 Absatz 1 genannten Anforderungen,d)Ergebnisse der vorgeschriebenen Untersuchungen des Wassers für den menschlichen Gebrauch nach einer aufgrund der Nummer 4 erlassenen Rechtsverordnung,e)die Überwachung der Beschaffenheit des Wassers für den menschlichen Gebrauch nach § 37 Absatz 3,f)Maßnahmen des Betreibers zur Aufrechterhaltung oder Wiederherstellung der Beschaffenheit des Wassers für den menschlichen Gebrauch im Hinblick auf die in § 37 Absatz 1 genannten Anforderungen,g)die Maßnahmen des Betreibers zur Anwendung des risikobasierten Ansatzes für sicheres Wasser für den menschlichen Gebrauch,h)einen gesundheits- und verantwortungsbewussten Umgang mit Wasser für den menschlichen Gebrauch,i)den Verbrauch von Wasser für den menschlichen Gebrauch,j)die Höhe und die Berechnungsgrundlagen des Entgelts für Wasser für den menschlichen Gebrauch undk)Verbraucherbeschwerden in Bezug auf Pflichten des Betreibers nach diesem Gesetz oder einer auf Grund dieses Gesetzes erlassenen Rechtsverordnung, soweit dem Betreiber die Informationen als Zusammenfassungen oder Statistiken vorliegen, den Namen, die Adresse und die Eigentumsstruktur des Betreibers sowie Angaben zu einer Kontaktstelle, die Wasserversorgung, die Beschaffenheit des Wassers für den menschlichen Gebrauch im Hinblick auf die in § 37 Absatz 1 genannten Anforderungen, Ergebnisse der vorgeschriebenen Untersuchungen des Wassers für den menschlichen Gebrauch nach einer aufgrund der Nummer 4 erlassenen Rechtsverordnung, die Überwachung der Beschaffenheit des Wassers für den menschlichen Gebrauch nach § 37 Absatz 3, Maßnahmen des Betreibers zur Aufrechterhaltung oder Wiederherstellung der Beschaffenheit des Wassers für den menschlichen Gebrauch im Hinblick auf die in § 37 Absatz 1 genannten Anforderungen, die Maßnahmen des Betreibers zur Anwendung des risikobasierten Ansatzes für sicheres Wasser für den menschlichen Gebrauch, einen gesundheits- und verantwortungsbewussten Umgang mit Wasser für den menschlichen Gebrauch, den Verbrauch von Wasser für den menschlichen Gebrauch, die Höhe und die Berechnungsgrundlagen des Entgelts für Wasser für den menschlichen Gebrauch und Verbraucherbeschwerden in Bezug auf Pflichten des Betreibers nach diesem Gesetz oder einer auf Grund dieses Gesetzes erlassenen Rechtsverordnung, soweit dem Betreiber die Informationen als Zusammenfassungen oder Statistiken vorliegen,
+9. in welchen Fällen und wie die zuständige Behörde oder die Betreiber von Wasserversorgungsanlagen die Bevölkerung zu informieren haben über
+
+a) den Namen, die Adresse und die Eigentumsstruktur des Betreibers sowie Angaben zu einer Kontaktstelle,
+
+b) die Wasserversorgung,
+
+c) die Beschaffenheit des Wassers für den menschlichen Gebrauch im Hinblick auf die in § 37 Absatz 1 genannten Anforderungen,
+
+d) Ergebnisse der vorgeschriebenen Untersuchungen des Wassers für den menschlichen Gebrauch nach einer aufgrund der Nummer 4 erlassenen Rechtsverordnung,
+
+e) die Überwachung der Beschaffenheit des Wassers für den menschlichen Gebrauch nach § 37 Absatz 3,
+
+f) Maßnahmen des Betreibers zur Aufrechterhaltung oder Wiederherstellung der Beschaffenheit des Wassers für den menschlichen Gebrauch im Hinblick auf die in § 37 Absatz 1 genannten Anforderungen,
+
+g) die Maßnahmen des Betreibers zur Anwendung des risikobasierten Ansatzes für sicheres Wasser für den menschlichen Gebrauch,
+
+h) einen gesundheits- und verantwortungsbewussten Umgang mit Wasser für den menschlichen Gebrauch,
+
+i) den Verbrauch von Wasser für den menschlichen Gebrauch,
+
+j) die Höhe und die Berechnungsgrundlagen des Entgelts für Wasser für den menschlichen Gebrauch und
+
+k) Verbraucherbeschwerden in Bezug auf Pflichten des Betreibers nach diesem Gesetz oder einer auf Grund dieses Gesetzes erlassenen Rechtsverordnung, soweit dem Betreiber die Informationen als Zusammenfassungen oder Statistiken vorliegen,
 
 10. dass und wie Angaben über die Gewinnung und die Beschaffenheit des Wassers für den menschlichen Gebrauch einschließlich personenbezogener Daten zu übermitteln sind, soweit diese Angaben für die Erfassung und die Überwachung der Beschaffenheit des Wassers für den menschlichen Gebrauch und der Wasserversorgung erforderlich sind,
 
@@ -1519,6 +2386,8 @@ Gemeinschaftseinrichtungen im Sinne dieses Gesetzes sind Einrichtungen, in denen
 12. in welchen Fällen und wie Untersuchungsstellen, die das Wasser für den menschlichen Gebrauch untersuchen, dem Gesundheitsamt Ergebnisse von solchen Untersuchungen oder dem Umweltbundesamt Daten in aggregierter Form über Untersuchungen von Wasser für den menschlichen Gebrauch zu melden haben und
 
 13. in welchen Fällen und wie die Betreiber von Wasserversorgungsanlagen und Installationsunternehmen dem Gesundheitsamt Feststellungen über eine gefährliche Beschaffenheit von Wasserversorgungsanlagen, insbesondere im Hinblick auf das Vorhandensein des Werkstoffs Blei, mitzuteilen haben.
+
+Die Rechtsverordnung bedarf des Einvernehmens mit dem Bundesministerium für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz, soweit in der Rechtsverordnung Regelungen zu Wasserversorgungsanlagen mit Wassergewinnung oder zu radioaktiven Stoffen im Wasser für den menschlichen Gebrauch getroffen werden. Das Bundesministerium für Gesundheit kann die Ermächtigung nach Satz 1 Nummer 7a durch Rechtsverordnung auf das Umweltbundesamt übertragen.
 
 (2) Das Bundesministerium für Gesundheit bestimmt durch Rechtsverordnung mit Zustimmung des Bundesrates,
 
@@ -1532,6 +2401,8 @@ Gemeinschaftseinrichtungen im Sinne dieses Gesetzes sind Einrichtungen, in denen
 
 5. dass für die Aufbereitung des in § 37 Absatz 2 Satz 1 bezeichneten Wassers nur Mittel und Verfahren verwendet werden dürfen, die vom Umweltbundesamt in einer Liste bekannt gemacht worden sind.
 
+Die Aufnahme von Mitteln und Verfahren zur Aufbereitung des in § 37 Absatz 2 Satz 2 bezeichneten Wassers in die Liste nach Nummer 5 erfolgt nur, wenn das Umweltbundesamt festgestellt hat, dass die Mittel und Verfahren mindestens den allgemein anerkannten Regeln der Technik entsprechen.
+
 (3) (weggefallen)
 
 ### § 39 — Untersuchungen, Maßnahmen der zuständigen Behörde
@@ -1544,9 +2415,15 @@ Gemeinschaftseinrichtungen im Sinne dieses Gesetzes sind Einrichtungen, in denen
 
 2. Gefahren für die menschliche Gesundheit abzuwenden, die von Wasser für den menschlichen Gebrauch im Sinne von § 37 Abs. 1 sowie von Wasser für und in Schwimm- oder Badebecken und Schwimm- oder Badeteichen im Sinne von § 37 Abs. 2 ausgehen können, insbesondere um das Auftreten oder die Weiterverbreitung übertragbarer Krankheiten zu verhindern.
 
+§ 16 Abs. 6 bis 8 gilt entsprechend.
+
 ### § 40 — Aufgaben des Umweltbundesamtes
 
-Das Umweltbundesamt hat im Rahmen dieses Gesetzes die Aufgabe, Konzeptionen zur Vorbeugung, Erkennung und Verhinderung der Weiterverbreitung von durch Wasser übertragbaren Krankheiten zu entwickeln. Beim Umweltbundesamt können zur Erfüllung dieser Aufgaben beratende Fachkommissionen eingerichtet werden, die Empfehlungen zum Schutz der menschlichen Gesundheit hinsichtlich der Anforderungen an die Qualität des in § 37 Abs. 1 und 2 bezeichneten Wassers sowie der insoweit notwendigen Maßnahmen abgeben können. Die Mitglieder dieser Kommissionen werden vom Bundesministerium für Gesundheit im Benehmen mit dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit sowie im Benehmen mit den jeweils zuständigen obersten Landesbehörden berufen. Vertreter des Bundesministeriums für Gesundheit, des Bundesministeriums für Umwelt, Naturschutz und nukleare Sicherheit und des Umweltbundesamtes nehmen mit beratender Stimme an den Sitzungen teil. Weitere Vertreter von Bundes- und Landesbehörden können daran teilnehmen.
+(1) Das Umweltbundesamt hat im Rahmen dieses Gesetzes die Aufgabe, Konzeptionen zur Vorbeugung, Erkennung und Verhinderung der Weiterverbreitung von durch Wasser übertragbaren Krankheiten zu entwickeln.
+
+(2) Beim Umweltbundesamt können zur Erfüllung dieser Aufgaben beratende Fachkommissionen eingerichtet werden, die Empfehlungen zum Schutz der menschlichen Gesundheit hinsichtlich der Anforderungen an die Qualität des in § 37 Abs. 1 und 2 bezeichneten Wassers sowie der insoweit notwendigen Maßnahmen abgeben können. Die Mitglieder dieser Kommissionen werden vom Bundesministerium für Gesundheit im Benehmen mit dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit sowie im Benehmen mit den jeweils zuständigen obersten Landesbehörden berufen. Vertreter des Bundesministeriums für Gesundheit, des Bundesministeriums für Umwelt, Naturschutz und nukleare Sicherheit und des Umweltbundesamtes nehmen mit beratender Stimme an den Sitzungen teil. Weitere Vertreter von Bundes- und Landesbehörden können daran teilnehmen.
+
+(3) Das Umweltbundesamt nimmt die Aufgaben der notifizierenden Behörde nach Artikel 3 der Delegierten Verordnung (EU) 2024/370 wahr.
 
 ### § 41 — Abwasser
 
@@ -1554,8 +2431,7 @@ Das Umweltbundesamt hat im Rahmen dieses Gesetzes die Aufgabe, Konzeptionen zur 
 
 (2) Die Landesregierungen werden ermächtigt, bezüglich des Abwassers durch Rechtsverordnung entsprechende Gebote und Verbote zur Verhütung übertragbarer Krankheiten zu erlassen. Die Landesregierungen können die Ermächtigung durch Rechtsverordnung auf andere Stellen übertragen. Das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 Abs. 1 Grundgesetz) kann insoweit eingeschränkt werden.
 
-## 8. Abschnitt: Gesundheitliche Anforderungen
-an das Personal beim Umgang mit Lebensmitteln
+## 8. Abschnitt: Gesundheitliche Anforderungen an das Personal beim Umgang mit Lebensmitteln
 
 ### § 42 — Tätigkeits- und Beschäftigungsverbote
 
@@ -1566,6 +2442,14 @@ an das Personal beim Umgang mit Lebensmitteln
 2. an infizierten Wunden oder an Hautkrankheiten erkrankt sind, bei denen die Möglichkeit besteht, dass deren Krankheitserreger über Lebensmittel übertragen werden können,
 
 3. die Krankheitserreger Shigellen, Salmonellen, enterohämorrhagische Escherichia coli oder Choleravibrionen ausscheiden,
+
+dürfen nicht tätig sein oder beschäftigt werden
+
+a) beim Herstellen, Behandeln oder Inverkehrbringen der in Absatz 2 genannten Lebensmittel, wenn sie dabei mit diesen in Berührung kommen, oder
+
+b) in Küchen von Gaststätten und sonstigen Einrichtungen mit oder zur Gemeinschaftsverpflegung.
+
+Satz 1 gilt entsprechend für Personen, die mit Bedarfsgegenständen, die für die dort genannten Tätigkeiten verwendet werden, so in Berührung kommen, dass eine Übertragung von Krankheitserregern auf die Lebensmittel im Sinne des Absatzes 2 zu befürchten ist. Die Sätze 1 und 2 gelten nicht für den privaten hauswirtschaftlichen Bereich.
 
 (2) Lebensmittel im Sinne des Absatzes 1 sind
 
@@ -1601,6 +2485,8 @@ an das Personal beim Umgang mit Lebensmitteln
 
 2. nach der Belehrung im Sinne der Nummer 1 in Textform erklärt haben, dass ihnen keine Tatsachen für ein Tätigkeitsverbot bei ihnen bekannt sind.
 
+Liegen Anhaltspunkte vor, dass bei einer Person Hinderungsgründe nach § 42 Abs. 1 bestehen, so darf die Bescheinigung erst ausgestellt werden, wenn durch ein ärztliches Zeugnis nachgewiesen ist, dass Hinderungsgründe nicht oder nicht mehr bestehen.
+
 (2) Treten bei Personen nach Aufnahme ihrer Tätigkeit Hinderungsgründe nach § 42 Abs. 1 auf, sind sie verpflichtet, dies ihrem Arbeitgeber oder Dienstherrn unverzüglich mitzuteilen.
 
 (3) Werden dem Arbeitgeber oder Dienstherrn Anhaltspunkte oder Tatsachen bekannt, die ein Tätigkeitsverbot nach § 42 Abs. 1 begründen, so hat dieser unverzüglich die zur Verhinderung der Weiterverbreitung der Krankheitserreger erforderlichen Maßnahmen einzuleiten.
@@ -1613,11 +2499,9 @@ an das Personal beim Umgang mit Lebensmitteln
 
 (7) Das Bundesministerium für Gesundheit wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Untersuchungen und weitergehende Anforderungen vorzuschreiben oder Anforderungen einzuschränken, wenn Rechtsakte der Europäischen Union dies erfordern.
 
-## 9. Abschnitt: Tätigkeiten mit
-Krankheitserregern
+## 9. Abschnitt: Tätigkeiten mit Krankheitserregern
 
-### § 44 — Erlaubnispflicht für Tätigkeiten mit
-Krankheitserregern
+### § 44 — Erlaubnispflicht für Tätigkeiten mit Krankheitserregern
 
 Wer Krankheitserreger in den Geltungsbereich dieses Gesetzes verbringen, sie ausführen, aufbewahren, abgeben oder mit ihnen arbeiten will, bedarf einer Erlaubnis der zuständigen Behörde.
 
@@ -1627,11 +2511,23 @@ Wer Krankheitserreger in den Geltungsbereich dieses Gesetzes verbringen, sie aus
 
 (2) Eine Erlaubnis nach § 44 ist nicht erforderlich für
 
-1. Sterilitätsprüfungen, Bestimmung der Koloniezahl und sonstige Arbeiten zur mikrobiologischen Qualitätssicherung bei der Herstellung, Prüfung und der Überwachung des Verkehrs mita)Arzneimitteln,b)Tierarzneimitteln,c)Medizinprodukten, Arzneimitteln, Tierarzneimitteln, Medizinprodukten,
+1. Sterilitätsprüfungen, Bestimmung der Koloniezahl und sonstige Arbeiten zur mikrobiologischen Qualitätssicherung bei der Herstellung, Prüfung und der Überwachung des Verkehrs mit
+
+a) Arzneimitteln,
+
+b) Tierarzneimitteln,
+
+c) Medizinprodukten,
 
 2. Sterilitätsprüfungen, Bestimmung der Koloniezahl und sonstige Arbeiten zur mikrobiologischen Qualitätssicherung, soweit diese nicht dem spezifischen Nachweis von Krankheitserregern dienen und dazu Verfahrensschritte zur gezielten Anreicherung oder gezielten Vermehrung von Krankheitserregern beinhalten,
 
-3. Sterilitätsprüfungen, Bestimmung der Koloniezahl und sonstige Arbeiten zur mikrobiologischen Qualitätssicherung, wenn a)diese durch die in Absatz 1 bezeichneten Personen durchgeführt werden,b)der Qualitätssicherung von mikrobiologischen Untersuchungen nach Absatz 1 dienen undc)von der jeweiligen Berufskammer vorgesehen sind. diese durch die in Absatz 1 bezeichneten Personen durchgeführt werden, der Qualitätssicherung von mikrobiologischen Untersuchungen nach Absatz 1 dienen und von der jeweiligen Berufskammer vorgesehen sind.
+3. Sterilitätsprüfungen, Bestimmung der Koloniezahl und sonstige Arbeiten zur mikrobiologischen Qualitätssicherung, wenn
+
+a) diese durch die in Absatz 1 bezeichneten Personen durchgeführt werden,
+
+b) der Qualitätssicherung von mikrobiologischen Untersuchungen nach Absatz 1 dienen und
+
+c) von der jeweiligen Berufskammer vorgesehen sind.
 
 (3) Die zuständige Behörde hat Personen für sonstige Arbeiten zur mikrobiologischen Qualitätssicherung, die auf die primäre Anzucht auf Selektivmedien beschränkt sind, von der Erlaubnispflicht nach § 44 freizustellen, wenn die Personen im Rahmen einer mindestens zweijährigen Tätigkeit auf dem Gebiet der mikrobiologischen Qualitätssicherung oder im Rahmen einer staatlich geregelten Ausbildung die zur Ausübung der beabsichtigten Tätigkeiten erforderliche Sachkunde erworben haben.
 
@@ -1641,8 +2537,7 @@ Wer Krankheitserreger in den Geltungsbereich dieses Gesetzes verbringen, sie aus
 
 Der Erlaubnis nach § 44 bedarf nicht, wer unter Aufsicht desjenigen, der eine Erlaubnis besitzt oder nach § 45 keiner Erlaubnis bedarf, tätig ist.
 
-### § 47 — Versagungsgründe, Voraussetzungen für die
-Erlaubnis
+### § 47 — Versagungsgründe, Voraussetzungen für die Erlaubnis
 
 (1) Die Erlaubnis ist zu versagen, wenn der Antragsteller
 
@@ -1655,6 +2550,8 @@ Erlaubnis
 1. den Abschluss eines Studiums der Human-, Zahn- oder Veterinärmedizin, der Pharmazie oder den Abschluss eines naturwissenschaftlichen Fachhochschul- oder Universitätsstudiums mit mikrobiologischen Inhalten und
 
 2. eine mindestens zweijährige hauptberufliche Tätigkeit mit Krankheitserregern unter Aufsicht einer Person, die im Besitz der Erlaubnis zum Arbeiten mit Krankheitserregern ist,
+
+nachgewiesen. Die zuständige Behörde hat auch eine andere, mindestens zweijährige hauptberufliche Tätigkeit auf dem Gebiet der Bakteriologie, Mykologie, Parasitologie oder Virologie als Nachweis der Sachkenntnis nach Nummer 2 anzuerkennen, wenn der Antragsteller bei dieser Tätigkeit eine gleichwertige Sachkenntnis erworben hat.
 
 (3) Die Erlaubnis ist auf bestimmte Tätigkeiten und auf bestimmte Krankheitserreger zu beschränken und mit Auflagen zu verbinden, soweit dies zur Verhütung übertragbarer Krankheiten erforderlich ist. Die zuständige Behörde kann Personen, die ein naturwissenschaftliches Fachhochschul- oder Universitätsstudium ohne mikrobiologische Inhalte oder ein ingenieurwissenschaftliches Fachhochschul- oder Universitätsstudium mit mikrobiologischen Inhalten abgeschlossen haben oder die die Voraussetzungen nach Absatz 2 Satz 1 Nr. 2 nur teilweise erfüllen, eine Erlaubnis nach Satz 1 erteilen, wenn der Antragsteller für den eingeschränkten Tätigkeitsbereich eine ausreichende Sachkenntnis erworben hat.
 
@@ -1673,6 +2570,8 @@ Die Erlaubnis nach § 44 kann außer nach den Vorschriften des Verwaltungsverfah
 2. Angaben zu Art und Umfang der beabsichtigten Tätigkeiten sowie Entsorgungsmaßnahmen,
 
 3. Angaben zur Beschaffenheit der Räume und Einrichtungen.
+
+Soweit die Angaben in einem anderen durch Bundesrecht geregelten Verfahren bereits gemacht wurden, kann auf die dort vorgelegten Unterlagen Bezug genommen werden. Die Anzeigepflicht gilt nicht für Personen, die auf der Grundlage des § 46 tätig sind.
 
 (2) Mit Zustimmung der zuständigen Behörde können die Tätigkeiten im Sinne von § 44 vor Ablauf der Frist aufgenommen werden.
 
@@ -1717,6 +2616,8 @@ Krankheitserreger sowie Material, das Krankheitserreger enthält, dürfen nur an
 1. über die an die Beschaffenheit der Räume und Einrichtungen zu stellenden Anforderungen sowie
 
 2. über die Sicherheitsmaßnahmen, die bei Tätigkeiten nach § 44 zu treffen sind,
+
+zu erlassen, soweit dies zum Schutz der Bevölkerung vor übertragbaren Krankheiten erforderlich ist.
 
 (2) In der Rechtsverordnung nach Absatz 1 kann zum Zwecke der Überwachung der Tätigkeiten auch vorgeschrieben werden, dass bei bestimmten Tätigkeiten Verzeichnisse zu führen und Berichte über die durchgeführten Tätigkeiten der zuständigen Behörde vorzulegen sowie bestimmte Wahrnehmungen dem Gesundheitsamt zu melden sind, soweit dies zur Verhütung oder Bekämpfung übertragbarer Krankheiten erforderlich ist.
 
@@ -1782,6 +2683,8 @@ Rechtsverordnungen nach diesem Gesetz können auch zum Zwecke der Angleichung de
 
 3. die erwerbstätige Person dadurch einen Verdienstausfall erleidet.
 
+Anspruchsberechtigte haben gegenüber der zuständigen Behörde, auf Verlangen des Arbeitgebers auch diesem gegenüber, darzulegen, dass sie in diesem Zeitraum keine zumutbare Betreuungsmöglichkeit für das Kind sicherstellen können. Ein Anspruch besteht nicht, soweit eine Schließung ohnehin wegen der Schul- oder Betriebsferien erfolgen würde. Im Fall, dass das Kind in Vollzeitpflege nach § 33 des Achten Buches Sozialgesetzbuch in den Haushalt aufgenommen wurde, steht der Anspruch auf Entschädigung den Pflegeeltern zu. Der Anspruch nach Satz 1 besteht in Bezug auf die dort genannten Maßnahmen auch unabhängig von einer durch den Deutschen Bundestag nach § 5 Absatz 1 Satz 1 festgestellten epidemischen Lage von nationaler Tragweite, soweit diese zur Verhinderung der Verbreitung der Coronavirus-Krankheit-2019 (COVID-19) im Zeitraum bis zum Ablauf des 23. September 2022 erfolgen.
+
 (2) Die Entschädigung bemisst sich nach dem Verdienstausfall. Für die ersten sechs Wochen wird sie in Höhe des Verdienstausfalls gewährt. Vom Beginn der siebenten Woche an wird die Entschädigung abweichend von Satz 2 in Höhe von 67 Prozent des der erwerbstätigen Person entstandenen Verdienstausfalls gewährt; für einen vollen Monat wird höchstens ein Betrag von 2 016 Euro gewährt. Im Fall des Absatzes 1a wird die Entschädigung von Beginn an in der in Satz 3 bestimmten Höhe gewährt. Für jede erwerbstätige Person wird die Entschädigung nach Satz 4 für die Dauer der vom Deutschen Bundestag nach § 5 Absatz 1 Satz 1 festgestellten epidemischen Lage von nationaler Tragweite und für den in Absatz 1a Satz 5 genannten Zeitraum unabhängig von der Anzahl der Kinder für längstens zehn Wochen pro Jahr gewährt, für eine erwerbstätige Person, die ihr Kind allein beaufsichtigt, betreut oder pflegt, längstens für 20 Wochen pro Jahr.
 
 (3) Als Verdienstausfall gilt das Arbeitsentgelt, das dem Arbeitnehmer bei der für ihn maßgebenden regelmäßigen Arbeitszeit zusteht, vermindert um Steuern und Beiträge zur Sozialversicherung sowie zur Arbeitsförderung oder entsprechende Aufwendungen zur sozialen Sicherung in angemessenem Umfang (Netto-Arbeitsentgelt). Bei der Ermittlung des Arbeitsentgelts sind die Regelungen des § 4 Absatz 1, 1a und 4 des Entgeltfortzahlungsgesetzes entsprechend anzuwenden. Für die Berechnung des Verdienstausfalls ist die Netto-Entgeltdifferenz in entsprechender Anwendung des § 106 des Dritten Buches Sozialgesetzbuch zu bilden. Der Betrag erhöht sich um das Kurzarbeitergeld und um das Zuschuss-Wintergeld, auf das der Arbeitnehmer Anspruch hätte, wenn er nicht aus den in Absatz 1 genannten Gründen an der Arbeitsleistung verhindert wäre. Satz 1 gilt für die Berechnung des Verdienstausfalls bei den in Heimarbeit Beschäftigten und bei Selbständigen entsprechend mit der Maßgabe, dass bei den in Heimarbeit Beschäftigten das im Durchschnitt des letzten Jahres vor Einstellung der verbotenen Tätigkeit oder vor der Absonderung verdiente monatliche Arbeitsentgelt und bei Selbständigen ein Zwölftel des Arbeitseinkommens (§ 15 des Vierten Buches Sozialgesetzbuch) aus der entschädigungspflichtigen Tätigkeit zugrunde zu legen ist.
@@ -1804,6 +2707,8 @@ Rechtsverordnungen nach diesem Gesetz können auch zum Zwecke der Angleichung de
 
 4. das Arbeitslosengeld in der Höhe, in der diese Leistung dem Entschädigungsberechtigten ohne Anwendung der Vorschriften über das Ruhen des Anspruchs auf Arbeitslosengeld bei Sperrzeit nach dem Dritten Buch Sozialgesetzbuch sowie des § 66 des Ersten Buches Sozialgesetzbuch in der jeweils geltenden Fassung hätten gewährt werden müssen.
 
+Liegen die Voraussetzungen für eine Anrechnung sowohl nach Nummer 3 als auch nach Nummer 4 vor, so ist der höhere Betrag anzurechnen.
+
 (9) Der Anspruch auf Entschädigung geht insoweit, als dem Entschädigungsberechtigten Arbeitslosengeld oder Kurzarbeitergeld für die gleiche Zeit zu gewähren ist, auf die Bundesagentur für Arbeit über. Die bei der Gewährung von Kurzarbeitergeld auf die Bundesagentur für Arbeit übergegangenen Entschädigungsansprüche können auf der Grundlage von Vereinbarungen der Bundesagentur für Arbeit mit den Ländern in einem pauschalierten Verfahren geltend gemacht werden. Das Eintreten eines Tatbestandes nach Absatz 1 oder Absatz 1a unterbricht nicht den Bezug von Arbeitslosengeld oder Kurzarbeitergeld, wenn die weiteren Voraussetzungen nach dem Dritten Buch Sozialgesetzbuch erfüllt sind.
 
 (10) Ein auf anderen gesetzlichen Vorschriften beruhender Anspruch auf Ersatz des Verdienstausfalls, der dem Entschädigungsberechtigten durch das Verbot der Ausübung seiner Erwerbstätigkeit oder durch die Absonderung erwachsen ist, geht insoweit auf das zur Gewährung der Entschädigung verpflichtete Land über, als dieses dem Entschädigungsberechtigten nach diesem Gesetz Leistungen zu gewähren hat.
@@ -1819,6 +2724,8 @@ Rechtsverordnungen nach diesem Gesetz können auch zum Zwecke der Angleichung de
 1. bei einer Entschädigung nach § 56 Abs. 2 Satz 2 das Arbeitsentgelt, das der Verdienstausfallentschädigung nach § 56 Abs. 3 vor Abzug von Steuern und Beitragsanteilen zur Sozialversicherung oder entsprechender Aufwendungen zur sozialen Sicherung zugrunde liegt,
 
 2. bei einer Entschädigung nach § 56 Abs. 2 Satz 3 80 vom Hundert des dieser Entschädigung zugrunde liegenden Arbeitsentgelts oder Arbeitseinkommens.
+
+Das entschädigungspflichtige Land trägt die Beiträge zur gesetzlichen Rentenversicherung allein. Zahlt der Arbeitgeber für die zuständige Behörde die Entschädigung aus, gelten die Sätze 2 und 3 entsprechend; die zuständige Behörde hat ihm auf Antrag die entrichteten Beiträge zu erstatten. Die Erstattung umfasst auch Beiträge, die nach § 172 des Sechsten Buches Sozialgesetzbuch vom Arbeitgeber entrichtet wurden.
 
 (2) Für Personen, denen nach § 56 Absatz 1 Satz 2 eine Entschädigung zu gewähren ist, besteht eine Versicherungspflicht in der gesetzlichen Krankenversicherung, in der sozialen Pflegeversicherung und nach dem Dritten Buch Sozialgesetzbuch sowie eine Pflicht zur Leistung der aufgrund der Teilnahme an den Ausgleichsverfahren nach § 1 oder § 12 des Aufwendungsausgleichsgesetzes und nach § 358 des Dritten Buches Sozialgesetzbuch zu entrichtenden Umlagen fort. Absatz 1 Satz 2 bis 4 gilt entsprechend; die Erstattung umfasst auch Beiträge, die nach § 249b des Fünften Buches Sozialgesetzbuch vom Arbeitgeber entrichtet wurden.
 
@@ -1858,6 +2765,8 @@ Ansprüche nach den §§ 56 bis 58 richten sich gegen das Land,
 
 3. in dem Einrichtungen zur Betreuung von Kindern, Schulen oder Einrichtungen für Menschen mit Behinderungen vorübergehend geschlossen wurden, deren Betreten untersagt wurde, Schul- oder Betriebsferien angeordnet oder verlängert wurden, die Präsenzpflicht in einer Schule aufgehoben, der Zugang zum Kinderbetreuungsangebot eingeschränkt oder eine behördliche Empfehlung abgegeben wurde, vom Besuch einer Einrichtung zur Betreuung von Kindern, einer Schule oder einer Einrichtung für Menschen mit Behinderungen abzusehen.
 
+Ansprüche nach § 65 richten sich gegen das Land, in dem der Schaden verursacht worden ist.
+
 ### § 67 — Pfändung
 
 Die nach § 56 Abs. 2 Satz 2 und 3 zu zahlenden Entschädigungen können nach den für das Arbeitseinkommen geltenden Vorschriften der Zivilprozessordnung gepfändet werden.
@@ -1895,6 +2804,8 @@ Für Streitigkeiten über Ansprüche nach den §§ 56 bis 58 und 65 gegen das na
 8. Kosten für die Durchführung von Schutzmaßnahmen nach den §§ 29 und 30,
 
 9. Kosten für ärztliche Untersuchungen nach § 20 Absatz 12 Satz 2, § 20a Absatz 5 Satz 2, § 36 Absatz 5 Satz 1 und 3, Absatz 6 Satz 2, Absatz 7 Satz 2 und Absatz 10 Satz 2.
+
+In einer Rechtsverordnung nach § 13 Absatz 2 Satz 7 kann im Einvernehmen mit dem Bundesministerium der Finanzen vorgesehen werden, dass der Bund sich im Hinblick auf die Durchführung der Erhebung durch das Robert Koch-Institut anteilig an der Kostentragung beteiligt. Soweit ein anderer Kostenträger zur Kostentragung verpflichtet ist oder solange dies noch nicht feststeht, können die entsprechenden Kosten vorläufig aus öffentlichen Mitteln bestritten werden. Der andere Kostenträger ist zur Erstattung der Kosten verpflichtet.
 
 (2) Wer die öffentlichen Mittel aufzubringen hat, bleibt, soweit nicht bundesgesetzlich geregelt, der Regelung durch die Länder vorbehalten.
 
@@ -2028,7 +2939,7 @@ Für Streitigkeiten über Ansprüche nach den §§ 56 bis 58 und 65 gegen das na
 
 (4) Handelt der Täter in den Fällen der Absätze 1 oder 2 fahrlässig, so ist die Strafe Freiheitsstrafe bis zu einem Jahr oder Geldstrafe.
 
-(5) Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer entgegen § 24 Satz 1, auch in Verbindung mit Satz 2, dieser auch in Verbindung mit einer Rechtsverordnung nach § 15 Abs. 1, eine Person behandelt.
+(5) Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer entgegen § 24 Absatz 1 Satz 1, auch in Verbindung § 15 Absatz 1 Satz 2, eine Person behandelt.
 
 ### § 75a — Weitere Strafvorschriften
 
@@ -2047,6 +2958,8 @@ Für Streitigkeiten über Ansprüche nach den §§ 56 bis 58 und 65 gegen das na
 2. eine in Absatz 1 Nummer 2 bezeichnete nicht richtige Bescheinigung oder
 
 3. eine in Absatz 2 bezeichnete Dokumentation
+
+zur Täuschung im Rechtsverkehr gebraucht.
 
 ### § 76 — Einziehung
 
@@ -2068,4 +2981,24 @@ Gegenstände, auf die sich eine Straftat nach § 75 Abs. 1 oder 3 bezieht, könn
 
 (6) Bis zum Inkrafttreten einer Rechtsverordnung nach § 4 des Tiergesundheitsgesetzes gilt § 27 Absatz 3 Satz 1 Nummer 2 in der bis zum Ablauf des 9. März 2026 geltenden Fassung.
 
-### Anlage — (zu § 5b Absatz 4)
+### Anlage — (zu § 5b Absatz 4) Maskentypen nach § 5b Absatz 4
+
+(Fundstelle: BGBl. I 2021, 1175 – 1176)
+
+| Maskentyp | Standard (Teil der Kennzeichnung) | Weitere Kennzeichnungsmerkmale | Zielland |
+| --- | --- | --- | --- |
+| PSA gemäß Verordnung (EU) 2016/425 |  |  |  |
+| FFP1 | CE-Kennzeichnung mit nachgestellter Kennnummer der notifizierten Stelle | gemäß Verordnung (EU) 2016/425, z. B. Schutzklasse FFP1 Gebrauchsdauer Herstellerangaben Verweis auf DIN EN 149:2001+A1:2009 oder vergleichbar EU-Konformitätserklärung Anleitung und Information | EU |
+| FFP2 oder vergleichbar | CE-Kennzeichnung mit nachgestellter Kennnummer der notifizierten Stelle | gemäß Verordnung (EU) 2016/425, z. B. Schutzklasse FFP2 Gebrauchsdauer Herstellerangaben Verweis auf DIN EN 149:2001+A1:2009 oder vergleichbar EU-Konformitätserklärung Anleitung und Information | EU |
+| FFP3 oder vergleichbar | CE-Kennzeichnung mit nachgestellter Kennnummer der notifizierten Stelle | gemäß Verordnung (EU) 2016/425, z. B. Schutzklasse FFP3 Gebrauchsdauer Herstellerangaben Verweis auf DIN EN 149:2001+A1:2009 oder vergleichbar EU-Konformitätserklärung Anleitung und Information | EU |
+| PSA gemäß § 9 Absatz 1 MedBVSV |  |  |  |
+| N95 | NIOSH-42CFR84 | Modellnummer Lot-Nummer Maskentyp Herstellerangaben TC-Zulassungsnummer | USA und Kanada |
+| P2 | AS/NZS 1716-2012 | Identifizierungsnummer oder Logo der Konformitätsbewertungsstellen | Australien und Neuseeland |
+| DS2 | JMHLW-Notification 214, 2018 | https://www.baua.de/DE/Themen/Arbeitsgestaltung-im-Betrieb/Coronavirus/pdf/Kennzeichnung-Masken.pdf?__blob=publicationFile&v=10 https://www.jaish.gr.jp/horei/hor1-y/hor1-y-13-11-3_1.pdf https://www.jaish.gr.jp/horei/hor1-y/hor1-y-13-11-3_2.pdf | Japan |
+| N 100 | NIOSH-42CFR84 | Modellnummer Lot-Nummer Maskentyp Herstellerangaben TC-Zulassungsnummer | USA und Kanada |
+| PSA gemäß § 9 Absatz 2 MedBVSV |  |  |  |
+| CPA | Prüfgrundsatz für Corona SARS-Cov-2 Pandemie Atemschutzmasken (CPA) | Bescheinigung der Marktüberwachungsbehörde nach § 9 Absatz 3 MedBVSV | Deutschland |
+| Mund-Nasen-Schutz gemäß Richtlinie 93/42/EWG |  |  |  |
+| MNS | CE-Kennzeichnung | DIN EN 14863 |  |
+| Corona Pandemie Infektionsschutzmasken |  |  |  |
+| CPI | BMG/BfArM/TüV-Prüfgrundsätze | Vom Bund im Rahmen seiner hoheitlichen Aufgaben nach § 1 Absatz 1 und 2 der Verordnung vom 8. April 2020 (BAnz AT 09.04.2020 V3) beschaffte Schutzmasken. | Deutschland |

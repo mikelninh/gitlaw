@@ -1,5 +1,4 @@
-# Verordnung über die Umstellung von Schuldverhältnissen und dinglichen
-Rechten im Saarland
+# Verordnung über die Umstellung von Schuldverhältnissen und dinglichen Rechten im Saarland
 
 **Abkürzung:** SchuldSaarUmstV
 **Ausfertigungsdatum:** 1959-06-26
@@ -39,6 +38,8 @@ In Franken bleiben bestehen
 ### § 4
 
 (1) Auf Franken lautende Hypotheken werden in der Weise umgestellt, daß an Stelle von 100 Franken 0,8507 Deutsche Mark aus dem Grundstück zu zahlen ist. Das gleiche gilt für vor dem 20. November 1947 bestellte Hypotheken, die auf Franken umgestellt, im Grundbuch aber noch nicht in Franken eingetragen worden sind.
+
+(2) Soweit die durch eine Hypothek gesicherte Forderung in Frankreich bestehenbleibt, wird die Hypothek nicht nach Absatz 1 umgestellt. Vereinigt sich eine nach Satz 1 von der Umstellung ausgenommene Hypothek mit dem Eigentum, so wird sie im Zeitpunkt der Vereinigung nach Absatz 1 auf Deutsche Mark umgestellt.
 
 (3) Zur Eintragung des nach Absatz 1 in Deutscher Mark sich ergebenden Nennbetrages einer Hypothek in das Grundbuch bedarf es der Bewilligung des Gläubigers und des Eigentümers. Der Vorlegung des Hypothekenbriefes bedarf es zur Berichtigung des Grundbuches nicht.
 

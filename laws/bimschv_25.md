@@ -1,9 +1,9 @@
-# Fünfundzwanzigste Verordnung zur Durchführung
-des Bundes-Immissionsschutzgesetzes
+# Fünfundzwanzigste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes
 
 **Abkürzung:** BImSchV 25
 **Ausfertigungsdatum:** 1996-11-08
-**Stand:** Neugefasst durch Bek. v. 30.7.2014 I 1316;
+**Stand:** geändert durch Art. 4 V v. 24.3.2017 I 656
+**Hinweis:** Neugefasst durch Bek. v. 30.7.2014 I 1316;
 
 ---
 
@@ -19,9 +19,13 @@ Diese Verordnung gilt für die Errichtung, die Beschaffenheit und den Betrieb vo
 
 Im Sinne dieser Verordnung bedeuten:
 
-1. Abgase: die Trägergase mit festen, flüssigen oder gasförmigen Emissionen;
+1. Abgase:
 
-2. Emissionen: die von Anlagen ausgehenden Luftverunreinigungen; sie werden angegeben als Massenkonzentration in der Einheit Milligramm je Kubikmeter, bezogen auf das unverdünnte Abgasvolumen im Normzustand (273,15 Kelvin, 1 013 Hektopascal) nach Abzug des Feuchtegehaltes an Wasserdampf, oder als Massenverhältnis in der Einheit Kilogramm je Tonne Produkt.
+die Trägergase mit festen, flüssigen oder gasförmigen Emissionen;
+
+2. Emissionen:
+
+die von Anlagen ausgehenden Luftverunreinigungen; sie werden angegeben als Massenkonzentration in der Einheit Milligramm je Kubikmeter, bezogen auf das unverdünnte Abgasvolumen im Normzustand (273,15 Kelvin, 1 013 Hektopascal) nach Abzug des Feuchtegehaltes an Wasserdampf, oder als Massenverhältnis in der Einheit Kilogramm je Tonne Produkt.
 
 ### § 3 — Anlagen nach dem Sulfatverfahren
 

@@ -2,7 +2,8 @@
 
 **Abkürzung:** BEHG
 **Ausfertigungsdatum:** 2019-12-12
-**Stand:** Zuletzt geändert durch Art. 2 G v. 27.2.2025 I Nr. 70
+**Stand:** Zuletzt geändert durch Art. 1 G v. 30.11.2026 I Nr. 359
+**Hinweis:** § 11 Abs. 1 u. 2 tritt gem. § 24 Abs. 2 dieses G am ersten Tag des Monats in Kraft, der auf den Tag folgt, an dem die Europäische Kommission die zu § 11 Abs. 1 und 2 erforderliche beihilferechtliche Genehmigung erteilt hat. Frühestens jedoch am Tag nach der Verkündung dieses G. § 11 Abs. 2 ist gem. § 24 Abs. 2 dieses G iVm Bek. v. 24.11.2022 I 2098 mWv 1.12.2022 in Kraft getreten. § 24 gem. Art. 2 Nr. 14 G v. 27.2.2025 I Nr. 70 mWv 6.3.2025 neu gefasst, dadurch ist die bedingte Inkraftsetzung des § 11 Abs. 1 aufgehoben. § 11 Abs. 1 idF d. Art. 2 Nr. 6 G v. 27.2.2025 I Nr. 70 mWv 6.3.2025 in Kraft getreten.
 
 ---
 
@@ -30,6 +31,8 @@ Zweck dieses Gesetzes ist es, die Grundlagen für den Handel mit Emissionszertif
 
 2. Nummer 8.1.2 mit dem Hauptbrennstoff Altöl
 
+des Anhangs 1 zu der Verordnung über genehmigungsbedürftige Anlagen in der Fassung der Bekanntmachung vom 31. Mai 2017 (BGBl. I S. 1440), die zuletzt durch Artikel 1 der Verordnung vom 12. November 2024 (BGBl. 2024 I Nr. 355) geändert worden ist einer Genehmigung bedürfen, und der Betreiber einer solchen Anlage nicht der Pflicht zur Abgabe von Berechtigungen nach § 7 Absatz 1 des Treibhausgas-Emissionshandelsgesetzes unterliegt.
+
 (3) Dieses Gesetz gilt auch für Aufgaben im Zusammenhang mit Maßnahmen nach diesem Gesetz zur Kompensation der Doppelerfassung von Emissionen im EU-Emissionshandel und mit Maßnahmen zum Erhalt der internationalen Wettbewerbsfähigkeit sowie zum Ausgleich unzumutbarer Härten.
 
 > (+++ § 2 Abs. 3: Zur Geltung vgl. § 17 Abs. 2 +++)
@@ -38,27 +41,53 @@ Zweck dieses Gesetzes ist es, die Grundlagen für den Handel mit Emissionszertif
 
 Im Sinne dieses Gesetzes ist oder sind:
 
-1. Brennstoffemission: die Menge Kohlendioxid in Tonnen, die bei einer Verbrennung von Brennstoffen nach Anlage 1 freigesetzt werden kann und dem Verantwortlichen infolge des Inverkehrbringens nach § 2 Absatz 2 oder 2a zugerechnet wird;
+1. Brennstoffemission:
 
-2. Emissionszertifikat: das Zertifikat, das zur Emission einer Tonne Treibhausgase in Tonnen Kohlendioxidäquivalent in einem bestimmten Zeitraum berechtigt;
+die Menge Kohlendioxid in Tonnen, die bei einer Verbrennung von Brennstoffen nach Anlage 1 freigesetzt werden kann und dem Verantwortlichen infolge des Inverkehrbringens nach § 2 Absatz 2 oder 2a zugerechnet wird;
 
-3. Verantwortlicher: in den Fällen des a)§ 2 Absatz 2 Satz 1 die natürliche oder juristische Person oder Personengesellschaft, die für die dort genannten Tatbestände als Steuerschuldner definiert ist,b)§ 2 Absatz 2 Satz 2 abweichend von Nummer 1 der Erlaubnisinhaber gemäß § 37 Absatz 1 Satz 1 des Energiesteuergesetzes,c)§ 2 Absatz 2a Satz 1 der Betreiber der Anlage,d)§ 7 Absatz 4 Satz 1 des Energiesteuergesetzes der an die Stelle des Steuerlagerinhabers tretende Dritte (Einlagerer); § 2 Absatz 2 Satz 1 die natürliche oder juristische Person oder Personengesellschaft, die für die dort genannten Tatbestände als Steuerschuldner definiert ist, § 2 Absatz 2 Satz 2 abweichend von Nummer 1 der Erlaubnisinhaber gemäß § 37 Absatz 1 Satz 1 des Energiesteuergesetzes, § 2 Absatz 2a Satz 1 der Betreiber der Anlage, § 7 Absatz 4 Satz 1 des Energiesteuergesetzes der an die Stelle des Steuerlagerinhabers tretende Dritte (Einlagerer);
+2. Emissionszertifikat:
 
-4. EU-Emissionshandel: das unionsweite System zur Erfassung und Begrenzung von Treibhausgasemissionen, geregelt durch die Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates vom 13. Oktober 2003 über ein System für den Handel mit Treibhausgasemissionszertifikaten in der Gemeinschaft und zur Änderung der Richtlinie 96/61/EG des Rates (ABl. L 275 vom 25.10.2003, S. 32; L 140 vom 14.5.2014, S. 177), die zuletzt durch die Verordnung (EU) 2024/795 vom 29. Februar 2024 (ABl. L, 2024/795, 29.2.2024) geändert worden ist, in der jeweils geltenden Fassung;
+das Zertifikat, das zur Emission einer Tonne Treibhausgase in Tonnen Kohlendioxidäquivalent in einem bestimmten Zeitraum berechtigt;
 
-5. EU-Klimaschutzverordnung: die Verordnung (EU) 2018/842 des Europäischen Parlaments und des Rates vom 30. Mai 2018 zur Festlegung verbindlicher nationaler Jahresziele für die Reduzierung der Treibhausgasemissionen im Zeitraum 2021 bis 2030 als Beitrag zu Klimaschutzmaßnahmen zwecks Erfüllung der Verpflichtungen aus dem Übereinkommen von Paris sowie zur Änderung der Verordnung (EU) Nr. 525/2013 (ABl. L 156 vom 19.6.2018, S. 26), die zuletzt durch die Verordnung (EU) 2023/857 vom 19. April 2023 (ABl. L 111 vom 26.4.2023, S. 1) geändert worden ist, in der jeweils geltenden Fassung;
+3. Verantwortlicher:
 
-6. Handelsperiode: der Zeitraum, der dem in der EU-Klimaschutzverordnung festgelegten Zeitraum entspricht;
+in den Fällen des
 
-7. Kombinierte Nomenklatur: die Warennomenklatur nach Artikel 1 der Verordnung (EWG) Nr. 2658/87 des Rates vom 23. Juli 1987 über die zolltarifliche und statistische Nomenklatur sowie den Gemeinsamen Zolltarif (ABl. L 256 vom 7.9.1987, S. 1; L 341 vom 3.12.1987, S. 38; L 378 vom 31.12.1987, S. 120; L 130 vom 26.5.1988, S. 42; L 151 vom 8.6.2016, S. 22) in der durch die Durchführungsverordnung (EU) 2017/1925 (ABl. L 282 vom 31.10.2017, S. 1) geänderten, am 1. Januar 2018 geltenden Fassung;
+a) § 2 Absatz 2 Satz 1 die natürliche oder juristische Person oder Personengesellschaft, die für die dort genannten Tatbestände als Steuerschuldner definiert ist,
 
-8. Überwachungsplan: eine Darstellung der Methode, die ein Verantwortlicher anwendet, um seine Brennstoffemissionen zu ermitteln und darüber Bericht zu erstatten;
+b) § 2 Absatz 2 Satz 2 abweichend von Nummer 1 der Erlaubnisinhaber gemäß § 37 Absatz 1 Satz 1 des Energiesteuergesetzes,
 
-9. Treibhausgase: die in § 3 Nummer 27 des Treibhausgas-Emissionshandelsgesetzes aufgeführten Treibhausgase;
+c) § 2 Absatz 2a Satz 1 der Betreiber der Anlage,
 
-10. Energiesteuergesetz: das Energiesteuergesetz vom 15. Juli 2006 (BGBl. I S. 1534; 2008 I S. 660, 1007), das zuletzt durch Artikel 3 des Gesetzes vom 27. März 2024 (BGBl. 2024 I Nr. 107) geändert worden ist, in der jeweils geltenden Fassung;
+d) § 7 Absatz 4 Satz 1 des Energiesteuergesetzes der an die Stelle des Steuerlagerinhabers tretende Dritte (Einlagerer);
 
-11. Verordnung über genehmigungsbedürftige Anlagen: die Verordnung über genehmigungsbedürftige Anlagen in der Fassung der Bekanntmachung vom 31. Mai 2017 (BGBl. I S. 1440), die zuletzt durch Artikel 1 der Verordnung vom 12. Oktober 2022 (BGBl. I S. 1799) geändert worden ist.
+4. EU-Emissionshandel:
+
+das unionsweite System zur Erfassung und Begrenzung von Treibhausgasemissionen, geregelt durch die Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates vom 13. Oktober 2003 über ein System für den Handel mit Treibhausgasemissionszertifikaten in der Gemeinschaft und zur Änderung der Richtlinie 96/61/EG des Rates (ABl. L 275 vom 25.10.2003, S. 32; L 140 vom 14.5.2014, S. 177), die zuletzt durch die Verordnung (EU) 2024/795 vom 29. Februar 2024 (ABl. L, 2024/795, 29.2.2024) geändert worden ist, in der jeweils geltenden Fassung;
+
+5. EU-Klimaschutzverordnung:
+
+die Verordnung (EU) 2018/842 des Europäischen Parlaments und des Rates vom 30. Mai 2018 zur Festlegung verbindlicher nationaler Jahresziele für die Reduzierung der Treibhausgasemissionen im Zeitraum 2021 bis 2030 als Beitrag zu Klimaschutzmaßnahmen zwecks Erfüllung der Verpflichtungen aus dem Übereinkommen von Paris sowie zur Änderung der Verordnung (EU) Nr. 525/2013 (ABl. L 156 vom 19.6.2018, S. 26), die zuletzt durch die Verordnung (EU) 2023/857 vom 19. April 2023 (ABl. L 111 vom 26.4.2023, S. 1) geändert worden ist, in der jeweils geltenden Fassung;
+
+6. Handelsperiode:
+
+der Zeitraum, der dem in der EU-Klimaschutzverordnung festgelegten Zeitraum entspricht;
+
+7. Kombinierte Nomenklatur:
+
+die Warennomenklatur nach Artikel 1 der Verordnung (EWG) Nr. 2658/87 des Rates vom 23. Juli 1987 über die zolltarifliche und statistische Nomenklatur sowie den Gemeinsamen Zolltarif (ABl. L 256 vom 7.9.1987, S. 1; L 341 vom 3.12.1987, S. 38; L 378 vom 31.12.1987, S. 120; L 130 vom 26.5.1988, S. 42; L 151 vom 8.6.2016, S. 22) in der durch die Durchführungsverordnung (EU) 2017/1925 (ABl. L 282 vom 31.10.2017, S. 1) geänderten, am 1. Januar 2018 geltenden Fassung;
+
+8. Überwachungsplan:
+
+eine Darstellung der Methode, die ein Verantwortlicher anwendet, um seine Brennstoffemissionen zu ermitteln und darüber Bericht zu erstatten;
+
+9. Treibhausgase:
+
+die in § 3 Nummer 27 des Treibhausgas-Emissionshandelsgesetzes aufgeführten Treibhausgase;
+
+10. Energiesteuergesetz:
+
+das Energiesteuergesetz vom 15. Juli 2006 (BGBl. I S. 1534; 2008 I S. 660, 1007), das zuletzt durch Artikel 3 des Gesetzes vom 27. März 2024 (BGBl. 2024 I Nr. 107) geändert worden ist, in der jeweils geltenden Fassung;
 
 ## Abschnitt 2: Mengenplanung
 
@@ -104,6 +133,8 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 3. ein Verantwortlicher mit vereinfachtem Überwachungsplan entscheidet, seine Brennstoffemissionen im Folgejahr nicht mehr ausschließlich durch Anwendung von Standardemissionsfaktoren zu ermitteln.
 
+Für den angepassten Überwachungsplan nach Satz 1 gelten die Absätze 1 bis 3 entsprechend.
+
 (5) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, Fristen zur Einreichung des Überwachungsplans oder des vereinfachten Überwachungsplans festzulegen sowie Anforderungen an den Mindestinhalt des Überwachungsplans oder des vereinfachten Überwachungsplans zu bestimmen, insbesondere an
 
 1. die Dokumentation der Methodik zur Ermittlung der Brennstoffemissionen sowie von Art und Menge der vom Verantwortlichen in Verkehr gebrachten Brennstoffe sowie
@@ -122,7 +153,15 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 1. Vorgaben an die Emissionsermittlung, die Ermittlungsmethoden, die Berichterstattung und die Verifizierung machen,
 
-2. Standardwerte für Emissionsfaktoren von Brennstoffen festlegen, wobei die Standardwerte so zu bemessen sind, dass eine Unterschätzung der Brennstoffemissionen des jeweiligen Brennstoffs ausgeschlossen erscheint; dabei sollen a)biogene Brennstoffemissionen bei entsprechendem Nachhaltigkeitsnachweis mit Ausnahme von Brennstoffemissionen aus Rohstoffen mit hohem Risiko indirekter Landnutzungsänderung nach Artikel 3 der Delegierten Verordnung (EU) 2019/807 der Kommission vom 13. März 2019 (ABl. L 133 vom 21.5.2019, S. 1),b)Brennstoffemissionen aus flüssigen oder gasförmigen erneuerbaren Brennstoffen nicht-biogenen Ursprungs, sobald eine Rechtsverordnung weitere Bestimmungen über die Einhaltung der Anforderungen der Richtlinie (EU) 2018/2001 sowie das Nachweisverfahren festlegt, sowiec)Klärschlämmemit dem Emissionsfaktor Null belegt werden, biogene Brennstoffemissionen bei entsprechendem Nachhaltigkeitsnachweis mit Ausnahme von Brennstoffemissionen aus Rohstoffen mit hohem Risiko indirekter Landnutzungsänderung nach Artikel 3 der Delegierten Verordnung (EU) 2019/807 der Kommission vom 13. März 2019 (ABl. L 133 vom 21.5.2019, S. 1), Brennstoffemissionen aus flüssigen oder gasförmigen erneuerbaren Brennstoffen nicht-biogenen Ursprungs, sobald eine Rechtsverordnung weitere Bestimmungen über die Einhaltung der Anforderungen der Richtlinie (EU) 2018/2001 sowie das Nachweisverfahren festlegt, sowie Klärschlämme
+2. Standardwerte für Emissionsfaktoren von Brennstoffen festlegen, wobei die Standardwerte so zu bemessen sind, dass eine Unterschätzung der Brennstoffemissionen des jeweiligen Brennstoffs ausgeschlossen erscheint; dabei sollen
+
+a) biogene Brennstoffemissionen bei entsprechendem Nachhaltigkeitsnachweis mit Ausnahme von Brennstoffemissionen aus Rohstoffen mit hohem Risiko indirekter Landnutzungsänderung nach Artikel 3 der Delegierten Verordnung (EU) 2019/807 der Kommission vom 13. März 2019 (ABl. L 133 vom 21.5.2019, S. 1),
+
+b) Brennstoffemissionen aus flüssigen oder gasförmigen erneuerbaren Brennstoffen nicht-biogenen Ursprungs, sobald eine Rechtsverordnung weitere Bestimmungen über die Einhaltung der Anforderungen der Richtlinie (EU) 2018/2001 sowie das Nachweisverfahren festlegt, sowie
+
+c) Klärschlämme
+
+mit dem Emissionsfaktor Null belegt werden,
 
 3. Erleichterungen für die Berichterstattung und für die Verifizierung bei ausschließlicher Ermittlung und Berichterstattung nach Standardemissionsfaktoren vorsehen,
 
@@ -164,6 +203,8 @@ Der Verantwortliche hat jährlich bis zum 30. September an die zuständige Behö
 
 5. im Zeitraum vom 1. Januar 2025 bis zum 31. Dezember 2025: 55 Euro.
 
+Verantwortliche können bis zu 10 Prozent der in einem der Jahre 2021 bis 2025 erworbenen Emissionszertifikate bis zum 30. September des jeweiligen Folgejahres zur Erfüllung der Abgabepflicht nach § 8 für das Vorjahr zu dem für dieses Jahr festgelegten Festpreis erwerben. Für die Jahre 2026 und 2027 wird ein Preiskorridor mit einem Mindestpreis von 55 Euro pro Emissionszertifikat und einem Höchstpreis von 65 Euro pro Emissionszertifikat festgelegt.
+
 (3) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, das Versteigerungsverfahren sowie Einzelheiten zum Verkauf zum Festpreis zu regeln. In der Rechtsverordnung können insbesondere festgelegt werden:
 
 1. die zuständige Stelle sowie die Möglichkeit zur Beauftragung von Dritten durch die zuständige Stelle mit der Durchführung des Veräußerungsverfahrens, einschließlich der Vereinnahmung und Abführung der Veräußerungserlöse, und die Aufsicht über diese beauftragten Dritten;
@@ -172,9 +213,7 @@ Der Verantwortliche hat jährlich bis zum 30. September an die zuständige Behö
 
 3. von Absatz 2 Satz 4 abweichende Preisregelungen für den zusätzlichen Bedarf nach § 5 Absatz 1 sowie Regelungen für den Erwerb von Emissionszertifikaten im Folgejahr;
 
-4. für den Fall, dass gemäß einer Rechtsverordnung nach § 24 Absatz 2 Nummer 2 für die Jahre ab 2027 eine jährliche Emissionsmenge nach § 4 Absatz 1 Satz 1 verbleibt, abweichend von Absatz 1 Satz 1 und 2 die Fortführung des Verkaufs zu einem marktbasierten Preis, der folgendem Bezugspreis entspricht: a)in den ersten beiden Quartalen des Jahres 2027 dem mengengewichteten Durchschnittspreis der Versteigerungen von Berechtigungen nach § 10 Absatz 1 des Treibhausgas-Emissionshandelsgesetzes in dem jeweils vorletzten vorangegangenen Quartal undb)ab dem dritten Quartal 2027 dem mengengewichteten Durchschnittspreis der Versteigerungen von Emissionszertifikaten nach § 10 Absatz 1 des Treibhausgas-Emissionshandelsgesetzes in dem jeweils vorletzten vorangegangenen Quartal; in den ersten beiden Quartalen des Jahres 2027 dem mengengewichteten Durchschnittspreis der Versteigerungen von Berechtigungen nach § 10 Absatz 1 des Treibhausgas-Emissionshandelsgesetzes in dem jeweils vorletzten vorangegangenen Quartal und ab dem dritten Quartal 2027 dem mengengewichteten Durchschnittspreis der Versteigerungen von Emissionszertifikaten nach § 10 Absatz 1 des Treibhausgas-Emissionshandelsgesetzes in dem jeweils vorletzten vorangegangenen Quartal;
-
-5. im Fall von Artikel 30k Absatz 2 der Richtlinie 2003/87/EG für das Jahr 2027 abweichend von Absatz 1 Satz 1 und 2 die Fortführung des Verkaufs zum Festpreis, der in jedem Quartal des Jahres 2027 dem mengengewichteten Durchschnittspreis der Versteigerungen von Berechtigungen nach § 10 des Treibhausgas-Emissionshandelsgesetzes in dem jeweils vorletzten vorangegangenen Quartal entspricht.
+4. für den Fall, dass gemäß einer Rechtsverordnung nach § 24 Absatz 2 für die Jahre ab 2028 eine jährliche Emissionsmenge nach § 4 Absatz 1 Satz 1 verbleibt, abweichend von Absatz 1 Satz 1 und 2 die Fortführung des Verkaufs zu einem marktbasierten Preis, der dem mengengewichteten Durchschnittspreis der Versteigerungen von Emissionszertifikaten nach § 10 Absatz 1 des Treibhausgas-Emissionshandelsgesetzes in dem jeweils vorletzten vorangegangenen Quartal entspricht.
 
 (4) Die Erlöse aus der Veräußerung stehen dem Bund zu. Die Kosten, die dem Bund durch die Wahrnehmung der ihm im Rahmen dieses Gesetzes zugewiesenen Aufgaben, einschließlich der gemäß § 11 entstehenden Ausgaben, entstehen und nicht durch Gebühren nach § 16 gedeckt sind, werden aus den Erlösen nach Satz 1 gedeckt, mit Ausnahme der Kosten nach § 5.
 
@@ -218,6 +257,8 @@ Der Verantwortliche hat jährlich bis zum 30. September an die zuständige Behö
 
 3. auf Anforderung die Auskünfte zu erteilen und die Unterlagen vorzulegen, die zur Erfüllung ihrer Aufgaben erforderlich sind.
 
+Im Rahmen der Pflichten nach Satz 1 haben die Verantwortlichen Arbeitskräfte sowie Hilfsmittel bereitzustellen.
+
 (3) Für die zur Auskunft verpflichtete Person gilt § 55 der Strafprozessordnung entsprechend.
 
 (4) Zur Überprüfung der von Verantwortlichen nach § 7 übermittelten Angaben durch die zuständige Behörde ist die Übermittlung der Daten der Verantwortlichen durch eine andere Behörde an die zuständige Behörde zulässig, die im Rahmen von
@@ -227,6 +268,8 @@ Der Verantwortliche hat jährlich bis zum 30. September an die zuständige Behö
 2. Verfahren nach § 37c Absatz 1 des Bundes-Immissionsschutzgesetzes und
 
 3. Antragsverfahren nach der Herkunfts- und Regionalnachweis-Durchführungsverordnung zur Ausstellung von Herkunftsnachweisen für Strom aus erneuerbaren Energien zu den zur Stromerzeugung eingesetzten Energieträgern
+
+erhoben oder bekannt wurden. Die übermittelten Daten umfassen die der jeweiligen anderen Behörde bekannt gewordenen Daten der Verantwortlichen, soweit diese Daten für die Prüfung der Emissionsberichterstattung oder der Erfüllung der sonstigen emissionshandelsrechtlichen Verpflichtungen dieser Verantwortlichen nach diesem Gesetz erforderlich sind und soweit nicht überwiegende schutzwürdige Interessen der betroffenen Person entgegenstehen. Die Übermittlung von Daten nach den Sätzen 1 und 2 ist auf Ersuchen der zuständigen Behörde anhand angemessener Stichproben außerhalb des automatisierten Abrufverfahrens durchzuführen, bis die für ein automatisiertes Abrufverfahren oder automatisiertes Anfrage- und Auskunftsverfahren erforderlichen technischen und organisatorischen Voraussetzungen in der jeweiligen anderen Behörde für eine Umsetzung der Regelungen einer Rechtsverordnung nach Absatz 5 vorliegen. § 30 Absatz 1 der Abgabenordnung steht Übermittlungen nach den Sätzen 1 bis 3 nicht entgegen.
 
 (5) Die zuständige Behörde ist berechtigt, die im Rahmen der Erfüllung der Aufgaben nach diesem Gesetz von Verantwortlichen übermittelten Daten und Angaben dem Bundesministerium für Wirtschaft und Klimaschutz zu Zwecken der Rechts- und Fachaufsicht in nicht personenbezogener Form zu übermitteln. Sowohl die zuständige Behörde als auch das Bundesministerium für Wirtschaft und Klimaschutz dürfen die Daten und Angaben nach Satz 1 in nicht personenbezogener Form an beauftragte Dritte zu Zwecken der Fortentwicklung dieses Gesetzes übermitteln. Daten und Angaben, die Betriebs- und Geschäftsgeheimnisse darstellen, dürfen an beauftragte Dritte ohne Geheimhaltungsvereinbarung nur übermittelt werden, wenn ein Bezug zu dem Unternehmen nicht mehr hergestellt werden kann.
 
@@ -238,6 +281,8 @@ Der Verantwortliche hat jährlich bis zum 30. September an die zuständige Behö
 
 3. die Anforderung an das Verfahren zur Datenübermittlung einschließlich der Art und Weise der Übermittlung der Daten.
 
+Im Falle eines automatisierten Abrufverfahrens oder eines automatisierten Anfrage- und Auskunftsverfahrens haben die beteiligten Stellen zu gewährleisten, dass dem jeweiligen Stand der Technik entsprechende Maßnahmen zur Sicherstellung von Datenschutz und Datensicherheit getroffen werden, die insbesondere die Vertraulichkeit und Integrität der Daten gewährleisten; im Falle der Nutzung allgemein zugänglicher Netze sind dem jeweiligen Stand der Technik entsprechende Verschlüsselungsverfahren anzuwenden.
+
 ### § 15 — Prüfstellen
 
 (1) Zur Prüfung von Emissionsberichten nach § 7 Absatz 1 sind berechtigt:
@@ -247,6 +292,8 @@ Der Verantwortliche hat jährlich bis zum 30. September an die zuständige Behö
 2. die nach dem Umweltauditgesetz in der Fassung der Bekanntmachung vom 4. September 2002 (BGBl. I S. 3490), das zuletzt durch Artikel 13 des Gesetzes vom 27. Juni 2017 (BGBl. I S. 1966) geändert worden ist, in der jeweiligen Fassung zugelassenen Umweltgutachter für Berichte über Brennstoffemissionen von Verantwortlichen in dem Bereich, für den die Umweltgutachter zugelassen sind, sowie
 
 3. weitere Prüfstellen nach Maßgabe einer Rechtsverordnung nach Absatz 2.
+
+Für die Prüfung der Emissionsberichte und der Anträge aufgrund von § 11 gelten die Anforderungen nach der Durchführungsverordnung (EU) 2018/2067 der Kommission vom 19. Dezember 2018 über die Prüfung von Daten und die Akkreditierung von Prüfstellen gemäß der Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates (ABl. L 334 vom 31.12.2018, S. 94), die zuletzt durch Artikel 1 der Durchführungsverordnung (EU) 2024/1321 vom 8. Mai 2024 (ABl. L, 2024/1321, 13.5.2024) geändert worden ist, in der jeweils geltenden Fassung entsprechend. Die Prüfstelle nimmt die ihr zugewiesenen Aufgaben nur im öffentlichen Interesse wahr.
 
 (2) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, weiteren sachverständigen Stellen oder Berufsgruppen die Berechtigung zur Prüfung von Emissionsberichten nach Absatz 1 zu erteilen. In der Rechtsverordnung kann diese Berechtigung von einer vorherigen Bekanntgabe durch die zuständige Behörde abhängig gemacht werden; in diesem Falle regelt die Verordnung auch Voraussetzungen und das Verfahren der Zulassungsprüfung sowie die Voraussetzungen und das Verfahren der Bekanntgabe von Prüfstellen.
 
@@ -282,9 +329,15 @@ Kommt ein Verantwortlicher nach Ende der Einführungsphase nach § 10 Absatz 2 S
 
 (1) Kommt ein Verantwortlicher seiner Abgabepflicht nach § 8 nicht nach, so setzt die zuständige Behörde für jede Tonne Kohlendioxidäquivalent, für die der Verantwortliche kein Emissionszertifikat abgegeben hat, eine Zahlungspflicht fest. Die Höhe der Zahlungspflicht entspricht
 
-1. in der Einführungsphase nach § 10 Absatz 2 Satz 1 und 2 für die Jahre mit einem Verkauf zum Festpreis für jedes nicht abgegebene Emissionszertifikat dem Doppelten des jeweiligen Festpreises,
+1. in der Einführungsphase nach § 10 Absatz 2 Satz 1 und 2 für jedes nicht abgegebene Emissionszertifikat für die Jahre mit einem Verkauf zum Festpreis dem jeweiligen Festpreis sowie für jedes nicht abgegebene Emissionszertifikat in der Preiskorridorphase nach § 10 Absatz 2 Satz 4 dem Höchstpreis von 65 Euro,
 
 2. ansonsten der Höhe der für das entsprechende Jahr festzusetzenden Zahlungspflicht nach § 46 Absatz 1 Satz 1 und 2 des Treibhausgas-Emissionshandelsgesetzes.
+
+Von einem Leistungsbescheid nach Satz 1 kann abgesehen werden, wenn der Verantwortliche seiner Abgabepflicht nach § 8 aufgrund höherer Gewalt nicht nachkommen konnte. Hat der Verantwortliche über die Brennstoffemissionen nach § 7 berichtet, ist die Festsetzung der Zahlungspflicht nur zulässig, soweit die Menge der abgegebenen Emissionszertifikate geringer ist als die Höhe der verifizierten Brennstoffemissionen im Emissionsbericht.
+
+(1a) Abweichend von Absatz 1 kann die zuständige Behörde gegenüber einem Verantwortlichen für die jeweils ersten beiden Kalenderjahre, in denen der Verantwortliche der Abgabepflicht nach § 8 unterliegt, eine reduzierte Zahlungspflicht in Höhe von 10 Prozent der Höhe der Zahlungspflicht nach Absatz 1 Satz 2 Nummer 1 festsetzen, wenn der Verstoß gegen die Abgabepflicht auf Umständen beruht, die mit der Neuartigkeit der Abgabepflicht zusammenhängen.
+
+(1b) In den Fällen der Festsetzung einer Zahlungspflicht nach Absatz 1 Satz 1 oder Absatz 1a ist eine bereits im Rahmen der Abgabepflicht nach § 8 festgesetzte Zahlungspflicht von der zuständigen Behörde zu widerrufen und die geleistete Zahlung zurückzuerstatten.
 
 (2) Soweit ein Verantwortlicher nicht ordnungsgemäß über die Brennstoffemissionen berichtet hat, schätzt die zuständige Behörde die dem Verantwortlichen zuzurechnenden Brennstoffemissionen. Die Schätzung ist Basis für die Abgabepflicht nach § 8. Die Schätzung unterbleibt, wenn der Verantwortliche im Rahmen der Anhörung zum Leistungsbescheid nach Absatz 1 seiner Berichtspflicht ordnungsgemäß nachkommt.
 
@@ -308,29 +361,19 @@ Kommt ein Verantwortlicher nach Ende der Einführungsphase nach § 10 Absatz 2 S
 
 ## Abschnitt 7: Evaluierung
 
-### § 23 — Erfahrungsbericht
-
-(1) Die Bundesregierung evaluiert dieses Gesetz und legt dem Bundestag bis zum 30. November 2022 sowie bis zum 30. November 2024 und dann alle vier Jahre einen Erfahrungsbericht vor. In dem Bericht berichtet sie insbesondere über den Stand der Implementierung und die Wirksamkeit des nationalen Emissionshandelssystems, über Auswirkungen der Festpreise und Preiskorridore nach § 10 Absatz 2 und macht auf dieser Basis erforderlichenfalls Vorschläge für gesetzliche Änderungen zur Anpassung und Fortentwicklung des Emissionshandelssystems. Dabei berücksichtigt sie die jährlichen Klimaschutzberichte nach § 10 des Bundes-Klimaschutzgesetzes. Die Möglichkeit zur gesetzlichen Anpassung der Festpreise und Preiskorridore bleibt unberührt.
-
-(2) Das Umweltbundesamt unterstützt das Bundesministerium für Wirtschaft und Klimaschutz bei der Erstellung des Erfahrungsberichts. Die betroffenen Bundesministerien werden durch das Bundesministerium für Wirtschaft und Klimaschutz frühzeitig beteiligt und unterstützen das Bundesministerium für Wirtschaft und Klimaschutz bei der Erarbeitung des Erfahrungsberichts.
+### § 23 — (weggefallen)
 
 ## Abschnitt 8: Schlussvorschriften
 
-### § 24 — Übergangsbestimmungen
+### § 24 — Überleitungsregelung; Verordnungsermächtigung
 
-(1) Die Verpflichtungen nach § 7 Absatz 1 und § 8 entfallen in Bezug auf Brennstoffemissionen aus Brennstoffen, die nach dem 31. Dezember 2026
+(1) Die Verpflichtungen nach § 7 Absatz 1 und § 8 entfallen in Bezug auf Brennstoffemissionen aus Brennstoffen, die nach dem 31. Dezember 2027 nach § 2 Absatz 2 oder 2a in Verkehr gebracht werden und ab dem 1. Januar 2028 einer Abgabeverpflichtung nach § 7 des Treibhausgas-Emissionshandelsgesetzes unterliegen.
 
-1. nach § 2 Absatz 2 in Verkehr gebracht werden und ab dem 1. Januar 2027 einer Abgabeverpflichtung nach § 7 Absatz 2 des Treibhausgas-Emissionshandelsgesetzes unterliegen,
+(2) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, die jährliche Emissionsmenge nach § 4 Absatz 1 Satz 1 für die Jahre ab 2028 anteilig um die Menge der Brennstoffemissionen zu verringern, für die nach Maßgabe von Absatz 1 die Abgabepflicht nach § 8 entfällt.
 
-2. nach § 2 Absatz 2a als in Verkehr gebracht gelten und einer Abgabeverpflichtung nach § 7 Absatz 1 des Treibhausgas-Emissionshandelsgesetzes unterliegen.
+### Anlage 1 — (zu § 2 Absatz 1) Brennstoffe
 
-(2) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf,
-
-1. für den Fall, dass die Voraussetzungen nach Absatz 1 Satz 1 Nummer 2 vorliegen, zu regeln, dass die Verpflichtungen nach § 7 Absatz 1 und § 8 auch für Brennstoffemissionen aus Brennstoffen, die nach § 2 Absatz 2a als in Verkehr gebracht gelten und in Anlagen mit einer Gesamtfeuerungswärmeleistung von nicht mehr als 20 Megawatt eingesetzt werden, entfallen,
-
-2. die jährliche Emissionsmenge nach § 4 Absatz 1 Satz 1 für die Jahre ab 2027 anteilig um die Menge der Brennstoffemissionen zu verringern, für die nach Maßgabe von Absatz 1 und Nummer 1 die Abgabepflicht nach § 8 entfällt.
-
-### Anlage 1 — (zu § 2 Absatz 1)
+(Fundstelle: BGBl. I 2019, 2736; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 Brennstoffe im Sinne dieses Gesetzes sind:
 
@@ -344,9 +387,21 @@ Brennstoffe im Sinne dieses Gesetzes sind:
 
 5. Waren der Positionen 3403, 3811 und 3817 der Kombinierten Nomenklatur,
 
-6. Waren der Unterpositionen a)3824 99 86, 3824 99 93,b)3824 99 92 und 3824 99 96 (jeweils ausgenommen zubereitete Rostschutzmittel, Amine als wirksame Bestandteile enthaltend, sowie zusammengesetzte anorganische Löse- und Verdünnungsmittel für Lacke und ähnliche Erzeugnisse),c)3826 00 10 und 3826 00 90 der Kombinierten Nomenklatur,die dazu bestimmt sind, als Kraft- oder Heizstoff verwendet zu werden. 3824 99 86, 3824 99 93, 3824 99 92 und 3824 99 96 (jeweils ausgenommen zubereitete Rostschutzmittel, Amine als wirksame Bestandteile enthaltend, sowie zusammengesetzte anorganische Löse- und Verdünnungsmittel für Lacke und ähnliche Erzeugnisse), 3826 00 10 und 3826 00 90 der Kombinierten Nomenklatur,
+6. Waren der Unterpositionen
 
-### Anlage 2 — (zu § 7 Absatz 2)
+a) 3824 99 86, 3824 99 93,
+
+b) 3824 99 92 und 3824 99 96 (jeweils ausgenommen zubereitete Rostschutzmittel, Amine als wirksame Bestandteile enthaltend, sowie zusammengesetzte anorganische Löse- und Verdünnungsmittel für Lacke und ähnliche Erzeugnisse),
+
+c) 3826 00 10 und 3826 00 90 der Kombinierten Nomenklatur,
+
+die dazu bestimmt sind, als Kraft- oder Heizstoff verwendet zu werden.
+
+Als Brennstoffe im Sinne dieses Gesetzes gelten auch andere als die in Satz 1 genannten Waren, sofern sie im Falle des § 2 Absatz 2a in den dort genannten Anlagen eingesetzt werden.
+
+### Anlage 2 — (zu § 7 Absatz 2) Brennstoffe für die Emissionsberichterstattung in den Jahren 2021 und 2022
+
+(Fundstelle: BGBl. I 2019, 2737)
 
 Für die Emissionsberichterstattung für die Kalenderjahre 2021 und 2022 sind Brennstoffe im Sinne dieses Gesetzes:
 

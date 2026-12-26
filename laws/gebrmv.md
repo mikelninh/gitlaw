@@ -12,6 +12,26 @@ Auf Grund des § 4 Abs. 4 des Gebrauchsmustergesetzes in der Fassung der Bekannt
 
 ### Inhaltsübersicht
 
+| Abschnitt 1 |  |
+| --- | --- |
+|  | Allgemeines |
+| § 1 | Anwendungsbereich |
+| Abschnitt 2 |  |
+|  | Gebrauchsmusteranmeldungen |
+| § 2 | Form der Einreichung |
+| § 3 | Gebrauchsmusteranmeldung |
+| § 4 | Anmeldungsunterlagen |
+| § 5 | Schutzansprüche |
+| § 6 | Beschreibung |
+| § 7 | Zeichnungen |
+| § 8 | Abzweigung |
+| § 9 | Fremdsprachige Dokumente |
+| Abschnitt 3 |  |
+|  | Schlussvorschriften |
+| § 10 | Übergangsregelung aus Anlass des Inkrafttretens dieser Verordnung |
+| § 11 | Übergangsregelung für künftige Änderungen |
+| § 12 | Inkrafttreten, Außerkrafttreten |
+
 ## Abschnitt 1: Allgemeines
 
 ### § 1 — Anwendungsbereich
@@ -32,7 +52,15 @@ Erfindungen, für die der Schutz als Gebrauchsmuster verlangt wird (§ 1 Abs. 1 
 
 (2) Die Anmeldung muss enthalten:
 
-1. folgende Angaben zum Anmelder: a)wenn der Anmelder eine natürliche Person ist: Vornamen und Namen oder, falls die Eintragung unter der Firma des Anmelders erfolgen soll, die Firma, wie sie im Handelsregister eingetragen ist, sowie die Anschrift des Wohn- oder Firmensitzes mit Angabe von Straße, Hausnummer, Postleitzahl und Ort,b)wenn der Anmelder eine juristische Person oder eine rechtsfähige Personengesellschaft ist: aa)Name oder Firma, Rechtsform sowie Anschrift mit Angabe von Straße, Hausnummer, Postleitzahl und Ort des Sitzes; die Bezeichnung der Rechtsform kann auf übliche Weise abgekürzt werden; wenn die juristische Person oder rechtsfähige Personengesellschaft in einem Register eingetragen ist, müssen die Angaben dem Registereintrag entsprechen;bb)bei einer Gesellschaft bürgerlichen Rechts, die nicht im Gesellschaftsregister eingetragen ist, zusätzlich Name und Anschrift mit Angabe von Straße, Hausnummer, Postleitzahl und Ort mindestens eines vertretungsberechtigten Gesellschafters; wenn der Anmelder eine natürliche Person ist: Vornamen und Namen oder, falls die Eintragung unter der Firma des Anmelders erfolgen soll, die Firma, wie sie im Handelsregister eingetragen ist, sowie die Anschrift des Wohn- oder Firmensitzes mit Angabe von Straße, Hausnummer, Postleitzahl und Ort, wenn der Anmelder eine juristische Person oder eine rechtsfähige Personengesellschaft ist: aa)Name oder Firma, Rechtsform sowie Anschrift mit Angabe von Straße, Hausnummer, Postleitzahl und Ort des Sitzes; die Bezeichnung der Rechtsform kann auf übliche Weise abgekürzt werden; wenn die juristische Person oder rechtsfähige Personengesellschaft in einem Register eingetragen ist, müssen die Angaben dem Registereintrag entsprechen;bb)bei einer Gesellschaft bürgerlichen Rechts, die nicht im Gesellschaftsregister eingetragen ist, zusätzlich Name und Anschrift mit Angabe von Straße, Hausnummer, Postleitzahl und Ort mindestens eines vertretungsberechtigten Gesellschafters; Name oder Firma, Rechtsform sowie Anschrift mit Angabe von Straße, Hausnummer, Postleitzahl und Ort des Sitzes; die Bezeichnung der Rechtsform kann auf übliche Weise abgekürzt werden; wenn die juristische Person oder rechtsfähige Personengesellschaft in einem Register eingetragen ist, müssen die Angaben dem Registereintrag entsprechen; bei einer Gesellschaft bürgerlichen Rechts, die nicht im Gesellschaftsregister eingetragen ist, zusätzlich Name und Anschrift mit Angabe von Straße, Hausnummer, Postleitzahl und Ort mindestens eines vertretungsberechtigten Gesellschafters;
+1. folgende Angaben zum Anmelder:
+
+a) wenn der Anmelder eine natürliche Person ist: Vornamen und Namen oder, falls die Eintragung unter der Firma des Anmelders erfolgen soll, die Firma, wie sie im Handelsregister eingetragen ist, sowie die Anschrift des Wohn- oder Firmensitzes mit Angabe von Straße, Hausnummer, Postleitzahl und Ort,
+
+b) wenn der Anmelder eine juristische Person oder eine rechtsfähige Personengesellschaft ist:
+
+aa) Name oder Firma, Rechtsform sowie Anschrift mit Angabe von Straße, Hausnummer, Postleitzahl und Ort des Sitzes; die Bezeichnung der Rechtsform kann auf übliche Weise abgekürzt werden; wenn die juristische Person oder rechtsfähige Personengesellschaft in einem Register eingetragen ist, müssen die Angaben dem Registereintrag entsprechen;
+
+bb) bei einer Gesellschaft bürgerlichen Rechts, die nicht im Gesellschaftsregister eingetragen ist, zusätzlich Name und Anschrift mit Angabe von Straße, Hausnummer, Postleitzahl und Ort mindestens eines vertretungsberechtigten Gesellschafters;
 
 2. eine kurze und genaue technische Bezeichnung des Gegenstands des Gebrauchsmusters, jedoch keine Marken- oder Fantasiebezeichnung;
 
@@ -68,7 +96,15 @@ Erfindungen, für die der Schutz als Gebrauchsmuster verlangt wird (§ 1 Abs. 1 
 
 1. Als Blattgröße ist nur das Format 21 x 29,7 Zentimeter (DIN A4) zu verwenden. Die Blätter sind im Hochformat und nur einseitig und mit 1 1/2-Zeilenabstand zu beschriften. Für die Zeichnungen können die Blätter auch im Querformat verwendet werden, wenn es sachdienlich ist.
 
-2. Als Mindestränder sind auf den Blättern des Antrags, der Schutzansprüche und der Beschreibung folgende Flächen unbeschriftet zu lassen: Oberer Rand2 Zentimeter,linker Seitenrand2,5 Zentimeter,rechter Seitenrand2 Zentimeter,unterer Rand2 Zentimeter.
+2. Als Mindestränder sind auf den Blättern des Antrags, der Schutzansprüche und der Beschreibung folgende Flächen unbeschriftet zu lassen:
+
+| Oberer Rand | 2 Zentimeter, |
+| --- | --- |
+| linker Seitenrand | 2,5 Zentimeter, |
+| rechter Seitenrand | 2 Zentimeter, |
+| unterer Rand | 2 Zentimeter. |
+
+Die Mindestränder können den Namen, die Firma oder die sonstige Bezeichnung des Anmelders und das Aktenzeichen der Anmeldung enthalten.
 
 3. Es sind ausschließlich Schreibmaschinenschrift, Druckverfahren oder andere technische Verfahren zu verwenden. Symbole, die auf der Tastatur der Maschine nicht vorhanden sind, können handschriftlich eingefügt werden.
 
@@ -122,6 +158,16 @@ Erfindungen, für die der Schutz als Gebrauchsmuster verlangt wird (§ 1 Abs. 1 
 
 ### § 7 — Zeichnungen
 
+(1) Die Zeichnungen sind auf Blättern mit folgenden Mindesträndern auszuführen:
+
+| Oberer Rand | 2,5 Zentimeter, |
+| --- | --- |
+| linker Seitenrand | 2,5 Zentimeter, |
+| rechter Seitenrand | 1,5 Zentimeter, |
+| unterer Rand | 1 Zentimeter. |
+
+Die für die Abbildungen benutzte Fläche darf 26,2 Zentimeter x 17 Zentimeter nicht überschreiten.
+
 (2) Ein Zeichnungsblatt kann mehrere Zeichnungen (Figuren) enthalten. Sie sollen ohne Platzverschwendung, aber eindeutig voneinander getrennt und möglichst in Hochformat angeordnet und mit arabischen Ziffern fortlaufend nummeriert werden. Den Stand der Technik betreffende Zeichnungen, die dem Verständnis der Erfindung dienen, sind zulässig; sie müssen jedoch deutlich mit dem Vermerk "Stand der Technik" gekennzeichnet sein.
 
 (3) Zur Darstellung der Erfindung können neben Ansichten und Schnittzeichnungen auch perspektivische Ansichten oder Explosionsdarstellungen verwendet werden. Querschnitte sind durch Schraffierungen kenntlich zu machen, die die Erkennbarkeit der Bezugszeichen und Führungslinien nicht beeinträchtigen dürfen.
@@ -147,6 +193,8 @@ Bei Abzweigung eines Gebrauchsmusters aus einer Patentanmeldung (§ 5 des Gebrau
 1. nicht zu den Unterlagen der Anmeldung zählen und
 
 2. in englischer, französischer, italienischer oder spanischer Sprache eingereicht wurden,
+
+sind nur auf Anforderung des Deutschen Patent- und Markenamts nachzureichen. Das Deutsche Patent- und Markenamt setzt für die Nachreichung eine angemessene Frist.
 
 (4) Werden sonstige Dokumente, die nicht zu den Unterlagen der Anmeldung zählen, in anderen Sprachen eingereicht als in Absatz 3 Satz 1 Nummer 2 aufgeführt, so sind Übersetzungen in die deutsche Sprache innerhalb eines Monats nach Eingang der Dokumente nachzureichen.
 

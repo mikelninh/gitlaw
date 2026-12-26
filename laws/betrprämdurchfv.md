@@ -2,7 +2,8 @@
 
 **Abkürzung:** BetrPrämDurchfV
 **Ausfertigungsdatum:** 2004-12-03
-**Stand:** Neugefasst durch Bek. v. 26.10.2006 I 2376;
+**Stand:** zuletzt geändert durch Art. 2 Abs. 103 G v. 22.12.2011 I 3044
+**Hinweis:** Neugefasst durch Bek. v. 26.10.2006 I 2376;
 
 ---
 
@@ -42,15 +43,15 @@ Die Liste der für Niederwald mit Kurzumtrieb bei der Betriebsprämie geeigneten
 
 ### (XXXX) §§ 4 bis 9a — (weggefallen)
 
+> (+++ § Abschn. 2 (§§ 4 bis 9a): Zur Weiteranwendung in der am 10.5.2010 geltenden Fassung vgl. § 21 F 2010-05-07 +++)
+
 ## Abschnitt 3: (weggefallen)
 
 ### (XXXX) §§ 10 und 11 — (weggefallen)
 
-## Abschnitt 4: Härtefälle, Betriebsinhaber in besonderer Lage,
-Neueinsteiger
+## Abschnitt 4: Härtefälle, Betriebsinhaber in besonderer Lage, Neueinsteiger
 
-### § 12 — Flächenbezogene Beträge für Dauergrünland und sonstige beihilfefähige
-Flächen
+### § 12 — Flächenbezogene Beträge für Dauergrünland und sonstige beihilfefähige Flächen
 
 (1) Für die Anwendung der §§ 14 bis 18 entspricht der flächenbezogene Betrag je Hektar für Dauergrünland dem Betrag, der in der jeweiligen Region im Sinne des § 2 Abs. 2 des Betriebsprämiendurchführungsgesetzes im Jahr 2005 nach § 5 Abs. 3 Satz 1 Nr. 2 des Betriebsprämiendurchführungsgesetzes oder auf Grund einer Rechtsverordnung nach § 5 Abs. 3 Satz 2 des Betriebsprämiendurchführungsgesetzes für beihilfefähige Flächen, die am 15. Mai 2003 als Dauergrünland genutzt wurden, angewendet wurde.
 
@@ -78,11 +79,31 @@ Flächen
 
 (4a) Abweichend von Absatz 4 Satz 5 wird ab dem Jahr 2008 für die Flächen, die
 
-1. bei der Übertragung a)als Obstplantagen oderb)mit Reb- oder Baumschulkulturenals Dauerkulturen genutzt wurden und als Obstplantagen oder mit Reb- oder Baumschulkulturen
+1. bei der Übertragung
+
+a) als Obstplantagen oder
+
+b) mit Reb- oder Baumschulkulturen
+
+als Dauerkulturen genutzt wurden und
 
 2. nach dem 15. Mai 2007 mit dieser Nutzung zurückgegeben wurden oder werden,
 
+als Teil des Referenzbetrages ein gesonderter Betrag entsprechend § 5 Abs. 4b des Betriebsprämiendurchführungsgesetzes auf der Grundlage der Hektarzahl dieser Flächen berechnet.
+
 (5) Bei Beantragung von Zahlungsansprüchen ab dem Jahr 2010 wird der Referenzbetrag nach Absatz 4 Satz 1, 2, 4 und 5 und Absatz 4a einschließlich des sich aus § 5 Abs. 4c des Betriebsprämiendurchführungsgesetzes ergebenden Betrages ermittelt.
+
+(6) Der nach Absatz 4, auch in Verbindung mit Absatz 4a, oder 5 ermittelte Referenzbetrag wird mit folgenden Koeffizienten multipliziert:
+
+| Antragsjahr | Koeffizient |
+| --- | --- |
+| 2006 | 1,0 |
+| 2007 | 0,7 |
+| 2008 | 0,5 |
+| 2009 | 0,3 |
+| ab 2010 | 0,2 |
+
+Die Zahl der Zahlungsansprüche ergibt sich, indem die beihilfefähige Hektarzahl des nach Artikel 20 Absatz 1 der Verordnung (EG) Nr. 1120/2009 erhaltenen verpachteten Betriebes oder Betriebsteiles mit dem für das betreffende Antragsjahr in Satz 1 festgelegten Koeffizienten multipliziert wird. Der Wert der Zahlungsansprüche ergibt sich, indem der nach Satz 1 ermittelte Referenzbetrag durch die nach Satz 2 ermittelte Zahl der Zahlungsansprüche dividiert wird.
 
 (7) Bei Beantragung von Zahlungsansprüchen ab dem Jahr 2013 erhält der Betriebsinhaber Zahlungsansprüche für 20 vom Hundert der beihilfefähigen Hektarzahl des nach Artikel 20 Absatz 1 der Verordnung (EG) Nr. 1120/2009 erhaltenen verpachteten Betriebes oder Betriebsteiles. Der Wert der Zahlungsansprüche entspricht dem regionalen Wert im Sinne des § 6a des Betriebsprämiendurchführungsgesetzes.
 
@@ -106,9 +127,17 @@ Flächen
 
 (3a) Abweichend von Absatz 3 Satz 5 wird ab dem Jahr 2008 für die Flächen, die
 
-1. bei der Pacht oder beim Kauf a)als Obstplantagen oderb)mit Reb- oder Baumschulkulturenals Dauerkulturen genutzt wurden und als Obstplantagen oder mit Reb- oder Baumschulkulturen
+1. bei der Pacht oder beim Kauf
+
+a) als Obstplantagen oder
+
+b) mit Reb- oder Baumschulkulturen
+
+als Dauerkulturen genutzt wurden und
 
 2. nach dem 15. Mai 2007 mit dieser Nutzung zurückgegeben wurden oder werden,
+
+als Teil des Referenzbetrages ein gesonderter Betrag entsprechend § 5 Abs. 4b des Betriebsprämiendurchführungsgesetzes auf der Grundlage der Hektarzahl dieser Flächen berechnet.
 
 (4) Bei Beantragung von Zahlungsansprüchen ab dem Jahr 2010 wird der Referenzbetrag nach Absatz 3 Satz 1, 2, 4 und 5 und Absatz 3a einschließlich des sich aus § 5 Abs. 4c des Betriebsprämiendurchführungsgesetzes ergebenden Betrages ermittelt.
 
@@ -151,6 +180,8 @@ Die mit der Verordnung vom 7. Mai 2010 aufgehobenen, ersetzten oder geänderten 
 1. auf Anträge, die vor dem 11. Mai 2010 gestellt werden mussten, und deren Abwicklung sowie
 
 2. auf vor dem 11. Mai 2010 eingetretene Sachverhalte
+
+in der am 10. Mai 2010 geltenden Fassung weiter anzuwenden.
 
 ### § 22 — (Inkrafttreten)
 

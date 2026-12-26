@@ -64,6 +64,8 @@ Der Europäische Stabilitätsmechanismus ist berechtigt, unter den im Vertrag zu
 
 5. die Annahme von Bestimmungen oder Auslegungen zur Regelung der beruflichen Schweigepflicht nach Artikel 34 des Vertrags zur Einrichtung des Europäischen Stabilitätsmechanismus.
 
+Die Bundesregierung darf in diesen Fällen einem Beschlussvorschlag in Angelegenheiten des Europäischen Stabilitätsmechanismus durch ihren Vertreter nur zustimmen oder sich bei einer Beschlussfassung enthalten, nachdem der Haushaltsausschuss hierzu einen zustimmenden Beschluss gefasst hat. Einen entsprechenden Antrag im Haushaltsausschuss kann auch die Bundesregierung stellen. Ohne einen solchen Beschluss des Haushaltsausschusses muss der deutsche Vertreter den Beschlussvorschlag ablehnen. Der Vertreter der Bundesregierung hat an der Beschlussfassung teilzunehmen.
+
 (3) In den nicht von Absatz 2 erfassten Fällen, die die Haushaltsverantwortung des Deutschen Bundestages berühren, hat die Bundesregierung den Haushaltsausschuss zu beteiligen und seine Stellungnahmen zu berücksichtigen. Dies gilt insbesondere bei Beschlüssen über die Auszahlung einzelner Tranchen der gewährten Stabilitätshilfe.
 
 (4) Der von Deutschland nach Artikel 5 Absatz 1 des Vertrags zur Einrichtung des Europäischen Stabilitätsmechanismus ernannte Gouverneur und dessen Stellvertreter sind verpflichtet, den Haushaltsausschuss des Deutschen Bundestages auf Verlangen mindestens eines Viertels seiner Mitglieder, das mindestens von zwei Fraktionen im Ausschuss unterstützt werden muss, zu informieren und Auskünfte zu erteilen, soweit nicht Tatbestände nach § 6 dieses Gesetzes betroffen sind.

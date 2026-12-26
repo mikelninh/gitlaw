@@ -1,5 +1,4 @@
-# Gesetz zur Änderung der Beitragssätze in der gesetzlichen
-Rentenversicherung und bei der Bundesanstalt für Arbeit
+# Gesetz zur Änderung der Beitragssätze in der gesetzlichen Rentenversicherung und bei der Bundesanstalt für Arbeit
 
 **Abkürzung:** BeitrSRV/BAÄndG
 **Ausfertigungsdatum:** 1991-03-22

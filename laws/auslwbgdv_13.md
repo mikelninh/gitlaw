@@ -1,5 +1,4 @@
-# Dreizehnte Durchführungsverordnung zum Bereinigungsgesetz für deutsche
-Auslandsbonds (Endgültige Verwaltungsabgabe)
+# Dreizehnte Durchführungsverordnung zum Bereinigungsgesetz für deutsche Auslandsbonds (Endgültige Verwaltungsabgabe)
 
 **Abkürzung:** AuslWBGDV 13
 **Ausfertigungsdatum:** 1959-11-10
@@ -22,6 +21,20 @@ a) der Stücke, die bei Inkrafttreten des Gesetzes nach den Anleihebedingungen b
 b) der Stücke, die nach § 6 des Gesetzes als kraftlos gelten;
 
 c) der Stücke, die durch Sammelanerkennung (§§ 13, 55 bis 58 des Gesetzes) anerkannt worden sind.
+
+(3) Der nach Absatz 2 errechnete Nennbetrag ist vorbehaltlich des Satzes 2 nach folgenden Sätzen in Deutsche Mark umzurechnen:
+
+| 100 hfl. | = | 110,80 DM |
+| --- | --- | --- |
+| 100 sfrs. | = | 96,80 DM |
+| 1 Pfund | = | 11,80 DM |
+| 1 $ | = | 4,20 DM. |
+
+Für Auslandsbonds, die eine auf Goldbasis beruhende oder mit Goldklausel versehene Schuld verbriefen, sind folgende Umrechnungssätze anzuwenden:
+
+| 100 hfl. | = | 168,80 DM |
+| --- | --- | --- |
+| 1 Pfund | = | 20,40 DM. |
 
 ### § 2 — Anrechnung früherer Leistungen
 

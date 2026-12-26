@@ -8,6 +8,8 @@
 
 ### Eingangsformel
 
+Der Bundesminister für Jugend, Familie und Gesundheit verordnet auf Grund des § 9 Abs. 1 Nr. 3, 4 Buchstabe a und b und Nr. 5, des § 10 Abs. 1 Satz 1, des § 12 Abs. 1 Nr. 1 und des § 19 Nr. 1, 2 Buchstabe b und d, Nr. 3 und 4 Buchstabe b und c des Lebensmittel- und Bedarfsgegenständegesetzes vom 15. August 1974 (BGBl. I S. 1945, 1946) und auf Grund des § 1 des Gesetzes über Zulassungsverfahren bei natürlichen Mineralwässern vom 25. Juli 1984 (BGBl. I S. 1016) im Einvernehmen mit den Bundesministern für Ernährung, Landwirtschaft und Forsten und für Wirtschaft, auf Grund des § 44 Nr. 2 des Lebensmittel- und Bedarfsgegenständegesetzes sowie auf Grund des § 11 Abs. 2 des Bundes-Seuchengesetzes in der Fassung der Bekanntmachung vom 18. Dezember 1979 (BGBl. I S. 2262) mit Zustimmung des Bundesrates:
+
 ## 1. Abschnitt: Allgemeine Vorschriften
 
 ### § 1 — Anwendungsbereich
@@ -42,6 +44,8 @@ Natürliches Mineralwasser ist Wasser, das folgende besondere Anforderungen erf�
 
 4. bei Wässern mit weniger als 1.000 Milligramm gelöster Mineralstoffe oder weniger als 250 Milligramm freien Kohlendioxids in einem Liter gegebenenfalls zusätzlich unter ernährungsphysiologischen oder sonstigen
 
+Gesichtspunkten mit wissenschaftlich anerkannten Verfahren überprüft worden ist.
+
 (2) Der amtlichen Anerkennung nach Absatz 1 steht die von der zuständigen Behörde eines anderen Mitgliedstaates der Europäischen Union für ein natürliches Mineralwasser aus dem Boden dieses Mitgliedstaates oder eines Drittlandes erteilte amtliche Anerkennung und die von der zuständigen Behörde eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum für ein natürliches Mineralwasser aus dem Boden dieses Vertragsstaates oder eines Drittlandes erteilte amtliche Anerkennung gleich.
 
 (3) Natürliche Mineralwässer aus dem Boden eines Staates, der nicht Mitgliedstaat der Europäischen Union oder anderer Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ist, werden nach Maßgabe des Absatzes 1 amtlich anerkannt, wenn die zuständige Behörde des Staates, in dem das natürliche Mineralwasser gewonnen worden ist, bescheinigt hat, daß es den Anforderungen nach den §§ 2 und 4 entspricht und die Einhaltung der in Anlage 1 genannten Nutzungsvoraussetzungen seiner Quellen laufend kontrolliert wird; die Bescheinigung darf nicht älter als fünf Jahre sein. Sie ist vor Ablauf von fünf Jahren jeweils zu erneuern. Die Anerkennung erlischt, wenn die erneuerte Bescheinigung nicht innerhalb der Frist bei der zuständigen Behörde eingegangen ist.
@@ -49,6 +53,10 @@ Natürliches Mineralwasser ist Wasser, das folgende besondere Anforderungen erf�
 (4) Amtlich anerkannte Mineralwässer werden mit dem Namen der Quelle und dem Ort der Quellnutzung vom Bundesamt für Verbraucherschutz und Lebensmittelsicherheit im Bundesanzeiger bekanntgemacht.
 
 ### § 4 — Mikrobiologische Anforderungen
+
+(1) Natürliches Mineralwasser muß frei sein von Krankheitserregern. Dieses Erfordernis gilt als nicht erfüllt, wenn es in 250 Milliliter Escherichia coli, coliforme Keime, Faekalstreptokokken oder Pseudomonas aeruginosa sowie in 50 Milliliter sulfitreduzierende, sporenbildende Anaerobier enthält. Die Koloniezahl darf bei einer Probe, die innerhalb von 12 Stunden nach der Abfüllung entnommen und untersucht wird, den Grenzwert von 100 je Milliliter bei einer Bebrütungstemperatur von 20 Grad +- 2 Grad C und den Grenzwert von 20 je Milliliter bei einer Bebrütungstemperatur von 37 Grad +- 1 Grad C nicht überschreiten.
+
+(2) Bei natürlichem Mineralwasser soll außerdem die Koloniezahl am Quellaustritt den Richtwert von 20 je Milliliter bei einer Bebrütungstemperatur von 20 Grad +- 2 Grad C und den Richtwert von 5 je Milliliter bei einer Bebrütungstemperatur von 37 Grad +- 1 Grad C nicht überschreiten. Natürliches Mineralwasser darf nur solche vermehrungsfähigen Arten an Mikroorganismen enthalten, die keinen Hinweis auf eine Verunreinigung bei dem Gewinnen oder Abfüllen geben.
 
 (3) Zur Feststellung, ob die Bestimmungen der Absätze 1 und 2 eingehalten werden, sind die in der Anlage 2 angegebenen Untersuchungsverfahren anzuwenden.
 
@@ -85,6 +93,8 @@ Natürliches Mineralwasser ist Wasser, das folgende besondere Anforderungen erf�
 2. die Behandlung nicht zur Bildung von Rückständen führt, die die Höchstgehalte nach Anlage 3 überschreiten oder ein gesundheitliches Risiko darstellen können;
 
 3. der Hersteller sechs Wochen vor Beginn die beabsichtigte Anwendung des Verfahrens bei der zuständigen Behörde angezeigt und diese dem Hersteller nicht innerhalb von sechs Wochen nach Eingang der Anzeige bei ihr die Anwendung des Verfahrens nach Satz 3 untersagt hat.
+
+Die zuständige Behörde hat dem Hersteller das Eingangsdatum der Anzeige nach Satz 1 Nr. 3 mitzuteilen. Sie kann innerhalb von sechs Wochen nach Eingang der Anzeige die Anwendung des Verfahrens nach Absatz 1 Nr. 2 untersagen, wenn die Anforderungen für das Verfahren nicht eingehalten werden können. Die Anforderungen des Satzes 1 Nr. 2 sind vom Hersteller bei der Abfüllung des natürlichen Mineralwassers zu überprüfen.
 
 (4) Die zuständige Behörde kann die Anwendung des Verfahrens nach Absatz 1 Nr. 2 auch nach Ablauf der in Absatz 3 Satz 3 genannten Frist untersagen, wenn die Anforderungen des Absatzes 3 Satz 1 Nr. 1 und 2 vom Hersteller nicht mehr eingehalten werden. Absatz 3 Satz 4 gilt entsprechend.
 
@@ -164,6 +174,8 @@ Natürliches Mineralwasser ist Wasser, das folgende besondere Anforderungen erf�
 
 2. bei der Herstellung keinen oder lediglich den nach § 6 Abs. 1 auch in Verbindung mit Abs. 2 und 3 zulässigen Verfahren unterworfen worden ist.
 
+Die Artikel 1, 2 und 3 der Verordnung (EU) Nr. 115/2010 bleiben unberührt.
+
 (2) Tafelwasser ist Wasser, das eine oder mehrere der von § 11 Abs. 1 erfaßten Zutaten enthält.
 
 ### § 11 — Herstellung
@@ -177,6 +189,8 @@ Natürliches Mineralwasser ist Wasser, das folgende besondere Anforderungen erf�
 3. Natriumchlorid,
 
 4. Magnesiumchlorid.
+
+Magnesiumchlorid nach Satz 1 Nummer 4 und Magnesiumcarbonat dürfen nur bis zu einer Gesamtkonzentration an Magnesium von 77 mg/l im angereicherten Tafelwasser zugesetzt werden.
 
 (2) (weggefallen)
 
@@ -220,6 +234,8 @@ Natürliches Mineralwasser ist Wasser, das folgende besondere Anforderungen erf�
 
 2. für das in § 10 Abs. 2 definierte Wasser die Bezeichnung "Tafelwasser".
 
+Bei Tafelwasser, das mindestens 570 Milligramm Natriumhydrogencarbonat in einem Liter sowie Kohlendioxid enthält, kann die Bezeichnung des Lebensmittels "Tafelwasser" durch "Sodawasser" ersetzt werden.
+
 (2) Für Quellwasser und Tafelwasser, die mit Kohlendioxid versetzt wurden, darf die Verkehrsbezeichnung durch einen Hinweis hierauf ergänzt werden.
 
 (3) (weggefallen)
@@ -248,8 +264,7 @@ Natürliches Mineralwasser ist Wasser, das folgende besondere Anforderungen erf�
 
 (3) Die Absätze 1 und 2 gelten entsprechend für die Verwendung der dort genannten Bezeichnungen, Angaben, sonstigen Hinweise oder Aufmachungen in der Werbung für Quellwasser und Tafelwasser.
 
-## 4. Abschnitt: Verkehrsverbote, Straftaten und
-Ordnungswidrigkeiten
+## 4. Abschnitt: Verkehrsverbote, Straftaten und Ordnungswidrigkeiten
 
 ### § 16 — Verkehrsverbote
 
@@ -269,9 +284,21 @@ Gewerbsmäßig dürfen nicht in den Verkehr gebracht werden:
 
 6. natürliches Mineralwasser, Quellwasser und Tafelwasser, deren Herstellung nicht den Anforderungen des § 6 Abs. 1, auch in Verbindung mit Abs. 2, auch in Verbindung mit § 10 Abs. 1 Nr. 2, oder des § 11 Abs. 1 Nr. 1 bis 3 entspricht,
 
-6a. natürliches Mineralwasser und Quellwasser, deren Herstellung nicht den Anforderungena)des § 6 Abs. 3 Satz 1 Nr. 1 oder 2 oderbdes § 6 Abs. 3 Satz 1 Nr. 3, des § 6 Abs. 3 Satz 1 Nr. 1 oder 2 oder des § 6 Abs. 3 Satz 1 Nr. 3, jeweils auch in Verbindung mit § 10 Abs. 1 Nr. 2 entspricht,
+6a. natürliches Mineralwasser und Quellwasser, deren Herstellung nicht den Anforderungen
 
-6b. natürliches Mineralwasser und Quellwasser, deren Herstellung nicht den Anforderungen a)des Artikels 2 oderb)des Artikels 3der Verordnung (EU) Nr. 115/2010 entspricht, des Artikels 2 oder des Artikels 3
+a) des § 6 Abs. 3 Satz 1 Nr. 1 oder 2 oder
+
+b des § 6 Abs. 3 Satz 1 Nr. 3,
+
+jeweils auch in Verbindung mit § 10 Abs. 1 Nr. 2 entspricht,
+
+6b. natürliches Mineralwasser und Quellwasser, deren Herstellung nicht den Anforderungen
+
+a) des Artikels 2 oder
+
+b) des Artikels 3
+
+der Verordnung (EU) Nr. 115/2010 entspricht,
 
 7. Tafelwasser, bei dessen Herstellung die in § 11 Abs. 3 genannten Grenzwerte für chemische Stoffe nicht eingehalten sind,
 
@@ -287,13 +314,29 @@ Gewerbsmäßig dürfen nicht in den Verkehr gebracht werden:
 
 1. entgegen § 5 Abs. 3 oder § 12 Abs. 2 natürliches Mineralwasser oder Quellwasser gewinnt oder abfüllt,
 
-2. a)entgegen § 16 Nr. 2 natürliches Mineralwasser, Quellwasser oder Tafelwasser,b)entgegen § 16 Nr. 4, 5 oder 5a natürliches Mineralwasser,c)entgegen § 16 Nummer 6a Buchstabe a oder Nummer 6b Buchstabe a ein natürliches Mineralwasser oder ein Quellwasser,d)entgegen § 16 Nr. 7 Tafelwasser odere)entgegen § 16 Nr. 9 Quellwasser entgegen § 16 Nr. 2 natürliches Mineralwasser, Quellwasser oder Tafelwasser, entgegen § 16 Nr. 4, 5 oder 5a natürliches Mineralwasser, entgegen § 16 Nummer 6a Buchstabe a oder Nummer 6b Buchstabe a ein natürliches Mineralwasser oder ein Quellwasser, entgegen § 16 Nr. 7 Tafelwasser oder entgegen § 16 Nr. 9 Quellwasser
+2. a) entgegen § 16 Nr. 2 natürliches Mineralwasser, Quellwasser oder Tafelwasser,
+
+b) entgegen § 16 Nr. 4, 5 oder 5a natürliches Mineralwasser,
+
+c) entgegen § 16 Nummer 6a Buchstabe a oder Nummer 6b Buchstabe a ein natürliches Mineralwasser oder ein Quellwasser,
+
+d) entgegen § 16 Nr. 7 Tafelwasser oder
+
+e) entgegen § 16 Nr. 9 Quellwasser
+
+in den Verkehr bringt.
 
 (2) Nach § 59 Abs. 1 Nr. 21 Buchstabe a des Lebensmittel- und Futtermittelgesetzbuches wird bestraft, wer entgegen § 8 Abs. 8 Nr. 2 oder 3 natürliches Mineralwasser in den Verkehr bringt, bei dem der vorgeschriebene Hinweis nicht oder nicht in der vorgeschriebenen Weise angebracht ist.
 
 (3) Nach § 59 Abs. 1 Nr. 21 Buchstabe a des Lebensmittel- und Futtermittelgesetzbuches wird bestraft, wer
 
-1. entgegen a)§ 8 Absatz 8 Nummer 1 oder Nummer 3 ein natürliches Mineralwasser oderb)§ 14 Absatz 6 ein Quellwasserin den Verkehr bringt, § 8 Absatz 8 Nummer 1 oder Nummer 3 ein natürliches Mineralwasser oder § 14 Absatz 6 ein Quellwasser
+1. entgegen
+
+a) § 8 Absatz 8 Nummer 1 oder Nummer 3 ein natürliches Mineralwasser oder
+
+b) § 14 Absatz 6 ein Quellwasser
+
+in den Verkehr bringt,
 
 2. einer Vorschrift des § 9 oder des § 15, auch in Verbindung mit § 18, über irreführende Angaben zuwiderhandelt oder
 
@@ -303,7 +346,11 @@ Gewerbsmäßig dürfen nicht in den Verkehr gebracht werden:
 
 (5) Ordnungswidrig im Sinne des § 60 Abs. 2 Nr. 26 Buchstabe a des Lebensmittel- und Futtermittelgesetzbuches handelt, wer vorsätzlich oder fahrlässig
 
-1. natürliches Mineralwassera)entgegen § 7 Abs. 1 Satz 1 nicht am Quellort abfüllt oderb)entgegen § 7 Abs. 1 Satz 2 nicht in Fertigpackungen oder entgegen § 7 Abs. 2 in Fertigpackungen, die den dort vorgeschriebenen Anforderungen nicht entsprechen, in den Verkehr bringt, entgegen § 7 Abs. 1 Satz 1 nicht am Quellort abfüllt oder entgegen § 7 Abs. 1 Satz 2 nicht in Fertigpackungen oder entgegen § 7 Abs. 2 in Fertigpackungen, die den dort vorgeschriebenen Anforderungen nicht entsprechen, in den Verkehr bringt,
+1. natürliches Mineralwasser
+
+a) entgegen § 7 Abs. 1 Satz 1 nicht am Quellort abfüllt oder
+
+b) entgegen § 7 Abs. 1 Satz 2 nicht in Fertigpackungen oder entgegen § 7 Abs. 2 in Fertigpackungen, die den dort vorgeschriebenen Anforderungen nicht entsprechen, in den Verkehr bringt,
 
 1a. entgegen § 8 Abs. 7 natürliches Mineralwasser in den Verkehr bringt,
 
@@ -343,6 +390,10 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
 ### Anlage 1 — (zu § 3 Abs. 3, § 5 Abs. 2 und § 12 Abs. 1)
 
+Fundstelle des Originaltextes: BGBl. I 1984, 1042; bzgl. der einzelnen Änderungen vgl. Fußnote
+
+Voraussetzungen für die Nutzung von Quellen mit natürlichem Mineralwasser Die zur Nutzung bestimmten Einrichtungen müssen so beschaffen sein, daß Verunreinigungen vermieden werden und daß die Eigenschaften erhalten bleiben, die das Wasser am Quellaustritt besitzt und die seinen Charakter als natürliches Mineralwasser begründen. Insbesondere müssen
+
 1. die Quelle und der Quellaustritt gegen die Gefahren einer Verunreinigung geschützt sein,
 
 2. Fassungen, Rohrleitungen und Wasserbehälter aus einem für das Mineralwasser geeigneten Material bestehen und derart beschaffen sein, daß sie keine nachteilige chemische, physikalisch-chemische und mikrobiologische Veränderung des Wassers verursachen,
@@ -353,19 +404,113 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
 ### Anlage 2 — (zu § 4 Abs. 3)
 
+Fundstelle des Originaltextes: BGBl. I 1984, 1043 - 1044; bzgl. der einzelnen Änderungen vgl. Fußnote
+
+Mikrobiologische Untersuchungsverfahren
+
 1 Escherichia coli und coliformen Keimen gemeinsam ist die Fähigkeit, bei einer Temperatur von 37 Grad +- 1 Grad C Laktose innerhalb von 20 +- 4 Stunden unter Gas- und Säurebildung abzubauen.
 
-1.1 Die Untersuchung auf Escherichia coli in mindestens 250 Milliliter Wasser kann durch:a)Flüssiganreicherung in doppelt konzentrierter Laktosebouillon, Bebrütungstemperatur 37 Grad +- 1 Grad C oder 42 Grad +- 0,5 Grad C, Bebrütungszeit 20 +- 4 Stunden (Beobachtungszeit und Bebrütung bis 44 +- 4 Stunden), oderb)Membranfiltration und Bebrütung des Membranfilters auf Laktose-Fuchsin-Sulfitagar (Endoagar), Bebrütungstemperatur 37 Grad +- 1 Grad C oder 42 Grad +- 0,5 Grad C, Bebrütungszeit 20 +- 4 Stunden, Flüssiganreicherung in doppelt konzentrierter Laktosebouillon, Bebrütungstemperatur 37 Grad +- 1 Grad C oder 42 Grad +- 0,5 Grad C, Bebrütungszeit 20 +- 4 Stunden (Beobachtungszeit und Bebrütung bis 44 +- 4 Stunden), oder Membranfiltration und Bebrütung des Membranfilters auf Laktose-Fuchsin-Sulfitagar (Endoagar), Bebrütungstemperatur 37 Grad +- 1 Grad C oder 42 Grad +- 0,5 Grad C, Bebrütungszeit 20 +- 4 Stunden, erfolgen. Eine endgültige Diagnose ist durch das Stoffwechselmerkmal "Gas- und Säurebildung aus Laktose", bzw. Bildung von fuchsinroten Kolonien auf dem bebrüteten Membranfilter allein nicht möglich, so daß zusätzlich nach Sub- bzw. Reinkultur auf Endoagar mindestens folgende Stoffwechselmerkmale geprüft werden müssen: Cytochromoxydasereaktion: negativ Laktosevergärung: Gas- und Säurebildung bei 37 Grad +- 1 Grad C innerhalb 20 +- 4 Stunden Indolbildung aus tryptophanhaltiger Bouillon: positiv Spaltung von Laktose, Dextrose oder Mannit bei 44 Grad +- 0,5 Grad C innerhalb von 20 +- 4 Stunden zu Gas und Säure: positiv. Ausnutzung von Citrat als einziger Kohlenstoffquelle: negativ.
+1.1 Die Untersuchung auf Escherichia coli in mindestens 250 Milliliter Wasser kann durch:
 
-1.2 Die Untersuchung auf coliforme Keime in mindestens 250 Milliliter Wasser kann durch:a)Flüssiganreicherung in doppelt konzentrierter Laktosebouillon, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 20 +- 4 Stunden (Bebrütung und Beobachtungszeit bis 44 +- 4 Stunden), oderb)Membranfiltration und Bebrütung des Membranfilters auf Laktose-Fuchsin-Sulfitagar (Endoagar), Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 20 +- 4 Stunden, Flüssiganreicherung in doppelt konzentrierter Laktosebouillon, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 20 +- 4 Stunden (Bebrütung und Beobachtungszeit bis 44 +- 4 Stunden), oder Membranfiltration und Bebrütung des Membranfilters auf Laktose-Fuchsin-Sulfitagar (Endoagar), Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 20 +- 4 Stunden, erfolgen. Eine endgültige Diagnose ist durch das Stoffwechselmerkmal "Gas- und Säurebildung aus Laktose" bzw. durch die Bildung von fuchsinroten Kolonien auf dem bebrüteten Membranfilter nicht möglich, so daß zusätzlich nach Sub- bzw. Reinkultur auf Endoagar mindestens folgende Stoffwechselmerkmale geprüft werden müssen: Cytochromoxydasereaktion: negativ Laktosevergärung: Gas- und Säurebildung bei 37 Grad +- 1 Grad C nach 44 +- 4 Stunden Indolbildung aus tryptophanhaltiger Bouillon: in der Regel negativ (positive Reaktion möglich) Spaltung von Dextrose, Laktose oder Mannit zu Gas und Säure bei 44 Grad +- 0,05 Grad C innerhalb von 20 +- 4 Stunden: in der Regel negativ (positive Reaktion möglich) Ausnutzung von Citrat als einziger Kohlenstoffquelle: positiv oder negativ Coliforme Keime spalten also in jedem Falle Laktose bei 37 Grad +- 1 Grad C unter Gas- und Säurebildung, weichen aber in der Indolbildung und/oder im Zuckerabbau bei einer Bebrütungstemperatur von 44 Grad +- 0,5 Grad C und/oder im Citratabbau von den für Escherichia coli genannten Merkmalen ab.
+a) Flüssiganreicherung in doppelt konzentrierter Laktosebouillon, Bebrütungstemperatur 37 Grad +- 1 Grad C oder 42 Grad +- 0,5 Grad C, Bebrütungszeit 20 +- 4 Stunden (Beobachtungszeit und Bebrütung bis 44 +- 4 Stunden), oder
 
-2 Die Untersuchung auf Faekalstreptokokken kann durch:a)Flüssiganreicherung in doppelt konzentrierter Azid-Dextrose-Bouillon, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 20 +- 4 Stunden (Beobachtungszeit und Bebrütung bis 44 +- 4 Stunden), oderb)Membranfiltration und Bebrütung des Membranfilters entweder auf Tetrazolium-Natriumazid-Agar, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 20 +- 4 Stunden oder in einfach konzentrierter Azid-Dextrose-Bouillon, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 20 +- 4 Stunden (Beobachtungszeit und Bebrütung bis 44 +- 4 Stunden) Flüssiganreicherung in doppelt konzentrierter Azid-Dextrose-Bouillon, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 20 +- 4 Stunden (Beobachtungszeit und Bebrütung bis 44 +- 4 Stunden), oder Membranfiltration und Bebrütung des Membranfilters entweder auf Tetrazolium-Natriumazid-Agar, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 20 +- 4 Stunden oder in einfach konzentrierter Azid-Dextrose-Bouillon, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 20 +- 4 Stunden (Beobachtungszeit und Bebrütung bis 44 +- 4 Stunden) erfolgen. Die endgültige Diagnose ist durch Wachstum in Azid-Dextrose-Bouillon oder auf Tetrazolium-Natriumazid-Agar nicht möglich, so daß zusätzlich nach Sub- und Reinkultur auf Blutagar mindestens folgende Merkmale geprüft werden müssen: Aesculinabbau: positiv nach Verimpfen in Aesculinbouillon, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit mindestens 40 +- 4 Stunden, Farbreaktion mit frischer 7%iger wäßriger Lösung von Eisen-II-Chlorid Wachstum bei pH 9,6: positiv nach Verimpfen in Nährbouillon pH 9,6, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 20 +- 4 Stunden Wachstum bei 6,5%igem Kochsalzzusatz: positiv nach Verimpfen in Nährbouillon mit 6,5% Kochsalzzusatz, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 20 +- 4 Stunden.
+b) Membranfiltration und Bebrütung des Membranfilters auf Laktose-Fuchsin-Sulfitagar (Endoagar), Bebrütungstemperatur 37 Grad +- 1 Grad C oder 42 Grad +- 0,5 Grad C, Bebrütungszeit 20 +- 4 Stunden,
 
-3 Die Untersuchung auf Pseudomonas aeruginosa kann durcha)Flüssiganreicherung in doppelt konzentrierter Malachitgrünbouillon, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 20 +- 4 Stunden (Beobachtungszeit und Bebrütungszeit bis 44 +- 4 Stunden), oderb)Membranfiltration und Bebrütung des Membranfilters in einfach konzentrierter Malachitgrünbouillon, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 20 +- 4 Stunden (Beobachtungszeit und Bebrütungszeit bis 44 +- 4 Stunden), Flüssiganreicherung in doppelt konzentrierter Malachitgrünbouillon, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 20 +- 4 Stunden (Beobachtungszeit und Bebrütungszeit bis 44 +- 4 Stunden), oder Membranfiltration und Bebrütung des Membranfilters in einfach konzentrierter Malachitgrünbouillon, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 20 +- 4 Stunden (Beobachtungszeit und Bebrütungszeit bis 44 +- 4 Stunden), erfolgen. Die endgültige Diagnose ist durch Wachstum in Malachitgrünbouillon nicht möglich, so daß zusätzlich nach Sub- und Reinkultur auf Laktose-Fuchsin-Sulfitagar (Endoagar) oder einen anderen geeigneten Selektivagar mindestens folgende Stoffwechselmerkmale geprüft werden müssen: Bildung von Fluorescein: positiv nach Verimpfen auf das Medium nach King (B) F, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 44 +- 4 Stunden und Bildung von Pyocyanin: positiv nach Verimpfen auf das Medium nach King (A) P, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 44 +- 4 Stunden oder Bildung von Ammoniak aus Acetamid: positiv nach Verimpfen auf (ammoniumfreie) Acetamid-Standard-Mineralsalzlösung, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 20 +- 4 Stunden, positive Reaktion mit Nessler's Reagenz.
+erfolgen.
 
-4 Die Untersuchung auf sulfitreduzierende, sporenbildende Anaerobier kann durcha)Membranfiltration und Bebrütung des Membranfilters unter einer Schicht von Dextrose-Eisensulfat-Natriumsulfitagar, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 20 +- 4 Stunden, Beobachtung für weitere 20 +- 4 Stunden, Auszählung der schwarzen Kolonien, oderb)Flüssiganreicherung in 50 ml doppelt konzentrierter Dextrose-Eisencitrat-Natriumsulfit-Bouillon, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 20 +- 4 Stunden, Beobachtung für weitere 20 +- 4 Stunden, positiv bei Schwärzung des Flüssignährbodens, Membranfiltration und Bebrütung des Membranfilters unter einer Schicht von Dextrose-Eisensulfat-Natriumsulfitagar, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 20 +- 4 Stunden, Beobachtung für weitere 20 +- 4 Stunden, Auszählung der schwarzen Kolonien, oder Flüssiganreicherung in 50 ml doppelt konzentrierter Dextrose-Eisencitrat-Natriumsulfit-Bouillon, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 20 +- 4 Stunden, Beobachtung für weitere 20 +- 4 Stunden, positiv bei Schwärzung des Flüssignährbodens, erfolgen.
+Eine endgültige Diagnose ist durch das Stoffwechselmerkmal "Gas- und Säurebildung aus Laktose", bzw. Bildung von fuchsinroten Kolonien auf dem bebrüteten Membranfilter allein nicht möglich, so daß zusätzlich nach Sub- bzw. Reinkultur auf Endoagar mindestens folgende Stoffwechselmerkmale geprüft werden müssen:
 
-5 Bestimmung der Koloniezahl Als Koloniezahl wird die Zahl der mit 6- bis 8facher Lupenvergrößerung sichtbaren Kolonien bezeichnet, die sich aus den in 1 ml des zu untersuchenden Wassers befindlichen Bakterien in Plattengußkulturen mit nährstoffreichen, peptonhaltigen Nährböden (1% Fleischextrakt, 1% Pepton) bei einer Bebrütungstemperatur von 20 Grad +- 2 Grad C nach 44 +- 4 Stunden oder bei einer Bebrütungstemperatur von 37 Grad +- 1 Grad C nach 20 +- 4 Stunden Bebrütungszeit bilden. Die verschiedenen bei der Bestimmung verwendeten Nährböden unterscheiden sich hauptsächlich durch das Verfestigungsmittel, so daß folgende Methoden möglich sind:
+Cytochromoxydasereaktion: negativ
+
+Laktosevergärung: Gas- und Säurebildung bei 37 Grad +- 1 Grad C innerhalb 20 +- 4 Stunden
+
+Indolbildung aus tryptophanhaltiger Bouillon: positiv
+
+Spaltung von Laktose, Dextrose oder Mannit bei 44 Grad +- 0,5 Grad C innerhalb von 20 +- 4 Stunden zu Gas und Säure: positiv.
+
+Ausnutzung von Citrat als einziger Kohlenstoffquelle: negativ.
+
+1.2 Die Untersuchung auf coliforme Keime in mindestens 250 Milliliter Wasser kann durch:
+
+a) Flüssiganreicherung in doppelt konzentrierter Laktosebouillon, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 20 +- 4 Stunden (Bebrütung und Beobachtungszeit bis 44 +- 4 Stunden), oder
+
+b) Membranfiltration und Bebrütung des Membranfilters auf Laktose-Fuchsin-Sulfitagar (Endoagar), Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 20 +- 4 Stunden,
+
+erfolgen.
+
+Eine endgültige Diagnose ist durch das Stoffwechselmerkmal "Gas- und Säurebildung aus Laktose" bzw. durch die Bildung von fuchsinroten Kolonien auf dem bebrüteten Membranfilter nicht möglich, so daß zusätzlich nach Sub- bzw. Reinkultur auf Endoagar mindestens folgende Stoffwechselmerkmale geprüft werden müssen:
+
+Cytochromoxydasereaktion: negativ
+
+Laktosevergärung: Gas- und Säurebildung bei 37 Grad +- 1 Grad C nach 44 +- 4 Stunden
+
+Indolbildung aus tryptophanhaltiger Bouillon:
+
+in der Regel negativ (positive Reaktion möglich)
+
+Spaltung von Dextrose, Laktose oder Mannit zu Gas und Säure bei 44 Grad +- 0,05 Grad C innerhalb von 20 +- 4 Stunden: in der Regel negativ (positive Reaktion möglich)
+
+Ausnutzung von Citrat als einziger Kohlenstoffquelle: positiv oder negativ
+
+Coliforme Keime spalten also in jedem Falle Laktose bei 37 Grad +- 1 Grad C unter Gas- und Säurebildung, weichen aber in der Indolbildung und/oder im Zuckerabbau bei einer Bebrütungstemperatur von 44 Grad +- 0,5 Grad C und/oder im Citratabbau von den für Escherichia coli genannten Merkmalen ab.
+
+2 Die Untersuchung auf Faekalstreptokokken kann durch:
+
+a) Flüssiganreicherung in doppelt konzentrierter Azid-Dextrose-Bouillon, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 20 +- 4 Stunden (Beobachtungszeit und Bebrütung bis 44 +- 4 Stunden), oder
+
+b) Membranfiltration und Bebrütung des Membranfilters entweder auf Tetrazolium-Natriumazid-Agar, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 20 +- 4 Stunden oder in einfach konzentrierter Azid-Dextrose-Bouillon, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 20 +- 4 Stunden (Beobachtungszeit und Bebrütung bis 44 +- 4 Stunden)
+
+erfolgen.
+
+Die endgültige Diagnose ist durch Wachstum in Azid-Dextrose-Bouillon oder auf Tetrazolium-Natriumazid-Agar nicht möglich, so daß zusätzlich nach Sub- und Reinkultur auf Blutagar mindestens folgende Merkmale geprüft werden müssen:
+
+Aesculinabbau:
+
+positiv nach Verimpfen in Aesculinbouillon, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit mindestens 40 +- 4 Stunden, Farbreaktion mit frischer 7%iger wäßriger Lösung von Eisen-II-Chlorid
+
+Wachstum bei pH 9,6:
+
+positiv nach Verimpfen in Nährbouillon pH 9,6, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 20 +- 4 Stunden
+
+Wachstum bei 6,5%igem Kochsalzzusatz:
+
+positiv nach Verimpfen in Nährbouillon mit 6,5% Kochsalzzusatz, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 20 +- 4 Stunden.
+
+3 Die Untersuchung auf Pseudomonas aeruginosa kann durch
+
+a) Flüssiganreicherung in doppelt konzentrierter Malachitgrünbouillon, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 20 +- 4 Stunden (Beobachtungszeit und Bebrütungszeit bis 44 +- 4 Stunden), oder
+
+b) Membranfiltration und Bebrütung des Membranfilters in einfach konzentrierter Malachitgrünbouillon, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 20 +- 4 Stunden (Beobachtungszeit und Bebrütungszeit bis 44 +- 4 Stunden),
+
+erfolgen.
+
+Die endgültige Diagnose ist durch Wachstum in Malachitgrünbouillon nicht möglich, so daß zusätzlich nach Sub- und Reinkultur auf Laktose-Fuchsin-Sulfitagar (Endoagar) oder einen anderen geeigneten Selektivagar mindestens folgende Stoffwechselmerkmale geprüft werden müssen:
+
+Bildung von Fluorescein:
+
+positiv nach Verimpfen auf das Medium nach King (B) F, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 44 +- 4 Stunden
+
+und Bildung von Pyocyanin:
+
+positiv nach Verimpfen auf das Medium nach King (A) P, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 44 +- 4 Stunden
+
+oder Bildung von Ammoniak aus Acetamid:
+
+positiv nach Verimpfen auf (ammoniumfreie) Acetamid-Standard-Mineralsalzlösung, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 20 +- 4 Stunden, positive Reaktion mit Nessler's Reagenz.
+
+4 Die Untersuchung auf sulfitreduzierende, sporenbildende Anaerobier kann durch
+
+a) Membranfiltration und Bebrütung des Membranfilters unter einer Schicht von Dextrose-Eisensulfat-Natriumsulfitagar, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 20 +- 4 Stunden, Beobachtung für weitere 20 +- 4 Stunden, Auszählung der schwarzen Kolonien, oder
+
+b) Flüssiganreicherung in 50 ml doppelt konzentrierter Dextrose-Eisencitrat-Natriumsulfit-Bouillon, Bebrütungstemperatur 37 Grad +- 1 Grad C, Bebrütungszeit 20 +- 4 Stunden, Beobachtung für weitere 20 +- 4 Stunden, positiv bei Schwärzung des Flüssignährbodens,
+
+erfolgen.
+
+5 Bestimmung der Koloniezahl
+
+Als Koloniezahl wird die Zahl der mit 6- bis 8facher Lupenvergrößerung sichtbaren Kolonien bezeichnet, die sich aus den in 1 ml des zu untersuchenden Wassers befindlichen Bakterien in Plattengußkulturen mit nährstoffreichen, peptonhaltigen Nährböden (1% Fleischextrakt, 1% Pepton) bei einer Bebrütungstemperatur von 20 Grad +- 2 Grad C nach 44 +- 4 Stunden oder bei einer Bebrütungstemperatur von 37 Grad +- 1 Grad C nach 20 +- 4 Stunden Bebrütungszeit bilden.
+
+Die verschiedenen bei der Bestimmung verwendeten Nährböden unterscheiden sich hauptsächlich durch das Verfestigungsmittel, so daß folgende Methoden möglich sind:
 
 5.1 Gelatinenährboden, Bebrütungstemperatur 20 Grad +- 2 Grad C,
 
@@ -377,18 +522,127 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
 ### Anlage 3 — (zu § 6 Abs. 3)
 
+Fundstelle des Originaltextes: BGBl. I 2004, 1033
+
+Höchstgehalte für Rückstände durch die Behandlung natürlicher Mineralwässer und Quellwässer mit ozonangereicherter Luft
+
+| Rückstände der Behandlung | Höchstgehalte (myg/l) |
+| --- | --- |
+| Gelöstes Ozon | 50 |
+| Bromate | 3 |
+| Bromoforme | 1 |
+
 ### Anlage 4 — (zu § 6a Abs. 1)
 
+Fundstelle des Originaltextes: BGBl. I 2004, 1033
+
+Höchstgehalte an natürlich vorkommenden Bestandteilen in natürlichem Mineralwasser
+
+| Lfd. Nr. | Bestandteile | Höchstgehalt (mg/l) |  |  |
+| --- | --- | --- | --- | --- |
+|  | ab 1. Januar 2006 | ab 1. Januar 2008 |  |  |
+| 1 | Antimon | 0,01 | 0,0050 | 0,0050 |
+| 2 | Arsen | 0,05 | 0,010 (insgesamt) | 0,010 (insgesamt) |
+| 3 | Barium | 1 | 1,0 | 1,0 |
+| 4 | Blei | 0,01 | 0,010 | 0,010 |
+| 5 | Borat | 30 | 30 | 30 |
+| 6 | Chrom | 0,05 | 0,050 | 0,050 |
+| 7 | Fluorid |  |  | 5,0 |
+| 8 | Kadmium | 0,005 | 0,003 | 0,003 |
+| 9 | Kupfer |  | 1,0 | 1,0 |
+| 10 | Mangan |  | 0,50 | 0,50 |
+| 11 | Nickel | 0,05 | 0,05 | 0,020 |
+| 12 | Nitrat |  | 50 | 50 |
+| 13 | Nitrit |  | 0,1 | 0,1 |
+| 14 | Quecksilber | 0,001 | 0,0010 | 0,0010 |
+| 15 | Selen | 0,01 | 0,010 | 0,010 |
+| 16 | Zyanid |  | 0,070 | 0,070 |
+
 ### Anlage 5 — (zu § 6a Abs. 2)
+
+(Fundstelle des Originaltextes: BGBl. I 2004, 1034)
+
+Leistungsmerkmale für die Analyse der Bestandteile gemäß Anlage 4
+
+Die Analyseverfahren zur Messung der Konzentrationen der in Anlage 4 genannten Bestandteile müssen mindestens dem Parameterwert entsprechende Konzentrationen mit spezifischer Exaktheit, Präzision und Nachweisgrenze messen können. Ungeachtet der Sensitivität des verwendeten Analyseverfahrens wird das Ergebnis mit mindestens genauso vielen Dezimalstellen angegeben wie bei dem in Anlage 4 vorgesehenen Höchstgehalt.
+
+| Lfd. Nr. | Bestandteile | Richtigkeit in % des Parameterwerts 1) | Präzision des Parameterwerts 2) | Nachweisgrenzen in % des Parameterwerts 3) | Anmerkungen |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Antimon | 25 | 25 | 25 |  |
+| 2 | Arsen | 10 | 10 | 10 |  |
+| 3 | Barium | 25 | 25 | 25 |  |
+| 4 | Blei | 10 | 10 | 10 |  |
+| 5 | Bor |  |  |  |  |
+| 6 | Chrom | 10 | 10 | 10 |  |
+| 7 | Fluorid | 10 | 10 | 10 |  |
+| 8 | Kadmium | 10 | 10 | 10 |  |
+| 9 | Kupfer | 10 | 10 | 10 |  |
+| 10 | Mangan | 10 | 10 | 10 |  |
+| 11 | Nickel | 10 | 10 | 10 |  |
+| 12 | Nitrat | 10 | 10 | 10 |  |
+| 13 | Nitrit | 10 | 10 | 10 |  |
+| 14 | Quecksilber | 20 | 10 | 20 |  |
+| 15 | Selen | 10 | 10 | 10 |  |
+| 16 | Zyanid | 10 | 10 | 10 | 4) |
+
+-----
 
 1) Richtigkeit ist die systematische Messabweichung, die sich als Differenz zwischen dem Mittelwert aus einer großen Anzahl von wiederholten Messungen und dem wahren Wert ergibt.
 
 2) Präzision ist die zufällige Messabweichung, die in der Regel als die Standardabweichung (innerhalb einer Messwertreihe und zwischen Messwertreihen) der Streuung von Ergebnissen um den Mittelwert ausgedrückt wird. Eine annehmbare Präzision entspricht der zweifachen relativen Standardabweichung.
 
-3) Nachweisgrenze ist-entweder die dreifache relative Standardabweichung (innerhalb einer Messwertreihe) einer natürlichen Probe mit einer niedrigen Konzentration des Parameters oder-die fünffache relative Standardabweichung (innerhalb einer Messwertreihe) einer Blindprobe. entweder die dreifache relative Standardabweichung (innerhalb einer Messwertreihe) einer natürlichen Probe mit einer niedrigen Konzentration des Parameters oder die fünffache relative Standardabweichung (innerhalb einer Messwertreihe) einer Blindprobe.
+3) Nachweisgrenze ist
+
+- entweder die dreifache relative Standardabweichung (innerhalb einer Messwertreihe) einer natürlichen Probe mit einer niedrigen Konzentration des Parameters oder
+
+- die fünffache relative Standardabweichung (innerhalb einer Messwertreihe) einer Blindprobe.
 
 4) Mit dem Verfahren soll der Gesamtzyanidgehalt in allen Formen bestimmt werden können.
 
 ### Anlage 6 — (zu § 9 Abs. 3)
 
-### Anlage 7 — (zu § 13 Absatz 3)
+(Fundstelle: BGBl. I 1984, 1045; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| Angaben | Anforderungen |
+| --- | --- |
+| Mit geringem Gehalt an | Der als fester Rückstand berechnete |
+| Mineralien | Mineralstoffgehalt beträgt nicht mehr als 500 mg/l |
+| Mit sehr geringem Gehalt an | Der als fester Rückstand berechnete |
+| Mineralien | Mineralstoffgehalt beträgt nicht mehr als 50 mg/l |
+| Mit hohem Gehalt an | Der als fester Rückstand berechnete |
+| Mineralien | Mineralstoffgehalt beträgt mehr als 1.500 mg/l |
+| Bicarbonathaltig | Der Hydrogencarbonat-Gehalt beträgt mehr als 600 mg/l |
+| Sulfathaltig | Der Sulfatgehalt beträgt mehr als 200 mg/l |
+| Chloridhaltig | Der Chloridgehalt beträgt mehr als 200 mg/l |
+| Calciumhaltig | Der Calciumgehalt beträgt mehr als 150 mg/l |
+| Magnesiumhaltig | Der Magnesiumgehalt beträgt mehr als 50 mg/l |
+| Fluoridhaltig | Der Fluoridgehalt beträgt mehr als 1 mg/l |
+| Eisenhaltig | Der Gehalt an zweiwertigem Eisen beträgt mehr als 1 mg/l |
+| Natriumhaltig | Der Natriumgehalt beträgt mehr als 200 mg/l |
+| Geeignet für die Zubereitung von Säuglingsnahrung | Der Gehalt an Natrium darf 20 mg/l, an Nitrat 10 mg/l, an Nitrit 0,02 mg/l, an Sulfat 240 mg/l, an Fluorid 0,7 mg/l, an Mangan 0,05 mg/l, an Arsen 0,005 mg/l und an Uran 0,002 mg/l nicht überschreiten. Die in § 4 Abs. 1 Satz 3 genannten Grenzwerte müssen auch bei der Abgabe an den Verbraucher eingehalten werden. Bei Abgabe an den Verbraucher darf in natürlichem Mineralwasser die Aktivitätskonzentration von Radium-226 den Wert 125 mBq/l und von Radium-228 den Wert 20 mBq/l nicht überschreiten. Sind beide Radionuklide enthalten, darf die Summe der Aktivitätskonzentrationen, ausgedrückt in Vonhundertteilen der zulässigen Höchstkonzentration, 100 nicht überschreiten. |
+| Geeignet für natriumarme Ernährung | Der Natriumgehalt beträgt weniger als 20 mg/l |
+
+### Anlage 7 — (zu § 13 Absatz 3) Mikrobiologische Anforderungen und Anforderungen hinsichtlich Indikatorparametern für Trinkwasser, das in zur Abgabe an Endverbraucher bestimmte Fertigpackungen abgefüllt wird
+
+(Fundstelle: BGBl. 2023 I Nr. 159, 62)
+
+Teil A: Mikrobiologische Anforderungen
+
+| Parameter | Einheit als | Grenzwert/Anforderung | Referenzmethode |
+| --- | --- | --- | --- |
+| Escherichia coli (E. coli) | Anzahl/250 ml | 0 | DIN EN ISO 9308-1:2017-09 DIN EN ISO 9308-2:2014-06 |
+| Intestinale Enterokokken | Anzahl/250 ml | 0 | DIN EN ISO 7899-2:2000-11 |
+| Pseudomonas aeruginosa | Anzahl/250 ml | 0 | DIN EN ISO 16266:2008-05 |
+
+Teil B: Indikatorparameter
+
+| Parameter | Einheit als | Grenzwert/Anforderung | Bemerkungen |
+| --- | --- | --- | --- |
+| Wasserstoffionenkonzentration | pH-Einheiten | ≥ 4,5 und ≤ 9,5 | Für Wasser, das von Natur aus kohlensäurehaltig ist oder das mit Kohlensäure versetzt wurde, kann der Mindestwert niedriger liegen. |
+| Coliforme Bakterien | Anzahl/250 ml | 0 | DIN EN ISO 9308-1:2017-09 DIN EN ISO 9308-2:2014-06 |
+| Koloniezahl bei 22 °C | Anzahl/ml | 100 | DIN EN ISO 6222:1999-07 |
+| Koloniezahl bei 36 °C | Anzahl/ml | 20 | DIN EN ISO 6222:1999-07 |
+
+Die festgelegten Werte berücksichtigen die Messunsicherheiten der Analyseverfahren und der Probenahmeverfahren.
+
+Die festgelegten Werte berücksichtigen die Messunsicherheiten der Analyseverfahren und der Probenahmeverfahren.

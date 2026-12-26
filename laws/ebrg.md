@@ -2,7 +2,8 @@
 
 **Abkürzung:** EBRG
 **Ausfertigungsdatum:** 1996-10-28
-**Stand:** Neugefasst durch Bek. v. 7.12.2011 I 2650
+**Stand:** Zuletzt geändert durch Art. 6f G v. 16.9.2022 I 1454
+**Hinweis:** Neugefasst durch Bek. v. 7.12.2011 I 2650
 
 ---
 
@@ -63,6 +64,8 @@ In Betrieben und Unternehmen des Inlands errechnen sich die im Rahmen des § 3 z
 2. über die Mehrheit der mit den Anteilen am anderen Unternehmen verbundenen Stimmrechte verfügt oder
 
 3. die Mehrheit des gezeichneten Kapitals dieses Unternehmens besitzt.
+
+Erfüllen mehrere Unternehmen eines der in Satz 1 Nummer 1 bis 3 genannten Kriterien, bestimmt sich das herrschende Unternehmen nach Maßgabe der dort bestimmten Rangfolge.
 
 (3) Bei der Anwendung des Absatzes 2 müssen den Stimm- und Ernennungsrechten eines Unternehmens die Rechte aller von ihm abhängigen Unternehmen sowie aller natürlichen oder juristischen Personen, die zwar im eigenen Namen, aber für Rechnung des Unternehmens oder eines von ihm abhängigen Unternehmens handeln, hinzugerechnet werden.
 

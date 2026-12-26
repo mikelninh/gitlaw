@@ -6,9 +6,7 @@
 
 ---
 
-### § 1 — Steuerfreie Rücklage bei Überführung bestimmter
-Wirtschaftsgüter in Gesellschaften, Betriebe oder
-Betriebstätten im Ausland
+### § 1 — Steuerfreie Rücklage bei Überführung bestimmter Wirtschaftsgüter in Gesellschaften, Betriebe oder Betriebstätten im Ausland
 
 (1) Steuerpflichtige, die den Gewinn nach § 4 Abs. 1 oder § 5 des Einkommensteuergesetzes ermitteln und im Zusammenhang mit Investitionen im Sinne des Absatzes 2 zum Anlagevermögen eines inländischen Betriebs gehörende abnutzbare Wirtschaftsgüter in die Gesellschaft, den Betrieb oder die Betriebstätte im Ausland überführen, können im Wirtschaftsjahr der Überführung bis zur Höhe des durch die Überführung entstandenen Gewinns eine den steuerlichen Gewinn mindernde Rücklage bilden. Die Rücklage ist vom fünften auf ihre Bildung folgenden Wirtschaftsjahr an jährlich mit mindestens einem Fünftel gewinnerhöhend aufzulösen.
 
@@ -40,8 +38,7 @@ Betriebstätten im Ausland
 
 > (+++ § 2 Abs. 1 Satz 3 und 4, Abs. 2: Zur Anwendung vgl. § 5 Satz 2 (F ab 1999-03-24) +++)
 
-### § 3 — Steuerfreie Rücklage für Verluste von ausländischen
-Tochtergesellschaften
+### § 3 — Steuerfreie Rücklage für Verluste von ausländischen Tochtergesellschaften
 
 (1) Unbeschränkt Steuerpflichtige, die den Gewinn nach § 4 Abs. 1 oder § 5 des Einkommensteuergesetzes ermitteln, können für Verluste einer Kapitalgesellschaft mit Sitz und Geschäftsleitung in einem ausländischen Staat, an deren Nennkapital der Steuerpflichtige mindestens zu 50 vom Hundert, bei Kapitalgesellschaften mit Sitz und Geschäftsleitung in Entwicklungsländern im Sinne des § 6 des Entwicklungsländer-Steuergesetzes mindestens zu 25 vom Hundert, unmittelbar beteiligt ist (ausländische Tochtergesellschaft), eine den steuerlichen Gewinn mindernde Rücklage bilden. Die Bildung der Rücklage ist für das Wirtschaftsjahr, in dem der Steuerpflichtige Anteile an der ausländischen Kapitalgesellschaft in einem Ausmaß erwirbt, das erstmals zu einer Beteiligung des Steuerpflichtigen in dem in Satz 1 bezeichneten Umfang führt, oder - wenn der Steuerpflichtige an der ausländischen Kapitalgesellschaft bereits in dem in Satz 1 bezeichneten Umfang beteiligt war - in dem er weitere Anteile an dieser Kapitalgesellschaft erwirbt, und in den vier folgenden Wirtschaftsjahren zulässig; die neu erworbenen Anteile müssen mindestens 5 vom Hundert des Nennkapitals der ausländischen Kapitalgesellschaft betragen. Die Rücklage darf für das Wirtschaftsjahr des Steuerpflichtigen, in dem der Verlust der ausländischen Tochtergesellschaft entstanden ist, bis zur Höhe des Teils des Verlustes gebildet werden, der dem Verhältnis der neu erworbenen Anteile zum Nennkapital dieser Gesellschaft entspricht; sie ist zu vermindern um den Betrag, in dessen Höhe der Steuerpflichtige im Wirtschaftsjahr ihrer Bildung auf die neu erworbenen Anteile an der ausländischen Tochtergesellschaft eine Teilwertabschreibung vornimmt. Die Rücklage darf den Betrag nicht übersteigen, mit dem die neu erworbenen Anteile in der Steuerbilanz angesetzt sind.
 
@@ -59,13 +56,23 @@ Tochtergesellschaften
 
 (3) Die Rücklage ist gewinnerhöhend aufzulösen,
 
-1. wenn die ausländische Tochtergesellschaft in einem auf das Verlustjahr folgenden Wirtschaftsjahr einen Gewinn erzielt,in Höhe des Teils des Gewinns, der dem Verhältnis der neu erworbenen Anteile im Sinne des Absatzes 1 Satz 2 zum Nennkapital der ausländischen Tochtergesellschaft entspricht, soweit er die Verlustteile, die bei der Bildung der Rücklage nach Absatz 1 Satz 3 zweiter Halbsatz und Satz 4 unberücksichtigt geblieben sind, oder den Auflösungsbetrag im Sinne der Nummer 2 übersteigt, in Höhe des Teils des Gewinns, der dem Verhältnis der neu erworbenen Anteile im Sinne des Absatzes 1 Satz 2 zum Nennkapital der ausländischen Tochtergesellschaft entspricht, soweit er die Verlustteile, die bei der Bildung der Rücklage nach Absatz 1 Satz 3 zweiter Halbsatz und Satz 4 unberücksichtigt geblieben sind, oder den Auflösungsbetrag im Sinne der Nummer 2 übersteigt,
+1. wenn die ausländische Tochtergesellschaft in einem auf das Verlustjahr folgenden Wirtschaftsjahr einen Gewinn erzielt,
 
-2. wenn in einem auf ihre Bildung folgenden Wirtschaftsjahr auf die neu erworbenen Anteile im Sinne des Absatzes 1 Satz 2 an der ausländischen Tochtergesellschaft eine Teilwertabschreibung vorgenommen wird,in Höhe des Betrags der Teilwertabschreibung, in Höhe des Betrags der Teilwertabschreibung,
+in Höhe des Teils des Gewinns, der dem Verhältnis der neu erworbenen Anteile im Sinne des Absatzes 1 Satz 2 zum Nennkapital der ausländischen Tochtergesellschaft entspricht, soweit er die Verlustteile, die bei der Bildung der Rücklage nach Absatz 1 Satz 3 zweiter Halbsatz und Satz 4 unberücksichtigt geblieben sind, oder den Auflösungsbetrag im Sinne der Nummer 2 übersteigt,
 
-3. wenn vom Steuerpflichtigen Anteile an der ausländischen Tochtergesellschaft veräußert oder in das Privatvermögen überführt werden,in Höhe des Teils der Rücklage, der dem Anteil der veräußerten oder in das Privatvermögen überführten Anteile an den neu erworbenen Anteilen im Sinne des Absatzes 1 Satz 2 entspricht, in Höhe des Teils der Rücklage, der dem Anteil der veräußerten oder in das Privatvermögen überführten Anteile an den neu erworbenen Anteilen im Sinne des Absatzes 1 Satz 2 entspricht,
+2. wenn in einem auf ihre Bildung folgenden Wirtschaftsjahr auf die neu erworbenen Anteile im Sinne des Absatzes 1 Satz 2 an der ausländischen Tochtergesellschaft eine Teilwertabschreibung vorgenommen wird,
 
-4. wenn die Nachweisverpflichtungen im Sinne des Absatzes 2 Nr. 4 nicht erfüllt werden,in voller Höhe, in voller Höhe,
+in Höhe des Betrags der Teilwertabschreibung,
+
+3. wenn vom Steuerpflichtigen Anteile an der ausländischen Tochtergesellschaft veräußert oder in das Privatvermögen überführt werden,
+
+in Höhe des Teils der Rücklage, der dem Anteil der veräußerten oder in das Privatvermögen überführten Anteile an den neu erworbenen Anteilen im Sinne des Absatzes 1 Satz 2 entspricht,
+
+4. wenn die Nachweisverpflichtungen im Sinne des Absatzes 2 Nr. 4 nicht erfüllt werden,
+
+in voller Höhe,
+
+spätestens jedoch am Schluß des fünften auf ihre Bildung folgenden Wirtschaftsjahrs.
 
 (4) § 1 Abs. 5 gilt entsprechend.
 
@@ -82,6 +89,8 @@ Voraussetzung für die Anwendung der §§ 1 bis 3 ist, daß die Gesellschaft, de
 > (+++ § 5: Zur Anwendung vgl. § 8 Abs. 3 F. ab 1981-12-22 +++)
 
 ### § 6 — Gewerbesteuer
+
+Die Vorschriften der §§ 1, 3 und 4 gelten auch für die Ermittlung des Gewerbeertrags.
 
 > § 6: Früher § 5 gem. Art. 33 Nr. 5 G v. 22.12.1981 I 1523 mWv 30.12.1981 Kursivdruck: Vgl. Fußnote zu § 4
 

@@ -3,6 +3,7 @@
 **Abkürzung:** GBPolVDVDV 2017
 **Ausfertigungsdatum:** 2017-08-16
 **Stand:** Zuletzt geändert durch Art. 3 V v. 15.12.2022 I 2862
+**Hinweis:** Ersetzt V 2030-6-29 v. 9.4.2013 I 963 (GBPolVDVDV)
 
 ---
 
@@ -58,7 +59,15 @@ Der erfolgreiche Abschluss des Studiums vermittelt die Laufbahnbefähigung für 
 
 2. einer Beamtin oder einem Beamten des gehobenen Dienstes und
 
-3. einer der folgenden Personen a)einer Beschäftigten oder einem Beschäftigten mit der Befähigung zum Lehramt,b)einer Beamtin oder einem Beamten des höheren Dienstes oderc)einer Beamtin oder einem Beamten des gehobenen Dienstes mit mehrjähriger Erfahrung als Mitglied einer Auswahlkommission oder mit abgeschlossenem Hochschulstudium. einer Beschäftigten oder einem Beschäftigten mit der Befähigung zum Lehramt, einer Beamtin oder einem Beamten des höheren Dienstes oder einer Beamtin oder einem Beamten des gehobenen Dienstes mit mehrjähriger Erfahrung als Mitglied einer Auswahlkommission oder mit abgeschlossenem Hochschulstudium.
+3. einer der folgenden Personen
+
+a) einer Beschäftigten oder einem Beschäftigten mit der Befähigung zum Lehramt,
+
+b) einer Beamtin oder einem Beamten des höheren Dienstes oder
+
+c) einer Beamtin oder einem Beamten des gehobenen Dienstes mit mehrjähriger Erfahrung als Mitglied einer Auswahlkommission oder mit abgeschlossenem Hochschulstudium.
+
+Höchstens ein Mitglied der Auswahlkommission kann eine vergleichbare Arbeitnehmerin oder ein vergleichbarer Arbeitnehmer sein. Beamtinnen und Beamte dürfen nur dann zu Mitgliedern der Auswahlkommission nach Satz 1 Nummer 2 und 3 bestellt werden, wenn ihnen laufbahnrechtlich ein Amt der Besoldungsgruppe A 13 verliehen werden kann. Mindestens zwei Mitglieder sollen dem Polizeivollzugsdienst in der Bundespolizei angehören. Eine Angehörige oder ein Angehöriger des Fachbereichs Bundespolizei der Hochschule ist berechtigt, am Auswahlverfahren als stimmberechtigtes Mitglied der Auswahlkommission teilzunehmen.
 
 (3) Die Mitglieder der Auswahlkommission werden vom Bundespolizeipräsidium für vier Jahre bestellt. Wiederbestellung ist zulässig.
 
@@ -85,6 +94,8 @@ Der erfolgreiche Abschluss des Studiums vermittelt die Laufbahnbefähigung für 
 2. den Ablauf der einzelnen Teile sowie
 
 3. die Bewertungs- und Gewichtungssystematik einschließlich der Mindestpunktzahlen, die für das Bestehen der einzelnen Abschnitte erforderlich sind.
+
+In der Bewertungs- und Gewichtungssystematik können auch für einzelne Kompetenzbereiche Mindestpunktzahlen festgelegt werden. Die Festlegungen können vor dem Beginn des Auswahlverfahrens oder vor jedem Teil erfolgen. Das Bundespolizeipräsidium kann die Bewertungssystematik im laufenden Auswahlverfahren bundeseinheitlich für jeden Teil ändern.
 
 (4) Die Bundespolizeiakademie entscheidet bei Vorliegen einer Täuschung, eines Täuschungsversuchs, eines Mitwirkens an einem solchen oder eines sonstigen Ordnungsverstoßes über den Ausschluss der Bewerberin oder des Bewerbers vom Auswahlverfahren. Die Betroffenen sind vor der Entscheidung anzuhören.
 
@@ -208,6 +219,31 @@ Die Hochschule bestimmt die Zeiten des Erholungsurlaubs.
 
 6. praktische Verwendung III (vier Monate).
 
+(4) Die Studienabschnitte bestehen aus folgenden interdisziplinären Modulen:
+
+| Studienabschnitt | Modulnummer | Modulbezeichnung |
+| --- | --- | --- |
+| Basisausbildung | 1 | Polizei und Bürgerinnen und Bürger |
+| 2 | Grundlagen des polizeilichen Handelns |  |
+| 3 | Polizeitraining |  |
+| Grundstudium | 4 | Rolle der Bundesbeamtinnen und -beamten im freiheitlichen, demokratischen und sozialen Rechtsstaat |
+| 5 | Nationale und internationale Aufgaben der Polizei |  |
+| 6 | Grundlagen des öffentlichen Dienstes |  |
+| 7 | Grundlagen des Verwaltungshandelns |  |
+| Praxisbezogene Lehrveranstaltung I | 8 | Polizeivollzugsbeamtinnen und -beamte im Kontroll- und Streifendienst |
+| Praktische Verwendung I | 9 | Verwendung als Polizeivollzugsbeamtin oder -beamter im Kontroll- und Streifendienst |
+| Hauptstudium I | 10 | Wissenschaftliche Grundlagen der Polizeiarbeit |
+| 11 | Bundespolizeiliche Spektren der Prävention und Repression I: Kontrolltätigkeiten und Fahndungsmaßnahmen |  |
+| Praxisbezogene Lehrveranstaltung II | 12 | Vorbereitung auf die Verwendung als Gruppenleiterin oder Gruppenleiter und als Gruppenführerin oder Gruppenführer |
+| Praktische Verwendung II | 13 | Verwendung als Polizeivollzugsbeamtin oder -beamter im Kontroll- und Streifendienst |
+| Hauptstudium II | 14 | Bundespolizeiliche Spektren der Prävention und Repression II: Überwachungsmaßnahmen und Ermittlungstätigkeiten |
+| 15 | Polizeiführung |  |
+| Praktische Verwendung III | 16 | Verwendung als Gruppenleiterin oder Gruppenleiter und als Gruppenführerin oder Gruppenführer |
+| Hauptstudium III | 17 | Polizeiarbeit auf internationaler Ebene |
+| 18 | Polizeiarbeit in besonderen Einsatzsituationen |  |
+| Studienabschnittübergreifende Module | 19 | Diplomarbeit (während der Module 15 bis 17) |
+| 20 | Polizeitraining (während der Module 10 bis 18) |  |
+
 (5) Den Studienverlauf sowie die Inhalte und die Ausgestaltung der Module legt die Hochschule im Modulhandbuch fest.
 
 (6) Die Teilnahme an sämtlichen Veranstaltungen des Studiums ist für die Studierenden verpflichtend.
@@ -235,6 +271,29 @@ Die Hochschule bestimmt die Zeiten des Erholungsurlaubs.
 (3) Gruppenleistungen sind bei Referaten, Präsentationen, mündlichen Überprüfungen oder praktischen Überprüfungen zulässig, wenn die Einzelbeiträge abgegrenzt werden können und eine Bewertung jedes Einzelbeitrags möglich ist.
 
 (4) Ein Leistungstest kann aus mehreren Teilen bestehen.
+
+(5) Die Leistungstests werden wie folgt bewertet:
+
+| Prozentualer Anteil der erreichten Punktzahl an der erreichbaren Gesamtpunktzahl | Rangpunkte/ Rangpunktzahl | Note | Notendefinition |
+| --- | --- | --- | --- |
+| 93,70 bis 100,00 | 15 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 87,50 bis 93,69 | 14 |  |  |
+| 83,40 bis 87,49 | 13 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 79,20 bis 83,39 | 12 |  |  |
+| 75,00 bis 79,19 | 11 |  |  |
+| 70,90 bis 74,99 | 10 | befriedigend | eine Leistung, die im Allgemeinen den Anforderungen entspricht |
+| 66,70 bis 70,89 | 9 |  |  |
+| 62,50 bis 66,69 | 8 |  |  |
+| 58,40 bis 62,49 | 7 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 54,20 bis 58,39 | 6 |  |  |
+| 50,00 bis 54,19 | 5 |  |  |
+| 41,70 bis 49,99 | 4 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden können |
+| 33,40 bis 41,69 | 3 |  |  |
+| 25,00 bis 33,39 | 2 |  |  |
+| 12,50 bis 24,99 | 1 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden können |
+| 0,00 bis 12,49 | 0 |  |  |
+
+Neben der fachlichen Leistung werden auch die Klarheit der Darstellung und die Ausdrucksfähigkeit angemessen berücksichtigt.
 
 (6) Die Leistungstests werden durch Angehörige oder Beauftragte der Hochschule oder der Bundespolizeiakademie bewertet. Die Studierenden erhalten eine Bescheinigung über die Bewertung.
 
@@ -265,6 +324,8 @@ Die Hochschule bestimmt die Zeiten des Erholungsurlaubs.
 2. einer Beamtin oder einem Beamten des höheren Dienstes und
 
 3. einer Beamtin oder einem Beamten des gehobenen Dienstes.
+
+Als Mitglieder der Prüfungskommission nach Satz 1 Nummer 1 können nur Beamtinnen und Beamte bestellt werden, denen laufbahnrechtlich ein Amt der Besoldungsgruppe A 16 verliehen werden kann. Als Mitglieder der Prüfungskommission nach Satz 1 Nummer 3 können nur Beamtinnen und Beamte bestellt werden, denen laufbahnrechtlich ein Amt der Besoldungsgruppe A 13 (gehobener Dienst) verliehen werden kann. Prüfende nach Satz 1 Nummer 2 und 3 können auch Tarifbeschäftigte sein, sofern sie über eine entsprechende Qualifikation verfügen.
 
 (4) Mindestens ein Mitglied der Prüfungskommission soll hauptamtlich Lehrende oder Lehrender des Fachbereichs Bundespolizei der Hochschule sein. Mindestens zwei Mitglieder einer Prüfungskommission sollen dem Polizeivollzugsdienst in der Bundespolizei angehören.
 
@@ -442,23 +503,58 @@ Die praktischen Prüfungen sind bestanden, wenn jeweils mindestens fünf Rangpun
 
 (1) Die Laufbahnprüfung ist bestanden, wenn die abschließende Rangpunktzahl mindestens fünf beträgt. Bei der Berechnung der abschließenden Rangpunktzahl werden die Prüfungsergebnisse wie folgt gewichtet:
 
-1. die Durchschnittsrangpunktzahl der Leistungstestsmit 10 Prozent,
+1.
 
-2. die Durchschnittsrangpunktzahl der Zwischenprüfungmit 10 Prozent,
+| die Durchschnittsrangpunktzahl der Leistungstests | mit 10 Prozent, |
+| --- | --- |
 
-3. die Rangpunkte der schriftlichen Prüfungen in den Modulen 10 und 14mit je 8 Prozent,
+2.
 
-4. die Rangpunkte der praktischen Prüfung im Modul 16mit 12 Prozent,
+| die Durchschnittsrangpunktzahl der Zwischenprüfung | mit 10 Prozent, |
+| --- | --- |
 
-5. die Rangpunkte der praktischen Prüfung im Modul 20mit 8 Prozent,
+3.
 
-6. die Rangpunktzahl der Diplomarbeitmit 20 Prozent und
+| die Rangpunkte der schriftlichen Prüfungen in den Modulen 10 und 14 | mit je 8 Prozent, |
+| --- | --- |
 
-7. die Rangpunktzahl der mündlichen Abschlussprüfungmit 24 Prozent.
+4.
+
+| die Rangpunkte der praktischen Prüfung im Modul 16 | mit 12 Prozent, |
+| --- | --- |
+
+5.
+
+| die Rangpunkte der praktischen Prüfung im Modul 20 | mit 8 Prozent, |
+| --- | --- |
+
+6.
+
+| die Rangpunktzahl der Diplomarbeit | mit 20 Prozent und |
+| --- | --- |
+
+7.
+
+| die Rangpunktzahl der mündlichen Abschlussprüfung | mit 24 Prozent. |
+| --- | --- |
 
 (1a) Ist festgelegt worden, dass auf die praktische Leistungsabnahme im Modul 20 verzichtet wird, so ist die abschließende Rangpunktzahl der Quotient aus
 
-1. der Summe aus a)der 10-fachen Durchschnittsrangpunktzahl der Leistungstests,b)der 10-fachen Durchschnittsrangpunktzahl der Zwischenprüfung,c)der 8-fachen Rangpunktzahl der Prüfung im Modul 10,d)der 8-fachen Rangpunktzahl der Prüfung im Modul 14,e)der 12-fachen Rangpunktzahl der praktischen Prüfung im Modul 16,f)der 20-fachen Rangpunktzahl der Diplomarbeit undg)der 24-fachen Rangpunktzahl der mündlichen Abschlussprüfung sowie der 10-fachen Durchschnittsrangpunktzahl der Leistungstests, der 10-fachen Durchschnittsrangpunktzahl der Zwischenprüfung, der 8-fachen Rangpunktzahl der Prüfung im Modul 10, der 8-fachen Rangpunktzahl der Prüfung im Modul 14, der 12-fachen Rangpunktzahl der praktischen Prüfung im Modul 16, der 20-fachen Rangpunktzahl der Diplomarbeit und der 24-fachen Rangpunktzahl der mündlichen Abschlussprüfung sowie
+1. der Summe aus
+
+a) der 10-fachen Durchschnittsrangpunktzahl der Leistungstests,
+
+b) der 10-fachen Durchschnittsrangpunktzahl der Zwischenprüfung,
+
+c) der 8-fachen Rangpunktzahl der Prüfung im Modul 10,
+
+d) der 8-fachen Rangpunktzahl der Prüfung im Modul 14,
+
+e) der 12-fachen Rangpunktzahl der praktischen Prüfung im Modul 16,
+
+f) der 20-fachen Rangpunktzahl der Diplomarbeit und
+
+g) der 24-fachen Rangpunktzahl der mündlichen Abschlussprüfung sowie
 
 2. der Zahl 92.
 
@@ -553,6 +649,8 @@ Die praktischen Prüfungen sind bestanden, wenn jeweils mindestens fünf Rangpun
 1. nach Beendigung der Zwischenprüfung bei der Hochschule und
 
 2. nach Beendigung der Laufbahnprüfung beim Prüfungsamt.
+
+Die Einsichtnahme wird in der Prüfungsakte vermerkt.
 
 ### § 43 — Beendigung des Beamtenverhältnisses
 

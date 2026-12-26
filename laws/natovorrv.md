@@ -1,6 +1,4 @@
-# Verordnung über die Gewährung von Vorrechten und Befreiungen an die
-Nordatlantikvertrags-Organisation, die nationalen Vertreter, das internationale
-Personal und die für die Organisation tätigen Sachverständigen
+# Verordnung über die Gewährung von Vorrechten und Befreiungen an die Nordatlantikvertrags-Organisation, die nationalen Vertreter, das internationale Personal und die für die Organisation tätigen Sachverständigen
 
 **Abkürzung:** NATOVorRV
 **Ausfertigungsdatum:** 1958-05-30
@@ -28,3 +26,5 @@ Auf Grund des Artikels 3 des Gesetzes vom 22. Juni 1954 über den Beitritt der B
 (2)
 
 ### Schlußformel
+
+Der Bundeskanzler Der Bundesminister des Auswärtigen Der Bundesminister der Finanzen

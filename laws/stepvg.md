@@ -93,6 +93,8 @@
 
 2. zwei ehrenamtlichen Beisitzern.
 
+Der Stiftungsrat wählt aus seiner Mitte einen stellvertretenden Vorsitzenden des Widerspruchsausschusses; dieser vertritt den Vorsitzenden, falls dieser verhindert ist.
+
 (3) Der Vorsitzende des Widerspruchsausschusses sowie sein Stellvertreter müssen die Befähigung für den höheren Verwaltungsdienst besitzen. Die Beisitzer des Ausschusses nach § 7 können nicht zugleich Mitglieder des Widerspruchsausschusses sein; im Übrigen gilt § 7 Absatz 3 und 4 entsprechend.
 
 ### § 9 — Aufsicht über die Stiftung; Berichtspflicht

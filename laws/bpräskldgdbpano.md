@@ -1,5 +1,4 @@
-# Anordnung des Bundespräsidenten über den Erlaß von Bestimmungen für die
-Dienstkleidung von Beamten der Deutschen Bundespost
+# Anordnung des Bundespräsidenten über den Erlaß von Bestimmungen für die Dienstkleidung von Beamten der Deutschen Bundespost
 
 **Abkürzung:** BPräsKldgDBPAnO
 **Ausfertigungsdatum:** 1957-03-30

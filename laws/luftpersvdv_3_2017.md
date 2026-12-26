@@ -3,6 +3,7 @@
 **Abkürzung:** LuftPersVDV 3 2017
 **Ausfertigungsdatum:** 2017-05-30
 **Stand:** Zuletzt geändert durch Art. 1 V v. 29.4.2024 I Nr. 154
+**Hinweis:** Ersetzt V v. 3.12.2010 BAnz. Nr. 187, 4086 (LuftPersVDV 3)
 
 ---
 
@@ -198,6 +199,8 @@ Die Anerkennung als Stelle für die Abnahme von Sprachprüfungen können sowohl 
 
 3. Name und Vorname des Bewerbers.
 
+Die anerkannte Stelle hat die Audioaufzeichnungen zwei Jahre lang aufzubewahren und nach Ablauf dieser Frist zu löschen.
+
 (3) Die anerkannte Stelle hat dem Luftfahrt-Bundesamt mindestens einmal jährlich, in der Regel nach Ablauf des entsprechenden Kalenderjahres, einen tabellarischen Prüfungsbericht und auf Anforderung die Prüfungsprotokolle nach § 7 sowie die Audioaufzeichnungen nach Absatz 2 vorzulegen. Der Prüfungsbericht muss zu jeder Prüfung, die im Berichtszeitraum durchgeführt worden ist, folgende Angaben enthalten:
 
 1. Name des Prüfers und Sprachprüfernummer,
@@ -236,7 +239,11 @@ Die Anerkennung als Stelle für die Abnahme von Sprachprüfungen können sowohl 
 
 3. die Namen der beteiligten Prüfer und des Bewerbers sowie
 
-4. Angaben dazu, a)aus welchem Grund der Bewerber mit dem Prüfungsergebnis nicht einverstanden ist undb)welche Maßnahmen bereits durch die anerkannte Stelle durchgeführt wurden, um der Beschwerde nachzukommen. aus welchem Grund der Bewerber mit dem Prüfungsergebnis nicht einverstanden ist und welche Maßnahmen bereits durch die anerkannte Stelle durchgeführt wurden, um der Beschwerde nachzukommen.
+4. Angaben dazu,
+
+a) aus welchem Grund der Bewerber mit dem Prüfungsergebnis nicht einverstanden ist und
+
+b) welche Maßnahmen bereits durch die anerkannte Stelle durchgeführt wurden, um der Beschwerde nachzukommen.
 
 (4) Stellt das Luftfahrt-Bundesamt bei der Prüfung der Beschwerde fest, dass eine anerkannte Stelle die genehmigten Verfahren bei der Sprachprüfung nicht eingehalten hat, so hat die anerkannte Stelle dem Beschwerdeführer eine erneute, kostenfreie Sprachprüfung unter Einhaltung der genehmigten Verfahren anzubieten.
 

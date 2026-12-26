@@ -3,6 +3,7 @@
 **Abkürzung:** IDNrG
 **Ausfertigungsdatum:** 2021-03-28
 **Stand:** Zuletzt geändert durch Art. 8f G v. 19.7.2024 I Nr. 245
+**Hinweis:** Das G ist gem. Art. 22 Satz 2 iVm Bek. v. 24.8.2023 I Nr. 230 mWv 31.8.2023 in Kraft getreten; § 12 ist gem. Art. 22 Satz 1 mWv 7.4.2021 in Kraft getreten
 
 ---
 
@@ -32,15 +33,27 @@ Die Identifikationsnummer nach § 139b der Abgabenordnung (Identifikationsnummer
 
 1. Erstellen einer Übersicht über bestehende Register,
 
-2. Übermittlung der Identifikationsnummer sowie der übrigen Daten nach § 4 Absatz 2 und 3 an a)registerführende Stellen in Bund und Ländern zur Erfüllung der Aufgaben nach § 2 sowieb)öffentliche Stellen nach § 6 Absatz 2, registerführende Stellen in Bund und Ländern zur Erfüllung der Aufgaben nach § 2 sowie öffentliche Stellen nach § 6 Absatz 2,
+2. Übermittlung der Identifikationsnummer sowie der übrigen Daten nach § 4 Absatz 2 und 3 an
 
-3. übergeordnete Steuerung a)der einzelnen Projekte zur Umsetzung dieses Gesetzes sowieb)von registerübergreifenden Maßnahmen zur Verbesserung der Datenqualität. der einzelnen Projekte zur Umsetzung dieses Gesetzes sowie von registerübergreifenden Maßnahmen zur Verbesserung der Datenqualität.
+a) registerführende Stellen in Bund und Ländern zur Erfüllung der Aufgaben nach § 2 sowie
 
-(2) Die Registermodernisierungsbehörde darf zur Aufgabenerfüllung nach Maßgabe dieses Gesetzes sowie in entsprechender Anwendung von § 30 Absatz 6 und 11 der Abgabenordnung und der Steuerdaten-
+b) öffentliche Stellen nach § 6 Absatz 2,
+
+3. übergeordnete Steuerung
+
+a) der einzelnen Projekte zur Umsetzung dieses Gesetzes sowie
+
+b) von registerübergreifenden Maßnahmen zur Verbesserung der Datenqualität.
+
+Das Bundesverwaltungsamt nimmt die Aufgaben der Registermodernisierungsbehörde wahr.
+
+(2) Die Registermodernisierungsbehörde darf zur Aufgabenerfüllung nach Maßgabe dieses Gesetzes sowie in entsprechender Anwendung von § 30 Absatz 6 und 11 der Abgabenordnung und der Steuerdaten-Abrufverordnung in der jeweils geltenden Fassung beim Bundeszentralamt für Steuern nach § 139b Absatz 3 Nummer 1, 3 bis 10 und 12 bis 16 der Abgabenordnung gespeicherte Daten im automatisierten Verfahren abrufen und an
 
 1. registerführende Stellen zur Erfüllung der Aufgaben nach § 2 sowie
 
 2. öffentliche Stellen zum Zwecke der Erbringung von Verwaltungsleistungen nach dem Onlinezugangsgesetz
+
+übermitteln. Die Erfüllung der sonstigen Aufgaben des Bundesverwaltungsamts bleibt unberührt.
 
 ### § 4 — Zu einer Person gespeicherte Daten
 
@@ -85,6 +98,8 @@ Die Identifikationsnummer nach § 139b der Abgabenordnung (Identifikationsnummer
 1. der Zuordnung der Datensätze zu einer Person sowie
 
 2. dem Abgleich von Datensätzen einer natürlichen Person, die den Datenkategorien in § 4 Absatz 2 und 3 entsprechen, in verschiedenen Registern untereinander, soweit eine andere gesetzliche Vorschrift dies erlaubt.
+
+Die Verarbeitung der Identifikationsnummer nach diesem Gesetz durch öffentliche und nicht-öffentliche Stellen zu anderen Zwecken ist außer zu Verarbeitungen zur Erbringung von Verwaltungsleistungen nach dem Onlinezugangsgesetz auf Grund von Rechtsvorschriften oder mit Einwilligung der betroffenen Person sowie zum Zwecke eines registerbasierten Zensus unzulässig. Die Verarbeitung der Identifikationsnummer nach § 139b der Abgabenordnung bleibt unberührt.
 
 (2) Hinsichtlich der Vergabe der Identifikationsnummer durch das Bundeszentralamt für Steuern gilt § 139b der Abgabenordnung in Verbindung mit der Steueridentifikationsnummerverordnung.
 
@@ -214,7 +229,9 @@ Von den in diesem Gesetz oder auf Grundlage dieses Gesetzes getroffenen Regelung
 
 (2) Die Tat wird nur auf Antrag verfolgt. Antragsberechtigt sind die betroffene Person, der Verantwortliche und die Datenschutzaufsichtsbehörden.
 
-### Anlage — (zu § 1)
+### Anlage — (zu § 1) Register nach § 1 dieses Gesetzes
+
+(Fundstelle: BGBl. I 2021, 596 - 597)
 
 Register im Sinne des § 1 dieses Gesetzes sind:
 

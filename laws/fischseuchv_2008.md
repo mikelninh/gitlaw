@@ -30,17 +30,33 @@
 
 (1) Im Sinne dieser Verordnung sind
 
-1. Fische aus Aquakultur: Fische in allen Lebensstadien, einschließlich der Eier und der Samen, die in einem Aquakulturbetrieb aufgezogen, gehalten oder gehältert werden,
+1. Fische aus Aquakultur:
 
-2. Aquakulturbetrieb: jeder Betrieb, der einer Tätigkeit im Zusammenhang mit der Zucht, Haltung oder Hälterung von Fischen nachgeht,
+Fische in allen Lebensstadien, einschließlich der Eier und der Samen, die in einem Aquakulturbetrieb aufgezogen, gehalten oder gehältert werden,
 
-3. Angelteich: Teich oder sonstige Anlage, in denen der Bestand ausschließlich für die Angelfischerei durch Besatz mit Fischen aus Aquakultur erhalten wird.
+2. Aquakulturbetrieb:
+
+jeder Betrieb, der einer Tätigkeit im Zusammenhang mit der Zucht, Haltung oder Hälterung von Fischen nachgeht,
+
+3. Angelteich:
+
+Teich oder sonstige Anlage, in denen der Bestand ausschließlich für die Angelfischerei durch Besatz mit Fischen aus Aquakultur erhalten wird.
 
 (2) Im Sinne dieser Verordnung liegt vor:
 
 1. Ausbruch einer der in Anlage 1 Spalte 1 genannten Seuchen, wenn diese durch eine der in Anlage 1 Spalte 2 jeweils bezeichnete Untersuchung bei einer der in Anlage 1 Spalte 3 jeweils bezeichneten empfänglichen Art festgestellt worden ist;
 
-2. Verdacht des Ausbruchs, wenn bei Fischen aus Aquakultur das Ergebnis der a)klinischen und pathologisch-anatomischen Untersuchung,b)klinischen und epidemiologischen Untersuchung oderc)pathologisch-anatomischen und epidemiologischen Untersuchungden Ausbruch einer der in Anlage 1 Spalte 1 genannten Seuchen befürchten lässt. klinischen und pathologisch-anatomischen Untersuchung, klinischen und epidemiologischen Untersuchung oder pathologisch-anatomischen und epidemiologischen Untersuchung
+2. Verdacht des Ausbruchs, wenn bei Fischen aus Aquakultur das Ergebnis der
+
+a) klinischen und pathologisch-anatomischen Untersuchung,
+
+b) klinischen und epidemiologischen Untersuchung oder
+
+c) pathologisch-anatomischen und epidemiologischen Untersuchung
+
+den Ausbruch einer der in Anlage 1 Spalte 1 genannten Seuchen befürchten lässt.
+
+Für die Untersuchung auf die in Anlage 1 Spalte 1 genannten Seuchen gelten die Verfahren, die die Europäische Kommission auf Grund des Artikels 57 Buchstabe b der Richtlinie 2006/88/EG des Rates vom 24. Oktober 2006 mit Gesundheits- und Hygienevorschriften für Tiere in Aquakultur und Aquakulturerzeugnisse und zur Verhütung und Bekämpfung bestimmter Wassertierkrankheiten (ABl. EU Nr. L 328 S. 14, 2007 Nr. L 140 S. 59) erlassen und die das Bundesministerium für Ernährung und Landwirtschaft (Bundesministerium) im Bundesanzeiger bekannt gemacht hat.
 
 ## Abschnitt 2: Genehmigung und Registrierung
 
@@ -54,11 +70,17 @@ Wer in einem
 
 3. Weichtierzuchtgebiet gelegenen Versand- oder Reinigungszentrum
 
+Fische hält, verbringt oder abgibt oder tote Fische oder Teile davon verbringt, abgibt oder verwertet, bedarf der Genehmigung durch die zuständige Behörde. Satz 1 gilt nicht, soweit die Tätigkeit in einem Aquakulturbetrieb der Registrierung nach § 6 bedarf.
+
 ### § 4 — Genehmigung
 
 (1) Die zuständige Behörde erteilt die Genehmigung auf Antrag, soweit
 
-1. sichergestellt ist, dass a)durch geeignete Maßnahmen keine Seuchenerreger übertragen werden können undb)die sonstigen Pflichten nach den §§ 7 und 8 erfüllt werden sowie durch geeignete Maßnahmen keine Seuchenerreger übertragen werden können und die sonstigen Pflichten nach den §§ 7 und 8 erfüllt werden sowie
+1. sichergestellt ist, dass
+
+a) durch geeignete Maßnahmen keine Seuchenerreger übertragen werden können und
+
+b) die sonstigen Pflichten nach den §§ 7 und 8 erfüllt werden sowie
 
 2. im Falle eines Betriebes im Sinne des § 3 Nr. 2 oder 3 dieser über eine eigene Abwasseraufbereitungsanlage verfügt, die die Abtötung von Seuchenerregern gewährleistet, oder die Abwässer einer anderen Behandlung unterzogen werden, die gewährleistet, dass keine Seuchenerreger übertragen werden.
 
@@ -82,6 +104,8 @@ In dem Antrag auf Genehmigung sind die Angaben zu machen und ihm sind die Unterl
 
 3. Aquakulturbetrieben, die Fische aus Aquakultur direkt in kleinen Mengen ausschließlich für den menschlichen Verzehr an den Endverbraucher oder an örtliche Einzelhandelsunternehmen, die die Erzeugnisse direkt an den Endverbraucher abgeben, in den Verkehr bringen,
 
+eine in § 3 genannte Tätigkeit ausübt, bedarf der Registrierung.
+
 (2) Die Anzeige zur Registrierung nach Absatz 1 hat vor Aufnahme der Tätigkeit bei der zuständigen Behörde zu erfolgen. In der Anzeige sind die Angaben zu machen und ihr sind die Unterlagen beizufügen, die den Namen und die Anschrift des Betreibers, die Lage und Größe der Anlage, Teichzahl, Wasserversorgung, Zuflussmenge und die gehaltenen Fischarten und ihre Verwendung enthalten.
 
 (3) Die zuständige Behörde erfasst die angezeigten Betriebe unter Erteilung einer Registriernummer in einem Register. Für die Zusammensetzung der Registriernummer gilt § 4 Abs. 2 Satz 1 entsprechend.
@@ -102,11 +126,27 @@ In dem Antrag auf Genehmigung sind die Angaben zu machen und ihm sind die Unterl
 
 (1) Der Betreiber
 
-1. eines Aquakulturbetriebes hat über a)alle Zugänge unter Angabe der Daten der Anlieferung, der Fischart, des Durchschnittsgewichts der jeweiligen Fischart, deren Stückzahl oder des Gesamtgewichts, des Herkunftsbetriebes und des Transporteurs undb)alle Abgänge unter Angabe der Versanddaten, der Fischart, des Durchschnittsgewichts der jeweiligen Fischart, deren Stückzahl oder des Gesamtgewichts und des Empfängers von Fischen aus Aquakultur,c)die Ergebnisse der Untersuchungen nach § 7 undd)die erhöhte Sterblichkeit aufgeschlüsselt nach den einzelnen, in sich abgeschlossenen Teilen des Aquakulturbetriebes und nach der Produktionsrichtung, alle Zugänge unter Angabe der Daten der Anlieferung, der Fischart, des Durchschnittsgewichts der jeweiligen Fischart, deren Stückzahl oder des Gesamtgewichts, des Herkunftsbetriebes und des Transporteurs und alle Abgänge unter Angabe der Versanddaten, der Fischart, des Durchschnittsgewichts der jeweiligen Fischart, deren Stückzahl oder des Gesamtgewichts und des Empfängers von Fischen aus Aquakultur, die Ergebnisse der Untersuchungen nach § 7 und die erhöhte Sterblichkeit aufgeschlüsselt nach den einzelnen, in sich abgeschlossenen Teilen des Aquakulturbetriebes und nach der Produktionsrichtung,
+1. eines Aquakulturbetriebes hat über
+
+a) alle Zugänge unter Angabe der Daten der Anlieferung, der Fischart, des Durchschnittsgewichts der jeweiligen Fischart, deren Stückzahl oder des Gesamtgewichts, des Herkunftsbetriebes und des Transporteurs und
+
+b) alle Abgänge unter Angabe der Versanddaten, der Fischart, des Durchschnittsgewichts der jeweiligen Fischart, deren Stückzahl oder des Gesamtgewichts und des Empfängers von Fischen aus Aquakultur,
+
+c) die Ergebnisse der Untersuchungen nach § 7 und
+
+d) die erhöhte Sterblichkeit aufgeschlüsselt nach den einzelnen, in sich abgeschlossenen Teilen des Aquakulturbetriebes und nach der Produktionsrichtung,
 
 2. eines Verarbeitungsbetriebes hat über das Verbringen von Fischen aus Aquakultur und ihren Erzeugnissen in und aus dem Betrieb,
 
-3. eines Transportbetriebes hat über a)Name und Anschrift des bisherigen Besitzers, Ort und Datum der Übernahme, Name und Anschrift des Erwerbers, Ort und Datum der Abgabe, Art, Durchschnittsgewicht der jeweiligen Fischart, deren Stückzahl oder des Gesamtgewichts,b)jeden Wasserwechsel während des Transportes, mit Angaben über die Herkunft des neuen und den Ort des Ablassens des verbrauchten Wassers,c)die Sterblichkeit während des Transportes, aufgeschlüsselt nach Transportarten und den transportierten Tierarten, Name und Anschrift des bisherigen Besitzers, Ort und Datum der Übernahme, Name und Anschrift des Erwerbers, Ort und Datum der Abgabe, Art, Durchschnittsgewicht der jeweiligen Fischart, deren Stückzahl oder des Gesamtgewichts, jeden Wasserwechsel während des Transportes, mit Angaben über die Herkunft des neuen und den Ort des Ablassens des verbrauchten Wassers, die Sterblichkeit während des Transportes, aufgeschlüsselt nach Transportarten und den transportierten Tierarten,
+3. eines Transportbetriebes hat über
+
+a) Name und Anschrift des bisherigen Besitzers, Ort und Datum der Übernahme, Name und Anschrift des Erwerbers, Ort und Datum der Abgabe, Art, Durchschnittsgewicht der jeweiligen Fischart, deren Stückzahl oder des Gesamtgewichts,
+
+b) jeden Wasserwechsel während des Transportes, mit Angaben über die Herkunft des neuen und den Ort des Ablassens des verbrauchten Wassers,
+
+c) die Sterblichkeit während des Transportes, aufgeschlüsselt nach Transportarten und den transportierten Tierarten,
+
+Buch zu führen.
 
 (2) Als Buch nach Absatz 1 dürfen auch Loseblattdurchschreibesysteme oder andere dauerhaft zuverlässig nachprüfbare systematische Aufzeichnungen verwendet werden. Nach Ablauf eines Kalenderjahres sind die Aufzeichnungen des betroffenen Kalenderjahres mindestens drei Jahre lang aufzubewahren. Die Aufzeichnungen sind der zuständigen Behörde auf Verlangen zur Einsicht vorzulegen. Ohne Genehmigung der zuständigen Behörde dürfen sie aus dem Betrieb nicht entfernt werden.
 
@@ -149,6 +189,8 @@ In dem Antrag auf Genehmigung sind die Angaben zu machen und ihm sind die Unterl
 1. ein Schutzgebiet oder
 
 2. ein Gebiet, für das ein von der Europäischen Kommission genehmigtes Überwachungs- oder Tilgungsprogramm nach Artikel 44 der Richtlinie 2006/88/EG besteht, das das Bundesministerium im Bundesanzeiger bekannt gemacht hat,
+
+nur verbracht werden, wenn sie von einer Tiergesundheitsbescheinigung nach dem Muster der Anlage 2 begleitet sind.
 
 (2) Absatz 1 gilt nicht für
 
@@ -207,6 +249,8 @@ Fische zu Zierzwecken dürfen nur in den Verkehr gebracht werden, soweit sie and
 2. die Fische am Ort des Wasserwechsels und
 
 3. die Fische am Bestimmungsort
+
+im Hinblick auf Seuchen nicht gefährdet werden. Er darf anfallende Flüssigkeiten nicht unmittelbar in Gewässer einleiten.
 
 (3) Wer Fische aus Aquakultur transportiert, hat sicherzustellen, dass Fahrzeuge oder Behältnisse, in denen Fische aus Aquakultur transportiert worden sind, sowie Geräte, die zum Fang, Verladen, Entladen oder Umladen verwendet worden sind, mit Ausnahme großer Fanggeräte der Fluss- und Seenfischerei, vor erneuter Benutzung gereinigt und desinfiziert werden. Anfallende Flüssigkeiten dürfen nicht unmittelbar in Gewässer eingeleitet werden.
 
@@ -274,6 +318,8 @@ Fische zu Zierzwecken dürfen nur in den Verkehr gebracht werden, soweit sie and
 
 2. unterliegen der behördlichen Beobachtung.
 
+Wer Fische aus Aquakultur aus einem in dem Sperrgebiet gelegenen Betrieb verbringen will, bedarf der Genehmigung der zuständigen Behörde.
+
 (2) Die zuständige Behörde legt ferner ein Gebiet außerhalb des Sperrgebietes nach Absatz 1, das für die Vermeidung der Verschleppung der exotischen Seuche angemessen groß ist, als Überwachungsgebiet fest. Die zuständige Behörde kann in dem Überwachungsgebiet über die Untersuchungen nach § 7 Abs. 1 hinaus zusätzliche Untersuchungen durchführen.
 
 ### § 22 — Schutzmaßregeln nach amtlicher Feststellung des Ausbruchs oder Verdacht des Ausbruchs einer nicht exotischen Seuche in einem Aquakulturbetrieb
@@ -308,6 +354,8 @@ Fische zu Zierzwecken dürfen nur in den Verkehr gebracht werden, soweit sie and
 
 2. in welche die nicht exotische Seuche weiterverschleppt worden sein kann,
 
+die behördliche Beobachtung an. § 19 Abs. 2 Satz 2 gilt entsprechend. Die zuständige Behörde kann histologische, molekularbiologische, mykologische, parasitologische oder virologische Untersuchungen anordnen.
+
 (2) Die zuständige Behörde kann die Maßnahmen nach Absatz 1 auch für die in § 6 Abs. 1 genannten Betriebe anordnen.
 
 ### § 24 — Schutzmaßregeln nach amtlicher Feststellung des Verdachts des Ausbruchs einer nicht exotischen Seuche in einem Schutzgebiet
@@ -339,6 +387,8 @@ Ist eine nicht exotische Seuche in einem Schutzgebiet amtlich festgestellt, so u
 1. aus denen die nicht exotische Seuche eingeschleppt oder
 
 2. in welche die nicht exotische Seuche bereits weiter verschleppt worden sein kann,
+
+die behördliche Beobachtung an; § 19 Abs. 2 gilt entsprechend. Die zuständige Behörde kann histologische, molekularbiologische, parasitologische oder virologische Untersuchungen anordnen.
 
 (2) Die zuständige Behörde kann die Maßnahmen nach Absatz 1 auch für die in § 6 Abs. 1 genannten Betriebe anordnen.
 
@@ -406,12 +456,85 @@ Ordnungswidrig im Sinne des § 32 Absatz 2 Nummer 4 Buchstabe a des Tiergesundhe
 
 2. soweit sie in den Anwendungsbereich des § 6 Abs. 1 fallen, als vorläufig registriert.
 
+Die vorläufige Genehmigung erlischt, wenn nicht innerhalb von sechs Monaten nach dem 29. November 2008 die Genehmigung beantragt wird oder im Fall rechtzeitiger Antragstellung mit Eintritt der Unanfechtbarkeit der Entscheidung über den Antrag. Die vorläufige Registrierung erlischt, wenn die Anzeige nach § 6 Abs. 2 zur Registrierung nicht innerhalb von sechs Monaten nach dem 29. November 2008 erfolgt ist.
+
 (2) Die nach § 13 oder § 14 der Fischseuchenverordnung in der Fassung der Bekanntmachung vom 20. Dezember 2005 (BGBl. I S. 3563) zugelassenen Gebiete oder Betriebe gelten als Schutzgebiete nach § 10.
 
-### Anlage 1 — (zu den §§ 2, 7, 10, 11, 12, 14, 15, 16, 20, 28)
+### Anlage 1 — (zu den §§ 2, 7, 10, 11, 12, 14, 15, 16, 20, 28) Liste der Seuchen
+
+(Fundstelle: BGBl. I 2014, 1559 - 1560)
+
+| 1 | 2 | 3 |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Seuchen | Untersuchungsmethoden | Empfängliche Arten |  |  |  |  |  |
+|  |  | histo- logisch | mole- kular- bio- logisch | para- sito- logisch | viro- logisch |  |  |
+| 1. | Exotische Seuchen |  |  |  |  |  |  |
+|  | Fische: | Epizootische Hämatopoetische Nekrose |  | X |  | X | Regenbogenforelle (Oncorhynchus mykiss), Europäischer Flussbarsch (Perca fluviatilis) |
+|  | Weichtiere: | Infektion mit Bonamia exitiosa | X |  | X |  | Australische Flachauster (Ostrea angasi), Chilenische Flachauster (Ostrea chilensis) |
+|  |  | Infektion mit Perkinsus marinus | X |  | X |  | Pazifische Auster (Crassostrea gigas), Amerikanische Auster (Crassostrea virginica) |
+|  |  | Infektion mit Microcytos mackini | X |  | X |  | Pazifische Auster (Crassostrea gigas), Amerikanische Auster (Crassostrea virginica), Westamerikanische Auster (Ostrea conchaphila), Europäische Auster (Ostrea edulis) |
+|  | Krebstiere: | Taura-Syndrom |  | X |  |  | Atlantische Weiße Garnele (Penaeus setiferus), Pazifische Blaue Garnele (Penaeus stylirostris), Pazifische Weiße Garnele (Penaeus vannamei) |
+|  |  | Yellowhead Disease |  | X |  |  | Atlantische Braune Garnele (Penaeus aztecus), Nördliche Rosa Garnele (Penaeus duorarum), Radgarnele (Penaeus japonicus), Schwarze Tigergarnele (Penaeus monodon), Atlantische Weiße Garnele (Penaeus setiferus), Pazifische Blaue Garnele (Penaeus stylirostris), Pazifische Weiße Garnele (Penaeus vannamei) |
+| 2. | Nicht exotische Seuchen |  |  |  |  |  |  |
+|  | Fische: | Virale hämorrhagische Septikämie |  | X |  | X | Hering (Clupea spp.), Felchen (Coregonus sp.), Hecht (Esox lucius), Schellfisch (Gadus aeglefinus), Pazifischer Kabeljau (Gadus macrocephalus), Dorsch (Gadus morhua), Pazifischer Lachs (Oncorhynchus spp.), Regenbogenforelle (Oncorhynchus mykiss), Seequappe (Onos mustelus), Forelle (Salmo trutta), Steinbutt (Scophthalmus maximus), Sprotte (Sprattus sprattus), Äsche (Thymallus thymallus), Japanische Flunder (Paralichthys olivaceus) |
+|  |  | Infektiöse hämatopoetische Nekrose |  | X |  | X | Keta-Lachs (Oncorhynchus keta), Silberlachs (Oncorhynchus kisutch), Japan-Lachs (Oncorhynchus masou), Regenbogenforelle (Oncorhynchus mykiss), Rotlachs (Oncorhynchus nerka), Biwa-Forelle (Oncorhynchus rhodurus), Königslachs (Oncorhynchus tshawytscha), Atlantischer Lachs (Salmo salar) |
+|  |  | Koi-Herpes-Infektion |  | X |  | X | Karpfen (Cyprinus carpio) |
+|  |  | Infektiöse Anämie der Lachse: Infektion mit Genotyp HPR-deletiert der Art Isavirus |  | X |  | X | Regenbogenforelle (Oncorhynchus mykiss), Atlantischer Lachs (Salmo salar), Forelle (Salmo trutta) |
+|  | Weichtiere: | Infektion mit Marteilia refringens | X |  | X |  | Australische Flachauster (Ostrea angasi), Chilenische Flachauster (Ostrea chilensis), Europäische Auster (Ostrea edulis), Argentinische Auster (Ostrea puelchana), Miesmuschel (Mytilus edulis), Mittelmeermiesmuschel (Mytilus galloprovincialis) |
+|  |  | Infektion mit Bonamia ostreae | X |  | X |  | Australische Flachauster (Ostrea angasi), Chilenische Flachauster (Ostrea chilensis), Westamerikanische Auster (Ostrea conchaphila), Asiatische Auster (Ostrea denselammellosa), Europäische Auster (Ostrea edulis), Argentinische Auster (Ostrea puelchana) |
+|  | Krebstiere: | Weißpünktchenkrankheit |  | X |  |  | alle zehnfüßigen Krebstiere (Ordnung der Dekapoden) |
 
 ### Anlage 2 — (zu § 13)
 
+(Fundstelle: BGBl. I 2008, 2325)
+
+A. Tiergesundheitsbescheinigung für Tiere aus Aquakultur – Anlagenpass –
+
+| Der Aquakulturbetrieb: | (Name) .................... |  |
+| --- | --- | --- |
+|  | (Anschrift) .................... |  |
+|  | (Anlagenbezeichnung) .................... |  |
+|  | (Kreis) ................... | (Land) .................... |
+|  | □ Zucht- und/oder Aufzuchtbetrieb | □ Handelsbetrieb |
+| ist auch Teil einer □ Zone oder eines □ Kompartiments und ist bzgl. nachstehender Seuchen folgenden Kategorien zugeordnet: .................... |  |  |
+
+| Seuche | empfängliche Arten im Betrieb | Kategorie 1 (seuchenfrei) | Kategorie 2 (Überwachungsprogramm) | Kategorie 3 (unverdächtig) | Kategorie 4 (Tilgungs- programm) | Kategorie 5 (infiziert) |
+| --- | --- | --- | --- | --- | --- | --- |
+| VHS |  |  |  |  |  |  |
+| IHN |  |  |  |  |  |  |
+| KHV |  |  |  |  |  |  |
+| ISA |  |  |  |  |  |  |
+
 Die letzte Kontrolle des Bestandes nach § 7 der Fischseuchenverordnung erfolgte am: ....................
 
+Diese Bescheinigung verliert ihre Gültigkeit neun Monate nach der letzten Kontrolle, spätestens jedoch am: ....................
+
 Sie darf vor Ablauf dieser Frist nicht weiterverwendet werden, wenn die Tiere im Betrieb mit Tieren eines zumindest nicht gleichwertigen Gesundheitsstatus in Berührung gekommen sind.
+
+|  | .................... | .................... | .................... |
+| --- | --- | --- | --- |
+| (Stempel der amtlichen Stelle) | (Datum) | (Name in Großbuchstaben) | (Unterschrift) |
+
+B. Transportbescheinigung (für eine Lieferung aus oben genanntem Betrieb; vom Transporteur bzw. Lieferanten selbst auszufüllen und zu unterschreiben)
+
+| Tiere oder Erzeugnisse | lebende Tiere aus Aquakultur | Eier/Sperma |
+| --- | --- | --- |
+| Gattung (allgemeine und wissenschaftliche Bezeichnung) |  |  |
+| Art (allgemeine und wissenschaftliche Bezeichnung) |  |  |
+| Menge/Anzahl |  |  |
+| Gesamtgewicht |  |  |
+| mittleres Gewicht |  |  |
+
+| Empfänger: | (Name, Anschrift) .................... |  |
+| --- | --- | --- |
+|  | (Kreis) .................... | (Land) .................... |
+|  | Beförderungsmittel: (Art/Kennzeichen) .................... |  |
+|  | Lieferdatum: .................... |  |
+
+Ich versichere, dass oben genannte Tiere/Erzeugnisse in der angegebenen Menge aus oben genannter Anlage stammen. Die Tiere sind klinisch gesund und im Betrieb tritt keine ungeklärte Sterblichkeit auf.
+
+| .................... | .................... | .................... |
+| --- | --- | --- |
+| (Datum) | (Name in Großbuchstaben) | (Unterschrift) |
+
+Zutreffendes bitte ankreuzen.

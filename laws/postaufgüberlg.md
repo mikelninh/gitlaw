@@ -17,7 +17,13 @@
 
 3. der Deutsche Post AG durch die Renten Service Verordnung vom 28. Juli 1994 (BGBl. I S. 1867), die zuletzt durch Artikel 31 des Gesetzes vom 20. Dezember 2022 (BGBl. I S. 2759) geändert worden ist, zugewiesene Aufgaben, Rechte, Pflichten, Befugnisse und Zuständigkeiten im Rahmen der gesetzlichen Renten- und der gesetzlichen Unfallversicherung,
 
-4. der Deutsche Post AG zugewiesene Aufgaben, Rechte, Pflichten, Befugnisse und Zuständigkeiten im Rahmen automatisierter Datenabgleichverfahren auf Grundlage von a)§ 2 Absatz 3 in Verbindung mit § 1b Absatz 1 Satz 1 Nummer 1 der Grundsicherungs-Datenabgleichsverordnung vom 27. Juli 2005 (BGBl. I S. 2273), die zuletzt durch Artikel 1 der Verordnung vom 30. November 2017 (BGBl. I S. 3826) geändert worden ist,b)§ 33 Absatz 2 Satz 1 Nummer 7 des Wohngeldgesetzes vom 24. September 2008 (BGBl. I S. 1856), das zuletzt durch Artikel 50 des Gesetzes vom 2. Dezember 2024 (BGBl. 2024 I Nr. 387) geändert worden ist, in Verbindung mit den §§ 16 bis 22 der Wohngeldverordnung in der Fassung der Bekanntmachung vom 19. Oktober 2001 (BGBl. I S. 2722), die zuletzt durch Artikel 2 der Verordnung vom 21. Oktober 2024 (BGBl. 2024 I Nr. 314) geändert worden ist, undc)§ 6 Absatz 3 in Verbindung mit § 4 Absatz 1 Satz 2 Nummer 3 der Sozialhilfedatenabgleichsverordnung vom 20. Februar 2018 (BGBl. I S. 207), § 2 Absatz 3 in Verbindung mit § 1b Absatz 1 Satz 1 Nummer 1 der Grundsicherungs-Datenabgleichsverordnung vom 27. Juli 2005 (BGBl. I S. 2273), die zuletzt durch Artikel 1 der Verordnung vom 30. November 2017 (BGBl. I S. 3826) geändert worden ist, § 33 Absatz 2 Satz 1 Nummer 7 des Wohngeldgesetzes vom 24. September 2008 (BGBl. I S. 1856), das zuletzt durch Artikel 50 des Gesetzes vom 2. Dezember 2024 (BGBl. 2024 I Nr. 387) geändert worden ist, in Verbindung mit den §§ 16 bis 22 der Wohngeldverordnung in der Fassung der Bekanntmachung vom 19. Oktober 2001 (BGBl. I S. 2722), die zuletzt durch Artikel 2 der Verordnung vom 21. Oktober 2024 (BGBl. 2024 I Nr. 314) geändert worden ist, und § 6 Absatz 3 in Verbindung mit § 4 Absatz 1 Satz 2 Nummer 3 der Sozialhilfedatenabgleichsverordnung vom 20. Februar 2018 (BGBl. I S. 207),
+4. der Deutsche Post AG zugewiesene Aufgaben, Rechte, Pflichten, Befugnisse und Zuständigkeiten im Rahmen automatisierter Datenabgleichverfahren auf Grundlage von
+
+a) § 2 Absatz 3 in Verbindung mit § 1b Absatz 1 Satz 1 Nummer 1 der Grundsicherungs-Datenabgleichsverordnung vom 27. Juli 2005 (BGBl. I S. 2273), die zuletzt durch Artikel 1 der Verordnung vom 30. November 2017 (BGBl. I S. 3826) geändert worden ist,
+
+b) § 33 Absatz 2 Satz 1 Nummer 7 des Wohngeldgesetzes vom 24. September 2008 (BGBl. I S. 1856), das zuletzt durch Artikel 50 des Gesetzes vom 2. Dezember 2024 (BGBl. 2024 I Nr. 387) geändert worden ist, in Verbindung mit den §§ 16 bis 22 der Wohngeldverordnung in der Fassung der Bekanntmachung vom 19. Oktober 2001 (BGBl. I S. 2722), die zuletzt durch Artikel 2 der Verordnung vom 21. Oktober 2024 (BGBl. 2024 I Nr. 314) geändert worden ist, und
+
+c) § 6 Absatz 3 in Verbindung mit § 4 Absatz 1 Satz 2 Nummer 3 der Sozialhilfedatenabgleichsverordnung vom 20. Februar 2018 (BGBl. I S. 207),
 
 5. die der Deutsche Post AG nach § 5 Absatz 2 des Zollverwaltungsgesetzes vom 21. Dezember 1992 (BGBl. I S. 2125; 1993 I S. 2493), das zuletzt durch Artikel 23 des Gesetzes vom 15. Juli 2024 (BGBl. 2024 I Nr. 236) geändert worden ist, zugewiesenen Aufgaben, Rechte, Pflichten, Befugnisse und Zuständigkeiten sowie
 
@@ -34,6 +40,8 @@
 ### § 2 — Zeitpunkt des Übergangs der öffentlichen Aufgaben, Rechte, Pflichten, Befugnisse und Zuständigkeiten
 
 Der Verordnungsgeber gewährleistet eine zeitlich lückenlose Zuweisung der übertragenen öffentlichen Aufgaben, Rechte, Pflichten, Befugnisse und Zuständigkeiten. Die Rechtsverordnung nach § 1 Absatz 1 ist vor dem Tag zu erlassen, an dem die Maßnahme nach dem Umwandlungsgesetz wirksam wird. Die Aufgabenübertragung nach § 1 Absatz 1 und 2 soll ab dem Tag des Wirksamwerdens der Maßnahme nach dem Umwandlungsgesetz wirksam werden. Dies gilt auch für die Bestimmung des Nachfolgeunternehmens als Postnachfolgeunternehmen und die Entlassung des Vorgängerunternehmens Deutsche Post AG aus dem Status eines Postnachfolgeunternehmens nach § 1 Absatz 3 Nummer 2. Die Bundesregierung gibt das Wirksamwerden der Aufgabenübertragung, der Bestimmung des Nachfolgeunternehmens zum Postnachfolgeunternehmen und der Entlassung der Deutsche Post AG aus dem Status eines Postnachfolgeunternehmens sowie den Tag des Wirksamwerdens der Maßnahme nach dem Umwandlungsgesetz im Bundesanzeiger bekannt.
+
+> (+++ § 2 Satz 5: vgl. Bek. v. 23.9.2026 BAnz AT 01.10.2026 B1 +++)
 
 ### § 3 — Rechtsfolgen; Verordnungsermächtigung
 

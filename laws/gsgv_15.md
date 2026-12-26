@@ -21,6 +21,8 @@ Diese Verordnung regelt das Verbot der Einfuhr, des Inverkehrbringens und der Be
 
 2. der frei und ohne Kontrollmöglichkeit fliegt.
 
+Der Brennstoff als Feuerquelle zur Lufterwärmung kann fest, flüssig oder gasförmig sein.
+
 (2) Andere Bezeichnungen einer Himmelslaterne, wie zum Beispiel Wunschlaterne oder Glücksballon, lassen § 3 dieser Verordnung unberührt.
 
 ### § 3 — Verbot der Einfuhr, des Inverkehrbringens und der Bereitstellung auf dem Markt

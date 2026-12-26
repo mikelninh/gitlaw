@@ -65,3 +65,7 @@ Soweit in den in § 1 genannten Rechtsakten nichts anderes vorgeschrieben ist, v
 Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Bundesrat hat zugestimmt.
+
+Der Bundesminister für Ernährung, Landwirtschaft und Forsten

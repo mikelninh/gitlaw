@@ -1,5 +1,4 @@
-# Gesetz über Finanzhilfen des Bundes nach Artikel 104a Abs. 4 des
-Grundgesetzes an das Saarland
+# Gesetz über Finanzhilfen des Bundes nach Artikel 104a Abs. 4 des Grundgesetzes an das Saarland
 
 **Abkürzung:** GGArt104aAbs4SLG
 **Ausfertigungsdatum:** 1984-12-20

@@ -1,6 +1,4 @@
-# Gesetz zur Durchführung von Richtlinien der Europäischen
-Wirtschaftsgemeinschaft über die Niederlassungsfreiheit und den freien
-Dienstleistungsverkehr
+# Gesetz zur Durchführung von Richtlinien der Europäischen Wirtschaftsgemeinschaft über die Niederlassungsfreiheit und den freien Dienstleistungsverkehr
 
 **Abkürzung:** NiederlFrhEWGDG 1
 **Ausfertigungsdatum:** 1965-08-13

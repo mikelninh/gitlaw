@@ -105,7 +105,11 @@ Diese Verordnung gilt
 
 (9) Sicherheitspersonal für Luftfracht und Luftpost im Sinne von Nummer 11.2.3.9 des Anhangs der Durchführungsverordnung (EU) 2015/1998 hat mindestens sieben Unterrichtseinheiten zu absolvieren, wenn auch der Flughafenausweis benötigt wird.
 
+(10) Sicherheitspersonal für Post oder Material von Luftfahrtunternehmen, für Bordvorräte und Flughafenlieferungen im Sinne von Nummer 11.2.3.10 des Anhangs der Durchführungsverordnung (EU) 2015/1998 hat mindestens sieben Unterrichtseinheiten zu absolvieren, wenn auch der Flughafenausweis benötigt wird.
+
 (11) Sicherheitspersonal, welches im Sinne von Nummer 11.2.3.11 des Anhangs der Durchführungsverordnung (EU) 2015/1998 als Flug- oder Kabinenbesatzung Sicherheitsmaßnahmen während des Fluges durchführt, hat mindestens 20 Unterrichtseinheiten zu absolvieren.
+
+(12) Aufsichtspersonal im Sinne von Nummer 11.2.4 des Anhangs der Durchführungsverordnung (EU) 2015/1998 hat mindestens 39 Unterrichtseinheiten zu absolvieren.
 
 (13) Sicherheitsbeauftragte im Sinne von Nummer 11.2.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 haben mindestens 40 Unterrichtseinheiten zu absolvieren.
 
@@ -122,6 +126,8 @@ Diese Verordnung gilt
 ### § 7 — Schulungsinhalt
 
 (1) Die Inhalte der durchzuführenden Schulungen richten sich nach den Angaben in den Nummern 11.2.3.1 bis 11.2.7 des Anhangs der Durchführungsverordnung (EU) 2015/1998. Einzelheiten sind der Anlage 2 zu entnehmen. Die Schulungsinhalte nach Nummer 11.2.8 des Anhangs der Durchführungsverordnung (EU) 2015/1998 sind der Anlage I des nationalen Luftsicherheitsprogramms zu entnehmen.
+
+(2) Für Personen, die Teilaufgaben der in Nummer 11.2 des Anhangs der Durchführungsverordnung (EU) 2015/1998 genannten Tätigkeiten ausüben, entscheidet die zuständige Luftsicherheitsbehörde im Einzelfall vor Beginn der Schulung über die inhaltliche Schwerpunktsetzung der Schulung unter Beachtung von Anlage 2.
 
 ### § 8 — Schulungsnachweis, Lernerfolgskontrolle
 
@@ -325,6 +331,8 @@ Hat die zu prüfende Person die ordnungsgemäße Durchführung der Prüfung in e
 
 16. für Sprengstoffspürhunde-Teams nach Nummer 12.9 mindestens 35 Unterrichtseinheiten.
 
+Einzelheiten zum Schulungsinhalt und -umfang und Einzelheiten zum Nachweis über die erforderlichen Kenntnisse des Arbeitsumfeldes in dem relevanten Bereich der Luftsicherheit sind in Anlage 3 festgelegt.
+
 (4) Die Absätze 1 bis 3, mit Ausnahme der Gültigkeitsdauer des Ausbilderzertifikats, gelten nicht für Mitarbeiter von Luftsicherheitsbehörden, die Ausbilderfunktionen wahrnehmen möchten.
 
 (5) Bei der Bewertung des Schulungsbedarfs durch die zuständige Luftsicherheitsbehörde können bereits vorhandene einschlägige Kompetenzen entsprechend den Nummern 11.0.5 bis 11.0.7 des Anhangs der Durchführungsverordnung (EU) 2015/1998 berücksichtigt und der in Absatz 3 festgelegte Schulungsumfang entsprechend reduziert werden.
@@ -362,6 +370,8 @@ Hat die zu prüfende Person die ordnungsgemäße Durchführung der Prüfung in e
 1. die Schulung durch einen Ausbilder nach Nummer 11.5.4 des Anhangs der Durchführungsverordnung (EU) 2015/1998 nicht mehr zu den einschlägigen Kompetenzen bei den geschulten Personen führt oder
 
 2. der Nachweis über die erforderlichen Fortbildungen nicht vorgelegt wird.
+
+Für die Dauer der Suspendierung ist es dem Ausbilder untersagt, Schulungen und Fortbildungen durchzuführen. Die Suspendierung wird von der zuständigen Luftsicherheitsbehörde aufgehoben, wenn nachgewiesen ist, dass der Ausbilder eine von der zuständigen Luftsicherheitsbehörde aufgegebene Fortbildung absolviert hat oder die zuständige Luftsicherheitsbehörde feststellt, dass der bei dem Ausbilder festgestellte Mangel im Sinne von Satz 1 behoben wurde. Kann der Ausbilder die bei ihm nach Satz 1 festgestellten Mängel während der Suspendierung nicht beheben, ist das Ausbilderzertifikat zu widerrufen.
 
 (3) Bei einem Widerruf des Ausbilderzertifikats nach Absatz 1 ist der Ausbilder von der Ausbilderliste zu streichen. Im Falle einer Suspendierung des Ausbilders nach Absatz 2 ist hierüber ein Hinweis in die Ausbilderliste aufzunehmen.
 
@@ -521,192 +531,873 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt 
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage 1 — (zu § 3 Absatz 2)
+### Anlage 1 — (zu § 3 Absatz 2) Kriterien der mentalen und physischen Geeignetheit von Luftsicherheitskontrollpersonal
 
-1. Erforderliches Mindestalter und Schulabschluss von Luftsicherheitskontrollpersonal Luftsicherheitskontrollpersonal muss mindestens 18 Jahre alt sein und über den Hauptschulabschluss oder einen vergleichbaren Schulabschluss verfügen.
+(Fundstelle: BGBl. 2023 I Nr. 193, S. 17 - 18)
 
-2. Arbeitsmedizinische Bestätigung über die Geeignetheit von Luftsicherheitskontrollpersonal Die arbeitsmedizinische Bestätigung über die Geeignetheit im Sinne von § 3 Absatz 2 ist dem zukünftigen Arbeitgeber entweder durch die betreffende Person oder durch den Arzt vor Ausbildungsbeginn zuzuleiten. Für Luftsicherheitskontrollpersonal gilt, dass die arbeitsmedizinische Bestätigung spätestens dem Antrag zur Zertifizierung durch die zuständige Luftsicherheitsbehörde beizufügen ist (§ 10 Nummer 3), es sei denn, dass das Luftsicherheitskontrollpersonal privater Sicherheitsunternehmen beliehen werden soll. In diesem Fall ist die arbeitsmedizinische Bestätigung des Luftsicherheitskontrollpersonals bereits vor Ausbildungsbeginn der zuständigen Luftsicherheitsbehörde und dem zukünftigen Arbeitgeber vorzulegen. Die ärztliche Untersuchung umfasst alle zur Prüfung der Geeignetheit notwendigen Untersuchungen. Die Entscheidung darüber, welche Untersuchungen hierfür notwendig sind, liegt im Ermessen des untersuchenden Arztes. Ärztliche Befunde betreffen besondere Kategorien personenbezogener Daten im Sinne des Artikels 9 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2) und sind besonders gegen unbefugte Kenntnisnahme durch Dritte zu schützen. Sie unterliegen der ärztlichen Schweigepflicht und verbleiben bei den untersuchenden Untersuchungsstellen. Für Mitarbeiter von Luftsicherheitsbehörden, die Tätigkeiten nach Nummer 11.2.3.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 wahrnehmen, gelten die behördlichen Vorgaben zur Feststellung der gesundheitlichen Eignung.
+1. Erforderliches Mindestalter und Schulabschluss von Luftsicherheitskontrollpersonal
 
-3. Umfang der ärztlichen Untersuchung von Luftsicherheitskontrollpersonal Die Tätigkeit als Luftsicherheitskontrollpersonal nach den Nummern 11.2.3.1 bis 11.2.3.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 stellt über das übliche Maß hinausgehende Anforderungen an die physische und psychische Leistungsfähigkeit und ist mit Beanspruchungen wie –längeres Stehen, gebückte Haltung, Heben und Tragen von Lasten,–Wechselschichtdienst mit Nachtarbeit,–arbeiten unter Zeitdruck und–sicherheitsempfindlichen Aufgaben mit hoher Verantwortung und Kontrollaufgaben verbunden. längeres Stehen, gebückte Haltung, Heben und Tragen von Lasten, Wechselschichtdienst mit Nachtarbeit, arbeiten unter Zeitdruck und sicherheitsempfindlichen Aufgaben mit hoher Verantwortung und Kontrollaufgaben verbunden. Daher sollte die ärztliche Untersuchung Folgendes beinhalten: –die Anamnese,–eine Sehprüfung (entfällt für Tätigkeiten nach Nummer 11.2.3.4 und 11.2.3.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 sowie für Personen, die keine Röntgengeräte oder Sprengstoffdetektoren bedienen): Visus nach DIN 58220, Teil für die Entfernungen Ferne, 55 cm, 33 cm und Farbensehen nach zwei Testverfahren (Tafelsysteme/Farbtestscheibe),–eine Hörprüfung: ausreichendes Hören (Audiometrie als Pflichtvorsorgeuntersuchung nach Anhang zur ArbMedVV (Verordnung zur arbeitsmedizinischen Vorsorge) Teil 3 (1) für Tätigkeiten mit Lärmexpositionen, Tabelle 1, Hörtest LL, Testfrequenz 1 – 6 kHz) und–eine körperliche Untersuchung: Körpergröße und -gewicht, Blutdruck und Herzfrequenz, Auskultation von Herz und Lunge, funktionelle Untersuchung der Wirbelsäule, Einbeinstand links und rechts, Stehversuch nach Romberg, Tretversuch nach Unterberger, Prüfung tätigkeitsbezogener Bewegungsbilder (Gangbild, Hocke/Kniebeuge u. ä.), Urinstatus (z. B.: Combur 10® Schnelltest). die Anamnese, eine Sehprüfung (entfällt für Tätigkeiten nach Nummer 11.2.3.4 und 11.2.3.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 sowie für Personen, die keine Röntgengeräte oder Sprengstoffdetektoren bedienen): Visus nach DIN 58220, Teil für die Entfernungen Ferne, 55 cm, 33 cm und Farbensehen nach zwei Testverfahren (Tafelsysteme/Farbtestscheibe), eine Hörprüfung: ausreichendes Hören (Audiometrie als Pflichtvorsorgeuntersuchung nach Anhang zur ArbMedVV (Verordnung zur arbeitsmedizinischen Vorsorge) Teil 3 (1) für Tätigkeiten mit Lärmexpositionen, Tabelle 1, Hörtest LL, Testfrequenz 1 – 6 kHz) und eine körperliche Untersuchung: Körpergröße und -gewicht, Blutdruck und Herzfrequenz, Auskultation von Herz und Lunge, funktionelle Untersuchung der Wirbelsäule, Einbeinstand links und rechts, Stehversuch nach Romberg, Tretversuch nach Unterberger, Prüfung tätigkeitsbezogener Bewegungsbilder (Gangbild, Hocke/Kniebeuge u. ä.), Urinstatus (z. B.: Combur 10® Schnelltest). Weitere Untersuchungen sind im Einzelfall nach Ermessen des Arztes oder der Ärztin zu veranlassen.
+Luftsicherheitskontrollpersonal muss mindestens 18 Jahre alt sein und über den Hauptschulabschluss oder einen vergleichbaren Schulabschluss verfügen.
 
-4. Ausschlusskriterien für eine Tätigkeit als Luftsicherheitskontrollpersonal Ausschlusskriterien für eine Tätigkeit als Luftsicherheitskontrollpersonal nach den Nummern 11.2.3.1 und 11.2.3.2 des Anhangs der Durchführungsverordnung (EU) 2015/1998 sind: –Sensorium: eingeschränkter Visus (ggf. c.c.) < 0,8 binokular; Einäugigkeit; unzureichendes Farbsehen bei mehr als zwei Fehlern bei Ishihara-/Velhagentafel oder Panel D 15, unzureichendes Hörvermögen,–Erkrankungen des Nervensystems und Psychosomatik: cerebrales Anfallsleiden, klinisch auffällige Hirnleistungsschwäche und/oder Kommunikationsstörung, ausgeprägte psychische oder psychisch beeinflusste (psychosomatische) Erkrankungen, Zustand nach Hirnverletzungen, Alkohol-, Suchtmittel- oder Medikamentenabhängigkeit,–Herz-/Kreislauferkrankungen: Herz-Rhythmus-Störungen von Krankheitswert, sonstige leistungseinschränkende Herzkrankheiten,–Atemwegserkrankungen: belastungseinschränkende Atemwegserkrankungen,–Magen-/Darm-Erkrankungen: leistungseinschränkende chronische Erkrankungen des Magen-Darm-Traktes, chronisch aktive Krankheiten der Leber,–Stoffwechselerkrankungen: Diabetes mellitus (Typ I; Typ II soweit unzureichend eingestellt), sonstige leistungseinschränkende endokrine Störungen,–Erkrankungen des Stütz- und Bewegungsapparates: chronisches Wirbelsäulensyndrom, leistungsmindernde chronische Erkrankungen des Stütz- und Bewegungsapparates, Bewegungseinschränkungen und Instabilität der großen Gelenke, wesentliche Beeinträchtigungen der Tast- und Greiffunktionen der Hände und–sonstige Erkrankungen: zum Beispiel maligne Erkrankungen, übertragbare (infektiöse und parasitäre) Krankheiten oder leistungseinschränkendes Über- oder Untergewicht. Sensorium: eingeschränkter Visus (ggf. c.c.) < 0,8 binokular; Einäugigkeit; unzureichendes Farbsehen bei mehr als zwei Fehlern bei Ishihara-/Velhagentafel oder Panel D 15, unzureichendes Hörvermögen, Erkrankungen des Nervensystems und Psychosomatik: cerebrales Anfallsleiden, klinisch auffällige Hirnleistungsschwäche und/oder Kommunikationsstörung, ausgeprägte psychische oder psychisch beeinflusste (psychosomatische) Erkrankungen, Zustand nach Hirnverletzungen, Alkohol-, Suchtmittel- oder Medikamentenabhängigkeit, Herz-/Kreislauferkrankungen: Herz-Rhythmus-Störungen von Krankheitswert, sonstige leistungseinschränkende Herzkrankheiten, Atemwegserkrankungen: belastungseinschränkende Atemwegserkrankungen, Magen-/Darm-Erkrankungen: leistungseinschränkende chronische Erkrankungen des Magen-Darm-Traktes, chronisch aktive Krankheiten der Leber, Stoffwechselerkrankungen: Diabetes mellitus (Typ I; Typ II soweit unzureichend eingestellt), sonstige leistungseinschränkende endokrine Störungen, Erkrankungen des Stütz- und Bewegungsapparates: chronisches Wirbelsäulensyndrom, leistungsmindernde chronische Erkrankungen des Stütz- und Bewegungsapparates, Bewegungseinschränkungen und Instabilität der großen Gelenke, wesentliche Beeinträchtigungen der Tast- und Greiffunktionen der Hände und sonstige Erkrankungen: zum Beispiel maligne Erkrankungen, übertragbare (infektiöse und parasitäre) Krankheiten oder leistungseinschränkendes Über- oder Untergewicht. Im Falle, dass Personen nur Teilaufgaben der in den Nummern 11.2.3.1 und 11.2.3.2 des Anhangs der Durchführungsverordnung (EU) 2015/1998 genannten Tätigkeiten ausüben sollen, kann die zuständige Luftsicherheitsbehörde im Einzelfall Abweichungen von den Ausschlusskriterien genehmigen. Sollte sich zukünftiges Luftsicherheitskontrollpersonal nach den Nummern 11.2.3.3 bis Nummer 11.2.3.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 im Rahmen der ärztlichen Untersuchung nach Ziffer 3 nach Ermessen des Arztes oder der Ärztin als ungeeignet erweisen, darf die betreffende Person die angestrebte Tätigkeit nicht ausüben.
+2. Arbeitsmedizinische Bestätigung über die Geeignetheit von Luftsicherheitskontrollpersonal
 
-5. Wiederholung der ärztlichen Untersuchung von Luftsicherheitskontrollpersonal Das Luftsicherheitskontrollpersonal nach den Nummern 11.2.3.1 bis 11.2.3.4 des Anhangs der Durchführungsverordnung (EU) 2015/1998 muss über die gesamte Dauer seiner Tätigkeit über die vor der Einstellung nachgewiesenen mentalen und physischen Fähigkeiten verfügen, um die betreffenden Aufgaben wahrnehmen zu können. Die ärztliche Untersuchung ist deshalb grundsätzlich alle drei Jahre zu wiederholen. Der untersuchende Arzt ist berechtigt, sofern aus ärztlicher Sicht notwendig im Einzelfall eine verkürzte Nachuntersuchungsfrist festzulegen.
+Die arbeitsmedizinische Bestätigung über die Geeignetheit im Sinne von § 3 Absatz 2 ist dem zukünftigen Arbeitgeber entweder durch die betreffende Person oder durch den Arzt vor Ausbildungsbeginn zuzuleiten. Für Luftsicherheitskontrollpersonal gilt, dass die arbeitsmedizinische Bestätigung spätestens dem Antrag zur Zertifizierung durch die zuständige Luftsicherheitsbehörde beizufügen ist (§ 10 Nummer 3), es sei denn, dass das Luftsicherheitskontrollpersonal privater Sicherheitsunternehmen beliehen werden soll. In diesem Fall ist die arbeitsmedizinische Bestätigung des Luftsicherheitskontrollpersonals bereits vor Ausbildungsbeginn der zuständigen Luftsicherheitsbehörde und dem zukünftigen Arbeitgeber vorzulegen.
 
-### Anlage 2 — (zu den §§ 7 und 8)
+Die ärztliche Untersuchung umfasst alle zur Prüfung der Geeignetheit notwendigen Untersuchungen. Die Entscheidung darüber, welche Untersuchungen hierfür notwendig sind, liegt im Ermessen des untersuchenden Arztes.
 
-1. Allgemeines Die Schulungsinhalte für die in § 7 genannten Tätigkeiten im Bereich Luftsicherheit sind den Nummern 11.2.3.1 bis 11.2.7 des Anhangs der Durchführungsverordnung (EU) 2015/1998 zu entnehmen.
+Ärztliche Befunde betreffen besondere Kategorien personenbezogener Daten im Sinne des Artikels 9 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2) und sind besonders gegen unbefugte Kenntnisnahme durch Dritte zu schützen. Sie unterliegen der ärztlichen Schweigepflicht und verbleiben bei den untersuchenden Untersuchungsstellen.
 
-2. Übersicht über die Schulungsinhalte für die einzelnen Tätigkeiten nach den Nummern 11.2.3.1 bis 11.2.7 des Anhangs der Durchführungsverordnung (EU) 2015/1998Schulungsinhaltetätigkeitsspezifische Schulung der Personengruppen gemäß § 2 Absatz 1 bis 3Luftsicherheitskontrollpersonal nach Nummer 11.2.3.1Luftsicherheitskontrollpersonal nach Nummer 11.2.3.2Luftsicherheitskontrollpersonal nach Nummer 11.2.3.3Luftsicherheitskontrollpersonal nach Nummer 11.2.3.4Luftsicherheitskontrollpersonal nach Nummer 11.2.3.5Sicherheitspersonal nach Nummer 11.2.3.6Sicherheitspersonal nach Nummer 11.2.3.7Sicherheitspersonal nach Nummer 11.2.3.8Sicherheitspersonal nach Nummer 11.2.3.9Sicherheitspersonal nach Nummer 11.2.3.10Sicherheitspersonal nach Nummer 11.2.3.11Aufsichtspersonal nach Nummer 11.2.4Sicherheitsbeauftragter nach Nummer 11.2.5Anderes Personal nach Nummer 11.2.6Anderes Personal nach Nummer 11.2.7Sicherheitskultur/ RadikalisierungBasisschulung nach Nummer 11.2.2 Buchstabe lBuchstabe bBuchstabe bBasisschulung nach Nummer 11.2.2 Buchstabe lBasisschulung nach Nummer 11.2.2 Buchstabe lBuchstabe aBuchstabe aBuchstabe bBuchstabe bBuchstabe bBuchstabe bBasisschulung nach Nummer 11.2.2 Buchstabe lBasisschulung nach Nummer 11.2.2 Buchstabe lBuchstabe bBuchstabe bTerrorismus/aktuelle BedrohungenBasisschulung nach Nummer 11.2.2 Buchstabe aBuchstabe aBuchstabe aBasisschulung nach Nummer 11.2.2 Buchstabe aBasisschulung nach Nummer 11.2.2 Buchstabe aBuchstabe gBuchstabe fBuchstabe aBuchstabe aBuchstabe aBuchstabe aBasisschulung nach Nummer 11.2.2 Buchstabe aBasisschulung nach Nummer 11.2.2 Buchstabe aBuchstabe aBuchstabe aAllgemeine Rechtsvorschriften, Ziele und Struktur der LuftsicherheitBasisschulung nach Nummer 11.2.2 Buchstabe b, cBuchstabe cBuchstabe cBasisschulung nach Nummer 11.2.2 Buchstabe b, cBasisschulung nach Nummer 11.2.2 Buchstabe b, cBuchstabe h, iBuchstabe g, hBuchstabe cBuchstabe cBuchstabe cBuchstabe cBasisschulung nach Nummer 11.2.2 Buchstabe b, cBasisschulung nach Nummer 11.2.2 Buchstabe b, cBuchstabe cBuchstabe cTätigkeitsbezogene Rechtsvorschriften; Beförderungs- und SchutzanforderungenBuchstabe lBuchstabe b, i, pBuchstabe b, mBuchstabe aBuchstabe aBuchstabe aBuchstabe a, bBuchstabe b, f, gBuchstabe b, i, jBuchstabe b, i, jBuchstabe b, d, eBuchstabe aBuchstabe aBuchstabe bBuchstabe bKontrolltechnik, Kontrollstellen, Kontrollverfahren, Ausnahmen von KontrollenBuchstabe a, d, g, h, i, j, k,Buchstabe f, j, k, l, m, n, oBuchstabe h, i, j, k, lBuchstabe a, e, fBuchstabe a, dBuchstabe b, fBuchstabe a, bBuchstabe fBuchstabe cBuchstabe cBuchstabe h, iBuchstabe hBuchstabe dBuchstabe cBuchstabe cVerbotene Gegenstände, Meldeverfahren, SofortmaßnahmenBuchstabe b, c, e sowie Basisschulung nach Nummer 11.2.2 Buchstabe g, h, iBuchstabe d, e, g, hBuchstabe d, e, f, gBuchstabe b, c, d sowie Basisschulung nach Nummer 11.2.2 Buchstabe g, h, iBuchstabe e, f sowie Basisschulung nach Nummer 11.2.2 Buchstabe g, h, iBuchstabe c, d, eBuchstabe a, bBuchstabe d, eBuchstabe f, g, hBuchstabe g, hBuchstabe f, g, m, nBuchstabe d, e sowie Basisschulung nach Nummer 11.2.2 Buchstabe g, h, iBasisschulung nach Nummer 11.2.2 Buchstabe g, h, iZugangskontrollen, Ausweissystem, Anhalten und Melden von PersonenBasisschulung nach Nummer 11.2.2 Buchstabe d, e, fBasisschulung nach Nummer 11.2.2 Buchstabe d, e, fBuchstabe b, c, d sowie Basisschulung nach Nummer 11.2.2 Buchstabe d, e, fBuchstabe j, k, lBuchstabe c, d, e, i, jBuchstabe h, i, j, k, lBuchstabe d, e, k, l, m, nBuchstabe d, e, k, l m, nBasisschulung nach Nummer 11.2.2 Buchstabe d, e, fBasisschulung nach Nummer 11.2.2 Buchstabe d, e, fBuchstabe d, e, f, g, hBuchstabe d, eSoziale Kompetenzen, motivieren anderer PersonenBuchstabe f sowie Basisschulung nach Nummer 11.2.2 Buchstabe j, kBasisschulung nach Nummer 11.2.2 Buchstabe j, kBuchstabe g sowie Basisschulung nach Nummer 11.2.2 Buchstabe j, kBuchstabe f, g sowie Basisschulung nach Nummer 11.2.2 Buchstabe j, kBuchstabe c sowie Basisschulung nach Nummer 11.2.2 Buchstabe j, kAufsichtsaufgaben und Qualitätskontrolle einschließlich PraxistrainingBuchstabe b, c, fBuchstabe bKapitel 10: Sicherheitsmaßnahmen während des FlugesBuchstabe c, j, k, l, m, nBuchstabe b, c, f Die tätigkeitsspezifischen Schulungsinhalte sind entsprechend den zu schulenden Personengruppen modular aufgebaut. Das heißt, dass die Schulungsinhalte entsprechend den einzelnen Buchstaben tätigkeitsspezifisch zusammengestellt werden. Die Zusammenstellung der Schulungsinhalte für die jeweilige Personengruppe erfolgt auf Grundlage einer Tabelle, die den Schulungsverpflichteten und den zertifizierten Ausbildern durch die zuständige Luftsicherheitsbehörde zur Verfügung gestellt wird. Die Tabelle wird beim Luftfahrt-Bundesamt geführt. Personen, die an einer tätigkeitsspezifischen Schulung nach Nummer 11.2 des Anhangs der Durchführungsverordnung (EU) 2015/1998 erfolgreich teilgenommen haben, können durch eine weitere Schulung zusätzliche Kompetenzen erwerben. Bereits vermittelte Schulungsinhalte werden hierbei anerkannt. Die zusätzlichen Schulungsinhalte werden durch eine Filterfunktion in der Tabelle ermittelt und aufgeführt.
+Für Mitarbeiter von Luftsicherheitsbehörden, die Tätigkeiten nach Nummer 11.2.3.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 wahrnehmen, gelten die behördlichen Vorgaben zur Feststellung der gesundheitlichen Eignung.
 
-3. Muster – Schulungsnachweis nach § 8 Absatz 1 Luftsicherheitsbehörde/DienststelleWappenSchulungsunternehmen/AusbilderFirmenlogo Schulungsnachweis nach Nummer 11.2 der Durchführungsverordnung (EU) 2015/1998 Herr/Frau (Vorname, Nachname), geboren am hat im Zeitraum vom bis oder hat am an der Schulung gemäß Nummer (alle Schulungen nennen) der Durchführungsverordnung (EU) 2015/1998 sowie den darauf beruhenden ergänzenden inhaltlichen und zeitlichen nationalen Vorgaben mit Erfolg teilgenommen. Es besteht bereits eine Vorausbildung gemäß Nummer (sofern vorhanden, alle Schulungen aufzählen) der Durchführungsverordnung (EU) 2015/1998. Ggf. Hinweis auf behördliche Genehmigung einer Teilschulung (§ 6 Absatz 17) Ort, Datum, Unterschrift Ausbilder, Zertifikatsnummer Hinweis: Der Schulungsnachweis kann auch in englischer Sprache ergänzt werden.
+3. Umfang der ärztlichen Untersuchung von Luftsicherheitskontrollpersonal
 
-### Anlage 3 — (zu den §§ 19 bis 23 und § 28)
+Die Tätigkeit als Luftsicherheitskontrollpersonal nach den Nummern 11.2.3.1 bis 11.2.3.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 stellt über das übliche Maß hinausgehende Anforderungen an die physische und psychische Leistungsfähigkeit und ist mit Beanspruchungen wie
 
-1. Anforderungen an die Zertifizierung von Ausbildern
+– längeres Stehen, gebückte Haltung, Heben und Tragen von Lasten,
 
-1.1 Erforderliche Schulungsinhalte und -umfang (§ 20 Absatz 2 und 3) Die Schulungen für künftige Ausbilder werden durch Ausbilder durchgeführt, die nach Nummer 11.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 zertifiziert sind. Nach § 4 Absatz 1 kann die Schulung in geeigneten Fällen auch durch qualifizierte Personen, die nicht Ausbilder sind, durchgeführt werden. Die zuständige Luftsicherheitsbehörde kann die Schulung von Ausbildern auch selbst durchführen. Bei der Schulung zu Ausbildern sollen auch didaktische Grundlagen, kreative Unterstützung des Lernprozesses, lernpsychologisches Fachwissen, Methodenkompetenz sowie Techniken in Präsentation und Moderation vermittelt werden (§ 20 Absatz 2). Die Mindestanzahl der für die Schulung über Kenntnisse des Arbeitsumfeldes in dem relevanten Bereich der Luftsicherheit und über die Kompetenz bezüglich der zu vermittelnden Elemente der Sicherheit nach Nummer 11.5.1. Satz 1 Buchstabe c und Buchstabe d des Anhangs der Durchführungsverordnung 2015/1998 zu absolvierenden Unterrichtseinheiten ergibt sich aus § 20 Absatz 3 Satz 1.
+– Wechselschichtdienst mit Nachtarbeit,
 
-1.2 Lehrprobe (§ 20 Absatz 1)
+– arbeiten unter Zeitdruck und
 
-1.2.1 Zertifizierung als Ausbilder Die zuständige Luftsicherheitsbehörde überzeugt sich bei der Zertifizierung zur Schulung einer der Personengruppen nach den Nummern 11.2.3.1 bis 11.2.3.5, 11.2.4 oder 11.2.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 von den einschlägigen Kompetenzen des Antragstellers durch eine Lehrprobe in Präsenz von mindestens 45 Minuten Dauer. Mit dieser Lehrprobe sollen Fachkenntnisse und Kompetenzen gemäß Nummer 11.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 im jeweils zu schulenden Bereich der Luftsicherheit unter Berücksichtigung der festgelegten Schulungsinhalte gemäß § 20 Absatz 3 nachgewiesen werden. Fähigkeiten in der Art und Weise der Vermittlung von Fachkenntnissen (Didaktik) sind in die Bewertung der Lehrprobe durch die Luftsicherheitsbehörde einzubeziehen. Darüber hinaus kann die Lehrprobe auch praktische Anteile umfassen, zum Beispiel Röntgenbilderkennung oder die Darstellung von Kontrollabläufen, soweit dies für die angestrebte Fachrichtung als Ausbilderin oder Ausbilder erforderlich ist. Mit der Anmeldung zur Lehrprobe ist ein Lehrkonzept zu einem Thema einzureichen, welches von der zuständigen Luftsicherheitsbehörde vorgegeben wird. Das Lehrkonzept wird vor den zuständigen Mitarbeitern der Luftsicherheitsbehörde für die Dauer von maximal 45 Minuten in einem Vortrag präsentiert. Die Präsentationsmaterialien sind frei wählbar. Bleiben nach Abschluss der Lehrprobe Zweifel an der Fähigkeit der antragstellenden Person, ist der Antrag auf Ausbilderzertifizierung abzulehnen. Es besteht die Möglichkeit, die Lehrprobe nach Ablauf von mindestens drei Monaten zu wiederholen. Eine weitere Wiederholung ist nur dann möglich, wenn eine Verbesserung in den Bereichen der Lehrprobe, die zur Ablehnung des Antrags auf Zertifizierung als Ausbilder geführt haben, nachgewiesen werden kann, zum Beispiel durch Vorlage von Schulungsbescheinigungen oder Bescheinigungen über Praktika.
+– sicherheitsempfindlichen Aufgaben mit hoher Verantwortung und Kontrollaufgaben verbunden.
 
-1.2.2 Zertifizierung als Ausbilder für Sprengstoffspürhunde-Teams Mit der Anmeldung zur Lehrprobe ist ein Lehrkonzept zu einem Thema einzureichen, welches von der zertifizierenden Stelle vorgegeben wird. Der Ausbilder für Sprengstoffspürhunde-Teams präsentiert das Thema seines Lehrkonzepts vor der zuständigen Luftsicherheitsbehörde in einem Vortrag von 25 bis 30 Minuten Länge, dem sich vertiefende Fragen anschließen. Die Lehrprobe umfasst mindestens zwei Unterrichtseinheiten und enthält die in § 25 festgelegten Schulungsinhalte.
+Daher sollte die ärztliche Untersuchung Folgendes beinhalten:
 
-1.3 Einzelheiten zu § 20 Absatz 3 Im Falle, dass Ausbilder zur Schulung mehrerer Personengruppen zertifiziert werden sollen, kann die zuständige Luftsicherheitsbehörde im Einzelfall festlegen, dass statt eines Nachweises über die Kenntnisse des Arbeitsumfeldes für jede einzelne Personengruppe, in Anerkennung bereits vorhandener Kompetenzen, ein entsprechend reduzierter Nachweis erforderlich ist.
+– die Anamnese,
 
-1.3.1 Für Ausbilder der Personengruppen nach den Nummern 11.2.3.1, 11.2.3.3 und 11.2.3.4 des Anhangs der Durchführungsverordnung (EU) 2015/1998 sind als Nachweis über die erforderlichen Kenntnisse des Arbeitsumfeldes in dem relevanten Bereich der Luftsicherheit folgende Dokumente vorzulegen:–eine gültige Zertifizierung für die jeweilige oben genannte Personengruppe,–ein Nachweis über eine mindestens sechsmonatige Tätigkeit im Aufgabenbereich einer Luftsicherheitskontrollperson und–Nachweise über die fristgerecht absolvierten Fortbildungen. eine gültige Zertifizierung für die jeweilige oben genannte Personengruppe, ein Nachweis über eine mindestens sechsmonatige Tätigkeit im Aufgabenbereich einer Luftsicherheitskontrollperson und Nachweise über die fristgerecht absolvierten Fortbildungen. Sofern die Zertifizierung für mehrere der oben in Nummer 1.3.1 genannten Personengruppen erfolgen soll, reduziert sich die Nachweispflicht über die Tätigkeit im Aufgabenbereich einer Luftsicherheitskontrollperson für die Nummer 11.2.3.3 des Anhangs der Durchführungsverordnung (EU) 2015/1998 auf mindestens zwei Monate und für die Tätigkeit im Aufgabenbereich einer Luftsicherheitskontrollperson nach Nummer 11.2.3.4 des Anhangs der Durchführungsverordnung (EU) 2015/1998 auf mindestens einen Monat. Soll die Zertifizierung nur für die Personengruppen nach den Nummern 11.2.3.3 und 11.2.3.4 des Anhangs der Durchführungsverordnung (EU) 2015/1998 erfolgen, reduziert sich die Nachweispflicht über die Tätigkeit im Aufgabenbereich einer Luftsicherheitskontrollperson nach Nummer 11.2.3.4 des Anhangs der Durchführungsverordnung (EU) 2015/1998 auf mindestens einen Monat.
+– eine Sehprüfung (entfällt für Tätigkeiten nach Nummer 11.2.3.4 und 11.2.3.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 sowie für Personen, die keine Röntgengeräte oder Sprengstoffdetektoren bedienen): Visus nach DIN 58220, Teil für die Entfernungen Ferne, 55 cm, 33 cm und Farbensehen nach zwei Testverfahren (Tafelsysteme/Farbtestscheibe),
 
-1.3.2 Für Ausbilder zur Schulung der Personengruppe nach Nummer 11.2.3.2 des Anhangs der Durchführungsverordnung (EU) 2015/1998 sind als Nachweis über die erforderlichen Kenntnisse des Arbeitsumfeldes in dem relevanten Bereich der Luftsicherheit folgende Dokumente vorzulegen:–Ein Nachweis über eine mindestens dreimonatige praktische Tätigkeit im Bereich Fracht- und Postkontrollen. Die Tätigkeit darf nicht länger als 24 Monate zurückliegen. Ein Nachweis über eine mindestens dreimonatige praktische Tätigkeit im Bereich Fracht- und Postkontrollen. Die Tätigkeit darf nicht länger als 24 Monate zurückliegen.
+– eine Hörprüfung: ausreichendes Hören (Audiometrie als Pflichtvorsorgeuntersuchung nach Anhang zur ArbMedVV (Verordnung zur arbeitsmedizinischen Vorsorge) Teil 3 (1) für Tätigkeiten mit Lärmexpositionen, Tabelle 1, Hörtest LL, Testfrequenz 1 – 6 kHz) und
 
-1.3.3 Für Ausbilder zur Schulung der Personengruppe nach Nummer 11.2.3.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 sind als Nachweis über die erforderlichen Kenntnisse des Arbeitsumfeldes in dem relevanten Bereich der Luftsicherheit folgende Dokumente vorzulegen:–eine gültige Zertifizierung für diese Personengruppe,–ein Nachweis über zumindest eine anteilige Ausübung der Tätigkeit an mindestens 25 Tagen in einem Zeitraum von sechs Monaten. Die Tätigkeit darf nicht länger als 24 Monate vor Antragstellung auf Erteilung eines Ausbilderzertifikats zurückliegen und–Nachweise über die fristgerecht absolvierten Fortbildungen. eine gültige Zertifizierung für diese Personengruppe, ein Nachweis über zumindest eine anteilige Ausübung der Tätigkeit an mindestens 25 Tagen in einem Zeitraum von sechs Monaten. Die Tätigkeit darf nicht länger als 24 Monate vor Antragstellung auf Erteilung eines Ausbilderzertifikats zurückliegen und Nachweise über die fristgerecht absolvierten Fortbildungen.
+– eine körperliche Untersuchung: Körpergröße und -gewicht, Blutdruck und Herzfrequenz, Auskultation von Herz und Lunge, funktionelle Untersuchung der Wirbelsäule, Einbeinstand links und rechts, Stehversuch nach Romberg, Tretversuch nach Unterberger, Prüfung tätigkeitsbezogener Bewegungsbilder (Gangbild, Hocke/Kniebeuge u. ä.), Urinstatus (z. B.: Combur 10® Schnelltest).
 
-1.3.4 Für Ausbilder zur Schulung der Personengruppe nach Nummer 11.2.3.6. des Anhangs der Durchführungsverordnung (EU) 2015/1998 sind als Nachweis über die erforderlichen Kenntnisse des Arbeitsumfeldes in dem relevanten Bereich der Luftsicherheit folgende Dokumente vorzulegen:–ein Nachweis über die Schulung in der oben genannten Personengruppe,–Nachweise über praktische Erfahrungen in der Durchführung von grundsätzlich 25 Luftfahrzeugsicherheitsdurchsuchungen. Hierbei sollten mindestens zwei unterschiedliche Luftfahrzeugmuster, von denen eines ein Höchstabfluggewicht von mehr als 14 Tonnen haben muss, durchsucht worden sein. Die Tätigkeit darf nicht länger als 24 Monate vor Antragstellung auf Erteilung eines Ausbilderzertifikats zurückliegen und–Nachweise über die fristgerecht absolvierten Fortbildungen. ein Nachweis über die Schulung in der oben genannten Personengruppe, Nachweise über praktische Erfahrungen in der Durchführung von grundsätzlich 25 Luftfahrzeugsicherheitsdurchsuchungen. Hierbei sollten mindestens zwei unterschiedliche Luftfahrzeugmuster, von denen eines ein Höchstabfluggewicht von mehr als 14 Tonnen haben muss, durchsucht worden sein. Die Tätigkeit darf nicht länger als 24 Monate vor Antragstellung auf Erteilung eines Ausbilderzertifikats zurückliegen und Nachweise über die fristgerecht absolvierten Fortbildungen.
+Weitere Untersuchungen sind im Einzelfall nach Ermessen des Arztes oder der Ärztin zu veranlassen.
 
-1.3.5 Für Ausbilder zur Schulung der Personengruppen nach Nummer 11.2.3.7 oder Nummer 11.2.3.8 des Anhangs der Durchführungsverordnung (EU) 2015/1998 sind als Nachweis über die erforderlichen Kenntnisse des Arbeitsumfeldes in dem relevanten Bereich der Luftsicherheit folgende Dokumente vorzulegen:–ein Nachweis über die Schulung in einer der oben genannten Personengruppen,–ein Nachweis über mindestens einmonatige Tätigkeiten im Bereich der Sicherung von Luftfahrzeugen oder der Zuordnung von aufgegebenem Gepäck. Die Tätigkeiten dürfen nicht länger als 24 Monate vor Antragstellung auf Erteilung eines Ausbilderzertifikats zurückliegen und–Nachweise über die fristgerecht absolvierten Fortbildungen. ein Nachweis über die Schulung in einer der oben genannten Personengruppen, ein Nachweis über mindestens einmonatige Tätigkeiten im Bereich der Sicherung von Luftfahrzeugen oder der Zuordnung von aufgegebenem Gepäck. Die Tätigkeiten dürfen nicht länger als 24 Monate vor Antragstellung auf Erteilung eines Ausbilderzertifikats zurückliegen und Nachweise über die fristgerecht absolvierten Fortbildungen.
+4. Ausschlusskriterien für eine Tätigkeit als Luftsicherheitskontrollpersonal
 
-1.3.6 Für Ausbilder zur Schulung der Personengruppen nach Nummer 11.2.3.9 oder 11.2.3.10 des Anhangs der Durchführungsverordnung (EU) 2015/1998 sind als Nachweis über die erforderlichen Kenntnisse des Arbeitsumfeldes in dem relevanten Bereich der Luftsicherheit folgende Dokumente vorzulegen:–ein Nachweis über die Schulung in einer der oben genannten Personengruppen,–ein Nachweis über eine mindestens dreimonatige Tätigkeit in der Sicherheitskontrolle von Fracht und Post oder in der Sicherheitskontrolle von Post oder Material von Luftfahrtunternehmen, Bordvorräten und Flughafenlieferungen. Die Tätigkeiten dürfen nicht länger als 24 Monate vor Antragstellung auf Erteilung eines Ausbilderzertifikats zurückliegen und–Nachweise über die fristgerecht absolvierten Fortbildungen. ein Nachweis über die Schulung in einer der oben genannten Personengruppen, ein Nachweis über eine mindestens dreimonatige Tätigkeit in der Sicherheitskontrolle von Fracht und Post oder in der Sicherheitskontrolle von Post oder Material von Luftfahrtunternehmen, Bordvorräten und Flughafenlieferungen. Die Tätigkeiten dürfen nicht länger als 24 Monate vor Antragstellung auf Erteilung eines Ausbilderzertifikats zurückliegen und Nachweise über die fristgerecht absolvierten Fortbildungen.
+Ausschlusskriterien für eine Tätigkeit als Luftsicherheitskontrollpersonal nach den Nummern 11.2.3.1 und 11.2.3.2 des Anhangs der Durchführungsverordnung (EU) 2015/1998 sind:
 
-1.3.7 Für Ausbilder zur Schulung der Personengruppe nach Nummer 11.2.3.11 des Anhangs der Durchführungsverordnung (EU) 2015/1998 sind als Nachweis über die erforderlichen Kenntnisse des Arbeitsumfeldes in dem relevanten Bereich der Luftsicherheit folgende Dokumente vorzulegen:–ein Nachweis über die Schulung in der oben genannten Personengruppe oder–ein Nachweis über die Schulung der Personengruppe nach Nummer 11.2.3.6 des Anhangs der Durchführungsverordnung (EU) 2015/1998 und ein Nachweis über die Tätigkeit als Ausbilder für Sicherheitsmaßnahmen während eines Fluges (Kapitel 10 des Anhangs I der Verordnung (EG) Nr. 300/2008),–und Nachweise über die fristgerecht absolvierten Fortbildungen. ein Nachweis über die Schulung in der oben genannten Personengruppe oder ein Nachweis über die Schulung der Personengruppe nach Nummer 11.2.3.6 des Anhangs der Durchführungsverordnung (EU) 2015/1998 und ein Nachweis über die Tätigkeit als Ausbilder für Sicherheitsmaßnahmen während eines Fluges (Kapitel 10 des Anhangs I der Verordnung (EG) Nr. 300/2008), und Nachweise über die fristgerecht absolvierten Fortbildungen.
+– Sensorium: eingeschränkter Visus (ggf. c.c.) < 0,8 binokular; Einäugigkeit; unzureichendes Farbsehen bei mehr als zwei Fehlern bei Ishihara-/Velhagentafel oder Panel D 15, unzureichendes Hörvermögen,
 
-1.3.8 Für Ausbilder zur Schulung der Personengruppe nach Nummer 11.2.4 des Anhangs der Durchführungsverordnung (EU) 2015/1998 sind als Nachweis über die erforderlichen Kenntnisse des Arbeitsumfeldes in dem relevanten Bereich der Luftsicherheit folgende Dokumente vorzulegen:–ein Nachweis über die Schulung in der oben genannten Personengruppe,–ein Nachweis über eine mindestens dreimonatige Tätigkeit als Aufsichtspersonal gemäß Kapitel 11.2.4 des Anhangs der Durchführungsverordnung (EU) 2015/1998 über die Personengruppe, für die sie zertifiziert werden wollen. Die Tätigkeit darf nicht länger als 24 Monate vor Antragstellung auf Erteilung eines Ausbilderzertifikats zurückliegen,–eine Zertifizierung oder ein gültiger Schulungsnachweis für die Personengruppen, die von der Ausbilderzertifizierung erfasst werden sollen und–Nachweise über die fristgerecht absolvierten Fortbildungen. ein Nachweis über die Schulung in der oben genannten Personengruppe, ein Nachweis über eine mindestens dreimonatige Tätigkeit als Aufsichtspersonal gemäß Kapitel 11.2.4 des Anhangs der Durchführungsverordnung (EU) 2015/1998 über die Personengruppe, für die sie zertifiziert werden wollen. Die Tätigkeit darf nicht länger als 24 Monate vor Antragstellung auf Erteilung eines Ausbilderzertifikats zurückliegen, eine Zertifizierung oder ein gültiger Schulungsnachweis für die Personengruppen, die von der Ausbilderzertifizierung erfasst werden sollen und Nachweise über die fristgerecht absolvierten Fortbildungen.
+– Erkrankungen des Nervensystems und Psychosomatik: cerebrales Anfallsleiden, klinisch auffällige Hirnleistungsschwäche und/oder Kommunikationsstörung, ausgeprägte psychische oder psychisch beeinflusste (psychosomatische) Erkrankungen, Zustand nach Hirnverletzungen, Alkohol-, Suchtmittel- oder Medikamentenabhängigkeit,
 
-1.3.9 Für Ausbilder zur Schulung der Personengruppe nach Nummer 11.2.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 sind als Nachweis über die erforderlichen Kenntnisse des Arbeitsumfeldes in dem relevanten Bereich der Luftsicherheit folgende Dokumente vorzulegen:–ein Nachweis über die Schulung in der oben genannten Personengruppe,–ein Nachweis über eine mindestens sechsmonatige Tätigkeit als Sicherheitsbeauftragter oder über eine zwölfmonatige Tätigkeit als stellvertretender Sicherheitsbeauftragter gemäß Kapitel 11.2.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998. Die Tätigkeit darf nicht länger als 24 Monate vor Antragstellung auf Erteilung eines Ausbilderzertifikats zurückliegen und–Nachweise über die fristgerecht absolvierten Fortbildungen. ein Nachweis über die Schulung in der oben genannten Personengruppe, ein Nachweis über eine mindestens sechsmonatige Tätigkeit als Sicherheitsbeauftragter oder über eine zwölfmonatige Tätigkeit als stellvertretender Sicherheitsbeauftragter gemäß Kapitel 11.2.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998. Die Tätigkeit darf nicht länger als 24 Monate vor Antragstellung auf Erteilung eines Ausbilderzertifikats zurückliegen und Nachweise über die fristgerecht absolvierten Fortbildungen.
+– Herz-/Kreislauferkrankungen: Herz-Rhythmus-Störungen von Krankheitswert, sonstige leistungseinschränkende Herzkrankheiten,
 
-1.3.10 Für Ausbilder zur Schulung der Personengruppe nach Nummer 11.2.6 des Anhangs der Durchführungsverordnung (EU) 2015/1998 sind als Nachweis über die erforderlichen Kenntnisse des Arbeitsumfeldes in dem relevanten Bereich der Luftsicherheit folgende Dokumente vorzulegen:–ein Schulungsnachweis für eine der Personengruppen nach den Nummern 11.2.3 bis 11.2.6 des Anhangs der Durchführungsverordnung (EU) 2015/1998 und–Nachweise über die fristgerecht absolvierten Fortbildungen. ein Schulungsnachweis für eine der Personengruppen nach den Nummern 11.2.3 bis 11.2.6 des Anhangs der Durchführungsverordnung (EU) 2015/1998 und Nachweise über die fristgerecht absolvierten Fortbildungen.
+– Atemwegserkrankungen: belastungseinschränkende Atemwegserkrankungen,
 
-1.3.11 Für Ausbilder zur Schulung der Personengruppe nach Nummer 11.2.7 des Anhangs der Durchführungsverordnung (EU) 2015/1998 sind als Nachweis über die erforderlichen Kenntnisse des Arbeitsumfeldes in dem relevanten Bereich der Luftsicherheit folgende Dokumente vorzulegen:–ein Schulungsnachweis für eine Personengruppe nach Nummer 11.2 des Anhangs der Durchführungsverordnung (EU) 2015/1998 und–Nachweise über die fristgerecht absolvierten Fortbildungen. ein Schulungsnachweis für eine Personengruppe nach Nummer 11.2 des Anhangs der Durchführungsverordnung (EU) 2015/1998 und Nachweise über die fristgerecht absolvierten Fortbildungen.
+– Magen-/Darm-Erkrankungen: leistungseinschränkende chronische Erkrankungen des Magen-Darm-Traktes, chronisch aktive Krankheiten der Leber,
 
-1.3.12 Für Ausbilder zur Schulung von Sprengstoffspürhunde-Teams nach Nummer 12.9.3 des Anhangs der Durchführungsverordnung (EU) 2015/1998 gelten die folgenden Anforderungen:–ein Nachweis über mindestens eine komplett absolvierte Ausbildung mit mindestens einem Sprengstoffspürhund, einschließlich der Sprengstoffkonditionierung,–ein Befähigungsschein zum Umgang und Verkehr mit explosionsgefährlichen Stoffen gemäß § 20 des Sprengstoffgesetzes,–ein Nachweis über die Tätigkeit als Sprengstoffspürhundeführer, die nicht länger als 24 Monate zurückliegt und mindestens 24 Monate ausgeübt wurde und–Nachweise über die fristgerecht absolvierten Fortbildungen. ein Nachweis über mindestens eine komplett absolvierte Ausbildung mit mindestens einem Sprengstoffspürhund, einschließlich der Sprengstoffkonditionierung, ein Befähigungsschein zum Umgang und Verkehr mit explosionsgefährlichen Stoffen gemäß § 20 des Sprengstoffgesetzes, ein Nachweis über die Tätigkeit als Sprengstoffspürhundeführer, die nicht länger als 24 Monate zurückliegt und mindestens 24 Monate ausgeübt wurde und Nachweise über die fristgerecht absolvierten Fortbildungen.
+– Stoffwechselerkrankungen: Diabetes mellitus (Typ I; Typ II soweit unzureichend eingestellt), sonstige leistungseinschränkende endokrine Störungen,
 
-1.3.13 Künftige Ausbilder müssen bei der Beantragung eines Ausbilderzertifikats nachweisen, dass sie für die jeweilige Personengruppe, für die sie zertifiziert werden wollen, Schulungen über die in der nachfolgenden Tabelle genannten Inhalte und entsprechenden Zeitumfängen, erfolgreich absolviert haben:InhaltPersonengruppe11.2.3.111.2.3.211.2.3.311.2.3.411.2.3.511.2.3.611.2.3.711.2.3.811.2.3.911.2.3.1011.2.3.1111.2.411.2.511.2.611.2.712.9Aktuelle Entwicklungen im Bereich der Luftsicherheit und zum Thema Terrorismus (Lagebild Luftsicherheit für Wirtschaftsbeteiligte sowie andere Ergebnisse oder Ereignisse, die sich auf die Gefährdung der Luftsicherheit und ggf. auch spezifisch auf den jeweiligen Flughafen auswirken)3333333333333333Neuerungen im Bereich der Sicherheitsausrüstung im jeweiligen Arbeitsumfeld;3331------------335----3Möglichkeiten und Grenzen der verwendeten Sicherheitsausrüstung oder KontrollverfahrenRechtsvorschriften, Ziele und Struktur der Luftsicherheit im jeweiligen Arbeitsumfeld;121065544444435334Elemente und Faktoren zum Aufbau einer Sicherheitskultur am Arbeitsplatz einschl. Bedrohungen durch Innentäter und Radikalisierung33Einschlägige Kapitel des Anhangs zum NLSP sowie die zugehörigen Anlagen (ggf. Kenntnis der Konfiguration der Kontrollstellen, der Kontrollverfahren sowie der Zugangskontrolle, z. B. Ausweiswesen, angemessene Reaktion auf die Entdeckung verbotener Gegenstände und Sofortmaßnahmen, Verfahren für das Anhalten von Personen und der Umstände, unter denen Personen angehalten oder gemeldet werden sollten; Sofortmaßnahmen/Meldeverfahren)171511776667766152212Umsetzung von Dienstanweisungen32312----------223----2Soziale Kompetenz (Mitarbeitergespräche, Motivation von Mitarbeitern, Kommunikationstraining)6665555555565----65Personalführung (optimale Zusammensetzung von Teams, Schulung und Sachverhaltsbeurteilung, gezielte Anleitung von Mitarbeitern)----------------------10--------Qualitätskontrollmaßnahmen (Methoden der Durchführung zur Beurteilung der Arbeitsqualität, Umsetzung von Ergebnissen aus Qualitätskontrollmaßnahmen im jeweiligen Aufgabenbereich)4442222222287----4Aktuelle Schulungs-/Fortbildungsanforderungen1111111111111111Gesamt494437252521212122222645529935 Die in der obigen Tabelle genannten Zahlen sind Unterrichtseinheiten nach § 2 Absatz 8. Eine schriftliche Lernerfolgskontrolle im Umfang von mindestens einer Unterrichtseinheit erfolgt nach Abschluss der jeweiligen Schulung und ist kein Bestandteil der in der Tabelle genannten Zeitansätze. Alle Lerninhalte sind so zu vermitteln, dass die Teilnehmer in die Lage versetzt werden, Ausbildungsinhalte anderen zu vermitteln und vertiefende Fragen zu beantworten. Die zuständige Behörde kann konkrete Schulungsinhalte vorgeben. Die Ausbilderzertifizierung zu den Nummern 11.2.3.6 bis 11.2.3.10 wird ausschließlich mit den Kompetenzen zur Erlangung eines Flughafenausweises erteilt. Bei der Nummer 11.2.3.11 tritt an die Stelle des Flughafenausweises der Flugbesatzungsausweis.
+– Erkrankungen des Stütz- und Bewegungsapparates: chronisches Wirbelsäulensyndrom, leistungsmindernde chronische Erkrankungen des Stütz- und Bewegungsapparates, Bewegungseinschränkungen und Instabilität der großen Gelenke, wesentliche Beeinträchtigungen der Tast- und Greiffunktionen der Hände und
 
-2. Muster – Ausbilderzertifikat nach § 20 Absatz 6 Zuständige Luftsicherheitsbehörde Ausbilderzertifikat Herr/Frau , geboren am , wird gemäß Kapitel 11.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 vom 5. November 2015 zur Festlegung detaillierter Maßnahmen für die Durchführung der gemeinsamen Grundstandards für die Luftsicherheit in Verbindung mit den §§ 19 und 20 LuftSiSchulV als Ausbilder/-in zertifiziert. Die Zertifikatsnummer lautet: , , Die Zertifizierung gilt für die Schulung und Fortbildung folgender Personengruppen: Nr. , Nr. des Anhangs der Durchführungsverordnung (EU) 2015/1998. Freitextfeld (gegebenenfalls Nennung der erlaubten Teilschulungen): Die Zertifizierung gilt bis (fünf Jahre ab Ausstellungsdatum). Bestimmte Unterlagen, die dem Ausbilder im Rahmen seiner Lehrtätigkeit überlassen werden, sind nach § 2 Absatz 2 Nummer 4 der Verschlusssachenanweisung (VSA) als VS-NUR FÜR DEN DIENSTGEBRAUCH gekennzeichnet. Die Unterlagen sind an einem geeigneten Ort vor dem Zugriff Dritter sorgfältig zu schützen.Ort, DatumUnterschrift LuftsicherheitsbehördeDienstsiegel
+– sonstige Erkrankungen: zum Beispiel maligne Erkrankungen, übertragbare (infektiöse und parasitäre) Krankheiten oder leistungseinschränkendes Über- oder Untergewicht.
 
-3. Fortbildungsverpflichtung der Ausbilder nach § 22 Ausbilder müssen ab dem Zeitpunkt ihrer Zertifizierung jährlich mindestens eine Fortbildung in Präsenz oder in Form eines Web-Seminars zu den aktuellen sicherheitsbezogenen Entwicklungen im Bereich Luftsicherheit absolvieren. Ziffer 1.1 Satz 1 bis Satz 3 dieser Anlage gelten entsprechend. Hierfür gelten grundsätzlich folgende Zeitvorgaben: PersonengruppeBasisfortbildung (Unterrichtseinheiten)Spezifische Fortbildung (Unterrichtseinheiten)Röntgenbildauswertung (Unterrichtseinheiten) – sofern zutreffend11.2.3.152211.2.3.2211.2.3.3211.2.3.4211.2.3.5211.2.3.6111.2.3.7111.2.3.8111.2.3.9111.2.3.10111.2.3.11111.2.4211.2.5211.2.6111.2.7112.92 Im Falle, dass ein Ausbilder über Zertifizierungen für mehrere Personengruppen verfügt, kann die zuständige Luftsicherheitsbehörde auf Antrag des Ausbilders oder Schulungsverpflichteten niedrigere Zeitvorgaben festlegen. Die zuständige Luftsicherheitsbehörde kann selbst Fortbildungsinhalte vorgeben oder vom Ausbilder oder Schulungsverpflichteten beantragte Fortbildungsinhalte genehmigen. Soweit die Luftsicherheitsbehörde Schulungsmaßnahmen durchführt, können diese als Fortbildung anerkannt werden.
+Im Falle, dass Personen nur Teilaufgaben der in den Nummern 11.2.3.1 und 11.2.3.2 des Anhangs der Durchführungsverordnung (EU) 2015/1998 genannten Tätigkeiten ausüben sollen, kann die zuständige Luftsicherheitsbehörde im Einzelfall Abweichungen von den Ausschlusskriterien genehmigen.
 
-4. Rezertifizierung von Ausbildern für Sprengstoffspürhunde-Teams nach § 28 Voraussetzungen für die Rezertifizierung von Ausbildern für Sprengstoffspürhunde-Teams sind: –sie müssen Kompetenzen in Schulungstechniken im Rahmen von mindestens zwei bestandenen Qualitätskontrollen im Bereich Schulungstechniken pro Zertifizierungszeitraum als Ausbilder für Sprengstoffspürhundeteams vor Ort durch Mitarbeiter der zertifizierenden Behörde nachweisen,–sie müssen Kenntnisse des Arbeitsumfeldes vorweisen durch eine Tätigkeit als Ausbilder für Sprengstoffspürhundeteams im Geltungsbereich der Verordnung (EG) Nr. 300/2008. Die Schulungstätigkeiten des jeweiligen Standards umfassen mindestens 16 Unterrichtseinheiten jährlich,–sie müssen Kompetenzen der zu vermittelnden Elemente der Sicherheit nach Nummer 11.5.1 Buchstabe d des Anhangs der Durchführungsverordnung (EU) 2015/1998 nachweisen, durch einen gültigen Befähigungsschein nach § 20 des Sprengstoffgesetzes und durch zwei erfolgreich absolvierte Qualitätskontrollen als Ausbilder für Sprengstoffspürhundeteams vor Ort durch Mitarbeiter der zertifizierenden Behörde,–sie müssen bei Standard 1 zusätzlich eine gültige Schulungsbescheinigung nach Nummer 11.2.3.6 des Anhangs der Durchführungsverordnung (EU) 2015/1998, ohne Flughafenausweis, nachweisen und–sie müssen einen Nachweis über Erste Hilfe am Mensch und am Hund, der nicht älter als fünf Jahre zum Zeitpunkt der Antragstellung ist, nachweisen. sie müssen Kompetenzen in Schulungstechniken im Rahmen von mindestens zwei bestandenen Qualitätskontrollen im Bereich Schulungstechniken pro Zertifizierungszeitraum als Ausbilder für Sprengstoffspürhundeteams vor Ort durch Mitarbeiter der zertifizierenden Behörde nachweisen, sie müssen Kenntnisse des Arbeitsumfeldes vorweisen durch eine Tätigkeit als Ausbilder für Sprengstoffspürhundeteams im Geltungsbereich der Verordnung (EG) Nr. 300/2008. Die Schulungstätigkeiten des jeweiligen Standards umfassen mindestens 16 Unterrichtseinheiten jährlich, sie müssen Kompetenzen der zu vermittelnden Elemente der Sicherheit nach Nummer 11.5.1 Buchstabe d des Anhangs der Durchführungsverordnung (EU) 2015/1998 nachweisen, durch einen gültigen Befähigungsschein nach § 20 des Sprengstoffgesetzes und durch zwei erfolgreich absolvierte Qualitätskontrollen als Ausbilder für Sprengstoffspürhundeteams vor Ort durch Mitarbeiter der zertifizierenden Behörde, sie müssen bei Standard 1 zusätzlich eine gültige Schulungsbescheinigung nach Nummer 11.2.3.6 des Anhangs der Durchführungsverordnung (EU) 2015/1998, ohne Flughafenausweis, nachweisen und sie müssen einen Nachweis über Erste Hilfe am Mensch und am Hund, der nicht älter als fünf Jahre zum Zeitpunkt der Antragstellung ist, nachweisen. Als Voraussetzung für die Rezertifizierung sind insgesamt mindestens zwei erfolgreich absolvierte Qualitätskontrollen im Zertifizierungszeitraum nachzuweisen. Hierbei ist eine Unterscheidung der Standards nicht erforderlich. Wurden im Zertifizierungszeitraum keine Qualitätskontrollen durchgeführt, kann durch die zertifizierende Behörde eine Lehrprobe angeordnet werden.
+Sollte sich zukünftiges Luftsicherheitskontrollpersonal nach den Nummern 11.2.3.3 bis Nummer 11.2.3.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 im Rahmen der ärztlichen Untersuchung nach Ziffer 3 nach Ermessen des Arztes oder der Ärztin als ungeeignet erweisen, darf die betreffende Person die angestrebte Tätigkeit nicht ausüben.
 
-### Anlage 4 — (zu den §§ 25 und 27)
+5. Wiederholung der ärztlichen Untersuchung von Luftsicherheitskontrollpersonal
 
-1. Schulungsinhalte der Erstschulungen
+Das Luftsicherheitskontrollpersonal nach den Nummern 11.2.3.1 bis 11.2.3.4 des Anhangs der Durchführungsverordnung (EU) 2015/1998 muss über die gesamte Dauer seiner Tätigkeit über die vor der Einstellung nachgewiesenen mentalen und physischen Fähigkeiten verfügen, um die betreffenden Aufgaben wahrnehmen zu können. Die ärztliche Untersuchung ist deshalb grundsätzlich alle drei Jahre zu wiederholen. Der untersuchende Arzt ist berechtigt, sofern aus ärztlicher Sicht notwendig im Einzelfall eine verkürzte Nachuntersuchungsfrist festzulegen.
 
-1.1 SprengstoffspürhundeThemaLehrinhalte für die Sprengstoffspürhunde nach Nummer 12.9.2.2 (Standard 1) und 12.9.2.3 (Standard 2) des Anhangs der Durchführungsverordnung (EU) 2015/1998UE121 + 2Allgemeine Schulung–Leinengewöhnung (z. B. Geschirre, Kopfhalfter)–Treppen (z. B. Gittertreppen, offene Treppen)–diverse Bodenuntergründe (z. B. glatt, feucht, uneben, wackelig)–Geräusche–Fahrzeuge (z. B. Fahrräder, Schubkarren, Handhubwagen, Gabelstapler, LKW, Luftfahrzeuge)–Menschen (z. B. Kinder, ältere Menschen, Tierarzt)–Gerüche–Stadtleben (z. B. Fußgängerzone)181818–zukünftige Arbeitsumgebung nach jeweiligem Standard (z. B.: Frachthallen, Fluggastbrücken, Luftfahrzeuge)–Handgepäck, Servierwagen (Standard 1)–Fracht, Post (Standard 2)224GehorsamKommandos mindestens (oder jeweils gleichbedeutend): –„Aus!“ (Gegenstand aus dem Fang abgeben.)–„Sitz!“ und/oder „Platz!“ (Bestimmte Position einnehmen.)–„Hier!“ (Zum Hundeführer kommen und auch verbleiben.)–„Nein!“ (Unterlassen des gerade gezeigten Verhaltens.)–„Such!“ (Einsetzen in die Absuche.)101010Spezielle Schulung–Stoffkonditionierung verschiedener (geforderter) Sprengstoffe mit unterschiedlichen Mengen gemäß Anlage D des Anhangs des Durchführungsbeschlusses C(2015)8005, Konzentrationen, Oberflächen, Temperaturen, maskiert und unmaskiert, Verleitungen, verschiedenen Höhen und Tiefen mit unterschiedlichem Schwierigkeitsgrad.666666Für Gewichte und Sprengstofftypen gelten Nummer 12.9 Nummer 1 Buchstabe b sowie Anlage 12-D des Anhangs des Durchführungsbeschlusses C(2015)8005 –verschiedene Anzeigemöglichkeiten (Sitz, Platz, Steh, Einfrieren oder Fixieren)–Festigen des Erlernten–Schulung in Bereichen, die dem zukünftigen jeweiligem Arbeitsumfeld Rechnung trägt sowie unabhängig vom Einsatzbereich.242448 Leinengewöhnung (z. B. Geschirre, Kopfhalfter) Treppen (z. B. Gittertreppen, offene Treppen) diverse Bodenuntergründe (z. B. glatt, feucht, uneben, wackelig) Geräusche Fahrzeuge (z. B. Fahrräder, Schubkarren, Handhubwagen, Gabelstapler, LKW, Luftfahrzeuge) Menschen (z. B. Kinder, ältere Menschen, Tierarzt) Gerüche Stadtleben (z. B. Fußgängerzone) zukünftige Arbeitsumgebung nach jeweiligem Standard (z. B.: Frachthallen, Fluggastbrücken, Luftfahrzeuge) Handgepäck, Servierwagen (Standard 1) Fracht, Post (Standard 2) „Aus!“ (Gegenstand aus dem Fang abgeben.) „Sitz!“ und/oder „Platz!“ (Bestimmte Position einnehmen.) „Hier!“ (Zum Hundeführer kommen und auch verbleiben.) „Nein!“ (Unterlassen des gerade gezeigten Verhaltens.) „Such!“ (Einsetzen in die Absuche.) Stoffkonditionierung verschiedener (geforderter) Sprengstoffe mit unterschiedlichen Mengen gemäß Anlage D des Anhangs des Durchführungsbeschlusses C(2015)8005, Konzentrationen, Oberflächen, Temperaturen, maskiert und unmaskiert, Verleitungen, verschiedenen Höhen und Tiefen mit unterschiedlichem Schwierigkeitsgrad. verschiedene Anzeigemöglichkeiten (Sitz, Platz, Steh, Einfrieren oder Fixieren) Festigen des Erlernten Schulung in Bereichen, die dem zukünftigen jeweiligem Arbeitsumfeld Rechnung trägt sowie unabhängig vom Einsatzbereich.
+### Anlage 2 — (zu den §§ 7 und 8) Schulungsinhalte und Schulungsnachweis
 
-1.2 HundeführerThemaLehrinhalte für die Sprengstoffspürhundeführer der Nummern 12.9.2.2 (Standard 1) und 12.9.2.3 (Standard 2) des Anhangs der Durchführungsverordnung (EU) 2015/1998UE121 + 2Hund allgemein „Kynologie“ (Ethologie, Anatomie, Haltung, Ausbildung)–vom Wolf zum Haushund–vom Welpen zum Senior–vom Haltungshund zum Arbeits-/Diensthund bis zum Hund im Ruhestand–Hunderassen (Unterschiede)–Anatomie/Physiologie/Riechorgan–Ernährung/Fütterung/Ausscheidungsverhalten–Allergien, Hundekrankheiten–Besuch beim Tierarzt–erforderliche Impfungen, Impfpass, Heimtierausweis–Haltung im Haus/Zwinger/am Arbeitsplatz/beim Transport–Ausdrucksverhalten, Mimik, Gestik, Beschwichtigungssignale–Reize und „Triebe“ (Motivationen), Impulse, Meideverhalten–Dominanzverhalten/„Rangordnung“–klassische/operante (instrumentelle) Konditionierungsarten–Spielen–Hilfsmittel (z. B. Clicker, Ball, Beißwurst, Kong, Leckerli, Target-Stick)–Leinenführung (z. B. Geschirre, Kopfhalfter)–Lernverhalten/Erziehung–Freies Formen–positive und negative Verstärker–Grundkommandos (siehe Erstschulung Sprengstoffspürhunde, Gehorsam)171717Lehrgang „Erste Hilfe beim Hund“ –Schulungen von einer anerkannten Hilfsorganisation (z. B. DRK, ASB, MHD, JUH) oder einem Tierarzt555Spürhund speziell–Odorologie–Verleitungen–Such- und Anzeigeverhalten von Hunden überwachen und bewerten, auffälliges Verhalten erkennen sowie darauf angemessen reagieren–Kondition, Erschöpfungsanzeichen–Motivationsmöglichkeiten (z. B. akustisches Lob, Berührung, Futter, Spiel)–Erkennen des Hundeverhaltens–Bestätigungsarten–Einleitung von Maßnahmen nach dem am Einsatzort gültigen Alarmplan666RechtsgrundlagenNicht abschließende Aufzählung: –Grundgesetz–Tierschutzgesetz–Tierschutz-Hundeverordnung–Landeshundegesetze (Gesetz über das Halten von Hunden)–Straßenverkehrs-Ordnung(§§ 23, 28 Absatz 1)–Luftsicherheitsgesetz–Durchführungsverordnung (EU) 2015/1998–Durchführungsbeschluss C(2015)8005–Versicherungs- und Haftungsrecht444–Im Übrigen auch: LBA-Handlungsvorgabe „Vorbereitung der durch Sprengstoffspürhunde-Teams abzusuchenden Fracht sowie Anforderungen an die Durchführung der Absuche“ (Standard 2)11Sprengstoff–Rechtsvorschriften (z. B. SprengG, SprengV, SprengLR, GGBefG, ADR)–Sprengstoffe, Zündmittel, Sprengzubehör–USBV, KSBV–Umgang mit Sprengstoffen–(Ab-)Dampfdruck333Alternativ: Befähigungsschein nach § 20 SprengG –Kontaminationen durch Sprengstoffe und deren Vermeidung nach Nummer 12.9 Nummer 3 Buchstabe b des Anhangs des Durchführungsbeschlusses (C)2015/8005 sowie Nummer 12.9.3.6 des Anhangs der Durchführungsverordnung (EU) 2015/1998111Kontrollverfahren zur Sprengstoffdetektion–andere Kontrollmethoden: ETD, X-Ray, REST, PHS, EDS, VCK, SED–Luft(fracht)sicherheitsprogramme222–interne Betriebsverfahren in den spezifischen Bereichen des jeweiligen Standards: zum Beispiel Vorgaben der Beteiligten der sicheren Lieferkette, Luftfahrzeugsicherheitsdurchsuchungen.112Verstecke/Anlegen von Suchen in Bereichen des jeweiligen StandardsJeweils an den Standard sowie an den spezifischen Kontrollbereich angepasst: –Kontaminationen nach Nummer 12.9 Nummer 3 Buchstabe b des Anhangs des Durchführungsbeschlusses C(2015)8005,–Versteckmöglichkeiten,–Maskierungen,–verborgene oder maskierte Stoffe,–Praxis in der vorgesehenen Arbeitsumgebung,–Vermeidung von Kontaminierung,–Schulungshilfen,–Dokumentation.6610 vom Wolf zum Haushund vom Welpen zum Senior vom Haltungshund zum Arbeits-/Diensthund bis zum Hund im Ruhestand Hunderassen (Unterschiede) Anatomie/Physiologie/Riechorgan Ernährung/Fütterung/Ausscheidungsverhalten Allergien, Hundekrankheiten Besuch beim Tierarzt erforderliche Impfungen, Impfpass, Heimtierausweis Haltung im Haus/Zwinger/am Arbeitsplatz/beim Transport Ausdrucksverhalten, Mimik, Gestik, Beschwichtigungssignale Reize und „Triebe“ (Motivationen), Impulse, Meideverhalten Dominanzverhalten/„Rangordnung“ klassische/operante (instrumentelle) Konditionierungsarten Spielen Hilfsmittel (z. B. Clicker, Ball, Beißwurst, Kong, Leckerli, Target-Stick) Leinenführung (z. B. Geschirre, Kopfhalfter) Lernverhalten/Erziehung Freies Formen positive und negative Verstärker Grundkommandos (siehe Erstschulung Sprengstoffspürhunde, Gehorsam) Schulungen von einer anerkannten Hilfsorganisation (z. B. DRK, ASB, MHD, JUH) oder einem Tierarzt Odorologie Verleitungen Such- und Anzeigeverhalten von Hunden überwachen und bewerten, auffälliges Verhalten erkennen sowie darauf angemessen reagieren Kondition, Erschöpfungsanzeichen Motivationsmöglichkeiten (z. B. akustisches Lob, Berührung, Futter, Spiel) Erkennen des Hundeverhaltens Bestätigungsarten Einleitung von Maßnahmen nach dem am Einsatzort gültigen Alarmplan Grundgesetz Tierschutzgesetz Tierschutz-Hundeverordnung Landeshundegesetze (Gesetz über das Halten von Hunden) Straßenverkehrs-Ordnung(§§ 23, 28 Absatz 1) Luftsicherheitsgesetz Durchführungsverordnung (EU) 2015/1998 Durchführungsbeschluss C(2015)8005 Versicherungs- und Haftungsrecht Im Übrigen auch: LBA-Handlungsvorgabe „Vorbereitung der durch Sprengstoffspürhunde-Teams abzusuchenden Fracht sowie Anforderungen an die Durchführung der Absuche“ (Standard 2) Rechtsvorschriften (z. B. SprengG, SprengV, SprengLR, GGBefG, ADR) Sprengstoffe, Zündmittel, Sprengzubehör USBV, KSBV Umgang mit Sprengstoffen (Ab-)Dampfdruck Kontaminationen durch Sprengstoffe und deren Vermeidung nach Nummer 12.9 Nummer 3 Buchstabe b des Anhangs des Durchführungsbeschlusses (C)2015/8005 sowie Nummer 12.9.3.6 des Anhangs der Durchführungsverordnung (EU) 2015/1998 andere Kontrollmethoden: ETD, X-Ray, REST, PHS, EDS, VCK, SED Luft(fracht)sicherheitsprogramme interne Betriebsverfahren in den spezifischen Bereichen des jeweiligen Standards: zum Beispiel Vorgaben der Beteiligten der sicheren Lieferkette, Luftfahrzeugsicherheitsdurchsuchungen. Kontaminationen nach Nummer 12.9 Nummer 3 Buchstabe b des Anhangs des Durchführungsbeschlusses C(2015)8005, Versteckmöglichkeiten, Maskierungen, verborgene oder maskierte Stoffe, Praxis in der vorgesehenen Arbeitsumgebung, Vermeidung von Kontaminierung, Schulungshilfen, Dokumentation.
-
-1.3 Sprengstoffspürhunde-TeamThemaLehrinhalte für die Sprengstoffspürhunde-Teams der Nummern 12.9.2.2 (Standard 1) und 12.9.2.3 (Standard 2) des Anhangs der Durchführungsverordnung (EU) 2015/1998UE121 + 2Teamgewöhnung–Kennenlernen–Beobachten–Vertrauen aufbauen–jeweilige Verhaltensweisen kennenlernen–Führigkeit–Teamarbeit404040Der eigene Hund–Such- und Anzeigeverhalten beim eigenen Hund überwachen und bewerten–auffälliges Verhalten erkennen sowie darauf angemessen reagieren–Erschöpfungs-/Stressanzeichen beim eigenen Hund erkennen sowie adäquate Reaktion darauf–Kontrollmethodik zur angemessenen Sicherstellung, dass Sprengstoffe entsprechend den Vorgaben nach Nummer 12.9 Nummer 4. i. V. m. Anlage 12-D des Anhangs des Durchführungsbeschlusses (C)2015/8005 vom Sprengstoffspürhund erkannt werden–Motivations/-Bestätigungsarten am eigenen Hund auswählen und anwenden (zum Beispiel Stimme, Berührung, Futter, Spiel)100100100Einsatz mit dem SprengstoffspürhundJeweils an den Standard und den spezifischen Kontrollbereich angepasst: –Eigensicherung,–Gefahrenanalyse,–Einsatzvorbereitung,–Einsatzmethodik,–Grob- und Feinsuche (geführt/ungeführt), Stöbern,–Stressfaktoren und -signale beim Hund,–Absuchstruktur/Kontrollmethodik zum Erkennen, welche Gegenstände oder Bereiche noch zu kontrollieren sind bzw. welche Bereiche bereits kontrolliert wurden (Nummer 12.9.8 des Anhangs des Durchführungsbeschlusses C(2015)8005,–Einsatzdokumentation,–Anlage 12-H nach Nummer 12.9.8 des Durchführungsbeschlusses C(2015)8005,–Lagebeurteilung (zum Beispiel Umgebung, Einsatz, Hund, Taktik, Erfolgsmessung, Reaktion),–Detektionsfähigkeit nach Nummer 12.9.6 des Durchführungsbeschlusses C(2015)8005,–Abzug des Sprengstoffspürhundes aus der Kontrolle,–Einleitung von Maßnahmen nach dem jeweils gültigen Alarmplan.545478 Kennenlernen Beobachten Vertrauen aufbauen jeweilige Verhaltensweisen kennenlernen Führigkeit Teamarbeit Such- und Anzeigeverhalten beim eigenen Hund überwachen und bewerten auffälliges Verhalten erkennen sowie darauf angemessen reagieren Erschöpfungs-/Stressanzeichen beim eigenen Hund erkennen sowie adäquate Reaktion darauf Kontrollmethodik zur angemessenen Sicherstellung, dass Sprengstoffe entsprechend den Vorgaben nach Nummer 12.9 Nummer 4. i. V. m. Anlage 12-D des Anhangs des Durchführungsbeschlusses (C)2015/8005 vom Sprengstoffspürhund erkannt werden Motivations/-Bestätigungsarten am eigenen Hund auswählen und anwenden (zum Beispiel Stimme, Berührung, Futter, Spiel) Eigensicherung, Gefahrenanalyse, Einsatzvorbereitung, Einsatzmethodik, Grob- und Feinsuche (geführt/ungeführt), Stöbern, Stressfaktoren und -signale beim Hund, Absuchstruktur/Kontrollmethodik zum Erkennen, welche Gegenstände oder Bereiche noch zu kontrollieren sind bzw. welche Bereiche bereits kontrolliert wurden (Nummer 12.9.8 des Anhangs des Durchführungsbeschlusses C(2015)8005, Einsatzdokumentation, Anlage 12-H nach Nummer 12.9.8 des Durchführungsbeschlusses C(2015)8005, Lagebeurteilung (zum Beispiel Umgebung, Einsatz, Hund, Taktik, Erfolgsmessung, Reaktion), Detektionsfähigkeit nach Nummer 12.9.6 des Durchführungsbeschlusses C(2015)8005, Abzug des Sprengstoffspürhundes aus der Kontrolle, Einleitung von Maßnahmen nach dem jeweils gültigen Alarmplan.
-
-2. Schulungsinhalte der Wiederholungsschulungen Die oben genannten Lehrinhalte der Erstschulung sind im Rahmen von Wiederholungsschulungen erneut zu vermitteln. Die Inhalte der Wiederholungsschulungen sind auf Grundlage der aktuellen Sicherheitsentwicklungen und nach dem jeweiligen Bedarf des Sprengstoffspürhundes, dem Hundeführer und des Sprengstoffspürhunde-Teams auszuwählen und zu schulen.
-
-### Anlage 5 — (zu den §§ 10 bis 18)
-
-1. Einzelheiten zum Prüfungsverfahren nach § 11 Absatz 2
-
-1.1 Theoretische Prüfung Die in der theoretischen Prüfung gestellten Fragen bestehen aus einem allgemeinen Teil und einem spezifischen Teil (Prüfungskomponenten), der Fragen zu den der jeweiligen Personengruppe zugewiesenen Aufgaben enthält. Der allgemeine Teil umfasst zehn Fragen (Basisfragen), während die Anzahl der Fragen im spezifischen Teil variabel ist (siehe unten Ziffern 1.1.1 bis 1.1.4). Die Antworten für den allgemeinen und den spezifischen Teil werden getrennt voneinander bewertet. Die Fragen sind entweder schriftlich oder in einem elektronischen System zu beantworten. Die Fragen sind mindestens zu 50 Prozent aus dem vom Bundesministerium des Innern und für Heimat und dem Bundesministerium für Digitales und Verkehr erstellten Fragenkatalog auszuwählen, der der Luftsicherheitsbehörde und dem Prüfungsausschuss vorliegt. Der Prüfungsausschuss ist nicht an die vorgegebene Formulierung der Fragen gebunden. Bis zu 50 Prozent der Fragen können somit auf fach- und ortsspezifische Gegebenheiten ausgerichtet werden und müssen nicht dem Fragenkatalog entnommen werden. Gesamtpunktzahl, Mindestpunktzahl, maximal erreichbare Punktzahl je Frage und die zur Beantwortung der Fragen zur Verfügung stehende Zeit sind dem Prüfungsteilnehmer spätestens mit Beginn der Prüfung schriftlich bekannt zu geben. Für die Berechnung der Gesamtprüfungszeit wird eine Bearbeitungszeit von vier Minuten pro Frage zugrunde gelegt.
-
-1.1.1 Luftsicherheitskontrollpersonal nach Nummer 11.2.3.1 des Anhangs der Durchführungsverordnung (EU) 2015/1998 Der theoretische Teil der Prüfung besteht aus 30 Fragen, davon 10 Basisfragen, und dauert 120 Minuten.
-
-1.1.2 Luftsicherheitskontrollpersonal nach Nummer 11.2.3.2 des Anhangs der Durchführungsverordnung (EU) 2015/1998 Der theoretische Teil der Prüfung besteht aus 30 Fragen, davon 10 Basisfragen, und dauert 120 Minuten.
-
-1.1.3 Luftsicherheitskontrollpersonal nach Nummer 11.2.3.3 des Anhangs der Durchführungsverordnung (EU) 2015/1998 Der theoretische Teil der Prüfung besteht aus 25 Fragen, davon 10 Basisfragen, und dauert 100 Minuten.
-
-1.1.4 Luftsicherheitskontrollpersonal nach Nummer 11.2.3.4 des Anhangs der Durchführungsverordnung (EU) 2015/1998 Der theoretische Teil der Prüfung besteht aus 20 Fragen, davon 10 Basisfragen, und dauert 80 Minuten.
-
-1.1.5 Luftsicherheitskontrollpersonal, das für mehrere Tätigkeiten nach den Nummern 11.2.3.1 bis 11.2.3.4 des Anhangs der Durchführungsverordnung (EU) 2015/1998 zertifiziert werden soll Die Anzahl der in den Nummern 1.1.1 bis 1.1.4 festgelegten Fragen gilt für den Fall, dass das Luftsicherheitskontrollpersonal nur für eine Tätigkeit zertifiziert werden soll. Sofern das Luftsicherheitskontrollpersonal zusätzlich auch für weitere Tätigkeiten zertifiziert werden soll, beschränken sich die weiteren Prüfungsfragen auf den jeweiligen spezifischen Teil des Fragenkatalogs. Die Fragen sind für die einzelnen Personengruppen getrennt voneinander zu bewerten.
-
-1.2 Praktische Prüfung Sofern die Tätigkeit des Luftsicherheitskontrollpersonals die Bedienung von Röntgengeräten oder Sprengstoffdetektoren umfasst, sind im praktischen Prüfungsteil Röntgenbilder auszuwerten. Dieser Teil der praktischen Prüfung dauert pro Bild eine Minute. Die in den jeweiligen Röntgenbildern markierten Gegenstände müssen richtig erkannt werden.
-
-1.2.1 Für Luftsicherheitskontrollpersonal nach Nummer 11.2.3.1 des Anhangs der Durchführungsverordnung (EU) 2015/1998 dauert die praktische Prüfung höchstens 90 Minuten und beinhaltet:–Auswertung von 30 Röntgenbildern (30 Minuten),–Prüfung von Kontrollabläufen in der Personenkontrolle, einschließlich des Verhaltens im Umgang mit zu kontrollierenden und der Konfliktbewältigung anhand konkreter Situationen (höchstens 30 Minuten), und–Prüfung von Kontrollabläufen in der Handgepäckkontrolle, bei der Kontrolle von mitgeführten Gegenständen sowie aufgegebenem Gepäck (höchstens 30 Minuten). Auswertung von 30 Röntgenbildern (30 Minuten), Prüfung von Kontrollabläufen in der Personenkontrolle, einschließlich des Verhaltens im Umgang mit zu kontrollierenden und der Konfliktbewältigung anhand konkreter Situationen (höchstens 30 Minuten), und Prüfung von Kontrollabläufen in der Handgepäckkontrolle, bei der Kontrolle von mitgeführten Gegenständen sowie aufgegebenem Gepäck (höchstens 30 Minuten).
-
-1.2.2 Für Luftsicherheitskontrollpersonal nach Nummer 11.2.3.2 des Anhangs der Durchführungsverordnung (EU) 2015/1998 dauert die praktische Prüfung höchstens 60 Minuten und beinhaltet:–Auswertung von 30 Röntgenbildern (30 Minuten),–Prüfung von Kontrollabläufen in der Fracht- und Postkontrolle (höchstens 30 Minuten). Auswertung von 30 Röntgenbildern (30 Minuten), Prüfung von Kontrollabläufen in der Fracht- und Postkontrolle (höchstens 30 Minuten).
-
-1.2.3 Für Luftsicherheitskontrollpersonal nach Nummer 11.2.3.3 des Anhangs der Durchführungsverordnung (EU) 2015/1998 dauert die praktische Prüfung höchstens 60 Minuten und beinhaltet:–Auswertung von 30 Röntgenbildern (30 Minuten),–Prüfung von Kontrollabläufen bei der Kontrolle von Post oder Material von Luftfahrtunternehmen, Bordvorräten und Flughafenlieferungen (höchstens 30 Minuten). Auswertung von 30 Röntgenbildern (30 Minuten), Prüfung von Kontrollabläufen bei der Kontrolle von Post oder Material von Luftfahrtunternehmen, Bordvorräten und Flughafenlieferungen (höchstens 30 Minuten).
-
-1.2.4 Für Luftsicherheitskontrollpersonal nach Nummer 11.2.3.4 des Anhangs der Durchführungsverordnung (EU) 2015/1998 dauert die praktische Prüfung höchstens 30 Minuten und beinhaltet:–Prüfung von Kontrollabläufen bei der Fahrzeugkontrolle. Prüfung von Kontrollabläufen bei der Fahrzeugkontrolle.
-
-1.2.5 Luftsicherheitskontrollpersonal, das in einer Prüfung für mehrere Tätigkeiten nach den Nummern 11.2.3.1 und 11.2.3.3 des Anhangs der Durchführungsverordnung (EU) 2015/1998 zertifiziert werden soll Luftsicherheitskontrollpersonal, das zeitgleich für Tätigkeiten nach den Nummern 11.2.3.1 und 11.2.3.3 des Anhangs der Durchführungsverordnung (EU) 2015/1998 zertifiziert werden soll, muss den praktischen Prüfungsteil „Auswertung von dreißig Röntgenbildern“ nur einmal absolvieren.
-
-1.2.6 Einzelheiten zur Auswertung praktischer Prüfungsteile Einzelheiten zur Auswertung von Röntgenbildern sowie zu den Kontrollabläufen werden vom Prüfungsausschuss anhand der näheren Vorgaben des Bundesministeriums des Innern und für Heimat sowie des Bundesministeriums für Digitales und Verkehr festgelegt und als Verschlusssachen eingestuft.
-
-2. Einzelheiten zur Wiederholung von Prüfungsteilen nach § 11 Absatz 2, Satz 2 in Verbindung mit § 14 Zu wiederholen sind nur nicht bestandene Komponenten nach § 11 Absatz 2 Satz 2.
-
-3. Einzelheiten zur Rezertifizierung nach § 18 Absatz 3 Sofern die Tätigkeit des Luftsicherheitskontrollpersonals die Bedienung von Röntgengeräten oder Sprengstoffdetektoren umfasst, ist ein standardisierter Bildauswertungstest zu absolvieren. Der standardisierte Bildauswertungstest umfasst fünfzehn Röntgenbilder. Die Auswertung jedes einzelnen Röntgenbildes hat innerhalb von 1 Minute zu erfolgen. Die in den jeweiligen Röntgenbildern markierten Gegenstände müssen richtig bewertet werden. Von den markierten Gegenständen müssen mindestens 60 Prozent richtig bewertet werden. Abgesehen davon müssen alle verbotenen Gegenstände nach § 11 des Luftsicherheitsgesetzes richtig bewertet werden.
-
-4. Muster des Zertifikats für die Zertifizierung nach § 16 und für die Rezertifizierung nach § 18 Absatz Name der zuständigen Luftsicherheitsbehörde Zertifikat nach Nummer 11.3.1 Buchstabe a) oder Buchstabe b) oder Buchstabe c) des Anhangs der Durchführungsverordnung (EU) 2015/1998 Herr/Frau , geboren am , hat am (konkreten Tag der Zertifizierung oder Rezertifizierung einsetzen) nachgewiesen, dass er oder sie (weiterhin) über die notwendige Qualifikation verfügt, die ihm oder ihr zugewiesenen Aufgaben als Luftsicherheitskontrollpersonal nach der jeweils zutreffenden Nummer 11.2.3.1 bis 11.2.3.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 in angemessener Weise durchzuführen. In den Fällen, in denen Personen Röntgengeräte oder Sprengstoffdetektoren bedienen, ist das Zertifikat drei Jahre gültig. In allen anderen Fällen ist das Zertifikat fünf Jahre gültig.Ort, DatumUnterschrift LuftsicherheitsbehördeDienstsiegel
-
-### Anlage 6 — (zu den §§ 29 bis 32)
+(Fundstelle: BGBl. 2023 I Nr. 193, S. 19 - 23)
 
 1. Allgemeines
 
-1.1 Fortbildungsintervalle Die Fortbildung von Luftsicherheitskontroll- und Aufsichtspersonal findet jährlich statt und knüpft grundsätzlich an das jeweilige Kalenderjahr an. Die zuständige Luftsicherheitsbehörde kann von der Anknüpfung an das Kalenderjahr abweichen. In diesem Fall beginnt das individuelle jährliche Fortbildungsintervall bei Luftsicherheitskontrollpersonal mit dem Zeitpunkt der Zertifizierung oder Rezertifizierung (maßgeblich ist das Ausstellungsdatum des Zertifikats). Bei Aufsichtspersonal und Sicherheitsbeauftragten beginnt das Intervall mit dem Datum des Schulungsnachweises. Die Fortbildung von Sicherheitspersonal und anderem Personal findet in Form einer erneuten Schulung innerhalb von fünf Jahren nach der letzten Schulung statt.
+Die Schulungsinhalte für die in § 7 genannten Tätigkeiten im Bereich Luftsicherheit sind den Nummern 11.2.3.1 bis 11.2.7 des Anhangs der Durchführungsverordnung (EU) 2015/1998 zu entnehmen.
+
+2. Übersicht über die Schulungsinhalte für die einzelnen Tätigkeiten nach den Nummern 11.2.3.1 bis 11.2.7 des Anhangs der Durchführungsverordnung (EU) 2015/1998
+
+| Schulungsinhalte | tätigkeitsspezifische Schulung der Personengruppen gemäß § 2 Absatz 1 bis 3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Luftsicherheitskontrollpersonal nach Nummer 11.2.3.1 | Luftsicherheitskontrollpersonal nach Nummer 11.2.3.2 | Luftsicherheitskontrollpersonal nach Nummer 11.2.3.3 | Luftsicherheitskontrollpersonal nach Nummer 11.2.3.4 | Luftsicherheitskontrollpersonal nach Nummer 11.2.3.5 | Sicherheitspersonal nach Nummer 11.2.3.6 | Sicherheitspersonal nach Nummer 11.2.3.7 | Sicherheitspersonal nach Nummer 11.2.3.8 | Sicherheitspersonal nach Nummer 11.2.3.9 | Sicherheitspersonal nach Nummer 11.2.3.10 | Sicherheitspersonal nach Nummer 11.2.3.11 | Aufsichtspersonal nach Nummer 11.2.4 | Sicherheitsbeauftragter nach Nummer 11.2.5 | Anderes Personal nach Nummer 11.2.6 | Anderes Personal nach Nummer 11.2.7 |
+| Sicherheitskultur/ Radikalisierung | Basisschulung nach Nummer 11.2.2 Buchstabe l | Buchstabe b | Buchstabe b | Basisschulung nach Nummer 11.2.2 Buchstabe l | Basisschulung nach Nummer 11.2.2 Buchstabe l | Buchstabe a | Buchstabe a | Buchstabe b | Buchstabe b | Buchstabe b | Buchstabe b | Basisschulung nach Nummer 11.2.2 Buchstabe l | Basisschulung nach Nummer 11.2.2 Buchstabe l | Buchstabe b | Buchstabe b |
+| Terrorismus/aktuelle Bedrohungen | Basisschulung nach Nummer 11.2.2 Buchstabe a | Buchstabe a | Buchstabe a | Basisschulung nach Nummer 11.2.2 Buchstabe a | Basisschulung nach Nummer 11.2.2 Buchstabe a | Buchstabe g | Buchstabe f | Buchstabe a | Buchstabe a | Buchstabe a | Buchstabe a | Basisschulung nach Nummer 11.2.2 Buchstabe a | Basisschulung nach Nummer 11.2.2 Buchstabe a | Buchstabe a | Buchstabe a |
+| Allgemeine Rechtsvorschriften, Ziele und Struktur der Luftsicherheit | Basisschulung nach Nummer 11.2.2 Buchstabe b, c | Buchstabe c | Buchstabe c | Basisschulung nach Nummer 11.2.2 Buchstabe b, c | Basisschulung nach Nummer 11.2.2 Buchstabe b, c | Buchstabe h, i | Buchstabe g, h | Buchstabe c | Buchstabe c | Buchstabe c | Buchstabe c | Basisschulung nach Nummer 11.2.2 Buchstabe b, c | Basisschulung nach Nummer 11.2.2 Buchstabe b, c | Buchstabe c | Buchstabe c |
+| Tätigkeitsbezogene Rechtsvorschriften; Beförderungs- und Schutzanforderungen | Buchstabe l | Buchstabe b, i, p | Buchstabe b, m | Buchstabe a | Buchstabe a | Buchstabe a | Buchstabe a, b | Buchstabe b, f, g | Buchstabe b, i, j | Buchstabe b, i, j | Buchstabe b, d, e | Buchstabe a | Buchstabe a | Buchstabe b | Buchstabe b |
+| Kontrolltechnik, Kontrollstellen, Kontrollverfahren, Ausnahmen von Kontrollen | Buchstabe a, d, g, h, i, j, k, | Buchstabe f, j, k, l, m, n, o | Buchstabe h, i, j, k, l | Buchstabe a, e, f | Buchstabe a, d | Buchstabe b, f | Buchstabe a, b | Buchstabe f | Buchstabe c | Buchstabe c | Buchstabe h, i | Buchstabe h | Buchstabe d | Buchstabe c | Buchstabe c |
+| Verbotene Gegenstände, Meldeverfahren, Sofortmaßnahmen | Buchstabe b, c, e sowie Basisschulung nach Nummer 11.2.2 Buchstabe g, h, i | Buchstabe d, e, g, h | Buchstabe d, e, f, g | Buchstabe b, c, d sowie Basisschulung nach Nummer 11.2.2 Buchstabe g, h, i | Buchstabe e, f sowie Basisschulung nach Nummer 11.2.2 Buchstabe g, h, i | Buchstabe c, d, e | Buchstabe a, b | Buchstabe d, e | Buchstabe f, g, h | Buchstabe g, h | Buchstabe f, g, m, n | Buchstabe d, e sowie Basisschulung nach Nummer 11.2.2 Buchstabe g, h, i | Basisschulung nach Nummer 11.2.2 Buchstabe g, h, i |  |  |
+| Zugangskontrollen, Ausweissystem, Anhalten und Melden von Personen | Basisschulung nach Nummer 11.2.2 Buchstabe d, e, f |  |  | Basisschulung nach Nummer 11.2.2 Buchstabe d, e, f | Buchstabe b, c, d sowie Basisschulung nach Nummer 11.2.2 Buchstabe d, e, f | Buchstabe j, k, l | Buchstabe c, d, e, i, j | Buchstabe h, i, j, k, l | Buchstabe d, e, k, l, m, n | Buchstabe d, e, k, l m, n |  | Basisschulung nach Nummer 11.2.2 Buchstabe d, e, f | Basisschulung nach Nummer 11.2.2 Buchstabe d, e, f | Buchstabe d, e, f, g, h | Buchstabe d, e |
+| Soziale Kompetenzen, motivieren anderer Personen | Buchstabe f sowie Basisschulung nach Nummer 11.2.2 Buchstabe j, k |  |  | Basisschulung nach Nummer 11.2.2 Buchstabe j, k | Buchstabe g sowie Basisschulung nach Nummer 11.2.2 Buchstabe j, k |  |  |  |  |  |  | Buchstabe f, g sowie Basisschulung nach Nummer 11.2.2 Buchstabe j, k | Buchstabe c sowie Basisschulung nach Nummer 11.2.2 Buchstabe j, k |  |  |
+| Aufsichtsaufgaben und Qualitätskontrolle einschließlich Praxistraining |  |  |  |  |  |  |  |  |  |  |  | Buchstabe b, c, f | Buchstabe b |  |  |
+| Kapitel 10: Sicherheitsmaßnahmen während des Fluges |  |  |  |  |  |  |  |  |  |  | Buchstabe c, j, k, l, m, n | Buchstabe b, c, f |  |  |  |
+
+Die tätigkeitsspezifischen Schulungsinhalte sind entsprechend den zu schulenden Personengruppen modular aufgebaut. Das heißt, dass die Schulungsinhalte entsprechend den einzelnen Buchstaben tätigkeitsspezifisch zusammengestellt werden.
+
+Die Zusammenstellung der Schulungsinhalte für die jeweilige Personengruppe erfolgt auf Grundlage einer Tabelle, die den Schulungsverpflichteten und den zertifizierten Ausbildern durch die zuständige Luftsicherheitsbehörde zur Verfügung gestellt wird. Die Tabelle wird beim Luftfahrt-Bundesamt geführt. Personen, die an einer tätigkeitsspezifischen Schulung nach Nummer 11.2 des Anhangs der Durchführungsverordnung (EU) 2015/1998 erfolgreich teilgenommen haben, können durch eine weitere Schulung zusätzliche Kompetenzen erwerben. Bereits vermittelte Schulungsinhalte werden hierbei anerkannt. Die zusätzlichen Schulungsinhalte werden durch eine Filterfunktion in der Tabelle ermittelt und aufgeführt.
+
+3. Muster – Schulungsnachweis nach § 8 Absatz 1
+
+| Luftsicherheitsbehörde/Dienststelle | Wappen |
+| --- | --- |
+| Schulungsunternehmen/Ausbilder | Firmenlogo |
+
+Schulungsnachweis
+
+nach Nummer 11.2 der Durchführungsverordnung (EU) 2015/1998
+
+Herr/Frau (Vorname, Nachname), geboren am
+
+hat im Zeitraum vom bis oder hat am
+
+an der Schulung gemäß Nummer (alle Schulungen nennen) der Durchführungsverordnung (EU) 2015/1998 sowie den darauf beruhenden ergänzenden inhaltlichen und zeitlichen nationalen Vorgaben mit Erfolg teilgenommen.
+
+Es besteht bereits eine Vorausbildung gemäß Nummer (sofern vorhanden, alle Schulungen aufzählen) der Durchführungsverordnung (EU) 2015/1998.
+
+Ggf. Hinweis auf behördliche Genehmigung einer Teilschulung (§ 6 Absatz 17)
+
+Ort, Datum, Unterschrift Ausbilder, Zertifikatsnummer
+
+Hinweis: Der Schulungsnachweis kann auch in englischer Sprache ergänzt werden.
+
+### Anlage 3 — (zu den §§ 19 bis 23 und § 28) Ausbilder
+
+(Fundstelle: BGBl. 2023 I Nr. 193, S. 24 - 30)
+
+1. Anforderungen an die Zertifizierung von Ausbildern
+
+1.1 Erforderliche Schulungsinhalte und -umfang (§ 20 Absatz 2 und 3)
+
+Die Schulungen für künftige Ausbilder werden durch Ausbilder durchgeführt, die nach Nummer 11.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 zertifiziert sind. Nach § 4 Absatz 1 kann die Schulung in geeigneten Fällen auch durch qualifizierte Personen, die nicht Ausbilder sind, durchgeführt werden. Die zuständige Luftsicherheitsbehörde kann die Schulung von Ausbildern auch selbst durchführen.
+
+Bei der Schulung zu Ausbildern sollen auch didaktische Grundlagen, kreative Unterstützung des Lernprozesses, lernpsychologisches Fachwissen, Methodenkompetenz sowie Techniken in Präsentation und Moderation vermittelt werden (§ 20 Absatz 2).
+
+Die Mindestanzahl der für die Schulung über Kenntnisse des Arbeitsumfeldes in dem relevanten Bereich der Luftsicherheit und über die Kompetenz bezüglich der zu vermittelnden Elemente der Sicherheit nach Nummer 11.5.1. Satz 1 Buchstabe c und Buchstabe d des Anhangs der Durchführungsverordnung 2015/1998 zu absolvierenden Unterrichtseinheiten ergibt sich aus § 20 Absatz 3 Satz 1.
+
+1.2 Lehrprobe (§ 20 Absatz 1)
+
+1.2.1 Zertifizierung als Ausbilder
+
+Die zuständige Luftsicherheitsbehörde überzeugt sich bei der Zertifizierung zur Schulung einer der Personengruppen nach den Nummern 11.2.3.1 bis 11.2.3.5, 11.2.4 oder 11.2.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 von den einschlägigen Kompetenzen des Antragstellers durch eine Lehrprobe in Präsenz von mindestens 45 Minuten Dauer. Mit dieser Lehrprobe sollen Fachkenntnisse und Kompetenzen gemäß Nummer 11.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 im jeweils zu schulenden Bereich der Luftsicherheit unter Berücksichtigung der festgelegten Schulungsinhalte gemäß § 20 Absatz 3 nachgewiesen werden. Fähigkeiten in der Art und Weise der Vermittlung von Fachkenntnissen (Didaktik) sind in die Bewertung der Lehrprobe durch die Luftsicherheitsbehörde einzubeziehen.
+
+Darüber hinaus kann die Lehrprobe auch praktische Anteile umfassen, zum Beispiel Röntgenbilderkennung oder die Darstellung von Kontrollabläufen, soweit dies für die angestrebte Fachrichtung als Ausbilderin oder Ausbilder erforderlich ist.
+
+Mit der Anmeldung zur Lehrprobe ist ein Lehrkonzept zu einem Thema einzureichen, welches von der zuständigen Luftsicherheitsbehörde vorgegeben wird. Das Lehrkonzept wird vor den zuständigen Mitarbeitern der Luftsicherheitsbehörde für die Dauer von maximal 45 Minuten in einem Vortrag präsentiert. Die Präsentationsmaterialien sind frei wählbar.
+
+Bleiben nach Abschluss der Lehrprobe Zweifel an der Fähigkeit der antragstellenden Person, ist der Antrag auf Ausbilderzertifizierung abzulehnen. Es besteht die Möglichkeit, die Lehrprobe nach Ablauf von mindestens drei Monaten zu wiederholen. Eine weitere Wiederholung ist nur dann möglich, wenn eine Verbesserung in den Bereichen der Lehrprobe, die zur Ablehnung des Antrags auf Zertifizierung als Ausbilder geführt haben, nachgewiesen werden kann, zum Beispiel durch Vorlage von Schulungsbescheinigungen oder Bescheinigungen über Praktika.
+
+1.2.2 Zertifizierung als Ausbilder für Sprengstoffspürhunde-Teams
+
+Mit der Anmeldung zur Lehrprobe ist ein Lehrkonzept zu einem Thema einzureichen, welches von der zertifizierenden Stelle vorgegeben wird.
+
+Der Ausbilder für Sprengstoffspürhunde-Teams präsentiert das Thema seines Lehrkonzepts vor der zuständigen Luftsicherheitsbehörde in einem Vortrag von 25 bis 30 Minuten Länge, dem sich vertiefende Fragen anschließen.
+
+Die Lehrprobe umfasst mindestens zwei Unterrichtseinheiten und enthält die in § 25 festgelegten Schulungsinhalte.
+
+1.3 Einzelheiten zu § 20 Absatz 3
+
+Im Falle, dass Ausbilder zur Schulung mehrerer Personengruppen zertifiziert werden sollen, kann die zuständige Luftsicherheitsbehörde im Einzelfall festlegen, dass statt eines Nachweises über die Kenntnisse des Arbeitsumfeldes für jede einzelne Personengruppe, in Anerkennung bereits vorhandener Kompetenzen, ein entsprechend reduzierter Nachweis erforderlich ist.
+
+1.3.1 Für Ausbilder der Personengruppen nach den Nummern 11.2.3.1, 11.2.3.3 und 11.2.3.4 des Anhangs der Durchführungsverordnung (EU) 2015/1998 sind als Nachweis über die erforderlichen Kenntnisse des Arbeitsumfeldes in dem relevanten Bereich der Luftsicherheit folgende Dokumente vorzulegen:
+
+– eine gültige Zertifizierung für die jeweilige oben genannte Personengruppe,
+
+– ein Nachweis über eine mindestens sechsmonatige Tätigkeit im Aufgabenbereich einer Luftsicherheitskontrollperson und
+
+– Nachweise über die fristgerecht absolvierten Fortbildungen.
+
+Sofern die Zertifizierung für mehrere der oben in Nummer 1.3.1 genannten Personengruppen erfolgen soll, reduziert sich die Nachweispflicht über die Tätigkeit im Aufgabenbereich einer Luftsicherheitskontrollperson für die Nummer 11.2.3.3 des Anhangs der Durchführungsverordnung (EU) 2015/1998 auf mindestens zwei Monate und für die Tätigkeit im Aufgabenbereich einer Luftsicherheitskontrollperson nach Nummer 11.2.3.4 des Anhangs der Durchführungsverordnung (EU) 2015/1998 auf mindestens einen Monat.
+
+Soll die Zertifizierung nur für die Personengruppen nach den Nummern 11.2.3.3 und 11.2.3.4 des Anhangs der Durchführungsverordnung (EU) 2015/1998 erfolgen, reduziert sich die Nachweispflicht über die Tätigkeit im Aufgabenbereich einer Luftsicherheitskontrollperson nach Nummer 11.2.3.4 des Anhangs der Durchführungsverordnung (EU) 2015/1998 auf mindestens einen Monat.
+
+1.3.2 Für Ausbilder zur Schulung der Personengruppe nach Nummer 11.2.3.2 des Anhangs der Durchführungsverordnung (EU) 2015/1998 sind als Nachweis über die erforderlichen Kenntnisse des Arbeitsumfeldes in dem relevanten Bereich der Luftsicherheit folgende Dokumente vorzulegen:
+
+– Ein Nachweis über eine mindestens dreimonatige praktische Tätigkeit im Bereich Fracht- und Postkontrollen. Die Tätigkeit darf nicht länger als 24 Monate zurückliegen.
+
+1.3.3 Für Ausbilder zur Schulung der Personengruppe nach Nummer 11.2.3.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 sind als Nachweis über die erforderlichen Kenntnisse des Arbeitsumfeldes in dem relevanten Bereich der Luftsicherheit folgende Dokumente vorzulegen:
+
+– eine gültige Zertifizierung für diese Personengruppe,
+
+– ein Nachweis über zumindest eine anteilige Ausübung der Tätigkeit an mindestens 25 Tagen in einem Zeitraum von sechs Monaten. Die Tätigkeit darf nicht länger als 24 Monate vor Antragstellung auf Erteilung eines Ausbilderzertifikats zurückliegen und
+
+– Nachweise über die fristgerecht absolvierten Fortbildungen.
+
+1.3.4 Für Ausbilder zur Schulung der Personengruppe nach Nummer 11.2.3.6. des Anhangs der Durchführungsverordnung (EU) 2015/1998 sind als Nachweis über die erforderlichen Kenntnisse des Arbeitsumfeldes in dem relevanten Bereich der Luftsicherheit folgende Dokumente vorzulegen:
+
+– ein Nachweis über die Schulung in der oben genannten Personengruppe,
+
+– Nachweise über praktische Erfahrungen in der Durchführung von grundsätzlich 25 Luftfahrzeugsicherheitsdurchsuchungen. Hierbei sollten mindestens zwei unterschiedliche Luftfahrzeugmuster, von denen eines ein Höchstabfluggewicht von mehr als 14 Tonnen haben muss, durchsucht worden sein. Die Tätigkeit darf nicht länger als 24 Monate vor Antragstellung auf Erteilung eines Ausbilderzertifikats zurückliegen und
+
+– Nachweise über die fristgerecht absolvierten Fortbildungen.
+
+1.3.5 Für Ausbilder zur Schulung der Personengruppen nach Nummer 11.2.3.7 oder Nummer 11.2.3.8 des Anhangs der Durchführungsverordnung (EU) 2015/1998 sind als Nachweis über die erforderlichen Kenntnisse des Arbeitsumfeldes in dem relevanten Bereich der Luftsicherheit folgende Dokumente vorzulegen:
+
+– ein Nachweis über die Schulung in einer der oben genannten Personengruppen,
+
+– ein Nachweis über mindestens einmonatige Tätigkeiten im Bereich der Sicherung von Luftfahrzeugen oder der Zuordnung von aufgegebenem Gepäck. Die Tätigkeiten dürfen nicht länger als 24 Monate vor Antragstellung auf Erteilung eines Ausbilderzertifikats zurückliegen und
+
+– Nachweise über die fristgerecht absolvierten Fortbildungen.
+
+1.3.6 Für Ausbilder zur Schulung der Personengruppen nach Nummer 11.2.3.9 oder 11.2.3.10 des Anhangs der Durchführungsverordnung (EU) 2015/1998 sind als Nachweis über die erforderlichen Kenntnisse des Arbeitsumfeldes in dem relevanten Bereich der Luftsicherheit folgende Dokumente vorzulegen:
+
+– ein Nachweis über die Schulung in einer der oben genannten Personengruppen,
+
+– ein Nachweis über eine mindestens dreimonatige Tätigkeit in der Sicherheitskontrolle von Fracht und Post oder in der Sicherheitskontrolle von Post oder Material von Luftfahrtunternehmen, Bordvorräten und Flughafenlieferungen. Die Tätigkeiten dürfen nicht länger als 24 Monate vor Antragstellung auf Erteilung eines Ausbilderzertifikats zurückliegen und
+
+– Nachweise über die fristgerecht absolvierten Fortbildungen.
+
+1.3.7 Für Ausbilder zur Schulung der Personengruppe nach Nummer 11.2.3.11 des Anhangs der Durchführungsverordnung (EU) 2015/1998 sind als Nachweis über die erforderlichen Kenntnisse des Arbeitsumfeldes in dem relevanten Bereich der Luftsicherheit folgende Dokumente vorzulegen:
+
+– ein Nachweis über die Schulung in der oben genannten Personengruppe oder
+
+– ein Nachweis über die Schulung der Personengruppe nach Nummer 11.2.3.6 des Anhangs der Durchführungsverordnung (EU) 2015/1998 und ein Nachweis über die Tätigkeit als Ausbilder für Sicherheitsmaßnahmen während eines Fluges (Kapitel 10 des Anhangs I der Verordnung (EG) Nr. 300/2008),
+
+– und Nachweise über die fristgerecht absolvierten Fortbildungen.
+
+1.3.8 Für Ausbilder zur Schulung der Personengruppe nach Nummer 11.2.4 des Anhangs der Durchführungsverordnung (EU) 2015/1998 sind als Nachweis über die erforderlichen Kenntnisse des Arbeitsumfeldes in dem relevanten Bereich der Luftsicherheit folgende Dokumente vorzulegen:
+
+– ein Nachweis über die Schulung in der oben genannten Personengruppe,
+
+– ein Nachweis über eine mindestens dreimonatige Tätigkeit als Aufsichtspersonal gemäß Kapitel 11.2.4 des Anhangs der Durchführungsverordnung (EU) 2015/1998 über die Personengruppe, für die sie zertifiziert werden wollen. Die Tätigkeit darf nicht länger als 24 Monate vor Antragstellung auf Erteilung eines Ausbilderzertifikats zurückliegen,
+
+– eine Zertifizierung oder ein gültiger Schulungsnachweis für die Personengruppen, die von der Ausbilderzertifizierung erfasst werden sollen und
+
+– Nachweise über die fristgerecht absolvierten Fortbildungen.
+
+1.3.9 Für Ausbilder zur Schulung der Personengruppe nach Nummer 11.2.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 sind als Nachweis über die erforderlichen Kenntnisse des Arbeitsumfeldes in dem relevanten Bereich der Luftsicherheit folgende Dokumente vorzulegen:
+
+– ein Nachweis über die Schulung in der oben genannten Personengruppe,
+
+– ein Nachweis über eine mindestens sechsmonatige Tätigkeit als Sicherheitsbeauftragter oder über eine zwölfmonatige Tätigkeit als stellvertretender Sicherheitsbeauftragter gemäß Kapitel 11.2.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998. Die Tätigkeit darf nicht länger als 24 Monate vor Antragstellung auf Erteilung eines Ausbilderzertifikats zurückliegen und
+
+– Nachweise über die fristgerecht absolvierten Fortbildungen.
+
+1.3.10 Für Ausbilder zur Schulung der Personengruppe nach Nummer 11.2.6 des Anhangs der Durchführungsverordnung (EU) 2015/1998 sind als Nachweis über die erforderlichen Kenntnisse des Arbeitsumfeldes in dem relevanten Bereich der Luftsicherheit folgende Dokumente vorzulegen:
+
+– ein Schulungsnachweis für eine der Personengruppen nach den Nummern 11.2.3 bis 11.2.6 des Anhangs der Durchführungsverordnung (EU) 2015/1998 und
+
+– Nachweise über die fristgerecht absolvierten Fortbildungen.
+
+1.3.11 Für Ausbilder zur Schulung der Personengruppe nach Nummer 11.2.7 des Anhangs der Durchführungsverordnung (EU) 2015/1998 sind als Nachweis über die erforderlichen Kenntnisse des Arbeitsumfeldes in dem relevanten Bereich der Luftsicherheit folgende Dokumente vorzulegen:
+
+– ein Schulungsnachweis für eine Personengruppe nach Nummer 11.2 des Anhangs der Durchführungsverordnung (EU) 2015/1998 und
+
+– Nachweise über die fristgerecht absolvierten Fortbildungen.
+
+1.3.12 Für Ausbilder zur Schulung von Sprengstoffspürhunde-Teams nach Nummer 12.9.3 des Anhangs der Durchführungsverordnung (EU) 2015/1998 gelten die folgenden Anforderungen:
+
+– ein Nachweis über mindestens eine komplett absolvierte Ausbildung mit mindestens einem Sprengstoffspürhund, einschließlich der Sprengstoffkonditionierung,
+
+– ein Befähigungsschein zum Umgang und Verkehr mit explosionsgefährlichen Stoffen gemäß § 20 des Sprengstoffgesetzes,
+
+– ein Nachweis über die Tätigkeit als Sprengstoffspürhundeführer, die nicht länger als 24 Monate zurückliegt und mindestens 24 Monate ausgeübt wurde und
+
+– Nachweise über die fristgerecht absolvierten Fortbildungen.
+
+1.3.13 Künftige Ausbilder müssen bei der Beantragung eines Ausbilderzertifikats nachweisen, dass sie für die jeweilige Personengruppe, für die sie zertifiziert werden wollen, Schulungen über die in der nachfolgenden Tabelle genannten Inhalte und entsprechenden Zeitumfängen, erfolgreich absolviert haben:
+
+| Inhalt | Personengruppe |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | 11.2.3.1 | 11.2.3.2 | 11.2.3.3 | 11.2.3.4 | 11.2.3.5 | 11.2.3.6 | 11.2.3.7 | 11.2.3.8 | 11.2.3.9 | 11.2.3.10 | 11.2.3.11 | 11.2.4 | 11.2.5 | 11.2.6 | 11.2.7 | 12.9 |
+| Aktuelle Entwicklungen im Bereich der Luftsicherheit und zum Thema Terrorismus (Lagebild Luftsicherheit für Wirtschaftsbeteiligte sowie andere Ergebnisse oder Ereignisse, die sich auf die Gefährdung der Luftsicherheit und ggf. auch spezifisch auf den jeweiligen Flughafen auswirken) | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 |
+| Neuerungen im Bereich der Sicherheitsausrüstung im jeweiligen Arbeitsumfeld; | 3 | 3 | 3 | 1 | -- | -- | -- | -- | -- | -- | 3 | 3 | 5 | -- | -- | 3 |
+| Möglichkeiten und Grenzen der verwendeten Sicherheitsausrüstung oder Kontrollverfahren |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Rechtsvorschriften, Ziele und Struktur der Luftsicherheit im jeweiligen Arbeitsumfeld; | 12 | 10 | 6 | 5 | 5 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 5 | 3 | 3 | 4 |
+| Elemente und Faktoren zum Aufbau einer Sicherheitskultur am Arbeitsplatz einschl. Bedrohungen durch Innentäter und Radikalisierung |  |  |  |  |  |  |  |  |  |  |  | 3 | 3 |  |  |  |
+| Einschlägige Kapitel des Anhangs zum NLSP sowie die zugehörigen Anlagen (ggf. Kenntnis der Konfiguration der Kontrollstellen, der Kontrollverfahren sowie der Zugangskontrolle, z. B. Ausweiswesen, angemessene Reaktion auf die Entdeckung verbotener Gegenstände und Sofortmaßnahmen, Verfahren für das Anhalten von Personen und der Umstände, unter denen Personen angehalten oder gemeldet werden sollten; Sofortmaßnahmen/Meldeverfahren) | 17 | 15 | 11 | 7 | 7 | 6 | 6 | 6 | 7 | 7 | 6 | 6 | 15 | 2 | 2 | 12 |
+| Umsetzung von Dienstanweisungen | 3 | 2 | 3 | 1 | 2 | -- | -- | -- | -- | -- | 2 | 2 | 3 | -- | -- | 2 |
+| Soziale Kompetenz (Mitarbeitergespräche, Motivation von Mitarbeitern, Kommunikationstraining) | 6 | 6 | 6 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 6 | 5 | -- | -- | 6 |
+|  |  |  |  |  |  |  |  |  |  |  |  | 5 |  |  |  |  |
+| Personalführung (optimale Zusammensetzung von Teams, Schulung und Sachverhaltsbeurteilung, gezielte Anleitung von Mitarbeitern) | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | 10 | -- | -- | -- | -- |
+| Qualitätskontrollmaßnahmen (Methoden der Durchführung zur Beurteilung der Arbeitsqualität, Umsetzung von Ergebnissen aus Qualitätskontrollmaßnahmen im jeweiligen Aufgabenbereich) | 4 | 4 | 4 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 8 | 7 | -- | -- | 4 |
+| Aktuelle Schulungs-/Fortbildungsanforderungen | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| Gesamt | 49 | 44 | 37 | 25 | 25 | 21 | 21 | 21 | 22 | 22 | 26 | 45 | 52 | 9 | 9 | 35 |
+
+Die in der obigen Tabelle genannten Zahlen sind Unterrichtseinheiten nach § 2 Absatz 8.
+
+Eine schriftliche Lernerfolgskontrolle im Umfang von mindestens einer Unterrichtseinheit erfolgt nach Abschluss der jeweiligen Schulung und ist kein Bestandteil der in der Tabelle genannten Zeitansätze.
+
+Alle Lerninhalte sind so zu vermitteln, dass die Teilnehmer in die Lage versetzt werden, Ausbildungsinhalte anderen zu vermitteln und vertiefende Fragen zu beantworten. Die zuständige Behörde kann konkrete Schulungsinhalte vorgeben.
+
+Die Ausbilderzertifizierung zu den Nummern 11.2.3.6 bis 11.2.3.10 wird ausschließlich mit den Kompetenzen zur Erlangung eines Flughafenausweises erteilt. Bei der Nummer 11.2.3.11 tritt an die Stelle des Flughafenausweises der Flugbesatzungsausweis.
+
+2. Muster – Ausbilderzertifikat nach § 20 Absatz 6
+
+Zuständige Luftsicherheitsbehörde
+
+Ausbilderzertifikat
+
+Herr/Frau , geboren am , wird gemäß Kapitel 11.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 vom 5. November 2015 zur Festlegung detaillierter Maßnahmen für die Durchführung der gemeinsamen Grundstandards für die Luftsicherheit in Verbindung mit den §§ 19 und 20 LuftSiSchulV als Ausbilder/-in zertifiziert.
+
+Die Zertifikatsnummer lautet: , ,
+
+Die Zertifizierung gilt für die Schulung und Fortbildung folgender Personengruppen:
+
+Nr. , Nr. des Anhangs der Durchführungsverordnung (EU) 2015/1998.
+
+Freitextfeld (gegebenenfalls Nennung der erlaubten Teilschulungen):
+
+Die Zertifizierung gilt bis (fünf Jahre ab Ausstellungsdatum).
+
+Bestimmte Unterlagen, die dem Ausbilder im Rahmen seiner Lehrtätigkeit überlassen werden, sind nach § 2 Absatz 2 Nummer 4 der Verschlusssachenanweisung (VSA) als VS-NUR FÜR DEN DIENSTGEBRAUCH gekennzeichnet. Die Unterlagen sind an einem geeigneten Ort vor dem Zugriff Dritter sorgfältig zu schützen.
+
+| Ort, Datum |  |  |  |
+| --- | --- | --- | --- |
+| Unterschrift Luftsicherheitsbehörde |  | Dienstsiegel |  |
+
+3. Fortbildungsverpflichtung der Ausbilder nach § 22
+
+Ausbilder müssen ab dem Zeitpunkt ihrer Zertifizierung jährlich mindestens eine Fortbildung in Präsenz oder in Form eines Web-Seminars zu den aktuellen sicherheitsbezogenen Entwicklungen im Bereich Luftsicherheit absolvieren. Ziffer 1.1 Satz 1 bis Satz 3 dieser Anlage gelten entsprechend. Hierfür gelten grundsätzlich folgende Zeitvorgaben:
+
+| Personengruppe | Basisfortbildung (Unterrichtseinheiten) | Spezifische Fortbildung (Unterrichtseinheiten) | Röntgenbildauswertung (Unterrichtseinheiten) – sofern zutreffend |
+| --- | --- | --- | --- |
+| 11.2.3.1 | 5 | 2 | 2 |
+| 11.2.3.2 | 2 |  |  |
+| 11.2.3.3 | 2 |  |  |
+| 11.2.3.4 | 2 |  |  |
+| 11.2.3.5 | 2 |  |  |
+| 11.2.3.6 | 1 |  |  |
+| 11.2.3.7 | 1 |  |  |
+| 11.2.3.8 | 1 |  |  |
+| 11.2.3.9 | 1 |  |  |
+| 11.2.3.10 | 1 |  |  |
+| 11.2.3.11 | 1 |  |  |
+| 11.2.4 | 2 |  |  |
+| 11.2.5 | 2 |  |  |
+| 11.2.6 | 1 |  |  |
+| 11.2.7 | 1 |  |  |
+| 12.9 | 2 |  |  |
+
+Im Falle, dass ein Ausbilder über Zertifizierungen für mehrere Personengruppen verfügt, kann die zuständige Luftsicherheitsbehörde auf Antrag des Ausbilders oder Schulungsverpflichteten niedrigere Zeitvorgaben festlegen. Die zuständige Luftsicherheitsbehörde kann selbst Fortbildungsinhalte vorgeben oder vom Ausbilder oder Schulungsverpflichteten beantragte Fortbildungsinhalte genehmigen.
+
+Soweit die Luftsicherheitsbehörde Schulungsmaßnahmen durchführt, können diese als Fortbildung anerkannt werden.
+
+4. Rezertifizierung von Ausbildern für Sprengstoffspürhunde-Teams nach § 28
+
+Voraussetzungen für die Rezertifizierung von Ausbildern für Sprengstoffspürhunde-Teams sind:
+
+– sie müssen Kompetenzen in Schulungstechniken im Rahmen von mindestens zwei bestandenen Qualitätskontrollen im Bereich Schulungstechniken pro Zertifizierungszeitraum als Ausbilder für Sprengstoffspürhundeteams vor Ort durch Mitarbeiter der zertifizierenden Behörde nachweisen,
+
+– sie müssen Kenntnisse des Arbeitsumfeldes vorweisen durch eine Tätigkeit als Ausbilder für Sprengstoffspürhundeteams im Geltungsbereich der Verordnung (EG) Nr. 300/2008. Die Schulungstätigkeiten des jeweiligen Standards umfassen mindestens 16 Unterrichtseinheiten jährlich,
+
+– sie müssen Kompetenzen der zu vermittelnden Elemente der Sicherheit nach Nummer 11.5.1 Buchstabe d des Anhangs der Durchführungsverordnung (EU) 2015/1998 nachweisen, durch einen gültigen Befähigungsschein nach § 20 des Sprengstoffgesetzes und durch zwei erfolgreich absolvierte Qualitätskontrollen als Ausbilder für Sprengstoffspürhundeteams vor Ort durch Mitarbeiter der zertifizierenden Behörde,
+
+– sie müssen bei Standard 1 zusätzlich eine gültige Schulungsbescheinigung nach Nummer 11.2.3.6 des Anhangs der Durchführungsverordnung (EU) 2015/1998, ohne Flughafenausweis, nachweisen und
+
+– sie müssen einen Nachweis über Erste Hilfe am Mensch und am Hund, der nicht älter als fünf Jahre zum Zeitpunkt der Antragstellung ist, nachweisen.
+
+Als Voraussetzung für die Rezertifizierung sind insgesamt mindestens zwei erfolgreich absolvierte Qualitätskontrollen im Zertifizierungszeitraum nachzuweisen. Hierbei ist eine Unterscheidung der Standards nicht erforderlich. Wurden im Zertifizierungszeitraum keine Qualitätskontrollen durchgeführt, kann durch die zertifizierende Behörde eine Lehrprobe angeordnet werden.
+
+Bei geteilten Zuständigkeiten, zum Beispiel Nummer 11.2.3.3 oder Nummer 11.2.3.10 des Anhangs der Durchführungsverordnung (EU) 2015/1998 werden die Zertifizierungen durch die jeweils zuständige Luftsicherheitsbehörde jeweils vollumfänglich ausgestellt.
+
+### Anlage 4 — (zu den §§ 25 und 27) Schulungsinhalte für die Erst- und Wiederholungsschulungen für Sprengstoffspürhunde, Hundeführer und Sprengstoffspürhunde-Teams
+
+(Fundstelle: BGBl. 2023 I Nr. 193, S. 31 - 34)
+
+1. Schulungsinhalte der Erstschulungen
+
+1.1 Sprengstoffspürhunde
+
+| Thema | Lehrinhalte für die Sprengstoffspürhunde nach Nummer 12.9.2.2 (Standard 1) und 12.9.2.3 (Standard 2) des Anhangs der Durchführungsverordnung (EU) 2015/1998 | UE |  |  |
+| --- | --- | --- | --- | --- |
+| 1 | 2 | 1 + 2 |  |  |
+| Allgemeine Schulung | – Leinengewöhnung (z. B. Geschirre, Kopfhalfter) – Treppen (z. B. Gittertreppen, offene Treppen) – diverse Bodenuntergründe (z. B. glatt, feucht, uneben, wackelig) – Geräusche – Fahrzeuge (z. B. Fahrräder, Schubkarren, Handhubwagen, Gabelstapler, LKW, Luftfahrzeuge) – Menschen (z. B. Kinder, ältere Menschen, Tierarzt) – Gerüche – Stadtleben (z. B. Fußgängerzone) | 18 | 18 | 18 |
+| – zukünftige Arbeitsumgebung nach jeweiligem Standard (z. B.: Frachthallen, Fluggastbrücken, Luftfahrzeuge) – Handgepäck, Servierwagen (Standard 1) – Fracht, Post (Standard 2) | 2 | 2 | 4 |  |
+| Gehorsam | Kommandos mindestens (oder jeweils gleichbedeutend): – „Aus!“ (Gegenstand aus dem Fang abgeben.) – „Sitz!“ und/oder „Platz!“ (Bestimmte Position einnehmen.) – „Hier!“ (Zum Hundeführer kommen und auch verbleiben.) – „Nein!“ (Unterlassen des gerade gezeigten Verhaltens.) – „Such!“ (Einsetzen in die Absuche.) | 10 | 10 | 10 |
+| Spezielle Schulung | – Stoffkonditionierung verschiedener (geforderter) Sprengstoffe mit unterschiedlichen Mengen gemäß Anlage D des Anhangs des Durchführungsbeschlusses C(2015)8005, Konzentrationen, Oberflächen, Temperaturen, maskiert und unmaskiert, Verleitungen, verschiedenen Höhen und Tiefen mit unterschiedlichem Schwierigkeitsgrad. | 66 | 66 | 66 |
+| Für Gewichte und Sprengstofftypen gelten Nummer 12.9 Nummer 1 Buchstabe b sowie Anlage 12-D des Anhangs des Durchführungsbeschlusses C(2015)8005 – verschiedene Anzeigemöglichkeiten (Sitz, Platz, Steh, Einfrieren oder Fixieren) – Festigen des Erlernten |  |  |  |  |
+| – Schulung in Bereichen, die dem zukünftigen jeweiligem Arbeitsumfeld Rechnung trägt sowie unabhängig vom Einsatzbereich. | 24 | 24 | 48 |  |
+
+1.2 Hundeführer
+
+| Thema | Lehrinhalte für die Sprengstoffspürhundeführer der Nummern 12.9.2.2 (Standard 1) und 12.9.2.3 (Standard 2) des Anhangs der Durchführungsverordnung (EU) 2015/1998 | UE |  |  |
+| --- | --- | --- | --- | --- |
+| 1 | 2 | 1 + 2 |  |  |
+| Hund allgemein „Kynologie“ (Ethologie, Anatomie, Haltung, Ausbildung) | – vom Wolf zum Haushund – vom Welpen zum Senior – vom Haltungshund zum Arbeits-/Diensthund bis zum Hund im Ruhestand – Hunderassen (Unterschiede) – Anatomie/Physiologie/Riechorgan – Ernährung/Fütterung/Ausscheidungsverhalten – Allergien, Hundekrankheiten – Besuch beim Tierarzt – erforderliche Impfungen, Impfpass, Heimtierausweis – Haltung im Haus/Zwinger/am Arbeitsplatz/beim Transport – Ausdrucksverhalten, Mimik, Gestik, Beschwichtigungssignale – Reize und „Triebe“ (Motivationen), Impulse, Meideverhalten – Dominanzverhalten/„Rangordnung“ – klassische/operante (instrumentelle) Konditionierungsarten – Spielen – Hilfsmittel (z. B. Clicker, Ball, Beißwurst, Kong, Leckerli, Target-Stick) – Leinenführung (z. B. Geschirre, Kopfhalfter) – Lernverhalten/Erziehung – Freies Formen – positive und negative Verstärker – Grundkommandos (siehe Erstschulung Sprengstoffspürhunde, Gehorsam) | 17 | 17 | 17 |
+| Lehrgang „Erste Hilfe beim Hund“ – Schulungen von einer anerkannten Hilfsorganisation (z. B. DRK, ASB, MHD, JUH) oder einem Tierarzt | 5 | 5 | 5 |  |
+| Spürhund speziell | – Odorologie – Verleitungen – Such- und Anzeigeverhalten von Hunden überwachen und bewerten, auffälliges Verhalten erkennen sowie darauf angemessen reagieren – Kondition, Erschöpfungsanzeichen – Motivationsmöglichkeiten (z. B. akustisches Lob, Berührung, Futter, Spiel) – Erkennen des Hundeverhaltens – Bestätigungsarten – Einleitung von Maßnahmen nach dem am Einsatzort gültigen Alarmplan | 6 | 6 | 6 |
+| Rechtsgrundlagen | Nicht abschließende Aufzählung: – Grundgesetz – Tierschutzgesetz – Tierschutz-Hundeverordnung – Landeshundegesetze (Gesetz über das Halten von Hunden) – Straßenverkehrs-Ordnung(§§ 23, 28 Absatz 1) – Luftsicherheitsgesetz – Durchführungsverordnung (EU) 2015/1998 – Durchführungsbeschluss C(2015)8005 – Versicherungs- und Haftungsrecht | 4 | 4 | 4 |
+| – Im Übrigen auch: LBA-Handlungsvorgabe „Vorbereitung der durch Sprengstoffspürhunde-Teams abzusuchenden Fracht sowie Anforderungen an die Durchführung der Absuche“ (Standard 2) |  | 1 | 1 |  |
+| Sprengstoff | – Rechtsvorschriften (z. B. SprengG, SprengV, SprengLR, GGBefG, ADR) – Sprengstoffe, Zündmittel, Sprengzubehör – USBV, KSBV – Umgang mit Sprengstoffen – (Ab-)Dampfdruck | 3 | 3 | 3 |
+| Alternativ: Befähigungsschein nach § 20 SprengG – Kontaminationen durch Sprengstoffe und deren Vermeidung nach Nummer 12.9 Nummer 3 Buchstabe b des Anhangs des Durchführungsbeschlusses (C)2015/8005 sowie Nummer 12.9.3.6 des Anhangs der Durchführungsverordnung (EU) 2015/1998 | 1 | 1 | 1 |  |
+| Kontrollverfahren zur Sprengstoffdetektion | – andere Kontrollmethoden: ETD, X-Ray, REST, PHS, EDS, VCK, SED – Luft(fracht)sicherheitsprogramme | 2 | 2 | 2 |
+| – interne Betriebsverfahren in den spezifischen Bereichen des jeweiligen Standards: zum Beispiel Vorgaben der Beteiligten der sicheren Lieferkette, Luftfahrzeugsicherheitsdurchsuchungen. | 1 | 1 | 2 |  |
+| Verstecke/Anlegen von Suchen in Bereichen des jeweiligen Standards | Jeweils an den Standard sowie an den spezifischen Kontrollbereich angepasst: – Kontaminationen nach Nummer 12.9 Nummer 3 Buchstabe b des Anhangs des Durchführungsbeschlusses C(2015)8005, – Versteckmöglichkeiten, – Maskierungen, – verborgene oder maskierte Stoffe, – Praxis in der vorgesehenen Arbeitsumgebung, – Vermeidung von Kontaminierung, – Schulungshilfen, – Dokumentation. | 6 | 6 | 10 |
+
+1.3 Sprengstoffspürhunde-Team
+
+| Thema | Lehrinhalte für die Sprengstoffspürhunde-Teams der Nummern 12.9.2.2 (Standard 1) und 12.9.2.3 (Standard 2) des Anhangs der Durchführungsverordnung (EU) 2015/1998 | UE |  |  |
+| --- | --- | --- | --- | --- |
+| 1 | 2 | 1 + 2 |  |  |
+| Teamgewöhnung | – Kennenlernen – Beobachten – Vertrauen aufbauen – jeweilige Verhaltensweisen kennenlernen – Führigkeit – Teamarbeit | 40 | 40 | 40 |
+| Der eigene Hund | – Such- und Anzeigeverhalten beim eigenen Hund überwachen und bewerten – auffälliges Verhalten erkennen sowie darauf angemessen reagieren – Erschöpfungs-/Stressanzeichen beim eigenen Hund erkennen sowie adäquate Reaktion darauf – Kontrollmethodik zur angemessenen Sicherstellung, dass Sprengstoffe entsprechend den Vorgaben nach Nummer 12.9 Nummer 4. i. V. m. Anlage 12-D des Anhangs des Durchführungsbeschlusses (C)2015/8005 vom Sprengstoffspürhund erkannt werden – Motivations/-Bestätigungsarten am eigenen Hund auswählen und anwenden (zum Beispiel Stimme, Berührung, Futter, Spiel) | 100 | 100 | 100 |
+| Einsatz mit dem Sprengstoffspürhund | Jeweils an den Standard und den spezifischen Kontrollbereich angepasst: – Eigensicherung, – Gefahrenanalyse, – Einsatzvorbereitung, – Einsatzmethodik, – Grob- und Feinsuche (geführt/ungeführt), Stöbern, – Stressfaktoren und -signale beim Hund, – Absuchstruktur/Kontrollmethodik zum Erkennen, welche Gegenstände oder Bereiche noch zu kontrollieren sind bzw. welche Bereiche bereits kontrolliert wurden (Nummer 12.9.8 des Anhangs des Durchführungsbeschlusses C(2015)8005, – Einsatzdokumentation, – Anlage 12-H nach Nummer 12.9.8 des Durchführungsbeschlusses C(2015)8005, – Lagebeurteilung (zum Beispiel Umgebung, Einsatz, Hund, Taktik, Erfolgsmessung, Reaktion), – Detektionsfähigkeit nach Nummer 12.9.6 des Durchführungsbeschlusses C(2015)8005, – Abzug des Sprengstoffspürhundes aus der Kontrolle, – Einleitung von Maßnahmen nach dem jeweils gültigen Alarmplan. | 54 | 54 | 78 |
+
+2. Schulungsinhalte der Wiederholungsschulungen
+
+Die oben genannten Lehrinhalte der Erstschulung sind im Rahmen von Wiederholungsschulungen erneut zu vermitteln. Die Inhalte der Wiederholungsschulungen sind auf Grundlage der aktuellen Sicherheitsentwicklungen und nach dem jeweiligen Bedarf des Sprengstoffspürhundes, dem Hundeführer und des Sprengstoffspürhunde-Teams auszuwählen und zu schulen.
+
+> Nr. 1.2 Tabelle Zeile 4 Spalte 2 Anstrich 5 Kursivdruck: Auf Grund offensichtlicher Unrichtigkeit wurde das Wort "Straßenverkehrsordnung" durch das Wort "Straßenverkehrs-Ordnung" ersetzt Nr. 1.2 Tabelle Zeile 5 Spalte 2 Anstrich 1 Kursivdruck: Auf Grund offensichtlicher Unrichtigkeit wurde die Abkürzung "SprenG" durch die Abkürzung "SprengG" ersetzt
+
+### Anlage 5 — (zu den §§ 10 bis 18) Prüfungsordnung
+
+(Fundstelle: BGBl. 2023 I Nr. 193, S. 35 - 37)
+
+Prüfungsordnung
+
+1. Einzelheiten zum Prüfungsverfahren nach § 11 Absatz 2
+
+1.1 Theoretische Prüfung
+
+Die in der theoretischen Prüfung gestellten Fragen bestehen aus einem allgemeinen Teil und einem spezifischen Teil (Prüfungskomponenten), der Fragen zu den der jeweiligen Personengruppe zugewiesenen Aufgaben enthält. Der allgemeine Teil umfasst zehn Fragen (Basisfragen), während die Anzahl der Fragen im spezifischen Teil variabel ist (siehe unten Ziffern 1.1.1 bis 1.1.4). Die Antworten für den allgemeinen und den spezifischen Teil werden getrennt voneinander bewertet.
+
+Die Fragen sind entweder schriftlich oder in einem elektronischen System zu beantworten. Die Fragen sind mindestens zu 50 Prozent aus dem vom Bundesministerium des Innern und für Heimat und dem Bundesministerium für Digitales und Verkehr erstellten Fragenkatalog auszuwählen, der der Luftsicherheitsbehörde und dem Prüfungsausschuss vorliegt. Der Prüfungsausschuss ist nicht an die vorgegebene Formulierung der Fragen gebunden.
+
+Bis zu 50 Prozent der Fragen können somit auf fach- und ortsspezifische Gegebenheiten ausgerichtet werden und müssen nicht dem Fragenkatalog entnommen werden.
+
+Gesamtpunktzahl, Mindestpunktzahl, maximal erreichbare Punktzahl je Frage und die zur Beantwortung der Fragen zur Verfügung stehende Zeit sind dem Prüfungsteilnehmer spätestens mit Beginn der Prüfung schriftlich bekannt zu geben. Für die Berechnung der Gesamtprüfungszeit wird eine Bearbeitungszeit von vier Minuten pro Frage zugrunde gelegt.
+
+1.1.1 Luftsicherheitskontrollpersonal nach Nummer 11.2.3.1 des Anhangs der Durchführungsverordnung (EU) 2015/1998
+
+Der theoretische Teil der Prüfung besteht aus 30 Fragen, davon 10 Basisfragen, und dauert 120 Minuten.
+
+1.1.2 Luftsicherheitskontrollpersonal nach Nummer 11.2.3.2 des Anhangs der Durchführungsverordnung (EU) 2015/1998
+
+Der theoretische Teil der Prüfung besteht aus 30 Fragen, davon 10 Basisfragen, und dauert 120 Minuten.
+
+1.1.3 Luftsicherheitskontrollpersonal nach Nummer 11.2.3.3 des Anhangs der Durchführungsverordnung (EU) 2015/1998
+
+Der theoretische Teil der Prüfung besteht aus 25 Fragen, davon 10 Basisfragen, und dauert 100 Minuten.
+
+1.1.4 Luftsicherheitskontrollpersonal nach Nummer 11.2.3.4 des Anhangs der Durchführungsverordnung (EU) 2015/1998
+
+Der theoretische Teil der Prüfung besteht aus 20 Fragen, davon 10 Basisfragen, und dauert 80 Minuten.
+
+1.1.5 Luftsicherheitskontrollpersonal, das für mehrere Tätigkeiten nach den Nummern 11.2.3.1 bis 11.2.3.4 des Anhangs der Durchführungsverordnung (EU) 2015/1998 zertifiziert werden soll
+
+Die Anzahl der in den Nummern 1.1.1 bis 1.1.4 festgelegten Fragen gilt für den Fall, dass das Luftsicherheitskontrollpersonal nur für eine Tätigkeit zertifiziert werden soll. Sofern das Luftsicherheitskontrollpersonal zusätzlich auch für weitere Tätigkeiten zertifiziert werden soll, beschränken sich die weiteren Prüfungsfragen auf den jeweiligen spezifischen Teil des Fragenkatalogs. Die Fragen sind für die einzelnen Personengruppen getrennt voneinander zu bewerten.
+
+1.2 Praktische Prüfung
+
+Sofern die Tätigkeit des Luftsicherheitskontrollpersonals die Bedienung von Röntgengeräten oder Sprengstoffdetektoren umfasst, sind im praktischen Prüfungsteil Röntgenbilder auszuwerten. Dieser Teil der praktischen Prüfung dauert pro Bild eine Minute. Die in den jeweiligen Röntgenbildern markierten Gegenstände müssen richtig erkannt werden.
+
+1.2.1 Für Luftsicherheitskontrollpersonal nach Nummer 11.2.3.1 des Anhangs der Durchführungsverordnung (EU) 2015/1998 dauert die praktische Prüfung höchstens 90 Minuten und beinhaltet:
+
+– Auswertung von 30 Röntgenbildern (30 Minuten),
+
+– Prüfung von Kontrollabläufen in der Personenkontrolle, einschließlich des Verhaltens im Umgang mit zu kontrollierenden und der Konfliktbewältigung anhand konkreter Situationen (höchstens 30 Minuten), und
+
+– Prüfung von Kontrollabläufen in der Handgepäckkontrolle, bei der Kontrolle von mitgeführten Gegenständen sowie aufgegebenem Gepäck (höchstens 30 Minuten).
+
+1.2.2 Für Luftsicherheitskontrollpersonal nach Nummer 11.2.3.2 des Anhangs der Durchführungsverordnung (EU) 2015/1998 dauert die praktische Prüfung höchstens 60 Minuten und beinhaltet:
+
+– Auswertung von 30 Röntgenbildern (30 Minuten),
+
+– Prüfung von Kontrollabläufen in der Fracht- und Postkontrolle (höchstens 30 Minuten).
+
+1.2.3 Für Luftsicherheitskontrollpersonal nach Nummer 11.2.3.3 des Anhangs der Durchführungsverordnung (EU) 2015/1998 dauert die praktische Prüfung höchstens 60 Minuten und beinhaltet:
+
+– Auswertung von 30 Röntgenbildern (30 Minuten),
+
+– Prüfung von Kontrollabläufen bei der Kontrolle von Post oder Material von Luftfahrtunternehmen, Bordvorräten und Flughafenlieferungen (höchstens 30 Minuten).
+
+1.2.4 Für Luftsicherheitskontrollpersonal nach Nummer 11.2.3.4 des Anhangs der Durchführungsverordnung (EU) 2015/1998 dauert die praktische Prüfung höchstens 30 Minuten und beinhaltet:
+
+– Prüfung von Kontrollabläufen bei der Fahrzeugkontrolle.
+
+1.2.5 Luftsicherheitskontrollpersonal, das in einer Prüfung für mehrere Tätigkeiten nach den Nummern 11.2.3.1 und 11.2.3.3 des Anhangs der Durchführungsverordnung (EU) 2015/1998 zertifiziert werden soll
+
+Luftsicherheitskontrollpersonal, das zeitgleich für Tätigkeiten nach den Nummern 11.2.3.1 und 11.2.3.3 des Anhangs der Durchführungsverordnung (EU) 2015/1998 zertifiziert werden soll, muss den praktischen Prüfungsteil „Auswertung von dreißig Röntgenbildern“ nur einmal absolvieren.
+
+1.2.6 Einzelheiten zur Auswertung praktischer Prüfungsteile
+
+Einzelheiten zur Auswertung von Röntgenbildern sowie zu den Kontrollabläufen werden vom Prüfungsausschuss anhand der näheren Vorgaben des Bundesministeriums des Innern und für Heimat sowie des Bundesministeriums für Digitales und Verkehr festgelegt und als Verschlusssachen eingestuft.
+
+2. Einzelheiten zur Wiederholung von Prüfungsteilen nach § 11 Absatz 2, Satz 2 in Verbindung mit § 14
+
+Zu wiederholen sind nur nicht bestandene Komponenten nach § 11 Absatz 2 Satz 2.
+
+3. Einzelheiten zur Rezertifizierung nach § 18 Absatz 3
+
+Sofern die Tätigkeit des Luftsicherheitskontrollpersonals die Bedienung von Röntgengeräten oder Sprengstoffdetektoren umfasst, ist ein standardisierter Bildauswertungstest zu absolvieren. Der standardisierte Bildauswertungstest umfasst fünfzehn Röntgenbilder. Die Auswertung jedes einzelnen Röntgenbildes hat innerhalb von 1 Minute zu erfolgen. Die in den jeweiligen Röntgenbildern markierten Gegenstände müssen richtig bewertet werden. Von den markierten Gegenständen müssen mindestens 60 Prozent richtig bewertet werden. Abgesehen davon müssen alle verbotenen Gegenstände nach § 11 des Luftsicherheitsgesetzes richtig bewertet werden.
+
+4. Muster des Zertifikats für die Zertifizierung nach § 16 und für die Rezertifizierung nach § 18 Absatz
+
+Name der zuständigen Luftsicherheitsbehörde
+
+Zertifikat
+
+nach Nummer 11.3.1 Buchstabe a) oder Buchstabe b) oder Buchstabe c) des Anhangs der Durchführungsverordnung (EU) 2015/1998
+
+Herr/Frau , geboren am , hat am (konkreten Tag der Zertifizierung oder Rezertifizierung einsetzen) nachgewiesen, dass er oder sie (weiterhin) über die notwendige Qualifikation verfügt, die ihm oder ihr zugewiesenen Aufgaben als Luftsicherheitskontrollpersonal nach der jeweils zutreffenden Nummer 11.2.3.1 bis 11.2.3.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 in angemessener Weise durchzuführen.
+
+In den Fällen, in denen Personen Röntgengeräte oder Sprengstoffdetektoren bedienen, ist das Zertifikat drei Jahre gültig. In allen anderen Fällen ist das Zertifikat fünf Jahre gültig.
+
+| Ort, Datum |  |  |  |
+| --- | --- | --- | --- |
+| Unterschrift Luftsicherheitsbehörde |  | Dienstsiegel |  |
+
+### Anlage 6 — (zu den §§ 29 bis 32) Fortbildung
+
+(Fundstelle: BGBl. 2023 I Nr. 193, S. 38 - 44)
+
+1. Allgemeines
+
+1.1 Fortbildungsintervalle
+
+Die Fortbildung von Luftsicherheitskontroll- und Aufsichtspersonal findet jährlich statt und knüpft grundsätzlich an das jeweilige Kalenderjahr an. Die zuständige Luftsicherheitsbehörde kann von der Anknüpfung an das Kalenderjahr abweichen. In diesem Fall beginnt das individuelle jährliche Fortbildungsintervall bei Luftsicherheitskontrollpersonal mit dem Zeitpunkt der Zertifizierung oder Rezertifizierung (maßgeblich ist das Ausstellungsdatum des Zertifikats). Bei Aufsichtspersonal und Sicherheitsbeauftragten beginnt das Intervall mit dem Datum des Schulungsnachweises.
+
+Die Fortbildung von Sicherheitspersonal und anderem Personal findet in Form einer erneuten Schulung innerhalb von fünf Jahren nach der letzten Schulung statt.
 
 1.2 Umfang der Fortbildung
 
-1.2.1 Übersicht über die zeitlichen Umfänge der jährlichen Fortbildungen:Personengruppezeitlicher Umfang„mit Röntgengeräten oder Sprengstoffdetektoren“„ohne Röntgengeräte oder Sprengstoffdetektoren“11.2.3.148 UE21 UE11.2.3.238 UE22 UE11.2.3.327 UE11 UE11.2.3.49 UE11.2.3.55 UE11.2.47 UE
+1.2.1 Übersicht über die zeitlichen Umfänge der jährlichen Fortbildungen:
 
-1.2.2 Umfang der Fortbildung innerhalb von fünf Jahren Der zeitliche Umfang der Fortbildung von Sicherheitsbeauftragten nach Nummer 11.2.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 innerhalb von fünf Jahren beträgt mindestens 10 Unterrichtseinheiten. Der zeitliche Umfang der Fortbildung von Luftsicherheitskontrollpersonal nach Nummer 11.2.3.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 innerhalb von fünf Jahren beträgt mindestens acht Unterrichtseinheiten, sofern die Voraussetzungen nach Nummer 1.3 dieser Anlage vorliegen.
+| Personengruppe | zeitlicher Umfang |  |
+| --- | --- | --- |
+|  | „mit Röntgengeräten oder Sprengstoffdetektoren“ | „ohne Röntgengeräte oder Sprengstoffdetektoren“ |
+| 11.2.3.1 | 48 UE | 21 UE |
+| 11.2.3.2 | 38 UE | 22 UE |
+| 11.2.3.3 | 27 UE | 11 UE |
+| 11.2.3.4 | 9 UE |  |
+| 11.2.3.5 | 5 UE |  |
+| 11.2.4 | 7 UE |  |
 
-1.3 Reduzierte Fortbildungen Wurde durch die zuständige Luftsicherheitsbehörde eine abweichende Festlegung der Schulungsinhalte genehmigt (Teilqualifikation), kann dies bei der Festlegung der Fortbildungsinhalte durch die zuständige Luftsicherheitsbehörde berücksichtigt werden.
+1.2.2 Umfang der Fortbildung innerhalb von fünf Jahren
 
-1.4 Anerkennung von Fortbildungsinhalten Für Luftsicherheitskontrollpersonal, das für mehrere Personengruppen zertifiziert ist, können bereits absolvierte Fortbildungsinhalte anerkannt werden, wenn sie den Inhalten gemäß den Nummern 2.3, 2.5, 2.6 oder 2.7 dieser Anlage entsprechen. Diese Anerkennungen bereits absolvierter Fortbildungsinhalte sind nur für die Personengruppen nach den Nummern 11.2.3.1, 11.2.3.3, 11.2.3.4 und 11.2.3.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 zulässig. Die zuständige Luftsicherheitsbehörde entscheidet, ob die bereits absolvierten Fortbildungsinhalte anerkannt werden können.
+Der zeitliche Umfang der Fortbildung von Sicherheitsbeauftragten nach Nummer 11.2.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 innerhalb von fünf Jahren beträgt mindestens 10 Unterrichtseinheiten.
 
-1.5 Fortbildungsnachweis Sofern die Fortbildungen des Luftsicherheitskontrollpersonals, das Röntgengeräte und Sprengstoffdetektoren bedient, auch Bilderkennungsschulungen und Tests nach § 31 Absatz 2 Nummer 5 umfassen, muss der Fortbildungsnachweis auch Angaben zu den einzelnen Trainingseinheiten enthalten. Das Datum und der zeitliche Umfang der einzelnen Trainingseinheiten, die nicht unter fünf Minuten betragen dürfen, müssen darin ausgewiesen werden.
+Der zeitliche Umfang der Fortbildung von Luftsicherheitskontrollpersonal nach Nummer 11.2.3.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 innerhalb von fünf Jahren beträgt mindestens acht Unterrichtseinheiten, sofern die Voraussetzungen nach Nummer 1.3 dieser Anlage vorliegen.
+
+1.3 Reduzierte Fortbildungen
+
+Wurde durch die zuständige Luftsicherheitsbehörde eine abweichende Festlegung der Schulungsinhalte genehmigt (Teilqualifikation), kann dies bei der Festlegung der Fortbildungsinhalte durch die zuständige Luftsicherheitsbehörde berücksichtigt werden.
+
+1.4 Anerkennung von Fortbildungsinhalten
+
+Für Luftsicherheitskontrollpersonal, das für mehrere Personengruppen zertifiziert ist, können bereits absolvierte Fortbildungsinhalte anerkannt werden, wenn sie den Inhalten gemäß den Nummern 2.3, 2.5, 2.6 oder 2.7 dieser Anlage entsprechen. Diese Anerkennungen bereits absolvierter Fortbildungsinhalte sind nur für die Personengruppen nach den Nummern 11.2.3.1, 11.2.3.3, 11.2.3.4 und 11.2.3.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 zulässig. Die zuständige Luftsicherheitsbehörde entscheidet, ob die bereits absolvierten Fortbildungsinhalte anerkannt werden können.
+
+1.5 Fortbildungsnachweis
+
+Sofern die Fortbildungen des Luftsicherheitskontrollpersonals, das Röntgengeräte und Sprengstoffdetektoren bedient, auch Bilderkennungsschulungen und Tests nach § 31 Absatz 2 Nummer 5 umfassen, muss der Fortbildungsnachweis auch Angaben zu den einzelnen Trainingseinheiten enthalten. Das Datum und der zeitliche Umfang der einzelnen Trainingseinheiten, die nicht unter fünf Minuten betragen dürfen, müssen darin ausgewiesen werden.
 
 2. Fortbildung von Luftsicherheitskontrollpersonal
 
-2.1 Theoretischer Teil der Fortbildung Der theoretische Teil der Fortbildung orientiert sich an der ausgeübten Tätigkeit und beinhaltet die in den folgenden Ziffern 2.1.1, 2.1.2 und 2.1.3 dieser Anlage genannten Themen.
+2.1 Theoretischer Teil der Fortbildung
 
-2.1.1 Grundlagen der Luftsicherheit Zu den Grundlagen der Luftsicherheit gehören folgende Themen: –aktuelle Entwicklungen, beispielsweise Erläuterungen zu aktuellen Tatmitteldiensten Luftsicherheit sowie zur robusten und belastbaren Sicherheitskultur,–Grundzüge des Nationalen Luftsicherheitsprogramms sowie die zugehörigen Anlagen,–aktuelle Liste der verbotenen Gegenstände nach den Kapiteln 1, 4, 5 und 6 des Anhangs der Durchführungsverordnung (EU) 2015/1998 sowie entsprechende Abgrenzungen zueinander,–nationale Gesetzgebung,–Ergebnisse aus behördlichen Qualitätskontrollmaßnahmen sowie internen Qualitätssicherungsmaßnahmen und–örtliche Dienstanweisungen. aktuelle Entwicklungen, beispielsweise Erläuterungen zu aktuellen Tatmitteldiensten Luftsicherheit sowie zur robusten und belastbaren Sicherheitskultur, Grundzüge des Nationalen Luftsicherheitsprogramms sowie die zugehörigen Anlagen, aktuelle Liste der verbotenen Gegenstände nach den Kapiteln 1, 4, 5 und 6 des Anhangs der Durchführungsverordnung (EU) 2015/1998 sowie entsprechende Abgrenzungen zueinander, nationale Gesetzgebung, Ergebnisse aus behördlichen Qualitätskontrollmaßnahmen sowie internen Qualitätssicherungsmaßnahmen und örtliche Dienstanweisungen.
+Der theoretische Teil der Fortbildung orientiert sich an der ausgeübten Tätigkeit und beinhaltet die in den folgenden Ziffern 2.1.1, 2.1.2 und 2.1.3 dieser Anlage genannten Themen.
 
-2.1.2 Sicherheitsausrüstung–ausführliche Erläuterungen zur verwendeten Sicherheitsausrüstung, insbesondere zu Funktionsweise und Leistungsvermögen. ausführliche Erläuterungen zur verwendeten Sicherheitsausrüstung, insbesondere zu Funktionsweise und Leistungsvermögen.
+2.1.1 Grundlagen der Luftsicherheit
 
-2.1.3 Soziale Kompetenz–Kommunikationstrainings und Deeskalationstechniken, Teambildung und interkulturelle Kompetenz. Kommunikationstrainings und Deeskalationstechniken, Teambildung und interkulturelle Kompetenz.
+Zu den Grundlagen der Luftsicherheit gehören folgende Themen:
 
-2.2 Praktischer Teil der Fortbildung Der praktische Teil der Fortbildung orientiert sich an der ausgeübten Tätigkeit und beinhaltet die in den folgenden Ziffern 2.2.1, 2.2.2 und 2.2.3 dieser Anlage genannten Themen.
+– aktuelle Entwicklungen, beispielsweise Erläuterungen zu aktuellen Tatmitteldiensten Luftsicherheit sowie zur robusten und belastbaren Sicherheitskultur,
 
-2.2.1 Praktische Übungen an der Kontrollstelle–Wiederholung von spezifischen Kontrollverfahren und Kontrollprozessen, insbesondere das Zusammenwirken der einzelnen Positionen in der Kontrollspur und Verhaltensgrundsätze beim Auffinden von verbotenen Gegenständen;–Aufspüren von verbotenen Gegenständen mit geeigneten Kontrollmitteln und Kontrollverfahren; Wiederholung von spezifischen Kontrollverfahren und Kontrollprozessen, insbesondere das Zusammenwirken der einzelnen Positionen in der Kontrollspur und Verhaltensgrundsätze beim Auffinden von verbotenen Gegenständen; Aufspüren von verbotenen Gegenständen mit geeigneten Kontrollmitteln und Kontrollverfahren; Zur Verbesserung der Erkennungsleistung von verbotenen Gegenständen sollen die praktischen Inhalte unter der Anwendung der örtlich verwendeten Sicherheitsausrüstung durch einen zertifizierten Ausbilder (Coaching) vermittelt werden. Hierzu gehört insbesondere das praktische Üben der Bilderkennung und -auswertung bei zu kontrollierenden Objekten unter Nutzung von Attrappen verbotener Gegenstände/Sprengstoffattrappen an den entsprechenden Röntgengeräten oder Sprengstoffdetektoren sowie die bedarfsorientierte Nutzung der Bedienerkonsole dieser Sicherheitsausrüstung. Bei Luftsicherheitskontrollpersonal, welches keine Röntgengeräte oder Sprengstoffdetektoren bedient, ist insbesondere die Anwendung der übrigen Kontrollverfahren und -mittel mit geeigneten Attrappen unter Wiederholung der praktischen Bedienung der Sicherheitsausrüstung zu vermitteln.
+– Grundzüge des Nationalen Luftsicherheitsprogramms sowie die zugehörigen Anlagen,
 
-2.2.2 Situationstraining Hier sind insbesondere die Inhalte von 2.1.3 dieser Anlage praktisch zu üben.
+– aktuelle Liste der verbotenen Gegenstände nach den Kapiteln 1, 4, 5 und 6 des Anhangs der Durchführungsverordnung (EU) 2015/1998 sowie entsprechende Abgrenzungen zueinander,
 
-2.2.3 Bilderkennungsschulungen und Tests–Luftsicherheitskontrollpersonal, welches Röntgengeräte oder Sprengstoffdetektoren bedient, muss Bilderkennungsschulungen und Tests im vorgegebenen Umfang absolvieren. Das Luftsicherheitskontrollpersonal soll durch kontinuierliches, realitätsnahes und selbständiges Üben und Lernen mit einer Software oder durch einen zertifizierten Ausbilder seine Fähigkeiten im Bereich der Röntgenbilderkennung ausbauen. Für eine kontinuierliche Leistungssteigerung ist die Ballung von Bilderkennungsschulungen zu vermeiden. Ein zertifizierter Ausbilder muss regelmäßig für konkrete Nachfragen zur Verfügung stehen und bei Bedarf Anleitung sowie Hilfestellung geben.–Pro Halbjahr ist mindestens ein Test zu absolvieren. Diese Tests sollten nach Ablauf von jeweils sechs Monaten erfolgen. Die Anzahl der Röntgenbilder zur Durchführung der Tests beträgt 20 Bilder. Der Test dauert 20 Minuten. Luftsicherheitskontrollpersonal, welches Röntgengeräte oder Sprengstoffdetektoren bedient, muss Bilderkennungsschulungen und Tests im vorgegebenen Umfang absolvieren. Das Luftsicherheitskontrollpersonal soll durch kontinuierliches, realitätsnahes und selbständiges Üben und Lernen mit einer Software oder durch einen zertifizierten Ausbilder seine Fähigkeiten im Bereich der Röntgenbilderkennung ausbauen. Für eine kontinuierliche Leistungssteigerung ist die Ballung von Bilderkennungsschulungen zu vermeiden. Ein zertifizierter Ausbilder muss regelmäßig für konkrete Nachfragen zur Verfügung stehen und bei Bedarf Anleitung sowie Hilfestellung geben. Pro Halbjahr ist mindestens ein Test zu absolvieren. Diese Tests sollten nach Ablauf von jeweils sechs Monaten erfolgen. Die Anzahl der Röntgenbilder zur Durchführung der Tests beträgt 20 Bilder. Der Test dauert 20 Minuten. Der Schulungsverpflichtete überwacht die individuelle Erkennungsleistung (Bilderkennungsschulungen und Tests) für jede Luftsicherheitskontrollperson und stellt sicher, dass diese mindestens bei 75 Prozent liegt (mindestens 75 Prozent der bewerteten Röntgenbilder werden richtig erkannt bzw. die Fehlbewertungsquote liegt bei maximal 25 Prozent). Sofern eine Luftsicherheitskontrollperson über einen Zeitraum von sechs Monaten die Erkennungsleistung nicht erreicht, ist sie zielgerichtet fortzubilden. Sofern nach Nummer 12.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 die Projektion virtueller Bilder von gefährlichen Gegenständen Inhalt der Fortbildung nach Nummer 11.4.1 des Anhangs der Durchführungsverordnung (EU) 2015/1998 ist, entfällt die Verpflichtung zur Absolvierung des Bilderkennungstrainings für den entsprechenden Zeitraum.
+– nationale Gesetzgebung,
 
-2.3 Inhalt und Umfang der Fortbildungen für Luftsicherheitskontrollpersonal nach Nummer 11.2.3.1 des Anhangs der Durchführungsverordnung (EU) 2015/1998Theorie2.1.1Grundlagen der Luftsicherheit4 UE2.1.2Sicherheitsausrüstung4 UE2.1.3Soziale Kompetenz1 UEPraktische Übungen2.2.1Praktische Übungen an der Kontrollstelle10 UE2.2.2Situationstraining2 UE2.2.3Bilderkennungsschulung und Tests27 UEGesamt48 UE Bilderkennungsschulungen dürfen einen Zeitansatz von einer Zeitstunde pro Monat nicht unterschreiten. Sofern das Luftsicherheitskontrollpersonal in der Praxis auch 3D-Bilder bewertet, muss dies bei den Bilderkennungsschulungen berücksichtigt werden.
+– Ergebnisse aus behördlichen Qualitätskontrollmaßnahmen sowie internen Qualitätssicherungsmaßnahmen und
 
-2.4 Inhalt und Umfang der Fortbildungen für Luftsicherheitskontrollpersonal nach Nummer 11.2.3.2 des Anhangs der Durchführungsverordnung (EU) 2015/1998Theorie2.1.1Grundlagen der Luftsicherheit5 UE2.1.2Sicherheitsausrüstung5 UE2.1.3Soziale Kompetenz1 UEPraktische Übungen2.2.1Praktische Übungen an der Kontrollstelle10 UE2.2.2Situationstraining1 UE2.2.3Bilderkennungsschulung und Tests16 UEGesamt38 UE
+– örtliche Dienstanweisungen.
 
-2.5 Inhalt und Umfang der Fortbildungen für Luftsicherheitskontrollpersonal nach Nummer 11.2.3.3 des Anhangs der Durchführungsverordnung (EU) 2015/1998Theorie2.1.1Grundlagen der Luftsicherheit2 UE2.1.2Sicherheitsausrüstung2 UE2.1.3Soziale Kompetenz1 UEPraktische Übungen2.2.1Praktische Übungen an der Kontrollstelle5 UE2.2.2Situationstraining1 UE2.2.3Bilderkennungsschulung und Tests16 UEGesamt27 UE
+2.1.2 Sicherheitsausrüstung
 
-2.6 Inhalt und Umfang der Fortbildungen für Luftsicherheitskontrollpersonal nach Nummer 11.2.3.4 des Anhangs der Durchführungsverordnung (EU) 2015/1998Theorie2.1.1Grundlagen der Luftsicherheit4 UE2.1.2örtliche verwendete Ausrüstung2.1.3Soziale KompetenzPraktische Übungen2.2.1Praktische Übungen an der Kontrollstelle5 UE2.2.2SituationstrainingGesamt9 UE
+– ausführliche Erläuterungen zur verwendeten Sicherheitsausrüstung, insbesondere zu Funktionsweise und Leistungsvermögen.
 
-2.7 Inhalt und Umfang der Fortbildungen für Luftsicherheitskontrollpersonal nach Nummer 11.2.3.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998Theorie5 UEPraktische Übungen
+2.1.3 Soziale Kompetenz
 
-2.8 Ausnahme für Bilderkennungsschulungen und Tests Luftsicherheitskontrollpersonal, welches keine Röntgengeräte oder Sprengstoffdetektoren bedient, muss keine Bilderkennungsschulungen und Tests ableisten. Deshalb entfällt in den Tabellen Nummer 2.3 bis 2.5 jeweils der Abschnitt 2.2.3.
+– Kommunikationstrainings und Deeskalationstechniken, Teambildung und interkulturelle Kompetenz.
 
-3. Fortbildung von Aufsichtspersonal Die Fortbildungsmaßnahmen gliedern sich in einen theoretischen und einen praktischen Teil. Das Aufsichtspersonal soll insbesondere in die Lage versetzt werden, durchgeführte Qualitätskontrollmaßnahmen auszuwerten und diskutieren zu können. Aufsichtspersonal für Luftsicherheitskontrollpersonal soll zudem in die Lage versetzt werden, die Ausgestaltung und Hintergründe der Kontrollprozesse und -verfahren besser zu verstehen, um in der Lage zu sein, diese dem Luftsicherheitskontrollpersonal zu erläutern und das Luftsicherheitskontrollpersonal zu überwachen. Anhand der Erörterung aktueller Themen soll das Fachwissen vertieft werden. Zudem sollen durch das Bearbeiten flughafentypischer oder stellenbezogener Sachverhalte die Kompetenzen vertieft werden. Die Fortbildung von Aufsichtspersonal für die Personengruppen nach den Nummern 11.2.3.6 bis 11.2.3.11 des Anhangs der Durchführungsverordnung (EU) 2015/1998 zielt darauf ab, dem Sicherheitspersonal die Hintergründe für die anzuwendenden Sicherheitskontrollen besser vermitteln zu können. Der Zeitansatz für den theoretischen Teil umfasst drei Unterrichtseinheiten und für den praktischen Teil vier Unterrichtseinheiten pro Jahr.
+2.2 Praktischer Teil der Fortbildung
 
-3.1 Theoretischer Teil der Fortbildung Der theoretische Teil beinhaltet insbesondere folgende Themen: –Austausch über Ergebnisse von behördlichen und internen Qualitätskontrollmaßnahmen;–Austausch über die Methodik interner Qualitätssicherung;–Erörterung aktueller Entwicklungen, des aktuellen Lagebild Luftsicherheit für Wirtschaftsbeteiligte sowie andere Ergebnisse oder Ereignisse, die sich auf die Gefährdung der Luftsicherheit und ggf. auch spezifisch auf den jeweiligen Flughafen auswirken;–Austausch über Neuerungen im Nationalen Luftsicherheitsprogramm (NLSP), den dazugehörigen Anlagen sowie relevanter EU- und nationaler Gesetzgebung und Rechtsprechung;–örtliche Dienstanweisung;–örtliche Kontrollprozesse und -verfahren, insbesondere unter Berücksichtigung flughafentypischer Lagen;–Stärkung des Bewusstseins für die Wichtigkeit der Aufgabe mit dem Ziel, dieses an die Mitarbeiter weitergeben zu können und Kommunikationstraining zum Umgang mit Mitarbeitern (Motivation von Mitarbeitern). Austausch über Ergebnisse von behördlichen und internen Qualitätskontrollmaßnahmen; Austausch über die Methodik interner Qualitätssicherung; Erörterung aktueller Entwicklungen, des aktuellen Lagebild Luftsicherheit für Wirtschaftsbeteiligte sowie andere Ergebnisse oder Ereignisse, die sich auf die Gefährdung der Luftsicherheit und ggf. auch spezifisch auf den jeweiligen Flughafen auswirken; Austausch über Neuerungen im Nationalen Luftsicherheitsprogramm (NLSP), den dazugehörigen Anlagen sowie relevanter EU- und nationaler Gesetzgebung und Rechtsprechung; örtliche Dienstanweisung; örtliche Kontrollprozesse und -verfahren, insbesondere unter Berücksichtigung flughafentypischer Lagen; Stärkung des Bewusstseins für die Wichtigkeit der Aufgabe mit dem Ziel, dieses an die Mitarbeiter weitergeben zu können und Kommunikationstraining zum Umgang mit Mitarbeitern (Motivation von Mitarbeitern).
+Der praktische Teil der Fortbildung orientiert sich an der ausgeübten Tätigkeit und beinhaltet die in den folgenden Ziffern 2.2.1, 2.2.2 und 2.2.3 dieser Anlage genannten Themen.
 
-3.2 Praktischer Teil der Fortbildung Der praktische Teil enthält insbesondere folgende Übungen: –Durchführung von internen Qualitätskontrollmaßnahmen mit anschließendem Erfahrungsaustausch, soweit erforderlich zusammen mit der zuständigen Luftsicherheitsbehörde;–bei Aufsichtspersonal für Kontrollkräfte: gezieltes praktisches Üben von Kontrollprozessen mit der örtlichen Sicherheitsausrüstung, um ggf. auch Fragestellungen von nachgeordneten Mitarbeitern beantworten zu können;–bei Aufsichtspersonal für die Personengruppen nach Nummer 11.2.3.6 bis 11.2.3.11: Übung von Sicherheitskontrollen der jeweiligen Personengruppen, der angemessenen Reaktion auf die Entdeckung verbotener Gegenstände, von Meldewegen etc.;–Rollenspiele zur Motivation von Mitarbeitern. Durchführung von internen Qualitätskontrollmaßnahmen mit anschließendem Erfahrungsaustausch, soweit erforderlich zusammen mit der zuständigen Luftsicherheitsbehörde; bei Aufsichtspersonal für Kontrollkräfte: gezieltes praktisches Üben von Kontrollprozessen mit der örtlichen Sicherheitsausrüstung, um ggf. auch Fragestellungen von nachgeordneten Mitarbeitern beantworten zu können; bei Aufsichtspersonal für die Personengruppen nach Nummer 11.2.3.6 bis 11.2.3.11: Übung von Sicherheitskontrollen der jeweiligen Personengruppen, der angemessenen Reaktion auf die Entdeckung verbotener Gegenstände, von Meldewegen etc.; Rollenspiele zur Motivation von Mitarbeitern.
+2.2.1 Praktische Übungen an der Kontrollstelle
 
-4. Fortbildung von Sicherheitsbeauftragten Die Fortbildungsmaßnahmen gliedern sich in einen theoretischen und einen praktischen Teil. Die Sicherheitsbeauftragten sollen insbesondere in die Lage versetzt werden, Qualitätssicherungsmaßnahmen durchzuführen, auszuwerten und diskutieren zu können. Sie sollen die tatsächlichen und rechtlichen Hintergründe Ihrer Arbeit verstehen, das erforderliche Verständnis für ihre eigene Aufgabenwahrnehmung bei der Entwicklung, Organisation und Durchführung des Systems der Sicherheitsmaßnahmen unter Berücksichtigung der betrieblichen Anforderungen an das Unternehmen sowie die Aufgabenwahrnehmung der anderen im Bereich Luftsicherheit tätigen Personen des Unternehmens und weiterer Unternehmen gewinnen und vertiefen. Das Fachwissen soll auf der Basis der Aufarbeitung aktueller Themen vertieft und die Handlungssicherheit erhöht werden. Der Zeitansatz für den theoretischen Teil umfasst grundsätzlich acht Unterrichtseinheiten und für den praktischen Teil grundsätzlich zwei Unterrichtseinheiten.
+– Wiederholung von spezifischen Kontrollverfahren und Kontrollprozessen, insbesondere das Zusammenwirken der einzelnen Positionen in der Kontrollspur und Verhaltensgrundsätze beim Auffinden von verbotenen Gegenständen;
 
-4.1 Theoretischer Teil der Fortbildung Der theoretische Teil beinhaltet insbesondere folgende Themen: –Austausch über Ergebnisse von behördlichen Qualitätskontroll- und internen Qualitätssicherungsmaßnahmen;–Austausch über die Methodik interner Qualitätssicherung;–Erörterung aktueller Entwicklungen, des aktuellen Lagebildes Luftsicherheit für Wirtschaftsbeteiligte sowie andere Ergebnisse oder Ereignisse, die sich auf die Gefährdung der Luftsicherheit und ggf. auch spezifisch auf den jeweiligen Flughafen auswirken;–Austausch über Neuerungen im Nationalen Luftsicherheitsprogramm (NLSP), den dazugehörigen Anlagen sowie in relevanter EU- und nationaler Gesetzgebung und Rechtsprechung;–örtliche Dienstanweisung;–örtliche Kontrollprozesse und -verfahren, insbesondere unter Berücksichtigung stellentypischer Lagen;–Stärkung des Bewusstseins für die Wichtigkeit der Aufgabe mit dem Ziel, dieses an die Mitarbeiter weitergeben zu können und Kommunikationstraining zum Umgang mit Mitarbeitern (Motivation von Mitarbeitern). Austausch über Ergebnisse von behördlichen Qualitätskontroll- und internen Qualitätssicherungsmaßnahmen; Austausch über die Methodik interner Qualitätssicherung; Erörterung aktueller Entwicklungen, des aktuellen Lagebildes Luftsicherheit für Wirtschaftsbeteiligte sowie andere Ergebnisse oder Ereignisse, die sich auf die Gefährdung der Luftsicherheit und ggf. auch spezifisch auf den jeweiligen Flughafen auswirken; Austausch über Neuerungen im Nationalen Luftsicherheitsprogramm (NLSP), den dazugehörigen Anlagen sowie in relevanter EU- und nationaler Gesetzgebung und Rechtsprechung; örtliche Dienstanweisung; örtliche Kontrollprozesse und -verfahren, insbesondere unter Berücksichtigung stellentypischer Lagen; Stärkung des Bewusstseins für die Wichtigkeit der Aufgabe mit dem Ziel, dieses an die Mitarbeiter weitergeben zu können und Kommunikationstraining zum Umgang mit Mitarbeitern (Motivation von Mitarbeitern).
+– Aufspüren von verbotenen Gegenständen mit geeigneten Kontrollmitteln und Kontrollverfahren;
 
-4.2 Praktischer Teil der Fortbildung Der praktische Teil enthält insbesondere folgende Übungen: –Konkretes Vorgehen beim Feststellen von Mängeln (Mangelbehebung und anschließende Kontrolle, ob die ergriffenen Maßnahmen erfolgreich waren);–Austausch über und Erstellung von Prozessen mit gut funktionierenden Abläufen und Meldewegen;–ggf. Austausch mit der zuständigen Luftsicherheitsbehörde;–Rollenspiele zur Motivation von Mitarbeitern. Konkretes Vorgehen beim Feststellen von Mängeln (Mangelbehebung und anschließende Kontrolle, ob die ergriffenen Maßnahmen erfolgreich waren); Austausch über und Erstellung von Prozessen mit gut funktionierenden Abläufen und Meldewegen; ggf. Austausch mit der zuständigen Luftsicherheitsbehörde; Rollenspiele zur Motivation von Mitarbeitern.
+Zur Verbesserung der Erkennungsleistung von verbotenen Gegenständen sollen die praktischen Inhalte unter der Anwendung der örtlich verwendeten Sicherheitsausrüstung durch einen zertifizierten Ausbilder (Coaching) vermittelt werden. Hierzu gehört insbesondere das praktische Üben der Bilderkennung und -auswertung bei zu kontrollierenden Objekten unter Nutzung von Attrappen verbotener Gegenstände/Sprengstoffattrappen an den entsprechenden Röntgengeräten oder Sprengstoffdetektoren sowie die bedarfsorientierte Nutzung der Bedienerkonsole dieser Sicherheitsausrüstung.
 
-5. Fortbildung von Sprengstoffspürhunde-Teams Die Fortbildung von Sprengstoffspürhunde-Teams erfolgt durch Wiederholungsschulungen im Umfang von sechs Unterrichtseinheiten. Regelungen zum Inhalt werden durch die zuständige Luftsicherheitsbehörde vorgegeben.
+Bei Luftsicherheitskontrollpersonal, welches keine Röntgengeräte oder Sprengstoffdetektoren bedient, ist insbesondere die Anwendung der übrigen Kontrollverfahren und -mittel mit geeigneten Attrappen unter Wiederholung der praktischen Bedienung der Sicherheitsausrüstung zu vermitteln.
+
+2.2.2 Situationstraining
+
+Hier sind insbesondere die Inhalte von 2.1.3 dieser Anlage praktisch zu üben.
+
+2.2.3 Bilderkennungsschulungen und Tests
+
+– Luftsicherheitskontrollpersonal, welches Röntgengeräte oder Sprengstoffdetektoren bedient, muss Bilderkennungsschulungen und Tests im vorgegebenen Umfang absolvieren. Das Luftsicherheitskontrollpersonal soll durch kontinuierliches, realitätsnahes und selbständiges Üben und Lernen mit einer Software oder durch einen zertifizierten Ausbilder seine Fähigkeiten im Bereich der Röntgenbilderkennung ausbauen. Für eine kontinuierliche Leistungssteigerung ist die Ballung von Bilderkennungsschulungen zu vermeiden. Ein zertifizierter Ausbilder muss regelmäßig für konkrete Nachfragen zur Verfügung stehen und bei Bedarf Anleitung sowie Hilfestellung geben.
+
+– Pro Halbjahr ist mindestens ein Test zu absolvieren. Diese Tests sollten nach Ablauf von jeweils sechs Monaten erfolgen. Die Anzahl der Röntgenbilder zur Durchführung der Tests beträgt 20 Bilder. Der Test dauert 20 Minuten.
+
+Der Schulungsverpflichtete überwacht die individuelle Erkennungsleistung (Bilderkennungsschulungen und Tests) für jede Luftsicherheitskontrollperson und stellt sicher, dass diese mindestens bei 75 Prozent liegt (mindestens 75 Prozent der bewerteten Röntgenbilder werden richtig erkannt bzw. die Fehlbewertungsquote liegt bei maximal 25 Prozent). Sofern eine Luftsicherheitskontrollperson über einen Zeitraum von sechs Monaten die Erkennungsleistung nicht erreicht, ist sie zielgerichtet fortzubilden.
+
+Sofern nach Nummer 12.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 die Projektion virtueller Bilder von gefährlichen Gegenständen Inhalt der Fortbildung nach Nummer 11.4.1 des Anhangs der Durchführungsverordnung (EU) 2015/1998 ist, entfällt die Verpflichtung zur Absolvierung des Bilderkennungstrainings für den entsprechenden Zeitraum.
+
+2.3 Inhalt und Umfang der Fortbildungen für Luftsicherheitskontrollpersonal nach Nummer 11.2.3.1 des Anhangs der Durchführungsverordnung (EU) 2015/1998
+
+| Theorie |  |  |
+| --- | --- | --- |
+| 2.1.1 | Grundlagen der Luftsicherheit | 4 UE |
+| 2.1.2 | Sicherheitsausrüstung | 4 UE |
+| 2.1.3 | Soziale Kompetenz | 1 UE |
+| Praktische Übungen |  |  |
+| 2.2.1 | Praktische Übungen an der Kontrollstelle | 10 UE |
+| 2.2.2 | Situationstraining | 2 UE |
+| 2.2.3 | Bilderkennungsschulung und Tests | 27 UE |
+| Gesamt |  | 48 UE |
+
+Bilderkennungsschulungen dürfen einen Zeitansatz von einer Zeitstunde pro Monat nicht unterschreiten. Sofern das Luftsicherheitskontrollpersonal in der Praxis auch 3D-Bilder bewertet, muss dies bei den Bilderkennungsschulungen berücksichtigt werden.
+
+2.4 Inhalt und Umfang der Fortbildungen für Luftsicherheitskontrollpersonal nach Nummer 11.2.3.2 des Anhangs der Durchführungsverordnung (EU) 2015/1998
+
+| Theorie |  |  |
+| --- | --- | --- |
+| 2.1.1 | Grundlagen der Luftsicherheit | 5 UE |
+| 2.1.2 | Sicherheitsausrüstung | 5 UE |
+| 2.1.3 | Soziale Kompetenz | 1 UE |
+| Praktische Übungen |  |  |
+| 2.2.1 | Praktische Übungen an der Kontrollstelle | 10 UE |
+| 2.2.2 | Situationstraining | 1 UE |
+| 2.2.3 | Bilderkennungsschulung und Tests | 16 UE |
+| Gesamt |  | 38 UE |
+
+2.5 Inhalt und Umfang der Fortbildungen für Luftsicherheitskontrollpersonal nach Nummer 11.2.3.3 des Anhangs der Durchführungsverordnung (EU) 2015/1998
+
+| Theorie |  |  |
+| --- | --- | --- |
+| 2.1.1 | Grundlagen der Luftsicherheit | 2 UE |
+| 2.1.2 | Sicherheitsausrüstung | 2 UE |
+| 2.1.3 | Soziale Kompetenz | 1 UE |
+| Praktische Übungen |  |  |
+| 2.2.1 | Praktische Übungen an der Kontrollstelle | 5 UE |
+| 2.2.2 | Situationstraining | 1 UE |
+| 2.2.3 | Bilderkennungsschulung und Tests | 16 UE |
+| Gesamt |  | 27 UE |
+
+2.6 Inhalt und Umfang der Fortbildungen für Luftsicherheitskontrollpersonal nach Nummer 11.2.3.4 des Anhangs der Durchführungsverordnung (EU) 2015/1998
+
+| Theorie |  |  |
+| --- | --- | --- |
+| 2.1.1 | Grundlagen der Luftsicherheit | 4 UE |
+| 2.1.2 | örtliche verwendete Ausrüstung |  |
+| 2.1.3 | Soziale Kompetenz |  |
+| Praktische Übungen |  |  |
+| 2.2.1 | Praktische Übungen an der Kontrollstelle | 5 UE |
+| 2.2.2 | Situationstraining |  |
+| Gesamt |  | 9 UE |
+
+2.7 Inhalt und Umfang der Fortbildungen für Luftsicherheitskontrollpersonal nach Nummer 11.2.3.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998
+
+| Theorie | 5 UE |
+| --- | --- |
+| Praktische Übungen |  |
+
+2.8 Ausnahme für Bilderkennungsschulungen und Tests
+
+Luftsicherheitskontrollpersonal, welches keine Röntgengeräte oder Sprengstoffdetektoren bedient, muss keine Bilderkennungsschulungen und Tests ableisten. Deshalb entfällt in den Tabellen Nummer 2.3 bis 2.5 jeweils der Abschnitt 2.2.3.
+
+3. Fortbildung von Aufsichtspersonal
+
+Die Fortbildungsmaßnahmen gliedern sich in einen theoretischen und einen praktischen Teil.
+
+Das Aufsichtspersonal soll insbesondere in die Lage versetzt werden, durchgeführte Qualitätskontrollmaßnahmen auszuwerten und diskutieren zu können.
+
+Aufsichtspersonal für Luftsicherheitskontrollpersonal soll zudem in die Lage versetzt werden, die Ausgestaltung und Hintergründe der Kontrollprozesse und -verfahren besser zu verstehen, um in der Lage zu sein, diese dem Luftsicherheitskontrollpersonal zu erläutern und das Luftsicherheitskontrollpersonal zu überwachen. Anhand der Erörterung aktueller Themen soll das Fachwissen vertieft werden. Zudem sollen durch das Bearbeiten flughafentypischer oder stellenbezogener Sachverhalte die Kompetenzen vertieft werden.
+
+Die Fortbildung von Aufsichtspersonal für die Personengruppen nach den Nummern 11.2.3.6 bis 11.2.3.11 des Anhangs der Durchführungsverordnung (EU) 2015/1998 zielt darauf ab, dem Sicherheitspersonal die Hintergründe für die anzuwendenden Sicherheitskontrollen besser vermitteln zu können.
+
+Der Zeitansatz für den theoretischen Teil umfasst drei Unterrichtseinheiten und für den praktischen Teil vier Unterrichtseinheiten pro Jahr.
+
+3.1 Theoretischer Teil der Fortbildung
+
+Der theoretische Teil beinhaltet insbesondere folgende Themen:
+
+– Austausch über Ergebnisse von behördlichen und internen Qualitätskontrollmaßnahmen;
+
+– Austausch über die Methodik interner Qualitätssicherung;
+
+– Erörterung aktueller Entwicklungen, des aktuellen Lagebild Luftsicherheit für Wirtschaftsbeteiligte sowie andere Ergebnisse oder Ereignisse, die sich auf die Gefährdung der Luftsicherheit und ggf. auch spezifisch auf den jeweiligen Flughafen auswirken;
+
+– Austausch über Neuerungen im Nationalen Luftsicherheitsprogramm (NLSP), den dazugehörigen Anlagen sowie relevanter EU- und nationaler Gesetzgebung und Rechtsprechung;
+
+– örtliche Dienstanweisung;
+
+– örtliche Kontrollprozesse und -verfahren, insbesondere unter Berücksichtigung flughafentypischer Lagen;
+
+– Stärkung des Bewusstseins für die Wichtigkeit der Aufgabe mit dem Ziel, dieses an die Mitarbeiter weitergeben zu können und Kommunikationstraining zum Umgang mit Mitarbeitern (Motivation von Mitarbeitern).
+
+3.2 Praktischer Teil der Fortbildung
+
+Der praktische Teil enthält insbesondere folgende Übungen:
+
+– Durchführung von internen Qualitätskontrollmaßnahmen mit anschließendem Erfahrungsaustausch, soweit erforderlich zusammen mit der zuständigen Luftsicherheitsbehörde;
+
+– bei Aufsichtspersonal für Kontrollkräfte: gezieltes praktisches Üben von Kontrollprozessen mit der örtlichen Sicherheitsausrüstung, um ggf. auch Fragestellungen von nachgeordneten Mitarbeitern beantworten zu können;
+
+– bei Aufsichtspersonal für die Personengruppen nach Nummer 11.2.3.6 bis 11.2.3.11: Übung von Sicherheitskontrollen der jeweiligen Personengruppen, der angemessenen Reaktion auf die Entdeckung verbotener Gegenstände, von Meldewegen etc.;
+
+– Rollenspiele zur Motivation von Mitarbeitern.
+
+4. Fortbildung von Sicherheitsbeauftragten
+
+Die Fortbildungsmaßnahmen gliedern sich in einen theoretischen und einen praktischen Teil.
+
+Die Sicherheitsbeauftragten sollen insbesondere in die Lage versetzt werden, Qualitätssicherungsmaßnahmen durchzuführen, auszuwerten und diskutieren zu können.
+
+Sie sollen die tatsächlichen und rechtlichen Hintergründe Ihrer Arbeit verstehen, das erforderliche Verständnis für ihre eigene Aufgabenwahrnehmung bei der Entwicklung, Organisation und Durchführung des Systems der Sicherheitsmaßnahmen unter Berücksichtigung der betrieblichen Anforderungen an das Unternehmen sowie die Aufgabenwahrnehmung der anderen im Bereich Luftsicherheit tätigen Personen des Unternehmens und weiterer Unternehmen gewinnen und vertiefen.
+
+Das Fachwissen soll auf der Basis der Aufarbeitung aktueller Themen vertieft und die Handlungssicherheit erhöht werden.
+
+Der Zeitansatz für den theoretischen Teil umfasst grundsätzlich acht Unterrichtseinheiten und für den praktischen Teil grundsätzlich zwei Unterrichtseinheiten.
+
+4.1 Theoretischer Teil der Fortbildung
+
+Der theoretische Teil beinhaltet insbesondere folgende Themen:
+
+– Austausch über Ergebnisse von behördlichen Qualitätskontroll- und internen Qualitätssicherungsmaßnahmen;
+
+– Austausch über die Methodik interner Qualitätssicherung;
+
+– Erörterung aktueller Entwicklungen, des aktuellen Lagebildes Luftsicherheit für Wirtschaftsbeteiligte sowie andere Ergebnisse oder Ereignisse, die sich auf die Gefährdung der Luftsicherheit und ggf. auch spezifisch auf den jeweiligen Flughafen auswirken;
+
+– Austausch über Neuerungen im Nationalen Luftsicherheitsprogramm (NLSP), den dazugehörigen Anlagen sowie in relevanter EU- und nationaler Gesetzgebung und Rechtsprechung;
+
+– örtliche Dienstanweisung;
+
+– örtliche Kontrollprozesse und -verfahren, insbesondere unter Berücksichtigung stellentypischer Lagen;
+
+– Stärkung des Bewusstseins für die Wichtigkeit der Aufgabe mit dem Ziel, dieses an die Mitarbeiter weitergeben zu können und Kommunikationstraining zum Umgang mit Mitarbeitern (Motivation von Mitarbeitern).
+
+4.2 Praktischer Teil der Fortbildung
+
+Der praktische Teil enthält insbesondere folgende Übungen:
+
+– Konkretes Vorgehen beim Feststellen von Mängeln (Mangelbehebung und anschließende Kontrolle, ob die ergriffenen Maßnahmen erfolgreich waren);
+
+– Austausch über und Erstellung von Prozessen mit gut funktionierenden Abläufen und Meldewegen;
+
+– ggf. Austausch mit der zuständigen Luftsicherheitsbehörde;
+
+– Rollenspiele zur Motivation von Mitarbeitern.
+
+5. Fortbildung von Sprengstoffspürhunde-Teams
+
+Die Fortbildung von Sprengstoffspürhunde-Teams erfolgt durch Wiederholungsschulungen im Umfang von sechs Unterrichtseinheiten. Regelungen zum Inhalt werden durch die zuständige Luftsicherheitsbehörde vorgegeben.
 
 6. Muster – Fortbildungsnachweis nach § 31 Absatz 2 und 4
 
-6.1 Muster Einzelnachweis Luftsicherheitsbehörde/DienststelleWappenSchulungsunternehmen/AusbilderFirmenlogo Fortbildungsnachweis nach Nummer 11.4 oder 11.5.2 der Durchführungsverordnung (EU) 2015/1998 Herr/Frau (Vorname, Nachname), geboren am hat im Zeitraum vom bis oder hat am an einer Fortbildung nach Nummer 11.4.1/11.4.3/11.5.2 (zutreffende Fortbildung nennen) der Durchführungsverordnung (EU) 2015/1998 sowie den darauf beruhenden ergänzenden inhaltlichen und zeitlichen nationalen Vorgaben mit Erfolg teilgenommen. Folgende Qualifikation/Qualifikationen liegt/liegen vor: Nummer (zutreffende Schulungen aufzählen) der Durchführungsverordnung (EU) 2015/1998. Durchführungsort: Thema/Inhalt: Ort, Datum, Unterschrift Ausbilder, Zertifikatsnummer Hinweis: Der Fortbildungsnachweis kann auch in englischer Sprache ergänzt werden.
+6.1 Muster Einzelnachweis
 
-6.2 Muster Sammelnachweis Luftsicherheitsbehörde/DienststelleWappenSchulungsunternehmen/AusbilderFirmenlogo Fortbildungsnachweis nach Nummer 11.4 der Durchführungsverordnung (EU) 2015/1998 Nachfolgend genannten Personen haben im Zeitraum vom bis oder haben am an einer Fortbildung gemäß Nummer 11.4.1/11.4.3 (zutreffende Fortbildung nennen) der Durchführungsverordnung (EU) 2015/1998 sowie den darauf beruhenden ergänzenden inhaltlichen und zeitlichen nationalen Vorgaben mit Erfolg teilgenommen. Folgende Qualifikation/Qualifikationen liegt/liegen vor: Nummer (zutreffende Schulungen aufzählen) der Durchführungsverordnung (EU) 2015/1998. Durchführungsort: Thema/Inhalt: Lfd.Nr.NameGeburtsdatum oder z. B. Amtsbezeichnung (bei Behörden)Unterschrift12345usw.Ort, Datum, Unterschrift Ausbilder, Zertifikatsnummer Hinweis: Der Fortbildungsnachweis kann auch in englischer Sprache ergänzt werden.
+| Luftsicherheitsbehörde/Dienststelle | Wappen |
+| --- | --- |
+| Schulungsunternehmen/Ausbilder | Firmenlogo |
 
-### Anlage 7 — (zu den §§ 4 und 5)
+Fortbildungsnachweis
 
-1. Genehmigung von Programmen für computergestützte Schulungen und Fortbildungen Im Rahmen des Genehmigungsverfahrens für computergestützte Schulungsprogramme prüft die zuständige Luftsicherheitsbehörde, ob die computergestützte Schulung die erforderlichen Schulungsinhalte umfasst. Eine technische Prüfung, zum Beispiel hinsichtlich der Einsatzfähigkeit in bestimmten Softwareumgebungen und Betriebssystemen, ist nicht Bestandteil der Prüfung und Genehmigung. Die Genehmigung eines computergestützten Schulungsprogramms wird auf längstens fünf Jahre befristet. Computergestützte Schulungen beziehen sich grundsätzlich auf die Vermittlung theoretischer Kenntnisse, denn sie sind für die Vermittlung praktischer Lerninhalte wenig geeignet. Im Bereich Fortbildung kann die zuständige Luftsicherheitsbehörde jedoch für das Training von praktischen Lerninhalten im Einzelfall computergestützte Schulungen, zum Beispiel zum Anwendungstraining, zulassen. Im Rahmen der Genehmigung von computergestützten Schulungsprogrammen sind auch die Verfahren zum Nachweis der erfolgten Zuverlässigkeitsüberprüfung und Identitätsfeststellung der Schulungsteilnehmer sowie die Gewährleistung der sicheren Übertragung von nicht öffentlich zugänglichen und als Verschlusssache eingestuften Inhalten zu prüfen. Das Schulungsprogramm muss mit inhaltlich aufeinander aufbauenden Lerneinheiten ausgestaltet sein. Zu Beginn jeder Lerneinheit muss ersichtlich sein, welche Themen in der betreffenden Lerneinheit behandelt werden und welches Lernziel erreicht werden soll. Die einzelnen Lerneinheiten sollten direkt ansteuerbar sein. Soweit jedoch die einzelnen Lerneinheiten inhaltlich eng verzahnt sind, sollten einzelne dieser Lerneinheiten nur dann direkt ansteuerbar sein, wenn die vorherigen Lerneinheiten bereits vollständig bearbeitet wurden. Jede Lerneinheit sollte so konzipiert sein, dass sie in fünfzehn bis zwanzig Minuten bearbeitet werden kann. Das Schulungsprogramm muss interaktiv aufgebaut sein, so dass ein bloßes Durchklicken der Lerninhalte ausgeschlossen ist. Dies kann zum Beispiel durch das Bearbeiten von Zwischenfragen, Vervollständigung von Sätzen (Lückentext), die Bearbeitung von Kurzdiagrammen und Zuordnungsübungen erreicht werden. Das Schulungsprogramm sollte folgende didaktische Elemente enthalten: –einfache Navigation,–Informationsblöcke innerhalb einer Lerneinheit,–Audio- und Videosequenzen,–Übungsfälle und Vertiefungsangebote,–Übersichten, Schaubilder, Tabellen,–Merksätze,–Verlinkungen zum Beispiel zu Rechtsnormen,–Glossar und Stichwortsuche und–eine Lesezeichenfunktion. einfache Navigation, Informationsblöcke innerhalb einer Lerneinheit, Audio- und Videosequenzen, Übungsfälle und Vertiefungsangebote, Übersichten, Schaubilder, Tabellen, Merksätze, Verlinkungen zum Beispiel zu Rechtsnormen, Glossar und Stichwortsuche und eine Lesezeichenfunktion. Das Programm hat zum Abschluss einer Lerneinheit jeweils eine Lernstandskontrolle mittels Verständnisfragen zu enthalten. Dabei müssen die Verständnisfragen vollständig richtig beantwortet werden, bevor ein Übergang zur nächsten Lerneinheit möglich ist. Die in § 6 festgelegte Anzahl an Unterrichtseinheiten kann im Falle von computergestützten Schulungen unterschritten werden. Voraussetzung für die Genehmigung eines Schulungsprogramms ist außerdem der Nachweis, dass die zu schulende Person bei der Anwendung des Programms die Möglichkeit hat, Verständnisfragen an den Ausbilder zustellen, die in angemessener Zeit beantwortet werden. Hierfür kommen in Betracht: –die Einrichtung einer Hotline,–elektronische Anfragen,–Zugang zu einem von einem Ausbilder betreuten fachlichen Internet-Forum. die Einrichtung einer Hotline, elektronische Anfragen, Zugang zu einem von einem Ausbilder betreuten fachlichen Internet-Forum.
+nach Nummer 11.4 oder 11.5.2 der Durchführungsverordnung (EU) 2015/1998
 
-2. Zur Identitätsfeststellung der Teilnehmer an einem Schulungsprogramm Um Manipulationen hinsichtlich der Identität der Teilnehmer zu verhindern, sollte deren Identität mindestens einmal täglich zufallsbasiert überprüft werden. Dies kann zum Beispiel durch den Sicherheitsbeauftragten oder durch ein geeignetes technisches Verfahren erfolgen.
+Herr/Frau (Vorname, Nachname), geboren am
 
-3. Zum Schulungsnachweis bei einer computergestützten Schulung Sofern der Schulungsnachweis nach § 8 Absatz 1 Satz 2 automatisiert erstellt wird, ist sicherzustellen, dass die Echtheit des Nachweises überprüft werden kann.
+hat im Zeitraum vom bis oder hat am
+
+an einer Fortbildung nach Nummer 11.4.1/11.4.3/11.5.2 (zutreffende Fortbildung nennen) der Durchführungsverordnung (EU) 2015/1998 sowie den darauf beruhenden ergänzenden inhaltlichen und zeitlichen nationalen Vorgaben mit Erfolg teilgenommen.
+
+Folgende Qualifikation/Qualifikationen liegt/liegen vor: Nummer (zutreffende Schulungen aufzählen) der Durchführungsverordnung (EU) 2015/1998.
+
+Durchführungsort:
+
+Thema/Inhalt:
+
+Ort, Datum, Unterschrift Ausbilder, Zertifikatsnummer
+
+Hinweis: Der Fortbildungsnachweis kann auch in englischer Sprache ergänzt werden.
+
+6.2 Muster Sammelnachweis
+
+| Luftsicherheitsbehörde/Dienststelle | Wappen |
+| --- | --- |
+| Schulungsunternehmen/Ausbilder | Firmenlogo |
+
+Fortbildungsnachweis
+
+nach Nummer 11.4 der Durchführungsverordnung (EU) 2015/1998
+
+Nachfolgend genannten Personen haben im Zeitraum vom bis oder haben am an einer Fortbildung gemäß Nummer 11.4.1/11.4.3 (zutreffende Fortbildung nennen) der Durchführungsverordnung (EU) 2015/1998 sowie den darauf beruhenden ergänzenden inhaltlichen und zeitlichen nationalen Vorgaben mit Erfolg teilgenommen.
+
+Folgende Qualifikation/Qualifikationen liegt/liegen vor: Nummer (zutreffende Schulungen aufzählen) der Durchführungsverordnung (EU) 2015/1998.
+
+Durchführungsort:
+
+Thema/Inhalt:
+
+| Lfd. Nr. | Name | Geburtsdatum oder z. B. Amtsbezeichnung (bei Behörden) | Unterschrift |
+| --- | --- | --- | --- |
+| 1 |  |  |  |
+| 2 |  |  |  |
+| 3 |  |  |  |
+| 4 |  |  |  |
+| 5 |  |  |  |
+| usw. |  |  |  |
+
+Ort, Datum, Unterschrift Ausbilder, Zertifikatsnummer
+
+Hinweis: Der Fortbildungsnachweis kann auch in englischer Sprache ergänzt werden.
+
+### Anlage 7 — (zu den §§ 4 und 5) Computergestützte Schulungen
+
+(Fundstelle: BGBl. 2023 I Nr. 193, S. 45)
+
+1. Genehmigung von Programmen für computergestützte Schulungen und Fortbildungen
+
+Im Rahmen des Genehmigungsverfahrens für computergestützte Schulungsprogramme prüft die zuständige Luftsicherheitsbehörde, ob die computergestützte Schulung die erforderlichen Schulungsinhalte umfasst. Eine technische Prüfung, zum Beispiel hinsichtlich der Einsatzfähigkeit in bestimmten Softwareumgebungen und Betriebssystemen, ist nicht Bestandteil der Prüfung und Genehmigung.
+
+Die Genehmigung eines computergestützten Schulungsprogramms wird auf längstens fünf Jahre befristet.
+
+Computergestützte Schulungen beziehen sich grundsätzlich auf die Vermittlung theoretischer Kenntnisse, denn sie sind für die Vermittlung praktischer Lerninhalte wenig geeignet. Im Bereich Fortbildung kann die zuständige Luftsicherheitsbehörde jedoch für das Training von praktischen Lerninhalten im Einzelfall computergestützte Schulungen, zum Beispiel zum Anwendungstraining, zulassen.
+
+Im Rahmen der Genehmigung von computergestützten Schulungsprogrammen sind auch die Verfahren zum Nachweis der erfolgten Zuverlässigkeitsüberprüfung und Identitätsfeststellung der Schulungsteilnehmer sowie die Gewährleistung der sicheren Übertragung von nicht öffentlich zugänglichen und als Verschlusssache eingestuften Inhalten zu prüfen.
+
+Das Schulungsprogramm muss mit inhaltlich aufeinander aufbauenden Lerneinheiten ausgestaltet sein. Zu Beginn jeder Lerneinheit muss ersichtlich sein, welche Themen in der betreffenden Lerneinheit behandelt werden und welches Lernziel erreicht werden soll.
+
+Die einzelnen Lerneinheiten sollten direkt ansteuerbar sein. Soweit jedoch die einzelnen Lerneinheiten inhaltlich eng verzahnt sind, sollten einzelne dieser Lerneinheiten nur dann direkt ansteuerbar sein, wenn die vorherigen Lerneinheiten bereits vollständig bearbeitet wurden. Jede Lerneinheit sollte so konzipiert sein, dass sie in fünfzehn bis zwanzig Minuten bearbeitet werden kann.
+
+Das Schulungsprogramm muss interaktiv aufgebaut sein, so dass ein bloßes Durchklicken der Lerninhalte ausgeschlossen ist. Dies kann zum Beispiel durch das Bearbeiten von Zwischenfragen, Vervollständigung von Sätzen (Lückentext), die Bearbeitung von Kurzdiagrammen und Zuordnungsübungen erreicht werden.
+
+Das Schulungsprogramm sollte folgende didaktische Elemente enthalten:
+
+– einfache Navigation,
+
+– Informationsblöcke innerhalb einer Lerneinheit,
+
+– Audio- und Videosequenzen,
+
+– Übungsfälle und Vertiefungsangebote,
+
+– Übersichten, Schaubilder, Tabellen,
+
+– Merksätze,
+
+– Verlinkungen zum Beispiel zu Rechtsnormen,
+
+– Glossar und Stichwortsuche und
+
+– eine Lesezeichenfunktion.
+
+Das Programm hat zum Abschluss einer Lerneinheit jeweils eine Lernstandskontrolle mittels Verständnisfragen zu enthalten. Dabei müssen die Verständnisfragen vollständig richtig beantwortet werden, bevor ein Übergang zur nächsten Lerneinheit möglich ist.
+
+Die in § 6 festgelegte Anzahl an Unterrichtseinheiten kann im Falle von computergestützten Schulungen unterschritten werden.
+
+Voraussetzung für die Genehmigung eines Schulungsprogramms ist außerdem der Nachweis, dass die zu schulende Person bei der Anwendung des Programms die Möglichkeit hat, Verständnisfragen an den Ausbilder zustellen, die in angemessener Zeit beantwortet werden. Hierfür kommen in Betracht:
+
+– die Einrichtung einer Hotline,
+
+– elektronische Anfragen,
+
+– Zugang zu einem von einem Ausbilder betreuten fachlichen Internet-Forum.
+
+2. Zur Identitätsfeststellung der Teilnehmer an einem Schulungsprogramm
+
+Um Manipulationen hinsichtlich der Identität der Teilnehmer zu verhindern, sollte deren Identität mindestens einmal täglich zufallsbasiert überprüft werden. Dies kann zum Beispiel durch den Sicherheitsbeauftragten oder durch ein geeignetes technisches Verfahren erfolgen.
+
+3. Zum Schulungsnachweis bei einer computergestützten Schulung
+
+Sofern der Schulungsnachweis nach § 8 Absatz 1 Satz 2 automatisiert erstellt wird, ist sicherzustellen, dass die Echtheit des Nachweises überprüft werden kann.

@@ -20,11 +20,19 @@ Zur Untersuchung von in § 43 Absatz 1 Satz 2 des Lebensmittel- und Futtermittel
 
 3. Personen mit naturwissenschaftlichen Universitätsabschlüssen, wenn sie durch geeignete Unterlagen einschlägige Fach- und Rechtskenntnisse nachweisen. Die zuständige Behörde kann sich die Unterlagen erläutern lassen.
 
+Eine Zulassung setzt voraus, dass die in Satz 1 genannten Personen
+
+1. eine zweijährige Untersuchungs- und Beurteilungserfahrung in dem beantragten Untersuchungsgebiet unter Berücksichtigung der in Anlage 1 genannten Anforderungen nachweisen,
+
+2. über ein Prüflaboratorium nach § 5 verfügen, das eine für das beantragte Untersuchungsgebiet entsprechende Akkreditierung aufweist.
+
 (2) Personen, die in einem Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum (Niederlassungsstaat) zur Ausübung des Berufes als Gegenprobensachverständiger niedergelassen sind und die in Deutschland dauerhaft als Gegenprobensachverständige tätig werden wollen, sind unter den Voraussetzungen des Absatzes 1 zuzulassen, soweit dieser Beruf oder die Ausbildung hierzu in dem Niederlassungsstaat
 
 1. durch Rechts- oder Verwaltungsvorschriften geregelt ist oder
 
 2. nicht durch Rechts- oder Verwaltungsvorschriften geregelt ist, wenn sie den Beruf mindestens zwei Jahre während der vorhergehenden zehn Jahre im Niederlassungsstaat ausgeübt haben und im Besitz eines oder mehrerer Befähigungs- oder Ausbildungsnachweise sind, die bescheinigen, dass der Inhaber auf die Ausübung des Berufs des Gegenprobensachverständigen vorbereitet wurde.
+
+Für Personen aus einem Niederlassungsstaat, die in Deutschland den Beruf des Gegenprobensachverständigen vorübergehend und gelegentlich im Rahmen der Dienstleistungserbringung ausüben wollen, gilt § 4.
 
 (3) Als Gegenprobensachverständige dürfen Personen nicht zugelassen werden,
 
@@ -49,6 +57,8 @@ Zur Untersuchung von in § 43 Absatz 1 Satz 2 des Lebensmittel- und Futtermittel
 4. ein Führungszeugnis nach § 30 Absatz 1 des Bundeszentralregistergesetzes in der Fassung der Bekanntmachung vom 21. September 1984 (BGBl. I S. 1229; 1985 I S. 195), das zuletzt durch Artikel 3 Absatz 2 des Gesetzes vom 17. Juli 2009 (BGBl. I S. 2062) geändert worden ist,
 
 5. eine Erklärung des Antragstellers, dass bei ihm kein Ausschlussgrund nach § 2 Absatz 3 vorliegt und dass die Tätigkeit als Gegenprobensachverständige oder Gegenprobensachverständiger unabhängig und frei von einem Interessenkonflikt ausgeführt werden kann.
+
+Ferner sind die Anschrift des Hauptsitzes der oder des Gegenprobensachverständigen und die Anschrift des Sitzes des jeweils nach § 5 akkreditierten Prüflaboratoriums sowie dessen von der Akkreditierungsstelle im Sinne des § 1 Absatz 1 Satz 1 des Akkreditierungsstellengesetzes vergebene Registrierungsnummer anzugeben.
 
 (3) Handelt es sich bei dem Antragsteller um eine Person nach § 2 Absatz 2 Satz 1, sind dem Antrag die Unterlagen nach Absatz 2 Satz 1 Nummer 1 bis 3 und 5 beizufügen, die Angaben nach Satz 2 zu machen und, sofern die für die Zulassung zuständige Behörde dies zur sachgerechten Bearbeitung des Antrages auf Zulassung als erforderlich ansieht, die Dokumente in beglaubigter Übersetzung beizufügen.
 
@@ -100,11 +110,15 @@ Private Sachverständige, die vor dem 20. August 2009 über eine Zulassung für 
 
 2. falls sich aus der Kennzeichnung des Erzeugnisses ein Wirtschaftsbeteiligter nicht ergeben muss, den unmittelbaren Lieferanten des Erzeugnisses, soweit dieser seinen Sitz in einem Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum hat,
 
+über die erfolgte Probenahme und den Ort der Aufbewahrung der zurückgelassenen Probe unverzüglich schriftlich oder elektronisch zu unterrichten.
+
 (2) Ist der nach Absatz 1 Unterrichtete nicht der Hersteller, hat dieser unverzüglich
 
 1. den Hersteller oder,
 
 2. soweit er den Hersteller nicht kennt, seinen unmittelbaren Lieferanten des Erzeugnisses,
+
+soweit dieser seinen Sitz in einem Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum hat, über die erfolgte Probenahme und den Ort der Aufbewahrung der zurückgelassenen Probe zu unterrichten. Über die Unterrichtung sind Nachweise zu führen und auf Anforderung der nach Absatz 1 zuständigen Behörde vorzulegen; die Nachweise sind ein Jahr lang aufzubewahren. Ist der nach Satz 1 Nummer 2 Unterrichtete nicht der Hersteller, gelten Satz 1 und 2 entsprechend.
 
 (3) Die zuständige Behörde hat dem Hersteller auf Nachfrage Auskunft über die Zielrichtung der Untersuchung zu erteilen.
 
@@ -118,7 +132,9 @@ Ordnungswidrig im Sinne des § 60 Absatz 2 Nummer 26 Buchstabe b des Lebensmitte
 
 3. entgegen § 7 Absatz 2 Satz 2, auch in Verbindung mit Satz 3, einen Nachweis nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vorlegt oder aufbewahrt.
 
-### Anlage 1 — (zu § 2 Absatz 1)
+### Anlage 1 — (zu § 2 Absatz 1) Anforderungen an die fachgerechte Untersuchung und Beurteilung von Gegen- oder Zweitproben
+
+(Fundstelle: BGBl. I 2009, 2855)
 
 1. Prüfung der Unverletztheit des amtlichen Siegels und der Veränderungen der Gegen- oder Zweitprobe bzw. ihrer Verpackung,
 
@@ -130,7 +146,23 @@ Ordnungswidrig im Sinne des § 60 Absatz 2 Nummer 26 Buchstabe b des Lebensmitte
 
 5. Zusammenfassung und Freigabe der Einzelergebnisse aus Untersuchungen zu Untersuchungsprotokollen entsprechend den Vorgaben der Norm DIN EN ISO/IEC 17025:2005 in der jeweils gültigen Fassung,
 
-6. Aufnahme in die Gutachten insbesondere von a)Name der oder des Gegenprobensachverständigen,b)Angabe der Zulassung gemäß § 3 Absatz 6,c)Angabe des Geltungsbereiches der Akkreditierung,d)Angabe der Kenn-Nummer des betreffenden Prüflaboratoriums,e)technische Angaben zu den Untersuchungsergebnissen entsprechend den Angaben in Prüfberichten akkreditierter Prüflaboratorien,f)Beurteilung der für das Gutachten relevanten Werte der Untersuchungsprotokolle,g)Kenntlichmachung der im Unterauftrag vergebenen Einzeluntersuchungen sowie Angabe des Namens und der Kenn-Nummer des Unterauftragnehmers,h)Erklärung zur Übernahme der fachlichen Gesamtverantwortung für das Gutachten sowie zur unparteilichen Durchführung der Gegenprobenuntersuchungen, Name der oder des Gegenprobensachverständigen, Angabe der Zulassung gemäß § 3 Absatz 6, Angabe des Geltungsbereiches der Akkreditierung, Angabe der Kenn-Nummer des betreffenden Prüflaboratoriums, technische Angaben zu den Untersuchungsergebnissen entsprechend den Angaben in Prüfberichten akkreditierter Prüflaboratorien, Beurteilung der für das Gutachten relevanten Werte der Untersuchungsprotokolle, Kenntlichmachung der im Unterauftrag vergebenen Einzeluntersuchungen sowie Angabe des Namens und der Kenn-Nummer des Unterauftragnehmers, Erklärung zur Übernahme der fachlichen Gesamtverantwortung für das Gutachten sowie zur unparteilichen Durchführung der Gegenprobenuntersuchungen,
+6. Aufnahme in die Gutachten insbesondere von
+
+a) Name der oder des Gegenprobensachverständigen,
+
+b) Angabe der Zulassung gemäß § 3 Absatz 6,
+
+c) Angabe des Geltungsbereiches der Akkreditierung,
+
+d) Angabe der Kenn-Nummer des betreffenden Prüflaboratoriums,
+
+e) technische Angaben zu den Untersuchungsergebnissen entsprechend den Angaben in Prüfberichten akkreditierter Prüflaboratorien,
+
+f) Beurteilung der für das Gutachten relevanten Werte der Untersuchungsprotokolle,
+
+g) Kenntlichmachung der im Unterauftrag vergebenen Einzeluntersuchungen sowie Angabe des Namens und der Kenn-Nummer des Unterauftragnehmers,
+
+h) Erklärung zur Übernahme der fachlichen Gesamtverantwortung für das Gutachten sowie zur unparteilichen Durchführung der Gegenprobenuntersuchungen,
 
 7. Aufbewahrung der für die Untersuchung und Bewertung der Gegen- oder Zweitprobe relevanten Aufzeichnungen über einen Zeitraum von fünf Jahren,
 
@@ -138,9 +170,11 @@ Ordnungswidrig im Sinne des § 60 Absatz 2 Nummer 26 Buchstabe b des Lebensmitte
 
 ### Anlage 2 — (weggefallen)
 
-### Anlage 3 — (zu § 3 Absatz 5)
+### Anlage 3 — (zu § 3 Absatz 5) Verpflichtungserklärung
 
-Herr/Frau ................
+(Fundstelle: BGBl. I 2009, 2856)
+
+Herr/Frau ................ geb. am: ................ in: ................ verpflichtet sich hiermit
 
 – zu einer unparteiischen Durchführung der Gegen- oder Zweitprobenuntersuchung,
 

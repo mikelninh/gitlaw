@@ -3,6 +3,7 @@
 **Abkürzung:** LupinenV 2026
 **Ausfertigungsdatum:** 2026-03-27
 **Stand:** Die V tritt gem. § 3 mWv 1.7.2026 außer Kraft
+**Status:** Seit 2026-07-01 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

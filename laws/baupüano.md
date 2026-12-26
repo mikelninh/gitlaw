@@ -11,6 +11,45 @@ Auf der Grundlage der §§ 25 Abs. 1 und 82 Abs. 2 und Abs. 4 des Gesetzes vom 2
 
 ### Inhaltsübersicht
 
+| Erster Teil |  |  |  |
+| --- | --- | --- | --- |
+|  | Bauvorlagen |  |  |
+| § 1 | Allgemeines |  |  |
+| § 2 | Lageplan |  |  |
+| § 3 | Bauzeichnungen |  |  |
+| § 4 | Baubeschreibung |  |  |
+| § 5 | Standsicherheitsnachweis und andere bautechnische Nachweise |  |  |
+| § 6 | Bauvorlagen für den Abbruch baulicher Anlagen |  |  |
+| § 7 | Bauvorlagen beim Vorbescheid |  |  |
+| § 8 | Bauvorlagen für Typengenehmigungen |  |  |
+| § 9 | Bauvorlagen für die Ausführungsgenehmigung Fliegender Bauten |  |  |
+| § 10 | Bauvorlagen für Werbeanlagen und Warenautomaten |  |  |
+| § 11 | Antrag und Unterlagen für die Genehmigung von Grundstücksteilungen |  |  |
+| Zweiter Teil |  |  |  |
+|  | Bautechnische Prüfung von Bauvorhaben |  |  |
+|  |  | Erster Abschnitt |  |
+|  |  |  | Prüfämter und Prüfingenieure |
+| § 12 | Prüfämter und Prüfingenieure |  |  |
+| § 13 | Umfang der Zulassung, Niederlassung |  |  |
+| § 14 | Voraussetzungen der Zulassung |  |  |
+| § 15 | Zulassungsverfahren |  |  |
+| § 16 | Gutachten, Gutachterausschuß |  |  |
+| § 17 | Erlöschen, Rücknahme und Widerruf der Zulassung |  |  |
+|  |  | Zweiter Abschnitt |  |
+|  |  |  | Bautechnische Prüfungen |
+| § 18 | Übertragung von Prüfaufgaben |  |  |
+| § 19 | Erteilung von Prüfaufträgen |  |  |
+| § 20 | Ausführung von Prüfaufträgen |  |  |
+| § 21 | Typenprüfung - Prüfung Fliegender Bauten |  |  |
+| Dritter Teil |  |  |  |
+|  | Überwachung |  |  |
+| § 22 | Überwachungspflicht |  |  |
+| § 23 | Überwachungsverfahren und Überwachungsstellen |  |  |
+| § 24 | Überwachungszeichen |  |  |
+| Vierter Teil |  |  |  |
+|  | Schlußvorschrift |  |  |
+| § 25 | Inkrafttreten |  |  |
+
 ## Erster Teil: Bauvorlagen
 
 ### § 1 — Allgemeines
@@ -101,9 +140,41 @@ Auf der Grundlage der §§ 25 Abs. 1 und 82 Abs. 2 und Abs. 4 des Gesetzes vom 2
 
 1. die Gründung der geplanten baulichen Anlage und, soweit erforderlich, die Gründungen benachbarter baulicher Anlagen,
 
-2. die Grundrisse aller Geschosse mit Angabe der vorgesehenen Nutzung der Räume und mit Einzeichnung dera)Treppen, b)lichten Durchgangsmaße sowie Art und Anordnung der Türen an und in Rettungswegen, c)Schornsteine, d)Räume für die Aufstellung von Feuerstätten und die Brennstofflagerung unter Angabe der dafür vorgesehenen Nennwärmeleistung und Lagermenge, e)ortsfesten Behälter für schädliche oder brennbare Flüssigkeiten oder für verflüssigte oder nicht verflüssigte Gase, f)Aufzugsschächte und der nutzbaren Grundfläche der Fahrkörbe von Personenaufzügen, g)Lüftungsleitungen, Installationsschächte und Abfallschächte, soweit sie baugenehmigungsbedürftig sind, h)Bäder und Toilettenräume, die Entwässerungsgrundleitungen sowie die Entwässerungseinrichtungen unterhalb der Rückstauebene, i)Feuermelde- und Feuerlöscheinrichtungen mit Angabe ihrer Art, Treppen, lichten Durchgangsmaße sowie Art und Anordnung der Türen an und in Rettungswegen, Schornsteine, Räume für die Aufstellung von Feuerstätten und die Brennstofflagerung unter Angabe der dafür vorgesehenen Nennwärmeleistung und Lagermenge, ortsfesten Behälter für schädliche oder brennbare Flüssigkeiten oder für verflüssigte oder nicht verflüssigte Gase, Aufzugsschächte und der nutzbaren Grundfläche der Fahrkörbe von Personenaufzügen, Lüftungsleitungen, Installationsschächte und Abfallschächte, soweit sie baugenehmigungsbedürftig sind, Bäder und Toilettenräume, die Entwässerungsgrundleitungen sowie die Entwässerungseinrichtungen unterhalb der Rückstauebene, Feuermelde- und Feuerlöscheinrichtungen mit Angabe ihrer Art,
+2. die Grundrisse aller Geschosse mit Angabe der vorgesehenen Nutzung der Räume und mit Einzeichnung der
 
-3. die Schnitte, aus denen auch ersichtlich sind-die Höhenlage des Erdgeschoßfußbodens über NN, -die Höhe des Fußbodens des höchstgelegenen Aufenthaltsraumes über der Geländeoberfläche (§ 2 Abs. 3 BauO), -die Geschoßhöhen und die lichten Raumhöhen, -der Verlauf der Treppen und Rampen mit ihrem Steigungsverhältnis, -der Anschnitt der vorhandenen und der geplanten Geländeoberfläche, -das Maß H je Außenwand in dem zur Bestimmung der Abstandflächen erforderlichen Umfang (§ 6 Abs. 4 BauO), soweit dieses nicht im Lageplan oder in den Ansichten angegeben ist, -Dachhöhen und Dachneigungen, die Höhenlage des Erdgeschoßfußbodens über NN, die Höhe des Fußbodens des höchstgelegenen Aufenthaltsraumes über der Geländeoberfläche (§ 2 Abs. 3 BauO), die Geschoßhöhen und die lichten Raumhöhen, der Verlauf der Treppen und Rampen mit ihrem Steigungsverhältnis, der Anschnitt der vorhandenen und der geplanten Geländeoberfläche, das Maß H je Außenwand in dem zur Bestimmung der Abstandflächen erforderlichen Umfang (§ 6 Abs. 4 BauO), soweit dieses nicht im Lageplan oder in den Ansichten angegeben ist, Dachhöhen und Dachneigungen,
+a) Treppen,
+
+b) lichten Durchgangsmaße sowie Art und Anordnung der Türen an und in Rettungswegen,
+
+c) Schornsteine,
+
+d) Räume für die Aufstellung von Feuerstätten und die Brennstofflagerung unter Angabe der dafür vorgesehenen Nennwärmeleistung und Lagermenge,
+
+e) ortsfesten Behälter für schädliche oder brennbare Flüssigkeiten oder für verflüssigte oder nicht verflüssigte Gase,
+
+f) Aufzugsschächte und der nutzbaren Grundfläche der Fahrkörbe von Personenaufzügen,
+
+g) Lüftungsleitungen, Installationsschächte und Abfallschächte, soweit sie baugenehmigungsbedürftig sind,
+
+h) Bäder und Toilettenräume, die Entwässerungsgrundleitungen sowie die Entwässerungseinrichtungen unterhalb der Rückstauebene,
+
+i) Feuermelde- und Feuerlöscheinrichtungen mit Angabe ihrer Art,
+
+3. die Schnitte, aus denen auch ersichtlich sind
+
+- die Höhenlage des Erdgeschoßfußbodens über NN,
+
+- die Höhe des Fußbodens des höchstgelegenen Aufenthaltsraumes über der Geländeoberfläche (§ 2 Abs. 3 BauO),
+
+- die Geschoßhöhen und die lichten Raumhöhen,
+
+- der Verlauf der Treppen und Rampen mit ihrem Steigungsverhältnis,
+
+- der Anschnitt der vorhandenen und der geplanten Geländeoberfläche,
+
+- das Maß H je Außenwand in dem zur Bestimmung der Abstandflächen erforderlichen Umfang (§ 6 Abs. 4 BauO), soweit dieses nicht im Lageplan oder in den Ansichten angegeben ist,
+
+- Dachhöhen und Dachneigungen,
 
 4. die Ansichten der geplanten baulichen Anlage mit dem Anschluß an Nachbargebäude unter Angabe von Baustoffen und Farben sowie der Geländeoberfläche und des Straßengefälles.
 
@@ -153,8 +224,7 @@ Auf der Grundlage der §§ 25 Abs. 1 und 82 Abs. 2 und Abs. 4 des Gesetzes vom 2
 
 6. Anzahl der Arbeitskräfte, ihre fachliche Eignung sowie Art und Umfang ihrer Tätigkeiten.
 
-### § 5 — Standsicherheitsnachweis und andere bautechnische
-Nachweise
+### § 5 — Standsicherheitsnachweis und andere bautechnische Nachweise
 
 (1) Für die Prüfung der Standsicherheit sind eine Darstellung des gesamten statischen Systems, die erforderlichen Konstruktionszeichnungen und die erforderlichen Berechnungen vorzulegen. Berechnungen und Zeichnungen müssen übereinstimmen und gleiche Positionsangaben haben.
 
@@ -172,6 +242,8 @@ Nachweise
 
 - eine Beschreibung der baulichen Anlage nach ihrer wesentlichen Konstruktion und des vorgesehenen Abbruchvorganges mit Angabe der für den Abbruch vorgesehenen Sicherungsmaßnahmen
 
+beizufügen.
+
 (2) § 1 Abs. 2 bis 6 gilt sinngemäß.
 
 ### § 7 — Bauvorlagen beim Vorbescheid
@@ -188,8 +260,7 @@ Nachweise
 
 (3) § 1 Abs. 4 bis 6 gilt sinngemäß.
 
-### § 9 — Bauvorlagen für die Ausführungsgenehmigung
-Fliegender Bauten
+### § 9 — Bauvorlagen für die Ausführungsgenehmigung Fliegender Bauten
 
 (1) Dem Antrag auf Erteilung der Ausführungsgenehmigung Fliegender Bauten nach § 75 BauO brauchen nur die in § 1 Abs. 1 Ziffern 2., 3. und 4. genannten Bauvorlagen beigefügt zu werden. Die Baubeschreibung muß ausreichende Angaben über die Konstruktion, den Aufbau und den Betrieb Fliegender Bauten enthalten.
 
@@ -245,8 +316,7 @@ Fliegender Bauten
 
 (5) Für die Warenautomaten gelten die Absätze 1 bis 5 sinngemäß.
 
-### § 11 — Antrag und Unterlagen für die Genehmigung von
-Grundstücksteilungen
+### § 11 — Antrag und Unterlagen für die Genehmigung von Grundstücksteilungen
 
 Der Antrag auf Genehmigung einer Grundstücksteilung muß insbesondere enthalten:
 
@@ -281,6 +351,8 @@ Der Antrag auf Genehmigung einer Grundstücksteilung muß insbesondere enthalten
 2. Massivbau
 
 3. Holzbau.
+
+Die Zulassung kann für eine oder mehrere Fachrichtungen ausgesprochen werden.
 
 (2) Die Zulassung für eine Fachrichtung schließt die Berechtigung zur Prüfung einzelner Bauteile mit geringem Schwierigkeitsgrad der anderen Fachrichtungen nicht aus.
 
@@ -332,7 +404,13 @@ g) nicht genügend Gewähr dafür bietet, daß er neben der Prüftätigkeit ande
 
 1. ein Lebenslauf mit lückenloser Angabe des fachlichen Werdeganges bis zum Zeitpunkt der Antragstellung,
 
-2. die Nachweise nach § 14 Abs. 1 Ziffern 1., 3., 4. und 7., insbesonderea)beglaubigte Abschriften des Abschlußzeugnisses der Hochschule und aller Zeugnisse über die bisherige Tätigkeit, b)ein Nachweis, daß der Antragsteller die nach § 14 Abs. 1 Ziffern 3. und 7. geforderten Voraussetzungen erfüllt hat; dabei sind Ort, Zeit, Ausführungsart, Bauherr, die Art der vom Antragsteller geleisteten Arbeiten bei schwierigen Bauvorhaben und die Stellen oder Personen anzugeben, die die vom Antragsteller aufgestellten technischen Vorlagen geprüft haben, c)ein Verzeichnis von Personen, die über die Eignung des Antragstellers Auskunft geben können; hierbei ist anzugeben, bei welchem Vorhaben und zu welcher Zeit der Antragsteller mit diesen Personen zusammengearbeitet hat, beglaubigte Abschriften des Abschlußzeugnisses der Hochschule und aller Zeugnisse über die bisherige Tätigkeit, ein Nachweis, daß der Antragsteller die nach § 14 Abs. 1 Ziffern 3. und 7. geforderten Voraussetzungen erfüllt hat; dabei sind Ort, Zeit, Ausführungsart, Bauherr, die Art der vom Antragsteller geleisteten Arbeiten bei schwierigen Bauvorhaben und die Stellen oder Personen anzugeben, die die vom Antragsteller aufgestellten technischen Vorlagen geprüft haben, ein Verzeichnis von Personen, die über die Eignung des Antragstellers Auskunft geben können; hierbei ist anzugeben, bei welchem Vorhaben und zu welcher Zeit der Antragsteller mit diesen Personen zusammengearbeitet hat,
+2. die Nachweise nach § 14 Abs. 1 Ziffern 1., 3., 4. und 7., insbesondere
+
+a) beglaubigte Abschriften des Abschlußzeugnisses der Hochschule und aller Zeugnisse über die bisherige Tätigkeit,
+
+b) ein Nachweis, daß der Antragsteller die nach § 14 Abs. 1 Ziffern 3. und 7. geforderten Voraussetzungen erfüllt hat; dabei sind Ort, Zeit, Ausführungsart, Bauherr, die Art der vom Antragsteller geleisteten Arbeiten bei schwierigen Bauvorhaben und die Stellen oder Personen anzugeben, die die vom Antragsteller aufgestellten technischen Vorlagen geprüft haben,
+
+c) ein Verzeichnis von Personen, die über die Eignung des Antragstellers Auskunft geben können; hierbei ist anzugeben, bei welchem Vorhaben und zu welcher Zeit der Antragsteller mit diesen Personen zusammengearbeitet hat,
 
 3. ein Führungszeugnis,
 
@@ -468,7 +546,11 @@ e) der nach § 15 Abs. 2 Ziff. 7. geforderte Versicherungsschutz nicht mehr best
 
 (1) Das Überwachungsverfahren erfolgt nach
 
-(2) Als Überwachungsstellen gelten zugelassene (akkreditierte) Überwachungsgemeinschaften (Güteschutzgemeinschaften), amtliche Materialprüfämter und sonstige Prüfstellen. Die Akkreditierung erfolgt durch das Zentrale Prüfamt für Bautechnik nach Konsultation mit der territorial zuständigen Bauaufsichtsbehörde. Das Verzeichnis der Überwachungsstellen und deren Prüfgebiete sind jährlich im Mitteilungsblatt des Zentralen Prüfamtes für Bautechnik zu veröffentlichen.
+DIN 18.200 - Überwachung (Güteüberwachung) von Baustoffen, Bauteilen und Bauarten; Allgemeine Grundsätze
+
+Die Überwachung erfolgt auf der Grundlage eines Überwachungsvertrages zwischen Überwachungsstelle und Herstellerbetrieb. Die abgeschlossenen Verträge bedürfen zum bauaufsichtlichen Wirksamwerden der Zustimmung des Zentralen Prüfamtes für Bautechnik, welches einen Mustervertrag auf Anforderung zur Verfügung stellt. Für die Durchführung des Überwachungsverfahrens bei Überwachungsgemeinschaften gelten die Regelungen des Zentralen Prüfamtes für Bautechnik.
+
+(2) Als Überwachungsstellen gelten zugelassene (akkreditierte) Überwachungsgemeinschaften (Güteschutzgemeinschaften), amtliche Materialprüfämter und sonstige Prüfstellen. Die Akkreditierung erfolgt durch das Zentrale Prüfamt für Bautechnik nach Konsultation mit der territorial zuständigen Bauaufsichtsbehörde. Das Verzeichnis der Überwachungsstellen und deren Prüfgebiete sind jährlich im Mitteilungsblatt des Zentralen Prüfamtes für Bautechnik zu veröffentlichen. Für die Akkreditierung ist ein formloser Antrag an das Zentrale Prüfamt für Bautechnik einzureichen. Dem Antrag sind beizufügen:
 
 a) die Satzung der Überwachungsstelle,
 
@@ -477,6 +559,8 @@ b) die Unterlagen über das Überwachungsverfahren,
 c) die Nachweise über die Erfüllung der Akkreditierungskriterien wie "Rechtliche Identifizierbarkeit", "Technische Kompetenz", "Räumlichkeiten und (Labor-) Einrichtungen", "Personal" und "Unparteilichkeit, Unabhängigkeit, Integrität",
 
 d) als Vorschlag der Entwurf des einzuführenden Bildzeichens bzw. die Wortbezeichnung der Überwachungsstelle und die Darstellung der Einordnung des Bildzeichens bzw. der Wortbezeichnung in das einheitliche Überwachungszeichen gemäß § 24.
+
+Zugelassene Überwachungsstellen anderer Länder werden anerkannt, wenn diese gegenüber dem Zentralen Prüfamt für Bautechnik die Einhaltung der Zulassungsbedingungen auf geeignete Weise nachweisen. Die Akkreditierung ist gebührenpflichtig. Ein Rechtsanspruch auf Akkreditierung besteht nicht.
 
 ### § 24 — Überwachungszeichen
 
@@ -498,4 +582,84 @@ Diese Anordnung tritt mit ihrer Veröffentlichung in Kraft.
 
 ### Schlußformel
 
-### Anlage — zur BauVorl-/BauPrüf-/ÜbAO (zu § 2 Abs. 4, § 3 Abs. 4)
+Der Minister für Bauwesen, Städtebau und Wohnungswirtschaft
+
+### Anlage — zur BauVorl-/BauPrüf-/ÜbAO (zu § 2 Abs. 4, § 3 Abs. 4) Zeichen für Bauvorlagen
+
+Fundstelle des Originaltextes: GBl. I 1990 Nr. 57, S. 1406 - 1408
+
+1. Lageplan
+
+1.1. Vorhandene öffentliche Verkehrsflächen
+
+... (nicht darstellbar)
+
+1.2. Festgesetzte, aber noch nicht vorhandene Verkehrsflächen
+
+... (nicht darstellbar)
+
+1.3. Vorhandene bauliche Anlagen
+
+... (nicht darstellbar)
+
+1.4. Geplante bauliche Anlagen
+
+... (nicht darstellbar)
+
+1.5. Zu beseitigende bauliche Anlagen
+
+... (nicht darstellbar)
+
+1.6. Öffentliche Grünflächen
+
+... (nicht darstellbar)
+
+Für die Darstellung der jeweiligen Grünflächen Parkanlage ... (nicht darstellbar) Camping- und Wochenendplatz ... (nicht darstellbar) Badeplatz ... (nicht darstellbar) Friedhof ... (nicht darstellbar) Dauerkleingärten ... (nicht darstellbar) Sportplatz ... (nicht darstellbar) Kinderspielflächen ... (nicht darstellbar)
+
+1.7. Grenzen des Grundstücks
+
+... (nicht darstellbar)
+
+1.8. Begrenzung von Abstandflächen
+
+... (nicht darstellbar)
+
+1.9. Flächen, die von Baulasten betroffen sind
+
+... (nicht darstellbar)
+
+2. Bauzeichnungen
+
+2.1. Vorhandene Bauteile
+
+... (nicht darstellbar)
+
+2.2. Vorgesehene Bauteile
+
+... (nicht darstellbar)
+
+2.3. Zu beseitigende Bauteile
+
+... (nicht darstellbar)
+
+3. Grundstücksentwässerung
+
+3.1. Vorhandene Anlagen
+
+Schmutzwasserleitung
+
+Regenwasserleitung
+
+Mischwasserleitung
+
+... (nicht darstellbar)
+
+3.2. Geplante Anlagen
+
+Schmutzwasserleitung
+
+Regenwasserleitung
+
+Mischwasserleitung
+
+... (nicht darstellbar)

@@ -20,6 +20,8 @@
 
 3. Rechtsverordnungen auf Grund der in Nummer 1 bezeichneten Vorschriften auch erlassen werden können, um Regelungen im Sinne des § 1 Absatz 1 sachgerecht durchzuführen, einschließlich der Wahrnehmung der in den in Absatz 1 bezeichneten Rechtsakten der Europäischen Union enthaltenen Optionen für die Mitgliedstaaten, soweit die Ausübung der Optionen für die Durchführung der Regelungen im Sinne des § 1 Absatz 1 sachdienlich sind, es sei denn, in diesem Gesetz wird etwas anderes geregelt.
 
+Satz 1 Nummer 3 gilt nicht für die Einführung von Direktzahlungen und die Flexibilität zwischen den Säulen der Gemeinsamen Agrarpolitik der Europäischen Union.
+
 ### § 2 — Dauergrünland
 
 Als Dauergrünland im Sinne des Artikels 4 Absatz 1 Buchstabe h der Verordnung (EU) Nr. 1307/2013 gelten auch Flächen, die abgeweidet werden können und einen Teil der etablierten lokalen Praktiken darstellen, wo Gras und andere Grünfutterpflanzen traditionell nicht in Weidegebieten vorherrschen.
@@ -132,7 +134,15 @@ Ein Betriebsinhaber kann gleichwertige Methoden nach Maßgabe des Artikels 43 Ab
 
 2. zur Umwandlung von Ackerland in Grünland nach Artikel 39 der Verordnung (EG) Nr. 1698/2005 des Rates vom 20. September 2005 über die Förderung der Entwicklung des ländlichen Raums durch den Europäischen Landwirtschaftsfonds für die Entwicklung des ländlichen Raums (ELER) (ABl. L 277 vom 21.10.2005, S. 1) in der jeweils geltenden Fassung oder
 
-3. zur Beibehaltung von Grünland, das durch Umwandlung von Ackerland in Grünland im Rahmen einer Verpflichtung nach a)der Verordnung (EWG) Nr. 2078/92,b)den Artikeln 22 bis 24 der Verordnung (EG) Nr. 1257/1999 des Rates vom 17. Mai 1999 über die Förderung der Entwicklung des ländlichen Raums durch den Europäischen Ausrichtungs- und Garantiefonds für die Landwirtschaft (EAGFL) und zur Änderung bzw. Aufhebung bestimmter Verordnungen (ABl. L 160 vom 26.6.1999, S. 80) in der jeweils geltenden Fassung oderc)Artikel 39 der Verordnung (EG) Nr. 1698/2005entstanden ist und seither fortlaufend Gegenstand von Verpflichtungen zur Beibehaltung von Grünland nach den vorstehend genannten Vorschriften oder Artikel 28 der Verordnung (EU) Nr. 1305/2013 ist. der Verordnung (EWG) Nr. 2078/92, den Artikeln 22 bis 24 der Verordnung (EG) Nr. 1257/1999 des Rates vom 17. Mai 1999 über die Förderung der Entwicklung des ländlichen Raums durch den Europäischen Ausrichtungs- und Garantiefonds für die Landwirtschaft (EAGFL) und zur Änderung bzw. Aufhebung bestimmter Verordnungen (ABl. L 160 vom 26.6.1999, S. 80) in der jeweils geltenden Fassung oder Artikel 39 der Verordnung (EG) Nr. 1698/2005
+3. zur Beibehaltung von Grünland, das durch Umwandlung von Ackerland in Grünland im Rahmen einer Verpflichtung nach
+
+a) der Verordnung (EWG) Nr. 2078/92,
+
+b) den Artikeln 22 bis 24 der Verordnung (EG) Nr. 1257/1999 des Rates vom 17. Mai 1999 über die Förderung der Entwicklung des ländlichen Raums durch den Europäischen Ausrichtungs- und Garantiefonds für die Landwirtschaft (EAGFL) und zur Änderung bzw. Aufhebung bestimmter Verordnungen (ABl. L 160 vom 26.6.1999, S. 80) in der jeweils geltenden Fassung oder
+
+c) Artikel 39 der Verordnung (EG) Nr. 1698/2005
+
+entstanden ist und seither fortlaufend Gegenstand von Verpflichtungen zur Beibehaltung von Grünland nach den vorstehend genannten Vorschriften oder Artikel 28 der Verordnung (EU) Nr. 1305/2013 ist.
 
 (2a) Beabsichtigt ein Betriebsinhaber die Nutzung einer Fläche, die als umweltsensibles Dauergrünland im Sinne des Absatzes 1 nach Maßgabe des Artikels 45 Absatz 1 Unterabsatz 3 der Verordnung (EU) Nr. 1307/2013 nicht gepflügt oder umgewandelt werden darf, so zu ändern, dass sie keine landwirtschaftliche Fläche im Sinne des Artikels 4 Absatz 1 Buchstabe e der Verordnung (EU) Nr. 1307/2013 ist, wird die Bestimmung dieser Fläche als umweltsensibel nach Absatz 1 auf seinen Antrag aufgehoben, wenn
 
@@ -141,6 +151,8 @@ Ein Betriebsinhaber kann gleichwertige Methoden nach Maßgabe des Artikels 43 Ab
 2. im Fall der Durchführung eines nach § 34 Absatz 6 Satz 1 des Bundesnaturschutzgesetzes anzeigepflichtigen Projekts die Anzeige des Betriebsinhabers innerhalb der nach § 34 Absatz 6 Satz 3 des Bundesnaturschutzgesetzes einzuhaltenden Frist weder zu einer behördlichen Untersagung des Projekts noch zu einer Beschränkung, die die beabsichtigte Nutzung ausschließt, geführt hat oder
 
 3. in einem anderen als in den Nummern 1 und 2 genannten Fall Rechtsvorschriften, insbesondere die §§ 33 und 34 des Bundesnaturschutzgesetzes, oder Verpflichtungen gegenüber öffentlichen Stellen der beabsichtigten Nutzung nicht entgegenstehen und diese mit den für das jeweilige Gebiet festgelegten naturschutzrechtlichen Erhaltungszielen vereinbar ist.
+
+Der Antrag auf Aufhebung der Bestimmung einer Fläche als umweltsensibel ist zusammen mit dem Antrag auf Genehmigung der Umwandlung des Dauergrünlands nach § 16 Absatz 3 zu stellen. Wird einer der beiden Anträge abgelehnt, gilt der andere Antrag ebenfalls als abgelehnt.
 
 (2b) Für eine bis zum 27. Oktober 2016 vorgenommene, mit den sonstigen Vorschriften vereinbare Änderung der Nutzung einer nach Absatz 1 umweltsensiblen Dauergrünlandfläche derart, dass die Fläche keine landwirtschaftliche Fläche im Sinne des Artikels 4 Absatz 1 Buchstabe e der Verordnung (EU) Nr. 1307/2013 ist, gilt die Bestimmung als umweltsensibel als zum Zeitpunkt der Änderung der Nutzung aufgehoben. Der Betriebsinhaber hat der zuständigen Behörde eine bis zum 27. Oktober 2016 vorgenommene Änderung der Nutzung mitzuteilen.
 
@@ -167,6 +179,32 @@ Ein Betriebsinhaber kann gleichwertige Methoden nach Maßgabe des Artikels 43 Ab
 2. im Fall von anderem Dauergrünland als dem in Nummer 1 genannten, das ab dem Jahr 2015 neu entstanden ist,
 
 3. im Fall von anderem Dauergrünland als dem in den Nummern 1 und 2 genannten, wenn in derselben Region nach Absatz 1 eine andere Fläche mit der entsprechenden Hektarzahl als Dauergrünland angelegt wird.
+
+Abweichend von Satz 2 Nummer 2 ist Dauergrünland, das auf Grund
+
+1. von Vorschriften über die Erhaltung des Dauergrünlands bei der Zahlung für dem Klima- und Umweltschutz förderliche Landbewirtschaftungsmethoden oder
+
+2. von Vorschriften über die Erhaltung des Dauergrünlands zur Durchführung des Artikels 6 Absatz 2 der Verordnung (EG) Nr. 73/2009 des Rates vom 19. Januar 2009 mit gemeinsamen Regeln für Direktzahlungen im Rahmen der Gemeinsamen Agrarpolitik und mit bestimmten Stützungsregelungen für Inhaber landwirtschaftlicher Betriebe und zur Änderung der Verordnungen (EG) Nr. 1290/2005, (EG) Nr. 247/2006, (EG) Nr. 378/2007 sowie zur Aufhebung der Verordnung (EG) Nr. 1782/2003 (ABl. L 30 vom 31.1.2009, S. 16) in der jeweils geltenden Fassung oder des Artikels 93 Absatz 3 der Verordnung (EU) Nr. 1306/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 über die Finanzierung, die Verwaltung und das Kontrollsystem der Gemeinsamen Agrarpolitik und zur Aufhebung der Verordnungen (EWG) Nr. 352/78, (EG) Nr. 165/94, (EG) Nr. 2799/98, (EG) Nr. 814/2000, (EG) Nr. 1290/2005 und (EG) Nr. 485/2008 des Rates (ABl. L 347 vom 20.12.2013, S. 549) in der jeweils geltenden Fassung
+
+angelegt worden ist, Dauergrünland im Sinne des Satzes 2 Nummer 3. Abweichend von Satz 2 Nummer 3 wird die Genehmigung ohne Pflicht zur Neuanlage von Dauergrünland erteilt, wenn
+
+1. dies
+
+a) aus Gründen des öffentlichen Interesses oder
+
+b) zur Vermeidung einer unzumutbaren Härte unter Abwägung der berechtigten Einzelinteressen und der Interessen des Natur- und Umweltschutzes
+
+erforderlich ist oder
+
+2. die Nutzung der Fläche derart geändert werden soll, dass die Fläche keine landwirtschaftliche Fläche im Sinne des Artikels 4 Absatz 1 Buchstabe e der Verordnung (EU) Nr. 1307/2013 ist.
+
+Eine Genehmigung nach Satz 2, auch in Verbindung mit Satz 4, wird jedoch nicht erteilt, wenn
+
+1. andere Rechtsvorschriften einer Umwandlung entgegenstehen,
+
+2. im Fall der Durchführung eines nach anderen Rechtsvorschriften genehmigungspflichtigen Vorhabens die erforderliche Genehmigung nicht erteilt ist oder
+
+3. der Betriebsinhaber Verpflichtungen gegenüber öffentlichen Stellen hat, die einer Umwandlung entgegenstehen.
 
 (4) Sobald der nach Artikel 45 Absatz 2 der Verordnung (EU) Nr. 1307/2013 ermittelte Dauergrünlandanteil in einer Region um mehr als 5 Prozent im Vergleich zu dem nach Absatz 2 Satz 2 bekannt gemachten Referenzanteil abgenommen hat, macht die zuständige Behörde dies im Bundesanzeiger bekannt.
 
@@ -224,9 +262,27 @@ Ein Betriebsinhaber kann gleichwertige Methoden nach Maßgabe des Artikels 43 Ab
 
 (4) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, um Regelungen im Sinne des § 1 Absatz 1 zur Gewährleistung der Beibehaltung des Dauergrünlandanteils sachgerecht durchzuführen, durch Rechtsverordnung mit Zustimmung des Bundesrates Vorschriften zu erlassen über die Rückumwandlung anderer umgewandelter Dauergrünlandflächen als der in § 15 Absatz 1 genannten Dauergrünlandflächen, soweit
 
-1. die Umwandlung entgegen a)§ 16 Absatz 3 oder 5 oderb)einer Rechtsverordnung nach Absatz 2 oder 3 § 16 Absatz 3 oder 5 oder einer Rechtsverordnung nach Absatz 2 oder 3 erfolgt ist oder
+1. die Umwandlung entgegen
+
+a) § 16 Absatz 3 oder 5 oder
+
+b) einer Rechtsverordnung nach Absatz 2 oder 3
+
+erfolgt ist oder
 
 2. der Anteil von Flächen mit Dauergrünland auf Ebene der jeweiligen Region um mehr als 5 Prozent im Vergleich zum Referenzanteil abgenommen hat.
+
+Diese Vorschriften können insbesondere umfassen:
+
+1. Vorschriften über die Verpflichtung des Betriebsinhabers zur Rückumwandlung umgewandelten Dauergrünlands,
+
+2. Grundsätze über Maßgaben für eine Rückumwandlung,
+
+3. Vorschriften über das Verfahren,
+
+4. Vorschriften zur Ermittlung des Umfangs der rückumzuwandelnden Flächen,
+
+5. Vorschriften über die Möglichkeit einer Neuanlage von Dauergrünland an anderer Stelle in derselben Region nach § 16 Absatz 1.
 
 ### § 18 — Flächennutzung im Umweltinteresse
 
@@ -251,6 +307,8 @@ Ein Betriebsinhaber kann gleichwertige Methoden nach Maßgabe des Artikels 43 Ab
 2. die Festlegung anderer als der in Artikel 46 Absatz 2 der Verordnung (EU) Nr. 1307/2013 bezeichneten Flächenarten, die nach Regelungen in einem Rechtsakt der Europäischen Kommission nach Artikel 46 Absatz 9 Buchstabe b der Verordnung (EU) Nr. 1307/2013 ergänzt werden können, als im Umweltinteresse genutzte Flächen einschließlich der Festlegung weiterer Kriterien für die Einstufung dieser Flächenarten als im Umweltinteresse genutzte Flächen,
 
 3. die Heranziehung von Umrechnungsfaktoren zur Berechnung der Gesamthektarfläche der im Umweltinteresse genutzten Flächen des Betriebs.
+
+Die Ermächtigung nach Satz 1 Nummer 1 gilt bei Flächen der in Artikel 46 Absatz 2 Buchstabe j der Verordnung (EU) Nr. 1307/2013 bezeichneten Flächenart für Kriterien hinsichtlich des Einsatzes von Düngemitteln sowie von Pflanzenschutzmitteln mit der Maßgabe, dass nur Regelungen für die vorbezeichnete Flächenart getroffen werden, die eine Startdüngung und Pflanzenschutz nach guter fachlicher Praxis zulassen.
 
 ## Unterabschnitt 3: Zahlung für Junglandwirte
 
@@ -335,3 +393,22 @@ In Rechtsverordnungen auf Grund der in § 1 Absatz 2 Satz 1 Nummer 1 bezeichnete
 Dieses Gesetz tritt am Tag nach der Verkündung in Kraft.
 
 ### Anlage — (zu § 9 Absatz 2, 4 und 5)
+
+(Fundstelle: BGBl. I 2014, 905)
+
+| Region | Faktor für das Jahr |  |  |
+| --- | --- | --- | --- |
+| 2015 | 2017 | 2018 |  |
+| Baden-Württemberg | 0,8974 | 0,9316 | 0,9658 |
+| Bayern | 1,0492 | 1,0328 | 1,0164 |
+| Brandenburg und Berlin | 0,8884 | 0,9256 | 0,9628 |
+| Hessen | 0,8717 | 0,9145 | 0,9572 |
+| Mecklenburg-Vorpommern | 0,9682 | 0,9788 | 0,9894 |
+| Niedersachsen und Bremen | 1,0654 | 1,0436 | 1,0218 |
+| Nordrhein-Westfalen | 1,0456 | 1,0304 | 1,0152 |
+| Rheinland-Pfalz | 0,8590 | 0,9060 | 0,9530 |
+| Saarland | 0,8594 | 0,9062 | 0,9531 |
+| Sachsen | 1,0428 | 1,0286 | 1,0143 |
+| Sachsen-Anhalt | 1,0410 | 1,0274 | 1,0137 |
+| Schleswig-Holstein und Hamburg | 1,0434 | 1,0289 | 1,0145 |
+| Thüringen | 1,0102 | 1,0068 | 1,0034 |

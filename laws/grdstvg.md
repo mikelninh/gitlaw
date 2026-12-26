@@ -2,7 +2,7 @@
 
 **Abkürzung:** GrdstVG
 **Ausfertigungsdatum:** 1961-07-28
-**Stand:** Zuletzt geändert durch Art. 108 G v. 17.12.2008 I 2586
+**Stand:** Zuletzt geändert durch Art. 16 G v. 22.6.2026 I Nr. 192
 
 ---
 
@@ -92,7 +92,13 @@ Die Genehmigung ist zu erteilen, wenn
 
 6. ein Grundstück zur Vermeidung einer Enteignung oder einer bergrechtlichen Grundabtretung an denjenigen veräußert wird, zu dessen Gunsten es enteignet werden könnte oder abgetreten werden müßte, oder ein Grundstück an denjenigen veräußert wird, der das Eigentum auf Grund gesetzlicher Verpflichtung übernehmen muß;
 
-7. Ersatzland erworben wird, soweita)der Erwerber auf das Ersatzland zur Sicherung seiner Existenz oder zur Aufrechterhaltung seines persönlich bewirtschafteten Betriebes angewiesen ist oder b)das Ersatzland zur Erfüllung dem Erwerber wesensgemäß obliegender Aufgaben zu dienen bestimmt ist und es sich bei dem Ersatzland nicht um einen land- oder forstwirtschaftlichen Betrieb handelt; c)eine Gemeinde oder ein Gemeindeverband das Ersatzland zur alsbaldigen Verpachtung oder Veräußerung an einen bestimmten von ihr oder von ihm verdrängten Landwirt benötigt. der Erwerber auf das Ersatzland zur Sicherung seiner Existenz oder zur Aufrechterhaltung seines persönlich bewirtschafteten Betriebes angewiesen ist oder das Ersatzland zur Erfüllung dem Erwerber wesensgemäß obliegender Aufgaben zu dienen bestimmt ist und es sich bei dem Ersatzland nicht um einen land- oder forstwirtschaftlichen Betrieb handelt; eine Gemeinde oder ein Gemeindeverband das Ersatzland zur alsbaldigen Verpachtung oder Veräußerung an einen bestimmten von ihr oder von ihm verdrängten Landwirt benötigt.
+7. Ersatzland erworben wird, soweit
+
+a) der Erwerber auf das Ersatzland zur Sicherung seiner Existenz oder zur Aufrechterhaltung seines persönlich bewirtschafteten Betriebes angewiesen ist oder
+
+b) das Ersatzland zur Erfüllung dem Erwerber wesensgemäß obliegender Aufgaben zu dienen bestimmt ist und es sich bei dem Ersatzland nicht um einen land- oder forstwirtschaftlichen Betrieb handelt;
+
+c) eine Gemeinde oder ein Gemeindeverband das Ersatzland zur alsbaldigen Verpachtung oder Veräußerung an einen bestimmten von ihr oder von ihm verdrängten Landwirt benötigt.
 
 ### § 9
 
@@ -154,8 +160,7 @@ Die Genehmigung ist zu erteilen, wenn
 
 Liegen die Voraussetzungen vor, unter denen nach dem Reichssiedlungsgesetz das Vorkaufsrecht ausgeübt werden kann, so hat die Genehmigungsbehörde, bevor sie über den Antrag auf Genehmigung entscheidet, den Vertrag der Siedlungsbehörde zur Herbeiführung einer Erklärung über die Ausübung des Vorkaufsrechts durch die vorkaufsberechtigte Stelle vorzulegen.
 
-## ZWEITER ABSCHNITT: Gerichtliche Zuweisung eines
-Betriebes
+## ZWEITER ABSCHNITT: Gerichtliche Zuweisung eines Betriebes
 
 ### § 13
 
@@ -239,6 +244,8 @@ Im Verfahren vor der Genehmigungsbehörde werden Gebühren und Auslagen nicht er
 
 2. eine Auflage nicht erfüllt, die bei der Genehmigung eines Rechtsgeschäfts nach diesem Gesetz oder nach den bisherigen Vorschriften über den Verkehr mit land- und forstwirtschaftlichen Grundstücken gemacht worden ist,
 
+kann durch Festsetzung von Zwangsgeld, auch wiederholt, angehalten werden, der Aufforderung oder Auflage nachzukommen. Das Zwangsgeld wird auf Antrag der Genehmigungsbehörde durch das Gericht verhängt. Es muß, bevor es festgesetzt wird, angedroht werden.
+
 (2) Das einzelne Zwangsgeld darf den Betrag von fünfhundert Euro nicht übersteigen.
 
 ### § 25
@@ -253,8 +260,7 @@ Im Verfahren vor der Genehmigungsbehörde werden Gebühren und Auslagen nicht er
 
 ### (XXXX) §§ 27 bis 30
 
-## FÜNFTER ABSCHNITT: Zusatz-, Übergangs- und
-Schlußvorschriften
+## FÜNFTER ABSCHNITT: Zusatz-, Übergangs- und Schlußvorschriften
 
 ### § 31
 

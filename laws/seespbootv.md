@@ -8,6 +8,43 @@
 
 ### Inhaltsübersicht
 
+| Abschnitt 1 |  |
+| --- | --- |
+|  | Allgemeine Bestimmungen |
+| § 1 | Geltungsbereich |
+| § 2 | Begriffsbestimmungen |
+| Abschnitt 2 |  |
+|  | Inbetriebnahme von Sportbooten oder Wassermotorrädern |
+| § 3 | CE-Kennzeichnung |
+| § 4 | Kennzeichnung von Wassermotorrädern im Inland |
+| Abschnitt 3 |  |
+|  | Vermietung von Sportbooten oder Wassermotorrädern im Inland |
+| § 5 | Bootszeugnis |
+| § 6 | Zulassungsverfahren |
+| § 7 | Vermietung |
+| § 8 | Amtliche Kennzeichen |
+| § 9 | Unterhaltung |
+| § 10 | Besichtigung der Betriebsstätte und der Sportboote oder Wassermotorräder |
+| § 11 | Pflichten des Unternehmers |
+| § 12 | Pflichten der Mieter und Bootsführer |
+| § 13 | Beschränkungen und Ausnahmen |
+| Abschnitt 4 |  |
+|  | Gewerbsmäßige Folgenutzung im Inland |
+| § 14 | Sicherheitszeugnis |
+| § 15 | Fahrerlaubnis |
+| Abschnitt 5 |  |
+|  | Schlussvorschriften für Sportboote und Wassermotorräder im Inland |
+| § 16 | Ordnungswidrigkeiten |
+| § 17 | Überwachung |
+| Abschnitt 6 |  |
+|  | Sportboote unter deutscher Flagge im Ausland |
+| § 18 | Vermietung im Ausland |
+| § 19 | Gewerbsmäßige Folgenutzung im Ausland |
+| Anlage 1 | Bootszeugnis (§ 5) |
+| Anlage 2 | Untersuchungsumfang (§ 6 Abs. 1) |
+| Anlage 3 | Abnahmeprotokoll für Sportboote/Wassermotorräder (§ 6 Abs. 2) |
+| Anlage 4 | Besetzung bei gewerbsmäßiger Folgenutzung (§ 15 Absatz 3) |
+
 ## Abschnitt 1: Allgemeine Bestimmungen
 
 ### § 1 — Geltungsbereich
@@ -32,28 +69,49 @@
 
 (1) Im Sinne dieser Verordnung sind
 
-1. Sportboote Wasserfahrzeuge im Sinne der Richtlinie 2013/53/EU des Europäischen Parlaments und des Rates vom 20. November 2013 über Sportboote und Wassermotorräder und zur Aufhebung der Richtlinie 94/25/EG (ABl. L 354 vom 28.12.2013, S. 90; L 297 vom 13.11.2015, S. 9), die zu Sport- und Freizeitzwecken bestimmt sind,
+1. Sportboote
 
-2. Sport- und Freizeitzwecke die nicht gewerbsmäßige Nutzung eines Wasserfahrzeugs zu wassersportlichen Aktivitäten, zur Fortbewegung, zur Erholung oder zum Vergnügen an Bord; Sport- und Freizeitzwecke liegen nicht vor bei kulturellen, politischen, religiösen, wissenschaftlichen, künstlerischen, wohltätigen und humanitären Aktivitäten oder vergleichbaren ideellen Zwecken,
+Wasserfahrzeuge im Sinne der Richtlinie 2013/53/EU des Europäischen Parlaments und des Rates vom 20. November 2013 über Sportboote und Wassermotorräder und zur Aufhebung der Richtlinie 94/25/EG (ABl. L 354 vom 28.12.2013, S. 90; L 297 vom 13.11.2015, S. 9), die zu Sport- und Freizeitzwecken bestimmt sind,
 
-3. große Sportboote Sportboote mit Kajüte und Übernachtungsmöglichkeiten, die für Fahrten seewärts der Basislinie (Küstenmeer, küstennahe Seegewässer, Hohe See) geeignet und bestimmt sind, insbesondere Segel- und Motoryachten,
+2. Sport- und Freizeitzwecke
 
-4. kleine Sportboote Sportboote, die für Fahrten binnenwärts der Basislinie (andere Gewässer) oder in Strandnähe geeignet und bestimmt sind, insbesondere offene Segel-, Motor-, Ruder-, Falt-, Schlauch- und Wassertretboote,
+die nicht gewerbsmäßige Nutzung eines Wasserfahrzeugs zu wassersportlichen Aktivitäten, zur Fortbewegung, zur Erholung oder zum Vergnügen an Bord; Sport- und Freizeitzwecke liegen nicht vor bei kulturellen, politischen, religiösen, wissenschaftlichen, künstlerischen, wohltätigen und humanitären Aktivitäten oder vergleichbaren ideellen Zwecken,
 
-5. Wassermotorräder Wasserfahrzeuge mit weniger als vier Meter Länge, die einen Verbrennungsmotor mit Strahlpumpenantrieb als Hauptantriebsquelle verwenden und die dazu ausgelegt sind, von einer oder mehreren Personen gefahren zu werden, die nicht in, sondern auf dem Rumpf sitzen, stehen oder knien,
+3. große Sportboote
 
-6. Vermietung die gegen Entgelt erfolgende Überlassung eines Sportbootes oder Wassermotorrades zum Gebrauch an laufend wechselnde Mieter ohne Gestellung eines Bootsführers oder einer Besatzung und ohne dass der Mieter das Sportboot gewerbsmäßig nutzt,
+Sportboote mit Kajüte und Übernachtungsmöglichkeiten, die für Fahrten seewärts der Basislinie (Küstenmeer, küstennahe Seegewässer, Hohe See) geeignet und bestimmt sind, insbesondere Segel- und Motoryachten,
 
-7. gewerbsmäßige Nutzung die öffentlich einem unbestimmten Personenkreis mit einer gewissen Regelmäßigkeit angebotene Beförderung von Personen oder Ladung gegen Entgelt oder die Erbringung von Dienstleistungen gegen Entgelt einschließlich der Sportausbildung, ohne Vermietung zu sein; eine Gewinnerzielungsabsicht ist nicht erforderlich,
+4. kleine Sportboote
 
-8. Sportausbildung die Ausbildung zum Führen von Sportbooten auf Grundlage eines schriftlichen Lehrprogramms, insbesondere zum Erwerb des Sportbootführerschein nach der Sportbootführerscheinverordnung oder eines Befähigungsnachweises nach der Sportseeschifferscheinverordnung,
+Sportboote, die für Fahrten binnenwärts der Basislinie (andere Gewässer) oder in Strandnähe geeignet und bestimmt sind, insbesondere offene Segel-, Motor-, Ruder-, Falt-, Schlauch- und Wassertretboote,
 
-9. anerkannte Organisation eine nach der Richtlinie 2009/15/EG anerkannte Klassifikationsgesellschaft, mit der ein Auftragsverhältnis im Sinne des Artikels 5 Absatz 2 der Richtlinie 2009/15/EG begründet worden ist,
+5. Wassermotorräder
+
+Wasserfahrzeuge mit weniger als vier Meter Länge, die einen Verbrennungsmotor mit Strahlpumpenantrieb als Hauptantriebsquelle verwenden und die dazu ausgelegt sind, von einer oder mehreren Personen gefahren zu werden, die nicht in, sondern auf dem Rumpf sitzen, stehen oder knien,
+
+6. Vermietung
+
+die gegen Entgelt erfolgende Überlassung eines Sportbootes oder Wassermotorrades zum Gebrauch an laufend wechselnde Mieter ohne Gestellung eines Bootsführers oder einer Besatzung und ohne dass der Mieter das Sportboot gewerbsmäßig nutzt,
+
+7. gewerbsmäßige Nutzung
+
+die öffentlich einem unbestimmten Personenkreis mit einer gewissen Regelmäßigkeit angebotene Beförderung von Personen oder Ladung gegen Entgelt oder die Erbringung von Dienstleistungen gegen Entgelt einschließlich der Sportausbildung, ohne Vermietung zu sein; eine Gewinnerzielungsabsicht ist nicht erforderlich,
+
+8. Sportausbildung
+
+die Ausbildung zum Führen von Sportbooten auf Grundlage eines schriftlichen Lehrprogramms, insbesondere zum Erwerb des Sportbootführerschein nach der Sportbootführerscheinverordnung oder eines Befähigungsnachweises nach der Sportseeschifferscheinverordnung,
+
+9. anerkannte Organisation
+
+eine nach der Richtlinie 2009/15/EG anerkannte Klassifikationsgesellschaft, mit der ein Auftragsverhältnis im Sinne des Artikels 5 Absatz 2 der Richtlinie 2009/15/EG begründet worden ist,
+
+10. Berufsgenossenschaft
+
+die Dienststelle Schiffssicherheit bei der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation.
 
 (2) Für die Begriffe „Küstengewässer“, „küstennahe Seegewässer” und „weltweite Fahrt” ist § 1 Absatz 2 der Sportseeschifferscheinverordnung in der Fassung der Bekanntmachung vom 3. März 1998 (BGBl. I S. 394), die zuletzt durch Artikel 4 der Verordnung vom 7. April 2010 (BGBl. I S. 399) geändert worden ist, in der jeweils geltenden Fassung anzuwenden.
 
-## Abschnitt 2: Inbetriebnahme von Sportbooten oder
-Wassermotorrädern
+## Abschnitt 2: Inbetriebnahme von Sportbooten oder Wassermotorrädern
 
 ### § 3 — CE-Kennzeichnung
 
@@ -69,8 +127,7 @@ Soweit Sportboote, die nach dem 15. Juni 1998 erstmals auf den Markt der Europä
 
 (4) Absatz 1 gilt nicht für Wassermotorräder, die durch Führen einer Flagge oder durch Aufschriften als Wasserrettungsfahrzeuge einer als gemeinnützig anerkannten Körperschaft gekennzeichnet sind.
 
-## Abschnitt 3: Vermietung von Sportbooten oder
-Wassermotorrädern im Inland
+## Abschnitt 3: Vermietung von Sportbooten oder Wassermotorrädern im Inland
 
 ### § 5 — Bootszeugnis
 
@@ -85,6 +142,8 @@ Wassermotorrädern im Inland
 1. das Wasserfahrzeug seine Eigenschaft als Sportboot im Sinne dieser Verordnung verliert oder wesentliche Ausrüstungsgegenstände funktionsuntüchtig oder nicht mehr vorhanden sind oder
 
 2. das Sportboot mit Gestellung eines Bootsführers oder einer Besatzung oder zum Zweck der gewerbsmäßigen Nutzung vermietet wird und nicht über ein gültiges Sicherheitszeugnis nach § 14 verfügt.
+
+Die §§ 48, 49 des Verwaltungsverfahrensgesetzes bleiben unberührt. Ein wegen Rücknahme oder Widerruf ungültig gewordenes Bootszeugnis ist von der Zulassungsbehörde einzuziehen.
 
 (5) Zulassungsbehörde ist das Wasserstraßen- und Schifffahrtsamt, in dessen Bezirk das Sportboot oder Wassermotorrad seinen ständigen Liegeplatz hat oder in dem sich die Betriebsstätte des Unternehmers befindet.
 
@@ -156,6 +215,8 @@ Ein Sportboot oder Wassermotorrad darf nur vermietet werden, wenn es
 
 3. Kinder unter zwölf Jahren.
 
+An Jugendliche unter 16 Jahren darf ein großes Sportboot nicht übergeben werden.
+
 (2) Absatz 1 Nr. 3 ist nicht anzuwenden, wenn die Übergabe eines Sportbootes zu Ausbildungszwecken erforderlich ist und der Gebrauch des Sportbootes unter der Aufsicht einer Person erfolgt, die mindestens 18 Jahre alt und Schwimmer ist.
 
 (3) Ein Sportboot, das mit einem Motorantrieb ausgerüstet ist, oder ein Wassermotorrad darf der Unternehmer nur an Personen übergeben, die nach der Sportbootführerscheinverordnung vom 3. Mai 2017 (BGBl. I S. 1016) in der jeweils geltenden Fassung zum Führen eines Sportbootes oder Wassermotorrads berechtigt sind.
@@ -175,6 +236,8 @@ Ein Sportboot oder Wassermotorrad darf nur vermietet werden, wenn es
 5. ein Kind unter zwölf Jahren in einem Sportboot oder Wassermotorrad nur mitgenommen wird, wenn ein Benutzer mindestens 18 Jahre alt und Schwimmer ist,
 
 6. bei kleinen Sportbooten das Ein- und Aussteigen an der Betriebsstätte überwacht und die Benutzer vor Fahrtantritt auf örtliche Besonderheiten (z. B. Tidezeiten, Strömungen) hingewiesen werden.
+
+Der Unternehmer ist berechtigt, zur Feststellung des Alters des Benutzers die Vorlage des Personalausweises und zur Feststellung der Schwimmkunde eine schriftliche Erklärung zu verlangen.
 
 (6) Der Unternehmer hat an der Betriebsstätte ein zur Rettung geeignetes fahrbereites motorisiertes Boot und einen Rettungsring mit einer Tragfähigkeit von mindestens 14,5 Kilogramm bereitzuhalten. Dies gilt nicht im Falle des § 10 Abs. 2.
 
@@ -216,8 +279,7 @@ Wenn die örtlichen Verhältnisse der Gewässer oder die Sicherheit und Leichtig
 
 (4) Die Absätze 1 bis 3 gelten entsprechend für Wasserfahrzeuge mit einem Sicherheitszeugnis, das vor dem 30. November 2024 nach § 14 der See-Sportbootverordnung ausgestellt worden ist, auch wenn das Sicherheitszeugnis nach dem 30. November 2024 erneuert wird.
 
-## Abschnitt 5: Schlussvorschriften für Sportboote und
-Wassermotorräder im Inland
+## Abschnitt 5: Schlussvorschriften für Sportboote und Wassermotorräder im Inland
 
 ### § 16 — Ordnungswidrigkeiten
 
@@ -225,11 +287,51 @@ Wassermotorräder im Inland
 
 1. als Bootsführer oder Unternehmer entgegen § 3 oder § 4 ein Sportboot oder ein Wassermotorrad in Betrieb nimmt,
 
-2. als Unternehmera)einer vollziehbaren Auflage nach § 5 Abs. 2 zuwiderhandelt,b)entgegen § 7 Nr. 2 ein Sportboot oder Wassermotorrad vermietet,c)entgegen § 8 Abs. 1 Satz 1 oder 2 oder Abs. 2 eine Angabe nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig anbringt,d)entgegen § 9 Abs. 1 Satz 2 oder Abs. 2 Satz 2 ein Sportboot oder Wassermotorrad vermietet,e)entgegen § 10 Abs. 1 Satz 1 oder Abs. 2 eine Anzeige nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet,f)entgegen § 10 Abs. 1 Satz 3 das Betreten der Betriebsstätte oder die Besichtigung eines Sportbootes oder Wassermotorrades nicht gestattet, Arbeitskräfte oder Hilfsmittel nicht oder nicht rechtzeitig bereitstellt, eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt oder eine Unterlage nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vorlegt,g)entgegen § 11 Abs. 1, 3 oder 4 ein Sportboot oder Wassermotorrad übergibt,h)entgegen § 11 Abs. 5 Satz 1 Nr. 1 nicht dafür sorgt, dass ein Abdruck der Verordnung, des Bootszeugnisses oder einer Anordnung nach § 13 an der Betriebsstätte aushängt und die Benutzer vor Fahrtantritt auf den Aushang hingewiesen werden,i)entgegen § 11 Abs. 5 Satz 1 Nr. 2 nicht dafür sorgt, dass sich die vorgeschriebenen Unterlagen an Bord befinden und die Benutzer vor Fahrtantritt darauf hingewiesen werden,j)entgegen § 11 Abs. 5 Satz 1 Nr. 3 nicht dafür sorgt, dass die höchstzulässige Personenzahl nicht überschritten wird,k)entgegen § 11 Abs. 5 Satz 1 Nr. 4 nicht dafür sorgt, dass die vorgeschriebene Ausrüstung an Bord und in einem gebrauchsfähigen Zustand ist,l)entgegen § 11 Abs. 5 Satz 1 Nr. 5 nicht dafür sorgt, dass ein Kind unter zwölf Jahren nur mitgenommen wird, wenn ein Benutzer mindestens 18 Jahre alt und Schwimmer ist,m)entgegen § 11 Abs. 5 Satz 1 Nr. 6 nicht dafür sorgt, dass das Ein- und Aussteigen überwacht wird und die Benutzer vor Fahrtantritt auf örtliche Besonderheiten hingewiesen werden, odern)entgegen § 11 Abs. 6 Satz 1 ein Boot oder einen Rettungsring nicht bereithält, einer vollziehbaren Auflage nach § 5 Abs. 2 zuwiderhandelt, entgegen § 7 Nr. 2 ein Sportboot oder Wassermotorrad vermietet, entgegen § 8 Abs. 1 Satz 1 oder 2 oder Abs. 2 eine Angabe nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig anbringt, entgegen § 9 Abs. 1 Satz 2 oder Abs. 2 Satz 2 ein Sportboot oder Wassermotorrad vermietet, entgegen § 10 Abs. 1 Satz 1 oder Abs. 2 eine Anzeige nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet, entgegen § 10 Abs. 1 Satz 3 das Betreten der Betriebsstätte oder die Besichtigung eines Sportbootes oder Wassermotorrades nicht gestattet, Arbeitskräfte oder Hilfsmittel nicht oder nicht rechtzeitig bereitstellt, eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt oder eine Unterlage nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vorlegt, entgegen § 11 Abs. 1, 3 oder 4 ein Sportboot oder Wassermotorrad übergibt, entgegen § 11 Abs. 5 Satz 1 Nr. 1 nicht dafür sorgt, dass ein Abdruck der Verordnung, des Bootszeugnisses oder einer Anordnung nach § 13 an der Betriebsstätte aushängt und die Benutzer vor Fahrtantritt auf den Aushang hingewiesen werden, entgegen § 11 Abs. 5 Satz 1 Nr. 2 nicht dafür sorgt, dass sich die vorgeschriebenen Unterlagen an Bord befinden und die Benutzer vor Fahrtantritt darauf hingewiesen werden, entgegen § 11 Abs. 5 Satz 1 Nr. 3 nicht dafür sorgt, dass die höchstzulässige Personenzahl nicht überschritten wird, entgegen § 11 Abs. 5 Satz 1 Nr. 4 nicht dafür sorgt, dass die vorgeschriebene Ausrüstung an Bord und in einem gebrauchsfähigen Zustand ist, entgegen § 11 Abs. 5 Satz 1 Nr. 5 nicht dafür sorgt, dass ein Kind unter zwölf Jahren nur mitgenommen wird, wenn ein Benutzer mindestens 18 Jahre alt und Schwimmer ist, entgegen § 11 Abs. 5 Satz 1 Nr. 6 nicht dafür sorgt, dass das Ein- und Aussteigen überwacht wird und die Benutzer vor Fahrtantritt auf örtliche Besonderheiten hingewiesen werden, oder entgegen § 11 Abs. 6 Satz 1 ein Boot oder einen Rettungsring nicht bereithält,
+2. als Unternehmer
+
+a) einer vollziehbaren Auflage nach § 5 Abs. 2 zuwiderhandelt,
+
+b) entgegen § 7 Nr. 2 ein Sportboot oder Wassermotorrad vermietet,
+
+c) entgegen § 8 Abs. 1 Satz 1 oder 2 oder Abs. 2 eine Angabe nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig anbringt,
+
+d) entgegen § 9 Abs. 1 Satz 2 oder Abs. 2 Satz 2 ein Sportboot oder Wassermotorrad vermietet,
+
+e) entgegen § 10 Abs. 1 Satz 1 oder Abs. 2 eine Anzeige nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet,
+
+f) entgegen § 10 Abs. 1 Satz 3 das Betreten der Betriebsstätte oder die Besichtigung eines Sportbootes oder Wassermotorrades nicht gestattet, Arbeitskräfte oder Hilfsmittel nicht oder nicht rechtzeitig bereitstellt, eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt oder eine Unterlage nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vorlegt,
+
+g) entgegen § 11 Abs. 1, 3 oder 4 ein Sportboot oder Wassermotorrad übergibt,
+
+h) entgegen § 11 Abs. 5 Satz 1 Nr. 1 nicht dafür sorgt, dass ein Abdruck der Verordnung, des Bootszeugnisses oder einer Anordnung nach § 13 an der Betriebsstätte aushängt und die Benutzer vor Fahrtantritt auf den Aushang hingewiesen werden,
+
+i) entgegen § 11 Abs. 5 Satz 1 Nr. 2 nicht dafür sorgt, dass sich die vorgeschriebenen Unterlagen an Bord befinden und die Benutzer vor Fahrtantritt darauf hingewiesen werden,
+
+j) entgegen § 11 Abs. 5 Satz 1 Nr. 3 nicht dafür sorgt, dass die höchstzulässige Personenzahl nicht überschritten wird,
+
+k) entgegen § 11 Abs. 5 Satz 1 Nr. 4 nicht dafür sorgt, dass die vorgeschriebene Ausrüstung an Bord und in einem gebrauchsfähigen Zustand ist,
+
+l) entgegen § 11 Abs. 5 Satz 1 Nr. 5 nicht dafür sorgt, dass ein Kind unter zwölf Jahren nur mitgenommen wird, wenn ein Benutzer mindestens 18 Jahre alt und Schwimmer ist,
+
+m) entgegen § 11 Abs. 5 Satz 1 Nr. 6 nicht dafür sorgt, dass das Ein- und Aussteigen überwacht wird und die Benutzer vor Fahrtantritt auf örtliche Besonderheiten hingewiesen werden, oder
+
+n) entgegen § 11 Abs. 6 Satz 1 ein Boot oder einen Rettungsring nicht bereithält,
 
 3. als Mieter entgegen § 12 Abs. 1 Satz 1 ein Sportboot oder Wassermotorrad überlässt,
 
-4. als Mieter oder Bootsführera)entgegen § 12 Abs. 2 Nr. 1 nicht dafür sorgt, dass die höchstzulässige Personenzahl nicht überschritten wird,b)entgegen § 12 Abs. 2 Nr. 2 nicht dafür sorgt, dass die Fahrtgrenzen nicht überschritten und die erteilten Auflagen eingehalten werden,c)entgegen § 12 Abs. 2 Nr. 4 nicht dafür sorgt, dass ein Kind unter zwölf Jahren nur mitgenommen wird, wenn ein Benutzer mindestens 18 Jahre alt und Schwimmer ist,d)entgegen § 12 Abs. 3 nicht dafür sorgt, dass das Sportboot sofort zur Betriebsstätte zurückkehrt oder an einer geschützten Stelle des Ufers anlegt,e)entgegen § 14 Satz 1 ein Wasserfahrzeug ohne Sicherheitszeugnis gewerbsmäßig nutzt oderf)ohne Fahrerlaubnis nach § 15 Abs. 1 Satz 1 ein Wasserfahrzeug führt, entgegen § 12 Abs. 2 Nr. 1 nicht dafür sorgt, dass die höchstzulässige Personenzahl nicht überschritten wird, entgegen § 12 Abs. 2 Nr. 2 nicht dafür sorgt, dass die Fahrtgrenzen nicht überschritten und die erteilten Auflagen eingehalten werden, entgegen § 12 Abs. 2 Nr. 4 nicht dafür sorgt, dass ein Kind unter zwölf Jahren nur mitgenommen wird, wenn ein Benutzer mindestens 18 Jahre alt und Schwimmer ist, entgegen § 12 Abs. 3 nicht dafür sorgt, dass das Sportboot sofort zur Betriebsstätte zurückkehrt oder an einer geschützten Stelle des Ufers anlegt, entgegen § 14 Satz 1 ein Wasserfahrzeug ohne Sicherheitszeugnis gewerbsmäßig nutzt oder ohne Fahrerlaubnis nach § 15 Abs. 1 Satz 1 ein Wasserfahrzeug führt,
+4. als Mieter oder Bootsführer
+
+a) entgegen § 12 Abs. 2 Nr. 1 nicht dafür sorgt, dass die höchstzulässige Personenzahl nicht überschritten wird,
+
+b) entgegen § 12 Abs. 2 Nr. 2 nicht dafür sorgt, dass die Fahrtgrenzen nicht überschritten und die erteilten Auflagen eingehalten werden,
+
+c) entgegen § 12 Abs. 2 Nr. 4 nicht dafür sorgt, dass ein Kind unter zwölf Jahren nur mitgenommen wird, wenn ein Benutzer mindestens 18 Jahre alt und Schwimmer ist,
+
+d) entgegen § 12 Abs. 3 nicht dafür sorgt, dass das Sportboot sofort zur Betriebsstätte zurückkehrt oder an einer geschützten Stelle des Ufers anlegt,
+
+e) entgegen § 14 Satz 1 ein Wasserfahrzeug ohne Sicherheitszeugnis gewerbsmäßig nutzt oder
+
+f) ohne Fahrerlaubnis nach § 15 Abs. 1 Satz 1 ein Wasserfahrzeug führt,
 
 5. einer vollziehbaren Anordnung nach § 13 zuwiderhandelt,
 
@@ -243,8 +345,7 @@ Wassermotorräder im Inland
 
 Für die Überwachung der §§ 3 bis 15 dieser Verordnung sind die Schifffahrtspolizeibehörden zuständig. Die Überwachung der §§ 5 bis 13 obliegt auch der Zulassungsbehörde. Die Behörden bedienen sich hierbei der Wasserschutzpolizeien der Länder nach Maßgabe der Vereinbarungen zwischen dem Bund und den Ländern über die Ausübung schifffahrtspolizeilicher Vollzugsaufgaben (§ 20 Abs. 1 Nr. 5 des Seeaufgabengesetzes) sowie der Bundespolizei und der Zollverwaltung.
 
-## Abschnitt 6: Sportboote unter deutscher Flagge im
-Ausland
+## Abschnitt 6: Sportboote unter deutscher Flagge im Ausland
 
 ### § 18 — Vermietung im Ausland
 
@@ -266,22 +367,252 @@ Ausland
 
 ### Anlage 1 — (zu § 5)
 
-3. Baujahr CE-Kennzeichnung
+Fundstelle des Originaltextes: BGBl. I 2002, 3465 - 3466
 
-### Anlage 2 — (zu § 6 Abs. 1)
+| Bundesrepublik Deutschland Wasserstraßen- und Schifffahrtsverwaltung des Bundes ... (nicht darstellbarer Bundesadler) Bootszeugnis (See) Nr. / |  |  |  |
+| --- | --- | --- | --- |
+| --------- |  |  |  |
+| nach () § 5 () § 18 () § 5 Abs. 6 der See-Sportbootverordnung vom 29. August 2002 (BGBl. I S. 3457) für das |  |  |  |
+| () große Sportboot () kleine Sportboot () Wassermotorrad | Bootsname: |  |  |
+| Kennzeichen: |  |  |  |
+| 1. | Name, Wohnort und Betriebsstätte des Unternehmers | Liegeplatz (im Ausland auch Heimathafen) des Sportbootes |  |
+| 2. | Art des Sportbootes | Motor (Leistung in kW) | 3. Baujahr CE-Kennzeichnung |
+| 4. | Länge über alles | 5. Größte Breite | 6. Höchstzulässige Personenzahl |
+| m | m |  |  |
+| 7. | Grenzen des Fahrtgebietes (Fahrtbereich) |  |  |
+| 8. | Ausrüstung | - große Sportboote siehe umseitige Mindestausrüstung |  |
+| - kleine Sportboote hier - |  |  |  |
+| 9. | Bedingungen und Auflagen |  |  |
+| Das vorstehend beschriebene Sportboot/Wassermotorrad ist für fahrtüchtig befunden worden. |  |  |  |
+| Hinweis: Das Bootszeugnis gilt nur für die Vermietung des Sportbootes. Als Vermietung im Sinne dieser Verordnung gilt die Überlassung eines Sportbootes an den Mieter ohne Gestellung eines Bootsführers oder einer Besatzung. |  |  |  |
+| Das Bootszeugnis ist gültig bis zum ............. Wasserstraßen- und Schifffahrtsamt |  |  |  |
+| (Dienstsiegel) | ............., ........... | ............................................... |  |
+|  | (im Auftrag) |  |  |
+|  | ............................................... |  |  |
+|  | (Unterschrift) |  |  |
+| zu 8. | Mindestausrüstung |  |  |
+| Lfd. Nr. | Anzahl/vorh. *) | Ausrüstungsgegenstand | Bemerkungen/Hinweise |
+| 1 |  | Positionslaternen +++) | gem. KVR/SeeSchStrO |
+| 2 |  | Ankerlaterne +++), Ankerball, Kegel, Nebelhorn | gem. KVR |
+| 3 |  | Feuerlöscher ++) a 2 kg, Pulver |  |
+| 4 |  | Log |  |
+| 5 |  | Kompass, Handpeilkompass |  |
+| 6 |  | Radarreflektor, Fernglas, Handlampe mit Morsetaste |  |
+| 7 |  | Rettungsringe, davon mindestens .. Ring(e) mit Leine und Licht |  |
+| 8 |  | vollautom. Rettungswesten ++)/ Feststoffwesten DIN 7929/EN 396/399 |  |
+| 9 |  | Sicherheitsgurte DIN 7925 und Sicherheitsleinen DIN 7927 |  |
+| 10 |  | Rettungsfloß ++) (Größe entsprechend Personenzahl) |  |
+| 11 |  | .. Fallschirmsignale, rot, .. .. Handfackeln, rot, schwimmfähige Rauchsignale, orange |  |
+| 12 |  | Flagge "N" und "C"/Bundesflagge |  |
+| 13 |  | Erste-Hilfe-Kasten |  |
+| 14 |  | 1. Anker .... kg mit ... m Kette und .... m Leine/2. Anker ... kg |  |
+| 15 |  | Schlepptrosse .... m Länge, Bootshaken, Wurfleine 16 m Länge |  |
+| 16 |  | Fender, Festmacher |  |
+| 17 |  | Kochanlage (Petroleum/Spiritus/Gas ++)) | Prüfbesch. SeeBG/DVGW |
+| 18 |  | Handlot oder Echolot |  |
+| 19 |  | Empfangsanlage (Radio) oder NAVTEX |  |
+| 20 |  | Barometer |  |
+| 21 |  | Logbuch oder Tagebuch |  |
+| 22 |  | Seekarten, Seehandbuch, Leuchtfeuerverzeichnis gem. Fahrtgebiet | bei Erfordernis |
+| 23 |  | Navigationshilfsmittel |  |
+| 24 |  | Bug- und Heckkorb, Seereling |  |
+| 25 |  | Außenbordtreppe |  |
+| 26 |  | Toilette |  |
+| 27 |  | Kojen |  |
+| 28 |  | Wassertank .... l Inhalt/Kraftstofftank ..... l Inhalt |  |
+| 29 |  | Absperrventile an Brennstofftanks |  |
+| 30 |  | Fäkalientank/-aufbereitungsanlage | > 10 Personen erforderl. |
+| 31 |  | Treibanker |  |
+| 32 |  | Ersatzteile |  |
+| 33 |  | Leckdichtungsmaterial |  |
+| 34 |  | Werkzeug |  |
+| 35 |  | Feuerlöschanlage ++) im Motorraum | bei Motoryachten |
+| 36 |  | Sturmfock/Trysegel | bei Segelyachten |
+| 37 |  | Reffeinrichtung |  |
+| 38 |  | Drahtschere/Bolzenschneider |  |
+| 39 |  | Kappbeil |  |
+| Zusätzlich für Sportboote mit einer Länge über alles von 12,00 Metern und mehr: |  |  |  |
+| 40 |  | Fahrtstörungslaternen +++), Bälle | gem. KVR |
+| 41 |  | Schallsignalanlage +++) | gem. KVR |
+| 42 |  | Glocke, Durchmesser 200 mm +++) | gem. KVR |
+| 43 |  | UKW-Sprechfunkanlage/GMDSS | zugelassen |
+| 44 |  | Navigationsanlage (Funkpeiler, GPS etc.) |  |
+| 45 |  | Feuerlöscher ++) a 2 kg |  |
+| Sonstige Ausrüstung/Hinweise |  |  |  |
+| *) erforderlich, wenn ausgefüllt ++) Prüfungsnachweis +++) baumustergeprüft |  |  |  |
+
+### Anlage 2 — (zu § 6 Abs. 1) Untersuchungsumfang
+
+Fundstelle des Originaltextes: BGBl. I 2002, 3467
 
 Die Untersuchung eines Sportbootes/Wassermotorrades gemäß § 6 Abs. 1 Satz 3 der See-Sportbootverordnung erstreckt sich auf folgende Merkmale:
 
-* Schiffskörper einschließlich Mast und Rigg-Außenhaut -Schotte -Deck -Aufbauten -Mast -Rigg (stehendes und laufendes Gut) Außenhaut Schotte Deck Aufbauten Mast Rigg (stehendes und laufendes Gut)
+* Schiffskörper einschließlich Mast und Rigg
 
-. Bauliche Ausrüstung und Einrichtung-Lenzeinrichtungen -Notausgänge -Luken -Niedergang -Cockpit -Seereling, Relingstützen -Inneneinrichtung (Toilette, Tanks etc.) Lenzeinrichtungen Notausgänge Luken Niedergang Cockpit Seereling, Relingstützen Inneneinrichtung (Toilette, Tanks etc.)
+- Außenhaut
 
-. Sicherheitsausrüstung-Ankerausrüstung -Handfeuerlöscher -Rettungswesten -Sicherheitsgurte/Sicherheitsleinen -Rettungsinseln -Rettungsringe -Schwimmwesten -Seenotsignale Ankerausrüstung Handfeuerlöscher Rettungswesten Sicherheitsgurte/Sicherheitsleinen Rettungsinseln Rettungsringe Schwimmwesten Seenotsignale
+- Schotte
 
-. Antriebs- und E-Anlage-Antriebsanlage -Brennstoffsystem -Abgassystem -Batterie -Verteilernetz -Verbraucher Antriebsanlage Brennstoffsystem Abgassystem Batterie Verteilernetz Verbraucher
+- Deck
 
-. Heizgeräte und Flüssiggasanlagen-Heizgeräte mit flüssigen Brennstoffen vorhanden: Baumusterprüfbescheinigung oder gleichwertige Bescheinigung -Flüssiggasanlagen vorhanden: Prüfbescheinigung nach der Richtlinie der See-Berufsgenossenschaft für Bau, Ausrüstung, Prüfung und Betrieb von Flüssiggasanlagen zu Haushaltszwecken auf Seeschiffen/Arbeitsblatt G 608 der Deutschen Vereinigung des Gas- und Wasserfaches e. V./des Besichtigers. Heizgeräte mit flüssigen Brennstoffen vorhanden: Baumusterprüfbescheinigung oder gleichwertige Bescheinigung Flüssiggasanlagen vorhanden: Prüfbescheinigung nach der Richtlinie der See-Berufsgenossenschaft für Bau, Ausrüstung, Prüfung und Betrieb von Flüssiggasanlagen zu Haushaltszwecken auf Seeschiffen/Arbeitsblatt G 608 der Deutschen Vereinigung des Gas- und Wasserfaches e. V./des Besichtigers.
+- Aufbauten
+
+- Mast
+
+- Rigg (stehendes und laufendes Gut)
+
+. Bauliche Ausrüstung und Einrichtung
+
+- Lenzeinrichtungen
+
+- Notausgänge
+
+- Luken
+
+- Niedergang
+
+- Cockpit
+
+- Seereling, Relingstützen
+
+- Inneneinrichtung (Toilette, Tanks etc.)
+
+. Sicherheitsausrüstung
+
+- Ankerausrüstung
+
+- Handfeuerlöscher
+
+- Rettungswesten
+
+- Sicherheitsgurte/Sicherheitsleinen
+
+- Rettungsinseln
+
+- Rettungsringe
+
+- Schwimmwesten
+
+- Seenotsignale
+
+. Antriebs- und E-Anlage
+
+- Antriebsanlage
+
+- Brennstoffsystem
+
+- Abgassystem
+
+- Batterie
+
+- Verteilernetz
+
+- Verbraucher
+
+. Heizgeräte und Flüssiggasanlagen
+
+- Heizgeräte mit flüssigen Brennstoffen vorhanden: Baumusterprüfbescheinigung oder gleichwertige Bescheinigung
+
+- Flüssiggasanlagen vorhanden: Prüfbescheinigung nach der Richtlinie der See-Berufsgenossenschaft für Bau, Ausrüstung, Prüfung und Betrieb von Flüssiggasanlagen zu Haushaltszwecken auf Seeschiffen/Arbeitsblatt G 608 der Deutschen Vereinigung des Gas- und Wasserfaches e. V./des Besichtigers.
+
+Die in dem Bootszeugnis vorzuschreibende Mindestausrüstung richtet sich nach den Sicherheitsrichtlinien der Kreuzer-Abteilung des Deutschen Segler-Verbandes in der jeweils neuesten Fassung.
 
 ### Anlage 3 — (zu § 6 Abs. 2)
 
-### Anlage 4 — (zu § 15 Absatz 3)
+Fundstelle des Originaltextes: BGBl. I 2002, 3468 - 3476
+
+Abnahmeprotokoll für Sportboote/Wassermotorräder
+
+(Zutreffende Zeilen oder Kästchen sind auszufüllen; es bedeuten: 0 = nein, 1 = ja, 2 = s. Bemerkungen)
+
+Abgenommen wurde das Sportboot/Wassermotorrad *): Amtliches Kennzeichen 1): .................. am Sportboot - vorhanden: () - beantragt: () Amtlich anerkanntes Kennzeichen 2): ........ am Sportboot - vorhanden: ()
+
+Hinweis: Angaben und Nummern in Kursivschrift entsprechen den Angaben im Bootszeugnis. ------------------------------------------------------------------------------- Name und Adresse des Unternehmers: 1. ------------------------------------------------------------------------------- Betriebsstätte des Unternehmers: 1. ------------------------------------------------------------------------------- o. g. Angaben sind am Sportboot angebracht: () -------------------------------------------------------------------------------
+
+I. Angaben über das Sportboot/Wassermotorrad *) 1. Allgemeine Angaben ------------------------------------------------------------------------------- I - Bootsname: I-------------------------------------------- I - Heimathafen: I 1. I-------------------------------------------- I - Liegeplatz: I 1. I-------------------------------------------- I - Art: I 2. I-------------------------------------------- I - höchstzulässige Personenzahl: I 6. I-------------------------------------------- I - Grenzen des Fahrtgebietes: I 7. -------------------------------------------------------------------------------
+
+- Hersteller: --------------------------------------------- - Werftbau: () - Eigenbau: () ----- 1) Amtliche Kennzeichen sind: Die von den Wasserstraßen- und Schifffahrtsämtern (WSÄ) erteilten, die Binnenschiffsregisternummer (gefolgt von dem Kennbuchstaben B) mit Namen und Heimat- oder Registerort, Funkrufzeichen (einschl. Unterscheidungssignal), Seeschiffsregisternummer (mit Schiffsnamen und Heimathafen) oder IMO-Nummer sowie die Nummer des Flaggenzertifikats (gefolgt von dem Kennbuchstaben F). 2) Amtlich anerkannte Kennzeichen sind: Die Nummer des Internationalen Bootscheines (IBS), gefolgt von dem Kennbuchstaben M, S oder A; bei DMYV (M), DSV (S) oder ADAC (A). *) Das Unzutreffende ist zu streichen.
+
+2. Angaben über den Schiffskörper ------------------------------------------------------------------------------- - Baujahr: ........................................ 3. - Länge über alles in m: ........................................ 4. - Größte Breite in m: ........................................ 5. - fest angebrachte Bau-Nummer oder Bootidentifizierungsnummer ........................................ - CE-Kennzeichen: () 3. - höchstzulässige Personenzahl: 6. -------------------------------------------------------------------------------
+
+3. Angaben über den Motor ------------------------------------------------------------------------------- - Hersteller: ........................................ Typ: ........................................ - Nummer: ........................................ Leistung in kW 2. -------------------------------------------------------------------------------
+
+II. Schiffskörper und Ausrüstung 1. Schiffskörper und Mast und Rigg
+
+Schiffskörper in ausreichendem Zustand: () Besichtigt wurde - Außenhaut: () - Schotte: () - Deck: () - Aufbauten: ()
+
+Mast und Rigg in ausreichendem Zustand: () Besichtigt wurde - Mast(en): () - stehendes Gut: () - laufendes Gut: () - Segel: () - Restauftrieb nachgewiesen (nur bei Sportbooten ohne Antriebsmaschine) ()
+
+Bemerkungen: .................................................................. ............................................................................... ...............................................................................
+
+2. Lenzeinrichtungen 2.1 Lenzeinrichtungen - funktionstüchtig: () 2.2 Handlenzpumpe - funktionstüchtig: () 2.3 Vom Cockpit oder Steuerstand bedienbar () Bemerkungen: .................................................................. ............................................................................... ...............................................................................
+
+3. Anforderung gemäß Sicherheitsrichtlinie Kreuzer-Abteilung *) 3.1 Grundanforderung - Notausgänge (5.2.2) () Bemerkungen: .................................................................. 3.2 Baumerkmale - Stabilität (6.0.2, 6.0.3) () - Wasserdichte Einheit des Rumpfes (6.1.1) () - Luken (6.1.2) () - Niedergang (6.1.3) () - Cockpitvolumen (6.2.1, 6.2.2 und 6.2.3) () - Cockpitlenzrohre (6.2.5) () Bemerkungen: .................................................................. ............................................................................... ...............................................................................
+
+3.3 Seereling, Relingstützen ... - Seereling (7.0) () - Fußreling (7.5) () Bemerkungen: .................................................................. ----- *) Siehe Anforderung Sicherheitsrichtlinien Kreuzer-Abteilung des Deutschen Segler-Verbandes e. V., Gründgensstr. 18, 22309 Hamburg.
+
+3.4 Inneneinrichtung - Ausrüstung 180 Grad - sicher (5.4 - 5.5) () - Toilette (8.1.1 - 8.1.2) () - Schmutzwasser Fäkalientank () - Wassertank (8.5.1 - 8.5.3) () - Seeverschlüsse oder Ventile (6.5.1) () Bemerkungen: ..................................................................
+
+3.5 Notsteuerausrüstung - Notpinne (11.3.1) () Bemerkungen: .................................................................
+
+3.6 Sicherheitsausrüstung - Stauraum für das Rettungsfloß (12.4.2) () - Sicherheitsleiter (12.7) () Bemerkungen: .................................................................. ----- *) Siehe Anforderung Sicherheitsrichtlinien Kreuzer-Abteilung des Deutschen Segler-Verbandes e.V., Gründgensstr. 18, 22309 Hamburg.
+
+4. Ankerausrüstung 4.1 Anker (9.3) - Art der Anker: .............................................................. - Anker in ausreichendem Zustand: () - Ankerkette in ausreichendem Zustand: () - Ankerleine in ausreichendem Zustand: () 4.2 Schleppleine (9.3) - Länge: .................. m - Schleppleine in ausreichendem Zustand: () Bemerkungen: .................................................................. ............................................................................... ...............................................................................
+
+5. Handfeuerlöscher (9.0) 5.1 Anzahl: .............. 5.2 Füllgewicht: .............. 5.3 Letztes Prüfdatum: .............. 5.4 an geeigneter Stelle () 5.5 in der Nähe des Hauptsteuerstandes ()
+
+6. Erforderliche Ausrüstung für große Sportboote gemäß Anlage
+
+7. Heizgeräte mit flüssigen Brennstoffen - Heizgeräte mit flüssigen Brennstoffen vorhanden: () - Baumusterprüfbescheinigung oder gleichwertige Bescheinigung liegt vor: () Ausgestellt von: ..............................................................
+
+8. Flüssiggasanlagen (8.3.2) - Flüssiggasanlagen vorhanden: () - Prüfbescheinigung nach der Richtlinie der See-Berufsgenossenschaft für Bau, Ausrüstung, Prüfung und Betrieb von Flüssiggasanlagen zu Haushaltszwecken auf Seeschiffen/Arbeitsblatt G 608 der Deutschen Vereinigung des Gas- und Wasserfaches e. V./des Besichtigers liegt vor: () Prüfungszeugnis Nr.: .............................
+
+III. Antriebsanlage 1. Maschineneinrichtung 1.1 Antriebsanlage funktionstüchtig: () 1.2 Brennstoffsystem - dicht: () - in ausreichendem Zustand: () 1.3 Abgassystem in ausreichendem Zustand: () - Auspuff geschützt () 1.4 Welle geschützt () Bemerkungen: .................................................................. ............................................................................... ...............................................................................
+
+2. E-Anlage 2.1 Batterie: - in ausreichendem Zustand: () - ordnungsgemäß aufgestellt () - ausreichende Belüftung () - sichere Befestigung () 2.2 Verteilernetz in gutem Zustand: () 2.3 Alle Verbraucher funktionstüchtig: - Signalleuchten: () - Schallsignalgerät: () - übrige Verbraucher: () Bemerkungen: .................................................................. ............................................................................... ...............................................................................
+
+IV. Kleine Sportboote Erforderliche Mindestausrüstung ------------------------------------------------------------------------------- 1. zugelassene Positionslaternen gemäß KVR/SeeSchStrO vorhanden () 2. Sichtzeichen bei Segelbooten mit Hilfsmotor (Kegel), Ankerball gemäß KVR () 3. funktionstüchtiges Schallsignalgerät (Nebelhorn) vorhanden gemäß KVR () 4. Rettungsmittel gemäß DIN 7929/EN 395/399 () - Art: ......................... - Anzahl: 5. Reservepaddel () 6. Bootshaken () 7. Leinen () - Art: ......................... - Anzahl: ......................... 8. Fender () - Anzahl: ......................... 9. Verbandskasten () -------------------------------------------------------------------------------
+
+V. Ergebnis 1. Das Sportboot/Wassermotorrad ist für fahrtüchtig befunden worden: () 2. Mindestfreibordmarkierung erforderlich: () nein () ja 3. Auflagen erforderlich: () nein () ja 4. Zugelassene Personenzahl: ......... Bemerkungen und Auflagen: ..................................................... ............................................................................... ...............................................................................
+
+Die Abnahme erfolgte durch: ...................................................
+
+Ort und Datum ...............................
+
+Stempel Unterschrift .....................
+
+Anlage: Mindestausrüstung für große Sportboote
+
+Anlage zum Abnahmeprotokoll Mindestausrüstung für große Sportboote Bootsname: Amtliches Kennzeichen: ------------------------------------------------------------------------------- Lfd. I Anzahl/ I Ausrüstungsgegenstand I Bemerkungen/Hinweise Nr. I vorh. *) I I ------------------------------------------------------------------------------- 1 I I Positionslaternen +++) I gem. KVR/SeeSchStrO ------------------------------------------------------------------------------- 2 I I Ankerlaterne +++), Ankerball, Kegel, I gem. KVR I I Nebelhorn I ------------------------------------------------------------------------------- 3 I I Feuerlöscher ++) a 2 kg, Pulver I ------------------------------------------------------------------------------- 4 I I Log I ------------------------------------------------------------------------------- 5 I I Kompass, Handpeilkompass I ------------------------------------------------------------------------------- 6 I I Radarreflektor, Fernglas, Handlampe I I I mit Morsetaste I ------------------------------------------------------------------------------- 7 I I Rettungsringe, davon mindestens .. I I I Ring(e) mit Leine und Licht I ------------------------------------------------------------------------------- 8 I I vollautom. Rettungswesten ++)/ I I I Feststoffwesten DIN 7929/EN 396/399 I ------------------------------------------------------------------------------- 9 I I Sicherheitsgurte DIN 7925 und I I I Sicherheitsleinen DIN 7927 I ------------------------------------------------------------------------------- 10 I I Rettungsfloß ++) (Größe entsprechend I I I Personenzahl) I ------------------------------------------------------------------------------- 11 I I .. Fallschirmsignale, rot, .. I I I .. Handfackeln, rot, schwimmfähige I I I Rauchsignale, orange I ------------------------------------------------------------------------------- 12 I I Flagge "N" und "C"/Bundesflagge I ------------------------------------------------------------------------------- 13 I I Erste-Hilfe-Kasten I ------------------------------------------------------------------------------- 14 I I 1. Anker .... kg mit .... m Kette und I I I .... m Leine/2. Anker .... kg I ------------------------------------------------------------------------------- 15 I I Schlepptrosse .... m Länge, I I I Bootshaken, Wurfleine 16 m Länge I ------------------------------------------------------------------------------- 16 I I Fender, Festmacher I ------------------------------------------------------------------------------- 17 I I Kochanlage (Petroleum/Spiritus/Gas I Prüfbesch. I I ++)) I SeeBG/DVGW ------------------------------------------------------------------------------- 18 I I Handlot oder Echolot I ------------------------------------------------------------------------------- 19 I I Empfangsanlage (Radio) oder NAVTEX I ------------------------------------------------------------------------------- 20 I I Barometer I ------------------------------------------------------------------------------- 21 I I Logbuch oder Tagebuch I ------------------------------------------------------------------------------- 22 I I Seekarten, Seehandbuch, Leucht- I bei Erfordernis I I feuerverzeichnis gem. Fahrtgebiet I ------------------------------------------------------------------------------- 23 I I Navigationshilfsmittel I ------------------------------------------------------------------------------- 24 I I Bug- und Heckkorb, Seereling I ------------------------------------------------------------------------------- 25 I I Außenbordtreppe I ------------------------------------------------------------------------------- 26 I I Toilette I ------------------------------------------------------------------------------- 27 I I Kojen I ------------------------------------------------------------------------------- 28 I I Wassertank .... l Inhalt/Kraftstoff- I I I tank ..... l Inhalt I ------------------------------------------------------------------------------- 29 I I Absperrventile an Brennstofftanks I ------------------------------------------------------------------------------- 30 I I Fäkalientank/-aufbereitungsanlage I > 10 Personen I I I erforderl. ------------------------------------------------------------------------------- 31 I I Treibanker I ------------------------------------------------------------------------------- 32 I I Ersatzteile I ------------------------------------------------------------------------------- 33 I I Leckdichtungsmaterial I ------------------------------------------------------------------------------- 34 I I Werkzeug I ------------------------------------------------------------------------------- 35 I I Feuerlöschanlage ++) im Motorraum I bei Motoryachten ------------------------------------------------------------------------------- 36 I I Sturmfock/Trysegel I bei Segelyachten ---------------------------------------------------------- 37 I I Reffeinrichtung I ---------------------------------------------------------- 38 I I Drahtschere/Bolzenschneider I ---------------------------------------------------------- 39 I I Kappbeil I -------------------------------------------------------------------------------
+
+Zusätzlich für Sportboote mit einer Länge über alles von 12,00 Metern und mehr: ------------------------------------------------------------------------------- 40 I I Fahrtstörungslaternen +++), Bälle I gem. KVR ------------------------------------------------------------------------------- 41 I I Schallsignalanlage +++) I gem. KVR ------------------------------------------------------------------------------- 42 I I Glocke, Durchmesser 200 mm +++) I gem. KVR ------------------------------------------------------------------------------- 43 I I UKW-Sprechfunkanlage/GMDSS I zugelassen ------------------------------------------------------------------------------- 44 I I Navigationsanlage (Funkpeiler, I I I GPS etc.) I ------------------------------------------------------------------------------- 45 I I Feuerlöscher ++) a 2 kg I -------------------------------------------------------------------------------
+
+Sonstige Ausrüstung/Hinweise ------------------------------------------------------------------------------- I ------------------------------------------------------------------------------- I ------------------------------------------------------------------------------- *) erforderlich, wenn ausgefüllt ++) Prüfungsnachweis +++) baumustergeprüft
+
+### Anlage 4 — (zu § 15 Absatz 3) Besetzung von gewerbsmäßig genutzten Sportbooten
+
+(Fundstelle: BGBl. I 2010, 574; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Besetzung von gewerbsmäßig genutzten Wasserfahrzeugen
+
+| Rumpflänge des Wasserfahrzeuges/ Fahrtgebiet | Besetzung |
+| --- | --- |
+| Bis 15 m Rumpflänge: |  |
+| – Bis zu 300 Meter Abstand vom Ufer bei entsprechender Einzelfallgenehmigung | 1 x Sportbootführerschein für den Geltungsbereich Seeschifffahrtsstraßen |
+| – Küstengewässer | 1 x Sportküstenschifferschein |
+| – Küstennahe Seegewässer | 1 x Sportseeschifferschein |
+| – Weltweite Fahrt | 1 x Sporthochseeschifferschein 1 x Sportseeschifferschein |
+| Über 15 bis 25 m Rumpflänge: |  |
+| – Küstengewässer | 1 x Sportküstenschifferschein |
+| – Küstennahe Seegewässer | 2 x Sportseeschifferschein |
+| – Weltweite Fahrt | 2 x Sporthochseeschifferschein |
+| Über 25 m Rumpflänge: |  |
+| – Küstengewässer | 2 x Sportküstenschifferschein |
+| – Küstennahe Seegewässer | 2 x Sportseeschifferschein |
+| – Weltweite Fahrt | 2 x Sporthochseeschifferschein |
+
+Befähigungsnachweis entsprechend der Antriebsart des Wasserfahrzeuges.
+
+Wasserfahrzeuge, die innerhalb von 24 Stunden länger als zehn Stunden fahren, müssen zusätzlich mit einem Inhaber oder einer Inhaberin des Sportbootführerscheins-See besetzt werden, der oder die den Nachweis nach § 6 Absatz 1 Nummer 2 der Sportseeschifferscheinverordnung führt, dass er oder sie mindestens 300 Seemeilen auf Wasserfahrzeugen mit der jeweiligen Antriebsart im Küstenbereich zurückgelegt hat.
+
+Wasserfahrzeuge, die innerhalb von 24 Stunden länger als zehn Stunden fahren, müssen zusätzlich mit einem Inhaber des Sportküstenschifferscheins besetzt werden.

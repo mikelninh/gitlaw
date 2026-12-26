@@ -20,7 +20,13 @@ Verfügungsberechtigte und Besitzer von Tabakpflanzen sind verpflichtet,
 
 1. vom Blauschimmelpilz befallene oder des Befalls mit dem Blauschimmelpilz verdächtige Tabaksämlinge unverzüglich zu vernichten,
 
-2. auf Anordnung der zuständigen Behördea)vom Blauschimmelpilz befallene oder des Befalls mit dem Blauschimmelpilz verdächtige Tabakpflanzen zu vernichten, b)die nach dem Abernten von Tabakpflanzen verbleibenden Reste zu vernichten, c)die Blauschimmelkrankheit zu bekämpfen, vom Blauschimmelpilz befallene oder des Befalls mit dem Blauschimmelpilz verdächtige Tabakpflanzen zu vernichten, die nach dem Abernten von Tabakpflanzen verbleibenden Reste zu vernichten, die Blauschimmelkrankheit zu bekämpfen,
+2. auf Anordnung der zuständigen Behörde
+
+a) vom Blauschimmelpilz befallene oder des Befalls mit dem Blauschimmelpilz verdächtige Tabakpflanzen zu vernichten,
+
+b) die nach dem Abernten von Tabakpflanzen verbleibenden Reste zu vernichten,
+
+c) die Blauschimmelkrankheit zu bekämpfen,
 
 3. den Boden und die Räume, die zur Anzucht von Tabakpflanzen bestimmt sind, zu entseuchen, es sei denn, daß sie frei vom Blauschimmelpilz sind,
 
@@ -37,6 +43,8 @@ Die zuständige Behörde kann im Einzelfall Ausnahmen von
 1. § 2 Nr. 4 für nichtbefallene Teile von Grundstücken,
 
 2. § 3 für wissenschaftliche Untersuchungen und Versuche und für Züchtungsvorhaben
+
+genehmigen, soweit hierdurch die Bekämpfung des Blauschimmelpilzes nicht beeinträchtigt wird und keine Gefahr einer Ausbreitung dieses Schadorganismus entsteht.
 
 ### § 5
 
@@ -61,3 +69,5 @@ Ordnungswidrig im Sinne des § 68 Absatz 1 Nummer 3 Buchstabe a des Pflanzenschu
 Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Ernährung, Landwirtschaft und Forsten

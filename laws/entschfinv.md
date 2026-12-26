@@ -68,6 +68,19 @@ Auf Grund des § 33 Absatz 1 Satz 1 Nummer 1 bis 3 und 6 des Einlagensicherungsg
 
 (2) Der Jahresbeitrag beträgt mindestens 20 000 Euro.
 
+(3) Zusätzlich zum Jahresbeitrag kann zur Deckung der Verwaltungskosten und sonstiger Kosten, die bei der Entschädigungseinrichtung im Rahmen ihrer Tätigkeit entstehen, ein pauschalierter Kostenzuschlag erhoben werden. Der Kostenzuschlag wird mit dem jeweiligen Jahresbeitrag im Beitragsbescheid festgesetzt und getrennt ausgewiesen. Die Höhe des Kostenzuschlags wird nach folgender Formel berechnet:
+
+[Abbildung: siehe amtliche Fassung]
+
+| Dabei ist: |  |
+| --- | --- |
+| Ki = | Kostenzuschlag des CRR-Kreditinstituts; |
+| B = | Gesamtbedarf an zu erhebenden Kostenzuschlägen; |
+| A = | Anzahl der beitragspflichtigen CRR-Kreditinstitute, die der Entschädigungseinrichtung zugeordnet sind; |
+| CDi = | gedeckte Einlagen des CRR-Kreditinstituts nach § 7 Absatz 4; |
+| S = | Summe der gedeckten Einlagen aller CRR-Kreditinstitute, die der Entschädigungseinrichtung zugeordnet sind, zum Stand vom 31. Dezember des Vorjahres. |
+| Die Entschädigungseinrichtung kann einen Kostenzuschlag auch für solche Abrechnungsjahre erheben, in denen kein Jahresbeitrag erhoben wird. |  |
+
 ### § 6 — Jahreszielausstattung
 
 (1) Um sicherzustellen, dass die Zielausstattung nach § 17 Absatz 2 Satz 1 des Einlagensicherungsgesetzes erreicht wird, ermittelt die Entschädigungseinrichtung im jeweiligen Abrechnungsjahr eine Jahreszielausstattung.
@@ -86,6 +99,18 @@ Auf Grund des § 33 Absatz 1 Satz 1 Nummer 1 bis 3 und 6 des Einlagensicherungsg
 
 ### § 7 — Berechnungsformel
 
+(1) Der Jahresbeitrag wird nach der folgenden Formel berechnet: Ci = max {MCi ; (CR x ARWi x CDi x µ)} Die Faktoren haben folgende Bedeutung:
+
+| Ci = | Jahresbeitrag des CRR-Kreditinstituts, |
+| --- | --- |
+| MCi = | Mindestbeitrag gemäß § 5 Absatz 2, |
+| CR = | Beitragsrate, |
+| ARWi = | aggregiertes Risikogewicht des CRR-Kreditinstituts, |
+| CDi = | gedeckte Einlagen des CRR-Kreditinstituts, |
+| µ = | Korrekturfaktor. |
+
+Der Jahresbeitrag ist der höhere Betrag, entweder der Mindestbetrag MCi oder das Ergebnis der Formel CR x ARWi x CDi x µ.
+
 (2) Die Beitragsrate ist für alle CRR-Kreditinstitute der Entschädigungseinrichtung einheitlich. Die Entschädigungseinrichtung ermittelt die Beitragsrate jährlich zum 15. August, indem die nach § 6 ermittelte Jahreszielausstattung durch die Summe der gedeckten Einlagen aller CRR-Kreditinstitute zum Stand vom 31. Dezember des Vorjahres geteilt wird.
 
 (3) Das aggregierte Risikogewicht des CRR-Kreditinstituts ist ein Prozentwert, der anhand mehrerer Risikoindikatoren gemäß den §§ 8 bis 12 ermittelt wird.
@@ -101,6 +126,12 @@ Auf Grund des § 33 Absatz 1 Satz 1 Nummer 1 bis 3 und 6 des Einlagensicherungsg
 ### § 8 — Bestimmung des aggregierten Risikogewichts
 
 (1) Das aggregierte Risikogewicht wird auf der Grundlage einer Bonitätsnote bestimmt. Die Bonitätsnote beruht auf einer Risikoeinschätzung des CRR-Kreditinstituts durch die Entschädigungseinrichtung auf der Grundlage von Risikokategorien und Risikoindikatoren nach Maßgabe der §§ 9 und 10 sowie nach Maßgabe der Anlage 1.
+
+(2) Aus der Bonitätsnote ergibt sich das aggregierte Risikogewicht wie folgt:
+
+| Bonitätsnote | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Aggregiertes Risikogewicht | 50 % | 58 % | 68 % | 79 % | 93 % | 108 % | 126% | 147 % | 171 % | 200 % |
 
 (3) Für neu gegründete CRR-Kreditinstitute gilt bis einschließlich der Vollendung des zweiten vollständigen Geschäftsjahres abweichend von den Absätzen 1 und 2 ein aggregiertes Risikogewicht von 108 Prozent.
 
@@ -118,6 +149,8 @@ Auf Grund des § 33 Absatz 1 Satz 1 Nummer 1 bis 3 und 6 des Einlagensicherungsg
 
 5. Verlustrisiko der Entschädigungseinrichtung.
 
+Den Risikokategorien sind jeweils Risikoindikatoren gemäß Anlage 1 zugeordnet.
+
 (2) Die Gewichtung der Risikokategorien und Risikoindikatoren und die Ermittlung der Bonitätsnote erfolgt nach Maßgabe von Anlage 1.
 
 (3) Das Nähere zur Risikoeinschätzung für die Risikokategorien nach Absatz 1 bestimmt sich nach Anlage 1. Die Risikoeinschätzung für die Risikokategorie nach Absatz 1 Nummer 4 erfolgt auch auf der Grundlage von Ratings nach § 10.
@@ -133,6 +166,8 @@ Auf Grund des § 33 Absatz 1 Satz 1 Nummer 1 bis 3 und 6 des Einlagensicherungsg
 2. gemäß Artikel 5 der Verordnung (EG) Nr. 1060/2009 zertifiziert sind und die
 
 3. seit mindestens fünf Jahren Erfahrung mit dem Kreditrating von CRR-Kreditinstituten haben oder seit mindestens zehn Jahren Bonitätseinschätzungen für Sicherungseinrichtungen von CRR-Kreditinstituten vorgenommen haben.
+
+Die CRR-Kreditinstitute haben der Entschädigungseinrichtung auf Anforderung in geeigneter Weise nachzuweisen, dass die Voraussetzungen nach Satz 1 Nummer 1 und 2 vorliegen.
 
 (3) Jeder Bonitätsbeurteilungskategorie, die von einem anerkannten Ratingunternehmen verwendet wird, ordnet die Entschädigungseinrichtung eine Ratingnotenklasse nach denjenigen Grundsätzen zu, die in Artikel 136 der Verordnung (EU) Nr. 575/2013 des Europäischen Parlaments und des Rates vom 26. Juni 2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012 (ABl. L 176 vom 27.6.2013, S. 1, L 208 vom 2.8.2013, S. 68, L 321 vom 30.11.2013, S. 6, L 193 vom 21.7.2015, S. 166), die durch die Delegierte Verordnung (EU) 2015/62 (ABl. L 11 vom 17.1.2015, S. 37) geändert worden ist, geregelt sind. Die Entschädigungseinrichtung veröffentlicht die Zuordnung auf ihrer Internetseite.
 
@@ -150,7 +185,15 @@ Auf Grund des § 33 Absatz 1 Satz 1 Nummer 1 bis 3 und 6 des Einlagensicherungsg
 
 (2) Von der Pflicht, eine einmalige Zahlung zu leisten sind CRR-Kreditinstitute befreit, die
 
-1. vor dem Inkrafttreten des Einlagensicherungsgesetzes der Entschädigungseinrichtung zugeordnet wurden und eine einmalige Zahlung an diese geleistet haben auf der Grundlage des § 8 Absatz 2 Satz 4 des Einlagensicherungs- und Anlegerentschädigungsgesetzes vom 16. Juli 1998 (BGBl. I S. 1842), das zuletzt durch Artikel 2 des Gesetzes vom 28. Mai 2015 (BGBl. I S. 786) geändert worden ist, in Verbindung mit a)§ 2 Absatz 1 Satz 1 oder Absatz 2 Satz 4 der Verordnung über die Beiträge zur Entschädigungseinrichtung deutscher Banken GmbH vom 10. Juli 1999 (BGBl. I S. 1540), die zuletzt durch Artikel 5 der Verordnung vom 30. Januar 2014 (BGBl. I S. 322) geändert worden ist, oder mitb)§ 2 Absatz 1 der Verordnung über die Beiträge zur Entschädigungseinrichtung des Bundesverbandes Öffentlicher Banken Deutschlands GmbH vom 10. Juli 1999 (BGBl. I S. 1538), die zuletzt durch Artikel 4 der Verordnung vom 30. Januar 2014 (BGBl. I S. 322) geändert worden ist, § 2 Absatz 1 Satz 1 oder Absatz 2 Satz 4 der Verordnung über die Beiträge zur Entschädigungseinrichtung deutscher Banken GmbH vom 10. Juli 1999 (BGBl. I S. 1540), die zuletzt durch Artikel 5 der Verordnung vom 30. Januar 2014 (BGBl. I S. 322) geändert worden ist, oder mit § 2 Absatz 1 der Verordnung über die Beiträge zur Entschädigungseinrichtung des Bundesverbandes Öffentlicher Banken Deutschlands GmbH vom 10. Juli 1999 (BGBl. I S. 1538), die zuletzt durch Artikel 4 der Verordnung vom 30. Januar 2014 (BGBl. I S. 322) geändert worden ist,
+1. vor dem Inkrafttreten des Einlagensicherungsgesetzes der Entschädigungseinrichtung zugeordnet wurden und eine einmalige Zahlung an diese geleistet haben auf der Grundlage des § 8 Absatz 2 Satz 4 des Einlagensicherungs- und Anlegerentschädigungsgesetzes vom 16. Juli 1998 (BGBl. I S. 1842), das zuletzt durch Artikel 2 des Gesetzes vom 28. Mai 2015 (BGBl. I S. 786) geändert worden ist, in Verbindung mit
+
+a) § 2 Absatz 1 Satz 1 oder Absatz 2 Satz 4 der Verordnung über die Beiträge zur Entschädigungseinrichtung deutscher Banken GmbH vom 10. Juli 1999 (BGBl. I S. 1540), die zuletzt durch Artikel 5 der Verordnung vom 30. Januar 2014 (BGBl. I S. 322) geändert worden ist, oder mit
+
+b) § 2 Absatz 1 der Verordnung über die Beiträge zur Entschädigungseinrichtung des Bundesverbandes Öffentlicher Banken Deutschlands GmbH vom 10. Juli 1999 (BGBl. I S. 1538), die zuletzt durch Artikel 4 der Verordnung vom 30. Januar 2014 (BGBl. I S. 322) geändert worden ist,
+
+oder
+
+2. durch Umwandlung aus CRR-Kreditinstituten, die vormals der Entschädigungseinrichtung angehört haben, entstanden sind, sofern diese CRR-Kreditinstitute im Aufnahmejahr bereits Jahresbeiträge geleistet haben.
 
 ### § 14 — Bemessung und Fälligkeit
 
@@ -230,6 +273,8 @@ Wird bis zum Ablauf eines Monats nach dem Fälligkeitstag der jeweilige Beitrag,
 
 2. die den CRR-Kreditinstituten insgesamt gestatteten Zahlungsverpflichtungen nach der Beitragserhebung in dem Abrechnungsjahr 30 Prozent der verfügbaren Finanzmittel nicht überschreiten würden.
 
+Dem einzelnen CRR-Kreditinstitut darf die Übernahme einer Zahlungsverpflichtung nach Satz 1 nur gestattet werden, soweit die von dem CRR-Kreditinstitut insgesamt übernommenen Zahlungsverpflichtungen nicht mehr als 30 Prozent des Anteils des CRR-Kreditinstituts an den verfügbaren Finanzmitteln betragen.
+
 ### § 20 — Voraussetzungen für die Übernahme von Zahlungsverpflichtungen
 
 Die Übernahme einer Zahlungsverpflichtung in einem Abrechnungsjahr setzt voraus, dass ein CRR-Kreditinstitut
@@ -237,6 +282,8 @@ Die Übernahme einer Zahlungsverpflichtung in einem Abrechnungsjahr setzt voraus
 1. mit der Entschädigungseinrichtung einen Rahmenvertrag über Zahlungsverpflichtungen nach § 21 und einen Rahmenvertrag über Finanzsicherheiten nach § 27 abgeschlossen hat, die einmalig, spätestens aber bis zum 30. Juni eines Abrechnungsjahres abzuschließen sind, und
 
 2. bis spätestens zum 1. September des jeweiligen Abrechnungsjahres mit der Entschädigungseinrichtung für das Abrechnungsjahr die Übernahme einer Zahlungsverpflichtung nach § 22 vereinbart und die Zahlungsverpflichtung durch Leistung von Finanzsicherheiten nach Maßgabe des § 26 abgesichert hat.
+
+Die in Satz 1 genannten Fristen sind Ausschlussfristen. Ein CRR-Kreditinstitut ist nicht verpflichtet, eine Zahlungsverpflichtung zu erbringen.
 
 ### § 21 — Rahmenvertrag über Zahlungsverpflichtungen
 
@@ -404,6 +451,8 @@ Das CRR-Kreditinstitut hat zur Absicherung der Zahlungsverpflichtungen Finanzsic
 
 3. einer Übertragung der Zahlungsverpflichtungen auf einen Rechtsnachfolger nach § 24 zustimmen.
 
+Die Entschädigungseinrichtung soll bei der Entscheidung nach Satz 2 diejenige Maßnahme wählen, die das CRR-Kreditinstitut am geringsten belastet.
+
 (4) Die Absätze 1 bis 3 sind nicht anwendbar auf einen Übergang eines CRR-Kreditinstituts infolge einer Rechtsnachfolge der nachfolgenden Entschädigungseinrichtung nach § 25a Absatz 3 des Einlagensicherungsgesetzes oder den Beitritt zu einem anerkannten Sicherungssystem nach § 25a Absatz 4 des Einlagensicherungsgesetzes.
 
 ### § 33 — Verwertung und Freigabe von Finanzsicherheiten
@@ -420,12 +469,91 @@ Das CRR-Kreditinstitut hat zur Absicherung der Zahlungsverpflichtungen Finanzsic
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig treten die EdB-Beitragsverordnung vom 10. Juli 1999 (BGBl. I S. 1540), die zuletzt durch Artikel 5 der Verordnung vom 30. Januar 2014 (BGBl. I S. 322) geändert worden ist, und die EdVÖB-Beitragsverordnung vom 10. Juli 1999 (BGBl. I S. 1538), die zuletzt durch Artikel 4 der Verordnung vom 30. Januar 2014 (BGBl. I S. 322) geändert worden ist, außer Kraft.
 
-### Anlage 1 — (zu § 8 Absatz 1 und § 9)
+### Anlage 1 — (zu § 8 Absatz 1 und § 9) Risikoeinschätzung auf der Grundlage von Risikokategorien und Risikoindikatoren für CRR-Kreditinstitute, die der Entschädigungseinrichtung deutscher Banken GmbH zugeordnet sind
 
-I. Risikokategorien und Risikoindikatoren Folgende Risikokategorien und -indikatoren gehen in die Risikoeinschätzung mit folgender Gewichtung ein: Risikokategorien undRisikoindikatorenGewichtungBeschreibung1.Kapital20 %1.1Verschuldungsquote (Leverage Ratio)10 %1.2Harte Kernkapitalquote (CET1-Quote)10 %2.Liquidität, Refinanzierung15 %2.1Liquiditätsdeckungsquote (LCR, Liquidity Coverage Ratio)5 %2.2Strukturelle Liquiditätsquote (NSFR, Net Stable Funding Ratio)10 %3.Qualität der Vermögenslage12,5 %3.1Quote notleidender Kredite (NPL-Quote, Non Performing Loans Ratio)12,5 %4.Geschäftsmodell und Management40 %4.1Verhältnis risikogewichtete Aktiva (RWA, Risk-weighted Assets) zur Bilanzsumme5 %4.2Vermögensrendite (RoaA, Return on average Assets)10 %4.3Rating25 %Rating4.4(weggefallen)5.Verlustrisiko der Entschädigungseinrichtung deutscher Banken GmbH12,5 %5.1Potenzielle Verlustquote12,5 %Summe100 % Der Anteil der Risikoindikatoren an der Bonitätsnote gemäß § 8 Absatz 2 ergibt sich aus deren Gewichtung gemäß Spalte 2 der vorstehenden Tabelle.
+(Fundstelle: BGBl. I 2016, 21 - 23; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-II. Beschreibung der Risikoindikatoren gemäß Spalte 3 der Tabelle unter Ziffer I1.1Verschuldungsquote gemäß der Durchführungsverordnung (EU) 2021/451 in der jeweils geltenden Fassung.1.2Harte Kernkapitalquote gemäß Durchführungsverordnung (EU) 2021/451 in der jeweils geltenden Fassung.2.1LCR gemäß Durchführungsverordnung (EU) 2021/451 in der jeweils geltenden Fassung.2.2Strukturelle Liquiditätsquote nach Artikel 428b der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung.3.1Quote notleidender Kredite gemäß Durchführungsverordnung (EU) 2021/4514.1Verhältnis risikogewichtete Aktiva zur BilanzsummeRisikogewichtete Aktiva (RWA): Gesamtrisikobetrag gemäß Durchführungsverordnung (EU) 2021/451 in der jeweils geltenden Fassung.Bilanzsumme gemäß aufgestelltem Jahresabschluss gemäß Ziffer III.4.2VermögensrenditeErgebnis der normalen Geschäftstätigkeit laut Formblatt Gewinn-und-Verlust-Rechnung Position 19 gemäß der Kreditinstituts-Rechnungslegungsverordnung, korrigiert um Erhöhungen oder Verminderungen der Vorsorgereserven nach § 340f des Handelsgesetzbuchs und des Sonderpostens nach § 340g des Handelsgesetzbuchs.Die durchschnittliche Bilanzsumme ist das arithmetische Mittel der Bilanzsumme gemäß aufgestelltem Jahresabschluss und der Bilanzsumme des aufgestellten Jahresabschlusses, der dem Jahresabschluss vorangeht.4.3RatingDas Rating basiert auf makro- und mikroökonomischen Aspekten, die quantitativ und qualitativ begründet werden. Beurteilungsebenen sind neben dem Marktumfeld, die Finanz-, Vermögens- und Ertragslage, das Geschäftsmodell und die Strategie sowie die Unternehmensstruktur und das Management des CRR-Kreditinstituts. Darüber hinaus wird die Risikolage beurteilt.4.4(weggefallen)5.1Potenzielle VerlustquoteGedeckte Einlagen gemäß Meldung der CRR-Kreditinstitute nach § 17 Absatz 4 Satz 1 des Einlagensicherungsgesetzes im Verhältnis zu dem Buchwert unbelasteter Vermögenswerte gemäß der Durchführungsverordnung (EU) 2021/451.Die Kreditinstitute müssen, für den Fall, dass sie von der sog. Waiver-Regelung gemäß § 2a des Kreditwesengesetzes in Verbindung mit Artikel 7 der Verordnung (EU) Nr. 575/2013 Gebrauch machen, über eine begründete, nachvollziehbare Annäherung sicherstellen, dass sich sowohl der Buchwert der unbelasteten Vermögenswerte wie auch die gedeckten Einlagen auf die gleiche Einheit des Kreditinstituts beziehen. Verschuldungsquote gemäß der Durchführungsverordnung (EU) 2021/451 in der jeweils geltenden Fassung. Harte Kernkapitalquote gemäß Durchführungsverordnung (EU) 2021/451 in der jeweils geltenden Fassung. LCR gemäß Durchführungsverordnung (EU) 2021/451 in der jeweils geltenden Fassung. Strukturelle Liquiditätsquote nach Artikel 428b der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung. Quote notleidender Kredite gemäß Durchführungsverordnung (EU) 2021/451 Verhältnis risikogewichtete Aktiva zur Bilanzsumme Risikogewichtete Aktiva (RWA): Gesamtrisikobetrag gemäß Durchführungsverordnung (EU) 2021/451 in der jeweils geltenden Fassung. Bilanzsumme gemäß aufgestelltem Jahresabschluss gemäß Ziffer III. Vermögensrendite Ergebnis der normalen Geschäftstätigkeit laut Formblatt Gewinn-und-Verlust-Rechnung Position 19 gemäß der Kreditinstituts-Rechnungslegungsverordnung, korrigiert um Erhöhungen oder Verminderungen der Vorsorgereserven nach § 340f des Handelsgesetzbuchs und des Sonderpostens nach § 340g des Handelsgesetzbuchs. Die durchschnittliche Bilanzsumme ist das arithmetische Mittel der Bilanzsumme gemäß aufgestelltem Jahresabschluss und der Bilanzsumme des aufgestellten Jahresabschlusses, der dem Jahresabschluss vorangeht. Rating Das Rating basiert auf makro- und mikroökonomischen Aspekten, die quantitativ und qualitativ begründet werden. Beurteilungsebenen sind neben dem Marktumfeld, die Finanz-, Vermögens- und Ertragslage, das Geschäftsmodell und die Strategie sowie die Unternehmensstruktur und das Management des CRR-Kreditinstituts. Darüber hinaus wird die Risikolage beurteilt. (weggefallen) Potenzielle Verlustquote Gedeckte Einlagen gemäß Meldung der CRR-Kreditinstitute nach § 17 Absatz 4 Satz 1 des Einlagensicherungsgesetzes im Verhältnis zu dem Buchwert unbelasteter Vermögenswerte gemäß der Durchführungsverordnung (EU) 2021/451. Die Kreditinstitute müssen, für den Fall, dass sie von der sog. Waiver-Regelung gemäß § 2a des Kreditwesengesetzes in Verbindung mit Artikel 7 der Verordnung (EU) Nr. 575/2013 Gebrauch machen, über eine begründete, nachvollziehbare Annäherung sicherstellen, dass sich sowohl der Buchwert der unbelasteten Vermögenswerte wie auch die gedeckten Einlagen auf die gleiche Einheit des Kreditinstituts beziehen.
+I. Risikokategorien und Risikoindikatoren
 
-III. Grundlage für die Ermittlung der Risikoindikatoren 1.Grundlage für die Ermittlung der Risikoindikatoren sind die Verhältnisse der Vermögens-, Finanz-, und Ertragslage des CRR-Kreditinstituts zum Ende des letzten vor dem 1. März des jeweiligen Abrechnungsjahres abgeschlossenen Geschäftsjahres. Die nach dieser Anlage zu berücksichtigenden Finanzdaten basieren auf dem Jahresabschluss des CRR-Kreditinstituts bzw. den entsprechenden Vermögensberichten mit Aufwands- und Ertragsrechnung und Anhang gemäß § 53 Absatz 2 Nummer 2 des Kreditwesengesetzes. Die genauen Positionen der Risikoindikatoren in den Templates des Meldewesens sind den CRR-Kreditinstituten durch die Entschädigungseinrichtung jährlich in einer Übersicht zur Verfügung zu stellen.2.Kann ein Risikoindikator oder dessen Bestandteil nicht auf Einzelinstitutsebene ermittelt werden, so kann für den jeweiligen Risikoindikator die entsprechende Kennzahl auf Konzernebene berücksichtigt werden, wenn die Voraussetzungen des § 2a Absatz 1 Satz 1 des Kreditwesengesetzes in Verbindung mit Artikel 7 der Verordnung (EU) Nr. 575/2013 erfüllt sind. Für CRR-Kreditinstitute im Sinne des § 53 Absatz 1 Satz 1 des Kreditwesengesetzes kann die entsprechende Kennzahl der Institutsgruppe berücksichtigt werden, wenn die Gegenseitigkeit im Sinne des § 53c Absatz 1 Nummer 2 des Kreditwesengesetzes gewährleistet ist und die Voraussetzung des § 53c Absatz 1 Nummer 2 Buchstabe a bis Buchstabe c des Kreditwesengesetzes vorliegen. Die Regelungen der Sätze 1 und 2 gelten nicht für den Indikator 4.2.3.CRR-Kreditinstitute, die nicht bzw. nur in eingeschränktem Umfang zur Meldung von Finanzinformationen gemäß den in § 15 Absatz 2 Nummer 2 EntschFinV genannten EU-Durchführungsverordnungen verpflichtet sind, können vergleichbare und nachvollziehbare Annäherungen auf Einzelinstitutsebene für die Risikoindikatoren auf Grundlage der nach § 2 Absatz 1 FinaRisikoV erhobenen Finanzinformationen durchführen und übermitteln. Wenn eine entsprechende Ermittlung nicht möglich ist, ist das entsprechende Feld im Fragebogen gemäß § 15 Absatz 2 Nummer 4 EntschFinV leer zu lassen. Bei einem leeren Feld wird für diesen Risikoindikator ein individueller Risikowert (IRS) im Sinne der Ziffer IV Nummer 2 der Anlage 1 von 100 angenommen.4.Bei einem Stichtagswechsel sind kurze Geschäftsjahre, bei denen zwei Bilanzstichtage und folglich zwei Finanzpositionen innerhalb eines Quartals desselben Jahres Grundlage für die Ermittlung nach Nummer 1 Satz 1 wären, für die Beitragsberechnung nicht zu berücksichtigen. Andernfalls ist jedes, auch verkürztes Geschäftsjahr als ein Geschäftsjahr im Sinne dieser Verordnung anzusehen.5.Fällt der individuelle Bilanzstichtag des CRR-Kreditinstituts nicht auf einen der Meldestichtage gemäß Artikel 2 Absatz 1 Buchstabe b der Durchführungsverordnung (EU) 2021/451 in der jeweils geltenden Fassung, sind die Risikoindikatoren mit den Werten des nächsten nach dem Bilanzstichtag folgenden Meldestichtag zu ermitteln.6.Liegen die zur Durchführung der Berechnung der Risikoindikatoren nach den Ziffern I und II erforderlichen Daten nicht in Euro vor, ist der Euro-Referenzkurs der Europäischen Zentralbank zur Währungsumrechnung am jeweiligen Bilanz- oder Meldestichtag zu verwenden. Grundlage für die Ermittlung der Risikoindikatoren sind die Verhältnisse der Vermögens-, Finanz-, und Ertragslage des CRR-Kreditinstituts zum Ende des letzten vor dem 1. März des jeweiligen Abrechnungsjahres abgeschlossenen Geschäftsjahres. Die nach dieser Anlage zu berücksichtigenden Finanzdaten basieren auf dem Jahresabschluss des CRR-Kreditinstituts bzw. den entsprechenden Vermögensberichten mit Aufwands- und Ertragsrechnung und Anhang gemäß § 53 Absatz 2 Nummer 2 des Kreditwesengesetzes. Die genauen Positionen der Risikoindikatoren in den Templates des Meldewesens sind den CRR-Kreditinstituten durch die Entschädigungseinrichtung jährlich in einer Übersicht zur Verfügung zu stellen. Kann ein Risikoindikator oder dessen Bestandteil nicht auf Einzelinstitutsebene ermittelt werden, so kann für den jeweiligen Risikoindikator die entsprechende Kennzahl auf Konzernebene berücksichtigt werden, wenn die Voraussetzungen des § 2a Absatz 1 Satz 1 des Kreditwesengesetzes in Verbindung mit Artikel 7 der Verordnung (EU) Nr. 575/2013 erfüllt sind. Für CRR-Kreditinstitute im Sinne des § 53 Absatz 1 Satz 1 des Kreditwesengesetzes kann die entsprechende Kennzahl der Institutsgruppe berücksichtigt werden, wenn die Gegenseitigkeit im Sinne des § 53c Absatz 1 Nummer 2 des Kreditwesengesetzes gewährleistet ist und die Voraussetzung des § 53c Absatz 1 Nummer 2 Buchstabe a bis Buchstabe c des Kreditwesengesetzes vorliegen. Die Regelungen der Sätze 1 und 2 gelten nicht für den Indikator 4.2. CRR-Kreditinstitute, die nicht bzw. nur in eingeschränktem Umfang zur Meldung von Finanzinformationen gemäß den in § 15 Absatz 2 Nummer 2 EntschFinV genannten EU-Durchführungsverordnungen verpflichtet sind, können vergleichbare und nachvollziehbare Annäherungen auf Einzelinstitutsebene für die Risikoindikatoren auf Grundlage der nach § 2 Absatz 1 FinaRisikoV erhobenen Finanzinformationen durchführen und übermitteln. Wenn eine entsprechende Ermittlung nicht möglich ist, ist das entsprechende Feld im Fragebogen gemäß § 15 Absatz 2 Nummer 4 EntschFinV leer zu lassen. Bei einem leeren Feld wird für diesen Risikoindikator ein individueller Risikowert (IRS) im Sinne der Ziffer IV Nummer 2 der Anlage 1 von 100 angenommen. Bei einem Stichtagswechsel sind kurze Geschäftsjahre, bei denen zwei Bilanzstichtage und folglich zwei Finanzpositionen innerhalb eines Quartals desselben Jahres Grundlage für die Ermittlung nach Nummer 1 Satz 1 wären, für die Beitragsberechnung nicht zu berücksichtigen. Andernfalls ist jedes, auch verkürztes Geschäftsjahr als ein Geschäftsjahr im Sinne dieser Verordnung anzusehen. Fällt der individuelle Bilanzstichtag des CRR-Kreditinstituts nicht auf einen der Meldestichtage gemäß Artikel 2 Absatz 1 Buchstabe b der Durchführungsverordnung (EU) 2021/451 in der jeweils geltenden Fassung, sind die Risikoindikatoren mit den Werten des nächsten nach dem Bilanzstichtag folgenden Meldestichtag zu ermitteln. Liegen die zur Durchführung der Berechnung der Risikoindikatoren nach den Ziffern I und II erforderlichen Daten nicht in Euro vor, ist der Euro-Referenzkurs der Europäischen Zentralbank zur Währungsumrechnung am jeweiligen Bilanz- oder Meldestichtag zu verwenden.
+Folgende Risikokategorien und -indikatoren gehen in die Risikoeinschätzung mit folgender Gewichtung ein:
 
-IV. Ermittlung der Bonitätsnote Die Bonitätsnote nach § 8 Absatz 2 wird wie folgt ermittelt: 1.Die Risikoindikatoren werden gemäß Spalte 3 der Tabelle unter Ziffer I berechnet.2.Der errechnete Risikoindikatorwert bestimmt die Höhe des individuellen Risikowerts (IRS) eines Risikoindikators. Die IRS werden mit Hilfe einer von der Entschädigungseinrichtung zu erstellenden Transformationstabelle aus den errechneten Risikoindikatorwerten ermittelt. Die IRS bewegen sich zwischen der Risikoausprägung 0 für „sehr geringes Risiko“ und 100 für „sehr hohes Risiko“. Die Tabelle nach Satz 2 ist den CRR-Kreditinstituten von der Entschädigungseinrichtung zur Verfügung zu stellen.3.Der IRS jedes Risikoindikators wird mit der jeweiligen Indikatorgewichtung gemäß Spalte 2 der Tabelle unter Ziffer I multipliziert. Die gewichteten IRS werden entsprechend ihrem Summenwert, nach einer von der Entschädigungseinrichtung den CRR-Kreditinstituten zu diesem Zweck zur Verfügung gestellten Tabelle, einer Bonitätsnote zwischen 0 für „höchste Bonität“ und 9 für „schwächste Bonität“ zugeordnet. Die Risikoindikatoren werden gemäß Spalte 3 der Tabelle unter Ziffer I berechnet. Der errechnete Risikoindikatorwert bestimmt die Höhe des individuellen Risikowerts (IRS) eines Risikoindikators. Die IRS werden mit Hilfe einer von der Entschädigungseinrichtung zu erstellenden Transformationstabelle aus den errechneten Risikoindikatorwerten ermittelt. Die IRS bewegen sich zwischen der Risikoausprägung 0 für „sehr geringes Risiko“ und 100 für „sehr hohes Risiko“. Die Tabelle nach Satz 2 ist den CRR-Kreditinstituten von der Entschädigungseinrichtung zur Verfügung zu stellen. Der IRS jedes Risikoindikators wird mit der jeweiligen Indikatorgewichtung gemäß Spalte 2 der Tabelle unter Ziffer I multipliziert. Die gewichteten IRS werden entsprechend ihrem Summenwert, nach einer von der Entschädigungseinrichtung den CRR-Kreditinstituten zu diesem Zweck zur Verfügung gestellten Tabelle, einer Bonitätsnote zwischen 0 für „höchste Bonität“ und 9 für „schwächste Bonität“ zugeordnet.
+| Risikokategorien und Risikoindikatoren | Gewichtung | Beschreibung |  |
+| --- | --- | --- | --- |
+| 1. | Kapital | 20 % |  |
+| 1.1 | Verschuldungsquote (Leverage Ratio) | 10 % | [Abbildung: siehe amtliche Fassung] |
+| 1.2 | Harte Kernkapitalquote (CET1-Quote) | 10 % | [Abbildung: siehe amtliche Fassung] |
+| 2. | Liquidität, Refinanzierung | 15 % |  |
+| 2.1 | Liquiditätsdeckungsquote (LCR, Liquidity Coverage Ratio) | 5 % | [Abbildung: siehe amtliche Fassung] |
+| 2.2 | Strukturelle Liquiditätsquote (NSFR, Net Stable Funding Ratio) | 10 % | [Abbildung: siehe amtliche Fassung] |
+| 3. | Qualität der Vermögenslage | 12,5 % |  |
+| 3.1 | Quote notleidender Kredite (NPL-Quote, Non Performing Loans Ratio) | 12,5 % | [Abbildung: siehe amtliche Fassung] |
+| 4. | Geschäftsmodell und Management | 40 % |  |
+| 4.1 | Verhältnis risikogewichtete Aktiva (RWA, Risk-weighted Assets) zur Bilanzsumme | 5 % | [Abbildung: siehe amtliche Fassung] |
+| 4.2 | Vermögensrendite (RoaA, Return on average Assets) | 10 % | [Abbildung: siehe amtliche Fassung] |
+| 4.3 | Rating | 25 % | Rating |
+| 4.4 | (weggefallen) |  |  |
+| 5. | Verlustrisiko der Entschädigungseinrichtung deutscher Banken GmbH | 12,5 % |  |
+| 5.1 | Potenzielle Verlustquote | 12,5 % | [Abbildung: siehe amtliche Fassung] |
+| Summe | 100 % |  |  |
+
+Der Anteil der Risikoindikatoren an der Bonitätsnote gemäß § 8 Absatz 2 ergibt sich aus deren Gewichtung gemäß Spalte 2 der vorstehenden Tabelle.
+
+II. Beschreibung der Risikoindikatoren gemäß Spalte 3 der Tabelle unter Ziffer I
+
+1.1 Verschuldungsquote gemäß der Durchführungsverordnung (EU) 2021/451 in der jeweils geltenden Fassung.
+
+1.2 Harte Kernkapitalquote gemäß Durchführungsverordnung (EU) 2021/451 in der jeweils geltenden Fassung.
+
+2.1 LCR gemäß Durchführungsverordnung (EU) 2021/451 in der jeweils geltenden Fassung.
+
+2.2 Strukturelle Liquiditätsquote nach Artikel 428b der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung.
+
+3.1 Quote notleidender Kredite gemäß Durchführungsverordnung (EU) 2021/451
+
+4.1 Verhältnis risikogewichtete Aktiva zur Bilanzsumme
+
+Risikogewichtete Aktiva (RWA): Gesamtrisikobetrag gemäß Durchführungsverordnung (EU) 2021/451 in der jeweils geltenden Fassung.
+
+Bilanzsumme gemäß aufgestelltem Jahresabschluss gemäß Ziffer III.
+
+4.2 Vermögensrendite
+
+Ergebnis der normalen Geschäftstätigkeit laut Formblatt Gewinn-und-Verlust-Rechnung Position 19 gemäß der Kreditinstituts-Rechnungslegungsverordnung, korrigiert um Erhöhungen oder Verminderungen der Vorsorgereserven nach § 340f des Handelsgesetzbuchs und des Sonderpostens nach § 340g des Handelsgesetzbuchs.
+
+Die durchschnittliche Bilanzsumme ist das arithmetische Mittel der Bilanzsumme gemäß aufgestelltem Jahresabschluss und der Bilanzsumme des aufgestellten Jahresabschlusses, der dem Jahresabschluss vorangeht.
+
+4.3 Rating
+
+Das Rating basiert auf makro- und mikroökonomischen Aspekten, die quantitativ und qualitativ begründet werden. Beurteilungsebenen sind neben dem Marktumfeld, die Finanz-, Vermögens- und Ertragslage, das Geschäftsmodell und die Strategie sowie die Unternehmensstruktur und das Management des CRR-Kreditinstituts. Darüber hinaus wird die Risikolage beurteilt.
+
+4.4 (weggefallen)
+
+5.1 Potenzielle Verlustquote
+
+Gedeckte Einlagen gemäß Meldung der CRR-Kreditinstitute nach § 17 Absatz 4 Satz 1 des Einlagensicherungsgesetzes im Verhältnis zu dem Buchwert unbelasteter Vermögenswerte gemäß der Durchführungsverordnung (EU) 2021/451.
+
+Die Kreditinstitute müssen, für den Fall, dass sie von der sog. Waiver-Regelung gemäß § 2a des Kreditwesengesetzes in Verbindung mit Artikel 7 der Verordnung (EU) Nr. 575/2013 Gebrauch machen, über eine begründete, nachvollziehbare Annäherung sicherstellen, dass sich sowohl der Buchwert der unbelasteten Vermögenswerte wie auch die gedeckten Einlagen auf die gleiche Einheit des Kreditinstituts beziehen.
+
+III. Grundlage für die Ermittlung der Risikoindikatoren
+
+1. Grundlage für die Ermittlung der Risikoindikatoren sind die Verhältnisse der Vermögens-, Finanz-, und Ertragslage des CRR-Kreditinstituts zum Ende des letzten vor dem 1. März des jeweiligen Abrechnungsjahres abgeschlossenen Geschäftsjahres. Die nach dieser Anlage zu berücksichtigenden Finanzdaten basieren auf dem Jahresabschluss des CRR-Kreditinstituts bzw. den entsprechenden Vermögensberichten mit Aufwands- und Ertragsrechnung und Anhang gemäß § 53 Absatz 2 Nummer 2 des Kreditwesengesetzes. Die genauen Positionen der Risikoindikatoren in den Templates des Meldewesens sind den CRR-Kreditinstituten durch die Entschädigungseinrichtung jährlich in einer Übersicht zur Verfügung zu stellen.
+
+2. Kann ein Risikoindikator oder dessen Bestandteil nicht auf Einzelinstitutsebene ermittelt werden, so kann für den jeweiligen Risikoindikator die entsprechende Kennzahl auf Konzernebene berücksichtigt werden, wenn die Voraussetzungen des § 2a Absatz 1 Satz 1 des Kreditwesengesetzes in Verbindung mit Artikel 7 der Verordnung (EU) Nr. 575/2013 erfüllt sind. Für CRR-Kreditinstitute im Sinne des § 53 Absatz 1 Satz 1 des Kreditwesengesetzes kann die entsprechende Kennzahl der Institutsgruppe berücksichtigt werden, wenn die Gegenseitigkeit im Sinne des § 53c Absatz 1 Nummer 2 des Kreditwesengesetzes gewährleistet ist und die Voraussetzung des § 53c Absatz 1 Nummer 2 Buchstabe a bis Buchstabe c des Kreditwesengesetzes vorliegen. Die Regelungen der Sätze 1 und 2 gelten nicht für den Indikator 4.2.
+
+3. CRR-Kreditinstitute, die nicht bzw. nur in eingeschränktem Umfang zur Meldung von Finanzinformationen gemäß den in § 15 Absatz 2 Nummer 2 EntschFinV genannten EU-Durchführungsverordnungen verpflichtet sind, können vergleichbare und nachvollziehbare Annäherungen auf Einzelinstitutsebene für die Risikoindikatoren auf Grundlage der nach § 2 Absatz 1 FinaRisikoV erhobenen Finanzinformationen durchführen und übermitteln. Wenn eine entsprechende Ermittlung nicht möglich ist, ist das entsprechende Feld im Fragebogen gemäß § 15 Absatz 2 Nummer 4 EntschFinV leer zu lassen. Bei einem leeren Feld wird für diesen Risikoindikator ein individueller Risikowert (IRS) im Sinne der Ziffer IV Nummer 2 der Anlage 1 von 100 angenommen.
+
+4. Bei einem Stichtagswechsel sind kurze Geschäftsjahre, bei denen zwei Bilanzstichtage und folglich zwei Finanzpositionen innerhalb eines Quartals desselben Jahres Grundlage für die Ermittlung nach Nummer 1 Satz 1 wären, für die Beitragsberechnung nicht zu berücksichtigen. Andernfalls ist jedes, auch verkürztes Geschäftsjahr als ein Geschäftsjahr im Sinne dieser Verordnung anzusehen.
+
+5. Fällt der individuelle Bilanzstichtag des CRR-Kreditinstituts nicht auf einen der Meldestichtage gemäß Artikel 2 Absatz 1 Buchstabe b der Durchführungsverordnung (EU) 2021/451 in der jeweils geltenden Fassung, sind die Risikoindikatoren mit den Werten des nächsten nach dem Bilanzstichtag folgenden Meldestichtag zu ermitteln.
+
+6. Liegen die zur Durchführung der Berechnung der Risikoindikatoren nach den Ziffern I und II erforderlichen Daten nicht in Euro vor, ist der Euro-Referenzkurs der Europäischen Zentralbank zur Währungsumrechnung am jeweiligen Bilanz- oder Meldestichtag zu verwenden.
+
+IV. Ermittlung der Bonitätsnote
+
+Die Bonitätsnote nach § 8 Absatz 2 wird wie folgt ermittelt:
+
+1. Die Risikoindikatoren werden gemäß Spalte 3 der Tabelle unter Ziffer I berechnet.
+
+2. Der errechnete Risikoindikatorwert bestimmt die Höhe des individuellen Risikowerts (IRS) eines Risikoindikators. Die IRS werden mit Hilfe einer von der Entschädigungseinrichtung zu erstellenden Transformationstabelle aus den errechneten Risikoindikatorwerten ermittelt. Die IRS bewegen sich zwischen der Risikoausprägung 0 für „sehr geringes Risiko“ und 100 für „sehr hohes Risiko“. Die Tabelle nach Satz 2 ist den CRR-Kreditinstituten von der Entschädigungseinrichtung zur Verfügung zu stellen.
+
+3. Der IRS jedes Risikoindikators wird mit der jeweiligen Indikatorgewichtung gemäß Spalte 2 der Tabelle unter Ziffer I multipliziert. Die gewichteten IRS werden entsprechend ihrem Summenwert, nach einer von der Entschädigungseinrichtung den CRR-Kreditinstituten zu diesem Zweck zur Verfügung gestellten Tabelle, einer Bonitätsnote zwischen 0 für „höchste Bonität“ und 9 für „schwächste Bonität“ zugeordnet.

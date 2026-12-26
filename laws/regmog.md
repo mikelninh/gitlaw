@@ -3,6 +3,7 @@
 **Abkürzung:** RegMoG
 **Ausfertigungsdatum:** 2021-03-28
 **Stand:** Geändert durch Art. 17 G v. 28.6.2021 I 2250
+**Hinweis:** Zuletzt geändert durch Art. 2 G v. 23.10.2024 I Nr. 322; Bek. v 12.10.2023 I Nr. 293 ist berücksichtigt; Bek. v. 25.9.2024 I Nr. 292 ist berücksichtigt; Bek. v. 15.10.2024 I Nr. 338 ist berücksichtigt; Bek. v. 20.5.2025 I Nr. 137 ist berücksichtigt; Bek. v. 15.10.2025 I Nr. 262 ist berücksichtigt; Bek. v. 2.3.2026 I Nr. 56 ist berücksichtigt; Bek. v. 16.4.2026 I Nr. 121 ist berücksichtigt; Bek. v. 16.9.2026 I Nr. 282 ist berücksichtigt; Bek. v. 15.10.2026 I Nr. 325 ist berücksichtigt
 
 ---
 
@@ -25,6 +26,8 @@ Bis zum Inkrafttreten der Artikel 1, 3 Nummer 1 Buchstabe a, von Artikel 4 Numme
 2. Melderegister
 
 3. personenbezogene Datenbestände der Elterngeldstellen zu Leistungsempfängern nach § 12 des Bundeselterngeld- und Elternzeitgesetzes.
+
+Die bei der Bewilligung von Elterngeld sowie bei der Anzeige der Geburt und Namensbestimmung jeweils beteiligten Behörden dürfen die Identifikationsnummer nach § 139b der Abgabenordnung in Verfahren zur Bewilligung von Elterngeld sowie zur Anzeige der Geburt und Namensbestimmung verarbeiten. Bis zum Inkrafttreten von Artikel 1 § 3 dürfen die Meldebehörden die Identifikationsnummer nach § 139b der Abgabenordnung an die bei der Bewilligung von Elterngeld sowie bei der Anzeige der Geburt und Namensbestimmung beteiligten Behörden auf deren Ersuchen übermitteln. Die Datenübermittlungen zwischen den an der Bewilligung von Elterngeld sowie der Anzeige der Geburt und Namensbestimmung beteiligten Behörden unter Nutzung der Identifikationsnummer nach § 139b der Abgabenordnung werden protokolliert. Die Protokolldaten dürfen dem Datenschutzcockpit zum Zweck der Anzeige übermittelt werden. Die datenschutzrechtliche Verantwortung des einzelnen Abrufs der Identifikationsnummer bei den Meldebehörden trägt die jeweils abrufende Stelle.
 
 ### Art 22 — Inkrafttreten
 

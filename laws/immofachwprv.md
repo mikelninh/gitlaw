@@ -36,6 +36,8 @@ Auf Grund des § 53 Abs. 1 in Verbindung mit Abs. 2 und des § 30 Abs. 5 des Ber
 
 4. eine mindestens fünfjährige Berufspraxis
 
+nachweist.
+
 (2) Die Berufspraxis nach Absatz 1 muss inhaltlich wesentliche Bezüge zu den in § 1 Abs. 2 genannten Aufgaben haben.
 
 (3) Abweichend von Absatz 1 kann zur Prüfung auch zugelassen werden, wer durch Vorlage von Zeugnissen oder auf andere Weise glaubhaft macht, Fertigkeiten, Kenntnisse und Fähigkeiten (berufliche Handlungsfähigkeit) erworben zu haben, die die Zulassung zur Prüfung rechtfertigen.
@@ -188,7 +190,17 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 1. die schriftlichen Prüfungen nach § 3 Absatz 3,
 
-2. die mündliche Prüfung in Form eines a)Fachgesprächs nach § 3 Absatz 6 sowieb)einer Präsentation nach § 3 Absatz 6. Fachgesprächs nach § 3 Absatz 6 sowie einer Präsentation nach § 3 Absatz 6.
+2. die mündliche Prüfung in Form eines
+
+a) Fachgesprächs nach § 3 Absatz 6 sowie
+
+b) einer Präsentation nach § 3 Absatz 6.
+
+Aus den einzelnen Bewertungen des Fachgesprächs und der Präsentation ist als zusammengefasste Bewertung der mündlichen Prüfung das gewichtete arithmetische Mittel zu berechnen. Dabei sind die Bewertungen wie folgt zu gewichten:
+
+1. die Bewertung des Fachgesprächs mit zwei Dritteln und
+
+2. die Bewertung der Präsentation mit einem Drittel.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
@@ -248,11 +260,71 @@ Diese Verordnung tritt am 1. Februar 2008 in Kraft. Gleichzeitig tritt die Veror
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 1 — (zu den §§ 6 und 7)
+### Anlage 1 — (zu den §§ 6 und 7) Bewertungsmaßstab und -schlüssel
+
+(Fundstelle: BGBl. I 2019, 2299 – 2300)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 2 — (zu § 8)
+### Anlage 2 — (zu § 8) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2019, 2301)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -266,9 +338,17 @@ Diese Verordnung tritt am 1. Februar 2008 in Kraft. Gleichzeitig tritt die Veror
 
 6. Datum der Ausstellung des Zeugnisses samt Unterschrift der zuständigen Stelle.
 
+Teil B – Zeugnis mit Prüfungsergebnissen:
+
 Alle Angaben des Teils A sowie zusätzlich:
 
-1. zur Prüfung a)Benennung und Bewertung der schriftlichen Teilprüfungen,b)Benennung und Bewertung und Note der schriftlichen Prüfung,c)Benennung, zusammengefasste Bewertung und Note des Fachgesprächs mit Präsentation, Benennung und Bewertung der schriftlichen Teilprüfungen, Benennung und Bewertung und Note der schriftlichen Prüfung, Benennung, zusammengefasste Bewertung und Note des Fachgesprächs mit Präsentation,
+1. zur Prüfung
+
+a) Benennung und Bewertung der schriftlichen Teilprüfungen,
+
+b) Benennung und Bewertung und Note der schriftlichen Prüfung,
+
+c) Benennung, zusammengefasste Bewertung und Note des Fachgesprächs mit Präsentation,
 
 2. die errechnete Gesamtpunktzahl für die gesamte Prüfung,
 

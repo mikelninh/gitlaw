@@ -2,7 +2,7 @@
 
 **Abkürzung:** BuTMedienMstrBAProFV
 **Ausfertigungsdatum:** 2023-09-21
-**Stand:** Ersetzt V 806-22-6-39 v. 4.7.2012 I 1467 (MedienBTMstrPrV)
+**Hinweis:** Ersetzt V 806-22-6-39 v. 4.7.2012 I 1467 (MedienBTMstrPrV)
 
 ---
 
@@ -36,7 +36,11 @@ Auf Grund des § 53 Absatz 1 in Verbindung mit Absatz 2, mit § 53a Absatz 1 Num
 
 (1) Zur Prüfung ist zuzulassen, wer die Anforderungen des § 53c des Berufsbildungsgesetzes erfüllt und Folgendes nachweist:
 
-1. eine erfolgreich abgelegte Abschlussprüfung a)in dem anerkannten Ausbildungsberuf des Mediengestalters Bild und Ton und der Mediengestalterin Bild und Ton oderb)in dem anerkannten Ausbildungsberuf des Film- und Videoeditors oder der Film- und Videoeditorin, in dem anerkannten Ausbildungsberuf des Mediengestalters Bild und Ton und der Mediengestalterin Bild und Ton oder in dem anerkannten Ausbildungsberuf des Film- und Videoeditors oder der Film- und Videoeditorin,
+1. eine erfolgreich abgelegte Abschlussprüfung
+
+a) in dem anerkannten Ausbildungsberuf des Mediengestalters Bild und Ton und der Mediengestalterin Bild und Ton oder
+
+b) in dem anerkannten Ausbildungsberuf des Film- und Videoeditors oder der Film- und Videoeditorin,
 
 2. eine erfolgreich abgelegte Abschluss- oder Gesellenprüfung in einem anderen anerkannten gewerblich-technischen Ausbildungsberuf und eine auf die Berufsausbildung folgende einjährige Berufspraxis,
 
@@ -124,11 +128,59 @@ Im Prüfungsbereich „Organisation“ hat die zu prüfende Person die Fähigkei
 
 Im Prüfungsteil „Projektmanagement“ hat die zu prüfende Person die Fähigkeit nachzuweisen, komplexe Projektaufgaben selbständig zu erfassen, darzustellen, zu beurteilen und zu lösen. In diesem Rahmen wird aus folgenden Qualifikationsinhalten geprüft:
 
-1. Projektvorbereitung: a)Erarbeiten, Vervollständigen oder Prüfen von Projektkalkulationen,b)Ermitteln des Personal- und Materialaufwands inklusive der notwendigen Ausstattung,c)Festlegen und Beschaffen der geeigneten Produktionstechnik,d)Dokumentieren des geplanten Workflows und des zugehörigen Zeitplans,e)Planen von sicherheits- und qualitätswirksamen Aktivitäten,f)Bewerten von Projektalternativen,g)Festlegen des Einsatzes von Archivmaterial,h)Sicherstellen der Einhaltung von Urheber- und Verwertungsrechten; Erarbeiten, Vervollständigen oder Prüfen von Projektkalkulationen, Ermitteln des Personal- und Materialaufwands inklusive der notwendigen Ausstattung, Festlegen und Beschaffen der geeigneten Produktionstechnik, Dokumentieren des geplanten Workflows und des zugehörigen Zeitplans, Planen von sicherheits- und qualitätswirksamen Aktivitäten, Bewerten von Projektalternativen, Festlegen des Einsatzes von Archivmaterial, Sicherstellen der Einhaltung von Urheber- und Verwertungsrechten;
+1. Projektvorbereitung:
 
-2. Projektrealisation: a)Zusammenstellen und Disponieren geeigneter Produktionsteams,b)Unterweisen des internen und externen Personals,c)Planen und Disponieren des Material- und Technikeinsatzes,d)Inbetriebnehmen von Produktionssystemen,e)Organisieren des Datenmanagements,f)Gewährleisten der Einhaltung des Arbeits-, Gesundheits-, Umwelt- und Brandschutzes,g)Vorbereiten, Durchführen und Nachbereiten von Zwischenpräsentationen und Kundengesprächen,h)Nachkalkulieren und Einarbeiten von Änderungen,i)Anwenden von Controllinginstrumenten zur Überwachung von Budgets, Terminen und Qualitätszielen,j)Vorhalten von Havarielösungen; Zusammenstellen und Disponieren geeigneter Produktionsteams, Unterweisen des internen und externen Personals, Planen und Disponieren des Material- und Technikeinsatzes, Inbetriebnehmen von Produktionssystemen, Organisieren des Datenmanagements, Gewährleisten der Einhaltung des Arbeits-, Gesundheits-, Umwelt- und Brandschutzes, Vorbereiten, Durchführen und Nachbereiten von Zwischenpräsentationen und Kundengesprächen, Nachkalkulieren und Einarbeiten von Änderungen, Anwenden von Controllinginstrumenten zur Überwachung von Budgets, Terminen und Qualitätszielen, Vorhalten von Havarielösungen;
+a) Erarbeiten, Vervollständigen oder Prüfen von Projektkalkulationen,
 
-3. Projektabschluss: a)Durchführen von Projektabnahmen,b)Prüfen der Nachkalkulation und Veranlassen der Rechnungslegung,c)Sicherstellen der Aufbereitung, Verwaltung und Archivierung von produziertem Material,d)Überprüfen der Beachtung von Urheber-, Verwertungs- und Persönlichkeitsrechten,e)Kontrolle der Wartung und Pflege der Technik,f)Einleiten von Maßnahmen der Schadensabwicklung. Durchführen von Projektabnahmen, Prüfen der Nachkalkulation und Veranlassen der Rechnungslegung, Sicherstellen der Aufbereitung, Verwaltung und Archivierung von produziertem Material, Überprüfen der Beachtung von Urheber-, Verwertungs- und Persönlichkeitsrechten, Kontrolle der Wartung und Pflege der Technik, Einleiten von Maßnahmen der Schadensabwicklung.
+b) Ermitteln des Personal- und Materialaufwands inklusive der notwendigen Ausstattung,
+
+c) Festlegen und Beschaffen der geeigneten Produktionstechnik,
+
+d) Dokumentieren des geplanten Workflows und des zugehörigen Zeitplans,
+
+e) Planen von sicherheits- und qualitätswirksamen Aktivitäten,
+
+f) Bewerten von Projektalternativen,
+
+g) Festlegen des Einsatzes von Archivmaterial,
+
+h) Sicherstellen der Einhaltung von Urheber- und Verwertungsrechten;
+
+2. Projektrealisation:
+
+a) Zusammenstellen und Disponieren geeigneter Produktionsteams,
+
+b) Unterweisen des internen und externen Personals,
+
+c) Planen und Disponieren des Material- und Technikeinsatzes,
+
+d) Inbetriebnehmen von Produktionssystemen,
+
+e) Organisieren des Datenmanagements,
+
+f) Gewährleisten der Einhaltung des Arbeits-, Gesundheits-, Umwelt- und Brandschutzes,
+
+g) Vorbereiten, Durchführen und Nachbereiten von Zwischenpräsentationen und Kundengesprächen,
+
+h) Nachkalkulieren und Einarbeiten von Änderungen,
+
+i) Anwenden von Controllinginstrumenten zur Überwachung von Budgets, Terminen und Qualitätszielen,
+
+j) Vorhalten von Havarielösungen;
+
+3. Projektabschluss:
+
+a) Durchführen von Projektabnahmen,
+
+b) Prüfen der Nachkalkulation und Veranlassen der Rechnungslegung,
+
+c) Sicherstellen der Aufbereitung, Verwaltung und Archivierung von produziertem Material,
+
+d) Überprüfen der Beachtung von Urheber-, Verwertungs- und Persönlichkeitsrechten,
+
+e) Kontrolle der Wartung und Pflege der Technik,
+
+f) Einleiten von Maßnahmen der Schadensabwicklung.
 
 ### § 8 — Form und Ablauf der Prüfung
 
@@ -242,9 +294,69 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt die Verordnung über die Prüfung zum anerkannten Fortbildungsabschluss Geprüfter Meister Medienproduktion Bild und Ton und Geprüfte Meisterin Medienproduktion Bild und Ton vom 4. Juli 2012 (BGBl. I S. 1467), die zuletzt durch Artikel 61 der Verordnung vom 9. Dezember 2019 (BGBl. I S. 2153) geändert worden ist, außer Kraft.
 
-### Anlage 1 — (zu den §§ 11 und 12)
+### Anlage 1 — (zu den §§ 11 und 12) Bewertungsmaßstab und -schlüssel
 
-### Anlage 2 — (zu § 14)
+(Fundstelle: BGBl. 2023 I Nr. 252, S. 8 - 9)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
+
+### Anlage 2 — (zu § 14) Zeugnisinhalte
+
+(Fundstelle: BGBl. 2023 I Nr. 252, S. 10)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -257,6 +369,8 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt 
 5. Bezeichnung und Fundstelle dieser Fortbildungsordnung nach den Angaben im Bundesgesetzblatt unter Berücksichtigung erfolgter Änderungen dieser Verordnung,
 
 6. Datum der Ausstellung des Zeugnisses samt Faksimile oder Unterschrift einer zeichnungsberechtigten Person der zuständigen Stelle.
+
+Teil B – Zeugnis mit Prüfungsergebnissen
 
 Alle Angaben des Teils A sowie zusätzlich
 

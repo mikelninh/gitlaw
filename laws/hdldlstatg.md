@@ -40,9 +40,57 @@ Im Sinne dieses Gesetzes sind
 
 (2) Die Erhebungen erstrecken sich auf Erhebungseinheiten der folgenden Wirtschaftszweige:
 
-1. für konjunkturstatistische Erhebungen: a)Abschnitt G − Handel; Instandhaltung und Reparatur von Kraftfahrzeugen aa)Abteilung 45, mit mindestens 11 Millionen Euro Jahresumsatz oder mindestens 250 tätigen Personen,bb)Abteilung 46, mit mindestens 20 Millionen Euro Jahresumsatz oder mindestens 100 tätigen Personen,cc)Abteilung 47, mit mindestens 450 000 Euro Jahresumsatz,b)Abschnitt H − Verkehr und Lagerei mit mindestens 15 Millionen Euro Jahresumsatz oder mindestens 250 tätigen Personen,c)Abschnitt I − Gastgewerbe mit mindestens 165 000 Euro Jahresumsatz,d)Abschnitt J − Information und Kommunikation mit mindestens 15 Millionen Euro Jahresumsatz oder mindestens 250 tätigen Personen,e)Abschnitt L − Grundstücks- und Wohnungswesen mit mindestens 15 Millionen Euro Jahresumsatz oder mindestens 250 tätigen Personen,f)Abschnitt M – Erbringung von freiberuflichen, wissenschaftlichen und technischen Dienstleistungen mit Ausnahme der Gruppe 70.1 – Verwaltung und Führung von Unternehmen und Betrieben – und der Abteilungen 72 – Forschung und Entwicklung und 75 – Veterinärwesen mit mindestens 15 Millionen Euro Jahresumsatz oder mindestens 250 tätigen Personen sowieg)Abschnitt N – Erbringung von sonstigen wirtschaftlichen Dienstleistungen mit mindestens 15 Millionen Euro Jahresumsatz oder mindestens 250 tätigen Personen; Abschnitt G − Handel; Instandhaltung und Reparatur von Kraftfahrzeugen aa)Abteilung 45, mit mindestens 11 Millionen Euro Jahresumsatz oder mindestens 250 tätigen Personen,bb)Abteilung 46, mit mindestens 20 Millionen Euro Jahresumsatz oder mindestens 100 tätigen Personen,cc)Abteilung 47, mit mindestens 450 000 Euro Jahresumsatz, Abteilung 45, mit mindestens 11 Millionen Euro Jahresumsatz oder mindestens 250 tätigen Personen, Abteilung 46, mit mindestens 20 Millionen Euro Jahresumsatz oder mindestens 100 tätigen Personen, Abteilung 47, mit mindestens 450 000 Euro Jahresumsatz, Abschnitt H − Verkehr und Lagerei mit mindestens 15 Millionen Euro Jahresumsatz oder mindestens 250 tätigen Personen, Abschnitt I − Gastgewerbe mit mindestens 165 000 Euro Jahresumsatz, Abschnitt J − Information und Kommunikation mit mindestens 15 Millionen Euro Jahresumsatz oder mindestens 250 tätigen Personen, Abschnitt L − Grundstücks- und Wohnungswesen mit mindestens 15 Millionen Euro Jahresumsatz oder mindestens 250 tätigen Personen, Abschnitt M – Erbringung von freiberuflichen, wissenschaftlichen und technischen Dienstleistungen mit Ausnahme der Gruppe 70.1 – Verwaltung und Führung von Unternehmen und Betrieben – und der Abteilungen 72 – Forschung und Entwicklung und 75 – Veterinärwesen mit mindestens 15 Millionen Euro Jahresumsatz oder mindestens 250 tätigen Personen sowie Abschnitt N – Erbringung von sonstigen wirtschaftlichen Dienstleistungen mit mindestens 15 Millionen Euro Jahresumsatz oder mindestens 250 tätigen Personen;
+1. für konjunkturstatistische Erhebungen:
 
-2. für strukturstatistische Erhebungen: a)Abschnitt G – Handel,b)Abschnitt H – Verkehr und Lagerei,c)Abschnitt I – Gastgewerbe,d)Abschnitt J – Verlagswesen, Rundfunk sowie Erstellung und Verbreitung von Medieninhalten,e)Abschnitt K – Telekommunikation, Softwareentwicklung, IT-Beratung und Erbringung sonstiger Dienstleistungen der Informationstechnologie und der Computerinfrastruktur,f)Abschnitt L, Gruppe 66.2 – Mit Versicherungsdienstleistungen und Pensionskassen verbundene Tätigkeiten,g)Abschnitt M – Grundstücks- und Wohnungswesen,h)Abschnitt N – Erbringung von wissenschaftlichen und technischen Dienstleistungen,i)Abschnitt O – Erbringung von sonstigen wirtschaftlichen Dienstleistungen,j)Abschnitt Q – Erziehung und Unterricht,k)Abschnitt R – Gesundheits- und Sozialwesen mit Ausnahme der Gruppe 86.2 – Arzt- und Zahnarztpraxen – und der Unterklasse 86.93.0 – Erbringung von Dienstleistungen von Psychotherapeutinnen und -therapeuten, klinischen und Gesundheitspsychologinnen und -psychologen, ohne ärztliche Therapien,l)Abschnitt S – Kunst, Sport und Erholung,m)Abschnitt T, Abteilung 95 – Reparatur und Instandhaltung von Datenverarbeitungsgeräten und Gebrauchsgütern sowie von Kraftwagen und Krafträdern, sowien)Abschnitt T, Abteilung 96 – Erbringung von überwiegend persönlichen Dienstleistungen. Abschnitt G – Handel, Abschnitt H – Verkehr und Lagerei, Abschnitt I – Gastgewerbe, Abschnitt J – Verlagswesen, Rundfunk sowie Erstellung und Verbreitung von Medieninhalten, Abschnitt K – Telekommunikation, Softwareentwicklung, IT-Beratung und Erbringung sonstiger Dienstleistungen der Informationstechnologie und der Computerinfrastruktur, Abschnitt L, Gruppe 66.2 – Mit Versicherungsdienstleistungen und Pensionskassen verbundene Tätigkeiten, Abschnitt M – Grundstücks- und Wohnungswesen, Abschnitt N – Erbringung von wissenschaftlichen und technischen Dienstleistungen, Abschnitt O – Erbringung von sonstigen wirtschaftlichen Dienstleistungen, Abschnitt Q – Erziehung und Unterricht, Abschnitt R – Gesundheits- und Sozialwesen mit Ausnahme der Gruppe 86.2 – Arzt- und Zahnarztpraxen – und der Unterklasse 86.93.0 – Erbringung von Dienstleistungen von Psychotherapeutinnen und -therapeuten, klinischen und Gesundheitspsychologinnen und -psychologen, ohne ärztliche Therapien, Abschnitt S – Kunst, Sport und Erholung, Abschnitt T, Abteilung 95 – Reparatur und Instandhaltung von Datenverarbeitungsgeräten und Gebrauchsgütern sowie von Kraftwagen und Krafträdern, sowie Abschnitt T, Abteilung 96 – Erbringung von überwiegend persönlichen Dienstleistungen.
+a) Abschnitt G − Handel; Instandhaltung und Reparatur von Kraftfahrzeugen
+
+aa) Abteilung 45, mit mindestens 11 Millionen Euro Jahresumsatz oder mindestens 250 tätigen Personen,
+
+bb) Abteilung 46, mit mindestens 20 Millionen Euro Jahresumsatz oder mindestens 100 tätigen Personen,
+
+cc) Abteilung 47, mit mindestens 450 000 Euro Jahresumsatz,
+
+b) Abschnitt H − Verkehr und Lagerei mit mindestens 15 Millionen Euro Jahresumsatz oder mindestens 250 tätigen Personen,
+
+c) Abschnitt I − Gastgewerbe mit mindestens 165 000 Euro Jahresumsatz,
+
+d) Abschnitt J − Information und Kommunikation mit mindestens 15 Millionen Euro Jahresumsatz oder mindestens 250 tätigen Personen,
+
+e) Abschnitt L − Grundstücks- und Wohnungswesen mit mindestens 15 Millionen Euro Jahresumsatz oder mindestens 250 tätigen Personen,
+
+f) Abschnitt M – Erbringung von freiberuflichen, wissenschaftlichen und technischen Dienstleistungen mit Ausnahme der Gruppe 70.1 – Verwaltung und Führung von Unternehmen und Betrieben – und der Abteilungen 72 – Forschung und Entwicklung und 75 – Veterinärwesen mit mindestens 15 Millionen Euro Jahresumsatz oder mindestens 250 tätigen Personen sowie
+
+g) Abschnitt N – Erbringung von sonstigen wirtschaftlichen Dienstleistungen mit mindestens 15 Millionen Euro Jahresumsatz oder mindestens 250 tätigen Personen;
+
+2. für strukturstatistische Erhebungen:
+
+a) Abschnitt G – Handel,
+
+b) Abschnitt H – Verkehr und Lagerei,
+
+c) Abschnitt I – Gastgewerbe,
+
+d) Abschnitt J – Verlagswesen, Rundfunk sowie Erstellung und Verbreitung von Medieninhalten,
+
+e) Abschnitt K – Telekommunikation, Softwareentwicklung, IT-Beratung und Erbringung sonstiger Dienstleistungen der Informationstechnologie und der Computerinfrastruktur,
+
+f) Abschnitt L, Gruppe 66.2 – Mit Versicherungsdienstleistungen und Pensionskassen verbundene Tätigkeiten,
+
+g) Abschnitt M – Grundstücks- und Wohnungswesen,
+
+h) Abschnitt N – Erbringung von wissenschaftlichen und technischen Dienstleistungen,
+
+i) Abschnitt O – Erbringung von sonstigen wirtschaftlichen Dienstleistungen,
+
+j) Abschnitt Q – Erziehung und Unterricht,
+
+k) Abschnitt R – Gesundheits- und Sozialwesen mit Ausnahme der Gruppe 86.2 – Arzt- und Zahnarztpraxen – und der Unterklasse 86.93.0 – Erbringung von Dienstleistungen von Psychotherapeutinnen und -therapeuten, klinischen und Gesundheitspsychologinnen und -psychologen, ohne ärztliche Therapien,
+
+l) Abschnitt S – Kunst, Sport und Erholung,
+
+m) Abschnitt T, Abteilung 95 – Reparatur und Instandhaltung von Datenverarbeitungsgeräten und Gebrauchsgütern sowie von Kraftwagen und Krafträdern, sowie
+
+n) Abschnitt T, Abteilung 96 – Erbringung von überwiegend persönlichen Dienstleistungen.
 
 ## Abschnitt 2: Konjunkturstatistische Erhebungen
 
@@ -72,6 +120,8 @@ Im Sinne dieses Gesetzes sind
 
 3. Bezeichnung und Wirtschaftszweignummer der wirtschaftlichen Tätigkeit der Erhebungseinheit gemäß der Klassifikation der Wirtschaftszweige. Erzielt eine Erhebungseinheit mit Handel und Dienstleistungen weniger als 50 Prozent ihres Umsatzes, werden die Angaben zu Satz 1 Nummer 3 zu der Tätigkeit erhoben, in der diese Einheit ihren wirtschaftlichen Schwerpunkt hat.
 
+Bei Erhebungseinheiten, die einen Jahresumsatz von mindestens 250 Millionen Euro erzielen, werden die Angaben nach Satz 1 jeweils für die drei größten Geschäftsfelder im Handels- und Dienstleistungsbereich erhoben, die ihrerseits einen Jahresumsatz von mindestens 125 Millionen Euro aufweisen. Die Angaben nach Satz 1 Nummer 1 und 2 für weitere Geschäftsfelder im Handels- und Dienstleistungsbereich sind zusammengefasst anzugeben. Bei Erhebungseinheiten, die einen Jahresumsatz von mindestens 250 Millionen Euro erzielen und mehr als ein Geschäftsfeld haben, wird die Zahl der tätigen Personen der Erhebungseinheit insgesamt nach Art der Tätigkeit erhoben. Die Angabe nach Satz 1 Nummer 3 ist auf das größte der zusammengefassten Geschäftsfelder zu beziehen.
+
 (2) Bei Erhebungseinheiten, die erstmals in den Erhebungsbereich nach § 3 Absatz 2 Nummer 1 fallen, wird bei der ersten Erhebung zusätzlich Folgendes erhoben:
 
 1. Jahresumsatz des Vorjahres,
@@ -79,6 +129,8 @@ Im Sinne dieses Gesetzes sind
 2. Zahl der tätigen Personen am 30. September des Vorjahres und
 
 3. Bundesländer, in denen die Erhebungseinheiten Niederlassungen haben.
+
+Absatz 1 Satz 2 und 3 gilt entsprechend. Erzielen Erhebungseinheiten erstmals einen Jahresumsatz von 250 Millionen Euro, werden einmalig die Angaben nach Satz 1 gegliedert nach Geschäftsfeldern gemäß Absatz 1 Satz 2 und 3 erhoben. Bei Erhebungseinheiten, die einen Jahresumsatz von mindestens 250 Millionen Euro erzielen und die zum Zeitpunkt des Inkrafttretens dieses Gesetzes bereits nach § 3 Absatz 1 Nummer 1 des Handelsstatistikgesetzes oder nach § 3 Absatz 2 des Dienstleistungskonjunkturstatistikgesetzes auskunftspflichtig sind, werden ausschließlich die Angaben nach Absatz 1 Satz 1 Nummer 1 und 2 gegliedert nach Geschäftsfeldern gemäß Absatz 1 Satz 2 und 3 erhoben.
 
 ## Abschnitt 3: Strukturstatistische Erhebungen
 
@@ -102,13 +154,45 @@ Im Sinne dieses Gesetzes sind
 
 (1) Erhebungsmerkmale für die strukturstatistischen Erhebungen sind:
 
-1. Angaben zur Kennzeichnung der Erhebungseinheit: a)hauptsächlich ausgeübte wirtschaftliche Tätigkeit nach dem Stand vom 31. Dezember,b)Zahl der Niederlassungen nach dem Stand vom 31. Dezember; hauptsächlich ausgeübte wirtschaftliche Tätigkeit nach dem Stand vom 31. Dezember, Zahl der Niederlassungen nach dem Stand vom 31. Dezember;
+1. Angaben zur Kennzeichnung der Erhebungseinheit:
 
-2. Zahl der tätigen Personen sowie Personalaufwand: a)Zahl der tätigen Personen nach Stellung im Beruf sowie nach Voll- und Teilzeittätigkeit jeweils nach dem Stand vom 30. September,b)Summe der Bruttolöhne und -gehälter,c)gesetzliche und übrige Sozialaufwendungen der Arbeitgeber; Zahl der tätigen Personen nach Stellung im Beruf sowie nach Voll- und Teilzeittätigkeit jeweils nach dem Stand vom 30. September, Summe der Bruttolöhne und -gehälter, gesetzliche und übrige Sozialaufwendungen der Arbeitgeber;
+a) hauptsächlich ausgeübte wirtschaftliche Tätigkeit nach dem Stand vom 31. Dezember,
 
-3. Umsätze, Vorleistungen sowie Steuern und Subventionen: a)Umsätze oder Einnahmen nach In- und Ausland und sonstige betriebliche Erträge, für Erhebungseinheiten der Wirtschaftszweige des Abschnitts G auch Verkaufserlöse aus Sachanlagen,b)Auslandsumsätze oder -einnahmen nach Sitz des Auftraggebers innerhalb und außerhalb der Europäischen Union,c)Umsätze oder Einnahmen nach Art der Dienstleistung,d)Umsätze nach Art der Tätigkeit,e)Handelsumsätze nach Produktarten,f)Aufwendungen nach Arten,g)Wert der Bestände nach Arten zu Beginn und zum Ende des Berichtsjahres,h)Aufwendungen für Mieten, Pachten und Leasing,i)Steuern, Abgaben und Subventionen; Umsätze oder Einnahmen nach In- und Ausland und sonstige betriebliche Erträge, für Erhebungseinheiten der Wirtschaftszweige des Abschnitts G auch Verkaufserlöse aus Sachanlagen, Auslandsumsätze oder -einnahmen nach Sitz des Auftraggebers innerhalb und außerhalb der Europäischen Union, Umsätze oder Einnahmen nach Art der Dienstleistung, Umsätze nach Art der Tätigkeit, Handelsumsätze nach Produktarten, Aufwendungen nach Arten, Wert der Bestände nach Arten zu Beginn und zum Ende des Berichtsjahres, Aufwendungen für Mieten, Pachten und Leasing, Steuern, Abgaben und Subventionen;
+b) Zahl der Niederlassungen nach dem Stand vom 31. Dezember;
 
-4. Investitionen: a)Bruttoinvestitionen in Sachanlagen und immaterielle Vermögensgegenstände nach Arten,b)Wert der selbst erstellten Sachanlagen und immateriellen Vermögensgegenstände. Bruttoinvestitionen in Sachanlagen und immaterielle Vermögensgegenstände nach Arten, Wert der selbst erstellten Sachanlagen und immateriellen Vermögensgegenstände.
+2. Zahl der tätigen Personen sowie Personalaufwand:
+
+a) Zahl der tätigen Personen nach Stellung im Beruf sowie nach Voll- und Teilzeittätigkeit jeweils nach dem Stand vom 30. September,
+
+b) Summe der Bruttolöhne und -gehälter,
+
+c) gesetzliche und übrige Sozialaufwendungen der Arbeitgeber;
+
+3. Umsätze, Vorleistungen sowie Steuern und Subventionen:
+
+a) Umsätze oder Einnahmen nach In- und Ausland und sonstige betriebliche Erträge, für Erhebungseinheiten der Wirtschaftszweige des Abschnitts G auch Verkaufserlöse aus Sachanlagen,
+
+b) Auslandsumsätze oder -einnahmen nach Sitz des Auftraggebers innerhalb und außerhalb der Europäischen Union,
+
+c) Umsätze oder Einnahmen nach Art der Dienstleistung,
+
+d) Umsätze nach Art der Tätigkeit,
+
+e) Handelsumsätze nach Produktarten,
+
+f) Aufwendungen nach Arten,
+
+g) Wert der Bestände nach Arten zu Beginn und zum Ende des Berichtsjahres,
+
+h) Aufwendungen für Mieten, Pachten und Leasing,
+
+i) Steuern, Abgaben und Subventionen;
+
+4. Investitionen:
+
+a) Bruttoinvestitionen in Sachanlagen und immaterielle Vermögensgegenstände nach Arten,
+
+b) Wert der selbst erstellten Sachanlagen und immateriellen Vermögensgegenstände.
 
 (2) Bei Erhebungseinheiten mit Umsätzen oder Einnahmen von weniger als 300 000 Euro im Berichtsjahr werden die Angaben nach Absatz 1 Nummer 2 Buchstabe a nur nach Stellung im Beruf erhoben und die Angaben nach Absatz 1 Nummer 2 Buchstabe c, Nummer 3 Buchstabe a, f und g sowie Nummer 4 jeweils nur als Summe erfasst. Abweichend von Absatz 1 werden bei Erhebungseinheiten der Wirtschaftszweige aus den Abschnitten G und I die Angaben zu Umsatz oder Einnahmen nach Absatz 1 Nummer 3 Buchstabe a nicht nach In- und Ausland differenziert.
 
@@ -124,11 +208,33 @@ Im Sinne dieses Gesetzes sind
 
 (4) Die Angaben nach Absatz 1 Nummer 3 Buchstabe b und c werden nur bei Erhebungseinheiten mit 20 und mehr tätigen Personen wie folgt erfasst:
 
-1. jährlich für die Wirtschaftszweige a)des Abschnitts J, Gruppe 58.2 – Verlegen von Software,b)des Abschnitts K, Abteilung 62 – Erbringung von Dienstleistungen der Informationstechnologie,c)des Abschnitts K, Abteilung 63 – Datenverarbeitung, Hosting und Erbringung sonstiger Informationsdienstleistungen,d)des Abschnitts N, Gruppe 73.1 – Werbung,e)des Abschnitts O, Abteilung 78 – Vermittlung und Überlassung von Arbeitskräften; des Abschnitts J, Gruppe 58.2 – Verlegen von Software, des Abschnitts K, Abteilung 62 – Erbringung von Dienstleistungen der Informationstechnologie, des Abschnitts K, Abteilung 63 – Datenverarbeitung, Hosting und Erbringung sonstiger Informationsdienstleistungen, des Abschnitts N, Gruppe 73.1 – Werbung, des Abschnitts O, Abteilung 78 – Vermittlung und Überlassung von Arbeitskräften;
+1. jährlich für die Wirtschaftszweige
 
-2. alle zwei Jahre, beginnend mit dem Berichtsjahr 2025 für die Wirtschaftszweige a)des Abschnitts N, Gruppe 71.1 – Tätigkeiten von Architektur- und Ingenieurbüros,b)des Abschnitts N, Gruppe 71.2 – Technische, physikalische und chemische Untersuchung,c)des Abschnitts N, Gruppe 73.2 – Markt- und Meinungsforschung; des Abschnitts N, Gruppe 71.1 – Tätigkeiten von Architektur- und Ingenieurbüros, des Abschnitts N, Gruppe 71.2 – Technische, physikalische und chemische Untersuchung, des Abschnitts N, Gruppe 73.2 – Markt- und Meinungsforschung;
+a) des Abschnitts J, Gruppe 58.2 – Verlegen von Software,
 
-3. alle zwei Jahre, beginnend mit dem Berichtsjahr 2026 für die Wirtschaftszweige a)des Abschnitts N, Gruppe 69.1 – Rechtsberatung,b)des Abschnitts N, Gruppe 69.2 – Wirtschaftsprüfung und Steuerberatung; Buchführung,c)des Abschnitts N, Gruppe 70.2 – Unternehmensberatung. des Abschnitts N, Gruppe 69.1 – Rechtsberatung, des Abschnitts N, Gruppe 69.2 – Wirtschaftsprüfung und Steuerberatung; Buchführung, des Abschnitts N, Gruppe 70.2 – Unternehmensberatung.
+b) des Abschnitts K, Abteilung 62 – Erbringung von Dienstleistungen der Informationstechnologie,
+
+c) des Abschnitts K, Abteilung 63 – Datenverarbeitung, Hosting und Erbringung sonstiger Informationsdienstleistungen,
+
+d) des Abschnitts N, Gruppe 73.1 – Werbung,
+
+e) des Abschnitts O, Abteilung 78 – Vermittlung und Überlassung von Arbeitskräften;
+
+2. alle zwei Jahre, beginnend mit dem Berichtsjahr 2025 für die Wirtschaftszweige
+
+a) des Abschnitts N, Gruppe 71.1 – Tätigkeiten von Architektur- und Ingenieurbüros,
+
+b) des Abschnitts N, Gruppe 71.2 – Technische, physikalische und chemische Untersuchung,
+
+c) des Abschnitts N, Gruppe 73.2 – Markt- und Meinungsforschung;
+
+3. alle zwei Jahre, beginnend mit dem Berichtsjahr 2026 für die Wirtschaftszweige
+
+a) des Abschnitts N, Gruppe 69.1 – Rechtsberatung,
+
+b) des Abschnitts N, Gruppe 69.2 – Wirtschaftsprüfung und Steuerberatung; Buchführung,
+
+c) des Abschnitts N, Gruppe 70.2 – Unternehmensberatung.
 
 (5) Die Angaben nach Absatz 1 Nummer 3 Buchstabe d werden nur für Erhebungseinheiten der Wirtschaftszweige der Abschnitte G und I erfasst. Die Angaben nach Absatz 1 Nummer 3 Buchstabe e werden nur für Erhebungseinheiten des Abschnitts G erfasst.
 
@@ -172,7 +278,13 @@ Soweit Erhebungsmerkmale nach § 9 Absatz 1 für Erhebungseinheiten aus der Grup
 
 1. die Auswahl von Erhebungseinheiten und
 
-2. die Ermittlung und Nutzung von Gewichten für die Ableitung von Wägungsschemata für a)die Statistik der Großhandelsverkaufspreise nach § 2 Nummer 1 des Gesetzes über die Preisstatistik undb)die Statistik der Einzelhandelspreise, Werk- und Dienstleistungspreise, Verkehrsleistungspreise und Mieten auf Verbraucherebene nach § 2 Nummer 1 bis 4 des Gesetzes über die Preisstatistik.Für die in Satz 1 Nummer 2 Buchstabe b genannte Statistik dürfen zusätzlich die Erhebungsmerkmale nach § 9 Absatz 1 Nummer 1 Buchstabe b und Nummer 3 Buchstabe c verwendet werden. die Statistik der Großhandelsverkaufspreise nach § 2 Nummer 1 des Gesetzes über die Preisstatistik und die Statistik der Einzelhandelspreise, Werk- und Dienstleistungspreise, Verkehrsleistungspreise und Mieten auf Verbraucherebene nach § 2 Nummer 1 bis 4 des Gesetzes über die Preisstatistik.
+2. die Ermittlung und Nutzung von Gewichten für die Ableitung von Wägungsschemata für
+
+a) die Statistik der Großhandelsverkaufspreise nach § 2 Nummer 1 des Gesetzes über die Preisstatistik und
+
+b) die Statistik der Einzelhandelspreise, Werk- und Dienstleistungspreise, Verkehrsleistungspreise und Mieten auf Verbraucherebene nach § 2 Nummer 1 bis 4 des Gesetzes über die Preisstatistik.
+
+Für die in Satz 1 Nummer 2 Buchstabe b genannte Statistik dürfen zusätzlich die Erhebungsmerkmale nach § 9 Absatz 1 Nummer 1 Buchstabe b und Nummer 3 Buchstabe c verwendet werden.
 
 ### § 14 — Übermittlungsregelung
 

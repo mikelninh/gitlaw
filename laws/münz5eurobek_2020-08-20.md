@@ -19,8 +19,17 @@ Die Wertseite zeigt einen Adler, den Schriftzug „BUNDESREPUBLIK DEUTSCHLAND“
 
 Der glatte Münzrand enthält in vertiefter Prägung die Inschrift:
 
+„KLIMAZONEN DER ERDE •“.
+
 Der Entwurf der Bildseite stammt von der Künstlerin Natalie Tekampe aus Egenhofen. Die Wertseite, die für alle Münzen der Serie verwendet wird, wurde von der Künstlerin Stefanie Radtke aus Leipzig gestaltet.
 
 ### Schlussformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX)
+
+(Fundstelle: BGBl. I 2020, 2012)
+
+| [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| --- | --- |

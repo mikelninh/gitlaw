@@ -1,6 +1,4 @@
-# Verordnung über die kapitalverkehrsteuerliche Gleichstellung der
-Europäischen Gemeinschaft für Kohle und Stahl, der Europäischen
-Atomgemeinschaft und der Europäischen Investitionsbank mit dem Bund
+# Verordnung über die kapitalverkehrsteuerliche Gleichstellung der Europäischen Gemeinschaft für Kohle und Stahl, der Europäischen Atomgemeinschaft und der Europäischen Investitionsbank mit dem Bund
 
 **Abkürzung:** KVStGleichstV
 **Ausfertigungsdatum:** 1961-04-17

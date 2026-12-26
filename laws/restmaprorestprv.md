@@ -2,7 +2,7 @@
 
 **Abkürzung:** RestMAProRestPrV
 **Ausfertigungsdatum:** 2020-12-15
-**Stand:** Ersetzt V 7110-20-10 v. 3.12.2019 I 2542 (RestauratorHw-PrüfV)
+**Hinweis:** Ersetzt V 7110-20-10 v. 3.12.2019 I 2542 (RestauratorHw-PrüfV)
 
 ---
 
@@ -133,6 +133,8 @@ Die Prüfung nach dieser Verordnung kann in einem der folgenden Handwerke abgele
 (6) Alle Prüfungsteile nach den Absätzen 3 bis 5 müssen innerhalb von fünf Jahren abgelegt werden. Die Frist beginnt mit dem ersten Tag der Prüfung des zuerst abzulegenden Prüfungsteils. Wird im Einzelfall die Frist des Satzes 1 nicht eingehalten und hat dies die zuständige Stelle zu vertreten, ist die Prüfung ohne Beachtung der Frist zu Ende zu führen.
 
 ### § 5 — Handlungsbereich „Kulturerbe pflegen und weitergeben“
+
+(1) Im Handlungsbereich „Kulturerbe pflegen und weitergeben“ soll durch die zu prüfende Person die Fähigkeit nachgewiesen werden, einen eigenständigen Beitrag zur Erhaltung und Pflege des handwerklich-immateriellen und des materiellen Kulturerbes leisten zu können und dieses Kulturerbe auf der Grundlage handwerklicher Erfahrungen sowie unter Berücksichtigung restauratorischer, handwerklicher und denkmalpflegerischer Grundsätze, Ziele und Aufgaben sowie rechtlicher Aspekte der Denkmalpflege, des Denkmalschutzes und des Kulturgutschutzes an die nächste Generation weitergeben zu können. Des Weiteren sollen der gesellschaftliche Wert des handwerklichen Kulturerbes sowie der Denkmalwert und der denkmalpflegerische Umgang mit Objekten von kultureller Bedeutung erläutert und weitergegeben werden können.
 
 (2) In diesem Handlungsbereich können folgende Qualifikationsinhalte geprüft werden:
 
@@ -366,6 +368,8 @@ Wird die zu prüfende Person nach § 42h Absatz 2 der Handwerksordnung von der A
 
 3. die Punktebewertung für den Prüfungsteil „Projektarbeit“ mit 50 Prozent.
 
+Die Gesamtpunktzahl ist kaufmännisch zu runden. Der gerundeten Gesamtpunktzahl wird nach Anlage 1 die Note als Dezimalzahl und die Note in Worten zugeordnet. Die zugeordnete Note ist die Gesamtnote.
+
 ### § 17 — Zeugnisse
 
 (1) Wer die Prüfung nach § 16 Absatz 1 bestanden hat, erhält von der zuständigen Stelle zwei Zeugnisse nach Maßgabe der Anlage 2 Teil A und B.
@@ -404,9 +408,69 @@ Wird die zu prüfende Person nach § 42h Absatz 2 der Handwerksordnung von der A
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt die Verordnung über die Prüfung zum anerkannten Fortbildungsabschluss Geprüfter Restaurator im Handwerk oder Geprüfte Restauratorin im Handwerk vom 3. Dezember 2019 (BGBl. I S. 2542) außer Kraft.
 
-### Anlage 1 — (zu den §§ 15 und 16)
+### Anlage 1 — (zu den §§ 15 und 16) Bewertungsmaßstab und -schlüssel
 
-### Anlage 2 — (zu § 17)
+(Fundstelle: BGBl. I 2020, 2942 - 2943)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
+
+### Anlage 2 — (zu § 17) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2020, 2944)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -420,13 +484,33 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt 
 
 6. Datum der Ausstellung des Zeugnisses samt Faksimile oder Unterschrift einer zeichnungsberechtigten Person der zuständigen Stelle.
 
+Teil B – Zeugnis mit Prüfungsergebnissen:
+
 Alle Angaben des Teils A sowie zusätzlich
 
-1. zum Prüfungsteil „Übergreifende Qualifikationen“ a)Benennung dieses Prüfungsteils und zusammengefasste Bewertung in Punkten und als Note sowieb)Benennung der drei Aufgabenstellungen dieses Prüfungsteils und jeweilige Punktebewertung der Prüfungsleistungen in den drei Aufgabenstellungen, Benennung dieses Prüfungsteils und zusammengefasste Bewertung in Punkten und als Note sowie Benennung der drei Aufgabenstellungen dieses Prüfungsteils und jeweilige Punktebewertung der Prüfungsleistungen in den drei Aufgabenstellungen,
+1. zum Prüfungsteil „Übergreifende Qualifikationen“
 
-2. zum Prüfungsteil „Spezifische Qualifikationen“ a)Benennung dieses Prüfungsteils und zusammengefasste Bewertung in Punkten und als Note sowieb)Benennung der drei Aufgabenstellungen dieses Prüfungsteils und jeweilige Punktebewertung der Prüfungsleistungen in den drei Aufgabenstellungen, Benennung dieses Prüfungsteils und zusammengefasste Bewertung in Punkten und als Note sowie Benennung der drei Aufgabenstellungen dieses Prüfungsteils und jeweilige Punktebewertung der Prüfungsleistungen in den drei Aufgabenstellungen,
+a) Benennung dieses Prüfungsteils und zusammengefasste Bewertung in Punkten und als Note sowie
 
-3. zum Prüfungsteil „Projektarbeit“ a)Benennung dieses Prüfungsteils,b)Benennung der Projektdokumentation nach § 13 Absatz 6 und Bewertung in Punkten und als Note,c)Benennung der Projektpräsentation nach § 13 Absatz 7 und Bewertung in Punkten und als Note,d)Benennung des Fachgespräches nach § 13 Absatz 8 und Bewertung in Punkten und als Note sowiee)Benennung der Projektarbeit nach § 13 unter Angabe des Themas und zusammengefasste Bewertung der Projektarbeit in Punkten und als Note, Benennung dieses Prüfungsteils, Benennung der Projektdokumentation nach § 13 Absatz 6 und Bewertung in Punkten und als Note, Benennung der Projektpräsentation nach § 13 Absatz 7 und Bewertung in Punkten und als Note, Benennung des Fachgespräches nach § 13 Absatz 8 und Bewertung in Punkten und als Note sowie Benennung der Projektarbeit nach § 13 unter Angabe des Themas und zusammengefasste Bewertung der Projektarbeit in Punkten und als Note,
+b) Benennung der drei Aufgabenstellungen dieses Prüfungsteils und jeweilige Punktebewertung der Prüfungsleistungen in den drei Aufgabenstellungen,
+
+2. zum Prüfungsteil „Spezifische Qualifikationen“
+
+a) Benennung dieses Prüfungsteils und zusammengefasste Bewertung in Punkten und als Note sowie
+
+b) Benennung der drei Aufgabenstellungen dieses Prüfungsteils und jeweilige Punktebewertung der Prüfungsleistungen in den drei Aufgabenstellungen,
+
+3. zum Prüfungsteil „Projektarbeit“
+
+a) Benennung dieses Prüfungsteils,
+
+b) Benennung der Projektdokumentation nach § 13 Absatz 6 und Bewertung in Punkten und als Note,
+
+c) Benennung der Projektpräsentation nach § 13 Absatz 7 und Bewertung in Punkten und als Note,
+
+d) Benennung des Fachgespräches nach § 13 Absatz 8 und Bewertung in Punkten und als Note sowie
+
+e) Benennung der Projektarbeit nach § 13 unter Angabe des Themas und zusammengefasste Bewertung der Projektarbeit in Punkten und als Note,
 
 4. die errechnete Gesamtpunktzahl für die gesamte Prüfung,
 

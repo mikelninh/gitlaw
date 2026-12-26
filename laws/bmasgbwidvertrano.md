@@ -13,6 +13,8 @@ Das Bundesministerium für Arbeit und Soziales erlässt
 
 – nach § 126 Absatz 3 Satz 2 und § 127 Absatz 3 Satz 1 des Bundesbeamtengesetzes vom 5. Februar 2009 (BGBl. I S. 160) in Verbindung mit § 46 des Deutschen Richtergesetzes in der Fassung der Bekanntmachung vom 19. April 1972 (BGBl. I S. 713) im Einvernehmen mit dem Bundesministerium für Wirtschaft und Klimaschutz, dem Bundesministerium der Finanzen und dem Bundesministerium des Innern und für Heimat
 
+die folgende Anordnung:
+
 ### § 1 — Erlass von Widerspruchsbescheiden in allgemeinen dienstrechtlichen Angelegenheiten
 
 (1) Die Zuständigkeit für den Erlass von Widerspruchsbescheiden nach § 126 Absatz 3 Satz 1 des Bundesbeamtengesetzes wird den folgenden Behörden übertragen, soweit sie die Maßnahme getroffen haben:

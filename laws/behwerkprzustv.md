@@ -1,6 +1,4 @@
-# Verordnung über die Bestimmung der zuständigen Stelle für die
-Durchführung der Prüfung zum anerkannten Abschluss Geprüfte Fachkraft zur
-Arbeits- und Berufsförderung in Werkstätten für behinderte Menschen
+# Verordnung über die Bestimmung der zuständigen Stelle für die Durchführung der Prüfung zum anerkannten Abschluss Geprüfte Fachkraft zur Arbeits- und Berufsförderung in Werkstätten für behinderte Menschen
 
 **Abkürzung:** BehWerkPrZustV
 **Ausfertigungsdatum:** 2002-06-24

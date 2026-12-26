@@ -31,6 +31,10 @@ Die Reichsregierung hat das folgende Gesetz beschlossen, das hiermit verkündet 
 
 ### § 3
 
+(1) Hypothekenbanken im Sinne des § 1 des Hypothekenbankgesetzes und öffentlich-rechtliche Kreditanstalten im Sinne des § 1 des Gesetzes über die Pfandbriefe und verwandte Schuldverschreibungen öffentlich-rechtlicher Kreditanstalten vom 21. Dezember 1927 (Reichsgesetzbl. I S. 492) haben auf Verlangen der Siedlungsbehörde zur Ablösung ihrer Rechte, soweit diese nicht der Deckung im Auslande begebener Schuldverschreibungen dienen, Landesrentenbriefe der Deutschen Landesrentenbank zum Nennwert anzunehmen. Verweigern sie die Annahme der Landesrentenbriefe, so kann die Siedlungsbehörde diese bei einer amtlichen Hinterlegungsstelle unter Verzicht auf das Recht der Rücknahme hinterlegen und das Grundbuchamt um die Löschung des Rechts ersuchen. Der Ablösung ist der um die bereits gezahlten Tilgungsbeträge verminderte Kapitalbetrag des Rechts zugrunde zu legen. Ist der Zinssatz der Landesrentenbriefe geringer als der Zinssatz der auf Grund der Hypotheken ausgegebenen Schuldverschreibungen der Hypothekenbank oder Kreditanstalt, so wird der jeweilige Unterschiedsbetrag vom Reiche vergütet. Die Vorschriften der Verordnung des Reichspräsidenten über die Zinserleichterung für den landwirtschaftlichen Realkredit vom 27. September 1932 (Reichsgesetzbl. I S. 480), des Gesetzes über die Zinserleichterung für landwirtschaftlichen Auslandskredit vom 20. Juli 1933 (Reichsgesetzbl. I S. 524) und des Gesetzes über die Zinserleichterung für den landwirtschaftlichen Realkredit vom 28. September 1934 (Reichsgesetzbl. I S. 860) bleiben unberührt.
+
+(2) Die Landesrentenbriefe gelten in Höhe ihres Nennbetrages als Deckung für die von den Hypothekenbanken und öffentlich-rechtlichen Kreditanstalten ausgegebenen Schuldverschreibungen. Diese Art der Deckung ist in den Bekanntmachungen nach § 23 des Hypothekenbankgesetzes und nach § 1 der Verordnung vom 16. November 1929 (Reichsgesetzbl. I S. 205) besonders auszuweisen. Die Leistung des Reichs (Absatz 1 Satz 4) gilt als Zinsertrag aus der Hypothek im Sinne des § 6 des Hypothekenbankgesetzes und des § 2 des Gesetzes über die Pfandbriefe und verwandte Schuldverschreibungen öffentlich-rechtlicher Kreditanstalten vom 21. Dezember 1927.
+
 ### § 4
 
 Wird ein zu Siedlungszwecken erworbenes Grundstück oder ein zu Siedlungszwecken erworbener Grundstücksteil in einzelne Siedlungsgrundstücke aufgeteilt, so gelten die Vorschriften der §§ 1 bis 3 sinngemäß.
@@ -53,6 +57,8 @@ Die Vorschriften der §§ 1 bis 4 gelten auch in den Fällen, in denen ein Grund
 
 (2) Im Falle der Kündigung nach Absatz 1 kann der Pächter Ersatz von Verwendungen in sinngemäßer Anwendung der Vorschriften der §§ 994 bis 998 des Bürgerlichen Gesetzbuches verlangen. Darüber hinaus kann ihm auf Antrag eine angemessene Entschädigung für die vorzeitige Auflösung des Pachtverhältnisses gewährt werden; dies gilt namentlich, wenn bei der Auflösung des Pachtverhältnisses erst ein geringer Teil der gesamten Pachtzeit abgelaufen ist. Kommt eine Einigung über die Höhe des Ersatzanspruchs oder der Entschädigung nicht zustande, so entscheidet darüber die Siedlungsbehörde. Gegen die Entscheidung der Siedlungsbehörde können die Beteiligten binnen zwei Wochen nach Zustellung Antrag auf Entscheidung durch das nach dem Gesetz über das gerichtliche Verfahren in Landwirtschaftssachen zuständige Gericht stellen. §§ 20 und 22 Abs. 2 des Grundstückverkehrsgesetzes vom 28. Juli 1961 (Bundesgesetzbl. I S. 1091) gelten sinngemäß; an die Stelle der Landwirtschaftsbehörde tritt die Siedlungsbehörde.
 
+(3) Ist in einem Pachtvertrag bestimmt, daß der Verpächter bei Beendigung des Pachtverhältnisses das Inventar des Pächters oder Teile davon zu übernehmen hat, so ist für den Wert des Inventars, falls eine Einigung zwischen dem Siedlungsunternehmen und dem Pächter nicht erzielt wird, eine Obmannschätzung maßgebend; darin kann bestimmt werden, daß einzelne nach den Regeln einer ordnungsmäßigen Wirtschaft für das Grundstück überflüssige oder zu wertvolle Stücke des Inventars nicht zu übernehmen sind. Obmann ist der Landesbauernführer oder ein von ihm bestellter Vertreter.
+
 (4) Ein Pächter, dem ein Anspruch auf Übertragung des Eigentums an dem Pachtgrundstück zusteht, kann ihn nur bis zu einem von der Siedlungsbehörde festgesetzten Zeitpunkt geltend machen.
 
 ### § 8
@@ -60,3 +66,7 @@ Die Vorschriften der §§ 1 bis 4 gelten auch in den Fällen, in denen ein Grund
 Die Gebühren-, ... und Steuerfreiheit nach § 29 des Reichssiedlungsgesetzes gilt auch für die Fälle, in denen ein Grundstück im Wege der Zwangsversteigerung für Siedlungszwecke erworben wird.
 
 ### § 9
+
+(1) Der Reichsminister für Ernährung und Landwirtschaft bestimmt, welche Behörden die nach diesem Gesetze der Siedlungsbehörde zustehenden Aufgaben und Befugnisse wahrzunehmen haben und welche Siedlungsunternehmen innerhalb eines Bezirks zur Siedlung zugelassen sind.
+
+(2) Die zuständigen Reichsminister erlassen die zur Durchführung ... dieses Gesetzes erforderlichen Rechts- und Verwaltungsvorschriften.

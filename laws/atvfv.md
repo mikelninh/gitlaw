@@ -2,14 +2,56 @@
 
 **Abkürzung:** AtVfV
 **Ausfertigungsdatum:** 1977-02-18
-**Stand:** Neugefasst durch Bek. v. 3.2.1995 I 180
+**Stand:** Zuletzt geändert durch Art. 16 V v. 11.12.2024 I Nr. 411
+**Hinweis:** Neugefasst durch Bek. v. 3.2.1995 I 180
 
 ---
 
 ### Inhaltsübersicht
 
-## Erster Abschnitt: Anwendungsbereich, Antrag
-und Unterlagen
+|  | Erster Abschnitt |
+| --- | --- |
+|  | Anwendungsbereich, Antrag und Unterlagen |
+| § 1 | Anwendungsbereich |
+| § 1a | Gegenstand der Umweltverträglichkeitsprüfung |
+| § 1b | Unterrichtung über voraussichtlich beizubringende Unterlagen |
+| § 2 | Form und Inhalt des Antrags |
+| § 3 | Art und Umfang der Unterlagen |
+|  | Zweiter Abschnitt |
+|  | Beteiligung Dritter und anderer Behörden |
+| § 4 | Bekanntmachung des Vorhabens |
+| § 5 | Inhalt der Bekanntmachung |
+| § 6 | Auslegung von Antrag und Unterlagen |
+| § 6a | Geheimhaltung und Datenschutz sowie Schutz der Rechte am geistigen Eigentum |
+| § 7 | Einwendungen |
+| § 7a | Verfahren bei grenzüberschreitenden Umweltauswirkungen |
+|  | Dritter Abschnitt |
+|  | Erörterungstermin |
+| § 8 | Gegenstand und Zweck |
+| § 9 | Besondere Einwendungen |
+| § 10 | Wegfall |
+| § 11 | Verlegung |
+| § 12 | Verlauf |
+| § 13 | Niederschrift |
+|  | Vierter Abschnitt |
+|  | Genehmigung |
+| § 14 | Sachprüfung |
+| § 14a | Zusammenfassende Darstellung; Bewertung |
+| § 15 | Entscheidung |
+| § 16 | Inhalt des Genehmigungsbescheides |
+| § 17 | Zustellung durch öffentliche Bekanntmachung |
+|  | Fünfter Abschnitt |
+|  | Besondere Vorschriften |
+| § 18 | Teilgenehmigung |
+| § 19 | Vorbescheid |
+| § 19a | Raumverträglichkeitsprüfung und Genehmigungsverfahren |
+| § 19b | Genehmigungen nach § 7 Abs. 3 des Atomgesetzes |
+|  | Sechster Abschnitt |
+|  | Schlußvorschriften |
+| § 20 | Übergangsvorschrift |
+| § 21 | Inkrafttreten |
+
+## Erster Abschnitt: Anwendungsbereich, Antrag und Unterlagen
 
 ### § 1 — Anwendungsbereich
 
@@ -28,6 +70,8 @@ Die Umweltverträglichkeitsprüfung umfasst die Ermittlung, Beschreibung und Bew
 4. kulturelles Erbe und sonstige Sachgüter sowie
 
 5. die Wechselwirkungen zwischen den in den Nummern 1 bis 4 genannten Schutzgütern.
+
+§ 2 Absatz 2 des Gesetzes über die Umweltverträglichkeitsprüfung bleibt unberührt.
 
 ### § 1b — Unterrichtung über voraussichtlich beizubringende Unterlagen
 
@@ -57,7 +101,19 @@ Die Umweltverträglichkeitsprüfung umfasst die Ermittlung, Beschreibung und Bew
 
 (1) Dem Antrag sind die Unterlagen beizufügen, die zur Prüfung der Zulassungsvoraussetzungen erforderlich sind, insbesondere
 
-1. ein Sicherheitsbericht, der im Hinblick auf die kerntechnische Sicherheit und den Strahlenschutz die für die Entscheidung über den Antrag erheblichen Auswirkungen des Vorhabens darlegt und Dritten insbesondere die Beurteilung ermöglicht, ob sie durch die mit der Anlage und ihrem Betrieb verbundenen Auswirkungen in ihren Rechten verletzt werden können. Hierzu muß der Sicherheitsbericht, soweit dies für die Beurteilung der Zulässigkeit des Vorhabens erforderlich ist, enthalten:a)eine Beschreibung der Anlage und ihres Betriebes unter Beifügung von Lageplänen und Übersichtszeichnungen;b)eine Darstellung und Erläuterung der Konzeption (grundlegende Auslegungsmerkmale), der sicherheitstechnischen Auslegungsgrundsätze und der Funktion der Anlage einschließlich ihrer Betriebs- und Sicherheitssysteme;c)eine Darlegung der zur Erfüllung des § 7 Abs. 2 Nr. 3 und § 7 Abs. 2a des Atomgesetzes vorgesehenen Vorsorgemaßnahmen, einschließlich einer Erläuterung der zum Ausschluß oder zur Begrenzung von Auswirkungen auslegungsüberschreitender Ereignisabläufe vorgesehenen Maßnahmen und deren Aufgaben;d)eine Beschreibung der Umwelt und ihrer Bestandteile;e)Angaben über die mit der Anlage und ihrem Betrieb verbundene Direktstrahlung und Abgabe radioaktiver Stoffe, einschließlich der Freisetzungen aus der Anlage bei Störfällen im Sinne des § 104 der Strahlenschutzverordnung (Auslegungsstörfälle);f)eine Beschreibung der Auswirkungen der unter Buchstabe e dargestellten Direktstrahlung und Abgabe radioaktiver Stoffe auf die in § 1a dargelegten Schutzgüter, einschließlich der Wechselwirkungen mit sonstigen Stoffen; eine Beschreibung der Anlage und ihres Betriebes unter Beifügung von Lageplänen und Übersichtszeichnungen; eine Darstellung und Erläuterung der Konzeption (grundlegende Auslegungsmerkmale), der sicherheitstechnischen Auslegungsgrundsätze und der Funktion der Anlage einschließlich ihrer Betriebs- und Sicherheitssysteme; eine Darlegung der zur Erfüllung des § 7 Abs. 2 Nr. 3 und § 7 Abs. 2a des Atomgesetzes vorgesehenen Vorsorgemaßnahmen, einschließlich einer Erläuterung der zum Ausschluß oder zur Begrenzung von Auswirkungen auslegungsüberschreitender Ereignisabläufe vorgesehenen Maßnahmen und deren Aufgaben; eine Beschreibung der Umwelt und ihrer Bestandteile; Angaben über die mit der Anlage und ihrem Betrieb verbundene Direktstrahlung und Abgabe radioaktiver Stoffe, einschließlich der Freisetzungen aus der Anlage bei Störfällen im Sinne des § 104 der Strahlenschutzverordnung (Auslegungsstörfälle); eine Beschreibung der Auswirkungen der unter Buchstabe e dargestellten Direktstrahlung und Abgabe radioaktiver Stoffe auf die in § 1a dargelegten Schutzgüter, einschließlich der Wechselwirkungen mit sonstigen Stoffen;
+1. ein Sicherheitsbericht, der im Hinblick auf die kerntechnische Sicherheit und den Strahlenschutz die für die Entscheidung über den Antrag erheblichen Auswirkungen des Vorhabens darlegt und Dritten insbesondere die Beurteilung ermöglicht, ob sie durch die mit der Anlage und ihrem Betrieb verbundenen Auswirkungen in ihren Rechten verletzt werden können. Hierzu muß der Sicherheitsbericht, soweit dies für die Beurteilung der Zulässigkeit des Vorhabens erforderlich ist, enthalten:
+
+a) eine Beschreibung der Anlage und ihres Betriebes unter Beifügung von Lageplänen und Übersichtszeichnungen;
+
+b) eine Darstellung und Erläuterung der Konzeption (grundlegende Auslegungsmerkmale), der sicherheitstechnischen Auslegungsgrundsätze und der Funktion der Anlage einschließlich ihrer Betriebs- und Sicherheitssysteme;
+
+c) eine Darlegung der zur Erfüllung des § 7 Abs. 2 Nr. 3 und § 7 Abs. 2a des Atomgesetzes vorgesehenen Vorsorgemaßnahmen, einschließlich einer Erläuterung der zum Ausschluß oder zur Begrenzung von Auswirkungen auslegungsüberschreitender Ereignisabläufe vorgesehenen Maßnahmen und deren Aufgaben;
+
+d) eine Beschreibung der Umwelt und ihrer Bestandteile;
+
+e) Angaben über die mit der Anlage und ihrem Betrieb verbundene Direktstrahlung und Abgabe radioaktiver Stoffe, einschließlich der Freisetzungen aus der Anlage bei Störfällen im Sinne des § 104 der Strahlenschutzverordnung (Auslegungsstörfälle);
+
+f) eine Beschreibung der Auswirkungen der unter Buchstabe e dargestellten Direktstrahlung und Abgabe radioaktiver Stoffe auf die in § 1a dargelegten Schutzgüter, einschließlich der Wechselwirkungen mit sonstigen Stoffen;
 
 2. ergänzende Pläne, Zeichnungen und Beschreibungen der Anlage und ihrer Teile;
 
@@ -71,7 +127,13 @@ Die Umweltverträglichkeitsprüfung umfasst die Ermittlung, Beschreibung und Bew
 
 7. Vorschläge über die Vorsorge für die Erfüllung gesetzlicher Schadensersatzverpflichtungen;
 
-8. eine Beschreibung der anfallenden radioaktiven Reststoffe sowie Angaben über vorgesehene Maßnahmena)zur Vermeidung des Anfalls von radioaktiven Reststoffen;b)zur schadlosen Verwertung anfallender radioaktiver Reststoffe und ausgebauter oder abgebauter radioaktiver Anlagenteile entsprechend den in § 1 Nr. 2 bis 4 des Atomgesetzes bezeichneten Zwecken;c)zur geordneten Beseitigung radioaktiver Reststoffe oder abgebauter radioaktiver Anlagenteile als radioaktive Abfälle, einschließlich ihrer vorgesehenen Behandlung, sowie zum voraussichtlichen Verbleib radioaktiver Abfälle bis zur Endlagerung; zur Vermeidung des Anfalls von radioaktiven Reststoffen; zur schadlosen Verwertung anfallender radioaktiver Reststoffe und ausgebauter oder abgebauter radioaktiver Anlagenteile entsprechend den in § 1 Nr. 2 bis 4 des Atomgesetzes bezeichneten Zwecken; zur geordneten Beseitigung radioaktiver Reststoffe oder abgebauter radioaktiver Anlagenteile als radioaktive Abfälle, einschließlich ihrer vorgesehenen Behandlung, sowie zum voraussichtlichen Verbleib radioaktiver Abfälle bis zur Endlagerung;
+8. eine Beschreibung der anfallenden radioaktiven Reststoffe sowie Angaben über vorgesehene Maßnahmen
+
+a) zur Vermeidung des Anfalls von radioaktiven Reststoffen;
+
+b) zur schadlosen Verwertung anfallender radioaktiver Reststoffe und ausgebauter oder abgebauter radioaktiver Anlagenteile entsprechend den in § 1 Nr. 2 bis 4 des Atomgesetzes bezeichneten Zwecken;
+
+c) zur geordneten Beseitigung radioaktiver Reststoffe oder abgebauter radioaktiver Anlagenteile als radioaktive Abfälle, einschließlich ihrer vorgesehenen Behandlung, sowie zum voraussichtlichen Verbleib radioaktiver Abfälle bis zur Endlagerung;
 
 9. Angaben über sonstige Umweltauswirkungen des Vorhabens, die zur Prüfung nach § 7 Abs. 2 Nr. 6 des Atomgesetzes für die im Einzelfall in der Genehmigungsentscheidung eingeschlossenen Zulassungsentscheidungen oder für von der Genehmigungsbehörde zu treffende Entscheidungen nach Vorschriften über Naturschutz und Landschaftspflege erforderlich sind; die Anforderungen an den Inhalt der Angaben bestimmen sich nach den für die genannten Entscheidungen jeweils maßgeblichen Rechtsvorschriften.
 
@@ -100,6 +162,8 @@ Die Umweltverträglichkeitsprüfung umfasst die Ermittlung, Beschreibung und Bew
 4. Erhöhung der thermischen Leistung oder des maximalen Spaltproduktinventars um mehr als 10 vom Hundert der sich aus dem vorgesehenen Vollastbetrieb ergebenden Werte oder
 
 5. Erhöhung der vorgesehenen Lagerkapazität für bestrahlte Brennelemente um mehr als 10 vom Hundert.
+
+Ist eine zusätzliche Bekanntmachung und Auslegung erforderlich, werden die Einwendungsmöglichkeit und die Erörterung auf die vorgesehenen Änderungen beschränkt; hierauf ist in der Bekanntmachung hinzuweisen.
 
 (3) Wird das Vorhaben während eines Genehmigungsverfahrens, in dem eine Prüfung nach § 1a durchzuführen ist, geändert, ist ein Absehen von einer zusätzlichen Bekanntmachung und Auslegung nur zulässig, wenn bei der Änderung keine zusätzlichen oder anderen erheblichen Auswirkungen auf in § 1a genannte Schutzgüter zu besorgen sind. Absatz 2 Satz 4 gilt entsprechend.
 
@@ -231,6 +295,8 @@ Einwendungen, die auf besonderen privatrechtlichen Titeln beruhen, sind im Erör
 
 4. den Verlauf und die Ergebnisse des Erörterungstermins.
 
+Die Niederschrift ist von dem Verhandlungsleiter und, soweit ein Schriftführer hinzugezogen worden ist, auch von diesem zu unterzeichnen. Der Aufnahme in die Verhandlungsniederschrift steht die Aufnahme in eine Schrift gleich, die ihr als Anlage beigefügt und als solche bezeichnet ist; auf die Anlage ist in der Verhandlungsniederschrift hinzuweisen. Die Genehmigungsbehörde kann den Erörterungstermin zum Zwecke der Anfertigung der Niederschrift auf Tonträger aufzeichnen. Die Tonaufzeichnungen sind nach Eintritt der Unanfechtbarkeit der Entscheidung über den Genehmigungsantrag zu löschen; liegen im Falle eines Vorbescheidsverfahrens die Voraussetzungen des § 7a Abs. 1 Satz 2 des Atomgesetzes vor, hat die Löschung nach Eintritt der Unwirksamkeit zu erfolgen.
+
 (2) Dem Antragsteller ist eine Abschrift der Niederschrift zu überlassen. Auf Anforderung ist auch demjenigen, der rechtzeitig Einwendungen erhoben hat, eine Abschrift zu überlassen.
 
 ## Vierter Abschnitt: Genehmigung
@@ -248,6 +314,8 @@ Die Prüfung durch die Genehmigungsbehörde erstreckt sich außer auf die Genehm
 2. der Merkmale des Vorhabens und des Standorts, mit denen erhebliche nachteilige Umweltauswirkungen ausgeschlossen, vermindert oder ausgeglichen werden sollen sowie
 
 3. der Maßnahmen, mit denen erhebliche nachteilige Umweltauswirkungen ausgeschlossen, vermindert oder ausgeglichen werden sollen, sowie der Ersatzmaßnahmen bei Eingriffen in Natur und Landschaft.
+
+Die Erarbeitung erfolgt auf der Grundlage des UVP-Berichts nach § 3 Absatz 2, der behördlichen Stellungnahmen nach § 7 Absatz 4 Satz 1 des Atomgesetzes sowie der Äußerungen und Einwendungen Dritter. Die Ergebnisse eigener Ermittlungen sind einzubeziehen. Bedarf das Vorhaben der Zulassung durch mehrere Behörden, gilt § 1b Absatz 5.
 
 (2) Die Genehmigungsbehörde bewertet die Auswirkungen des Vorhabens auf in § 1a genannte Schutzgüter auf der Grundlage der zusammenfassenden Darstellung nach den für ihre Entscheidung maßgeblichen Rechts- und Verwaltungsvorschriften im Hinblick auf eine wirksame Umweltvorsorge. Die Bewertung ist zu begründen. Bedarf das Vorhaben der Zulassung durch mehrere Behörden, wirkt die Genehmigungsbehörde an der Gesamtbewertung durch alle Zulassungsbehörden nach § 31 Absatz 4 des Gesetzes über die Umweltverträglichkeitsprüfung mit. Ist die atomrechtliche Genehmigungsbehörde federführende Behörde, so hat sie das Zusammenwirken aller Zulassungsbehörden sicherzustellen. Die Genehmigungsbehörde hat die vorgenommene Bewertung oder Gesamtbewertung bei der Entscheidung über den Antrag nach Maßgabe der hierfür geltenden Rechtsvorschriften zu berücksichtigen. Bei der Entscheidung über die Genehmigung des UVP-pflichtigen Vorhabens müssen die zusammenfassende Darstellung und die begründete Bewertung nach Einschätzung der Genehmigungsbehörde noch hinreichend aktuell sein.
 
@@ -285,7 +353,17 @@ Die Prüfung durch die Genehmigungsbehörde erstreckt sich außer auf die Genehm
 
 1. eine Beschreibung der vorgesehenen umweltbezogenen Überwachungsmaßnahmen,
 
-2. eine Begründung, aus der die wesentlichen tatsächlichen und rechtlichen Gründe hervorgehen, die die Behörde zu ihrer Entscheidung bewogen haben; hierzu gehören: a)Angaben über das Verfahren zur Beteiligung der Öffentlichkeit,b)die zusammenfassende Darstellung nach § 14a Absatz 1,c)die begründete Bewertung nach § 14a Absatz 2,d)eine Erläuterung, auf welche Art und Weise die begründete Bewertung, insbesondere die Angaben des UVP-Berichts nach § 3 Absatz 2, die behördlichen Stellungnahmen nach § 7 Absatz 4 Satz 1 des Atomgesetzes und die behördlichen Stellungnahmen nach § 7a sowie die Einwendungen der Öffentlichkeit nach den §§ 7 und 7a in der Entscheidung berücksichtigt wurden oder auf welche Art und Weise ihnen anderweitig Rechnung getragen wurde. Angaben über das Verfahren zur Beteiligung der Öffentlichkeit, die zusammenfassende Darstellung nach § 14a Absatz 1, die begründete Bewertung nach § 14a Absatz 2, eine Erläuterung, auf welche Art und Weise die begründete Bewertung, insbesondere die Angaben des UVP-Berichts nach § 3 Absatz 2, die behördlichen Stellungnahmen nach § 7 Absatz 4 Satz 1 des Atomgesetzes und die behördlichen Stellungnahmen nach § 7a sowie die Einwendungen der Öffentlichkeit nach den §§ 7 und 7a in der Entscheidung berücksichtigt wurden oder auf welche Art und Weise ihnen anderweitig Rechnung getragen wurde.
+2. eine Begründung, aus der die wesentlichen tatsächlichen und rechtlichen Gründe hervorgehen, die die Behörde zu ihrer Entscheidung bewogen haben; hierzu gehören:
+
+a) Angaben über das Verfahren zur Beteiligung der Öffentlichkeit,
+
+b) die zusammenfassende Darstellung nach § 14a Absatz 1,
+
+c) die begründete Bewertung nach § 14a Absatz 2,
+
+d) eine Erläuterung, auf welche Art und Weise die begründete Bewertung, insbesondere die Angaben des UVP-Berichts nach § 3 Absatz 2, die behördlichen Stellungnahmen nach § 7 Absatz 4 Satz 1 des Atomgesetzes und die behördlichen Stellungnahmen nach § 7a sowie die Einwendungen der Öffentlichkeit nach den §§ 7 und 7a in der Entscheidung berücksichtigt wurden oder auf welche Art und Weise ihnen anderweitig Rechnung getragen wurde.
+
+Wird das Vorhaben nicht zugelassen, so müssen im Bescheid die dafür wesentlichen Gründe erläutert werden.
 
 ### § 17 — Zustellung durch öffentliche Bekanntmachung und Auslegung des Bescheids
 

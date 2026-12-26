@@ -28,6 +28,8 @@
 
 2. Körperschaften, Personenvereinigungen und Vermögensmassen, wenn sie einen Sitz (§ 11 der Abgabenordnung) oder ihren Ort der Geschäftsleitung (§ 10 der Abgabenordnung)
 
+in einem nicht kooperativen Steuerhoheitsgebiet haben.
+
 ### § 3 — Verordnungsermächtigung
 
 (1) Zur Sicherstellung einer einheitlichen Rechtsanwendung erlassen das Bundesministerium der Finanzen und das Bundesministerium für Wirtschaft und Energie mit Zustimmung des Bundesrates eine Rechtsverordnung, in der genannt sind
@@ -35,6 +37,8 @@
 1. die Steuerhoheitsgebiete, die nach Maßgabe des § 2 Absatz 1 nicht kooperative Steuerhoheitsgebiete sind, wenn sie in der im Amtsblatt der Europäischen Union veröffentlichten EU-Liste nicht kooperativer Länder und Gebiete für Steuerzwecke in der jeweils aktuellen Fassung genannt sind; und
 
 2. der Zeitpunkt, ab dem ein bisher als nicht kooperativ genanntes Steuerhoheitsgebiet die Voraussetzungen des § 2 Absatz 1 nicht länger erfüllt.
+
+Die Rechtsverordnung ist für die Anwendung der Abschnitte 3 und 4 maßgeblich.
 
 (2) Wird in der Rechtsverordnung nach Absatz 1 ein Steuerhoheitsgebiet als nicht kooperatives Steuerhoheitsgebiet genannt, finden die Abschnitte 3 und 4 in Bezug auf dieses Steuerhoheitsgebiet ab dem Beginn des Folgejahres des Inkrafttretens der Rechtsverordnung Anwendung. Eine Ausnahme soll gelten für § 8, der ab dem Beginn des vierten Jahres nach Inkrafttreten, sowie für § 11, der ab Beginn des dritten Jahres nach Inkrafttreten der Rechtsverordnung, Anwendung findet. Weicht das Wirtschaftsjahr der Person, die Adressat der Maßnahmen der Abschnitte 3 und 4 ist, vom Kalenderjahr ab, gelten die Sätze 1 und 2 mit der Maßgabe, dass auf den Beginn des folgenden Wirtschaftsjahres abzustellen ist.
 
@@ -55,6 +59,10 @@
 3. das Übereinkommen vom 25. Januar 1988 über die gegenseitige Amtshilfe in Steuersachen in der Fassung des Änderungsprotokolls vom 27. Mai 2010 nicht ratifiziert hat oder, sofern das Steuerhoheitsgebiet nicht über die volle staatliche Souveränität verfügt, es dem Übereinkommen vom 25. Januar 1988 über die gegenseitige Amtshilfe in Steuersachen in der Fassung des Änderungsprotokolls vom 27. Mai 2010 nicht beigetreten ist; die Transparenz ist allerdings hinreichend gewährleistet, wenn das Steuerhoheitsgebiet den wirksamen Austausch von Informationen auf Ersuchen sowie den automatischen Austausch von Informationen mit der Bundesrepublik Deutschland und allen anderen Mitgliedstaaten der Europäischen Union aufgrund geltender Abkommen sicherstellt.
 
 (3) Gemeinsamer Meldestandard nach Absatz 2 Nummer 1 ist der durch die Organisation für wirtschaftliche Zusammenarbeit und Entwicklung (OECD) zusammen mit den G20-Staaten entwickelte Standard für den automatischen Austausch von Informationen über Finanzkonten in Steuersachen in dem Stand der Veröffentlichung durch die OECD vom 15. Juli 2014.
+
+(4) Der OECD Standard nach Absatz 2 Nummer 2 bestimmt sich anhand der „2016 Terms of Reference“ im „Informationsaustausch auf Ersuchen, Handbuch für die gegenseitige Überprüfung 2016-2020“, Global Forum on Transparency and Exchange of Information for Tax Purposes (2016). Der Standard ist in einem Steuerhoheitsgebiet weitgehend nicht umgesetzt, wenn von ihm wesentlich abgewichen wird und diese Abweichung signifikante Auswirkungen auf die praktische Durchführung des Informationsaustausches auf Ersuchen hatte oder voraussichtlich haben wird.
+
+Amtlicher Hinweis: Dieses Dokument ist im Internet abrufbar unter https://www.bzst.de/DE/Behoerden/InternationaleAmtshilfe/AmtshilfeDirekteSteuern/amtshilfe_direkte_steuern_node.html.
 
 ### § 5 — Unfairer Steuerwettbewerb
 
@@ -98,7 +106,11 @@ Aufwendungen aus Geschäftsvorgängen im Sinne des § 7 dürfen den Gewinn oder 
 
 2. auf Grund der aus den Aufwendungen resultierenden Einnahmen ein Hinzurechnungsbetrag im Sinne des § 10 Absatz 1 Satz 1 des Außensteuergesetzes anzusetzen ist; oder
 
-3. die Aufwendungen stammen aus a)Inhaberschuldverschreibungen, die durch eine Globalurkunde verbrieft und im Rahmen der Girosammelverwahrung bei einem Zentralverwahrer verwahrt werden und mit diesen vergleichbare Schuldtitel, die an einer anerkannten Börse im Sinne des § 138 Absatz 2 Satz 1 Nummer 3 Buchstabe b Satz 2 der Abgabenordnung handelbar sind; oderb)Versicherungs- oder Rückversicherungsleistungen. Dies gilt nicht für Versicherungs- oder Rückversicherungsprämien. Inhaberschuldverschreibungen, die durch eine Globalurkunde verbrieft und im Rahmen der Girosammelverwahrung bei einem Zentralverwahrer verwahrt werden und mit diesen vergleichbare Schuldtitel, die an einer anerkannten Börse im Sinne des § 138 Absatz 2 Satz 1 Nummer 3 Buchstabe b Satz 2 der Abgabenordnung handelbar sind; oder Versicherungs- oder Rückversicherungsleistungen. Dies gilt nicht für Versicherungs- oder Rückversicherungsprämien.
+3. die Aufwendungen stammen aus
+
+a) Inhaberschuldverschreibungen, die durch eine Globalurkunde verbrieft und im Rahmen der Girosammelverwahrung bei einem Zentralverwahrer verwahrt werden und mit diesen vergleichbare Schuldtitel, die an einer anerkannten Börse im Sinne des § 138 Absatz 2 Satz 1 Nummer 3 Buchstabe b Satz 2 der Abgabenordnung handelbar sind; oder
+
+b) Versicherungs- oder Rückversicherungsleistungen. Dies gilt nicht für Versicherungs- oder Rückversicherungsprämien.
 
 ### § 9 — Verschärfte Hinzurechnungsbesteuerung
 
@@ -118,6 +130,8 @@ Sind unbeschränkt steuerpflichtige Personen an einer ausländischen Gesellschaf
 
 5. der Vermietung und Verpachtung oder der Veräußerung von Rechten, die in ein inländisches öffentliches Buch oder Register eingetragen sind.
 
+Steuerpflichtige Einkünfte nach Satz 1 liegen bei dessen Nummern 1 bis 4 nur vor, wenn sie nach § 2 Absatz 1 Satz 1 erster Halbsatz des Einkommensteuergesetzes bei unbeschränkt Steuerpflichtigen der Besteuerung unterlägen und die dem Steuerpflichtigen hierbei gewährten Vergütungen als Betriebsausgaben oder Werbungskosten eines anderen unbeschränkt Steuerpflichtigen ungeachtet des § 8 Satz 1 bei dessen Veranlagung zur Einkommen- oder Körperschaftsteuer ungeachtet der Wahl der Gewinnermittlungsart berücksichtigt werden können.
+
 (2) § 50a Absatz 1, 2 Satz 1 und 2 und Absatz 3 bis 5 des Einkommensteuergesetzes und die §§ 73c bis 73g der Einkommensteuer-Durchführungsverordnung sowie die weiteren gesetzlichen Vorschriften, die an den Steuerabzug auf Grund des § 50a des Einkommensteuergesetzes anknüpfen, gelten für die Vergütungen im Sinne des Absatzes 1 Satz 1 entsprechend. Dabei ist § 50a Absatz 2 Satz 1 des Einkommensteuergesetzes mit der Maßgabe anzuwenden, dass der Steuerabzug 15 Prozent der gesamten Einnahmen beträgt.
 
 ### § 11 — Maßnahmen bei Gewinnausschüttungen und Anteilsveräußerungen
@@ -127,6 +141,8 @@ Sind unbeschränkt steuerpflichtige Personen an einer ausländischen Gesellschaf
 1. die Vorschriften über die Steuerbefreiung nach § 8b Absatz 1 Satz 1 des Körperschaftsteuergesetzes und
 
 2. den in Nummer 1 genannten Vorschriften vergleichbare Vorschriften in Abkommen zur Vermeidung der Doppelbesteuerung.
+
+Auf Gewinne aus der Veräußerung eines Anteils an einer Körperschaft oder Personenvereinigung, deren Leistungen beim Empfänger zu Bezügen im Sinne des Satzes 1 gehören, finden die Vorschriften über die Steuerbefreiung nach § 8b Absatz 2 Satz 1 des Körperschaftsteuergesetzes und vergleichbare Vorschriften in Abkommen zur Vermeidung der Doppelbesteuerung keine Anwendung. Die Sätze 1 und 2 gelten auch, wenn der Steuerpflichtige Bezüge von einer nahestehenden Person im Sinne des § 1 Absatz 2 des Außensteuergesetzes erhält und diese Bezüge aus Ausschüttungen oder Veräußerungsgewinnen resultieren, die die nahestehende Person unmittelbar oder mittelbar von einer Körperschaft im Sinne des Satzes 1 erhalten hat; dies gilt nicht, wenn bereits auf Ebene der nahestehenden Person die Sätze 1 und 2 oder vergleichbare Vorschriften angewendet worden sind.
 
 (2) Für Einkünfte im Sinne des Absatzes 1 sind § 2 Absatz 5b Satz 1, § 32d Absatz 1 und § 43 Absatz 5 des Einkommensteuergesetzes in Bezug auf Einkünfte, die das Kreditinstitut für Rechnung des Schuldners an den Steuerpflichtigen zahlt, und § 3 Nummer 40 Satz 1 und 2 des Einkommensteuergesetzes nicht anzuwenden.
 
@@ -156,6 +172,8 @@ Sind unbeschränkt steuerpflichtige Personen an einer ausländischen Gesellschaf
 
 8. die natürlichen Personen, die unmittelbar oder mittelbar Gesellschafter oder Anteilseigner einer Gesellschaft in dem nicht kooperativen Steuerhoheitsgebiet sind, zu dem der Steuerpflichtige in Geschäftsbeziehung steht; das gilt nicht, soweit mit der Hauptgattung der Aktien der ausländischen Gesellschaft ein wesentlicher und regelmäßiger Handel an einer Börse in einem Mitgliedstaat der Europäischen Union oder in einem Vertragsstaat des EWR-Abkommens stattfindet oder an einer Börse, die in einem anderen Staat nach § 193 Absatz 1 Satz 1 Nummer 2 und 4 des Kapitalanlagegesetzbuchs von der Bundesanstalt für Finanzdienstleistungsaufsicht zugelassen ist.
 
+Die Aufzeichnungen nach Satz 1 sind spätestens ein Jahr nach Ablauf des betreffenden Kalenderjahres oder Wirtschaftsjahres zu erstellen und an die örtlich zuständige Finanzbehörde sowie in den Fällen, in denen die Voraussetzungen des § 138a der Abgabenordnung erfüllt sind, dem Bundeszentralamt für Steuern, zu übermitteln. Daneben sind die Aufzeichnungen auf Anforderung entsprechend § 90 Absatz 4 Satz 1 und 3 der Abgabenordnung vorzulegen.
+
 (3) Nach Aufforderung der zuständigen Finanzbehörde hat der Steuerpflichtige die Richtigkeit und Vollständigkeit der Angaben gemäß Absatz 2 an Eides statt zu versichern und die Finanzbehörde zu bevollmächtigen, in seinem Namen mögliche Auskunftsansprüche gegenüber den von der Finanzbehörde benannten Personen, zu denen Geschäftsvorgänge im Sinne des § 7 bestehen, außergerichtlich und gerichtlich geltend zu machen. § 95 der Abgabenordnung bleibt unberührt.
 
 ## Abschnitt 5: Schlussvorschriften
@@ -175,3 +193,9 @@ Sind unbeschränkt steuerpflichtige Personen an einer ausländischen Gesellschaf
 1. für die Einkommen- und Körperschaftsteuer für den Veranlagungszeitraum,
 
 2. für die Gewerbesteuer für den Erhebungszeitraum,
+
+für den Zwischeneinkünfte hinzuzurechnen sind, die in einem Wirtschaftsjahr der Zwischengesellschaft oder der Betriebsstätte entstanden sind, das nach dem 31. Dezember 2021 beginnt. Für Zwischeneinkünfte einer Zwischengesellschaft oder einer Untergesellschaft im Sinne des § 14 Absatz 1 des Außensteuergesetzes in der am 30. Juni 2021 geltenden Fassung oder einer ihr nachgeschalteten ausländischen Gesellschaft im Sinne des § 14 Absatz 3 des Außensteuergesetzes in der am 30. Juni 2021 geltenden Fassung oder einer Betriebsstätte, die in einem Wirtschaftsjahr entstanden sind, das vor dem 1. Januar 2022 beginnt, ist § 9 vorbehaltlich der Absätze 1 und 2 in der folgenden Fassung anzuwenden:
+
+„§ 9 Verschärfte Hinzurechnungsbesteuerung
+
+Sind unbeschränkt steuerpflichtige Personen an einer ausländischen Gesellschaft im Sinne des § 7 Absatz 1 des Außensteuergesetzes in der am 30. Juni 2021 geltenden Fassung gemäß § 7 des Außensteuergesetzes in der am 30. Juni 2021 geltenden Fassung beteiligt, die in einem nicht kooperativen Steuerhoheitsgebiet ansässig ist, ist die ausländische Gesellschaft über § 8 Absatz 1 des Außensteuergesetzes in der am 30. Juni 2021 geltenden Fassung hinaus und ungeachtet von § 8 Absatz 2 und § 9 des Außensteuergesetzes in der am 30. Juni 2021 geltenden Fassung Zwischengesellschaft für ihre gesamten Einkünfte, die insgesamt einer niedrigen Besteuerung im Sinne des § 8 Absatz 3 des Außensteuergesetzes in der am 30. Juni 2021 geltenden Fassung unterliegen. Untergesellschaften im Sinne des § 14 Absatz 1 des Außensteuergesetzes in der am 30. Juni 2021 geltenden Fassung und ihnen nachgeschaltete ausländische Gesellschaften im Sinne des § 14 Absatz 3 des Außensteuergesetzes in der am 30. Juni 2021 geltenden Fassung, die in nicht kooperativen Steuerhoheitsgebieten ansässig sind, sind über § 14 Absatz 1 und § 8 Absatz 1 des Außensteuergesetzes in der am 30. Juni 2021 geltenden Fassung hinaus und ungeachtet von § 8 Absatz 2 und § 9 des Außensteuergesetzes in der am 30. Juni 2021 geltenden Fassung nachgeschaltete Zwischengesellschaften für ihre gesamten Einkünfte, soweit diese einer niedrigen Besteuerung unterlegen haben; negative Einkünfte solcher Gesellschaften sind abweichend von § 14 Absatz 1 Satz 1 des Außensteuergesetzes in der am 30. Juni 2021 geltenden Fassung nicht zuzurechnen. Die Sätze 1 und 2 gelten nicht, soweit deren Anwendung zu niedrigeren steuerpflichtigen Einkünften oder zuzurechnenden Einkünften führen würden als ohne deren Geltung. Für in einem nicht kooperativen Steuerhoheitsgebiet gelegene Betriebsstätten eines unbeschränkt Steuerpflichtigen gilt § 20 Absatz 2 Satz 1 des Außensteuergesetzes in der am 30. Juni 2021 geltenden Fassung mit der Maßgabe, dass dieser auf sämtliche Einkünfte der Betriebstätte anzuwenden ist; § 20 Absatz 2 Satz 2 des Außensteuergesetzes in der am 30. Juni 2021 geltenden Fassung ist nicht anzuwenden und Satz 3 gilt entsprechend.“

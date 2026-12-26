@@ -1,5 +1,4 @@
-# Fünfte Verordnung zur Anpassung der Renten in dem in Artikel 3 des
-Einigungsvertrages genannten Gebiet
+# Fünfte Verordnung zur Anpassung der Renten in dem in Artikel 3 des Einigungsvertrages genannten Gebiet
 
 **Abkürzung:** RAV 5
 **Ausfertigungsdatum:** 1992-12-08
@@ -15,6 +14,8 @@ Auf Grund
 - des § 620 Abs. 3 der Reichsversicherungsordnung in der im Bundesgesetzblatt Teil III, Gliederungsnummer 820-1, veröffentlichten bereinigten Fassung und
 
 - des § 1151 und des § 1153 der Reichsversicherungsordnung, die durch Artikel 8 Nr. 14 des Gesetzes vom 25. Juli 1991 (BGBl. I S. 1606) eingefügt worden sind,
+
+verordnet die Bundesregierung, auf Grund des § 120 Nr. 3 des Sechsten Buches Sozialgesetzbuch (Artikel 1 des Gesetzes vom 18. Dezember 1989, BGBl. I S. 2261) verordnet der Bundesminister für Arbeit und Sozialordnung im Einvernehmen mit dem Bundesminister für Post und Telekommunikation und dem Bundesminister der Finanzen:
 
 ### § 1 — Anpassung des aktuellen Rentenwertes (Ost)
 

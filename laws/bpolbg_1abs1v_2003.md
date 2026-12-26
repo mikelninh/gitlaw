@@ -106,6 +106,8 @@ Auf Grund des § 1 Abs. 1 des Bundespolizeibeamtengesetzes vom 3. Juni 1976 (BGB
 
 9. die Direktorin in der Bundespolizei oder der Direktor in der Bundespolizei,
 
+wenn das letzte Amt, das sie vor der Übertragung dieses Amtes innehatten, ein Amt einer Polizeivollzugsbeamtin oder eines Polizeivollzugsbeamten war.
+
 ### § 2 — Inkrafttreten
 
 Diese Verordnung tritt am Tage nach der Verkündung in Kraft.

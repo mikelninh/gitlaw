@@ -1,5 +1,4 @@
-# Verfassungsgesetz zur Bildung von Ländern in der Deutschen Demokratischen
-Republik
+# Verfassungsgesetz zur Bildung von Ländern in der Deutschen Demokratischen Republik
 
 **Abkürzung:** LEinfG
 **Ausfertigungsdatum:** 1990-07-22
@@ -12,15 +11,41 @@ Republik
 
 (1) Mit Wirkung vom 3. Oktober 1990 werden in der DDR folgende Länder gebildet:
 
-- Mecklenburg-Vorpommern durch Zusammenlegung der Bezirksterritorien Neubrandenburg, Rostock und Schwerin,.ohne die Kreise Perleberg, Prenzlau und Templin; ohne die Kreise Perleberg, Prenzlau und Templin;
+- Mecklenburg-Vorpommern
 
-- Brandenburg durch Zusammenlegung der Bezirksterritorien Cottbus, Frankfurt/Oder und Potsdam,.ohne die Kreise Hoyerswerda, Jessen und Weißwasser, .zuzüglich der Kreise Perleberg, Prenzlau und Templin; ohne die Kreise Hoyerswerda, Jessen und Weißwasser, zuzüglich der Kreise Perleberg, Prenzlau und Templin;
+durch Zusammenlegung der Bezirksterritorien Neubrandenburg, Rostock und Schwerin,
 
-- Sachsen-Anhalt durch Zusammenlegung der Bezirksterritorien Halle und Magdeburg,.ohne den Kreis Artern, .zuzüglich des Kreises Jessen; ohne den Kreis Artern, zuzüglich des Kreises Jessen;
+. ohne die Kreise Perleberg, Prenzlau und Templin;
 
-- Sachsen durch Zusammenlegung der Bezirksterritorien Dresden, Karl-Mark-Stadt/Chemnitz und Leipzig,.ohne die Kreise Altenburg und Schmölln; .zuzüglich der Kreise Hoyerswerda und Weißwasser; ohne die Kreise Altenburg und Schmölln; zuzüglich der Kreise Hoyerswerda und Weißwasser;
+- Brandenburg
 
-- Thüringen durch Zusammenlegung der Bezirksterritorien Erfurt, Gera und Suhl,.zuzüglich der Kreise Altenburg, Artern und Schmölln. zuzüglich der Kreise Altenburg, Artern und Schmölln.
+durch Zusammenlegung der Bezirksterritorien Cottbus, Frankfurt/Oder und Potsdam,
+
+. ohne die Kreise Hoyerswerda, Jessen und Weißwasser,
+
+. zuzüglich der Kreise Perleberg, Prenzlau und Templin;
+
+- Sachsen-Anhalt
+
+durch Zusammenlegung der Bezirksterritorien Halle und Magdeburg,
+
+. ohne den Kreis Artern,
+
+. zuzüglich des Kreises Jessen;
+
+- Sachsen
+
+durch Zusammenlegung der Bezirksterritorien Dresden, Karl-Mark-Stadt/Chemnitz und Leipzig,
+
+. ohne die Kreise Altenburg und Schmölln;
+
+. zuzüglich der Kreise Hoyerswerda und Weißwasser;
+
+- Thüringen
+
+durch Zusammenlegung der Bezirksterritorien Erfurt, Gera und Suhl,
+
+. zuzüglich der Kreise Altenburg, Artern und Schmölln.
 
 (2)
 
@@ -61,3 +86,5 @@ Mit der Bildung von Ländern in der DDR gehen Verwaltungsorgane und sonstige der
 (3)
 
 ### Schlußformel
+
+Die Präsidentin der Volkskammer der Deutschen Demokratischen Republik

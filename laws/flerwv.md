@@ -10,8 +10,7 @@
 
 Auf Grund des § 4 Abs. 3 des Ausgleichsleistungsgesetzes vom 27. September 1994 (BGBl. I S. 2624, 2628) verordnet die Bundesregierung:
 
-## Abschnitt 1: Inhalt und Umfang der
-Berechtigung
+## Abschnitt 1: Inhalt und Umfang der Berechtigung
 
 ### § 1 — Allgemeines
 
@@ -43,8 +42,7 @@ b) ihre land- und forstwirtschaftliche Nutzung ausgeschlossen ist oder ausgeschl
 
 (6) Umwandlungen landwirtschaftlicher Unternehmen, die nach dem Abschluß eines langfristigen Pachtvertrages vorgenommen werden, lassen Grund und Höhe des Erwerbsanspruchs unberührt. Im Fall der Umwandlung zur Aufnahme sind die durch die Umwandlung übertragenen Vermögensteile für die Zwecke des Flächenerwerbs dem übertragenden Rechtsträger zuzurechnen. Das übernehmende Unternehmen erhält jedoch nicht mehr, als ihm vor der Umwandlung zustand. Die bewirtschaftete landwirtschaftlich genutzte Fläche wird nach den Verhältnissen vor der Umwandlung ermittelt.
 
-### § 3 — Erwerb landwirtschaftlicher Flächen durch den
-nicht selbstbewirtschaftenden früheren Eigentümer
+### § 3 — Erwerb landwirtschaftlicher Flächen durch den nicht selbstbewirtschaftenden früheren Eigentümer
 
 Ein Berechtigter nach § 3 Abs. 5 Satz 1 des Ausgleichsleistungsgesetzes kann landwirtschaftliche Flächen nach § 3 Abs. 5 Satz 2 des Ausgleichsleistungsgesetzes nur für den Teil seiner Ausgleichsleistung erwerben, den er für den Verlust land- und forstwirtschaftlichen Vermögens erhalten hat. Soweit der Berechtigte ausschließlich für den Verlust forstwirtschaftlichen Vermögens Ausgleichsleistungen erhalten hat, ist der Erwerb landwirtschaftlicher Flächen ausgeschlossen.
 
@@ -122,7 +120,15 @@ Für den Abschluss des Vertrages gelten die Vorschriften des Bürgerlichen Recht
 
 (1) Die Privatisierungsstelle soll in dem Vertrag vereinbaren, daß der Veräußerer von dem Vertrag zurücktreten kann, wenn
 
-a) vor Ablauf von 15 Jahren nach Abschluß des Kaufvertragesaa)sich die Zusammensetzung der Gesellschafter einer juristischen Person in der Weise ändert, daß 25 vom Hundert der Anteilswerte oder mehr von nicht ortsansässigen Personen oder nicht nach § 1 Berechtigten gehalten werden, oderbb)die land- und forstwirtschaftliche Nutzung für die erworbene Fläche oder wesentliche Teile davon aufgegeben wird odercc)der Erwerber Gesellschafterwechsel nach Doppelbuchstabe aa oder Nutzungsänderungen nach Doppelbuchstabe bb oder die Veräußerung nach § 3 des Ausgleichsleistungsgesetzes erworbener Flächen der Privatisierungsstelle nicht anzeigt oderdd)der Erwerber den für den Erwerb maßgeblichen Hauptwohnsitz oder im Falle juristischer Personen den Betriebssitz oder die Selbstbewirtschaftung im Sinne des § 2 Abs. 1 aufgibt oder sich die Zusammensetzung der Gesellschafter einer juristischen Person in der Weise ändert, daß 25 vom Hundert der Anteilswerte oder mehr von nicht ortsansässigen Personen oder nicht nach § 1 Berechtigten gehalten werden, oder die land- und forstwirtschaftliche Nutzung für die erworbene Fläche oder wesentliche Teile davon aufgegeben wird oder der Erwerber Gesellschafterwechsel nach Doppelbuchstabe aa oder Nutzungsänderungen nach Doppelbuchstabe bb oder die Veräußerung nach § 3 des Ausgleichsleistungsgesetzes erworbener Flächen der Privatisierungsstelle nicht anzeigt oder der Erwerber den für den Erwerb maßgeblichen Hauptwohnsitz oder im Falle juristischer Personen den Betriebssitz oder die Selbstbewirtschaftung im Sinne des § 2 Abs. 1 aufgibt oder
+a) vor Ablauf von 15 Jahren nach Abschluß des Kaufvertrages
+
+aa) sich die Zusammensetzung der Gesellschafter einer juristischen Person in der Weise ändert, daß 25 vom Hundert der Anteilswerte oder mehr von nicht ortsansässigen Personen oder nicht nach § 1 Berechtigten gehalten werden, oder
+
+bb) die land- und forstwirtschaftliche Nutzung für die erworbene Fläche oder wesentliche Teile davon aufgegeben wird oder
+
+cc) der Erwerber Gesellschafterwechsel nach Doppelbuchstabe aa oder Nutzungsänderungen nach Doppelbuchstabe bb oder die Veräußerung nach § 3 des Ausgleichsleistungsgesetzes erworbener Flächen der Privatisierungsstelle nicht anzeigt oder
+
+dd) der Erwerber den für den Erwerb maßgeblichen Hauptwohnsitz oder im Falle juristischer Personen den Betriebssitz oder die Selbstbewirtschaftung im Sinne des § 2 Abs. 1 aufgibt oder
 
 b) der Erwerb auf falschen Angaben des Erwerbers beruht oder
 
@@ -150,6 +156,8 @@ a) Nutzungsänderungen, Betriebsaufgaben (Absatz 1 Buchstabe a Doppelbuchstabe b
 
 b) die Veräußerung von Flächen vor Ablauf von 15 Jahren nach dem Erwerb der Flächen
 
+der Privatisierungsstelle innerhalb eines Monats anzuzeigen.
+
 (6) Die nach § 6 des Landpachtverkehrsgesetzes zuständige Behörde ist verpflichtet, die Privatisierungsstelle zu unterrichten, wenn ihr die Verpachtung ehemals volkseigener landwirtschaftlicher Flächen angezeigt wird.
 
 (7) Unter Berücksichtigung einer Stellungnahme der zuständigen Landesbehörde kann von einem Rücktritt auch aus agrarstrukturellen Gründen und in Härtefällen abgesehen werden. Dies ist insbesondere möglich, wenn die erworbene Fläche auf den Ehegatten, den Lebenspartner sowie auf die in § 1924 Absatz 1, § 1925 Absatz 1, § 1926 Absatz 1 und § 1928 Absatz 1 des Bürgerlichen Gesetzbuchs genannten Personen übertragen wird, oder die von einer juristischen Person erworbenen Flächen auf deren Gesellschafter übertragen werden, sofern diese ortsansässig sind oder Berechtigte im Sinne des § 1 sind.
@@ -169,6 +177,8 @@ b) die Veräußerung von Flächen vor Ablauf von 15 Jahren nach dem Erwerb der F
 1. die Eintragung jeder Veräußerung des Grundstücks oder von Teilen desselben durch den Erwerber,
 
 2. jede Eintragung einer Vormerkung zur Sicherung von Ansprüchen auf eine Veräußerung.
+
+Die Begründung von Miteigentum, auch im Zusammenhang mit der Begründung von Teil- und Wohnungseigentum steht der Veräußerung gleich.
 
 (4) Wird eine Veräußerung nach § 3 Abs. 10 Satz 2 des Ausgleichsleistungsgesetzes genehmigt, bewilligt die von der Bundesanstalt für vereinigungsbedingte Sonderaufgaben oder ihrem Rechtsnachfolger ermächtigte Person oder Stelle die Löschung eines eingetragenen Veräußerungsverbots. Diese Bewilligung ist für die Löschung, die auf Antrag des Eigentümers oder der Privatisierungsstelle erfolgt, erforderlich und genügend.
 
@@ -200,6 +210,8 @@ Der Bundesrat hat zugestimmt.
 
 ### Anlage 1 — (zu § 7)
 
+Erwerb land- und forstwirtschaftlicher Flächen nach § 3 Abs. 1 bis 4 des Ausgleichsleistungsgesetzes durch natürliche Personen
+
 1. Ungekündigter, auf mindestens sechs Jahre abgeschlossener Pachtvertrag
 
 2. Unterlagen, aus denen die Selbstbewirtschaftung hervorgeht, z.B. ein die Selbstbewirtschaftung voraussetzender Förderungsbescheid
@@ -218,9 +230,21 @@ Der Bundesrat hat zugestimmt.
 
 8. Benennung der bei Kaufantrag vom Betrieb bewirtschafteten landwirtschaftlich genutzten Flächen
 
-9. Sofern Gesellschafter einer rechtsfähigen Personengesellschaft, die selbst Pächter der Flächen gemäß § 3 Abs. 1 und 2 des Ausgleichsleistungsgesetzes ist, zusätzlich-Nachweis der zum Zeitpunkt des Kaufantrags geltenden Beteiligungsregelung-Nachweis über die unbeschränkte Haftung des Bewerbers als Gesellschafter-Nachweis über die Einigung mit den unbeschränkt haftenden Mitgesellschaftern betreffend die Ausübung der Erwerbsmöglichkeit nach § 3 des Ausgleichsleistungsgesetzes-Benennung aller im Beitrittsgebiet im Eigentum der Gesellschaft und der Gesellschafter stehenden Flächen-Angaben über eine etwaige Umwandlung des Unternehmens nach den Vorschriften des Umwandlungsgesetzes oder § 38a des Landwirtschaftsanpassungsgesetzes in der Fassung der Bekanntmachung vom 3. Juli 1991 (BGBl. I S. 1418), zuletzt geändert durch Artikel 19 des Gesetzes vom 28. Oktober 1994 (BGBl. I S. 3210) Nachweis der zum Zeitpunkt des Kaufantrags geltenden Beteiligungsregelung Nachweis über die unbeschränkte Haftung des Bewerbers als Gesellschafter Nachweis über die Einigung mit den unbeschränkt haftenden Mitgesellschaftern betreffend die Ausübung der Erwerbsmöglichkeit nach § 3 des Ausgleichsleistungsgesetzes Benennung aller im Beitrittsgebiet im Eigentum der Gesellschaft und der Gesellschafter stehenden Flächen Angaben über eine etwaige Umwandlung des Unternehmens nach den Vorschriften des Umwandlungsgesetzes oder § 38a des Landwirtschaftsanpassungsgesetzes in der Fassung der Bekanntmachung vom 3. Juli 1991 (BGBl. I S. 1418), zuletzt geändert durch Artikel 19 des Gesetzes vom 28. Oktober 1994 (BGBl. I S. 3210)
+9. Sofern Gesellschafter einer rechtsfähigen Personengesellschaft, die selbst Pächter der Flächen gemäß § 3 Abs. 1 und 2 des Ausgleichsleistungsgesetzes ist, zusätzlich
+
+- Nachweis der zum Zeitpunkt des Kaufantrags geltenden Beteiligungsregelung
+
+- Nachweis über die unbeschränkte Haftung des Bewerbers als Gesellschafter
+
+- Nachweis über die Einigung mit den unbeschränkt haftenden Mitgesellschaftern betreffend die Ausübung der Erwerbsmöglichkeit nach § 3 des Ausgleichsleistungsgesetzes
+
+- Benennung aller im Beitrittsgebiet im Eigentum der Gesellschaft und der Gesellschafter stehenden Flächen
+
+- Angaben über eine etwaige Umwandlung des Unternehmens nach den Vorschriften des Umwandlungsgesetzes oder § 38a des Landwirtschaftsanpassungsgesetzes in der Fassung der Bekanntmachung vom 3. Juli 1991 (BGBl. I S. 1418), zuletzt geändert durch Artikel 19 des Gesetzes vom 28. Oktober 1994 (BGBl. I S. 3210)
 
 ### Anlage 2 — (zu § 7)
+
+Erwerb land- und forstwirtschaftlicher Flächen nach § 3 Abs. 1 bis 4 des Ausgleichsleistungsgesetzes durch juristische Personen des Privatrechts
 
 1. Ungekündigter, auf mindestens sechs Jahre abgeschlossener Pachtvertrag
 
@@ -244,6 +268,8 @@ Der Bundesrat hat zugestimmt.
 
 ### Anlage 3 — (zu § 7)
 
+Erwerb landwirtschaftlicher Flächen nach § 3 Abs. 1 bis 4 des Ausgleichsleistungsgesetzes durch Gesellschafter juristischer Personen des Privatrechts
+
 1. Ungekündigter, auf mindestens sechs Jahre abgeschlossener Pachtvertrag, bezogen auf die Gesellschaft
 
 2. Benennung der Flurstücke, die der Kaufbewerber erwerben will
@@ -256,7 +282,11 @@ Der Bundesrat hat zugestimmt.
 
 5. Benennung der bei Kaufantrag vom Betrieb bewirtschafteten landwirtschaftlich genutzten Flächen
 
-6. -Nachweis der zum Zeitpunkt des Kaufantrages geltenden Beteiligungsregelung-Nachweis über die Einigung mit der Gesellschaft betreffend die gegebenenfalls anteilige Ausübung der Erwerbsmöglichkeit nach § 3 Abs. 2 Satz 4 des Ausgleichsleistungsgesetzes Nachweis der zum Zeitpunkt des Kaufantrages geltenden Beteiligungsregelung Nachweis über die Einigung mit der Gesellschaft betreffend die gegebenenfalls anteilige Ausübung der Erwerbsmöglichkeit nach § 3 Abs. 2 Satz 4 des Ausgleichsleistungsgesetzes
+6. -
+
+Nachweis der zum Zeitpunkt des Kaufantrages geltenden Beteiligungsregelung
+
+- Nachweis über die Einigung mit der Gesellschaft betreffend die gegebenenfalls anteilige Ausübung der Erwerbsmöglichkeit nach § 3 Abs. 2 Satz 4 des Ausgleichsleistungsgesetzes
 
 7. Bestätigung der Gesellschaft über die Stellung des Kaufbewerbers als Gesellschafter
 
@@ -270,11 +300,23 @@ Der Bundesrat hat zugestimmt.
 
 ### Anlage 4 — (zu § 7)
 
-1. Vorlage einer Berechtigungsbescheinigung des für die Entscheidung über die Entschädigung oder Ausgleichsleistung zuständigen Amtes oder Landesamtes zur Regelung offener Vermögensfragen, aus der der Verlust landwirtschaftlicher Flächen ersichtlich ist und-der nach § 3 Abs. 1 des Entschädigungsgesetzes zugrunde zu legende Einheitswert oder-der im Verfahren nach dem Beweissicherungs- und Feststellungsgesetz ermittelte Ersatzeinheitswert oder-der Umfang der Flächen, für die Entschädigung oder Ausgleichsleistung zu gewähren ist, der nach § 3 Abs. 1 des Entschädigungsgesetzes zugrunde zu legende Einheitswert oder der im Verfahren nach dem Beweissicherungs- und Feststellungsgesetz ermittelte Ersatzeinheitswert oder der Umfang der Flächen, für die Entschädigung oder Ausgleichsleistung zu gewähren ist, hervorgeht
+Erwerb land- und forstwirtschaftlicher Flächen durch frühere Eigentümer (§ 3 Abs. 5 des Ausgleichsleistungsgesetzes)
+
+1. Vorlage einer Berechtigungsbescheinigung des für die Entscheidung über die Entschädigung oder Ausgleichsleistung zuständigen Amtes oder Landesamtes zur Regelung offener Vermögensfragen, aus der der Verlust landwirtschaftlicher Flächen ersichtlich ist und
+
+- der nach § 3 Abs. 1 des Entschädigungsgesetzes zugrunde zu legende Einheitswert oder
+
+- der im Verfahren nach dem Beweissicherungs- und Feststellungsgesetz ermittelte Ersatzeinheitswert oder
+
+- der Umfang der Flächen, für die Entschädigung oder Ausgleichsleistung zu gewähren ist,
+
+hervorgeht
 
 2. Gegebenenfalls Nachweise über die Übertragung der Erwerbsmöglichkeiten nach § 3 Abs. 5 Satz 9 des Ausgleichsleistungsgesetzes (Ehegatten, Lebenspartner, oder in § 1924 Absatz 1, § 1925 Absatz 1, § 1926 Absatz 1 und § 1928 Absatz 1 des Bürgerlichen Gesetzbuchs genannten Angehörigen ersten bis vierten Grades)
 
-3. Sofern Mitglied einer Erbengemeinschaft: Nachweis der zustehenden beziehungsweise übertragenen Erbanteile
+3. Sofern Mitglied einer Erbengemeinschaft:
+
+Nachweis der zustehenden beziehungsweise übertragenen Erbanteile
 
 4. Benennung der Flächen, die der Kaufbewerber erwerben will
 
@@ -284,13 +326,23 @@ Der Bundesrat hat zugestimmt.
 
 6. Erklärung, daß der Kaufbewerber nicht die Erwerbsvoraussetzungen des § 3 Abs. 1 bis 4 des Ausgleichsleistungsgesetzes erfüllt
 
+Bei Erwerb landwirtschaftlicher Flächen zusätzlich
+
+7. Verpflichtungserklärung, bestehende Pachtverträge über die zu erwerbenden Flächen bis zu einer Gesamtlaufzeit von 18 Jahren zu verlängern
+
 ### Anlage 5 — (zu § 7)
+
+Erwerb forstwirtschaftlicher Flächen nach § 3 Abs. 8 des Ausgleichsleistungsgesetzes durch frühere Eigentümer
 
 1. Unterlagen über die Voraussetzungen der Berechtigung nach § 1 Abs. 1, 3, 6 oder 7 des Vermögensgesetzes sowie § 1 des Ausgleichsleistungsgesetzes
 
-2. Sofern Gesellschafter einer rechtsfähigen Personengesellschaft: Bestätigung der Gesellschaft über die Stellung des Kaufbewerbers als unbeschränkt haftender Gesellschafter
+2. Sofern Gesellschafter einer rechtsfähigen Personengesellschaft:
 
-3. Sofern Mitglied einer Erbengemeinschaft: Nachweis der zustehenden beziehungsweise übertragenen Erbanteile
+Bestätigung der Gesellschaft über die Stellung des Kaufbewerbers als unbeschränkt haftender Gesellschafter
+
+3. Sofern Mitglied einer Erbengemeinschaft:
+
+Nachweis der zustehenden beziehungsweise übertragenen Erbanteile
 
 4. Benennung der Flächen, die der Kaufbewerber erwerben will
 

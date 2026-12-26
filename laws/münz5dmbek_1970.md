@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5
-Deutschen Mark (Mercator-Gedenkmünze)
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5 Deutschen Mark (Mercator-Gedenkmünze)
 
 **Abkürzung:** Münz5DMBek 1970
 **Ausfertigungsdatum:** 1970-06-24
@@ -26,4 +25,10 @@ Deutschen Mark (Mercator-Gedenkmünze)
 
 ### Schlußformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Inhalt: nicht darstellbare Abbildung)
+
+Fundstelle: BGBl I 1970, 804

@@ -14,7 +14,23 @@ Auf Grund des § 27 Abs. 5 des Patentgesetzes in der Fassung der Bekanntmachung 
 
 (1) Mit der Wahrnehmung folgender Geschäfte der Prüfungsstellen und Patentabteilungen werden auch Beamte des gehobenen Dienstes und vergleichbare Tarifbeschäftigte betraut:
 
-1. formelle Bearbeitung von Patentanmeldungen, insbesondere a)Aufforderung zur Beseitigung formeller Mängel und zur Einreichung der Erfinderbenennung,b)Zurückweisung der Anmeldung, wenn der Anmelder auf eine Aufforderung nach Buchstabe a die Mängel nicht beseitigt hat, es sei denn aus Gründen, denen der Anmelder widersprochen hat,c)Aufforderung, die für die Inanspruchnahme einer Priorität erforderlichen Angaben zu machen und entsprechende Unterlagen einzureichen,d)Feststellung, dass die Prioritätserklärung als nicht abgegeben gilt (§ 40 Abs. 4 des Patentgesetzes) oder der Prioritätsanspruch verwirkt ist (§ 41 Abs. 1 Satz 3 des Patentgesetzes) oder die Priorität nicht fristgerecht beansprucht wurde oder die Prioritätserklärung aus sonstigen Gründen formell unwirksam ist,e)Mitteilung, dass die frühere Anmeldung wegen Inanspruchnahme einer inländischen Priorität gemäß § 40 Abs. 5 Satz 1 des Patentgesetzes als zurückgenommen gilt,f)Feststellung, dass die Anmeldung wegen Nichtzahlung der Gebühr für das Anmeldeverfahren oder einer Jahresgebühr mit Verspätungszuschlag oder wegen nicht fristgerechter Stellung des Prüfungsantrags als zurückgenommen gilt,g)Feststellung, dass die Teilungserklärung als nicht abgegeben gilt,h)Feststellung, dass die Anmeldung zurückgenommen wurde; Aufforderung zur Beseitigung formeller Mängel und zur Einreichung der Erfinderbenennung, Zurückweisung der Anmeldung, wenn der Anmelder auf eine Aufforderung nach Buchstabe a die Mängel nicht beseitigt hat, es sei denn aus Gründen, denen der Anmelder widersprochen hat, Aufforderung, die für die Inanspruchnahme einer Priorität erforderlichen Angaben zu machen und entsprechende Unterlagen einzureichen, Feststellung, dass die Prioritätserklärung als nicht abgegeben gilt (§ 40 Abs. 4 des Patentgesetzes) oder der Prioritätsanspruch verwirkt ist (§ 41 Abs. 1 Satz 3 des Patentgesetzes) oder die Priorität nicht fristgerecht beansprucht wurde oder die Prioritätserklärung aus sonstigen Gründen formell unwirksam ist, Mitteilung, dass die frühere Anmeldung wegen Inanspruchnahme einer inländischen Priorität gemäß § 40 Abs. 5 Satz 1 des Patentgesetzes als zurückgenommen gilt, Feststellung, dass die Anmeldung wegen Nichtzahlung der Gebühr für das Anmeldeverfahren oder einer Jahresgebühr mit Verspätungszuschlag oder wegen nicht fristgerechter Stellung des Prüfungsantrags als zurückgenommen gilt, Feststellung, dass die Teilungserklärung als nicht abgegeben gilt, Feststellung, dass die Anmeldung zurückgenommen wurde;
+1. formelle Bearbeitung von Patentanmeldungen, insbesondere
+
+a) Aufforderung zur Beseitigung formeller Mängel und zur Einreichung der Erfinderbenennung,
+
+b) Zurückweisung der Anmeldung, wenn der Anmelder auf eine Aufforderung nach Buchstabe a die Mängel nicht beseitigt hat, es sei denn aus Gründen, denen der Anmelder widersprochen hat,
+
+c) Aufforderung, die für die Inanspruchnahme einer Priorität erforderlichen Angaben zu machen und entsprechende Unterlagen einzureichen,
+
+d) Feststellung, dass die Prioritätserklärung als nicht abgegeben gilt (§ 40 Abs. 4 des Patentgesetzes) oder der Prioritätsanspruch verwirkt ist (§ 41 Abs. 1 Satz 3 des Patentgesetzes) oder die Priorität nicht fristgerecht beansprucht wurde oder die Prioritätserklärung aus sonstigen Gründen formell unwirksam ist,
+
+e) Mitteilung, dass die frühere Anmeldung wegen Inanspruchnahme einer inländischen Priorität gemäß § 40 Abs. 5 Satz 1 des Patentgesetzes als zurückgenommen gilt,
+
+f) Feststellung, dass die Anmeldung wegen Nichtzahlung der Gebühr für das Anmeldeverfahren oder einer Jahresgebühr mit Verspätungszuschlag oder wegen nicht fristgerechter Stellung des Prüfungsantrags als zurückgenommen gilt,
+
+g) Feststellung, dass die Teilungserklärung als nicht abgegeben gilt,
+
+h) Feststellung, dass die Anmeldung zurückgenommen wurde;
 
 2. Prüfung der Anmelderidentität oder einer wirksamen Rechtsnachfolge bei Inanspruchnahme einer Priorität;
 
@@ -26,7 +42,13 @@ Auf Grund des § 27 Abs. 5 des Patentgesetzes in der Fassung der Bekanntmachung 
 
 6. Bearbeitung von Lizenzbereitschaftserklärungen sowie von deren Rücknahme oder deren Anfechtung mit Ausnahme der Festsetzung oder Änderung der angemessenen Vergütung;
 
-7. Entscheidung über Anträge auf a)Änderung einer Registereintragung, die die Person, den Namen oder den Sitz des Anmelders oder Inhabers eines Patents betrifft,b)Eintragung oder Löschung eines Registervermerks über die Einräumung eines Rechts zur ausschließlichen Benutzung der Erfindung,c)Eintragung eines Registervermerks über die Eröffnung oder die Beendigung eines Insolvenzverfahrens, über eine Maßnahme der Zwangsvollstreckung, über eine Verpfändung oder über ein sonstiges dingliches Recht; Änderung einer Registereintragung, die die Person, den Namen oder den Sitz des Anmelders oder Inhabers eines Patents betrifft, Eintragung oder Löschung eines Registervermerks über die Einräumung eines Rechts zur ausschließlichen Benutzung der Erfindung, Eintragung eines Registervermerks über die Eröffnung oder die Beendigung eines Insolvenzverfahrens, über eine Maßnahme der Zwangsvollstreckung, über eine Verpfändung oder über ein sonstiges dingliches Recht;
+7. Entscheidung über Anträge auf
+
+a) Änderung einer Registereintragung, die die Person, den Namen oder den Sitz des Anmelders oder Inhabers eines Patents betrifft,
+
+b) Eintragung oder Löschung eines Registervermerks über die Einräumung eines Rechts zur ausschließlichen Benutzung der Erfindung,
+
+c) Eintragung eines Registervermerks über die Eröffnung oder die Beendigung eines Insolvenzverfahrens, über eine Maßnahme der Zwangsvollstreckung, über eine Verpfändung oder über ein sonstiges dingliches Recht;
 
 8. Bearbeitung von Verfahren der Akteneinsicht;
 
@@ -56,7 +78,11 @@ Auf Grund des § 27 Abs. 5 des Patentgesetzes in der Fassung der Bekanntmachung 
 
 5. Bearbeitung von Anträgen auf Aussetzung des Erteilungsbeschlusses;
 
-6. formelle Bearbeitung der Akten im Rahmen der Patenterteilung, insbesondere a)formelle Bearbeitung der Erteilungsverfügung,b)Vorbereitung der Publikation der Patentschrift; formelle Bearbeitung der Erteilungsverfügung, Vorbereitung der Publikation der Patentschrift;
+6. formelle Bearbeitung der Akten im Rahmen der Patenterteilung, insbesondere
+
+a) formelle Bearbeitung der Erteilungsverfügung,
+
+b) Vorbereitung der Publikation der Patentschrift;
 
 7. formelle Bearbeitung der Akten im Einspruchsverfahren, einschließlich der Aufforderung, formelle Mängel bei der Einreichung von Schriftsätzen zu beseitigen, soweit diese ohne weitere technische oder rechtliche Beurteilung feststellbar sind;
 
@@ -68,7 +94,27 @@ Auf Grund des § 27 Abs. 5 des Patentgesetzes in der Fassung der Bekanntmachung 
 
 (1) Mit der Wahrnehmung folgender Geschäfte der Gebrauchsmusterstelle und der Gebrauchsmusterabteilungen werden auch Beamte des gehobenen Dienstes und vergleichbare Tarifbeschäftigte betraut:
 
-1. Bearbeitung von Gebrauchsmusteranmeldungen, insbesonderea)Aufforderung zur Beseitigung sachlicher und formeller Mängel,b)Aufforderung, die für die Inanspruchnahme einer Priorität oder des Anmeldetages einer Patentanmeldung erforderlichen Angaben zu machen und entsprechende Unterlagen einzureichen,c)Feststellung, daß die Erklärung der Inanspruchnahme des Anmeldetages einer Patentanmeldung oder die Prioritätserklärung als nicht abgegeben gilt oder daß der Prioritätsanspruch verwirkt ist,d)Feststellung, daß die Anmeldung wegen Nichtzahlung der Anmeldegebühr oder wegen Inanspruchnahme einer inländischen Priorität als zurückgenommen gilt,e)Feststellung, dass die Anmeldung zurückgenommen wurde,f)Gewährung von Anhörungen,g)Zurückweisung der Anmeldung aus formellen Gründen, denen der Anmelder nicht widersprochen hat,h)Zurückweisung der Anmeldung aus sachlichen Gründen, denen der Anmelder nicht widersprochen hat, sofern der Leiter der Gebrauchsmusterstelle der Zurückweisung zugestimmt hat,i)Feststellung nach § 4a Abs. 2 des Gebrauchsmustergesetzes, dass eine Eingabe keine rechtswirksame Anmeldung ist, sofern der Leiter der Gebrauchsmusterstelle der Feststellung zugestimmt hat,j)Verfügung der Eintragung des Gebrauchsmusters; Aufforderung zur Beseitigung sachlicher und formeller Mängel, Aufforderung, die für die Inanspruchnahme einer Priorität oder des Anmeldetages einer Patentanmeldung erforderlichen Angaben zu machen und entsprechende Unterlagen einzureichen, Feststellung, daß die Erklärung der Inanspruchnahme des Anmeldetages einer Patentanmeldung oder die Prioritätserklärung als nicht abgegeben gilt oder daß der Prioritätsanspruch verwirkt ist, Feststellung, daß die Anmeldung wegen Nichtzahlung der Anmeldegebühr oder wegen Inanspruchnahme einer inländischen Priorität als zurückgenommen gilt, Feststellung, dass die Anmeldung zurückgenommen wurde, Gewährung von Anhörungen, Zurückweisung der Anmeldung aus formellen Gründen, denen der Anmelder nicht widersprochen hat, Zurückweisung der Anmeldung aus sachlichen Gründen, denen der Anmelder nicht widersprochen hat, sofern der Leiter der Gebrauchsmusterstelle der Zurückweisung zugestimmt hat, Feststellung nach § 4a Abs. 2 des Gebrauchsmustergesetzes, dass eine Eingabe keine rechtswirksame Anmeldung ist, sofern der Leiter der Gebrauchsmusterstelle der Feststellung zugestimmt hat, Verfügung der Eintragung des Gebrauchsmusters;
+1. Bearbeitung von Gebrauchsmusteranmeldungen, insbesondere
+
+a) Aufforderung zur Beseitigung sachlicher und formeller Mängel,
+
+b) Aufforderung, die für die Inanspruchnahme einer Priorität oder des Anmeldetages einer Patentanmeldung erforderlichen Angaben zu machen und entsprechende Unterlagen einzureichen,
+
+c) Feststellung, daß die Erklärung der Inanspruchnahme des Anmeldetages einer Patentanmeldung oder die Prioritätserklärung als nicht abgegeben gilt oder daß der Prioritätsanspruch verwirkt ist,
+
+d) Feststellung, daß die Anmeldung wegen Nichtzahlung der Anmeldegebühr oder wegen Inanspruchnahme einer inländischen Priorität als zurückgenommen gilt,
+
+e) Feststellung, dass die Anmeldung zurückgenommen wurde,
+
+f) Gewährung von Anhörungen,
+
+g) Zurückweisung der Anmeldung aus formellen Gründen, denen der Anmelder nicht widersprochen hat,
+
+h) Zurückweisung der Anmeldung aus sachlichen Gründen, denen der Anmelder nicht widersprochen hat, sofern der Leiter der Gebrauchsmusterstelle der Zurückweisung zugestimmt hat,
+
+i) Feststellung nach § 4a Abs. 2 des Gebrauchsmustergesetzes, dass eine Eingabe keine rechtswirksame Anmeldung ist, sofern der Leiter der Gebrauchsmusterstelle der Feststellung zugestimmt hat,
+
+j) Verfügung der Eintragung des Gebrauchsmusters;
 
 2. formelle Bearbeitung von Recherchenanträgen einschließlich der Feststellung, daß der Antrag wegen Nichtzahlung der Gebühr als zurückgenommen gilt;
 
@@ -76,7 +122,15 @@ Auf Grund des § 27 Abs. 5 des Patentgesetzes in der Fassung der Bekanntmachung 
 
 4. Bearbeitung von Verfahren der Akteneinsicht;
 
-5. formelle Bearbeitung des Löschungsverfahrens, insbesonderea)Aufforderung, formelle Mängel des Löschungsantrags oder des Antrags auf Feststellung der Unwirksamkeit des Gebrauchsmusters zu beseitigen sowie im Feststellungsverfahren das besondere Rechtsschutzinteresse nachzuweisen,b)Feststellung, daß der Löschungsantrag wegen Nichtzahlung der Gebühr als zurückgenommen gilt,c)Festsetzung der Höhe der Sicherheitsleistung,d)Löschung, wenn der Inhaber des Gebrauchsmusters dem Löschungsantrag nicht widersprochen, den Widerspruch zurückgenommen oder in die Löschung eingewilligt hat; Aufforderung, formelle Mängel des Löschungsantrags oder des Antrags auf Feststellung der Unwirksamkeit des Gebrauchsmusters zu beseitigen sowie im Feststellungsverfahren das besondere Rechtsschutzinteresse nachzuweisen, Feststellung, daß der Löschungsantrag wegen Nichtzahlung der Gebühr als zurückgenommen gilt, Festsetzung der Höhe der Sicherheitsleistung, Löschung, wenn der Inhaber des Gebrauchsmusters dem Löschungsantrag nicht widersprochen, den Widerspruch zurückgenommen oder in die Löschung eingewilligt hat;
+5. formelle Bearbeitung des Löschungsverfahrens, insbesondere
+
+a) Aufforderung, formelle Mängel des Löschungsantrags oder des Antrags auf Feststellung der Unwirksamkeit des Gebrauchsmusters zu beseitigen sowie im Feststellungsverfahren das besondere Rechtsschutzinteresse nachzuweisen,
+
+b) Feststellung, daß der Löschungsantrag wegen Nichtzahlung der Gebühr als zurückgenommen gilt,
+
+c) Festsetzung der Höhe der Sicherheitsleistung,
+
+d) Löschung, wenn der Inhaber des Gebrauchsmusters dem Löschungsantrag nicht widersprochen, den Widerspruch zurückgenommen oder in die Löschung eingewilligt hat;
 
 6. Entscheidung über Anträge auf Gewährung von Verfahrenskostenhilfe im Anmeldeverfahren, einschließlich der Anträge auf Beiordnung eines Vertreters, es sei denn, der Antrag ist aufgrund Fehlens hinreichender Aussicht auf Eintragung des Gebrauchsmusters zurückzuweisen;
 
@@ -142,7 +196,15 @@ Auf die Wahrnehmung der Geschäfte der Topographiestelle und der Topographieabte
 
 9. Bearbeitung von Anträgen auf internationale Registrierung von Marken;
 
-10. Bearbeitung von Verfahren, die international registrierte Marken betreffen, insbesondere vona)Anträgen auf nachträgliche Schutzerstreckung von international registrierten Marken inländischer Inhaber,b)Anträgen auf Ersetzung der nationalen Eintragung durch die internationale Registrierung,c)Anträgen auf Löschung von international registrierten Marken wegen Wegfalls des Schutzes der Basismarke,d)Anträgen auf Eintragung von Änderungen bei international registrierten Marken inländischer Inhaber; Anträgen auf nachträgliche Schutzerstreckung von international registrierten Marken inländischer Inhaber, Anträgen auf Ersetzung der nationalen Eintragung durch die internationale Registrierung, Anträgen auf Löschung von international registrierten Marken wegen Wegfalls des Schutzes der Basismarke, Anträgen auf Eintragung von Änderungen bei international registrierten Marken inländischer Inhaber;
+10. Bearbeitung von Verfahren, die international registrierte Marken betreffen, insbesondere von
+
+a) Anträgen auf nachträgliche Schutzerstreckung von international registrierten Marken inländischer Inhaber,
+
+b) Anträgen auf Ersetzung der nationalen Eintragung durch die internationale Registrierung,
+
+c) Anträgen auf Löschung von international registrierten Marken wegen Wegfalls des Schutzes der Basismarke,
+
+d) Anträgen auf Eintragung von Änderungen bei international registrierten Marken inländischer Inhaber;
 
 11. Bearbeitung von international registrierten Marken, deren Schutz auf das Gebiet der Bundesrepublik Deutschland erstreckt worden ist;
 
@@ -180,7 +242,13 @@ Auf die Wahrnehmung der Geschäfte der Topographiestelle und der Topographieabte
 
 2. Zurückweisung von Anträgen auf Verfahrenskostenhilfe, einschließlich der Anträge auf Beiordnung eines Vertreters, wenn aufgrund der persönlichen und wirtschaftlichen Verhältnisse des Antragstellers oder eines sonstigen Beteiligten keine Verfahrenskostenhilfe gewährt werden kann;
 
-3. formelle Bearbeitung von Anträgen auf Verfahrenskostenhilfe, insbesondere a)Zurückweisung des Antrags auf Verfahrenskostenhilfe, einschließlich des Antrags auf Beiordnung eines Vertreters, wenn der Antragsteller einem Auflagenbescheid nicht nachgekommen ist,b)Bestimmung des Zeitpunktes für die Einstellung und die Wiederaufnahme der Zahlungen bei bewilligter Verfahrenskostenhilfe,c)Festsetzung der Kosten des beigeordneten Vertreters. Zurückweisung des Antrags auf Verfahrenskostenhilfe, einschließlich des Antrags auf Beiordnung eines Vertreters, wenn der Antragsteller einem Auflagenbescheid nicht nachgekommen ist, Bestimmung des Zeitpunktes für die Einstellung und die Wiederaufnahme der Zahlungen bei bewilligter Verfahrenskostenhilfe, Festsetzung der Kosten des beigeordneten Vertreters.
+3. formelle Bearbeitung von Anträgen auf Verfahrenskostenhilfe, insbesondere
+
+a) Zurückweisung des Antrags auf Verfahrenskostenhilfe, einschließlich des Antrags auf Beiordnung eines Vertreters, wenn der Antragsteller einem Auflagenbescheid nicht nachgekommen ist,
+
+b) Bestimmung des Zeitpunktes für die Einstellung und die Wiederaufnahme der Zahlungen bei bewilligter Verfahrenskostenhilfe,
+
+c) Festsetzung der Kosten des beigeordneten Vertreters.
 
 (2) Zusätzlich zu den in den §§ 1 bis 5 aufgeführten Geschäften werden Beamte des gehobenen Dienstes und vergleichbare Tarifbeschäftigte mit der Wahrnehmung folgender Geschäfte betraut:
 

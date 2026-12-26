@@ -1,5 +1,4 @@
-# Verordnung über den automatisierten Datenabruf der Handwerkskammern
-nach § 5a Abs. 2 der Handwerksordnung
+# Verordnung über den automatisierten Datenabruf der Handwerkskammern nach § 5a Abs. 2 der Handwerksordnung
 
 **Abkürzung:** HwO§5aAbs2V
 **Ausfertigungsdatum:** 2004-06-22

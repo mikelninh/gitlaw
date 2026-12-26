@@ -2,7 +2,7 @@
 
 **Abkürzung:** MFBAProMediaFPrV
 **Ausfertigungsdatum:** 2020-12-17
-**Stand:** Ersetzt V 806-22-6-63 v. 27.11.2019 I 1963 (MFFPrV)
+**Hinweis:** Ersetzt V 806-22-6-63 v. 27.11.2019 I 1963 (MFFPrV)
 
 ---
 
@@ -22,7 +22,13 @@ Auf Grund des § 53 Absatz 1 in Verbindung mit Absatz 2 und mit den §§ 53a und
 
 1. Sach-, Organisations- und Führungsaufgaben wahrnehmen kann,
 
-2. sich einstellen kann auf a)Änderungen von Methoden und Systemen in der Produktion,b)neue Strukturen der Arbeitsorganisation undc)neue Methoden der Organisationsentwicklung und des Personalmanagements sowie Änderungen von Methoden und Systemen in der Produktion, neue Strukturen der Arbeitsorganisation und neue Methoden der Organisationsentwicklung und des Personalmanagements sowie
+2. sich einstellen kann auf
+
+a) Änderungen von Methoden und Systemen in der Produktion,
+
+b) neue Strukturen der Arbeitsorganisation und
+
+c) neue Methoden der Organisationsentwicklung und des Personalmanagements sowie
 
 3. den technisch-organisatorischen Wandel im Unternehmen mitgestalten kann.
 
@@ -77,6 +83,8 @@ Die Prüfung nach § 2 Nummer 1 gliedert sich in zwei aufeinander aufbauende Pr�
 2. eine erfolgreich abgelegte Abschluss- oder Gesellenprüfung in einem sonstigen anerkannten Ausbildungsberuf und eine auf die Berufsausbildung folgende mindestens einjährige Berufspraxis oder
 
 3. eine mindestens vierjährige Berufspraxis.
+
+Nach der Zulassung zur Prüfung kann der Prüfungsteil „Grundlegende Qualifikationen“ abgelegt werden.
 
 (2) Den Prüfungsteil „Handlungsspezifische Qualifikationen“ kann nur ablegen, wer nachweist, dass er oder sie den Prüfungsteil „Grundlegende Qualifikationen“ abgelegt hat. Die Zulassung zur Prüfung darf nicht länger als fünf Jahre vor dem Beginn der Prüfung im Prüfungsteil „Handlungsspezifische Qualifikationen“ erfolgt sein. Wird im Einzelfall die Frist des Satzes 2 nicht eingehalten und hat dies die zuständige Stelle zu vertreten, ist die Prüfung ohne Beachtung der Frist zu Ende zu führen.
 
@@ -204,7 +212,13 @@ Im Prüfungsteil „Grundlegende Qualifikationen“ werden folgende Prüfungsber
 
 1. den Qualifikationsschwerpunkt „Produkte und Prozesse der Print- und Digitalmedienproduktion“,
 
-2. die Wahlpflichtqualifikationsschwerpunkte a)Printmedien undb)Digitalmedien. Printmedien und Digitalmedien.
+2. die Wahlpflichtqualifikationsschwerpunkte
+
+a) Printmedien und
+
+b) Digitalmedien.
+
+Die zu prüfende Person bestimmt den Wahlpflichtqualifikationsschwerpunkt nach Satz 1 Nummer 2, in dem sie geprüft werden soll.
 
 (3) Der Handlungsbereich „Führung und Organisation“ enthält die Qualifikationsschwerpunkte
 
@@ -229,6 +243,8 @@ Der Prüfungsteil besteht aus
 1. einer Situationsaufgabe aus dem Handlungsbereich „Medienproduktion“ nach § 17 und
 
 2. einer Situationsaufgabe aus dem Handlungsbereich „Führung und Organisation“ nach § 21.
+
+Die Situationsaufgaben sollen jeweils auch Inhalte aus dem Prüfungsteil „Grundlegende Qualifikationen“ nach § 6 berücksichtigen.
 
 (2) Die Bearbeitungsdauer beträgt
 
@@ -440,7 +456,13 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 2. die schriftliche Situationsaufgabe nach § 21 und
 
-3. die Bestandteile der Projektarbeit: a)schriftliche Hausarbeit nach § 25 Absatz 1 Nummer 1,b)Präsentation nach § 25 Absatz 1 Nummer 2 undc)Fachgespräch nach § 25 Absatz 1 Nummer 3. schriftliche Hausarbeit nach § 25 Absatz 1 Nummer 1, Präsentation nach § 25 Absatz 1 Nummer 2 und Fachgespräch nach § 25 Absatz 1 Nummer 3.
+3. die Bestandteile der Projektarbeit:
+
+a) schriftliche Hausarbeit nach § 25 Absatz 1 Nummer 1,
+
+b) Präsentation nach § 25 Absatz 1 Nummer 2 und
+
+c) Fachgespräch nach § 25 Absatz 1 Nummer 3.
 
 (4) Für die Bewertung der Projektarbeit wird zunächst aus der Bewertung der Präsentation und der Bewertung des Fachgesprächs als zusammengefasste Bewertung das arithmetische Mittel berechnet. Aus dieser zusammengefassten Bewertung und der Bewertung der schriftlichen Hausarbeit wird wiederum das arithmetische Mittel berechnet. Das Ergebnis ist die zusammengefasste Bewertung für die Projektarbeit.
 
@@ -450,7 +472,11 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 1. in jedem Prüfungsbereich des Prüfungsteils „Grundlegende Qualifikationen“,
 
-2. im Prüfungsteil „Handlungsspezifische Qualifikationen“ a)in jeder der beiden schriftlichen Situationsaufgaben undb)im Rahmen der Projektarbeit in der schriftlichen Hausarbeit sowie in der zusammengefassten Bewertung für die Präsentation und das Fachgespräch. in jeder der beiden schriftlichen Situationsaufgaben und im Rahmen der Projektarbeit in der schriftlichen Hausarbeit sowie in der zusammengefassten Bewertung für die Präsentation und das Fachgespräch.
+2. im Prüfungsteil „Handlungsspezifische Qualifikationen“
+
+a) in jeder der beiden schriftlichen Situationsaufgaben und
+
+b) im Rahmen der Projektarbeit in der schriftlichen Hausarbeit sowie in der zusammengefassten Bewertung für die Präsentation und das Fachgespräch.
 
 (2) Ist die Prüfung bestanden, so werden die folgenden Bewertungen jeweils kaufmännisch auf eine ganze Zahl gerundet:
 
@@ -468,7 +494,15 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 1. die Bewertung für den Prüfungsteil „Grundlegende Qualifikationen“ mit 30 Prozent,
 
-2. im Prüfungsteil „Handlungsspezifische Qualifikationen“ a)die Bewertung für die Situationsaufgabe nach § 17 mit 15 Prozent,b)die Bewertung für die Situationsaufgabe nach § 21 mit 15 Prozent undc)die Bewertung für die Projektarbeit nach § 25 mit 40 Prozent. die Bewertung für die Situationsaufgabe nach § 17 mit 15 Prozent, die Bewertung für die Situationsaufgabe nach § 21 mit 15 Prozent und die Bewertung für die Projektarbeit nach § 25 mit 40 Prozent.
+2. im Prüfungsteil „Handlungsspezifische Qualifikationen“
+
+a) die Bewertung für die Situationsaufgabe nach § 17 mit 15 Prozent,
+
+b) die Bewertung für die Situationsaufgabe nach § 21 mit 15 Prozent und
+
+c) die Bewertung für die Projektarbeit nach § 25 mit 40 Prozent.
+
+Die Gesamtpunktzahl ist kaufmännisch auf eine ganze Zahl zu runden. Der gerundeten Gesamtpunktzahl wird nach Anlage 1 eine Note als Dezimalzahl und die Note in Worten zugeordnet. Die zugeordnete Note ist die Gesamtnote.
 
 ### § 29 — Zeugnisse
 
@@ -510,9 +544,69 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt die Medienfachwirt-Fortbildungsprüfungsverordnung vom 27. November 2019 (BGBl. I S. 1963) außer Kraft.
 
-### Anlage 1 — (zu den §§ 27 und 28)
+### Anlage 1 — (zu den §§ 27 und 28) Bewertungsmaßstab und -schlüssel
 
-### Anlage 2 — (zu § 29)
+(Fundstelle: BGBl. I 2020, 2974 - 2975)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
+
+### Anlage 2 — (zu § 29) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2020, 2976)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -526,11 +620,25 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt 
 
 6. Datum der Ausstellung des Zeugnisses samt Faksimile oder Unterschrift einer zeichnungsberechtigten Person der zuständigen Stelle.
 
+Teil B – Zeugnis mit Prüfungsergebnissen:
+
 Alle Angaben des Teils A sowie zusätzlich:
 
-1. zum Prüfungsteil „Grundlegende Qualifikationen“ a)Benennung dieses Prüfungsteils und zusammengefasste Bewertung in Punkten und als Note sowieb)Benennung der vier Prüfungsbereiche und die jeweilige Bewertung in Punkten, Benennung dieses Prüfungsteils und zusammengefasste Bewertung in Punkten und als Note sowie Benennung der vier Prüfungsbereiche und die jeweilige Bewertung in Punkten,
+1. zum Prüfungsteil „Grundlegende Qualifikationen“
 
-2. zum Prüfungsteil „Handlungsspezifische Qualifikationen“ a)Benennung dieses Prüfungsteils,b)Benennung der schriftlichen Situationsaufgabe nach § 17 und Bewertung in Punkten und als Note,c)Benennung der schriftlichen Situationsaufgabe nach § 21 und Bewertung in Punkten und als Note,d)Benennung der Projektarbeit nach § 25 und zusammengefasste Bewertung in Punkten und als Note; Angabe des nach § 13 Absatz 2 Satz 1 Nummer 2 bestimmten Wahlpflichtqualifikationsschwerpunktes, Benennung dieses Prüfungsteils, Benennung der schriftlichen Situationsaufgabe nach § 17 und Bewertung in Punkten und als Note, Benennung der schriftlichen Situationsaufgabe nach § 21 und Bewertung in Punkten und als Note, Benennung der Projektarbeit nach § 25 und zusammengefasste Bewertung in Punkten und als Note; Angabe des nach § 13 Absatz 2 Satz 1 Nummer 2 bestimmten Wahlpflichtqualifikationsschwerpunktes,
+a) Benennung dieses Prüfungsteils und zusammengefasste Bewertung in Punkten und als Note sowie
+
+b) Benennung der vier Prüfungsbereiche und die jeweilige Bewertung in Punkten,
+
+2. zum Prüfungsteil „Handlungsspezifische Qualifikationen“
+
+a) Benennung dieses Prüfungsteils,
+
+b) Benennung der schriftlichen Situationsaufgabe nach § 17 und Bewertung in Punkten und als Note,
+
+c) Benennung der schriftlichen Situationsaufgabe nach § 21 und Bewertung in Punkten und als Note,
+
+d) Benennung der Projektarbeit nach § 25 und zusammengefasste Bewertung in Punkten und als Note; Angabe des nach § 13 Absatz 2 Satz 1 Nummer 2 bestimmten Wahlpflichtqualifikationsschwerpunktes,
 
 3. die errechnete Gesamtpunktzahl für die gesamte Prüfung,
 

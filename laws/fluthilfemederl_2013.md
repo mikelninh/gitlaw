@@ -53,10 +53,31 @@ Einsatzmedaille „Fluthilfe 2013“.
 
 4. Dienststelle/Einheit (gegebenenfalls Wohnanschrift)
 
+in Listenform bis spätestens 30. Juni 2015 zuzuleiten. Alle Vorgänge zur Verleihung des Ehrenzeichens sind vertraulich.
+
 (2) Die Verleihung wird nach Maßgabe der Listen gemäß Absatz 1 durch jeweiligen Erlass des Bundesministers des Innern oder des Bundesministers der Verteidigung vollzogen.
 
 (3) Die Namen der Ausgezeichneten werden den Vorschlagsberechtigten unter Beifügung der Ehrenzeichen und der Verleihungsurkunden mitgeteilt. Diese veranlassen die Aushändigung der Auszeichnung in würdiger Form.
 
 ### Schlussformel
 
+Der Bundesminister des Innern
+
+Der Bundesminister der Verteidigung
+
 ### (XXXX)
+
+(Fundstelle: BGBl. I 2013, 2235)
+
+| Im Namen der |  |
+| --- | --- |
+| Bundesrepublik Deutschland |  |
+| verleihe ich |  |
+| als Dank und in Anerkennung für besonders aufopferungsvolle Hilfe bei der Abwehr von Gefahren und der Beseitigung von Schäden anlässlich der Flutkatastrophe |  |
+| Ende Mai und im Juni 2013 |  |
+| die |  |
+| Einsatzmedaille „Fluthilfe 2013“ |  |
+| Berlin, den |  |
+| Bonn, den |  |
+| Bundesminister des Innern/der Verteidigung |  |
+| Prägesiegel (Kleines Dienstsiegel) | Faksimile (Unterschrift) |

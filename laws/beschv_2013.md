@@ -32,6 +32,8 @@
 
 2. sie erklären, nach der Einreise im Inland bei der nach den Regelungen des Bundes oder der Länder für die berufliche Anerkennung zuständigen Stelle das Verfahren zur Feststellung der Gleichwertigkeit ihrer ausländischen Berufsqualifikation und, soweit erforderlich, zur Erteilung der Berufsausübungserlaubnis durchzuführen.
 
+Satz 1 gilt in den Fällen von § 16d Absatz 4 Nummer 2 des Aufenthaltsgesetzes auch für weitere im Inland reglementierte Berufe.
+
 (2) Für die Erteilung einer Aufenthaltserlaubnis bei nicht reglementierten Berufen nach § 16d Absatz 4 Nummer 2 des Aufenthaltsgesetzes kann Ausländerinnen und Ausländern die Zustimmung zur Ausübung einer qualifizierten Beschäftigung in ihrem anzuerkennenden Beruf erteilt werden, wenn sie erklären, dass sie nach der Einreise im Inland bei der nach den Regelungen des Bundes oder der Länder für die berufliche Anerkennung zuständigen Stelle das Verfahren zur Feststellung der Gleichwertigkeit ihrer Berufsqualifikation durchführen werden.
 
 (3) Die Zustimmung nach den Absätzen 1 und 2 wird für ein Jahr erteilt. Eine erneute Zustimmung kann nur erteilt werden, wenn das Verfahren zur Feststellung der Gleichwertigkeit der ausländischen Berufsqualifikation oder, soweit erforderlich, zur Erteilung der Berufsausübungserlaubnis bei der nach den Regelungen des Bundes oder der Länder für die berufliche Anerkennung zuständigen Stelle betrieben wird. Das Verfahren umfasst die Teilnahme an Qualifizierungsmaßnahmen einschließlich sich daran anschließender Prüfungen, die für die Feststellung der Gleichwertigkeit oder die Erteilung der Berufsausübungserlaubnis erforderlich sind.
@@ -43,6 +45,8 @@
 1. in einem berufsfachlichen Zusammenhang mit der ausländischen Berufsqualifikation stehen und
 
 2. ein Anerkennungsverfahren für einen Beruf in derselben Berufsgruppe erfolgen soll, in der die Beschäftigung ausgeübt wird.
+
+§ 2 Absatz 1 Satz 1 Nummer 1 gilt entsprechend.
 
 (2) Die Zustimmung wird für höchstens ein Jahr erteilt. Sie kann nur dann erneut erteilt werden, wenn das Verfahren zur Feststellung der Gleichwertigkeit der Berufsqualifikation oder zur Erteilung der Berufsausübungserlaubnis bei der für die berufliche Anerkennung zuständigen Stelle betrieben wird. Das Verfahren umfasst die Teilnahme an Qualifizierungsmaßnahmen einschließlich sich daran anschließender Prüfungen, die für die Feststellung der Gleichwertigkeit oder die Erteilung der Berufsausübungserlaubnis erforderlich sind. § 9 findet keine Anwendung.
 
@@ -80,7 +84,15 @@ Keiner Zustimmung bedarf die Erteilung eines Aufenthaltstitels an
 
 2. einen Arbeitsplatz, bei dem die Höhe des Gehalts mindestens 45 Prozent der jährlichen Beitragsbemessungsgrenze in der allgemeinen Rentenversicherung beträgt, oder ein Angebot für einen solchen Arbeitsplatz und
 
-3. eine der folgenden Qualifikationen: a)eine ausländische Berufsqualifikation, die von dem Staat, in dem sie erworben wurde, staatlich anerkannt ist und deren Erlangung eine Ausbildungsdauer von mindestens zwei Jahren vorausgesetzt hat,b)einen ausländischen Hochschulabschluss, der von dem Staat, in dem er erworben wurde, staatlich anerkannt ist, oderc)einen im Ausland erworbenen Berufsabschluss, der durch eine Ausbildung erworben wurde, die nach Inhalt, Dauer und der Art ihrer Durchführung die Anforderungen des Berufsbildungsgesetzes an eine Berufsausbildung einhält und geeignet ist, die notwendige berufliche Handlungsfähigkeit für einen Ausbildungsberuf nach dem Berufsbildungsgesetz oder der Handwerksordnung zu vermitteln, und der von einer deutschen Auslandshandelskammer erteilt worden ist. eine ausländische Berufsqualifikation, die von dem Staat, in dem sie erworben wurde, staatlich anerkannt ist und deren Erlangung eine Ausbildungsdauer von mindestens zwei Jahren vorausgesetzt hat, einen ausländischen Hochschulabschluss, der von dem Staat, in dem er erworben wurde, staatlich anerkannt ist, oder einen im Ausland erworbenen Berufsabschluss, der durch eine Ausbildung erworben wurde, die nach Inhalt, Dauer und der Art ihrer Durchführung die Anforderungen des Berufsbildungsgesetzes an eine Berufsausbildung einhält und geeignet ist, die notwendige berufliche Handlungsfähigkeit für einen Ausbildungsberuf nach dem Berufsbildungsgesetz oder der Handwerksordnung zu vermitteln, und der von einer deutschen Auslandshandelskammer erteilt worden ist.
+3. eine der folgenden Qualifikationen:
+
+a) eine ausländische Berufsqualifikation, die von dem Staat, in dem sie erworben wurde, staatlich anerkannt ist und deren Erlangung eine Ausbildungsdauer von mindestens zwei Jahren vorausgesetzt hat,
+
+b) einen ausländischen Hochschulabschluss, der von dem Staat, in dem er erworben wurde, staatlich anerkannt ist, oder
+
+c) einen im Ausland erworbenen Berufsabschluss, der durch eine Ausbildung erworben wurde, die nach Inhalt, Dauer und der Art ihrer Durchführung die Anforderungen des Berufsbildungsgesetzes an eine Berufsausbildung einhält und geeignet ist, die notwendige berufliche Handlungsfähigkeit für einen Ausbildungsberuf nach dem Berufsbildungsgesetz oder der Handwerksordnung zu vermitteln, und der von einer deutschen Auslandshandelskammer erteilt worden ist.
+
+Ist der Arbeitgeber tarifgebunden und beschäftigt er die Ausländerin oder den Ausländer zu den bei ihm geltenden tariflichen Arbeitsbedingungen, findet die Gehaltsschwelle nach Satz 1 Nummer 2 Halbsatz 2 keine Anwendung. In Berufen auf dem Gebiet der Informations- und Kommunikationstechnologie findet Satz 1 Nummer 3 keine Anwendung. Der Ausländer ist verpflichtet, sich das Vorliegen der Voraussetzungen nach Satz 1 Nummer 3 Buchstabe a oder b von einer fachkundigen inländischen Stelle bestätigen zu lassen. Das Vorliegen der nach Satz 1 Nummer 3 Buchstabe c an die Ausbildung im Ausland gestellten Anforderungen ist gegenüber der abschlusserteilenden Stelle auf deren Antrag und Kosten zu bestätigen.
 
 (2) § 9 findet keine Anwendung. Das Bundesministerium des Innern und für Heimat gibt das Mindestgehalt nach Absatz 1 Satz 1 für jedes Kalenderjahr jeweils bis zum 31. Dezember des Vorjahres im Bundesanzeiger bekannt.
 
@@ -97,6 +109,8 @@ Keiner Zustimmung bedarf die Erteilung eines Aufenthaltstitels an
 1. die Feststellung der Gleichwertigkeit eines im Ausland erworbenen Berufsabschlusses im Sinne des § 18a des Aufenthaltsgesetzes oder
 
 2. in einem im Inland reglementierten Beruf die Befugnis zur Berufsausübung notwendig
+
+und ist hierfür eine vorherige befristete praktische Tätigkeit im Inland erforderlich, kann der Erteilung des Aufenthaltstitels für die Ausübung dieser befristeten Beschäftigung zugestimmt werden.
 
 ### § 9 — Beschäftigung bei Vorbeschäftigungszeiten oder längerem Voraufenthalt
 
@@ -158,6 +172,8 @@ Die Zustimmung zur Ausübung einer Beschäftigung als Hausangestellte oder Hausa
 
 2. die Hausangestellte oder den Hausangestellten auf der Grundlage der Wiener Übereinkommen über diplomatische Beziehungen oder über konsularische Beziehungen eingestellt haben,
 
+kann erteilt werden, wenn diese Personen vor ihrer Einreise die Hausangestellte oder den Hausangestellten seit mindestens einem Jahr in ihrem Haushalt zur Betreuung eines Kindes unter 16 Jahren oder eines pflegebedürftigen Haushaltsmitgliedes beschäftigt haben. Die Zustimmung wird für die Dauer des Aufenthaltes der Person, bei der die Hausangestellten beschäftigt sind, längstens für fünf Jahre erteilt.
+
 ### § 14 — Sonstige Beschäftigungen
 
 (1) Keiner Zustimmung bedarf die Erteilung eines Aufenthaltstitels an
@@ -196,7 +212,13 @@ Keiner Zustimmung bedarf die Erteilung eines Aufenthaltstitels für ein Praktiku
 
 1. eine Arbeitserlaubnis für die Dauer von bis zu 90 Tagen je Zeitraum von 180 Tagen mit Vorrangprüfung erteilen, wenn es sich um Staatsangehörige eines in Anhang II der Verordnung (EU) 2018/1806 des Europäischen Parlaments und des Rates vom 14. November 2018 zur Aufstellung der Liste der Drittländer, deren Staatsangehörige beim Überschreiten der Außengrenzen im Besitz eines Visums sein müssen, sowie der Liste der Drittländer, deren Staatsangehörige von dieser Visumpflicht befreit sind (ABl. L 303 vom 28.11.2018, S. 39), die durch die Verordnung (EU) 2019/592 (ABl. L 103 I vom 12.4.2019, S. 1) geändert worden ist, genannten Staates handelt, oder
 
-2. eine Zustimmung mit Vorrangprüfung erteilen, wenn a)die Aufenthaltsdauer mehr als 90 Tage je Zeitraum von 180 Tagen beträgt oderb)es sich um Staatsangehörige eines in Anhang I der Verordnung (EU) 2018/1806 genannten Staates handelt. die Aufenthaltsdauer mehr als 90 Tage je Zeitraum von 180 Tagen beträgt oder es sich um Staatsangehörige eines in Anhang I der Verordnung (EU) 2018/1806 genannten Staates handelt.
+2. eine Zustimmung mit Vorrangprüfung erteilen, wenn
+
+a) die Aufenthaltsdauer mehr als 90 Tage je Zeitraum von 180 Tagen beträgt oder
+
+b) es sich um Staatsangehörige eines in Anhang I der Verordnung (EU) 2018/1806 genannten Staates handelt.
+
+Die saisonabhängige Beschäftigung eines Ausländers oder einer Ausländerin darf sechs Monate innerhalb eines Zeitraums von zwölf Monaten nicht überschreiten. Die Dauer der saisonabhängigen Beschäftigung darf den Gültigkeitszeitraum des Reisedokuments nicht überschreiten. Im Fall des § 39 Nummer 11 der Aufenthaltsverordnung gilt die Zustimmung als erteilt, bis über sie entschieden ist. Ausländerinnen und Ausländern, die in den letzten fünf Jahren mindestens einmal als Saisonbeschäftigte im Bundesgebiet tätig waren, sind im Rahmen der durch die Bundesagentur für Arbeit festgelegten Zahl der Arbeitserlaubnisse und Zustimmungen bevorrechtigt zu berücksichtigen. Der Zeitraum für die Beschäftigung von Saisonbeschäftigten ist für einen Betrieb auf acht Monate innerhalb eines Zeitraums von zwölf Monaten begrenzt. Satz 5 gilt nicht für Betriebe des Obst-, Gemüse-, Wein-, Hopfen- und Tabakanbaus.
 
 (2) Die Erteilung einer Arbeitserlaubnis oder der Zustimmung setzt voraus, dass
 
@@ -204,7 +226,23 @@ Keiner Zustimmung bedarf die Erteilung eines Aufenthaltstitels für ein Praktiku
 
 2. der oder dem Saisonbeschäftigten eine angemessene Unterkunft zur Verfügung steht und
 
-3. ein konkretes Arbeitsplatzangebot oder ein gültiger Arbeitsvertrag vorliegt, in dem insbesondere festgelegt sind a)der Ort und die Art der Arbeit,b)die Dauer der Beschäftigung,c)die Vergütung,d)die Arbeitszeit pro Woche oder Monat,e)die Dauer des bezahlten Urlaubs,f)gegebenenfalls andere einschlägige Arbeitsbedingungen undg)falls möglich, der Zeitpunkt des Beginns der Beschäftigung. der Ort und die Art der Arbeit, die Dauer der Beschäftigung, die Vergütung, die Arbeitszeit pro Woche oder Monat, die Dauer des bezahlten Urlaubs, gegebenenfalls andere einschlägige Arbeitsbedingungen und falls möglich, der Zeitpunkt des Beginns der Beschäftigung.
+3. ein konkretes Arbeitsplatzangebot oder ein gültiger Arbeitsvertrag vorliegt, in dem insbesondere festgelegt sind
+
+a) der Ort und die Art der Arbeit,
+
+b) die Dauer der Beschäftigung,
+
+c) die Vergütung,
+
+d) die Arbeitszeit pro Woche oder Monat,
+
+e) die Dauer des bezahlten Urlaubs,
+
+f) gegebenenfalls andere einschlägige Arbeitsbedingungen und
+
+g) falls möglich, der Zeitpunkt des Beginns der Beschäftigung.
+
+Stellt der Arbeitgeber der oder dem Saisonbeschäftigten eine Unterkunft zur Verfügung, so muss der Mietzins angemessen sein und darf nicht automatisch vom Lohn einbehalten werden. In diesem Fall muss der oder die Saisonbeschäftigte einen Mietvertrag erhalten, in dem die Mietbedingungen festgelegt sind. Der Arbeitgeber hat der Bundesagentur für Arbeit jeden Wechsel der Unterkunft des oder der Saisonbeschäftigten unverzüglich anzuzeigen.
 
 (3) Die Arbeitserlaubnis oder die Zustimmung ist zu versagen oder zu entziehen, wenn
 
@@ -223,6 +261,8 @@ Keiner Zustimmung bedarf die Erteilung eines Aufenthaltstitels für ein Praktiku
 7. das Unternehmen des Arbeitgebers keine Geschäftstätigkeit ausübt oder
 
 8. die nach Absatz 2 vorgelegten Unterlagen in betrügerischer Weise erworben, gefälscht oder manipuliert wurden.
+
+Die Arbeitserlaubnis oder die Zustimmung ist zu versagen, wenn die durch die Bundesagentur für Arbeit festgelegte Zahl der Arbeitserlaubnisse und Zustimmungen für den maßgeblichen Zeitraum erreicht ist. § 39 Absatz 3 des Aufenthaltsgesetzes bleibt unberührt. Die Arbeitserlaubnis oder die Zustimmung kann versagt oder die Arbeitserlaubnis entzogen werden, wenn der Arbeitgeber seinen sozialversicherungsrechtlichen, steuerrechtlichen oder arbeitsrechtlichen Pflichten nicht nachgekommen ist. § 40 Absatz 1 und 2 Nummer 1 und 3 sowie § 41 des Aufenthaltsgesetzes mit Ausnahme der Tatbestände des § 40 Absatz 2 Nummer 2 und Absatz 3 des Aufenthaltsgesetzes gelten fort.
 
 (4) Die Arbeitserlaubnis ist vom Arbeitgeber bei der Bundesagentur für Arbeit zu beantragen. Die Ausländerin oder der Ausländer muss spätestens bei Aufnahme der Beschäftigung im Besitz der Arbeitserlaubnis sein.
 
@@ -244,7 +284,13 @@ Die Zustimmung zu einem Aufenthaltstitel zur Ausübung einer versicherungspflich
 
 1. eine Arbeitserlaubnis für die Dauer von bis zu 90 Tagen je Zeitraum von 180 Tagen erteilen, wenn es sich um Staatsangehörige eines in Anhang II der Verordnung (EU) 2018/1806 genannten Staates handelt, oder
 
-2. die Zustimmung zu einem Aufenthaltstitel erteilen, wenn a)die Aufenthaltsdauer mehr als 90 Tage je Zeitraum von 180 Tagen beträgt oderb)es sich um Staatsangehörige eines in Anhang I der Verordnung (EU) 2018/1806 genannten Staates handelt. die Aufenthaltsdauer mehr als 90 Tage je Zeitraum von 180 Tagen beträgt oder es sich um Staatsangehörige eines in Anhang I der Verordnung (EU) 2018/1806 genannten Staates handelt.
+2. die Zustimmung zu einem Aufenthaltstitel erteilen, wenn
+
+a) die Aufenthaltsdauer mehr als 90 Tage je Zeitraum von 180 Tagen beträgt oder
+
+b) es sich um Staatsangehörige eines in Anhang I der Verordnung (EU) 2018/1806 genannten Staates handelt.
+
+Die Zustimmung oder Arbeitserlaubnis setzt voraus, dass die Bundesagentur für Arbeit eine am Bedarf orientierte Zulassungszahl (Kontingent) festgelegt hat und das Kontingent noch nicht ausgeschöpft ist. Die Festlegung kann sich insbesondere auf bestimmte Wirtschaftszweige oder Berufsgruppen beziehen oder diese ausschließen. Die Bundesagentur für Arbeit kann die Festlegung entsprechend des arbeitsmarktlichen Bedarfs jederzeit ändern. Die Bundesagentur für Arbeit kann die Zustimmung oder die Arbeitserlaubnis versagen, wenn sie für einzelne Berufsgruppen oder Wirtschaftszweige festgestellt hat, dass sich aus der Besetzung offener Stellen mit ausländischen Bewerberinnen oder Bewerbern nachteilige Auswirkungen auf den Arbeitsmarkt, insbesondere hinsichtlich der Beschäftigungsstruktur, der Region oder eines Wirtschaftszweiges, ergeben.
 
 (2) Die Zustimmung oder die Arbeitserlaubnis setzt weiter voraus, dass der Arbeitgeber
 
@@ -274,6 +320,8 @@ Keiner Zustimmung bedarf die Erteilung eines Aufenthaltstitels an Personen, die
 
 3. für einen Arbeitgeber mit Sitz im Ausland einen inländischen Unternehmensteil gründen, überwachen oder steuern,
 
+und die sich im Rahmen ihrer Beschäftigung unter Beibehaltung ihres gewöhnlichen Aufenthaltes im Ausland insgesamt nicht länger als 90 Tage innerhalb eines Zeitraums von 180 Tagen im Inland aufhalten.
+
 ### § 17 — Betriebliche Weiterbildung
 
 Keiner Zustimmung bedarf die Erteilung eines Aufenthaltstitels an im Ausland beschäftigte Fachkräfte eines international tätigen Konzerns oder Unternehmens zum Zweck einer betrieblichen Weiterbildung im inländischen Konzern- oder Unternehmensteil für bis zu 90 Tage innerhalb eines Zeitraums von zwölf Monaten.
@@ -300,6 +348,8 @@ Keiner Zustimmung bedarf die Erteilung eines Aufenthaltstitels an Beschäftigte 
 
 5. im Rahmen von Exportlieferungs- und Lizenzverträgen einen Betriebslehrgang zu absolvieren.
 
+In den Fällen des Satzes 1 Nummer 1 und 3 setzt die Befreiung von der Zustimmung voraus, dass der Arbeitgeber der Bundesagentur für Arbeit die Beschäftigungen vor ihrer Aufnahme angezeigt hat.
+
 (2) Die Zustimmung kann für Personen erteilt werden, die von ihrem Arbeitgeber mit Sitz im Ausland länger als 90 Tage und bis zu einer Dauer von drei Jahren in das Inland entsandt werden, um
 
 1. gewerblichen Zwecken dienende Maschinen, Anlagen und Programme der elektronischen Datenverarbeitung, die bei dem Arbeitgeber bestellt worden sind, aufzustellen und zu montieren, zu warten oder zu reparieren oder um in die Bedienung dieser Maschinen, Anlagen und Programme einzuweisen,
@@ -312,7 +362,11 @@ Keiner Zustimmung bedarf die Erteilung eines Aufenthaltstitels an Beschäftigte 
 
 (1) Keiner Zustimmung bedarf die Erteilung eines Aufenthaltstitels an das Fahrpersonal, das
 
-1. im Güterkraftverkehr für einen Arbeitgeber mit Sitz a)im Hoheitsgebiet eines anderen Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum Beförderungen im grenzüberschreitenden Verkehr nach Artikel 2 Nummer 2 oder Kabotagebeförderungen nach Artikel 8 Absatz 2 der Verordnung (EG) Nr. 1072/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 über gemeinsame Regeln für den Zugang zum Markt des grenzüberschreitenden Güterverkehrs (ABl. L 300 vom 14.11.2009, S. 72) durchführt und für das dem Arbeitgeber eine Fahrerbescheinigung ausgestellt worden ist,b)außerhalb des Hoheitsgebietes eines Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum Beförderungen im grenzüberschreitenden Güterverkehr mit einem im Sitzstaat des Arbeitgebers zugelassenen Fahrzeug durchführt, für einen Aufenthalt von höchstens 90 Tagen innerhalb eines Zeitraums von zwölf Monaten, oder ein in Deutschland zugelassenes Fahrzeug in einen Staat außerhalb dieses Gebietes überführt, im Hoheitsgebiet eines anderen Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum Beförderungen im grenzüberschreitenden Verkehr nach Artikel 2 Nummer 2 oder Kabotagebeförderungen nach Artikel 8 Absatz 2 der Verordnung (EG) Nr. 1072/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 über gemeinsame Regeln für den Zugang zum Markt des grenzüberschreitenden Güterverkehrs (ABl. L 300 vom 14.11.2009, S. 72) durchführt und für das dem Arbeitgeber eine Fahrerbescheinigung ausgestellt worden ist, außerhalb des Hoheitsgebietes eines Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum Beförderungen im grenzüberschreitenden Güterverkehr mit einem im Sitzstaat des Arbeitgebers zugelassenen Fahrzeug durchführt, für einen Aufenthalt von höchstens 90 Tagen innerhalb eines Zeitraums von zwölf Monaten, oder ein in Deutschland zugelassenes Fahrzeug in einen Staat außerhalb dieses Gebietes überführt,
+1. im Güterkraftverkehr für einen Arbeitgeber mit Sitz
+
+a) im Hoheitsgebiet eines anderen Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum Beförderungen im grenzüberschreitenden Verkehr nach Artikel 2 Nummer 2 oder Kabotagebeförderungen nach Artikel 8 Absatz 2 der Verordnung (EG) Nr. 1072/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 über gemeinsame Regeln für den Zugang zum Markt des grenzüberschreitenden Güterverkehrs (ABl. L 300 vom 14.11.2009, S. 72) durchführt und für das dem Arbeitgeber eine Fahrerbescheinigung ausgestellt worden ist,
+
+b) außerhalb des Hoheitsgebietes eines Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum Beförderungen im grenzüberschreitenden Güterverkehr mit einem im Sitzstaat des Arbeitgebers zugelassenen Fahrzeug durchführt, für einen Aufenthalt von höchstens 90 Tagen innerhalb eines Zeitraums von zwölf Monaten, oder ein in Deutschland zugelassenes Fahrzeug in einen Staat außerhalb dieses Gebietes überführt,
 
 2. im grenzüberschreitenden Personenverkehr auf der Straße für einen Arbeitgeber mit Sitz im Ausland grenzüberschreitende Fahrten mit einem im Sitzstaat des Arbeitgebers zugelassenen Fahrzeug durchführt. Dies gilt im grenzüberschreitenden Linienverkehr mit Omnibussen auch dann, wenn das Fahrzeug im Inland zugelassen ist.
 
@@ -334,9 +388,21 @@ Keiner Zustimmung bedarf die Erteilung eines Aufenthaltstitels an
 
 3. Personen, die in Tagesdarbietungen bis zu 15 Tage im Jahr auftreten,
 
-4. Berufssportlerinnen und Berufssportler oder Berufstrainerinnen und Berufstrainer, deren Einsatz in deutschen Sportvereinen oder vergleichbaren am Wettkampfsport teilnehmenden sportlichen Einrichtungen vorgesehen ist, wenn sie a)das 16. Lebensjahr vollendet haben,b)der Verein oder die Einrichtung ein Bruttogehalt zahlt, das mindestens 50 Prozent der Beitragsbemessungsgrenze für die gesetzliche Rentenversicherung beträgt, undc)der für die Sportart zuständige deutsche Spitzenverband im Einvernehmen mit dem Deutschen Olympischen Sportbund die sportliche Qualifikation als Berufssportlerin oder Berufssportler oder die fachliche Eignung als Trainerin oder Trainer bestätigt, das 16. Lebensjahr vollendet haben, der Verein oder die Einrichtung ein Bruttogehalt zahlt, das mindestens 50 Prozent der Beitragsbemessungsgrenze für die gesetzliche Rentenversicherung beträgt, und der für die Sportart zuständige deutsche Spitzenverband im Einvernehmen mit dem Deutschen Olympischen Sportbund die sportliche Qualifikation als Berufssportlerin oder Berufssportler oder die fachliche Eignung als Trainerin oder Trainer bestätigt,
+4. Berufssportlerinnen und Berufssportler oder Berufstrainerinnen und Berufstrainer, deren Einsatz in deutschen Sportvereinen oder vergleichbaren am Wettkampfsport teilnehmenden sportlichen Einrichtungen vorgesehen ist, wenn sie
 
-5. Personen, die eSport in Form eines Wettkampfes zwischen Personen berufsmäßig ausüben und deren Einsatz in deutschen Vereinen oder vergleichbaren an Wettkämpfen teilnehmenden Einrichtungen des eSports vorgesehen ist, wenn sie a)das 16. Lebensjahr vollendet haben,b)der Verein oder die Einrichtung ein Bruttogehalt zahlt, das mindestens 50 Prozent der Beitragsbemessungsgrenze für die gesetzliche Rentenversicherung beträgt, undc)der für den eSport zuständige deutsche Spitzenverband die berufsmäßige Ausübung von eSport bestätigt und die ausgeübte Form des eSports von erheblicher nationaler oder internationaler Bedeutung ist, das 16. Lebensjahr vollendet haben, der Verein oder die Einrichtung ein Bruttogehalt zahlt, das mindestens 50 Prozent der Beitragsbemessungsgrenze für die gesetzliche Rentenversicherung beträgt, und der für den eSport zuständige deutsche Spitzenverband die berufsmäßige Ausübung von eSport bestätigt und die ausgeübte Form des eSports von erheblicher nationaler oder internationaler Bedeutung ist,
+a) das 16. Lebensjahr vollendet haben,
+
+b) der Verein oder die Einrichtung ein Bruttogehalt zahlt, das mindestens 50 Prozent der Beitragsbemessungsgrenze für die gesetzliche Rentenversicherung beträgt, und
+
+c) der für die Sportart zuständige deutsche Spitzenverband im Einvernehmen mit dem Deutschen Olympischen Sportbund die sportliche Qualifikation als Berufssportlerin oder Berufssportler oder die fachliche Eignung als Trainerin oder Trainer bestätigt,
+
+5. Personen, die eSport in Form eines Wettkampfes zwischen Personen berufsmäßig ausüben und deren Einsatz in deutschen Vereinen oder vergleichbaren an Wettkämpfen teilnehmenden Einrichtungen des eSports vorgesehen ist, wenn sie
+
+a) das 16. Lebensjahr vollendet haben,
+
+b) der Verein oder die Einrichtung ein Bruttogehalt zahlt, das mindestens 50 Prozent der Beitragsbemessungsgrenze für die gesetzliche Rentenversicherung beträgt, und
+
+c) der für den eSport zuständige deutsche Spitzenverband die berufsmäßige Ausübung von eSport bestätigt und die ausgeübte Form des eSports von erheblicher nationaler oder internationaler Bedeutung ist,
 
 6. Fotomodelle, Werbetypen, Mannequins oder Dressmen,
 
@@ -353,6 +419,8 @@ Die Zustimmung kann Ausländerinnen und Ausländern für eine inländische Besch
 1. sie über eine nach bundes- oder landesrechtlichen Vorschriften geregelte, staatlich anerkannte Ausbildung in einer Pflegehilfstätigkeit verfügen oder
 
 2. die nach den Regelungen der Länder zuständige Stelle die Gleichwertigkeit ihrer im Ausland erworbenen Berufsqualifikation zu einer Ausbildung nach Nummer 1 festgestellt hat.
+
+§ 9 findet keine Anwendung.
 
 ### § 23 — Internationale Sportveranstaltungen
 
@@ -391,6 +459,8 @@ Keiner Zustimmung bedarf die Erteilung eines Aufenthaltstitels an
 3. für die Zeit nach Erlangung der Fahrerlaubnis und der Qualifikationen ein konkretes Arbeitsplatzangebot für eine inländische Beschäftigung als Berufskraftfahrerin oder Berufskraftfahrer im Güterkraftverkehr oder Personenverkehr mit Kraftomnibussen bei demselben Arbeitgeber vorliegt und
 
 4. der Nachweis erbracht wird, dass sie die in ihrem Herkunftsland für die Beschäftigung als Berufskraftfahrerin oder Berufskraftfahrer einschlägige Fahrerlaubnis besitzen.
+
+Die Zustimmung wird für bis zu 15 Monate erteilt. Im begründeten Einzelfall kann die Zustimmung für bis zu weitere sechs Monate erteilt werden.
 
 (3) Für Personen, die eine Aufenthaltserlaubnis zum Zwecke einer Beschäftigung nach Absatz 1 oder 2 besitzen, findet § 9 keine Anwendung.
 
@@ -530,6 +600,8 @@ Die Erteilung der Erlaubnis zur Beschäftigung an Ausländerinnen und Ausländer
 
 5. der Arbeitgeber in der Vergangenheit Arbeitsverhältnisse mit einer Ausländerin oder mehreren Ausländerinnen oder einem Ausländer oder mehreren Ausländern hauptsächlich zu dem Zweck begründet hat, die Einreise und den Aufenthalt von Ausländerinnen oder Ausländern zu anderen Zwecken als der Beschäftigung zu erleichtern, für die eine Zustimmung oder Arbeitserlaubnis erteilt wurde. Satz 1 Nummer 5 gilt auch, wenn sich der Ausländer oder die Ausländerin zustimmungs- oder arbeitserlaubnisfrei aufhielt und eine andere Beschäftigung ausgeübt hat, als die, die der Befreiung zugrunde gelegen hat.
 
+Der Ausschluss gilt auch für Vermittlungen nach § 14 Absatz 2 oder für Einvernehmen nach § 15 Nummer 4 und 6.
+
 > § 36 Abs. 4: Eingef. durch Art. 2 Nr. 11 V v. 30.8.2023 I Nr. 233 mWv 1.3.2024; Kursivdruck: Müsste richtig "Schwarzarbeitsbekämpfungsgesetz" lauten
 
 ### § 37 — Härtefallregelung
@@ -549,6 +621,8 @@ Ordnungswidrig im Sinne des § 404 Absatz 2 Nummer 9 des Dritten Buches Sozialge
 ### Anlage — (zu § 32) (weggefallen)
 
 ### Anlage — (zu § 38)
+
+(Fundstelle: BGBl I 2023, Nr. 353)
 
 1. Afghanistan (Islamische Republik Afghanistan),
 

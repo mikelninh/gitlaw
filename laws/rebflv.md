@@ -3,6 +3,7 @@
 **Abkürzung:** RebflV
 **Ausfertigungsdatum:** 1998-01-30
 **Stand:** Zuletzt geändert durch Art. 1 V v. 1.3.2000 I 178
+**Hinweis:** Die V tritt gem. § 3 Satz 2 am 5.8.1998 außer Kraft, sofern nicht mit Zustimmung des Bundesrates etwas anderes verordnet wird. § 3 Satz 2 aufgeh. durch Art. 1 V v. 16.6.1998 I 1354; dadurch ist die Geltung der V über den 5.8.1998 hinaus verlängert.
 
 ---
 

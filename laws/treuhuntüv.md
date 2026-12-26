@@ -1,5 +1,4 @@
-# Verordnung zur Übertragung von unternehmensbezogenen Aufgaben und
-Unternehmensbeteiligungen der Treuhandanstalt
+# Verordnung zur Übertragung von unternehmensbezogenen Aufgaben und Unternehmensbeteiligungen der Treuhandanstalt
 
 **Abkürzung:** TreuhUntÜV
 **Ausfertigungsdatum:** 1994-12-20
@@ -47,10 +46,56 @@ Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 ### Anlage 1 — (zu § 2 Abs. 2)
 
+Fundstelle des Originaltextes: BGBl. I 1994, 3911
+
+| Firma | Sitz | Handelsregister-Nummer | Amtsgericht |
+| --- | --- | --- | --- |
+| Horst Plaschna Management GmbH & Co. Beteiligungs-sanierungs- und -Verkaufs KG | Berlin | HRA 24351 | Berlin-Charlottenburg |
+| Horst Plaschna Management GmbH | Berlin | HRB 42167 | Berlin-Charlottenburg |
+| H.W. Urban GmbH & Co. Management KG | Berlin | HRA 24592 | Berlin-Charlottenburg |
+| H.W. Urban GmbH | Berlin | HRB 43075 | Berlin-Charlottenburg |
+| EREL Verwaltungs GmbH & Co. Management KG | Berlin | HRA 25348 | Berlin-Charlottenburg |
+| EREL Verwaltungs GmbH | Berlin | HRB 46310 | Berlin-Charlottenburg |
+| EFBE Verwaltungs GmbH & Co. Management KG | Berlin | HRA 25405 | Berlin-Charlottenburg |
+| EFBE Verwaltungs GmbH | Berlin | HRB 46309 | Berlin-Charlottenburg |
+| Schröder & Partner GmbH & Co. Management KG | Berlin | HRA 25204 | Berlin-Charlottenburg |
+| Schröder & Partner GmbH | Berlin | HRB 46996 | Berlin-Charlottenburg |
+
 ### Anlage 2 — (zu § 2 Abs. 2)
+
+Fundstelle des Originaltextes: BGBl. I 1994, 3911
+
+| Firma | Sitz | Handelsregister-Nummer | Amtsgericht |
+| --- | --- | --- | --- |
+| MKM Mansfelder Kupfer und Messing GmbH | Hettstedt | HRB 7208 | Halle-Saalkreis |
+| Dampfkesselbau Hohenthurm GmbH | Hohenthurm | HRB 554 | Halle-Saalkreis |
 
 ### Anlage 3 — (zu § 2 Abs. 2)
 
+Fundstelle des Originaltextes: BGBl. I 1994, 3911
+
+| Firma | Sitz | Handelsregister-Nummer | Amtsgericht |
+| --- | --- | --- | --- |
+| SKET Schwermaschinenbau Magdeburg GmbH | Magdeburg | HRB 145 | Magdeburg |
+| EKO Stahl GmbH | Eisenhüttenstadt | HRB 3883 | Frankfurt/Oder |
+| Kali und Salz Gesellschaft mit beschränkter Haftung | Sondershausen | HRB 2999 | Mühlhausen |
+| Caprolactam Leuna GmbH | Leuna | HRB 7846 | Halle-Saalkreis |
+
 ### Anlage 4 — (zu § 2 Abs. 2)
 
+Fundstelle des Originaltextes: BGBl. I 1994, 3912
+
+| Firma | Sitz | Handelsregister-Nummer | Amtsgericht |
+| --- | --- | --- | --- |
+| GVV - Gesellschaft zur Verwahrung und Verwertung von stillgelegten Bergwerksbetrieben mbH | Erfurt | HRB 5405 | Erfurt |
+| Energiewerke Nord GmbH | Rubenow | HRB 90 | Stralsund |
+| Lausitzer und Mitteldeutsche Bergbau-Verwaltungsgesellschaft mbH | Berlin | HRB 52334 | Berlin-Charlottenburg |
+
 ### Anlage 5 — (zu § 2 Abs. 3)
+
+Fundstelle des Originaltextes: BGBl. I 1994, 3912
+
+| Firma | Sitz | Handelsregister-Nummer | Amtsgericht |
+| --- | --- | --- | --- |
+| Lausitzer Bergbau-Verwaltungsgesellschaft mbH | Brieske | HRB 3327 | Cottbus |
+| Mitteldeutsche Bergbau-Verwaltungsgesellschaft mbH | Bitterfeld | HRB 2467 | Dessau |

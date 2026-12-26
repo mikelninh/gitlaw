@@ -42,6 +42,8 @@ Auf Grund des § 20 Absatz 6 des Wertpapierhandelsgesetzes, der durch Artikel 2 
 
 2. der Delegierten Verordnung (EU) Nr. 148/2013 der Kommission vom 19. Dezember 2012 zur Ergänzung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates über OTC-Derivate, zentrale Gegenparteien und Transaktionsregister bezüglich technischer Regulierungsstandards für die Mindestangaben der Meldungen an Transaktionsregister (ABl. L 52 vom 23.2.2013, S. 1)
 
+sicherzustellen.
+
 (3) Der Prüfer hat zu prüfen, ob die prüfpflichtige nichtfinanzielle Gegenpartei Vorkehrungen getroffen hat oder über Systeme verfügt, die jeweils geeignet sind,
 
 1. die Einhaltung der Unterrichtungspflicht gegenüber der Europäischen Wertpapiermarktaufsichtsbehörde nach Artikel 10 Absatz 1 Unterabsatz 2 Buchstabe a der Verordnung (EU) Nr. 648/2012 sicherzustellen,

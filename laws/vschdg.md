@@ -2,7 +2,7 @@
 
 **Abkürzung:** VSchDG
 **Ausfertigungsdatum:** 2006-12-21
-**Stand:** Zuletzt geändert durch Art. 6 G vom 30.9.2025 I Nr. 233
+**Stand:** Zuletzt geändert durch Art. 5 G v. 12.5.2026 I Nr. 139
 
 ---
 
@@ -24,15 +24,49 @@
 
 Für die Durchführung der Verordnung (EU) 2017/2394 sind bei Verstößen innerhalb der Union, weitverbreiteten Verstößen und weitverbreiteten Verstößen mit Unions-Dimension zuständig
 
-1. das Bundesamt für Justiz im Falle eines Verdachtes eines Verstoßes gegena)die in den Nummern 1, 3, 4, 6, 7, 9, 11, 14 bis 16, 20 bis 23, 25, 26 und 28 des Anhangs der Verordnung (EU) 2017/2394 genannten Rechtsakte und die zu ihrer Umsetzung oder Durchführung erlassenen Rechtsvorschriften,b)sonstige Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union und die zu ihrer Umsetzung oder Durchführung erlassenen Rechtsvorschriften, soweit die Rechtsakte in den Anwendungsbereich der Verordnung (EU) 2017/2394 einbezogen worden sind und dem Bundesamt für Justiz die Zuständigkeit durch Rechtsverordnung nach § 12 Absatz 1 übertragen worden ist, die in den Nummern 1, 3, 4, 6, 7, 9, 11, 14 bis 16, 20 bis 23, 25, 26 und 28 des Anhangs der Verordnung (EU) 2017/2394 genannten Rechtsakte und die zu ihrer Umsetzung oder Durchführung erlassenen Rechtsvorschriften, sonstige Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union und die zu ihrer Umsetzung oder Durchführung erlassenen Rechtsvorschriften, soweit die Rechtsakte in den Anwendungsbereich der Verordnung (EU) 2017/2394 einbezogen worden sind und dem Bundesamt für Justiz die Zuständigkeit durch Rechtsverordnung nach § 12 Absatz 1 übertragen worden ist,
+1. das Bundesamt für Justiz im Falle eines Verdachtes eines Verstoßes gegen
 
-2. die Bundesanstalt für Finanzdienstleistungsaufsicht in Fällen der Nummer 1, soweit es sich um den Verdacht eines Verstoßesa)eines Unternehmens handelt, dasaa)eine Tätigkeit ausübt, die einer Erlaubnis nach § 8 Absatz 1, § 67 Absatz 1 oder § 236 Absatz 4 des Versicherungsaufsichtsgesetzes bedarf, und der Aufsicht der Bundesanstalt für Finanzdienstleistungsaufsicht untersteht oderbb)nach § 61 Absatz 1 des Versicherungsaufsichtsgesetzes im Inland eine Zweigniederlassung betreibt oder im Wege des grenzüberschreitenden Dienstleistungsverkehrs tätig wird,b)eines Unternehmens handelt, dasaa)Bankgeschäfte betreibt oder Finanzdienstleistungen erbringt, die einer Erlaubnis nach § 32 Absatz 1 Satz 1 oder Absatz 1a des Kreditwesengesetzes bedürfen,bb)nach § 53b Absatz 1 oder Absatz 7 des Kreditwesengesetzes im Inland eine Zweigniederlassung betreibt oder im Wege des grenzüberschreitenden Dienstleistungsverkehrs Bankgeschäfte betreibt oder Finanzdienstleistungen erbringt,cc)Wertpapierdienstleistungen oder Wertpapiernebendienstleistungen erbringt, die einer Erlaubnis nach § 15 Absatz 1, 3, 4 oder 6 des Wertpapierinstitutsgesetzes bedürfen, oderdd)nach § 73 Absatz 1 des Wertpapierinstitutsgesetzes im Inland eine Zweigniederlassung betreibt oder nach § 74 Absatz 1 des Wertpapierinstitutsgesetzes im Wege des grenzüberschreitenden Dienstleistungsverkehrs Wertpapierdienstleistungen oder Wertpapiernebendienstleistungen erbringt,und der Verdacht des Verstoßes sich auf die jeweilige Tätigkeit bezieht, eines Unternehmens handelt, dasaa)eine Tätigkeit ausübt, die einer Erlaubnis nach § 8 Absatz 1, § 67 Absatz 1 oder § 236 Absatz 4 des Versicherungsaufsichtsgesetzes bedarf, und der Aufsicht der Bundesanstalt für Finanzdienstleistungsaufsicht untersteht oderbb)nach § 61 Absatz 1 des Versicherungsaufsichtsgesetzes im Inland eine Zweigniederlassung betreibt oder im Wege des grenzüberschreitenden Dienstleistungsverkehrs tätig wird, eine Tätigkeit ausübt, die einer Erlaubnis nach § 8 Absatz 1, § 67 Absatz 1 oder § 236 Absatz 4 des Versicherungsaufsichtsgesetzes bedarf, und der Aufsicht der Bundesanstalt für Finanzdienstleistungsaufsicht untersteht oder nach § 61 Absatz 1 des Versicherungsaufsichtsgesetzes im Inland eine Zweigniederlassung betreibt oder im Wege des grenzüberschreitenden Dienstleistungsverkehrs tätig wird, eines Unternehmens handelt, dasaa)Bankgeschäfte betreibt oder Finanzdienstleistungen erbringt, die einer Erlaubnis nach § 32 Absatz 1 Satz 1 oder Absatz 1a des Kreditwesengesetzes bedürfen,bb)nach § 53b Absatz 1 oder Absatz 7 des Kreditwesengesetzes im Inland eine Zweigniederlassung betreibt oder im Wege des grenzüberschreitenden Dienstleistungsverkehrs Bankgeschäfte betreibt oder Finanzdienstleistungen erbringt,cc)Wertpapierdienstleistungen oder Wertpapiernebendienstleistungen erbringt, die einer Erlaubnis nach § 15 Absatz 1, 3, 4 oder 6 des Wertpapierinstitutsgesetzes bedürfen, oderdd)nach § 73 Absatz 1 des Wertpapierinstitutsgesetzes im Inland eine Zweigniederlassung betreibt oder nach § 74 Absatz 1 des Wertpapierinstitutsgesetzes im Wege des grenzüberschreitenden Dienstleistungsverkehrs Wertpapierdienstleistungen oder Wertpapiernebendienstleistungen erbringt, Bankgeschäfte betreibt oder Finanzdienstleistungen erbringt, die einer Erlaubnis nach § 32 Absatz 1 Satz 1 oder Absatz 1a des Kreditwesengesetzes bedürfen, nach § 53b Absatz 1 oder Absatz 7 des Kreditwesengesetzes im Inland eine Zweigniederlassung betreibt oder im Wege des grenzüberschreitenden Dienstleistungsverkehrs Bankgeschäfte betreibt oder Finanzdienstleistungen erbringt, Wertpapierdienstleistungen oder Wertpapiernebendienstleistungen erbringt, die einer Erlaubnis nach § 15 Absatz 1, 3, 4 oder 6 des Wertpapierinstitutsgesetzes bedürfen, oder nach § 73 Absatz 1 des Wertpapierinstitutsgesetzes im Inland eine Zweigniederlassung betreibt oder nach § 74 Absatz 1 des Wertpapierinstitutsgesetzes im Wege des grenzüberschreitenden Dienstleistungsverkehrs Wertpapierdienstleistungen oder Wertpapiernebendienstleistungen erbringt,
+a) die in den Nummern 1, 3, 4, 6, 7, 9, 11, 14 bis 16, 20 bis 23, 25, 26 und 28 des Anhangs der Verordnung (EU) 2017/2394 genannten Rechtsakte und die zu ihrer Umsetzung oder Durchführung erlassenen Rechtsvorschriften,
+
+b) sonstige Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union und die zu ihrer Umsetzung oder Durchführung erlassenen Rechtsvorschriften, soweit die Rechtsakte in den Anwendungsbereich der Verordnung (EU) 2017/2394 einbezogen worden sind und dem Bundesamt für Justiz die Zuständigkeit durch Rechtsverordnung nach § 12 Absatz 1 übertragen worden ist,
+
+2. die Bundesanstalt für Finanzdienstleistungsaufsicht in Fällen der Nummer 1, soweit es sich um den Verdacht eines Verstoßes
+
+a) eines Unternehmens handelt, das
+
+aa) eine Tätigkeit ausübt, die einer Erlaubnis nach § 8 Absatz 1, § 67 Absatz 1 oder § 236 Absatz 4 des Versicherungsaufsichtsgesetzes bedarf, und der Aufsicht der Bundesanstalt für Finanzdienstleistungsaufsicht untersteht oder
+
+bb) nach § 61 Absatz 1 des Versicherungsaufsichtsgesetzes im Inland eine Zweigniederlassung betreibt oder im Wege des grenzüberschreitenden Dienstleistungsverkehrs tätig wird,
+
+b) eines Unternehmens handelt, das
+
+aa) Bankgeschäfte betreibt oder Finanzdienstleistungen erbringt, die einer Erlaubnis nach § 32 Absatz 1 Satz 1 oder Absatz 1a des Kreditwesengesetzes bedürfen,
+
+bb) nach § 53b Absatz 1 oder Absatz 7 des Kreditwesengesetzes im Inland eine Zweigniederlassung betreibt oder im Wege des grenzüberschreitenden Dienstleistungsverkehrs Bankgeschäfte betreibt oder Finanzdienstleistungen erbringt,
+
+cc) Wertpapierdienstleistungen oder Wertpapiernebendienstleistungen erbringt, die einer Erlaubnis nach § 15 Absatz 1, 3, 4 oder 6 des Wertpapierinstitutsgesetzes bedürfen, oder
+
+dd) nach § 73 Absatz 1 des Wertpapierinstitutsgesetzes im Inland eine Zweigniederlassung betreibt oder nach § 74 Absatz 1 des Wertpapierinstitutsgesetzes im Wege des grenzüberschreitenden Dienstleistungsverkehrs Wertpapierdienstleistungen oder Wertpapiernebendienstleistungen erbringt,
+
+c) eines Unternehmens handelt, das
+
+aa) als Kreditgeber im Sinne des § 1 Absatz 1 des Absatzfinanzierungsaufsichtsgesetzes tätig wird oder
+
+bb) Institut im Sinne des § 1 Absatz 2 des Absatzfinanzierungsaufsichtsgesetzes ist und nach § 2 Absatz 2 des Absatzfinanzierungsaufsichtsgesetzes tätig wird,
+
+und der Verdacht des Verstoßes sich auf die jeweilige Tätigkeit bezieht,
 
 2a. die Bundesanstalt für Finanzdienstleistungsaufsicht im Falle eines Verdachtes eines Verstoßes gegen die zur Umsetzung der in Nummer 24 des Anhangs der Verordnung (EU) 2017/2394 erlassenen Rechtsvorschriften,
 
 3. das Luftfahrt-Bundesamt im Falle eines Verdachtes eines Verstoßes gegen die in den Nummern 8 und 10 des Anhangs der Verordnung (EU) 2017/2394 genannten Rechtsakte und die zu ihrer Durchführung erlassenen Rechtsvorschriften,
 
-4. die nach Landesrecht zuständige Behörde in den Fällen der Nummer 1, soweit es sich um den Verdacht eines Verstoßes eines Unternehmens handelt, dasa)eine Tätigkeit ausübt, die einer Erlaubnis nach § 8 Absatz 1, § 67 Absatz 1 oder § 236 Absatz 4 des Versicherungsaufsichtsgesetzes bedarf, undb)der Aufsicht der zuständigen Landesbehörde untersteht,und der Verdacht des Verstoßes sich auf die Tätigkeit bezieht, eine Tätigkeit ausübt, die einer Erlaubnis nach § 8 Absatz 1, § 67 Absatz 1 oder § 236 Absatz 4 des Versicherungsaufsichtsgesetzes bedarf, und der Aufsicht der zuständigen Landesbehörde untersteht,
+4. die nach Landesrecht zuständige Behörde in den Fällen der Nummer 1, soweit es sich um den Verdacht eines Verstoßes eines Unternehmens handelt, das
+
+a) eine Tätigkeit ausübt, die einer Erlaubnis nach § 8 Absatz 1, § 67 Absatz 1 oder § 236 Absatz 4 des Versicherungsaufsichtsgesetzes bedarf, und
+
+b) der Aufsicht der zuständigen Landesbehörde untersteht,
+
+und der Verdacht des Verstoßes sich auf die Tätigkeit bezieht,
 
 5. das Eisenbahn-Bundesamt im Fall eines Verdachts eines Verstoßes gegen die in den Nummern 13, 18 und 19 des Anhangs der Verordnung (EU) 2017/2394 genannten Rechtsakte und die zu ihrer Durchführung erlassenen Rechtsvorschriften,
 
@@ -52,8 +86,7 @@ Für die Durchführung der Verordnung (EU) 2017/2394 sind bei Verstößen innerh
 
 (5) Die zentrale Verbindungsstelle ist befugt, Ermächtigungen nach Artikel 27 Absatz 1 der Verordnung (EU) 2017/2394 vorzunehmen.
 
-## Abschnitt 2: Durchsetzung der Gesetze zum Schutz der
-Verbraucherinteressen
+## Abschnitt 2: Durchsetzung der Gesetze zum Schutz der Verbraucherinteressen
 
 ### § 4 — (weggefallen)
 
@@ -68,6 +101,8 @@ Verbraucherinteressen
 1. Durchsuchungen von Geschäftsräumen und Personen und die Sicherstellung von Informationen, Datenträgern und Dokumenten gegen den Willen des Gewahrsaminhabers nach Artikel 9 Absatz 3 Buchstabe c der Verordnung (EU) 2017/2394 zur Verfolgung von Verstößen nach der Verordnung (EU) 2017/2394, außer bei Gefahr im Verzug,
 
 2. Durchsuchungen von Räumen, die als Wohnung dienen.
+
+Zuständig ist das Amtsgericht, in dessen Bezirk sich die zuständige Behörde befindet. Gegen die richterliche Entscheidung ist die Beschwerde zulässig; die §§ 306 bis 310 und 311a der Strafprozessordnung gelten entsprechend. Über die Durchsuchung ist eine Niederschrift zu fertigen. Sie muss Angaben zur verantwortlichen Dienststelle, zu Grund, Zeit und Ort der Durchsuchung und zu ihrem Ergebnis und, falls keine richterliche Anordnung ergangen ist, auch zu den Tatsachen, welche die Annahme einer Gefahr im Verzug begründet haben, enthalten. § 98 Absatz 2 der Strafprozessordnung gilt entsprechend.
 
 (3) Bei Inanspruchnahme Dritter gilt § 23 Absatz 1 und 2 des Justizvergütungs- und ‑entschädigungsgesetzes entsprechend.
 
@@ -132,6 +167,8 @@ Die zuständige Behörde kann ihre Anordnungen nach den für die Vollstreckung v
 1. Artikel 9 Absatz 4 Buchstabe a, soweit es sich um die Anordnung einer Beseitigung oder Unterlassung handelt, Artikel 9 Absatz 4 Buchstabe e oder Artikel 9 Absatz 7 der Verordnung (EU) 2017/2394 oder
 
 2. § 10 oder § 11, soweit eine Entscheidung nach diesen Vorschriften in einem sachlichen Zusammenhang mit einer Entscheidung nach Nummer 1 steht,
+
+der zuständigen Behörde ist die Beschwerde zulässig. Im Übrigen bleiben die Vorschriften über Rechtsbehelfe bei Verwaltungsmaßnahmen unberührt.
 
 (2) Die zuständige Behörde hat einer Entscheidung im Sinne des Absatzes 1 Satz 1 eine Rechtsbehelfsbelehrung nach § 37 Absatz 6 des Verwaltungsverfahrensgesetzes beizufügen. § 58 der Verwaltungsgerichtsordnung gilt entsprechend.
 
@@ -235,6 +272,8 @@ Im Verfahren vor dem Beschwerdegericht gelten ergänzend, soweit nichts anderes 
 
 2. die Vorschriften der Zivilprozessordnung, insbesondere über Ausschließung und Ablehnung eines Richters, über Prozessbevollmächtigte und Beistände, über die Zustellung von Amts wegen, über Ladungen, Termine und Fristen, über die Anordnung des persönlichen Erscheinens der Parteien, über die Verbindung mehrerer Prozesse, über die Erledigung des Zeugen- und Sachverständigenbeweises sowie über die sonstigen Arten des Beweisverfahrens, über die Wiedereinsetzung in den vorigen Stand gegen die Versäumung einer Frist, entsprechend.
 
+Die Vorschriften des Siebzehnten Titels des Gerichtsverfassungsgesetzes sind entsprechend anzuwenden.
+
 ### § 23 — Einstweilige Anordnung
 
 (1) Auf Antrag kann das Beschwerdegericht, auch schon vor Beschwerdeerhebung, eine einstweilige Anordnung in Bezug auf den Streitgegenstand treffen, wenn die Gefahr besteht, dass durch eine Veränderung des bestehenden Zustands die Verwirklichung eines Rechts des Antragstellers vereitelt oder wesentlich erschwert werden könnte. Einstweilige Anordnungen sind auch zur Regelung eines vorläufigen Zustands in Bezug auf ein streitiges Rechtsverhältnis zulässig, wenn diese Regelung, vor allem bei dauernden Rechtsverhältnissen, um wesentliche Nachteile abzuwenden oder drohende Gewalt zu verhindern oder aus anderen Gründen nötig erscheint.
@@ -306,6 +345,8 @@ Im Beschwerdeverfahren und im Rechtsbeschwerdeverfahren kann das Gericht anordne
 1. ein Rechtsmittel oder ein anderer Rechtsbehelf gegen die Entscheidung nicht gegeben ist und
 
 2. das Gericht den Anspruch dieses Beteiligten auf rechtliches Gehör in entscheidungserheblicher Weise verletzt hat.
+
+Gegen eine der Endentscheidung vorausgehende Entscheidung findet die Rüge nicht statt.
 
 (2) Die Rüge ist innerhalb von zwei Wochen nach Kenntnis von der Verletzung des rechtlichen Gehörs zu erheben; der Zeitpunkt der Kenntniserlangung ist glaubhaft zu machen. Nach Ablauf eines Jahres seit Bekanntgabe der angegriffenen Entscheidung kann die Rüge nicht mehr erhoben werden. Formlos mitgeteilte Entscheidungen gelten mit dem vierten Tage nach Aufgabe zur Post als bekannt gegeben. Die Rüge ist schriftlich oder zur Niederschrift des Urkundsbeamten der Geschäftsstelle bei dem Gericht zu erheben, dessen Entscheidung angegriffen wird. Die Rüge muss die angegriffene Entscheidung bezeichnen und das Vorliegen der in Absatz 1 Satz 1 Nr. 2 genannten Voraussetzungen darlegen.
 

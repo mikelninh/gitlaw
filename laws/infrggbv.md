@@ -18,6 +18,14 @@ Auf Grund des § 6 des Infrastrukturgesellschaftserrichtungsgesetzes vom 14. Aug
 
 2. mit Aufgaben der Finanzierung und vermögensmäßigen Verwaltung der Bundesautobahnen und Bundesstraßen in Bundesverwaltung sowie mit Aufgaben des Finanzmanagements für die Bundesfernstraßen.
 
+Die Gesellschaft wird mit straßenverkehrsrechtlichen Befugnissen beliehen, soweit
+
+1. für diese straßenverkehrsrechtlichen Aufgaben eine besondere sachliche Zuständigkeit des Fernstraßen-Bundesamtes gemäß § 44a Absatz 1 und 2, § 45 Absatz 11 und § 46 Absatz 2a der Straßenverkehrs-Ordnung besteht und
+
+2. das Fernstraßen-Bundesamt diese Aufgaben der Gesellschaft gemäß § 4 Absatz 2 des Fernstraßen-Bundesamt-Errichtungsgesetzes und § 44a Absatz 3 Satz 1 der Straßenverkehrs-Ordnung überträgt.
+
+Davon ausgenommen sind die Befugnisse, die das Fernstraßen-Bundesamt nach § 2 des Fernstraßen-Bundesamt-Errichtungsgesetzes ausübt.
+
 (2) Die in Absatz 1 Satz 1 Nummer 1 genannten Aufgaben umfassen auf Bundesautobahnen und Bundesstraßen in Bundesverwaltung insbesondere
 
 1. das Aufstellen von Verkehrszeichen bei nicht verkehrssicherem Zustand der Straße (§ 3 Absatz 2 des Bundesfernstraßengesetzes),
@@ -60,6 +68,8 @@ Auf Grund des § 6 des Infrastrukturgesellschaftserrichtungsgesetzes vom 14. Aug
 
 20. die Wahrnehmung der Rechte und Pflichten des Trägers der Straßenbaulast nach den §§ 17, 17a, 17b, 17d, 17e, 18f, 19 und 19a des Bundesfernstraßengesetzes.
 
+Die Aufgabenwahrnehmung nach Satz 1 umfasst auch den Abschluss von Verwaltungsvereinbarungen und die Durchführung von Maßnahmen der Verwaltungsvollstreckung und der Kostenfestsetzung sowie -beitreibung.
+
 (3) Die in Absatz 1 Satz 1 Nummer 2 genannten Aufgaben umfassen auf Bundesfernstraßen
 
 1. die Mittelbewirtschaftung der vom Bund nach § 7 des Infrastrukturgesellschaftserrichtungsgesetzes zur Verfügung gestellten Mittel, einschließlich der Durchführung des kassenmäßigen Zahlungsverkehrs im Bereich der Bundesfernstraßen,
@@ -73,6 +83,8 @@ Auf Grund des § 6 des Infrastrukturgesellschaftserrichtungsgesetzes vom 14. Aug
 5. die Buchung und Überwachung aller eingegangenen und einzugehenden Verpflichtungsermächtigungen nach Maßgabe der Verpflichtungsermächtigungen, die von den Ländern im Finanzmanagementsystem der Gesellschaft erfasst sind,
 
 6. die Verteilung des Gebührenaufkommens nach dem Bundesfernstraßenmautgesetz an andere Baulastträger als den Bund.
+
+Näheres zu Satz 1 wird in einer Verwaltungsvorschrift bestimmt, die vom Bundesministerium für Verkehr und digitale Infrastruktur im Rahmen des § 5 Absatz 4 des Infrastrukturgesellschaftserrichtungsgesetzes im Einvernehmen mit dem Bundesministerium der Finanzen erlassen wird.
 
 ### § 2 — Aufsicht, Aufgabenwahrnehmung und Berichtspflichten
 

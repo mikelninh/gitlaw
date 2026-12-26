@@ -2,11 +2,624 @@
 
 **Abkürzung:** SGB 3
 **Ausfertigungsdatum:** 1997-03-24
-**Stand:** Zuletzt geändert durch Art. 6 G v. 22.12.2025 I Nr. 371
+**Stand:** Zuletzt geändert durch Art. 1a G v. 24.7.2026 I Nr. 228
 
 ---
 
 ### Inhaltsübersicht
+
+| Erstes Kapitel |  |
+| --- | --- |
+| Allgemeine Vorschriften |  |
+| Erster Abschnitt |  |
+| Grundsätze |  |
+| § 1 | Ziele der Arbeitsförderung |
+| § 2 | Zusammenwirken mit den Agenturen für Arbeit |
+| § 3 | Leistungen der Arbeitsförderung |
+| § 4 | Vorrang der Vermittlung |
+| § 5 | Vorrang der aktiven Arbeitsförderung |
+| § 6 | (weggefallen) |
+| § 7 | Auswahl von Leistungen der aktiven Arbeitsförderung |
+| § 8 | Vereinbarkeit von Familie und Beruf |
+| § 8a | (weggefallen) |
+| § 8b | (weggefallen) |
+| § 9 | Ortsnahe Leistungserbringung |
+| § 9a | Zusammenarbeit mit den für die Wahrnehmung der Aufgaben der Grundsicherung für Arbeitsuchende zuständigen gemeinsamen Einrichtungen und zugelassenen kommunalen Trägern |
+| § 9b | Zusammenarbeit mit den für die Förderung junger Menschen zuständigen Beteiligten |
+| § 10 | Jugendberufsagentur |
+| § 11 | (weggefallen) |
+| Zweiter Abschnitt |  |
+| Berechtigte |  |
+| § 12 | Geltung der Begriffsbestimmungen |
+| § 13 | Heimarbeiterinnen und Heimarbeiter |
+| § 14 | Auszubildende |
+| § 15 | Ausbildung- und Arbeitsuchende |
+| § 16 | Arbeitslose |
+| § 17 | Drohende Arbeitslosigkeit |
+| § 18 | Langzeitarbeitslose |
+| § 19 | Menschen mit Behinderungen |
+| § 20 | Berufsrückkehrende |
+| § 21 | Träger |
+| Dritter Abschnitt |  |
+| Verhältnis der Leistungen aktiver Arbeitsförderung zu anderen Leistungen |  |
+| § 22 | Verhältnis zu anderen Leistungen |
+| § 23 | Vorleistungspflicht der Arbeitsförderung |
+| Zweites Kapitel |  |
+| Versicherungspflicht |  |
+| Erster Abschnitt |  |
+| Beschäftigte, Sonstige Versicherungspflichtige |  |
+| § 24 | Versicherungspflichtverhältnis |
+| § 25 | Beschäftigte |
+| § 26 | Sonstige Versicherungspflichtige |
+| § 27 | Versicherungsfreie Beschäftigte |
+| § 28 | Sonstige versicherungsfreie Personen |
+| Zweiter Abschnitt |  |
+| Versicherungspflichtverhältnis auf Antrag |  |
+| § 28a | Versicherungspflichtverhältnis auf Antrag |
+| Drittes Kapitel |  |
+| Aktive Arbeitsförderung |  |
+| Erster Abschnitt |  |
+| Beratung und Vermittlung |  |
+| Erster Unterabschnitt |  |
+| Beratung |  |
+| § 29 | Beratungsangebot |
+| § 30 | Berufsberatung |
+| § 31 | Grundsätze der Berufsberatung |
+| § 31a | Informationen an junge Menschen ohne Anschlussperspektive; erforderliche Datenerhebung und Datenübermittlung |
+| § 32 | Eignungsfeststellung |
+| § 33 | Berufsorientierung |
+| § 34 | Arbeitsmarktberatung |
+| Zweiter Unterabschnitt |  |
+| Vermittlung |  |
+| § 35 | Vermittlungsangebot |
+| § 36 | Grundsätze der Vermittlung |
+| § 37 | Potenzialanalyse und Eingliederungsvereinbarung |
+| § 38 | Rechte und Pflichten der Ausbildung- und Arbeitsuchenden |
+| § 39 | Rechte und Pflichten der Arbeitgeber |
+| § 39a | Frühzeitige Förderung von Ausländerinnen und Ausländern mit Aufenthaltsgestattung |
+| Dritter Unterabschnitt |  |
+| Gemeinsame Vorschriften |  |
+| § 40 | Allgemeine Unterrichtung |
+| § 41 | Einschränkung des Fragerechts |
+| § 42 | Grundsatz der Unentgeltlichkeit |
+| § 43 | Anordnungsermächtigung |
+| Zweiter Abschnitt |  |
+| Aktivierung |  |
+| und berufliche Eingliederung |  |
+| § 44 | Förderung aus dem Vermittlungsbudget |
+| § 45 | Maßnahmen zur Aktivierung und beruflichen Eingliederung |
+| § 46 | Probebeschäftigung und Arbeitshilfe für Menschen mit Behinderungen |
+| § 47 | Verordnungsermächtigung |
+| Dritter Abschnitt |  |
+| Berufswahl und Berufsausbildung |  |
+| Erster Unterabschnitt |  |
+| Übergang von der |  |
+| Schule in die Berufsausbildung |  |
+| § 48 | Berufsorientierungsmaßnahmen |
+| § 48a | Berufsorientierungspraktikum |
+| § 49 | Berufseinstiegsbegleitung |
+| § 50 | Anordnungsermächtigung |
+| Zweiter Unterabschnitt |  |
+| Berufsvorbereitung |  |
+| § 51 | Berufsvorbereitende Bildungsmaßnahmen |
+| § 52 | Förderungsberechtigte junge Menschen |
+| § 53 | Vorbereitung auf einen Hauptschulabschluss im Rahmen einer berufsvorbereitenden Bildungsmaßnahme |
+| § 54 | Maßnahmekosten |
+| § 54a | Einstiegsqualifizierung |
+| § 55 | Anordnungsermächtigung |
+| Dritter Unterabschnitt |  |
+| Berufsausbildungsbeihilfe |  |
+| § 56 | Berufsausbildungsbeihilfe |
+| § 57 | Förderungsfähige Berufsausbildung |
+| § 58 | Förderung im Ausland |
+| § 59 | (weggefallen) |
+| § 60 | Förderungsberechtigter Personenkreis bei Berufsausbildung |
+| § 61 | Bedarf für den Lebensunterhalt bei Berufsausbildung |
+| § 62 | Bedarf für den Lebensunterhalt bei berufsvorbereitenden Bildungsmaßnahmen |
+| § 63 | Fahrkosten |
+| § 64 | Sonstige Aufwendungen |
+| § 65 | Besonderheiten beim Besuch des Berufsschulunterrichts in Blockform |
+| § 66 | Anpassung der Bedarfssätze |
+| § 67 | Einkommensanrechnung |
+| § 68 | Vorausleistung von Berufsausbildungsbeihilfe |
+| § 69 | Dauer der Förderung |
+| § 70 | Berufsausbildungsbeihilfe für Arbeitslose |
+| § 71 | Auszahlung |
+| § 72 | Anordnungsermächtigung |
+| Vierter Unterabschnitt |  |
+| Berufsausbildung |  |
+| § 73 | Zuschüsse zur Ausbildungsvergütung für Menschen mit Behinderungen und schwerbehinderte Menschen |
+| § 73a | Mobilitätszuschuss |
+| § 74 | Assistierte Ausbildung |
+| § 75 | Begleitende Phase der Assistierten Ausbildung |
+| § 75a | Vorphase der Assistierten Ausbildung |
+| § 76 | Außerbetriebliche Berufsausbildung |
+| § 77 | (weggefallen) |
+| § 78 | (weggefallen) |
+| § 79 | (weggefallen) |
+| § 80 | Anordnungsermächtigung |
+| Fünfter Unterabschnitt |  |
+| Jugendwohnheime |  |
+| § 80a | Förderung von Jugendwohnheimen |
+| § 80b | Anordnungsermächtigung |
+| Vierter Abschnitt |  |
+| Berufliche Weiterbildung |  |
+| § 81 | Grundsatz |
+| § 82 | Förderung beschäftigter Arbeitnehmerinnen und Arbeitnehmer |
+| § 82a | Qualifizierungsgeld |
+| § 82b | Höhe und Bemessung des Qualifizierungsgeldes |
+| § 82c | Anrechnung von Nebeneinkommen und sonstigen Zahlungen des Arbeitgebers |
+| § 83 | Weiterbildungskosten |
+| § 84 | Lehrgangskosten |
+| § 85 | Fahrkosten |
+| § 86 | Kosten für auswärtige Unterbringung und für Verpflegung |
+| § 87 | Kinderbetreuungskosten |
+| § 87a | Weiterbildungsprämie und Weiterbildungsgeld |
+| Fünfter Abschnitt |  |
+| Aufnahme einer Erwerbstätigkeit |  |
+| Erster Unterabschnitt |  |
+| Sozialversicherungspflichtige Beschäftigung |  |
+| § 88 | Eingliederungszuschuss |
+| § 89 | Höhe und Dauer der Förderung |
+| § 90 | Eingliederungszuschuss für Menschen mit Behinderungen und schwerbehinderte Menschen |
+| § 91 | Zu berücksichtigendes Arbeitsentgelt und Auszahlung des Zuschusses |
+| § 92 | Förderungsausschluss und Rückzahlung |
+| Zweiter Unterabschnitt |  |
+| Selbständige Tätigkeit |  |
+| § 93 | Gründungszuschuss |
+| § 94 | Dauer und Höhe der Förderung |
+| Sechster Abschnitt |  |
+| Verbleib in Beschäftigung |  |
+| Erster Unterabschnitt |  |
+| Kurzarbeitergeld |  |
+| Erster Titel |  |
+| Regelvoraussetzungen |  |
+| § 95 | Anspruch |
+| § 96 | Erheblicher Arbeitsausfall |
+| § 97 | Betriebliche Voraussetzungen |
+| § 98 | Persönliche Voraussetzungen |
+| § 99 | Anzeige des Arbeitsausfalls |
+| § 100 | Kurzarbeitergeld bei Arbeitskämpfen |
+| Zweiter Titel |  |
+| Sonderformen |  |
+| des Kurzarbeitergeldes |  |
+| § 101 | Saison-Kurzarbeitergeld |
+| § 102 | Ergänzende Leistungen |
+| § 103 | Kurzarbeitergeld für Heimarbeiterinnen und Heimarbeiter |
+| Dritter Titel |  |
+| Leistungsumfang |  |
+| § 104 | Dauer |
+| § 105 | Höhe |
+| § 106 | Nettoentgeltdifferenz |
+| § 106a | Erstattungen bei beruflicher Weiterbildung während Kurzarbeit |
+| Vierter Titel |  |
+| Anwendung anderer Vorschriften |  |
+| § 107 | Anwendung anderer Vorschriften |
+| Fünfter Titel |  |
+| Verfügung |  |
+| über das Kurzarbeitergeld |  |
+| § 108 | Verfügung über das Kurzarbeitergeld |
+| Sechster Titel |  |
+| Verordnungsermächtigung |  |
+| § 109 | Verordnungsermächtigung |
+| Zweiter Unterabschnitt |  |
+| Transferleistungen |  |
+| § 110 | Transfermaßnahmen |
+| § 111 | Transferkurzarbeitergeld |
+| § 111a | Förderung der beruflichen Weiterbildung bei Transferkurzarbeitergeld |
+| Siebter Abschnitt |  |
+| Teilhabe von Menschen mit Behinderungen am Arbeitsleben |  |
+| Erster Unterabschnitt |  |
+| Grundsätze |  |
+| § 112 | Teilhabe am Arbeitsleben |
+| § 113 | Leistungen zur Teilhabe |
+| § 114 | Leistungsrahmen |
+| Zweiter Unterabschnitt |  |
+| Allgemeine Leistungen |  |
+| § 115 | Leistungen |
+| § 116 | Besonderheiten |
+| Dritter Unterabschnitt |  |
+| Besondere Leistungen |  |
+| Erster Titel |  |
+| Allgemeines |  |
+| § 117 | Grundsatz |
+| § 118 | Leistungen |
+| Zweiter Titel |  |
+| Übergangsgeld und Ausbildungsgeld |  |
+| § 119 | Übergangsgeld |
+| § 120 | Vorbeschäftigungszeit für das Übergangsgeld |
+| § 121 | Übergangsgeld ohne Vorbeschäftigungszeit |
+| § 122 | Ausbildungsgeld |
+| § 123 | Ausbildungsgeld bei Berufsausbildung und Unterstützter Beschäftigung |
+| § 124 | Ausbildungsgeld bei berufsvorbereitenden Bildungsmaßnahmen und bei Grundausbildung |
+| § 125 | Ausbildungsgeld bei Maßnahmen in anerkannten Werkstätten für behinderte Menschen und bei Maßnahmen anderer Leistungsanbieter nach § 60 des Neunten Buches |
+| § 126 | Einkommensanrechnung |
+| Dritter Titel |  |
+| Teilnahmekosten für Maßnahmen |  |
+| § 127 | Teilnahmekosten für Maßnahmen |
+| § 128 | Kosten für Unterkunft und Verpflegung bei anderweitiger auswärtiger Unterbringung |
+| Vierter Titel |  |
+| Anordnungsermächtigung |  |
+| § 129 | Anordnungsermächtigung |
+| Achter Abschnitt |  |
+| Befristete Leistungen und innovative Ansätze |  |
+| § 130 | (weggefallen) |
+| § 131 | (weggefallen) |
+| § 131a | Sonderregelungen zur beruflichen Weiterbildung |
+| § 131b | Weiterbildungsförderung in der Altenpflege |
+| § 132 | (weggefallen) |
+| § 133 | Saison-Kurzarbeitergeld und ergänzende Leistungen im Gerüstbauerhandwerk |
+| § 134 | (weggefallen) |
+| § 135 | Erprobung innovativer Ansätze |
+| Viertes Kapitel |  |
+| Arbeitslosengeld und Insolvenzgeld |  |
+| Erster Abschnitt |  |
+| Arbeitslosengeld |  |
+| Erster Unterabschnitt |  |
+| Regelvoraussetzungen |  |
+| § 136 | Anspruch auf Arbeitslosengeld |
+| § 137 | Anspruchsvoraussetzungen bei Arbeitslosigkeit |
+| § 138 | Arbeitslosigkeit |
+| § 139 | Sonderfälle der Verfügbarkeit |
+| § 140 | Zumutbare Beschäftigungen |
+| § 141 | Arbeitslosmeldung |
+| § 142 | Anwartschaftszeit |
+| § 143 | Rahmenfrist |
+| § 144 | Anspruchsvoraussetzungen bei beruflicher Weiterbildung |
+| Zweiter Unterabschnitt |  |
+| Sonderformen des Arbeitslosengeldes |  |
+| § 145 | Minderung der Leistungsfähigkeit |
+| § 146 | Leistungsfortzahlung bei Arbeitsunfähigkeit |
+| Dritter Unterabschnitt |  |
+| Anspruchsdauer |  |
+| § 147 | Grundsatz |
+| § 148 | Minderung und Verlängerung der Anspruchsdauer |
+| Vierter Unterabschnitt |  |
+| Höhe des Arbeitslosengeldes |  |
+| § 149 | Grundsatz |
+| § 150 | Bemessungszeitraum und Bemessungsrahmen |
+| § 151 | Bemessungsentgelt |
+| § 152 | Fiktive Bemessung |
+| § 153 | Leistungsentgelt |
+| § 154 | Berechnung und Leistung |
+| Fünfter Unterabschnitt |  |
+| Minderung des Arbeitslosengeldes, Zusammentreffen des Anspruchs mit sonstigem Einkommen und Ruhen des Anspruchs |  |
+| § 155 | Anrechnung von Nebeneinkommen |
+| § 156 | Ruhen des Anspruchs bei anderen Sozialleistungen |
+| § 157 | Ruhen des Anspruchs bei Arbeitsentgelt und Urlaubsabgeltung |
+| § 158 | Ruhen des Anspruchs bei Entlassungsentschädigung |
+| § 159 | Ruhen bei Sperrzeit |
+| § 160 | Ruhen bei Arbeitskämpfen |
+| Sechster Unterabschnitt |  |
+| Erlöschen des Anspruchs |  |
+| § 161 | Erlöschen des Anspruchs |
+| Siebter Unterabschnitt |  |
+| Teilarbeitslosengeld |  |
+| § 162 | Teilarbeitslosengeld |
+| Achter Unterabschnitt |  |
+| Verordnungsermächtigung und Anordnungsermächtigung |  |
+| § 163 | Verordnungsermächtigung |
+| § 164 | Anordnungsermächtigung |
+| Zweiter Abschnitt |  |
+| Insolvenzgeld |  |
+| § 165 | Anspruch |
+| § 166 | Anspruchsausschluss |
+| § 167 | Höhe |
+| § 168 | Vorschuss |
+| § 169 | Anspruchsübergang |
+| § 170 | Verfügungen über das Arbeitsentgelt |
+| § 171 | Verfügungen über das Insolvenzgeld |
+| § 172 | Datenaustausch und Datenübermittlung |
+| Dritter Abschnitt |  |
+| Ergänzende Regelungen zur Sozialversicherung |  |
+| § 173 | Übernahme und Erstattung von Beiträgen bei Befreiung von der Versicherungspflicht in der Rentenversicherung |
+| § 174 | Übernahme von Beiträgen bei Befreiung von der Versicherungspflicht in der Kranken- und Pflegeversicherung |
+| § 175 | Zahlung von Pflichtbeiträgen bei Insolvenzereignis |
+| Fünftes Kapitel |  |
+| Zulassung von Trägern und Maßnahmen |  |
+| § 176 | Grundsatz |
+| § 177 | Fachkundige Stelle |
+| § 178 | Trägerzulassung |
+| § 179 | Maßnahmezulassung |
+| § 180 | Ergänzende Anforderungen an Maßnahmen der beruflichen Weiterbildung |
+| § 181 | Zulassungsverfahren |
+| § 182 | Beirat |
+| § 183 | Qualitätsprüfung |
+| § 184 | Verordnungsermächtigung |
+| Sechstes Kapitel |  |
+| Ergänzende vergabespezifische Regelungen |  |
+| § 185 | Vergabespezifisches Mindestentgelt für Aus- und Weiterbildungsdienstleistungen |
+| §§ 186 bis 279a | (weggefallen) |
+| Siebtes Kapitel |  |
+| Weitere Aufgaben der Bundesagentur |  |
+| Erster Abschnitt |  |
+| Statistiken, Arbeitsmarkt- und Berufsforschung, Berichterstattung |  |
+| § 280 | Aufgaben |
+| § 281 | Arbeitsmarktstatistiken, Verordnungsermächtigung |
+| § 282 | Arbeitsmarkt- und Berufsforschung |
+| § 282a | Übermittlung von Daten |
+| § 282b | Speicherung, Veränderung, Nutzung, Übermittlung, Einschränkung der Verarbeitung oder Löschung von Daten für die Ausbildungsvermittlung durch die Bundesagentur |
+| § 283 | Arbeitsmarktberichterstattung, Weisungsrecht |
+| Zweiter Abschnitt |  |
+| Erteilung von Genehmigungen und Erlaubnissen |  |
+| Erster Unterabschnitt |  |
+| Beschäftigung von Ausländerinnen und Ausländern |  |
+| § 284 | Arbeitsgenehmigung-EU für Staatsangehörige der neuen EU-Mitgliedstaaten |
+| §§ 285 und 286 | (weggefallen) |
+| § 287 | Gebühren für die Durchführung der Vereinbarungen über Werkvertragsarbeitnehmerinnen und Werkvertragsarbeitnehmer |
+| § 288 | Verordnungsermächtigung und Weisungsrecht |
+| Zweiter Unterabschnitt |  |
+| Beratung und Vermittlung durch Dritte |  |
+| Erster Titel |  |
+| Berufsberatung |  |
+| § 288a | Untersagung der Berufsberatung |
+| § 289 | Offenbarungspflicht |
+| § 290 | Vergütungen |
+| Zweiter Titel |  |
+| Ausbildungsvermittlung und Arbeitsvermittlung |  |
+| § 291 | (weggefallen) |
+| § 292 | Auslandsvermittlung, Anwerbung aus dem Ausland |
+| §§ 293 bis 295 | (weggefallen) |
+| § 296 | Vermittlungsvertrag zwischen Vermittlern und Arbeitsuchenden |
+| § 296a | Vergütungen bei Ausbildungsvermittlung |
+| § 297 | Unwirksamkeit von Vereinbarungen |
+| § 298 | Behandlung von Daten |
+| § 299 | Informationspflicht bei grenzüberschreitender Vermittlung |
+| § 300 | (weggefallen) |
+| Dritter Titel |  |
+| Verordnungsermächtigung |  |
+| § 301 | Verordnungsermächtigung |
+| §§ 302 und 303 | (weggefallen) |
+| Dritter Abschnitt |  |
+| §§ 304 - 308 | (weggefallen) |
+| Achtes Kapitel |  |
+| Pflichten |  |
+| Erster Abschnitt |  |
+| Pflichten im Leistungsverfahren |  |
+| Erster Unterabschnitt |  |
+| Meldepflichten |  |
+| § 309 | Allgemeine Meldepflicht |
+| § 310 | Meldepflicht bei Wechsel der Zuständigkeit |
+| § 310a | Meldepflicht für sonstige Personen |
+| Zweiter Unterabschnitt |  |
+| Anzeige-, Nachweis- und Bescheinigungspflichten |  |
+| § 311 | Anzeige- und Nachweispflichten bei Arbeitsunfähigkeit und stationärer Behandlung |
+| § 312 | Arbeitsbescheinigung |
+| § 312a | Arbeitsbescheinigung für Zwecke des über- und zwischenstaatlichen Rechts |
+| § 313 | Nebeneinkommensbescheinigung |
+| § 313a | Bescheinigungsverfahren |
+| § 314 | Insolvenzgeldbescheinigung |
+| Dritter Unterabschnitt |  |
+| Auskunfts-, Mitwirkungs- und Duldungspflichten |  |
+| § 315 | Allgemeine Auskunftspflicht Dritter |
+| § 316 | Auskunftspflicht bei Leistung von Insolvenzgeld |
+| § 317 | Auskunftspflicht bei Kurzarbeitergeld und Wintergeld |
+| § 318 | Auskunftspflicht bei Maßnahmen der beruflichen Aus- oder Weiterbildung, Leistungen zur Teilhabe am Arbeitsleben, zur Aktivierung und beruflichen Eingliederung |
+| § 319 | Mitwirkungs- und Duldungspflichten |
+| Vierter Unterabschnitt |  |
+| Sonstige Pflichten |  |
+| § 320 | Berechnungs-, Auszahlungs-, Aufzeichnungs- und Anzeigepflichten |
+| Zweiter Abschnitt |  |
+| Schadensersatz bei Pflichtverletzungen |  |
+| § 321 | Schadensersatz |
+| Dritter Abschnitt |  |
+| Verordnungsermächtigung und Anordnungsermächtigung |  |
+| § 321a | Verordnungsermächtigung |
+| § 322 | Anordnungsermächtigung |
+| Neuntes Kapitel |  |
+| Gemeinsame Vorschriften für Leistungen |  |
+| Erster Abschnitt |  |
+| Antrag und Fristen |  |
+| § 323 | Antragserfordernis |
+| § 324 | Antrag vor Leistung |
+| § 325 | Wirkung des Antrages |
+| § 326 | Ausschlußfrist für Gesamtabrechnung |
+| Zweiter Abschnitt |  |
+| Zuständigkeit |  |
+| § 327 | Grundsatz |
+| Dritter Abschnitt |  |
+| Leistungsverfahren in Sonderfällen |  |
+| § 328 | Vorläufige Entscheidung |
+| § 329 | Einkommensberechnung in besonderen Fällen |
+| § 330 | Sonderregelungen für die Aufhebung von Verwaltungsakten |
+| § 331 | Vorläufige Zahlungseinstellung |
+| § 332 | Übergang von Ansprüchen |
+| § 333 | Aufrechnung |
+| § 334 | Pfändung von Leistungen |
+| § 335 | Erstattung von Beiträgen zur Kranken-, Renten- und Pflegeversicherung |
+| § 336 | (weggefallen) |
+| § 336a | Wirkung von Widerspruch und Klage |
+| Vierter Abschnitt |  |
+| Auszahlung von Geldleistungen |  |
+| § 337 | Auszahlung im Regelfall |
+| Fünfter Abschnitt |  |
+| Berechnungsgrundsätze |  |
+| § 338 | Allgemeine Berechnungsgrundsätze |
+| § 339 | Berechnung von Zeiten |
+| Zehntes Kapitel |  |
+| Finanzierung |  |
+| Erster Abschnitt |  |
+| Finanzierungsgrundsatz |  |
+| § 340 | Aufbringung der Mittel |
+| Zweiter Abschnitt |  |
+| Beiträge und Verfahren |  |
+| Erster Unterabschnitt |  |
+| Beiträge |  |
+| § 341 | Beitragssatz und Beitragsbemessung |
+| § 342 | Beitragspflichtige Einnahmen Beschäftigter |
+| § 343 | (weggefallen) |
+| § 344 | Sonderregelungen für beitragspflichtige Einnahmen Beschäftigter |
+| § 345 | Beitragspflichtige Einnahmen sonstiger Versicherungspflichtiger |
+| § 345a | Pauschalierung der Beiträge |
+| § 345b | Beitragspflichtige Einnahmen bei einem Versicherungspflichtverhältnis auf Antrag |
+| Zweiter Unterabschnitt |  |
+| Verfahren |  |
+| § 346 | Beitragstragung bei Beschäftigten |
+| § 347 | Beitragstragung bei sonstigen Versicherten |
+| § 348 | Beitragszahlung für Beschäftigte |
+| § 349 | Beitragszahlung für sonstige Versicherungspflichtige |
+| § 349a | Beitragstragung und Beitragszahlung bei einem Versicherungspflichtverhältnis auf Antrag |
+| § 350 | Meldungen der Sozialversicherungsträger |
+| § 351 | Beitragserstattung |
+| Dritter Unterabschnitt |  |
+| Verordnungsermächtigung, Anordnungsermächtigung und Ermächtigung zum Erlass von Verwaltungsvorschriften |  |
+| § 352 | Verordnungsermächtigung |
+| § 352a | Anordnungsermächtigung |
+| § 353 | Ermächtigung zum Erlaß von Verwaltungsvorschriften |
+| Dritter Abschnitt |  |
+| Umlagen |  |
+| Erster Unterabschnitt |  |
+| Winterbeschäftigungs-Umlage |  |
+| § 354 | Grundsatz |
+| § 355 | Höhe der Umlage |
+| § 356 | Umlageabführung |
+| § 357 | Verordnungsermächtigung |
+| Zweiter Unterabschnitt |  |
+| Umlage für das Insolvenzgeld |  |
+| § 358 | Aufbringung der Mittel |
+| § 359 | Einzug und Weiterleitung der Umlage |
+| § 360 | Umlagesatz |
+| § 361 | Verordnungsermächtigung |
+| § 362 | (weggefallen) |
+| Vierter Abschnitt |  |
+| Beteiligung des Bundes |  |
+| § 363 | Finanzierung aus Bundesmitteln |
+| § 364 | Liquiditätshilfen |
+| § 365 | Stundung von Darlehen |
+| Fünfter Abschnitt |  |
+| Rücklage und Versorgungsfonds |  |
+| § 366 | Bildung und Anlage der Rücklage |
+| § 366a | Versorgungsfonds |
+| Elftes Kapitel |  |
+| Organisation und Datenschutz |  |
+| Erster Abschnitt |  |
+| Bundesagentur für Arbeit |  |
+| § 367 | Bundesagentur für Arbeit |
+| § 368 | Aufgaben der Bundesagentur |
+| § 368a | Bekämpfung von organisiertem Leistungsmissbrauch |
+| § 369 | Besonderheiten zum Gerichtsstand |
+| § 370 | Beteiligung an Gesellschaften |
+| Zweiter Abschnitt |  |
+| Selbstverwaltung |  |
+| Erster Unterabschnitt |  |
+| Verfassung |  |
+| § 371 | Selbstverwaltungsorgane |
+| § 372 | Satzung und Anordnungen |
+| § 373 | Verwaltungsrat |
+| § 374 | Verwaltungsausschüsse |
+| § 374a | (weggefallen) |
+| § 375 | Amtsdauer |
+| § 376 | Entschädigung der ehrenamtlich Tätigen |
+| Zweiter Unterabschnitt |  |
+| Berufung und Abberufung |  |
+| § 377 | Berufung und Abberufung der Mitglieder |
+| § 378 | Berufungsfähigkeit |
+| § 379 | Vorschlagsberechtigte Stellen |
+| Dritter Unterabschnitt |  |
+| Neutralitätsausschuss |  |
+| § 380 | Neutralitätsausschuss |
+| Dritter Abschnitt |  |
+| Vorstand und Verwaltung |  |
+| § 381 | Vorstand der Bundesagentur |
+| § 382 | Rechtsstellung der Vorstandsmitglieder |
+| § 383 | Geschäftsführung der Agenturen für Arbeit |
+| § 384 | Geschäftsführung der Regionaldirektionen |
+| § 385 | Beauftragte für Chancengleichheit am Arbeitsmarkt |
+| § 386 | Innenrevision |
+| § 387 | Personal der Bundesagentur |
+| § 388 | Ernennung der Beamtinnen und Beamten |
+| § 389 | Anstellungsverhältnisse oberster Führungskräfte |
+| § 390 | Außertarifliche Arbeitsbedingungen und Vergütungen |
+| § 391 | (weggefallen) |
+| § 392 | Obergrenzen für Beförderungsämter |
+| Vierter Abschnitt |  |
+| Aufsicht |  |
+| § 393 | Aufsicht |
+| Fünfter Abschnitt |  |
+| Datenschutz |  |
+| § 394 | Verarbeitung von Sozialdaten durch die Bundesagentur |
+| § 395 | Datenübermittlung an Dritte; Verarbeitung von Sozialdaten durch nichtöffentliche Stellen |
+| § 396 | Kennzeichnungs- und Maßregelungsverbot |
+| § 397 | Automatisierter Datenabgleich |
+| § 398 | Datenübermittlung durch beauftragte Dritte |
+| §§ 399 bis 403 | (weggefallen) |
+| Zwölftes Kapitel |  |
+| Bußgeldvorschriften |  |
+| Erster Abschnitt |  |
+| Bußgeldvorschriften |  |
+| § 404 | Bußgeldvorschriften |
+| § 405 | Zuständigkeit, Vollstreckung und Unterrichtung |
+| Zweiter Abschnitt |  |
+| § 406 | (weggefallen) |
+| § 407 | (weggefallen) |
+| Dreizehntes Kapitel |  |
+| Sonderregelungen |  |
+| Erster Abschnitt |  |
+| (weggefallen) |  |
+| § 408 | (weggefallen) |
+| §§ 409 bis 416a | (weggefallen) |
+| Zweiter Abschnitt |  |
+| Ergänzungen für übergangsweise mögliche Leistungen und zeitweilige Aufgaben |  |
+| § 417 | Sonderregelung zum Bundesprogramm „Ausbildungsplätze sichern“ |
+| § 418 | Tragung der Beiträge zur Arbeitsförderung bei Beschäftigung älterer Arbeitnehmerinnen und Arbeitnehmer |
+| § 419 | (weggefallen) |
+| § 420 | Versicherungsfreiheit von Teilnehmerinnen und Teilnehmern des Programms Soziale Teilhabe am Arbeitsmarkt |
+| § 421 | Förderung der Teilnahme an Sprachkursen |
+| § 421a | Arbeiten in Maßnahmen des Arbeitsmarktprogramms Flüchtlingsintegrationsmaßnahmen |
+| § 421b | Erprobung einer zentralen Servicestelle für anerkennungssuchende Fachkräfte im Ausland |
+| § 421c | Vorübergehende Sonderregelung im Zusammenhang mit Kurzarbeit |
+| § 421d | Vorübergehende Sonderregelungen zum Arbeitslosengeld |
+| § 421e | Vorübergehende Sonderregelungen im Zusammenhang mit dem Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union |
+| § 421f | Übermittlung von Daten zum Bezug von Kurzarbeitergeld |
+| § 421g | Vorübergehende Sonderregelung für anerkennungssuchende Fachkräfte im Inland |
+| Dritter Abschnitt |  |
+| Grundsätze bei Rechtsänderungen |  |
+| § 422 | Leistungen der aktiven Arbeitsförderung |
+| §§ 423 und 424 | (weggefallen) |
+| Vierter Abschnitt |  |
+| Sonderregelungen im Zusammenhang mit der Einordnung des Arbeitsförderungsrechts in das Sozialgesetzbuch |  |
+| § 425 | Übergang von der Beitrags- zur Versicherungspflicht |
+| § 426 | (weggefallen) |
+| § 427 | (weggefallen) |
+| § 427a | Gleichstellung von Mutterschaftszeiten |
+| § 428 | (weggefallen) |
+| § 429 | (weggefallen) |
+| § 430 | Sonstige Entgeltersatzleistungen |
+| § 431 | (weggefallen) |
+| § 432 | (weggefallen) |
+| § 433 | (weggefallen) |
+| Fünfter Abschnitt |  |
+| Übergangsregelungen auf Grund von Änderungsgesetzen |  |
+| § 434 | Gesetz zur Reform der Renten wegen verminderter Erwerbsfähigkeit |
+| § 435 | Gesetz zur Vereinfachung der Wahl der Arbeitnehmervertreter in den Aufsichtsrat |
+| § 436 | Zweites Gesetz für moderne Dienstleistungen am Arbeitsmarkt |
+| § 437 | Drittes Gesetz für moderne Dienstleistungen am Arbeitsmarkt |
+| § 438 | (weggefallen) |
+| § 439 | Siebtes Gesetz zur Änderung des Dritten Buches Sozialgesetzbuch und anderer Gesetze |
+| § 440 | Gesetz zur Neuausrichtung der arbeitsmarktpolitischen Instrumente |
+| § 441 | Bürgerentlastungsgesetz Krankenversicherung |
+| § 442 | Beschäftigungschancengesetz |
+| § 443 | Gesetz zur Verbesserung der Eingliederungschancen am Arbeitsmarkt |
+| § 444 | Gesetz zu Änderungen im Bereich der geringfügigen Beschäftigung |
+| § 444a | Gesetz zur Stärkung der beruflichen Weiterbildung und des Versicherungsschutzes in der Arbeitslosenversicherung |
+| § 445 | Fünfundzwanzigstes Gesetz zur Änderung des Bundesausbildungsförderungsgesetzes |
+| § 445a | Gesetz zur Anpassung der Berufsausbildungsbeihilfe und des Ausbildungsgeldes |
+| § 446 | Zweites Gesetz zur Stärkung der pflegerischen Versorgung und zur Änderung weiterer Vorschriften |
+| § 447 | Gesetz zur Stärkung der Chancen für Qualifizierung und für mehr Schutz in der Arbeitslosenversicherung |
+| § 448 | Gesetz zur Förderung der Ausbildung und Beschäftigung von Ausländerinnen und Ausländern |
+| § 449 | Gesetz zur Modernisierung und Stärkung der beruflichen Bildung |
+| § 450 | Gesetz zur Förderung der beruflichen Weiterbildung im Strukturwandel und zur Weiterentwicklung der Ausbildungsförderung |
+| § 451 | Siebtes Gesetz zur Änderung des Vierten Buches Sozialgesetzbuch und anderer Gesetze |
+| § 452 | Gesetz zur Regelung des Sozialen Entschädigungsrechts |
+| § 453 | Gesetz zur Umsetzung der Richtlinie (EU) 2019/882 des Europäischen Parlaments und des Rates über die Barrierefreiheitsanforderungen für Produkte und Dienstleistungen und zur Änderung anderer Gesetze |
+| § 454 | Gesetz zur Erhöhung des Schutzes durch den gesetzlichen Mindestlohn und zu Änderungen im Bereich der geringfügigen Beschäftigung |
+| § 455 | Siebenundzwanzigstes Gesetz zur Änderung des Bundesausbildungsförderungsgesetzes |
+| § 455a | Neunundzwanzigstes Gesetz zur Änderung des Bundesausbildungsförderungsgesetzes |
+| § 456 | Zwölftes Gesetz zur Änderung des Zweiten Buches Sozialgesetzbuch und anderer Gesetze – Einführung eines Bürgergeldes |
+| § 457 | Achtes Gesetz zur Änderung des Vierten Buches Sozialgesetzbuch und anderer Gesetze |
+| § 458 | Gesetz zur Stärkung der Aus- und Weiterbildungsförderung |
+| § 459 | Übergangsregelung aus Anlass des Haushaltsfinanzierungsgesetzes 2024 |
+| § 460 | Dreizehntes Gesetz zur Änderung des Zweiten Buches Sozialgesetzbuch und anderer Gesetze |
 
 ## Erster Abschnitt: Grundsätze
 
@@ -130,6 +743,8 @@ Bei der Auswahl von Ermessensleistungen der aktiven Arbeitsförderung hat die Ag
 
 3. den anhand der Ergebnisse der Beratungs- und Vermittlungsgespräche ermittelten arbeitsmarktpolitischen Handlungsbedarf
 
+abzustellen.
+
 ### § 8 — Vereinbarkeit von Familie und Beruf
 
 (1) Die Leistungen der aktiven Arbeitsförderung sollen in ihrer zeitlichen, inhaltlichen und organisatorischen Ausgestaltung die Lebensverhältnisse von Frauen und Männern berücksichtigen, die aufsichtsbedürftige Kinder betreuen und erziehen oder pflegebedürftige Personen betreuen oder nach diesen Zeiten wieder in die Erwerbstätigkeit zurückkehren wollen.
@@ -160,6 +775,14 @@ Bei der Auswahl von Ermessensleistungen der aktiven Arbeitsförderung hat die Ag
 
 7. Trägern der freien Wohlfahrtspflege und Dritten, die Leistungen nach diesem Buch erbringen.
 
+Die Zusammenarbeit mit den Stellen nach Satz 1 erfolgt auf der Grundlage der Gegenseitigkeit insbesondere, um
+
+1. eine gleichmäßige oder gemeinsame Durchführung von Maßnahmen zu beraten oder zu sichern und
+
+2. Leistungsmissbrauch zu verhindern oder aufzudecken.
+
+Die Agenturen für Arbeit sollen ihre Planungen rechtzeitig mit Trägern von Maßnahmen der Arbeitsförderung erörtern.
+
 ### § 9a — Zusammenarbeit mit den für die Wahrnehmung der Aufgaben der Grundsicherung für Arbeitsuchende zuständigen gemeinsamen Einrichtungen und zugelassenen kommunalen Trägern
 
 Beziehen erwerbsfähige Leistungsberechtigte nach dem Zweiten Buch auch Leistungen der Arbeitsförderung, so sind die Agenturen für Arbeit verpflichtet, eng mit den für die Wahrnehmung der Aufgaben der Grundsicherung für Arbeitsuchende zuständigen gemeinsamen Einrichtungen und zugelassenen kommunalen Trägern zusammenzuarbeiten. Sie unterrichten diese unverzüglich über die ihnen insoweit bekannten, für die Wahrnehmung der Aufgaben der Grundsicherung für Arbeitsuchende erforderlichen Tatsachen, insbesondere über
@@ -170,9 +793,29 @@ Beziehen erwerbsfähige Leistungsberechtigte nach dem Zweiten Buch auch Leistung
 
 3. die bei diesen Personen eintretenden Sperrzeiten.
 
-### § 10 — (weggefallen)
+### § 9b — Zusammenarbeit mit den für die Förderung junger Menschen zuständigen Beteiligten
 
--
+Bei der Förderung junger Menschen sind die Agenturen für Arbeit verpflichtet, mit den wesentlichen Beteiligten des örtlichen Ausbildungs- und Arbeitsmarktes eng zusammenzuarbeiten. Zu den wesentlichen Beteiligten zählen insbesondere die
+
+1. für die Wahrnehmung der Aufgaben der Grundsicherung für Arbeitsuchende zuständigen gemeinsamen Einrichtungen und zugelassenen kommunalen Träger,
+
+2. Träger der Jugendhilfe,
+
+3. Gemeinden, Kreise und Bezirke,
+
+4. Träger der Eingliederungshilfe,
+
+5. Ausländerbehörden und das Bundesamt für Migration und Flüchtlinge und
+
+6. allgemein- und berufsbildenden Schulen sowie Schulverwaltungen und -behörden.
+
+### § 10 — Jugendberufsagentur
+
+(1) Eine Jugendberufsagentur ist eine rechtskreisübergreifende Kooperation zur umfassenden Förderung junger Menschen am Übergang von der Schule in den Beruf zwischen den Agenturen für Arbeit, den Beteiligten nach § 9b Satz 2 Nummer 1 und 2 und gegebenenfalls weiteren Beteiligten. Die Agenturen für Arbeit sollen auf die Entstehung oder Fortführung von Jugendberufsagenturen hinwirken.
+
+(2) In den Jugendberufsagenturen können die Agenturen für Arbeit gemeinsam und gleichberechtigt mit den Beteiligten nach § 9b Satz 2 Nummer 1 und 2 eine Zielgruppe sowie im Rahmen der jeweiligen Zuständigkeiten aufeinander abgestimmte Leistungsangebote festlegen.
+
+(3) Die Agenturen für Arbeit können im Rahmen der Zusammenarbeit nach § 9b in gleichberechtigter Abstimmung mit den Beteiligten nach § 9b Satz 2 Nummer 1 und 2 koordinierende Tätigkeiten innerhalb der Jugendberufsagentur übernehmen.
 
 ### § 11 — (weggefallen)
 
@@ -256,8 +899,7 @@ Berufsrückkehrende sind Frauen und Männer, die
 
 Träger sind natürliche oder juristische Personen oder rechtsfähige Personengesellschaften, die Maßnahmen der Arbeitsförderung selbst durchführen oder durch Dritte durchführen lassen.
 
-## Dritter Abschnitt: Verhältnis der Leistungen aktiver Arbeitsförderung
-zu anderen Leistungen
+## Dritter Abschnitt: Verhältnis der Leistungen aktiver Arbeitsförderung zu anderen Leistungen
 
 ### § 22 — Verhältnis zu anderen Leistungen
 
@@ -283,14 +925,15 @@ zu anderen Leistungen
 
 6. Leistungen zur Teilhabe von Menschen mit Behinderungen am Arbeitsleben nach den §§ 119 bis 121.
 
+Sofern die Bundesagentur für die Erbringung von Leistungen nach § 35 besondere Dienststellen nach § 367 Abs. 2 Satz 2 eingerichtet oder zusätzliche Vermittlungsdienstleistungen agenturübergreifend organisiert hat, erbringt sie die dort angebotenen Vermittlungsleistungen abweichend von Satz 1 auch an oder für erwerbsfähige Leistungsberechtigte im Sinne des Zweiten Buches. Eine Leistungserbringung an oder für erwerbsfähige Leistungsberechtigte im Sinne des Zweiten Buches nach den Grundsätzen der §§ 88 bis 92 des Zehnten Buches bleibt ebenfalls unberührt. Die Agenturen für Arbeit dürfen Aufträge nach Satz 3 zur Ausbildungsvermittlung nur aus wichtigem Grund ablehnen. Satz 1 gilt nicht für erwerbsfähige Leistungsberechtigte im Sinne des Zweiten Buches, die einen Anspruch auf Arbeitslosengeld oder Teilarbeitslosengeld haben; die Sätze 2 bis 4 finden insoweit keine Anwendung.
+
 ### § 23 — Vorleistungspflicht der Arbeitsförderung
 
 (1) Solange und soweit eine vorrangige Stelle Leistungen nicht gewährt, sind Leistungen der aktiven Arbeitsförderung so zu erbringen, als wenn die Verpflichtung dieser Stelle nicht bestünde.
 
 (2) Hat die Agentur für Arbeit für eine andere öffentlich-rechtliche Stelle vorgeleistet, ist die zur Leistung verpflichtete öffentlich-rechtliche Stelle der Bundesagentur erstattungspflichtig. Für diese Erstattungsansprüche gelten die Vorschriften des Zehnten Buches über die Erstattungsansprüche der Sozialleistungsträger untereinander entsprechend.
 
-## Erster Abschnitt: Beschäftigte, Sonstige
-Versicherungspflichtige
+## Erster Abschnitt: Beschäftigte, Sonstige Versicherungspflichtige
 
 ### § 24 — Versicherungspflichtverhältnis
 
@@ -344,11 +987,23 @@ Versicherungspflichtige
 
 3. von einem Träger der gesetzlichen Rentenversicherung eine Rente wegen voller Erwerbsminderung beziehen,
 
+wenn sie unmittelbar vor Beginn der Leistung versicherungspflichtig waren oder Anspruch auf eine laufende Entgeltersatzleistung nach diesem Buch hatten.
+
 (2a) Versicherungspflichtig sind Personen in der Zeit, in der sie ein Kind, das das dritte Lebensjahr noch nicht vollendet hat, erziehen, wenn sie
 
 1. unmittelbar vor der Kindererziehung versicherungspflichtig waren oder Anspruch auf eine laufende Entgeltersatzleistung nach diesem Buch hatten und
 
 2. sich mit dem Kind im Inland gewöhnlich aufhalten oder bei Aufenthalt im Ausland Anspruch auf Kindergeld nach dem Einkommensteuergesetz oder Bundeskindergeldgesetz haben oder ohne die Anwendung des § 64 oder § 65 des Einkommensteuergesetzes oder des § 3 oder § 4 des Bundeskindergeldgesetzes haben würden.
+
+Satz 1 gilt nur für Kinder
+
+1. der oder des Erziehenden,
+
+2. seiner nicht dauernd getrennt lebenden Ehegattin oder ihres nicht dauernd getrennt lebenden Ehegatten oder
+
+3. ihrer nicht dauernd getrennt lebenden Lebenspartnerin oder seines nicht dauernd getrennt lebenden Lebenspartners.
+
+Haben mehrere Personen ein Kind gemeinsam erzogen, besteht Versicherungspflicht nur für die Person, der nach den Regelungen des Rechts der gesetzlichen Rentenversicherung die Erziehungszeit zuzuordnen ist (§ 56 Abs. 2 des Sechsten Buches).
 
 (2b) Versicherungspflichtig sind Personen in der Zeit, in der sie als Pflegeperson einen Pflegebedürftigen mit mindestens Pflegegrad 2 im Sinne des Elften Buches, der Leistungen aus der Pflegeversicherung nach dem Elften Buch oder Hilfe zur Pflege nach dem Zwölften Buch oder gleichartige Leistungen nach anderen Vorschriften bezieht, nicht erwerbsmäßig wenigstens zehn Stunden wöchentlich, verteilt auf regelmäßig mindestens zwei Tage in der Woche, in seiner häuslichen Umgebung pflegen, wenn sie unmittelbar vor Beginn der Pflegetätigkeit versicherungspflichtig waren oder Anspruch auf eine laufende Entgeltersatzleistung nach diesem Buch hatten. Versicherungspflicht besteht auch, wenn die Voraussetzungen durch die Pflege mehrerer Pflegebedürftiger erfüllt werden.
 
@@ -376,7 +1031,9 @@ Versicherungspflichtige
 
 2. wegen eines Arbeitsausfalls mit Entgeltausfall im Sinne der Vorschriften über das Kurzarbeitergeld oder wegen eines weiterbildungsbedingten Entgeltausfalls im Sinne der Vorschriften über das Qualifizierungsgeld oder
 
-3. wegen stufenweiser Wiedereingliederung in das Erwerbsleben (§ 74 Fünftes Buch, § 44 Neuntes Buch) oder aus einem sonstigen der in § 146 Absatz 1 genannten Gründe
+3. wegen stufenweiser Wiedereingliederung in das Erwerbsleben nach § 74 des Fünften Buches oder § 44 des Neunten Buches, wegen Teilarbeitsunfähigkeit nach § 44c Absatz 1 Satz 1 des Fünften Buches oder aus einem sonstigen der in § 146 Absatz 1 genannten Gründe
+
+nur geringfügig beschäftigt sind.
 
 (3) Versicherungsfrei sind Personen in einer
 
@@ -384,17 +1041,25 @@ Versicherungspflichtige
 
 2. Beschäftigung als Heimarbeiterin oder Heimarbeiter, die gleichzeitig mit einer Tätigkeit als Zwischenmeisterin oder Zwischenmeister (§ 12 Abs. 4 Viertes Buch) ausgeübt wird, wenn der überwiegende Teil des Verdienstes aus der Tätigkeit als Zwischenmeisterin oder Zwischenmeister bezogen wird,
 
-3. Beschäftigung als ausländische Arbeitnehmerin oder ausländischer Arbeitnehmer zur beruflichen Aus- oder Fortbildung, wenna)die berufliche Aus- oder Fortbildung aus Mitteln des Bundes, eines Landes, einer Gemeinde oder eines Gemeindeverbandes oder aus Mitteln einer Einrichtung oder einer Organisation, die sich der Aus- oder Fortbildung von Ausländerinnen oder Ausländern widmet, gefördert wird,b)sie verpflichtet sind, nach Beendigung der geförderten Aus- oder Fortbildung das Inland zu verlassen, undc)die im Inland zurückgelegten Versicherungszeiten weder nach dem Recht der Europäischen Gemeinschaft noch nach zwischenstaatlichen Abkommen oder dem Recht des Wohnlandes der Arbeitnehmerin oder des Arbeitnehmers einen Anspruch auf Leistungen für den Fall der Arbeitslosigkeit in dem Wohnland der oder des Betreffenden begründen können, die berufliche Aus- oder Fortbildung aus Mitteln des Bundes, eines Landes, einer Gemeinde oder eines Gemeindeverbandes oder aus Mitteln einer Einrichtung oder einer Organisation, die sich der Aus- oder Fortbildung von Ausländerinnen oder Ausländern widmet, gefördert wird, sie verpflichtet sind, nach Beendigung der geförderten Aus- oder Fortbildung das Inland zu verlassen, und die im Inland zurückgelegten Versicherungszeiten weder nach dem Recht der Europäischen Gemeinschaft noch nach zwischenstaatlichen Abkommen oder dem Recht des Wohnlandes der Arbeitnehmerin oder des Arbeitnehmers einen Anspruch auf Leistungen für den Fall der Arbeitslosigkeit in dem Wohnland der oder des Betreffenden begründen können,
+3. Beschäftigung als ausländische Arbeitnehmerin oder ausländischer Arbeitnehmer zur beruflichen Aus- oder Fortbildung, wenn
+
+a) die berufliche Aus- oder Fortbildung aus Mitteln des Bundes, eines Landes, einer Gemeinde oder eines Gemeindeverbandes oder aus Mitteln einer Einrichtung oder einer Organisation, die sich der Aus- oder Fortbildung von Ausländerinnen oder Ausländern widmet, gefördert wird,
+
+b) sie verpflichtet sind, nach Beendigung der geförderten Aus- oder Fortbildung das Inland zu verlassen, und
+
+c) die im Inland zurückgelegten Versicherungszeiten weder nach dem Recht der Europäischen Gemeinschaft noch nach zwischenstaatlichen Abkommen oder dem Recht des Wohnlandes der Arbeitnehmerin oder des Arbeitnehmers einen Anspruch auf Leistungen für den Fall der Arbeitslosigkeit in dem Wohnland der oder des Betreffenden begründen können,
 
 4. Beschäftigung als Bürgermeisterin, Bürgermeister, Beigeordnete oder Beigeordneter, wenn diese Beschäftigung ehrenamtlich ausgeübt wird,
 
-5. Beschäftigung, die nach den §§ 16e und 16i des Zweiten Buches gefördert wird.
+5. Beschäftigung, die nach § 16i des Zweiten Buches gefördert wird.
 
 (4) Versicherungsfrei sind Personen, die während der Dauer
 
 1. ihrer Ausbildung an einer allgemeinbildenden Schule oder
 
 2. ihres Studiums als ordentliche Studierende einer Hochschule oder einer der fachlichen Ausbildung dienenden Schule
+
+eine Beschäftigung ausüben. Satz 1 Nr. 1 gilt nicht, wenn die oder der Beschäftigte schulische Einrichtungen besucht, die der Fortbildung außerhalb der üblichen Arbeitszeit dienen.
 
 (5) Versicherungsfrei sind Personen, die während einer Zeit, in der ein Anspruch auf Arbeitslosengeld besteht, eine Beschäftigung ausüben. Satz 1 gilt nicht für Beschäftigungen, die während der Zeit, in der ein Anspruch auf Teilarbeitslosengeld besteht, ausgeübt werden.
 
@@ -428,11 +1093,15 @@ Versicherungspflichtige
 
 5. sich beruflich weiterbilden, wenn dadurch ein beruflicher Aufstieg ermöglicht, ein beruflicher Abschluss vermittelt oder zu einer anderen beruflichen Tätigkeit befähigt wird; ausgeschlossen sind Weiterbildungen im Sinne des § 180 Absatz 3 Satz 1 Nummer 1, es sei denn, die berufliche Weiterbildung findet in einem berufsqualifizierenden Studiengang an einer Hochschule oder einer ähnlichen Bildungsstätte unter Anrechnung beruflicher Qualifikationen statt.
 
+Gelegentliche Abweichungen von der in den Satz 1 Nummer 2 und 3 genannten wöchentlichen Mindeststundenzahl bleiben unberücksichtigt, wenn sie von geringer Dauer sind.
+
 (2) Voraussetzung für die Versicherungspflicht ist, dass die antragstellende Person
 
 1. innerhalb der letzten 30 Monate vor der Aufnahme der Tätigkeit oder Beschäftigung oder dem Beginn der Elternzeit oder beruflichen Weiterbildung mindestens zwölf Monate in einem Versicherungspflichtverhältnis gestanden hat oder
 
 2. unmittelbar vor der Aufnahme der Tätigkeit oder der Beschäftigung oder dem Beginn der Elternzeit oder der beruflichen Weiterbildung Anspruch auf eine Entgeltersatzleistung nach diesem Buch hatte
+
+und weder versicherungspflichtig (§§ 25, 26) noch versicherungsfrei (§§ 27, 28) ist; eine geringfügige Beschäftigung (§ 27 Absatz 2) schließt die Versicherungspflicht nicht aus. Die Begründung eines Versicherungspflichtverhältnisses auf Antrag nach Absatz 1 Satz 1 Nummer 2 ist ausgeschlossen, wenn die antragstellende Person bereits versicherungspflichtig nach Absatz 1 Satz 1 Nummer 2 war, die zu dieser Versicherungspflicht führende Tätigkeit zweimal unterbrochen hat und in den Unterbrechungszeiten einen Anspruch auf Arbeitslosengeld geltend gemacht hat. Die Begründung eines Versicherungspflichtverhältnisses auf Antrag nach Absatz 1 Satz 1 Nummer 4 ist ausgeschlossen, soweit für dasselbe Kind bereits eine andere Person nach § 26 Absatz 2a versicherungspflichtig ist.
 
 (3) Der Antrag muss spätestens innerhalb von drei Monaten nach Aufnahme der Tätigkeit oder Beschäftigung oder dem Beginn der Elternzeit oder beruflichen Weiterbildung, die zur Begründung eines Versicherungspflichtverhältnisses auf Antrag berechtigt, gestellt werden. Das Versicherungspflichtverhältnis beginnt mit dem Tag, an dem erstmals die Voraussetzungen nach den Absätzen 1 und 2 erfüllt sind. Kann ein Versicherungspflichtverhältnis auf Antrag allein deshalb nicht begründet werden, weil dies wegen einer vorrangigen Versicherungspflicht (§§ 25, 26) oder Versicherungsfreiheit (§§ 27, 28) ausgeschlossen ist, muss der Antrag abweichend von Satz 1 spätestens innerhalb von drei Monaten nach dem Wegfall des Ausschlusstatbestandes gestellt werden.
 
@@ -484,7 +1153,7 @@ Bei der Berufsberatung sind Neigung, Eignung, berufliche Fähigkeiten und Leistu
 
 ### § 31a — Informationen an junge Menschen ohne Anschlussperspektive; erforderliche Datenerhebung und Datenübermittlung
 
-(1) Die Agentur für Arbeit hat junge Menschen, die nach ihrer Kenntnis bei Beendigung der Schule oder einer vergleichbaren Ersatzmaßnahme keine konkrete berufliche Anschlussperspektive haben, zu kontaktieren und über Angebote der Berufsberatung und Berufsorientierung zu informieren, soweit diese noch nicht genutzt werden. Zu diesem Zweck erhebt die Agentur für Arbeit folgende Daten, soweit sie ihr von den Ländern übermittelt werden:
+(1) Die Agentur für Arbeit hat junge Menschen, die nach ihrer Kenntnis bei Beendigung der Schule oder einer vergleichbaren Ersatzmaßnahme keine konkrete berufliche Anschlussperspektive haben, zu kontaktieren und über ihre Leistungen zu informieren, soweit diese noch nicht genutzt werden. Zu diesem Zweck soll die Agentur für Arbeit auch über die Leistungen der Akteure einer Jugendberufsagentur informieren. Zu diesem Zweck erhebt die Agentur für Arbeit folgende Daten, soweit sie ihr von den Ländern übermittelt werden:
 
 1. Name,
 
@@ -498,7 +1167,9 @@ Bei der Berufsberatung sind Neigung, Eignung, berufliche Fähigkeiten und Leistu
 
 6. voraussichtlich beendete Schulform oder Ersatzmaßnahme,
 
-7. erreichter Abschluss.
+7. erreichter Abschluss,
+
+8. Telefonnummer.
 
 (2) Nimmt der junge Mensch nach einer Kontaktaufnahme nach Absatz 1 das Angebot der Agentur für Arbeit nicht in Anspruch, hat die Agentur für Arbeit den nach Landesrecht bestimmten Stellen des Landes, in dem der junge Mensch seinen Wohnsitz hat, die Sozialdaten zu übermitteln, die erforderlich sind, damit das Land dem jungen Menschen weitere Angebote unterbreiten kann. Erforderlich sind folgende Daten:
 
@@ -508,7 +1179,11 @@ Bei der Berufsberatung sind Neigung, Eignung, berufliche Fähigkeiten und Leistu
 
 3. Geburtsdatum,
 
-4. Wohnanschrift, falls sich diese gegenüber der vom Land übermittelten Anschrift geändert hat.
+4. Wohnanschrift, falls sich diese gegenüber der vom Land übermittelten Anschrift geändert hat, oder wenn die nach Landesrecht bestimmte Stelle nach Satz 1 nicht der Stelle entspricht, die nach Absatz 1 die Daten an die Agentur für Arbeit übermittelt hat,
+
+5. Telefonnummer, wenn die nach Landesrecht bestimmte Stelle nach Satz 1 nicht der Stelle entspricht, die nach Absatz 1 die Daten an die Agentur für Arbeit übermittelt hat.
+
+Eine Datenübermittlung darf nur erfolgen, wenn die jeweiligen landesrechtlichen Regelungen die Erhebung der Daten erlauben. Die Daten werden nicht an die jeweiligen Stellen der Länder übermittelt, wenn der junge Mensch der Übermittlung widerspricht. Auf sein Widerspruchsrecht ist er hinzuweisen.
 
 (3) Die Agentur für Arbeit hat die personenbezogenen Daten zu löschen, sobald sie für die Kontaktaufnahme nach Absatz 1 und die Übermittlung nach Absatz 2 nicht mehr erforderlich sind, spätestens jedoch sechs Monate nach Erhebung.
 
@@ -523,6 +1198,8 @@ Die Agentur für Arbeit hat Berufsorientierung durchzuführen
 1. zur Vorbereitung von jungen Menschen und Erwachsenen auf die Berufswahl und
 
 2. zur Unterrichtung der Ausbildungsuchenden, Arbeitsuchenden, Arbeitnehmerinnen und Arbeitnehmer und Arbeitgeber.
+
+Dabei soll sie umfassend Auskunft und Rat geben zu Fragen der Berufswahl, über die Berufe und ihre Anforderungen und Aussichten, über die Wege und die Förderung der beruflichen Bildung sowie über beruflich bedeutsame Entwicklungen in den Betrieben, Verwaltungen und auf dem Arbeitsmarkt.
 
 ### § 34 — Arbeitsmarktberatung
 
@@ -580,6 +1257,8 @@ Die Agentur für Arbeit hat Berufsorientierung durchzuführen
 
 4. die vorgesehenen Leistungen der aktiven Arbeitsförderung.
 
+Die besonderen Bedürfnisse behinderter und schwerbehinderter Menschen sollen angemessen berücksichtigt werden.
+
 (3) Der oder dem Ausbildungsuchenden oder der oder dem Arbeitsuchenden ist eine Ausfertigung der Eingliederungsvereinbarung auszuhändigen. Die Eingliederungsvereinbarung ist sich ändernden Verhältnissen anzupassen; sie ist fortzuschreiben, wenn in dem Zeitraum, für den sie zunächst galt, die Ausbildungssuche oder Arbeitsuche nicht beendet wurde. Sie ist spätestens nach sechsmonatiger Arbeitslosigkeit, bei arbeitslosen und ausbildungsuchenden jungen Menschen spätestens nach drei Monaten, zu überprüfen. Kommt eine Eingliederungsvereinbarung nicht zustande, sollen die nach Absatz 2 Satz 1 Nummer 3 erforderlichen Eigenbemühungen durch Verwaltungsakt festgesetzt werden.
 
 ### § 37a — (weggefallen)
@@ -608,11 +1287,15 @@ Die Agentur für Arbeit hat Berufsorientierung durchzuführen
 
 2. bis bei Meldepflichtigen nach Absatz 1 der angegebene Beendigungszeitpunkt des Ausbildungs- oder Arbeitsverhältnisses erreicht ist.
 
+Im Übrigen kann die Agentur für Arbeit die Arbeitsvermittlung einstellen, wenn die oder der Arbeitsuchende die ihr oder ihm nach Absatz 3 oder der Eingliederungsvereinbarung oder dem Verwaltungsakt nach § 37 Absatz 3 Satz 4 obliegenden Pflichten nicht erfüllt, ohne dafür einen wichtigen Grund zu haben. Die oder der Arbeitsuchende kann die Arbeitsvermittlung erneut nach Ablauf von zwölf Wochen in Anspruch nehmen.
+
 (5) Die Ausbildungsvermittlung ist durchzuführen,
 
 1. bis die oder der Ausbildungsuchende in Ausbildung, schulische Bildung oder Arbeit einmündet oder sich die Vermittlung anderweitig erledigt oder
 
 2. solange die oder der Ausbildungsuchende dies verlangt.
+
+Absatz 4 Satz 2 gilt entsprechend.
 
 ### § 39 — Rechte und Pflichten der Arbeitgeber
 
@@ -627,6 +1310,8 @@ Die Agentur für Arbeit hat Berufsorientierung durchzuführen
 2. der Arbeitgeber keine oder unzutreffende Mitteilungen über das Nichtzustandekommen eines Ausbildungs- oder Arbeitsvertrags mit einer oder einem vorgeschlagenen Ausbildungsuchenden oder einer oder einem vorgeschlagenen Arbeitsuchenden macht und die Vermittlung dadurch erschwert wird,
 
 3. die Stelle auch nach erfolgter Arbeitsmarktberatung nicht besetzt werden kann, jedoch frühestens nach Ablauf von sechs Monaten, die Ausbildungsvermittlung jedoch frühestens drei Monate nach Beginn eines Ausbildungsjahres.
+
+Der Arbeitgeber kann die Vermittlung erneut in Anspruch nehmen.
 
 ### § 39a — Frühzeitige Förderung von Ausländerinnen und Ausländern mit Aufenthaltsgestattung
 
@@ -648,7 +1333,13 @@ Für Ausländerinnen und Ausländer, die eine Aufenthaltsgestattung nach dem Asy
 
 (1) Die Agentur für Arbeit darf von Ausbildung- und Arbeitsuchenden keine Daten erheben, die ein Arbeitgeber vor Begründung eines Ausbildungs- oder Arbeitsverhältnisses nicht erfragen darf. Daten über die Zugehörigkeit zu einer Gewerkschaft, Partei, Religionsgemeinschaft oder vergleichbaren Vereinigung dürfen nur bei der oder dem Ausbildungsuchenden und der oder dem Arbeitsuchenden erhoben werden. Die Agentur für Arbeit darf diese Daten nur erheben, speichern und nutzen, wenn
 
-1. eine Vermittlung auf eine Ausbildungs- oder Arbeitsstelle a)in einem Tendenzunternehmen oder -betrieb im Sinne des § 118 Absatz 1 Satz 1 des Betriebsverfassungsgesetzes oderb)bei einer Religionsgemeinschaft oder in einer zu ihr gehörenden karitativen oder erzieherischen Einrichtungvorgesehen ist, in einem Tendenzunternehmen oder -betrieb im Sinne des § 118 Absatz 1 Satz 1 des Betriebsverfassungsgesetzes oder bei einer Religionsgemeinschaft oder in einer zu ihr gehörenden karitativen oder erzieherischen Einrichtung
+1. eine Vermittlung auf eine Ausbildungs- oder Arbeitsstelle
+
+a) in einem Tendenzunternehmen oder -betrieb im Sinne des § 118 Absatz 1 Satz 1 des Betriebsverfassungsgesetzes oder
+
+b) bei einer Religionsgemeinschaft oder in einer zu ihr gehörenden karitativen oder erzieherischen Einrichtung
+
+vorgesehen ist,
 
 2. die oder der Ausbildungsuchende oder die oder der Arbeitsuchende bereit ist, auf eine solche Ausbildungs- oder Arbeitsstelle vermittelt zu werden, und
 
@@ -700,6 +1391,8 @@ Die Bundesagentur wird ermächtigt, durch Anordnung die gebührenpflichtigen Tat
 
 5. Stabilisierung einer Beschäftigungsaufnahme
 
+unterstützen (Maßnahmen zur Aktivierung und beruflichen Eingliederung). Für die Aktivierung von Arbeitslosen, deren berufliche Eingliederung auf Grund von schwerwiegenden Vermittlungshemmnissen, insbesondere auf Grund der Dauer ihrer Arbeitslosigkeit, besonders erschwert ist, sollen Maßnahmen gefördert werden, die nach inhaltlicher Ausgestaltung und Dauer den erhöhten Stabilisierungs- und Unterstützungsbedarf der Arbeitslosen berücksichtigen. Versicherungspflichtige Beschäftigungen mit einer Arbeitszeit von mindestens 15 Stunden wöchentlich in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum sind den versicherungspflichtigen Beschäftigungen nach Satz 1 Nummer 3 gleichgestellt. Die Förderung umfasst die Übernahme der angemessenen Kosten für die Teilnahme, soweit dies für die berufliche Eingliederung notwendig ist. Die Förderung kann auf die Weiterleistung von Arbeitslosengeld beschränkt werden.
+
 (2) Die Dauer der Einzel- oder Gruppenmaßnahmen muss deren Zweck und Inhalt entsprechen. Soweit Maßnahmen oder Teile von Maßnahmen nach Absatz 1 bei oder von einem Arbeitgeber durchgeführt werden, dürfen diese jeweils die Dauer von sechs Wochen nicht überschreiten. Die Vermittlung von beruflichen Kenntnissen in Maßnahmen zur Aktivierung und beruflichen Eingliederung darf die Dauer von acht Wochen nicht überschreiten. Maßnahmen des Dritten Abschnitts sind ausgeschlossen.
 
 (3) Die Agentur für Arbeit kann unter Anwendung des Vergaberechts Träger mit der Durchführung von Maßnahmen nach Absatz 1 beauftragen.
@@ -711,6 +1404,8 @@ Die Bundesagentur wird ermächtigt, durch Anordnung die gebührenpflichtigen Tat
 2. eines Trägers, der eine ausschließlich erfolgsbezogen vergütete Arbeitsvermittlung in versicherungspflichtige Beschäftigung anbietet, oder
 
 3. eines Arbeitgebers, der eine dem Maßnahmeziel und -inhalt entsprechende betriebliche Maßnahme von einer Dauer bis zu sechs Wochen anbietet.
+
+Der ausgewählte Träger nach Satz 3 Nummer 1 und der ausgewählte Arbeitgeber nach Satz 3 Nummer 3 haben der Agentur für Arbeit den Aktivierungs- und Vermittlungsgutschein vor Beginn der Maßnahme vorzulegen. Der ausgewählte Träger nach Satz 3 Nummer 2 hat der Agentur für Arbeit den Aktivierungs- und Vermittlungsgutschein nach erstmaligem Vorliegen der Auszahlungsvoraussetzungen vorzulegen.
 
 (5) Die Agentur für Arbeit soll die Entscheidung über die Ausgabe eines Aktivierungs- und Vermittlungsgutscheins nach Absatz 4 von der Eignung und den persönlichen Verhältnissen der Förderberechtigten oder der örtlichen Verfügbarkeit von Arbeitsmarktdienstleistungen abhängig machen.
 
@@ -766,6 +1461,8 @@ Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durch Rechtsver
 
 2. für Unterkunft, sofern der Praktikumsbetrieb vom Wohnort des jungen Menschen nicht in angemessener Zeit erreicht werden kann.
 
+Für die Höhe der Fahrkosten gilt § 63 Absatz 3 entsprechend. Für die Höhe der Kosten für Unterkunft gilt § 86 Nummer 1 entsprechend. Hinsichtlich der Übernahme sonstiger Aufwendungen gilt § 64 Absatz 1 und 3 entsprechend.
+
 ### § 49 — Berufseinstiegsbegleitung
 
 (1) Die Agentur für Arbeit kann förderungsbedürftige junge Menschen durch Maßnahmen der Berufseinstiegsbegleitung fördern, um sie beim Übergang von der allgemeinbildenden Schule in eine Berufsausbildung zu unterstützen, wenn sich Dritte mit mindestens 50 Prozent an der Förderung beteiligen.
@@ -794,6 +1491,8 @@ Die Bundesagentur wird ermächtigt, durch Anordnung das Nähere über Voraussetz
 
 2. nach Aus- und Fortbildung sowie Berufserfahrung der Leitung und der Lehr- und Fachkräfte, nach Gestaltung des Lehrplans, nach Unterrichtsmethode und Güte der zum Einsatz vorgesehenen Lehr- und Lernmittel eine erfolgreiche berufliche Bildung erwarten lässt.
 
+Eine berufsvorbereitende Bildungsmaßnahme, die teilweise im Ausland durchgeführt wird, ist auch für den im Ausland durchgeführten Teil förderungsfähig, wenn dieser Teil im Verhältnis zur Gesamtdauer der berufsvorbereitenden Bildungsmaßnahme angemessen ist und die Hälfte der vorgesehenen Förderdauer nicht übersteigt.
+
 (3) Eine berufsvorbereitende Bildungsmaßnahme kann zur Erleichterung der beruflichen Eingliederung auch allgemeinbildende Fächer enthalten und auf den nachträglichen Erwerb des Hauptschulabschlusses oder eines gleichwertigen Schulabschlusses vorbereiten.
 
 (4) Betriebliche Praktika können abgestimmt auf den individuellen Förderbedarf in angemessenem Umfang vorgesehen werden.
@@ -813,6 +1512,8 @@ Die Bundesagentur wird ermächtigt, durch Anordnung das Nähere über Voraussetz
 1. sich seit mindestens 15 Monaten erlaubt, gestattet oder geduldet im Bundesgebiet aufhalten und
 
 2. schulische Kenntnisse und Kenntnisse der deutschen Sprache besitzen, die einen erfolgreichen Übergang in eine Berufsausbildung erwarten lassen.
+
+Gestattete Ausländerinnen oder Ausländer, die vor dem 1. August 2019 in das Bundesgebiet eingereist sind, müssen sich abweichend von Satz 2 Nummer 1 seit mindestens drei Monaten erlaubt, gestattet oder geduldet dort aufhalten. Für Ausländerinnen und Ausländer, die zum Zeitpunkt der Entscheidung über die Förderberechtigung eine Duldung besitzen, gilt Satz 2 mit der Maßgabe, dass abweichend von Nummer 1 ihre Abschiebung seit mindestens neun Monaten ausgesetzt ist. Für geduldete Ausländerinnen oder Ausländer, die vor dem 1. August 2019 in das Bundesgebiet eingereist sind, muss abweichend von Satz 4 ihre Abschiebung seit mindestens drei Monaten ausgesetzt sein.
 
 ### § 53 — Vorbereitung auf einen Hauptschulabschluss im Rahmen einer berufsvorbereitenden Bildungsmaßnahme
 
@@ -839,6 +1540,8 @@ Bei einer berufsvorbereitenden Bildungsmaßnahme werden dem Träger als Maßnahm
 2. auf einen anerkannten Ausbildungsberuf im Sinne des § 4 Absatz 1 des Berufsbildungsgesetzes, § 25 Absatz 1 Satz 1 der Handwerksordnung, des Seearbeitsgesetzes, nach Teil 2 des Pflegeberufegesetzes oder des Altenpflegegesetzes vorbereitet und
 
 3. in Vollzeit oder in Teilzeit von mindestens 20 Wochenstunden durchgeführt wird.
+
+Eine Einstiegsqualifizierung kann für Menschen mit Behinderungen im Sinne des § 19 auch gefördert werden, wenn sie auf eine Ausbildung nach den Ausbildungsregelungen des § 66 des Berufsbildungsgesetzes oder des § 42r der Handwerksordnung vorbereitet.
 
 (3) Der Abschluss des Vertrags ist der nach dem Berufsbildungsgesetz, im Fall der Vorbereitung auf einen nach Teil 2 des Pflegeberufegesetzes oder nach dem Altenpflegegesetz anerkannten Ausbildungsberuf der nach Landesrecht zuständigen Stelle anzuzeigen. Die vermittelten Fertigkeiten, Kenntnisse und Fähigkeiten sind vom Betrieb zu bescheinigen. Die zuständige Stelle stellt über die erfolgreich durchgeführte betriebliche Einstiegsqualifizierung ein Zertifikat aus.
 
@@ -946,11 +1649,15 @@ Die Bundesagentur wird ermächtigt, durch Anordnung das Nähere zu bestimmen
 
 2. bei einer erforderlichen auswärtigen Unterbringung Kosten für die An- und Abreise und für eine monatliche Familienheimfahrt oder anstelle der Familienheimfahrt für eine monatliche Fahrt einer oder eines Angehörigen zum Aufenthaltsort der oder des Auszubildenden.
 
+Eine auswärtige Unterbringung ist erforderlich, wenn die Ausbildungsstätte vom Familienwohnort aus nicht in angemessener Zeit erreicht werden kann.
+
 (2) Abweichend von Absatz 1 Nummer 2 werden bei einer Förderung im Ausland folgende Kosten der oder des Auszubildenden zugrunde gelegt:
 
 1. bei einem Ausbildungsort innerhalb Europas die Kosten für eine Hin- und Rückreise je Ausbildungshalbjahr,
 
 2. bei einem Ausbildungsort außerhalb Europas die Kosten für eine Hin- und Rückreise je Ausbildungsjahr.
+
+In besonderen Härtefällen können die notwendigen Aufwendungen für eine weitere Hin- und Rückreise zugrunde gelegt werden.
 
 (3) Die Fahrkosten werden in Höhe des Betrags zugrunde gelegt, der bei Benutzung des zweckmäßigsten regelmäßig verkehrenden öffentlichen Verkehrsmittels in der niedrigsten Klasse zu zahlen ist; bei Benutzung sonstiger Verkehrsmittel wird für Fahrkosten die Höhe der Wegstreckenentschädigung nach § 5 Absatz 1 des Bundesreisekostengesetzes zugrunde gelegt. Bei nicht geringfügigen Fahrpreiserhöhungen hat auf Antrag eine Anpassung zu erfolgen, wenn der Bewilligungszeitraum noch mindestens zwei weitere Monate andauert. Kosten für Pendelfahrten werden nur bis zur Höhe des Betrags zugrunde gelegt, der nach § 86 insgesamt erbracht werden kann.
 
@@ -1034,7 +1741,11 @@ Für die Anpassung der Bedarfssätze gilt § 35 Satz 1 und 2 des Bundesausbildun
 
 1. bei Krankheit längstens bis zum Ende des dritten auf den Eintritt der Krankheit folgenden Kalendermonats, im Fall einer Berufsausbildung jedoch nur, solange das Berufsausbildungsverhältnis fortbesteht,
 
-2. für Zeiten einer Schwangerschaft oder nach der Entbindung, wenn a)bei einer Berufsausbildung die Fehlzeit durch ein Beschäftigungsverbot oder eine Schutzfrist aufgrund der Schwangerschaft oder der Geburt entsteht oderb)bei einer berufsvorbereitenden Bildungsmaßnahme die Maßnahme nicht länger als 14 Wochen, im Fall von Früh- oder Mehrlingsgeburten oder, wenn vor Ablauf von acht Wochen nach der Entbindung bei dem Kind eine Behinderung im Sinne von § 2 Absatz 1 des Neunten Buches Sozialgesetzbuch ärztlich festgestellt wird, nicht länger als 18 Wochen (§ 3 des Mutterschutzgesetzes) unterbrochen wird, bei einer Berufsausbildung die Fehlzeit durch ein Beschäftigungsverbot oder eine Schutzfrist aufgrund der Schwangerschaft oder der Geburt entsteht oder bei einer berufsvorbereitenden Bildungsmaßnahme die Maßnahme nicht länger als 14 Wochen, im Fall von Früh- oder Mehrlingsgeburten oder, wenn vor Ablauf von acht Wochen nach der Entbindung bei dem Kind eine Behinderung im Sinne von § 2 Absatz 1 des Neunten Buches Sozialgesetzbuch ärztlich festgestellt wird, nicht länger als 18 Wochen (§ 3 des Mutterschutzgesetzes) unterbrochen wird,
+2. für Zeiten einer Schwangerschaft oder nach der Entbindung, wenn
+
+a) bei einer Berufsausbildung die Fehlzeit durch ein Beschäftigungsverbot oder eine Schutzfrist aufgrund der Schwangerschaft oder der Geburt entsteht oder
+
+b) bei einer berufsvorbereitenden Bildungsmaßnahme die Maßnahme nicht länger als 14 Wochen, im Fall von Früh- oder Mehrlingsgeburten oder, wenn vor Ablauf von acht Wochen nach der Entbindung bei dem Kind eine Behinderung im Sinne von § 2 Absatz 1 des Neunten Buches Sozialgesetzbuch ärztlich festgestellt wird, nicht länger als 18 Wochen (§ 3 des Mutterschutzgesetzes) unterbrochen wird,
 
 3. wenn bei einer Berufsausbildung die oder der Auszubildende aus einem sonstigen Grund der Berufsausbildung fernbleibt und die Ausbildungsvergütung weitergezahlt oder an deren Stelle eine Ersatzleistung erbracht wird oder
 
@@ -1070,11 +1781,15 @@ Die Bundesagentur wird ermächtigt, durch Anordnung das Nähere über Voraussetz
 
 2. ein Wechsel des Wohnortes für die Aufnahme der Ausbildung erforderlich ist.
 
+§ 116 Absatz 2 gilt entsprechend.
+
 (2) Die Höhe des Mobilitätszuschusses richtet sich nach den erforderlichen Fahrkosten für zwei monatliche Familienheimfahrten. Für die Höhe der Fahrkosten gilt § 63 Absatz 3 entsprechend.
 
 (3) § 56 Absatz 1 Nummer 3 und § 63 dieses Buches sowie § 73 des Neunten Buches bleiben unberührt.
 
 ### § 74 — Assistierte Ausbildung
+
+(1) Die Agentur für Arbeit kann förderungsberechtigte junge Menschen und deren Ausbildungsbetriebe während einer betrieblichen Berufsausbildung oder einer Einstiegsqualifizierung (begleitende Phase) durch Maßnahmen der Assistierten Ausbildung fördern. Die Maßnahme kann auch eine vorgeschaltete Phase enthalten, die die Aufnahme einer betrieblichen Berufsausbildung unterstützt (Vorphase).
 
 (2) Ziele der Assistierten Ausbildung sind
 
@@ -1082,11 +1797,19 @@ Die Bundesagentur wird ermächtigt, durch Anordnung das Nähere über Voraussetz
 
 2. die Hinführung auf den Abschluss der betrieblichen Berufsausbildung.
 
+Das Ziel der Assistierten Ausbildung ist auch erreicht, wenn der junge Mensch seine betriebliche Berufsausbildung ohne die Unterstützung fortsetzen und abschließen kann.
+
 (3) Förderungsberechtigt sind junge Menschen, die ohne Unterstützung
 
 1. eine Berufsausbildung nicht aufnehmen oder fortsetzen können oder voraussichtlich Schwierigkeiten haben werden, die Berufsausbildung abzuschließen, oder
 
-2. wegen in ihrer Person liegender Gründe a)nach der vorzeitigen Lösung eines betrieblichen Berufsausbildungsverhältnisses eine weitere Berufsausbildung nicht aufnehmen oderb)nach Abschluss einer mit Assistierter Ausbildung unterstützten Berufsausbildung ein Arbeitsverhältnis nicht begründen oder festigen können. nach der vorzeitigen Lösung eines betrieblichen Berufsausbildungsverhältnisses eine weitere Berufsausbildung nicht aufnehmen oder nach Abschluss einer mit Assistierter Ausbildung unterstützten Berufsausbildung ein Arbeitsverhältnis nicht begründen oder festigen können.
+2. wegen in ihrer Person liegender Gründe
+
+a) nach der vorzeitigen Lösung eines betrieblichen Berufsausbildungsverhältnisses eine weitere Berufsausbildung nicht aufnehmen oder
+
+b) nach Abschluss einer mit Assistierter Ausbildung unterstützten Berufsausbildung ein Arbeitsverhältnis nicht begründen oder festigen können.
+
+Förderungsberechtigt sind auch junge Menschen, die wegen in ihrer Person liegender Gründe während einer Einstiegsqualifizierung zusätzlicher Unterstützung bedürfen. Die Förderungsberechtigung endet im Fall des Satzes 1 Nummer 2 Buchstabe b spätestens sechs Monate nach Begründung eines Arbeitsverhältnisses oder spätestens ein Jahr nach Ende der Berufsausbildung.
 
 (4) Der junge Mensch wird, auch im Betrieb, individuell und kontinuierlich unterstützt und sozialpädagogisch begleitet. Ihm steht beim Träger der Assistierten Ausbildung über die gesamte Laufzeit der Förderung insbesondere eine feste Ausbildungsbegleiterin oder ein fester Ausbildungsbegleiter zur Verfügung.
 
@@ -1126,6 +1849,8 @@ Die Bundesagentur wird ermächtigt, durch Anordnung das Nähere über Voraussetz
 
 2. zur Stabilisierung des Berufsausbildungsverhältnisses oder der Einstiegsqualifizierung
 
+unterstützt werden.
+
 ### § 75a — Vorphase der Assistierten Ausbildung
 
 (1) In der Vorphase sind junge Menschen förderungsberechtigt, wenn sie zusätzlich zu der in § 74 Absatz 3 Satz 1 Nummer 1 genannten Voraussetzung die Vollzeitschulpflicht nach den Gesetzen der Länder erfüllt haben. Ausländerinnen und Ausländer sind förderungsberechtigt, wenn die Voraussetzungen nach Satz 1 vorliegen und sie eine Erwerbstätigkeit ausüben dürfen oder ihnen eine Erwerbstätigkeit erlaubt werden kann. Für eine Unterstützung in dieser Phase müssen Ausländerinnen und Ausländer, die eine Aufenthaltsgestattung nach dem Asylgesetz oder eine Duldung besitzen, zudem
@@ -1133,6 +1858,8 @@ Die Bundesagentur wird ermächtigt, durch Anordnung das Nähere über Voraussetz
 1. sich seit mindestens 15 Monaten erlaubt, gestattet oder geduldet im Bundesgebiet aufhalten und
 
 2. schulische Kenntnisse und Kenntnisse der deutschen Sprache besitzen, die einen erfolgreichen Übergang in eine Berufsausbildung erwarten lassen.
+
+Gestattete oder geduldete Ausländerinnen oder Ausländer, die vor dem 1. August 2019 in das Bundesgebiet eingereist sind, müssen sich abweichend von Satz 3 Nummer 1 seit mindestens drei Monaten erlaubt, gestattet oder geduldet dort aufhalten.
 
 (2) In der Vorphase wird der junge Mensch bei der Suche nach und Aufnahme einer betrieblichen Berufsausbildung unterstützt. Abgestimmt auf den individuellen Förderbedarf sind in angemessenem Umfang betriebliche Praktika vorzusehen.
 
@@ -1160,13 +1887,23 @@ Die Bundesagentur wird ermächtigt, durch Anordnung das Nähere über Voraussetz
 
 2. deren betriebliches oder außerbetriebliches Berufsausbildungsverhältnis vorzeitig gelöst worden ist und deren Eingliederung in betriebliche Berufsausbildung auch mit ausbildungsfördernden Leistungen nach diesem Buch aussichtslos ist, sofern zu erwarten ist, dass sie die Berufsausbildung erfolgreich abschließen können.
 
+Förderungsberechtigt sind auch junge Menschen, die hinreichende Bewerbungsbemühungen nachgewiesen sowie Angebote der Berufsberatung wahrgenommen haben und bei denen ungeachtet der Vermittlungsbemühungen der Agentur für Arbeit die Aufnahme einer betrieblichen Berufsausbildung auch mit ausbildungsfördernden Leistungen nach diesem Buch nicht zu erwarten ist, wenn sie in einer Region wohnen, in der die Agenturen für Arbeit unter Einbindung der Sozialpartner eine erhebliche Unterversorgung an Ausbildungsplätzen festgestellt haben.
+
 (6) Nicht förderungsberechtigt sind
 
 1. Ausländerinnen und Ausländer, die weder in der Bundesrepublik Deutschland Arbeitnehmerinnen, Arbeitnehmer oder Selbständige noch auf Grund des § 2 Absatz 3 des Freizügigkeitsgesetzes/EU freizügigkeitsberechtigt sind, und ihre Familienangehörigen für die ersten drei Monate ihres Aufenthalts,
 
-2. Ausländerinnen und Ausländer, a)die kein Aufenthaltsrecht haben oderb)deren Aufenthaltsrecht sich allein aus dem Zweck der Arbeitsuche, der Suche nach einem Ausbildungs- oder Studienplatz, der Ausbildung oder des Studiums ergibt,und ihre Familienangehörigen, die kein Aufenthaltsrecht haben oder deren Aufenthaltsrecht sich allein aus dem Zweck der Arbeitsuche, der Suche nach einem Ausbildungs- oder Studienplatz, der Ausbildung oder des Studiums ergibt,
+2. Ausländerinnen und Ausländer,
+
+a) die kein Aufenthaltsrecht haben oder
+
+b) deren Aufenthaltsrecht sich allein aus dem Zweck der Arbeitsuche, der Suche nach einem Ausbildungs- oder Studienplatz, der Ausbildung oder des Studiums ergibt,
+
+und ihre Familienangehörigen,
 
 3. Leistungsberechtigte nach § 1 des Asylbewerberleistungsgesetzes.
+
+Satz 1 Nummer 1 gilt nicht für Ausländerinnen und Ausländer, die sich mit einem Aufenthaltstitel nach Kapitel 2 Abschnitt 5 des Aufenthaltsgesetzes in der Bundesrepublik Deutschland aufhalten. Abweichend von Satz 1 Nummer 2 können Ausländerinnen und Ausländer und ihre Familienangehörigen gefördert werden, wenn sie seit mindestens fünf Jahren ihren gewöhnlichen Aufenthalt im Bundesgebiet haben; dies gilt nicht, wenn der Verlust des Rechts nach § 2 Absatz 1 des Freizügigkeitsgesetzes/EU festgestellt wurde. Die Frist nach Satz 3 beginnt mit der Anmeldung bei der zuständigen Meldebehörde. Zeiten des nicht rechtmäßigen Aufenthalts, in denen eine Ausreisepflicht besteht, werden auf Zeiten des gewöhnlichen Aufenthalts nicht angerechnet.
 
 (7) Die Agentur für Arbeit erstattet dem Träger, der die außerbetriebliche Berufsausbildung durchführt, die von diesem an die Auszubildende oder den Auszubildenden zu zahlende Ausbildungsvergütung, jedoch höchstens den Betrag nach § 17 Absatz 2 des Berufsbildungsgesetzes. Wird die Berufsausbildung in Teilzeit durchgeführt, bemisst sich dieser Betrag unter entsprechender Berücksichtigung des § 17 Absatz 5 Satz 3 des Berufsbildungsgesetzes. Der Betrag erhöht sich um den vom Träger zu tragenden Anteil am Gesamtsozialversicherungsbeitrag.
 
@@ -1206,6 +1943,8 @@ Die Bundesagentur wird ermächtigt, durch Anordnung das Nähere über Voraussetz
 
 3. die Maßnahme und der Träger der Maßnahme für die Förderung zugelassen sind.
 
+Als Weiterbildung gilt die Zeit vom ersten Tag bis zum letzten Tag der Maßnahme mit Unterrichtsveranstaltungen, es sei denn, die Maßnahme ist vorzeitig beendet worden.
+
 (1a) Anerkannt wird die Notwendigkeit der Weiterbildung bei arbeitslosen Arbeitnehmerinnen und Arbeitnehmern auch, wenn durch den Erwerb erweiterter beruflicher Kompetenzen die individuelle Beschäftigungsfähigkeit verbessert wird und sie nach Lage und Entwicklung des Arbeitsmarktes zweckmäßig ist.
 
 (2) Der nachträgliche Erwerb eines Berufsabschlusses durch Arbeitnehmerinnen und Arbeitnehmer wird durch Übernahme der Weiterbildungskosten gefördert, wenn die Arbeitnehmerinnen und Arbeitnehmer
@@ -1218,11 +1957,15 @@ Die Bundesagentur wird ermächtigt, durch Anordnung das Nähere über Voraussetz
 
 4. mit dem angestrebten Beruf ihre Beschäftigungschancen verbessern.
 
+Arbeitnehmerinnen und Arbeitnehmer ohne Berufsabschluss, die noch nicht drei Jahre beruflich tätig gewesen sind, werden nur gefördert, wenn eine Berufsausbildung oder eine berufsvorbereitende Bildungsmaßnahme aus in ihrer Person liegenden Gründen nicht möglich oder nicht zumutbar ist oder die Weiterbildung in einem Engpassberuf angestrebt wird. Zeiten der Arbeitslosigkeit, der Kindererziehung und der Pflege pflegebedürftiger Personen mit mindestens Pflegegrad 2 stehen Zeiten einer Beschäftigung nach Satz 1 Nummer 1 gleich. Absatz 1 Satz 1 Nummer 2 und 3 und Satz 2 gelten entsprechend.
+
 (3) Arbeitnehmerinnen und Arbeitnehmer werden durch Übernahme der Weiterbildungskosten zum nachträglichen Erwerb des Hauptschulabschlusses oder eines gleichwertigen Schulabschlusses gefördert, wenn
 
 1. sie die Voraussetzungen für die Förderung der beruflichen Weiterbildung nach Absatz 1 erfüllen und
 
 2. zu erwarten ist, dass sie an der Maßnahme erfolgreich teilnehmen werden.
+
+Absatz 2 Satz 2 gilt entsprechend. Die Leistung wird nur erbracht, soweit sie nicht für den gleichen Zweck durch Dritte erbracht wird. Die Agentur für Arbeit hat darauf hinzuwirken, dass sich die für die allgemeine Schulbildung zuständigen Länder an den Kosten der Maßnahme beteiligen. Leistungen Dritter zur Aufstockung der Leistung bleiben anrechnungsfrei.
 
 (3a) Arbeitnehmerinnen und Arbeitnehmer können zum Erwerb von Grundkompetenzen durch die Übernahme der Weiterbildungskosten gefördert werden, wenn
 
@@ -1250,11 +1993,19 @@ Die Bundesagentur wird ermächtigt, durch Anordnung das Nähere über Voraussetz
 
 5. die Maßnahme und der Träger der Maßnahme für die Förderung zugelassen sind.
 
+Ausgeschlossen von der Förderung ist die Teilnahme an Maßnahmen, zu deren Durchführung der Arbeitgeber auf Grund bundes- oder landesrechtlicher Regelungen verpflichtet ist.
+
 (2) Nach Absatz 1 soll nur gefördert werden, wenn sich der Arbeitgeber in angemessenem Umfang an den Lehrgangskosten beteiligt. Angemessen ist die Beteiligung, wenn der Betrieb, dem die Arbeitnehmerin oder der Arbeitnehmer angehört,
 
 1. mindestens 50 und weniger als 500 Beschäftigte hat und der Arbeitgeber 50 Prozent,
 
 2. 500 Beschäftigte oder mehr hat und der Arbeitgeber 75 Prozent
+
+der Lehrgangskosten trägt. Abweichend von Satz 1 soll in Betrieben mit weniger als 50 Beschäftigten von einer Kostenbeteiligung des Arbeitgebers abgesehen werden. Bei Betrieben mit weniger als 500 Beschäftigten soll von einer Kostenbeteiligung des Arbeitgebers abgesehen werden, wenn die Arbeitnehmerin oder der Arbeitnehmer
+
+1. bei Beginn der Teilnahme das 45. Lebensjahr vollendet hat oder
+
+2. schwerbehindert im Sinne des § 2 Absatz 2 des Neunten Buches ist.
 
 (3) Für die berufliche Weiterbildung von Arbeitnehmerinnen und Arbeitnehmern können Arbeitgeber durch Zuschüsse zum Arbeitsentgelt gefördert werden, soweit die Weiterbildung im Rahmen eines bestehenden Arbeitsverhältnisses durchgeführt wird. Die Zuschüsse können für Arbeitnehmerinnen und Arbeitnehmer, bei denen die Voraussetzungen für eine Weiterbildungsförderung wegen eines fehlenden Berufsabschlusses nach § 81 Absatz 2 erfüllt sind, bis zur Höhe des Betrags erbracht werden, der sich als anteiliges Arbeitsentgelt für weiterbildungsbedingte Zeiten ohne Arbeitsleistung errechnet. Dieses umfasst auch den darauf entfallenden pauschalen Arbeitgeberanteil am Gesamtsozialversicherungsbeitrag. Im Übrigen können bei Vorliegen der Voraussetzungen nach Absatz 1 Zuschüsse für Arbeitnehmerinnen und Arbeitnehmer in Betrieben mit
 
@@ -1264,6 +2015,8 @@ Die Bundesagentur wird ermächtigt, durch Anordnung das Nähere über Voraussetz
 
 3. 500 Beschäftigten oder mehr in Höhe von 25 Prozent
 
+des berücksichtigungsfähigen Arbeitsentgelts nach den Sätzen 2 und 3 erbracht werden.
+
 (4) Bei Vorliegen einer Betriebsvereinbarung über die berufliche Weiterbildung oder eines Tarifvertrages, der betriebsbezogen berufliche Weiterbildung vorsieht, verringert sich die Beteiligung des Arbeitgebers an den Lehrgangskosten nach Absatz 2 unabhängig von der Betriebsgröße um fünf Prozentpunkte. Die Zuschüsse zum Arbeitsentgelt nach Absatz 3 Satz 4 können bei Vorliegen der Voraussetzungen nach Satz 1 um fünf Prozentpunkte erhöht werden.
 
 (5) Der Antrag auf Förderung nach Absatz 1 kann auch vom Arbeitgeber gestellt und die Förderleistungen an diesen erbracht werden, wenn
@@ -1272,9 +2025,17 @@ Die Bundesagentur wird ermächtigt, durch Anordnung das Nähere über Voraussetz
 
 2. diese Arbeitnehmerinnen oder Arbeitnehmer oder die Betriebsvertretung ihr Einverständnis hierzu erklärt haben.
 
+Bei der Ermessensentscheidung nach den Absätzen 1 bis 4 kann die Agentur für Arbeit die individuellen und betrieblichen Belange pauschalierend für alle betroffenen Arbeitnehmerinnen und Arbeitnehmer einheitlich und maßnahmebezogen berücksichtigen und die Leistungen als Gesamtleistung bewilligen. Der Arbeitgeber hat der Agentur für Arbeit die Weiterleitung der Leistungen für Kosten, die den Arbeitnehmerinnen und Arbeitnehmern sowie dem Träger der Maßnahme unmittelbar entstehen, spätestens drei Monate nach Ende der Maßnahme nachzuweisen. § 83 Absatz 2 bleibt unberührt.
+
 (6) § 81 Absatz 4 findet Anwendung. Der Bildungsgutschein kann in Förderhöhe und Förderumfang beschränkt werden. Bei der Feststellung der Zahl der Beschäftigten sind zu berücksichtigen,
 
-1. Teilzeitbeschäftigte mit einer regelmäßigen wöchentlichen Arbeitszeit von a)nicht mehr als zehn Stunden mit 0,25,b)nicht mehr als 20 Stunden mit 0,50 undc)nicht mehr als 30 Stunden mit 0,75 und nicht mehr als zehn Stunden mit 0,25, nicht mehr als 20 Stunden mit 0,50 und nicht mehr als 30 Stunden mit 0,75 und
+1. Teilzeitbeschäftigte mit einer regelmäßigen wöchentlichen Arbeitszeit von
+
+a) nicht mehr als zehn Stunden mit 0,25,
+
+b) nicht mehr als 20 Stunden mit 0,50 und
+
+c) nicht mehr als 30 Stunden mit 0,75 und
 
 2. im Rahmen der Bestimmung der Betriebsgröße nach den Absätzen 1 bis 3 sämtliche Beschäftigte des Unternehmens, dem der Betrieb angehört, und, falls das Unternehmen einem Konzern angehört, die Zahl der Beschäftigten des Konzerns.
 
@@ -1302,7 +2063,15 @@ Die Bundesagentur wird ermächtigt, durch Anordnung das Nähere über Voraussetz
 
 2. der Arbeitgeber die berufliche Weiterbildung finanziert und
 
-3. beim Arbeitgeber durch eine Betriebsvereinbarung oder durch einen Tarifvertrag betriebsbezogene Regelungen getroffen wurden über a)das Bestehen des strukturwandelbedingten Qualifizierungsbedarfs,b)die damit verbundenen Perspektiven der Arbeitnehmerinnen und Arbeitnehmer für eine nachhaltige Beschäftigung im Betrieb undc)die Inanspruchnahme des Qualifizierungsgeldes. das Bestehen des strukturwandelbedingten Qualifizierungsbedarfs, die damit verbundenen Perspektiven der Arbeitnehmerinnen und Arbeitnehmer für eine nachhaltige Beschäftigung im Betrieb und die Inanspruchnahme des Qualifizierungsgeldes.
+3. beim Arbeitgeber durch eine Betriebsvereinbarung oder durch einen Tarifvertrag betriebsbezogene Regelungen getroffen wurden über
+
+a) das Bestehen des strukturwandelbedingten Qualifizierungsbedarfs,
+
+b) die damit verbundenen Perspektiven der Arbeitnehmerinnen und Arbeitnehmer für eine nachhaltige Beschäftigung im Betrieb und
+
+c) die Inanspruchnahme des Qualifizierungsgeldes.
+
+Abweichend von Satz 1 Nummer 1 ist es in Betrieben mit weniger als 250 Arbeitnehmerinnen und Arbeitnehmern ausreichend, wenn mindestens 10 Prozent der Arbeitnehmerinnen und Arbeitnehmer von strukturwandelbedingtem Qualifizierungsbedarf betroffen sind. Die Anzahl der Arbeitnehmerinnen und Arbeitnehmer nach Satz 1 Nummer 1 und Satz 2 ist in dem Betrieb zu ermitteln, für den die Betriebsvereinbarung oder der Tarifvertrag abgeschlossen wurde. Der nach Satz 1 Nummer 1 oder Satz 2 ermittelte Anteil der betroffenen Arbeitnehmerinnen und Arbeitnehmer gilt für die Dauer von drei Jahren ab Antragstellung. Arbeitnehmerinnen und Arbeitnehmer dürfen nicht an den Kosten nach Satz 1 Nummer 2 beteiligt werden; zulässig ist eine Kostenübernahme durch Dritte. Abweichend von Satz 1 Nummer 3 ist in Betrieben mit weniger als zehn Arbeitnehmerinnen und Arbeitnehmern anstelle einer Betriebsvereinbarung oder eines Tarifvertrags eine schriftliche Erklärung des Arbeitgebers ausreichend.
 
 (3) Bei der Ausübung des Ermessens hat die Agentur für Arbeit die Notwendigkeit der strukturwandelbedingten Qualifizierungsbedarfe, die mit der beruflichen Weiterbildung verbundenen Beschäftigungsperspektiven und das Ausmaß der Inanspruchnahme nach § 323 Absatz 3 angemessen zu berücksichtigen.
 
@@ -1314,11 +2083,15 @@ Die Bundesagentur wird ermächtigt, durch Anordnung das Nähere über Voraussetz
 
 3. das Arbeitsverhältnis nicht gekündigt oder durch Aufhebungsvertrag aufgelöst ist.
 
+Die persönlichen Voraussetzungen sind auch erfüllt, wenn die Arbeitnehmerin oder der Arbeitnehmer während des Bezugs von Qualifizierungsgeld arbeitsunfähig wird, solange Anspruch auf Fortzahlung des Arbeitsentgelts im Krankheitsfall besteht oder ohne den Arbeitsausfall bestehen würde. § 98 Absatz 3 gilt entsprechend. Die persönlichen Voraussetzungen sind in Zeiten, in denen ein Anspruch der Arbeitnehmerin oder des Arbeitnehmers auf Urlaubsentgelt besteht, nicht erfüllt.
+
 (5) Eine Förderung ist nicht möglich, wenn
 
 1. der Arbeitgeber auf Grund bundes- oder landesrechtlicher Regelungen zur Durchführung der Maßnahme verpflichtet ist oder
 
 2. für die gleiche Maßnahme Leistungen nach § 82 beantragt wurden.
+
+Die §§ 107 und 108 gelten entsprechend, das Qualifizierungsgeld tritt an die Stelle des Kurzarbeitergeldes.
 
 (6) Behinderungsbedingt erforderliche Mehraufwendungen, die im Zusammenhang mit der Teilnahme an einer nach Absatz 1 geförderten Maßnahme entstehen, werden übernommen.
 
@@ -1331,6 +2104,8 @@ Die Bundesagentur wird ermächtigt, durch Anordnung das Nähere über Voraussetz
 1. für Arbeitnehmerinnen und Arbeitnehmer, die beim Arbeitslosengeld die Voraussetzungen für den erhöhten Leistungssatz erfüllen würden, 67 Prozent,
 
 2. für die übrigen Arbeitnehmerinnen und Arbeitnehmer 60 Prozent
+
+der durchschnittlich auf den Tag entfallenden Nettoentgeltdifferenz im Referenzzeitraum. Die Nettoentgeltdifferenz entspricht der Differenz zwischen dem pauschalierten Nettoentgelt aus dem beitragspflichtigen Bruttoarbeitsentgelt im Referenzzeitraum (Soll-Entgelt) und dem pauschalierten Nettoentgelt aus einem fiktiven beitragspflichtigen Bruttoarbeitsentgelt, das sich unter Annahme des Entgeltausfalls durch den weiterbildungsbedingten Arbeitsausfall wegen einer Maßnahme im Rahmen von § 82a im Referenzzeitraum ergibt (Ist-Entgelt). Der Referenzzeitraum ist der letzte Entgeltabrechnungszeitraum, welcher spätestens drei Monate vor Anspruchsbeginn abgerechnet wurde.
 
 (2) Bei der Bestimmung der Nettoentgeltdifferenz bleiben Arbeitsentgelte außer Betracht,
 
@@ -1359,6 +2134,8 @@ Die Bundesagentur wird ermächtigt, durch Anordnung das Nähere über Voraussetz
 1. vom Arbeitgeber wegen der Teilnahme an einer Maßnahme im Rahmen von § 82a erhält oder
 
 2. auf Grund eines bestehenden Arbeitsverhältnisses ohne Ausübung einer Beschäftigung für die Zeit der Teilnahme an einer Maßnahme im Rahmen von § 82a erhält,
+
+werden nicht auf das Qualifizierungsgeld angerechnet, soweit sie zusammen mit dem Qualifizierungsgeld das Soll-Entgelt nicht übersteigen.
 
 ### § 83 — Weiterbildungskosten
 
@@ -1448,6 +2225,8 @@ Die Förderhöhe und die Förderdauer richten sich nach dem Umfang der Einschrä
 
 2. der pauschalierte Anteil des Arbeitgebers am Gesamtsozialversicherungsbeitrag.
 
+Einmalig gezahltes Arbeitsentgelt ist nicht zu berücksichtigen.
+
 (2) Der Eingliederungszuschuss wird zu Beginn der Maßnahme in monatlichen Festbeträgen für die Förderdauer festgelegt. Die monatlichen Festbeträge werden vermindert, wenn sich das zu berücksichtigende Arbeitsentgelt verringert.
 
 ### § 92 — Förderungsausschluss und Rückzahlung
@@ -1470,6 +2249,8 @@ Die Förderhöhe und die Förderdauer richten sich nach dem Umfang der Einschrä
 
 5. der Eingliederungszuschuss für die Einstellung eines besonders betroffenen schwerbehinderten Menschen geleistet wird.
 
+Die Rückzahlung ist auf die Hälfte des geleisteten Förderbetrags begrenzt und darf den in den letzten zwölf Monaten vor Beendigung des Beschäftigungsverhältnisses geleisteten Förderbetrag nicht überschreiten. Ungeförderte Nachbeschäftigungszeiten sind anteilig zu berücksichtigen. Die Nachbeschäftigungszeit entspricht der Förderdauer; sie beträgt längstens zwölf Monate.
+
 ## Zweiter Unterabschnitt: Selbständige Tätigkeit
 
 ### § 93 — Gründungszuschuss
@@ -1483,6 +2264,8 @@ Die Förderhöhe und die Förderdauer richten sich nach dem Umfang der Einschrä
 2. der Agentur für Arbeit die Tragfähigkeit der Existenzgründung nachweist und
 
 3. ihre oder seine Kenntnisse und Fähigkeiten zur Ausübung der selbständigen Tätigkeit darlegt.
+
+Zum Nachweis der Tragfähigkeit der Existenzgründung ist der Agentur für Arbeit die Stellungnahme einer fachkundigen Stelle vorzulegen; fachkundige Stellen sind insbesondere die Industrie- und Handelskammern, Handwerkskammern, berufsständische Kammern, Fachverbände und Kreditinstitute.
 
 (3) Der Gründungszuschuss wird nicht geleistet, solange Ruhenstatbestände nach den §§ 156 bis 159 vorliegen oder vorgelegen hätten.
 
@@ -1510,6 +2293,8 @@ Arbeitnehmerinnen und Arbeitnehmer haben Anspruch auf Kurzarbeitergeld, wenn
 
 4. der Arbeitsausfall der Agentur für Arbeit angezeigt worden ist.
 
+Arbeitnehmerinnen und Arbeitnehmer in Betrieben nach § 101 Absatz 1 Nummer 1 haben in der Schlechtwetterzeit Anspruch auf Kurzarbeitergeld in Form des Saison-Kurzarbeitergeldes.
+
 ### § 96 — Erheblicher Arbeitsausfall
 
 (1) Ein Arbeitsausfall ist erheblich, wenn
@@ -1521,6 +2306,8 @@ Arbeitnehmerinnen und Arbeitnehmer haben Anspruch auf Kurzarbeitergeld, wenn
 3. er nicht vermeidbar ist und
 
 4. im jeweiligen Kalendermonat (Anspruchszeitraum) mindestens ein Drittel der in dem Betrieb beschäftigten Arbeitnehmerinnen und Arbeitnehmer von einem Entgeltausfall von jeweils mehr als 10 Prozent ihres monatlichen Bruttoentgelts betroffen ist; der Entgeltausfall kann auch jeweils 100 Prozent des monatlichen Bruttoentgelts betragen.
+
+Bei den Berechnungen nach Satz 1 Nummer 4 sind Auszubildende nicht mitzuzählen.
 
 (2) Ein Arbeitsausfall beruht auch auf wirtschaftlichen Gründen, wenn er durch eine Veränderung der betrieblichen Strukturen verursacht wird, die durch die allgemeine wirtschaftliche Entwicklung bedingt ist.
 
@@ -1534,6 +2321,20 @@ Arbeitnehmerinnen und Arbeitnehmer haben Anspruch auf Kurzarbeitergeld, wenn
 
 3. durch die Nutzung von im Betrieb zulässigen Arbeitszeitschwankungen ganz oder teilweise vermieden werden kann.
 
+Die Auflösung eines Arbeitszeitguthabens kann von der Arbeitnehmerin oder dem Arbeitnehmer nicht verlangt werden, soweit es
+
+1. vertraglich ausschließlich zur Überbrückung von Arbeitsausfällen außerhalb der Schlechtwetterzeit (§ 101 Absatz 1) bestimmt ist und den Umfang von 50 Stunden nicht übersteigt,
+
+2. ausschließlich für die in § 7c Absatz 1 des Vierten Buches genannten Zwecke bestimmt ist,
+
+3. zur Vermeidung der Inanspruchnahme von Saison-Kurzarbeitergeld angespart worden ist und den Umfang von 150 Stunden nicht übersteigt,
+
+4. den Umfang von 10 Prozent der ohne Mehrarbeit geschuldeten Jahresarbeitszeit einer Arbeitnehmerin oder eines Arbeitnehmers übersteigt oder
+
+5. länger als ein Jahr unverändert bestanden hat.
+
+In einem Betrieb, in dem eine Vereinbarung über Arbeitszeitschwankungen gilt, nach der mindestens 10 Prozent der ohne Mehrarbeit geschuldeten Jahresarbeitszeit je nach Arbeitsanfall eingesetzt werden, gilt ein Arbeitsausfall, der im Rahmen dieser Arbeitszeitschwankungen nicht mehr ausgeglichen werden kann, als nicht vermeidbar.
+
 ### § 97 — Betriebliche Voraussetzungen
 
 Die betrieblichen Voraussetzungen sind erfüllt, wenn in dem Betrieb mindestens eine Arbeitnehmerin oder ein Arbeitnehmer beschäftigt ist. Betrieb im Sinne der Vorschriften über das Kurzarbeitergeld ist auch eine Betriebsabteilung.
@@ -1542,7 +2343,13 @@ Die betrieblichen Voraussetzungen sind erfüllt, wenn in dem Betrieb mindestens 
 
 (1) Die persönlichen Voraussetzungen sind erfüllt, wenn
 
-1. die Arbeitnehmerin oder der Arbeitnehmer nach Beginn des Arbeitsausfalls eine versicherungspflichtige Beschäftigung a)fortsetzt,b)aus zwingenden Gründen aufnimmt oderc)im Anschluss an die Beendigung eines Berufsausbildungsverhältnisses aufnimmt, fortsetzt, aus zwingenden Gründen aufnimmt oder im Anschluss an die Beendigung eines Berufsausbildungsverhältnisses aufnimmt,
+1. die Arbeitnehmerin oder der Arbeitnehmer nach Beginn des Arbeitsausfalls eine versicherungspflichtige Beschäftigung
+
+a) fortsetzt,
+
+b) aus zwingenden Gründen aufnimmt oder
+
+c) im Anschluss an die Beendigung eines Berufsausbildungsverhältnisses aufnimmt,
 
 2. das Arbeitsverhältnis nicht gekündigt oder durch Aufhebungsvertrag aufgelöst ist und
 
@@ -1602,6 +2409,8 @@ Die betrieblichen Voraussetzungen sind erfüllt, wenn in dem Betrieb mindestens 
 
 2. an einem Arbeitstag mindestens eine Stunde der regelmäßigen betrieblichen Arbeitszeit ausfällt (Ausfalltag).
 
+Zwingende Witterungsgründe liegen nur vor, wenn es auf Grund von atmosphärischen Einwirkungen (insbesondere Regen, Schnee, Frost) oder deren Folgewirkungen technisch unmöglich, wirtschaftlich unvertretbar oder für die Arbeitnehmerinnen und Arbeitnehmer unzumutbar ist, die Arbeiten fortzuführen. Der Arbeitsausfall ist nicht ausschließlich durch zwingende Witterungsgründe verursacht, wenn er durch Beachtung der besonderen arbeitsschutzrechtlichen Anforderungen an witterungsabhängige Arbeitsplätze vermieden werden kann.
+
 (7) Die weiteren Vorschriften über das Kurzarbeitergeld sind mit Ausnahme der Anzeige des Arbeitsausfalls nach § 99 anzuwenden.
 
 ### § 102 — Ergänzende Leistungen
@@ -1616,7 +2425,7 @@ Die betrieblichen Voraussetzungen sind erfüllt, wenn in dem Betrieb mindestens 
 
 (5) Die Absätze 1 bis 4 gelten im Baugewerbe ausschließlich für solche Arbeitnehmerinnen und Arbeitnehmer, deren Arbeitsverhältnis in der Schlechtwetterzeit nicht aus witterungsbedingten Gründen gekündigt werden kann.
 
-### § 103 — Kurzarbeitergeld für
+### § 103 — Kurzarbeitergeld für Heimarbeiterinnen und Heimarbeiter
 
 (1) Anspruch auf Kurzarbeitergeld haben auch Heimarbeiterinnen und Heimarbeiter, wenn sie ihren Lebensunterhalt ausschließlich oder weitaus überwiegend aus dem Beschäftigungsverhältnis als Heimarbeiterin oder Heimarbeiter beziehen und soweit nicht nachfolgend Abweichendes bestimmt ist.
 
@@ -1648,6 +2457,8 @@ Das Kurzarbeitergeld beträgt
 
 2. für die übrigen Arbeitnehmerinnen und Arbeitnehmer 60 Prozent
 
+der Nettoentgeltdifferenz im Anspruchszeitraum.
+
 ### § 106 — Nettoentgeltdifferenz
 
 (1) Die Nettoentgeltdifferenz entspricht der Differenz zwischen
@@ -1655,6 +2466,8 @@ Das Kurzarbeitergeld beträgt
 1. dem pauschalierten Nettoentgelt aus dem Soll-Entgelt und
 
 2. dem pauschalierten Nettoentgelt aus dem Ist-Entgelt.
+
+Soll-Entgelt ist das Bruttoarbeitsentgelt, das die Arbeitnehmerin oder der Arbeitnehmer ohne den Arbeitsausfall in dem Anspruchszeitraum erzielt hätte, vermindert um Entgelt für Mehrarbeit. Ist-Entgelt ist das Bruttoarbeitsentgelt, das die Arbeitnehmerin oder der Arbeitnehmer in dem Anspruchszeitraum tatsächlich erzielt hat, zuzüglich aller zustehenden Entgeltanteile. Arbeitsentgelt, das einmalig gezahlt wird, bleibt bei der Berechnung von Soll-Entgelt und Ist-Entgelt außer Betracht. Soll-Entgelt und Ist-Entgelt sind auf den nächsten durch 20 teilbaren Euro-Betrag zu runden. § 153 über die Berechnung des Leistungsentgelts beim Arbeitslosengeld gilt mit Ausnahme der Regelungen über den Zeitpunkt der Zuordnung der Lohnsteuerklassen und den Steuerklassenwechsel für die Berechnung der pauschalierten Nettoentgelte beim Kurzarbeitergeld entsprechend. Das Bundesministerium für Arbeit und Soziales wird ermächtigt, einen Programmablauf zur Berechnung der pauschalierten Nettoentgelte für das Kurzarbeitergeld im Bundesanzeiger bekannt zu machen.
 
 (2) Erzielt die Arbeitnehmerin oder der Arbeitnehmer aus anderen als wirtschaftlichen Gründen kein Arbeitsentgelt, ist das Ist-Entgelt um den Betrag zu erhöhen, um den das Arbeitsentgelt aus diesen Gründen gemindert ist. Arbeitsentgelt, das unter Anrechnung des Kurzarbeitergeldes gezahlt wird, bleibt bei der Berechnung des Ist-Entgelts außer Betracht. Bei der Berechnung der Nettoentgeltdifferenz nach Absatz 1 bleiben auf Grund von kollektivrechtlichen Beschäftigungssicherungsvereinbarungen durchgeführte vorübergehende Änderungen der vertraglich vereinbarten Arbeitszeit außer Betracht; die Sätze 1 und 2 sind insoweit nicht anzuwenden.
 
@@ -1670,7 +2483,13 @@ Das Kurzarbeitergeld beträgt
 
 1. vor dem 31. Juli 2024 Kurzarbeitergeld beziehen und
 
-2. an einer während der Kurzarbeit begonnenen beruflichen Weiterbildungsmaßnahme teilnehmen, die a)insgesamt mehr als 120 Stunden dauert und die Maßnahme und der Träger nach den Vorschriften des Fünften Kapitels zugelassen sind oderb)auf ein nach § 2 Absatz 1 des Aufstiegsfortbildungsförderungsgesetzes förderfähiges Fortbildungsziel vorbereitet und von einem für die Durchführung dieser Maßnahme nach § 2a des Aufstiegsfortbildungsförderungsgesetzes geeigneten Träger durchgeführt wird. insgesamt mehr als 120 Stunden dauert und die Maßnahme und der Träger nach den Vorschriften des Fünften Kapitels zugelassen sind oder auf ein nach § 2 Absatz 1 des Aufstiegsfortbildungsförderungsgesetzes förderfähiges Fortbildungsziel vorbereitet und von einem für die Durchführung dieser Maßnahme nach § 2a des Aufstiegsfortbildungsförderungsgesetzes geeigneten Träger durchgeführt wird.
+2. an einer während der Kurzarbeit begonnenen beruflichen Weiterbildungsmaßnahme teilnehmen, die
+
+a) insgesamt mehr als 120 Stunden dauert und die Maßnahme und der Träger nach den Vorschriften des Fünften Kapitels zugelassen sind oder
+
+b) auf ein nach § 2 Absatz 1 des Aufstiegsfortbildungsförderungsgesetzes förderfähiges Fortbildungsziel vorbereitet und von einem für die Durchführung dieser Maßnahme nach § 2a des Aufstiegsfortbildungsförderungsgesetzes geeigneten Träger durchgeführt wird.
+
+Die Erstattung erfolgt für die Zeit, in der die Arbeitnehmerin oder der Arbeitnehmer jeweils vom vorübergehenden Arbeitsausfall betroffen ist. Für die Pauschalierung wird die Sozialversicherungspauschale nach § 153 Absatz 1 Satz 2 Nummer 1 abzüglich des Beitrages zur Arbeitsförderung zu Grunde gelegt.
 
 (2) Dem Arbeitgeber werden bis zum 31. Juli 2024 von der Agentur für Arbeit auf Antrag die Lehrgangskosten für Weiterbildungsmaßnahmen nach Absatz 1 Satz 1 Nummer 2 Buchstabe a für Betriebe mit weniger als zehn Beschäftigten zu 100 Prozent, mit zehn bis 249 Beschäftigten zu 50 Prozent, mit 250 und weniger als 2 500 Beschäftigten zu 25 Prozent und für Betriebe mit 2 500 oder mehr Beschäftigten zu 15 Prozent pauschal für die Zeit der Teilnahme der Arbeitnehmerin oder des Arbeitnehmers an dieser Maßnahme erstattet. Die Anwendung des § 82 ist ausgeschlossen.
 
@@ -1716,6 +2535,8 @@ Das Kurzarbeitergeld beträgt
 
 3. abweichend von § 96 Absatz 4 Satz 2 Nummer 3 die Vermeidbarkeit eines Arbeitsausfalls zu regeln, indem auf den Einsatz von Arbeitszeitguthaben und negativen Arbeitszeitsalden vollständig oder teilweise verzichtet wird.
 
+Die Rechtsverordnung ist zeitlich zu befristen. Die Ermächtigungen nach Satz 1 treten mit Ablauf des 30. Juni 2023 außer Kraft.
+
 (6) Die Bundesregierung wird ermächtigt, für den Fall außergewöhnlicher Verhältnisse auf dem Arbeitsmarkt durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, eine vollständige oder teilweise Erstattung der von den Arbeitgebern allein zu tragenden Beiträge zur Sozialversicherung für Arbeitnehmerinnen und Arbeitnehmer, die Kurzarbeitergeld beziehen, einzuführen. Die Rechtsverordnung ist zeitlich zu befristen. Die Ermächtigung nach Satz 1 tritt mit Ablauf des 30. Juni 2023 außer Kraft.
 
 (7) Die Bundesregierung wird ermächtigt, für den Fall außergewöhnlicher Verhältnisse auf dem Arbeitsmarkt durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, abweichend von § 99 Absatz 2 Satz 1 zu bestimmen, dass die Anzeige über den Arbeitsausfall auch dann als rechtzeitig erstattet gilt, wenn die Anzeige im Folgemonat erstattet wird. Die Rechtsverordnung ist zeitlich zu befristen. Die Ermächtigung nach Satz 1 tritt mit Ablauf des 30. Juni 2023 außer Kraft.
@@ -1735,6 +2556,8 @@ Das Kurzarbeitergeld beträgt
 3. die Maßnahme der Eingliederung der Arbeitnehmerinnen und Arbeitnehmer in den Arbeitsmarkt dienen soll und
 
 4. die Durchführung der Maßnahme gesichert ist.
+
+Transfermaßnahmen sind alle Maßnahmen zur Eingliederung von Arbeitnehmerinnen und Arbeitnehmern in den Arbeitsmarkt, an deren Finanzierung sich Arbeitgeber angemessen beteiligen. Als Betriebsänderung gilt eine Betriebsänderung im Sinne des § 111 des Betriebsverfassungsgesetzes, unabhängig von der Unternehmensgröße und unabhängig davon, ob im jeweiligen Betrieb das Betriebsverfassungsgesetz anzuwenden ist.
 
 (2) Die Förderung wird als Zuschuss geleistet. Der Zuschuss beträgt 50 Prozent der erforderlichen und angemessenen Maßnahmekosten, jedoch höchstens 2 500 Euro je geförderter Arbeitnehmerin oder gefördertem Arbeitnehmer.
 
@@ -1756,6 +2579,8 @@ Das Kurzarbeitergeld beträgt
 
 5. der dauerhafte Arbeitsausfall der Agentur für Arbeit angezeigt worden ist.
 
+Die Agentur für Arbeit leistet Transferkurzarbeitergeld für längstens zwölf Monate.
+
 (2) Ein dauerhafter Arbeitsausfall liegt vor, wenn auf Grund einer Betriebsänderung im Sinne des § 110 Absatz 1 Satz 3 die Beschäftigungsmöglichkeiten für die Arbeitnehmerinnen und Arbeitnehmer nicht nur vorübergehend entfallen. Der Entgeltausfall kann auch jeweils 100 Prozent des monatlichen Bruttoentgelts betragen.
 
 (3) Die betrieblichen Voraussetzungen für die Gewährung von Transferkurzarbeitergeld sind erfüllt, wenn
@@ -1768,6 +2593,8 @@ Das Kurzarbeitergeld beträgt
 
 4. ein System zur Sicherung der Qualität angewendet wird.
 
+Wird die betriebsorganisatorisch eigenständige Einheit von einem Dritten durchgeführt, tritt an die Stelle der Voraussetzung nach Satz 1 Nummer 4 die Trägerzulassung nach § 178.
+
 (4) Die persönlichen Voraussetzungen sind erfüllt, wenn die Arbeitnehmerin oder der Arbeitnehmer
 
 1. von Arbeitslosigkeit bedroht ist,
@@ -1776,7 +2603,13 @@ Das Kurzarbeitergeld beträgt
 
 3. nicht vom Kurzarbeitergeldbezug ausgeschlossen ist und
 
-4. vor der Überleitung in die betriebsorganisatorisch eigenständige Einheit aus Anlass der Betriebsänderung a)sich bei der Agentur für Arbeit arbeitsuchend meldet undb)an einer arbeitsmarktlich zweckmäßigen Maßnahme zur Feststellung der Eingliederungsaussichten teilgenommen hat; können in berechtigten Ausnahmefällen trotz Mithilfe der Agentur für Arbeit die notwendigen Feststellungsmaßnahmen nicht rechtzeitig durchgeführt werden, sind diese im unmittelbaren Anschluss an die Überleitung innerhalb eines Monats nachzuholen. sich bei der Agentur für Arbeit arbeitsuchend meldet und an einer arbeitsmarktlich zweckmäßigen Maßnahme zur Feststellung der Eingliederungsaussichten teilgenommen hat; können in berechtigten Ausnahmefällen trotz Mithilfe der Agentur für Arbeit die notwendigen Feststellungsmaßnahmen nicht rechtzeitig durchgeführt werden, sind diese im unmittelbaren Anschluss an die Überleitung innerhalb eines Monats nachzuholen.
+4. vor der Überleitung in die betriebsorganisatorisch eigenständige Einheit aus Anlass der Betriebsänderung
+
+a) sich bei der Agentur für Arbeit arbeitsuchend meldet und
+
+b) an einer arbeitsmarktlich zweckmäßigen Maßnahme zur Feststellung der Eingliederungsaussichten teilgenommen hat; können in berechtigten Ausnahmefällen trotz Mithilfe der Agentur für Arbeit die notwendigen Feststellungsmaßnahmen nicht rechtzeitig durchgeführt werden, sind diese im unmittelbaren Anschluss an die Überleitung innerhalb eines Monats nachzuholen.
+
+§ 98 Absatz 2 bis 4 gilt entsprechend.
 
 (5) Arbeitnehmerinnen und Arbeitnehmer des Steinkohlenbergbaus, denen Anpassungsgeld nach § 5 des Steinkohlefinanzierungsgesetzes gezahlt werden kann, haben vor der Inanspruchnahme des Anpassungsgeldes Anspruch auf Transferkurzarbeitergeld.
 
@@ -1787,6 +2620,8 @@ Das Kurzarbeitergeld beträgt
 1. Maßnahmen der beruflichen Weiterbildung, für die und für deren Träger eine Zulassung nach dem Fünften Kapitel vorliegt, oder
 
 2. eine zeitlich begrenzte, längstens sechs Monate dauernde Beschäftigung zum Zwecke der Qualifizierung bei einem anderen Arbeitgeber.
+
+Bei der Festlegung von Maßnahmen nach Satz 3 ist die Agentur für Arbeit zu beteiligen. Nimmt die Arbeitnehmerin oder der Arbeitnehmer während der Beschäftigung in einer betriebsorganisatorisch eigenständigen Einheit an einer Qualifizierungsmaßnahme teil, deren Ziel die anschließende Beschäftigung bei einem anderen Arbeitgeber ist, und wurde das Ziel der Maßnahme nicht erreicht, steht die Rückkehr der Arbeitnehmerin oder des Arbeitnehmers in den bisherigen Betrieb dem Anspruch auf Transferkurzarbeitergeld nicht entgegen.
 
 (8) Der Anspruch ist ausgeschlossen, wenn Arbeitnehmerinnen und Arbeitnehmer nur vorübergehend in der betriebsorganisatorisch eigenständigen Einheit zusammengefasst werden, um anschließend einen anderen Arbeitsplatz in dem gleichen oder einem anderen Betrieb des Unternehmens zu besetzen, oder, falls das Unternehmen einem Konzern angehört, einen Arbeitsplatz in einem Betrieb eines anderen Konzernunternehmens des Konzerns zu besetzen. § 110 Absatz 3 Satz 3 gilt entsprechend.
 
@@ -1802,11 +2637,15 @@ Das Kurzarbeitergeld beträgt
 
 3. der Arbeitgeber mindestens 50 Prozent der Lehrgangskosten trägt.
 
+Die Grundsätze für die berufliche Weiterbildung nach § 81 Absatz 1 Satz 2 und Absatz 4 und § 83 gelten entsprechend.
+
 (2) Bei Teilnahme an einer Maßnahme der beruflichen Weiterbildung, die erst nach dem Bezug des Transferkurzarbeitergeldes endet, können Arbeitnehmerinnen und Arbeitnehmer nach § 81 gefördert werden, wenn
 
 1. die Maßnahme spätestens drei Monate oder bei länger als ein Jahr dauernden Maßnahmen spätestens sechs Monate vor der Ausschöpfung des Anspruchs auf Transferkurzarbeitergeld beginnt und
 
 2. der Arbeitgeber während des Bezugs des Transferkurzarbeitergeldes mindestens 50 Prozent der Lehrgangskosten trägt.
+
+Ein Anspruch auf Arbeitslosengeld bei beruflicher Weiterbildung nach § 144 ruht während der Zeit, für die ein Anspruch auf Transferkurzarbeitergeld zuerkannt ist.
 
 (3) In Betrieben mit weniger als 250 Beschäftigten verringert sich der von dem Arbeitgeber während des Bezugs des Transferkurzarbeitergeldes zu tragende Mindestanteil an den Lehrgangskosten abweichend von Absatz 1 Satz 1 Nummer 3 und Absatz 2 Satz 1 Nummer 2 auf 25 Prozent. Wenn ein Insolvenzereignis im Sinne des § 165 Absatz 1 Satz 2 vorliegt, kann die Agentur für Arbeit abweichend von Satz 1, von Absatz 1 Satz 1 Nummer 3 und von Absatz 2 Satz 1 Nummer 2 eine niedrigere Beteiligung des Arbeitgebers an den Lehrgangskosten festlegen.
 
@@ -1868,6 +2707,8 @@ Die allgemeinen Leistungen umfassen
 
 3. einer längeren Förderung als Menschen ohne Behinderungen oder einer erneuten Förderung bedürfen, um am Arbeitsleben teilzuhaben oder weiter teilzuhaben.
 
+Förderungsfähig sind auch schulische Ausbildungen, deren Abschluss für die Weiterbildung erforderlich ist.
+
 (7) Ein Gründungszuschuss kann auch geleistet werden, wenn der Mensch mit Behinderungen einen Anspruch von weniger als 150 Tagen oder keinen Anspruch auf Arbeitslosengeld hat.
 
 > (+++ § 116: Zur Anwendung vgl. §§ 445 u. 445a +++)
@@ -1878,7 +2719,17 @@ Die allgemeinen Leistungen umfassen
 
 (1) Die besonderen Leistungen sind anstelle der allgemeinen Leistungen insbesondere zur Förderung der beruflichen Aus- und Weiterbildung, einschließlich Berufsvorbereitung, sowie der wegen der Behinderung erforderlichen Grundausbildung zu erbringen, wenn
 
-1. Art oder Schwere der Behinderung oder die Sicherung der Teilhabe am Arbeitsleben die Teilnahme an a)einer Maßnahme in einer besonderen Einrichtung für Menschen mit Behinderungen oderb)einer sonstigen, auf die besonderen Bedürfnisse von Menschen mit Behinderungen ausgerichteten Maßnahmeunerlässlich machen oder einer Maßnahme in einer besonderen Einrichtung für Menschen mit Behinderungen oder einer sonstigen, auf die besonderen Bedürfnisse von Menschen mit Behinderungen ausgerichteten Maßnahme
+1. Art oder Schwere der Behinderung oder die Sicherung der Teilhabe am Arbeitsleben die Teilnahme an
+
+a) einer Maßnahme in einer besonderen Einrichtung für Menschen mit Behinderungen oder
+
+b) einer sonstigen, auf die besonderen Bedürfnisse von Menschen mit Behinderungen ausgerichteten Maßnahme
+
+unerlässlich machen oder
+
+2. die allgemeinen Leistungen die wegen Art oder Schwere der Behinderung erforderlichen Leistungen nicht oder nicht im erforderlichen Umfang vorsehen.
+
+In besonderen Einrichtungen für Menschen mit Behinderungen können auch Aus- und Weiterbildungen außerhalb des Berufsbildungsgesetzes und der Handwerksordnung gefördert werden.
 
 (2) Leistungen im Eingangsverfahren und Berufsbildungsbereich werden von anerkannten Werkstätten für behinderte Menschen oder anderen Leistungsanbietern nach den §§ 57, 60, 61a und 62 des Neunten Buches erbracht.
 
@@ -1902,6 +2753,8 @@ Menschen mit Behinderungen haben Anspruch auf Übergangsgeld, wenn
 
 2. sie an einer Maßnahme der Berufsausbildung, der Berufsvorbereitung einschließlich einer wegen der Behinderung erforderlichen Grundausbildung, der individuellen betrieblichen Qualifizierung im Rahmen der Unterstützten Beschäftigung nach § 55 des Neunten Buches, einer Maßnahme im Eingangsverfahren oder Berufsbildungsbereich einer Werkstatt für behinderte Menschen oder bei einem anderen Leistungsanbieter nach § 60 des Neunten Buches oder an einer Maßnahme der beruflichen Weiterbildung teilnehmen, für die die besonderen Leistungen erbracht werden.
 
+Im Übrigen gelten die Vorschriften des Kapitels 11 des Teils 1 des Neunten Buches, soweit in diesem Buch nichts Abweichendes bestimmt ist. Besteht bei Teilnahme an einer Maßnahme, für die die allgemeinen Leistungen erbracht werden, kein Anspruch auf Arbeitslosengeld bei beruflicher Weiterbildung, erhalten Menschen mit Behinderungen Übergangsgeld in Höhe des Arbeitslosengeldes, wenn sie bei Teilnahme an einer Maßnahme, für die die besonderen Leistungen erbracht werden, Übergangsgeld erhalten würden.
+
 ### § 120 — Vorbeschäftigungszeit für das Übergangsgeld
 
 (1) Die Voraussetzung der Vorbeschäftigungszeit für das Übergangsgeld ist erfüllt, wenn der Mensch mit Behinderungen innerhalb der letzten drei Jahre vor Beginn der Teilnahme
@@ -1922,6 +2775,8 @@ Ein Mensch mit Behinderungen kann auch dann Übergangsgeld erhalten, wenn die Vo
 
 2. sein Prüfungszeugnis auf Grund einer Rechtsverordnung nach § 50 Absatz 1 des Berufsbildungsgesetzes oder § 40 Absatz 1 der Handwerksordnung dem Zeugnis über das Bestehen der Abschlussprüfung in einem nach dem Berufsbildungsgesetz oder der Handwerksordnung anerkannten Ausbildungsberuf gleichgestellt worden ist.
 
+Der Zeitraum von einem Jahr verlängert sich um Zeiten, in denen der Mensch mit Behinderungen nach dem Erwerb des Prüfungszeugnisses bei der Agentur für Arbeit arbeitslos gemeldet war.
+
 ### § 122 — Ausbildungsgeld
 
 (1) Menschen mit Behinderungen haben Anspruch auf Ausbildungsgeld während
@@ -1931,6 +2786,8 @@ Ein Mensch mit Behinderungen kann auch dann Übergangsgeld erhalten, wenn die Vo
 2. einer individuellen betrieblichen Qualifizierung im Rahmen der Unterstützten Beschäftigung nach § 55 des Neunten Buches und
 
 3. einer Maßnahme im Eingangsverfahren oder Berufsbildungsbereich einer Werkstatt für behinderte Menschen oder bei einem anderen Leistungsanbieter nach § 60 des Neunten Buches,
+
+wenn Übergangsgeld nicht gezahlt werden kann.
 
 (2) Für das Ausbildungsgeld gelten die Vorschriften über die Berufsausbildungsbeihilfe entsprechend, soweit nachfolgend nichts Abweichendes bestimmt ist.
 
@@ -1943,6 +2800,8 @@ Bei einer Berufsausbildung und bei einer individuellen betrieblichen Qualifizier
 2. bei Unterbringung in einem Wohnheim, einem Internat oder einer besonderen Einrichtung für Menschen mit Behinderungen 133 Euro monatlich, wenn die Kosten für Unterbringung und Verpflegung von der Agentur für Arbeit oder einem anderen Leistungsträger übernommen werden,
 
 3. bei anderweitiger Unterbringung der jeweils geltende Bedarf nach § 13 Absatz 1 Nummer 1 des Bundesausbildungsförderungsgesetzes zuzüglich des jeweils geltenden Bedarfs für die Unterkunft nach § 13 Absatz 2 Nummer 2 des Bundesausbildungsförderungsgesetzes; § 128 ist mit Ausnahme der Erstattung behinderungsbedingter Mehraufwendungen nicht anzuwenden.
+
+Bei einer Berufsausbildung ist in den Fällen der Nummern 1 und 3 mindestens ein Betrag zugrunde zu legen, der der Ausbildungsvergütung nach § 17 Absatz 2 des Berufsbildungsgesetzes nach Abzug der Steuern und einer Sozialversicherungspauschale nach § 153 Absatz 1 entspricht. Übersteigt in den Fällen der Nummer 2 die Ausbildungsvergütung nach § 17 Absatz 2 des Berufsbildungsgesetzes nach Abzug der Steuern und einer Sozialversicherungspauschale nach § 153 Absatz 1 den Bedarf zuzüglich der Beträge nach § 2 Absatz 1 und 3 Nummer 2 der Sozialversicherungsentgeltverordnung, so wird die Differenz als Ausgleichsbetrag gezahlt.
 
 > (+++ § 123: Zur Anwendung vgl. §§ 445, 445a, 455 u. 455a +++)
 
@@ -2013,6 +2872,8 @@ Die Bundesagentur wird ermächtigt, durch Anordnung das Nähere über Voraussetz
 2. Maßnahmen, die zum Erwerb von Grundkompetenzen nach § 81 Absatz 3a und zum Erwerb eines Abschlusses in einem Ausbildungsberuf führen, für den nach bundes- oder landesrechtlichen Vorschriften eine Ausbildungsdauer von mindestens zwei Jahren festgelegt ist, oder
 
 3. Maßnahmen, die eine Weiterbildung in einem Betrieb, die auf den Erwerb eines Berufsabschlusses im Sinne des § 81 Absatz 2 Nummer 1 gerichtet ist, begleitend unterstützen.
+
+Für Maßnahmen nach Nummer 2 gilt § 180 Absatz 4 entsprechend. § 176 Absatz 2 Satz 2 findet keine Anwendung.
 
 (3) (weggefallen)
 
@@ -2146,6 +3007,8 @@ Abweichend von § 180 Absatz 4 Satz 1 ist die Dauer einer Vollzeitmaßnahme der 
 
 2. das in den letzten zwölf Monaten vor der Beschäftigungslosigkeit erzielte Arbeitsentgelt das 1,5fache der zum Zeitpunkt der Anspruchsentstehung maßgeblichen Bezugsgröße nach § 18 Absatz 1 des Vierten Buches nicht übersteigt,
 
+beträgt die Anwartschaftszeit sechs Monate. § 27 Absatz 3 Nummer 1 bleibt unberührt.
+
 ### § 143 — Rahmenfrist
 
 (1) Die Rahmenfrist beträgt 30 Monate und beginnt mit dem Tag vor der Erfüllung aller sonstigen Voraussetzungen für den Anspruch auf Arbeitslosengeld.
@@ -2192,6 +3055,28 @@ Abweichend von § 180 Absatz 4 Satz 1 ist die Dauer einer Vollzeitmaßnahme der 
 
 2. dem Lebensalter, das die oder der Arbeitslose bei der Entstehung des Anspruchs vollendet hat.
 
+Die Vorschriften des Ersten Unterabschnitts zum Ausschluss von Zeiten bei der Erfüllung der Anwartschaftszeit und zur Begrenzung der Rahmenfrist durch eine vorangegangene Rahmenfrist gelten entsprechend.
+
+(2) Die Dauer des Anspruchs auf Arbeitslosengeld beträgt
+
+| nach Versicherungspflichtverhältnissen mit einer Dauer von insgesamt mindestens … Monaten | und nach Vollendung des … Lebensjahres | … Monate |
+| --- | --- | --- |
+| 12 |  | 6 |
+| 16 |  | 8 |
+| 20 |  | 10 |
+| 24 |  | 12 |
+| 30 | 50. | 15 |
+| 36 | 55. | 18 |
+| 48 | 58. | 24 |
+
+(3) Bei Erfüllung der Anwartschaftszeit nach § 142 Absatz 2 beträgt die Dauer des Anspruchs auf Arbeitslosengeld unabhängig vom Lebensalter
+
+| nach Versicherungspflichtverhältnissen mit einer Dauer von insgesamt mindestens … Monaten | … Monate |
+| --- | --- |
+| 6 | 3 |
+| 8 | 4 |
+| 10 | 5 |
+
 Abweichend von Absatz 1 sind nur die Versicherungspflichtverhältnisse innerhalb der Rahmenfrist des § 143 zu berücksichtigen.
 
 (4) Die Dauer des Anspruchs verlängert sich um die Restdauer des wegen Entstehung eines neuen Anspruchs erloschenen Anspruchs, wenn nach der Entstehung des erloschenen Anspruchs noch nicht fünf Jahre verstrichen sind; sie verlängert sich längstens bis zu der dem Lebensalter der oder des Arbeitslosen zugeordneten Höchstdauer.
@@ -2232,6 +3117,8 @@ Das Arbeitslosengeld beträgt
 
 2. für die übrigen Arbeitslosen 60 Prozent (allgemeiner Leistungssatz)
 
+des pauschalierten Nettoentgelts (Leistungsentgelt), das sich aus dem Bruttoentgelt ergibt, das die oder der Arbeitslose im Bemessungszeitraum erzielt hat (Bemessungsentgelt).
+
 ### § 150 — Bemessungszeitraum und Bemessungsrahmen
 
 (1) Der Bemessungszeitraum umfasst die beim Ausscheiden aus dem jeweiligen Beschäftigungsverhältnis abgerechneten Entgeltabrechnungszeiträume der versicherungspflichtigen Beschäftigungen im Bemessungsrahmen. Der Bemessungsrahmen umfasst ein Jahr; er endet mit dem letzten Tag des letzten Versicherungspflichtverhältnisses vor der Entstehung des Anspruchs.
@@ -2239,6 +3126,8 @@ Das Arbeitslosengeld beträgt
 (2) Bei der Ermittlung des Bemessungszeitraums bleiben außer Betracht
 
 1. Zeiten einer Beschäftigung, neben der Übergangsgeld wegen einer Leistung zur Teilhabe am Arbeitsleben, Teilübergangsgeld oder Teilarbeitslosengeld geleistet worden ist,
+
+1a. Zeiten einer Beschäftigung während einer Teilarbeitsunfähigkeit nach § 44c Absatz 1 Satz 1 des Fünften Buches oder Zeiten der stufenweisen Wiedereingliederung in das Erwerbsleben nach § 74 des Fünften Buches oder § 44 des Neunten Buches,
 
 2. Zeiten einer Beschäftigung als Freiwillige oder Freiwilliger im Sinne des Jugendfreiwilligendienstegesetzes oder des Bundesfreiwilligendienstgesetzes, wenn sich die beitragspflichtige Einnahme nach § 344 Absatz 2 bestimmt,
 
@@ -2248,6 +3137,8 @@ Das Arbeitslosengeld beträgt
 
 5. Zeiten, in denen die durchschnittliche regelmäßige wöchentliche Arbeitszeit auf Grund einer Teilzeitvereinbarung nicht nur vorübergehend auf weniger als 80 Prozent der durchschnittlichen regelmäßigen Arbeitszeit einer vergleichbaren Vollzeitbeschäftigung, mindestens um fünf Stunden wöchentlich, vermindert war, wenn die oder der Arbeitslose Beschäftigungen mit einer höheren Arbeitszeit innerhalb der letzten dreieinhalb Jahre vor der Entstehung des Anspruchs während eines sechs Monate umfassenden zusammenhängenden Zeitraums ausgeübt hat.
 
+Satz 1 Nummer 5 gilt nicht in Fällen einer Teilzeitvereinbarung nach dem Altersteilzeitgesetz, es sei denn, das Beschäftigungsverhältnis ist wegen Zahlungsunfähigkeit des Arbeitgebers beendet worden.
+
 (3) Der Bemessungsrahmen wird auf zwei Jahre erweitert, wenn
 
 1. der Bemessungszeitraum weniger als 150 Tage mit Anspruch auf Arbeitsentgelt enthält,
@@ -2255,6 +3146,8 @@ Das Arbeitslosengeld beträgt
 2. in den Fällen des § 142 Absatz 2 der Bemessungszeitraum weniger als 90 Tage mit Anspruch auf Arbeitsentgelt enthält oder
 
 3. es mit Rücksicht auf das Bemessungsentgelt im erweiterten Bemessungsrahmen unbillig hart wäre, von dem Bemessungsentgelt im Bemessungszeitraum auszugehen.
+
+Satz 1 Nummer 3 ist nur anzuwenden, wenn die oder der Arbeitslose dies verlangt und die zur Bemessung erforderlichen Unterlagen vorlegt.
 
 ### § 151 — Bemessungsentgelt
 
@@ -2306,6 +3199,20 @@ Das Arbeitslosengeld beträgt
 
 3. der Solidaritätszuschlag.
 
+Bei der Berechnung der Abzüge nach Satz 2 Nummer 2 und 3 sind
+
+1. Freibeträge und Pauschalen, die nicht jeder Arbeitnehmerin oder jedem Arbeitnehmer zustehen, nicht zu berücksichtigen und
+
+2. der als Lohnsteuerabzugsmerkmal gebildete Faktor nach § 39f des Einkommensteuergesetzes zu berücksichtigen.
+
+Für die Feststellung der Lohnsteuer wird die Vorsorgepauschale mit folgenden Maßgaben berücksichtigt:
+
+1. für Beiträge zur Rentenversicherung und zur Arbeitsförderung als Beitragsbemessungsgrenze die maßgebliche Beitragsbemessungsgrenze der allgemeinen Rentenversicherung,
+
+2. für Beiträge zur Krankenversicherung der ermäßigte Beitragssatz nach § 243 des Fünften Buches zuzüglich des durchschnittlichen Zusatzbeitragssatzes nach § 242a des Fünften Buches,
+
+3. für Beiträge zur Pflegeversicherung der Beitragssatz des § 55 Absatz 1 Satz 1 des Elften Buches.
+
 (2) Die Feststellung der Lohnsteuer richtet sich nach der Lohnsteuerklasse, die zu Beginn des Jahres, in dem der Anspruch entstanden ist, als Lohnsteuerabzugsmerkmal gebildet war. Spätere Änderungen der als Lohnsteuerabzugsmerkmal gebildeten Lohnsteuerklasse werden mit Wirkung des Tages berücksichtigt, an dem erstmals die Voraussetzungen für die Änderung vorlagen.
 
 (3) Haben Ehegatten oder Lebenspartner die Lohnsteuerklassen gewechselt, so werden die als Lohnsteuerabzugsmerkmal neu gebildeten Lohnsteuerklassen von dem Tag an berücksichtigt, an dem sie wirksam werden, wenn
@@ -2313,6 +3220,8 @@ Das Arbeitslosengeld beträgt
 1. die neuen Lohnsteuerklassen dem Verhältnis der monatlichen Arbeitsentgelte beider Ehegatten oder Lebenspartner entsprechen oder
 
 2. sich auf Grund der neuen Lohnsteuerklassen ein Arbeitslosengeld ergibt, das geringer ist als das Arbeitslosengeld, das sich ohne den Wechsel der Lohnsteuerklassen ergäbe.
+
+Bei der Prüfung nach Satz 1 ist der Faktor nach § 39f des Einkommensteuergesetzes zu berücksichtigen; ein Ausfall des Arbeitsentgelts, der den Anspruch auf eine lohnsteuerfreie Entgeltersatzleistung begründet, bleibt bei der Beurteilung des Verhältnisses der monatlichen Arbeitsentgelte außer Betracht.
 
 (4) Abzüge nach Absatz 1 Satz 2 Nummer 2 und 3 sind nicht zu berücksichtigen bei Personen, deren Ansässigkeitsstaat nach einem Abkommen zur Vermeidung der Doppelbesteuerung das Besteuerungsrecht für das Arbeitslosengeld zusteht und wenn das aus Deutschland gezahlte Arbeitslosengeld nach den maßgebenden Vorschriften des Ansässigkeitsstaats der Steuer unterliegt. Unterliegt das Arbeitslosengeld im Ansässigkeitsstaat nach dessen maßgebenden Vorschriften nicht der Steuer, sind die Abzüge nach Absatz 1 Satz 2 entsprechend zu berücksichtigen.
 
@@ -2334,6 +3243,8 @@ Das Arbeitslosengeld wird für Kalendertage berechnet und geleistet. Ist es für
 
 2. auf Grund eines früheren oder bestehenden Arbeitsverhältnisses ohne Ausübung einer Beschäftigung für die Zeit der Teilnahme
 
+erhält, werden nach Abzug der Steuern, des auf die Arbeitnehmerin oder den Arbeitnehmer entfallenden Anteils der Sozialversicherungsbeiträge und eines Freibetrags von 400 Euro monatlich auf das Arbeitslosengeld angerechnet.
+
 ### § 156 — Ruhen des Anspruchs bei anderen Sozialleistungen
 
 (1) Der Anspruch auf Arbeitslosengeld ruht während der Zeit, für die ein Anspruch auf eine der folgenden Leistungen zuerkannt ist:
@@ -2346,13 +3257,21 @@ Das Arbeitslosengeld wird für Kalendertage berechnet und geleistet. Ist es für
 
 4. Altersrente aus der gesetzlichen Rentenversicherung oder Knappschaftsausgleichsleistung oder ähnliche Leistungen öffentlich-rechtlicher Art.
 
+Ist der oder dem Arbeitslosen eine Rente wegen teilweiser Erwerbsminderung zuerkannt, kann sie ihr oder er sein Restleistungsvermögen jedoch unter den üblichen Bedingungen des allgemeinen Arbeitsmarktes nicht mehr verwerten, hat die Agentur für Arbeit die Arbeitslose oder den Arbeitslosen unverzüglich aufzufordern, innerhalb eines Monats einen Antrag auf Rente wegen voller Erwerbsminderung zu stellen. Wird der Antrag nicht gestellt, ruht der Anspruch auf Arbeitslosengeld vom Tag nach Ablauf der Frist an bis zu dem Tag, an dem der Antrag gestellt wird.
+
 (2) Abweichend von Absatz 1 ruht der Anspruch
 
 1. im Fall der Nummer 2 nicht, wenn für denselben Zeitraum Anspruch auf Verletztengeld und Arbeitslosengeld nach § 146 besteht,
 
 2. im Fall der Nummer 3 vom Beginn der laufenden Zahlung der Rente an und
 
-3. im Fall der Nummer 4 a)mit Ablauf des dritten Kalendermonats nach Erfüllung der Voraussetzungen für den Anspruch auf Arbeitslosengeld, wenn der oder dem Arbeitslosen für die letzten sechs Monate einer versicherungspflichtigen Beschäftigung eine Teilrente oder eine ähnliche Leistung öffentlich-rechtlicher Art zuerkannt ist,b)nur bis zur Höhe der zuerkannten Leistung, wenn die Leistung auch während einer Beschäftigung und ohne Rücksicht auf die Höhe des Arbeitsentgelts gewährt wird; dies gilt nicht für Altersrenten aus der gesetzlichen Rentenversicherung. mit Ablauf des dritten Kalendermonats nach Erfüllung der Voraussetzungen für den Anspruch auf Arbeitslosengeld, wenn der oder dem Arbeitslosen für die letzten sechs Monate einer versicherungspflichtigen Beschäftigung eine Teilrente oder eine ähnliche Leistung öffentlich-rechtlicher Art zuerkannt ist, nur bis zur Höhe der zuerkannten Leistung, wenn die Leistung auch während einer Beschäftigung und ohne Rücksicht auf die Höhe des Arbeitsentgelts gewährt wird; dies gilt nicht für Altersrenten aus der gesetzlichen Rentenversicherung.
+3. im Fall der Nummer 4
+
+a) mit Ablauf des dritten Kalendermonats nach Erfüllung der Voraussetzungen für den Anspruch auf Arbeitslosengeld, wenn der oder dem Arbeitslosen für die letzten sechs Monate einer versicherungspflichtigen Beschäftigung eine Teilrente oder eine ähnliche Leistung öffentlich-rechtlicher Art zuerkannt ist,
+
+b) nur bis zur Höhe der zuerkannten Leistung, wenn die Leistung auch während einer Beschäftigung und ohne Rücksicht auf die Höhe des Arbeitsentgelts gewährt wird; dies gilt nicht für Altersrenten aus der gesetzlichen Rentenversicherung.
+
+Im Fall des Satzes 1 Nummer 2 gilt § 145 Absatz 3 entsprechend.
 
 (3) Die Absätze 1 und 2 gelten auch für einen vergleichbaren Anspruch auf eine andere Sozialleistung, den ein ausländischer Träger zuerkannt hat.
 
@@ -2374,6 +3293,8 @@ Das Arbeitslosengeld wird für Kalendertage berechnet und geleistet. Ist es für
 
 2. zeitlich begrenztem Ausschluss oder Vorliegen der Voraussetzungen für eine fristgebundene Kündigung aus wichtigem Grund die Kündigungsfrist, die ohne den Ausschluss der ordentlichen Kündigung maßgebend gewesen wäre.
 
+Kann der Arbeitnehmerin oder dem Arbeitnehmer nur bei Zahlung einer Entlassungsentschädigung ordentlich gekündigt werden, so gilt eine Kündigungsfrist von einem Jahr. Hat die oder der Arbeitslose auch eine Urlaubsabgeltung (§ 157 Absatz 2) erhalten oder zu beanspruchen, verlängert sich der Ruhenszeitraum nach Satz 1 um die Zeit des abgegoltenen Urlaubs. Leistungen, die der Arbeitgeber für eine arbeitslose Person, deren Arbeitsverhältnis frühestens mit Vollendung des 50. Lebensjahres beendet wird, unmittelbar für deren Rentenversicherung nach § 187a Absatz 1 des Sechsten Buches aufwendet, bleiben unberücksichtigt. Satz 6 gilt entsprechend für Beiträge des Arbeitgebers zu einer berufsständischen Versorgungseinrichtung.
+
 (2) Der Anspruch auf Arbeitslosengeld ruht nach Absatz 1 längstens ein Jahr. Er ruht nicht über den Tag hinaus,
 
 1. bis zu dem die oder der Arbeitslose bei Weiterzahlung des während der letzten Beschäftigungszeit kalendertäglich verdienten Arbeitsentgelts einen Betrag in Höhe von 60 Prozent der nach Absatz 1 zu berücksichtigenden Entlassungsentschädigung als Arbeitsentgelt verdient hätte,
@@ -2381,6 +3302,8 @@ Das Arbeitslosengeld wird für Kalendertage berechnet und geleistet. Ist es für
 2. an dem das Arbeitsverhältnis infolge einer Befristung, die unabhängig von der Vereinbarung über die Beendigung des Arbeitsverhältnisses bestanden hat, geendet hätte, oder
 
 3. an dem der Arbeitgeber das Arbeitsverhältnis aus wichtigem Grund ohne Einhaltung einer Kündigungsfrist hätte kündigen können.
+
+Der nach Satz 2 Nummer 1 zu berücksichtigende Anteil der Entlassungsentschädigung vermindert sich sowohl für je fünf Jahre des Arbeitsverhältnisses in demselben Betrieb oder Unternehmen als auch für je fünf Lebensjahre nach Vollendung des 35. Lebensjahres um je 5 Prozent; er beträgt nicht weniger als 25 Prozent der nach Absatz 1 zu berücksichtigenden Entlassungsentschädigung. Letzte Beschäftigungszeit sind die am Tag des Ausscheidens aus dem Beschäftigungsverhältnis abgerechneten Entgeltabrechnungszeiträume der letzten zwölf Monate; § 150 Absatz 2 Satz 1 Nummer 3 und Absatz 3 gilt entsprechend. Arbeitsentgeltkürzungen infolge von Krankheit, Kurzarbeit, Arbeitsausfall oder Arbeitsversäumnis bleiben außer Betracht.
 
 (3) Hat die oder der Arbeitslose wegen Beendigung des Beschäftigungsverhältnisses unter Aufrechterhaltung des Arbeitsverhältnisses eine Entlassungsentschädigung erhalten oder zu beanspruchen, gelten die Absätze 1 und 2 entsprechend.
 
@@ -2408,13 +3331,19 @@ Das Arbeitslosengeld wird für Kalendertage berechnet und geleistet. Ist es für
 
 9. die oder der Arbeitslose der Meldepflicht nach § 38 Absatz 1 nicht nachgekommen ist (Sperrzeit bei verspäteter Arbeitsuchendmeldung).
 
+Die Person, die sich versicherungswidrig verhalten hat, hat die für die Beurteilung eines wichtigen Grundes maßgebenden Tatsachen darzulegen und nachzuweisen, wenn diese Tatsachen in ihrer Sphäre oder in ihrem Verantwortungsbereich liegen.
+
 (2) Die Sperrzeit beginnt mit dem Tag nach dem Ereignis, das die Sperrzeit begründet, oder, wenn dieser Tag in eine Sperrzeit fällt, mit dem Ende dieser Sperrzeit. Werden mehrere Sperrzeiten durch dasselbe Ereignis begründet, folgen sie in der Reihenfolge des Absatzes 1 Satz 2 Nummer 1 bis 9 einander nach.
 
 (3) Die Dauer der Sperrzeit bei Arbeitsaufgabe beträgt zwölf Wochen. Sie verkürzt sich
 
 1. auf drei Wochen, wenn das Arbeitsverhältnis innerhalb von sechs Wochen nach dem Ereignis, das die Sperrzeit begründet, ohne eine Sperrzeit geendet hätte,
 
-2. auf sechs Wochen, wenn a)das Arbeitsverhältnis innerhalb von zwölf Wochen nach dem Ereignis, das die Sperrzeit begründet, ohne eine Sperrzeit geendet hätte oderb)eine Sperrzeit von zwölf Wochen für die arbeitslose Person nach den für den Eintritt der Sperrzeit maßgebenden Tatsachen eine besondere Härte bedeuten würde. das Arbeitsverhältnis innerhalb von zwölf Wochen nach dem Ereignis, das die Sperrzeit begründet, ohne eine Sperrzeit geendet hätte oder eine Sperrzeit von zwölf Wochen für die arbeitslose Person nach den für den Eintritt der Sperrzeit maßgebenden Tatsachen eine besondere Härte bedeuten würde.
+2. auf sechs Wochen, wenn
+
+a) das Arbeitsverhältnis innerhalb von zwölf Wochen nach dem Ereignis, das die Sperrzeit begründet, ohne eine Sperrzeit geendet hätte oder
+
+b) eine Sperrzeit von zwölf Wochen für die arbeitslose Person nach den für den Eintritt der Sperrzeit maßgebenden Tatsachen eine besondere Härte bedeuten würde.
 
 (4) Die Dauer der Sperrzeit bei Arbeitsablehnung, bei Ablehnung einer beruflichen Eingliederungsmaßnahme, bei Abbruch einer beruflichen Eingliederungsmaßnahme, bei Ablehnung eines Integrationskurses oder einer berufsbezogenen Deutschsprachförderung oder bei Abbruch eines Integrationskurses oder einer berufsbezogenen Deutschsprachförderung beträgt
 
@@ -2423,6 +3352,8 @@ Das Arbeitslosengeld wird für Kalendertage berechnet und geleistet. Ist es für
 2. im Fall des zweiten versicherungswidrigen Verhaltens dieser Art sechs Wochen,
 
 3. in den übrigen Fällen zwölf Wochen.
+
+Im Fall der Arbeitsablehnung oder der Ablehnung einer beruflichen Eingliederungsmaßnahme nach der Meldung zur frühzeitigen Arbeitsuche (§ 38 Absatz 1) im Zusammenhang mit der Entstehung des Anspruchs gilt Satz 1 entsprechend.
 
 (5) Die Dauer einer Sperrzeit bei unzureichenden Eigenbemühungen beträgt zwei Wochen.
 
@@ -2438,7 +3369,13 @@ Das Arbeitslosengeld wird für Kalendertage berechnet und geleistet. Ist es für
 
 1. dem räumlichen und fachlichen Geltungsbereich des umkämpften Tarifvertrags zuzuordnen ist oder
 
-2. nicht dem räumlichen, aber dem fachlichen Geltungsbereich des umkämpften Tarifvertrags zuzuordnen ist und im räumlichen Geltungsbereich des Tarifvertrags, dem der Betrieb zuzuordnen ist, a)eine Forderung erhoben worden ist, die einer Hauptforderung des Arbeitskampfes nach Art und Umfang gleich ist, ohne mit ihr übereinstimmen zu müssen, undb)das Arbeitskampfergebnis aller Voraussicht nach in dem räumlichen Geltungsbereich des nicht umkämpften Tarifvertrags im Wesentlichen übernommen wird. eine Forderung erhoben worden ist, die einer Hauptforderung des Arbeitskampfes nach Art und Umfang gleich ist, ohne mit ihr übereinstimmen zu müssen, und das Arbeitskampfergebnis aller Voraussicht nach in dem räumlichen Geltungsbereich des nicht umkämpften Tarifvertrags im Wesentlichen übernommen wird.
+2. nicht dem räumlichen, aber dem fachlichen Geltungsbereich des umkämpften Tarifvertrags zuzuordnen ist und im räumlichen Geltungsbereich des Tarifvertrags, dem der Betrieb zuzuordnen ist,
+
+a) eine Forderung erhoben worden ist, die einer Hauptforderung des Arbeitskampfes nach Art und Umfang gleich ist, ohne mit ihr übereinstimmen zu müssen, und
+
+b) das Arbeitskampfergebnis aller Voraussicht nach in dem räumlichen Geltungsbereich des nicht umkämpften Tarifvertrags im Wesentlichen übernommen wird.
+
+Eine Forderung ist erhoben, wenn sie von der zur Entscheidung berufenen Stelle beschlossen worden ist oder auf Grund des Verhaltens der Tarifvertragspartei im Zusammenhang mit dem angestrebten Abschluss des Tarifvertrags als beschlossen anzusehen ist. Der Anspruch auf Arbeitslosengeld ruht nach Satz 1 nur, wenn die umkämpften oder geforderten Arbeitsbedingungen nach Abschluss eines entsprechenden Tarifvertrags für die Arbeitnehmerin oder den Arbeitnehmer gelten oder auf sie oder ihn angewendet würden.
 
 (4) Ist bei einem Arbeitskampf das Ruhen des Anspruchs nach Absatz 3 für eine bestimmte Gruppe von Arbeitslosen ausnahmsweise nicht gerechtfertigt, so kann der Verwaltungsrat bestimmen, dass ihnen Arbeitslosengeld zu leisten ist.
 
@@ -2480,7 +3417,13 @@ Das Arbeitslosengeld wird für Kalendertage berechnet und geleistet. Ist es für
 
 4. Bei der Feststellung der Lohnsteuer (§ 153 Absatz 2) ist die Lohnsteuerklasse maßgeblich, die für das Beschäftigungsverhältnis zuletzt galt, das den Anspruch auf Teilarbeitslosengeld begründet.
 
-5. Der Anspruch auf Teilarbeitslosengeld erlischt, a)wenn die Arbeitnehmerin oder der Arbeitnehmer nach der Entstehung des Anspruchs eine Erwerbstätigkeit für mehr als zwei Wochen oder mit einer Arbeitszeit von mehr als fünf Stunden wöchentlich aufnimmt,b)wenn die Voraussetzungen für einen Anspruch auf Arbeitslosengeld erfüllt sind oderc)spätestens nach Ablauf eines Jahres seit Entstehung des Anspruchs. wenn die Arbeitnehmerin oder der Arbeitnehmer nach der Entstehung des Anspruchs eine Erwerbstätigkeit für mehr als zwei Wochen oder mit einer Arbeitszeit von mehr als fünf Stunden wöchentlich aufnimmt, wenn die Voraussetzungen für einen Anspruch auf Arbeitslosengeld erfüllt sind oder spätestens nach Ablauf eines Jahres seit Entstehung des Anspruchs.
+5. Der Anspruch auf Teilarbeitslosengeld erlischt,
+
+a) wenn die Arbeitnehmerin oder der Arbeitnehmer nach der Entstehung des Anspruchs eine Erwerbstätigkeit für mehr als zwei Wochen oder mit einer Arbeitszeit von mehr als fünf Stunden wöchentlich aufnimmt,
+
+b) wenn die Voraussetzungen für einen Anspruch auf Arbeitslosengeld erfüllt sind oder
+
+c) spätestens nach Ablauf eines Jahres seit Entstehung des Anspruchs.
 
 ## Achter Unterabschnitt: Verordnungsermächtigung und Anordnungsermächtigung
 
@@ -2514,6 +3457,8 @@ Die Bundesagentur wird ermächtigt, durch Anordnung Näheres zu bestimmen
 
 3. die vollständige Beendigung der Betriebstätigkeit im Inland, wenn ein Antrag auf Eröffnung des Insolvenzverfahrens nicht gestellt worden ist und ein Insolvenzverfahren offensichtlich mangels Masse nicht in Betracht kommt.
 
+Auch bei einem ausländischen Insolvenzereignis haben im Inland beschäftigte Arbeitnehmerinnen und Arbeitnehmer einen Anspruch auf Insolvenzgeld.
+
 (2) Zu den Ansprüchen auf Arbeitsentgelt gehören alle Ansprüche auf Bezüge aus dem Arbeitsverhältnis. Als Arbeitsentgelt für Zeiten, in denen auch während der Freistellung eine Beschäftigung gegen Arbeitsentgelt besteht (§ 7 Absatz 1a des Vierten Buches), gilt der Betrag, der auf Grund der schriftlichen Vereinbarung zur Bestreitung des Lebensunterhalts im jeweiligen Zeitraum bestimmt war. Hat die Arbeitnehmerin oder der Arbeitnehmer einen Teil ihres oder seines Arbeitsentgelts nach § 1 Absatz 2 Nummer 3 des Betriebsrentengesetzes umgewandelt und wird dieser Entgeltteil in einem Pensionsfonds, in einer Pensionskasse oder in einer Direktversicherung angelegt, gilt die Entgeltumwandlung für die Berechnung des Insolvenzgeldes als nicht vereinbart, soweit der Arbeitgeber keine Beiträge an den Versorgungsträger abgeführt hat.
 
 (3) Hat eine Arbeitnehmerin oder ein Arbeitnehmer in Unkenntnis eines Insolvenzereignisses weitergearbeitet oder die Arbeit aufgenommen, besteht der Anspruch auf Insolvenzgeld für die dem Tag der Kenntnisnahme vorausgegangenen drei Monate des Arbeitsverhältnisses.
@@ -2544,6 +3489,8 @@ Die Bundesagentur wird ermächtigt, durch Anordnung Näheres zu bestimmen
 
 2. im Inland nicht einkommensteuerpflichtig und unterliegt das Insolvenzgeld nach den für sie oder ihn maßgebenden Vorschriften nicht der Steuer,
 
+sind vom Arbeitsentgelt die Steuern abzuziehen, die bei einer Einkommensteuerpflicht im Inland durch Abzug vom Arbeitsentgelt erhoben würden.
+
 ### § 168 — Vorschuss
 
 Die Agentur für Arbeit kann einen Vorschuss auf das Insolvenzgeld leisten, wenn
@@ -2553,6 +3500,12 @@ Die Agentur für Arbeit kann einen Vorschuss auf das Insolvenzgeld leisten, wenn
 2. das Arbeitsverhältnis beendet ist und
 
 3. die Voraussetzungen für den Anspruch auf Insolvenzgeld mit hinreichender Wahrscheinlichkeit erfüllt werden.
+
+Die Agentur für Arbeit bestimmt die Höhe des Vorschusses nach pflichtgemäßem Ermessen. Der Vorschuss ist auf das Insolvenzgeld anzurechnen. Er ist zu erstatten,
+
+1. wenn ein Anspruch auf Insolvenzgeld nicht zuerkannt wird oder
+
+2. soweit ein Anspruch auf Insolvenzgeld nur in geringerer Höhe zuerkannt wird.
 
 ### § 169 — Anspruchsübergang
 
@@ -2588,6 +3541,8 @@ Nachdem das Insolvenzgeld beantragt worden ist, kann der Anspruch auf Insolvenzg
 
 2. Erstattung der von der Leistungsbezieherin oder vom Leistungsbezieher für die Dauer des Leistungsbezugs freiwillig an die gesetzliche Rentenversicherung gezahlten Beiträge.
 
+Freiwillig an die gesetzliche Rentenversicherung gezahlte Beiträge werden nur bei Nachweis auf Antrag der Leistungsbezieherin oder des Leistungsbeziehers erstattet.
+
 (2) Die Bundesagentur übernimmt höchstens die von der Leistungsbezieherin oder dem Leistungsbezieher nach der Satzung der Versicherungs- oder Versorgungseinrichtung geschuldeten oder im Lebensversicherungsvertrag spätestens sechs Monate vor Beginn des Leistungsbezugs vereinbarten Beiträge. Sie erstattet höchstens die von der Leistungsbezieherin oder dem Leistungsbezieher freiwillig an die gesetzliche Rentenversicherung gezahlten Beiträge.
 
 (3) Die von der Bundesagentur zu übernehmenden und zu erstattenden Beiträge sind auf die Höhe der Beiträge begrenzt, die die Bundesagentur ohne die Befreiung von der Versicherungspflicht in der gesetzlichen Rentenversicherung für die Dauer des Leistungsbezugs zu tragen hätte. Die Leistungsbezieherin oder der Leistungsbezieher kann bestimmen, ob vorrangig Beiträge übernommen oder erstattet werden sollen. Trifft die Leistungsbezieherin oder der Leistungsbezieher keine Bestimmung, sind die Beiträge in dem Verhältnis zu übernehmen und zu erstatten, in dem die von der Leistungsbezieherin oder dem Leistungsbezieher zu zahlenden oder freiwillig gezahlten Beiträge stehen.
@@ -2601,6 +3556,8 @@ Nachdem das Insolvenzgeld beantragt worden ist, kann der Anspruch auf Insolvenzg
 1. nach § 6 Absatz 3a des Fünften Buches in der gesetzlichen Krankenversicherung versicherungsfrei oder nach § 8 Absatz 1 Nummer 1a des Fünften Buches von der Versicherungspflicht befreit sind,
 
 2. nach § 22 Absatz 1 des Elften Buches oder nach Artikel 42 des Pflege-Versicherungsgesetzes von der Versicherungspflicht in der sozialen Pflegeversicherung befreit oder nach § 23 Absatz 1 des Elften Buches bei einem privaten Krankenversicherungsunternehmen gegen das Risiko der Pflegebedürftigkeit versichert sind,
+
+haben Anspruch auf Übernahme der Beiträge, die für die Dauer des Leistungsbezugs für eine Versicherung gegen Krankheit oder Pflegebedürftigkeit an ein privates Krankenversicherungsunternehmen zu zahlen sind.
 
 (2) Die Bundesagentur übernimmt die von der Leistungsbezieherin oder dem Leistungsbezieher an das private Krankenversicherungsunternehmen zu zahlenden Beiträge, höchstens jedoch die Beiträge, die sie ohne die Befreiung von der Versicherungspflicht in der gesetzlichen Krankenversicherung oder in der sozialen Pflegeversicherung zu tragen hätte. Hierbei sind zugrunde zu legen
 
@@ -2652,6 +3609,8 @@ Nachdem das Insolvenzgeld beantragt worden ist, kann der Anspruch auf Insolvenzg
 
 9. sie über ein transparentes und dokumentiertes Verfahren zur Ermittlung und Abrechnung des Aufwands der Prüfung von Trägern und Maßnahmen verfügt.
 
+Das Gesetz über die Akkreditierungsstelle bleibt unberührt.
+
 (3) Die Akkreditierung ist bei der Akkreditierungsstelle unter Beifügung der erforderlichen Unterlagen zu beantragen. Die Akkreditierung ist auf längstens fünf Jahre zu befristen. Die wirksame Anwendung des Qualitätsmanagementsystems ist von der Akkreditierungsstelle in jährlichen Abständen zu überprüfen.
 
 (4) Der Akkreditierungsstelle sind Änderungen, die Auswirkungen auf die Akkreditierung haben können, unverzüglich anzuzeigen.
@@ -2698,11 +3657,19 @@ Ein Träger ist von einer fachkundigen Stelle zuzulassen, wenn
 
 3. sie zu einer anderen beruflichen Tätigkeit befähigt
 
+und mit einem Zeugnis, das Auskunft über den Inhalt des vermittelten Lehrstoffs gibt, abschließt. Sofern es dem Wiedereingliederungserfolg förderlich ist, soll die Maßnahme im erforderlichen Umfang Grundkompetenzen vermitteln und betriebliche Lernphasen vorsehen.
+
 (3) Ausgeschlossen von der Zulassung ist eine Maßnahme, wenn
 
 1. überwiegend Wissen vermittelt wird, das dem von allgemeinbildenden Schulen angestrebten Bildungsziel entspricht, oder die Maßnahme auf den Erwerb eines Studienabschlusses an Hochschulen oder ähnlichen Bildungsstätten gerichtet ist oder
 
 2. überwiegend nicht berufsbezogene Inhalte vermittelt werden.
+
+Satz 1 gilt nicht für Maßnahmen, die
+
+1. auf den nachträglichen Erwerb des Hauptschulabschlusses vorbereiten oder
+
+2. Grundkompetenzen vermitteln, deren Erwerb die Grundlage für eine erfolgreiche berufliche Weiterbildung schafft oder allgemein die Beschäftigungsfähigkeit verbessert.
 
 (4) Die Dauer einer Vollzeitmaßnahme, die zu einem Abschluss in einem allgemein anerkannten Ausbildungsberuf führt, ist angemessen im Sinne des § 179 Absatz 1 Nummer 3, wenn sie gegenüber einer entsprechenden Berufsausbildung um mindestens ein Drittel der Ausbildungszeit verkürzt ist, es sei denn, die Maßnahme ist auf Arbeitnehmerinnen und Arbeitnehmer ausgerichtet, bei denen aufgrund ihrer Eignung oder ihrer persönlichen Verhältnisse eine erfolgreiche Teilnahme nur bei einer nicht verkürzten Dauer erwartet werden kann. Abweichend von Satz 1 ist die Dauer einer Vollzeitmaßnahme der beruflichen Weiterbildung auch dann angemessen, wenn sie auf Grund bundes- oder landesrechtlichen Regelungen nicht um mindestens ein Drittel verkürzt werden kann.
 
@@ -2738,15 +3705,37 @@ Ein Träger ist von einer fachkundigen Stelle zuzulassen, wenn
 
 2. der am 31. Dezember des vorangegangenen Kalenderjahres gültigen Zulassungen von Trägern und Maßnahmen
 
+für die jeweiligen Fachbereiche nach § 5 Absatz 1 Satz 3 der Akkreditierungs- und Zulassungsverordnung Arbeitsförderung zu übermitteln. Die Akkreditierungsstelle hat die ihr übermittelten Zahlen der Zulassungen von Trägern und Maßnahmen nach der in Satz 1 genannten Untergliederung zu veröffentlichen.
+
 ### § 182 — Beirat
 
 (1) Bei der Bundesagentur wird ein Beirat eingerichtet, der Empfehlungen für die Zulassung von Trägern und Maßnahmen aussprechen kann.
 
 (2) Dem Beirat gehören elf Mitglieder an. Er setzt sich zusammen aus
 
-1. je einer Vertreterin oder einem Vertreter a)der Länder,b)der kommunalen Spitzenverbände,c)der Arbeitnehmerinnen und Arbeitnehmer,d)der Arbeitgeber,e)der Bildungsverbände,f)der Verbände privater Arbeitsvermittler,g)des Bundesministeriums für Arbeit und Soziales,h)des Bundesministeriums für Bildung und Forschung,i)der Akkreditierungsstelle sowie der Länder, der kommunalen Spitzenverbände, der Arbeitnehmerinnen und Arbeitnehmer, der Arbeitgeber, der Bildungsverbände, der Verbände privater Arbeitsvermittler, des Bundesministeriums für Arbeit und Soziales, des Bundesministeriums für Bildung und Forschung, der Akkreditierungsstelle sowie
+1. je einer Vertreterin oder einem Vertreter
+
+a) der Länder,
+
+b) der kommunalen Spitzenverbände,
+
+c) der Arbeitnehmerinnen und Arbeitnehmer,
+
+d) der Arbeitgeber,
+
+e) der Bildungsverbände,
+
+f) der Verbände privater Arbeitsvermittler,
+
+g) des Bundesministeriums für Arbeit und Soziales,
+
+h) des Bundesministeriums für Bildung und Forschung,
+
+i) der Akkreditierungsstelle sowie
 
 2. zwei unabhängigen Expertinnen oder Experten.
+
+Die Mitglieder des Beirats werden durch die Bundesagentur im Einvernehmen mit dem Bundesministerium für Arbeit und Soziales und dem Bundesministerium für Bildung und Forschung berufen.
 
 (3) Vorschlagsberechtigt für die Vertreterin oder den Vertreter
 
@@ -2761,6 +3750,8 @@ Ein Träger ist von einer fachkundigen Stelle zuzulassen, wenn
 5. der Bildungsverbände sind die Bildungsverbände, die sich auf einen Vorschlag einigen,
 
 6. der Verbände privater Arbeitsvermittler sind die Verbände privater Arbeitsvermittler, die sich auf einen Vorschlag einigen.
+
+§ 377 Absatz 3 gilt entsprechend.
 
 (4) Der Beirat gibt sich eine Geschäftsordnung. Die Bundesagentur übernimmt für die Mitglieder des Beirats die Reisekostenvergütung nach § 376.
 
@@ -2802,14 +3793,15 @@ Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durch Rechtsver
 
 2. die Höhe des vergabespezifischen Mindestentgelts und dessen Fälligkeit.
 
+Hierbei übernimmt die Rechtsverordnung die Vorgaben aus der jeweils geltenden Verordnung nach § 7 Absatz 1 des Arbeitnehmer-Entsendegesetzes in der Branche der Aus- und Weiterbildungsdienstleistungen nach dem Zweiten oder diesem Buch nach § 4 Absatz 1 Nummer 8 des Arbeitnehmer-Entsendegesetzes.
+
 (3) Die Vorschriften des Gesetzes gegen Wettbewerbsbeschränkungen und der Vergabeverordnung sind anzuwenden.
 
 ### (XXXX) §§ 186 bis 239 — (weggefallen)
 
 ### (XXXX) §§ 240 bis 279a — (weggefallen)
 
-## Erster Abschnitt: Statistiken, Arbeitsmarkt- und Berufsforschung,
-Berichterstattung
+## Erster Abschnitt: Statistiken, Arbeitsmarkt- und Berufsforschung, Berichterstattung
 
 ### § 280 — Aufgaben
 
@@ -2817,7 +3809,9 @@ Die Bundesagentur hat Lage und Entwicklung der Beschäftigung und des Arbeitsmar
 
 1. Statistiken erstellt,
 
-2. Arbeitsmarkt- und Berufsforschung betreibt und
+2. Arbeitsmarkt- und Berufsforschung betreibt
+
+und
 
 3. Bericht erstattet.
 
@@ -2836,6 +3830,8 @@ Die Bundesagentur hat Lage und Entwicklung der Beschäftigung und des Arbeitsmar
 5. Angebot und Nachfrage auf dem Ausbildungs- und Arbeitsmarkt sowie
 
 6. weitere, in ihrem Geschäftsbereich anfallende Aufgaben.
+
+Die Bundesagentur hat die einheitliche und termingerechte Erstellung von Statistiken sicherzustellen, die Ergebnisse der Statistik in angemessener Gliederung zu veröffentlichen sowie die Daten zu analysieren. Für Ausländerinnen und Ausländer, die keine Unionsbürgerinnen oder Unionsbürger sind und sich nicht nur vorübergehend im Geltungsbereich des Gesetzes über das Ausländerzentralregister aufhalten, wird die Statistik der sozialversicherungspflichtig und geringfügig Beschäftigten zusätzlich nach dem Aufenthaltsstatus auf der Grundlage der nach § 23a des AZR-Gesetzes übermittelten Daten gegliedert.
 
 (2) Die Bundesagentur verarbeitet für die in Absatz 1 genannten Zwecke
 
@@ -2955,6 +3951,8 @@ Die Bundesagentur hat Lage und Entwicklung der Beschäftigung und des Arbeitsmar
 
 6. Durchführung von Ausschlussverfahren nach den Vereinbarungen.
 
+Die Bundesagentur wird ermächtigt, durch Anordnung die gebührenpflichtigen Tatbestände zu bestimmen, für die Gebühr feste Sätze vorzusehen und den auf die Behörden der Zollverwaltung entfallenden Teil der Gebühren festzulegen und zu erheben.
+
 (3) Der Arbeitgeber darf sich die Gebühr nach den Absätzen 1 und 2 weder ganz noch teilweise erstatten lassen.
 
 (4) Im Übrigen sind die Vorschriften des Verwaltungskostengesetzes vom 23. Juni 1970 (BGBl. I S. 821) in der am 14. August 2013 geltenden Fassung anzuwenden.
@@ -2979,6 +3977,8 @@ Die Bundesagentur hat Lage und Entwicklung der Beschäftigung und des Arbeitsmar
 
 8. die Voraussetzungen für das Verfahren und die Aufhebung einer Genehmigung
 
+näher bestimmen.
+
 (2) Das Bundesministerium für Arbeit und Soziales kann der Bundesagentur zur Durchführung der Bestimmungen dieses Unterabschnittes und der hierzu erlassenen Rechtsverordnungen sowie der von den Organen der Europäischen Gemeinschaften erlassenen Bestimmungen über den Zugang zum Arbeitsmarkt und der zwischenstaatlichen Vereinbarungen über die Beschäftigung von Arbeitnehmerinnen und Arbeitnehmern Weisungen erteilen.
 
 ## Erster Titel: Berufsberatung
@@ -2992,6 +3992,8 @@ Die Bundesagentur hat Lage und Entwicklung der Beschäftigung und des Arbeitsmar
 1. die Auskünfte zu erteilen, die zur Durchführung des Verfahrens erforderlich sind, und
 
 2. die geschäftlichen Unterlagen vorzulegen, aus denen sich die Richtigkeit ihrer Angaben ergibt.
+
+Sie kann die Auskunft auf solche Fragen verweigern, deren Beantwortung sie selbst oder einen in § 383 Abs. 1 Nr. 1 bis 3 der Zivilprozeßordnung bezeichneten Angehörigen der Gefahr strafrechtlicher Verfolgung oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde.
 
 (3) Soweit es zur Durchführung der Überprüfung erforderlich ist, sind die von der Agentur für Arbeit beauftragten Personen befugt, Geschäftsräume der betreffenden Person während der üblichen Geschäftszeiten zu betreten. Die Person hat Maßnahmen nach Satz 1 zu dulden.
 
@@ -3105,6 +4107,8 @@ Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durch Rechtsver
 
 5. Prüfung des Vorliegens der Voraussetzungen für den Leistungsanspruch
 
+erfolgen.
+
 (3) Die meldepflichtige Person hat sich zu der von der Agentur für Arbeit bestimmten Zeit zu melden. Ist der Meldetermin nach Tag und Tageszeit bestimmt, so ist die meldepflichtige Person der allgemeinen Meldepflicht auch dann nachgekommen, wenn sie sich zu einer anderen Zeit am selben Tag meldet und der Zweck der Meldung erreicht wird. Ist die meldepflichtige Person am Meldetermin arbeitsunfähig, so wirkt die Meldeaufforderung auf den ersten Tag der Arbeitsfähigkeit fort, wenn die Agentur für Arbeit dies in der Meldeaufforderung bestimmt.
 
 (4) Die notwendigen Reisekosten, die der meldepflichtigen Person und einer erforderlichen Begleitperson aus Anlaß der Meldung entstehen, können auf Antrag übernommen werden, soweit sie nicht bereits nach anderen Vorschriften oder auf Grund anderer Vorschriften dieses Buches übernommen werden können.
@@ -3123,9 +4127,15 @@ Für Ratsuchende, Ausbildung- und Arbeitsuchende sowie für Arbeitslose, die kei
 
 (1) Wer Anspruch auf Arbeitslosengeld erhebt, ist verpflichtet,
 
-1. eine Arbeitsunfähigkeit und deren voraussichtliche Dauer a)unverzüglich der Agentur für Arbeit anzuzeigen, ärztlich feststellen und sich eine ärztliche Bescheinigung aushändigen zu lassen undb)spätestens vor Ablauf des dritten Kalendertages nach Eintritt der Arbeitsunfähigkeit der Agentur für Arbeit durch eine ärztliche Bescheinigung nachzuweisen; unverzüglich der Agentur für Arbeit anzuzeigen, ärztlich feststellen und sich eine ärztliche Bescheinigung aushändigen zu lassen und spätestens vor Ablauf des dritten Kalendertages nach Eintritt der Arbeitsunfähigkeit der Agentur für Arbeit durch eine ärztliche Bescheinigung nachzuweisen;
+1. eine Arbeitsunfähigkeit und deren voraussichtliche Dauer
+
+a) unverzüglich der Agentur für Arbeit anzuzeigen, ärztlich feststellen und sich eine ärztliche Bescheinigung aushändigen zu lassen und
+
+b) spätestens vor Ablauf des dritten Kalendertages nach Eintritt der Arbeitsunfähigkeit der Agentur für Arbeit durch eine ärztliche Bescheinigung nachzuweisen;
 
 2. eine stationäre Behandlung auf Kosten der Krankenkasse unverzüglich bei der Agentur für Arbeit anzuzeigen und deren Beginn und Ende nachzuweisen.
+
+Dauert die Arbeitsunfähigkeit länger als in der Bescheinigung nach Satz 1 Nummer 1 angegeben, gilt Satz 1 Nummer 1 Buchstabe a entsprechend. Das Fortbestehen der Arbeitsunfähigkeit und die voraussichtliche Dauer sind der Agentur für Arbeit durch eine neue ärztliche Bescheinigung nachzuweisen.
 
 (2) Der Nachweis durch die ärztliche Bescheinigung nach Absatz 1 Satz 1 Nummer 1 Buchstabe b und Satz 3 entfällt, wenn die in § 295 Absatz 1 Satz 1 Nummer 1 des Fünften Buches genannten Arbeitsunfähigkeitsdaten nach § 295 Absatz 1 Satz 10 des Fünften Buches elektronisch an die Krankenkasse zu übermitteln sind. Satz 1 gilt entsprechend, wenn die Arbeitsunfähigkeitsdaten nach § 201 Absatz 2 des Siebten Buches elektronisch an die Krankenkassen zu übermitteln sind. Der Nachweis nach Absatz 1 Satz 1 Nummer 2 entfällt, wenn die in § 301 Absatz 1 Satz 1 Nummer 3 und 7 des Fünften Buches genannten Daten zur stationären Behandlung nach § 301 Absatz 1 des Fünften Buches elektronisch an die Krankenkasse zu übermitteln sind.
 
@@ -3140,6 +4150,8 @@ Für Ratsuchende, Ausbildung- und Arbeitsuchende sowie für Arbeitslose, die kei
 2. Beginn, Ende, Unterbrechung und Grund für die Beendigung des Beschäftigungsverhältnisses und
 
 3. das Arbeitsentgelt und die sonstigen Geldleistungen, die die Arbeitnehmerin oder der Arbeitnehmer erhalten oder zu beanspruchen hat;
+
+es gilt das Bescheinigungsverfahren nach § 313a Absatz 1. Für die Bescheinigung von Tatsachen, die für die Entscheidung über ein Versicherungspflichtverhältnis auf Antrag oder einen Anspruch auf Teilarbeitslosengeld erheblich sein können, gilt Satz 1 entsprechend. Für Zwischenmeisterinnen, Zwischenmeister und andere Auftraggeber von Heimarbeiterinnen und Heimarbeitern gelten die Sätze 1 und 2 entsprechend.
 
 (2) Macht der Bescheinigungspflichtige nach Absatz 1 geltend, die Arbeitslosigkeit sei die Folge eines Arbeitskampfes, so hat er dies darzulegen, glaubhaft zu machen und eine Stellungnahme der Betriebsvertretung beizufügen. Der Bescheinigungspflichtige nach Absatz 1 hat der Betriebsvertretung die für die Stellungnahme erforderlichen Angaben zu machen.
 
@@ -3175,6 +4187,8 @@ Für Ratsuchende, Ausbildung- und Arbeitsuchende sowie für Arbeitslose, die kei
 
 2. die Höhe der gesetzlichen Abzüge und derjenigen Leistungen, die zur Erfüllung der Ansprüche auf Arbeitsentgelt erbracht worden sind.
 
+Das Gleiche gilt hinsichtlich der Höhe von Entgeltteilen, die gemäß § 1 Abs. 2 Nr. 3 des Betriebsrentengesetzes umgewandelt und vom Arbeitgeber nicht an den Versorgungsträger abgeführt worden sind. Dabei ist anzugeben, ob der Entgeltteil in einem Pensionsfonds, in einer Pensionskasse oder in einer Direktversicherung angelegt und welcher Versorgungsträger für die betriebliche Altersversorgung gewählt worden ist. Es ist auch zu bescheinigen, inwieweit die Ansprüche auf Arbeitsentgelt gepfändet, verpfändet oder abgetreten sind. Dabei soll das Formular genutzt werden, das im Fachportal der Bundesagentur zur Verfügung gestellt ist. Wird die Insolvenzgeldbescheinigung durch die Insolvenzverwalterin oder den Insolvenzverwalter nach § 36a des Ersten Buches übermittelt, sind zusätzlich die Anschrift und die Daten des Überweisungsweges mitzuteilen.
+
 (2) In den Fällen, in denen ein Insolvenzverfahren nicht eröffnet wird oder nach § 207 der Insolvenzordnung eingestellt worden ist, sind die Pflichten der Insolvenzverwalterin oder des Insolvenzverwalters vom Arbeitgeber zu erfüllen. Satz 1 gilt entsprechend in den Fällen, in denen eine Eigenverwaltung nach § 270 Absatz 1 Satz 1 der Insolvenzordnung angeordnet worden ist.
 
 ## Dritter Unterabschnitt: Auskunftspflichten
@@ -3190,6 +4204,8 @@ Für Ratsuchende, Ausbildung- und Arbeitsuchende sowie für Arbeitslose, die kei
 1. selbst oder deren Ehegattin, Ehegatte, Lebenspartnerin oder Lebenspartner eine laufende Geldleistung beantragt hat oder bezieht oder
 
 2. nach Absatz 2 zur Auskunft verpflichtet ist,
+
+hat der Agentur für Arbeit auf Verlangen über die Beschäftigung, insbesondere über das Arbeitsentgelt, Auskunft zu erteilen, soweit es zur Durchführung der Aufgaben nach diesem Buch erforderlich ist.
 
 (4) Die Absätze 1 bis 3 gelten entsprechend, wenn jemand anstelle einer laufenden Geldleistung Kurzarbeitergeld bezieht oder für ihn Kurzarbeitergeld beantragt worden ist.
 
@@ -3214,6 +4230,12 @@ Wer Kurzarbeitergeld oder Wintergeld bezieht oder für wen diese Leistungen bean
 1. der Agentur für Arbeit oder dem Träger der Maßnahme auf Verlangen Auskunft über den Eingliederungserfolg der Maßnahme sowie alle weiteren Auskünfte zu erteilen, die zur Qualitätsprüfung nach § 183 benötigt werden, und
 
 2. eine Beurteilung ihrer Leistung und ihres Verhaltens durch den Träger zuzulassen.
+
+Träger sind verpflichtet,
+
+1. ihre Beurteilungen der Teilnehmerin oder des Teilnehmers unverzüglich der Agentur für Arbeit zu übermitteln,
+
+2. der für die einzelne Teilnehmerin oder den einzelnen Teilnehmer zuständigen Agentur für Arbeit kalendermonatlich die Fehltage der Teilnehmerin oder des Teilnehmers sowie die Gründe für die Fehltage mitzuteilen; dabei haben sie die Formulare zu nutzen, die im Fachportal der Bundesagentur zur Verfügung gestellt sind, soweit die Bundesagentur nicht eine anderweitige Art der Datenübertragung vorschreibt.
 
 ### § 319 — Mitwirkungs- und Duldungspflichten
 
@@ -3257,8 +4279,9 @@ Wer vorsätzlich oder fahrlässig
 
 5. als Arbeitgeber seine Pflichten nach § 320 Absatz 1a beim Qualifizierungsgeld nicht erfüllt,
 
-## Dritter Abschnitt: Verordnungsermächtigung und
-Anordnungsermächtigung
+ist der Bundesagentur zum Ersatz des daraus entstandenen Schadens verpflichtet.
+
+## Dritter Abschnitt: Verordnungsermächtigung und Anordnungsermächtigung
 
 ### § 321a — Verordnungsermächtigung
 
@@ -3332,6 +4355,8 @@ Die Bundesagentur wird ermächtigt, durch Anordnung Näheres über die Meldepfli
 
 3. zur Feststellung der Voraussetzungen des Anspruchs einer Arbeitnehmerin oder eines Arbeitnehmers auf Geldleistungen voraussichtlich längere Zeit erforderlich ist, die Voraussetzungen für den Anspruch mit hinreichender Wahrscheinlichkeit vorliegen und die Arbeitnehmerin oder der Arbeitnehmer die Umstände, die einer sofortigen abschließenden Entscheidung entgegenstehen, nicht zu vertreten hat.
 
+Umfang und Grund der Vorläufigkeit sind anzugeben. In den Fällen des Satzes 1 Nr. 3 ist auf Antrag vorläufig zu entscheiden.
+
 (2) Eine vorläufige Entscheidung ist nur auf Antrag der berechtigten Person für endgültig zu erklären, wenn sie nicht aufzuheben oder zu ändern ist.
 
 (3) Auf Grund der vorläufigen Entscheidung erbrachte Leistungen sind auf die zustehende Leistung anzurechnen. Soweit mit der abschließenden Entscheidung ein Leistungsanspruch nicht oder nur in geringerer Höhe zuerkannt wird, sind auf Grund der vorläufigen Entscheidung erbrachte Leistungen zu erstatten; auf Grund einer vorläufigen Entscheidung erbrachtes Kurzarbeitergeld und Wintergeld ist vom Arbeitgeber zurückzuzahlen.
@@ -3378,6 +4403,8 @@ Die Agentur für Arbeit kann das zu berücksichtigende Einkommen nach Anhörung 
 
 7. Arbeitsentgelt aus einem Arbeitsverhältnis, das während des Bezugs der zurückzuzahlenden Leistung bestanden hat,
 
+in Höhe der zurückzuzahlenden Leistung auf die Bundesagentur übergehen, es sei denn, die Bundesagentur hat insoweit aus dem gleichen Grund einen Erstattungsanspruch nach den §§ 102 bis 105 des Zehnten Buches. Der Übergang beschränkt sich auf Ansprüche, die der rückzahlungspflichtigen Person für den Zeitraum in der Vergangenheit zustehen, für den die zurückzuzahlenden Leistungen gewährt worden sind. Hat die rückzahlungspflichtige Person den unrechtmäßigen Bezug der Leistung vorsätzlich oder grob fahrlässig herbeigeführt, so geht in den Fällen nach Satz 1 Nr. 1 bis 5 auch der Anspruch auf die Hälfte der laufenden Bezüge auf die Agentur für Arbeit insoweit über, als die rückzahlungspflichtige Person dieses Teils der Bezüge zur Deckung ihres Lebensunterhalts und des Lebensunterhalts ihrer unterhaltsberechtigten Angehörigen nicht bedarf.
+
 (2) Die leistungspflichtige Person hat ihre Leistungen in Höhe des nach Absatz 1 übergegangenen Anspruchs an die Bundesagentur abzuführen.
 
 (3) Wer nach Absatz 1 Satz 1 Nummer 1 bis 5 leistungspflichtig ist, hat den Eingang eines Antrags auf Rente, Unterhaltsbeihilfe oder Unterhaltshilfe der Agentur für Arbeit mitzuteilen, von der die Antragstellerin oder der Antragsteller zuletzt Leistungen nach diesem Buch bezogen hat. Die Mitteilungspflicht entfällt, wenn der Bezug dieser Leistungen im Zeitpunkt der Antragstellung länger als drei Jahre zurückliegt. Bezüge für eine zurückliegende Zeit dürfen an die Antragstellerin oder den Antragsteller frühestens zwei Wochen nach Abgang der Mitteilung an die Bundesagentur ausgezahlt werden, falls bis zur Auszahlung eine Anzeige der Agentur für Arbeit nach Absatz 1 nicht vorliegt.
@@ -3396,6 +4423,8 @@ Die Agentur für Arbeit kann das zu berücksichtigende Einkommen nach Anhörung 
 
 2. Winterbeschäftigungs-Umlage
 
+gegen Ansprüche auf Kurzarbeitergeld und Wintergeld, die vom Arbeitgeber verauslagt sind, aufrechnen; insoweit gilt der Arbeitgeber als anspruchsberechtigt.
+
 ### § 334 — Pfändung von Leistungen
 
 Bei Pfändung eines Geldleistungs- oder Erstattungsanspruchs gilt die Agentur für Arbeit, die über den Anspruch entschieden oder zu entscheiden hat, als Drittschuldner im Sinne der §§ 829 und 845 der Zivilprozeßordnung.
@@ -3409,6 +4438,8 @@ Bei Pfändung eines Geldleistungs- oder Erstattungsanspruchs gilt die Agentur f�
 1. vom Rentenversicherungsträger die Beitragsanteile der versicherten Rentnerin oder des versicherten Rentners und des Trägers der Rentenversicherung, die diese ohne die Regelung dieses Absatzes für dieselbe Zeit aus der Rente zu entrichten gehabt hätten,
 
 2. vom Rehabilitationsträger der Betrag, den er als Krankenversicherungsbeitrag hätte leisten müssen, wenn die versicherte Person nicht nach § 5 Absatz 1 Nummer 2 des Fünften Buches versichert gewesen wäre.
+
+Der Träger der Rentenversicherung und der Rehabilitationsträger sind nicht verpflichtet, für dieselbe Zeit Beiträge zur Krankenversicherung zu entrichten. Die versicherte Person ist abgesehen von Satz 3 Nummer 1 nicht verpflichtet, für dieselbe Zeit Beiträge aus der Rente zur Krankenversicherung zu entrichten.
 
 (3) Der Arbeitgeber hat der Bundesagentur die im Falle des § 157 Absatz 3 geleisteten Beiträge zur Kranken- und Rentenversicherung zu ersetzen, soweit er für dieselbe Zeit Beiträge zur Kranken- und Rentenversicherung der Arbeitnehmerin oder des Arbeitnehmers zu entrichten hat. Er wird insoweit von seiner Verpflichtung befreit, Beiträge an die Kranken- und Rentenversicherung zu entrichten. Die Sätze 1 und 2 gelten entsprechend für den Zuschuss nach § 257 des Fünften Buches.
 
@@ -3429,6 +4460,8 @@ Die aufschiebende Wirkung von Widerspruch und Klage entfällt
 2. bei Entscheidungen, die die Berufsberatung nach § 288a untersagen,
 
 3. bei Aufforderungen nach § 309, sich bei der Agentur für Arbeit oder einer sonstigen Dienststelle der Bundesagentur persönlich zu melden.
+
+Bei Entscheidungen über die Herabsetzung oder Entziehung laufender Leistungen gelten die Vorschriften des Sozialgerichtsgesetzes (§ 86a Abs. 2 Nr. 2).
 
 ## Vierter Abschnitt: Auszahlung von Geldleistungen
 
@@ -3476,8 +4509,6 @@ Die Leistungen der Arbeitsförderung und die sonstigen Ausgaben der Bundesagentu
 
 (4) Beitragsbemessungsgrenze ist die Beitragsbemessungsgrenze der allgemeinen Rentenversicherung.
 
-> (+++ Hinweis: Zur Höhe des Beitragssatzes nach § 341 Abs. 2 vgl. § 1 V v. 18.12.2018 I 2663 idF d. Art. 1 V v. 2.12.2019 I 1998 +++)
-
 ### § 342 — Beitragspflichtige Einnahmen Beschäftigter
 
 Beitragspflichtige Einnahme ist bei Personen, die beschäftigt sind, das Arbeitsentgelt, bei Personen, die zur Berufsausbildung beschäftigt sind, jedoch mindestens ein Arbeitsentgelt in Höhe von einem Prozent der Bezugsgröße.
@@ -3508,9 +4539,11 @@ Als beitragspflichtige Einnahme gilt bei Personen,
 
 5. die als Bezieherinnen oder Bezieher von Krankengeld, Krankengeld der Sozialen Entschädigung, Krankengeld der Soldatenentschädigung, Verletztengeld oder Übergangsgeld versicherungspflichtig sind, 80 Prozent des der Leistung zugrunde liegenden Arbeitsentgelts oder Arbeitseinkommens, wobei 80 Prozent des beitragspflichtigen Arbeitsentgelts aus einem versicherungspflichtigen Beschäftigungsverhältnis abzuziehen sind; bei gleichzeitigem Bezug von Krankengeld neben einer anderen Leistung ist das dem Krankengeld zugrunde liegende Einkommen nicht zu berücksichtigen,
 
-5a. die Krankengeld nach § 44a des Fünften Buches beziehen, das der Leistung zugrunde liegende Arbeitsentgelt oder Arbeitseinkommen; wird Krankengeld in Höhe der Entgeltersatzleistungen nach diesem Buch gezahlt, gilt Nummer 5,
+5a. die teilweises Krankengeld nach § 44 Absatz 1a des Fünften Buches oder teilweises Krankengeld der Sozialen Entschädigung beziehen, 80 Prozent des der Leistung zugrunde liegenden Arbeitsentgelts oder Arbeitseinkommens; bei gleichzeitigem Bezug von teilweisem Krankengeld nach § 44 Absatz 1a des Fünften Buches neben einer anderen Leistung ist das dem teilweisen Krankengeld zugrunde liegende Einkommen nicht zu berücksichtigen,
 
-5b. die Krankengeld nach § 45 Absatz 1 oder Absatz 1a des Fünften Buches oder Verletztengeld nach § 45 Absatz 4 des Siebten Buches in Verbindung mit § 45 Absatz 1 oder Absatz 1a des Fünften Buches beziehen, 80 Prozent des während der Freistellung ausgefallenen, laufenden Arbeitsentgelts oder des der Leistung zugrunde liegenden Arbeitseinkommens,
+5b. die Krankengeld nach § 44a des Fünften Buches beziehen, das der Leistung zugrunde liegende Arbeitsentgelt oder Arbeitseinkommen; wird Krankengeld in Höhe der Entgeltersatzleistungen nach diesem Buch gezahlt, gilt Nummer 5,
+
+5c. die Krankengeld nach § 45 Absatz 1 oder Absatz 1a des Fünften Buches oder Verletztengeld nach § 45 Absatz 4 des Siebten Buches in Verbindung mit § 45 Absatz 1 oder Absatz 1a des Fünften Buches beziehen, 80 Prozent des während der Freistellung ausgefallenen, laufenden Arbeitsentgelts oder des der Leistung zugrunde liegenden Arbeitseinkommens,
 
 6. die als Bezieherinnen oder Bezieher von Krankentagegeld versicherungspflichtig sind, ein Arbeitsentgelt in Höhe von 70 Prozent der für die Erhebung der Beiträge zur gesetzlichen Krankenversicherung maßgeblichen Beitragsbemessungsgrenze (§ 223 Abs. 3 Satz 1 des Fünften Buches). Für den Kalendermonat ist ein Zwölftel und für den Kalendertag ein Dreihundertsechzigstel des Arbeitsentgelts zugrunde zu legen,
 
@@ -3526,11 +4559,22 @@ Als beitragspflichtige Einnahme gilt bei Personen,
 
 Für die Personen, die als Bezieherinnen oder Bezieher einer Rente wegen voller Erwerbsminderung versicherungspflichtig sind (§ 26 Abs. 2 Nr. 3) wird für jedes Kalenderjahr ein Gesamtbeitrag festgesetzt. Der Gesamtbeitrag beträgt
 
+| 1. | für das Jahr 2003 | 5 Millionen Euro, |
+| --- | --- | --- |
+| 2. | für das Jahr 2004 | 18 Millionen Euro, |
+| 3. | für das Jahr 2005 | 36 Millionen Euro, |
+| 4. | für das Jahr 2006 | 19 Millionen Euro und |
+| 5. | für das Jahr 2007 | 26 Millionen Euro. |
+
+Der jährliche Gesamtbeitrag verändert sich im jeweils folgenden Kalenderjahr in dem Verhältnis, in dem
+
 1. die Bezugsgröße der Sozialversicherung,
 
 2. die Zahl der Zugänge an Arbeitslosengeldbezieherinnen und Arbeitslosengeldbeziehern aus dem Bezug einer Rente wegen voller Erwerbsminderung und
 
 3. die durchschnittlich durch Zeiten des Bezugs einer Rente wegen voller Erwerbsminderung erworbene Anspruchsdauer
+
+des vergangenen Kalenderjahres zu den entsprechenden Werten des vorvergangenen Kalenderjahres stehen. Das Bundesministerium für Arbeit und Soziales macht den Gesamtbeitrag eines Kalenderjahres bis zum 1. Juli desselben Jahres im Bundesanzeiger bekannt.
 
 ### § 345b — Beitragspflichtige Einnahmen bei einem Versicherungspflichtverhältnis auf Antrag
 
@@ -3541,6 +4585,8 @@ Für Personen, die ein Versicherungspflichtverhältnis auf Antrag begründen, gi
 2. in Fällen des § 28a Absatz 1 Nummer 2 und 3 ein Arbeitsentgelt in Höhe der monatlichen Bezugsgröße,
 
 3. in Fällen des § 28a Absatz 1 Nummer 4 und 5 ein Arbeitsentgelt in Höhe von 50 Prozent der monatlichen Bezugsgröße.
+
+Abweichend von Satz 1 Nummer 2 gilt in Fällen des § 28a Absatz 1 Nummer 2 bis zum Ablauf von einem Kalenderjahr nach dem Jahr der Aufnahme der selbständigen Tätigkeit als beitragspflichtige Einnahme ein Arbeitsentgelt in Höhe von 50 Prozent der monatlichen Bezugsgröße.
 
 ## Zweiter Unterabschnitt: Verfahren
 
@@ -3572,7 +4618,15 @@ Die Beiträge werden getragen
 
 4. für nicht satzungsmäßige Mitglieder geistlicher Genossenschaften oder ähnlicher religiöser Gemeinschaften während der Zeit der außerschulischen Ausbildung für den Dienst in einer solchen Genossenschaft oder ähnlichen religiösen Gemeinschaft von der geistlichen Genossenschaft oder ähnlichen religiösen Gemeinschaft,
 
-5. für Personen, die Krankengeld oder Verletztengeld beziehen, von diesen und den Leistungsträgern je zur Hälfte, soweit sie auf die Leistung entfallen, im übrigen von den Leistungsträgern; die Leistungsträger tragen die Beiträge auch allein, soweit sie folgende Leistungen zahlen:a)Krankengeld der Sozialen Entschädigung, Krankengeld der Soldatenentschädigung oder Übergangsgeld,b)Krankengeld oder Verletztengeld in Höhe der Entgeltersatzleistungen nach diesem Buch oderc)eine Leistung, die nach einem monatlichen Arbeitsentgelt bemessen wird, das die Geringfügigkeitsgrenze nicht übersteigt, Krankengeld der Sozialen Entschädigung, Krankengeld der Soldatenentschädigung oder Übergangsgeld, Krankengeld oder Verletztengeld in Höhe der Entgeltersatzleistungen nach diesem Buch oder eine Leistung, die nach einem monatlichen Arbeitsentgelt bemessen wird, das die Geringfügigkeitsgrenze nicht übersteigt,
+5. für Personen, die Krankengeld oder Verletztengeld beziehen, von diesen und den Leistungsträgern je zur Hälfte, soweit sie auf die Leistung entfallen, im Übrigen von den Leistungsträgern; die Leistungsträger zahlen die Beiträge auch allein, soweit sie folgende Leistungen zahlen:
+
+a) Krankengeld der Sozialen Entschädigung, Krankengeld der Soldatenentschädigung oder Übergangsgeld,
+
+b) Krankengeld oder Verletztengeld in Höhe der Entgeltersatzleistung nach diesem Buch,
+
+c) Krankengeld, dessen Höhe sich nach § 47 Absatz 2a des Fünften Buches bestimmt, oder
+
+d) eine Leistung, die nach einem monatlichen Arbeitsentgelt bemessen wird, das die Geringfügigkeitsgrenze nicht übersteigt,
 
 5a. für Personen, die Krankengeld nach § 44a des Fünften Buches beziehen, vom Leistungsträger,
 
@@ -3580,7 +4634,15 @@ Die Beiträge werden getragen
 
 6a. für Personen, die Leistungen für den Ausfall von Arbeitseinkünften im Zusammenhang mit einer nach den §§ 8 und 8a des Transplantationsgesetzes erfolgenden Spende von Organen oder Geweben oder im Zusammenhang mit einer im Sinne von § 9 des Transfusionsgesetzes erfolgenden Spende von Blut zur Separation von Blutstammzellen oder anderen Blutbestandteilen beziehen, von der Stelle, die die Leistung erbringt; wird die Leistung von mehreren Stellen erbracht, sind die Beiträge entsprechend anteilig zu tragen,
 
-6b. für Personen, die Pflegeunterstützungsgeld beziehen, von den Bezieherinnen oder Beziehern der Leistung zur Hälfte, soweit sie auf die Leistung entfallen, im Übrigen a)von der Pflegekasse, wenn die oder der Pflegebedürftige in der sozialen Pflegeversicherung versichert ist,b)vom privaten Versicherungsunternehmen, wenn die oder der Pflegebedürftige in der privaten Pflege-Pflichtversicherung versichert ist,c)von der Festsetzungsstelle für die Beihilfe oder dem Dienstherrn und der Pflegekasse oder dem privaten Versicherungsunternehmen anteilig, wenn die oder der Pflegebedürftige Anspruch auf Beihilfe oder Heilfürsorge hat und in der sozialen Pflegeversicherung oder bei einem privaten Versicherungsunternehmen versichert ist;die Beiträge werden von den Stellen, die die Leistung zu erbringen haben, allein getragen, wenn das der Leistung zugrunde liegende Arbeitsentgelt auf den Monat bezogen die Geringfügigkeitsgrenze nicht übersteigt, von der Pflegekasse, wenn die oder der Pflegebedürftige in der sozialen Pflegeversicherung versichert ist, vom privaten Versicherungsunternehmen, wenn die oder der Pflegebedürftige in der privaten Pflege-Pflichtversicherung versichert ist, von der Festsetzungsstelle für die Beihilfe oder dem Dienstherrn und der Pflegekasse oder dem privaten Versicherungsunternehmen anteilig, wenn die oder der Pflegebedürftige Anspruch auf Beihilfe oder Heilfürsorge hat und in der sozialen Pflegeversicherung oder bei einem privaten Versicherungsunternehmen versichert ist;
+6b. für Personen, die Pflegeunterstützungsgeld beziehen, von den Bezieherinnen oder Beziehern der Leistung zur Hälfte, soweit sie auf die Leistung entfallen, im Übrigen
+
+a) von der Pflegekasse, wenn die oder der Pflegebedürftige in der sozialen Pflegeversicherung versichert ist,
+
+b) vom privaten Versicherungsunternehmen, wenn die oder der Pflegebedürftige in der privaten Pflege-Pflichtversicherung versichert ist,
+
+c) von der Festsetzungsstelle für die Beihilfe oder dem Dienstherrn und der Pflegekasse oder dem privaten Versicherungsunternehmen anteilig, wenn die oder der Pflegebedürftige Anspruch auf Beihilfe oder Heilfürsorge hat und in der sozialen Pflegeversicherung oder bei einem privaten Versicherungsunternehmen versichert ist;
+
+die Beiträge werden von den Stellen, die die Leistung zu erbringen haben, allein getragen, wenn das der Leistung zugrunde liegende Arbeitsentgelt auf den Monat bezogen die Geringfügigkeitsgrenze nicht übersteigt,
 
 7. für Personen, die als Bezieherinnen oder Bezieher einer Rente wegen voller Erwerbsminderung versicherungspflichtig sind, von den Leistungsträgern,
 
@@ -3588,9 +4650,13 @@ Die Beiträge werden getragen
 
 9. (weggefallen)
 
-10. für Personen, die als Pflegepersonen versicherungspflichtig sind (§ 26 Absatz 2b) und eine a)in der sozialen Pflegeversicherung versicherte pflegebedürftige Person pflegen, von der Pflegekasse,b)in der privaten Pflege-Pflichtversicherung versicherte pflegebedürftige Person pflegen, von dem privaten Versicherungsunternehmen,c)pflegebedürftige Person pflegen, die wegen Pflegebedürftigkeit Beihilfeleistungen oder Leistungen der Heilfürsorge und Leistungen einer Pflegekasse oder eines privaten Versicherungsunternehmens erhält, von der Festsetzungsstelle für die Beihilfe oder vom Dienstherrn und der Pflegekasse oder dem privaten Versicherungsunternehmen anteilig. in der sozialen Pflegeversicherung versicherte pflegebedürftige Person pflegen, von der Pflegekasse, in der privaten Pflege-Pflichtversicherung versicherte pflegebedürftige Person pflegen, von dem privaten Versicherungsunternehmen, pflegebedürftige Person pflegen, die wegen Pflegebedürftigkeit Beihilfeleistungen oder Leistungen der Heilfürsorge und Leistungen einer Pflegekasse oder eines privaten Versicherungsunternehmens erhält, von der Festsetzungsstelle für die Beihilfe oder vom Dienstherrn und der Pflegekasse oder dem privaten Versicherungsunternehmen anteilig.
+10. für Personen, die als Pflegepersonen versicherungspflichtig sind (§ 26 Absatz 2b) und eine
 
-> § 347 Nr. 5 Buchst. a: IdF d. Art. 30 Nr. 8 G v. 12.12.2019 I 2652 mWv 1.1.2024 u. d. Art. 36 Nr. 1 G v. 20.8.2021 I 3932 mWv 1.1.2025 (Kursivdruck: wegen offensichtlicher Unrichtigkeit wurde vor dem Wort "Krankengeld" ein Komma eingefügt und nach dem Wort "Sodatenentschädigung" das Komma entfernt)
+a) in der sozialen Pflegeversicherung versicherte pflegebedürftige Person pflegen, von der Pflegekasse,
+
+b) in der privaten Pflege-Pflichtversicherung versicherte pflegebedürftige Person pflegen, von dem privaten Versicherungsunternehmen,
+
+c) pflegebedürftige Person pflegen, die wegen Pflegebedürftigkeit Beihilfeleistungen oder Leistungen der Heilfürsorge und Leistungen einer Pflegekasse oder eines privaten Versicherungsunternehmens erhält, von der Festsetzungsstelle für die Beihilfe oder vom Dienstherrn und der Pflegekasse oder dem privaten Versicherungsunternehmen anteilig.
 
 ### § 348 — Beitragszahlung für Beschäftigte
 
@@ -3634,8 +4700,7 @@ Personen, die ein Versicherungspflichtverhältnis auf Antrag begründen, tragen 
 
 2. die zuständige Einzugsstelle oder den Leistungsträger, soweit die Bundesagentur dies mit den Einzugsstellen oder den Leistungsträgern vereinbart hat.
 
-## Dritter Unterabschnitt: Verordnungsermächtigung, Anordnungsermächtigung und Ermächtigung
-zum Erlass von Verwaltungsvorschriften
+## Dritter Unterabschnitt: Verordnungsermächtigung, Anordnungsermächtigung und Ermächtigung zum Erlass von Verwaltungsvorschriften
 
 ### § 352 — Verordnungsermächtigung
 
@@ -3689,6 +4754,8 @@ Die Umlage ist in den einzelnen Zweigen des Baugewerbes und in weiteren Wirtscha
 
 6. das Nähere über die Zahlung und Einziehung der Umlage
 
+festzulegen.
+
 (2) Bei der Festsetzung des jeweiligen Prozentsatzes ist zu berücksichtigen, welche ergänzenden Leistungen nach § 102 in Anspruch genommen werden können. Der jeweilige Prozentsatz ist so festzusetzen, dass das Aufkommen aus der Umlage unter Berücksichtigung von eventuell bestehenden Fehlbeträgen oder Überschüssen für die einzelnen Wirtschaftszweige ausreicht, um den voraussichtlichen Bedarf der Bundesagentur für die Aufwendungen nach § 354 Satz 1 zu decken.
 
 ## Zweiter Unterabschnitt: Umlage für das Insolvenzgeld
@@ -3707,6 +4774,8 @@ Die Umlage ist in den einzelnen Zweigen des Baugewerbes und in weiteren Wirtscha
 
 3. die Kosten für den Einzug der Umlage und der Prüfung der Arbeitgeber.
 
+Die Kosten für den Einzug der Umlage und der Prüfung der Arbeitgeber werden pauschaliert.
+
 ### § 359 — Einzug und Weiterleitung der Umlage
 
 (1) Die Umlage ist zusammen mit dem Gesamtsozialversicherungsbeitrag an die Einzugsstelle zu zahlen. Die für den Gesamtsozialversicherungsbeitrag geltenden Vorschriften des Vierten Buches finden entsprechende Anwendung, soweit dieses Gesetz nichts anderes bestimmt.
@@ -3716,6 +4785,8 @@ Die Umlage ist in den einzelnen Zweigen des Baugewerbes und in weiteren Wirtscha
 ### § 360 — Umlagesatz
 
 Der Umlagesatz beträgt 0,15 Prozent.
+
+> (+++ Hinweis: Zur Höhe des Umlagesatzes siehe auch § 361 Nr. 1 iVm V v. 17.12.2021 I 5230 (InsoGeldFestV 2022) für das Kalenderjahr 2022, iVm V v. 16.12.2022 I 2430 (InsoGeldFestV 2023) für das Kalenderjahr 2023 iVm V v. 15.12.2023 I Nr. 379 (InsoGeldFestV 2024) für das Kalenderjahr 2024 +++)
 
 ### § 361 — Verordnungsermächtigung
 
@@ -3765,6 +4836,8 @@ Kann die Bundesagentur als Liquiditätshilfen geleistete Darlehen des Bundes bis
 
 3. Beschäftigte, denen eine Anwartschaft auf Versorgung nach beamtenrechtlichen Vorschriften oder Grundsätzen gewährleistet wird,
 
+wird ein Sondervermögen der Bundesagentur unter dem Namen „Versorgungsfonds der Bundesagentur für Arbeit“ errichtet. Dies gilt nicht für Personen im Beamtenverhältnis auf Widerruf.
+
 (2) Das Sondervermögen „Versorgungsfonds der Bundesagentur für Arbeit“ wird finanziert aus
 
 1. regelmäßigen sowie ergänzenden Zuweisungen der Bundesagentur,
@@ -3807,7 +4880,7 @@ Kann die Bundesagentur als Liquiditätshilfen geleistete Darlehen des Bundes bis
 
 (2) Die Bundesagentur darf für Bundesbehörden Dienstleistungen im Rahmen der Festlegungen des Rates der IT-Beauftragten in den Bereichen Internet-Webhosting, Dienstausweis mit elektronischer Signatur, Druck- und Kuvertierleistungen sowie Archivierung von elektronischen Informationsobjekten erbringen, soweit dies ihre durch dieses Gesetz oder andere Bundesgesetze oder auf Grund dieser Gesetze zugewiesenen Aufgaben nicht beeinträchtigt. Dadurch entstehende Kosten sind ihr zu erstatten. Das Nähere ist jeweils in Verwaltungsvereinbarungen zu regeln.
 
-(2a) Um die örtliche rechtskreisübergreifende Zusammenarbeit zur Integration junger Menschen in den Ausbildungs- und Arbeitsmarkt zu unterstützen, entwickelt und betreibt die Bundesagentur ein IT-System, welches den im jeweiligen Einzelfall beteiligten Leistungsträgern zur Verfügung gestellt werden kann, soweit dies für die Zusammenarbeit erforderlich ist.
+(2a) Um die örtliche rechtskreisübergreifende Zusammenarbeit zur Integration junger Menschen in den Ausbildungs- und Arbeitsmarkt zu unterstützen, entwickelt, betreibt und finanziert die Bundesagentur ein IT-System, welches den im jeweiligen Einzelfall beteiligten Leistungsträgern zur Verfügung gestellt werden kann.
 
 (2b) Um die Transparenz auf dem Arbeitsmarkt zu erhöhen und die Weiterbildungsbeteiligung von Arbeitnehmerinnen und Arbeitnehmern zu steigern, prüft die Bundesagentur den Aufbau und Betrieb eines Weiterbildungsportals. Abhängig von den Ergebnissen der Prüfung kann sie ein Weiterbildungsportal probeweise entwickeln und betreiben. Der Bund kann sich an den Kosten der Entwicklung des Weiterbildungsportals einschließlich der Prüfung nach Satz 1 beteiligen.
 
@@ -3819,9 +4892,11 @@ Kann die Bundesagentur als Liquiditätshilfen geleistete Darlehen des Bundes bis
 
 (5) Die Agenturen für Arbeit können die Zusammenarbeit mit Kreisen und Gemeinden in Verwaltungsvereinbarungen regeln.
 
-### § 368a
+### § 368a — Bekämpfung von organisiertem Leistungsmissbrauch
 
-(weggefallen)
+(1) Die Bundesagentur bekämpft organisierten Leistungsmissbrauch insbesondere durch präventive, analytische und koordinierende Maßnahmen.
+
+(2) Die Bundesagentur arbeitet mit den Stellen nach § 9 Absatz 3 Satz 1 und den Strafverfolgungsbehörden zusammen, um organisierten Leistungsmissbrauch zu verhindern und aufzudecken.
 
 ### § 369 — Besonderheiten zum Gerichtsstand
 
@@ -3919,6 +4994,8 @@ Die Bundesagentur erstattet den Mitgliedern und den stellvertretenden Mitglieder
 
 4. das Mitglied es beantragt.
 
+Eine Abberufung auf Antrag der vorschlagsberechtigten Gruppe hat bei den Gruppen der Arbeitnehmerinnen und Arbeitnehmer oder der Arbeitgeber nur zu erfolgen, wenn die Mitglieder aus ihren Organisationen ausgeschlossen worden oder ausgetreten sind oder die Vorschlagsberechtigung der Stelle, die das Mitglied vorgeschlagen hat, entfallen ist.
+
 (4) Für die Berufung der stellvertretenden Mitglieder gelten Absatz 2 Satz 1, Absatz 3 Satz 1 Nr. 1, 2 und 4 sowie § 378 entsprechend. Ein stellvertretendes Mitglied ist abzuberufen, wenn die benennende Gruppe dies beantragt.
 
 ### § 378 — Berufungsfähigkeit
@@ -3934,6 +5011,8 @@ Die Bundesagentur erstattet den Mitgliedern und den stellvertretenden Mitglieder
 1. der Arbeitnehmerinnen und Arbeitnehmer die Gewerkschaften, die Tarifverträge abgeschlossen haben, sowie ihre Verbände,
 
 2. der Arbeitgeber die Arbeitgeberverbände, die Tarifverträge abgeschlossen haben, sowie ihre Vereinigungen,
+
+die für die Vertretung von Arbeitnehmer- oder Arbeitgeberinteressen wesentliche Bedeutung haben. Für die Verwaltungsausschüsse der Agenturen für Arbeit sind nur die für den Bezirk zuständigen Gewerkschaften und ihre Verbände sowie die Arbeitgeberverbände und ihre Vereinigungen vorschlagsberechtigt.
 
 (2) Vorschlagsberechtigt für die Mitglieder der Gruppe der öffentlichen Körperschaften im Verwaltungsrat sind
 
@@ -3960,6 +5039,8 @@ Die Bundesagentur erstattet den Mitgliedern und den stellvertretenden Mitglieder
 2. drei Mitgliedern, die der Gruppe der Arbeitgeber im Verwaltungsrat angehören, sowie
 
 3. der oder dem Vorsitzenden des Vorstands.
+
+Die Gruppe der Arbeitnehmerinnen und Arbeitnehmer sowie die Gruppe der Arbeitgeber bestimmen die sie jeweils vertretenden Personen mit einfacher Mehrheit. Vorsitzende oder Vorsitzender ist die oder der Vorsitzende des Vorstands. Sie oder er vertritt den Neutralitätsausschuss vor dem Bundessozialgericht.
 
 (2) Die Vorschriften, die die Organe der Bundesagentur betreffen, gelten entsprechend, soweit Besonderheiten des Neutralitätsausschusses nicht entgegenstehen.
 
@@ -4067,6 +5148,8 @@ Die Bundesagentur erstattet den Mitgliedern und den stellvertretenden Mitglieder
 
 5. die Funktionen der Leiterin oder des Leiters und der stellvertretenden Leiterin oder des stellvertretenden Leiters des Instituts für Arbeitsmarkt- und Berufsforschung.
 
+Ein Anstellungsverhältnis darf jeweils die Dauer von fünf Jahren nicht überschreiten. Es kann wiederholt begründet werden. Wenn Beschäftigte zum Zeitpunkt der Übertragung in einem Arbeitsverhältnis zur Bundesagentur stehen, wird die Funktion ausschließlich im Anstellungsverhältnis übertragen. Vor Begründung eines Anstellungsverhältnisses ist der Verwaltungsrat der Bundesagentur zu beteiligen. Bei Übertragung im Beamtenverhältnis gilt § 24 Absatz 1 bis 4 und 6 des Bundesbeamtengesetzes.
+
 (2) Beamtinnen und Beamte, die ein Anstellungsverhältnis begründen, kehren nach Beendigung ihres Anstellungsverhältnisses in das ihnen vor der Beurlaubung nach § 387 Absatz 3 zuletzt übertragene Amt zurück, es sei denn, sie haben zu diesem Zeitpunkt die für sie geltende Altersgrenze erreicht. Sie erhalten die Besoldung aus dem vor der Beurlaubung nach § 387 Absatz 3 zuletzt wahrgenommenen Amt.
 
 (3) Für die Dauer eines Anstellungsverhältnisses ruhen die Rechte und Pflichten aus einem mit der Bundesagentur bereits bestehenden Arbeitsverhältnis.
@@ -4173,6 +5256,8 @@ Die Bundesagentur und von ihr beauftragte Dritte dürfen Berechtigte und Arbeitg
 
 13. Entgeltersatzleistungen (§ 107 Absatz 1 des Vierten Buches).
 
+Satz 1 gilt auch für geringfügig Beschäftigte. Bei Beschäftigten, für die Meldungen im Rahmen des Haushaltsscheckverfahrens (§ 28a Absatz 7 des Vierten Buches) erstattet werden, dürfen die nach § 28a Absatz 8 Nummer 1, 2 und 4 Buchstabe a und d des Vierten Buches übermittelten Daten abgeglichen werden. Die abzugleichenden Daten dürfen von der Bundesagentur, bezogen auf einzelne Beschäftigungsverhältnisse, zusammengeführt werden. Dabei können die nach § 36 Absatz 3 der Datenerfassungs- und -übermittlungsverordnung übermittelten Daten, insbesondere auch das nach Satz 1 Nummer 11 genannte Arbeitsentgelt genutzt werden.
+
 (2) Die Bundesagentur darf anhand der in Absatz 1 Satz 1 Nummer 5 genannten Betriebsnummer die Anzahl der Beschäftigten und Auszubildenden in einem Betrieb ermitteln und diese Angaben mit den von dem Arbeitgeber in den Selbstinformationseinrichtungen angegebenen Daten vergleichen, sofern dies zur Verhinderung von Datenmissbrauch bei der Vermittlung über Selbstinformationseinrichtungen erforderlich ist.
 
 (3) Die in Absatz 1 und 2 aufgeführten Daten dürfen nur für die dort jeweils genannten Zwecke und für die Verfolgung von Straftaten und Ordnungswidrigkeiten, die im Zusammenhang mit der Beantragung oder dem Bezug von Leistungen stehen, verarbeitet werden.
@@ -4233,7 +5318,13 @@ Hat die Bundesagentur eine externe Gutachterin oder einen externen Gutachter bea
 
 18. (weggefallen)
 
-19. entgegen a)§ 312 Absatz 1 Satz 1, auch in Verbindung mit Satz 2, jeweils auch in Verbindung mit Satz 3, § 312 Absatz 3 oder § 313 Absatz 1, auch in Verbindung mit Absatz 3,b)§ 312a Absatz 1 Satz 1, auch in Verbindung mit Satz 2, oder § 314 Absatz 1, auch in Verbindung mit Absatz 2,eine dort genannte Tatsache nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig bescheinigt oder eine Bescheinigung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig übermittelt, § 312 Absatz 1 Satz 1, auch in Verbindung mit Satz 2, jeweils auch in Verbindung mit Satz 3, § 312 Absatz 3 oder § 313 Absatz 1, auch in Verbindung mit Absatz 3, § 312a Absatz 1 Satz 1, auch in Verbindung mit Satz 2, oder § 314 Absatz 1, auch in Verbindung mit Absatz 2,
+19. entgegen
+
+a) § 312 Absatz 1 Satz 1, auch in Verbindung mit Satz 2, jeweils auch in Verbindung mit Satz 3, § 312 Absatz 3 oder § 313 Absatz 1, auch in Verbindung mit Absatz 3,
+
+b) § 312a Absatz 1 Satz 1, auch in Verbindung mit Satz 2, oder § 314 Absatz 1, auch in Verbindung mit Absatz 2,
+
+eine dort genannte Tatsache nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig bescheinigt oder eine Bescheinigung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig übermittelt,
 
 20. entgegen § 313 Absatz 2, auch in Verbindung mit Absatz 3, eine Nebeneinkommensbescheinigung nicht oder nicht rechtzeitig verlangt,
 
@@ -4303,8 +5394,7 @@ Hat die Bundesagentur eine externe Gutachterin oder einen externen Gutachter bea
 
 ### § 416a — (weggefallen)
 
-## Zweiter Abschnitt: Ergänzungen für übergangsweise mögliche Leistungen
-und zeitweilige Aufgaben
+## Zweiter Abschnitt: Ergänzungen für übergangsweise mögliche Leistungen und zeitweilige Aufgaben
 
 ### § 417 — Sonderregelung zum Bundesprogramm „Ausbildungsplätze sichern“
 
@@ -4372,6 +5462,8 @@ Vorläufige Entscheidungen nach § 328 Absatz 1 Nummer 3 über die Zahlung von K
 
 2. ihr Konto bei einem Geldinstitut im Vereinigten Königreich Großbritannien und Nordirland bereits vor dem Tag nach dem Ende des Übergangszeitraums gemäß dem Vierten Teil des Abkommens über den Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union und der Europäischen Atomgemeinschaft hatten,
 
+werden Geldleistungen abweichend von § 337 Absatz 1 Satz 1 ohne Abzug der dadurch veranlassten Kosten ausgezahlt, solange die leistungsberechtigten Personen die laufende Geldleistung beziehen und weiterhin ihr Konto bei einem Geldinstitut im Vereinigten Königreich Großbritannien und Nordirland haben.
+
 ### § 421f — Übermittlung von Daten zum Bezug von Kurzarbeitergeld
 
 (1) Die Bundesagentur für Arbeit ist bis zum 31. Dezember 2025 berechtigt, Daten über die Höhe des dem Arbeitgeber für seine Beschäftigten ausgezahlten Kurzarbeitergeldes für die Monate November und Dezember 2020 sowie über die Höhe der dem Arbeitgeber für den gleichen Zeitraum erstatteten Sozialversicherungsbeiträge an die Bewilligungsstellen der Länder für die November- und Dezemberhilfen zur Verhinderung von Leistungsmissbrauch durch Verdachtsprüfungen und Stichprobenkontrollen zu übermitteln, indem sie diese Daten zum automatisierten Abruf aus ihrem Datenbestand bereitstellt.
@@ -4404,8 +5496,7 @@ Die Bundesagentur baut durch Zusammenwirken mit den Projektträgern des ESF Plus
 
 (weggefallen)
 
-## Vierter Abschnitt: Sonderregelungen im Zusammenhang mit der Einordnung
-des Arbeitsförderungsrechts in das Sozialgesetzbuch
+## Vierter Abschnitt: Sonderregelungen im Zusammenhang mit der Einordnung des Arbeitsförderungsrechts in das Sozialgesetzbuch
 
 ### § 425 — Übergang von der Beitrags- zur Versicherungspflicht
 
@@ -4421,7 +5512,11 @@ Zeiten einer die Beitragspflicht begründenden Beschäftigung sowie sonstige Zei
 
 (2) Die Agentur für Arbeit entscheidet
 
-1. von Amts wegena)über Ansprüche auf Arbeitslosengeld neu, die allein deshalb abgelehnt worden sind, weil Zeiten nach § 107 Satz 1 Nr. 5 Buchstabe b des Arbeitsförderungsgesetzes in der bis zum 31. Dezember 1997 geltenden Fassung nicht berücksichtigt worden sind, wenn die Entscheidung am 28. März 2006 noch nicht unanfechtbar war, b)über Ansprüche auf Arbeitslosengeld, über die wegen des Bezugs einer der in Absatz 1 genannten Mutterschaftsleistungen bisher nicht oder nur vorläufig entschieden worden ist; über Ansprüche auf Arbeitslosengeld neu, die allein deshalb abgelehnt worden sind, weil Zeiten nach § 107 Satz 1 Nr. 5 Buchstabe b des Arbeitsförderungsgesetzes in der bis zum 31. Dezember 1997 geltenden Fassung nicht berücksichtigt worden sind, wenn die Entscheidung am 28. März 2006 noch nicht unanfechtbar war, über Ansprüche auf Arbeitslosengeld, über die wegen des Bezugs einer der in Absatz 1 genannten Mutterschaftsleistungen bisher nicht oder nur vorläufig entschieden worden ist;
+1. von Amts wegen
+
+a) über Ansprüche auf Arbeitslosengeld neu, die allein deshalb abgelehnt worden sind, weil Zeiten nach § 107 Satz 1 Nr. 5 Buchstabe b des Arbeitsförderungsgesetzes in der bis zum 31. Dezember 1997 geltenden Fassung nicht berücksichtigt worden sind, wenn die Entscheidung am 28. März 2006 noch nicht unanfechtbar war,
+
+b) über Ansprüche auf Arbeitslosengeld, über die wegen des Bezugs einer der in Absatz 1 genannten Mutterschaftsleistungen bisher nicht oder nur vorläufig entschieden worden ist;
 
 2. im Übrigen auf Antrag.
 
@@ -4501,7 +5596,9 @@ Personen, die am 31. März 2003 in einer mehr als geringfügigen Beschäftigung 
 
 ### § 438 — (weggefallen)
 
-### § 439 — Siebtes Gesetz zur Änderung des Dritten Buches
+### § 439 — Siebtes Gesetz zur Änderung des Dritten Buches Sozialgesetzbuch und anderer Gesetze
+
+Ist ein Anspruch auf Arbeitslosengeld mit einer dem Lebensalter der oder des Arbeitslosen entsprechenden Höchstanspruchsdauer nach § 127 Abs. 2 in der bis zum 31. Dezember 2007 geltenden Fassung am 31. Dezember 2007 noch nicht erschöpft, erhöht sich die Anspruchsdauer bei Arbeitslosen, die vor dem 1. Januar 2008 das 50. Lebensjahr vollendet haben, auf 15 Monate, das 58. Lebensjahr vollendet haben, auf 24 Monate.
 
 ### § 440 — Gesetz zur Neuausrichtung der arbeitsmarktpolitischen Instrumente
 
@@ -4570,6 +5667,8 @@ Abweichend von § 422 sind
 2. die §§ 54a, 61, 62, 64, 67 und 123 bis 126 ab dem 1. August 2020 nach Artikel 7 Absatz 2 des Gesetzes zur Anpassung der Berufsausbildungsbeihilfe und des Ausbildungsgeldes und
 
 3. die §§ 67 und 126 ab dem 1. August 2021 nach Artikel 7 Absatz 3
+
+anzuwenden.
 
 ### § 446 — Zweites Gesetz zur Stärkung der pflegerischen Versorgung und zur Änderung weiterer Vorschriften
 
@@ -4654,3 +5753,7 @@ Abweichend von § 422 sind die §§ 54a, 61, 62, 64, 67, 68 und die §§ 123 bis
 ### § 459 — Übergangsregelung aus Anlass des Haushaltsfinanzierungsgesetzes 2024
 
 Die Bundesagentur trägt ab dem 1. Januar 2025 die Aufwendungen, die sich aus der Anwendung des § 66a des Zweiten Buches ergeben. Eine Pauschalierung des Aufwendungsersatzes ist zulässig. Die Bundesagentur, das Bundesministerium für Arbeit und Soziales und das Bundesministerium der Finanzen vereinbaren die Höhe des Gesamtbetrages zur Abgeltung der Aufwendungen sowie im Rahmen ihrer jeweiligen Zuständigkeiten die Einzelheiten zum Verfahren. Die Bundesagentur zahlt den Gesamtbetrag zu Beginn des Jahres an den Bund.
+
+### § 460 — Dreizehntes Gesetz zur Änderung des Zweiten Buches Sozialgesetzbuch und anderer Gesetze
+
+Personen, die am 30. Juni 2026 in einer nach § 16e des Zweiten Buches geförderten Beschäftigung nach § 27 Absatz 3 Nummer 5 versicherungsfrei sind, bleiben in dieser Beschäftigung bis zum Ende der Förderung nach § 16e des Zweiten Buches versicherungsfrei.

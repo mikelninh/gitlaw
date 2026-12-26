@@ -2,7 +2,8 @@
 
 **Abkürzung:** BKrFQG 2020
 **Ausfertigungsdatum:** 2020-11-26
-**Stand:** Ersetzt G 9231-11 v. 14.8.2006 I 1958 (BKrFQG)
+**Stand:** Zuletzt geändert durch Art. 3 Abs. 1 G v. 23.2.2026 I Nr. 47
+**Hinweis:** Ersetzt G 9231-11 v. 14.8.2006 I 1958 (BKrFQG); Mittelbare Änderung durch Art. 2 G v. 3.2.2026 I Nr. 30 ist nicht ausführbar, da der geänderte Art. 4 Abs. 3 G v. 26.11.2020 I 2575 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.1.2026 in Kraft getreten war
 
 ---
 
@@ -20,15 +21,35 @@
 
 3. Staatsangehörige eines Drittstaates sind und in einem Unternehmen mit Sitz in einem Mitgliedstaat der Europäischen Union, einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweiz beschäftigt oder eingesetzt werden,
 
+soweit sie Beförderungen im Güter- oder Personenkraftverkehr auf öffentlichen Straßen mit Kraftfahrzeugen durchführen, für die eine Fahrerlaubnis der Klassen C1, C1E, C, CE, D1, D1E, D oder DE erforderlich ist. Für andere Fahrten als Beförderungen gelten die Bestimmungen dieses Gesetzes nur, soweit eine Vorschrift dies ausdrücklich bestimmt.
+
 (2) Dieses Gesetz gilt nicht für Beförderungen mit
 
 1. Kraftfahrzeugen, deren durch die Bauart bestimmte Höchstgeschwindigkeit 45 Kilometer pro Stunde nicht überschreitet,
 
-2. Kraftfahrzeugen, die eingesetzt werden von a)der Bundeswehr sowie den Truppen und der zivilen Gefolge der Mitgliedstaaten der Europäischen Union oder der Vertragsstaaten des Nordatlantikpaktes,b)den Polizeien des Bundes und der Länder,c)dem Zolldienst,d)dem Zivil- und Katastrophenschutz odere)der Feuerwehroder die den Weisungen dieser Dienste unterliegen, wenn die Beförderung im Rahmen der diesen Diensten zugewiesenen Aufgaben ausgeführt wird, der Bundeswehr sowie den Truppen und der zivilen Gefolge der Mitgliedstaaten der Europäischen Union oder der Vertragsstaaten des Nordatlantikpaktes, den Polizeien des Bundes und der Länder, dem Zolldienst, dem Zivil- und Katastrophenschutz oder der Feuerwehr
+2. Kraftfahrzeugen, die eingesetzt werden von
+
+a) der Bundeswehr sowie den Truppen und der zivilen Gefolge der Mitgliedstaaten der Europäischen Union oder der Vertragsstaaten des Nordatlantikpaktes,
+
+b) den Polizeien des Bundes und der Länder,
+
+c) dem Zolldienst,
+
+d) dem Zivil- und Katastrophenschutz oder
+
+e) der Feuerwehr
+
+oder die den Weisungen dieser Dienste unterliegen, wenn die Beförderung im Rahmen der diesen Diensten zugewiesenen Aufgaben ausgeführt wird,
 
 3. Kraftfahrzeugen, die von den nach Landesrecht anerkannten Rettungsdiensten zur Notfallrettung eingesetzt werden,
 
-4. Kraftfahrzeugen, die a)zur technischen Entwicklung oder zu Reparatur- oder Wartungszwecken oder zur technischen Untersuchung Prüfungen unterzogen werden,b)in Wahrnehmung von Aufgaben eingesetzt werden, die den Sachverständigen oder Prüfern im Sinne des § 1 des Kraftfahrsachverständigengesetzes oder der Anlage VIIIb der Straßenverkehrs-Zulassungs-Ordnung übertragen sind, oderc)neu oder umgebaut und noch nicht in Betrieb genommen worden sind, zur technischen Entwicklung oder zu Reparatur- oder Wartungszwecken oder zur technischen Untersuchung Prüfungen unterzogen werden, in Wahrnehmung von Aufgaben eingesetzt werden, die den Sachverständigen oder Prüfern im Sinne des § 1 des Kraftfahrsachverständigengesetzes oder der Anlage VIIIb der Straßenverkehrs-Zulassungs-Ordnung übertragen sind, oder neu oder umgebaut und noch nicht in Betrieb genommen worden sind,
+4. Kraftfahrzeugen, die
+
+a) zur technischen Entwicklung oder zu Reparatur- oder Wartungszwecken oder zur technischen Untersuchung Prüfungen unterzogen werden,
+
+b) in Wahrnehmung von Aufgaben eingesetzt werden, die den Sachverständigen oder Prüfern im Sinne des § 1 des Kraftfahrsachverständigengesetzes oder der Anlage VIIIb der Straßenverkehrs-Zulassungs-Ordnung übertragen sind, oder
+
+c) neu oder umgebaut und noch nicht in Betrieb genommen worden sind,
 
 5. Kraftfahrzeugen zur Beförderung von Materialien, Ausrüstungen oder Maschinen, die der Fahrer zur Berufsausübung verwendet, sofern das Führen des Kraftfahrzeugs nicht die Hauptbeschäftigung des Fahrers darstellt,
 
@@ -36,19 +57,21 @@
 
 7. Kraftfahrzeugen zur nichtgewerblichen Beförderung von Gütern oder Personen,
 
-8. Kraftfahrzeugen im ländlichen Raum, wenn a)die Beförderung zur Versorgung des eigenen Unternehmens des Fahrers erfolgt,b)das Führen von Kraftfahrzeugen nicht die Hauptbeschäftigung des Fahrers darstellt,c)die Beförderung gelegentlich erfolgt undd)die Beförderung unter Beachtung der sonstigen straßenverkehrsrechtlichen Vorschriften erfolgt oder die Beförderung zur Versorgung des eigenen Unternehmens des Fahrers erfolgt, das Führen von Kraftfahrzeugen nicht die Hauptbeschäftigung des Fahrers darstellt, die Beförderung gelegentlich erfolgt und die Beförderung unter Beachtung der sonstigen straßenverkehrsrechtlichen Vorschriften erfolgt oder
+8. (weggefallen)
 
 9. Kraftfahrzeugen, die von Landwirtschafts-, Gartenbau-, Forstwirtschafts- oder Fischereiunternehmen zur Güterbeförderung im Rahmen ihrer eigenen unternehmerischen Tätigkeit in einem Umkreis von bis zu 100 Kilometern vom Standort des Unternehmens verwendet oder von diesem ohne Fahrer angemietet werden.
 
 (3) Im Sinne des Absatzes 2
 
-1. bezeichnet eine nichtgewerbliche Beförderung eine Beförderung, die keinen Zusammenhang mit einer beruflichen oder gewerblichen Tätigkeit aufweist, das heißt, die Beförderung wird nicht durchgeführt, um damit Einnahmen zu erzielen,
+1. (weggefallen)
 
-2. bestimmt sich der ländliche Raum anhand der Liste über die Zuordnung der Stadt- und Landkreise zum städtischen oder ländlichen Raum, die diesem Gesetz als Anlage beigefügt ist,
+2. (weggefallen)
 
-3. erfolgt eine Beförderung zur Versorgung des eigenen Unternehmens, wenn a)die beförderten Güter im Eigentum des Unternehmens stehen oder von diesem verkauft, gekauft, vermietet, gemietet, hergestellt, erzeugt, gewonnen, bearbeitet oder instand gesetzt worden sind undb)die Beförderung der Anlieferung dieser Güter zum Unternehmen, ihrem Versand vom Unternehmen, ihrer Verbringung innerhalb oder – zum Eigengebrauch – außerhalb des Unternehmens dient, die beförderten Güter im Eigentum des Unternehmens stehen oder von diesem verkauft, gekauft, vermietet, gemietet, hergestellt, erzeugt, gewonnen, bearbeitet oder instand gesetzt worden sind und die Beförderung der Anlieferung dieser Güter zum Unternehmen, ihrem Versand vom Unternehmen, ihrer Verbringung innerhalb oder – zum Eigengebrauch – außerhalb des Unternehmens dient,
+3. (weggefallen)
 
-4. erfolgt eine Beförderung gelegentlich, wenn sie häufiger als einmal, jedoch nicht regelmäßig oder dauerhaft erfolgt.
+4. (weggefallen)
+
+> (+++ § 1: Zur Anwendung vgl. § 30 +++)
 
 ## Abschnitt 2: Qualifikation, Weiterbildung
 
@@ -70,17 +93,37 @@
 
 (1) Fahrten im Güterkraftverkehr darf
 
-1. mit einem Kraftfahrzeug, für das eine Fahrerlaubnis der Klasse C oder CE erforderlich ist, nur durchführen, wer a)das 18. Lebensjahr vollendet und eine Grundqualifikation nach § 2 Absatz 1 erworben hat oderb)das 21. Lebensjahr vollendet und eine beschleunigte Grundqualifikation nach § 2 Absatz 2 erworben hat; das 18. Lebensjahr vollendet und eine Grundqualifikation nach § 2 Absatz 1 erworben hat oder das 21. Lebensjahr vollendet und eine beschleunigte Grundqualifikation nach § 2 Absatz 2 erworben hat;
+1. mit einem Kraftfahrzeug, für das eine Fahrerlaubnis der Klasse C oder CE erforderlich ist, nur durchführen, wer
+
+a) das 18. Lebensjahr vollendet und eine Grundqualifikation nach § 2 Absatz 1 erworben hat oder
+
+b) das 21. Lebensjahr vollendet und eine beschleunigte Grundqualifikation nach § 2 Absatz 2 erworben hat;
 
 2. mit einem Kraftfahrzeug, für das eine Fahrerlaubnis der Klasse C1 oder C1E erforderlich ist, nur durchführen, wer das 18. Lebensjahr vollendet und eine Grundqualifikation nach § 2 Absatz 1 oder eine beschleunigte Grundqualifikation nach § 2 Absatz 2 erworben hat.
 
 (2) Fahrten im Personenkraftverkehr darf
 
-1. mit einem Kraftfahrzeug, für das eine Fahrerlaubnis der Klasse D oder DE erforderlich ist, nur durchführen, wer a)das 18. Lebensjahr vollendet und eine Grundqualifikation nach § 2 Absatz 1 Nummer 2 erworben hat oderb)das 21. Lebensjahr vollendet und eine Grundqualifikation nach § 2 Absatz 1 Nummer 1 oder die beschleunigte Grundqualifikation nach § 2 Absatz 2 erworben hat,sofern Personen im Linienverkehr nach den §§ 42 und 43 des Personenbeförderungsgesetzes bei Linienlängen von bis zu 50 Kilometern befördert werden; das 18. Lebensjahr vollendet und eine Grundqualifikation nach § 2 Absatz 1 Nummer 2 erworben hat oder das 21. Lebensjahr vollendet und eine Grundqualifikation nach § 2 Absatz 1 Nummer 1 oder die beschleunigte Grundqualifikation nach § 2 Absatz 2 erworben hat,
+1. mit einem Kraftfahrzeug, für das eine Fahrerlaubnis der Klasse D oder DE erforderlich ist, nur durchführen, wer
 
-2. mit einem Kraftfahrzeug, für das eine Fahrerlaubnis der Klasse D1 oder D1E erforderlich ist, nur durchführen, wer a)das 18. Lebensjahr vollendet und eine Grundqualifikation nach § 2 Absatz 1 Nummer 2 erworben hat oderb)das 21. Lebensjahr vollendet und eine Grundqualifikation nach § 2 Absatz 1 Nummer 1 oder eine beschleunigte Grundqualifikation nach § 2 Absatz 2 erworben hat; das 18. Lebensjahr vollendet und eine Grundqualifikation nach § 2 Absatz 1 Nummer 2 erworben hat oder das 21. Lebensjahr vollendet und eine Grundqualifikation nach § 2 Absatz 1 Nummer 1 oder eine beschleunigte Grundqualifikation nach § 2 Absatz 2 erworben hat;
+a) das 18. Lebensjahr vollendet und eine Grundqualifikation nach § 2 Absatz 1 Nummer 2 erworben hat oder
 
-3. mit einem Kraftfahrzeug, für das eine Fahrerlaubnis der Klasse D oder DE erforderlich ist, nur durchführen, wer a)das 20. Lebensjahr vollendet und eine Grundqualifikation nach § 2 Absatz 1 Nummer 2 erworben hat,b)das 21. Lebensjahr vollendet und eine Grundqualifikation nach § 2 Absatz 1 Nummer 1 erworben hat oderc)das 23. Lebensjahr vollendet und eine beschleunigte Grundqualifikation nach § 2 Absatz 2 erworben hat. das 20. Lebensjahr vollendet und eine Grundqualifikation nach § 2 Absatz 1 Nummer 2 erworben hat, das 21. Lebensjahr vollendet und eine Grundqualifikation nach § 2 Absatz 1 Nummer 1 erworben hat oder das 23. Lebensjahr vollendet und eine beschleunigte Grundqualifikation nach § 2 Absatz 2 erworben hat.
+b) das 21. Lebensjahr vollendet und eine Grundqualifikation nach § 2 Absatz 1 Nummer 1 oder die beschleunigte Grundqualifikation nach § 2 Absatz 2 erworben hat,
+
+sofern Personen im Linienverkehr nach den §§ 42 und 43 des Personenbeförderungsgesetzes bei Linienlängen von bis zu 50 Kilometern befördert werden;
+
+2. mit einem Kraftfahrzeug, für das eine Fahrerlaubnis der Klasse D1 oder D1E erforderlich ist, nur durchführen, wer
+
+a) das 18. Lebensjahr vollendet und eine Grundqualifikation nach § 2 Absatz 1 Nummer 2 erworben hat oder
+
+b) das 21. Lebensjahr vollendet und eine Grundqualifikation nach § 2 Absatz 1 Nummer 1 oder eine beschleunigte Grundqualifikation nach § 2 Absatz 2 erworben hat;
+
+3. mit einem Kraftfahrzeug, für das eine Fahrerlaubnis der Klasse D oder DE erforderlich ist, nur durchführen, wer
+
+a) das 20. Lebensjahr vollendet und eine Grundqualifikation nach § 2 Absatz 1 Nummer 2 erworben hat,
+
+b) das 21. Lebensjahr vollendet und eine Grundqualifikation nach § 2 Absatz 1 Nummer 1 erworben hat oder
+
+c) das 23. Lebensjahr vollendet und eine beschleunigte Grundqualifikation nach § 2 Absatz 2 erworben hat.
 
 (3) Abweichend von Absatz 2 Nummer 3 Buchstabe a tritt bei Fahrten ohne Fahrgäste an die Stelle des vollendeten 20. Lebensjahres die Vollendung des 18. Lebensjahres.
 
@@ -99,6 +142,8 @@ Die Regelungen zur Erlangung der Grundqualifikation und der beschleunigten Grund
 1. vor dem 10. September 2008 erteilt wurde und für die Klassen D1, D1E, D, DE oder eine gleichwertige Klasse gilt;
 
 2. vor dem 10. September 2009 erteilt wurde und für die Klassen C1, C1E, C, CE oder eine gleichwertige Klasse gilt.
+
+Die Pflicht zur Weiterbildung bleibt bestehen.
 
 ### § 5 — Weiterbildung
 
@@ -120,7 +165,13 @@ Fahrer, die ihren ordentlichen Wohnsitz im Sinne des § 7 der Fahrerlaubnis-Vero
 
 1. die Grundqualifikation in der Bundesrepublik Deutschland erwerben,
 
-2. die Weiterbildung abschließen a)in der Bundesrepublik Deutschland,b)in dem Mitgliedstaat der Europäischen Union oder dem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, in dem sie beschäftigt sind, oderc)in der Schweiz, wenn sie dort beschäftigt sind. in der Bundesrepublik Deutschland, in dem Mitgliedstaat der Europäischen Union oder dem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, in dem sie beschäftigt sind, oder in der Schweiz, wenn sie dort beschäftigt sind.
+2. die Weiterbildung abschließen
+
+a) in der Bundesrepublik Deutschland,
+
+b) in dem Mitgliedstaat der Europäischen Union oder dem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, in dem sie beschäftigt sind, oder
+
+c) in der Schweiz, wenn sie dort beschäftigt sind.
 
 ### § 7 — Nachweis der Qualifikation
 
@@ -206,6 +257,10 @@ Fahrer haben den Nachweis über den Erwerb der jeweiligen Qualifikation nach § 
 
 6. den verantwortlichen Unterrichtsleiter.
 
+Abweichungen von den angezeigten Angaben nach Satz 1 sowie ein Unterrichtsausfall sind von den Ausbildungsstätten der nach Landesrecht zuständigen Behörde bis spätestens einen Werktag vor Durchführung des Unterrichts schriftlich oder elektronisch anzuzeigen. Die Angaben der Ausbildungsstätte nach Satz 1 oder 2 sind von der nach Landesrecht zuständigen Behörde und von den zur Durchführung der Überwachung beauftragten Personen oder Stellen spätestens sechs Jahre nach Abschluss des Unterrichts zu löschen.
+
+> (+++ § 11: Zur Anwendung vgl. § 30 +++)
+
 ## Abschnitt 4: Berufskraftfahrerqualifikationsregister
 
 ### § 12 — Berufskraftfahrerqualifikationsregister
@@ -224,6 +279,8 @@ Das Berufskraftfahrerqualifikationsregister ist ein Register zur Speicherung von
 
 6. ob nachträglich Tatsachen bekannt wurden, auf deren Grundlage Einträge in das Berufskraftfahrerqualifikationsregister verändert oder Fahrerqualifizierungsnachweise zurückgenommen wurden.
 
+> (+++ § 12: Zur Anwendung vgl. § 30 +++)
+
 ### § 13 — Registerführende Behörde
 
 Das Kraftfahrt-Bundesamt führt das Berufskraftfahrerqualifikationsregister.
@@ -232,13 +289,95 @@ Das Kraftfahrt-Bundesamt führt das Berufskraftfahrerqualifikationsregister.
 
 Das Kraftfahrt-Bundesamt ist befugt, zur Führung des Berufskraftfahrerqualifikationsregisters folgende Daten zu erheben, zu speichern und zu verwenden:
 
-1. Daten des Fahrerqualifizierungsnachweises von Fahrern: a)Geburts- und Familienname, Vornamen, Tag und Ort der Geburt, akademischer Grad und Geschlecht des Inhabers des Fahrerqualifizierungsnachweises,b)Tag der Ausstellung und des Ablaufs der Gültigkeit des Fahrerqualifizierungsnachweises,c)die den Fahrerqualifizierungsnachweis ausstellende Behörde,d)Status des Fahrerqualifizierungsnachweises mit Angabe zum Statusdatum,e)die den Status eines ausgestellten Fahrerqualifizierungsnachweises mitteilende Behörde,f)Führerscheinnummer des zum Zeitpunkt der Ausstellung des Fahrerqualifizierungsnachweises gültigen Führerscheins einschließlich Ausgabestaat des Führerscheins,g)Seriennummer des Fahrerqualifizierungsnachweises,h)Schlüsselzahl 95 nach Anlage 9 der Fahrerlaubnis-Verordnung,i)Fahrerlaubnisklassen, für die die Schlüsselzahl 95 Gültigkeit hat, Geburts- und Familienname, Vornamen, Tag und Ort der Geburt, akademischer Grad und Geschlecht des Inhabers des Fahrerqualifizierungsnachweises, Tag der Ausstellung und des Ablaufs der Gültigkeit des Fahrerqualifizierungsnachweises, die den Fahrerqualifizierungsnachweis ausstellende Behörde, Status des Fahrerqualifizierungsnachweises mit Angabe zum Statusdatum, die den Status eines ausgestellten Fahrerqualifizierungsnachweises mitteilende Behörde, Führerscheinnummer des zum Zeitpunkt der Ausstellung des Fahrerqualifizierungsnachweises gültigen Führerscheins einschließlich Ausgabestaat des Führerscheins, Seriennummer des Fahrerqualifizierungsnachweises, Schlüsselzahl 95 nach Anlage 9 der Fahrerlaubnis-Verordnung, Fahrerlaubnisklassen, für die die Schlüsselzahl 95 Gültigkeit hat,
+1. Daten des Fahrerqualifizierungsnachweises von Fahrern:
 
-2. Daten zur Grundqualifikation von Fahrern: a)Geburts- und Familienname, Vornamen, Tag und Ort der Geburt, akademischer Grad und Geschlecht des Teilnehmers,b)Name und Anschrift der prüfenden Stelle,c)Tag der erfolgreichen Ablegung der theoretischen und praktischen Prüfung,d)die Art der Prüfung, nämlich aa)Regelprüfung,bb)Umsteigerprüfung,cc)Quereinsteigerprüfung,dd)Prüfung zum Abschluss der Berufsausbildung zum Berufskraftfahrer oderee)Prüfung zum Abschluss der Berufsausbildung zur Fachkraft im Fahrbetrieb,e)Fahrerlaubnisklassen, für die die Grundqualifikation erworben wurde, Geburts- und Familienname, Vornamen, Tag und Ort der Geburt, akademischer Grad und Geschlecht des Teilnehmers, Name und Anschrift der prüfenden Stelle, Tag der erfolgreichen Ablegung der theoretischen und praktischen Prüfung, die Art der Prüfung, nämlich aa)Regelprüfung,bb)Umsteigerprüfung,cc)Quereinsteigerprüfung,dd)Prüfung zum Abschluss der Berufsausbildung zum Berufskraftfahrer oderee)Prüfung zum Abschluss der Berufsausbildung zur Fachkraft im Fahrbetrieb, Regelprüfung, Umsteigerprüfung, Quereinsteigerprüfung, Prüfung zum Abschluss der Berufsausbildung zum Berufskraftfahrer oder Prüfung zum Abschluss der Berufsausbildung zur Fachkraft im Fahrbetrieb, Fahrerlaubnisklassen, für die die Grundqualifikation erworben wurde,
+a) Geburts- und Familienname, Vornamen, Tag und Ort der Geburt, akademischer Grad und Geschlecht des Inhabers des Fahrerqualifizierungsnachweises,
 
-3. Daten zur beschleunigten Grundqualifikation von Fahrern: a)Name und Anschrift der Ausbildungsstätte sowie Angaben zur zuständigen Anerkennungs- und Überwachungsbehörde sowie das Aktenzeichen des Anerkennungsbescheides,b)Geburts- und Familienname, Vornamen, Tag und Ort der Geburt, akademischer Grad und Geschlecht des Teilnehmers,c)Zeitraum des Unterrichts und tatsächliche Dauer der Unterrichtsteilnahme,d)Angaben zu den vermittelten Unterkenntnisbereichen nach Anlage 1 der Berufskraftfahrerqualifikationsverordnung sowie zu anderen abgeschlossenen speziellen Maßnahmen im Sinne des § 12 Nummer 4, nämlich aa)den Fachbereich der Maßnahme: Gefahrguttransport oder Tiertransport,bb)die Geltungsdauer der durch die Maßnahme erworbenen Qualifikation undcc)die Stelle, die das Vorliegen der Maßnahme mitgeteilt hat,e)Name und Anschrift der prüfenden Stelle,f)Tag der erfolgreichen Ablegung der theoretischen Prüfung,g)die Art der Prüfung, nämlich aa)Regelprüfung,bb)Umsteigerprüfung odercc)Quereinsteigerprüfung,h)Fahrerlaubnisklassen, für die die beschleunigte Grundqualifikation erworben wurde, und Name und Anschrift der Ausbildungsstätte sowie Angaben zur zuständigen Anerkennungs- und Überwachungsbehörde sowie das Aktenzeichen des Anerkennungsbescheides, Geburts- und Familienname, Vornamen, Tag und Ort der Geburt, akademischer Grad und Geschlecht des Teilnehmers, Zeitraum des Unterrichts und tatsächliche Dauer der Unterrichtsteilnahme, Angaben zu den vermittelten Unterkenntnisbereichen nach Anlage 1 der Berufskraftfahrerqualifikationsverordnung sowie zu anderen abgeschlossenen speziellen Maßnahmen im Sinne des § 12 Nummer 4, nämlich aa)den Fachbereich der Maßnahme: Gefahrguttransport oder Tiertransport,bb)die Geltungsdauer der durch die Maßnahme erworbenen Qualifikation undcc)die Stelle, die das Vorliegen der Maßnahme mitgeteilt hat, den Fachbereich der Maßnahme: Gefahrguttransport oder Tiertransport, die Geltungsdauer der durch die Maßnahme erworbenen Qualifikation und die Stelle, die das Vorliegen der Maßnahme mitgeteilt hat, Name und Anschrift der prüfenden Stelle, Tag der erfolgreichen Ablegung der theoretischen Prüfung, die Art der Prüfung, nämlich aa)Regelprüfung,bb)Umsteigerprüfung odercc)Quereinsteigerprüfung, Regelprüfung, Umsteigerprüfung oder Quereinsteigerprüfung, Fahrerlaubnisklassen, für die die beschleunigte Grundqualifikation erworben wurde, und
+b) Tag der Ausstellung und des Ablaufs der Gültigkeit des Fahrerqualifizierungsnachweises,
 
-4. Daten zur Weiterbildung von Fahrern: a)Name und Anschrift der Ausbildungsstätte sowie Angaben zur zuständigen Anerkennungs- und Überwachungsbehörde sowie das Aktenzeichen des Anerkennungsbescheides,b)Geburts- und Familienname, Vornamen, Tag und Ort der Geburt, akademischer Grad und Geschlecht des Teilnehmers,c)Zeitraum und Art des Unterrichts sowie Dauer der tatsächlichen Teilnahme am Unterricht, aufgeschlüsselt nach Unterrichtsarten,d)Angaben zu den vermittelten Unterkenntnisbereichen nach Anlage 1 der Berufskraftfahrerqualifikationsverordnung sowie zu anderen abgeschlossenen speziellen Maßnahmen im Sinne des § 12 Nummer 4, nämlich aa)den Fachbereich der Maßnahme: Gefahrguttransport oder Tiertransport,bb)die Geltungsdauer der durch die Maßnahme erworbenen Qualifikation undcc)die Stelle, die das Vorliegen der Maßnahme mitgeteilt hat,e)Seriennummer des aktuell gültigen Fahrerqualifizierungsnachweises, soweit ein solcher bereits ausgestellt wurde. Name und Anschrift der Ausbildungsstätte sowie Angaben zur zuständigen Anerkennungs- und Überwachungsbehörde sowie das Aktenzeichen des Anerkennungsbescheides, Geburts- und Familienname, Vornamen, Tag und Ort der Geburt, akademischer Grad und Geschlecht des Teilnehmers, Zeitraum und Art des Unterrichts sowie Dauer der tatsächlichen Teilnahme am Unterricht, aufgeschlüsselt nach Unterrichtsarten, Angaben zu den vermittelten Unterkenntnisbereichen nach Anlage 1 der Berufskraftfahrerqualifikationsverordnung sowie zu anderen abgeschlossenen speziellen Maßnahmen im Sinne des § 12 Nummer 4, nämlich aa)den Fachbereich der Maßnahme: Gefahrguttransport oder Tiertransport,bb)die Geltungsdauer der durch die Maßnahme erworbenen Qualifikation undcc)die Stelle, die das Vorliegen der Maßnahme mitgeteilt hat, den Fachbereich der Maßnahme: Gefahrguttransport oder Tiertransport, die Geltungsdauer der durch die Maßnahme erworbenen Qualifikation und die Stelle, die das Vorliegen der Maßnahme mitgeteilt hat, Seriennummer des aktuell gültigen Fahrerqualifizierungsnachweises, soweit ein solcher bereits ausgestellt wurde.
+c) die den Fahrerqualifizierungsnachweis ausstellende Behörde,
+
+d) Status des Fahrerqualifizierungsnachweises mit Angabe zum Statusdatum,
+
+e) die den Status eines ausgestellten Fahrerqualifizierungsnachweises mitteilende Behörde,
+
+f) Führerscheinnummer des zum Zeitpunkt der Ausstellung des Fahrerqualifizierungsnachweises gültigen Führerscheins einschließlich Ausgabestaat des Führerscheins,
+
+g) Seriennummer des Fahrerqualifizierungsnachweises,
+
+h) Schlüsselzahl 95 nach Anlage 9 der Fahrerlaubnis-Verordnung,
+
+i) Fahrerlaubnisklassen, für die die Schlüsselzahl 95 Gültigkeit hat,
+
+2. Daten zur Grundqualifikation von Fahrern:
+
+a) Geburts- und Familienname, Vornamen, Tag und Ort der Geburt, akademischer Grad und Geschlecht des Teilnehmers,
+
+b) Name und Anschrift der prüfenden Stelle,
+
+c) Tag der erfolgreichen Ablegung der theoretischen und praktischen Prüfung,
+
+d) die Art der Prüfung, nämlich
+
+aa) Regelprüfung,
+
+bb) Umsteigerprüfung,
+
+cc) Quereinsteigerprüfung,
+
+dd) Prüfung zum Abschluss der Berufsausbildung zum Berufskraftfahrer oder
+
+ee) Prüfung zum Abschluss der Berufsausbildung zur Fachkraft im Fahrbetrieb,
+
+e) Fahrerlaubnisklassen, für die die Grundqualifikation erworben wurde,
+
+3. Daten zur beschleunigten Grundqualifikation von Fahrern:
+
+a) Name und Anschrift der Ausbildungsstätte sowie Angaben zur zuständigen Anerkennungs- und Überwachungsbehörde sowie das Aktenzeichen des Anerkennungsbescheides,
+
+b) Geburts- und Familienname, Vornamen, Tag und Ort der Geburt, akademischer Grad und Geschlecht des Teilnehmers,
+
+c) Zeitraum des Unterrichts und tatsächliche Dauer der Unterrichtsteilnahme,
+
+d) Angaben zu den vermittelten Unterkenntnisbereichen nach Anlage 1 der Berufskraftfahrerqualifikationsverordnung sowie zu anderen abgeschlossenen speziellen Maßnahmen im Sinne des § 12 Nummer 4, nämlich
+
+aa) den Fachbereich der Maßnahme: Gefahrguttransport oder Tiertransport,
+
+bb) die Geltungsdauer der durch die Maßnahme erworbenen Qualifikation und
+
+cc) die Stelle, die das Vorliegen der Maßnahme mitgeteilt hat,
+
+e) Name und Anschrift der prüfenden Stelle,
+
+f) Tag der erfolgreichen Ablegung der theoretischen Prüfung,
+
+g) die Art der Prüfung, nämlich
+
+aa) Regelprüfung,
+
+bb) Umsteigerprüfung oder
+
+cc) Quereinsteigerprüfung,
+
+h) Fahrerlaubnisklassen, für die die beschleunigte Grundqualifikation erworben wurde, und
+
+4. Daten zur Weiterbildung von Fahrern:
+
+a) Name und Anschrift der Ausbildungsstätte sowie Angaben zur zuständigen Anerkennungs- und Überwachungsbehörde sowie das Aktenzeichen des Anerkennungsbescheides,
+
+b) Geburts- und Familienname, Vornamen, Tag und Ort der Geburt, akademischer Grad und Geschlecht des Teilnehmers,
+
+c) Zeitraum und Art des Unterrichts sowie Dauer der tatsächlichen Teilnahme am Unterricht, aufgeschlüsselt nach Unterrichtsarten,
+
+d) Angaben zu den vermittelten Unterkenntnisbereichen nach Anlage 1 der Berufskraftfahrerqualifikationsverordnung sowie zu anderen abgeschlossenen speziellen Maßnahmen im Sinne des § 12 Nummer 4, nämlich
+
+aa) den Fachbereich der Maßnahme: Gefahrguttransport oder Tiertransport,
+
+bb) die Geltungsdauer der durch die Maßnahme erworbenen Qualifikation und
+
+cc) die Stelle, die das Vorliegen der Maßnahme mitgeteilt hat,
+
+e) Seriennummer des aktuell gültigen Fahrerqualifizierungsnachweises, soweit ein solcher bereits ausgestellt wurde.
 
 ### § 15 — Datenübermittlung an den Hersteller des Fahrerqualifizierungsnachweises
 
@@ -280,6 +419,8 @@ Der Hersteller übermittelt nach der Herstellung des Fahrerqualifizierungsnachwe
 
 (4) Die nach Landesrecht zuständige Behörde für die Aufsicht über die Industrie- und Handelskammern teilt dem Kraftfahrt-Bundesamt alle in ihrem Zuständigkeitsbereich tätigen Industrie- und Handelskammern mit, damit diese zur Übermittlung von Daten an das Kraftfahrt-Bundesamt zur Speicherung im Berufskraftfahrerqualifikationsregister zugelassen werden. Änderungen hinsichtlich der Industrie- und Handelskammern teilt die nach Landesrecht zuständige Behörde unverzüglich mit. Eine Mitteilung erfolgt nur, wenn die Industrie- und Handelskammer Prüfungen nach § 1 Absatz 3 und § 2 Absatz 7 der Berufskraftfahrerqualifikationsverordnung sowie nach § 71 Absatz 2 des Berufsbildungsgesetzes durchführt.
 
+> (+++ § 18: Zur Anwendung vgl. § 30 +++)
+
 ### § 19 — Datenübermittlung an das Kraftfahrt-Bundesamt durch die zuständigen Stellen und die Ausbildungsstätten
 
 Die für die Prüfungen zuständigen Industrie- und Handelskammern nach § 1 Absatz 3 und § 2 Absatz 7 der Berufskraftfahrerqualifikationsverordnung und nach § 71 Absatz 2 des Berufsbildungsgesetzes sowie die anerkannten Ausbildungsstätten haben dem Kraftfahrt-Bundesamt im automatisierten Verfahren unverzüglich die Daten zu übermitteln, die nach § 14 Nummer 2 bis 4 im Berufskraftfahrerqualifikationsregister zu speichern sind oder die zu einer Änderung einer Eintragung nach § 14 Nummer 2 bis 4 führen.
@@ -306,6 +447,8 @@ Das Kraftfahrt-Bundesamt ist befugt, außerhalb des Berufskraftfahrerqualifikati
 
 7. die Verfolgung von Ordnungswidrigkeiten, die von Fahrern verübt worden sind, sowie die Vollstreckung von Bußgeldbescheiden gegen Fahrer und ihre Nebenfolgen nach diesem Gesetz.
 
+Die Daten dürfen übermittelt werden, soweit dies zur Erfüllung der in Satz 1 genannten Aufgaben erforderlich ist.
+
 (2) In den Fällen des Absatzes 1 Satz 1 Nummer 1, 2 oder 4 dürfen folgende Daten aus dem Berufskraftfahrerqualifikationsregister übermittelt werden:
 
 1. Geburts- und Familienname, Vornamen, Tag und Ort der Geburt, akademischer Grad und Geschlecht des Fahrers,
@@ -321,6 +464,8 @@ Das Kraftfahrt-Bundesamt ist befugt, außerhalb des Berufskraftfahrerqualifikati
 (3) In den Fällen des Absatzes 1 Satz 1 Nummer 3 dürfen die in Absatz 2 Nummer 1, 3, 4 und 5 genannten Daten aus dem Berufskraftfahrerqualifikationsregister übermittelt werden.
 
 (4) In den Fällen des Absatzes 1 Satz 1 Nummer 5, 6 oder 7 dürfen die in Absatz 2 Nummer 1 und 2 genannten Daten aus dem Berufskraftfahrerqualifikationsregister übermittelt werden.
+
+> (+++ § 21: Zur Anwendung vgl. § 30 +++)
 
 ### § 22 — Datenübermittlung an Behörden in den anderen Mitgliedstaaten der Europäischen Union und an Behörden in den Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum
 
@@ -358,6 +503,8 @@ Das Kraftfahrt-Bundesamt erstellt nach dem jeweiligen Stand der Technik Ausführ
 
 4. den Übermittlungsanlass.
 
+Die Aufzeichnungen dürfen nur zur Kontrolle der Zulässigkeit der Übermittlung verwertet werden. Sie sind durch geeignete technische und organisatorische Maßnahmen gegen zweckfremde Verwendung und gegen Missbrauch zu sichern. Am Ende des Kalenderhalbjahres, das dem Halbjahr der Übermittlung folgt, sind die Aufzeichnungen zu löschen oder zu vernichten.
+
 (3) Das Kraftfahrt-Bundesamt hat über die Datenübermittlung und die Abrufe Aufzeichnungen anzufertigen, die Folgendes enthalten müssen:
 
 1. die bei der Durchführung der Datenübermittlung oder der Abrufe verwendeten Daten,
@@ -367,6 +514,8 @@ Das Kraftfahrt-Bundesamt erstellt nach dem jeweiligen Stand der Technik Ausführ
 3. die Kennung der die Daten erhaltenden Dienststelle oder die Kennung der abrufenden Dienststelle und
 
 4. die übermittelten oder die abgerufenen Daten.
+
+Die Aufzeichnungen dürfen nur zur Datenschutzkontrolle, zur Datensicherung oder zur Sicherstellung eines ordnungsgemäßen Betriebs der Datenverarbeitungsanlage verwendet werden. Liegen Anhaltspunkte dafür vor, dass ohne ihre Verwendung die Verhinderung oder Verfolgung einer schwerwiegenden Straftat gegen Leib, Leben oder Freiheit einer Person aussichtslos oder wesentlich erschwert wäre, dürfen die Aufzeichnungen auch für diesen Zweck verwendet werden, sofern das Ersuchen der Strafverfolgungsbehörde unter Verwendung von Daten eines bestimmten Fahrers gestellt wird. Die Aufzeichnungen sind durch geeignete technische und organisatorische Maßnahmen gegen zweckfremde Verwendung und gegen Missbrauch zu sichern. Sie sind nach sechs Monaten zu löschen.
 
 (4) Bei Abrufen aus dem Berufskraftfahrerqualifikationsregister sind vom Kraftfahrt-Bundesamt weitere Aufzeichnungen anzufertigen, die sich auf den Anlass des Abrufs erstrecken und die Feststellung der für den Abruf verantwortlichen Personen ermöglichen.
 
@@ -392,7 +541,11 @@ Das Kraftfahrt-Bundesamt erstellt nach dem jeweiligen Stand der Technik Ausführ
 
 (1) Das Bundesministerium für Verkehr wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Wirtschaft und Energie und dem Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend durch Rechtsverordnung mit Zustimmung des Bundesrates Regelungen zu treffen über
 
-1. die näheren Einzelheiten des Erwerbs der Grundqualifikation, der beschleunigten Grundqualifikation und der Weiterbildung, insbesondere über a)die Zulassungsvoraussetzungen zu Prüfungen, die Inhalte von Unterricht und Prüfungen und die Anforderungen an Lehr- und Lernmittel, Unterrichtsräume und Ausbilder,b)die Art und Weise des Unterrichts und der Prüfungen und die Ausstellung, Aufbewahrung und Vorlage von Bescheinigungen; die Zulassungsvoraussetzungen zu Prüfungen, die Inhalte von Unterricht und Prüfungen und die Anforderungen an Lehr- und Lernmittel, Unterrichtsräume und Ausbilder, die Art und Weise des Unterrichts und der Prüfungen und die Ausstellung, Aufbewahrung und Vorlage von Bescheinigungen;
+1. die näheren Einzelheiten des Erwerbs der Grundqualifikation, der beschleunigten Grundqualifikation und der Weiterbildung, insbesondere über
+
+a) die Zulassungsvoraussetzungen zu Prüfungen, die Inhalte von Unterricht und Prüfungen und die Anforderungen an Lehr- und Lernmittel, Unterrichtsräume und Ausbilder,
+
+b) die Art und Weise des Unterrichts und der Prüfungen und die Ausstellung, Aufbewahrung und Vorlage von Bescheinigungen;
 
 2. die örtliche Zuständigkeit der Industrie- und Handelskammern;
 
@@ -400,7 +553,13 @@ Das Kraftfahrt-Bundesamt erstellt nach dem jeweiligen Stand der Technik Ausführ
 
 4. die Überwachung der anerkannten Ausbildungsstätten und das Überwachungsverfahren;
 
-5. die Fahrerqualifizierungsnachweise, insbesondere über a)die Voraussetzungen für die Ausstellung,b)die im Zusammenhang mit der Ausstellung erforderliche Erteilung von Auskünften aus dem Berufskraftfahrerqualifikationsregister und dem Zentralen Fahrerlaubnisregister an die nach Landesrecht zuständige Behörde undc)das Verwaltungsverfahren; die Voraussetzungen für die Ausstellung, die im Zusammenhang mit der Ausstellung erforderliche Erteilung von Auskünften aus dem Berufskraftfahrerqualifikationsregister und dem Zentralen Fahrerlaubnisregister an die nach Landesrecht zuständige Behörde und das Verwaltungsverfahren;
+5. die Fahrerqualifizierungsnachweise, insbesondere über
+
+a) die Voraussetzungen für die Ausstellung,
+
+b) die im Zusammenhang mit der Ausstellung erforderliche Erteilung von Auskünften aus dem Berufskraftfahrerqualifikationsregister und dem Zentralen Fahrerlaubnisregister an die nach Landesrecht zuständige Behörde und
+
+c) das Verwaltungsverfahren;
 
 6. Ausnahmen von diesem Gesetz oder den auf Grund der Nummern 1 bis 5 erlassenen Rechtsverordnungen, soweit die Ausnahmen zur Durchführung von Rechtsakten der Europäischen Union zur Bewältigung krisenhafter Situationen erforderlich sind.
 
@@ -426,7 +585,13 @@ Das Kraftfahrt-Bundesamt erstellt nach dem jeweiligen Stand der Technik Ausführ
 
 6. entgegen § 19 Daten nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig übermittelt oder
 
-7. einer Rechtsverordnung nach a)§ 27 Absatz 1 Nummer 1 Buchstabe a oderb)§ 27 Absatz 1 Nummer 1 Buchstabe boder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist. § 27 Absatz 1 Nummer 1 Buchstabe a oder § 27 Absatz 1 Nummer 1 Buchstabe b
+7. einer Rechtsverordnung nach
+
+a) § 27 Absatz 1 Nummer 1 Buchstabe a oder
+
+b) § 27 Absatz 1 Nummer 1 Buchstabe b
+
+oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
 
 (3) Die Ordnungswidrigkeit kann in den Fällen der Absätze 1 und 2 Nummer 3 und 7 Buchstabe a mit einer Geldbuße bis zu zwanzigtausend Euro, in den übrigen Fällen mit einer Geldbuße bis zu fünftausend Euro geahndet werden.
 
@@ -466,4 +631,428 @@ Das Kraftfahrt-Bundesamt erstellt nach dem jeweiligen Stand der Technik Ausführ
 
 2. ist § 21 Absatz 2 mit der Maßgabe anzuwenden, dass die in § 21 Absatz 2 genannten Daten an die nach § 21 Absatz 1 Satz 1 Nummer 4 zuständige Stelle nicht übermittelt werden dürfen.
 
-### Anlage — (zu § 1 Absatz 3 Nummer 2)
+### Anlage — (zu § 1 Absatz 3 Nummer 2) Liste über die Zuordnung der Stadt- und Landkreise zum städtischen oder ländlichen Raum
+
+(Fundstelle: BGBl. I 2020, 2585 - 2595)
+
+Zugrunde liegt die Zuordnung, die das Bundesinstitut für Bau-, Stadt- und Raumforschung im Rahmen seiner Aufgabenwahrnehmung nach § 22 Raumordnungsgesetz zum Stand 31. Dezember 2017 vorgenommen hat.
+
+| Name des Stadt- und Landkreises | Städtischer/Ländlicher Raum |
+| --- | --- |
+| Baden-Württemberg |  |
+| Alb-Donau-Kreis | Ländlicher Raum |
+| Baden-Baden, Stadt | Städtischer Raum |
+| Biberach | Ländlicher Raum |
+| Böblingen | Städtischer Raum |
+| Bodenseekreis | Städtischer Raum |
+| Breisgau-Hochschwarzwald | Städtischer Raum |
+| Calw | Städtischer Raum |
+| Emmendingen | Städtischer Raum |
+| Enzkreis | Städtischer Raum |
+| Esslingen | Städtischer Raum |
+| Freiburg im Breisgau, Stadt | Städtischer Raum |
+| Freudenstadt | Ländlicher Raum |
+| Göppingen | Städtischer Raum |
+| Heidelberg, Stadt | Städtischer Raum |
+| Heidenheim | Städtischer Raum |
+| Heilbronn, Stadt | Städtischer Raum |
+| Heilbronn, Landkreis | Städtischer Raum |
+| Hohenlohekreis | Ländlicher Raum |
+| Karlsruhe | Städtischer Raum |
+| Karlsruhe, Stadt | Städtischer Raum |
+| Konstanz | Städtischer Raum |
+| Lörrach | Städtischer Raum |
+| Ludwigsburg | Städtischer Raum |
+| Main-Tauber-Kreis | Ländlicher Raum |
+| Mannheim, Stadt | Städtischer Raum |
+| Neckar-Odenwald-Kreis | Ländlicher Raum |
+| Ortenaukreis | Städtischer Raum |
+| Ostalbkreis | Städtischer Raum |
+| Pforzheim, Stadt | Städtischer Raum |
+| Rastatt | Städtischer Raum |
+| Ravensburg | Städtischer Raum |
+| Rems-Murr-Kreis | Städtischer Raum |
+| Reutlingen | Städtischer Raum |
+| Rhein-Neckar-Kreis | Städtischer Raum |
+| Rottweil | Städtischer Raum |
+| Schwäbisch Hall | Ländlicher Raum |
+| Schwarzwald-Baar-Kreis | Städtischer Raum |
+| Sigmaringen | Ländlicher Raum |
+| Stuttgart, Stadt | Städtischer Raum |
+| Tübingen | Städtischer Raum |
+| Tuttlingen | Städtischer Raum |
+| Ulm, Stadt | Städtischer Raum |
+| Waldshut | Ländlicher Raum |
+| Zollernalbkreis | Städtischer Raum |
+| Bayern |  |
+| Aichach-Friedberg | Ländlicher Raum |
+| Altötting | Städtischer Raum |
+| Amberg, Stadt | Ländlicher Raum |
+| Amberg-Sulzbach | Ländlicher Raum |
+| Ansbach, Stadt | Ländlicher Raum |
+| Ansbach, Landkreis | Ländlicher Raum |
+| Aschaffenburg, Stadt | Städtischer Raum |
+| Aschaffenburg, Landkreis | Städtischer Raum |
+| Augsburg, Stadt | Städtischer Raum |
+| Augsburg, Landkreis | Städtischer Raum |
+| Bad Kissingen | Ländlicher Raum |
+| Bad Tölz-Wolfratshausen | Ländlicher Raum |
+| Bamberg, Stadt | Ländlicher Raum |
+| Bamberg, Landkreis | Ländlicher Raum |
+| Bayreuth, Stadt | Ländlicher Raum |
+| Bayreuth, Landkreis | Ländlicher Raum |
+| Berchtesgadener Land | Ländlicher Raum |
+| Cham | Ländlicher Raum |
+| Coburg, Stadt | Ländlicher Raum |
+| Coburg, Landkreis | Ländlicher Raum |
+| Dachau | Städtischer Raum |
+| Deggendorf | Ländlicher Raum |
+| Dillingen a. d. Donau | Ländlicher Raum |
+| Dingolfing-Landau | Ländlicher Raum |
+| Donau-Ries | Ländlicher Raum |
+| Ebersberg | Städtischer Raum |
+| Eichstätt | Ländlicher Raum |
+| Erding | Ländlicher Raum |
+| Erlangen, Stadt | Städtischer Raum |
+| Erlangen-Höchstadt | Städtischer Raum |
+| Forchheim | Ländlicher Raum |
+| Freising | Städtischer Raum |
+| Freyung-Grafenau | Ländlicher Raum |
+| Fürstenfeldbruck | Städtischer Raum |
+| Fürth, Stadt | Städtischer Raum |
+| Fürth, Landkreis | Städtischer Raum |
+| Garmisch-Partenkirchen | Ländlicher Raum |
+| Günzburg | Ländlicher Raum |
+| Haßberge | Ländlicher Raum |
+| Hof, Stadt | Ländlicher Raum |
+| Hof, Landkreis | Ländlicher Raum |
+| Ingolstadt, Stadt | Städtischer Raum |
+| Kaufbeuren, Stadt | Ländlicher Raum |
+| Kelheim | Ländlicher Raum |
+| Kempten (Allgäu), Stadt | Ländlicher Raum |
+| Kitzingen | Ländlicher Raum |
+| Kronach | Ländlicher Raum |
+| Kulmbach | Ländlicher Raum |
+| Landsberg am Lech | Ländlicher Raum |
+| Landshut, Stadt | Ländlicher Raum |
+| Landshut, Landkreis | Ländlicher Raum |
+| Lichtenfels | Ländlicher Raum |
+| Lindau (Bodensee) | Städtischer Raum |
+| Main-Spessart | Ländlicher Raum |
+| Memmingen, Stadt | Ländlicher Raum |
+| Miesbach | Ländlicher Raum |
+| Miltenberg | Städtischer Raum |
+| Mühldorf a. Inn | Ländlicher Raum |
+| München, Stadt | Städtischer Raum |
+| München, Landkreis | Städtischer Raum |
+| Neuburg-Schrobenhausen | Ländlicher Raum |
+| Neumarkt i. d. OPf. | Ländlicher Raum |
+| Neustadt a. d. Aisch-Bad Windsheim | Ländlicher Raum |
+| Neustadt a. d. Waldnaab | Ländlicher Raum |
+| Neu-Ulm | Städtischer Raum |
+| Nürnberg, Stadt | Städtischer Raum |
+| Nürnberger Land | Städtischer Raum |
+| Oberallgäu | Ländlicher Raum |
+| Ostallgäu | Ländlicher Raum |
+| Passau, Stadt | Ländlicher Raum |
+| Passau, Landkreis | Ländlicher Raum |
+| Pfaffenhofen a. d. Ilm | Ländlicher Raum |
+| Regen | Ländlicher Raum |
+| Regensburg, Stadt | Städtischer Raum |
+| Regensburg, Landkreis | Ländlicher Raum |
+| Rhön-Grabfeld | Ländlicher Raum |
+| Rosenheim, Stadt | Städtischer Raum |
+| Rosenheim, Landkreis | Städtischer Raum |
+| Roth | Ländlicher Raum |
+| Rottal-Inn | Ländlicher Raum |
+| Schwabach, Stadt | Ländlicher Raum |
+| Schwandorf | Ländlicher Raum |
+| Schweinfurt, Stadt | Ländlicher Raum |
+| Schweinfurt, Landkreis | Ländlicher Raum |
+| Straubing, Stadt | Ländlicher Raum |
+| Starnberg, Landkreis | Städtischer Raum |
+| Straubing-Bogen | Ländlicher Raum |
+| Tirschenreuth | Ländlicher Raum |
+| Traunstein | Ländlicher Raum |
+| Unterallgäu | Ländlicher Raum |
+| Weiden i. d. OPf., Stadt | Ländlicher Raum |
+| Weilheim-Schongau | Ländlicher Raum |
+| Weißenburg-Gunzenhausen | Ländlicher Raum |
+| Wunsiedel i. Fichtelgebirge | Ländlicher Raum |
+| Würzburg, Stadt | Städtischer Raum |
+| Würzburg, Landkreis | Städtischer Raum |
+| Berlin |  |
+| Berlin, Stadt | Städtischer Raum |
+| Brandenburg |  |
+| Barnim | Ländlicher Raum |
+| Brandenburg an der Havel, Stadt | Ländlicher Raum |
+| Cottbus, Stadt | Ländlicher Raum |
+| Dahme-Spreewald | Ländlicher Raum |
+| Elbe-Elster | Ländlicher Raum |
+| Frankfurt (Oder), Stadt | Ländlicher Raum |
+| Havelland | Ländlicher Raum |
+| Märkisch-Oderland | Ländlicher Raum |
+| Oberhavel | Ländlicher Raum |
+| Oberspreewald-Lausitz | Ländlicher Raum |
+| Oder-Spree | Ländlicher Raum |
+| Ostprignitz-Ruppin | Ländlicher Raum |
+| Potsdam, Stadt | Städtischer Raum |
+| Potsdam-Mittelmark | Ländlicher Raum |
+| Prignitz | Ländlicher Raum |
+| Spree-Neiße | Ländlicher Raum |
+| Teltow-Fläming | Ländlicher Raum |
+| Uckermark | Ländlicher Raum |
+| Bremen |  |
+| Bremen, Stadt | Städtischer Raum |
+| Bremerhaven, Stadt | Städtischer Raum |
+| Hamburg |  |
+| Hamburg, Stadt | Städtischer Raum |
+| Hessen |  |
+| Bergstraße | Städtischer Raum |
+| Darmstadt, Stadt | Städtischer Raum |
+| Darmstadt-Dieburg | Städtischer Raum |
+| Frankfurt am Main, Stadt | Städtischer Raum |
+| Fulda | Ländlicher Raum |
+| Gießen | Städtischer Raum |
+| Groß-Gerau | Städtischer Raum |
+| Hersfeld-Rotenburg | Ländlicher Raum |
+| Hochtaunuskreis | Städtischer Raum |
+| Kassel, Stadt | Städtischer Raum |
+| Kassel, Landkreis | Städtischer Raum |
+| Lahn-Dill-Kreis | Städtischer Raum |
+| Limburg-Weilburg | Städtischer Raum |
+| Main-Kinzig-Kreis | Städtischer Raum |
+| Main-Taunus-Kreis | Städtischer Raum |
+| Marburg-Biedenkopf | Ländlicher Raum |
+| Odenwaldkreis | Städtischer Raum |
+| Offenbach am Main, Stadt | Städtischer Raum |
+| Offenbach, Landkreis | Städtischer Raum |
+| Rheingau-Taunus-Kreis | Städtischer Raum |
+| Schwalm-Eder-Kreis | Ländlicher Raum |
+| Vogelsbergkreis | Ländlicher Raum |
+| Waldeck-Frankenberg | Ländlicher Raum |
+| Werra-Meißner-Kreis | Ländlicher Raum |
+| Wetteraukreis | Städtischer Raum |
+| Wiesbaden, Stadt | Städtischer Raum |
+| Mecklenburg-Vorpommern |  |
+| Landkreis Rostock | Ländlicher Raum |
+| Ludwigslust-Parchim | Ländlicher Raum |
+| Mecklenburgische Seenplatte | Ländlicher Raum |
+| Nordwestmecklenburg | Ländlicher Raum |
+| Rostock, Stadt | Städtischer Raum |
+| Schwerin, Stadt | Ländlicher Raum |
+| Vorpommern-Greifswald | Ländlicher Raum |
+| Vorpommern-Rügen | Ländlicher Raum |
+| Niedersachsen |  |
+| Ammerland | Städtischer Raum |
+| Aurich | Ländlicher Raum |
+| Braunschweig, Stadt | Städtischer Raum |
+| Celle | Ländlicher Raum |
+| Cloppenburg | Ländlicher Raum |
+| Cuxhaven | Ländlicher Raum |
+| Delmenhorst, Stadt | Ländlicher Raum |
+| Diepholz | Ländlicher Raum |
+| Emden, Stadt | Ländlicher Raum |
+| Emsland | Ländlicher Raum |
+| Friesland | Städtischer Raum |
+| Gifhorn | Ländlicher Raum |
+| Goslar | Ländlicher Raum |
+| Göttingen | Städtischer Raum |
+| Grafschaft Bentheim | Ländlicher Raum |
+| Hameln-Pyrmont | Ländlicher Raum |
+| Harburg | Städtischer Raum |
+| Heidekreis | Ländlicher Raum |
+| Helmstedt | Ländlicher Raum |
+| Hildesheim | Städtischer Raum |
+| Holzminden | Ländlicher Raum |
+| Leer | Ländlicher Raum |
+| Lüchow-Dannenberg | Ländlicher Raum |
+| Lüneburg | Ländlicher Raum |
+| Nienburg (Weser) | Ländlicher Raum |
+| Northeim | Ländlicher Raum |
+| Oldenburg (Oldenburg), Stadt | Städtischer Raum |
+| Oldenburg, Landkreis | Ländlicher Raum |
+| Osnabrück, Landkreis | Ländlicher Raum |
+| Osnabrück, Stadt | Städtischer Raum |
+| Osterholz | Städtischer Raum |
+| Peine | Städtischer Raum |
+| Region Hannover | Städtischer Raum |
+| Rotenburg (Wümme) | Ländlicher Raum |
+| Salzgitter, Stadt | Städtischer Raum |
+| Schaumburg | Städtischer Raum |
+| Stade | Ländlicher Raum |
+| Uelzen | Ländlicher Raum |
+| Vechta | Ländlicher Raum |
+| Verden | Ländlicher Raum |
+| Wesermarsch | Ländlicher Raum |
+| Wilhelmshaven, Stadt | Städtischer Raum |
+| Wittmund | Ländlicher Raum |
+| Wolfenbüttel | Ländlicher Raum |
+| Wolfsburg, Stadt | Städtischer Raum |
+| Nordrhein-Westfalen |  |
+| Bielefeld, Stadt | Städtischer Raum |
+| Bochum, Stadt | Städtischer Raum |
+| Bonn, Stadt | Städtischer Raum |
+| Borken | Städtischer Raum |
+| Bottrop, Stadt | Städtischer Raum |
+| Coesfeld | Städtischer Raum |
+| Dortmund, Stadt | Städtischer Raum |
+| Duisburg, Stadt | Städtischer Raum |
+| Düren | Städtischer Raum |
+| Düsseldorf, Stadt | Städtischer Raum |
+| Ennepe-Ruhr-Kreis | Städtischer Raum |
+| Essen, Stadt | Städtischer Raum |
+| Euskirchen | Städtischer Raum |
+| Gelsenkirchen, Stadt | Städtischer Raum |
+| Gütersloh | Städtischer Raum |
+| Hagen, Stadt | Städtischer Raum |
+| Hamm, Stadt | Städtischer Raum |
+| Heinsberg | Städtischer Raum |
+| Herford | Städtischer Raum |
+| Herne, Stadt | Städtischer Raum |
+| Hochsauerlandkreis | Ländlicher Raum |
+| Höxter | Ländlicher Raum |
+| Kleve | Städtischer Raum |
+| Köln, Stadt | Städtischer Raum |
+| Krefeld, Stadt | Städtischer Raum |
+| Leverkusen, Stadt | Städtischer Raum |
+| Lippe | Städtischer Raum |
+| Märkischer Kreis | Städtischer Raum |
+| Mettmann | Städtischer Raum |
+| Minden-Lübbecke | Städtischer Raum |
+| Mönchengladbach, Stadt | Städtischer Raum |
+| Mülheim an der Ruhr, Stadt | Städtischer Raum |
+| Münster, Stadt | Städtischer Raum |
+| Oberbergischer Kreis | Städtischer Raum |
+| Oberhausen, Stadt | Städtischer Raum |
+| Olpe | Städtischer Raum |
+| Paderborn | Städtischer Raum |
+| Recklinghausen | Städtischer Raum |
+| Remscheid, Stadt | Städtischer Raum |
+| Rhein-Erft-Kreis | Städtischer Raum |
+| Rheinisch-Bergischer Kreis | Städtischer Raum |
+| Rhein-Kreis Neuss | Städtischer Raum |
+| Rhein-Sieg-Kreis | Städtischer Raum |
+| Siegen-Wittgenstein | Städtischer Raum |
+| Soest | Städtischer Raum |
+| Solingen, Stadt | Städtischer Raum |
+| Städteregion Aachen | Städtischer Raum |
+| Steinfurt | Städtischer Raum |
+| Unna | Städtischer Raum |
+| Viersen | Städtischer Raum |
+| Warendorf | Städtischer Raum |
+| Wesel | Städtischer Raum |
+| Wuppertal, Stadt | Städtischer Raum |
+| Rheinland-Pfalz |  |
+| Ahrweiler | Ländlicher Raum |
+| Altenkirchen (Westerwald) | Städtischer Raum |
+| Alzey-Worms | Städtischer Raum |
+| Bad Dürkheim | Städtischer Raum |
+| Bad Kreuznach | Ländlicher Raum |
+| Bernkastel-Wittlich | Ländlicher Raum |
+| Birkenfeld | Ländlicher Raum |
+| Cochem-Zell | Ländlicher Raum |
+| Donnersbergkreis | Ländlicher Raum |
+| Eifelkreis Bitburg-Prüm | Ländlicher Raum |
+| Frankenthal (Pfalz), Stadt | Städtischer Raum |
+| Germersheim | Städtischer Raum |
+| Kaiserslautern, Stadt | Städtischer Raum |
+| Kaiserslautern, Landkreis | Städtischer Raum |
+| Koblenz, Stadt | Städtischer Raum |
+| Kusel | Ländlicher Raum |
+| Landau in der Pfalz, Stadt | Städtischer Raum |
+| Ludwigshafen am Rhein, Stadt | Städtischer Raum |
+| Mainz, Stadt | Städtischer Raum |
+| Mainz-Bingen | Städtischer Raum |
+| Mayen-Koblenz | Städtischer Raum |
+| Neustadt an der Weinstraße, Stadt | Städtischer Raum |
+| Neuwied | Städtischer Raum |
+| Pirmasens, Stadt | Ländlicher Raum |
+| Rhein-Hunsrück-Kreis | Ländlicher Raum |
+| Rhein-Lahn-Kreis | Städtischer Raum |
+| Rhein-Pfalz-Kreis | Städtischer Raum |
+| Speyer, Stadt | Städtischer Raum |
+| Südliche Weinstraße | Städtischer Raum |
+| Südwestpfalz | Ländlicher Raum |
+| Trier, Stadt | Städtischer Raum |
+| Trier-Saarburg | Ländlicher Raum |
+| Vulkaneifel | Ländlicher Raum |
+| Westerwaldkreis | Städtischer Raum |
+| Worms, Stadt | Städtischer Raum |
+| Zweibrücken, Stadt | Ländlicher Raum |
+| Saarland |  |
+| Merzig-Wadern | Städtischer Raum |
+| Neunkirchen | Städtischer Raum |
+| Regionalverband Saarbrücken | Städtischer Raum |
+| Saarlouis | Städtischer Raum |
+| Saarpfalz-Kreis | Städtischer Raum |
+| St. Wendel | Städtischer Raum |
+| Sachsen |  |
+| Bautzen | Ländlicher Raum |
+| Chemnitz, Stadt | Städtischer Raum |
+| Dresden, Stadt | Städtischer Raum |
+| Erzgebirgskreis | Städtischer Raum |
+| Görlitz | Ländlicher Raum |
+| Leipzig, Stadt | Städtischer Raum |
+| Leipzig, Landkreis | Ländlicher Raum |
+| Meißen | Ländlicher Raum |
+| Mittelsachsen | Ländlicher Raum |
+| Nordsachsen | Ländlicher Raum |
+| Sächsische Schweiz-Osterzgebirge | Ländlicher Raum |
+| Vogtlandkreis | Ländlicher Raum |
+| Zwickau | Städtischer Raum |
+| Sachsen-Anhalt |  |
+| Altmarkkreis Salzwedel | Ländlicher Raum |
+| Anhalt-Bitterfeld | Ländlicher Raum |
+| Börde | Ländlicher Raum |
+| Burgenlandkreis | Ländlicher Raum |
+| Dessau-Roßlau, Stadt | Ländlicher Raum |
+| Halle (Saale), Stadt | Städtischer Raum |
+| Harz | Ländlicher Raum |
+| Jerichower Land | Ländlicher Raum |
+| Magdeburg, Stadt | Städtischer Raum |
+| Mansfeld-Südharz | Ländlicher Raum |
+| Saalekreis | Ländlicher Raum |
+| Salzlandkreis | Ländlicher Raum |
+| Stendal | Ländlicher Raum |
+| Wittenberg | Ländlicher Raum |
+| Schleswig-Holstein |  |
+| Dithmarschen | Ländlicher Raum |
+| Flensburg, Stadt | Ländlicher Raum |
+| Herzogtum Lauenburg | Ländlicher Raum |
+| Kiel, Stadt | Städtischer Raum |
+| Lübeck, Stadt | Städtischer Raum |
+| Neumünster, Stadt | Ländlicher Raum |
+| Nordfriesland | Ländlicher Raum |
+| Ostholstein | Ländlicher Raum |
+| Pinneberg | Städtischer Raum |
+| Plön | Ländlicher Raum |
+| Rendsburg-Eckernförde | Ländlicher Raum |
+| Schleswig-Flensburg | Ländlicher Raum |
+| Segeberg | Ländlicher Raum |
+| Steinburg | Ländlicher Raum |
+| Stormarn | Städtischer Raum |
+| Thüringen |  |
+| Altenburger Land | Ländlicher Raum |
+| Eichsfeld | Ländlicher Raum |
+| Eisenach, Stadt | Ländlicher Raum |
+| Erfurt, Stadt | Städtischer Raum |
+| Gera, Stadt | Städtischer Raum |
+| Gotha | Ländlicher Raum |
+| Greiz | Städtischer Raum |
+| Hildburghausen | Ländlicher Raum |
+| Ilm-Kreis | Ländlicher Raum |
+| Jena, Stadt | Städtischer Raum |
+| Kyffhäuserkreis | Ländlicher Raum |
+| Nordhausen | Ländlicher Raum |
+| Saale-Holzland-Kreis | Ländlicher Raum |
+| Saale-Orla-Kreis | Ländlicher Raum |
+| Saalfeld-Rudolstadt | Ländlicher Raum |
+| Schmalkalden-Meiningen | Ländlicher Raum |
+| Sömmerda | Ländlicher Raum |
+| Sonneberg | Ländlicher Raum |
+| Suhl, Stadt | Ländlicher Raum |
+| Unstrut-Hainich-Kreis | Ländlicher Raum |
+| Wartburgkreis | Ländlicher Raum |
+| Weimar, Stadt | Städtischer Raum |
+| Weimarer Land | Städtischer Raum |

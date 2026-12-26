@@ -13,7 +13,13 @@ Auf Grund des § 240a Absatz 1 in Verbindung mit Absatz 2 des Bürgerlichen Gese
 
 Zur Sicherheitsleistung geeignet sind Inhaberpapiere und Orderpapiere, die mit Blankoindossament versehen sind, wenn sie auf inländische Zahlungsmittel lauten und einer der folgenden Gattungen angehören:
 
-1. Schuldverschreibungen, a)die als Pfandbriefe nach den Vorschriften des Pfandbriefgesetzes ausgegeben werden,b)auf die das Pfandbriefgesetz anzuwenden ist oderc)die als Europäische gedeckte Schuldverschreibung im Sinne des § 41a Absatz 1 Nummer 2 des Pfandbriefgesetzes ausgegeben werden, die als Pfandbriefe nach den Vorschriften des Pfandbriefgesetzes ausgegeben werden, auf die das Pfandbriefgesetz anzuwenden ist oder die als Europäische gedeckte Schuldverschreibung im Sinne des § 41a Absatz 1 Nummer 2 des Pfandbriefgesetzes ausgegeben werden,
+1. Schuldverschreibungen,
+
+a) die als Pfandbriefe nach den Vorschriften des Pfandbriefgesetzes ausgegeben werden,
+
+b) auf die das Pfandbriefgesetz anzuwenden ist oder
+
+c) die als Europäische gedeckte Schuldverschreibung im Sinne des § 41a Absatz 1 Nummer 2 des Pfandbriefgesetzes ausgegeben werden,
 
 2. gedeckte Schuldverschreibungen, die nach § 13 des Gesetzes über die Landwirtschaftliche Rentenbank in der Fassung der Bekanntmachung vom 12. Dezember 2013 (BGBl. I S. 4120), das zuletzt durch Artikel 14 Absatz 7 des Gesetzes vom 17. Juli 2017 (BGBl. I S. 2446) geändert worden ist, in der jeweils geltenden Fassung, ausgegeben werden,
 
@@ -32,6 +38,8 @@ Zur Sicherheitsleistung geeignet sind Inhaberpapiere und Orderpapiere, die mit B
 1. der nach § 16 Absatz 2 Satz 1 bis 3 des Pfandbriefgesetzes in Verbindung mit der Beleihungswertermittlungsverordnung ermittelte Beleihungswert oder
 
 2. ein auf andere Weise als nach Nummer 1 ermittelter nachhaltig erzielbarer Wert eines Grundstücks, der den Anforderungen des § 16 Absatz 2 Satz 1 bis 3 des Pfandbriefgesetzes genügt.
+
+Zum Zeitpunkt der Sicherheitsleistung darf der Zeitpunkt, zu dem der Grundstückswert ermittelt wurde, nicht mehr als ein Jahr zurückliegen.
 
 (3) Werden bei der Ermittlung des Grundstückswertes mit dem Grundstück fest verbundene Bauwerke werterhöhend berücksichtigt, so müssen diese Bauwerke, während die Hypothekenforderung, Grundschuld oder Rentenschuld als Sicherheit dient, ausreichend versichert sein. Dies ist nur der Fall, wenn die Versicherung mindestens
 

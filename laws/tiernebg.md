@@ -16,39 +16,47 @@ Die Durchführung der in § 1 genannten unmittelbar geltenden Rechtsakte der Eur
 
 ### § 2a — Grundsatz für den Umgang mit tierischen Nebenprodukten und Folgeprodukten
 
-Es ist verboten, so abzuholen, zu sammeln, zu kennzeichnen, zu befördern, zu lagern, zu behandeln, zu verarbeiten, zu verwenden oder zu beseitigen, dass dadurch Leben oder Gesundheit eines anderen oder Tiere oder fremde Sachen von bedeutendem Wert gefährdet werden.
+Es ist verboten,
 
-1.
+1. tierische Nebenprodukte der Kategorie 1 im Sinne des Artikels 8 der Verordnung (EG) Nr. 1069/2009,
 
-2.
+2. tierische Nebenprodukte der Kategorie 2 im Sinne des Artikels 9 der Verordnung (EG) Nr. 1069/2009 oder
 
-3.
+3. Folgeprodukte tierischer Nebenprodukte im Sinne der Nummer 1 oder 2
+
+so abzuholen, zu sammeln, zu kennzeichnen, zu befördern, zu lagern, zu behandeln, zu verarbeiten, zu verwenden oder zu beseitigen, dass dadurch Leben oder Gesundheit eines anderen oder Tiere oder fremde Sachen von bedeutendem Wert gefährdet werden.
 
 ### § 3 — Beseitigungspflicht
 
-(1) Soweit nach den in § 1 genannten Vorschriften abzuholen, zu sammeln, zu kennzeichnen, zu befördern, zu lagern, zu behandeln, zu verarbeiten, zu verwenden oder zu beseitigen sind, hat die zuständige Behörde die Voraussetzungen für die Abholung, Sammlung, Kennzeichnung, Beförderung, Lagerung, Behandlung, Verarbeitung, Verwendung und Beseitigung zu schaffen. Die zuständige Behörde ist verpflichtet, die in ihrem Gebiet anfallen, nach Maßgabe der in § 1 genannten unmittelbar geltenden Rechtsakte, dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Rechtsvorschriften abzuholen, zu sammeln, zu kennzeichnen, zu befördern, zu lagern, zu behandeln, zu verarbeiten, zu verwenden oder zu beseitigen. Bis zur Abholung durch die zuständige Behörde bleiben die Pflichten der Besitzer zur Kennzeichnung, Beförderung und Lagerung der bei ihnen angefallenen tierischen Nebenprodukte und Folgeprodukte nach den Vorschriften der in § 1 genannten unmittelbar geltenden Rechtsakte unberührt. Die zuständige Behörde kann sich zur Erfüllung ihrer Pflichten nach Satz 2 Dritter bedienen. Satz 2 gilt auch für verendete wild lebende Tiere, soweit die zuständige Behörde eine Verwendung, Verarbeitung oder Beseitigung aus Gründen der Tierseuchenbekämpfung angeordnet hat.
+(1) Soweit nach den in § 1 genannten Vorschriften
 
-1.
+1. tierische Nebenprodukte der Kategorie 1 im Sinne des Artikels 8 der Verordnung (EG) Nr. 1069/2009,
 
-2.
+2. tierische Nebenprodukte der Kategorie 2 im Sinne des Artikels 9 der Verordnung (EG) Nr. 1069/2009, ausgenommen Gülle, Guano, Magen- und Darminhalt, Milch, Milcherzeugnisse, Kolostrum, Eier sowie Eiprodukte, oder
 
-3.
+3. Folgeprodukte aus den in den Nummern 1 oder 2 genannten tierischen Nebenprodukten
 
-1.
+abzuholen, zu sammeln, zu kennzeichnen, zu befördern, zu lagern, zu behandeln, zu verarbeiten, zu verwenden oder zu beseitigen sind, hat die zuständige Behörde die Voraussetzungen für die Abholung, Sammlung, Kennzeichnung, Beförderung, Lagerung, Behandlung, Verarbeitung, Verwendung und Beseitigung zu schaffen. Die zuständige Behörde ist verpflichtet,
 
-2.
+1. tierische Nebenprodukte der Kategorie 1,
 
-3.
+2. tierische Nebenprodukte der Kategorie 2, ausgenommen Gülle, Guano, Magen- und Darminhalt, Milch, Milcherzeugnisse, Kolostrum sowie Eier und Eiprodukte, und
+
+3. Folgeprodukte aus den in den Nummern 1 oder 2 genannten tierischen Nebenprodukten,
+
+die in ihrem Gebiet anfallen, nach Maßgabe der in § 1 genannten unmittelbar geltenden Rechtsakte, dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Rechtsvorschriften abzuholen, zu sammeln, zu kennzeichnen, zu befördern, zu lagern, zu behandeln, zu verarbeiten, zu verwenden oder zu beseitigen. Bis zur Abholung durch die zuständige Behörde bleiben die Pflichten der Besitzer zur Kennzeichnung, Beförderung und Lagerung der bei ihnen angefallenen tierischen Nebenprodukte und Folgeprodukte nach den Vorschriften der in § 1 genannten unmittelbar geltenden Rechtsakte unberührt. Die zuständige Behörde kann sich zur Erfüllung ihrer Pflichten nach Satz 2 Dritter bedienen. Satz 2 gilt auch für verendete wild lebende Tiere, soweit die zuständige Behörde eine Verwendung, Verarbeitung oder Beseitigung aus Gründen der Tierseuchenbekämpfung angeordnet hat.
 
 (2) Absatz 1 Satz 2 ist nicht anzuwenden, soweit tierische Nebenprodukte und Folgeprodukte zur Herstellung von Futtermitteln und Folgeprodukten nach den Artikeln 33 und 36 der Verordnung (EG) Nr. 1069/2009 bestimmt sind und die tierischen Nebenprodukte und Folgeprodukte von im Sinne des Artikels 23 der Verordnung (EG) Nr. 1069/2009 registrierten oder im Sinne des Artikels 24 der Verordnung (EG) Nr. 1069/2009 zugelassenen Unternehmen, Anlagen oder Betrieben gesammelt, gekennzeichnet, befördert, gelagert, behandelt, verarbeitet oder verwendet worden sind.
 
-(3) Die zuständige Behörde kann einer natürlichen oder juristischen Person des Privatrechts, die einen Verarbeitungsbetrieb, eine Verbrennungsanlage oder eine Mitverbrennungsanlage betreibt, für die in Absatz 1 Satz 1 bezeichneten tierischen Nebenprodukte und Folgeprodukte mit deren Zustimmung die Pflicht ganz oder teilweise übertragen, tierische Nebenprodukte oder Folgeprodukte abzuholen, zu sammeln, zu kennzeichnen, zu befördern, zu lagern, zu behandeln, zu verarbeiten, zu verwenden oder zu beseitigen, soweit Im Falle einer teilweisen Übertragung kann diese mit der Auflage verbunden werden, dass der Verarbeitungsbetrieb, die Verbrennungsanlage oder die Mitverbrennungsanlage die in einem Gebiet anfallenden tierischen Nebenprodukte und Folgeprodukte abzuholen, zu sammeln, zu kennzeichnen, zu befördern, zu lagern, zu behandeln, zu verarbeiten, zu verwenden oder zu beseitigen hat, soweit das öffentliche Interesse dies erfordert.
+(3) Die zuständige Behörde kann einer natürlichen oder juristischen Person des Privatrechts, die einen Verarbeitungsbetrieb, eine Verbrennungsanlage oder eine Mitverbrennungsanlage betreibt, für die in Absatz 1 Satz 1 bezeichneten tierischen Nebenprodukte und Folgeprodukte mit deren Zustimmung die Pflicht ganz oder teilweise übertragen, tierische Nebenprodukte oder Folgeprodukte abzuholen, zu sammeln, zu kennzeichnen, zu befördern, zu lagern, zu behandeln, zu verarbeiten, zu verwenden oder zu beseitigen, soweit
 
-1.
+1. keine überwiegenden öffentlichen Interessen entgegenstehen,
 
-2.
+2. der Verarbeitungsbetrieb, die Verbrennungsanlage oder die Mitverbrennungsanlage die in den Artikeln 6, 8 und 9 der Verordnung (EU) Nr. 142/2011 der Kommission vom 25. Februar 2011 zur Durchführung der Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte sowie zur Durchführung der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter gemäß der genannten Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und Waren (ABl. L 54 vom 26.2.2011, S. 1) in der jeweils geltenden Fassung genannten Anforderungen an die jeweilige Art der Verarbeitung erfüllt und
 
-3.
+3. gewährleistet ist, dass die übrigen Vorschriften der Verordnung (EG) Nr. 1069/2009, der zu ihrer Durchführung erlassenen Rechtsakte, dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Rechtsvorschriften beachtet werden.
+
+Im Falle einer teilweisen Übertragung kann diese mit der Auflage verbunden werden, dass der Verarbeitungsbetrieb, die Verbrennungsanlage oder die Mitverbrennungsanlage die in einem Gebiet anfallenden tierischen Nebenprodukte und Folgeprodukte abzuholen, zu sammeln, zu kennzeichnen, zu befördern, zu lagern, zu behandeln, zu verarbeiten, zu verwenden oder zu beseitigen hat, soweit das öffentliche Interesse dies erfordert.
 
 (4) Die zuständige Behörde kann einen Verarbeitungsbetrieb, eine Verbrennungsanlage oder eine Mitverbrennungsanlage verpflichten, gegen angemessenes Entgelt, bei dem Aufwand und Ertrag zu berücksichtigen sind, vorübergehend die Mitbenutzung des Betriebs oder der Anlage zur Verarbeitung oder Beseitigung der in Absatz 1 Satz 1 bezeichneten tierischen Nebenprodukte oder Folgeprodukte, die außerhalb des Einzugsbereichs des Verarbeitungsbetriebs, der Verbrennungsanlage oder der Mitverbrennungsanlage anfallen, zu gestatten, soweit dies zumutbar ist und die tierischen Nebenprodukte oder Folgeprodukte anders nicht zweckmäßig oder nur mit erheblichen Mehrkosten verarbeitet oder beseitigt werden können. Kommt eine Einigung über das Entgelt nicht zustande, so wird das Entgelt durch die zuständige Behörde festgesetzt.
 
@@ -78,31 +86,35 @@ Es ist verboten, so abzuholen, zu sammeln, zu kennzeichnen, zu befördern, zu la
 
 (1) Der Besitzer hat der zuständigen Behörde, in deren Einzugsbereich die in § 3 Absatz 1 Satz 1 bezeichneten tierischen Nebenprodukte oder Folgeprodukte anfallen, unverzüglich zu melden, wenn diese angefallen sind. In den Fällen des § 3 Absatz 3 ist die Meldung derjenigen Person gegenüber vorzunehmen, der die Pflichten nach § 3 Absatz 3 übertragen worden sind, soweit die Übertragung ortsüblich bekannt gemacht worden ist.
 
-(2) Der Meldung bedarf es nicht, wenn Absatz 1 Satz 2 gilt für die Ablieferung nach Satz 1 Nummer 4 entsprechend.
+(2) Der Meldung bedarf es nicht, wenn
 
-1.
+1. die in § 3 Absatz 1 Satz 1 bezeichneten tierischen Nebenprodukte und Folgeprodukte regelmäßig abgeholt werden,
 
-2.
+2. Tiere auf behördliche Anordnung getötet worden sind oder ihre Beseitigung behördlich angeordnet worden ist,
 
-3.
+3. es sich um tierische Nebenprodukte oder Folgeprodukte handelt, die nach Artikel 16 Buchstabe f oder h, Artikel 17 Absatz 1, Artikel 18 Absatz 1 oder 2 oder Artikel 19 Absatz 1 der Verordnung (EG) Nr. 1069/2009 gesammelt, verwendet, verfüttert oder beseitigt werden sollen,
 
-4.
+4. verendete Tiere von dem Besitzer bei der zuständigen Behörde abgeliefert werden,
 
-5.
+5. verendete oder getötete Tiere zu diagnostischen Zwecken in eine staatliche Untersuchungseinrichtung oder in eine von der zuständigen Behörde bestimmte Untersuchungseinrichtung verbracht werden,
 
-6.
+6. die Beseitigung toter Heimtiere durch Vergraben zugelassen ist.
 
-(3) Fremde oder herrenlose Körper von Vieh, Hunden oder Katzen sind, unverzüglich zu melden. Satz 1 gilt entsprechend für Körper
+Absatz 1 Satz 2 gilt für die Ablieferung nach Satz 1 Nummer 4 entsprechend.
 
-1.
+(3) Fremde oder herrenlose Körper von Vieh, Hunden oder Katzen sind,
 
-2.
+1. wenn sie auf einem Grundstück anfallen, von dem Grundstücksbesitzer,
 
-3.
+2. wenn sie auf öffentlichen Straßen oder Plätzen anfallen, von dem Straßenbaulastträger,
 
-1.
+3. wenn sie in Gewässern anfallen, von dem zur Unterhaltung Verpflichteten
 
-2.
+unverzüglich zu melden. Satz 1 gilt entsprechend für Körper
+
+1. von Wild, soweit der Verdacht besteht, dass das Wild an einer Tierseuche erkrankt ist, oder
+
+2. verendeter wild lebender Tiere, soweit die zuständige Behörde eine Allgemeinverfügung nach § 3 Absatz 1 Satz 5 getroffen hat.
 
 (4) Der Besitzer oder der nach Absatz 3 Meldepflichtige hat die in § 3 Absatz 1 Satz 1 bezeichneten tierischen Nebenprodukte oder Folgeprodukte der zuständigen Behörde zu überlassen. Absatz 1 Satz 2 gilt für die Überlassung entsprechend.
 
@@ -124,21 +136,23 @@ Es ist verboten, so abzuholen, zu sammeln, zu kennzeichnen, zu befördern, zu la
 
 (1) Bis zur Abholung oder Ablieferung hat der Besitzer die in § 3 Absatz 1 Satz 1 bezeichneten tierischen Nebenprodukte und Folgeprodukte jeweils getrennt nach den in der Verordnung (EG) Nr. 1069/2009 bestimmten Kategorien und getrennt von anderen Abfällen sowie geschützt vor Witterungseinflüssen so aufzubewahren, dass Menschen nicht unbefugt und Tiere nicht mit diesem Material in Berührung kommen können. Verendete oder getötete Tiere dürfen, vorbehaltlich des Absatzes 2, während dieser Zeit nicht abgehäutet, geöffnet oder zerlegt werden. Nach der Abholung oder Ablieferung hat der Besitzer die Behältnisse oder Örtlichkeiten, in denen die in § 3 Absatz 1 Satz 1 bezeichneten tierischen Nebenprodukte oder Folgeprodukte aufbewahrt worden sind, unverzüglich zu reinigen und zu desinfizieren.
 
-(2) Absatz 1 Satz 2 gilt nicht, soweit die dort genannten Handlungen vornehmen. Eine Genehmigung nach Satz 1 Nummer 2 darf nur erteilt werden, soweit
+(2) Absatz 1 Satz 2 gilt nicht, soweit
 
-1.
+1. die zuständige Behörde oder
 
-2.
+2. Tierärztinnen und Tierärzte, denen die zuständige Behörde eine Genehmigung hierfür erteilt hat,
 
-1.
+die dort genannten Handlungen vornehmen. Eine Genehmigung nach Satz 1 Nummer 2 darf nur erteilt werden, soweit
 
-2.
+1. die Tierärztinnen und Tierärzte die erforderliche Sachkunde zur Vornahme einer der in Absatz 1 Satz 2 genannten Handlungen aufweisen,
 
-3.
+2. die in Absatz 1 Satz 2 genannten Handlungen in dafür geeigneten Räumlichkeiten stattfinden und
 
-a)
+3. sichergestellt ist, dass
 
-b)
+a) die Ergebnisse der Öffnung und Zerlegung sowie durchgeführter labordiagnostischer Untersuchungen entnommener Proben aufgezeichnet werden und
+
+b) die Aufbewahrung der anfallenden, in § 3 Absatz 1 Satz 1 bezeichneten tierischen Nebenprodukte und Folgeprodukte den Anforderungen nach Absatz 1 Satz 1 genügt.
 
 ### § 11 — (weggefallen)
 
@@ -162,9 +176,9 @@ b)
 
 (1) Die zuständigen Behörden
 
-1.
+1. erteilen der zuständigen Behörde eines anderen Mitgliedstaates auf begründetes Ersuchen die zur Einhaltung der Vorschriften des tierische Nebenprodukte-Beseitigungsrechts in diesem Mitgliedstaat erforderlichen Auskünfte und übermitteln die dafür notwendigen Schriftstücke,
 
-2.
+2. überprüfen die von der ersuchenden Behörde mitgeteilten Sachverhalte und teilen ihr das Ergebnis der Prüfung mit.
 
 (2) Die zuständigen Behörden erteilen der zuständigen Behörde eines anderen Mitgliedstaates unter Beifügung der erforderlichen Schriftstücke Auskünfte, die für die Einhaltung der Vorschriften des tierische Nebenprodukte-Beseitigungsrechts in diesem Mitgliedstaat erforderlich sind, insbesondere bei Verstößen oder Verdacht auf Verstöße gegen Vorschriften des tierische Nebenprodukte-Beseitigungsrechts.
 
@@ -178,71 +192,73 @@ b)
 
 (1) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit durch Rechtsverordnung mit Zustimmung des Bundesrates, soweit dies für die Umsetzung oder Durchführung der in § 1 genannten Rechtsakte oder dieses Gesetzes erforderlich ist oder die in § 1 genannten Rechtsakte dies ermöglichen und Belange der Seuchenbekämpfung nicht entgegenstehen,
 
-1.
+1. Vorschriften zu erlassen über
 
-a)
+a) die Einrichtung, den Betrieb, die Registrierung nach Artikel 23 der Verordnung (EG) Nr. 1069/2009 oder die Zulassung nach Artikel 24 der Verordnung (EG) Nr. 1069/2009 von Unternehmen, Anlagen oder Betrieben, die in ihnen anzuwendenden Verfahren sowie die Herstellung der Folgeprodukte und deren Inverkehrbringen,
 
-b)
+b) die Anzeige, Führung, Vorlage und Aufbewahrung von Nachweisen über Meldung, Herkunft, Art und Menge der angelieferten tierischen Nebenprodukte sowie über Art und Menge der hergestellten Folgeprodukte,
 
-c)
+c) die Verfütterung von tierischen Nebenprodukten und Folgeprodukten,
 
-d)
+d) die Abholung, Sammlung, Kennzeichnung, Beförderung, Lagerung, Behandlung, Verarbeitung, Verwendung und Beseitigung tierischer Nebenprodukte und Folgeprodukte,
 
-e)
+e) die näheren Anforderungen an das Vergraben tierischer Nebenprodukte, insbesondere im Hinblick auf den Schutz des Naturhaushalts,
 
-f)
+f) die Mitteilung über angefallene und abgeholte tierische Nebenprodukte,
 
-2.
+2. vorzuschreiben, dass die hergestellten Folgeprodukte nur zu bestimmten Zwecken verwendet werden dürfen,
 
-3.
+3. eine Genehmigungspflicht für die in nach Artikel 24 der Verordnung (EG) Nr. 1069/2009 zugelassenen Anlagen oder Betrieben anzuwendenden Verfahren und den Nachweis der ausreichenden Wirksamkeit und Zuverlässigkeit solcher Verfahren vorzuschreiben,
 
-4.
+4. eine Genehmigungspflicht für die Verwendung der in § 3 Absatz 1 Satz 1 bezeichneten tierischen Nebenprodukte oder Folgeprodukte vorzuschreiben,
 
-5.
+5. das Inverkehrbringen, das innergemeinschaftliche Verbringen, die Einfuhr und die Ausfuhr tierischer Nebenprodukte oder Folgeprodukte zu verbieten oder zu beschränken, insbesondere von
 
-a)
+a) einer Anmeldung, einer Genehmigung, vom Gestellen bei der zuständigen Behörde oder von einer Untersuchung,
 
-b)
+b) Anforderungen, unter denen die tierischen Nebenprodukte oder Folgeprodukte hergestellt, gelagert, behandelt, abgegeben oder verbracht werden,
 
-c)
+c) der Einhaltung von Anforderungen an Transportmittel, mit denen die tierischen Nebenprodukte oder Folgeprodukte befördert werden,
 
-d)
+d) der Vorlage oder Begleitung bestimmter Bescheinigungen oder sonstiger Dokumente oder
 
-e)
+e) einer bestimmten Kennzeichnung
 
-6.
+abhängig zu machen,
 
-7.
+6. die Ausstellung der Bescheinigungen nach Nummer 5 Buchstabe d zu regeln,
 
-8.
+7. das Verfahren der Beseitigung, die Entnahme von Proben und deren Untersuchung zu regeln und die hierfür notwendigen Einrichtungen vorzuschreiben,
 
-9.
+8. für bestimmte tierische Nebenprodukte oder Folgeprodukte Ausnahmen von § 3 Abs. 1 Satz 1 und 2 vorzusehen,
+
+9. in den Fällen der Nummern 1 bis 8 das Verwaltungsverfahren einschließlich der Zuständigkeiten zu regeln.
 
 (2) Rechtsverordnungen nach Absatz 1 können ohne Zustimmung des Bundesrates erlassen werden
 
-1.
+1. bei Gefahr im Verzuge oder
 
-2.
+2. wenn ihr unverzügliches Inkrafttreten zur Umsetzung oder Durchführung der in § 1 genannten Rechtsakte erforderlich ist
 
 und ihre Geltungsdauer auf einen Zeitraum von höchstens sechs Monaten begrenzt wird. Ihre Geltungsdauer kann nur mit Zustimmung des Bundesrates verlängert werden.
 
 (3) Das Bundesministerium wird ermächtigt, soweit es zur Vorbeugung vor Tierseuchen erforderlich ist, durch Rechtsverordnung mit Zustimmung des Bundesrates Vorschriften zu erlassen über
 
-1.
+1. die Sachkunde nach § 10 Absatz 2 Satz 2 Nummer 1,
 
-2.
+2. die Einrichtung und Ausstattung der Räumlichkeiten nach § 10 Absatz 2 Satz 2 Nummer 2,
 
-3.
+3. das Führen und Aufbewahren von Aufzeichnungen über
 
-a)
+a) die Vornahme der in § 10 Absatz 1 Satz 2 genannten Handlungen und
 
-b)
+b) die in § 10 Absatz 2 Satz 2 Nummer 3 Buchstabe a genannten Ergebnisse.
 
 (4) Das Bundesministerium wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates
 
-1.
+1. Verweisungen auf Vorschriften der Verordnung (EG) Nr. 1069/2009 und der Verordnung (EU) Nr. 142/2011 in diesem Gesetz zu ändern, soweit es zur Anpassung an Änderungen dieser Vorschriften erforderlich ist,
 
-2.
+2. Vorschriften dieses Gesetzes zu streichen oder in ihrem Wortlaut einem verbleibenden Anwendungsbereich anzupassen, soweit sie durch den Erlass entsprechender Vorschriften in unmittelbar geltenden Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union unanwendbar geworden sind.
 
 ### § 13a — Strafvorschriften
 
@@ -252,37 +268,37 @@ Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer ent
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1.
+1. einer vollziehbaren Anordnung nach § 3 Absatz 4 Satz 1 oder § 12 Abs. 2 Satz 1 zuwiderhandelt,
 
-2.
+2. einer mit einer Genehmigung nach § 4 verbundenen vollziehbaren Auflage zuwiderhandelt,
 
-3.
+3. entgegen § 8 Abs. 3 Satz 1 ein dort genanntes tierisches Nebenprodukt oder Folgeprodukt nicht, nicht richtig oder nicht rechtzeitig herausgibt,
 
-4.
+4. entgegen § 9 Abs. 1 ein tierisches Nebenprodukt oder Folgeprodukt nicht, nicht richtig oder nicht rechtzeitig abliefert,
 
-5.
+5. entgegen § 10 Absatz 1 Satz 1 ein tierisches Nebenprodukt oder Folgeprodukt nicht, nicht richtig oder nicht für die vorgeschriebene Dauer aufbewahrt,
 
-6.
+6. entgegen § 10 Absatz 1 Satz 2 ein Tier häutet, öffnet oder zerlegt,
 
-7.
+7. entgegen § 10 Absatz 1 Satz 3 ein Behältnis oder eine Örtlichkeit nicht, nicht richtig oder nicht rechtzeitig reinigt oder nicht, nicht richtig oder nicht rechtzeitig desinfiziert,
 
-8.
+8. einer nach § 13 Abs. 1 Nr. 1 Buchstabe a, c oder d oder Nr. 2 bis 4 oder 5 Buchstabe a, b oder c oder Nr. 7 oder Absatz 3 Nummer 1 oder 2 erlassenen Rechtsverordnung oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit diese für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, oder
 
-9.
+9. einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union zuwiderhandelt, die inhaltlich einer Regelung entspricht, zu der die in Nummer 8 genannten Vorschriften ermächtigen, soweit eine Rechtsverordnung nach Absatz 4 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
 
 (2) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1.
+1. entgegen § 7 Abs. 1 oder 3 eine Meldung nicht, nicht richtig oder nicht rechtzeitig macht,
 
-2.
+2. entgegen § 8 Abs. 3 Satz 2 nicht oder nicht richtig unterstützt,
 
-3.
+3. entgegen § 12 Abs. 3 Satz 1 eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt,
 
-4.
+4. entgegen § 12 Abs. 7 eine Maßnahme nicht duldet, eine Person nicht unterstützt oder eine Unterlage nicht oder nicht rechtzeitig vorlegt,
 
-5.
+5. einer nach § 13 Abs. 1 Nr. 1 Buchstabe b oder e oder Nr. 5 Buchstabe d oder e oder Absatz 3 Nummer 3 erlassenen Rechtsverordnung oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit diese für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, oder
 
-6.
+6. einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union zuwiderhandelt, die inhaltlich einer Regelung entspricht, zu der die in Nummer 5 genannten Vorschriften ermächtigen, soweit eine Rechtsverordnung nach Absatz 4 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
 
 (3) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 mit einer Geldbuße bis zu hunderttausend Euro und in den Fällen des Absatzes 2 mit einer Geldbuße bis zu fünfzigtausend Euro geahndet werden.
 

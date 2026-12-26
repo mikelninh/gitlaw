@@ -86,6 +86,20 @@ Dieses Gesetz regelt den Aufbau eines Anschriften- und Gebäuderegisters zur Vor
 
 28. Fluktuationsrate je Anschrift,
 
+für Sondergebäude zusätzlich:
+
+29. Art der Einrichtung,
+
+30. Name und Anschriften der Träger, Eigentümer oder Verwalter der Unterkunft,
+
+31. Erhebungsverfahren bei Sondergebäuden,
+
+Auskunftspflichtige für die Gebäude- und Wohnungszählung:
+
+32. Familienname und Vornamen oder Bezeichnung und
+
+33. Anschrift der jeweiligen Eigentümer, Erbbauberechtigten, Verwalter oder sonstigen Verfügungsberechtigten der Gebäude und Wohnungen.
+
 (4) Das Anschriften- und Gebäuderegister muss für die Durchführung des Zensus spätestens ab dem 31. Dezember 2010 nutzbar sein.
 
 ### § 3 — Ortsverzeichnis
@@ -166,6 +180,8 @@ Dieses Gesetz regelt den Aufbau eines Anschriften- und Gebäuderegisters zur Vor
 
 15. Staat, aus dem der Zuzug erfolgt ist.
 
+Die Angaben nach Satz 1 Nr. 1 bis 11 sind bei den statistischen Landesämtern unverzüglich von den Angaben zu den Nummern 12 bis 15 zu trennen.
+
 (2) Die Meldebehörden übermitteln den statistischen Ämtern der Länder aus den Melderegistern elektronisch die Angaben nach Absatz 1 Satz 1 Nr. 1 bis 11 mit Stichtag 1. April 2010 innerhalb der folgenden vier Wochen.
 
 (3) Die statistischen Ämter der Länder übermitteln die Angaben nach den Absätzen 1 und 2 spätestens acht Wochen nach dem jeweiligen Stichtag der Datenübermittlungen der Meldebehörden elektronisch an das Statistische Bundesamt.
@@ -217,6 +233,8 @@ Die Bundesagentur für Arbeit übermittelt für die am 30. September 2007 sozial
 1. Familienname und Vorname oder Bezeichnung und
 
 2. Anschrift des Eigentümers, Erbbauberechtigten, Verwalters oder sonstigen Verfügungsberechtigten des Gebäudes oder der Wohnung.
+
+Die auskunftspflichtigen Stellen übermitteln auf Anforderung der statistischen Ämter der Länder diese Angaben so weit wie möglich elektronisch innerhalb einer Frist von vier Wochen nach dem in Satz 1 genannten Stichtag.
 
 (2) Auskunftspflichtige Stellen sind die für die Grundsteuer, die für die Führung der Grundbücher und die für die Führung der Liegenschaftskataster jeweils nach Landesrecht zuständigen Stellen sowie die Finanzbehörden und die Versorgungs- und Entsorgungsbetriebe. Das Steuergeheimnis nach § 30 der Abgabenordnung steht der Auskunft nicht entgegen.
 

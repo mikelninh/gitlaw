@@ -22,6 +22,8 @@
 
 3. Fähren, soweit sie Teil einer öffentlichen Straße sind,
 
+nach Maßgabe besonderer Vorschriften des Bundes und der Länder.
+
 (3) Die Vorschriften dieses Gesetzes gelten nicht für
 
 1. elektronische Mautsysteme, soweit die Mauterhebung keine Benutzung eines Fahrzeuggerätes durch ein mautpflichtiges Fahrzeug erfordert oder nicht durch automatische Kennzeichenerkennung automatisch festgestellt wird, dass sich ein Fahrzeug auf dem mautpflichtigen Streckennetz befindet,
@@ -58,7 +60,11 @@ Die Registrierung erfolgt auf Antrag, wenn der Anbieter nach Maßgabe des § 6, 
 
 2. über ein Qualitätsmanagementsystem verfügt, das nach den allgemein anerkannten Regeln der Technik zertifiziert ist,
 
-3. über a)die technische Ausrüstung undb)die EG-Konformitätserklärung oder das Zertifikat zur Bescheinigung der Konformität der Interoperabilitätskomponenten nach Anhang III der Durchführungsverordnung (EU) 2020/204 der Kommission vom 28. November 2019 über detaillierte Pflichten der Anbieter des europäischen elektronischen Mautdienstes, den Mindestinhalt der Vorgabe für das EETS-Gebiet, elektronische Schnittstellen und Anforderungen an Interoperabilitätskomponenten sowie zur Aufhebung der Entscheidung 2009/750/EG (ABl. L 43 vom 17.2.2020, S. 49) verfügt, die technische Ausrüstung und die EG-Konformitätserklärung oder das Zertifikat zur Bescheinigung der Konformität der Interoperabilitätskomponenten nach Anhang III der Durchführungsverordnung (EU) 2020/204 der Kommission vom 28. November 2019 über detaillierte Pflichten der Anbieter des europäischen elektronischen Mautdienstes, den Mindestinhalt der Vorgabe für das EETS-Gebiet, elektronische Schnittstellen und Anforderungen an Interoperabilitätskomponenten sowie zur Aufhebung der Entscheidung 2009/750/EG (ABl. L 43 vom 17.2.2020, S. 49) verfügt,
+3. über
+
+a) die technische Ausrüstung und
+
+b) die EG-Konformitätserklärung oder das Zertifikat zur Bescheinigung der Konformität der Interoperabilitätskomponenten nach Anhang III der Durchführungsverordnung (EU) 2020/204 der Kommission vom 28. November 2019 über detaillierte Pflichten der Anbieter des europäischen elektronischen Mautdienstes, den Mindestinhalt der Vorgabe für das EETS-Gebiet, elektronische Schnittstellen und Anforderungen an Interoperabilitätskomponenten sowie zur Aufhebung der Entscheidung 2009/750/EG (ABl. L 43 vom 17.2.2020, S. 49) verfügt,
 
 4. die Befähigung zum Erbringen mautdienstbezogener Leistungen besitzt,
 
@@ -79,6 +85,8 @@ Die Registrierung erfolgt auf Antrag, wenn der Anbieter nach Maßgabe des § 6, 
 1. bei Nichtregistrierung des Antragstellers als Anbieter zwei Jahre nach bestandskräftiger oder rechtskräftiger Ablehnung des Antrags auf Registrierung,
 
 2. bei Registrierung des Antragstellers als Anbieter zwei Jahre nach bestandskräftiger oder rechtskräftiger Beendigung der Registrierung
+
+unverzüglich zu löschen.
 
 ### § 7 — Regelmäßige Überprüfung der Registrierungsvoraussetzungen
 
@@ -102,7 +110,35 @@ Für die Registrierung nach den §§ 5 und 6 Absatz 1 sowie die regelmäßige Ü
 
 1. die von den Anbietern zu zahlenden Entgelte nach Absatz 3 und die Bankgarantie oder ein gleichwertiges Finanzinstrument nach Absatz 4,
 
-2. das Verfahren zur Abwicklung der Mitwirkung bei der Mauterhebung durch die Anbieter hinsichtlich a)der Voraussetzungen für die Zulassung als Anbieter,b)der Mitwirkung der Anbieter bei der Berechnung der Maut und der Maut-Basisdaten nach § 17,c)der elektronischen Schnittstellen nach Anhang I der Durchführungsverordnung (EU) 2020/204, einschließlich des Anlegens von Sperrlisten und Nutzerlisten, den Zugriff auf und die Übermittlung von Sperrlisten und Nutzerlisten oder Daten daraus,d)des Formats für die Übermittlung der Positionsdaten, der für die Höhe der Maut maßgeblichen Merkmale der Fahrzeugklassifizierung und der Daten des Mautbuchungsnachweises,e)der Termine und der Häufigkeit der Übermittlung dieser Daten,f)der Richtigkeit der Positionsdaten, der für die Höhe der Maut maßgeblichen Merkmale der Fahrzeugklassifizierung und der Daten des Mautbuchungsnachweises,g)der Betriebsbereitschaft,h)der Fakturierungsgrundsätze,i)der Zahlungsgrundsätze,j)der Geschäftsbedingungen, einschließlich der Methode der Berechnung der Vergütung, die von der für die Erhebung der Maut zuständigen Behörde des Bundes oder eines Landes an die Anbieter zu zahlen ist, und einschließlich der Anforderungen an die Dienstleistungsqualität,k)der Unterstützung der Kontrolle der Einhaltung der Mautpflicht durch die Teilsysteme der Anbieter,l)der Überwachung der Anbieter,m)des Umgangs mit Änderungen undn)der Vermittlungsstelle nach § 28. der Voraussetzungen für die Zulassung als Anbieter, der Mitwirkung der Anbieter bei der Berechnung der Maut und der Maut-Basisdaten nach § 17, der elektronischen Schnittstellen nach Anhang I der Durchführungsverordnung (EU) 2020/204, einschließlich des Anlegens von Sperrlisten und Nutzerlisten, den Zugriff auf und die Übermittlung von Sperrlisten und Nutzerlisten oder Daten daraus, des Formats für die Übermittlung der Positionsdaten, der für die Höhe der Maut maßgeblichen Merkmale der Fahrzeugklassifizierung und der Daten des Mautbuchungsnachweises, der Termine und der Häufigkeit der Übermittlung dieser Daten, der Richtigkeit der Positionsdaten, der für die Höhe der Maut maßgeblichen Merkmale der Fahrzeugklassifizierung und der Daten des Mautbuchungsnachweises, der Betriebsbereitschaft, der Fakturierungsgrundsätze, der Zahlungsgrundsätze, der Geschäftsbedingungen, einschließlich der Methode der Berechnung der Vergütung, die von der für die Erhebung der Maut zuständigen Behörde des Bundes oder eines Landes an die Anbieter zu zahlen ist, und einschließlich der Anforderungen an die Dienstleistungsqualität, der Unterstützung der Kontrolle der Einhaltung der Mautpflicht durch die Teilsysteme der Anbieter, der Überwachung der Anbieter, des Umgangs mit Änderungen und der Vermittlungsstelle nach § 28.
+2. das Verfahren zur Abwicklung der Mitwirkung bei der Mauterhebung durch die Anbieter hinsichtlich
+
+a) der Voraussetzungen für die Zulassung als Anbieter,
+
+b) der Mitwirkung der Anbieter bei der Berechnung der Maut und der Maut-Basisdaten nach § 17,
+
+c) der elektronischen Schnittstellen nach Anhang I der Durchführungsverordnung (EU) 2020/204, einschließlich des Anlegens von Sperrlisten und Nutzerlisten, den Zugriff auf und die Übermittlung von Sperrlisten und Nutzerlisten oder Daten daraus,
+
+d) des Formats für die Übermittlung der Positionsdaten, der für die Höhe der Maut maßgeblichen Merkmale der Fahrzeugklassifizierung und der Daten des Mautbuchungsnachweises,
+
+e) der Termine und der Häufigkeit der Übermittlung dieser Daten,
+
+f) der Richtigkeit der Positionsdaten, der für die Höhe der Maut maßgeblichen Merkmale der Fahrzeugklassifizierung und der Daten des Mautbuchungsnachweises,
+
+g) der Betriebsbereitschaft,
+
+h) der Fakturierungsgrundsätze,
+
+i) der Zahlungsgrundsätze,
+
+j) der Geschäftsbedingungen, einschließlich der Methode der Berechnung der Vergütung, die von der für die Erhebung der Maut zuständigen Behörde des Bundes oder eines Landes an die Anbieter zu zahlen ist, und einschließlich der Anforderungen an die Dienstleistungsqualität,
+
+k) der Unterstützung der Kontrolle der Einhaltung der Mautpflicht durch die Teilsysteme der Anbieter,
+
+l) der Überwachung der Anbieter,
+
+m) des Umgangs mit Änderungen und
+
+n) der Vermittlungsstelle nach § 28.
 
 (2) Die jeweils für die Erhebung einer Maut in Bund und Ländern zuständigen Behörden haben die Angaben nach Absatz 1 so rechtzeitig an das Bundesamt für Logistik und Mobilität zur Aufnahme in das Mautdienstregister nach § 21 Absatz 1 zu übermitteln, dass die Zulassung von Anbietern oder die Wiederholung von Teilen des Zulassungsverfahrens spätestens einen Monat vor Beginn der Mauterhebung auf Grundlage der Angaben nach Absatz 1 abgeschlossen werden kann. Änderungen sind dem Bundesamt für Logistik und Mobilität unverzüglich schriftlich mitzuteilen.
 
@@ -139,6 +175,8 @@ Für die Registrierung nach den §§ 5 und 6 Absatz 1 sowie die regelmäßige Ü
 1. öffentlich-rechtlichen Vertrag zwischen der für die Erhebung der Maut zuständigen Behörde und dem Anbieter oder
 
 2. Verwaltungsakt der für die Erhebung der Maut zuständigen Behörde
+
+erfolgen.
 
 (2) Die beschränkte Zulassung steht in ihrer Wirkung der Zulassung nach § 10 Absatz 1 gleich. Sie kann in den Fällen des Absatzes 1 Satz 2 Nummer 1 mit Regelungen und in den Fällen des Absatz 1 Satz 2 Nummer 2 mit Bedingungen und Auflagen versehen werden, die den Umfang der Zulassung zum Zweck der Überprüfung nach Absatz 1 begrenzen. Insbesondere kann von der zuständigen Behörde die Anzahl der im Rahmen des Pilotbetriebs zugelassenen Nutzer des Anbieters für das jeweilige mautpflichtige Streckennetz beschränkt werden. Im Übrigen bleibt § 36 des Verwaltungsverfahrensgesetzes unberührt.
 
@@ -238,6 +276,12 @@ Für die Registrierung nach den §§ 5 und 6 Absatz 1 sowie die regelmäßige Ü
 
 2. bei einer nachgewiesenen Nichtübermittlung eines Mautbuchungsnachweises auf der Grundlage einer Nutzung des mautpflichtigen Streckennetzes.
 
+Berechnet die zuständige Behörde des Bundes oder Landes die für die Fahrzeuge der Nutzer eines Anbieters geschuldete Maut, können Bund und Länder von einem zugelassenen Anbieter die Zahlung der geschuldeten Maut für alle von ihm verwalteten Nutzerkonten verlangen
+
+1. auf der Grundlage einer nachgewiesenen Übermittlung der Positionsdaten und der für die Höhe der Maut maßgeblichen Merkmale der Fahrzeugklassifizierung zu einer Nutzung des mautpflichtigen Streckennetzes und
+
+2. bei einer nachgewiesenen Nichtübermittlung der Positionsdaten und der für die Höhe der Maut maßgeblichen Merkmale der Fahrzeugklassifizierung auf der Grundlage einer Nutzung des mautpflichtigen Streckennetzes.
+
 (2) Bei mikrowellengestützten Mautsystemen im Sinne des § 2 Nummer 3 müssen die jeweils für die Erhebung einer Maut in Bund und Ländern zuständigen Behörden den zugelassenen Anbietern die Buchungsnachweise für die Maut übermitteln, die für die jeweiligen Nutzer der Anbieter angefallen sind.
 
 ### § 20 — Buchführung
@@ -248,11 +292,21 @@ Betreiber und Anbieter müssen zur Vermeidung von Quersubventionen ihre Buchfüh
 
 (1) Das Bundesamt für Logistik und Mobilität führt und aktualisiert das nationale elektronische Mautdienstregister (Mautdienstregister). Das Mautdienstregister enthält folgende Angaben:
 
-1. mautpflichtige Streckennetze mit Angaben zu a)der jeweils für die Erhebung der Maut zuständigen Behörde,b)den verwendeten Mauttechnologien,c)den Gebietsvorgaben für das mautpflichtige Streckennetz nach § 9,d)den Anbietern, die zum Erbringen mautdienstbezogener Leistungen nach § 10 Absatz 1 zugelassen oder nach § 11 Absatz 1 beschränkt zugelassen sind, wobei anzugeben ist, um welche Art der Zulassung es sich handelt, der jeweils für die Erhebung der Maut zuständigen Behörde, den verwendeten Mauttechnologien, den Gebietsvorgaben für das mautpflichtige Streckennetz nach § 9, den Anbietern, die zum Erbringen mautdienstbezogener Leistungen nach § 10 Absatz 1 zugelassen oder nach § 11 Absatz 1 beschränkt zugelassen sind, wobei anzugeben ist, um welche Art der Zulassung es sich handelt,
+1. mautpflichtige Streckennetze mit Angaben zu
+
+a) der jeweils für die Erhebung der Maut zuständigen Behörde,
+
+b) den verwendeten Mauttechnologien,
+
+c) den Gebietsvorgaben für das mautpflichtige Streckennetz nach § 9,
+
+d) den Anbietern, die zum Erbringen mautdienstbezogener Leistungen nach § 10 Absatz 1 zugelassen oder nach § 11 Absatz 1 beschränkt zugelassen sind, wobei anzugeben ist, um welche Art der Zulassung es sich handelt,
 
 2. Anbieter, die beim Bundesamt für Logistik und Mobilität registriert sind sowie die Schlussfolgerungen des regelmäßigen Audits nach § 7 Absatz 2 Satz 3 und
 
 3. Name und Adresse der zentralen Anlaufstelle nach § 37, einschließlich deren zentraler E‑Mail-Adresse und deren zentraler Telefonnummer.
+
+Das Bundesamt für Logistik und Mobilität ist befugt, zu dem in Satz 1 genannten Zweck in den Fällen von Satz 2 Nummer 1 Buchstabe d und Satz 2 Nummer 2 den Namen des gesetzlichen Vertreters des Anbieters zu erheben, zu speichern und zu verwenden. Das in Satz 3 genannte Datum ist unverzüglich zu löschen, wenn es im Einzelfall für die Führung des in Satz 1 genannten Registers nicht mehr erforderlich ist.
 
 (2) Das Bundesamt für Logistik und Mobilität aktualisiert das Mautdienstregister bei Bedarf, insbesondere auf der Basis der Überprüfungen nach § 7 Absatz 2 Satz 1 und § 12 Absatz 2 Satz 3.
 
@@ -322,6 +376,8 @@ Betreiber und Anbieter müssen zur Vermeidung von Quersubventionen ihre Buchfüh
 
 7. eine im System des Anbieters eindeutige Identifikationsnummer für Datensätze vom Datentyp „Sperr- oder Entsperrinformation“.
 
+Diese Daten dürfen über den in Satz 1 genannten Zweck hinaus ausschließlich dann zu Zwecken dieses Gesetzes sowie den der Mauterhebung zu Grunde liegenden Gesetzen des Bundes und der Länder gespeichert, verwendet und übermittelt werden, wenn dies für die Erreichung eines dieser Zwecke im Einzelfall jeweils erforderlich ist. Eine Übermittlung, Verwendung oder Beschlagnahme dieser Daten nach anderen Rechtsvorschriften ist unzulässig.
+
 (2) Ist den für die Erhebung einer Maut in Bund und Ländern zuständigen Behörden von einem zugelassenen Anbieter eine Liste gesperrter Fahrzeuggeräte im Sinne des Absatzes 1 zugegangen, haftet der Anbieter nicht für durch die Verwendung solcher gesperrten und in der Liste enthaltenen Fahrzeuggeräte noch angefallene Maut.
 
 (3) Die jeweils zuständigen Behörden von Bund und Ländern sowie die zugelassenen Anbieter sind verpflichtet, die Anzahl der Einträge in der Liste gesperrter Fahrzeuggeräte, das Format der Liste und die Häufigkeit ihrer Aktualisierung zu vereinbaren.
@@ -380,9 +436,23 @@ Betreiber und Anbieter müssen zur Vermeidung von Quersubventionen ihre Buchfüh
 
 (1) Das Bundesministerium für Verkehr wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates
 
-1. im Hinblick auf die Registrierung von Anbietern a)die näheren Anforderungen an die Registrierungsvoraussetzungen, an das Registrierungsverfahren und an die regelmäßige Überprüfung der Registrierungsvoraussetzungen nach den §§ 4 bis 7,b)die Gebühren für die Überprüfung des Vorliegens der Registrierungsvoraussetzungen nach den §§ 5, 6 Absatz 1 und § 7 Absatz 2 Satz 1festzulegen, die näheren Anforderungen an die Registrierungsvoraussetzungen, an das Registrierungsverfahren und an die regelmäßige Überprüfung der Registrierungsvoraussetzungen nach den §§ 4 bis 7, die Gebühren für die Überprüfung des Vorliegens der Registrierungsvoraussetzungen nach den §§ 5, 6 Absatz 1 und § 7 Absatz 2 Satz 1
+1. im Hinblick auf die Registrierung von Anbietern
 
-2. im Hinblick auf das Mautdienstregister a)die erforderlichen Einzelheiten zu den Angaben im Mautdienstregister nach § 21 Absatz 1,b)die Verfahrensregelungen, Überprüfungsfristen und Aktualisierungsintervalle zu § 21 Absatz 2 sowiec)die Mitteilungspflichten des Bundesamtes für Logistik und Mobilität gegenüber den registerführenden Stellen der anderen Mitgliedstaaten der Europäischen Union und der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum sowie der Kommission nach § 21 Absatz 4zu regeln. die erforderlichen Einzelheiten zu den Angaben im Mautdienstregister nach § 21 Absatz 1, die Verfahrensregelungen, Überprüfungsfristen und Aktualisierungsintervalle zu § 21 Absatz 2 sowie die Mitteilungspflichten des Bundesamtes für Logistik und Mobilität gegenüber den registerführenden Stellen der anderen Mitgliedstaaten der Europäischen Union und der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum sowie der Kommission nach § 21 Absatz 4
+a) die näheren Anforderungen an die Registrierungsvoraussetzungen, an das Registrierungsverfahren und an die regelmäßige Überprüfung der Registrierungsvoraussetzungen nach den §§ 4 bis 7,
+
+b) die Gebühren für die Überprüfung des Vorliegens der Registrierungsvoraussetzungen nach den §§ 5, 6 Absatz 1 und § 7 Absatz 2 Satz 1
+
+festzulegen,
+
+2. im Hinblick auf das Mautdienstregister
+
+a) die erforderlichen Einzelheiten zu den Angaben im Mautdienstregister nach § 21 Absatz 1,
+
+b) die Verfahrensregelungen, Überprüfungsfristen und Aktualisierungsintervalle zu § 21 Absatz 2 sowie
+
+c) die Mitteilungspflichten des Bundesamtes für Logistik und Mobilität gegenüber den registerführenden Stellen der anderen Mitgliedstaaten der Europäischen Union und der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum sowie der Kommission nach § 21 Absatz 4
+
+zu regeln.
 
 (2) Das Bundesministerium für Verkehr wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates eine Verfahrensordnung für die Vermittlungsstelle nach § 28 zu erlassen.
 
@@ -431,6 +501,8 @@ Die nationalen Kontaktstellen der Mitgliedstaaten der Europäischen Union und de
 1. sobald feststeht, dass die Maut entrichtet worden ist und ein Mauterstattungsverlangen nicht zulässig ist oder ein Mauterstattungsverlangen nicht fristgerecht gestellt worden ist, oder
 
 2. sobald ein eingeleitetes Mauterstattungsverfahren abgeschlossen ist.
+
+Wird festgestellt, dass die Maut nicht entrichtet worden ist, hat die zuständige Behörde des Bundes oder Landes die Daten nach Satz 2 jeweils unverzüglich nach der Entrichtung der Maut zu löschen. Die Daten sind spätestens zwei Jahre nach der erstmaligen Speicherung der Daten nach Satz 2 durch die zuständige Behörde des Bundes oder Landes zu löschen.
 
 (7) Das Bundesministerium für Verkehr hat der Europäischen Kommission zur Erfüllung der Berichtspflicht nach Artikel 26 der Richtlinie (EU) 2019/520 bis zum 19. April 2026 und danach bis zum 19. April eines jeden dritten Jahres einen umfassenden Bericht zu übermitteln. Der umfassende Bericht hat die Zahl der automatisierten Suchanfragen zu enthalten, die das Bundesamt für Logistik und Mobilität im Falle der Nichtentrichtung der Maut im Anschluss an diese Nichtentrichtung an die nationale Kontaktstelle des Zulassungsmitgliedstaates gerichtet hat, zusammen mit der Anzahl der ergebnislosen Anfragen. Der umfassende Bericht hat ferner eine Beschreibung der Folgemaßnahmen zu enthalten, die wegen der Nichtentrichtung der Maut eingeleitet wurden sowie die Anzahl der auf Grund der Nichtentrichtung der Maut versendeten Informationsschreiben nach § 36.
 

@@ -8,6 +8,63 @@
 
 ### Inhaltsübersicht
 
+| Teil 1 |  |
+| --- | --- |
+| Allgemeine Bestimmungen |  |
+| § 1 | Anwendungsbereich |
+| Teil 2 |  |
+| Nachweisführung über die Entsorgung von Abfällen |  |
+| § 2 | Kreis der Nachweispflichtigen und Form der Nachweisführung |
+|  | Abschnitt 1 |
+|  | Nachweis über die Zulässigkeit der vorgesehenen Entsorgung |
+| § 3 | Entsorgungsnachweis |
+| § 4 | Eingangsbestätigung |
+| § 5 | Bestätigung des Entsorgungsnachweises |
+| § 6 | Handhabung nach Entscheidung |
+| § 7 | Freistellung und Privilegierung |
+| § 8 | Anordnung, Widerruf |
+| § 9 | Sammelentsorgungsnachweis |
+|  | Abschnitt 2 |
+|  | Nachweisführung über die durchgeführte Entsorgung |
+| § 10 | Begleitschein |
+| § 11 | Ausfüllen und Handhabung der Begleitscheine |
+| § 12 | Übernahmeschein bei Sammelentsorgung |
+| § 13 | Handhabung des Begleitscheins bei Sammelentsorgung |
+|  | Abschnitt 3 |
+|  | Sonderfälle |
+| § 14 | Entsorgung durch Dritte, Verbände und Selbstverwaltungskörperschaften |
+| § 15 | Verwertung außerhalb einer Entsorgungsanlage |
+| § 16 | Kleinmengen |
+| § 16a | Vorlage von Belegen auf Verlangen eines früheren Besitzers |
+| § 16b | Mitführungspflicht |
+|  | Abschnitt 4 |
+|  | Elektronische Nachweisführung |
+| § 17 | Grundsatz |
+| § 18 | Kommunikation |
+| § 19 | Signatur, Übermittlung |
+| § 20 | Koordinierung |
+| § 21 | Ausnahmen |
+| § 22 | Störung des Kommunikationssystems |
+| Teil 3 |  |
+| Registerführung über die Entsorgung von Abfällen |  |
+| § 23 | Kreis der Registerpflichtigen |
+| § 24 | Führung der Register |
+| § 25 | Dauer der Registrierung, elektronische Registerführung |
+| § 25a | Registerführung durch Händler und Makler |
+| Teil 4 |  |
+| Gemeinsame Bestimmungen |  |
+| § 26 | Befreiung, Anordnung von Nachweis- und Registerpflichten |
+| § 27 | Nachweisführung in besonderen Fällen |
+| § 28 | Vergabe von Kennnummern |
+| § 29 | Ordnungswidrigkeiten |
+| Teil 5 |  |
+| Schlussbestimmungen |  |
+| § 30 | Übergangsbestimmungen für geltende Freistellungen |
+| § 31 | (weggefallen) |
+| Anlage 1 | Formblätter zu Teil 2 Abschnitt 1 und 2 sowie § 24 Abs. 4 |
+| Anlage 2 | Abfälle nach § 9 Abs. 1 Satz 2 und § 9 Abs. 3 |
+| Anlage 3 | Vorgaben für strukturierte Nachrichten/Schnittstellen nach § 18 Abs. 1 |
+
 ## Teil 1: Allgemeine Bestimmungen
 
 ### § 1 — Anwendungsbereich
@@ -38,12 +95,13 @@
 
 2. § 51 Absatz 1 Satz 1 Nummer 1 des Kreislaufwirtschaftsgesetzes über die Entsorgung nicht gefährlicher Abfälle auf Anordnung der zuständigen Behörde
 
+besteht.
+
 (2) Von der Nachweispflicht nach Absatz 1 Nr. 1 ausgenommen sind Abfallerzeuger, wenn bei ihnen nicht mehr als insgesamt zwei Tonnen gefährlicher Abfälle (Kleinmengen) jährlich anfallen. Die Pflichten zur Führung der Übernahmescheine nach § 12 sowie nach § 16 bleiben unberührt.
 
 (3) Die in den Abschnitten 1 bis 3 bestimmten Verfahren und Inhalte zur Führung der Nachweise gelten für die elektronische Nachweisführung und unter Verwendung von Formblättern, soweit nichts anderes bestimmt ist.
 
-## Abschnitt 1: Nachweis über die Zulässigkeit 
-der vorgesehenen Entsorgung
+## Abschnitt 1: Nachweis über die Zulässigkeit der vorgesehenen Entsorgung
 
 ### § 3 — Entsorgungsnachweis
 
@@ -52,6 +110,8 @@ der vorgesehenen Entsorgung
 1. für die Entsorgung von Altölen mit mehr als einem Abfallschlüssel geführt werden, wenn die Altöle derselben Sammelkategorie oder den Sammelkategorien 2 bis 4 nach der Anlage 1 der Altölverordnung angehören, sofern eine Getrennthaltung nach der Altölverordnung nicht vorgeschrieben ist,
 
 2. für die Entsorgung von Althölzern mit mehr als einem Abfallschlüssel geführt werden, wenn die Althölzer derselben Altholzkategorie A I bis A IV des Anhangs III zu § 5 Abs. 1 der Altholzverordnung angehören, sofern eine Getrennthaltung nach der Altholzverordnung nicht vorgeschrieben ist.
+
+In diesem Fall ist der Nachweis über die Zulässigkeit der Entsorgung für den die Altölsammelkategorie oder die Altholzkategorie prägenden Abfallschlüssel zu führen; die übrigen Abfallschlüssel, die ebenfalls vom Entsorgungsnachweis erfasst sein sollen, sind in der Deklarationsanalyse aufzuführen.
 
 (2) Der Abfallerzeuger hat vor Zuleitung der Nachweiserklärungen an die für die Entsorgungsanlage zuständige Behörde das Deckblatt Entsorgungsnachweise sowie den Teil verantwortliche Erklärung einschließlich der Deklarationsanalyse des Entsorgungsnachweises auszufüllen und dem Abfallentsorger zuzuleiten. Eine Deklarationsanalyse ist nicht erforderlich, soweit die Art, Beschaffenheit, die den Abfall bestimmenden Parameter und Konzentrationswerte bekannt sind oder das Verfahren, bei dem der Abfall anfällt und im Falle der Vorbehandlung des Abfalls, die Art der Vorbehandlung des Abfalls angegeben wird und sich aus diesen Angaben die Art, Beschaffenheit und Zusammensetzung in einem für die weitere Durchführung des Nachweisverfahrens ausreichenden Umfang ergeben. Die Angaben nach Satz 2 sind im Feld (Weitere Angaben) des Formblattes Deklarationsanalyse einzutragen.
 
@@ -72,6 +132,8 @@ Die für den Abfallentsorger zuständige Behörde hat dem Abfallerzeuger und dem
 2. die Ordnungsgemäßheit und Schadlosigkeit der Verwertung oder die Gemeinwohlverträglichkeit der Beseitigung der Abfälle gewährleistet ist und
 
 3. im Falle einer Lagerung der Abfälle die weitere Entsorgung durch entsprechende Entsorgungsnachweise bereits festgelegt ist.
+
+Der Lauf der Frist nach Satz 1 wird durch eine Aufforderung zur Ergänzung der Nachweiserklärungen oder zur Vorlage weiterer Unterlagen nach § 4 Satz 3 unterbrochen, soweit die Ergänzung oder die weiteren Unterlagen zur Bearbeitung der Nachweiserklärungen unerlässlich sind. Mit Eingang der ergänzten Nachweiserklärungen oder der weiteren Unterlagen bei der Behörde wird eine neue Frist nach Satz 1 in Gang gesetzt.
 
 (2) Die die Entsorgungsanlage betreffenden behördlichen Entscheidungen, insbesondere Zulassungen, Genehmigungen, Planfeststellungen oder bergrechtliche Betriebspläne, welche die Einhaltung der in Absatz 1 genannten Voraussetzungen gewährleisten, sind bei der Entscheidung über die Bestätigung zu beachten. Hierbei sind die Angaben aus einer der Behörde vorliegenden Umwelterklärung gemäß Artikel 3 Abs. 2 Buchstabe c und e und Abs. 3 Buchstabe b in Verbindung mit Anhang III Abschnitt 3.2 der Verordnung (EG) Nr. 761/2001 zu berücksichtigen.
 
@@ -103,6 +165,8 @@ Die für den Abfallentsorger zuständige Behörde hat dem Abfallerzeuger und dem
 
 3. die betriebene Abfallentsorgungsanlage zu einem nach der Verordnung (EG) Nr. 761/2001 vom 19. März 2001 über die freiwillige Beteiligung von Organisationen an einem Gemeinschaftssystem für das Umweltmanagement und die Umweltbetriebsprüfung (EMAS) (ABl. EG Nr. L 114 S. 1) und nach dem Umweltauditgesetz in das EMAS-Register eingetragenen Standort oder Teilstandort eines Unternehmens gehört; eine Eintragung ist der zuständigen Behörde mitzuteilen.
 
+§ 5 Abs. 1 Satz 1 Nr. 3 findet entsprechende Anwendung.
+
 (2) Die Freistellung nach Absatz 1 Nr. 1 gilt nur, wenn der für die Entsorgungsanlage zuständigen Behörde ein gültiges Überwachungszertifikat vorliegt, in dem die zertifizierten Tätigkeiten des Betriebes bezogen auf seine Standorte und Anlagen einschließlich der jeweiligen Abfallarten und dazugehörigen Abfallschlüssel bezeichnet sind. Die Freistellung nach Absatz 1 Nr. 3 gilt nur, wenn in der für gültig erklärten Umwelterklärung im Sinne von Artikel 3 Abs. 2 Buchstabe c und e und Abs. 3 Buchstabe b in Verbindung mit Anhang III Abschnitt 3.2 der Verordnung (EG) Nr. 761/2001 Angaben zur Abfallentsorgungsanlage und zu den Abfallschlüsseln der in der Anlage entsorgten Abfälle enthalten sind und diese Angaben mit den entsprechenden Angaben aus den Nachweiserklärungen übereinstimmen.
 
 (3) Die zuständige Behörde hat auf Antrag unter Verwendung der hierfür vorgesehenen Formblätter der Anlage 1 den Abfallentsorger nach Absatz 1 Nr. 2 von der Bestätigungspflicht freizustellen, wenn
@@ -110,6 +174,8 @@ Die für den Abfallentsorger zuständige Behörde hat dem Abfallerzeuger und dem
 1. die Einhaltung der in § 5 Abs. 1 Satz 1 genannten Voraussetzungen hinsichtlich der im Antrag aufgelisteten Abfälle gewährleistet ist und
 
 2. keine Anhaltspunkte vorliegen oder Tatsachen bekannt sind, dass der Abfallentsorger gegen die ihm bei der Entsorgung oder im Rahmen der Überwachung obliegenden Pflichten verstößt oder verstoßen hat.
+
+§ 5 Abs. 2, 3 und 4 Satz 2 gilt entsprechend.
 
 (4) Soweit die Bestätigungspflicht nach Absatz 1 entfällt, übersendet der Abfallentsorger die nach § 3 Abs. 2 und 3 zu erbringenden Nachweiserklärungen vor Beginn der vorgesehenen Entsorgung an die für die Entsorgungsanlage zuständige Behörde. Der Abfallerzeuger übersendet vor Beginn der Entsorgung eine Ablichtung der vollständigen Nachweiserklärungen an die für ihn zuständige Behörde. Die Nachweiserklärungen gelten längstens fünf Jahre ab dem Datum der Annahmeerklärung des Abfallentsorgers. Die für die Entsorgungsanlage zuständige Behörde kann in entsprechender Anwendung des § 5 Abs. 4 eine kürzere Geltungsdauer der Nachweiserklärungen sowie Auflagen für die Durchführung der Tätigkeiten bestimmen. § 6 Abs. 3 und 4 gilt entsprechend.
 
@@ -123,11 +189,15 @@ Die für den Abfallentsorger zuständige Behörde hat dem Abfallerzeuger und dem
 
 2. sonstige Gründe des Wohls der Allgemeinheit die Anordnung der Einholung einer Bestätigung erfordern.
 
+Sind der zuständigen Behörde Tatsachen im Sinne des Satzes 1 Nr. 1 bekannt, obliegt es dem Abfallerzeuger oder dem Abfallentsorger, diese zu widerlegen.
+
 (2) Rechtfertigen im Falle des Absatzes 1 Nr. 1 Tatsachen die Annahme eines Pflichtenverstoßes des Abfallentsorgers, so kann die zuständige Behörde
 
 1. gegenüber einem nach § 7 Abs. 1 Nr. 1 oder 3 freigestellten Abfallentsorger auch anordnen, dass dieser abweichend von § 7 Abs. 1 Abfälle nur nach vorhergehender Bestätigung nach § 5 annehmen darf und
 
 2. gegenüber einem nach § 7 Abs. 1 Nr. 2 auf Antrag freigestellten Abfallentsorger die Freistellung widerrufen,
+
+wenn der freigestellte Abfallentsorger nicht innerhalb einer von der zuständigen Behörde angemessen gesetzten Frist die Tatsachen widerlegt.
 
 ### § 9 — Sammelentsorgungsnachweis
 
@@ -141,11 +211,15 @@ Die für den Abfallentsorger zuständige Behörde hat dem Abfallerzeuger und dem
 
 4. die bei dem einzelnen Abfallerzeuger am jeweiligen Standort anfallende Abfallmenge 20 Tonnen je Abfallschlüssel und Kalenderjahr nicht übersteigt.
 
+Satz 1 Nr. 4 gilt nicht für die Einsammlung der in Anlage 2 Buchstabe a genannten Abfälle.
+
 (2) Abweichend von Absatz 1 Satz 1 Nr. 1 und 4 ist die Führung eines Sammelentsorgungsnachweises
 
 1. für eingesammelte Altöle auch dann zulässig, wenn die Altöle derselben Sammelkategorie oder den Sammelkategorien 2 bis 4 nach der Anlage 1 der Altölverordnung angehören, soweit eine Getrennthaltung nach der Altölverordnung nicht vorgeschrieben ist und die bei dem einzelnen Altölerzeuger eingesammelte Altölmenge 20 Tonnen je Sammelkategorie und Kalenderjahr nicht übersteigt und
 
 2. für eingesammelte Althölzer auch dann zulässig, wenn die Althölzer derselben Altholzkategorie A I bis A IV des Anhangs III zu § 5 Abs. 1 der Altholzverordnung angehören, soweit eine Getrennthaltung nach der Altholzverordnung nicht vorgeschrieben ist und die bei dem einzelnen Altholzerzeuger eingesammelte Altholzmenge 20 Tonnen je Altholzkategorie und Kalenderjahr nicht übersteigt.
+
+Im Falle der Einsammlung von Altölen oder Althölzern kann der Nachweis über die Zulässigkeit der Entsorgung durch den die Altölsammelkategorie oder die Altholzkategorie prägenden Abfallschlüssel geführt werden.
 
 (3) Auf die Führung des Sammelentsorgungsnachweises finden § 3 Abs. 1 bis 3 und die §§ 4 bis 6 entsprechende Anwendung mit der Maßgabe, dass die den Abfallerzeuger nach diesen Bestimmungen treffenden Pflichten entsprechend durch den Einsammler zu erfüllen sind. Bei Einsammlung der in Anlage 2 Buchstabe a und b genannten Abfälle finden auch die §§ 7 und 8 Anwendung; die Absätze 1, 2 und 3 Satz 1 sowie die Absätze 4 bis 6 gelten entsprechend.
 
@@ -155,8 +229,7 @@ Die für den Abfallentsorger zuständige Behörde hat dem Abfallerzeuger und dem
 
 (6) Der Sammelentsorgungsnachweis nach Absatz 1 ist nicht übertragbar.
 
-## Abschnitt 2: Nachweisführung über die durchgeführte 
-Entsorgung
+## Abschnitt 2: Nachweisführung über die durchgeführte Entsorgung
 
 ### § 10 — Begleitschein
 
@@ -174,6 +247,8 @@ Entsorgung
 
 4. die Ausfertigung 6 (grün) als Beleg für das Register des Abfallentsorgers
 
+bestimmt.
+
 ### § 11 — Ausfüllen und Handhabung der Begleitscheine
 
 (1) Die Begleitscheine sind nach Maßgabe der für die jeweilige Person bestimmten Aufdrucke auf den Ausfertigungen auszufüllen und zu unterschreiben, und zwar
@@ -185,6 +260,8 @@ Entsorgung
 3. vom Betreiber eines Geländes zur kurzfristigen Lagerung oder zum Umschlag: spätestens bei Übernahme und
 
 4. vom Abfallentsorger: unverzüglich nach Annahme der Abfälle zur ordnungsgemäßen Entsorgung.
+
+Liegt ein Entsorgungsnachweis für die Entsorgung von Altölen oder Althölzern mit mehr als einem Abfallschlüssel vor, hat der Abfallerzeuger im Abfallschlüsselfeld des Begleitscheins den prägenden Abfallschlüssel einzutragen und im Mehrzweckfeld "Frei für Vermerke" die Abfallschlüssel der tatsächlich auf der Grundlage dieses Begleitscheins entsorgten Abfälle. Zu den in den Sätzen 1 und 2 bezeichneten Zwecken sind die Begleitscheine als Begleitscheinsatz im Durchschreibeverfahren zu verwenden. Der Begleitscheinsatz beginnt mit der Ausfertigung 2 (rosa). Es folgen in numerischer Reihenfolge die Ausfertigungen 3 (blau) bis 6 (grün). Als letzte Ausfertigung wird die Ausfertigung 1 (weiß) angefügt. Der Abfallerzeuger, der Einsammler oder der Beförderer füllt entsprechend den Anforderungen nach Satz 1 die für ihn bestimmten Aufdrucke der Ausfertigung 1 (weiß) aus, in dem er die entsprechenden Aufdrucke der Ausfertigung 2 (rosa) ausfüllt und die Angaben bis zur Ausfertigung 1 (weiß) durchschreibt.
 
 (2) Bei Übernahme der Abfälle übergibt der Abfallbeförderer dem Abfallerzeuger die Ausfertigung 1 (weiß) der Begleitscheine als Beleg für das Register, nachdem er die ordnungsgemäße Beförderung versichert und die erforderlichen Ergänzungen vorgenommen hat. Die Ausfertigungen 2 bis 6 hat der Abfallbeförderer während des Beförderungsvorganges mitzuführen und dem Abfallentsorger bei Übergabe der Abfälle auszuhändigen sowie auf Verlangen den zur Überwachung und Kontrolle Befugten vorzulegen. Satz 2 gilt entsprechend für weitere an der Beförderung Beteiligte. Bei einer kurzfristigen Lagerung oder einem Umschlag sind die Ausfertigungen 2 bis 6 vom Abfallbeförderer dem Betreiber des Lager- oder Umschlagplatzes und von diesem dem übernehmenden Beförderer jeweils bei Übergabe der Abfälle auszuhändigen.
 
@@ -205,6 +282,8 @@ Entsorgung
 1. die Ausfertigung 1 als Beleg für das Register des Abfallerzeugers,
 
 2. die Ausfertigung 2 als Beleg für das Register des Einsammlers
+
+bestimmt.
 
 (3) Der Abfallerzeuger sowie der Einsammler haben die Übernahmescheine nach Maßgabe der für ihn bestimmten Aufdrucke auf den Ausfertigungen spätestens bei Übernahme der Abfälle durch den Einsammler auszufüllen. Liegt ein Sammelentsorgungsnachweis für die Entsorgung von Altölen oder Althölzern mit mehr als einem Abfallschlüssel vor, haben der Einsammler und der Abfallerzeuger im Abfallschlüsselfeld des Übernahmescheins den prägenden Abfallschlüssel einzutragen und im Mehrzweckfeld "Frei für Vermerke" die Abfallschlüssel der tatsächlich auf der Grundlage dieses Übernahmescheins übernommenen Abfälle.
 
@@ -258,6 +337,8 @@ Bei der Beförderung nicht nachweispflichtiger gefährlicher Abfälle hat der Ab
 
 6. Angaben zur Entsorgungsanlage oder zum Gelände zur kurzfristigen Lagerung oder zum Umschlag, zu der oder zu dem die Abfälle befördert werden, insbesondere Anschrift und Inhaber sowie dessen Entsorgernummer, sofern vorhanden.
 
+§ 11 Absatz 5 ist entsprechend anzuwenden.
+
 ## Abschnitt 4: Elektronische Nachweisführung
 
 ### § 17 — Grundsatz
@@ -279,6 +360,8 @@ Bei der Beförderung nicht nachweispflichtiger gefährlicher Abfälle hat der Ab
 1. gemäß § 3 Abs. 2 und 3 vor Einholung einer Bestätigung nach § 5 oder Übersendung von Nachweiserklärungen und Ablichtungen nach § 7 Abs. 4 die den Nachweiserklärungen entsprechenden elektronischen Dokumente sowie
 
 2. die den Begleitscheinen entsprechenden elektronischen Dokumente spätestens zu den für das Ausfüllen und Unterschreiben der Begleitscheine gemäß § 11 Absatz 1 Satz 1 vorgesehenen Zeitpunkten
+
+qualifiziert elektronisch zu signieren.
 
 (2) Abweichend von § 11 Absatz 1 Satz 1 Nummer 2 und 3 kann der Begleitschein durch den Beförderer oder Einsammler, den weiteren Beförderer oder den Betreiber eines Geländes zur kurzfristigen Lagerung oder zum Umschlag auch nach der Übernahme, aber vor Übergabe der Abfälle mit der erforderlichen Signatur versehen werden, wenn dies mit demjenigen, von dem die Abfälle übernommen werden, schriftlich vereinbart ist. Die Vereinbarung ist der zuständigen Behörde auf Verlangen vorzulegen. Die Sätze 1 und 2 gelten entsprechend für die elektronische Führung des Übernahmescheins.
 
@@ -346,6 +429,8 @@ Zur Führung von Registern nach den Bestimmungen dieses Teils verpflichtet sind 
 
 2. § 51 Absatz 1 Satz 1 Nummer 1 des Kreislaufwirtschaftsgesetzes auf Anordnung der zuständigen Behörde
 
+besteht.
+
 ### § 24 — Führung der Register
 
 (1) Die Register bestehen aus einer den Anforderungen des § 49 Absatz 1 und 2 des Kreislaufwirtschaftsgesetzes sowie dieser Verordnung entsprechend sachlich und zeitlich geordneten Darstellung der registerpflichtigen Entsorgungsvorgänge, wobei die entsprechenden Belege oder Angaben vollständig und in der jeweils aktuellen Version im Register enthalten sein müssen.
@@ -358,6 +443,8 @@ Zur Führung von Registern nach den Bestimmungen dieses Teils verpflichtet sind 
 
 3. die Abfallbeförderer die für sie bestimmten Ausfertigungen der Begleitscheine spätestens zehn Kalendertage nach Erhalt und nach Abfallarten getrennt und in zeitlicher Reihenfolge ordnen
 
+und abheften und in die Register einstellen. Ist der Abfallerzeuger zugleich Abfallbeförderer, so hat er die Ausfertigungen 4 und 5 (gelb und altgold) des Begleitscheins, ist er zugleich Abfallentsorger, so hat er nur die Ausfertigung 6 (grün) entsprechend Satz 1 abzuheften und in sein Register einzustellen. Entsorgt der Abfallbeförderer die Abfälle selbst, so hat er die Ausfertigung 6 (grün) entsprechend Satz 1 abzuheften und in sein Register einzustellen.
+
 (3) Die Erzeuger von Kleinmengen gefährlicher Abfälle, die Abfallerzeuger, die gefährliche Abfälle einem Einsammler übergeben sowie die Abfallentsorger, welche Kleinmengen gefährlicher Abfälle annehmen, führen die Register, indem sie die für sie bestimmten Ausfertigungen der Übernahmescheine spätestens zehn Kalendertage nach Erhalt nach Abfallarten getrennt und in zeitlicher Reihenfolge geordnet abheften und in die Register einstellen. Satz 1 gilt entsprechend, soweit die zuständige Behörde die Pflicht zur Führung von Übernahmescheinen nach § 51 Absatz 1 Satz 1 Nummer 1 des Kreislaufwirtschaftsgesetzes angeordnet hat.
 
 (4) Abfallentsorger, die zur Führung von Nachweisen nicht verpflichtet sind, registrieren die Anlieferungen von Abfällen, indem sie für jede Abfallart und jede Entsorgungsanlage ein eigenes Verzeichnis erstellen, in welchem sie
@@ -366,11 +453,15 @@ Zur Führung von Registern nach den Bestimmungen dieses Teils verpflichtet sind 
 
 2. unterhalb dieser Angaben fortlaufend für jede angenommene Abfallcharge spätestens zehn Kalendertage nach ihrer Annahme ihre Menge, das Datum ihrer Annahme und den Namen und die Anschrift der Person, von der die Abfälle angenommen wurden, angeben und diese Angaben unterschreiben.
 
+Die Angaben in Satz 1 Nr. 2 und die Unterschrift können in Praxisbelegen, insbesondere Liefer- oder Wiegescheinen, enthalten sein, wenn diese den Abfall erkennen lassen und den in Satz 1 Nr. 1 genannten Angaben sachlich und zeitlich geordnet zugeordnet werden. Die Abfallentsorger können für die Erfassung der in Satz 1 Nr. 1 genannten Angaben auch das Formblatt Annahmeerklärung AE und für die Erfassung der in Satz 1 Nr. 2 genannten Angaben das Formblatt Begleitschein nach Anlage 1 verwenden. Soweit Abfallentsorger die Register nach § 25 Abs. 2 Satz 2 elektronisch führen, müssen sie die Register unter Zugrundelegung dieser Formblätter in entsprechender Anwendung der §§ 17 bis 20 führen. Mit Zustimmung der zuständigen Behörde können zur Registrierung nicht nachweispflichtiger Abfälle Praxisbelege abweichend von den Sätzen 1 und 2 geordnet werden.
+
 (5) Abfallentsorger, die Abfälle behandeln und lagern und zur Führung von Nachweisen nicht verpflichtet sind, registrieren zusätzlich jede Abgabe von behandelten und gelagerten Abfällen nach Maßgabe von Absatz 6 (§ 49 Absatz 2 Satz 1 des Kreislaufwirtschaftsgesetzes). Die Registrierungspflichten nach Satz 1 gelten nicht für Abfallentsorger, welche
 
 1. die behandelten oder gelagerten Abfälle in eigenen, in einem engen räumlichen Zusammenhang mit der Behandlung oder Lagerung stehenden Entsorgungsanlagen verwerten oder beseitigen oder
 
 2. infolge des Einsatzes von Abfällen in Produktionsprozessen lediglich nicht gefährliche Abfälle in mengenmäßig unbedeutendem Umfang erzeugen.
+
+Satz 2 gilt nicht für Abfallentsorger, welche in ihren Anlagen Abfälle im Hauptzweck verwerten oder beseitigen.
 
 (6) Abfallerzeuger, die zur Führung von Nachweisen nicht verpflichtet sind, registrieren jede Abgabe von Abfällen, indem sie für jede Abfallart und jede Anfallstelle des Abfalls ein eigenes Verzeichnis erstellen, in welchem sie
 
@@ -378,17 +469,23 @@ Zur Führung von Registern nach den Bestimmungen dieses Teils verpflichtet sind 
 
 2. unterhalb dieser Angaben fortlaufend für jede abgegebene Abfallcharge spätestens zehn Kalendertage nach ihrer Abgabe ihre Menge, das Datum ihrer Abgabe und die die Abfallcharge übernehmende Person angeben und diese Angaben unterschreiben.
 
+Absatz 4 Satz 2 und 5 gilt entsprechend. Die Abfallerzeuger können für die Erfassung der in Satz 1 Nr. 1 genannten Angaben auch das Formblatt Deckblatt Entsorgungsnachweise DEN in Verbindung mit dem Formblatt Verantwortliche Erklärung VE, Aufdruck 1, und für die Erfassung der in Satz 1 Nr. 2 genannten Angaben das Formblatt Begleitschein nach Anlage 1 verwenden. Soweit Abfallerzeuger die Register nach § 25 Abs. 2 Satz 2 elektronisch führen, müssen sie die Register unter Zugrundelegung dieser Formblätter in entsprechender Anwendung der §§ 17 bis 20 führen, wobei im elektronischen Begleitschein die die Abfallcharge übernehmende Person im Feld "Frei für Vermerke" anzugeben ist.
+
 (7) Abfallbeförderer, die zur Führung von Nachweisen nicht verpflichtet sind, registrieren jede Beförderung von Abfällen, indem sie für jede Abfallart ein eigenes Verzeichnis erstellen, in welchem sie
 
 1. als Überschrift den Abfallschlüssel dieser Abfallart laut Abfallverzeichnis-Verordnung, den Firmennamen und die Anschrift und (soweit vorhanden) die Beförderernummer angeben und
 
 2. unterhalb dieser Angaben fortlaufend spätestens zehn Kalendertage nach Abschluss der Beförderung für jede übergebene Abfallcharge ihre Menge und das Datum ihrer Übergabe angeben und diese Angaben unterschreiben.
 
+Absatz 4 Satz 2 und 5 gilt entsprechend. Die Abfallbeförderer können für die Erfassung der in Satz 1 Nr. 1 genannten Angaben auch das Formblatt Deckblatt Entsorgungsnachweise DEN in Verbindung mit dem Formblatt Verantwortliche Erklärung VE, Aufdruck 2, und für die Erfassung der in Satz 1 Nr. 2 genannten Angaben das Formblatt Begleitschein nach Anlage 1 verwenden. Soweit Abfallbeförderer die Register nach § 25 Abs. 2 Satz 2 elektronisch führen, müssen sie die Register unter Zugrundelegung dieser Formblätter in entsprechender Anwendung der §§ 17 bis 20 führen.
+
 (8) Abfallentsorger, die Abfälle behandeln, registrieren, unabhängig davon, ob sie zur Nachweisführung verpflichtet sind oder nicht, zusätzlich die Menge an Erzeugnissen, Materialien und Stoffen, die aus der Vorbereitung zur Wiederverwendung, aus dem Recycling oder aus einem sonstigen Verwertungsverfahren hervorgehen, indem sie für jedes Erzeugnis, Material und jede Stoffart ein eigenes Verzeichnis erstellen, in welchem sie
 
 1. als Überschrift die Erzeugnis-, Material- oder Stoffart angeben,
 
 2. unterhalb dieser Angaben fortlaufend für jede aus der Behandlung hervorgegangene Erzeugnis-, Material- oder Stoffcharge spätestens zehn Kalendertage nach Abschluss der Behandlung das Datum, an dem das Ende der Abfalleigenschaft erreicht wurde, angeben und diese Angaben unterschreiben.
+
+Absatz 6 Satz 2 bis 4 gilt entsprechend.
 
 ### § 25 — Dauer der Registrierung, elektronische Registerführung
 
@@ -406,6 +503,14 @@ Zur Führung von Registern nach den Bestimmungen dieses Teils verpflichtet sind 
 
 2. unterhalb dieser Angaben fortlaufend für jede erworbene Abfallcharge spätestens zehn Kalendertage nach ihrem Erwerb ihre Menge, das Datum ihres Erwerbs und den Namen und die Anschrift der Person, von der die Abfälle erworben wurden, angeben und diese Angaben unterschreiben.
 
+Die Händler registrieren ferner die von ihnen veräußerten Abfälle, indem sie für jede Abfallart ein eigenes Verzeichnis erstellen, in welchem sie
+
+1. als Überschrift die in Satz 1 Nummer 1 aufgeführten Angaben angeben und
+
+2. unterhalb dieser Angaben fortlaufend für jede Abfallcharge spätestens zehn Kalendertage nach ihrer Veräußerung ihre Menge, das Datum ihrer Veräußerung und den Namen und die Anschrift der Person, an die die Abfälle veräußert wurden, angeben und diese Angaben unterschreiben.
+
+§ 24 Absatz 4 Satz 2 und 5 ist entsprechend anzuwenden.
+
 (2) Die Makler von Abfällen registrieren in zeitlicher Reihenfolge jeden vermittelten Vertragsabschluss über die Bewirtschaftung von Abfällen und geben dabei das Datum des Vertragsabschlusses an. Spätestens zehn Kalendertage nach Abschluss verzeichnen sie zu jedem registrierten Vertrag:
 
 1. die Vertragsparteien mit Namen und Anschrift,
@@ -413,6 +518,8 @@ Zur Führung von Registern nach den Bestimmungen dieses Teils verpflichtet sind 
 2. die Art, den Umfang und die voraussichtliche Dauer der vermittelten Bewirtschaftungstätigkeit sowie
 
 3. die Art und die Beschaffenheit der Abfälle unter Angabe des Abfallschlüssels, auf die sich die vermittelte Bewirtschaftungstätigkeit bezieht.
+
+Die Richtigkeit der in das Register eingestellten Angaben hat der Makler durch Unterschrift zu bestätigen.
 
 (3) Die nach den Absätzen 1 und 2 Verpflichteten haben die in das Register eingestellten Angaben drei Jahre, jeweils vom Datum der Einstellung in das Register an gerechnet, in dem Register zu belassen. Anschließend sind die Daten unverzüglich beziehungsweise im Falle der Speicherung in elektronischer Form automatisiert zu löschen.
 
@@ -445,6 +552,8 @@ Zur Führung von Registern nach den Bestimmungen dieses Teils verpflichtet sind 
 3. "FR" für Freistellung,
 
 4. "RE" für Register.
+
+In die dritte Stelle ist die Landeskennung aufzunehmen.
 
 (3) Bei elektronischer Führung von Nachweisen wird die Vergabe der Kennnummern nach Absatz 2 gemäß § 20 von den Ländern sichergestellt.
 
@@ -520,28 +629,260 @@ Eine Freistellung von der Bestätigungspflicht auf Antrag des Abfallentsorgers, 
 
 ### Anlage 1 — Formblätter zu Teil 2 Abschnitt 1 und 2 sowie § 24 Abs. 4
 
-Diese Anlage enthält Formblätter *), die in den von der Verordnung geregelten Fällen der Führung von Nachweisen, der Erstattung von Anzeigen, der Einrichtung und Führung von Registern sowie der Freistellung zu verwenden sind.
+Diese Anlage enthält Formblätter *), die in den von der Verordnung geregelten Fällen der Führung von Nachweisen, der Erstattung von Anzeigen, der Einrichtung und Führung von Registern sowie der Freistellung zu verwenden sind. Die geforderten Angaben sind gemäß den Ausfüllanweisungen zu den einzelnen Feldern einzutragen. Alle Eintragungen in den in der Anlage aufgeführten Formblättern müssen leserlich in deutscher Sprache mit Druck, Schreibmaschine, Kugelschreiber oder einem sonstigen Schreibgerät mit dauerhafter Schrift vorgenommen werden. Der ursprüngliche Inhalt einer Eintragung darf nicht unleserlich gemacht werden, ohne dass gleichzeitig kenntlich gemacht wird, ob dies bei der ursprünglichen Eintragung oder erst später erfolgt ist. Die Formblätter sind wie folgt zu verwenden:
 
-1. Zur Führung des Entsorgungsnachweises (§ 3) sowie des Sammelentsorgungsnachweises (§ 9) die Formblätter-Deckblatt Entsorgungsnachweise (DEN),-Verantwortliche Erklärung (VE),-Deklarationsanalyse (DA),-Annahmeerklärung (AE),-Behördenbestätigung (BB), Deckblatt Entsorgungsnachweise (DEN), Verantwortliche Erklärung (VE), Deklarationsanalyse (DA), Annahmeerklärung (AE), Behördenbestätigung (BB),
+1. Zur Führung des Entsorgungsnachweises (§ 3) sowie des Sammelentsorgungsnachweises (§ 9) die Formblätter
 
-2. zur Führung des Entsorgungsnachweises ohne behördliche Bestätigung (§ 7, Anzeige) die Formblätter-Deckblatt Entsorgungsnachweise (DEN),-Verantwortliche Erklärung (VE),-Deklarationsanalyse (DA),-Annahmeerklärung (AE), Deckblatt Entsorgungsnachweise (DEN), Verantwortliche Erklärung (VE), Deklarationsanalyse (DA), Annahmeerklärung (AE),
+- Deckblatt Entsorgungsnachweise (DEN),
 
-3. zur Freistellung (§ 7) die Formblätter-Deckblatt Antrag (DAN),-Annahmeerklärung (AE),-Behördenbestätigung (BB), Deckblatt Antrag (DAN), Annahmeerklärung (AE), Behördenbestätigung (BB),
+- Verantwortliche Erklärung (VE),
 
-4. zur Führung des Nachweises über die durchgeführte Entsorgung (§§ 10, 12) die Formblätter-Begleitschein,-Übernahmeschein, Begleitschein, Übernahmeschein,
+- Deklarationsanalyse (DA),
 
-5. zur Führung der Register (§ 24 Abs. 4 bis 7) die Formblätter-Deckblatt Entsorgungsnachweise (DEN),-Verantwortliche Erklärung (VE),-Annahmeerklärung (AE),-Begleitschein. Deckblatt Entsorgungsnachweise (DEN), Verantwortliche Erklärung (VE), Annahmeerklärung (AE), Begleitschein.
+- Annahmeerklärung (AE),
+
+- Behördenbestätigung (BB),
+
+2. zur Führung des Entsorgungsnachweises ohne behördliche Bestätigung (§ 7, Anzeige) die Formblätter
+
+- Deckblatt Entsorgungsnachweise (DEN),
+
+- Verantwortliche Erklärung (VE),
+
+- Deklarationsanalyse (DA),
+
+- Annahmeerklärung (AE),
+
+3. zur Freistellung (§ 7) die Formblätter
+
+- Deckblatt Antrag (DAN),
+
+- Annahmeerklärung (AE),
+
+- Behördenbestätigung (BB),
+
+4. zur Führung des Nachweises über die durchgeführte Entsorgung (§§ 10, 12) die Formblätter
+
+- Begleitschein,
+
+- Übernahmeschein,
+
+5. zur Führung der Register (§ 24 Abs. 4 bis 7) die Formblätter
+
+- Deckblatt Entsorgungsnachweise (DEN),
+
+- Verantwortliche Erklärung (VE),
+
+- Annahmeerklärung (AE),
+
+- Begleitschein.
+
+-----
+
+*) Hinweise zur Gestaltung der Formblätter
+
+1. Die Formblätter sind verkleinert wiedergegeben und in dieser Größe weder maschinenlesbar noch mit Schreibmaschine oder EDV zu beschriften. Zur ordnungsgemäßen Verwendung sind die Formblätter DIN A4 im Verhältnis 84 : 100 zu vergrößern. Der Übernahmeschein hat die Abmessungen 210 mm x 210 mm.
+
+2. Sämtliche Feldbegrenzungen und Rasterflächen der Formblätter mit Ausnahme der Begleitscheine und Übernahmescheine sind vorzugsweise im Farbton HKS 6 N zu drucken. Die Rasterflächen dürfen 50 % vom Volltonwert nicht überschreiten. Sämtliche Schriften, Nummern und der EDV-Passer sind schwarz zu drucken.
+
+(Inhalt: nicht darstellbare Formblätter, Fundstelle: BGBl. I 2006, 2311 - 2326; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 ### Anlage 2 — Abfälle nach § 9 Abs. 1 Satz 2 und § 9 Abs. 3
 
-a) Verzeichnis der Abfälle nach § 9 Abs. 1 Satz 2 und Abs. 3 Satz 213 04 01Bilgenöle aus der Binnenschifffahrt 13 04 02Bilgenöle aus Molenablaufkanälen 13 04 03Bilgenöle aus der übrigen Schifffahrt 16 06 01Bleibatterien 16 07 08ölhaltige Abfälle (aus der Schifffahrt) 13 04 01Bilgenöle aus der Binnenschifffahrt 13 04 02Bilgenöle aus Molenablaufkanälen 13 04 03Bilgenöle aus der übrigen Schifffahrt 16 06 01Bleibatterien 16 07 08ölhaltige Abfälle (aus der Schifffahrt) 13 04 01Bilgenöle aus der Binnenschifffahrt 13 04 02Bilgenöle aus Molenablaufkanälen 13 04 03Bilgenöle aus der übrigen Schifffahrt 16 06 01Bleibatterien 16 07 08ölhaltige Abfälle (aus der Schifffahrt) 13 04 01Bilgenöle aus der Binnenschifffahrt 13 04 02Bilgenöle aus Molenablaufkanälen 13 04 03Bilgenöle aus der übrigen Schifffahrt 16 06 01Bleibatterien 16 07 08ölhaltige Abfälle (aus der Schifffahrt) Bilgenöle aus der Binnenschifffahrt Bilgenöle aus Molenablaufkanälen Bilgenöle aus der übrigen Schifffahrt Bleibatterien ölhaltige Abfälle (aus der Schifffahrt)
+Fundstelle des Originaltextes: BGBl. I 2006, 2327 - 2328
 
-b) Verzeichnis der Abfälle nach § 9 Abs. 3 Satz 209 01 01Entwickler und Aktivatoren auf Wasserbasis 09 01 02Offsetdruckplatten-Entwicklerlösungen auf Wasserbasis 09 01 04Fixierbäder 09 01 05Bleichlösungen und Bleich-Fixier-Bäder 09 01 11Einwegkameras mit Batterien, die unter 16 06 01, 16 06 02 oder 16 06 03 fallen 12 01 06halogenhaltige Bearbeitungsöle auf Mineralölbasis (außer Emulsionen und Lösungen) 12 01 07halogenfreie Bearbeitungsöle auf Mineralölbasis (außer Emulsionen und Lösungen) 12 01 08halogenhaltige Bearbeitungsemulsionen und -lösungen 12 01 09halogenfreie Bearbeitungsemulsionen und -lösungen 12 01 10synthetische Bearbeitungsöle 12 01 12gebrauchte Fette und Wachse 12 01 19biologisch leicht abbaubare Bearbeitungsöle 13 01 04chlorierte Emulsionen 13 01 05nichtchlorierte Emulsionen 13 01 09chlorierte Hydrauliköle auf Mineralölbasis 13 01 10nichtchlorierte Hydrauliköle auf Mineralölbasis 13 01 11synthetische Hydrauliköle 13 01 12biologisch leicht abbaubare Hydrauliköle 13 01 13andere Hydrauliköle 13 02 04chlorierte Maschinen-, Getriebe- und Schmieröle auf Mineralölbasis 13 02 05nichtchlorierte Maschinen-, Getriebe- und Schmieröle auf Mineralölbasis 13 02 06synthetische Maschinen-, Getriebe- und Schmieröle 13 02 07biologisch leicht abbaubare Maschinen-, Getriebe- und Schmieröle 13 02 08andere Maschinen-, Getriebe- und Schmieröle 13 03 06chlorierte Isolier- und Wärmeübertragungsöle auf Mineralölbasis mit Ausnahme derjenigen, die unter 13 03 01 fallen 13 03 07nichtchlorierte Isolier- und Wärmeübertragungsöle auf Mineralölbasis 13 03 08synthetische Isolier- und Wärmeübertragungsöle 13 03 09biologisch leicht abbaubare Isolier- und Wärmeübertragungsöle 13 03 10andere Isolier- und Wärmeübertragungsöle 13 05 01feste Abfälle aus Sandfanganlagen und Öl-/Wasserabscheidern 13 05 02Schlämme aus Öl-/Wasserabscheidern 13 05 03Schlämme aus Einlaufschächten 13 05 06Öle aus Öl-/Wasserabscheidern 13 05 07öliges Wasser aus Öl-/Wasserabscheidern 13 05 08Abfallgemische aus Sandfanganlagen und Öl-/Wasserabscheidern 13 07 01Heizöl und Diesel 13 07 02Benzin 16 01 07Ölfilter 16 01 11asbesthaltige Bremsbeläge 16 01 13Bremsflüssigkeiten 16 01 14Frostschutzmittel, die gefährliche Stoffe enthalten 16 06 02Ni-Cd-Batterien 16 06 03Quecksilber enthaltende Batterien 17 06 01Dämmmaterial, das Asbest enthält 17 06 05asbesthaltige Baustoffe 18 01 03Abfälle, an deren Sammlung und Entsorgung aus infektionspräventiver Sicht besondere Anforderungen gestellt werden 18 01 10Amalgamabfälle aus der Zahnmedizin 18 02 02Abfälle, an deren Sammlung und Entsorgung aus infektionspräventiver Sicht besondere Anforderungen gestellt werden 20 01 17Fotochemikalien 20 01 21Leuchtstoffröhren und andere quecksilberhaltige Abfälle 20 01 33Batterien und Akkumulatoren, die unter 16 06 01, 16 06 02 oder 16 06 03 fallen, sowie gemischte Batterien und Akkumulatoren, die solche Batterien enthalten 09 01 01Entwickler und Aktivatoren auf Wasserbasis 09 01 02Offsetdruckplatten-Entwicklerlösungen auf Wasserbasis 09 01 04Fixierbäder 09 01 05Bleichlösungen und Bleich-Fixier-Bäder 09 01 11Einwegkameras mit Batterien, die unter 16 06 01, 16 06 02 oder 16 06 03 fallen 12 01 06halogenhaltige Bearbeitungsöle auf Mineralölbasis (außer Emulsionen und Lösungen) 12 01 07halogenfreie Bearbeitungsöle auf Mineralölbasis (außer Emulsionen und Lösungen) 12 01 08halogenhaltige Bearbeitungsemulsionen und -lösungen 12 01 09halogenfreie Bearbeitungsemulsionen und -lösungen 12 01 10synthetische Bearbeitungsöle 12 01 12gebrauchte Fette und Wachse 12 01 19biologisch leicht abbaubare Bearbeitungsöle 13 01 04chlorierte Emulsionen 13 01 05nichtchlorierte Emulsionen 13 01 09chlorierte Hydrauliköle auf Mineralölbasis 13 01 10nichtchlorierte Hydrauliköle auf Mineralölbasis 13 01 11synthetische Hydrauliköle 13 01 12biologisch leicht abbaubare Hydrauliköle 13 01 13andere Hydrauliköle 13 02 04chlorierte Maschinen-, Getriebe- und Schmieröle auf Mineralölbasis 13 02 05nichtchlorierte Maschinen-, Getriebe- und Schmieröle auf Mineralölbasis 13 02 06synthetische Maschinen-, Getriebe- und Schmieröle 13 02 07biologisch leicht abbaubare Maschinen-, Getriebe- und Schmieröle 13 02 08andere Maschinen-, Getriebe- und Schmieröle 13 03 06chlorierte Isolier- und Wärmeübertragungsöle auf Mineralölbasis mit Ausnahme derjenigen, die unter 13 03 01 fallen 13 03 07nichtchlorierte Isolier- und Wärmeübertragungsöle auf Mineralölbasis 13 03 08synthetische Isolier- und Wärmeübertragungsöle 13 03 09biologisch leicht abbaubare Isolier- und Wärmeübertragungsöle 13 03 10andere Isolier- und Wärmeübertragungsöle 13 05 01feste Abfälle aus Sandfanganlagen und Öl-/Wasserabscheidern 13 05 02Schlämme aus Öl-/Wasserabscheidern 13 05 03Schlämme aus Einlaufschächten 13 05 06Öle aus Öl-/Wasserabscheidern 13 05 07öliges Wasser aus Öl-/Wasserabscheidern 13 05 08Abfallgemische aus Sandfanganlagen und Öl-/Wasserabscheidern 13 07 01Heizöl und Diesel 13 07 02Benzin 16 01 07Ölfilter 16 01 11asbesthaltige Bremsbeläge 16 01 13Bremsflüssigkeiten 16 01 14Frostschutzmittel, die gefährliche Stoffe enthalten 16 06 02Ni-Cd-Batterien 16 06 03Quecksilber enthaltende Batterien 17 06 01Dämmmaterial, das Asbest enthält 17 06 05asbesthaltige Baustoffe 18 01 03Abfälle, an deren Sammlung und Entsorgung aus infektionspräventiver Sicht besondere Anforderungen gestellt werden 18 01 10Amalgamabfälle aus der Zahnmedizin 18 02 02Abfälle, an deren Sammlung und Entsorgung aus infektionspräventiver Sicht besondere Anforderungen gestellt werden 20 01 17Fotochemikalien 20 01 21Leuchtstoffröhren und andere quecksilberhaltige Abfälle 20 01 33Batterien und Akkumulatoren, die unter 16 06 01, 16 06 02 oder 16 06 03 fallen, sowie gemischte Batterien und Akkumulatoren, die solche Batterien enthalten 09 01 01Entwickler und Aktivatoren auf Wasserbasis 09 01 02Offsetdruckplatten-Entwicklerlösungen auf Wasserbasis 09 01 04Fixierbäder 09 01 05Bleichlösungen und Bleich-Fixier-Bäder 09 01 11Einwegkameras mit Batterien, die unter 16 06 01, 16 06 02 oder 16 06 03 fallen 12 01 06halogenhaltige Bearbeitungsöle auf Mineralölbasis (außer Emulsionen und Lösungen) 12 01 07halogenfreie Bearbeitungsöle auf Mineralölbasis (außer Emulsionen und Lösungen) 12 01 08halogenhaltige Bearbeitungsemulsionen und -lösungen 12 01 09halogenfreie Bearbeitungsemulsionen und -lösungen 12 01 10synthetische Bearbeitungsöle 12 01 12gebrauchte Fette und Wachse 12 01 19biologisch leicht abbaubare Bearbeitungsöle 13 01 04chlorierte Emulsionen 13 01 05nichtchlorierte Emulsionen 13 01 09chlorierte Hydrauliköle auf Mineralölbasis 13 01 10nichtchlorierte Hydrauliköle auf Mineralölbasis 13 01 11synthetische Hydrauliköle 13 01 12biologisch leicht abbaubare Hydrauliköle 13 01 13andere Hydrauliköle 13 02 04chlorierte Maschinen-, Getriebe- und Schmieröle auf Mineralölbasis 13 02 05nichtchlorierte Maschinen-, Getriebe- und Schmieröle auf Mineralölbasis 13 02 06synthetische Maschinen-, Getriebe- und Schmieröle 13 02 07biologisch leicht abbaubare Maschinen-, Getriebe- und Schmieröle 13 02 08andere Maschinen-, Getriebe- und Schmieröle 13 03 06chlorierte Isolier- und Wärmeübertragungsöle auf Mineralölbasis mit Ausnahme derjenigen, die unter 13 03 01 fallen 13 03 07nichtchlorierte Isolier- und Wärmeübertragungsöle auf Mineralölbasis 13 03 08synthetische Isolier- und Wärmeübertragungsöle 13 03 09biologisch leicht abbaubare Isolier- und Wärmeübertragungsöle 13 03 10andere Isolier- und Wärmeübertragungsöle 13 05 01feste Abfälle aus Sandfanganlagen und Öl-/Wasserabscheidern 13 05 02Schlämme aus Öl-/Wasserabscheidern 13 05 03Schlämme aus Einlaufschächten 13 05 06Öle aus Öl-/Wasserabscheidern 13 05 07öliges Wasser aus Öl-/Wasserabscheidern 13 05 08Abfallgemische aus Sandfanganlagen und Öl-/Wasserabscheidern 13 07 01Heizöl und Diesel 13 07 02Benzin 16 01 07Ölfilter 16 01 11asbesthaltige Bremsbeläge 16 01 13Bremsflüssigkeiten 16 01 14Frostschutzmittel, die gefährliche Stoffe enthalten 16 06 02Ni-Cd-Batterien 16 06 03Quecksilber enthaltende Batterien 17 06 01Dämmmaterial, das Asbest enthält 17 06 05asbesthaltige Baustoffe 18 01 03Abfälle, an deren Sammlung und Entsorgung aus infektionspräventiver Sicht besondere Anforderungen gestellt werden 18 01 10Amalgamabfälle aus der Zahnmedizin 18 02 02Abfälle, an deren Sammlung und Entsorgung aus infektionspräventiver Sicht besondere Anforderungen gestellt werden 20 01 17Fotochemikalien 20 01 21Leuchtstoffröhren und andere quecksilberhaltige Abfälle 20 01 33Batterien und Akkumulatoren, die unter 16 06 01, 16 06 02 oder 16 06 03 fallen, sowie gemischte Batterien und Akkumulatoren, die solche Batterien enthalten 09 01 01Entwickler und Aktivatoren auf Wasserbasis 09 01 02Offsetdruckplatten-Entwicklerlösungen auf Wasserbasis 09 01 04Fixierbäder 09 01 05Bleichlösungen und Bleich-Fixier-Bäder 09 01 11Einwegkameras mit Batterien, die unter 16 06 01, 16 06 02 oder 16 06 03 fallen 12 01 06halogenhaltige Bearbeitungsöle auf Mineralölbasis (außer Emulsionen und Lösungen) 12 01 07halogenfreie Bearbeitungsöle auf Mineralölbasis (außer Emulsionen und Lösungen) 12 01 08halogenhaltige Bearbeitungsemulsionen und -lösungen 12 01 09halogenfreie Bearbeitungsemulsionen und -lösungen 12 01 10synthetische Bearbeitungsöle 12 01 12gebrauchte Fette und Wachse 12 01 19biologisch leicht abbaubare Bearbeitungsöle 13 01 04chlorierte Emulsionen 13 01 05nichtchlorierte Emulsionen 13 01 09chlorierte Hydrauliköle auf Mineralölbasis 13 01 10nichtchlorierte Hydrauliköle auf Mineralölbasis 13 01 11synthetische Hydrauliköle 13 01 12biologisch leicht abbaubare Hydrauliköle 13 01 13andere Hydrauliköle 13 02 04chlorierte Maschinen-, Getriebe- und Schmieröle auf Mineralölbasis 13 02 05nichtchlorierte Maschinen-, Getriebe- und Schmieröle auf Mineralölbasis 13 02 06synthetische Maschinen-, Getriebe- und Schmieröle 13 02 07biologisch leicht abbaubare Maschinen-, Getriebe- und Schmieröle 13 02 08andere Maschinen-, Getriebe- und Schmieröle 13 03 06chlorierte Isolier- und Wärmeübertragungsöle auf Mineralölbasis mit Ausnahme derjenigen, die unter 13 03 01 fallen 13 03 07nichtchlorierte Isolier- und Wärmeübertragungsöle auf Mineralölbasis 13 03 08synthetische Isolier- und Wärmeübertragungsöle 13 03 09biologisch leicht abbaubare Isolier- und Wärmeübertragungsöle 13 03 10andere Isolier- und Wärmeübertragungsöle 13 05 01feste Abfälle aus Sandfanganlagen und Öl-/Wasserabscheidern 13 05 02Schlämme aus Öl-/Wasserabscheidern 13 05 03Schlämme aus Einlaufschächten 13 05 06Öle aus Öl-/Wasserabscheidern 13 05 07öliges Wasser aus Öl-/Wasserabscheidern 13 05 08Abfallgemische aus Sandfanganlagen und Öl-/Wasserabscheidern 13 07 01Heizöl und Diesel 13 07 02Benzin 16 01 07Ölfilter 16 01 11asbesthaltige Bremsbeläge 16 01 13Bremsflüssigkeiten 16 01 14Frostschutzmittel, die gefährliche Stoffe enthalten 16 06 02Ni-Cd-Batterien 16 06 03Quecksilber enthaltende Batterien 17 06 01Dämmmaterial, das Asbest enthält 17 06 05asbesthaltige Baustoffe 18 01 03Abfälle, an deren Sammlung und Entsorgung aus infektionspräventiver Sicht besondere Anforderungen gestellt werden 18 01 10Amalgamabfälle aus der Zahnmedizin 18 02 02Abfälle, an deren Sammlung und Entsorgung aus infektionspräventiver Sicht besondere Anforderungen gestellt werden 20 01 17Fotochemikalien 20 01 21Leuchtstoffröhren und andere quecksilberhaltige Abfälle 20 01 33Batterien und Akkumulatoren, die unter 16 06 01, 16 06 02 oder 16 06 03 fallen, sowie gemischte Batterien und Akkumulatoren, die solche Batterien enthalten Entwickler und Aktivatoren auf Wasserbasis Offsetdruckplatten-Entwicklerlösungen auf Wasserbasis Fixierbäder Bleichlösungen und Bleich-Fixier-Bäder Einwegkameras mit Batterien, die unter 16 06 01, 16 06 02 oder 16 06 03 fallen halogenhaltige Bearbeitungsöle auf Mineralölbasis (außer Emulsionen und Lösungen) halogenfreie Bearbeitungsöle auf Mineralölbasis (außer Emulsionen und Lösungen) halogenhaltige Bearbeitungsemulsionen und -lösungen halogenfreie Bearbeitungsemulsionen und -lösungen synthetische Bearbeitungsöle gebrauchte Fette und Wachse biologisch leicht abbaubare Bearbeitungsöle chlorierte Emulsionen nichtchlorierte Emulsionen chlorierte Hydrauliköle auf Mineralölbasis nichtchlorierte Hydrauliköle auf Mineralölbasis synthetische Hydrauliköle biologisch leicht abbaubare Hydrauliköle andere Hydrauliköle chlorierte Maschinen-, Getriebe- und Schmieröle auf Mineralölbasis nichtchlorierte Maschinen-, Getriebe- und Schmieröle auf Mineralölbasis synthetische Maschinen-, Getriebe- und Schmieröle biologisch leicht abbaubare Maschinen-, Getriebe- und Schmieröle andere Maschinen-, Getriebe- und Schmieröle chlorierte Isolier- und Wärmeübertragungsöle auf Mineralölbasis mit Ausnahme derjenigen, die unter 13 03 01 fallen nichtchlorierte Isolier- und Wärmeübertragungsöle auf Mineralölbasis synthetische Isolier- und Wärmeübertragungsöle biologisch leicht abbaubare Isolier- und Wärmeübertragungsöle andere Isolier- und Wärmeübertragungsöle feste Abfälle aus Sandfanganlagen und Öl-/Wasserabscheidern Schlämme aus Öl-/Wasserabscheidern Schlämme aus Einlaufschächten Öle aus Öl-/Wasserabscheidern öliges Wasser aus Öl-/Wasserabscheidern Abfallgemische aus Sandfanganlagen und Öl-/Wasserabscheidern Heizöl und Diesel Benzin Ölfilter asbesthaltige Bremsbeläge Bremsflüssigkeiten Frostschutzmittel, die gefährliche Stoffe enthalten Ni-Cd-Batterien Quecksilber enthaltende Batterien Dämmmaterial, das Asbest enthält asbesthaltige Baustoffe Abfälle, an deren Sammlung und Entsorgung aus infektionspräventiver Sicht besondere Anforderungen gestellt werden Amalgamabfälle aus der Zahnmedizin Abfälle, an deren Sammlung und Entsorgung aus infektionspräventiver Sicht besondere Anforderungen gestellt werden Fotochemikalien Leuchtstoffröhren und andere quecksilberhaltige Abfälle Batterien und Akkumulatoren, die unter 16 06 01, 16 06 02 oder 16 06 03 fallen, sowie gemischte Batterien und Akkumulatoren, die solche Batterien enthalten
+a) Verzeichnis der Abfälle nach § 9 Abs. 1 Satz 2 und Abs. 3 Satz 2
+
+13 04 01 Bilgenöle aus der Binnenschifffahrt
+
+13 04 02 Bilgenöle aus Molenablaufkanälen
+
+13 04 03 Bilgenöle aus der übrigen Schifffahrt
+
+16 06 01 Bleibatterien
+
+16 07 08 ölhaltige Abfälle (aus der Schifffahrt)
+
+b) Verzeichnis der Abfälle nach § 9 Abs. 3 Satz 2
+
+09 01 01 Entwickler und Aktivatoren auf Wasserbasis
+
+09 01 02 Offsetdruckplatten-Entwicklerlösungen auf Wasserbasis
+
+09 01 04 Fixierbäder
+
+09 01 05 Bleichlösungen und Bleich-Fixier-Bäder
+
+09 01 11 Einwegkameras mit Batterien, die unter 16 06 01, 16 06 02 oder 16 06 03 fallen
+
+12 01 06 halogenhaltige Bearbeitungsöle auf Mineralölbasis (außer Emulsionen und Lösungen)
+
+12 01 07 halogenfreie Bearbeitungsöle auf Mineralölbasis (außer Emulsionen und Lösungen)
+
+12 01 08 halogenhaltige Bearbeitungsemulsionen und -lösungen
+
+12 01 09 halogenfreie Bearbeitungsemulsionen und -lösungen
+
+12 01 10 synthetische Bearbeitungsöle
+
+12 01 12 gebrauchte Fette und Wachse
+
+12 01 19 biologisch leicht abbaubare Bearbeitungsöle
+
+13 01 04 chlorierte Emulsionen
+
+13 01 05 nichtchlorierte Emulsionen
+
+13 01 09 chlorierte Hydrauliköle auf Mineralölbasis
+
+13 01 10 nichtchlorierte Hydrauliköle auf Mineralölbasis
+
+13 01 11 synthetische Hydrauliköle
+
+13 01 12 biologisch leicht abbaubare Hydrauliköle
+
+13 01 13 andere Hydrauliköle
+
+13 02 04 chlorierte Maschinen-, Getriebe- und Schmieröle auf Mineralölbasis
+
+13 02 05 nichtchlorierte Maschinen-, Getriebe- und Schmieröle auf Mineralölbasis
+
+13 02 06 synthetische Maschinen-, Getriebe- und Schmieröle
+
+13 02 07 biologisch leicht abbaubare Maschinen-, Getriebe- und Schmieröle
+
+13 02 08 andere Maschinen-, Getriebe- und Schmieröle
+
+13 03 06 chlorierte Isolier- und Wärmeübertragungsöle auf Mineralölbasis mit Ausnahme derjenigen, die unter 13 03 01 fallen
+
+13 03 07 nichtchlorierte Isolier- und Wärmeübertragungsöle auf Mineralölbasis
+
+13 03 08 synthetische Isolier- und Wärmeübertragungsöle
+
+13 03 09 biologisch leicht abbaubare Isolier- und Wärmeübertragungsöle
+
+13 03 10 andere Isolier- und Wärmeübertragungsöle
+
+13 05 01 feste Abfälle aus Sandfanganlagen und Öl-/Wasserabscheidern
+
+13 05 02 Schlämme aus Öl-/Wasserabscheidern
+
+13 05 03 Schlämme aus Einlaufschächten
+
+13 05 06 Öle aus Öl-/Wasserabscheidern
+
+13 05 07 öliges Wasser aus Öl-/Wasserabscheidern
+
+13 05 08 Abfallgemische aus Sandfanganlagen und Öl-/Wasserabscheidern
+
+13 07 01 Heizöl und Diesel
+
+13 07 02 Benzin
+
+16 01 07 Ölfilter
+
+16 01 11 asbesthaltige Bremsbeläge
+
+16 01 13 Bremsflüssigkeiten
+
+16 01 14 Frostschutzmittel, die gefährliche Stoffe enthalten
+
+16 06 02 Ni-Cd-Batterien
+
+16 06 03 Quecksilber enthaltende Batterien
+
+17 06 01 Dämmmaterial, das Asbest enthält
+
+17 06 05 asbesthaltige Baustoffe
+
+18 01 03 Abfälle, an deren Sammlung und Entsorgung aus infektionspräventiver Sicht besondere Anforderungen gestellt werden
+
+18 01 10 Amalgamabfälle aus der Zahnmedizin
+
+18 02 02 Abfälle, an deren Sammlung und Entsorgung aus infektionspräventiver Sicht besondere Anforderungen gestellt werden
+
+20 01 17 Fotochemikalien
+
+20 01 21 Leuchtstoffröhren und andere quecksilberhaltige Abfälle
+
+20 01 33 Batterien und Akkumulatoren, die unter 16 06 01, 16 06 02 oder 16 06 03 fallen, sowie gemischte Batterien und Akkumulatoren, die solche Batterien enthalten
 
 ### Anlage 3 — Vorgaben für strukturierte Nachrichten/Schnittstellen nach § 18 Abs. 1
 
+(Fundstelle: BGBl. I 2006, 2329 - 2330)
+
 Diese Anlage enthält die Vorgaben für die strukturierten Nachrichten und Schnittstellen gemäß § 18 Abs. 1 Satz 1 (elektronische Formulare), die in den von der Verordnung geregelten Fällen der Führung von Nachweisen, der Erstattung von Anzeigen, der Einrichtung und Führung von Registern, der Freistellung und der Übermittlung weiterer im Rahmen der Nachweisführung erforderlicher Angaben und Mitteilungen zu verwenden sind.
 
-1. Allgemeine Vorgaben-Die elektronischen Formulare enthalten die nach der Verordnung, insbesondere in Verbindung mit der Anlage 1, erforderlichen Angaben zur Führung von Nachweisen, Erstattung von Anzeigen, Einrichtung und Führung von Registern und zur Freistellung sowie zur Übermittlung weiterer Angaben und Mitteilungen, die zur einfachen, zweckmäßigen und zügigen Durchführung der Nachweisverfahren erforderlich sind.-Die elektronischen Formulare werden nach dem Stand der Technik auf der Basis der Beschreibungssprache Extensible Markup Language (XML) definiert und mit den entsprechenden XML-Schemata hinterlegt.-Qualifizierte elektronische Signaturen werden in den nach § 19 Abs. 1 bestimmten Fällen in die elektronischen Formulare als XML-Signaturen gemäß dem IETF W3C-Standard XML-DSig und unter Berücksichtigung weiterer Standards, soweit diese von Bedeutung sind, einbezogen.-Die Verschlüsselung von Einzelfeldern eines elektronischen Formulars (Verschlüsselung auf Element-Ebene) ist nicht zulässig, unbeschadet der Definition von Verschlüsselungen durch W3C-Standard auf Element-Ebene für Dokumente, die auf XML basieren.-Zur Erleichterung der Einbindung in bestehende Hintergrundsysteme enthalten die elektronischen Formulare Längenbeschränkungen für die einzelnen Felder sowie Feldtypen und Pflichtfelder, welche über die hinterlegten XML-Schemata gesteuert werden.-Die qualifizierte elektronische Signatur umfasst in den von § 19 Abs. 1 geregelten Fällen die Angaben, für die bei Verwendung der Formulare nach der Anlage 1 die Schriftform bestimmt ist. Die elektronischen Formulare enthalten die nach der Verordnung, insbesondere in Verbindung mit der Anlage 1, erforderlichen Angaben zur Führung von Nachweisen, Erstattung von Anzeigen, Einrichtung und Führung von Registern und zur Freistellung sowie zur Übermittlung weiterer Angaben und Mitteilungen, die zur einfachen, zweckmäßigen und zügigen Durchführung der Nachweisverfahren erforderlich sind. Die elektronischen Formulare werden nach dem Stand der Technik auf der Basis der Beschreibungssprache Extensible Markup Language (XML) definiert und mit den entsprechenden XML-Schemata hinterlegt. Qualifizierte elektronische Signaturen werden in den nach § 19 Abs. 1 bestimmten Fällen in die elektronischen Formulare als XML-Signaturen gemäß dem IETF W3C-Standard XML-DSig und unter Berücksichtigung weiterer Standards, soweit diese von Bedeutung sind, einbezogen. Die Verschlüsselung von Einzelfeldern eines elektronischen Formulars (Verschlüsselung auf Element-Ebene) ist nicht zulässig, unbeschadet der Definition von Verschlüsselungen durch W3C-Standard auf Element-Ebene für Dokumente, die auf XML basieren. Zur Erleichterung der Einbindung in bestehende Hintergrundsysteme enthalten die elektronischen Formulare Längenbeschränkungen für die einzelnen Felder sowie Feldtypen und Pflichtfelder, welche über die hinterlegten XML-Schemata gesteuert werden. Die qualifizierte elektronische Signatur umfasst in den von § 19 Abs. 1 geregelten Fällen die Angaben, für die bei Verwendung der Formulare nach der Anlage 1 die Schriftform bestimmt ist.
+1. Allgemeine Vorgaben
 
-2. Besondere Vorgabena)Der Entsorgungsnachweis/Sammelentsorgungsnachweis (§§ 3, 9) umfasst als Aggregation die Angaben aus den Formularen-Deckblatt Entsorgungsnachweise (DEN),-Verantwortliche Erklärung (VE),-Deklarationsanalyse (DA),-Annahmeerklärung (AE) und-die Behördenbestätigung (BB).aa)In den Nachweiserklärungen (§ 3 Abs. 1) können nach Maßgabe der zuständigen Behörde offenbare Unrichtigkeiten geändert werden, wenn mittels qualifizierter elektronischer Signatur kenntlich gemacht wird, wer die Änderung vorgenommen hat und die ursprüngliche Erklärung erkennbar bleibt. Bei Änderungen nach Satz 1 ist das für die Änderung von Begleitscheinen vorgesehene Verfahren nach Buchstabe c entsprechend anzuwenden (Layer-Technologie). Für sonstige Änderungen von Entsorgungsnachweisen und von Nachweiserklärungen während ihrer Laufzeit können abweichende Regelungen getroffen werden.bb)In den Entsorgungsnachweis sind die Deklarationsanalyse und weitere erforderliche Anhänge als Datencontainer in die eigene Datenstruktur aufzunehmen. Abweichend von den allgemeinen Vorgaben nach Nummer 1 können die Deklarationsanalyse und weitere erforderliche Anhänge auch in anderen Formaten als XML übermittelt werden. Insoweit sind ausschließlich für die Behörde lesbare und bearbeitbare Formate zu verwenden, insbesondere Microsoft Word, Adobe PDF, TIFF, RTF und Open Office.b)Für die Führung des Entsorgungsnachweises/Sammelentsorgungsnachweises ohne behördliche Bestätigung (§ 7) gelten die Anforderungen nach Buchstabe a entsprechend.c)Die Anforderung, den Begleitschein als Satz im Durchschreibeverfahren zu verwenden (§ 11 Abs. 1 Satz 2) wird elektronisch wie folgt abgebildet:Die Sichtweisen (Durchschläge) werden über einzelne, in der jeweiligen Sicht gültige Repräsentationen der Formulardaten verwirklicht (Layer-Technologie).Es besteht eine ausgezeichnete Seite des zugrunde liegenden elektronischen Formulars (Basis-Layer), die sich aus der Ersterfassung der Formulardaten, auch mit angebrachter qualifizierter elektronischer Signatur, ergibt. Der Basis-Layer bildet die erste Sichtweise.Änderungen und Ergänzungen einzelner Angaben werden als eigenständige Sichtweise (Folgesicht) stets in einem gesonderten Layer erfasst (Änderungs-Layer) und beziehen sich ausschließlich auf den vorhergehenden Layer (Referenz-Layer).Änderungen überlagern jeweils die entsprechenden Angaben im Referenz-Layer. Ergänzungen erweitern den Referenz-Layer um weitere Angaben. Die Angaben des Änderungs-Layers stellen zusammen mit den Daten des zugrunde liegenden Referenz-Layers die gültige Repräsentation des elektronischen Formulars für diese Sichtweise dar.Qualifizierte elektronische Signaturen werden als Ergänzung in den jeweiligen, der Sichtweise zugeordneten Layer einbezogen.Die Kette der Referenz-Layer, beginnend beim Basis-Layer, bildet die zeitliche Abfolge der durchgeführten Änderungen oder Ergänzungen ab.-Die qualifizierte elektronische Signatur des jeweils Erklärungspflichtigen umfasst dessen Erklärung als auch die Kenntnisnahme der ursprünglichen Angaben.-Bei Bedarf können zusätzliche Änderungen (Änderungs-Layer) in den Begleitschein aufgenommen werden.d)Für die Führung der Übernahmescheine gelten die Anforderungen nach Buchstabe c entsprechend.e)Ein Register über Abfälle, für die keine Nachweise geführt werden (§ 24 Abs. 4 bis 7), umfasst zur Vorlage bei der zuständigen Behörde als Aggregation die Angaben aus den in Nummer 5 der Anlage 1 bestimmten Formularen:-Deckblatt Entsorgungsnachweise (DEN),-Verantwortliche Erklärung (VE),-Annahmeerklärung (AE),-Begleitschein.f)Ein Antrag auf Freistellung (§ 7) umfasst als Aggregation die Angaben aus den Formularen:-Deckblatt Antrag (DAN),-Annahmeerklärung (AE),-Behördenbestätigung (BB).g)Die Eingangsbestätigung beinhaltet die erforderlichen Informationen gemäß § 4 der Nachweisverordnung, insbesondere die Angabe des Eingangsdatums. Der Entsorgungsnachweis/Sammelentsorgungsnachweis (§§ 3, 9) umfasst als Aggregation die Angaben aus den Formularen-Deckblatt Entsorgungsnachweise (DEN),-Verantwortliche Erklärung (VE),-Deklarationsanalyse (DA),-Annahmeerklärung (AE) und-die Behördenbestätigung (BB).aa)In den Nachweiserklärungen (§ 3 Abs. 1) können nach Maßgabe der zuständigen Behörde offenbare Unrichtigkeiten geändert werden, wenn mittels qualifizierter elektronischer Signatur kenntlich gemacht wird, wer die Änderung vorgenommen hat und die ursprüngliche Erklärung erkennbar bleibt. Bei Änderungen nach Satz 1 ist das für die Änderung von Begleitscheinen vorgesehene Verfahren nach Buchstabe c entsprechend anzuwenden (Layer-Technologie). Für sonstige Änderungen von Entsorgungsnachweisen und von Nachweiserklärungen während ihrer Laufzeit können abweichende Regelungen getroffen werden.bb)In den Entsorgungsnachweis sind die Deklarationsanalyse und weitere erforderliche Anhänge als Datencontainer in die eigene Datenstruktur aufzunehmen. Abweichend von den allgemeinen Vorgaben nach Nummer 1 können die Deklarationsanalyse und weitere erforderliche Anhänge auch in anderen Formaten als XML übermittelt werden. Insoweit sind ausschließlich für die Behörde lesbare und bearbeitbare Formate zu verwenden, insbesondere Microsoft Word, Adobe PDF, TIFF, RTF und Open Office. Deckblatt Entsorgungsnachweise (DEN), Verantwortliche Erklärung (VE), Deklarationsanalyse (DA), Annahmeerklärung (AE) und die Behördenbestätigung (BB).aa)In den Nachweiserklärungen (§ 3 Abs. 1) können nach Maßgabe der zuständigen Behörde offenbare Unrichtigkeiten geändert werden, wenn mittels qualifizierter elektronischer Signatur kenntlich gemacht wird, wer die Änderung vorgenommen hat und die ursprüngliche Erklärung erkennbar bleibt. Bei Änderungen nach Satz 1 ist das für die Änderung von Begleitscheinen vorgesehene Verfahren nach Buchstabe c entsprechend anzuwenden (Layer-Technologie). Für sonstige Änderungen von Entsorgungsnachweisen und von Nachweiserklärungen während ihrer Laufzeit können abweichende Regelungen getroffen werden.bb)In den Entsorgungsnachweis sind die Deklarationsanalyse und weitere erforderliche Anhänge als Datencontainer in die eigene Datenstruktur aufzunehmen. Abweichend von den allgemeinen Vorgaben nach Nummer 1 können die Deklarationsanalyse und weitere erforderliche Anhänge auch in anderen Formaten als XML übermittelt werden. Insoweit sind ausschließlich für die Behörde lesbare und bearbeitbare Formate zu verwenden, insbesondere Microsoft Word, Adobe PDF, TIFF, RTF und Open Office. In den Nachweiserklärungen (§ 3 Abs. 1) können nach Maßgabe der zuständigen Behörde offenbare Unrichtigkeiten geändert werden, wenn mittels qualifizierter elektronischer Signatur kenntlich gemacht wird, wer die Änderung vorgenommen hat und die ursprüngliche Erklärung erkennbar bleibt. Bei Änderungen nach Satz 1 ist das für die Änderung von Begleitscheinen vorgesehene Verfahren nach Buchstabe c entsprechend anzuwenden (Layer-Technologie). Für sonstige Änderungen von Entsorgungsnachweisen und von Nachweiserklärungen während ihrer Laufzeit können abweichende Regelungen getroffen werden. In den Entsorgungsnachweis sind die Deklarationsanalyse und weitere erforderliche Anhänge als Datencontainer in die eigene Datenstruktur aufzunehmen. Abweichend von den allgemeinen Vorgaben nach Nummer 1 können die Deklarationsanalyse und weitere erforderliche Anhänge auch in anderen Formaten als XML übermittelt werden. Insoweit sind ausschließlich für die Behörde lesbare und bearbeitbare Formate zu verwenden, insbesondere Microsoft Word, Adobe PDF, TIFF, RTF und Open Office. Für die Führung des Entsorgungsnachweises/Sammelentsorgungsnachweises ohne behördliche Bestätigung (§ 7) gelten die Anforderungen nach Buchstabe a entsprechend. Die Anforderung, den Begleitschein als Satz im Durchschreibeverfahren zu verwenden (§ 11 Abs. 1 Satz 2) wird elektronisch wie folgt abgebildet: Die Sichtweisen (Durchschläge) werden über einzelne, in der jeweiligen Sicht gültige Repräsentationen der Formulardaten verwirklicht (Layer-Technologie). Es besteht eine ausgezeichnete Seite des zugrunde liegenden elektronischen Formulars (Basis-Layer), die sich aus der Ersterfassung der Formulardaten, auch mit angebrachter qualifizierter elektronischer Signatur, ergibt. Der Basis-Layer bildet die erste Sichtweise. Änderungen und Ergänzungen einzelner Angaben werden als eigenständige Sichtweise (Folgesicht) stets in einem gesonderten Layer erfasst (Änderungs-Layer) und beziehen sich ausschließlich auf den vorhergehenden Layer (Referenz-Layer). Änderungen überlagern jeweils die entsprechenden Angaben im Referenz-Layer. Ergänzungen erweitern den Referenz-Layer um weitere Angaben. Die Angaben des Änderungs-Layers stellen zusammen mit den Daten des zugrunde liegenden Referenz-Layers die gültige Repräsentation des elektronischen Formulars für diese Sichtweise dar. Qualifizierte elektronische Signaturen werden als Ergänzung in den jeweiligen, der Sichtweise zugeordneten Layer einbezogen. Die Kette der Referenz-Layer, beginnend beim Basis-Layer, bildet die zeitliche Abfolge der durchgeführten Änderungen oder Ergänzungen ab.-Die qualifizierte elektronische Signatur des jeweils Erklärungspflichtigen umfasst dessen Erklärung als auch die Kenntnisnahme der ursprünglichen Angaben.-Bei Bedarf können zusätzliche Änderungen (Änderungs-Layer) in den Begleitschein aufgenommen werden. Die qualifizierte elektronische Signatur des jeweils Erklärungspflichtigen umfasst dessen Erklärung als auch die Kenntnisnahme der ursprünglichen Angaben. Bei Bedarf können zusätzliche Änderungen (Änderungs-Layer) in den Begleitschein aufgenommen werden. Für die Führung der Übernahmescheine gelten die Anforderungen nach Buchstabe c entsprechend. Ein Register über Abfälle, für die keine Nachweise geführt werden (§ 24 Abs. 4 bis 7), umfasst zur Vorlage bei der zuständigen Behörde als Aggregation die Angaben aus den in Nummer 5 der Anlage 1 bestimmten Formularen:-Deckblatt Entsorgungsnachweise (DEN),-Verantwortliche Erklärung (VE),-Annahmeerklärung (AE),-Begleitschein. Deckblatt Entsorgungsnachweise (DEN), Verantwortliche Erklärung (VE), Annahmeerklärung (AE), Begleitschein. Ein Antrag auf Freistellung (§ 7) umfasst als Aggregation die Angaben aus den Formularen:-Deckblatt Antrag (DAN),-Annahmeerklärung (AE),-Behördenbestätigung (BB). Deckblatt Antrag (DAN), Annahmeerklärung (AE), Behördenbestätigung (BB). Die Eingangsbestätigung beinhaltet die erforderlichen Informationen gemäß § 4 der Nachweisverordnung, insbesondere die Angabe des Eingangsdatums.
+- Die elektronischen Formulare enthalten die nach der Verordnung, insbesondere in Verbindung mit der Anlage 1, erforderlichen Angaben zur Führung von Nachweisen, Erstattung von Anzeigen, Einrichtung und Führung von Registern und zur Freistellung sowie zur Übermittlung weiterer Angaben und Mitteilungen, die zur einfachen, zweckmäßigen und zügigen Durchführung der Nachweisverfahren erforderlich sind.
+
+- Die elektronischen Formulare werden nach dem Stand der Technik auf der Basis der Beschreibungssprache Extensible Markup Language (XML) definiert und mit den entsprechenden XML-Schemata hinterlegt.
+
+- Qualifizierte elektronische Signaturen werden in den nach § 19 Abs. 1 bestimmten Fällen in die elektronischen Formulare als XML-Signaturen gemäß dem IETF W3C-Standard XML-DSig und unter Berücksichtigung weiterer Standards, soweit diese von Bedeutung sind, einbezogen.
+
+- Die Verschlüsselung von Einzelfeldern eines elektronischen Formulars (Verschlüsselung auf Element-Ebene) ist nicht zulässig, unbeschadet der Definition von Verschlüsselungen durch W3C-Standard auf Element-Ebene für Dokumente, die auf XML basieren.
+
+- Zur Erleichterung der Einbindung in bestehende Hintergrundsysteme enthalten die elektronischen Formulare Längenbeschränkungen für die einzelnen Felder sowie Feldtypen und Pflichtfelder, welche über die hinterlegten XML-Schemata gesteuert werden.
+
+- Die qualifizierte elektronische Signatur umfasst in den von § 19 Abs. 1 geregelten Fällen die Angaben, für die bei Verwendung der Formulare nach der Anlage 1 die Schriftform bestimmt ist.
+
+2. Besondere Vorgaben
+
+a) Der Entsorgungsnachweis/Sammelentsorgungsnachweis (§§ 3, 9) umfasst als Aggregation die Angaben aus den Formularen
+
+- Deckblatt Entsorgungsnachweise (DEN),
+
+- Verantwortliche Erklärung (VE),
+
+- Deklarationsanalyse (DA),
+
+- Annahmeerklärung (AE) und
+
+- die Behördenbestätigung (BB).
+
+aa) In den Nachweiserklärungen (§ 3 Abs. 1) können nach Maßgabe der zuständigen Behörde offenbare Unrichtigkeiten geändert werden, wenn mittels qualifizierter elektronischer Signatur kenntlich gemacht wird, wer die Änderung vorgenommen hat und die ursprüngliche Erklärung erkennbar bleibt. Bei Änderungen nach Satz 1 ist das für die Änderung von Begleitscheinen vorgesehene Verfahren nach Buchstabe c entsprechend anzuwenden (Layer-Technologie). Für sonstige Änderungen von Entsorgungsnachweisen und von Nachweiserklärungen während ihrer Laufzeit können abweichende Regelungen getroffen werden.
+
+bb) In den Entsorgungsnachweis sind die Deklarationsanalyse und weitere erforderliche Anhänge als Datencontainer in die eigene Datenstruktur aufzunehmen. Abweichend von den allgemeinen Vorgaben nach Nummer 1 können die Deklarationsanalyse und weitere erforderliche Anhänge auch in anderen Formaten als XML übermittelt werden. Insoweit sind ausschließlich für die Behörde lesbare und bearbeitbare Formate zu verwenden, insbesondere Microsoft Word, Adobe PDF, TIFF, RTF und Open Office.
+
+b) Für die Führung des Entsorgungsnachweises/Sammelentsorgungsnachweises ohne behördliche Bestätigung (§ 7) gelten die Anforderungen nach Buchstabe a entsprechend.
+
+c) Die Anforderung, den Begleitschein als Satz im Durchschreibeverfahren zu verwenden (§ 11 Abs. 1 Satz 2) wird elektronisch wie folgt abgebildet:
+
+Die Sichtweisen (Durchschläge) werden über einzelne, in der jeweiligen Sicht gültige Repräsentationen der Formulardaten verwirklicht (Layer-Technologie).
+
+Es besteht eine ausgezeichnete Seite des zugrunde liegenden elektronischen Formulars (Basis-Layer), die sich aus der Ersterfassung der Formulardaten, auch mit angebrachter qualifizierter elektronischer Signatur, ergibt. Der Basis-Layer bildet die erste Sichtweise.
+
+Änderungen und Ergänzungen einzelner Angaben werden als eigenständige Sichtweise (Folgesicht) stets in einem gesonderten Layer erfasst (Änderungs-Layer) und beziehen sich ausschließlich auf den vorhergehenden Layer (Referenz-Layer).
+
+Änderungen überlagern jeweils die entsprechenden Angaben im Referenz-Layer. Ergänzungen erweitern den Referenz-Layer um weitere Angaben. Die Angaben des Änderungs-Layers stellen zusammen mit den Daten des zugrunde liegenden Referenz-Layers die gültige Repräsentation des elektronischen Formulars für diese Sichtweise dar.
+
+Qualifizierte elektronische Signaturen werden als Ergänzung in den jeweiligen, der Sichtweise zugeordneten Layer einbezogen.
+
+Die Kette der Referenz-Layer, beginnend beim Basis-Layer, bildet die zeitliche Abfolge der durchgeführten Änderungen oder Ergänzungen ab.
+
+- Die qualifizierte elektronische Signatur des jeweils Erklärungspflichtigen umfasst dessen Erklärung als auch die Kenntnisnahme der ursprünglichen Angaben.
+
+- Bei Bedarf können zusätzliche Änderungen (Änderungs-Layer) in den Begleitschein aufgenommen werden.
+
+d) Für die Führung der Übernahmescheine gelten die Anforderungen nach Buchstabe c entsprechend.
+
+e) Ein Register über Abfälle, für die keine Nachweise geführt werden (§ 24 Abs. 4 bis 7), umfasst zur Vorlage bei der zuständigen Behörde als Aggregation die Angaben aus den in Nummer 5 der Anlage 1 bestimmten Formularen:
+
+- Deckblatt Entsorgungsnachweise (DEN),
+
+- Verantwortliche Erklärung (VE),
+
+- Annahmeerklärung (AE),
+
+- Begleitschein.
+
+f) Ein Antrag auf Freistellung (§ 7) umfasst als Aggregation die Angaben aus den Formularen:
+
+- Deckblatt Antrag (DAN),
+
+- Annahmeerklärung (AE),
+
+- Behördenbestätigung (BB).
+
+g) Die Eingangsbestätigung beinhaltet die erforderlichen Informationen gemäß § 4 der Nachweisverordnung, insbesondere die Angabe des Eingangsdatums.

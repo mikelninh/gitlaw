@@ -1,7 +1,4 @@
-# Gesetz zu dem Abkommen vom 21. Februar 1997
-zwischen der Bundesrepublik Deutschland und der
-Republik Lettland zur Vermeidung der Doppelbesteuerung
-auf dem Gebiet der Steuern vom Einkommen und vom Vermögen
+# Gesetz zu dem Abkommen vom 21. Februar 1997 zwischen der Bundesrepublik Deutschland und der Republik Lettland zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen
 
 **Abkürzung:** DBALETG
 **Ausfertigungsdatum:** 1998-03-31

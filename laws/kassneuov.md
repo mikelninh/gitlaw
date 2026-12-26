@@ -1,5 +1,4 @@
-# Verordnung zur Neuordnung der Kassenaufsicht über die Bundeskassen
-Halle/Saale, Kiel, Trier und Weiden
+# Verordnung zur Neuordnung der Kassenaufsicht über die Bundeskassen Halle/Saale, Kiel, Trier und Weiden
 
 **Abkürzung:** KassNeuOV
 **Ausfertigungsdatum:** 2005-08-10

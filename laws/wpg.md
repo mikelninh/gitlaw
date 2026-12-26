@@ -2,7 +2,7 @@
 
 **Abkürzung:** WPG
 **Ausfertigungsdatum:** 2023-12-20
-**Stand:** Zuletzt geändert durch Art. 9 G v. 22.12.2025 I Nr. 348
+**Stand:** Zuletzt geändert durch Art. 8 Abs. 10 G v. 23.7.2026 I Nr. 226
 
 ---
 
@@ -38,7 +38,13 @@ Ziel dieses Gesetzes ist es, einen wesentlichen Beitrag zur Umstellung der Erzeu
 
 6. „Gebiet für die dezentrale Wärmeversorgung“ ein beplantes Teilgebiet, das überwiegend nicht über ein Wärme- oder ein Gasnetz versorgt werden soll,
 
-7. „neues Wärmenetz“ ein Wärmenetz nach Nummer 17, a)dessen Baubeginn nach dem Ablauf des 31. Dezember 2023 liegt,b)das nach dem 1. Januar 2024 erstmals die Größe eines Gebäudenetzes im Sinne des § 3 Absatz 1 Nummer 9a des Gebäudeenergiegesetzes vom 8. August 2020 (BGBl. I S. 1728), das durch Artikel 1 des Gesetzes vom 16. Oktober 2023 (BGBl. 2023 I Nr. 280) geändert worden ist, überschreitet oderc)dessen Baubeginn zur Netzerweiterung nach dem Ablauf des 31. Dezember 2023 liegt und das nicht oder nur in geringem Maße thermisch durch direkte hydraulische Verbindung oder indirekt über Wärmeübertragung mit einem bestehenden vorgelagerten Netz verbunden ist; ein geringes Maß liegt vor, wenn der Anteil der Wärmebereitstellung aus dem bestehenden Netz im Jahresmittel kleiner als 20 Prozent ist, dessen Baubeginn nach dem Ablauf des 31. Dezember 2023 liegt, das nach dem 1. Januar 2024 erstmals die Größe eines Gebäudenetzes im Sinne des § 3 Absatz 1 Nummer 9a des Gebäudeenergiegesetzes vom 8. August 2020 (BGBl. I S. 1728), das durch Artikel 1 des Gesetzes vom 16. Oktober 2023 (BGBl. 2023 I Nr. 280) geändert worden ist, überschreitet oder dessen Baubeginn zur Netzerweiterung nach dem Ablauf des 31. Dezember 2023 liegt und das nicht oder nur in geringem Maße thermisch durch direkte hydraulische Verbindung oder indirekt über Wärmeübertragung mit einem bestehenden vorgelagerten Netz verbunden ist; ein geringes Maß liegt vor, wenn der Anteil der Wärmebereitstellung aus dem bestehenden Netz im Jahresmittel kleiner als 20 Prozent ist,
+7. „neues Wärmenetz“ ein Wärmenetz nach Nummer 17,
+
+a) dessen Baubeginn nach dem Ablauf des 31. Dezember 2023 liegt,
+
+b) das nach dem 1. Januar 2024 erstmals die Größe eines Gebäudenetzes im Sinne des § 3 Absatz 1 Nummer 9a des Gebäudemodernisierungsgesetzes vom 8. August 2020 (BGBl. I S. 1728), das zuletzt durch Artikel 4 des Gesetzes vom 23. Juli 2026 (BGBl. 2026 I Nr. 226) geändert worden ist, in der jeweils geltenden Fassung überschreitet oder
+
+c) dessen Baubeginn zur Netzerweiterung nach dem Ablauf des 31. Dezember 2023 liegt und das nicht oder nur in geringem Maße thermisch durch direkte hydraulische Verbindung oder indirekt über Wärmeübertragung mit einem bestehenden vorgelagerten Netz verbunden ist; ein geringes Maß liegt vor, wenn der Anteil der Wärmebereitstellung aus dem bestehenden Netz im Jahresmittel kleiner als 20 Prozent ist,
 
 8. „oranger Wasserstoff“ Wasserstoff, der aus Biomasse oder unter Verwendung von Strom aus Anlagen der Abfallwirtschaft hergestellt wird,
 
@@ -54,17 +60,51 @@ Ziel dieses Gesetzes ist es, einen wesentlichen Beitrag zur Umstellung der Erzeu
 
 14. „voraussichtliches Wärmeversorgungsgebiet“ ein Wärmenetzgebiet, ein Wasserstoffnetzgebiet, ein Gebiet für die dezentrale Wärmeversorgung oder ein Prüfgebiet,
 
-15. „Wärme aus erneuerbaren Energien“ Wärme a)aus Geothermie im Sinne des § 3 Absatz 1 Nummer 13 des Gebäudeenergiegesetzes vom 8. August 2020 (BGBl. I S. 1728) in der am 1. Januar 2024 geltenden Fassung,b)aus Umweltwärme im Sinne des § 3 Absatz 1 Nummer 30 des Gebäudeenergiegesetzes in der am 1. Januar 2024 geltenden Fassung,c)aus Abwasser im Sinne des § 54 Absatz 1 Satz 1 des Wasserhaushaltsgesetzes vom 31. Juli 2009 (BGBl. I S. 2585), das zuletzt durch Artikel 5 des Gesetzes vom 3. Juli 2023 (BGBl. 2023 I Nr. 176) geändert worden ist,d)aus Solarthermie,e)aus Biomasse im Sinne des § 3 Absatz 3 des Gebäudeenergiegesetzes vom 8. August 2020 (BGBl. I S. 1728) in der am 1. Januar 2024 geltenden Fassung sowie aus Altholz der Kategorie III, aus unbehandelten Resthölzern, aus Resthölzern aus der Holzbe- und -verarbeitung, aus Sägerestholz oder aus Industrieholz der Altholzkategorien I, II und III, sofern die Biomasse die Anforderungen des § 71f Absatz 2 bis 4 sowie des § 71g Nummer 3 des Gebäudeenergiegesetzes vom 8. August 2020 (BGBl. I S. 1728) in der am 1. Januar 2024 geltenden Fassung erfüllt; ausgenommen hiervon ist Biomasse aus Rohstoffen mit hohem Risiko indirekter Landnutzungsänderung nach Artikel 3 der Delegierten Verordnung (EU) 2019/807 der Kommission vom 13. März 2019 zur Ergänzung der Richtlinie (EU) 2018/2001 des Europäischen Parlaments und des Rates im Hinblick auf die Bestimmung der Rohstoffe mit hohem Risiko indirekter Landnutzungsänderungen, in deren Fall eine wesentliche Ausdehnung der Produktionsflächen auf Flächen mit hohem Kohlenstoffbestand zu beobachten ist, und die Zertifizierung von Biokraftstoffen, flüssigen Biobrennstoffen und Biomasse-Brennstoffen mit geringem Risiko indirekter Landnutzungsänderungen (ABl. L 133 vom 21.5.2019, S. 1), die durch die Richtlinie (EU) 2018/2001 (ABl. L 328 vom 21.12.2018, S. 82) vervollständigt worden ist; feste Biomasse-Brennstoffe, gasförmige Biomasse-Brennstoffe sowie flüssige Biobrennstoffe müssen die Nachhaltigkeitsanforderungen der Biomassestrom-Nachhaltigkeitsverordnung vom 2. Dezember 2021 (BGBl. I S. 5126), die zuletzt durch Artikel 1 der Verordnung vom 13. Dezember 2022 (BGBl. I S. 2286) geändert worden ist, in der jeweils geltenden Fassung erfüllen,f)aus grünem Methan im Sinne von Biomethan, das die Anforderungen an gasförmige Biomasse-Brennstoffe gemäß Buchstabe e erfüllt, Methan, das aus grünem Wasserstoff und biogenem oder atmosphärischem Kohlendioxid hergestellt ist, oder Kombinationen hiervon auch mit Beimischung von grünem Wasserstoff,g)aus einer Wärmepumpe, die Wärme in ein Wärmenetz einspeist, sofern die Wärmepumpe zum Zeitpunkt ihrer Installation die in Anhang VII der Richtlinie (EU) 2018/2001 des Europäischen Parlaments und des Rates vom 11. Dezember 2018 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen (Neufassung) (ABl. L 328 vom 21.12.2018, S. 82), die zuletzt durch die Delegierte Verordnung (EU) 2023/1185 (ABl. L 157 vom 20.6.2023, S. 20) vervollständigt worden ist, festgelegten Mindesteffizienzkriterien erfüllt,h)aus Strom, der aus einem Netz der allgemeinen Versorgung im Sinne des § 3 Nummer 38 des Energiewirtschaftsgesetzes vom 7. Juli 2005 (BGBl. I S. 1970; 3621), das zuletzt durch Artikel 24 des Gesetzes vom 8. Oktober 2023 (BGBl. 2023 I Nr. 272) geändert worden ist, oder einem geschlossenen Verteilernetz im Sinne des § 110 des Energiewirtschaftsgesetzes bezogen wird, hinsichtlich des durchschnittlichen erneuerbaren Anteils am bundesweiten Bruttostromverbrauch des vorangegangenen Kalenderjahres; für den erneuerbaren Anteil im Jahr 2030 ist der Zielwert des § 1 Absatz 2 des Erneuerbaren-Energien-Gesetzes anzusetzen,i)aus Strom, der in einer Anlage im Sinne des § 3 Nummer 1 des Erneuerbare-Energien-Gesetzes vom 21. Juli 2014 (BGBl. I S. 1066), das zuletzt durch Artikel 4 des Gesetzes vom 26. Juli 2023 (BGBl. 2023 I Nr. 202) geändert worden ist, erzeugt wurde, die über eine Direktleitung mit der Anlage zur Erzeugung von Wärme verbunden ist oder ausschließlich innerhalb einer Kundenanlage im Sinne des § 3 Nummer 65 oder 66 des Energiewirtschaftsgesetzes erzeugt und verbraucht wurde,j)aus grünem Wasserstoff im Sinne des § 3 Absatz 1 Nummer 13b des Gebäudeenergiegesetzes in der am 1. Januar 2024 geltenden Fassung einschließlich daraus hergestellter Derivate, sofern der Wasserstoff die Anforderungen des § 71f Absatz 3 des Gebäudeenergiegesetzes in der am 1. Januar 2024 geltenden Fassung erfüllt,k)für die von der zuständigen Behörde nach dem Herkunftsnachweisregistergesetz vom 4. Januar 2023 (BGBl. 2023 I Nr. 9) sowie nach einer auf Grundlage von § 6 Absatz 1 des Herkunftsnachweisregistergesetzes erlassenen Rechtsverordnung ein Herkunftsnachweis für Wärme aus erneuerbaren Energiequellen ausgestellt wurde,l)aus einem Wärmespeicher nach Nummer 21, soweit die Energie aus einer der in den Nummern 13 und 15 genannten Quellen stammt und in das Wärmenetz eingespeist wird, aus Geothermie im Sinne des § 3 Absatz 1 Nummer 13 des Gebäudeenergiegesetzes vom 8. August 2020 (BGBl. I S. 1728) in der am 1. Januar 2024 geltenden Fassung, aus Umweltwärme im Sinne des § 3 Absatz 1 Nummer 30 des Gebäudeenergiegesetzes in der am 1. Januar 2024 geltenden Fassung, aus Abwasser im Sinne des § 54 Absatz 1 Satz 1 des Wasserhaushaltsgesetzes vom 31. Juli 2009 (BGBl. I S. 2585), das zuletzt durch Artikel 5 des Gesetzes vom 3. Juli 2023 (BGBl. 2023 I Nr. 176) geändert worden ist, aus Solarthermie, aus Biomasse im Sinne des § 3 Absatz 3 des Gebäudeenergiegesetzes vom 8. August 2020 (BGBl. I S. 1728) in der am 1. Januar 2024 geltenden Fassung sowie aus Altholz der Kategorie III, aus unbehandelten Resthölzern, aus Resthölzern aus der Holzbe- und -verarbeitung, aus Sägerestholz oder aus Industrieholz der Altholzkategorien I, II und III, sofern die Biomasse die Anforderungen des § 71f Absatz 2 bis 4 sowie des § 71g Nummer 3 des Gebäudeenergiegesetzes vom 8. August 2020 (BGBl. I S. 1728) in der am 1. Januar 2024 geltenden Fassung erfüllt; ausgenommen hiervon ist Biomasse aus Rohstoffen mit hohem Risiko indirekter Landnutzungsänderung nach Artikel 3 der Delegierten Verordnung (EU) 2019/807 der Kommission vom 13. März 2019 zur Ergänzung der Richtlinie (EU) 2018/2001 des Europäischen Parlaments und des Rates im Hinblick auf die Bestimmung der Rohstoffe mit hohem Risiko indirekter Landnutzungsänderungen, in deren Fall eine wesentliche Ausdehnung der Produktionsflächen auf Flächen mit hohem Kohlenstoffbestand zu beobachten ist, und die Zertifizierung von Biokraftstoffen, flüssigen Biobrennstoffen und Biomasse-Brennstoffen mit geringem Risiko indirekter Landnutzungsänderungen (ABl. L 133 vom 21.5.2019, S. 1), die durch die Richtlinie (EU) 2018/2001 (ABl. L 328 vom 21.12.2018, S. 82) vervollständigt worden ist; feste Biomasse-Brennstoffe, gasförmige Biomasse-Brennstoffe sowie flüssige Biobrennstoffe müssen die Nachhaltigkeitsanforderungen der Biomassestrom-Nachhaltigkeitsverordnung vom 2. Dezember 2021 (BGBl. I S. 5126), die zuletzt durch Artikel 1 der Verordnung vom 13. Dezember 2022 (BGBl. I S. 2286) geändert worden ist, in der jeweils geltenden Fassung erfüllen, aus grünem Methan im Sinne von Biomethan, das die Anforderungen an gasförmige Biomasse-Brennstoffe gemäß Buchstabe e erfüllt, Methan, das aus grünem Wasserstoff und biogenem oder atmosphärischem Kohlendioxid hergestellt ist, oder Kombinationen hiervon auch mit Beimischung von grünem Wasserstoff, aus einer Wärmepumpe, die Wärme in ein Wärmenetz einspeist, sofern die Wärmepumpe zum Zeitpunkt ihrer Installation die in Anhang VII der Richtlinie (EU) 2018/2001 des Europäischen Parlaments und des Rates vom 11. Dezember 2018 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen (Neufassung) (ABl. L 328 vom 21.12.2018, S. 82), die zuletzt durch die Delegierte Verordnung (EU) 2023/1185 (ABl. L 157 vom 20.6.2023, S. 20) vervollständigt worden ist, festgelegten Mindesteffizienzkriterien erfüllt, aus Strom, der aus einem Netz der allgemeinen Versorgung im Sinne des § 3 Nummer 38 des Energiewirtschaftsgesetzes vom 7. Juli 2005 (BGBl. I S. 1970; 3621), das zuletzt durch Artikel 24 des Gesetzes vom 8. Oktober 2023 (BGBl. 2023 I Nr. 272) geändert worden ist, oder einem geschlossenen Verteilernetz im Sinne des § 110 des Energiewirtschaftsgesetzes bezogen wird, hinsichtlich des durchschnittlichen erneuerbaren Anteils am bundesweiten Bruttostromverbrauch des vorangegangenen Kalenderjahres; für den erneuerbaren Anteil im Jahr 2030 ist der Zielwert des § 1 Absatz 2 des Erneuerbaren-Energien-Gesetzes anzusetzen, aus Strom, der in einer Anlage im Sinne des § 3 Nummer 1 des Erneuerbare-Energien-Gesetzes vom 21. Juli 2014 (BGBl. I S. 1066), das zuletzt durch Artikel 4 des Gesetzes vom 26. Juli 2023 (BGBl. 2023 I Nr. 202) geändert worden ist, erzeugt wurde, die über eine Direktleitung mit der Anlage zur Erzeugung von Wärme verbunden ist oder ausschließlich innerhalb einer Kundenanlage im Sinne des § 3 Nummer 65 oder 66 des Energiewirtschaftsgesetzes erzeugt und verbraucht wurde, aus grünem Wasserstoff im Sinne des § 3 Absatz 1 Nummer 13b des Gebäudeenergiegesetzes in der am 1. Januar 2024 geltenden Fassung einschließlich daraus hergestellter Derivate, sofern der Wasserstoff die Anforderungen des § 71f Absatz 3 des Gebäudeenergiegesetzes in der am 1. Januar 2024 geltenden Fassung erfüllt, für die von der zuständigen Behörde nach dem Herkunftsnachweisregistergesetz vom 4. Januar 2023 (BGBl. 2023 I Nr. 9) sowie nach einer auf Grundlage von § 6 Absatz 1 des Herkunftsnachweisregistergesetzes erlassenen Rechtsverordnung ein Herkunftsnachweis für Wärme aus erneuerbaren Energiequellen ausgestellt wurde, aus einem Wärmespeicher nach Nummer 21, soweit die Energie aus einer der in den Nummern 13 und 15 genannten Quellen stammt und in das Wärmenetz eingespeist wird,
+15. „Wärme aus erneuerbaren Energien“ Wärme
+
+a) aus Geothermie im Sinne des § 3 Absatz 1 Nummer 13 des Gebäudemodernisierungsgesetzes,
+
+b) aus Umweltwärme im Sinne des § 3 Absatz 1 Nummer 30 des Gebäudemodernisierungsgesetzes,
+
+c) aus Abwasser im Sinne des § 54 Absatz 1 Satz 1 des Wasserhaushaltsgesetzes vom 31. Juli 2009 (BGBl. I S. 2585), das zuletzt durch Artikel 5 des Gesetzes vom 3. Juli 2023 (BGBl. 2023 I Nr. 176) geändert worden ist,
+
+d) aus Solarthermie,
+
+e) aus Biomasse im Sinne des § 3 Absatz 3 und 4 des Gebäudemodernisierungsgesetzes sowie aus Altholz der Kategorie III, aus unbehandelten Resthölzern, aus Resthölzern aus der Holzbe- und -verarbeitung, aus Sägerestholz oder aus Industrieholz der Altholzkategorien I, II und III; ausgenommen hiervon ist Biomasse aus Rohstoffen mit hohem Risiko indirekter Landnutzungsänderung nach Artikel 3 der Delegierten Verordnung (EU) 2019/807 der Kommission vom 13. März 2019 zur Ergänzung der Richtlinie (EU) 2018/2001 des Europäischen Parlaments und des Rates im Hinblick auf die Bestimmung der Rohstoffe mit hohem Risiko indirekter Landnutzungsänderungen, in deren Fall eine wesentliche Ausdehnung der Produktionsflächen auf Flächen mit hohem Kohlenstoffbestand zu beobachten ist, und die Zertifizierung von Biokraftstoffen, flüssigen Biobrennstoffen und Biomasse-Brennstoffen mit geringem Risiko indirekter Landnutzungsänderungen (ABl. L 133 vom 21.5.2019, S. 1), die durch die Richtlinie (EU) 2018/2001 (ABl. L 328 vom 21.12.2018, S. 82) vervollständigt worden ist; feste Biomasse-Brennstoffe, gasförmige Biomasse-Brennstoffe sowie flüssige Biobrennstoffe müssen die Nachhaltigkeitsanforderungen der Biomassestrom-Nachhaltigkeitsverordnung vom 2. Dezember 2021 (BGBl. I S. 5126), die zuletzt durch Artikel 1 der Verordnung vom 13. Dezember 2022 (BGBl. I S. 2286) geändert worden ist, in der jeweils geltenden Fassung erfüllen,
+
+f) aus grünem Methan im Sinne von Biomethan, das die Anforderungen an gasförmige Biomasse-Brennstoffe gemäß Buchstabe e erfüllt, Methan, das aus grünem Wasserstoff und biogenem oder atmosphärischem Kohlendioxid hergestellt ist, oder Kombinationen hiervon auch mit Beimischung von grünem Wasserstoff,
+
+g) aus einer Wärmepumpe, die Wärme in ein Wärmenetz einspeist, sofern die Wärmepumpe zum Zeitpunkt ihrer Installation die in Anhang VII der Richtlinie (EU) 2018/2001 des Europäischen Parlaments und des Rates vom 11. Dezember 2018 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen (Neufassung) (ABl. L 328 vom 21.12.2018, S. 82), die zuletzt durch die Delegierte Verordnung (EU) 2023/1185 (ABl. L 157 vom 20.6.2023, S. 20) vervollständigt worden ist, festgelegten Mindesteffizienzkriterien erfüllt,
+
+h) aus Strom, der aus einem Netz der allgemeinen Versorgung im Sinne des § 3 Nummer 38 des Energiewirtschaftsgesetzes vom 7. Juli 2005 (BGBl. I S. 1970; 3621), das zuletzt durch Artikel 24 des Gesetzes vom 8. Oktober 2023 (BGBl. 2023 I Nr. 272) geändert worden ist, oder einem geschlossenen Verteilernetz im Sinne des § 110 des Energiewirtschaftsgesetzes bezogen wird, hinsichtlich des durchschnittlichen erneuerbaren Anteils am bundesweiten Bruttostromverbrauch des vorangegangenen Kalenderjahres; für den erneuerbaren Anteil im Jahr 2030 ist der Zielwert des § 1 Absatz 2 des Erneuerbaren-Energien-Gesetzes anzusetzen,
+
+i) aus Strom, der in einer Anlage im Sinne des § 3 Nummer 1 des Erneuerbare-Energien-Gesetzes vom 21. Juli 2014 (BGBl. I S. 1066), das zuletzt durch Artikel 4 des Gesetzes vom 26. Juli 2023 (BGBl. 2023 I Nr. 202) geändert worden ist, erzeugt wurde, die über eine Direktleitung mit der Anlage zur Erzeugung von Wärme verbunden ist oder ausschließlich innerhalb einer Kundenanlage im Sinne des § 3 Nummer 65 oder 66 des Energiewirtschaftsgesetzes erzeugt und verbraucht wurde,
+
+j) aus grünem Wasserstoff im Sinne des § 3 Absatz 1 Nummer 13b des Gebäudemodernisierungsgesetzes einschließlich daraus hergestellter Derivate,
+
+k) für die von der zuständigen Behörde nach dem Herkunftsnachweisregistergesetz vom 4. Januar 2023 (BGBl. 2023 I Nr. 9) sowie nach einer auf Grundlage von § 6 Absatz 1 des Herkunftsnachweisregistergesetzes erlassenen Rechtsverordnung ein Herkunftsnachweis für Wärme aus erneuerbaren Energiequellen ausgestellt wurde,
+
+l) aus einem Wärmespeicher nach Nummer 21, soweit die Energie aus einer der in den Nummern 13 und 15 genannten Quellen stammt und in das Wärmenetz eingespeist wird,
 
 16. „Wärmeliniendichte“ der Quotient aus der Wärmemenge in Kilowattstunden, die innerhalb eines Leitungsabschnitts an die dort angeschlossenen Verbraucher innerhalb eines Jahres abgesetzt wird, und der Länge dieses Leitungsabschnitts in Metern; dabei entspricht ein Leitungsabschnitt einem Straßenabschnitt im Sinne der Nummer 11, soweit nichts anderes bestimmt ist,
 
-17. „Wärmenetz“ eine Einrichtung zur leitungsgebundenen Versorgung mit Wärme, die kein Gebäudenetz im Sinne des § 3 Absatz 1 Nummer 9a des Gebäudeenergiegesetzes in der am 1. Januar 2024 geltenden Fassung ist,
+17. „Wärmenetz“ eine Einrichtung zur leitungsgebundenen Versorgung mit Wärme, die kein Gebäudenetz im Sinne des § 3 Absatz 1 Nummer 9a des Gebäudemodernisierungsgesetzes ist,
 
-18. „Wärmenetzgebiet“ ein beplantes Teilgebiet, in dem ein Wärmenetz besteht oder geplant ist und ein erheblicher Anteil der ansässigen Letztverbraucher über das Wärmenetz versorgt werden soll, wobei innerhalb der Wärmenetzgebiete zu unterscheiden ist zwischen a)Wärmenetzverdichtungsgebieten, das sind beplante Teilgebiete, in denen Letztverbraucher, die sich in unmittelbarer Nähe zu einem bestehenden Wärmenetz befinden, mit diesem verbunden werden sollen, ohne dass hierfür der Ausbau des Wärmenetzes nach Buchstabe b erforderlich würde,b)Wärmenetzausbaugebieten, das sind beplante Teilgebiete, in denen es bislang kein Wärmenetz gibt und die durch den Neubau von Wärmeleitungen erstmals an ein bestehendes Wärmenetz angeschlossen werden sollen,c)Wärmenetzneubaugebieten, das sind beplante Teilgebiete, die an ein neues Wärmenetz nach Nummer 7 angeschlossen werden sollen, Wärmenetzverdichtungsgebieten, das sind beplante Teilgebiete, in denen Letztverbraucher, die sich in unmittelbarer Nähe zu einem bestehenden Wärmenetz befinden, mit diesem verbunden werden sollen, ohne dass hierfür der Ausbau des Wärmenetzes nach Buchstabe b erforderlich würde, Wärmenetzausbaugebieten, das sind beplante Teilgebiete, in denen es bislang kein Wärmenetz gibt und die durch den Neubau von Wärmeleitungen erstmals an ein bestehendes Wärmenetz angeschlossen werden sollen, Wärmenetzneubaugebieten, das sind beplante Teilgebiete, die an ein neues Wärmenetz nach Nummer 7 angeschlossen werden sollen,
+18. „Wärmenetzgebiet“ ein beplantes Teilgebiet, in dem ein Wärmenetz besteht oder geplant ist und ein erheblicher Anteil der ansässigen Letztverbraucher über das Wärmenetz versorgt werden soll, wobei innerhalb der Wärmenetzgebiete zu unterscheiden ist zwischen
+
+a) Wärmenetzverdichtungsgebieten, das sind beplante Teilgebiete, in denen Letztverbraucher, die sich in unmittelbarer Nähe zu einem bestehenden Wärmenetz befinden, mit diesem verbunden werden sollen, ohne dass hierfür der Ausbau des Wärmenetzes nach Buchstabe b erforderlich würde,
+
+b) Wärmenetzausbaugebieten, das sind beplante Teilgebiete, in denen es bislang kein Wärmenetz gibt und die durch den Neubau von Wärmeleitungen erstmals an ein bestehendes Wärmenetz angeschlossen werden sollen,
+
+c) Wärmenetzneubaugebieten, das sind beplante Teilgebiete, die an ein neues Wärmenetz nach Nummer 7 angeschlossen werden sollen,
 
 19. „Wärmeplan“ das zur Veröffentlichung bestimmte Ergebnis der Wärmeplanung,
 
-20. „Wärmeplanung“ eine rechtlich unverbindliche, strategische Fachplanung, die a)Möglichkeiten für den Ausbau und die Weiterentwicklung leitungsgebundener Energieinfrastrukturen für die Wärmeversorgung, die Nutzung von Wärme aus erneuerbaren Energien, aus unvermeidbarer Abwärme oder einer Kombination hieraus sowie zur Einsparung von Wärme aufzeigt undb)die mittel- und langfristige Gestaltung der Wärmeversorgung für das beplante Gebiet beschreibt, Möglichkeiten für den Ausbau und die Weiterentwicklung leitungsgebundener Energieinfrastrukturen für die Wärmeversorgung, die Nutzung von Wärme aus erneuerbaren Energien, aus unvermeidbarer Abwärme oder einer Kombination hieraus sowie zur Einsparung von Wärme aufzeigt und die mittel- und langfristige Gestaltung der Wärmeversorgung für das beplante Gebiet beschreibt,
+20. „Wärmeplanung“ eine rechtlich unverbindliche, strategische Fachplanung, die
+
+a) Möglichkeiten für den Ausbau und die Weiterentwicklung leitungsgebundener Energieinfrastrukturen für die Wärmeversorgung, die Nutzung von Wärme aus erneuerbaren Energien, aus unvermeidbarer Abwärme oder einer Kombination hieraus sowie zur Einsparung von Wärme aufzeigt und
+
+b) die mittel- und langfristige Gestaltung der Wärmeversorgung für das beplante Gebiet beschreibt,
 
 21. „Wärmespeicher“ eine Vorrichtung zur zeitlich begrenzten Speicherung von Wärme einschließlich aller technischen Vorrichtungen zur Be- und Entladung des Wärmespeichers,
 
@@ -82,9 +122,15 @@ Ziel dieses Gesetzes ist es, einen wesentlichen Beitrag zur Umstellung der Erzeu
 
 2. Richtlinie 2009/73/EG des Europäischen Parlaments und des Rates vom 13. Juli 2009 über gemeinsame Vorschriften für den Erdgasbinnenmarkt und zur Aufhebung der Richtlinie 2003/55/EG (ABl. L 211 vom 14.8.2009, S. 94) in der jeweils geltenden Fassung, sofern das in dieser Richtlinie in der jeweils geltenden Fassung geregelte Treibhausgasminderungsziel um höchstens 3,4 Prozentpunkte nach unten abweicht von der in Nummer 1 genannten Regelung.
 
+Abweichend von Satz 1 ist nur die Regelung nach Satz 1 Nummer 2 anzuwenden, wenn diese gegenüber der Regelung nach Satz 1 Nummer 1 ein höheres Treibhausgasminderungsziel gemessen in Kohlendioxid-Äquivalenten pro Megajoule Wasserstoff vorsieht.
+
 (4) Wärme, die aus folgenden Quellen stammt, ist im Anwendungsbereich dieses Gesetzes unvermeidbarer Abwärme im Sinne des Absatzes 1 Nummer 13 gleichgestellt:
 
-1. Wärme aus thermischer Abfallbehandlung, die nicht unter Absatz 1 Nummer 15 fällt und die a)unter Einhaltung der Vorgaben des Kreislaufwirtschaftsgesetzes vom 24. Februar 2012 (BGBl. I S. 212), das zuletzt durch Artikel 5 des Gesetzes vom 2. März 2023 (BGBl. 2023 I Nr. 56) geändert worden ist, in der jeweils geltenden Fassung aus der energetischen Verwertung von Abfall gewonnen wird oderb)aus der thermischen Behandlung von Klärschlammen gemäß der Klärschlammverordnung vom 27. September 2017 (BGBl. I S. 3465) in der jeweils geltenden Fassung gewonnen wird; unter Einhaltung der Vorgaben des Kreislaufwirtschaftsgesetzes vom 24. Februar 2012 (BGBl. I S. 212), das zuletzt durch Artikel 5 des Gesetzes vom 2. März 2023 (BGBl. 2023 I Nr. 56) geändert worden ist, in der jeweils geltenden Fassung aus der energetischen Verwertung von Abfall gewonnen wird oder aus der thermischen Behandlung von Klärschlammen gemäß der Klärschlammverordnung vom 27. September 2017 (BGBl. I S. 3465) in der jeweils geltenden Fassung gewonnen wird;
+1. Wärme aus thermischer Abfallbehandlung, die nicht unter Absatz 1 Nummer 15 fällt und die
+
+a) unter Einhaltung der Vorgaben des Kreislaufwirtschaftsgesetzes vom 24. Februar 2012 (BGBl. I S. 212), das zuletzt durch Artikel 5 des Gesetzes vom 2. März 2023 (BGBl. 2023 I Nr. 56) geändert worden ist, in der jeweils geltenden Fassung aus der energetischen Verwertung von Abfall gewonnen wird oder
+
+b) aus der thermischen Behandlung von Klärschlammen gemäß der Klärschlammverordnung vom 27. September 2017 (BGBl. I S. 3465) in der jeweils geltenden Fassung gewonnen wird;
 
 2. Wärme, für die von der zuständigen Behörde nach dem Herkunftsnachweisregistergesetz sowie nach einer auf Grundlage von § 6 Absatz 1 des Herkunftsnachweisregistergesetzes erlassenen Rechtsverordnung ein Herkunftsnachweis für Wärme oder Kälte aus unvermeidbarer Abwärme ausgestellt wurde.
 
@@ -99,6 +145,8 @@ Ziel dieses Gesetzes ist es, einen wesentlichen Beitrag zur Umstellung der Erzeu
 1. spätestens bis zum Ablauf des 30. Juni 2026 für alle bestehenden Gemeindegebiete, in denen zum 1. Januar 2024 mehr als 100 000 Einwohner gemeldet sind, sowie
 
 2. spätestens bis zum Ablauf des 30. Juni 2028 für alle bestehenden Gemeindegebiete, in denen zum 1. Januar 2024 100 000 Einwohner oder weniger gemeldet sind.
+
+§ 5 bleibt unberührt.
 
 (3) Die Länder können für bestehende Gemeindegebiete, in denen zum 1. Januar 2024 weniger als 10 000 Einwohner gemeldet sind, ein vereinfachtes Verfahren nach Maßgabe von § 22 vorsehen. Die Länder können vorsehen, dass für mehrere Gemeindegebiete eine gemeinsame Wärmeplanung erfolgen kann.
 
@@ -115,6 +163,12 @@ Ziel dieses Gesetzes ist es, einen wesentlichen Beitrag zur Umstellung der Erzeu
 2. spätestens bis zum Ablauf des 30. Juni 2026 der Wärmeplan erstellt und veröffentlicht wurde und
 
 3. die dem Wärmeplan zu Grunde liegende Planung mit den Anforderungen dieses Gesetzes im Wesentlichen vergleichbar ist.
+
+Für bestehende Gemeindegebiete, in denen zum 1. Januar 2024 100 000 Einwohner oder weniger gemeldet sind, ist die Frist des Satzes 1 Nummer 2 der 31. Dezember 2026, wenn die Erstellung des Wärmeplans Gegenstand einer Förderung aus Mitteln des Bundes war. Die wesentliche Vergleichbarkeit im Sinne des Satzes 1 Nummer 3 ist insbesondere anzunehmen, wenn die Erstellung des Wärmeplans
+
+1. Gegenstand einer Förderung aus Mitteln des Bundes oder eines Landes war oder
+
+2. nach den Standards der in der Praxis verwendeten Leitfäden erfolgt ist.
 
 ## Abschnitt 2: Allgemeine Anforderungen an die Wärmeplanung
 
@@ -136,6 +190,8 @@ Die planungsverantwortliche Stelle führt die Wärmeplanung nach Maßgabe der fo
 
 4. die Gemeinde oder den Gemeindeverband, zu deren oder dessen Gemeindegebiet das beplante Gebiet gehört, sofern die planungsverantwortliche Stelle nicht mit der Gemeinde oder dem Gemeindeverband identisch ist.
 
+Satz 1 ist entsprechend anzuwenden für das Bundesministerium der Verteidigung sowie für die für Liegenschaften der verbündeten Streitkräfte zuständigen Behörden entsprechend den geltenden Abkommen.
+
 (3) Die planungsverantwortliche Stelle kann außerdem beteiligen:
 
 1. bestehende sowie ihr bekannte potenzielle Produzenten von Wärme aus erneuerbaren Energien oder von unvermeidbarer Abwärme, wenn die Wärme oder Abwärme in ein Wärmenetz innerhalb des beplanten Gebiets eingespeist wird oder hierzu geeignet ist,
@@ -148,7 +204,11 @@ Die planungsverantwortliche Stelle führt die Wärmeplanung nach Maßgabe der fo
 
 5. an das beplante Gebiet angrenzende Gemeinden oder Gemeindeverbände,
 
-6. andere Gemeinden, Gemeindeverbände, staatliche Hoheitsträger, Gebietskörperschaften, Einrichtungen der sozialen, kulturellen oder sonstigen Daseinsvorsorge, öffentliche oder private Unternehmen der Immobilienwirtschaft sowie die für das beplante Gebiet zuständigen Handwerkskammern, a)die für die Dekarbonisierung der Wärmeversorgung im beplanten Gebiet oder für den Aus- oder Umbau der hierfür notwendigen Infrastruktur nach Einschätzung der planungsverantwortlichen Stelle einen Beitrag leisten können oder hierfür von Bedeutung sind oderb)deren Interessen in sonstiger Weise von der Wärmeplanung betroffen sind, die für die Dekarbonisierung der Wärmeversorgung im beplanten Gebiet oder für den Aus- oder Umbau der hierfür notwendigen Infrastruktur nach Einschätzung der planungsverantwortlichen Stelle einen Beitrag leisten können oder hierfür von Bedeutung sind oder deren Interessen in sonstiger Weise von der Wärmeplanung betroffen sind,
+6. andere Gemeinden, Gemeindeverbände, staatliche Hoheitsträger, Gebietskörperschaften, Einrichtungen der sozialen, kulturellen oder sonstigen Daseinsvorsorge, öffentliche oder private Unternehmen der Immobilienwirtschaft sowie die für das beplante Gebiet zuständigen Handwerkskammern,
+
+a) die für die Dekarbonisierung der Wärmeversorgung im beplanten Gebiet oder für den Aus- oder Umbau der hierfür notwendigen Infrastruktur nach Einschätzung der planungsverantwortlichen Stelle einen Beitrag leisten können oder hierfür von Bedeutung sind oder
+
+b) deren Interessen in sonstiger Weise von der Wärmeplanung betroffen sind,
 
 7. weitere juristische Personen oder Personengesellschaften, insbesondere Erneuerbare-Energie-Gemeinschaften im Sinne des Artikels 2 Satz 2 Nummer 16 der Richtlinie (EU) 2018/2001, sofern deren Interessen durch die Wärmeplanung erheblich berührt werden oder deren Beteiligung für die Durchführung der Wärmeplanung einen erheblichen Mehrwert bietet.
 
@@ -168,7 +228,7 @@ Die planungsverantwortliche Stelle führt die Wärmeplanung nach Maßgabe der fo
 
 (1) Die planungsverantwortliche Stelle hat nach § 13 Absatz 1 Satz 1 des Bundes-Klimaschutzgesetzes vom 12. Dezember 2019 (BGBl. I S. 2513) in der jeweils geltenden Fassung bei der Wärmeplanung den Zweck des Bundes-Klimaschutzgesetzes und die zu seiner Erfüllung festgelegten Ziele zu berücksichtigen.
 
-(2) Die planungsverantwortliche Stelle berücksichtigt vorliegende Planungen gemäß § 8 Absatz 1, von der Bundesnetzagentur genehmigte verbindliche Fahrpläne gemäß § 71k Absatz 1 Nummer 2 des Gebäudeenergiegesetzes, Transformationspläne oder Machbarkeitsstudien im Sinne der Richtlinie für die Bundesförderung für effiziente Wärmenetze – „BEW“ vom 1. August 2022 (BAnz AT 18.08.2022 B1) sowie bestehende oder in Erstellung befindliche Wärmenetzausbau- und -dekarbonisierungsfahrpläne nach § 32 dieses Gesetzes.
+(2) Die planungsverantwortliche Stelle berücksichtigt vorliegende Planungen gemäß § 8 Absatz 1, Transformationspläne oder Machbarkeitsstudien im Sinne der Richtlinie für die Bundesförderung für effiziente Wärmenetze – „BEW“ vom 1. August 2022 (BAnz AT 18.08.2022 B1) sowie bestehende oder in Erstellung befindliche Wärmenetzausbau- und -dekarbonisierungsfahrpläne nach § 32 dieses Gesetzes.
 
 (3) Die planungsverantwortliche Stelle beachtet die allgemeinen physikalischen, technischen und energiewirtschaftlichen Grundsätze sowie wissenschaftlich fundierte Annahmen zur Energieträgerverfügbarkeit.
 
@@ -182,7 +242,7 @@ Die planungsverantwortliche Stelle führt die Wärmeplanung nach Maßgabe der fo
 
 (3) Die planungsverantwortliche Stelle darf zum Zweck der Wärmeplanung erforderliche Daten, die bei Statistikämtern, in Plattformen von Bundes- oder Landesbehörden sowie im Gebäuderegister, im Grundbuch, im Liegenschaftskataster oder in sonstigen öffentlichen oder für die planungsverantwortliche Stelle zugänglichen Datenbanken oder Netzwerken vorliegen oder vorhanden sind, erheben, soweit gesetzliche Bestimmungen nicht entgegenstehen. Die Erhebung nach Satz 1 geht einer Erhebung bei anderen auskunftspflichtigen Stellen vor.
 
-(4) Daten zu Heizungsanlagen und Wärmenetzen, die der Versorgung von Gebäuden im Sinne des § 71 Absatz 7 des Gebäudeenergiegesetzes dienen, dürfen nur mit Zustimmung des Bundesministeriums der Verteidigung für Liegenschaften im Geschäftsbereich des Bundesministeriums der Verteidigung verarbeitet werden. Für Liegenschaften verbündeter Streitkräfte bedarf es der Zustimmung der jeweils zuständigen Bundesbehörde entsprechend den geltenden Abkommen. Die Zustimmung gilt als erteilt, wenn das Bundesministerium der Verteidigung oder die für die Erteilung der Zustimmung für Liegenschaften verbündeter Streitkräfte zuständige Bundesbehörde der Datenverarbeitung nicht innerhalb von zwei Monaten schriftlich gegenüber der planungsverantwortlichen Stelle widersprochen hat.
+(4) Daten zu Heizungsanlagen und Wärmenetzen, die der ausschließlichen Versorgung von Gebäuden, die im Eigentum des Bundes, der verbündeten Streitkräfte oder einer Gesellschaft mit Beteiligung des Bundes stehen und der Landes- und Bündnisverteidigung dienen, dürfen nur mit Zustimmung des Bundesministeriums der Verteidigung für Liegenschaften im Geschäftsbereich des Bundesministeriums der Verteidigung verarbeitet werden. Für Liegenschaften verbündeter Streitkräfte bedarf es der Zustimmung der jeweils zuständigen Bundesbehörde entsprechend den geltenden Abkommen. Die Zustimmung gilt als erteilt, wenn das Bundesministerium der Verteidigung oder die für die Erteilung der Zustimmung für Liegenschaften verbündeter Streitkräfte zuständige Bundesbehörde der Datenverarbeitung nicht innerhalb von zwei Monaten schriftlich gegenüber der planungsverantwortlichen Stelle widersprochen hat.
 
 (5) Die Verarbeitung der nach den Absätzen 1 bis 4 erhobenen Daten zu anderen Zwecken als denjenigen, zu denen die Daten ursprünglich erhoben wurden, und ihre Weitergabe ist zulässig, soweit es sich nicht um personenbezogene Daten handelt und dies zur Erfüllung im öffentlichen Interesse liegender Aufgaben erforderlich ist, insbesondere zur
 
@@ -198,7 +258,15 @@ Die planungsverantwortliche Stelle führt die Wärmeplanung nach Maßgabe der fo
 
 1. Behörden des Bundes oder der Länder,
 
-2. Betreiber a)eines Energieversorgungsnetzes nach § 3 Nummer 10 des Energiewirtschaftsgesetzes,b)einer Messstelle im Sinne von § 3 Nummer 73 des Energiewirtschaftsgesetzes oder § 2 Satz 1 Nummer 12 des Messstellenbetriebsgesetzes,c)eines Energieversorgungsunternehmens im Sinne des § 3 Nummer 39 des Energiewirtschaftsgesetzes,d)eines Wärmenetzes, eines Energieversorgungsnetzes nach § 3 Nummer 10 des Energiewirtschaftsgesetzes, einer Messstelle im Sinne von § 3 Nummer 73 des Energiewirtschaftsgesetzes oder § 2 Satz 1 Nummer 12 des Messstellenbetriebsgesetzes, eines Energieversorgungsunternehmens im Sinne des § 3 Nummer 39 des Energiewirtschaftsgesetzes, eines Wärmenetzes,
+2. Betreiber
+
+a) eines Energieversorgungsnetzes nach § 3 Nummer 10 des Energiewirtschaftsgesetzes,
+
+b) einer Messstelle im Sinne von § 3 Nummer 73 des Energiewirtschaftsgesetzes oder § 2 Satz 1 Nummer 12 des Messstellenbetriebsgesetzes,
+
+c) eines Energieversorgungsunternehmens im Sinne des § 3 Nummer 39 des Energiewirtschaftsgesetzes,
+
+d) eines Wärmenetzes,
 
 3. der bevollmächtigte Bezirksschornsteinfeger im Sinne des § 8 des Schornsteinfeger-Handwerksgesetzes vom 26. November 2008 (BGBl. I S. 2242), das zuletzt durch Artikel 2 Absatz 10 des Gesetzes vom 20. Dezember 2022 (BGBl. I S. 2752) geändert worden ist, oder
 
@@ -213,6 +281,8 @@ Die planungsverantwortliche Stelle führt die Wärmeplanung nach Maßgabe der fo
 (5) Daten, die die Bundeswehr, verbündete Streitkräfte oder von diesen Stellen beauftragte Stellen einschließlich deren Liegenschaften betreffen, dürfen nur mit Zustimmung des Bundesministeriums der Verteidigung für Liegenschaften im Geschäftsbereich des Bundesministeriums der Verteidigung oder für Liegenschaften verbündeter Streitkräfte mit Zustimmung der jeweils zuständigen Bundesbehörde entsprechend den geltenden Abkommen erhoben werden. Die Zustimmung gilt als erteilt, wenn das Bundesministerium der Verteidigung oder die für die Erteilung der Zustimmung für Liegenschaften verbündeter Streitkräfte zuständige Bundesbehörde der Datenerhebung nicht innerhalb von zwei Monaten schriftlich gegenüber der planungsverantwortlichen Stelle widersprochen hat.
 
 (6) Kommt ein Auskunftspflichtiger seiner Verpflichtung nach diesem Gesetz nicht nach, so kann die planungsverantwortliche Stelle ihm gegenüber die zur Einhaltung der Verpflichtungen erforderlichen Maßnahmen unter Fristsetzung anordnen. Hinsichtlich den nach Absatz 1 Nummer 1 und 3 Auskunftspflichtigen hat die planungsverantwortliche Stelle die aufsichtführende Stelle zu ersuchen, entsprechende Maßnahmen anzuordnen.
+
+> (+++ § 11 Abs. 4: Zur Anwendung vgl. § 8 Abs. 1 +++) (+++ § 11 Abs. 4 Satz 1: Zur Anwendung vgl. § 34a Satz 1 +++)
 
 ### § 12 — Anforderungen an die Datenverarbeitung
 
@@ -278,7 +348,7 @@ Die planungsverantwortliche Stelle führt die Wärmeplanung nach Maßgabe der fo
 
 (3) Ein beplantes Gebiet oder Teilgebiet eignet sich in der Regel mit hoher Wahrscheinlichkeit nicht für eine Versorgung durch ein Wasserstoffnetz, wenn
 
-1. in dem beplanten Gebiet oder Teilgebiet derzeit kein Gasnetz besteht und entweder keine konkreten Anhaltspunkte für eine dezentrale Erzeugung, Speicherung und Nutzung von Wasserstoff vorliegen oder die Versorgung eines neuen Wasserstoffverteilnetzes über darüberliegende Netzebenen nicht sichergestellt erscheint im Sinne des § 71k Absatz 3 Nummer 1 des Gebäudeenergiegesetzes oder
+1. in dem beplanten Gebiet oder Teilgebiet derzeit kein Gasnetz besteht und entweder keine konkreten Anhaltspunkte für eine dezentrale Erzeugung, Speicherung und Nutzung von Wasserstoff vorliegen oder die Versorgung eines neuen Wasserstoffverteilnetzes über darüberliegende Netzebenen nicht sichergestellt erscheint oder
 
 2. in dem beplanten Gebiet oder Teilgebiet ein Gasnetz besteht, aber insbesondere aufgrund der räumlichen Lage, der Abnehmerstruktur des beplanten Gebiets oder Teilgebiets und des voraussichtlichen Wärmebedarfs davon ausgegangen werden kann, dass die künftige Versorgung über ein Wasserstoffnetz mit hoher Wahrscheinlichkeit nicht wirtschaftlich sein wird.
 
@@ -322,7 +392,7 @@ Die planungsverantwortliche Stelle führt die Wärmeplanung nach Maßgabe der fo
 
 (3) Die Einteilung des beplanten Gebiets in voraussichtliche Wärmeversorgungsgebiete erfolgt für die Betrachtungszeitpunkte der Jahre 2030, 2035 und 2040.
 
-(4) Der Betreiber eines bestehenden Wärmenetzes oder eines Gasverteilernetzes oder der potenzielle Betreiber nach § 7 Absatz 2 Satz 1 Nummer 3 kann der planungsverantwortlichen Stelle nach Maßgabe der nachstehenden Bestimmungen einen Vorschlag für die Versorgung des beplanten Teilgebiets mittels eines Wärmenetzes oder eines Wasserstoffnetzes vorlegen. Darin stellt er die Annahmen und Berechnungen, die dem Vorschlag zu Grunde liegen, nachvollziehbar und transparent dar. Ein Vorschlag nach Satz 1 soll spätestens sechs Monate nach Veröffentlichung eines Beschlusses oder einer Entscheidung nach § 13 Absatz 1 Satz 1 Nummer 1 vorgelegt werden. Legt der Betreiber eines bestehenden Wärmenetzes oder der potenzielle Betreiber eines Wärmenetzes einen Vorschlag für eine Versorgung des beplanten Teilgebiets über ein Wärmenetz vor, stellt er sicher, dass der Vorschlag im Einklang mit einem vorliegenden oder in Erstellung befindlichen Wärmenetzausbau- und -dekarbonisierungsfahrplan im Sinne von § 32 steht. Legt der Betreiber eines bestehenden Gasverteilernetzes oder der potenzielle Betreiber eines Wasserstoffnetzes einen Vorschlag für eine Versorgung des beplanten Teilgebiets über ein Wasserstoffnetz vor, stellt er sicher, dass der Vorschlag im Einklang mit einem vorliegenden oder in Erstellung befindlichen verbindlichen Fahrplan im Sinne von § 71k Absatz 1 Nummer 2 des Gebäudeenergiegesetzes steht.
+(4) Der Betreiber eines bestehenden Wärmenetzes oder eines Gasverteilernetzes oder der potenzielle Betreiber nach § 7 Absatz 2 Satz 1 Nummer 3 kann der planungsverantwortlichen Stelle nach Maßgabe der nachstehenden Bestimmungen einen Vorschlag für die Versorgung des beplanten Teilgebiets mittels eines Wärmenetzes oder eines Wasserstoffnetzes vorlegen. Darin stellt er die Annahmen und Berechnungen, die dem Vorschlag zu Grunde liegen, nachvollziehbar und transparent dar. Ein Vorschlag nach Satz 1 soll spätestens sechs Monate nach Veröffentlichung eines Beschlusses oder einer Entscheidung nach § 13 Absatz 1 Satz 1 Nummer 1 vorgelegt werden. Legt der Betreiber eines bestehenden Wärmenetzes oder der potenzielle Betreiber eines Wärmenetzes einen Vorschlag für eine Versorgung des beplanten Teilgebiets über ein Wärmenetz vor, stellt er sicher, dass der Vorschlag im Einklang mit einem vorliegenden oder in Erstellung befindlichen Wärmenetzausbau- und -dekarbonisierungsfahrplan im Sinne von § 32 steht. Legt der Betreiber eines bestehenden Gasverteilernetzes oder der potenzielle Betreiber eines Wasserstoffnetzes einen Vorschlag für eine Versorgung des beplanten Teilgebiets über ein Wasserstoffnetz vor, stellt er sicher, dass der Vorschlag im Einklang mit einem vorliegenden oder in Erstellung befindlichen Gasverteilnetzentwicklungsplan steht.
 
 (5) Zusätzlich zu den voraussichtlichen Wärmeversorgungsgebieten soll die planungsverantwortliche Stelle beplante Teilgebiete mit erhöhtem Energieeinsparpotenzial darstellen. Diese Gebiete kann sie darstellen als
 
@@ -350,7 +420,7 @@ Die planungsverantwortliche Stelle führt die Wärmeplanung nach Maßgabe der fo
 
 (2) Die planungsverantwortliche Stelle kann gemeinsam mit den in § 7 Absatz 1, 2 oder Absatz 3 genannten Personen oder anderen Dritten Umsetzungsmaßnahmen im Sinne des Absatzes 1 identifizieren. Zur Umsetzung von nach Satz 1 identifizierten Maßnahmen kann die planungsverantwortliche Stelle entsprechende Vereinbarungen mit den betroffenen Personen oder Dritten abschließen. Die Vorschriften des Teils 1 des Gesetzes gegen Wettbewerbsbeschränkungen sowie die Artikel 101 und 102 des Vertrags über die Arbeitsweise der Europäischen Union (ABl. C 326 vom 26.10.2012, S. 47) bleiben unberührt.
 
-### § 21 — Anforderungen an einen Wärmeplan für ein Gemeindegebiet mit mehr als 45 000 Einwohnern
+### § 21 — Anforderungen an einen Wärmeplan für ein Gemeindegebiet mit mehr als 45 000 Einwohnern
 
 Ein Wärmeplan für ein Gemeindegebiet, in dem zum 1. Januar 2024 mehr als 45 000 Einwohner gemeldet sind, soll
 
@@ -396,51 +466,49 @@ Durch Landesrecht kann bestimmt werden, dass die planungsverantwortliche Stelle 
 
 (3) Die Pflicht zur Fortschreibung des Wärmeplans ist für einen bestehenden Wärmeplan nach § 5 mit der Maßgabe anzuwenden, dass die Vorgaben dieses Gesetzes im Rahmen der nach dem jeweiligen Landesrecht vorgesehenen ersten Fortschreibung eines bestehenden Wärmeplans, spätestens ab dem 1. Juli 2030, zu berücksichtigen sind. Satz 1 ist nicht anzuwenden für auf Grundlage eines Wärmeplans beschlossene Maßnahmen oder Projekte, mit deren Umsetzung am 1. Januar 2024 bereits begonnen wurde.
 
-## Abschnitt 6: Entscheidung über die Ausweisung von Gebieten im Sinne des Gebäudeenergiegesetzes; Transformation von Gasnetzen
+## Abschnitt 6: Entscheidung über die Ausweisung von Gebieten; Transformation von Gasnetzen
 
 ### § 26 — Entscheidung über die Ausweisung als Gebiet zum Neu- oder Ausbau von Wärmenetzen oder als Wasserstoffnetzausbaugebiet
 
-(1) Unter Berücksichtigung der Ergebnisse der Wärmeplanung nach § 23 und unter Abwägung der berührten öffentlichen und privaten Belange gegen- und untereinander kann die planungsverantwortliche Stelle oder eine andere durch Landesrecht hierzu bestimmte Stelle eine Entscheidung über die Ausweisung eines Gebiets zum Neu- oder Ausbau von Wärmenetzen oder als Wasserstoffnetzausbaugebiet nach § 71 Absatz 8 Satz 3 oder nach § 71k Absatz 1 Nummer 1 des Gebäudeenergiegesetzes treffen. Die Entscheidung erfolgt grundstücksbezogen.
+(1) Unter Berücksichtigung der Ergebnisse der Wärmeplanung nach § 23 und unter Abwägung der berührten öffentlichen und privaten Belange gegen- und untereinander kann die planungsverantwortliche Stelle oder eine andere durch Landesrecht hierzu bestimmte Stelle eine Entscheidung über die Ausweisung eines Gebiets zum Neu- oder Ausbau von Wärmenetzen oder als Wasserstoffnetzausbaugebiet treffen. Die Entscheidung erfolgt grundstücksbezogen.
 
 (2) Ein Anspruch auf Einteilung eines Grundstücks zu einem Gebiet nach Absatz 1 besteht nicht.
 
 (3) Die Vorschriften des Gesetzes über die Umweltverträglichkeitsprüfung in der Fassung der Bekanntmachung vom 18. März 2021 (BGBl. I S. 540), das zuletzt durch Artikel 2 des Gesetzes vom 20. Dezember 2023 (BGBl. 2023 I Nr. 394) geändert worden ist, über die Durchführung einer Strategischen Umweltprüfung bleiben unberührt.
 
-(4) Abweichend von Absatz 1 sind im Falle eines bestehenden Wärmeplans im Sinne von § 5 bei der Entscheidung nach Absatz 1 anstelle der Ergebnisse der Wärmeplanung nach § 23 die Ergebnisse dieses bestehenden Wärmeplans zu berücksichtigen. Sofern ein Wärmeplan nach § 5 besteht, steht dieser einem auf der Grundlage einer bundesgesetzlichen Regelung erstellten Wärmeplan im Sinne des § 71 Absatz 8 Satz 3 oder des § 71k Absatz 1 Nummer 1 des Gebäudeenergiegesetzes gleich. Im Falle eines bestehenden Wärmeplans nach § 5 darf die planungsverantwortliche Stelle die Entscheidung nach Absatz 1 vor dem Ablauf des 30. Juni 2028 nur dann treffen, wenn sie den Wärmeplan auf Anpassungsbedarf im Hinblick auf die Ausweisung eines oder mehrerer Wasserstoffnetzausbaugebiete überprüft hat. Die planungsverantwortliche Stelle kann für die Entscheidung nach Absatz 1 bei Bedarf ergänzende Ermittlungen heranziehen.
+(4) Abweichend von Absatz 1 sind im Falle eines bestehenden Wärmeplans im Sinne von § 5 bei der Entscheidung nach Absatz 1 anstelle der Ergebnisse der Wärmeplanung nach § 23 die Ergebnisse dieses bestehenden Wärmeplans zu berücksichtigen. Sofern ein Wärmeplan nach § 5 besteht, steht dieser einem auf der Grundlage einer bundesgesetzlichen Regelung erstellten Wärmeplan gleich. Im Falle eines bestehenden Wärmeplans nach § 5 darf die planungsverantwortliche Stelle die Entscheidung nach Absatz 1 vor dem Ablauf des 30. Juni 2028 nur dann treffen, wenn sie den Wärmeplan auf Anpassungsbedarf im Hinblick auf die Ausweisung eines oder mehrerer Wasserstoffnetzausbaugebiete überprüft hat. Die planungsverantwortliche Stelle kann für die Entscheidung nach Absatz 1 bei Bedarf ergänzende Ermittlungen heranziehen.
 
 ### § 27 — Rechtswirkung der Entscheidung
 
-(1) Bei der Entscheidung über die Ausweisung als Gebiet zum Neu- oder Ausbau von Wärmenetzen oder als Wasserstoffnetzausbaugebiet nach § 26 handelt es sich um eine Entscheidung nach § 71 Absatz 8 Satz 3 und § 71k Absatz 1 Nummer 1 des Gebäudeenergiegesetzes.
+(1) Die Entscheidung über die Ausweisung eines Gebiets als Gebiet zum Neu- oder Ausbau von Wärmenetzen oder als Wasserstoffnetzausbaugebiet bewirkt keine Pflicht, eine bestimmte Wärmeversorgungsart tatsächlich zu nutzen oder eine bestimmte Wärmeversorgungsinfrastruktur zu errichten, auszubauen oder zu betreiben.
 
-(2) Die Entscheidung über die Ausweisung eines Gebiets als Gebiet zum Neu- oder Ausbau von Wärmenetzen oder als Wasserstoffnetzausbaugebiet bewirkt keine Pflicht, eine bestimmte Wärmeversorgungsart tatsächlich zu nutzen oder eine bestimmte Wärmeversorgungsinfrastruktur zu errichten, auszubauen oder zu betreiben.
-
-(3) Entscheidungen über die Ausweisung als Gebiet zum Neu- oder Ausbau von Wärmenetzen oder als Wasserstoffnetzausbaugebiet sind zu berücksichtigen in Abwägungs- und Ermessensentscheidungen bei
+(2) Entscheidungen über die Ausweisung als Gebiet zum Neu- oder Ausbau von Wärmenetzen oder als Wasserstoffnetzausbaugebiet sind zu berücksichtigen in Abwägungs- und Ermessensentscheidungen bei
 
 1. einer Aufstellung, Änderung, Ergänzung oder Aufhebung eines Bauleitplans und
 
 2. einer anderen flächenbedeutsamen Planung oder Maßnahme einer öffentlichen Stelle oder von einer Person des Privatrechts in Wahrnehmung öffentlicher Aufgaben.
 
-(4) Die planungsrechtliche Zulässigkeit und die Genehmigung von Vorhaben zur Umsetzung der Ergebnisse der Wärmeplanung sowie der Entscheidung nach § 26 Absatz 1 richten sich nach den für das jeweilige Vorhaben geltenden rechtlichen Grundlagen.
+(3) Die planungsrechtliche Zulässigkeit und die Genehmigung von Vorhaben zur Umsetzung der Ergebnisse der Wärmeplanung sowie der Entscheidung nach § 26 Absatz 1 richten sich nach den für das jeweilige Vorhaben geltenden rechtlichen Grundlagen.
 
 ### § 28 — Transformation von Gasverteilernetzen
 
-(1) Zum Zweck der Information eines Gebäudeeigentümers, der nach § 71f des Gebäudeenergiegesetzes eine Heizungsanlage mit grünem Methan, das ihm über ein netzgebundenes System geliefert wird oder werden soll, betreibt oder künftig betreiben will, kann die planungsverantwortliche Stelle im Wärmeplan darstellen, welches Grundstück an einem bestehenden oder in Planung befindlichen Gasverteilernetz anliegt.
-
-(2) Die planungsverantwortliche Stelle bestimmt für jedes beplante Teilgebiet, das nach § 18 Absatz 1 als Prüfgebiet nach § 3 Absatz 1 Nummer 10 ausgewiesen wurde und in dem ein Gasverteilernetz besteht oder ein künftiges Gasverteilernetz geplant ist, die Eignung für eine Versorgung mit grünem Methan im Zieljahr und stellt hierzu die Eignungsstufe entsprechend § 19 Absatz 2 Satz 2 dar. Die Einteilung in eine Eignungsstufe im Sinne von § 19 Absatz 2 Satz 2 Nummer 1 oder Nummer 2 setzt voraus, dass die Versorgung im Zieljahr mit grünem Methan insbesondere
+(1) Die planungsverantwortliche Stelle bestimmt für jedes beplante Teilgebiet, das nach § 18 Absatz 1 als Prüfgebiet nach § 3 Absatz 1 Nummer 10 ausgewiesen wurde und in dem ein Gasverteilernetz besteht oder ein künftiges Gasverteilernetz geplant ist, die Eignung für eine Versorgung mit grünem Methan im Zieljahr und stellt hierzu die Eignungsstufe entsprechend § 19 Absatz 2 Satz 2 dar. Die Einteilung in eine Eignungsstufe im Sinne von § 19 Absatz 2 Satz 2 Nummer 1 oder Nummer 2 setzt voraus, dass die Versorgung im Zieljahr mit grünem Methan insbesondere
 
 1. in Übereinstimmung mit den Netzentwicklungsplänen der Fernleitungsebene und den Planungen der Betreiber der vorgelagerten Gasverteilernetzen steht oder
 
 2. der Betreiber des Gasverteilernetzes oder des künftigen Gasverteilernetzes darlegt, wie ausreichend grünes Methan produziert und gespeichert werden kann.
 
-(3) Der Betreiber eines bestehenden Gasverteilernetzes hat der zuständigen planungsverantwortlichen Stelle unaufgefordert mitzuteilen, sobald er beschließt,
+Der Betreiber des Gasverteilernetzes hat der planungsverantwortlichen Stelle alle für die Einteilung relevanten Planungen und Unterlagen vorzulegen.
+
+(2) Der Betreiber eines bestehenden Gasverteilernetzes hat der zuständigen planungsverantwortlichen Stelle unaufgefordert mitzuteilen, sobald er beschließt,
 
 1. sein Verteilernetz oder Teile seines Verteilernetzes vom vorgelagerten Fernleitungs- oder Verteilernetz zu entkoppeln oder
 
 2. in Gebieten oder Teilgebieten den Neuanschluss von Kunden oder die Versorgung mit Gas einzuschränken oder einzustellen.
 
-(4) Die Informationen nach Absatz 3 sind im Rahmen der Wärmeplanung zu berücksichtigen.
+(3) Die Informationen nach Absatz 2 sind im Rahmen der Wärmeplanung zu berücksichtigen.
 
-(5) Die planungsverantwortliche Stelle meldet den für das Zieljahr erwarteten Bedarf an grünem Methan, der mit der Einstufung nach Absatz 2 verbunden ist, an die nach Landesrecht zuständige Stelle. Die nach Landesrecht zuständige Stelle prüft alle fünf Jahre, erstmalig ab dem 1. Januar 2030, ob die ihr übermittelten Bedarfe durch verfügbare Potenziale gedeckt werden können. Bei der Ermittlung der verfügbaren Potenziale ist davon auszugehen, dass die im Vorjahr der Planungserstellung oder im Vorjahr der Fortschreibung für die Stromerzeugung eingesetzten gasförmigen Biomasse-Brennstoffe auch weiterhin zur Stromerzeugung verwendet werden. Die Vorgaben des § 71f Absatz 4 des Gebäudeenergiegesetzes sind entsprechend anzuwenden. Sollte sich eine erhebliche Lücke abzeichnen, informiert die nach Landesrecht zuständige Stelle die betroffenen planungsverantwortlichen Stellen. Diese müssen den Sachverhalt bei der nächsten Fortschreibung ihres jeweiligen Wärmeplans berücksichtigen.
+(4) Die planungsverantwortliche Stelle meldet den für das Zieljahr erwarteten Bedarf an grünem Methan, der mit der Einstufung nach Absatz 1 verbunden ist, an die nach Landesrecht zuständige Stelle. Die nach Landesrecht zuständige Stelle prüft alle fünf Jahre, erstmalig ab dem 1. Januar 2030, ob die ihr übermittelten Bedarfe durch verfügbare Potenziale gedeckt werden können. Bei der Ermittlung der verfügbaren Potenziale ist davon auszugehen, dass die im Vorjahr der Planungserstellung oder im Vorjahr der Fortschreibung für die Stromerzeugung eingesetzten gasförmigen Biomasse-Brennstoffe auch weiterhin zur Stromerzeugung verwendet werden. Die Vorgaben des § 39i Absatz 1 des Erneuerbare-Energien-Gesetzes sind entsprechend anzuwenden. Sollte sich eine erhebliche Lücke abzeichnen, informiert die nach Landesrecht zuständige Stelle die betroffenen planungsverantwortlichen Stellen. Diese müssen den Sachverhalt bei der nächsten Fortschreibung ihres jeweiligen Wärmeplans berücksichtigen.
 
 ## Teil 3: Anforderungen an Betreiber von Wärmenetzen
 
@@ -458,6 +526,14 @@ Durch Landesrecht kann bestimmt werden, dass die planungsverantwortliche Stelle 
 
 2. die vorläufige oder endgültige Stilllegung einer Anlage oder von Teilkapazitäten einer Anlage nicht mit den Anforderungen nach § 13b des Energiewirtschaftsgesetzes im Einklang steht und die Vorgaben nach Absatz 1 aus diesem Grund nicht eingehalten werden können.
 
+Eine Fristverlängerung nach Satz 1 setzt voraus, dass
+
+1. ein Wärmenetzausbau- und -dekarbonisierungsfahrplan nach § 32 vorliegt,
+
+2. der Wärmenetzbetreiber darlegt, wie die Vorgaben des Absatzes 1 im Rahmen der Fristverlängerung erreicht werden, und
+
+3. die Einhaltung der Vorgaben nach § 31 nicht gefährdet ist.
+
 (3) Abweichend von Absatz 1 Nummer 1 muss die jährliche Nettowärmeerzeugung für ein Wärmenetz bis zum Ablauf des 31. Dezember 2034 zu einem Anteil von mindestens 30 Prozent aus erneuerbaren Energien, unvermeidbarer Abwärme oder einer Kombination hieraus gespeist werden, wenn der Wärmenetzbetreiber eine komplexe Maßnahme umsetzt, die für die geplante Dekarbonisierung erforderlich ist, und darlegt, dass eine Realisierung aufgrund von aufwändigen Planungs- und Genehmigungsverfahren nicht zu dem in Absatz 1 Nummer 1 genannten Zeitpunkt möglich wäre. Eine Maßnahme ist insbesondere komplex, wenn
 
 1. eine Genehmigung nach dem Bundesberggesetz vom 13. August 1980 (BGBl. I S. 1310), das zuletzt durch Artikel 4 des Gesetzes vom 22. März 2023 (BGBl. 2023 I Nr. 88) geändert worden ist, erforderlich ist,
@@ -465,6 +541,8 @@ Durch Landesrecht kann bestimmt werden, dass die planungsverantwortliche Stelle 
 2. eine Genehmigung nach dem Wasserhaushaltsgesetz erforderlich ist und die Erlaubnis oder Bewilligung nicht innerhalb von zwei Jahren erfolgt oder
 
 3. Investitionen im Umfang von mindestens 150 Millionen Euro durchgeführt werden.
+
+Der Wärmenetzbetreiber muss die komplexe Maßnahme der nach Landesrecht zuständigen Behörde bis zum Ablauf des 31. Dezember 2026 anzeigen und bis zum Ablauf des 31. Dezember 2027 mit dem Bau begonnen haben. Die nach Landesrecht zuständige Behörde kann die Vorlage entsprechender Unterlagen und Dokumente verlangen.
 
 (4) Absatz 1 Nummer 1 ist nicht anzuwenden auf ein Wärmenetz, das nahezu ausschließlich der Versorgung gewerblicher oder industrieller Verbraucher mit Prozesswärme dient.
 
@@ -474,7 +552,7 @@ Durch Landesrecht kann bestimmt werden, dass die planungsverantwortliche Stelle 
 
 (7) Der an das Wärmenetz angeschlossene Kunde kann vom Betreiber des Wärmenetzes einen geeigneten Nachweis über die Einhaltung der Anforderungen nach Absatz 1 oder eine vorliegende Befreiung nach den Absätzen 2, 3, 4 oder 5 verlangen. Ein Kunde, der an ein Wärmenetz angeschlossen ist, das nicht den Anforderungen der vorstehenden Absätze entspricht, hat das Recht, sich von dem Wärmenetz abzukoppeln, um sich mit Wärme aus erneuerbaren Energien, unvermeidbarer Abwärme oder einer Kombination hieraus zu versorgen. Das Abkopplungsrecht besteht nicht, wenn die Anforderungen nach Absatz 1 nur vorübergehend unterschritten oder absehbar erreicht werden. Regelungen zu einem Anschluss- und Benutzungszwang zum Zweck des Klima- und Ressourcenschutzes sind hiervon unberührt.
 
-(8) § 71 Absatz 7 des Gebäudeenergiegesetzes ist im Hinblick auf die Anforderungen nach Absatz 1 für Wärmenetze entsprechend anzuwenden.
+(8) Die Anforderungen nach Absatz 1 sind nicht für ein Wärmenetz anzuwenden, das der ausschließlichen Versorgung von Gebäuden dient, die im Eigentum des Bundes, der verbündeten Streitkräfte oder einer Gesellschaft mit Beteiligung des Bundes stehen und der Landes- und Bündnisverteidigung dienen.
 
 (9) Die Länder können abweichend von Absatz 1 höhere Anteile an erneuerbarer Wärme oder unvermeidbarer Abwärme an der jährlichen Nettowärmeerzeugung in Wärmenetzen für die jeweils genannten Zeitpunkte festlegen.
 
@@ -506,6 +584,8 @@ Durch Landesrecht kann bestimmt werden, dass die planungsverantwortliche Stelle 
 
 2. der Transformationsplan oder die Machbarkeitsstudie vom Bundesamt für Wirtschaft und Ausfuhrkontrolle durch bestandskräftigen Förderbescheid auf einen Antrag nach Nummer 4.2 (Modul 2) der Richtlinie für die Bundesförderung für effiziente Wärmenetze – „BEW“ vom 1. August 2022 (BAnz AT 18.08.2022 B1) beim Bundesamt für Wirtschaft und Ausfuhrkontrolle spätestens bis zum Ablauf des 31. Dezember 2026 gebilligt wird.
 
+Absatz 1 Satz 3 und 4 ist entsprechend anzuwenden.
+
 (3) Die Pflicht nach Absatz 1 ist nicht anzuwenden für den Betreiber eines Wärmenetzes, das eine Länge von 1 Kilometer nicht überschreitet. Für den Betreiber eines Wärmenetzes, das eine Länge von 10 Kilometern nicht überschreitet und zum in Absatz 1 genannten Zeitpunkt bereits zu einem Anteil von mindestens 65 Prozent mit Wärme aus erneuerbaren Energien, aus unvermeidbarer Abwärme oder einer Kombination hieraus gespeist wird, ist Absatz 1 mit der Maßgabe anzuwenden, dass auf die Darstellungen nach Anlage 3 Abschnitt II bis IV verzichtet werden kann.
 
 (4) Daten, die die Bundeswehr, verbündete Streitkräfte oder von diesen beauftragte Stellen einschließlich deren Liegenschaften betreffen, oder Informationen, die Rückschlüsse zu Fähigkeiten und Verfahren der Bundeswehr und verbündeter Streitkräfte enthalten, dürfen nur mit Zustimmung des Bundesministeriums der Verteidigung für Liegenschaften im Geschäftsbereich des Bundesministeriums der Verteidigung oder für Liegenschaften verbündeter Streitkräfte nur mit Zustimmung der jeweils zuständigen Bundesbehörde entsprechend den geltenden Abkommen erhoben, verarbeitet und veröffentlicht werden. Die Zustimmung gilt als erteilt, wenn das Bundesministerium der Verteidigung oder die für die Erteilung der Zustimmung für Liegenschaften verbündeter Streitkräfte zuständige Bundesbehörde der Erhebung, Verarbeitung oder Veröffentlichung der Daten nicht innerhalb von zwei Monaten schriftlich gegenüber der planungsverantwortlichen Stelle widersprochen hat.
@@ -518,7 +598,7 @@ Durch Landesrecht kann bestimmt werden, dass die planungsverantwortliche Stelle 
 
 (1) Die Landesregierungen werden ermächtigt, die Pflicht zur Erstellung eines Wärmeplans nach § 4 Absatz 1 und zur Erfüllung der Aufgaben nach Teil 2 durch Rechtsverordnung auf Gemeinden, Gemeindeverbände oder sonstige Rechtsträger in ihrem Hoheitsgebiet zu übertragen und sie damit als planungsverantwortliche Stellen zu bestimmen. Dabei können die Landesregierungen bestimmen, dass diese die Pflicht und die Aufgaben in eigener Verantwortung wahrnehmen, soweit Bundes- oder Landesrecht nicht entgegensteht.
 
-(2) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung die nach § 26 Absatz 1 für die Entscheidung über die Ausweisung sowie über die nach § 28 Absatz 5 für die Überprüfung der übermittelten Bedarfe zuständige Stelle zu bestimmen.
+(2) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung die nach § 26 Absatz 1 für die Entscheidung über die Ausweisung sowie über die nach § 28 Absatz 4 für die Überprüfung der übermittelten Bedarfe zuständige Stelle zu bestimmen.
 
 (3) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung das vereinfachte Verfahren nach § 22 näher auszugestalten.
 
@@ -552,45 +632,153 @@ Das Bundesministerium für Wirtschaft und Energie wird erstellte Wärmepläne au
 
 6. die Notwendigkeit und der Umfang der Begrenzung des Anteils Biomasse an der jährlich erzeugten Wärmemenge in neuen Wärmenetzen nach § 30 Absatz 2.
 
+Zur Überprüfung werden die Mitteilungen der Länder nach § 34 Satz 4 genutzt.
+
 (3) Die Bundesregierung evaluiert erstmals bis zum Ablauf des 31. Dezember 2030 im Hinblick auf die Verfügbarkeit von grünem Wasserstoff, ob und zu welchem Zeitpunkt die Gleichstellung nach § 3 Absatz 3 aufgehoben werden kann. Auf Grundlage der erstmaligen Evaluierung entscheidet die Bundesregierung anschließend über die Notwendigkeit und den Zeitpunkt der weiteren Evaluierung.
 
 (4) Weitere Evaluierungen erfolgen zu den folgenden Zeitpunkten:
 
-1. im Jahr 2031 a)ob die Wärmeplanung flächendeckend und deutschlandweit durchgeführt worden ist,b)für wie viele Gebiete Entscheidungen nach § 26 Absatz 1 getroffen worden sind,c)zur Erreichung des Ziels nach § 2 Absatz 1 sowie des Zwischenziels nach § 29 Absatz 1 Nummer 1,d)die Notwendigkeit und der Umfang der Begrenzung des Anteils Biomasse an der jährlich erzeugten Wärmemenge in Wärmenetzen ab dem 1. Januar 2045 nach § 31 Absatz 2, ob die Wärmeplanung flächendeckend und deutschlandweit durchgeführt worden ist, für wie viele Gebiete Entscheidungen nach § 26 Absatz 1 getroffen worden sind, zur Erreichung des Ziels nach § 2 Absatz 1 sowie des Zwischenziels nach § 29 Absatz 1 Nummer 1, die Notwendigkeit und der Umfang der Begrenzung des Anteils Biomasse an der jährlich erzeugten Wärmemenge in Wärmenetzen ab dem 1. Januar 2045 nach § 31 Absatz 2,
+1. im Jahr 2031
+
+a) ob die Wärmeplanung flächendeckend und deutschlandweit durchgeführt worden ist,
+
+b) für wie viele Gebiete Entscheidungen nach § 26 Absatz 1 getroffen worden sind,
+
+c) zur Erreichung des Ziels nach § 2 Absatz 1 sowie des Zwischenziels nach § 29 Absatz 1 Nummer 1,
+
+d) die Notwendigkeit und der Umfang der Begrenzung des Anteils Biomasse an der jährlich erzeugten Wärmemenge in Wärmenetzen ab dem 1. Januar 2045 nach § 31 Absatz 2,
 
 2. im Jahr 2041 zur Erreichung des Zwischenziels nach § 29 Absatz 1 Nummer 2 und
 
 3. im Jahr 2045 zur Erfüllung der Vorgaben des Zieljahres nach § 31 Absatz 1.
 
-### Anlage 1 — (zu § 15)
+Zur Überprüfung werden die Mitteilungen der Länder nach § 34 Satz 4 genutzt.
+
+### Anlage 1 — (zu § 15) Daten und Informationen für die Bestandsanalyse
+
+(Fundstelle: BGBl. 2023 I Nr. 394, S. 21 - 22)
 
 Die planungsverantwortliche Stelle ist berechtigt, unter Beachtung der Bestimmungen von Teil 2 Abschnitt 3 für die Bestandsanalyse nach § 15 die folgenden Daten zu erheben:
 
 1. nach Maßgabe von § 10 Absatz 2 bei bestehender leitungsgebundener Gasversorgung die bei Mehrfamilienhäusern adressbezogenen, bei Einfamilienhäusern nur aggregiert für mindestens fünf Hausnummern und bei bestehender leitungsgebundener Wärmeversorgung die auf die Übergabestation bezogenen gemittelten jährlichen Gas- oder Wärmeverbräuche der letzten drei Jahre in Kilowattstunden pro Jahr,
 
-2. bei Mehrfamilienhäusern adressbezogene, bei Einfamilienhäusern nur aggregiert für mindestens drei Hausnummern Informationen und Daten zu dezentralen Wärmeerzeugungsanlagen mit Verbrennungstechnik a)zur Art des Wärmeerzeugers, zum Beispiel zentraler Brennwertkessel, Etagenheizung, Therme,b)zum eingesetzten Energieträger,c)zur thermischen Leistung des Wärmeerzeugers in Kilowatt, zur Art des Wärmeerzeugers, zum Beispiel zentraler Brennwertkessel, Etagenheizung, Therme, zum eingesetzten Energieträger, zur thermischen Leistung des Wärmeerzeugers in Kilowatt,
+2. bei Mehrfamilienhäusern adressbezogene, bei Einfamilienhäusern nur aggregiert für mindestens drei Hausnummern Informationen und Daten zu dezentralen Wärmeerzeugungsanlagen mit Verbrennungstechnik
 
-3. Informationen und Daten zum Gebäude, bei Mehrfamilienhäusern adressbezogenen, bei Einfamilienhäusern nur aggregiert, a)zur Lage,b)zur Nutzung,c)zur Nutzfläche sowied)zum Baujahr, zur Lage, zur Nutzung, zur Nutzfläche sowie zum Baujahr,
+a) zur Art des Wärmeerzeugers, zum Beispiel zentraler Brennwertkessel, Etagenheizung, Therme,
 
-4. im Falle von industriellen, gewerblichen oder sonstigen Unternehmen, die Wärme in ihren Prozessen einsetzen, oder unvermeidbare Abwärme erzeugen, liegenschaftsbezogene Informationen und Daten a)zum jährlichen Prozesswärmeverbrauch der letzten drei Jahre in Gigawattstunden pro Jahr, der nicht über die Daten nach Nummer 1 erhoben werden kann, jedenfalls mit Angabe zur Größenordnung in den Bandbreiten von 0,1 Gigawattstunden bis einschließlich 2,5 Gigawattstunden, mit einer Bandbreite von 0,5 Gigawattstunden von 2,5 bis 7,5 Gigawattstunden sowie mit einer Bandbreite von 2 Gigawattstunden über 7,5 Gigawattstunden,b)zu den eingesetzten Energieträgern,c)zu unvermeidbaren Abwärmemengen nach Maßgabe von § 17 Absatz 1 bis 4 des Energieeffizienzgesetzes,d)zur geplanten Transformation der Prozesswärmeversorgung und zu den hierzu vorgesehenen Maßnahmen, zum jährlichen Prozesswärmeverbrauch der letzten drei Jahre in Gigawattstunden pro Jahr, der nicht über die Daten nach Nummer 1 erhoben werden kann, jedenfalls mit Angabe zur Größenordnung in den Bandbreiten von 0,1 Gigawattstunden bis einschließlich 2,5 Gigawattstunden, mit einer Bandbreite von 0,5 Gigawattstunden von 2,5 bis 7,5 Gigawattstunden sowie mit einer Bandbreite von 2 Gigawattstunden über 7,5 Gigawattstunden, zu den eingesetzten Energieträgern, zu unvermeidbaren Abwärmemengen nach Maßgabe von § 17 Absatz 1 bis 4 des Energieeffizienzgesetzes, zur geplanten Transformation der Prozesswärmeversorgung und zu den hierzu vorgesehenen Maßnahmen,
+b) zum eingesetzten Energieträger,
 
-5. Informationen zu bereits bestehenden, konkret geplanten oder bereits genehmigten a)Wärmenetzen aa)zur Lage, die straßenbezogen zu benennen ist,bb)zur Art, dabei ist zu unterscheiden nach Wasser oder Dampf,cc)zum Jahr der Inbetriebnahme,dd)zur gesamten Wärmenachfrage in Kilowattstunden, sowohl jährlich als auch im Jahresgang,ee)zur gesamten Anschlussleistung in Kilowatt,ff)zur Auslastung bei Spitzenlast in Prozent,gg)zu Vor- und Rücklauftemperaturen in Grad Celsius, gemessen am Wärmeerzeuger,hh)zur gesamten Trassenlänge in Kilometern,ii)zur Gesamtanzahl der Anschlüsse,jj)zur Höhe der Wärmeverteilverluste,b)Wärmeerzeugern aa)zur Lage,bb)zur Art,cc)zu Energieträgern, ihrer Art und der eingesetzten Menge,dd)zu thermischer Leistung in Kilowatt,ee)zu eingespeister Wärmemenge der letzten drei Jahre in Kilowattstunden pro Jahr,ff)zu vorliegenden Transformationsplänen nach der Bundesförderung für effiziente Wärmenetze, Wärmenetzen aa)zur Lage, die straßenbezogen zu benennen ist,bb)zur Art, dabei ist zu unterscheiden nach Wasser oder Dampf,cc)zum Jahr der Inbetriebnahme,dd)zur gesamten Wärmenachfrage in Kilowattstunden, sowohl jährlich als auch im Jahresgang,ee)zur gesamten Anschlussleistung in Kilowatt,ff)zur Auslastung bei Spitzenlast in Prozent,gg)zu Vor- und Rücklauftemperaturen in Grad Celsius, gemessen am Wärmeerzeuger,hh)zur gesamten Trassenlänge in Kilometern,ii)zur Gesamtanzahl der Anschlüsse,jj)zur Höhe der Wärmeverteilverluste, zur Lage, die straßenbezogen zu benennen ist, zur Art, dabei ist zu unterscheiden nach Wasser oder Dampf, zum Jahr der Inbetriebnahme, zur gesamten Wärmenachfrage in Kilowattstunden, sowohl jährlich als auch im Jahresgang, zur gesamten Anschlussleistung in Kilowatt, zur Auslastung bei Spitzenlast in Prozent, zu Vor- und Rücklauftemperaturen in Grad Celsius, gemessen am Wärmeerzeuger, zur gesamten Trassenlänge in Kilometern, zur Gesamtanzahl der Anschlüsse, zur Höhe der Wärmeverteilverluste, Wärmeerzeugern aa)zur Lage,bb)zur Art,cc)zu Energieträgern, ihrer Art und der eingesetzten Menge,dd)zu thermischer Leistung in Kilowatt,ee)zu eingespeister Wärmemenge der letzten drei Jahre in Kilowattstunden pro Jahr,ff)zu vorliegenden Transformationsplänen nach der Bundesförderung für effiziente Wärmenetze, zur Lage, zur Art, zu Energieträgern, ihrer Art und der eingesetzten Menge, zu thermischer Leistung in Kilowatt, zu eingespeister Wärmemenge der letzten drei Jahre in Kilowattstunden pro Jahr, zu vorliegenden Transformationsplänen nach der Bundesförderung für effiziente Wärmenetze,
+c) zur thermischen Leistung des Wärmeerzeugers in Kilowatt,
 
-6. Informationen zu bereits bestehenden, konkret geplanten oder bereits genehmigten Gasnetzen, insbesondere a)zur Lage, die straßenbezogen zu benennen ist,b)zur Art, das heißt Methan oder Wasserstoff,c)zum Jahr der Inbetriebnahme, das straßenbezogen zu erfassen ist, soweit bisher dokumentiert,d)zur gesamten Gasnachfrage nach Druckebene in Kilowattstunden, sowohl jährlich als auch im Jahresgang,e)zur gesamten Anschlussleistung nach Druckebene in Kilowatt,f)zur Auslastung bei Spitzenlast in Prozent, bezogen auf das Versorgungsgebiet,g)zur gesamten Trassenlänge nach Druckebenen in Kilometern undh)zur Gesamtanzahl der Anschlüsse nach Druckebenen; zur Lage, die straßenbezogen zu benennen ist, zur Art, das heißt Methan oder Wasserstoff, zum Jahr der Inbetriebnahme, das straßenbezogen zu erfassen ist, soweit bisher dokumentiert, zur gesamten Gasnachfrage nach Druckebene in Kilowattstunden, sowohl jährlich als auch im Jahresgang, zur gesamten Anschlussleistung nach Druckebene in Kilowatt, zur Auslastung bei Spitzenlast in Prozent, bezogen auf das Versorgungsgebiet, zur gesamten Trassenlänge nach Druckebenen in Kilometern und zur Gesamtanzahl der Anschlüsse nach Druckebenen;
+3. Informationen und Daten zum Gebäude, bei Mehrfamilienhäusern adressbezogenen, bei Einfamilienhäusern nur aggregiert,
 
-7. Informationen und Daten zu bereits bestehenden, konkret geplanten oder bereits genehmigten Stromnetzen auf Hoch- und Mittelspannungsebene einschließlich der Umspannstationen auf Mittelspannung und Niederspannung, insbesondere a)zur Lage,b)zur Höhe der freien Netzanschlusskapazität sowiec)im Falle geplanter oder bereits genehmigter Vorhaben zum voraussichtlichen Zeitpunkt der Inbetriebnahme, zur Lage, zur Höhe der freien Netzanschlusskapazität sowie im Falle geplanter oder bereits genehmigter Vorhaben zum voraussichtlichen Zeitpunkt der Inbetriebnahme,
+a) zur Lage,
+
+b) zur Nutzung,
+
+c) zur Nutzfläche sowie
+
+d) zum Baujahr,
+
+4. im Falle von industriellen, gewerblichen oder sonstigen Unternehmen, die Wärme in ihren Prozessen einsetzen, oder unvermeidbare Abwärme erzeugen, liegenschaftsbezogene Informationen und Daten
+
+a) zum jährlichen Prozesswärmeverbrauch der letzten drei Jahre in Gigawattstunden pro Jahr, der nicht über die Daten nach Nummer 1 erhoben werden kann, jedenfalls mit Angabe zur Größenordnung in den Bandbreiten von 0,1 Gigawattstunden bis einschließlich 2,5 Gigawattstunden, mit einer Bandbreite von 0,5 Gigawattstunden von 2,5 bis 7,5 Gigawattstunden sowie mit einer Bandbreite von 2 Gigawattstunden über 7,5 Gigawattstunden,
+
+b) zu den eingesetzten Energieträgern,
+
+c) zu unvermeidbaren Abwärmemengen nach Maßgabe von § 17 Absatz 1 bis 4 des Energieeffizienzgesetzes,
+
+d) zur geplanten Transformation der Prozesswärmeversorgung und zu den hierzu vorgesehenen Maßnahmen,
+
+5. Informationen zu bereits bestehenden, konkret geplanten oder bereits genehmigten
+
+a) Wärmenetzen
+
+aa) zur Lage, die straßenbezogen zu benennen ist,
+
+bb) zur Art, dabei ist zu unterscheiden nach Wasser oder Dampf,
+
+cc) zum Jahr der Inbetriebnahme,
+
+dd) zur gesamten Wärmenachfrage in Kilowattstunden, sowohl jährlich als auch im Jahresgang,
+
+ee) zur gesamten Anschlussleistung in Kilowatt,
+
+ff) zur Auslastung bei Spitzenlast in Prozent,
+
+gg) zu Vor- und Rücklauftemperaturen in Grad Celsius, gemessen am Wärmeerzeuger,
+
+hh) zur gesamten Trassenlänge in Kilometern,
+
+ii) zur Gesamtanzahl der Anschlüsse,
+
+jj) zur Höhe der Wärmeverteilverluste,
+
+b) Wärmeerzeugern
+
+aa) zur Lage,
+
+bb) zur Art,
+
+cc) zu Energieträgern, ihrer Art und der eingesetzten Menge,
+
+dd) zu thermischer Leistung in Kilowatt,
+
+ee) zu eingespeister Wärmemenge der letzten drei Jahre in Kilowattstunden pro Jahr,
+
+ff) zu vorliegenden Transformationsplänen nach der Bundesförderung für effiziente Wärmenetze,
+
+6. Informationen zu bereits bestehenden, konkret geplanten oder bereits genehmigten Gasnetzen, insbesondere
+
+a) zur Lage, die straßenbezogen zu benennen ist,
+
+b) zur Art, das heißt Methan oder Wasserstoff,
+
+c) zum Jahr der Inbetriebnahme, das straßenbezogen zu erfassen ist, soweit bisher dokumentiert,
+
+d) zur gesamten Gasnachfrage nach Druckebene in Kilowattstunden, sowohl jährlich als auch im Jahresgang,
+
+e) zur gesamten Anschlussleistung nach Druckebene in Kilowatt,
+
+f) zur Auslastung bei Spitzenlast in Prozent, bezogen auf das Versorgungsgebiet,
+
+g) zur gesamten Trassenlänge nach Druckebenen in Kilometern und
+
+h) zur Gesamtanzahl der Anschlüsse nach Druckebenen;
+
+7. Informationen und Daten zu bereits bestehenden, konkret geplanten oder bereits genehmigten Stromnetzen auf Hoch- und Mittelspannungsebene einschließlich der Umspannstationen auf Mittelspannung und Niederspannung, insbesondere
+
+a) zur Lage,
+
+b) zur Höhe der freien Netzanschlusskapazität sowie
+
+c) im Falle geplanter oder bereits genehmigter Vorhaben zum voraussichtlichen Zeitpunkt der Inbetriebnahme,
 
 8. Informationen zu geplanten Optimierungs-, Verstärkungs-, Erneuerungs- und Ausbaumaßnahmen im Niederspannungsnetz,
 
 9. Informationen zu Kläranlagen, die für die Abwasserwärmenutzung relevant sind, mindestens die Kapazität in Einwohnergleichwerten,
 
-10. Informationen zu Abwassernetzen mit einer Mindestnennweite von DN 800, a)zur Lage, die straßenbezogen zu benennen ist,b)zur Nennweite in Metern, die straßenbezogen anzugeben ist,c)zum Jahr der Inbetriebnahme, das straßenbezogen zu erfassen ist, undd)zum Trockenwetterabfluss, zur Lage, die straßenbezogen zu benennen ist, zur Nennweite in Metern, die straßenbezogen anzugeben ist, zum Jahr der Inbetriebnahme, das straßenbezogen zu erfassen ist, und zum Trockenwetterabfluss,
+10. Informationen zu Abwassernetzen mit einer Mindestnennweite von DN 800,
+
+a) zur Lage, die straßenbezogen zu benennen ist,
+
+b) zur Nennweite in Metern, die straßenbezogen anzugeben ist,
+
+c) zum Jahr der Inbetriebnahme, das straßenbezogen zu erfassen ist, und
+
+d) zum Trockenwetterabfluss,
 
 11. Informationen zu Bauleitplänen, die bereits wirksam sind oder die aufgestellt werden, anderen städtebaulichen Planungen und Konzepten sowie zu Planungen anderer öffentlicher Planungsträger, die Auswirkungen auf die Wärmeplanung haben können.
 
-### Anlage 2 — (zu § 23)
+### Anlage 2 — (zu § 23) Darstellungen im Wärmeplan
+
+(Fundstelle: BGBl. 2023 I Nr. 394, S. 23 - 25)
 
 Im Wärmeplan sind die Ergebnisse der Wärmeplanung textlich und grafisch sowie kartografisch darzustellen.
+
+I. Darstellung der Ergebnisse der Bestandsanalyse nach § 15
+
+1. Textliche und grafische Darstellungen der Bestandsanalyse
 
 Als Ergebnisse der Bestandsanalyse sind im Wärmeplan für das beplante Gebiet textlich oder grafisch darzustellen:
 
@@ -603,6 +791,8 @@ Als Ergebnisse der Bestandsanalyse sind im Wärmeplan für das beplante Gebiet t
 4. der aktuelle Anteil erneuerbarer Energien und unvermeidbarer Abwärme am jährlichen Endenergieverbrauch leitungsgebundener Wärme nach Energieträgern in Prozent,
 
 5. die aktuelle Anzahl dezentraler Wärmeerzeuger, einschließlich Hausübergabestationen, nach Art der Wärmeerzeuger einschließlich des eingesetzten Energieträgers.
+
+2. Kartografische Darstellungen der Bestandsanalyse
 
 Als Ergebnisse der Bestandsanalyse sind im Wärmeplan für das beplante Gebiet kartografisch darzustellen:
 
@@ -620,7 +810,35 @@ Als Ergebnisse der Bestandsanalyse sind im Wärmeplan für das beplante Gebiet k
 
 7. die Kunden oder die Letztverbraucher nach § 7 Absatz 3 Nummer 3 in Form einer standortbezogenen Darstellung,
 
-8. bestehende sowie geplante und genehmigte a)Wärmenetze und -leitungen mit Informationen aa)zur Lage,bb)zur Art: Wasser oder Dampf,cc)zum Jahr der Inbetriebnahme,dd)zur Temperatur,ee)zur gesamten Trassenlänge undff)zur Gesamtanzahl an Anschlüssen,b)Gasnetze mit Informationen aa)zur flächenhaften Lage, also baublock- und nicht leitungsbezogen,bb)zur Art: Methan, Wasserstoffcc)zum Jahr der Inbetriebnahme,dd)zur gesamten Trassenlänge undee)zur Gesamtanzahl an Anschlüssen,c)Abwassernetze und -leitungen mit Informationen zum Trockenwetterabfluss, Wärmenetze und -leitungen mit Informationen aa)zur Lage,bb)zur Art: Wasser oder Dampf,cc)zum Jahr der Inbetriebnahme,dd)zur Temperatur,ee)zur gesamten Trassenlänge undff)zur Gesamtanzahl an Anschlüssen, zur Lage, zur Art: Wasser oder Dampf, zum Jahr der Inbetriebnahme, zur Temperatur, zur gesamten Trassenlänge und zur Gesamtanzahl an Anschlüssen, Gasnetze mit Informationen aa)zur flächenhaften Lage, also baublock- und nicht leitungsbezogen,bb)zur Art: Methan, Wasserstoffcc)zum Jahr der Inbetriebnahme,dd)zur gesamten Trassenlänge undee)zur Gesamtanzahl an Anschlüssen, zur flächenhaften Lage, also baublock- und nicht leitungsbezogen, zur Art: Methan, Wasserstoff zum Jahr der Inbetriebnahme, zur gesamten Trassenlänge und zur Gesamtanzahl an Anschlüssen, Abwassernetze und -leitungen mit Informationen zum Trockenwetterabfluss,
+8. bestehende sowie geplante und genehmigte
+
+a) Wärmenetze und -leitungen mit Informationen
+
+aa) zur Lage,
+
+bb) zur Art: Wasser oder Dampf,
+
+cc) zum Jahr der Inbetriebnahme,
+
+dd) zur Temperatur,
+
+ee) zur gesamten Trassenlänge und
+
+ff) zur Gesamtanzahl an Anschlüssen,
+
+b) Gasnetze mit Informationen
+
+aa) zur flächenhaften Lage, also baublock- und nicht leitungsbezogen,
+
+bb) zur Art: Methan, Wasserstoff
+
+cc) zum Jahr der Inbetriebnahme,
+
+dd) zur gesamten Trassenlänge und
+
+ee) zur Gesamtanzahl an Anschlüssen,
+
+c) Abwassernetze und -leitungen mit Informationen zum Trockenwetterabfluss,
 
 9. jede bestehende, geplante oder genehmigte Wärmeerzeugungsanlage, einschließlich Kraft-Wärme-Kopplungsanlagen, die in ein Wärmenetz einspeist, mit Informationen zur abgabeseitigen Nennleistung, zum Jahr der Inbetriebnahme und zum Energieträger in Form einer standortbezogenen Darstellung,
 
@@ -628,7 +846,13 @@ Als Ergebnisse der Bestandsanalyse sind im Wärmeplan für das beplante Gebiet k
 
 11. jede bestehende, geplante oder genehmigte Anlage zur Erzeugung von Wasserstoff oder synthetischen Gasen mit einer Kapazität von mehr als 1 Megawatt installierter Elektrolyseleistung in Form einer standortbezogenen Darstellung.
 
+Die kartografische Darstellung erfolgt grundsätzlich unter Verwendung von unterschiedlichen Ebenen. Sie stellt die Informationen möglichst vollständig, transparent und nachvollziehbar dar. Vertrauliche Daten, insbesondere sicherheitsrelevante Daten und Daten zu Kritischen Infrastrukturen sowie alle Daten mit Bezug zur Landes- und Bündnisverteidigung, werden nicht dargestellt.
+
+II. Potenzialanalyse nach § 16
+
 Im Wärmeplan sind als Ergebnis der Potenzialanalyse für das beplante Gebiet die ermittelten Potenziale quantitativ und nach Energieträgern sowie räumlich differenziert kartografisch auszuweisen. Die Darstellung der Potenziale im Wärmeplan erfolgt mit dem Ziel, Wärmeversorgern und -verbrauchern möglichst konkrete Anhaltspunkte zu geben, welche Energiequellen sie in vertiefenden Analysen und Planungen genauer untersuchen sollten. Im Rahmen der Potenzialanalyse sind Ausschlussgebiete wie Wasserschutzgebiete oder Heilquellengebiete räumlich differenziert auszuweisen. Die abgeschätzten Potenziale zur Energieeinsparung durch Wärmebedarfsreduktion in Gebäuden und industriellen und gewerblichen Prozessen werden räumlich differenziert dargestellt. In Gebieten mit mehr als 45 000 Einwohnern soll die Bewertung potenzieller Synergieeffekte mit den Plänen benachbarter regionaler oder lokaler Behörden aufgenommen werden, auch hinsichtlich gemeinsamer Investitionen und Kosteneffizienz.
+
+III. Zielszenario nach § 17
 
 Das Zielszenario nach § 17 beschreibt anhand der nachfolgenden Indikatoren, wie das Ziel einer auf erneuerbaren Energien oder der Nutzung von unvermeidbarer Abwärme basierenden Wärmeversorgung erreicht werden soll. Die Indikatoren sind, soweit nicht im Folgenden etwas anderes bestimmt wird, für das beplante Gebiet als Ganzes und jeweils für die Jahre 2030, 2035, 2040 und 2045 anzugeben. Die Indikatoren sind:
 
@@ -646,6 +870,8 @@ Das Zielszenario nach § 17 beschreibt anhand der nachfolgenden Indikatoren, wie
 
 7. die Anzahl der Gebäude mit Anschluss an ein Gasnetz und deren Anteil an der Gesamtheit der Gebäude im beplanten Gebiet in Prozent.
 
+IV. Einteilung des beplanten Gebiets in voraussichtliche Wärmeversorgungsgebiete nach § 18
+
 Im Wärmeplan wird die nach § 18 getroffene Einteilung der Grundstücke und Baublöcke in die verschiedenen Kategorien von voraussichtlichen Wärmeversorgungsgebieten für die in § 18 Absatz 3 genannten Betrachtungszeitpunkte, das heißt die Jahre 2030, 2035 und 2040, jeweils kartografisch und textlich dargestellt.
 
 Ein Teilgebiet, das sich nach § 14 mit hoher Wahrscheinlichkeit nicht für eine Versorgung durch ein Wärmenetz oder ein Wasserstoffnetz eignet, wird im Wärmeplan als solches gekennzeichnet und kartografisch dargestellt. Sofern sich dieses Teilgebiet weder für die Versorgung über ein Wärmenetz noch über ein Wasserstoffnetz eignet, wird es als voraussichtliches Gebiet für die dezentrale Wärmeversorgung kartografisch dargestellt.
@@ -654,9 +880,13 @@ Gebiete oder Straßenabschnitte, für die auf Grundlage einer bestehenden Satzun
 
 Teilgebiete mit erhöhtem Energieeinsparpotenzial nach § 18 Absatz 5 werden im Wärmeplan ebenfalls kartografisch und textlich dargestellt.
 
+V. Darstellung der Wärmeversorgungsarten für das Zieljahr nach § 19
+
 Die Darstellung der Wärmeversorgungsarten für das Zieljahr soll für das gesamte beplante Gebiet und für die voraussichtlichen Wärmeversorgungsgebiete erfolgen.
 
 Hierbei soll die Eignung der einzelnen beplanten Teilgebiete für eine Versorgung insbesondere als Wahrscheinlichkeit ausgedrückt werden. Diese reicht von „sehr wahrscheinlich geeignet“ über „wahrscheinlich geeignet“ und „wahrscheinlich ungeeignet“ bis zu „sehr wahrscheinlich ungeeignet“.
+
+VI. Darstellung der Umsetzungsstrategie und von Umsetzungsmaßnahmen nach § 20
 
 Die Umsetzungsstrategie soll textlich beschrieben werden. Insbesondere sollen die Umsetzungsmaßnahmen dahingehend dargestellt werden,
 
@@ -672,9 +902,15 @@ Die Umsetzungsstrategie soll textlich beschrieben werden. Insbesondere sollen di
 
 6. im Falle eines Gebiets mit mehr als 45 000 Einwohnern, welche Finanzierungsmechanismen zur Umsetzung der Strategien und Maßnahmen zum Umstieg der Verbraucher auf erneuerbare Energien ermittelt und wie gewichtet wurden.
 
-### Anlage 3 — (zu § 32)
+### Anlage 3 — (zu § 32) Anforderungen an Wärmenetzausbau- und -dekarbonisierungsfahrpläne nach § 32
+
+(Fundstelle: BGBl. 2023 I Nr. 394, S. 26 - 27)
+
+I. Zweck von Wärmenetzausbau- und -dekarbonisierungsfahrplänen
 
 Auf Grundlage eines Wärmenetzausbau- und -dekarbonisierungsfahrplans zeigt der Betreiber eines Wärmenetzes transparent und nachvollziehbar auf, dass die Entwicklung seines bestehenden oder der Bau des neuen Wärmenetzes im Einklang mit den Zielen und Vorgaben dieses Gesetzes steht und dass das Wärmenetz insbesondere den Anforderungen des Teils 3 genügt. Darüber hinaus stellt der Betreiber eines Wärmenetzes unter Berücksichtigung eines bestehenden oder in Planung befindlichen Wärmeplans und unter Wahrung von Geschäftsgeheimnissen sowie seiner unternehmerischen Belange den gegebenenfalls geplanten Wärmenetzausbau dar.
+
+II. Darstellung des Ist-Zustands des bestehenden Wärmenetzes oder des neuen Wärmenetzes einschließlich der Umgebung
 
 Der Wärmenetzausbau- und -dekarbonisierungsfahrplan enthält eine Darstellung des Ist-Zustands des bestehenden Wärmenetzes einschließlich seiner räumlichen Umgebung. Ein Wärmenetzausbau- und -dekarbonisierungsfahrplan, der für ein neues Wärmenetz erstellt wird, enthält eine Darstellung des geplanten neuen Wärmenetzes einschließlich seiner räumlichen Umgebung.
 
@@ -684,9 +920,19 @@ Hierzu enthält der Wärmenetzausbau- und -dekarbonisierungsfahrplan mindestens 
 
 2. eine räumlich aufgelöste Darstellung des Wärmeabsatzes der vergangenen drei Jahre für das mit dem Wärmenetz versorgte oder zu versorgende Gebiet,
 
-3. eine Beschreibung der Betriebsweise des Wärmenetzes, die mindestens Folgendes enthält: a)Informationen zu den eingesetzten Anlagen und Energieträgern sowie zu den jeweiligen Anteilen an der Energiebereitstellung,b)Informationen zu den Temperaturfahrkurven,c)eine hydraulische Betriebsbeschreibung sowied)eine Auslastungsanalyse, Informationen zu den eingesetzten Anlagen und Energieträgern sowie zu den jeweiligen Anteilen an der Energiebereitstellung, Informationen zu den Temperaturfahrkurven, eine hydraulische Betriebsbeschreibung sowie eine Auslastungsanalyse,
+3. eine Beschreibung der Betriebsweise des Wärmenetzes, die mindestens Folgendes enthält:
+
+a) Informationen zu den eingesetzten Anlagen und Energieträgern sowie zu den jeweiligen Anteilen an der Energiebereitstellung,
+
+b) Informationen zu den Temperaturfahrkurven,
+
+c) eine hydraulische Betriebsbeschreibung sowie
+
+d) eine Auslastungsanalyse,
 
 4. eine Energie- und Treibhausgasbilanz auf Basis der aktuellen Verbrauchsdaten und der Energieträgerverteilungen der letzten drei Jahre nach den anerkannten Regeln der Technik.
+
+III. Darstellung der Potenziale für die Nutzung erneuerbarer Energie oder unvermeidbarer Abwärme
 
 Der Wärmenetzausbau- und -dekarbonisierungsfahrplan stellt die Potenziale für die verstärkte Nutzung von erneuerbarer Energie oder unvermeidbarer Abwärme und die Bereitstellung der hieraus gewonnenen Wärme über das bestehende oder das neue Wärmenetz dar.
 
@@ -701,6 +947,8 @@ Hierzu enthält der Wärmenetzausbau- und -dekarbonisierungsfahrplan mindestens 
 4. eine räumlich aufgelöste Darstellung der Potenziale der Nutzung von Kraft-Wärme-Kopplung mit Angabe der für den Betrieb vorgesehenen Brennstoffe im zeitlichen Verlauf unter Berücksichtigung der Treibhausgasneutralität im Jahr 2045,
 
 5. eine räumlich aufgelöste Darstellung der Potenziale der Integration von Kurzfristspeichern und saisonalen Wärmespeichern zur Entkopplung von Wärmebedarf und Wärmeerzeugung.
+
+IV. Zukünftige Entwicklungspfade des Netzes bis zum Dekarbonisierungsziel
 
 Der Wärmenetzausbau- und -dekarbonisierungsfahrplan zeigt auf, welche Maßnahmen für die Erreichung des Ziels, bis spätestens zum Jahr 2045 eine Wärmeversorgung über den ausschließlichen Einsatz von erneuerbaren Energien oder unvermeidbarer Abwärme zu gewährleisten, erforderlich sind und wie diese Maßnahmen im Hinblick auf das bestehende oder das neue Wärmenetz umgesetzt werden sollen.
 
@@ -720,6 +968,8 @@ Hierzu enthält der Wärmenetzausbau- und -dekarbonisierungsfahrplan mindestens 
 
 7. eine Darstellung des geplanten Einsatzes netzinterner Messtechnik.
 
+V. Geplanter Ausbau des Wärmenetzes
+
 Der Wärmenetzausbau- und -dekarbonisierungsfahrplan zeigt für ein bestehendes Wärmenetz, das ausgebaut werden soll, auf, welche Maßnahmen für dessen Ausbau und den Anschluss weiterer Kunden an das Wärmenetz erforderlich sind und wie sie umgesetzt werden sollen.
 
 Hierzu enthält der Wärmenetzausbau- und -dekarbonisierungsfahrplan mindestens die folgenden Angaben und Informationen:
@@ -731,6 +981,8 @@ Hierzu enthält der Wärmenetzausbau- und -dekarbonisierungsfahrplan mindestens 
 3. Angaben zum Stand der Abstimmungen mit der betroffenen Kommune sowie
 
 4. eine Darstellung von zwei- bis dreijährigen Meilensteinen für die Erschließung des Gebiets mit einem Wärmenetz.
+
+VI. Erforderliche Maßnahmen im Netz
 
 Der Wärmenetzausbau- und -dekarbonisierungsfahrplan beschreibt detailliert die Maßnahmen, die für die Umsetzung der geplanten Dekarbonisierung und den geplanten Wärmenetzausbau oder den geplanten Wärmenetzneubau erforderlich sind.
 

@@ -32,8 +32,7 @@
 
 (7) Für Streitigkeiten nach den vorstehenden Absätzen ist der Rechtsweg zu den Gerichten der Sozialgerichtsbarkeit gegeben. Das Landessozialgericht Berlin entscheidet im ersten Rechtszug. Absatz 6 Satz 4 gilt entsprechend.
 
-### § 3 — Klärung der Eigentumsverhältnisse, Mitwirkungspflichten
-der Überleitungsanstalt Sozialversicherung
+### § 3 — Klärung der Eigentumsverhältnisse, Mitwirkungspflichten der Überleitungsanstalt Sozialversicherung
 
 Die Überleitungsanstalt Sozialversicherung hat bei den Grundstücken und Gebäuden, bei denen nicht auszuschließen ist, daß sie zum Gesamthandsvermögen oder zum Vermögen des Gesundheitswesens Wismut nach § 1 Abs. 2 gehören, eine Klärung der Eigentumsverhältnisse herbeizuführen.
 
@@ -59,8 +58,7 @@ Grundstücke und Gebäude, die nach Maßgabe von § 2 übertragen werden, unterl
 
 Die Sozialversicherungsträger oder ihre Verbände haben den Verkehrswert des erworbenen Grundstücks oder Gebäudes, wie er, bezogen auf den 1. Januar 1991, ermittelt wird, unter Abzug der Grundpfandrechte auf ein Sonderkonto bei der Überleitungsanstalt Sozialversicherung als Erwerbspreis zu zahlen. Soweit der Eigentumsübergang ein Grundstück oder Gebäude aus dem Gesundheitswesen Wismut nach § 1 Abs. 2 betrifft, ist der Erwerbspreis auf ein weiteres, von der Überleitungsanstalt Sozialversicherung einzurichtendes Sonderkonto zu zahlen. Die Auslagen für die Ermittlung des Verkehrswertes hat der Erwerber zu tragen.
 
-## Dritter Abschnitt: Bewegliche Sachen,
-Forderungen, Verbindlichkeiten
+## Dritter Abschnitt: Bewegliche Sachen, Forderungen, Verbindlichkeiten
 
 ### § 7 — Eigentumsübergang an beweglichen Sachen und datenschutzrechtliche Vorschriften zur Nutzung der Archive des Gesundheitswesens Wismut
 
@@ -74,9 +72,17 @@ Forderungen, Verbindlichkeiten
 
 1. an Sozialleistungsträger, soweit diese sie zur Erfüllung ihrer Aufgaben nach dem Sozialgesetzbuch benötigten; eine Übermittlung der Daten ist auch an Gerichte zulässig, soweit sie für die Durchführung eines mit der Aufgabenerfüllung des Sozialleistungsträgers zusammenhängenden gerichtlichen Verfahrens erforderlich ist,
 
-2. an das Bundesamt für Strahlenschutz sowie an andere wissenschaftliche Forschung betreibende öffentliche oder nicht-öffentliche Stellen zum Zweck der wissenschaftlichen Forschung, soweita)dies für die Durchführung bestimmter wissenschaftlicher Forschungsarbeiten erforderlich ist,b)eine Nutzung anonymisierter Daten zu diesem Zweck nicht möglich ist undc)das öffentliche Interesse an der Forschungsarbeit das schutzwidrige Interesse des Betroffenen an dem Ausschluß der Übermittlung erheblich überwiegt, oder dies für die Durchführung bestimmter wissenschaftlicher Forschungsarbeiten erforderlich ist, eine Nutzung anonymisierter Daten zu diesem Zweck nicht möglich ist und das öffentliche Interesse an der Forschungsarbeit das schutzwidrige Interesse des Betroffenen an dem Ausschluß der Übermittlung erheblich überwiegt, oder
+2. an das Bundesamt für Strahlenschutz sowie an andere wissenschaftliche Forschung betreibende öffentliche oder nicht-öffentliche Stellen zum Zweck der wissenschaftlichen Forschung, soweit
+
+a) dies für die Durchführung bestimmter wissenschaftlicher Forschungsarbeiten erforderlich ist,
+
+b) eine Nutzung anonymisierter Daten zu diesem Zweck nicht möglich ist und
+
+c) das öffentliche Interesse an der Forschungsarbeit das schutzwidrige Interesse des Betroffenen an dem Ausschluß der Übermittlung erheblich überwiegt, oder
 
 3. an Angehörige, soweit es sich um Daten Verstorbener handelt und deren schutzwürdige Interessen durch die Übermittlung nicht beeinträchtigt werden.
+
+Übermittlungen zu anderen Zwecken sind nicht zulässig.
 
 (5) Personenbezogene Daten werden im Rahmen des Absatzes 4 Nr. 1 und 2 nur an solche Personen übermittelt, die
 
@@ -85,6 +91,8 @@ Forderungen, Verbindlichkeiten
 2. für den öffentlichen Dienst besonders Verpflichtete sind oder
 
 3. zur Geheimhaltung verpflichtet worden sind.
+
+§ 1 Abs. 2, 3 und 4 Nr. 2 des Verpflichtungsgesetzes findet auf die Verpflichtung zur Geheimhaltung entsprechende Anwendung.
 
 (6) Die nach Absatz 4 Satz 1 Nr. 2 übermittelten personenbezogenen Daten dürfen nur für die Forschungsarbeiten gespeichert, verändert, genutzt, übermittelt oder in der Verarbeitung eingeschränkt werden, für die sie übermittelt worden sind. Die Verarbeitung für andere Forschungsarbeiten oder eine Übermittlung an dritte Stellen richtet sich nach Absatz 4 Satz 1 Nr. 2 und Absatz 5 und bedarf der Zustimmung der Stelle, die die Daten übermittelt hat.
 
@@ -138,8 +146,7 @@ Forderungen, Verbindlichkeiten
 
 (2) Verträge nach § 2 Abs. 4, die die Überleitungsanstalt Sozialversicherung vor dem Inkrafttreten dieses Gesetzes abgeschlossen hat, gelten als genehmigt, wenn die Verträge im Benehmen mit den Spitzenverbänden abgeschlossen worden sind.
 
-## Sechster Abschnitt: Altvermögen der
-Sozialversicherungsträger
+## Sechster Abschnitt: Altvermögen der Sozialversicherungsträger
 
 ### § 12 — Feststellung des Eigentumsübergangs
 

@@ -27,9 +27,13 @@ Elektronische Dokumente sind dem Bundesamt in druckbarer, kopierbarer und, sowei
 
 2. das Bundesamt für diesen Übermittlungsweg festgestellt hat, dass die Integrität und Authentizität der Daten gewährleistet ist.
 
+(2) Das Bundesamt gibt weitere sichere Übermittlungswege auf seiner Internetseite www.bundesjustizamt.de bekannt.
+
 ### § 4 — Erstellung elektronischer Dokumente durch das Bundesamt
 
 (1) Elektronische Dokumente sind in druckbarer, kopierbarer und, soweit technisch möglich, elektronisch durchsuchbarer Form zu erstellen.
+
+(2) Bei der Erstellung elektronischer Dokumente sind die Anforderungen an die Barrierefreiheit im Sinne der Barrierefreie-Informationstechnik-Verordnung vom 12. September 2011 (BGBl. I S. 1843), die zuletzt durch Artikel 1 der Verordnung vom 21. Mai 2019 (BGBl. I S. 738) geändert worden ist, in der jeweils geltenden Fassung zu beachten.
 
 (3) Wird ein elektronisches Dokument mit einer qualifizierten elektronischen Signatur versehen, so muss diese den nach § 7 Absatz 1 Nummer 3 bekanntgemachten Vorgaben entsprechen. An oder in jedem elektronischen Dokument, das qualifiziert elektronisch zu signieren ist, sind qualifizierte elektronische Signaturen einzeln anzubringen.
 
@@ -55,7 +59,7 @@ Elektronische Dokumente sind dem Bundesamt in druckbarer, kopierbarer und, sowei
 
 ### § 7 — Bekanntmachung technischer Anforderungen
 
-(1) Das Bundesamt macht die folgenden technischen Anforderungen an die ihm zur Bearbeitung übersandten Dokumente auf seiner Internetseite
+(1) Das Bundesamt macht die folgenden technischen Anforderungen an die ihm zur Bearbeitung übersandten Dokumente auf seiner Internetseite www.bundesjustizamt.de bekannt:
 
 1. die zulässigen Dateiformate und Versionen;
 

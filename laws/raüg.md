@@ -1,9 +1,8 @@
-# Gesetz zur Übertragung von Verwaltungsaufgaben auf dem Gebiet der
-Raumfahrt
+# Gesetz zur Übertragung von Verwaltungsaufgaben auf dem Gebiet der Raumfahrt
 
 **Abkürzung:** RAÜG
 **Ausfertigungsdatum:** 1990-06-08
-**Stand:** Neugefasst durch Bek. v. 22.8.1998 I 2510
+**Hinweis:** Neugefasst durch Bek. v. 22.8.1998 I 2510
 
 ---
 

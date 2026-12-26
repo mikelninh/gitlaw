@@ -16,6 +16,8 @@
 
 3. einen früher in der Sprache der nationalen Minderheit oder Volksgruppe geführten Namen annehmen, wenn dieser Name in eine deutsche Form übertragen oder in einen anderen Namen geändert worden ist; dabei reicht es aus, daß der oder die Erklärende die frühere Namensführung glaubhaft macht.
 
+Das Standesamt, in dessen Bezirk der oder die Erklärende den Wohnsitz oder gewöhnlichen Aufenthalt hat, ist für die Entgegennahme der Erklärung zuständig. Die Landesregierungen werden ermächtigt, durch Rechtsverordnung die Zuständigkeit einem anderen Standesamt zu übertragen. Ergibt sich danach keine Zuständigkeit, ist das Standesamt I in Berlin zuständig. Der Vorname eines Kindes kann sogleich in der Sprache der nationalen Minderheit oder Volksgruppe bestimmt werden.
+
 (2) Name im Sinne dieses Gesetzes ist der Geburts- oder Vorname, den eine Person nach den Vorschriften des Bürgerlichen Gesetzbuchs sowie des Personenstandsrechts zu führen hat.
 
 (3) Die personenstandsrechtlichen Vorschriften über die Schreibweise bleiben für den nach Absatz 1 angenommenen Namen maßgebend.

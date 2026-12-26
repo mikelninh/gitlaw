@@ -2,7 +2,8 @@
 
 **Abkürzung:** VollstrZustÜbk2007Prot2ÜG
 **Ausfertigungsdatum:** 2008-12-10
-**Stand:** Das G tritt gem. Bek. v. 14.8.2009 I 2862 am 1.1.2010 in Kraft
+**Stand:** Geändert durch Art. 168 V v. 31.8.2015 I 1474
+**Hinweis:** Das G tritt gem. Bek. v. 14.8.2009 I 2862 am 1.1.2010 in Kraft
 
 ---
 

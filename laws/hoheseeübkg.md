@@ -10,6 +10,14 @@
 
 Dem in New York am 30. Oktober 1958 von der Bundesrepublik Deutschland unterzeichneten
 
+Übereinkommen vom 29. April 1958 über die Hohe See
+
+und dem ebenfalls in New York am 30. Oktober 1958 von der Bundesrepublik Deutschland unterzeichneten
+
+Fakultativen Unterzeichnungsprotokoll vom 29. April 1958 über die obligatorische Beilegung von Streitigkeiten
+
+wird zugestimmt. Das Übereinkommen und das Unterzeichnungsprotokoll werden nachstehend veröffentlicht.
+
 ### Art 2
 
 (1) Die Bundesregierung wird ermächtigt, zur Verhütung der Verunreinigung des Meeres und des darüber befindlichen Luftraumes durch Rechtsverordnung zu bestimmen, daß Stoffe, die geeignet sind, die physikalische, chemische oder biologische Beschaffenheit des Meerwassers, des Meeresbodens oder der Luft nachteilig zu verändern, nicht oder nur unter bestimmten nachteilige Veränderungen ausschließende Voraussetzungen
@@ -17,6 +25,8 @@ Dem in New York am 30. Oktober 1958 von der Bundesrepublik Deutschland unterzeic
 a) von Schiffen, welche die Bundesflagge führen, oder von Luftfahrzeugen, die in der Bundesrepublik Deutschland registriert sind oder von Schiffen oder Luftfahrzeugen, die im Geltungsbereich dieses Gesetzes beladen worden sind oder
 
 b) von Anlagen oder Vorrichtungen im Bereich des Festlandsockels der Bundesrepublik Deutschland
+
+in der Hohen See versenkt, dort dem Meer beigemengt oder auf andere Weise beseitigt werden dürfen.
 
 (2) Für die Durchführung von Vorschriften, die auf Grund von Absatz 1 erlassen werden, ist das Deutsche Hydrographische Institut zuständig.
 

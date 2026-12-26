@@ -8,6 +8,28 @@
 
 ### Inhaltsübersicht
 
+|  | Grundvorschrift | § 1 |  |
+| --- | --- | --- | --- |
+| ERSTER TEIL |  |  |  |
+| Die Leistungen |  |  |  |
+|  | Erster Abschnitt: | Allgemeine Vorschriften | §§ 2 bis 10 |
+|  | Zweiter Abschnitt: | Rechtliche Wirkungen der Leistungsanforderung | §§ 11 bis 14 |
+|  | Dritter Abschnitt: | Auskunftspflicht | § 15 |
+|  | Vierter Abschnitt: | Leistungsvorbereitungen | § 16 |
+|  | Fünfter Abschnitt: | Pflichten der Beteiligten | §§ 17 bis 19 |
+|  | Sechster Abschnitt: | Die Abgeltung | §§ 20 bis 33 |
+|  | Siebenter Abschnitt: | Verjährung | § 34 |
+| ZWEITER TEIL |  |  |  |
+| Verfahren |  |  |  |
+|  | Erster Abschnitt: | Durchführung der Anforderung | §§ 35 bis 48 |
+|  | Zweiter Abschnitt: | Festsetzung von Entschädigung und Ersatzleistung | §§ 49 bis 65 |
+| DRITTER TEIL |  |  |  |
+|  | Manöver und andere Übungen | §§ 66 bis 83 |  |
+| VIERTER TEIL |  |  |  |
+|  | Bußgeld- und Strafbestimmungen | §§ 84 bis 86 |  |
+| FÜNFTER TEIL |  |  |  |
+|  | Übergangs- und Schlußvorschriften | §§ 87 bis 97 |  |
+
 ### § 1
 
 (1) Leistungen können angefordert werden
@@ -164,8 +186,7 @@
 
 (4) Der Eigentümer kann der Anforderung eines Teils der Sache zu Eigentum widersprechen und die Anforderung der ganzen Sache zu Eigentum verlangen, wenn der andere Teil für ihn keinen oder nur einen unverhältnismäßig geringen Wert hätte.
 
-## Zweiter Abschnitt: Rechtliche Wirkungen der
-Leistungsanforderung
+## Zweiter Abschnitt: Rechtliche Wirkungen der Leistungsanforderung
 
 ### § 11
 
@@ -353,6 +374,8 @@ Soweit Preisvorschriften bestehen, unterliegt ihnen die Bemessung der Entschädi
 
 (2) Auf die Verjährung anderer nach diesem Gesetz begründeter Ansprüche sind die Vorschriften des Bürgerlichen Gesetzbuchs anzuwenden.
 
+(3) Die Vorschriften über den Verlust von Ansprüchen nach Artikel 8 Abs. 6 des Finanzvertrags sowie nach Artikel 6 und 7 des Gesetzes vom 18. August 1961 zum NATO-Truppenstatut und zu den Zusatzvereinbarungen (Bundesgesetzbl. II S. 1183) bleiben unberührt.
+
 ## Erster Abschnitt: Durchführung der Anforderung
 
 ### § 35
@@ -415,6 +438,8 @@ Bietet der Leistungspflichtige dem Leistungsempfänger zu angemessenen Bedingung
 
 4. bei Anforderung von Leistungen nach § 2 Abs. 1 Nr. 10 auf Antrag des Leistungspflichtigen diesem das Recht einzuräumen, den Vertrag zu kündigen.
 
+Bei Anforderung von Wohnraum ist in Abständen von längstens sechs Monaten, beginnend mit dem Zeitpunkt der Zustellung des Leistungsbescheids, von Amts wegen zu prüfen, ob die Voraussetzungen der Anforderung noch vorliegen.
+
 (2) Anordnungen nach Absatz 1 sind dem Leistungsempfänger und dem Leistungspflichtigen, im Fall des Absatzes 1 Nr. 1 an Stelle des Leistungspflichtigen dem Entschädigungsberechtigten zuzustellen. Sie werden wirksam, sobald sie für diese unanfechtbar geworden sind.
 
 (3) In den Fällen des Absatzes 1 Nr. 2 sind die für die Anforderung einer Sache zu Eigentum geltenden Vorschriften sinngemäß anzuwenden. Bei der Bemessung der dem Leistungsempfänger zu zahlenden Entschädigung ist der Betrag der auf Grund der Anforderung nach § 20 Abs. 2 gezahlten Entschädigung zugrunde zu legen. Eine in der Zwischenzeit eingetretene Veränderung des Wertes der Sache ist zu berücksichtigen.
@@ -451,8 +476,7 @@ Für die Zustellungen durch die Verwaltungsbehörde nach diesem Gesetz gelten di
 
 (2) Auslagen, die dem Leistungspflichtigen durch das Verfahren entstanden sind, werden ihm erstattet, wenn sie zur zweckentsprechenden Wahrnehmung seiner Rechte notwendig waren und sich sein Antrag als begründet erweist.
 
-## Zweiter Abschnitt: Festsetzung von Entschädigung
-und Ersatzleistung
+## Zweiter Abschnitt: Festsetzung von Entschädigung und Ersatzleistung
 
 ### § 49
 
@@ -526,6 +550,8 @@ Hat eine oberste Bundes- oder Landesbehörde die Entschädigung oder Ersatzleist
 
 ### § 60
 
+(1) Die Festsetzung von Entschädigungen für Leistungen zugunsten der in § 1 Abs. 1 Nr. 3 bezeichneten Streitkräfte erfolgt im Benehmen mit den Behörden der beteiligten Macht (Artikel 12 Abs. 3 des Finanzvertrages vom 26. Mai 1952). In diesen Fällen steht die Bundesrepublik für die Erfüllung der Verpflichtung ein. Rechtsstreitigkeiten wegen der Festsetzung der Entschädigung oder Ersatzleistung werden von der Bundesrepublik im eigenen Namen geführt.
+
 (2) Das Verfahren für die Festsetzung des Ersatzes von Schäden, für welche die in § 1 Abs. 1 Nr. 3 bezeichneten Streitkräfte nach den §§ 26 und 28 ersatzpflichtig sind, sowie die Fristen für die Geltendmachung der Ansprüche auf solche Ersatzleistungen werden durch Artikel 8 des Finanzvertrags vom 26. Mai 1952 bestimmt. Sind die Schäden nach dem Inkrafttreten des NATO-Truppenstatuts und des Zusatzabkommens zum NATO-Truppenstatut verursacht worden oder gelten sie als nach diesem Zeitpunkt verursacht, so treten an die Stelle des Artikels 8 des Finanzvertrags Artikel VIII des NATO-Truppenstatuts, Artikel 41 des Zusatzabkommens zum NATO-Truppenstatut nebst Unterzeichnungsprotokoll sowie Artikel 6 bis 15 des Gesetzes vom 18. August 1961 zum NATO-Truppenstatut und zu den Zusatzvereinbarungen (Bundesgesetzbl. II S. 1183). Absatz 1 Satz 2 findet Anwendung.
 
 ### § 61
@@ -590,6 +616,8 @@ Die Vorschriften des Ersten und Zweiten Teils finden nur insoweit Anwendung, als
 
 10. Anlagen zur Versorgung mit Wasser oder Energie.
 
+Unter den in Artikel 45 Abs. 3 des Zusatzabkommens zum NATO-Truppenstatut als Naturschutzpark bezeichneten Gebieten sind Nationalparke zu verstehen.
+
 (3) Grundstücke dürfen in geringerer als der sonst zulässigen Höhe überflogen werden, soweit die Bedingungen für die Durchführung der Manöver dies ausdrücklich gestatten.
 
 ### § 69
@@ -611,6 +639,10 @@ Manöver oder andere Übungen sind rechtzeitig bei den zuständigen Behörden an
 (2) Als behelfsmäßige Unterkünfte sind auch solche Räume zur Verfügung zu stellen, die üblicherweise anders verwendet werden.
 
 (3) Nach den vorhandenen Möglichkeiten sind zur Verfügung zu stellen
+
+bei der Unterbringung nach Absatz 1 Beleuchtung, Wasser und Heizung,
+
+bei der Unterbringung nach Absatz 2 Beleuchtung, Wasser und Lagerstroh.
 
 (4) § 3 Abs. 1, 4 bis 6, § 4 Abs. 2, § 11 Satz 1, § 12, § 13 Abs. 1 Satz 1, Abs. 2, Abs. 4 Satz 1 und Abs. 5, § 16, § 17 Abs. 1 und § 18 Abs. 1 und 2 gelten sinngemäß. Gebäude oder bewegliche Sachen im Sinne des § 4 Abs. 3 dürfen nur angefordert werden, soweit Körperschaften, Anstalten oder Verbände, die diese Gebäude oder Sachen benutzen, durch die Anforderung in der Erfüllung ihrer Aufgaben nicht wesentlich beeinträchtigt werden.
 
@@ -667,6 +699,8 @@ Die Vorschriften des § 7 Abs. 1 und 2 und des § 9 Abs. 2 finden Anwendung.
 (3) Die Entschädigung oder Ersatzleistung soll tunlichst im Wege der Vereinbarung geregelt werden. Der Zahlungspflichtige hat auf den Abschluß einer Vereinbarung mit den Berechtigten hinzuwirken. Kommt eine Vereinbarung nicht zustande, so gilt § 51 Abs. 3 bis 5.
 
 ### § 82
+
+(1) Das Verfahren für die Abgeltung der Schäden, für welche die Streitkräfte nach § 77 ersatzpflichtig sind, sowie die Fristen für die Geltendmachung der Ansprüche auf Ersatzleistung werden, soweit die Stationierungstruppen in Betracht kommen, nach Artikel 8 des Finanzvertrags vom 26. Mai 1952 bestimmt. Sind die Schäden nach dem Inkrafttreten des NATO-Truppenstatuts und des Zusatzabkommens zum NATO-Truppenstatut verursacht worden, so treten an die Stelle des Artikels 8 des Finanzvertrages Artikel VIII des NATO-Truppenstatuts, Artikel 41 des Zusatzabkommens zum NATO-Truppenstatut nebst Unterzeichnungsprotokoll sowie Artikel 6 bis 15 des Gesetzes vom 18. August 1961 zum NATO-Truppenstatut und zu den Zusatzvereinbarungen (Bundesgesetzbl. II S. 1183).
 
 (2) Stehen uniformierte Verbände oder Einheiten im Dienst eines Landes, so gelten die landesrechtlichen Vorschriften.
 
@@ -737,6 +771,8 @@ Das Gesetz über Sachleistungen für Reichsaufgaben (Reichsleistungsgesetz) vom 
 -
 
 ### § 92
+
+(1) Bei Sachen, die nach Artikel 48 Abs. 1 des Truppenvertrags oder nach Artikel 13 des Ersten Teils des Vertrags zur Regelung aus Krieg und Besatzung entstandener Fragen zur Nutzung oder zum Gebrauch in Anspruch genommen waren, bemißt sich mit Wirkung vom 5. Mai 1955 12 Uhr die Entschädigung und Ersatzleistung nach den Vorschriften dieses Gesetzes. Sofern dem Entschädigungsberechtigten bisher eine höhere laufende Entschädigung gezahlt worden ist, als nach § 20 zu zahlen wäre, ist die Entschädigung weiterhin in dieser Höhe zu gewähren.
 
 (2) Die Manöverschäden, die nach dem 5. Mai 1955 12 Uhr verursacht worden sind, werden nach den Vorschriften dieses Gesetzes abgegolten.
 

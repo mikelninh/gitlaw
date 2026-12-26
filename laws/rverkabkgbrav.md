@@ -1,5 +1,4 @@
-# Verordnung zur Ausführung des deutsch-britischen Abkommens über den
-Rechtsverkehr
+# Verordnung zur Ausführung des deutsch-britischen Abkommens über den Rechtsverkehr
 
 **Abkürzung:** RVerkAbkGBRAV
 **Ausfertigungsdatum:** 1929-03-05

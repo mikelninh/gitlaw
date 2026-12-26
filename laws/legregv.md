@@ -17,6 +17,40 @@ Auf Grund des § 8 Abs. 1 Nr. 2, 3 und 4 des Legehennenbetriebsregistergesetzes 
 
 ### § 2 — Betriebsnummer, Stallnummer
 
+(1) Die Betriebsnummer besteht aus sechs Stellen. Die ersten beiden Stellen der Betriebsnummer bestimmen sich nach der Kennung des Landes, in dem der Betrieb liegt. Die Landeskennung lautet wie folgt:
+
+01 = Schleswig-Holstein
+
+02 = Hamburg
+
+03 = Niedersachsen
+
+04 = Bremen
+
+05 = Nordrhein-Westfalen
+
+06 = Hessen
+
+07 = Rheinland-Pfalz
+
+08 = Baden-Württemberg
+
+09 = Bayern
+
+10 = Saarland
+
+11 = Berlin
+
+12 = Brandenburg
+
+13 = Mecklenburg-Vorpommern
+
+14 = Sachsen
+
+15 = Sachsen-Anhalt
+
+16 = Thüringen.
+
 (2) Die Stallnummer besteht aus einer Stelle, die fortlaufend, beginnend mit der Nummer 1, zu vergeben ist.
 
 (3) Hat ein Betrieb mehr als zehn Ställe, ist ihm eine zweite Betriebsnummer nach Absatz 1 zuzuteilen. Die zweite Betriebsnummer soll fortlaufend zur ersten Betriebsnummer erteilt werden. Für die Stallnummer gilt Absatz 2.

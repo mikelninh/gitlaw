@@ -1,5 +1,4 @@
-# Gesetz zur Änderung des Gesetzes über die Errichtung einer Stiftung
-"Hilfswerk für behinderte Kinder"
+# Gesetz zur Änderung des Gesetzes über die Errichtung einer Stiftung "Hilfswerk für behinderte Kinder"
 
 **Abkürzung:** HiWerkBehKGÄndG
 **Ausfertigungsdatum:** 1976-07-22

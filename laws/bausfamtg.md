@@ -6,8 +6,7 @@
 
 ---
 
-## Art 1: Errichtung eines Bundesamtes für Wirtschaft
-und Ausfuhrkontrolle (BAFA)
+## Art 1: Errichtung eines Bundesamtes für Wirtschaft und Ausfuhrkontrolle (BAFA)
 
 ### § 1 — Errichtung
 

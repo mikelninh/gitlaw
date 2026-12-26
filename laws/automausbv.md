@@ -33,11 +33,17 @@ Die Berufsausbildung dauert drei Jahre.
 
 1. fachrichtungsübergreifende berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten,
 
-2. berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten in der Fachrichtung a)Automatenmechatronik oderb)Automatendienstleistung, Automatenmechatronik oder Automatendienstleistung,
+2. berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten in der Fachrichtung
+
+a) Automatenmechatronik oder
+
+b) Automatendienstleistung,
 
 3. berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten in zwei Wahlqualifikationen in der Fachrichtung Automatendienstleistung, die jeweils 26 Wochen dauern, sowie
 
 4. fachrichtungsübergreifende, integrativ zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten.
+
+Die Fertigkeiten, Kenntnisse und Fähigkeiten werden in Berufsbildpositionen als Teil des Ausbildungsberufsbildes gebündelt.
 
 (2) Die Berufsbildpositionen der fachrichtungsübergreifenden berufsprofilgebenden Fertigkeiten, Kenntnisse und Fähigkeiten sind:
 
@@ -237,6 +243,8 @@ Teil 2 der Abschlussprüfung in der Fachrichtung Automatenmechatronik findet in 
 
 (3) Die Prüfungszeit beträgt 120 Minuten.
 
+Zu beziehen bei VDE Verlag GmbH, Berlin (www.vde-verlag.de) und archivmäßig gesichert niedergelegt bei der Deutschen Nationalbibliothek in Leipzig.
+
 ### § 16 — Prüfungsbereich Wirtschafts- und Sozialkunde
 
 (1) Im Prüfungsbereich Wirtschafts- und Sozialkunde soll der Prüfling nachweisen, dass er in der Lage ist, allgemeine wirtschaftliche und gesellschaftliche Zusammenhänge der Berufs- und Arbeitswelt darzustellen und zu beurteilen.
@@ -249,15 +257,30 @@ Teil 2 der Abschlussprüfung in der Fachrichtung Automatenmechatronik findet in 
 
 (1) Die Bewertungen der einzelnen Prüfungsbereiche sind wie folgt zu gewichten:
 
-1. Automatenbetreuungmit 20 Prozent,
+1.
 
-2. Automatenbewirtschaftungmit 10 Prozent,
+| Automatenbetreuung | mit 20 Prozent, |
+| --- | --- |
 
-3. Instandsetzungs- und Wartungstechnikmit 40 Prozent,
+2.
 
-4. Netzwerke und Elektrotechnikmit 20 Prozent,
+| Automatenbewirtschaftung | mit 10 Prozent, |
+| --- | --- |
 
-5. Wirtschafts- und Sozialkundemit 10 Prozent.
+3.
+
+| Instandsetzungs- und Wartungstechnik | mit 40 Prozent, |
+| --- | --- |
+
+4.
+
+| Netzwerke und Elektrotechnik | mit 20 Prozent, |
+| --- | --- |
+
+5.
+
+| Wirtschafts- und Sozialkunde | mit 10 Prozent. |
+| --- | --- |
 
 (2) Die Abschlussprüfung ist bestanden, wenn die Prüfungsleistungen wie folgt bewertet worden sind:
 
@@ -272,6 +295,8 @@ Teil 2 der Abschlussprüfung in der Fachrichtung Automatenmechatronik findet in 
 1. der Prüfungsbereich schlechter als mit „ausreichend“ bewertet worden ist und
 
 2. die mündliche Ergänzungsprüfung für das Bestehen der Abschlussprüfung den Ausschlag geben kann.
+
+Bei der Ermittlung der Ergebnisse für diesen Prüfungsbereich sind das bisherige Ergebnis und das Ergebnis der mündlichen Ergänzungsprüfung im Verhältnis 2:1 zu gewichten.
 
 ## Unterabschnitt 3: Fachrichtung Automatendienstleistung
 
@@ -309,6 +334,8 @@ Teil 2 der Abschlussprüfung in der Fachrichtung Automatendienstleistung findet 
 
 2. Kundenwünsche zu ermitteln, Information und Beratung von Kunden situationsgerecht zu gestalten und Reklamationen und Beschwerden entgegenzunehmen und zu bearbeiten sowie Konfliktlösungen aufzuzeigen.
 
+Der Prüfling wählt, ob er die Anforderungen nach Satz 1 Nummer 1 oder 2 nachweist.
+
 (3) Der Prüfling soll Aufgaben schriftlich bearbeiten.
 
 (4) Die Prüfungszeit beträgt 120 Minuten.
@@ -325,13 +352,25 @@ Teil 2 der Abschlussprüfung in der Fachrichtung Automatendienstleistung findet 
 
 (1) Die Bewertungen der einzelnen Prüfungsbereiche sind wie folgt zu gewichten:
 
-1. Automatenbetreuungmit 20 Prozent,
+1.
 
-2. Automatenbewirtschaftungmit 10 Prozent,
+| Automatenbetreuung | mit 20 Prozent, |
+| --- | --- |
 
-3. Automatenwirtschaftmit 60 Prozent,
+2.
 
-4. Wirtschafts- und Sozialkundemit 10 Prozent.
+| Automatenbewirtschaftung | mit 10 Prozent, |
+| --- | --- |
+
+3.
+
+| Automatenwirtschaft | mit 60 Prozent, |
+| --- | --- |
+
+4.
+
+| Wirtschafts- und Sozialkunde | mit 10 Prozent. |
+| --- | --- |
 
 (2) Die Abschlussprüfung ist bestanden, wenn die Prüfungsleistungen wie folgt bewertet worden sind:
 
@@ -346,6 +385,8 @@ Teil 2 der Abschlussprüfung in der Fachrichtung Automatendienstleistung findet 
 1. der Prüfungsbereich schlechter als mit „ausreichend“ bewertet worden ist und
 
 2. die mündliche Ergänzungsprüfung für das Bestehen der Abschlussprüfung den Ausschlag geben kann.
+
+Bei der Ermittlung der Ergebnisse für diesen Prüfungsbereich sind das bisherige Ergebnis und das Ergebnis der mündlichen Ergänzungsprüfung im Verhältnis 2:1 zu gewichten.
 
 ## Abschnitt 3: Weitere Berufsausbildung
 
@@ -365,4 +406,69 @@ Berufsausbildungsverhältnisse zum Automatenfachmann und zur Automatenfachfrau, 
 
 Diese Verordnung tritt am 1. August 2015 in Kraft.
 
-### Anlage — (zu § 3 Absatz 1)
+### Anlage — (zu § 3 Absatz 1) Ausbildungsrahmenplan für die Berufsausbildung zum Automatenfachmann und zur Automatenfachfrau
+
+(Fundstelle: BGBl. I 2015, 1080 - 1086)
+
+Abschnitt A: fachrichtungsübergreifende berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten
+
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten | Zeitliche Richtwerte in Wochen im |  |
+| --- | --- | --- | --- | --- |
+| 1. bis 18. Monat | 19. bis 36. Monat |  |  |  |
+| 1 | 2 | 3 | 4 |  |
+| 1 | Automatenservice (§ 4 Absatz 2 Nummer 1) | a) Automaten nach Aufbau, Funktion und Art ihrer Dienstleistung unterscheiden b) Zahlungssysteme unterscheiden und auslesen c) Füllstände prüfen und Automaten bedarfsgerecht befüllen und leeren d) Reinigungs- und Wartungsarbeiten durchführen e) Sicht- und Funktionskontrollen an Automaten durchführen f) technische Unterlagen, Stücklisten, Tabellen, Diagramme, Handbücher und Betriebsanleitungen anwenden g) Störungen, Qualitätsmängel und deren Ursachen erkennen, vor Ort beheben und dokumentieren h) Maßnahmen zum Manipulationsschutz ergreifen i) Kunden die Funktion von Automaten erklären und sie in die Bedienung einweisen | 18 |  |
+| j) Explosionszeichnungen, Funktions-, Aufbau- und Anschlusspläne sowie Blockschaltbilder anwenden k) Verschleißteile erneuern, mechanische Baugruppen und Bauteile austauschen l) betriebsfertige Automaten aufstellen und mit vorhandenen Anschlüssen verbinden m) Maßnahmen zur Verkehrssicherheit am Aufstellplatz der Automaten ergreifen |  | 6 |  |  |
+| 2 | Umgang mit Informations- und Kommunikationssystemen (§ 4 Absatz 2 Nummer 2) | a) Informationssysteme nutzen, Software einsetzen und Peripheriegeräte anschließen b) Daten eingeben, pflegen und sichern und Vorschriften des Datenschutzes beachten c) Informationen beschaffen, auswerten und dokumentieren d) branchenspezifische Software anwenden | 4 |  |
+| e) digitale und analoge technische Prüf- und Messdaten lesen, auswerten, protokollieren und Berichte anfertigen |  | 3 |  |  |
+| 3 | Warenbewirtschaftung (§ 4 Absatz 2 Nummer 3) | a) automatengerechte Produkte unterscheiden b) Bedarf an Waren und Ersatzteilen ermitteln und nach Verwendungszwecken zusammenstellen c) Waren übernehmen, auf Vollständigkeit, Vollzähligkeit und Unversehrtheit prüfen d) Warenbestände und Warenzustand prüfen, Ablauffristen berücksichtigen und Fehlbestände ergänzen e) Waren und Ersatzteile lagern, abrufen und rückführen f) Lagerbestände kontrollieren g) Bezugsquellen ermitteln und Angebote einholen h) Bestellungen durchführen und Liefertermine überwachen i) Materialien und Gebrauchsgüter kostenbewusst einsetzen | 12 |  |
+| 4 | Abrechnung und Auswertung von Automatenaufstellplätzen (§ 4 Absatz 2 Nummer 4) | a) Kassierungen durchführen, Kassenbestände auslesen und dokumentieren und Zahlungsmittel prüfen b) Automatenabrechnungen, Kassenabschlüsse und Soll-Ist-Vergleiche durchführen c) Geldbewegungen dokumentieren | 10 |  |
+| d) Statistiken und betriebliche Kennziffern auswerten e) Automateneinsätze bewerten, Nachkalkulationen durchführen, Schlussfolgerungen ableiten und Optimierungen vorschlagen |  | 3 |  |  |
+| 5 | Verkaufsförderung (§ 4 Absatz 2 Nummer 5) | a) Gespräche, insbesondere mit Kunden oder Geschäftspartnern, führen und dabei kulturelle Besonderheiten und Verhaltensregeln berücksichtigen b) verkaufsfördernde Maßnahmen zur Kundenbindung und zur Kundengewinnung unterscheiden, vorbereiten und umsetzen c) über Leistungsangebote informieren und präsentieren und Kundenwünsche ermitteln | 12 |  |
+| d) Informations- und Beratungsgespräche führen e) Verbesserungen des Leistungsangebotes vorschlagen f) Beschwerden und Reklamationen entgegennehmen und bearbeiten |  | 3 |  |  |
+| 6 | Rechtliche Rahmenbedingungen für die Automatenwirtschaft (§ 4 Absatz 2 Nummer 6) | a) branchenbezogene Rechtsvorschriften beachten und anwenden b) Sicherheitsbestimmungen und Unfallverhütungsvorschriften beachten c) jugendschutzrechtliche Bestimmungen beachten und umsetzen d) hygienerechtliche Bestimmungen einhalten, umsetzen und Maßnahmen dokumentieren e) branchenbezogene Präventionsvorschriften beachten und Maßnahmen umsetzen f) datenschutzrechtliche Bestimmungen beachten und umsetzen | 10 |  |
+| g) steuerrechtliche Vorschriften beachten h) ordnungsrechtliche Vorschriften bei der Automatenaufstellung einhalten |  | 2 |  |  |
+
+Abschnitt B: berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten in der Fachrichtung Automatenmechatronik
+
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten | Zeitliche Richtwerte in Wochen im |  |
+| --- | --- | --- | --- | --- |
+| 1. bis 18. Monat | 19. bis 36. Monat |  |  |  |
+| 1 | 2 | 3 | 4 |  |
+| 1 | Vorbereiten und Installieren von Automaten (§ 4 Absatz 3 Nummer 1) | a) Betriebsmittel unter Beachtung ihrer mechanischen und elektrischen Sicherheit auswählen b) einschlägige Bestimmungen des Verbandes der Elektrotechnik (VDE-Bestimmungen) und Unfallverhütungsvorschriften für Arbeiten an elektrischen Anlagen anwenden c) Schutz gegen direktes und indirektes Berühren von spannungsführenden Teilen prüfen und sicherstellen d) Bauteile und Werkstoffe manuell und maschinell bearbeiten e) Anschlussteile, insbesondere Kabelschuhe, Aderendhülsen und Stecker an elektrischen Leitern, anbringen f) elektrische Leiter durch Löten, Klemmen und Stecken anschließen und verbinden g) Baugruppen und Geräte mit unterschiedlichen Anschlusstechniken verbinden und konfigurieren h) Leitungen und deren Schutzeinrichtungen, insbesondere hinsichtlich Belastbarkeit, beurteilen und Leitungen und Verlegesysteme auswählen und zurichten i) Versorgungsanschlüsse, insbesondere zur Energieversorgung, prüfen j) mechanische und elektrische Schutzmaßnahmen auf ihre Wirksamkeit prüfen k) Geräte und Einrichtungen auf Funktion und Dichtheit prüfen, Maßnahmen zur Störungsbeseitigung ergreifen und Änderungen dokumentieren l) Messverfahren und Messgeräte auswählen, handhaben und Ergebnisse dokumentieren |  | 12 |
+| 2 | Montage und Inbetriebnahme von Automaten (§ 4 Absatz 3 Nummer 2) | a) Arbeits- und Sicherheitsregeln beim Transport und beim Heben von Hand und mit Hebezeugen anwenden b) Automaten zum Transport anschlagen und sichern, Hebezeuge und Rollen handhaben und Transport durchführen c) Aufstellort und Befestigungsart nach den automatenspezifischen Erfordernissen und Beanspruchungen auswählen d) Automaten aufstellen, montieren oder nachrüsten, Funktionsfähigkeit herstellen, elektromagnetische Verträglichkeit beachten und Standsicherheit gewährleisten e) Sensoren und Aktoren prüfen und einstellen, Isolationswiderstände messen und beurteilen f) Funktions- und Sicherheitsprüfungen durchführen, insbesondere Messen der elektrischen Spannungen und Ströme, Messen der Schleifenimpedanz, sowie Prüfen des Drehfeldes und der Fehlerstrom-Schutzeinrichtungen und Ergebnisse dokumentieren g) Automaten durch Sichtkontrolle prüfen und in Betrieb nehmen |  | 12 |
+| 3 | Wartung und Instandhaltung von Automaten (§ 4 Absatz 3 Nummer 3) | a) Wartungs- und Instandhaltungsmaßnahmen durchführen und dokumentieren und Diagnose- und Wartungssysteme nutzen b) Störungen am Automaten feststellen, analysieren und beseitigen c) Baugruppen und -teile demontieren, reinigen, instand setzen und montieren und Verschleißteile austauschen d) elektrische Pläne, Funktions-, Aufbau- und Anschlusspläne anwenden e) mechanische Schutzeinrichtungen prüfen f) elektrische Verbindungen, insbesondere an Anschlüssen, auf Beschädigungen prüfen g) Systemparameter bei der Inbetriebnahme ermitteln und Soll-Ist-Werte vergleichen, beurteilen, einstellen und dokumentieren h) Funktionsprüfungen durchführen |  | 24 |
+| 4 | Informations- und Kommunikationstechnik (§ 4 Absatz 3 Nummer 4) | a) Datensysteme nutzen, Vorschriften des Datenschutzes beachten und Daten pflegen und sichern b) branchenspezifische Betriebssysteme nutzen und Softwarekomponenten auswählen, installieren, testen, anpassen und dokumentieren c) IT-Systeme in Netzwerke einbinden, Datenübertragung und Netzwerke prüfen und Störungen beheben d) Testprogramme einsetzen und Hardwarekomponenten auswählen, prüfen und austauschen e) Kompatibilität von Hardwarekomponenten sowie Systemvoraussetzungen für Software prüfen |  | 4 |
+
+Abschnitt C: berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten in der Fachrichtung Automatendienstleistung
+
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten | Zeitliche Richtwerte in Wochen im |  |
+| --- | --- | --- | --- | --- |
+| 1. bis 18. Monat | 19. bis 36. Monat |  |  |  |
+| 1 | 2 | 3 | 4 |  |
+| 1 | Marketing (§ 4 Absatz 4 Nummer 1) | a) Markt- und Standortanalysen durchführen b) Automaten nach Standortgesichtspunkten auswählen c) Marketingmaßnahmen entwickeln, durchführen und kontrollieren und Ergebnisse bewerten d) Presse- und Öffentlichkeitsarbeit durchführen |  | 13 |
+| 2 | Personalwirtschaft (§ 4 Absatz 4 Nummer 2) | a) Personaleinsatzplanung durchführen b) Instrumente der Personalbeschaffung und -auswahl anwenden c) Vorgänge der Personalverwaltung, auch in Verbindung mit Beginn und Beendigung von Beschäftigungsverhältnissen sowie Arbeits- und Fehlzeiten, unter Beachtung arbeits- und tarifrechtlicher Bestimmungen bearbeiten d) Personalentwicklungsmaßnahmen planen und umsetzen e) Entgeltabrechnungen vorbereiten und deren Positionen erklären |  | 13 |
+
+Abschnitt D: Wahlqualifikationen in der Fachrichtung Automatendienstleistung
+
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten | Zeitliche Richtwerte in Wochen im |  |
+| --- | --- | --- | --- | --- |
+| 1. bis 18. Monat | 19. bis 36. Monat |  |  |  |
+| 1 | 2 | 3 | 4 |  |
+| 1 | Kaufmännische Geschäftsprozesse (§ 4 Absatz 5 Nummer 1) | a) Preise kalkulieren und gestalten und Reparatur- und Serviceleistungen planen, anbieten und organisieren b) Standortkalkulationen erstellen und Standortinvestitionen planen c) Bonitätsprüfungen durchführen d) Finanzierungsarten auswählen und Finanzierungskosten ermitteln e) Verträge vorbereiten und allgemeine Geschäftsbedingungen anwenden f) Rechnungen erstellen und Vorgänge des Zahlungsverkehrs und des Mahnwesens bearbeiten g) Eingangsrechnungen bearbeiten h) Geschäftsvorgänge buchen i) Kosten und Erlöse ermitteln und analysieren und betriebliche Erfolgsrechnungen vorbereiten j) Statistiken erstellen und auswerten und Daten für kaufmännische Planungs-, Steuerungs- und Kontrollaufgaben aufbereiten k) vorbereitende Arbeiten für Abschlüsse durchführen |  | 26 |
+| 2 | Kundenbetreuung (§ 4 Absatz 5 Nummer 2) | a) Arbeiten kundenorientiert durchführen und Einhaltung von Kundenanforderungen kontrollieren b) Ursachen von Konflikten analysieren und zur Vermeidung von Kommunikationsstörungen beitragen c) sprachliche und nichtsprachliche Ausdrucksformen situationsgerecht anwenden d) Kunden über das Angebot an Dienstleistungen und Produkten informieren e) Kundenwünsche ermitteln und Kunden unter Berücksichtigung ihrer Wünsche beraten f) Reklamationen entgegennehmen, bearbeiten und Lösungen aufzeigen g) Auswirkungen des persönlichen Erscheinungsbildes und Verhaltens auf Kunden erkennen und beachten h) Mitteilungen und Aufträge entgegennehmen und weiterleiten |  | 26 |
+
+Abschnitt E: fachrichtungsübergreifende, integrativ zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten
+
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten | Zeitliche Richtwerte in Wochen im |  |
+| --- | --- | --- | --- | --- |
+| 1. bis 18. Monat | 19. bis 36. Monat |  |  |  |
+| 1 | 2 | 3 | 4 |  |
+| 1 | Berufsbildung, Arbeits- und Tarifrecht (§ 4 Absatz 6 Nummer 1) | a) Bedeutung des Ausbildungsvertrages erklären, insbesondere Abschluss, Dauer und Beendigung b) gegenseitige Rechte und Pflichten aus dem Ausbildungsvertrag nennen c) Möglichkeiten der beruflichen Fortbildung nennen d) wesentliche Teile des Arbeitsvertrages nennen e) wesentliche Bestimmungen der für den Ausbildungsbetrieb geltenden Tarifverträge nennen | während der gesamten Ausbildung |  |
+| 2 | Aufbau und Organisation des Ausbildungsbetriebes (§ 4 Absatz 6 Nummer 2) | a) Aufbau und Aufgaben des Ausbildungsbetriebes erläutern b) Grundfunktionen des Ausbildungsbetriebes wie Angebot, Beschaffung, Fertigung, Absatz und Verwaltung erklären c) Beziehungen des Ausbildungsbetriebes und seiner Beschäftigten zu Wirtschaftsorganisationen, Berufsvertretungen und Gewerkschaften nennen d) Grundlagen, Aufgaben und Arbeitsweise der betriebsverfassungs- oder personalvertretungsrechtlichen Organe des Ausbildungsbetriebes beschreiben |  |  |
+| 3 | Sicherheit und Gesundheitsschutz bei der Arbeit (§ 4 Absatz 6 Nummer 3) | a) Gefährdung von Sicherheit und Gesundheit am Arbeitsplatz feststellen und Maßnahmen zur Vermeidung der Gefährdung ergreifen b) berufsbezogene Arbeitsschutz- und Unfallverhütungsvorschriften anwenden c) Verhaltensweisen bei Unfällen beschreiben sowie erste Maßnahmen einleiten d) Vorschriften des vorbeugenden Brandschutzes anwenden und Verhaltensweisen bei Bränden beschreiben und Maßnahmen zur Brandbekämpfung ergreifen |  |  |
+| 4 | Umweltschutz (§ 4 Absatz 6 Nummer 4) | Zur Vermeidung betriebsbedingter Umweltbelastungen im beruflichen Einwirkungsbereich beitragen, insbesondere a) mögliche Umweltbelastungen durch den Ausbildungsbetrieb und seinen Beitrag zum Umweltschutz an Beispielen erklären b) für den Ausbildungsbetrieb geltende Regelungen des Umweltschutzes anwenden c) Möglichkeiten der wirtschaftlichen und umweltschonenden Energie- und Materialverwendung nutzen d) Abfälle vermeiden und Stoffe und Materialien einer umweltschonenden Entsorgung zuführen |  |  |
+| 5 | Arbeitsorganisation und Kommunikation (§ 4 Absatz 6 Nummer 5) | a) Aufgaben im Team planen und bearbeiten b) Arbeitsschritte unter Berücksichtigung personalrechtlicher und wirtschaftlicher Gesichtspunkte planen und Arbeitsmittel festlegen c) Gespräche mit Mitarbeitern und Mitarbeiterinnen sowie Vorgesetzten situationsgerecht führen und Sachverhalte darstellen d) betriebliche Abläufe beurteilen und planen e) Termine planen und kontrollieren f) Arbeitsvorgänge im eigenen Arbeitsbereich analysieren und Maßnahmen zur Verbesserung umsetzen | 8 |  |
+| g) Arbeitsabläufe unter Berücksichtigung terminlicher, ergonomischer, ökologischer, wirtschaftlicher und sicherheitstechnischer Gesichtspunkte planen h) Arbeitsabläufe zeitlich und personell planen i) Kommunikationstechniken anwenden j) Standardsoftware anwenden und Daten eingeben, sichern und pflegen k) fremdsprachliche Fachbegriffe anwenden |  | 4 |  |  |
+| 6 | Unternehmerisches Handeln (§ 4 Absatz 6 Nummer 6) | a) Selbständigkeit als Perspektive der Berufs- und Lebensplanung erläutern b) Voraussetzungen und Rahmenbedingungen, Chancen und Risiken unternehmerischen Handelns aufzeigen c) rechtliche und finanzielle Bedingungen für die Gründung eines Unternehmens erläutern und Rechtsformen unterscheiden |  | 3 |
+| 7 | Durchführen von qualitätssichernden Maßnahmen (§ 4 Absatz 6 Nummer 7) | a) Aufgaben und Ziele des Qualitätsmanagements anhand betrieblicher Beispiele unterscheiden und zur Verbesserung der Arbeit im eigenen Arbeitsbereich beitragen b) qualitätssichernde Maßnahmen anwenden c) Zwischen- und Endkontrollen anhand des Arbeitsauftrages durchführen, auswerten und Ergebnisse dokumentieren | 4 |  |
+| d) Ursachen von Fehlern und Qualitätsmängeln systematisch suchen, beseitigen und dokumentieren e) Qualität von Teilen und Produkten prüfen und sichern f) Abnahme- oder Übergabeprotokoll erstellen |  | 2 |  |  |

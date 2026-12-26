@@ -1,5 +1,4 @@
-# Gesetz über die Errichtung einer Stiftung
-Bundespräsident-Theodor-Heuss-Haus
+# Gesetz über die Errichtung einer Stiftung Bundespräsident-Theodor-Heuss-Haus
 
 **Abkürzung:** BPräsTHHStiftG
 **Ausfertigungsdatum:** 1994-05-27

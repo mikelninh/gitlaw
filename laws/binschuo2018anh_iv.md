@@ -1,4 +1,4 @@
-# Eingeschränkte technische Vorschriften für Fahrzeuge auf Binnenwasserstraßen der Zonen 3 außerhalb des Rheins und 4
+# Eingeschränkte technische Vorschriften für Fahrzeuge auf Binnenwasserstraßen der Zonen 3 außerhalb des Rheins und 4 (Anhang IV der Binnenschiffsuntersuchungsordnung BGBl I 2018, 1398)
 
 **Abkürzung:** BinSchUO2018Anh IV
 **Ausfertigungsdatum:** 2018-09-21
@@ -47,6 +47,8 @@ a) wenn sie sprühwasser- und wetterdicht abgeschlossen werden können, auf 0,15
 
 b) wenn sie nicht sprühwasser- und wetterdicht abgeschlossen werden können, auf 0,20 m
 
+verringert werden.
+
 > (+++ § 3.02: Zur Nichtanwendung vgl. § 1.02 Nr. 6 BinSchUO2018Anh II +++)
 
 ### § 3.03 — Freibord
@@ -93,6 +95,25 @@ Fahrgastschiffe müssen auf Wasserstraßen der Zone 4 nicht mit einem zweiten un
 
 ### § 5.02 — Übergangsbestimmungen für Fahrzeuge, die schon in Betrieb sind
 
-1. Fahrzeuge, die den Vorschriften dieses Anhangs nicht vollständig entsprechen, müssen den in nachstehender Tabelle aufgeführten Übergangsbestimmungen angepasst werden. Im Fall der Erteilung eines neuen zusätzlichen Unionszeugnisses für Binnenschiffe nach § 5.01 Nummer 1 ist das zusätzliche Gemeinschaftszeugnis oder eine Anlage zum Gemeinschaftszeugnis für Binnenschiffe als Nachweis vorzulegen und einzuziehen.
+1. Fahrzeuge, die den Vorschriften dieses Anhangs nicht vollständig entsprechen, müssen den in nachstehender Tabelle aufgeführten Übergangsbestimmungen angepasst werden.
 
-2. In der Tabelle bedeuten –„N.E.U.“:Die Vorschrift gilt nicht für Fahrzeuge, die schon in Betrieb sind, es sei denn, die betroffenen Teile werden ersetzt oder umgebaut, d. h., die Vorschrift gilt nur für Neubauten sowie bei Ersatz oder bei Umbau der betroffenen Teile oder Bereiche. Werden bestehende Teile durch Austauschteile in gleicher Technik und Machart ersetzt, bedeutet dies keinen Ersatz „E“ im Sinne dieser Übergangsbestimmungen.–„Erteilung oder Erneuerung des zusätzlichen Unionszeugnisses für Binnenschiffe“:Die Vorschrift muss bei der nächsten auf das angegebene Datum folgenden Erteilung oder Erneuerung der Gültigkeitsdauer des zusätzlichen Unionszeugnisses für Binnenschiffe oder der Anlage zum Unionszeugnis für Binnenschiffe erfüllt sein.§InhaltFrist oder Bemerkungen1.02AnkerausrüstungN.E.U., spätestens bei Erteilung oder Erneuerung des zusätzlichen Unionszeugnisses für Binnenschiffe nach dem 30.12.20491.03GeschwindigkeitN.E.U., spätestens bei Erteilung oder Erneuerung des zusätzlichen Unionszeugnisses für Binnenschiffe nach dem 30.12.20493.02SicherheitsabstandN.E.U., spätestens bei Erteilung oder Erneuerung des zusätzlichen Unionszeugnisses für Binnenschiffe nach dem 30.12.20493.03FreibordN.E.U., spätestens bei Erteilung oder Erneuerung des zusätzlichen Unionszeugnisses für Binnenschiffe nach dem 30.12.20493.04AnkerausrüstungN.E.U., spätestens bei Erteilung oder Erneuerung des zusätzlichen Unionszeugnisses für Binnenschiffe nach dem 30.12.20493.05GeschwindigkeitN.E.U., spätestens bei Erteilung oder Erneuerung des zusätzlichen Unionszeugnisses für Binnenschiffe nach dem 30.12.2049 „N.E.U.“: Die Vorschrift gilt nicht für Fahrzeuge, die schon in Betrieb sind, es sei denn, die betroffenen Teile werden ersetzt oder umgebaut, d. h., die Vorschrift gilt nur für Neubauten sowie bei Ersatz oder bei Umbau der betroffenen Teile oder Bereiche. Werden bestehende Teile durch Austauschteile in gleicher Technik und Machart ersetzt, bedeutet dies keinen Ersatz „E“ im Sinne dieser Übergangsbestimmungen. „Erteilung oder Erneuerung des zusätzlichen Unionszeugnisses für Binnenschiffe“: Die Vorschrift muss bei der nächsten auf das angegebene Datum folgenden Erteilung oder Erneuerung der Gültigkeitsdauer des zusätzlichen Unionszeugnisses für Binnenschiffe oder der Anlage zum Unionszeugnis für Binnenschiffe erfüllt sein.§InhaltFrist oder Bemerkungen1.02AnkerausrüstungN.E.U., spätestens bei Erteilung oder Erneuerung des zusätzlichen Unionszeugnisses für Binnenschiffe nach dem 30.12.20491.03GeschwindigkeitN.E.U., spätestens bei Erteilung oder Erneuerung des zusätzlichen Unionszeugnisses für Binnenschiffe nach dem 30.12.20493.02SicherheitsabstandN.E.U., spätestens bei Erteilung oder Erneuerung des zusätzlichen Unionszeugnisses für Binnenschiffe nach dem 30.12.20493.03FreibordN.E.U., spätestens bei Erteilung oder Erneuerung des zusätzlichen Unionszeugnisses für Binnenschiffe nach dem 30.12.20493.04AnkerausrüstungN.E.U., spätestens bei Erteilung oder Erneuerung des zusätzlichen Unionszeugnisses für Binnenschiffe nach dem 30.12.20493.05GeschwindigkeitN.E.U., spätestens bei Erteilung oder Erneuerung des zusätzlichen Unionszeugnisses für Binnenschiffe nach dem 30.12.2049
+Im Fall der Erteilung eines neuen zusätzlichen Unionszeugnisses für Binnenschiffe nach § 5.01 Nummer 1 ist das zusätzliche Gemeinschaftszeugnis oder eine Anlage zum Gemeinschaftszeugnis für Binnenschiffe als Nachweis vorzulegen und einzuziehen.
+
+2. In der Tabelle bedeuten
+
+– „N.E.U.“:
+
+Die Vorschrift gilt nicht für Fahrzeuge, die schon in Betrieb sind, es sei denn, die betroffenen Teile werden ersetzt oder umgebaut, d. h., die Vorschrift gilt nur für Neubauten sowie bei Ersatz oder bei Umbau der betroffenen Teile oder Bereiche. Werden bestehende Teile durch Austauschteile in gleicher Technik und Machart ersetzt, bedeutet dies keinen Ersatz „E“ im Sinne dieser Übergangsbestimmungen.
+
+– „Erteilung oder Erneuerung des zusätzlichen Unionszeugnisses für Binnenschiffe“:
+
+Die Vorschrift muss bei der nächsten auf das angegebene Datum folgenden Erteilung oder Erneuerung der Gültigkeitsdauer des zusätzlichen Unionszeugnisses für Binnenschiffe oder der Anlage zum Unionszeugnis für Binnenschiffe erfüllt sein.
+
+| § | Inhalt | Frist oder Bemerkungen |
+| --- | --- | --- |
+| 1.02 | Ankerausrüstung | N.E.U., spätestens bei Erteilung oder Erneuerung des zusätzlichen Unionszeugnisses für Binnenschiffe nach dem 30.12.2049 |
+| 1.03 | Geschwindigkeit | N.E.U., spätestens bei Erteilung oder Erneuerung des zusätzlichen Unionszeugnisses für Binnenschiffe nach dem 30.12.2049 |
+| 3.02 | Sicherheitsabstand | N.E.U., spätestens bei Erteilung oder Erneuerung des zusätzlichen Unionszeugnisses für Binnenschiffe nach dem 30.12.2049 |
+| 3.03 | Freibord | N.E.U., spätestens bei Erteilung oder Erneuerung des zusätzlichen Unionszeugnisses für Binnenschiffe nach dem 30.12.2049 |
+| 3.04 | Ankerausrüstung | N.E.U., spätestens bei Erteilung oder Erneuerung des zusätzlichen Unionszeugnisses für Binnenschiffe nach dem 30.12.2049 |
+| 3.05 | Geschwindigkeit | N.E.U., spätestens bei Erteilung oder Erneuerung des zusätzlichen Unionszeugnisses für Binnenschiffe nach dem 30.12.2049 |

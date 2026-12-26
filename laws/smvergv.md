@@ -40,9 +40,19 @@ Auf Grund des § 50 des Bundesbesoldungsgesetzes, der durch Artikel 2 Nummer 3 d
 
 ### § 3 — Höhe des Anspruchs bei Vollzeitbeschäftigung
 
+Die Vergütung beträgt je Stunde für Vollzeitbeschäftigte
+
+| 1. | in den Besoldungsgruppen A 3 und A 4 | 15,42 Euro, |
+| --- | --- | --- |
+| 2. | in den Besoldungsgruppen A 5 bis A 8 | 18,22 Euro, |
+| 3. | in den Besoldungsgruppen A 9 bis A 12 | 25,03 Euro, |
+| 4. | in den Besoldungsgruppen A 13 bis A 16 | 34,46 Euro. |
+
 ### § 4 — Höhe des Anspruchs bei Teilzeitbeschäftigung
 
 (1) Teilzeitbeschäftigte erhalten je Stunde Mehrarbeit bis zum Erreichen der regelmäßigen Arbeitszeit von Vollzeitbeschäftigten eine Vergütung in Höhe des auf eine Stunde entfallenden Anteils der Besoldung entsprechender Vollzeitbeschäftigter.
+
+(2) Zur Ermittlung der auf eine Stunde entfallenden anteiligen Besoldung sind die monatlichen Bezüge entsprechender Vollzeitbeschäftigter durch das 4,348-Fache ihrer regelmäßigen wöchentlichen Arbeitszeit zu teilen. Bezüge, die nicht der anteiligen Kürzung nach § 6 Absatz 1 des Bundesbesoldungsgesetzes unterliegen, bleiben unberücksichtigt.
 
 (3) Mehrarbeit, die über die regelmäßige Arbeitszeit von Vollzeitbeschäftigten hinausgeht, wird nach § 3 vergütet.
 

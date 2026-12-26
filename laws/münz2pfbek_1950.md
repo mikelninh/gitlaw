@@ -17,3 +17,5 @@
 (4) Auf der Schauseite zeigen die Münzen innerhalb des erhabenen Randes in Antiqua die Umschrift "BUNDESREPUBLIK DEUTSCHLAND" und am unteren Rand, durch je einen Punkt vom Beginn und Ende der Umschrift getrennt, die Jahreszahl. Die Mitte zeigt einen aufrecht stehenden fünfblättrigen Eichenzweig, der mit seinem unteren Ende auf einem waagerecht angebrachten Stäbchen ruht.
 
 ### Schlußformel
+
+Der Bundeskanzler Der Bundesminister der Finanzen

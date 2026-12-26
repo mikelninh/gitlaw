@@ -2,7 +2,7 @@
 
 **Abkürzung:** FinDASaV
 **Ausfertigungsdatum:** 2002-04-29
-**Stand:** Zuletzt geändert durch Art. 61 G v. 4.2.2026 I Nr. 33
+**Stand:** Zuletzt geändert durch Art. 7 G v. 25.9.2026 I Nr. 275
 
 ---
 
@@ -18,4 +18,6 @@ Die Bundesanstalt für Finanzdienstleistungsaufsicht erhält die anliegende Satz
 
 Diese Verordnung tritt am 1. Mai 2002 in Kraft.
 
-### Anlage — (zu § 1)
+### Anlage — (zu § 1) Satzung der Bundesanstalt für Finanzdienstleistungsaufsicht
+
+(Text der Satzung siehe: FinDASa)

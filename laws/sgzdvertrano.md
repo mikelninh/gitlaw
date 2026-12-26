@@ -1,5 +1,4 @@
-# Allgemeine Anordnung über die Vertretung der Bundesrepublik Deutschland
-vor den Gerichten der Sozialgerichtsbarkeit im Bereich des Zivildienstes
+# Allgemeine Anordnung über die Vertretung der Bundesrepublik Deutschland vor den Gerichten der Sozialgerichtsbarkeit im Bereich des Zivildienstes
 
 **Abkürzung:** SGZDVertrAnO
 **Ausfertigungsdatum:** 1982-12-14
@@ -16,8 +15,12 @@ Auf Grund des § 51 Abs. 3 Nr. 3 Zivildienstgesetz in der Fassung der Bekanntmac
 
 - des Ausgleichs für Zivildienstbeschädigungen (§ 50 ZDG)
 
+auf das Bundesamt für den Zivildienst, Sibille-Hartmann-Straße 2 - 6, 5000 Köln 51.
+
 ### § 2
 
 Diese Anordnung tritt am Tage nach der Veröffentlichung im Bundesgesetzblatt in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Jugend, Familie und Gesundheit

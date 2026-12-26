@@ -22,3 +22,5 @@ Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes in Verbindung
 Diese Verordnung tritt am 1. Oktober 1982 in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Wirtschaft

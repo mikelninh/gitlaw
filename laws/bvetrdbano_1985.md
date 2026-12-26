@@ -1,5 +1,4 @@
-# Allgemeine Anordnung über die Vertretung bei Klagen aus dem
-Beamtenverhältnis im Bereich der Deutschen Bundesbahn
+# Allgemeine Anordnung über die Vertretung bei Klagen aus dem Beamtenverhältnis im Bereich der Deutschen Bundesbahn
 
 **Abkürzung:** BVetrDBAnO 1985
 **Ausfertigungsdatum:** 1985-03-21
@@ -14,8 +13,12 @@ Auf Grund des § 174 Abs. 3 des Bundesbeamtengesetzes in der Fassung der Bekannt
 
 2. Für die Geschäftsbereiche Bahnbus obliegt die gerichtliche Vertretung der Deutschen Bundesbahn den Bundesbahndirektionen, in deren Bezirk die Geschäftsbereiche Bahnbus ihren Sitz haben.
 
+Wir behalten uns im Einzelfall die gerichtliche Vertretung der Deutschen Bundesbahn in den Fällen der Nummer 1 Satz 1 und der Nummer 2 dieser Allgemeinen Anordnung vor.
+
 ### II.
 
 Diese Anordnung tritt am 1. Mai 1985 in Kraft.
 
 ### Schlußformel
+
+Deutsche Bundesbahn

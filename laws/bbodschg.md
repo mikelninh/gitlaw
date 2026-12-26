@@ -8,6 +8,44 @@
 
 ### Inhaltsübersicht
 
+| Erster Teil |  |
+| --- | --- |
+| Allgemeine Vorschriften |  |
+| § 1 | Zweck und Grundsätze des Gesetzes |
+| § 2 | Begriffsbestimmungen |
+| § 3 | Anwendungsbereich |
+| Zweiter Teil |  |
+| Grundsätze und Pflichten |  |
+| § 4 | Pflichten zur Gefahrenabwehr |
+| § 5 | Entsiegelung |
+| § 6 | Auf- und Einbringen von Materialien auf oder in den Boden |
+| § 7 | Vorsorgepflicht |
+| § 8 | Werte und Anforderungen |
+| § 9 | Gefährdungsabschätzung und Untersuchungsanordnungen |
+| § 10 | Sonstige Anordnungen |
+| Dritter Teil |  |
+| Ergänzende Vorschriften für Altlasten |  |
+| § 11 | Erfassung |
+| § 12 | Information der Betroffenen |
+| § 13 | Sanierungsuntersuchungen und Sanierungsplanung |
+| § 14 | Behördliche Sanierungsplanung |
+| § 15 | Behördliche Überwachung, Eigenkontrolle |
+| § 16 | Ergänzende Anordnungen zur Altlastensanierung |
+| Vierter Teil |  |
+| Landwirtschaftliche Bodennutzung |  |
+| § 17 | Gute fachliche Praxis in der Landwirtschaft |
+| Fünfter Teil |  |
+| Schlußvorschriften |  |
+| § 18 | Sachverständige und Untersuchungsstellen |
+| § 19 | Datenübermittlung |
+| § 20 | Anhörung beteiligter Kreise |
+| § 21 | Landesrechtliche Regelungen |
+| § 22 | Erfüllung von bindenden Beschlüssen der Europäischen Gemeinschaften |
+| § 23 | Landesverteidigung |
+| § 24 | Kosten |
+| § 25 | Wertausgleich |
+| § 26 | Bußgeldvorschriften |
+
 ## Erster Teil: Allgemeine Vorschriften
 
 ### § 1 — Zweck und Grundsätze des Gesetzes
@@ -20,11 +58,25 @@ Zweck dieses Gesetzes ist es, nachhaltig die Funktionen des Bodens zu sichern od
 
 (2) Der Boden erfüllt im Sinne dieses Gesetzes
 
-1. natürliche Funktionen alsa)Lebensgrundlage und Lebensraum für Menschen, Tiere, Pflanzen und Bodenorganismen, b)Bestandteil des Naturhaushalts, insbesondere mit seinen Wasser- und Nährstoffkreisläufen, c)Abbau-, Ausgleichs- und Aufbaumedium für stoffliche Einwirkungen auf Grund der Filter-, Puffer- und Stoffumwandlungseigenschaften, insbesondere auch zum Schutz des Grundwassers, Lebensgrundlage und Lebensraum für Menschen, Tiere, Pflanzen und Bodenorganismen, Bestandteil des Naturhaushalts, insbesondere mit seinen Wasser- und Nährstoffkreisläufen, Abbau-, Ausgleichs- und Aufbaumedium für stoffliche Einwirkungen auf Grund der Filter-, Puffer- und Stoffumwandlungseigenschaften, insbesondere auch zum Schutz des Grundwassers,
+1. natürliche Funktionen als
+
+a) Lebensgrundlage und Lebensraum für Menschen, Tiere, Pflanzen und Bodenorganismen,
+
+b) Bestandteil des Naturhaushalts, insbesondere mit seinen Wasser- und Nährstoffkreisläufen,
+
+c) Abbau-, Ausgleichs- und Aufbaumedium für stoffliche Einwirkungen auf Grund der Filter-, Puffer- und Stoffumwandlungseigenschaften, insbesondere auch zum Schutz des Grundwassers,
 
 2. Funktionen als Archiv der Natur- und Kulturgeschichte sowie
 
-3. Nutzungsfunktionen alsa)Rohstofflagerstätte, b)Fläche für Siedlung und Erholung, c)Standort für die land- und forstwirtschaftliche Nutzung, d)Standort für sonstige wirtschaftliche und öffentliche Nutzungen, Verkehr, Ver- und Entsorgung. Rohstofflagerstätte, Fläche für Siedlung und Erholung, Standort für die land- und forstwirtschaftliche Nutzung, Standort für sonstige wirtschaftliche und öffentliche Nutzungen, Verkehr, Ver- und Entsorgung.
+3. Nutzungsfunktionen als
+
+a) Rohstofflagerstätte,
+
+b) Fläche für Siedlung und Erholung,
+
+c) Standort für die land- und forstwirtschaftliche Nutzung,
+
+d) Standort für sonstige wirtschaftliche und öffentliche Nutzungen, Verkehr, Ver- und Entsorgung.
 
 (3) Schädliche Bodenveränderungen im Sinne dieses Gesetzes sind Beeinträchtigungen der Bodenfunktionen, die geeignet sind, Gefahren, erhebliche Nachteile oder erhebliche Belästigungen für den einzelnen oder die Allgemeinheit herbeizuführen.
 
@@ -35,6 +87,8 @@ Zweck dieses Gesetzes ist es, nachhaltig die Funktionen des Bodens zu sichern od
 1. stillgelegte Abfallbeseitigungsanlagen sowie sonstige Grundstücke, auf denen Abfälle behandelt, gelagert oder abgelagert worden sind (Altablagerungen), und
 
 2. Grundstücke stillgelegter Anlagen und sonstige Grundstücke, auf denen mit umweltgefährdenden Stoffen umgegangen worden ist, ausgenommen Anlagen, deren Stillegung einer Genehmigung nach dem Atomgesetz bedarf (Altstandorte),
+
+durch die schädliche Bodenveränderungen oder sonstige Gefahren für den einzelnen oder die Allgemeinheit hervorgerufen werden.
 
 (6) Altlastverdächtige Flächen im Sinne dieses Gesetzes sind Altablagerungen und Altstandorte, bei denen der Verdacht schädlicher Bodenveränderungen oder sonstiger Gefahren für den einzelnen oder die Allgemeinheit besteht.
 
@@ -74,6 +128,8 @@ Zweck dieses Gesetzes ist es, nachhaltig die Funktionen des Bodens zu sichern od
 
 11. Vorschriften des Bundes-Immissionsschutzgesetzes und der auf Grund dieses Gesetzes erlassenen Rechtsverordnungen über die Errichtung und den Betrieb von Anlagen unter Berücksichtigung von Absatz 3
 
+Einwirkungen auf den Boden nicht regeln.
+
 (2) Dieses Gesetz findet keine Anwendung auf Anlagen, Tätigkeiten, Geräte oder Vorrichtungen, Kernbrennstoffe und sonstige radioaktive Stoffe, Grundstücke, Teile von Grundstücken, Gewässer und Grubenbaue, soweit Rechtsvorschriften den Schutz vor den Gefahren der Kernenergie oder der Wirkung ionisierender Strahlen regeln. Dieses Gesetz gilt ferner nicht für das Aufsuchen, Bergen, Befördern, Lagern, Behandeln und Vernichten von Kampfmitteln.
 
 (3) Im Hinblick auf das Schutzgut Boden gelten schädliche Bodenveränderungen im Sinne des § 2 Abs. 3 dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Rechtsverordnungen, soweit sie durch Immissionen verursacht werden, als schädliche Umwelteinwirkungen nach § 3 Abs. 1 des Bundes-Immissionsschutzgesetzes, im übrigen als sonstige Gefahren, erhebliche Nachteile oder erhebliche Belästigungen nach § 5 Abs. 1 Nr. 1 des Bundes-Immissionsschutzgesetzes. Zur näheren Bestimmung der immissionsschutzrechtlichen Vorsorgepflichten sind die in einer Rechtsverordnung nach § 8 Abs. 2 festgelegten Werte heranzuziehen, sobald in einer Rechtsverordnung oder in einer Verwaltungsvorschrift des Bundes bestimmt worden ist, welche Zusatzbelastungen durch den Betrieb einer Anlage nicht als ursächlicher Beitrag zum Entstehen schädlicher Bodenveränderungen anzusehen sind. In der Rechtsverordnung oder der Verwaltungsvorschrift soll gleichzeitig geregelt werden, daß bei Unterschreitung bestimmter Emissionsmassenströme auch ohne Ermittlung der Zusatzbelastung davon auszugehen ist, daß die Anlage nicht zu schädlichen Bodenveränderungen beiträgt.
@@ -98,14 +154,15 @@ Zweck dieses Gesetzes ist es, nachhaltig die Funktionen des Bodens zu sichern od
 
 Soweit die Vorschriften des Baurechts die Befugnisse der Behörden nicht regeln, wird die Bundesregierung ermächtigt, nach Anhörung der beteiligten Kreise (§ 20) durch Rechtsverordnung mit Zustimmung des Bundesrates Grundstückseigentümer zu verpflichten, bei dauerhaft nicht mehr genutzten Flächen, deren Versiegelung im Widerspruch zu planungsrechtlichen Festsetzungen steht, den Boden in seiner Leistungsfähigkeit im Sinne des § 1 so weit wie möglich und zumutbar zu erhalten oder wiederherzustellen. Bis zum Inkrafttreten einer Rechtsverordnung nach Satz 1 können durch die nach Landesrecht zuständigen Behörden im Einzelfall gegenüber den nach Satz 1 Verpflichteten Anordnungen zur Entsiegelung getroffen werden, wenn die in Satz 1 im übrigen genannten Voraussetzungen vorliegen.
 
-### § 6 — Auf- und Einbringen von Materialien auf oder in
-den Boden
+### § 6 — Auf- und Einbringen von Materialien auf oder in den Boden
 
 Die Bundesregierung wird ermächtigt, nach Anhörung der beteiligten Kreise (§ 20) durch Rechtsverordnung mit Zustimmung des Bundesrates zur Erfüllung der sich aus diesem Gesetz ergebenden Anforderungen an das Auf- und Einbringen von Materialien hinsichtlich der Schadstoffgehalte und sonstiger Eigenschaften, insbesondere
 
 1. Verbote oder Beschränkungen nach Maßgabe von Merkmalen wie Art und Beschaffenheit der Materialien und des Bodens, Aufbringungsort und -zeit und natürliche Standortverhältnisse sowie
 
 2. Untersuchungen der Materialien oder des Bodens, Maßnahmen zur Vorbehandlung dieser Materialien oder geeignete andere Maßnahmen
+
+zu bestimmen.
 
 ### § 7 — Vorsorgepflicht
 
@@ -119,7 +176,19 @@ Der Grundstückseigentümer, der Inhaber der tatsächlichen Gewalt über ein Gru
 
 2. Werte für Einwirkungen oder Belastungen, bei deren Überschreiten unter Berücksichtigung der jeweiligen Bodennutzung in der Regel von einer schädlichen Bodenveränderung oder Altlast auszugehen ist und Maßnahmen erforderlich sind (Maßnahmenwerte),
 
-3. Anforderungen ana)die Abwehr schädlicher Bodenveränderungen; hierzu gehören auch Anforderungen an den Umgang mit ausgehobenem, abgeschobenem und behandeltem Bodenmaterial, b)die Sanierung des Bodens und von Altlasten, insbesondere an-die Bestimmung des zu erreichenden Sanierungsziels, -den Umfang von Dekontaminations- und Sicherungsmaßnahmen, die langfristig eine Ausbreitung von Schadstoffen verhindern, sowie -Schutz- und Beschränkungsmaßnahmen die Abwehr schädlicher Bodenveränderungen; hierzu gehören auch Anforderungen an den Umgang mit ausgehobenem, abgeschobenem und behandeltem Bodenmaterial, die Sanierung des Bodens und von Altlasten, insbesondere an-die Bestimmung des zu erreichenden Sanierungsziels, -den Umfang von Dekontaminations- und Sicherungsmaßnahmen, die langfristig eine Ausbreitung von Schadstoffen verhindern, sowie -Schutz- und Beschränkungsmaßnahmen die Bestimmung des zu erreichenden Sanierungsziels, den Umfang von Dekontaminations- und Sicherungsmaßnahmen, die langfristig eine Ausbreitung von Schadstoffen verhindern, sowie Schutz- und Beschränkungsmaßnahmen
+3. Anforderungen an
+
+a) die Abwehr schädlicher Bodenveränderungen; hierzu gehören auch Anforderungen an den Umgang mit ausgehobenem, abgeschobenem und behandeltem Bodenmaterial,
+
+b) die Sanierung des Bodens und von Altlasten, insbesondere an
+
+- die Bestimmung des zu erreichenden Sanierungsziels,
+
+- den Umfang von Dekontaminations- und Sicherungsmaßnahmen, die langfristig eine Ausbreitung von Schadstoffen verhindern, sowie
+
+- Schutz- und Beschränkungsmaßnahmen
+
+festgelegt werden.
 
 (2) Die Bundesregierung wird ermächtigt, nach Anhörung der beteiligten Kreise (§ 20) durch Rechtsverordnung mit Zustimmung des Bundesrates zur Erfüllung der sich aus § 7 ergebenden Pflichten sowie zur Festlegung von Anforderungen an die damit verbundene Untersuchung und Bewertung von Flächen mit der Besorgnis einer schädlichen Bodenveränderung Vorschriften zu erlassen, insbesondere über
 
@@ -161,6 +230,8 @@ Die nach § 9 Abs. 2 Satz 1 zur Untersuchung der Altlast und die nach § 4 Abs. 
 
 3. die Darstellung des Sanierungsziels und die hierzu erforderlichen Dekontaminations-, Sicherungs-, Schutz-, Beschränkungs- und Eigenkontrollmaßnahmen sowie die zeitliche Durchführung dieser Maßnahmen
 
+enthält. Die Bundesregierung wird ermächtigt, nach Anhörung der beteiligten Kreise (§ 20) durch Rechtsverordnung mit Zustimmung des Bundesrates Vorschriften über die Anforderungen an Sanierungsuntersuchungen sowie den Inhalt von Sanierungsplänen zu erlassen.
+
 (2) Die zuständige Behörde kann verlangen, daß die Sanierungsuntersuchungen sowie der Sanierungsplan von einem Sachverständigen nach § 18 erstellt werden.
 
 (3) Wer nach Absatz 1 einen Sanierungsplan vorzulegen hat, hat die nach § 12 Betroffenen frühzeitig, in geeigneter Weise und unaufgefordert über die geplanten Maßnahmen zu informieren. § 12 Satz 2 und 3 gilt entsprechend.
@@ -180,6 +251,8 @@ Die zuständige Behörde kann den Sanierungsplan nach § 13 Abs. 1 selbst erstel
 2. ein nach § 4 Abs. 3, 5 oder 6 Verpflichteter nicht oder nicht rechtzeitig herangezogen werden kann oder
 
 3. auf Grund der großflächigen Ausdehnung der Altlast, der auf der Altlast beruhenden weiträumigen Verunreinigung eines Gewässers oder auf Grund der Anzahl der nach § 4 Abs. 3, 5 oder 6 Verpflichteten ein koordiniertes Vorgehen erforderlich ist.
+
+§ 13 Abs. 3 bis 6 gilt entsprechend.
 
 ### § 15 — Behördliche Überwachung, Eigenkontrolle
 
@@ -245,12 +318,19 @@ Soweit Ermächtigungen zum Erlaß von Rechtsverordnungen die Anhörung der betei
 
 2. von den Verpflichteten der zuständigen Behörde mitzuteilen sind sowie
 
+daß bei schädlichen Bodenveränderungen, von denen auf Grund von Art, Ausbreitung oder Menge der Schadstoffe in besonderem Maße Gefahren, erhebliche Nachteile oder erhebliche Belästigungen für den einzelnen oder die Allgemeinheit ausgehen,
+
+1. Sanierungsuntersuchungen sowie die Erstellung von Sanierungsplänen und
+
+2. die Durchführung von Eigenkontrollmaßnahmen
+
+verlangt werden können.
+
 (3) Die Länder können darüber hinaus Gebiete, in denen flächenhaft schädliche Bodenveränderungen auftreten oder zu erwarten sind, und die dort zu ergreifenden Maßnahmen bestimmen sowie weitere Regelungen über gebietsbezogene Maßnahmen des Bodenschutzes treffen.
 
 (4) Die Länder können bestimmen, daß für das Gebiet ihres Landes oder für bestimmte Teile des Gebiets Bodeninformationssysteme eingerichtet und geführt werden. Hierbei können insbesondere Daten von Dauerbeobachtungsflächen und Bodenzustandsuntersuchungen über die physikalische, chemische und biologische Beschaffenheit des Bodens und über die Bodennutzung erfaßt werden. Die Länder können regeln, daß Grundstückseigentümer und Inhaber der tatsächlichen Gewalt über ein Grundstück zur Duldung von Bodenuntersuchungen verpflichtet werden, die für Bodeninformationssysteme erforderlich sind. Hierbei ist auf die berechtigten Belange dieser Personen Rücksicht zu nehmen und Ersatz für Schäden vorzusehen, die bei Untersuchungen verursacht werden.
 
-### § 22 — Erfüllung von bindenden Beschlüssen der Europäischen
-Gemeinschaften
+### § 22 — Erfüllung von bindenden Beschlüssen der Europäischen Gemeinschaften
 
 (1) Zur Erfüllung von bindenden Beschlüssen der Europäischen Gemeinschaften kann die Bundesregierung zu dem in § 1 genannten Zweck mit Zustimmung des Bundesrates Rechtsverordnungen über die Festsetzung der in § 8 Abs. 1 und 2 genannten Werte einschließlich der notwendigen Maßnahmen zur Ermittlung und Überwachung dieser Werte erlassen.
 

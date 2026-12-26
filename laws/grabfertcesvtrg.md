@@ -1,6 +1,4 @@
-# Gesetz zu dem Vertrag vom 19. Mai 1995 zwischen der Bundesrepublik
-Deutschland und der Tschechischen Republik über Erleichterungen der
-Grenzabfertigung im Eisenbahn-, Straßen- und Schiffsverkehr
+# Gesetz zu dem Vertrag vom 19. Mai 1995 zwischen der Bundesrepublik Deutschland und der Tschechischen Republik über Erleichterungen der Grenzabfertigung im Eisenbahn-, Straßen- und Schiffsverkehr
 
 **Abkürzung:** GrAbfertCESVtrG
 **Ausfertigungsdatum:** 1996-01-10
@@ -23,6 +21,8 @@ Die Bundesministerien des Innern, für Bau und Heimat und der Finanzen werden je
 a) die Errichtung zusammenliegender und vorgeschobener Grenzdienststellen einschließlich ihres Amtsbereichs,
 
 b) die Strecken, auf denen die Bediensteten beider Vertragsparteien in den Verkehrsmitteln während der Fahrt die Grenzabfertigung vornehmen,
+
+erforderlich sind.
 
 ### Art 3
 

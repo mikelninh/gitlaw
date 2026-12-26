@@ -2,7 +2,7 @@
 
 **Abkürzung:** MADVDV
 **Ausfertigungsdatum:** 2025-03-18
-**Stand:** Ersetzt V 2030-7-6-6 v. 28.7.2004 I 1939 (LAP-mDAAV 2004)
+**Hinweis:** Ersetzt V 2030-7-6-6 v. 28.7.2004 I 1939 (LAP-mDAAV 2004)
 
 ---
 
@@ -110,6 +110,8 @@ Der Vorbereitungsdienst für den mittleren Auswärtigen Dienst dauert zwei Jahre
 
 5. höchstens sechs definierte Schlüsselkompetenzen, die im mündlichen Teil bewertet werden.
 
+Das Auswärtige Amt kann in der Bewertungs- und Gewichtungssystematik festlegen, unter welchen Voraussetzungen eine geringfügige Unterschreitung einer Mindestpunktzahl nach Nummer 4 durch eine besonders gute Leistung in einem oder mehreren anderen Abschnitten des schriftlichen Teils ausgeglichen werden kann. Es muss eine Mindestpunktzahl für den Gesamtwert aller Schlüsselkompetenzen nach Nummer 5 festlegen. Es kann außerdem eine für eine Einstellungszusage erforderliche Mindestpunktzahl für jede Schlüsselkompetenz gesondert festlegen.
+
 (3) Das Auswärtige Amt unterrichtet die Bewerberinnen und Bewerber mit einer Einladung jeweils zum mündlichen und zum schriftlichen Teil des Auswahlverfahrens über die Dauer und den Ablauf des jeweiligen Teils.
 
 ### § 8 — Schriftlicher Teil des Auswahlverfahrens
@@ -125,6 +127,8 @@ Der Vorbereitungsdienst für den mittleren Auswärtigen Dienst dauert zwei Jahre
 3. Tests zu berufsbezogenen Persönlichkeitsmerkmalen und
 
 4. Sprachprüfung in der englischen Sprache.
+
+Bei Bedarf kann der schriftliche Teil durch weitere Auswahlinstrumente ergänzt werden.
 
 (3) Der schriftliche Teil ist bestanden, wenn die Bewerberin oder der Bewerber die nach der Bewertungs- und Gewichtungssystematik festgelegten Mindestpunktzahl für jeden Abschnitt erreicht hat oder, soweit vorgesehen, die Unterschreitung einer Mindestpunktzahl ausgleichen konnte.
 
@@ -154,6 +158,8 @@ Der Vorbereitungsdienst für den mittleren Auswärtigen Dienst dauert zwei Jahre
 
 4. Gruppenaufgabe.
 
+Bei Bedarf kann der mündliche Teil des Auswahlverfahrens durch weitere Auswahlinstrumente ergänzt werden.
+
 ### § 11 — Auswahlkommission
 
 (1) Für die Durchführung eines Auswahlverfahrens richtet das Auswärtige Amt jeweils eine Auswahlkommission ein. Bei Bedarf können mehrere Auswahlkommissionen eingerichtet werden. In diesem Fall ist sicherzustellen, dass alle Auswahlkommissionen den gleichen Bewertungs- und Auswahlmaßstab anlegen.
@@ -162,9 +168,33 @@ Der Vorbereitungsdienst für den mittleren Auswärtigen Dienst dauert zwei Jahre
 
 (3) Eine Auswahlkommission besteht aus:
 
-1. einer der folgenden Personen als Vorsitzender oder Vorsitzendem: a)der Leiterin oder dem Leiter der Akademie Auswärtiger Dienst,b)der stellvertretenden Leiterin oder dem stellvertretenden Leiter der Akademie Auswärtiger Dienst,c)der Leiterin oder dem Leiter der Zentralabteilung des Auswärtigen Amts,d)der oder dem Beauftragten für Personal im Auswärtigen Amt,e)der Leiterin oder dem Leiter eines Personalreferats des Auswärtigen Amts oder der Stellvertreterin oder dem Stellvertreter,f)der Ausbildungsleiterin oder dem Ausbildungsleiter für den höheren Auswärtigen Dienst,g)der Ausbildungsleiterin oder dem Ausbildungsleiter für den gehobenen Auswärtigen Dienst oderh)der Ausbildungsleiterin oder dem Ausbildungsleiter für den mittleren Auswärtigen Dienst und der Leiterin oder dem Leiter der Akademie Auswärtiger Dienst, der stellvertretenden Leiterin oder dem stellvertretenden Leiter der Akademie Auswärtiger Dienst, der Leiterin oder dem Leiter der Zentralabteilung des Auswärtigen Amts, der oder dem Beauftragten für Personal im Auswärtigen Amt, der Leiterin oder dem Leiter eines Personalreferats des Auswärtigen Amts oder der Stellvertreterin oder dem Stellvertreter, der Ausbildungsleiterin oder dem Ausbildungsleiter für den höheren Auswärtigen Dienst, der Ausbildungsleiterin oder dem Ausbildungsleiter für den gehobenen Auswärtigen Dienst oder der Ausbildungsleiterin oder dem Ausbildungsleiter für den mittleren Auswärtigen Dienst und
+1. einer der folgenden Personen als Vorsitzender oder Vorsitzendem:
 
-2. mindestens zwei und höchstens vier der folgenden Personen als Beisitzerinnen und Beisitzer: a)der Leiterin oder dem Leiter des Personalreferats für den mittleren Auswärtigen Dienst; vertreten wird sie oder er durch Beschäftigte der Personalreferate für den mittleren, gehobenen oder höheren Dienst, die dem mittleren, gehobenen oder höheren Auswärtigen Dienst angehören oder vergleichbare Tarifbeschäftigte sind,b)der Ausbildungsleiterin oder dem Ausbildungsleiter für den mittleren Auswärtigen Dienst; vertreten wird sie oder er durch Beschäftigte der Ausbildungsleitungen für den mittleren, gehobenen oder höheren Dienst, die dem gehobenen oder höheren Auswärtigen Dienst angehören oder vergleichbare Tarifbeschäftigte sind, undc)Bediensteten des mittleren, gehobenen oder höheren Auswärtigen Dienstes oder vergleichbare Tarifbeschäftigte, die mindestens eine Inlands- und eine Auslandsstandzeit absolviert haben. der Leiterin oder dem Leiter des Personalreferats für den mittleren Auswärtigen Dienst; vertreten wird sie oder er durch Beschäftigte der Personalreferate für den mittleren, gehobenen oder höheren Dienst, die dem mittleren, gehobenen oder höheren Auswärtigen Dienst angehören oder vergleichbare Tarifbeschäftigte sind, der Ausbildungsleiterin oder dem Ausbildungsleiter für den mittleren Auswärtigen Dienst; vertreten wird sie oder er durch Beschäftigte der Ausbildungsleitungen für den mittleren, gehobenen oder höheren Dienst, die dem gehobenen oder höheren Auswärtigen Dienst angehören oder vergleichbare Tarifbeschäftigte sind, und Bediensteten des mittleren, gehobenen oder höheren Auswärtigen Dienstes oder vergleichbare Tarifbeschäftigte, die mindestens eine Inlands- und eine Auslandsstandzeit absolviert haben.
+a) der Leiterin oder dem Leiter der Akademie Auswärtiger Dienst,
+
+b) der stellvertretenden Leiterin oder dem stellvertretenden Leiter der Akademie Auswärtiger Dienst,
+
+c) der Leiterin oder dem Leiter der Zentralabteilung des Auswärtigen Amts,
+
+d) der oder dem Beauftragten für Personal im Auswärtigen Amt,
+
+e) der Leiterin oder dem Leiter eines Personalreferats des Auswärtigen Amts oder der Stellvertreterin oder dem Stellvertreter,
+
+f) der Ausbildungsleiterin oder dem Ausbildungsleiter für den höheren Auswärtigen Dienst,
+
+g) der Ausbildungsleiterin oder dem Ausbildungsleiter für den gehobenen Auswärtigen Dienst oder
+
+h) der Ausbildungsleiterin oder dem Ausbildungsleiter für den mittleren Auswärtigen Dienst und
+
+2. mindestens zwei und höchstens vier der folgenden Personen als Beisitzerinnen und Beisitzer:
+
+a) der Leiterin oder dem Leiter des Personalreferats für den mittleren Auswärtigen Dienst; vertreten wird sie oder er durch Beschäftigte der Personalreferate für den mittleren, gehobenen oder höheren Dienst, die dem mittleren, gehobenen oder höheren Auswärtigen Dienst angehören oder vergleichbare Tarifbeschäftigte sind,
+
+b) der Ausbildungsleiterin oder dem Ausbildungsleiter für den mittleren Auswärtigen Dienst; vertreten wird sie oder er durch Beschäftigte der Ausbildungsleitungen für den mittleren, gehobenen oder höheren Dienst, die dem gehobenen oder höheren Auswärtigen Dienst angehören oder vergleichbare Tarifbeschäftigte sind, und
+
+c) Bediensteten des mittleren, gehobenen oder höheren Auswärtigen Dienstes oder vergleichbare Tarifbeschäftigte, die mindestens eine Inlands- und eine Auslandsstandzeit absolviert haben.
+
+Soweit erforderlich können abweichend von Satz 1 Nummer 1 auch sonstige Beamtinnen und Beamte des höheren Auswärtigen Dienstes, die mindestens eine Inlands- und eine Auslandsstandzeit absolviert haben, Vorsitzende oder Vorsitzender sein. Die Auswahlkommission soll mit mindestens einer Beisitzerin oder einem Beisitzer nach Satz 1 Nummer 2 Buchstabe c besetzt sein. Ist eine solche Besetzung aus wichtigem Grund nicht möglich, ist dieser Grund aktenkundig zu machen.
 
 (4) Eine Auswahlkommission soll geschlechterparitätisch besetzt sein. Ist eine geschlechterparitätische Besetzung aus wichtigem Grund nicht möglich, ist dieser Grund aktenkundig zu machen.
 
@@ -294,6 +324,28 @@ Die Zeiten des Erholungsurlaubs werden während des Auslandspraktikums auf Antra
 
 ### § 23 — Bewertung der Leistungen
 
+(1) Die Leistungen der Anwärterinnen und Anwärter im Rahmen der fachtheoretischen und berufspraktischen Ausbildung sowie der Laufbahnprüfung werden wie folgt bewertet:
+
+|  | Prozentualer Anteil der erreichten Punktzahl an der erreichbaren Punktzahl | Rangpunkte | Note | Erläuterung |
+| --- | --- | --- | --- | --- |
+|  | 1 | 2 | 3 | 4 |
+| 1 | 100,00 bis 93,70 | 15 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maße entspricht |
+| 2 | 93,69 bis 87,50 | 14 |  |  |
+| 3 | 87,49 bis 83,40 | 13 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 4 | 83,39 bis 79,20 | 12 |  |  |
+| 5 | 79,19 bis 75,00 | 11 |  |  |
+| 6 | 74,99 bis 70,90 | 10 | befriedigend | eine Leistung, die im Allgemeinen den Anforderungen entspricht |
+| 7 | 70,89 bis 66,70 | 9 |  |  |
+| 8 | 66,69 bis 62,50 | 8 |  |  |
+| 9 | 62,49 bis 58,40 | 7 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 10 | 58,39 bis 54,20 | 6 |  |  |
+| 11 | 54,19 bis 50,00 | 5 |  |  |
+| 12 | 49,99 bis 41,70 | 4 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden können |
+| 13 | 41,69 bis 33,40 | 3 |  |  |
+| 14 | 33,39 bis 25,00 | 2 |  |  |
+| 15 | 24,99 bis 12,50 | 1 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden können |
+| 16 | 12,49 bis 0,00 | 0 |  |  |
+
 (2) Bei der Bewertung sind neben der fachlichen Leistung auch die Gliederung sowie das Ausdrucksvermögen zu berücksichtigen.
 
 (3) Sofern nichts anderes bestimmt ist, werden die Durchschnittsrangpunkte auf zwei Nachkommastellen ohne Auf- oder Abrunden berechnet. Für die Bildung einer Gesamtnote werden die Durchschnittsrangpunkte kaufmännisch auf volle Rangpunkte gerundet.
@@ -309,6 +361,8 @@ Die Zeiten des Erholungsurlaubs werden während des Auslandspraktikums auf Antra
 (4) Die Leistungstests werden unter Aufsicht absolviert. Bei Nutzung digitaler Prüfungsformen kann die Aufsicht durch Videokonferenztechnik sichergestellt werden. Die Leistungstests sind anstelle des Namens mit einer von der Ausbildungsleiterin oder dem Ausbildungsleiter nach dem Zufallsprinzip vergebenen Kennziffer zu versehen. Die Aufsichtspersonen fertigen an jedem Prüfungstag ein Protokoll an und vermerken darin für jede Anwärterin und jeden Anwärter den Beginn des Leistungstests, Beginn und Ende etwaiger Unterbrechungen, den Abgabezeitpunkt des Leistungstests, in Anspruch genommene Prüfungserleichterungen sowie etwaige besondere Vorkommnisse. Das Protokoll ist von allen Aufsichtspersonen zu unterschreiben.
 
 (5) Das Auswärtige Amt kann festlegen, dass die Zahl der nach den Absätzen 1 und 2 zu absolvierenden Leistungstests reduziert wird.
+
+> (+++ § 24: Zur Geltung vgl. § 29 Abs. 2 +++) (+++ § 24: Zur Geltung vgl. § 30 Abs. 1 +++)
 
 ### § 25 — Bewertung während der berufspraktischen Ausbildung
 
@@ -414,7 +468,15 @@ Die Zeiten des Erholungsurlaubs werden während des Auslandspraktikums auf Antra
 
 4. die schriftlichen Leistungen im Schlusslehrgang mit 11 Prozent sowie
 
-5. die Rangpunkte der Laufbahnprüfung mit insgesamt 66 Prozent, davon im Einzelnen: a)die schriftliche Sprachprüfung mit 8 Prozent,b)die mündliche Sprachprüfung mit 8 Prozent,c)die schriftliche Fachprüfung mit 32 Prozent undd)die mündliche Fachprüfung mit 18 Prozent. die schriftliche Sprachprüfung mit 8 Prozent, die mündliche Sprachprüfung mit 8 Prozent, die schriftliche Fachprüfung mit 32 Prozent und die mündliche Fachprüfung mit 18 Prozent.
+5. die Rangpunkte der Laufbahnprüfung mit insgesamt 66 Prozent, davon im Einzelnen:
+
+a) die schriftliche Sprachprüfung mit 8 Prozent,
+
+b) die mündliche Sprachprüfung mit 8 Prozent,
+
+c) die schriftliche Fachprüfung mit 32 Prozent und
+
+d) die mündliche Fachprüfung mit 18 Prozent.
 
 (2) Soweit die abschließend errechnete Durchschnittspunktzahl 5 oder mehr beträgt, werden Dezimalstellen von 50 bis 99 für die Bildung der Abschlussnote aufgerundet. Im Übrigen bleiben Dezimalstellen für die Bildung von Noten unberücksichtigt.
 
@@ -434,7 +496,11 @@ Die Zeiten des Erholungsurlaubs werden während des Auslandspraktikums auf Antra
 
 (3) Liegt ein wichtiger Grund der Verhinderung vor, so entscheidet die Ausbildungsleiterin oder der Ausbildungsleiter
 
-1. bei Prüfungen oder Prüfungsteilen mit mindestens zweitägiger Bearbeitungszeit a)bei Verhinderung von weniger als der Hälfte der Bearbeitungszeit, dass die Bearbeitungszeit entsprechend der Dauer der Abwesenheit verlängert wird,b)bei Verhinderung von mindestens der Hälfte der Bearbeitungszeit, dass die Prüfung oder der Prüfungsteil als nicht begonnen gilt und ein neues Thema auszugeben ist, bei Verhinderung von weniger als der Hälfte der Bearbeitungszeit, dass die Bearbeitungszeit entsprechend der Dauer der Abwesenheit verlängert wird, bei Verhinderung von mindestens der Hälfte der Bearbeitungszeit, dass die Prüfung oder der Prüfungsteil als nicht begonnen gilt und ein neues Thema auszugeben ist,
+1. bei Prüfungen oder Prüfungsteilen mit mindestens zweitägiger Bearbeitungszeit
+
+a) bei Verhinderung von weniger als der Hälfte der Bearbeitungszeit, dass die Bearbeitungszeit entsprechend der Dauer der Abwesenheit verlängert wird,
+
+b) bei Verhinderung von mindestens der Hälfte der Bearbeitungszeit, dass die Prüfung oder der Prüfungsteil als nicht begonnen gilt und ein neues Thema auszugeben ist,
 
 2. bei sonstigen Prüfungen oder Prüfungsteilen, dass die Prüfung oder der Prüfungsteil als nicht begonnen gilt und zum nächstmöglichen Prüfungstermin nachzuholen ist.
 
@@ -483,6 +549,8 @@ Die bestandene Laufbahnprüfung berechtigt dazu, die Berufsbezeichnung „Verwal
 1. die Rangpunkte der Laufbahnprüfung und
 
 2. die Abschlussnote.
+
+Wer die Laufbahnprüfung nicht bestanden hat, erhält einen Bescheid über das Nichtbestehen der Laufbahnprüfung. Auf Wunsch erteilt das Auswärtige Amt eine Bescheinigung über Ausbildungsdauer und absolvierte Ausbildungsinhalte.
 
 (2) Eine Abschrift des Prüfungszeugnisses wird zu den Personalakten genommen.
 

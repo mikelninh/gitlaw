@@ -173,3 +173,5 @@ Eintragungen im Bundeszentralregister über Urteile, deren Aufhebung gemäß § 
 58. Verordnung des Führers zum Schutz der Sammlung von Kleidung und Ausrüstungsgegenständen für die Wehrmacht und den Deutschen Volkssturm vom 10. Januar 1945 (RGBl. I S. 5)
 
 59. Volkssturmstrafrechtsverordnung (VOSTVO) vom 24. Februar 1945 (RGBl. I S. 34)
+
+einschließlich aller zusätzlichen Durchführungsbestimmungen, Verordnungen und Erlasse.

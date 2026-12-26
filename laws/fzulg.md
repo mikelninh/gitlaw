@@ -46,6 +46,8 @@
 
 2. in den Folgejahren aus dem Unterschiedsbetrag zwischen dem Wert des Wirtschaftsgutes am Schluss des jeweiligen Wirtschaftsjahres und dem Wert am Schluss des vorangegangenen Wirtschaftsjahres.
 
+Bei der Ermittlung der Wertminderung nach Satz 3 sind Wertminderungen nach § 6 Absatz 1 Nummer 1 Satz 2 des Einkommensteuergesetzes, erhöhte Absetzungen und Sonderabschreibungen zu berücksichtigen. Liegen die Voraussetzungen des Satzes 1 nicht im gesamten Wirtschaftsjahr vor, mindert sich der nach Satz 3 ermittelte förderfähige Aufwand um jeweils ein Zwölftel für jeden vollen Monat, in dem die Voraussetzungen nach Satz 1 nicht vorliegen.
+
 (3b) Zu den förderfähigen Aufwendungen gehört auch der pauschalisierte Betrag für zusätzliche Gemeinkosten und sonstige Betriebskosten nach Satz 2, die im Rahmen eines begünstigten Forschungs- und Entwicklungsvorhabens, welches nach dem 31. Dezember 2025 begonnen hat, entstanden sind. Die als förderfähige Aufwendungen zu berücksichtigenden Gemein- und Betriebskosten betragen pauschal 20 Prozent der im Wirtschaftsjahr nach den Absätzen 1, 2, 3, 3a und 4 entstandenen förderfähigen Aufwendungen.
 
 (4) Für vor dem 28. März 2024 in Auftrag gegebene Forschungs- und Entwicklungsvorhaben im Sinne des § 2 Absatz 5 betragen die förderfähigen Aufwendungen 60 Prozent des beim Anspruchsberechtigten für den Auftrag entstandenen Entgelts. Für nach dem 27. März 2024 in Auftrag gegebene Forschungs- und Entwicklungsvorhaben im Sinne des § 2 Absatz 5 betragen die förderfähigen Aufwendungen 70 Prozent des beim Anspruchsberechtigten für den Auftrag entstandenen Entgelts. Werden in Auftrag gegebene Forschungs- und Entwicklungsvorhaben im Sinne des § 2 Absatz 5 vom Auftragnehmer ganz oder teilweise an Unterauftragnehmer weitervergeben, ist das für einen Unterauftrag entstandene Entgelt kein förderfähiger Aufwand.
@@ -148,7 +150,15 @@ Für die Forschungszulage gelten die Strafvorschriften des § 370 Absatz 1 bis 4
 
 (1) Das Bundesministerium für Bildung und Forschung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates und im Einvernehmen mit dem Bundesministerium der Finanzen und dem Bundesministerium für Wirtschaft und Energie
 
-1. eine oder mehrere Stellen zu bestimmen, zu beauftragen und soweit erforderlich zu beleihen, a)die für die Ausstellung der Bescheinigungen im Sinne des § 6 erforderlichen Handlungen durchzuführen,b)die Bescheinigung für den Antragsteller auszustellen,c)eine Geschäftsstatistik über die Verfahren nach § 6 durchzuführen undd)erforderliche Einzelangaben bei den Antragstellern im Rahmen des Bescheinigungsverfahrens nach § 6 für die Evaluierung dieses Gesetzes (§ 17) zu erheben und weitere freiwillige Erhebungen bei den Antragstellern durchzuführen. die für die Ausstellung der Bescheinigungen im Sinne des § 6 erforderlichen Handlungen durchzuführen, die Bescheinigung für den Antragsteller auszustellen, eine Geschäftsstatistik über die Verfahren nach § 6 durchzuführen und erforderliche Einzelangaben bei den Antragstellern im Rahmen des Bescheinigungsverfahrens nach § 6 für die Evaluierung dieses Gesetzes (§ 17) zu erheben und weitere freiwillige Erhebungen bei den Antragstellern durchzuführen.
+1. eine oder mehrere Stellen zu bestimmen, zu beauftragen und soweit erforderlich zu beleihen,
+
+a) die für die Ausstellung der Bescheinigungen im Sinne des § 6 erforderlichen Handlungen durchzuführen,
+
+b) die Bescheinigung für den Antragsteller auszustellen,
+
+c) eine Geschäftsstatistik über die Verfahren nach § 6 durchzuführen und
+
+d) erforderliche Einzelangaben bei den Antragstellern im Rahmen des Bescheinigungsverfahrens nach § 6 für die Evaluierung dieses Gesetzes (§ 17) zu erheben und weitere freiwillige Erhebungen bei den Antragstellern durchzuführen.
 
 2. Verfahrensvorschriften zu § 2 zu erlassen, insbesondere zur inhaltlichen Beurteilung der Forschungs- und Entwicklungsvorhaben sowie zum Verfahren zur Beantragung der nach § 6 erforderlichen Bescheinigung,
 
@@ -172,6 +182,8 @@ Das Bundesministerium der Finanzen kann den Wortlaut dieses Gesetzes in der jewe
 
 2. den Tag des Wegfalls der Freistellungsvoraussetzungen
 
+im Bundesgesetzblatt bekannt zu machen.
+
 ### § 16a — Anonymisierung und Datenverarbeitung
 
 Das Bundesministerium für Bildung und Forschung und die Bescheinigungsstelle nach § 2 Absatz 1 Satz 2 der Forschungszulagen-Bescheinigungsverordnung dürfen die im Rahmen des Bescheinigungsverfahrens nach § 6 erhobenen Einzelangaben der Antragsteller anonymisieren und in anonymisierter Form für weitere Datenanalysen zum Zweck der Verfahrensverbesserungen verarbeiten. Das Bundesministerium für Bildung und Forschung darf die Daten in anonymisierter Form für weitere Datenanalysen zum Zweck der Ausgestaltung anderer Fördermaßnahmen sowie politikberatender Maßnahmen im Bereich Forschung und Entwicklung verarbeiten.
@@ -187,6 +199,8 @@ Das Bundesministerium für Bildung und Forschung und die Bescheinigungsstelle na
 2. in anonymisierter Form an die die Erhebungen gemäß Durchführungsverordnung (EU) Nr. 995/2012 der Kommission vom 26. Oktober 2012 mit Durchführungsvorschriften zur Entscheidung Nr. 1608/2003/EG des Europäischen Parlaments und des Rates zur Erstellung und Entwicklung von Gemeinschaftsstatistiken über Wissenschaft und Technologie (ABl. L 299 vom 27.10.2012, S. 18) in der jeweils geltenden Fassung durchführenden Stellen, zum Zweck der Evaluierung, weiterer wissenschaftlicher Forschung und zur Qualitätssicherung der genannten Erhebungen, und
 
 3. zum Zweck weiterer wissenschaftlicher Forschung in anonymisierter Form an in einem Mitgliedstaat der Europäischen Union ansässige Forschungseinrichtungen
+
+übermittelt werden. Diese Empfänger der Daten dürfen die Daten nur zu dem Zweck verarbeiten, zu dem sie ihnen übermittelt worden sind. Sie sind nach Abschluss der jeweiligen Arbeiten zu löschen.
 
 (3) Die Daten dürfen durch die Bescheinigungsstelle nach § 2 Absatz 1 Satz 2 der Forschungszulagen-Bescheinigungsverordnung sowie durch die mit der Evaluierung des Gesetzes betrauten Stelle nur durch Personen verarbeitet werden, die zur Wahrung des Steuergeheimnisses verpflichtet worden sind.
 

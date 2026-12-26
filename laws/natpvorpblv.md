@@ -18,6 +18,8 @@ Auf Grund des Art. 6 § 6 Nr. 1 des Umweltrahmengesetzes vom 29. Juni 1990 (GBl.
 
 ### § 2 — Flächenbeschreibung und Abgrenzung
 
+(1) Das Gebiet stellt einen charakteristischen Ausschnitt der vorpommerschen Boddenlandschaft dar. Es setzt sich aus den Teilen Darß, Zingst, Bock, Insel Hiddensee sowie einer Reihe von kleineren Inseln und Halbinseln zusammen. Große Areale nehmen Wasserflächen ein: über 400 qkm Ostseefläche bis zur 10 m-Tiefenlinie, in dem sich die Küstendynamik vollzieht, die Außenbodden vor der westrügenschen Küste sowie Teile der Barther Boddenkette als Binnenbodden. Die Küsten sind größtenteils als Flachküsten ausgebildet, lediglich die Nordspitze von Hiddensee weist eine imposante Steilküste auf. Die Prozesse der Landabtragung und der Neulandbildung sind besonders eindrucksvoll an der West- und Nordküste des Darß sowie am Bock und auf Hiddensee zu beobachten. Sandhaken, zum Teil offene Dünen und das Windwatt am Bock sind charakteristische Oberflächenformenelemente, die an keiner anderen Stelle der deutschen Ostseeküste in dieser Vielfalt vereint sind. Große Waldgebiete bedecken den Alt- und Neudarß sowie Teile der Sundischen Wiese auf Zingst, während für Hiddensee und Westrügen die Waldarmut typisch ist. Landwirtschaftliche Nutzfläche ist vor allem in Form von Grünland verbreitet, als sogenanntes Salzgrünland in allen der Überflutung zugänglichen Stellen, während reine Ackernutzung nur an der westrügenschen Küste kleinflächig vorkommt. Hutungen auf Mineralböden mit charakteristischen Pflanzengesellschaften sind besonders auf Hiddensee ausgeprägt, wo auch Heiden und Magerrasen als historische Kulturlandschaftselemente einen größeren Raum einnehmen. Das Gebiet weist insgesamt einen hohen Grad von Natürlichkeit auf.
+
 (2) Die Grenze des Nationalparks hat folgenden Verlauf:
 
 1. im Westen: Von der 1.500 m vor dem Darßer Weststrand liegenden Spierentonne (gsg - Topzeichen West, befeuert) der generalisierten 10 m-Tiefenlinie folgend bis zur Pos. 54 Grad 33' N, 12 Grad 32' E nördlich Darßer Ort.
@@ -34,7 +36,7 @@ Auf Grund des Art. 6 § 6 Nr. 1 des Umweltrahmengesetzes vom 29. Juni 1990 (GBl.
 
 ### § 3 — Schutzzweck
 
-(1) Die Errichtung des Nationalparkes dient dem Schutz der vorpommerschen Boddenlandschaft, der Bewahrung ihrer besonderen Eigenart, Schönheit und Ursprünglichkeit. Im einzelnen wird mit der Erklärung zum Nationalpark die Leistungsfähigkeit des Naturhaushaltes, insbesondere die durch menschliche Eingriffe nicht gestörte Entwicklung der Oberflächenformen und der Lebensgemeinschaften natürlicher Neulandbildungen, der Ablauf der natürlichen Prozesse in den Flachwassergebieten der Bodden und die natürliche Waldentwicklung auf Dünen und Strandwällen des Darß und Zingst gesichert bzw. gefördert.
+(1) Die Errichtung des Nationalparkes dient dem Schutz der vorpommerschen Boddenlandschaft, der Bewahrung ihrer besonderen Eigenart, Schönheit und Ursprünglichkeit. Im einzelnen wird mit der Erklärung zum Nationalpark die Leistungsfähigkeit des Naturhaushaltes, insbesondere die durch menschliche Eingriffe nicht gestörte Entwicklung der Oberflächenformen und der Lebensgemeinschaften natürlicher Neulandbildungen, der Ablauf der natürlichen Prozesse in den Flachwassergebieten der Bodden und die natürliche Waldentwicklung auf Dünen und Strandwällen des Darß und Zingst gesichert bzw. gefördert. Der Nationalpark dient gleichzeitig der Wiederherstellung der Leistungsfähigkeit des Naturhaushaltes der durch menschliche Eingriffe veränderten Salzgrasland- und Moorflächen sowie der Sicherung der Vielfalt der Pflanzen- und Tierwelt. Dazu gehören:
 
 1. Die Erhaltung der wichtigsten Wasser- und Watvogelbrutplätze an der deutschen Ostseeküste,
 
@@ -48,7 +50,7 @@ Auf Grund des Art. 6 § 6 Nr. 1 des Umweltrahmengesetzes vom 29. Juni 1990 (GBl.
 
 (1) Das Gebiet des Nationalparkes Vorpommersche Boddenlandschaft wird in die Schutzzonen I und II gegliedert.
 
-(2) Die
+(2) Die Schutzzone I (Kernzone) umfaßt folgende Bereiche:
 
 1. Die Waldflächen des Neudarß, nach Westen begrenzt durch das m-Gestell und nördlich davon durch den seeseitigen Dünenfuß sowie durch das Dünen- und Strandseengelände des Darßer Ort mit einer umlaufenden Flachwasserzone von 1.000 m Breite ab Mittelwasserlinie. Im Osten bildetet das i-Gestell die Grenze.
 
@@ -56,7 +58,7 @@ Auf Grund des Art. 6 § 6 Nr. 1 des Umweltrahmengesetzes vom 29. Juni 1990 (GBl.
 
 3. Die Südhälfte der Halbinsel Bug, begrenzt durch die Südgrenze des ehemaligen Flugplatzes und die umgebenden Flachwasserzonen der Bessinschen Schaar, die an das Ostufer des Alt-Bessin heranreichen, also die Südhälfte des Neu-Bessin einbeziehen.
 
-(3) Die
+(3) Die Schutzzone II (Pflege- und Entwicklungszone) umfaßt vor allem extensiv genutzte Landwirtschafts- und Forstflächen:
 
 1. Die außerhalb der Schutzzone I liegenden Waldflächen des Darß;
 
@@ -86,9 +88,27 @@ Auf Grund des Art. 6 § 6 Nr. 1 des Umweltrahmengesetzes vom 29. Juni 1990 (GBl.
 
 (1) Im Nationalpark ist es geboten,
 
-1. in der Schutzzone I vorrangig durch geeignete Schutzmaßnahmen die ungestörte Entwicklung natürlicher und naturnaher Lebensgemeinschaften zu sichern, sowie gestörte Lebensgemeinschaften in natürliche oder naturnahe Zustände zu überführen, insbesondere durcha)Einstellung der wirtschaftlichen und militärischen Nutzungen nach einem mit der Nationalparkverwaltung abzustimmenden Zeitplan, b)schrittweise Entnahme von nichteinheimischen Baumarten und Rückbau aller Entwässerungseinrichtungen, c)Bestandsregulierungen von wildlebenden Tierarten entsprechend den Zielsetzungen des Nationalparkes durch die oder im Auftrage der Nationalparkverwaltung. Einstellung der wirtschaftlichen und militärischen Nutzungen nach einem mit der Nationalparkverwaltung abzustimmenden Zeitplan, schrittweise Entnahme von nichteinheimischen Baumarten und Rückbau aller Entwässerungseinrichtungen, Bestandsregulierungen von wildlebenden Tierarten entsprechend den Zielsetzungen des Nationalparkes durch die oder im Auftrage der Nationalparkverwaltung.
+1. in der Schutzzone I vorrangig durch geeignete Schutzmaßnahmen die ungestörte Entwicklung natürlicher und naturnaher Lebensgemeinschaften zu sichern, sowie gestörte Lebensgemeinschaften in natürliche oder naturnahe Zustände zu überführen, insbesondere durch
 
-2. In der Schutzzone II vorrangig durch gezielte Pflege- und Renaturierungsmaßnahmen die biotypische Mannigfaltigkeit der heimischen Pflanzen- und Tierwelt zu erhalten und zu fördern, insbesonderea)die schrittweise Umwandlung der Waldbestände, so daß langfristig eine Überführung in Schutzzone I möglich wird, b)die Walderneuerung vorrangig über Naturverjüngung zuzulassen, c)die Pflege der Graslandflächen durch Mahd und Beweidung ohne Düngung zu gewährleisten, d)die Erholungsnutzung so zu gestalten, daß Beeinträchtigungen der Naturausstattung vermieden oder verringert werden, e)durch geeignete Maßnahmen der Verkehrs- und Besucherlenkung den Ruhecharakter des Gebietes insgesamt stärker auszuprägen, f)Bestandsregulierungen von wildlebenden Tierarten entsprechend den Zielsetzungen des Nationalparkes nach Maßgabe der Nationalparkverwaltung vorzunehmen. die schrittweise Umwandlung der Waldbestände, so daß langfristig eine Überführung in Schutzzone I möglich wird, die Walderneuerung vorrangig über Naturverjüngung zuzulassen, die Pflege der Graslandflächen durch Mahd und Beweidung ohne Düngung zu gewährleisten, die Erholungsnutzung so zu gestalten, daß Beeinträchtigungen der Naturausstattung vermieden oder verringert werden, durch geeignete Maßnahmen der Verkehrs- und Besucherlenkung den Ruhecharakter des Gebietes insgesamt stärker auszuprägen, Bestandsregulierungen von wildlebenden Tierarten entsprechend den Zielsetzungen des Nationalparkes nach Maßgabe der Nationalparkverwaltung vorzunehmen.
+a) Einstellung der wirtschaftlichen und militärischen Nutzungen nach einem mit der Nationalparkverwaltung abzustimmenden Zeitplan,
+
+b) schrittweise Entnahme von nichteinheimischen Baumarten und Rückbau aller Entwässerungseinrichtungen,
+
+c) Bestandsregulierungen von wildlebenden Tierarten entsprechend den Zielsetzungen des Nationalparkes durch die oder im Auftrage der Nationalparkverwaltung.
+
+2. In der Schutzzone II vorrangig durch gezielte Pflege- und Renaturierungsmaßnahmen die biotypische Mannigfaltigkeit der heimischen Pflanzen- und Tierwelt zu erhalten und zu fördern, insbesondere
+
+a) die schrittweise Umwandlung der Waldbestände, so daß langfristig eine Überführung in Schutzzone I möglich wird,
+
+b) die Walderneuerung vorrangig über Naturverjüngung zuzulassen,
+
+c) die Pflege der Graslandflächen durch Mahd und Beweidung ohne Düngung zu gewährleisten,
+
+d) die Erholungsnutzung so zu gestalten, daß Beeinträchtigungen der Naturausstattung vermieden oder verringert werden,
+
+e) durch geeignete Maßnahmen der Verkehrs- und Besucherlenkung den Ruhecharakter des Gebietes insgesamt stärker auszuprägen,
+
+f) Bestandsregulierungen von wildlebenden Tierarten entsprechend den Zielsetzungen des Nationalparkes nach Maßgabe der Nationalparkverwaltung vorzunehmen.
 
 (2) Zur Umsetzung der in Abs. 1 genannten Gebote sowie zur Erhaltung, Pflege und Entwicklung des Nationalparkes, soll in angemessener Frist ein Pflege- und Entwicklungsplan erstellt werden.
 
@@ -138,6 +158,8 @@ Auf Grund des Art. 6 § 6 Nr. 1 des Umweltrahmengesetzes vom 29. Juni 1990 (GBl.
 
 21. Feuer zu entzünden.
 
+(2) In der Schutzzone I ist es darüber hinaus verboten, das Gebiet außerhalb der gekennzeichneten Wege und Wasserstraßen zu betreten oder mit Schwimmkörpern zu befahren.
+
 (3) Weiter ist es verboten, Geräte mitzuführen, die ausschließlich oder überwiegend für Handlungen benutzt werden können, die gemäß Absatz 1 verboten sind.
 
 ### § 7 — Ausnahmen
@@ -174,7 +196,11 @@ Auf Grund des Art. 6 § 6 Nr. 1 des Umweltrahmengesetzes vom 29. Juni 1990 (GBl.
 
 (1) Von den Verboten des § 6 kann auf Antrag im Einzelfall Befreiung gewährt werden, wenn
 
-1. die Durchführung der Vorschriftena)zu einer nicht beabsichtigten Härte führen würde und die Abweichung mit dem Schutzzweck des Nationalparkes (§ 3) zu vereinbaren ist oderb)zu einer nicht gewollten Beeinträchtigung von Natur und Landschaft führen würde oder zu einer nicht beabsichtigten Härte führen würde und die Abweichung mit dem Schutzzweck des Nationalparkes (§ 3) zu vereinbaren ist oder zu einer nicht gewollten Beeinträchtigung von Natur und Landschaft führen würde oder
+1. die Durchführung der Vorschriften
+
+a) zu einer nicht beabsichtigten Härte führen würde und die Abweichung mit dem Schutzzweck des Nationalparkes (§ 3) zu vereinbaren ist oder
+
+b) zu einer nicht gewollten Beeinträchtigung von Natur und Landschaft führen würde oder
 
 2. überwiegende Gründe des Gemeinwohls die Befreiung erfordern.
 
@@ -202,9 +228,24 @@ Die Verordnung tritt mit Wirkung vom 1. Oktober 1990 in Kraft.
 
 ### Schlußformel
 
+Der Ministerrat der Deutschen Demokratischen Republik
+
 ### Anlage
 
-### Anhang EV — Auszug aus Artikel 3 der Vereinbarung zur Durchführung und
-Auslegung des Einigungsvertrages vom 18.9.1990 (EinigVtrVbg)
+(Inhalt: nicht darstellbare Karte, Fundstelle: GBl. I 1990, Sonderdruck Nr. 1466)
+
+### Anhang EV — Auszug aus Artikel 3 der Vereinbarung zur Durchführung und Auslegung des Einigungsvertrages vom 18.9.1990 (EinigVtrVbg) (BGBl. II 1990, 885, 1239)
+
+Artikel 3 Das nachfolgend aufgeführte Recht der Deutschen Demokratischen Republik bleibt nach Wirksamwerden des Beitritts in Kraft. Artikel 9 Abs. 4 des Vertrags gilt entsprechend. ...
 
 1. bis 29. ...
+
+Zu Kapitel XII (Geschäftsbereich des Bundesministers für Umwelt, Naturschutz und Reaktorsicherheit)
+
+30. a) Verordnung über die Festsetzung des Nationalparks Vorpommersche Boddenlandschaft vom 12. September 1990 (Sonderdruck Nr. 1466 des Gesetzblattes)
+
+b) bis n) ...
+
+mit folgender Maßgabe:
+
+Die Verordnungen gelten mit der Maßgabe, daß sie auf den Neubau, den Ausbau und die Unterhaltung von Bundesverkehrswegen keine Anwendung finden. Bei der Durchführung der genannten Maßnahmen ist der Schutzzweck der Verordnungen zu berücksichtigen.

@@ -3,6 +3,7 @@
 **Abkürzung:** ODV
 **Ausfertigungsdatum:** 2011-11-29
 **Stand:** Zuletzt geändert durch Art. 7 V v. 19.6.2025 I Nr. 147
+**Hinweis:** Änderung durch Art. 1 V v. 6.7.2026 I Nr. 200 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 
 ---
 
@@ -40,9 +41,13 @@ Im Sinne dieser Verordnung bezeichnet
 
 10. „Marktüberwachungsbehörde“ jede Behörde, die für Aufgaben der Marktüberwachung zuständig ist;
 
-11. Vorschriften des „ADR“ die Vorschriften der Teile 1 bis 9 der Anlagen A und B zu dem Übereinkommen vom 30. September 1957 über die internationale Beförderung gefährlicher Güter auf der Straße (ADR) in der Fassung der Bekanntmachung der Anlagen A und B vom 16. November 2021 (BGBl. 2021 II S. 1184, Anlagenband), die zuletzt durch die 30. ADR-Änderungsverordnung vom 19. Februar 2025 (BGBl. 2025 II Nr. 57) geändert worden sind;
+11. „krisenrelevante Waren“ krisenrelevante Waren gemäß Artikel 3 Nummer 6 der Verordnung (EU) 2024/2747;
 
-12. Vorschriften des „RID“ die Vorschriften der Teile 1 bis 7 der Anlage der Ordnung für die internationale Eisenbahnbeförderung gefährlicher Güter (RID) – Anhang C des Übereinkommens über den internationalen Eisenbahnverkehr (COTIF) vom 9. Mai 1980 in der Fassung der Bekanntmachung vom 28. März 2024 (BGBl. 2024 II Nr. 145, Anlagenband), die zuletzt durch die 24. RID-Änderungsverordnung vom 24. April 2025 (BGBl. 2025 II Nr. 144) geändert worden sind.
+12. „Notfallmodus für den Binnenmarkt“ Notfallmodus für den Binnenmarkt gemäß Artikel 3 Nummer 3 der Verordnung (EU) 2024/2747;
+
+13. Vorschriften des „ADR“ die Vorschriften der Teile 1 bis 9 der Anlagen A und B zu dem Übereinkommen vom 30. September 1957 über die internationale Beförderung gefährlicher Güter auf der Straße (ADR) in der Fassung der Bekanntmachung der Anlagen A und B vom 16. November 2021 (BGBl. 2021 II S. 1184, Anlagenband), die zuletzt durch die 30. ADR-Änderungsverordnung vom 19. Februar 2025 (BGBl. 2025 II Nr. 57) geändert worden sind;
+
+14. Vorschriften des „RID“ die Vorschriften der Teile 1 bis 7 der Anlage der Ordnung für die internationale Eisenbahnbeförderung gefährlicher Güter (RID) – Anhang C des Übereinkommens über den internationalen Eisenbahnverkehr (COTIF) vom 9. Mai 1980 in der Fassung der Bekanntmachung vom 28. März 2024 (BGBl. 2024 II Nr. 145, Anlagenband), die zuletzt durch die 24. RID-Änderungsverordnung vom 24. April 2025 (BGBl. 2025 II Nr. 144) geändert worden sind.
 
 ## Abschnitt 2: Pflichten der Wirtschaftsakteure
 
@@ -97,6 +102,8 @@ Im Sinne dieser Verordnung bezeichnet
 4. die ortsbeweglichen Druckgeräte mit der Pi-Kennzeichnung versehen sind und
 
 5. den ortsbeweglichen Druckgeräten die Bescheinigung über die erstmalige Prüfung nach Absatz 1.8.7.4.2 Buchstabe d in Verbindung mit Kapitel 6.2 oder Kapitel 6.8 ADR/RID beigefügt ist.
+
+Liegen die Voraussetzungen nach Satz 1 nicht vor, darf der Einführer ortsbewegliche Druckgeräte nicht einführen und auf dem Markt bereitstellen.
 
 (3) Ist mit den ortsbeweglichen Druckgeräten ein Risiko verbunden, hat der Einführer den Hersteller und die Marktüberwachungsbehörden zu unterrichten, sobald ihm diese bekannt geworden ist.
 
@@ -298,6 +305,8 @@ Das Bundesministerium für Digitales und Verkehr richtet einen nationalen Erfahr
 
 ### § 21 — Marktüberwachungsstrategie
 
+Die nationale Marktüberwachungsstrategie, die nach Artikel 13 Absatz 1 Satz 1 der Verordnung (EU) 2019/1020 des Europäischen Parlaments und des Rates vom 20. Juni 2019 über Marktüberwachung und die Konformität von Produkten sowie zur Änderung der Richtlinie 2004/42/EG und der Verordnung (EG) Nr. 765/2008 und (EU) Nr. 305/2011 (ABl. L 169 vom 25.6.2019, S. 1) in Verbindung mit § 6 Absatz 1 des Marktüberwachungsgesetzes vom 9. Juni 2021 (BGBl. I S. 1723) zu erstellen ist, soll in dem nach § 20 Absatz 3 eingerichteten Erfahrungsaustausch entwickelt und fortgeschrieben werden.
+
 ### § 22 — Marktüberwachungsmaßnahmen
 
 (1) Die Marktüberwachungsbehörden kontrollieren ortsbewegliche Druckgeräte anhand angemessener Stichproben auf geeignete Art und Weise und in angemessenem Umfang. Dazu überprüfen sie die Unterlagen oder führen falls erforderlich technische Prüfungen nach Kapitel 6.2 ADR/RID in Verbindung mit den in Abschnitt 6.2.2 oder 6.2.4 ADR/RID für Druckgefäße zitierten Normen oder nach Kapitel 6.8 ADR/RID in Verbindung mit den in Unterabschnitt 6.8.2.6 oder 6.8.3.6 ADR/RID zitierten Normen durch oder ordnen die Durchführung unter ihrer Überwachung an. Sie berücksichtigen die geltenden Grundsätze der Risikobewertung, eingegangene Beschwerden und verfügbare Informationen über nichtkonforme ortsbewegliche Druckgeräte.
@@ -310,6 +319,8 @@ Das Bundesministerium für Digitales und Verkehr richtet einen nationalen Erfahr
 
 3. die ortsbeweglichen Druckgeräte zurückzurufen.
 
+Die Marktüberwachungsbehörde unterrichtet die entsprechende Benannte Stelle über die Nichtkonformität.
+
 (3) Ergreift der Wirtschaftsakteur innerhalb der ihm gesetzten Frist keine angemessenen Korrekturmaßnahmen, trifft die Marktüberwachungsbehörde alle geeigneten vorläufigen Maßnahmen, um
 
 1. die Bereitstellung der ortsbeweglichen Druckgeräte auf dem Markt zu untersagen oder einzuschränken,
@@ -317,6 +328,8 @@ Das Bundesministerium für Digitales und Verkehr richtet einen nationalen Erfahr
 2. die ortsbeweglichen Druckgeräte vom Markt zu nehmen oder
 
 3. die ortsbeweglichen Druckgeräte zurückzurufen.
+
+Liegt der Bundesanstalt für Materialforschung und -prüfung innerhalb von zwei Monaten nach Erhalt der Meldung nach § 24 Absatz 3 in Verbindung mit § 24 Absatz 1 Satz 1 Nummer 2 keine Information über einen Einwand eines anderen Mitgliedstaates der Europäischen Union oder über einen Einwand der Europäischen Kommission gegen die getroffene vorläufige Maßnahme vor, so gilt die vorläufige Maßnahme als gerechtfertigt. Sind ortsbewegliche Druckgeräte im Sinne des Artikel 3 Nummer 20 der Verordnung (EU) 2019/1020 mit einem ernsten Risiko verbunden, wird die Marktüberwachungsbehörde nach Artikel 19 der Verordnung (EU) 2019/1020 tätig.
 
 (4) Wird die Marktüberwachungsbehörde von der Bundesanstalt für Materialforschung und -prüfung darüber unterrichtet, dass in einem anderen Mitgliedstaat der Europäischen Union eine vorläufige nationale Maßnahme getroffen worden ist, trifft die Marktüberwachungsbehörde, sofern sie dieser Maßnahme zustimmt, alle geeigneten vorläufigen Maßnahmen in Hinblick auf die in Absatz 3 Satz 1 genannten Zwecke. Liegt der Bundesanstalt für Materialforschung und -prüfung innerhalb von zwei Monaten nach Erhalt der Meldung nach Satz 1 keine Information über einen Einwand eines anderen Mitgliedstaates der Europäischen Union oder über einen Einwand der Europäischen Kommission gegen eine von einem anderen Mitgliedstaat der Europäischen Union getroffene vorläufige Maßnahme vor, so gilt die vorläufige Maßnahme als gerechtfertigt.
 
@@ -327,6 +340,8 @@ Das Bundesministerium für Digitales und Verkehr richtet einen nationalen Erfahr
 2. die nicht konformen ortsbeweglichen Druckgeräte vom Markt zu nehmen oder
 
 3. die nicht konformen ortsbeweglichen Druckgeräte zurückzurufen.
+
+Wird die Marktüberwachungsbehörde von der Bundesanstalt für Materialforschung und ‑prüfung nach § 24 Absatz 5 darüber unterrichtet, dass die Europäische Kommission nach Artikel 31 Absatz 2 Unterabsatz 2 der Richtlinie 2010/35/EU eine vorläufige nationale Maßnahme nicht für gerechtfertigt hält, nimmt die Marktüberwachungsbehörde diese unverzüglich zurück.
 
 (6) Hat die Kontrolle nach Absatz 1 ergeben, dass ortsbewegliche Druckgeräte die Anforderungen nicht erfüllen, erhebt die Marktüberwachungsbehörde die Kosten ihrer Amtshandlungen. Die Kosten sind von dem betroffenen Wirtschaftsakteur zu tragen.
 
@@ -342,7 +357,11 @@ Das Bundesministerium für Digitales und Verkehr richtet einen nationalen Erfahr
 
 1. alle geeigneten Maßnahmen zu ergreifen, um dafür zu sorgen, dass die betreffenden ortsbeweglichen Druckgeräte bei ihrem Inverkehrbringen dieses Risiko nicht mehr aufweisen,
 
-2. innerhalb einer festgelegten, der Art des Risikos angemessenen Frist a)die ortsbeweglichen Druckgeräte vom Markt zu nehmen oderb)die ortsbeweglichen Druckgeräte zurückzurufen. die ortsbeweglichen Druckgeräte vom Markt zu nehmen oder die ortsbeweglichen Druckgeräte zurückzurufen.
+2. innerhalb einer festgelegten, der Art des Risikos angemessenen Frist
+
+a) die ortsbeweglichen Druckgeräte vom Markt zu nehmen oder
+
+b) die ortsbeweglichen Druckgeräte zurückzurufen.
 
 (2) Der Wirtschaftsakteur stellt sicher, dass die ergriffenen Korrekturmaßnahmen sich auf sämtliche betroffenen ortsbeweglichen Druckgeräte erstrecken, die er in der Europäischen Union auf dem Markt bereitgestellt hat oder verwendet.
 
@@ -355,6 +374,8 @@ Das Bundesministerium für Digitales und Verkehr richtet einen nationalen Erfahr
 2. die gefährlichen konformen ortsbeweglichen Druckgeräte vom Markt zu nehmen oder
 
 3. die gefährlichen konformen ortsbeweglichen Druckgeräte zurückzurufen.
+
+Wird die Marktüberwachungsbehörde von der Bundesanstalt für Materialforschung und -prüfung darüber unterrichtet, dass die Europäische Kommission nach Artikel 32 Absatz 4 Satz 2 der Richtlinie 2010/35/EU eine vorläufige Maßnahme nicht für gerechtfertigt hält, nimmt die Marktüberwachungsbehörde diese unverzüglich zurück.
 
 (5) Hat die Kontrolle nach Absatz 1 ergeben, dass ortsbewegliche Druckgeräte ein Risiko für die Gesundheit oder Sicherheit von Menschen oder für andere im öffentlichen Interesse schützenswerte Rechtsgüter darstellen, erhebt die Marktüberwachungsbehörde die Kosten ihrer Amtshandlungen. Die Kosten sind von dem betroffenen Wirtschaftsakteur zu tragen.
 
@@ -390,6 +411,30 @@ Das Bundesministerium für Digitales und Verkehr richtet einen nationalen Erfahr
 
 4. § 22a Absatz 1 über die Ergebnisse ihrer Beurteilung und die Maßnahmen, zu denen sie den Wirtschaftsakteur aufgefordert hat, unter Beifügung aller verfügbaren Angaben.
 
+Die Angaben nach Satz 1 Nummer 2 sollen insbesondere umfassen:
+
+1. die Daten für die Identifizierung der nichtkonformen ortsbeweglichen Druckgeräte,
+
+2. die Herkunft der Geräte,
+
+3. die Art der behaupteten Nichtkonformität und des Risikos,
+
+4. die Art und Dauer der ergriffenen nationalen Maßnahmen und
+
+5. die von dem relevanten Wirtschaftsakteur vorgebrachten Argumente.
+
+Im Fall des Satzes 1 Nummer 2 gibt die Marktüberwachungsbehörde insbesondere an, worauf zurückzuführen ist, dass die ortsbeweglichen Druckgeräte die Anforderungen dieser Verordnung nicht erfüllen. Die Angaben nach Satz 1 Nummer 4 sollen insbesondere umfassen:
+
+1. die Daten für die Identifizierung der betreffenden ortsbeweglichen Druckgeräte,
+
+2. die Herkunft der betreffenden ortsbeweglichen Druckgeräte,
+
+3. die Lieferkette der betreffenden ortsbeweglichen Druckgeräte,
+
+4. die Art des Risikos sowie
+
+5. die Art und Dauer der ergriffenen Maßnahmen.
+
 (2) Im Fall des § 22 Absatz 4 unterrichtet die Marktüberwachungsbehörde die Bundesanstalt für Materialforschung und -prüfung über alle erlassenen Maßnahmen und weitere ihr vorliegende Informationen hinsichtlich der Nichtkonformität der ortsbeweglichen Druckgeräte. Sofern die Marktüberwachungsbehörde der von einem anderen Mitgliedstaat der Europäischen Union getroffenen vorläufigen Maßnahme nicht zustimmt, informiert sie die Bundesanstalt für Materialforschung und -prüfung unverzüglich über ihre Einwände.
 
 (3) Die Bundesanstalt für Materialforschung und -prüfung überprüft die eingegangenen Meldungen nach Absatz 1 Satz 1 Nummer 2 und 3 auf Vollständigkeit und Schlüssigkeit. Ergibt die Überprüfung nach Satz 1, dass die eingegangenen Meldungen vollständig und schlüssig sind, leitet die Bundesanstalt für Materialforschung und -prüfung die Meldungen unverzüglich zur Weiterleitung an die Europäische Kommission und die anderen Mitgliedstaaten der Europäischen Union an die Bundesanstalt für Arbeitsschutz und Arbeitsmedizin als nationale Kontaktstelle nach § 16 Absatz 3 Satz 1 des Marktüberwachungsgesetzes weiter.
@@ -422,6 +467,8 @@ Das Bundesministerium für Digitales und Verkehr richtet einen nationalen Erfahr
 
 5. die Sicherstellung, die Vernichtung oder die Unbrauchbarmachung ortsbeweglicher Druckgeräte.
 
+Personenbezogene Daten dürfen nur veröffentlicht werden, wenn sie zur Identifizierung der ortsbeweglichen Druckgeräte erforderlich sind.
+
 (2) Die Marktüberwachungsbehörden und die Bundesanstalt für Materialforschung und -prüfung informieren die Öffentlichkeit, vorzugsweise auf elektronischem Weg, über sonstige ihnen zur Verfügung stehende Erkenntnisse zu ortsbeweglichen Druckgeräten, die mit Risiken für die Sicherheit und Gesundheit von Personen verbunden sind. Dies betrifft insbesondere Informationen zur Identifizierung der Produkte, die Art der Risiken und die getroffenen Maßnahmen.
 
 (3) Personenbezogene Daten sowie Betriebs- und Geschäftsgeheimnisse oder wettbewerbsrelevante Informationen, die dem Wesen nach Betriebs- und Geschäftsgeheimnissen gleichkommen, dürfen bei Informationen nach Absatz 2 Satz 1 nur veröffentlicht werden, soweit der Betroffene eingewilligt hat oder das schutzwürdige Informationsinteresse der Öffentlichkeit Vorrang hat vor dem schutzwürdigen Interesse des Betroffenen. Vor der Veröffentlichung ist der Betroffene anzuhören.
@@ -440,49 +487,235 @@ Das Bundesministerium für Digitales und Verkehr richtet einen nationalen Erfahr
 
 2. der Betroffene ein berechtigtes Interesse daran hat und dies beantragt.
 
-### § 27 — Ordnungswidrigkeiten
+Die Marktüberwachungsbehörde informiert die Öffentlichkeit darüber in der gleichen Art und Weise, in der sie die betreffenden Informationen zuvor bekannt gegeben hat.
+
+## Abschnitt 7: Notfallverfahren
+
+### § 27 — Anwendung der Notfallverfahren
+
+(1) Die §§ 28 bis 30 sind anzuwenden, wenn
+
+1. in einem Durchführungsrechtsakt des Rates nach Artikel 18 Absatz 4 Satz 1, auch in Verbindung mit Satz 3, der Verordnung (EU) 2024/2747 der Notfallmodus für den Binnenmarkt aktiviert wurde und ortsbewegliche Druckgeräte nach Anlage 1 enthalten sind und
+
+2. in einem Durchführungsrechtsakt der Europäischen Kommission nach Artikel 28 Absatz 1 der Verordnung (EU) 2024/2747 in Bezug auf als krisenrelevante Waren eingestufte ortsbewegliche Druckgeräte Notfallverfahren nach § 28 Absatz 1, § 29 Absatz 1 und § 30 aktiviert wurden.
+
+(2) Maßnahmen, die auf der Grundlage dieses Abschnitts ergriffen werden, gelten nur solange wie der Notfallmodus für den Binnenmarkt nach Artikel 18 Absatz 4 Satz 1 der Verordnung (EU) 2024/2747 aktiviert ist. Satz 1 gilt nicht für Maßnahmen nach § 29 Absatz 4.
+
+### § 28 — Priorisierung der Konformitätsbewertung von als krisenrelevante Waren eingestuften ortsbeweglichen Druckgeräten
+
+(1) Die Benannte Stelle soll Anträge von Herstellern auf Konformitätsbewertungen ortsbeweglicher Druckgeräte, die in dem Durchführungsrechtsakt nach § 27 Absatz 1 Nummer 2 angegeben sind und die den Konformitätsbewertungsverfahren nach § 11 unterliegen, unabhängig davon priorisieren, ob der Antrag vor oder nach der Aktivierung des Notfallmodus gestellt wurde.
+
+(2) Den Antragstellern dürfen durch die Priorisierung von Anträgen nach Absatz 1 keine zusätzlichen unverhältnismäßigen Kosten entstehen.
+
+(3) Die Benannte Stelle hat zumutbare Anstrengungen zu unternehmen, ihre Prüfkapazitäten für ortsbewegliche Druckgeräte nach Absatz 1, für die sie benannt wurden, zu erhöhen.
+
+### § 29 — Ausnahme von den Konformitätsbewertungsverfahren, bei denen die Einschaltung einer Benannten Stelle vorgeschrieben ist, und Maßnahmen zur Überwachung
+
+(1) Ist ein ortsbewegliches Druckgerät in dem Durchführungsrechtsakt der Kommission nach § 27 Absatz 1 Nummer 2 angegeben, so kann die zuständige Behörde auf Antrag eines Wirtschaftsakteurs das Inverkehrbringen auf dem Gebiet der Bundesrepublik Deutschland auch dann genehmigen, wenn ein Konformitätsbewertungsverfahren nach § 11 Absatz 1 nicht durchgeführt worden ist. Die Genehmigung nach Satz 1 setzt voraus, dass die Erfüllung aller geltenden Anforderungen, die in den Anhängen der Richtlinie 2008/68/EG und dieser Verordnung festgelegt sind, nach den in der betreffenden Genehmigung genannten Verfahren durch den Antragsteller nachgewiesen wurde.
+
+(2) Der Antragsteller hat für die Genehmigung nach Absatz 1 Satz 1
+
+1. eine rechtsverbindliche Erklärung abzugeben, wonach das betreffende ortsbewegliche Druckgerät alle geltenden Anforderungen gemäß den Anhängen der Richtlinie 2008/68/EG und dieser Verordnung erfüllt, und
+
+2. alle von der zuständigen Behörde vorgegebenen Konformitätsbewertungsverfahren durchzuführen und auf Verlangen Nachweise über die Durchführung beizubringen.
+
+(3) Die zuständige Behörde hat in jeder nach Absatz 1 Satz 1 erteilten Genehmigung die Bedingungen und Anforderungen zu bestimmen, unter denen das ortsbewegliche Druckgerät in Verkehr gebracht werden darf. Die Genehmigung hat Folgendes zu enthalten:
+
+1. eine Beschreibung der durchgeführten Verfahren, mit denen die Einhaltung der geltenden Anforderungen gemäß den Anhängen der Richtlinie 2008/68/EG und gemäß dieser Verordnung erfolgreich nachgewiesen wurde;
+
+2. ein Enddatum für die Gültigkeit der Genehmigung, das nicht über den letzten Tag des Zeitraums hinausgehen darf, für den der Notfallmodus für den Binnenmarkt gemäß Artikel 18 der Verordnung (EU) 2024/2747 aktiviert wurde;
+
+3. Maßnahmen, die bei Auslaufen oder Deaktivierung des Notfallmodus für den Binnenmarkt in Bezug auf das betreffende in Verkehr gebrachte ortsbewegliche Druckgerät zu ergreifen sind.
+
+Die zuständige Behörde kann in der Genehmigung nach Absatz 1 Satz 1 weitere Anforderungen festlegen in Bezug auf die Rückverfolgbarkeit des betreffenden ortsbeweglichen Druckgeräts und in Bezug auf die Notwendigkeit einer fortlaufenden Konformitätsbewertung.
+
+(4) Abweichend von § 13 Absatz 1 darf durch den Hersteller und den Einführer keine Pi-Kennzeichnung auf ortsbeweglichen Druckgeräten angebracht werden, für die eine Genehmigung nach Absatz 1 Satz 1 erteilt wurde. § 14 ist nicht anzuwenden.
+
+(5) Zur Unterrichtung der Europäischen Kommission und der anderen Mitgliedstaaten der Europäischen Union hat die zuständige Behörde eine Information über jede gemäß Absatz 1 Satz 1 erteilte Genehmigung an die Bundesanstalt für Arbeitsschutz und Arbeitsmedizin als nationale Kontaktstelle nach § 16 Absatz 3 Satz 1 des Marktüberwachungsgesetzes zu übermitteln. Im Verfahren der Ausarbeitung eines Durchführungsrechtsakts nach Artikel 33c Absatz 2 Unterabsatz 1 der Richtlinie 2010/35/EU hat die zuständige Behörde auf Verlangen der Europäischen Kommission zu der technischen Bewertung, die der Genehmigung nach Absatz 1 Satz 1 zugrunde lag, Stellung zu nehmen und sachdienliche Informationen bereitzustellen.
+
+(6) Vor Inverkehrbringen eines ortsbeweglichen Druckgeräts, für das die Europäische Kommission die Gültigkeit einer von einem Mitgliedstaat der Europäischen Union erteilten Genehmigung im Wege eines Durchführungsrechtsakts nach Artikel 33c Absatz 2 Unterabsatz 1 der Richtlinie 2010/35/EU auf das Gebiet der gesamten Union erstreckt hat, haben der Hersteller und der Einführer einen Hinweis anzubringen, dass es als krisenrelevante Ware in Verkehr gebracht wird. Der Hinweis muss klar, verständlich und leserlich sein. Der Inhalt und die Aufmachung dieses Hinweises müssen den in dem Durchführungsrechtsakt nach Artikel 33c Absatz 2 Unterabsatz 1 der Richtlinie 2010/35/EU getroffenen Festlegungen entsprechen.
+
+(7) Solange kein Durchführungsrechtsakt nach Artikel 33c Absatz 2 Unterabsatz 1 oder Absatz 3 der Richtlinie 2010/35/EU erlassen wurde, kann die zuständige Behörde nationale Genehmigungen anderer Mitgliedstaaten der Europäischen Union als im Inland gültig anerkennen. Für die Anerkennung ist das Einvernehmen des Bundesministeriums für Verkehr notwendig. Zur Unterrichtung der Europäischen Kommission und der anderen Mitgliedstaaten der Europäischen Union hat die zuständige Behörde eine Information über jede Anerkennung nach Satz 1 an die Bundesanstalt für Arbeitsschutz und Arbeitsmedizin als nationale Kontaktstelle nach § 16 Absatz 3 Satz 1 des Marktüberwachungsgesetzes zu übermitteln.
+
+(8) Zuständige Behörde im Sinne der Absätze 1 bis 7 ist
+
+1. die Bundesanstalt für Materialforschung und -prüfung für ortsbewegliche Druckgeräte nach Kapitel 6.2 ADR/RID und Kapitel 6.8 ADR und
+
+2. das Eisenbahn-Bundesamt für ortsbewegliche Druckgeräte nach Kapitel 6.8 RID.
+
+(9) § 20 Absatz 1, § 22 Absatz 1, Absatz 2 Satz 1, Absatz 3 Satz 1 und 3 sowie Absatz 6, § 22a Absatz 1 bis 3 und 5, § 23 sowie § 24 Absatz 1 Satz 1 Nummer 3 und Absatz 3 sind entsprechend auf ortsbewegliche Druckgeräte anzuwenden, die aufgrund einer Genehmigung nach Absatz 1 Satz 1, einer Anerkennung nach Absatz 7 Satz 1 oder eines Durchführungsrechtsakts nach Artikel 33c Absatz 2 Unterabsatz 1 oder Absatz 3 der Richtlinie 2010/35/EU als krisenrelevante Waren in Verkehr gebracht worden sind.
+
+### § 30 — Priorisierung von Marktüberwachungstätigkeiten und gegenseitige Unterstützung der Behörden
+
+(1) Die Marktüberwachungsbehörden haben Marktüberwachungsmaßnahmen nach § 22 vorrangig an den ortsbeweglichen Druckgeräten durchzuführen, die in dem Durchführungsrechtsakt nach § 27 Absatz 1 Nummer 2 angegeben sind.
+
+(2) Während der Aktivierung eines Notfallmodus für den Binnenmarkt haben die Marktüberwachungsbehörden zumutbare Anstrengungen zu unternehmen, um die Marktüberwachungsbehörden anderer Mitgliedstaaten der Europäischen Union zu unterstützen.
+
+## Abschnitt 8: Ordnungswidrigkeiten
+
+### § 31 — Ordnungswidrigkeiten
 
 (1) Ordnungswidrig im Sinne des § 10 Absatz 1 Nummer 1 Buchstabe a des Gefahrgutbeförderungsgesetzes handelt, wer vorsätzlich oder fahrlässig
 
-1. als Hersteller entgegen § 3 a)Absatz 1 Satz 1 ein ortsbewegliches Druckgerät in Verkehr bringt,b)Absatz 2 Satz 1 die Pi-Kennzeichnung nicht oder nicht rechtzeitig anbringt,c)Absatz 2 Satz 2 die Pi-Kennzeichnung anbringt,d)Absatz 3 eine technische Unterlage nicht oder nicht mindestens 20 Jahre aufbewahrt, nicht bereithält oder nicht oder nicht rechtzeitig zur Verfügung stellt,e)Absatz 3a ein ortsbewegliches Druckgerät in Verkehr bringt,f)Absatz 4 Satz 1 eine dort genannte Maßnahme nicht oder nicht rechtzeitig ergreift odergAbsatz 4 Satz 3 eine dort genannte Behörde nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig unterrichtet, Absatz 1 Satz 1 ein ortsbewegliches Druckgerät in Verkehr bringt, Absatz 2 Satz 1 die Pi-Kennzeichnung nicht oder nicht rechtzeitig anbringt, Absatz 2 Satz 2 die Pi-Kennzeichnung anbringt, Absatz 3 eine technische Unterlage nicht oder nicht mindestens 20 Jahre aufbewahrt, nicht bereithält oder nicht oder nicht rechtzeitig zur Verfügung stellt, Absatz 3a ein ortsbewegliches Druckgerät in Verkehr bringt, Absatz 4 Satz 1 eine dort genannte Maßnahme nicht oder nicht rechtzeitig ergreift oder Absatz 4 Satz 3 eine dort genannte Behörde nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig unterrichtet,
+1. als Hersteller entgegen § 3
 
-2. als Bevollmächtigter entgegen § 4 a)Absatz 2 eine Aufgabe wahrnimmt,b)Absatz 3 in Verbindung mit § 3 Absatz 3 eine technische Unterlage nicht oder nicht mindestens 20 Jahre aufbewahrt, nicht bereithält oder nicht oder nicht rechtzeitig zur Verfügung stellt,c)Absatz 3 in Verbindung mit § 3 Absatz 4 Satz 1 eine dort genannte Maßnahme nicht oder nicht rechtzeitig ergreift oderd)Absatz 3 in Verbindung mit § 3 Absatz 4 Satz 3 eine dort genannte Behörde nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig unterrichtet, Absatz 2 eine Aufgabe wahrnimmt, Absatz 3 in Verbindung mit § 3 Absatz 3 eine technische Unterlage nicht oder nicht mindestens 20 Jahre aufbewahrt, nicht bereithält oder nicht oder nicht rechtzeitig zur Verfügung stellt, Absatz 3 in Verbindung mit § 3 Absatz 4 Satz 1 eine dort genannte Maßnahme nicht oder nicht rechtzeitig ergreift oder Absatz 3 in Verbindung mit § 3 Absatz 4 Satz 3 eine dort genannte Behörde nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig unterrichtet,
+a) Absatz 1 Satz 1 ein ortsbewegliches Druckgerät in Verkehr bringt,
 
-3. als Einführer entgegen § 5 a)Absatz 1 ein ortsbewegliches Druckgerät in Verkehr bringt,b)Absatz 2 Satz 2 ein ortsbewegliches Druckgerät einführt oder auf dem Markt bereitstellt,c)Absatz 3 den Hersteller oder die Marktüberwachungsbehörde nicht oder nicht rechtzeitig unterrichtet,d)Absatz 5 ein ortsbewegliches Druckgerät nicht richtig handhabt, nicht richtig lagert oder nicht richtig befördert,e)Absatz 6 Satz 1 eine Maßnahme nicht oder nicht rechtzeitig ergreift oderf)Absatz 6 Satz 3 eine dort genannte Behörde nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig unterrichtet, Absatz 1 ein ortsbewegliches Druckgerät in Verkehr bringt, Absatz 2 Satz 2 ein ortsbewegliches Druckgerät einführt oder auf dem Markt bereitstellt, Absatz 3 den Hersteller oder die Marktüberwachungsbehörde nicht oder nicht rechtzeitig unterrichtet, Absatz 5 ein ortsbewegliches Druckgerät nicht richtig handhabt, nicht richtig lagert oder nicht richtig befördert, Absatz 6 Satz 1 eine Maßnahme nicht oder nicht rechtzeitig ergreift oder Absatz 6 Satz 3 eine dort genannte Behörde nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig unterrichtet,
+b) Absatz 2 Satz 1 die Pi-Kennzeichnung nicht oder nicht rechtzeitig anbringt,
 
-4. als Vertreiber entgegen § 6 a)Absatz 1 Satz 1 ein ortsbewegliches Druckgerät auf dem Markt bereitstellt,b)Absatz 1 Satz 2 eine dort genannte Überprüfung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vornimmt,c)Absatz 2 den Hersteller, den Einführer oder die Marktüberwachungsbehörde nicht oder nicht rechtzeitig unterrichtet,d)Absatz 3 ein ortsbewegliches Druckgerät nicht richtig handhabt, nicht richtig lagert oder nicht richtig befördert,e)Absatz 4 Satz 1 eine Maßnahme nicht oder nicht rechtzeitig ergreift oderf)Absatz 4 Satz 3 den Hersteller, den Einführer oder eine dort genannte Behörde nicht oder nicht rechtzeitig unterrichtet, Absatz 1 Satz 1 ein ortsbewegliches Druckgerät auf dem Markt bereitstellt, Absatz 1 Satz 2 eine dort genannte Überprüfung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vornimmt, Absatz 2 den Hersteller, den Einführer oder die Marktüberwachungsbehörde nicht oder nicht rechtzeitig unterrichtet, Absatz 3 ein ortsbewegliches Druckgerät nicht richtig handhabt, nicht richtig lagert oder nicht richtig befördert, Absatz 4 Satz 1 eine Maßnahme nicht oder nicht rechtzeitig ergreift oder Absatz 4 Satz 3 den Hersteller, den Einführer oder eine dort genannte Behörde nicht oder nicht rechtzeitig unterrichtet,
+c) Absatz 2 Satz 2 die Pi-Kennzeichnung anbringt,
 
-5. als Eigentümer entgegen § 7 a)Absatz 1 Satz 1 oder Absatz 1a ein ortsbewegliches Druckgerät auf dem Markt bereitstellt oder verwendet,b)Absatz 1 Satz 2 den Hersteller, den Einführer oder die Marktüberwachungsbehörde nicht oder nicht rechtzeitig unterrichtet oderc)Absatz 2 ein ortsbewegliches Druckgerät nicht richtig handhabt, nicht richtig lagert oder nicht richtig befördert, Absatz 1 Satz 1 oder Absatz 1a ein ortsbewegliches Druckgerät auf dem Markt bereitstellt oder verwendet, Absatz 1 Satz 2 den Hersteller, den Einführer oder die Marktüberwachungsbehörde nicht oder nicht rechtzeitig unterrichtet oder Absatz 2 ein ortsbewegliches Druckgerät nicht richtig handhabt, nicht richtig lagert oder nicht richtig befördert,
+d) Absatz 3 eine technische Unterlage nicht oder nicht mindestens 20 Jahre aufbewahrt, nicht bereithält oder nicht oder nicht rechtzeitig zur Verfügung stellt,
 
-6. als Betreiber entgegen § 8 a)Absatz 1 oder 1a ein ortsbewegliches Druckgerät verwendet,b)Absatz 2 den Eigentümer oder die Marktüberwachungsbehörde nicht oder nicht rechtzeitig unterrichtet oderc)Absatz 3 den Vertreiber nicht oder nicht rechtzeitig unterrichtet, Absatz 1 oder 1a ein ortsbewegliches Druckgerät verwendet, Absatz 2 den Eigentümer oder die Marktüberwachungsbehörde nicht oder nicht rechtzeitig unterrichtet oder Absatz 3 den Vertreiber nicht oder nicht rechtzeitig unterrichtet,
+e) Absatz 3a ein ortsbewegliches Druckgerät in Verkehr bringt,
 
-7. als Einführer oder Vertreiber entgegen § 9 Satz 2 in Verbindung mit a)§ 3 Absatz 1 Satz 1 ein ortsbewegliches Druckgerät in Verkehr bringt,b)§ 3 Absatz 2 Satz 1 die Pi-Kennzeichnung nicht oder nicht rechtzeitig anbringt,c)§ 3 Absatz 2 Satz 2 die Pi-Kennzeichnung anbringt,d)§ 3 Absatz 3 eine technische Unterlage nicht oder nicht mindestens 20 Jahre aufbewahrt, nicht bereithält oder nicht oder nicht rechtzeitig zur Verfügung stellt,e)§ 3 Absatz 4 Satz 1 eine dort genannte Maßnahme nicht oder nicht rechtzeitig ergreift oderf)§ 3 Absatz 4 Satz 3 eine dort genannte Behörde nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig unterrichtet oder § 3 Absatz 1 Satz 1 ein ortsbewegliches Druckgerät in Verkehr bringt, § 3 Absatz 2 Satz 1 die Pi-Kennzeichnung nicht oder nicht rechtzeitig anbringt, § 3 Absatz 2 Satz 2 die Pi-Kennzeichnung anbringt, § 3 Absatz 3 eine technische Unterlage nicht oder nicht mindestens 20 Jahre aufbewahrt, nicht bereithält oder nicht oder nicht rechtzeitig zur Verfügung stellt, § 3 Absatz 4 Satz 1 eine dort genannte Maßnahme nicht oder nicht rechtzeitig ergreift oder § 3 Absatz 4 Satz 3 eine dort genannte Behörde nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig unterrichtet oder
+f) Absatz 4 Satz 1 eine dort genannte Maßnahme nicht oder nicht rechtzeitig ergreift oder
 
-8. als Eigentümer, Vertreiber oder Betreiber entgegen § 12 Satz 3 die Pi-Kennzeichnung anbringt.
+g Absatz 4 Satz 3 eine dort genannte Behörde nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig unterrichtet,
+
+2. als Bevollmächtigter entgegen § 4
+
+a) Absatz 2 eine Aufgabe wahrnimmt,
+
+b) Absatz 3 in Verbindung mit § 3 Absatz 3 eine technische Unterlage nicht oder nicht mindestens 20 Jahre aufbewahrt, nicht bereithält oder nicht oder nicht rechtzeitig zur Verfügung stellt,
+
+c) Absatz 3 in Verbindung mit § 3 Absatz 4 Satz 1 eine dort genannte Maßnahme nicht oder nicht rechtzeitig ergreift oder
+
+d) Absatz 3 in Verbindung mit § 3 Absatz 4 Satz 3 eine dort genannte Behörde nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig unterrichtet,
+
+3. als Einführer entgegen § 5
+
+a) Absatz 1 ein ortsbewegliches Druckgerät in Verkehr bringt,
+
+b) Absatz 2 Satz 2 ein ortsbewegliches Druckgerät einführt oder auf dem Markt bereitstellt,
+
+c) Absatz 3 den Hersteller oder die Marktüberwachungsbehörde nicht oder nicht rechtzeitig unterrichtet,
+
+d) Absatz 5 ein ortsbewegliches Druckgerät nicht richtig handhabt, nicht richtig lagert oder nicht richtig befördert,
+
+e) Absatz 6 Satz 1 eine Maßnahme nicht oder nicht rechtzeitig ergreift oder
+
+f) Absatz 6 Satz 3 eine dort genannte Behörde nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig unterrichtet,
+
+4. als Vertreiber entgegen § 6
+
+a) Absatz 1 Satz 1 ein ortsbewegliches Druckgerät auf dem Markt bereitstellt,
+
+b) Absatz 1 Satz 2 eine dort genannte Überprüfung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vornimmt,
+
+c) Absatz 2 den Hersteller, den Einführer oder die Marktüberwachungsbehörde nicht oder nicht rechtzeitig unterrichtet,
+
+d) Absatz 3 ein ortsbewegliches Druckgerät nicht richtig handhabt, nicht richtig lagert oder nicht richtig befördert,
+
+e) Absatz 4 Satz 1 eine Maßnahme nicht oder nicht rechtzeitig ergreift oder
+
+f) Absatz 4 Satz 3 den Hersteller, den Einführer oder eine dort genannte Behörde nicht oder nicht rechtzeitig unterrichtet,
+
+5. als Eigentümer entgegen § 7
+
+a) Absatz 1 Satz 1 oder Absatz 1a ein ortsbewegliches Druckgerät auf dem Markt bereitstellt oder verwendet,
+
+b) Absatz 1 Satz 2 den Hersteller, den Einführer oder die Marktüberwachungsbehörde nicht oder nicht rechtzeitig unterrichtet oder
+
+c) Absatz 2 ein ortsbewegliches Druckgerät nicht richtig handhabt, nicht richtig lagert oder nicht richtig befördert,
+
+6. als Betreiber entgegen § 8
+
+a) Absatz 1 oder 1a ein ortsbewegliches Druckgerät verwendet,
+
+b) Absatz 2 den Eigentümer oder die Marktüberwachungsbehörde nicht oder nicht rechtzeitig unterrichtet oder
+
+c) Absatz 3 den Vertreiber nicht oder nicht rechtzeitig unterrichtet,
+
+7. als Einführer oder Vertreiber entgegen § 9 Satz 2 in Verbindung mit
+
+a) § 3 Absatz 1 Satz 1 ein ortsbewegliches Druckgerät in Verkehr bringt,
+
+b) § 3 Absatz 2 Satz 1 die Pi-Kennzeichnung nicht oder nicht rechtzeitig anbringt,
+
+c) § 3 Absatz 2 Satz 2 die Pi-Kennzeichnung anbringt,
+
+d) § 3 Absatz 3 eine technische Unterlage nicht oder nicht mindestens 20 Jahre aufbewahrt, nicht bereithält oder nicht oder nicht rechtzeitig zur Verfügung stellt,
+
+e) § 3 Absatz 4 Satz 1 eine dort genannte Maßnahme nicht oder nicht rechtzeitig ergreift oder
+
+f) § 3 Absatz 4 Satz 3 eine dort genannte Behörde nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig unterrichtet,
+
+8. als Eigentümer, Vertreiber oder Betreiber entgegen § 12 Satz 3 die Pi-Kennzeichnung anbringt oder
+
+9. als Hersteller oder Einführer entgegen § 29
+
+a) Absatz 4 Satz 1 eine Pi-Kennzeichnung anbringt oder
+
+b) Absatz 6 Satz 1 einen Hinweis nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig anbringt.
 
 (2) Ordnungswidrig im Sinne des § 10 Absatz 1 Nummer 1 Buchstabe b des Gefahrgutbeförderungsgesetzes handelt, wer vorsätzlich oder fahrlässig
 
-1. als Hersteller entgegen § 3 a)Absatz 5 eine Aufzeichnung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig fertigt oder nicht oder nicht mindestens zehn Jahre aufbewahrt oderb)Absatz 6 Satz 1 eine dort genannte Unterlage nicht oder nicht rechtzeitig vorlegt oder nicht oder nicht rechtzeitig beigibt, Absatz 5 eine Aufzeichnung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig fertigt oder nicht oder nicht mindestens zehn Jahre aufbewahrt oder Absatz 6 Satz 1 eine dort genannte Unterlage nicht oder nicht rechtzeitig vorlegt oder nicht oder nicht rechtzeitig beigibt,
+1. als Hersteller entgegen § 3
 
-2. als Bevollmächtigter entgegen § 4 a)Absatz 3 in Verbindung mit § 3 Absatz 5 eine Aufzeichnung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig fertigt oder nicht oder nicht mindestens zehn Jahre aufbewahrt,b)Absatz 3 in Verbindung mit § 3 Absatz 6 Satz 1 eine dort genannte Unterlage nicht oder nicht rechtzeitig vorlegt oder nicht oder nicht rechtzeitig beigibt oderc)Absatz 4 eine Eintragung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht, Absatz 3 in Verbindung mit § 3 Absatz 5 eine Aufzeichnung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig fertigt oder nicht oder nicht mindestens zehn Jahre aufbewahrt, Absatz 3 in Verbindung mit § 3 Absatz 6 Satz 1 eine dort genannte Unterlage nicht oder nicht rechtzeitig vorlegt oder nicht oder nicht rechtzeitig beigibt oder Absatz 4 eine Eintragung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
+a) Absatz 5 eine Aufzeichnung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig fertigt oder nicht oder nicht mindestens zehn Jahre aufbewahrt oder
 
-3. als Einführer entgegen § 5 a)Absatz 4 Satz 3 eine Bescheinigung über die erstmalige Prüfung einem ortsbeweglichen Druckgerät beigibt,b)Absatz 6 Satz 4 eine Aufzeichnung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig fertigt oder nicht oder nicht mindestens zehn Jahre aufbewahrt,c)Absatz 7 eine Abschrift nicht bereithält oder eine technische Unterlage nicht oder nicht rechtzeitig vorlegt oderd)Absatz 8 Satz 1 eine dort genannte Unterlage nicht oder nicht rechtzeitig aushändigt oder nicht oder rechtzeitig beigibt, Absatz 4 Satz 3 eine Bescheinigung über die erstmalige Prüfung einem ortsbeweglichen Druckgerät beigibt, Absatz 6 Satz 4 eine Aufzeichnung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig fertigt oder nicht oder nicht mindestens zehn Jahre aufbewahrt, Absatz 7 eine Abschrift nicht bereithält oder eine technische Unterlage nicht oder nicht rechtzeitig vorlegt oder Absatz 8 Satz 1 eine dort genannte Unterlage nicht oder nicht rechtzeitig aushändigt oder nicht oder rechtzeitig beigibt,
+b) Absatz 6 Satz 1 eine dort genannte Unterlage nicht oder nicht rechtzeitig vorlegt oder nicht oder nicht rechtzeitig beigibt,
 
-4. als Vertreiber entgegen § 6 a)Absatz 4 Satz 4 eine Aufzeichnung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig fertigt oder nicht oder nicht mindestens zehn Jahre aufbewahrt,b)Absatz 5 Satz 1 eine dort genannte Unterlage nicht oder nicht rechtzeitig aushändigt oder nicht oder nicht rechtzeitig beifügt oderc)Absatz 7 einen Hinweis nicht, nicht richtig oder nicht rechtzeitig gibt, Absatz 4 Satz 4 eine Aufzeichnung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig fertigt oder nicht oder nicht mindestens zehn Jahre aufbewahrt, Absatz 5 Satz 1 eine dort genannte Unterlage nicht oder nicht rechtzeitig aushändigt oder nicht oder nicht rechtzeitig beifügt oder Absatz 7 einen Hinweis nicht, nicht richtig oder nicht rechtzeitig gibt,
+2. als Bevollmächtigter entgegen § 4
 
-5. als Einführer oder Vertreiber entgegen § 9 Satz 2 in Verbindung mit a)§ 3 Absatz 5 eine Aufzeichnung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig fertigt oder nicht oder nicht mindestens zehn Jahre aufbewahrt oderb)§ 3 Absatz 6 Satz 1 eine dort genannte Unterlage nicht oder nicht rechtzeitig vorlegt oder nicht oder nicht rechtzeitig beigibt, § 3 Absatz 5 eine Aufzeichnung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig fertigt oder nicht oder nicht mindestens zehn Jahre aufbewahrt oder § 3 Absatz 6 Satz 1 eine dort genannte Unterlage nicht oder nicht rechtzeitig vorlegt oder nicht oder nicht rechtzeitig beigibt,
+a) Absatz 3 in Verbindung mit § 3 Absatz 5 eine Aufzeichnung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig fertigt oder nicht oder nicht mindestens zehn Jahre aufbewahrt,
 
-6. als Wirtschaftsakteur entgegen § 10 a)Absatz 1 einen dort genannten Wirtschaftsakteur nicht, nicht richtig oder nicht rechtzeitig benennt oderb)Absatz 2 Satz 1 oder Satz 2 eine Maßnahme nicht duldet oder eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt oder Absatz 1 einen dort genannten Wirtschaftsakteur nicht, nicht richtig oder nicht rechtzeitig benennt oder Absatz 2 Satz 1 oder Satz 2 eine Maßnahme nicht duldet oder eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt oder
+b) Absatz 3 in Verbindung mit § 3 Absatz 6 Satz 1 eine dort genannte Unterlage nicht oder nicht rechtzeitig vorlegt oder nicht oder nicht rechtzeitig beigibt oder
 
-7. als Benannte Stelle entgegen § 18 a)Absatz 1 Satz 2 oder Absatz 2 Satz 2 eine dort genannte Tätigkeit ausführt,b)Absatz 3 eine Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,c)Absatz 5 Satz 2 das Personal nicht oder nicht rechtzeitig unterrichtet,d)Absatz 6 an dem dort genannten Erfahrungsaustausch nicht teilnimmt,e)Absatz 7 eine Aufgabe wahrnimmt oderf)Absatz 8 Satz 1, auch in Verbindung mit Satz 2, eine Kennnummer verwendet. Absatz 1 Satz 2 oder Absatz 2 Satz 2 eine dort genannte Tätigkeit ausführt, Absatz 3 eine Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht, Absatz 5 Satz 2 das Personal nicht oder nicht rechtzeitig unterrichtet, Absatz 6 an dem dort genannten Erfahrungsaustausch nicht teilnimmt, Absatz 7 eine Aufgabe wahrnimmt oder Absatz 8 Satz 1, auch in Verbindung mit Satz 2, eine Kennnummer verwendet.
+c) Absatz 4 eine Eintragung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
 
-### § 28 — Straftaten
+3. als Einführer entgegen § 5
 
-Wer eine in § 27 Absatz 1 bezeichnete vorsätzliche Handlung beharrlich wiederholt oder durch eine solche vorsätzliche Handlung Leben oder Gesundheit eines Anderen, ihm nicht gehörende Tiere oder fremde Sachen von bedeutendem Wert gefährdet, macht sich nach § 11 des Gefahrgutbeförderungsgesetzes strafbar.
+a) Absatz 4 Satz 3 eine Bescheinigung über die erstmalige Prüfung einem ortsbeweglichen Druckgerät beigibt,
 
-### § 29 — Übergangsbestimmungen
+b) Absatz 6 Satz 4 eine Aufzeichnung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig fertigt oder nicht oder nicht mindestens zehn Jahre aufbewahrt,
+
+c) Absatz 7 eine Abschrift nicht bereithält oder eine technische Unterlage nicht oder nicht rechtzeitig vorlegt oder
+
+d) Absatz 8 Satz 1 eine dort genannte Unterlage nicht oder nicht rechtzeitig aushändigt oder nicht oder rechtzeitig beigibt,
+
+4. als Vertreiber entgegen § 6
+
+a) Absatz 4 Satz 4 eine Aufzeichnung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig fertigt oder nicht oder nicht mindestens zehn Jahre aufbewahrt,
+
+b) Absatz 5 Satz 1 eine dort genannte Unterlage nicht oder nicht rechtzeitig aushändigt oder nicht oder nicht rechtzeitig beifügt oder
+
+c) Absatz 7 einen Hinweis nicht, nicht richtig oder nicht rechtzeitig gibt,
+
+5. als Einführer oder Vertreiber entgegen § 9 Satz 2 in Verbindung mit
+
+a) § 3 Absatz 5 eine Aufzeichnung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig fertigt oder nicht oder nicht mindestens zehn Jahre aufbewahrt oder
+
+b) § 3 Absatz 6 Satz 1 eine dort genannte Unterlage nicht oder nicht rechtzeitig vorlegt oder nicht oder nicht rechtzeitig beigibt,
+
+6. als Wirtschaftsakteur entgegen § 10
+
+a) Absatz 1 einen dort genannten Wirtschaftsakteur nicht, nicht richtig oder nicht rechtzeitig benennt oder
+
+b) Absatz 2 Satz 1 oder Satz 2 eine Maßnahme nicht duldet oder eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt oder
+
+7. als Benannte Stelle entgegen § 18
+
+a) Absatz 1 Satz 2 oder Absatz 2 Satz 2 eine dort genannte Tätigkeit ausführt,
+
+b) Absatz 3 eine Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
+
+c) Absatz 5 Satz 2 das Personal nicht oder nicht rechtzeitig unterrichtet,
+
+d) Absatz 6 an dem dort genannten Erfahrungsaustausch nicht teilnimmt,
+
+e) Absatz 7 eine Aufgabe wahrnimmt oder
+
+f) Absatz 8 Satz 1, auch in Verbindung mit Satz 2, eine Kennnummer verwendet.
+
+## Abschnitt 9: Übergangs- und Schlussbestimmungen
+
+### § 32 — Übergangsbestimmungen
 
 (1) Bestimmungen im Sinne des Anhangs II Nummer 1 der Richtlinie 2010/35/EU gelten weiter.
+
+(2) Benannte Stellen, die nach der Richtlinie1999/36/EG notifiziert sind, gelten solange als notifiziert im Sinne dieser Verordnung, wie ihre vor dem Inkrafttreten dieser Verordnung erhaltene Anerkennung und Benennung gültig ist.
 
 (3) Ortsbewegliche Druckgeräte, die vor dem Inkrafttreten dieser Verordnung nach der Verordnung über ortsbewegliche Druckgeräte gemäß Artikel 1 der Verordnung vom 17. Dezember 2004 (BGBl. I S. 3711) konformitätsbewertet und mit der Pi-Kennzeichnung gekennzeichnet wurden, gelten als ortsbewegliche Druckgeräte im Sinne dieser Verordnung. Sie unterliegen den wiederkehrenden Prüfungen, Zwischenprüfungen und außerordentlichen Prüfungen gemäß den Vorschriften des ADR/RID, der Richtlinie 2010/35/EU und dieser Verordnung.
 
@@ -492,13 +725,17 @@ Wer eine in § 27 Absatz 1 bezeichnete vorsätzliche Handlung beharrlich wiederh
 
 (6) (weggefallen)
 
-### § 30 — (weggefallen)
+### § 33 — Anerkennung der Gleichwertigkeit
 
-### § 31 — Anerkennung der Gleichwertigkeit
+(1) Die gemäß den Richtlinien 84/525/EWG, 84/526/EWG und 84/527/EWG erteilten EWG-Bauartzulassungen für ortsbewegliche Druckgeräte und die gemäß der Richtlinie 1999/36/EG ausgestellten EG-Entwurfsprüfbescheinigungen werden als den in ADR/RID und den Anhängen der Richtlinie 2008/68/EG genannten Bauartzulassungszeugnissen gleichwertig anerkannt. Sie unterliegen aber den Bestimmungen über eine zeitlich begrenzte Anerkennung der Baumusterzulassung in Absatz 1.8.7.2.4 ADR/RID.
 
 (2) Ventile und Ausrüstungsteile gemäß Artikel 3 Absatz 3 der Richtlinie 1999/36/EG, die gemäß Artikel 3 Absatz 4 der Richtlinie 1999/36/EG mit dem in der Richtlinie 97/23/EG des Europäischen Parlaments und des Rates vom 29. Mai 1997 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Druckgeräte (ABl. L 181 vom 9.7.1997, S. 1) vorgesehenen Kennzeichen versehen sind, dürfen weiter verwendet werden.
 
-### Anlage 1 — (zu § 1 Absatz 1)
+### Anlage 1 — (zu § 1 Absatz 1) Bestimmung der ortsbeweglichen Druckgeräte, die unter § 1 Absatz 1 fallen
+
+(Fundstelle: BGBl. I 2011, 2361)
+
+Abschnitt A
 
 Ortsbewegliche Druckgeräte im Sinne des § 1 Absatz 1 sind:
 
@@ -508,21 +745,31 @@ Ortsbewegliche Druckgeräte im Sinne des § 1 Absatz 1 sind:
 
 3. ortsbewegliche Druckgeräte gemäß Artikel 1 Absatz 2 Buchstabe c der Richtlinie 2010/35/EU, die nicht die Konformitätskennzeichnung gemäß der Richtlinie 1999/36/EG oder der Richtlinie 2010/35/EU tragen, hinsichtlich der Neubewertung der Konformität.
 
+Abschnitt B
+
 Als ortsbewegliche Druckgeräte gemäß § 1 Absatz 1 gelten
 
 1. alle Druckgefäße und gegebenenfalls ihre Ventile und anderen Zubehörteile gemäß Kapitel 6.2 ADR/RID;
 
 2. Tanks, Batteriefahrzeuge/-wagen, Gascontainer mit mehreren Elementen (MEGC) und gegebenenfalls ihre Ventile und anderen Zubehörteile gemäß Kapitel 6.8 ADR/RID,
 
+sofern die unter Nummer 1 oder Nummer 2 genannten Geräte im Einklang mit den Bestimmungen der in § 3 Absatz 1 genannten Vorschriften für die Beförderung von Gasen der Klasse 2, ausgenommen Gase oder Gegenstände mit der Ziffer 6 oder 7 im Klassifizierungscode, oder für die Beförderung der in Anhang I der Richtlinie 2010/35/EU genannten gefährlichen Stoffe anderer Klassen verwendet werden.
+
 Ferner gelten als ortsbewegliche Druckgeräte Gaspatronen (UN-Nummer 2037), jedoch nicht Druckgaspackungen (UN-Nummer 1950), offene Kryo-Behälter, Gasflaschen für Atemschutzgeräte, Feuerlöscher (UN-Nummer 1044), ortsbewegliche Druckgeräte, die gemäß Unterabschnitt 1.1.3.2 ADR/RID ausgenommen sind, sowie ortsbewegliche Druckgeräte, die aufgrund der besonderen Vorschriften in Kapitel 3.3 ADR/RID von den Bau- und Prüfvorschriften für Verpackungen ausgenommen sind.
 
-### Anlage 2 — (zu § 1 Absatz 2)
+### Anlage 2 — (zu § 1 Absatz 2) Bestimmung der ortsbeweglichen Druckgeräte, die unter § 1 Absatz 2 fallen
+
+(Fundstelle: BGBl. I 2011, 2362)
+
+Abschnitt A
 
 Ortsbewegliche Druckgeräte im Sinne des § 1 Absatz 2 Satz 1 sind:
 
 1. ortsbewegliche Druckgeräte, die in Deutschland vor dem in § 2 Nummer 5 Buchstabe a und b der Verordnung über ortsbewegliche Druckgeräte vom 17. Dezember 2004 (BGBl. I S. 3711) für den Anwendungsbeginn genannten Datum oder in einem anderen Mitgliedstaat der Europäischen Union oder des Europäischen Wirtschaftsraums vor dem Datum des Anwendungsbeginns der Richtlinie 1999/36/EG in Verkehr gebracht und keiner Neubewertung der Konformität unterzogen wurden;
 
 2. ortsbewegliche Druckgeräte, die ausschließlich zur Beförderung gefährlicher Güter zwischen Mitgliedstaaten der Europäischen Union oder des Europäischen Wirtschaftsraums und Drittländern gemäß Artikel 4 der Richtlinie 2008/68/EG verwendet werden.
+
+Abschnitt B
 
 Ortsbewegliche Druckgeräte im Sinne des § 1 Absatz 2 Satz 2 sind:
 

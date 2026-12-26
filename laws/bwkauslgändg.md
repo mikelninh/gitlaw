@@ -1,6 +1,4 @@
-# Gesetz zur Änderung und Ergänzung des Gesetzes zur Wiedergutmachung
-nationalsozialistischen Unrechts in der Kriegsopferversorgung für Berechtigte
-im Ausland
+# Gesetz zur Änderung und Ergänzung des Gesetzes zur Wiedergutmachung nationalsozialistischen Unrechts in der Kriegsopferversorgung für Berechtigte im Ausland
 
 **Abkürzung:** BWKAuslGÄndG
 **Ausfertigungsdatum:** 1958-06-25

@@ -2,7 +2,7 @@
 
 **Abkürzung:** NutzEV
 **Ausfertigungsdatum:** 1993-07-22
-**Stand:** Neugefasst durch Bek. v. 24.6.2002 I 2562
+**Hinweis:** Neugefasst durch Bek. v. 24.6.2002 I 2562
 
 ---
 
@@ -27,6 +27,8 @@
 1. über Nutzungsentgelte oder
 
 2. über den Ausschluss der Erhöhung des Nutzungsentgelts
+
+bleiben unberührt. Solche Vereinbarungen sind auch weiterhin zulässig.
 
 (3) Eine einseitige Erhöhung des Nutzungsentgelts nach dieser Verordnung ist nicht zulässig, soweit und solange eine Erhöhung nach dem 2. Oktober 1990 durch Vereinbarung ausgeschlossen worden ist oder der Ausschluss sich aus den Umständen ergibt.
 

@@ -107,6 +107,14 @@
 
 2. das Personal als Vollzeitäquivalente pro Kreis oder kreisfreier Stadt in ambulanten und stationären sowie teilstationären Pflegeeinrichtungen, nach Einrichtungsart, Berufs- oder Hochschulabschluss, Tätigkeitsbereich, Arbeitsanteil für die Pflegeeinrichtung sowie Geschlecht und Geburtsjahr.
 
+Darüber hinaus dürfen folgende Sachverhalte erfasst werden:
+
+1. das Personal zum Erhebungsstichtag in Krankenhäusern und Vorsorge- oder Rehabilitationseinrichtungen sowie im öffentlichen Gesundheitsdienst pro Kreis oder kreisfreier Stadt nach Arbeitsstunden, Beschäftigungsart, ausgeübtem Beruf, Funktionsbereich, Geschlecht und Geburtsjahr,
+
+2. Anzahl der Pflegebedürftigen pro Kreis oder kreisfreier Stadt nach Geschlecht, Geburtsjahr, Wohnort, Sitz und Art der Einrichtung, Art der in Anspruch genommenen Pflegeleistung und Grad der Pflegebedürftigkeit sowie
+
+3. Anzahl der Patientinnen und Patienten in Krankenhäusern und Vorsorge- oder Rehabilitationseinrichtungen nach Kreis oder kreisfreier Stadt des Behandlungsortes, Wohnort der Patientinnen und Patienten sowie nach Geschlecht, Geburtsjahr, Hauptdiagnose und Verweildauer.
+
 (2) Das regionale Gesundheitspersonalmonitoring wird auf Grundlage von Bundesstatistiken sowie Daten aus allgemein zugänglichen Quellen erstellt. Zusätzlich erfolgt die Erhebung der zur Erstellung der Statistik erforderlichen Angaben zu den in Absatz 1 genannten Sachverhalten bei der Bundesagentur für Arbeit, bei den Behörden und Einrichtungen des Öffentlichen Gesundheitsdienstes und bei den Landesministerien.
 
 (3) Die Erhebung der Angaben erfolgt in der für die Erstellung der Statistik erforderlichen Periodizität, höchstens jedoch jährlich.

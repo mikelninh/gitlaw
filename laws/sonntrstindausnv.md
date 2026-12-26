@@ -1,9 +1,9 @@
-# Verordnung über Ausnahmen vom Verbot der Beschäftigung von Arbeitnehmern
-an Sonn- und Feiertagen in der Eisen- und Stahlindustrie
+# Verordnung über Ausnahmen vom Verbot der Beschäftigung von Arbeitnehmern an Sonn- und Feiertagen in der Eisen- und Stahlindustrie
 
 **Abkürzung:** SonntRStIndAusnV
 **Ausfertigungsdatum:** 1961-07-07
-**Stand:** Neugefasst durch Bek. v. 31.7.1968 I 885;
+**Stand:** zuletzt geändert durch Art. 13 G v. 6.6.1994 I 1170
+**Hinweis:** Neugefasst durch Bek. v. 31.7.1968 I 885;
 
 ---
 
@@ -25,6 +25,8 @@ an Sonn- und Feiertagen in der Eisen- und Stahlindustrie
 
 7. von Walzenstraßen erster Hitze, die überwiegend im Verbund mit den in Nummer 3 bezeichneten Stahlöfen betrieben werden, während der Zeit bis 6 Uhr und ab 14 Uhr oder bis 14 Uhr und ab 22 Uhr.
 
+Die Regelung nach den Nummern 2 bis 7 gilt nicht für die Weihnachts-, Oster- und Pfingstfeiertage, den 1. Januar und den 1. Mai.
+
 (2) Die Beschäftigung nach Absatz 1 Nr. 1 bis 4 ist nur mit folgenden Arbeiten und den jeweils zugehörigen Hilfsverrichtungen gestattet:
 
 1. Beistellung der Einsatzstoffe vom Betriebslager,
@@ -34,6 +36,8 @@ an Sonn- und Feiertagen in der Eisen- und Stahlindustrie
 3. Abtransport und Lagerung des Roheisens und der Schlacke, der Luppen oder des Stahls,
 
 4. Oberflächenbearbeitung und Wärmebehandlung des Stahls, soweit sie in der ersten Hitze vorgenommen werden müssen.
+
+Dies gilt nicht, sofern die Arbeiten oder Hilfsverrichtungen auf einen Werktag verlegt werden können.
 
 (3) Beim Betrieb der Walzenstraßen erster Hitze ist nur die Beschäftigung mit dem Antransport der Rohstahlblöcke und Brammen und mit allen anderen für das Walzen der Blöcke und Brammen in erster Hitze unmittelbar erforderlichen Arbeiten sowie mit den jeweils zugehörigen Hilfsverrichtungen gestattet. Dies gilt nicht, sofern die Arbeiten oder Hilfsverrichtungen auf einen Werktag verlegt werden können.
 

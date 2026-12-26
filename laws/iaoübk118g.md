@@ -1,6 +1,4 @@
-# Gesetz zu dem Übereinkommen Nr. 118 der Internationalen
-Arbeitsorganisation vom 28. Juni 1962 über die Gleichbehandlung von Inländern
-und Ausländern in der Sozialen Sicherheit
+# Gesetz zu dem Übereinkommen Nr. 118 der Internationalen Arbeitsorganisation vom 28. Juni 1962 über die Gleichbehandlung von Inländern und Ausländern in der Sozialen Sicherheit
 
 **Abkürzung:** IAOÜbk118G
 **Ausfertigungsdatum:** 1970-08-21
@@ -20,6 +18,8 @@ c) Leistungen bei Mutterschaft;
 d) Leistungen bei Arbeitsunfällen und Berufskrankheiten;
 
 e) Leistungen bei Arbeitslosigkeit.
+
+Das Übereinkommen wird nachstehend veröffentlicht.
 
 ### Art 2
 

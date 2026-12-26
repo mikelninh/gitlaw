@@ -2,7 +2,8 @@
 
 **Abkürzung:** SpiritV
 **Ausfertigungsdatum:** 1998-01-29
-**Stand:** Neugefasst durch Bek. v. 30.6.2003 I 1255;
+**Stand:** zuletzt geändert durch Art. 2 V v. 11.10.2021 I 4683
+**Hinweis:** Neugefasst durch Bek. v. 30.6.2003 I 1255;
 
 ---
 
@@ -15,6 +16,8 @@
 1. durch Lagerung von Weindestillat auf Eichenholz oder Eichenholzspänen oder
 
 2. durch Lagerung von Weindestillat auf getrockneten Pflaumen, grünen (unreifen) Walnüssen, auch getrocknet, oder getrockneten Mandelschalen, auch geröstet, hergestellt,
+
+wobei das zur Herstellung verwendete Weindestillat zu weniger als 94,8 Volumenprozent destilliert worden sein muss. Die in Anhang I Nummer 3 der Verordnung (EG) Nr. 110/2008 aufgeführten Erzeugnisse können auch karamellisiert sein.
 
 (2) Die Auszüge nach Absatz 1 Satz 2 müssen auf kaltem Wege hergestellt werden; dabei dürfen die aus ihren Rückständen gewonnenen Destillate verwendet werden.
 
@@ -70,7 +73,13 @@ Es ist verboten, Weinbrand oder Brandy mit Hinweisen auf das Alter in den Verkeh
 
 4. sensorischer Befund über Farbe, Klarheit, Geruch und Geschmack,
 
-5. die festgestellten analytischen Werte füra)vorhandenen Alkoholgehalt, Gramm im Liter und Volumenprozent, b)Gesamtextrakt (indirekt), Gramm im Liter, c)Gesamtzucker nach Inversion, berechnet als Invertzucker, Gramm im Liter. vorhandenen Alkoholgehalt, Gramm im Liter und Volumenprozent, Gesamtextrakt (indirekt), Gramm im Liter, Gesamtzucker nach Inversion, berechnet als Invertzucker, Gramm im Liter.
+5. die festgestellten analytischen Werte für
+
+a) vorhandenen Alkoholgehalt, Gramm im Liter und Volumenprozent,
+
+b) Gesamtextrakt (indirekt), Gramm im Liter,
+
+c) Gesamtzucker nach Inversion, berechnet als Invertzucker, Gramm im Liter.
 
 (2) Die zuständige Stelle hat eine Sinnenprüfung vorzunehmen oder zu veranlassen. Sie trifft ihre Entscheidung nach Überprüfung der eingereichten Unterlagen und dem Ergebnis der Sinnenprüfung. Sie kann eine nochmalige oder eine weitergehende Untersuchung veranlassen sowie die Vorlage weiterer sachdienlicher Unterlagen verlangen. Sie kann insbesondere den durch eine inländische amtliche Untersuchung zu erbringenden Nachweis verlangen, dass der Alkohol der zur Herstellung verwendeten Erzeugnisse ausschließlich aus Wein stammt und dass bei der fraktionierten Destillation eine ausgeprägte Weinigkeit und in der Verdünnung ein deutliches Weinaroma festgestellt worden ist. Für die Sinnenprüfung und ihre Bewertung gilt das in Anlage 2 angegebene Schema.
 
@@ -81,6 +90,8 @@ Es ist verboten, Weinbrand oder Brandy mit Hinweisen auf das Alter in den Verkeh
 2. der Antragsnummer des Antragstellers (§ 4 Abs. 1 Satz 5) und
 
 3. den beiden letzten Ziffern der Jahreszahl der Antragstellung.
+
+Auf Antrag können einem Betrieb mehrere Betriebsnummern zugeteilt werden. Der Prüfungsbescheid und die Prüfungsnummer sind dem Antragsteller innerhalb von zehn Tagen nach der Prüfung schriftlich bekannt zu geben. Die Bekanntgabe soll innerhalb von drei Wochen nach dem Eingang des Antrags bei der zuständigen Stelle erfolgen.
 
 (4) Die Zulassung der in Absatz 1 Satz 1 genannten Untersuchungseinrichtung setzt eine fachliche Ausbildung der die Untersuchung ausführenden Personen und eine ausreichende Laboreinrichtung voraus. Eine allgemeine Zulassung kann für Untersuchungseinrichtungen erfolgen, die gewerblich wein- oder branntweinchemische Untersuchungen ausführen.
 
@@ -108,6 +119,8 @@ Es ist verboten, Weinbrand oder Brandy mit Hinweisen auf das Alter in den Verkeh
 
 4. Hefebrand oder Brand aus Trub im Sinne des Anhangs II Nr. 12 der Verordnung (EG) Nr. 110/2008
 
+dürfen über die nach der Verordnung (EG) Nr. 110/2008 zulässigen Stoffe hinaus zur Geschmacksabrundung Zuckerarten, die in Anlage 1 Nr. 1 bis 6 der Zuckerartenverordnung aufgeführt sind, nicht karamellisiert, verwendet werden. Der Gesamtgehalt an Zucker, als Invertzucker berechnet, darf in einem Liter des gebrauchsfertigen Erzeugnisses nicht mehr als zehn Gramm betragen.
+
 (2) Absatz 1 findet keine Anwendung auf die dort genannten Spirituosen, die unter einer geographischen Bezeichnung in den Verkehr gebracht werden.
 
 (3) In Absatz 1 genannte Spirituosen, die entgegen Absatz 1 mit anderen als den dort genannten Zuckerarten oder mit Zuckerarten über die festgesetzte Höchstmenge hinaus hergestellt worden sind oder bei deren Herstellung entgegen Absatz 2 Zucker verwendet worden ist, dürfen gewerbsmäßig nicht in den Verkehr gebracht werden.
@@ -122,8 +135,7 @@ Es ist verboten, Weinbrand oder Brandy mit Hinweisen auf das Alter in den Verkeh
 
 2. er weist den gegenüber den Erzeugnissen mit einer Gattungsbezeichnung höheren Mindestalkoholgehalt auf, sofern ein solcher höherer Mindestalkoholgehalt in der jeweiligen Produktspezifikation des Erzeugnisses mit einer eingetragenen geografischen Angabe, in dessen abgegrenztem geografischen Gebiet die Region oder der Ort, die oder der in der geografischen Bezugnahme genannt wird, liegt, festgesetzt worden ist.
 
-## Zweiter Abschnitt: Weinähnliche, perlweinähnliche und schaumweinähnliche Getränke und
-hieraus weiterverarbeitete alkoholhaltige Getränke
+## Zweiter Abschnitt: Weinähnliche, perlweinähnliche und schaumweinähnliche Getränke und hieraus weiterverarbeitete alkoholhaltige Getränke
 
 ### § 10 — Begriffsbestimmungen
 
@@ -149,14 +161,23 @@ hieraus weiterverarbeitete alkoholhaltige Getränke
 
 (2) Soweit die in § 10 Absatz 3 bezeichneten Getränke die Anforderungen nach Absatz 1 erfüllen, dürfen sie als „…-Schaumwein“ in der in Artikel 69 Absatz 1 der Verordnung (EG) Nr. 607/2009 der Kommission vom 14. Juli 2009 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 479/2009 des Rates hinsichtlich der geschützten Ursprungsbezeichnungen und geografischen Angaben, der traditionellen Begriffe sowie der Kennzeichnung und Aufmachung bestimmter Weinbauerzeugnisse (ABl. L 193 vom 24.7.2009, S. 60) in der jeweils geltenden Fassung bezeichneten Aufmachung in Verkehr gebracht werden.
 
-## Dritter Abschnitt: Straftaten und Ordnungswidrigkeiten,
-Schlussbestimmungen
+## Dritter Abschnitt: Straftaten und Ordnungswidrigkeiten, Schlussbestimmungen
 
 ### § 12 — Straftaten
 
 Nach § 59 Abs. 1 Nr. 21 Buchstabe a des Lebensmittel- und Futtermittelgesetzbuches wird bestraft,
 
-1. wer a)entgegen § 1 Abs. 3 Weinbrand oder Brandy,b)entgegen § 2 Nr. 1 bis 6 oder 8 eine Spirituose unter der Verkehrsbezeichnung „Deutscher Weinbrand“,c)entgegen § 8 Absatz 3 oder § 9 Absatz 1 eine Spirituose oderd)entgegen § 10 Abs. 8 oder § 11 Satz 1 ein dort genanntes Getränkgewerbsmäßig in den Verkehr bringt oder entgegen § 1 Abs. 3 Weinbrand oder Brandy, entgegen § 2 Nr. 1 bis 6 oder 8 eine Spirituose unter der Verkehrsbezeichnung „Deutscher Weinbrand“, entgegen § 8 Absatz 3 oder § 9 Absatz 1 eine Spirituose oder entgegen § 10 Abs. 8 oder § 11 Satz 1 ein dort genanntes Getränk
+1. wer
+
+a) entgegen § 1 Abs. 3 Weinbrand oder Brandy,
+
+b) entgegen § 2 Nr. 1 bis 6 oder 8 eine Spirituose unter der Verkehrsbezeichnung „Deutscher Weinbrand“,
+
+c) entgegen § 8 Absatz 3 oder § 9 Absatz 1 eine Spirituose oder
+
+d) entgegen § 10 Abs. 8 oder § 11 Satz 1 ein dort genanntes Getränk
+
+gewerbsmäßig in den Verkehr bringt oder
 
 2. wer entgegen § 3 Satz 1, auch in Verbindung mit § 3 Satz 2, Weinbrand, Brandy oder Deutschen Weinbrand mit Hinweisen auf das Alter gewerbsmäßig in den Verkehr bringt oder gewerbsmäßig mit solchen Hinweisen wirbt.
 
@@ -176,12 +197,64 @@ Ordnungswidrig nach § 60 Abs. 1 des Lebensmittel- und Futtermittelgesetzbuches 
 
 -
 
-### Anlage 1 — (zu § 4 Abs. 1)
+### Anlage 1 — (zu § 4 Abs. 1) Antrag auf Erteilung einer Prüfungsnummer für Deutschen Weinbrand
 
-### Anlage 2 — (zu § 5 Abs. 2)
+(Fundstelle des Originaltextes: BGBl. I 2003, 1260)
 
-1. Sensorische Vorbedingungen Die nachfolgenden Vorbedingungen werden auf JA/NEIN-Entscheidung geprüft; dabei bedeutet NEIN den Ausschluss von der weiteren Prüfung.a)Farbe: typisch - goldgelb bis goldbraunb)Klarheit: typisch - blank, glanzhell Farbe: typisch - goldgelb bis goldbraun Klarheit: typisch - blank, glanzhell
+Zuständige Stelle: ............................ Amtliche Prüfungsnummer: Betriebs-Nr. .................................. Antrags-Nr. ................................... Jahresziffer .................................. 1. Antragsteller: Name (Firma): ....................................................... Ort: ................................................................ Straße: ............................................................. Telefon: ............................................................ 2. Hersteller: Name (Firma): ....................................................... Ort: ................................................................ Straße: ............................................................. Telefon: ............................................................ 3. Bezeichnung des Deutschen Weinbrands: Vorgesehene Bezeichnung inkl. Zusatzangaben .................... Das vorgestellte Erzeugnis ist abgefüllt .................... z.T. abgefüllt .................... Tankprobe .................... Gesamtmenge, für die die Prüfung beantragt wird .................... davon abgefüllt .................... 4. Art und Herkunft der zur Herstellung verwendeten Erzeugnisse: Wein ................................................................ Brennwein ........................................................... Weindestillat ....................................................... 5. Wurde eine Prüfung schon einmal beantragt? (Ja/Nein) Wenn ja, unter welcher Nr.? ........................ 6. Ich (Wir) versichere (versichern), dass das vorbezeichnete Erzeugnis nach dem geltenden Recht hergestellt und bezeichnet ist. Das vorliegende Muster entspricht der durchschnittlichen Zusammensetzung und Beschaffenheit der Herstellung. Die zwölfmonatige Reifezeit für jeden einzelnen verwendeten Destillatanteil ist erfüllt am ...................................... Die vorstehenden Angaben erfolgen nach bestem Wissen und Gewissen. Ich (Wir) erkläre(n) mich (uns) bereit, der zuständigen Behörde zur Überprüfung der Angaben Einblick in sachdienliche Unterlagen zu gewähren.
 
-2. Sensorische Prüfmerkmale und Qualitätszahla)Punkteskala Punkteskala
+................................. ................................. (Ort, Datum) (Unterschrift des Antragstellers)
 
-### Anlage 3 — (zu § 5 Abs. 3 Nr. 1)
+### Anlage 2 — (zu § 5 Abs. 2) Bewertungsschema für Deutschen Weinbrand
+
+(Fundstelle des Originaltextes: BGBl. I 2003, 1261)
+
+1. Sensorische Vorbedingungen
+
+Die nachfolgenden Vorbedingungen werden auf JA/NEIN-Entscheidung geprüft; dabei bedeutet NEIN den Ausschluss von der weiteren Prüfung.
+
+a) Farbe: typisch - goldgelb bis goldbraun
+
+b) Klarheit: typisch - blank, glanzhell
+
+2. Sensorische Prüfmerkmale und Qualitätszahl
+
+a) Punkteskala
+
+|  | Punkte | Intervalle |  | Qualitätsbeschreibung |
+| --- | --- | --- | --- | --- |
+|  | 5 | 4,50 - 5,00 |  | hervorragend |
+|  | 4 | 3,50 - 4,49 |  | sehr gut |
+|  | 3 | 2,50 - 3,49 |  | gut |
+|  | 2 | 1,50 - 2,49 |  | zufrieden stellend |
+|  | 1 | 0,50 - 1,49 |  | nicht zufrieden stellend |
+|  | 0 |  |  | keine Bewertung, d.h. Ausschluss des Erzeugnisses |
+
+| b) | Sensorische Prüfmerkmale und Möglichkeiten der Punktvergabe |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Prüfmerkmal: | Möglichkeit der Punktvergabe |  |  |  |  |  |  |  |  |  |  |
+| Geruch | 5,0 | 4,5 | 4,0 | 3,5 | 3,0 | 2,5 | 2,0 | 1,5 | 1,0 | 0,5 | 0 |
+| Geschmack | 5,0 | 4,5 | 4,0 | 3,5 | 3,0 | 2,5 | 2,0 | 1,5 | 1,0 | 0,5 | 0 |
+| Harmonie | 5,0 | 4,5 | 4,0 | 3,5 | 3,0 | 2,5 | 2,0 | 1,5 | 1,0 | 0,5 | 0 |
+
+Harmonie ist das Zusammenwirken von Geruch, Geschmack und den anderen in § 2 Nr. 6 genannten sensorischen Vorbedingungen. Ihre Bewertung darf gegenüber Geruch und Geschmack um höchstens 1,0 Punkt nach oben abweichen. Sind Geruch und Geschmack unterschiedlich bewertet, so gilt jeweils die höhere Punktzahl.
+
+Jedes Prüfmerkmal ist einzeln zu bewerten und seine Punktzahl niederzuschreiben. Nach Bewertung aller Prüfmerkmale dürfen die niedergeschriebenen Punktzahlen noch korrigiert werden. Alle Prüfmerkmale sind gleich wichtig (jeweils Gewichtungsfaktor 1).
+
+c) Mindestpunktzahl und Qualitätszahl
+
+Die Mindestpunktzahl für jedes einzelne Prüfmerkmal ist 1,50. Die durch drei geteilte Summe der für Geruch, Geschmack und Harmonie erteilten Punkte ergibt die Qualitätszahl. Die Qualitätszahl muss für Deutschen Weinbrand mindestens 1,50 betragen.
+
+### Anlage 3 — (zu § 5 Abs. 3 Nr. 1) Abkürzungen der Bundesländer
+
+Fundstelle des Originaltextes: BGBl. I 2003, 1262
+
+| Baden-Württemberg: | BW-, | Niedersachsen: | NI-, |
+| --- | --- | --- | --- |
+| Bayern: | BY-, | Nordrhein-Westfalen: | NW-, |
+| Berlin: | BE-, | Rheinland-Pfalz: | RP-, |
+| Brandenburg: | BB-, | Saarland: | SL-, |
+| Bremen: | HB-, | Sachsen: | SN-, |
+| Hamburg: | HH-, | Sachsen-Anhalt: | ST-, |
+| Hessen: | HE-, | Schleswig-Holstein: | SH-, |
+| Mecklenburg-Vorpommern: | MV-, | Thüringen: | TH-. |

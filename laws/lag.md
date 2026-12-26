@@ -2,13 +2,54 @@
 
 **Abkürzung:** LAG
 **Ausfertigungsdatum:** 1952-08-14
-**Stand:** Neugefasst durch Bek. v. 2.6.1993 I 845; 1995 I 248
+**Stand:** zuletzt geändert durch Art. 6 G v. 29.6.2026 I Nr. 197
+**Hinweis:** Neugefasst durch Bek. v. 2.6.1993 I 845; 1995 I 248
 
 ---
 
 ### Inhaltsübersicht
 
+| Erster Teil: Grundsätze und Begriffsbestimmungen |  |  |
+| --- | --- | --- |
+| Erster Abschnitt: | Grundsätze ....................... | §§ 1 - 7 |
+| Zweiter Abschnitt: | Begriffsbestimmungen ............. | §§ 8 - 15a |
+| Zweiter Teil: Ausgleichsabgaben (nicht abgedruckt) | §§ 16 - 227 |  |
+| Achter Abschnitt: |  | § 227a |
+| Dritter Teil: Ausgleichsleistungen |  |  |
+| Erster Abschnitt: | Allgemeine Vorschriften .......... | §§ 228 - 234 |
+| Zweiter Abschnitt: | Feststellung von Schäden |  |
+| Erster Titel: | Grundsätze ....................... | §§ 235 - 237 |
+| Zweiter Titel: | Schadensberechnung ............... | §§ 238 - 242 |
+| Dritter Abschnitt: | Hauptentschädigung ............... | §§ 243 - 252 |
+| Vierter Abschnitt: | Eingliederungsdarlehen |  |
+| Erster Titel: | (weggefallen) .................... | §§ 253 - 257 |
+| Zweiter Titel: | Eingliederungsdarlehen an einzelne Geschädigte (Aufbaudarlehen) .... | § 258 |
+| Dritter Titel: | (weggefallen) .................... | §§ 259, 260 |
+| Fünfter Abschnitt: | Kriegsschadenrente |  |
+| Erster Titel: | Allgemeine Vorschriften .......... | §§ 261 - 266 |
+| Zweiter Titel: | Unterhaltshilfe .................. | §§ 267 - 278a |
+| Dritter Titel: | Entschädigungsrente .............. | §§ 279 - 285a |
+| Vierter Titel: | Gemeinsame Vorschriften .......... | §§ 286 - 292 |
+| Fünfter Titel: | Vorschriften für die Zahlung der Kriegsschadenrente nach dem 31. Dezember 2005 | §§ 292a - 292c |
+| Sechster Abschnitt: | Hausratentschädigung ............. | §§ 293 - 297 |
+| Siebenter Abschnitt: | Wohnraumhilfe .................... | §§ 298 - 300 |
+| Achter Abschnitt: | Härteleistungen .................. | §§ 301 - 301b |
+| Neunter Abschnitt: | Sonstige Förderungsmaßnahmen ..... | §§ 302, 303 |
+| Zehnter Abschnitt: | Währungsausgleich für Sparguthaben Vertriebener .................... | § 304 |
+| Elfter Abschnitt: | Organisation und Zuständigkeit ... | §§ 305 - 317 |
+| Zwölfter Abschnitt: | Verwaltung der Mittel für den Lastenausgleich ................. | §§ 318 - 324 |
+| Dreizehnter Abschnitt: | Verfahren |  |
+| Erster Titel: | Allgemeine Vorschriften .......... | §§ 325 - 334a |
+| Zweiter Titel: | Verfahren bei Hauptentschädigung, Kriegsschadenrente und Hausratentschädigung ................... | §§ 335 - 344 |
+| Dritter Titel: | Verfahren bei Erfüllung von Ansprüchen auf Hauptentschädigung und Hausratentschädigung sowie bei Eingliederungsdarlehen, Härteleistungen und auf Grund sonstiger Förderungsmaßnahmen ... | §§ 345, 346 |
+| Vierter Titel: | Verfahren bei der Wohnraumhilfe .. | §§ 347, 348 |
+| Vierzehnter Abschnitt: | Rückforderung bei Schadensausgleich | §§ 349, 349a |
+| Fünfzehnter Abschnitt: | Sonstige und Überleitungsvorschriften .................... | §§ 350 - 358 |
+| Vierter Teil: Gemeinsame Schlußvorschriften | §§ 359 - 375 |  |
+
 ### Präambel
+
+In Anerkennung des Anspruchs der durch den Krieg und seine Folgen besonders betroffenen Bevölkerungsteile auf einen die Grundsätze der sozialen Gerechtigkeit und die volkswirtschaftlichen Möglichkeiten berücksichtigenden Ausgleich von Lasten und auf die zur Eingliederung der Geschädigten notwendige Hilfe sowie unter dem ausdrücklichen Vorbehalt, daß die Gewährung und Annahme von Leistungen keinen Verzicht auf die Geltendmachung von Ansprüchen und Rückgabe des von den Vertriebenen zurückgelassenen Vermögens bedeutet, und unter dem weiteren ausdrücklichen Vorbehalt, daß die Gewährung und Annahme von Leistungen für Schäden im Sinne des Beweissicherungs- und Feststellungsgesetzes weder die Vermögensrechte des Geschädigten berühren noch einen Verzicht auf die Wiederherstellung der unbeschränkten Vermögensrechte oder auf Ersatzleistung enthalten, hat der Bundestag mit Zustimmung des Bundesrates das nachstehende Gesetz beschlossen:
 
 ## Erster Abschnitt: Grundsätze
 
@@ -162,7 +203,21 @@ Als Sitz in Berlin (West) im Sinne dieses Gesetzes gilt ein Sitz in Berlin. Ein 
 
 1. an Wirtschaftsgütern, die zum land- und forstwirtschaftlichen Vermögen, zum Grundvermögen oder zum Betriebsvermögen im Sinne des Bewertungsgesetzes gehören,
 
-2. an folgenden Wirtschaftsgütern, soweit sie nicht unter Nummer 1 fallen:a)an Gegenständen, die für die Berufsausübung oder für die wissenschaftliche Forschung erforderlich sind, b)an Hausrat, c)an Reichsmarkspareinlagen, d)an anderen privatrechtlichen geldwerten Ansprüchen als Reichsmarkspareinlagen, sofern ihre Bewertung nach § 4, § 5 Abs. 1 und § 8 des Bewertungsgesetzes zulässig war, e)an Anteilen an Kapitalgesellschaften sowie an Geschäftsguthaben bei Erwerbs- und Wirtschaftsgenossenschaften, f)an Gewerbeberechtigungen im Sinne des Bewertungsgesetzes, g)an literarischen und künstlerischen Urheberrechten, an gewerblichen Schutzrechten und ungeschützten Erfindungen sowie an Lizenzen an solchen Rechten und Erfindungen, an Gegenständen, die für die Berufsausübung oder für die wissenschaftliche Forschung erforderlich sind, an Hausrat, an Reichsmarkspareinlagen, an anderen privatrechtlichen geldwerten Ansprüchen als Reichsmarkspareinlagen, sofern ihre Bewertung nach § 4, § 5 Abs. 1 und § 8 des Bewertungsgesetzes zulässig war, an Anteilen an Kapitalgesellschaften sowie an Geschäftsguthaben bei Erwerbs- und Wirtschaftsgenossenschaften, an Gewerbeberechtigungen im Sinne des Bewertungsgesetzes, an literarischen und künstlerischen Urheberrechten, an gewerblichen Schutzrechten und ungeschützten Erfindungen sowie an Lizenzen an solchen Rechten und Erfindungen,
+2. an folgenden Wirtschaftsgütern, soweit sie nicht unter Nummer 1 fallen:
+
+a) an Gegenständen, die für die Berufsausübung oder für die wissenschaftliche Forschung erforderlich sind,
+
+b) an Hausrat,
+
+c) an Reichsmarkspareinlagen,
+
+d) an anderen privatrechtlichen geldwerten Ansprüchen als Reichsmarkspareinlagen, sofern ihre Bewertung nach § 4, § 5 Abs. 1 und § 8 des Bewertungsgesetzes zulässig war,
+
+e) an Anteilen an Kapitalgesellschaften sowie an Geschäftsguthaben bei Erwerbs- und Wirtschaftsgenossenschaften,
+
+f) an Gewerbeberechtigungen im Sinne des Bewertungsgesetzes,
+
+g) an literarischen und künstlerischen Urheberrechten, an gewerblichen Schutzrechten und ungeschützten Erfindungen sowie an Lizenzen an solchen Rechten und Erfindungen,
 
 3. als Verlust von Wohnraum,
 
@@ -180,6 +235,8 @@ Als Sitz in Berlin (West) im Sinne dieses Gesetzes gilt ein Sitz in Berlin. Ein 
 
 5. in den Fällen des Absatzes 1 Nr. 3 und 4 der Vertriebene den Wohnraum oder die berufliche oder sonstige Existenzgrundlage in seinem Vertreibungsgebiet hatte.
 
+Vertreibungsgebiet im Sinne des Satzes 1 ist das Gebiet desjenigen Staates, aus dem der Vertriebene vertrieben worden ist; die Gesamtheit der in Absatz 1 genannten Gebiete, die am 1. Januar 1914 zum Deutschen Reich oder zur Österreichisch-Ungarischen Monarchie oder zu einem späteren Zeitpunkt zu Polen, zu Estland, zu Lettland oder zu Litauen gehört haben, gilt als einheitliches Vertreibungsgebiet. Durch Rechtsverordnung kann bestimmt werden, daß auch Gebiete anderer Staaten, zwischen denen, insbesondere wegen der geographischen Lage, der wirtschaftlichen Verflechtung oder der geschichtlichen Entwicklung, besondere Beziehungen bestanden haben, als einheitliches Vertreibungsgebiet gelten.
+
 (3) Verluste an Schiffen, die in einem Schiffsregister im Vertreibungsgebiet (Absatz 2 Satz 2) eingetragen waren, gelten als in diesem Gebiet entstanden.
 
 (4) Als Vertreibungsschaden gilt auch ein Kriegssachschaden (§ 13), der einem Vertriebenen im Vertreibungsgebiet (Absatz 2 Satz 2) vor der Vertreibung entstanden war.
@@ -195,6 +252,8 @@ Als Sitz in Berlin (West) im Sinne dieses Gesetzes gilt ein Sitz in Berlin. Ein 
 1. soweit er im Zeitpunkt des Todes bereits eingetreten war, als Vertreibungsschaden des Verstorbenen,
 
 2. im übrigen nach Maßgabe der Erbteile als Vertreibungsschaden derjenigen Erben, die nach dem Tode des Erblassers aus dessen Vertreibungsgebiet vertrieben worden sind.
+
+Voraussetzung ist, daß der Verstorbene seinen ständigen Aufenthalt seit Beginn der allgemeinen Vertreibungsmaßnahmen im Vertreibungsgebiet hatte oder nach seiner Vertreibung bis zum 31. März 1952 dorthin zurückgekehrt ist. Bei Todesfällen vor dem 1. April 1952 wird vermutet, daß der Schaden dem Verstorbenen entstanden ist, soweit dieser nicht bis zu seinem Tod die tatsächliche Verfügungsgewalt über sein Vermögen ausgeübt hat.
 
 (8) Als Vertreibungsschaden gilt auch ein Schaden, der einem deutschen Staatsangehörigen oder deutschen Volkszugehörigen in dem in Absatz 2 Satz 2 zweiter Halbsatz bezeichneten einheitlichen Vertreibungsgebiet außerhalb der zur Zeit unter fremder Verwaltung stehenden deutschen Ostgebiete im Zusammenhang mit den Vertreibungsmaßnahmen oder als Kriegssachschaden entstanden ist, sofern er seinen Wohnsitz aus diesem Gebiet nach dem 31. Dezember 1937 und vor dem Beginn der allgemeinen Vertreibungsmaßnahmen in das Gebiet des Deutschen Reichs (Gebietsstand vom 31. Dezember 1937) verlegt hat.
 
@@ -224,7 +283,11 @@ Als Sitz in Berlin (West) im Sinne dieses Gesetzes gilt ein Sitz in Berlin. Ein 
 
 1. an Wirtschaftsgütern, die zum land- und forstwirtschaftlichen Vermögen, zum Grundvermögen oder zum Betriebsvermögen im Sinne des Bewertungsgesetzes gehören,
 
-2. an folgenden Wirtschaftsgütern, soweit sie nicht unter Nummer 1 fallen:a)an Gegenständen, die für die Berufsausübung oder für die wissenschaftliche Forschung erforderlich sind, b)an Hausrat, an Gegenständen, die für die Berufsausübung oder für die wissenschaftliche Forschung erforderlich sind, an Hausrat,
+2. an folgenden Wirtschaftsgütern, soweit sie nicht unter Nummer 1 fallen:
+
+a) an Gegenständen, die für die Berufsausübung oder für die wissenschaftliche Forschung erforderlich sind,
+
+b) an Hausrat,
 
 3. als Verlust von Wohnraum,
 
@@ -266,6 +329,8 @@ Als Sitz in Berlin (West) im Sinne dieses Gesetzes gilt ein Sitz in Berlin. Ein 
 
 6. durch die Bestellung von Grundpfandrechten gesicherte privatrechtliche Ansprüche, soweit es sich nicht um Ansprüche aus laufender Rechnung handelt.
 
+Den in Nummer 1 bezeichneten Spareinlagen werden Geldeinlagen, für die eine Kündigungs- oder Anlagefrist vereinbart war, gleichgestellt, wenn für sie Einlagebücher oder entsprechende Urkunden ausgegeben waren, in die Eintragungen über Einzahlungen und Auszahlungen nur durch das Geldinstitut vorgenommen werden durften.
+
 (3) Einem Sparerschaden wird die Einstellung der Zahlung von Reichszuschüssen an Kleinrentner sowie die Einstellung von Rentenzahlungen, die aus Reichsmitteln zum Ausgleich von im ersten Weltkrieg erlittenen Liquidations- und Gewaltschäden gewährt wurden, gleichgestellt.
 
 (4) Durch Rechtsverordnung können andere Geldanlagen den Sparanlagen im Sinne des Absatzes 2 gleichgestellt werden, sofern sie der Kapitalanlage oder der Versorgung dienten.
@@ -286,7 +351,17 @@ Als Sitz in Berlin (West) im Sinne dieses Gesetzes gilt ein Sitz in Berlin. Ein 
 
 1. an Wirtschaftsgütern, die zum land- und forstwirtschaftlichen Vermögen, zum Grundvermögen oder zum Betriebsvermögen im Sinne des Bewertungsgesetzes gehören,
 
-2. an folgenden Wirtschaftsgütern, soweit sie nicht unter Nummer 1 fallen:a)an Gegenständen, die für die Berufsausübung oder für die wissenschaftliche Forschung erforderlich sind, sowie an diesen nach § 15 Abs. 2 des Feststellungsgesetzes und der Dreizehnten Verordnung zur Durchführung des Feststellungsgesetzes vom 8. November 1960 (Bundesgesetzbl. I S. 838) gleichgestellten eigenen Erzeugnissen, b)an privatrechtlichen geldwerten Ansprüchen, sofern ihre Bewertung nach §§ 4, 5 Abs. 1 und § 8 des Bewertungsgesetzes zulässig war, c)an Anteilen an Kapitalgesellschaften oder an Geschäftsguthaben der Mitglieder von Genossenschaften, d)an Gewerbeberechtigungen im Sinne des Bewertungsgesetzes, e)an literarischen und künstlerischen Urheberrechten, an gewerblichen Schutzrechten und ungeschützten Erfindungen sowie an Lizenzen an solchen Rechten und Erfindungen, soweit diese im Schadensgebiet nach dem Eintritt des Schadens verwertet worden sind. an Gegenständen, die für die Berufsausübung oder für die wissenschaftliche Forschung erforderlich sind, sowie an diesen nach § 15 Abs. 2 des Feststellungsgesetzes und der Dreizehnten Verordnung zur Durchführung des Feststellungsgesetzes vom 8. November 1960 (Bundesgesetzbl. I S. 838) gleichgestellten eigenen Erzeugnissen, an privatrechtlichen geldwerten Ansprüchen, sofern ihre Bewertung nach §§ 4, 5 Abs. 1 und § 8 des Bewertungsgesetzes zulässig war, an Anteilen an Kapitalgesellschaften oder an Geschäftsguthaben der Mitglieder von Genossenschaften, an Gewerbeberechtigungen im Sinne des Bewertungsgesetzes, an literarischen und künstlerischen Urheberrechten, an gewerblichen Schutzrechten und ungeschützten Erfindungen sowie an Lizenzen an solchen Rechten und Erfindungen, soweit diese im Schadensgebiet nach dem Eintritt des Schadens verwertet worden sind.
+2. an folgenden Wirtschaftsgütern, soweit sie nicht unter Nummer 1 fallen:
+
+a) an Gegenständen, die für die Berufsausübung oder für die wissenschaftliche Forschung erforderlich sind, sowie an diesen nach § 15 Abs. 2 des Feststellungsgesetzes und der Dreizehnten Verordnung zur Durchführung des Feststellungsgesetzes vom 8. November 1960 (Bundesgesetzbl. I S. 838) gleichgestellten eigenen Erzeugnissen,
+
+b) an privatrechtlichen geldwerten Ansprüchen, sofern ihre Bewertung nach §§ 4, 5 Abs. 1 und § 8 des Bewertungsgesetzes zulässig war,
+
+c) an Anteilen an Kapitalgesellschaften oder an Geschäftsguthaben der Mitglieder von Genossenschaften,
+
+d) an Gewerbeberechtigungen im Sinne des Bewertungsgesetzes,
+
+e) an literarischen und künstlerischen Urheberrechten, an gewerblichen Schutzrechten und ungeschützten Erfindungen sowie an Lizenzen an solchen Rechten und Erfindungen, soweit diese im Schadensgebiet nach dem Eintritt des Schadens verwertet worden sind.
 
 (3) War an einem Wirtschaftsgut im Sinne des Absatzes 2 ein Schaden entstanden, so ist bei einem späteren Erwerber dieses Wirtschaftsguts oder dessen Erben oder weiteren Erben, soweit es sich nicht um einen Tausch handelt, als Schaden nur zu berücksichtigen
 
@@ -307,8 +382,7 @@ Als Sitz in Berlin (West) im Sinne dieses Gesetzes gilt ein Sitz in Berlin. Ein 
 
 ### (XXXX) §§ 16 bis 227 — (nicht abgedruckt)
 
-### § 227a — Anwendung des Zweiten Teils für den Zeitraum nach dem
-31. Dezember 2001
+### § 227a — Anwendung des Zweiten Teils für den Zeitraum nach dem 31. Dezember 2001
 
 Für die Berechnung der Ausgleichsabgaben nach diesem Gesetz gilt die Deutsche Mark nach dem 31. Dezember 2001 als Berechnungsgröße fort. Das Ergebnis ist bei der Neufestsetzung von Ausgleichsabgaben mit dem unwiderruflich festgelegten Umrechnungskurs in der Verordnung (EG) Nr. 2866/98 des Rates vom 31. Dezember 1998 (ABl. EG Nr. L 359 S. 1) über die Umrechnungskurse zwischen dem Euro und den Mitgliedstaaten, die den Euro einführen, in Euro anzusetzen.
 
@@ -358,7 +432,27 @@ Für die Berechnung der Ausgleichsabgaben nach diesem Gesetz gilt die Deutsche M
 
 3. als Sowjetzonenflüchtling (§ 3 des Bundesvertriebenengesetzes) oder als zurückgekehrter Evakuierter im Sinne des Bundesevakuiertengesetzes, oder
 
-4. im Wege der Familienzusammenführung mit einer Person, die unter die Nummer 1, 2 oder 3 oder unter Absatz 1 fällt. Als Familienzusammenführung gilt die Zusammenführunga)von Ehegatten, b)von minderjährigen Kindern zu den Eltern, c)von hilfsbedürftigen Eltern zu Kindern, wobei auch Schwiegerkinder zu berücksichtigen sind, wenn das einzige oder letzte Kind verstorben oder verschollen ist, d)von hilfsbedürftigen Großeltern zu Enkelkindern, e)von volljährigen hilfsbedürftigen oder in Ausbildung stehenden Kindern zu den Eltern, f)von minderjährigen Kindern zu den Großeltern, wenn die Eltern nicht mehr leben oder sich ihrer nicht annehmen können, g)von minderjährigen Kindern zu Verwandten der Seitenlinie bis zum dritten Grad, wenn Verwandte aufsteigender Linie nicht mehr leben oder sich ihrer nicht annehmen können, h)von hilfsbedürftigen Geschädigten zu Verwandten der Seitenlinie bis zum dritten Grad, wenn nähere Verwandte nicht mehr leben oder sich ihrer nicht annehmen können. von Ehegatten, von minderjährigen Kindern zu den Eltern, von hilfsbedürftigen Eltern zu Kindern, wobei auch Schwiegerkinder zu berücksichtigen sind, wenn das einzige oder letzte Kind verstorben oder verschollen ist, von hilfsbedürftigen Großeltern zu Enkelkindern, von volljährigen hilfsbedürftigen oder in Ausbildung stehenden Kindern zu den Eltern, von minderjährigen Kindern zu den Großeltern, wenn die Eltern nicht mehr leben oder sich ihrer nicht annehmen können, von minderjährigen Kindern zu Verwandten der Seitenlinie bis zum dritten Grad, wenn Verwandte aufsteigender Linie nicht mehr leben oder sich ihrer nicht annehmen können, von hilfsbedürftigen Geschädigten zu Verwandten der Seitenlinie bis zum dritten Grad, wenn nähere Verwandte nicht mehr leben oder sich ihrer nicht annehmen können. Wer das 65. Lebensjahr vollendet hat, gilt stets als hilfsbedürftig, sofern er im bisherigen Aufenthaltsgebiet ausreichende Pflege nicht erhalten hat und nicht erhalten konnte. Bei Zuzug aus dem Ausland muß die Familienzusammenführung spätestens am 31. Dezember 1961 vollzogen sein.
+4. im Wege der Familienzusammenführung mit einer Person, die unter die Nummer 1, 2 oder 3 oder unter Absatz 1 fällt. Als Familienzusammenführung gilt die Zusammenführung
+
+a) von Ehegatten,
+
+b) von minderjährigen Kindern zu den Eltern,
+
+c) von hilfsbedürftigen Eltern zu Kindern, wobei auch Schwiegerkinder zu berücksichtigen sind, wenn das einzige oder letzte Kind verstorben oder verschollen ist,
+
+d) von hilfsbedürftigen Großeltern zu Enkelkindern,
+
+e) von volljährigen hilfsbedürftigen oder in Ausbildung stehenden Kindern zu den Eltern,
+
+f) von minderjährigen Kindern zu den Großeltern, wenn die Eltern nicht mehr leben oder sich ihrer nicht annehmen können,
+
+g) von minderjährigen Kindern zu Verwandten der Seitenlinie bis zum dritten Grad, wenn Verwandte aufsteigender Linie nicht mehr leben oder sich ihrer nicht annehmen können,
+
+h) von hilfsbedürftigen Geschädigten zu Verwandten der Seitenlinie bis zum dritten Grad, wenn nähere Verwandte nicht mehr leben oder sich ihrer nicht annehmen können.
+
+Wer das 65. Lebensjahr vollendet hat, gilt stets als hilfsbedürftig, sofern er im bisherigen Aufenthaltsgebiet ausreichende Pflege nicht erhalten hat und nicht erhalten konnte. Bei Zuzug aus dem Ausland muß die Familienzusammenführung spätestens am 31. Dezember 1961 vollzogen sein.
+
+Bei der Frist nach Nummer 1 werden solche Zeiten nicht mitgerechnet, in denen ein Vertriebener nach Verlassen eines der in § 11 Abs. 2 Nr. 3 bezeichneten Staaten, aus dem er vertrieben oder ausgesiedelt worden ist, in einem anderen der dort bezeichneten Staaten sich aufgehalten hat, ferner nicht solche Zeiten, in denen er oder ein mit ihm ausgesiedelter Familienangehöriger im Anschluß an die Aussiedlung erkrankt und infolgedessen zur Fortsetzung der Reise außerstande war, sowie solche Zeiten, in denen er oder ein mit ihm ausgesiedelter Familienangehöriger in der sowjetischen Besatzungszone Deutschlands oder im Sowjetsektor von Berlin aus Gründen, die er nicht zu vertreten hat, gewaltsam festgehalten worden ist; die Frist nach Nummer 1 gilt auch als gewahrt, wenn ein Vertriebener nach der Vertreibung oder Aussiedlung sich in der sowjetischen Besatzungszone Deutschlands oder im Sowjetsektor von Berlin oder in einem Staat, zu dessen Leistungen für Schäden im Sinne dieses Gesetzes die Bundesrepublik Deutschland durch keinerlei finanzielle Aufwendungen auf Grund besonderer Verträge beiträgt, aufgehalten und nachweislich rechtzeitig vor Fristablauf bemüht hat, seinen ständigen Aufenthalt im Geltungsbereich dieses Gesetzes zu nehmen, daran aber dadurch gehindert war, daß ihm die zur Weiterreise erforderlichen Urkunden nicht rechtzeitig ausgehändigt worden sind, und wenn er nach deren Aushändigung unverzüglich seinen ständigen Aufenthalt im Geltungsbereich dieses Gesetzes genommen hat.
 
 (3) Ohne Rücksicht auf den in Absatz 1 genannten Stichtag kann ein Geschädigter einen Vertreibungsschaden geltend machen, wenn er als Angehöriger des öffentlichen Dienstes vor dem 31. Dezember 1952 seinen ständigen Aufenthalt im Geltungsbereich des Grundgesetzes oder in Berlin (West) in das Ausland verlegt hat.
 
@@ -372,7 +466,9 @@ Für die Berechnung der Ausgleichsabgaben nach diesem Gesetz gilt die Deutsche M
 
 (1) Schäden außerhalb des Geltungsbereichs dieses Gesetzes müssen einer Person entstanden sein, die im Zeitpunkt der Schädigung
 
-1. deutsche Staatsangehörige war oder
+1. deutsche Staatsangehörige war
+
+oder
 
 2. als deutsche Volkszugehörige keine Staatsangehörigkeit oder nur diejenige eines Staates hatte, in dessen Gebiet gegen diese Person wegen ihrer deutschen Volkszugehörigkeit Vertreibungs- oder Entziehungsmaßnahmen getroffen worden sind.
 
@@ -444,24 +540,23 @@ Es werden gewährt
 
 3. wenn weder ein Ehegatte noch Abkömmlinge vorhanden sind, jeder Elternteil.
 
+Der Antrag kann, wenn Vertreibungsschäden, Ostschäden oder Zonenschäden geltend gemacht werden, nur gestellt werden, wenn der Antragsteller die Voraussetzungen des § 230 erfüllt. § 230 Abs. 4 bleibt unberührt. Ergibt sich nach Antragstellung, daß die Voraussetzungen des § 230 Abs. 4 vorliegen, gehen die Rechte aus der Antragstellung auf die Erben über. Soweit jedoch Hausratentschädigung an den Antragsteller vorher ausgezahlt worden ist, hat es dabei sein Bewenden.
+
 (3) Anträge auf Hauptentschädigung und Hausratentschädigung können nur bis zum Ablauf von zwei Jahren nach Beendigung der für den Antrag auf Schadensfeststellung nach § 28 Abs. 2 des Feststellungsgesetzes und nach § 30 Abs. 3 des Beweissicherungs- und Feststellungsgesetzes jeweils maßgebenden Frist gestellt werden. Bei Antragstellern, für die ein Schaden nach dem Feststellungsgesetz erstmals nach dem 31. Dezember 1971 oder ein Schaden nach dem Beweissicherungs- und Feststellungsgesetz erstmals nach dem 31. Dezember 1973 festgestellt wird, endet die Frist für den Antrag auf Hauptentschädigung frühestens ein Jahr nach Ablauf des Monats, in dem die Entscheidung über die Schadensfeststellung unanfechtbar oder rechtskräftig wird.
 
 (4) Anträge auf Ausgleichsleistungen können vorbehaltlich des § 264 Abs. 2 Satz 2 Nr. 2 und Satz 3 sowie des § 265 Abs. 4 Satz 3 Nr. 2 nur bis zum 31. Dezember 1995 gestellt werden, längstens jedoch drei Jahre nach Eintritt der Antragsberechtigung. Absatz 3 Satz 2 und Vorschriften dieses Gesetzes, in denen der Ablauf von Antragsfristen vor dem nach Satz 1 maßgebenden Zeitpunkt bestimmt ist, bleiben unberührt.
 
 ## Erster Titel: Grundsätze
 
-### § 235 — Schadensfeststellung als Voraussetzung
-von Ausgleichsleistungen
+### § 235 — Schadensfeststellung als Voraussetzung von Ausgleichsleistungen
 
 Ausgleichsleistungen, auf die nach diesem Gesetz ein Rechtsanspruch besteht, werden nur gewährt, wenn der Schaden festgestellt ist.
 
-### § 236 — Schadensfeststellung nach dem Feststellungsgesetz
-und nach dem Beweissicherungs- und Feststellungsgesetz
+### § 236 — Schadensfeststellung nach dem Feststellungsgesetz und nach dem Beweissicherungs- und Feststellungsgesetz
 
 Bei Schäden im Sinne der §§ 3 bis 5 des Feststellungsgesetzes und bei Schäden im Sinne des Zweiten Abschnitts des Beweissicherungs- und Feststellungsgesetzes ist die Schadensfeststellung nach diesen Gesetzen Voraussetzung für die Gewährung von Ausgleichsleistungen mit Rechtsanspruch. Diese Schadensfeststellung ist bindend.
 
-### § 237 — Schadensfeststellung außerhalb des
-Feststellungsgesetzes
+### § 237 — Schadensfeststellung außerhalb des Feststellungsgesetzes
 
 (1) Der Feststellung nach den besonderen Vorschriften dieses Gesetzes unterliegen
 
@@ -475,14 +570,11 @@ Feststellungsgesetzes
 
 ## Zweiter Titel: Schadensberechnung
 
-### § 238 — Schadensberechnung nach dem
-Feststellungsgesetz und nach dem
-Beweissicherungs- und Feststellungsgesetz
+### § 238 — Schadensberechnung nach dem Feststellungsgesetz und nach dem Beweissicherungs- und Feststellungsgesetz
 
 Für die Berechnung von Schäden, die nach dem Feststellungsgesetz oder nach dem Beweissicherungs- und Feststellungsgesetz festzustellen sind, gelten die Vorschriften dieser Gesetze.
 
-### § 239 — Schadensberechnung bei Verlust der beruflichen
-oder sonstigen Existenzgrundlage
+### § 239 — Schadensberechnung bei Verlust der beruflichen oder sonstigen Existenzgrundlage
 
 (1) Bei Feststellung des einem Vertriebenen, Kriegssachgeschädigten oder Ostgeschädigten durch den Verlust der beruflichen oder sonstigen Existenzgrundlage (§ 12 Abs. 1 Nr. 4, § 13 Abs. 1 Nr. 4, § 14) entstandenen Schadens ist von den Einkünften auszugehen, die der unmittelbar Geschädigte und sein Ehegatte im Durchschnitt der Jahre 1937, 1938 und 1939 bezogen und durch die Schädigung verloren haben; falls der unmittelbar Geschädigte und sein Ehegatte erst nach dem Jahre 1937 Einkünfte bezogen haben, treten an die Stelle der Jahre 1937, 1938 und 1939 die drei Jahre, die dem Jahr folgen, in dem sie zuerst Einkünfte bezogen haben. Liegen Unterlagen über die nach Satz 1 maßgebenden Einkünfte nicht vor, so ist von dem Beruf des Geschädigten im Zeitpunkt der Schädigung auszugehen. Eine durch die Kriegsverhältnisse oder durch Maßnahmen der nationalsozialistischen Gewaltherrschaft bedingte berufsfremde Verwendung bleibt bei der Schadensberechnung unberücksichtigt. Auf Antrag ist von den Einkünften im Durchschnitt der Jahre 1939 und 1940 oder der Jahre 1940 und 1941 auszugehen, wenn der Geschädigte seine berufliche oder sonstige Existenzgrundlage in dem in § 12 Abs. 2 Satz 2 zweiter Halbsatz bezeichneten einheitlichen Vertreibungsgebiet außerhalb der zur Zeit unter fremder Verwaltung stehenden deutschen Ostgebiete verloren hat.
 
@@ -534,11 +626,56 @@ Für die Bemessung der Hauptentschädigung werden die festgestellten Schäden de
 
 4. Vertreibungsschäden und Ostschäden an Reichsmarkspareinlagen und an anderen privatrechtlichen geldwerten Ansprüchen sind mit demjenigen Betrag anzusetzen, mit dem sie bei Anwendung der für den Geltungsbereich des Grundgesetzes geltenden Umstellungsvorschriften auf Deutsche Mark umzustellen gewesen wären. Durch Rechtsverordnung kann Abweichendes für Ansprüche in solchen Währungen bestimmt werden, die bis zum 31. März 1952 einem dem Umstellungsverhältnis der Reichsmark vergleichbaren Währungsverfall nicht ausgesetzt waren; Entsprechendes gilt für Ansprüche in solchen Währungen, für die eine Regelung nach § 20 Abs. 2 Nr. 3 oder Satz 2 des Feststellungsgesetzes getroffen wird.
 
-5. Zonenschäden an privatrechtlichen geldwerten Ansprüchen sind anzusetzen,a)wenn diese auf Reichsmark gelautet haben, mit dem Betrag, mit dem sie auf Deutsche Mark der Deutschen Notenbank umzuwerten gewesen wären; dabei ist für Ansprüche aus Kaufpreisen im Sinne des § 15a Abs. 3 Nr. 1 ein Umwertungsverhältnis von 100 zu 10 zugrunde zu legen, b)im übrigen mit dem festgestellten Betrag. wenn diese auf Reichsmark gelautet haben, mit dem Betrag, mit dem sie auf Deutsche Mark der Deutschen Notenbank umzuwerten gewesen wären; dabei ist für Ansprüche aus Kaufpreisen im Sinne des § 15a Abs. 3 Nr. 1 ein Umwertungsverhältnis von 100 zu 10 zugrunde zu legen, im übrigen mit dem festgestellten Betrag.
+5. Zonenschäden an privatrechtlichen geldwerten Ansprüchen sind anzusetzen,
+
+a) wenn diese auf Reichsmark gelautet haben, mit dem Betrag, mit dem sie auf Deutsche Mark der Deutschen Notenbank umzuwerten gewesen wären; dabei ist für Ansprüche aus Kaufpreisen im Sinne des § 15a Abs. 3 Nr. 1 ein Umwertungsverhältnis von 100 zu 10 zugrunde zu legen,
+
+b) im übrigen mit dem festgestellten Betrag.
+
+Sind Schäden in einer anderen deutschen Währung als Reichsmark festgestellt worden, so werden sie für die Zusammenfassung zum Schadensbetrag nach Anwendung der Nummern 1 bis 5 unverändert als Reichsmark angesetzt.
 
 ### § 246 — Schadensgruppen und Grundbeträge
 
 (1) Auf Grund der Schadensfeststellung wird der unmittelbar Geschädigte in eine der nachfolgenden Schadensgruppen eingestuft. Die Hauptentschädigung bemißt sich nach einem Grundbetrag, welcher der Schadensgruppe entspricht, in die der unmittelbar Geschädigte eingereiht worden ist.
+
+(2) Es werden folgende Schadensgruppen gebildet und folgende Grundbeträge festgesetzt:
+
+| Schadensgruppe |  | Schadensbetrag in Reichsmark RM |  | Grundbetrag in Euro EUR | darin enthaltener Erhöhungsbetrag EUR |
+| --- | --- | --- | --- | --- | --- |
+| 1 |  | 2 |  | 3 | 4 |
+| 1 | bis | 5.000 | der Schadensbetrag, angesetzt mit dem Divisor 1,95583 in Euro, höchstens | 2.454,20 |  |
+| 2 | bis | 5.500 | 2.633,15 | - |  |
+| 3 | bis | 6.200 | 2.837,67 | - |  |
+| 4 | bis | 7.200 | 3.118,88 | - |  |
+| 5 | bis | 8.500 | 3.630,17 | 153,39 |  |
+| 6 | bis | 10.000 | 4.115,90 | 230,08 |  |
+| 7 | bis | 12.000 | 4.652,76 | 281,21 |  |
+| 8 | bis | 14.000 | 5.240,74 | 357,90 |  |
+| 9 | bis | 16.000 | 5.752,03 | 460,16 |  |
+| 10 | bis | 18.000 | 6.212,20 | 562,42 |  |
+| 11 | bis | 20.000 | 6.672,36 | 664,68 |  |
+| 12 | bis | 23.000 | 7.055,83 | 690,24 |  |
+| 13 | bis | 26.000 | 7.490,43 | 715,81 |  |
+| 14 | bis | 29.000 | 7.873,89 | 715,81 |  |
+| 15 | bis | 32.000 | 8.257,36 | 766,94 |  |
+| 16 | bis | 36.000 | 8.666,40 | 818,07 |  |
+| 17 | bis | 40.000 | 9.024,30 | 818,07 |  |
+| 18 | bis | 44.000 | 9.331,08 | 818,07 |  |
+| 19 | bis | 48.000 | 9.637,85 | 869,20 |  |
+| 20 | bis | 53.000 | 9.919,06 | 920,33 |  |
+| 21 | bis | 58.000 | 10.225,84 | 971,45 |  |
+| 22 | bis | 63.000 | 10.532,61 | 1.022,58 |  |
+| 23 | bis | 68.000 | 10.839,39 | 1.073,71 |  |
+| 24 | bis | 74.000 | 11.171,73 | 1.124,84 |  |
+| 25 | bis | 80.000 | 11.529,63 | 1.175,97 |  |
+| 26 | bis | 86.000 | 11.887,54 | 1.227,10 |  |
+| 27 | bis | 93.000 | 12.271,01 | 1.278,23 |  |
+| 28 | bis | 100.000 | 12.680,04 | 1.329,36 |  |
+| 29 | bis | 110.000 | 13.165,77 | 1.380,49 |  |
+| 30 | bis | 2.000.000 | 13.165,77 | 1.431,62 |  |
+|  |  |  | + 10 v.H. des 110.000 RM übersteigenden Schadensbetrags, angesetzt mit dem Divisor 1,95583 in Euro |  |  |
+| 31 | über | 2.000.000 |  | 109.799,93 | 1.431,62 |
+|  |  |  | + 6,5 v.H. des 2.000.000 RM übersteigenden Schadensbetrags, angesetzt mit dem Divisor 1,95583 in Euro |  |  |
 
 ### § 247 — Teilung des Grundbetrags
 
@@ -568,6 +705,19 @@ Der für den Geschädigten nach den §§ 246, 247 sich ergebende Grundbetrag erh
 
 3. das Siebzehnfache des Betrags, um den der Vierteljahresbetrag der Vermögensabgabe nach § 47b gemindert worden ist.
 
+Sind im Schadensbetrag (§ 245) enthaltene Schäden auch nach § 55a berücksichtigt worden, ist vom Grundbetrag ferner das Dreizehnfache des Betrags, der von dem Vierteljahresbetrag der Vermögensabgabe nach § 55a Abs. 2 erlassen worden ist, abzusetzen. Als Zeitwert im Sinne der Nummer 1 ist der Ermäßigungsbetrag nach den §§ 39 bis 47 anzusetzen bei einem Vierteljahrssatz
+
+| von 1 | vom Hundert mit 50 vom Hundert, |
+| --- | --- |
+| von 1,1 | vom Hundert mit 54 vom Hundert, |
+| von 1,2 | vom Hundert mit 58 vom Hundert, |
+| von 1,25 | vom Hundert mit 60 vom Hundert, |
+| von 1,3 | vom Hundert mit 62 vom Hundert, |
+| von 1,4 | vom Hundert mit 66 vom Hundert, |
+| von 1,5 | vom Hundert mit 71 vom Hundert, |
+| von 1,6 | vom Hundert mit 75 vom Hundert, |
+| von 1,7 | vom Hundert mit 79 vom Hundert. |
+
 (4) Die Kürzungen nach den Absätzen 1 bis 3 sind in der Reihenfolge dieser Absätze vorzunehmen. Bei Aufteilung des Grundbetrags (§ 247) und bei Berechnung des Zuschlags zum Grundbetrag (§ 248) ist von dem nach den Absätzen 1 und 2 gekürzten Grundbetrag auszugehen.
 
 (5) Durch Rechtsverordnung kann Näheres bestimmt werden
@@ -586,6 +736,8 @@ Der für den Geschädigten nach den §§ 246, 247 sich ergebende Grundbetrag erh
 
 3. nach Maßgabe von Absatz 3 die vom Grundbetrag abzusetzenden Beträge
 
+jeweils mit dem Divisor 1,95583 in Euro anzusetzen.
+
 ### § 249a — Sparerzuschlag
 
 (1) Soweit die Hauptentschädigung zur Abgeltung von Verlusten an Ansprüchen gewährt wird, die Sparanlagen im Sinne des Altsparergesetzes sind, bleibt der Schaden bei der Berechnung des Schadensbetrags nach § 245 außer Ansatz. Wegen dieser Ansprüche wird zusätzlich ein Grundbetrag (Sparerzuschlag) gewährt. Dieser ist bei Vertreibungsschäden und Ostschäden mit dem Betrag anzusetzen, der sich
@@ -594,21 +746,36 @@ Der für den Geschädigten nach den §§ 246, 247 sich ergebende Grundbetrag erh
 
 2. bei Sparanlagen in solchen Währungen, für welche die in § 245 vorgesehene Rechtsverordnung eine günstigere Umstellung als 100 zu 10 vorsieht, durch Anwendung des in dieser Rechtsverordnung bestimmten Hundertsatzes
 
+auf den nach dem Feststellungsgesetz festgestellten Betrag ergibt; bei Zonenschäden ist der Sparerzuschlag mit dem Betrag anzusetzen, der sich durch Anwendung des § 245 Nr. 5 ergibt. Die Sätze 1 bis 3 gelten auch für Verluste an Ansprüchen im Sinne des § 12 Abs. 13 Nr. 1, des § 14 Abs. 1 Satz 5 und des § 15a Abs. 3 Nr. 1; für diese ist bei Anwendung des Satzes 3 Nr. 1 ein Umstellungsverhältnis von 100 zu 10 zugrunde zu legen.
+
+(2) Bei Vertreibungsschäden und Ostschäden erhöht sich der Sparerzuschlag, soweit die Sparanlagen dem unmittelbar Geschädigten oder einem Rechtsvorgänger (§ 3 des Altsparergesetzes) schon bei Beginn des 1. Januar 1940 zugestanden haben, um einen Altsparerzuschlag. Dieser beträgt bei Sparanlagen, die nach den im Geltungsbereich des Grundgesetzes geltenden Umstellungsvorschriften im Verhältnis 100 zu 10 umzustellen gewesen wären, 10 vom Hundert, bei Sparanlagen, die im Verhältnis 100 zu 6,5 umzustellen gewesen wären, 13,5 vom Hundert des Nennbetrags der Sparanlage am 1. Januar 1940; bei Sparanlagen in solchen Währungen, für welche in der zu § 245 vorgesehenen Rechtsverordnung eine Regelung getroffen wird, ist der Altsparerzuschlag mit demjenigen Hundertsatz des nach § 20 des Feststellungsgesetzes umgerechneten Nennbetrags der Sparanlage am 1. Januar 1940 anzusetzen, der nach Abzug des in der Rechtsverordnung bestimmten Umstellungssatzes von der Zahl 20 verbleibt. Als bei Beginn des 1. Januar 1940 bestehende Sparanlagen gelten, sofern nicht der Geschädigte den Nachweis eines höheren Betrags führt,
+
+| 1. | Spareinlagen, Postspareinlagen und Bausparguthaben mit | 20 vom Hundert, |
+| --- | --- | --- |
+| 2. | Pfandbriefe, Rentenbriefe, Schiffspfandbriefe, Kommunalschuldverschreibungen sowie sonstige Schuldverschreibungen und verzinsliche Schatzanweisungen, die von juristischen Personen des öffentlichen Rechts ausgegeben worden sind, einschließlich der Schuldbuchforderungen mit | 80 vom Hundert, |
+| 3. | Ansprüche aus Industrieobligationen mit | 50 vom Hundert, |
+| 4. | Ansprüche aus Lebensversicherungsverträgen mit sonstige privatrechtliche | 60 vom Hundert, |
+| 5. | Ansprüche, die durch Hypotheken, Grundschulden oder Rentenschulden gesichert waren, mit | 100 vom Hundert |
+
+des Betrags der Sparanlage.
+
 (3) Der Sparerzuschlag wird auch dann gewährt, wenn der Schaden festgestellt worden ist, ein Grundbetrag im übrigen aber entfällt. Der Sparerzuschlag wird insoweit gekürzt, als durch seine Zurechnung der ohne die Anwendung des § 245 Nr. 4 und 5 auf die Sparanlagen nach § 246 sich ergebende Grundbetrag überschritten würde; dabei ist für Zonenschäden an Sparanlagen insoweit, als diese aus der Umwertung von Reichsmark in Deutsche Mark der Deutschen Notenbank entstanden sind, der Reichsmarkbetrag anzusetzen, der dem im Zeitpunkt der Schädigung bestehenden Anspruch zugrunde liegt. Er ist in den Fällen des § 247 nach dem Verhältnis der Erbteile aufzuteilen; die §§ 248 und 249 finden auf ihn keine Anwendung.
 
 (4) Der Sparerzuschlag wird nicht gewährt, wenn sich ohne die Anwendung der Absätze 1 bis 3 ein höherer Endgrundbetrag (§ 250 Abs. 2) ergibt.
 
 (5) Für Entscheidungen nach dem 31. Dezember 2001 ist der sich nach den Absätzen 1 bis 3 ergebende Sparerzuschlag für den Verlust von Sparanlagen im Sinne des Altsparergesetzes mit dem Divisor 1,95583 in Euro anzusetzen.
 
-### § 249b — Besonderheiten der Grundbetragsberechnung
-beim Zusammentreffen von Zonenschäden mit Schäden
-im Sinne des Reparationsschädengesetzes
+### § 249b — Besonderheiten der Grundbetragsberechnung beim Zusammentreffen von Zonenschäden mit Schäden im Sinne des Reparationsschädengesetzes
 
 Sind einem unmittelbar Geschädigten sowohl Zonenschäden als auch Schäden im Sinne des Reparationsschädengesetzes entstanden, gilt folgendes:
 
 1. Dem Schadensbetrag nach § 245 ist der Schadensbetrag nach § 32 Abs. 1 des Reparationsschädengesetzes hinzuzurechnen und § 246 auf den zusammengerechneten Schadensbetrag anzuwenden.
 
-2. Auf den Grundbetrag nach Nummer 1 ist § 249 Abs. 1 anzuwenden. Von dem danach verbleibenden Grundbetrag ist vor Anwendung der §§ 247, 248, 249 Abs. 2 und 3 sowie der §§ 249a und 250 abzuziehen,a)wenn mit Schäden im Sinne des Reparationsschädengesetzes nur Zonenschäden zusammentreffen, der nach Anwendung des § 35 Abs. 1 Nr. 1 des Reparationsschädengesetzes sich ergebende Grundbetrag, b)wenn mit Schäden im Sinne des Reparationsschädengesetzes sowohl Zonenschäden als auch Vertreibungsschäden, Kriegssachschäden und Ostschäden zusammentreffen, der nach Anwendung des § 35 Abs. 1 Nr. 1 und 2 in Verbindung mit § 36a des Reparationsschädengesetzes sich ergebende Grundbetrag. wenn mit Schäden im Sinne des Reparationsschädengesetzes nur Zonenschäden zusammentreffen, der nach Anwendung des § 35 Abs. 1 Nr. 1 des Reparationsschädengesetzes sich ergebende Grundbetrag, wenn mit Schäden im Sinne des Reparationsschädengesetzes sowohl Zonenschäden als auch Vertreibungsschäden, Kriegssachschäden und Ostschäden zusammentreffen, der nach Anwendung des § 35 Abs. 1 Nr. 1 und 2 in Verbindung mit § 36a des Reparationsschädengesetzes sich ergebende Grundbetrag.
+2. Auf den Grundbetrag nach Nummer 1 ist § 249 Abs. 1 anzuwenden. Von dem danach verbleibenden Grundbetrag ist vor Anwendung der §§ 247, 248, 249 Abs. 2 und 3 sowie der §§ 249a und 250 abzuziehen,
+
+a) wenn mit Schäden im Sinne des Reparationsschädengesetzes nur Zonenschäden zusammentreffen, der nach Anwendung des § 35 Abs. 1 Nr. 1 des Reparationsschädengesetzes sich ergebende Grundbetrag,
+
+b) wenn mit Schäden im Sinne des Reparationsschädengesetzes sowohl Zonenschäden als auch Vertreibungsschäden, Kriegssachschäden und Ostschäden zusammentreffen, der nach Anwendung des § 35 Abs. 1 Nr. 1 und 2 in Verbindung mit § 36a des Reparationsschädengesetzes sich ergebende Grundbetrag.
 
 3. Sind Schäden an Sparanlagen sowohl im Sinne des Reparationsschädengesetzes als auch im Sinne dieses Gesetzes entstanden, ist § 249a auf alle Schäden an Sparanlagen anzuwenden und von dem hiernach berechneten Sparerzuschlag der Sparerzuschlag nach § 36 des Reparationsschädengesetzes abzuziehen.
 
@@ -634,6 +801,8 @@ Sind einem unmittelbar Geschädigten sowohl Zonenschäden als auch Schäden im S
 
 3. im übrigen für den Teil des Endgrundbetrags, der auf vor dem 1. Januar 1968 eingetretenen Schäden beruht, vom 1. Januar 1967 ab, und für den Teil des Endgrundbetrags, der auf nach dem 31. Dezember 1967 eingetretenen Schäden beruht, jeweils vom Beginn des Jahres ab, in das der Zeitpunkt des Schadenseintritts fällt.
 
+Bei Zonenschäden ist für den Schadenseintritt der Zeitpunkt maßgebend, der im Bescheid über die Schadensfeststellung nach § 14 Abs. 1 des Beweissicherungs- und Feststellungsgesetzes festgestellt worden ist.
+
 (5) Sind für die Gewährung des Zinszuschlags zu einem Endgrundbetrag nach den Absätzen 3 und 4 mehrere Zeitpunkte maßgebend, ist der Zinszuschlag vorbehaltlich des Absatzes 6 zu gewähren
 
 1. vom frühesten maßgebenden Zeitpunkt ab für denjenigen Teil des zuerkannten Endgrundbetrags, der sich für die zu diesem Zeitpunkt zu berücksichtigenden Schäden allein als Endgrundbetrag ergeben hätte,
@@ -641,6 +810,54 @@ Sind einem unmittelbar Geschädigten sowohl Zonenschäden als auch Schäden im S
 2. vom jeweils folgenden maßgebenden Zeitpunkt ab für denjenigen Teil des zuerkannten Endgrundbetrags, der sich für die zu diesem Zeitpunkt und zu vorangehenden Zeitpunkten zu berücksichtigenden Schäden insgesamt als Endgrundbetrag ergeben hätte, vermindert um die Grundbetragsteile, für die der Zinszuschlag von früheren Zeitpunkten ab zu gewähren ist.
 
 (6) Übersteigt der zuerkannte Endgrundbetrag den Endgrundbetrag, der sich unter Zugrundelegung der in Absatz 6a aufgeführten Schadensgruppen und Grundbeträge ohne Hinzurechnung des doppelten Erhöhungsbetrags nach § 246 Abs. 2 zum Anfangsvermögen (§ 249 Abs. 1) ergibt (Altgrundbetrag), wird der Zinszuschlag für den übersteigenden Betrag (Mehrgrundbetrag) vom 1. Januar 1967 ab gewährt, sofern nicht der Zinszuschlag nach Absatz 4 von einem späteren Zeitpunkt ab zu gewähren ist. Ist in den Fällen des Absatzes 5 der Zinszuschlag für Teile des Endgrundbetrags von Zeitpunkten nach dem 1. Januar 1967 ab zu gewähren, gelten diese Zeitpunkte auch für die entsprechenden Teile des Mehrgrundbetrags.
+
+(6a) Der Berechnung nach Absatz 6 werden folgende Schadensgruppen und Grundbeträge zugrunde gelegt:
+
+| Schadensgruppe |  | Schadensbetrag in Reichsmark RM |  | Grundbetrag in Euro EUR |
+| --- | --- | --- | --- | --- |
+| 1 |  | 2 |  | 3 |
+| 1 | bis | 5.000 | der Schadensbetrag, angesetzt mit dem Divisor 1,95583 in Euro, höchstens | 2.454,20 |
+| 2 | bis | 5.500 | 2.633,15 |  |
+| 3 | bis | 6.200 | 2.837,67 |  |
+| 4 | bis | 7.200 | 3.118,88 |  |
+| 5 | bis | 8.500 | 3.476,78 |  |
+| 6 | bis | 10.000 | 3.885,82 |  |
+| 7 | bis | 12.000 | 4.371,55 |  |
+| 8 | bis | 14.000 | 4.882,84 |  |
+| 9 | bis | 16.000 | 5.291,87 |  |
+| 10 | bis | 18.000 | 5.649,78 |  |
+| 11 | bis | 20.000 | 6.007,68 |  |
+| 12 | bis | 23.000 | 6.365,58 |  |
+| 13 | bis | 26.000 | 6.774,62 |  |
+| 14 | bis | 29.000 | 7.158,09 |  |
+| 15 | bis | 32.000 | 7.490,43 |  |
+| 16 | bis | 36.000 | 7.848,33 |  |
+| 17 | bis | 40.000 | 8.206,23 |  |
+| 18 | bis | 44.000 | 8.513,01 |  |
+| 19 | bis | 48.000 | 8.768,66 |  |
+| 20 | bis | 53.000 | 8.998,74 |  |
+| 21 | bis | 58.000 | 9.254,38 |  |
+| 22 | bis | 63.000 | 9.510,03 |  |
+| 23 | bis | 68.000 | 9.765,67 |  |
+| 24 | bis | 74.000 | 10.046,89 |  |
+| 25 | bis | 80.000 | 10.353,66 |  |
+| 26 | bis | 86.000 | 10.660,44 |  |
+| 27 | bis | 93.000 | 10.992,78 |  |
+| 28 | bis | 100.000 | 11.350,68 |  |
+| 29 | bis | 110.000 | 11.785,28 |  |
+| 30 | bis | 120.000 | 12.271,01 |  |
+| 31 | bis | 130.000 | 12.756,73 |  |
+| 32 | bis | 140.000 | 13.216,90 |  |
+| 33 | bis | 150.000 | 13.677,06 |  |
+| 34 | bis | 160.000 | 14.111,66 |  |
+| 35 | bis | 170.000 | 14.546,25 |  |
+| 36 | bis | 180.000 | 14.955,29 |  |
+| 37 | bis | 190.000 | 15.364,32 |  |
+| 38 | bis | 200.000 | 15.747,79 |  |
+| 39 | bis | 1.000.000 | 15.747,79 |  |
+|  |  |  | + 7 v.H. des 200.000 RM übersteigenden Schadensbetrags, angesetzt mit dem Divisor 1,95693 in Euro |  |
+| 40 | über | 1.000.000 |  | 44.380,14 |
+|  |  |  | + 6,5 v.H. des 1.000.000 RM übersteigenden Schadensbetrags, angesetzt mit dem Divisor 1,95583 in Euro |  |
 
 (7) Soweit der Zinszuschlag auf einen auf Zonenschäden beruhenden Grundbetrag entfällt, sind auf ihn diejenigen Beträge aus der Nutzung weggenommener Wirtschaftsgüter (§ 14 Abs. 2 des Beweissicherungs- und Feststellungsgesetzes) anzurechnen, über die der unmittelbar Geschädigte oder sein Erbe nach dem für die Gewährung des Zinszuschlags maßgebenden Zeitpunkt verfügt hat. Beim Zusammentreffen von Zonenschäden mit anderen Schäden ist der auf Zonenschäden beruhende Teil des Grundbetrags (Zonenschaden-Teilgrundbetrag) in der Weise zu ermitteln, daß vom gesamten Grundbetrag derjenige Betrag abgezogen wird, der sich für die anderen Schäden allein ohne die Anwendung des § 249 Abs. 1 Satz 5 und Abs. 3 Satz 2 als Grundbetrag ergeben würde.
 
@@ -676,8 +893,7 @@ Sind einem unmittelbar Geschädigten sowohl Zonenschäden als auch Schäden im S
 
 ### (XXXX) §§ 253 bis 257 — (weggefallen)
 
-## Zweiter Titel: Eingliederungsdarlehen an
-einzelne Geschädigte (Aufbaudarlehen)
+## Zweiter Titel: Eingliederungsdarlehen an einzelne Geschädigte (Aufbaudarlehen)
 
 ### § 258 — Verhältnis zur Hauptentschädigung
 
@@ -715,8 +931,7 @@ einzelne Geschädigte (Aufbaudarlehen)
 
 (6) Soweit nach § 40 Abs. 2 des Reparationsschädengesetzes ein Darlehen auch auf den Entschädigungsanspruch nach dem Reparationsschädengesetz anzurechnen ist, geht in den Fällen des Absatzes 2 Nr. 4, 5 und 7 die Anrechnung auf die Entschädigung nach dem Reparationsschädengesetz, im übrigen die Anrechnung auf die Hauptentschädigung vor.
 
-## Dritter Titel: Eingliederungsdarlehen zur
-Schaffung von Dauerarbeitsplätzen (Arbeitsplatzdarlehen)
+## Dritter Titel: Eingliederungsdarlehen zur Schaffung von Dauerarbeitsplätzen (Arbeitsplatzdarlehen)
 
 ### (XXXX) §§ 259 und 260 — (weggefallen)
 
@@ -764,6 +979,8 @@ Der Anspruch auf Kriegsschadenrente kann, soweit in diesem Abschnitt nichts ande
 
 2. bei Personen, die nach § 273 Abs. 5 bis 7, § 282 Abs. 4 und 5 und § 284 Abs. 2 Satz 2 antragsberechtigt sind, frühestens zwei Jahre nach Ablauf des Monats, in dem der Geschädigte das 65. (eine Frau das 60.) Lebensjahr vollendet hat.
 
+Personen, denen bei Ablauf der nach den Sätzen 1 und 2 für sie maßgebenden Antragsfrist Kriegsschadenrente wegen Bezugs von Einkünften im Sinne des § 267 Abs. 2 Nr. 3 nicht gewährt werden konnte, können Kriegsschadenrente vorbehaltlich des § 261 Abs. 5 noch zwei Jahre nach Ablauf des Monats beantragen, in dem derartige Einkünfte die Gewährung von Kriegsschadenrente erstmals nicht mehr ausschließen.
+
 ### § 265 — Erwerbsunfähigkeit
 
 (1) Wegen Erwerbsunfähigkeit wird Kriegsschadenrente nur gewährt, wenn der Geschädigte dauernd außerstande ist, durch eine Tätigkeit, die seinen Kräften und Fähigkeiten entspricht und ihm unter billiger Berücksichtigung seiner Ausbildung und seines bisherigen Berufs zugemutet werden kann, die Hälfte dessen zu erwerben, was körperlich und geistig gesunde Menschen derselben Art mit ähnlicher Ausbildung in derselben Gegend durch Arbeit zu verdienen pflegen.
@@ -775,6 +992,8 @@ Der Anspruch auf Kriegsschadenrente kann, soweit in diesem Abschnitt nichts ande
 2. wenn sie sich in Schul- oder Berufsausbildung befinden oder ein freiwilliges soziales Jahr oder ein freiwilliges ökologisches Jahr im Sinne des Jugendfreiwilligendienstegesetzes leisten und das 27. Lebensjahr noch nicht vollendet haben oder
 
 3. wenn sie wegen körperlicher, geistiger oder seelischer Behinderung außerstande sind, sich selbst zu unterhalten.
+
+In den Fällen des Satzes 3 Nr. 1 ist § 2 Abs. 4 des Bundeskindergeldgesetzes, in den Fällen des Satzes 3 Nr. 2 und 3 ist § 2 Abs. 3 Satz 2 des Bundeskindergeldgesetzes entsprechend anzuwenden.
 
 (3) Als erwerbsunfähig gelten ferner Vollwaisen unter den Voraussetzungen des Absatzes 2 Satz 3 Nr. 1 und 2; Vollwaisen gleichgestellt sind Kinder, deren Eltern sich in Kriegsgefangenschaft befinden oder außerhalb des Geltungsbereichs des Grundgesetzes oder von Berlin (West) festgehalten oder unbekannten Aufenthalts sind.
 
@@ -810,11 +1029,53 @@ Der Anspruch auf Kriegsschadenrente kann, soweit in diesem Abschnitt nichts ande
 
 4. um den Sozialzuschlag nach § 269b.
 
+Der Einkommenshöchstbetrag erhöht sich ferner um eine Pflegezulage von 26 Euro, bei Heimunterbringung von 11 Euro monatlich, wenn der alleinstehende Berechtigte oder bei nicht dauernd getrennt lebenden Ehegatten beide Ehegatten spätestens im Zeitpunkt der Entscheidung über die Pflegezulage infolge körperlicher oder geistiger Gebrechen so hilflos sind, daß sie nicht ohne fremde Wartung und Pflege bestehen können. Das gleiche gilt, wenn der eine Ehegatte infolge körperlicher Behinderung spätestens in dem in Satz 3 genannten Zeitpunkt nicht in der Lage ist, die Wartung und Pflege des hilflosen anderen Ehegatten zu übernehmen. Voraussetzung für die Pflegezulage ist, daß eine Pflegeperson zu ständiger Wartung und Pflege zur Verfügung steht. Die Pflegezulage von 26 Euro monatlich erhöht sich, wenn Pflegezulage, Pflegegeld oder eine Pflegesachleistung nach anderen Vorschriften nicht gewährt wird, um 291 Deutsche Mark <angepasst auf 159 Euro> *) monatlich. Die Pflegezulage von 26 Euro, bei Heimunterbringung von 11 Euro monatlich ist nicht zu gewähren, wenn Pflegebedürftige Pflegegeld oder eine Pflegesachleistung nach den Vorschriften des Elften Buches Sozialgesetzbuch oder in den Fällen des § 276 Abs. 3a vergleichbare Leistungen von einem privaten Versicherungsunternehmen erhalten.
+
 (2) Als Einkünfte gelten alle Bezüge in Geld oder Geldeswert, die dem Berechtigten und seinem nicht dauernd von ihm getrennt lebenden Ehegatten sowie seinen Kindern im Sinne des Absatzes 1 Nr. 2 nach Abzug der Aufwendungen verbleiben, die nach den Grundsätzen des Einkommensteuerrechts als Werbungskosten zu berücksichtigen sind; hiervon gelten jedoch folgende Ausnahmen:
 
 1. Gesetzliche und freiwillige Unterhaltsleistungen von Verwandten sowie karitative Leistungen sind nicht als Einkünfte anzusehen. Das gleiche gilt für Ehrengaben des Bundespräsidenten und der Ministerpräsidenten der Länder sowie für sonstige Ehrengaben, die aus öffentlichen Mitteln als Belohnung für Rettung aus Gefahr, als Treueprämie, aus Anlaß von Ehe- oder Altersjubiläen oder von Patenschaften oder aus ähnlichen Anlässen gewährt werden. Nicht als Einkünfte gelten auch Leistungen für Kindererziehung, die von einem Träger der gesetzlichen Rentenversicherung als Leistungen eigener Art gewährt werden.
 
-2. Zweckgebundene Sonderleistungen einmaliger oder laufender Art, wie Pflegezulagen, Pflegegelder, Pflegesachleistungen, Ersatz der außergewöhnlichen Kosten für erhöhten Kleider- und Wäscheverschleiß, Unterhaltsbeträge für einen Blindenführhund, bleiben unberücksichtigt. Ferner werden nachstehenden Personen wegen der Aufwendungen, die ihnen unmittelbar durch ihre besonderen Verhältnisse erwachsen, Freibeträge gewährt, und zwara)Personen, die Renten nach dem Bundesversorgungsgesetz oder nach dem Strafrechtlichen Rehabilitierungsgesetz oder nach dem Verwaltungsrechtlichen Rehabilitierungsgesetz in entsprechender Anwendung des Bundesversorgungsgesetzes beziehen, Freibeträge in Höhe ihrer Grundrente sowie ihrer Schwerstbeschädigtenzulage, Personen, die Pflegezulage nach dem Bundesversorgungsgesetz oder nach dem Strafrechtlichen Rehabilitierungsgesetz oder nach dem Verwaltungsrechtlichen Rehabilitierungsgesetz in entsprechender Anwendung des Bundesversorgungsgesetzes beziehen, jedoch mindestens ein Freibetrag von 39 Euro monatlich;b)Personen, die infolge Unfalls erwerbsbeschränkt sind, folgende Freibeträge:bei einer Erwerbsbeschränkung-von 30 bis 60 v.H. = 45 Euro monatlich,-über 60 bis 80 v.H. = 48 Euro monatlich,-über 80 v.H. = 53 Euro monatlich; Personen, die Renten nach dem Bundesversorgungsgesetz oder nach dem Strafrechtlichen Rehabilitierungsgesetz oder nach dem Verwaltungsrechtlichen Rehabilitierungsgesetz in entsprechender Anwendung des Bundesversorgungsgesetzes beziehen, Freibeträge in Höhe ihrer Grundrente sowie ihrer Schwerstbeschädigtenzulage, Personen, die Pflegezulage nach dem Bundesversorgungsgesetz oder nach dem Strafrechtlichen Rehabilitierungsgesetz oder nach dem Verwaltungsrechtlichen Rehabilitierungsgesetz in entsprechender Anwendung des Bundesversorgungsgesetzes beziehen, jedoch mindestens ein Freibetrag von 39 Euro monatlich; Personen, die infolge Unfalls erwerbsbeschränkt sind, folgende Freibeträge: bei einer Erwerbsbeschränkung-von 30 bis 60 v.H. = 45 Euro monatlich,-über 60 bis 80 v.H. = 48 Euro monatlich,-über 80 v.H. = 53 Euro monatlich; von 30 bis 60 v.H. = 45 Euro monatlich, über 60 bis 80 v.H. = 48 Euro monatlich, über 80 v.H. = 53 Euro monatlich;
+2. Zweckgebundene Sonderleistungen einmaliger oder laufender Art, wie Pflegezulagen, Pflegegelder, Pflegesachleistungen, Ersatz der außergewöhnlichen Kosten für erhöhten Kleider- und Wäscheverschleiß, Unterhaltsbeträge für einen Blindenführhund, bleiben unberücksichtigt. Ferner werden nachstehenden Personen wegen der Aufwendungen, die ihnen unmittelbar durch ihre besonderen Verhältnisse erwachsen, Freibeträge gewährt, und zwar
+
+a) Personen, die Renten nach dem Bundesversorgungsgesetz oder nach dem Strafrechtlichen Rehabilitierungsgesetz oder nach dem Verwaltungsrechtlichen Rehabilitierungsgesetz in entsprechender Anwendung des Bundesversorgungsgesetzes beziehen, Freibeträge in Höhe ihrer Grundrente sowie ihrer Schwerstbeschädigtenzulage, Personen, die Pflegezulage nach dem Bundesversorgungsgesetz oder nach dem Strafrechtlichen Rehabilitierungsgesetz oder nach dem Verwaltungsrechtlichen Rehabilitierungsgesetz in entsprechender Anwendung des Bundesversorgungsgesetzes beziehen, jedoch mindestens ein Freibetrag von 39 Euro monatlich;
+
+b) Personen, die infolge Unfalls erwerbsbeschränkt sind, folgende Freibeträge:
+
+bei einer Erwerbsbeschränkung
+
+- von 30 bis 60 v.H. = 45 Euro monatlich,
+
+- über 60 bis 80 v.H. = 48 Euro monatlich,
+
+- über 80 v.H. = 53 Euro monatlich;
+
+c) Personen, die infolge körperlicher oder geistiger Gebrechen so hilflos sind, daß sie nicht ohne fremde Wartung und Pflege bestehen können, ein Freibetrag von 39 Euro monatlich, es sei denn, sie erhalten Pflegegeld oder eine Pflegesachleistung nach den Vorschriften des Elften Buches Sozialgesetzbuch oder vergleichbare Leistungen von einem privaten Versicherungsunternehmen;
+
+d) Eltern oder Elternteilen, die eine Elternrente nach dem Bundesversorgungsgesetz oder nach dem Strafrechtlichen Rehabilitierungsgesetz oder nach dem Verwaltungsrechtlichen Rehabilitierungsgesetz in entsprechender Anwendung des Bundesversorgungsgesetzes, nach den Gesetzen zur Wiedergutmachung nationalsozialistischen Unrechts oder aus Anlaß des durch Unfall verursachten Todes von Kindern beziehen, ein Freibetrag in Höhe von 30 vom Hundert des Satzes der Elternrente nach § 51 Abs. 1 des Bundesversorgungsgesetzes in der am 1. Januar 1972 geltenden Fassung; dieser Betrag erhöht sich um die Beträge, um die sich die Elternrente nach dem Bundesversorgungsgesetz in der am 1. Januar 1972 geltenden Fassung wegen des Verlustes mehrerer, aller oder mindestens dreier Kinder, des einzigen oder des letzten Kindes erhöht. Der Freibetrag darf den Auszahlungsbetrag der Elternrente nicht übersteigen;
+
+e) Personen, die infolge von Schäden erwerbsbeschränkt sind, die sie als Verfolgte im Sinne der gesetzlichen oder außergesetzlichen Regelungen des Bundes und der Länder zur Wiedergutmachung nationalsozialistischen Unrechts an Körper oder Gesundheit erlitten haben, Freibeträge für ihre Renten oder laufenden Beihilfen bis zur Höhe der vergleichbaren Grundrente nach dem Bundesversorgungsgesetz, jedoch mindestens die Freibeträge nach Buchstabe b.
+
+3. Einkünfte aus Land- und Forstwirtschaft, aus Gewerbebetrieb, aus selbständiger Arbeit und aus einem gegenwärtigen Arbeitsverhältnis werden zur Hälfte angesetzt. Dies gilt nicht bei Einkünften bis zu den Sätzen der Unterhaltshilfe nach den §§ 269, 269a; in diesen Fällen wird ein Freibetrag in Höhe der Hälfte dieser Sätze gewährt. Einkünfte, die bis zu dem Zeitpunkt, in dem über die Zuerkennung der Unterhaltshilfe entschieden wird, unter nachhaltiger Schädigung der Gesundheit erzielt worden sind, werden nicht angesetzt.
+
+4. Staatliche Gratiale, die nicht nach Nummer 1 Satz 2 unberücksichtigt bleiben, sowie freiwillige Leistungen, die mit Rücksicht auf ein früheres Dienst- oder Arbeitsverhältnis oder eine frühere selbständige Berufstätigkeit oder als zusätzliche Versorgungsleistung einer berufsständischen Organisation gewährt werden, gelten nur, wenn sie die Hälfte der Sätze der Unterhaltshilfe nach den §§ 269, 269a übersteigen, und zwar mit 50 vom Hundert des Mehrbetrags als Einkünfte; dies gilt auch dann, wenn auf Grund betrieblicher Übung oder einer längere Zeit hindurch erfolgten Gewährung nach der Rechtsprechung ein Rechtsanspruch angenommen wird.
+
+5. Zulagen für Kinder, insbesondere Kindergeld, Kinderzuschlag und Kinderzuschuß, gelten nicht als Einkünfte, soweit sie den Zuschlag nach Absatz 1 Nr. 2 zuzüglich des Erhöhungsbetrags zum Sozialzuschlag nach § 269b Abs. 2 Nr. 2 übersteigen.
+
+6. Renten aus der gesetzlichen Rentenversicherung sind mit den um folgende Freibeträge gekürzten Beträgen als Einkünfte anzusetzen:
+
+- bei Bezug von Versichertenrenten 45 Euro monatlich,
+
+- bei Bezug von Hinterbliebenenrenten, die nicht Waisenrenten sind, 33 Euro monatlich,
+
+- bei Bezug von Waisenrenten 16 Euro monatlich.
+
+Bei vergleichbaren sonstigen Versorgungsbezügen werden entsprechende Freibeträge gewährt, sofern nicht bereits Nummer 2 Buchstabe a, b und d oder Nummer 4 eine Regelung enthält.
+
+7. Für Einkünfte aus Vermietung und Verpachtung wird ein Freibetrag in Höhe von 26 Euro monatlich, höchstens jedoch in Höhe dieser Einkünfte gewährt.
+
+8. Für Einkünfte aus Kapitalvermögen wird ein Freibetrag in Höhe von 21 Euro monatlich, höchstens jedoch in Höhe dieser Einkünfte gewährt. Die nach § 252 Abs. 2 ausgezahlten Zinszuschläge gelten nicht als Einkünfte.
+
+Die Freibeträge und Vergünstigungen nach Nummer 2 Buchstaben a bis e, Nummern 3, 4, 6 bis 8, ausgenommen Freibeträge für Grundrente und Schwerstbeschädigtenzulagen nach dem Bundesversorgungsgesetz oder nach dem Strafrechtlichen Rehabilitierungsgesetz oder nach dem Verwaltungsrechtlichen Rehabilitierungsgesetz in entsprechender Anwendung des Bundesversorgungsgesetzes und Freibeträge nach Buchstabe e für Renten oder laufende Beihilfen nach den gesetzlichen oder außergesetzlichen Regelungen des Bundes und der Länder zur Wiedergutmachung nationalsozialistischen Unrechts an Körper oder Gesundheit, werden nur gewährt, soweit sie den Sozialzuschlag nach § 269b übersteigen.
 
 (3) Durch Rechtsverordnung kann Näheres über die Abgrenzung und Berechnung der Einkünfte und Freibeträge bestimmt werden. Dabei ist mit Wirkung vom 1. Januar 1983 ab die Minderung der Einkünfte durch den Abzug von Beiträgen zur gesetzlichen Krankenversicherung sowie in angemessenem Umfang zu einer privaten Krankenversicherung zu regeln.
 
@@ -832,6 +1093,28 @@ Der Anspruch auf Kriegsschadenrente kann, soweit in diesem Abschnitt nichts ande
 
 (1) Die nach § 269 sich ergebende Unterhaltshilfe erhöht sich für ehemals Selbständige im Sinne des § 273 Abs. 5 Nr. 1 und 2 um einen Selbständigenzuschlag. Den Zuschlag nach Absatz 2 Stufe 1 erhalten auf Antrag auch Berechtigte nach § 273 Abs. 6 Nr. 2, die als künftige Erben eines landwirtschaftlichen oder gewerblichen Betriebes nur deswegen im Zeitpunkt der Schädigung keine selbständige Erwerbstätigkeit ausgeübt haben, weil es bis zu diesem Zeitpunkt zu einer Vermögensübertragung nicht mehr gekommen ist.
 
+(2) Der Selbständigenzuschlag beträgt
+
+| in Stufe | bei einem Endgrundbetrag der Hauptentschädigung (§ 273 Abs. 5 Nr. 2 Satz 1 und 2) | bei Durchschnitts jahreseinkünften aus selbständiger Erwerbstätigkeit nach § 239 (§ 273 Abs. 5 Nr. 2 Satz 3) | monatlich |
+| --- | --- | --- | --- |
+| 1 | - | bis 4.000 RM | 170 DM <angepasst auf 102 Euro> *) |
+| 2 | bis 2.351,94 EUR | bis 5.200 RM | 215 DM <angepasst auf 130 Euro> *) |
+| 3 | bis 2.863,23 EUR | bis 6.500 RM | 258 DM <angepasst auf 157 Euro> *) |
+| 4 | bis 3.885,82 EUR | bis 9.000 RM | 286 DM <angepasst auf 173 Euro> *) |
+| 5 | bis 4.908,40 EUR | bis 12.000 RM | 315 DM <angepasst auf 191 Euro> *) |
+| 6 | über 4.908,40 EUR | über 12.000 RM | 345 DM.<angepasst auf 208 Euro> *) |
+
+(3) Der Selbständigenzuschlag erhöht sich für den nicht dauernd getrennt lebenden Ehegatten
+
+| in Zuschlagsstufe | um monatlich |
+| --- | --- |
+| 1 | 90 DM <angepasst auf 54 Euro> *) |
+| 2 | 103 DM <angepasst auf 63 Euro> *) |
+| 3 | 115 DM <angepasst auf 70 Euro> *) |
+| 4 | 129 DM <angepasst auf 78 Euro> *) |
+| 5 | 148 DM <angepasst auf 89 Euro> *) |
+| 6 | 175 DM. <angepasst auf 107 Euro> *) |
+
 (4) Beziehen der Berechtigte und seine zuschlagsberechtigten Angehörigen (§ 269 Abs. 2) Rentenleistungen im Sinne des § 267 Abs. 2 Nr. 6, erhöht sich der Selbständigenzuschlag
 
 1. bei Bezug von Versichertenrenten und vergleichbaren sonstigen Versorgungsbezügen um 31 Euro monatlich,
@@ -839,6 +1122,8 @@ Der Anspruch auf Kriegsschadenrente kann, soweit in diesem Abschnitt nichts ande
 2. bei Bezug von Hinterbliebenenrenten, die nicht Waisenrenten sind, und vergleichbaren sonstigen Versorgungsbezügen um 23 Euro monatlich,
 
 3. bei Bezug von Waisenrenten und vergleichbaren sonstigen Versorgungsbezügen um 11 Euro monatlich,
+
+höchstens jedoch um den Betrag, um den die Rentenleistung im Fall der Nummer 1 monatlich 14 Euro, im Fall der Nummer 2 monatlich 10 Euro und im Fall der Nummer 3 monatlich 5 Euro übersteigt. Die Gewährung von Freibeträgen nach § 267 Abs. 2 Nr. 6 entfällt, soweit die Freibeträge den Selbständigenzuschlag nicht übersteigen.
 
 ### § 269b — Sozialzuschlag
 
@@ -876,6 +1161,8 @@ Die Unterhaltshilfe wird auf Lebenszeit oder auf Zeit gewährt.
 
 2. der überlebende Ehegatte im Zeitpunkt des Todes des bisher Berechtigten das 65. (die Ehefrau das 45.) Lebensjahr vollendet hat oder in diesem Zeitpunkt erwerbsunfähig im Sinne des § 265 Abs. 1 ist; der Erwerbsunfähigkeit steht es gleich, wenn und solange eine Witwe für mindestens ein im Zeitpunkt des Todes des Ehegatten zu ihrem Haushalt gehörendes Kind im Sinne des § 265 Abs. 2 zu sorgen hat.
 
+Die Sätze 2 und 3 gelten unter den Voraussetzungen des § 261 Abs. 2 Satz 2 für eine alleinstehende Tochter entsprechend; § 266 Abs. 2 Satz 3 und Abs. 3 Satz 2 ist mit der Maßgabe anzuwenden, daß der Antrag, die Grundbeträge oder die verlorenen Einkünfte nicht zusammenzurechnen, bis zum Ablauf eines Jahres nach Rechtskraft des Bescheids, mit dem die Unterhaltshilfe auf die alleinstehende Tochter umgestellt wird, gestellt werden muß.
+
 (3) Bezieht ein Empfänger von Unterhaltshilfe im Zeitpunkt seines Todes Zuschläge für Kinder und werden diese durch den Todesfall Vollwaisen, so treten sie an die Stelle des Verstorbenen, solange die Voraussetzungen des § 265 Abs. 2 Satz 3 Nr. 1 und 2 erfüllt sind; sie erhalten die in § 275 festgesetzten Beträge. Absatz 2 Satz 1 gilt entsprechend.
 
 ### § 273 — Unterhaltshilfe auf Zeit
@@ -896,15 +1183,25 @@ Die Unterhaltshilfe wird auf Lebenszeit oder auf Zeit gewährt.
 
 6. Unterhaltszuschuß nach § 37 des Soforthilfegesetzes stets mit dem vollen Betrag.
 
+Die Unterhaltshilfe wird längstens bis zum Tode des Berechtigten oder im Falle der Rechtsnachfolge nach § 272 Abs. 2 Satz 2 bis 4 bis zum Tode des Ehegatten oder der alleinstehenden Tochter, im Falle des § 272 Abs. 3 bis zum Tode der Vollwaise, längstens bis zur Erreichung der Altersgrenzen gewährt.
+
 (3) Empfänger von Unterhaltszuschuß nach § 37 des Soforthilfegesetzes erhalten, soweit sie nicht Unterhaltshilfe nach diesem Gesetz beziehen, Unterhaltszuschuß weiter, bis der aus § 33 des Soforthilfegesetzes sich ergebende Gesamtbetrag der Leistungen erreicht ist.
 
 (4) Personen, die auf Grund der nach § 357 Abs. 1 erlassenen Vorschriften Unterhaltshilfe nach Soforthilferecht bis zum 30. Juni 1953 erhalten haben, aber die Voraussetzungen für die Gewährung von Kriegsschadenrente nach diesem Gesetz nicht erfüllen, wird Unterhaltshilfe über den 30. Juni 1953 hinaus weitergewährt, wenn die Bewilligung wegen Verlustes von Hausrat erfolgt und der Höchstbetrag der Leistungen nach § 33 des Soforthilfegesetzes am 30. Juni 1953 nicht erreicht war. Die Unterhaltshilfe wird, ab 1. Juli 1953 unter voller Anrechnung des Auszahlungsbetrags einschließlich der Teuerungszuschläge, so lange weitergewährt, bis der am 30. Juni 1953 noch nicht verbrauchte Teil des Höchstbetrags nach § 33 des Soforthilfegesetzes durch die Summe der ab 1. Juli 1953 anzurechnenden Zahlungen erreicht wird.
 
 (5) Ist der Geschädigte nach dem 31. Dezember 1889 (eine Frau nach dem 31. Dezember 1894) und vor dem 1. Januar 1907 (eine Frau vor dem 1. Januar 1912) geboren oder spätestens am 31. Dezember 1971 erwerbsunfähig im Sinne des § 265 Abs. 1 geworden, wird unter folgenden Voraussetzungen Unterhaltshilfe auf Zeit gewährt:
 
-1. Die Existenzgrundlage des unmittelbar Geschädigten und seines nach § 266 Abs. 2 Satz 2 zu berücksichtigenden Ehegatten muß im Zeitpunkt des Schadenseintritts überwiegend beruht habena)auf der Ausübung einer selbständigen Erwerbstätigkeit oder b)auf Ansprüchen und anderen Gegenwerten aus der Übertragung, sonstigen Verwertung oder Verpachtung des einer solchen Tätigkeit dienenden Vermögens oder c)auf einer Altersversorgung, die aus den Erträgen einer solchen Tätigkeit begründet worden war. auf der Ausübung einer selbständigen Erwerbstätigkeit oder auf Ansprüchen und anderen Gegenwerten aus der Übertragung, sonstigen Verwertung oder Verpachtung des einer solchen Tätigkeit dienenden Vermögens oder auf einer Altersversorgung, die aus den Erträgen einer solchen Tätigkeit begründet worden war.
+1. Die Existenzgrundlage des unmittelbar Geschädigten und seines nach § 266 Abs. 2 Satz 2 zu berücksichtigenden Ehegatten muß im Zeitpunkt des Schadenseintritts überwiegend beruht haben
+
+a) auf der Ausübung einer selbständigen Erwerbstätigkeit oder
+
+b) auf Ansprüchen und anderen Gegenwerten aus der Übertragung, sonstigen Verwertung oder Verpachtung des einer solchen Tätigkeit dienenden Vermögens oder
+
+c) auf einer Altersversorgung, die aus den Erträgen einer solchen Tätigkeit begründet worden war.
 
 2. Für die Schäden des unmittelbar Geschädigten und seines nach § 266 Abs. 2 Satz 2 zu berücksichtigenden Ehegatten muß ein Anspruch auf Hauptentschädigung mit einem Endgrundbetrag von mindestens 1.840,65 Euro zuerkannt worden sein; hierbei bleibt vorbehaltlich der Rechtsverordnung nach § 261 Abs. 4 der auf Zonenschäden beruhende Grundbetrag oder Zonenschaden-Teilgrundbetrag (§ 250 Abs. 7 Satz 2) außer Ansatz. Sind für diese Schäden mehrere Ansprüche auf Hauptentschädigung entstanden, sind die Endgrundbeträge zusammenzurechnen; dies gilt auch dann, wenn vor dem 1. April 1952 an die Stelle des unmittelbar Geschädigten oder seines Ehegatten ein Erbe getreten ist. Der Zuerkennung eines Anspruchs auf Hauptentschädigung mit einem Endgrundbetrag von mindestens 1.840,65 Euro steht es gleich, wenn ein Schaden durch Verlust der beruflichen oder sonstigen Existenzgrundlage mit Durchschnittsjahreseinkünften aus selbständiger Erwerbstätigkeit von mindestens 2.000 Reichsmark nach § 239 festgestellt ist; diese Voraussetzung gilt auch dann als erfüllt, wenn neben der selbständigen Erwerbstätigkeit eine andere bezahlte Tätigkeit nicht oder nur in geringem Umfang ausgeübt und der Lebensunterhalt nicht oder nur unwesentlich aus anderen Einkünften mit bestritten wurde.
+
+Die Unterhaltshilfe auf Zeit wird so lange gewährt, bis die Summe der anzurechnenden Zahlungen (Absatz 2) den Endgrundbetrag der Hauptentschädigung (Nummer 2) erreicht. Die Unterhaltshilfe wird in entsprechender Anwendung der Vorschriften über die Unterhaltshilfe auf Lebenszeit gewährt, wenn der Endgrundbetrag der Hauptentschädigung (Nummer 2 Satz 1 und 2) 2.863,23 Euro erreicht oder wenn ihm Schäden an Vermögen zugrunde liegen, auf dem die Existenzgrundlage (Nummer 1) beruhte, oder wenn die Voraussetzung der Nummer 2 Satz 3 vorliegt.
 
 (6) Unter den Jahrgangs- und Erwerbsunfähigkeitsvoraussetzungen des Absatzes 5 Satz 1 wird Unterhaltshilfe in entsprechender Anwendung der Vorschriften über die Unterhaltshilfe auf Lebenszeit gewährt
 
@@ -970,11 +1267,29 @@ Die Unterhaltshilfe wird auf Lebenszeit oder auf Zeit gewährt.
 
 ### § 278 — Verhältnis zur Entschädigungsrente
 
+(1) Der nach § 266 Abs. 2 ermittelte Grundbetrag gilt durch die Gewährung von Unterhaltshilfe auf Lebenszeit in folgender Höhe als in Anspruch genommen (Sperrbetrag):
+
+| Vollendetes Lebensjahr in dem nach Absatz 2 maßgebenden Zeitpunkt | Monatlicher Auszahlungsbetrag der Unterhaltshilfe in dem nach Absatz 2 maßgebenden Zeitpunkt |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| bis 7,67 EUR | bis 15,34 EUR | bis 25,56 EUR | bis 51,13 EUR | über 51,13 EUR |  |
+| 80 | 306,78 | 613,55 | 1.022,58 | 1.687,26 | 1.994,04 |
+| 75 | 409,03 | 869,20 | 1.431,62 | 1.994,04 | 2.300,81 |
+| 70 | 562,42 | 1.175,97 | 1.994,04 | 2.300,81 | 2.607,59 |
+| 65 | 766,94 | 1.533,88 | 2.300,81 | 2.607,59 | 2.812,11 |
+| 60 | 971,45 | 1.994,04 | 2.812,11 | 2.812,11 | 2.812,11 |
+| 55 | 1.227,10 | 2.454,20 | 2.812,11 | 2.812,11 | 2.812,11 |
+| 50 | 1.891,78 | 2.812,11 | 2.812,11 | 2.812,11 | 2.812,11 |
+| unter 50 | 2.812,11 | 2.812,11 | 2.812,11 | 2.812,11 | 2.812,11 |
+
 (2) Für die Höhe des Sperrbetrags sind maßgebend
 
 1. das Lebensalter des Berechtigten in dem Zeitpunkt, von dem ab ihm erstmalig Unterhaltshilfe nach diesem Gesetz zuerkannt worden ist und
 
-2. der Auszahlungsbetrag der Unterhaltshilfea)bei Berechtigten, die mit Wirkung vom 1. Januar 1955 oder von einem früheren Zeitpunkt ab erstmalig Unterhaltshilfe erhalten haben, im Durchschnitt der ersten drei Monate des Kalenderjahres 1955 oder, wenn die Unterhaltshilfe in einem dieser Monate geruht hat, der drei nach Wiederaufnahme der Zahlungen nächstfolgenden Monate, b)bei Berechtigten, die mit Wirkung von einem späteren Zeitpunkt als dem 1. Januar 1955 ab in die Unterhaltshilfe erstmalig eingewiesen worden sind oder werden, in der bei der erstmaligen Einweisung sich ergebenden Höhe. bei Berechtigten, die mit Wirkung vom 1. Januar 1955 oder von einem früheren Zeitpunkt ab erstmalig Unterhaltshilfe erhalten haben, im Durchschnitt der ersten drei Monate des Kalenderjahres 1955 oder, wenn die Unterhaltshilfe in einem dieser Monate geruht hat, der drei nach Wiederaufnahme der Zahlungen nächstfolgenden Monate, bei Berechtigten, die mit Wirkung von einem späteren Zeitpunkt als dem 1. Januar 1955 ab in die Unterhaltshilfe erstmalig eingewiesen worden sind oder werden, in der bei der erstmaligen Einweisung sich ergebenden Höhe.
+2. der Auszahlungsbetrag der Unterhaltshilfe
+
+a) bei Berechtigten, die mit Wirkung vom 1. Januar 1955 oder von einem früheren Zeitpunkt ab erstmalig Unterhaltshilfe erhalten haben, im Durchschnitt der ersten drei Monate des Kalenderjahres 1955 oder, wenn die Unterhaltshilfe in einem dieser Monate geruht hat, der drei nach Wiederaufnahme der Zahlungen nächstfolgenden Monate,
+
+b) bei Berechtigten, die mit Wirkung von einem späteren Zeitpunkt als dem 1. Januar 1955 ab in die Unterhaltshilfe erstmalig eingewiesen worden sind oder werden, in der bei der erstmaligen Einweisung sich ergebenden Höhe.
 
 ### § 278a — Verhältnis zur Hauptentschädigung
 
@@ -996,6 +1311,8 @@ Die Unterhaltshilfe wird auf Lebenszeit oder auf Zeit gewährt.
 
 8. Unterhaltshilfe nach dem Reparationsschädengesetz sowie Unterhaltsbeihilfe nach dem Allgemeinen Kriegsfolgengesetz und § 10 des Vierzehnten Gesetzes zur Änderung des Lastenausgleichsgesetzes mit dem sich aus den Nummern 3 bis 5 ergebenden Hundertsatz, soweit diese Leistungen nicht auf die Entschädigung nach dem Reparationsschädengesetz angerechnet werden können.
 
+Für Entscheidungen nach dem 31. Dezember 2001 sind die nach den Nummern 1 bis 8 anzurechnenden DM-Beträge mit dem Divisor 1,95583 in Euro anzusetzen. Die Anrechnung ist vorzunehmen, wenn sie unter Berücksichtigung sonstiger Erfüllungsbeträge zur vollen Erfüllung des Anspruchs auf Hauptentschädigung führt oder wenn die Unterhaltshilfe vorher für dauernd endet oder nach § 291 Abs. 2 eingestellt wird oder der Berechtigte, um die Erfüllung des Anspruchs auf Hauptentschädigung zu ermöglichen, auf die Weitergewährung der Unterhaltshilfe verzichtet. Haben in Fällen der Gewährung von Unterhaltshilfe auf Lebenszeit die Voraussetzungen für eine Anrechnung nach Satz 3 bis zum 31. Dezember 2000 nicht vorgelegen, ist die Anrechnung zum 1. Januar 2001 vorzunehmen; dabei gilt der Anspruch auf Hauptentschädigung durch eine über diesen Zeitpunkt hinaus gezahlte oder ruhende Unterhaltshilfe in Höhe des nach Absatz 4 letzter Satz maßgeblichen Betrags als erfüllt. Änderungen der Verhältnisse nach dem 31. Dezember 2000 werden bei der Anrechnung nicht berücksichtigt; auf nach diesem Zeitpunkt zuerkannte Hauptentschädigung ist jedoch anzurechnen.
+
 (2) Anzurechnen nach Absatz 1 ist auf die Grundbeträge der Hauptentschädigung, die zuerkannt worden sind
 
 1. für die Schäden des unmittelbar Geschädigten,
@@ -1003,6 +1320,8 @@ Die Unterhaltshilfe wird auf Lebenszeit oder auf Zeit gewährt.
 2. für die Schäden seines nach § 266 Abs. 2 Satz 2 zu berücksichtigenden Ehegatten,
 
 3. für die nach § 266 Abs. 2 Satz 3, § 272 Abs. 2 Satz 4 zu berücksichtigenden Schäden einer alleinstehenden Tochter;
+
+dies gilt auch dann, wenn die Ansprüche auf Hauptentschädigung in der Person von Erben entstanden sind, die vor dem 1. April 1952 an die Stelle des unmittelbar Geschädigten oder seines Ehegatten getreten sind. Ist hiernach auf mehrere Grundbeträge der Hauptentschädigung anzurechnen, erfolgt die Anrechnung nach dem Verhältnis dieser Grundbeträge; werden nach durchgeführter Anrechnung Grundbeträge der Hauptentschädigung zuerkannt oder geändert, ist die Anrechnung nach dem sich daraus ergebenden Verhältnis der Grundbeträge zueinander zu ändern.
 
 (3) Der auf den angerechneten Betrag entfallende Zinszuschlag zur Hauptentschädigung nach § 250 gilt durch die Gewährung der Unterhaltshilfe vom Beginn desjenigen Kalendervierteljahres ab als erfüllt, das dem Zeitpunkt folgt, von dem ab Unterhaltshilfe zuerkannt worden ist.
 
@@ -1020,15 +1339,29 @@ Die Unterhaltshilfe wird auf Lebenszeit oder auf Zeit gewährt.
 
 - von mehr als 3.339 Euro in Höhe von 25 vom Hundert des Grundbetrags
 
+erfüllt (Mindesterfüllungsbetrag); ist nach Absatz 2 auf mehrere Grundbeträge der Hauptentschädigung anzurechnen, so ist der Mindesterfüllungsbetrag aus der Summe dieser Grundbeträge zu berechnen und im Verhältnis der Grundbeträge zueinander aufzuteilen. Über den Mindesterfüllungsbetrag hinaus können die Ansprüche auf Hauptentschädigung, solange die Unterhaltshilfe gezahlt wird oder ruht, nur insoweit erfüllt werden, als im Durchschnitt der Fälle eine Überzahlung der Hauptentschädigung nicht zu erwarten ist. Soweit hiernach die Ansprüche auf Hauptentschädigung vor der Anrechnung nicht erfüllt werden können, sind sie durch die Gewährung von Unterhaltshilfe vorläufig in Anspruch genommen.
+
 (5) Unterhaltshilfe kann nicht mehr zuerkannt werden, nachdem die Ansprüche auf Hauptentschädigung, auf die im Falle der Zuerkennung nach den Absätzen 1 bis 3 anzurechnen wäre, erfüllt sind; nach teilweiser Erfüllung dieser Ansprüche über den Mindesterfüllungsbetrag (Absatz 4) hinaus kann Unterhaltshilfe nur noch insoweit zuerkannt werden, als im Durchschnitt der Fälle eine Überzahlung der Hauptentschädigung nicht zu erwarten ist.
 
 (6) Unterhaltshilfe auf Lebenszeit kann jedoch auch nach Erfüllung von Ansprüchen auf Hauptentschädigung nach Maßgabe der folgenden Vorschriften zuerkannt werden:
 
 1. Sind Ansprüche auf Hauptentschädigung durch Barzahlung, Eintragung von Schuldbuchforderungen, Aushändigung von Schuldverschreibungen, Begründung von Spareinlagen oder Verrechnung erfüllt worden und sind danach die Voraussetzungen für die Zuerkennung von Unterhaltshilfe durch Erweiterung des § 273 geschaffen worden, wird die Erfüllung auf Antrag rückgängig gemacht, soweit sie nach Absatz 5 der Zuerkennung von Unterhaltshilfe auf Lebenszeit entgegensteht. Der Erfüllungsbetrag ist, sofern dies zumutbar ist, binnen eines Jahres nach Antragstellung an den Ausgleichsfonds zurückzuzahlen. Die Unterhaltshilfe kann frühestens von dem Monatsersten ab zuerkannt werden, der dem Zeitpunkt des Antrags, die Erfüllung rückgängig zu machen, folgt; die Zahlung der Unterhaltshilfe beginnt mit dem Ersten des Monats, der auf die Rückzahlung des Erfüllungsbetrags folgt. Ist die Rückzahlung des Erfüllungsbetrags binnen eines Jahres nicht zumutbar, kann Unterhaltshilfe auf Lebenszeit mit der Maßgabe zuerkannt werden, daß der Auszahlungsbetrag der Unterhaltshilfe um den Anrechnungsbetrag (Absatz 1) so lange gekürzt wird, bis die Summe der Kürzungsbeträge den der Zuerkennung von Unterhaltshilfe auf Lebenszeit entgegenstehenden Erfüllungsbetrag erreicht.
 
-2. Sind Ansprüche auf Hauptentschädigung durch Anrechnung von Darlehen im Sinne des § 291 Abs. 1 erfüllt oder sind Erfüllungsbeträge für ein Vorhaben im Sinne des § 291 Abs. 1 nachweislich verwendet worden, gilt Nummer 1 Sätze 1 bis 3. Ist eine Rückzahlung des Erfüllungsbetrags, soweit er der Zuerkennung von Unterhaltshilfe auf Lebenszeit entgegensteht, nicht zumutbar und lag eine Existenzgrundlage im Sinne des § 273 Abs. 5 Nr. 1 vor, kann Unterhaltshilfe nach Nummer 1 Satz 4 gewährt werden, wenn die Schaffung oder Sicherung der Lebensgrundlage nicht erreicht wurde, weila)ein landwirtschaftliches Pachtverhältnis ausgelaufen ist oder b)der Empfänger der Leistung verstorben ist oder es ihm durch schwere körperliche oder geistige Gebrechen vorzeitig unmöglich gemacht wurde, selbst oder mit Hilfe seiner Angehörigen das Vorhaben fortzuführen. ein landwirtschaftliches Pachtverhältnis ausgelaufen ist oder der Empfänger der Leistung verstorben ist oder es ihm durch schwere körperliche oder geistige Gebrechen vorzeitig unmöglich gemacht wurde, selbst oder mit Hilfe seiner Angehörigen das Vorhaben fortzuführen.
+2. Sind Ansprüche auf Hauptentschädigung durch Anrechnung von Darlehen im Sinne des § 291 Abs. 1 erfüllt oder sind Erfüllungsbeträge für ein Vorhaben im Sinne des § 291 Abs. 1 nachweislich verwendet worden, gilt Nummer 1 Sätze 1 bis 3. Ist eine Rückzahlung des Erfüllungsbetrags, soweit er der Zuerkennung von Unterhaltshilfe auf Lebenszeit entgegensteht, nicht zumutbar und lag eine Existenzgrundlage im Sinne des § 273 Abs. 5 Nr. 1 vor, kann Unterhaltshilfe nach Nummer 1 Satz 4 gewährt werden, wenn die Schaffung oder Sicherung der Lebensgrundlage nicht erreicht wurde, weil
 
-3. Sind Ansprüche auf Hauptentschädigung durch Anrechnung von Darlehen im Sinne des § 291 Abs. 3 erfüllt oder sind Erfüllungsbeträge für ein Vorhaben im Sinne des § 291 Abs. 3 nachweislich verwendet worden, gilt Nummer 1 Satz 1 und 2. Ist eine Rückzahlung des Erfüllungsbetrags insoweit, als sie der Zuerkennung von Unterhaltshilfe auf Lebenszeit entgegensteht, nicht zumutbar, gilt folgendes:a)Ist ein Aufbaudarlehen angerechnet worden, wird mit Wirkung vom Zeitpunkt der Anrechnung das Darlehen in Höhe des nicht zurückgezahlten Betrags wiederhergestellt. b)Ist ein Erfüllungsbetrag für ein Vorhaben im Sinne des § 291 Abs. 3 verwendet worden, wird in Höhe des nicht zurückgezahlten Betrags ein Darlehensverhältnis mit Wirkung vom Zeitpunkt der Erfüllung ab neu begründet. c)Die durch die Wiederherstellung oder Neubegründung eines Darlehensverhältnisses entstehenden Rückstände an Zins- und Tilgungsleistungen sind mit der Unterhaltshilfe vom Wirksamwerden ihrer Zuerkennung ab zu verrechnen. Ist ein Aufbaudarlehen angerechnet worden, wird mit Wirkung vom Zeitpunkt der Anrechnung das Darlehen in Höhe des nicht zurückgezahlten Betrags wiederhergestellt. Ist ein Erfüllungsbetrag für ein Vorhaben im Sinne des § 291 Abs. 3 verwendet worden, wird in Höhe des nicht zurückgezahlten Betrags ein Darlehensverhältnis mit Wirkung vom Zeitpunkt der Erfüllung ab neu begründet. Die durch die Wiederherstellung oder Neubegründung eines Darlehensverhältnisses entstehenden Rückstände an Zins- und Tilgungsleistungen sind mit der Unterhaltshilfe vom Wirksamwerden ihrer Zuerkennung ab zu verrechnen. Die Unterhaltshilfe kann frühestens von dem Monatsersten ab zuerkannt werden, der dem Zeitpunkt des Antrags, die Erfüllung rückgängig zu machen, folgt; die Zahlung der Unterhaltshilfe beginnt mit dem Ersten des Monats, der auf die Rückzahlung des Erfüllungsbetrags oder auf den Abschluß der Verrechnung der rückständigen Beträge (Buchstabe c) folgt.
+a) ein landwirtschaftliches Pachtverhältnis ausgelaufen ist oder
+
+b) der Empfänger der Leistung verstorben ist oder es ihm durch schwere körperliche oder geistige Gebrechen vorzeitig unmöglich gemacht wurde, selbst oder mit Hilfe seiner Angehörigen das Vorhaben fortzuführen.
+
+3. Sind Ansprüche auf Hauptentschädigung durch Anrechnung von Darlehen im Sinne des § 291 Abs. 3 erfüllt oder sind Erfüllungsbeträge für ein Vorhaben im Sinne des § 291 Abs. 3 nachweislich verwendet worden, gilt Nummer 1 Satz 1 und 2. Ist eine Rückzahlung des Erfüllungsbetrags insoweit, als sie der Zuerkennung von Unterhaltshilfe auf Lebenszeit entgegensteht, nicht zumutbar, gilt folgendes:
+
+a) Ist ein Aufbaudarlehen angerechnet worden, wird mit Wirkung vom Zeitpunkt der Anrechnung das Darlehen in Höhe des nicht zurückgezahlten Betrags wiederhergestellt.
+
+b) Ist ein Erfüllungsbetrag für ein Vorhaben im Sinne des § 291 Abs. 3 verwendet worden, wird in Höhe des nicht zurückgezahlten Betrags ein Darlehensverhältnis mit Wirkung vom Zeitpunkt der Erfüllung ab neu begründet.
+
+c) Die durch die Wiederherstellung oder Neubegründung eines Darlehensverhältnisses entstehenden Rückstände an Zins- und Tilgungsleistungen sind mit der Unterhaltshilfe vom Wirksamwerden ihrer Zuerkennung ab zu verrechnen.
+
+Die Unterhaltshilfe kann frühestens von dem Monatsersten ab zuerkannt werden, der dem Zeitpunkt des Antrags, die Erfüllung rückgängig zu machen, folgt; die Zahlung der Unterhaltshilfe beginnt mit dem Ersten des Monats, der auf die Rückzahlung des Erfüllungsbetrags oder auf den Abschluß der Verrechnung der rückständigen Beträge (Buchstabe c) folgt.
 
 4. Sind Ansprüche auf Hauptentschädigung durch Anrechnung von Darlehen zur Förderung einer landwirtschaftlichen Vollerwerbsstelle erfüllt worden, mußte der Darlehensempfänger wegen vorgeschrittenen Lebensalters oder Erwerbsunfähigkeit den Betrieb auf einen Abkömmling oder anderen Geschädigten übertragen, und ist wegen der wirtschaftlichen Lage des Betriebs die mit einer Hofübergabe verbundene Altersversorgung in diesem Zeitpunkt nicht zu verwirklichen, gilt Nummer 1 Satz 1 bis 3. Ist eine Rückzahlung des Erfüllungsbetrags nicht zumutbar, so wird bei Einverständnis des Übernehmers die Erfüllung, soweit sie der Zuerkennung der Unterhaltshilfe auf Lebenszeit entgegensteht, auf Antrag in der Weise rückgängig gemacht, daß das Darlehensverhältnis gegenüber dem Übernehmer mit Wirkung vom Zeitpunkt der Anrechnung ab wiederhergestellt wird; hierfür gilt Nummer 3 Satz 2 Buchstabe c und Satz 3.
 
@@ -1049,6 +1382,8 @@ Die Unterhaltshilfe wird auf Lebenszeit oder auf Zeit gewährt.
 3. für Pflegebedürftige im Sinne des § 267 Abs. 1 Satz 3 bis 6 um die Pflegezulage,
 
 4. für ehemals Selbständige im Sinne des § 269a um den Selbständigenzuschlag.
+
+Bei unmittelbar geschädigten Vollwaisen im Sinne des § 265 Abs. 3 beträgt der Einkommenshöchstbetrag 475 Deutsche Mark <angepasst auf 282 Euro> *) monatlich. Wird der Berechnung der Entschädigungsrente der Grundbetrag der Hauptentschädigung zugrunde gelegt, erhöht sich der Einkommenshöchstbetrag für den Berechtigten auf 1.363 Deutsche Mark <angepasst auf 777 Euro> *) monatlich und für eine Vollwaise auf 590 Deutsche Mark <angepasst auf 341 Euro> *) monatlich sowie der Erhöhungsbetrag für den Ehegatten auf 756 Deutsche Mark <angepasst auf 443 Euro> *) monatlich und für jedes Kind auf 311 Deutsche Mark <angepasst auf 183 Euro> *) monatlich. Für Kinder, die das siebente und für Vollwaisen, die das 15. Lebensjahr vollendet haben, erhöhen sich die für sie in den Sätzen 2 bis 4 bestimmten Beträge um den Sozialzuschlag nach § 269b Abs. 2 Nr. 2 oder § 275 Abs. 1 Satz 3.
 
 (2) Für die Berechnung der Einkünfte gilt § 267 Abs. 2 und 3. Der letzte Satz des § 267 Abs. 2 (Kürzung der Freibeträge um den Sozialzuschlag) ist nicht anzuwenden.
 
@@ -1082,6 +1417,16 @@ Liegen die Voraussetzungen für die Gewährung der Entschädigungsrente vor und 
 
 (2) Die Entschädigungsrente wird, falls der Grundbetrag des Berechtigten den in § 280 Abs. 1 Satz 2 bezeichneten Betrag nicht übersteigt, vorbehaltlich des Absatzes 5 nur gewährt, wenn der Berechtigte Unterhaltshilfe nicht beanspruchen kann oder nicht beansprucht.
 
+(3) Liegen dem Grundbetrag überwiegend Sparerschäden zugrunde, wird Entschädigungsrente allein nur gewährt, wenn der Grundbetrag die folgenden Mindestbeträge erreicht:
+
+| Vollendetes Lebensalter des Berechtigten in dem Zeitpunkt, von dem ab erstmalig Entschädigungsrente gewährt wird | Mindestgrundbetrag |
+| --- | --- |
+| 80 | 1.533 EUR |
+| 75 | 1.891 EUR |
+| 70 | 2.249 EUR |
+| 65 | 2.607 EUR |
+| unter 65 | 2.965 EUR. |
+
 (4) Ist der Geschädigte nach dem 31. Dezember 1889 (eine Frau nach dem 31. Dezember 1894) und vor dem 1. Januar 1907 (eine Frau vor dem 1. Januar 1912) geboren, wird Entschädigungsrente gewährt, wenn für die Schäden des unmittelbar Geschädigten und seines nach § 266 Abs. 2 Satz 2 zu berücksichtigenden Ehegatten ein Anspruch auf Hauptentschädigung besteht; hierbei ist für die Berechnung der Höhe der Entschädigungsrente ausschließlich von dem für die Hauptentschädigung maßgebenden Endgrundbetrag auszugehen. § 273 Abs. 5 Nr. 2 Satz 2 gilt entsprechend. Die Sätze 1 und 2 gelten entsprechend, wenn der Geschädigte spätestens am 31. Dezember 1971 erwerbsunfähig im Sinne des § 265 Abs. 1 geworden ist und die Voraussetzungen des § 273 Abs. 5 Nr. 1 und 2 erfüllt.
 
 (5) Ist der Geschädigte nach dem 31. Dezember 1906 (eine Frau nach dem 31. Dezember 1911) geboren oder nach dem 31. Dezember 1971 erwerbsunfähig im Sinne des § 265 Abs. 1 geworden, wird Entschädigungsrente nach Maßgabe des Absatzes 4 neben laufender oder ruhender Unterhaltshilfe nach § 273 Abs. 7 gewährt.
@@ -1090,9 +1435,23 @@ Liegen die Voraussetzungen für die Gewährung der Entschädigungsrente vor und 
 
 (1) Wird Entschädigungsrente allein gewährt, gilt im Verhältnis zur Hauptentschädigung folgendes:
 
-1. Die dem Berechtigten und den an seine Stelle tretenden Personen geleisteten Zahlungen an Entschädigungsrente werden auf den im Zeitpunkt des Wegfalls der Entschädigungsrente oder der vorherigen Anrechnung (Nummer 2 Buchstabe a) bestehenden Anspruch auf Hauptentschädigung (§ 251 Abs. 1) angerechnet; die Anrechnung auf den Zinszuschlag hat dabei den Vorrang. Für besondere laufende Beihilfe nach §§ 301, 301a und nach dem Flüchtlingshilfegesetz sowie für Steigerungsbeträge zur Beihilfe zum Lebensunterhalt nach §§ 301, 301a gilt Satz 1 entsprechend, für Entschädigungsrente nach dem Reparationsschädengesetz insoweit, als diese nicht auf die Entschädigung nach dem Reparationsschädengesetz angerechnet werden kann. Nicht angerechnet wird auf den Zinszuschlag bis zum Ende desjenigen Kalendervierteljahrs, in das der Zeitpunkt fällt, von dem ab Entschädigungsrente zuerkannt worden ist. Anzurechnen ist auf die Ansprüche auf Hauptentschädigung, die sich ergebena)für die Schäden des unmittelbar Geschädigten, b)für die Schäden seines nach § 266 Abs. 2 Satz 2 zu berücksichtigenden Ehegatten, c)für die nach § 266 Abs. 2 Satz 3, § 285 Abs. 3 Satz 2 zu berücksichtigenden Schäden einer alleinstehenden Tochter; für die Schäden des unmittelbar Geschädigten, für die Schäden seines nach § 266 Abs. 2 Satz 2 zu berücksichtigenden Ehegatten, für die nach § 266 Abs. 2 Satz 3, § 285 Abs. 3 Satz 2 zu berücksichtigenden Schäden einer alleinstehenden Tochter; dies gilt auch dann, wenn die Ansprüche auf Hauptentschädigung in der Person von Erben entstanden sind, die vor dem 1. April 1952 an die Stelle des unmittelbar Geschädigten oder seines Ehegatten getreten sind. Ist hiernach auf mehrere Ansprüche auf Hauptentschädigung anzurechnen, erfolgt die Anrechnung nach dem Verhältnis dieser Ansprüche; werden nach durchgeführter Anrechnung Ansprüche auf Hauptentschädigung zuerkannt oder geändert, ist die Anrechnung nach dem sich daraus ergebenden Verhältnis der Ansprüche zueinander zu ändern.
+1. Die dem Berechtigten und den an seine Stelle tretenden Personen geleisteten Zahlungen an Entschädigungsrente werden auf den im Zeitpunkt des Wegfalls der Entschädigungsrente oder der vorherigen Anrechnung (Nummer 2 Buchstabe a) bestehenden Anspruch auf Hauptentschädigung (§ 251 Abs. 1) angerechnet; die Anrechnung auf den Zinszuschlag hat dabei den Vorrang. Für besondere laufende Beihilfe nach §§ 301, 301a und nach dem Flüchtlingshilfegesetz sowie für Steigerungsbeträge zur Beihilfe zum Lebensunterhalt nach §§ 301, 301a gilt Satz 1 entsprechend, für Entschädigungsrente nach dem Reparationsschädengesetz insoweit, als diese nicht auf die Entschädigung nach dem Reparationsschädengesetz angerechnet werden kann. Nicht angerechnet wird auf den Zinszuschlag bis zum Ende desjenigen Kalendervierteljahrs, in das der Zeitpunkt fällt, von dem ab Entschädigungsrente zuerkannt worden ist. Anzurechnen ist auf die Ansprüche auf Hauptentschädigung, die sich ergeben
 
-2. Anzurechnen nach Nummer 1 ist, wenna)die Anrechnung unter Berücksichtigung sonstiger Erfüllungsbeträge zur vollen Erfüllung des Anspruchs auf Hauptentschädigung führt oder die Entschädigungsrente vorher für dauernd endet oder nach § 291 Abs. 2 eingestellt wird oder b)der Berechtigte, um die Erfüllung des Anspruchs auf Hauptentschädigung zu ermöglichen, auf die Weitergewährung der Entschädigungsrente verzichtet; wird nur auf einen Teil verzichtet, ist die Entschädigungsrente aus dem noch verbleibenden Grundbetrag der Hauptentschädigung unter Berücksichtigung der Anrechnung nach Nummer 1 neu zu berechnen. die Anrechnung unter Berücksichtigung sonstiger Erfüllungsbeträge zur vollen Erfüllung des Anspruchs auf Hauptentschädigung führt oder die Entschädigungsrente vorher für dauernd endet oder nach § 291 Abs. 2 eingestellt wird oder der Berechtigte, um die Erfüllung des Anspruchs auf Hauptentschädigung zu ermöglichen, auf die Weitergewährung der Entschädigungsrente verzichtet; wird nur auf einen Teil verzichtet, ist die Entschädigungsrente aus dem noch verbleibenden Grundbetrag der Hauptentschädigung unter Berücksichtigung der Anrechnung nach Nummer 1 neu zu berechnen. Haben die Voraussetzungen für eine Anrechnung nach Satz 1 bis zum 31. Dezember 2000 nicht vorgelegen, ist die Anrechnung zum 1. Januar 2001 vorzunehmen; dabei gilt der Anspruch auf Hauptentschädigung durch eine über diesen Zeitpunkt hinaus gezahlte oder ruhende Entschädigungsrente in Höhe des nach Nummer 3 Satz 2 maßgeblichen Betrags als erfüllt. Änderungen der Verhältnisse nach dem 31. Dezember 2000 werden bei der Anrechnung nicht berücksichtigt; auf nach diesem Zeitpunkt zuerkannte Hauptentschädigung ist jedoch anzurechnen.
+a) für die Schäden des unmittelbar Geschädigten,
+
+b) für die Schäden seines nach § 266 Abs. 2 Satz 2 zu berücksichtigenden Ehegatten,
+
+c) für die nach § 266 Abs. 2 Satz 3, § 285 Abs. 3 Satz 2 zu berücksichtigenden Schäden einer alleinstehenden Tochter;
+
+dies gilt auch dann, wenn die Ansprüche auf Hauptentschädigung in der Person von Erben entstanden sind, die vor dem 1. April 1952 an die Stelle des unmittelbar Geschädigten oder seines Ehegatten getreten sind. Ist hiernach auf mehrere Ansprüche auf Hauptentschädigung anzurechnen, erfolgt die Anrechnung nach dem Verhältnis dieser Ansprüche; werden nach durchgeführter Anrechnung Ansprüche auf Hauptentschädigung zuerkannt oder geändert, ist die Anrechnung nach dem sich daraus ergebenden Verhältnis der Ansprüche zueinander zu ändern.
+
+2. Anzurechnen nach Nummer 1 ist, wenn
+
+a) die Anrechnung unter Berücksichtigung sonstiger Erfüllungsbeträge zur vollen Erfüllung des Anspruchs auf Hauptentschädigung führt oder die Entschädigungsrente vorher für dauernd endet oder nach § 291 Abs. 2 eingestellt wird oder
+
+b) der Berechtigte, um die Erfüllung des Anspruchs auf Hauptentschädigung zu ermöglichen, auf die Weitergewährung der Entschädigungsrente verzichtet; wird nur auf einen Teil verzichtet, ist die Entschädigungsrente aus dem noch verbleibenden Grundbetrag der Hauptentschädigung unter Berücksichtigung der Anrechnung nach Nummer 1 neu zu berechnen.
+
+Haben die Voraussetzungen für eine Anrechnung nach Satz 1 bis zum 31. Dezember 2000 nicht vorgelegen, ist die Anrechnung zum 1. Januar 2001 vorzunehmen; dabei gilt der Anspruch auf Hauptentschädigung durch eine über diesen Zeitpunkt hinaus gezahlte oder ruhende Entschädigungsrente in Höhe des nach Nummer 3 Satz 2 maßgeblichen Betrags als erfüllt. Änderungen der Verhältnisse nach dem 31. Dezember 2000 werden bei der Anrechnung nicht berücksichtigt; auf nach diesem Zeitpunkt zuerkannte Hauptentschädigung ist jedoch anzurechnen.
 
 3. Solange Entschädigungsrente gezahlt wird oder ruht, können Ansprüche auf Hauptentschädigung, auf die nach Nummer 1 anzurechnen ist, unbeschadet eines Teilverzichts nach Nummer 2 Satz 1 Buchstabe b nur insoweit erfüllt werden, als im Durchschnitt der Fälle eine Überzahlung der Hauptentschädigung nicht zu erwarten ist. Soweit hiernach die Ansprüche auf Hauptentschädigung vor der Anrechnung nicht erfüllt werden können, sind sie durch die Gewährung von Entschädigungsrente vorläufig in Anspruch genommen. Sind Ansprüche auf Hauptentschädigung während der Gewährung von Entschädigungsrente über einen Zinszuschlag im Sinne der Nummer 1 Satz 3 hinaus teilweise erfüllt worden, ist für die Berechnung der Entschädigungsrente der verbleibende Grundbetrag der Hauptentschädigung maßgebend.
 
@@ -1100,8 +1459,7 @@ Liegen die Voraussetzungen für die Gewährung der Entschädigungsrente vor und 
 
 (2) Das Nähere über die Anrechnung von Entschädigungsrente (Absatz 1 Nr. 2 Satz 2) und über die Erfüllung von Ansprüchen auf Hauptentschädigung neben der Weitergewährung von Entschädigungsrente (Absatz 1 Nr. 3) wird durch Rechtsverordnung bestimmt. Dabei ist von dem Auszahlungsbetrag der Entschädigungsrente sowie von der durchschnittlichen Lebenserwartung des Berechtigten, bei nicht dauernd getrennt lebenden Ehegatten mit unterschiedlicher durchschnittlicher Lebenserwartung von der höheren durchschnittlichen Lebenserwartung auszugehen.
 
-### § 283a — Verhältnis zur Hauptentschädigung bei
-gleichzeitigem Bezug von Unterhaltshilfe
+### § 283a — Verhältnis zur Hauptentschädigung bei gleichzeitigem Bezug von Unterhaltshilfe
 
 (1) Wird Entschädigungsrente neben Unterhaltshilfe gewährt, gilt im Verhältnis zur Hauptentschädigung § 283 mit folgender Maßgabe:
 
@@ -1109,20 +1467,39 @@ gleichzeitigem Bezug von Unterhaltshilfe
 
 2. § 283 Abs. 1 Nr. 2 Satz 1 ist mit der Maßgabe anzuwenden, daß die Erfüllung des Anspruchs auf Hauptentschädigung über die nach Nummer 3 erfüllbaren Beträge hinaus nur durch einen vollen Verzicht auf die Entschädigungsrente ermöglicht werden kann. Wird nicht gleichzeitig auf die Weitergewährung der Unterhaltshilfe verzichtet, werden die Zahlungen an Entschädigungsrente auf den Teil des Anspruchs auf Hauptentschädigung angerechnet, der nicht nach § 278a Abs. 4 durch die Gewährung der Unterhaltshilfe vorläufig in Anspruch genommen ist.
 
-3. Ohne Rücksicht darauf, ob Unterhaltshilfe und Entschädigungsrente gezahlt werden, ruhen oder eingestellt sind, werden Ansprüche auf Hauptentschädigung, auf welche die geleisteten Zahlungen anzurechnen sind, mit dem nach § 278a Abs. 4 sich ergebenden Mindesterfüllungsbetrag erfüllt. Über den Mindesterfüllungsbetrag hinaus können die Ansprüche auf Hauptentschädigung, solange Unterhaltshilfe und Entschädigungsrente gezahlt werden oder ruhen, nur insoweit erfüllt werden, als sie die Summea)des durch die Unterhaltshilfe vorläufig in Anspruch genommenen Betrags (§ 278a Abs. 4), b)des durch die Entschädigungsrente vorläufig in Anspruch genommenen Betrags (§ 283 Abs. 1 Nr. 3) und c)des Mindesterfüllungsbetrags (§ 278a Abs. 4) des durch die Unterhaltshilfe vorläufig in Anspruch genommenen Betrags (§ 278a Abs. 4), des durch die Entschädigungsrente vorläufig in Anspruch genommenen Betrags (§ 283 Abs. 1 Nr. 3) und des Mindesterfüllungsbetrags (§ 278a Abs. 4) übersteigen.
+3. Ohne Rücksicht darauf, ob Unterhaltshilfe und Entschädigungsrente gezahlt werden, ruhen oder eingestellt sind, werden Ansprüche auf Hauptentschädigung, auf welche die geleisteten Zahlungen anzurechnen sind, mit dem nach § 278a Abs. 4 sich ergebenden Mindesterfüllungsbetrag erfüllt. Über den Mindesterfüllungsbetrag hinaus können die Ansprüche auf Hauptentschädigung, solange Unterhaltshilfe und Entschädigungsrente gezahlt werden oder ruhen, nur insoweit erfüllt werden, als sie die Summe
+
+a) des durch die Unterhaltshilfe vorläufig in Anspruch genommenen Betrags (§ 278a Abs. 4),
+
+b) des durch die Entschädigungsrente vorläufig in Anspruch genommenen Betrags (§ 283 Abs. 1 Nr. 3) und
+
+c) des Mindesterfüllungsbetrags (§ 278a Abs. 4)
+
+übersteigen.
 
 4. Bei Zuerkennung nach teilweiser Erfüllung des Anspruchs auf Hauptentschädigung (§ 283 Abs. 1 Nr. 4) ist die Entschädigungsrente von dem Betrag zu berechnen, um den der verbleibende Grundbetrag der Hauptentschädigung die in § 278 Abs. 1 bestimmten Sperrbeträge übersteigt; wurde jedoch der Anspruch auf Hauptentschädigung nicht über den Mindesterfüllungsbetrag hinaus oder nur in Höhe eines Zinszuschlags im Sinne des § 283 Abs. 1 Nr. 1 Satz 3 erfüllt, ist die Entschädigungsrente von dem Betrag zu berechnen, um den der nach § 266 Abs. 2 sich ergebende Grundbetrag die in § 278 Abs. 1 bestimmten Sperrbeträge übersteigt.
 
 (2) Das Nähere über die Erfüllung von Ansprüchen auf Hauptentschädigung neben der Weitergewährung von Unterhaltshilfe und Entschädigungsrente sowie über die Zuerkennung von Unterhaltshilfe und Entschädigungsrente nach teilweiser Erfüllung der Ansprüche auf Hauptentschädigung wird durch Rechtsverordnung bestimmt. Dabei können insbesondere auch Bestimmungen getroffen werden über die Auswirkungen vorausgegangener oder nachfolgender Erfüllung von Hauptentschädigung auf den Mindesterfüllungsbetrag, über die Reihenfolge der Anrechnung von Zahlungen an Kriegsschadenrente und Erfüllungsbeträgen auf die Hauptentschädigung sowie über die Folgen der Ausübung des Wahlrechts nach § 263 Abs. 3.
 
-### § 284 — Sonderregelung bei Verlust der beruflichen
-oder sonstigen Existenzgrundlage
+### § 284 — Sonderregelung bei Verlust der beruflichen oder sonstigen Existenzgrundlage
+
+(1) Ist ein Schaden durch Verlust der beruflichen oder sonstigen Existenzgrundlage festgestellt und wirkt sich dieser Verlust noch aus, so wird als Entschädigungsrente gewährt
+
+| bei Durchschnittsjahreseinkünften nach § 239 | monatliche Entschädigungsrente |
+| --- | --- |
+| von 2.000 bis 4.000 RM | 16 EUR |
+| von 4.001 bis 6.500 RM | 26 EUR |
+| von 6.501 bis 9.000 RM | 36 EUR |
+| von 9.001 bis 12.000 RM | 44 EUR |
+| über 12.000 RM | 52 EUR |
 
 (2) Der Satz der monatlichen Entschädigungsrente erhöht sich um 50 vom Hundert, wenn mit dem Verlust der beruflichen oder sonstigen Existenzgrundlage der Verlust von aufschiebend bedingten privatrechtlichen Versorgungsansprüchen verbunden war; Voraussetzung ist,
 
 1. daß die Bedingung im Erreichen einer Altersgrenze oder im Eintritt der Erwerbsunfähigkeit bestand und
 
 2. daß ein Anspruch auf Versorgung nach dem Gesetz zur Regelung der Rechtsverhältnisse der unter Artikel 131 des Grundgesetzes fallenden Personen vom 11. Mai 1951 (Bundesgesetzbl. I S. 307) in der Fassung der dazu ergangenen Änderungsgesetze nicht besteht.
+
+In den Fällen des Satzes 1 wird Entschädigungsrente auch dann gewährt, wenn der Geschädigte nach dem 31. Dezember 1889 (eine Frau nach dem 31. Dezember 1894), aber vor dem 1. Januar 1907 (eine Frau vor dem 1. Januar 1912) geboren oder spätestens am 31. Dezember 1971 erwerbsunfähig im Sinne des § 265 Abs. 1 geworden ist.
 
 (3) Erhält der Berechtigte Unterhaltshilfe, so gelten von den nach den Absätzen 1 und 2 sich ergebenden Beträgen 16 Euro als durch die Unterhaltshilfe abgegolten.
 
@@ -1182,9 +1559,15 @@ Der Anspruch wird dem Berechtigten nach Höhe und Dauer zuerkannt.
 
 (1) Personen, die Vertreibungsschäden, Kriegssachschäden oder Ostschäden geltend machen können, kann, wenn sie die Voraussetzungen für die Gewährung sowohl von Kriegsschadenrente als auch von Aufbaudarlehen nach § 254 Abs. 1 erfüllen, nach ihrer Wahl entweder Kriegsschadenrente oder ein Aufbaudarlehen nach § 254 Abs. 1 gewährt werden. Sind auf ein solches Aufbaudarlehen oder auf ein Darlehen zum Existenzaufbau nach § 44 des Soforthilfegesetzes oder nach den Vorschriften des Flüchtlingssiedlungsgesetzes an den Berechtigten oder seinen Ehegatten bereits Leistungen bewirkt worden, kann
 
-1. Kriegsschadenrente nur gewährt werden, wenna)die auf das Darlehen bewirkten Leistungen zurückerstattet sind oder die Zurückerstattung durch einen Dritten sichergestellt ist oder b)bei Gewährung von Kriegsschadenrente die nicht zurückerstatteten Darlehensbeträge mit dem Anspruch auf Nachzahlung oder auf laufende Zahlungen von Kriegsschadenrente für einen Zeitraum von insgesamt höchstens 12 Monaten voll verrechnet werden könnten und der Berechtigte mit dieser Verrechnung einverstanden ist, die auf das Darlehen bewirkten Leistungen zurückerstattet sind oder die Zurückerstattung durch einen Dritten sichergestellt ist oder bei Gewährung von Kriegsschadenrente die nicht zurückerstatteten Darlehensbeträge mit dem Anspruch auf Nachzahlung oder auf laufende Zahlungen von Kriegsschadenrente für einen Zeitraum von insgesamt höchstens 12 Monaten voll verrechnet werden könnten und der Berechtigte mit dieser Verrechnung einverstanden ist,
+1. Kriegsschadenrente nur gewährt werden, wenn
+
+a) die auf das Darlehen bewirkten Leistungen zurückerstattet sind oder die Zurückerstattung durch einen Dritten sichergestellt ist oder
+
+b) bei Gewährung von Kriegsschadenrente die nicht zurückerstatteten Darlehensbeträge mit dem Anspruch auf Nachzahlung oder auf laufende Zahlungen von Kriegsschadenrente für einen Zeitraum von insgesamt höchstens 12 Monaten voll verrechnet werden könnten und der Berechtigte mit dieser Verrechnung einverstanden ist,
 
 2. Unterhaltshilfe allein auch dann gewährt werden, wenn die Voraussetzungen der Nummer 1 nicht erfüllt sind, aber glaubhaft gemacht ist, daß die Ansprüche auf Hauptentschädigung, die sich für die Schäden des unmittelbar Geschädigten und seines nach § 266 Abs. 2 Satz 2 zu berücksichtigenden Ehegatten ergeben, die nicht zurückerstatteten Darlehensbeträge mindestens um die in § 278 Abs. 1 bestimmten Beträge übersteigen.
+
+Ist die Schaffung oder Sicherung der Lebensgrundlage nicht erreicht worden, weil ein landwirtschaftliches Pachtverhältnis ausgelaufen oder der Empfänger des Darlehens verstorben ist oder es ihm durch schwere körperliche oder geistige Gebrechen vorzeitig unmöglich gemacht wurde, selbst oder mit Hilfe seiner Angehörigen das Vorhaben fortzuführen, kann unter den Voraussetzungen des § 273 Abs. 5 Nr. 1 Unterhaltshilfe auf Lebenszeit mit der Maßgabe zuerkannt werden, daß der Auszahlungsbetrag der Unterhaltshilfe um die auf das Darlehen zu leistenden Zins- und Tilgungsbeträge so lange gekürzt wird, bis die Summe der Kürzungsbeträge den nicht zurückerstatteten Darlehensbetrag erreicht; der Kürzungsbetrag darf den Betrag nicht übersteigen, der sich nach § 278a Abs. 6 Nr. 1 Satz 4 ergeben würde, wenn im Zeitpunkt der Darlehensgewährung ein Anspruch auf Hauptentschädigung erfüllt worden wäre. Das Nähere über den Zeitpunkt der Zuerkennung und den Beginn der Zahlung von Unterhaltshilfe, über die Höhe des Kürzungsbetrags sowie über das Zusammentreffen mit der Kürzung der Unterhaltshilfe nach § 278a Abs. 6 wird durch Rechtsverordnung bestimmt.
 
 (2) Der Berechtigte, der zunächst Kriegsschadenrente gewählt hatte (Absatz 1), kann nachträglich ein Aufbaudarlehen nach § 254 Abs. 1 beantragen; die Zahlung der Kriegsschadenrente ist in diesem Fall spätestens sechs Monate nach Gewährung des Aufbaudarlehens einzustellen.
 
@@ -1216,8 +1599,7 @@ Der Anspruch wird dem Berechtigten nach Höhe und Dauer zuerkannt.
 
 (7) (weggefallen)
 
-## Fünfter Titel: Vorschriften für die Zahlung der
-Kriegsschadenrente nach dem 31. Dezember 2005
+## Fünfter Titel: Vorschriften für die Zahlung der Kriegsschadenrente nach dem 31. Dezember 2005
 
 ### § 292a — Bestimmungen zur Unterhaltshilfe und Entschädigungsrente
 
@@ -1277,6 +1659,8 @@ Der Anspruch auf Hausratentschädigung kann vererbt, übertragen und verpfändet
 
 - bei Einkünften über 6.500 RM jährlich oder einem höheren Vermögen als 40.000 RM 930 Euro.
 
+Führte ein unverheirateter Geschädigter keinen Haushalt mit überwiegend eigener Einrichtung, war er aber im Zeitpunkt der Schädigung Eigentümer von Möbeln für mindestens einen Wohnraum, so treten an die Stelle der Entschädigungsbeträge nach Satz 1 die Entschädigungsbeträge von 210 Euro, 310 Euro und 360 Euro.
+
 (2) Ist der unmittelbar Geschädigte verstorben, so gilt § 247 entsprechend.
 
 (3) Zu den in den Absätzen 1 und 2 genannten Entschädigungsbeträgen werden nach dem Familienstand des Geschädigten am 1. April 1952 die folgenden Zuschläge gewährt:
@@ -1286,6 +1670,8 @@ Der Anspruch auf Hausratentschädigung kann vererbt, übertragen und verpfändet
 2. für jeden weiteren, zum Haushalt des Geschädigten gehörenden und von ihm wirtschaftlich abhängigen Familienangehörigen, sofern dieser nicht selbst entschädigungsberechtigt ist, 80 Euro,
 
 3. für das dritte und jedes weitere nach Nummer 2 berücksichtigte Kind bis zur Vollendung des 18. Lebensjahres weitere je 80 Euro.
+
+Die Zuschläge werden auch für Familienangehörige gewährt, die nach dem 1. April 1952 unter den Voraussetzungen des § 230 Abs. 2 Nr. 1 bis 4 in den Haushalt des Geschädigten aufgenommen worden sind. Die Zuschläge werden für eine Person nur einmal gewährt; sie werden nicht für den Ehegatten gewährt, der selbst Anspruch auf Hausratentschädigung hat.
 
 ### § 296 — Anrechnung früherer Zahlungen
 
@@ -1307,7 +1693,9 @@ Die Reihenfolge der Erfüllung der Ansprüche bestimmt sich unter Berücksichtig
 
 1. daß sie durch die Schädigung den notwendigen Wohnraum verloren haben und
 
-2. a)daß sie sich ausreichende Wohnmöglichkeit überhaupt noch nicht oder noch nicht an ihrem gegenwärtigen oder zukünftigen Arbeitsort beschaffen konnten oder b)daß ihre bisherige Wohnung im Falle des Freiwerdens mit Einwilligung des Verfügungsberechtigten einem noch nicht ausreichend untergebrachten Geschädigten im Sinne des Buchstaben a zur Verfügung stehen wird. daß sie sich ausreichende Wohnmöglichkeit überhaupt noch nicht oder noch nicht an ihrem gegenwärtigen oder zukünftigen Arbeitsort beschaffen konnten oder daß ihre bisherige Wohnung im Falle des Freiwerdens mit Einwilligung des Verfügungsberechtigten einem noch nicht ausreichend untergebrachten Geschädigten im Sinne des Buchstaben a zur Verfügung stehen wird.
+2. a) daß sie sich ausreichende Wohnmöglichkeit überhaupt noch nicht oder noch nicht an ihrem gegenwärtigen oder zukünftigen Arbeitsort beschaffen konnten oder
+
+b) daß ihre bisherige Wohnung im Falle des Freiwerdens mit Einwilligung des Verfügungsberechtigten einem noch nicht ausreichend untergebrachten Geschädigten im Sinne des Buchstaben a zur Verfügung stehen wird.
 
 (2) Unter den Voraussetzungen des Absatzes 1 kann Wohnraumhilfe ferner Personen gewährt werden, die Leistungen nach den §§ 301, 301a erhalten können, Sowjetzonenflüchtlingen und Vertriebenen jedoch nur insoweit, als sie vor dem 1. Februar 1953 aufgenommen worden sind.
 
@@ -1345,6 +1733,8 @@ Die Mittel sind so einzusetzen, daß der Bau einer möglichst großen Zahl von W
 
 2. über die Voraussetzungen und den Umfang der Leistungen (Absatz 3) in Anlehnung an die Vorschriften, die für vergleichbare Leistungen an Geschädigte im Sinne dieses Gesetzes gelten.
 
+Die Gewährung der besonderen laufenden Beihilfe ist in entsprechender Anwendung des § 301a Abs. 3 für solche Geschädigte vorzusehen, bei denen Voraussetzungen vorliegen, die den in § 273 Abs. 5 Nr. 1 und 2 sowie Abs. 6 Nr. 1 und 2 bezeichneten Voraussetzungen vergleichbar sind. Die Gewährung der Beihilfe zur Beschaffung von Hausrat kann von einer Einkommensgrenze abhängig gemacht werden.
+
 (5) Personen, die zu dem in der Rechtsverordnung (Absatz 4) bestimmten Personenkreis gehören, können bei Anwendung des § 259 Abs. 1 als Arbeitnehmer berücksichtigt werden.
 
 ### § 301a — Leistungen an Sowjetzonenflüchtlinge
@@ -1358,6 +1748,8 @@ Die Mittel sind so einzusetzen, daß der Bau einer möglichst großen Zahl von W
 1. in Anlehnung an die Grundsätze des § 5 und des § 7 Abs. 5 des Beweissicherungs- und Feststellungsgesetzes bestimmt werden, daß nach dem 31. Dezember 1944 bezogene Einkünfte oder nach diesem Zeitpunkt erworbene Wirtschaftsgüter ganz oder teilweise unberücksichtigt bleiben,
 
 2. die Umrechnung für nach dem 23. Juni 1948 bezogene Einkünfte geregelt werden.
+
+Ist die Ermittlung eines Grundbetrags erforderlich, so ist sie nach den Grundsätzen zu regeln, die für die Berechnung der Hauptentschädigung für Zonenschäden gelten.
 
 (4) § 301 Abs. 3 Satz 4 gilt entsprechend.
 
@@ -1475,8 +1867,7 @@ Die zur Durchführung der Vorschriften des Dritten Teils dieses Gesetzes erforde
 
 (5) Für die Erteilung eines Erbscheins, einschließlich des vorangegangenen Verfahrens, wird eine Gebühr nicht erhoben, wenn der Erbschein nur für Zwecke des Lastenausgleichs verwendet werden soll. Dies gilt nicht für die Abnahme der eidesstattlichen Versicherung nach § 352 Absatz 3 Satz 3 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit. Ein nach Satz 1 gebührenfrei erteilter Erbschein kann auch in Verfahren verwendet werden, die der Rückgabe, Freigabe oder Entschädigung weggenommener Wirtschaftsgüter dienen.
 
-## Zwölfter Abschnitt: Verwaltung der
-Mittel für den Lastenausgleich
+## Zwölfter Abschnitt: Verwaltung der Mittel für den Lastenausgleich
 
 ### § 318
 
@@ -1506,6 +1897,15 @@ Mittel für den Lastenausgleich
 
 (1) Für die Gewährung von Aufbaudarlehen sind im Rechnungsjahr 1957 höchstens 650 Millionen Deutsche Mark bereitzustellen. Dieser Höchstbetrag ermäßigt sich in den Rechnungsjahren 1958 bis 1965 jeweils um 72 Millionen Deutsche Mark. Im Rechnungsjahr 1965 wird zusätzlich ein einmaliger Betrag von 200 Millionen Deutsche Mark bereitgestellt. In den Rechnungsjahren 1966 bis 1974 kann unbeschadet des Absatzes 8 ein Betrag von je 100 Millionen Deutsche Mark bereitgestellt werden.
 
+(2) Für Zwecke der Wohnraumhilfe (§§ 298 bis 300) sind die Erträge aus der Hypothekengewinnabgabe (§§ 91ff) bereitzustellen; die Mittel werden den Ländern darlehensweise zur Verfügung gestellt. In den auf das Rechnungsjahr 1956 folgenden 10 Rechnungsjahren ermäßigt sich der Betrag jeweils um 10 vom Hundert des nach Satz 1 bereitzustellenden Betrags. Bei der Berechnung des Ertrags aus der Hypothekengewinnabgabe nach Satz 1 werden Beträge, die auf Grund der vorzeitigen Ablösung der Hypothekengewinnabgabe aufkommen, je mit fünf vom Hundert als Ertrag des Ablösungsjahres und der 19 folgenden Rechnungsjahre angesetzt. Erträge der Hypothekengewinnabgabe, die hiernach im Jahr der Ablösung nicht für Zwecke der Wohnraumhilfe bereitzustellen sind, sind zusätzlich zu den nach Absatz 1 bereitzustellenden Mitteln als Aufbaudarlehen für den Wohnungsbau nach § 254 Abs. 2 und 3 bereitzustellen; dies gilt letztmals für Ablösungsbeträge, die in den Erträgen der Hypothekengewinnabgabe des Rechnungsjahres 1962 enthalten sind. Von dem nach den Sätzen 1 bis 3 sich ergebenden Betrag sind zusätzlich zu den nach Absatz 1 bereitzustellenden Mitteln für die Gewährung von Aufbaudarlehen für den Wohnungsbau bereitzustellen
+
+| im Rechnungsjahr 1963 | 50.000.000 DM, |
+| --- | --- |
+| im Rechnungsjahr 1964 | 40.000.000 DM, |
+| im Rechnungsjahr 1965 | 30.000.000 DM; |
+
+der Präsident des Bundesausgleichsamtes kann nach Maßgabe des § 319 Abs. 1 bestimmen, daß der verbleibende Betrag teilweise, höchstens jedoch mit 50 vom Hundert, ebenfalls zusätzlich für die Gewährung von Aufbaudarlehen für den Wohnungsbau bereitgestellt wird. Er wird gleichzeitig ermächtigt, in den Jahren 1962 bis 1964 einem jeweils über die verfügbaren Mittel hinausgehenden dringenden Bedarf an Aufbaudarlehen für den Wohnungsbau im Vorgriff auf die in den Jahren 1963 bis 1965 vorgesehenen zusätzlichen Bereitstellungen Rechnung zu tragen.
+
 (3) Für die Gewährung von Arbeitsplatzdarlehen sind vom Beginn des Rechnungsjahres 1957 ab Mittel nicht mehr bereitzustellen.
 
 (4) Für den Härtefonds (§§ 301, 301a) werden Mittel des Ausgleichsfonds vorbehaltlich des Absatzes 8 bis zum 31. Dezember 1965, Mittel für Aufbaudarlehen darüber hinaus auch für die in Absatz 1 Satz 4 bezeichneten Rechnungsjahre bereitgestellt; der jährlich bereitzustellende Betrag darf 100 Millionen Deutsche Mark nicht übersteigen. Für sonstige Förderungsmaßnahmen nach § 302 werden Mittel bis zum 31. März 1963 bereitgestellt. Über diesen Zeitpunkt hinaus werden vorbehaltlich des Absatzes 8 bis zum 31. Dezember 1965 Mittel zur Gewährung von Ausbildungshilfe bereitgestellt für Fälle, in denen die Ausbildung vor dem 1. April 1963 begonnen wurde, sowie für Personen, die nach dem 31. Dezember 1956 dadurch antragsberechtigt wurden, daß sie ihren ständigen Aufenthalt im Geltungsbereich des Grundgesetzes einschließlich Berlin (West) genommen haben.
@@ -1525,6 +1925,8 @@ Mittel für den Lastenausgleich
 3. für die Gewährung von laufender Beihilfe nach §§ 301, 301a,
 
 4. für die Gewährung von Leistungen nach § 301b.
+
+Der für die bezeichneten Leistungen mit Ausnahme der laufenden Beihilfe und der Beihilfe zur Beschaffung von Hausrat nach §§ 301, 301a bereitzustellende Betrag darf 5 Millionen Euro jährlich nicht übersteigen.
 
 ### § 324
 
@@ -1558,15 +1960,19 @@ Mittel für den Lastenausgleich
 
 (1) Der Antragsteller kann sich im Verfahren vor den Ausgleichsbehörden und den Beschwerdeausschüssen vertreten lassen; jedoch kann sein persönliches Erscheinen angeordnet werden. Wer nicht geschäftsmäßig die Vertretung von Geschädigten vor den Ausgleichsbehörden und den Beschwerdeausschüssen übernimmt, kann zurückgewiesen werden, wenn es ihm an der Fähigkeit zum geeigneten schriftlichen oder mündlichen Vortrag mangelt; dasselbe gilt für Personen, welche die Vertretung für Verbände (Absatz 2 Nr. 3) ausüben. Personen, die als Angehörige der Ausgleichsbehörden, der Beschwerdeausschüsse, der Heimatauskunftstellen (§ 24 des Feststellungsgesetzes), der Auskunftstellen (§ 28 des Beweissicherungs- und Feststellungsgesetzes) oder der bei diesen gebildeten Kommissionen tätig waren, dürfen während eines Zeitraumes von drei Jahren nach Beendigung dieser Tätigkeit nicht für Auftraggeber tätig werden, mit deren Angelegenheiten sie innerhalb der letzten drei Jahre vor Beendigung materiell befaßt waren.
 
-(2) Zur geschäftsmäßigen Vertretung vor den Ausgleichsbehörden und den Beschwerdeausschüssen sind neben Rechtsanwälten und den auf Grund des Rechtsberatungsgesetzes vom 13. Dezember 1935 (Reichsgesetzbl. I S. 1478), zuletzt geändert durch das Außenwirtschaftsgesetz vom 28. April 1961 (Bundesgesetzbl. I S. 481), befugten Personen und Vereinigungen nur zugelassen
+(2) Zur geschäftsmäßigen Vertretung vor den Ausgleichsbehörden und den Beschwerdeausschüssen sind neben Rechtsanwälten zugelassen:
 
-1. die in Artikel 1 § 3 des Rechtsberatungsgesetzes bezeichneten Behörden, Körperschaften und Personen, soweit die Vertretung zu ihrem Aufgabenbereich gehört,
+1. Personen und Gesellschaften, soweit sie nach § 3 Satz 1 oder § 4c Absatz 2 des Steuerberatungsgesetzes zur Hilfeleistung in Steuersachen befugt sind, sowie Verwahrer und Verwalter fremden oder zu treuen Händen oder zu Sicherungszwecken übereigneten Vermögens, soweit sie hinsichtlich dieses Vermögens nach § 4e des Steuerberatungsgesetzes zur Hilfeleistung in Steuersachen befugt sind,
 
-2. Personen und Gesellschaften, soweit sie auf Grund von § 3 und § 4 Nr. 1, 2 und 4 des Steuerberatungsgesetzes geschäftsmäßig Hilfe in Steuersachen leisten dürfen,
+2. von den zuständigen obersten Bundesbehörden oder den Landesregierungen anerkannte Verbände, deren Zweck nicht auf einen wirtschaftlichen Geschäftsbetrieb gerichtet ist, sofern die Verbände ihre Mitglieder unentgeltlich vertreten und die Vertretung in unter den Dritten Teil dieses Gesetzes fallenden Angelegenheiten zu ihren satzungsmäßigen Aufgaben gehört; diesen Verbänden kann die Vertretung durch den Leiter des Landesausgleichsamtes untersagt werden,
 
-3. von den zuständigen obersten Bundesbehörden oder den Landesregierungen anerkannte Verbände, deren Zweck nicht auf einen wirtschaftlichen Geschäftsbetrieb gerichtet ist, sofern die Verbände ihre Mitglieder unentgeltlich vertreten und die Vertretung in unter den Dritten Teil dieses Gesetzes fallenden Angelegenheiten zu ihren satzungsmäßigen Aufgaben gehört; diesen Verbänden kann die Vertretung durch den Leiter des Landesausgleichsamtes untersagt werden,a)wenn die Vertretung ganz oder überwiegend von Personen ausgeübt wird, denen die Zulassung nach den §§ 4 bis 8 der 1. Ausführungsverordnung zum Rechtsberatungsgesetz vom 13. Dezember 1935 (Reichsgesetzbl. I S. 1481) zu versagen wäre, und wenn gerügte Mängel in dieser Hinsicht nicht in angemessener Zeit abgestellt werden, b)wenn ihre Rechtsform zur Umgehung der erforderlichen Zulassung mißbraucht wird, c)wenn sie für ihre rechtsbesorgende Tätigkeit Werbung treiben, es sei denn, daß es sich nur um Hinweise handelt, die für ihre Mitglieder bestimmt sind. wenn die Vertretung ganz oder überwiegend von Personen ausgeübt wird, denen die Zulassung nach den §§ 4 bis 8 der 1. Ausführungsverordnung zum Rechtsberatungsgesetz vom 13. Dezember 1935 (Reichsgesetzbl. I S. 1481) zu versagen wäre, und wenn gerügte Mängel in dieser Hinsicht nicht in angemessener Zeit abgestellt werden, wenn ihre Rechtsform zur Umgehung der erforderlichen Zulassung mißbraucht wird, wenn sie für ihre rechtsbesorgende Tätigkeit Werbung treiben, es sei denn, daß es sich nur um Hinweise handelt, die für ihre Mitglieder bestimmt sind.
+a) wenn die Vertretung ganz oder überwiegend von Personen ausgeübt wird, denen nach § 12 Absatz 1 Nummer 1 des Rechtsdienstleistungsgesetzes eine Registrierung zu versagen wäre, und wenn gerügte Mängel in dieser Hinsicht nicht in angemessener Zeit abgestellt werden,
 
-(3) Die in Absatz 2 Nr. 1 bis 3 genannten Behörden, Körperschaften, Personen und Verbände sind, soweit sie zur geschäftsmäßigen Vertretung vor den Ausgleichsbehörden und den Beschwerdeausschüssen zugelassen sind, auch zur geschäftsmäßigen Rechtsberatung in den unter den Dritten Teil dieses Gesetzes fallenden Angelegenheiten befugt.
+b) wenn ihre Rechtsform zur Umgehung der erforderlichen Zulassung missbraucht wird,
+
+c) wenn sie für ihre rechtsbesorgende Tätigkeit Werbung treiben, es sei denn, dass es sich nur um Hinweise handelt, die nur für ihre Mitglieder bestimmt sind.
+
+(3) Die in Absatz 2 genannten Personen, Gesellschaften und Verbände sind, soweit sie zur geschäftsmäßigen Vertretung vor den Ausgleichsbehörden und den Beschwerdeausschüssen zugelassen sind, auch zur geschäftsmäßigen Rechtsberatung in den unter den Dritten Teil dieses Gesetzes fallenden Angelegenheiten befugt.
 
 (4) (aufgehoben)
 
@@ -1599,6 +2005,8 @@ Die Angehörigen der Ausgleichsbehörden, der Beschwerdeausschüsse, der Heimata
 3. Beweismittel zu bezeichnen und auf Verlangen der Ausgleichsbehörde Beweisurkunden vorzulegen oder ihrer Vorlage zuzustimmen,
 
 4. auf Verlangen der Ausgleichsbehörde sich ärztlichen Untersuchungsmaßnahmen zu unterziehen, soweit diese für die Entscheidung über die Leistung erforderlich und für den Betroffenen zumutbar sind.
+
+Die §§ 289, 342 Abs. 2 Satz 2 und § 349 Abs. 5 Satz 3 bleiben unberührt. Satz 1 gilt entsprechend für die Rückforderung zuviel gezahlter Leistungen.
 
 (2) Die nach Absatz 1 verpflichteten Personen sind auf ihre Mitwirkungspflichten hinzuweisen.
 
@@ -1662,8 +2070,7 @@ Im Verfahren vor den Verwaltungsgerichten gelten die für diese Gerichte maßgeb
 
 (weggefallen)
 
-## Zweiter Titel: Verfahren bei Hauptentschädigung,
-Kriegsschadenrente und Hausratentschädigung
+## Zweiter Titel: Verfahren bei Hauptentschädigung, Kriegsschadenrente und Hausratentschädigung
 
 ### § 335 — Bescheid
 
@@ -1733,6 +2140,8 @@ Wenn jemand ohne Verschulden verhindert war, im Verfahren vor den Ausgleichsbeh�
 
 2. nachträglich ein Schaden ganz oder teilweise ausgeglichen wird.
 
+Der Geschädigte ist verpflichtet, Gründe, die hiernach zur Wiederaufnahme des Verfahrens führen, anzuzeigen; § 289 Abs. 3 gilt entsprechend. Die Leistungen und Vergünstigungen nach den Nummern 1 und 2 sind durch Neuberechnung und im Falle einer Überzahlung durch Rückforderung zu berücksichtigen. § 349 Abs. 5 Satz 4 und 5 gilt entsprechend.
+
 (3) Abweichend von Absatz 2 ist das Verfahren nicht wiederaufzunehmen, wenn nach dem 31. Dezember 1989 ein Schaden ganz oder teilweise ausgeglichen wird. Leistungen und Vergünstigungen nach Absatz 2 Nr. 2 sind durch Rückforderung der gewährten Ausgleichsleistungen nach Maßgabe des § 349 zu berücksichtigen.
 
 ### § 343 — Erlöschen, Einstellung und Rückforderung der Kriegsschadenrente
@@ -1751,10 +2160,7 @@ Wenn jemand ohne Verschulden verhindert war, im Verfahren vor den Ausgleichsbeh�
 
 Im Verfahren nach dem Feststellungsgesetz und im Feststellungsverfahren nach dem Beweissicherungs- und Feststellungsgesetz sind Rechtsbehelfe nicht gegeben, wenn auch bei erfolgreicher Durchführung des Verfahrens über den Rechtsbehelf höhere Ausgleichsleistungen nach den Vorschriften dieses Gesetzes nicht gewährt werden können.
 
-## Dritter Titel: Verfahren bei Erfüllung
-von Ansprüchen auf Hauptentschädigung und Hausratentschädigung
-sowie bei Eingliederungsdarlehen, Härteleistungen
-und auf Grund sonstiger Förderungsmaßnahmen
+## Dritter Titel: Verfahren bei Erfüllung von Ansprüchen auf Hauptentschädigung und Hausratentschädigung sowie bei Eingliederungsdarlehen, Härteleistungen und auf Grund sonstiger Förderungsmaßnahmen
 
 ### § 345 — Grundsatzregelung
 
@@ -1770,8 +2176,7 @@ und auf Grund sonstiger Förderungsmaßnahmen
 
 (2) Der Präsident des Bundesausgleichsamtes kann nach Maßgabe des § 319 Abs. 2 Satz 1 ferner bestimmen, daß bei Erfüllung von Ansprüchen auf Hauptentschädigung (§ 252) von der Anhörung des Ausgleichsausschusses abgesehen wird, sofern die Entscheidung sich aus allgemein festgelegten objektiven Maßstäben ergibt.
 
-## Vierter Titel: Verfahren bei der
-Wohnraumhilfe
+## Vierter Titel: Verfahren bei der Wohnraumhilfe
 
 ### § 347 — Entscheidung des Ausgleichsausschusses
 
@@ -1811,8 +2216,7 @@ Auf den Antrag auf Wohnraumhilfe entscheidet der Leiter des Ausgleichsamtes, ob 
 
 Ausgleichsleistungen werden nicht zurückgefordert, solange der auf den jeweiligen Rückzahlungspflichtigen entfallende Rückforderungsbetrag 50 Euro unterschreitet.
 
-## Fünfzehnter Abschnitt: Sonstige und
-Überleitungsvorschriften
+## Fünfzehnter Abschnitt: Sonstige und Überleitungsvorschriften
 
 ### § 350 — Ehrenamtliche Mitarbeit
 
@@ -1848,8 +2252,7 @@ Ausgleichsleistungen werden nicht zurückgefordert, solange der auf den jeweilig
 
 (2) Die nach Fälligkeit eines Rückforderungsanspruchs für die Verwaltung der Forderung durch die Kreditanstalt für Wiederaufbau entstehenden Auslagen trägt der Rückzahlungsverpflichtete.
 
-### § 350d — Abgabe und Entgegennahme von Erklärungen für
-den Bund
+### § 350d — Abgabe und Entgegennahme von Erklärungen für den Bund
 
 (1) Hat der Präsident des Bundesausgleichsamtes Ausgleichsbehörden, Geldinstitute oder sonstige Stellen für zuständig bestimmt, Darlehen oder sonstige Forderungen des Bundes, die sich im Zusammenhang mit der Gewährung oder Überzahlung von Ausgleichsleistungen (§ 4) ergeben, zu verwalten, so sind diese Stellen ermächtigt, rechtswirksame Erklärungen über dingliche Rechte, die für den Bund im Grundbuch oder Schiffsregister eingetragen sind oder werden, insbesondere über deren Begründung, Änderung oder Löschung, entgegenzunehmen oder abzugeben.
 
@@ -1865,6 +2268,8 @@ Die Kosten des Bundesausgleichsamtes trägt der Bund.
 
 ### (XXXX) §§ 352 bis 357
 
+(Die Vorschriften sind überholt.)
+
 ### § 358 — Sondervorschriften für Berlin
 
 Die Vorschriften des Dritten Teils dieses Gesetzes gelten in Berlin (West) mit folgender Maßgabe:
@@ -1873,10 +2278,31 @@ Die Vorschriften des Dritten Teils dieses Gesetzes gelten in Berlin (West) mit f
 
 2. Bei der Anwendung des § 249 Abs. 3 Satz 3 tritt, soweit die Ermäßigung der Vermögensabgabe nach § 84 Abs. 4 auf Vermögen in Berlin (West) entfällt, an die Stelle
 
+| des Zeitwerts von | der Zeitwert von |
+| --- | --- |
+| 50 vom Hundert | 16 vom Hundert, |
+| 54 vom Hundert | 18 vom Hundert, |
+| 58 vom Hundert | 19 vom Hundert, |
+| 60 vom Hundert | 20 vom Hundert, |
+| 62 vom Hundert | 21 vom Hundert, |
+| 66 vom Hundert | 22 vom Hundert, |
+| 71 vom Hundert | 23 vom Hundert, |
+| 75 vom Hundert | 25 vom Hundert, |
+| 79 vom Hundert | 26 vom Hundert. |
+
+3. An Stelle der in § 259 Abs. 2 geforderten fünf Dauerarbeitsplätze genügen in Berlin (West) drei Dauerarbeitsplätze.
+
+4. An die Stelle der in § 352 Abs. 2 genannten Behörden treten die Dienststellen für Hausrathilfe und Kriegsschäden sowie ein beim Senator für Finanzen gebildetes Landesamt für Soforthilfe.
+
+5. § 353 Nr. 1 und 2 gilt entsprechend für die Verfahren, die auf Grund des Hausrathilfegesetzes vom 22. November 1951 (Gesetz- und Verordnungsblatt für Berlin S. 1117) bei den Dienststellen für Hausrathilfe und Kriegsschäden sowie den beim Senator für Finanzen gebildeten Beschwerdeausschüssen anhängig sind.
+
+6. § 354 Abs. 1 gilt von dem Zeitpunkt ab, an dem das Gesetz in Berlin (West) in Kraft tritt, entsprechend für den auf Grund von Artikel III § 11 des Ersten Gesetzes über die Neuordnung der Vermögensbesteuerung in Berlin vom 29. Dezember 1950 (Verordnungsblatt für Berlin 1951 I S. 26) gebildeten Soforthilfe-Sonderstock.
+
+7. Die Ermächtigung des § 357 gilt entsprechend für die Vorschriften des Hausrathilfegesetzes in Berlin (West).
+
 ## Vierter Teil: Gemeinsame Schlußvorschriften
 
-### § 359 — Nichtberücksichtigung von Schäden und Verlusten,
-Rückerstattungsfälle
+### § 359 — Nichtberücksichtigung von Schäden und Verlusten, Rückerstattungsfälle
 
 (1) Schäden und Verluste an Vermögensgegenständen, die in Ausnutzung von Maßnahmen der nationalsozialistischen Gewaltherrschaft erworben worden sind, können weder einen Anspruch auf Ausgleichsleistungen begründen noch bei Festsetzung der Vermögensabgabe berücksichtigt werden. Das Nähere wird durch Rechtsverordnung bestimmt.
 
@@ -1916,8 +2342,7 @@ Soweit in einem Verfahren der richterlichen Vertragshilfe oder in einem diesem e
 
 (2) Nach Erlaß des Einstellungsbeschlusses kann auch der Gläubiger den Antrag auf Einleitung des Vertragshilfeverfahrens stellen.
 
-### § 363 — Schutz gegen Inanspruchnahme aus Leistungen der Sozialhilfe
-oder Grundsicherung für Arbeitsuchende
+### § 363 — Schutz gegen Inanspruchnahme aus Leistungen der Sozialhilfe oder Grundsicherung für Arbeitsuchende
 
 Ist der Unterhaltsanspruch eines Unterhaltsberechtigten, dem Sozialhilfe nach dem Zwölften Buch Sozialgesetzbuch gewährt worden ist oder dem Leistungen zur Sicherung des Lebensunterhalts nach dem Zweiten Buch Sozialgesetzbuch gewährt worden sind, auf den Träger der Sozialhilfe oder auf die Agentur für Arbeit übergegangen, darf wegen dieses Anspruchs die Zwangsvollstreckung gegen den Unterhaltsverpflichteten nicht betrieben werden, wenn dieser Vertriebener oder Kriegssachgeschädigter ist und wenn durch die Zwangsvollstreckung die Neubegründung oder Sicherung seiner Existenz gefährdet würde.
 
@@ -1943,8 +2368,9 @@ Ist der Unterhaltsanspruch eines Unterhaltsberechtigten, dem Sozialhilfe nach de
 
 ### (XXXX) §§ 368 bis 372
 
-### § 373 — Übergangsvorschrift aus Anlass des Gesetzes
-zur Änderung und Bereinigung des Lastenausgleichsrechts
+(Die Vorschriften sind überholt.)
+
+### § 373 — Übergangsvorschrift aus Anlass des Gesetzes zur Änderung und Bereinigung des Lastenausgleichsrechts
 
 Die mit den Artikeln 2 und 4 bis 8 des Gesetzes zur Änderung und Bereinigung des Lastenausgleichsrechts vom 21. Juni 2006 (BGBl. I S. 1323) aufgehobenen Vorschriften finden in Verfahren nach diesem Gesetz, dem Feststellungsgesetz, dem Beweissicherungs- und Feststellungsgesetz sowie dem Reparationsschädengesetz weiter Anwendung, wenn sie erst nach dem 1. Juli 2006 abgeschlossen werden. Dies gilt auch für Verfahren über die Änderung von Entscheidungen, die Wiederaufnahme von Verfahren sowie die Rückforderung von Leistungen, insbesondere infolge Schadensausgleichs. Vergleiche, wie in § 332 Abs. 4 vorgesehen, sind zulässig.
 
@@ -1954,10 +2380,26 @@ Dieses Gesetz und die auf Grund dieses Gesetzes ergehenden Rechtsverordnungen, a
 
 ### § 375
 
-(Inkrafttreten) *)
+(Inkrafttreten) *) -----
 
-*) Gemäß Anlage I Kapitel II Sachgebiet D Abschnitt III Nr. 4 des Einigungsvertrages vom 31. August 1990 in Verbindung mit Artikel 1 des Gesetzes vom 23. September 1990 (BGBl. 1990 II S. 885, 920) und in Verbindung mit Artikel 1 Nr. 3 des Gesetzes vom 20. Dezember 1991 (BGBl. I S. 2270) ist das Lastenausgleichsgesetz in dem in Artikel 3 des Einigungsvertrages genannten Gebiet mit folgenden Maßgaben in Kraft getreten:a)In dem in Artikel 3 des Vertrages genannten Gebiet ist § 230 Abs. 2 Nr. 1 nur anzuwenden auf Personen, die nach dem Wirksamwerden des Beitritts und vor dem 1. Januar 1993 ihren ständigen Aufenthalt in diesem Gebiet genommen haben. b)§ 6 Abs. 4, §§ 305, 306, 308 bis 311 sowie § 313 Abs. 1 Satz 3, § 314 Abs. 1 Satz 2 und § 316 Abs. 1 Satz 1 sind in dem in Artikel 3 genannten Gebiet nicht anzuwenden. c)Der Präsident des Bundesausgleichsamtes bestimmt für Antragsteller mit ständigem Aufenthalt in dem in Artikel 3 des Vertrages genannten Gebiet das zuständige Ausgleichsamt. In dem in Artikel 3 des Vertrages genannten Gebiet ist § 230 Abs. 2 Nr. 1 nur anzuwenden auf Personen, die nach dem Wirksamwerden des Beitritts und vor dem 1. Januar 1993 ihren ständigen Aufenthalt in diesem Gebiet genommen haben. § 6 Abs. 4, §§ 305, 306, 308 bis 311 sowie § 313 Abs. 1 Satz 3, § 314 Abs. 1 Satz 2 und § 316 Abs. 1 Satz 1 sind in dem in Artikel 3 genannten Gebiet nicht anzuwenden. Der Präsident des Bundesausgleichsamtes bestimmt für Antragsteller mit ständigem Aufenthalt in dem in Artikel 3 des Vertrages genannten Gebiet das zuständige Ausgleichsamt.
+*) Gemäß Anlage I Kapitel II Sachgebiet D Abschnitt III Nr. 4 des Einigungsvertrages vom 31. August 1990 in Verbindung mit Artikel 1 des Gesetzes vom 23. September 1990 (BGBl. 1990 II S. 885, 920) und in Verbindung mit Artikel 1 Nr. 3 des Gesetzes vom 20. Dezember 1991 (BGBl. I S. 2270) ist das Lastenausgleichsgesetz in dem in Artikel 3 des Einigungsvertrages genannten Gebiet mit folgenden Maßgaben in Kraft getreten:
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel II Sachgebiet D Abschnitt III
+a) In dem in Artikel 3 des Vertrages genannten Gebiet ist § 230 Abs. 2 Nr. 1 nur anzuwenden auf Personen, die nach dem Wirksamwerden des Beitritts und vor dem 1. Januar 1993 ihren ständigen Aufenthalt in diesem Gebiet genommen haben.
 
-4. Lastenausgleichsgesetz in der Fassung der Bekanntmachung vom 1. Oktober 1969 (BGBl. I S. 1909), zuletzt geändert durch Artikel 2 des Gesetzes vom 28. Juni 1990 (BGBl. I S. 1247), mit folgenden Maßgaben:a)(nicht mehr anzuwenden)b)§ 6 Abs. 4, §§ 305, 306, 308 bis 311 sowie § 313 Abs. 1 Satz 3, § 314 Abs. 1 Satz 2 und § 316 Abs. 1 Satz 1 sind in dem in Artikel 3 des Vertrages genannten Gebiet nicht anzuwenden.c)Der Präsident des Bundesausgleichsamtes bestimmt für Antragsteller mit ständigem Aufenthalt in dem in Artikel 3 des Vertrages genannten Gebiet das zuständige Ausgleichsamt. (nicht mehr anzuwenden) § 6 Abs. 4, §§ 305, 306, 308 bis 311 sowie § 313 Abs. 1 Satz 3, § 314 Abs. 1 Satz 2 und § 316 Abs. 1 Satz 1 sind in dem in Artikel 3 des Vertrages genannten Gebiet nicht anzuwenden. Der Präsident des Bundesausgleichsamtes bestimmt für Antragsteller mit ständigem Aufenthalt in dem in Artikel 3 des Vertrages genannten Gebiet das zuständige Ausgleichsamt.
+b) § 6 Abs. 4, §§ 305, 306, 308 bis 311 sowie § 313 Abs. 1 Satz 3, § 314 Abs. 1 Satz 2 und § 316 Abs. 1 Satz 1 sind in dem in Artikel 3 genannten Gebiet nicht anzuwenden.
+
+c) Der Präsident des Bundesausgleichsamtes bestimmt für Antragsteller mit ständigem Aufenthalt in dem in Artikel 3 des Vertrages genannten Gebiet das zuständige Ausgleichsamt.
+
+### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel II Sachgebiet D Abschnitt III (BGBl. II 1990, 889, 920) - Maßgaben für das beigetretene Gebiet (Art. 3 EinigVtr) -
+
+Abschnitt III Bundesrecht tritt in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft: ...
+
+4. Lastenausgleichsgesetz in der Fassung der Bekanntmachung vom 1. Oktober 1969 (BGBl. I S. 1909), zuletzt geändert durch Artikel 2 des Gesetzes vom 28. Juni 1990 (BGBl. I S. 1247),
+
+mit folgenden Maßgaben:
+
+a) (nicht mehr anzuwenden)
+
+b) § 6 Abs. 4, §§ 305, 306, 308 bis 311 sowie § 313 Abs. 1 Satz 3, § 314 Abs. 1 Satz 2 und § 316 Abs. 1 Satz 1 sind in dem in Artikel 3 des Vertrages genannten Gebiet nicht anzuwenden.
+
+c) Der Präsident des Bundesausgleichsamtes bestimmt für Antragsteller mit ständigem Aufenthalt in dem in Artikel 3 des Vertrages genannten Gebiet das zuständige Ausgleichsamt.

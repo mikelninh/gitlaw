@@ -8,6 +8,8 @@
 
 ### Eingangsformel
 
+Auf Grund des § 1 Abs. 1 Nr. 1 und 2 und Abs. 2 Nr. 2, der §§ 3 und 5 Abs. 1 Satz 1, des § 19 Abs. 8 und des § 29 Nr. 2 des Verkehrssicherstellungsgesetzes in der Fassung der Bekanntmachung vom 8. Oktober 1968 (BGBl. I S. 1082) verordnet die Bundesregierung mit Zustimmung des Bundesrates, auf Grund des § 5 Abs. 1 Satz 2 dieses Gesetzes die Bundesregierung:
+
 ## Erster Abschnitt: Meldungen
 
 ### § 1 — Meldepflicht
@@ -112,7 +114,13 @@ Diese Verordnung findet mit Ausnahme des § 7 keine Anwendung auf Binnenschiffe,
 
 (1) Wer vorsätzlich oder fahrlässig
 
-1. eine Meldunga)nach den §§ 1 und 2 Abs. 1 in Verbindung mit einer auf Grund des § 3 erlassenen Rechtsverordnung oderb)entgegen einer vollziehbaren Verpflichtung nach § 2 Abs. 3 oder § 4 Abs. 1 oder 2 nach den §§ 1 und 2 Abs. 1 in Verbindung mit einer auf Grund des § 3 erlassenen Rechtsverordnung oder entgegen einer vollziehbaren Verpflichtung nach § 2 Abs. 3 oder § 4 Abs. 1 oder 2 nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet,
+1. eine Meldung
+
+a) nach den §§ 1 und 2 Abs. 1 in Verbindung mit einer auf Grund des § 3 erlassenen Rechtsverordnung oder
+
+b) entgegen einer vollziehbaren Verpflichtung nach § 2 Abs. 3 oder § 4 Abs. 1 oder 2
+
+nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet,
 
 2. entgegen § 2 Abs. 2 Satz 2 die Meldebescheinigung an Bord nicht mitführt oder sie zuständigen Personen zur Prüfung nicht aushändigt,
 
@@ -120,7 +128,15 @@ Diese Verordnung findet mit Ausnahme des § 7 keine Anwendung auf Binnenschiffe,
 
 4. entgegen § 6 Abs. 4 Satz 2 die Bescheinigung über die Erlaubnis an Bord nicht mitführt oder zuständigen Personen zur Prüfung nicht aushändigt oder
 
-5. einer vollziehbaren Verpflichtunga)nach § 8 Abs. 1 über die Einhaltung einer bestimmten Reihenfolge oder einer bestimmten Lade- oder Löschfrist oderb)nach § 8 Abs. 2 über die Benutzung eines bestimmten Platzes oder über die Einhaltung einer bestimmten Höchstliegezeit nach § 8 Abs. 1 über die Einhaltung einer bestimmten Reihenfolge oder einer bestimmten Lade- oder Löschfrist oder nach § 8 Abs. 2 über die Benutzung eines bestimmten Platzes oder über die Einhaltung einer bestimmten Höchstliegezeit nicht nachkommt,
+5. einer vollziehbaren Verpflichtung
+
+a) nach § 8 Abs. 1 über die Einhaltung einer bestimmten Reihenfolge oder einer bestimmten Lade- oder Löschfrist oder
+
+b) nach § 8 Abs. 2 über die Benutzung eines bestimmten Platzes oder über die Einhaltung einer bestimmten Höchstliegezeit
+
+nicht nachkommt,
+
+begeht eine Zuwiderhandlung im Sinne des § 26 Nr. 1 des Verkehrssicherstellungsgesetzes, die nach dem Wirtschaftsstrafgesetz 1954 in der Fassung der Bekanntmachung vom 3. Juni 1975 (BGBl. I S. 1313) geahndet wird.
 
 (2) Zuständige Verwaltungsbehörde im Sinne des § 29 Nr. 2 des Verkehrssicherstellungsgesetzes ist in den Fällen des Absatzes 1 Nr. 1 Buchstabe b, soweit § 4 Abs. 2 anzuwenden ist, und Nummer 5 die Landesbehörde, die den Verwaltungsakt erlassen hat, im Übrigen die Generaldirektion Wasserstraßen und Schifffahrt.
 

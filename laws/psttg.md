@@ -12,6 +12,8 @@
 
 ### § 1 — Anwendungsbereich
 
+(1) Dieses Gesetz regelt die Meldepflicht von Plattformbetreibern und den automatischen Informationsaustausch aufgrund der Richtlinie 2011/16/EU des Rates vom 15. Februar 2011 über die Zusammenarbeit der Verwaltungsbehörden im Bereich der Besteuerung und zur Aufhebung der Richtlinie 77/799/EWG (ABl. L 64 vom 11.3.2011, S. 1; Amtshilferichtlinie) in der Fassung der Richtlinie (EU) 2021/514 (ABl. L 104 vom 25.3.2021, S. 1).
+
 (2) Es gelten die Vorschriften der Abgabenordnung, soweit dieses Gesetz nichts anderes bestimmt.
 
 ## Unterabschnitt 2: Begriffsbestimmungen
@@ -28,6 +30,14 @@ Für dieses Gesetz gelten die Begriffsbestimmungen der §§ 3 bis 7.
 
 2. die Erhebung und Zahlung einer mit einer relevanten Tätigkeit zusammenhängenden Vergütung.
 
+Eine Plattform liegt auch vor, wenn der Betreiber des Systems mit Anbietern oder anderen Nutzern Rechtsgeschäfte abschließt, die auf die Nummern 1 oder 2 in Satz 1 gerichtet sind. Unbeschadet der Sätze 1 und 2 handelt es sich unter anderem nicht um eine Plattform, wenn die Software ausschließlich ermöglicht:
+
+1. die Verarbeitung von Zahlungen, die im Zusammenhang mit einer relevanten Tätigkeit erfolgen;
+
+2. das Auflisten einer relevanten Tätigkeit oder die Werbung für eine relevante Tätigkeit durch Nutzer oder
+
+3. die Umleitung oder Weiterleitung von Nutzern auf eine Plattform.
+
 (2) Ein Plattformbetreiber ist jeder Rechtsträger, der sich verpflichtet, einem Anbieter eine Plattform ganz oder teilweise zur Verfügung zu stellen.
 
 (3) Ein freigestellter Plattformbetreiber ist ein Plattformbetreiber, der
@@ -36,11 +46,31 @@ Für dieses Gesetz gelten die Begriffsbestimmungen der §§ 3 bis 7.
 
 2. gegenüber der zuständigen Behörde eines anderen Mitgliedstaats der Europäischen Union im Einklang mit den dort geltenden Rechtsvorschriften
 
+den Nachweis erbracht hat, dass die von ihm betriebene Plattform nicht von meldepflichtigen Anbietern genutzt werden kann.
+
 (4) Ein meldender Plattformbetreiber ist ein Plattformbetreiber, bei dem es sich nicht um einen freigestellten Plattformbetreiber handelt und der
 
-1. seinen Sitz oder seine Geschäftsleitung a)im Inland hat,b)nicht im Inland hat, aber aa)nach dem Recht der Bundesrepublik Deutschland eingetragen ist oder,bb)eine Betriebsstätte im Inland hat und kein qualifizierter Plattformbetreiber (§ 7 Absatz 1) ist oder im Inland hat, nicht im Inland hat, aber aa)nach dem Recht der Bundesrepublik Deutschland eingetragen ist oder,bb)eine Betriebsstätte im Inland hat und kein qualifizierter Plattformbetreiber (§ 7 Absatz 1) ist oder nach dem Recht der Bundesrepublik Deutschland eingetragen ist oder, eine Betriebsstätte im Inland hat und kein qualifizierter Plattformbetreiber (§ 7 Absatz 1) ist oder
+1. seinen Sitz oder seine Geschäftsleitung
 
-2. kein qualifizierter Plattformbetreiber ist und a)in keinem anderen Mitgliedstaat der Europäischen Union nach den dort geltenden Rechtsvorschriften steuerlich ansässig ist,b)in keinem anderen Mitgliedstaat der Europäischen Union die Voraussetzungen entsprechend der Nummer 1 erfüllt undc)eine Plattform betreibt, die aa)die Erbringung relevanter Tätigkeiten durch meldepflichtige Anbieter ermöglicht oderbb)die Erbringung relevanter Tätigkeiten nach § 5 Absatz 1 Satz 1 Nummer 1 ermöglicht, wenn das unbewegliche Vermögen in einem Mitgliedstaat der Europäischen Union belegen ist. in keinem anderen Mitgliedstaat der Europäischen Union nach den dort geltenden Rechtsvorschriften steuerlich ansässig ist, in keinem anderen Mitgliedstaat der Europäischen Union die Voraussetzungen entsprechend der Nummer 1 erfüllt und eine Plattform betreibt, die aa)die Erbringung relevanter Tätigkeiten durch meldepflichtige Anbieter ermöglicht oderbb)die Erbringung relevanter Tätigkeiten nach § 5 Absatz 1 Satz 1 Nummer 1 ermöglicht, wenn das unbewegliche Vermögen in einem Mitgliedstaat der Europäischen Union belegen ist. die Erbringung relevanter Tätigkeiten durch meldepflichtige Anbieter ermöglicht oder die Erbringung relevanter Tätigkeiten nach § 5 Absatz 1 Satz 1 Nummer 1 ermöglicht, wenn das unbewegliche Vermögen in einem Mitgliedstaat der Europäischen Union belegen ist.
+a) im Inland hat,
+
+b) nicht im Inland hat, aber
+
+aa) nach dem Recht der Bundesrepublik Deutschland eingetragen ist oder,
+
+bb) eine Betriebsstätte im Inland hat und kein qualifizierter Plattformbetreiber (§ 7 Absatz 1) ist oder
+
+2. kein qualifizierter Plattformbetreiber ist und
+
+a) in keinem anderen Mitgliedstaat der Europäischen Union nach den dort geltenden Rechtsvorschriften steuerlich ansässig ist,
+
+b) in keinem anderen Mitgliedstaat der Europäischen Union die Voraussetzungen entsprechend der Nummer 1 erfüllt und
+
+c) eine Plattform betreibt, die
+
+aa) die Erbringung relevanter Tätigkeiten durch meldepflichtige Anbieter ermöglicht oder
+
+bb) die Erbringung relevanter Tätigkeiten nach § 5 Absatz 1 Satz 1 Nummer 1 ermöglicht, wenn das unbewegliche Vermögen in einem Mitgliedstaat der Europäischen Union belegen ist.
 
 ### § 4 — Nutzer; Anbieter
 
@@ -62,11 +92,15 @@ Für dieses Gesetz gelten die Begriffsbestimmungen der §§ 3 bis 7.
 
 4. im Meldezeitraum unter Inanspruchnahme derselben Plattform in weniger als 30 Fällen relevante Tätigkeiten nach § 5 Absatz 1 Satz 1 Nummer 3 erbracht und dadurch insgesamt weniger als 2 000 Euro als Vergütung gezahlt oder gutgeschrieben bekommen hat.
 
+Ein Anbieter, der ausschließlich die Voraussetzungen des Satzes 1 Nummer 3 oder Nummer 4 erfüllt, ist nur in Bezug auf die dort genannte relevante Tätigkeit ein freigestellter Anbieter.
+
 (6) Ein meldepflichtiger Anbieter ist ein aktiver Anbieter, bei dem es sich nicht um einen freigestellten Anbieter handelt und der
 
 1. im Inland ansässig ist oder relevante Tätigkeiten nach § 5 Absatz 1 Satz 1 Nummer 1 in Bezug auf unbewegliches Vermögen erbracht hat, das im Inland belegen ist, oder
 
 2. in einem anderen Mitgliedstaat der Europäischen Union ansässig ist oder relevante Tätigkeiten nach § 5 Absatz 1 Satz 1 Nummer 1 in Bezug auf unbewegliches Vermögen erbracht hat, das in einem anderen Mitgliedstaat der Europäischen Union belegen ist.
+
+Ein Anbieter gilt in dem Mitgliedstaat der Europäischen Union als ansässig, in dem er seinen Sitz oder, bei einer natürlichen Person, seinen Wohnsitz hat. Wurde die Steueridentifikationsnummer, die nach den §§ 17 und 18 bei dem Anbieter erhoben worden ist, von einem Mitgliedstaat der Europäischen Union erteilt, so gilt der Anbieter auch in dem Mitgliedstaat der Europäischen Union als ansässig, der die Steueridentifikationsnummer erteilt hat. Sofern bei dem Anbieter nach § 17 Absatz 2 Informationen zu einer Betriebsstätte erhoben worden sind, gilt der Anbieter auch in dem Mitgliedstaat der Europäischen Union als ansässig, in dem die Betriebsstätte gelegen ist. Ungeachtet der Sätze 2 bis 4 gilt ein Anbieter in jedem Mitgliedstaat der Europäischen Union als ansässig, der durch einen bereitgestellten Identifizierungsdienst nach § 17 Absatz 5 bestätigt wurde als Staat, in dem der Anbieter ansässig ist.
 
 ### § 5 — Relevante Tätigkeit; Vergütung
 
@@ -79,6 +113,8 @@ Für dieses Gesetz gelten die Begriffsbestimmungen der §§ 3 bis 7.
 3. der Verkauf von Waren;
 
 4. die zeitlich begrenzte Überlassung von Nutzungen und anderen Rechten jeder Art an Verkehrsmitteln.
+
+Eine relevante Tätigkeit ist nicht die Tätigkeit eines Anbieters, der als nichtselbständig Beschäftigter des Plattformbetreibers oder eines mit dem Plattformbetreiber verbundenen Rechtsträgers handelt.
 
 (2) Vergütung ist jegliche Form von Entgelt, die einem Anbieter im Zusammenhang mit einer relevanten Tätigkeit gezahlt oder gutgeschrieben wird, abzüglich aller vom Plattformbetreiber einbehaltenen oder erhobenen Gebühren, Provisionen oder Steuern. Die Höhe der Vergütung ist dem Plattformbetreiber bekannt oder müsste ihm bekannt sein; dem Plattformbetreiber ist das Wissen aller mit ihm verbundenen Rechtsträger und beauftragten Dienstleister zuzurechnen. Für das Vorliegen einer Vergütung ist es unerheblich, von wem das Entgelt erbracht wird.
 
@@ -98,13 +134,23 @@ Für dieses Gesetz gelten die Begriffsbestimmungen der §§ 3 bis 7.
 
 2. beide Rechtsträger der gleichen Beherrschung unterliegen.
 
+Beherrschung liegt dann vor, wenn ein Rechtsträger oder eine natürliche Person unmittelbar oder mittelbar zu mehr als 50 Prozent am Kapital, an den Mitgliedschaftsrechten, an den Beteiligungsrechten oder an den Stimmrechten eines Rechtsträgers beteiligt ist, wobei mittelbare und unmittelbare Beteiligungen addiert werden. Bei einer mittelbaren Beteiligung wird die Erfüllung der Anforderung, dass mehr als 50 Prozent der Rechte nach Satz 2 an einem anderen Rechtsträger gehalten werden, durch Multiplikation der Beteiligungsquoten an den nachgeordneten Rechtsträgern ermittelt. Ein Rechtsträger oder eine natürliche Person mit einer Stimmrechtsbeteiligung von mehr als 50 Prozent gilt dabei als Halter von 100 Prozent der Stimmrechte.
+
 (3) Ein staatlicher Rechtsträger ist die Regierung, eine Gebietskörperschaft oder eine Behörde eines Staates sowie eine Einrichtung, die sich unmittelbar oder über einen oder mehrere andere staatliche Rechtsträger im Alleineigentum und unter der Beherrschung eines Staates oder einer oder mehrerer Gebietskörperschaften befindet.
 
 (4) Eine Steueridentifikationsnummer ist
 
 1. eine von einem Mitgliedstaat der Europäischen Union erteilte Identifikationsnummer eines Steuerpflichtigen oder eine funktionale Entsprechung, wenn keine Steueridentifikationsnummer vorhanden ist,
 
-2. im Fall der Bundesrepublik Deutschland a)die Wirtschafts-Identifikationsnummer nach § 139c der Abgabenordnung,b)sofern die Wirtschafts-Identifikationsnummer nicht vergeben wurde, die Identifikationsnummer nach § 139b der Abgabenordnung oderc)sofern weder eine Wirtschafts-Identifikationsnummer noch eine Identifikationsnummer vergeben wurde, die vom örtlich zuständigen Finanzamt erteilte Steuernummer. die Wirtschafts-Identifikationsnummer nach § 139c der Abgabenordnung, sofern die Wirtschafts-Identifikationsnummer nicht vergeben wurde, die Identifikationsnummer nach § 139b der Abgabenordnung oder sofern weder eine Wirtschafts-Identifikationsnummer noch eine Identifikationsnummer vergeben wurde, die vom örtlich zuständigen Finanzamt erteilte Steuernummer.
+2. im Fall der Bundesrepublik Deutschland
+
+a) die Wirtschafts-Identifikationsnummer nach § 139c der Abgabenordnung,
+
+b) sofern die Wirtschafts-Identifikationsnummer nicht vergeben wurde, die Identifikationsnummer nach § 139b der Abgabenordnung oder
+
+c) sofern weder eine Wirtschafts-Identifikationsnummer noch eine Identifikationsnummer vergeben wurde, die vom örtlich zuständigen Finanzamt erteilte Steuernummer.
+
+(5) Eine Identifikationsnummer für Umsatzsteuerzwecke ist eine von einem Mitgliedstaat der Europäischen Union erteilte individuelle Mehrwertsteuer-Identifikationsnummer nach Artikel 214 der Richtlinie 2006/112/EG. Im Fall der Bundesrepublik Deutschland ist die Identifikationsnummer für Umsatzsteuerzwecke die vom Bundeszentralamt für Steuern erteilte Umsatzsteuer-Identifikationsnummer nach § 27a des Umsatzsteuergesetzes.
 
 (6) Der Meldezeitraum ist das Kalenderjahr, für das die Meldung gemäß Abschnitt 2 erfolgt.
 
@@ -123,6 +169,16 @@ Für dieses Gesetz gelten die Begriffsbestimmungen der §§ 3 bis 7.
 1. der in einem qualifizierten Drittstaat ansässig ist und
 
 2. bei dem sämtliche relevante Tätigkeiten, deren Erbringung die von ihm betriebene Plattform ermöglicht, qualifizierte relevante Tätigkeiten sind.
+
+Eine Ansässigkeit in einem qualifizierten Drittstaat liegt vor, wenn der Plattformbetreiber in einem qualifizierten Drittstaat nach den dort geltenden Rechtsvorschriften
+
+1. steuerlich ansässig ist oder
+
+2. steuerlich nicht ansässig ist, aber
+
+a) nach dem Recht des qualifizierten Drittstaats eingetragen ist oder
+
+b) den Ort seiner tatsächlichen Geschäftsleitung in dem qualifizierten Drittstaat hat.
 
 (2) Ein qualifizierter Drittstaat ist ein Drittstaat,
 
@@ -151,6 +207,8 @@ Zuständige Behörde im Sinne dieses Gesetzes ist das Bundesministerium der Fina
 1. die zuständigen Behörden aller Mitgliedstaaten der Europäischen Union, in denen der jeweilige meldepflichtige Anbieter als ansässig gilt, und
 
 2. die zuständigen Behörden aller Mitgliedstaaten der Europäischen Union, in denen das unbewegliche Vermögen belegen ist, wenn der meldepflichtige Anbieter relevante Tätigkeiten nach § 5 Absatz 1 Satz 1 Nummer 1 erbracht hat.
+
+Die Übermittlung erfolgt mit Ablauf des zweiten Monats des Kalenderjahres, das auf den Meldezeitraum folgt. Eine Anhörung der Beteiligten nach § 117 Absatz 4 Satz 3 der Abgabenordnung findet nicht statt. In den Fällen des § 14 Absatz 2 Nummer 12 ist es nicht erforderlich, dem Mitgliedstaat der Europäischen Union, der die Kennung des Identifizierungsdienstes ausgestellt hat, die in § 14 Absatz 2 Nummer 2 bis 5 und Absatz 3 Nummer 2 bis 6 genannten Informationen zu übermitteln.
 
 (4) Das Bundeszentralamt für Steuern ist berechtigt, die Informationen, die ihm nach Absatz 1 übermittelt worden sind, zur Erfüllung der ihm gesetzlich übertragenen Aufgaben auszuwerten. Eine Auswertung der Informationen durch die jeweils zuständige Landesfinanzbehörde bleibt hiervon unberührt. § 19 Absatz 2 des EU-Amtshilfegesetzes bleibt unberührt.
 
@@ -185,6 +243,8 @@ Zuständige Behörde im Sinne dieses Gesetzes ist das Bundesministerium der Fina
 1. das Vorliegen der Voraussetzungen nach § 3 Absatz 1,
 
 2. das Vorliegen der Voraussetzungen nach § 5 Absatz 1.
+
+Die Auskunft wird nur erteilt, wenn an ihr ein besonderes Interesse des Antragstellers besteht.
 
 (2) Der Antrag ist schriftlich oder elektronisch zu stellen. Der Antrag hat zu enthalten:
 
@@ -234,6 +294,8 @@ Zuständige Behörde im Sinne dieses Gesetzes ist das Bundesministerium der Fina
 
 8. eine Darlegung der Umstände, einschließlich der vertraglichen, technischen und administrativen Vorkehrungen, die zuverlässig verhindern, dass die Plattform, die Gegenstand des Antrags ist, tatsächlich von meldepflichtigen Anbietern genutzt werden kann.
 
+Dem Antrag sind die erforderlichen Unterlagen beizufügen.
+
 (5) Das Bundeszentralamt für Steuern kann mit den zuständigen Behörden anderer Mitgliedstaaten der Europäischen Union Informationen austauschen, die zur Ermittlung des Sachverhaltes und zur Entscheidung über den Antrag erforderlich sind; eine Anhörung des Antragstellers nach § 117 Absatz 4 Satz 3 der Abgabenordnung findet nicht statt.
 
 (6) Das Bundeszentralamt für Steuern kann eine Feststellung oder die Verlängerung einer Feststellung zurücknehmen oder für die Zukunft widerrufen, wenn die Verhältnisse nach Absatz 1 oder 2 nicht oder nicht mehr erfüllt werden.
@@ -258,7 +320,13 @@ Zuständige Behörde im Sinne dieses Gesetzes ist das Bundesministerium der Fina
 
 5. eine Erklärung mit Informationen über die Identifizierung des meldenden Plattformbetreibers für Umsatzsteuerzwecke gemäß den §§ 18i und 18j des Umsatzsteuergesetzes oder gemäß einer vergleichbaren Regelung eines anderen Mitgliedstaats der Europäischen Union nach Titel XII Kapitel 6 Abschnitt 2 und 3 der Richtlinie 2006/112/EG;
 
-6. alle Mitgliedstaaten der Europäischen Union, in denen a)die meldepflichtigen Anbieter nach § 4 Absatz 6 als ansässig gelten, oderb)das unbewegliche Vermögen belegen ist, in Bezug auf das die meldepflichtigen Anbieter relevante Tätigkeiten nach § 5 Absatz 1 Satz 1 Nummer 1 über die Plattform erbracht haben. die meldepflichtigen Anbieter nach § 4 Absatz 6 als ansässig gelten, oder das unbewegliche Vermögen belegen ist, in Bezug auf das die meldepflichtigen Anbieter relevante Tätigkeiten nach § 5 Absatz 1 Satz 1 Nummer 1 über die Plattform erbracht haben.
+6. alle Mitgliedstaaten der Europäischen Union, in denen
+
+a) die meldepflichtigen Anbieter nach § 4 Absatz 6 als ansässig gelten, oder
+
+b) das unbewegliche Vermögen belegen ist, in Bezug auf das die meldepflichtigen Anbieter relevante Tätigkeiten nach § 5 Absatz 1 Satz 1 Nummer 1 über die Plattform erbracht haben.
+
+Das Bundeszentralamt für Steuern weist dem meldenden Plattformbetreiber vorbehaltlich des Absatzes 8 Satz 1 eine Registriernummer zu.
 
 (3) Meldende Plattformbetreiber, denen das Bundeszentralamt für Steuern eine Registriernummer zugewiesen hat, haben dem Bundeszentralamt für Steuern jede Änderung der in Absatz 2 Satz 1 genannten Informationen unverzüglich mitzuteilen.
 
@@ -290,6 +358,12 @@ Zuständige Behörde im Sinne dieses Gesetzes ist das Bundesministerium der Fina
 
 2. § 15 Absatz 2 bis 4
 
+spätestens zum 31. Januar des Jahres, das auf das Kalenderjahr folgt, in dem der Anbieter als meldepflichtiger Anbieter identifiziert worden ist, dem Bundeszentralamt für Steuern zu melden. Wird einem meldenden Plattformbetreiber bekannt, dass eine Meldung entgegen des Satzes 1 innerhalb der dort genannten Frist nicht, nicht richtig oder nicht vollständig übermittelt worden ist, ist die Meldung unverzüglich nach dem Zeitpunkt der Kenntniserlangung von einer unterbliebenen, unrichtigen oder unvollständigen Meldung durch den meldenden Plattformbetreiber nachzuholen, zu korrigieren oder zu vervollständigen; dies gilt auch, wenn der meldende Plattformbetreiber den Anbieter pflichtwidrig nicht oder nicht rechtzeitig als meldepflichtigen Anbieter identifiziert hat. Ergänzend gelten
+
+1. für meldende Plattformbetreiber nach § 3 Absatz 4 Nummer 1 die Absätze 2 und 3 und
+
+2. für meldende Plattformbetreiber nach § 3 Absatz 4 Nummer 2 die Absätze 4 und 5.
+
 (2) Ein meldender Plattformbetreiber, der verpflichtet ist, die Informationen nach § 14 auch an die zuständige Behörde zumindest eines anderen Mitgliedstaats der Europäischen Union aufgrund der dort geltenden Rechtsvorschriften zu melden, hat zu entscheiden, an welche zuständige Behörde er die Informationen meldet. Der meldende Plattformbetreiber hat spätestens bis zu dem in Absatz 1 Satz 1 genannten Zeitpunkt seine Entscheidung den zuständigen Behörden der anderen Mitgliedstaaten der Europäischen Union mitzuteilen. Entscheidet ein meldender Plattformbetreiber nach Satz 2, die Informationen anstelle an das Bundeszentralamt für Steuern an die zuständige Behörde eines anderen Mitgliedstaats der Europäischen Union zu melden, ist er von der Meldepflicht nach Absatz 1 Satz 1 befreit.
 
 (3) Mehrere Betreiber derselben Plattform sind nebeneinander als meldende Plattformbetreiber nach Absatz 1 Satz 1 verpflichtet. Ein meldender Plattformbetreiber ist von der Meldepflicht befreit, wenn er nachweisen kann, dass ein anderer meldender Plattformbetreiber die Informationen nach § 14 dem Bundeszentralamt für Steuern oder der zuständigen Behörde eines anderen Mitgliedstaats der Europäischen Union im Einklang mit den dort geltenden Rechtsvorschriften gemeldet hat.
@@ -300,7 +374,11 @@ Zuständige Behörde im Sinne dieses Gesetzes ist das Bundesministerium der Fina
 
 1. der automatische Austausch gleichwertiger Informationen mit der zuständigen Behörde eines Mitgliedstaats der Europäischen Union gemäß einer qualifizierten Vereinbarung vorgeschrieben ist und
 
-2. die meldepflichtigen Anbieter a)in jenem Mitgliedstaat der Europäischen Union als ansässig gelten oderb)relevante Tätigkeiten nach § 5 Absatz 1 Satz 1 Nummer 1 in Bezug auf unbewegliches Vermögen erbracht haben, welches in jenem Mitgliedstaat der Europäischen Union belegen ist. in jenem Mitgliedstaat der Europäischen Union als ansässig gelten oder relevante Tätigkeiten nach § 5 Absatz 1 Satz 1 Nummer 1 in Bezug auf unbewegliches Vermögen erbracht haben, welches in jenem Mitgliedstaat der Europäischen Union belegen ist.
+2. die meldepflichtigen Anbieter
+
+a) in jenem Mitgliedstaat der Europäischen Union als ansässig gelten oder
+
+b) relevante Tätigkeiten nach § 5 Absatz 1 Satz 1 Nummer 1 in Bezug auf unbewegliches Vermögen erbracht haben, welches in jenem Mitgliedstaat der Europäischen Union belegen ist.
 
 ### § 14 — Meldepflichtige Informationen
 
@@ -426,6 +504,8 @@ Es steht meldenden Plattformbetreibern frei, die Verfahren zur Erfüllung der So
 
 2. eine aktuelle steuerliche Ansässigkeitsbescheinigung.
 
+Grund zu der Annahme im Sinne des Satzes 1 besteht, wenn dem Bundeszentralamt für Steuern aufgrund eigener Ermittlungen, der Mitteilung einer zuständigen Landesfinanzbehörde oder der Mitteilung einer zuständigen Behörde eines anderen Mitgliedstaats der Europäischen Union Informationen bekannt werden, denen zufolge begründete Zweifel an der Richtigkeit gemeldeter oder übermittelter Informationen in Bezug auf einen Anbieter bestehen.
+
 ### § 19 — Identifizierung freigestellter Anbieter
 
 (1) Zur Feststellung, ob ein Anbieter ein freigestellter Anbieter nach § 4 Absatz 5 Satz 1 Nummer 1 oder 2 ist, kann sich ein meldender Plattformbetreiber auf öffentlich zugängliche Informationen oder eine entsprechende Auskunft des Anbieters verlassen. Zur Feststellung, ob ein Anbieter ein freigestellter Anbieter nach § 4 Absatz 5 Satz 1 Nummer 3 oder 4 ist, kann sich ein meldender Plattformbetreiber auf die in seinen Aufzeichnungen verfügbaren Informationen und Belege verlassen. Die Überprüfung der Richtigkeit der Feststellungen nach den Sätzen 1 und 2 bestimmt sich nach § 18 Absatz 1 bis 3.
@@ -470,6 +550,8 @@ Kommt ein Anbieter der Aufforderung eines meldenden Plattformbetreibers nicht na
 
 2. Zahlungen der Vergütung an den Anbieter einzubehalten.
 
+Die Maßnahmen nach Satz 2 Nummer 1 oder 2 sind aufzuheben, sobald der Anbieter die ersuchten Informationen vorgelegt hat.
+
 ### § 24 — Aufzeichnungen; Aufbewahrungsfristen
 
 (1) Meldende Plattformbetreiber haben die folgenden Aufzeichnungen zu den in Absatz 2 genannten Zeitpunkten zu erstellen:
@@ -506,7 +588,13 @@ Kommt ein Anbieter der Aufforderung eines meldenden Plattformbetreibers nicht na
 
 2. entgegen § 12 Absatz 2 Satz 1 Nummer 1 bis 4 oder 6 eine Mitteilung nicht richtig oder nicht vollständig macht,
 
-3. entgegen a)§ 12 Absatz 3 in Verbindung mit § 12 Absatz 2 Satz 1 Nummer 1 bis 4 oder 6 oderb)§ 22eine Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht, § 12 Absatz 3 in Verbindung mit § 12 Absatz 2 Satz 1 Nummer 1 bis 4 oder 6 oder § 22
+3. entgegen
+
+a) § 12 Absatz 3 in Verbindung mit § 12 Absatz 2 Satz 1 Nummer 1 bis 4 oder 6 oder
+
+b) § 22
+
+eine Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
 
 4. entgegen § 13 Absatz 1 Satz 1 Nummer 2 eine Meldung nicht, nicht richtig, nicht vollständig, nicht rechtzeitig oder nicht in der vorgeschriebenen Weise macht,
 

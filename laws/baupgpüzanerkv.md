@@ -1,6 +1,4 @@
-# Verordnung über die Anerkennung als Prüf-,
-Überwachungs- und Zertifizierungsstelle nach dem
-Bauproduktengesetz
+# Verordnung über die Anerkennung als Prüf-, Überwachungs- und Zertifizierungsstelle nach dem Bauproduktengesetz
 
 **Abkürzung:** BauPGPÜZAnerkV
 **Ausfertigungsdatum:** 1996-06-06
@@ -30,8 +28,7 @@ Auf Grund des § 15 Abs. 1 Nr. 3 des Bauproduktengesetzes vom 10. August 1992 (B
 
 (2) Die PÜZ-Stelle muß in der Lage sein, alle mit der anzuerkennenden Tätigkeit regelmäßig anfallenden Aufgaben mit eigenem Personal, eigenen Einrichtungen und Geräten durchzuführen. Unteraufträge sind nur an gleichfalls dafür anerkannte PÜZ-Stellen oder an solche PÜZ-Stellen zulässig, die Gegenstand der Anerkennung waren.
 
-### § 4 — Allgemeine Pflichten und Rechte der anerkannten
-PÜZ-Stelle
+### § 4 — Allgemeine Pflichten und Rechte der anerkannten PÜZ-Stelle
 
 (1) Die anerkannte PÜZ-Stelle muß im Rahmen ihrer Anerkennung und Kapazitäten von allen Herstellern der Bauprodukte, deren Vertretern nach § 6 Abs. 1 Satz 2 des Bauproduktengesetzes und den Importeuren nach § 8 Abs. 6 Satz 4 des Bauproduktengesetzes in Anspruch genommen werden können. Eine räumliche Begrenzung des Tätigkeitsbereichs ist auf Antrag der PÜZ-Stelle zulässig. Dies ist in der Anerkennung festzulegen.
 
@@ -103,8 +100,7 @@ Die Überwachungsstelle hat Berichte über die Durchführung der Überwachungen 
 
 Die Zertifizierungsstelle hat Aufzeichnungen und Berichte über ihre Zertifizierungen anzufertigen. Die Berichte müssen Angaben zum Zertifizierungsgegenstand, zum Zertifizierungsdatum, zum beteiligten Zertifizierungspersonal, zu den angewandten Zertifizierungsverfahren, zum Zertifizierungsergebnis und zum Herstellwerk enthalten. Der Bericht ist vom Leiter der Zertifizierungsstelle oder seinem Stellvertreter zu unterzeichnen. Der Bericht ist unabhängig von der Notwendigkeit eines Konformitätszertifikats zu erstellen.
 
-## Abschnitt 3: Antrag auf Anerkennung,
-
+## Abschnitt 3: Antrag auf Anerkennung, Widerruf und Erlöschen
 
 ### § 11 — Antrag und Antragsunterlagen
 
@@ -141,6 +137,8 @@ Die Zertifizierungsstelle hat Aufzeichnungen und Berichte über ihre Zertifizier
 3. bei Verurteilung wegen eines Verbrechens oder eines vorsätzlichen Vergehens im Zusammenhang mit der anerkannten Tätigkeit oder
 
 4. durch gerichtliche Anordnung der Beschränkung in der Verfügung über das Vermögen.
+
+Liegen bei einer juristischen Person, Stelle oder Überwachungsgemeinschaft die Erlöschensgründe nach Satz 2 hinsichtlich des Leiters oder seines Stellvertreters vor, erlischt die Anerkennung, wenn der Anerkennungsbehörde nicht innerhalb von sechs Monaten ein Wechsel des Leiters oder seines Stellvertreters nach § 4 Abs. 10 angezeigt wird.
 
 ### § 13 — Inkrafttreten
 

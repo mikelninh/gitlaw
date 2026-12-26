@@ -26,6 +26,28 @@ Die Ausbildung hat folgende Ziele:
 
 ### § 3 — Bewertung der Leistungen in der Ausbildung und in der Abschlussprüfung
 
+(1) Die Leistungen der Polizeivollzugsbeamtinnen und Polizeivollzugsbeamten in der Ausbildung und in der Abschlussprüfung werden wie folgt bewertet:
+
+|  | Prozentualer Anteil der erreichten Punktzahl an der erreichbaren Punktzahl | Rangpunkte oder Rangpunktzahl | Note | Notendefinition |
+| --- | --- | --- | --- | --- |
+|  | 1 | 2 | 3 | 4 |
+| 1 | 100,00 bis 93,70 | 15 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 2 | 93,69 bis 87,50 | 14 |  |  |
+| 3 | 87,49 bis 83,40 | 13 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 4 | 83,39 bis 79,20 | 12 |  |  |
+| 5 | 79,19 bis 75,00 | 11 |  |  |
+| 6 | 74,99 bis 70,90 | 10 | befriedigend | eine Leistung, die im Allgemeinen den Anforderungen entspricht |
+| 7 | 70,89 bis 66,70 | 9 |  |  |
+| 8 | 66,69 bis 62,50 | 8 |  |  |
+| 9 | 62,49 bis 58,40 | 7 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 10 | 58,39 bis 54,20 | 6 |  |  |
+| 11 | 54,19 bis 50,00 | 5 |  |  |
+| 12 | 49,99 bis 41,70 | 4 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden können |
+| 13 | 41,69 bis 33,40 | 3 |  |  |
+| 14 | 33,39 bis 25,00 | 2 |  |  |
+| 15 | 24,99 bis 12,50 | 1 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden können |
+| 16 | 12,49 bis 0,00 | 0 |  |  |
+
 (2) Bei der Bewertung sind neben der fachlichen Leistung auch die Gliederung und Klarheit der Darstellung zu berücksichtigen.
 
 (3) Wenn eine Leistung von mehr als einer oder einem Prüfenden bewertet wird oder wenn die Bewertungen mehrerer Leistungen zu einer Bewertung zusammengefasst werden, wird als Bewertung eine Rangpunktzahl berechnet.
@@ -65,6 +87,8 @@ Im Auswahlverfahren wird festgestellt, ob die Bewerberinnen und Bewerber für di
 2. zwei Beamtinnen oder Beamten des höheren Dienstes, die mindestens ein Amt der Besoldungsgruppe A 15 innehaben und denen laufbahnrechtlich ein Amt der Besoldungsgruppe A 16 verliehen werden kann, sowie
 
 3. einer Beamtin oder einem Beamten des höheren Dienstes der Bundespolizei.
+
+Mindestens zwei Mitglieder sollen dem Polizeivollzugsdienst in der Bundespolizei angehören.
 
 (3) Die Mitglieder der Auswahlkommission werden vom Bundespolizeipräsidium auf Vorschlag der Bundespolizeiakademie für vier Jahre bestellt.
 
@@ -232,6 +256,8 @@ Die Seminararbeit hat bestanden, wer in der Seminararbeit mindestens fünf Rangp
 
 2. zwei Beamtinnen oder Beamten des höheren Dienstes, die mindestens ein Amt der Besoldungsgruppe A 15 innehaben und denen laufbahnrechtlich ein Amt der Besoldungsgruppe A 16 verliehen werden kann, als weiteren Mitgliedern.
 
+Als Mitglieder der Prüfungskommission können auch vergleichbare Angestellte bestellt werden. Mindestens ein Mitglied der Prüfungskommission soll Lehrende oder Lehrender an der Bundespolizeiakademie sein. Mindestens zwei Mitglieder sollen dem Polizeivollzugsdienst in der Bundespolizei angehören.
+
 (3) Die Mitglieder der Prüfungskommission werden vom Prüfungsamt bestellt.
 
 (4) Die Mitglieder der Prüfungskommission sind bei ihren Entscheidungen unabhängig und nicht weisungsgebunden.
@@ -329,6 +355,8 @@ Die Abschlussprüfung hat bestanden, wer in der Abschlussprüfung mindestens fü
 2. die Rangpunkte der Seminararbeit mit 20 Prozent und
 
 3. die Rangpunkte der Abschlussprüfung mit 60 Prozent.
+
+Die berechnete Rangpunktzahl wird kaufmännisch auf eine ganze Zahl gerundet. Die gerundete Rangpunktzahl ist die Rangpunktzahl der Ausbildung.
 
 (3) Der Rangpunktzahl der Ausbildung wird die entsprechende Note als Gesamtnote zugeordnet.
 

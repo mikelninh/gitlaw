@@ -12,7 +12,76 @@ Auf Grund
 
 - des § 620 Abs. 3 der Reichsversicherungsordnung in der im Bundesgesetzblatt Teil III, Gliederungsnummer 820-1, veröffentlichten bereinigten Fassung
 
+verordnet die Bundesregierung, auf Grund
+
+- des § 120 des Sechsten Buches Sozialgesetzbuch
+
+- Gesetzliche Rentenversicherung - (Artikel 1 des Gesetzes vom 18. Dezember 1989, BGBl. I S. 2261)
+
+verordnet das Bundesministerium für Arbeit und Sozialordnung im Einvernehmen mit dem Bundesministerium für Post und Telekommunikation und dem Bundesministerium der Finanzen und auf Grund
+
+- des § 152 Nr. 6 des Sechsten Buches Sozialgesetzbuch
+
+- Gesetzliche Rentenversicherung - (Artikel 1 des Gesetzes vom 18. Dezember 1989, BGBl. I S. 2261)
+
+verordnet das Bundesministerium für Arbeit und Sozialordnung:
+
 ### Inhaltsübersicht
+
+| Erstes Kapitel |  |  |
+| --- | --- | --- |
+|  | Allgemeine Vorschriften |  |
+| § 1 | Anwendungsbereich |  |
+| § 2 | Zuständige Stellen |  |
+| § 3 | Grundlagen der Beziehungen zwischen den Trägern der Rentenversicherung und dem Renten Service |  |
+| § 4 | Verantwortungsbereiche |  |
+| § 5 | Ergänzende Regelungen |  |
+| Zweites Kapitel |  |  |
+|  | Auszahlung von Geldleistungen |  |
+| § 6 | Zahlungsauftrag |  |
+| § 7 | Zahlung ohne Zahlungsauftrag |  |
+| § 8 | Zahlungsempfänger |  |
+| § 9 | Zahlweise |  |
+| § 10 | Nicht ausführbare Zahlungen |  |
+| § 11 | Nicht zugegangene Zahlungen |  |
+| § 12 | Änderungen von Zahlungsaufträgen durch die Träger der Rentenversicherung |  |
+| § 13 | Änderungen von Zahlungsdaten oder der Zahlweise durch die Berechtigten oder Zahlungsempfänger |  |
+| § 14 | Änderungen von Zahlungsdaten durch Dritte |  |
+| § 15 | Zahlungseinstellung durch den Renten Service |  |
+| § 16 | Rückforderung zu Unrecht erbrachter Geldleistungen beim Tod von Berechtigten |  |
+| Drittes Kapitel |  |  |
+|  | Durchführung der Anpassung von Geldleistungen |  |
+| § 17 | Anpassungsauftrag |  |
+| § 18 | Art und Weise der Anpassung, Anpassungsmitteilung |  |
+| § 19 | Unterrichtung der Träger der Rentenversicherung und anderer Stellen |  |
+| Viertes Kapitel |  |  |
+|  | Mit der Auszahlung und der Durchführung der Anpassung von Geldleistungen zusammenhängende Aufgaben |  |
+| § 20 | Aufgaben im Rahmen der sozialen Sicherung der Rentner |  |
+| § 21 | Ausstellung von Ausweisen |  |
+| § 22 | Erteilung von Auskünften für die Träger der Rentenversicherung |  |
+| § 23 | Einholung von Auskünften für die Träger der Rentenversicherung |  |
+| § 24 | Überwachung der Zahlungsvoraussetzungen bei Inlandszahlungen |  |
+| § 25 | Überwachung der Zahlungsvoraussetzungen bei Auslandszahlungen |  |
+| § 26 | Aufgaben im Rahmen der Statistik |  |
+| § 26a |  | Aktualisierung des Rentenbestandes zur Umsetzung von Rechtsänderungen |
+| § 27 | Sonstige Aufgaben |  |
+| Fünftes Kapitel |  |  |
+|  | Vorschüsse zur Auszahlung von Geldleistungen und Abrechnung |  |
+| § 28 | Pflicht zur Zahlung monatlicher Vorschüsse |  |
+| § 29 | Höhe der Vorschüsse |  |
+| § 30 | Zahlung der Vorschüsse |  |
+| § 31 | Abrechnung |  |
+| Sechstes Kapitel |  |  |
+|  | Vergütung |  |
+| § 32 | Anspruch auf angemessene Vergütung |  |
+| § 33 | Entgelt für die Dienstleistung des Renten Service |  |
+| § 34 | Erstattung von Auslagen für die Inanspruchnahme von Dienstleistungen Dritter |  |
+| § 35 | Fälligkeit, Vorschüsse und Abrechnung |  |
+| § 36 | (weggefallen) |  |
+| Siebtes Kapitel |  |  |
+|  | Schlußvorschriften |  |
+| § 37 | Aufhebung von Vorschriften |  |
+| § 38 | Inkrafttreten |  |
 
 ## Erstes Kapitel: Allgemeine Vorschriften
 
@@ -25,6 +94,8 @@ Auf Grund
 1. nach § 119 Abs. 1 Satz 2 des Sechsten Buches Sozialgesetzbuch auf Verlangen der Träger der Rentenversicherung und
 
 2. nach § 99 des Siebten Buches Sozialgesetzbuch auf Verlangen der Träger der Unfallversicherung
+
+wahrzunehmen hat (Pflichtaufgaben auf Antrag), gelten die Vorschriften dieser Verordnung, soweit sie nicht unmittelbar anzuwenden sind, mit der Maßgabe entsprechend, dass im Bereich der Unfallversicherung die Träger der Unfallversicherung und die Deutsche Gesetzliche Unfallversicherung e. V. und die Sozialversicherung für Landwirtschaft, Forsten und Gartenbau an die Stelle der Träger der Rentenversicherung und der Deutschen Rentenversicherung Bund treten.
 
 (3) Soweit die Deutsche Post AG berechtigt ist, für sonstige Stellen entsprechende Dienstleistungen zu übernehmen (Vertragsleistungen), darf sie von den Vorschriften dieser Verordnung nicht zugunsten dieser Stellen abweichen.
 
@@ -42,6 +113,8 @@ Auf Grund
 
 2. bei Pflichtaufgaben auf Antrag im Rahmen eines durch öffentlich-rechtlichen Vertrag begründeten Auftrags
 
+tätig. Rechte und Pflichten des Renten Service und der Träger der Rentenversicherung richten sich bei der Erfüllung von Pflichtaufgaben und Pflichtaufgaben auf Antrag nach dem Recht des Sozialgesetzbuchs einschließlich dieser Verordnung und nach den gesetzlichen Vorschriften, die auf das Recht des Sozialgesetzbuchs verweisen oder darauf Bezug nehmen. Soweit dort keine Regelungen getroffen sind, gelten die Vorschriften des Bürgerlichen Gesetzbuchs über die entgeltliche Geschäftsbesorgung entsprechend.
+
 (2) Der Renten Service hat in bezug auf
 
 1. die ihm zur Verfügung gestellten Vorschüsse zur Auszahlung von Geldleistungen,
@@ -49,6 +122,8 @@ Auf Grund
 2. zurückgeflossene Auszahlungsbeträge und
 
 3. sonstige Mittel, die wirtschaftlich den Trägern der Rentenversicherung zustehen,
+
+soweit ihm nicht lediglich eine Verfügungsvollmacht eingeräumt ist, die Stellung eines Treuhänders. Treuhandvermögen im Sinne des Satzes 1 ist vom Renten Service auf Treuhandkonten zu verbuchen und wirtschaftlich zu nutzen, solange es ihm zur Verfügung steht. Die Art der wirtschaftlichen Nutzung ist im Benehmen mit den Trägern der Rentenversicherung festzulegen. Sie soll für den Renten Service nicht mit einem zu hohen Aufwand verbunden sein. Die Nutzungsvorteile sind den Trägern der Rentenversicherung im Rahmen der Jahresabrechnung der Vorschüsse zur Auszahlung von Geldleistungen (§ 31) in dem Verhältnis gutzubringen, in dem im Abrechnungszeitraum die Höhe der für die einzelnen Träger der Rentenversicherung ausgeführten Zahlungen zur Höhe der für die Träger der Rentenversicherung insgesamt ausgeführten Zahlungen steht.
 
 (3) Pflichtaufgaben und Pflichtaufgaben auf Antrag sind nach den Grundsätzen der Wirtschaftlichkeit und Sparsamkeit, bezogen auf den Auftraggeber, zu erfüllen. Der Renten Service hat sicherzustellen, daß die Einnahmen und Ausgaben für die Erfüllung von Pflichtaufgaben und Pflichtaufgaben auf Antrag einschließlich der Verwaltungskosten und Verwaltungsauslagen regelmäßig ermittelt und regelmäßig unter Berücksichtigung der Verpflichtung nach Satz 1 geprüft werden. Die Ergebnisse dieser Prüfungen sind der Deutschen Rentenversicherung Bund sowie dem Bundesministerium für Arbeit und Soziales und dem Bundesamt für Soziale Sicherung auf Verlangen zur Verfügung zu stellen.
 
@@ -77,6 +152,8 @@ Auf Grund
 1. sich auf Rechte oder Pflichten der Berechtigten, Zahlungsempfänger oder sonstiger Dritter auswirken oder
 
 2. die Vergütung des Renten Service betreffen,
+
+bedürfen der Zustimmung des Bundesamtes für Soziale Sicherung.
 
 (3) Die Vereinbarungen bedürfen der Schriftform. Vereinbarungen, die auf Dauer von Bedeutung sind, werden vom Renten Service dokumentiert und den Trägern der Rentenversicherung, dem Bundesministerium für Arbeit und Soziales sowie dem Bundesamt für Soziale Sicherung zur Verfügung gestellt. Der Renten Service hat Dritte auf Anforderung ganz oder teilweise über die getroffenen Vereinbarungen zu unterrichten; er kann von dem Dritten eine Erstattung seiner Auslagen verlangen.
 
@@ -110,6 +187,8 @@ Zahlungen erfolgen an die Berechtigten, soweit nicht Dritte vom Berechtigten als
 
 3. der §§ 102 bis 105 in Verbindung mit § 107 des Zehnten Buches Sozialgesetzbuch
 
+einen Anspruch auf die Auszahlung haben.
+
 ### § 9 — Zahlweise
 
 (1) Zahlungen an Zahlungsempfänger mit gewöhnlichem Aufenthalt im Inland (Inlandszahlungen) sollen auf ein Konto der Zahlungsempfänger bei einem Geldinstitut innerhalb des Geltungsbereiches der Verordnung (EU) Nr. 260/2012 erfolgen.
@@ -130,6 +209,8 @@ Zahlungen erfolgen an die Berechtigten, soweit nicht Dritte vom Berechtigten als
 
 2. auf Grund einer gesteigerten Übermittlungsgefahr nur mit erhöhtem Verlustrisiko für die Träger der Rentenversicherung bewirkt werden können,
 
+gelten als nicht ausführbar (unanbringliche Zahlungen). Der Renten Service hält unanbringliche Zahlungen zur Verfügung der Zahlungsempfänger, wenn Aussicht besteht, die Zahlung noch ausführen zu können. Andernfalls, spätestens jedoch nach Ablauf von sechs Monaten, hat er den Zahlungsauftrag an den zuständigen Träger der Rentenversicherung zurückzugeben. Der Zeitraum von sechs Monaten kann für bestimmte Fälle durch Vereinbarung zwischen der Deutschen Rentenversicherung Bund und dem Renten Service auf bis zu zwei Jahre verlängert werden, soweit dies der Vereinfachung des Zahlungsverfahrens dient. Nach Rückgabe des Zahlungsauftrags sind die für die Auszahlung zur Verfügung gestellten Beträge in die nächste Monatsübersicht aufzunehmen.
+
 (2) Bei Zahlungen durch Schecks oder vergleichbare Zahlungsmittel hat der Renten Service dafür Sorge zu tragen, daß nicht eingelöste Schecks oder vergleichbare Zahlungsmittel in angemessenen Zeitabständen erfaßt und nach der Erfassung in die nächste Monatsübersicht aufgenommen werden. Soweit der Renten Service bei Zahlungen durch Schecks oder vergleichbare Zahlungsmittel in Vorleistung tritt (Scheckeinkauf), hat er im Rahmen seiner Verpflichtung nach Satz 1 durch Vereinbarung mit den Geldinstituten sicherzustellen, daß ihm spätestens zu Beginn eines jeden Kalenderjahres der Gegenwert der im vorletzten Kalenderjahr ausgestellten und bisher nicht eingelösten Schecks oder vergleichbaren Zahlungsmittel nebst einer angemessenen Verzinsung wieder zur Verfügung gestellt wird.
 
 ### § 11 — Nicht zugegangene Zahlungen
@@ -138,8 +219,7 @@ Zahlungen erfolgen an die Berechtigten, soweit nicht Dritte vom Berechtigten als
 
 (2) Bei laufenden Inlandszahlungen, die nicht durch Überweisung auf ein Konto erfolgen, kann der Renten Service in den Fällen des Absatzes 1 auf Antrag einen Vorschuß zahlen. Die Form der Auszahlung richtet sich nach den Umständen des Einzelfalls. § 42 Abs. 2 und 3 des Ersten Buches Sozialgesetzbuch gilt entsprechend.
 
-### § 12 — Änderungen von Zahlungsaufträgen durch die Träger
-der Rentenversicherung
+### § 12 — Änderungen von Zahlungsaufträgen durch die Träger der Rentenversicherung
 
 (1) Die Träger der Rentenversicherung können jederzeit beim Renten Service eine Einstellung der Zahlung und sonstige Änderungen des Zahlungsauftrags veranlassen. Änderungen auf Grund von Umständen, die nicht den Grund des Anspruchs des Berechtigten betreffen, sollen so bewirkt werden, daß keine Zahlungsunterbrechung eintritt. § 6 Abs. 2 bis 4 gilt entsprechend.
 
@@ -149,14 +229,15 @@ der Rentenversicherung
 
 2. die Einstellung der Zahlung einer Zeitrente für die Zeit nach dem Ablauf des Bewilligungszeitraums veranlaßt wird.
 
-### § 13 — Änderungen von Zahlungsdaten oder der Zahlweise
-durch die Berechtigten oder Zahlungsempfänger
+### § 13 — Änderungen von Zahlungsdaten oder der Zahlweise durch die Berechtigten oder Zahlungsempfänger
 
 Die Berechtigten oder Zahlungsempfänger sollen
 
 1. Änderungen in den tatsächlichen oder rechtlichen Verhältnissen, die für die Auszahlung von Bedeutung sind, und
 
 2. eine gewünschte Änderung der Zahlungsweise
+
+unmittelbar dem Renten Service mitteilen. Die Berücksichtigung von Namensänderungen setzt voraus, daß diese dem Renten Service nachgewiesen werden.
 
 ### § 14 — Änderungen von Zahlungsdaten durch Dritte
 
@@ -178,27 +259,35 @@ Die Berechtigten oder Zahlungsempfänger sollen
 
 2. dem Renten Service bekannt wird, daß der Zahlungsempfänger gestorben ist und er diese Kenntnis im Rahmen eines angemessenen Verwaltungsaufwands einem Zahlfall zuordnen kann.
 
+Zurückgeflossene Beträge sind in die nächste Monatsübersicht aufzunehmen.
+
 (2) Der Renten Service stellt die Zahlung laufender Geldleistungen auch ohne Auftrag des zuständigen Trägers der Rentenversicherung ein, wenn ihm bekannt wird, daß
 
 1. Berechtigte gestorben sind oder
 
 2. Berechtigte einer Witwenrente, einer Witwerrente oder einer Erziehungsrente wieder geheiratet oder eine Eingetragene Lebenspartnerschaft begründet haben,
 
+und er diese Kenntnis im Rahmen eines angemessenen Verwaltungsaufwands einem Zahlfall zuordnen kann.
+
 (3) Die Deutsche Rentenversicherung Bund und der Renten Service können vereinbaren, daß der Renten Service die Zahlung laufender Geldleistungen auch in anderen als den in Absatz 1 oder 2 genannten Fällen ohne Auftrag des zuständigen Trägers der Rentenversicherung einstellt, wenn andere als die in Absatz 1 genannten Auszahlungshindernisse vorliegen oder der der Zahlung zugrundeliegende Leistungsbescheid aus anderen als den in Absatz 2 genannten Gründen unwirksam geworden ist. In der Vereinbarung ist sicherzustellen, daß die Betroffenen über die Zahlungseinstellung und deren Gründe unverzüglich unterrichtet werden.
 
-### § 16 — Rückforderung zu Unrecht erbrachter Geldleistungen
-beim Tod von Berechtigten
+### § 16 — Rückforderung zu Unrecht erbrachter Geldleistungen beim Tod von Berechtigten
 
 (1) Der Renten Service fordert laufende Geldleistungen, die er für die Zeit nach dem Tod von Berechtigten durch Überweisung auf ein Konto bei einem Geldinstitut ausgezahlt hat, von dem Geldinstitut als zu Unrecht erbracht zurück. Dies gilt nicht, wenn
 
 1. der Renten Service Grund zur Annahme hat, daß mit einer Rente wegen Todes aufgerechnet werden kann, oder
 
-2. der Rückforderungsbetraga)bei Auszahlungen im Inland weniger als die Hälfte des aktuellen Rentenwertes oder b)bei Auszahlungen im Ausland weniger als das Eineinhalbfache des aktuellen Rentenwertes bei Auszahlungen im Inland weniger als die Hälfte des aktuellen Rentenwertes oder bei Auszahlungen im Ausland weniger als das Eineinhalbfache des aktuellen Rentenwertes beträgt.
+2. der Rückforderungsbetrag
+
+a) bei Auszahlungen im Inland weniger als die Hälfte des aktuellen Rentenwertes oder
+
+b) bei Auszahlungen im Ausland weniger als das Eineinhalbfache des aktuellen Rentenwertes
+
+beträgt.
 
 (2) Zurückgeflossene Beträge sind in die nächste Monatsübersicht aufzunehmen.
 
-## Drittes Kapitel: Durchführung der Anpassung von
-Geldleistungen
+## Drittes Kapitel: Durchführung der Anpassung von Geldleistungen
 
 ### § 17 — Anpassungsauftrag
 
@@ -218,16 +307,13 @@ Geldleistungen
 
 (5) Einwendungen gegen die Anpassungsmitteilung leitet der Renten Service an den zuständigen Träger der Rentenversicherung weiter.
 
-### § 19 — Unterrichtung der Träger der Rentenversicherung
-und anderer Stellen
+### § 19 — Unterrichtung der Träger der Rentenversicherung und anderer Stellen
 
 (1) Der Renten Service unterrichtet die Träger der Rentenversicherung über die sich aus der Durchführung der Anpassung ergebenden neue Beträge.
 
 (2) Andere Stellen erhalten im Rahmen des Rentenauskunftsverfahrens Auskunft über die sich aus der Durchführung der Anpassung ergebenden neuen Beträge.
 
-## Viertes Kapitel: Mit der Auszahlung und der
-Durchführung der Anpassung von Geldleistungen zusammenhängende
-Aufgaben
+## Viertes Kapitel: Mit der Auszahlung und der Durchführung der Anpassung von Geldleistungen zusammenhängende Aufgaben
 
 ### § 20 — Aufgaben im Rahmen der sozialen Sicherung der Rentner
 
@@ -253,12 +339,13 @@ Aufgaben
 
 3. Versicherungsnummer.
 
+Er darf nicht zum Abruf personenbezogener Daten in einem automatisierten Abrufverfahren verwendet werden.
+
 (3) Der Ausweis soll eine ausweisgerechte Form aufweisen. Er kann mit der Anpassungsmitteilung verbunden werden.
 
 (4) (weggefallen)
 
-### § 22 — Erteilung von Auskünften für die Träger der
-Rentenversicherung
+### § 22 — Erteilung von Auskünften für die Träger der Rentenversicherung
 
 (1) Der Renten Service erteilt für die Träger der Rentenversicherung Auskünfte über die Höhe der ausgezahlten Geldleistungen und andere ihm zur Verfügung stehende Sozialdaten (Rentenauskunftsverfahren). Die Deutsche Rentenversicherung Bund bestimmt im Rahmen des § 151 Abs. 1 des Sechsten Buches Sozialgesetzbuch den Kreis der Empfänger und den erforderlichen Umfang der Auskünfte.
 
@@ -268,8 +355,7 @@ Rentenversicherung
 
 (4) Soweit die Träger der Rentenversicherung berechtigt sind, für die Erteilung der Auskünfte von den Empfängern eine Erstattung von Verwaltungsgebühren oder Auslagen zu verlangen, sollen die Deutsche Rentenversicherung Bund und der Renten Service vereinbaren, daß der Renten Service Auskünfte nur gegen eine entsprechende Kostenerstattung erteilt. Die erstatteten Beträge sind den Trägern der Rentenversicherung im Rahmen der Vergütungsabrechnung (§ 35 Abs. 3) gutzubringen.
 
-### § 23 — Einholung von Auskünften für die Träger der
-Rentenversicherung
+### § 23 — Einholung von Auskünften für die Träger der Rentenversicherung
 
 (1) Die Träger der Rentenversicherung können verlangen, daß der Renten Service für sie im Rahmen der datenschutzrechtlichen Vorschriften Auskünfte von anderen öffentlichen Stellen einholt. Der Renten Service ist berechtigt, die für die Einholung der Auskünfte erforderlichen Daten zu erheben, soweit dies für die Durchführung der Anpassung von Geldleistungen durch den Renten Service erforderlich ist.
 
@@ -299,8 +385,7 @@ Der Renten Service führt die Umrechnung des Rentenbestandes zur Umsetzung von R
 
 Die Deutsche Rentenversicherung Bund und der Renten Service können vereinbaren, daß dieser für die Träger der Rentenversicherung sonstige Aufgaben wahrnimmt, die mit der Auszahlung oder der Durchführung der Anpassung von Geldleistungen im Zusammenhang stehen.
 
-## Fünftes Kapitel: Vorschüsse zur Auszahlung von
-Geldleistungen und Abrechnung
+## Fünftes Kapitel: Vorschüsse zur Auszahlung von Geldleistungen und Abrechnung
 
 ### § 28 — Pflicht zur Zahlung monatlicher Vorschüsse
 
@@ -322,6 +407,8 @@ Der Renten Service erhält von den Trägern der Rentenversicherung zur Auszahlun
 
 3. für Zahlungen in das Ausland frühestens sechs Bankarbeitstage, jedoch nicht mehr als neun Kalendertage vor dem Auszahlungstag der laufenden Geldleistungen.
 
+Durch die Optimierung des grenzüberschreitenden Zahlungsverkehrs, insbesondere innerhalb der Europäischen Union, können weitere Vorschusstermine zwischen der Deutschen Rentenversicherung Bund und dem Renten Service im Einvernehmen mit dem Bundesamt für Soziale Sicherung vereinbart werden. Fällt der in Satz 1 Nr. 3 genannte Kalendertag der Vorschüsse auf einen Samstag, Sonn- oder Feiertag, sind die Vorschüsse am vorhergehenden Bankarbeitstag fällig; dabei werden regionale Feiertage berücksichtigt. Als Bankarbeitstag gilt jeder Kalendertag, an dem die Beschäftigten der Geldinstitute im Allgemeinen zur Arbeitsleistung verpflichtet sind.
+
 (2) (weggefallen)
 
 (3) Die Deutsche Rentenversicherung Bund kann vom Renten Service den Abschluß einer Vereinbarung verlangen, nach der für Vorschüsse, die Einmalzahlungen betreffen, andere Termine für die Vorschüsse gelten.
@@ -340,6 +427,8 @@ Der Renten Service erhält von den Trägern der Rentenversicherung zur Auszahlun
 
 2. nach Ablauf eines Kalenderjahres in einer Jahresabrechnung
 
+zusammen. Zu den sonstigen Daten im Sinne des Satzes 1 gehören auch Angaben über Beträge aus Zahlungen, die sich als nicht ausführbar erwiesen haben einschließlich der nicht ausgezahlten oder zurückgeflossenen Beträge aus nicht eingelösten Schecks oder vergleichbaren Zahlungsmitteln (§ 10 Abs. 1 und 2, § 15 Abs. 1 Satz 2 und § 16 Abs. 2). In die Jahresabrechnung sind auch die Nutzungsvorteile aus der wirtschaftlichen Nutzung des Treuhandvermögens (§ 3 Abs. 2 Satz 2 bis 5) einzustellen. Die Monatsübersicht und die Jahresabrechnung sind den Trägern der Rentenversicherung und der Deutschen Rentenversicherung Bund zuzuleiten, die Jahresabrechnung darüber hinaus auch dem Bundesministerium für Arbeit und Soziales und dem Bundesamt für Soziale Sicherung. Der Renten Service hat die Angaben in den Übersichten auf Verlangen eines Trägers der Rentenversicherung nachzuweisen.
+
 (2) Die Monatsübersicht soll bei der Festsetzung der weiteren Vorschüsse berücksichtigt werden.
 
 (3) Auf Grund der Jahresabrechnung überprüft die Deutsche Rentenversicherung Bund die Angaben des Renten Service, stellt die Abrechnungsergebnisse fest und führt den sich hieraus ergebenden Ausgleich durch. Der Ausgleich soll bei der Festsetzung der weiteren Vorschüsse verrechnet werden.
@@ -355,6 +444,8 @@ Der Renten Service erhält von den Trägern der Rentenversicherung zur Auszahlun
 1. Kosten für die Dienstleistung des Renten Service und
 
 2. Auslagen des Renten Service für die Inanspruchnahme von Dienstleistungen Dritter
+
+abdeckt und die Erwirtschaftung eines angemessenen Selbstfinanzierungsbeitrags des Renten Service im Bereich der Deutschen Post AG ermöglicht.
 
 (3) Der Vergütungsanspruch richtet sich
 
@@ -384,9 +475,19 @@ Der Renten Service erhält von den Trägern der Rentenversicherung zur Auszahlun
 
 1. Entgelte an Geldinstitute und sonstige Dritte für die Auszahlung von Geldleistungen,
 
-2. Entgelte an andere Geschäftsbereiche der Deutschen Post AG für die Versendung vona)Anpassungsmitteilungen undb)Vordrucken für Lebensbescheinigungen, die nicht im Zusammenhang mit einer Anpassung eingeholt werden können und Anpassungsmitteilungen und Vordrucken für Lebensbescheinigungen, die nicht im Zusammenhang mit einer Anpassung eingeholt werden können und
+2. Entgelte an andere Geschäftsbereiche der Deutschen Post AG für die Versendung von
 
-3. Entgelte an andere Geschäftsbereiche der Deutschen Post AG für die Produktion und die Versendung von a)Informationen an Rentenbezieher nach § 26a Satz 2 undb)Ausweisen zum Nachweis der Rentenberechtigung, soweit diese Entgelte zusätzlich entstehen. Informationen an Rentenbezieher nach § 26a Satz 2 und Ausweisen zum Nachweis der Rentenberechtigung, soweit diese Entgelte zusätzlich entstehen.
+a) Anpassungsmitteilungen und
+
+b) Vordrucken für Lebensbescheinigungen, die nicht im Zusammenhang mit einer Anpassung eingeholt werden können und
+
+3. Entgelte an andere Geschäftsbereiche der Deutschen Post AG für die Produktion und die Versendung von
+
+a) Informationen an Rentenbezieher nach § 26a Satz 2 und
+
+b) Ausweisen zum Nachweis der Rentenberechtigung, soweit diese Entgelte zusätzlich entstehen.
+
+Dies gilt auch für die Entgelte in den Fällen, in denen die physische Versendung durch digitale Verfahren ersetzt wird, die die Deutsche Post AG selbst betreibt oder für die sie Dienstleistungen Dritter in Anspruch nimmt.
 
 (2) Der Renten Service hat dafür Sorge zu tragen, daß die Auslagen für die Inanspruchnahme von Dienstleistungen Dritter so gering wie möglich gehalten werden.
 

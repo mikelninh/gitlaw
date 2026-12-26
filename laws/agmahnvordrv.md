@@ -18,6 +18,8 @@ Auf Grund des durch Artikel 3 Nr. 2 der Vereinfachungsnovelle vom 3. Dezember 19
 
 2. der in Anlage 2 bestimmte Vordruck für den Widerspruch.
 
+Dies gilt nicht für Mahnverfahren, in denen der Mahnbescheid im Ausland oder nach Artikel 32 des Zusatzabkommens zum NATO-Truppenstatut vom 3. August 1959 (BGBl. 1961 II S. 1183, 1218) zuzustellen ist.
+
 (2) Der in Anlage 1 bestimmte Vordruck ist als Durchschreibesatz im Format DIN A 4 auszuführen. Das Papiergewicht soll mindestens 60 g/qm betragen. Für das Vorblatt soll hellblaues (DIN 19300), für Blatt 3 hellgelbes (DIN 19300) Papier, für die übrigen Blätter weißes Papier verwendet werden. Das Durchschreibemittel muß so beschaffen sein, daß die Lesbarkeit der Durchschriften gewährleistet ist. Durchschreibemittel, die sich nicht aus dem Durchschreibesatz entfernen lassen (selbstdurchschreibendes Papier), dürfen verwendet werden, wenn der Vordruck nicht durch Postsendung an das Gericht übermittelt wird oder wenn er durch ausreichende Verpackung vor Durchdrucken während der Übermittlung geschützt wird. Das gleiche gilt für eine Ausführung des Durchschreibesatzes ohne den in den Trägerblättern für das Durchschreibemittel vorgesehenen Abriß.
 
 (3) Folgende Abweichungen von dem in Anlage 1 bestimmten Vordruck sind zulässig:
@@ -70,12 +72,24 @@ Die Länder können eine gemeinsame Koordinierungsstelle durch Verwaltungsverein
 
 ### § 6 — Angaben bei Verbraucherdarlehen und -finanzierungshilfen
 
+(1) Macht ein Unternehmer oder im Fall der Abtretung der Zessionar Forderungen aus einem Vertrag gemäß den §§ 491 bis 508 des Bürgerlichen Gesetzbuchs geltend, so hat der Unternehmer oder der Zessionar in dem für die Anspruchsbezeichnung vorgesehenen Feld des in Anlage 1 bestimmten Vordrucks zusätzlich folgende Angaben zu machen (§ 690 Abs. 1 Nr. 3 der Zivilprozessordnung): "Anspruch aus Vertrag gemäß den §§ 491 bis 508 des Bürgerlichen Gesetzbuchs vom .... Effektiver Jahreszins ... %". In den Fällen des § 504 und § 505 des Bürgerlichen Gesetzbuchs genügt die Angabe: "Anspruch aus Vertrag gemäß den §§ 491 bis 508 des Bürgerlichen Gesetzbuchs".
+
+(2) Macht ein Unternehmer oder im Fall der Abtretung der Zessionar Forderungen aus einem Vertrag geltend, für den das Verbraucherkreditgesetz gilt, so hat der Unternehmer oder der Zessionar in dem für die Anspruchsbezeichnung vorgesehenen Feld des in Anlage 1 bestimmten Vordrucks zusätzlich folgende Angaben zu machen (§ 690 Abs. 1 Nr. 3 der Zivilprozessordnung): "Anspruch aus Vertrag vom ..., für den das Verbraucherkreditgesetz gilt. Effektiver Jahreszins ... %". In den Fällen des § 5 des Verbraucherkreditgesetzes genügt die Angabe: "Anspruch aus Vertrag, für den das Verbraucherkreditgesetz gilt".
+
 ### § 7 — Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1978 in Kraft.
 
 ### Schlußformel
 
+Der Bundesminister für Arbeit und Sozialordnung Ehrenberg
+
 ### Anlage 1
 
+(Fundstelle: BGBl. I 2014, 1568 - 1580; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Vordruck für den Mahn- und Vollstreckungsbescheid
+
 ### Anlage 2
+
+(Fundstelle: BGBl. I 2001, 379 - 382)

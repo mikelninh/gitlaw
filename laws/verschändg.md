@@ -6,8 +6,7 @@
 
 ---
 
-## Art 2: Sondervorschriften für Verschollenheitsfälle
-aus Anlaß des Krieges 1939 bis 1945
+## Art 2: Sondervorschriften für Verschollenheitsfälle aus Anlaß des Krieges 1939 bis 1945
 
 ### § 1
 
@@ -18,6 +17,12 @@ aus Anlaß des Krieges 1939 bis 1945
 (3) §§ 4 bis 8 des Verschollenheitsgesetzes sind nicht anzuwenden.
 
 (4) Die Absätze 1 bis 3 gelten auch für einen Verschollenen, der in dem letzten Zeitpunkt, in dem er nach den vorhandenen Nachrichten noch gelebt hat, Angehöriger eines fremden Staates oder staatenlos war,
+
+a) wenn er in diesem Zeitpunkt seinen Wohnsitz oder seinen Aufenthalt im Geltungsbereich dieses Gesetzes hatte oder als Angehöriger der ehemaligen deutschen Wehrmacht am letzten Kriege teilgenommen hat, oder
+
+b) wenn der Ehegatte, ein Abkömmling oder ein anderer nach § 16 des Verschollenheitsgesetzes antragsberechtigter Verwandter des Verschollenen seinen Wohnsitz oder seinen gewöhnlichen Aufenthalt im Geltungsbereich dieses Gesetzes hat und die Todeserklärung beantragt.
+
+§ 12 Abs. 2 und 3 des Verschollenheitsgesetzes bleiben unberührt.
 
 ### § 2
 
@@ -59,8 +64,7 @@ Lebte der Verschollene außerhalb des Geltungsbereichs dieses Gesetzes an seinem
 
 In den Fällen des § 1 sind die Vorschriften des Verschollenheitsgesetzes anzuwenden, soweit in diesem Artikel nicht besondere Bestimmungen getroffen sind.
 
-## Art 3: Ergänzungen zu den Vorschriften des
-Eherechts über die Wiederverheiratung im Falle der Todeserklärung
+## Art 3: Ergänzungen zu den Vorschriften des Eherechts über die Wiederverheiratung im Falle der Todeserklärung
 
 ### § 1
 
@@ -94,6 +98,14 @@ Soweit eine Vorschrift dieses Gesetzes auf seinen Geltungsbereich Bezug nimmt, g
 
 -
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel III Sachgebiet B Abschnitt III
+### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel III Sachgebiet B Abschnitt III (BGBl. II 1990, 889, 953)
 
-9. ... Gesetz zur Änderung von Vorschriften des Verschollenheitsrechts in der im Bundesgesetzblatt Teil III, Gliederungsnummer 401-7, veröffentlichten Fassung ... mit folgenden Maßgaben:a)Die Vorschriften dieser Gesetze sind auf Verfahren, die vor dem Wirksamwerden des Beitritts in dem in Artikel 3 des Vertrags genannten Gebiet bereits eingeleitet sind, nicht anzuwenden. Solche Verfahren sind auf der Grundlage des bislang in dem in Artikel 3 des Vertrages genannten Gebiet geltenden Rechts abzuschließen. b)Die Wirkung einer vor dem Wirksamwerden des Beitritts erfolgten Todeserklärung bestimmt sich nach dem bislang in dem in Artikel 3 des Vertrages genannten Gebiet geltenden Recht. Die Vorschriften dieser Gesetze sind auf Verfahren, die vor dem Wirksamwerden des Beitritts in dem in Artikel 3 des Vertrags genannten Gebiet bereits eingeleitet sind, nicht anzuwenden. Solche Verfahren sind auf der Grundlage des bislang in dem in Artikel 3 des Vertrages genannten Gebiet geltenden Rechts abzuschließen. Die Wirkung einer vor dem Wirksamwerden des Beitritts erfolgten Todeserklärung bestimmt sich nach dem bislang in dem in Artikel 3 des Vertrages genannten Gebiet geltenden Recht.
+Abschnitt III Bundesrecht tritt in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft: ...
+
+9. ... Gesetz zur Änderung von Vorschriften des Verschollenheitsrechts in der im Bundesgesetzblatt Teil III, Gliederungsnummer 401-7, veröffentlichten Fassung
+
+... mit folgenden Maßgaben:
+
+a) Die Vorschriften dieser Gesetze sind auf Verfahren, die vor dem Wirksamwerden des Beitritts in dem in Artikel 3 des Vertrags genannten Gebiet bereits eingeleitet sind, nicht anzuwenden. Solche Verfahren sind auf der Grundlage des bislang in dem in Artikel 3 des Vertrages genannten Gebiet geltenden Rechts abzuschließen.
+
+b) Die Wirkung einer vor dem Wirksamwerden des Beitritts erfolgten Todeserklärung bestimmt sich nach dem bislang in dem in Artikel 3 des Vertrages genannten Gebiet geltenden Recht.

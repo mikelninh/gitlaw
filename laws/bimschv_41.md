@@ -24,17 +24,29 @@ Diese Verordnung gilt für:
 
 Im Sinne dieser Verordnung sind:
 
-1. Prüfbereich die von der zuständigen Behörde in der Bekanntgabe einer Stelle bezeichnete Kombination von Tätigkeitsbereichen und Stoffbereichen nach Anlage 1;
+1. Prüfbereich
 
-2. Ermittlungen Messungen, Kalibrierungen, Prüfungen und Berechnungen, die für die Beurteilung der Emissionen oder Immissionen von Anlagen notwendig sind und von bekannt gegebenen Stellen durchgeführt werden;
+die von der zuständigen Behörde in der Bekanntgabe einer Stelle bezeichnete Kombination von Tätigkeitsbereichen und Stoffbereichen nach Anlage 1;
 
-3. Fachlich verantwortliche Personen und deren Stellvertreter die für die Durchführung von Ermittlungen verantwortlichen natürlichen Personen einer bekannt gegebenen Stelle;
+2. Ermittlungen
 
-4. Standort derjenige geografische Ort, von dem aus eine bekannt gegebene Stelle tätig wird, um Dienstleistungen zur Erfüllung der Ermittlungsaufgaben zu erbringen;
+Messungen, Kalibrierungen, Prüfungen und Berechnungen, die für die Beurteilung der Emissionen oder Immissionen von Anlagen notwendig sind und von bekannt gegebenen Stellen durchgeführt werden;
 
-5. Prüfungsbereich die von der zuständigen Behörde in der Bekanntgabe von Sachverständigen bezeichnete Kombination aus Anlagenarten und Fachgebieten nach Anlage 2;
+3. Fachlich verantwortliche Personen und deren Stellvertreter
 
-6. Sachverständige oder Sachverständiger eine natürliche Person.
+die für die Durchführung von Ermittlungen verantwortlichen natürlichen Personen einer bekannt gegebenen Stelle;
+
+4. Standort
+
+derjenige geografische Ort, von dem aus eine bekannt gegebene Stelle tätig wird, um Dienstleistungen zur Erfüllung der Ermittlungsaufgaben zu erbringen;
+
+5. Prüfungsbereich
+
+die von der zuständigen Behörde in der Bekanntgabe von Sachverständigen bezeichnete Kombination aus Anlagenarten und Fachgebieten nach Anlage 2;
+
+6. Sachverständige oder Sachverständiger
+
+eine natürliche Person.
 
 ## Unterabschnitt 1: Stellen im Sinne von § 29b Absatz 1 des Bundes-Immissionsschutzgesetzes
 
@@ -72,9 +84,31 @@ Die für eine Bekanntgabe gemäß § 29b Absatz 2 Satz 2 des Bundes-Immissionssc
 
 (2) Die erforderliche Zuverlässigkeit ist in der Regel nicht gegeben, wenn eine der in Absatz 1 bezeichneten Personen
 
-1. wegen Verletzung der Vorschriften a)des Strafrechts über gemeingefährliche Delikte oder Delikte gegen die Umwelt,b)des Natur- und Landschaftsschutz-, Chemikalien-, Gentechnik- oder Strahlenschutzrechts,c)des Lebensmittel-, Arzneimittel-, Pflanzenschutz- oder Infektionsschutzrechts,d)des Gewerbe-, Produktsicherheits- oder Arbeitsschutzrechts odere)des Betäubungsmittel-, Waffen- oder Sprengstoffrechtszu einer Freiheitsstrafe, Jugendstrafe oder Geldstrafe rechtskräftig verurteilt worden ist oder des Strafrechts über gemeingefährliche Delikte oder Delikte gegen die Umwelt, des Natur- und Landschaftsschutz-, Chemikalien-, Gentechnik- oder Strahlenschutzrechts, des Lebensmittel-, Arzneimittel-, Pflanzenschutz- oder Infektionsschutzrechts, des Gewerbe-, Produktsicherheits- oder Arbeitsschutzrechts oder des Betäubungsmittel-, Waffen- oder Sprengstoffrechts
+1. wegen Verletzung der Vorschriften
 
-2. wegen Verletzung der Vorschriften a)des Immissionsschutz-, Abfall-, Wasser-, Natur- und Landschaftsschutz-, Bodenschutz-, Chemikalien-, Gentechnik- oder Atom- und Strahlenschutzrechts,b)des Lebensmittel-, Arzneimittel-, Pflanzenschutz- oder Infektionsschutzrechts,c)des Gewerbe-, Produktsicherheits- oder Arbeitsschutzrechts oderd)des Betäubungsmittel-, Waffen- oder Sprengstoffrechtsinnerhalb der letzten fünf Jahre vor Antragstellung mit einer Geldbuße in Höhe von mehr als fünfhundert Euro belegt worden ist. des Immissionsschutz-, Abfall-, Wasser-, Natur- und Landschaftsschutz-, Bodenschutz-, Chemikalien-, Gentechnik- oder Atom- und Strahlenschutzrechts, des Lebensmittel-, Arzneimittel-, Pflanzenschutz- oder Infektionsschutzrechts, des Gewerbe-, Produktsicherheits- oder Arbeitsschutzrechts oder des Betäubungsmittel-, Waffen- oder Sprengstoffrechts
+a) des Strafrechts über gemeingefährliche Delikte oder Delikte gegen die Umwelt,
+
+b) des Natur- und Landschaftsschutz-, Chemikalien-, Gentechnik- oder Strahlenschutzrechts,
+
+c) des Lebensmittel-, Arzneimittel-, Pflanzenschutz- oder Infektionsschutzrechts,
+
+d) des Gewerbe-, Produktsicherheits- oder Arbeitsschutzrechts oder
+
+e) des Betäubungsmittel-, Waffen- oder Sprengstoffrechts
+
+zu einer Freiheitsstrafe, Jugendstrafe oder Geldstrafe rechtskräftig verurteilt worden ist oder
+
+2. wegen Verletzung der Vorschriften
+
+a) des Immissionsschutz-, Abfall-, Wasser-, Natur- und Landschaftsschutz-, Bodenschutz-, Chemikalien-, Gentechnik- oder Atom- und Strahlenschutzrechts,
+
+b) des Lebensmittel-, Arzneimittel-, Pflanzenschutz- oder Infektionsschutzrechts,
+
+c) des Gewerbe-, Produktsicherheits- oder Arbeitsschutzrechts oder
+
+d) des Betäubungsmittel-, Waffen- oder Sprengstoffrechts
+
+innerhalb der letzten fünf Jahre vor Antragstellung mit einer Geldbuße in Höhe von mehr als fünfhundert Euro belegt worden ist.
 
 (3) Die erforderliche Zuverlässigkeit ist in der Regel auch dann nicht gegeben, wenn eine der in Absatz 1 bezeichneten Personen
 
@@ -107,6 +141,8 @@ Die erforderliche Fachkunde im Sinne des § 29b Absatz 2 Satz 2 des Bundes-Immis
 3. über grundlegende Kenntnisse in Verfahrens- und Sicherheitstechnik und in systematischen Methoden der Gefahrenanalyse verfügt,
 
 4. in Bezug auf die beantragten Prüfungsbereiche über umfassende Fachkenntnisse sowie Kenntnisse in für die Anlagensicherheit maßgebenden Gesetzen, Verordnungen und Technischen Regeln verfügt.
+
+In begründeten Einzelfällen kann abweichend von Satz 1 Nummer 1 und 2 eine nicht akademische Ausbildung mit mindestens fünfjähriger beruflicher Praxis im Bekanntgabebereich anerkannt werden, wenn dies im Hinblick auf die Aufgabenstellung im Einzelfall als gleichwertig anzusehen ist.
 
 ### § 8 — Unabhängigkeit von Sachverständigen
 
@@ -184,7 +220,17 @@ Bekannt zu gebende Sachverständige haben hinsichtlich der einzusetzenden Aussta
 
 (1) Die nach Gesetz, Satzung oder Gesellschaftsvertrag zur Vertretung oder Geschäftsführung berechtigten Personen der bekannt gegebenen Stelle sind verpflichtet,
 
-1. wesentliche Änderungen, die die Erfüllung der Voraussetzungen der Bekanntgabe betreffen, unverzüglich der zuständigen Behörde mitzuteilen, insbesondere diejenigen, die a)die Veränderung der personellen Ausstattung oder die Fachkunde des in § 4 genannten Personals betreffen,b)sich auf den Gesellschaftsvertrag, die Aufnahme oder den Wechsel eines Gesellschafters oder einer Gesellschafterin, Änderungen der Kapital- oder Beteiligungsverhältnisse, die Rechtsform, die Bezeichnung oder den Sitz der Stelle beziehen,c)die Unabhängigkeit berühren,d)die Zuverlässigkeit betreffen odere)die gerätetechnische Ausstattung betreffen, die Veränderung der personellen Ausstattung oder die Fachkunde des in § 4 genannten Personals betreffen, sich auf den Gesellschaftsvertrag, die Aufnahme oder den Wechsel eines Gesellschafters oder einer Gesellschafterin, Änderungen der Kapital- oder Beteiligungsverhältnisse, die Rechtsform, die Bezeichnung oder den Sitz der Stelle beziehen, die Unabhängigkeit berühren, die Zuverlässigkeit betreffen oder die gerätetechnische Ausstattung betreffen,
+1. wesentliche Änderungen, die die Erfüllung der Voraussetzungen der Bekanntgabe betreffen, unverzüglich der zuständigen Behörde mitzuteilen, insbesondere diejenigen, die
+
+a) die Veränderung der personellen Ausstattung oder die Fachkunde des in § 4 genannten Personals betreffen,
+
+b) sich auf den Gesellschaftsvertrag, die Aufnahme oder den Wechsel eines Gesellschafters oder einer Gesellschafterin, Änderungen der Kapital- oder Beteiligungsverhältnisse, die Rechtsform, die Bezeichnung oder den Sitz der Stelle beziehen,
+
+c) die Unabhängigkeit berühren,
+
+d) die Zuverlässigkeit betreffen oder
+
+e) die gerätetechnische Ausstattung betreffen,
 
 2. die gerätetechnische Ausstattung jeweils dem Stand der Technik anzupassen,
 
@@ -210,7 +256,13 @@ Bekannt zu gebende Sachverständige haben hinsichtlich der einzusetzenden Aussta
 
 6. den für die Bekanntgabe zuständigen Behörden der Länder, in denen die Stelle tätig geworden ist, bis zum 31. März eines Jahres mitzuteilen, welche Ermittlungen im Vorjahr gemäß Bekanntgabebescheid durchgeführt worden sind,
 
-7. pro Prüfbereich, pro Standort und pro Bekanntgabezeitraum zweimal unter Einbeziehung des fachkundigen Personals des jeweiligen Standortes auf eigene Kosten a)an einem akkreditierten Ringversuch teilzunehmen, der durch die obersten Immissionsschutzbehörden der Länder anerkannt ist, oderb)an entsprechenden Maßnahmen zur Qualitätssicherung teilzunehmen, falls keine Ringversuche nach Buchstabe a angeboten werden,und deren Ergebnisse unverzüglich der für die Bekanntgabe zuständigen Behörde vorzulegen, an einem akkreditierten Ringversuch teilzunehmen, der durch die obersten Immissionsschutzbehörden der Länder anerkannt ist, oder an entsprechenden Maßnahmen zur Qualitätssicherung teilzunehmen, falls keine Ringversuche nach Buchstabe a angeboten werden,
+7. pro Prüfbereich, pro Standort und pro Bekanntgabezeitraum zweimal unter Einbeziehung des fachkundigen Personals des jeweiligen Standortes auf eigene Kosten
+
+a) an einem akkreditierten Ringversuch teilzunehmen, der durch die obersten Immissionsschutzbehörden der Länder anerkannt ist, oder
+
+b) an entsprechenden Maßnahmen zur Qualitätssicherung teilzunehmen, falls keine Ringversuche nach Buchstabe a angeboten werden,
+
+und deren Ergebnisse unverzüglich der für die Bekanntgabe zuständigen Behörde vorzulegen,
 
 8. der für die Bekanntgabe zuständigen Behörde auf Verlangen alle erforderlichen Unterlagen über im Rahmen der Bekanntgabe durchgeführte Ermittlungen vorzulegen und
 
@@ -224,7 +276,15 @@ Bekannt zu gebende Sachverständige haben hinsichtlich der einzusetzenden Aussta
 
 (1) Für bekannt gegebene Sachverständige gilt § 16 Absatz 1 Nummer 1 Buchstabe c bis e und Nummer 2 und 3 entsprechend. Sie sind zusätzlich verpflichtet,
 
-1. neben den im Rahmen ihrer Aufträge anzufertigenden Prüfungsberichten Erfahrungen, die bei der Durchführung der sicherheitstechnischen Prüfungen und der Prüfungen sicherheitstechnischer Unterlagen gemacht werden, so aufzuzeichnen, dass sie ausgewertet werden können; die Aufzeichnungen müssen insbesondere Folgendes enthalten: a)Angaben über Anlagenart, Grund, Zeitpunkt, Gegenstand und Umfang der Prüfung,b)Angaben über die bei der Prüfung festgestellten Mängel sowie Vorschläge zu deren Abhilfe,c)grundlegende Folgerungen für die Verbesserung der Anlagensicherheit, einschließlich Störfallvorsorge, sowied)Angaben über eingegangene Beschwerden, getroffene Abhilfe und Maßnahmen zur Verbesserung der Qualität der Prüfung; Angaben über Anlagenart, Grund, Zeitpunkt, Gegenstand und Umfang der Prüfung, Angaben über die bei der Prüfung festgestellten Mängel sowie Vorschläge zu deren Abhilfe, grundlegende Folgerungen für die Verbesserung der Anlagensicherheit, einschließlich Störfallvorsorge, sowie Angaben über eingegangene Beschwerden, getroffene Abhilfe und Maßnahmen zur Verbesserung der Qualität der Prüfung;
+1. neben den im Rahmen ihrer Aufträge anzufertigenden Prüfungsberichten Erfahrungen, die bei der Durchführung der sicherheitstechnischen Prüfungen und der Prüfungen sicherheitstechnischer Unterlagen gemacht werden, so aufzuzeichnen, dass sie ausgewertet werden können; die Aufzeichnungen müssen insbesondere Folgendes enthalten:
+
+a) Angaben über Anlagenart, Grund, Zeitpunkt, Gegenstand und Umfang der Prüfung,
+
+b) Angaben über die bei der Prüfung festgestellten Mängel sowie Vorschläge zu deren Abhilfe,
+
+c) grundlegende Folgerungen für die Verbesserung der Anlagensicherheit, einschließlich Störfallvorsorge, sowie
+
+d) Angaben über eingegangene Beschwerden, getroffene Abhilfe und Maßnahmen zur Verbesserung der Qualität der Prüfung;
 
 2. die vorgenannten Aufzeichnungen einmal jährlich zusammenzufassen und der zuständigen Behörde auf Verlangen vorzulegen;
 
@@ -234,9 +294,23 @@ Bekannt zu gebende Sachverständige haben hinsichtlich der einzusetzenden Aussta
 
 5. die vom Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit im Bundesanzeiger veröffentlichten sicherheitstechnischen Regeln zu berücksichtigen;
 
-6. einen Prüfauftrag nicht anzunehmen, wenn sie im Rahmen a)der Planung oder des Genehmigungsverfahrens,b)der Erstellung des Konzepts zur Verhinderung von Störfällen,c)der Erstellung des Sicherheitsberichts oderd)der Erstellung des internen Alarm- und Gefahrenabwehrplansfür den Betreiber der Anlage, auf die sich der Prüfungsauftrag beziehen soll, Aufträge durchgeführt haben, durch die sie bei einer nachfolgenden Prüfungstätigkeit in einen Interessenskonflikt geraten könnten; der Planung oder des Genehmigungsverfahrens, der Erstellung des Konzepts zur Verhinderung von Störfällen, der Erstellung des Sicherheitsberichts oder der Erstellung des internen Alarm- und Gefahrenabwehrplans
+6. einen Prüfauftrag nicht anzunehmen, wenn sie im Rahmen
 
-7. zur Aufrechterhaltung der Fachkunde a)sich entsprechend der Entwicklung des Standes der Technik und der Sicherheitstechnik fortzubilden undb)alle zwei Jahre an einem vom Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit autorisierten Meinungs- und Erfahrungsaustausch teilzunehmen; sich entsprechend der Entwicklung des Standes der Technik und der Sicherheitstechnik fortzubilden und alle zwei Jahre an einem vom Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit autorisierten Meinungs- und Erfahrungsaustausch teilzunehmen;
+a) der Planung oder des Genehmigungsverfahrens,
+
+b) der Erstellung des Konzepts zur Verhinderung von Störfällen,
+
+c) der Erstellung des Sicherheitsberichts oder
+
+d) der Erstellung des internen Alarm- und Gefahrenabwehrplans
+
+für den Betreiber der Anlage, auf die sich der Prüfungsauftrag beziehen soll, Aufträge durchgeführt haben, durch die sie bei einer nachfolgenden Prüfungstätigkeit in einen Interessenskonflikt geraten könnten;
+
+7. zur Aufrechterhaltung der Fachkunde
+
+a) sich entsprechend der Entwicklung des Standes der Technik und der Sicherheitstechnik fortzubilden und
+
+b) alle zwei Jahre an einem vom Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit autorisierten Meinungs- und Erfahrungsaustausch teilzunehmen;
 
 8. den Schutz von Betriebs- und Geschäftsgeheimnissen sowie von Geheimnissen aus Gründen der öffentlichen Sicherheit zu gewährleisten.
 
@@ -268,16 +342,75 @@ VDI-Richtlinien, ISO-, DIN- und DIN-EN-Normen, auf die in dieser Verordnung verw
 
 Bestehende Bekanntgaben für Stellen und Sachverständige, die vor dem 2. Mai 2013 erteilt wurden, gelten in ihrem bisherigen Geltungsbereich fort, bis eine neue bundesweite Bekanntgabe erfolgt. Abweichend von Satz 1 gilt § 16 mit Ausnahme von Absatz 4 Nummer 2 für bestehende Bekanntgaben für Stellen und gelten § 11 Absatz 4 und § 17 für bestehende Bekanntgaben für Sachverständige jeweils ab dem 2. Mai 2013.
 
-### Anlage 1 — (zu § 2 Nummer 1, § 4 Absatz 1, § 12 Absatz 2, § 13 Absatz 1 und § 16 Absatz 3 und 5)
+### Anlage 1 — (zu § 2 Nummer 1, § 4 Absatz 1, § 12 Absatz 2, § 13 Absatz 1 und § 16 Absatz 3 und 5) Prüfbereiche für Stellen
+
+(Fundstelle: BGBl. I 2013, 1008)
 
 Prüfbereiche ergeben sich aus der Kombination von Tätigkeitsbereichen (A.) und Stoffbereichen (B.).
 
+A. Tätigkeitsbereiche
+
+| Nr. | Gruppe I Ermittlung der Emissionen (Luft) | Gruppe II Überprüfung des ordnungsgemäßen Einbaus und der Funktion sowie Kalibrierung kontinuierlich arbeitender Emissionsmess- einrichtungen Voraussetzung ist Gruppe I | Gruppe III Überprüfung instationär genutzter Messeinrichtungen (Luft) | Gruppe IV Ermittlung der Immissionen (Luft) | Gruppe V Ermittlung von Geräuschen | Gruppe VI Ermittlung von Erschütterungen |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Messaufgaben nach §§ 26, 28 BImSchG und entsprechende Messaufgaben nach Verordnungen zur Durchführung des BImSchG | Überprüfungen und Kalibrierungen von Messeinrichtungen an Anlagen, die eine gerätetechnische Ausstattung und Kenntnisse und Erfahrungen erfordern | Überprüfungen und Kalibrierungen von Messeinrichtungen, die im nicht stationären Betrieb eingesetzt werden | §§ 26, 28 BImSchG und entsprechende Messaufgaben nach Verordnungen zur Durchführung des BImSchG | §§ 26, 28 BImSchG und entsprechende Messaufgaben nach Verordnungen zur Durchführung des BImSchG | §§ 26, 28 BImSchG und entsprechende Messaufgaben nach Verordnungen zur Durchführung des BImSchG |
+| 2 | Nummer 1 und Messaufgaben, die eine spezielle gerätetechnische Ausstattung und spezielle Erfahrungen des fachkundigen Personals erfordern | Nummer 1 und Überprüfungen und Kalibrierungen von Messeinrichtungen an Anlagen, die eine spezielle gerätetechnische Ausstattung und spezielle Erfahrungen des fachkundigen Personals erfordern |  |  |  |  |
+
+B. Stoffbereiche
+
+| Kennung | Aufgabenbereich (für die Gruppen I, II und IV) |
+| --- | --- |
+| P | partikelförmige und an Partikeln adsorbierte Stoffe |
+| G | gasförmige anorganische und organische Stoffe |
+| O | Gerüche |
+| Sp | spezielle Probenahme von Stoffen, die einen besonderen Aufwand bei der Probenahme oder Analyse erfordern |
+| Sa | spezielle Analyse von Stoffen, die einen besonderen Aufwand bei der Probenahme oder Analyse erfordern |
+
 Die Bekanntgabe innerhalb der vorgenannten Tätigkeits- und Stoffbereiche ist begrenzt durch die im Bekanntgabeverfahren vorgelegte Akkreditierung mit den dort beschriebenen Mess- und Untersuchungsmethoden. Grundsätzlich gilt für eine bekannt gegebene Stelle das Gebot der Einheit von Probenahme und Analytik; davon ausgenommen sind die besonders aufwändigen Messverfahren in den Stoffbereichen Sp und Sa.
 
-### Anlage 2 — (zu § 2 Nummer 5, § 7 Nummer 2, § 12 Absatz 2, § 13 Absatz 2 und § 13 Absatz 2a)
+### Anlage 2 — (zu § 2 Nummer 5, § 7 Nummer 2, § 12 Absatz 2, § 13 Absatz 2 und § 13 Absatz 2a) Prüfungsbereiche für Sachverständige
+
+(Fundstelle: BGBl. I 2013, 1009 - 1010 bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 Prüfungsbereiche ergeben sich aus der Kombination von Anlagenarten (A.) und Fachgebieten (B.).
+
+A. Anlagenarten
 
 1. Anlagenarten oder Gruppen von Anlagenarten gemäß Anhang 1 der Vierten Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes (Verordnung über genehmigungsbedürftige Anlagen – 4. BImSchV) in der jeweils gültigen Fassung, auch soweit die dort genannten Schwellen unterschritten werden;
 
 2. nicht genehmigungsbedürftige Anlagenarten, die Betriebsbereich oder Teil eines Betriebsbereichs sein können.
+
+B. Fachgebiete
+
+| Nr. | Fachgebiet | Beschreibung |
+| --- | --- | --- |
+| 1 | Auslegung von Anlagen und Anlagenteilen | Auslegung (Festigkeit, Dimensionierung, Standsicherheit etc.) von Anlagen, Anlagenteilen, Apparaten, Rohrleitungen u. Ä. unter besonderer Berücksichtigung der Beanspruchungen bei einer Störung des bestimmungsgemäßen Betriebs |
+| 2 | Errichtung von Anlagen und Anlagenteilen |  |
+| 2.1 | Prüfung von Anlagenteilen vor Ort | Prüfungen von Anlagenteilen und Komponenten während der Errichtung vor Ort; Prüfungen vor Ort, wie z. B. nach Vorgaben des technischen Regelwerkes; Funktionsprüfungen |
+| 2.2 | Qualitätssicherung, Prüfung auf Konformität | Qualitätssicherung der Errichtung, Prüfung von Anlagen auf Konformität mit den vorliegenden Unterlagen (z. B. Genehmigungsunterlagen, Baupläne) und den Gegebenheiten vor Ort |
+| 3 | verfahrenstechnische Prozessführung | verfahrenstechnische Prozessführung und Auslegung von Anlagen oder Anlagenteilen sowie Beherrschung von Störungen des bestimmungsgemäßen Betriebs, beispielsweise Projektierung, Anlagenplanung, Erstellung oder Prüfung von Anlagenschutzkonzepten (z. B. Brandschutz, Explosionsschutz, Mess-, Steuer- und Regeltechnik (MSR-Technik), Prozessleittechnik (PLT) |
+| 4 | Instandhaltung von Anlagen |  |
+| 5 | Statik von baulichen Anlagenteilen | Prüfung der Auslegung bzw. der Statik von Anlagenteilen (einschließlich der für diese relevanten Pflichten der 12. BImSchV – Störfallverordnung) |
+| 6 | Werkstoffe |  |
+| 6.1 | Werkstoffprüfung | Werkstoffprüfung (Prüfinstitut, Prüflabor) |
+| 6.2 | Werkstoffbeurteilung | Werkstoffbeurteilung (Werkstoffeignung, Werkstoffverträglichkeit) |
+| 7 | Versorgung mit Energien und Medien |  |
+| 8 | umgebungsbedingte Gefahrenquellen |  |
+| 9 | Elektrotechnik |  |
+| 10 | MSR-/Prozessleittechnik |  |
+| 10.1 | MSR-/Prozessleittechnik | Mess-, Steuer- und Regeltechnik, Prozessleittechnik (hard- und softwaremäßige Ausführung, Betrieb und Prüfung von MSR-Technik/PLT) |
+| 10.2 | Prozessleittechnik – Cyber-Security | Informationstechnische Prüfung der Sicherheit von IT- (Informationstechnologie) und OT- (operative Technologie) Systemen (z. B. Schutz vor cyberphysischen Angriffen) |
+| 11 | systematische Methoden der Gefahrenanalyse |  |
+| 12 | Stoffeigenschaften | chemische, physikalische, human- und ökotoxikologische Eigenschaften von Stoffen, Gemischen und Abfällen |
+| 12.1 | Bewertung der Stoffeigenschaften | Bewertung chemischer, physikalischer und reaktionstechnischer Eigenschaften von Stoffen, Gemischen und Abfällen |
+| 12.2 | Ermittlung von Stoffeigenschaften | Ermittlung chemischer, physikalischer und reaktionstechnischer Eigenschaften von Stoffen, Gemischen und Abfällen |
+| 12.3 | spezielle toxikologische Fragestellungen | Bearbeitung von speziellen toxikologischen Fragestellungen zu Stoffen, Gemischen und Abfällen |
+| 13 | Auswirkungsbetrachtungen | Auswirkungen von Störfällen, anderen Schadensereignissen sowie sonstigen Störungen des bestimmungsgemäßen Betriebs, Ermittlung, Berechnung und Bewertung |
+| 14 | betriebliche Alarm- und Gefahrenabwehrpläne |  |
+| 15 | Brandschutz |  |
+| 15.1 | Fachfragen zum Brandschutz einschließlich Löschwasserrückhaltung | Prüfung von speziellen Fachfragen zum vorbeugenden, baulichen und abwehrenden Brandschutz, einschließlich Löschwasserrückhaltung |
+| 15.2 | experimentelle Untersuchungen zum Brandschutz | Durchführung von experimentellen Untersuchungen zum Brandschutz und zu Brandursachen |
+| 16 | Explosionsschutz |  |
+| 16.1 | Prüfung von speziellen Fachfragen zum Explosionsschutz |  |
+| 16.2 | experimentelle Untersuchungen zum Explosionsschutz | Durchführung von experimentellen Untersuchungen zum Explosionsschutz (Prüfinstitut, Prüflabor) |
+| 17 | Sicherheitsmanagement und Betriebsorganisation | Sicherheitsmanagement und Betriebsorganisation (Bearbeitung organisations- und managementspezifischer Fragestellungen) |
+| 18 | Sonstiges |  |

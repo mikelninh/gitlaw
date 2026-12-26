@@ -2,7 +2,7 @@
 
 **Abkürzung:** FZAusnV 2
 **Ausfertigungsdatum:** 2025-02-07
-**Stand:** V aufgeh. durch § 6 Satz 2 dieser V mWv 1.2.2030
+**Hinweis:** V aufgeh. durch § 6 Satz 2 dieser V mWv 1.2.2030
 
 ---
 

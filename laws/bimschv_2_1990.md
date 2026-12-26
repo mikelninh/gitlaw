@@ -12,6 +12,40 @@ Auf Grund des § 23 Abs. 1 des Bundes-Immissionsschutzgesetzes in der Fassung de
 
 ### Inhaltsübersicht
 
+| Erster Abschnitt |  |
+| --- | --- |
+|  | Allgemeine Vorschriften |
+| § 1 | Anwendungsbereich |
+| § 2 | Einsatzstoffe |
+| Zweiter Abschnitt |  |
+|  | Errichtung und Betrieb |
+| § 3 | Oberflächenbehandlungsanlagen |
+| § 4 | Chemischreinigungs- und Textilausrüstungsanlagen |
+| § 5 | Extraktionsanlagen |
+| Dritter Abschnitt |  |
+|  | Anforderungen an Altanlagen |
+| § 6 | (weggefallen) |
+| § 7 | (weggefallen) |
+| § 8 | (weggefallen) |
+| § 9 | (weggefallen) |
+| Vierter Abschnitt |  |
+|  | Eigenkontrolle und Überwachung |
+| § 10 | Messöffnungen |
+| § 11 | Eigenkontrolle |
+| § 12 | Überwachung |
+| Fünfter Abschnitt |  |
+|  | Gemeinsame Vorschriften |
+| § 13 | Umgang mit leichtflüchtigen halogenierten organischen Verbindungen |
+| § 14 | Ableitung der Abgase |
+| § 15 | An- und Abfahren von Anlagen |
+| § 16 | Allgemeine Anforderungen |
+| § 17 | Berichterstattung an die Europäische Kommission, Unterrichtung der Öffentlichkeit |
+| § 18 | Weitergehende Anforderungen |
+| § 19 | Zulassung von Ausnahmen |
+| § 20 | Ordnungswidrigkeiten |
+| Sechster Abschnitt |  |
+| (weggefallen) |  |
+
 ## Erster Abschnitt: Allgemeine Vorschriften
 
 ### § 1 — Anwendungsbereich
@@ -36,6 +70,8 @@ Auf Grund des § 23 Abs. 1 des Bundes-Immissionsschutzgesetzes in der Fassung de
 
 2. Dichlormethan darf nicht beim Betrieb von Chemischreinigungs- und Textilausrüstungsanlagen eingesetzt werden.
 
+Die Einschränkung für Dichlormethan nach Satz 4 Nr. 2 gilt nicht für Anlagen, in denen unter Verwendung dieses Stoffes ausschließlich Felle entfettet werden. Werden Zusatzstoffe ab dem 25. August 2001 als krebserzeugend eingestuft oder bekannt gegeben, dürfen sie abweichend von Satz 3 noch bis zum Ablauf von einem Jahr nach der Einstufung oder Bekanntgabe eingesetzt werden.
+
 ## Zweiter Abschnitt: Errichtung und Betrieb
 
 ### § 3 — Oberflächenbehandlungsanlagen
@@ -47,6 +83,8 @@ Auf Grund des § 23 Abs. 1 des Bundes-Immissionsschutzgesetzes in der Fassung de
 2. die Massenkonzentration an leichtflüchtigen halogenierten organischen Verbindungen in der Anlagenluft im Entnahmebereich unmittelbar vor der Entnahme des Behandlungsgutes aus dem Gehäuse 1 Gramm je Kubikmeter, bezogen auf das Abgasvolumen im Normzustand (273,15 Kelvin, 1 013 Hektopascal), nicht überschreitet und
 
 3. eine selbsttätige Verriegelung sicherstellt, daß die Entnahme des Behandlungsgutes aus dem Entnahmebereich erst erfolgen kann, wenn die in Nummer 2 genannte Massenkonzentration nach dem Ergebnis einer laufenden meßtechnischen Überprüfung nicht mehr überschritten wird.
+
+Wird die Anlagenluft im Entnahmebereich abgesaugt, bezieht sich die in Satz 1 Nr. 2 genannte Massenkonzentration auf den Austritt der Anlagenluft aus dem Entnahmebereich.
 
 (2) Abgesaugte Abgase sind einem Abscheider zuzuführen, mit dem sichergestellt wird, daß die Emissionen an leichtflüchtigen halogenierten organischen Verbindungen im unverdünnten Abgas eine Massenkonzentration von 20 Milligramm je Kubikmeter, bezogen auf das Abgasvolumen im Normzustand, nicht überschreiten. Die abgeschiedenen leichtflüchtigen halogenierten organischen Verbindungen sind zurückzugewinnen. Bei der Verwendung von Stoffen oder Gemischen nach § 2 Abs. 1, die nicht durch weniger schädliche Stoffe oder Gemische ersetzt werden können, hat der Betreiber sicherzustellen, dass die Emissionen an den dort genannten flüchtigen organischen Verbindungen, auch beim Vorhandensein mehrerer dieser Verbindungen, einen Massenstrom von 5 Gramm je Stunde oder im unverdünnten Abgas eine Massenkonzentration von 2 Milligramm je Kubikmeter, bezogen auf das Abgasvolumen im Normzustand, nicht überschreiten. Nach Abscheidern hinter Oberflächenbehandlungsanlagen müssen bei einem Abgasvolumenstrom von mehr als 500 Kubikmetern je Stunde entweder Einrichtungen zur kontinuierlichen Messung unter Verwendung einer aufzeichnenden Meßeinrichtung für die Massenkonzentration an leichtflüchtigen halogenierten organischen Verbindungen im Abgas oder Einrichtungen verwendet werden, die einen Anstieg der Massenkonzentration auf mehr als 1 Gramm je Kubikmeter registrieren und in diesem Fall eine Zwangsabschaltung der an den Abscheider angeschlossenen Oberflächenbehandlungsanlagen auslösen.
 
@@ -78,15 +116,13 @@ Auf Grund des § 23 Abs. 1 des Bundes-Immissionsschutzgesetzes in der Fassung de
 
 Extraktionsanlagen sind so zu errichten und zu betreiben, daß die Abgase einem Abscheider zugeführt werden, mit dem sichergestellt wird, daß die Emissionen an leichtflüchtigen halogenierten organischen Verbindungen im unverdünnten Abgas eine Massenkonzentration von 20 Milligramm je Kubikmeter, bezogen auf das Abgasvolumen im Normzustand (273,15 Kelvin, 1 013 Hektopascal), nicht überschreiten. Die abgeschiedenen leichtflüchtigen halogenierten organischen Verbindungen sind zurückzugewinnen. Bei der Verwendung von Stoffen oder Gemischen nach § 2 Abs. 1, die nicht durch weniger schädliche Stoffe oder Gemische ersetzt werden können, hat der Betreiber sicherzustellen, dass die Emissionen an den dort genannten flüchtigen organischen Verbindungen, auch beim Vorhandensein mehrerer dieser Verbindungen, einen Massenstrom von 5 Gramm je Stunde oder im unverdünnten Abgas eine Massenkonzentration von 2 Milligramm je Kubikmeter, bezogen auf das Abgasvolumen im Normzustand, nicht überschreiten. Nach Abscheidern hinter Extraktionsanlagen müssen bei einem Abgasvolumenstrom von mehr als 500 Kubikmetern je Stunde entweder Einrichtungen zur kontinuierlichen Messung unter Verwendung einer aufzeichnenden Meßeinrichtung für die Massenkonzentration an leichtflüchtigen halogenierten organischen Verbindungen im Abgas oder Einrichtungen vorhanden sein, die einen Anstieg der Massenkonzentration auf mehr als 1 Gramm je Kubikmeter, bezogen auf das Abgasvolumen im Normzustand, registrieren und in diesem Fall eine Zwangsabschaltung der an den Abscheider angeschlossenen Extraktionsanlagen auslösen.
 
-## Dritter Abschnitt: Anforderungen an
-Altanlagen
+## Dritter Abschnitt: Anforderungen an Altanlagen
 
 ### (XXXX) §§ 6 bis 9 — (weggefallen)
 
 -
 
-## Vierter Abschnitt: Eigenkontrolle und
-Überwachung
+## Vierter Abschnitt: Eigenkontrolle und Überwachung
 
 ### § 10 — Meßöffnungen
 
@@ -103,6 +139,8 @@ Der Betreiber einer Anlage, für die Anforderungen nach § 3 Abs. 1 Nr. 2 oder 3
 3. die Betriebsstunden und
 
 4. die von ihm veranlaßten oder selbst durchgeführten Instandhaltungsmaßnahmen
+
+Aufzeichnungen zu führen, soweit er dazu nicht schon auf Grund abfall- oder wasserrechtlicher Vorschriften verpflichtet ist. Für Chemischreinigungs- und Textilausrüstungsanlagen ist zusätzlich das Gewicht des Reinigungsgutes zu erfassen. Die Aufzeichnungen sind am Betriebsort drei Jahre lang aufzubewahren und der zuständigen Behörde auf Verlangen vorzulegen. Die Betriebsstunden sind durch einen Betriebsstundenzähler zu erfassen.
 
 (2) Der Betreiber einer Anlage, die mit einem Abscheider gemäß § 3 Abs. 2, § 4 Abs. 2 oder § 5 ausgerüstet ist, hat dessen Funktionsfähigkeit mindestens arbeitstäglich zu prüfen und das Ergebnis schriftlich oder elektronisch festzuhalten, soweit nicht die Funktion des Abscheiders der Kontrolle durch ein kontinuierlich aufzeichnendes Meßgerät oder einer automatischen Abschaltung unterliegt. Die Aufzeichnungen sind am Betriebsort drei Jahre lang aufzubewahren und der zuständigen Behörde auf Verlangen vorzulegen.
 
@@ -132,6 +170,8 @@ Der Betreiber einer Anlage, für die Anforderungen nach § 3 Abs. 1 Nr. 2 oder 3
 
 2. bei der Bestimmung der Massenkonzentration im Abgas während der Absaugphase 30 Minuten
 
+betragen. Soweit das Betriebsverhalten der Anlage dies erfordert, ist die Meßdauer entsprechend zu verkürzen. Die Anforderungen gelten als eingehalten, wenn das Ergebnis jeder Einzelmessung den festgelegten Grenzwert nicht überschreitet.
+
 (8) Über das Ergebnis der Messungen nach Absatz 4 bis 6 hat der Betreiber jeweils einen Bericht erstellen zu lassen. Der Bericht muß Angaben über die zugrundeliegenden Anlagen- und Betriebsbedingungen, die Ergebnisse der Einzelmessungen und das verwendete Meßverfahren enthalten. Er ist drei Jahre lang am Betriebsort aufzubewahren. Eine Durchschrift des Berichtes ist der zuständigen Behörde innerhalb von vier Wochen zuzuleiten.
 
 (9) Absatz 5 Satz 1 findet keine Anwendung, soweit die Einhaltung der Anforderungen an die Massenkonzentration an leichtflüchtigen halogenierten organischen Verbindungen im Abgas durch kontinuierliche Messungen unter Verwendung einer aufzeichnenden Meßeinrichtung nachgewiesen wird. Die Meßeinrichtung ist jährlich einmal durch eine von der zuständigen obersten Landesbehörde oder der nach Landesrecht bestimmten Behörde gemäß § 29b Absatz 2 des Bundes-Immissionsschutzgesetzes bekannt gegebenen Stelle mit Prüfgasen kalibrieren und auf Funktionsfähigkeit prüfen zu lassen. Die Unterlagen über die Ergebnisse der Messungen und der Kalibrierung sind am Betriebsort drei Jahre lang aufzubewahren und der zuständigen Behörde auf Verlangen vorzulegen.
@@ -142,8 +182,7 @@ Der Betreiber einer Anlage, für die Anforderungen nach § 3 Abs. 1 Nr. 2 oder 3
 
 ## Fünfter Abschnitt: Gemeinsame Vorschriften
 
-### § 13 — Umgang mit leichtflüchtigen halogenierten
-organischen Verbindungen
+### § 13 — Umgang mit leichtflüchtigen halogenierten organischen Verbindungen
 
 (1) Die Befüllung der Anlagen mit Lösemitteln oder Hilfsstoffen sowie die Entnahme gebrauchter Lösemittel sind so vorzunehmen, daß Emissionen an leichtflüchtigen halogenierten organischen Verbindungen nach dem Stand der Technik vermindert werden, insbesondere dadurch, daß die verdrängten lösemittelhaltigen Abgase
 
@@ -173,6 +212,8 @@ Die abgesaugten Abgase sind durch eine Abgasleitung, die gegen leichtflüchtige 
 
 2. in einen angrenzenden Betrieb, in dem Lebensmittel im Sinne des § 1 des Lebensmittel- und Bedarfsgegenständegesetzes hergestellt, behandelt, in den Verkehr gebracht, verzehrt oder gelagert werden,
 
+nach dem Stand der Technik begrenzt ist.
+
 (2) Wird in einem der in Absatz 1 aufgeführten Bereiche eine Raumluftkonzentration an Tetrachlorethen von mehr als 0,1 Milligramm je Kubikmeter, ermittelt als Mittelwert über einen Zeitraum von sieben Tagen, festgestellt, die auf den Betrieb einer benachbarten Anlage zurückzuführen ist, hat der Betreiber dieser Anlage innerhalb von sechs Monaten Maßnahmen zu treffen, die sicherstellen, daß eine Raumluftkonzentration von 0,1 Milligramm je Kubikmeter nicht überschritten wird.
 
 (3) (weggefallen)
@@ -188,6 +229,8 @@ Die abgesaugten Abgase sind durch eine Abgasleitung, die gegen leichtflüchtige 
 1. die für Anlagen allgemein geltenden verbindlichen Regeln und die Verzeichnisse der angezeigten und genehmigten Tätigkeiten sowie
 
 2. die ihr vorliegenden Ergebnisse der nach den §§ 10 bis 12 durchzuführenden Eigenkontrolle und Überwachung
+
+der Öffentlichkeit zugänglich zu machen. Satz 1 gilt nicht für solche Angaben, aus denen Rückschlüsse auf Betriebs- oder Geschäftsgeheimnisse gezogen werden können.
 
 ### § 18 — Weitergehende Anforderungen
 
@@ -215,7 +258,17 @@ Der Bundesrat hat zugestimmt.
 
 1b. entgegen § 2 Abs. 2 Satz 3 einen Stoff zusetzt,
 
-2. entgegena)§ 3 Abs. 1 Satz 1, Abs. 3 oder 4 eine Oberflächenbehandlungsanlage,b)§ 4 Abs. 1 eine Chemischreinigungs- oder Textilausrüstungsmaschine,c)§ 4 Abs. 6 eine Chemischreinigungs- oder Textilausrüstungsanlage,d)§ 5 Satz 1 eine Extraktionsanlage § 3 Abs. 1 Satz 1, Abs. 3 oder 4 eine Oberflächenbehandlungsanlage, § 4 Abs. 1 eine Chemischreinigungs- oder Textilausrüstungsmaschine, § 4 Abs. 6 eine Chemischreinigungs- oder Textilausrüstungsanlage, § 5 Satz 1 eine Extraktionsanlage nicht richtig errichtet oder nicht richtig betreibt,
+2. entgegen
+
+a) § 3 Abs. 1 Satz 1, Abs. 3 oder 4 eine Oberflächenbehandlungsanlage,
+
+b) § 4 Abs. 1 eine Chemischreinigungs- oder Textilausrüstungsmaschine,
+
+c) § 4 Abs. 6 eine Chemischreinigungs- oder Textilausrüstungsanlage,
+
+d) § 5 Satz 1 eine Extraktionsanlage
+
+nicht richtig errichtet oder nicht richtig betreibt,
 
 3. entgegen § 3 Abs. 2 Satz 1 oder § 4 Abs. 2 Satz 1 abgesaugte Abgase nicht einem dort vorgeschriebenen Abscheider zuführt,
 

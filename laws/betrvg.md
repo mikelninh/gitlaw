@@ -2,11 +2,45 @@
 
 **Abkürzung:** BetrVG
 **Ausfertigungsdatum:** 1972-01-15
-**Stand:** Neugefasst durch Bek. v. 25.9.2001 I 2518
+**Stand:** Zuletzt geändert durch Art. 1 G v. 19.7.2024 I Nr. 248
+**Hinweis:** Neugefasst durch Bek. v. 25.9.2001 I 2518
 
 ---
 
 ### Inhaltsübersicht
+
+| Erster Teil | Allgemeine Vorschriften | §§ 1 bis 6 |  |
+| --- | --- | --- | --- |
+| Zweiter Teil | Betriebsrat, Betriebsversammlung, Gesamt- und Konzernbetriebsrat | §§ 7 bis 59a |  |
+|  | Erster Abschnitt | Zusammensetzung und Wahl des Betriebsrats | §§ 7 bis 20 |
+|  | Zweiter Abschnitt | Amtszeit des Betriebsrats | §§ 21 bis 25 |
+|  | Dritter Abschnitt | Geschäftsführung des Betriebsrats | §§ 26 bis 41 |
+|  | Vierter Abschnitt | Betriebsversammlung | §§ 42 bis 46 |
+|  | Fünfter Abschnitt | Gesamtbetriebsrat | §§ 47 bis 53 |
+|  | Sechster Abschnitt | Konzernbetriebsrat | §§ 54 bis 59a |
+| Dritter Teil | Jugend- und Auszubildendenvertretung | §§ 60 bis 73b |  |
+|  | Erster Abschnitt | Betriebliche Jugend- und Auszubildendenvertretung | §§ 60 bis 71 |
+|  | Zweiter Abschnitt | Gesamt-Jugend- und Auszubildendenvertretung | §§ 72 bis 73 |
+|  | Dritter Abschnitt | Konzern-Jugend- und Auszubildendenvertretung | §§ 73a bis 73b |
+| Vierter Teil | Mitwirkung und Mitbestimmung der Arbeitnehmer | §§ 74 bis 113 |  |
+|  | Erster Abschnitt | Allgemeines | §§ 74 bis 80 |
+|  | Zweiter Abschnitt | Mitwirkungs- und Beschwerderecht des Arbeitnehmers | §§ 81 bis 86a |
+|  | Dritter Abschnitt | Soziale Angelegenheiten | §§ 87 bis 89 |
+|  | Vierter Abschnitt | Gestaltung von Arbeitsplatz, Arbeitsablauf und Arbeitsumgebung | §§ 90 bis 91 |
+|  | Fünfter Abschnitt | Personelle Angelegenheiten | §§ 92 bis 105 |
+|  | Erster Unterabschnitt | Allgemeine personelle Angelegenheiten | §§ 92 bis 95 |
+|  | Zweiter Unterabschnitt | Berufsbildung | §§ 96 bis 98 |
+|  | Dritter Unterabschnitt | Personelle Einzelmaßnahmen | §§ 99 bis 105 |
+|  | Sechster Abschnitt | Wirtschaftliche Angelegenheiten | §§ 106 bis 113 |
+|  | Erster Unterabschnitt | Unterrichtung in wirtschaftlichen Angelegenheiten | §§ 106 bis 110 |
+|  | Zweiter Unterabschnitt | Betriebsänderungen | §§ 111 bis 113 |
+| Fünfter Teil | Besondere Vorschriften für einzelne Betriebsarten | §§ 114 bis 118 |  |
+|  | Erster Abschnitt | Seeschifffahrt | §§ 114 bis 116 |
+|  | Zweiter Abschnitt | Luftfahrt | § 117 |
+|  | Dritter Abschnitt | Tendenzbetriebe und Religionsgemeinschaften | § 118 |
+| Sechster Teil | Straf- und Bußgeldvorschriften | §§ 119 bis 121 |  |
+| Siebenter Teil | Änderung von Gesetzen | §§ 122 bis 124 |  |
+| Achter Teil | Übergangs- und Schlussvorschriften | §§ 125 bis 132 |  |
 
 ## Erster Teil: Allgemeine Vorschriften
 
@@ -20,8 +54,7 @@
 
 2. die Spaltung eines Unternehmens zur Folge hat, dass von einem Betrieb ein oder mehrere Betriebsteile einem an der Spaltung beteiligten anderen Unternehmen zugeordnet werden, ohne dass sich dabei die Organisation des betroffenen Betriebs wesentlich ändert.
 
-### § 2 — Stellung der Gewerkschaften und Vereinigungen der
-Arbeitgeber
+### § 2 — Stellung der Gewerkschaften und Vereinigungen der Arbeitgeber
 
 (1) Arbeitgeber und Betriebsrat arbeiten unter Beachtung der geltenden Tarifverträge vertrauensvoll und im Zusammenwirken mit den im Betrieb vertretenen Gewerkschaften und Arbeitgebervereinigungen zum Wohl der Arbeitnehmer und des Betriebs zusammen.
 
@@ -33,7 +66,13 @@ Arbeitgeber
 
 (1) Durch Tarifvertrag können bestimmt werden:
 
-1. für Unternehmen mit mehreren Betriebena)die Bildung eines unternehmenseinheitlichen Betriebsrats oder b)die Zusammenfassung von Betrieben, die Bildung eines unternehmenseinheitlichen Betriebsrats oder die Zusammenfassung von Betrieben, wenn dies die Bildung von Betriebsräten erleichtert oder einer sachgerechten Wahrnehmung der Interessen der Arbeitnehmer dient;
+1. für Unternehmen mit mehreren Betrieben
+
+a) die Bildung eines unternehmenseinheitlichen Betriebsrats oder
+
+b) die Zusammenfassung von Betrieben,
+
+wenn dies die Bildung von Betriebsräten erleichtert oder einer sachgerechten Wahrnehmung der Interessen der Arbeitnehmer dient;
 
 2. für Unternehmen und Konzerne, soweit sie nach produkt- oder projektbezogenen Geschäftsbereichen (Sparten) organisiert sind und die Leitung der Sparte auch Entscheidungen in beteiligungspflichtigen Angelegenheiten trifft, die Bildung von Betriebsräten in den Sparten (Spartenbetriebsräte), wenn dies der sachgerechten Wahrnehmung der Aufgaben des Betriebsrats dient;
 
@@ -58,6 +97,8 @@ Arbeitgeber
 1. räumlich weit vom Hauptbetrieb entfernt oder
 
 2. durch Aufgabenbereich und Organisation eigenständig sind.
+
+Die Arbeitnehmer eines Betriebsteils, in dem kein eigener Betriebsrat besteht, können mit Stimmenmehrheit formlos beschließen, an der Wahl des Betriebsrats im Hauptbetrieb teilzunehmen; § 3 Abs. 3 Satz 2 gilt entsprechend. Die Abstimmung kann auch vom Betriebsrat des Hauptbetriebs veranlasst werden. Der Beschluss ist dem Betriebsrat des Hauptbetriebs spätestens zehn Wochen vor Ablauf seiner Amtszeit mitzuteilen. Für den Widerruf des Beschlusses gelten die Sätze 2 bis 4 entsprechend.
 
 (2) Betriebe, die die Voraussetzungen des § 1 Abs. 1 Satz 1 nicht erfüllen, sind dem Hauptbetrieb zuzuordnen.
 
@@ -85,6 +126,8 @@ Arbeitgeber
 
 3. regelmäßig sonstige Aufgaben wahrnimmt, die für den Bestand und die Entwicklung des Unternehmens oder eines Betriebs von Bedeutung sind und deren Erfüllung besondere Erfahrungen und Kenntnisse voraussetzt, wenn er dabei entweder die Entscheidungen im Wesentlichen frei von Weisungen trifft oder sie maßgeblich beeinflusst; dies kann auch bei Vorgaben insbesondere aufgrund von Rechtsvorschriften, Plänen oder Richtlinien sowie bei Zusammenarbeit mit anderen leitenden Angestellten gegeben sein.
 
+Für die in Absatz 1 Satz 3 genannten Beamten und Soldaten gelten die Sätze 1 und 2 entsprechend.
+
 (4) Leitender Angestellter nach Absatz 3 Nr. 3 ist im Zweifel, wer
 
 1. aus Anlass der letzten Wahl des Betriebsrats, des Sprecherausschusses oder von Aufsichtsratsmitgliedern der Arbeitnehmer oder durch rechtskräftige gerichtliche Entscheidung den leitenden Angestellten zugeordnet worden ist oder
@@ -99,8 +142,7 @@ Arbeitgeber
 
 (weggefallen)
 
-## Erster Abschnitt: Zusammensetzung und Wahl
-des Betriebsrats
+## Erster Abschnitt: Zusammensetzung und Wahl des Betriebsrats
 
 ### § 7 — Wahlberechtigung
 
@@ -114,7 +156,7 @@ Wahlberechtigt sind alle Arbeitnehmer des Betriebs, die das 16. Lebensjahr volle
 
 ### § 9 — Zahl der Betriebsratsmitglieder *)
 
-Der Betriebsrat besteht in Betrieben mit in der Regel
+Der Betriebsrat besteht in Betrieben mit in der Regel 5 bis 20 wahlberechtigten Arbeitnehmern aus einer Person, 21 bis 50 wahlberechtigten Arbeitnehmern aus 3 Mitgliedern, 51 wahlberechtigten Arbeitnehmern bis 100 Arbeitnehmern aus 5 Mitgliedern, 101 bis 200 Arbeitnehmern aus 7 Mitgliedern, 201 bis 400 Arbeitnehmern aus 9 Mitgliedern, 401 bis 700 Arbeitnehmern aus 11 Mitgliedern, 701 bis 1.000 Arbeitnehmern aus 13 Mitgliedern, 1.001 bis 1.500 Arbeitnehmern aus 15 Mitgliedern, 1.501 bis 2.000 Arbeitnehmern aus 17 Mitgliedern, 2.001 bis 2.500 Arbeitnehmern aus 19 Mitgliedern, 2.501 bis 3.000 Arbeitnehmern aus 21 Mitgliedern, 3.001 bis 3.500 Arbeitnehmern aus 23 Mitgliedern, 3.501 bis 4.000 Arbeitnehmern aus 25 Mitgliedern, 4.001 bis 4.500 Arbeitnehmern aus 27 Mitgliedern, 4.501 bis 5.000 Arbeitnehmern aus 29 Mitgliedern, 5.001 bis 6.000 Arbeitnehmern aus 31 Mitgliedern, 6.001 bis 7.000 Arbeitnehmern aus 33 Mitgliedern, 7.001 bis 9.000 Arbeitnehmern aus 35 Mitgliedern. In Betrieben mit mehr als 9.000 Arbeitnehmern erhöht sich die Zahl der Mitglieder des Betriebsrats für je angefangene weitere 3.000 Arbeitnehmer um 2 Mitglieder. -----
 
 *) Gemäß Artikel 14 Satz 2 des Gesetzes zur Reform des Betriebsverfassungsgesetzes (BetrVerf-Reformgesetz) vom 23. Juli 2001 (BGBl. I S. 1852) gilt § 9 (Artikel 1 Nr. 8 des BetrVerf-Reformgesetzes) für im Zeitpunkt des Inkrafttretens bestehende Betriebsräte erst bei deren Neuwahl.
 
@@ -178,7 +220,7 @@ Hat ein Betrieb nicht die ausreichende Zahl von wählbaren Arbeitnehmern, so ist
 
 (1) Der Betriebsrat soll sich möglichst aus Arbeitnehmern der einzelnen Organisationsbereiche und der verschiedenen Beschäftigungsarten der im Betrieb tätigen Arbeitnehmer zusammensetzen.
 
-(2) Das Geschlecht, das in der Belegschaft in der Minderheit ist, muss mindestens entsprechend seinem zahlenmäßigen Verhältnis im Betriebsrat vertreten sein, wenn dieser aus mindestens drei Mitgliedern besteht.
+(2) Das Geschlecht, das in der Belegschaft in der Minderheit ist, muss mindestens entsprechend seinem zahlenmäßigen Verhältnis im Betriebsrat vertreten sein, wenn dieser aus mindestens drei Mitgliedern besteht. -----
 
 *) Gemäß Artikel 14 Satz 2 des Gesetzes zur Reform des Betriebsverfassungsgesetzes (BetrVerf-Reformgesetz) vom 23. Juli 2001 (BGBl. I S. 1852) gilt § 15 (Artikel 1 Nr. 13 des BetrVerf-Reformgesetzes) für im Zeitraum des Inkrafftretens bestehende Betriebsräte erst bei deren Neuwahl.
 
@@ -260,7 +302,7 @@ Die regelmäßige Amtszeit des Betriebsrats beträgt vier Jahre. Die Amtszeit be
 
 (2) Werden Betriebe oder Betriebsteile zu einem Betrieb zusammengefasst, so nimmt der Betriebsrat des nach der Zahl der wahlberechtigten Arbeitnehmer größten Betriebs oder Betriebsteils das Übergangsmandat wahr. Absatz 1 gilt entsprechend.
 
-(3) Die Absätze 1 und 2 gelten auch, wenn die Spaltung oder Zusammenlegung von Betrieben und Betriebsteilen im Zusammenhang mit einer Betriebsveräußerung oder einer Umwandlung nach dem Umwandlungsgesetz erfolgt.
+(3) Die Absätze 1 und 2 gelten auch, wenn die Spaltung oder Zusammenlegung von Betrieben und Betriebsteilen im Zusammenhang mit einer Betriebsveräußerung oder einer Umwandlung nach dem Umwandlungsgesetz erfolgt. -----
 
 *) Diese Vorschrift dient der Umsetzung des Artikels 6 der Richtlinie 2001/23/EG des Rates vom 12. März 2001 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Wahrung von Ansprüchen der Arbeitnehmer beim Übergang von Unternehmen, Betrieben oder Betriebsteilen (ABl. EG Nr. L 82 S. 16).
 
@@ -302,8 +344,7 @@ Die Mitgliedschaft im Betriebsrat erlischt durch
 
 (2) Die Ersatzmitglieder werden unter Berücksichtigung des § 15 Abs. 2 der Reihe nach aus den nichtgewählten Arbeitnehmern derjenigen Vorschlagslisten entnommen, denen die zu ersetzenden Mitglieder angehören. Ist eine Vorschlagsliste erschöpft, so ist das Ersatzmitglied derjenigen Vorschlagsliste zu entnehmen, auf die nach den Grundsätzen der Verhältniswahl der nächste Sitz entfallen würde. Ist das ausgeschiedene oder verhinderte Mitglied nach den Grundsätzen der Mehrheitswahl gewählt, so bestimmt sich die Reihenfolge der Ersatzmitglieder unter Berücksichtigung des § 15 Abs. 2 nach der Höhe der erreichten Stimmenzahlen.
 
-## Dritter Abschnitt: Geschäftsführung des
-Betriebsrats
+## Dritter Abschnitt: Geschäftsführung des Betriebsrats
 
 ### § 26 — Vorsitzender
 
@@ -312,6 +353,20 @@ Betriebsrats
 (2) Der Vorsitzende des Betriebsrats oder im Fall seiner Verhinderung sein Stellvertreter vertritt den Betriebsrat im Rahmen der von ihm gefassten Beschlüsse. Zur Entgegennahme von Erklärungen, die dem Betriebsrat gegenüber abzugeben sind, ist der Vorsitzende des Betriebsrats oder im Fall seiner Verhinderung sein Stellvertreter berechtigt.
 
 ### § 27 — Betriebsausschuss
+
+(1) Hat ein Betriebsrat neun oder mehr Mitglieder, so bildet er einen Betriebsausschuss. Der Betriebsausschuss besteht aus dem Vorsitzenden des Betriebsrats, dessen Stellvertreter und bei Betriebsräten mit
+
+| 9 bis 15 | Mitgliedern |
+| --- | --- |
+| aus 3 weiteren Ausschussmitgliedern, |  |
+| 17 bis 23 | Mitgliedern |
+| aus 5 weiteren Ausschussmitgliedern, |  |
+| 25 bis 35 | Mitgliedern |
+| aus 7 weiteren Ausschussmitgliedern, |  |
+| 37 oder mehr | Mitgliedern |
+| aus 9 weiteren Ausschussmitgliedern. |  |
+
+Die weiteren Ausschussmitglieder werden vom Betriebsrat aus seiner Mitte in geheimer Wahl und nach den Grundsätzen der Verhältniswahl gewählt. Wird nur ein Wahlvorschlag gemacht, so erfolgt die Wahl nach den Grundsätzen der Mehrheitswahl. Sind die weiteren Ausschussmitglieder nach den Grundsätzen der Verhältniswahl gewählt, so erfolgt die Abberufung durch Beschluss des Betriebsrats, der in geheimer Abstimmung gefasst wird und einer Mehrheit von drei Vierteln der Stimmen der Mitglieder des Betriebsrats bedarf.
 
 (2) Der Betriebsausschuss führt die laufenden Geschäfte des Betriebsrats. Der Betriebsrat kann dem Betriebsausschuss mit der Mehrheit der Stimmen seiner Mitglieder Aufgaben zur selbständigen Erledigung übertragen; dies gilt nicht für den Abschluss von Betriebsvereinbarungen. Die Übertragung bedarf der Schriftform. Die Sätze 2 und 3 gelten entsprechend für den Widerruf der Übertragung von Aufgaben.
 
@@ -350,6 +405,8 @@ Betriebsrats
 2. nicht mindestens ein Viertel der Mitglieder des Betriebsrats binnen einer von dem Vorsitzenden zu bestimmenden Frist diesem gegenüber widerspricht und
 
 3. sichergestellt ist, dass Dritte vom Inhalt der Sitzung keine Kenntnis nehmen können.
+
+Eine Aufzeichnung der Sitzung ist unzulässig.
 
 (3) Erfolgt die Betriebsratssitzung mit der zusätzlichen Möglichkeit der Teilnahme mittels Video- und Telefonkonferenz, gilt auch eine Teilnahme vor Ort als erforderlich.
 
@@ -404,6 +461,24 @@ Sonstige Bestimmungen über die Geschäftsführung sollen in einer schriftlichen
 (7) Unbeschadet der Vorschrift des Absatzes 6 hat jedes Mitglied des Betriebsrats während seiner regelmäßigen Amtszeit Anspruch auf bezahlte Freistellung für insgesamt drei Wochen zur Teilnahme an Schulungs- und Bildungsveranstaltungen, die von der zuständigen obersten Arbeitsbehörde des Landes nach Beratung mit den Spitzenorganisationen der Gewerkschaften und der Arbeitgeberverbände als geeignet anerkannt sind. Der Anspruch nach Satz 1 erhöht sich für Arbeitnehmer, die erstmals das Amt eines Betriebsratsmitglieds übernehmen und auch nicht zuvor Jugend- und Auszubildendenvertreter waren, auf vier Wochen. Absatz 6 Satz 2 bis 6 findet Anwendung.
 
 ### § 38 — Freistellungen
+
+(1) Von ihrer beruflichen Tätigkeit sind mindestens freizustellen in Betrieben mit in der Regel
+
+| 200 bis 500 | Arbeitnehmern ein Betriebsratsmitglied, |
+| --- | --- |
+| 501 bis 900 | Arbeitnehmern 2 Betriebsratsmitglieder, |
+| 901 bis 1.500 | Arbeitnehmern 3 Betriebsratsmitglieder, |
+| 1.501 bis 2.000 | Arbeitnehmern 4 Betriebsratsmitglieder, |
+| 2.001 bis 3.000 | Arbeitnehmern 5 Betriebsratsmitglieder, |
+| 3.001 bis 4.000 | Arbeitnehmern 6 Betriebsratsmitglieder, |
+| 4.001 bis 5.000 | Arbeitnehmern 7 Betriebsratsmitglieder, |
+| 5.001 bis 6.000 | Arbeitnehmern 8 Betriebsratsmitglieder, |
+| 6.001 bis 7.000 | Arbeitnehmern 9 Betriebsratsmitglieder, |
+| 7.001 bis 8.000 | Arbeitnehmern 10 Betriebsratsmitglieder, |
+| 8.001 bis 9.000 | Arbeitnehmern 11 Betriebsratsmitglieder, |
+| 9.001 bis 10.000 | Arbeitnehmern 12 Betriebsratsmitglieder. |
+
+In Betrieben mit über 10.000 Arbeitnehmern ist für je angefangene weitere 2.000 Arbeitnehmer ein weiteres Betriebsratsmitglied freizustellen. Freistellungen können auch in Form von Teilfreistellungen erfolgen. Diese dürfen zusammengenommen nicht den Umfang der Freistellungen nach den Sätzen 1 und 2 überschreiten. Durch Tarifvertrag oder Betriebsvereinbarung können anderweitige Regelungen über die Freistellung vereinbart werden.
 
 (2) Die freizustellenden Betriebsratsmitglieder werden nach Beratung mit dem Arbeitgeber vom Betriebsrat aus seiner Mitte in geheimer Wahl und nach den Grundsätzen der Verhältniswahl gewählt. Wird nur ein Wahlvorschlag gemacht, so erfolgt die Wahl nach den Grundsätzen der Mehrheitswahl; ist nur ein Betriebsratsmitglied freizustellen, so wird dieses mit einfacher Stimmenmehrheit gewählt. Der Betriebsrat hat die Namen der Freizustellenden dem Arbeitgeber bekannt zu geben. Hält der Arbeitgeber eine Freistellung für sachlich nicht vertretbar, so kann er innerhalb einer Frist von zwei Wochen nach der Bekanntgabe die Einigungsstelle anrufen. Der Spruch der Einigungsstelle ersetzt die Einigung zwischen Arbeitgeber und Betriebsrat. Bestätigt die Einigungsstelle die Bedenken des Arbeitgebers, so hat sie bei der Bestimmung eines anderen freizustellenden Betriebsratsmitglieds auch den Minderheitenschutz im Sinne des Satzes 1 zu beachten. Ruft der Arbeitgeber die Einigungsstelle nicht an, so gilt sein Einverständnis mit den Freistellungen nach Ablauf der zweiwöchigen Frist als erteilt. Für die Abberufung gilt § 27 Abs. 1 Satz 5 entsprechend.
 
@@ -483,7 +558,7 @@ Die Betriebs- und Abteilungsversammlungen können Angelegenheiten einschließlic
 
 (8) Ist ein Mitglied des Gesamtbetriebsrats für mehrere Betriebe entsandt worden, so hat es so viele Stimmen, wie in den Betrieben, für die es entsandt ist, wahlberechtigte Arbeitnehmer in den Wählerlisten eingetragen sind; sind mehrere Mitglieder entsandt worden, gilt Absatz 7 Satz 2 entsprechend.
 
-(9) Für Mitglieder des Gesamtbetriebsrats, die aus einem gemeinsamen Betrieb mehrerer Unternehmen entsandt worden sind, können durch Tarifvertrag oder Betriebsvereinbarung von den Absätzen 7 und 8 abweichende Regelungen getroffen werden.
+(9) Für Mitglieder des Gesamtbetriebsrats, die aus einem gemeinsamen Betrieb mehrerer Unternehmen entsandt worden sind, können durch Tarifvertrag oder Betriebsvereinbarung von den Absätzen 7 und 8 abweichende Regelungen getroffen werden. -----
 
 +) Gemäß Artikel 14 Satz 2 des Gesetzes zur Reform des Betriebsverfassungsgesetzes (BetrVerf-Reformgesetz) vom 23. Juli 2001 (BGBl. I S. 1852) gilt § 47 Abs. 2 (Artikel 1 Nr. 35 Buchstabe a des BetrVerf-Reformgesetzes) für im Zeitpunkt des Inkrafttretens bestehende Betriebsräte erst bei deren Neuwahl.
 
@@ -502,6 +577,20 @@ Die Mitgliedschaft im Gesamtbetriebsrat endet mit dem Erlöschen der Mitgliedsch
 (2) Der Betriebsrat kann mit der Mehrheit der Stimmen seiner Mitglieder den Gesamtbetriebsrat beauftragen, eine Angelegenheit für ihn zu behandeln. Der Betriebsrat kann sich dabei die Entscheidungsbefugnis vorbehalten. § 27 Abs. 2 Satz 3 und 4 gilt entsprechend.
 
 ### § 51 — Geschäftsführung
+
+(1) Für den Gesamtbetriebsrat gelten § 25 Abs. 1, die §§ 26, 27 Abs. 2 und 3, § 28 Abs. 1 Satz 1 und 3, Abs. 2, die §§ 30, 31, 34, 35, 36, 37 Abs. 1 bis 3 sowie die §§ 40 und 41 entsprechend. § 27 Abs. 1 gilt entsprechend mit der Maßgabe, dass der Gesamtbetriebsausschuss aus dem Vorsitzenden des Gesamtbetriebsrats, dessen Stellvertreter und bei Gesamtbetriebsräten mit
+
+| 9 bis 16 | Mitgliedern |
+| --- | --- |
+| aus 3 weiteren Ausschußmitgliedern, |  |
+| 17 bis 24 | Mitgliedern |
+| aus 5 weiteren Ausschußmitgliedern, |  |
+| 25 bis 36 | Mitgliedern |
+| aus 7 weiteren Ausschußmitgliedern, |  |
+| mehr als 36 | Mitgliedern |
+| aus 9 weiteren Ausschußmitgliedern |  |
+
+besteht.
 
 (2) Ist ein Gesamtbetriebsrat zu errichten, so hat der Betriebsrat der Hauptverwaltung des Unternehmens oder, soweit ein solcher Betriebsrat nicht besteht, der Betriebsrat des nach der Zahl der wahlberechtigten Arbeitnehmer größten Betriebs zu der Wahl des Vorsitzenden und des stellvertretenden Vorsitzenden des Gesamtbetriebsrats einzuladen. Der Vorsitzende des einladenden Betriebsrats hat die Sitzung zu leiten, bis der Gesamtbetriebsrat aus seiner Mitte einen Wahlleiter bestellt hat. § 29 Abs. 2 bis 4 gilt entsprechend.
 
@@ -524,6 +613,8 @@ Die Gesamtschwerbehindertenvertretung (§ 180 Absatz 1 des Neunten Buches Sozial
 1. der Gesamtbetriebsrat einen Tätigkeitsbericht,
 
 2. der Unternehmer einen Bericht über das Personal- und Sozialwesen einschließlich des Stands der Gleichstellung von Frauen und Männern im Unternehmen, der Integration der im Unternehmen beschäftigten ausländischen Arbeitnehmer, über die wirtschaftliche Lage und Entwicklung des Unternehmens sowie über Fragen des Umweltschutzes in Unternehmen, soweit dadurch nicht Betriebs- und Geschäftsgeheimnisse gefährdet werden,
+
+zu erstatten.
 
 (3) Der Gesamtbetriebsrat kann die Betriebsräteversammlung in Form von Teilversammlungen durchführen. Im Übrigen gelten § 42 Abs. 1 Satz 1 zweiter Halbsatz und Satz 2, § 43 Abs. 2 Satz 1 und 2 sowie die §§ 45 und 46 entsprechend.
 
@@ -569,8 +660,7 @@ Die Mitgliedschaft im Konzernbetriebsrat endet mit dem Erlöschen der Mitgliedsc
 
 Die Konzernschwerbehindertenvertretung (§ 180 Absatz 2 des Neunten Buches Sozialgesetzbuch) kann an allen Sitzungen des Konzernbetriebsrats beratend teilnehmen.
 
-## Erster Abschnitt: Betriebliche Jugend- und
-Auszubildendenvertretung
+## Erster Abschnitt: Betriebliche Jugend- und Auszubildendenvertretung
 
 ### § 60 — Errichtung und Aufgabe
 
@@ -584,8 +674,9 @@ Auszubildendenvertretung
 
 (2) Wählbar sind alle Arbeitnehmer des Betriebs, die das 25. Lebensjahr noch nicht vollendet haben oder die zu ihrer Berufsausbildung beschäftigt sind; § 8 Abs. 1 Satz 3 findet Anwendung. Mitglieder des Betriebsrats können nicht zu Jugend- und Auszubildendenvertretern gewählt werden.
 
-### § 62 — Zahl der Jugend- und Auszubildendenvertreter, Zusammensetzung der
-Jugend- und Auszubildendenvertretung
+### § 62 — Zahl der Jugend- und Auszubildendenvertreter, Zusammensetzung der Jugend- und Auszubildendenvertretung
+
+(1) Die Jugend- und Auszubildendenvertretung besteht in Betrieben mit in der Regel 5 bis 20 der in § 60 Abs. 1 genannten Arbeitnehmer aus einer Person, 21 bis 50 der in § 60 Abs. 1 genannten Arbeitnehmer aus 3 Mitgliedern, 51 bis 150 der in § 60 Abs. 1 genannten Arbeitnehmer aus 5 Mitgliedern, 151 bis 300 der in § 60 Abs. 1 genannten Arbeitnehmer aus 7 Mitgliedern, 301 bis 500 der in § 60 Abs. 1 genannten Arbeitnehmer aus 9 Mitgliedern, 501 bis 700 der in § 60 Abs. 1 genannten Arbeitnehmer aus 11 Mitgliedern, 701 bis 1.000 der in § 60 Abs. 1 genannten Arbeitnehmer aus 13 Mitgliedern, mehr als 1.000 der in § 60 Abs. 1 genannten Arbeitnehmer aus 15 Mitgliedern.
 
 (2) Die Jugend- und Auszubildendenvertretung soll sich möglichst aus Vertretern der verschiedenen Beschäftigungsarten und Ausbildungsberufe der im Betrieb tätigen in § 60 Abs. 1 genannten Arbeitnehmer zusammensetzen.
 
@@ -659,8 +750,7 @@ In Betrieben, die in der Regel mehr als fünfzig der in § 60 Abs. 1 genannten A
 
 Die Jugend- und Auszubildendenvertretung kann vor oder nach jeder Betriebsversammlung im Einvernehmen mit dem Betriebsrat eine betriebliche Jugend- und Auszubildendenversammlung einberufen. Im Einvernehmen mit Betriebsrat und Arbeitgeber kann die betriebliche Jugend- und Auszubildendenversammlung auch zu einem anderen Zeitpunkt einberufen werden. § 43 Abs. 2 Satz 1 und 2, die §§ 44 bis 46 und § 65 Abs. 2 Satz 2 gelten entsprechend.
 
-## Zweiter Abschnitt: Gesamt-Jugend- und
-Auszubildendenvertretung
+## Zweiter Abschnitt: Gesamt-Jugend- und Auszubildendenvertretung
 
 ### § 72 — Voraussetzungen der Errichtung, Mitgliederzahl, Stimmengewicht
 
@@ -686,8 +776,7 @@ Auszubildendenvertretung
 
 (2) Für die Gesamt-Jugend- und Auszubildendenvertretung gelten § 25 Abs. 1, die §§ 26, 28 Abs. 1 Satz 1, die §§ 30, 31, 34, 36, 37 Abs. 1 bis 3, die §§ 40, 41, 48, 49, 50, 51 Abs. 2 bis 5 sowie die §§ 66 bis 68 entsprechend.
 
-## Dritter Abschnitt: Konzern-Jugend- und
-Auszubildendenvertretung
+## Dritter Abschnitt: Konzern-Jugend- und Auszubildendenvertretung
 
 ### § 73a — Voraussetzung der Errichtung, Mitgliederzahl, Stimmengewicht
 
@@ -783,6 +872,8 @@ Die Mitglieder des Betriebsrats, des Gesamtbetriebsrats, des Konzernbetriebsrats
 
 2. das bereits nach Absatz 2 oder 3 begründete Arbeitsverhältnis aufzulösen,
 
+wenn Tatsachen vorliegen, aufgrund derer dem Arbeitgeber unter Berücksichtigung aller Umstände die Weiterbeschäftigung nicht zugemutet werden kann. In dem Verfahren vor dem Arbeitsgericht sind der Betriebsrat, die Bordvertretung, der Seebetriebsrat, bei Mitgliedern der Jugend- und Auszubildendenvertretung auch diese Beteiligte.
+
 (5) Die Absätze 2 bis 4 finden unabhängig davon Anwendung, ob der Arbeitgeber seiner Mitteilungspflicht nach Absatz 1 nachgekommen ist.
 
 ### § 79 — Geheimhaltungspflicht
@@ -827,8 +918,7 @@ Bei der Verarbeitung personenbezogener Daten hat der Betriebsrat die Vorschrifte
 
 (4) Für die Geheimhaltungspflicht der Auskunftspersonen und der Sachverständigen gilt § 79 entsprechend.
 
-## Zweiter Abschnitt: Mitwirkungs- und
-Beschwerderecht des Arbeitnehmers
+## Zweiter Abschnitt: Mitwirkungs- und Beschwerderecht des Arbeitnehmers
 
 ### § 81 — Unterrichtungs- und Erörterungspflicht des Arbeitgebers
 
@@ -942,8 +1032,7 @@ Durch Betriebsvereinbarung können insbesondere geregelt werden
 
 (6) Der Arbeitgeber hat dem Betriebsrat eine Durchschrift der nach § 193 Abs. 5 des Siebten Buches Sozialgesetzbuch vom Betriebsrat zu unterschreibenden Unfallanzeige auszuhändigen.
 
-## Vierter Abschnitt: Gestaltung von Arbeitsplatz,
-Arbeitsablauf und Arbeitsumgebung
+## Vierter Abschnitt: Gestaltung von Arbeitsplatz, Arbeitsablauf und Arbeitsumgebung
 
 ### § 90 — Unterrichtungs- und Beratungsrechte
 
@@ -957,14 +1046,15 @@ Arbeitsablauf und Arbeitsumgebung
 
 4. der Arbeitsplätze
 
+rechtzeitig unter Vorlage der erforderlichen Unterlagen zu unterrichten.
+
 (2) Der Arbeitgeber hat mit dem Betriebsrat die vorgesehenen Maßnahmen und ihre Auswirkungen auf die Arbeitnehmer, insbesondere auf die Art ihrer Arbeit sowie die sich daraus ergebenden Anforderungen an die Arbeitnehmer so rechtzeitig zu beraten, dass Vorschläge und Bedenken des Betriebsrats bei der Planung berücksichtigt werden können. Arbeitgeber und Betriebsrat sollen dabei auch die gesicherten arbeitswissenschaftlichen Erkenntnisse über die menschengerechte Gestaltung der Arbeit berücksichtigen.
 
 ### § 91 — Mitbestimmungsrecht
 
 Werden die Arbeitnehmer durch Änderungen der Arbeitsplätze, des Arbeitsablaufs oder der Arbeitsumgebung, die den gesicherten arbeitswissenschaftlichen Erkenntnissen über die menschengerechte Gestaltung der Arbeit offensichtlich widersprechen, in besonderer Weise belastet, so kann der Betriebsrat angemessene Maßnahmen zur Abwendung, Milderung oder zum Ausgleich der Belastung verlangen. Kommt eine Einigung nicht zustande, so entscheidet die Einigungsstelle. Der Spruch der Einigungsstelle ersetzt die Einigung zwischen Arbeitgeber und Betriebsrat.
 
-## Erster Unterabschnitt: Allgemeine personelle
-Angelegenheiten
+## Erster Unterabschnitt: Allgemeine personelle Angelegenheiten
 
 ### § 92 — Personalplanung
 
@@ -1030,8 +1120,7 @@ Der Betriebsrat kann verlangen, dass Arbeitsplätze, die besetzt werden sollen, 
 
 (6) Die Absätze 1 bis 5 gelten entsprechend, wenn der Arbeitgeber sonstige Bildungsmaßnahmen im Betrieb durchführt.
 
-## Dritter Unterabschnitt: Personelle
-Einzelmaßnahmen
+## Dritter Unterabschnitt: Personelle Einzelmaßnahmen
 
 ### § 99 — Mitbestimmung bei personellen Einzelmaßnahmen
 
@@ -1117,8 +1206,7 @@ Hat ein Arbeitnehmer durch gesetzwidriges Verhalten oder durch grobe Verletzung 
 
 Eine beabsichtigte Einstellung oder personelle Veränderung eines in § 5 Abs. 3 genannten leitenden Angestellten ist dem Betriebsrat rechtzeitig mitzuteilen.
 
-## Erster Unterabschnitt: Unterrichtung in
-wirtschaftlichen Angelegenheiten
+## Erster Unterabschnitt: Unterrichtung in wirtschaftlichen Angelegenheiten
 
 ### § 106 — Wirtschaftsausschuss
 
@@ -1142,7 +1230,7 @@ wirtschaftlichen Angelegenheiten
 
 5b. Fragen der unternehmerischen Sorgfaltspflichten in Lieferketten gemäß dem Lieferkettensorgfaltspflichtengesetz;
 
-6. die Einschränkung oder Stillegung von Betrieben oder von Betriebsteilen;
+6. die Einschränkung oder Stilllegung von Betrieben oder von Betriebsteilen;
 
 7. die Verlegung von Betrieben oder Betriebsteilen;
 
@@ -1238,6 +1326,8 @@ In Unternehmen mit in der Regel mehr als zwanzig wahlberechtigten Arbeitnehmern 
 
 4. in Betrieben mit in der Regel mindestens 500 Arbeitnehmern 10 vom Hundert der regelmäßig beschäftigten Arbeitnehmer, aber mindestens 60 Arbeitnehmer
 
+aus betriebsbedingten Gründen entlassen werden sollen. Als Entlassung gilt auch das vom Arbeitgeber aus Gründen der Betriebsänderung veranlasste Ausscheiden von Arbeitnehmern auf Grund von Aufhebungsverträgen.
+
 (2) § 112 Abs. 4 und 5 findet keine Anwendung auf Betriebe eines Unternehmens in den ersten vier Jahren nach seiner Gründung. Dies gilt nicht für Neugründungen im Zusammenhang mit der rechtlichen Umstrukturierung von Unternehmen und Konzernen. Maßgebend für den Zeitpunkt der Gründung ist die Aufnahme einer Erwerbstätigkeit, die nach § 138 der Abgabenordnung dem Finanzamt mitzuteilen ist.
 
 ### § 113 — Nachteilsausgleich
@@ -1276,6 +1366,26 @@ In Unternehmen mit in der Regel mehr als zwanzig wahlberechtigten Arbeitnehmern 
 
 3. Die Bordvertretung besteht auf Schiffen mit in der Regel
 
+| 5 bis 20 wahlberechtigten Besatzungsmitgliedern |  |
+| --- | --- |
+|  | aus einer Person, |
+| 21 bis 75 wahlberechtigten Besatzungsmitgliedern |  |
+|  | aus drei Mitgliedern, |
+| über 75 wahlberechtigten Besatzungsmitgliedern |  |
+|  | aus fünf Mitgliedern. |
+
+4. (weggefallen)
+
+5. § 13 Abs. 1 und 3 findet keine Anwendung. Die Bordvertretung ist vor Ablauf ihrer Amtszeit unter den in § 13 Abs. 2 Nr. 2 bis 5 genannten Voraussetzungen neu zu wählen.
+
+6. Die wahlberechtigten Besatzungsmitglieder können mit der Mehrheit aller Stimmen beschließen, die Wahl der Bordvertretung binnen 24 Stunden durchzuführen.
+
+7. Die in § 16 Abs. 1 Satz 1 genannte Frist wird auf zwei Wochen, die in § 16 Abs. 2 Satz 1 genannte Frist wird auf eine Woche verkürzt.
+
+8. Bestellt die im Amt befindliche Bordvertretung nicht rechtzeitig einen Wahlvorstand oder besteht keine Bordvertretung, wird der Wahlvorstand in einer Bordversammlung von der Mehrheit der anwesenden Besatzungsmitglieder gewählt; § 17 Abs. 3 gilt entsprechend. Kann aus Gründen der Aufrechterhaltung des ordnungsgemäßen Schiffsbetriebs eine Bordversammlung nicht stattfinden, so kann der Kapitän auf Antrag von drei Wahlberechtigten den Wahlvorstand bestellen. Bestellt der Kapitän den Wahlvorstand nicht, so ist der Seebetriebsrat berechtigt, den Wahlvorstand zu bestellen. Die Vorschriften über die Bestellung des Wahlvorstands durch das Arbeitsgericht bleiben unberührt.
+
+9. Die Frist für die Wahlanfechtung beginnt für Besatzungsmitglieder an Bord, wenn das Schiff nach Bekanntgabe des Wahlergebnisses erstmalig einen Hafen im Geltungsbereich dieses Gesetzes oder einen Hafen, in dem ein Seemannsamt seinen Sitz hat, anläuft. Die Wahlanfechtung kann auch zu Protokoll des Seemannsamtes erklärt werden. Wird die Wahl zur Bordvertretung angefochten, zieht das Seemannsamt die an Bord befindlichen Wahlunterlagen ein. Die Anfechtungserklärung und die eingezogenen Wahlunterlagen sind vom Seemannsamt unverzüglich an das für die Anfechtung zuständige Arbeitsgericht weiterzuleiten.
+
 (3) Auf die Amtszeit der Bordvertretung finden die §§ 21, 22 bis 25 mit der Maßgabe Anwendung, dass
 
 1. die Amtszeit ein Jahr beträgt,
@@ -1312,9 +1422,19 @@ In Unternehmen mit in der Regel mehr als zwanzig wahlberechtigten Arbeitnehmern 
 
 1. Wahlberechtigt zum Seebetriebsrat sind alle zum Seeschifffahrtsunternehmen gehörenden Besatzungsmitglieder.
 
-2. Für die Wählbarkeit zum Seebetriebsrat gilt § 8 mit der Maßgabe, dassa)in Seeschifffahrtsunternehmen, zu denen mehr als acht Schiffe gehören oder in denen in der Regel mehr als 250 Besatzungsmitglieder beschäftigt sind, nur nach § 115 Abs. 2 Nr. 2 wählbare Besatzungsmitglieder wählbar sind; b)in den Fällen, in denen die Voraussetzungen des Buchstabens a nicht vorliegen, nur Arbeitnehmer wählbar sind, die nach § 8 die Wählbarkeit im Landbetrieb des Seeschifffahrtsunternehmens besitzen, es sei denn, dass der Arbeitgeber mit der Wahl von Besatzungsmitgliedern einverstanden ist. in Seeschifffahrtsunternehmen, zu denen mehr als acht Schiffe gehören oder in denen in der Regel mehr als 250 Besatzungsmitglieder beschäftigt sind, nur nach § 115 Abs. 2 Nr. 2 wählbare Besatzungsmitglieder wählbar sind; in den Fällen, in denen die Voraussetzungen des Buchstabens a nicht vorliegen, nur Arbeitnehmer wählbar sind, die nach § 8 die Wählbarkeit im Landbetrieb des Seeschifffahrtsunternehmens besitzen, es sei denn, dass der Arbeitgeber mit der Wahl von Besatzungsmitgliedern einverstanden ist.
+2. Für die Wählbarkeit zum Seebetriebsrat gilt § 8 mit der Maßgabe, dass
 
-3. Der Seebetriebsrat besteht in Seebetrieben mit in der Regel 5 bis 400 wahlberechtigten Besatzungsmitgliedern aus einer Person, 401 bis 800 wahlberechtigten Besatzungsmitgliedern aus drei Mitgliedern, über 800 wahlberechtigten Besatzungsmitgliedern aus fünf Mitgliedern.
+a) in Seeschifffahrtsunternehmen, zu denen mehr als acht Schiffe gehören oder in denen in der Regel mehr als 250 Besatzungsmitglieder beschäftigt sind, nur nach § 115 Abs. 2 Nr. 2 wählbare Besatzungsmitglieder wählbar sind;
+
+b) in den Fällen, in denen die Voraussetzungen des Buchstabens a nicht vorliegen, nur Arbeitnehmer wählbar sind, die nach § 8 die Wählbarkeit im Landbetrieb des Seeschifffahrtsunternehmens besitzen, es sei denn, dass der Arbeitgeber mit der Wahl von Besatzungsmitgliedern einverstanden ist.
+
+3. Der Seebetriebsrat besteht in Seebetrieben mit in der Regel
+
+5 bis 400 wahlberechtigten Besatzungsmitgliedern aus einer Person,
+
+401 bis 800 wahlberechtigten Besatzungsmitgliedern aus drei Mitgliedern,
+
+über 800 wahlberechtigten Besatzungsmitgliedern aus fünf Mitgliedern.
 
 4. Ein Wahlvorschlag ist gültig, wenn er im Fall des § 14 Abs. 4 Satz 1 erster Halbsatz und Satz 2 mindestens von drei wahlberechtigten Besatzungsmitgliedern unterschrieben ist.
 
@@ -1352,7 +1472,13 @@ In Unternehmen mit in der Regel mehr als zwanzig wahlberechtigten Arbeitnehmern 
 
 (6) Die §§ 74 bis 113 über die Mitwirkung und Mitbestimmung der Arbeitnehmer finden auf den Seebetriebsrat mit folgender Maßgabe Anwendung:
 
-1. Der Seebetriebsrat ist zuständig für die Behandlung derjenigen nach diesem Gesetz der Mitwirkung oder Mitbestimmung des Betriebsrats unterliegenden Angelegenheiten,a)die alle oder mehrere Schiffe des Seebetriebs oder die Besatzungsmitglieder aller oder mehrerer Schiffe des Seebetriebs betreffen, b)die nach § 115 Abs. 7 Nr. 2 von der Bordvertretung abgegeben worden sind oder c)für die nicht die Zuständigkeit der Bordvertretung nach § 115 Abs. 7 Nr. 1 gegeben ist. die alle oder mehrere Schiffe des Seebetriebs oder die Besatzungsmitglieder aller oder mehrerer Schiffe des Seebetriebs betreffen, die nach § 115 Abs. 7 Nr. 2 von der Bordvertretung abgegeben worden sind oder für die nicht die Zuständigkeit der Bordvertretung nach § 115 Abs. 7 Nr. 1 gegeben ist.
+1. Der Seebetriebsrat ist zuständig für die Behandlung derjenigen nach diesem Gesetz der Mitwirkung oder Mitbestimmung des Betriebsrats unterliegenden Angelegenheiten,
+
+a) die alle oder mehrere Schiffe des Seebetriebs oder die Besatzungsmitglieder aller oder mehrerer Schiffe des Seebetriebs betreffen,
+
+b) die nach § 115 Abs. 7 Nr. 2 von der Bordvertretung abgegeben worden sind oder
+
+c) für die nicht die Zuständigkeit der Bordvertretung nach § 115 Abs. 7 Nr. 1 gegeben ist.
 
 2. Der Seebetriebsrat ist regelmäßig und umfassend über den Schiffsbetrieb des Seeschifffahrtsunternehmens zu unterrichten. Die erforderlichen Unterlagen sind ihm vorzulegen.
 
@@ -1364,8 +1490,7 @@ In Unternehmen mit in der Regel mehr als zwanzig wahlberechtigten Arbeitnehmern 
 
 (2) Für im Flugbetrieb beschäftigte Arbeitnehmer von Luftfahrtunternehmen kann durch Tarifvertrag eine Vertretung errichtet werden. Über die Zusammenarbeit dieser Vertretung mit den nach diesem Gesetz zu errichtenden Vertretungen der Arbeitnehmer der Landbetriebe des Luftfahrtunternehmens kann der Tarifvertrag von diesem Gesetz abweichende Regelungen vorsehen. Auf einen Tarifvertrag nach den Sätzen 1 und 2 ist § 4 Absatz 5 des Tarifvertragsgesetzes anzuwenden.
 
-## Dritter Abschnitt: Tendenzbetriebe und
-Religionsgemeinschaften
+## Dritter Abschnitt: Tendenzbetriebe und Religionsgemeinschaften
 
 ### § 118 — Geltung für Tendenzbetriebe und Religionsgemeinschaften
 
@@ -1374,6 +1499,8 @@ Religionsgemeinschaften
 1. politischen, koalitionspolitischen, konfessionellen, karitativen, erzieherischen, wissenschaftlichen oder künstlerischen Bestimmungen oder
 
 2. Zwecken der Berichterstattung oder Meinungsäußerung, auf die Artikel 5 Abs. 1 Satz 2 des Grundgesetzes Anwendung findet,
+
+dienen, finden die Vorschriften dieses Gesetzes keine Anwendung, soweit die Eigenart des Unternehmens oder des Betriebs dem entgegensteht. Die §§ 106 bis 110 sind nicht, die §§ 111 bis 113 nur insoweit anzuwenden, als sie den Ausgleich oder die Milderung wirtschaftlicher Nachteile für die Arbeitnehmer infolge von Betriebsänderungen regeln.
 
 (2) Dieses Gesetz findet keine Anwendung auf Religionsgemeinschaften und ihre karitativen und erzieherischen Einrichtungen unbeschadet deren Rechtsform.
 
@@ -1407,6 +1534,8 @@ Religionsgemeinschaften
 
 4. Arbeitnehmer, der vom Betriebsrat nach § 107 Abs. 3 Satz 3 oder vom Wirtschaftsausschuss nach § 108 Abs. 2 Satz 2 hinzugezogen worden ist,
 
+bekannt geworden und das vom Arbeitgeber ausdrücklich als geheimhaltungsbedürftig bezeichnet worden ist, wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft.
+
 (2) Ebenso wird bestraft, wer unbefugt ein fremdes Geheimnis eines Arbeitnehmers, namentlich ein zu dessen persönlichen Lebensbereich gehörendes Geheimnis, offenbart, das ihm in seiner Eigenschaft als Mitglied oder Ersatzmitglied des Betriebsrats oder einer der in § 79 Abs. 2 bezeichneten Stellen bekannt geworden ist und über das nach den Vorschriften dieses Gesetzes Stillschweigen zu bewahren ist.
 
 (3) Handelt der Täter gegen Entgelt oder in der Absicht, sich oder einen anderen zu bereichern oder einen anderen zu schädigen, so ist die Strafe Freiheitsstrafe bis zu zwei Jahren oder Geldstrafe. Ebenso wird bestraft, wer unbefugt ein fremdes Geheimnis, namentlich ein Betriebs- oder Geschäftsgeheimnis, zu dessen Geheimhaltung er nach den Absätzen 1 oder 2 verpflichtet ist, verwertet.
@@ -1425,9 +1554,15 @@ Religionsgemeinschaften
 
 ### § 122
 
+(Änderung des Bürgerlichen Gesetzbuchs) (gegenstandslos)
+
 ### § 123
 
+(Änderung des Kündigungsschutzgesetzes) (gegenstandslos)
+
 ### § 124
+
+(Änderung des Arbeitsgerichtsgesetzes) (gegenstandslos)
 
 ## Achter Teil: Übergangs- und Schlussvorschriften
 
@@ -1443,7 +1578,11 @@ Religionsgemeinschaften
 
 1. Die Frist für die Einladung zur Wahlversammlung zur Wahl des Wahlvorstands nach § 14a Abs. 1 des Gesetzes beträgt mindestens sieben Tage. Die Einladung muss Ort, Tag und Zeit der Wahlversammlung sowie den Hinweis enthalten, dass bis zum Ende dieser Wahlversammlung Wahlvorschläge zur Wahl des Betriebsrats gemacht werden können (§ 14a Abs. 2 des Gesetzes).
 
-2. § 3 findet wie folgt Anwendung:a)Im Fall des § 14a Abs. 1 des Gesetzes erlässt der Wahlvorstand auf der Wahlversammlung das Wahlausschreiben. Die Einspruchsfrist nach § 3 Abs. 2 Nr. 3 verkürzt sich auf drei Tage. Die Angabe nach § 3 Abs. 2 Nr. 4 muss die Zahl der Mindestsitze des Geschlechts in der Minderheit (§ 15 Abs. 2 des Gesetzes) enthalten. Die Wahlvorschläge sind abweichend von § 3 Abs. 2 Nr. 7 bis zum Abschluss der Wahlversammlung zur Wahl des Wahlvorstands bei diesem einzureichen. Ergänzend zu § 3 Abs. 2 Nr. 10 gibt der Wahlvorstand den Ort, Tag und Zeit der nachträglichen Stimmabgabe an (§ 14a Abs. 4 des Gesetzes). b)Im Fall des § 14a Abs. 3 des Gesetzes erlässt der Wahlvorstand unverzüglich das Wahlausschreiben mit den unter Buchstabe a genannten Maßgaben zu § 3 Abs. 2 Nr. 3, 4 und 10. Abweichend von § 3 Abs. 2 Nr. 7 sind die Wahlvorschläge spätestens eine Woche vor der Wahlversammlung zur Wahl des Betriebsrats (§ 14a Abs. 3 Satz 2 des Gesetzes) beim Wahlvorstand einzureichen. Im Fall des § 14a Abs. 1 des Gesetzes erlässt der Wahlvorstand auf der Wahlversammlung das Wahlausschreiben. Die Einspruchsfrist nach § 3 Abs. 2 Nr. 3 verkürzt sich auf drei Tage. Die Angabe nach § 3 Abs. 2 Nr. 4 muss die Zahl der Mindestsitze des Geschlechts in der Minderheit (§ 15 Abs. 2 des Gesetzes) enthalten. Die Wahlvorschläge sind abweichend von § 3 Abs. 2 Nr. 7 bis zum Abschluss der Wahlversammlung zur Wahl des Wahlvorstands bei diesem einzureichen. Ergänzend zu § 3 Abs. 2 Nr. 10 gibt der Wahlvorstand den Ort, Tag und Zeit der nachträglichen Stimmabgabe an (§ 14a Abs. 4 des Gesetzes). Im Fall des § 14a Abs. 3 des Gesetzes erlässt der Wahlvorstand unverzüglich das Wahlausschreiben mit den unter Buchstabe a genannten Maßgaben zu § 3 Abs. 2 Nr. 3, 4 und 10. Abweichend von § 3 Abs. 2 Nr. 7 sind die Wahlvorschläge spätestens eine Woche vor der Wahlversammlung zur Wahl des Betriebsrats (§ 14a Abs. 3 Satz 2 des Gesetzes) beim Wahlvorstand einzureichen.
+2. § 3 findet wie folgt Anwendung:
+
+a) Im Fall des § 14a Abs. 1 des Gesetzes erlässt der Wahlvorstand auf der Wahlversammlung das Wahlausschreiben. Die Einspruchsfrist nach § 3 Abs. 2 Nr. 3 verkürzt sich auf drei Tage. Die Angabe nach § 3 Abs. 2 Nr. 4 muss die Zahl der Mindestsitze des Geschlechts in der Minderheit (§ 15 Abs. 2 des Gesetzes) enthalten. Die Wahlvorschläge sind abweichend von § 3 Abs. 2 Nr. 7 bis zum Abschluss der Wahlversammlung zur Wahl des Wahlvorstands bei diesem einzureichen. Ergänzend zu § 3 Abs. 2 Nr. 10 gibt der Wahlvorstand den Ort, Tag und Zeit der nachträglichen Stimmabgabe an (§ 14a Abs. 4 des Gesetzes).
+
+b) Im Fall des § 14a Abs. 3 des Gesetzes erlässt der Wahlvorstand unverzüglich das Wahlausschreiben mit den unter Buchstabe a genannten Maßgaben zu § 3 Abs. 2 Nr. 3, 4 und 10. Abweichend von § 3 Abs. 2 Nr. 7 sind die Wahlvorschläge spätestens eine Woche vor der Wahlversammlung zur Wahl des Betriebsrats (§ 14a Abs. 3 Satz 2 des Gesetzes) beim Wahlvorstand einzureichen.
 
 3. Die Einspruchsfrist des § 4 Abs. 1 verkürzt sich auf drei Tage.
 

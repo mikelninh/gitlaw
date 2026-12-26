@@ -1,7 +1,4 @@
-# Allgemeine Anordnung zur Übertragung von Zuständigkeiten für den Erlass
-von Widerspruchsbescheiden und die Vertretung des Dienstherrn bei Klagen aus
-dem Beamtenverhältnis im Geschäftsbereich des Bundesministeriums für Familie,
-Senioren, Frauen und Jugend
+# Allgemeine Anordnung zur Übertragung von Zuständigkeiten für den Erlass von Widerspruchsbescheiden und die Vertretung des Dienstherrn bei Klagen aus dem Beamtenverhältnis im Geschäftsbereich des Bundesministeriums für Familie, Senioren, Frauen und Jugend
 
 **Abkürzung:** BMinFSFJWid/BVtrAnO 2003
 **Ausfertigungsdatum:** 2003-06-18

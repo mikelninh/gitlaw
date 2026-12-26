@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5
-Deutschen Mark (Reichsgründungsmünze)
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5 Deutschen Mark (Reichsgründungsmünze)
 
 **Abkürzung:** Münz5DMBek 1971-10
 **Ausfertigungsdatum:** 1971-10-28
@@ -18,16 +17,36 @@ Deutschen Mark (Reichsgründungsmünze)
 
 (5) Die Wertseite zeigt in der oberen Hälfte den Bundesadler mit der geteilten Jahreszahl 1971, die unterhalb der Schwingen des Adlers und beiderseits des Rumpfes angebracht ist. Die untere Hälfte der Wertseite ist ausgefüllt mit der Aufschrift
 
+BUNDESREPUBLIK DEUTSCHLAND
+
+der darunterliegenden Wertziffer 5 und der Wertbezeichnung
+
+DEUTSCHE MARK.
+
 (6) Das Münzzeichen G der Staatlichen Münze Karlsruhe befindet sich am äußeren Rand des Bogens der Wertziffer.
 
 (7) Die Bildseite zeigt das Reichstagsgebäude in Berlin in der ursprünglichen Ausführung des Architekten Wallot, darunter die Aufschrift
+
+DEM DEUTSCHEN VOLKE,
+
+die Jahreszahlen 1871 und 1971 sowie einen Stern mit sechs Zacken.
 
 (8) Das L rechts unten neben der Darstellung des Gebäudes ist der Anfangsbuchstabe des Familiennamens des Künstlers, der die Münze entworfen hat.
 
 (9) Der glatte Münzrand ist mit der vertieften Inschrift versehen:
 
+EINIGKEIT UND RECHT UND FREIHEIT.
+
+Zwischen den einzelnen Worten sind Ornamente eingeprägt.
+
 (10) Dies wird namens der Bundesregierung bekanntgemacht.
 
 ### Schlußformel
 
+Der Bundesminister für Wirtschaft und Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Fundstelle: BGBl I 1971, 1691)
+
+(Inhalt: nicht darstellbare Abbildung)

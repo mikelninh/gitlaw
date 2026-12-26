@@ -1,6 +1,4 @@
-# Verordnung zur Aussetzung statistischer Erhebungen im Bereich der
-Jugendhilfe im Jahre 1985 nach dem Gesetz über die Durchführung von Statistiken
-auf dem Gebiet der Sozialhilfe, der Kriegsopferfürsorge und der Jugendhilfe
+# Verordnung zur Aussetzung statistischer Erhebungen im Bereich der Jugendhilfe im Jahre 1985 nach dem Gesetz über die Durchführung von Statistiken auf dem Gebiet der Sozialhilfe, der Kriegsopferfürsorge und der Jugendhilfe
 
 **Abkürzung:** SHStatG1985AussV
 **Ausfertigungsdatum:** 1985-12-20

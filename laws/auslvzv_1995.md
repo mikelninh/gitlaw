@@ -2,7 +2,8 @@
 
 **Abkürzung:** AuslVZV 1995
 **Ausfertigungsdatum:** 1995-09-25
-**Stand:** Neugefasst durch Bek. v. 8.4.2009 I 809
+**Stand:** zuletzt geändert durch Art. 1 V v. 6.3.2025 I Nr. 78
+**Hinweis:** Neugefasst durch Bek. v. 8.4.2009 I 809
 
 ---
 
@@ -16,9 +17,29 @@
 
 Als materielle Mehraufwendungen und immaterielle Belastungen im Verwendungsgebiet und am Ort der besonderen Verwendung werden berücksichtigt:
 
-1. Allgemeine physische und psychische Belastungen, insbesondere durch a)Art und Dauer der Verwendung,b)Einschränkung der persönlichen Bewegungsfreiheit, der Privatsphäre oder der Freizeitmöglichkeiten,c)Unterbringung in Zelten, Containern oder Massenunterkünften,d)erhebliche, potentiell gesundheitsgefährdende Mängel der Sanitär- und Hygieneeinrichtungen,e)besondere zeitliche Beanspruchung während der gesamten Dauer der Verwendung, hohe Bereitschaftsstufen,f)extreme Klimabelastungen; Art und Dauer der Verwendung, Einschränkung der persönlichen Bewegungsfreiheit, der Privatsphäre oder der Freizeitmöglichkeiten, Unterbringung in Zelten, Containern oder Massenunterkünften, erhebliche, potentiell gesundheitsgefährdende Mängel der Sanitär- und Hygieneeinrichtungen, besondere zeitliche Beanspruchung während der gesamten Dauer der Verwendung, hohe Bereitschaftsstufen, extreme Klimabelastungen;
+1. Allgemeine physische und psychische Belastungen, insbesondere durch
 
-2. Gefahr für Leib und Leben, insbesondere durch a)Seuchen, Epidemien, Tropenkrankheiten, gefährliche Strahlen oder Chemikalien,b)minenverseuchtes Gebiet,c)Terrorakte, organisierte Kriminalität, hohe Gewaltbereitschaft, Piraterie, Geiselnahme,d)bürgerkriegsähnliche und kriegerische Auseinandersetzungen, Bürgerkrieg; Seuchen, Epidemien, Tropenkrankheiten, gefährliche Strahlen oder Chemikalien, minenverseuchtes Gebiet, Terrorakte, organisierte Kriminalität, hohe Gewaltbereitschaft, Piraterie, Geiselnahme, bürgerkriegsähnliche und kriegerische Auseinandersetzungen, Bürgerkrieg;
+a) Art und Dauer der Verwendung,
+
+b) Einschränkung der persönlichen Bewegungsfreiheit, der Privatsphäre oder der Freizeitmöglichkeiten,
+
+c) Unterbringung in Zelten, Containern oder Massenunterkünften,
+
+d) erhebliche, potentiell gesundheitsgefährdende Mängel der Sanitär- und Hygieneeinrichtungen,
+
+e) besondere zeitliche Beanspruchung während der gesamten Dauer der Verwendung, hohe Bereitschaftsstufen,
+
+f) extreme Klimabelastungen;
+
+2. Gefahr für Leib und Leben, insbesondere durch
+
+a) Seuchen, Epidemien, Tropenkrankheiten, gefährliche Strahlen oder Chemikalien,
+
+b) minenverseuchtes Gebiet,
+
+c) Terrorakte, organisierte Kriminalität, hohe Gewaltbereitschaft, Piraterie, Geiselnahme,
+
+d) bürgerkriegsähnliche und kriegerische Auseinandersetzungen, Bürgerkrieg;
 
 3. Mehraufwendungen, die durch die besonderen Verhältnisse im Verwendungsgebiet, insbesondere durch Mängel und erschwerende Umstände bei Versorgung und Kommunikation entstehen, soweit keine reisekostenrechtlichen Ansprüche bestehen.
 
@@ -26,11 +47,15 @@ Als materielle Mehraufwendungen und immaterielle Belastungen im Verwendungsgebie
 
 (1) Die Mehraufwendungen und Belastungen der Verwendung werden in sechs Stufen des Auslandsverwendungszuschlags wie folgt berücksichtigt:
 
-a) besondere zeitliche Beanspruchung während der gesamten Dauer der Verwendung, die im Inland einen Dienstzeitausgleich oder eine finanzielle Abgeltung zur Folge hätte,
-
-b) Unterbringung in Zelten, Massenunterkünften oder Containern oder
-
-c) hohe Kosten aa)qualitativ angemessener Güter des täglichen Bedarfs undbb)der Kommunikation mit dem Heimatland, sofern nur eine unzureichende militärische oder vergleichbare Infrastruktur vorhanden ist qualitativ angemessener Güter des täglichen Bedarfs und der Kommunikation mit dem Heimatland, sofern nur eine unzureichende militärische oder vergleichbare Infrastruktur vorhanden ist
+|  | Stufe | Mehraufwendungen oder Belastungen | Zuschlag |
+| --- | --- | --- | --- |
+|  | 1 | 2 | 3 |
+| 1 | 1 | Allgemeine, mit der besonderen Verwendung nach § 56 Absatz 1 des Bundesbesoldungsgesetzes typischerweise verbundene Mehraufwendungen und Belastungen | 54 Euro |
+| 2 | 2 | Stärker ausgeprägte Mehraufwendungen und Belastungen, insbesondere durch a) besondere zeitliche Beanspruchung während der gesamten Dauer der Verwendung, die im Inland einen Dienstzeitausgleich oder eine finanzielle Abgeltung zur Folge hätte, b) Unterbringung in Zelten, Massenunterkünften oder Containern oder c) hohe Kosten aa) qualitativ angemessener Güter des täglichen Bedarfs und bb) der Kommunikation mit dem Heimatland, sofern nur eine unzureichende militärische oder vergleichbare Infrastruktur vorhanden ist | 77 Euro |
+| 3 | 3 | Über die Stufe 2 hinausgehende Belastungen, insbesondere durch a) besondere gesundheitliche Risiken, die im Heimatland üblicherweise nicht bestehen, oder b) hohes Potential an Waffen in der Zivilbevölkerung und davon ausgehende Gefährdung, insbesondere bei eingeschränkter Gebietsgewalt des Staates | 93 Euro |
+| 4 | 4 | Hohe Belastungen, insbesondere durch bürgerkriegsähnliche Auseinandersetzungen, terroristische Handlungen, außerordentliche Gewaltkriminalität, Piraterie, Minen oder vergleichbare gesundheitliche Gefährdungen | 111 Euro |
+| 5 | 5 | Sehr hohe Belastungen, insbesondere durch Verwendung unter Bürgerkriegsbedingungen, durch organisierte bewaffnete Aktionen, Terrorakte oder bei vergleichbaren gesundheitlichen Gefährdungen | 131 Euro |
+| 6 | 6 | Extreme Belastungen durch a) Verwendung zwischen den Konfliktparteien unter kriegsähnlichen Bedingungen, konkrete Gefährdung durch Kampfhandlungen, Beschuss oder Luftangriffe oder b) vergleichbare gesundheitliche konkrete Gefährdungen; diese liegen nur vor, wenn der Zweck des Einsatzes auf den direkten Kontakt mit infizierten Personen gerichtet ist und dadurch ein hohes Risiko der Infektion mit einer potentiell tödlich verlaufenden Krankheit besteht und weder eine Prophylaxe noch eine kausale Behandlungsmethode zur Verfügung steht | 153 Euro |
 
 (2) Die Stufe des Auslandsverwendungszuschlags wird von der für die besondere Verwendung im Ausland zuständigen obersten Dienstbehörde im Benehmen mit dem Bundesministerium des Innern, für Bau und Heimat, dem Bundesministerium der Verteidigung, dem Bundesministerium der Finanzen und dem Auswärtigen Amt festgesetzt. Dies gilt nicht in den Fällen des § 56 Absatz 2 des Bundesbesoldungsgesetzes.
 
@@ -57,5 +82,7 @@ c) hohe Kosten aa)qualitativ angemessener Güter des täglichen Bedarfs undbb)de
 3. zu 80 Prozent, wenn eine Gemeinschaftsunterkunft gegen Bezahlung am bisherigen Dienstort im Ausland beibehalten wird; handelt es sich um eine unentgeltlich bereitgestellte Gemeinschaftsunterkunft, erhöht sich der Anrechnungsbetrag auf 90 Prozent;
 
 4. zu 90 Prozent, wenn der Hausstand des Berechtigten oder eine Gemeinschaftsunterkunft am bisherigen Dienstort im Ausland aufgegeben wird.
+
+Mindestens sind jedoch 30 Prozent des zustehenden Auslandsverwendungszuschlags zu belassen.
 
 (3) Die rückwirkende Anrechnung ist zulässig. Zahlungen in einer anderen Währung werden nach dem zum Zahlungszeitpunkt geltenden Umrechnungskurs angerechnet.

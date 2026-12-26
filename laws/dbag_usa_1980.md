@@ -1,6 +1,4 @@
-# Gesetz zu dem Abkommen vom 3. Dezember 1980 zwischen der Bundesrepublik
-Deutschland und den Vereinigten Staaten von Amerika zur Vermeidung der
-Doppelbesteuerung auf dem Gebiet der Nachlaß-, Erbschaft- und Schenkungsteuern
+# Gesetz zu dem Abkommen vom 3. Dezember 1980 zwischen der Bundesrepublik Deutschland und den Vereinigten Staaten von Amerika zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Nachlaß-, Erbschaft- und Schenkungsteuern
 
 **Abkürzung:** DBAG USA 1980
 **Ausfertigungsdatum:** 1982-09-22

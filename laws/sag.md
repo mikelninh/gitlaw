@@ -2,7 +2,8 @@
 
 **Abkürzung:** SAG
 **Ausfertigungsdatum:** 2014-12-10
-**Stand:** Zuletzt geändert durch Art. 32 G v. 4.2.2026 I Nr. 33
+**Stand:** Zuletzt geändert durch Art. 5 G v. 25.9.2026 I Nr. 275
+**Hinweis:** Gem. Art 10 Abs. 3 G v. 10.12.2014 I 2091 tritt § 146 Abs. 6 an dem Tag außer Kraft an dem die technischen Regulierungsstandards gemäß Artikel 74 Absatz 4 der Richtlinie 2014/59/EU des Europäischen Parlaments und des Rates vom 15. Mai 2014 zur Festlegung eines Rahmens für die Sanierung und Abwicklung von Kreditinstituten und Wertpapierfirmen und zur Änderung der Richtlinie 82/891/EWG des Rates, der Richtlinien 2001/24/EG, 2002/47/EG, 2004/25/EG, 2005/56/EG, 2007/36/EG, 2011/35/EU, 2012/30/EU und 2013/36/EU sowie der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates (ABl. L 173 vom 12.6.2014, S. 190) in Kraft treten; das Bundesministerium der Finanzen gibt diesen Tag im Bundesgesetzblatt bekannt
 
 ---
 
@@ -21,6 +22,8 @@
 3. übergeordnete Unternehmen einer Institutsgruppe, einer Finanzholding-Gruppe oder einer gemischten Finanzholding-Gruppe gemäß § 10a Absatz 1 und 2 des Kreditwesengesetzes und deren nachgeordnete Unternehmen gemäß § 10a Absatz 1 und 2 des Kreditwesengesetzes mit Sitz im Inland mit Ausnahme der Unternehmen im Sinne von Artikel 2 Absatz 5 Nummer 5 der Richtlinie 2013/36/EU und
 
 4. inländische Unionszweigstellen.
+
+Für inländische Unternehmen, die gemäß Artikel 14 der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates vom 4. Juli 2012 über OTC-Derivate, zentrale Gegenparteien und Transaktionsregister (ABl. L 201 vom 27.7.2012, S. 1; L 321 vom 30.11.2013, S. 6), die zuletzt durch die Verordnung (EU) 2019/2099 (ABl. L 322 vom 12.12.2019, S. 1) geändert worden ist, zugelassen sind, gilt ausschließlich Teil 5 dieses Gesetzes.
 
 (2) Die Abwicklungsbehörde setzt gemäß Artikel 29 der Verordnung (EU) 806/2014 an sie gerichtete Beschlüsse des Ausschusses, die der Ausschuss im Rahmen seiner Zuständigkeit gemäß Artikel 7 Absatz 2, Absatz 4 Buchstabe b und Absatz 5 der Verordnung (EU) 806/2014 fasst, sowie Weisungen und Mitteilungen des Ausschusses nach der Verordnung (EU) 806/2014 unter Anwendung der ihr nach nationalem Recht zustehenden Befugnisse um. Dabei hat sie Feststellungen und Vorgaben der Beschlüsse sowie die Mitteilungen des Ausschusses zugrunde zu legen. Die Notwendigkeit der Zustimmung des Bundesministeriums der Finanzen nach § 140 Absatz 1 Satz 2 bleibt hiervon unberührt.
 
@@ -46,9 +49,21 @@
 
 3. Abwicklungsbehörden sind die von einem Mitgliedstaat benannten Behörden, die für die Anwendung der Abwicklungsinstrumente und die Ausübung der Abwicklungsbefugnisse zuständig sind.
 
-3a. Abwicklungseinheit ist a)eine im Europäischen Wirtschaftsraum niedergelassene juristische Person, die von der Abwicklungsbehörde gemäß § 46 als ein Unternehmen bestimmt wurde, für das im Abwicklungsplan Abwicklungsmaßnahmen vorgesehen sind, oderb)ein Institut, aa)das nicht Teil einer Gruppe ist, die einer Beaufsichtigung auf konsolidierter Basis gemäß den §§ 8a bis 8c des Kreditwesengesetzes unterliegt, undbb)für das in einem nach Maßgabe von § 40 erstellten Abwicklungsplan eine Abwicklungsmaßnahme vorgesehen ist. eine im Europäischen Wirtschaftsraum niedergelassene juristische Person, die von der Abwicklungsbehörde gemäß § 46 als ein Unternehmen bestimmt wurde, für das im Abwicklungsplan Abwicklungsmaßnahmen vorgesehen sind, oder ein Institut, aa)das nicht Teil einer Gruppe ist, die einer Beaufsichtigung auf konsolidierter Basis gemäß den §§ 8a bis 8c des Kreditwesengesetzes unterliegt, undbb)für das in einem nach Maßgabe von § 40 erstellten Abwicklungsplan eine Abwicklungsmaßnahme vorgesehen ist. das nicht Teil einer Gruppe ist, die einer Beaufsichtigung auf konsolidierter Basis gemäß den §§ 8a bis 8c des Kreditwesengesetzes unterliegt, und für das in einem nach Maßgabe von § 40 erstellten Abwicklungsplan eine Abwicklungsmaßnahme vorgesehen ist.
+3a. Abwicklungseinheit ist
 
-3b. Abwicklungsgruppe ist a)eine Abwicklungseinheit und ihre Tochterunternehmen, die nicht selbst Abwicklungseinheiten, Tochterunternehmen anderer Abwicklungseinheiten oder in einem Drittstaat niedergelassene Unternehmen sind, die gemäß dem Abwicklungsplan nicht der Abwicklungsgruppe angehören, und deren Tochterunternehmen, oderb)CRR-Kreditinstitute, die einer Zentralorganisation ständig zugeordnet sind, und die Zentralorganisation selbst, wenn mindestens eines dieser Kreditinstitute oder die Zentralorganisation eine Abwicklungseinheit ist, und ihre jeweiligen Tochterunternehmen. eine Abwicklungseinheit und ihre Tochterunternehmen, die nicht selbst Abwicklungseinheiten, Tochterunternehmen anderer Abwicklungseinheiten oder in einem Drittstaat niedergelassene Unternehmen sind, die gemäß dem Abwicklungsplan nicht der Abwicklungsgruppe angehören, und deren Tochterunternehmen, oder CRR-Kreditinstitute, die einer Zentralorganisation ständig zugeordnet sind, und die Zentralorganisation selbst, wenn mindestens eines dieser Kreditinstitute oder die Zentralorganisation eine Abwicklungseinheit ist, und ihre jeweiligen Tochterunternehmen.
+a) eine im Europäischen Wirtschaftsraum niedergelassene juristische Person, die von der Abwicklungsbehörde gemäß § 46 als ein Unternehmen bestimmt wurde, für das im Abwicklungsplan Abwicklungsmaßnahmen vorgesehen sind, oder
+
+b) ein Institut,
+
+aa) das nicht Teil einer Gruppe ist, die einer Beaufsichtigung auf konsolidierter Basis gemäß den §§ 8a bis 8c des Kreditwesengesetzes unterliegt, und
+
+bb) für das in einem nach Maßgabe von § 40 erstellten Abwicklungsplan eine Abwicklungsmaßnahme vorgesehen ist.
+
+3b. Abwicklungsgruppe ist
+
+a) eine Abwicklungseinheit und ihre Tochterunternehmen, die nicht selbst Abwicklungseinheiten, Tochterunternehmen anderer Abwicklungseinheiten oder in einem Drittstaat niedergelassene Unternehmen sind, die gemäß dem Abwicklungsplan nicht der Abwicklungsgruppe angehören, und deren Tochterunternehmen, oder
+
+b) CRR-Kreditinstitute, die einer Zentralorganisation ständig zugeordnet sind, und die Zentralorganisation selbst, wenn mindestens eines dieser Kreditinstitute oder die Zentralorganisation eine Abwicklungseinheit ist, und ihre jeweiligen Tochterunternehmen.
 
 4. Abwicklungsinstrument ist ein Instrument nach den §§ 89, 90 oder 107.
 
@@ -100,7 +115,41 @@
 
 20. Finanzierungsmechanismen sind die von den Mitgliedstaaten im Wege eines Fonds oder auf Grundlage von Pflichtbeiträgen der in ihrem Hoheitsgebiet zugelassenen Institute in Umsetzung von Artikel 100 der Richtlinie 2014/59/EU des Europäischen Parlaments und des Rates vom 15. Mai 2014 zur Festlegung eines Rahmens für die Sanierung und Abwicklung von Kreditinstituten und Wertpapierfirmen und zur Änderung der Richtlinie 82/891/EWG des Rates, der Richtlinien 2001/24/EG, 2002/47/EG, 2004/25/EG, 2005/56/EG, 2007/36/EG, 2011/35/EU, 2012/30/EU und 2013/36/EU sowie der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates (ABl. L 173 vom 12.6.2014, S. 190), die zuletzt durch die Verordnung (EU) 2022/2036 (ABl. L 275 vom 25.10.2022, S. 1; L 277 vom 27.10.2022, S. 316) geändert worden ist, eingerichteten Mechanismen.
 
-21. Finanzkontrakte sind a)Wertpapierkontrakte, insbesondere aa)Kontrakte über den Kauf, den Verkauf oder die Leihe eines Wertpapiers, einer Gruppe von Wertpapieren oder Anteilen an Indexfonds,bb)Optionen auf ein Wertpapier, eine Gruppe von Wertpapieren oder einen Wertpapierindex sowiecc)Pensions- oder umgekehrte Pensionsgeschäfte mit einem Wertpapier, einer Gruppe von Wertpapieren oder einem Wertpapierindex,dd)sonstige vergleichbare Kontrakte, die das Institut mit Wertpapiersammelstellen, Abwicklungssystemen oder Zahlungsverkehrssystemen, zentralen Kontrahenten oder Auslagerungsunternehmen abschließt sowieee)Verträge, aus welchen dem Institut bail-in-fähige Verbindlichkeiten im Sinne des § 91 Absatz 1 erwachsen,b)Warenkontrakte, insbesondere aa)Kontrakte über den Kauf, den Verkauf oder die Leihe einer Ware, einer Gruppe von Waren oder eines Warenindexes zwecks künftiger Lieferung,bb)Optionen auf eine Ware, eine Gruppe von Waren oder einen Warenindex,cc)Pensions- oder umgekehrte Pensionsgeschäfte mit einer Ware, einer Gruppe von Waren oder einem Warenindex,c)Terminkontrakte, insbesondere Kontrakte über den Kauf, den Verkauf oder die Übertragung einer Ware oder eines anderen Gutes, einer Dienstleistung, eines Rechts oder eines Anteils zu einem festgelegten Preis zu einem künftigen Zeitpunkt,d)Swap-Vereinbarungen, insbesondere aa)Zinsswaps und -optionen, Kassa- oder sonstige Devisenvereinbarungen, Vereinbarungen über Währungen, einen Aktienindex oder eine Aktie, einen Schuldtitelindex oder einen Schuldtitel, Warenindizes oder Waren sowie Vereinbarungen bezogen auf das Wetter, Emissionen oder Inflation,bb)Gesamtertrags-, Credit-Spread- oder Credit-Swaps,e)Kreditvereinbarungen zwischen Instituten mit einer Laufzeit von bis zu drei Monaten,f)Rahmenvereinbarungen für die in den Buchstaben a bis e genannten Kontrakte und Vereinbarungen undg)den in den Buchstaben a bis f genannten Kontrakten und Vereinbarungen vergleichbare Verträge. Wertpapierkontrakte, insbesondere aa)Kontrakte über den Kauf, den Verkauf oder die Leihe eines Wertpapiers, einer Gruppe von Wertpapieren oder Anteilen an Indexfonds,bb)Optionen auf ein Wertpapier, eine Gruppe von Wertpapieren oder einen Wertpapierindex sowiecc)Pensions- oder umgekehrte Pensionsgeschäfte mit einem Wertpapier, einer Gruppe von Wertpapieren oder einem Wertpapierindex,dd)sonstige vergleichbare Kontrakte, die das Institut mit Wertpapiersammelstellen, Abwicklungssystemen oder Zahlungsverkehrssystemen, zentralen Kontrahenten oder Auslagerungsunternehmen abschließt sowieee)Verträge, aus welchen dem Institut bail-in-fähige Verbindlichkeiten im Sinne des § 91 Absatz 1 erwachsen, Kontrakte über den Kauf, den Verkauf oder die Leihe eines Wertpapiers, einer Gruppe von Wertpapieren oder Anteilen an Indexfonds, Optionen auf ein Wertpapier, eine Gruppe von Wertpapieren oder einen Wertpapierindex sowie Pensions- oder umgekehrte Pensionsgeschäfte mit einem Wertpapier, einer Gruppe von Wertpapieren oder einem Wertpapierindex, sonstige vergleichbare Kontrakte, die das Institut mit Wertpapiersammelstellen, Abwicklungssystemen oder Zahlungsverkehrssystemen, zentralen Kontrahenten oder Auslagerungsunternehmen abschließt sowie Verträge, aus welchen dem Institut bail-in-fähige Verbindlichkeiten im Sinne des § 91 Absatz 1 erwachsen, Warenkontrakte, insbesondere aa)Kontrakte über den Kauf, den Verkauf oder die Leihe einer Ware, einer Gruppe von Waren oder eines Warenindexes zwecks künftiger Lieferung,bb)Optionen auf eine Ware, eine Gruppe von Waren oder einen Warenindex,cc)Pensions- oder umgekehrte Pensionsgeschäfte mit einer Ware, einer Gruppe von Waren oder einem Warenindex, Kontrakte über den Kauf, den Verkauf oder die Leihe einer Ware, einer Gruppe von Waren oder eines Warenindexes zwecks künftiger Lieferung, Optionen auf eine Ware, eine Gruppe von Waren oder einen Warenindex, Pensions- oder umgekehrte Pensionsgeschäfte mit einer Ware, einer Gruppe von Waren oder einem Warenindex, Terminkontrakte, insbesondere Kontrakte über den Kauf, den Verkauf oder die Übertragung einer Ware oder eines anderen Gutes, einer Dienstleistung, eines Rechts oder eines Anteils zu einem festgelegten Preis zu einem künftigen Zeitpunkt, Swap-Vereinbarungen, insbesondere aa)Zinsswaps und -optionen, Kassa- oder sonstige Devisenvereinbarungen, Vereinbarungen über Währungen, einen Aktienindex oder eine Aktie, einen Schuldtitelindex oder einen Schuldtitel, Warenindizes oder Waren sowie Vereinbarungen bezogen auf das Wetter, Emissionen oder Inflation,bb)Gesamtertrags-, Credit-Spread- oder Credit-Swaps, Zinsswaps und -optionen, Kassa- oder sonstige Devisenvereinbarungen, Vereinbarungen über Währungen, einen Aktienindex oder eine Aktie, einen Schuldtitelindex oder einen Schuldtitel, Warenindizes oder Waren sowie Vereinbarungen bezogen auf das Wetter, Emissionen oder Inflation, Gesamtertrags-, Credit-Spread- oder Credit-Swaps, Kreditvereinbarungen zwischen Instituten mit einer Laufzeit von bis zu drei Monaten, Rahmenvereinbarungen für die in den Buchstaben a bis e genannten Kontrakte und Vereinbarungen und den in den Buchstaben a bis f genannten Kontrakten und Vereinbarungen vergleichbare Verträge.
+21. Finanzkontrakte sind
+
+a) Wertpapierkontrakte, insbesondere
+
+aa) Kontrakte über den Kauf, den Verkauf oder die Leihe eines Wertpapiers, einer Gruppe von Wertpapieren oder Anteilen an Indexfonds,
+
+bb) Optionen auf ein Wertpapier, eine Gruppe von Wertpapieren oder einen Wertpapierindex sowie
+
+cc) Pensions- oder umgekehrte Pensionsgeschäfte mit einem Wertpapier, einer Gruppe von Wertpapieren oder einem Wertpapierindex,
+
+dd) sonstige vergleichbare Kontrakte, die das Institut mit Wertpapiersammelstellen, Abwicklungssystemen oder Zahlungsverkehrssystemen, zentralen Kontrahenten oder Auslagerungsunternehmen abschließt sowie
+
+ee) Verträge, aus welchen dem Institut bail-in-fähige Verbindlichkeiten im Sinne des § 91 Absatz 1 erwachsen,
+
+b) Warenkontrakte, insbesondere
+
+aa) Kontrakte über den Kauf, den Verkauf oder die Leihe einer Ware, einer Gruppe von Waren oder eines Warenindexes zwecks künftiger Lieferung,
+
+bb) Optionen auf eine Ware, eine Gruppe von Waren oder einen Warenindex,
+
+cc) Pensions- oder umgekehrte Pensionsgeschäfte mit einer Ware, einer Gruppe von Waren oder einem Warenindex,
+
+c) Terminkontrakte, insbesondere Kontrakte über den Kauf, den Verkauf oder die Übertragung einer Ware oder eines anderen Gutes, einer Dienstleistung, eines Rechts oder eines Anteils zu einem festgelegten Preis zu einem künftigen Zeitpunkt,
+
+d) Swap-Vereinbarungen, insbesondere
+
+aa) Zinsswaps und -optionen, Kassa- oder sonstige Devisenvereinbarungen, Vereinbarungen über Währungen, einen Aktienindex oder eine Aktie, einen Schuldtitelindex oder einen Schuldtitel, Warenindizes oder Waren sowie Vereinbarungen bezogen auf das Wetter, Emissionen oder Inflation,
+
+bb) Gesamtertrags-, Credit-Spread- oder Credit-Swaps,
+
+e) Kreditvereinbarungen zwischen Instituten mit einer Laufzeit von bis zu drei Monaten,
+
+f) Rahmenvereinbarungen für die in den Buchstaben a bis e genannten Kontrakte und Vereinbarungen und
+
+g) den in den Buchstaben a bis f genannten Kontrakten und Vereinbarungen vergleichbare Verträge.
 
 22. Finanzmarktinfrastruktur ist ein multilaterales System zwischen teilnehmenden Finanzmarktakteuren, einschließlich eines Systembetreibers, das für die Abrechnung, Abwicklung, Verwahrung und Verbuchung von Zahlungen, Wertpapieren, Derivaten und anderen Finanztransaktionen sorgt oder solche Finanztransaktionen erleichtert oder ermöglicht; es umfasst insbesondere Systeme im Sinne des § 1 Absatz 16 des Kreditwesengesetzes, die in § 1 Absatz 31 Satz 1 und 2 des Kreditwesengesetzes genannten zentralen Gegenparteien sowie Börsen.
 
@@ -138,13 +187,25 @@
 
 36. Krisenmanagementmaßnahme ist eine Abwicklungsmaßnahme oder die Ausübung von Kontrollbefugnissen gemäß § 86 Absatz 1.
 
-37. Krisenpräventionsmaßnahme ist a)die Ausübung von Befugnissen zur Beseitigung von Unzulänglichkeiten oder Hindernissen für die Sanierungsfähigkeit nach § 16,b)die Ausübung von Befugnissen zum Abbau oder zur Beseitigung von Hindernissen für die Abwicklungsfähigkeit nach § 59 oder § 60,c)die Anwendung von Maßnahmen frühzeitigen Eingreifens nach den §§ 36 bis 38 oderd)die Ausübung des Instruments der Beteiligung der Inhaber relevanter Kapitalinstrumente gemäß § 89. die Ausübung von Befugnissen zur Beseitigung von Unzulänglichkeiten oder Hindernissen für die Sanierungsfähigkeit nach § 16, die Ausübung von Befugnissen zum Abbau oder zur Beseitigung von Hindernissen für die Abwicklungsfähigkeit nach § 59 oder § 60, die Anwendung von Maßnahmen frühzeitigen Eingreifens nach den §§ 36 bis 38 oder die Ausübung des Instruments der Beteiligung der Inhaber relevanter Kapitalinstrumente gemäß § 89.
+37. Krisenpräventionsmaßnahme ist
+
+a) die Ausübung von Befugnissen zur Beseitigung von Unzulänglichkeiten oder Hindernissen für die Sanierungsfähigkeit nach § 16,
+
+b) die Ausübung von Befugnissen zum Abbau oder zur Beseitigung von Hindernissen für die Abwicklungsfähigkeit nach § 59 oder § 60,
+
+c) die Anwendung von Maßnahmen frühzeitigen Eingreifens nach den §§ 36 bis 38 oder
+
+d) die Ausübung des Instruments der Beteiligung der Inhaber relevanter Kapitalinstrumente gemäß § 89.
 
 38. Kritische Funktionen sind Tätigkeiten, Dienstleistungen und Geschäfte, deren Einstellung zu einer Störung der für die Realwirtschaft unverzichtbaren Dienste oder zu einer Störung der Finanzmarktstabilität in einem oder mehreren Mitgliedstaaten aufgrund der Größe des Instituts oder der Gruppe oder deren Marktanteils, deren externen und internen Verflechtungen, deren Komplexität oder deren grenzüberschreitenden Tätigkeiten führen kann, und zwar insbesondere im Hinblick auf ihre Substituierbarkeit.
 
 38a. Liquidationseinheit ist eine in der Union niedergelassene juristische Person, für die im Gruppenabwicklungsplan oder bei Unternehmen, die nicht Teil einer Gruppe sind, im Abwicklungsplan vorgesehen ist, dass das Unternehmen im Wege eines regulären Insolvenzverfahrens zu liquidieren ist, oder ein Unternehmen innerhalb einer Abwicklungsgruppe, bei dem es sich nicht um eine Abwicklungseinheit handelt, für die im Gruppenabwicklungsplan die Ausübung von Herabschreibungs- und Umwandlungsbefugnissen nicht vorgesehen ist.
 
-39. Maßnahmenziel meint: a)im Fall des § 107 Absatz 1 Nummer 1 die Herstellung einer Vermögens-, Finanz- und Ertragslage, welche die Wettbewerbsfähigkeit des übertragenen Unternehmens nachhaltig gewährleistet oder dessen geordnete Abwicklung sicherstellt undb)im Fall des § 107 Absatz 1 Nummer 2 die in § 132 Absatz 1 Nummer 1 bis 3 genannten Ziele. im Fall des § 107 Absatz 1 Nummer 1 die Herstellung einer Vermögens-, Finanz- und Ertragslage, welche die Wettbewerbsfähigkeit des übertragenen Unternehmens nachhaltig gewährleistet oder dessen geordnete Abwicklung sicherstellt und im Fall des § 107 Absatz 1 Nummer 2 die in § 132 Absatz 1 Nummer 1 bis 3 genannten Ziele.
+39. Maßnahmenziel meint:
+
+a) im Fall des § 107 Absatz 1 Nummer 1 die Herstellung einer Vermögens-, Finanz- und Ertragslage, welche die Wettbewerbsfähigkeit des übertragenen Unternehmens nachhaltig gewährleistet oder dessen geordnete Abwicklung sicherstellt und
+
+b) im Fall des § 107 Absatz 1 Nummer 2 die in § 132 Absatz 1 Nummer 1 bis 3 genannten Ziele.
 
 39a. Mitarbeiterinnen und Mitarbeiter der nachgelagerten Führungsebene sind die Geschäftsleitung im Sinne des Artikels 4 Absatz 1 Nummer 10 der Verordnung (EU) Nr. 575/2013, wobei die Geschäftsleiter im Sinne von Nummer 25 nicht erfasst sind.
 
@@ -156,7 +217,13 @@
 
 42. Relevantes Mutterinstitut ist ein Mutterinstitut in einem Mitgliedstaat, ein EU-Mutterinstitut, eine Finanzholdinggesellschaft, eine gemischte Finanzholdinggesellschaft, eine gemischte Holdinggesellschaft, eine Mutterfinanzholdinggesellschaft in einem Mitgliedstaat, eine EU-Mutterfinanzholdinggesellschaft, eine gemischte Mutterfinanzholdinggesellschaft in einem Mitgliedstaat oder eine gemischte EU-Mutterfinanzholdinggesellschaft, auf die das Instrument der Gläubigerbeteiligung angewandt wird.
 
-43. Saldierungsvereinbarung ist eine Vereinbarung, der zufolge eine Reihe von im Vorhinein festgelegten oder bestimmbaren Forderungen oder Verpflichtungen in eine einzige Nettoforderung umgewandelt werden kann einschließlich a)Vereinbarungen, bei denen die Leistungspflichten der Parteien bei Eintreten eines Ereignisses unmittelbar fällig oder beendet werden und in eine einzige Nettoforderung umzuwandeln oder durch eine solche zu ersetzen sind (Close-out-Nettingvereinbarung),b)Aufrechnungen auf Grund einer Beendigung (close out netting) im Sinne von Artikel 2 Absatz 1 Buchstabe n Ziffer i der Richtlinie 2002/47/EG des Europäischen Parlaments und des Rates vom 6. Juni 2002 über Finanzsicherheiten (ABl. L 168 vom 27.6.2002, S. 43) undc)Aufrechnungen im Sinne von Artikel 2 Buchstabe k der Richtlinie 98/26/EG des Europäischen Parlaments und des Rates vom 19. Mai 1998 über die Wirksamkeit von Abrechnungen in Zahlungs- sowie Wertpapierliefer- und -abrechnungssystemen (ABl. L 166 vom 11.6.1998, S. 45). Vereinbarungen, bei denen die Leistungspflichten der Parteien bei Eintreten eines Ereignisses unmittelbar fällig oder beendet werden und in eine einzige Nettoforderung umzuwandeln oder durch eine solche zu ersetzen sind (Close-out-Nettingvereinbarung), Aufrechnungen auf Grund einer Beendigung (close out netting) im Sinne von Artikel 2 Absatz 1 Buchstabe n Ziffer i der Richtlinie 2002/47/EG des Europäischen Parlaments und des Rates vom 6. Juni 2002 über Finanzsicherheiten (ABl. L 168 vom 27.6.2002, S. 43) und Aufrechnungen im Sinne von Artikel 2 Buchstabe k der Richtlinie 98/26/EG des Europäischen Parlaments und des Rates vom 19. Mai 1998 über die Wirksamkeit von Abrechnungen in Zahlungs- sowie Wertpapierliefer- und -abrechnungssystemen (ABl. L 166 vom 11.6.1998, S. 45).
+43. Saldierungsvereinbarung ist eine Vereinbarung, der zufolge eine Reihe von im Vorhinein festgelegten oder bestimmbaren Forderungen oder Verpflichtungen in eine einzige Nettoforderung umgewandelt werden kann einschließlich
+
+a) Vereinbarungen, bei denen die Leistungspflichten der Parteien bei Eintreten eines Ereignisses unmittelbar fällig oder beendet werden und in eine einzige Nettoforderung umzuwandeln oder durch eine solche zu ersetzen sind (Close-out-Nettingvereinbarung),
+
+b) Aufrechnungen auf Grund einer Beendigung (close out netting) im Sinne von Artikel 2 Absatz 1 Buchstabe n Ziffer i der Richtlinie 2002/47/EG des Europäischen Parlaments und des Rates vom 6. Juni 2002 über Finanzsicherheiten (ABl. L 168 vom 27.6.2002, S. 43) und
+
+c) Aufrechnungen im Sinne von Artikel 2 Buchstabe k der Richtlinie 98/26/EG des Europäischen Parlaments und des Rates vom 19. Mai 1998 über die Wirksamkeit von Abrechnungen in Zahlungs- sowie Wertpapierliefer- und -abrechnungssystemen (ABl. L 166 vom 11.6.1998, S. 45).
 
 44. Unionszweigstelle ist eine in einem Mitgliedstaat befindliche Zweigstelle eines Drittstaatsinstituts.
 
@@ -270,7 +337,11 @@
 
 5. Strafverfolgungsbehörden oder Gerichten,
 
-6. Stellen sowie von diesen beauftragten Personen, die kraft Gesetzes oder im öffentlichen Auftrag betraut sind a)mit der Überwachung von Instituten, Kapitalverwaltungsgesellschaften, extern verwalteten Investmentgesellschaften, EU-Verwaltungsgesellschaften oder ausländischen AIF-Verwaltungsgesellschaften, Finanzunternehmen, Versicherungsunternehmen, der Finanzmärkte oder des Zahlungsverkehrs oderb)mit der Geldwäscheprävention, mit der Überwachung von Instituten, Kapitalverwaltungsgesellschaften, extern verwalteten Investmentgesellschaften, EU-Verwaltungsgesellschaften oder ausländischen AIF-Verwaltungsgesellschaften, Finanzunternehmen, Versicherungsunternehmen, der Finanzmärkte oder des Zahlungsverkehrs oder mit der Geldwäscheprävention,
+6. Stellen sowie von diesen beauftragten Personen, die kraft Gesetzes oder im öffentlichen Auftrag betraut sind
+
+a) mit der Überwachung von Instituten, Kapitalverwaltungsgesellschaften, extern verwalteten Investmentgesellschaften, EU-Verwaltungsgesellschaften oder ausländischen AIF-Verwaltungsgesellschaften, Finanzunternehmen, Versicherungsunternehmen, der Finanzmärkte oder des Zahlungsverkehrs oder
+
+b) mit der Geldwäscheprävention,
 
 7. mit der gesetzlichen Prüfung der Rechnungslegung von Instituten oder Finanzunternehmen betraute Personen sowie Stellen, welche die vorgenannten Personen beaufsichtigen,
 
@@ -310,6 +381,8 @@
 
 2. die Information wird nur für die von der Ursprungsbehörde genehmigten Zwecke offengelegt.
 
+Eine aus einem anderen Mitgliedstaat stammende Information ist dann als vertraulich zu betrachten, wenn sie Geheimhaltungsvorschriften gemäß Unionsrecht unterfällt oder nach dem Recht des jeweiligen Mitgliedstaates der Verschwiegenheitspflicht unterliegt.
+
 ### § 9 — Vorabprüfung auf Vertraulichkeit bei sonstiger Weitergabe von Informationen
 
 Vor der Weitergabe von Informationen außerhalb der Offenbarungsbefugnisse der §§ 5 bis 8 ist sicherzustellen, dass sich darunter keine Informationen im Sinne des § 4 Absatz 1 befinden. Im Rahmen dieser Prüfung sind die Auswirkungen einer Weitergabe auf wirtschaftliche Interessen Betroffener nach § 4 Absatz 1 Nummer 1 und auf öffentliche Interessen nach § 4 Absatz 1 Nummer 2 zu berücksichtigen. Die Auswirkungen einer Weitergabe von Inhalten und Details der Sanierungs- und Abwicklungspläne nach den §§ 12 bis 21 und 40 bis 48 und von Ergebnissen einer Bewertung nach den §§ 57 bis 60 sind dabei gesondert zu untersuchen.
@@ -346,7 +419,13 @@ Zum Schutz einer effektiven Sanierungs- und Abwicklungsplanung und einer effekti
 
 1. eine Zusammenfassung der wesentlichen Inhalte des Sanierungsplans einschließlich einer Bewertung der Sanierungsfähigkeit des Instituts oder der Gruppe;
 
-2. eine strategische Analyse des Instituts oder der Gruppe, die Folgendes zu enthalten hat: a)eine Darstellung der Unternehmensstruktur und des Geschäftsmodells,b)die Benennung der wesentlichen Geschäftsaktivitäten und kritischen Funktionen sowiec)eine Beschreibung der internen und externen Vernetzungsstrukturen; eine Darstellung der Unternehmensstruktur und des Geschäftsmodells, die Benennung der wesentlichen Geschäftsaktivitäten und kritischen Funktionen sowie eine Beschreibung der internen und externen Vernetzungsstrukturen;
+2. eine strategische Analyse des Instituts oder der Gruppe, die Folgendes zu enthalten hat:
+
+a) eine Darstellung der Unternehmensstruktur und des Geschäftsmodells,
+
+b) die Benennung der wesentlichen Geschäftsaktivitäten und kritischen Funktionen sowie
+
+c) eine Beschreibung der internen und externen Vernetzungsstrukturen;
 
 3. eine Darstellung, welche Handlungsoptionen dem Institut oder der Gruppe zur Verfügung stehen, um im Krisenfall die finanzielle Stabilität zu sichern oder wiederherzustellen;
 
@@ -372,6 +451,8 @@ Zum Schutz einer effektiven Sanierungs- und Abwicklungsplanung und einer effekti
 
 2. der Sanierungsplan und die Handlungsoptionen können mit überwiegender Wahrscheinlichkeit im Krisenfall schnell und wirksam umgesetzt werden, so dass wesentliche negative Auswirkungen auf das Finanzsystem, auch in Fällen, in denen andere Institute im selben Zeitraum Sanierungspläne umsetzen, so weit wie möglich vermieden werden.
 
+Der Sanierungsplan muss die Erfüllung der in Satz 1 Nummer 1 und 2 genannten Anforderungen nachvollziehbar darlegen.
+
 (5) Jeder Geschäftsleiter ist, unabhängig von der internen Zuständigkeitsregelung, für die Erstellung, die Implementierung und die Aktualisierung des Sanierungsplans sowie für dessen Umsetzung im Krisenfall verantwortlich.
 
 (6) Die Aufsichtsbehörde kann im Benehmen mit der Abwicklungsbehörde von Instituten oder dem übergeordneten Unternehmen einer Gruppe die Führung detaillierter Aufzeichnungen in einer zentralen Datenbank über Finanzkontrakte verlangen, bei denen das betreffende Institut Vertragspartei ist.
@@ -384,7 +465,15 @@ Zum Schutz einer effektiven Sanierungs- und Abwicklungsplanung und einer effekti
 
 1. der Gruppensanierungsplan hat Handlungsoptionen zu enthalten, die sowohl auf der Ebene des übergeordneten Unternehmens als auch auf der Ebene von nachgeordneten Unternehmen umgesetzt werden können;
 
-2. der Gruppensanierungsplan soll Regelungen vorsehen, die gewährleisten, dass Handlungsoptionen miteinander in Einklang stehen, die zu ergreifen sind auf der Ebene a)des übergeordneten Unternehmens,b)einer Finanzholdinggesellschaft, einer gemischten Finanzholdinggesellschaft, einer gemischten Holdinggesellschaft, einer Mutterfinanzholdinggesellschaft in einem Mitgliedstaat, einer EU-Mutterfinanzholdinggesellschaft, einer gemischten Mutterfinanzholdinggesellschaft in einem Mitgliedstaat oder einer gemischten EU-Mutterfinanzholdinggesellschaft,c)der Tochterunternehmen undd)bedeutender Zweigniederlassungen; des übergeordneten Unternehmens, einer Finanzholdinggesellschaft, einer gemischten Finanzholdinggesellschaft, einer gemischten Holdinggesellschaft, einer Mutterfinanzholdinggesellschaft in einem Mitgliedstaat, einer EU-Mutterfinanzholdinggesellschaft, einer gemischten Mutterfinanzholdinggesellschaft in einem Mitgliedstaat oder einer gemischten EU-Mutterfinanzholdinggesellschaft, der Tochterunternehmen und bedeutender Zweigniederlassungen;
+2. der Gruppensanierungsplan soll Regelungen vorsehen, die gewährleisten, dass Handlungsoptionen miteinander in Einklang stehen, die zu ergreifen sind auf der Ebene
+
+a) des übergeordneten Unternehmens,
+
+b) einer Finanzholdinggesellschaft, einer gemischten Finanzholdinggesellschaft, einer gemischten Holdinggesellschaft, einer Mutterfinanzholdinggesellschaft in einem Mitgliedstaat, einer EU-Mutterfinanzholdinggesellschaft, einer gemischten Mutterfinanzholdinggesellschaft in einem Mitgliedstaat oder einer gemischten EU-Mutterfinanzholdinggesellschaft,
+
+c) der Tochterunternehmen und
+
+d) bedeutender Zweigniederlassungen;
 
 3. der Gruppensanierungsplan soll Regelungen für eine mögliche gruppeninterne Unterstützung enthalten, sofern eine Vereinbarung über gruppeninterne finanzielle Unterstützung gemäß § 22 vorliegt.
 
@@ -418,6 +507,8 @@ Zum Schutz einer effektiven Sanierungs- und Abwicklungsplanung und einer effekti
 
 5. die Organisation der Unternehmensführung so ändert, dass Handlungsoptionen aus dem Sanierungsplan rechtzeitig und zügig umgesetzt werden können.
 
+Die Befugnis der Aufsichtsbehörde, Maßnahmen nach dem Kreditwesengesetz und den §§ 36 bis 39 zu erlassen, bleibt hiervon unberührt.
+
 (6) Eine nach den Absätzen 4 und 5 anzuordnende Maßnahme ist insbesondere dann
 
 1. erforderlich, wenn sich die festgestellten Sanierungshindernisse bei einer drohenden Belastungssituation nicht mehr rechtzeitig beheben lassen und daher die Gefahr besteht, dass sich bei Eintritt eines Krisenfalls eine Bestandsgefährdung des Instituts nicht mehr wirksam vermeiden lässt und
@@ -440,6 +531,8 @@ Zum Schutz einer effektiven Sanierungs- und Abwicklungsplanung und einer effekti
 
 4. die Abwicklungsbehörden der Mitgliedstaaten, in denen sich Tochterunternehmen befinden.
 
+Eine Übermittlung an eine Behörde in einem Mitgliedstaat erfolgt nur, soweit sichergestellt ist, dass von dieser Behörde den §§ 4 bis 10 entsprechende Anforderungen an die Geheimhaltung eingehalten werden.
+
 (2) Nach Abstimmung mit den im relevanten Aufsichtskollegium vertretenen Aufsichtsbehörden und mit den Aufsichtsbehörden der bedeutenden Zweigniederlassungen, soweit die bedeutenden Zweigniederlassungen vom Gruppensanierungsplan betroffen sind, bemüht sich die Aufsichtsbehörde, innerhalb von vier Monaten nach Übermittlung des Gruppensanierungsplans gemäß Absatz 1 mit den Aufsichtsbehörden der Tochterunternehmen eine gemeinsame Entscheidung zu treffen über
 
 1. die Bewertung des Gruppensanierungsplans,
@@ -447,6 +540,8 @@ Zum Schutz einer effektiven Sanierungs- und Abwicklungsplanung und einer effekti
 2. die Notwendigkeit der Erstellung eines Sanierungsplans auf Einzelbasis für Institute, die Teil der Gruppe sind, und
 
 3. die Anwendung der Maßnahmen nach § 16.
+
+Die Aufsichtsbehörde kann die Europäische Bankenaufsichtsbehörde gemäß Artikel 31 der Verordnung (EU) Nr. 1093/2010 in der Fassung vom 8. Oktober 2025 um Unterstützung bei der Erzielung einer Einigung ersuchen. Soweit einzelne betroffene Aufsichtsbehörden einer gemeinsamen Entscheidung nach Satz 1 nicht zustimmen, kann die Aufsichtsbehörde mit den übrigen betroffenen Aufsichtsbehörden eine gemeinsame Entscheidung treffen.
 
 (3) Soweit die Aufsichtsbehörde und die anderen betroffenen Aufsichtsbehörden innerhalb von vier Monaten keine gemeinsame Entscheidung gemäß Absatz 2 erreichen, trifft die Aufsichtsbehörde die Entscheidung nach Absatz 2 allein. Die Aufsichtsbehörde trägt bei ihrer Entscheidung den von den anderen betroffenen Aufsichtsbehörden innerhalb der Viermonatsfrist geäußerten Standpunkten und Vorbehalten Rechnung. Sie teilt die Entscheidung dem übergeordneten Unternehmen und den anderen betroffenen Aufsichtsbehörden mit.
 
@@ -461,6 +556,8 @@ Zum Schutz einer effektiven Sanierungs- und Abwicklungsplanung und einer effekti
 2. die Notwendigkeit der Erstellung eines Sanierungsplans auf Einzelbasis für Institute, die Teil der Gruppe sind, und
 
 3. die Anwendung der Maßnahmen nach § 16.
+
+Die Aufsichtsbehörde kann die Europäische Bankenaufsichtsbehörde gemäß Artikel 31 der Verordnung (EU) Nr. 1093/2010 um Unterstützung bei der Erzielung einer Einigung ersuchen. Soweit einzelne betroffene Aufsichtsbehörden einer gemeinsamen Entscheidung nach Satz 1 nicht zustimmen, kann die Aufsichtsbehörde mit den übrigen betroffenen Aufsichtsbehörden eine gemeinsame Entscheidung treffen.
 
 (2) Die Aufsichtsbehörde trifft die Entscheidung allein, wenn innerhalb von vier Monaten keine gemeinsame Entscheidung der Aufsichtsbehörden nach Absatz 1 vorliegt über
 
@@ -488,6 +585,8 @@ Zum Schutz einer effektiven Sanierungs- und Abwicklungsplanung und einer effekti
 
 2. ob eine Liquidation in einem Insolvenzverfahren negative Auswirkungen auf die Finanzmärkte, auf andere Unternehmen der Finanzbranche einschließlich deren Refinanzierung oder auf die Realwirtschaft haben kann.
 
+Hinsichtlich der Kriterien, die einer Beurteilung der Auswirkungen nach Satz 1 Nummer 1 und 2 zugrunde zu legen sind, wird auf die Delegierte Verordnung (EU) 2019/348 der Kommission vom 25. Oktober 2018 zur Ergänzung der Richtlinie 2014/59/EU des Europäischen Parlaments und des Rates durch technische Regulierungsstandards zur Festlegung der Kriterien, anhand deren die Auswirkungen eines Institutsausfalls auf die Finanzmärkte, auf andere Institute und auf die Finanzierungsbedingungen zu bewerten sind (ABl. L 63 vom 4.3.2019, S. 1), verwiesen.
+
 (3) Die Aufsichtsbehörde unterrichtet die Europäische Bankenaufsichtsbehörde darüber, wie sie Artikel 4 Absatz 1 und 8 bis 10 der Richtlinie 2014/59/EU umsetzt und anwendet.
 
 (4) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, im Benehmen mit der Deutschen Bundesbank nähere Bestimmungen zu erlassen zur Einreichung der Sanierungspläne, für die vereinfachte Anforderungen gemäß Absatz 1 festgelegt wurden und die gemäß § 12 Absatz 3 Satz 3 bei der Aufsichtsbehörde und der Deutschen Bundesbank einzureichen sind. Dies umfasst insbesondere Bestimmungen zu Inhalt, Art, Umfang und Form der Angaben in den Sanierungsplänen, zur Häufigkeit ihrer Einreichung und zu den zulässigen Datenträgern, Datenformaten, Übertragungswegen und Adressaten. Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt für Finanzdienstleistungsaufsicht mit der Maßgabe übertragen, dass die Rechtsverordnung im Einvernehmen mit der Deutschen Bundesbank ergeht.
@@ -503,6 +602,8 @@ Zum Schutz einer effektiven Sanierungs- und Abwicklungsplanung und einer effekti
 3. der Gesamtwert der Aktiva des Instituts 30 Milliarden Euro übersteigt oder
 
 4. das Verhältnis der gesamten Aktiva des Instituts zum Bruttoinlandsprodukt 20 Prozent übersteigt, es sei denn, der Gesamtwert der Aktiva des Instituts liegt unter 5 Milliarden Euro.
+
+Satz 2 gilt entsprechend für die Befreiung von der Pflicht zur Erstellung eines Gruppensanierungsplans.
 
 (2) Dem Antrag nach Absatz 1 sind geeignete Unterlagen beizufügen, die nachweisen, dass die Voraussetzungen für eine Freistellung vorliegen. Der Antrag bedarf der Zustimmung des institutsbezogenen Sicherungssystems. Der Antrag kann gesammelt durch das institutsbezogene Sicherungssystem erfolgen. Der Sammelantrag nach Satz 3 hat die Erklärung zu enthalten, dass die Zustimmung der vom Sammelantrag umfassten Institute zum Befreiungsantrag vorliegt.
 
@@ -526,7 +627,15 @@ Institute und gruppenangehörige Unternehmen sind verpflichtet, Sanierungspläne
 
 2. den Inhalt von vereinfachten Anforderungen an Sanierungspläne gemäß § 19 Absatz 1 und
 
-3. die Anforderungen nach § 20, insbesondere a)zum Antrag auf Befreiung,b)zu den vom Institut und vom institutsbezogenen Sicherungssystem zu erfüllenden Voraussetzungen der Befreiung undc)zum Inhalt von Sanierungsplänen, die im Falle einer Befreiung gemäß § 20 vom jeweiligen institutsbezogenen Sicherungssystem zu erstellen sind. zum Antrag auf Befreiung, zu den vom Institut und vom institutsbezogenen Sicherungssystem zu erfüllenden Voraussetzungen der Befreiung und zum Inhalt von Sanierungsplänen, die im Falle einer Befreiung gemäß § 20 vom jeweiligen institutsbezogenen Sicherungssystem zu erstellen sind.
+3. die Anforderungen nach § 20, insbesondere
+
+a) zum Antrag auf Befreiung,
+
+b) zu den vom Institut und vom institutsbezogenen Sicherungssystem zu erfüllenden Voraussetzungen der Befreiung und
+
+c) zum Inhalt von Sanierungsplänen, die im Falle einer Befreiung gemäß § 20 vom jeweiligen institutsbezogenen Sicherungssystem zu erstellen sind.
+
+Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt für Finanzdienstleistungsaufsicht mit der Maßgabe übertragen, dass die Rechtsverordnung im Einvernehmen mit der Deutschen Bundesbank ergeht. Vor Erlass der Rechtsverordnung ist die Abwicklungsbehörde anzuhören.
 
 (2) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates im Benehmen mit der Deutschen Bundesbank nähere Bestimmungen zu erlassen zu den in § 19 Absatz 2 genannten Kriterien für die Festlegung vereinfachter Anforderungen. Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung ohne Zustimmung des Bundesrates auf die Bundesanstalt für Finanzdienstleistungsaufsicht mit der Maßgabe übertragen, dass die Rechtsverordnung im Einvernehmen mit der Deutschen Bundesbank und im Benehmen mit der Abwicklungsbehörde ergeht.
 
@@ -634,7 +743,11 @@ Die Aufsichtsbehörde leitet eine gemäß § 26 oder § 27 genehmigte Vereinbaru
 
 1. es bestehen begründete Aussichten, dass die finanziellen Schwierigkeiten des Unternehmens der Gruppe, welches Empfänger der Unterstützung ist, durch die gewährte Unterstützung in wesentlichem Umfang behoben werden;
 
-2. die Gewährung der finanziellen Unterstützung a)bezweckt, die finanzielle Stabilität der Gruppe als Ganzes oder eines Unternehmens der Gruppe zu erhalten oder wiederherzustellen undb)liegt im Interesse des die finanzielle Unterstützung gewährenden Unternehmens der Gruppe; bezweckt, die finanzielle Stabilität der Gruppe als Ganzes oder eines Unternehmens der Gruppe zu erhalten oder wiederherzustellen und liegt im Interesse des die finanzielle Unterstützung gewährenden Unternehmens der Gruppe;
+2. die Gewährung der finanziellen Unterstützung
+
+a) bezweckt, die finanzielle Stabilität der Gruppe als Ganzes oder eines Unternehmens der Gruppe zu erhalten oder wiederherzustellen und
+
+b) liegt im Interesse des die finanzielle Unterstützung gewährenden Unternehmens der Gruppe;
 
 3. es wird eine dem § 23 Absatz 5 entsprechende Gegenleistung festgelegt;
 
@@ -644,7 +757,15 @@ Die Aufsichtsbehörde leitet eine gemäß § 26 oder § 27 genehmigte Vereinbaru
 
 6. die Gewährung der finanziellen Unterstützung bewirkt insbesondere in dem Mitgliedstaat des die finanzielle Unterstützung gewährenden Unternehmens der Gruppe keine Bedrohung für die Finanzstabilität;
 
-7. das die finanzielle Unterstützung gewährende Unternehmen der Gruppe a)erfüllt zum Zeitpunkt der Bereitstellung der Unterstützung die Anforderungen, die in Umsetzung der Richtlinie 2013/36/EU erlassen wurden, in Bezug aa)auf Eigenmittel oder Liquidität sowie sonstige gemäß Artikel 104 Absatz 2 der Richtlinie 2013/36/EU gestellte Anforderungen,bb)auf Großkredite, einschließlich jeglicher nationaler Rechtsvorschriften über die Ausübung der darin vorgesehenen Optionen;b)wird durch die Gewährung der finanziellen Unterstützung nicht dazu veranlasst, gegen die Anforderungen nach Buchstabe a zu verstoßen, es sei denn, die für die Beaufsichtigung des Unternehmens auf Einzelbasis zuständige Behörde hat dies genehmigt; erfüllt zum Zeitpunkt der Bereitstellung der Unterstützung die Anforderungen, die in Umsetzung der Richtlinie 2013/36/EU erlassen wurden, in Bezug aa)auf Eigenmittel oder Liquidität sowie sonstige gemäß Artikel 104 Absatz 2 der Richtlinie 2013/36/EU gestellte Anforderungen,bb)auf Großkredite, einschließlich jeglicher nationaler Rechtsvorschriften über die Ausübung der darin vorgesehenen Optionen; auf Eigenmittel oder Liquidität sowie sonstige gemäß Artikel 104 Absatz 2 der Richtlinie 2013/36/EU gestellte Anforderungen, auf Großkredite, einschließlich jeglicher nationaler Rechtsvorschriften über die Ausübung der darin vorgesehenen Optionen; wird durch die Gewährung der finanziellen Unterstützung nicht dazu veranlasst, gegen die Anforderungen nach Buchstabe a zu verstoßen, es sei denn, die für die Beaufsichtigung des Unternehmens auf Einzelbasis zuständige Behörde hat dies genehmigt;
+7. das die finanzielle Unterstützung gewährende Unternehmen der Gruppe
+
+a) erfüllt zum Zeitpunkt der Bereitstellung der Unterstützung die Anforderungen, die in Umsetzung der Richtlinie 2013/36/EU erlassen wurden, in Bezug
+
+aa) auf Eigenmittel oder Liquidität sowie sonstige gemäß Artikel 104 Absatz 2 der Richtlinie 2013/36/EU gestellte Anforderungen,
+
+bb) auf Großkredite, einschließlich jeglicher nationaler Rechtsvorschriften über die Ausübung der darin vorgesehenen Optionen;
+
+b) wird durch die Gewährung der finanziellen Unterstützung nicht dazu veranlasst, gegen die Anforderungen nach Buchstabe a zu verstoßen, es sei denn, die für die Beaufsichtigung des Unternehmens auf Einzelbasis zuständige Behörde hat dies genehmigt;
 
 8. durch die Gewährung der finanziellen Unterstützung wird die Abwicklungsfähigkeit des die Unterstützung gewährenden Unternehmens der Gruppe nicht beeinträchtigt.
 
@@ -718,7 +839,21 @@ Die Aufsichtsbehörde leitet eine gemäß § 26 oder § 27 genehmigte Vereinbaru
 
 (1) Verschlechtert sich die Finanzlage eines Instituts, insbesondere auf Grund seiner Liquiditätssituation, auf Grund seiner Fremdkapitalquote oder auf Grund von Kreditausfällen oder Klumpenrisiken, signifikant und verstößt ein Institut hierdurch gegen die Anforderungen der Verordnung (EU) Nr. 575/2013, gegen Vorschriften des Kreditwesengesetzes oder einen der Artikel 3 bis 7, 14 bis 17 und 24, 25 und 26 der Verordnung (EU) Nr. 600/2014 des Europäischen Parlaments und des Rates vom 15. Mai 2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012 (ABl. L 173 vom 12.6.2014, S. 84), kann die Aufsichtsbehörde, unbeschadet ihrer Befugnisse nach dem Kreditwesengesetz, gegenüber dem Institut Maßnahmen anordnen, die geeignet und erforderlich sind, um die signifikant verschlechterte wirtschaftliche Situation des Instituts zu verbessern. Gleiches gilt, wenn dem Institut nach einer Bewertung der maßgeblichen Umstände, einschließlich der Eigenmittelanforderungen des Instituts zuzüglich 1,5 Prozentpunkten, in naher Zukunft eine Verschlechterung seiner Finanzlage nach Satz 1 droht. Insbesondere kann die Aufsichtsbehörde
 
-1. von der Geschäftsleitung des Instituts verlangen, a)den Sanierungsplan gemäß § 12 Absatz 4 zu aktualisieren, wenn sich die Umstände, die zur Erfüllung oder zur drohenden Erfüllung der in Satz 1 genannten Voraussetzungen geführt haben, von den Annahmen im Sanierungsplan unterscheiden;b)eine oder mehrere der im Sanierungsplan genannten Handlungsoptionen umzusetzen;c)eine Analyse der Situation vorzunehmen und einen Plan zur Überwindung bestehender Probleme einschließlich eines Zeitplans zu erstellen;d)einen Plan für Verhandlungen über eine Umschuldung mit einigen oder allen Gläubigern zu erstellen;e)die Geschäftsstrategie sowie die rechtlichen und operativen Strukturen zu ändern;f)der Aufsichtsbehörde und der Abwicklungsbehörde, auch im Rahmen einer Prüfung vor Ort, Zugang zu allen Informationen zu gewähren, die zur Aktualisierung des Abwicklungsplans, zur Vorbereitung der Abwicklung des Instituts und zur Bewertung der Vermögenswerte und Verbindlichkeiten des Instituts für Abwicklungszwecke erforderlich sind; § 78 Absatz 2 gilt entsprechend;g)eine Versammlung der Anteilsinhaber mit einer von der Aufsichtsbehörde vorgegebenen Tagesordnung einzuberufen; kommt die Geschäftsleitung dem nicht nach, so kann die Aufsichtsbehörde die Einberufung, einschließlich der erforderlichen Bekanntmachungen, Einladungen, Veröffentlichungen und sonstigen Handlungen, anstelle der Geschäftsleitung mit gleicher Wirkung selbst vornehmen; den Sanierungsplan gemäß § 12 Absatz 4 zu aktualisieren, wenn sich die Umstände, die zur Erfüllung oder zur drohenden Erfüllung der in Satz 1 genannten Voraussetzungen geführt haben, von den Annahmen im Sanierungsplan unterscheiden; eine oder mehrere der im Sanierungsplan genannten Handlungsoptionen umzusetzen; eine Analyse der Situation vorzunehmen und einen Plan zur Überwindung bestehender Probleme einschließlich eines Zeitplans zu erstellen; einen Plan für Verhandlungen über eine Umschuldung mit einigen oder allen Gläubigern zu erstellen; die Geschäftsstrategie sowie die rechtlichen und operativen Strukturen zu ändern; der Aufsichtsbehörde und der Abwicklungsbehörde, auch im Rahmen einer Prüfung vor Ort, Zugang zu allen Informationen zu gewähren, die zur Aktualisierung des Abwicklungsplans, zur Vorbereitung der Abwicklung des Instituts und zur Bewertung der Vermögenswerte und Verbindlichkeiten des Instituts für Abwicklungszwecke erforderlich sind; § 78 Absatz 2 gilt entsprechend; eine Versammlung der Anteilsinhaber mit einer von der Aufsichtsbehörde vorgegebenen Tagesordnung einzuberufen; kommt die Geschäftsleitung dem nicht nach, so kann die Aufsichtsbehörde die Einberufung, einschließlich der erforderlichen Bekanntmachungen, Einladungen, Veröffentlichungen und sonstigen Handlungen, anstelle der Geschäftsleitung mit gleicher Wirkung selbst vornehmen;
+1. von der Geschäftsleitung des Instituts verlangen,
+
+a) den Sanierungsplan gemäß § 12 Absatz 4 zu aktualisieren, wenn sich die Umstände, die zur Erfüllung oder zur drohenden Erfüllung der in Satz 1 genannten Voraussetzungen geführt haben, von den Annahmen im Sanierungsplan unterscheiden;
+
+b) eine oder mehrere der im Sanierungsplan genannten Handlungsoptionen umzusetzen;
+
+c) eine Analyse der Situation vorzunehmen und einen Plan zur Überwindung bestehender Probleme einschließlich eines Zeitplans zu erstellen;
+
+d) einen Plan für Verhandlungen über eine Umschuldung mit einigen oder allen Gläubigern zu erstellen;
+
+e) die Geschäftsstrategie sowie die rechtlichen und operativen Strukturen zu ändern;
+
+f) der Aufsichtsbehörde und der Abwicklungsbehörde, auch im Rahmen einer Prüfung vor Ort, Zugang zu allen Informationen zu gewähren, die zur Aktualisierung des Abwicklungsplans, zur Vorbereitung der Abwicklung des Instituts und zur Bewertung der Vermögenswerte und Verbindlichkeiten des Instituts für Abwicklungszwecke erforderlich sind; § 78 Absatz 2 gilt entsprechend;
+
+g) eine Versammlung der Anteilsinhaber mit einer von der Aufsichtsbehörde vorgegebenen Tagesordnung einzuberufen; kommt die Geschäftsleitung dem nicht nach, so kann die Aufsichtsbehörde die Einberufung, einschließlich der erforderlichen Bekanntmachungen, Einladungen, Veröffentlichungen und sonstigen Handlungen, anstelle der Geschäftsleitung mit gleicher Wirkung selbst vornehmen;
 
 2. vom Institut verlangen, dass eines oder mehrere der Mitglieder der Geschäftsleitung und des Aufsichts- oder Verwaltungsorgans des Instituts abberufen werden, sofern sie gemäß den Vorschriften des Kreditwesengesetzes für die Erfüllung ihrer Aufgaben nicht geeignet sind.
 
@@ -735,6 +870,8 @@ Die Aufsichtsbehörde leitet eine gemäß § 26 oder § 27 genehmigte Vereinbaru
 1. die Voraussetzungen für ein aufsichtsbehördliches Tätigwerden nach Absatz 1 Satz 1 oder Satz 2 erfüllt sind und
 
 2. eine Kapitalerhöhung erforderlich ist, um zu verhindern, dass die Abwicklungsvoraussetzungen im Sinne von § 62 eintreten.
+
+Der Beschluss der Hauptversammlung zu einer entsprechenden Änderung der Satzung bedarf der Mehrheit von zwei Dritteln der abgegebenen Stimmen.
 
 (6) Bei der Ermittlung der Mindestfrist ist der Tag der Einberufung nicht mitzurechnen. § 121 Absatz 7 des Aktiengesetzes gilt entsprechend. Sieht die Satzung vor, dass die Frist des § 123 Absatz 1 Satz 1 des Aktiengesetzes unterschritten werden kann, und wird davon Gebrauch gemacht, so müssen zwischen Anmeldung und Versammlung mindestens drei Tage liegen und sind Mitteilungen nach § 125 Absatz 1 Satz 1 des Aktiengesetzes unverzüglich zu machen; § 121 Absatz 7, § 123 Absatz 2 Satz 4 und § 125 Absatz 1 Satz 2 des Aktiengesetzes gelten entsprechend. § 122 Absatz 2 Satz 3 des Aktiengesetzes findet mit der Maßgabe Anwendung, dass das Verlangen der Gesellschaft mindestens sechs Tage vor der Versammlung zugehen muss. Die Gesellschaft hat den Aktionären die Erteilung von Stimmrechtsvollmachten, soweit nach Gesetz und Satzung möglich, zu erleichtern. Mitteilungen an die Aktionäre und fristgerecht eingereichte Anträge von Aktionären sind allen Aktionären zugänglich und in Kurzfassung bekannt zu machen. Die Zusendung von Mitteilungen kann unterbleiben, wenn zur Überzeugung des Vorstands mit Zustimmung des Aufsichtsrats der rechtzeitige Eingang bei den Aktionären nicht wahrscheinlich ist.
 
@@ -776,6 +913,8 @@ Die Aufsichtsbehörde leitet eine gemäß § 26 oder § 27 genehmigte Vereinbaru
 
 3. Frühinterventionsmaßnahmen hinsichtlich der Änderung der rechtlichen oder operativen Strukturen eines Instituts.
 
+Ferner kann sie gemäß Artikel 19 Absatz 3 der Verordnung (EU) Nr. 1093/2010 die Europäische Bankenaufsichtsbehörde anrufen, wenn innerhalb der Frist des Absatzes 3 Satz 4 kein Einvernehmen hinsichtlich der Bewertung in Bezug auf diese Frühinterventionsmaßnahmen erzielt wird. Hat eine Aufsichtsbehörde in einem Mitgliedstaat nach Artikel 19 Absatz 3 der Verordnung (EU) Nr. 1093/2010 die Europäische Bankenaufsichtsbehörde befasst, entscheidet die Aufsichtsbehörde im Einklang mit dem Beschluss der Europäischen Bankenaufsichtsbehörde. Wenn nicht innerhalb von drei Kalendertagen eine Entscheidung der Europäischen Bankenaufsichtsbehörde vorliegt, entscheidet die Aufsichtsbehörde im Rahmen ihrer Zuständigkeit selbst über die Anordnung der Maßnahme.
+
 ## Kapitel 1: Abwicklungsplanung
 
 ### § 40 — Erstellung und Aktualisierung von Abwicklungsplänen
@@ -788,9 +927,17 @@ Die Aufsichtsbehörde leitet eine gemäß § 26 oder § 27 genehmigte Vereinbaru
 
 2. berücksichtigt relevante Szenarien, insbesondere den Fall, dass die Ursachen der Bestandsgefährdung unternehmensspezifischer Natur oder auf eine allgemeine finanzielle Instabilität oder systemweite Ereignisse zurückzuführen sind;
 
-3. darf nicht von folgenden Annahmen ausgehen: a)der Gewährung einer außerordentlichen finanziellen Unterstützung aus öffentlichen Mitteln, die über die Gewährung von Mitteln des Restrukturierungsfonds gemäß § 1 des Restrukturierungsfondsgesetzes hinausgeht,b)der Gewährung einer Notfallliquiditätshilfe durch eine Zentralbank oderc)der Gewährung einer Liquiditätshilfe durch eine Zentralbank auf der Basis nicht standardisierter Besicherungen, Laufzeiten oder Zinssätze; der Gewährung einer außerordentlichen finanziellen Unterstützung aus öffentlichen Mitteln, die über die Gewährung von Mitteln des Restrukturierungsfonds gemäß § 1 des Restrukturierungsfondsgesetzes hinausgeht, der Gewährung einer Notfallliquiditätshilfe durch eine Zentralbank oder der Gewährung einer Liquiditätshilfe durch eine Zentralbank auf der Basis nicht standardisierter Besicherungen, Laufzeiten oder Zinssätze;
+3. darf nicht von folgenden Annahmen ausgehen:
+
+a) der Gewährung einer außerordentlichen finanziellen Unterstützung aus öffentlichen Mitteln, die über die Gewährung von Mitteln des Restrukturierungsfonds gemäß § 1 des Restrukturierungsfondsgesetzes hinausgeht,
+
+b) der Gewährung einer Notfallliquiditätshilfe durch eine Zentralbank oder
+
+c) der Gewährung einer Liquiditätshilfe durch eine Zentralbank auf der Basis nicht standardisierter Besicherungen, Laufzeiten oder Zinssätze;
 
 4. beachtet technische Regulierungsstandards, die nach Artikel 10 Absatz 9 der Richtlinie 2014/59/EU erlassen werden.
+
+Sofern möglich und angezeigt, sollen die Angaben im Abwicklungsplan mengen- und zahlenmäßig belegt werden und nicht nur qualitativer Natur sein.
 
 (3) Der Abwicklungsplan enthält insbesondere
 
@@ -876,9 +1023,13 @@ Die Aufsichtsbehörde leitet eine gemäß § 26 oder § 27 genehmigte Vereinbaru
 
 2. für alle Institute eine angemessene Frist vorsehen, innerhalb derer die Erstellung solcher Aufzeichnungen möglich sein muss.
 
+Die Abwicklungsbehörde kann für verschiedene Arten von Finanzkontrakten jeweils unterschiedliche Fristen nach Satz 1 Nummer 2 festlegen. Die Befugnisse der Aufsichtsbehörde bleiben unberührt.
+
 (4) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen zu erlassen über Art und Umfang der Pflichten nach den Absätzen 1 und 3 zur Übermittlung von Informationen und Analysen sowie der Anzeigepflichten, die zulässigen Datenträger, Übertragungswege und Datenformate und die Verpflichtung zur Erstattung von Sammelanzeigen und die Einreichung von Sammelaufstellungen, soweit dies zur Erfüllung der Aufgaben der Abwicklungsbehörde erforderlich ist, insbesondere, um einheitliche Unterlagen zur Erstellung und Aktualisierung des Abwicklungsplans zu erhalten. Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Abwicklungsbehörde mit der Maßgabe übertragen, dass die Rechtsverordnung nach Anhörung der Bundesanstalt für Finanzdienstleistungsaufsicht und der Deutschen Bundesbank ergeht.
 
 (5) Die Abwicklungsbehörde ist nicht verpflichtet, dem betroffenen Institut die infolge der Anwendung dieser Vorschrift entstandenen Kosten und Aufwendungen zu ersetzen.
+
+> (+++ § 42: Zur Anwendung vgl. § 46 Abs. 5 Satz 3 u. § 57 Abs. 6 +++) (+++ § 42 Abs. 5: Zur Anwendung vgl. § 43 Abs. 4 u. § 44 Satz 3 +++)
 
 ### § 42a — Elektronische Kommunikation; Verordnungsermächtigung
 
@@ -893,6 +1044,8 @@ Die Aufsichtsbehörde leitet eine gemäß § 26 oder § 27 genehmigte Vereinbaru
 1. Finanzkontrakte in kurzer Zeit auffindbar und zu prüfen sind und
 
 2. Finanzkontrakte vom Institut oder von gruppenangehörigen Unternehmen auf ihre Bedeutung für das Institut oder gruppenangehörige Unternehmen untersucht und eingestuft sind und davon abhängig die wesentlichen Vertragsinhalte erfasst sind.
+
+Das Institut, die gruppenangehörigen Unternehmen sowie das übergeordnete Unternehmen einer Gruppe für die gesamte Gruppe müssen ein System vorhalten, das auch kurzfristig die Auswertung der verwahrten und verwalteten Finanzkontrakte ermöglicht.
 
 (2) Die Aufsichtsbehörde oder die Abwicklungsbehörde kann
 
@@ -934,6 +1087,8 @@ Die Abwicklungsbehörde trifft geeignete Vorkehrungen, um zu gewährleisten, das
 
 10. AIF-Kapitalverwaltungsgesellschaften nach dem Kapitalanlagegesetzbuch, bei extern verwalteten AIF-Kapitalverwaltungsgesellschaften auch in Bezug auf die von ihnen verwalteten Investmentvermögen.
 
+Die Abwicklungsbehörde kann den in Satz 1 genannten Unternehmen weitere Anzeige- und Meldepflichten gegenüber der Abwicklungsbehörde, der Aufsichtsbehörde und der Deutschen Bundesbank auferlegen und von diesen Unternehmen weitere Informationen anfordern, die bei der Erstellung und Aktualisierung des Abwicklungsplans für die Vernetzungsanalyse erforderlich sind.
+
 (2) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen zu erlassen über Art und Umfang der Mitteilungspflichten nach Absatz 1 sowie deren Zeitpunkt und Form, die zulässigen Datenträger, Übertragungswege und Datenformate und die Verpflichtung zur Erstattung von Sammelanzeigen und die Einreichung von Sammelaufstellungen, soweit dies zur Erfüllung der Aufgaben der Abwicklungsbehörde erforderlich ist, insbesondere, um einheitliche Unterlagen zur Erstellung und Aktualisierung des Abwicklungsplans zu erhalten. Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt für Finanzdienstleistungsaufsicht mit der Maßgabe übertragen, dass die Rechtsverordnung im Benehmen mit der Abwicklungsbehörde ergeht.
 
 ### § 46 — Gruppenabwicklungspläne; Mitwirkung der EU-Mutterunternehmen und Dritter
@@ -950,11 +1105,21 @@ Die Abwicklungsbehörde trifft geeignete Vorkehrungen, um zu gewährleisten, das
 
 4. Tochterunternehmen, die ihren Sitz nicht in einem Mitgliedstaat haben, vorbehaltlich der Regelungen in §§ 167 bis 171.
 
+Im Gruppenabwicklungsplan sind für jede Gruppe die Abwicklungseinheiten und die Abwicklungsgruppen zu bestimmen.
+
 (3) Im Gruppenabwicklungsplan
 
 1. werden die Abwicklungsmaßnahmen, die nach den in § 40 Absatz 2 Nummer 2 genannten Szenarien in Bezug auf Abwicklungseinheiten zu treffen sind, sowie die Auswirkungen dieser Abwicklungsmaßnahmen auf das EU-Mutterunternehmen, auf das Tochterunternehmen und auf sonstige gruppenangehörige Unternehmen dargelegt; dabei werden, sofern eine in Absatz 2 genannte Gruppe mehr als eine Abwicklungsgruppe umfasst, Abwicklungsmaßnahmen für die Abwicklungseinheiten einer jeden Abwicklungsgruppe dargelegt einschließlich der Auswirkungen dieser Maßnahmen auf andere Unternehmen der Gruppe, die derselben Abwicklungsgruppe angehören, und auf andere Abwicklungsgruppen;
 
-2. wird analysiert, inwieweit bei in einem Mitgliedstaat niedergelassenen Abwicklungseinheiten in koordinierter Weise die Abwicklungsinstrumente angewandt und die Abwicklungsbefugnisse ausgeübt werden können, unter anderem, indem einem Dritten der Erwerb folgender Teile erleichtert wird: a)der Gruppe als Ganzes,b)bestimmter abgegrenzter Geschäftsbereiche oder -tätigkeiten, die von mehreren Unternehmen der Gruppe erbracht werden,c)bestimmter Unternehmen der Gruppe oderd)bestimmter Abwicklungsgruppen; der Gruppe als Ganzes, bestimmter abgegrenzter Geschäftsbereiche oder -tätigkeiten, die von mehreren Unternehmen der Gruppe erbracht werden, bestimmter Unternehmen der Gruppe oder bestimmter Abwicklungsgruppen;
+2. wird analysiert, inwieweit bei in einem Mitgliedstaat niedergelassenen Abwicklungseinheiten in koordinierter Weise die Abwicklungsinstrumente angewandt und die Abwicklungsbefugnisse ausgeübt werden können, unter anderem, indem einem Dritten der Erwerb folgender Teile erleichtert wird:
+
+a) der Gruppe als Ganzes,
+
+b) bestimmter abgegrenzter Geschäftsbereiche oder -tätigkeiten, die von mehreren Unternehmen der Gruppe erbracht werden,
+
+c) bestimmter Unternehmen der Gruppe oder
+
+d) bestimmter Abwicklungsgruppen;
 
 3. werden etwaige Hindernisse für eine koordinierte Abwicklung aufgezeigt;
 
@@ -964,13 +1129,21 @@ Die Abwicklungsbehörde trifft geeignete Vorkehrungen, um zu gewährleisten, das
 
 6. werden alle zusätzlichen Maßnahmen beschrieben, die die Abwicklungsbehörde in Bezug auf die Unternehmen innerhalb einer jeden Abwicklungsgruppe zu treffen beabsichtigt;
 
-7. soll nicht von den folgenden Annahmen ausgegangen werden: a)der Gewährung einer außerordentlichen finanziellen Unterstützung aus öffentlichen Mitteln, die über die Gewährung von Mitteln des Restrukturierungsfonds gemäß § 1 des Restrukturierungsfondsgesetzes hinausgeht,b)der Gewährung einer Notfallliquiditätshilfe durch eine Zentralbank oderc)der Gewährung einer Liquiditätshilfe durch eine Zentralbank auf der Basis nicht standardisierter Besicherungen, Laufzeiten oder Zinssätze; der Gewährung einer außerordentlichen finanziellen Unterstützung aus öffentlichen Mitteln, die über die Gewährung von Mitteln des Restrukturierungsfonds gemäß § 1 des Restrukturierungsfondsgesetzes hinausgeht, der Gewährung einer Notfallliquiditätshilfe durch eine Zentralbank oder der Gewährung einer Liquiditätshilfe durch eine Zentralbank auf der Basis nicht standardisierter Besicherungen, Laufzeiten oder Zinssätze;
+7. soll nicht von den folgenden Annahmen ausgegangen werden:
+
+a) der Gewährung einer außerordentlichen finanziellen Unterstützung aus öffentlichen Mitteln, die über die Gewährung von Mitteln des Restrukturierungsfonds gemäß § 1 des Restrukturierungsfondsgesetzes hinausgeht,
+
+b) der Gewährung einer Notfallliquiditätshilfe durch eine Zentralbank oder
+
+c) der Gewährung einer Liquiditätshilfe durch eine Zentralbank auf der Basis nicht standardisierter Besicherungen, Laufzeiten oder Zinssätze;
 
 8. werden, vorbehaltlich der Regelung in Nummer 7, Angaben zur möglichen Finanzierung der verschiedenen Gruppenabwicklungsmaßnahmen gemacht und, sofern der Einsatz von Finanzierungsmechanismen erforderlich ist, Grundsätze für eine Aufteilung der Finanzierungsverantwortung zwischen Finanzierungsmechanismen in mehreren Mitgliedstaaten dargelegt; diese Grundsätze sollen auf fairen und ausgewogenen Kriterien beruhen und insbesondere den Bestimmungen des § 12i des Restrukturierungsfondsgesetzes sowie den Auswirkungen auf die Finanzstabilität in allen betroffenen Mitgliedstaaten Rechnung tragen;
 
 9. ist detailliert auf die Bewertung der Abwicklungsfähigkeit nach § 58 einzugehen und
 
 10. werden technische Regulierungsstandards, die nach Artikel 12 Absatz 6 der Richtlinie 2014/59/EU erlassen werden, beachtet.
+
+Der Inhalt des Gruppenabwicklungsplans soll sich an den Vorgaben des § 40 Absatz 3 orientieren.
 
 (4) Nach seiner erstmaligen Erstellung wird der Gruppenabwicklungsplan mindestens einmal im Kalenderjahr sowie nach Änderungen der Rechts- oder Organisationsstruktur, der Geschäftstätigkeit oder der Finanzlage der Gruppe, einschließlich der Finanzlage jedes Unternehmens der Gruppe, die sich wesentlich auf den Gruppenabwicklungsplan auswirken oder dessen Änderung erforderlich machen könnten, geprüft und gegebenenfalls aktualisiert. Absatz 1 Satz 2 und 3 ist entsprechend anzuwenden.
 
@@ -987,6 +1160,8 @@ Die Abwicklungsbehörde trifft geeignete Vorkehrungen, um zu gewährleisten, das
 4. die in den Artikeln 115 und 116 der Richtlinie 2013/36/EU genannten zuständigen Behörden und
 
 5. die Abwicklungsbehörden der Mitgliedstaaten, in denen sich gruppenangehörige Unternehmen befinden.
+
+Die Informationen und Analysen, die nach Satz 1 Nummer 2, 3 und 4 an die dort genannten Behörden übermittelt werden, umfassen mindestens die Informationen und Analysen, die Belange des Tochterunternehmens oder der bedeutenden Zweigniederlassung betreffen. Der Europäischen Bankenaufsichtsbehörde sind alle Informationen und Analysen zu übermitteln, die für ihre Rolle im Prozess der Gruppenabwicklungsplanung von Belang sind. Handelt es sich um Informationen über Drittstaatsunternehmen, so ist die Abwicklungsbehörde nicht verpflichtet, diese Informationen ohne Zustimmung der betreffenden Aufsichts- oder Abwicklungsbehörde des Drittstaats zu übermitteln.
 
 (7) Dritte sind entsprechend § 45 zur Mitwirkung verpflichtet.
 
@@ -1034,6 +1209,8 @@ Die Abwicklungsbehörde trifft geeignete Vorkehrungen, um zu gewährleisten, das
 
 2. die Bezugnahme auf Artikel 92 Absatz 3 der Verordnung (EU) Nr. 575/2013 zur Bestimmung des Gesamtrisikobetrags des Instituts gilt als Bezugnahme auf die entsprechende Regelung in Artikel 11 Absatz 1 der Verordnung (EU) 2019/2033, multipliziert mit 12,5.
 
+Die Bezugnahme auf die zusätzliche Eigenmittelanforderung nach § 6c Absatz 1 des Kreditwesengesetzes gilt für Wertpapierinstitute, die nicht die Anforderungen nach Artikel 1 Absatz 2 oder Absatz 5 der Verordnung (EU) 2019/2033 erfüllen, als Bezugnahme auf die entsprechende Regelung in § 50 des Wertpapierinstitutsgesetzes.
+
 ### § 49a — Ausnahme von der Mindestanforderung an Eigenmittel und berücksichtigungsfähige Verbindlichkeiten
 
 (1) Durch gedeckte Schuldverschreibungen finanzierte Hypothekenkreditinstitute, die keine Einlagen entgegennehmen dürfen, sind von einer Mindestanforderung an Eigenmittel und berücksichtigungsfähige Verbindlichkeiten ausgenommen, sofern das jeweilige Hypothekenkreditinstitut im Wege eines Insolvenzverfahrens oder durch Maßnahmen gemäß § 107 Absatz 1 abgewickelt wird und dadurch sichergestellt ist, dass die von den Gläubigern dieser Hypothekenkreditinstitute und von den Inhabern der gedeckten Schuldverschreibungen getragenen Verluste den Abwicklungszielen entsprechen.
@@ -1050,6 +1227,8 @@ Die Abwicklungsbehörde trifft geeignete Vorkehrungen, um zu gewährleisten, das
 
 2. der Schuldtitel eine Vertragsklausel enthält, in der festgelegt ist, dass der Wert der Forderung im Fall eines Insolvenzverfahrens und einer Abwicklung des Emittenten festgelegt ist oder ansteigt und nicht höher ist als der ursprünglich eingezahlte Betrag der Verbindlichkeit.
 
+Schuldtitel, einschließlich ihrer eingebetteten Derivate, dürfen keiner Saldierungsvereinbarung unterliegen und werden nicht nach § 93 Absatz 3 bewertet. Verbindlichkeiten aus Schuldtiteln mit eingebetteten Derivaten dürfen nur für den Teil, der dem in Satz 1 Nummer 1 genannten Nennwert oder dem in Satz 1 Nummer 2 genannten festgelegten oder ansteigenden Betrag entspricht, im Betrag der Eigenmittel und berücksichtigungsfähigen Verbindlichkeiten enthalten sein.
+
 (3) Werden Verbindlichkeiten von einem in der Union niedergelassenen Tochterunternehmen, das Teil derselben Abwicklungsgruppe wie die Abwicklungseinheit ist, an einen seiner Anteilseigner, der nicht Teil derselben Abwicklungsgruppe ist, begeben, so dürfen diese Verbindlichkeiten im Betrag der Eigenmittel und berücksichtigungsfähigen Verbindlichkeiten dieser Abwicklungseinheit enthalten sein, wenn die folgenden Voraussetzungen erfüllt sind:
 
 1. die Begebung der Verbindlichkeiten erfüllt die Voraussetzungen nach § 49f Absatz 2 Nummer 1,
@@ -1064,6 +1243,8 @@ Die Abwicklungsbehörde trifft geeignete Vorkehrungen, um zu gewährleisten, das
 
 2. wenn Nummer 1 nicht zutrifft, die Abwicklungseinheit die Anforderungen nach § 7a Absatz 3 und 4 des Restrukturierungsfondsgesetzes, je nach Anwendbarkeit, durch die Anforderung nach § 49e erfüllen kann.
 
+Bei der Einschätzung gemäß Satz 4 ist zudem das Risiko unverhältnismäßiger Auswirkungen auf das Geschäftsmodell der betreffenden Abwicklungseinheit zu berücksichtigen. Satz 4 gilt nicht für Abwicklungseinheiten, für die § 49c Absatz 6 Anwendung findet.
+
 (5) Im Fall von Abwicklungseinheiten, die weder global systemrelevante Institute sind noch Abwicklungseinheiten, auf die § 49c Absatz 5 oder 6 Anwendung findet, kann die Abwicklungsbehörde entscheiden, dass ein Teil der in § 49e genannten Anforderung bis zu einer Höhe von 8 Prozent der gesamten Verbindlichkeiten des Unternehmens einschließlich Eigenmitteln oder bis zu dem Betrag, der sich anhand der Formel nach Absatz 7 errechnet, je nachdem, welcher Wert höher ist, mit Eigenmitteln, mit nachrangigen berücksichtigungsfähigen Instrumenten oder mit Verbindlichkeiten nach Absatz 3 zu erfüllen ist, sofern die folgenden Voraussetzungen erfüllt sind:
 
 1. die in den Absätzen 1 und 2 genannten nicht nachrangigen Verbindlichkeiten nehmen in der Insolvenzrangfolge denselben Rang ein wie Verbindlichkeiten, die gemäß § 91 Absatz 2 oder § 92 Absatz 1 von den Herabschreibungs- und Umwandlungsbefugnissen ausgenommen sind;
@@ -1072,21 +1253,35 @@ Die Abwicklungsbehörde trifft geeignete Vorkehrungen, um zu gewährleisten, das
 
 3. die Höhe der Eigenmittel und anderen nachrangigen Verbindlichkeiten übersteigt nicht den Betrag, der erforderlich ist, um zu gewährleisten, dass die in Nummer 2 genannten Gläubiger keine größeren Verluste erleiden, als es bei einer Liquidation nach dem Insolvenzverfahren der Fall gewesen wäre.
 
+Stellt die Abwicklungsbehörde fest, dass innerhalb eines Insolvenzranges von Verbindlichkeiten, der berücksichtigungsfähige Verbindlichkeiten einschließt, der Betrag der Verbindlichkeiten, die gemäß § 91 Absatz 2 oder § 92 Absatz 1 von der Anwendung der Herabschreibungs- und Umwandlungsbefugnisse ausgeschlossen sind oder mit hinreichender Wahrscheinlichkeit ausgeschlossen werden könnten, insgesamt über 10 Prozent dieser Kategorie ausmacht, so bewertet die Abwicklungsbehörde das in Satz 1 Nummer 2 genannte Risiko.
+
 (6) Für die Zwecke der Absätze 4, 5 und 7 umfassen die gesamten Verbindlichkeiten auch Derivatverbindlichkeiten, sofern die Saldierungsrechte der Gegenpartei uneingeschränkt anerkannt werden. Die Eigenmittel einer Abwicklungseinheit, die zur Erfüllung der kombinierten Kapitalpufferanforderung verwendet werden, sind für die Zwecke der Erfüllung der Anforderungen nach den Absätzen 4, 5 und 7 berücksichtigungsfähig.
 
 (7) Abweichend von Absatz 4 hat die Abwicklungsbehörde die Befugnis, zu entscheiden, dass die Anforderung nach § 49e von Abwicklungseinheiten, die ein global systemrelevantes Institut sind, oder von Abwicklungseinheiten, die den Anforderungen nach § 49c Absatz 5 oder 6 unterliegen, mit Eigenmitteln, mit nachrangigen berücksichtigungsfähigen Instrumenten oder mit Verbindlichkeiten nach Absatz 3 zu erfüllen ist, soweit die Summe dieser Eigenmittel, Instrumente und Verbindlichkeiten auf Grund der Verpflichtung der Abwicklungseinheit, den kombinierten Kapitalpufferanforderungen sowie den Anforderungen nach Artikel 92a der Verordnung (EU) Nr. 575/2013, § 49c Absatz 5 und § 49e nachzukommen, den höheren der folgenden Werte nicht übersteigt:
 
 1. 8 Prozent der gesamten Verbindlichkeiten des Unternehmens, einschließlich der Eigenmittel, oder
 
-2. den Betrag, der sich anhand der Formel A x 2 + B x 2 + C errechnet, wobei A, B und C die folgenden Beträge sind: A = der Betrag, der sich aufgrund der Anforderung nach Artikel 92 Absatz 1 Buchstabe c der Verordnung (EU) Nr. 575/2013 ergibt; B = der Betrag, der sich aufgrund der Anforderung nach § 6c Absatz 1 des Kreditwesengesetzes ergibt; C = der Betrag, der sich aufgrund der kombinierten Kapitalpufferanforderung ergibt.
+2. den Betrag, der sich anhand der Formel A x 2 + B x 2 + C errechnet, wobei A, B und C die folgenden Beträge sind:
+
+A = der Betrag, der sich aufgrund der Anforderung nach Artikel 92 Absatz 1 Buchstabe c der Verordnung (EU) Nr. 575/2013 ergibt;
+
+B = der Betrag, der sich aufgrund der Anforderung nach § 6c Absatz 1 des Kreditwesengesetzes ergibt;
+
+C = der Betrag, der sich aufgrund der kombinierten Kapitalpufferanforderung ergibt.
 
 (8) Die Abwicklungsbehörde kann die in Absatz 7 genannte Befugnis in Bezug auf Abwicklungseinheiten, die ein global systemrelevantes Institut sind oder die § 49c Absatz 5 oder 6 unterliegen und die eine der Voraussetzungen nach Satz 2 erfüllen, für bis zu höchstens 30 Prozent aller Abwicklungseinheiten ausüben, die ein global systemrelevantes Institut sind oder die § 49c Absatz 5 oder 6 unterliegen und für die die Abwicklungsbehörde die Anforderung nach § 49e festlegt. Die folgenden Voraussetzungen werden von der Abwicklungsbehörde bei Ausübung der Befugnis berücksichtigt:
 
-1. in der vorangegangenen Bewertung der Abwicklungsfähigkeit wurden wesentliche Abwicklungshindernisse für die Abwicklungsfähigkeit ermittelt und a)nach Einleitung der Maßnahmen zum Abbau der Abwicklungshindernisse nach § 59 Absatz 6 wurden innerhalb des von der Abwicklungsbehörde vorgeschriebenen Zeitplans keine Abhilfemaßnahmen ergriffen oderb)das ermittelte wesentliche Hindernis lässt sich durch keine der Maßnahmen zum Abbau der Abwicklungshindernisse nach § 59 Absatz 6 beseitigen und die Ausübung der Befugnis nach Absatz 7 würde die negativen Auswirkungen des wesentlichen Hindernisses für die Abwicklungsfähigkeit teilweise oder vollständig aufwiegen; nach Einleitung der Maßnahmen zum Abbau der Abwicklungshindernisse nach § 59 Absatz 6 wurden innerhalb des von der Abwicklungsbehörde vorgeschriebenen Zeitplans keine Abhilfemaßnahmen ergriffen oder das ermittelte wesentliche Hindernis lässt sich durch keine der Maßnahmen zum Abbau der Abwicklungshindernisse nach § 59 Absatz 6 beseitigen und die Ausübung der Befugnis nach Absatz 7 würde die negativen Auswirkungen des wesentlichen Hindernisses für die Abwicklungsfähigkeit teilweise oder vollständig aufwiegen;
+1. in der vorangegangenen Bewertung der Abwicklungsfähigkeit wurden wesentliche Abwicklungshindernisse für die Abwicklungsfähigkeit ermittelt und
+
+a) nach Einleitung der Maßnahmen zum Abbau der Abwicklungshindernisse nach § 59 Absatz 6 wurden innerhalb des von der Abwicklungsbehörde vorgeschriebenen Zeitplans keine Abhilfemaßnahmen ergriffen oder
+
+b) das ermittelte wesentliche Hindernis lässt sich durch keine der Maßnahmen zum Abbau der Abwicklungshindernisse nach § 59 Absatz 6 beseitigen und die Ausübung der Befugnis nach Absatz 7 würde die negativen Auswirkungen des wesentlichen Hindernisses für die Abwicklungsfähigkeit teilweise oder vollständig aufwiegen;
 
 2. die Abwicklungsbehörde ist der Auffassung, dass die Umsetzbarkeit und Glaubhaftigkeit der bevorzugten Abwicklungsstrategie der Abwicklungseinheit angesichts ihrer Größe, ihrer Verflechtungen, der Art, des Umfangs, des Risikos und der Komplexität ihrer Tätigkeiten, ihrer Rechtsform sowie ihrer Beteiligungsstruktur eingeschränkt sind oder
 
 3. aus der Anforderung nach § 6c Absatz 1 des Kreditwesengesetzes ergibt sich, dass die Abwicklungseinheit, die ein global systemrelevantes Institut ist oder § 49c Absatz 5 oder 6 unterliegt, zu den 20 Prozent der Institute mit dem höchsten Risiko gehört, für die die Abwicklungsbehörde die Anforderung nach § 49 Absatz 1 festlegt.
+
+Für die Zwecke der Prozentsätze nach den Sätzen 1 und 2 rundet die Abwicklungsbehörde das berechnete Ergebnis auf die nächsthöhere ganze Zahl auf.
 
 (9) Die Abwicklungsbehörde fasst die in den Absätzen 5 und 7 genannten Entscheidungen nach Anhörung der Aufsichtsbehörde. Bei diesen Entscheidungen berücksichtigt die Abwicklungsbehörde zudem
 
@@ -1124,9 +1319,19 @@ Die Abwicklungsbehörde trifft geeignete Vorkehrungen, um zu gewährleisten, das
 
 (3) Für Abwicklungseinheiten entspricht der aus der Anforderung nach Absatz 2 Satz 1 resultierende Betrag
 
-1. für die Zwecke der Berechnung der Anforderung nach § 49 Absatz 1 nach Maßgabe von § 49 Absatz 2 Nummer 1 der Summe aus a)den bei der Abwicklung zu absorbierenden Verlusten, die den Anforderungen des Artikels 92 Absatz 1 Buchstabe c der Verordnung (EU) Nr. 575/2013 und des § 6c Absatz 1 des Kreditwesengesetzes an die Abwicklungseinheit auf konsolidierter Basis auf Ebene der Abwicklungsgruppe entsprechen,b)einem Rekapitalisierungsbetrag, der es der aus der Abwicklung hervorgehenden Abwicklungsgruppe ermöglicht, die für sie geltende Anforderung an die Gesamtkapitalquote nach Artikel 92 Absatz 1 Buchstabe c der Verordnung (EU) Nr. 575/2013 und die für sie nach § 6c Absatz 1 des Kreditwesengesetzes geltende Anforderung auf konsolidierter Basis auf Ebene der Abwicklungsgruppe nach Durchführung der bevorzugten Abwicklungsstrategie wieder zu erfüllen, und den bei der Abwicklung zu absorbierenden Verlusten, die den Anforderungen des Artikels 92 Absatz 1 Buchstabe c der Verordnung (EU) Nr. 575/2013 und des § 6c Absatz 1 des Kreditwesengesetzes an die Abwicklungseinheit auf konsolidierter Basis auf Ebene der Abwicklungsgruppe entsprechen, einem Rekapitalisierungsbetrag, der es der aus der Abwicklung hervorgehenden Abwicklungsgruppe ermöglicht, die für sie geltende Anforderung an die Gesamtkapitalquote nach Artikel 92 Absatz 1 Buchstabe c der Verordnung (EU) Nr. 575/2013 und die für sie nach § 6c Absatz 1 des Kreditwesengesetzes geltende Anforderung auf konsolidierter Basis auf Ebene der Abwicklungsgruppe nach Durchführung der bevorzugten Abwicklungsstrategie wieder zu erfüllen, und
+1. für die Zwecke der Berechnung der Anforderung nach § 49 Absatz 1 nach Maßgabe von § 49 Absatz 2 Nummer 1 der Summe aus
 
-2. für die Zwecke der Berechnung der Anforderung nach § 49 Absatz 1 nach Maßgabe von § 49 Absatz 2 Nummer 2 der Summe aus a)den bei der Abwicklung zu absorbierenden Verlusten, die der Anforderung an die Verschuldungsquote der Abwicklungseinheit nach Artikel 92 Absatz 1 Buchstabe d der Verordnung (EU) Nr. 575/2013 auf konsolidierter Basis auf Ebene der Abwicklungsgruppe entsprechen, undb)einem Rekapitalisierungsbetrag, der es der aus der Abwicklung hervorgehenden Abwicklungsgruppe ermöglicht, die Anforderung an die Verschuldungsquote nach Artikel 92 Absatz 1 Buchstabe d der Verordnung (EU) Nr. 575/2013 auf konsolidierter Basis auf Ebene der Abwicklungsgruppe nach Durchführung der bevorzugten Abwicklungsstrategie wieder zu erfüllen. den bei der Abwicklung zu absorbierenden Verlusten, die der Anforderung an die Verschuldungsquote der Abwicklungseinheit nach Artikel 92 Absatz 1 Buchstabe d der Verordnung (EU) Nr. 575/2013 auf konsolidierter Basis auf Ebene der Abwicklungsgruppe entsprechen, und einem Rekapitalisierungsbetrag, der es der aus der Abwicklung hervorgehenden Abwicklungsgruppe ermöglicht, die Anforderung an die Verschuldungsquote nach Artikel 92 Absatz 1 Buchstabe d der Verordnung (EU) Nr. 575/2013 auf konsolidierter Basis auf Ebene der Abwicklungsgruppe nach Durchführung der bevorzugten Abwicklungsstrategie wieder zu erfüllen.
+a) den bei der Abwicklung zu absorbierenden Verlusten, die den Anforderungen des Artikels 92 Absatz 1 Buchstabe c der Verordnung (EU) Nr. 575/2013 und des § 6c Absatz 1 des Kreditwesengesetzes an die Abwicklungseinheit auf konsolidierter Basis auf Ebene der Abwicklungsgruppe entsprechen,
+
+b) einem Rekapitalisierungsbetrag, der es der aus der Abwicklung hervorgehenden Abwicklungsgruppe ermöglicht, die für sie geltende Anforderung an die Gesamtkapitalquote nach Artikel 92 Absatz 1 Buchstabe c der Verordnung (EU) Nr. 575/2013 und die für sie nach § 6c Absatz 1 des Kreditwesengesetzes geltende Anforderung auf konsolidierter Basis auf Ebene der Abwicklungsgruppe nach Durchführung der bevorzugten Abwicklungsstrategie wieder zu erfüllen, und
+
+2. für die Zwecke der Berechnung der Anforderung nach § 49 Absatz 1 nach Maßgabe von § 49 Absatz 2 Nummer 2 der Summe aus
+
+a) den bei der Abwicklung zu absorbierenden Verlusten, die der Anforderung an die Verschuldungsquote der Abwicklungseinheit nach Artikel 92 Absatz 1 Buchstabe d der Verordnung (EU) Nr. 575/2013 auf konsolidierter Basis auf Ebene der Abwicklungsgruppe entsprechen, und
+
+b) einem Rekapitalisierungsbetrag, der es der aus der Abwicklung hervorgehenden Abwicklungsgruppe ermöglicht, die Anforderung an die Verschuldungsquote nach Artikel 92 Absatz 1 Buchstabe d der Verordnung (EU) Nr. 575/2013 auf konsolidierter Basis auf Ebene der Abwicklungsgruppe nach Durchführung der bevorzugten Abwicklungsstrategie wieder zu erfüllen.
+
+Für die Zwecke des § 49 Absatz 2 Nummer 1 wird die in § 49 Absatz 1 genannte Anforderung als der gemäß Satz 1 Nummer 1 berechnete Verlustabsorptions- und Rekapitalisierungsbetrag geteilt durch den Gesamtrisikobetrag als Prozentwert ausgedrückt. Für die Zwecke des § 49 Absatz 2 Nummer 2 wird die in § 49 Absatz 1 genannte Anforderung als der gemäß Satz 1 Nummer 2 berechnete Betrag geteilt durch die Gesamtrisikopositionsmessgröße als Prozentwert ausgedrückt. Bei der Festlegung der individuellen Anforderung nach Satz 1 Nummer 2 berücksichtigt die Abwicklungsbehörde die Anforderungen nach § 7a Absatz 3 und 4 des Restrukturierungsfondsgesetzes.
 
 (4) Bei der Festlegung der in Absatz 3 genannten Rekapitalisierungsbeträge verfährt die Abwicklungsbehörde wie folgt:
 
@@ -1142,6 +1347,8 @@ Die Abwicklungsbehörde trifft geeignete Vorkehrungen, um zu gewährleisten, das
 
 2. 5 Prozent, sofern gemäß § 49 Absatz 2 Nummer 2 berechnet.
 
+Abweichend von § 49b erfüllen Abwicklungseinheiten die Anforderung gemäß Satz 1 mit Eigenmitteln, nachrangigen berücksichtigungsfähigen Instrumenten oder mit Verbindlichkeiten im Sinne von § 49b Absatz 3.
+
 (6) Die Abwicklungsbehörde kann nach Anhörung der Aufsichtsbehörde entscheiden, die Anforderungen nach Absatz 5 auf eine Abwicklungseinheit anzuwenden, die den Anforderungen gemäß Artikel 92a der Verordnung (EU) Nr. 575/2013 nicht unterliegt und die Teil einer Abwicklungsgruppe ist, bei der der Gesamtwert der Vermögenswerte unter 100 Milliarden Euro liegt, und bei der die Abwicklungsbehörde zu dem Ergebnis kommt, dass sie bei einem Ausfall mit hinreichender Wahrscheinlichkeit ein Systemrisiko darstellt. Bei ihrer Entscheidung berücksichtigt die Abwicklungsbehörde die folgenden Kriterien:
 
 1. das Überwiegen von Einlagen und das Fehlen von Schuldtiteln im Refinanzierungsmodell,
@@ -1150,11 +1357,23 @@ Die Abwicklungsbehörde trifft geeignete Vorkehrungen, um zu gewährleisten, das
 
 3. inwieweit die Abwicklungseinheit auf den Rückgriff auf hartes Kernkapital angewiesen ist, um die Anforderung nach § 49e einzuhalten.
 
+Liegt keine Entscheidung nach Satz 1 vor, so bleiben Entscheidungen nach § 49b Absatz 5 hiervon unberührt. Die Abwicklungsbehörde teilt dem Ausschuss Entscheidungen nach Satz 1 mit, sofern es sich um Abwicklungseinheiten handelt, für die der Ausschuss zuständig ist.
+
 (7) Für Unternehmen, die selbst keine Abwicklungseinheiten sind, entspricht die in Absatz 2 Satz 1 genannte Anforderung
 
-1. für die Zwecke der Berechnung der Anforderung nach § 49 Absatz 1 nach Maßgabe von § 49 Absatz 2 Nummer 1 der Summe aus a)den zu absorbierenden Verlusten, die den Anforderungen an das Unternehmen nach Artikel 92 Absatz 1 Buchstabe c der Verordnung (EU) Nr. 575/2013 und § 6c Absatz 1 des Kreditwesengesetzes entsprechen, undb)einem Rekapitalisierungsbetrag, der es dem Unternehmen ermöglicht, die für es geltende Anforderung an die Gesamtkapitalquote nach Artikel 92 Absatz 1 Buchstabe c der Verordnung (EU) Nr. 575/2013 und die Anforderung nach § 6c Absatz 1 des Kreditwesengesetzes nach Ausübung der Befugnis zur Herabschreibung oder Umwandlung von relevanten Kapitalinstrumenten und berücksichtigungsfähigen Verbindlichkeiten gemäß § 65 Absatz 4 oder nach Abwicklung der Abwicklungsgruppe wieder zu erfüllen, und den zu absorbierenden Verlusten, die den Anforderungen an das Unternehmen nach Artikel 92 Absatz 1 Buchstabe c der Verordnung (EU) Nr. 575/2013 und § 6c Absatz 1 des Kreditwesengesetzes entsprechen, und einem Rekapitalisierungsbetrag, der es dem Unternehmen ermöglicht, die für es geltende Anforderung an die Gesamtkapitalquote nach Artikel 92 Absatz 1 Buchstabe c der Verordnung (EU) Nr. 575/2013 und die Anforderung nach § 6c Absatz 1 des Kreditwesengesetzes nach Ausübung der Befugnis zur Herabschreibung oder Umwandlung von relevanten Kapitalinstrumenten und berücksichtigungsfähigen Verbindlichkeiten gemäß § 65 Absatz 4 oder nach Abwicklung der Abwicklungsgruppe wieder zu erfüllen, und
+1. für die Zwecke der Berechnung der Anforderung nach § 49 Absatz 1 nach Maßgabe von § 49 Absatz 2 Nummer 1 der Summe aus
 
-2. für die Zwecke der Berechnung der Anforderung nach § 49 Absatz 1 nach Maßgabe von § 49 Absatz 2 Nummer 2 der Summe aus a)den zu absorbierenden Verlusten, die der Anforderung an die Verschuldungsquote des Unternehmens nach Artikel 92 Absatz 1 Buchstabe d der Verordnung (EU) Nr. 575/2013 entsprechen, undb)einem Rekapitalisierungsbetrag, der es dem Unternehmen ermöglicht, die Anforderung an die Verschuldungsquote nach Artikel 92 Absatz 1 Buchstabe d der Verordnung (EU) Nr. 575/2013 nach Ausübung der Befugnis zur Herabschreibung oder Umwandlung von relevanten Kapitalinstrumenten und berücksichtigungsfähigen Verbindlichkeiten gemäß § 65 Absatz 4 oder nach Abwicklung der Abwicklungsgruppe wieder zu erfüllen. den zu absorbierenden Verlusten, die der Anforderung an die Verschuldungsquote des Unternehmens nach Artikel 92 Absatz 1 Buchstabe d der Verordnung (EU) Nr. 575/2013 entsprechen, und einem Rekapitalisierungsbetrag, der es dem Unternehmen ermöglicht, die Anforderung an die Verschuldungsquote nach Artikel 92 Absatz 1 Buchstabe d der Verordnung (EU) Nr. 575/2013 nach Ausübung der Befugnis zur Herabschreibung oder Umwandlung von relevanten Kapitalinstrumenten und berücksichtigungsfähigen Verbindlichkeiten gemäß § 65 Absatz 4 oder nach Abwicklung der Abwicklungsgruppe wieder zu erfüllen.
+a) den zu absorbierenden Verlusten, die den Anforderungen an das Unternehmen nach Artikel 92 Absatz 1 Buchstabe c der Verordnung (EU) Nr. 575/2013 und § 6c Absatz 1 des Kreditwesengesetzes entsprechen, und
+
+b) einem Rekapitalisierungsbetrag, der es dem Unternehmen ermöglicht, die für es geltende Anforderung an die Gesamtkapitalquote nach Artikel 92 Absatz 1 Buchstabe c der Verordnung (EU) Nr. 575/2013 und die Anforderung nach § 6c Absatz 1 des Kreditwesengesetzes nach Ausübung der Befugnis zur Herabschreibung oder Umwandlung von relevanten Kapitalinstrumenten und berücksichtigungsfähigen Verbindlichkeiten gemäß § 65 Absatz 4 oder nach Abwicklung der Abwicklungsgruppe wieder zu erfüllen, und
+
+2. für die Zwecke der Berechnung der Anforderung nach § 49 Absatz 1 nach Maßgabe von § 49 Absatz 2 Nummer 2 der Summe aus
+
+a) den zu absorbierenden Verlusten, die der Anforderung an die Verschuldungsquote des Unternehmens nach Artikel 92 Absatz 1 Buchstabe d der Verordnung (EU) Nr. 575/2013 entsprechen, und
+
+b) einem Rekapitalisierungsbetrag, der es dem Unternehmen ermöglicht, die Anforderung an die Verschuldungsquote nach Artikel 92 Absatz 1 Buchstabe d der Verordnung (EU) Nr. 575/2013 nach Ausübung der Befugnis zur Herabschreibung oder Umwandlung von relevanten Kapitalinstrumenten und berücksichtigungsfähigen Verbindlichkeiten gemäß § 65 Absatz 4 oder nach Abwicklung der Abwicklungsgruppe wieder zu erfüllen.
+
+Für die Zwecke des § 49 Absatz 2 Nummer 1 wird die in § 49 Absatz 1 genannte Anforderung als der gemäß Satz 1 Nummer 1 berechnete Betrag geteilt durch den Gesamtrisikobetrag als Prozentwert ausgedrückt. Für die Zwecke des § 49 Absatz 2 Nummer 2 wird die in § 49 Absatz 1 genannte Anforderung als der gemäß Satz 1 Nummer 2 berechnete Betrag geteilt durch die Gesamtrisikopositionsmessgröße als Prozentwert ausgedrückt. Bei der Festlegung der individuellen Anforderung nach Satz 1 Nummer 2 berücksichtigt die Abwicklungsbehörde die Anforderungen nach § 7a Absatz 3 und 4 des Restrukturierungsfondsgesetzes.
 
 (8) Bei der Festlegung der in Absatz 7 genannten Rekapitalisierungsbeträge hat die Abwicklungsbehörde
 
@@ -1218,19 +1437,57 @@ Die Abwicklungsbehörde trifft geeignete Vorkehrungen, um zu gewährleisten, das
 
 (1a) Abweichend von Absatz 1 Satz 1 und 2 kann die Abwicklungsbehörde beschließen, die in § 49c festgelegte Anforderung für in Absatz 1 genannte Tochterunternehmen auf konsolidierter Basis festzulegen, wenn die Abwicklungsbehörde zu dem Schluss kommt, dass alle folgenden Bedingungen erfüllt sind:
 
-1. das Tochterunternehmen erfüllt eine der folgenden Bedingungen: a)das Tochterunternehmen wird direkt von der Abwicklungseinheit gehalten und aa)die Abwicklungseinheit ist eine EU-Mutterfinanzholdinggesellschaft oder eine gemischte EU-Mutterfinanzholdinggesellschaft,bb)sowohl das Tochterunternehmen als auch die Abwicklungseinheit sind in demselben Mitgliedstaat niedergelassen und Teil derselben Abwicklungsgruppe,cc)die Abwicklungseinheit hält außer dem betroffenen Tochterunternehmen nicht unmittelbar ein gruppenangehöriges Unternehmen als Tochterunternehmen, wenn dieses Unternehmen den Anforderungen dieses Paragraphen oder der Anforderung nach § 49c unterliegt unddd)das Tochterunternehmen wäre von den nach Artikel 72e Absatz 5 der Verordnung (EU) Nr. 575/2013 erforderlichen Abzügen unverhältnismäßig stark betroffen oderb)das Tochterunternehmen unterliegt der in § 6c des Kreditwesengesetzes genannten Anforderung nur auf konsolidierter Basis und die Festlegung der Anforderung nach § 49c auf konsolidierter Basis würde nicht dazu führen, dass der Rekapitalisierungsbedarf der Untergruppe, die aus Unternehmen innerhalb des betreffenden Konsolidierungskreises besteht, für die Zwecke des § 49c Absatz 1 Nummer 2 zu hoch angesetzt wird, insbesondere wenn im selben Konsolidierungskreis vorwiegend Liquidationseinheiten vertreten sind, und das Tochterunternehmen wird direkt von der Abwicklungseinheit gehalten und aa)die Abwicklungseinheit ist eine EU-Mutterfinanzholdinggesellschaft oder eine gemischte EU-Mutterfinanzholdinggesellschaft,bb)sowohl das Tochterunternehmen als auch die Abwicklungseinheit sind in demselben Mitgliedstaat niedergelassen und Teil derselben Abwicklungsgruppe,cc)die Abwicklungseinheit hält außer dem betroffenen Tochterunternehmen nicht unmittelbar ein gruppenangehöriges Unternehmen als Tochterunternehmen, wenn dieses Unternehmen den Anforderungen dieses Paragraphen oder der Anforderung nach § 49c unterliegt unddd)das Tochterunternehmen wäre von den nach Artikel 72e Absatz 5 der Verordnung (EU) Nr. 575/2013 erforderlichen Abzügen unverhältnismäßig stark betroffen oder die Abwicklungseinheit ist eine EU-Mutterfinanzholdinggesellschaft oder eine gemischte EU-Mutterfinanzholdinggesellschaft, sowohl das Tochterunternehmen als auch die Abwicklungseinheit sind in demselben Mitgliedstaat niedergelassen und Teil derselben Abwicklungsgruppe, die Abwicklungseinheit hält außer dem betroffenen Tochterunternehmen nicht unmittelbar ein gruppenangehöriges Unternehmen als Tochterunternehmen, wenn dieses Unternehmen den Anforderungen dieses Paragraphen oder der Anforderung nach § 49c unterliegt und das Tochterunternehmen wäre von den nach Artikel 72e Absatz 5 der Verordnung (EU) Nr. 575/2013 erforderlichen Abzügen unverhältnismäßig stark betroffen oder das Tochterunternehmen unterliegt der in § 6c des Kreditwesengesetzes genannten Anforderung nur auf konsolidierter Basis und die Festlegung der Anforderung nach § 49c auf konsolidierter Basis würde nicht dazu führen, dass der Rekapitalisierungsbedarf der Untergruppe, die aus Unternehmen innerhalb des betreffenden Konsolidierungskreises besteht, für die Zwecke des § 49c Absatz 1 Nummer 2 zu hoch angesetzt wird, insbesondere wenn im selben Konsolidierungskreis vorwiegend Liquidationseinheiten vertreten sind, und
+1. das Tochterunternehmen erfüllt eine der folgenden Bedingungen:
 
-2. die Einhaltung der in § 49c festgelegten Anforderung auf konsolidierter Basis anstelle der Einhaltung dieser Anforderung auf Einzelbasis beeinträchtigt nicht wesentlich eines der Folgenden: a)die Glaubwürdigkeit und Durchführbarkeit der Gruppenabwicklungsstrategie,b)die Fähigkeit des Tochterunternehmens, seine Eigenmittelanforderung nach der Ausübung von Herabschreibungs- und Umwandlungsbefugnissen zu erfüllen undc)die Angemessenheit des internen Verlustübertragungs- und Rekapitalisierungsmechanismus, einschließlich der Herabschreibung oder Umwandlung von relevanten Kapitalinstrumenten und berücksichtigungsfähigen Verbindlichkeiten des betreffenden Tochterunternehmens oder anderer Unternehmen der Abwicklungsgruppe nach den §§ 65 und 89. die Glaubwürdigkeit und Durchführbarkeit der Gruppenabwicklungsstrategie, die Fähigkeit des Tochterunternehmens, seine Eigenmittelanforderung nach der Ausübung von Herabschreibungs- und Umwandlungsbefugnissen zu erfüllen und die Angemessenheit des internen Verlustübertragungs- und Rekapitalisierungsmechanismus, einschließlich der Herabschreibung oder Umwandlung von relevanten Kapitalinstrumenten und berücksichtigungsfähigen Verbindlichkeiten des betreffenden Tochterunternehmens oder anderer Unternehmen der Abwicklungsgruppe nach den §§ 65 und 89.
+a) das Tochterunternehmen wird direkt von der Abwicklungseinheit gehalten und
+
+aa) die Abwicklungseinheit ist eine EU-Mutterfinanzholdinggesellschaft oder eine gemischte EU-Mutterfinanzholdinggesellschaft,
+
+bb) sowohl das Tochterunternehmen als auch die Abwicklungseinheit sind in demselben Mitgliedstaat niedergelassen und Teil derselben Abwicklungsgruppe,
+
+cc) die Abwicklungseinheit hält außer dem betroffenen Tochterunternehmen nicht unmittelbar ein gruppenangehöriges Unternehmen als Tochterunternehmen, wenn dieses Unternehmen den Anforderungen dieses Paragraphen oder der Anforderung nach § 49c unterliegt und
+
+dd) das Tochterunternehmen wäre von den nach Artikel 72e Absatz 5 der Verordnung (EU) Nr. 575/2013 erforderlichen Abzügen unverhältnismäßig stark betroffen oder
+
+b) das Tochterunternehmen unterliegt der in § 6c des Kreditwesengesetzes genannten Anforderung nur auf konsolidierter Basis und die Festlegung der Anforderung nach § 49c auf konsolidierter Basis würde nicht dazu führen, dass der Rekapitalisierungsbedarf der Untergruppe, die aus Unternehmen innerhalb des betreffenden Konsolidierungskreises besteht, für die Zwecke des § 49c Absatz 1 Nummer 2 zu hoch angesetzt wird, insbesondere wenn im selben Konsolidierungskreis vorwiegend Liquidationseinheiten vertreten sind, und
+
+2. die Einhaltung der in § 49c festgelegten Anforderung auf konsolidierter Basis anstelle der Einhaltung dieser Anforderung auf Einzelbasis beeinträchtigt nicht wesentlich eines der Folgenden:
+
+a) die Glaubwürdigkeit und Durchführbarkeit der Gruppenabwicklungsstrategie,
+
+b) die Fähigkeit des Tochterunternehmens, seine Eigenmittelanforderung nach der Ausübung von Herabschreibungs- und Umwandlungsbefugnissen zu erfüllen und
+
+c) die Angemessenheit des internen Verlustübertragungs- und Rekapitalisierungsmechanismus, einschließlich der Herabschreibung oder Umwandlung von relevanten Kapitalinstrumenten und berücksichtigungsfähigen Verbindlichkeiten des betreffenden Tochterunternehmens oder anderer Unternehmen der Abwicklungsgruppe nach den §§ 65 und 89.
 
 (1b) Für ein in Absatz 1 oder Absatz 1a genanntes Unternehmen gelten für die Bestimmungen der Anforderung nach § 49 Absatz 1 die §§ 49c, 49d, 50 und 159.
 
 (2) Die in § 49 Absatz 1 genannte Anforderung an Unternehmen im Sinne von Absatz 1 wird mit einer oder mehreren der folgenden Positionen erfüllt:
 
-1. Verbindlichkeiten, a)die an die Abwicklungseinheit entweder direkt oder indirekt über andere Unternehmen derselben Abwicklungsgruppe begeben oder von dieser erworben wurden, die die Verbindlichkeiten von dem diesem Paragraphen unterliegenden Unternehmen erworben haben, oder an einen vorhandenen Anteilseigner, der nicht Teil derselben Abwicklungsgruppe ist, begeben und von diesem erworben werden, sofern die Kontrolle der Abwicklungseinheit über das Tochterunternehmen durch die Ausübung der Befugnis zur Herabschreibung oder Umwandlung nach den §§ 65, 66, 77, 89 und 96 bis 101 nicht beeinträchtigt wird,b)die die in Artikel 72a der Verordnung (EU) Nr. 575/2013 genannten Kriterien für die Berücksichtigungsfähigkeit erfüllen, mit Ausnahme derer des Artikels 72b Absatz 2 Buchstabe b, c, k, l und m und des Absatz 3 bis 5 jener Verordnung,c)die in regulären Insolvenzverfahren einen niedrigeren Rang einnehmen als Verbindlichkeiten, die die Bedingung gemäß Buchstabe a nicht erfüllen und für die Eigenmittelanforderungen nicht berücksichtigt werden können,d)die der Befugnis zur Herabschreibung oder Umwandlung gemäß den §§ 65, 66, 77, 89 und 96 bis 101 unterliegen, die mit der Abwicklungsstrategie der Abwicklungsgruppe im Einklang stehen und insbesondere die Kontrolle der Abwicklungseinheit über das Tochterunternehmen nicht beeinträchtigen,e)deren Erwerb weder direkt noch indirekt durch das Unternehmen finanziert wird,f)für die Bestimmungen gelten, die weder explizit noch implizit erkennen lassen, dass das Unternehmen die Verbindlichkeiten außer im Fall der Insolvenz oder Liquidation des Unternehmens vorzeitig kündigen, tilgen, zurückzahlen oder zurückkaufen würde, und das Unternehmen auch anderweitig keinen dahingehenden Hinweis gibt,g)für die Bestimmungen gelten, die den Inhaber nicht berechtigen, die planmäßige künftige Zahlung von Zinsen oder des Kapitalbetrags zu beschleunigen, außer im Fall der Insolvenz oder Liquidation des diesem Paragraphen unterliegenden Unternehmens,h)für die gilt, dass die Höhe der auf die Verbindlichkeiten gegebenenfalls fälligen Zins- oder Dividendenzahlungen nicht auf Grund der Bonität des Unternehmens oder seines Mutterunternehmens angepasst wird, die an die Abwicklungseinheit entweder direkt oder indirekt über andere Unternehmen derselben Abwicklungsgruppe begeben oder von dieser erworben wurden, die die Verbindlichkeiten von dem diesem Paragraphen unterliegenden Unternehmen erworben haben, oder an einen vorhandenen Anteilseigner, der nicht Teil derselben Abwicklungsgruppe ist, begeben und von diesem erworben werden, sofern die Kontrolle der Abwicklungseinheit über das Tochterunternehmen durch die Ausübung der Befugnis zur Herabschreibung oder Umwandlung nach den §§ 65, 66, 77, 89 und 96 bis 101 nicht beeinträchtigt wird, die die in Artikel 72a der Verordnung (EU) Nr. 575/2013 genannten Kriterien für die Berücksichtigungsfähigkeit erfüllen, mit Ausnahme derer des Artikels 72b Absatz 2 Buchstabe b, c, k, l und m und des Absatz 3 bis 5 jener Verordnung, die in regulären Insolvenzverfahren einen niedrigeren Rang einnehmen als Verbindlichkeiten, die die Bedingung gemäß Buchstabe a nicht erfüllen und für die Eigenmittelanforderungen nicht berücksichtigt werden können, die der Befugnis zur Herabschreibung oder Umwandlung gemäß den §§ 65, 66, 77, 89 und 96 bis 101 unterliegen, die mit der Abwicklungsstrategie der Abwicklungsgruppe im Einklang stehen und insbesondere die Kontrolle der Abwicklungseinheit über das Tochterunternehmen nicht beeinträchtigen, deren Erwerb weder direkt noch indirekt durch das Unternehmen finanziert wird, für die Bestimmungen gelten, die weder explizit noch implizit erkennen lassen, dass das Unternehmen die Verbindlichkeiten außer im Fall der Insolvenz oder Liquidation des Unternehmens vorzeitig kündigen, tilgen, zurückzahlen oder zurückkaufen würde, und das Unternehmen auch anderweitig keinen dahingehenden Hinweis gibt, für die Bestimmungen gelten, die den Inhaber nicht berechtigen, die planmäßige künftige Zahlung von Zinsen oder des Kapitalbetrags zu beschleunigen, außer im Fall der Insolvenz oder Liquidation des diesem Paragraphen unterliegenden Unternehmens, für die gilt, dass die Höhe der auf die Verbindlichkeiten gegebenenfalls fälligen Zins- oder Dividendenzahlungen nicht auf Grund der Bonität des Unternehmens oder seines Mutterunternehmens angepasst wird,
+1. Verbindlichkeiten,
+
+a) die an die Abwicklungseinheit entweder direkt oder indirekt über andere Unternehmen derselben Abwicklungsgruppe begeben oder von dieser erworben wurden, die die Verbindlichkeiten von dem diesem Paragraphen unterliegenden Unternehmen erworben haben, oder an einen vorhandenen Anteilseigner, der nicht Teil derselben Abwicklungsgruppe ist, begeben und von diesem erworben werden, sofern die Kontrolle der Abwicklungseinheit über das Tochterunternehmen durch die Ausübung der Befugnis zur Herabschreibung oder Umwandlung nach den §§ 65, 66, 77, 89 und 96 bis 101 nicht beeinträchtigt wird,
+
+b) die die in Artikel 72a der Verordnung (EU) Nr. 575/2013 genannten Kriterien für die Berücksichtigungsfähigkeit erfüllen, mit Ausnahme derer des Artikels 72b Absatz 2 Buchstabe b, c, k, l und m und des Absatz 3 bis 5 jener Verordnung,
+
+c) die in regulären Insolvenzverfahren einen niedrigeren Rang einnehmen als Verbindlichkeiten, die die Bedingung gemäß Buchstabe a nicht erfüllen und für die Eigenmittelanforderungen nicht berücksichtigt werden können,
+
+d) die der Befugnis zur Herabschreibung oder Umwandlung gemäß den §§ 65, 66, 77, 89 und 96 bis 101 unterliegen, die mit der Abwicklungsstrategie der Abwicklungsgruppe im Einklang stehen und insbesondere die Kontrolle der Abwicklungseinheit über das Tochterunternehmen nicht beeinträchtigen,
+
+e) deren Erwerb weder direkt noch indirekt durch das Unternehmen finanziert wird,
+
+f) für die Bestimmungen gelten, die weder explizit noch implizit erkennen lassen, dass das Unternehmen die Verbindlichkeiten außer im Fall der Insolvenz oder Liquidation des Unternehmens vorzeitig kündigen, tilgen, zurückzahlen oder zurückkaufen würde, und das Unternehmen auch anderweitig keinen dahingehenden Hinweis gibt,
+
+g) für die Bestimmungen gelten, die den Inhaber nicht berechtigen, die planmäßige künftige Zahlung von Zinsen oder des Kapitalbetrags zu beschleunigen, außer im Fall der Insolvenz oder Liquidation des diesem Paragraphen unterliegenden Unternehmens,
+
+h) für die gilt, dass die Höhe der auf die Verbindlichkeiten gegebenenfalls fälligen Zins- oder Dividendenzahlungen nicht auf Grund der Bonität des Unternehmens oder seines Mutterunternehmens angepasst wird,
 
 2. Eigenmittel mit hartem Kernkapital und
 
-3. sonstige Eigenmittel, die a)an Unternehmen derselben Abwicklungsgruppe begeben und von diesen erworben werden oderb)an Unternehmen begeben und von diesen erworben werden, die nicht derselben Abwicklungsgruppe angehören, sofern die Kontrolle der Abwicklungseinheit über das Tochterunternehmen durch die Ausübung der Befugnis zur Herabschreibung oder Umwandlung nach den §§ 65, 66, 77, 89 und 96 bis 101 nicht beeinträchtigt wird. an Unternehmen derselben Abwicklungsgruppe begeben und von diesen erworben werden oder an Unternehmen begeben und von diesen erworben werden, die nicht derselben Abwicklungsgruppe angehören, sofern die Kontrolle der Abwicklungseinheit über das Tochterunternehmen durch die Ausübung der Befugnis zur Herabschreibung oder Umwandlung nach den §§ 65, 66, 77, 89 und 96 bis 101 nicht beeinträchtigt wird.
+3. sonstige Eigenmittel, die
+
+a) an Unternehmen derselben Abwicklungsgruppe begeben und von diesen erworben werden oder
+
+b) an Unternehmen begeben und von diesen erworben werden, die nicht derselben Abwicklungsgruppe angehören, sofern die Kontrolle der Abwicklungseinheit über das Tochterunternehmen durch die Ausübung der Befugnis zur Herabschreibung oder Umwandlung nach den §§ 65, 66, 77, 89 und 96 bis 101 nicht beeinträchtigt wird.
 
 (2a) Erfüllt ein in Absatz 1 genanntes Unternehmen die in § 49 Absatz 1 genannte Anforderung auf konsolidierter Basis nach Absatz 1 Satz 3 oder Absatz 1a, so umfasst der Betrag der Eigenmittel und berücksichtigungsfähigen Verbindlichkeiten dieses Unternehmens auch die folgenden Verbindlichkeiten, die nach Absatz 2 Nummer 1 von einem in der Union niedergelassenen und in die Konsolidierung dieses Unternehmens einbezogenen Tochterunternehmen begeben wurden:
 
@@ -1288,11 +1545,19 @@ Die Abwicklungsbehörde trifft geeignete Vorkehrungen, um zu gewährleisten, das
 
 7. es bestehen keine rechtlichen, regulatorischen oder operativen Hindernisse für die Übertragung der Sicherheit von der Abwicklungseinheit an das betreffende Tochterunternehmen, auch dann nicht, wenn in Bezug auf die Abwicklungseinheit Abwicklungsmaßnahmen getroffen werden.
 
+Für die Zwecke des Satzes 1 Nummer 7 stellt die Abwicklungseinheit auf Verlangen der Abwicklungsbehörde ein unabhängiges, schriftliches und mit einer Begründung versehenes Rechtsgutachten bereit oder weist auf andere Weise glaubhaft nach, dass keinerlei rechtliche, regulatorische oder operative Hindernisse für die Übertragung der Sicherheit von der Abwicklungseinheit an das betreffende Tochterunternehmen bestehen.
+
 ### § 49g — Ausnahmen für eine Zentralorganisation und CRR-Kreditinstitute, die einer Zentralorganisation ständig zugeordnet sind
 
 Die Abwicklungsbehörde kann die Zentralorganisation oder ein CRR-Kreditinstitut, das einer Zentralorganisation ständig zugeordnet ist, von der Anwendung des § 49f teilweise oder ganz ausnehmen, wenn
 
-1. das CRR-Kreditinstitut und die Zentralorganisation a)der Beaufsichtigung durch dieselbe Aufsichtsbehörde unterliegen,b)im Inland niedergelassen sind undc)Teil derselben Abwicklungsgruppe sind, der Beaufsichtigung durch dieselbe Aufsichtsbehörde unterliegen, im Inland niedergelassen sind und Teil derselben Abwicklungsgruppe sind,
+1. das CRR-Kreditinstitut und die Zentralorganisation
+
+a) der Beaufsichtigung durch dieselbe Aufsichtsbehörde unterliegen,
+
+b) im Inland niedergelassen sind und
+
+c) Teil derselben Abwicklungsgruppe sind,
 
 2. die Verbindlichkeiten der Zentralorganisation und der ihr ständig zugeordneten CRR-Kreditinstitute gemeinsame Verbindlichkeiten sind oder die Verbindlichkeiten der ständig zugeordneten Kreditinstitute von der Zentralorganisation in vollem Umfang garantiert werden,
 
@@ -1330,11 +1595,23 @@ Die Abwicklungsbehörde kann die Zentralorganisation oder ein CRR-Kreditinstitut
 
 2. den Betrag der Anforderung, die an ein Unternehmen einer Abwicklungsgruppe, bei dem es sich nicht um eine Abwicklungseinheit handelt, auf Einzelbasis gestellt wird.
 
+Die gemeinsame Entscheidung hat die Anforderungen gemäß den §§ 49e und 49f zu berücksichtigen, ist zu begründen und zu übermitteln
+
+1. von der zuständigen Abwicklungsbehörde an die Abwicklungseinheit;
+
+2. von den jeweils für sie zuständigen Abwicklungsbehörden an die Unternehmen einer Abwicklungsgruppe, bei denen es sich nicht um eine Abwicklungseinheit handelt;
+
+3. von der für die Abwicklungseinheit zuständigen Abwicklungsbehörde an das EU-Mutterunternehmen der Gruppe, falls dieses Mutterunternehmen nicht selbst eine Abwicklungseinheit derselben Abwicklungsgruppe ist.
+
+In der gemeinsamen Entscheidung kann vorgesehen werden, dass die Anforderungen nach § 49c Absatz 7 bis 9 von dem Tochterunternehmen im Einklang mit § 49f Absatz 2 teilweise mit Instrumenten erfüllt werden können, die an Unternehmen begeben und von diesen erworben werden, die nicht der Abwicklungsgruppe angehören. Die Erfüllung muss im Einklang mit der Abwicklungsstrategie stehen und die Abwicklungseinheit darf weder direkt noch indirekt ausreichende Instrumente erworben haben, die den Anforderungen des § 49f Absatz 2 genügen. Wird innerhalb von vier Monaten keine gemeinsame Entscheidung erzielt, so wird gemäß den Absätzen 3 bis 5 entschieden.
+
 (2) Sofern mehr als ein Unternehmen Teil desselben global systemrelevanten Instituts und Abwicklungseinheiten oder Drittstaatseinheiten sind, die, wären sie in der Union niedergelassen, Abwicklungseinheiten wären, so erörtern und vereinbaren die in Absatz 1 genannten Abwicklungsbehörden, soweit angemessen und mit der Abwicklungsstrategie des global systemrelevanten Instituts vereinbar,
 
 1. die Anwendung des Artikels 72e der Verordnung (EU) Nr. 575/2013 sowie
 
 2. eine eventuelle Anpassung zur weitestmöglichen Verringerung oder Beseitigung der Differenz zwischen der Summe der in § 49d Absatz 4 Nummer 1 sowie der in Artikel 12a Buchstabe a der Verordnung (EU) Nr. 575/2013 genannten Beträge für einzelne Abwicklungseinheiten oder Drittstaatseinheiten und der Summe der in § 49d Absatz 4 Nummer 2 sowie der in Artikel 12a Buchstabe b der Verordnung (EU) Nr. 575/2013 genannten Beträge.
+
+Eine Anpassung der Höhe der Anforderung kann mit Rücksicht auf Unterschiede bei der Berechnung der Gesamtrisikobeträge in den betreffenden Mitgliedstaaten oder Drittstaaten erfolgen. Eine Anpassung darf nicht erfolgen, um Unterschiede auszugleichen, die sich aus Risikopositionen zwischen Abwicklungsgruppen ergeben. Die Summe der in § 49d Absatz 4 Nummer 1 und der in Artikel 12a Buchstabe a der Verordnung (EU) Nr. 575/2013 für einzelne Abwicklungseinheiten oder Drittstaatseinheiten, die, wären sie in der Union niedergelassen, Abwicklungseinheiten wären, genannten Beträge darf nicht geringer sein als die Summe der in § 49d Absatz 4 Nummer 2 und der in Artikel 12a Buchstabe b der Verordnung (EU) Nr. 575/2013 genannten Beträge. Wird innerhalb von vier Monaten keine gemeinsame Entscheidung erzielt, so wird gemäß den Absätzen 3 bis 5 entschieden.
 
 (3) Wird auf Grund einer Meinungsverschiedenheit über eine konsolidierte Anforderung für die Abwicklungsgruppe nach § 49e innerhalb von vier Monaten keine gemeinsame Entscheidung getroffen, so entscheidet die für die Abwicklungseinheit zuständige Abwicklungsbehörde über diese Anforderung unter Berücksichtigung
 
@@ -1342,11 +1619,15 @@ Die Abwicklungsbehörde kann die Zentralorganisation oder ein CRR-Kreditinstitut
 
 2. der Stellungnahme der für die Gruppenabwicklung zuständigen Behörde, falls diese nicht mit der für die Abwicklungseinheit zuständigen Abwicklungsbehörde identisch ist.
 
+Hat bis zum Ablauf der Viermonatsfrist eine der betreffenden Abwicklungsbehörden gemäß Artikel 19 der Verordnung (EU) Nr. 1093/2010 die Europäische Bankenaufsichtsbehörde mit der Angelegenheit befasst, so stellt die für die Abwicklungseinheit zuständige Abwicklungsbehörde ihre Entscheidung in Erwartung eines Beschlusses der Europäischen Bankenaufsichtsbehörde gemäß Artikel 19 Absatz 3 der genannten Verordnung zurück und trifft ihre Entscheidung anschließend im Einklang mit dem Beschluss der Europäischen Bankenaufsichtsbehörde. Die Viermonatsfrist ist als Schlichtungsphase im Sinne der Verordnung (EU) Nr. 1093/2010 zu betrachten. Nach Ablauf der Viermonatsfrist oder nachdem eine gemeinsame Entscheidung getroffen worden ist, kann die Europäische Bankenaufsichtsbehörde nicht mehr mit der Angelegenheit befasst werden. Fasst die Europäische Bankenaufsichtsbehörde innerhalb eines Monats, nachdem sie mit der Angelegenheit befasst wurde keinen Beschluss, so findet die Entscheidung der Abwicklungsbehörde Anwendung, die für die Abwicklungseinheit zuständig ist.
+
 (4) Wird auf Grund einer Meinungsverschiedenheit über die Höhe der Anforderung, die nach § 49f für ein Unternehmen einer Abwicklungsgruppe auf Einzelbasis gilt, innerhalb von vier Monaten keine gemeinsame Entscheidung getroffen, so entscheidet die Abwicklungsbehörde, die für dieses Unternehmen zuständig ist, unter der Voraussetzung, dass
 
 1. die von der Abwicklungsbehörde der Abwicklungseinheit schriftlich geäußerten Standpunkte und Vorbehalte gebührend berücksichtigt wurden und
 
 2. falls die für die Gruppenabwicklung zuständige Behörde nicht mit der Abwicklungsbehörde der Abwicklungseinheit identisch ist, die schriftlich geäußerten Standpunkte und Vorbehalte der für die Gruppenabwicklung zuständigen Behörde gebührend berücksichtigt wurden.
+
+Die Abwicklungsbehörde der Abwicklungseinheit oder die für die Gruppenabwicklung zuständige Behörde befasst die Europäische Bankenaufsichtsbehörde nicht mit der Wahrnehmung einer bindenden Vermittlertätigkeit gemäß Artikel 19 der Verordnung (EU) Nr. 1093/2010, wenn der von der für das Tochterunternehmen zuständigen Abwicklungsbehörde festgelegte Schwellenwert in Bezug auf die Anforderung nach § 49e bei höchstens 2 Prozent des Gesamtrisikobetrags nach Artikel 92 Absatz 3 der Verordnung (EU) Nr. 575/2013 liegt und die Voraussetzungen nach § 49c Absatz 7 bis 9 erfüllt. Absatz 3 Satz 2 bis 5 findet entsprechende Anwendung. Fasst die Europäische Bankenaufsichtsbehörde innerhalb eines Monats keinen Beschluss, so finden die Entscheidungen der Abwicklungsbehörden der Tochterunternehmen Anwendung.
 
 (5) Wird auf Grund einer Meinungsverschiedenheit über die Höhe der konsolidierten Anforderung für die Abwicklungsgruppe und über die Höhe der für die Unternehmen der Abwicklungsgruppe auf Einzelbasis geltenden Anforderung innerhalb von vier Monaten keine gemeinsame Entscheidung getroffen, ist eine Entscheidung über die Höhe
 
@@ -1366,7 +1647,15 @@ Die Abwicklungsbehörde kann die Zentralorganisation oder ein CRR-Kreditinstitut
 
 2. die Beträge der übrigen bail-in-fähigen Verbindlichkeiten und
 
-3. für die in den Nummern 1 und 2 genannten Beträge a)ihre Zusammensetzung einschließlich ihres Fälligkeitsprofils,b)ihren Rang im regulären Insolvenzverfahren undc)wenn sie den gesetzlichen Vorschriften eines Drittstaats unterliegen, um welchen Drittstaat es sich handelt und ob sie die Vertragsklausel nach § 55 Absatz 1, Artikel 52 Absatz 1 Buchstabe p und q sowie Artikel 63 Buchstabe n und o der Verordnung (EU) Nr. 575/2013 enthalten. ihre Zusammensetzung einschließlich ihres Fälligkeitsprofils, ihren Rang im regulären Insolvenzverfahren und wenn sie den gesetzlichen Vorschriften eines Drittstaats unterliegen, um welchen Drittstaat es sich handelt und ob sie die Vertragsklausel nach § 55 Absatz 1, Artikel 52 Absatz 1 Buchstabe p und q sowie Artikel 63 Buchstabe n und o der Verordnung (EU) Nr. 575/2013 enthalten.
+3. für die in den Nummern 1 und 2 genannten Beträge
+
+a) ihre Zusammensetzung einschließlich ihres Fälligkeitsprofils,
+
+b) ihren Rang im regulären Insolvenzverfahren und
+
+c) wenn sie den gesetzlichen Vorschriften eines Drittstaats unterliegen, um welchen Drittstaat es sich handelt und ob sie die Vertragsklausel nach § 55 Absatz 1, Artikel 52 Absatz 1 Buchstabe p und q sowie Artikel 63 Buchstabe n und o der Verordnung (EU) Nr. 575/2013 enthalten.
+
+Die Meldepflicht für Beträge der übrigen bail-in-fähigen Verbindlichkeiten in Satz 1 Nummer 2 gilt nicht für Unternehmen, die zum Zeitpunkt der Meldung der Angaben Beträge an Eigenmitteln und berücksichtigungsfähigen Verbindlichkeiten in Höhe von mindestens 150 Prozent der Anforderung nach § 49 Absatz 1, unter Berücksichtigung der Vorgaben von Satz 1 Nummer 1, halten.
 
 (2) Die Unternehmen melden mindestens halbjährlich die Angaben nach Absatz 1 Nummer 1 und mindestens jährlich die Angaben nach Absatz 1 Nummer 2 und 3. Die Abwicklungsbehörde kann verlangen, dass die Unternehmen die Angaben nach Absatz 1 häufiger melden.
 
@@ -1377,6 +1666,8 @@ Die Abwicklungsbehörde kann die Zentralorganisation oder ein CRR-Kreditinstitut
 2. die Zusammensetzung der in Nummer 1 genannten Eigenmittel und berücksichtigungsfähigen Verbindlichkeiten, einschließlich ihres Fälligkeitsprofils und ihres Rangs im regulären Insolvenzverfahren;
 
 3. die anzuwendende Anforderung nach § 49e oder § 49f als Beträge gemäß § 49 Absatz 2.
+
+Die Angaben nach Satz 1 sind erstmalig zum 1. Januar 2024 offenzulegen. Abweichend von Satz 2 sind die Angaben in den Fällen des § 54 Absatz 2a erstmals zum für die Erfüllung der Anforderungen festgesetzten Termin offenzulegen.
 
 (4) Die Absätze 1 und 3 gelten nicht für eine Liquidationseinheit, es sei denn, die Abwicklungsbehörde hat für ein solches Unternehmen nach § 49h Absatz 2 die in § 49 Absatz 1 genannte Anforderung festgelegt. In diesem Fall legt die Abwicklungsbehörde Inhalt und Häufigkeit der in den Absätzen 1 bis 3 genannten Melde- und Offenlegungspflichten für dieses Unternehmen fest. Die Abwicklungsbehörde teilt der betreffenden Liquidationseinheit diese Melde- und Offenlegungspflichten mit. Diese Melde- und Offenlegungspflichten gehen nicht über das zur Überwachung der Einhaltung der nach § 49h Absatz 2 festgelegten Anforderungen erforderliche Maß hinaus.
 
@@ -1406,6 +1697,8 @@ Für jedes in ihre Zuständigkeit fallende Unternehmen unterrichtet die Abwicklu
 
 3. der Fähigkeit des Unternehmens, Verbindlichkeiten zu ersetzen, die die in den Artikeln 72b und 72c der Verordnung (EU) Nr. 575/2013 und in § 49b oder § 49f Absatz 2 festgelegten Kriterien für die Berücksichtigungsfähigkeit oder Laufzeit nicht mehr erfüllen.
 
+Wenn die Bedingung nach Satz 1 Nummer 3 nicht erfüllt ist, hat die Abwicklungsbehörde zu bewerten, ob dies auf unternehmensinterne Entwicklungen oder auf marktweite Störungen zurückzuführen ist.
+
 (3) Die Frist für Abwicklungseinheiten zur Erfüllung der Mindesthöhe der Anforderungen nach § 49c Absatz 5 und 6 endet am 1. Januar 2022.
 
 (4) Die Höhen der Anforderungen nach § 49c Absatz 5 oder 6 gelten nicht für einen Zeitraum von zwei Jahren ab dem Tag,
@@ -1431,6 +1724,8 @@ Für jedes in ihre Zuständigkeit fallende Unternehmen unterrichtet die Abwicklu
 1. anerkennt, dass das Instrument der Gläubigerbeteiligung auf die Verbindlichkeit angewendet werden kann, und
 
 2. sich sowohl mit einer teilweisen als auch mit einer vollständigen Herabschreibung des Nennwerts oder des ausstehenden Restbetrags und einer Umwandlung in Anteile oder andere Instrumente des harten Kernkapitals einverstanden erklärt, die die Abwicklungsbehörde in Anwendung des Instruments der Gläubigerbeteiligung vornimmt.
+
+Das Fehlen einer Klausel im Sinne des Satzes 1 hindert die Abwicklungsbehörde nicht daran, das Instrument der Gläubigerbeteiligung auf die betreffende Verbindlichkeit anzuwenden.
 
 (2) Auf Verlangen hat das Institut oder das gruppenangehörige Unternehmen der Abwicklungsbehörde ein Rechtsgutachten in Bezug auf die rechtliche Durchsetzbarkeit und Rechtswirksamkeit dieser Vertragsbestimmung vorzulegen.
 
@@ -1461,6 +1756,8 @@ Für jedes in ihre Zuständigkeit fallende Unternehmen unterrichtet die Abwicklu
 1. Verbindlichkeiten, deren Vertragsbestimmungen im Einklang mit Absatz 6 die Vereinbarung nach Absatz 1 nicht enthalten, und
 
 2. den Verbindlichkeiten, die von der Anwendung des Instruments der Gläubigerbeteiligung nach § 91 Absatz 2 ausgeschlossen sind oder nach § 92 voraussichtlich ausgeschlossen werden,
+
+so bewertet die Abwicklungsbehörde umgehend die Auswirkungen auf die Abwicklungsfähigkeit dieses Instituts oder gruppenangehörigen Unternehmens. Dabei bewertet die Abwicklungsbehörde auch die Auswirkungen auf die Abwicklungsfähigkeit, die sich bei Ausübung der Befugnis, berücksichtigungsfähige Verbindlichkeiten herabzuschreiben und umzuwandeln, auf Grund des Risikos ergeben, gegen die Gläubigerschutzbestimmungen nach § 68 Absatz 1 Nummer 1 zu verstoßen.
 
 (11) Kommt die Abwicklungsbehörde auf Grund der Bewertung nach Absatz 10 zu dem Schluss, dass durch einen oder mehrere Verträge über Verbindlichkeiten, die im Einklang mit Absatz 6 keine Vereinbarung im Sinne des Absatzes 1 enthalten, ein wesentliches Hindernis für die Abwicklungsfähigkeit entsteht, kann sie von den Befugnissen nach § 59 oder § 60 Gebrauch machen.
 
@@ -1542,6 +1839,8 @@ Für jedes in ihre Zuständigkeit fallende Unternehmen unterrichtet die Abwicklu
 
 3. Zahlungen in Bezug auf zusätzliche Kernkapitalinstrumente.
 
+Erfüllt ein Unternehmen die kombinierten Kapitalpufferanforderungen im Sinne des Satzes 1 nicht, teilt es dies der Abwicklungsbehörde unverzüglich mit.
+
 (2) Die für das Unternehmen zuständige Abwicklungsbehörde entscheidet nach Anhörung der zuständigen Aufsichtsbehörden unverzüglich, ob sie von der Befugnis nach Absatz 1 Satz 1 Gebrauch macht, sobald die dort genannten Voraussetzungen der Untersagung vorliegen. Bei der Entscheidung nach Satz 1 berücksichtigt die Abwicklungsbehörde insbesondere folgende Kriterien:
 
 1. die Ursache und Dauer sowie das Ausmaß der Nichterfüllung und deren Auswirkungen auf die Abwicklungsfähigkeit;
@@ -1554,6 +1853,8 @@ Für jedes in ihre Zuständigkeit fallende Unternehmen unterrichtet die Abwicklu
 
 5. die Frage, ob die Ausübung der in Absatz 1 genannten Befugnis die geeignetste und angemessenste Vorgehensweise ist, um die Situation des Unternehmens anzugehen, unter Berücksichtigung ihrer möglichen Auswirkungen sowohl auf die Finanzierungsbedingungen als auch auf die Abwicklungsfähigkeit des betreffenden Unternehmens.
 
+Die Abwicklungsbehörde überprüft innerhalb des Zeitraums, in dem das Unternehmen die Anforderung nach Absatz 1 Satz 1 nicht erfüllt, mindestens monatlich, ob die Untersagung der Ausschüttungen erforderlich ist.
+
 (3) Stellt die Abwicklungsbehörde fest, dass die Anforderungen nach Absatz 1 Satz 1 neun Monate nach der Mitteilung des Unternehmens nach Absatz 1 Satz 3 weiterhin nicht erfüllt werden, untersagt die zuständige Abwicklungsbehörde nach Anhörung der Aufsichtsbehörde die Ausschüttung nach Absatz 1, es sei denn, sie stellt nach einer Beurteilung fest, dass mindestens zwei der folgenden Voraussetzungen erfüllt sind:
 
 1. die Nichterfüllung ist auf eine schwerwiegende Störung des Funktionierens der Finanzmärkte zurückzuführen, die auf breiter Basis zu Spannungen in verschiedenen Finanzmarktsegmenten führt,
@@ -1565,6 +1866,8 @@ Für jedes in ihre Zuständigkeit fallende Unternehmen unterrichtet die Abwicklu
 4. die Störung nach Nummer 1 hindert das betreffende Unternehmen daran, Eigenmittelinstrumente und Instrumente berücksichtigungsfähiger Verbindlichkeiten zu begeben, um die Nichterfüllung abzustellen, oder
 
 5. eine Ausübung der Befugnis nach Absatz 1 Satz 1 führt zu negativen Ausstrahlungseffekten auf Teile des Bankensektors, wodurch die Finanzstabilität untergraben werden könnte.
+
+Kommt die Abwicklungsbehörde bei ihrer Beurteilung zu dem Ergebnis, dass sie von ihrer Befugnis der Untersagung bestimmter Ausschüttungen keinen Gebrauch macht, teilt sie das der zuständigen Behörde schriftlich mit und begründet dies. Absatz 2 Satz 2 findet entsprechende Anwendung.
 
 (4) Der maximal ausschüttungsfähige Betrag gemäß Absatz 1 Satz 1 wird berechnet durch Multiplikation der gemäß Absatz 5 berechneten Summe mit dem gemäß Absatz 6 festgelegten Faktor. Der maximal ausschüttungsfähige Betrag reduziert sich durch jede nach Absatz 1 Satz 2 Nummer 1, 2 oder 3 durchgeführte Maßnahme.
 
@@ -1586,6 +1889,18 @@ Für jedes in ihre Zuständigkeit fallende Unternehmen unterrichtet die Abwicklu
 
 4. liegt das von einem Unternehmen vorgehaltene und nicht zur Unterlegung etwaiger Anforderungen nach Artikel 92a der Verordnung (EU) Nr. 575/2013 und nach den §§ 49c und 49d verwendete harte Kernkapital, ausgedrückt als Prozentsatz des nach Artikel 92 Absatz 3 der Verordnung (EU) Nr. 575/2013 berechneten Gesamtrisikobetrags, innerhalb des vierten, das heißt des obersten, Quartils der kombinierten Kapitalpufferanforderung, so ist der Faktor 0,6.
 
+(7) Die Ober- und Untergrenzen für jedes Quartil der kombinierten Kapitalpufferanforderung werden wie folgt berechnet:
+
+| Quartiluntergrenze = | Kombinierte Kapitalpufferanforderung | x (Qn – 1) |
+| --- | --- | --- |
+| 4 |  |  |
+
+| Quartilobergrenze = | Kombinierte Kapitalpufferanforderung | x Qn |
+| --- | --- | --- |
+| 4 |  |  |
+
+wobei Qn = die Ordinalzahl des betreffenden Quartils.
+
 ### § 59 — Abbau und Beseitigung von Abwicklungshindernissen bei Instituten; Verordnungsermächtigung
 
 (1) Stellt die Abwicklungsbehörde bei ihrer Bewertung nach den §§ 57 und 58 fest, dass der Abwicklungsfähigkeit des Unternehmens wesentliche Abwicklungshindernisse entgegenstehen, so teilt sie dies dem betreffenden Unternehmen und den nach § 57 Absatz 1 beteiligten Behörden schriftlich unter Hinweis auf die Frist nach Absatz 2 mit.
@@ -1595,6 +1910,8 @@ Für jedes in ihre Zuständigkeit fallende Unternehmen unterrichtet die Abwicklu
 1. das Unternehmen erfüllt die kombinierte Kapitalpufferanforderung zwar, wenn sie zusätzlich zu den in § 10i Absatz 1a Nummer 1 bis 3 des Kreditwesengesetzes genannten Anforderungen betrachtet wird, erfüllt die kombinierte Kapitalpufferanforderung jedoch nicht, wenn sie zusätzlich zu den Anforderungen nach den §§ 49c und 49d – sofern nach § 49 Absatz 2 Nummer 1 berechnet – betrachtet wird, oder
 
 2. das Unternehmen erfüllt die Anforderungen nach den Artikeln 92a und 494 der Verordnung (EU) Nr. 575/2013 oder die Anforderungen nach den §§ 49c und 49d nicht.
+
+Der Zeitplan für die Durchführung der gemäß Absatz 2 Satz 2 vorgeschlagenen Maßnahmen hat den Gründen für das wesentliche Hindernis Rechnung zu tragen.
 
 (3) Die Abwicklungsbehörde bewertet nach Anhörung der Aufsichtsbehörde, ob die nach Absatz 2 vorgeschlagenen Maßnahmen geeignet sind, die Abwicklungshindernisse zu beseitigen oder abzubauen.
 
@@ -1662,6 +1979,8 @@ Für jedes in ihre Zuständigkeit fallende Unternehmen unterrichtet die Abwicklu
 
 2. Empfehlungen für angemessene Maßnahmen formuliert, die nach Auffassung der für die Gruppenabwicklung zuständigen Behörde geeignet und erforderlich sind, um Abwicklungshindernisse nach Nummer 1 zu beseitigen.
 
+Die Auswirkungen auf das Geschäftsmodell der Gruppe sind jeweils zu berücksichtigen. Ist ein Abwicklungshindernis für die Abwicklungsfähigkeit der Gruppe auf eine in § 59 Absatz 2 Satz 2 angeführte Situation eines Unternehmens der Gruppe zurückzuführen, so teilt die für die Gruppenabwicklung zuständige Behörde dem EU-Mutterunternehmen nach Abstimmung mit der für die Abwicklungseinheit zuständigen Abwicklungsbehörde und den für deren Tochterunternehmen zuständigen Abwicklungsbehörden ihre Einschätzung dieses Abwicklungshindernisses mit.
+
 (4) Innerhalb von vier Monaten nach Eingang des Berichts nach Absatz 2 kann das EU-Mutterunternehmen Stellung nehmen und der Abwicklungsbehörde als für die Gruppenabwicklung zuständige Behörde alternative Maßnahmen vorschlagen, mit denen die im Bericht aufgezeigten Abwicklungshindernisse beseitigt oder abgebaut werden können. Beruhen die im Bericht aufgezeigten Abwicklungshindernisse auf Situationen im Sinne des § 59 Absatz 2 Satz 2, so schlägt das EU-Mutterunternehmen der für die Gruppenabwicklung zuständigen Behörde innerhalb von zwei Wochen nach Erhalt einer gemäß Absatz 3 Satz 3 erfolgten Mitteilung mögliche Maßnahmen und einen Zeitplan für deren Durchführung vor, um sicherzustellen, dass das Unternehmen der Gruppe den in § 49e oder § 49f genannten Anforderungen, ausgedrückt als ein nach Artikel 92 Absatz 3 der Verordnung (EU) Nr. 575/2013 berechneter Gesamtrisikobetrag, und gegebenenfalls der kombinierten Kapitalpufferanforderung sowie den in den §§ 49e und 49f genannten Anforderungen, ausgedrückt als Prozentsatz der Gesamtrisikopositionsmessgröße nach den Artikeln 429 und 429a der Verordnung (EU) Nr. 575/2013, nachkommt. Der Zeitplan für die Durchführung der gemäß Satz 2 vorgeschlagenen Maßnahmen trägt den Gründen für das wesentliche Abwicklungshindernis Rechnung. Die Abwicklungsbehörde bewertet nach Anhörung der zuständigen Behörde, ob diese Maßnahmen geeignet sind, das wesentliche Abwicklungshindernis effektiv abzubauen beziehungsweise zu beseitigen. Die für die Gruppenabwicklung zuständige Behörde unterrichtet die konsolidierende Aufsichtsbehörde, die Europäische Bankenaufsichtsbehörde, die für die Tochterunternehmen zuständigen Abwicklungsbehörden sowie die Abwicklungsbehörden der Mitgliedstaaten, in denen sich bedeutende Zweigniederlassungen befinden, soweit die vorgeschlagenen Maßnahmen für die bedeutende Zweigniederlassung von Bedeutung sind, über die vom EU-Mutterunternehmen vorgeschlagenen Maßnahmen.
 
 (5) Ist die Abwicklungsbehörde die für die Gruppenabwicklung zuständige Behörde, so strebt sie an, nach Anhörung der übrigen Aufsichtsbehörden und der Abwicklungsbehörden der Mitgliedstaaten und Drittstaaten, in denen sich bedeutende Zweigniederlassungen befinden, mit den für die Tochterunternehmen zuständigen Abwicklungsbehörden eine gemeinsame Entscheidung zu treffen bezüglich
@@ -1669,6 +1988,8 @@ Für jedes in ihre Zuständigkeit fallende Unternehmen unterrichtet die Abwicklu
 1. der Identifizierung der wesentlichen Abwicklungshindernisse und, soweit erforderlich,
 
 2. der Bewertung der von dem EU-Mutterunternehmen vorgeschlagenen Maßnahmen sowie der von den Behörden verlangten Maßnahmen zur Beseitigung oder zum Abbau der bestehenden wesentlichen Abwicklungshindernisse.
+
+Bei der Entscheidung sollen die möglichen Auswirkungen solcher Maßnahmen in den Mitgliedstaaten, in denen die Gruppe tätig ist, berücksichtigt werden.
 
 (6) Die gemeinsame Entscheidung nach Absatz 5 wird innerhalb von vier Monaten nach Vorlage etwaiger Stellungnahmen des EU-Mutterunternehmens getroffen. Hat das EU-Mutterunternehmen keine Stellungnahme vorgelegt, wird die gemeinsame Entscheidung innerhalb eines Monats nach Ablauf der in Absatz 4 Satz 1 genannten Viermonatsfrist getroffen. Gemeinsame Entscheidungen in Bezug auf Abwicklungshindernisse, die auf eine der in § 59 Absatz 2 Satz 2 beschriebenen Situationen zurückzuführen sind, werden innerhalb von zwei Wochen nach Vorlage etwaiger Stellungnahmen des EU-Mutterunternehmens gemäß Absatz 4 getroffen. Gemeinsame Entscheidungen sind zu begründen und in einem Dokument festzuhalten, das die für die Gruppenabwicklung zuständige Behörde dem EU-Mutterunternehmen übermittelt. Die Abwicklungsbehörde kann die Europäische Bankenaufsichtsbehörde gemäß Artikel 31 Buchstabe c der Verordnung (EU) Nr. 1093/2010 um Unterstützung bei der Erzielung einer Einigung ersuchen.
 
@@ -1728,7 +2049,21 @@ Für jedes in ihre Zuständigkeit fallende Unternehmen unterrichtet die Abwicklu
 
 2. die Durchführung einer Abwicklungsmaßnahme zur Erreichung eines oder mehrerer Abwicklungsziele erforderlich und verhältnismäßig ist und wenn dies bei einer Liquidation des Instituts im Wege eines regulären Insolvenzverfahrens nicht im selben Umfang der Fall wäre und
 
-3. die Bestandsgefährdung sich innerhalb des zur Verfügung stehenden Zeitrahmens nicht ebenso sicher durch andere Maßnahmen als durch Abwicklungsmaßnahmen beseitigen lässt, wobei als andere Maßnahmen in Betracht kommen:a)Maßnahmen des privaten Sektors einschließlich Maßnahmen eines institutsbezogenen Sicherungssystems,b)Maßnahmen der Aufsichtsbehörde, insbesondere Maßnahmen des frühzeitigen Eingreifens gemäß den §§ 36 bis 38 oder Maßnahmen gemäß den §§ 45 bis 46 des Kreditwesengesetzes oderc)Herabschreibung oder Umwandlung relevanter Kapitalinstrumente und berücksichtigungsfähiger Verbindlichkeiten gemäß § 65 Absatz 4. Maßnahmen des privaten Sektors einschließlich Maßnahmen eines institutsbezogenen Sicherungssystems, Maßnahmen der Aufsichtsbehörde, insbesondere Maßnahmen des frühzeitigen Eingreifens gemäß den §§ 36 bis 38 oder Maßnahmen gemäß den §§ 45 bis 46 des Kreditwesengesetzes oder Herabschreibung oder Umwandlung relevanter Kapitalinstrumente und berücksichtigungsfähiger Verbindlichkeiten gemäß § 65 Absatz 4.
+3. die Bestandsgefährdung sich innerhalb des zur Verfügung stehenden Zeitrahmens nicht ebenso sicher durch andere Maßnahmen als durch Abwicklungsmaßnahmen beseitigen lässt, wobei als andere Maßnahmen in Betracht kommen:
+
+a) Maßnahmen des privaten Sektors einschließlich Maßnahmen eines institutsbezogenen Sicherungssystems,
+
+b) Maßnahmen der Aufsichtsbehörde, insbesondere Maßnahmen des frühzeitigen Eingreifens gemäß den §§ 36 bis 38 oder Maßnahmen gemäß den §§ 45 bis 46 des Kreditwesengesetzes oder
+
+c) Herabschreibung oder Umwandlung relevanter Kapitalinstrumente und berücksichtigungsfähiger Verbindlichkeiten gemäß § 65 Absatz 4.
+
+Keine Voraussetzung für den Erlass von Abwicklungsmaßnahmen ist
+
+1. die vorhergehende Anwendung von Maßnahmen frühzeitigen Eingreifens gemäß den §§ 36 bis 38,
+
+2. die vorhergehende Anwendung von Maßnahmen gemäß den §§ 45 bis 46 des Kreditwesengesetzes oder
+
+3. die Herabschreibung oder Umwandlung relevanter Kapitalinstrumente und berücksichtigungsfähiger Verbindlichkeiten gemäß § 65 Absatz 4.
 
 (2) Die Aufsichtsbehörde stellt nach Anhörung der Abwicklungsbehörde oder die Abwicklungsbehörde stellt nach Anhörung der Aufsichtsbehörde die Bestandsgefährdung des Instituts fest. Zu diesem Zweck stellen sich die Abwicklungsbehörde und die Aufsichtsbehörde auf Anforderung gegenseitig unverzüglich alle Informationen zur Verfügung, die für diese Feststellung erforderlich sind.
 
@@ -1748,7 +2083,15 @@ Für jedes in ihre Zuständigkeit fallende Unternehmen unterrichtet die Abwicklu
 
 2. einer staatlichen Garantie für neu emittierte Verbindlichkeiten oder
 
-3. einer Zuführung von Eigenkapital oder des Kaufs von Kapitalinstrumenten a)zu Preisen und Bedingungen, die das Institut nicht begünstigen,b)zwecks Schließung von Kapitallücken, die in Stresstests auf nationaler Ebene oder der Ebene der Union oder des einheitlichen Aufsichtsmechanismus, bei der Bewertung der Qualität der Vermögenswerte oder vergleichbaren Prüfungen durch die Aufsichtsbehörde, die Europäische Zentralbank oder die Europäische Bankenaufsichtsbehörde festgestellt und gegebenenfalls durch die Aufsichtsbehörde bestätigt wurden,c)wenn im Zeitpunkt der Kapitalzuführung die Voraussetzungen des § 65 Absatz 2 nicht erfüllt sind. zu Preisen und Bedingungen, die das Institut nicht begünstigen, zwecks Schließung von Kapitallücken, die in Stresstests auf nationaler Ebene oder der Ebene der Union oder des einheitlichen Aufsichtsmechanismus, bei der Bewertung der Qualität der Vermögenswerte oder vergleichbaren Prüfungen durch die Aufsichtsbehörde, die Europäische Zentralbank oder die Europäische Bankenaufsichtsbehörde festgestellt und gegebenenfalls durch die Aufsichtsbehörde bestätigt wurden, wenn im Zeitpunkt der Kapitalzuführung die Voraussetzungen des § 65 Absatz 2 nicht erfüllt sind.
+3. einer Zuführung von Eigenkapital oder des Kaufs von Kapitalinstrumenten
+
+a) zu Preisen und Bedingungen, die das Institut nicht begünstigen,
+
+b) zwecks Schließung von Kapitallücken, die in Stresstests auf nationaler Ebene oder der Ebene der Union oder des einheitlichen Aufsichtsmechanismus, bei der Bewertung der Qualität der Vermögenswerte oder vergleichbaren Prüfungen durch die Aufsichtsbehörde, die Europäische Zentralbank oder die Europäische Bankenaufsichtsbehörde festgestellt und gegebenenfalls durch die Aufsichtsbehörde bestätigt wurden,
+
+c) wenn im Zeitpunkt der Kapitalzuführung die Voraussetzungen des § 65 Absatz 2 nicht erfüllt sind.
+
+Die Regelungen gemäß den Nummern 1, 2 und 3 gelten nur für präventive, zeitlich befristete und verhältnismäßige Maßnahmen, die nicht dem Ausgleich von Verlusten dienen, die das Institut bereits erlitten hat oder in naher Zukunft voraussichtlich erleiden wird. Kapitalmaßnahmen öffentlicher Eigentümer, die keine Beihilfe im Sinne des Artikels 107 Absatz 1 des Vertrags über die Arbeitsweise der Europäischen Union oder des Artikels 61 Absatz 1 des Abkommens über den Europäischen Wirtschaftsraum sind, bleiben unbenommen.
 
 (3) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen bezüglich der Umstände zu treffen, unter denen eine Bestandsgefährdung nach den Absätzen 1 und 2 vorliegt. Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Abwicklungsbehörde mit der Maßgabe übertragen, dass die Rechtsverordnung im Einvernehmen mit der Bundesanstalt für Finanzdienstleistungsaufsicht und der Deutschen Bundesbank ergeht.
 
@@ -1818,7 +2161,15 @@ Für jedes in ihre Zuständigkeit fallende Unternehmen unterrichtet die Abwicklu
 
 3. die Anordnung erforderlich ist, um die weitere Verschlechterung der Finanzlage des Instituts oder gruppenangehörigen Unternehmens zu verhindern; und
 
-4. die Anordnung erforderlich ist, a)um zu den in § 62 Absatz 1 Satz 1 Nummer 2 vorgesehenen Feststellungen zu gelangen,b)um zu entscheiden, welche Abwicklungsmaßnahmen geeignet sind, oderc)um die wirksame Anwendung eines oder mehrerer Abwicklungsinstrumente sicherzustellen. um zu den in § 62 Absatz 1 Satz 1 Nummer 2 vorgesehenen Feststellungen zu gelangen, um zu entscheiden, welche Abwicklungsmaßnahmen geeignet sind, oder um die wirksame Anwendung eines oder mehrerer Abwicklungsinstrumente sicherzustellen.
+4. die Anordnung erforderlich ist,
+
+a) um zu den in § 62 Absatz 1 Satz 1 Nummer 2 vorgesehenen Feststellungen zu gelangen,
+
+b) um zu entscheiden, welche Abwicklungsmaßnahmen geeignet sind, oder
+
+c) um die wirksame Anwendung eines oder mehrerer Abwicklungsinstrumente sicherzustellen.
+
+Vor der Ausübung der Befugnis hört die Abwicklungsbehörde die Aufsichtsbehörde an. Die Aufsichtsbehörde nimmt unverzüglich zum Inhalt der Anhörung Stellung.
 
 (2) Die Abwicklungsbehörde kann eine Aussetzung auch dann anordnen, wenn dies in Umsetzung eines Beschlusses des Ausschusses erforderlich ist oder der Ausschuss das Vorliegen der Voraussetzungen nach Absatz 1 festgestellt und der Abwicklungsbehörde mitgeteilt hat. Die Feststellungen und Vorgaben des Beschlusses oder der Mitteilung des Ausschusses hat die Abwicklungsbehörde bei der Anordnung der Aussetzung zugrunde zu legen. In diesem Fall findet Absatz 1 Satz 2 keine Anwendung auf Unternehmen im Sinne des Artikels 7 Absatz 2 Buchstabe a der Verordnung (EU) Nr. 806/2014.
 
@@ -1899,6 +2250,8 @@ Für jedes in ihre Zuständigkeit fallende Unternehmen unterrichtet die Abwicklu
 2. dem Institut oder gruppenangehörigen Unternehmen und
 
 3. dem übernehmenden Rechtsträger, soweit vorhanden.
+
+Die für die Durchführung einer abschließenden Bewertung erforderliche Unabhängigkeit des Prüfers wird nicht schon dadurch ausgeschlossen, dass der Prüfer bereits an der vorläufigen Bewertung der Vermögenswerte und Verbindlichkeiten des Instituts oder des gruppenangehörigen Unternehmens durch die Abwicklungsbehörde beteiligt war.
 
 (2) Der Prüfer wird von der Abwicklungsbehörde bestellt. Er erhält eine angemessene Vergütung, deren Höhe von der Abwicklungsbehörde festgesetzt wird, und bekommt seine notwendigen Auslagen ersetzt. Die Anforderungen an die Unabhängigkeit des Prüfers bestimmen sich nach den Artikeln 37 bis 41 der Verordnung (EU) 2016/1075.
 
@@ -1988,11 +2341,23 @@ Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die
 
 3. die bei der Berechnung und Einbeziehung des Abschlags gemäß § 74 Absatz 3 anzuwendende Methode.
 
+Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Abwicklungsbehörde übertragen.
+
 ### § 77 — Anordnung von Abwicklungsmaßnahmen
 
 (1) Die Abwicklungsbehörde kann bei Vorliegen der Abwicklungsvoraussetzungen nach Maßgabe dieses Gesetzes alle zur Erreichung der Abwicklungsziele erforderlichen Maßnahmen treffen, insbesondere kann sie
 
-1. in einer Abwicklungsanordnung nach § 136 die Anwendung folgender Abwicklungsinstrumente anordnen: a)das Instrument der Beteiligung der Inhaber relevanter Kapitalinstrumente nach § 89;b)das Instrument der Gläubigerbeteiligung nach § 90;c)das Instrument der Unternehmensveräußerung nach § 107 Absatz 1 Nummer 1 Buchstabe a;d)das Instrument der Übertragung auf ein Brückeninstitut nach § 107 Absatz 1 Nummer 1 Buchstabe b;e)das Instrument der Übertragung auf eine Vermögensverwaltungsgesellschaft nach § 107 Absatz 1 Nummer 2; das Instrument der Beteiligung der Inhaber relevanter Kapitalinstrumente nach § 89; das Instrument der Gläubigerbeteiligung nach § 90; das Instrument der Unternehmensveräußerung nach § 107 Absatz 1 Nummer 1 Buchstabe a; das Instrument der Übertragung auf ein Brückeninstitut nach § 107 Absatz 1 Nummer 1 Buchstabe b; das Instrument der Übertragung auf eine Vermögensverwaltungsgesellschaft nach § 107 Absatz 1 Nummer 2;
+1. in einer Abwicklungsanordnung nach § 136 die Anwendung folgender Abwicklungsinstrumente anordnen:
+
+a) das Instrument der Beteiligung der Inhaber relevanter Kapitalinstrumente nach § 89;
+
+b) das Instrument der Gläubigerbeteiligung nach § 90;
+
+c) das Instrument der Unternehmensveräußerung nach § 107 Absatz 1 Nummer 1 Buchstabe a;
+
+d) das Instrument der Übertragung auf ein Brückeninstitut nach § 107 Absatz 1 Nummer 1 Buchstabe b;
+
+e) das Instrument der Übertragung auf eine Vermögensverwaltungsgesellschaft nach § 107 Absatz 1 Nummer 2;
 
 2. in oder neben, in den Fällen der §§ 78 und 82 bis 86 auch in Vorbereitung einer Abwicklungsanordnung nach § 136 Maßnahmen auf Grund ihrer Befugnisse nach den §§ 78 bis 87 treffen.
 
@@ -2118,7 +2483,11 @@ Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die
 
 2. das Beendigungsrecht knüpft ausschließlich auf das Vorliegen von Insolvenzgründen oder die Abwicklungsvoraussetzungen oder die Anordnung oder Durchführung von Abwicklungsmaßnahmen an und
 
-3. für den Fall, dass eine Übertragung in Bezug auf das in Abwicklung befindliche Institut oder gruppenangehörige Unternehmen angeordnet wurde oder angeordnet werden kann, a)alle mit diesem Vertrag verbundenen Rechte und Pflichten des in Abwicklung befindlichen Instituts oder des gruppenangehörigen Unternehmens wurden auf den übernehmenden Rechtsträger übertragen und von ihm übernommen oder können auf ihn übertragen und von ihm übernommen werden oderb)die Abwicklungsbehörde kann einen anderweitigen Schutz der Ansprüche der anderen Vertragsparteien bewirken. alle mit diesem Vertrag verbundenen Rechte und Pflichten des in Abwicklung befindlichen Instituts oder des gruppenangehörigen Unternehmens wurden auf den übernehmenden Rechtsträger übertragen und von ihm übernommen oder können auf ihn übertragen und von ihm übernommen werden oder die Abwicklungsbehörde kann einen anderweitigen Schutz der Ansprüche der anderen Vertragsparteien bewirken.
+3. für den Fall, dass eine Übertragung in Bezug auf das in Abwicklung befindliche Institut oder gruppenangehörige Unternehmen angeordnet wurde oder angeordnet werden kann,
+
+a) alle mit diesem Vertrag verbundenen Rechte und Pflichten des in Abwicklung befindlichen Instituts oder des gruppenangehörigen Unternehmens wurden auf den übernehmenden Rechtsträger übertragen und von ihm übernommen oder können auf ihn übertragen und von ihm übernommen werden oder
+
+b) die Abwicklungsbehörde kann einen anderweitigen Schutz der Ansprüche der anderen Vertragsparteien bewirken.
 
 (3) Bei einer Anordnung nach Absatz 1 oder 2 berücksichtigt die Abwicklungsbehörde die möglichen Auswirkungen auf das ordnungsgemäße Funktionieren der Finanzmärkte.
 
@@ -2198,7 +2567,13 @@ Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die
 
 Liegen bei einem Institut oder einem gruppenangehörigen Unternehmen die Abwicklungsvoraussetzungen gemäß § 62 oder § 64 vor, so kann die Abwicklungsbehörde nach Maßgabe der nachfolgenden Bestimmungen anordnen, dass
 
-1. bail-in-fähige Verbindlichkeiten des Instituts oder des gruppenangehörigen Unternehmens umgewandelt werden in Anteile oder in andere Instrumente des harten Kernkapitals an a)diesem Institut oder gruppenangehörigen Unternehmen,b)einem relevanten Mutterinstitut oderc)einem Brückeninstitut, auf das Vermögenswerte, Rechte oder Verbindlichkeiten des Instituts oder des gruppenangehörigen Unternehmens übertragen werden, oder diesem Institut oder gruppenangehörigen Unternehmen, einem relevanten Mutterinstitut oder einem Brückeninstitut, auf das Vermögenswerte, Rechte oder Verbindlichkeiten des Instituts oder des gruppenangehörigen Unternehmens übertragen werden, oder
+1. bail-in-fähige Verbindlichkeiten des Instituts oder des gruppenangehörigen Unternehmens umgewandelt werden in Anteile oder in andere Instrumente des harten Kernkapitals an
+
+a) diesem Institut oder gruppenangehörigen Unternehmen,
+
+b) einem relevanten Mutterinstitut oder
+
+c) einem Brückeninstitut, auf das Vermögenswerte, Rechte oder Verbindlichkeiten des Instituts oder des gruppenangehörigen Unternehmens übertragen werden, oder
 
 2. im Fall des § 96 Absatz 1 Nummer 1 auch der Nennwert oder der ausstehende Restbetrag von bail-in-fähigen Verbindlichkeiten des Instituts oder des gruppenangehörigen Unternehmens ganz oder teilweise herabgeschrieben wird; im Fall des § 96 Absatz 7 kann eine Herabschreibung ohne Durchführung einer Umwandlung erfolgen.
 
@@ -2220,7 +2595,17 @@ Liegen bei einem Institut oder einem gruppenangehörigen Unternehmen die Abwickl
 
 6. Verbindlichkeiten mit einer Restlaufzeit von weniger als sieben Tagen gegenüber Systemen im Sinne des § 1 Absatz 16 des Kreditwesengesetzes, Systembetreibern im Sinne des § 1 Absatz 16a des Kreditwesengesetzes, wenn diese Verbindlichkeiten aus einer Teilnahme an dem System resultieren, oder gegenüber zentralen Gegenparteien, die in der Europäischen Union gemäß Artikel 14 der Verordnung (EU) Nr. 648/2012 zugelassen sind, und zentralen Gegenparteien aus Drittstaaten, die von der Europäischen Wertpapier- und Marktaufsichtsbehörde gemäß Artikel 25 der genannten Verordnung anerkannt wurden;
 
-7. Verbindlichkeiten gegenüber a)Beschäftigten auf Grund ausstehender Gehaltsforderungen, Rentenleistungen oder anderer fester Vergütungen mit Ausnahme von aa)variablen Vergütungsbestandteilen, die nicht durch Tarifvertrag oder in seinem Geltungsbereich durch Vereinbarung der Arbeitsvertragsparteien über die Anwendung der tarifvertraglichen Regelungen oder auf Grund eines Tarifvertrags in einer Betriebs- oder Dienstvereinbarung geregelt sind, undbb)variablen Vergütungsbestandteilen, die in Bezug auf Geschäftsleiter und Geschäftsleiterinnen sowie Mitarbeiter und Mitarbeiterinnen im Sinne des § 18 Absatz 1 der Institutsvergütungsverordnung in der jeweils geltenden Fassung vereinbart sind,b)Geschäfts- oder Handelsgläubigern auf Grund von Lieferungen und Leistungen, die für den laufenden Geschäftsbetrieb des Instituts oder des gruppenangehörigen Unternehmens von wesentlicher Bedeutung sind, einschließlich Diensten der Informationstechnologie, Versorgungsdienstleistungen sowie auf Grund von Miete, Bewirtschaftung und Instandhaltung von Gebäuden,c)Einlagensicherungssystemen auf Grund von Beitragspflichten; Beschäftigten auf Grund ausstehender Gehaltsforderungen, Rentenleistungen oder anderer fester Vergütungen mit Ausnahme von aa)variablen Vergütungsbestandteilen, die nicht durch Tarifvertrag oder in seinem Geltungsbereich durch Vereinbarung der Arbeitsvertragsparteien über die Anwendung der tarifvertraglichen Regelungen oder auf Grund eines Tarifvertrags in einer Betriebs- oder Dienstvereinbarung geregelt sind, undbb)variablen Vergütungsbestandteilen, die in Bezug auf Geschäftsleiter und Geschäftsleiterinnen sowie Mitarbeiter und Mitarbeiterinnen im Sinne des § 18 Absatz 1 der Institutsvergütungsverordnung in der jeweils geltenden Fassung vereinbart sind, variablen Vergütungsbestandteilen, die nicht durch Tarifvertrag oder in seinem Geltungsbereich durch Vereinbarung der Arbeitsvertragsparteien über die Anwendung der tarifvertraglichen Regelungen oder auf Grund eines Tarifvertrags in einer Betriebs- oder Dienstvereinbarung geregelt sind, und variablen Vergütungsbestandteilen, die in Bezug auf Geschäftsleiter und Geschäftsleiterinnen sowie Mitarbeiter und Mitarbeiterinnen im Sinne des § 18 Absatz 1 der Institutsvergütungsverordnung in der jeweils geltenden Fassung vereinbart sind, Geschäfts- oder Handelsgläubigern auf Grund von Lieferungen und Leistungen, die für den laufenden Geschäftsbetrieb des Instituts oder des gruppenangehörigen Unternehmens von wesentlicher Bedeutung sind, einschließlich Diensten der Informationstechnologie, Versorgungsdienstleistungen sowie auf Grund von Miete, Bewirtschaftung und Instandhaltung von Gebäuden, Einlagensicherungssystemen auf Grund von Beitragspflichten;
+7. Verbindlichkeiten gegenüber
+
+a) Beschäftigten auf Grund ausstehender Gehaltsforderungen, Rentenleistungen oder anderer fester Vergütungen mit Ausnahme von
+
+aa) variablen Vergütungsbestandteilen, die nicht durch Tarifvertrag oder in seinem Geltungsbereich durch Vereinbarung der Arbeitsvertragsparteien über die Anwendung der tarifvertraglichen Regelungen oder auf Grund eines Tarifvertrags in einer Betriebs- oder Dienstvereinbarung geregelt sind, und
+
+bb) variablen Vergütungsbestandteilen, die in Bezug auf Geschäftsleiter und Geschäftsleiterinnen sowie Mitarbeiter und Mitarbeiterinnen im Sinne des § 18 Absatz 1 der Institutsvergütungsverordnung in der jeweils geltenden Fassung vereinbart sind,
+
+b) Geschäfts- oder Handelsgläubigern auf Grund von Lieferungen und Leistungen, die für den laufenden Geschäftsbetrieb des Instituts oder des gruppenangehörigen Unternehmens von wesentlicher Bedeutung sind, einschließlich Diensten der Informationstechnologie, Versorgungsdienstleistungen sowie auf Grund von Miete, Bewirtschaftung und Instandhaltung von Gebäuden,
+
+c) Einlagensicherungssystemen auf Grund von Beitragspflichten;
 
 8. Verbindlichkeiten gegenüber Instituten oder gruppenangehörigen Unternehmen, die Teil derselben Abwicklungsgruppe, selbst aber keine Abwicklungseinheiten sind, unabhängig von ihrer Laufzeit; dies gilt nicht, wenn diese Verbindlichkeiten im Rahmen des regulären Insolvenzverfahrens einen gleichen oder einen niedrigeren Rang einnehmen als Verbindlichkeiten gemäß § 46f Absatz 6 und 9 des Kreditwesengesetzes; in diesem Fall bewertet die Abwicklungsbehörde des betreffenden Tochterunternehmens, das keine Abwicklungseinheit ist, ob der Betrag der Posten, die die Anforderungen des § 49f Absatz 2 erfüllen, ausreicht, um die Durchführung der bevorzugten Abwicklungsstrategie zu unterstützen.
 
@@ -2280,17 +2665,35 @@ Liegen bei einem Institut oder einem gruppenangehörigen Unternehmen die Abwickl
 
 Das Instrument der Gläubigerbeteiligung kann für folgende Zwecke eingesetzt werden:
 
-1. zur Rekapitalisierung des Instituts oder gruppenangehörigen Unternehmens in dem Umfang, der erforderlich ist, um a)das Institut oder gruppenangehörige Unternehmen wieder in die Lage zu versetzen, den Zulassungsbedingungen zu genügen und die Tätigkeiten auszuüben, für die es gemäß der Richtlinie 2013/36/EG oder der Richtlinie 2014/65/EU zugelassen ist, undb)das Vertrauen des Marktes in das Institut oder das gruppenangehörige Unternehmen aufrechtzuerhalten,wenn die begründete Aussicht besteht, dass die Anwendung dieses Instruments in Kombination mit den Maßnahmen, die im Rahmen des nach § 102 vorzulegenden Restrukturierungsplans umgesetzt werden, über die Verwirklichung der Abwicklungsziele hinaus die finanzielle Solidität und Überlebensfähigkeit des betreffenden Instituts oder gruppenangehörigen Unternehmens wiederherstellen wird; das Institut oder gruppenangehörige Unternehmen wieder in die Lage zu versetzen, den Zulassungsbedingungen zu genügen und die Tätigkeiten auszuüben, für die es gemäß der Richtlinie 2013/36/EG oder der Richtlinie 2014/65/EU zugelassen ist, und das Vertrauen des Marktes in das Institut oder das gruppenangehörige Unternehmen aufrechtzuerhalten,
+1. zur Rekapitalisierung des Instituts oder gruppenangehörigen Unternehmens in dem Umfang, der erforderlich ist, um
 
-2. zur Umwandlung von berücksichtigungsfähigen Verbindlichkeiten in Instrumente des harten Kernkapitals oder zur Reduzierung des Nennwerts von berücksichtigungsfähigen Verbindlichkeiten in den Fällen, in denen die Verbindlichkeiten übertragen werden a)auf ein Brückeninstitut mit dem Ziel, Kapital für das Brückeninstitut bereitzustellen, oderb)im Rahmen des Instruments der Unternehmensveräußerung oder des Instruments der Übertragung auf eine Vermögensverwaltungsgesellschaft. auf ein Brückeninstitut mit dem Ziel, Kapital für das Brückeninstitut bereitzustellen, oder im Rahmen des Instruments der Unternehmensveräußerung oder des Instruments der Übertragung auf eine Vermögensverwaltungsgesellschaft.
+a) das Institut oder gruppenangehörige Unternehmen wieder in die Lage zu versetzen, den Zulassungsbedingungen zu genügen und die Tätigkeiten auszuüben, für die es gemäß der Richtlinie 2013/36/EG oder der Richtlinie 2014/65/EU zugelassen ist, und
+
+b) das Vertrauen des Marktes in das Institut oder das gruppenangehörige Unternehmen aufrechtzuerhalten,
+
+wenn die begründete Aussicht besteht, dass die Anwendung dieses Instruments in Kombination mit den Maßnahmen, die im Rahmen des nach § 102 vorzulegenden Restrukturierungsplans umgesetzt werden, über die Verwirklichung der Abwicklungsziele hinaus die finanzielle Solidität und Überlebensfähigkeit des betreffenden Instituts oder gruppenangehörigen Unternehmens wiederherstellen wird;
+
+2. zur Umwandlung von berücksichtigungsfähigen Verbindlichkeiten in Instrumente des harten Kernkapitals oder zur Reduzierung des Nennwerts von berücksichtigungsfähigen Verbindlichkeiten in den Fällen, in denen die Verbindlichkeiten übertragen werden
+
+a) auf ein Brückeninstitut mit dem Ziel, Kapital für das Brückeninstitut bereitzustellen, oder
+
+b) im Rahmen des Instruments der Unternehmensveräußerung oder des Instruments der Übertragung auf eine Vermögensverwaltungsgesellschaft.
 
 ### § 96 — Festlegung des Betrags der herabzuschreibenden oder umzuwandelnden relevanten Kapitalinstrumente und Verbindlichkeiten
 
 (1) Vor der Anwendung des Instruments der Beteiligung der Inhaber relevanter Kapitalinstrumente oder des Instruments der Gläubigerbeteiligung legt die Abwicklungsbehörde auf Grundlage der gemäß § 69 vorgenommenen Bewertung folgende Beträge fest:
 
-1. den Gesamtbetrag der relevanten Kapitalinstrumente und berücksichtigungsfähigen Verbindlichkeiten nach § 65 Absatz 4 oder bail-in-fähigen Verbindlichkeiten des Instituts oder des gruppenangehörigen Unternehmens, die herabzuschreiben sind, um a)sicherzustellen, dass der Nettovermögenswert des Instituts oder des gruppenangehörigen Unternehmens gleich null ist, oderb)im Fall eines drohenden Verlustes sicherzustellen, dass der Nettovermögenswert null nicht unterschreitet, und sicherzustellen, dass der Nettovermögenswert des Instituts oder des gruppenangehörigen Unternehmens gleich null ist, oder im Fall eines drohenden Verlustes sicherzustellen, dass der Nettovermögenswert null nicht unterschreitet, und
+1. den Gesamtbetrag der relevanten Kapitalinstrumente und berücksichtigungsfähigen Verbindlichkeiten nach § 65 Absatz 4 oder bail-in-fähigen Verbindlichkeiten des Instituts oder des gruppenangehörigen Unternehmens, die herabzuschreiben sind, um
 
-2. den Gesamtbetrag der relevanten Kapitalinstrumente und berücksichtigungsfähigen Verbindlichkeiten nach § 65 Absatz 4 oder bail-in-fähigen Verbindlichkeiten des Instituts oder des gruppenangehörigen Unternehmens, die in Anteile oder andere Instrumente des harten Kernkapitals am Institut oder am gruppenangehörigen Unternehmen umzuwandeln sind, um a)die erforderliche Quote für das harte Kernkapital des Instituts oder gruppenangehörigen Unternehmens wiederherzustellen oderb)die erforderliche Quote für das harte Kernkapital des Brückeninstituts zu erreichen. die erforderliche Quote für das harte Kernkapital des Instituts oder gruppenangehörigen Unternehmens wiederherzustellen oder die erforderliche Quote für das harte Kernkapital des Brückeninstituts zu erreichen.
+a) sicherzustellen, dass der Nettovermögenswert des Instituts oder des gruppenangehörigen Unternehmens gleich null ist, oder
+
+b) im Fall eines drohenden Verlustes sicherzustellen, dass der Nettovermögenswert null nicht unterschreitet, und
+
+2. den Gesamtbetrag der relevanten Kapitalinstrumente und berücksichtigungsfähigen Verbindlichkeiten nach § 65 Absatz 4 oder bail-in-fähigen Verbindlichkeiten des Instituts oder des gruppenangehörigen Unternehmens, die in Anteile oder andere Instrumente des harten Kernkapitals am Institut oder am gruppenangehörigen Unternehmen umzuwandeln sind, um
+
+a) die erforderliche Quote für das harte Kernkapital des Instituts oder gruppenangehörigen Unternehmens wiederherzustellen oder
+
+b) die erforderliche Quote für das harte Kernkapital des Brückeninstituts zu erreichen.
 
 (2) Sollte der Nettovermögenswert des Instituts oder des gruppenangehörigen Unternehmens vor der Anwendung des Instruments der Beteiligung der Inhaber relevanter Kapitalinstrumente oder des Instruments der Gläubigerbeteiligung bereits größer als null sein und drohen keine in Absatz 1 Nummer 1 Buchstabe b genannten Verluste, ordnet die Abwicklungsbehörde die Umwandlung gemäß § 89 Absatz 1 und § 90 Nummer 1 an.
 
@@ -2299,6 +2702,8 @@ Das Instrument der Gläubigerbeteiligung kann für folgende Zwecke eingesetzt we
 1. den Betrag, der zur Wiederherstellung oder, im Fall eines Brückeninstituts, zum Erreichen der erforderlichen Quote für das harte Kernkapital erforderlich ist,
 
 2. erforderlichenfalls einen zusätzlichen Betrag, um ein ausreichendes Marktvertrauen in das in Abwicklung befindliche Institut oder gruppenangehörige Unternehmen oder das Brückeninstitut sicherzustellen und es in die Lage zu versetzen, über einen Zeitraum von mindestens einem Jahr die Zulassungsvoraussetzungen weiterhin zu erfüllen und die Tätigkeiten, für die es im Rahmen der Richtlinie 2013/36/EU oder der Richtlinie 2014/65/EU zugelassen ist, fortzuführen.
+
+Etwaige Kapitalzuführungen durch den Restrukturierungsfonds an das Brückeninstitut nach § 7 des Restrukturierungsfondsgesetzes sind zu berücksichtigen.
 
 (4) Im Fall von § 65 Absatz 1 Satz 1 Nummer 1 wird ein von einem Tochterunternehmen ausgegebenes relevantes Kapitalinstrument oder eine berücksichtigungsfähige Verbindlichkeit nach § 65 Absatz 4 nicht zu einem höheren Betrag oder zu ungünstigeren Bedingungen herabgeschrieben oder umgewandelt, als gleichrangige relevante Kapitalinstrumente oder eine berücksichtigungsfähige Verbindlichkeit nach § 65 Absatz 4 auf der Ebene des Mutterunternehmens.
 
@@ -2319,6 +2724,8 @@ Das Instrument der Gläubigerbeteiligung kann für folgende Zwecke eingesetzt we
 3. Instrumente des Ergänzungskapitals,
 
 4. berücksichtigungsfähige Verbindlichkeiten nach § 65 Absatz 4 sowie bail-in-fähige Verbindlichkeiten.
+
+Dabei wird eine der in Satz 1 Nummer 2 bis 4 genannten Kategorien erst herangezogen, wenn durch Maßnahmen der Abwicklungsbehörde in der jeweils vorhergehenden Kategorie der betreffende nach § 96 Absatz 1 festgelegte Betrag nicht erreicht wurde. Innerhalb der berücksichtigungsfähigen Verbindlichkeiten nach § 65 Absatz 4 und bail‑in-fähigen Verbindlichkeiten gilt Satz 1 entsprechend für den Rang, den die Verbindlichkeiten als Insolvenzforderungen eingenommen hätten.
 
 (2) Bei der Anwendung des Instruments der Beteiligung der Inhaber relevanter Kapitalinstrumente oder des Instruments der Gläubigerbeteiligung weist die Abwicklungsbehörde die Verluste, die in dem betreffenden nach § 96 Absatz 1 festgelegten Betrag ausgedrückt sind, unter Beachtung der Haftungskaskade gleichmäßig den Anteilen oder anderen Instrumenten des harten Kernkapitals, des zusätzlichen Kernkapitals oder des Ergänzungskapitals sowie den berücksichtigungsfähigen Verbindlichkeiten nach § 65 Absatz 4 und bail-in-fähigen Verbindlichkeiten gleichen Ranges zu. Zu diesem Zweck schreibt sie den Nennwert dieser Anteile und den Nennwert oder den noch ausstehenden Restbetrag der anderen Kapitalinstrumente und berücksichtigungsfähigen Verbindlichkeiten nach § 65 Absatz 4 oder dieser bail-in-fähigen Verbindlichkeiten im gleichen Umfang proportional zu ihrem Nennwert herab oder wandelt sie diese im gleichen Umfang proportional zu ihrem Nennwert um. Satz 1 gilt nicht, wenn eine andere Verlustverteilung innerhalb von Verbindlichkeiten des gleichen Ranges gemäß § 92 Absatz 1 zulässig ist.
 
@@ -2373,6 +2780,8 @@ Das Instrument der Gläubigerbeteiligung kann für folgende Zwecke eingesetzt we
 (6) Nach Abschluss ihrer Beurteilung teilt die Aufsichtsbehörde der Abwicklungsbehörde und dem Erwerber unverzüglich schriftlich mit, ob sie nach § 2c des Kreditwesengesetzes den Erwerb untersagt. Untersagt die Aufsichtsbehörde den Erwerb, so kann die Abwicklungsbehörde von dem Erwerber verlangen, die aufgrund der Anwendung des Instruments der Beteiligung der relevanten Kapitalinstrumente oder des Instruments der Gläubigerbeteiligung erworbene Beteiligung innerhalb einer von der Abwicklungsbehörde festgelegten Veräußerungsfrist unter Berücksichtigung der herrschenden Marktbedingungen zu veräußern. Bis zum Ende der Veräußerungsfrist nach Satz 2 gilt Absatz 5 Nummer 2 und 3 entsprechend.
 
 (7) Nach Absatz 5 Nummer 2 auf die Abwicklungsbehörde übergegangene Stimmrechte gehen mit Ablauf der Untersagungsfrist oder mit Zustimmung der Aufsichtsbehörde vollständig auf den Erwerber über.
+
+> (+++ § 100 Abs. 6: Zur Anwendung vgl. § 121 Abs. 3 +++)
 
 ### § 101 — Abwicklungsbefugnisse bei Anwendung des Instruments der Beteiligung der Inhaber relevanter Kapitalinstrumente und des Instruments der Gläubigerbeteiligung
 
@@ -2462,7 +2871,11 @@ Bei Anwendung des Instruments der Beteiligung der Inhaber relevanter Kapitalinst
 
 (1) Liegen die Abwicklungsvoraussetzungen gemäß § 62 oder § 64 vor, kann die Abwicklungsbehörde nach Maßgabe der §§ 108 bis 137 in der Abwicklungsanordnung anordnen, dass
 
-1. die von einem in Abwicklung befindlichen Institut oder gruppenangehörigen Unternehmen ausgegebenen Anteile oder ein Teil oder die Gesamtheit des Vermögens eines in Abwicklung befindlichen Instituts oder gruppenangehörigen Unternehmens einschließlich seiner Verbindlichkeiten übertragen werden auf a)einen Dritten (Instrument der Unternehmensveräußerung) oderb)ein Brückeninstitut (Instrument der Übertragung auf ein Brückeninstitut), einen Dritten (Instrument der Unternehmensveräußerung) oder ein Brückeninstitut (Instrument der Übertragung auf ein Brückeninstitut),
+1. die von einem in Abwicklung befindlichen Institut oder gruppenangehörigen Unternehmen ausgegebenen Anteile oder ein Teil oder die Gesamtheit des Vermögens eines in Abwicklung befindlichen Instituts oder gruppenangehörigen Unternehmens einschließlich seiner Verbindlichkeiten übertragen werden auf
+
+a) einen Dritten (Instrument der Unternehmensveräußerung) oder
+
+b) ein Brückeninstitut (Instrument der Übertragung auf ein Brückeninstitut),
 
 2. ein Teil oder die Gesamtheit des Vermögens eines in Abwicklung befindlichen Instituts oder gruppenangehörigen Unternehmens einschließlich seiner Verbindlichkeiten auf eine Vermögensverwaltungsgesellschaft übertragen wird (Instrument der Übertragung auf eine Vermögensverwaltungsgesellschaft).
 
@@ -2500,6 +2913,8 @@ Liegen die Abwicklungsvoraussetzungen gemäß § 62 oder § 64 vor, können das 
 
 5. Verbindlichkeiten aus umlaufenden gedeckten Schuldverschreibungen einschließlich von in Deckung befindlichen Derivategeschäften im Sinne des § 4 Absatz 3 Satz 2 des Pfandbriefgesetzes und die in das zugehörige Deckungsregister eingetragenen Deckungswerte.
 
+(4) Bei Systemen im Sinne des § 1 Absatz 16 des Kreditwesengesetzes berechtigt eine Übertragung von Übertragungsgegenständen nicht zu einem Widerruf von Übertragungsaufträgen im Sinne des Artikels 5 der Richtlinie 98/26/EG; die Übertragung lässt die rechtliche Verbindlichkeit von Übertragungsaufträgen und Aufrechnungen gemäß den Artikeln 3 und 5 der Richtlinie 98/26/EG, die Verwendung von Guthaben, Wertpapieren oder Kreditfazilitäten im Sinne von Artikel 4 der Richtlinie 98/26/EG und den Schutz dinglicher Sicherheiten im Sinne von Artikel 9 der Richtlinie 98/26/EG unberührt.
+
 ### § 111 — Bewertung von Angeboten; Gegenleistung; Ausgleichsverbindlichkeit
 
 (1) Im Fall des § 107 Absatz 1 Nummer 1 Buchstabe a dient der Wert der Übertragungsgegenstände auf der Grundlage der Bewertung nach § 69 der Abwicklungsbehörde als Grundlage für die Bewertung der Angebote, die im Rahmen eines Vermarktungsprozesses nach § 126 Absatz 1 und 2 oder bei Verzicht auf einen Vermarktungsprozess nach Maßgabe von § 126 Absatz 3 außerhalb eines solchen Vermarktungsprozesses eingehen.
@@ -2532,9 +2947,19 @@ Liegen die Abwicklungsvoraussetzungen gemäß § 62 oder § 64 vor, können das 
 
 (2) Die Abwicklungsanordnung hat folgende Wirkungen:
 
-1. in Bezug auf den übertragenden Rechtsträger gelten a)Verfahrensschritte, die nach den allgemeinen Vorschriften einzuhalten oder vertraglich vereinbart sind, insbesondere Beschlüsse einer Haupt-, General- oder Gläubigerversammlung oder anderer Gremien, als ersetzt;b)gesetzlich geforderte oder vertraglich vereinbarte Beteiligungs- und Zustimmungserfordernisse als erfüllt und Übertragungshindernisse als beseitigt; die §§ 118 bis 122 bleiben unberührt; Verfahrensschritte, die nach den allgemeinen Vorschriften einzuhalten oder vertraglich vereinbart sind, insbesondere Beschlüsse einer Haupt-, General- oder Gläubigerversammlung oder anderer Gremien, als ersetzt; gesetzlich geforderte oder vertraglich vereinbarte Beteiligungs- und Zustimmungserfordernisse als erfüllt und Übertragungshindernisse als beseitigt; die §§ 118 bis 122 bleiben unberührt;
+1. in Bezug auf den übertragenden Rechtsträger gelten
 
-2. in Bezug auf die Übertragung von Übertragungsgegenständen a)sind Register-, Grundbuch- und sonstige Eintragungen oder Umschreibungen für den Rechtsübergang nicht konstitutiv;b)werden Urkunden, insbesondere Globalurkunden, entsprechend umgestaltet; sie können ausgetauscht oder berichtigt werden;c)ist die Einhaltung außerhalb dieses Gesetzes geregelter oder vertraglich vereinbarter Formvorschriften oder sonstiger allgemeiner Vorschriften nicht erforderlich. sind Register-, Grundbuch- und sonstige Eintragungen oder Umschreibungen für den Rechtsübergang nicht konstitutiv; werden Urkunden, insbesondere Globalurkunden, entsprechend umgestaltet; sie können ausgetauscht oder berichtigt werden; ist die Einhaltung außerhalb dieses Gesetzes geregelter oder vertraglich vereinbarter Formvorschriften oder sonstiger allgemeiner Vorschriften nicht erforderlich.
+a) Verfahrensschritte, die nach den allgemeinen Vorschriften einzuhalten oder vertraglich vereinbart sind, insbesondere Beschlüsse einer Haupt-, General- oder Gläubigerversammlung oder anderer Gremien, als ersetzt;
+
+b) gesetzlich geforderte oder vertraglich vereinbarte Beteiligungs- und Zustimmungserfordernisse als erfüllt und Übertragungshindernisse als beseitigt; die §§ 118 bis 122 bleiben unberührt;
+
+2. in Bezug auf die Übertragung von Übertragungsgegenständen
+
+a) sind Register-, Grundbuch- und sonstige Eintragungen oder Umschreibungen für den Rechtsübergang nicht konstitutiv;
+
+b) werden Urkunden, insbesondere Globalurkunden, entsprechend umgestaltet; sie können ausgetauscht oder berichtigt werden;
+
+c) ist die Einhaltung außerhalb dieses Gesetzes geregelter oder vertraglich vereinbarter Formvorschriften oder sonstiger allgemeiner Vorschriften nicht erforderlich.
 
 (3) Die Mitwirkung der Mitglieder der Leitungs- und Aufsichtsorgane bei der Vorbereitung und Durchführung der Übertragung stellt gegenüber dem übertragenden Rechtsträger und seinen Anteilsinhabern keine Pflichtwidrigkeit dar.
 
@@ -2608,8 +3033,6 @@ Liegen die Abwicklungsvoraussetzungen gemäß § 62 oder § 64 vor, können das 
 
 (3) Die Befugnisse der Aufsichtsbehörde nach § 2c Absatz 2 des Kreditwesengesetzes bleiben unberührt. Untersagt die Aufsichtsbehörde die Ausübung der Stimmrechte, so kann die Abwicklungsbehörde von dem übernehmenden Rechtsträger verlangen, die nach § 107 übertragene Beteiligung innerhalb einer von der Abwicklungsbehörde festgelegten Veräußerungsfrist unter Berücksichtigung der herrschenden Marktbedingungen zu veräußern.
 
-> (+++ § 120 Abs. 3: Zur Anwendung vgl. § 121 Abs. 3 Satz 2 +++)
-
 ### § 121 — Erlaubnisverfahren in anderen Mitgliedstaaten und Drittstaaten
 
 (1) Erfordert die Anwendung eines der Abwicklungsinstrumente nach § 107 nach Einschätzung der Abwicklungsbehörde die Durchführung eines nicht inländischen Zulassungs-, Erlaubnis- oder Genehmigungsverfahrens, insbesondere eines Wettbewerbs- oder Beihilfeverfahrens, so
@@ -2670,6 +3093,14 @@ Liegen die Abwicklungsvoraussetzungen gemäß § 62 oder § 64 vor, können das 
 
 3. Auszahlungen an Gläubiger untersagen, solange deren Ansprüche auf Grund einer Nachrangabrede nach einer hypothetischen Rückführung der Unterstützungsleistung nicht zu bedienen wären.
 
+Als Auszahlung im Sinne des Satzes 1 gelten auch die Kündigung oder der Rückerwerb der betroffenen Eigenmittelbestandteile und Schuldtitel sowie bilanzielle Maßnahmen, die zur Folge haben, dass die nach Satz 1 Nummer 2 maßgeblichen Kenngrößen erreicht werden. Wird eine Auszahlung nach Satz 1 Nummer 2 untersagt, gelten die einschlägigen Kenngrößen als nicht erreicht. Satz 1 gilt nicht
+
+1. für Ausschüttungen auf Anteile, die dem Restrukturierungsfonds oder dem Finanzmarktstabilisierungsfonds im Zusammenhang mit einer Unterstützungsleistung gewährt wurden, und
+
+2. für Zahlungen auf Forderungen des Restrukturierungsfonds, die im Zusammenhang mit der staatlichen Unterstützungsleistung entstanden sind.
+
+Absatz 2 Satz 3 gilt entsprechend. Den Unterstützungsleistungen durch den Restrukturierungsfonds steht die für die Beseitigung der Bestandsgefährdung oder zum Erreichen des jeweiligen Maßnahmenziels erforderliche Zuführung von Eigenmitteln oder Liquidität durch private Dritte gleich.
+
 ## Unterabschnitt 2: Besondere Vorschriften für das Instrument der Unternehmensveräußerung
 
 ### § 126 — Vermarktungsprozess; Verordnungsermächtigung
@@ -2687,6 +3118,8 @@ Liegen die Abwicklungsvoraussetzungen gemäß § 62 oder § 64 vor, können das 
 4. es ist der Notwendigkeit einer raschen Durchführung der Abwicklungsmaßnahme Rechnung zu tragen;
 
 5. es ist eine möglichst hohe Gegenleistung für die betroffenen Übertragungsgegenstände anzustreben.
+
+Vorbehaltlich des Satzes 1 Nummer 2 kann die Abwicklungsbehörde gezielt an bestimmte potentielle Erwerber herantreten. Stellt die Vermarktungsabsicht eine Insiderinformation dar, kann eine Veröffentlichung nach Artikel 17 Absatz 1 der Verordnung (EU) Nr. 596/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 über Marktmissbrauch (Marktmissbrauchsverordnung) und zur Aufhebung der Richtlinie 2003/6/EG des Europäischen Parlaments und des Rates und der Richtlinien 2003/124/EG, 2003/125/EG und 2004/72/EG der Kommission (ABl. L 173 vom 12.6.2014, S. 1) in der jeweils geltenden Fassung nach Maßgabe von Artikel 17 Absatz 4 oder Absatz 5 der Verordnung (EU) Nr. 596/2014 aufgeschoben werden.
 
 (3) Abweichend von Absatz 1 kann die Abwicklungsbehörde das Instrument der Unternehmensveräußerung anwenden, ohne einen Vermarktungsprozess durchzuführen, wenn sie zu der Einschätzung gelangt, dass die Einhaltung der Anforderungen an den Vermarktungsprozess wahrscheinlich die Effektivität des Instruments der Unternehmensveräußerung und damit das Erreichen eines oder mehrerer Abwicklungsziele beeinträchtigt.
 
@@ -2728,6 +3161,8 @@ Liegen die Abwicklungsvoraussetzungen gemäß § 62 oder § 64 vor, können das 
 
 4. die Geschäftsorganisation im Sinne des § 25a des Kreditwesengesetzes.
 
+Die Abwicklungsbehörde kann die Einwilligung versagen, wenn dies die Erreichung der Abwicklungsziele fördert.
+
 (3) Das Brückeninstitut ist mit dem Ziel zu betreiben,
 
 1. den Zugang zu kritischen Funktionen zu erhalten und
@@ -2741,6 +3176,8 @@ Liegen die Abwicklungsvoraussetzungen gemäß § 62 oder § 64 vor, können das 
 2. alle oder weitgehend alle Vermögenswerte, Rechte oder Verbindlichkeiten des Brückeninstituts an einen Dritten veräußert werden oder
 
 3. die in den Nummern 1 und 2 genannten Ergebnisse nicht innerhalb von zwei Jahren ab dem Zeitpunkt, zu dem die letzte Übertragung nach § 107 Absatz 1 Nummer 1 Buchstabe b auf das Brückeninstitut erfolgt ist, eintreten.
+
+Die Abwicklungsbehörde kann die Frist nach Satz 1 Nummer 3 auch mehrfach jeweils um ein Jahr verlängern, wenn sie Grund zu der Annahme hat, dass sich durch die Verlängerung eines der in Satz 1 Nummer 1 und 2 genannten Ergebnisse besser erreichen lässt oder wenn eine Verlängerung erforderlich ist, um die Fortführung wesentlicher Bank- oder Finanzdienstleistungen zu gewährleisten. Die Entscheidung nach Satz 2 ist zu begründen und muss eine detaillierte Beurteilung der Lage, einschließlich der Marktbedingungen und -aussichten enthalten, die die Entscheidung rechtfertigen.
 
 (5) Stellt die Abwicklungsbehörde nach Absatz 4 Satz 1 Nummer 2 oder 3 fest, dass ein Rechtsträger seine Eigenschaft als Brückeninstitut verliert, stellt die Abwicklungsbehörde bei Vorliegen eines Insolvenzgrundes unverzüglich einen Antrag auf Eröffnung des Insolvenzverfahrens über das verbleibende Vermögen des Brückeninstituts. § 46b Absatz 1 Satz 4 des Kreditwesengesetzes gilt mit der Maßgabe, dass an die Stelle der Bundesanstalt die Abwicklungsbehörde tritt. Liegt im Fall des Satzes 1 kein Insolvenzgrund vor, veranlasst die Abwicklungsbehörde die Liquidation des Brückeninstituts.
 
@@ -2773,6 +3210,8 @@ Liegen die Abwicklungsvoraussetzungen gemäß § 62 oder § 64 vor, können das 
 1. die Möglichkeit einer solchen Rückübertragungsanordnung in der Abwicklungsanordnung in Bezug auf diese Übertragungsgegenstände ausdrücklich vorgesehen ist oder
 
 2. sich herausgestellt hat, dass die betroffenen Gegenstände tatsächlich nicht zu den in der Abwicklungsanordnung genannten Gattungen von übertragenen Gegenständen gehören.
+
+In der Abwicklungsanordnung ist die Möglichkeit einer Rückübertragungsanordnung nach Satz 1 Nummer 1 zu befristen und sind die Voraussetzungen einer Rückübertragung näher zu bestimmen.
 
 (2) Die Abwicklungsbehörde kann anordnen, dass Gegenstände, die nach § 107 Absatz 1 Nummer 1 Buchstabe b auf ein Brückeninstitut übertragen wurden, mit Einwilligung des übernehmenden Rechtsträgers auf einen Dritten übertragen werden (Anschlussübertragungsanordnung). Die Abwicklungsbehörde berücksichtigt dabei bereits getätigte Rechtsgeschäfte sowie die Auswirkungen, die eine Anschlussübertragungsanordnung auf die Situation des Brückeninstituts, insbesondere seine Stellung am Markt, haben kann. Die §§ 109 und 113 bis 115 sind entsprechend anzuwenden; an die Stelle der in § 115 Absatz 1 Satz 2 genannten Unterlagen tritt eine Ausfertigung der Anschlussübertragungsanordnung.
 
@@ -2828,9 +3267,19 @@ Werden alle oder einzelne Vermögenswerte, Verbindlichkeiten und Rechtsverhältn
 
 (1) Die Abwicklungsanordnung muss mindestens die folgenden Angaben enthalten:
 
-1. den Namen oder die Firma und den Sitz a)des abzuwickelnden Instituts oder gruppenangehörigen Unternehmens undb)bei Anwendung eines der Abwicklungsinstrumente nach § 107 des übertragenden Rechtsträgers sowie des übernehmenden Rechtsträgers; des abzuwickelnden Instituts oder gruppenangehörigen Unternehmens und bei Anwendung eines der Abwicklungsinstrumente nach § 107 des übertragenden Rechtsträgers sowie des übernehmenden Rechtsträgers;
+1. den Namen oder die Firma und den Sitz
 
-2. Angaben zu den eingesetzten Abwicklungsinstrumenten, insbesondere a)die Angabe der übertragenen Gegenstände im Fall des § 107 undb)die Angabe der betroffenen Kapitalinstrumente und Verbindlichkeiten in den Fällen der §§ 89 und 90;eine gattungsmäßige Bezeichnung reicht jeweils aus; die Angabe der übertragenen Gegenstände im Fall des § 107 und die Angabe der betroffenen Kapitalinstrumente und Verbindlichkeiten in den Fällen der §§ 89 und 90;
+a) des abzuwickelnden Instituts oder gruppenangehörigen Unternehmens und
+
+b) bei Anwendung eines der Abwicklungsinstrumente nach § 107 des übertragenden Rechtsträgers sowie des übernehmenden Rechtsträgers;
+
+2. Angaben zu den eingesetzten Abwicklungsinstrumenten, insbesondere
+
+a) die Angabe der übertragenen Gegenstände im Fall des § 107 und
+
+b) die Angabe der betroffenen Kapitalinstrumente und Verbindlichkeiten in den Fällen der §§ 89 und 90;
+
+eine gattungsmäßige Bezeichnung reicht jeweils aus;
 
 3. den Abwicklungsstichtag;
 
@@ -2849,6 +3298,8 @@ Werden alle oder einzelne Vermögenswerte, Verbindlichkeiten und Rechtsverhältn
 2. Angaben zur Bestimmung des Werts der Gesamtheit der Übertragungsgegenstände zum Zeitpunkt des § 114, insbesondere hinsichtlich der Bestimmung von Ausstattung und Anzahl der als Gegenleistung gewährten Anteile, und
 
 3. Angaben zu den Methoden und den Annahmen, die der Bestimmung des Werts nach Nummer 2 zugrunde gelegt wurden.
+
+Besteht die Gegenleistung aus Schuldtiteln des übernehmenden Rechtsträgers, gilt Satz 1 entsprechend. Besteht die Gegenleistung aus einer Geldleistung, ist anstelle der Angaben nach Satz 1 der Umfang der zu gewährenden Geldleistung anzugeben. Ist eine Ausgleichsverbindlichkeit vorgesehen, ist anstelle der Angaben nach Satz 1 der Betrag des Ausgleichs anzugeben. Wird eine vorläufige Gegenleistung oder Ausgleichsverbindlichkeit festgesetzt, ist anstelle der Angaben nach Satz 1 Nummer 2 und 3 auf die Vorläufigkeit und auf das Verfahren zur Bestimmung der endgültigen Gegenleistung oder Ausgleichsverbindlichkeit hinzuweisen.
 
 (3) Sieht die Abwicklungsanordnung die Anwendung des Instruments der Beteiligung der Inhaber relevanter Kapitalinstrumente oder des Instruments der Gläubigerbeteiligung vor, muss sie mindestens folgende Angaben enthalten:
 
@@ -2912,6 +3363,8 @@ Werden alle oder einzelne Vermögenswerte, Verbindlichkeiten und Rechtsverhältn
 
 2. das betroffene Einlagensicherungssystem.
 
+Die Abwicklungsbehörde erlässt Abwicklungsmaßnahmen mit unmittelbaren finanziellen Auswirkungen oder systemischen Auswirkungen nur mit Zustimmung des Bundesministeriums der Finanzen.
+
 (2) Die Abwicklungsbehörde informiert die folgenden Stellen über die Vornahme einer Abwicklungsmaßnahme:
 
 1. die Deutsche Bundesbank,
@@ -2967,6 +3420,8 @@ Die Abwicklungsbehörde soll bei dem Institut oder dem gruppenangehörigen Unter
 2. Eigentum des betreffenden Instituts oder gruppenangehörigen Unternehmens zu erlangen, Kontrolle darüber auszuüben oder Ansprüche aus einer Sicherheit geltend zu machen und
 
 3. etwaige vertragliche Rechte des betreffenden Instituts oder gruppenangehörigen Unternehmens zu beeinträchtigen.
+
+Dies gilt nur, wenn die Hauptleistungspflichten aus dem Vertrag, einschließlich Zahlungs- und Leistungspflichten, und die Pflicht zur Stellung von Sicherheiten weiterhin erfüllt werden. Absatz 1 Satz 2 gilt entsprechend.
 
 (4) Die in Absatz 3 Satz 1 genannten Rechte können ausgeübt werden, wenn die Rechte auf Grund eines anderen Ereignisses als einer Krisenpräventionsmaßnahme, einer Krisenmanagementmaßnahme oder einem unmittelbar mit der Anwendung einer solchen Maßnahme verbundenen Ereignis entstanden sind.
 
@@ -3050,6 +3505,8 @@ Ansprüche aus einem Sozialplan, der nach dem Zeitpunkt des § 138 Absatz 3 Satz
 
 7. Angaben zu den Rechten, die den Inhabern besonderer Rechte wie Anteile ohne Stimmrecht, Vorzugsaktien, Mehrstimmrechtsaktien, Schuldverschreibungen und Genussrechte in dem Rechtsträger gewährt werden.
 
+Die Anteile und Rechte nach Satz 1 Nummer 4 und 6 entsprechen den bisherigen Berechtigungen, sofern sie nicht Veränderungen auf Grund der Anwendung der Abwicklungsinstrumente Rechnung tragen.
+
 (2) Der Formwechsel wird mit der öffentlichen Bekanntgabe der Abwicklungsanordnung nach § 137 wirksam. Die Bekanntgabe der Anordnung hat insbesondere folgende Wirkungen:
 
 1. der formwechselnde Rechtsträger besteht in der neuen Rechtsform weiter;
@@ -3059,6 +3516,8 @@ Ansprüche aus einem Sozialplan, der nach dem Zeitpunkt des § 138 Absatz 3 Satz
 3. die Inhaber besonderer Rechte wie Anteile ohne Stimmrecht, Vorzugsaktien, Mehrstimmrechtsaktien, Schuldverschreibungen und Genussrechte haben einen Anspruch auf Gewährung gleichwertiger Rechte gegenüber dem Rechtsträger neuer Rechtsform;
 
 4. Rechte Dritter an den Anteilen oder Mitgliedschaften des formwechselnden Rechtsträgers bestehen als Rechte an den an ihre Stelle tretenden Anteilen des Rechtsträgers neuer Rechtsform weiter; insbesondere besteht die Mitgliedschaft des formwechselnden Rechtsträgers in Einlagensicherungssystemen fort und kann seitens der Einlagensicherungssysteme nicht infolge des Formwechsels beendet werden.
+
+Die Befugnisse nach diesem Gesetz zur Beschränkung von Anteilen oder von sonstigen Rechten am formwechselnden Rechtsträger bleiben unberührt. Ihre Ausübung kann mit der Anordnung des Formwechsels verbunden werden. Der Formwechsel berührt nicht die zum Zeitpunkt des Formwechsels fälligen Ansprüche der Gläubiger des formwechselnden Instituts oder gruppenangehörigen Unternehmens gegen einen seiner Gesellschafter aus Verbindlichkeiten des formwechselnden Instituts oder gruppenangehörigen Unternehmens, für die dieser zum Zeitpunkt des Formwechsels persönlich haftet.
 
 (3) Der Formwechsel und die sonstigen mit der Anordnung verbundenen eintragungspflichtigen Tatsachen und Rechtsverhältnisse sind unter Bezugnahme auf die Anordnung gemäß Absatz 1 in die entsprechenden Register einzutragen. Die Abwicklungsbehörde hat dem Registergericht für die Eintragung unverzüglich die Anordnung gemäß Absatz 1 einzureichen.
 
@@ -3106,9 +3565,23 @@ Der Ausgleich des Differenzbetrags nach Artikel 62 der Verordnung (EU) 2021/23 s
 
 (1) Die Abwicklungsanordnung muss mindestens enthalten:
 
-1. den Namen oder die Firma und den Sitz a)der abzuwickelnden zentralen Gegenpartei,b)bei Anwendung eines der Abwicklungsinstrumente nach Artikel 40 oder Artikel 42 der Verordnung (EU) 2021/23 des übertragenden Rechtsträgers sowie des übernehmenden Rechtsträgers; der abzuwickelnden zentralen Gegenpartei, bei Anwendung eines der Abwicklungsinstrumente nach Artikel 40 oder Artikel 42 der Verordnung (EU) 2021/23 des übertragenden Rechtsträgers sowie des übernehmenden Rechtsträgers;
+1. den Namen oder die Firma und den Sitz
 
-2. Angaben zu den eingesetzten Abwicklungsinstrumenten, insbesondere a)die Angabe der zu übertragenden Gegenstände in den Fällen der Artikel 40 und 42 der Verordnung (EU) 2021/23,b)die Angabe der betroffenen Kontrakte und Sicherheiten in den Fällen der Artikel 29 und 30 der Verordnung (EU) 2021/23,c)die Angabe zu der Gesamthöhe des Abwicklungsbarmittelabrufs im Falle des Artikels 31 der Verordnung (EU) 2021/23 undd)die Angabe der betroffenen Eigentumstitel und Schuldtitel oder anderer unbesicherter Verbindlichkeiten im Fall des Artikels 32 der Verordnung (EU) 2021/23,wobei eine gattungsmäßige Bezeichnung jeweils ausreicht; die Angabe der zu übertragenden Gegenstände in den Fällen der Artikel 40 und 42 der Verordnung (EU) 2021/23, die Angabe der betroffenen Kontrakte und Sicherheiten in den Fällen der Artikel 29 und 30 der Verordnung (EU) 2021/23, die Angabe zu der Gesamthöhe des Abwicklungsbarmittelabrufs im Falle des Artikels 31 der Verordnung (EU) 2021/23 und die Angabe der betroffenen Eigentumstitel und Schuldtitel oder anderer unbesicherter Verbindlichkeiten im Fall des Artikels 32 der Verordnung (EU) 2021/23,
+a) der abzuwickelnden zentralen Gegenpartei,
+
+b) bei Anwendung eines der Abwicklungsinstrumente nach Artikel 40 oder Artikel 42 der Verordnung (EU) 2021/23 des übertragenden Rechtsträgers sowie des übernehmenden Rechtsträgers;
+
+2. Angaben zu den eingesetzten Abwicklungsinstrumenten, insbesondere
+
+a) die Angabe der zu übertragenden Gegenstände in den Fällen der Artikel 40 und 42 der Verordnung (EU) 2021/23,
+
+b) die Angabe der betroffenen Kontrakte und Sicherheiten in den Fällen der Artikel 29 und 30 der Verordnung (EU) 2021/23,
+
+c) die Angabe zu der Gesamthöhe des Abwicklungsbarmittelabrufs im Falle des Artikels 31 der Verordnung (EU) 2021/23 und
+
+d) die Angabe der betroffenen Eigentumstitel und Schuldtitel oder anderer unbesicherter Verbindlichkeiten im Fall des Artikels 32 der Verordnung (EU) 2021/23,
+
+wobei eine gattungsmäßige Bezeichnung jeweils ausreicht;
 
 3. den Abwicklungsstichtag;
 
@@ -3198,7 +3671,11 @@ Wenn die Abwicklungsbehörde oder andere nach diesem Gesetz zuständige Behörde
 
 6. einen angemessenen Ausgleich der Interessen der Mitgliedstaaten beachten sowie eine Beeinträchtigung oder einen unangemessenen Schutz der Interessen bestimmter Mitgliedstaaten und eine nicht gerechtfertigte ungleiche Verteilung der Lasten auf die Mitgliedstaaten vermeiden;
 
-7. wenn gemäß diesem Gesetz eine Verpflichtung besteht, vor einer Entscheidung oder einer Maßnahme eine Behörde zu konsultieren, diese Behörde zumindest zu denjenigen Aspekten der vorgeschlagenen Entscheidung oder Maßnahme konsultieren, die Auswirkungen hat oder wahrscheinlich haben wird auf a)das betroffene EU-Mutterunternehmen, Tochterunternehmen oder die betroffene Zweigstelle, für das oder die die betroffene Behörde zuständig ist, oderb)die Stabilität des betroffenen Mitgliedstaats; das betroffene EU-Mutterunternehmen, Tochterunternehmen oder die betroffene Zweigstelle, für das oder die die betroffene Behörde zuständig ist, oder die Stabilität des betroffenen Mitgliedstaats;
+7. wenn gemäß diesem Gesetz eine Verpflichtung besteht, vor einer Entscheidung oder einer Maßnahme eine Behörde zu konsultieren, diese Behörde zumindest zu denjenigen Aspekten der vorgeschlagenen Entscheidung oder Maßnahme konsultieren, die Auswirkungen hat oder wahrscheinlich haben wird auf
+
+a) das betroffene EU-Mutterunternehmen, Tochterunternehmen oder die betroffene Zweigstelle, für das oder die die betroffene Behörde zuständig ist, oder
+
+b) die Stabilität des betroffenen Mitgliedstaats;
 
 8. bei der Anwendung von Abwicklungsmaßnahmen die jeweiligen Abwicklungspläne befolgen, es sei denn, die zuständigen Abwicklungsbehörden kommen nach der Bewertung der Umstände des Einzelfalls zu dem Ergebnis, dass die Abwicklungsziele wirksamer durch Maßnahmen erreicht werden können, die nicht im Abwicklungsplan vorgesehen sind;
 
@@ -3231,6 +3708,8 @@ Die Abwicklungsbehörde ist für die Gruppenabwicklung eines Instituts oder eine
 8. der Koordinierung der Inanspruchnahme der jeweiligen Finanzierungsmechanismen;
 
 9. der Festlegung von Mindestanforderungen auf Gruppenebene und Einzelinstitutsebene gemäß den §§ 49 bis 50.
+
+Das Abwicklungskollegium berücksichtigt die Anpassungen der Übergangsregelungen von Artikel 45m der Richtlinie 2014/59/EU in der Fassung vom 27. November 2024, die gemäß Anhang IX Nummer 19b Buchstabe g des Abkommens über den Europäischen Wirtschaftsraum für die EFTA-Staaten nach Artikel 2 Buchstabe b des Abkommens über den Europäischen Wirtschaftsraum gelten.
 
 (2) Das Abwicklungskollegium kann auch als Diskussionsforum für alle Fragen im Zusammenhang mit der grenzüberschreitenden Gruppenabwicklung genutzt werden. Die Abwicklungsbehörde kann sich mit den anderen Mitgliedern eines Abwicklungskollegiums über die Sprache verständigen, in der die Zusammenarbeit erfolgen soll.
 
@@ -3297,6 +3776,8 @@ Die Abwicklungsbehörde ist für die Gruppenabwicklung eines Instituts oder eine
 2. EU-Mutterunternehmen, die in mindestens zwei Mitgliedstaaten niedergelassen sind, oder
 
 3. mindestens zwei Unionszweigstellen, die von mindestens zwei Mitgliedstaaten als bedeutend eingestuft werden,
+
+richtet die Abwicklungsbehörde mit den Abwicklungsbehörden der anderen Mitgliedstaaten, in denen diese Unternehmen niedergelassen sind oder sich diese Unionszweigstellen befinden, ein einziges europäisches Abwicklungskollegium ein.
 
 (2) Das europäische Abwicklungskollegium nimmt die in § 156 genannten Funktionen und Aufgaben in Bezug auf die in Absatz 1 genannten Unternehmen und, soweit diese Aufgaben von Bedeutung sind, auch in Bezug auf die Unionszweigstellen wahr. Zu den Aufgaben zählt auch die Festlegung der Mindestanforderung an Eigenmittel und berücksichtigungsfähige Verbindlichkeiten gemäß den §§ 49 bis 50. Bei der Festlegung der Mindestanforderung an Eigenmittel und berücksichtigungsfähige Verbindlichkeiten berücksichtigt die Abwicklungsbehörde gegebenenfalls die von den Abwicklungsbehörden von Drittstaaten festgelegte globale Abwicklungsstrategie. Sind Tochterunternehmen, die in der Europäischen Union niedergelassen sind, oder ein EU-Mutterunternehmen und seine Tochterinstitute gemäß der globalen Abwicklungsstrategie keine Abwicklungseinheiten und stimmen die Mitglieder des europäischen Abwicklungskollegiums dieser Strategie zu, so haben die Tochterunternehmen, die in der Union niedergelassen sind, oder auf konsolidierter Basis das EU-Mutterunternehmen den Anforderungen des § 49f Absatz 1 zu entsprechen, indem sie die in § 49f Absatz 2 Nummer 1 und 2 genannten Instrumente an das in einem Drittstaat niedergelassene Mutterunternehmen oder ihre im selben Drittstaat wie das Mutterunternehmen niedergelassene Tochterunternehmen oder andere Unternehmen unten den Bedingungen gemäß § 49f Absatz 2 Nummer 1 Buchstabe a und Nummer 3 ausgeben.
 
@@ -3420,6 +3901,8 @@ Die Abwicklungsbehörde führt alle Maßnahmen gemäß den §§ 161 bis 164 unve
 
 5. in Fällen, in denen ein im Inland niedergelassenes Institut mit einem Tochterinstitut oder einer bedeutenden Zweigniederlassung in einem anderen Mitgliedstaat ein Drittstaatstochterinstitut oder mehrere Drittstaatstochterinstitute oder eine oder mehrere Drittstaatszweigstellen unterhält, mit den jeweiligen Behörden der Drittstaaten, in denen diese Zweigniederlassungen niedergelassen sind.
 
+Die in diesem Absatz genannten Kooperationsvereinbarungen dürfen keine Bestimmungen in Bezug auf einzelne Institute enthalten.
+
 (3) In den in Absatz 2 genannten Kooperationsvereinbarungen werden die Verfahren und Modalitäten für den Austausch der erforderlichen Informationen und die Zusammenarbeit zwischen den beteiligten Behörden festgelegt im Hinblick auf die Wahrnehmung der folgenden Aufgaben sowie für die Ausübung der folgenden Befugnisse in Bezug auf die in Absatz 2 Satz 1 Nummer 1 bis 5 genannten Institute oder Gruppen, denen entsprechende Institute angehören:
 
 1. Ausarbeitung von Abwicklungsplänen im Einklang mit den §§ 40 bis 48 und den vergleichbaren Anforderungen nach dem Recht der jeweiligen Drittstaaten;
@@ -3462,17 +3945,27 @@ Die Abwicklungsbehörde führt alle Maßnahmen gemäß den §§ 161 bis 164 unve
 
 2. das Drittstaatsinstitut oder Mutterunternehmen über Vermögenswerte, Rechte oder Verbindlichkeiten verfügt, die in zwei oder mehreren Mitgliedstaaten belegen sind oder dem Recht dieser Mitgliedstaaten unterliegen.
 
+Hat sich das europäische Abwicklungskollegium in einer gemeinsamen Entscheidung auf die Anerkennung eines Drittstaatsabwicklungsverfahrens verständigt, so setzt die Abwicklungsbehörde dieses Drittstaatsabwicklungsverfahren, vorbehaltlich dessen Vereinbarkeit mit deutschem Recht sowie mit bestehenden zwischenstaatlichen Vereinbarungen mit dem jeweiligen Drittstaat, im Wege der Amtshilfe durch.
+
 (4) Liegt keine gemeinsame Entscheidung des europäischen Abwicklungskollegiums über die Anerkennung eines Drittstaatsabwicklungsverfahrens nach Absatz 2 vor, entscheidet die Abwicklungsbehörde für Tochterinstitute mit Sitz im Inland oder eine als bedeutend eingestufte inländische Unionszweigstelle sowie für Vermögenswerte, Rechte oder Verbindlichkeiten, die in Deutschland belegen sind oder deutschem Recht unterliegen, unter Berücksichtigung der Regelung des § 170 über die Anerkennung und Durchsetzung von Drittstaatsabwicklungsverfahren. Sie berücksichtigt dabei die Interessen der einzelnen Mitgliedstaaten, in denen ein Drittstaatsinstitut oder ein Mutterunternehmen tätig ist, sowie insbesondere mögliche Auswirkungen der Anerkennung und Durchsetzung von Drittstaatsabwicklungsverfahren auf andere Teile der Gruppe und auf die Finanzstabilität in den betroffenen Mitgliedstaaten.
 
 (5) Unter der Voraussetzung der Vereinbarkeit mit deutschem Recht sowie mit bestehenden zwischenstaatlichen Vereinbarungen mit dem jeweiligen Drittstaat ist die Abwicklungsbehörde nach Maßgabe des Absatzes 4 insbesondere berechtigt
 
-1. zur Ausübung der Abwicklungsbefugnisse gemäß Drittstaatsabwicklungsverfahren im Wege der Amtshilfe in Bezug auf a)Vermögenswerte eines Drittstaatsinstituts oder eines Mutterunternehmens, die sich im Inland befinden oder deutschem Recht unterliegen;b)Rechte oder Verbindlichkeiten eines Drittstaatsinstituts, die der Unionszweigstelle im Inland obliegen oder dem deutschen Recht unterliegen oder die im Inland einklagbare Forderungen begründen; Vermögenswerte eines Drittstaatsinstituts oder eines Mutterunternehmens, die sich im Inland befinden oder deutschem Recht unterliegen; Rechte oder Verbindlichkeiten eines Drittstaatsinstituts, die der Unionszweigstelle im Inland obliegen oder dem deutschen Recht unterliegen oder die im Inland einklagbare Forderungen begründen;
+1. zur Ausübung der Abwicklungsbefugnisse gemäß Drittstaatsabwicklungsverfahren im Wege der Amtshilfe in Bezug auf
+
+a) Vermögenswerte eines Drittstaatsinstituts oder eines Mutterunternehmens, die sich im Inland befinden oder deutschem Recht unterliegen;
+
+b) Rechte oder Verbindlichkeiten eines Drittstaatsinstituts, die der Unionszweigstelle im Inland obliegen oder dem deutschen Recht unterliegen oder die im Inland einklagbare Forderungen begründen;
 
 2. zum Vollzug oder zur Anordnung des Vollzugs einer Übertragung von Anteilen oder Eigentumstiteln an einem in Deutschland niedergelassenen Tochterinstitut;
 
 3. zur Ausübung der Befugnisse gemäß den §§ 82, 83 oder 84 in Bezug auf die Rechte der Parteien eines Vertrags mit einem in Absatz 3 genannten Unternehmen, wenn solche Befugnisse für die Durchsetzung der Drittstaatsabwicklungsverfahren notwendig sind;
 
-4. zur Beschränkung der Durchsetzbarkeit vertraglicher Rechte, welche insbesondere a)die Beendigung, Kündigung, Auflösung oder Abwicklung von Verträgen oder die Tilgung oder Fälligstellung von Forderungen zum Gegenstand haben oderb)die vertraglichen Rechte der in Absatz 3 genannten Parteien und anderer gruppenangehöriger Unternehmen beeinträchtigen, wenn und soweit das durchzusetzende Recht aus einer Abwicklungsmaßnahme mit Bezug auf diese Parteien resultiert, unter der Maßgabe, dass die wesentlichen vertraglichen Verpflichtungen, einschließlich der Zahlungs- und Lieferverpflichtungen sowie der Verpflichtung zur Leistung von Sicherheiten, hiervon unberührt bleiben. die Beendigung, Kündigung, Auflösung oder Abwicklung von Verträgen oder die Tilgung oder Fälligstellung von Forderungen zum Gegenstand haben oder die vertraglichen Rechte der in Absatz 3 genannten Parteien und anderer gruppenangehöriger Unternehmen beeinträchtigen, wenn und soweit das durchzusetzende Recht aus einer Abwicklungsmaßnahme mit Bezug auf diese Parteien resultiert, unter der Maßgabe, dass die wesentlichen vertraglichen Verpflichtungen, einschließlich der Zahlungs- und Lieferverpflichtungen sowie der Verpflichtung zur Leistung von Sicherheiten, hiervon unberührt bleiben.
+4. zur Beschränkung der Durchsetzbarkeit vertraglicher Rechte, welche insbesondere
+
+a) die Beendigung, Kündigung, Auflösung oder Abwicklung von Verträgen oder die Tilgung oder Fälligstellung von Forderungen zum Gegenstand haben oder
+
+b) die vertraglichen Rechte der in Absatz 3 genannten Parteien und anderer gruppenangehöriger Unternehmen beeinträchtigen, wenn und soweit das durchzusetzende Recht aus einer Abwicklungsmaßnahme mit Bezug auf diese Parteien resultiert, unter der Maßgabe, dass die wesentlichen vertraglichen Verpflichtungen, einschließlich der Zahlungs- und Lieferverpflichtungen sowie der Verpflichtung zur Leistung von Sicherheiten, hiervon unberührt bleiben.
 
 (6) Die Abwicklungsbehörde kann, soweit dies im öffentlichen Interesse erforderlich ist, Abwicklungsmaßnahmen in Bezug auf ein Mutterunternehmen durchführen, wenn die zuständige Drittstaatsabwicklungsbehörde zu der Einschätzung gelangt, dass dieses Unternehmen die Abwicklungsvoraussetzungen nach dem nationalen Recht dieses Drittstaats erfüllt.
 
@@ -3520,7 +4013,13 @@ Nach Konsultation der betroffenen Abwicklungsbehörden der anderen Mitgliedstaat
 
 4. entgegen § 32 Absatz 1 eine Anzeige nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet,
 
-5. einer vollziehbaren Anordnung nach a)§ 42 Absatz 1 Satz 2 oder Satz 3 oderb)§ 42 Absatz 3 Satz 1 Nummer 1,jeweils auch in Verbindung mit § 47 Absatz 1, zuwiderhandelt, § 42 Absatz 1 Satz 2 oder Satz 3 oder § 42 Absatz 3 Satz 1 Nummer 1,
+5. einer vollziehbaren Anordnung nach
+
+a) § 42 Absatz 1 Satz 2 oder Satz 3 oder
+
+b) § 42 Absatz 3 Satz 1 Nummer 1,
+
+jeweils auch in Verbindung mit § 47 Absatz 1, zuwiderhandelt,
 
 6. entgegen § 45 Absatz 1 Satz 1 in Verbindung mit einer Rechtsverordnung nach § 45 Absatz 2 eine Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
 
@@ -3538,11 +4037,15 @@ Nach Konsultation der betroffenen Abwicklungsbehörden der anderen Mitgliedstaat
 
 3. in den Fällen des Absatzes 1 Nummer 6 und 7 mit einer Geldbuße in Höhe von bis zu zweihunderttausend Euro
 
+geahndet werden. § 30 Absatz 2 Satz 3 des Gesetzes über Ordnungswidrigkeiten ist anzuwenden.
+
 (3) Die Geldbuße soll den wirtschaftlichen Vorteil, den der Täter aus der Ordnungswidrigkeit gezogen hat, übersteigen. Reicht das Höchstmaß nach Absatz 2 Satz 1 hierzu nicht aus, so kann es für juristische Personen oder Personenvereinigungen bis zu einem Betrag in folgender Höhe überschritten werden:
 
 1. 10 Prozent des Jahresnettoumsatzes im Sinne des Absatzes 4 des Unternehmens im Geschäftsjahr, das der Ordnungswidrigkeit vorausgeht, oder
 
 2. das Zweifache des durch die Zuwiderhandlung erlangten Mehrerlöses.
+
+§ 17 Absatz 4 des Gesetzes über Ordnungswidrigkeiten bleibt unberührt.
 
 (4) Der Jahresnettoumsatz im Sinne des Absatzes 3 Satz 2 Nummer 1 ist der Gesamtbetrag der in § 34 Absatz 2 Satz 1 Nummer 1 Buchstabe a bis e der Kreditinstituts-Rechnungslegungsverordnung in der jeweils geltenden Fassung genannten Erträge einschließlich der Bruttoerträge bestehend aus Zinserträgen und ähnlichen Erträgen, Erträgen aus Aktien, anderen Anteilsrechten und nicht festverzinslichen beziehungsweise festverzinslichen Wertpapieren sowie Erträgen aus Provisionen und Gebühren wie in Artikel 316 der Verordnung (EU) Nr. 575/2013 ausgeführt, abzüglich der Umsatzsteuer und sonstiger direkt auf diese Erträge erhobener Steuern. Handelt es sich bei dem Unternehmen um ein Tochterunternehmen, ist auf den Jahresnettoumsatz abzustellen, der im vorangegangenen Geschäftsjahr im konsolidierten Abschluss des Mutterunternehmens an der Spitze der Gruppe ausgewiesen ist.
 
@@ -3586,6 +4089,8 @@ Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordn
 
 3. den beteiligten Instituten, gruppenangehörigen Unternehmen oder natürlichen Personen einen unverhältnismäßig großen Schaden zufügen würde.
 
+Abweichend von Satz 1 kann die Abwicklungsbehörde in den Fällen von Satz 1 Nummer 2 und 3 so lange von der Bekanntmachung nach Absatz 2 absehen, bis die Gründe für eine Bekanntmachung auf anonymer Basis weggefallen sind.
+
 (4) Die Maßnahmen und Bußgeldentscheidungen im Sinne des Absatzes 2 sollen für fünf Jahre ab Bestandskraft der Maßnahme oder Unanfechtbarkeit der Bußgeldentscheidung auf den Internetseiten der Abwicklungsbehörde veröffentlicht bleiben. Die Bekanntmachung ist nach fünf Jahren zu löschen.
 
 (5) Die Abwicklungsbehörde informiert die Aufsichtsbehörde und das Bundesministerium der Finanzen über alle bestandskräftig gewordenen Maßnahmen und unanfechtbar gewordenen Bußgeldentscheidungen.
@@ -3601,6 +4106,8 @@ Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordn
 2. den Antrag auf Erlass eines Strafbefehls und
 
 3. die das Verfahren abschließende Entscheidung mit Begründung
+
+zu übermitteln; ist gegen die Entscheidung ein Rechtsmittel eingelegt worden, ist die Entscheidung unter Hinweis auf das eingelegte Rechtsmittel zu übermitteln. In Verfahren wegen fahrlässig begangener Straftaten werden die in Satz 1 Nummer 1 und 2 bestimmten Übermittlungen nur vorgenommen, wenn aus der Sicht der übermittelnden Stelle unverzüglich Entscheidungen oder andere Maßnahmen der Abwicklungsbehörde geboten sind.
 
 (2) Werden sonst in einem Strafverfahren Tatsachen bekannt, die auf Missstände in dem Geschäftsbetrieb eines Instituts oder einem gruppenangehörigen Unternehmen hindeuten, und ist deren Kenntnis aus der Sicht der übermittelnden Stelle für Maßnahmen der Abwicklungsbehörde nach diesem Gesetz erforderlich, soll das Gericht, die Strafverfolgungs- oder die Strafvollstreckungsbehörde diese Tatsachen ebenfalls mitteilen, soweit nicht für die übermittelnde Stelle erkennbar ist, dass schutzwürdige Interessen des Betroffenen überwiegen. Dabei ist zu berücksichtigen, wie gesichert die zu übermittelnden Erkenntnisse sind.
 

@@ -73,4 +73,6 @@ Ordnungswidrig im Sinne des § 12 Abs. 2 des Münzgesetzes handelt, wer entgegen
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
-### Anlage — (zu § 1 Nr. 1)
+### Anlage — (zu § 1 Nr. 1) Erscheinungsbild des Euro-Zeichens
+
+[Abbildung: siehe amtliche Fassung]

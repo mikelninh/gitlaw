@@ -16,3 +16,7 @@
 Der Bundesminister der Justiz
 
 ### Anlage
+
+BGBl. I 1972, 1890)
+
+Gewährzeichen des maltesischen "Board of Standards" [Abbildung: siehe amtliche Fassung]

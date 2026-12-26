@@ -72,13 +72,55 @@ Im Sinne dieser Verordnung sind:
 
 17. Konsummilch: Milch im Sinne des Anhangs VII Teil IV Ziffer III Unterabsatz 1 Buchstabe b bis d der Verordnung (EU) Nr. 1308/2013,
 
-18. Milcherzeugnisse: a)Butter und andere Milchstreichfette im Sinne der Butterverordnung,b)Käse und Erzeugnisse aus Käse im Sinne der Käseverordnung,c)Milcherzeugnisse im Sinne der Verordnung über Milcherzeugnisse,d)sonstige Milcherzeugnisse,e)Mischfetterzeugnisse nach Nummer 11 sowief)Zubereitungen von Mischfetterzeugnissen, Butter und andere Milchstreichfette im Sinne der Butterverordnung, Käse und Erzeugnisse aus Käse im Sinne der Käseverordnung, Milcherzeugnisse im Sinne der Verordnung über Milcherzeugnisse, sonstige Milcherzeugnisse, Mischfetterzeugnisse nach Nummer 11 sowie Zubereitungen von Mischfetterzeugnissen,
+18. Milcherzeugnisse:
 
-19. jährliche Meldungen: Meldungen, deren Angaben für einen Jahreszeitraum zusammengefasst sind; diese Jahreszeiträume umfassen bezüglich a)der Meldepflichten nach § 2 Absatz 2 bis 9 die Monate Juli bis einschließlich Juni des darauffolgenden Jahres,b)der Meldepflichten nach den §§ 4, 5 und 5a das Kalenderjahr,c)der Meldepflichten nach § 3 die Monate Oktober bis einschließlich September des darauffolgenden Jahres. der Meldepflichten nach § 2 Absatz 2 bis 9 die Monate Juli bis einschließlich Juni des darauffolgenden Jahres, der Meldepflichten nach den §§ 4, 5 und 5a das Kalenderjahr, der Meldepflichten nach § 3 die Monate Oktober bis einschließlich September des darauffolgenden Jahres.
+a) Butter: Butter im Sinne des § 3 Absatz 1 Nummer 16 der Milchproduktqualitätsverordnung,
 
-20. Verkaufspreis: Preis ab Werk a)ohne die auf der Rechnung ausgewiesene Umsatzsteuer,b)ohne Kosten für Transport, Verladen, Handhabung, Lagerung, Paletten, Versicherung,c)ohne weitere Warenbezugskosten, sofern diese auf der Rechnung gesondert ausgewiesen sind, undd)gemindert um Preisnachlässe, sofern diese in Bezug auf das Erzeugnis auf der Rechnung ausgewiesen sind;der für die Preisermittlung maßgebliche Zeitpunkt ist der Tag der Rechnungsstellung durch den Verkäufer; ohne die auf der Rechnung ausgewiesene Umsatzsteuer, ohne Kosten für Transport, Verladen, Handhabung, Lagerung, Paletten, Versicherung, ohne weitere Warenbezugskosten, sofern diese auf der Rechnung gesondert ausgewiesen sind, und gemindert um Preisnachlässe, sofern diese in Bezug auf das Erzeugnis auf der Rechnung ausgewiesen sind;
+b) Käse: Käse im Sinne des § 26 der Milchproduktqualitätsverordnung,
 
-21. Einkaufspreis: vom Käufer gezahlter Preis a)ohne die auf der Rechnung ausgewiesene Umsatzsteuer,b)einschließlich Kosten für Transport, Verladen, Handhabung, Lagerung, Paletten, Versicherung,c)einschließlich weiterer Warenbezugskosten, sofern diese auf der Rechnung gesondert ausgewiesen sind, undd)gemindert um Preisnachlässe, sofern diese in Bezug auf das Erzeugnis auf der Rechnung ausgewiesen sind;der für die Preisermittlung maßgebliche Zeitpunkt ist der Tag des Rechnungseingangs beim Käufer, ohne die auf der Rechnung ausgewiesene Umsatzsteuer, einschließlich Kosten für Transport, Verladen, Handhabung, Lagerung, Paletten, Versicherung, einschließlich weiterer Warenbezugskosten, sofern diese auf der Rechnung gesondert ausgewiesen sind, und gemindert um Preisnachlässe, sofern diese in Bezug auf das Erzeugnis auf der Rechnung ausgewiesen sind;
+c) Erzeugnisse aus Käse: Erzeugnisse aus Käse im Sinne des § 34 der Milchproduktqualitätsverordnung,
+
+d) bestimmte andere Milchstreichfette: bestimmte andere Milchstreichfette im Sinne des § 3 Absatz 1 Nummer 17 der Milchproduktqualitätsverordnung,
+
+e) eingedickte Milch: eingedickte Milch im Sinne des § 3 Absatz 1 Nummer 27 der Milchproduktqualitätsverordnung,
+
+f) Trockenmilch: Trockenmilch im Sinne des § 3 Absatz 1 Nummer 30 der Milchproduktqualitätsverordnung,
+
+g) weitere Milcherzeugnisse: Milcherzeugnisse im Sinne der Anlage 8 der Milchproduktqualitätsverordnung,
+
+h) sonstige Milcherzeugnisse: Milcherzeugnisse im Sinne des § 3 Absatz 1 Nummer 6 der Milchproduktqualitätsverordnung, soweit sie nicht unter die Buchstaben a bis g fallen,
+
+19. jährliche Meldungen: Meldungen, deren Angaben für einen Jahreszeitraum zusammengefasst sind; diese Jahreszeiträume umfassen bezüglich
+
+a) der Meldepflichten nach § 2 Absatz 2 bis 9 die Monate Juli bis einschließlich Juni des darauffolgenden Jahres,
+
+b) der Meldepflichten nach den §§ 4, 5 und 5a das Kalenderjahr,
+
+c) der Meldepflichten nach § 3 die Monate Oktober bis einschließlich September des darauffolgenden Jahres.
+
+20. Verkaufspreis: Preis ab Werk
+
+a) ohne die auf der Rechnung ausgewiesene Umsatzsteuer,
+
+b) ohne Kosten für Transport, Verladen, Handhabung, Lagerung, Paletten, Versicherung,
+
+c) ohne weitere Warenbezugskosten, sofern diese auf der Rechnung gesondert ausgewiesen sind, und
+
+d) gemindert um Preisnachlässe, sofern diese in Bezug auf das Erzeugnis auf der Rechnung ausgewiesen sind;
+
+der für die Preisermittlung maßgebliche Zeitpunkt ist der Tag der Rechnungsstellung durch den Verkäufer;
+
+21. Einkaufspreis: vom Käufer gezahlter Preis
+
+a) ohne die auf der Rechnung ausgewiesene Umsatzsteuer,
+
+b) einschließlich Kosten für Transport, Verladen, Handhabung, Lagerung, Paletten, Versicherung,
+
+c) einschließlich weiterer Warenbezugskosten, sofern diese auf der Rechnung gesondert ausgewiesen sind, und
+
+d) gemindert um Preisnachlässe, sofern diese in Bezug auf das Erzeugnis auf der Rechnung ausgewiesen sind;
+
+der für die Preisermittlung maßgebliche Zeitpunkt ist der Tag des Rechnungseingangs beim Käufer,
 
 22. Unternehmen des Verarbeitenden Gewerbes: Unternehmen im Sinne von Abschnitt C der Klassifikation der Wirtschaftszweige des Statistischen Bundesamtes in der jeweils geltenden Fassung,
 
@@ -96,11 +138,39 @@ Im Sinne dieser Verordnung sind:
 
 2. ab einer jährlichen Verarbeitung von 5 000 Tonnen monatlich nach Maßgabe des § 7 Nummer 2
 
+abzugeben. In ihnen sind folgende Angaben jeweils in Tonnen zu machen:
+
+1. für jede Getreideart gesondert:
+
+a) der Bestand am Ende des Meldezeitraums sowie eine Bestandskorrektur,
+
+b) der Zugang nach Lieferantengruppen, jeweils untergliedert nach Inland und Ausland,
+
+c) die Verarbeitung nach Verwendungszwecken,
+
+d) der Verkauf nach Abnehmergruppen und Verwendungszwecken, jeweils untergliedert nach Inland und Ausland,
+
+e) der sonstige Abgang,
+
+2. für Mühlenerzeugnisse jeweils gesondert nach Rohstoffen gemäß Nummer 1:
+
+a) der Bestand am Ende des Meldezeitraums sowie eine Bestandskorrektur,
+
+b) die Herstellung nach Erzeugnissen, insbesondere nach Mehltypen,
+
+c) der sonstige Zugang aus dem Inland und Ausland,
+
+d) der Abgang nach Verwendungszwecken einschließlich der Ausfuhr, im Fall des Verkaufs von Mahlerzeugnissen im Inland untergliedert nach Ländern.
+
+Bei der Herstellung von Mühlenerzeugnissen nach Satz 2 Nummer 2 Buchstabe b sind hinsichtlich der nach Satz 2 Nummer 1 jeweils verwendeten Rohstoffe die Mengen gesondert anzugeben, die auf Getreide entfallen, das nach Vorschriften über die ökologische Produktion nach Maßgabe der Verordnung (EU) 2018/848 des Europäischen Parlaments und des Rates vom 30. Mai 2018 über die ökologische/biologische Produktion und die Kennzeichnung von ökologischen/biologischen Erzeugnissen sowie zur Aufhebung der Verordnung (EG) Nr. 834/2007 des Rates (ABl. L 150 vom 14.6.2018, S. 1; L 270 vom 29.10.2018, S. 37; L 305 vom 26.11.2019 S. 59; L 37 vom 10.2.2020, S. 26; L 324 vom 6.10.2020, S. 65; L 7 vom 11.1.2021, S. 53; L 204 vom 10.6.2021, S. 47; L 318 vom 9.9.2021, S. 5), die zuletzt durch die Delegierte Verordnung (EU) 2023/207 (ABl. L 29 vom 1.2.2023, S. 6) geändert worden ist in der jeweils geltenden Fassung erzeugt wurde.
+
 (2a) Mühlen mit einer jährlichen Verarbeitung von mehr als 200 000 Tonnen Brotgetreide haben monatlich nach Maßgabe des § 7 Nummer 2 den im Vormonat erzielten durchschnittlichen Verkaufspreis zu melden für
 
 1. Haushaltsmehl,
 
 2. Verarbeitungsmehl.
+
+Der Preis ist in Euro je Tonne Produktgewicht anzugeben. Die Meldepflicht gilt nur für Erzeugnisse aus konventioneller Erzeugung.
 
 (3) Die Meldungen der Hersteller von Braumalz sind
 
@@ -108,31 +178,107 @@ Im Sinne dieser Verordnung sind:
 
 2. ab einer jährlichen Herstellung von 10 000 Tonnen Malz monatlich nach Maßgabe des § 7 Nummer 2
 
+abzugeben. In ihnen sind folgende Angaben jeweils in Tonnen zu machen:
+
+1. für jede Getreideart gesondert die Angaben nach Absatz 2 Satz 2 Nummer 1,
+
+2. für Malz jeweils gesondert nach der verwendeten Getreideart:
+
+a) der Bestand am Ende des Meldezeitraums sowie eine Bestandskorrektur,
+
+b) die Herstellung sowie der sonstige Zugang,
+
+c) der Abgang nach Verwendungszwecken einschließlich der Ausfuhr,
+
+3. der Anfall an Malzkeimen.
+
 (4) Die Meldungen der Hersteller von Stärke sind
 
 1. im Fall einer jährlichen Herstellung von 1 000 bis unter 5 000 Tonnen Stärke jährlich nach Maßgabe des § 7 Nummer 1 Buchstabe a,
 
 2. ab einer jährlichen Herstellung von 5 000 Tonnen Stärke monatlich nach Maßgabe des § 7 Nummer 2
 
+abzugeben. In ihnen sind folgende Angaben jeweils in Tonnen zu machen:
+
+1. für Rohstoffe zur Stärkeherstellung jeweils gesondert nach Stärketräger:
+
+a) der Bestand am Ende des Meldezeitraums sowie eine Bestandskorrektur,
+
+b) der Zugang nach Lieferantengruppen, jeweils untergliedert nach Inland und Ausland,
+
+c) der Abgang nach Verwendungszwecken einschließlich der Ausfuhr,
+
+2. für stärke- und kohlenhydrathaltige Erzeugnisse gesondert nach dem jeweiligen Erzeugnis sowie für Nebenerzeugnisse der Stärkeherstellung:
+
+a) der Bestand am Ende des Meldezeitraums sowie eine Bestandskorrektur,
+
+b) die Herstellung nach Verwendungszwecken sowie der sonstige Zugang aus dem Inland und Ausland,
+
+c) der Abgang nach Verwendungszwecken einschließlich der Ausfuhr.
+
 (5) Die Meldungen der Hersteller von Teigwaren sind ab einer jährlichen Herstellung von 1 000 Tonnen Teigwaren jährlich nach Maßgabe des § 7 Nummer 1 Buchstabe a mit folgenden Angaben jeweils in Tonnen abzugeben:
 
 1. für jede Getreideart gesondert die Angaben nach Absatz 2 Satz 2 Nummer 1,
 
-2. für Vermahlungserzeugnisse als Rohstoffe der Teigwarenherstellung gesondert nach dem jeweiligen Erzeugnis: a)den Bestand am Ende des Meldezeitraums sowie eine Bestandskorrektur,b)die Herstellung sowie den sonstigen Zugang aus dem Inland und Ausland,c)den Abgang nach Verwendungszwecken,für die Angaben zur Herstellung gilt Absatz 2 Satz 3 auch im Hinblick auf die nach Absatz 2 Satz 2 Nummer 1 verwendeten Rohstoffe entsprechend, den Bestand am Ende des Meldezeitraums sowie eine Bestandskorrektur, die Herstellung sowie den sonstigen Zugang aus dem Inland und Ausland, den Abgang nach Verwendungszwecken,
+2. für Vermahlungserzeugnisse als Rohstoffe der Teigwarenherstellung gesondert nach dem jeweiligen Erzeugnis:
 
-3. für Teigwaren gesondert nach dem jeweiligen Erzeugnis: a)den Bestand am Ende des Meldezeitraums sowie eine Bestandskorrektur,b)die Herstellung unter gesonderter Angabe von Erzeugnissen, die nach unionsrechtlichen Vorschriften über die ökologische Produktion nach Maßgabe der Verordnung (EG) Nr. 834/2007 erzeugt wurden, sowie den sonstigen Zugang aus dem Inland und Ausland,c)den Abgang nach Verwendungszwecken einschließlich der Ausfuhr. den Bestand am Ende des Meldezeitraums sowie eine Bestandskorrektur, die Herstellung unter gesonderter Angabe von Erzeugnissen, die nach unionsrechtlichen Vorschriften über die ökologische Produktion nach Maßgabe der Verordnung (EG) Nr. 834/2007 erzeugt wurden, sowie den sonstigen Zugang aus dem Inland und Ausland, den Abgang nach Verwendungszwecken einschließlich der Ausfuhr.
+a) den Bestand am Ende des Meldezeitraums sowie eine Bestandskorrektur,
+
+b) die Herstellung sowie den sonstigen Zugang aus dem Inland und Ausland,
+
+c) den Abgang nach Verwendungszwecken,
+
+für die Angaben zur Herstellung gilt Absatz 2 Satz 3 auch im Hinblick auf die nach Absatz 2 Satz 2 Nummer 1 verwendeten Rohstoffe entsprechend,
+
+3. für Teigwaren gesondert nach dem jeweiligen Erzeugnis:
+
+a) den Bestand am Ende des Meldezeitraums sowie eine Bestandskorrektur,
+
+b) die Herstellung unter gesonderter Angabe von Erzeugnissen, die nach unionsrechtlichen Vorschriften über die ökologische Produktion nach Maßgabe der Verordnung (EG) Nr. 834/2007 erzeugt wurden, sowie den sonstigen Zugang aus dem Inland und Ausland,
+
+c) den Abgang nach Verwendungszwecken einschließlich der Ausfuhr.
 
 (6) Die Meldungen der Hersteller von Nähr- und Backmitteln sowie von Kaffeeersatz und sonstigen Getreideerzeugnissen sind ab einer jährlichen Verarbeitungsmenge von 1 000 Tonnen an Rohstoffen jährlich nach Maßgabe des § 7 Nummer 1 Buchstabe a mit folgenden Angaben jeweils in Tonnen abzugeben:
 
-1. für Arten von Getreide, Hülsenfrüchten und sonstigen pflanzlichen Rohstoffen gesondert nach dem jeweiligen Erzeugnis: a)den Bestand am Ende des Meldezeitraums sowie eine Bestandskorrektur,b)den Zugang nach Lieferantengruppen, jeweils untergliedert nach dem Inland und Ausland,c)den Abgang nach Verwendungszwecken einschließlich der Ausfuhr, den Bestand am Ende des Meldezeitraums sowie eine Bestandskorrektur, den Zugang nach Lieferantengruppen, jeweils untergliedert nach dem Inland und Ausland, den Abgang nach Verwendungszwecken einschließlich der Ausfuhr,
+1. für Arten von Getreide, Hülsenfrüchten und sonstigen pflanzlichen Rohstoffen gesondert nach dem jeweiligen Erzeugnis:
 
-2. für die Gesamtmenge an Nähr- und Backmitteln sowie an Kaffeeersatz und sonstigen Getreideerzeugnissen jeweils gesondert nach Rohstoffen gemäß Nummer 1: a)den Bestand am Ende des Meldezeitraums sowie eine Bestandskorrektur,b)die Herstellung nach Verwendungszwecken sowie den sonstigen Zugang aus dem Inland und Ausland,c)den Abgang nach Verwendungszwecken einschließlich der Ausfuhr. den Bestand am Ende des Meldezeitraums sowie eine Bestandskorrektur, die Herstellung nach Verwendungszwecken sowie den sonstigen Zugang aus dem Inland und Ausland, den Abgang nach Verwendungszwecken einschließlich der Ausfuhr.
+a) den Bestand am Ende des Meldezeitraums sowie eine Bestandskorrektur,
+
+b) den Zugang nach Lieferantengruppen, jeweils untergliedert nach dem Inland und Ausland,
+
+c) den Abgang nach Verwendungszwecken einschließlich der Ausfuhr,
+
+2. für die Gesamtmenge an Nähr- und Backmitteln sowie an Kaffeeersatz und sonstigen Getreideerzeugnissen jeweils gesondert nach Rohstoffen gemäß Nummer 1:
+
+a) den Bestand am Ende des Meldezeitraums sowie eine Bestandskorrektur,
+
+b) die Herstellung nach Verwendungszwecken sowie den sonstigen Zugang aus dem Inland und Ausland,
+
+c) den Abgang nach Verwendungszwecken einschließlich der Ausfuhr.
 
 (7) Die Meldungen der Hersteller von Mischfutter für Nutztiere sind
 
 1. im Fall einer jährlichen Herstellung von 1 000 bis unter 10 000 Tonnen Mischfutter jährlich nach Maßgabe des § 7 Nummer 1 Buchstabe a,
 
 2. ab einer jährlichen Herstellung von 10 000 Tonnen monatlich nach Maßgabe des § 7 Nummer 2
+
+abzugeben. In ihnen sind folgende Angaben jeweils in Tonnen zu machen:
+
+1. für Getreide, Hülsenfrüchte, Ölsaaten, Ölkuchen, Ölschrote und Expeller und andere Rohstoffe der Mischfutterherstellung, gesondert nach dem jeweiligen Erzeugnis:
+
+a) der Bestand am Ende des Meldezeitraums sowie eine Bestandskorrektur,
+
+b) der Zugang nach Lieferantengruppen, jeweils untergliedert nach Inland und Ausland,
+
+c) der Abgang nach Verwendungszwecken einschließlich der Ausfuhr,
+
+2. für Mischfutter für Nutztiere gesondert nach der jeweiligen Tierkategorie:
+
+a) der Bestand am Ende des Meldezeitraums sowie eine Bestandskorrektur,
+
+b) die Herstellung unter gesonderter Angabe der Herstellung von Mineralfuttermitteln sowie der sonstige Zugang aus dem Inland und Ausland,
+
+c) der Abgang nach Verwendungszwecken einschließlich der Ausfuhr.
 
 (7a) Hersteller von Mischfutter für Nutztiere, die jährlich mehr als 5 000 Tonnen Melasse als Rohstoff beziehen, haben monatlich nach Maßgabe des § 7 Nummer 2 den im Vormonat gezahlten durchschnittlichen Einkaufspreis für Melasse zu melden. Der Preis ist in Euro je Tonne Produktgewicht anzugeben. Die Meldepflicht gilt nur für Melasse aus konventioneller Erzeugung.
 
@@ -142,11 +288,31 @@ Im Sinne dieser Verordnung sind:
 
 2. ab einem jährlichen Absatz von insgesamt 10 000 Tonnen monatlich nach Maßgabe des § 7 Nummer 2,
 
+gesondert nach dem jeweiligen Erzeugnis abzugeben. In ihnen sind folgende Angaben jeweils in Tonnen zu machen:
+
+1. der Zugang von inländischen landwirtschaftlichen Betrieben untergliedert nach Ländern,
+
+2. der Zugang aus dem Ausland,
+
+3. der Abgang gesondert nach Abnehmergruppen und Verwendungszwecken einschließlich der Ausfuhr.
+
+Darüber hinaus melden Unternehmen nach Satz 1 Nummer 1 jährlich und Unternehmen nach Satz 1 Nummer 2 für Kalenderhalbjahre nach Maßgabe des § 7 Nummer 1 Buchstabe a den Bestand des jeweiligen Erzeugnisses in Tonnen am Ende des Meldezeitraums sowie eine Bestandskorrektur.
+
 (9) Die Meldungen der Hersteller von Ethylalkohol aus Getreide sind
 
 1. im Fall einer jährlichen Herstellung von 1 000 bis unter 10 000 Hektoliter Ethylalkohol jährlich nach Maßgabe des § 7 Nummer 1 Buchstabe a,
 
 2. ab einer jährlichen Herstellung von 10 000 Hektoliter Ethylalkohol monatlich nach Maßgabe des § 7 Nummer 2
+
+abzugeben. In ihnen sind folgende Angaben zu machen:
+
+1. für jede Getreideart gesondert, jeweils in Tonnen, die Angaben nach Absatz 2 Satz 2 Nummer 1,
+
+2. für Ethylalkohol jeweils in Hektoliter reiner Alkohol:
+
+a) die hergestellte Menge, aufgeschlüsselt nach den verwendeten Getreidearten,
+
+b) die abgegebene Menge nach Verwendungszwecken einschließlich der Ausfuhr.
 
 (10) Reismühlen mit einer jährlichen Verarbeitungsmenge von mehr als 1 000 Tonnen haben unbeschadet des Absatzes 2 nach Maßgabe des § 7 Nummer 1 Buchstabe b die Reisbestände nach Maßgabe des Anhangs III Nummer 1 Unterabsatz 1 Buchstabe c der Durchführungsverordnung (EU) 2017/1185 zu melden.
 
@@ -160,15 +326,43 @@ Im Sinne dieser Verordnung sind:
 
 2. die Angaben nach Absatz 2 Nummer 1 Buchstabe a Doppelbuchstabe bb, Nummer 4 und Absatz 5 bis 8 nach Maßgabe des § 6 Absatz 3.
 
+Die Unternehmen nach Absatz 3 Satz 1 melden nach Maßgabe des § 6 Absatz 1 Satz 1 und Absatz 3.
+
 (2) Die Meldungen der Unternehmen, die Zucker herstellen, sind ab einer jährlichen Herstellung von 1 000 Tonnen Weißzuckerwert monatlich nach Maßgabe des § 7 Nummer 2 mit folgenden Angaben abzugeben:
 
-1. für Zucker und Zwischenerzeugnisse der Zuckerherstellung jeweils gesondert nach Erzeugniskategorien: a)nach Maßgabe von Anhang III Nummer 2 Buchstabe D Unterabsatz 1 Buchstabe a der Durchführungsverordnung (EU) 2017/1185 den Bestand am Ende des Meldezeitraums sowie eine Bestandskorrektur, jeweils in Tonnen Weißzuckerwert, getrennt nach Beständen und Bestandskorrekturen aa)im Inland undbb)in anderen Mitgliedstaaten der Europäischen Union,b)die Herstellung aus Rüben und aus Einwurfzucker, jeweils in Tonnen Naturalwert und in Tonnen Weißzuckerwert, sowie den Einkauf und den sonstigen Zugang aus dem Inland und Ausland, jeweils in Tonnen Weißzuckerwert,c)die Weiterverarbeitung im eigenen Betrieb in Tonnen Weißzuckerwert,d)den Abgang nach Abnehmergruppen und Verwendungszwecken einschließlich der Ausfuhr in Tonnen Weißzuckerwert, nach Maßgabe von Anhang III Nummer 2 Buchstabe D Unterabsatz 1 Buchstabe a der Durchführungsverordnung (EU) 2017/1185 den Bestand am Ende des Meldezeitraums sowie eine Bestandskorrektur, jeweils in Tonnen Weißzuckerwert, getrennt nach Beständen und Bestandskorrekturen aa)im Inland undbb)in anderen Mitgliedstaaten der Europäischen Union, im Inland und in anderen Mitgliedstaaten der Europäischen Union, die Herstellung aus Rüben und aus Einwurfzucker, jeweils in Tonnen Naturalwert und in Tonnen Weißzuckerwert, sowie den Einkauf und den sonstigen Zugang aus dem Inland und Ausland, jeweils in Tonnen Weißzuckerwert, die Weiterverarbeitung im eigenen Betrieb in Tonnen Weißzuckerwert, den Abgang nach Abnehmergruppen und Verwendungszwecken einschließlich der Ausfuhr in Tonnen Weißzuckerwert,
+1. für Zucker und Zwischenerzeugnisse der Zuckerherstellung jeweils gesondert nach Erzeugniskategorien:
+
+a) nach Maßgabe von Anhang III Nummer 2 Buchstabe D Unterabsatz 1 Buchstabe a der Durchführungsverordnung (EU) 2017/1185 den Bestand am Ende des Meldezeitraums sowie eine Bestandskorrektur, jeweils in Tonnen Weißzuckerwert, getrennt nach Beständen und Bestandskorrekturen
+
+aa) im Inland und
+
+bb) in anderen Mitgliedstaaten der Europäischen Union,
+
+b) die Herstellung aus Rüben und aus Einwurfzucker, jeweils in Tonnen Naturalwert und in Tonnen Weißzuckerwert, sowie den Einkauf und den sonstigen Zugang aus dem Inland und Ausland, jeweils in Tonnen Weißzuckerwert,
+
+c) die Weiterverarbeitung im eigenen Betrieb in Tonnen Weißzuckerwert,
+
+d) den Abgang nach Abnehmergruppen und Verwendungszwecken einschließlich der Ausfuhr in Tonnen Weißzuckerwert,
 
 2. für Zucker insgesamt den Inlandsabsatz nach Ländern, jeweils in Tonnen Weißzuckerwert,
 
-3. für Nebenerzeugnisse der Rüben- und Zuckerverarbeitung gesondert nach dem jeweiligen Erzeugnis jeweils in Tonnen: a)den Bestand am Ende des Meldezeitraums sowie eine Bestandskorrektur,b)den Zugang aus Rübenverarbeitung, zusätzlich für Melasse den Zugang aus Inlandsrohzucker und aus Auslandsrohzucker,c)den sonstigen Zugang aus dem Inland und Ausland,d)die Verarbeitung im eigenen Betrieb nach Verwendungszwecken,e)den Verkauf nach Abnehmergruppen und Verwendungszwecken einschließlich der Ausfuhr, den Bestand am Ende des Meldezeitraums sowie eine Bestandskorrektur, den Zugang aus Rübenverarbeitung, zusätzlich für Melasse den Zugang aus Inlandsrohzucker und aus Auslandsrohzucker, den sonstigen Zugang aus dem Inland und Ausland, die Verarbeitung im eigenen Betrieb nach Verwendungszwecken, den Verkauf nach Abnehmergruppen und Verwendungszwecken einschließlich der Ausfuhr,
+3. für Nebenerzeugnisse der Rüben- und Zuckerverarbeitung gesondert nach dem jeweiligen Erzeugnis jeweils in Tonnen:
 
-4. für Weißzucker ab Fabrik a)den durchschnittlichen Verkaufspreis je Tonne und die verkaufte Menge, angegeben in Tonnen Weißzuckerwert, nach Maßgabe von Anhang II Nummer 3 Unterabsatz 1 Buchstabe a und Unterabsatz 4 Buchstabe a der Durchführungsverordnung (EU) 2017/1185,b)bei Verkäufen im Rahmen kurzfristiger Verträge die Angaben nach Buchstabe a in Form gesonderter Mitteilungen; Verkäufe an Tochterunternehmen im Rahmen kurzfristiger Verträge sind nicht meldepflichtig. den durchschnittlichen Verkaufspreis je Tonne und die verkaufte Menge, angegeben in Tonnen Weißzuckerwert, nach Maßgabe von Anhang II Nummer 3 Unterabsatz 1 Buchstabe a und Unterabsatz 4 Buchstabe a der Durchführungsverordnung (EU) 2017/1185, bei Verkäufen im Rahmen kurzfristiger Verträge die Angaben nach Buchstabe a in Form gesonderter Mitteilungen; Verkäufe an Tochterunternehmen im Rahmen kurzfristiger Verträge sind nicht meldepflichtig.
+a) den Bestand am Ende des Meldezeitraums sowie eine Bestandskorrektur,
+
+b) den Zugang aus Rübenverarbeitung, zusätzlich für Melasse den Zugang aus Inlandsrohzucker und aus Auslandsrohzucker,
+
+c) den sonstigen Zugang aus dem Inland und Ausland,
+
+d) die Verarbeitung im eigenen Betrieb nach Verwendungszwecken,
+
+e) den Verkauf nach Abnehmergruppen und Verwendungszwecken einschließlich der Ausfuhr,
+
+4. für Weißzucker ab Fabrik
+
+a) den durchschnittlichen Verkaufspreis je Tonne und die verkaufte Menge, angegeben in Tonnen Weißzuckerwert, nach Maßgabe von Anhang II Nummer 3 Unterabsatz 1 Buchstabe a und Unterabsatz 4 Buchstabe a der Durchführungsverordnung (EU) 2017/1185,
+
+b) bei Verkäufen im Rahmen kurzfristiger Verträge die Angaben nach Buchstabe a in Form gesonderter Mitteilungen; Verkäufe an Tochterunternehmen im Rahmen kurzfristiger Verträge sind nicht meldepflichtig.
 
 (3) Die Meldungen der Unternehmen des Groß- und Außenhandels mit Zucker sind ab einem jährlichen Bezug von 1 000 und mehr Tonnen kristallinem oder flüssigem Zucker monatlich nach Maßgabe des § 7 Nummer 2 mit folgenden Angaben jeweils in Tonnen Weißzuckerwert gesondert nach Erzeugniskategorien abzugeben:
 
@@ -177,6 +371,8 @@ Im Sinne dieser Verordnung sind:
 2. den Einkauf und den sonstigen Zugang aus dem Inland und Ausland,
 
 3. den Abgang nach Abnehmergruppen und Verwendungszwecken.
+
+Abweichend von Satz 1 haben Unternehmen des Groß- und Außenhandels mit Zucker keine Meldungen abzugeben, soweit bei ihnen anfallende, zu meldende Angaben von Unternehmen nach Absatz 2 gemeldet werden.
 
 (4) Die Meldungen der Unternehmen nach Absatz 2 sowie anderer Unternehmen, die in einem Jahr Zuckerrüben in einer Menge verarbeiten, die 1 000 Tonnen Weißzucker entspricht, sind für die Monate von September bis zum letzten Monat der Verarbeitungskampagne monatlich nach Maßgabe des § 7 Nummer 2 mit folgenden Angaben abzugeben:
 
@@ -208,9 +404,45 @@ Im Sinne dieser Verordnung sind:
 
 (2) Ölmühlen, Raffinerien, Härtungsbetriebe und Hersteller von Fischöl haben folgende Meldungen abzugeben:
 
-1. Ölmühlen a)im Fall einer jährlichen Verarbeitung von 1 000 bis unter 10 000 Tonnen Ölsaaten Jahresmeldungen nach Maßgabe des § 7 Nummer 1 Buchstabe a,b)ab einer jährlichen Verarbeitung von 10 000 Tonnen monatliche Meldungen nach Maßgabe des § 7 Nummer 2, im Fall einer jährlichen Verarbeitung von 1 000 bis unter 10 000 Tonnen Ölsaaten Jahresmeldungen nach Maßgabe des § 7 Nummer 1 Buchstabe a, ab einer jährlichen Verarbeitung von 10 000 Tonnen monatliche Meldungen nach Maßgabe des § 7 Nummer 2,
+1. Ölmühlen
 
-2. Raffinerien, Härtungsbetriebe und Hersteller von Fischöl a)im Fall einer jährlichen Herstellung von bis zu 1 000 Tonnen Ölen und Fetten Jahresmeldungen nach Maßgabe des § 7 Nummer 1 Buchstabe a,b)ab einer jährlichen Herstellung von 1 000 Tonnen monatliche Meldungen nach Maßgabe des § 7 Nummer 2. im Fall einer jährlichen Herstellung von bis zu 1 000 Tonnen Ölen und Fetten Jahresmeldungen nach Maßgabe des § 7 Nummer 1 Buchstabe a, ab einer jährlichen Herstellung von 1 000 Tonnen monatliche Meldungen nach Maßgabe des § 7 Nummer 2.
+a) im Fall einer jährlichen Verarbeitung von 1 000 bis unter 10 000 Tonnen Ölsaaten Jahresmeldungen nach Maßgabe des § 7 Nummer 1 Buchstabe a,
+
+b) ab einer jährlichen Verarbeitung von 10 000 Tonnen monatliche Meldungen nach Maßgabe des § 7 Nummer 2,
+
+2. Raffinerien, Härtungsbetriebe und Hersteller von Fischöl
+
+a) im Fall einer jährlichen Herstellung von bis zu 1 000 Tonnen Ölen und Fetten Jahresmeldungen nach Maßgabe des § 7 Nummer 1 Buchstabe a,
+
+b) ab einer jährlichen Herstellung von 1 000 Tonnen monatliche Meldungen nach Maßgabe des § 7 Nummer 2.
+
+Zu melden sind:
+
+1. für Arten von Ölsaaten und Ölfrüchten gesondert nach dem jeweiligen Erzeugnis jeweils in Tonnen:
+
+a) der Bestand am Ende des Meldezeitraums sowie eine Bestandskorrektur,
+
+b) der Zugang nach Lieferantengruppen, jeweils untergliedert nach Inland, der Europäischen Union und Drittstaaten,
+
+c) der Abgang nach Verwendungszwecken einschließlich der Ausfuhr,
+
+2. bezüglich des Zugangs von Ölen und Fetten gesondert nach dem jeweiligen Erzeugnis jeweils in Tonnen Rohölwert:
+
+a) der Bestand am Ende des Meldezeitraums sowie eine Bestandskorrektur, für Fischöl zusätzlich auch untergliedert nach deutscher und ausländischer Herkunft,
+
+b) der Zugang aus dem Inland und Ausland,
+
+3. für Ölkuchen, Ölschrote und Expeller gesondert nach dem jeweiligen Erzeugnis jeweils in Tonnen:
+
+a) der Bestand am Ende des Meldezeitraums sowie eine Bestandskorrektur,
+
+b) der Zugang aus dem Inland und Ausland,
+
+c) der Abgang nach Abnehmergruppen und Verwendungszwecken einschließlich der Ausfuhr,
+
+4. bezüglich des Abgangs von Ölen und Fetten gesondert nach dem jeweiligen Ausgangserzeugnis jeweils in Tonnen Rohöl:
+
+der Abgang untergliedert nach Abnehmergruppen und Verwendungszwecken einschließlich der Ausfuhr.
 
 (3) Die Meldungen der Hersteller von Margarineerzeugnissen, Margarinezubereitungen, Speisefett und Speiseöl sind
 
@@ -218,11 +450,31 @@ Im Sinne dieser Verordnung sind:
 
 2. ab einer jährlichen Herstellungsmenge von insgesamt 1 000 Tonnen monatlich nach Maßgabe des § 7 Nummer 2
 
+abzugeben. In ihnen sind folgende Angaben jeweils in Tonnen zu machen:
+
+1. für Arten von Ölen und sonstigen Rohstoffen, gesondert nach dem jeweiligen Erzeugnis:
+
+a) der Bestand am Ende des Meldezeitraums sowie eine Bestandskorrektur,
+
+b) der Zugang aus dem Inland und Ausland,
+
+c) der Abgang nach Verwendungszwecken,
+
+2. für Margarineerzeugnisse, Margarinezubereitungen, Speisefette und Speiseöle gesondert nach dem jeweiligen Erzeugnis:
+
+a) der Bestand am Ende des Meldezeitraums sowie eine Bestandskorrektur,
+
+b) der Zugang aus Herstellung sowie der sonstige Zugang,
+
+c) der Abgang nach Abnehmergruppen und Verwendungszwecken einschließlich der Ausfuhr.
+
 (4) Unternehmen, die fettangereichertes Pulver herstellen, haben zu melden:
 
 1. monatlich nach Maßgabe des § 7 Nummer 2 die im Vormonat erzeugte Menge an fettangereichertem Pulver, das in Säcken zu 25 Kilogramm abgepackt ist, und
 
 2. wöchentlich nach Maßgabe des § 7 Nummer 3 den in der Vorwoche erzielten durchschnittlichen Verkaufspreis für fettangereichertes Pulver, das in Säcken zu 25 Kilogramm abgepackt ist.
+
+Die Menge ist in Tonnen anzugeben. Der Preis ist in Euro je 100 Kilogramm Produktgewicht anzugeben. Die Meldepflicht für den wöchentlichen Verkaufspreis gilt nur, soweit das Unternehmen jährlich mehr als 5 000 Tonnen fettangereichertes Pulver herstellt.
 
 (5) Die Meldungen der Hersteller, einschließlich Molkereien, von Mischfetterzeugnissen und Zubereitungen von Mischfetterzeugnissen sind
 
@@ -230,29 +482,55 @@ Im Sinne dieser Verordnung sind:
 
 2. ab einer jährlichen Herstellungsmenge von 1 000 Tonnen monatlich nach Maßgabe des § 7 Nummer 2 abzugeben.
 
+In ihnen sind folgende Angaben gesondert nach der jeweiligen Erzeugniskategorie zu machen:
+
+1. die hergestellte Menge und der Endbestand in Tonnen,
+
+2. der Rohstoffeinsatz nach Kategorien der Rohstoffe in Tonnen Reinfett.
+
 > (+++ § 4 Abs. 4: Zur Geltung vgl. Art. 2 Abs. 2 V v. 16.11.2020 I 2431 +++)
 
 ### § 5 — Meldepflichten der Milchwirtschaft
 
 (1) Abnehmer von Milch haben monatliche Meldungen nach Maßgabe des § 6 Absatz 1 Satz 1 und Absatz 3 und § 7 Nummer 2 mit folgenden Angaben abzugeben:
 
-1. bezüglich des Zugangs und Abgangs von Milch und Rahm jeweils in Kilogramm: a)die Anlieferung von landwirtschaftlichen Betrieben, untergliedert nach Tierarten, jeweils unter gesonderter Angabe der Anlieferung der Milch, die nach unionsrechtlichen Vorschriften über die ökologische Produktion nach Maßgabe der Verordnung (EU) 2018/848 erzeugt wurde; die Anlieferung von landwirtschaftlichen Betrieben aus dem Ausland ist zusätzlich nach Herkunftsland zu untergliedern, die Anlieferung von landwirtschaftlichen Betrieben aus dem Inland nach Ländern,b)die Anlieferung von inländischen landwirtschaftlichen Betrieben untergliedert nach dem durch die Kreiskennziffer bezeichneten Standort der Milcherzeugung oder, wenn dieser nicht bekannt ist, nach dem Standort des Milcherzeugers,c)den sonstigen Zugang aus dem Inland, untergliedert nach Lieferantengruppen, aus der Europäischen Union und aus Drittstaaten,d)den Abgang im Inland untergliedert nach Abnehmergruppen sowie in Mitgliedstaaten der Europäischen Union und in Drittstaaten, die Anlieferung von landwirtschaftlichen Betrieben, untergliedert nach Tierarten, jeweils unter gesonderter Angabe der Anlieferung der Milch, die nach unionsrechtlichen Vorschriften über die ökologische Produktion nach Maßgabe der Verordnung (EU) 2018/848 erzeugt wurde; die Anlieferung von landwirtschaftlichen Betrieben aus dem Ausland ist zusätzlich nach Herkunftsland zu untergliedern, die Anlieferung von landwirtschaftlichen Betrieben aus dem Inland nach Ländern, die Anlieferung von inländischen landwirtschaftlichen Betrieben untergliedert nach dem durch die Kreiskennziffer bezeichneten Standort der Milcherzeugung oder, wenn dieser nicht bekannt ist, nach dem Standort des Milcherzeugers, den sonstigen Zugang aus dem Inland, untergliedert nach Lieferantengruppen, aus der Europäischen Union und aus Drittstaaten, den Abgang im Inland untergliedert nach Abnehmergruppen sowie in Mitgliedstaaten der Europäischen Union und in Drittstaaten,
+1. bezüglich des Zugangs und Abgangs von Milch und Rahm jeweils in Kilogramm:
+
+a) die Anlieferung von landwirtschaftlichen Betrieben, untergliedert nach Tierarten, jeweils unter gesonderter Angabe der Anlieferung der Milch, die nach unionsrechtlichen Vorschriften über die ökologische Produktion nach Maßgabe der Verordnung (EU) 2018/848 erzeugt wurde; die Anlieferung von landwirtschaftlichen Betrieben aus dem Ausland ist zusätzlich nach Herkunftsland zu untergliedern, die Anlieferung von landwirtschaftlichen Betrieben aus dem Inland nach Ländern,
+
+b) die Anlieferung von inländischen landwirtschaftlichen Betrieben untergliedert nach dem durch die Kreiskennziffer bezeichneten Standort der Milcherzeugung oder, wenn dieser nicht bekannt ist, nach dem Standort des Milcherzeugers,
+
+c) den sonstigen Zugang aus dem Inland, untergliedert nach Lieferantengruppen, aus der Europäischen Union und aus Drittstaaten,
+
+d) den Abgang im Inland untergliedert nach Abnehmergruppen sowie in Mitgliedstaaten der Europäischen Union und in Drittstaaten,
 
 2. den Auszahlungspreis für Milch für die Anlieferungsmenge von Milcherzeugern in der Gliederung nach Nummer 1 Buchstabe a, jeweils unter Angabe des Preises ab Erfassungsstelle in Euro, für Kuhmilch zusätzlich die Zuschläge, Zuschüsse, Abzüge, Abgaben, Umlagen und sonstigen Kosten, die den Auszahlungspreis beeinflussen, einschließlich der Erfassungskosten, gegebenenfalls unter Angabe der betroffenen Milchmenge, sowie die an die Milcherzeuger ausgezahlte Umsatzsteuer,
 
 3. für Kuhmilch die Werte für eine Fett- und eine Eiweißeinheit, die zur Berechnung der Zu- und Abschläge zur Berücksichtigung von Abweichungen des Fett- und Eiweißgehalts der Anlieferungsmilch zugrunde gelegt werden (§ 31 Absatz 1 Nummer 3 der Rohmilchgüteverordnung).
 
+Sofern dies die zuständige Stelle genehmigt, kann abweichend von Satz 1 die Molkerei, die die Milch oder den Rahm von dem Abnehmer aufkauft, die Meldungen abgeben. Im Falle des Satzes 1 Nummer 1 Buchstabe a, c und d ist zusätzlich der jeweilige Fettgehalt in Fetteinheiten anzugeben, im Falle des Satzes 1 Nummer 1 Buchstabe a ist ferner zusätzlich der jeweilige Eiweißgehalt in Eiweißeinheiten anzugeben.
+
 (2) Molkereien haben darüber hinaus nach Maßgabe der Sätze 2 und 3 Meldungen nach § 6 Absatz 1 Satz 1 und Absatz 3 und § 7 Nummer 2 mit folgenden Angaben abzugeben:
 
-1. die Herstellung von Konsummilch im Sinne des § 1 Nummer 17 und von Milcherzeugnissen im Sinne des § 1 Nummer 18 Buchstabe a bis d, gesondert nach dem jeweiligen Erzeugnis in Kilogramm unter Angabe des jeweiligen Fettgehalts in Fetteinheiten und des Eiweißgehalts in Eiweißeinheiten, und zusätzlich bei a)Konsummilch, Buttermilcherzeugnissen und Milchmischerzeugnissen auch untergliedert nach Gebindegrößen,b)Buttermilcherzeugnissen, ungezuckerten und gezuckerten Kondensmilcherzeugnissen, Trockenmilcherzeugnissen, Molkenerzeugnissen, Milcheiweißerzeugnissen, Milchmischerzeugnissen, Molkenmischerzeugnissen und Milchfetterzeugnissen im Sinne der Verordnung über Milcherzeugnisse auch gesondert nach ökologischer Wirtschaftsweise, Konsummilch, Buttermilcherzeugnissen und Milchmischerzeugnissen auch untergliedert nach Gebindegrößen, Buttermilcherzeugnissen, ungezuckerten und gezuckerten Kondensmilcherzeugnissen, Trockenmilcherzeugnissen, Molkenerzeugnissen, Milcheiweißerzeugnissen, Milchmischerzeugnissen, Molkenmischerzeugnissen und Milchfetterzeugnissen im Sinne der Verordnung über Milcherzeugnisse auch gesondert nach ökologischer Wirtschaftsweise,
+1. die Herstellung von Konsummilch im Sinne des § 1 Nummer 17 und von Milcherzeugnissen im Sinne des § 1 Nummer 18, gesondert nach dem jeweiligen Erzeugnis in Kilogramm unter Angabe des jeweiligen Fettgehalts in Fetteinheiten und des Eiweißgehalts in Eiweißeinheiten, und zusätzlich bei
 
-2. für jede Gruppe von Milcherzeugnissen, im Fall von Trockenmilcherzeugnissen, Butter, Milchfett- und Milchstreichfetterzeugnissen gesondert nach dem jeweiligen Erzeugnis, die zur Herstellung verarbeitete Menge an Vollmilch und an Magermilch jeweils in Kilogramm,
+a) Konsummilch, Buttermilcherzeugnissen und Milchmischerzeugnissen auch untergliedert nach Gebindegrößen,
+
+b) Buttermilcherzeugnissen, ungezuckerten und gezuckerten Kondensmilcherzeugnissen, Trockenmilcherzeugnissen, Molkenerzeugnissen, Milcheiweißerzeugnissen, Milchmischerzeugnissen, Molkenmischerzeugnissen und Milchfetterzeugnissen im Sinne der Verordnung über Milcherzeugnisse auch gesondert nach ökologischer Wirtschaftsweise,
+
+2. für jede Gruppe von Milcherzeugnissen, im Fall von Trockenmilcherzeugnissen und Butter gesondert nach dem jeweiligen Erzeugnis, sowie für Mischfetterzeugnisse und Zubereitungen aus Mischfetterzeugnissen die zur Herstellung verarbeitete Menge an Vollmilch und an Magermilch jeweils in Kilogramm,
 
 3. für Molkenerzeugnisse die verarbeitete Menge an Molke in Kilogramm Flüssigmolkeäquivalent,
 
 4. zur Herstellung von Konsummilch, Butter, Sauermilcherzeugnissen, Joghurterzeugnissen, Kefirerzeugnissen, Sahneerzeugnissen, Milchzuckererzeugnissen und Käse ergänzend zu Nummer 1 die Angabe der Erzeugnismenge, die nach unionsrechtlichen Vorschriften über die ökologische Produktion nach Maßgabe der Verordnung (EU) 2018/848 erzeugt wurde, in Kilogramm,
 
-5. zur Herstellung von Käse ergänzend zu Nummer 1: a)die jeweils aus Kuhmilch, Schafmilch und Ziegenmilch hergestellte Käsemenge, bei Kuhmilchkäse unter Angabe des Fettgehalts in Fetteinheiten und des Eiweißgehalts in Eiweißeinheiten sowie die zu seiner Herstellung verarbeitete Menge an Vollmilch und an Magermilch jeweils in Kilogramm,b)die Menge der Rohware, die zur Herstellung von Sauermilch-, Koch-, Schmelzkäse, Schmelzkäsezubereitungen und Molkenkäse verwendet wurde, nach Art und Herkunft jeweils in Kilogramm,c)die Herstellung von Käse nach Sorten in Kilogramm unter Angabe des jeweiligen Fettgehalts in der Trockenmasse in Prozent, die jeweils aus Kuhmilch, Schafmilch und Ziegenmilch hergestellte Käsemenge, bei Kuhmilchkäse unter Angabe des Fettgehalts in Fetteinheiten und des Eiweißgehalts in Eiweißeinheiten sowie die zu seiner Herstellung verarbeitete Menge an Vollmilch und an Magermilch jeweils in Kilogramm, die Menge der Rohware, die zur Herstellung von Sauermilch-, Koch-, Schmelzkäse, Schmelzkäsezubereitungen und Molkenkäse verwendet wurde, nach Art und Herkunft jeweils in Kilogramm, die Herstellung von Käse nach Sorten in Kilogramm unter Angabe des jeweiligen Fettgehalts in der Trockenmasse in Prozent,
+5. zur Herstellung von Käse ergänzend zu Nummer 1:
+
+a) die jeweils aus Kuhmilch, Schafmilch und Ziegenmilch hergestellte Käsemenge, bei Kuhmilchkäse unter Angabe des Fettgehalts in Fetteinheiten und des Eiweißgehalts in Eiweißeinheiten sowie die zu seiner Herstellung verarbeitete Menge an Vollmilch und an Magermilch jeweils in Kilogramm,
+
+b) die Menge der Rohware, die zur Herstellung von Sauermilch-, Koch-, Schmelzkäse, Schmelzkäsezubereitungen und Molkenkäse verwendet wurde, nach Art und Herkunft jeweils in Kilogramm,
+
+c) die Herstellung von Käse nach Sorten in Kilogramm unter Angabe des jeweiligen Fettgehalts in der Trockenmasse in Prozent,
 
 6. für Kondensmilch, Trockenmilcherzeugnisse, Sauermilchquark, Butter, Milchfett- und Milchstreichfetterzeugnisse, Käse, Molkenerzeugnisse und Milcheiweißerzeugnisse ergänzend zu Nummer 1 den Bestand am Ende des Meldezeitraums, jeweils in Kilogramm,
 
@@ -263,6 +541,8 @@ Im Sinne dieser Verordnung sind:
 9. jeweils in Kilogramm den Abgang von Molke und Molkenkonzentrat nach Abnehmergruppen und Verwendungszwecken einschließlich der Ausfuhr, unter Angabe des Molkeanteils in Flüssigmolkeäquivalent, sowie den Abgang von Molkenpulver nach Verwendungszwecken einschließlich der Ausfuhr,
 
 10. die sonstige Verwendung von Milch, Rahm und Nebenerzeugnissen im eigenen Unternehmen sowie den Abgang nach Abnehmergruppen und Verwendungszwecken, einschließlich der Ausfuhr in die Europäische Union und in Drittstaaten, unter Angabe der jeweiligen Erzeugnismenge in Kilogramm sowie des Fettgehalts in Fetteinheiten.
+
+Die Meldungen nach Satz 1 sind vorbehaltlich des Satzes 3 als monatliche Meldungen nach Maßgabe des § 7 Nummer 2 abzugeben. Abweichend davon sind die Angaben zum Eiweißgehalt sowie die Angaben nach Satz 1 Nummer 7 jährlich für das Kalenderjahr im Rahmen der Meldung für den Berichtsmonat Dezember abzugeben. Für die Meldung über die Herstellung von Mischfetterzeugnissen gilt § 4 Absatz 5.
 
 (3) Molkereien mit einer jährlichen Erzeugung von mehr als 250 000 Tonnen Konsummilch haben wöchentlich nach Maßgabe des § 7 Nummer 3 und nach Maßgabe des § 6 Absatz 3 den in der Vorwoche erzielten durchschnittlichen Verkaufspreis für ultrahocherhitzte teilentrahmte Konsummilch mit 1,5 Prozent Fettgehalt in Packungen zu 1,0 Liter zu melden. Der Preis ist in Euro je 100 Kilogramm Produktgewicht anzugeben.
 
@@ -296,6 +576,8 @@ Im Sinne dieser Verordnung sind:
 
 2. Haushaltszucker in Packungen mit 1,0 Kilogramm.
 
+Die Preise sind in Euro je Tonne Produktgewicht anzugeben.
+
 (5) Die Unternehmen haben wöchentlich nach Maßgabe des § 7 Nummer 3 den jeweils in der Vorwoche gezahlten durchschnittlichen Einkaufspreis zu melden für
 
 1. natives Olivenöl extra in Abfüllungen bis zu 1,0 Liter,
@@ -306,7 +588,7 @@ Im Sinne dieser Verordnung sind:
 
 4. Hackfleisch rein vom Schwein, gekühlt, unter Schutzatmosphäre abgepackt, oder tiefgefroren in Packungen bis zu 500 Gramm,
 
-5. Deutsche Markenbutter, geformt, in Packungen von 250 Gramm,
+5. Markenbutter, geformt, in Packungen von 250 Gramm,
 
 6. schnittfesten Mozzarella mit mindestens 45 Prozent Trockenmasse, gerieben, in Scheiben oder am Stück, in Packungen bis zu 500 Gramm,
 
@@ -315,6 +597,8 @@ Im Sinne dieser Verordnung sind:
 8. ganze Hähnchen der Klasse A, gekühlt oder tiefgefroren,
 
 9. Hähnchenbrustfilets, gekühlt, in Packungen bis zu 500 Gramm.
+
+Die Preise sind in Euro je 100 Kilogramm Produktgewicht anzugeben.
 
 (6) Die Meldepflicht nach den Absätzen 4 und 5 gilt nur für Erzeugnisse aus konventioneller Erzeugung. Von der Meldepflicht nach Absatz 5 Satz 1 Nummer 6 und 7 ausgenommen sind Erzeugnisse mit einer Herkunfts- und Ursprungsangabe nach der Verordnung (EU) 2024/1143 des Europäischen Parlaments und des Rates vom 11. April 2024 über geografische Angaben für Wein, Spirituosen und landwirtschaftliche Erzeugnisse und über garantiert traditionelle Spezialitäten und fakultative Qualitätsangaben für landwirtschaftliche Erzeugnisse sowie zur Änderung der Verordnungen (EU) Nr. 1308/2013, (EU) 2019/787 und (EU) 2019/1753 und zur Aufhebung der Verordnung (EU) Nr. 1151/2012 (ABl. L, 2024/1143, 23.4.2024) in der jeweils geltenden Fassung.
 
@@ -338,11 +622,15 @@ Im Sinne dieser Verordnung sind:
 
 5. Hersteller von Erfrischungs- und Fruchtsaftgetränken.
 
+Die Meldepflicht gilt nur, soweit der Jahresumsatz des Herstellers 250 000 000 Euro übersteigt.
+
 (3) Folgende Hersteller haben nach Maßgabe des § 7 Nummer 2 den im Vormonat gezahlten durchschnittlichen Einkaufspreis für Verarbeitungsmehl zu melden:
 
 1. Hersteller von Backwaren und Dauerbackwaren,
 
 2. Hersteller von gefrorener oder auf andere Weise haltbar gemachter Pizza.
+
+Die Meldepflicht gilt nur, soweit der Jahresumsatz des Herstellers 250 000 000 Euro übersteigt.
 
 (4) Hersteller von Hefe haben nach Maßgabe des § 7 Nummer 2 den im Vormonat gezahlten durchschnittlichen Einkaufspreis für Melasse zu melden.
 
@@ -356,6 +644,8 @@ Im Sinne dieser Verordnung sind:
 
 4. Hersteller von Schmelzkäse.
 
+Die Meldepflicht gilt nur, soweit der Jahresumsatz des Herstellers 250 000 000 Euro übersteigt.
+
 (6) Folgende Hersteller haben nach Maßgabe des § 7 Nummer 3 die in der Vorwoche gezahlten durchschnittlichen Einkaufspreise für zur Weiterverarbeitung verwendeten Käse der Sorten schnittfester Mozzarella mit mindestens 45 Prozent Trockenmasse, Edamer der Fettgehaltsstufe „Fettstufe“, Emmentaler der Fettgehaltsstufe „Vollfettstufe“ und Gouda der Fettgehaltsstufe „Vollfettstufe“ in Form von Blockware, getrennt nach diesen Sorten, zu melden:
 
 1. Hersteller von Backwaren und Dauerbackwaren,
@@ -363,6 +653,8 @@ Im Sinne dieser Verordnung sind:
 2. Hersteller von Fertiggerichten einschließlich gefrorener oder auf andere Weise haltbar gemachter Pizza,
 
 3. Hersteller von Schmelzkäse.
+
+Die Meldepflicht gilt nur, soweit der Jahresumsatz des Herstellers 250 000 000 Euro übersteigt. Von der Meldepflicht ausgenommen ist Käse mit einer Herkunfts- und Ursprungsangabe nach der Verordnung (EU) 2024/1143.
 
 (7) Hersteller von Fertiggerichten haben nach Maßgabe des § 7 Nummer 3 die in der Vorwoche gezahlten durchschnittlichen Einkaufspreise für Hackfleisch vom Rind, Hackfleisch vom Schwein, ganze Hähnchen der Klasse A und Hähnchenbrustfilets zu melden. Die Meldepflicht gilt nur, soweit der Jahresumsatz des Herstellers 250 000 000 Euro übersteigt.
 
@@ -398,11 +690,15 @@ Im Sinne dieser Verordnung sind:
 
 3. die Handelsregisternummer des Unternehmens.
 
+Er teilt Änderungen dieser Angaben mit der nächsten fälligen Meldung mit. Die zuständige Stelle erteilt dem meldepflichtigen Unternehmen ein Identifikationskennzeichen, das bei weiteren Meldungen zu verwenden ist. Sofern das Unternehmen aus mehreren Betrieben besteht, können für einzelne Betriebe Identifikationskennzeichen erteilt werden.
+
 (4a) Beabsichtigt eine Unternehmensgruppe, ihre Meldungen nach Absatz 3b getrennt abzugeben, so hat das leitende Unternehmen der Unternehmensgruppe der zuständigen Behörde
 
 1. die Übertragung der Meldepflicht auf die einkaufenden Unternehmen und den Umfang der übertragenen Meldepflicht anzuzeigen sowie
 
 2. die Stammdaten der einkaufenden Unternehmen gemäß Absatz 4 Satz 1 mitzuteilen.
+
+Anzeige und Mitteilung müssen spätestens zwei Wochen vor Abgabe der ersten Meldung durch die einkaufenden Unternehmen bei der zuständigen Behörde eingegangen sein.
 
 (5) Soweit keine nach § 2 Absatz 2 bis 10, § 3 Absatz 2 bis 4 oder Absatz 8, § 4 Absatz 2 bis 5, § 5 Absatz 1 bis 5, § 5a Absatz 2 oder 3, § 5b Absatz 4 oder 5 oder § 5c Absatz 2 bis 7 meldepflichtigen Tatbestände vorliegen, haben die jeweils Betroffenen dies nach Maßgabe des § 7 zu melden.
 
@@ -410,7 +706,15 @@ Im Sinne dieser Verordnung sind:
 
 Bei der zuständigen Stelle haben einzugehen:
 
-1. die abzugebenden Jahres- und Halbjahresmeldungen a)nach § 2 Absatz 2 Satz 1 Nummer 1, Absatz 3 Satz 1 Nummer 1, Absatz 4 Satz 1 Nummer 1, Absatz 5, Absatz 6, Absatz 7 Satz 1 Nummer 1, Absatz 8 Satz 1 Nummer 1 und Absatz 9 Satz 1 Nummer 1, § 4 Absatz 2 Satz 1 Nummer 1 Buchstabe a, Nummer 2 Buchstabe a, Absatz 3 Satz 1 Nummer 1 und Absatz 5 Satz 1 Nummer 1, § 5 Absatz 2 Satz 3 und § 5a Absatz 1 spätestens am 30. Tag nach Ablauf des jeweiligen Berichtszeitraums,b)nach § 2 Absatz 10 spätestens am 30. November eines Jahres für den vorangegangenen Berichtszeitpunkt,c)nach § 3 Absatz 5 spätestens am 31. Mai eines Jahres für das vorangegangene Wirtschaftsjahr,d)nach § 3 Absatz 6 und Absatz 7 Nummer 2 spätestens am 30. Oktober für das vorangegangene Wirtschaftsjahr, nach § 2 Absatz 2 Satz 1 Nummer 1, Absatz 3 Satz 1 Nummer 1, Absatz 4 Satz 1 Nummer 1, Absatz 5, Absatz 6, Absatz 7 Satz 1 Nummer 1, Absatz 8 Satz 1 Nummer 1 und Absatz 9 Satz 1 Nummer 1, § 4 Absatz 2 Satz 1 Nummer 1 Buchstabe a, Nummer 2 Buchstabe a, Absatz 3 Satz 1 Nummer 1 und Absatz 5 Satz 1 Nummer 1, § 5 Absatz 2 Satz 3 und § 5a Absatz 1 spätestens am 30. Tag nach Ablauf des jeweiligen Berichtszeitraums, nach § 2 Absatz 10 spätestens am 30. November eines Jahres für den vorangegangenen Berichtszeitpunkt, nach § 3 Absatz 5 spätestens am 31. Mai eines Jahres für das vorangegangene Wirtschaftsjahr, nach § 3 Absatz 6 und Absatz 7 Nummer 2 spätestens am 30. Oktober für das vorangegangene Wirtschaftsjahr,
+1. die abzugebenden Jahres- und Halbjahresmeldungen
+
+a) nach § 2 Absatz 2 Satz 1 Nummer 1, Absatz 3 Satz 1 Nummer 1, Absatz 4 Satz 1 Nummer 1, Absatz 5, Absatz 6, Absatz 7 Satz 1 Nummer 1, Absatz 8 Satz 1 Nummer 1 und Absatz 9 Satz 1 Nummer 1, § 4 Absatz 2 Satz 1 Nummer 1 Buchstabe a, Nummer 2 Buchstabe a, Absatz 3 Satz 1 Nummer 1 und Absatz 5 Satz 1 Nummer 1, § 5 Absatz 2 Satz 3 und § 5a Absatz 1 spätestens am 30. Tag nach Ablauf des jeweiligen Berichtszeitraums,
+
+b) nach § 2 Absatz 10 spätestens am 30. November eines Jahres für den vorangegangenen Berichtszeitpunkt,
+
+c) nach § 3 Absatz 5 spätestens am 31. Mai eines Jahres für das vorangegangene Wirtschaftsjahr,
+
+d) nach § 3 Absatz 6 und Absatz 7 Nummer 2 spätestens am 30. Oktober für das vorangegangene Wirtschaftsjahr,
 
 2. die nach § 2 Absatz 2 Satz 1 Nummer 2, Absatz 2a, Absatz 3 Satz 1 Nummer 2, Absatz 4 Satz 1 Nummer 2, Absatz 7 Satz 1 Nummer 2, Absatz 7a, Absatz 8 Satz 1 Nummer 2 und Absatz 9 Satz 1 Nummer 2, § 3 Absatz 2 bis 4 und Absatz 8, § 4 Absatz 2 Satz 1 Nummer 1 Buchstabe b, Absatz 2 Satz 1 Nummer 2 Buchstabe b, Absatz 3 Satz 1 Nummer 2, Absatz 4 Satz 1 Nummer 1 und Absatz 5 Satz 1 Nummer 2, § 5 Absatz 1 Satz 1 Nummer 1 bis 3, Absatz 2 Satz 2, § 5b Absatz 4 und § 5c Absatz 2 bis 4 abzugebenden monatlichen Meldungen spätestens am 20. Tag nach Ablauf des Berichtsmonats,
 

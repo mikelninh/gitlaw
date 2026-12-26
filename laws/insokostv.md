@@ -1,5 +1,4 @@
-# Verordnung über die Pauschalierung der sonstigen Kosten für die
-Erbringung von Insolvenzgeld
+# Verordnung über die Pauschalierung der sonstigen Kosten für die Erbringung von Insolvenzgeld
 
 **Abkürzung:** InsoKostV
 **Ausfertigungsdatum:** 1999-05-05

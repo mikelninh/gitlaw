@@ -2,7 +2,8 @@
 
 **Abkürzung:** GasNEV
 **Ausfertigungsdatum:** 2005-07-25
-**Stand:** Die V tritt gem. Art. 15 Abs. 2 G v. 22.12.2023 I Nr. 405 mit Ablauf des 31.12.2027 außer Kraft
+**Stand:** Zuletzt geändert durch Art. 3 V v. 27.7.2021 I 3229
+**Hinweis:** Die V tritt gem. Art. 15 Abs. 2 G v. 22.12.2023 I Nr. 405 mit Ablauf des 31.12.2027 außer Kraft
 
 ---
 
@@ -11,6 +12,56 @@
 Auf Grund des § 24 Satz 1 Nr. 1, 2 und 4 in Verbindung mit Satz 2 Nr. 1, 2, 4, 5, 6 und 7 sowie Satz 3 und 5 und des § 29 Abs. 3 des Energiewirtschaftsgesetzes vom 7. Juli 2005 (BGBl. I S. 1970) verordnet die Bundesregierung:
 
 ### Inhaltsübersicht
+
+| Teil 1 |  |  |  |
+| --- | --- | --- | --- |
+|  | Allgemeine Bestimmungen |  |  |
+| § 1 | Anwendungsbereich |  |  |
+| § 2 | Begriffsbestimmungen |  |  |
+| § 3 | Grundsätze der Entgeltbestimmung |  |  |
+| Teil 2 |  |  |  |
+|  | Methode zur Ermittlung der Netzentgelte |  |  |
+|  |  | Abschnitt 1 |  |
+|  |  |  | Kostenartenrechnung |
+| § 4 | Grundsätze der Netzkostenermittlung |  |  |
+| § 5 | Aufwandsgleiche Kostenpositionen |  |  |
+| § 6 | Kalkulatorische Abschreibungen |  |  |
+| § 6a | Preisindizes zur Ermittlung der Tagesneuwerte |  |  |
+| § 7 | Kalkulatorische Eigenkapitalverzinsung |  |  |
+| § 8 | Kalkulatorische Steuern |  |  |
+| § 9 | Kostenmindernde Erlöse und Erträge |  |  |
+| § 10 | Periodenübergreifende Saldierung |  |  |
+|  |  | Abschnitt 2 |  |
+|  |  |  | Kostenstellenrechnung |
+| § 11 | Grundsätze der Kostenverteilung |  |  |
+| § 12 | Kostenstellen |  |  |
+|  |  | Abschnitt 3 |  |
+|  |  |  | Kostenträgerrechnung |
+| § 13 | Grundsätze der Entgeltermittlung |  |  |
+| § 14 | Teilnetze |  |  |
+| § 15 | Ermittlung der Netzentgelte |  |  |
+| § 16 | Verprobung |  |  |
+| § 17 | (weggefallen) |  |  |
+| § 18 | Besondere Regeln für örtliche Verteilernetze |  |  |
+| § 19 | Besondere Regeln für Fernleitungsnetze |  |  |
+| § 20 | Sonderformen der Netznutzung |  |  |
+| § 20a |  |  |  |
+| § 20b |  |  |  |
+| § 21 | Netzentgeltbildung bei Anreizregulierung |  |  |
+| Teil 3 |  |  |  |
+|  | (weggefallen) |  |  |
+| §§ 22 bis 26 | (weggefallen) |  |  |
+| Teil 4 |  |  |  |
+|  | Pflichten der Netzbetreiber |  |  |
+| § 27 | (weggefallen) |  |  |
+| § 28 | Dokumentation |  |  |
+| § 29 | Mitteilungen gegenüber der Regulierungsbehörde |  |  |
+| Teil 5 |  |  |  |
+|  | Sonstige Bestimmungen |  |  |
+| § 30 | Festlegungen der Regulierungsbehörde |  |  |
+| § 31 | Ordnungswidrigkeiten |  |  |
+| § 32 | Übergangsregelungen |  |  |
+| § 33 | Inkrafttreten |  |  |
 
 ## Teil 1: Allgemeine Bestimmungen
 
@@ -22,11 +73,23 @@ Diese Verordnung regelt die Festlegung der Methode zur Bestimmung der Entgelte f
 
 Im Sinne dieser Verordnung bedeutet
 
-1. Gaswirtschaftsjahr der Zeitraum vom 1. Oktober, 6.00 Uhr, eines Kalenderjahres bis zum 1. Oktober, 6.00 Uhr, des folgenden Kalenderjahres;
+1. Gaswirtschaftsjahr
 
-2. Kalkulationsperiode das Geschäftsjahr des Betreibers eines Gasfernleitungs- oder Gasverteilernetzes;
+der Zeitraum vom 1. Oktober, 6.00 Uhr, eines Kalenderjahres bis zum 1. Oktober, 6.00 Uhr, des folgenden Kalenderjahres;
 
-3. Überregionales Gasfernleitungsnetz ein Fernleitungsnetz, in das Gas an der Grenze zur Bundesrepublik Deutschland oder an einem Übergabepunkt aus einer inländischen Produktionsleitung eingespeist wird und dasa)dem Transport des Gases zu einem Ausspeisepunkt an der Grenze der Bundesrepublik Deutschland dient oder b)ausschließlich oder überwiegend dem Import von Erdgas oder dem Transport von im Inland produzierten Erdgas dient und aus dem im Inland ganz oder überwiegend Gas in nachgelagerte Gasverteilernetze eingespeist wird. dem Transport des Gases zu einem Ausspeisepunkt an der Grenze der Bundesrepublik Deutschland dient oder ausschließlich oder überwiegend dem Import von Erdgas oder dem Transport von im Inland produzierten Erdgas dient und aus dem im Inland ganz oder überwiegend Gas in nachgelagerte Gasverteilernetze eingespeist wird.
+2. Kalkulationsperiode
+
+das Geschäftsjahr des Betreibers eines Gasfernleitungs- oder Gasverteilernetzes;
+
+3. Überregionales Gasfernleitungsnetz
+
+ein Fernleitungsnetz, in das Gas an der Grenze zur Bundesrepublik Deutschland oder an einem Übergabepunkt aus einer inländischen Produktionsleitung eingespeist wird und das
+
+a) dem Transport des Gases zu einem Ausspeisepunkt an der Grenze der Bundesrepublik Deutschland dient oder
+
+b) ausschließlich oder überwiegend dem Import von Erdgas oder dem Transport von im Inland produzierten Erdgas dient und aus dem im Inland ganz oder überwiegend Gas in nachgelagerte Gasverteilernetze eingespeist wird.
+
+Im Übrigen finden die Begriffsbestimmungen der Gasnetzzugangsverordnung entsprechende Anwendung.
 
 ### § 3 — Grundsätze der Entgeltbestimmung
 
@@ -76,6 +139,8 @@ Im Sinne dieser Verordnung bedeutet
 
 2. des fremdfinanzierten Anteils der Altanlagen ist die Summe aller anlagenspezifisch und ausgehend von den jeweiligen, im Zeitpunkt ihrer Errichtung erstmalig aktivierten Anschaffungs- und Herstellungskosten (historische Anschaffungs- und Herstellungskosten) ermittelten Abschreibungsbeträge aller Altanlagen zu bilden und anschließend mit der Fremdkapitalquote zu multiplizieren.
 
+Die Eigenkapitalquote ergibt sich rechnerisch als Quotient aus dem betriebsnotwendigen Eigenkapital und den kalkulatorisch ermittelten Restwerten des betriebsnotwendigen Vermögens zu historischen Anschaffungs- und Herstellungskosten. Die anzusetzende Eigenkapitalquote wird kalkulatorisch für die Berechnung der Netzentgelte auf höchstens 40 Prozent begrenzt. Die Fremdkapitalquote ist die Differenz zwischen 100 Prozent und der Eigenkapitalquote.
+
 (3) Der Tagesneuwert ist der unter Berücksichtigung der technischen Entwicklung maßgebliche Anschaffungswert zum jeweiligen Bewertungszeitpunkt. Die Umrechnung der historischen Anschaffungs- und Herstellungskosten der betriebsnotwendigen Anlagegüter auf Tagesneuwerte zum jeweiligen Stichtag erfolgt unter Verwendung von Indexreihen des Statistischen Bundesamtes nach Maßgabe des § 6a. Im Falle der Gasversorgungsnetze in Berlin, Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen können für jene Anlagegüter, deren Errichtung zeitlich vor ihrer erstmaligen Bewertung in Deutscher Mark liegt, die Anschaffungs- und Herstellungskosten unter Verwendung zeitnaher üblicher Anschaffungs- und Herstellungskosten und einer Rückrechnung mittels der anwendbaren Preisindizes ermittelt werden.
 
 (4) Die kalkulatorischen Abschreibungen der Neuanlagen sind ausgehend von den jeweiligen historischen Anschaffungs- und Herstellungskosten nach der linearen Abschreibungsmethode zu ermitteln.
@@ -88,27 +153,47 @@ Im Sinne dieser Verordnung bedeutet
 
 ### § 6a — Preisindizes zur Ermittlung der Tagesneuwerte
 
-(1) Bei der Ermittlung der Tagesneuwerte nach § 6 Absatz 3 Satz 2 sind folgende Indexreihen des Statistischen Bundesamtes
+(1) Bei der Ermittlung der Tagesneuwerte nach § 6 Absatz 3 Satz 2 sind folgende Indexreihen des Statistischen Bundesamtes heranzuziehen:
 
 1. für die Anlagengruppen I.2 Grundstücksanlagen, I.3 Betriebsgebäude, I.4 Verwaltungsgebäude, III.8 Gebäude, Verkehrswege und V.9 Gebäude (Mess-, Regel- und Zähleranlagen) der Anlage 1 die Indexreihe Gewerbliche Betriebsgebäude, Bauleistungen am Bauwerk ohne Umsatzsteuer (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft);
 
 2. für die Anlagengruppen Rohrleitungen und Hausanschlussleitungen IV.1.1 Stahlleitungen PE ummantelt, IV.1.2 Stahlleitungen kathodisch geschützt, IV.1.3 Stahlleitungen bitumiert, IV.2 Grauguss (> DN 150), IV.3 Duktiler Guss, IV.4 Polyethylen (PE-HD) und IV.5 Polyvenylchlorid (PVC) der Anlage 1 die Indexreihe Ortskanäle, Bauleistungen am Bauwerk (Tiefbau), ohne Umsatzsteuer (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft);
 
-3. für die Anlagengruppen IV.1.1 Stahlleitungen PE ummantelt, IV.1.2 Stahlleitungen kathodisch geschützt und IV.1.3 Stahlleitungen bitumiert, der Anlage 1, die für den Gastransport mit einem Druck größer als 16 bar ausgelegt sind, a)die Indexreihe Stahlrohre, Rohrform-, Rohrverschluss- und Rohrverbindungsstücke aus Eisen und Stahl (Statistisches Bundesamt, Fachserie 17, Index der Erzeugerpreise gewerblicher Produkte) mit einem Anteil von 40 Prozent undb)die Indexreihe Ortskanäle, Bauleistungen am Bauwerk (Tiefbau), ohne Umsatzsteuer (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft) mit einem Anteil von 60 Prozent; die Indexreihe Stahlrohre, Rohrform-, Rohrverschluss- und Rohrverbindungsstücke aus Eisen und Stahl (Statistisches Bundesamt, Fachserie 17, Index der Erzeugerpreise gewerblicher Produkte) mit einem Anteil von 40 Prozent und die Indexreihe Ortskanäle, Bauleistungen am Bauwerk (Tiefbau), ohne Umsatzsteuer (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft) mit einem Anteil von 60 Prozent;
+3. für die Anlagengruppen IV.1.1 Stahlleitungen PE ummantelt, IV.1.2 Stahlleitungen kathodisch geschützt und IV.1.3 Stahlleitungen bitumiert, der Anlage 1, die für den Gastransport mit einem Druck größer als 16 bar ausgelegt sind,
+
+a) die Indexreihe Stahlrohre, Rohrform-, Rohrverschluss- und Rohrverbindungsstücke aus Eisen und Stahl (Statistisches Bundesamt, Fachserie 17, Index der Erzeugerpreise gewerblicher Produkte) mit einem Anteil von 40 Prozent und
+
+b) die Indexreihe Ortskanäle, Bauleistungen am Bauwerk (Tiefbau), ohne Umsatzsteuer (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft) mit einem Anteil von 60 Prozent;
 
 4. für alle übrigen Anlagengruppen, mit Ausnahme der Anlagengruppe I.1 Grundstücke der Anlage 1, der Index der Erzeugerpreise gewerblicher Produkte gesamt (ohne Mineralölerzeugnisse) (Statistisches Bundesamt, Fachserie 17, Index der Erzeugerpreise gewerblicher Produkte).
 
 (2) Sofern die in Absatz 1 genannten Indexreihen des Statistischen Bundesamtes nicht für den notwendigen Zeitraum der Vergangenheit verfügbar sind, sind der Ermittlung der Tagesneuwerte Ersatzindexreihen zu Grunde zu legen, die mit den in Absatz 1 genannten Indexreihen zu verketten sind. Die Verkettungsfaktoren ergeben sich jeweils aus der Division des am weitesten in der Vergangenheit liegenden Indexwertes der Indexreihe gemäß Absatz 1 durch den Indexwert der Ersatzindexreihe für dasselbe Beobachtungsjahr. Es sind folgende Ersatzindexreihen heranzuziehen:
 
-1. für die Indexreihe Gewerbliche Betriebsgebäude, Bauleistungen am Bauwerk, ohne Umsatzsteuer a)für den Zeitraum von 1958 bis 1968 die Indexreihe Gewerbliche Betriebsgebäude, Bauleistungen am Bauwerk, mit Umsatzsteuer (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft) undb)für den Zeitraum vor 1958 die Indexreihe Wiederherstellungswerte für 1913/1914 erstellte Wohngebäude (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft); für den Zeitraum von 1958 bis 1968 die Indexreihe Gewerbliche Betriebsgebäude, Bauleistungen am Bauwerk, mit Umsatzsteuer (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft) und für den Zeitraum vor 1958 die Indexreihe Wiederherstellungswerte für 1913/1914 erstellte Wohngebäude (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft);
+1. für die Indexreihe Gewerbliche Betriebsgebäude, Bauleistungen am Bauwerk, ohne Umsatzsteuer
 
-2. für die Indexreihe Ortskanäle, Bauleistungen am Bauwerk (Tiefbau), ohne Umsatzsteuer a)für den Zeitraum von 1958 bis 1968 die Indexreihe Ortskanäle, Bauleistungen am Bauwerk (Tiefbau), mit Umsatzsteuer (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft) undb)für den Zeitraum vor 1958 die Indexreihe Wiederherstellungswerte für 1913/1914 erstellte Wohngebäude (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft); für den Zeitraum von 1958 bis 1968 die Indexreihe Ortskanäle, Bauleistungen am Bauwerk (Tiefbau), mit Umsatzsteuer (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft) und für den Zeitraum vor 1958 die Indexreihe Wiederherstellungswerte für 1913/1914 erstellte Wohngebäude (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft);
+a) für den Zeitraum von 1958 bis 1968 die Indexreihe Gewerbliche Betriebsgebäude, Bauleistungen am Bauwerk, mit Umsatzsteuer (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft) und
 
-3. für die Indexreihe Stahlrohre, Rohrform-, Rohrverschluss- und Rohrverbindungsstücke aus Eisen und Stahl a)für den Zeitraum von 2000 bis 2004 die Indexreihe Rohre aus Eisen oder Stahl (Statistisches Bundesamt, Fachserie 17, Index Erzeugerpreise gewerblicher Produkte),b)für den Zeitraum von 1968 bis 1999 die Indexreihe Präzisionsstahlrohre, nahtlos und geschweißt (Statistisches Bundesamt, Fachserie 17, Index der Erzeugerpreise gewerblicher Produkte) undc)für den Zeitraum vor 1968 die Indexreihe Eisen und Stahl (Statistisches Bundesamt, Fachserie 17, Index der Erzeugerpreise gewerblicher Produkte); für den Zeitraum von 2000 bis 2004 die Indexreihe Rohre aus Eisen oder Stahl (Statistisches Bundesamt, Fachserie 17, Index Erzeugerpreise gewerblicher Produkte), für den Zeitraum von 1968 bis 1999 die Indexreihe Präzisionsstahlrohre, nahtlos und geschweißt (Statistisches Bundesamt, Fachserie 17, Index der Erzeugerpreise gewerblicher Produkte) und für den Zeitraum vor 1968 die Indexreihe Eisen und Stahl (Statistisches Bundesamt, Fachserie 17, Index der Erzeugerpreise gewerblicher Produkte);
+b) für den Zeitraum vor 1958 die Indexreihe Wiederherstellungswerte für 1913/1914 erstellte Wohngebäude (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft);
+
+2. für die Indexreihe Ortskanäle, Bauleistungen am Bauwerk (Tiefbau), ohne Umsatzsteuer
+
+a) für den Zeitraum von 1958 bis 1968 die Indexreihe Ortskanäle, Bauleistungen am Bauwerk (Tiefbau), mit Umsatzsteuer (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft) und
+
+b) für den Zeitraum vor 1958 die Indexreihe Wiederherstellungswerte für 1913/1914 erstellte Wohngebäude (Statistisches Bundesamt, Fachserie 17, Preisindizes für die Bauwirtschaft);
+
+3. für die Indexreihe Stahlrohre, Rohrform-, Rohrverschluss- und Rohrverbindungsstücke aus Eisen und Stahl
+
+a) für den Zeitraum von 2000 bis 2004 die Indexreihe Rohre aus Eisen oder Stahl (Statistisches Bundesamt, Fachserie 17, Index Erzeugerpreise gewerblicher Produkte),
+
+b) für den Zeitraum von 1968 bis 1999 die Indexreihe Präzisionsstahlrohre, nahtlos und geschweißt (Statistisches Bundesamt, Fachserie 17, Index der Erzeugerpreise gewerblicher Produkte) und
+
+c) für den Zeitraum vor 1968 die Indexreihe Eisen und Stahl (Statistisches Bundesamt, Fachserie 17, Index der Erzeugerpreise gewerblicher Produkte);
 
 4. für die Indexreihe der Erzeugerpreise gewerblicher Produkte gesamt (ohne Mineralölerzeugnisse) für den Zeitraum vor 1976 die Indexreihe der Erzeugerpreise gewerblicher Produkte gesamt (Statistisches Bundesamt, Fachserie 17, Index der Erzeugerpreise gewerblicher Produkte).
 
 (3) Der Tagesneuwert im Basisjahr eines im Jahr t angeschafften Anlagegutes ergibt sich durch die Multiplikation des Indexfaktors des Jahres t mit den historischen Anschaffungs- oder Herstellungskosten. Der Indexfaktor des Jahres t ergibt sich aus dem Quotienten des Indexwertes des Basisjahres und dem Indexwert des Jahres t und ist auf vier Nachkommastellen zu runden.
+
+Amtlicher Hinweis: Zu beziehen beim Statistischen Bundesamt, Gustav-Stresemann-Ring 11, 65189 Wiesbaden; auch zu beziehen über www.destatis.de.
 
 ### § 7 — Kalkulatorische Eigenkapitalverzinsung
 
@@ -121,6 +206,8 @@ Im Sinne dieser Verordnung bedeutet
 3. kalkulatorischen Restwerte des Sachanlagevermögens der betriebsnotwendigen Neuanlagen bewertet zu historischen Anschaffungs- und Herstellungskosten und
 
 4. Bilanzwerte der betriebsnotwendigen Finanzanlagen und Bilanzwerte des betriebsnotwendigen Umlaufvermögens unter Abzug des Steueranteils der Sonderposten mit Rücklageanteil
+
+und unter Abzug des Abzugskapitals und des verzinslichen Fremdkapitals. Grundstücke sind zu Anschaffungskosten anzusetzen. Es ist jeweils der Mittelwert aus Jahresanfangs- und Jahresendbestand anzusetzen. Soweit das nach Satz 2 ermittelte betriebsnotwendige Eigenkapital einen Anteil von 40 Prozent des sich aus der Summe der Werte nach Satz 2 Nr. 1 bis 4 ergebenden betriebsnotwendigen Vermögens übersteigt, ist der übersteigende Anteil dieses Eigenkapitals gemäß Absatz 7 zu verzinsen.
 
 (2) Als Abzugskapital ist das zinslos zur Verfügung stehende Kapital zu behandeln. Es ist jeweils der Mittelwert aus Jahresanfangs- und Jahresendbestand der folgenden Positionen anzusetzen:
 
@@ -154,6 +241,8 @@ Im Sinne dieser Verordnung bedeutet
 
 2. Umlaufsrenditen inländischer Inhaberschuldverschreibungen – Anleihen von Unternehmen (Nicht-MFIs).
 
+Bei der Bestimmung des gewichteten Durchschnitts wird der Durchschnitt der Umlaufsrenditen nach Satz 1 Nummer 1 einfach gewichtet und der Durchschnitt der Umlaufsrenditen nach Satz 1 Nummer 2 zweifach gewichtet. Weitere Zuschläge sind unzulässig.
+
 ### § 8 — Kalkulatorische Steuern
 
 Im Rahmen der Ermittlung der Netzkosten kann die dem Netzbereich sachgerecht zuzuordnende Gewerbesteuer als kalkulatorische Kostenposition in Ansatz gebracht werden.
@@ -172,6 +261,8 @@ Im Rahmen der Ermittlung der Netzkosten kann die dem Netzbereich sachgerecht zuz
 
 5. sonstige Erträge und Erlöse
 
+der netzbezogenen Gewinn- und Verlustrechnung zu entnehmen sind, von den Netzkosten in Abzug zu bringen. Einnahmen nach § 140 des Telekommunikationsgesetzes sind sachlich nicht dem Netzbetrieb zuzurechnen. Die von gasverbrauchenden Anschlussnehmern entrichteten Baukostenzuschüsse sind über eine Dauer von 20 Jahren linear aufzulösen und jährlich netzkostenmindernd anzusetzen.
+
 (2) Baukostenzuschüsse, die im Zusammenhang mit der Errichtung eines Anschlusses für die Einspeisung von Gas entrichtet wurden, sind anschlussindividuell über die Dauer von 20 Jahren linear aufzulösen.
 
 ### § 10 — Periodenübergreifende Saldierung
@@ -181,6 +272,8 @@ Soweit die Netzentgelte nicht im Wege der Anreizregulierung nach § 21a des Ener
 1. den in dieser Kalkulationsperiode aus Netzentgelten erzielten Erlösen und
 
 2. den für diese Kalkulationsperiode nach Abschnitt 1 des Teils 2 zu Grunde gelegten Netzkosten
+
+zu ermitteln. Liegen die Erlöse nach Satz 1 Nr. 1 über den Kosten nach Satz 1 Nr. 2, ist der Differenzbetrag zuzüglich einer Verzinsung des durchschnittlich gebundenen Betrages mit einem angemessenen Zinssatz kostenmindernd in Ansatz zu bringen. Liegen die Erlöse nach Satz 1 Nr. 1 unter den Kosten nach Satz 1 Nr. 2, kann der Differenzbetrag zuzüglich einer Verzinsung des durchschnittlichen Differenzbetrages mit einem angemessenen Zinssatz kostenerhöhend in Ansatz gebracht werden. Eine Saldierung erfolgt jeweils über die drei folgenden Kalkulationsperioden. Der durchschnittlich gebundene Betrag ist der Mittelwert der Differenz aus den erzielten Erlösen und den zu deckenden Kosten. Der durchschnittliche Differenzbetrag ist der Mittelwert der Differenz aus den zu deckenden Kosten und den erzielten Erlösen.
 
 ## Abschnitt 2: Kostenstellenrechnung
 
@@ -221,6 +314,8 @@ Für die Ermittlung der Netzentgelte haben Betreiber von Gasversorgungsnetzen al
 2. Beachtung der Diskriminierungsfreiheit,
 
 3. Setzen von Anreizen für eine effiziente Nutzung der vorhandenen Kapazitäten im Leitungsnetz.
+
+Zur Ermittlung von Anreizmöglichkeiten im Sinne des Satzes 2 Nr. 3 hat der Netzbetreiber in Vorbereitung der Entgeltbildung für die Einspeisepunkte eine Lastflusssimulation nach dem Stand der Technik durchzuführen, bei der insbesondere die unterschiedliche Belastung der Kapazitäten im Leitungsnetz durch die Nutzung alternativer Einspeisepunkte simuliert wird. Die Ergebnisse dieser Simulation sind vom Netzbetreiber zu dokumentieren; die Dokumentation ist der Regulierungsbehörde auf Verlangen vorzulegen.
 
 (3) Die Bildung der Ausspeiseentgelte erfolgt möglichst verursachungsgerecht durch den Netzbetreiber auf Grundlage der nach Absatz 1 auf die Ausspeisepunkte umzulegenden Netzkosten nach anerkannten betriebswirtschaftlichen Verfahren. Dabei können auch die Lage der Ausspeisepunkte, deren Entfernung zu den Einspeisepunkten und die Druckstufe im Ausspeisepunkt Berücksichtigung finden. Im Übrigen gelten die Anforderungen nach Absatz 2 Satz 2 Nr. 1 bis 3 entsprechend.
 
@@ -294,6 +389,8 @@ Die Kosten
 
 – für die vom Netzbetreiber gemäß § 20a an den Transportkunden von Biogas zu zahlenden Entgelte für vermiedene Netzkosten
 
+werden bundesweit umgelegt.
+
 ### § 21 — Netzentgeltbildung bei Anreizregulierung
 
 (1) Soweit die Kosten einer Regulierung nach der Anreizregulierungsverordnung unterliegen, werden die Entgelte für den Zugang zu den Energieversorgungsnetzen aus den nach § 32 Absatz 1 Nummer 1 der Anreizregulierungsverordnung festgelegten Erlösobergrenzen ermittelt. Dies erfolgt entsprechend den Vorschriften der §§ 11 bis 16 und 18 bis 20b.
@@ -323,6 +420,8 @@ Die Kosten
 4. einen Anhang und
 
 5. den vollständigen Prüfungsbericht des Wirtschaftsprüfers zum Jahresabschluss nebst allen Ergänzungsbänden.
+
+Die Angaben nach Satz 2 Nr. 1 und 2 müssen einen sachkundigen Dritten in die Lage versetzen, ohne weitere Informationen die Ermittlung der Netzentgelte vollständig nachzuvollziehen. Der Bericht ist zehn Jahre aufzubewahren.
 
 (2) Der zu dem Bericht nach Absatz 1 Satz 2 Nr. 4 zu erstellende Anhang muss enthalten:
 
@@ -410,20 +509,113 @@ Die Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage 1 — (zu § 6 Abs. 5 Satz 1)
+### Anlage 1 — (zu § 6 Abs. 5 Satz 1) Betriebsgewöhnliche Nutzungsdauern von Anlagegütern in der Gasversorgung
 
-### Anlage 2 — (zu § 12 Satz 1)
+(Fundstelle des Originaltextes: BGBl. I 2005, 2207 - 2208)
+
+| Anlagengruppen | Jahre |  |
+| --- | --- | --- |
+| I. | Allgemeine Anlagen |  |
+| 1. | Grundstücke | - |
+| 2. | Grundstücksanlagen, Bauten für Transportwesen | 25-35 |
+| 3. | Betriebsgebäude | 50-60 |
+| 4. | Verwaltungsgebäude | 60-70 |
+| 5. | Gleisanlagen, Eisenbahnwagen | 23-27 |
+| 6. | Geschäftsausstattung (ohne EDV, Werkzeuge/Geräte); Vermittlungseinrichtungen | 8-10 |
+| 7. | Werkzeuge/Geräte | 14-18 |
+| 8. | Lagereinrichtung | 14-25 |
+| 9. | EDV-Anlagen |  |
+| 9.1 Hardware | 4-8 |  |
+| 9.2 Software | 3-5 |  |
+| 10. | Fahrzeuge |  |
+| 10.1 Leichtfahrzeuge | 5 |  |
+| 10.2 Schwerfahrzeuge | 8 |  |
+| II. | Gasbehälter | 45-55 |
+| III. | Erdgasverdichteranlagen |  |
+| 1. | Erdgasverdichtung | 25 |
+| 2. | Gasreinigungsanlage | 25 |
+| 3. | Piping und Armaturen | 25 |
+| 4. | Gasmessanlage | 25 |
+| 5. | Sicherheitseinrichtungen | 25 |
+| 6. | Leit- und Energietechnik | 20 |
+| 7. | Nebenanlagen | 25 |
+| 8. | Gebäude, Verkehrswege | siehe I.2 und I.3 |
+| IV. | Rohrleitungen/Hausanschlussleitungen |  |
+| 1. | Stahlleitungen |  |
+| 1.1 PE ummantelt | 45-55 |  |
+| 1.2 kathodisch geschützt | 55-65 |  |
+| 1.3 bituminiert | 45-55 |  |
+| 2. | Grauguss (> DN 150) | 45-55 |
+| 3. | Duktiler Guss | 45-55 |
+| 4. | Polyethylen (PE-HD) | 45-55 |
+| 5. | Polyvenylchlorid (PVC) | 30-40 |
+| 6. | Armaturen/Armaturenstationen | 45 |
+| 7. | Molchschleusen | 45 |
+| 8. | Sicherheitseinrichtungen | 45 |
+| V. | Mess-, Regel- und Zähleranlagen |  |
+| 1. | Gaszähler der Verteilung | 8-16 |
+| 2. | Hausdruckregler/Zählerregler | 15-25 |
+| 3. | Messeinrichtung | 45 |
+| 4. | Regeleinrichtung | 45 |
+| 5. | Sicherheitseinrichtungen | 20-30 |
+| 6. | Leit- und Energietechnik | 10-30 |
+| 7. | Verdichter in Gasmischanlagen je nach Einsatzdauer | 15-30 |
+| 8. | Nebenanlagen | 15-30 |
+| 9. | Gebäude | 60 |
+| VI. | Fernwirkanlagen | 15-20 |
+
+### Anlage 2 — (zu § 12 Satz 1) Haupt- und Nebenkostenstellen
+
+Fundstelle des Originaltextes: BGBl. I 2005, 2209
 
 1. Hauptkostenstelle "Systemdienstleistungen"
 
-2. Hauptkostenstelle "Hochdrucknetz"2.1Nebenkostenstelle "Hochdruckleitungsnetz": Kosten der Hochdruckleitungen;2.2Nebenkostenstelle "Hochdruckanlagen": Kosten der Hochdruck-Übernahmestationen und -Regleranlagen, der Reduzier- und Verteilerstationen; anteilige Berücksichtigung der zu diesen Anlagen zugehörigen Sekundärtechnik, Gebäude und Grundstücke;2.3Nebenkostenstelle "Verdichteranlagen": Kosten der Verdichteranlagen; anteilige Berücksichtigung der zu diesen Anlagen zugehörigen Sekundärtechnik, Gebäude und Grundstücke. Nebenkostenstelle "Hochdruckleitungsnetz": Kosten der Hochdruckleitungen; Nebenkostenstelle "Hochdruckanlagen": Kosten der Hochdruck-Übernahmestationen und -Regleranlagen, der Reduzier- und Verteilerstationen; anteilige Berücksichtigung der zu diesen Anlagen zugehörigen Sekundärtechnik, Gebäude und Grundstücke; Nebenkostenstelle "Verdichteranlagen": Kosten der Verdichteranlagen; anteilige Berücksichtigung der zu diesen Anlagen zugehörigen Sekundärtechnik, Gebäude und Grundstücke.
+2. Hauptkostenstelle "Hochdrucknetz"
 
-3. Hauptkostenstelle "Mitteldrucknetz"3.1Nebenkostenstelle "Mitteldruckleitungsnetz": Kosten der Mitteldruckleitungen;3.2Nebenkostenstelle "Mitteldruckanlagen": Kosten der Mitteldruck-Übernahmestationen und -Regleranlagen, der Reduzier- und Verteilerstationen; anteilige Berücksichtigung der zu diesen Anlagen zugehörigen Sekundärtechnik, Gebäude und Grundstücke;3.3Nebenkostenstelle "Verdichteranlagen": Kosten der Verdichteranlagen; anteilige Berücksichtigung der zu diesen Anlagen zugehörigen Sekundärtechnik, Gebäude und Grundstücke. Nebenkostenstelle "Mitteldruckleitungsnetz": Kosten der Mitteldruckleitungen; Nebenkostenstelle "Mitteldruckanlagen": Kosten der Mitteldruck-Übernahmestationen und -Regleranlagen, der Reduzier- und Verteilerstationen; anteilige Berücksichtigung der zu diesen Anlagen zugehörigen Sekundärtechnik, Gebäude und Grundstücke; Nebenkostenstelle "Verdichteranlagen": Kosten der Verdichteranlagen; anteilige Berücksichtigung der zu diesen Anlagen zugehörigen Sekundärtechnik, Gebäude und Grundstücke.
+2.1 Nebenkostenstelle "Hochdruckleitungsnetz": Kosten der Hochdruckleitungen;
 
-4. Hauptkostenstelle "Niederdrucknetz"4.1Nebenkostenstelle "Niederdruckleitungsnetz": Kosten der Niederdruckleitungen;4.2Nebenkostenstelle "Niederdruckanlagen": Kosten der Niederdruck-Übernahmestationen und -Regleranlagen, der Reduzier- und Verteilerstationen; anteilige Berücksichtigung der zu diesen Anlagen zugehörigen Sekundärtechnik, Gebäude und Grundstücke;4.3Nebenkostenstelle "Anlagen der Öffentlichen Beleuchtung": Kosten der Anlagen der öffentlichen Beleuchtung;4.4Nebenkostenstelle "Hausanschlussleitungen und Hausanschlüsse": Kosten der Erstellung von Hausanschlüssen und Hausanschlussleitungen. Nebenkostenstelle "Niederdruckleitungsnetz": Kosten der Niederdruckleitungen; Nebenkostenstelle "Niederdruckanlagen": Kosten der Niederdruck-Übernahmestationen und -Regleranlagen, der Reduzier- und Verteilerstationen; anteilige Berücksichtigung der zu diesen Anlagen zugehörigen Sekundärtechnik, Gebäude und Grundstücke; Nebenkostenstelle "Anlagen der Öffentlichen Beleuchtung": Kosten der Anlagen der öffentlichen Beleuchtung; Nebenkostenstelle "Hausanschlussleitungen und Hausanschlüsse": Kosten der Erstellung von Hausanschlüssen und Hausanschlussleitungen.
+2.2 Nebenkostenstelle "Hochdruckanlagen": Kosten der Hochdruck-Übernahmestationen und -Regleranlagen, der Reduzier- und Verteilerstationen; anteilige Berücksichtigung der zu diesen Anlagen zugehörigen Sekundärtechnik, Gebäude und Grundstücke;
 
-5. Hauptkostenstelle "Messung":5.1Nebenkostenstelle "Messung Hochdruckleitungsnetz";5.2Nebenkostenstelle "Messung Mitteldruckleitungsnetz";5.3Nebenkostenstelle "Messung Niederdruckleitungsnetz". Nebenkostenstelle "Messung Hochdruckleitungsnetz"; Nebenkostenstelle "Messung Mitteldruckleitungsnetz"; Nebenkostenstelle "Messung Niederdruckleitungsnetz".
+2.3 Nebenkostenstelle "Verdichteranlagen": Kosten der Verdichteranlagen; anteilige Berücksichtigung der zu diesen Anlagen zugehörigen Sekundärtechnik, Gebäude und Grundstücke.
 
-5a. Hauptkostenstelle „Messstellenbetrieb“ 5a.1Nebenkostenstelle „Messstellenbetrieb Hochdruckleitungsnetz“;5a.2Nebenkostenstelle „Messstellenbetrieb Mitteldruckleitungsnetz“;5a.3Nebenkostenstelle „Messstellenbetrieb Niederdruckleitungsnetz“. Nebenkostenstelle „Messstellenbetrieb Hochdruckleitungsnetz“; Nebenkostenstelle „Messstellenbetrieb Mitteldruckleitungsnetz“; Nebenkostenstelle „Messstellenbetrieb Niederdruckleitungsnetz“.
+3. Hauptkostenstelle "Mitteldrucknetz"
 
-6. Hauptkostenstelle "Abrechnung": Kosten der kaufmännischen Bearbeitung der Zählerdaten; Kosten der Beibringung fälliger Entgelte für die Netznutzung und Abrechnung;6.1Nebenkostenstelle "Abrechnung Hochdruckleitungsnetz";6.2Nebenkostenstelle "Abrechnung Mitteldruckleitungsnetz";6.3Nebenkostenstelle "Abrechnung Niederdruckleitungsnetz". Nebenkostenstelle "Abrechnung Hochdruckleitungsnetz"; Nebenkostenstelle "Abrechnung Mitteldruckleitungsnetz"; Nebenkostenstelle "Abrechnung Niederdruckleitungsnetz".
+3.1 Nebenkostenstelle "Mitteldruckleitungsnetz": Kosten der Mitteldruckleitungen;
+
+3.2 Nebenkostenstelle "Mitteldruckanlagen": Kosten der Mitteldruck-Übernahmestationen und -Regleranlagen, der Reduzier- und Verteilerstationen; anteilige Berücksichtigung der zu diesen Anlagen zugehörigen Sekundärtechnik, Gebäude und Grundstücke;
+
+3.3 Nebenkostenstelle "Verdichteranlagen": Kosten der Verdichteranlagen; anteilige Berücksichtigung der zu diesen Anlagen zugehörigen Sekundärtechnik, Gebäude und Grundstücke.
+
+4. Hauptkostenstelle "Niederdrucknetz"
+
+4.1 Nebenkostenstelle "Niederdruckleitungsnetz": Kosten der Niederdruckleitungen;
+
+4.2 Nebenkostenstelle "Niederdruckanlagen": Kosten der Niederdruck-Übernahmestationen und -Regleranlagen, der Reduzier- und Verteilerstationen; anteilige Berücksichtigung der zu diesen Anlagen zugehörigen Sekundärtechnik, Gebäude und Grundstücke;
+
+4.3 Nebenkostenstelle "Anlagen der Öffentlichen Beleuchtung": Kosten der Anlagen der öffentlichen Beleuchtung;
+
+4.4 Nebenkostenstelle "Hausanschlussleitungen und Hausanschlüsse": Kosten der Erstellung von Hausanschlüssen und Hausanschlussleitungen.
+
+5. Hauptkostenstelle "Messung":
+
+5.1 Nebenkostenstelle "Messung Hochdruckleitungsnetz";
+
+5.2 Nebenkostenstelle "Messung Mitteldruckleitungsnetz";
+
+5.3 Nebenkostenstelle "Messung Niederdruckleitungsnetz".
+
+5a. Hauptkostenstelle „Messstellenbetrieb“
+
+5a.1 Nebenkostenstelle „Messstellenbetrieb Hochdruckleitungsnetz“;
+
+5a.2 Nebenkostenstelle „Messstellenbetrieb Mitteldruckleitungsnetz“;
+
+5a.3 Nebenkostenstelle „Messstellenbetrieb Niederdruckleitungsnetz“.
+
+6. Hauptkostenstelle "Abrechnung": Kosten der kaufmännischen Bearbeitung der Zählerdaten; Kosten der Beibringung fälliger Entgelte für die Netznutzung und Abrechnung;
+
+6.1 Nebenkostenstelle "Abrechnung Hochdruckleitungsnetz";
+
+6.2 Nebenkostenstelle "Abrechnung Mitteldruckleitungsnetz";
+
+6.3 Nebenkostenstelle "Abrechnung Niederdruckleitungsnetz".

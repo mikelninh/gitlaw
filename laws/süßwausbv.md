@@ -59,6 +59,8 @@ Die Berufsausbildung dauert drei Jahre.
 
 5. Speiseeis.
 
+Andere Einsatzgebiete sind zulässig, wenn in ihnen die berufsprofilgebenden Fertigkeiten, Kenntnisse und Fähigkeiten vermittelt werden können. Das Einsatzgebiet wird vom Ausbildungsbetrieb mit Abschluss des Ausbildungsvertrages festgelegt.
+
 (4) Integrative Fertigkeiten, Kenntnisse und Fähigkeiten sind:
 
 1. Aufbau und Organisation des Ausbildungsbetriebes,
@@ -91,7 +93,23 @@ Die Berufsausbildung dauert drei Jahre.
 
 (4) Für den Prüfungsbereich bestehen folgende Vorgaben:
 
-1. der Prüfling soll nachweisen, dass er in der Lage ist, a)Arbeitsschritte festzulegen,b)Roh-, Zusatz- und Hilfsstoffe zu kontrollieren,c)Geräte und eingerichtete Maschinen in Betrieb zu nehmen, zu reinigen und zu pflegen,d)Grundmassen, Teige oder Halbfabrikate nach Rezeptur zuzubereiten,e)Grundmassen, Teige oder Halbfabrikate zu lagern,f)seine Vorgehensweise zu begründen,g)Maßnahmen zur Sicherheit und zum Gesundheitsschutz bei der Arbeit, zur Qualitätssicherung und Wirtschaftlichkeit sowie zum Umweltschutz zu ergreifen,h)Daten zu erfassen, zu dokumentieren und auszuwerten; Arbeitsschritte festzulegen, Roh-, Zusatz- und Hilfsstoffe zu kontrollieren, Geräte und eingerichtete Maschinen in Betrieb zu nehmen, zu reinigen und zu pflegen, Grundmassen, Teige oder Halbfabrikate nach Rezeptur zuzubereiten, Grundmassen, Teige oder Halbfabrikate zu lagern, seine Vorgehensweise zu begründen, Maßnahmen zur Sicherheit und zum Gesundheitsschutz bei der Arbeit, zur Qualitätssicherung und Wirtschaftlichkeit sowie zum Umweltschutz zu ergreifen, Daten zu erfassen, zu dokumentieren und auszuwerten;
+1. der Prüfling soll nachweisen, dass er in der Lage ist,
+
+a) Arbeitsschritte festzulegen,
+
+b) Roh-, Zusatz- und Hilfsstoffe zu kontrollieren,
+
+c) Geräte und eingerichtete Maschinen in Betrieb zu nehmen, zu reinigen und zu pflegen,
+
+d) Grundmassen, Teige oder Halbfabrikate nach Rezeptur zuzubereiten,
+
+e) Grundmassen, Teige oder Halbfabrikate zu lagern,
+
+f) seine Vorgehensweise zu begründen,
+
+g) Maßnahmen zur Sicherheit und zum Gesundheitsschutz bei der Arbeit, zur Qualitätssicherung und Wirtschaftlichkeit sowie zum Umweltschutz zu ergreifen,
+
+h) Daten zu erfassen, zu dokumentieren und auszuwerten;
 
 2. der Prüfling soll eine Arbeitsaufgabe einschließlich schriftlicher Arbeitsplanung durchführen; über die Arbeitsaufgabe wird mit ihm ein situatives Fachgespräch geführt;
 
@@ -123,9 +141,37 @@ Die Berufsausbildung dauert drei Jahre.
 
 (4) Für den Prüfungsbereich Produktion von Süßwaren bestehen folgende Vorgaben:
 
-1. der Prüfling soll nachweisen, dass er in der Lage ist, a)Roh-, Hilfs- und Zusatzstoffe auszuwählen,b)eigene und vorgegebene Rezepturen umzusetzen,c)Vorschriften zur Herstellung von Lebensmitteln zu beachten,d)Vorgaben zur Wirtschaftlichkeit umzusetzen,e)Anlagen einzurichten und in Betrieb zu nehmen,f)Maßnahmen zur Hygiene, zur Sicherheit und zum Gesundheitsschutz bei der Arbeit sowie zum Umweltschutz zu ergreifen,g)Herstellungsprozesse zu steuern und zu dokumentieren,h)Qualitätssicherungsmaßnahmen anzuwenden undi)Anlagen zu reinigen; Roh-, Hilfs- und Zusatzstoffe auszuwählen, eigene und vorgegebene Rezepturen umzusetzen, Vorschriften zur Herstellung von Lebensmitteln zu beachten, Vorgaben zur Wirtschaftlichkeit umzusetzen, Anlagen einzurichten und in Betrieb zu nehmen, Maßnahmen zur Hygiene, zur Sicherheit und zum Gesundheitsschutz bei der Arbeit sowie zum Umweltschutz zu ergreifen, Herstellungsprozesse zu steuern und zu dokumentieren, Qualitätssicherungsmaßnahmen anzuwenden und Anlagen zu reinigen;
+1. der Prüfling soll nachweisen, dass er in der Lage ist,
 
-2. für den Nachweis nach Nummer 1 ist eine der folgenden Tätigkeiten zugrunde zu legen, die der Prüfling auswählt: a)Herstellen von Schokoladewaren und Konfekt,b)Herstellen von Bonbons und Zuckerwaren,c)Herstellen von feinen Backwaren,d)Herstellen von Knabberartikeln odere)Herstellen von Speiseeis; Herstellen von Schokoladewaren und Konfekt, Herstellen von Bonbons und Zuckerwaren, Herstellen von feinen Backwaren, Herstellen von Knabberartikeln oder Herstellen von Speiseeis;
+a) Roh-, Hilfs- und Zusatzstoffe auszuwählen,
+
+b) eigene und vorgegebene Rezepturen umzusetzen,
+
+c) Vorschriften zur Herstellung von Lebensmitteln zu beachten,
+
+d) Vorgaben zur Wirtschaftlichkeit umzusetzen,
+
+e) Anlagen einzurichten und in Betrieb zu nehmen,
+
+f) Maßnahmen zur Hygiene, zur Sicherheit und zum Gesundheitsschutz bei der Arbeit sowie zum Umweltschutz zu ergreifen,
+
+g) Herstellungsprozesse zu steuern und zu dokumentieren,
+
+h) Qualitätssicherungsmaßnahmen anzuwenden und
+
+i) Anlagen zu reinigen;
+
+2. für den Nachweis nach Nummer 1 ist eine der folgenden Tätigkeiten zugrunde zu legen, die der Prüfling auswählt:
+
+a) Herstellen von Schokoladewaren und Konfekt,
+
+b) Herstellen von Bonbons und Zuckerwaren,
+
+c) Herstellen von feinen Backwaren,
+
+d) Herstellen von Knabberartikeln oder
+
+e) Herstellen von Speiseeis;
 
 3. der Prüfling soll zwei Arbeitsaufgaben durchführen, davon eine auf Basis einer eigenen Rezeptur; über eine der beiden Arbeitsaufgaben wird mit ihm ein situatives Fachgespräch geführt;
 
@@ -133,7 +179,27 @@ Die Berufsausbildung dauert drei Jahre.
 
 (5) Für den Prüfungsbereich Süßwarentechnologie bestehen folgende Vorgaben:
 
-1. der Prüfling soll nachweisen, dass er in der Lage ist, a)Arbeitsabläufe vorzubereiten und zu organisieren,b)die Auswahl von Roh-, Zusatz- und Hilfsstoffen zu begründen,c)die Vorschriften zur Herstellung von Lebensmitteln zu beachten,d)Vorgaben zur Wirtschaftlichkeit zu berücksichtigen,e)den Einsatz von Maschinen und Anlagen unter Berücksichtigung ihres Aufbaus und ihrer Funktion für Produktionsabläufe einschließlich des Verpackungsvorgangs zu planen,f)fachspezifische Berechnungen durchzuführen,g)Abläufe anhand von Fließschemata zu steuern, zu kontrollieren und Maßnahmen zur Steuerung von Abläufen aufzuzeigen,h)Qualitätssicherungssysteme zu unterscheiden,i)Maßnahmen zur Sicherheit und zum Gesundheitsschutz bei der Arbeit sowie zum Umweltschutz zu ergreifen undj)Hygiene-, Reinigungs- und Desinfektionsmaßnahmen zu erläutern; Arbeitsabläufe vorzubereiten und zu organisieren, die Auswahl von Roh-, Zusatz- und Hilfsstoffen zu begründen, die Vorschriften zur Herstellung von Lebensmitteln zu beachten, Vorgaben zur Wirtschaftlichkeit zu berücksichtigen, den Einsatz von Maschinen und Anlagen unter Berücksichtigung ihres Aufbaus und ihrer Funktion für Produktionsabläufe einschließlich des Verpackungsvorgangs zu planen, fachspezifische Berechnungen durchzuführen, Abläufe anhand von Fließschemata zu steuern, zu kontrollieren und Maßnahmen zur Steuerung von Abläufen aufzuzeigen, Qualitätssicherungssysteme zu unterscheiden, Maßnahmen zur Sicherheit und zum Gesundheitsschutz bei der Arbeit sowie zum Umweltschutz zu ergreifen und Hygiene-, Reinigungs- und Desinfektionsmaßnahmen zu erläutern;
+1. der Prüfling soll nachweisen, dass er in der Lage ist,
+
+a) Arbeitsabläufe vorzubereiten und zu organisieren,
+
+b) die Auswahl von Roh-, Zusatz- und Hilfsstoffen zu begründen,
+
+c) die Vorschriften zur Herstellung von Lebensmitteln zu beachten,
+
+d) Vorgaben zur Wirtschaftlichkeit zu berücksichtigen,
+
+e) den Einsatz von Maschinen und Anlagen unter Berücksichtigung ihres Aufbaus und ihrer Funktion für Produktionsabläufe einschließlich des Verpackungsvorgangs zu planen,
+
+f) fachspezifische Berechnungen durchzuführen,
+
+g) Abläufe anhand von Fließschemata zu steuern, zu kontrollieren und Maßnahmen zur Steuerung von Abläufen aufzuzeigen,
+
+h) Qualitätssicherungssysteme zu unterscheiden,
+
+i) Maßnahmen zur Sicherheit und zum Gesundheitsschutz bei der Arbeit sowie zum Umweltschutz zu ergreifen und
+
+j) Hygiene-, Reinigungs- und Desinfektionsmaßnahmen zu erläutern;
 
 2. der Prüfling soll Aufgaben schriftlich bearbeiten;
 
@@ -151,11 +217,20 @@ Die Berufsausbildung dauert drei Jahre.
 
 (1) Die Prüfungsbereiche sind wie folgt zu gewichten:
 
-1. Produktion von Süßwarenmit 50 Prozent,
+1.
 
-2. Süßwarentechnologiemit 40 Prozent,
+| Produktion von Süßwaren | mit 50 Prozent, |
+| --- | --- |
 
-3. Wirtschafts- und Sozialkundemit 10 Prozent.
+2.
+
+| Süßwarentechnologie | mit 40 Prozent, |
+| --- | --- |
+
+3.
+
+| Wirtschafts- und Sozialkunde | mit 10 Prozent. |
+| --- | --- |
 
 (2) Die Abschlussprüfung ist bestanden, wenn die Prüfungsleistungen wie folgt bewertet worden sind:
 
@@ -171,8 +246,44 @@ Die Berufsausbildung dauert drei Jahre.
 
 2. die mündliche Ergänzungsprüfung für das Bestehen der Abschlussprüfung den Ausschlag geben kann.
 
+Bei der Ermittlung des Ergebnisses für diesen Prüfungsbereich sind das bisherige Ergebnis und das Ergebnis der mündlichen Ergänzungsprüfung im Verhältnis 2 : 1 zu gewichten.
+
 ### § 9 — Inkrafttreten, Außerkrafttreten
 
 Diese Verordnung tritt am 1. August 2014 in Kraft. Gleichzeitig tritt die Verordnung über die Berufsausbildung zur Fachkraft für Süßwarentechnik vom 3. Oktober 1980 (BGBl. I S. 1911), die zuletzt durch Artikel 2 § 34 des Gesetzes vom 20. Juli 2000 (BGBl. I S. 1045) geändert worden ist, außer Kraft.
 
-### Anlage — (zu § 3 Absatz 1)
+### Anlage — (zu § 3 Absatz 1) Ausbildungsrahmenplan für die Berufsausbildung zum Süßwarentechnologen und zur Süßwarentechnologin
+
+(Fundstelle: BGBl. I 2014, 447 - 449)
+
+Abschnitt A: berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten
+
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten | Zeitliche Richtwerte in Wochen im |  |
+| --- | --- | --- | --- | --- |
+| 1. bis 18. Monat | 19. bis 36. Monat |  |  |  |
+| 1 | 2 | 3 | 4 |  |
+| 1 | Vorbereiten von Arbeitsabläufen, Arbeiten im Team, Organisation (§ 4 Absatz 2 Nummer 1) | a) Arbeitsaufträge entgegennehmen und prüfen b) Arbeitsschritte festlegen c) Arbeitsaufgaben im Team und unter Berücksichtigung wirtschaftlicher Aspekte umsetzen | 5 |  |
+| d) Arbeitsabläufe eigenständig und im Team planen und dokumentieren e) Arbeitsergebnisse kontrollieren, bewerten und dokumentieren |  | 5 |  |  |
+| 2 | Anwenden von Qualitätssicherungssystemen (§ 4 Absatz 2 Nummer 2) | a) Ziele, Aufgaben und Aufbau von Qualitätsmanagementsystemen beachten b) Produkte im Rahmen der Prozesskontrolle prüfen und Ergebnisse dokumentieren | 7 |  |
+| c) betriebliches Qualitätssicherungssystem anwenden, insbesondere Einhaltung von Produktstandards anhand von Laborergebnissen und sensorischen Kriterien beurteilen und dokumentieren d) qualitätssichernde Vorbeuge- und Korrekturmaßnahmen einleiten, durchführen und dokumentieren |  | 11 |  |  |
+| 3 | Anwenden von Hygienemaßnahmen (§ 4 Absatz 2 Nummer 3) | a) Maßnahmen der Personal-, Produkt- und Betriebshygiene durchführen b) Reinigungs- und Desinfektionslösungen unter Beachtung von Arbeitssicherheit, Gesundheitsschutz und Umweltschutz anwenden c) Reinigungsanlagen und -systeme bedienen d) Produktionsanlagen und Leitungssysteme reinigen und desinfizieren, Maßnahmen dokumentieren | 10 |  |
+| e) Ergebnisse bewerten, bei Abweichungen entsprechende Maßnahmen ergreifen und dokumentieren |  | 6 |  |  |
+| 4 | Annehmen, Lagern und Vorbereiten von Roh-, Zusatz- und Hilfsstoffen für Süßwaren (§ 4 Absatz 2 Nummer 4) | a) Roh-, Zusatz- und Hilfsstoffe kontrollieren und annehmen b) Roh-, Zusatz- und Hilfsstoffe lagern c) Lagerbestand kontrollieren, pflegen und dokumentieren | 18 |  |
+| d) Roh-, Zusatz- und Hilfsstoffe für die Weiterverarbeitung auswählen, prüfen und vorbereiten |  | 4 |  |  |
+| 5 | Herstellen von Süßwaren (§ 4 Absatz 2 Nummer 5) | a) Fließschemata anwenden b) Bedienungsanleitungen umsetzen c) Mischungen unter Berücksichtigung produktspezifischer Rezepturen ansetzen d) Grundmassen, Teige und Halbfabrikate herstellen e) Grundmassen, Teige, Halbfabrikate, Roh-, Zusatz- und Hilfsstoffe prüfen, lagern und bereitstellen f) Geräte und Maschinen in Betrieb nehmen und Sicherheitsmaßnahmen beachten | 26 |  |
+| g) produktspezifische Verfahren zur Herstellung von Süßwaren unterscheiden h) Geräte und Maschinen vorbereiten und einrichten i) Produktionsanlagen vorbereiten, einrichten, in Betrieb nehmen und Sicherheitsmaßnahmen beachten j) Produktionsprozesse überwachen, Störungen feststellen, Maßnahmen zur Beseitigung ergreifen und dokumentieren k) Prozessleittechnik unter Berücksichtigung technologischer, wirtschaftlicher und ökologischer Aspekte bedienen l) an der Entwicklung neuer Süßwarenprodukte mitwirken, insbesondere Rezepturen erstellen m) Betriebsstoffe prüfen und einsetzen, Produktionsanlagen, Maschinen und Geräte warten und prüfen |  | 40 |  |  |
+| 6 | Verpacken von Produkten (§ 4 Absatz 2 Nummer 6) | a) Verpackungsmaterialien annehmen, prüfen und unter Berücksichtigung des Verwendungszwecks bereitstellen b) Abfüll- und Verpackungsanlagen beschicken und bedienen c) Vorgaben für die Produktkennzeichnung umsetzen d) Fertigpackungen prüfen, beurteilen und Ergebnisse dokumentieren | 7 |  |
+| e) Abfüll- und Verpackungsanlagen einrichten f) Produkte versandfertig verpacken und Versandeinheiten prüfen g) Versandeinheiten abgeben und Abgabe dokumentieren |  | 7 |  |  |
+| 7 | Anwenden von Informations- und Kommunikationstechniken (§ 4 Absatz 2 Nummer 7) | a) Informationen beschaffen, auswerten und einordnen b) betriebliche Informations- und Kommunikationssysteme nutzen, insbesondere arbeitsplatzspezifische Software anwenden c) Daten erfassen, sichern und pflegen; Regeln zum Datenschutz und zur Datensicherheit beachten | 5 |  |
+| d) Sachverhalte, auch unter Anwendung fremdsprachlicher Fachbegriffe, darstellen und Gespräche situationsgerecht führen e) zur Vermeidung von Konflikten im Team beitragen |  | 5 |  |  |
+
+Abschnitt B: integrative Fertigkeiten, Kenntnisse und Fähigkeiten
+
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten | Zeitliche Richtwerte in Wochen im |
+| --- | --- | --- | --- |
+| 1. bis 18. Monat | 19. bis 36. Monat |  |  |
+| 1 | 2 | 3 | 4 |
+| 1 | Aufbau und Organisation des Ausbildungsbetriebes (§ 4 Absatz 4 Nummer 1) | a) Aufbau und Aufgaben des Ausbildungsbetriebes erläutern b) Grundfunktionen des Ausbildungsbetriebes wie Beschaffung, Fertigung, Absatz und Verwaltung erklären c) Beziehungen des Ausbildungsbetriebes und seiner Beschäftigten zu Wirtschaftsorganisationen, Berufsvertretungen und Gewerkschaften nennen d) Grundlagen, Aufgabe und Arbeitsweise der betriebsverfassungs- und personalvertretungsrechtlichen Organe des Ausbildungsbetriebes beschreiben | während der gesamten Ausbildung |
+| 2 | Berufsbildung, Arbeits- und Tarifrecht (§ 4 Absatz 4 Nummer 2) | a) Bedeutung des Ausbildungsvertrages erklären, insbesondere Abschluss, Dauer und Beendigung b) gegenseitige Rechte und Pflichten aus dem Ausbildungsvertrag nennen c) Möglichkeiten der beruflichen Fortbildung nennen d) wesentliche Teile des Arbeitsvertrages nennen e) wesentliche Bestimmungen der für den Ausbildungsbetrieb geltenden Tarifverträge nennen |  |
+| 3 | Sicherheit und Gesundheitsschutz bei der Arbeit (§ 4 Absatz 4 Nummer 3) | a) Gefährdung von Sicherheit und Gesundheit am Arbeitsplatz feststellen und Maßnahmen zur Vermeidung der Gefährdung ergreifen b) berufsbezogene Arbeitsschutz- und Unfallverhütungsvorschriften anwenden c) Verhaltensweisen bei Unfällen beschreiben sowie erste Maßnahmen einleiten d) Vorschriften des vorbeugenden Brandschutzes anwenden; Verhaltensweisen bei Bränden beschreiben und Maßnahmen zur Brandbekämpfung ergreifen |  |
+| 4 | Umweltschutz (§ 4 Absatz 4 Nummer 4) | Zur Vermeidung betriebsbedingter Umweltbelastungen im beruflichen Einwirkungsbereich beitragen, insbesondere a) mögliche Umweltbelastungen durch den Ausbildungsbetrieb und seinen Beitrag zum Umweltschutz an Beispielen erklären b) für den Ausbildungsbetrieb geltende Regelungen des Umweltschutzes anwenden c) Möglichkeiten der wirtschaftlichen und umweltschonenden Energie- und Materialverwendung nutzen d) Abfälle vermeiden, Stoffe und Materialien einer umweltschonenden Entsorgung zuführen |  |

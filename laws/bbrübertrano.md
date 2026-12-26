@@ -34,3 +34,5 @@ Dem Bundesverwaltungsamt wird die Zuständigkeit für die Beihilfefestsetzung f�
 (3) Diese Anordnung tritt für die Bezügefestsetzung sowie für das Widerspruchs- und Klageverfahren in den Bereichen der Besoldung (Bezüge und Entgelt) und betreffend Leistungen nach § 17 des Fünften Buches Sozialgesetzbuch mit Wirkung vom 1. Oktober 2022 in Kraft.
 
 ### Schlussformel
+
+Die Bundesministerin für Wohnen, Stadtentwicklung und Bauwesen

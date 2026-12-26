@@ -1,9 +1,9 @@
-# Verordnung zum Schutz gegen übertragbare Geschlechtskrankheiten der
-Rinder
+# Verordnung zum Schutz gegen übertragbare Geschlechtskrankheiten der Rinder
 
 **Abkürzung:** RDeckInfV
 **Ausfertigungsdatum:** 1975-06-03
-**Stand:** Neugefasst durch Bek. v. 20.12.2005 I 3512;
+**Stand:** geändert durch Art. 3 V v. 17.4.2014 I 388
+**Hinweis:** Neugefasst durch Bek. v. 20.12.2005 I 3512;
 
 ---
 
@@ -25,14 +25,31 @@ Im Sinne dieser Verordnung sind Deckinfektionen des Rindes die durch den Deckakt
 
 (2) Bei einem Rind liegen vor:
 
-1. Eine Deckinfektion, wenna)in den Geschlechtsorganen eines weiblichen Rindes, in den Eihäuten, in der abgestoßenen Frucht, im Vaginalschleim oder im Gebärmutterausfluss oder b)im Samen eines Bullen oder in der Präputialspülflüssigkeit in den Geschlechtsorganen eines weiblichen Rindes, in den Eihäuten, in der abgestoßenen Frucht, im Vaginalschleim oder im Gebärmutterausfluss oder im Samen eines Bullen oder in der Präputialspülflüssigkeit der Erreger nachgewiesen ist;
+1. Eine Deckinfektion, wenn
 
-2. der Verdacht auf eine Deckinfektion, wenna)ein oder mehrere Rinder verkalben oder mehrmals umrindern oder sonstige Erscheinungen bei einem weiblichen Rind vorliegen, die den Ausbruch der Krankheit befürchten lassen, und im Bestand vermehrt Fruchtbarkeitsstörungen auftreten, b)bei einem Deck- oder Besamungsbullen oder bei Rindern, die von einem solchen Bullen gedeckt oder besamt worden sind, Erscheinungen auftreten, die den Ausbruch der Krankheit befürchten lassen; ein oder mehrere Rinder verkalben oder mehrmals umrindern oder sonstige Erscheinungen bei einem weiblichen Rind vorliegen, die den Ausbruch der Krankheit befürchten lassen, und im Bestand vermehrt Fruchtbarkeitsstörungen auftreten, bei einem Deck- oder Besamungsbullen oder bei Rindern, die von einem solchen Bullen gedeckt oder besamt worden sind, Erscheinungen auftreten, die den Ausbruch der Krankheit befürchten lassen;
+a) in den Geschlechtsorganen eines weiblichen Rindes, in den Eihäuten, in der abgestoßenen Frucht, im Vaginalschleim oder im Gebärmutterausfluss oder
 
-3. der Ansteckungsverdacht auf eine Deckinfektion, wenna)das Rind mit Rindern, bei denen eine Deckinfektion oder der Verdacht auf eine Deckinfektion festgestellt ist, in geschlechtliche Berührung gekommen ist oder b)bei Rindern, die mit dem Samen eines seuchenkranken Besamungsbullen besamt worden sind,aa)die Auswertung der Besamungsergebnisse auf eine Deckinfektion oder den Verdacht auf eine Deckinfektion schließen lässt oder bb)durch Untersuchung bei mindestens einem Rind eine Deckinfektion oder der Verdacht einer Deckinfektion festgestellt worden ist. das Rind mit Rindern, bei denen eine Deckinfektion oder der Verdacht auf eine Deckinfektion festgestellt ist, in geschlechtliche Berührung gekommen ist oder bei Rindern, die mit dem Samen eines seuchenkranken Besamungsbullen besamt worden sind,aa)die Auswertung der Besamungsergebnisse auf eine Deckinfektion oder den Verdacht auf eine Deckinfektion schließen lässt oder bb)durch Untersuchung bei mindestens einem Rind eine Deckinfektion oder der Verdacht einer Deckinfektion festgestellt worden ist. die Auswertung der Besamungsergebnisse auf eine Deckinfektion oder den Verdacht auf eine Deckinfektion schließen lässt oder durch Untersuchung bei mindestens einem Rind eine Deckinfektion oder der Verdacht einer Deckinfektion festgestellt worden ist.
+b) im Samen eines Bullen oder in der Präputialspülflüssigkeit
 
-## 2.: Schutzmaßregeln vor amtlicher
-Feststellung einer Deckinfektion
+der Erreger nachgewiesen ist;
+
+2. der Verdacht auf eine Deckinfektion, wenn
+
+a) ein oder mehrere Rinder verkalben oder mehrmals umrindern oder sonstige Erscheinungen bei einem weiblichen Rind vorliegen, die den Ausbruch der Krankheit befürchten lassen, und im Bestand vermehrt Fruchtbarkeitsstörungen auftreten,
+
+b) bei einem Deck- oder Besamungsbullen oder bei Rindern, die von einem solchen Bullen gedeckt oder besamt worden sind, Erscheinungen auftreten, die den Ausbruch der Krankheit befürchten lassen;
+
+3. der Ansteckungsverdacht auf eine Deckinfektion, wenn
+
+a) das Rind mit Rindern, bei denen eine Deckinfektion oder der Verdacht auf eine Deckinfektion festgestellt ist, in geschlechtliche Berührung gekommen ist oder
+
+b) bei Rindern, die mit dem Samen eines seuchenkranken Besamungsbullen besamt worden sind,
+
+aa) die Auswertung der Besamungsergebnisse auf eine Deckinfektion oder den Verdacht auf eine Deckinfektion schließen lässt oder
+
+bb) durch Untersuchung bei mindestens einem Rind eine Deckinfektion oder der Verdacht einer Deckinfektion festgestellt worden ist.
+
+## 2.: Schutzmaßregeln vor amtlicher Feststellung einer Deckinfektion
 
 ### § 3
 
@@ -40,12 +57,25 @@ Im Falle des Verdachts auf eine Deckinfektion hat der Tierhalter
 
 1. die Rinder seines Bestandes unverzüglich durch einen Tierarzt auf das Vorliegen einer Deckinfektion untersuchen zu lassen,
 
-2. an den Ein- und Ausgängen der Ställe oder sonstigen Standortea)Matten oder sonstige saugfähige Bodenauflagen (Bodenauflagen) auszulegen und b)die Bodenauflagen mit einem wirksamen Desinfektionsmittel zu tränken und feucht zu halten, Matten oder sonstige saugfähige Bodenauflagen (Bodenauflagen) auszulegen und die Bodenauflagen mit einem wirksamen Desinfektionsmittel zu tränken und feucht zu halten,
+2. an den Ein- und Ausgängen der Ställe oder sonstigen Standorte
 
-3. sicherzustellen, dassa)die Rinder seines Bestandes nur künstlich besamt werden, b)Rinder aus dem Bestand nicht verbracht werden, c)abgestoßene oder abgestorbene Früchte, totgeborene Kälber und Nachgeburten unverzüglich auf das Vorliegen von Erregern einer Deckinfektion untersucht werden, d)die zur Samengewinnung benutzten Gerätschaften gereinigt und desinfiziert werden und e)bereits gewonnener Samen bis zu dem Zeitpunkt, in dem sich der Verdacht auf eine Deckinfektion als unbegründet erwiesen hat, nicht verwendet wird. die Rinder seines Bestandes nur künstlich besamt werden, Rinder aus dem Bestand nicht verbracht werden, abgestoßene oder abgestorbene Früchte, totgeborene Kälber und Nachgeburten unverzüglich auf das Vorliegen von Erregern einer Deckinfektion untersucht werden, die zur Samengewinnung benutzten Gerätschaften gereinigt und desinfiziert werden und bereits gewonnener Samen bis zu dem Zeitpunkt, in dem sich der Verdacht auf eine Deckinfektion als unbegründet erwiesen hat, nicht verwendet wird.
+a) Matten oder sonstige saugfähige Bodenauflagen (Bodenauflagen) auszulegen und
 
-## 3.: Schutzmaßregeln nach amtlicher
-Feststellung einer Deckinfektion
+b) die Bodenauflagen mit einem wirksamen Desinfektionsmittel zu tränken und feucht zu halten,
+
+3. sicherzustellen, dass
+
+a) die Rinder seines Bestandes nur künstlich besamt werden,
+
+b) Rinder aus dem Bestand nicht verbracht werden,
+
+c) abgestoßene oder abgestorbene Früchte, totgeborene Kälber und Nachgeburten unverzüglich auf das Vorliegen von Erregern einer Deckinfektion untersucht werden,
+
+d) die zur Samengewinnung benutzten Gerätschaften gereinigt und desinfiziert werden und
+
+e) bereits gewonnener Samen bis zu dem Zeitpunkt, in dem sich der Verdacht auf eine Deckinfektion als unbegründet erwiesen hat, nicht verwendet wird.
+
+## 3.: Schutzmaßregeln nach amtlicher Feststellung einer Deckinfektion
 
 ### § 4
 
@@ -75,6 +105,8 @@ Nach näherer Anweisung des beamteten Tierarztes sind
 
 3. Gegenstände, die Träger des Ansteckungsstoffes sein können,
 
+zu reinigen und zu desinfizieren.
+
 ## 6.: Aufhebung der Schutzmaßregeln
 
 ### § 10
@@ -85,15 +117,27 @@ Nach näherer Anweisung des beamteten Tierarztes sind
 
 1. alle seuchenkranken und seuchenverdächtigen Rinder entfernt worden sind oder die im Bestand verbliebenen seuchenkranken und seuchenverdächtigen Rinder sich als unverdächtig nach Absatz 4 erwiesen haben und
 
-2. a)die ansteckungsverdächtigen Rinder des Bestandes sich als unverdächtig nach Absatz 4 erwiesen haben oder b)in dem Bestand mindestens zwei Jahre seit Feststellung der Infektion ausschließlich künstlich besamt wurde. die ansteckungsverdächtigen Rinder des Bestandes sich als unverdächtig nach Absatz 4 erwiesen haben oder in dem Bestand mindestens zwei Jahre seit Feststellung der Infektion ausschließlich künstlich besamt wurde.
+2. a) die ansteckungsverdächtigen Rinder des Bestandes sich als unverdächtig nach Absatz 4 erwiesen haben oder
+
+b) in dem Bestand mindestens zwei Jahre seit Feststellung der Infektion ausschließlich künstlich besamt wurde.
 
 (3) Der Verdacht auf eine Deckinfektion gilt als unbegründet, wenn die Rinder unverdächtig sind.
 
 (4) Unverdächtig sind
 
-1. weibliche Rinder, wenna)bei einer mindestens zweimaligen, in etwa zehntägigem Abstand durchgeführten mikrobiologischen Untersuchung Erreger von Deckinfektionen nicht nachgewiesen und b)bei einer klinischen Untersuchung Anzeichen, die das Vorliegen einer Deckinfektion befürchten lassen, nicht festgestellt wurden; bei einer mindestens zweimaligen, in etwa zehntägigem Abstand durchgeführten mikrobiologischen Untersuchung Erreger von Deckinfektionen nicht nachgewiesen und bei einer klinischen Untersuchung Anzeichen, die das Vorliegen einer Deckinfektion befürchten lassen, nicht festgestellt wurden;
+1. weibliche Rinder, wenn
 
-2. Zuchtbullen, wenna)bei einer dreimaligen, in etwa zehntägigem Abstand durchgeführten mikrobiologischen Untersuchung von Präputialspülflüssigkeit oder von Samen Erreger einer Deckinfektion nicht nachgewiesen wurden, b)bei einer klinischen Untersuchung Anzeichen, die das Vorliegen einer Deckinfektion befürchten lassen, nicht festgestellt wurden und c)während des Zeitraumes der Untersuchung der Bulle abgesondert von weiblichen Tieren gehalten wurde. bei einer dreimaligen, in etwa zehntägigem Abstand durchgeführten mikrobiologischen Untersuchung von Präputialspülflüssigkeit oder von Samen Erreger einer Deckinfektion nicht nachgewiesen wurden, bei einer klinischen Untersuchung Anzeichen, die das Vorliegen einer Deckinfektion befürchten lassen, nicht festgestellt wurden und während des Zeitraumes der Untersuchung der Bulle abgesondert von weiblichen Tieren gehalten wurde.
+a) bei einer mindestens zweimaligen, in etwa zehntägigem Abstand durchgeführten mikrobiologischen Untersuchung Erreger von Deckinfektionen nicht nachgewiesen und
+
+b) bei einer klinischen Untersuchung Anzeichen, die das Vorliegen einer Deckinfektion befürchten lassen, nicht festgestellt wurden;
+
+2. Zuchtbullen, wenn
+
+a) bei einer dreimaligen, in etwa zehntägigem Abstand durchgeführten mikrobiologischen Untersuchung von Präputialspülflüssigkeit oder von Samen Erreger einer Deckinfektion nicht nachgewiesen wurden,
+
+b) bei einer klinischen Untersuchung Anzeichen, die das Vorliegen einer Deckinfektion befürchten lassen, nicht festgestellt wurden und
+
+c) während des Zeitraumes der Untersuchung der Bulle abgesondert von weiblichen Tieren gehalten wurde.
 
 ## B.: Schutzmaßregeln gegen andere Deckinfektionen
 

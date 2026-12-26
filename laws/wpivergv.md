@@ -19,7 +19,13 @@ Auf Grund des § 46 Absatz 3 des Wertpapierinstitutsgesetzes in Verbindung mit �
 
 (3) Diese Verordnung ist nicht anzuwenden auf
 
-1. Vergütungen, die a)durch Tarifvertrag vereinbart sind,b)im Geltungsbereich eines Tarifvertrags durch Vereinbarung der Arbeitsvertragsparteien über die Anwendung der tarifvertraglichen Regelungen vereinbart sind, oderc)aufgrund eines Tarifvertrags in einer Betriebs- oder Dienstvereinbarung vereinbart sind, sowie durch Tarifvertrag vereinbart sind, im Geltungsbereich eines Tarifvertrags durch Vereinbarung der Arbeitsvertragsparteien über die Anwendung der tarifvertraglichen Regelungen vereinbart sind, oder aufgrund eines Tarifvertrags in einer Betriebs- oder Dienstvereinbarung vereinbart sind, sowie
+1. Vergütungen, die
+
+a) durch Tarifvertrag vereinbart sind,
+
+b) im Geltungsbereich eines Tarifvertrags durch Vereinbarung der Arbeitsvertragsparteien über die Anwendung der tarifvertraglichen Regelungen vereinbart sind, oder
+
+c) aufgrund eines Tarifvertrags in einer Betriebs- oder Dienstvereinbarung vereinbart sind, sowie
 
 2. Handelsvertreter im Sinne des § 84 Absatz 1 des Handelsgesetzbuchs.
 
@@ -32,6 +38,8 @@ Auf Grund des § 46 Absatz 3 des Wertpapierinstitutsgesetzes in Verbindung mit �
 2. sämtliche Sachbezüge, gleich welcher Art, einschließlich der Leistungen zur Altersversorgung, und
 
 3. sämtliche Leistungen von Dritten,
+
+die ein Risikoträger im Hinblick auf seine berufliche Tätigkeit für das Wertpapierinstitut erhält. Sachbezüge nach Satz 1 Nummer 2, die nach dem Einkommensteuergesetz nicht als Einkünfte aus nichtselbstständiger Arbeit anzusehen sind oder nach § 8 Absatz 2 Satz 11 des Einkommensteuergesetzes außer Ansatz bleiben, müssen nicht berücksichtigt werden.
 
 (2) Risikoträger im Sinne dieser Verordnung sind Geschäftsleiter im Sinne des § 2 Absatz 36 des Wertpapierinstitutsgesetzes sowie sämtliche Mitarbeiter eines Wertpapierinstituts, deren berufliche Tätigkeit sich wesentlich auf das Risikoprofil des Wertpapierinstituts oder der von diesem verwalteten Vermögenswerte auswirkt.
 
@@ -52,6 +60,34 @@ Auf Grund des § 46 Absatz 3 des Wertpapierinstitutsgesetzes in Verbindung mit �
 6. der nicht einseitig von dem Wertpapierinstitut verringert, ausgesetzt oder aufgehoben werden kann und
 
 7. der nicht leistungsabhängig oder sonst vom Eintritt zuvor vereinbarter Bedingungen abhängig ausgestaltet ist.
+
+Als fixe Vergütung gelten auch
+
+1. finanzielle Leistungen oder Sachbezüge, die
+
+a) auf einer zuvor festgelegten allgemeinen, ermessensunabhängigen und wertpapierinstitutsweiten Regelung beruhen,
+
+b) nicht leistungsabhängig sind,
+
+c) keine Anreize für eine Risikoübernahme bieten und
+
+d) entweder einen Großteil der Risikoträger oder Risikoträger, die vorab festgelegte Kriterien erfüllen, begünstigen, oder
+
+2. Zahlungen in Erfüllung gesetzlicher Verpflichtungen.
+
+Abweichend von Satz 1 Nummer 5 gelten bei Erfüllung der zusätzlichen Voraussetzungen nach Satz 4 auch Zulagen als fixe Vergütung, die
+
+1. an ins Ausland entsandte Risikoträger für die Dauer ihres Auslandsaufenthaltes entweder im Hinblick auf die dortigen Lebenshaltungskosten sowie die dortige Steuerlast gezahlt werden oder um die vertraglich vereinbarte fixe Vergütung im Sinne des Satzes 1 an das für eine vergleichbare Tätigkeit im jeweiligen Markt übliche Niveau anzupassen (Auslandszulage) oder
+
+2. an Risikoträger im Hinblick auf eine vorübergehend übernommene anspruchsvollere Aufgabe, Funktion oder organisatorische Verantwortung gezahlt werden (Funktionszulage).
+
+Die Zulagen nach Satz 3 müssen folgende zusätzliche Voraussetzungen erfüllen, um als fixe Vergütung zu gelten:
+
+1. die Zulage wird aufgrund einer einheitlichen wertpapierinstitutsweiten Regelung in vergleichbaren Fällen ermessensunabhängig an alle betroffenen Risikoträger geleistet,
+
+2. die Höhe der Zulage basiert auf bestimmten Kriterien und
+
+3. der Anspruch auf Leistung der Zulage steht unter der auflösenden Bedingung des Wegfalls des jeweiligen Grunds ihrer Gewährung.
 
 (5) Variable Vergütung im Sinne dieser Verordnung ist der Teil der Vergütung, der nicht fix ist. Ist eine eindeutige Zuordnung eines Vergütungsbestandteils zur fixen Vergütung nicht möglich, gilt dieser Bestandteil als variable Vergütung.
 
@@ -97,7 +133,11 @@ Die Vergütungsstrategie und die Vergütungssysteme müssen auf die Erreichung d
 
 (1) Die Vergütungssysteme sind angemessen ausgestaltet, wenn sie
 
-1. deutlich zwischen der fixen und der variablen Vergütung unterscheiden, wobei a)die fixe Vergütung im Wesentlichen die einschlägige Berufserfahrung und die organisatorische Verantwortung im Unternehmen widerspiegelt, wie sie als Teil des Arbeits- oder Anstellungsvertrages in der Tätigkeitsbeschreibung der Risikoträger festgelegt ist, undb)die variable Vergütung die nachhaltige und risikobereinigte Leistung der Risikoträger sowie die Leistungen widerspiegelt, die über die Tätigkeitsbeschreibung der Risikoträger hinausgehen, die fixe Vergütung im Wesentlichen die einschlägige Berufserfahrung und die organisatorische Verantwortung im Unternehmen widerspiegelt, wie sie als Teil des Arbeits- oder Anstellungsvertrages in der Tätigkeitsbeschreibung der Risikoträger festgelegt ist, und die variable Vergütung die nachhaltige und risikobereinigte Leistung der Risikoträger sowie die Leistungen widerspiegelt, die über die Tätigkeitsbeschreibung der Risikoträger hinausgehen,
+1. deutlich zwischen der fixen und der variablen Vergütung unterscheiden, wobei
+
+a) die fixe Vergütung im Wesentlichen die einschlägige Berufserfahrung und die organisatorische Verantwortung im Unternehmen widerspiegelt, wie sie als Teil des Arbeits- oder Anstellungsvertrages in der Tätigkeitsbeschreibung der Risikoträger festgelegt ist, und
+
+b) die variable Vergütung die nachhaltige und risikobereinigte Leistung der Risikoträger sowie die Leistungen widerspiegelt, die über die Tätigkeitsbeschreibung der Risikoträger hinausgehen,
 
 2. geschlechtsneutral sind,
 
@@ -121,15 +161,31 @@ Die Vergütungsstrategie und die Vergütungssysteme müssen auf die Erreichung d
 
 2. sich die Höhe der variablen Vergütung von Risikoträgern der Kontrolleinheiten nicht danach bestimmt, inwieweit die mit den Aufgaben der Kontrolleinheiten verbundenen Ziele der Risikoträger erreicht werden,
 
-3. die Vergütung der Risikoträger der Kontrolleinheiten a)nicht so ausgestaltet ist, dass eine angemessene qualitative und quantitative Personalausstattung ermöglicht wird, oderb)vorwiegend auf variablen Vergütungsbestandteilen beruht. nicht so ausgestaltet ist, dass eine angemessene qualitative und quantitative Personalausstattung ermöglicht wird, oder vorwiegend auf variablen Vergütungsbestandteilen beruht.
+3. die Vergütung der Risikoträger der Kontrolleinheiten
+
+a) nicht so ausgestaltet ist, dass eine angemessene qualitative und quantitative Personalausstattung ermöglicht wird, oder
+
+b) vorwiegend auf variablen Vergütungsbestandteilen beruht.
+
+Im Hinblick auf das für die Risikosteuerung zuständige Mitglied der Geschäftsleitung gilt Satz 1 Nummer 1 und 2 entsprechend.
 
 (4) Abfindungen und vertraglich festgelegte Karenzentschädigungen für die Dauer eines nachvertraglichen Wettbewerbsverbots gelten als variable Vergütung. Das Wertpapierinstitut hat in Bezug auf die Zusage von Abfindungen schriftlich oder elektronisch Grundsätze festzulegen, in denen insbesondere ein Höchstbetrag oder die Kriterien für die Bestimmung der Abfindungsbeträge zu regeln sind. Abfindungen sind im Einklang mit dem Rahmenkonzept nach § 13 Absatz 1 Satz 2 Nummer 3 zu gewähren und angemessen zu dokumentieren. Sie müssen vorbehaltlich Satz 5 der Leistung des Risikoträgers im Zeitverlauf Rechnung tragen und dürfen negative Erfolgsbeiträge oder Fehlverhalten des Risikoträgers nicht belohnen. Folgende Vergütungen fallen nicht in den Anwendungsbereich des § 11 und müssen bei der Beurteilung der Angemessenheit des Verhältnisses der variablen zur fixen Vergütung nach § 7 Absatz 1 nicht berücksichtigt werden:
 
-1. Abfindungen, a)auf die ein gesetzlicher Anspruch besteht,b)die aufgrund eines Sozialplans nach § 112 Absatz 1 des Betriebsverfassungsgesetzes oder nach § 79 Absatz 1 Nummer 5 des Bundespersonalvertretungsgesetzes oder nach den entsprechenden landesrechtlichen Regelungen geleistet werden,c)die aufgrund eines rechtskräftigen Urteils oder Prozessvergleichs zu leisten sind oderd)die im Fall einer einvernehmlichen oder von dem Wertpapierinstitut veranlassten betriebsbedingten Vertragsbeendigung oder bei Abwendung eines unmittelbar drohenden gerichtlichen Verfahrens einen Betrag nicht überschreiten, der anhand einer vorher in den Grundsätzen nach Satz 2 festgelegten allgemeinen Formel berechnet wurde, auf die ein gesetzlicher Anspruch besteht, die aufgrund eines Sozialplans nach § 112 Absatz 1 des Betriebsverfassungsgesetzes oder nach § 79 Absatz 1 Nummer 5 des Bundespersonalvertretungsgesetzes oder nach den entsprechenden landesrechtlichen Regelungen geleistet werden, die aufgrund eines rechtskräftigen Urteils oder Prozessvergleichs zu leisten sind oder die im Fall einer einvernehmlichen oder von dem Wertpapierinstitut veranlassten betriebsbedingten Vertragsbeendigung oder bei Abwendung eines unmittelbar drohenden gerichtlichen Verfahrens einen Betrag nicht überschreiten, der anhand einer vorher in den Grundsätzen nach Satz 2 festgelegten allgemeinen Formel berechnet wurde,
+1. Abfindungen,
+
+a) auf die ein gesetzlicher Anspruch besteht,
+
+b) die aufgrund eines Sozialplans nach § 112 Absatz 1 des Betriebsverfassungsgesetzes oder nach § 79 Absatz 1 Nummer 5 des Bundespersonalvertretungsgesetzes oder nach den entsprechenden landesrechtlichen Regelungen geleistet werden,
+
+c) die aufgrund eines rechtskräftigen Urteils oder Prozessvergleichs zu leisten sind oder
+
+d) die im Fall einer einvernehmlichen oder von dem Wertpapierinstitut veranlassten betriebsbedingten Vertragsbeendigung oder bei Abwendung eines unmittelbar drohenden gerichtlichen Verfahrens einen Betrag nicht überschreiten, der anhand einer vorher in den Grundsätzen nach Satz 2 festgelegten allgemeinen Formel berechnet wurde,
 
 2. vertraglich festgelegte Karenzentschädigungen für die Dauer eines nachvertraglichen Wettbewerbsverbots, sofern die Zahlungen vorbehaltlich des § 74 Absatz 2 des Handelsgesetzbuchs die ursprünglich geschuldete Fixvergütung nicht überschreiten, und
 
 3. sonstige Abfindungen, sofern das Wertpapierinstitut der Bundesanstalt die Gründe für die Gewährung sowie die Angemessenheit des Betrags schlüssig dargelegt hat; bei Abfindungen bis zu einer Höhe, die 200 000 Euro nicht überschreitet, gilt der Betrag als angemessen und es kann auf eine Darlegung verzichtet werden.
+
+Setzt sich die Vergütung aus mehreren Bestandteilen nach Satz 5 zusammen, welche in der Summe die in Satz 5 Nummer 3 genannte Schwelle überschreiten, so ist in jedem Fall eine Darlegung bei der Bundesanstalt nach Satz 5 Nummer 3 notwendig.
 
 (5) Zusätzliche variable Vergütungen, die Risikoträgern zum Zwecke ihrer Bindung an das Wertpapierinstitut gewährt werden (Halteprämien), sind nur zulässig, wenn das Wertpapierinstitut in der Lage ist, sein berechtigtes Interesse an der Gewährung von Halteprämien zu begründen. Sie müssen insbesondere den Vorgaben des § 5 und vorbehaltlich des § 10 auch den Vorgaben des § 8 Absatz 3 und 4 und des § 11 genügen. Bei der Beurteilung der Angemessenheit des Verhältnisses nach § 7 Absatz 1 sind Halteprämien entweder zeitanteilig oder mit dem Gesamtbetrag zum Zeitpunkt der Fälligkeit zu berücksichtigen.
 
@@ -165,6 +221,8 @@ Die Vergütungsstrategie und die Vergütungssysteme müssen auf die Erreichung d
 
 5. mit Zustimmung der Bundesanstalt aus alternativen unbaren Zahlungsinstrumenten, sofern das Wertpapierinstitut keine der in den Nummern 1 bis 4 genannten Instrumente begibt.
 
+Die Instrumente nach Satz 1 sind mit einer angemessenen Sperrfrist von in der Regel mindestens einem Jahr zu versehen, nach deren Ablauf frühestens über den jeweiligen Anteil der variablen Vergütung verfügt werden darf. Dabei sind die langfristigen Interessen des Wertpapierinstituts, seiner Gläubiger und Kunden zu berücksichtigen. Sofern zu den nach Satz 1 verwendeten Instrumenten kein Börsenkurs oder anderweitiger Marktwert vorhanden ist, ist eine Wertermittlung der verwendeten Instrumente zum Zeitpunkt der Festsetzung der variablen Vergütung, zum Zeitpunkt der jeweiligen Anwartschaft einer nach Absatz 4 zurückbehaltenen variablen Vergütung sowie zum Ende der Sperrfrist nach Satz 2 vorzunehmen.
+
 (4) Mindestens 40 Prozent der variablen Vergütung sind zurückzubehalten und nicht schneller als zeitanteilig über einen Zeitraum von drei bis fünf Jahren, abhängig vom Geschäftszyklus des Wertpapierinstituts, der Art seiner Geschäfte und der Tätigkeit der Risikoträger zu leisten. Im Fall einer besonders hohen variablen Vergütung muss der zurückzubehaltende Anteil der variablen Vergütung mindestens 60 Prozent betragen. Ein Anspruch oder eine Anwartschaft auf den zurückbehaltenen Vergütungsanteil nach Satz 1 oder Satz 2 oder nach § 9 Absatz 2 Satz 1 darf erst nach Ablauf des jeweiligen Zurückbehaltungszeitraums auf Basis einer nachträglichen Bewertung der ursprünglich ermittelten Leistung unter Berücksichtigung der Vorgaben nach den Absätzen 1, 2 und 6 entstehen. Während des Zurückbehaltungszeitraums darf lediglich ein Anspruch auf fehlerfreie Ermittlung des noch nicht zu einer Anwartschaft oder einem Anspruch erwachsenen Teils dieses Teils der variablen Vergütung bestehen, nicht aber auf diesen Teil der Vergütung selbst.
 
 (5) Jedes Wertpapierinstitut hat in seinem Vergütungssystem einen Schwellenwert für die besonders hohe variable Vergütung nach Absatz 4 Satz 2 festzulegen. Dieser Schwellenwert darf 500 000 Euro nicht überschreiten.
@@ -176,6 +234,8 @@ Die Vergütungsstrategie und die Vergütungssysteme müssen auf die Erreichung d
 2. an Aktivitäten teilgenommen hat, die zu erheblichen Verlusten für das Wertpapierinstitut geführt haben, oder
 
 3. für seine Tätigkeit nicht mehr als sachkundig und zuverlässig angesehen werden kann.
+
+Die Rückzahlung bereits ausbezahlter variabler Vergütung ist für einen Zeitraum vorzusehen, der mit der Festsetzung der variablen Vergütung beginnt und ein Jahr nach Ablauf des Zurückbehaltungszeitraums für den zuletzt erdienten Vergütungsbestandteil der betreffenden variablen Vergütung endet.
 
 > (+++ § 8 Abs. 3 bis 6: Zur Nichtanwendung vgl. § 10 Abs. 1 und 2 +++)
 
@@ -240,6 +300,8 @@ Die Vergütungsstrategie und die Vergütungssysteme müssen auf die Erreichung d
 2. Betriebs- und Dienstvereinbarungen sowie
 
 3. betriebliche Übungen,
+
+die mit dieser Verordnung nicht vereinbar sind, unverzüglich angepasst werden, soweit dies rechtlich zulässig ist.
 
 (2) Die Anpassung hat auf Grundlage einer für Dritte nachvollziehbaren fundierten juristischen Begutachtung der Rechtslage und unter Berücksichtigung der konkreten Erfolgsaussichten zu erfolgen.
 

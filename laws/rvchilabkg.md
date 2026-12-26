@@ -1,5 +1,4 @@
-# Gesetz zu dem Abkommen vom 5. März 1993 zwischen der Bundesrepublik
-Deutschland und der Republik Chile über Rentenversicherung
+# Gesetz zu dem Abkommen vom 5. März 1993 zwischen der Bundesrepublik Deutschland und der Republik Chile über Rentenversicherung
 
 **Abkürzung:** RVChilAbkG
 **Ausfertigungsdatum:** 1993-08-06

@@ -14,8 +14,7 @@ Das Bundesministerium für Verkehr, Bau- und Wohnungswesen verordnet auf Grund
 
 - des § 4 Abs. 2 des Binnenschifffahrtsaufgabengesetzes in Verbindung mit dem 2. Abschnitt des Verwaltungskostengesetzes vom 23. Juni 1970 (BGBl. I S. 821) im Einvernehmen mit dem Bundesministerium der Finanzen:
 
-## 1. Abschnitt: Gemeinsame
-Vorschriften
+## 1. Abschnitt: Gemeinsame Vorschriften
 
 ### § 1 — Geltungsbereich
 
@@ -29,21 +28,47 @@ Diese Verordnung regelt
 
 Im Sinne dieser Verordnung sind
 
-1. Wasserstraßen der Zonen 1 bis 4: die Bundeswasserstraßen nach dem Anhang I der Binnenschiffsuntersuchungsordnung vom 21. September 2018 (BGBl. I S. 1398) in der jeweils geltenden und anzuwendenden Fassung;
+1. Wasserstraßen der Zonen 1 bis 4:
 
-2. Fahrzeuge: Binnenschiffe einschließlich Kleinfahrzeuge und Fähren sowie schwimmende Geräte, Schwimmkörper und Seeschiffe;
+die Bundeswasserstraßen nach dem Anhang I der Binnenschiffsuntersuchungsordnung vom 21. September 2018 (BGBl. I S. 1398) in der jeweils geltenden und anzuwendenden Fassung;
 
-3. Binnenschifffahrtsfunk: Internationaler mobiler UKW-Sprechfunkdienst zwischen Landfunkstellen und Schiffsfunkstellen oder zwischen Schiffsfunkstellen auf Binnenschifffahrtsstraßen, der folgende Verkehrskreise umfasst:a)Schiff - Schiff,b)Nautische Information,c)Schiff - Hafenbehörde,d)Funkverkehr an Bord,e)Öffentlicher Nachrichtenaustausch; Schiff - Schiff, Nautische Information, Schiff - Hafenbehörde, Funkverkehr an Bord, Öffentlicher Nachrichtenaustausch;
+2. Fahrzeuge:
 
-4. Funkanlage: Schiffsfunkstelle an Bord eines Fahrzeuges; sie kann aus mehreren Funkgeräten bestehen;
+Binnenschiffe einschließlich Kleinfahrzeuge und Fähren sowie schwimmende Geräte, Schwimmkörper und Seeschiffe;
 
-5. Regionale Vereinbarung: die Regionale Vereinbarung über den Binnenschifffahrtsfunk vom 6. April 2000 (BGBl. II S. 1213);
+3. Binnenschifffahrtsfunk:
 
-6. Handbuch Binnenschifffahrtsfunk: das von der Zentralkommission für die Rheinschifffahrt in Straßburg und von der Donaukommission in Budapest gemeinsam nach der Entschließung Nr. 1 der Regionalen Vereinbarung herausgegebene und dort niedergelegte Handbuch Binnenschifffahrtsfunk einschließlich der Regionalen Teile in der vom Bundesministerium für Verkehr und digitale Infrastruktur jeweils bekannt gemachten aktuellen Fassung;
+Internationaler mobiler UKW-Sprechfunkdienst zwischen Landfunkstellen und Schiffsfunkstellen oder zwischen Schiffsfunkstellen auf Binnenschifffahrtsstraßen, der folgende Verkehrskreise umfasst:
 
-7. Landfunkstelle: ortsfeste Funkstelle des Binnenschifffahrtsfunks;
+a) Schiff - Schiff,
 
-8. Schiffsfunkstelle: mobile Funkstelle des Binnenschifffahrtsfunks, die sich an Bord eines Fahrzeuges befindet, das nicht ständig festgemacht ist.
+b) Nautische Information,
+
+c) Schiff - Hafenbehörde,
+
+d) Funkverkehr an Bord,
+
+e) Öffentlicher Nachrichtenaustausch;
+
+4. Funkanlage:
+
+Schiffsfunkstelle an Bord eines Fahrzeuges; sie kann aus mehreren Funkgeräten bestehen;
+
+5. Regionale Vereinbarung:
+
+die Regionale Vereinbarung über den Binnenschifffahrtsfunk vom 6. April 2000 (BGBl. II S. 1213);
+
+6. Handbuch Binnenschifffahrtsfunk:
+
+das von der Zentralkommission für die Rheinschifffahrt in Straßburg und von der Donaukommission in Budapest gemeinsam nach der Entschließung Nr. 1 der Regionalen Vereinbarung herausgegebene und dort niedergelegte Handbuch Binnenschifffahrtsfunk einschließlich der Regionalen Teile in der vom Bundesministerium für Verkehr und digitale Infrastruktur jeweils bekannt gemachten aktuellen Fassung;
+
+7. Landfunkstelle:
+
+ortsfeste Funkstelle des Binnenschifffahrtsfunks;
+
+8. Schiffsfunkstelle:
+
+mobile Funkstelle des Binnenschifffahrtsfunks, die sich an Bord eines Fahrzeuges befindet, das nicht ständig festgemacht ist.
 
 ## 2. Abschnitt: Betriebsvorschriften
 
@@ -53,9 +78,13 @@ Im Sinne dieser Verordnung sind
 
 (2) Die UKW-Kanäle der Verkehrskreise Schiff - Schiff, Schiff - Hafenbehörde und Funkverkehr an Bord dürfen nur benutzt werden, wenn dabei die Ausgangsleistung des Senders automatisch auf einen Wert zwischen 0,5 Watt und 1 Watt begrenzt wird. In den UKW-Kanälen im Verkehrskreis Nautische Information muss die Ausgangsleistung auf einen Wert zwischen 6 Watt und 25 Watt eingestellt sein.
 
+(3) Alle festen und tragbaren Funkanlagen müssen über ein Automatisches Senderidentifizierungssystem in der Binnenschifffahrt (Automatic Transmitter Identification System (ATIS)) verfügen.
+
 ### § 4 — Erlaubnis
 
 (1) Wer auf Wasserstraßen der Zonen 1 bis 4 eine Schiffsfunkstelle bedienen oder beaufsichtigen will, bedarf einer Erlaubnis der zuständigen Behörde nach dieser Verordnung. Sie gilt unbefristet. Zuständige Behörde ist die vom Bundesministerium für Verkehr und digitale Infrastruktur im Verkehrsblatt oder Bundesanzeiger bekanntgemachte Stelle.
+
+(2) Diese Erlaubnis wird durch ein UKW-Sprechfunkzeugnis (UBI (Anlage 1)) nachgewiesen.
 
 (3) Keiner Erlaubnis bedarf der Inhaber eines
 
@@ -103,6 +132,8 @@ Der Bewerber muss für die Erteilung der Erlaubnis das 15. Lebensjahr vollendet 
 
 2. die Gebühren (§ 16) eingegangen sind.
 
+Abweichend von Satz 1 Nr. 1 darf ein Bewerber zur Prüfung auch drei Monate vor Erreichen des Mindestalters zugelassen werden.
+
 ### § 8 — Prüfungsausschüsse
 
 (1) Die zuständige Behörde richtet Prüfungsausschüsse ein und bestellt deren Vorsitzende, Stellvertreter und Prüfer nach Bedarf. Sie macht die Standorte ihrer Prüfungsausschüsse im Verkehrsblatt bekannt.
@@ -139,6 +170,8 @@ Der Bewerber muss für die Erteilung der Erlaubnis das 15. Lebensjahr vollendet 
 
 5. Beschränkt Gültigen Funkbetriebszeugnisses (Short Range Certificate (SRC))
 
+sind beim Erwerb der Erlaubnis von der Prüfung der Kenntnisse und Fertigkeiten befreit, die sie mit dem Zeugnis bereits nachgewiesen haben.
+
 (7) (weggefallen)
 
 ### § 10 — Erteilung ohne Prüfung
@@ -163,6 +196,8 @@ Ist ein UKW-Sprechfunkzeugnis (UBI) oder ein Funkzeugnis nach § 4 Abs. 3 Nr. 4 
 
 2. bei dem Inhaber Anhaltspunkte dafür festgestellt worden sind, dass er zur ordnungsgemäßen Teilnahme am Binnenschifffahrtsfunk nicht mehr in der Lage ist.
 
+In diesen Fällen kann die zuständige Behörde von der Entziehung absehen, wenn der Betroffene erneut eine Prüfung erfolgreich ablegt. Diese Prüfung ist auf die Kenntnisse und Fertigkeiten nach Anlage 3 beschränkt, die beanstandet worden sind.
+
 (3) Die Erlaubnis erlischt mit der Entziehung. Das UKW-Sprechfunkzeugnis (UBI) ist unverzüglich bei der zuständigen Behörde abzuliefern; das gilt auch dann, wenn die Entziehung der Erlaubnis angefochten und der sofortige Vollzug der Entziehung angeordnet worden ist.
 
 (4) Die zuständige Behörde kann bei der Entziehung die erneute Erteilung der Erlaubnis an Auflagen und Bedingungen binden.
@@ -184,6 +219,8 @@ Die zuständige Behörde darf die gespeicherten personenbezogenen Daten aus dem 
 2. Verfolgung von Straftaten, die im Zusammenhang mit dem Schiffsverkehr stehen, an Gerichte, Staatsanwaltschaften, Dienststellen der Polizeien der Länder und das Bundeskriminalamt als Strafverfolgungsbehörde,
 
 3. Verfolgung von Ordnungswidrigkeiten auf dem Gebiet der Schifffahrt an Gerichte, Staatsanwaltschaften, Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes und der Polizeien der Länder
+
+übermitteln.
 
 ### § 14 — Amtlich anerkanntes UKW-Sprechfunkzeugnis (UBI)
 
@@ -217,13 +254,88 @@ Ordnungswidrig im Sinne des § 7 Abs. 1 des Binnenschifffahrtsaufgabengesetzes h
 
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
-### Anlage 1 — (zu § 4 Abs. 2, § 9 Abs. 4)
+### Anlage 1 — (zu § 4 Abs. 2, § 9 Abs. 4) UKW-Sprechfunkzeugnis für den Binnenschifffahrtsfunk
 
-### Anlage 2 — (zu § 4 Abs. 3 Nr. 1, § 14)
+Fundstelle des Originaltextes: BGBl. I 2002, 4575
 
-### Anlage 3 — (zu § 9 Abs. 1)
+(Inhalt: nicht darstellbares Muster eines UKW-Sprechfunkzeugnisses)
 
-### Anlage 4 — (zu § 9 Abs. 3)
+### Anlage 2 — (zu § 4 Abs. 3 Nr. 1, § 14) UKW-Sprechfunkzeugnis für den Binnenschifffahrtsfunk
+
+Fundstelle des Originaltextes: BGBl. I 2002, 4576
+
+(Inhalt: nicht darstellbares Muster eines UKW-Sprechfunkzeugnisses)
+
+### Anlage 3 — (zu § 9 Abs. 1) Prüfungsprogramm
+
+Fundstelle des Originaltextes: BGBl. I 2002, 4577 - 4578
+
+| Nummer | Prüfungsteil | UKW-Sprechfunkzeugnis für den Binnenschifffahrtsfunk (UBI) | Ergänzungsprüfung für Inhaber des ROC, GOC, UBZ, LRC und SRC |  |
+| --- | --- | --- | --- | --- |
+|  | A. | Theoretische Kenntnisse über den Binnenschifffahrtsfunk |  |  |
+| 1. | Kenntnisse und wesentliche Merkmale des Binnenschifffahrtsfunks |  |  |  |
+| 1.1 | Verkehrskreise | X | X |  |
+| 1.1.1 | Schiff - Schiff | X | X |  |
+| 1.1.2 | Nautische Information | X | X |  |
+| 1.1.3 | Schiff - Hafenbehörde | X | X |  |
+| 1.1.4 | Funkverkehr an Bord | X | X |  |
+| 1.1.5 | Öffentlicher Nachrichtenaustausch | X | X |  |
+| 2. | Rangfolge und Arten des Verkehrs im Binnenschifffahrtsfunk |  |  |  |
+| 2.1 | Not-, Dringlichkeits- und Sicherheitsverkehr | X | X |  |
+| 2.2 | Routinegespräche | X | X |  |
+| 2.3 | Bestätigung von Meldungen | X |  |  |
+| 2.4 | Anweisungen von Landfunkstellen | X | X |  |
+| 2.5 | Gespräche sozialen Inhalts | X | X |  |
+| 2.6 | Testsendungen | X |  |  |
+| 3. | Funkstellen im Binnenschifffahrtsfunk |  |  |  |
+| 3.1 | Schiffsfunkstellen | X | X |  |
+| 3.2 | Landfunkstellen | X | X |  |
+| 3.3 | Tragbare Funkanlagen | X | X |  |
+| 3.4 | Kennzeichnung der Funkstellen | X | X |  |
+| 3.5 | Funkausrüstungspflicht | X | X |  |
+| 3.6 | Frequenzzuteilung | X | X |  |
+| 4. | Grundkenntnisse über Frequenzen und ihre Nutzung |  |  |  |
+| 4.1 | Ausbreitung der Ultrakurzwellen (UKW/VHF) | X |  |  |
+| 4.2 | Zuweisung der UKW-Kanäle im Binnenschifffahrtsfunk | X | X |  |
+| 4.3 | Betriebsarten Simplex, Duplex, Semi-Duplex | X |  |  |
+| 4.4 | Digitaler Selektivruf (DSC) | X |  |  |
+| 4.5 | Zwei-Kanal-Überwachung (Dual watch) | X |  |  |
+| 4.6 | Begrenzung der Sendeleistung | X | X |  |
+| 5. | Automatisches Senderidentifizierungssystem (ATIS) |  |  |  |
+| 5.1 | Bildung der ATIS-Nummer | X | X |  |
+| 6. | Grundkenntnisse über Bestimmungen und Veröffentlichungen, die den Binnenschifffahrtsfunk betreffen |  |  |  |
+| 6.1 | Aufsicht über die Schiffsfunkstelle | X |  |  |
+| 6.2 | Fernmeldegeheimnis und Abhörverbot | X |  |  |
+| 6.3 | Handbuch Binnenschifffahrtsfunk | X | X |  |
+| 6.3.1 | Allgemeiner Teil | X | X |  |
+| 6.3.2 | Regionale Teile | X | X |  |
+| 6.4 | Regionale Vereinbarung über den Binnenschifffahrtsfunk | X | X |  |
+| 6.5 | Sprachen im Binnenschifffahrtsfunk | X | X |  |
+| 6.6 | Empfohlene Redewendungen für die Fahrt | X | X |  |
+| 7. | Technische Kenntnisse |  |  |  |
+| 7.1 | Strom, Spannung und Leistung | X |  |  |
+| 7.2 | Antennen | X |  |  |
+|  | B. | Praktische Kenntnisse und Fähigkeiten für das Bedienen einer Schiffsfunkstelle |  |  |
+| 1. | Praktische Kenntnisse |  |  |  |
+| 1.1 | UKW-Funkanlagen | X |  |  |
+| 1.2 | Grundeinstellung | X |  |  |
+| 1.3 | Kanalauswahl | X |  |  |
+| 1.4 | Sendeleistung | X |  |  |
+| 1.5 | Rauschsperre (Squelch) | X |  |  |
+| 2. | Abwicklung des Binnenschifffahrtsfunks |  |  |  |
+| 2.1 | Notverkehr | X | X |  |
+| 2.2 | Dringlichkeitsverkehr | X | X |  |
+| 2.3 | Sicherheitsverkehr | X | X |  |
+| 2.4 | Routinegespräch | X |  |  |
+| 2.5 | Testsendungen | X |  |  |
+| 3. | Allgemeine Form der Abwicklung des Binnenschifffahrtsfunks |  |  |  |
+| 3.1 | Anruf an eine Funkstelle | X |  |  |
+| 3.2 | Beantwortung von Anrufen | X |  |  |
+| 3.3 | Anruf an alle Funkstellen | X |  |  |
+
+### Anlage 4 — (zu § 9 Abs. 3) Vorschriften für den Prüfungsverlauf
+
+Fundstelle des Originaltextes: BGBl. I 2002, 4579
 
 1. Der Bewerber muss sich auf Verlangen vor Beginn der Prüfung durch Vorlage des gültigen Personalausweises oder Reisepasses ausweisen.
 
@@ -231,8 +343,22 @@ Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
 3. Unerlaubte Hilfsmittel, wie z. B. Bücher, Taschenrechner u. ä. oder fremde Hilfe dürfen bei der Prüfung nicht benutzt werden. Bei einem Täuschungsversuch gilt die Prüfung als nicht bestanden; das gilt auch für bereits erfolgreich durchgeführte Prüfungsteile. Der Vorsitzende hat vor Beginn der Prüfung die Bewerber über die Folgen eines Täuschungsversuchs zu belehren.
 
-4. Schriftlicher Prüfungsteil Nachweis ausreichender Kenntnisse der für die Teilnahme am Binnenschifffahrtsfunk maßgebenden Vorschriften sowie die zur ordnungsgemäßen Bedienung der Funkanlage erforderlichen betrieblichen und technischen Kenntnisse durch Beantwortung eines Fragebogens, wobei mindestens 80 Prozent der möglichen Punktzahl erreicht werden muss. Die Bearbeitungszeit für einen Fragebogen aus dem Fragenkatalog, der im Verkehrsblatt bekannt gemacht wird, beträgt 60 Minuten.
+4. Schriftlicher Prüfungsteil
 
-5. Praktischer Prüfungsteil Fehlerfreie Abgabe von Not- und Dringlichkeits- oder Sicherheitsmeldungen nach Vorgabe eines Textes in deutscher Sprache unter Anwendung der Buchstabiertafel in höchstens 5 Minuten. Fehlerfreie Aufnahme von Not- und Dringlichkeits- oder Sicherheitsmeldungen in deutscher Sprache in höchstens 5 Minuten. Praktische Übungen im Binnenschifffahrtsfunk unter der Anwendung der Buchstabiertafel; Verfahren in Not-, Dringlichkeits- und Sicherheitsfällen. Bedienung der Sprechfunkgeräte einer Schiffsfunkstelle. Die Prüfungsdauer soll je Bewerber 15 Minuten - 2 bis 3 Aufgaben - nicht überschreiten.
+Nachweis ausreichender Kenntnisse der für die Teilnahme am Binnenschifffahrtsfunk maßgebenden Vorschriften sowie die zur ordnungsgemäßen Bedienung der Funkanlage erforderlichen betrieblichen und technischen Kenntnisse durch Beantwortung eines Fragebogens, wobei mindestens 80 Prozent der möglichen Punktzahl erreicht werden muss.
+
+Die Bearbeitungszeit für einen Fragebogen aus dem Fragenkatalog, der im Verkehrsblatt bekannt gemacht wird, beträgt 60 Minuten.
+
+5. Praktischer Prüfungsteil
+
+Fehlerfreie Abgabe von Not- und Dringlichkeits- oder Sicherheitsmeldungen nach Vorgabe eines Textes in deutscher Sprache unter Anwendung der Buchstabiertafel in höchstens 5 Minuten.
+
+Fehlerfreie Aufnahme von Not- und Dringlichkeits- oder Sicherheitsmeldungen in deutscher Sprache in höchstens 5 Minuten.
+
+Praktische Übungen im Binnenschifffahrtsfunk unter der Anwendung der Buchstabiertafel; Verfahren in Not-, Dringlichkeits- und Sicherheitsfällen.
+
+Bedienung der Sprechfunkgeräte einer Schiffsfunkstelle.
+
+Die Prüfungsdauer soll je Bewerber 15 Minuten - 2 bis 3 Aufgaben - nicht überschreiten.
 
 6. Die Prüfung ist bestanden, wenn der Bewerber in allen Prüfungsteilen Fertigkeiten und Kenntnisse nachgewiesen hat, die in Anlage 3 genannt sind.

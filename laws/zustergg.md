@@ -1,5 +1,4 @@
-# Gesetz zur Ergänzung von Zuständigkeiten auf den Gebieten des
-Bürgerlichen Rechts, des Handelsrechts und des Strafrechts
+# Gesetz zur Ergänzung von Zuständigkeiten auf den Gebieten des Bürgerlichen Rechts, des Handelsrechts und des Strafrechts
 
 **Abkürzung:** ZustErgG
 **Ausfertigungsdatum:** 1952-08-07
@@ -45,6 +44,8 @@ Im Sinne dieses Gesetzes sind als Gerichte, an deren Sitz deutsche Gerichtsbarke
 
 ### § 17
 
+(1) Für Strafsachen, die am 8. Mai 1945 bei einem Gericht anhängig oder rechtskräftig abgeschlossen waren, an dessen Sitz deutsche Gerichtsbarkeit nicht mehr ausgeübt wird, ist die Strafkammer des Landgerichts oder unter den Voraussetzungen des § 80 des Gerichtsverfassungsgesetzes das Schwurgericht zuständig, in dessen Bezirk der Beschuldigte oder Verurteilte zur Zeit des Inkrafttretens dieses Gesetzes seinen Wohnsitz oder in Ermangelung eines im Bereich deutscher Gerichtsbarkeit gelegenen Wohnsitzes seinen gewöhnlichen Aufenthalt hat. Dies gilt nur für Personen, die zur Zeit des früheren Verfahrens Deutsche waren und im Zeitpunkt der Fortsetzung des Verfahrens oder des Antrags auf Wiederaufnahme Deutsche sind.
+
 (2) Bei der Strafvollstreckung tritt, wenn die bisherige Strafvollstreckungsbehörde bei einem Gericht bestand, an dessen Sitz deutsche Gerichtsbarkeit nicht mehr ausgeübt wird, an deren Stelle die Strafvollstreckungsbehörde bei dem Landgericht, in dessen Bezirk der Verurteilte seinen Wohnsitz oder in Ermangelung eines im Bereich deutscher Gerichtsbarkeit gelegenen Wohnsitzes seinen gewöhnlichen Aufenthalt hat.
 
 > § 17 Abs. 1 Satz 1 Kursivdruck: § 80 GVG aufgeh. durch Art. 2 Nr. 25 G v. 9.12.1974 I 3393 mWv 1.1.1975
@@ -54,6 +55,8 @@ Im Sinne dieses Gesetzes sind als Gerichte, an deren Sitz deutsche Gerichtsbarke
 (1) Ein Verfahren, das durch Urteil eines Wehrmachtgerichts oder eines Gerichts einer wehrmachtähnlichen Formation rechtskräftig abgeschlossen ist, kann zugunsten des Verurteilten nach den Vorschriften der Strafprozeßordnung wieder aufgenommen werden. Die Wiederaufnahme ist auch zulässig, wenn auf eine Strafe oder eine Maßregel der Sicherung und Besserung erkannt worden ist, auf die nach den angewendeten Vorschriften überhaupt nicht erkannt werden durfte, oder wenn ein Urteil bestätigt worden ist, das nach § 86 der Kriegsstrafverfahrensordnung vom 17. August 1938 (Reichsgesetzbl. 1939 I S. 1457) nicht bestätigt werden durfte.
 
 (2) Ein Verfahren, das durch Urteil eines Sondergerichts rechtskräftig abgeschlossen ist, kann außer nach den Vorschriften der Strafprozeßordnung zugunsten des Verurteilten auch wieder aufgenommen werden, wenn Umstände vorliegen, die es erforderlich erscheinen lassen, die Sache im ordentlichen Verfahren nachzuprüfen. Die Vorschrift des § 363 der Strafprozeßordnung sowie die zur Wiedergutmachung nationalsozialistischen Unrechts in der Strafrechtspflege erlassenen Vorschriften bleiben unberührt.
+
+(3) Für das Wiederaufnahmeverfahren ist die Strafkammer des Landgerichts oder unter den Voraussetzungen des § 80 des Gerichtsverfassungsgesetzes das Schwurgericht zuständig, in dessen Bezirk der Verurteilte zur Zeit des Inkrafttretens dieses Gesetzes seinen Wohnsitz oder in Ermangelung eines im Bereich deutscher Gerichtsbarkeit gelegenen Wohnsitzes seinen gewöhnlichen Aufenthalt hat.
 
 > § 18 Abs. 3 Kursivdruck: § 80 GVG aufgeh. durch Art. 2 Nr. 25 G v. 9.12.1974 I 3393 mWv 1.1.1975
 

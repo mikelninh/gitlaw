@@ -1,5 +1,4 @@
-# Zweiter Staatsvertrag zwischen dem Freistaat Sachsen und dem Freistaat
-Thüringen über die Änderung der gemeinsamen Landesgrenze
+# Zweiter Staatsvertrag zwischen dem Freistaat Sachsen und dem Freistaat Thüringen über die Änderung der gemeinsamen Landesgrenze
 
 **Abkürzung:** GrÄndStVtr SN/TH 2
 **Ausfertigungsdatum:** 1994-09-22
@@ -99,3 +98,7 @@ Die Anlage ist Bestandteil des Vertrages. Ausfertigungen der Anlage (Artikel 1 A
 (3) Der Staatsvertrag tritt am Tage nach dem Austausch der Ratifikationsurkunden in Kraft.
 
 ### Anlage
+
+(Fundstelle: BGBl. I 1994, 2857)
+
+[Abbildung: siehe amtliche Fassung]

@@ -41,6 +41,8 @@ Heimkehrer, die in das in Artikel 3 des Einigungsvertrages genannte Gebiet (Beit
 
 6. nach dem 8. Mai 1945 wegen Verbrechen oder Vergehen an Mitgefangenen in ausländischem Gewahrsam verurteilt worden sind.
 
+Die Verurteilung nach den Nummern 5 und 6 muss durch ein deutsches Gericht im Geltungsbereich dieses Gesetzes erfolgt sein.
+
 ### § 3 — Antrag
 
 (1) Die einmalige Entschädigung wird auf Antrag vom Bundesverwaltungsamt gewährt.

@@ -3,6 +3,7 @@
 **Abkürzung:** ChemKlimaschutzV
 **Ausfertigungsdatum:** 2008-07-02
 **Stand:** Zuletzt geändert durch Art. 299 V v. 19.6.2020 I 1328
+**Status:** Seit 2026-04-17 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

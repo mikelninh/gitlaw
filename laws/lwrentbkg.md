@@ -2,7 +2,8 @@
 
 **Abkürzung:** LwRentBkG
 **Ausfertigungsdatum:** 1949-05-11
-**Stand:** Neugefasst durch Bek. v. 12.12.2013 I 4120
+**Stand:** Zuletzt geändert durch Art. 17 G v. 22.12.2023 I Nr. 411
+**Hinweis:** Neugefasst durch Bek. v. 12.12.2013 I 4120
 
 ---
 
@@ -37,6 +38,8 @@ Der Bund haftet für die von der Bank aufgenommenen Darlehen und begebenen Schul
 4. Verbesserung der Infrastruktur ländlich geprägter Räume,
 
 5. agrarbezogener Verbraucherschutz.
+
+Das Bundesministerium für Ernährung und Landwirtschaft kann im Einvernehmen mit dem Bundesministerium der Finanzen der Bank die Durchführung von Fördermaßnahmen im Rahmen ihres staatlichen Auftrages gegen angemessenes Entgelt zuweisen.
 
 (2) Zur Durchführung ihrer Aufgaben kann die Bank alle ihr zur Verfügung stehenden bankmäßigen Instrumente einsetzen, insbesondere Darlehen, Zuschüsse und sonstige Finanzhilfen gewähren, Bürgschaften übernehmen und Beteiligungen eingehen. Die Gewährung von Darlehen soll in der Regel über oder zusammen mit anderen Kreditinstituten erfolgen. Im Verhältnis zu anderen Kreditinstituten hat die Bank das gemeinschaftliche Diskriminierungsverbot zu beachten.
 
@@ -143,6 +146,8 @@ Die Bank ist berechtigt, ein Dienstsiegel zu führen. § 39a des Beurkundungsges
 2. Darlehen an inländische Körperschaften und solche Anstalten des öffentlichen Rechts, für die eine Anstaltslast oder eine auf Gesetz beruhende Gewährträgerhaftung oder eine staatliche Refinanzierungsgarantie gilt oder die das gesetzliche Recht zur Erhebung von Gebühren und anderen Abgaben innehaben, oder gegen Übernahme der vollen Gewährleistung durch eine solche Körperschaft oder Anstalt gewährte Darlehen oder sonstige Darlehen der Bank, für die Sicherheiten bestehen, die den Anforderungen des Pfandbriefgesetzes für die Deckung von Hypothekenpfandbriefen oder Schiffspfandbriefen entsprechen,
 
 3. Darlehen der Bank, für die nach bankmäßigen Grundsätzen ausreichende Sicherheiten bestehen.
+
+Die in Satz 2 vorgeschriebene ordentliche Deckung kann vorübergehend durch Guthaben bei der Deutschen Bundesbank und bei geeigneten Kreditinstituten ersetzt werden (Ersatzdeckung).
 
 (3) Die zur Deckung der Schuldverschreibungen bestimmten Vermögenswerte einschließlich der Ersatzdeckung sowie Vermögenswerte in Höhe der Deckungsrücklage nach § 2 Absatz 3 sind von der Bank einzeln in ein Register einzutragen. § 5 Absatz 1 Satz 1, 3 und 4, Absatz 1a Satz 1, 4 und 5 und Absatz 1b des Pfandbriefgesetzes gilt entsprechend; § 5 Absatz 1 Satz 5 und Absatz 2 des Pfandbriefgesetzes sowie eine aufgrund des § 5 Absatz 3 des Pfandbriefgesetzes erlassene Rechtsverordnung gelten entsprechend mit der Maßgabe, dass an die Stelle der Bundesanstalt die in § 11 Absatz 1 genannte Aufsichtsbehörde tritt.
 

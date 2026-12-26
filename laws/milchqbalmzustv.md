@@ -1,6 +1,4 @@
-# Verordnung über die Zuständigkeit der Bundesanstalt für
-Landwirtschaft und Ernährung bei Maßnahmen zur Verbesserung der
-Milchqualität
+# Verordnung über die Zuständigkeit der Bundesanstalt für Landwirtschaft und Ernährung bei Maßnahmen zur Verbesserung der Milchqualität
 
 **Abkürzung:** MilchQBALMZustV
 **Ausfertigungsdatum:** 1978-07-06
@@ -21,3 +19,5 @@ Zuständig für die Durchführung von Rechtsakten des Rates und der Kommission d
 Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Ernährung, Landwirtschaft und Forsten

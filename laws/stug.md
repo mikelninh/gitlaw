@@ -2,11 +2,82 @@
 
 **Abkürzung:** StUG
 **Ausfertigungsdatum:** 1991-12-20
-**Stand:** Neugefasst durch Bek. v. 6.9.2021 I 4129;
+**Stand:** geändert durch Art. 27 G v. 20.12.2022 I 2759
+**Hinweis:** Neugefasst durch Bek. v. 6.9.2021 I 4129;
 
 ---
 
 ### Inhaltsübersicht
+
+| Erster Abschnitt |  |  |
+| --- | --- | --- |
+| Allgemeine und grundsätzliche Vorschriften |  |  |
+| § 1 | Zweck und Anwendungsbereich des Gesetzes |  |
+| § 2 | Erfassung, Verwahrung und Verwaltung der Unterlagen des Staatssicherheitsdienstes |  |
+| § 3 | Rechte des Einzelnen |  |
+| § 4 | Zulässigkeit der Verwendung der Unterlagen des Staatssicherheitsdienstes durch öffentliche und nichtöffentliche Stellen |  |
+| § 5 | Besondere Verwendungsverbote |  |
+| § 6 | Begriffsbestimmungen |  |
+| Zweiter Abschnitt |  |  |
+| Erfassung der Unterlagen des Staatssicherheitsdienstes |  |  |
+| § 7 | Auffinden von Unterlagen des Staatssicherheitsdienstes, Anzeigepflichten |  |
+| § 8 | Herausgabepflicht öffentlicher Stellen |  |
+| § 9 | Herausgabepflicht nichtöffentlicher Stellen |  |
+| § 10 | Unterlagen der Sozialistischen Einheitspartei Deutschlands, anderer mit ihr verbundener Parteien und Massenorganisationen sowie sonstige Unterlagen im Zusammenhang mit dem Staatssicherheitsdienst |  |
+| § 11 | Rückgabe und Herausgabe von Unterlagen anderer Behörden durch das Bundesarchiv |  |
+| Dritter Abschnitt |  |  |
+| Verwendung der Unterlagen des Staatssicherheitsdienstes |  |  |
+|  | Erster Unterabschnitt |  |
+|  | Rechte von Betroffenen, Dritten, Mitarbeitern des Staatssicherheitsdienstes und Begünstigten |  |
+| § 12 | Verfahrensvorschriften für Betroffene, Dritte, Mitarbeiter und Begünstigte des Staatssicherheitsdienstes |  |
+| § 13 | Recht von Betroffenen und Dritten auf Auskunft, Einsicht und Herausgabe |  |
+| § 14 | (weggefallen) |  |
+| § 15 | Recht von nahen Angehörigen Vermisster oder Verstorbener auf Auskunft, Einsicht und Herausgabe |  |
+| § 16 | Recht von Mitarbeitern des Staatssicherheitsdienstes auf Auskunft, Einsicht und Herausgabe |  |
+| § 17 | Recht von Begünstigten auf Auskunft, Einsicht und Herausgabe |  |
+| § 18 | Recht auf Auskunft, Einsicht und Herausgabe bei dem Staatssicherheitsdienst überlassenen Akten von Gerichten und Staatsanwaltschaften |  |
+|  | Zweiter Unterabschnitt |  |
+|  | Verwendung der Unterlagen des Staatssicherheitsdienstes durch öffentliche und nichtöffentliche Stellen |  |
+| § 19 | Zugang zu den Unterlagen durch öffentliche und nichtöffentliche Stellen, Verfahrensvorschriften |  |
+| § 20 | Verwendung von Unterlagen, die keine personenbezogenen Informationen über Betroffene oder Dritte enthalten, durch öffentliche und nichtöffentliche Stellen |  |
+| § 21 | Verwendung von Unterlagen, die personenbezogene Informationen über Betroffene oder Dritte enthalten, durch öffentliche und nichtöffentliche Stellen |  |
+| § 22 | Verwendung von Unterlagen für Zwecke parlamentarischer Untersuchungsausschüsse |  |
+| § 23 | Verwendung von Unterlagen für Zwecke der Strafverfolgung und Gefahrenabwehr |  |
+| § 24 | Verwendung der dem Staatssicherheitsdienst überlassenen Akten von Gerichten und Staatsanwaltschaften |  |
+| § 25 | Verwendung von Unterlagen für Zwecke der Nachrichtendienste |  |
+| § 26 | Verwendung von Dienstanweisungen, Organisationsplänen und weiteren Unterlagen |  |
+| § 27 | Mitteilungen ohne Ersuchen an öffentliche Stellen |  |
+| § 28 | (weggefallen) |  |
+| § 29 | Zweckbindung |  |
+| § 30 | Benachrichtigung von der Übermittlung |  |
+| § 31 | Gerichtliche Überprüfung von Entscheidungen des Bundesarchivs auf Antrag von Behörden |  |
+|  | Dritter Unterabschnitt |  |
+|  | Verwendung der Unterlagen des Staatssicherheitsdienstes für die politische und historische Aufarbeitung sowie durch Presse und Rundfunk |  |
+| § 32 | Verwendung von Unterlagen für die politische und historische Aufarbeitung |  |
+| § 32a | Benachrichtigung |  |
+| § 33 | Verfahren |  |
+| § 34 | Verwendung von Unterlagen durch Presse, Rundfunk und Film |  |
+| Vierter Abschnitt |  |  |
+| Besondere Vorschriften |  |  |
+| § 35 | (weggefallen) |  |
+| § 36 | (weggefallen) |  |
+| § 37 | (weggefallen) |  |
+| § 37a | Beschäftigung von Mitarbeitern des Staatssicherheitsdienstes |  |
+| § 38 | Landesbeauftragte |  |
+| § 39 | Beratungsgremium |  |
+| § 40 | Maßnahmen zur Sicherung der Unterlagen |  |
+| § 41 | Automatisierte Verfahren, Informationsverarbeitung im Auftrag |  |
+| Fünfter Abschnitt |  |  |
+| Schlussvorschriften |  |  |
+| § 42 | (weggefallen) |  |
+| § 42a | Gerichtsstand |  |
+| § 43 | Vorrang dieses Gesetzes |  |
+| § 44 | Strafvorschriften |  |
+| § 45 | Bußgeldvorschriften |  |
+| § 46 | (weggefallen) |  |
+| § 46a | Einschränkung von Grundrechten |  |
+| § 47 | Übergangsregelung |  |
+| § 48 | Evaluierung |  |
 
 ## Erster Abschnitt: Allgemeine und grundsätzliche Vorschriften
 
@@ -34,7 +105,23 @@
 
 2. nach archivischen Grundsätzen Bewertung, Ordnung, Erschließung, Verwahrung und Verwaltung der Unterlagen,
 
-3. gesonderte Verwahrung von a)dem Staatssicherheitsdienst überlassenen Akten von Gerichten und Staatsanwaltschaften,b)Duplikaten nach § 11 Absatz 2 Satz 2,c)Unterlagen über Mitarbeiter von Nachrichtendiensten des Bundes, der Länder und der Verbündeten,d)Unterlagen –über Mitarbeiter anderer Nachrichtendienste,–mit technischen oder sonstigen fachlichen Anweisungen oder Beschreibungen über Einsatzmöglichkeiten von Mitteln und Methoden auf den Gebieten der Spionage, Spionageabwehr oder des Terrorismus,wenn das Bundesministerium des Innern, für Bau und Heimat im Einzelfall erklärt, dass das Bekanntwerden der Unterlagen die öffentliche Sicherheit gefährden oder sonst dem Wohl des Bundes oder eines Landes Nachteile bereiten würde;für die gesonderte Verwahrung nach Buchstabe b bis d gelten die Vorschriften über den Umgang mit Verschlusssachen der Geheimhaltungsgrade VS-Vertraulich und höher, dem Staatssicherheitsdienst überlassenen Akten von Gerichten und Staatsanwaltschaften, Duplikaten nach § 11 Absatz 2 Satz 2, Unterlagen über Mitarbeiter von Nachrichtendiensten des Bundes, der Länder und der Verbündeten, Unterlagen –über Mitarbeiter anderer Nachrichtendienste,–mit technischen oder sonstigen fachlichen Anweisungen oder Beschreibungen über Einsatzmöglichkeiten von Mitteln und Methoden auf den Gebieten der Spionage, Spionageabwehr oder des Terrorismus,wenn das Bundesministerium des Innern, für Bau und Heimat im Einzelfall erklärt, dass das Bekanntwerden der Unterlagen die öffentliche Sicherheit gefährden oder sonst dem Wohl des Bundes oder eines Landes Nachteile bereiten würde; über Mitarbeiter anderer Nachrichtendienste, mit technischen oder sonstigen fachlichen Anweisungen oder Beschreibungen über Einsatzmöglichkeiten von Mitteln und Methoden auf den Gebieten der Spionage, Spionageabwehr oder des Terrorismus,
+3. gesonderte Verwahrung von
+
+a) dem Staatssicherheitsdienst überlassenen Akten von Gerichten und Staatsanwaltschaften,
+
+b) Duplikaten nach § 11 Absatz 2 Satz 2,
+
+c) Unterlagen über Mitarbeiter von Nachrichtendiensten des Bundes, der Länder und der Verbündeten,
+
+d) Unterlagen
+
+– über Mitarbeiter anderer Nachrichtendienste,
+
+– mit technischen oder sonstigen fachlichen Anweisungen oder Beschreibungen über Einsatzmöglichkeiten von Mitteln und Methoden auf den Gebieten der Spionage, Spionageabwehr oder des Terrorismus,
+
+wenn das Bundesministerium des Innern, für Bau und Heimat im Einzelfall erklärt, dass das Bekanntwerden der Unterlagen die öffentliche Sicherheit gefährden oder sonst dem Wohl des Bundes oder eines Landes Nachteile bereiten würde;
+
+für die gesonderte Verwahrung nach Buchstabe b bis d gelten die Vorschriften über den Umgang mit Verschlusssachen der Geheimhaltungsgrade VS-Vertraulich und höher,
 
 4. Erteilung von Auskünften, Mitteilungen aus Unterlagen, Gewährung von Einsicht in Unterlagen, Herausgabe von Unterlagen,
 
@@ -66,6 +153,8 @@
 
 6. Merkmal „verstorben“.
 
+Diese Informationen sind auf Ersuchen den Gerichten und Strafverfolgungsbehörden zur Erfüllung ihrer gesetzlichen Aufgaben zu übermitteln.
+
 ### § 3 — Rechte des Einzelnen
 
 (1) Jeder Einzelne hat das Recht, vom Bundesarchiv Auskunft darüber zu verlangen, ob in den erschlossenen Unterlagen Informationen zu seiner Person enthalten sind. Ist das der Fall, hat der Einzelne das Recht auf Auskunft, Einsicht in Unterlagen und Herausgabe von Unterlagen nach Maßgabe dieses Gesetzes.
@@ -94,7 +183,15 @@
 
 (1) Unterlagen des Staatssicherheitsdienstes sind
 
-1. sämtliche Informationsträger unabhängig von der Form der Speicherung, insbesondere a)Akten, Dateien, Schriftstücke, Karten, Pläne, Filme, Bild-, Ton- und sonstige Aufzeichnungen,b)deren Kopien, Abschriften und sonstige Duplikate sowiec)die zur Auswertung erforderlichen Hilfsmittel, insbesondere Programme für die automatisierte Datenverarbeitung,soweit sie beim Staatssicherheitsdienst oder beim Arbeitsgebiet 1 der Kriminalpolizei der Volkspolizei entstanden, in deren Besitz gelangt oder ihnen zur Verwendung überlassen worden sind, Akten, Dateien, Schriftstücke, Karten, Pläne, Filme, Bild-, Ton- und sonstige Aufzeichnungen, deren Kopien, Abschriften und sonstige Duplikate sowie die zur Auswertung erforderlichen Hilfsmittel, insbesondere Programme für die automatisierte Datenverarbeitung,
+1. sämtliche Informationsträger unabhängig von der Form der Speicherung, insbesondere
+
+a) Akten, Dateien, Schriftstücke, Karten, Pläne, Filme, Bild-, Ton- und sonstige Aufzeichnungen,
+
+b) deren Kopien, Abschriften und sonstige Duplikate sowie
+
+c) die zur Auswertung erforderlichen Hilfsmittel, insbesondere Programme für die automatisierte Datenverarbeitung,
+
+soweit sie beim Staatssicherheitsdienst oder beim Arbeitsgebiet 1 der Kriminalpolizei der Volkspolizei entstanden, in deren Besitz gelangt oder ihnen zur Verwendung überlassen worden sind,
 
 2. dem Staatssicherheitsdienst überlassene Akten von Gerichten und Staatsanwaltschaften.
 
@@ -188,6 +285,8 @@
 
 2. wenn es gelegentlich der Erfüllung seiner Aufgaben das Vorhandensein solcher Unterlagen feststellt,
 
+an die zuständigen Stellen zurückzugeben. Das Bundesarchiv kann Duplikate zu seinen Unterlagen nehmen.
+
 (2) Das Bundesarchiv hat in die Geheimhaltungsgrade Geheim und höher eingestufte Unterlagen des Bundes, der Länder sowie Unterlagen ihrer Nachrichtendienste, die es nach diesem Gesetz verwahrt, an den Bundesminister des Innern, für Bau und Heimat oder die zuständigen Landesbehörden herauszugeben. Es kann Duplikate zu seinen Unterlagen nehmen. Unterlagen zwischen- oder überstaatlicher Organisationen und ausländischer Staaten, die in die Geheimhaltungsgrade VS-Vertraulich und höher eingestuft sind und zu deren Schutz vor unbefugter Kenntnisnahme die Bundesrepublik Deutschland aufgrund völkerrechtlicher Verträge verpflichtet ist, sind an den Bundesminister des Innern, für Bau und Heimat als Nationale Sicherheitsbehörde für den Geheimschutz herauszugeben.
 
 (3) Unterlagen, die das Bundesarchiv nach diesem Gesetz verwahrt, über Betriebseinrichtungen, technische Verfahren und Umweltbelastungen des Betriebsgeländes von Wirtschaftsunternehmen, die dem Staatssicherheitsdienst ganz oder teilweise ein- oder angegliedert waren, sind auf Anforderung an den jetzigen Verfügungsberechtigten herauszugeben. Das Bundesarchiv kann Duplikate zu seinen Unterlagen nehmen.
@@ -210,6 +309,8 @@
 
 2. ihrem Rechtsanwalt, wenn er dazu ausdrücklich ermächtigt ist.
 
+Ist ein Einsichtsberechtigter bei der Einsicht in die Unterlagen auf fremde Hilfe angewiesen, kann er sich durch eine Person seines Vertrauens begleiten lassen. Die Hilfsbedürftigkeit ist glaubhaft zu machen. Das Bundesarchiv kann die Begleitperson zurückweisen, wenn besondere Gründe dies rechtfertigen.
+
 (2) Auskünfte werden vom Bundesarchiv schriftlich erteilt, sofern nicht im Einzelfall eine andere Form der Auskunft angemessen ist. Die Entscheidung trifft es nach pflichtgemäßem Ermessen.
 
 (3) Soll ein Antrag auf Auskunft mit Vorrang behandelt werden, ist die besondere Eilbedürftigkeit begründet darzulegen. Von der Eilbedürftigkeit kann ausgegangen werden, wenn die Auskunft zu Zwecken der Rehabilitierung, Wiedergutmachung, Abwehr einer Gefährdung des Persönlichkeitsrechts oder zur Entlastung vom Vorwurf einer Zusammenarbeit mit dem Staatssicherheitsdienst benötigt wird.
@@ -219,6 +320,8 @@
 1. andere Betroffene oder Dritte eingewilligt haben oder
 
 2. eine Trennung der Informationen über andere Betroffene oder Dritte nicht oder nur mit unvertretbarem Aufwand möglich ist und kein Grund zu der Annahme besteht, dass schutzwürdige Interessen anderer Betroffener oder Dritter an der Geheimhaltung überwiegen.
+
+Im Übrigen wird Einsicht in Duplikate gewährt, in denen die personenbezogenen Informationen über andere Betroffene oder Dritte anonymisiert worden sind. Die Einsichtnahme erfolgt an allen Standorten oder in digitaler Form.
 
 (5) Unterlagen werden nur als Duplikate herausgegeben, in denen die personenbezogenen Informationen über andere Betroffene oder Dritte anonymisiert worden sind.
 
@@ -251,6 +354,8 @@
 2. zum Schutze des Persönlichkeitsrechts Vermisster oder Verstorbener, insbesondere zur Klärung des Vorwurfs der Zusammenarbeit mit dem Staatssicherheitsdienst,
 
 3. zur Aufklärung des Schicksals Vermisster oder Verstorbener.
+
+Nahen Angehörigen im Sinne des Absatzes 3 ist auf Antrag Auskunft zu erteilen, wenn und soweit sie sonstige berechtigte Interessen im Sinne von § 1 Absatz 1 Nummer 1 glaubhaft machen und keine überwiegenden schutzwürdigen Interessen beeinträchtigt werden. In dem Antrag nach Satz 1 oder Satz 2 sind der Zweck, zu dem die Auskunft eingeholt wird, glaubhaft zu machen und das Verwandtschaftsverhältnis zu der vermissten oder verstorbenen Person nachzuweisen.
 
 (2) § 13 Absatz 1 Satz 2 und Absatz 2 bis 6 gilt entsprechend.
 
@@ -316,6 +421,8 @@ Bei Akten von Gerichten und Staatsanwaltschaften, die das Bundesarchiv nach dies
 
 2. nach dem Inhalt der erschlossenen Unterlagen feststeht, dass trotz einer Verpflichtung zur Mitarbeit keine Informationen geliefert worden sind.
 
+Absatz 3 Satz 1 bleibt unberührt.
+
 ### § 20 — Verwendung von Unterlagen, die keine personenbezogenen Informationen über Betroffene oder Dritte enthalten, durch öffentliche und nichtöffentliche Stellen
 
 (1) Unterlagen, soweit sie keine personenbezogenen Informationen über Betroffene oder Dritte enthalten, dürfen durch öffentliche und nichtöffentliche Stellen in dem erforderlichen Umfang für folgende Zwecke verwendet werden:
@@ -330,9 +437,41 @@ Bei Akten von Gerichten und Staatsanwaltschaften, die das Bundesarchiv nach dies
 
 5. Aufklärung, Erfassung und Sicherung des Vermögens der ehemaligen Deutschen Demokratischen Republik und der ehemaligen Rechtsträger mit Sitz in ihrem Gebiet sowie des Vermögens, das dem Bereich der Kommerziellen Koordinierung zugeordnet war,
 
-6. Überprüfung der folgenden Personen nach Maßgabe der dafür geltenden Vorschriften und mit ihrer Kenntnis zur Feststellung, ob sie hauptamtlich oder inoffiziell für den Staatssicherheitsdienst tätig waren, soweit es sich nicht um Tätigkeiten für den Staatssicherheitsdienst vor Vollendung des 18. Lebensjahres gehandelt hat: a)Mitglieder der Bundesregierung oder einer Landesregierung sowie sonstige in einem öffentlich-rechtlichen Amtsverhältnis stehende Personen,b)Abgeordnete, Mitglieder kommunaler Vertretungen, kommunale Wahlbeamte sowie ehrenamtliche Bürgermeister und entsprechende Vertreter für einen Gemeindeteil,c)Beamte, die jederzeit in den einstweiligen Ruhestand versetzt werden können, und Angestellte in entsprechender Funktion,d)Beschäftigte öffentlicher Stellen auf mit der Besoldungsgruppe A 9, der Entgeltgruppe E 9 oder einer höheren Besoldungs- oder Entgeltgruppe bewerteten Dienstposten, die unbeschadet der in Nummer 7 genannten Fälle eine leitende Funktion ausüben, sowie von der öffentlichen Hand bestellte Mitglieder der Vertretungs- und Aufsichtsorgane in Einrichtungen, bei denen sich die absolute Mehrheit der Anteile oder die absolute Mehrheit der öffentlichen Stimmen in öffentlicher Hand befindet; darüber hinaus können alle Beschäftigten im öffentlichen Dienst überprüft werden, wenn Tatsachen den Verdacht einer hauptamtlichen oder inoffiziellen Tätigkeit für das Ministerium für Staatssicherheit der ehemaligen Deutschen Demokratischen Republik rechtfertigen,e)Berufsrichter und ehrenamtliche Richter,f)Soldaten auf mit der Besoldungsgruppe A 13 oder höher bewerteten Dienstposten, die eine leitende Funktion ausüben, sowie Stabsoffiziere, die auf Dienstposten mit erheblicher Außenwirkung im integrierten Bereich (In- oder Ausland), im Attachédienst oder bei sonstigen Dienststellen im Ausland eingesetzt sind,g)Mitglieder des Präsidiums und des Vorstandes sowie leitende Angestellte des Deutschen Olympischen Sportbundes, seiner Spitzenverbände und der Olympiastützpunkte, Repräsentanten des deutschen Sports in internationalen Gremien sowie Trainer und verantwortliche Betreuer von Mitgliedern der deutschen Nationalmannschaften,h)Personen, die sich in den Fällen der Buchstaben a bis g um das Amt, die Funktion oder die Einstellung bewerben;die Feststellung kann sich auch auf die Tätigkeit für einen ausländischen Nachrichtendienst beziehen, Mitglieder der Bundesregierung oder einer Landesregierung sowie sonstige in einem öffentlich-rechtlichen Amtsverhältnis stehende Personen, Abgeordnete, Mitglieder kommunaler Vertretungen, kommunale Wahlbeamte sowie ehrenamtliche Bürgermeister und entsprechende Vertreter für einen Gemeindeteil, Beamte, die jederzeit in den einstweiligen Ruhestand versetzt werden können, und Angestellte in entsprechender Funktion, Beschäftigte öffentlicher Stellen auf mit der Besoldungsgruppe A 9, der Entgeltgruppe E 9 oder einer höheren Besoldungs- oder Entgeltgruppe bewerteten Dienstposten, die unbeschadet der in Nummer 7 genannten Fälle eine leitende Funktion ausüben, sowie von der öffentlichen Hand bestellte Mitglieder der Vertretungs- und Aufsichtsorgane in Einrichtungen, bei denen sich die absolute Mehrheit der Anteile oder die absolute Mehrheit der öffentlichen Stimmen in öffentlicher Hand befindet; darüber hinaus können alle Beschäftigten im öffentlichen Dienst überprüft werden, wenn Tatsachen den Verdacht einer hauptamtlichen oder inoffiziellen Tätigkeit für das Ministerium für Staatssicherheit der ehemaligen Deutschen Demokratischen Republik rechtfertigen, Berufsrichter und ehrenamtliche Richter, Soldaten auf mit der Besoldungsgruppe A 13 oder höher bewerteten Dienstposten, die eine leitende Funktion ausüben, sowie Stabsoffiziere, die auf Dienstposten mit erheblicher Außenwirkung im integrierten Bereich (In- oder Ausland), im Attachédienst oder bei sonstigen Dienststellen im Ausland eingesetzt sind, Mitglieder des Präsidiums und des Vorstandes sowie leitende Angestellte des Deutschen Olympischen Sportbundes, seiner Spitzenverbände und der Olympiastützpunkte, Repräsentanten des deutschen Sports in internationalen Gremien sowie Trainer und verantwortliche Betreuer von Mitgliedern der deutschen Nationalmannschaften, Personen, die sich in den Fällen der Buchstaben a bis g um das Amt, die Funktion oder die Einstellung bewerben;
+6. Überprüfung der folgenden Personen nach Maßgabe der dafür geltenden Vorschriften und mit ihrer Kenntnis zur Feststellung, ob sie hauptamtlich oder inoffiziell für den Staatssicherheitsdienst tätig waren, soweit es sich nicht um Tätigkeiten für den Staatssicherheitsdienst vor Vollendung des 18. Lebensjahres gehandelt hat:
 
-7. Überprüfung der folgenden Personen nach Maßgabe der dafür geltenden Vorschriften und mit ihrer Kenntnis zur Feststellung, ob sie hauptamtlich oder inoffiziell für den Staatssicherheitsdienst tätig waren, soweit es sich nicht um Tätigkeiten für den Staatssicherheitsdienst vor Vollendung des 18. Lebensjahres gehandelt hat: a)die oder der Bundesbeauftragte für die Opfer der SED-Diktatur beim Deutschen Bundestag und die Beschäftigten der oder des Bundesbeauftragten für die Opfer der SED-Diktatur beim Deutschen Bundestag,b)die Landesbeauftragten zur Aufarbeitung der SED-Diktatur und der Folgen der kommunistischen Diktatur und ihre Beschäftigten,c)Mitglieder des Beratungsgremiums nach § 39 und die Beschäftigten des Bundesarchivs, soweit die Beschäftigten im Rahmen ihrer Aufgabenzuweisung oder der von ihnen tatsächlich ausgeübten Tätigkeit mit Unterlagen des Staatssicherheitsdienstes befasst sind,d)diejenigen Beschäftigten öffentlicher Stellen, die mit der Bearbeitung von Anträgen nach dem Strafrechtlichen, Verwaltungsrechtlichen oder Beruflichen Rehabilitierungsgesetz befasst sind,e)Beschäftigte und ehrenamtliche Mitarbeiter sowie Gremienmitglieder derjenigen sonstigen Einrichtungen, die mit der Aufarbeitung der Tätigkeit des Staatssicherheitsdienstes oder der Herrschaftsmechanismen der ehemaligen Deutschen Demokratischen Republik oder der ehemaligen Sowjetischen Besatzungszone befasst sind,f)Personen, die sich in den vorgenannten Fällen um das Amt, die Funktion oder die Einstellung bewerben;die Feststellung kann sich auch auf die Tätigkeit für einen ausländischen Nachrichtendienst beziehen, die oder der Bundesbeauftragte für die Opfer der SED-Diktatur beim Deutschen Bundestag und die Beschäftigten der oder des Bundesbeauftragten für die Opfer der SED-Diktatur beim Deutschen Bundestag, die Landesbeauftragten zur Aufarbeitung der SED-Diktatur und der Folgen der kommunistischen Diktatur und ihre Beschäftigten, Mitglieder des Beratungsgremiums nach § 39 und die Beschäftigten des Bundesarchivs, soweit die Beschäftigten im Rahmen ihrer Aufgabenzuweisung oder der von ihnen tatsächlich ausgeübten Tätigkeit mit Unterlagen des Staatssicherheitsdienstes befasst sind, diejenigen Beschäftigten öffentlicher Stellen, die mit der Bearbeitung von Anträgen nach dem Strafrechtlichen, Verwaltungsrechtlichen oder Beruflichen Rehabilitierungsgesetz befasst sind, Beschäftigte und ehrenamtliche Mitarbeiter sowie Gremienmitglieder derjenigen sonstigen Einrichtungen, die mit der Aufarbeitung der Tätigkeit des Staatssicherheitsdienstes oder der Herrschaftsmechanismen der ehemaligen Deutschen Demokratischen Republik oder der ehemaligen Sowjetischen Besatzungszone befasst sind, Personen, die sich in den vorgenannten Fällen um das Amt, die Funktion oder die Einstellung bewerben;
+a) Mitglieder der Bundesregierung oder einer Landesregierung sowie sonstige in einem öffentlich-rechtlichen Amtsverhältnis stehende Personen,
+
+b) Abgeordnete, Mitglieder kommunaler Vertretungen, kommunale Wahlbeamte sowie ehrenamtliche Bürgermeister und entsprechende Vertreter für einen Gemeindeteil,
+
+c) Beamte, die jederzeit in den einstweiligen Ruhestand versetzt werden können, und Angestellte in entsprechender Funktion,
+
+d) Beschäftigte öffentlicher Stellen auf mit der Besoldungsgruppe A 9, der Entgeltgruppe E 9 oder einer höheren Besoldungs- oder Entgeltgruppe bewerteten Dienstposten, die unbeschadet der in Nummer 7 genannten Fälle eine leitende Funktion ausüben, sowie von der öffentlichen Hand bestellte Mitglieder der Vertretungs- und Aufsichtsorgane in Einrichtungen, bei denen sich die absolute Mehrheit der Anteile oder die absolute Mehrheit der öffentlichen Stimmen in öffentlicher Hand befindet; darüber hinaus können alle Beschäftigten im öffentlichen Dienst überprüft werden, wenn Tatsachen den Verdacht einer hauptamtlichen oder inoffiziellen Tätigkeit für das Ministerium für Staatssicherheit der ehemaligen Deutschen Demokratischen Republik rechtfertigen,
+
+e) Berufsrichter und ehrenamtliche Richter,
+
+f) Soldaten auf mit der Besoldungsgruppe A 13 oder höher bewerteten Dienstposten, die eine leitende Funktion ausüben, sowie Stabsoffiziere, die auf Dienstposten mit erheblicher Außenwirkung im integrierten Bereich (In- oder Ausland), im Attachédienst oder bei sonstigen Dienststellen im Ausland eingesetzt sind,
+
+g) Mitglieder des Präsidiums und des Vorstandes sowie leitende Angestellte des Deutschen Olympischen Sportbundes, seiner Spitzenverbände und der Olympiastützpunkte, Repräsentanten des deutschen Sports in internationalen Gremien sowie Trainer und verantwortliche Betreuer von Mitgliedern der deutschen Nationalmannschaften,
+
+h) Personen, die sich in den Fällen der Buchstaben a bis g um das Amt, die Funktion oder die Einstellung bewerben;
+
+die Feststellung kann sich auch auf die Tätigkeit für einen ausländischen Nachrichtendienst beziehen,
+
+7. Überprüfung der folgenden Personen nach Maßgabe der dafür geltenden Vorschriften und mit ihrer Kenntnis zur Feststellung, ob sie hauptamtlich oder inoffiziell für den Staatssicherheitsdienst tätig waren, soweit es sich nicht um Tätigkeiten für den Staatssicherheitsdienst vor Vollendung des 18. Lebensjahres gehandelt hat:
+
+a) die oder der Bundesbeauftragte für die Opfer der SED-Diktatur beim Deutschen Bundestag und die Beschäftigten der oder des Bundesbeauftragten für die Opfer der SED-Diktatur beim Deutschen Bundestag,
+
+b) die Landesbeauftragten zur Aufarbeitung der SED-Diktatur und der Folgen der kommunistischen Diktatur und ihre Beschäftigten,
+
+c) Mitglieder des Beratungsgremiums nach § 39 und die Beschäftigten des Bundesarchivs, soweit die Beschäftigten im Rahmen ihrer Aufgabenzuweisung oder der von ihnen tatsächlich ausgeübten Tätigkeit mit Unterlagen des Staatssicherheitsdienstes befasst sind,
+
+d) diejenigen Beschäftigten öffentlicher Stellen, die mit der Bearbeitung von Anträgen nach dem Strafrechtlichen, Verwaltungsrechtlichen oder Beruflichen Rehabilitierungsgesetz befasst sind,
+
+e) Beschäftigte und ehrenamtliche Mitarbeiter sowie Gremienmitglieder derjenigen sonstigen Einrichtungen, die mit der Aufarbeitung der Tätigkeit des Staatssicherheitsdienstes oder der Herrschaftsmechanismen der ehemaligen Deutschen Demokratischen Republik oder der ehemaligen Sowjetischen Besatzungszone befasst sind,
+
+f) Personen, die sich in den vorgenannten Fällen um das Amt, die Funktion oder die Einstellung bewerben;
+
+die Feststellung kann sich auch auf die Tätigkeit für einen ausländischen Nachrichtendienst beziehen,
 
 8. Verfahren zur Erteilung oder zum Entzug einer Erlaubnis nach dem Waffengesetz, dem Bundesjagdgesetz, dem Sprengstoffgesetz, dem Kriegswaffenkontrollgesetz und dem Außenwirtschaftsgesetz, soweit sich aus den Unterlagen Hinweise auf die persönliche Zuverlässigkeit ehemaliger Mitarbeiter des Staatssicherheitsdienstes ergeben,
 
@@ -362,9 +501,41 @@ Bei Akten von Gerichten und Staatsanwaltschaften, die das Bundesarchiv nach dies
 
 5. Aufklärung, Erfassung und Sicherung des Vermögens der ehemaligen Deutschen Demokratischen Republik und der ehemaligen Rechtsträger mit Sitz in ihrem Gebiet sowie des Vermögens, das dem Bereich der Kommerziellen Koordinierung zugeordnet war,
 
-6. Überprüfung der folgenden Personen nach Maßgabe der dafür geltenden Vorschriften und mit ihrer Kenntnis zur Feststellung, ob sie hauptamtlich oder inoffiziell für den Staatssicherheitsdienst tätig waren, soweit die Feststellung nicht mit den in § 20 genannten Unterlagen getroffen werden kann und es sich nicht um Tätigkeiten für den Staatssicherheitsdienst vor Vollendung des 18. Lebensjahres gehandelt hat: a)Mitglieder der Bundesregierung oder einer Landesregierung sowie sonstige in einem öffentlich-rechtlichen Amtsverhältnis stehende Personen,b)Abgeordnete, Mitglieder kommunaler Vertretungen, kommunale Wahlbeamte sowie ehrenamtliche Bürgermeister und entsprechende Vertreter für einen Gemeindeteil,c)Beamte, die jederzeit in den einstweiligen Ruhestand versetzt werden können, und Angestellte in entsprechender Funktion,d)Beschäftigte öffentlicher Stellen auf mit der Besoldungsgruppe A 9, der Entgeltgruppe E 9 oder einer höheren Besoldungs- oder Entgeltgruppe bewerteten Dienstposten, die unbeschadet der in Nummer 7 genannten Fälle eine leitende Funktion ausüben, sowie von der öffentlichen Hand bestellte Mitglieder der Vertretungs- und Aufsichtsorgane in Einrichtungen, bei denen sich die absolute Mehrheit der Anteile oder die absolute Mehrheit der öffentlichen Stimmen in öffentlicher Hand befindet; darüber hinaus können alle Beschäftigten im öffentlichen Dienst überprüft werden, wenn Tatsachen den Verdacht einer hauptamtlichen oder inoffiziellen Tätigkeit für das Ministerium für Staatssicherheit der ehemaligen Deutschen Demokratischen Republik rechtfertigen,e)Berufsrichter und ehrenamtliche Richter,f)Soldaten auf mit der Besoldungsgruppe A 13 oder höher bewerteten Dienstposten, die eine leitende Funktion ausüben, sowie Stabsoffiziere, die auf Dienstposten mit erheblicher Außenwirkung im integrierten Bereich (In- oder Ausland), im Attachédienst oder bei sonstigen Dienststellen im Ausland eingesetzt sind,g)Mitglieder des Präsidiums und des Vorstandes sowie leitende Angestellte des Deutschen Olympischen Sportbundes, seiner Spitzenverbände und der Olympiastützpunkte, Repräsentanten des deutschen Sports in internationalen Gremien sowie Trainer und verantwortliche Betreuer von Mitgliedern der deutschen Nationalmannschaften,h)Personen, die sich in den Fällen der Buchstaben a bis g um das Amt, die Funktion oder die Einstellung bewerben;die Feststellung kann sich auch auf die Tätigkeit für einen ausländischen Nachrichtendienst beziehen, Mitglieder der Bundesregierung oder einer Landesregierung sowie sonstige in einem öffentlich-rechtlichen Amtsverhältnis stehende Personen, Abgeordnete, Mitglieder kommunaler Vertretungen, kommunale Wahlbeamte sowie ehrenamtliche Bürgermeister und entsprechende Vertreter für einen Gemeindeteil, Beamte, die jederzeit in den einstweiligen Ruhestand versetzt werden können, und Angestellte in entsprechender Funktion, Beschäftigte öffentlicher Stellen auf mit der Besoldungsgruppe A 9, der Entgeltgruppe E 9 oder einer höheren Besoldungs- oder Entgeltgruppe bewerteten Dienstposten, die unbeschadet der in Nummer 7 genannten Fälle eine leitende Funktion ausüben, sowie von der öffentlichen Hand bestellte Mitglieder der Vertretungs- und Aufsichtsorgane in Einrichtungen, bei denen sich die absolute Mehrheit der Anteile oder die absolute Mehrheit der öffentlichen Stimmen in öffentlicher Hand befindet; darüber hinaus können alle Beschäftigten im öffentlichen Dienst überprüft werden, wenn Tatsachen den Verdacht einer hauptamtlichen oder inoffiziellen Tätigkeit für das Ministerium für Staatssicherheit der ehemaligen Deutschen Demokratischen Republik rechtfertigen, Berufsrichter und ehrenamtliche Richter, Soldaten auf mit der Besoldungsgruppe A 13 oder höher bewerteten Dienstposten, die eine leitende Funktion ausüben, sowie Stabsoffiziere, die auf Dienstposten mit erheblicher Außenwirkung im integrierten Bereich (In- oder Ausland), im Attachédienst oder bei sonstigen Dienststellen im Ausland eingesetzt sind, Mitglieder des Präsidiums und des Vorstandes sowie leitende Angestellte des Deutschen Olympischen Sportbundes, seiner Spitzenverbände und der Olympiastützpunkte, Repräsentanten des deutschen Sports in internationalen Gremien sowie Trainer und verantwortliche Betreuer von Mitgliedern der deutschen Nationalmannschaften, Personen, die sich in den Fällen der Buchstaben a bis g um das Amt, die Funktion oder die Einstellung bewerben;
+6. Überprüfung der folgenden Personen nach Maßgabe der dafür geltenden Vorschriften und mit ihrer Kenntnis zur Feststellung, ob sie hauptamtlich oder inoffiziell für den Staatssicherheitsdienst tätig waren, soweit die Feststellung nicht mit den in § 20 genannten Unterlagen getroffen werden kann und es sich nicht um Tätigkeiten für den Staatssicherheitsdienst vor Vollendung des 18. Lebensjahres gehandelt hat:
 
-7. Überprüfung der folgenden Personen nach Maßgabe der dafür geltenden Vorschriften und mit ihrer Kenntnis zur Feststellung, ob sie hauptamtlich oder inoffiziell für den Staatssicherheitsdienst tätig waren, soweit die Feststellung nicht mit den in § 20 genannten Unterlagen getroffen werden kann und es sich nicht um Tätigkeiten für den Staatssicherheitsdienst vor Vollendung des 18. Lebensjahres gehandelt hat: a)die oder der Bundesbeauftragte für die Opfer der SED-Diktatur beim Deutschen Bundestag und die Beschäftigten der oder des Bundesbeauftragten für die Opfer der SED-Diktatur beim Deutschen Bundestag,b)die Landesbeauftragten zur Aufarbeitung der SED-Diktatur und der Folgen der kommunistischen Diktatur und ihre Beschäftigten,c)Mitglieder des Beratungsgremiums nach § 39 und die Beschäftigten des Bundesarchivs, soweit die Beschäftigten im Rahmen ihrer Aufgabenzuweisung oder der von ihnen tatsächlich ausgeübten Tätigkeit mit Unterlagen des Staatssicherheitsdienstes befasst sind,d)diejenigen Beschäftigten öffentlicher Stellen, die mit der Bearbeitung von Anträgen nach dem Strafrechtlichen, Verwaltungsrechtlichen oder Beruflichen Rehabilitierungsgesetz befasst sind,e)Beschäftigte und ehrenamtliche Mitarbeiter sowie Gremienmitglieder derjenigen sonstigen Einrichtungen, die mit der Aufarbeitung der Tätigkeit des Staatssicherheitsdienstes oder der Herrschaftsmechanismen der ehemaligen Deutschen Demokratischen Republik oder der ehemaligen Sowjetischen Besatzungszone befasst sind,f)Personen, die sich in den vorgenannten Fällen um das Amt, die Funktion oder die Einstellung bewerben;die Feststellung kann sich auch auf die Tätigkeit für einen ausländischen Nachrichtendienst beziehen, die oder der Bundesbeauftragte für die Opfer der SED-Diktatur beim Deutschen Bundestag und die Beschäftigten der oder des Bundesbeauftragten für die Opfer der SED-Diktatur beim Deutschen Bundestag, die Landesbeauftragten zur Aufarbeitung der SED-Diktatur und der Folgen der kommunistischen Diktatur und ihre Beschäftigten, Mitglieder des Beratungsgremiums nach § 39 und die Beschäftigten des Bundesarchivs, soweit die Beschäftigten im Rahmen ihrer Aufgabenzuweisung oder der von ihnen tatsächlich ausgeübten Tätigkeit mit Unterlagen des Staatssicherheitsdienstes befasst sind, diejenigen Beschäftigten öffentlicher Stellen, die mit der Bearbeitung von Anträgen nach dem Strafrechtlichen, Verwaltungsrechtlichen oder Beruflichen Rehabilitierungsgesetz befasst sind, Beschäftigte und ehrenamtliche Mitarbeiter sowie Gremienmitglieder derjenigen sonstigen Einrichtungen, die mit der Aufarbeitung der Tätigkeit des Staatssicherheitsdienstes oder der Herrschaftsmechanismen der ehemaligen Deutschen Demokratischen Republik oder der ehemaligen Sowjetischen Besatzungszone befasst sind, Personen, die sich in den vorgenannten Fällen um das Amt, die Funktion oder die Einstellung bewerben;
+a) Mitglieder der Bundesregierung oder einer Landesregierung sowie sonstige in einem öffentlich-rechtlichen Amtsverhältnis stehende Personen,
+
+b) Abgeordnete, Mitglieder kommunaler Vertretungen, kommunale Wahlbeamte sowie ehrenamtliche Bürgermeister und entsprechende Vertreter für einen Gemeindeteil,
+
+c) Beamte, die jederzeit in den einstweiligen Ruhestand versetzt werden können, und Angestellte in entsprechender Funktion,
+
+d) Beschäftigte öffentlicher Stellen auf mit der Besoldungsgruppe A 9, der Entgeltgruppe E 9 oder einer höheren Besoldungs- oder Entgeltgruppe bewerteten Dienstposten, die unbeschadet der in Nummer 7 genannten Fälle eine leitende Funktion ausüben, sowie von der öffentlichen Hand bestellte Mitglieder der Vertretungs- und Aufsichtsorgane in Einrichtungen, bei denen sich die absolute Mehrheit der Anteile oder die absolute Mehrheit der öffentlichen Stimmen in öffentlicher Hand befindet; darüber hinaus können alle Beschäftigten im öffentlichen Dienst überprüft werden, wenn Tatsachen den Verdacht einer hauptamtlichen oder inoffiziellen Tätigkeit für das Ministerium für Staatssicherheit der ehemaligen Deutschen Demokratischen Republik rechtfertigen,
+
+e) Berufsrichter und ehrenamtliche Richter,
+
+f) Soldaten auf mit der Besoldungsgruppe A 13 oder höher bewerteten Dienstposten, die eine leitende Funktion ausüben, sowie Stabsoffiziere, die auf Dienstposten mit erheblicher Außenwirkung im integrierten Bereich (In- oder Ausland), im Attachédienst oder bei sonstigen Dienststellen im Ausland eingesetzt sind,
+
+g) Mitglieder des Präsidiums und des Vorstandes sowie leitende Angestellte des Deutschen Olympischen Sportbundes, seiner Spitzenverbände und der Olympiastützpunkte, Repräsentanten des deutschen Sports in internationalen Gremien sowie Trainer und verantwortliche Betreuer von Mitgliedern der deutschen Nationalmannschaften,
+
+h) Personen, die sich in den Fällen der Buchstaben a bis g um das Amt, die Funktion oder die Einstellung bewerben;
+
+die Feststellung kann sich auch auf die Tätigkeit für einen ausländischen Nachrichtendienst beziehen,
+
+7. Überprüfung der folgenden Personen nach Maßgabe der dafür geltenden Vorschriften und mit ihrer Kenntnis zur Feststellung, ob sie hauptamtlich oder inoffiziell für den Staatssicherheitsdienst tätig waren, soweit die Feststellung nicht mit den in § 20 genannten Unterlagen getroffen werden kann und es sich nicht um Tätigkeiten für den Staatssicherheitsdienst vor Vollendung des 18. Lebensjahres gehandelt hat:
+
+a) die oder der Bundesbeauftragte für die Opfer der SED-Diktatur beim Deutschen Bundestag und die Beschäftigten der oder des Bundesbeauftragten für die Opfer der SED-Diktatur beim Deutschen Bundestag,
+
+b) die Landesbeauftragten zur Aufarbeitung der SED-Diktatur und der Folgen der kommunistischen Diktatur und ihre Beschäftigten,
+
+c) Mitglieder des Beratungsgremiums nach § 39 und die Beschäftigten des Bundesarchivs, soweit die Beschäftigten im Rahmen ihrer Aufgabenzuweisung oder der von ihnen tatsächlich ausgeübten Tätigkeit mit Unterlagen des Staatssicherheitsdienstes befasst sind,
+
+d) diejenigen Beschäftigten öffentlicher Stellen, die mit der Bearbeitung von Anträgen nach dem Strafrechtlichen, Verwaltungsrechtlichen oder Beruflichen Rehabilitierungsgesetz befasst sind,
+
+e) Beschäftigte und ehrenamtliche Mitarbeiter sowie Gremienmitglieder derjenigen sonstigen Einrichtungen, die mit der Aufarbeitung der Tätigkeit des Staatssicherheitsdienstes oder der Herrschaftsmechanismen der ehemaligen Deutschen Demokratischen Republik oder der ehemaligen Sowjetischen Besatzungszone befasst sind,
+
+f) Personen, die sich in den vorgenannten Fällen um das Amt, die Funktion oder die Einstellung bewerben;
+
+die Feststellung kann sich auch auf die Tätigkeit für einen ausländischen Nachrichtendienst beziehen,
 
 8. Sicherheitsüberprüfungen von Personen mit ihrer Kenntnis gemäß den Sicherheitsüberprüfungsgesetzen des Bundes und der Länder zur Feststellung, ob sie hauptamtlich oder inoffiziell für den Staatssicherheitsdienst tätig waren, soweit es sich nicht um Tätigkeiten für den Staatssicherheitsdienst vor Vollendung des 18. Lebensjahres gehandelt hat; die Feststellung kann sich auch auf die Tätigkeit für einen ausländischen Nachrichtendienst beziehen,
 
@@ -384,9 +555,29 @@ Bei Akten von Gerichten und Staatsanwaltschaften, die das Bundesarchiv nach dies
 
 (1) Unterlagen, soweit sie personenbezogene Informationen über Betroffene oder Dritte enthalten, dürfen in dem erforderlichen Umfang verwendet werden
 
-1. zur Verfolgung von a)Straftaten im Zusammenhang mit dem Regime der ehemaligen Deutschen Demokratischen Republik, insbesondere Straftaten im Zusammenhang mit der Tätigkeit des Staatssicherheitsdienstes, anderer Sicherheits-, Strafverfolgungs- und Strafvollzugsbehörden sowie der Gerichte,b)Verbrechen in den Fällen der §§ 211, 212, 239a, 239b, 306 bis 306c, 307 bis 309, 313, 314 und 316c des Strafgesetzbuches sowie von Straftaten nach aa)§ 6 des Völkerstrafgesetzbuches,bb)§§ 51, 52 Absatz 1 Nummer 1, 2 Buchstabe c und d sowie Absatz 5 und 6 des Waffengesetzes,cc)§ 19 Absatz 1 bis 3, § 20 Absatz 1 und 2, jeweils in Verbindung mit § 21, und § 22a Absatz 1 bis 3 des Gesetzes über die Kontrolle von Kriegswaffen,dd)§ 29 Absatz 3 Satz 2 Nummer 1, § 29a Absatz 1 Nummer 2 sowie § 30 Absatz 1 Nummer 1 und 2 des Betäubungsmittelgesetzes,ee)§ 30 Absatz 1 Nummer 4 des Betäubungsmittelgesetzes, sofern der Täter gewerbsmäßig oder als Mitglied einer Bande gehandelt hat,c)Straftaten im Zusammenhang mit dem nationalsozialistischen Regime,d)Straftaten nach § 44 dieses Gesetzes, Straftaten im Zusammenhang mit dem Regime der ehemaligen Deutschen Demokratischen Republik, insbesondere Straftaten im Zusammenhang mit der Tätigkeit des Staatssicherheitsdienstes, anderer Sicherheits-, Strafverfolgungs- und Strafvollzugsbehörden sowie der Gerichte, Verbrechen in den Fällen der §§ 211, 212, 239a, 239b, 306 bis 306c, 307 bis 309, 313, 314 und 316c des Strafgesetzbuches sowie von Straftaten nach aa)§ 6 des Völkerstrafgesetzbuches,bb)§§ 51, 52 Absatz 1 Nummer 1, 2 Buchstabe c und d sowie Absatz 5 und 6 des Waffengesetzes,cc)§ 19 Absatz 1 bis 3, § 20 Absatz 1 und 2, jeweils in Verbindung mit § 21, und § 22a Absatz 1 bis 3 des Gesetzes über die Kontrolle von Kriegswaffen,dd)§ 29 Absatz 3 Satz 2 Nummer 1, § 29a Absatz 1 Nummer 2 sowie § 30 Absatz 1 Nummer 1 und 2 des Betäubungsmittelgesetzes,ee)§ 30 Absatz 1 Nummer 4 des Betäubungsmittelgesetzes, sofern der Täter gewerbsmäßig oder als Mitglied einer Bande gehandelt hat, § 6 des Völkerstrafgesetzbuches, §§ 51, 52 Absatz 1 Nummer 1, 2 Buchstabe c und d sowie Absatz 5 und 6 des Waffengesetzes, § 19 Absatz 1 bis 3, § 20 Absatz 1 und 2, jeweils in Verbindung mit § 21, und § 22a Absatz 1 bis 3 des Gesetzes über die Kontrolle von Kriegswaffen, § 29 Absatz 3 Satz 2 Nummer 1, § 29a Absatz 1 Nummer 2 sowie § 30 Absatz 1 Nummer 1 und 2 des Betäubungsmittelgesetzes, § 30 Absatz 1 Nummer 4 des Betäubungsmittelgesetzes, sofern der Täter gewerbsmäßig oder als Mitglied einer Bande gehandelt hat, Straftaten im Zusammenhang mit dem nationalsozialistischen Regime, Straftaten nach § 44 dieses Gesetzes,
+1. zur Verfolgung von
+
+a) Straftaten im Zusammenhang mit dem Regime der ehemaligen Deutschen Demokratischen Republik, insbesondere Straftaten im Zusammenhang mit der Tätigkeit des Staatssicherheitsdienstes, anderer Sicherheits-, Strafverfolgungs- und Strafvollzugsbehörden sowie der Gerichte,
+
+b) Verbrechen in den Fällen der §§ 211, 212, 239a, 239b, 306 bis 306c, 307 bis 309, 313, 314 und 316c des Strafgesetzbuches sowie von Straftaten nach
+
+aa) § 6 des Völkerstrafgesetzbuches,
+
+bb) §§ 51, 52 Absatz 1 Nummer 1, 2 Buchstabe c und d sowie Absatz 5 und 6 des Waffengesetzes,
+
+cc) § 19 Absatz 1 bis 3, § 20 Absatz 1 und 2, jeweils in Verbindung mit § 21, und § 22a Absatz 1 bis 3 des Gesetzes über die Kontrolle von Kriegswaffen,
+
+dd) § 29 Absatz 3 Satz 2 Nummer 1, § 29a Absatz 1 Nummer 2 sowie § 30 Absatz 1 Nummer 1 und 2 des Betäubungsmittelgesetzes,
+
+ee) § 30 Absatz 1 Nummer 4 des Betäubungsmittelgesetzes, sofern der Täter gewerbsmäßig oder als Mitglied einer Bande gehandelt hat,
+
+c) Straftaten im Zusammenhang mit dem nationalsozialistischen Regime,
+
+d) Straftaten nach § 44 dieses Gesetzes,
 
 2. zur Abwehr einer drohenden erheblichen Gefahr für die öffentliche Sicherheit, insbesondere zur Verhütung von drohenden Straftaten.
+
+§ 5 Absatz 1 ist nicht anzuwenden. Verwertungsverbote nach den Vorschriften der Strafprozessordnung bleiben unberührt.
 
 (2) Andere Unterlagen dürfen auch verwendet werden, soweit dies zur Verfolgung anderer Straftaten einschließlich der Rechtshilfe in Strafsachen sowie der Abwehr einer erheblichen Gefahr für die öffentliche Sicherheit, insbesondere zur Verhütung von Straftaten, erforderlich ist.
 
@@ -409,6 +600,8 @@ Bei Akten von Gerichten und Staatsanwaltschaften, die das Bundesarchiv nach dies
 1. die Spionage oder Spionageabwehr,
 
 2. den Bereich des gewalttätigen Extremismus oder des Terrorismus
+
+im Sinne des Bundesverfassungsschutzgesetzes betreffen.
 
 (3) In den Fällen des Absatzes 1 Satz 2 bleibt § 5 Absatz 1 unberührt.
 
@@ -434,6 +627,8 @@ Bei Akten von Gerichten und Staatsanwaltschaften, die das Bundesarchiv nach dies
 
 8. Personen, wegen deren Tätigkeit die Verwendung von Unterlagen nach § 20 Absatz 1 Nummer 4 oder § 21 Absatz 1 Nummer 4 zulässig ist,
 
+so hat es dies von sich aus der zuständigen Stelle mitzuteilen.
+
 (2) Stellt das Bundesarchiv gelegentlich der Erfüllung seiner Aufgaben nach diesem Gesetz fest, dass sich aus den Unterlagen Anhaltspunkte ergeben für
 
 1. eine Straftat im Zusammenhang mit der Tätigkeit des Staatssicherheitsdienstes,
@@ -443,6 +638,8 @@ Bei Akten von Gerichten und Staatsanwaltschaften, die das Bundesarchiv nach dies
 3. eine erhebliche Gefahr für die öffentliche Sicherheit,
 
 4. das Vorhandensein von Vermögen im Sinne des § 20 Absatz 1 Nummer 5 und § 21 Absatz 1 Nummer 5,
+
+so hat es dies von sich aus der zuständigen Stelle mitzuteilen.
 
 (3) Stellt das Bundesarchiv gelegentlich der Erfüllung seiner Aufgaben nach diesem Gesetz fest, dass sich in den Unterlagen Informationen über Spionage, Spionageabwehr, gewalttätigen Extremismus oder Terrorismus im Sinne des Bundesverfassungsschutzgesetzes befinden, so hat es dies von sich aus dem Bundesminister des Innern, für Bau und Heimat mitzuteilen.
 
@@ -482,7 +679,11 @@ Bei Akten von Gerichten und Staatsanwaltschaften, die das Bundesarchiv nach dies
 
 2. Duplikate von Unterlagen, in denen die personenbezogenen Informationen anonymisiert worden sind, es sei denn, die Informationen sind offenkundig,
 
-3. Unterlagen mit personenbezogenen Informationen über –Mitarbeiter des Staatssicherheitsdienstes, soweit es sich nicht um Tätigkeiten für den Staatssicherheitsdienst vor Vollendung des 18. Lebensjahres gehandelt hat, oder–Begünstigte des Staatssicherheitsdienstes, Mitarbeiter des Staatssicherheitsdienstes, soweit es sich nicht um Tätigkeiten für den Staatssicherheitsdienst vor Vollendung des 18. Lebensjahres gehandelt hat, oder Begünstigte des Staatssicherheitsdienstes,
+3. Unterlagen mit personenbezogenen Informationen über
+
+– Mitarbeiter des Staatssicherheitsdienstes, soweit es sich nicht um Tätigkeiten für den Staatssicherheitsdienst vor Vollendung des 18. Lebensjahres gehandelt hat, oder
+
+– Begünstigte des Staatssicherheitsdienstes,
 
 4. Unterlagen mit personenbezogenen Informationen über Personen der Zeitgeschichte, Inhaber politischer Funktionen oder Amtsträger, soweit es sich um Informationen handelt, die ihre zeitgeschichtliche Rolle, Funktions- oder Amtsausübung betreffen,
 
@@ -490,7 +691,15 @@ Bei Akten von Gerichten und Staatsanwaltschaften, die das Bundesarchiv nach dies
 
 6. Unterlagen mit personenbezogenen Informationen zu Verstorbenen, deren Tod 30 Jahre zurückliegt; diese Schutzfrist kann auf zehn Jahre verkürzt werden, wenn die Benutzung für ein wissenschaftliches Forschungsvorhaben oder zur Wahrnehmung berechtigter Belange erforderlich ist und überwiegende schutzwürdige Belange nicht beeinträchtigt werden; ist das Todesjahr nicht oder nur mit unvertretbarem Aufwand festzustellen, endet die Schutzfrist 110 Jahre nach der Geburt; die Nummern 1 bis 5 bleiben unberührt,
 
-7. Unterlagen mit personenbezogenen Informationen darüber hinaus, soweit a)dies erforderlich ist für die Durchführung der wissenschaftlichen Forschungsarbeit an Hochschulen, an anderen Forschungseinrichtungen und bei den Landesbeauftragten zur Aufarbeitung der SED-Diktatur und der Folgen der kommunistischen Diktatur oder für die Erstellung von Gutachten, Berichten und Stellungnahmen im Auftrag des Deutschen Bundestages durch die Bundesbeauftragte oder den Bundesbeauftragten für die Opfer der SED-Diktatur beim Deutschen Bundestag,b)eine Nutzung anonymisierter Informationen zu diesem Zweck nicht möglich oder die Anonymisierung mit einem unverhältnismäßigen Aufwand verbunden ist undc)der Empfänger der Informationen Amtsträger oder nach dem Verpflichtungsgesetz förmlich verpflichtet worden ist. dies erforderlich ist für die Durchführung der wissenschaftlichen Forschungsarbeit an Hochschulen, an anderen Forschungseinrichtungen und bei den Landesbeauftragten zur Aufarbeitung der SED-Diktatur und der Folgen der kommunistischen Diktatur oder für die Erstellung von Gutachten, Berichten und Stellungnahmen im Auftrag des Deutschen Bundestages durch die Bundesbeauftragte oder den Bundesbeauftragten für die Opfer der SED-Diktatur beim Deutschen Bundestag, eine Nutzung anonymisierter Informationen zu diesem Zweck nicht möglich oder die Anonymisierung mit einem unverhältnismäßigen Aufwand verbunden ist und der Empfänger der Informationen Amtsträger oder nach dem Verpflichtungsgesetz förmlich verpflichtet worden ist.
+7. Unterlagen mit personenbezogenen Informationen darüber hinaus, soweit
+
+a) dies erforderlich ist für die Durchführung der wissenschaftlichen Forschungsarbeit an Hochschulen, an anderen Forschungseinrichtungen und bei den Landesbeauftragten zur Aufarbeitung der SED-Diktatur und der Folgen der kommunistischen Diktatur oder für die Erstellung von Gutachten, Berichten und Stellungnahmen im Auftrag des Deutschen Bundestages durch die Bundesbeauftragte oder den Bundesbeauftragten für die Opfer der SED-Diktatur beim Deutschen Bundestag,
+
+b) eine Nutzung anonymisierter Informationen zu diesem Zweck nicht möglich oder die Anonymisierung mit einem unverhältnismäßigen Aufwand verbunden ist und
+
+c) der Empfänger der Informationen Amtsträger oder nach dem Verpflichtungsgesetz förmlich verpflichtet worden ist.
+
+Unterlagen mit personenbezogenen Informationen nach Satz 1 Nummer 3, 4 und 7 dürfen nur zur Verfügung gestellt werden, soweit durch deren Verwendung keine überwiegenden schutzwürdigen Interessen der dort genannten Personen beeinträchtigt werden. Bei der Abwägung ist insbesondere zu berücksichtigen, ob die Informationserhebung erkennbar auf einer Menschenrechtsverletzung beruht.
 
 (2) Unterlagen, die sich nach § 2 Absatz 2 Nummer 3 Buchstabe b bis d in besonderer Verwahrung befinden, dürfen nur mit Einwilligung des Bundesministers des Innern, für Bau und Heimat verwendet werden.
 
@@ -498,13 +707,19 @@ Bei Akten von Gerichten und Staatsanwaltschaften, die das Bundesarchiv nach dies
 
 1. diese offenkundig sind,
 
-2. es sich um Informationen handelt über –Mitarbeiter des Staatssicherheitsdienstes, soweit diese nicht Tätigkeiten für den Staatssicherheitsdienst vor Vollendung des 18. Lebensjahres betreffen, oder–Begünstigte des Staatssicherheitsdienstes, Mitarbeiter des Staatssicherheitsdienstes, soweit diese nicht Tätigkeiten für den Staatssicherheitsdienst vor Vollendung des 18. Lebensjahres betreffen, oder Begünstigte des Staatssicherheitsdienstes,
+2. es sich um Informationen handelt über
+
+– Mitarbeiter des Staatssicherheitsdienstes, soweit diese nicht Tätigkeiten für den Staatssicherheitsdienst vor Vollendung des 18. Lebensjahres betreffen, oder
+
+– Begünstigte des Staatssicherheitsdienstes,
 
 3. es sich um Informationen handelt über Personen der Zeitgeschichte, Inhaber politischer Funktionen oder Amtsträger, soweit diese ihre zeitgeschichtliche Rolle, Funktions- oder Amtsausübung betreffen, oder
 
 4. die Personen, über die personenbezogene Informationen veröffentlicht werden sollen, eingewilligt haben,
 
 5. es sich um Informationen über Verstorbene handelt, deren Tod 30 Jahre zurückliegt; diese Schutzfrist kann auf zehn Jahre verkürzt werden, wenn die Benutzung für ein wissenschaftliches Forschungsvorhaben oder zur Wahrnehmung berechtigter Belange erforderlich ist und überwiegende schutzwürdige Belange nicht beeinträchtigt werden; ist das Todesjahr nicht oder nur mit unvertretbarem Aufwand festzustellen, endet die Schutzfrist 110 Jahre nach der Geburt; die Nummern 1 bis 4 bleiben unberührt.
+
+Durch die Veröffentlichung der in Satz 1 Nummer 2 und 3 genannten personenbezogenen Informationen dürfen keine überwiegenden schutzwürdigen Interessen der genannten Personen beeinträchtigt werden. Bei der Abwägung ist insbesondere zu berücksichtigen, ob die Informationserhebung erkennbar auf einer Menschenrechtsverletzung beruht. Personenbezogene Informationen nach Satz 1 Nummer 5 dürfen nur veröffentlicht werden, soweit durch die Veröffentlichung keine überwiegenden schutzwürdigen Interessen anderer Personen beeinträchtigt werden.
 
 (4) Die Absätze 1 und 3 gelten sinngemäß auch für Zwecke der politischen und historischen Aufarbeitung der nationalsozialistischen Vergangenheit.
 

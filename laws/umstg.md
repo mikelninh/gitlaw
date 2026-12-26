@@ -10,45 +10,51 @@
 
 ### § 1 — Begriffsbestimmungen
 
-(1) Für die Anwendung dieses Gesetzes gelten folgende Begriffsbestimmungen: 1. Altgeldguthaben: Alle Reichsmarkguthaben bei Geldinstituten im Währungsgebiet (Ziff. 5), auch die Reichsmarkguthaben, die erst durch die Einzahlung der auf Grund des Währungsgesetzes abzuliefernden Altgeldnoten entstanden sind. Text amerikanisches u. britisches Kontrollgebiet: Text französisches Kontrollgebiet: 2. Neugeldguthaben: Alle in Deutscher Mark bei einem Geldinstitut begründeten Guthaben. 3. Familie: Der Ehemann, die nicht dauernd von ihm getrennt lebende Ehefrau und die Kinder, die am 21. Juni 1948 das achtzehnte Lebensjahr nicht vollendet haben, gleichviel, ob sie im elterlichen Haushalt leben oder nicht. 4. Unternehmen: Alle Personen und Vereinigungen, die ihr Altgeld nach § 11 Abs. 3 des Währungsgesetzes mit Vordruck B abzuliefern und anzumelden hatten. Nicht als Unternehmen gelten jedoch die unter Ziff. 1c zu cc) bis gg) aufgeführten Personen und Vereinigungen. Text  amerikanisches Kontrollgebiet: 5. Währungsgebiet: Land Bayern, Land Bremen, Land Hessen, Land Württemberg-Baden, Land Niedersachsen, Land Nordrhein-Westfalen, Land Schleswig-Holstein, Hansestadt Hamburg, Land Baden, Land Rheinland-Pfalz und Land Württemberg-Hohenzollern. Text britisches Kontrollgebiet: 5. Währungsgebiet: Land Niedersachsen, Land Nordrhein-Westfalen, Land Schleswig-Holstein, Hansestadt Hamburg, Land Bayern, Land Bremen, Land Hessen, Land Württemberg-Baden, Land Baden, Land Rheinland-Pfalz und Land Württemberg-Hohenzollern. Text französisches Kontrollgebiet: 5. Währungsgebiet: Land Baden, Land Rheinland-Pfalz, Land Württemberg-Hohenzollern, Land Bayern, Land Bremen, Land Hessen, Land Württemberg-Baden, Land Niedersachsen, Land Nordrhein-Westfalen, Land Schleswig-Holstein und Hansestadt Hamburg.
+(1) Für die Anwendung dieses Gesetzes gelten folgende Begriffsbestimmungen: 1. Altgeldguthaben: Alle Reichsmarkguthaben bei Geldinstituten im Währungsgebiet (Ziff. 5), auch die Reichsmarkguthaben, die erst durch die Einzahlung der auf Grund des Währungsgesetzes abzuliefernden Altgeldnoten entstanden sind.
 
-a)
+a) Altgeldguthaben, Gruppe I: Alle Altgeldguthaben, die nach § 10 und § 11 Abs. 2, 3 des Währungsgesetzes mit Vordruck A oder B anzumelden waren, mit Ausnahme der in (c) (cc) bis (gg) bezeichneten juristischen Personen und Vereinigungen, zuzüglich der durch Einzahlung von ablieferungspflichtigen Altgeldnoten entstandenen Altgeldguthaben und unter Einschluß der Reichsmarkbeträge, die nach den Vorschriften des Währungsgesetzes nachträglich auf diesen Konten eingehen.
 
-b)
+b) Altgeldguthaben, Gruppe II: Die Altgeldguthaben der Geldinstitute.
 
-c)
+c) Altgeldguthaben, Gruppe III: Die Altgeldguthaben folgender Personen und Vereinigungen:
 
-aa)
+aa) der Kassen von Gebietskörperschaften und ihrer Behörden (Kassen der Verwaltung des Vereinigten Wirtschaftsgebietes, Kassen der zonalen Stellen, Kassen der Behörden und Einrichtungen der Länder, Regierungsbezirke, Kreise, Städte, Gemeinden usw. unter Einschluß von Eigenbetrieben der öffentlichen Hand ohne eigene Rechtspersönlichkeit),
 
-bb)
+bb) der Bahn- und Postverwaltungen,
 
-cc)
+Text amerikanisches u. britisches Kontrollgebiet:
 
-cc)
+cc) der Gemeinsamen Außenhandelskasse und der Staatlichen Erfassungsgesellschaft für öffentliches Gut,
 
-dd)
+Text französisches Kontrollgebiet:
 
-ee)
+cc) des "Office des Changes" und des "Office du Commerce Exterieur de la Zone Francaise",
 
-ff)
+dd) der NSDAP, ihrer Gliederungen und angeschlossenen Verbände und aller sonstigen von der Militärregierung aufgelösten Organisationen,
 
-gg)
+ee) des Reichs und seiner Behörden und Einrichtungen (insbesondere auch Wehrmacht, OT usw.),
 
-d)
+ff) der Reichsbank,
+
+gg) der Metallurgischen Forschungsgesellschaft, der Wirtschaftlichen Forschungsgesellschaft und anderer für die Zwecke der Kriegsfinanzierung oder Kriegsführung errichteten Gesellschaften im unmittelbaren oder mittelbaren Besitz eines der zu dd) bis ff) bezeichneten Rechtsträger.
+
+d) Altgeldguthaben, Gruppe IV: Die Altgeldguthaben aller Personen oder Vereinigungen, die ihren Wohnsitz, Sitz oder Ort der Niederlassung nicht im Währungsgebiet haben, es sei denn, daß sie dort steuerpflichtig sind; ferner ohne Rücksicht auf die Person des Kontoinhabers die Altgeldguthaben auf Konten, die der Ansammlung der in den Denazifizierungsverfahren verhängten und zur Unterstützung der Opfer des Faschismus bestimmten Sühnebeträge dienen.
+
+2. Neugeldguthaben: Alle in Deutscher Mark bei einem Geldinstitut begründeten Guthaben. 3. Familie: Der Ehemann, die nicht dauernd von ihm getrennt lebende Ehefrau und die Kinder, die am 21. Juni 1948 das achtzehnte Lebensjahr nicht vollendet haben, gleichviel, ob sie im elterlichen Haushalt leben oder nicht. 4. Unternehmen: Alle Personen und Vereinigungen, die ihr Altgeld nach § 11 Abs. 3 des Währungsgesetzes mit Vordruck B abzuliefern und anzumelden hatten. Nicht als Unternehmen gelten jedoch die unter Ziff. 1c zu cc) bis gg) aufgeführten Personen und Vereinigungen. Text amerikanisches Kontrollgebiet: 5. Währungsgebiet: Land Bayern, Land Bremen, Land Hessen, Land Württemberg-Baden, Land Niedersachsen, Land Nordrhein-Westfalen, Land Schleswig-Holstein, Hansestadt Hamburg, Land Baden, Land Rheinland-Pfalz und Land Württemberg-Hohenzollern. Text britisches Kontrollgebiet: 5. Währungsgebiet: Land Niedersachsen, Land Nordrhein-Westfalen, Land Schleswig-Holstein, Hansestadt Hamburg, Land Bayern, Land Bremen, Land Hessen, Land Württemberg-Baden, Land Baden, Land Rheinland-Pfalz und Land Württemberg-Hohenzollern. Text französisches Kontrollgebiet: 5. Währungsgebiet: Land Baden, Land Rheinland-Pfalz, Land Württemberg-Hohenzollern, Land Bayern, Land Bremen, Land Hessen, Land Württemberg-Baden, Land Niedersachsen, Land Nordrhein-Westfalen, Land Schleswig-Holstein und Hansestadt Hamburg.
 
 (2) Für folgende Ausdrücke gelten die Begriffsbestimmungen des Währungsgesetzes (WG):
 
-1.
+1. Abwicklungsbank (§ 13 WG),
 
-2.
+2. Geldinstitute (§ 9 Abs. 2 WG ),
 
-3.
+3. Geschäftsbetrag (§ 17 WG),
 
-4.
+4. Hauptumtauschstelle (§ 12 Abs. 1 Ziff. 1 WG),
 
-5.
+5. Kopfbetrag (§ 6 WG),
 
-6.
+6. Reichsmark-Abwicklungskonto (§ 14 WG).
 
 ### § 2 — Umwandlung und Ablösung der Altgeldguthaben
 
@@ -60,8 +66,7 @@ d)
 
 (4) Die Altgeldguthaben der Gruppe IV sind von den Geldinstituten ohne weiteres nach Abs. 1 in Neugeldguthaben umzuwandeln.
 
-## Zweiter Abschnitt: Weitere Bestimmungen für
-Altgeldguthaben Gruppe I
+## Zweiter Abschnitt: Weitere Bestimmungen für Altgeldguthaben Gruppe I
 
 ### § 3 — Freigabe der Altgeldguthaben zur Umwandlung in Neugeldguthaben
 
@@ -73,9 +78,13 @@ Altgeldguthaben Gruppe I
 
 Die nach § 6 des Währungsgesetzes in Deutscher Mark ausgezahlten Kopfbeträge und die nach § 17 des Währungsgesetzes in Deutscher Mark erhobenen Geschäftsbeträge werden auf die Beträge in Deutscher Mark, die den Altgeldbesitzern nach § 2 Abs. 1 zustehen, grundsätzlich voll angerechnet. Demgemäß vermindert sich der Anspruch auf Umwandlung von Altgeldguthaben in Neugeldguthaben
 
-a)
+a) zum Ausgleich der Kopfbeträge
 
-b)
+um je fünfhundertvierzig Reichsmark für den Inhaber des Reichsmark-Abwicklungskontos und für jede Person, die zu seiner Familie gehört,
+
+b) zum Ausgleich des Geschäftsbetrages
+
+um je zehn Reichsmark für jede Deutsche Mark des Geschäftsbetrages.
 
 ### § 5 — Sofortfreigabe
 
@@ -97,13 +106,13 @@ b)
 
 (3) In den Fällen des Abs. 2 ist die Steuerschuld und die Geldstrafe aus dem Vermögen des Täters wie folgt beizutreiben:
 
-1.
+1. Zunächst sind die Ansprüche des Täters auf Umwandlung seines Altgeldguthabens in Neugeldguthaben als verfallen zu erklären, soweit die noch nicht umgewandelten Altgeldguthaben den Betrag der Steuerschuld und der Geldstrafe nicht übersteigen. Wegen eines etwaigen Restes der Altgeldguthaben ist die Umwandlung in Neugeldguthaben zu genehmigen.
 
-2.
+2. Reichen die noch nicht umgewandelten Altgeldguthaben zum Ausgleich der Steuerschuld und der Geldstrafe nicht aus, so ist der verbleibende Restbetrag auf Deutsche Mark umzustellen; dabei ist für je zehn Reichsmark eine Deutsche Mark in Ansatz zu bringen.
 
-3.
+3. Alsdann ist ein Guthaben des Täters auf einem durch Umwandlung von Altgeldguthaben in Neugeldguthaben entstandenen Festkonto (§ 2, Abs. 1) für verfallen zu erklären, soweit dieses Guthaben die Hälfte des sich nach Ziff. 2 ergebenden Deutsche-Mark-Betrages nicht übersteigt.
 
-4.
+4. Der danach verbleibende Restbetrag ist aus dem sonstigen Vermögen des Täters beizutreiben.
 
 (4) Soweit Familienangehörige des Täters nach der Reichsabgabenordnung und den Steuergesetzen für die Steuerschuld und die Geldstrafe haften, gelten für die Beitreibung die Vorschriften des Abs. 2 entsprechend. Soweit der Reichsmarkgegenwert der in Deutscher Mark beigetriebenen Teile der Steuerschuld und der Geldstrafe zuzüglich der für verfallen erklärten Altgeldguthaben und Festkonten den Gesamtbetrag der Altgeldguthaben des Täters und gegebenenfalls seiner Familie vor deren Umwandlung nicht übersteigt, sind die in Deutscher Mark beigetriebenen Beträge für Rechnung des Landes an die Landeszentralbank abzuführen und zur Tilgung von Ausgleichsforderungen (§ 11) zu verwenden.
 
@@ -121,23 +130,23 @@ b)
 
 Soweit dieses Gesetz und die dazu ergehenden Durchführungsverordnungen nicht etwas anderes bestimmen, begründen die nichtmeldepflichtigen Altgeldguthaben keinen Anspruch auf Umwandlung in Neugeldguthaben. Diese Altgeldguthaben erlöschen.
 
-## Vierter Abschnitt: Deckung der aus der Umstellung
-des Geldwesens hervorgehenden Verbindlichkeiten der Geldinstitute
+## Vierter Abschnitt: Deckung der aus der Umstellung des Geldwesens hervorgehenden Verbindlichkeiten der Geldinstitute
 
 ### § 10 — Deckung durch flüssige Mittel
 
-(1) Den Geldinstituten, mit Ausnahme der Landeszentralbanken und der Bank Deutscher Länder, werden für je hundert Deutsche Mark ihrer Verbindlichkeiten aus Einlagen, die durch Umwandlung von Altgeldguthaben entstanden sind, von der Landeszentralbank auf Girokonto gutgeschrieben.
+(1) Den Geldinstituten, mit Ausnahme der Landeszentralbanken und der Bank Deutscher Länder, werden für je hundert Deutsche Mark ihrer Verbindlichkeiten aus Einlagen, die durch Umwandlung von Altgeldguthaben entstanden sind, von der Landeszentralbank
 
-a)
+a) fünfzehn Deutsche Mark, soweit es sich um Sichtverbindlichkeiten, und
 
-b)
+b) sieben und eine halbe Deutsche Mark, soweit es sich um befristete Verbindlichkeiten oder Spareinlagen handelt,
+
+auf Girokonto gutgeschrieben.
 
 (2) Den Landeszentralbanken werden für je hundert Deutsche Mark ihrer aus der Umstellung des Geldwesens hervorgehenden Verbindlichkeiten aus Einlagen dreißig Deutsche Mark von der Bank Deutscher Länder gutgeschrieben.
 
 (3) Die zu Beginn des 21. Juni 1948 bei den Geldinstituten vorhandenen Bestände an Kleingeldzeichen, die auf Deutsche Mark umgestellt sind, werden auf die nach den Abs. 1 und 2 vorzunehmenden Gutschriften angerechnet.
 
-### § 11 — Deckung durch Ausgleichsforderungen gegen die öffentliche
-Hand
+### § 11 — Deckung durch Ausgleichsforderungen gegen die öffentliche Hand
 
 (1) Den Geldinstituten wird, soweit ihre Vermögenswerte unter Einrechnung der im § 10 bezeichneten flüssigen Mittel zur Deckung der aus der Umstellung des Geldwesens hervorgehenden Verbindlichkeiten nicht ausreichen, nach näherer Vorschrift einer Durchführungsverordnung eine mit drei vom Hundert jährlich verzinsliche Ausgleichsforderung gegen die öffentliche Hand zugeteilt. Ausgleichsforderungen der Deutschen Bundesbank gegen den Bund sind vom 1. Januar 1983 an mit jährlich 1 vom Hundert zu verzinsen. Die Zuteilung der Ausgleichsforderung kann nach Anhörung der Landeszentralbank von der Erfüllung von Auflagen der Bankaufsichtsbehörde abhängig gemacht werden. Jedes Geldinstitut, das hiernach Ausgleichsforderungen erhält, hat seine Rechte aus Ansprüchen der im § 14 bezeichneten Art auf das Land zu übertragen, in dem es seinen Sitz hat.
 
@@ -147,8 +156,7 @@ Hand
 
 (4) Die Ausgleichsforderungen der Geldinstitute dürfen nur von Geldinstituten und nur zum Nennwert veräußert und erworben werden. Sie sind in den Bilanzen der Geldinstitute zum Nennwert einzusetzen.
 
-### § 12 — Ausstattung der Geldinstitute mit einem angemessenen
-Eigenkapital
+### § 12 — Ausstattung der Geldinstitute mit einem angemessenen Eigenkapital
 
 (1) Die Zuteilung von Ausgleichsforderungen an die Geldinstitute ist grundsätzlich so zu bemessen, daß die Vermögenswerte ausreichen, um neben den aus der Umstellung des Geldwesens hervorgehenden Verbindlichkeiten der Geldinstitute sowie den auf Deutsche Mark umgestellten nichtbankgeschäftlichen Verbindlichkeiten auch ein angemessenes Eigenkapital zu decken. Das Nähere hierfür bestimmt eine Durchführungsverordnung.
 
@@ -168,22 +176,23 @@ Eigenkapital
 
 (4) Angehörige der Vereinten Nationen im Sine dieses Gesetzes sind:
 
-a)
+a) natürliche Personen, die zu irgend einem Zeitpunkt zwischen dem 1. September 1939 und dem 27. Juni 1948 Staatsangehörige einer der Vereinten Nationen waren oder, bei doppelter Staatsangehörigkeit, die Staatsangehörigkeit einer der Vereinten Nationen besaßen, mit Ausnahme von Personen mit solcher doppelten Staatsangehörigkeit, die zu irgend einem Zeitpunkt zwischen dem 1. September 1939 und dem 8. Mai 1945 in Deutschland wohnhaft waren und im vollen Genuß der deutschen Staatsbürgerrechte standen;
 
-b)
+b) juristische Personen und Personenvereinigungen, die am 8. Mai 1945 gemäß den Gesetzen einer der Vereinten Nationen bestanden und am 27. Juni 1948 gemäß den Gesetzen einer der Vereinten Nationen bestehen.
 
-### § 14 — Verbindlichkeiten des Reichs und gleichgestellte
-Verbindlichkeiten
+### § 14 — Verbindlichkeiten des Reichs und gleichgestellte Verbindlichkeiten
 
-Vorbehaltlich einer allgemeinen Regelung für die Ansprüche der im § 13 Abs. 4 bezeichneten Personen und Vereinigungen finden die Vorschriften im Zweiten, Dritten und Vierten Abschnitt von Teil II dieses Gesetzes auf folgende Reichsmarkverbindlichkeiten keine Anwendung: 5.
+Vorbehaltlich einer allgemeinen Regelung für die Ansprüche der im § 13 Abs. 4 bezeichneten Personen und Vereinigungen finden die Vorschriften im Zweiten, Dritten und Vierten Abschnitt von Teil II dieses Gesetzes auf folgende Reichsmarkverbindlichkeiten keine Anwendung:
 
-1.
+1. Verbindlichkeiten des Reichs,
 
-2.
+2. Verbindlichkeiten der NSDAP, ihrer Gliederungen und angeschlossenen Verbände, sowie aller übrigen Organisationen, die von der Militärregierung aufgelöst worden sind,
 
-3.
+3. vor dem 9. Mai 1945 begründete Verbindlichkeiten der Reichsbahn und der Reichspost, soweit sie nicht von den Bahn- und Postverwaltungen im Währungsgebiet übernommen werden,
 
-4.
+4. Verbindlichkeiten der Reichsbank, soweit sie nicht von den Landeszentralbanken übernommen werden,
+
+5.
 
 ### § 15
 
@@ -207,13 +216,13 @@ Eine vor dem 21. Juni begründete Verbindlichkeit verliert nicht dadurch die Eig
 
 (1) Folgende Reichsmarkverbindlichkeiten werden in Abweichung von § 16 mit der Wirkung auf Deutsche Mark umgestellt, daß der Schuldner für jede Reichsmark eine Deutsche Mark zu zahlen hat:
 
-1.
+1. Löhne und Gehälter, Miet- und Pachtzinsen, Altenteile, Renten, Pensionen und andere regelmäßig wiederkehrende Leistungen, die nach dem 20. Juni 1948 fällig geworden sind oder fällig werden,
 
-2.
+2. Verbindlichkeiten aus Kaufverträgen und Werkverträgen, wenn und soweit die Gegenleistung vor dem 21. Juni 1948 noch nicht bewirkt war,
 
-3.
+3. Verbindlichkeiten aus der Auseinandersetzung zwischen Gesellschaftern, Miterben, Ehegatten, geschiedenen Ehegatten, Eltern und Kindern, Verbindlichkeiten gegenüber Pflichtteilberechtigten und Vermächtnisnehmern sowie Verbindlichkeiten, die der Übernehmer eines Guts oder eines Vermögens dem anderen Vertragsteil gegenüber zur Abfindung eines Dritten eingegangen ist,
 
-4.
+4. alle am 19. und 20. Juni 1948 eingegangenen Reichsmarkverbindlichkeiten.
 
 (2) Abs. 1 findet keine Anwendung auf wiederkehrende Leistungen, die für einen vor dem 1. Juni 1948 liegenden Zeitraum geschuldet werden.
 
@@ -243,8 +252,7 @@ Eine vor dem 21. Juni begründete Verbindlichkeit verliert nicht dadurch die Eig
 
 (4) Wer aus einer Lieferung oder einer sonstigen Leistung Forderungen gegen das Reich oder andere Forderungen der in § 14 bezeichneten Art besitzt, kann die ihm gegenüber seinen Vorlieferanten obliegende Leistung verweigern, soweit er selbst nicht befriedigt worden ist. Entsprechendes gilt für das Verhältnis mehrerer Vorlieferanten untereinander.
 
-## Dritter Abschnitt: Pfandbriefe und verwandte
-Schuldverschreibungen
+## Dritter Abschnitt: Pfandbriefe und verwandte Schuldverschreibungen
 
 ### § 22
 
@@ -296,26 +304,29 @@ Für die Umstellung der Guthaben der Bausparer gilt grundsätzlich die Vorschrif
 
 (2)
 
-### § 27 — Anpassungsmaßnahmen auf dem Gebiete des Arbeitsrechts
-und des Beamtenrechts
+### § 27 — Anpassungsmaßnahmen auf dem Gebiete des Arbeitsrechts und des Beamtenrechts
 
 (1) Vor dem 21. Juni 1948 abgeschlossene Arbeitsverträge, die nach den bestehenden Vorschriften oder Vereinbarungen erst zu einem späteren Zeitpunkt als dem 30. September 1948 kündbar sind, können bereits zu dem Zeitpunkt, der in der Mitte zwischen dem zulässigen frühesten Kündigungstermin und dem 30. September 1948 liegt, auf jeden Fall jedoch zum 31. März 1949, mit einer Frist von sechs Wochen gekündigt werden. Beträgt das vereinbarte Entgelt mehr als achthundert Reichsmark monatlich, so kann der Arbeitsvertrag mit einer Frist von vier Wochen zum 30. September 1948 gekündigt werden. Text amerikanisches u. britisches Kontrollgebiet:
 
-(2) Es werden ermächtigt: auf dem Gebiete des Beamtenrechts, insbesondere des Besoldungs- und Versorgungsrechts, die Maßnahmen zu treffen, die ihnen zur Sicherung der Währung und der öffentlichen Finanzen geboten erscheinen. Diese Ermächtigung tritt am 31. März 1949 außer Kraft. Text französisches Kontrollgebiet:
+(2) Es werden ermächtigt:
 
-a)
+a) der Verwaltungsrat des Vereinigten Wirtschaftsgebietes für die ihm unterstellten Verwaltungen unter Einschluß der Bahn- und Postverwaltungen,
 
-b)
+b) die Bank Deutscher Länder für sich und die Landeszentralbanken,
 
-c)
+c) die Landesregierungen für alle sonstigen Körperschaften, Anstalten und Stiftungen des öffentlichen Rechts innerhalb ihres Landes
 
-(2) Es werden ermächtigt: auf dem Gebiete des Beamtenrechts, insbesondere des Besoldungs- und Versorgungsrechts, die Maßnahmen zu treffen, die ihnen zur Sicherung der Währung und der öffentlichen Finanzen geboten erscheinen. Diese Ermächtigung tritt am 31. März 1949 außer Kraft.
+auf dem Gebiete des Beamtenrechts, insbesondere des Besoldungs- und Versorgungsrechts, die Maßnahmen zu treffen, die ihnen zur Sicherung der Währung und der öffentlichen Finanzen geboten erscheinen. Diese Ermächtigung tritt am 31. März 1949 außer Kraft. Text französisches Kontrollgebiet:
 
-a)
+(2) Es werden ermächtigt:
 
-b)
+a) die Landesregierungen für alle Körperschaften, Anstalten und Stiftungen des öffentlichen Rechts, mit Ausnahme der zu b und c bezeichneten,
 
-c)
+b) die Bahnverwaltungen für ihre Dienststellen,
+
+c) die Bank deutscher Länder für sich und die Landeszentralbanken
+
+auf dem Gebiete des Beamtenrechts, insbesondere des Besoldungs- und Versorgungsrechts, die Maßnahmen zu treffen, die ihnen zur Sicherung der Währung und der öffentlichen Finanzen geboten erscheinen. Diese Ermächtigung tritt am 31. März 1949 außer Kraft.
 
 ### § 28
 
@@ -345,13 +356,13 @@ Soweit die Bank Deutscher Länder nichts anderes bestimmt, dürfen die Geldinsti
 
 (1) Mit Gefängnis bis zu fünf Jahren oder mit Geldstrafe bis zu fünfzigtausend Deutsche Mark oder mit beiden Strafen wird bestraft,
 
-1.
+1. wer durch unrichtige oder unvollständige Angaben vorsätzlich bewirkt,
 
-a)
+a) daß Altgeldguthaben entgegen den Vorschriften dieses Gesetzes oder der Durchführungsverordnungen zu diesem Gesetz in Neugeldguthaben umgewandelt oder zur Umwandlung in Neugeldguthaben freigegeben werden,
 
-b)
+b) daß einem Geldinstitut ein größerer Betrag auf Girokonto bei einer Landeszentralbank gutgeschrieben oder einem Geldinstitut, einem Versicherer oder einer Bausparkasse eine höhere Ausgleichsforderung gegen die öffentliche Hand zugeteilt wird, als ihnen nach diesem Gesetz oder den Durchführungsverordnungen zu diesem Gesetz zusteht;
 
-2.
+2. wer vorsätzlich entgegen den Vorschriften dieses Gesetzes oder entgegen den Durchführungsverordnungen zu diesem Gesetz Altgeldguthaben in Neugeldguthaben umwandelt oder Altgeldguthaben zur Umwandlung in Neugeldguthaben freigibt.
 
 (2) Der Versuch ist strafbar.
 

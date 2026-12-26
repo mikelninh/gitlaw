@@ -14,8 +14,7 @@
 
 -
 
-### Art 3 — Steuerfreiheit zur Erleichterung des Warenverkehrs und zur
-Vereinfachung der Verwaltung
+### Art 3 — Steuerfreiheit zur Erleichterung des Warenverkehrs und zur Vereinfachung der Verwaltung
 
 Der Bundesminister der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, zur Erleichterung des Warenverkehrs über die Grenzen und zur Vereinfachung der Verwaltung ganz oder teilweise Freiheit von der Einfuhrumsatzsteuer und von anderen Verbrauchsteuern anzuordnen
 
@@ -30,6 +29,8 @@ Der Bundesminister der Finanzen wird ermächtigt, durch Rechtsverordnung, die ni
 5. für eingeführte Waren, für die nach zwischenstaatlichem Brauch keine Einfuhrumsatzsteuer und andere Verbrauchsteuern erhoben werden,
 
 6. für Waren, die an Bord von Verkehrsmitteln als Mundvorrat, als Brenn-, Treib- oder Schmierstoffe, als technische Öle oder als Betriebsmittel ein- oder ausgeführt werden,
+
+soweit dadurch schutzwürdige Interessen der inländischen Wirtschaft nicht verletzt werden und keine unangemessenen Steuervorteile entstehen. Er hat dabei Rechtsakte des Rates oder der Kommission der Europäischen Gemeinschaften zu berücksichtigen.
 
 ### Art 4
 

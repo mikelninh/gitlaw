@@ -99,6 +99,8 @@ Das Auswärtige Amt kann auf der Grundlage der dienstlichen Beurteilungen und so
 
 4. durch ein Gesundheitszeugnis des Gesundheitsdienstes des Auswärtigen Amts, durch den oder in dessen Auftrag die Untersuchung durchgeführt wird, nachweist, gesundheitlich einschränkungslos für eine weltweite Verwendung geeignet zu sein.
 
+Die Verbeamtung auf Lebenszeit muss spätestens bei Ablauf der Ausschreibungsfrist erfolgt sein.
+
 (2) Auf die Durchführung des Auswahlverfahrens sind die Vorschriften des Abschnitts 2 der Verordnung über den Vorbereitungsdienst für den gehobenen Auswärtigen Dienst entsprechend anzuwenden.
 
 ### § 10 — Qualifizierung für den Laufbahnwechsel in den gehobenen Auswärtigen Dienst
@@ -111,7 +113,13 @@ Das Auswärtige Amt kann auf der Grundlage der dienstlichen Beurteilungen und so
 
 (2) Die Qualifizierung hat erfolgreich abgelegt,
 
-1. wer im Qualifizierungsabschnitt Fachtheorie a)im fachtheoretischen Studienabschnitt II an allen Modulprüfungen teilgenommen hat,b)im fachtheoretischen Studienabschnitt III an den während der Teilnahme an diesem Studienabschnitt stattfindenden Modulprüfungen teilgenommen hat undc)im fachtheoretischen Studienabschnitt IV die Modulprüfungen mit einem Durchschnitt von mindestens 5 Rangpunkten abgelegt hat und im fachtheoretischen Studienabschnitt II an allen Modulprüfungen teilgenommen hat, im fachtheoretischen Studienabschnitt III an den während der Teilnahme an diesem Studienabschnitt stattfindenden Modulprüfungen teilgenommen hat und im fachtheoretischen Studienabschnitt IV die Modulprüfungen mit einem Durchschnitt von mindestens 5 Rangpunkten abgelegt hat und
+1. wer im Qualifizierungsabschnitt Fachtheorie
+
+a) im fachtheoretischen Studienabschnitt II an allen Modulprüfungen teilgenommen hat,
+
+b) im fachtheoretischen Studienabschnitt III an den während der Teilnahme an diesem Studienabschnitt stattfindenden Modulprüfungen teilgenommen hat und
+
+c) im fachtheoretischen Studienabschnitt IV die Modulprüfungen mit einem Durchschnitt von mindestens 5 Rangpunkten abgelegt hat und
 
 2. wessen Leistung im Qualifizierungsabschnitt Berufspraxis mindestens mit der Note „befriedigend“ bewertet wurde.
 
@@ -135,7 +143,9 @@ Auf vor dem 25. März 2025 begonnene Verfahren des Aufstiegs und des Laufbahnwec
 
 3. die Verordnung über die Laufbahn, Ausbildung und Prüfung für den höheren Auswärtigen Dienst vom 15. Juni 2004 (BGBl. I S. 1088), die zuletzt durch Artikel 1 der Verordnung vom 22. Dezember 2022 (BGBl. I S. 2893) geändert worden ist.
 
-### Anlage — (zu § 5)
+### Anlage — (zu § 5) Dienstbezeichnungen im Vorbereitungsdienst
+
+(Fundstelle: BGBl. 2025 I Nr. 92, S. 5)
 
 Die Anwärterinnen und Anwärter führen die folgenden Dienstbezeichnungen:
 

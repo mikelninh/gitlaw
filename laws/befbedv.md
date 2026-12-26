@@ -118,6 +118,8 @@ Anspruch auf Beförderung besteht, soweit nach den Vorschriften des Personenbef�
 
 8. ohne das erforderliche Lichtbild benutzt werden.
 
+Fahrgeld wird nicht erstattet.
+
 (2) Ein Fahrausweis, der nur in Verbindung mit einem Antrag oder einem im Beförderungstarif vorgesehenen Personenausweis zur Beförderung berechtigt, gilt als ungültig und kann eingezogen werden, wenn der Antrag oder Personenausweis auf Verlangen nicht vorgezeigt wird.
 
 ### § 9 — Erhöhtes Beförderungsentgelt
@@ -131,6 +133,8 @@ Anspruch auf Beförderung besteht, soweit nach den Vorschriften des Personenbef�
 3. den Fahrausweis nicht oder nicht unverzüglich im Sinne des § 6 Abs. 3 entwertet hat oder entwerten ließ oder
 
 4. den Fahrausweis auf Verlangen nicht zur Prüfung vorzeigt oder aushändigt.
+
+Eine Verfolgung im Straf- oder Bußgeldverfahren bleibt unberührt. Die Vorschriften unter den Nummern 1 und 3 werden nicht angewendet, wenn das Beschaffen oder die Entwertung des Fahrausweises aus Gründen unterblieben ist, die der Fahrgast nicht zu vertreten hat.
 
 (2) In den Fällen des Absatzes 1 kann der Unternehmer ein erhöhtes Beförderungsentgelt bis zu 60 Euro erheben. Er kann jedoch das Doppelte des Beförderungsentgelts für einfache Fahrt auf der vom Fahrgast zurückgelegten Strecke erheben, sofern sich hiernach ein höherer Betrag als nach Satz 1 ergibt; hierbei kann das erhöhte Beförderungsentgelt nach dem Ausgangspunkt der Linie berechnet werden, wenn der Fahrgast die zurückgelegte Strecke nicht nachweisen kann.
 
@@ -207,3 +211,5 @@ Der Gerichtsstand für alle Streitigkeiten, die sich aus dem Beförderungsvertra
 Diese Verordnung tritt 6 Monate nach ihrer Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Verkehr

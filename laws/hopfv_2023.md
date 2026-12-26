@@ -3,6 +3,7 @@
 **Abkürzung:** HopfV 2023
 **Ausfertigungsdatum:** 2023-03-09
 **Stand:** Geändert durch Art. 3 V v. 4.11.2023 I Nr. 304
+**Hinweis:** Ersetzt V 7821-2-2 v. 27.1.2009 I 152 (HopfV)
 
 ---
 
@@ -12,7 +13,23 @@
 
 (1) Die Vorschriften dieser Verordnung gelten für die Durchführung der Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union (Unionsrecht)
 
-1. über a)die Zertifizierung,b)das Bescheinigungsverfahren,c)die Kontrolle nicht der Zertifizierung unterliegender Erzeugnisse,d)die Verarbeitung,e)das Vermischen,f)die Behandlung undg)das Inverkehrbringender Erzeugnisse, die der gemeinsamen Marktorganisation für landwirtschaftliche Erzeugnisse für den Sektor Hopfen unterliegen, sowie die Zertifizierung, das Bescheinigungsverfahren, die Kontrolle nicht der Zertifizierung unterliegender Erzeugnisse, die Verarbeitung, das Vermischen, die Behandlung und das Inverkehrbringen
+1. über
+
+a) die Zertifizierung,
+
+b) das Bescheinigungsverfahren,
+
+c) die Kontrolle nicht der Zertifizierung unterliegender Erzeugnisse,
+
+d) die Verarbeitung,
+
+e) das Vermischen,
+
+f) die Behandlung und
+
+g) das Inverkehrbringen
+
+der Erzeugnisse, die der gemeinsamen Marktorganisation für landwirtschaftliche Erzeugnisse für den Sektor Hopfen unterliegen, sowie
 
 2. über die Gewährung und Kontrolle von Vergünstigungen (Beihilfen) an anerkannte Erzeugerorganisationen im Sektor Hopfen im Rahmen der Regelungen über die Strategiepläne der Gemeinsamen Agrarpolitik (GAP-Strategiepläne).
 
@@ -60,7 +77,11 @@ Der Höchstbetrag der Beihilfe der Union wird entsprechend Artikel 62 Absatz 1 d
 
 7. die finanziellen Aspekte, insbesondere für jedes Durchführungsjahr des Programms, der Finanzierungs- und Zeitplan für die Vorhaben,
 
-8. die schriftliche Zusicherung der anerkannten Erzeugerorganisation, dass sie einhalten wird die Bestimmungen der a)Verordnung (EU) 2021/2115 des Europäischen Parlaments und des Rates vom 2. Dezember 2021 mit Vorschriften für die Unterstützung der von den Mitgliedstaaten im Rahmen der Gemeinsamen Agrarpolitik zu erstellenden und durch den Europäischen Garantiefonds für die Landwirtschaft (EGFL) und den Europäischen Landwirtschaftsfonds für die Entwicklung des ländlichen Raums (ELER) zu finanzierenden Strategiepläne (GAP-Strategiepläne) und zur Aufhebung der Verordnung (EU) Nr. 1305/2013 sowie der Verordnung (EU) Nr. 1307/2013 (ABl. L 435 vom 6.12.2021, S. 1), die durch die Delegierte Verordnung (EU) 2022/648 (ABl. L 119 vom 21.4.2022, S. 1), geändert worden ist,b)der Delegierten Verordnung (EU) 2022/126 und der vorliegenden Verordnung und Verordnung (EU) 2021/2115 des Europäischen Parlaments und des Rates vom 2. Dezember 2021 mit Vorschriften für die Unterstützung der von den Mitgliedstaaten im Rahmen der Gemeinsamen Agrarpolitik zu erstellenden und durch den Europäischen Garantiefonds für die Landwirtschaft (EGFL) und den Europäischen Landwirtschaftsfonds für die Entwicklung des ländlichen Raums (ELER) zu finanzierenden Strategiepläne (GAP-Strategiepläne) und zur Aufhebung der Verordnung (EU) Nr. 1305/2013 sowie der Verordnung (EU) Nr. 1307/2013 (ABl. L 435 vom 6.12.2021, S. 1), die durch die Delegierte Verordnung (EU) 2022/648 (ABl. L 119 vom 21.4.2022, S. 1), geändert worden ist, der Delegierten Verordnung (EU) 2022/126 und der vorliegenden Verordnung und
+8. die schriftliche Zusicherung der anerkannten Erzeugerorganisation, dass sie einhalten wird die Bestimmungen der
+
+a) Verordnung (EU) 2021/2115 des Europäischen Parlaments und des Rates vom 2. Dezember 2021 mit Vorschriften für die Unterstützung der von den Mitgliedstaaten im Rahmen der Gemeinsamen Agrarpolitik zu erstellenden und durch den Europäischen Garantiefonds für die Landwirtschaft (EGFL) und den Europäischen Landwirtschaftsfonds für die Entwicklung des ländlichen Raums (ELER) zu finanzierenden Strategiepläne (GAP-Strategiepläne) und zur Aufhebung der Verordnung (EU) Nr. 1305/2013 sowie der Verordnung (EU) Nr. 1307/2013 (ABl. L 435 vom 6.12.2021, S. 1), die durch die Delegierte Verordnung (EU) 2022/648 (ABl. L 119 vom 21.4.2022, S. 1), geändert worden ist,
+
+b) der Delegierten Verordnung (EU) 2022/126 und der vorliegenden Verordnung und
 
 9. die schriftliche Zusicherung der anerkannten Erzeugerorganisation, dass sie weder mittelbar noch unmittelbar eine andere Unionsfinanzierung oder nationale Finanzierung für Maßnahmen beantragt oder erhalten hat oder beantragen oder erhalten wird, die im Rahmen der Verordnung (EU) 2021/2115 in Betracht kommen.
 
@@ -123,6 +144,8 @@ Der Höchstbetrag der Beihilfe der Union wird entsprechend Artikel 62 Absatz 1 d
 1. während der Laufzeit eines genehmigten operationellen Programms begonnen werden und
 
 2. in einem Zeitraum von höchstens zwei Jahren nach dem Ende der Laufzeit des genehmigten operationellen Programms abgeschlossen sein müssen.
+
+Die Bundesanstalt hat die Entscheidung über den Antrag nach Satz 1 mit der Auflage zu versehen, dass das genehmigte operationelle Programm, das zu diesem Zeitpunkt noch nicht genehmigt sein muss, diese Investition zu enthalten hat.
 
 > § 9 Abs. 3 Nr. 1 Kursivdruck: Wegen offensichtlicher Unrichtigkeit wird die Angabe "GAP-InVeKoS-Verordnung" durch die zutreffende amtliche Kurzbezeichnung "GAPInVeKoS-Verordnung" ersetzt
 
@@ -195,6 +218,8 @@ Für alle im Rahmen einer Beihilfe nach der Verordnung (EU) 2021/2115 und der Ve
 3. Auskunft zu erteilen und
 
 4. die erforderliche Unterstützung zu gewähren.
+
+Bei automatischer Buchführung sind die in Satz 1 genannten Auskunftspflichtigen verpflichtet, auf ihre Kosten Listen mit den erforderlichen Angaben auszudrucken, soweit die Bundesanstalt dies verlangt.
 
 (2) Soweit nach anderen Rechtsvorschriften keine längeren Aufbewahrungspflichten bestehen, sind die nach dieser Verordnung und dem Unionsrecht vorgeschriebenen Unterlagen, Aufzeichnungen, Belege oder Bücher für die Dauer von sieben Jahren nach Abschluss des jeweiligen operationellen Programms aufzubewahren und nach Anforderung der Bundesanstalt vorzulegen, soweit diese für die Durchführung von Verwaltungs- und Vor-Ort-Kontrollen erforderlich sind.
 
@@ -321,6 +346,8 @@ Ergibt sich aus Ermittlungen der Staatsanwaltschaft, der Europäischen Staatsanw
 1. eine mit der Gewährung einer unter die Verordnung (EU) 2021/2115 und die Verordnung (EU) Nr. 1308/2013 fallenden Beihilfe an eine anerkannte Erzeugerorganisation im Zusammenhang stehenden Straftat begangen hat, durch die Pflichten, welche die anerkannte Erzeugerorganisation treffen, verletzt worden sind oder die anerkannte Erzeugerorganisation bereichert worden ist oder werden sollte, oder
 
 2. eine Aufsichtspflichtverletzung nach § 130 Absatz 1 des Gesetzes über Ordnungswidrigkeiten begangen hat und die Zuwiderhandlung eine mit der Gewährung einer unter die Verordnung (EU) 2021/2115 und die Verordnung (EU) Nr. 1308/2013 fallenden Beihilfe an eine anerkannte Erzeugerorganisation im Zusammenhang stehende Straftat ist, die Pflichten verletzt, welche die anerkannte Erzeugerorganisation treffen,
+
+so hat die Bundesanstalt die Auszahlungen an die anerkannte Erzeugerorganisation auszusetzen, solange der hinreichende Verdacht besteht.
 
 ### § 26 — Verwaltungssanktionen bei Verhinderung von Vor-Ort-Kontrollen und bei Verstoß gegen sonstige Pflichten
 

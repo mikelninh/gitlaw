@@ -3,6 +3,7 @@
 **Abkürzung:** EBPG
 **Ausfertigungsdatum:** 2008-02-27
 **Stand:** Zuletzt geändert durch Art. 260 V v. 19.6.2020 I 1328
+**Status:** Seit 2026-11-01 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

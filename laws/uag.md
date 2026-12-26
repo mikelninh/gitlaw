@@ -2,11 +2,75 @@
 
 **Abkürzung:** UAG
 **Ausfertigungsdatum:** 1995-12-07
-**Stand:** Neugefasst durch Bek. v. 4.9.2002 I 3490;
+**Stand:** zuletzt geändert Art. 17 G v. 10.8.2021 I 3436
+**Hinweis:** Neugefasst durch Bek. v. 4.9.2002 I 3490;; Änderung durch Art. 6 G v. 13.10.2026 I Nr. 304 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 
 ---
 
 ### Inhaltsübersicht
+
+| Teil 1 |  |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | Allgemeine Vorschriften |  |  |  |
+|  |  |  | § 1 | Zweck des Gesetzes |
+| § 2 | Begriffsbestimmungen |  |  |  |
+| § 3 | (weggefallen) |  |  |  |
+| Teil 2 |  |  |  |  |
+|  | Zulassung von Umweltgutachtern und Umweltgutachterorganisationen sowie Aufsicht; Beschränkung der Haftung |  |  |  |
+|  | Abschnitt 1 |  |  |  |
+|  | Zulassung |  |  |  |
+|  | § 4 | Anforderungen an Umweltgutachter |  |  |
+| § 5 | Zuverlässigkeit |  |  |  |
+| § 6 | Unabhängigkeit |  |  |  |
+| § 7 | Fachkunde |  |  |  |
+| § 8 | Fachkenntnisbescheinigung |  |  |  |
+| § 9 | Zulassung als Umweltgutachter |  |  |  |
+| § 10 | Zulassung als Umweltgutachterorganisation |  |  |  |
+| § 11 | Bescheinigungs- und Zulassungsverfahren; Verordnungsermächtigung |  |  |  |
+| § 12 | Mündliche Prüfung |  |  |  |
+| § 13 | (weggefallen) |  |  |  |
+| § 14 | Zulassungsregister |  |  |  |
+| Abschnitt 2 |  |  |  |  |
+|  | Aufsicht |  |  |  |
+|  | § 15 | Überprüfung von Umweltgutachtern, Umweltgutachterorganisationen und Inhabern von Fachkenntnisbescheinigungen |  |  |
+| § 16 | Anordnung, Untersagung |  |  |  |
+| § 17 | Rücknahme und Widerruf von Zulassung und Fachkenntnisbescheinigung |  |  |  |
+| § 18 | Umweltgutachter und Umweltgutachterorganisationen aus anderen Mitgliedstaaten der Europäischen Union |  |  |  |
+| § 19 | Verbot der Validierung von Umwelterklärungen |  |  |  |
+| § 20 | Aufsichtsverfahren |  |  |  |
+| Abschnitt 3 |  |  |  |  |
+|  | Umweltgutachterausschuss, Widerspruchsbehörde |  |  |  |
+|  | § 21 | Aufgaben des Umweltgutachterausschusses |  |  |
+| § 22 | Mitglieder des Umweltgutachterausschusses |  |  |  |
+| § 23 | Geschäftsordnung, Vorsitz und Beschlussfassung des Umweltgutachterausschusses |  |  |  |
+| § 24 | Widerspruchsbehörde |  |  |  |
+| § 25 | Widerspruchsverfahren |  |  |  |
+| § 26 | Geschäftsstelle |  |  |  |
+| § 27 | Rechtsaufsicht |  |  |  |
+| Abschnitt 4 |  |  |  |  |
+|  | Zuständigkeit |  |  |  |
+|  | § 28 | Zulassungsstelle |  |  |
+| § 29 | Aufsicht über die Zulassungsstelle |  |  |  |
+| Abschnitt 5 |  |  |  |  |
+|  | Beschränkung der Haftung |  |  |  |
+|  | § 30 | Beschränkung der Haftung |  |  |
+| § 31 | (weggefallen) |  |  |  |
+| Teil 3 |  |  |  |  |
+|  | Registrierung geprüfter Organisationen, Kosten, Bußgeld-, Übergangs- und Schlussvorschriften |  |  |  |
+|  | Abschnitt 1 |  |  |  |
+|  | Registrierung geprüfter Organisationen |  |  |  |
+|  | § 32 | EMAS-Register |  |  |
+| § 33 | Registrierung im EMAS-Register |  |  |  |
+| § 34 | Verlängerung der EMAS-Registrierung, Verfahren bei Verstößen, Streichung und vorübergehende Aufhebung der Registrierung |  |  |  |
+| § 35 | Registrierungsverfahren; Verordnungsermächtigung |  |  |  |
+| Abschnitt 2 |  |  |  |  |
+|  | Gebühren und Auslagen und Bußgeldvorschriften |  |  |  |
+|  | § 36 | Gebühren und Auslagen |  |  |
+| § 37 | Bußgeldvorschriften |  |  |  |
+| Abschnitt 3 |  |  |  |  |
+|  | Übergangs- und Schlussvorschriften |  |  |  |
+|  | § 38 | Übergangsvorschriften |  |  |
+| § 39 | (Inkrafttreten) |  |  |  |
 
 ## Teil 1: Allgemeine Vorschriften
 
@@ -14,11 +78,11 @@
 
 (1) Zweck dieses Gesetzes ist es, eine wirksame Durchführung der Verordnung (EG) Nr. 1221/2009 des Europäischen Parlaments und des Rates vom 25. November 2009 über die freiwillige Teilnahme von Organisationen an einem Gemeinschaftssystem für Umweltmanagement und Umweltbetriebsprüfung und zur Aufhebung der Verordnung (EG) Nr. 761/2001, sowie der Beschlüsse der Kommission 2001/681/EG und 2006/193/EG (ABl. L 342 vom 22.12.2009, S. 1) in der jeweils geltenden Fassung sicherzustellen, auch in Bezug auf die Umweltdimension der nachhaltigen Entwicklung und die Grundlagen einer nachhaltigen Unternehmensführung, und insbesondere dadurch, dass
 
-1.
+1. unabhängige, zuverlässige und fachkundige Umweltgutachter und Umweltgutachterorganisationen zugelassen werden,
 
-2.
+2. eine wirksame Aufsicht über zugelassene Umweltgutachter und Umweltgutachterorganisationen ausgeübt wird und
 
-3.
+3. Register über die geprüften Organisationen geführt werden.
 
 (2) Sofern Ergebnisse der Umweltprüfung freiwillig oder auf Grund einer gesetzlichen Verpflichtung in einen Jahresabschluss, einen Einzelabschluss nach internationalen Rechnungslegungsstandards (§ 325 Abs. 2a des Handelsgesetzbuchs), einen Lagebericht, einen Konzernabschluss oder einen Konzernlagebericht aufgenommen werden, bleibt die Verantwortung des Abschlussprüfers nach den §§ 322, 323 des Handelsgesetzbuchs unberührt.
 
@@ -30,7 +94,7 @@
 
 (3) Umweltgutachterorganisationen sind juristische Personen und rechtsfähige Personengesellschaften, die zur Wahrnehmung der Aufgaben im Sinne der Artikel 4 Absatz 5 sowie Artikel 6 in Verbindung mit Artikel 18, 19 und 25 bis 27 der Verordnung (EG) Nr. 1221/2009 nach diesem Gesetz zugelassen sind, sowie Personenvereinigungen, die in einem anderen Mitgliedstaat der Europäischen Union im Rahmen des Artikels 28 der Verordnung (EG) Nr. 1221/2009 nach dessen innerstaatlichem Recht als Umweltgutachterorganisationen zugelassen sind.
 
-(4) Zulassungsbereiche im Sinne dieses Gesetzes sind die Ebenen und Zwischenstufen der Klassifizierung gemäß Anhang I der Verordnung (EG) Nr. 1893/2006 des Europäischen Parlaments und des Rates vom 20. Dezember 2006 zur Aufstellung der statistischen Systematik der Wirtschaftszweige NACE Revision 2 und zur Änderung der Verordnung (EWG) Nr. 3037/90 des Rates sowie einiger Verordnungen der EG über bestimmte Bereiche der Statistik (ABl. EU Nr. L 393 S. 1) in der jeweils geltenden Fassung in Verbindung mit der deutschen Klassifikation der Wirtschaftszweige des Statistischen Bundesamtes, Ausgabe 2008 (WZ 2008).
+(4) Zulassungsbereiche im Sinne dieses Gesetzes sind die Ebenen und Zwischenstufen der Klassifizierung gemäß Anhang I der Verordnung (EG) Nr. 1893/2006.
 
 ### § 3
 
@@ -56,51 +120,55 @@
 
 (2) Für die Zuverlässigkeit bietet in der Regel derjenige keine Gewähr, der
 
-1.
+1. wegen Verletzung der Vorschriften
 
-a)
+a) des Strafrechts über Eigentums- und Vermögensdelikte, Urkundenfälschung, Insolvenzstraftaten, gemeingefährliche Delikte und Umweltdelikte,
 
-b)
+b) des Immissionsschutz-, Abfall-, Wasser-, Natur- und Landschaftsschutz-, Chemikalien-, Gentechnik- oder Atom- und Strahlenschutzrechts,
 
-c)
+c) des Lebensmittel-, Arzneimittel-, Pflanzenschutz- oder Infektionsschutzrechts
 
-d)
+d) des Gewerbe- oder Arbeitsschutzrechts,
 
-e)
+e) des Betäubungsmittel-, Waffen- oder Sprengstoffrechts
 
-2.
+mit einer Strafe oder in den Fällen der Buchstaben b bis e mit einer Geldbuße in Höhe von mehr als tausend Deutsche Mark oder fünfhundert Euro belegt worden ist,
 
-a)
+2. wiederholt oder grob pflichtwidrig
 
-b)
+a) gegen Vorschriften nach Nummer 1 Buchstabe b bis e verstoßen hat oder
 
-3.
+b) als Betriebsbeauftragter für Immissionsschutz, Gewässerschutz, Abfall, als Strahlenschutzbeauftragter im Sinne des § 70 des Strahlenschutzgesetzes oder als Störfallbeauftragter im Sinne des § 58a des Bundes-Immissionsschutzgesetzes seine Verpflichtungen als Beauftragter verletzt hat,
 
-4.
+3. infolge strafgerichtlicher Verurteilung die Fähigkeit zur Bekleidung öffentlicher Ämter verloren hat,
 
-5.
+4. sich nicht in geordneten wirtschaftlichen Verhältnissen befindet, es sei denn, dass dadurch die Interessen der Auftraggeber oder anderer Personen nicht gefährdet sind, oder
+
+5. aus gesundheitlichen Gründen nicht nur vorübergehend unfähig ist, den Beruf des Umweltgutachters ordnungsgemäß auszuüben.
 
 ### § 6 — Unabhängigkeit
 
 (1) Der Umweltgutachter muss die gemäß Artikel 20 Absatz 4 und 5 der Verordnung (EG) Nr. 1221/2009 erforderliche Unabhängigkeit aufweisen.
 
-(2) Für die gemäß Artikel 20 Absatz 4 und 5 der Verordnung (EG) Nr. 1221/2009 erforderliche Unabhängigkeit bietet in der Regel derjenige keine Gewähr, derSatz 1 Nr. 1 Buchstabe a und b gilt nicht für den Fall einer Begutachtung des Umweltmanagementsystems eines Umweltgutachters, einer Umweltgutachterorganisation oder eines Inhabers einer Fachkenntnisbescheinigung.
+(2) Für die gemäß Artikel 20 Absatz 4 und 5 der Verordnung (EG) Nr. 1221/2009 erforderliche Unabhängigkeit bietet in der Regel derjenige keine Gewähr, der
 
-1.
+1. neben seiner Tätigkeit als Umweltgutachter
 
-a)
+a) Inhaber einer Organisation oder der Mehrheit der Anteile an einer Organisation im Sinne des Artikels 2 Nummer 21 der Verordnung (EG) Nr. 1221/2009 aus derselben Gruppe gemäß NACE Revision 2 in der jeweils geltenden Fassung ist, auf die sich seine Tätigkeit als Umweltgutachter bezieht,
 
-b)
+b) Angestellter einer Organisation im Sinne des Artikels 2 Nummer 21 der Verordnung (EG) Nr. 1221/2009 aus derselben Gruppe gemäß NACE Revision 2 in der jeweils geltenden Fassung ist, auf die sich seine Tätigkeit als Umweltgutachter bezieht,
 
-c)
+c) als Beamter oder Angestellter einer juristischen Person des öffentlichen Rechts umwelt‑, arbeits- oder gewerberechtliche Vollzugsaufgaben gegenüber Organisationen wahrnimmt oder für Registrierungsaufgaben im Sinne des Artikels 12 Absatz 2 und 3 der Verordnung (EG) Nr. 1221/2009 zuständig ist, soweit nicht § 17 Absatz 2 Satz 5 Anwendung findet,
 
-d)
+d) eine Tätigkeit auf Grund eines Richterverhältnisses, öffentlich-rechtlichen Dienstverhältnisses als Wahlbeamter auf Zeit oder eines öffentlich-rechtlichen Amtsverhältnisses ausübt, es sei denn, dass er die ihm übertragenen Aufgaben ehrenamtlich wahrnimmt,
 
-2.
+2. Weisungen auf Grund vertraglicher oder sonstiger Beziehungen bei der Tätigkeit als Umweltgutachter auch dann zu befolgen hat, wenn sie ihn zu gutachterlichen Handlungen gegen seine Überzeugung verpflichten, oder
 
-3.
+3. organisatorisch, wirtschaftlich, kapital- oder personalmäßig mit Dritten verflochten ist, ohne dass deren Einflussnahme auf die Wahrnehmung der Aufgaben als Umweltgutachter, insbesondere durch Festlegungen in Satzung, Gesellschaftsvertrag oder Anstellungsvertrag auszuschließen ist.
 
-(3) Vereinbar mit dem Beruf des Umweltgutachters ist eine Beratungstätigkeit als Bediensteter einer Industrie- und Handelskammer, Handwerkskammer, Berufskammer oder sonstigen Körperschaft des öffentlichen Rechts, die eine Selbsthilfeeinrichtung für Unternehmen ist, die sich an dem Gemeinschaftssystem beteiligen können; dies gilt nicht, wenn der Bedienstete im Hinblick auf seine Tätigkeit als Umweltgutachter für Registrierungsaufgaben im Sinne des Artikels 12 Absatz 2 und 3 der Verordnung (EG) Nr. 1221/2009 zuständig ist oder Weisungen im Sinne des Absatzes 2 Nr. 2 unterliegt.
+Satz 1 Nr. 1 Buchstabe a und b gilt nicht für den Fall einer Begutachtung des Umweltmanagementsystems eines Umweltgutachters, einer Umweltgutachterorganisation oder eines Inhabers einer Fachkenntnisbescheinigung.
+
+(3) (weggefallen)
 
 ### § 7 — Fachkunde
 
@@ -108,115 +176,129 @@ d)
 
 (2) Die Fachkunde erfordert
 
-1.
+1. bezüglich der Ausbildung und praktischen Erfahrung entweder
 
-2.
+a) ein mit einem Master abgeschlossenes Hochschulstudium oder einen gleichwertigen Abschluss und eine mindestens dreijährige eigenverantwortliche hauptberufliche Tätigkeit, bei der praktische Kenntnisse über den betrieblichen Umweltschutz erworben wurden, oder
 
-a)
+b) ein mit einem Bachelor abgeschlossenes Hochschulstudium, einen Fortbildungsabschluss als Meister oder einen gleichwertigen Abschluss und eine mindestens fünfjährige eigenverantwortliche hauptberufliche Tätigkeit, bei der praktische Kenntnisse über den betrieblichen Umweltschutz erworben wurden, sowie
 
-b)
+2. ausreichende Fachkenntnisse gemäß Artikel 20 Absatz 2 Buchstabe a bis j der Verordnung (EG) Nr. 1221/2009, die in den nachfolgenden Fachgebieten geprüft werden:
 
-c)
+a) Methodik, Durchführung und Beurteilung der Umweltbetriebsprüfung,
 
-d)
+b) Umweltmanagement und die Begutachtung von Umweltinformationen (Umwelterklärung sowie Ausschnitte aus dieser),
 
-3.
+c) zulassungsbereichsspezifische Angelegenheiten des Umweltschutzes, auch in Bezug auf die Umweltdimension der nachhaltigen Entwicklung und die Grundlagen einer nachhaltigen Unternehmensführung, einschließlich der einschlägigen Rechts- und veröffentlichten Verwaltungsvorschriften und
 
-(3) Von der Anforderung eines Hochschulstudiums nach Absatz 2 Nr. 1 können Ausnahmen erteilt werden, wenn in den Zulassungsbereichen, für die die Zulassung beantragt ist,
+d) Allgemeines Umweltrecht, nach Artikel 30 Absatz 3 und 6 in Verbindung mit Artikel 49 Absatz 3 der Verordnung (EG) Nr. 1221/2009 erstellte Leitlinien der Kommission und einschlägige Normen zum Umweltmanagement.
 
-1.
+(3) Von der Anforderung bezüglich der Ausbildung und praktischen Erfahrung nach Absatz 2 Nummer 1 kann eine Ausnahme erteilt werden, wenn eine mindestens zehnjährige Tätigkeit als Auditor für Umweltmanagement bei einer akkreditierten Zertifizierungsstelle nachgewiesen ist.
 
-2.
+(4) Soweit die Ausnahme des Artikels 22 Absatz 3 der Verordnung (EG) Nr. 1221/2009 nicht vorliegt, wird ein Umweltgutachter für eine Tätigkeit in einem Land außerhalb der Europäischen Union in folgenden Fachgebieten geprüft:
 
-(4) Soweit die Ausnahme des Artikels 22 Absatz 3 der Verordnung (EG) Nr. 1221/2009 nicht vorliegt, wird ein Umweltgutachter für eine Tätigkeit in einem Land außerhalb der Europäischen Union in folgenden Fachgebieten geprüft: Die Fachkundeanforderungen der Absätze 1 bis 3 bleiben hiervon unberührt.
+a) Kenntnis und Verständnis der Rechts- und Verwaltungsvorschriften im Umweltbereich des Landes, für das die Zulassung beantragt wird, sowie
 
-a)
+b) Kenntnis und Verständnis der Amtssprache dieses Landes.
 
-b)
+Die Fachkundeanforderungen der Absätze 1 bis 3 bleiben hiervon unberührt.
 
 ### § 8 — Fachkenntnisbescheinigung
 
-(1) Eine Person, die nicht als Umweltgutachter zugelassen ist, darf für einen Umweltgutachter oder eine Umweltgutachterorganisation im Rahmen eines Angestelltenverhältnisses gutachterliche Tätigkeiten auf Grund der Verordnung (EG) Nr. 1221/2009 wahrnehmen, wenn sie § 7 Absatz 3 gilt entsprechend.
+(1) Eine Person, die nicht als Umweltgutachter zugelassen ist, darf für einen Umweltgutachter oder eine Umweltgutachterorganisation im Rahmen eines Angestelltenverhältnisses gutachterliche Tätigkeiten auf Grund der Verordnung (EG) Nr. 1221/2009 wahrnehmen, wenn sie
 
-1.
+1. die Fachkundeanforderungen nach § 7 Absatz 2 Nummer 1 erfüllt,
 
-2.
+2. auf mindestens einem der in § 7 Absatz 2 Nummer 2 genannten Fachgebiete diejenigen Fachkenntnisse besitzt, die für die Wahrnehmung gutachterlicher Tätigkeiten in einem oder mehreren Zulassungsbereichen erforderlich sind, und
 
-3.
+3. in entsprechender Anwendung der §§ 5 und 6 die für ihre Tätigkeit erforderliche Zuverlässigkeit und Unabhängigkeit besitzt.
+
+§ 7 Absatz 3 gilt entsprechend.
 
 (2) Wenn die Anforderungen des Absatzes 1 erfüllt sind, ist von der Zulassungsstelle über Art und Umfang der nachgewiesenen Fachkenntnisse eine Bescheinigung zu erteilen, die erkennen lässt, auf welchen Fachgebieten und für welche Zulassungsbereiche die erforderlichen Fachkenntnisse vorliegen (Fachkenntnisbescheinigung). Die Fachkenntnisbescheinigung gestattet eine gutachterliche Tätigkeit nur in dem in ihr beschriebenen Umfang und nur als Angestellter eines Umweltgutachters oder einer Umweltgutachterorganisation im Zusammenwirken mit einem Umweltgutachter, der Berichte verantwortlich zeichnet, die Umwelterklärung validiert und die Erklärung nach Anhang VII der Verordnung (EG) Nr. 1221/2009 abgibt. Berichte, Umwelterklärungen und die Erklärung nach Anhang VII der Verordnung (EG) Nr. 1221/2009 sind vom Inhaber der Fachkenntnisbescheinigung lediglich mitzuzeichnen; Artikel 18, 19 und 25 der Verordnung (EG) Nr. 1221/2009 gelten für die Tätigkeit des Inhabers der Fachkenntnisbescheinigung entsprechend.
 
 ### § 9 — Zulassung als Umweltgutachter
 
-(1) Die Zulassung als Umweltgutachter ist von der Zulassungsstelle zu erteilen, wenn der Antragsteller die Anforderungen nach § 4 Abs. 1 und den §§ 5, 6 und 7 Absatz 1 bis 3 erfüllt. Die Zulassung ist auch auf Zulassungsbereiche zu erstrecken, für die der Umweltgutachter nicht selbst über die erforderliche Fachkunde verfügt, Die Erteilung der Zulassung für die Tätigkeit in einem Land außerhalb der Europäischen Union (Drittlandszulassung) setzt neben der Erfüllung der Anforderungen nach den Sätzen 1 und 2 voraus, dass der Antragsteller die Anforderungen nach § 7 Absatz 4 erfüllt.
+(1) Die Zulassung als Umweltgutachter ist von der Zulassungsstelle zu erteilen, wenn der Antragsteller die Anforderungen nach § 4 Abs. 1 und den §§ 5, 6 und 7 Absatz 1 bis 3 erfüllt. Die Zulassung ist auch auf Zulassungsbereiche zu erstrecken, für die der Umweltgutachter nicht selbst über die erforderliche Fachkunde verfügt,
 
-1.
+1. wenn er im Hinblick auf die Erstellung der Gültigkeitserklärung nach Artikel 4 Absatz 6 der Verordnung (EWG) Nr. 1836/93 des Rates vom 29. Juni 1993 über die freiwillige Beteiligung gewerblicher Unternehmen an einem Gemeinschaftssystem für das Umweltmanagement und die Umweltbetriebsprüfung (ABl. L 168 vom 10.7.1993, S. 1, L 203 vom 29.8.1995, S. 17) oder nach Artikel 3 Absatz 2 und 3, Anhang V Abschnitte 5.4, 5.5 und 5.6 der Verordnung (EG) Nr. 761/2001 des Europäischen Parlaments und des Rates vom 19. März 2001 über die freiwillige Beteiligung von Organisationen an einem Gemeinschaftssystem für das Umweltmanagement und die Umweltbetriebsprüfung (EMAS) (ABl. L 114 vom 24.4.2001, S. 1) oder im Hinblick auf die Begutachtung und Validierung nach Artikel 4 Absatz 5, Artikel 18, 19 und 25 Absatz 4 und 8 der Verordnung (EG) Nr. 1221/2009 Personen angestellt hat, die für diese Zulassungsbereiche
 
-a)
+a) als Umweltgutachter zugelassen sind oder
 
-b)
+b) die erforderlichen Fachkenntnisbescheinigungen besitzen und
 
-2.
+2. wenn er sicherstellt, dass die in der Nummer 1 Buchstabe b genannten Personen regelmäßig an Fortbildungsmaßnahmen teilnehmen können.
 
-(2) In dem Zulassungsbescheid ist anzugeben, Im Falle der Nummer 3 Buchstabe b Doppelbuchstabe bb sind die Personen, die die Voraussetzungen des Artikels 22 Absatz 2 Buchstabe a und b der Verordnung (EG) Nr. 1221/2009 erfüllen, in dem Zulassungsbescheid genau zu bezeichnen.
+Die Erteilung der Zulassung für die Tätigkeit in einem Land außerhalb der Europäischen Union (Drittlandszulassung) setzt neben der Erfüllung der Anforderungen nach den Sätzen 1 und 2 voraus, dass der Antragsteller die Anforderungen nach § 7 Absatz 4 erfüllt.
 
-1.
+(2) In dem Zulassungsbescheid ist anzugeben,
 
-2.
+1. für welche Zulassungsbereiche der Umweltgutachter selbst die erforderliche Fachkunde besitzt,
 
-3.
+2. auf welche Zulassungsbereiche sich die Zulassung auf Grund angestellter fachkundiger Personen im Sinne des Absatzes 1 Satz 2 Nummer 1 erstreckt,
 
-a)
+3. im Falle der Drittlandszulassung
 
-b)
+a) auf welches Drittland sich die Zulassung erstreckt, sowie
 
-aa)
+b) ob die Drittlandszulassung erfolgt auf Grund
 
-bb)
+aa) eigener Rechts- und Sprachkenntnisse des Umweltgutachters gemäß Artikel 22 Absatz 2 der Verordnung (EG) Nr. 1221/2009 oder
+
+bb) einer gemäß Artikel 22 Absatz 3 der Verordnung (EG) Nr. 1221/2009 mit einer qualifizierten Person oder Organisation getroffenen vertraglichen Vereinbarung.
+
+Im Falle der Nummer 3 Buchstabe b Doppelbuchstabe bb sind die Personen, die die Voraussetzungen des Artikels 22 Absatz 2 Buchstabe a und b der Verordnung (EG) Nr. 1221/2009 erfüllen, in dem Zulassungsbescheid genau zu bezeichnen.
 
 (3) Soweit sich die Zulassung auf Zulassungsbereiche erstreckt, für die der Umweltgutachter nicht selbst über die erforderliche Fachkunde verfügt, gestattet die Zulassung eine gutachterliche Tätigkeit nur im Zusammenwirken mit den in Absatz 1 Satz 2 Nr. 1 genannten Personen oder mit den qualifizierten Personen oder Organisationen, mit denen der Umweltgutachter eine vertragliche Vereinbarung gemäß Artikel 22 Absatz 3 der Verordnung (EG) Nr. 1221/2009 geschlossen hat; insbesondere sind Berichte und die Validierung von Umwelterklärungen sowie die Erklärung nach Anhang VII der Verordnung (EG) Nr. 1221/2009 von diesen Personen oder Organisationen mitzuzeichnen.
 
-(4) Die Zulassung umfasst die Befugnis, gemäß Artikel 9 Absatz 1 der Verordnung (EG) Nr. 761/2001 oder Artikel 4 Absatz 3 und Artikel 45 der Verordnung (EG) Nr. 1221/2009 Zertifizierungsbescheinigungen nach den von der Europäischen Kommission anerkannten Zertifizierungsverfahren zu erteilen. Sie umfasst ferner die Befugnis, Zertifizierungsbescheinigungen nach DIN EN ISO 14001:2004+AC:2009 (Ausgabe 11/2009), DIN EN ISO 14001:2015 (Ausgabe 11/2015), DIN EN 16001:2009 (Ausgabe 8/2009), DIN EN ISO 50001:2011 (Ausgabe 12/2011) und DIN EN ISO 50001:2018 (Ausgabe 12/2018) zu erteilen. Die genannten DIN-Normen sind bei der Beuth Verlag GmbH, 10772 Berlin, zu beziehen und bei der Deutschen Nationalbibliothek in Leipzig archivmäßig gesichert niedergelegt.
+(4) Die Zulassung umfasst die Befugnis, gemäß Artikel 9 Absatz 1 der Verordnung (EG) Nr. 761/2001 oder Artikel 4 Absatz 3 und Artikel 45 der Verordnung (EG) Nr. 1221/2009 Zertifizierungsbescheinigungen nach den von der Europäischen Kommission anerkannten Zertifizierungsverfahren zu erteilen. Sie umfasst ferner die Befugnis, Zertifizierungsbescheinigungen nach DIN EN ISO 14001:2015, Ausgabe 11/2015, auch in Verbindung mit DIN EN ISO 14001/A1:2024-11, DIN EN ISO 14001:2026, Ausgabe 06/2026, DIN EN ISO 50001:2011, Ausgabe 12/2011, und DIN EN ISO 50001:2018, Ausgabe 12/2018, zu erteilen. Die genannten DIN-Normen sind bei der DIN Media GmbH, 10772 Berlin, zu beziehen und bei der Deutschen Nationalbibliothek in Leipzig archivmäßig gesichert niedergelegt.
+
+(5) Die Zulassung umfasst die Befugnis, freiwillige Nachhaltigkeitsberichte zu überprüfen, die nach der Empfehlung (EU) 2025/1710 der Kommission für einen Standard für die freiwillige Nachhaltigkeitsberichterstattung kleiner und mittlerer Unternehmen erstellt wurden. Artikel 25 Absatz 1, 2, 4, 6 Buchstabe a und b und Absatz 7 der Verordnung (EG) Nr. 1221/2009 ist mit der Maßgabe entsprechend anzuwenden, dass an die Stelle der Umwelterklärung der Nachhaltigkeitsbericht und an die Stelle der Verordnung (EG) Nr. 1221/2009 die Empfehlung (EU) 2025/1710 tritt sowie sich die Begutachtung auf die Prüfung der Zuverlässigkeit, Glaubwürdigkeit und Richtigkeit der Daten und Informationen des Nachhaltigkeitsberichts bezieht. Nach der Validierung stellt der Umweltgutachter eine unterzeichnete Erklärung aus, mit der er bestätigt, dass der Nachhaltigkeitsbericht dem Standard der Empfehlung (EU) 2025/1710 entspricht und welche Module des Standards angewandt wurden.
 
 ### § 10 — Zulassung als Umweltgutachterorganisation
 
-(1) Die Zulassung als Umweltgutachterorganisation setzt voraus, dass Eine Drittlandszulassung setzt neben der Erfüllung der Anforderungen nach Satz 1 voraus, dass die Umweltgutachterorganisation, soweit nicht die Ausnahme des Artikels 22 Absatz 3 der Verordnung (EG) Nr. 1221/2009 vorliegt, über einen oder mehrere Umweltgutachter mit einer Drittlandszulassung für das Land verfügt, auf das sich der Zulassungsantrag der Umweltgutachterorganisation bezieht, und die im Hinblick auf Artikel 4 Absatz 5, die Artikel 18, 19, 25 Absatz 4 und 8 der Verordnung (EG) Nr. 1221/2009 zeichnungsberechtigte Vertreter oder Angestellte der Umweltgutachterorganisation sind.
+(1) Die Zulassung als Umweltgutachterorganisation setzt voraus, dass
 
-1.
+1. mindestens ein Drittel der persönlich haftenden Gesellschafter, der Partner, der Mitglieder des Vorstandes oder der Geschäftsführer
 
-a)
+a) als Umweltgutachter zugelassen sind oder
 
-b)
+b) aus bei der Umweltgutachterorganisation angestellten Personen mit Fachkenntnisbescheinigungen und mindestens einem Umweltgutachter besteht,
 
-2.
+2. im Hinblick auf Artikel 4 Absatz 5, Artikel 18, 19, 25 Absatz 4 und 8 der Verordnung (EG) Nr. 1221/2009 zeichnungsberechtigte persönlich haftende Gesellschafter, Partner, Mitglieder des Vorstandes oder Geschäftsführer oder zeichnungsberechtigte Angestellte für die Zulassungsbereiche, für die die Zulassung beantragt ist,
 
-a)
+a) als Umweltgutachter zugelassen sind oder
 
-b)
+b) die erforderlichen Fachkenntnisbescheinigungen besitzen und
 
-3.
+3. sichergestellt ist, dass die in der Nummer 2 genannten Personen regelmäßig an Fortbildungsmaßnahmen teilnehmen können,
 
-4.
+4. geordnete wirtschaftliche Verhältnisse bestehen,
 
-5.
+5. kein wirtschaftlicher, finanzieller oder sonstiger Druck die gutachterliche Tätigkeit beeinflussen oder das Vertrauen in die unparteiische Aufgabenwahrnehmung in Frage stellen können, wobei § 6 Abs. 2 Nr. 1 Buchstabe a und Nr. 2 und 3 entsprechend gilt,
 
-6.
+6. die Organisation über ein Organigramm mit ausführlichen Angaben über die Strukturen und Verantwortungsbereiche innerhalb der Organisation verfügt und dieses sowie eine Erklärung über den Rechtsstatus, die Eigentumsverhältnisse und die Finanzierungsquellen der Zulassungsstelle auf Verlangen vorlegt und
 
-7.
+7. der Zulassungsstelle der Nachweis erbracht wird, dass die Antragstellerin über dokumentierte Prüfungsmethoden und -verfahren (einschließlich der Qualitätskontrolle und der Vorkehrungen zur Wahrung der Vertraulichkeit) zur Erfüllung ihrer gutachterlichen Aufgaben verfügt.
 
-(2) Die Zulassung ist von der Zulassungsstelle zu erteilen, wenn die Voraussetzungen des Absatzes 1 erfüllt sind. Die Zulassung gestattet gutachterliche Tätigkeiten nur in denjenigen Zulassungsbereichen, für die die Voraussetzungen des Absatzes 1 Satz 1 Nummer 2 oder Absatz 1 Satz 2 vorliegen. In dem Zulassungsbescheid ist anzugeben, Im Falle des Satzes 3 Nummer 2 Buchstabe b sind die Personen, die die Voraussetzungen des Artikels 22 Absatz 2 Buchstabe a und b der Verordnung (EG) Nr. 1221/2009 erfüllen, in dem Zulassungsbescheid genau zu bezeichnen.
+Eine Drittlandszulassung setzt neben der Erfüllung der Anforderungen nach Satz 1 voraus, dass die Umweltgutachterorganisation, soweit nicht die Ausnahme des Artikels 22 Absatz 3 der Verordnung (EG) Nr. 1221/2009 vorliegt, über einen oder mehrere Umweltgutachter mit einer Drittlandszulassung für das Land verfügt, auf das sich der Zulassungsantrag der Umweltgutachterorganisation bezieht, und die im Hinblick auf Artikel 4 Absatz 5, die Artikel 18, 19, 25 Absatz 4 und 8 der Verordnung (EG) Nr. 1221/2009 zeichnungsberechtigte Vertreter oder Angestellte der Umweltgutachterorganisation sind.
 
-1.
+(2) Die Zulassung ist von der Zulassungsstelle zu erteilen, wenn die Voraussetzungen des Absatzes 1 erfüllt sind. Die Zulassung gestattet gutachterliche Tätigkeiten nur in denjenigen Zulassungsbereichen, für die die Voraussetzungen des Absatzes 1 Satz 1 Nummer 2 oder Absatz 1 Satz 2 vorliegen. In dem Zulassungsbescheid ist anzugeben,
 
-2.
+1. auf welche Zulassungsbereiche sich die Zulassung der Umweltgutachterorganisation auf Grund von fachkundigen Personen im Sinne des Absatzes 1 Satz 1 Nummer 2 erstreckt,
 
-a)
+2. im Falle der Drittlandszulassung
 
-b)
+a) auf welches Drittland sich die Zulassung erstreckt
 
-aa)
+sowie
 
-bb)
+b) ob die Drittlandszulassung erfolgt auf Grund
+
+aa) des Vorhandenseins eines oder mehrerer Umweltgutachter im Sinne von Absatz 1 Satz 2, die im Hinblick auf Artikel 4 Absatz 5, die Artikel 18, 19, 25 Absatz 4 und 8 der Verordnung (EG) Nr. 1221/2009 zeichnungsberechtigte Vertreter oder Angestellte der Organisation sind oder
+
+bb) einer gemäß Artikel 22 Absatz 3 der Verordnung (EG) Nr. 1221/2009 mit einer qualifizierten Person oder Organisation getroffenen vertraglichen Vereinbarung.
+
+Im Falle des Satzes 3 Nummer 2 Buchstabe b sind die Personen, die die Voraussetzungen des Artikels 22 Absatz 2 Buchstabe a und b der Verordnung (EG) Nr. 1221/2009 erfüllen, in dem Zulassungsbescheid genau zu bezeichnen.
 
 (3) Die Zulassung gestattet gutachterliche Tätigkeiten von fachkundigen Personen im Sinne des Absatzes 1 Nr. 2 Buchstabe b nur im Zusammenwirken mit einem zugelassenen Umweltgutachter, der Berichte und die Validierung der Umwelterklärungen verantwortlich zeichnet; die genannten Personen müssen mitzeichnen.
 
@@ -230,29 +312,31 @@ bb)
 
 (2) Die Zulassungsstelle bestätigt den Empfang der von dem Antragsteller eingereichten Unterlagen innerhalb eines Monats und teilt gegebenenfalls mit, welche Unterlagen noch nachzureichen sind. Die Prüfung des Antrags auf Zulassung muss innerhalb von drei Monaten nach Einreichen der vollständigen Unterlagen abgeschlossen sein. Diese Frist kann in begründeten Fällen um einen Monat verlängert werden. Bestehen Zweifel an der Echtheit von vorgelegten Nachweisen nach Absatz 1 oder benötigt die Zulassungsstelle weitere Informationen, kann sie durch Nachfrage bei der zuständigen Stelle des Herkunftsstaates die Echtheit überprüfen und entsprechende Auskünfte einholen. Die mündliche Zulassungsprüfung ist innerhalb von sechs Monaten nach Vorliegen der erforderlichen Unterlagen abzuschließen, es sei denn, der Antragsteller beantragt einen späteren Prüfungszeitpunkt.
 
-### § 11 — Bescheinigungs- und Zulassungsverfahren
+### § 11 — Bescheinigungs- und Zulassungsverfahren; Verordnungsermächtigung
 
-(1) Das Verfahren für die Erteilung einer Fachkenntnisbescheinigung nach § 8 und für die Zulassung nach den §§ 9 und 10 setzt einen schriftlichen Antrag voraus. Dem Antrag sind die zur Prüfung erforderlichen Unterlagen beizufügen.
+(1) Das Verfahren für die Erteilung einer Fachkenntnisbescheinigung nach § 8 und für die Zulassung nach den §§ 9 und 10 setzt einen schriftlichen oder elektronischen Antrag voraus. Dem Antrag sind die zur Prüfung erforderlichen Unterlagen beizufügen.
 
 (2) Die Fachkenntnisse des Umweltgutachters werden in einer mündlichen Prüfung von einem Prüfungsausschuss der Zulassungsstelle festgestellt. Gegenstand der mündlichen Prüfung sind
 
-1.
+1. die in § 7 Abs. 2 Nr. 2 Buchstabe a bis d genannten Fachgebiete und
 
-2.
+2. praktische Probleme aus der Berufsarbeit eines Umweltgutachters.
 
 (3) Der Prüfungsgegenstand im Sinne des Absatzes 2 Nr. 1 ist insoweit beschränkt, als der Antragsteller für bestimmte Fachgebiete Fachkenntnisbescheinigungen vorgelegt hat oder der Antragsteller in vorherigen Prüfungen zur Zulassung als Umweltgutachter einzelne Fachgebiete bereits bestanden hat.
+
+(3a) Von dem Erfordernis einer mündlichen Prüfung zur Erweiterung der Zulassung kann abgesehen werden, sofern der Umweltgutachter den Nachweis erbracht hat, dass er in einem Umfang von mindestens 15 Tagen innerhalb der letzten drei Jahre vor der Stellung des Antrags auf Erweiterung der Zulassung in dem jeweils beantragten Zulassungsbereich in einer der Tätigkeit des Umweltgutachters vergleichbaren Art und Weise praktisch tätig war.
 
 (4) Die nach § 7 Absatz 4 Satz 1 erforderlichen Rechts- und Sprachkenntnisse werden in einem Fachgespräch bei der Zulassungsstelle festgestellt. § 12 Absatz 1 Satz 1 gilt entsprechend.
 
 (5) Für die Erteilung einer Fachkenntnisbescheinigung nach § 8 gelten die Absätze 2 und 3 entsprechend.
 
-(6) Die Bundesregierung kann nach Anhörung des Umweltgutachterausschusses durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf,
+(6) Die Bundesregierung wird ermächtigt, nach Anhörung des Umweltgutachterausschusses durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen zu treffen über
 
-1.
+1. Verfahren, Anforderungen und Nachweise nach den Absätzen 1 bis 4, einschließlich Wiederholungsprüfungen,
 
-2.
+2. Anforderungen an die Qualifikation der Mitglieder der Prüfungsausschüsse und die Durchführung der mündlichen Prüfung nach § 12 und
 
-3.
+3. schriftliche Prüfungen allgemein oder für bestimmte Fachgebiete oder für bestimmte Zulassungsbereiche als unselbständigen Teil der Zulassungs- und Bescheinigungsverfahren und nähere Bestimmungen zu Gegenstand und Durchführung der schriftlichen Prüfungen.
 
 ### § 12 — Mündliche Prüfung
 
@@ -260,11 +344,11 @@ bb)
 
 (2) Zur Aufnahme in die Prüferliste des Umweltgutachterausschusses (§ 21 Abs. 1 Satz 2 Nr. 2) müssen die betreffenden Personen
 
-1.
+1. ein Hochschulstudium abgeschlossen haben, das sie für die Prüfertätigkeit auf ihrem Fachgebiet qualifiziert,
 
-2.
+2. über mindestens fünf Jahre eigenverantwortliche, hauptberufliche Erfahrungen in der Praxis des betrieblichen Umweltschutzes und,
 
-3.
+3. im Falle der Zulassung als Prüfer für das Fachgebiet gemäß § 7 Abs. 2 Nr. 2 Buchstabe c, über mindestens fünf Jahre eigenverantwortliche, hauptberufliche Erfahrungen in einem betroffenen Zulassungsbereich verfügen.
 
 (3) Die Zulassungsstelle wählt die Prüfer für die einzelnen Zulassungs- und Bescheinigungsverfahren aus der Prüferliste des Umweltgutachterausschusses (§ 21 Abs. 1 Satz 2 Nr. 2) aus und bestimmt den Vorsitzenden. Die Prüfer müssen jeweils die erforderliche Fachkunde für diejenigen Zulassungsbereiche und Fachgebiete besitzen, für die die Zulassung oder die Fachkenntnisbescheinigung im Einzelfall beantragt ist. Der Prüfer für das Fachgebiet "Recht" gemäß § 7 Abs. 2 Nr. 2 Buchstabe d muss zusätzlich die Befähigung zum Richteramt haben. Der Prüfungsausschuss besteht aus mindestens drei und höchstens fünf Mitgliedern. Mindestens ein Mitglied des Prüfungsausschusses muss jeweils als Umweltgutachter zugelassen sein.
 
@@ -294,25 +378,27 @@ bb)
 
 (6) Umweltgutachter, Umweltgutachterorganisationen und Inhaber von Fachkenntnisbescheinigungen sind verpflichtet,
 
-1.
+1. Zweitschriften der von ihnen gezeichneten oder mitgezeichneten
 
-a)
+a) Vereinbarungen mit den Unternehmen über Gegenstand und Umfang der Begutachtung,
 
-b)
+b) Berichte an die Leitung der Organisation,
 
-c)
+c) in Abstimmung mit der Organisation erstellten Begutachtungsprogramme,
 
-d)
+d) validierten Umwelterklärungen, aktualisierten Umwelterklärungen und Umweltinformationen und
 
-e)
+e) Niederschriften über Besuche auf dem Betriebsgelände und über Gespräche mit dem Betriebspersonal
 
-2.
+im Sinne der Artikel 19 Absatz 1 und 25 Absatz 1 und 5 bis 9 der Verordnung (EG) Nr. 1221/2009 bis zur Überprüfung durch die Zulassungsstelle, jedoch nicht länger als fünf Jahre, schriftlich oder elektronisch aufzubewahren,
 
-3.
+2. die Zulassungsstelle unverzüglich über alle Veränderungen zu unterrichten, die auf die Zulassung oder die Fachkenntnisbescheinigung Einfluss haben können,
 
-4.
+3. sich bei Begutachtungen unparteiisch zu verhalten,
 
-5.
+4. der Zulassungsstelle zur Vorbereitung der regelmäßig durchzuführenden Aufsichtsverfahren die erforderlichen Angaben zu machen und auf Verlangen der Zulassungsstelle die zur Überprüfung erforderlichen Unterlagen vorzulegen, wobei Umweltgutachterorganisationen auf Anforderung durch die Zulassungsstelle auch die zur Überprüfung der bei ihnen angestellten Umweltgutachter und Inhaber von Fachkenntnisbescheinigungen erforderlichen Unterlagen vorzulegen haben und
+
+5. bei der Überprüfung von Organisationen neben den an den einzelnen Standorten der Organisation geltenden Rechtsvorschriften auch die hierzu ergangenen amtlich veröffentlichten Verwaltungsvorschriften des Bundes und der Länder zu berücksichtigen.
 
 (7) Umweltgutachter und Inhaber von Fachkenntnisbescheinigungen sind verpflichtet, sich fortzubilden.
 
@@ -320,43 +406,51 @@ e)
 
 (9) Der Aufsicht nach diesem Gesetz unterliegen Umweltgutachter oder Umweltgutachterorganisationen auch, soweit sie auf Grund ihrer Zulassung als Umweltgutachter oder Umweltgutachterorganisation befugt sind, Tätigkeiten auf Grund anderer rechtlicher Regelungen auszuüben. Dieser Paragraf gilt bei der Ausübung von Tätigkeiten durch Umweltgutachter oder Umweltgutachterorganisationen auf Grund anderer rechtlicher Regelungen entsprechend.
 
+(10) Die Zulassungsstelle kann die Verwendung bestimmter elektronischer Formulare und Eingabemasken vorschreiben.
+
 ### § 16 — Anordnung, Untersagung
 
 (1) Zur Erfüllung der Anforderungen und Pflichten nach der Verordnung (EG) Nr. 1221/2009, nach diesem Gesetz, nach den auf Grund dieses Gesetzes erlassenen Rechtsverordnungen und bei Tätigkeiten auf Grund anderer rechtlicher Regelungen im Sinne von § 15 Absatz 9 kann die Zulassungsstelle die erforderlichen Maßnahmen gegenüber Umweltgutachtern, Umweltgutachterorganisationen und Inhabern von Fachkenntnisbescheinigungen treffen.
 
-(2) Die Zulassungsstelle kann insbesondere die Fortführung gutachterlicher Tätigkeiten ganz oder teilweise vorläufig untersagen, wenn Umweltgutachter, Umweltgutachterorganisationen und Inhaber von Fachkenntnisbescheinigungen Die Untersagung hat zu unterbleiben oder ist wieder aufzuheben, sobald die Pflichten und Anordnungen nach Satz 1 erfüllt sind oder bei nachträglicher Unmöglichkeit keine Wiederholungsgefahr eines Rechtsverstoßes besteht.
+(2) Die Zulassungsstelle kann insbesondere die Fortführung gutachterlicher Tätigkeiten ganz oder teilweise vorläufig untersagen, wenn Umweltgutachter, Umweltgutachterorganisationen und Inhaber von Fachkenntnisbescheinigungen
 
-1.
+1. unter Verstoß gegen die Pflichten nach Artikel 4 Absatz 5 und Artikel 25 Absatz 8, jeweils in Verbindung mit Artikel 18 und 19, der Verordnung (EG) Nr. 1221/2009 eine Umwelterklärung mit unzutreffenden Angaben und Beurteilungen, insbesondere hinsichtlich der Einhaltung der an einem Standort einer Organisation geltenden Umweltvorschriften, validiert haben,
 
-2.
+2. die Pflichten nach § 15 Abs. 6 und 7 nicht ordnungsgemäß erfüllt haben oder
 
-3.
+3. eine vollziehbare Anordnung der Zulassungsstelle nicht befolgt haben.
+
+Die Untersagung der Fortführung gutachterlicher Tätigkeiten kann mit einer Aussetzung des Eintrags in das Zulassungsregister nach § 14 verbunden werden. Die Untersagung hat zu unterbleiben oder ist wieder aufzuheben, sobald die Pflichten und Anordnungen nach Satz 1 erfüllt sind oder bei nachträglicher Unmöglichkeit keine Wiederholungsgefahr eines Rechtsverstoßes besteht.
 
 ### § 17 — Rücknahme und Widerruf von Zulassung und Fachkenntnisbescheinigung
 
 (1) Zulassung und Fachkenntnisbescheinigung sind mit Wirkung für die Zukunft zurückzunehmen, wenn nachträglich Tatsachen bekannt werden, bei deren Kenntnis die Zulassung oder die Erteilung der Fachkenntnisbescheinigung hätte versagt werden müssen.
 
-(2) Zulassung und Fachkenntnisbescheinigung sind zu widerrufen, wenn Eine Zulassung oder Fachkenntnisbescheinigung wird abweichend von Satz 1 Nummer 1 Buchstabe a nicht widerrufen, wenn der Umweltgutachter oder Inhaber einer Fachkenntnisbescheinigung nur vorübergehend Angestellter einer juristischen Person des öffentlichen Rechts ist; der Umweltgutachter oder Inhaber einer Fachkenntnisbescheinigung darf jedoch keine gutachterlichen Tätigkeiten auf der Grundlage seiner Zulassung oder Fachkenntnisbescheinigung ausüben, es sei denn, die Zulassungsstelle gestattet es. Die Zulassungsstelle kann im Falle des Satzes 2 die Ausübung gutachterlicher Tätigkeiten auf Antrag des Umweltgutachters oder Inhabers einer Fachkenntnisbescheinigung gestatten, wenn sie sich davon überzeugt hat, dass der Umweltgutachter oder Inhaber der Fachkenntnisbescheinigung weiterhin die erforderliche Unabhängigkeit nach § 6 Absatz 1 besitzt. Die Zulassung ist teilweise zu widerrufen, soweit die Voraussetzungen des § 9 Abs. 1 Satz 2 und des § 10 Abs. 1 Satz 1 Nummer 2 weggefallen und innerhalb einer von der Zulassungsstelle zu setzenden Frist nicht wiederhergestellt sind.
+(2) Zulassung und Fachkenntnisbescheinigung sind zu widerrufen, wenn
 
-1.
+1. der Umweltgutachter oder der Inhaber einer Fachkenntnisbescheinigung
 
-a)
+a) eine Tätigkeit im Sinne des § 6 Abs. 2 Nr. 1 aufgenommen und innerhalb einer von der Zulassungsstelle zu setzenden Frist nicht aufgegeben hat,
 
-b)
+b) infolge strafgerichtlicher Verurteilung die Fähigkeit zur Bekleidung öffentlicher Ämter verloren hat (§ 5 Abs. 2 Nr. 3),
 
-c)
+c) aus gesundheitlichen Gründen nicht nur vorübergehend unfähig geworden ist, gutachterliche Tätigkeiten ordnungsgemäß auszuführen (§ 5 Abs. 2 Nr. 5),
 
-2.
+2. die Umweltgutachterorganisation die Anforderungen nach § 10 Absatz 1 Satz 1 Nummer 1 nicht mehr erfüllt und innerhalb einer von der Zulassungsstelle zu setzenden Frist einen gesetzmäßigen Zustand nicht herbeigeführt hat.
 
-(3) Die Drittlandszulassung ist zu widerrufen, soweit eine nach § 9 Absatz 1 Satz 1 und 2 einem Umweltgutachter oder eine nach § 10 Absatz 2 Satz 1 in Verbindung mit Absatz 1 Satz 1 einer Umweltgutachterorganisation erteilte Zulassung widerrufen wurde. Sie ist ferner zu widerrufen, wenn im Falle des Umweltgutachters die Voraussetzungen des § 7 Absatz 4 in Verbindung mit Artikel 22 Absatz 2 der Verordnung (EG) Nr. 1221/2009 oder im Falle der Umweltgutachterorganisation die Voraussetzungen des § 10 Absatz 1 Satz 2 weggefallen und innerhalb einer von der Zulassungsstelle zu setzenden Frist nicht wiederhergestellt sind. Darüber hinaus ist die Drittlandszulassung eines Umweltgutachters oder einer Umweltgutachterorganisation zu widerrufen, wenn die Voraussetzungen des Artikels 22 Absatz 3 der Verordnung (EG) Nr. 1221/2009 weggefallen und innerhalb einer von der Zulassungsstelle zu setzenden Frist nicht wiederhergestellt sind.
+Eine Zulassung oder Fachkenntnisbescheinigung wird abweichend von Satz 1 Nummer 1 Buchstabe a nicht widerrufen, wenn der Umweltgutachter oder Inhaber einer Fachkenntnisbescheinigung nur vorübergehend als Beamter oder Angestellter einer juristischen Person des öffentlichen Rechts umwelt-, arbeits- oder gewerberechtliche Vollzugsaufgaben gegenüber Organisationen wahrnimmt oder für Registrierungsaufgaben im Sinne des Artikels 12 Absatz 2 und 3 der Verordnung (EG) Nr. 1221/2009 zuständig ist. Der Umweltgutachter oder Inhaber einer Fachkenntnisbescheinigung darf jedoch keine gutachterlichen Tätigkeiten auf der Grundlage seiner Zulassung oder Fachkenntnisbescheinigung ausüben, es sei denn, die Zulassungsstelle gestattet es. Die erste Begutachtung nach Beendigung der vorübergehenden Tätigkeit gemäß Satz 2 wird im Rahmen einer Überprüfung gemäß § 15 Absatz 2 begleitet. Die Zulassungsstelle kann im Fall des Satzes 2 die Ausübung gutachterlicher Tätigkeiten auf Antrag des Umweltgutachters oder Inhabers einer Fachkenntnisbescheinigung gestatten, wenn sie sich davon überzeugt hat, dass der Umweltgutachter oder Inhaber der Fachkenntnisbescheinigung weiterhin die erforderliche Unabhängigkeit nach § 6 Absatz 1 besitzt. Die Pflichten nach § 15 Absatz 6 und 7 bestehen in diesem Fall fort. Die Zulassung ist zu widerrufen, soweit die Voraussetzungen des § 9 Absatz 1 Satz 2 und des § 10 Absatz 1 Satz 1 Nummer 2 weggefallen und innerhalb einer von der Zulassungsstelle zu setzenden Frist nicht wiederhergestellt sind.
 
-(4) Zulassung und Fachkenntnisbescheinigung können, außer nach den Vorschriften des Verwaltungsverfahrensgesetzes, widerrufen werden, wenn
+(3) Das Ruhen der Zulassung kann durch die Zulassungsstelle auf schriftlichen oder elektronischen Antrag genehmigt werden, wenn der Antragsteller die Tätigkeit als Umweltgutachter für einen befristeten Zeitraum, der fünf Jahre ab Genehmigung des Ruhens nicht übersteigt, vollständig aufgibt. Der Eintrag im Zulassungsregister nach § 14 wird ausgesetzt. Die Zulassung erlischt, wenn der Umweltgutachter nicht innerhalb von fünf Jahren nach Genehmigung des Ruhens der Zulassung die Beendigung des Ruhens bei der Zulassungsstelle schriftlich oder elektronisch beantragt. Zur Beendigung des Ruhens ist die Teilnahme an einer Fortbildungsmaßnahme über Neuerungen im Umweltrecht nachzuweisen und das Vorliegen der Anforderungen nach § 4 Absatz 1 Satz 2 und den §§ 5 und 6 zu überprüfen. Der Antrag ist abzulehnen und die Zulassung zu widerrufen, wenn die für die Wiederaufnahme der gutachterlichen Tätigkeiten beizubringenden Nachweise nicht innerhalb einer von der Zulassungsstelle zu setzenden Frist, die drei Monate nicht unterschreiten darf, vorgelegt werden. Die erste Begutachtung nach dem Ende des Ruhens der Zulassung gemäß Satz 1 wird im Rahmen einer Überprüfung gemäß § 15 Absatz 2 begleitet.
 
-1.
+(4) Die Drittlandszulassung ist zu widerrufen, soweit eine nach § 9 Absatz 1 Satz 1 und 2 einem Umweltgutachter oder eine nach § 10 Absatz 2 Satz 1 in Verbindung mit Absatz 1 Satz 1 einer Umweltgutachterorganisation erteilte Zulassung widerrufen wurde. Sie ist ferner zu widerrufen, wenn im Falle des Umweltgutachters die Voraussetzungen des § 7 Absatz 4 in Verbindung mit Artikel 22 Absatz 2 der Verordnung (EG) Nr. 1221/2009 oder im Falle der Umweltgutachterorganisation die Voraussetzungen des § 10 Absatz 1 Satz 2 weggefallen und innerhalb einer von der Zulassungsstelle zu setzenden Frist nicht wiederhergestellt sind. Darüber hinaus ist die Drittlandszulassung eines Umweltgutachters oder einer Umweltgutachterorganisation zu widerrufen, wenn die Voraussetzungen des Artikels 22 Absatz 3 der Verordnung (EG) Nr. 1221/2009 weggefallen und innerhalb einer von der Zulassungsstelle zu setzenden Frist nicht wiederhergestellt sind.
 
-2.
+(5) Zulassung und Fachkenntnisbescheinigung können, außer nach den Vorschriften des Verwaltungsverfahrensgesetzes, widerrufen werden, wenn
 
-3.
+1. der Umweltgutachter keine zustellungsfähige Anschrift im Bundesgebiet angegeben hat (§ 4 Abs. 3),
+
+2. bei der Durchführung von Begutachtungsaufträgen im Einzelfall ein Abhängigkeitsverhältnis zum auftraggebenden Unternehmen oder zum Betriebsprüfer des Standortes oder Weisungsverhältnisse im Sinne des § 6 Abs. 2 Nr. 2 zwischen den begutachtenden Personen bestanden und die Gefahr der Wiederholung gegeben ist oder
+
+3. vollziehbare Anordnungen der Zulassungsstelle im Rahmen der Aufsicht nicht befolgt werden.
 
 ### § 18 — Umweltgutachter und Umweltgutachterorganisationen aus anderen Mitgliedstaaten der Europäischen Union
 
@@ -382,49 +476,55 @@ Die Bundesregierung kann nach Anhörung des Umweltgutachterausschusses durch Rec
 
 ### § 21 — Aufgaben des Umweltgutachterausschusses
 
-(1) Beim Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit wird ein Umweltgutachterausschuss gebildet. Der Umweltgutachterausschuss hat die Aufgabe, Die Richtlinien nach Satz 2 Nr. 1 sind vom Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit im Bundesanzeiger zu veröffentlichen.
+(1) Beim Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit wird ein Umweltgutachterausschuss gebildet. Der Umweltgutachterausschuss hat die Aufgabe,
 
-1.
+1. Richtlinien für die Auslegung und Anwendung der §§ 4 bis 18 und der auf Grund dieser Rechtsvorschriften ergangenen Rechtsverordnungen zu erlassen,
 
-2.
+2. eine Prüferliste für die Besetzung der Prüfungsausschüsse der Zulassungsstelle zu führen,
 
-3.
+3. Empfehlungen für die Benennung von Sachverständigen durch die Widerspruchsbehörde auszusprechen,
 
-4.
+4. das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit in allen Zulassungs- und Aufsichtsangelegenheiten zu beraten,
 
-5.
+5. die Verbreitung von EMAS zu fördern.
 
-(2) Der Umweltgutachterausschuss erhält von der Zulassungsstelle halbjährlich einen Bericht über Umfang, Inhalt und Probleme der Zulassungs- und Aufsichtstätigkeit. Insbesondere ist zu berichten über Der Umweltgutachterausschuss kann von der Zulassungsstelle Berichte zu besonderen Fragen anfordern.
+Die Richtlinien nach Satz 2 Nr. 1 sind vom Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit im Bundesanzeiger zu veröffentlichen.
 
-1.
+(2) Der Umweltgutachterausschuss erhält von der Zulassungsstelle halbjährlich einen Bericht über Umfang, Inhalt und Probleme der Zulassungs- und Aufsichtstätigkeit. Insbesondere ist zu berichten über
 
-2.
+1. die getroffenen Aufsichtsmaßnahmen,
 
-3.
+2. die Praktikabilität und den Anpassungsbedarf erlassener Richtlinien nach Absatz 1 Satz 2 Nr. 1 und
+
+3. den Regelungsbedarf durch neue Richtlinien nach Absatz 1 Satz 2 Nr. 1.
+
+Der Umweltgutachterausschuss kann von der Zulassungsstelle Berichte zu besonderen Fragen anfordern.
 
 ### § 22 — Mitglieder des Umweltgutachterausschusses
 
-(1) Mitglieder des Umweltgutachterausschusses sind Sie unterliegen keinen Weisungen und sind ehrenamtlich tätig. Die Vorschriften der §§ 83 und 84 des Verwaltungsverfahrensgesetzes sind anzuwenden.
+(1) Mitglieder des Umweltgutachterausschusses sind
 
--
+1. sechs Vertreter der Unternehmen oder ihrer Organisationen und zwei Vertreter der EMAS-registrierten, zivilgesellschaftlichen Organisationen, öffentlichen Einrichtungen oder Religionsgemeinschaften,
 
--
+2. vier Vertreter der Umweltgutachter oder ihrer Organisationen,
 
--
+3. zwei Vertreter der Umweltverwaltung des Bundes,
 
--
+4. ein Vertreter der Wirtschaftsverwaltung des Bundes,
 
--
+5. vier Vertreter der Umweltverwaltung der Länder,
 
--
+6. zwei Vertreter der Wirtschaftsverwaltung der Länder,
 
--
+7. drei Vertreter der Gewerkschaften,
 
--
+8. drei Vertreter der Umweltverbände.
 
-(2) Die Mitglieder des Umweltgutachterausschusses müssen in Angelegenheiten des betrieblichen Umweltschutzes über gründliche Fachkenntnisse und mindestens dreijährige praktische Erfahrungen verfügen.
+Sie unterliegen keinen Weisungen und sind ehrenamtlich tätig. Die Vorschriften der §§ 83 und 84 des Verwaltungsverfahrensgesetzes sind anzuwenden.
 
-(3) Das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit beruft die Mitglieder des Umweltgutachterausschusses und für jedes Mitglied einen Stellvertreter für die Dauer von drei Jahren auf Vorschlag der Bundesdachverbände der Wirtschaft, der freien Berufe im Einvernehmen mit den Organisationen der Umweltgutachter, der Gewerkschaften und der Umweltverbände sowie der zuständigen obersten Bundes- und Landesbehörden. Für die Stellvertreter gelten die Absätze 1 und 2 entsprechend.
+(2) Die Mitglieder des Umweltgutachterausschusses müssen in Angelegenheiten des betrieblichen Umweltschutzes über gründliche Fachkenntnisse verfügen. Mitglieder der Gruppen der Unternehmen, Gewerkschaften und Umweltverbände haben zudem mindestens dreijährige praktische Erfahrungen im Umweltmanagement vorzuweisen.
+
+(3) Das Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit beruft die Mitglieder des Umweltgutachterausschusses und für jedes Mitglied einen Stellvertreter für die Dauer von drei Jahren. Für die Stellvertreter gelten die Absätze 1 und 2 entsprechend. Die Stellvertreter einer Gruppe können jederzeit ein beliebiges Mitglied ihrer Gruppe vertreten.
 
 (4) Ein Mitglied wird höchstens zweimal in Folge für den Umweltgutachterausschuss berufen. Anschließend muss vor einer erneuten Berufung eine Unterbrechung von mindestens einer Berufungsperiode liegen.
 
@@ -436,11 +536,11 @@ Die Bundesregierung kann nach Anhörung des Umweltgutachterausschusses durch Rec
 
 (3) Der Umweltgutachterausschuss beschließt
 
-1.
+1. in Angelegenheiten nach § 21 Abs. 1 Satz 2 Nr. 1 und 2 mit der Mehrheit von zwei Dritteln der gesetzlichen Mitgliederzahl,
 
-2.
+2. in Angelegenheiten der Geschäftsordnung mit der Mehrheit der gesetzlichen Mitgliederzahl und
 
-3.
+3. in sonstigen Fällen mit der Mehrheit der anwesenden Mitglieder.
 
 (4) An den Sitzungen des Umweltgutachterausschusses, einschließlich der Beratung und Beschlussfassung, können einzelne oder alle Mitglieder auch im Wege elektronischer Kommunikation teilnehmen. Einzelheiten, insbesondere zur Durchführung elektronischer Abstimmungen und zur Dokumentation, können in der Geschäftsordnung festgelegt werden.
 
@@ -508,11 +608,15 @@ Auf die Schadensersatzpflicht von Personen, die fahrlässig gehandelt haben, fin
 
 ### § 33 — Registrierung im EMAS-Register
 
-(1) Die für eine Registrierung im EMAS-Register nach Artikel 13 bis 15 der Verordnung (EG) Nr. 1221/2009 erforderliche Glaubhaftmachung, dass die Organisation alle Bedingungen der Verordnung (EG) Nr. 1221/2009 erfüllt, ist insbesondere dann nicht gegeben, wenn Zur Glaubhaftmachung im Sinne des Satzes 1 ist es nicht erforderlich, dass die Personen, die die Umwelterklärung validiert haben, bei demselben Umweltgutachter oder derselben Umweltgutachterorganisation angestellt sind; Umweltgutachter und Umweltgutachterorganisationen können auch auf Grund gesonderter Vereinbarungen, die nur für einzelne Begutachtungsaufträge geschlossen werden, zusammenwirken (Fallkooperation).
+(1) Die für eine Registrierung im EMAS-Register nach Artikel 13 bis 15 der Verordnung (EG) Nr. 1221/2009 erforderliche Glaubhaftmachung, dass die Organisation alle Bedingungen der Verordnung (EG) Nr. 1221/2009 erfüllt, ist insbesondere dann nicht gegeben, wenn
 
-1.
+1. die Umwelterklärung nicht von einem zugelassenen Umweltgutachter oder einer zugelassenen Umweltgutachterorganisation validiert worden ist oder
 
-2.
+2. die Personen, die die Validierung der Umwelterklärung mitgezeichnet haben, nach dem Inhalt ihrer Zulassung oder Fachkenntnisbescheinigung insgesamt nicht über die Fachkunde verfügen, die zur Begutachtung der geprüften Organisation erforderlich ist, oder
+
+3. die Umwelterklärung nicht frei zugänglich und einfach auffindbar in gedruckter Form oder im Internet veröffentlicht wird.
+
+Zur Glaubhaftmachung im Sinne des Satzes 1 ist es nicht erforderlich, dass die Personen, die die Umwelterklärung validiert haben, bei demselben Umweltgutachter oder derselben Umweltgutachterorganisation angestellt sind; Umweltgutachter und Umweltgutachterorganisationen können auch auf Grund gesonderter Vereinbarungen, die nur für einzelne Begutachtungsaufträge geschlossen werden, zusammenwirken (Fallkooperation).
 
 (2) Im Falle einer Sammelregistrierung gemäß Artikel 3 Absatz 2 in Verbindung mit Artikel 13 der Verordnung (EG) Nr. 1221/2009 ist eine Organisation unter Auflistung aller ihrer an EMAS teilnehmenden Standorte in das Register einzutragen.
 
@@ -532,13 +636,15 @@ Auf die Schadensersatzpflicht von Personen, die fahrlässig gehandelt haben, fin
 
 (3) Wird der Register führenden Stelle eine vollständige Umwelterklärung nach Artikel 6 Absatz 1 Buchstabe c der Verordnung (EG) Nr. 1221/2009 vorgelegt, prüft sie, ob ihr Informationen nach Absatz 1 oder Anhaltspunkte nach Absatz 2 dieses Gesetzes vorliegen.
 
-(4) Bevor die Register führende Stelle die Eintragung einer Organisation ist der betroffenen Organisation und, im Falle der Nummer 2, der für den betroffenen Standort zuständigen Umweltbehörde nach Maßgabe des Artikels 15 Absatz 1 Satz 1 und Absatz 6 der Verordnung (EG) Nr. 1221/2009 Gelegenheit zur Stellungnahme zu geben. Bestreitet die Organisation mit vertretbaren Gründen das Vorliegen von Verstößen im Sinne des Satzes 1 Nr. 1 bis 3 und macht sie glaubhaft, dass die Streichung oder vorübergehende Aufhebung der Eintragung zu erheblichen wirtschaftlichen oder sonstigen Nachteilen für die Organisation führen würde, so darf die Streichung oder vorübergehende Aufhebung der Eintragung erst erfolgen, wenn wegen der Verstöße im Sinne des Satzes 1 Nr. 1 bis 3 ein vollziehbarer Verwaltungsakt, ein rechtskräftiger Bußgeldbescheid oder eine rechtskräftige strafgerichtliche Verurteilung vorliegt. Die Register führende Stelle unterrichtet die Leitung der Organisation gemäß Artikel 15 Absatz 8 und 9 der Verordnung (EG) Nr. 1221/2009 über die Gründe für die ergriffenen Maßnahmen und die mit der zuständigen Umweltbehörde geführten Gespräche.
+(4) Bevor die Register führende Stelle die Eintragung einer Organisation
 
-1.
+1. auf Grund des Artikels 15 Absatz 1 oder Absatz 3 der Verordnung (EG) Nr. 1221/2009 wegen nachträglicher Nichterfüllung der einschlägigen Anforderungen am Standort vorübergehend aufhebt oder streicht oder
 
-2.
+2. auf Grund des Artikels 15 Absatz 4 der Verordnung (EG) Nr. 1221/2009 wegen eines Verstoßes gegen an einem Standort geltende Umweltvorschriften vorübergehend aufhebt oder streicht oder
 
-3.
+3. auf Grund des Artikels 15 Absatz 2 oder Absatz 7 der Verordnung (EG) Nr. 1221/2009 wegen nicht ausreichend gründlicher Durchführung der gutachterlichen Tätigkeit des Umweltgutachters vorübergehend aufhebt,
+
+ist der betroffenen Organisation und, im Falle der Nummer 2, der für den betroffenen Standort zuständigen Umweltbehörde nach Maßgabe des Artikels 15 Absatz 1 Satz 1 und Absatz 6 der Verordnung (EG) Nr. 1221/2009 Gelegenheit zur Stellungnahme zu geben. Bestreitet die Organisation mit vertretbaren Gründen das Vorliegen von Verstößen im Sinne des Satzes 1 Nr. 1 bis 3 und macht sie glaubhaft, dass die Streichung oder vorübergehende Aufhebung der Eintragung zu erheblichen wirtschaftlichen oder sonstigen Nachteilen für die Organisation führen würde, so darf die Streichung oder vorübergehende Aufhebung der Eintragung erst erfolgen, wenn wegen der Verstöße im Sinne des Satzes 1 Nr. 1 bis 3 ein vollziehbarer Verwaltungsakt, ein rechtskräftiger Bußgeldbescheid oder eine rechtskräftige strafgerichtliche Verurteilung vorliegt. Die Register führende Stelle unterrichtet die Leitung der Organisation gemäß Artikel 15 Absatz 8 und 9 der Verordnung (EG) Nr. 1221/2009 über die Gründe für die ergriffenen Maßnahmen und die mit der zuständigen Umweltbehörde geführten Gespräche.
 
 (5) Die Registrierung einer Organisation mit mehreren Standorten wird ausgesetzt oder gestrichen, wenn einer oder mehrere Standorte die Voraussetzungen gemäß Artikel 15 Absatz 1 Satz 2, Absatz 2, 3 oder Absatz 4 der Verordnung (EG) Nr. 1221/2009 nicht mehr erfüllt.
 
@@ -564,33 +670,33 @@ Auf die Schadensersatzpflicht von Personen, die fahrlässig gehandelt haben, fin
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1.
+1. entgegen § 4 Abs. 3 eine Angabe nicht, nicht richtig oder nicht rechtzeitig macht,
 
-2.
+2. entgegen § 4 Abs. 4 Satz 2 in Verbindung mit Satz 1 die dort genannte Berufsbezeichnung führt,
 
-3.
+3. entgegen § 10 Abs. 5 Satz 2 in Verbindung mit Satz 1 die dort genannte Bezeichnung in die Firma oder den Namen aufnimmt,
 
-4.
+4. entgegen § 15 Abs. 6 Nr. 1 eine Zweitschrift nicht oder nicht für die vorgeschriebene Dauer aufbewahrt,
 
-5.
+5. entgegen § 15 Abs. 6 Nr. 2 die Zulassungsstelle nicht oder nicht rechtzeitig unterrichtet,
 
-6.
+6. entgegen § 15 Abs. 6 Nr. 4 eine Unterlage nicht oder nicht rechtzeitig vorlegt,
 
-7.
+7. einer vollziehbaren Anordnung nach § 15 Abs. 4 oder nach § 16 Abs. 1, auch in Verbindung mit § 18 Abs. 2 Satz 3, zuwiderhandelt,
 
-8.
+8. entgegen § 18 Abs. 1 Satz 1 eine Anzeige nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet,
 
-9.
+9. entgegen § 19 eine Umwelterklärung validiert oder eine Validierung oder Erklärung mitzeichnet,
 
-10.
+10. einer Rechtsverordnung nach § 20 oder nach § 35 Absatz 2 oder einer auf Grund einer solchen Rechtsverordnung ergangenen vollziehbaren Anordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
 
-11.
+11. entgegen Artikel 10 Absatz 1 der Verordnung (EG) Nr. 1221/2009 des Europäischen Parlaments und des Rates vom 25. November 2009 über die freiwillige Teilnahme von Organisationen an einem Gemeinschaftssystem für Umweltmanagement und Umweltbetriebsprüfung und zur Aufhebung der Verordnung (EG) Nr. 761/2001, sowie der Beschlüsse der Kommission 2001/681/EG und 2006/193/EG (ABl. L 342 vom 22.12.2009, S. 1) das EMAS-Zeichen verwendet, obwohl er oder sie keine gültige Eintragung in das EMAS-Register besitzt,
 
-12.
+12. entgegen Artikel 19 Absatz 2 oder Artikel 25 Absatz 8 der Verordnung (EG) Nr. 1221/2009, jeweils auch in Verbindung mit § 8 Absatz 2 Satz 3, eine dort genannte Information oder Umwelterklärung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig validiert,
 
-12a.
+12a. entgegen Artikel 25 Absatz 9 der Verordnung (EG) Nr. 1221/2009, auch in Verbindung mit § 8 Absatz 2 Satz 3, eine dort genannte Erklärung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig ausstellt, oder
 
-13.
+13. einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Gemeinschaften oder der Europäischen Union im Anwendungsbereich dieses Gesetzes zuwiderhandelt, soweit eine nach Anhörung des Umweltgutachterausschusses erlassene Rechtsverordnung nach Absatz 2 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
 
 (2) Das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit wird ermächtigt, soweit dies zur Durchsetzung der Rechtsakte der Europäischen Gemeinschaften oder der Europäischen Union erforderlich ist, durch Rechtsverordnung ohne Zustimmung des Bundesrates die Tatbestände zu bezeichnen, die als Ordnungswidrigkeiten gemäß Absatz 1 Nr. 13 geahndet werden können.
 

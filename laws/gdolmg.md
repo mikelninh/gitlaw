@@ -3,6 +3,7 @@
 **Abkürzung:** GDolmG
 **Ausfertigungsdatum:** 2019-12-10
 **Stand:** Zuletzt geändert durch Art. 35 G v. 8.12.2025 I Nr. 319
+**Hinweis:** Mittelbare Änderung durch Art. 8 G v. 7.11.2022 I 1982 ist berücksichtigt; Das G tritt gem. Art. 10 G v. 10.12.2019 I 2121 am 1.7.2021 in Kraft. Das Inkrafttreten dieses G ist durch Art. 10 G v. 10.12.2019 I 2121 idF d. Art. 26 G v 25.6.2021 I 2099 u. d. Art. 8 Nr. 2 G v. 7.11.2022 I 1982 auf den 1.1.2023 verschoben worden. Abweichend hiervon tritt § 2 Abs. 2 gem. Art. 10 G v. 10.12.2019 I 2121 idF d. Art. 8 Nr. 2 G v. 7.11.2022 I 1982 am 5.12.2022 in Kraft.
 
 ---
 
@@ -19,6 +20,8 @@ Dolmetscher, die nach § 185 oder § 186 des Gerichtsverfassungsgesetzes, jeweil
 2. im Übrigen das Kammergericht Berlin.
 
 (2) Die Landesregierungen werden ermächtigt, die Zuständigkeit nach Absatz 1 durch Rechtsverordnung abweichend zu regeln. Die Landesregierungen können die Ermächtigungen auf die Landesjustizverwaltungen übertragen.
+
+> (+++ § 2 Abs. 1: Inkraft gem. Art. 10 G v. 10.12.2019 I 2121 idF d. Art. 26 G v. 25.6.2021 I 2099 u. d. Art. 8 Nr. 2 G v. 19.11.2022 I 1982 mWv 1.1.2023 +++) (+++ § 2 Abs. 2: Inkraft gem. Art. 10 G v. 10.12.2019 I 2121 idF d. Art. 26 G v. 25.6.2021 I 2099 u. d. Art. 8 Nr. 2 G v. 19.11.2022 I 1982 mWv 5.12.2022 +++)
 
 ### § 3 — Antrag auf allgemeine Beeidigung
 
@@ -41,6 +44,8 @@ Dolmetscher, die nach § 185 oder § 186 des Gerichtsverfassungsgesetzes, jeweil
 1. im Inland die Dolmetscherprüfung eines staatlichen oder staatlich anerkannten Prüfungsamtes oder eine andere staatliche oder staatlich anerkannte Prüfung für den Dolmetscherberuf bestanden hat oder
 
 2. im Ausland eine Prüfung bestanden hat, die von einer zuständigen deutschen Stelle als gleichwertig mit einer Prüfung nach Nummer 1 anerkannt wurde.
+
+Die Grundkenntnisse der deutschen Rechtssprache können auch durch eine Prüfung nach Satz 1 Nummer 1 und 2 nachgewiesen werden.
 
 (3) Dem Antrag auf allgemeine Beeidigung sind die erforderlichen Unterlagen beizufügen, insbesondere
 

@@ -3,6 +3,7 @@
 **Abkürzung:** RheinSchPEV 1994
 **Ausfertigungsdatum:** 1994-12-19
 **Stand:** Zuletzt geändert durch Art. 2 V v. 5.4.2023 II Nr. 105
+**Hinweis:** Änderung durch Art. 2 V v. 16.5.2023 II Nr. 141 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet; Änderung durch Art. 2 V v. 11.3.2024 II Nr. 97 mWv 21.3.2024 u. 1.6.2024 noch nicht berücksichtigt; Änderung durch Art. 3 V v. 17.12.2024 II Nr. 508 mWv 1.1.2025 noch nicht berücksichtigt; Berichtigung v. 5.9.2023 II Nr. 271 ist berücksichtigt
 
 ---
 
@@ -36,9 +37,25 @@ Auf Grund
 
 (2) Die Generaldirektion Wasserstraßen und Schifffahrt wird ermächtigt,
 
-1. durch Rechtsverordnunga)zur Umsetzung einer Anordnung der Zentralkommission für die Rheinschifffahrt nach § 1.22a der Anlageaa)in dringenden Fällen oderbb)zu Versuchszwecken oder zur Zulassung einer technischen Neuerung, durch die jeweils die Sicherheit und Leichtigkeit des Schiffsverkehrs nicht beeinträchtigt wirdeine von der Anlage abweichende Regelung vorübergehend bis zur Dauer von drei Jahren zu treffen oderb)für öffentliche Zwecke Ausnahmen von § 10.01 Nummer 2 der Anlage zu bestimmen oder zur Umsetzung einer Anordnung der Zentralkommission für die Rheinschifffahrt nach § 1.22a der Anlage aa)in dringenden Fällen oderbb)zu Versuchszwecken oder zur Zulassung einer technischen Neuerung, durch die jeweils die Sicherheit und Leichtigkeit des Schiffsverkehrs nicht beeinträchtigt wird in dringenden Fällen oder zu Versuchszwecken oder zur Zulassung einer technischen Neuerung, durch die jeweils die Sicherheit und Leichtigkeit des Schiffsverkehrs nicht beeinträchtigt wird eine von der Anlage abweichende Regelung vorübergehend bis zur Dauer von drei Jahren zu treffen oder für öffentliche Zwecke Ausnahmen von § 10.01 Nummer 2 der Anlage zu bestimmen oder
+1. durch Rechtsverordnung
 
-2. durch Verwaltungsakta)Abweichungen von der Anlage zu erlauben, um eine Empfehlung der Zentralkommission für die Rheinschifffahrt nach § 1.26 Nummer 2 Satz 1, auch in Verbindung mit Satz 2, der Anlage für ein Fahrzeug, bei dem Aufgaben der Besatzung automatisiert wahrgenommen werden, oder für ein ferngesteuertes Fahrzeug umzusetzen, oderb)eine Abweichung im Sinne der Nummer 1 Buchstabe a oder eine Ausnahme im Sinne der Nummer 1 Buchstabe b zuzulassen, soweit es dieser nur im Einzelfall bedarf. Abweichungen von der Anlage zu erlauben, um eine Empfehlung der Zentralkommission für die Rheinschifffahrt nach § 1.26 Nummer 2 Satz 1, auch in Verbindung mit Satz 2, der Anlage für ein Fahrzeug, bei dem Aufgaben der Besatzung automatisiert wahrgenommen werden, oder für ein ferngesteuertes Fahrzeug umzusetzen, oder eine Abweichung im Sinne der Nummer 1 Buchstabe a oder eine Ausnahme im Sinne der Nummer 1 Buchstabe b zuzulassen, soweit es dieser nur im Einzelfall bedarf.
+a) zur Umsetzung einer Anordnung der Zentralkommission für die Rheinschifffahrt nach § 1.22a der Anlage
+
+aa) in dringenden Fällen oder
+
+bb) zu Versuchszwecken oder zur Zulassung einer technischen Neuerung, durch die jeweils die Sicherheit und Leichtigkeit des Schiffsverkehrs nicht beeinträchtigt wird
+
+eine von der Anlage abweichende Regelung vorübergehend bis zur Dauer von drei Jahren zu treffen oder
+
+b) für öffentliche Zwecke Ausnahmen von § 10.01 Nummer 2 der Anlage zu bestimmen oder
+
+2. durch Verwaltungsakt
+
+a) Abweichungen von der Anlage zu erlauben, um eine Empfehlung der Zentralkommission für die Rheinschifffahrt nach § 1.26 Nummer 2 Satz 1, auch in Verbindung mit Satz 2, der Anlage für ein Fahrzeug, bei dem Aufgaben der Besatzung automatisiert wahrgenommen werden, oder für ein ferngesteuertes Fahrzeug umzusetzen, oder
+
+b) eine Abweichung im Sinne der Nummer 1 Buchstabe a oder eine Ausnahme im Sinne der Nummer 1 Buchstabe b zuzulassen, soweit es dieser nur im Einzelfall bedarf.
+
+Ein Verwaltungsakt nach Satz 1 Nummer 2 kann – auch nachträglich – mit Nebenbestimmungen versehen werden.
 
 (3) Zuständige Behörde für die Zulassung von Baumustern der Radargeräte, der Geräte zur Anzeige der Wendegeschwindigkeit und der Inland ECDIS Geräte nach § 4.06 Nr. 1 Buchstabe a der Anlage ist die vom Bundesministerium für Verkehr und digitale Infrastruktur im Verkehrsblatt oder Bundesanzeiger bekanntgemachte Stelle.
 
@@ -65,6 +82,8 @@ Fahrzeuge der Wasserstraßen- und Schifffahrtsverwaltung des Bundes, der Wassers
 1. einer vollziehbaren Auflage nach § 1.21 Nr. 1 Satz 3, § 1.25, § 7.01 Nr. 3 oder § 11.01 Nummer 2 oder Nummer 4 Satz 3 der Rheinschiffahrtspolizeiverordnung, auch in Verbindung mit Artikel 2 Abs. 9, oder
 
 2. einer mit einer Erlaubnis nach § 1.23, § 3.28, § 3.29 Nr. 2 Satz 1 Buchstabe b, § 6.19 Nr. 1 oder § 8.04 Buchstabe b der Rheinschiffahrtspolizeiverordnung, auch in Verbindung mit Artikel 2 Abs. 9, verbundenen vollziehbaren Auflage
+
+zuwiderhandelt.
 
 (2) Ordnungswidrig im Sinne des § 7 Abs. 1 des Binnenschiffahrtsaufgabengesetzes handelt, wer gegen eine Vorschrift der Rheinschiffahrtspolizeiverordnung verstößt, indem er vorsätzlich oder fahrlässig
 
@@ -120,7 +139,13 @@ Fahrzeuge der Wasserstraßen- und Schifffahrtsverwaltung des Bundes, der Wassers
 
 7. einer Vorschrift des § 3.07 über den Gebrauch von Lichtern, Scheinwerfern, Flaggen, Tafeln, Wimpeln oder anderen Gegenständen zuwiderhandelt,
 
-8. ein Fahrzeug, einen Verband, einen Schwimmkörper oder eine schwimmende Anlagea)bei Nacht während der Fahrt entgegen § 3.08 Nr. 1 bis 3, § 3.09 Nr. 1 Buchstabe a oder b, Nr. 2 bis 4, § 3.10 Nr. 1 bis 3, § 3.11 Nr. 1, § 3.12 Nr. 1, § 3.13 Nr. 1, 2, 3 Satz 1, Nr. 4 oder 5, § 3.14 Nr. 1 bis 6 oder 8, § 3.16, § 3.18 Satz 1 oder § 3.19 oderb)bei Tag während der Fahrt entgegen § 3.08 Nr. 1 bis 3, § 3.09 Nr. 1 bis 3, § 3.10 Nr. 4, § 3.13 Nr. 6, § 3.14 Nr. 1 bis 6, § 3.15, § 3.17 oder § 3.18 Satz 1 bei Nacht während der Fahrt entgegen § 3.08 Nr. 1 bis 3, § 3.09 Nr. 1 Buchstabe a oder b, Nr. 2 bis 4, § 3.10 Nr. 1 bis 3, § 3.11 Nr. 1, § 3.12 Nr. 1, § 3.13 Nr. 1, 2, 3 Satz 1, Nr. 4 oder 5, § 3.14 Nr. 1 bis 6 oder 8, § 3.16, § 3.18 Satz 1 oder § 3.19 oder bei Tag während der Fahrt entgegen § 3.08 Nr. 1 bis 3, § 3.09 Nr. 1 bis 3, § 3.10 Nr. 4, § 3.13 Nr. 6, § 3.14 Nr. 1 bis 6, § 3.15, § 3.17 oder § 3.18 Satz 1 nicht bezeichnet,
+8. ein Fahrzeug, einen Verband, einen Schwimmkörper oder eine schwimmende Anlage
+
+a) bei Nacht während der Fahrt entgegen § 3.08 Nr. 1 bis 3, § 3.09 Nr. 1 Buchstabe a oder b, Nr. 2 bis 4, § 3.10 Nr. 1 bis 3, § 3.11 Nr. 1, § 3.12 Nr. 1, § 3.13 Nr. 1, 2, 3 Satz 1, Nr. 4 oder 5, § 3.14 Nr. 1 bis 6 oder 8, § 3.16, § 3.18 Satz 1 oder § 3.19 oder
+
+b) bei Tag während der Fahrt entgegen § 3.08 Nr. 1 bis 3, § 3.09 Nr. 1 bis 3, § 3.10 Nr. 4, § 3.13 Nr. 6, § 3.14 Nr. 1 bis 6, § 3.15, § 3.17 oder § 3.18 Satz 1
+
+nicht bezeichnet,
 
 9. Schallzeichen mit anderen als den nach § 4.01 Nr. 1 dort vorgeschriebenen Geräten gibt,
 
@@ -154,7 +179,47 @@ Fahrzeuge der Wasserstraßen- und Schifffahrtsverwaltung des Bundes, der Wassers
 
 16. entgegen § 5.01 Nr. 2 in Verbindung mit Nr. 1 eine Anordnung nicht befolgt,
 
-17. einer Vorschrift übera)die Fahrregeln für Kleinfahrzeuge nach § 6.02 Nr. 1, § 6.02a Nr. 1 bis 3, 4 Satz 1 oder 2 oder Nr. 5,b)das Verhalten oder die Zeichengebung beim Begegnen nach § 6.01, §§ 6.03 bis 6.05 Nr. 1 Satz 2, Nr. 2 bis 4, § 6.06 Satz 2, § 6.07 oder § 6.08 Nummer 1 Satz 1 oder Satz 3 oder beim Überholen nach den §§ 6.03, 6.09, 6.10 Nr. 2 bis 5 oder § 6.11 Buchstabe a oder b erster Halbsatz,c)die Fahrt auf Strecken mit vorgeschriebenem Kurs nach § 6.12,d)das Verhalten oder die Zeichengebung beim Wenden nach § 6.13 Nr. 1 bis 4 Satz 1 oder bei der Abfahrt vom Liege- oder Ankerplatz nach § 6.14,e)das Verhalten oder die Zeichengebung beim Überqueren der Hauptwasserstraße oder bei der Einfahrt in oder Ausfahrt aus Häfen und Nebenwasserstraßen nach § 6.16 Nr. 1 Satz 1 oder 2, Nr. 2 oder 3,f)das Verhalten zur Vermeidung von gefährdendem Wellenschlag oder Sogwirkung nach § 6.20 Nr. 1 oder 3,g)die Vorbeifahrt an schwimmenden Geräten bei der Arbeit oder an festgefahrenen oder gesunkenen Fahrzeugen nach § 6.22a,h)den Betrieb, das Liegen oder den Aufenthalt von Fähren im Fahrwasser nach § 6.23,i)die Durchfahrt oder das Verhalten beim Durchfahren von Brücken oder Wehren nach § 6.24 Nr. 1 oder 2 Buchstabe a, § 6.25 Nr. 1 oder 2 Satz 2 zweiter Halbsatz oder § 6.27 Nr. 2 oder die Durchfahrt durch Schiffbrücken nach § 6.26,j)das Verhalten beim Durchfahren der Schleusenvorhäfen oder Schleusen nach § 6.28 Nummer 1, 2, 3 Satz 1, 3 oder 4, Nummer 4 bis 7, 8 Satz 1, Nummer 9 Satz 4, Nummer 10, 12 oder 13 Satz 2, § 6.28a Nummer 1 Buchstabe a bis c, Nummer 2 Buchstabe a oder Nummer 4,k)die Fahrt bei unsichtigem Wetter nach § 6.30 Nr. 1 bis 5, § 6.31 Nr. 1 oder 2 oder § 6.33,l)(weggefallen)m)die Sprechverbindung auf Verbänden nach § 8.06,n)das Verhalten, Wenden, Begegnen, Stilliegen oder Anlegen von Fahrzeugen auf dem kanalisierten Rhein oder im Bereich der dort gelegenen Kanäle, Schleusen oder Wehre nach § 9.02 Nr. 3, 4 Satz 1 zweiter Halbsatz, Nr. 5, 6 Satz 1, Nr. 7 Satz 1 oder Nr. 8,o)die geregelte Begegnung nach § 9.04 Nr. 2 oder 3 Satz 2, Nr. 4 Satz 2 oder Nr. 5,p)die Fahrregeln in den Streckenabschnitten Lorch-St. Goar, Moselmündung, Duisburg-Ruhrort oder Wesel nach § 9.07 Nummer 3 Buchstabe a, b Satz 1 oder Satz 2, Nummer 4, 5 oder Nummer 6,q)die Nachtschiffahrt auf der Strecke Bingen-St. Goar nach § 9.08,r)die Schiffahrt bei Hochwasser nach § 10.01 Nr. 1 oder 2 oder bei Niedrigwasser nach § 10.02 Satz 1 oders)die besonderen Regeln für die Fahrt in der Wahrschaustrecke nach § 12.03 die Fahrregeln für Kleinfahrzeuge nach § 6.02 Nr. 1, § 6.02a Nr. 1 bis 3, 4 Satz 1 oder 2 oder Nr. 5, das Verhalten oder die Zeichengebung beim Begegnen nach § 6.01, §§ 6.03 bis 6.05 Nr. 1 Satz 2, Nr. 2 bis 4, § 6.06 Satz 2, § 6.07 oder § 6.08 Nummer 1 Satz 1 oder Satz 3 oder beim Überholen nach den §§ 6.03, 6.09, 6.10 Nr. 2 bis 5 oder § 6.11 Buchstabe a oder b erster Halbsatz, die Fahrt auf Strecken mit vorgeschriebenem Kurs nach § 6.12, das Verhalten oder die Zeichengebung beim Wenden nach § 6.13 Nr. 1 bis 4 Satz 1 oder bei der Abfahrt vom Liege- oder Ankerplatz nach § 6.14, das Verhalten oder die Zeichengebung beim Überqueren der Hauptwasserstraße oder bei der Einfahrt in oder Ausfahrt aus Häfen und Nebenwasserstraßen nach § 6.16 Nr. 1 Satz 1 oder 2, Nr. 2 oder 3, das Verhalten zur Vermeidung von gefährdendem Wellenschlag oder Sogwirkung nach § 6.20 Nr. 1 oder 3, die Vorbeifahrt an schwimmenden Geräten bei der Arbeit oder an festgefahrenen oder gesunkenen Fahrzeugen nach § 6.22a, den Betrieb, das Liegen oder den Aufenthalt von Fähren im Fahrwasser nach § 6.23, die Durchfahrt oder das Verhalten beim Durchfahren von Brücken oder Wehren nach § 6.24 Nr. 1 oder 2 Buchstabe a, § 6.25 Nr. 1 oder 2 Satz 2 zweiter Halbsatz oder § 6.27 Nr. 2 oder die Durchfahrt durch Schiffbrücken nach § 6.26, das Verhalten beim Durchfahren der Schleusenvorhäfen oder Schleusen nach § 6.28 Nummer 1, 2, 3 Satz 1, 3 oder 4, Nummer 4 bis 7, 8 Satz 1, Nummer 9 Satz 4, Nummer 10, 12 oder 13 Satz 2, § 6.28a Nummer 1 Buchstabe a bis c, Nummer 2 Buchstabe a oder Nummer 4, die Fahrt bei unsichtigem Wetter nach § 6.30 Nr. 1 bis 5, § 6.31 Nr. 1 oder 2 oder § 6.33, (weggefallen) die Sprechverbindung auf Verbänden nach § 8.06, das Verhalten, Wenden, Begegnen, Stilliegen oder Anlegen von Fahrzeugen auf dem kanalisierten Rhein oder im Bereich der dort gelegenen Kanäle, Schleusen oder Wehre nach § 9.02 Nr. 3, 4 Satz 1 zweiter Halbsatz, Nr. 5, 6 Satz 1, Nr. 7 Satz 1 oder Nr. 8, die geregelte Begegnung nach § 9.04 Nr. 2 oder 3 Satz 2, Nr. 4 Satz 2 oder Nr. 5, die Fahrregeln in den Streckenabschnitten Lorch-St. Goar, Moselmündung, Duisburg-Ruhrort oder Wesel nach § 9.07 Nummer 3 Buchstabe a, b Satz 1 oder Satz 2, Nummer 4, 5 oder Nummer 6, die Nachtschiffahrt auf der Strecke Bingen-St. Goar nach § 9.08, die Schiffahrt bei Hochwasser nach § 10.01 Nr. 1 oder 2 oder bei Niedrigwasser nach § 10.02 Satz 1 oder die besonderen Regeln für die Fahrt in der Wahrschaustrecke nach § 12.03 zuwiderhandelt,
+17. einer Vorschrift über
+
+a) die Fahrregeln für Kleinfahrzeuge nach § 6.02 Nr. 1, § 6.02a Nr. 1 bis 3, 4 Satz 1 oder 2 oder Nr. 5,
+
+b) das Verhalten oder die Zeichengebung beim Begegnen nach § 6.01, §§ 6.03 bis 6.05 Nr. 1 Satz 2, Nr. 2 bis 4, § 6.06 Satz 2, § 6.07 oder § 6.08 Nummer 1 Satz 1 oder Satz 3 oder beim Überholen nach den §§ 6.03, 6.09, 6.10 Nr. 2 bis 5 oder § 6.11 Buchstabe a oder b erster Halbsatz,
+
+c) die Fahrt auf Strecken mit vorgeschriebenem Kurs nach § 6.12,
+
+d) das Verhalten oder die Zeichengebung beim Wenden nach § 6.13 Nr. 1 bis 4 Satz 1 oder bei der Abfahrt vom Liege- oder Ankerplatz nach § 6.14,
+
+e) das Verhalten oder die Zeichengebung beim Überqueren der Hauptwasserstraße oder bei der Einfahrt in oder Ausfahrt aus Häfen und Nebenwasserstraßen nach § 6.16 Nr. 1 Satz 1 oder 2, Nr. 2 oder 3,
+
+f) das Verhalten zur Vermeidung von gefährdendem Wellenschlag oder Sogwirkung nach § 6.20 Nr. 1 oder 3,
+
+g) die Vorbeifahrt an schwimmenden Geräten bei der Arbeit oder an festgefahrenen oder gesunkenen Fahrzeugen nach § 6.22a,
+
+h) den Betrieb, das Liegen oder den Aufenthalt von Fähren im Fahrwasser nach § 6.23,
+
+i) die Durchfahrt oder das Verhalten beim Durchfahren von Brücken oder Wehren nach § 6.24 Nr. 1 oder 2 Buchstabe a, § 6.25 Nr. 1 oder 2 Satz 2 zweiter Halbsatz oder § 6.27 Nr. 2 oder die Durchfahrt durch Schiffbrücken nach § 6.26,
+
+j) das Verhalten beim Durchfahren der Schleusenvorhäfen oder Schleusen nach § 6.28 Nummer 1, 2, 3 Satz 1, 3 oder 4, Nummer 4 bis 7, 8 Satz 1, Nummer 9 Satz 4, Nummer 10, 12 oder 13 Satz 2, § 6.28a Nummer 1 Buchstabe a bis c, Nummer 2 Buchstabe a oder Nummer 4,
+
+k) die Fahrt bei unsichtigem Wetter nach § 6.30 Nr. 1 bis 5, § 6.31 Nr. 1 oder 2 oder § 6.33,
+
+l) (weggefallen)
+
+m) die Sprechverbindung auf Verbänden nach § 8.06,
+
+n) das Verhalten, Wenden, Begegnen, Stilliegen oder Anlegen von Fahrzeugen auf dem kanalisierten Rhein oder im Bereich der dort gelegenen Kanäle, Schleusen oder Wehre nach § 9.02 Nr. 3, 4 Satz 1 zweiter Halbsatz, Nr. 5, 6 Satz 1, Nr. 7 Satz 1 oder Nr. 8,
+
+o) die geregelte Begegnung nach § 9.04 Nr. 2 oder 3 Satz 2, Nr. 4 Satz 2 oder Nr. 5,
+
+p) die Fahrregeln in den Streckenabschnitten Lorch-St. Goar, Moselmündung, Duisburg-Ruhrort oder Wesel nach § 9.07 Nummer 3 Buchstabe a, b Satz 1 oder Satz 2, Nummer 4, 5 oder Nummer 6,
+
+q) die Nachtschiffahrt auf der Strecke Bingen-St. Goar nach § 9.08,
+
+r) die Schiffahrt bei Hochwasser nach § 10.01 Nr. 1 oder 2 oder bei Niedrigwasser nach § 10.02 Satz 1 oder
+
+s) die besonderen Regeln für die Fahrt in der Wahrschaustrecke nach § 12.03
+
+zuwiderhandelt,
 
 18. entgegen § 6.15 in die Abstände zwischen den Teilen eines Schleppverbandes hineinfährt,
 
@@ -246,7 +311,13 @@ Fahrzeuge der Wasserstraßen- und Schifffahrtsverwaltung des Bundes, der Wassers
 
 23. einer Vorschrift des § 3.03 Nr. 1, 2 oder 3 zweiter Halbsatz, § 3.31 Nr. 1 Satz 3 oder § 3.32 Nr. 1 Satz 3 über Flaggen, Tafeln oder Wimpel oder des § 3.04 Nr. 2, 3 oder Nr. 4 Satz 2 über Zylinder, Bälle oder Kegel zuwiderhandelt,
 
-24. ein Fahrzeug, einen Verband, ein schwimmendes Gerät, einen Schwimmkörper, eine schwimmende Anlage, ein Fischereigerät oder einen Ankera)bei Nacht während des Stilliegens nach § 3.20 Nr. 1 Satz 1 oder Nr. 2, §§ 3.21, 3.22, 3.23, 3.24 Satz 1 oder 2 erster Halbsatz, § 3.25 Nr. 1 Satz 1 Buchstabe a bis d oder Satz 2, Nr. 2, § 3.26 oderb)bei Tag während des Stilliegens nach § 3.21, § 3.24 Satz 2 zweiter Halbsatz, § 3.25 Nr. 1 Satz 1 Buchstabe a bis d oder Satz 2, Nr. 2, § 3.26 Nr. 3 oder 4 bei Nacht während des Stilliegens nach § 3.20 Nr. 1 Satz 1 oder Nr. 2, §§ 3.21, 3.22, 3.23, 3.24 Satz 1 oder 2 erster Halbsatz, § 3.25 Nr. 1 Satz 1 Buchstabe a bis d oder Satz 2, Nr. 2, § 3.26 oder bei Tag während des Stilliegens nach § 3.21, § 3.24 Satz 2 zweiter Halbsatz, § 3.25 Nr. 1 Satz 1 Buchstabe a bis d oder Satz 2, Nr. 2, § 3.26 Nr. 3 oder 4 nicht bezeichnet,
+24. ein Fahrzeug, einen Verband, ein schwimmendes Gerät, einen Schwimmkörper, eine schwimmende Anlage, ein Fischereigerät oder einen Anker
+
+a) bei Nacht während des Stilliegens nach § 3.20 Nr. 1 Satz 1 oder Nr. 2, §§ 3.21, 3.22, 3.23, 3.24 Satz 1 oder 2 erster Halbsatz, § 3.25 Nr. 1 Satz 1 Buchstabe a bis d oder Satz 2, Nr. 2, § 3.26 oder
+
+b) bei Tag während des Stilliegens nach § 3.21, § 3.24 Satz 2 zweiter Halbsatz, § 3.25 Nr. 1 Satz 1 Buchstabe a bis d oder Satz 2, Nr. 2, § 3.26 Nr. 3 oder 4
+
+nicht bezeichnet,
 
 25. ein Fahrzeug führt, auf dem auf das Verbot des Betretens nach § 3.31 Nr. 1 Satz 1 oder Nr. 2, des Rauchens oder des Verwendens von ungeschütztem Licht oder Feuer nach § 3.32 Nr. 1 Satz 1 oder Nr. 2 oder des Stilliegens nebeneinander nach § 3.33 Nr. 1 oder 2 nicht oder nicht in der vorgeschriebenen Weise hingewiesen wird,
 
@@ -254,13 +325,49 @@ Fahrzeuge der Wasserstraßen- und Schifffahrtsverwaltung des Bundes, der Wassers
 
 26. ein Fahrzeug oder eine schwimmende Anlage führt, auf dem eine Schiffsfunkstelle entgegen § 4.05 Nummer 1 nicht entsprechend den dort genannten Vorschriften ausgerüstet ist oder nicht entsprechend den dort genannten Vorschriften betrieben wird,
 
-26a. ein Fahrzeug führt,a)das entgegen § 4.05 Nummer 4 Satz 1 nicht mit einer Sprechfunkanlage für die dort genannten Verkehrskreise ausgerüstet ist,b)dessen Sprechfunkanlage entgegen § 4.05 Nummer 4 Satz 1 nicht in einem guten Betriebszustand ist oderc)dessen Sprechfunkanlage entgegen § 4.05 Nummer 4 Satz 2 nicht die gleichzeitige Hörbereitschaft auf zwei Verkehrskreisen gewährleistet, das entgegen § 4.05 Nummer 4 Satz 1 nicht mit einer Sprechfunkanlage für die dort genannten Verkehrskreise ausgerüstet ist, dessen Sprechfunkanlage entgegen § 4.05 Nummer 4 Satz 1 nicht in einem guten Betriebszustand ist oder dessen Sprechfunkanlage entgegen § 4.05 Nummer 4 Satz 2 nicht die gleichzeitige Hörbereitschaft auf zwei Verkehrskreisen gewährleistet,
+26a. ein Fahrzeug führt,
 
-26b. ein Fahrzeug führt,a)das entgegen § 4.07 Nummer 1 Satz 1 nicht mit einem Inland AIS Gerät ausgerüstet ist,b)auf dem das Inland AIS Gerät entgegen § 4.07 Nummer 1 Satz 1 oder Nummer 6 Satz 1, auch in Verbindung mit Satz 2, den dort jeweils genannten Vorschriften nicht entspricht oder entgegen § 4.07 Nummer 1 Satz 2 oder Nummer 6 Satz 3 nicht in einem guten Betriebszustand ist,c)das entgegen § 4.07 Nummer 3 Satz 1 nicht mit einem dort genannten Gerät ausgestattet ist,d)auf dem ein Inland ECDIS Gerät entgegen § 4.07 Nummer 3 Satz 2 nicht den dort genannten Bestimmungen entspricht odere)das entgegen § 4.07 Nummer 8 in dem dort genannten Fall nicht mit einer Sprechfunkanlage für den Verkehrskreis Schiff-Schiff ausgerüstet ist oder dessen Sprechfunkanlage entgegen § 4.07 Nummer 8 in dem dort genannten Fall nicht auf Empfang geschaltet oder in einem guten Betriebszustand ist, das entgegen § 4.07 Nummer 1 Satz 1 nicht mit einem Inland AIS Gerät ausgerüstet ist, auf dem das Inland AIS Gerät entgegen § 4.07 Nummer 1 Satz 1 oder Nummer 6 Satz 1, auch in Verbindung mit Satz 2, den dort jeweils genannten Vorschriften nicht entspricht oder entgegen § 4.07 Nummer 1 Satz 2 oder Nummer 6 Satz 3 nicht in einem guten Betriebszustand ist, das entgegen § 4.07 Nummer 3 Satz 1 nicht mit einem dort genannten Gerät ausgestattet ist, auf dem ein Inland ECDIS Gerät entgegen § 4.07 Nummer 3 Satz 2 nicht den dort genannten Bestimmungen entspricht oder das entgegen § 4.07 Nummer 8 in dem dort genannten Fall nicht mit einer Sprechfunkanlage für den Verkehrskreis Schiff-Schiff ausgerüstet ist oder dessen Sprechfunkanlage entgegen § 4.07 Nummer 8 in dem dort genannten Fall nicht auf Empfang geschaltet oder in einem guten Betriebszustand ist,
+a) das entgegen § 4.05 Nummer 4 Satz 1 nicht mit einer Sprechfunkanlage für die dort genannten Verkehrskreise ausgerüstet ist,
+
+b) dessen Sprechfunkanlage entgegen § 4.05 Nummer 4 Satz 1 nicht in einem guten Betriebszustand ist oder
+
+c) dessen Sprechfunkanlage entgegen § 4.05 Nummer 4 Satz 2 nicht die gleichzeitige Hörbereitschaft auf zwei Verkehrskreisen gewährleistet,
+
+26b. ein Fahrzeug führt,
+
+a) das entgegen § 4.07 Nummer 1 Satz 1 nicht mit einem Inland AIS Gerät ausgerüstet ist,
+
+b) auf dem das Inland AIS Gerät entgegen § 4.07 Nummer 1 Satz 1 oder Nummer 6 Satz 1, auch in Verbindung mit Satz 2, den dort jeweils genannten Vorschriften nicht entspricht oder entgegen § 4.07 Nummer 1 Satz 2 oder Nummer 6 Satz 3 nicht in einem guten Betriebszustand ist,
+
+c) das entgegen § 4.07 Nummer 3 Satz 1 nicht mit einem dort genannten Gerät ausgestattet ist,
+
+d) auf dem ein Inland ECDIS Gerät entgegen § 4.07 Nummer 3 Satz 2 nicht den dort genannten Bestimmungen entspricht oder
+
+e) das entgegen § 4.07 Nummer 8 in dem dort genannten Fall nicht mit einer Sprechfunkanlage für den Verkehrskreis Schiff-Schiff ausgerüstet ist oder dessen Sprechfunkanlage entgegen § 4.07 Nummer 8 in dem dort genannten Fall nicht auf Empfang geschaltet oder in einem guten Betriebszustand ist,
 
 26c. entgegen § 4.07 Nummer 4 die dort genannten Daten nicht, nicht rechtzeitig oder nicht vollständig übermittelt oder entgegen § 4.07 Nummer 5 die dort genannten Daten bei Änderungen nicht, nicht rechtzeitig oder nicht vollständig aktualisiert,
 
-27. einer Vorschrift übera)die Zusammenstellung der Verbände nach § 6.21 Nr. 1, 2 Satz 1 oder 2 oder Nr. 3, die Begehbarkeit der Schubverbände nach § 8.07 oder die Zusammenstellung der Schleppverbände nach § 8.08,b)die Radarfahrt nach § 6.32 Nr. 1 Satz 1 oder Nr. 2,c)das Stilliegen oder das Betreten der Fahrzeuge nach § 7.01, das Liegeverbot nach § 7.02 Nr. 1, das Ankern oder die Benutzung von Ankerpfählen nach § 7.03 Nummer 1, das Festmachen nach § 7.04 Nummer 1, auch in Verbindung mit Nummer 2, oder Nummer 3, die Benutzung der Liegestellen nach § 7.05 oder § 7.06 Nummer 1, 2 oder Nummer 3 Satz 1 oder die Mindestabstände nach § 7.07 Nr. 1,d)die Wache oder Aufsicht nach § 7.08 Nummer 1 Buchstabe a in Verbindung mit Nummer 2 Buchstabe a oder Nummer 1 Buchstabe b in Verbindung mit Nummer 2 Buchstabe b oder Nummer 5,e)die Meldepflicht nach § 9.07 Nummer 3 Buchstabe c,f)die Höchstabmessungen der Schubverbände und gekuppelten Fahrzeuge nach § 11.02 Nummer 1, soweit die befahrene Strecke auf dem Gebiet der Bundesrepublik Deutschland liegt,g)die Meldepflicht nach § 12.01 Nummer 1 in Verbindung mit Nummer 2 und 3, Nummer 4, 5, 6 Satz 2 oder Nummer 7 bis Nummer 9 erster Spiegelstrich,h)die Eintauchtiefe von Kanalpenichen nach § 13.03 Nr. 2 oderi)die Aufbewahrung des Ölkontrollbuches nach § 15.05 Nr. 1 Satz 2 oder 3 oder der Entladebescheinigung nach § 15.08 Nummer 2 Satz 2, die Zusammenstellung der Verbände nach § 6.21 Nr. 1, 2 Satz 1 oder 2 oder Nr. 3, die Begehbarkeit der Schubverbände nach § 8.07 oder die Zusammenstellung der Schleppverbände nach § 8.08, die Radarfahrt nach § 6.32 Nr. 1 Satz 1 oder Nr. 2, das Stilliegen oder das Betreten der Fahrzeuge nach § 7.01, das Liegeverbot nach § 7.02 Nr. 1, das Ankern oder die Benutzung von Ankerpfählen nach § 7.03 Nummer 1, das Festmachen nach § 7.04 Nummer 1, auch in Verbindung mit Nummer 2, oder Nummer 3, die Benutzung der Liegestellen nach § 7.05 oder § 7.06 Nummer 1, 2 oder Nummer 3 Satz 1 oder die Mindestabstände nach § 7.07 Nr. 1, die Wache oder Aufsicht nach § 7.08 Nummer 1 Buchstabe a in Verbindung mit Nummer 2 Buchstabe a oder Nummer 1 Buchstabe b in Verbindung mit Nummer 2 Buchstabe b oder Nummer 5, die Meldepflicht nach § 9.07 Nummer 3 Buchstabe c, die Höchstabmessungen der Schubverbände und gekuppelten Fahrzeuge nach § 11.02 Nummer 1, soweit die befahrene Strecke auf dem Gebiet der Bundesrepublik Deutschland liegt, die Meldepflicht nach § 12.01 Nummer 1 in Verbindung mit Nummer 2 und 3, Nummer 4, 5, 6 Satz 2 oder Nummer 7 bis Nummer 9 erster Spiegelstrich, die Eintauchtiefe von Kanalpenichen nach § 13.03 Nr. 2 oder die Aufbewahrung des Ölkontrollbuches nach § 15.05 Nr. 1 Satz 2 oder 3 oder der Entladebescheinigung nach § 15.08 Nummer 2 Satz 2, zuwiderhandelt,
+27. einer Vorschrift über
+
+a) die Zusammenstellung der Verbände nach § 6.21 Nr. 1, 2 Satz 1 oder 2 oder Nr. 3, die Begehbarkeit der Schubverbände nach § 8.07 oder die Zusammenstellung der Schleppverbände nach § 8.08,
+
+b) die Radarfahrt nach § 6.32 Nr. 1 Satz 1 oder Nr. 2,
+
+c) das Stilliegen oder das Betreten der Fahrzeuge nach § 7.01, das Liegeverbot nach § 7.02 Nr. 1, das Ankern oder die Benutzung von Ankerpfählen nach § 7.03 Nummer 1, das Festmachen nach § 7.04 Nummer 1, auch in Verbindung mit Nummer 2, oder Nummer 3, die Benutzung der Liegestellen nach § 7.05 oder § 7.06 Nummer 1, 2 oder Nummer 3 Satz 1 oder die Mindestabstände nach § 7.07 Nr. 1,
+
+d) die Wache oder Aufsicht nach § 7.08 Nummer 1 Buchstabe a in Verbindung mit Nummer 2 Buchstabe a oder Nummer 1 Buchstabe b in Verbindung mit Nummer 2 Buchstabe b oder Nummer 5,
+
+e) die Meldepflicht nach § 9.07 Nummer 3 Buchstabe c,
+
+f) die Höchstabmessungen der Schubverbände und gekuppelten Fahrzeuge nach § 11.02 Nummer 1, soweit die befahrene Strecke auf dem Gebiet der Bundesrepublik Deutschland liegt,
+
+g) die Meldepflicht nach § 12.01 Nummer 1 in Verbindung mit Nummer 2 und 3, Nummer 4, 5, 6 Satz 2 oder Nummer 7 bis Nummer 9 erster Spiegelstrich,
+
+h) die Eintauchtiefe von Kanalpenichen nach § 13.03 Nr. 2 oder
+
+i) die Aufbewahrung des Ölkontrollbuches nach § 15.05 Nr. 1 Satz 2 oder 3 oder der Entladebescheinigung nach § 15.08 Nummer 2 Satz 2,
+
+zuwiderhandelt,
 
 28. entgegen § 8.01 Nr. 1 Satz 1 einen Schubverband schleppt oder schleppen läßt,
 
@@ -316,7 +423,13 @@ Fahrzeuge der Wasserstraßen- und Schifffahrtsverwaltung des Bundes, der Wassers
 
 (5) Ordnungswidrig im Sinne des § 7 Abs. 1 des Binnenschiffahrtsaufgabengesetzes handelt, wer gegen eine Vorschrift der Rheinschiffahrtspolizeiverordnung verstößt, indem er vorsätzlich oder fahrlässig als Eigentümer oder Ausrüster
 
-1. anordnet oder zuläßt, daßa)entgegen § 1.02 Nr. 1 Satz 1 ein Fahrzeug oder ein Schwimmkörper unter der Führung einer hierfür nicht geeigneten Person steht,b)entgegen § 1.02 Nr. 2 Satz 3 der Führer des Verbandes nicht oder nicht rechtzeitig bestimmt wird oderc)entgegen § 1.02 Nr. 4 der Schiffsführer während der Fahrt oder des Betriebes nicht an Bord ist, entgegen § 1.02 Nr. 1 Satz 1 ein Fahrzeug oder ein Schwimmkörper unter der Führung einer hierfür nicht geeigneten Person steht, entgegen § 1.02 Nr. 2 Satz 3 der Führer des Verbandes nicht oder nicht rechtzeitig bestimmt wird oder entgegen § 1.02 Nr. 4 der Schiffsführer während der Fahrt oder des Betriebes nicht an Bord ist,
+1. anordnet oder zuläßt, daß
+
+a) entgegen § 1.02 Nr. 1 Satz 1 ein Fahrzeug oder ein Schwimmkörper unter der Führung einer hierfür nicht geeigneten Person steht,
+
+b) entgegen § 1.02 Nr. 2 Satz 3 der Führer des Verbandes nicht oder nicht rechtzeitig bestimmt wird oder
+
+c) entgegen § 1.02 Nr. 4 der Schiffsführer während der Fahrt oder des Betriebes nicht an Bord ist,
 
 2. (weggefallen)
 
@@ -338,7 +451,55 @@ Fahrzeuge der Wasserstraßen- und Schifffahrtsverwaltung des Bundes, der Wassers
 
 9. anordnet oder zuläßt, daß entgegen § 8.02 in einem Schubverband andere Fahrzeuge als Schubleichter mitgeführt werden, obwohl dies im Schiffsattest des schiebenden oder geschobenen Fahrzeugs nicht zugelassen ist,
 
-10. die Inbetriebnahme der Fahrzeuge anordnet oder zuläßt,a)dessen Länge, Breite, Höhe oder Tiefgang entgegen § 1.06 den Gegebenheiten der Wasserstraße oder der Anlagen nicht angepaßt ist,b)das entgegen § 1.07 Nr. 1 tiefer als bis zur Unterkante der Einsenkungsmarken abgeladen ist oder entgegen § 13.03 Nr. 2 zu tief eintaucht,c)dessen Sicht entgegen § 1.07 Nummer 2, auch in Verbindung mit Nummer 3, eingeschränkt wird,d)dessen Ladung entgegen § 1.07 Nummer 4 die Stabilität des Fahrzeugs oder die Festigkeit des Schiffskörpers gefährdet,e)für das entgegen § 1.07 Nummer 5 Satz 2 nicht nachgewiesen ist, dass vor Beginn des Ladens oder Löschens oder vor Fahrtantritt eine Stabilitätsprüfung durchgeführt wurde,f)das entgegen § 1.07 Nummer 6 mehr Fahrgäste als zugelassen oder mehr Personen als vorhandene Sitzplätze an Bord hat,g)auf dem entgegen § 1.10a Nummer 2 Satz 2 eine dort genannte Bescheinigung nicht an Bord mitgeführt wird,h)das entgegen den §§ 2.01, 2.02 Nummer 2 oder § 2.06 nicht oder nicht in der vorgeschriebenen Weise gekennzeichnet ist,i)das entgegen § 2.03 nicht geeicht ist,j)an dem entgegen § 2.04 Nr. 1 Satz 1 Einsenkungsmarken oder entgegen § 2.04 Nr. 2 Satz 1 Tiefgangsanzeiger nicht angebracht sind,k)dessen Anker entgegen § 2.05 Nummer 1 nicht gekennzeichnet ist,l)dessen Lichter oder Signalleuchten nicht den Vorschriften des § 3.02 Nummer 1 bis 3 oder 4 zweiter Halbsatz entsprechen,m)das nicht mit dem nach § 4.01 Nr. 1 Buchstabe a vorgeschriebenen Schallgerät ausgerüstet ist,n)das entgegen § 4.05 Nummer 4 Satz 1 nicht mit einer Sprechfunkanlage für die dort genannten Verkehrskreise ausgerüstet ist oder dessen Sprechfunkanlage entgegen § 4.05 Nummer 4 Satz 2 nicht die gleichzeitige Hörbereitschaft auf zwei Verkehrskreisen gewährleistet,o)das entgegen § 4.07 Nummer 1 Satz 1 nicht mit einem Inland AIS Gerät ausgerüstet ist,p)auf dem ein Inland AIS Gerät entgegen § 4.07 Nummer 1 Satz 1 oder Nummer 6 Satz 1, auch in Verbindung mit Satz 2, den dort jeweils genannten Vorschriften nicht entspricht oder entgegen § 4.07 Nummer 1 Satz 2 oder Nummer 6 Satz 3 nicht in einem guten Betriebszustand ist,q)das entgegen § 4.07 Nummer 3 Satz 1 nicht mit einem dort genannten Gerät ausgestattet ist,r)auf dem ein Inland ECDIS Gerät entgegen § 4.07 Nummer 3 Satz 2 nicht den dort genannten Bestimmungen entspricht,s)das entgegen § 4.07 Nummer 8 in dem dort genannten Fall nicht mit einer Sprechfunkanlage für den Verkehrskreis Schiff-Schiff ausgerüstet ist oder dessen Sprechfunkanlage entgegen § 4.07 Nummer 8 in dem dort genannten Fall nicht in einem guten Betriebszustand ist,t)das entgegen § 6.21 Nr. 1 über eine ausreichende Maschinenleistung nicht verfügt,u)das entgegen § 6.21 Nr. 2 Satz 1 zum Schleppen, Schieben oder zur Fortbewegung gekuppelter Fahrzeuge verwendet wird,v)das sich entgegen § 6.21 Nr. 2 Satz 2 nicht an der Steuerbordseite befindet,w)das entgegen § 6.21 Nr. 3 längsseits gekuppelt fährt, schleppt oder geschleppt wird oderx)das die nach § 11.01 Nummer 1 Satz 1 oder 2 Buchstabe a zulässigen Höchstabmessungen überschreitet, dessen Länge, Breite, Höhe oder Tiefgang entgegen § 1.06 den Gegebenheiten der Wasserstraße oder der Anlagen nicht angepaßt ist, das entgegen § 1.07 Nr. 1 tiefer als bis zur Unterkante der Einsenkungsmarken abgeladen ist oder entgegen § 13.03 Nr. 2 zu tief eintaucht, dessen Sicht entgegen § 1.07 Nummer 2, auch in Verbindung mit Nummer 3, eingeschränkt wird, dessen Ladung entgegen § 1.07 Nummer 4 die Stabilität des Fahrzeugs oder die Festigkeit des Schiffskörpers gefährdet, für das entgegen § 1.07 Nummer 5 Satz 2 nicht nachgewiesen ist, dass vor Beginn des Ladens oder Löschens oder vor Fahrtantritt eine Stabilitätsprüfung durchgeführt wurde, das entgegen § 1.07 Nummer 6 mehr Fahrgäste als zugelassen oder mehr Personen als vorhandene Sitzplätze an Bord hat, auf dem entgegen § 1.10a Nummer 2 Satz 2 eine dort genannte Bescheinigung nicht an Bord mitgeführt wird, das entgegen den §§ 2.01, 2.02 Nummer 2 oder § 2.06 nicht oder nicht in der vorgeschriebenen Weise gekennzeichnet ist, das entgegen § 2.03 nicht geeicht ist, an dem entgegen § 2.04 Nr. 1 Satz 1 Einsenkungsmarken oder entgegen § 2.04 Nr. 2 Satz 1 Tiefgangsanzeiger nicht angebracht sind, dessen Anker entgegen § 2.05 Nummer 1 nicht gekennzeichnet ist, dessen Lichter oder Signalleuchten nicht den Vorschriften des § 3.02 Nummer 1 bis 3 oder 4 zweiter Halbsatz entsprechen, das nicht mit dem nach § 4.01 Nr. 1 Buchstabe a vorgeschriebenen Schallgerät ausgerüstet ist, das entgegen § 4.05 Nummer 4 Satz 1 nicht mit einer Sprechfunkanlage für die dort genannten Verkehrskreise ausgerüstet ist oder dessen Sprechfunkanlage entgegen § 4.05 Nummer 4 Satz 2 nicht die gleichzeitige Hörbereitschaft auf zwei Verkehrskreisen gewährleistet, das entgegen § 4.07 Nummer 1 Satz 1 nicht mit einem Inland AIS Gerät ausgerüstet ist, auf dem ein Inland AIS Gerät entgegen § 4.07 Nummer 1 Satz 1 oder Nummer 6 Satz 1, auch in Verbindung mit Satz 2, den dort jeweils genannten Vorschriften nicht entspricht oder entgegen § 4.07 Nummer 1 Satz 2 oder Nummer 6 Satz 3 nicht in einem guten Betriebszustand ist, das entgegen § 4.07 Nummer 3 Satz 1 nicht mit einem dort genannten Gerät ausgestattet ist, auf dem ein Inland ECDIS Gerät entgegen § 4.07 Nummer 3 Satz 2 nicht den dort genannten Bestimmungen entspricht, das entgegen § 4.07 Nummer 8 in dem dort genannten Fall nicht mit einer Sprechfunkanlage für den Verkehrskreis Schiff-Schiff ausgerüstet ist oder dessen Sprechfunkanlage entgegen § 4.07 Nummer 8 in dem dort genannten Fall nicht in einem guten Betriebszustand ist, das entgegen § 6.21 Nr. 1 über eine ausreichende Maschinenleistung nicht verfügt, das entgegen § 6.21 Nr. 2 Satz 1 zum Schleppen, Schieben oder zur Fortbewegung gekuppelter Fahrzeuge verwendet wird, das sich entgegen § 6.21 Nr. 2 Satz 2 nicht an der Steuerbordseite befindet, das entgegen § 6.21 Nr. 3 längsseits gekuppelt fährt, schleppt oder geschleppt wird oder das die nach § 11.01 Nummer 1 Satz 1 oder 2 Buchstabe a zulässigen Höchstabmessungen überschreitet,
+10. die Inbetriebnahme der Fahrzeuge anordnet oder zuläßt,
+
+a) dessen Länge, Breite, Höhe oder Tiefgang entgegen § 1.06 den Gegebenheiten der Wasserstraße oder der Anlagen nicht angepaßt ist,
+
+b) das entgegen § 1.07 Nr. 1 tiefer als bis zur Unterkante der Einsenkungsmarken abgeladen ist oder entgegen § 13.03 Nr. 2 zu tief eintaucht,
+
+c) dessen Sicht entgegen § 1.07 Nummer 2, auch in Verbindung mit Nummer 3, eingeschränkt wird,
+
+d) dessen Ladung entgegen § 1.07 Nummer 4 die Stabilität des Fahrzeugs oder die Festigkeit des Schiffskörpers gefährdet,
+
+e) für das entgegen § 1.07 Nummer 5 Satz 2 nicht nachgewiesen ist, dass vor Beginn des Ladens oder Löschens oder vor Fahrtantritt eine Stabilitätsprüfung durchgeführt wurde,
+
+f) das entgegen § 1.07 Nummer 6 mehr Fahrgäste als zugelassen oder mehr Personen als vorhandene Sitzplätze an Bord hat,
+
+g) auf dem entgegen § 1.10a Nummer 2 Satz 2 eine dort genannte Bescheinigung nicht an Bord mitgeführt wird,
+
+h) das entgegen den §§ 2.01, 2.02 Nummer 2 oder § 2.06 nicht oder nicht in der vorgeschriebenen Weise gekennzeichnet ist,
+
+i) das entgegen § 2.03 nicht geeicht ist,
+
+j) an dem entgegen § 2.04 Nr. 1 Satz 1 Einsenkungsmarken oder entgegen § 2.04 Nr. 2 Satz 1 Tiefgangsanzeiger nicht angebracht sind,
+
+k) dessen Anker entgegen § 2.05 Nummer 1 nicht gekennzeichnet ist,
+
+l) dessen Lichter oder Signalleuchten nicht den Vorschriften des § 3.02 Nummer 1 bis 3 oder 4 zweiter Halbsatz entsprechen,
+
+m) das nicht mit dem nach § 4.01 Nr. 1 Buchstabe a vorgeschriebenen Schallgerät ausgerüstet ist,
+
+n) das entgegen § 4.05 Nummer 4 Satz 1 nicht mit einer Sprechfunkanlage für die dort genannten Verkehrskreise ausgerüstet ist oder dessen Sprechfunkanlage entgegen § 4.05 Nummer 4 Satz 2 nicht die gleichzeitige Hörbereitschaft auf zwei Verkehrskreisen gewährleistet,
+
+o) das entgegen § 4.07 Nummer 1 Satz 1 nicht mit einem Inland AIS Gerät ausgerüstet ist,
+
+p) auf dem ein Inland AIS Gerät entgegen § 4.07 Nummer 1 Satz 1 oder Nummer 6 Satz 1, auch in Verbindung mit Satz 2, den dort jeweils genannten Vorschriften nicht entspricht oder entgegen § 4.07 Nummer 1 Satz 2 oder Nummer 6 Satz 3 nicht in einem guten Betriebszustand ist,
+
+q) das entgegen § 4.07 Nummer 3 Satz 1 nicht mit einem dort genannten Gerät ausgestattet ist,
+
+r) auf dem ein Inland ECDIS Gerät entgegen § 4.07 Nummer 3 Satz 2 nicht den dort genannten Bestimmungen entspricht,
+
+s) das entgegen § 4.07 Nummer 8 in dem dort genannten Fall nicht mit einer Sprechfunkanlage für den Verkehrskreis Schiff-Schiff ausgerüstet ist oder dessen Sprechfunkanlage entgegen § 4.07 Nummer 8 in dem dort genannten Fall nicht in einem guten Betriebszustand ist,
+
+t) das entgegen § 6.21 Nr. 1 über eine ausreichende Maschinenleistung nicht verfügt,
+
+u) das entgegen § 6.21 Nr. 2 Satz 1 zum Schleppen, Schieben oder zur Fortbewegung gekuppelter Fahrzeuge verwendet wird,
+
+v) das sich entgegen § 6.21 Nr. 2 Satz 2 nicht an der Steuerbordseite befindet,
+
+w) das entgegen § 6.21 Nr. 3 längsseits gekuppelt fährt, schleppt oder geschleppt wird oder
+
+x) das die nach § 11.01 Nummer 1 Satz 1 oder 2 Buchstabe a zulässigen Höchstabmessungen überschreitet,
 
 10a. die Inbetriebnahme eines Fahrgastschiffes anordnet oder zulässt, obwohl die nach § 1.08 Nummer 4 vorgeschriebenen Einzelrettungsmittel nicht in ausreichender Anzahl oder nicht in der vorgeschriebenen Art an Bord vorhanden sind,
 
@@ -362,7 +523,15 @@ Fahrzeuge der Wasserstraßen- und Schifffahrtsverwaltung des Bundes, der Wassers
 
 16. die Inbetriebnahme eines Fahrzeugs anordnet oder zuläßt, obwohl die Besatzung oder das Personal entgegen § 8.10 Buchstabe b zweiter Halbsatz nicht unterwiesen wurden,
 
-17. auf einer Strecke, die auf dem Gebiet der Bundesrepublik Deutschland liegt, die Inbetriebnahmea)eines Schubverbandes oder gekuppelter Fahrzeuge anordnet oder zulässt, dessen oder deren Höchstabmessungen die in § 11.02 Nummer 1 genannten Maße überschreiten,b)eines Schubverbandes anordnet oder zulässt, der entgegen § 11.02 Nummer 3.2 Buchstabe b Satz 2 oder Nummer 3.4 Buchstabe c Satz 2 am schiebenden Fahrzeug einen Schubleichter längsseits gekuppelt mitführt, der beladen ist,c)eines Schubverbandes anordnet oder zulässt, der entgegen § 11.02 Nummer 3.3 Buchstabe d in den dort genannten Fällen nicht mit den dort genannten Antrieben oder Bugsteueranlagen ausgerüstet ist oder auf dem die Verteilung der Leistung der Bugsteueranlagen in den dort genannten Fällen nicht der dort genannten Verteilung entspricht,d)eines Schubverbandes anordnet oder zulässt, dessen Fahrzeugzusammenstellung nicht den Vorgaben des § 11.02 Nummer 3.5 Buchstabe c Doppelbuchstabe aa entspricht, oder eines Schubverbandes oder gekuppelter Fahrzeuge anordnet oder zulässt, dessen oder deren Höchstabmessungen die in § 11.02 Nummer 1 genannten Maße überschreiten, eines Schubverbandes anordnet oder zulässt, der entgegen § 11.02 Nummer 3.2 Buchstabe b Satz 2 oder Nummer 3.4 Buchstabe c Satz 2 am schiebenden Fahrzeug einen Schubleichter längsseits gekuppelt mitführt, der beladen ist, eines Schubverbandes anordnet oder zulässt, der entgegen § 11.02 Nummer 3.3 Buchstabe d in den dort genannten Fällen nicht mit den dort genannten Antrieben oder Bugsteueranlagen ausgerüstet ist oder auf dem die Verteilung der Leistung der Bugsteueranlagen in den dort genannten Fällen nicht der dort genannten Verteilung entspricht, eines Schubverbandes anordnet oder zulässt, dessen Fahrzeugzusammenstellung nicht den Vorgaben des § 11.02 Nummer 3.5 Buchstabe c Doppelbuchstabe aa entspricht, oder
+17. auf einer Strecke, die auf dem Gebiet der Bundesrepublik Deutschland liegt, die Inbetriebnahme
+
+a) eines Schubverbandes oder gekuppelter Fahrzeuge anordnet oder zulässt, dessen oder deren Höchstabmessungen die in § 11.02 Nummer 1 genannten Maße überschreiten,
+
+b) eines Schubverbandes anordnet oder zulässt, der entgegen § 11.02 Nummer 3.2 Buchstabe b Satz 2 oder Nummer 3.4 Buchstabe c Satz 2 am schiebenden Fahrzeug einen Schubleichter längsseits gekuppelt mitführt, der beladen ist,
+
+c) eines Schubverbandes anordnet oder zulässt, der entgegen § 11.02 Nummer 3.3 Buchstabe d in den dort genannten Fällen nicht mit den dort genannten Antrieben oder Bugsteueranlagen ausgerüstet ist oder auf dem die Verteilung der Leistung der Bugsteueranlagen in den dort genannten Fällen nicht der dort genannten Verteilung entspricht,
+
+d) eines Schubverbandes anordnet oder zulässt, dessen Fahrzeugzusammenstellung nicht den Vorgaben des § 11.02 Nummer 3.5 Buchstabe c Doppelbuchstabe aa entspricht, oder
 
 18. anordnet oder zulässt, dass die Fahrt mit einem Schubverband entgegen § 11.02 Nummer 3.5 Buchstabe c Doppelbuchstabe bb, Buchstabe d oder e angetreten wird.
 

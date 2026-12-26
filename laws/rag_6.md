@@ -1,14 +1,11 @@
-# Sechstes Gesetz über die Anpassung der Renten aus den gesetzlichen
-Rentenversicherungen sowie über die Anpassung der Geldleistungen aus der
-gesetzlichen Unfallversicherung
+# Sechstes Gesetz über die Anpassung der Renten aus den gesetzlichen Rentenversicherungen sowie über die Anpassung der Geldleistungen aus der gesetzlichen Unfallversicherung
 
 **Abkürzung:** RAG 6
 **Ausfertigungsdatum:** 1963-12-21
 
 ---
 
-## Art I: Anpassung der Renten aus den
-gesetzlichen Rentenversicherungen
+## Art I: Anpassung der Renten aus den gesetzlichen Rentenversicherungen
 
 ### § 1
 
@@ -20,9 +17,32 @@ gesetzlichen Rentenversicherungen
 
 ### § 2
 
+(1) Renten, die nach §§ 1253ff. der Reichsversicherungsordnung, §§ 30ff. des Angestelltenversicherungsgesetzes oder §§ 53ff. des Reichsknappschaftsgesetzes berechnet sind, sind so anzupassen, daß sich eine Rente ergibt, wie sie sich nach Anwendung der Kürzungs- und Ruhensvorschriften ergeben würde, wenn die Rente ohne Änderung der übrigen Berechnungsfaktoren unter Zugrundelegung der allgemeinen Bemessungsgrundlage für das Jahr 1963 und der Beitragsbemessungsgrenze für dieses Jahr berechnet werden würde; Abweichungen infolge Abrundungen sind zulässig. § 1282 Abs. 2 der Reichsversicherungsordnung, § 59 Abs. 2 des Angestelltenversicherungsgesetzes und § 79 Abs. 2 des Reichsknappschaftsgesetzes gelten nicht. In den Fällen, in denen § 1280 der Reichsversicherungsordnung, § 57 des Angestelltenversicherungsgesetzes, § 77 des Reichsknappschaftsgesetzes, Artikel 2 § 38 Abs. 3 Satz 2 zweiter Halbsatz des Arbeiterrentenversicherungs-Neuregelungsgesetzes oder Artikel 2 § 37 Abs. 3 Satz 2 zweiter Halbsatz des Angestelltenversicherungs-Neuregelungsgesetzes angewendet worden ist, findet Satz 1 keine Anwendung.
+
+(2) Absatz 1 Satz 1 und 2 gilt entsprechend für Renten der knappschaftlichen Rentenversicherung, die nach Artikel 2 § 24 Abs. 5 des Knappschaftsrentenversicherungs-Neuregelungsgesetzes gezahlt werden.
+
+> Art. I § 2 Abs. 1 Kursivdruck: § 1282 Abs. 2 RVO aufgeh. durch Art. 2 Nr. 27, § 59 Abs. 2 AVG aufgeh. durch Art. 3 Nr. 3 u. § 79 Abs. 2 RKG aufgeh. durch Art. 4 Nr. 5 G v. 1.12.1981 I 1205 mWv 5.12.1981 Art. 1 § 12 Abs. 1 Kursivdruck: §§ 1253 bis 1256, §§ 1267 bis 1282 RVO aufgeh. durch Art. 6 Nr. 24 G v. 18.12.1989 I 2261 mWv 1.1.1992
+
 ### § 3
 
 (1) Renten nach Artikel 2 §§ 32 bis 35 des Arbeiterrentenversicherungs-Neuregelungsgesetzes oder Artikel 2 §§ 31 bis 34 des Angestelltenversicherungs-Neuregelungsgesetzes sind so anzupassen, daß sich eine Rente ergibt, wie sie sich nach Anwendung der Ruhensvorschriften ergeben würde, wenn die Rente erneut umgestellt und dabei vor Anwendung der Ruhensvorschriften der ungekürzte Rentenbetrag ohne Kinderzuschuß für jedes Kind und ohne Steigerungsbeträge aus Beiträgen der Höherversicherung mit 1,4347 vervielfältigt und der Kinderzuschuß für jedes Kind nach der allgemeinen Bemessungsgrundlage für das Jahr 1963 berechnet werden würde; Abweichungen infolge Abrundungen sind zulässig. § 2 Abs. 1 Satz 2 ist anzuwenden. In den Fällen, in denen § 1280 der Reichsversicherungsordnung oder § 57 des Angestelltenversicherungsgesetzes angewendet worden ist, findet Satz 1 keine Anwendung.
+
+(2) Artikel 2 § 34 des Arbeiterrentenversicherungs-Neuregelungsgesetzes und Artikel 2 § 33 des Angestelltenversicherungs-Neuregelungsgesetzes sind mit der Maßgabe anzuwenden, daß an Stelle der in diesen Vorschriften genannten Werte die nachstehenden Werte zugrunde zu legen sind:
+
+| Bei einer Versicherungsdauer von ... Jahren | Versichertenrenten | Witwen- und Witwerrenten |
+| --- | --- | --- |
+| DM/Monat | DM/Monat |  |
+| 50 und mehr | 750 | 450 |
+| 49 | 735 | 441 |
+| 48 | 720 | 432 |
+| 47 | 705 | 423 |
+| 46 | 690 | 414 |
+| 45 | 675 | 405 |
+| 44 | 660 | 396 |
+| 43 | 645 | 387 |
+| 42 | 630 | 378 |
+| 41 | 615 | 369 |
+| 40 und weniger | 600 | 360 |
 
 (3) Die Verordnung über die Anwendung der Ruhensvorschriften der Reichsversicherungsordnung und des Angestelltenversicherungsgesetzes auf umzustellende Renten der Rentenversicherungen der Arbeiter und der Angestellten vom 9. Juli 1957 (Bundesgesetzbl. I S. 704) findet mit der Maßgabe Anwendung, daß in § 1 Abs. 3 und § 2 Abs. 4 der Verordnung an die Stelle des Betrags von 9.690,00 Deutsche Mark der Betrag von 10.200,00 Deutsche Mark, in § 3 Abs. 1 der Verordnung an die Stelle des Betrags von 227,00 Deutsche Mark der Betrag von 246,50 Deutsche Mark, an die Stelle des Betrags von 624,90 Deutsche Mark der Betrag von 676,90 Deutsche Mark und in § 3 Abs. 2 der Verordnung an die Stelle des Betrags von 5.678,00 Deutsche Mark der Betrag von 6.142,00 Deutsche Mark tritt.
 
@@ -35,6 +55,8 @@ gesetzlichen Rentenversicherungen
 a) bei Renten aus Versicherungsfällen nach dem 31. Dezember 1956 und bei Renten mit Leistungen oder Leistungsanteilen aus der knappschaftlichen Rentenversicherung, wenn sie nach § 2,
 
 b) bei den übrigen Renten aus Versicherungsfällen vor dem 1. Januar 1957, wenn sie nach § 3
+
+angepaßt werden würden.
 
 ### § 5
 
@@ -62,14 +84,17 @@ Leistungen nach § 27 des Sozialversicherungs-Angleichungsgesetzes Saar vom 15. 
 
 Die Vorschriften dieses Artikels gelten im Saarland unter Berücksichtigung der Fassung, in der die in den §§ 1 bis 7 aufgeführten Vorschriften im Saarland anzuwenden sind, und zwar auch für Renten, die nach Artikel 2 § 15 des Gesetzes Nr. 591 zur Einführung des Arbeiterrentenversicherungs-Neuregelungsgesetzes im Saarland vom 13. Juli 1957 (Amtsblatt des Saarlands S. 779), Artikel 2 § 17 des Gesetzes Nr. 590 zur Einführung des Angestelltenversicherungs-Neuregelungsgesetzes im Saarland vom 13. Juli 1957 (Amtsblatt des Saarlands S. 789) und Artikel 4 § 9 des Gesetzes Nr. 635 zur Einführung des Reichsknappschaftsgesetzes und des Knappschaftsrentenversicherungs-Neuregelungsgesetzes im Saarland vom 18. Juni 1958 (Amtsblatt des Saarlands S. 1099) gewährt werden.
 
-## Art II: Anpassung der Geldleistungen aus
-der gesetzlichen Unfallversicherung
+## Art II: Anpassung der Geldleistungen aus der gesetzlichen Unfallversicherung
 
 ### § 1
 
 (1) In der gesetzlichen Unfallversicherung werden aus Anlaß der Veränderungen der durchschnittlichen Bruttolohn- und -gehaltssumme zwischen den Kalenderjahren 1961 und 1962 die vom Jahresarbeitsverdienst abhängigen Geldleistungen für Unfälle, die im Jahre 1961 oder früher eingetreten sind, für Bezugszeiten vom 1. Januar 1964 an nach Maßgabe der §§ 2 und 3 angepaßt.
 
-(2) Absatz 1 gilt nicht, soweit der Jahresarbeitsverdienst nach dem Ortslohn berechnet ist, soweit die Geldleistungen in der landwirtschaftlichen Unfallversicherung nach einem durchschnittlichen Jahresarbeitsverdienst berechnet sind, soweit die Geldleistungen auf Grund des § 12 des Zweiten Gesetzes zur vorläufigen Neuregelung von Geldleistungen in der gesetzlichen Unfallversicherung vom 29. Dezember 1960 (Bundesgesetzbl. I S. 1085) oder auf Grund des § 2 Nr. 11 des Gesetzes Nr. 673 zur Anpassung der gesetzlichen Unfallversicherung an die im übrigen Bundesgebiet geltenden Vorschriften vom 19. Juni 1959 (Amtsblatt des Saarlands S. 1045) gewährt werden.
+(2) Absatz 1 gilt nicht, soweit der Jahresarbeitsverdienst nach dem Ortslohn berechnet ist,
+
+soweit die Geldleistungen in der landwirtschaftlichen Unfallversicherung nach einem durchschnittlichen Jahresarbeitsverdienst berechnet sind,
+
+soweit die Geldleistungen auf Grund des § 12 des Zweiten Gesetzes zur vorläufigen Neuregelung von Geldleistungen in der gesetzlichen Unfallversicherung vom 29. Dezember 1960 (Bundesgesetzbl. I S. 1085) oder auf Grund des § 2 Nr. 11 des Gesetzes Nr. 673 zur Anpassung der gesetzlichen Unfallversicherung an die im übrigen Bundesgebiet geltenden Vorschriften vom 19. Juni 1959 (Amtsblatt des Saarlands S. 1045) gewährt werden.
 
 (3) Als Geldleistung im Sinne des Absatzes 1 gilt auch eine Leistung nach § 27 des Sozialversicherungs-Angleichungsgesetzes Saar vom 15. Juni 1963 (Bundesgesetzbl. I S. 402), die von einem Träger der gesetzlichen Unfallversicherung zu gewähren ist.
 
@@ -109,10 +134,11 @@ Ist in der landwirtschaftlichen Unfallversicherung für Gruppen von Versicherten
 
 (2) Ergibt eine spätere Überprüfung, daß die Anpassung fehlerhaft ist, so ist sie zu berichtigen. Die Rente ist in ihrer bisherigen Höhe bis zum Ablauf des Monats zu gewähren, in dem der Berichtigungsbescheid zugestellt wird. Eine Rückforderung überzahlter Beträge findet nicht statt. Die Berichtigung ist nur bis zum 31. Dezember 1964 zulässig.
 
+(3) §§ 627 und 1300 der Reichsversicherungsordnung, § 79 des Angestelltenversicherungsgesetzes und § 93 Abs. 1 des Reichsknappschaftsgesetzes bleiben unberührt.
+
 > Art. III § 3 Abs. 3 Kursivdruck: § 627 u. § 1300 RVO aufgeh. durch Art. II § 4 Nr. 1, § 79 AVG aufgeh. durch Art. II § 6 Nr. 1 u. § 93 Abs. 1 RKG aufgeh. durch Art. II § 8 Nr. 1 G v. 18.8.1980 I 1469 mWv 1.1.1981
 
-## Art IV: Neufestsetzung der Ortslöhne und
-Schlußvorschriften
+## Art IV: Neufestsetzung der Ortslöhne und Schlußvorschriften
 
 ### § 1
 

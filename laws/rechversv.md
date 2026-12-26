@@ -12,6 +12,97 @@ Auf Grund des § 330 Abs. 1, 3 und 4 des Handelsgesetzbuchs in der im Bundesgese
 
 ### Inhaltsübersicht
 
+| Abschnitt 1 |  |
+| --- | --- |
+| Anwendungsbereich |  |
+| § 1 | Anwendungsbereich |
+| Abschnitt 2 |  |
+| Bilanz und Gewinn- und Verlustrechnung |  |
+| § 2 | Formblätter |
+| § 3 | Zusammenfassung von Posten |
+| § 4 | Davon-Vermerke |
+| § 5 | Zusätze |
+| Abschnitt 3 |  |
+| Vorschriften zu einzelnen Posten der Bilanz |  |
+| Unterabschnitt 1 |  |
+| Posten der Aktivseite |  |
+| § 6 | Immaterielle Vermögensgegenstände |
+| § 7 | Aktien, Anteile oder Aktien an Investmentvermögen und andere nicht festverzinsliche Wertpapiere |
+| § 8 | Inhaberschuldverschreibungen und andere festverzinsliche Wertpapiere |
+| § 9 | Hypotheken-, Grundschuld- und Rentenschuldforderungen |
+| § 10 | Sonstige Ausleihungen |
+| § 11 | Einlagen bei Kreditinstituten |
+| § 12 | Andere Kapitalanlagen |
+| § 13 | Depotforderungen aus dem in Rückdeckung übernommenen Versicherungsgeschäft |
+| § 14 | Kapitalanlagen für Rechnung und Risiko von Inhabern von Lebensversicherungspolicen |
+| § 15 | Forderungen aus dem selbst abgeschlossenen Versicherungsgeschäft |
+| § 16 | Abrechnungsforderungen aus dem Rückversicherungsgeschäft |
+| § 17 | Sonstige Forderungen |
+| § 18 | Sachanlagen und Vorräte |
+| § 19 | Andere Vermögensgegenstände |
+| § 20 | Abgegrenzte Zinsen und Mieten |
+| § 21 | Ausgleichsbetrag |
+| Unterabschnitt 2 |  |
+| Posten der Passivseite |  |
+| § 22 | Nachrangige Verbindlichkeiten |
+| § 23 | Anteile für das in Rückdeckung gegebene Versicherungsgeschäft an den Bruttobeträgen der versicherungstechnischen Rückstellungen |
+| § 24 | Beitragsüberträge |
+| § 25 | Deckungsrückstellung |
+| § 26 | Rückstellung für noch nicht abgewickelte Versicherungsfälle |
+| § 27 | Näherungs- und Vereinfachungsverfahren |
+| § 28 | Rückstellung für erfolgsabhängige und erfolgsunabhängige Beitragsrückerstattung |
+| § 29 | Schwankungsrückstellung |
+| § 30 | Der Schwankungsrückstellung ähnliche Rückstellungen |
+| § 31 | Sonstige versicherungstechnische Rückstellungen |
+| § 32 | Versicherungstechnische Rückstellungen im Bereich der Lebensversicherung, wenn das Anlagerisiko von den Versicherungsnehmern getragen wird |
+| § 33 | Depotverbindlichkeiten aus dem in Rückdeckung gegebenen Versicherungsgeschäft |
+| § 34 | Abrechnungsverbindlichkeiten aus dem Rückversicherungsgeschäft |
+| § 35 | Ausgleichsbetrag |
+| Abschnitt 4 |  |
+| Vorschriften zu einzelnen Posten der Gewinn- und Verlustrechnung |  |
+| § 36 | Gebuchte Bruttobeiträge |
+| § 37 | Abgegebene Rückversicherungsbeiträge |
+| § 38 | Technischer Zinsertrag für eigene Rechnung |
+| § 39 | Nicht realisierte Gewinne aus Kapitalanlagen, nicht realisierte Verluste aus Kapitalanlagen |
+| § 40 | Sonstige versicherungstechnische Erträge für eigene Rechnung |
+| § 41 | Aufwendungen für Versicherungsfälle für eigene Rechnung |
+| § 42 | Aufwendungen für erfolgsabhängige und erfolgsunabhängige Beitragsrückerstattungen für eigene Rechnung |
+| § 43 | Aufwendungen für den Versicherungsbetrieb für eigene Rechnung |
+| § 44 | Sonstige versicherungstechnische Aufwendungen für eigene Rechnung |
+| § 45 | Erträge aus Kapitalanlagen |
+| § 46 | Aufwendungen für Kapitalanlagen |
+| § 47 | Sonstige Erträge |
+| § 48 | Sonstige Aufwendungen |
+| § 49 | Sonstige Steuern |
+| § 50 | Ausgleichsposten |
+| Abschnitt 5 |  |
+| Anhang |  |
+| § 51 | Zusätzliche Erläuterungen |
+| § 52 | Zusätzliche Pflichtangaben |
+| § 53 | Versicherungsunternehmen, die im selbst abgeschlossenen Versicherungsgeschäft mehrere Geschäftszweige betreiben |
+| § 54 | Zeitwert der Kapitalanlagen |
+| § 55 | Zeitwert der Grundstücke, grundstücksgleichen Rechte und Bauten einschließlich der Bauten auf fremden Grundstücken |
+| § 56 | Zeitwert der übrigen Kapitalanlagen |
+| Abschnitt 6 |  |
+| Lagebericht |  |
+| § 57 | Lagebericht |
+| Abschnitt 7 |  |
+| Konzernrechnungslegung |  |
+| § 58 | Konzernbilanz und Konzern-Gewinn- und Verlustrechnung |
+| § 59 | Konzernanhang |
+| § 60 | Konzernlagebericht |
+| Abschnitt 8 |  |
+| Befreiungen und Vereinfachungen für bestimmte Versicherungsunternehmen |  |
+| § 61 | Befreiungen |
+| § 62 | Vereinfachungen |
+| Abschnitt 9 |  |
+| Ordnungswidrigkeiten |  |
+| § 63 | Ordnungswidrigkeiten |
+| Abschnitt 10 |  |
+| Schlußvorschriften |  |
+| § 64 | Übergangsvorschriften |
+| § 65 | Inkrafttreten, Außerkrafttreten |
+
 ## Abschnitt 1: Anwendungsbereich
 
 ### § 1 — Anwendungsbereich
@@ -32,13 +123,41 @@ Versicherungsunternehmen haben an Stelle des § 266 des Handelsgesetzbuchs über
 
 4. soweit es sich um Schaden- und Unfallversicherungsunternehmen handelt, die auch das selbst abgeschlossene Krankenversicherungsgeschäft nach Art der Lebensversicherung betreiben, an Stelle von Formblatt 2 das anliegende Formblatt 4, wenn dieses Geschäft einen größeren Umfang hat,
 
+anzuwenden, soweit für bestimmte Arten und Rechtsformen von Versicherungsunternehmen oder wegen ihrer Größe nachfolgend oder in den Fußnoten zu den Formblättern nichts anderes vorgeschrieben ist. Als Rückversicherungsunternehmen gelten nur solche Unternehmen, die ausschließlich die Rückversicherung betreiben.
+
 ### § 3 — Zusammenfassung von Posten
 
 In der
 
-1. Bilanz (Formblatt 1) können bei den Postena)Kapitalanlagen in verbundenen Unternehmen und Beteiligungen (Aktivposten C Nr. II), b)Sonstige Kapitalanlagen (Aktivposten C Nr. III), c)Forderungen aus dem selbst abgeschlossenen Versicherungsgeschäft (Aktivposten E Nr. I), d)Andere Rückstellungen (Passivposten G), e)Verbindlichkeiten aus dem selbst abgeschlossenen Versicherungsgeschäft (Passivposten I Nr. I) Kapitalanlagen in verbundenen Unternehmen und Beteiligungen (Aktivposten C Nr. II), Sonstige Kapitalanlagen (Aktivposten C Nr. III), Forderungen aus dem selbst abgeschlossenen Versicherungsgeschäft (Aktivposten E Nr. I), Andere Rückstellungen (Passivposten G), Verbindlichkeiten aus dem selbst abgeschlossenen Versicherungsgeschäft (Passivposten I Nr. I) die mit einer arabischen oder römischen Zahl oder mit einem kleinen Buchstaben versehenen Unterposten, und in der
+1. Bilanz (Formblatt 1) können bei den Posten
 
-2. Gewinn- und Verlustrechnung können bei den Postena)Veränderung der übrigen versicherungstechnischen Netto-Rückstellungen (Formblätter 2 und 4, jeweils Posten Nr. I 5), b)Aufwendungen für den Versicherungsbetrieb für eigene Rechnung (Formblatt 2 Posten Nr. I 7, Formblatt 3 Posten Nr.I 9, Formblatt 4 Posten Nr. I 7 und Nr. II 9), c)Erträge aus Kapitalanlagen (Formblatt 2 Posten Nr. II 1, Formblatt 3 Posten Nr. I 3, Formblatt 4 Posten Nr. II 3 und Nr. III 2), d)Aufwendungen für Kapitalanlagen (Formblatt 2 Posten Nr. II 2, Formblatt 3 Posten Nr. I 10, Formblatt 4 Posten Nr. II 10 und Nr. III 3) Veränderung der übrigen versicherungstechnischen Netto-Rückstellungen (Formblätter 2 und 4, jeweils Posten Nr. I 5), Aufwendungen für den Versicherungsbetrieb für eigene Rechnung (Formblatt 2 Posten Nr. I 7, Formblatt 3 Posten Nr.I 9, Formblatt 4 Posten Nr. I 7 und Nr. II 9), Erträge aus Kapitalanlagen (Formblatt 2 Posten Nr. II 1, Formblatt 3 Posten Nr. I 3, Formblatt 4 Posten Nr. II 3 und Nr. III 2), Aufwendungen für Kapitalanlagen (Formblatt 2 Posten Nr. II 2, Formblatt 3 Posten Nr. I 10, Formblatt 4 Posten Nr. II 10 und Nr. III 3) die mit kleinen Buchstaben versehenen Unterposten zusammengefaßt werden, wennaa)ihr Betrag für die Vermittlung eines den tatsächlichen Verhältnissen entsprechenden Bildes im Sinne des § 264 Abs.2 des Handelsgesetzbuchs nicht erheblich ist oder bb)dadurch die Darstellung klarer wird; in diesem Fall müssen die zusammengefaßten Posten jedoch im Anhang gesondert ausgewiesen werden. ihr Betrag für die Vermittlung eines den tatsächlichen Verhältnissen entsprechenden Bildes im Sinne des § 264 Abs.2 des Handelsgesetzbuchs nicht erheblich ist oder dadurch die Darstellung klarer wird; in diesem Fall müssen die zusammengefaßten Posten jedoch im Anhang gesondert ausgewiesen werden.
+a) Kapitalanlagen in verbundenen Unternehmen und Beteiligungen (Aktivposten C Nr. II),
+
+b) Sonstige Kapitalanlagen (Aktivposten C Nr. III),
+
+c) Forderungen aus dem selbst abgeschlossenen Versicherungsgeschäft (Aktivposten E Nr. I),
+
+d) Andere Rückstellungen (Passivposten G),
+
+e) Verbindlichkeiten aus dem selbst abgeschlossenen Versicherungsgeschäft (Passivposten I Nr. I)
+
+die mit einer arabischen oder römischen Zahl oder mit einem kleinen Buchstaben versehenen Unterposten, und in der
+
+2. Gewinn- und Verlustrechnung können bei den Posten
+
+a) Veränderung der übrigen versicherungstechnischen Netto-Rückstellungen (Formblätter 2 und 4, jeweils Posten Nr. I 5),
+
+b) Aufwendungen für den Versicherungsbetrieb für eigene Rechnung (Formblatt 2 Posten Nr. I 7, Formblatt 3 Posten Nr.I 9, Formblatt 4 Posten Nr. I 7 und Nr. II 9),
+
+c) Erträge aus Kapitalanlagen (Formblatt 2 Posten Nr. II 1, Formblatt 3 Posten Nr. I 3, Formblatt 4 Posten Nr. II 3 und Nr. III 2),
+
+d) Aufwendungen für Kapitalanlagen (Formblatt 2 Posten Nr. II 2, Formblatt 3 Posten Nr. I 10, Formblatt 4 Posten Nr. II 10 und Nr. III 3)
+
+die mit kleinen Buchstaben versehenen Unterposten zusammengefaßt werden, wenn
+
+aa) ihr Betrag für die Vermittlung eines den tatsächlichen Verhältnissen entsprechenden Bildes im Sinne des § 264 Abs.2 des Handelsgesetzbuchs nicht erheblich ist oder
+
+bb) dadurch die Darstellung klarer wird; in diesem Fall müssen die zusammengefaßten Posten jedoch im Anhang gesondert ausgewiesen werden.
 
 ### § 4 — Davon-Vermerke
 
@@ -76,8 +195,7 @@ In der Bilanz (Formblatt 1) sind jeweils gesondert anzugeben:
 
 Im Posten "Aktien, Anteile oder Aktien an Investmentvermögen und andere nicht festverzinsliche Wertpapiere" sind Aktien auszuweisen, soweit sie nicht im Posten "Anteile an verbundenen Unternehmen" oder im Posten "Beteiligungen" auszuweisen sind, ferner insbesondere Zwischenscheine, Anteile oder Aktien an Investmentvermögen, Optionsscheine, Gewinnanteilscheine, als Inhaber- oder Orderpapiere ausgestaltete börsenfähige Genußscheine sowie andere nicht festverzinsliche Wertpapiere, soweit sie börsennotiert sind. Vor Fälligkeit hereingenommene Gewinnanteilscheine sind ebenfalls hier aufzunehmen.
 
-### § 8 — Inhaberschuldverschreibungen und andere festverzinsliche
-Wertpapiere
+### § 8 — Inhaberschuldverschreibungen und andere festverzinsliche Wertpapiere
 
 (1) Als Inhaberschuldverschreibungen und andere festverzinsliche Wertpapiere sind insbesondere die folgenden Rechte auszuweisen, wenn sie börsenfähig sind und nicht im Posten "Ausleihungen an verbundene Unternehmen", im Posten "Ausleihungen an Unternehmen, mit denen ein Beteiligungsverhältnis besteht" oder im Posten "Sonstige Ausleihungen" auszuweisen sind: Festverzinsliche Inhaberschuldverschreibungen und andere festverzinsliche Inhaberpapiere, unabhängig davon, ob sie in Wertpapierurkunden verbrieft oder als Wertrechte ausgestaltet sind, Orderschuldverschreibungen, die Teile einer Gesamtemission sind, Schatzwechsel, Schatzanweisungen und andere Geldmarktpapiere (commercial papers, euronotes, certificates of deposit, bons de caisse und ähnliche verbriefte Rechte) sowie Kassenobligationen. Vor Fälligkeit hereingenommene Zinsscheine sind ebenfalls hier aufzunehmen.
 
@@ -97,7 +215,11 @@ Im Posten "Hypotheken-, Grundschuld- und Rentenschuldforderungen" sind Forderung
 
 3. Darlehen und Vorauszahlungen auf Versicherungsscheine;
 
-4. übrige Ausleihungen, zu denen insbesondere gehören:a)Tilgungsstreckungsdarlehen; b)Darlehen und Gehaltsvorschüsse an Mitarbeiter (Arbeitnehmer und selbständige Versicherungsvermittler) in Höhe von mehr als sechs Monatsbezügen; geringere Ausleihungen sind unter dem Posten "Sonstige Forderungen" auszuweisen. Tilgungsstreckungsdarlehen; Darlehen und Gehaltsvorschüsse an Mitarbeiter (Arbeitnehmer und selbständige Versicherungsvermittler) in Höhe von mehr als sechs Monatsbezügen; geringere Ausleihungen sind unter dem Posten "Sonstige Forderungen" auszuweisen.
+4. übrige Ausleihungen, zu denen insbesondere gehören:
+
+a) Tilgungsstreckungsdarlehen;
+
+b) Darlehen und Gehaltsvorschüsse an Mitarbeiter (Arbeitnehmer und selbständige Versicherungsvermittler) in Höhe von mehr als sechs Monatsbezügen; geringere Ausleihungen sind unter dem Posten "Sonstige Forderungen" auszuweisen.
 
 (2) Der Betrag der in Absatz 1 Nr. 3 bezeichneten Darlehen und Vorauszahlungen ist im Anhang anzugeben, wenn er sich nicht aus der Bilanz ergibt. Die übrigen Ausleihungen sind aufzugliedern, wenn sie einen größeren Umfang haben.
 
@@ -109,8 +231,7 @@ Im Posten "Einlagen bei Kreditinstituten" sind die Guthaben und Sparguthaben bei
 
 Im Posten "Andere Kapitalanlagen" sind auch die Ausgleichsforderungen aus der Währungsreform von 1948 auszuweisen. Die "Anderen Kapitalanlagen" sind im Anhang zu erläutern, wenn sie einen größeren Umfang haben.
 
-### § 13 — Depotforderungen aus dem in Rückdeckung übernommenen
-Versicherungsgeschäft
+### § 13 — Depotforderungen aus dem in Rückdeckung übernommenen Versicherungsgeschäft
 
 (1) Im Posten "Depotforderungen aus dem in Rückdeckung übernommenen Versicherungsgeschäft" sind von Unternehmen, die die Rückversicherung betreiben, die Forderungen an Vorversicherer in Höhe der von diesen einbehaltenen Sicherheiten oder der bei diesen oder Dritten gestellten Sicherheiten auszuweisen.
 
@@ -118,8 +239,7 @@ Versicherungsgeschäft
 
 (3) Verbleiben die bei einem Vorversicherer oder Dritten hinterlegten Wertpapiere im Eigentum des rückversichernden Unternehmens, sind sie bei diesem als Wertpapiere unter den jeweiligen Kapitalanlageposten auszuweisen. Absatz 1 ist insoweit nicht anzuwenden.
 
-### § 14 — Kapitalanlagen für Rechnung und Risiko von Inhabern
-von Lebensversicherungspolicen
+### § 14 — Kapitalanlagen für Rechnung und Risiko von Inhabern von Lebensversicherungspolicen
 
 (1) Auszuweisen sind in der Lebensversicherung die Kapitalanlagen, nach deren Wert sich der Wert oder die Überschüsse bei fondsgebundenen Verträgen bestimmen, und Kapitalanlagen zur Deckung von Verbindlichkeiten aus Verträgen, bei denen die Leistung indexgebunden ist, ferner solche Kapitalanlagen, die für die Mitglieder eines Tontinenunternehmens gehalten werden und zur Verteilung an diese bestimmt sind.
 
@@ -163,9 +283,7 @@ Niederlassungen haben als letzten Posten der Aktivseite den Posten "Ausgleichsbe
 
 Im Posten "Nachrangige Verbindlichkeiten" sind Verbindlichkeiten auszuweisen, die im Falle der Liquidation oder der Insolvenz erst nach den Forderungen der anderen Gläubiger erfüllt werden dürfen.
 
-### § 23 — Anteile für das in Rückdeckung gegebene Versicherungsgeschäft
-an den Bruttobeträgen der versicherungstechnischen
-Rückstellungen
+### § 23 — Anteile für das in Rückdeckung gegebene Versicherungsgeschäft an den Bruttobeträgen der versicherungstechnischen Rückstellungen
 
 Die Anteile für das in Rückdeckung gegebene Versicherungsgeschäft an den versicherungstechnischen Rückstellungen umfassen die Beträge, um die sich die Bruttobeträge der versicherungstechnischen Rückstellungen auf Grund der vertraglichen Abmachungen mit den Rückversicherern mindern. Die entsprechenden Anteile an dem Bruttobetrag der Beitragsüberträge sind gemäß § 24 zu berechnen; im Falle der Kündigung des Rückversicherungsvertrags gilt Satz 1.
 
@@ -247,7 +365,23 @@ Der Bruttobetrag der Beitragsüberträge gemäß § 341e Abs. 2 Nr. 1 des Handel
 
 1. die Entwicklung (Anfangsbestand, Zuführungen, Entnahmen, Endbestand) der Rückstellung für Beitragsrückerstattung;
 
-2. die Teile der Rückstellung für Beitragsrückerstattung, die entfallen a)auf bereits festgelegte, aber noch nicht zugeteilte laufende Überschussanteile;b)auf bereits festgelegte, aber noch nicht zugeteilte Schlussüberschussanteile und Schlusszahlungen;c)auf bereits festgelegte, aber noch nicht zugeteilte Beträge für die Mindestbeteiligung an Bewertungsreserven;d)auf bereits festgelegte, aber noch nicht zugeteilte Beträge zur Beteiligung an Bewertungsreserven, jedoch ohne Beträge nach Buchstabe c;e)auf den Teil des Schlussüberschussanteilfonds, der für die Finanzierung von Gewinnrenten zurückgestellt wird, jedoch ohne Beträge nach Buchstabe a;f)auf den Teil des Schlussüberschussanteilfonds, der für die Finanzierung von Schlussüberschussanteilen und Schlusszahlungen zurückgestellt wird, jedoch ohne Beträge nach den Buchstaben b und e;g)auf den Teil des Schlussüberschussanteilfonds, der für die Finanzierung der Mindestbeteiligung an Bewertungsreserven zurückgestellt wird, jedoch ohne Beträge nach Buchstabe c;h)auf den ungebundenen Teil (Rückstellung für Beitragsrückerstattung ohne die Buchstaben a bis g); auf bereits festgelegte, aber noch nicht zugeteilte laufende Überschussanteile; auf bereits festgelegte, aber noch nicht zugeteilte Schlussüberschussanteile und Schlusszahlungen; auf bereits festgelegte, aber noch nicht zugeteilte Beträge für die Mindestbeteiligung an Bewertungsreserven; auf bereits festgelegte, aber noch nicht zugeteilte Beträge zur Beteiligung an Bewertungsreserven, jedoch ohne Beträge nach Buchstabe c; auf den Teil des Schlussüberschussanteilfonds, der für die Finanzierung von Gewinnrenten zurückgestellt wird, jedoch ohne Beträge nach Buchstabe a; auf den Teil des Schlussüberschussanteilfonds, der für die Finanzierung von Schlussüberschussanteilen und Schlusszahlungen zurückgestellt wird, jedoch ohne Beträge nach den Buchstaben b und e; auf den Teil des Schlussüberschussanteilfonds, der für die Finanzierung der Mindestbeteiligung an Bewertungsreserven zurückgestellt wird, jedoch ohne Beträge nach Buchstabe c; auf den ungebundenen Teil (Rückstellung für Beitragsrückerstattung ohne die Buchstaben a bis g);
+2. die Teile der Rückstellung für Beitragsrückerstattung, die entfallen
+
+a) auf bereits festgelegte, aber noch nicht zugeteilte laufende Überschussanteile;
+
+b) auf bereits festgelegte, aber noch nicht zugeteilte Schlussüberschussanteile und Schlusszahlungen;
+
+c) auf bereits festgelegte, aber noch nicht zugeteilte Beträge für die Mindestbeteiligung an Bewertungsreserven;
+
+d) auf bereits festgelegte, aber noch nicht zugeteilte Beträge zur Beteiligung an Bewertungsreserven, jedoch ohne Beträge nach Buchstabe c;
+
+e) auf den Teil des Schlussüberschussanteilfonds, der für die Finanzierung von Gewinnrenten zurückgestellt wird, jedoch ohne Beträge nach Buchstabe a;
+
+f) auf den Teil des Schlussüberschussanteilfonds, der für die Finanzierung von Schlussüberschussanteilen und Schlusszahlungen zurückgestellt wird, jedoch ohne Beträge nach den Buchstaben b und e;
+
+g) auf den Teil des Schlussüberschussanteilfonds, der für die Finanzierung der Mindestbeteiligung an Bewertungsreserven zurückgestellt wird, jedoch ohne Beträge nach Buchstabe c;
+
+h) auf den ungebundenen Teil (Rückstellung für Beitragsrückerstattung ohne die Buchstaben a bis g);
 
 3. für die einzelnen Abrechnungsverbände beziehungsweise Bestandsgruppen die festgesetzten Überschussanteile und gegebenenfalls der verwendete Ansammlungszinssatz unter Angabe des Zuteilungsjahres;
 
@@ -303,9 +437,7 @@ Auf die Bildung von Schwankungsrückstellungen nach § 341h Abs. 1 des Handelsge
 
 3. die Rückstellung für die erfolgsunabhängige Beitragsrückerstattung, soweit sie vorsorglich bei einem mehrjährigen Beobachtungszeitraum vor Ablauf dieses Zeitraums gebildet wird.
 
-### § 32 — Versicherungstechnische Rückstellungen im Bereich
-der Lebensversicherung, wenn das Anlagerisiko
-von den Versicherungsnehmern getragen wird
+### § 32 — Versicherungstechnische Rückstellungen im Bereich der Lebensversicherung, wenn das Anlagerisiko von den Versicherungsnehmern getragen wird
 
 (1) Unter diesem Posten sind die versicherungstechnischen Rückstellungen für Verpflichtungen des Versicherungsunternehmens aus Lebensversicherungsverträgen auszuweisen, deren Wert oder Ertrag sich nach Kapitalanlagen bestimmt, für die der Versicherungsnehmer das Risiko trägt oder bei denen die Leistung indexgebunden ist.
 
@@ -313,8 +445,7 @@ von den Versicherungsnehmern getragen wird
 
 (3) Versicherungstechnische Rückstellungen für Verpflichtungen eines Tontinenbetreibers gegenüber den Mitgliedern einer Tontine sind ebenfalls hier auszuweisen.
 
-### § 33 — Depotverbindlichkeiten aus dem in Rückdeckung
-gegebenen Versicherungsgeschäft
+### § 33 — Depotverbindlichkeiten aus dem in Rückdeckung gegebenen Versicherungsgeschäft
 
 (1) Im Posten "Depotverbindlichkeiten aus dem in Rückdeckung gegebenen Versicherungsgeschäft" sind die Verbindlichkeiten gegenüber Rückversicherern in Höhe der Beträge auszuweisen, die vom bilanzierenden Versicherungsunternehmen als Sicherheit einbehalten oder ihm vom Rückversicherer zu diesem Zweck belassen worden sind.
 
@@ -328,8 +459,7 @@ Im Posten "Abrechnungsverbindlichkeiten aus dem Rückversicherungsgeschäft" sin
 
 Niederlassungen haben als letzten Posten der Passivseite den Posten "Ausgleichsbetrag" einzufügen, wenn sich ein Überhang der Aktivposten über die übrigen Passivposten ergibt. Beträge, die als Eigenkapital gewidmet sind und keine feste Kaution darstellen, sind nicht hier, sondern unter dem Passivposten "Kapitalrücklage" auszuweisen.
 
-## Abschnitt 4: Vorschriften zu einzelnen Posten der Gewinn- und
-Verlustrechnung
+## Abschnitt 4: Vorschriften zu einzelnen Posten der Gewinn- und Verlustrechnung
 
 ### § 36 — Gebuchte Bruttobeiträge
 
@@ -359,6 +489,8 @@ Verlustrechnung
 
 2. die Abschreibungen von uneinbringlich gewordenen Beitragsforderungen an die Versicherungsnehmer sowie die Aufwendungen aus der Bildung und Erhöhung der Pauschalwertberichtigung zu den Beitragsforderungen an die Versicherungsnehmer.
 
+Die Beiträge gemäß Absatz 1 dürfen nicht um Beitragsrückerstattungen und Provisionen an die Versicherungsvermittler gekürzt werden.
+
 (3) Im Unterposten "Gebuchte Bruttobeiträge" sind, soweit es sich um das in Rückdeckung übernommene Versicherungsgeschäft handelt, folgende Beiträge auszuweisen:
 
 1. die von den Vorversicherern für das Geschäftsjahr gutgeschriebenen Beiträge und Nebenleistungen der Versicherungsnehmer;
@@ -366,6 +498,8 @@ Verlustrechnung
 2. die von einem Versicherungspool übernommenen Beiträge;
 
 3. die bei Abschluß oder Erhöhung des in Rückdeckung übernommenen Versicherungsgeschäfts vom Vorversicherer erhaltenen Portefeuille-Eintrittsbeiträge.
+
+Von den Beiträgen gemäß Satz 1 sind die bei Aufgabe oder Verminderung des in Rückdeckung übernommenen Versicherungsgeschäfts an den Vorversicherer abgeführten Portefeuille-Austrittsbeiträge abzusetzen.
 
 ### § 37 — Abgegebene Rückversicherungsbeiträge
 
@@ -377,6 +511,8 @@ Im Unterposten "Abgegebene Rückversicherungsbeiträge" sind folgende Beträge a
 
 3. die bei Abschluß oder Erhöhung des in Rückdeckung gegebenen Versicherungsgeschäfts an den Rückversicherer abgeführten Portefeuille-Eintrittsbeiträge.
 
+Von den Beträgen gemäß Satz 1 sind die bei Aufgabe oder Verminderung des in Rückdeckung gegebenen Versicherungsgeschäfts vom Rückversicherer erhaltenen Portefeuille-Austrittsbeiträge abzusetzen.
+
 ### § 38 — Technischer Zinsertrag für eigene Rechnung
 
 (1) Im Posten "Technischer Zinsertrag für eigene Rechnung" sind von den Schaden- und Unfallversicherungsunternehmen sowie Rückversicherungsunternehmen folgende Zinserträge auszuweisen:
@@ -387,23 +523,29 @@ Im Unterposten "Abgegebene Rückversicherungsbeiträge" sind folgende Beträge a
 
 3. die Depotzinserträge aus den bei den Vorversicherern in Höhe der Brutto-Deckungsrückstellungen gestellten Sicherheiten für die in Rückdeckung übernommenen Lebens-, Kranken- sowie Schaden- und Unfallversicherungen nach Art der Lebensversicherung.
 
+Von den Beträgen gemäß Satz 1 sind die an die Rückversicherer gezahlten Depotzinsen abzusetzen, soweit sie die einbehaltenen Sicherheiten für die Anteile der Rückversicherer an den in Satz 1 genannten versicherungstechnischen Brutto-Rückstellungen betreffen.
+
 (2) Im Anhang ist der Grund der Übertragung und die Berechnungsgrundlage zu erläutern.
 
-### § 39 — Nicht realisierte Gewinne aus Kapitalanlagen, nicht
-realisierte Verluste aus Kapitalanlagen
+### § 39 — Nicht realisierte Gewinne aus Kapitalanlagen, nicht realisierte Verluste aus Kapitalanlagen
 
 Lebensversicherungsunternehmen haben die nicht realisierten Gewinne oder Verluste aus den Kapitalanlagen für Rechnung und Risiko von Inhabern von Lebensversicherungspolicen im Posten "Nicht realisierte Gewinne aus Kapitalanlagen" oder im Posten "Nicht realisierte Verluste aus Kapitalanlagen" auszuweisen.
 
-### § 40 — Sonstige versicherungstechnische Erträge für eigene
-Rechnung
+### § 40 — Sonstige versicherungstechnische Erträge für eigene Rechnung
 
 Im Posten "Sonstige versicherungstechnische Erträge für eigene Rechnung" sind die versicherungstechnischen Erträge auszuweisen, die einem anderen Posten nicht zugeordnet werden können. Hierzu gehören insbesondere:
 
-1. bei allen Versicherungsunternehmen die von den Versicherungsnehmerna)zu leistenden Mahngebühren und Verzugszinsen; b)nicht abgehobenen, verjährten Beitragsrückerstattungen; zu leistenden Mahngebühren und Verzugszinsen; nicht abgehobenen, verjährten Beitragsrückerstattungen;
+1. bei allen Versicherungsunternehmen die von den Versicherungsnehmern
+
+a) zu leistenden Mahngebühren und Verzugszinsen;
+
+b) nicht abgehobenen, verjährten Beitragsrückerstattungen;
 
 2. bei den Lebensversicherungsunternehmen zusätzlich die Erträge aus der Erhöhung der aktivierten, noch nicht fälligen Ansprüche an die Versicherungsnehmer;
 
 3. bei den Pensions- und Sterbekassen zusätzlich neben den unter Nummer 2 genannten Erträgen die Erträge aus den Zuwendungen von Mitglieds- oder Trägerunternehmen zur vollständigen oder teilweisen Deckung der Aufwendungen für den Versicherungsbetrieb.
+
+Von den vorstehenden Erträgen sind die Anteile der Rückversicherer abzusetzen.
 
 ### § 41 — Aufwendungen für Versicherungsfälle für eigene Rechnung
 
@@ -417,8 +559,7 @@ Im Posten "Sonstige versicherungstechnische Erträge für eigene Rechnung" sind 
 
 (5) Ist das Ergebnis aus der Abwicklung der aus dem vorhergehenden Geschäftsjahr übernommenen Rückstellung für noch nicht abgewickelte Versicherungsfälle erheblich, so ist dieses nach Art und Höhe im Anhang zu erläutern.
 
-### § 42 — Aufwendungen für erfolgsabhängige und erfolgsunabhängige
-Beitragsrückerstattungen für eigene Rechnung
+### § 42 — Aufwendungen für erfolgsabhängige und erfolgsunabhängige Beitragsrückerstattungen für eigene Rechnung
 
 (1) Die Aufwendungen für die erfolgsabhängige Beitragsrückerstattung in der Lebens- und Krankenversicherung umfassen die Zuführungen zur Rückstellung für erfolgsabhängige Beitragsrückerstattung.
 
@@ -428,10 +569,11 @@ Beitragsrückerstattungen für eigene Rechnung
 
 2. die Verluste aus der Abwicklung der aus dem vorhergehenden Geschäftsjahr übernommenen Rückstellungen; entsprechende Gewinne vermindern die Aufwendungen.
 
+Von den in Absatz 1 und in Satz 1 bezeichneten Aufwendungen sind die Anteile der Rückversicherer abzusetzen.
+
 (3) Erreichen die erfolgsabhängigen und die erfolgsunabhängigen Beitragsrückerstattungen an die Versicherungsnehmer einen größeren Umfang, so sind sie im Anhang getrennt anzugeben.
 
-### § 43 — Aufwendungen für den Versicherungsbetrieb für eigene
-Rechnung
+### § 43 — Aufwendungen für den Versicherungsbetrieb für eigene Rechnung
 
 (1) Die gesamten Personal- und Sachaufwendungen des Unternehmens zuzüglich der kalkulatorischen Mietaufwendungen für die eigengenutzten Grundstücke und Bauten sind folgenden Funktionsbereichen zuzuordnen:
 
@@ -443,11 +585,23 @@ Rechnung
 
 4. Verwaltung von Kapitalanlagen.
 
+Aufwendungen, die diesen Funktionsbereichen nicht zugeordnet werden können, sind unter dem Posten "Sonstige Aufwendungen" auszuweisen. Die den Funktionsbereichen 1 bis 3 zugerechneten Aufwendungen sind von den Schaden- und Unfallversicherungsunternehmen zusätzlich im Hinblick auf § 51 Abs. 4 Nr. 1 Satz 3 auf das selbst abgeschlossene Versicherungsgeschäft, untergliedert nach den dort genannten Versicherungszweiggruppen, Versicherungszweigen und Versicherungsarten, und auf das in Rückdeckung übernommene Versicherungsgeschäft aufzuteilen. Die Zuordnung der Aufwendungen auf die Funktionsbereiche und Versicherungszweige ist, soweit sie nicht direkt zurechenbar sind, grundsätzlich nach der Inanspruchnahme des Betriebsbereiches für den Funktionsbereich oder Versicherungszweig vorzunehmen.
+
 (2) Als Abschlußaufwendungen sind die durch den Abschluß eines Versicherungsvertrages anfallenden Aufwendungen auszuweisen, auch soweit sie bei den Lebensversicherungsunternehmen und Pensions- und Sterbekassen rechnungsmäßig gedeckt sind. Die Abschlußaufwendungen umfassen sowohl
 
-1. die unmittelbar zurechenbaren Aufwendungen, wie insbesonderea)die Abschlußprovisionen und Zusatzprovisionen für die Policenausfertigung sowie die Arbeits- und Überweisungsprovisionen für das Beteiligungsgeschäft, b)die Courtagen an die Versicherungsmakler, c)die Aufwendungen für die Anlegung der Versicherungsakte, für die Aufnahme des Versicherungsvertrags in den Versicherungsbestand und für die ärztlichen Untersuchungen im Zusammenhang mit dem Abschluß von Versicherungsverträgen, als auch die Abschlußprovisionen und Zusatzprovisionen für die Policenausfertigung sowie die Arbeits- und Überweisungsprovisionen für das Beteiligungsgeschäft, die Courtagen an die Versicherungsmakler, die Aufwendungen für die Anlegung der Versicherungsakte, für die Aufnahme des Versicherungsvertrags in den Versicherungsbestand und für die ärztlichen Untersuchungen im Zusammenhang mit dem Abschluß von Versicherungsverträgen, als auch
+1. die unmittelbar zurechenbaren Aufwendungen, wie insbesondere
 
-2. die mittelbar zurechenbaren Aufwendungen, wie insbesonderea)die allgemeinen Werbeaufwendungen, b)die Sachaufwendungen, die im Zusammenhang mit der Antragsbearbeitung und Policierung anfallen. die allgemeinen Werbeaufwendungen, die Sachaufwendungen, die im Zusammenhang mit der Antragsbearbeitung und Policierung anfallen.
+a) die Abschlußprovisionen und Zusatzprovisionen für die Policenausfertigung sowie die Arbeits- und Überweisungsprovisionen für das Beteiligungsgeschäft,
+
+b) die Courtagen an die Versicherungsmakler,
+
+c) die Aufwendungen für die Anlegung der Versicherungsakte, für die Aufnahme des Versicherungsvertrags in den Versicherungsbestand und für die ärztlichen Untersuchungen im Zusammenhang mit dem Abschluß von Versicherungsverträgen, als auch
+
+2. die mittelbar zurechenbaren Aufwendungen, wie insbesondere
+
+a) die allgemeinen Werbeaufwendungen,
+
+b) die Sachaufwendungen, die im Zusammenhang mit der Antragsbearbeitung und Policierung anfallen.
 
 (3) Die Verwaltungsaufwendungen umfassen insbesondere die Aufwendungen für:
 
@@ -459,20 +613,33 @@ Rechnung
 
 4. die Gesundheitsfürsorge zugunsten der Versicherungsnehmer;
 
-5. die Bearbeitung dera)Beitragsrückerstattung; b)passiven Rückversicherung und Retrozession. Beitragsrückerstattung; passiven Rückversicherung und Retrozession.
+5. die Bearbeitung der
+
+a) Beitragsrückerstattung;
+
+b) passiven Rückversicherung und Retrozession.
 
 (4) Von den Bruttoaufwendungen für den Versicherungsbetrieb sind die erhaltenen Provisionen und Gewinnbeteiligungen aus dem in Rückdeckung gegebenen Versicherungsgeschäft abzuziehen und gesondert auszuweisen. Hierzu gehören auch die vom Rückversicherer geleistete anteilige Erstattung der dem Vorversicherer entstandenen originalen Aufwendungen für den Versicherungsbetrieb sowie die erhaltenen Aufbauprovisionen und anderen Aufbauzuschüsse.
 
 (5) Schaden- und Unfallversicherungsunternehmen haben die Abschlußaufwendungen und Verwaltungsaufwendungen zusammengefaßt unter dem Posten "Bruttoaufwendungen für den Versicherungsbetrieb" auszuweisen. Im Anhang sind diese Posten jedoch gesondert anzugeben.
 
-### § 44 — Sonstige versicherungstechnische Aufwendungen für
-eigene Rechnung
+### § 44 — Sonstige versicherungstechnische Aufwendungen für eigene Rechnung
 
 Im Posten "Sonstige versicherungstechnische Aufwendungen für eigene Rechnung" sind die versicherungstechnischen Aufwendungen auszuweisen, die einem anderen Posten nicht zugeordnet werden können. Hierzu gehören insbesondere:
 
 1. bei den Schaden- und Unfall- sowie Rückversicherungsunternehmen die Feuerschutzsteuer, auch insoweit, als sie an die Vorversicherer erstattet wird;
 
-2. bei den Lebensversicherungsunternehmen sowie den Pensions- und Sterbekassena)die Zinsen auf angesammelte Überschußanteile; b)die Direktgutschrift von Überschußanteilen, soweit diese nicht der Deckungsrückstellung zugeführt werden; c)die Aufwendungen aus der Verminderung der aktivierten, noch nicht fälligen Ansprüche an die Versicherungsnehmer; d)die an die Rückversicherer gezahlten Depotzinsen auf die einbehaltenen Sicherheiten. die Zinsen auf angesammelte Überschußanteile; die Direktgutschrift von Überschußanteilen, soweit diese nicht der Deckungsrückstellung zugeführt werden; die Aufwendungen aus der Verminderung der aktivierten, noch nicht fälligen Ansprüche an die Versicherungsnehmer; die an die Rückversicherer gezahlten Depotzinsen auf die einbehaltenen Sicherheiten.
+2. bei den Lebensversicherungsunternehmen sowie den Pensions- und Sterbekassen
+
+a) die Zinsen auf angesammelte Überschußanteile;
+
+b) die Direktgutschrift von Überschußanteilen, soweit diese nicht der Deckungsrückstellung zugeführt werden;
+
+c) die Aufwendungen aus der Verminderung der aktivierten, noch nicht fälligen Ansprüche an die Versicherungsnehmer;
+
+d) die an die Rückversicherer gezahlten Depotzinsen auf die einbehaltenen Sicherheiten.
+
+Von den vorstehenden Aufwendungen sind die Anteile der Rückversicherer abzusetzen.
 
 ### § 45 — Erträge aus Kapitalanlagen
 
@@ -508,7 +675,11 @@ Im Posten "Sonstige Erträge" sind die nichtversicherungstechnischen Erträge au
 
 3. sonstige Zinsen und ähnliche Erträge, soweit sie nicht aus Kapitalanlagen herrühren;
 
-4. die Erträge auf Grund von Eingängen aus abgeschriebenen Forderungen sowie Erträge aus der Auflösung und Verminderung der Pauschalwertberichtigungen zu den Forderungen, soweit diese Erträge nicht aus dena)zu den Kapitalanlagen gehörenden Forderungen herrühren, die im Posten "Erträge aus Zuschreibungen" zu erfassen sind;b)Beitragsforderungen an die Versicherungsnehmer herrühren, die im Posten "Gebuchte Bruttobeiträge" zu erfassen sind. zu den Kapitalanlagen gehörenden Forderungen herrühren, die im Posten "Erträge aus Zuschreibungen" zu erfassen sind; Beitragsforderungen an die Versicherungsnehmer herrühren, die im Posten "Gebuchte Bruttobeiträge" zu erfassen sind.
+4. die Erträge auf Grund von Eingängen aus abgeschriebenen Forderungen sowie Erträge aus der Auflösung und Verminderung der Pauschalwertberichtigungen zu den Forderungen, soweit diese Erträge nicht aus den
+
+a) zu den Kapitalanlagen gehörenden Forderungen herrühren, die im Posten "Erträge aus Zuschreibungen" zu erfassen sind;
+
+b) Beitragsforderungen an die Versicherungsnehmer herrühren, die im Posten "Gebuchte Bruttobeiträge" zu erfassen sind.
 
 ### § 48 — Sonstige Aufwendungen
 
@@ -520,7 +691,11 @@ Im Posten "Sonstige Aufwendungen" sind die nichtversicherungstechnischen Aufwend
 
 3. die Zinsaufwendungen einschließlich der Zinszuführungen zur Pensionsrückstellung. Nicht hier auszuweisen sind die an die Rückversicherer gezahlten Depotzinsen für die einbehaltenen Sicherheiten, die von den Schaden- und Unfallversicherungsunternehmen sowie Rückversicherungsunternehmen bei dem Posten "Technischer Zinsertrag für eigene Rechnung" zu berücksichtigen und von den Lebensversicherungsunternehmen im Posten "Sonstige versicherungstechnische Aufwendungen für eigene Rechnung" zu erfassen sind;
 
-4. die Abschreibungen auf Forderungen sowie die Aufwendungen aus der Bildung und Erhöhung der Pauschalwertberichtigungen zu den Forderungen, soweit diese Aufwendungen nichta)die zu den Kapitalanlagen gehörenden Forderungen betreffen, die im Posten "Abschreibungen auf Kapitalanlagen" zu erfassen sind;b)die Beitragsforderungen an die Versicherungsnehmer betreffen, die im Posten "Gebuchte Bruttobeiträge" als Abzugsposten zu behandeln sind; die zu den Kapitalanlagen gehörenden Forderungen betreffen, die im Posten "Abschreibungen auf Kapitalanlagen" zu erfassen sind; die Beitragsforderungen an die Versicherungsnehmer betreffen, die im Posten "Gebuchte Bruttobeiträge" als Abzugsposten zu behandeln sind;
+4. die Abschreibungen auf Forderungen sowie die Aufwendungen aus der Bildung und Erhöhung der Pauschalwertberichtigungen zu den Forderungen, soweit diese Aufwendungen nicht
+
+a) die zu den Kapitalanlagen gehörenden Forderungen betreffen, die im Posten "Abschreibungen auf Kapitalanlagen" zu erfassen sind;
+
+b) die Beitragsforderungen an die Versicherungsnehmer betreffen, die im Posten "Gebuchte Bruttobeiträge" als Abzugsposten zu behandeln sind;
 
 5. die von der ausländischen Generaldirektion der inländischen Niederlassung in Rechnung gestellten Zentralverwaltungsaufwendungen.
 
@@ -544,15 +719,203 @@ Pensions- und Sterbekassen haben zu den Abschlußstichtagen, zu denen die versic
 
 (4) An Stelle der in § 285 Nr. 4 des Handelsgesetzbuchs vorgeschriebenen Angaben sind die folgenden Angaben unter Gegenüberstellung mit den entsprechenden Angaben des vorausgegangenen Geschäftsjahres zu machen:
 
-1. Schaden- und Unfallversicherungsunternehmen haben für das gesamte selbst abgeschlossene, das gesamte in Rückdeckung übernommene und das gesamte Versicherungsgeschäft jeweils folgende Angaben zu machen:a)die gebuchten Bruttobeiträge;b)die verdienten Bruttobeiträge;c)die verdienten Nettobeiträge;d)die Bruttoaufwendungen für Versicherungsfälle;e)die Bruttoaufwendungen für den Versicherungsbetrieb;f)den Rückversicherungssaldo; hierunter ist der Saldo aus den verdienten Beiträgen des Rückversicherers und den Anteilen des Rückversicherers an den unter den vorstehenden Buchstaben d und e genannten versicherungstechnischen Aufwendungen zu verstehen;g)das versicherungstechnische Ergebnis für eigene Rechnung;h)die versicherungstechnischen Bruttorückstellungen insgesamt; die gebuchten Bruttobeiträge; die verdienten Bruttobeiträge; die verdienten Nettobeiträge; die Bruttoaufwendungen für Versicherungsfälle; die Bruttoaufwendungen für den Versicherungsbetrieb; den Rückversicherungssaldo; hierunter ist der Saldo aus den verdienten Beiträgen des Rückversicherers und den Anteilen des Rückversicherers an den unter den vorstehenden Buchstaben d und e genannten versicherungstechnischen Aufwendungen zu verstehen; das versicherungstechnische Ergebnis für eigene Rechnung; die versicherungstechnischen Bruttorückstellungen insgesamt;
+1. Schaden- und Unfallversicherungsunternehmen haben für das gesamte selbst abgeschlossene, das gesamte in Rückdeckung übernommene und das gesamte Versicherungsgeschäft jeweils folgende Angaben zu machen:
 
-2. Lebensversicherungsunternehmen haben anzugeben:a)die gebuchten Bruttobeiträge getrennt nach selbst abgeschlossenem Versicherungsgeschäft und in Rückdeckung übernommenem Versicherungsgeschäft. Die Trennung der Angaben kann entfallen, sofern die gebuchten Bruttobeiträge für das in Rückdeckung übernommene Versicherungsgeschäft weniger als 10 vom Hundert der gebuchten Bruttobeiträge für das gesamte Versicherungsgeschäft ausmachen. Die gebuchten Bruttobeiträge des selbst abgeschlossenen Versicherungsgeschäfts sind untergliedert nach folgenden Gruppen anzugeben:aa)gebuchte Bruttobeiträge aus:aaa)Einzelversicherungen;bbb)Kollektivversicherungen;bb)gebuchte Bruttobeiträge, untergliedert nach:aaa)laufenden Beiträgen;bbb)Einmalbeiträgen;cc)gebuchte Bruttobeiträge, untergliedert nach Beiträgen im Rahmen von Verträgenaaa)ohne Gewinnbeteiligung;bbb)mit Gewinnbeteiligung;ccc)bei denen das Kapitalanlagerisiko von den Versicherungsnehmern getragen wird.Die Untergliederungen der gebuchten Bruttobeiträge gemäß den vorstehenden Doppelbuchstaben aa bis cc können entfallen, sofern die gebuchten Bruttobeiträge in den einzelnen Untergruppen jeweils 10 vom Hundert der gebuchten Bruttobeiträge für das gesamte selbst abgeschlossene Versicherungsgeschäft nicht übersteigen;b)den Rückversicherungssaldo gemäß Nummer 1 Satz 1 Buchstabe f zuzüglich der Veränderung des Anteils der Rückversicherer an der Brutto-Deckungsrückstellung;c)die Direktgutschrift der im Geschäftsjahr erwirtschafteten Überschüsse. die gebuchten Bruttobeiträge getrennt nach selbst abgeschlossenem Versicherungsgeschäft und in Rückdeckung übernommenem Versicherungsgeschäft. Die Trennung der Angaben kann entfallen, sofern die gebuchten Bruttobeiträge für das in Rückdeckung übernommene Versicherungsgeschäft weniger als 10 vom Hundert der gebuchten Bruttobeiträge für das gesamte Versicherungsgeschäft ausmachen. Die gebuchten Bruttobeiträge des selbst abgeschlossenen Versicherungsgeschäfts sind untergliedert nach folgenden Gruppen anzugeben:aa)gebuchte Bruttobeiträge aus:aaa)Einzelversicherungen;bbb)Kollektivversicherungen;bb)gebuchte Bruttobeiträge, untergliedert nach:aaa)laufenden Beiträgen;bbb)Einmalbeiträgen;cc)gebuchte Bruttobeiträge, untergliedert nach Beiträgen im Rahmen von Verträgenaaa)ohne Gewinnbeteiligung;bbb)mit Gewinnbeteiligung;ccc)bei denen das Kapitalanlagerisiko von den Versicherungsnehmern getragen wird. gebuchte Bruttobeiträge aus:aaa)Einzelversicherungen;bbb)Kollektivversicherungen; Einzelversicherungen; Kollektivversicherungen; gebuchte Bruttobeiträge, untergliedert nach:aaa)laufenden Beiträgen;bbb)Einmalbeiträgen; laufenden Beiträgen; Einmalbeiträgen; gebuchte Bruttobeiträge, untergliedert nach Beiträgen im Rahmen von Verträgenaaa)ohne Gewinnbeteiligung;bbb)mit Gewinnbeteiligung;ccc)bei denen das Kapitalanlagerisiko von den Versicherungsnehmern getragen wird. ohne Gewinnbeteiligung; mit Gewinnbeteiligung; bei denen das Kapitalanlagerisiko von den Versicherungsnehmern getragen wird. Die Untergliederungen der gebuchten Bruttobeiträge gemäß den vorstehenden Doppelbuchstaben aa bis cc können entfallen, sofern die gebuchten Bruttobeiträge in den einzelnen Untergruppen jeweils 10 vom Hundert der gebuchten Bruttobeiträge für das gesamte selbst abgeschlossene Versicherungsgeschäft nicht übersteigen; den Rückversicherungssaldo gemäß Nummer 1 Satz 1 Buchstabe f zuzüglich der Veränderung des Anteils der Rückversicherer an der Brutto-Deckungsrückstellung; die Direktgutschrift der im Geschäftsjahr erwirtschafteten Überschüsse.
+a) die gebuchten Bruttobeiträge;
 
-3. Pensions- und Sterbekassen haben anzugeben:a)die gebuchten Bruttobeiträge, untergliedert nach folgenden Gruppen:aa)gebuchte Bruttobeiträge aus:aaa)Einzelversicherungen;bbb)Kollektivversicherungen;bb)gebuchte Bruttobeiträge, untergliedert nach:aaa)laufenden Beiträgen;bbb)Einmalbeiträgen;cc)gebuchte Bruttobeiträge aus:aaa)Pensionsversicherungen;bbb)Sterbegeldversicherungen;ccc)Zusatzversicherungen;Nummer 2 Buchstabe a Satz 4 gilt entsprechend;b)den Rückversicherungssaldo gemäß Nummer 2 Buchstabe b;c)soweit es sich um Pensionskassen handelt, bei denen eine Feststellung nach § 156a des Versicherungsaufsichtsgesetzes in der bis zum 31. Dezember 2015 geltenden Fassung von der Aufsichtsbehörde getroffen wurde, zusätzlich:gebuchte Bruttobeiträge, untergliedert nach Beiträgen im Rahmen von Verträgenaa)ohne Gewinnbeteiligung;bb)mit Gewinnbeteiligung. die gebuchten Bruttobeiträge, untergliedert nach folgenden Gruppen:aa)gebuchte Bruttobeiträge aus:aaa)Einzelversicherungen;bbb)Kollektivversicherungen;bb)gebuchte Bruttobeiträge, untergliedert nach:aaa)laufenden Beiträgen;bbb)Einmalbeiträgen;cc)gebuchte Bruttobeiträge aus:aaa)Pensionsversicherungen;bbb)Sterbegeldversicherungen;ccc)Zusatzversicherungen; gebuchte Bruttobeiträge aus:aaa)Einzelversicherungen;bbb)Kollektivversicherungen; Einzelversicherungen; Kollektivversicherungen; gebuchte Bruttobeiträge, untergliedert nach:aaa)laufenden Beiträgen;bbb)Einmalbeiträgen; laufenden Beiträgen; Einmalbeiträgen; gebuchte Bruttobeiträge aus:aaa)Pensionsversicherungen;bbb)Sterbegeldversicherungen;ccc)Zusatzversicherungen; Pensionsversicherungen; Sterbegeldversicherungen; Zusatzversicherungen; Nummer 2 Buchstabe a Satz 4 gilt entsprechend; den Rückversicherungssaldo gemäß Nummer 2 Buchstabe b; soweit es sich um Pensionskassen handelt, bei denen eine Feststellung nach § 156a des Versicherungsaufsichtsgesetzes in der bis zum 31. Dezember 2015 geltenden Fassung von der Aufsichtsbehörde getroffen wurde, zusätzlich: gebuchte Bruttobeiträge, untergliedert nach Beiträgen im Rahmen von Verträgenaa)ohne Gewinnbeteiligung;bb)mit Gewinnbeteiligung. ohne Gewinnbeteiligung; mit Gewinnbeteiligung.
+b) die verdienten Bruttobeiträge;
 
-4. Krankenversicherungsunternehmen haben anzugeben:a)die gebuchten Bruttobeiträge des selbst abgeschlossenen Versicherungsgeschäfts sowie die Beiträge aus der Rückstellung für erfolgsabhängige Beitragsrückerstattung, jeweils untergliedert nach folgenden Gruppen:aa)gebuchte Bruttobeiträge aus:aaa)Einzelversicherungen;bbb)Gruppenversicherungen;bb)gebuchte Bruttobeiträge, untergliedert nach:aaa)laufenden Beiträgen;bbb)Einmalbeiträgen;cc)gebuchte Bruttobeiträge aus:aaa)Krankheitskostenvollversicherungen;bbb)Krankentagegeldversicherungen;ccc)selbstständigen Krankenhaustagegeldversicherungen;ddd)sonstigen selbstständigen Teilversicherungen;eee)Pflegepflichtversicherungen;fff)Beihilfeablöseversicherungen;ggg)Restschuld-/Lohnfortzahlungsversicherungen;hhh)Auslandsreisekrankenversicherungen;dd)der in Doppelbuchstaben aa bis cc enthaltene Beitragszuschlag nach § 149 des Versicherungsaufsichtsgesetzes;b)den Rückversicherungssaldo gemäß Nummer 2 Buchstabe b;c)die Zahl der versicherten natürlichen Personen insgesamt sowie aufgeteilt aufaa)Krankheitskostenvollversicherungen;bb)Krankentagegeldversicherungen;cc)selbstständige Krankenhaustagegeldversicherungen;dd)sonstige selbstständige Teilversicherungen;ee)Pflegepflichtversicherungen;ff)Beihilfeablöseversicherungen;d)die Zerlegung der Rückstellung für Beitragsrückerstattung und den Betrag nach § 150 des Versicherungsaufsichtsgesetzes nach dem anliegenden Muster 6. die gebuchten Bruttobeiträge des selbst abgeschlossenen Versicherungsgeschäfts sowie die Beiträge aus der Rückstellung für erfolgsabhängige Beitragsrückerstattung, jeweils untergliedert nach folgenden Gruppen:aa)gebuchte Bruttobeiträge aus:aaa)Einzelversicherungen;bbb)Gruppenversicherungen;bb)gebuchte Bruttobeiträge, untergliedert nach:aaa)laufenden Beiträgen;bbb)Einmalbeiträgen;cc)gebuchte Bruttobeiträge aus:aaa)Krankheitskostenvollversicherungen;bbb)Krankentagegeldversicherungen;ccc)selbstständigen Krankenhaustagegeldversicherungen;ddd)sonstigen selbstständigen Teilversicherungen;eee)Pflegepflichtversicherungen;fff)Beihilfeablöseversicherungen;ggg)Restschuld-/Lohnfortzahlungsversicherungen;hhh)Auslandsreisekrankenversicherungen;dd)der in Doppelbuchstaben aa bis cc enthaltene Beitragszuschlag nach § 149 des Versicherungsaufsichtsgesetzes; gebuchte Bruttobeiträge aus:aaa)Einzelversicherungen;bbb)Gruppenversicherungen; Einzelversicherungen; Gruppenversicherungen; gebuchte Bruttobeiträge, untergliedert nach:aaa)laufenden Beiträgen;bbb)Einmalbeiträgen; laufenden Beiträgen; Einmalbeiträgen; gebuchte Bruttobeiträge aus:aaa)Krankheitskostenvollversicherungen;bbb)Krankentagegeldversicherungen;ccc)selbstständigen Krankenhaustagegeldversicherungen;ddd)sonstigen selbstständigen Teilversicherungen;eee)Pflegepflichtversicherungen;fff)Beihilfeablöseversicherungen;ggg)Restschuld-/Lohnfortzahlungsversicherungen;hhh)Auslandsreisekrankenversicherungen; Krankheitskostenvollversicherungen; Krankentagegeldversicherungen; selbstständigen Krankenhaustagegeldversicherungen; sonstigen selbstständigen Teilversicherungen; Pflegepflichtversicherungen; Beihilfeablöseversicherungen; Restschuld-/Lohnfortzahlungsversicherungen; Auslandsreisekrankenversicherungen; der in Doppelbuchstaben aa bis cc enthaltene Beitragszuschlag nach § 149 des Versicherungsaufsichtsgesetzes; den Rückversicherungssaldo gemäß Nummer 2 Buchstabe b; die Zahl der versicherten natürlichen Personen insgesamt sowie aufgeteilt aufaa)Krankheitskostenvollversicherungen;bb)Krankentagegeldversicherungen;cc)selbstständige Krankenhaustagegeldversicherungen;dd)sonstige selbstständige Teilversicherungen;ee)Pflegepflichtversicherungen;ff)Beihilfeablöseversicherungen; Krankheitskostenvollversicherungen; Krankentagegeldversicherungen; selbstständige Krankenhaustagegeldversicherungen; sonstige selbstständige Teilversicherungen; Pflegepflichtversicherungen; Beihilfeablöseversicherungen; die Zerlegung der Rückstellung für Beitragsrückerstattung und den Betrag nach § 150 des Versicherungsaufsichtsgesetzes nach dem anliegenden Muster 6. Nicht vorhandene Versicherungsarten in Satz 1 Buchstabe a und c müssen nicht aufgeführt werden. Mehrfachzählungen bezüglich der Versicherungsarten in Satz 1 Buchstabe c sind möglich. Bei der Gesamtzahl der versicherten natürlichen Personen ist jede Person, die in mindestens einer der Versicherungsarten in Satz 1 Buchstabe c Doppelbuchstaben aa bis ee erfasst wird, nur einmal zu zählen.
+c) die verdienten Nettobeiträge;
 
-5. Die Erstversicherungsunternehmen haben die gebuchten Bruttobeiträge des selbst abgeschlossenen Versicherungsgeschäfts nach der Herkunft wie folgt zu untergliedern:a)aus dem Inland;b)aus den übrigen Mitgliedstaaten der Europäischen Gemeinschaft sowie anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum;c)aus Drittländern. aus dem Inland; aus den übrigen Mitgliedstaaten der Europäischen Gemeinschaft sowie anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum; aus Drittländern. Die Angaben können entfallen, sofern die gebuchten Bruttobeiträge in den einzelnen Herkunftsgebieten jeweils weniger als 5 vom Hundert der gebuchten Bruttobeiträge für das gesamte selbst abgeschlossene Versicherungsgeschäft ausmachen.
+d) die Bruttoaufwendungen für Versicherungsfälle;
+
+e) die Bruttoaufwendungen für den Versicherungsbetrieb;
+
+f) den Rückversicherungssaldo; hierunter ist der Saldo aus den verdienten Beiträgen des Rückversicherers und den Anteilen des Rückversicherers an den unter den vorstehenden Buchstaben d und e genannten versicherungstechnischen Aufwendungen zu verstehen;
+
+g) das versicherungstechnische Ergebnis für eigene Rechnung;
+
+h) die versicherungstechnischen Bruttorückstellungen insgesamt;
+
+davon:
+
+aa) Bruttorückstellung für noch nicht abgewickelte Versicherungsfälle;
+
+bb) Schwankungsrückstellung und ähnliche Rückstellungen;
+
+i) die Anzahl der mindestens einjährigen Versicherungsverträge (nur für das selbst abgeschlossene Versicherungsgeschäft).
+
+Sofern die gebuchten Bruttobeiträge für das in Rückdeckung übernommene Versicherungsgeschäft weniger als 10 vom Hundert der gebuchten Bruttobeiträge für das gesamte Versicherungsgeschäft ausmachen, kann die Trennung der Angaben zwischen dem selbst abgeschlossenen und dem in Rückdeckung übernommenen Versicherungsgeschäft entfallen. Die Angaben gemäß Satz 1 sind für das selbst abgeschlossene Versicherungsgeschäft in folgende Versicherungszweiggruppen, Versicherungszweige und -arten zu untergliedern:
+
+a) Unfall- und Krankenversicherung insgesamt;
+
+davon:
+
+aa) Unfallversicherung;
+
+bb) Krankenversicherung;
+
+b) Haftpflichtversicherung;
+
+c) Kraftfahrzeug-Haftpflichtversicherung;
+
+d) sonstige Kraftfahrtversicherungen;
+
+e) Feuer- und Sachversicherung;
+
+davon:
+
+aa) Feuerversicherung;
+
+bb) Verbundene Hausratversicherung;
+
+cc) Verbundene Gebäudeversicherung;
+
+dd) sonstige Sachversicherung;
+
+f) Transport- und Luftfahrt-Versicherung;
+
+g) Kredit- und Kautions-Versicherung;
+
+h) Rechtsschutzversicherung;
+
+i) Beistandsleistungsversicherung;
+
+j) sonstige Versicherungen.
+
+Die Untergliederung nach Versicherungszweiggruppen, Versicherungszweigen oder Versicherungsarten des selbst abgeschlossenen Versicherungsgeschäfts kann entfallen, sofern die gebuchten Bruttobeiträge in den einzelnen Versicherungszweiggruppen, Versicherungszweigen oder Versicherungsarten jeweils 10 Millionen Euro nicht übersteigen; auf jeden Fall sind aber die Angaben für die drei wichtigsten Versicherungszweiggruppen, Versicherungszweige oder Versicherungsarten zu machen. Die Angabe des Rückversicherungssaldos gemäß Satz 1 Buchstabe f braucht für die Feuer- und Sachversicherung nur insgesamt gemacht zu werden.
+
+2. Lebensversicherungsunternehmen haben anzugeben:
+
+a) die gebuchten Bruttobeiträge getrennt nach selbst abgeschlossenem Versicherungsgeschäft und in Rückdeckung übernommenem Versicherungsgeschäft. Die Trennung der Angaben kann entfallen, sofern die gebuchten Bruttobeiträge für das in Rückdeckung übernommene Versicherungsgeschäft weniger als 10 vom Hundert der gebuchten Bruttobeiträge für das gesamte Versicherungsgeschäft ausmachen. Die gebuchten Bruttobeiträge des selbst abgeschlossenen Versicherungsgeschäfts sind untergliedert nach folgenden Gruppen anzugeben:
+
+aa) gebuchte Bruttobeiträge aus:
+
+aaa) Einzelversicherungen;
+
+bbb) Kollektivversicherungen;
+
+bb) gebuchte Bruttobeiträge, untergliedert nach:
+
+aaa) laufenden Beiträgen;
+
+bbb) Einmalbeiträgen;
+
+cc) gebuchte Bruttobeiträge, untergliedert nach Beiträgen im Rahmen von Verträgen
+
+aaa) ohne Gewinnbeteiligung;
+
+bbb) mit Gewinnbeteiligung;
+
+ccc) bei denen das Kapitalanlagerisiko von den Versicherungsnehmern getragen wird.
+
+Die Untergliederungen der gebuchten Bruttobeiträge gemäß den vorstehenden Doppelbuchstaben aa bis cc können entfallen, sofern die gebuchten Bruttobeiträge in den einzelnen Untergruppen jeweils 10 vom Hundert der gebuchten Bruttobeiträge für das gesamte selbst abgeschlossene Versicherungsgeschäft nicht übersteigen;
+
+b) den Rückversicherungssaldo gemäß Nummer 1 Satz 1 Buchstabe f zuzüglich der Veränderung des Anteils der Rückversicherer an der Brutto-Deckungsrückstellung;
+
+c) die Direktgutschrift der im Geschäftsjahr erwirtschafteten Überschüsse.
+
+3. Pensions- und Sterbekassen haben anzugeben:
+
+a) die gebuchten Bruttobeiträge, untergliedert nach folgenden Gruppen:
+
+aa) gebuchte Bruttobeiträge aus:
+
+aaa) Einzelversicherungen;
+
+bbb) Kollektivversicherungen;
+
+bb) gebuchte Bruttobeiträge, untergliedert nach:
+
+aaa) laufenden Beiträgen;
+
+bbb) Einmalbeiträgen;
+
+cc) gebuchte Bruttobeiträge aus:
+
+aaa) Pensionsversicherungen;
+
+bbb) Sterbegeldversicherungen;
+
+ccc) Zusatzversicherungen;
+
+Nummer 2 Buchstabe a Satz 4 gilt entsprechend;
+
+b) den Rückversicherungssaldo gemäß Nummer 2 Buchstabe b;
+
+c) soweit es sich um Pensionskassen handelt, bei denen eine Feststellung nach § 156a des Versicherungsaufsichtsgesetzes in der bis zum 31. Dezember 2015 geltenden Fassung von der Aufsichtsbehörde getroffen wurde, zusätzlich:
+
+gebuchte Bruttobeiträge, untergliedert nach Beiträgen im Rahmen von Verträgen
+
+aa) ohne Gewinnbeteiligung;
+
+bb) mit Gewinnbeteiligung.
+
+4. Krankenversicherungsunternehmen haben anzugeben:
+
+a) die gebuchten Bruttobeiträge des selbst abgeschlossenen Versicherungsgeschäfts sowie die Beiträge aus der Rückstellung für erfolgsabhängige Beitragsrückerstattung, jeweils untergliedert nach folgenden Gruppen:
+
+aa) gebuchte Bruttobeiträge aus:
+
+aaa) Einzelversicherungen;
+
+bbb) Gruppenversicherungen;
+
+bb) gebuchte Bruttobeiträge, untergliedert nach:
+
+aaa) laufenden Beiträgen;
+
+bbb) Einmalbeiträgen;
+
+cc) gebuchte Bruttobeiträge aus:
+
+aaa) Krankheitskostenvollversicherungen;
+
+bbb) Krankentagegeldversicherungen;
+
+ccc) selbstständigen Krankenhaustagegeldversicherungen;
+
+ddd) sonstigen selbstständigen Teilversicherungen;
+
+eee) Pflegepflichtversicherungen;
+
+fff) Beihilfeablöseversicherungen;
+
+ggg) Restschuld-/Lohnfortzahlungsversicherungen;
+
+hhh) Auslandsreisekrankenversicherungen;
+
+dd) der in Doppelbuchstaben aa bis cc enthaltene Beitragszuschlag nach § 149 des Versicherungsaufsichtsgesetzes;
+
+b) den Rückversicherungssaldo gemäß Nummer 2 Buchstabe b;
+
+c) die Zahl der versicherten natürlichen Personen insgesamt sowie aufgeteilt auf
+
+aa) Krankheitskostenvollversicherungen;
+
+bb) Krankentagegeldversicherungen;
+
+cc) selbstständige Krankenhaustagegeldversicherungen;
+
+dd) sonstige selbstständige Teilversicherungen;
+
+ee) Pflegepflichtversicherungen;
+
+ff) Beihilfeablöseversicherungen;
+
+d) die Zerlegung der Rückstellung für Beitragsrückerstattung und den Betrag nach § 150 des Versicherungsaufsichtsgesetzes nach dem anliegenden Muster 6.
+
+Nicht vorhandene Versicherungsarten in Satz 1 Buchstabe a und c müssen nicht aufgeführt werden. Mehrfachzählungen bezüglich der Versicherungsarten in Satz 1 Buchstabe c sind möglich. Bei der Gesamtzahl der versicherten natürlichen Personen ist jede Person, die in mindestens einer der Versicherungsarten in Satz 1 Buchstabe c Doppelbuchstaben aa bis ee erfasst wird, nur einmal zu zählen.
+
+5. Die Erstversicherungsunternehmen haben die gebuchten Bruttobeiträge des selbst abgeschlossenen Versicherungsgeschäfts nach der Herkunft wie folgt zu untergliedern:
+
+a) aus dem Inland;
+
+b) aus den übrigen Mitgliedstaaten der Europäischen Gemeinschaft sowie anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum;
+
+c) aus Drittländern.
+
+Die Angaben können entfallen, sofern die gebuchten Bruttobeiträge in den einzelnen Herkunftsgebieten jeweils weniger als 5 vom Hundert der gebuchten Bruttobeiträge für das gesamte selbst abgeschlossene Versicherungsgeschäft ausmachen.
 
 6. Rückversicherungsunternehmen haben die gebuchten Bruttobeiträge untergliedert nach dem Schaden- und Unfallversicherungsgeschäft und dem Lebensversicherungsgeschäft anzugeben.
 
@@ -560,19 +923,29 @@ Pensions- und Sterbekassen haben zu den Abschlußstichtagen, zu denen die versic
 
 (6) (weggefallen)
 
+> (+++ § 51: Zur erstmaligen Anwendung vgl. § 64 Abs. 7 +++) (+++ § 51 Abs. 4 Nr. 2 Buchst. c: Zur Anwendung vgl. § 64 Abs. 13 +++)
+
 ### § 52 — Zusätzliche Pflichtangaben
 
 Zu den Posten der Bilanz und der Gewinn- und Verlustrechnung sind im Anhang zusätzlich anzugeben:
 
-1. von allen Versicherungsunternehmen:a)zu dem Bilanzposten "Grundstücke, grundstücksgleiche Rechte und Bauten einschließlich der Bauten auf fremden Grundstücken" der Bilanzwert der vom Versicherungsunternehmen im Rahmen seiner Tätigkeit genutzten eigenen Grundstücke und Bauten;b)zu dem Bilanzposten "Genußrechtskapital", in welcher Höhe dieses vor Ablauf von zwei Jahren fällig wird;c)in Ergänzung der Angaben nach § 284 Absatz 2 Nummer 1 und 2 des Handelsgesetzbuchs die Methoden der Ermittlung der einzelnen versicherungstechnischen Rückstellungen mit Ausnahme der Rückstellung für Beitragsrückerstattung sowohl hinsichtlich der Bruttobeträge als auch der auf das in Rückdeckung gegebene Versicherungsgeschäft entfallenden Beträge, jeweils gesondert für das selbst abgeschlossene und das in Rückdeckung übernommene Versicherungsgeschäft; wesentliche Änderungen der Methoden gegenüber dem vorausgegangenen Geschäftsjahr sind zu erläutern; zu dem Bilanzposten "Grundstücke, grundstücksgleiche Rechte und Bauten einschließlich der Bauten auf fremden Grundstücken" der Bilanzwert der vom Versicherungsunternehmen im Rahmen seiner Tätigkeit genutzten eigenen Grundstücke und Bauten; zu dem Bilanzposten "Genußrechtskapital", in welcher Höhe dieses vor Ablauf von zwei Jahren fällig wird; in Ergänzung der Angaben nach § 284 Absatz 2 Nummer 1 und 2 des Handelsgesetzbuchs die Methoden der Ermittlung der einzelnen versicherungstechnischen Rückstellungen mit Ausnahme der Rückstellung für Beitragsrückerstattung sowohl hinsichtlich der Bruttobeträge als auch der auf das in Rückdeckung gegebene Versicherungsgeschäft entfallenden Beträge, jeweils gesondert für das selbst abgeschlossene und das in Rückdeckung übernommene Versicherungsgeschäft; wesentliche Änderungen der Methoden gegenüber dem vorausgegangenen Geschäftsjahr sind zu erläutern;
+1. von allen Versicherungsunternehmen:
 
-2. von Lebensversicherungsunternehmen sowie von Pensions- und Sterbekassen zusätzlich:a)die zur Berechnung der versicherungstechnischen Rückstellungen, einschließlich der darin enthaltenen Überschußanteile, verwendeten versicherungsmathematischen Methoden und Berechnungsgrundlagen;b)die im Unterposten der Bilanz "Verbindlichkeiten aus dem selbst abgeschlossenen Versicherungsgeschäft gegenüber Versicherungsnehmern" enthaltenen verzinslich angesammelten Überschußanteile. die zur Berechnung der versicherungstechnischen Rückstellungen, einschließlich der darin enthaltenen Überschußanteile, verwendeten versicherungsmathematischen Methoden und Berechnungsgrundlagen; die im Unterposten der Bilanz "Verbindlichkeiten aus dem selbst abgeschlossenen Versicherungsgeschäft gegenüber Versicherungsnehmern" enthaltenen verzinslich angesammelten Überschußanteile.
+a) zu dem Bilanzposten "Grundstücke, grundstücksgleiche Rechte und Bauten einschließlich der Bauten auf fremden Grundstücken" der Bilanzwert der vom Versicherungsunternehmen im Rahmen seiner Tätigkeit genutzten eigenen Grundstücke und Bauten;
+
+b) zu dem Bilanzposten "Genußrechtskapital", in welcher Höhe dieses vor Ablauf von zwei Jahren fällig wird;
+
+c) in Ergänzung der Angaben nach § 284 Absatz 2 Nummer 1 und 2 des Handelsgesetzbuchs die Methoden der Ermittlung der einzelnen versicherungstechnischen Rückstellungen mit Ausnahme der Rückstellung für Beitragsrückerstattung sowohl hinsichtlich der Bruttobeträge als auch der auf das in Rückdeckung gegebene Versicherungsgeschäft entfallenden Beträge, jeweils gesondert für das selbst abgeschlossene und das in Rückdeckung übernommene Versicherungsgeschäft; wesentliche Änderungen der Methoden gegenüber dem vorausgegangenen Geschäftsjahr sind zu erläutern;
+
+2. von Lebensversicherungsunternehmen sowie von Pensions- und Sterbekassen zusätzlich:
+
+a) die zur Berechnung der versicherungstechnischen Rückstellungen, einschließlich der darin enthaltenen Überschußanteile, verwendeten versicherungsmathematischen Methoden und Berechnungsgrundlagen;
+
+b) die im Unterposten der Bilanz "Verbindlichkeiten aus dem selbst abgeschlossenen Versicherungsgeschäft gegenüber Versicherungsnehmern" enthaltenen verzinslich angesammelten Überschußanteile.
 
 > (+++ § 52: Zur erstmaligen Anwendung vgl. § 64 Abs. 7 +++)
 
-### § 53 — Versicherungsunternehmen, die im selbst abgeschlossenen
-Versicherungsgeschäft mehrere Geschäftszweige
-betreiben
+### § 53 — Versicherungsunternehmen, die im selbst abgeschlossenen Versicherungsgeschäft mehrere Geschäftszweige betreiben
 
 Lebensversicherungsunternehmen, die auch das selbst abgeschlossene Unfallversicherungsgeschäft betreiben, haben die für den Anhang vorgeschriebenen Angaben gesondert auch für das selbst abgeschlossene Unfallversicherungsgeschäft zu machen. Schaden- und Unfallversicherungsunternehmen, die auch das selbst abgeschlossene Krankenversicherungsgeschäft nach Art der Lebensversicherung betreiben, haben die für den Anhang vorgeschriebenen Angaben gesondert auch für das Krankenversicherungsgeschäft zu machen.
 
@@ -583,6 +956,8 @@ Für zum Anschaffungswert oder zum Nennwert ausgewiesene Kapitalanlagen ist im A
 1. für Grundstücke, grundstücksgleiche Rechte und Bauten einschließlich der Bauten auf fremden Grundstücken nach § 55 sowie
 
 2. für die übrigen Kapitalanlagen nach § 56.
+
+Zudem sind die Gesamtsumme der Anschaffungskosten der in die Überschussbeteiligung einzubeziehenden Kapitalanlagen, die Gesamtsumme des beizulegenden Zeitwerts selbiger Kapitalanlagen und der sich daraus ergebende Saldo anzugeben.
 
 > (+++ § 54: Zur erstmaligen Anwendung vgl. § 64 Abs. 9 +++)
 
@@ -648,11 +1023,17 @@ Für zum Anschaffungswert oder zum Nennwert ausgewiesene Kapitalanlagen ist im A
 
 (2) Sofern in den Konzernabschluß ein Krankenversicherungsunternehmen einbezogen ist, sind im Formblatt 4 für die Konzern-Gewinn- und Verlustrechnung die Überschrift zu Teil II und die Posten Nr. II 13 und III 1 Buchstabe b wie folgt zu bezeichnen:
 
-1. Überschrift zu Teil II: "Versicherungstechnische Rechnung für das Lebens- und Krankenversicherungsgeschäft";
+1. Überschrift zu Teil II:
 
-2. Posten Nr. II 13: "Versicherungstechnisches Ergebnis für eigene Rechnung im Lebens- und Krankenversicherungsgeschäft";
+"Versicherungstechnische Rechnung für das Lebens- und Krankenversicherungsgeschäft";
 
-3. Posten Nr. III 1 Buchstabe b: "im Lebens- und Krankenversicherungsgeschäft".
+2. Posten Nr. II 13:
+
+"Versicherungstechnisches Ergebnis für eigene Rechnung im Lebens- und Krankenversicherungsgeschäft";
+
+3. Posten Nr. III 1 Buchstabe b:
+
+"im Lebens- und Krankenversicherungsgeschäft".
 
 (3) In der Konzern-Gewinn- und Verlustrechnung dürfen die gesamten Erträge aus den Kapitalanlagen sowie die Aufwendungen für Kapitalanlagen in der nichtversicherungstechnischen Rechnung ausgewiesen werden. Der Saldo aus den Erträgen aus den Kapitalanlagen und den Aufwendungen für Kapitalanlagen ist, soweit er aus den in den Konzernabschluß einbezogenen Lebens- und Krankenversicherungsunternehmen herrührt, in diesen Fällen der versicherungstechnischen Rechnung für das Lebens- und Krankenversicherungsgeschäft zuzuordnen. Für das Formblatt 4 ergeben sich damit folgende Änderungen:
 
@@ -666,6 +1047,8 @@ Für zum Anschaffungswert oder zum Nennwert ausgewiesene Kapitalanlagen ist im A
 
 2. die §§ 4 bis 20, 22 bis 34, 36 bis 50
 
+entsprechend anzuwenden.
+
 ### § 59 — Konzernanhang
 
 (1) In den Konzernanhang sind neben den nach § 341j Abs. 1 in Verbindung mit den §§ 313 und 314 Abs. 1 Nr. 1, 2 und 2a sowie 4 bis 26 des Handelsgesetzbuchs vorgeschriebenen Angaben die in den Absätzen 2 bis 4 vorgeschriebenen Angaben aufzunehmen.
@@ -677,6 +1060,22 @@ Für zum Anschaffungswert oder zum Nennwert ausgewiesene Kapitalanlagen ist im A
 1. selbst abgeschlossenem Versicherungsgeschäft;
 
 2. in Rückdeckung übernommenem Versicherungsgeschäft.
+
+Die gebuchten Bruttobeiträge für das selbst abgeschlossene Versicherungsgeschäft sind zusätzlich zu untergliedern nach der Art des Versicherungsgeschäfts, und zwar
+
+1. Lebensversicherungsgeschäft;
+
+2. Krankenversicherungsgeschäft;
+
+3. Schaden- und Unfallversicherungsgeschäft,
+
+sowie nach der Herkunft in die Gruppen:
+
+a) Inland;
+
+b) übrige Mitgliedstaaten der Europäischen Gemeinschaft sowie andere Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum;
+
+c) Drittländer.
 
 (4) Zu dem Konzernbilanzposten "Grundstücke, grundstücksgleiche Rechte und Bauten einschließlich der Bauten auf fremden Grundstücken" ist im Konzernanhang der Bilanzwert der von Versicherungsunternehmen im Rahmen ihrer Tätigkeit genutzten eigenen Grundstücke und Bauten anzugeben.
 
@@ -696,13 +1095,19 @@ In den Konzernlagebericht sind zusätzlich zu den in § 315 Abs. 1 und 2 des Han
 
 § 341k in Verbindung mit den Vorschriften des Dritten Unterabschnitts des Zweiten Abschnitts des Dritten Buchs des Handelsgesetzbuchs über die Prüfung sowie die §§ 341i und 341j in Verbindung mit den Vorschriften des Zweiten Unterabschnitts des Zweiten Abschnitts des Dritten Buchs des Handelsgesetzbuchs über den Konzernabschluß sind auf die folgenden Versicherungsunternehmen nicht anzuwenden:
 
-1. Versicherungsvereine auf Gegenseitigkeit, die weder die Haftpflichtversicherung noch die Kredit- und Kautionsversicherung betreiben und deren Satzung vorsieht, daß Nachschüsse vorbehalten sind oder Versicherungsansprüche gekürzt werden dürfen, wenn,a)soweit es sich um Schaden-, Unfall- und Krankenversicherungsvereine handelt, die Bruttobeiträge aus dem Versicherungsgeschäft in den zwölf Monaten vor dem Abschlußstichtag mindestens zur Hälfte auf das Mitglieder-Versicherungsgeschäft entfallen und 1 Million Euro nicht überschreiten;b)soweit es sich um Lebensversicherungsvereine handelt, die gebuchten Bruttobeiträge in drei aufeinanderfolgenden Geschäftsjahren jeweils nicht den Betrag von 500 000 Euro überschreiten; wird dieser Betrag in drei aufeinanderfolgenden Jahren überschritten, so werden die oben genannten Vorschriften des Handelsgesetzbuchs vom vierten Jahr an angewandt; soweit es sich um Schaden-, Unfall- und Krankenversicherungsvereine handelt, die Bruttobeiträge aus dem Versicherungsgeschäft in den zwölf Monaten vor dem Abschlußstichtag mindestens zur Hälfte auf das Mitglieder-Versicherungsgeschäft entfallen und 1 Million Euro nicht überschreiten; soweit es sich um Lebensversicherungsvereine handelt, die gebuchten Bruttobeiträge in drei aufeinanderfolgenden Geschäftsjahren jeweils nicht den Betrag von 500 000 Euro überschreiten; wird dieser Betrag in drei aufeinanderfolgenden Jahren überschritten, so werden die oben genannten Vorschriften des Handelsgesetzbuchs vom vierten Jahr an angewandt;
+1. Versicherungsvereine auf Gegenseitigkeit, die weder die Haftpflichtversicherung noch die Kredit- und Kautionsversicherung betreiben und deren Satzung vorsieht, daß Nachschüsse vorbehalten sind oder Versicherungsansprüche gekürzt werden dürfen, wenn,
+
+a) soweit es sich um Schaden-, Unfall- und Krankenversicherungsvereine handelt, die Bruttobeiträge aus dem Versicherungsgeschäft in den zwölf Monaten vor dem Abschlußstichtag mindestens zur Hälfte auf das Mitglieder-Versicherungsgeschäft entfallen und 1 Million Euro nicht überschreiten;
+
+b) soweit es sich um Lebensversicherungsvereine handelt, die gebuchten Bruttobeiträge in drei aufeinanderfolgenden Geschäftsjahren jeweils nicht den Betrag von 500 000 Euro überschreiten; wird dieser Betrag in drei aufeinanderfolgenden Jahren überschritten, so werden die oben genannten Vorschriften des Handelsgesetzbuchs vom vierten Jahr an angewandt;
 
 2. Versicherungsunternehmen, die ausschließlich touristische Beistandsleistungen erbringen, wenn deren Tätigkeit örtlich beschränkt ist und ausschließlich aus Naturalleistungen besteht und die jährlichen Bruttobeiträge nicht den Betrag von 200 000 Euro überschreiten;
 
 3. Schaden- und Unfall- sowie Krankenversicherungsvereine, die mit einem anderen Versicherungsverein vereinbart haben, daß dieser alle Versicherungsverträge rückversichert oder die Erfüllung der Verbindlichkeiten aus den Versicherungsverträgen übernimmt;
 
 4. Pensions- und Sterbekassen, deren Bruttobeiträge im vorausgegangenen Geschäftsjahr 7,5 Millionen Euro oder deren Bilanzsumme am Abschlußstichtag des vorausgegangenen Geschäftsjahres 125 Millionen Euro nicht überstiegen haben.
+
+Auf die in Satz 1 Nummer 1 bis 4 genannten Unternehmen ist darüber hinaus § 341l in Verbindung mit den Vorschriften des Vierten Unterabschnitts des Zweiten Abschnitts des Dritten Buchs des Handelsgesetzbuchs über die Offenlegung nicht anzuwenden, es sei denn, es handelt sich bei diesen Unternehmen um Pensionskassen.
 
 > (+++ § 61 F 2018-12-19: Zur erstmaligen Anwendung vgl. § 64 Abs. 8 +++)
 
@@ -714,6 +1119,14 @@ In den Konzernlagebericht sind zusätzlich zu den in § 315 Abs. 1 und 2 des Han
 
 2. in den Formblättern 2 bis 4 die mit Buchstaben bezeichneten Aufwands- und Ertragsposten jeweils zusammenfassen, soweit sie sich nicht auf das in Rückdeckung gegebene Versicherungsgeschäft beziehen; Beträge, die für die Vermittlung eines den tatsächlichen Verhältnissen entsprechenden Bildes im Sinne des § 264 Abs. 2 des Handelsgesetzbuchs von wesentlicher Bedeutung sind, sind jedoch in der Gewinn- und Verlustrechnung oder im Anhang gesondert anzugeben.
 
+Sie brauchen
+
+1. § 43 Abs. 1 nur mit der Maßgabe anzuwenden, daß die Funktionsbereiche der Nummern 1 bis 3 in den Funktionsbereich "Verwaltung von Versicherungsverträgen" einbezogen werden;
+
+2. auf den Lagebericht außer § 289 des Handelsgesetzbuchs nur § 57 Abs. 2 anzuwenden;
+
+3. die §§ 52 bis 56 nicht anzuwenden.
+
 (2) Pensions- und Sterbekassen in der Rechtsform eines Versicherungsvereins auf Gegenseitigkeit mit Ausnahme der Pensionskassen, bei denen eine Feststellung nach § 156a des Versicherungsaufsichtsgesetzes in der bis zum 31. Dezember 2015 geltenden Fassung von der Aufsichtsbehörde getroffen wurde, dürfen abweichend von § 341f des Handelsgesetzbuchs und § 25 dieser Verordnung mit Zustimmung der Versicherungsaufsichtsbehörde von der versicherungsmathematischen Berechnung der Deckungsrückstellung zu jedem Abschlußstichtag befreit werden. In diesen Fällen ist die Berechnung jedoch in regelmäßigen Abständen vorzunehmen, die fünf Jahre nicht überschreiten dürfen.
 
 ## Abschnitt 9: Ordnungswidrigkeiten
@@ -722,11 +1135,25 @@ In den Konzernlagebericht sind zusätzlich zu den in § 315 Abs. 1 und 2 des Han
 
 Ordnungswidrig im Sinne des § 341n Absatz 1 Satz 1 Nummer 6 des Handelsgesetzbuchs handelt, wer als Mitglied des vertretungsberechtigten Organs oder des Aufsichtsrats eines Versicherungsunternehmens oder als Hauptbevollmächtigter einer Niederlassung im Geltungsbereich dieser Verordnung von Versicherungsunternehmen mit Sitz außerhalb des Geltungsbereichs dieser Verordnung
 
-1. bei der Aufstellung oder Feststellung des Jahresabschlussesa)entgegen § 2 Satz 1 nicht das vorgeschriebene Formblatt anwendet,b)entgegen § 4, § 5 Abs. 1 oder 2, § 54 in Verbindung mit § 55 Abs. 1 bis 6 oder § 56 Abs. 1 bis 5, § 55 Abs. 7 oder § 56 Abs. 6 eine Angabe nicht, nicht richtig oder nicht in der vorgeschriebenen Weise macht,c)einer Vorschrift der §§ 6 bis 50 über die in einzelne Posten der Bilanz oder der Gewinn- und Verlustrechnung aufzunehmenden Angaben zuwiderhandelt,d)einer Vorschrift der §§ 51 bis 53 über zusätzliche Erläuterungen, zusätzliche Pflichtangaben oder Angaben im Anhang zuwiderhandelt, entgegen § 2 Satz 1 nicht das vorgeschriebene Formblatt anwendet, entgegen § 4, § 5 Abs. 1 oder 2, § 54 in Verbindung mit § 55 Abs. 1 bis 6 oder § 56 Abs. 1 bis 5, § 55 Abs. 7 oder § 56 Abs. 6 eine Angabe nicht, nicht richtig oder nicht in der vorgeschriebenen Weise macht, einer Vorschrift der §§ 6 bis 50 über die in einzelne Posten der Bilanz oder der Gewinn- und Verlustrechnung aufzunehmenden Angaben zuwiderhandelt, einer Vorschrift der §§ 51 bis 53 über zusätzliche Erläuterungen, zusätzliche Pflichtangaben oder Angaben im Anhang zuwiderhandelt,
+1. bei der Aufstellung oder Feststellung des Jahresabschlusses
+
+a) entgegen § 2 Satz 1 nicht das vorgeschriebene Formblatt anwendet,
+
+b) entgegen § 4, § 5 Abs. 1 oder 2, § 54 in Verbindung mit § 55 Abs. 1 bis 6 oder § 56 Abs. 1 bis 5, § 55 Abs. 7 oder § 56 Abs. 6 eine Angabe nicht, nicht richtig oder nicht in der vorgeschriebenen Weise macht,
+
+c) einer Vorschrift der §§ 6 bis 50 über die in einzelne Posten der Bilanz oder der Gewinn- und Verlustrechnung aufzunehmenden Angaben zuwiderhandelt,
+
+d) einer Vorschrift der §§ 51 bis 53 über zusätzliche Erläuterungen, zusätzliche Pflichtangaben oder Angaben im Anhang zuwiderhandelt,
 
 2. bei der Aufstellung des Lageberichts einer Vorschrift des § 57 über zusätzliche Angaben zuwiderhandelt,
 
-3. bei der Aufstellung des Konzernabschlussesa)entgegen § 58 Abs. 1 Satz 1 nicht das vorgeschriebene Formblatt anwendet,b)einer Vorschrift des § 58 Abs. 4 Nr. 2 über die in einzelne Posten der Konzernbilanz oder der Konzern-Gewinn- und Verlustrechnung aufzunehmenden Angaben zuwiderhandelt oderc)entgegen § 59 Abs. 2 bis 4 eine Angabe nicht oder nicht richtig macht oder entgegen § 58 Abs. 1 Satz 1 nicht das vorgeschriebene Formblatt anwendet, einer Vorschrift des § 58 Abs. 4 Nr. 2 über die in einzelne Posten der Konzernbilanz oder der Konzern-Gewinn- und Verlustrechnung aufzunehmenden Angaben zuwiderhandelt oder entgegen § 59 Abs. 2 bis 4 eine Angabe nicht oder nicht richtig macht oder
+3. bei der Aufstellung des Konzernabschlusses
+
+a) entgegen § 58 Abs. 1 Satz 1 nicht das vorgeschriebene Formblatt anwendet,
+
+b) einer Vorschrift des § 58 Abs. 4 Nr. 2 über die in einzelne Posten der Konzernbilanz oder der Konzern-Gewinn- und Verlustrechnung aufzunehmenden Angaben zuwiderhandelt oder
+
+c) entgegen § 59 Abs. 2 bis 4 eine Angabe nicht oder nicht richtig macht oder
 
 4. entgegen § 60 eine Angabe nicht in den Konzernlagebericht aufnimmt.
 
@@ -758,13 +1185,17 @@ Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage — (zu § 29)
+### Anlage — (zu § 29) Vorschriften zur Bildung von Schwankungsrückstellungen
 
-Abschnitt I
+Fundstelle des Originaltextes: BGBl. I 1994, 3396 - 3398; bzgl. der einzelnen Änderungen vgl. Fußnote
+
+Abschnitt I Bildung, Höhe, Zuführungen, Entnahmen, Auflösung
 
 1. In jedem Versicherungszweig des selbst abgeschlossenen und des in Rückdeckung übernommenen Schaden- und Unfall-Versicherungsgeschäfts (ohne das in Rückdeckung übernommene Lebens- und Kranken-Versicherungsgeschäft) ist eine Rückstellung zum Ausgleich der Schwankungen im Schadenverlauf künftiger Jahre (Schwankungsrückstellung) nach den Bestimmungen dieser Anlage zu bilden, wenn die verdienten Beiträge im Durchschnitt der letzten drei Geschäftsjahre einschließlich des Bilanzjahres 125.000 Euro übersteigen, die Standardabweichung der Schadenquoten des Beobachtungszeitraums von der durchschnittlichen Schadenquote mindestens 5 vom Hundert beträgt und die Summe aus Schaden- und Kostenquote mindestens einmal im Beobachtungszeitraum 100 vom Hundert der verdienten Beiträge eines Geschäftsjahres überschritten hat.
 
-2. (1) Der Sollbetrag der Schwankungsrückstellung beträgt das Viereinhalbfache, in der Hagel-, Kredit- und Kautions- sowie Vertrauensschadenversicherung das Sechsfache der Standardabweichung der Schadenquoten des Beobachtungszeitraumes von der durchschnittlichen Schadenquote multipliziert mit den verdienten Beiträgen des Bilanzjahres. (2) Unterschreitet die durchschnittliche Schadenquote die Grenzschadenquote, ist die dreifache Differenz zwischen Grenzschadenquote und durchschnittlicher Schadenquote multipliziert mit den verdienten Beiträgen des Bilanzjahres von dem nach Absatz 1 ermittelten Betrag abzuziehen. Satz 1 gilt nicht in der Hagelversicherung.
+2. (1) Der Sollbetrag der Schwankungsrückstellung beträgt das Viereinhalbfache, in der Hagel-, Kredit- und Kautions- sowie Vertrauensschadenversicherung das Sechsfache der Standardabweichung der Schadenquoten des Beobachtungszeitraumes von der durchschnittlichen Schadenquote multipliziert mit den verdienten Beiträgen des Bilanzjahres.
+
+(2) Unterschreitet die durchschnittliche Schadenquote die Grenzschadenquote, ist die dreifache Differenz zwischen Grenzschadenquote und durchschnittlicher Schadenquote multipliziert mit den verdienten Beiträgen des Bilanzjahres von dem nach Absatz 1 ermittelten Betrag abzuziehen. Satz 1 gilt nicht in der Hagelversicherung.
 
 3. Der Schwankungsrückstellung sind in jedem Bilanzjahr unabhängig vom Eintritt eines Über- oder Unterschadens zunächst 3,5 vom Hundert ihres jeweiligen Sollbetrages zuzuführen, bis dieser erreicht oder wieder erreicht ist.
 
@@ -774,51 +1205,142 @@ Abschnitt I
 
 6. Übersteigt die Schwankungsrückstellung nach der Entnahme eines Überschadens gemäß Nummer 5 den Sollbetrag, so ist sie um den den Sollbetrag übersteigenden Betrag aufzulösen.
 
-7. (1) Sind die Voraussetzungen für die Bildung einer Schwankungsrückstellung gemäß Nummer 1 nicht mehr erfüllt, so ist die Schwankungsrückstellung aufzulösen. Die Auflösung kann auf das Bilanzjahr und die folgenden vier Geschäftsjahre gleichmäßig verteilt werden. (2) Die Auflösung gemäß Absatz 1 hat zu unterbleiben, wenn das Versicherungsunternehmen unter Einbeziehung des Jahresabschlusses des Bilanzjahres in den Beobachtungszeitraum verpflichtet ist, im folgenden Geschäftsjahr wieder eine Schwankungsrückstellung gemäß Nummer 1 zu bilden. Die Schwankungsrückstellung ist dann in der Höhe fortzuführen, in der sie unter Berücksichtigung des Jahresabschlusses des Bilanzjahres im folgenden Geschäftsjahr gemäß den Nummern 2 bis 6 zu stellen wäre. Als verdiente Beiträge, Schaden- und Kostenquote des folgenden Geschäftsjahres sind die entsprechenden Werte des Bilanzjahres zu verwenden.
+7. (1) Sind die Voraussetzungen für die Bildung einer Schwankungsrückstellung gemäß Nummer 1 nicht mehr erfüllt, so ist die Schwankungsrückstellung aufzulösen. Die Auflösung kann auf das Bilanzjahr und die folgenden vier Geschäftsjahre gleichmäßig verteilt werden.
 
-Abschnitt II
+(2) Die Auflösung gemäß Absatz 1 hat zu unterbleiben, wenn das Versicherungsunternehmen unter Einbeziehung des Jahresabschlusses des Bilanzjahres in den Beobachtungszeitraum verpflichtet ist, im folgenden Geschäftsjahr wieder eine Schwankungsrückstellung gemäß Nummer 1 zu bilden. Die Schwankungsrückstellung ist dann in der Höhe fortzuführen, in der sie unter Berücksichtigung des Jahresabschlusses des Bilanzjahres im folgenden Geschäftsjahr gemäß den Nummern 2 bis 6 zu stellen wäre. Als verdiente Beiträge, Schaden- und Kostenquote des folgenden Geschäftsjahres sind die entsprechenden Werte des Bilanzjahres zu verwenden.
 
-1. (1) Ein Versicherungszweig nach den Bestimmungen dieser Anlage liegt vor, wenn nach § 4 Abs. 1 Satz 1 Nr. 1, § 5 Abs. 1, § 6 Satz 1 Nr. 3 der Versicherungsberichterstattungs-Verordnung in der jeweils geltenden Fassung zwingend eine gesonderte versicherungstechnische Gewinn- und Verlustrechnung aufzustellen und der Bundesanstalt für Finanzdienstleistungsaufsicht einzureichen ist. (2) In jedem Fall gelten als Versicherungszweig im Sinne der Bestimmungen dieser Anlage unbeschadet einer weitergehenden Untergliederung1.die Feuer-Industrie-Versicherung einschließlich der Feuer-Betriebsunterbrechungs-Versicherung,2.die Landwirtschaftliche Feuerversicherung,3.die Kautionsversicherung,4.die Delkredereversicherung,5.die Vertrauensschadenversicherung, die Feuer-Industrie-Versicherung einschließlich der Feuer-Betriebsunterbrechungs-Versicherung, die Landwirtschaftliche Feuerversicherung, die Kautionsversicherung, die Delkredereversicherung, die Vertrauensschadenversicherung, die Kautions- und Delkredereversicherung jedoch nur, soweit der Versicherungsnehmer eine gewerbliche, bergbauliche oder freiberufliche Tätigkeit ausübt (Versicherungszweig 20 der Anlage 1 Abschnitt C der Versicherungsberichterstattungs-Verordnung). (3) Werden für weitere Versicherungszweige, -arten und -unterarten im Sinne der Versicherungsberichterstattungs-Verordnung für Zwecke der Schwankungsrückstellung freiwillig gesonderte versicherungstechnische Gewinn- und Verlustrechnungen aufgestellt, so gelten auch diese als Versicherungszweige im Sinne der Bestimmungen dieser Anlage. Hierbei ist Abschnitt III Nr. 2 zu beachten. (4) Als Versicherungszweig im Sinne der Bestimmungen dieser Anlage gelten nicht1.die selbst abgeschlossene und die in Rückdeckung übernommenea)Feuerversicherung insgesamt,b)Kredit- und Kautionsversicherung insgesamt,c)sonstige Schadenversicherung einschließlich der mit dieser in einer gesonderten versicherungstechnischen Gewinn- und Verlustrechnung miterfaßten Versicherungszweige gemäß § 4 Abs. 2 Satz 2 Versicherungsberichterstattungs-Verordnung,d)Sonstige Sachversicherung,2.die selbst abgeschlossene Kraftfahrtversicherung,3.die selbst abgeschlossenen Versicherungen insgesamt,4.die in Rückdeckung übernommenen Versicherungen insgesamt. die selbst abgeschlossene und die in Rückdeckung übernommenea)Feuerversicherung insgesamt,b)Kredit- und Kautionsversicherung insgesamt,c)sonstige Schadenversicherung einschließlich der mit dieser in einer gesonderten versicherungstechnischen Gewinn- und Verlustrechnung miterfaßten Versicherungszweige gemäß § 4 Abs. 2 Satz 2 Versicherungsberichterstattungs-Verordnung,d)Sonstige Sachversicherung, Feuerversicherung insgesamt, Kredit- und Kautionsversicherung insgesamt, sonstige Schadenversicherung einschließlich der mit dieser in einer gesonderten versicherungstechnischen Gewinn- und Verlustrechnung miterfaßten Versicherungszweige gemäß § 4 Abs. 2 Satz 2 Versicherungsberichterstattungs-Verordnung, Sonstige Sachversicherung, die selbst abgeschlossene Kraftfahrtversicherung, die selbst abgeschlossenen Versicherungen insgesamt, die in Rückdeckung übernommenen Versicherungen insgesamt.
+Abschnitt II Begriffsbestimmungen
+
+1. (1) Ein Versicherungszweig nach den Bestimmungen dieser Anlage liegt vor, wenn nach § 4 Abs. 1 Satz 1 Nr. 1, § 5 Abs. 1, § 6 Satz 1 Nr. 3 der Versicherungsberichterstattungs-Verordnung in der jeweils geltenden Fassung zwingend eine gesonderte versicherungstechnische Gewinn- und Verlustrechnung aufzustellen und der Bundesanstalt für Finanzdienstleistungsaufsicht einzureichen ist.
+
+(2) In jedem Fall gelten als Versicherungszweig im Sinne der Bestimmungen dieser Anlage unbeschadet einer weitergehenden Untergliederung
+
+1. die Feuer-Industrie-Versicherung einschließlich der Feuer-Betriebsunterbrechungs-Versicherung,
+
+2. die Landwirtschaftliche Feuerversicherung,
+
+3. die Kautionsversicherung,
+
+4. die Delkredereversicherung,
+
+5. die Vertrauensschadenversicherung,
+
+die Kautions- und Delkredereversicherung jedoch nur, soweit der Versicherungsnehmer eine gewerbliche, bergbauliche oder freiberufliche Tätigkeit ausübt (Versicherungszweig 20 der Anlage 1 Abschnitt C der Versicherungsberichterstattungs-Verordnung).
+
+(3) Werden für weitere Versicherungszweige, -arten und -unterarten im Sinne der Versicherungsberichterstattungs-Verordnung für Zwecke der Schwankungsrückstellung freiwillig gesonderte versicherungstechnische Gewinn- und Verlustrechnungen aufgestellt, so gelten auch diese als Versicherungszweige im Sinne der Bestimmungen dieser Anlage. Hierbei ist Abschnitt III Nr. 2 zu beachten.
+
+(4) Als Versicherungszweig im Sinne der Bestimmungen dieser Anlage gelten nicht
+
+1. die selbst abgeschlossene und die in Rückdeckung übernommene
+
+a) Feuerversicherung insgesamt,
+
+b) Kredit- und Kautionsversicherung insgesamt,
+
+c) sonstige Schadenversicherung einschließlich der mit dieser in einer gesonderten versicherungstechnischen Gewinn- und Verlustrechnung miterfaßten Versicherungszweige gemäß § 4 Abs. 2 Satz 2 Versicherungsberichterstattungs-Verordnung,
+
+d) Sonstige Sachversicherung,
+
+2. die selbst abgeschlossene Kraftfahrtversicherung,
+
+3. die selbst abgeschlossenen Versicherungen insgesamt,
+
+4. die in Rückdeckung übernommenen Versicherungen insgesamt.
 
 2. Die Standardabweichung der Schadenquoten des Beobachtungszeitraumes im Sinne der Bestimmungen dieser Anlage ist die Quadratwurzel aus dem Summenwert der quadrierten Abweichungen im Beobachtungszeitraum, der durch die um 1 verminderte Zahl der Geschäftsjahre des Beobachtungszeitraumes dividiert wurde. Abweichung ist die Differenz zwischen der Schadenquote eines Geschäftsjahres des Beobachtungszeitraumes und der durchschnittlichen Schadenquote des Beobachtungszeitraumes.
 
-3. (1) Beobachtungszeitraum im Sinne der Bestimmungen dieser Anlage sind jeweils die fünfzehn, in der Hagel-, der Kredit- und Kautions- sowie der Vertrauensschadenversicherung die dreißig dem Bilanzjahr vorausgehenden Geschäftsjahre. Hierbei bleiben Geschäftsjahre mit verdienten Beiträgen von 125.000 Euro und weniger außer Betracht. Für diese Geschäftsjahre ist nach Abschnitt III Nr. 1 Abs. 1 Satz 1 und 2 zu verfahren. In der Kredit- und Kautions- sowie der Vertrauensschadenversicherung bleiben darüber hinaus Geschäftsjahre, die vor dem 1. Januar 1966 begonnen haben, für den Beobachtungszeitraum unberücksichtigt. Im Falle des Abschnittes I Nr. 7 Abs. 2 zählt das Bilanzjahr zum fünfzehn- oder dreißigjährigen Beobachtungszeitraum. (2) Betreibt ein Versicherungsunternehmen einen Versicherungszweig noch nicht während des gesamten Beobachtungszeitraumes im Sinne des Absatzes 1, mindestens aber zehn Geschäftsjahre vor dem Bilanzjahr, so gelten jeweils sämtliche Geschäftsjahre als Beobachtungszeitraum.
+3. (1) Beobachtungszeitraum im Sinne der Bestimmungen dieser Anlage sind jeweils die fünfzehn, in der Hagel-, der Kredit- und Kautions- sowie der Vertrauensschadenversicherung die dreißig dem Bilanzjahr vorausgehenden Geschäftsjahre. Hierbei bleiben Geschäftsjahre mit verdienten Beiträgen von 125.000 Euro und weniger außer Betracht. Für diese Geschäftsjahre ist nach Abschnitt III Nr. 1 Abs. 1 Satz 1 und 2 zu verfahren. In der Kredit- und Kautions- sowie der Vertrauensschadenversicherung bleiben darüber hinaus Geschäftsjahre, die vor dem 1. Januar 1966 begonnen haben, für den Beobachtungszeitraum unberücksichtigt. Im Falle des Abschnittes I Nr. 7 Abs. 2 zählt das Bilanzjahr zum fünfzehn- oder dreißigjährigen Beobachtungszeitraum.
 
-4. (1) Die Schadenquote eines Geschäfts- oder Bilanzjahres im Sinne der Bestimmungen dieser Anlage ist das Verhältnis der Aufwendungen für Versicherungsfälle einschließlich der Schadenregulierungsaufwendungen, der Aufwendungen für die erfolgsabhängige, soweit gesetzlich vorgeschrieben, und die erfolgsunabhängige Beitragsrückerstattung, der Aufwendungen für Rückkäufe und Rückgewährbeträge und der Veränderungen der Beitragsdeckungsrückstellung, abzüglich des technischen Zinsertrages, jeweils für eigene Rechnung, zu den verdienten Beiträgen des Geschäfts- oder Bilanzjahres. (2) Die durchschnittliche Schadenquote ist das arithmetische Mittel der Schadenquoten des Beobachtungszeitraumes.
+(2) Betreibt ein Versicherungsunternehmen einen Versicherungszweig noch nicht während des gesamten Beobachtungszeitraumes im Sinne des Absatzes 1, mindestens aber zehn Geschäftsjahre vor dem Bilanzjahr, so gelten jeweils sämtliche Geschäftsjahre als Beobachtungszeitraum.
+
+4. (1) Die Schadenquote eines Geschäfts- oder Bilanzjahres im Sinne der Bestimmungen dieser Anlage ist das Verhältnis der Aufwendungen für Versicherungsfälle einschließlich der Schadenregulierungsaufwendungen, der Aufwendungen für die erfolgsabhängige, soweit gesetzlich vorgeschrieben, und die erfolgsunabhängige Beitragsrückerstattung, der Aufwendungen für Rückkäufe und Rückgewährbeträge und der Veränderungen der Beitragsdeckungsrückstellung, abzüglich des technischen Zinsertrages, jeweils für eigene Rechnung, zu den verdienten Beiträgen des Geschäfts- oder Bilanzjahres.
+
+(2) Die durchschnittliche Schadenquote ist das arithmetische Mittel der Schadenquoten des Beobachtungszeitraumes.
 
 5. Die Grenzschadenquote im Sinne der Bestimmungen dieser Anlage ergibt sich für das selbst abgeschlossene Geschäft aus der Differenz zwischen 95 vom Hundert, für das selbst abgeschlossene Rechtsschutzgeschäft 98 vom Hundert und für das in Rückdeckung übernommene Geschäft 99 vom Hundert und der mittleren Kostenquote.
 
-6. (1) Kostenquote im Sinne der Bestimmungen dieser Anlage ist das Verhältnis der Aufwendungen für den Versicherungsbetrieb zuzüglich der Feuerschutzsteuer sowie sonstige, ihrem Verwendungszweck nach vergleichbare Aufwendungen für Schadenverhütung und -bekämpfung zu den verdienten Beiträgen, jeweils ohne Abzug des Anteils der Rückversicherer. (2) Die mittlere Kostenquote ist das arithmetische Mittel der Kostenquoten des Bilanzjahres und der zwei vorausgehenden Geschäftsjahre.
+6. (1) Kostenquote im Sinne der Bestimmungen dieser Anlage ist das Verhältnis der Aufwendungen für den Versicherungsbetrieb zuzüglich der Feuerschutzsteuer sowie sonstige, ihrem Verwendungszweck nach vergleichbare Aufwendungen für Schadenverhütung und -bekämpfung zu den verdienten Beiträgen, jeweils ohne Abzug des Anteils der Rückversicherer.
+
+(2) Die mittlere Kostenquote ist das arithmetische Mittel der Kostenquoten des Bilanzjahres und der zwei vorausgehenden Geschäftsjahre.
 
 7. Ein Unterschaden liegt vor, wenn die Schadenquote des Bilanzjahres die durchschnittliche Schadenquote unterschreitet. Der Betrag des Unterschadens ergibt sich aus der Differenz dieser beiden Quoten multipliziert mit den verdienten Beiträgen des Bilanzjahres.
 
 8. Ein Überschaden liegt vor, wenn die Schadenquote des Bilanzjahres die durchschnittliche Schadenquote übersteigt. Der Betrag des Überschadens ergibt sich aus der Differenz dieser beiden Quoten multipliziert mit den verdienten Beiträgen des Bilanzjahres.
 
-9. (1) Verdiente Beiträge eines Geschäfts- oder Bilanzjahres im Sinne der Bestimmungen dieser Anlage sind die jeweiligen gebuchten Beiträge (einschließlich der Nebenleistungen der Versicherungsnehmer sowie im in Rückdeckung übernommenen Versicherungsgeschäft unter Einschluß der Portefeuille-Ein- und -Austrittsbeiträge) unter Berücksichtigung der Veränderung der Beitragsüberträge, jeweils für eigene Rechnung. (2) Bei Versicherungsvereinen auf Gegenseitigkeit, bei denen die Erhebung von Nachschüssen geschäftsplanmäßig nicht ausgeschlossen ist, gelten als verdiente Beiträge des Bilanzjahres die im Bilanzjahr im voraus erhobenen Beiträge zuzüglich 10 vom Hundert der Summe der in den zehn dem Bilanzjahr vorausgehenden Geschäftsjahren sich ergebenden Nachschußquoten multipliziert mit den im voraus erhobenen Beiträgen des Bilanzjahres. (3) Die Nachschußquote eines Geschäftsjahres ist das Verhältnis des im Geschäftsjahr erhobenen Nachschusses zu den im voraus erhobenen Beiträgen des Geschäftsjahres.
+9. (1) Verdiente Beiträge eines Geschäfts- oder Bilanzjahres im Sinne der Bestimmungen dieser Anlage sind die jeweiligen gebuchten Beiträge (einschließlich der Nebenleistungen der Versicherungsnehmer sowie im in Rückdeckung übernommenen Versicherungsgeschäft unter Einschluß der Portefeuille-Ein- und -Austrittsbeiträge) unter Berücksichtigung der Veränderung der Beitragsüberträge, jeweils für eigene Rechnung.
 
-Abschnitt III
+(2) Bei Versicherungsvereinen auf Gegenseitigkeit, bei denen die Erhebung von Nachschüssen geschäftsplanmäßig nicht ausgeschlossen ist, gelten als verdiente Beiträge des Bilanzjahres die im Bilanzjahr im voraus erhobenen Beiträge zuzüglich 10 vom Hundert der Summe der in den zehn dem Bilanzjahr vorausgehenden Geschäftsjahren sich ergebenden Nachschußquoten multipliziert mit den im voraus erhobenen Beiträgen des Bilanzjahres.
 
-1. (1) Sind in einem Versicherungszweig im Sinne der Bestimmungen dieser Anlage, für den nach den Vorschriften der Versicherungsberichterstattungs-Verordnung oder des Abschnitts II Nr. 1 Abs. 2 erstmals eine gesonderte versicherungstechnische Gewinn- und Verlustrechnung aufzustellen ist, die für einen mindestens zehnjährigen Beobachtungszeitraum erforderlichen Schadenquoten aus den eigenen Geschäftsunterlagen ganz oder teilweise nicht zu ermitteln, so sind für die fehlenden Geschäftsjahre die Schadenquoten aus den in den Geschäftsberichten der Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin) beziehungsweise des früheren Bundesaufsichtsamtes für das Versicherungswesen veröffentlichten Tabellen zu verwenden. Liegen derartige Quoten nicht vor, so sind mit Zustimmung der BaFin geeignete andere statistische Quellen heranzuziehen. Sobald ein mindestens zehnjähriger eigener Beobachtungszeitraum vorliegt, ist nach Abschnitt II Nr. 4 zu verfahren. (2) Sind bei Anwendung des Absatzes 1 die zur Berechnung der mittleren Kostenquote erforderlichen Kostenquoten früherer Geschäftsjahre aus den eigenen Geschäftsunterlagen nicht zu ermitteln, so gilt als mittlere Kostenquote die Kostenquote des jeweiligen Bilanzjahres. Sobald mindestens drei Geschäftsjahre einschließlich des Bilanzjahres vorliegen, ist nach Abschnitt II Nr. 6 Abs. 2 zu verfahren.
+(3) Die Nachschußquote eines Geschäftsjahres ist das Verhältnis des im Geschäftsjahr erhobenen Nachschusses zu den im voraus erhobenen Beiträgen des Geschäftsjahres.
 
-2. (1) Für Versicherungszweige, -arten und -unterarten gemäß Abschnitt II Nr. 1 Abs. 3 darf eine gesonderte Schwankungsrückstellung nur gebildet werden, wenn die nach den Bestimmungen dieser Anlage zur Bildung der Schwankungsrückstellung erforderlichen Berechnungen für einen mindestens zehnjährigen Beobachtungszeitraum aus den vorhandenen Geschäftsunterlagen vorgenommen werden können. Die Schwankungsrückstellung des Versicherungszweiges, zu dem die Versicherungsart und -unterart gemäß Satz 1 gehört, ist im Verhältnis der Sollbeträge der herausgenommenen Versicherungsart und -unterart zu denen des restlichen Versicherungszweiges aufzuteilen. (2) Bei Anwendung des Absatzes 1 ist die Untergliederung der Versicherungszweige für Zwecke der Schwankungsrückstellung beizubehalten. Eine weitere Untergliederung der neuen Versicherungszweige ist zulässig.
+Abschnitt III Neuaufnahme und Untergliederung von Versicherungszweigen
+
+1. (1) Sind in einem Versicherungszweig im Sinne der Bestimmungen dieser Anlage, für den nach den Vorschriften der Versicherungsberichterstattungs-Verordnung oder des Abschnitts II Nr. 1 Abs. 2 erstmals eine gesonderte versicherungstechnische Gewinn- und Verlustrechnung aufzustellen ist, die für einen mindestens zehnjährigen Beobachtungszeitraum erforderlichen Schadenquoten aus den eigenen Geschäftsunterlagen ganz oder teilweise nicht zu ermitteln, so sind für die fehlenden Geschäftsjahre die Schadenquoten aus den in den Geschäftsberichten der Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin) beziehungsweise des früheren Bundesaufsichtsamtes für das Versicherungswesen veröffentlichten Tabellen zu verwenden. Liegen derartige Quoten nicht vor, so sind mit Zustimmung der BaFin geeignete andere statistische Quellen heranzuziehen. Sobald ein mindestens zehnjähriger eigener Beobachtungszeitraum vorliegt, ist nach Abschnitt II Nr. 4 zu verfahren.
+
+(2) Sind bei Anwendung des Absatzes 1 die zur Berechnung der mittleren Kostenquote erforderlichen Kostenquoten früherer Geschäftsjahre aus den eigenen Geschäftsunterlagen nicht zu ermitteln, so gilt als mittlere Kostenquote die Kostenquote des jeweiligen Bilanzjahres. Sobald mindestens drei Geschäftsjahre einschließlich des Bilanzjahres vorliegen, ist nach Abschnitt II Nr. 6 Abs. 2 zu verfahren.
+
+2. (1) Für Versicherungszweige, -arten und -unterarten gemäß Abschnitt II Nr. 1 Abs. 3 darf eine gesonderte Schwankungsrückstellung nur gebildet werden, wenn die nach den Bestimmungen dieser Anlage zur Bildung der Schwankungsrückstellung erforderlichen Berechnungen für einen mindestens zehnjährigen Beobachtungszeitraum aus den vorhandenen Geschäftsunterlagen vorgenommen werden können. Die Schwankungsrückstellung des Versicherungszweiges, zu dem die Versicherungsart und -unterart gemäß Satz 1 gehört, ist im Verhältnis der Sollbeträge der herausgenommenen Versicherungsart und -unterart zu denen des restlichen Versicherungszweiges aufzuteilen.
+
+(2) Bei Anwendung des Absatzes 1 ist die Untergliederung der Versicherungszweige für Zwecke der Schwankungsrückstellung beizubehalten. Eine weitere Untergliederung der neuen Versicherungszweige ist zulässig.
+
+Abschnitt IV Übergangsregelungen Abschnitt III Nr. 1 Abs. 1 und 2 gilt abweichend von Nr. 2 Abs. 1 auch für einen Versicherungszweig im Sinn der Versicherungsberichterstattungs-Verordnung vom 29. März 2006 (BGBl. I S. 622), für den freiwillig gesonderte versicherungstechnische Gewinn- und Verlustrechnungen für Zwecke der Schwankungsrückstellung nach Abschnitt II Nr. 1 Abs. 3 Satz 1 aufgestellt werden.
 
 ### Formblatt 1
 
+(Inhalt: nicht darstellbares Formblatt)
+
+(Fundstelle: BGBl. I 1994, S. 3399 - 3401; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
 ### Formblatt 2
+
+(Inhalt: nicht darstellbares Formblatt)
+
+(Fundstelle: BGBl. I 1994, S. 3402 - 3404; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 ### Formblatt 3
 
+(Inhalt: nicht darstellbares Formblatt)
+
+(Fundstelle: BGBl. I 1994, S. 3405 - 3407; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
 ### Formblatt 4
+
+(Inhalt: nicht darstellbares Formblatt)
+
+(Fundstelle: BGBl. I 1994, S. 3408 - 3411; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 ### Muster 1
 
+(Inhalt: nicht darstellbares Muster)
+
+(Fundstelle: BGBl. I 1994, S. 3412; bezüglich der einzelnen Änderungen vgl. Fußnote)
+
 ### Muster 2
+
+(Fundstelle: BGBl. I 1994, S. 3413; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+(Inhalt: nicht darstellbares Muster)
 
 ### Muster 3
 
+(Fundstelle: BGBl. I 1994, S. 3414 - 3416; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+(Inhalt: nicht darstellbares Muster)
+
 ### Muster 4
 
-### Muster 5 — Bewegung des Bestandes an Sterbegeldversicherungen, weiteren
-Kapitalversicherungen und Zusatzversicherungen im Geschäftsjahr ...
+(Fundstelle: BGBl. I 1994, S. 3417; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+(Inhalt: nicht darstellbares Muster)
+
+### Muster 5 — Bewegung des Bestandes an Sterbegeldversicherungen, weiteren Kapitalversicherungen und Zusatzversicherungen im Geschäftsjahr ...
+
+(Fundstelle: BGBl. I 1994, S. 3418; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+(Inhalt: nicht darstellbares Muster)
 
 ### Muster 6
+
+(Fundstelle: BGBl. I 2001, S. 3421)
+
+(Inhalt: nicht darstellbares Muster)

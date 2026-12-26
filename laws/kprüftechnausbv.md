@@ -35,6 +35,8 @@ Die Berufsausbildung dauert drei Jahre.
 
 2. integrativ zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten.
 
+Die Fertigkeiten, Kenntnisse und Fähigkeiten werden in Berufsbildpositionen als Teil des Ausbildungsberufsbildes gebündelt.
+
 (2) Die Berufsbildpositionen der berufsprofilgebenden Fertigkeiten, Kenntnisse und Fähigkeiten sind:
 
 1. Abwicklung von Prüfaufträgen vorbereiten,
@@ -76,6 +78,8 @@ Die Berufsausbildung dauert drei Jahre.
 4. Prüfen von Zement- und Bindemitteln und
 
 5. Prüfen von anorganischen nichtmetallischen Werkstoffen.
+
+Das Einsatzgebiet oder die Einsatzgebiete werden vom Ausbildungsbetrieb vor Beginn der Ausbildung festgelegt.
 
 ### § 5 — Ausbildungsplan
 
@@ -132,6 +136,8 @@ Die Zwischenprüfung findet in den folgenden Prüfungsbereichen statt:
 11. Vorprobe mit Flammenfärbung durchführen und
 
 12. pH-Wert messen.
+
+Weiterhin soll er nachweisen, dass er in der Lage ist, bei der jeweiligen Untersuchung Vorgaben zum Arbeits-, Gesundheits- und Umweltschutz einzuhalten.
 
 (2) Der Prüfungsausschuss legt die sechs durchzuführenden Untersuchungen fest. Der Prüfling soll zu jeder der sechs Untersuchungen jeweils eine Arbeitsprobe durchführen.
 
@@ -193,11 +199,27 @@ Die Abschlussprüfung findet in den folgenden Prüfungsbereichen statt:
 
 4. Vorgaben zum Arbeits-, Gesundheits- und Umweltschutz, zum Qualitätsmanagement und zur Wirtschaftlichkeit einzuhalten.
 
+Der Prüfling soll eine Arbeitsprobe durchführen.
+
 (2) Weiterhin soll der Prüfling nachweisen, dass er in der Lage ist,
 
 1. Proben vorzubereiten sowie
 
 2. Vorgaben zum Arbeits-, Gesundheits- und Umweltschutz, zum Qualitätsmanagement und zur Wirtschaftlichkeit einzuhalten.
+
+Für den Nachweis sind zwei der folgenden Tätigkeiten zugrunde zu legen:
+
+1. Proben homogenisieren,
+
+2. Proben einengen,
+
+3. Mischproben herstellen,
+
+4. Prüfkörper herstellen und
+
+5. Prüflösungen herstellen.
+
+Der Prüfungsausschuss legt fest, welche zwei Tätigkeiten zugrunde gelegt werden. Der Prüfling soll zu jeder der beiden Tätigkeiten jeweils eine Arbeitsprobe durchführen.
 
 (3) Die Prüfungszeit beträgt für alle drei Arbeitsproben 120 Minuten.
 
@@ -209,9 +231,29 @@ Die Abschlussprüfung findet in den folgenden Prüfungsbereichen statt:
 
 2. Festigkeit, Dichte, Porosität, Korngröße und Korngrößenverteilung zu bestimmen,
 
-3. eine der folgenden Eigenschaften zu bestimmen: a)Viskosität,b)Plastizität,c)Temperaturwechselbeständigkeit oderd)Schmelzverhalten, Viskosität, Plastizität, Temperaturwechselbeständigkeit oder Schmelzverhalten,
+3. eine der folgenden Eigenschaften zu bestimmen:
 
-4. Proben durch eines der folgenden Verfahren zu prüfen: a)qualitative Fällungs- und Farbreaktion,b)Spektroskopie,c)Volumetrie,d)Dilatometrie,e)Differenzthermoanalyse oderf)Thermogravimetrie, qualitative Fällungs- und Farbreaktion, Spektroskopie, Volumetrie, Dilatometrie, Differenzthermoanalyse oder Thermogravimetrie,
+a) Viskosität,
+
+b) Plastizität,
+
+c) Temperaturwechselbeständigkeit oder
+
+d) Schmelzverhalten,
+
+4. Proben durch eines der folgenden Verfahren zu prüfen:
+
+a) qualitative Fällungs- und Farbreaktion,
+
+b) Spektroskopie,
+
+c) Volumetrie,
+
+d) Dilatometrie,
+
+e) Differenzthermoanalyse oder
+
+f) Thermogravimetrie,
 
 5. Messwerte auf Plausibilität zu prüfen,
 
@@ -257,13 +299,25 @@ Die Abschlussprüfung findet in den folgenden Prüfungsbereichen statt:
 
 (1) Die Bewertungen der einzelnen Prüfungsbereiche sind wie folgt zu gewichten:
 
-1. Probennahme und Proben- vorbereitung mit10 Prozent,
+1.
 
-2. Physikalische, chemische und keramische Prüfungen mit40 Prozent,
+| Probennahme und Proben- vorbereitung mit | 10 Prozent, |
+| --- | --- |
 
-3. Prüftechnik mit40 Prozent sowie
+2.
 
-4. Wirtschafts- und Sozialkunde mit10 Prozent.
+| Physikalische, chemische und keramische Prüfungen mit | 40 Prozent, |
+| --- | --- |
+
+3.
+
+| Prüftechnik mit | 40 Prozent sowie |
+| --- | --- |
+
+4.
+
+| Wirtschafts- und Sozialkunde mit | 10 Prozent. |
+| --- | --- |
 
 (2) Die Abschlussprüfung ist bestanden, wenn die Prüfungsleistungen wie folgt bewertet worden sind:
 
@@ -279,6 +333,8 @@ Die Abschlussprüfung findet in den folgenden Prüfungsbereichen statt:
 
 2. die mündliche Ergänzungsprüfung für das Bestehen der Abschlussprüfung den Ausschlag geben kann.
 
+Bei der Ermittlung des Ergebnisses für diesen Prüfungsbereich sind das bisherige Ergebnis und das Ergebnis der mündlichen Ergänzungsprüfung im Verhältnis 2:1 zu gewichten.
+
 ## Abschnitt 4: Schlussvorschriften
 
 ### § 19 — Bestehende Berufsausbildungsverhältnisse
@@ -289,4 +345,39 @@ Berufsausbildungsverhältnisse zum Beruf des Stoffprüfers Chemie und der Stoffp
 
 Diese Verordnung tritt am 1. August 2018 in Kraft.
 
-### Anlage — (zu § 3 Absatz 1)
+### Anlage — (zu § 3 Absatz 1) Ausbildungsrahmenplan für die Berufsausbildung zum Prüftechnologen Keramik und zur Prüftechnologin Keramik
+
+(Fundstelle: BGBl. I 2017, 3800 - 3802)
+
+Abschnitt A: berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten
+
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten | Zeitliche Richtwerte in Wochen im |  |
+| --- | --- | --- | --- | --- |
+| 1. bis 18. Monat | 19. bis 36. Monat |  |  |  |
+| 1 | 2 | 3 | 4 |  |
+| 1 | Abwicklung von Prüfaufträgen vorbereiten (§ 4 Absatz 2 Nummer 1) | a) Rohstoffe und Werkstoffe anhand ihrer Eigenschaften einteilen b) branchentypische Herstellungsverfahren unterscheiden | 4 |  |
+| c) Arbeitsabläufe planen und organisieren d) Prüfverfahren auswählen e) Prüfpläne erstellen f) Umgebungsbedingungen und Prüfparameter kontrollieren und Einhaltung der Prüfbedingungen sicherstellen g) Prüfgeräte vorbereiten |  | 6 |  |  |
+| 2 | Betriebsbereitschaft von Prüfplätzen sicherstellen (§ 4 Absatz 2 Nummer 2) | a) Werkzeuge, Messgeräte und Betriebseinrichtungen warten und pflegen b) rechtliche Vorschriften, Normen und Arbeitsanweisungen einhalten c) Rückführungssysteme für Probenmaterial und Verbrauchsmaterial anwenden und Wiederverwendung oder Recycling dokumentieren | 8 |  |
+| d) Arbeits- und Betriebsstoffe disponieren |  | 2 |  |  |
+| 3 | Proben nehmen und vorbereiten (§ 4 Absatz 2 Nummer 3) | a) Probennahmepläne erstellen b) Geräte zur Entnahme von Proben auswählen c) repräsentative Proben von Flüssigkeiten und Feststoffen entnehmen d) Proben kennzeichnen und Probennahmeprotokolle erstellen e) Proben homogenisieren, Proben einengen und Mischproben herstellen f) Rückstellmuster kennzeichnen, einlagern und dokumentieren g) Proben verpacken, lagern und für den Transport vorbereiten h) Prüfkörper nach Vorgaben herstellen, insbesondere durch Brechen, Mahlen, Mischen, Teilen, Sägen, Bohren, Schleifen, Trocknen und Brennen i) Prüflösungen nach Vorgaben herstellen | 10 |  |
+| 4 | Chemische und mineralogische Zusammensetzung von Rohstoffen und Werkstoffen ermitteln (§ 4 Absatz 2 Nummer 4) | a) Haupt- und Nebenbestandteile mit den Vorproben Boraxperle und Flammenfärbung ermitteln b) Haupt- und Nebenbestandteile mit den gravimetrischen Verfahren Trocknung und Glühverlust ermitteln c) pH-Wert-Messung durchführen | 11 |  |
+|  |  | d) Anionen und Kationen mit Fällungs- und Farbreaktionen qualitativ nachweisen e) Haupt- und Nebenbestandteile mit spektroskopischen Verfahren ermitteln f) Titrationsverfahren durchführen g) mineralogische Untersuchungen, insbesondere Dilatometrie, Differenzthermoanalyse, Thermogravimetrie und optische Verfahren, durchführen h) analytische Berechnungen durchführen |  | 20 |
+| 5 | Physikalische und keramische Eigenschaften von Rohstoffen und Werkstoffen ermitteln (§ 4 Absatz 2 Nummer 5) | a) Dichte und Porosität ermitteln b) Feuchte, Korngröße und Korngrößenverteilung bestimmen c) Brennfarbe und Schwindung prüfen d) verfahrensspezifische Berechnungen durchführen | 11 |  |
+| e) Festigkeit, Härte, Elastizität, Viskosität und Plastizität ermitteln f) Wärmeausdehnung, Temperaturwechselbeständigkeit und Schmelzverhalten prüfen |  | 16 |  |  |
+| 6 | Anwendungstechnische Prüfungen und Versuche durchführen (§ 4 Absatz 2 Nummer 6) | a) Maßhaltigkeit und äußere Beschaffenheit prüfen | 5 |  |
+| b) Versuche auftragsbezogen aufbauen c) Gebrauchsfähigkeit von Produkten ermitteln d) Verhalten gegenüber chemischen, mechanischen oder thermischen Beanspruchungen prüfen |  | 18 |  |  |
+| 7 | Prüfergebnisse bewerten und dokumentieren (§ 4 Absatz 2 Nummer 7) | a) Prüfverlauf und Messwerte dokumentieren, auch digital b) Messwerte auf Plausibilität prüfen und statistisch auswerten c) Prüfergebnisse protokollieren, bewerten und kommunizieren d) Bescheinigungen vorbereiten | 13 |  |
+| e) Fehler analysieren, Prüfprozesse optimieren und die Optimierungsmaßnahmen dokumentieren f) zusammenfassende Prüfberichte erstellen |  | 10 |  |  |
+| 8 | Medien der betrieblichen und technischen Kommunikation anwenden (§ 4 Absatz 2 Nummer 8) | a) Informationsquellen auswählen und Informationen beschaffen und bewerten b) auftragsbezogene Daten unter Einhaltung des Datenschutzes pflegen, sichern und archivieren, auch digital c) betriebsspezifische Software für Tabellenkalkulation, Textverarbeitung und Präsentation nutzen d) Laborinformationssysteme nutzen und Datentransfer sicherstellen e) Gespräche mit Kunden, Vorgesetzten und im Team situationsgerecht und zielorientiert führen und Gesprächsergebnisse dokumentieren f) fremdsprachliche Fachbegriffe anwenden | 8 |  |
+| 9 | Prozesse des Qualitätsmanagements anwenden (§ 4 Absatz 2 Nummer 9) | a) betriebliches Qualitätssicherungssystem im eigenen Aufgabenbereich anwenden b) Prüfmittelüberwachung durchführen | 8 |  |
+| c) Instrumente der kontinuierlichen Verbesserung von Prozessen anwenden |  | 6 |  |  |
+
+Abschnitt B: integrativ zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten
+
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten | Zeitliche Richtwerte in Wochen |
+| --- | --- | --- | --- |
+| 1 | 2 | 3 | 4 |
+| 1 | Berufsbildung sowie Arbeits- und Tarifrecht (§ 4 Absatz 3 Nummer 1) | a) Bedeutung des Ausbildungsvertrages erklären, insbesondere Abschluss, Dauer und Beendigung b) gegenseitige Rechte und Pflichten aus dem Ausbildungsvertrag nennen c) Möglichkeiten der beruflichen Fortbildung nennen d) wesentliche Teile des Arbeitsvertrages nennen e) wesentliche Bestimmungen der für den Ausbildungsbetrieb geltenden Tarifverträge nennen | während der gesamten Ausbildung |
+| 2 | Aufbau und Organisation des Ausbildungsbetriebes (§ 4 Absatz 3 Nummer 2) | a) Aufbau und Aufgaben des Ausbildungsbetriebes erläutern b) Grundfunktionen des Ausbildungsbetriebes wie Beschaffung, Fertigung, Absatz und Verwaltung erklären c) Beziehungen des Ausbildungsbetriebes und seiner Belegschaft zu Wirtschaftsorganisationen, Berufsvertretungen und Gewerkschaften nennen d) Grundlagen, Aufgaben und Arbeitsweise der betriebsverfassungs- oder personalvertretungsrechtlichen Organe des Ausbildungsbetriebes beschreiben |  |
+| 3 | Sicherheit und Gesundheitsschutz bei der Arbeit (§ 4 Absatz 3 Nummer 3) | a) Gefährdung von Sicherheit und Gesundheit am Arbeitsplatz feststellen und Maßnahmen zur Vermeidung der Gefährdung ergreifen b) berufsbezogene Arbeitsschutz- und Unfallverhütungsvorschriften anwenden c) Verhaltensweisen bei Unfällen beschreiben sowie erste Maßnahmen einleiten d) Vorschriften des vorbeugenden Brandschutzes anwenden sowie Verhaltensweisen bei Bränden beschreiben und Maßnahmen zur Brandbekämpfung ergreifen |  |
+| 4 | Umweltschutz (§ 4 Absatz 3 Nummer 4) | Zur Vermeidung betriebsbedingter Umweltbelastungen im beruflichen Einwirkungsbereich beitragen, insbesondere a) mögliche Umweltbelastungen durch den Ausbildungsbetrieb und seinen Beitrag zum Umweltschutz an Beispielen erklären b) für den Ausbildungsbetrieb geltende Regelungen des Umweltschutzes anwenden c) Möglichkeiten der wirtschaftlichen und umweltschonenden Energie- und Materialverwendung nutzen d) Abfälle vermeiden sowie Stoffe und Materialien einer umweltschonenden Entsorgung zuführen |  |

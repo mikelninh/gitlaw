@@ -1,5 +1,4 @@
-# Vierte Verordnung über Ausnahmen von den Vorschriften der
-Straßenverkehrs-Ordnung
+# Vierte Verordnung über Ausnahmen von den Vorschriften der Straßenverkehrs-Ordnung
 
 **Abkürzung:** StVOAusnV 4
 **Ausfertigungsdatum:** 1992-06-23

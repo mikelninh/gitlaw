@@ -16,9 +16,13 @@
 
 ### Art 2 — Aufhebung von Gesetzen
 
+Es werden aufgehoben: 1. 2. 3. 4. 5. 6.
+
 7. die Gesamtvollstreckungsordnung in der Fassung der Bekanntmachung vom 23. Mai 1991 (BGBl. I S. 1185), geändert durch Artikel 5 des Gesetzes vom 24. Juni 1994 (BGBl. I S. 1374);
 
 8. das Gesamtvollstreckungs-Unterbrechungsgesetz in der Fassung der Bekanntmachung vom 23. Mai 1991 (BGBl. I S. 1191);
+
+9.
 
 ### (XXXX) Art 3 bis 20
 
@@ -34,8 +38,7 @@
 
 -
 
-## Art 102: Durchführung der Verordnung (EG) Nr. 1346/2000
-über Insolvenzverfahren
+## Art 102: Durchführung der Verordnung (EG) Nr. 1346/2000 über Insolvenzverfahren
 
 ### § 1 — Örtliche Zuständigkeit
 
@@ -55,8 +58,7 @@ Ist anzunehmen, dass sich Vermögen des Schuldners in einem anderen Mitgliedstaa
 
 (2) Hat das Gericht eines Mitgliedstaats der Europäischen Union die Eröffnung des Insolvenzverfahrens abgelehnt, weil nach Artikel 3 Abs. 1 der Verordnung (EG) Nr. 1346/2000 die deutschen Gerichte zuständig seien, so darf ein deutsches Insolvenzgericht die Eröffnung des Insolvenzverfahrens nicht ablehnen, weil die Gerichte des anderen Mitgliedstaats zuständig seien.
 
-### § 4 — Einstellung des Insolvenzverfahrens zugunsten der Gerichte
-eines anderen Mitgliedstaats
+### § 4 — Einstellung des Insolvenzverfahrens zugunsten der Gerichte eines anderen Mitgliedstaats
 
 (1) Darf das Insolvenzgericht ein bereits eröffnetes Insolvenzverfahren nach § 3 Abs. 1 nicht fortsetzen, so stellt es von Amts wegen das Verfahren zugunsten der Gerichte des anderen Mitgliedstaats der Europäischen Union ein. Das Insolvenzgericht soll vor der Einstellung den Insolvenzverwalter, den Gläubigerausschuss, wenn ein solcher bestellt ist, und den Schuldner hören. Wird das Insolvenzverfahren eingestellt, so ist jeder Insolvenzgläubiger beschwerdebefugt.
 
@@ -161,6 +163,8 @@ Bestehen Anhaltspunkte dafür, dass auch die internationale Zuständigkeit eines
 3. in welchen anderen Mitgliedstaaten sich Gläubiger oder wesentliche Teile des Vermögens befinden oder wesentliche Teile der Tätigkeit ausgeübt werden und
 
 4. ob bereits in einem anderen Mitgliedstaat ein Eröffnungsantrag gestellt oder ein Hauptinsolvenzverfahren eröffnet wurde.
+
+Satz 1 findet keine Anwendung auf die im Verbraucherinsolvenzverfahren nach § 305 Absatz 1 der Insolvenzordnung zu stellenden Anträge.
 
 ### § 6 — Örtliche Zuständigkeit für Annexklagen
 
@@ -306,9 +310,7 @@ Auf Konkurs-, Vergleichs- und Gesamtvollstreckungsverfahren, die vor dem 1. Janu
 
 Auf Insolvenzverfahren, die vor dem 1. Dezember 2001 eröffnet worden sind, sind die bis dahin geltenden gesetzlichen Vorschriften weiter anzuwenden.
 
-### Art 103b — Überleitungsvorschrift zum Gesetz zur Umsetzung der Richtlinie
-2002/47/EG vom 6. Juni 2002 über Finanzsicherheiten und zur Änderung des
-Hypothekenbankgesetzes und anderer Gesetze
+### Art 103b — Überleitungsvorschrift zum Gesetz zur Umsetzung der Richtlinie 2002/47/EG vom 6. Juni 2002 über Finanzsicherheiten und zur Änderung des Hypothekenbankgesetzes und anderer Gesetze
 
 Auf Insolvenzverfahren, die vor dem 9. April 2004 eröffnet worden sind, sind die bis dahin geltenden gesetzlichen Vorschriften weiter anzuwenden.
 
@@ -352,6 +354,23 @@ Auf Insolvenzverfahren, die vor dem 1. Juli 2014 beantragt worden sind, sind vor
 
 (1) Auf Insolvenzverfahren, die vor dem 1. Oktober 2020 beantragt worden sind, sind vorbehaltlich des Absatzes 2 die bis dahin geltenden Vorschriften weiter anzuwenden.
 
+(2) Auf Insolvenzverfahren, die im Zeitraum vom 17. Dezember 2019 bis einschließlich 30. September 2020 beantragt worden sind, verkürzt sich die Abtretungsfrist im Sinne des § 287 Absatz 2 der Insolvenzordnung für jeden vollen Monat, der seit dem 16. Juli 2019 bis zur Stellung des Insolvenzantrages vergangen ist, um denselben Zeitraum. Demgemäß beträgt die Abtretungsfrist:
+
+| Datum der Stellung des Insolvenzantrages: | Abtretungsfrist: |
+| --- | --- |
+| zwischen dem 17. Dezember 2019 und 16. Januar 2020 | fünf Jahre und sieben Monate |
+| zwischen dem 17. Januar 2020 und 16. Februar 2020 | fünf Jahre und sechs Monate |
+| zwischen dem 17. Februar 2020 und 16. März 2020 | fünf Jahre und fünf Monate |
+| zwischen dem 17. März 2020 und 16. April 2020 | fünf Jahre und vier Monate |
+| zwischen dem 17. April 2020 und 16. Mai 2020 | fünf Jahre und drei Monate |
+| zwischen dem 17. Mai 2020 und 16. Juni 2020 | fünf Jahre und zwei Monate |
+| zwischen dem 17. Juni 2020 und 16. Juli 2020 | fünf Jahre und ein Monat |
+| zwischen dem 17. Juli 2020 und 16. August 2020 | fünf Jahre |
+| zwischen dem 17. August 2020 und 16. September 2020 | vier Jahre und elf Monate |
+| zwischen dem 17. September 2020 und 30. September 2020 | vier Jahre und zehn Monate |
+
+In Verfahren nach Satz 1 ist eine in der Abtretungserklärung erklärte, anderslautende Abtretungsfrist insoweit unbeachtlich.
+
 (3) Wurde dem Schuldner letztmalig nach den bis einschließlich 30. September 2020 geltenden Vorschriften eine Restschuldbefreiung erteilt, so ist § 287a Absatz 2 Satz 1 Nummer 1 der Insolvenzordnung in der bis einschließlich 30. September 2020 geltenden Fassung weiter anzuwenden.
 
 (4) Wird ein Antrag auf Eröffnung eines Verbraucherinsolvenzverfahrens zwischen dem 31. Dezember 2020 und dem 30. Juni 2021 gestellt, genügt die vom Schuldner vorzulegende Bescheinigung auch dann den in § 305 Absatz 1 Nummer 1 der Insolvenzordnung genannten Anforderungen, wenn sich aus ihr ergibt, dass eine außergerichtliche Einigung mit den Gläubigern über die Schuldenbereinigung auf der Grundlage eines Plans innerhalb der letzten zwölf Monate vor dem Eröffnungsantrag erfolglos versucht worden ist.
@@ -387,6 +406,8 @@ In einem Insolvenzverfahren, das nach dem 31. Dezember 1998 beantragt wird, gelt
 4. Geldleistungen, deren Höhe unmittelbar oder mittelbar durch den Kurs einer ausländischen Währung oder einer Rechnungseinheit, durch den Zinssatz von Forderungen oder durch den Preis anderer Güter oder Leistungen bestimmt wird,
 
 5. Optionen und andere Rechte auf Lieferungen oder Geldleistungen im Sinne der Nummern 1 bis 4.
+
+Sind Geschäfte über Finanzleistungen in einem Rahmenvertrag zusammengefaßt, für den vereinbart ist, daß er bei Vertragsverletzungen nur einheitlich beendet werden kann, so gilt die Gesamtheit dieser Geschäfte als ein gegenseitiger Vertrag.
 
 (2) Die Forderung wegen der Nichterfüllung richtet sich auf den Unterschied zwischen dem vereinbarten Preis und dem Markt- oder Börsenpreis, der am zweiten Werktag nach der Eröffnung des Verfahrens am Erfüllungsort für einen Vertrag mit der vereinbarten Erfüllungszeit maßgeblich ist. Der andere Teil kann eine solche Forderung nur als Konkursgläubiger geltend machen.
 

@@ -2,7 +2,7 @@
 
 **Abkürzung:** RSAV
 **Ausfertigungsdatum:** 1994-01-03
-**Stand:** Zuletzt geändert durch Art. 12 G v. 22.12.2025 I Nr. 371
+**Stand:** Zuletzt geändert durch Art. 6 G v. 24.7.2026 I Nr. 228
 
 ---
 
@@ -88,6 +88,8 @@ Auf Grund des § 266 Abs. 7 des Fünften Buches Sozialgesetzbuch, der durch Arti
 
 13. Krankenbehandlung nach § 27 Absatz 1a, Krankengeld nach § 44a des Fünften Buches Sozialgesetzbuch sowie die Erstattung von fortgezahltem Arbeitsentgelt nach § 3a Absatz 2 des Entgeltfortzahlungsgesetzes einschließlich der hierauf entfallenden Beiträge.
 
+Die Aufwendungen für die Leistungen der Knappschaftsärzte und -zahnärzte werden in der gleichen Weise berechnet wie für Vertragsärzte und -zahnärzte.
+
 (2) Zu den Aufwendungen für Leistungen nach Absatz 1 gehören insbesondere nicht Aufwendungen für
 
 1. satzungsgemäße Mehrleistungen bei primärer Prävention durch Schutzimpfungen nach § 20i Absatz 2 des Fünften Buches Sozialgesetzbuch und bei ambulanten Vorsorgeleistungen nach § 23 Abs. 2 Satz 2 und 3 des Fünften Buches Sozialgesetzbuch, für häusliche Krankenpflege nach § 37 Abs. 2 Satz 4 des Fünften Buches Sozialgesetzbuch, für Haushaltshilfe nach § 38 Abs. 2 des Fünften Buches Sozialgesetzbuch,
@@ -152,6 +154,8 @@ Die in dieser Verordnung vorgesehenen Bekanntmachungen erfolgen durch Mitteilung
 
 16. die Leistungsausgaben für Krankengeld nach § 44 sowie das Datum des Beginns und des Endes des Krankengeldbezugs.
 
+Für die zeitliche Zuordnung der Angaben nach Satz 1 Nummer 4 ist das Verordnungsdatum, für die Zuordnung der Angaben nach Satz 1 Nummer 5 der Tag der Entlassung maßgeblich. Bei den Angaben nach Satz 1 Nummer 7 sind die Ausgaben für Arzneimittel einschließlich der Erstattungsbeträge nach § 130b des Fünften Buches Sozialgesetzbuch und der Rabatte und Abschläge nach den §§ 130, 130a und 130c des Fünften Buches Sozialgesetzbuch zu übermitteln. Satz 3 gilt nicht für die Übermittlung nach § 303b Absatz 1 Satz 1 des Fünften Buches Sozialgesetzbuch. Bei der Verarbeitung der Daten nach Satz 3 stellen der Spitzenverband Bund der Krankenkassen und das Bundesamt für Soziale Sicherung sicher, dass Dritte keine Kenntnis erlangen können und die Verarbeitung nur für die Durchführung des Risikostrukturausgleichs sowie für die Durchführung der Aufgaben nach § 217f Absatz 7 des Fünften Buches Sozialgesetzbuch erfolgt. Für den Zweck der Datenverarbeitung nach § 217f Absatz 7 des Fünften Buches Sozialgesetzbuch übermitteln die Krankenkassen ergänzend zu den Angaben nach Satz 3 anonymisiert je Versicherten die Angaben nach Satz 1 Nummer 7 ohne Berücksichtigung der Beträge nach Satz 3 sowie nicht versichertenbezogen die Beträge nach Satz 3 an den Spitzenverband Bund der Krankenkassen, der sicherstellt, dass diese ohne Krankenkassenbezug verarbeitet werden. Bei den Angaben nach Satz 1 Nummer 8 ist das dem Versicherten in dem Berichtsjahr zuletzt zugeordnete Länderkennzeichen zu melden.
+
 (2) Das Bundesamt für Soziale Sicherung verarbeitet die Daten nach Absatz 1 Satz 1, soweit dies für die Durchführung und Weiterentwicklung des Risikostrukturausgleichs, die Durchführung des Risikopools nach § 268 des Fünften Buches Sozialgesetzbuch und die Prüfung nach § 273 des Fünften Buches Sozialgesetzbuch erforderlich ist. Die Herstellung des Versichertenbezugs durch die Krankenkassen ist zulässig, soweit dies für die Prüfungen nach § 20 sowie zur Klärung doppelter Versicherungsverhältnisse nach Absatz 6 erforderlich ist. Für die Zwecke nach Satz 1 sind
 
 1. die Datenmeldungen nach § 267 Absatz 1 Satz 1 und Absatz 2 des Fünften Buches Sozialgesetzbuch und § 269 Absatz 2 Satz 2 und Absatz 4, 5 Satz 1 des Fünften Buches Sozialgesetzbuch,
@@ -159,6 +163,8 @@ Die in dieser Verordnung vorgesehenen Bekanntmachungen erfolgen durch Mitteilung
 2. die Korrekturmeldungen nach Absatz 4 Satz 2 einschließlich deren Dokumentation und
 
 3. die den Meldungen nach den Nummern 1 und 2 zugrunde liegenden Daten
+
+revisionssicher und nachprüfbar bis zum Ablauf des Kalenderjahres zu speichern oder aufzubewahren, das dem Abschluss der Prüfung des Berichtsjahres nach § 273 Absatz 2 Satz 1 des Fünften Buches Sozialgesetzbuch folgt. Das Bundesamt für Soziale Sicherung kann feststellen, dass die weitere Aufbewahrung für die Prüfung nach § 20 Absatz 1 Satz 1 oder im Einzelfall für die Prüfungen nach § 273 des Fünften Buches Sozialgesetzbuch erforderlich ist; in diesem Fall sind die in Satz 3 genannten Daten spätestens nach Ablauf des 15. Kalenderjahres zu löschen, das auf das Berichtsjahr folgt, auf das sich die jeweilige Prüfung bezieht.
 
 (3) Der Spitzenverband Bund der Krankenkassen bestimmt im Einvernehmen mit dem Bundesamt für Soziale Sicherung in der Bestimmung nach § 267 Absatz 4 Satz 2 des Fünften Buches Sozialgesetzbuch das Nähere über die zeitliche Zuordnung nach Absatz 1 Satz 1 Nummer 11 und Satz 2, für mehrere Kalenderjahre betreffende Krankenhausfälle auch abweichend von Absatz 1 Satz 2, und, auch im Benehmen mit dem Bundesamt für Sicherheit in der Informationstechnik, das Verfahren der Pseudonymisierung. Hierfür ist ein schlüsselabhängiges Verfahren mit jährlichem Schlüsselwechsel zu bestimmen, das sicherstellt, dass einem Versicherten unabhängig von seiner Kassenzugehörigkeit jeweils dasselbe Pseudonym zugeordnet wird und die Daten jedes Versicherten über die Berichtszeiträume hinweg verknüpfbar bleiben. Das Nähere über die einheitliche technische Aufbereitung und den erforderlichen Umfang der Daten kann das Bundesamt für Soziale Sicherung nach Anhörung des Spitzenverbandes Bund der Krankenkassen bestimmen.
 
@@ -169,6 +175,8 @@ Die in dieser Verordnung vorgesehenen Bekanntmachungen erfolgen durch Mitteilung
 2. die Datenmeldungen nach Absatz 1 Satz 1 Nummer 7 bis zum 15. April des zweiten auf das Berichtsjahr folgenden Jahres und
 
 3. die Datenmeldungen nach Absatz 1 Satz 1 Nummer 1, 2 und 8 bis 11 bis zum 15. April des zweiten und dritten auf das Berichtsjahr folgenden Jahres.
+
+Werden dem Bundesamt für Soziale Sicherung Daten nicht termingerecht übermittelt oder weisen sie erhebliche Fehler auf, kann das Bundesamt für Soziale Sicherung die Daten insgesamt oder teilweise zurückweisen; anstelle der zurückgewiesenen Daten kann es die Vorjahresdaten zugrunde legen, hat dabei dann aber die Versichertenentwicklung und die Morbiditätsentwicklung sowie einen angemessenen Sicherheitsabzug zu berücksichtigen. Das Bundesamt für Soziale Sicherung unterrichtet den Spitzenverband Bund der Krankenkassen über Art und Umfang der von ihm zurückgewiesenen und stattdessen zugrunde gelegten Daten nach Satz 3.
 
 (5) Die Krankenkassen übermitteln die Daten nach Absatz 1 Satz 1 pseudonymisiert und maschinenlesbar an den Spitzenverband Bund der Krankenkassen. Der Spitzenverband Bund der Krankenkassen prüft die Daten auf Vollständigkeit und Plausibilität und leitet sie anschließend pseudonymisiert und maschinenlesbar an das Bundesamt für Soziale Sicherung weiter. Das Ergebnis seiner Prüfung nach Satz 2 teilt der Spitzenverband Bund der Krankenkassen dem Bundesamt für Soziale Sicherung schriftlich mit. Der Spitzenverband Bund der Krankenkassen ist berechtigt, die ihm nach Satz 1 übermittelten Daten zur Erfüllung seiner Aufgaben nach dieser Verordnung, insbesondere nach § 8 Absatz 4 Satz 1, zu speichern.
 
@@ -198,6 +206,8 @@ Die in dieser Verordnung vorgesehenen Bekanntmachungen erfolgen durch Mitteilung
 
 5. das Berechnungsverfahren zur Ermittlung der Risikozuschläge für das folgende Ausgleichsjahr
 
+nach Anhörung des Spitzenverbandes Bund der Krankenkassen bis zum 30. September fest und gibt diese in geeigneter Weise bekannt. Es berücksichtigt dabei die Empfehlungen des wissenschaftlichen Beirats nach Absatz 2 Nummer 1. Absatz 1 gilt entsprechend. Das Bundesamt für Soziale Sicherung legt die Anzahl der regionalen Merkmale, die in das Versichertenklassifikationsmodell einbezogen werden, fest. Es wählt dabei insbesondere regionale Merkmale, die die Ausgabenstruktur der Regionen beeinflussen können. Regionale Merkmale, die sich auf die Angebotsstruktur beziehen, können dabei nicht ausgewählt werden. Für die Datengrundlage der regionalen Merkmale verwendet es öffentlich zugängliche, aktuelle, amtliche Daten und die Daten nach § 267 Absatz 1 Satz 1 des Fünften Buches Sozialgesetzbuch. Das Bundesamt für Soziale Sicherung kann im Berechnungsverfahren nach Satz 1 Nummer 5 nicht versichertenbezogen erfasste Leistungsausgaben der Krankenkassen gesondert berücksichtigen. Es kann nach Anhörung des Spitzenverbandes Bund der Krankenkassen die Festlegungen nach Satz 1 unterjährig anpassen, wenn die allgemein gültige Kodierung der Diagnosen, die Arzneimittelklassifikation oder das Gemeindeverzeichnis der statistischen Ämter des Bundes und der Länder aktualisiert wird. Die Anpassungen nach Satz 9 sind in geeigneter Weise bekannt zu geben. Die Datenmeldungen nach § 7 Absatz 1 für Versicherte im Sinne des § 2 Absatz 1 Satz 2 Nummer 5 bleiben beim Regressionsverfahren zur Ermittlung der Gewichtungsfaktoren und dem Berechnungsverfahren zur Ermittlung der Risikozuschläge nach Satz 1 unberücksichtigt. Das Bundesamt für Soziale Sicherung legt im Versichertenklassifikationsmodell das Verfahren der Umsetzung des § 266 Absatz 12 des Fünften Buches Sozialgesetzbuch im Jahresausgleich nach § 18 fest.
+
 (5) Bei Versicherten, die während des überwiegenden Teils des dem Ausgleichsjahr vorangegangenen Jahres Kostenerstattung für den Bereich der ärztlichen Versorgung nach § 13 Absatz 2 des Fünften Buches Sozialgesetzbuch oder § 53 Absatz 4 des Fünften Buches Sozialgesetzbuch gewählt haben, werden die Risikogruppen nach § 2 Absatz 1 Satz 2 Nummer 2 durch eine gesonderte Risikogruppe ersetzt; das Regressionsverfahren zur Ermittlung der Gewichtungsfaktoren und das Berechnungsverfahren zur Ermittlung der Risikozuschläge nach Absatz 4 Satz 1 sind entsprechend anzuwenden. Im Einvernehmen mit dem Spitzenverband Bund der Krankenkassen kann das Bundesamt für Soziale Sicherung innerhalb der nach Satz 2 zu bildenden Risikogruppe weitere Differenzierungen vornehmen. Sofern Versicherte sowohl der Risikogruppe nach § 2 Absatz 1 Satz 2 Nummer 5 als auch der Risikogruppe nach Satz 1 zuzuordnen sind, ist die Risikogruppe nach § 2 Absatz 1 Satz 2 Nummer 5 maßgeblich.
 
 (6) Das Bundesamt für Soziale Sicherung kann ab dem Ausgleichsjahr 2023 im Versichertenklassifikationsmodell bei den Risikogruppen nach § 2 Absatz 1 Satz 2 Nummer 5 länderübergreifende Risikogruppen bilden. Als abgerechnete Rechnungsbeträge eines Jahres nach § 269 Absatz 3 Satz 2 Nummer 2 des Fünften Buches Sozialgesetzbuch sind die im jeweiligen Berichtsjahr beim Spitzenverband Bund der Krankenkassen, Deutsche Verbindungsstelle Krankenversicherung – Ausland, eingegangenen Rechnungsbeträge zu berücksichtigen.
@@ -209,6 +219,8 @@ Die Krankenkassen übermitteln nach Maßgabe des Satzes 2 für den monatlichen A
 1. Januar bis Juni und
 
 2. Januar bis Dezember
+
+(Berichtszeiträume). Die Krankenkassen legen die Daten nach Satz 1 für den Berichtszeitraum nach Satz 1 Nummer 1 bis zum 31. August des Berichtsjahres und für den Berichtszeitraum nach Satz 1 Nummer 2 bis zum 28. Februar des dem Berichtsjahr folgenden Jahres dem Bundesamt für Soziale Sicherung über den Spitzenverband Bund der Krankenkassen maschinenlesbar vor. Der Spitzenverband Bund der Krankenkassen bestimmt im Einvernehmen mit dem Bundesamt für Soziale Sicherung das Nähere zum Verfahren der Übermittlung und der zeitlichen Zuordnung der Daten nach Satz 1. § 7 Absatz 4 Satz 3 gilt entsprechend.
 
 ### § 10 — Gutachten des Wissenschaftlichen Beirates zu Zuweisungen für das Krankengeld
 
@@ -243,6 +255,8 @@ Für die Zuweisungen für die Risikogruppen nach § 2 Absatz 1 Satz 2 Nummer 3 g
 3. 50 Prozent des Ergebnisses nach Nummer 1 sind durch die Summe der Zuweisungen nach § 266 Absatz 3 des Fünften Buches Sozialgesetzbuch für alle Krankenkassen zu teilen und mit der Zuweisung nach § 266 Absatz 3 des Fünften Buches Sozialgesetzbuch für die Krankenkasse zu vervielfachen;
 
 4. die Höhe der Zuweisung für jede Krankenkasse ergibt sich aus der Summe der nach den Nummern 2 und 3 ermittelten Ergebnisse.
+
+Bei der Ermittlung der Höhe der Zuweisungen nach Satz 1 im Jahresausgleich ist bei der Ermittlung nach Satz 2 Nummer 3 zur Summe der Zuweisungen nach § 266 Absatz 3 des Fünften Buches Sozialgesetzbuch jeweils die Summe der Zuweisungen nach § 268 Absatz 4 des Fünften Buches Sozialgesetzbuch zu addieren.
 
 (2) Abweichend von Absatz 1 Satz 2 ermittelt das Bundesamt für Soziale Sicherung die Höhe der Zuweisungen für die knappschaftliche Krankenversicherung für jedes Ausgleichsjahr im Jahresausgleich auf der Grundlage der für die Festlegung des durchschnittlichen Zusatzbeitrags nach § 242a des Fünften Buches Sozialgesetzbuch maßgeblichen Werte wie folgt: Die Aufwendungen für Verwaltungskosten aller Krankenkassen nach Absatz 1 Satz 2 Nummer 1 sind durch die Summe der nach § 7 Absatz 1 Satz 1 Nummer 1 von den Krankenkassen übermittelten Versicherungszeiten aller Krankenkassen zu teilen und mit den Versicherungszeiten der knappschaftlichen Krankenversicherung zu vervielfachen. Die so ermittelte Höhe der Zuweisungen für die knappschaftliche Krankenversicherung ist von den Aufwendungen für Verwaltungskosten aller Krankenkassen nach Absatz 1 Satz 2 Nummer 1 abzuziehen. Bei der Ermittlung nach Absatz 1 Satz 2 Nummer 2 ist durch die Versicherungszeiten aller Krankenkassen abzüglich der Versicherungszeiten der knappschaftlichen Krankenversicherung und bei der Ermittlung nach Absatz 1 Satz 2 Nummer 3 durch die Summe der Zuweisungen nach § 266 Absatz 3 des Fünften Buches Sozialgesetzbuch für alle Krankenkassen abzüglich der Zuweisungen nach § 266 Absatz 3 des Fünften Buches Sozialgesetzbuch für die knappschaftliche Krankenversicherung zu teilen.
 
@@ -284,6 +298,8 @@ Für die Zuweisungen für die Risikogruppen nach § 2 Absatz 1 Satz 2 Nummer 3 g
 
 2. die Angabe über die Teilnahme an den in § 270 Absatz 4 Satz 1 des Fünften Buches Sozialgesetzbuch benannten Leistungen.
 
+§ 7 Absatz 2 bis 5 gilt entsprechend.
+
 (7) Für den Zweck der Zuweisungen nach Absatz 5 Satz 1 ist ein Versicherter in ein strukturiertes Behandlungsprogramm ab dem Zeitpunkt eingeschrieben, ab dem alle in § 24 Absatz 1 Satz 1 Nummer 1 bis 3 genannten Voraussetzungen erfüllt sind. Im Fall der Fortsetzung der Teilnahme an einem Programm nach Maßgabe des § 24 Absatz 3 beginnt der neue zuweisungsrelevante Zeitraum der Einschreibung mit dem Tag der erneuten Zugehörigkeit des Versicherten zur Krankenkasse. Für den Zweck der Zuweisungen nach Absatz 5 Satz 1 endet die Einschreibung eines Versicherten in ein nach § 137g des Fünften Buches Sozialgesetzbuch zugelassenes strukturiertes Behandlungsprogramm
 
 1. mit dem Tag, an dem die Zulassung des Programms insbesondere durch Aufhebung nach § 137g Absatz 3 des Fünften Buches Sozialgesetzbuch oder durch Verzicht auf die Zulassung endet,
@@ -309,6 +325,8 @@ Für die Zuweisungen für die Risikogruppen nach § 2 Absatz 1 Satz 2 Nummer 3 g
 2. bis zum 15. Oktober des Ausgleichsjahres sowie
 
 3. bis zum 15. April des auf das Ausgleichsjahr folgenden Jahres
+
+die vorläufige Höhe der Zuweisungen nach Absatz 2 neu unter Berücksichtigung der aktuellen Datenmeldung nach § 9 und teilt diese den Krankenkassen mit; im Fall von Nummer 3 ermittelt das Bundesamt für Soziale Sicherung außerdem auf der Grundlage der aktuellen Vierteljahresrechnungen nach § 10 der Allgemeinen Verwaltungsvorschrift über die Statistik in der gesetzlichen Krankenversicherung die zu erwartenden Daten nach § 18 Absatz 1 Satz 1 und den zu erwartenden Betrag nach § 18 Absatz 2 vorläufig neu. Das Bundesamt für Soziale Sicherung kann dabei auf Antrag einer Krankenkasse im Einzelfall die vorläufige Höhe ihrer Zuweisungen für das monatliche Abschlagsverfahren nach Anhörung des Spitzenverbandes Bund der Krankenkassen abweichend ermitteln, wenn die nach Absatz 2 ermittelten Zuweisungen erheblich und nachweislich von dem im Jahresausgleich nach § 18 zu erwartenden Ergebnis abweichen. Bei der abweichenden Ermittlung nach Satz 2 kann sich das Bundesamt für Soziale Sicherung unter Berücksichtigung des § 7 Absatz 4 Satz 3 an Schätzungen orientieren und legt einen angemessenen Sicherheitsabzug zugrunde. Die bis zur Neuberechnung nach den Sätzen 1 und 2 festgesetzten Zuweisungen für das Ausgleichsjahr werden auf der Grundlage der Feststellungen nach den Sätzen 1 und 2 neu ermittelt. Das Nähere zum Verfahren nach den Absätzen 2 und 3 bestimmt das Bundesamt für Soziale Sicherung nach Anhörung des Spitzenverbandes Bund der Krankenkassen.
 
 (4) Übersteigt die Höhe der nach Absatz 3 ermittelten Zuweisungen die Höhe der bisher nach Absatz 2 festgesetzten Zuweisungen, leistet der Gesundheitsfonds den überschießenden Betrag an die Krankenkasse. Unterschreitet die Höhe der nach Absatz 3 ermittelten Zuweisungen die monatlichen Zuweisungen, ist der Unterschiedsbetrag an den Gesundheitsfonds zu zahlen. Das Bundesamt für Soziale Sicherung teilt den Krankenkassen die nach Satz 1 oder Satz 2 zu leistenden Beträge und den Zeitpunkt der Zahlung oder Verrechnung mit.
 
@@ -336,6 +354,8 @@ Für die Zuweisungen für die Risikogruppen nach § 2 Absatz 1 Satz 2 Nummer 3 g
 
 3. die Werte nach § 13 Absatz 3 Satz 2 Nummer 2
 
+neu. Die Hälfte der Zuweisungen für die Risikogruppen nach § 2 Absatz 1 Satz 2 Nummer 3 ist für jede Krankenkasse auf der Grundlage der Leistungsausgaben der Krankenkasse für Krankengeld nach § 44 des Fünften Buches Sozialgesetzbuch zu ermitteln. Die Leistungsausgaben der Krankenkassen für Krankengeld nach § 45 des Fünften Buches Sozialgesetzbuch sind im Jahresausgleich vollständig auszugleichen. Bei der Ermittlung der Risikozuschläge für die in § 2 Absatz 1 Satz 2 Nummer 2 genannten Risikomerkmale im Jahresausgleich sind nach Maßgabe des § 19 die Risikogruppen mit den höchsten Steigerungsraten der Versichertentage, die den Risikogruppen zugeordnet sind, auszuschließen. Bei der Ermittlung nach Satz 1 Nummer 1 sind die Leistungsausgaben, die im Risikopool und nach Satz 3 ausgeglichen werden, nicht bei der Ermittlung der standardisierten Leistungsausgaben nach § 266 Absatz 3 des Fünften Buches Sozialgesetzbuch zu berücksichtigen.
+
 (2) Das Bundesamt für Soziale Sicherung ermittelt für jede Krankenkasse den Betrag, um den die Zuweisungen für jede Krankenkasse im Jahresausgleich nach Absatz 3 zu verändern sind, indem es von dem Wert nach § 17 Absatz 2
 
 1. die Höhe der standardisierten Leistungsausgaben nach § 266 Absatz 3 des Fünften Buches Sozialgesetzbuch,
@@ -343,6 +363,8 @@ Für die Zuweisungen für die Risikogruppen nach § 2 Absatz 1 Satz 2 Nummer 3 g
 2. die Höhe der standardisierten sonstigen Ausgaben nach § 270 Absatz 1 des Fünften Buches Sozialgesetzbuch und
 
 3. die Höhe der Zuweisungen nach § 270 Absatz 4 des Fünften Buches Sozialgesetzbuch und der Ausgleichsbeträge nach den §§ 268 und 269 Absatz 2 des Fünften Buches Sozialgesetzbuch
+
+abzieht und das Ergebnis durch die jahresdurchschnittliche Zahl der Mitglieder aller Krankenkassen teilt und für jede Krankenkasse mit der jahresdurchschnittlichen Zahl ihrer Mitglieder vervielfacht.
 
 (3) Das Bundesamt für Soziale Sicherung berechnet auf der Grundlage der nach den Absätzen 1 und 2 ermittelten Zahlen sowie der Grundpauschalen nach § 12 für jede Krankenkasse die Höhe der Zuweisungen nach § 266 Absatz 3 des Fünften Buches Sozialgesetzbuch und § 270 des Fünften Buches Sozialgesetzbuch im Jahresausgleich. Für Krankenkassen, die im Ausgleichsjahr miteinander vereinigt worden sind, ist eine gemeinsame Berechnung vorzunehmen. Für Krankenkassen, die in dem auf das Ausgleichsjahr folgenden Jahr miteinander vereinigt worden sind, kann das Bundesamt für Soziale Sicherung im Einvernehmen mit dem Spitzenverband Bund der Krankenkassen eine gemeinsame Berechnung vornehmen.
 
@@ -374,6 +396,8 @@ Für die Zuweisungen für die Risikogruppen nach § 2 Absatz 1 Satz 2 Nummer 3 g
 
 2. die Angaben nach § 7 Absatz 1 Satz 1 Nummer 3 bis 6 aus der Datenmeldung nach § 7 Absatz 4 Satz 2 Nummer 1 und die Angaben nach § 7 Absatz 1 Satz 1 Nummer 8 und 9 aus der Datenmeldung nach § 7 Absatz 4 Satz 2 Nummer 3.
 
+Die Stellen nach Satz 1 haben jährlich die Datenmeldung nach § 7 Absatz 4 Satz 2 Nummer 2 für Versicherte nach § 14 Absatz 2 Satz 1 des jeweiligen Berichtsjahres auf ihre Richtigkeit zu prüfen. Die Stellen nach Satz 1 legen im Einvernehmen mit dem Bundesamt für Soziale Sicherung die Prüfabstände nach Satz 1 fest.
+
 (2) Für die Prüfungen nach Absatz 1 legt das Bundesamt für Soziale Sicherung nach Anhörung des Spitzenverbandes Bund der Krankenkassen und der Stellen nach Absatz 1 Satz 1 für den jeweiligen Prüfzyklus die Stichprobenmethodik und insbesondere das jeweilige Verfahren zur Bestimmung eines angemessenen Stichprobenumfangs fest und bestimmt das Nähere über die Anforderungen an die Erhebung der Stichproben. Das Bundesamt für Soziale Sicherung zieht die Stichproben für die jeweilige Prüfung und stellt den Stellen nach Absatz 1 Satz 1 die Liste der gezogenen Stichproben in pseudonymisierter Form zur Verfügung. Im Einvernehmen mit den Stellen nach Absatz 1 Satz 1 legt das Bundesamt für Soziale Sicherung fest, welche der ihm vorliegenden Daten nach § 7 Absatz 1 Satz 1 es darüber hinaus für die Stichprobenprüfung den Stellen nach Absatz 1 Satz 1 für die jeweilige Prüfung zur Verfügung stellt.
 
 (3) Das Bundesamt für Soziale Sicherung bestimmt nach Anhörung des Spitzenverbandes Bund der Krankenkassen und der Stellen nach Absatz 1 Satz 1 das Nähere zu Art, Umfang und Aufbereitungsform der Daten und Belege, die die Krankenkassen den Stellen nach Absatz 1 Satz 1 zu übermitteln haben. Die Stellen nach Absatz 1 Satz 1 teilen dem Bundesamt für Soziale Sicherung, der Krankenkasse und dem Spitzenverband Bund der Krankenkassen unverzüglich das Ergebnis ihrer Prüfungen mit. Das Nähere zur Mitteilung der Prüfergebnisse bestimmt das Bundesamt für Soziale Sicherung nach Anhörung der Stellen nach Absatz 1 Satz 1.
@@ -395,6 +419,8 @@ Für die Zuweisungen für die Risikogruppen nach § 2 Absatz 1 Satz 2 Nummer 3 g
 2. nach Ablauf dieser Frist durch Vergleich der letzten Datenmeldung der Krankenkasse, für die bislang kein Korrekturbetrag auf Grundlage dieser Vorschrift oder des § 39a in der bis zum 31. März 2020 geltenden Fassung ermittelt wurde, mit der rechtswidrigen Datenmeldung den Umfang der rechtswidrig übermittelten Daten schätzt,
 
 3. auf Grundlage der Feststellung nach Nummer 1 oder der Schätzung nach Nummer 2 den Betrag ermittelt, um den die rechtswidrige Datenmeldung die Zuweisungen nach § 266 Absatz 3 des Fünften Buches Sozialgesetzbuch erhöht hat.
+
+Das Bundesamt für Soziale Sicherung kann die Schätzung nach Satz 1 Nummer 2 auf einzelne Risikogruppen nach § 2 Absatz 1 Satz 2 beschränken. Für die Ermittlung nach den Sätzen 1 und 2 kann die betroffene Krankenkasse Auskünfte und Nachweise vorlegen oder das Bundesamt für Soziale Sicherung diese verlangen. Bei der Schätzung nach Satz 1 Nummer 2 berücksichtigt das Bundesamt für Soziale Sicherung die durchschnittliche Entwicklung der prüfgegenständlichen Daten bei allen am Risikostrukturausgleich teilnehmenden Krankenkassen. Zum Ergebnis nach Satz 1 wird ein Strafzuschlag in Höhe von 25 Prozent addiert. Das Bundesamt für Soziale Sicherung macht den Korrekturbetrag durch Bescheid geltend.
 
 (3) Die Einnahmen nach dieser Vorschrift fließen in den Gesundheitsfonds und werden im nächsten Jahresausgleich bei der Ermittlung nach § 18 Absatz 2 zu dem Wert nach § 17 Absatz 2 hinzugerechnet. Das Nähere zum Verfahren nach Absatz 2 Satz 1 Nummer 2 bestimmt das Bundesamt für Soziale Sicherung im Benehmen mit dem Spitzenverband Bund der Krankenkassen.
 
@@ -432,7 +458,13 @@ Für die Zuweisungen für die Risikogruppen nach § 2 Absatz 1 Satz 2 Nummer 3 g
 
 1. die Krankenkasse die aktive Teilnahme des Versicherten anhand der Dokumentation nach den Richtlinien des Gemeinsamen Bundesausschusses nach § 137f des Fünften Buches Sozialgesetzbuch überprüft,
 
-2. die Teilnahme des Versicherten am Programm endet, wenn a)er die Voraussetzungen für eine Einschreibung nicht mehr erfüllt,b)er innerhalb von zwölf Monaten zwei der nach den Richtlinien des Gemeinsamen Bundesausschusses nach § 137f des Fünften Buches Sozialgesetzbuch veranlassten Schulungen ohne plausible Begründung nicht wahrgenommen hat oderc)zwei aufeinanderfolgende der quartalsbezogen zu erstellenden Dokumentationen nach den Richtlinien des Gemeinsamen Bundesausschusses nach § 137f des Fünften Buches Sozialgesetzbuch nicht innerhalb von sechs Wochen nach Ablauf der in § 25 Absatz 2 Satz 1 Nummer 1 Buchstabe a genannten Frist übermittelt worden sind, und er die Voraussetzungen für eine Einschreibung nicht mehr erfüllt, er innerhalb von zwölf Monaten zwei der nach den Richtlinien des Gemeinsamen Bundesausschusses nach § 137f des Fünften Buches Sozialgesetzbuch veranlassten Schulungen ohne plausible Begründung nicht wahrgenommen hat oder zwei aufeinanderfolgende der quartalsbezogen zu erstellenden Dokumentationen nach den Richtlinien des Gemeinsamen Bundesausschusses nach § 137f des Fünften Buches Sozialgesetzbuch nicht innerhalb von sechs Wochen nach Ablauf der in § 25 Absatz 2 Satz 1 Nummer 1 Buchstabe a genannten Frist übermittelt worden sind, und
+2. die Teilnahme des Versicherten am Programm endet, wenn
+
+a) er die Voraussetzungen für eine Einschreibung nicht mehr erfüllt,
+
+b) er innerhalb von zwölf Monaten zwei der nach den Richtlinien des Gemeinsamen Bundesausschusses nach § 137f des Fünften Buches Sozialgesetzbuch veranlassten Schulungen ohne plausible Begründung nicht wahrgenommen hat oder
+
+c) zwei aufeinanderfolgende der quartalsbezogen zu erstellenden Dokumentationen nach den Richtlinien des Gemeinsamen Bundesausschusses nach § 137f des Fünften Buches Sozialgesetzbuch nicht innerhalb von sechs Wochen nach Ablauf der in § 25 Absatz 2 Satz 1 Nummer 1 Buchstabe a genannten Frist übermittelt worden sind, und
 
 3. die Krankenkasse die am Programm Beteiligten über Beginn und Ende der Teilnahme eines Versicherten am Programm informiert.
 
@@ -454,9 +486,19 @@ Für die Zuweisungen für die Risikogruppen nach § 2 Absatz 1 Satz 2 Nummer 3 g
 
 (2) Soweit die Durchführung eines strukturierten Behandlungsprogramms mit einer Kassenärztlichen Vereinigung vereinbart wird, kann das Programm zugelassen werden, wenn
 
-1. in den Verträgen vereinbart worden ist, dass a)die an der Durchführung des Programms beteiligten Vertragsärzte und ärztlich geleiteten Einrichtungen die von ihnen nach den Richtlinien des Gemeinsamen Bundesausschusses nach § 137f des Fünften Buches Sozialgesetzbuch zu erhebenden Daten den Krankenkassen und zur Pseudonymisierung des Versichertenbezugs einer Arbeitsgemeinschaft nach § 219 des Fünften Buches Sozialgesetzbuch innerhalb von zehn Tagen nach Ablauf des Dokumentationszeitraums maschinell verwertbar und versicherten- und leistungserbringerbezogen übermitteln,b)der Versicherte schriftlich über die nach Buchstabe a übermittelten Daten unterrichtet wird,c)die Arbeitsgemeinschaft nach Buchstabe a die ihr übermittelten Daten pseudonymisiert an die Kassenärztlichen Vereinigungen, die Mitglieder dieser Arbeitsgemeinschaft sind, sowie an eine von Mitgliedern der Arbeitsgemeinschaft gebildete gemeinsame Einrichtung übermittelt, die diese Daten nur für die Erfüllung ihrer jeweiligen Aufgaben im Rahmen der Qualitätssicherung und der Evaluation des strukturierten Behandlungsprogramms verarbeiten dürfen,d)die Pseudonymisierung des Versichertenbezugs in einer für die Zwecke nach Absatz 1 geeigneten Form erfolgt, und die an der Durchführung des Programms beteiligten Vertragsärzte und ärztlich geleiteten Einrichtungen die von ihnen nach den Richtlinien des Gemeinsamen Bundesausschusses nach § 137f des Fünften Buches Sozialgesetzbuch zu erhebenden Daten den Krankenkassen und zur Pseudonymisierung des Versichertenbezugs einer Arbeitsgemeinschaft nach § 219 des Fünften Buches Sozialgesetzbuch innerhalb von zehn Tagen nach Ablauf des Dokumentationszeitraums maschinell verwertbar und versicherten- und leistungserbringerbezogen übermitteln, der Versicherte schriftlich über die nach Buchstabe a übermittelten Daten unterrichtet wird, die Arbeitsgemeinschaft nach Buchstabe a die ihr übermittelten Daten pseudonymisiert an die Kassenärztlichen Vereinigungen, die Mitglieder dieser Arbeitsgemeinschaft sind, sowie an eine von Mitgliedern der Arbeitsgemeinschaft gebildete gemeinsame Einrichtung übermittelt, die diese Daten nur für die Erfüllung ihrer jeweiligen Aufgaben im Rahmen der Qualitätssicherung und der Evaluation des strukturierten Behandlungsprogramms verarbeiten dürfen, die Pseudonymisierung des Versichertenbezugs in einer für die Zwecke nach Absatz 1 geeigneten Form erfolgt, und
+1. in den Verträgen vereinbart worden ist, dass
+
+a) die an der Durchführung des Programms beteiligten Vertragsärzte und ärztlich geleiteten Einrichtungen die von ihnen nach den Richtlinien des Gemeinsamen Bundesausschusses nach § 137f des Fünften Buches Sozialgesetzbuch zu erhebenden Daten den Krankenkassen und zur Pseudonymisierung des Versichertenbezugs einer Arbeitsgemeinschaft nach § 219 des Fünften Buches Sozialgesetzbuch innerhalb von zehn Tagen nach Ablauf des Dokumentationszeitraums maschinell verwertbar und versicherten- und leistungserbringerbezogen übermitteln,
+
+b) der Versicherte schriftlich über die nach Buchstabe a übermittelten Daten unterrichtet wird,
+
+c) die Arbeitsgemeinschaft nach Buchstabe a die ihr übermittelten Daten pseudonymisiert an die Kassenärztlichen Vereinigungen, die Mitglieder dieser Arbeitsgemeinschaft sind, sowie an eine von Mitgliedern der Arbeitsgemeinschaft gebildete gemeinsame Einrichtung übermittelt, die diese Daten nur für die Erfüllung ihrer jeweiligen Aufgaben im Rahmen der Qualitätssicherung und der Evaluation des strukturierten Behandlungsprogramms verarbeiten dürfen,
+
+d) die Pseudonymisierung des Versichertenbezugs in einer für die Zwecke nach Absatz 1 geeigneten Form erfolgt, und
 
 2. im Programm vorgesehen ist, dass diese Vereinbarungen der Durchführung des Programms zu Grunde gelegt werden.
+
+Satz 1 gilt für sonstige Verträge mit Leistungserbringern zur Durchführung von strukturierten Behandlungsprogrammen, die ohne Beteiligung der Kassenärztlichen Vereinigungen geschlossen werden, entsprechend.
 
 (3) Soweit in den Verträgen zur Durchführung strukturierter Behandlungsprogramme die Bildung einer Arbeitsgemeinschaft nach Absatz 2 Satz 1 Nummer 1 nicht vorgesehen ist, kann das Programm nur dann zugelassen werden, wenn es vorsieht, dass die in den Richtlinien des Gemeinsamen Bundesausschusses nach § 137f des Fünften Buches Sozialgesetzbuch aufgeführten Daten von den Leistungserbringern zu erheben und der Krankenkasse maschinell verwertbar sowie versicherten- und leistungserbringerbezogen spätestens innerhalb von zehn Tagen nach Ablauf des Dokumentationszeitraums zu übermitteln sind. Absatz 2 Satz 1 Nummer 1 Buchstabe b gilt entsprechend.
 
@@ -485,6 +527,8 @@ Für die Zuweisungen für die Risikogruppen nach § 2 Absatz 1 Satz 2 Nummer 3 g
 1. zusätzlich die Angaben nach § 7 Absatz 1 Satz 1 Nummer 2 aus der Datenmeldung nach § 7 Absatz 4 Satz 2 Nummer 3,
 
 2. nicht die Angaben nach § 7 Absatz 1 Satz 1 Nummer 11 und § 15 Absatz 6 Satz 1 Nummer 2
+
+zu prüfen. Die Prüfung nach § 20 Absatz 1 Satz 2 ist für die Ausgleichsjahre 2019 und 2020 nicht durchzuführen.
 
 (3) Für die Ausgleichsjahre 2020 bis 2022 gelten nach Maßgabe des § 269 Absatz 6 des Fünften Buches Sozialgesetzbuch § 8 Absatz 5 Satz 1, 5 und 6 und § 18 Absatz 1 Satz 2 in der bis zum 19. Juli 2021 geltenden Fassung.
 

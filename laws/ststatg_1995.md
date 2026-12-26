@@ -18,7 +18,11 @@
 
 4. die Vermögensteuer,
 
-5. die Besteuerungsgrundlagen für Zwecke der Grundsteuer a)des land- und forstwirtschaftlichen Vermögens,b)des Grundvermögens, des land- und forstwirtschaftlichen Vermögens, des Grundvermögens,
+5. die Besteuerungsgrundlagen für Zwecke der Grundsteuer
+
+a) des land- und forstwirtschaftlichen Vermögens,
+
+b) des Grundvermögens,
 
 6. die Gewerbesteuer,
 
@@ -30,6 +34,8 @@
 
 10. die Mindeststeuer
 
+durchgeführt.
+
 (2) Im Rahmen der Lohn- und Einkommensteuerstatistik werden die nicht von den Wohnsitzländern vereinnahmten Lohnsteuerbeträge für die Zerlegung der Lohnsteuer nach § 7 des Zerlegungsgesetzes in der jeweils geltenden Fassung ermittelt. Die Lohnsteuerbeträge nach Satz 1 werden jährlich ermittelt.
 
 (3) Aus den Angaben für die Lohn- und Einkommensteuerstatistik werden die Schlüsselzahlen für die Aufteilung des Gemeindeanteils an der Einkommensteuer nach § 3 des Gemeindefinanzreformgesetzes in der jeweils geltenden Fassung ermittelt. Das Statistische Bundesamt führt zur Beurteilung der Verteilungswirkung des Steueraufkommens auf die Gemeinden anhand der von den obersten Finanzbehörden des Bundes und der Länder festgelegten alternativen Sockelbeträge Berechnungen durch.
@@ -40,17 +46,33 @@
 
 (1) Für die Umsatzsteuerstatistik werden jährlich folgende Erhebungsmerkmale erfasst:
 
-1. bei Steuerpflichtigen, die zur Abgabe von Umsatzsteuer-Voranmeldungen verpflichtet sind: a)die im Besteuerungsverfahren festgestellten Angaben, wie insbesondere steuerbare Umsätze (ohne Einfuhrumsätze), Umsatzsteuer, Vorsteuer;b)Sitz (Gemeinde), Rechtsform, Organschaft, Wirtschaftszweig, Beginn und Ende der Steuerpflicht, Besteuerungsform, Vorauszahlungszeitraum; die im Besteuerungsverfahren festgestellten Angaben, wie insbesondere steuerbare Umsätze (ohne Einfuhrumsätze), Umsatzsteuer, Vorsteuer; Sitz (Gemeinde), Rechtsform, Organschaft, Wirtschaftszweig, Beginn und Ende der Steuerpflicht, Besteuerungsform, Vorauszahlungszeitraum;
+1. bei Steuerpflichtigen, die zur Abgabe von Umsatzsteuer-Voranmeldungen verpflichtet sind:
+
+a) die im Besteuerungsverfahren festgestellten Angaben, wie insbesondere steuerbare Umsätze (ohne Einfuhrumsätze), Umsatzsteuer, Vorsteuer;
+
+b) Sitz (Gemeinde), Rechtsform, Organschaft, Wirtschaftszweig, Beginn und Ende der Steuerpflicht, Besteuerungsform, Vorauszahlungszeitraum;
 
 2. bei Steuerpflichtigen, die zur Abgabe von Umsatzsteuer-Erklärungen verpflichtet sind, die in Nummer 1 genannten Erhebungsmerkmale sowie der Festsetzungszeitraum und Monat und Jahr der Veranlagung.
 
 (2) Für die Lohn- und Einkommensteuerstatistik werden jährlich folgende Erhebungsmerkmale erfaßt:
 
-1. von den zur Abgabe von Lohnsteuer-Anmeldungen verpflichteten Arbeitgebern der steuerpflichtigen natürlichen Personen: a)die im Besteuerungsverfahren festgestellten Angaben, wie insbesondere einbehaltene Steuerbeträge und Abzugsbeträge von den einbehaltenen Steuerbeträgen;b)Anmeldungszeitraum, Zahl der Arbeitnehmer; die im Besteuerungsverfahren festgestellten Angaben, wie insbesondere einbehaltene Steuerbeträge und Abzugsbeträge von den einbehaltenen Steuerbeträgen; Anmeldungszeitraum, Zahl der Arbeitnehmer;
+1. von den zur Abgabe von Lohnsteuer-Anmeldungen verpflichteten Arbeitgebern der steuerpflichtigen natürlichen Personen:
 
-2. von den steuerpflichtigen natürlichen Personena)die im Besteuerungsverfahren festgestellten Angaben wie insbesondere Bruttoarbeitslohn, Einkünfte, Einkommen, zu versteuerndes Einkommen, Steuerermäßigungen und Steuerabzugsbeträge, Lohn-, Einkommen- und Kirchensteuer, vermögenswirksame Leistungen einschließlich Arbeitnehmer-Sparzulage, sonstige aus dem Einkommensteueraufkommen gezahlte Zulagen, Lohn- und Einkommensersatzleistungen;b)Geschlecht, Geburtsjahr, Religion, Stellung im Beruf, Kinderfreibeträge, Kindergeld, Wohnsitzgemeinde, Wirtschaftszweig/Art des Freien Berufs, Art der Steuerpflicht, Steuerklasse, Veranlagungsart, Monat und Jahr der Veranlagung; die im Besteuerungsverfahren festgestellten Angaben wie insbesondere Bruttoarbeitslohn, Einkünfte, Einkommen, zu versteuerndes Einkommen, Steuerermäßigungen und Steuerabzugsbeträge, Lohn-, Einkommen- und Kirchensteuer, vermögenswirksame Leistungen einschließlich Arbeitnehmer-Sparzulage, sonstige aus dem Einkommensteueraufkommen gezahlte Zulagen, Lohn- und Einkommensersatzleistungen; Geschlecht, Geburtsjahr, Religion, Stellung im Beruf, Kinderfreibeträge, Kindergeld, Wohnsitzgemeinde, Wirtschaftszweig/Art des Freien Berufs, Art der Steuerpflicht, Steuerklasse, Veranlagungsart, Monat und Jahr der Veranlagung;
+a) die im Besteuerungsverfahren festgestellten Angaben, wie insbesondere einbehaltene Steuerbeträge und Abzugsbeträge von den einbehaltenen Steuerbeträgen;
 
-3. von Personengesellschaften und Gemeinschaften, soweit im Besteuerungsverfahren eine gesonderte und einheitliche Feststellung der Einkünfte vorgenommen worden ist,a)die im Besteuerungsverfahren festgestellten Angaben wie insbesondere Einkünfte oder Einnahmen;b)Sitz (Gemeinde), Rechtsform, Anzahl der Beteiligten, Wirtschaftszweig, Monat und Jahr der Feststellung. die im Besteuerungsverfahren festgestellten Angaben wie insbesondere Einkünfte oder Einnahmen; Sitz (Gemeinde), Rechtsform, Anzahl der Beteiligten, Wirtschaftszweig, Monat und Jahr der Feststellung.
+b) Anmeldungszeitraum, Zahl der Arbeitnehmer;
+
+2. von den steuerpflichtigen natürlichen Personen
+
+a) die im Besteuerungsverfahren festgestellten Angaben wie insbesondere Bruttoarbeitslohn, Einkünfte, Einkommen, zu versteuerndes Einkommen, Steuerermäßigungen und Steuerabzugsbeträge, Lohn-, Einkommen- und Kirchensteuer, vermögenswirksame Leistungen einschließlich Arbeitnehmer-Sparzulage, sonstige aus dem Einkommensteueraufkommen gezahlte Zulagen, Lohn- und Einkommensersatzleistungen;
+
+b) Geschlecht, Geburtsjahr, Religion, Stellung im Beruf, Kinderfreibeträge, Kindergeld, Wohnsitzgemeinde, Wirtschaftszweig/Art des Freien Berufs, Art der Steuerpflicht, Steuerklasse, Veranlagungsart, Monat und Jahr der Veranlagung;
+
+3. von Personengesellschaften und Gemeinschaften, soweit im Besteuerungsverfahren eine gesonderte und einheitliche Feststellung der Einkünfte vorgenommen worden ist,
+
+a) die im Besteuerungsverfahren festgestellten Angaben wie insbesondere Einkünfte oder Einnahmen;
+
+b) Sitz (Gemeinde), Rechtsform, Anzahl der Beteiligten, Wirtschaftszweig, Monat und Jahr der Feststellung.
 
 (3) Für die Körperschaftsteuerstatistik werden jährlich von den steuerpflichtigen Körperschaften, Personenvereinigungen und Vermögensmassen folgende Erhebungsmerkmale erfaßt:
 
@@ -66,9 +88,17 @@
 
 (5) Für die Statistiken der Besteuerungsgrundlagen für Zwecke der Grundsteuer werden jeweils in Verbindung mit der Hauptfeststellung oder Hauptveranlagung nach dem Stand zum Hauptfeststellungszeitpunkt oder Hauptveranlagungszeitpunkt folgende Erhebungsmerkmale erfasst:
 
-1. für die Statistik der Besteuerungsgrundlagen für Zwecke der Grundsteuer des land- und forstwirtschaftlichen Vermögens a)die im Bewertungs- und Besteuerungsverfahren festgestellten Angaben wie insbesondere Fläche der land- und forstwirtschaftlichen Nutzung, Reinerträge, Grundsteuerwert und Grundsteuermessbetrag;b)Rechtsform des Eigentümers, Ort der Belegenheit, Monat und Jahr der Feststellung oder Festsetzung; die im Bewertungs- und Besteuerungsverfahren festgestellten Angaben wie insbesondere Fläche der land- und forstwirtschaftlichen Nutzung, Reinerträge, Grundsteuerwert und Grundsteuermessbetrag; Rechtsform des Eigentümers, Ort der Belegenheit, Monat und Jahr der Feststellung oder Festsetzung;
+1. für die Statistik der Besteuerungsgrundlagen für Zwecke der Grundsteuer des land- und forstwirtschaftlichen Vermögens
 
-2. für die Statistik der Besteuerungsgrundlagen für Zwecke der Grundsteuer des Grundvermögens a)die im Bewertungs- und Besteuerungsverfahren festgestellten Angaben wie insbesondere Grundstücksfläche, Grundsteuerwert oder Äquivalenzbetrag oder Ausgangsbetrag und Grundsteuermessbetrag;b)Rechtsform des Eigentümers, Ort der Belegenheit, Art des Bewertungsverfahrens, Art des Besitzverhältnisses, Monat und Jahr der Feststellung oder Festsetzung. die im Bewertungs- und Besteuerungsverfahren festgestellten Angaben wie insbesondere Grundstücksfläche, Grundsteuerwert oder Äquivalenzbetrag oder Ausgangsbetrag und Grundsteuermessbetrag; Rechtsform des Eigentümers, Ort der Belegenheit, Art des Bewertungsverfahrens, Art des Besitzverhältnisses, Monat und Jahr der Feststellung oder Festsetzung.
+a) die im Bewertungs- und Besteuerungsverfahren festgestellten Angaben wie insbesondere Fläche der land- und forstwirtschaftlichen Nutzung, Reinerträge, Grundsteuerwert und Grundsteuermessbetrag;
+
+b) Rechtsform des Eigentümers, Ort der Belegenheit, Monat und Jahr der Feststellung oder Festsetzung;
+
+2. für die Statistik der Besteuerungsgrundlagen für Zwecke der Grundsteuer des Grundvermögens
+
+a) die im Bewertungs- und Besteuerungsverfahren festgestellten Angaben wie insbesondere Grundstücksfläche, Grundsteuerwert oder Äquivalenzbetrag oder Ausgangsbetrag und Grundsteuermessbetrag;
+
+b) Rechtsform des Eigentümers, Ort der Belegenheit, Art des Bewertungsverfahrens, Art des Besitzverhältnisses, Monat und Jahr der Feststellung oder Festsetzung.
 
 (6) Für die Gewerbesteuerstatistik werden jährlich von den Steuerpflichtigen folgende Erhebungsmerkmale erfaßt:
 
@@ -83,6 +113,8 @@
 1. die im Besteuerungsverfahren festgestellten Angaben wie insbesondere der steuerpflichtige Erwerb nach Vermögensarten, Steuerklasse des Erwerbers, Steuersatz und festgesetzte Erbschaft- und Schenkungsteuer; bei mehreren Erwerben aus dem Nachlass eines Inländers zusätzlich der Nachlass untergliedert nach Vermögensarten sowie Abzüge für Nachlassverbindlichkeiten;
 
 2. Erwerbsart, Jahr der Entstehung der Steuer, Art der Steuerpflicht, Monat und Jahr der Festsetzung.
+
+Außerdem wird die nach § 28a des Erbschaftsteuer- und Schenkungsteuergesetzes erlassene Erbschaft- oder Schenkungsteuer mit den im Erlassverfahren festgestellten Angaben erfasst.
 
 (8) Für die Statistik zu den länderbezogenen Berichten multinationaler Unternehmensgruppen werden ab dem Berichtsjahr 2016 jährlich die Angaben nach § 138a Absatz 2 der Abgabenordnung erfasst. Ab dem Berichtsjahr 2021 werden jährlich die Angaben nach § 138a Absatz 7 der Abgabenordnung erfasst. Die Aufbereitung dieser Angaben wird zentral vom Statistischen Bundesamt durchgeführt. Die Sätze 1 bis 3 lassen Bestimmungen über die Verwendungszweckbeschränkung und Geheimhaltungspflicht in völkervertraglichen Abkommen sowie Rechtsakten der Europäischen Union unberührt.
 
@@ -160,6 +192,8 @@ Als Hilfsmerkmale werden erfasst:
 
 8. die Finanzamt- und Steuernummer sowie die Identifikationsmerkmale nach § 139a Absatz 1 der Abgabenordnung von den Anspruchsberechtigten bei der Statistik nach § 1 Absatz 1 Nummer 9.
 
+Die Finanzamt- und Steuernummern, die Registernummer, die Postleitzahl und der Ort des Registergerichts sowie die Identifikationsmerkmale nach § 139a Absatz 1 der Abgabenordnung dürfen vom Statistischen Bundesamt und den statistischen Ämtern der Länder gespeichert werden.
+
 ### § 6 — Auskunftspflicht
 
 (1) Für die Statistiken nach diesem Gesetz besteht Auskunftspflicht. Auskunftspflichtig sind die Finanzbehörden der Länder und die zentrale Stelle.
@@ -184,6 +218,8 @@ a) das Statistische Bundesamt dem Bundesministerium der Finanzen und den oberste
 
 b) die statistischen Landesämter den obersten Finanzbehörden des jeweiligen Landes
 
+die Einzelangaben ohne Hilfsmerkmale aus den Statistiken nach § 1 Abs. 1. Absatz 4 Satz 4 bis 8 gilt entsprechend.
+
 (6a) Das Bundesministerium der Finanzen und die obersten Finanzbehörden der Länder dürfen die vom Statistischen Bundesamt nach Absatz 6 übermittelten Einzelangaben für die Entwicklung und den Betrieb von Mikrosimulationsmodellen an von ihnen beauftragte Forschungseinrichtungen übermitteln. Die in den Forschungseinrichtungen mit der Entwicklung und dem Betrieb der Mikrosimulationsmodelle beauftragten Personen müssen Amtsträger oder für den öffentlichen Dienst besonders Verpflichtete sein. Personen, die Einzelangaben erhalten sollen und die nicht Amtsträger oder für den öffentlichen Dienst besonders Verpflichtete sind, sind vor der Übermittlung zur Geheimhaltung zu verpflichten. § 1 Abs. 2, 3 und 4 Nr. 2 des Verpflichtungsgesetzes vom 2. März 1974 (BGBl. I S. 469, 547), das durch § 1 Nr. 4 des Gesetzes vom 15. August 1974 (BGBl. I S. 1942) geändert worden ist, in der jeweils geltenden Fassung, gilt entsprechend. Die beauftragten Personen dürfen aus ihrer Tätigkeit gewonnene Erkenntnisse nur für die Entwicklung und den Betrieb von Mikrosimulationsmodellen zu den in Absatz 6 Satz 1 genannten Zwecken verarbeiten. § 2a Absatz 1 und 5 der Abgabenordnung gilt entsprechend.
 
 (6b) Abweichend von dem in Absatz 6a genannten Übermittlungsweg dürfen die statistischen Ämter von Bund und Ländern im Auftrag der obersten Finanzbehörden von Bund und Ländern die Daten mittels sicheren Datentransfers auch direkt an von diesen beauftragte Forschungseinrichtungen weitergeben.
@@ -205,6 +241,8 @@ f) über die Vermögensteuer 1989,
 g) über die Gewerbesteuer 1995,
 
 h) über die Erbschaft- und Schenkungsteuer 2002
+
+sowie für alle später durchgeführten Statistiken, die nach § 1 Abs. 1 Nr. 1 bis 6 des Gesetzes über Steuerstatistiken vom 6. Dezember 1966 (BGBl. I S. 665), zuletzt geändert durch Artikel 3 des Gesetzes vom 19. Dezember 1986 (BGBl. I S. 2555), oder nach Maßgabe dieses Gesetzes durchgeführt werden.
 
 (8) Für die Zerlegung des Kirchensteueraufkommens der öffentlich-rechtlichen Religionsgesellschaften auf die Diözesen, Landeskirchen und sonstigen regionalen Gliederungen dürfen den öffentlich-rechtlichen Religionsgesellschaften von den statistischen Ämtern der Länder aus der Lohn- und Einkommensteuerstatistik für ihre Steuerschuldner mit Kirchenlohnsteuer die Einzelangaben Kirchenlohnsteuer und Religionszugehörigkeit mit dem amtlichen Gemeindeschlüssel der Wohnsitzgemeinde übermittelt werden.
 

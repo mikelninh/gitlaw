@@ -2,7 +2,8 @@
 
 **Abkürzung:** MeßEinhG
 **Ausfertigungsdatum:** 1969-07-02
-**Stand:** Neugefasst durch Bek. v. 22.2.1985 I 408;
+**Stand:** zuletzt geändert durch Art. 4 Abs. 65 G v. 18.7.2016 I 1666
+**Hinweis:** Neugefasst durch Bek. v. 22.2.1985 I 408;
 
 ---
 
@@ -67,6 +68,8 @@ Gesetzliche Einheiten im Meßwesen sind
 4. die Prototypen der Bundesrepublik Deutschland sowie die Einheitenverkörperungen und Normale aufzubewahren und an die internationalen Prototypen oder Etalons nach der Internationalen Meterkonvention anzuschließen oder anschließen zu lassen,
 
 5. die Verfahren bekannt zu machen, nach denen nicht verkörperte Einheiten, einschließlich der Zeiteinheit und der Zeitskalen sowie der Temperatureinheit und Temperaturskalen, dargestellt werden.
+
+Wirkt sie bei der Erfüllung der unter den Nummern 1 bis 5 beschriebenen Aufgaben mit Dritten zusammen, hat sie die Einheitlichkeit des Messwesens zu sichern.
 
 (3) Die Physikalisch-Technische Bundesanstalt hat ferner
 

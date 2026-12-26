@@ -1,5 +1,4 @@
-# Zweiter Staatsvertrag zwischen dem Freistaat Bayern und dem Land
-Baden-Württemberg über die Änderung der Landesgrenze
+# Zweiter Staatsvertrag zwischen dem Freistaat Bayern und dem Land Baden-Württemberg über die Änderung der Landesgrenze
 
 **Abkürzung:** GrÄndStVtr BW/BY 2
 **Ausfertigungsdatum:** 1987-10-22
@@ -9,6 +8,8 @@ Baden-Württemberg über die Änderung der Landesgrenze
 ### Eingangsformel
 
 Der Freistaat Bayern und das Land Baden-Württemberg, beide vertreten durch ihre Ministerpräsidenten, schließen folgenden
+
+Staatsvertrag:
 
 ### Art 1
 
@@ -241,6 +242,8 @@ Die Anlagen 1 bis 24 sind Bestandteile dieses Staatsvertrages. Sie werden bei de
 (2) Dieser Staatsvertrag tritt am ersten Tag des dem Austausch der Ratifikationsurkunden folgenden Kalenderjahres in Kraft.
 
 ### Schlußformel
+
+Für den Freistaat Bayern Für das Land Baden-Württemberg
 
 ### Anlage 1 bis 24
 

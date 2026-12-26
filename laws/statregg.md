@@ -1,5 +1,4 @@
-# Gesetz über den Aufbau und die Führung
-eines Statistikregisters
+# Gesetz über den Aufbau und die Führung eines Statistikregisters
 
 **Abkürzung:** StatRegG
 **Ausfertigungsdatum:** 1998-06-16
@@ -29,6 +28,8 @@ eines Statistikregisters
 
 9. Datum der Aufnahme in das Statistikregister.
 
+Die genannten Angaben dürfen auch zu administrativen Einheiten gespeichert werden. Zu Unternehmen darf über die in Satz 2 genannten Angaben hinaus die Kennzeichnung der bestimmenden rechtlichen Einheit im Unternehmen gespeichert werden. Zu Unternehmensgruppen darf auch die Kennzeichnung der deutschen Entscheidungseinheit in der Unternehmensgruppe gespeichert werden. Für jede Einheit wird eine Kennnummer vergeben.
+
 (2) Die in den §§ 2 bis 6 genannten Stellen übermitteln den statistischen Ämtern der Länder und dem Statistischen Bundesamt jeweils für deren Zuständigkeitsbereich, soweit dies nicht in den §§ 2, 4a und 6 abweichend geregelt ist, jährlich auf Anforderung ohne Erstattung der Kosten aus den vorhandenen Unterlagen Angaben zur Pflege und Führung des Statistikregisters. Die Maßnahmen zur technischen Abwicklung der Übermittlungen nach Satz 1 werden von den beteiligten Stellen einvernehmlich festgelegt. Für die Geheimhaltung der nach Satz 1 übermittelten Einzelangaben über persönliche und sachliche Verhältnisse gilt § 16 des Bundesstatistikgesetzes.
 
 (3) Zur Pflege und Führung des Statistikregisters dürfen auch nach dem Verwaltungsdatenverwendungsgesetz übermittelte Angaben, Angaben aus Wirtschafts- und Umweltstatistiken, Unternehmensbasisdaten aus dem Register über Unternehmensbasisdaten sowie Angaben aus allgemein zugänglichen Quellen verwendet werden.
@@ -51,6 +52,14 @@ eines Statistikregisters
 
 7. Gemeindeschlüssel.
 
+Im Rahmen der Datenübermittlung nach Satz 1 übermitteln die Finanzbehörden zusätzlich für Zwecke des Statistikregisters folgende Angaben von Umsatzsteuerpflichtigen:
+
+1. Name oder Firma,
+
+2. Anschrift,
+
+3. Umsatzsteuer-Identifikationsnummer.
+
 (2) Soweit die Finanzbehörden Angaben zu den Merkmalen nach § 2 Absatz 1 bis 3 und § 5 Satz 1 Nummer 1 bis 3 des Gesetzes über Steuerstatistiken in der jeweils geltenden Fassung übermittelt haben, können für Zwecke des Statistikregisters folgende Angaben von Steuerpflichtigen mit Lieferungen, sonstigen Leistungen und Eigenverbrauch nach § 4 des Umsatzsteuergesetzes verwendet werden:
 
 1. Einkünfte aus Gewerbebetrieb,
@@ -58,6 +67,12 @@ eines Statistikregisters
 2. Einkünfte aus selbständiger Arbeit,
 
 3. die Angaben nach Absatz 1 Satz 1 Nummer 1 bis 4, 6 und 7.
+
+Im Rahmen der Datenübermittlung nach Satz 1 übermitteln die Finanzbehörden zusätzlich für Zwecke des Statistikregisters folgende Angaben von Steuerpflichtigen mit Lieferungen, sonstigen Leistungen und Eigenverbrauch nach § 4 des Umsatzsteuergesetzes:
+
+1. Name oder Firma,
+
+2. Anschrift.
 
 (3) Die Übermittlungen nach den Absätzen 1 und 2 erfolgen abweichend von § 1 Absatz 2 Satz 1 in dem durch das Gesetz über Steuerstatistiken in seiner jeweils geltenden Fassung vorgegebenen Zeitrahmen.
 
@@ -76,6 +91,8 @@ Das Bundeszentralamt für Steuern übermittelt an das Statistische Bundesamt fü
 5. Kennzeichnung als Organträger oder Organgesellschaft,
 
 6. bei Organgesellschaften zusätzlich die Steuernummer und die Umsatzsteuer-Identifikationsnummer des Organträgers sowie Angaben zum Beginn und zum Ende der Eingliederung in die Organschaft.
+
+Das Statistische Bundesamt übermittelt die Angaben an die statistischen Ämter der Länder für deren Zuständigkeitsbereich.
 
 ### § 3
 
@@ -171,6 +188,8 @@ Die statistischen Ämter des Bundes und der Länder dürfen den für statistisch
 
 3. Gemeindeschlüssel, Straße und Hausnummer.
 
+Die Angaben zu Straße und Hausnummer nach Satz 1 Nummer 3 dürfen nur zur Zuordnung der örtlichen Einheiten zu kleinräumigen Gliederungen verwendet werden. Sie sind zum frühestmöglichen Zeitpunkt zu löschen.
+
 ### § 10
 
 (1) Die Deutsche Bundesbank übermittelt an das Statistische Bundesamt Angaben aus den von ihr erstellten Wirtschaftsstatistiken zum Zwecke der Pflege und Führung des Statistikregisters.
@@ -186,3 +205,5 @@ Die statistischen Ämter des Bundes und der Länder dürfen den für statistisch
 4. Beziehungen zu anderen Einheiten,
 
 5. Zugehörigkeit zu einer Organschaft, einschließlich deren Kennnummer im Statistikregister.
+
+Die Angaben werden in der Deutschen Bundesbank nur von Organisationseinheiten gespeichert und genutzt, die räumlich, organisatorisch und personell von anderen Aufgabenbereichen der Deutschen Bundesbank getrennt sind.

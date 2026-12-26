@@ -82,13 +82,15 @@ Diese Verordnung regelt
 
 (2) Sofern eine Lehrkraft nur eingesetzt wird, um bestimmte Aus- oder Fortbildungsinhalte zu vermitteln, müssen sich ihre fachlichen Kenntnisse nur darauf beziehen.
 
-### § 6
+### § 6 — Gleichwertige im Ausland erworbene Qualifikation
 
 Als zertifizierter Mediator darf sich auch bezeichnen, wer
 
 1. im Ausland eine Ausbildung zum Mediator im Umfang von mindestens 90 Zeitstunden abgeschlossen hat und
 
 2. anschließend als Mediator oder Co-Mediator mindestens vier Mediationen durchgeführt hat.
+
+§ 6 dieser Verordnung dient der Umsetzung der Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. L 255 vom 30.9.2005, S. 22, L 271 vom 16.10.2007, S. 18, L 93 vom 4.4.2008, S. 28, L 33 vom 3.2.2009, S. 49, L 305 vom 24.10.2014, S. 115), die zuletzt durch die Richtlinie 2013/55/EU (ABl. L 354 vom 28.12.2013, S. 132, L 268 vom 15.10.2015, S. 35, L 95 vom 9.4.2016, S. 20) geändert worden ist, sowie der Richtlinie 2013/55/EU des Europäischen Parlaments und des Rates vom 20. November 2013 zur Änderung der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen und der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems („IMI-Verordnung“) (ABl. L 354 vom 28.12.2013, S. 132, L 268 vom 15.10.2015, S. 35, L 95 vom 9.4.2016, S. 20).
 
 ### § 7 — Übergangsbestimmungen
 
@@ -104,8 +106,25 @@ Als zertifizierter Mediator darf sich auch bezeichnen, wer
 
 2. die Ausbildung begonnen hat und diese sowie die Fortbildung bis einschließlich 29. Februar 2028 abschließt.
 
+Satz 1 gilt jedoch nur, wenn der Mediator zusätzlich die Vorgaben zur regelmäßigen Fortbildungspflicht nach § 3 Absatz 1 bis 3 in der ab 1. März 2024 geltenden Fassung erfüllt.
+
 ### § 8 — Hemmung von Fristen
 
 War jemand ohne sein Verschulden gehindert, eine in dieser Verordnung genannte Frist einzuhalten, so ist der Lauf dieser Frist für die Dauer des Hindernisses, höchstens jedoch für die Hälfte der jeweils einzuhaltenden Frist, gehemmt.
 
-### Anlage — (zu § 2 Absatz 3)
+### Anlage — (zu § 2 Absatz 3) Inhalte des Ausbildungslehrgangs
+
+(Fundstelle: BGBl. 2023 I Nr. 185, 4 - 5)
+
+| Nummer | Inhalt des Ausbildungslehrgangs | Stundenzahl (Zeitstunden) |
+| --- | --- | --- |
+| I | II | III |
+| 1. | Einführung und Grundlagen der Mediation a) Grundlagen der Mediation aa) Überblick über Prinzipien, Verfahrensablauf und Phasen der Mediation bb) Überblick über Kommunikations- und Arbeitstechniken in der Mediation b) Abgrenzung der Mediation zum streitigen Verfahren und zu anderen alternativen Konfliktbeilegungsverfahren c) Überblick über die Anwendungsfelder der Mediation | 18 Stunden |
+| 2. | Ablauf und Rahmenbedingungen der Mediation a) Einzelheiten zu den Phasen der Mediation aa) Mediationsvertrag bb) Stoffsammlung cc) Interessenerforschung dd) Sammlung und Bewertung von Optionen ee) Abschlussvereinbarung b) Besonderheiten unterschiedlicher Settings in der Mediation aa) Einzelgespräche bb) Co-/Teammediation, Mehrparteienmediation, Shuttle-Mediation cc) Einbeziehung Dritter dd) Online-Mediation, Digitalkompetenz c) Weitere Rahmenbedingungen aa) Vor- und Nachbereitung von Mediationsverfahren bb) Dokumentation/Protokollführung | 40 Stunden |
+| 3. | Verhandlungstechniken und -kompetenz a) Grundlagen der Verhandlungsanalyse b) Verhandlungsführung und Verhandlungsmanagement: intuitives Verhandeln, Verhandlung nach dem Harvard-Konzept/integrative Verhandlungstechniken, distributive Verhandlungstechniken | 12 Stunden |
+| 4. | Gesprächsführung, Kommunikationstechniken a) Grundlagen der Kommunikation b) Kommunikationstechniken (z. B. aktives Zuhören, Paraphrasieren, Fragetechniken, Verbalisieren, Reframing, verbale und nonverbale Kommunikation) c) Techniken zur Entwicklung und Bewertung von Lösungen (z. B. Brainstorming, Mindmapping, sonstige Kreativitätstechniken, Risikoanalyse) d) Visualisierungs- und Moderationstechniken e) Umgang mit schwierigen Situationen (z. B. Blockaden, Widerstände, Eskalationen, Machtungleichgewichte) | 18 Stunden |
+| 5. | Konfliktkompetenz a) Konflikttheorie (Konfliktfaktoren, Konfliktdynamik und Konfliktanalyse; Eskalationsstufen; Konflikttypen) b) Erkennen von Konfliktdynamiken c) Interventionstechniken | 12 Stunden |
+| 6. | Recht der Mediation a) Rechtliche Rahmenbedingungen: Mediatorvertrag, Berufsrecht, Verschwiegenheit, Vergütungsfragen, Haftung und Versicherung b) Einbettung in das Recht des jeweiligen Grundberufs c) Grundzüge des Rechtsdienstleistungsgesetzes | 6 Stunden |
+| 7. | Recht in der Mediation a) Rolle des Rechts in der Mediation b) Abgrenzung von zulässiger rechtlicher Information und unzulässiger Rechtsberatung in der Mediation durch den Mediator c) Rolle des Mediators in Abgrenzung zu den Aufgaben des Parteianwalts d) Sensibilisierung für das Erkennen von rechtlich relevanten Sachverhalten bzw. von Situationen, in denen den Medianden die Inanspruchnahme externer rechtlicher Beratung zu empfehlen ist, um eine informierte Entscheidung zu treffen e) Mitwirkung externer Berater in der Mediation f) Rechtliche Besonderheiten der Mitwirkung des Mediators bei der Abschlussvereinbarung g) Rechtliche Bedeutung und Durchsetzbarkeit der Abschlussvereinbarung unter Berücksichtigung der Vollstreckbarkeit | 12 Stunden |
+| 8. | Persönliche Kompetenz, Haltung und Rollenverständnis a) Rollendefinition, Rollenkonflikte b) Aufgabe und Selbstverständnis des Mediators (insbesondere Wertschätzung, Respekt und innere Haltung) c) Allparteilichkeit, Neutralität und professionelle Distanz zu den Medianden und zum Konflikt d) Macht und Fairness in der Mediation e) Umgang mit eigenen Gefühlen f) Selbstreflexion (z. B. Bewusstheit über die eigenen Grenzen aufgrund der beruflichen Prägung und Sozialisation) | 12 Stunden |
+| Gesamt: | 130 Stunden |  |

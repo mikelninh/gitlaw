@@ -1,5 +1,4 @@
-# Gesetz über die Verbände der gesetzlichen Krankenkassen und der
-Ersatzkassen
+# Gesetz über die Verbände der gesetzlichen Krankenkassen und der Ersatzkassen
 
 **Abkürzung:** KKVerbdG
 **Ausfertigungsdatum:** 1955-08-17
@@ -89,6 +88,8 @@ Die beim Inkrafttreten dieses Gesetzes bei der Treuhandverwaltung des Reichsverb
 Dieses Gesetz gilt nach Maßgabe des § 13 Abs. 1 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1) auch im Land Berlin mit folgenden Besonderheiten:
 
 a) Die Allgemeine Ortskrankenkasse Berlin gehört dem Bundesverband der Ortskrankenkassen mit der Rechtsstellung eines Landesverbands an.
+
+b)
 
 ## Art 5: Inkrafttreten
 

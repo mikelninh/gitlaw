@@ -9,8 +9,7 @@
 
 Für die Errichtung der Währungsunion und die Währungsumstellung gelten gemäß Artikel 3 Satz 1 des Vertrags die nachfolgend aufgeführten vereinbarten Bestimmungen:
 
-## Art 1: Einführung der
-Währung der Deutschen Mark
+## Art 1: Einführung der Währung der Deutschen Mark
 
 
 (nicht mehr anzuwenden)
@@ -30,8 +29,7 @@ Wo in Gesetzen, Verordnungen, Anordnungen, gerichtlichen Entscheidungen, Verwalt
 
 Alle auf Mark der Deutschen Demokratischen Republik lautenden Verbindlichkeiten werden ab Inkrafttreten dieser Bestimmung gemäß Artikel 11 dieser Anlage bis zum Ablauf des 7. Juli 1990 gestundet.
 
-## Art 5: Tag der Umstellung,
-
+## Art 5: Tag der Umstellung, Abwicklung über Konten bei Geldinstituten
 
 
 (1) Die am Tage des Inkrafttretens dieser Bestimmungen den in Absatz 3 genannten Personen oder Stellen gehörenden, auf Mark der Deutschen Demokratischen Republik lautenden Banknoten und auf Mark der Deutschen Demokratischen Republik und Pfennig lautenden Münzen können bis zum 6. Juli 1990 für Zwecke der Umstellung auf ein Konto bei einem Geldinstitut in der Deutschen Demokratischen Republik eingezahlt werden.
@@ -50,8 +48,7 @@ Alle auf Mark der Deutschen Demokratischen Republik lautenden Verbindlichkeiten 
 
 (8) Ist für ein Guthaben einer natürlichen oder juristischen Person oder Stelle kein Umstellungsantrag gestellt worden, kann das kontoführende Geldinstitut auf Antrag des Berechtigten und mit Zustimmung der Prüfbehörde Währungsumstellung beim Minister der Finanzen die Umstellung des am 30. Juni 1990 vorhandenen, auf Mark der Deutschen Demokratischen Republik lautenden Guthabens in Deutsche Mark vornehmen, wenn die Nicht-Umstellung eine besondere Härte darstellt. Eine besondere Härte im Sinne dieser Bestimmung liegt insbesondere vor, wenn Mittel der öffentlichen Hand oder zur Fortführung von Betrieben dringend erforderliche Mittel nicht umgestellt werden oder bei natürlichen Personen durch die Nicht-Umstellung ein unangemessener Nachteil entstünde. Der Antrag ist innerhalb von vier Wochen nach Inkrafttreten dieser Bestimmung zu stellen. Die Prüfbehörde hat die Deutsche Bundesbank von allen Anträgen zu unterrichten.
 
-## Art 6: Umstellung von
-Guthaben bei Geldinstituten
+## Art 6: Umstellung von Guthaben bei Geldinstituten
 
 
 (1) Natürliche Personen mit Wohnsitz in der Deutschen Demokratischen Republik können bei einem für sie kontoführenden Geldinstitut beantragen, daß ihnen für ein Guthaben bis zum nachfolgend aufgeführten Betrag in Mark der Deutschen Demokratischen Republik für 1 Mark der Deutschen Demokratischen Republik 1 Deutsche Mark gutgeschrieben wird:
@@ -62,16 +59,15 @@ Guthaben bei Geldinstituten
 
 - natürliche Personen, die vor dem 2. Juli 1931 geboren sind, bis zu 6.000 Mark.
 
+Der Antrag kann nur einmalig bei einem Geldinstitut gestellt werden.
+
 (2) Guthaben natürlicher Personen, soweit sie die in Absatz 1 aufgeführten Beträge in Mark der Deutschen Demokratischen Republik überschreiten, sowie Guthaben juristischer Personen oder sonstiger Stellen werden in der Weise umgestellt, daß für 2 Mark der Deutschen Demokratischen Republik 1 Deutsche Mark gutgeschrieben wird.
 
 (3) Am 31. Dezember 1989 bestehende Guthaben natürlicher oder juristischer Personen oder Stellen, deren Wohnsitz oder Sitz sich außerhalb der Deutschen Demokratischen Republik befindet, werden in der Weise umgestellt, daß für 2 Mark der Deutschen Demokratischen Republik 1 Deutsche Mark gutgeschrieben wird. Guthaben der in Satz 1 genannten Personen oder Stellen, die nach dem 31. Dezember 1989 entstanden sind, werden in der Weise umgestellt, daß für 3 Mark der Deutschen Demokratischen Republik 1 Deutsche Mark gutgeschrieben wird.
 
 (4) Umgehungsgeschäfte sind nichtig.
 
-## Art 7: Umstellung von auf
-Mark der Deutschen Demokratischen Republik
-lautenden Verbindlichkeiten und Forderungen auf
-Deutsche Mark, DM-Eröffnungsbilanz
+## Art 7: Umstellung von auf Mark der Deutschen Demokratischen Republik lautenden Verbindlichkeiten und Forderungen auf Deutsche Mark, DM-Eröffnungsbilanz
 
 ### § 1
 
@@ -111,8 +107,7 @@ e) Regelungen über Ausgleichsposten oder sonstige Bilanzierungshilfen zur Verme
 
 f) Grund und Boden sind zum aktuellen Verkehrswert zu bewerten.
 
-## Art 8: Besondere Vorschriften
-für Geldinstitute und Außenhandelsbetriebe
+## Art 8: Besondere Vorschriften für Geldinstitute und Außenhandelsbetriebe
 
 ### § 1
 
@@ -148,7 +143,7 @@ Für die Umstellung von auf Mark der Deutschen Demokratischen Republik lautenden
 
 (5) Soweit die Vermögenswerte eines Geldinstituts die aus der Einführung der Währung der Deutschen Mark und der Währungsumstellung in der Deutschen Demokratischen Republik hervorgehenden Verbindlichkeiten sowie das Eigenkapital gemäß Absatz 2 überschreiten, wird dem Ausgleichsfonds gegen dieses eine gemäß Absatz 1 verzinsliche Forderung zugeteilt. Soweit die Vermögenswerte eines Außenhandelsbetriebes die aus der Einführung der Währung der Deutschen Mark und der Währungsumstellung in der Deutschen Demokratischen Republik hervorgehenden Verbindlichkeiten überschreiten, wird dem Ausgleichsfonds gegen diesen eine gemäß Absatz 1 verzinsliche Forderung zugeteilt. Absätze 2 bis 4 gelten entsprechend.
 
-(6) Soweit die dem Ausgleichsfonds gemäß Absatz 5 zugeteilten Forderungen nicht zur Deckung seiner Verbindlichkeiten gemäß Absatz 1 ausreichen, wird ihm eine gemäß Absatz 1 verzinsliche Forderung gegen die Deutsche Demokratische Republik in entsprechender Höhe zugeteilt. Absätze 3 und 4 gelten entsprechend.
+(6) Soweit die dem Ausgleichsfonds gemäß Absatz 5 zugeteilten Forderungen nicht zur Deckung seiner Verbindlichkeiten gemäß Absatz 1 ausreichen, wird ihm eine gemäß Absatz 1 verzinsliche Forderung gegen die Deutsche Demokratische Republik in entsprechender Höhe zugeteilt. Absätze 3 und 4 gelten entsprechend. -----
 
 *) Der Zinssatz wird am zweiten Geschäftstag in Frankfurt am Main vor dem Beginn einer Zinsperiode entsprechend § 2 Absatz 3 der Bedingungen für die Anleihe der Bundesrepublik Deutschland von 1990 (Wertpapier-Kenn-Nummer 113-478) ohne den darin vorgesehenen Abschlag vierteljährlich festgestellt.
 
@@ -165,8 +160,7 @@ Vor einer Bestätigung der Umstellungsrechnung sind Beschlüsse und Anordnungen 
 
 Die Regierung der Deutschen Demokratischen Republik wird veranlassen, daß ihre zuständigen Organe der Strafverfolgung bei hinreichenden Anhaltspunkten eine Überprüfung von Guthaben auf Bankkonten hinsichtlich der Rechtmäßigkeit ihres Erwerbs und gegebenenfalls eine Sperrung von Konten vornehmen.
 
-## Art 10: Ermächtigung zum
-Erlaß von Ausführungsbestimmungen
+## Art 10: Ermächtigung zum Erlaß von Ausführungsbestimmungen
 
 
 (1) Die Deutsche Bundesbank wird ermächtigt, in Wahrung ihres gesetzlichen Auftrags die zur Durchführung der in diesem Vertrag getroffenen Vereinbarungen erforderlichen Regelungen und Anordnungen nach pflichtgemäßem Ermessen zu erlassen, soweit nicht in diesem Vertrag ausdrücklich eine andere Zuständigkeit begründet ist.
@@ -178,13 +172,14 @@ Erlaß von Ausführungsbestimmungen
 
 Die Bestimmungen zur Einführung der Währung der Deutschen Mark und zur Währungsumstellung in der Deutschen Demokratischen Republik treten am 1. Juli 1990 in Kraft.
 
-## Art 12: Tätigkeit der Deutschen
-Bundesbank
+## Art 12: Tätigkeit der Deutschen Bundesbank
 
 
 Für die Tätigkeit der Deutschen Bundesbank als Währungs- und Notenbank des Währungsgebiets gelten nach Maßgabe des Gesetzes über die Deutsche Bundesbank in der jeweils geltenden Fassung insbesondere folgende Bestimmungen:
 
-- Die Deutsche Bundesbank richtet in Berlin eine dem Direktorium der Deutschen Bundesbank unterstehende Vorläufige Verwaltungsstelle mit bis zu fünfzehn Filialen in der Deutschen Demokratischen Republik ein, die für die Geschäfte mit Kreditinstituten in der Deutschen Demokratischen Republik sowie mit der Deutschen Demokratischen Republik und ihren öffentlichen Verwaltungen zuständig ist. Die Vorläufige Verwaltungsstelle wird von einem Mitglied des Direktoriums der Deutschen Bundesbank geleitet. Bei ihr wird ein beratendes Gremium eingerichtet, das aus bis zu zehn von der Regierung der Deutschen Demokratischen Republik benannten Mitgliedern besteht. Die Mitglieder werden für die Dauer von drei Jahren berufen. Höchstens die Hälfte der Mitglieder soll aus den verschiedenen Zweigen des Kreditgewerbes, die übrigen Mitglieder sollen aus der gewerblichen Wirtschaft, dem Handel, der Landwirtschaft sowie der Arbeiter- und Angestelltenschaft kommen. Das Gremium berät mit dem Leiter der Vorläufigen Verwaltungsstelle über Fragen der Währungs- und der Kreditpolitik, des Bankwesens und der Abwicklung des Zahlungsverkehrs.
+- Die Deutsche Bundesbank richtet in Berlin eine dem Direktorium der Deutschen Bundesbank unterstehende Vorläufige Verwaltungsstelle mit bis zu fünfzehn Filialen in der Deutschen Demokratischen Republik ein, die für die Geschäfte mit Kreditinstituten in der Deutschen Demokratischen Republik sowie mit der Deutschen Demokratischen Republik und ihren öffentlichen Verwaltungen zuständig ist. Die Vorläufige Verwaltungsstelle wird von einem Mitglied des Direktoriums der Deutschen Bundesbank geleitet. Bei ihr wird ein beratendes Gremium eingerichtet, das aus bis zu zehn von der Regierung der Deutschen Demokratischen Republik benannten Mitgliedern besteht. Die Mitglieder werden für die Dauer von drei Jahren berufen. Höchstens die Hälfte der Mitglieder soll aus den verschiedenen Zweigen des Kreditgewerbes, die übrigen Mitglieder sollen aus der gewerblichen Wirtschaft, dem Handel, der Landwirtschaft sowie der Arbeiter- und Angestelltenschaft kommen.
+
+Das Gremium berät mit dem Leiter der Vorläufigen Verwaltungsstelle über Fragen der Währungs- und der Kreditpolitik, des Bankwesens und der Abwicklung des Zahlungsverkehrs.
 
 - Die Deutsche Demokratische Republik stellt der Deutschen Bundesbank die zur Wahrnehmung ihrer Aufgaben erforderlichen Betriebsstellen der Staatsbank sowie gegebenenfalls weitere Grundstücke und Gebäude zur Nutzung für ihre Filialen zur Verfügung.
 
@@ -199,8 +194,7 @@ Für die Tätigkeit der Deutschen Bundesbank als Währungs- und Notenbank des W�
 
 Die Deutsche Bundesbank arbeitet mit der Regierung der Deutschen Demokratischen Republik in Angelegenheiten von währungspolitischer Bedeutung eng zusammen. Der jeweils zuständige Minister der Regierung der Deutschen Demokratischen Republik wird zu Sitzungen des Zentralbankrats in Fragen der Geld- und Währungspolitik eingeladen. Die Regierung der Deutschen Demokratischen Republik wird der Deutschen Bundesbank diejenige Unterstützung und Hilfe gewähren, die diese zur Wahrnehmung ihrer Aufgaben benötigt.
 
-## Art 14: Entsendung von
-Mitarbeitern
+## Art 14: Entsendung von Mitarbeitern
 
 
 (1) Die Deutsche Bundesbank ist berechtigt, Mitarbeiter zur Durchführung ihrer Aufgaben in die Deutsche Demokratische Republik zu entsenden.

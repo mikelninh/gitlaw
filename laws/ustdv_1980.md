@@ -2,11 +2,129 @@
 
 **Abkürzung:** UStDV 1980
 **Ausfertigungsdatum:** 1979-12-21
-**Stand:** Neugefasst durch Bek. v. 21.2.2005 I 434;
+**Stand:** zuletzt geändert durch Art. 7 V v. 19.12.2025 I Nr. 372
+**Hinweis:** Neugefasst durch Bek. v. 21.2.2005 I 434;
 
 ---
 
 ### Inhaltsübersicht
+
+| Zu § 3a des Gesetzes |  |
+| --- | --- |
+| § 1 | (weggefallen) |
+| Zu § 3b des Gesetzes |  |
+| § 2 | Verbindungsstrecken im Inland |
+| § 3 | Verbindungsstrecken im Ausland |
+| § 4 | Anschlussstrecken im Schienenbahnverkehr |
+| § 5 | (weggefallen) |
+| § 6 | Straßenstrecken in den in § 1 Abs. 3 des Gesetzes bezeichneten Gebieten |
+| § 7 | Kurze Strecken im grenzüberschreitenden Verkehr mit Wasserfahrzeugen |
+| Zu § 4 Nr. 1 Buchstabe a und den §§ 6 und 7 des Gesetzes |  |
+|  | Ausfuhrnachweis und buchmäßiger Nachweis bei Ausfuhrlieferungen und Lohnveredelungen an Gegenständen der Ausfuhr |
+| § 8 | Grundsätze für den Ausfuhrnachweis bei Ausfuhrlieferungen |
+| § 9 | Ausfuhrnachweis bei Ausfuhrlieferungen in Beförderungsfällen |
+| § 10 | Ausfuhrnachweis bei Ausfuhrlieferungen in Versendungsfällen |
+| § 11 | Ausfuhrnachweis bei Ausfuhrlieferungen in Bearbeitungs- und Verarbeitungsfällen |
+| § 12 | Ausfuhrnachweis bei Lohnveredelungen an Gegenständen der Ausfuhr |
+| § 13 | Buchmäßiger Nachweis bei Ausfuhrlieferungen und Lohnveredelungen an Gegenständen der Ausfuhr |
+| § 14 | (weggefallen) |
+| § 15 | (weggefallen) |
+| § 16 | (weggefallen) |
+| § 17 | Abnehmernachweis bei Ausfuhrlieferungen im nichtkommerziellen Reiseverkehr |
+| Zu § 4 Nr. 1 Buchstabe b und § 6a des Gesetzes |  |
+| § 17a | Gelangensvermutung bei innergemeinschaftlichen Lieferungen in Beförderungs- und Versendungsfällen |
+| § 17b | Gelangensnachweis bei innergemeinschaftlichen Lieferungen in Beförderungs- und Versendungsfällen |
+| § 17c | Nachweis bei innergemeinschaftlichen Lieferungen in Bearbeitungs- oder Verarbeitungsfällen |
+| § 17d | Buchmäßiger Nachweis bei innergemeinschaftlichen Lieferungen |
+| Zu § 4 Nr. 2 und § 8 des Gesetzes |  |
+| § 18 | Buchmäßiger Nachweis bei Umsätzen für die Seeschiffahrt und für die Luftfahrt |
+| Zu § 4 Nr. 3 des Gesetzes |  |
+| § 19 | (weggefallen) |
+| § 20 | Belegmäßiger Nachweis bei steuerfreien Leistungen, die sich auf Gegenstände der Ausfuhr oder Einfuhr beziehen |
+| § 21 | Buchmäßiger Nachweis bei steuerfreien Leistungen, die sich auf Gegenstände der Ausfuhr oder Einfuhr beziehen |
+| Zu § 4 Nr. 5 des Gesetzes |  |
+| § 22 | Buchmäßiger Nachweis bei steuerfreien Vermittlungen |
+| Zu § 4 Nr. 18 des Gesetzes |  |
+| § 23 | (weggefallen) |
+| Zu § 4a des Gesetzes |  |
+| § 24 | Antragsfrist für die Steuervergütung und Nachweis der Voraussetzungen |
+| Zu § 10 Abs. 6 des Gesetzes |  |
+| § 25 | Durchschnittsbeförderungsentgelt |
+| Zu § 12 Abs. 2 Nr. 1 des Gesetzes |  |
+| § 26 | (weggefallen) |
+| § 27 | (weggefallen) |
+| § 28 | (weggefallen) |
+| § 29 | (weggefallen) |
+| Zu § 12 Abs. 2 Nr. 7 Buchstabe d des Gesetzes |  |
+| § 30 | Schausteller |
+| Zu § 13b des Gesetzes |  |
+| § 30a | Steuerschuldnerschaft bei unfreien Versendungen |
+| Zu § 14 des Gesetzes |  |
+| § 31 | Angaben in der Rechnung |
+| § 32 | Rechnungen über Umsätze, die verschiedenen Steuersätzen unterliegen |
+| § 33 | Rechnungen über Kleinbeträge |
+| § 34 | Fahrausweise als Rechnungen |
+| § 34a | Rechnungen von Kleinunternehmern |
+| Zu § 15 des Gesetzes |  |
+| § 35 | Vorsteuerabzug bei Rechnungen über Kleinbeträge und bei Fahrausweisen |
+| § 36 | (weggefallen) |
+| § 37 | (weggefallen) |
+| § 38 | (weggefallen) |
+| § 39 | (weggefallen) |
+| § 39a | (weggefallen) |
+| § 40 | Vorsteuerabzug bei unfreien Versendungen |
+| § 41 | (weggefallen) |
+| § 41a | (weggefallen) |
+| § 42 | (weggefallen) |
+| § 43 | Erleichterungen bei der Aufteilung der Vorsteuern |
+| Zu § 15a des Gesetzes |  |
+| § 44 | Vereinfachungen bei der Berichtigung des Vorsteuerabzugs |
+| § 45 | Maßgebliches Ende des Berichtigungszeitraums |
+| Zu den §§ 16 und 18 des Gesetzes |  |
+|  | Dauerfristverlängerung |
+| § 46 | Fristverlängerung |
+| § 47 | Sondervorauszahlung |
+| § 48 | Verfahren |
+|  | Verzicht auf die Steuererhebung |
+| § 49 | Verzicht auf die Steuererhebung im Börsenhandel mit Edelmetallen |
+| § 50 | (weggefallen) |
+|  | Besteuerung im Abzugsverfahren |
+| § 51 | (weggefallen) |
+| § 52 | (weggefallen) |
+| § 53 | (weggefallen) |
+| § 54 | (weggefallen) |
+| § 55 | (weggefallen) |
+| § 56 | (weggefallen) |
+| § 57 | (weggefallen) |
+| § 58 | (weggefallen) |
+|  | Vergütung der Vorsteuerbeträge in einem besonderen Verfahren |
+| § 59 | Vergütungsberechtigte Unternehmer |
+| § 60 | Vergütungszeitraum |
+| § 61 | Vergütungsverfahren für im übrigen Gemeinschaftsgebiet ansässige Unternehmer |
+| § 61a | Vergütungsverfahren für nicht im Gemeinschaftsgebiet ansässige Unternehmer |
+|  | Sondervorschriften für die Besteuerung bestimmter Unternehmer |
+| § 62 | Berücksichtigung von Vorsteuerbeträgen, Belegnachweis |
+| Zu § 22 des Gesetzes |  |
+| § 63 | Aufzeichnungspflichten |
+| § 64 | Aufzeichnung im Falle der Einfuhr |
+| § 65 | Aufzeichnungspflichten der Kleinunternehmer |
+| § 66 | Aufzeichnungspflichten bei der Anwendung allgemeiner Durchschnittssätze |
+| § 66a | Aufzeichnungspflichten bei der Anwendung des Durchschnittssatzes für Körperschaften, Personenvereinigungen und Vermögensmassen im Sinne des § 5 Abs. 1 Nr. 9 des Körperschaftsteuergesetzes |
+| § 67 | Aufzeichnungspflichten bei der Anwendung der Durchschnittssätze für land- und forstwirtschaftliche Betriebe |
+| § 68 | Befreiung von der Führung des Steuerhefts |
+| Zu § 23 des Gesetzes |  |
+| §§ 69 und 70 | (weggefallen) |
+| Zu § 24 Abs. 4 des Gesetzes |  |
+| § 71 | Verkürzung der zeitlichen Bindungen für land- und forstwirtschaftliche Betriebe |
+| Zu § 25 Abs. 2 des Gesetzes |  |
+| § 72 | Buchmäßiger Nachweis bei steuerfreien Reiseleistungen |
+| Zu § 26 Abs. 5 des Gesetzes |  |
+| § 73 | Nachweis der Voraussetzungen der in bestimmten Abkommen enthaltenen Steuerbefreiungen |
+|  | Übergangs- und Schlussvorschriften |
+| § 74 | (Änderungen der §§ 34, 67 und 68) |
+| § 74a | Übergangsvorschriften |
+| § 75 | Berlin-Klausel (weggefallen) |
+| § 76 | (Inkrafttreten) |
 
 ## -: Zu § 3a des Gesetzes
 
@@ -28,41 +146,39 @@ Bei grenzüberschreitenden Beförderungen ist die Verbindungsstrecke zwischen zw
 
 Bei grenzüberschreitenden Personenbeförderungen mit Schienenbahnen sind anzusehen:
 
-1.
+1. als inländische Beförderungsstrecken die Anschlussstrecken im Ausland, die von Eisenbahnverwaltungen mit Sitz im Inland betrieben werden, sowie Schienenbahnstrecken in den in § 1 Abs. 3 des Gesetzes bezeichneten Gebieten;
 
-2.
+2. als ausländische Beförderungsstrecken die inländischen Anschlussstrecken, die von Eisenbahnverwaltungen mit Sitz im Ausland betrieben werden.
 
 ### § 5 — (weggefallen)
 
-### § 6 — Straßenstrecken in den in § 1 Abs. 3 des Gesetzes
-bezeichneten Gebieten
+### § 6 — Straßenstrecken in den in § 1 Abs. 3 des Gesetzes bezeichneten Gebieten
 
 Bei grenzüberschreitenden Personenbeförderungen mit Kraftfahrzeugen von und zu den in § 1 Abs. 3 des Gesetzes bezeichneten Gebieten sowie zwischen diesen Gebieten sind die Streckenanteile in diesen Gebieten als inländische Beförderungsstrecken anzusehen.
 
-### § 7 — Kurze Strecken im grenzüberschreitenden Verkehr mit
-Wasserfahrzeugen
+### § 7 — Kurze Strecken im grenzüberschreitenden Verkehr mit Wasserfahrzeugen
 
 (1) Bei grenzüberschreitenden Beförderungen im Passagier- und Fährverkehr mit Wasserfahrzeugen, die sich ausschließlich auf das Inland und die in § 1 Abs. 3 des Gesetzes bezeichneten Gebiete erstrecken, sind die Streckenanteile in den in § 1 Abs. 3 des Gesetzes bezeichneten Gebieten als inländische Beförderungsstrecken anzusehen.
 
-(2) Bei grenzüberschreitenden Beförderungen im Passagier- und Fährverkehr mit Wasserfahrzeugen, die in inländischen Häfen beginnen und enden, sind Streckenanteile in den in § 1 Abs. 3 des Gesetzes bezeichneten Gebieten sind in diesen Fällen als inländische Beförderungsstrecken anzusehen.
+(2) Bei grenzüberschreitenden Beförderungen im Passagier- und Fährverkehr mit Wasserfahrzeugen, die in inländischen Häfen beginnen und enden, sind
 
-1.
+1. ausländische Streckenanteile als inländische Beförderungsstrecken anzusehen, wenn die ausländischen Streckenanteile nicht länger als 10 Kilometer sind, und
 
-2.
+2. inländische Streckenanteile als ausländische Beförderungsstrecken anzusehen, wenn
 
-a)
+a) die ausländischen Streckenanteile länger als 10 Kilometer und
 
-b)
+b) die inländischen Streckenanteile nicht länger als 20 Kilometer sind.
 
-(3) Bei grenzüberschreitenden Beförderungen im Passagier- und Fährverkehr mit Wasserfahrzeugen für die Seeschiffahrt, die zwischen ausländischen Seehäfen oder zwischen einem inländischen Seehafen und einem ausländischen Seehafen durchgeführt werden, sind inländische Streckenanteile als ausländische Beförderungsstrecken anzusehen und Beförderungen in den in § 1 Abs. 3 des Gesetzes bezeichneten Gebieten nicht wie Umsätze im Inland zu behandeln.
+Streckenanteile in den in § 1 Abs. 3 des Gesetzes bezeichneten Gebieten sind in diesen Fällen als inländische Beförderungsstrecken anzusehen.
+
+(3) Bei grenzüberschreitenden Beförderungen im Passagier- und Fährverkehr mit Wasserfahrzeugen für die Seeschifffahrt, die zwischen ausländischen Seehäfen oder zwischen einem inländischen Seehafen und einem ausländischen Seehafen durchgeführt werden, sind inländische Streckenanteile als ausländische Beförderungsstrecken anzusehen und Beförderungen in den in § 1 Abs. 3 des Gesetzes bezeichneten Gebieten nicht wie Umsätze im Inland zu behandeln.
 
 (4) Inländische Häfen im Sinne dieser Vorschrift sind auch Freihäfen und die Insel Helgoland.
 
 (5) Bei grenzüberschreitenden Beförderungen im Fährverkehr über den Rhein, die Donau, die Elbe, die Neiße und die Oder sind die inländischen Streckenanteile als ausländische Beförderungsstrecken anzusehen.
 
-## -: Ausfuhrnachweis und buchmäßiger Nachweis bei
-Ausfuhrlieferungen und Lohnveredelungen an Gegenständen der
-Ausfuhr
+## -: Ausfuhrnachweis und buchmäßiger Nachweis bei Ausfuhrlieferungen und Lohnveredelungen an Gegenständen der Ausfuhr
 
 ### § 8 — Grundsätze für den Ausfuhrnachweis bei Ausfuhrlieferungen
 
@@ -72,25 +188,29 @@ Ausfuhr
 
 ### § 9 — Ausfuhrnachweis bei Ausfuhrlieferungen in Beförderungsfällen
 
-(1) Hat der Unternehmer oder der Abnehmer den Gegenstand der Lieferung in das Drittlandsgebiet befördert, hat der Unternehmer den Ausfuhrnachweis durch folgenden Beleg zu führen: Hat der Unternehmer statt des Ausgangsvermerks eine von der Ausfuhrzollstelle auf elektronischem Weg übermittelte alternative Bestätigung, dass der Gegenstand ausgeführt wurde (Alternativ-Ausgangsvermerk), gilt diese als Ausfuhrnachweis.
+(1) Hat der Unternehmer oder der Abnehmer den Gegenstand der Lieferung in das Drittlandsgebiet befördert, hat der Unternehmer den Ausfuhrnachweis durch folgenden Beleg zu führen:
 
-1.
+1. bei Ausfuhranmeldung im elektronischen Ausfuhrverfahren nach Artikel 326 der Durchführungsverordnung zum Zollkodex der Union mit der durch die zuständige Ausfuhrzollstelle auf elektronischem Weg übermittelten Bestätigung, dass der Gegenstand ausgeführt wurde (Ausgangsvermerk);
 
-2.
+2. bei allen anderen Ausfuhranmeldungen durch einen Beleg in Papierform oder einen elektronisch zur Verfügung gestellten Beleg, der folgende Angaben zu enthalten hat:
 
-a)
+a) den Namen und die Anschrift des liefernden Unternehmers,
 
-b)
+b) die Menge des ausgeführten Gegenstands und die handelsübliche Bezeichnung,
 
-c)
+c) den Ort und den Tag der Ausfuhr sowie
 
-d)
+d) eine Ausfuhrbestätigung der Grenzzollstelle eines Mitgliedstaates, die den Ausgang des Gegenstands aus dem Gemeinschaftsgebiet überwacht.
 
-(2) Bei der Ausfuhr von Fahrzeugen im Sinne des § 1b Absatz 2 Satz 1 Nummer 1 des Gesetzes, die zum bestimmungsmäßigen Gebrauch im Straßenverkehr einer Zulassung bedürfen, muss Satz 1 Nummer 2 gilt nicht in den Fällen, in denen das Fahrzeug mit einem Ausfuhrkennzeichen ausgeführt wird, wenn aus dem Beleg nach Satz 1 Nummer 1 die Nummer des Ausfuhrkennzeichens ersichtlich ist, oder in denen das Fahrzeug nicht im Sinne der Fahrzeug-Zulassungsverordnung auf öffentlichen Straßen in Betrieb gesetzt worden ist und nicht auf eigener Achse in das Drittlandsgebiet ausgeführt wird.
+Hat der Unternehmer statt des Ausgangsvermerks eine von der Ausfuhrzollstelle auf elektronischem Weg übermittelte alternative Bestätigung, dass der Gegenstand ausgeführt wurde (Alternativ-Ausgangsvermerk), gilt diese als Ausfuhrnachweis.
 
-1.
+(2) Bei der Ausfuhr von Fahrzeugen im Sinne des § 1b Absatz 2 Satz 1 Nummer 1 des Gesetzes, die zum bestimmungsmäßigen Gebrauch im Straßenverkehr einer Zulassung bedürfen, muss
 
-2.
+1. der Beleg nach Absatz 1 auch die Fahrzeug-Identifikationsnummer im Sinne des § 6 Absatz 6 Nummer 6 der Fahrzeug-Zulassungsverordnung enthalten und
+
+2. der Unternehmer zusätzlich über eine Bescheinigung über die Zulassung, die Verzollung oder die Einfuhrbesteuerung im Drittland verfügen.
+
+Satz 1 Nummer 2 gilt nicht in den Fällen, in denen das Fahrzeug mit einem Ausfuhrkennzeichen ausgeführt wird, wenn aus dem Beleg nach Satz 1 Nummer 1 die Nummer des Ausfuhrkennzeichens ersichtlich ist, oder in denen das Fahrzeug nicht im Sinne der Fahrzeug-Zulassungsverordnung auf öffentlichen Straßen in Betrieb gesetzt worden ist und nicht auf eigener Achse in das Drittlandsgebiet ausgeführt wird.
 
 (3) An die Stelle der Ausfuhrbestätigung nach Absatz 1 Satz 1 Nummer 2 Buchstabe d tritt bei einer Ausfuhr im gemeinsamen Versandverfahren oder im Unionsversandverfahren oder bei einer Ausfuhr mit Carnets TIR, wenn diese Verfahren nicht bei einer Grenzzollstelle beginnen, eine Ausfuhrbestätigung der Abgangsstelle. Diese Ausfuhrbestätigung wird nach Eingang des Beendigungsnachweises für das Versandverfahren erteilt, sofern sich aus ihr die Ausfuhr ergibt.
 
@@ -98,35 +218,39 @@ d)
 
 ### § 10 — Ausfuhrnachweis bei Ausfuhrlieferungen in Versendungsfällen
 
-(1) Hat der Unternehmer oder der Abnehmer den Gegenstand der Lieferung in das Drittlandsgebiet versendet, hat der Unternehmer den Ausfuhrnachweis durch folgenden Beleg zu führen: Hat der Unternehmer statt des Ausgangsvermerks einen Alternativ-Ausgangsvermerk, gilt dieser als Ausfuhrnachweis.
+(1) Hat der Unternehmer oder der Abnehmer den Gegenstand der Lieferung in das Drittlandsgebiet versendet, hat der Unternehmer den Ausfuhrnachweis durch folgenden Beleg zu führen:
 
-1.
+1. bei Ausfuhranmeldung im elektronischen Ausfuhrverfahren nach Artikel 326 der Durchführungsverordnung zum Zollkodex der Union mit dem Ausgangsvermerk;
 
-2.
+2. bei allen anderen Ausfuhranmeldungen:
 
-a)
+a) mit einem Versendungsbeleg, insbesondere durch handelsrechtlichen Frachtbrief, der vom Auftraggeber des Frachtführers unterzeichnet ist, mit einem Konnossement, mit einem Einlieferungsschein für im Postverkehr beförderte Sendungen oder deren Doppelstücke, oder
 
-b)
+b) mit einem anderen handelsüblichen Beleg als den Belegen nach Buchstabe a, insbesondere mit einer Bescheinigung des beauftragten Spediteurs; dieser Beleg hat folgende Angaben zu enthalten:
 
-aa)
+aa) den Namen und die Anschrift des mit der Beförderung beauftragten Unternehmers sowie das Ausstellungsdatum,
 
-bb)
+bb) den Namen und die Anschrift des liefernden Unternehmers und des Auftraggebers der Versendung,
 
-cc)
+cc) die Menge und die Art (handelsübliche Bezeichnung) des ausgeführten Gegenstands,
 
-dd)
+dd) den Ort und den Tag der Ausfuhr oder den Ort und den Tag der Versendung des ausgeführten Gegenstands in das Drittlandsgebiet,
 
-ee)
+ee) den Empfänger des ausgeführten Gegenstands und den Bestimmungsort im Drittlandsgebiet,
 
-ff)
+ff) eine Versicherung des mit der Beförderung beauftragten Unternehmers darüber, dass die Angaben im Beleg auf der Grundlage von Geschäftsunterlagen gemacht wurden, die im Gemeinschaftsgebiet nachprüfbar sind, sowie
 
-gg)
+gg) die Unterschrift des mit der Beförderung beauftragten Unternehmers.
 
-(2) Bei der Ausfuhr von Fahrzeugen im Sinne des § 1b Absatz 2 Satz 1 Nummer 1 des Gesetzes, die zum bestimmungsmäßigen Gebrauch im Straßenverkehr einer Zulassung bedürfen, muss Satz 1 Nummer 2 gilt nicht in den Fällen, in denen das Fahrzeug mit einem Ausfuhrkennzeichen ausgeführt wird, wenn aus dem Beleg nach Satz 1 Nummer 1 die Nummer des Ausfuhrkennzeichens ersichtlich ist, oder in denen das Fahrzeug nicht im Sinne der Fahrzeug-Zulassungsverordnung auf öffentlichen Straßen in Betrieb gesetzt worden ist und nicht auf eigener Achse in das Drittlandsgebiet ausgeführt wird.
+Hat der Unternehmer statt des Ausgangsvermerks einen Alternativ-Ausgangsvermerk, gilt dieser als Ausfuhrnachweis.
 
-1.
+(2) Bei der Ausfuhr von Fahrzeugen im Sinne des § 1b Absatz 2 Satz 1 Nummer 1 des Gesetzes, die zum bestimmungsmäßigen Gebrauch im Straßenverkehr einer Zulassung bedürfen, muss
 
-2.
+1. der Beleg nach Absatz 1 auch die Fahrzeug-Identifikationsnummer enthalten und
+
+2. der Unternehmer zusätzlich über eine Bescheinigung über die Zulassung, die Verzollung oder die Einfuhrbesteuerung im Drittland verfügen.
+
+Satz 1 Nummer 2 gilt nicht in den Fällen, in denen das Fahrzeug mit einem Ausfuhrkennzeichen ausgeführt wird, wenn aus dem Beleg nach Satz 1 Nummer 1 die Nummer des Ausfuhrkennzeichens ersichtlich ist, oder in denen das Fahrzeug nicht im Sinne der Fahrzeug-Zulassungsverordnung auf öffentlichen Straßen in Betrieb gesetzt worden ist und nicht auf eigener Achse in das Drittlandsgebiet ausgeführt wird.
 
 (3) Ist eine Ausfuhr elektronisch angemeldet worden und ist es dem Unternehmer nicht möglich oder nicht zumutbar, den Ausfuhrnachweis nach Absatz 1 Satz 1 Nummer 1 zu führen, kann dieser die Ausfuhr mit den in Absatz 1 Satz 1 Nummer 2 genannten Belegen nachweisen. In den Fällen nach Satz 1 muss der Beleg zusätzlich zu den Angaben nach Absatz 1 Satz 1 Nummer 2 die Versendungsbezugsnummer der Ausfuhranmeldung nach Artikel 226 der Durchführungsverordnung zum Zollkodex der Union (Master Reference Number – MRN) enthalten.
 
@@ -136,18 +260,17 @@ gg)
 
 (1) Hat ein Beauftragter den Gegenstand der Lieferung vor der Ausfuhr bearbeitet oder verarbeitet, hat der liefernde Unternehmer den Ausfuhrnachweis durch einen Beleg nach § 9 oder § 10 zu führen, der zusätzlich folgende Angaben zu enthalten hat:
 
-1.
+1. den Namen und die Anschrift des Beauftragten,
 
-2.
+2. die Menge und die handelsübliche Bezeichnung des Gegenstands, der an den Beauftragten übergeben oder versendet wurde,
 
-3.
+3. den Ort und den Tag der Entgegennahme des Gegenstands durch den Beauftragten sowie
 
-4.
+4. die Bezeichnung des Auftrags sowie die Bezeichnung der Bearbeitung oder Verarbeitung, die vom Beauftragten vorgenommen wurde.
 
 (2) Haben mehrere Beauftragte den Gegenstand der Lieferung bearbeitet oder verarbeitet, hat der liefernde Unternehmer die in Absatz 1 genannten Angaben für jeden Beauftragten, der die Bearbeitung oder Verarbeitung vornimmt, zu machen.
 
-### § 12 — Ausfuhrnachweis bei Lohnveredelungen an Gegenständen der
-Ausfuhr
+### § 12 — Ausfuhrnachweis bei Lohnveredelungen an Gegenständen der Ausfuhr
 
 Bei Lohnveredelungen an Gegenständen der Ausfuhr (§ 7 des Gesetzes) sind die Vorschriften über die Führung des Ausfuhrnachweises bei Ausfuhrlieferungen (§§ 8 bis 11) entsprechend anzuwenden.
 
@@ -157,41 +280,41 @@ Bei Lohnveredelungen an Gegenständen der Ausfuhr (§ 7 des Gesetzes) sind die V
 
 (2) Der Unternehmer hat regelmäßig Folgendes aufzuzeichnen:
 
-1.
+1. die Menge des Gegenstands der Lieferung oder die Art und den Umfang der Lohnveredelung sowie die handelsübliche Bezeichnung einschließlich der Fahrzeug-Identifikationsnummer bei Fahrzeugen im Sinne des § 1b Absatz 2 des Gesetzes,
 
-2.
+2. den Namen und die Anschrift des Abnehmers oder Auftraggebers,
 
-3.
+3. den Tag der Lieferung oder der Lohnveredelung,
 
-4.
+4. das vereinbarte Entgelt oder bei der Besteuerung nach vereinnahmten Entgelten das vereinnahmte Entgelt und den Tag der Vereinnahmung,
 
-5.
+5. die Art und den Umfang einer Bearbeitung oder Verarbeitung vor der Ausfuhr (§ 6 Absatz 1 Satz 2, § 7 Absatz 1 Satz 2 des Gesetzes),
 
-6.
+6. den Tag der Ausfuhr sowie
 
-7.
+7. in den Fällen des § 9 Absatz 1 Satz 1 Nummer 1, des § 10 Absatz 1 Satz 1 Nummer 1 und des § 10 Absatz 3 die Master Reference Number – MRN.
 
 (3) In den Fällen des § 6 Absatz 1 Satz 1 Nummer 1 des Gesetzes, in denen der Abnehmer kein ausländischer Abnehmer ist, hat der Unternehmer zusätzlich zu den Angaben nach Absatz 2 aufzuzeichnen:
 
-1.
+1. die Beförderung oder Versendung durch ihn selbst sowie
 
-2.
+2. den Bestimmungsort.
 
 (4) In den Fällen des § 6 Absatz 1 Satz 1 Nummer 3 des Gesetzes hat der Unternehmer zusätzlich zu den Angaben nach Absatz 2 aufzuzeichnen:
 
-1.
+1. die Beförderung oder Versendung,
 
-2.
+2. den Bestimmungsort sowie
 
-3.
+3. in den Fällen, in denen der Abnehmer ein Unternehmer ist, auch den Gewerbezweig oder Beruf des Abnehmers und den Erwerbszweck.
 
 (5) In den Fällen des § 6 Absatz 1 Satz 1 Nummer 2 und 3 des Gesetzes, in denen der Abnehmer ein Unternehmer ist und er oder sein Beauftragter den Gegenstand der Lieferung im persönlichen Reisegepäck ausführt, hat der Unternehmer zusätzlich zu den Angaben nach Absatz 2 auch den Gewerbezweig oder Beruf des Abnehmers und den Erwerbszweck aufzuzeichnen.
 
 (6) In den Fällen des § 6 Absatz 3 des Gesetzes hat der Unternehmer zusätzlich zu den Angaben nach Absatz 2 Folgendes aufzuzeichnen:
 
-1.
+1. den Gewerbezweig oder Beruf des Abnehmers sowie
 
-2.
+2. den Verwendungszweck des Beförderungsmittels.
 
 (7) In den Fällen des § 7 Absatz 1 Satz 1 Nummer 1 des Gesetzes, in denen der Auftraggeber kein ausländischer Auftraggeber ist, ist Absatz 3 entsprechend anzuwenden. In den Fällen des § 7 Absatz 1 Satz 1 Nummer 3 Buchstabe b des Gesetzes ist Absatz 4 entsprechend anzuwenden.
 
@@ -201,9 +324,9 @@ Bei Lohnveredelungen an Gegenständen der Ausfuhr (§ 7 des Gesetzes) sind die V
 
 In den Fällen des § 6 Absatz 3a des Gesetzes hat der Beleg nach § 9 zusätzlich folgende Angaben zu enthalten:
 
-1.
+1. den Namen und die Anschrift des Abnehmers sowie
 
-2.
+2. eine Bestätigung der Grenzzollstelle eines Mitgliedstaates, die den Ausgang des Gegenstands der Lieferung aus dem Gemeinschaftsgebiet überwacht, dass die nach Nummer 1 gemachten Angaben mit den Eintragungen in dem vorgelegten Pass oder sonstigen Grenzübertrittspapier desjenigen übereinstimmen, der den Gegenstand in das Drittlandsgebiet verbringt.
 
 ## -: Zu § 4 Nr. 1 Buchstabe b und § 6a des Gesetzes
 
@@ -211,33 +334,33 @@ In den Fällen des § 6 Absatz 3a des Gesetzes hat der Beleg nach § 9 zusätzli
 
 (1) Für die Zwecke der Anwendung der Steuerbefreiung für innergemeinschaftliche Lieferungen (§ 4 Nummer 1 Buchstabe b des Gesetzes) wird vermutet, dass der Gegenstand der Lieferung in das übrige Gemeinschaftsgebiet befördert oder versendet wurde, wenn eine der folgenden Voraussetzungen erfüllt ist:
 
-1.
+1. Der liefernde Unternehmer gibt an, dass der Gegenstand der Lieferung von ihm oder von einem von ihm beauftragten Dritten in das übrige Gemeinschaftsgebiet befördert oder versendet wurde und ist im Besitz folgender einander nicht widersprechenden Belege, welche jeweils von unterschiedlichen Parteien ausgestellt wurden, die voneinander, vom liefernden Unternehmer und vom Abnehmer unabhängig sind:
 
-a)
+a) mindestens zwei Belege nach Absatz 2 Nummer 1 oder
 
-b)
+b) einem Beleg nach Absatz 2 Nummer 1 und einem Beleg nach Absatz 2 Nummer 2, mit dem die Beförderung oder die Versendung in das übrige Gemeinschaftsgebiet bestätigt wird.
 
-2.
+2. Der liefernde Unternehmer ist im Besitz folgender Belege:
 
-a)
+a) einer Gelangensbestätigung (§ 17b Absatz 2 Satz 1 Nummer 2), die der Abnehmer dem liefernden Unternehmer spätestens am zehnten Tag des auf die Lieferung folgenden Monats vorlegt und
 
-b)
+b) folgender einander nicht widersprechenden Belege, welche jeweils von unterschiedlichen Parteien ausgestellt wurden, die voneinander, vom liefernden Unternehmer und vom Abnehmer unabhängig sind:
 
-aa)
+aa) mindestens zwei Belege nach Absatz 2 Nummer 1 oder
 
-bb)
+bb) einem Beleg nach Absatz 2 Nummer 1 und einem Beleg nach Absatz 2 Nummer 2, mit dem die Beförderung oder die Versendung in das übrige Gemeinschaftsgebiet bestätigt wird.
 
 (2) Belege im Sinne des Absatzes 1 Nummer 1 und 2 sind:
 
-1.
+1. Beförderungsbelege (§ 17b Absatz 3 Satz 1 Nummer 3 bis 5) oder Versendungsbelege (§ 17b Absatz 3 Satz 1 Nummer 1 und 2);
 
-2.
+2. folgende sonstige Belege:
 
-a)
+a) eine Versicherungspolice für die Beförderung oder die Versendung des Gegenstands der Lieferung in das übrige Gemeinschaftsgebiet oder Bankunterlagen, die die Bezahlung der Beförderung oder der Versendung des Gegenstands der Lieferung in das übrige Gemeinschaftsgebiet belegen;
 
-b)
+b) ein von einer öffentlicher Stelle (z. B. Notar) ausgestelltes offizielles Dokument, das die Ankunft des Gegenstands der Lieferung im übrigen Gemeinschaftsgebiet bestätigt;
 
-c)
+c) eine Bestätigung eines Lagerinhabers im übrigen Gemeinschaftsgebiet, dass die Lagerung des Gegenstands der Lieferung dort erfolgt.
 
 (3) Das Finanzamt kann eine nach Absatz 1 bestehende Vermutung widerlegen.
 
@@ -247,75 +370,81 @@ c)
 
 (2) Als eindeutig und leicht nachprüfbar nach Absatz 1 gilt insbesondere ein Nachweis, der wie folgt geführt wird:
 
-1.
+1. durch das Doppel der Rechnung (§§ 14 und 14a des Gesetzes) und
 
-2.
+2. durch eine Bestätigung des Abnehmers, dass der Gegenstand der Lieferung in das übrige Gemeinschaftsgebiet gelangt ist (Gelangensbestätigung), die folgende Angaben zu enthalten hat:
 
-a)
+a) den Namen und die Anschrift des Abnehmers,
 
-b)
+b) die Menge des Gegenstands der Lieferung und die handelsübliche Bezeichnung einschließlich der Fahrzeug-Identifikationsnummer bei Fahrzeugen im Sinne des § 1b Absatz 2 des Gesetzes,
 
-c)
+c) im Fall der Beförderung oder Versendung durch den Unternehmer oder im Fall der Versendung durch den Abnehmer den Ort und den Monat des Erhalts des Gegenstands im übrigen Gemeinschaftsgebiet und im Fall der Beförderung des Gegenstands durch den Abnehmer den Ort und den Monat des Endes der Beförderung des Gegenstands im übrigen Gemeinschaftsgebiet,
 
-d)
+d) das Ausstellungsdatum der Bestätigung sowie
 
-e)
+e) die Unterschrift des Abnehmers oder eines von ihm zur Abnahme Beauftragten. Bei einer elektronischen Übermittlung der Gelangensbestätigung ist eine Unterschrift nicht erforderlich, sofern erkennbar ist, dass die elektronische Übermittlung im Verfügungsbereich des Abnehmers oder des Beauftragten begonnen hat.
 
-(3) In folgenden Fällen kann der Unternehmer den Nachweis auch durch folgende andere Belege als die in Absatz 2 Nummer 2 genannte Gelangensbestätigung führen: Der Beleg nach Satz 1 muss bei der Lieferung eines Fahrzeugs im Sinne des § 1b Absatz 2 des Gesetzes zusätzlich dessen Fahrzeug-Identifikationsnummer enthalten. In den Fällen von Satz 1 Nummer 1 gilt Absatz 2 Nummer 2 Satz 2 bis 4 entsprechend. Bestehen in den Fällen des Satzes 1 Nummer 2 begründete Zweifel, dass der Liefergegenstand tatsächlich in das übrige Gemeinschaftsgebiet gelangt ist, hat der Unternehmer den Nachweis nach Absatz 1 oder mit den übrigen Belegen nach den Absätzen 2 oder 3 zu führen.
+Die Gelangensbestätigung kann als Sammelbestätigung ausgestellt werden. In der Sammelbestätigung können Umsätze aus bis zu einem Quartal zusammengefasst werden. Die Gelangensbestätigung kann in jeder die erforderlichen Angaben enthaltenden Form erbracht werden; sie kann auch aus mehreren Dokumenten bestehen, aus denen sich die geforderten Angaben insgesamt ergeben.
 
-1.
+(3) In folgenden Fällen kann der Unternehmer den Nachweis auch durch folgende andere Belege als die in Absatz 2 Nummer 2 genannte Gelangensbestätigung führen:
 
-a)
+1. bei der Versendung des Gegenstands der Lieferung durch den Unternehmer oder Abnehmer:
 
-aa)
+a) durch einen Versendungsbeleg, insbesondere durch
 
-bb)
+aa) einen handelsrechtlichen Frachtbrief, der vom Auftraggeber des Frachtführers unterzeichnet ist und die Unterschrift des Empfängers als Bestätigung des Erhalts des Gegenstands der Lieferung enthält,
 
-cc)
+bb) ein Konnossement oder
 
-b)
+cc) Doppelstücke des Frachtbriefs oder Konnossements,
 
-aa)
+b) durch einen anderen handelsüblichen Beleg als den Belegen nach Buchstabe a, insbesondere mit einer Bescheinigung des beauftragten Spediteurs, der folgende Angaben zu enthalten hat:
 
-bb)
+aa) den Namen und die Anschrift des mit der Beförderung beauftragten Unternehmers sowie das Ausstellungsdatum,
 
-cc)
+bb) den Namen und die Anschrift des liefernden Unternehmers sowie des Auftraggebers der Versendung,
 
-dd)
+cc) die Menge des Gegenstands der Lieferung und dessen handelsübliche Bezeichnung,
 
-ee)
+dd) den Empfänger des Gegenstands der Lieferung und den Bestimmungsort im übrigen Gemeinschaftsgebiet,
 
-ff)
+ee) den Monat, in dem die Beförderung des Gegenstands der Lieferung im übrigen Gemeinschaftsgebiet geendet hat,
 
-gg)
+ff) eine Versicherung des mit der Beförderung beauftragten Unternehmers, dass die Angaben in dem Beleg auf Grund von Geschäftsunterlagen gemacht wurden, die im Gemeinschaftsgebiet nachprüfbar sind, sowie
 
-c)
+gg) die Unterschrift des mit der Beförderung beauftragten Unternehmers.
 
-d)
+Bei einer elektronischen Übermittlung des Belegs an den liefernden Unternehmer ist eine Unterschrift des mit der Beförderung beauftragten Unternehmers nicht erforderlich, sofern erkennbar ist, dass die elektronische Übermittlung im Verfügungsbereich des mit der Beförderung beauftragten Unternehmers begonnen hat,
 
-2.
+c) durch eine schriftliche oder elektronische Auftragserteilung und ein von dem mit der Beförderung Beauftragten erstelltes Protokoll, das den Transport lückenlos bis zur Ablieferung beim Empfänger nachweist, oder
 
-a)
+d) in den Fällen von Postsendungen, in denen eine Belegnachweisführung nach Buchstabe c nicht möglich ist: durch eine Empfangsbescheinigung eines Postdienstleisters über die Entgegennahme der an den Abnehmer adressierten Postsendung und den Nachweis über die Bezahlung der Lieferung;
 
-b)
+2. bei der Versendung des Gegenstands der Lieferung durch den Abnehmer durch einen Nachweis über die Entrichtung der Gegenleistung für die Lieferung des Gegenstands von einem Bankkonto des Abnehmers sowie durch eine Bescheinigung des beauftragten Spediteurs, die folgende Angaben zu enthalten hat:
 
-c)
+a) den Namen und die Anschrift des mit der Beförderung beauftragten Unternehmers sowie das Ausstellungsdatum,
 
-d)
+b) den Namen und die Anschrift des liefernden Unternehmers sowie des Auftraggebers der Versendung,
 
-e)
+c) die Menge des Gegenstands der Lieferung und die handelsübliche Bezeichnung,
 
-f)
+d) den Empfänger des Gegenstands der Lieferung und den Bestimmungsort im übrigen Gemeinschaftsgebiet,
 
-3.
+e) eine Versicherung des mit der Beförderung beauftragten Unternehmers, den Gegenstand der Lieferung an den Bestimmungsort im übrigen Gemeinschaftsgebiet zu befördern, sowie
 
-4.
+f) die Unterschrift des mit der Beförderung beauftragten Unternehmers;
 
-a)
+3. bei der Beförderung im Unionsversandverfahren in das übrige Gemeinschaftsgebiet durch eine Bestätigung der Abgangsstelle über die innergemeinschaftliche Lieferung, die nach Eingang des Beendigungsnachweises für das Versandverfahren erteilt wird, sofern sich daraus die Lieferung in das übrige Gemeinschaftsgebiet ergibt;
 
-b)
+4. bei der Lieferung verbrauchsteuerpflichtiger Waren:
 
-5.
+a) bei der Beförderung verbrauchsteuerpflichtiger Waren unter Steueraussetzung und Verwendung des IT-Verfahrens EMCS (Excise Movement and Control System – EDV-gestütztes Beförderungs- und Kontrollsystem für verbrauchsteuerpflichtige Waren) durch die von der zuständigen Behörde des anderen Mitgliedstaates validierte EMCS-Eingangsmeldung,
+
+b) bei der Beförderung verbrauchsteuerpflichtiger Waren des steuerrechtlich freien Verkehrs durch die dritte Ausfertigung des vereinfachten Begleitdokuments, das dem zuständigen Hauptzollamt für Zwecke der Verbrauchsteuerentlastung vorzulegen ist;
+
+5. bei der Lieferung von Fahrzeugen, die durch den Abnehmer befördert werden und für die eine Zulassung für den Straßenverkehr erforderlich ist, durch einen Nachweis über die Zulassung des Fahrzeugs auf den Erwerber im Bestimmungsmitgliedstaat der Lieferung.
+
+Der Beleg nach Satz 1 muss bei der Lieferung eines Fahrzeugs im Sinne des § 1b Absatz 2 des Gesetzes zusätzlich dessen Fahrzeug-Identifikationsnummer enthalten. In den Fällen von Satz 1 Nummer 1 gilt Absatz 2 Nummer 2 Satz 2 bis 4 entsprechend. Bestehen in den Fällen des Satzes 1 Nummer 2 begründete Zweifel, dass der Liefergegenstand tatsächlich in das übrige Gemeinschaftsgebiet gelangt ist, hat der Unternehmer den Nachweis nach Absatz 1 oder mit den übrigen Belegen nach den Absätzen 2 oder 3 zu führen.
 
 ### § 17c — Nachweis bei innergemeinschaftlichen Lieferungen in Bearbeitungs- oder Verarbeitungsfällen
 
@@ -327,56 +456,55 @@ Ist der Gegenstand der Lieferung vor der Beförderung oder Versendung in das üb
 
 (2) Der Unternehmer hat Folgendes aufzuzeichnen:
 
-1.
+1. den Namen und die Anschrift des Abnehmers,
 
-2.
+2. den Namen und die Anschrift des Beauftragten des Abnehmers bei einer Lieferung, die im Einzelhandel oder in einer für den Einzelhandel gebräuchlichen Art und Weise erfolgt,
 
-3.
+3. den Gewerbezweig oder Beruf des Abnehmers,
 
-4.
+4. die Menge des Gegenstands der Lieferung und dessen handelsübliche Bezeichnung einschließlich der Fahrzeug-Identifikationsnummer bei Fahrzeugen im Sinne des § 1b Absatz 2 des Gesetzes,
 
-5.
+5. den Tag der Lieferung,
 
-6.
+6. das vereinbarte Entgelt oder bei der Besteuerung nach vereinnahmten Entgelten das vereinnahmte Entgelt und den Tag der Vereinnahmung,
 
-7.
+7. die Art und den Umfang einer Bearbeitung oder Verarbeitung vor der Beförderung oder der Versendung in das übrige Gemeinschaftsgebiet (§ 6a Absatz 1 Satz 2 des Gesetzes),
 
-8.
+8. die Beförderung oder Versendung in das übrige Gemeinschaftsgebiet sowie
 
-9.
+9. den Bestimmungsort im übrigen Gemeinschaftsgebiet.
 
 (3) In den einer Lieferung gleichgestellten Verbringungsfällen (§ 6a Absatz 2 des Gesetzes) hat der Unternehmer Folgendes aufzuzeichnen:
 
-1.
+1. die Menge des verbrachten Gegenstands und seine handelsübliche Bezeichnung einschließlich der Fahrzeug-Identifikationsnummer bei Fahrzeugen im Sinne des § 1b Absatz 2 des Gesetzes,
 
-2.
+2. die Anschrift und die Umsatzsteuer-Identifikationsnummer des im anderen Mitgliedstaat belegenen Unternehmensteils,
 
-3.
+3. den Tag des Verbringens sowie
 
-4.
+4. die Bemessungsgrundlage nach § 10 Absatz 4 Satz 1 Nummer 1 des Gesetzes.
 
 (4) Werden neue Fahrzeuge an Abnehmer ohne Umsatzsteuer-Identifikationsnummer in das übrige Gemeinschaftsgebiet geliefert, hat der Unternehmer Folgendes aufzuzeichnen:
 
-1.
+1. den Namen und die Anschrift des Erwerbers,
 
-2.
+2. die handelsübliche Bezeichnung des gelieferten Fahrzeugs einschließlich der Fahrzeug-Identifikationsnummer,
 
-3.
+3. den Tag der Lieferung,
 
-4.
+4. das vereinbarte Entgelt oder bei der Besteuerung nach vereinnahmten Entgelten das vereinnahmte Entgelt und den Tag der Vereinnahmung,
 
-5.
+5. die in § 1b Absatz 2 und 3 des Gesetzes genannten Merkmale,
 
-6.
+6. die Beförderung oder Versendung in das übrige Gemeinschaftsgebiet sowie
 
-7.
+7. den Bestimmungsort im übrigen Gemeinschaftsgebiet.
 
 ## -: Zu § 4 Nr. 2 und § 8 des Gesetzes
 
-### § 18 — Buchmäßiger Nachweis bei Umsätzen für die Seeschiffahrt
-und für die Luftfahrt
+### § 18 — Buchmäßiger Nachweis bei Umsätzen für die Seeschifffahrt und für die Luftfahrt
 
-Bei Umsätzen für die Seeschiffahrt und für die Luftfahrt (§ 8 des Gesetzes) ist § 13 Abs. 1 und 2 Nr. 1 bis 4 entsprechend anzuwenden. Zusätzlich soll der Unternehmer aufzeichnen, für welchen Zweck der Gegenstand der Lieferung oder die sonstige Leistung bestimmt ist.
+Bei Umsätzen für die Seeschifffahrt und für die Luftfahrt (§ 8 des Gesetzes) ist § 13 Abs. 1 und 2 Nr. 1 bis 4 entsprechend anzuwenden. Zusätzlich soll der Unternehmer aufzeichnen, für welchen Zweck der Gegenstand der Lieferung oder die sonstige Leistung bestimmt ist.
 
 ## -: Zu § 4 Nr. 3 des Gesetzes
 
@@ -396,9 +524,9 @@ Bei Umsätzen für die Seeschiffahrt und für die Luftfahrt (§ 8 des Gesetzes) 
 
 Bei einer Leistung, die sich auf einen Gegenstand der Ausfuhr, auf einen Gegenstand der Einfuhr in das Gebiet eines Mitgliedstaates der Europäischen Union oder auf einen eingeführten Gegenstand bezieht, der im externen Versandverfahren in das Drittlandsgebiet befördert wird (§ 4 Nr. 3 Satz 1 Buchstabe a des Gesetzes), ist § 13 Abs. 1 und Abs. 2 Nr. 1 bis 4 entsprechend anzuwenden. Zusätzlich soll der Unternehmer aufzeichnen:
 
-1.
+1. bei einer Leistung, die sich auf einen Gegenstand der Ausfuhr bezieht oder auf einen eingeführten Gegenstand bezieht, der im externen Versandverfahren in das Drittlandsgebiet befördert wird, dass der Gegenstand ausgeführt oder wiederausgeführt worden ist;
 
-2.
+2. bei einer Leistung, die sich auf einen Gegenstand der Einfuhr in das Gebiet eines Mitgliedstaates der Europäischen Union bezieht, dass die Kosten für die Leistung in der Bemessungsgrundlage für die Einfuhr enthalten sind.
 
 ## -: Zu § 4 Nr. 5 des Gesetzes
 
@@ -408,13 +536,13 @@ Bei einer Leistung, die sich auf einen Gegenstand der Ausfuhr, auf einen Gegenst
 
 (2) Der Unternehmer soll regelmäßig folgendes aufzeichnen:
 
-1.
+1. die Vermittlung und den vermittelten Umsatz;
 
-2.
+2. den Tag der Vermittlung;
 
-3.
+3. den Namen und die Anschrift des Unternehmers, der den vermittelten Umsatz ausgeführt hat;
 
-4.
+4. das für die Vermittlung vereinbarte Entgelt oder bei der Besteuerung nach vereinnahmten Entgelten das für die Vermittlung vereinnahmte Entgelt und den Tag der Vereinnahmung.
 
 ## -: Zu § 4 Nr. 18 des Gesetzes
 
@@ -430,17 +558,17 @@ Bei einer Leistung, die sich auf einen Gegenstand der Ausfuhr, auf einen Gegenst
 
 (3) Die Voraussetzungen für die Steuervergütung sind im Geltungsbereich des Gesetzes buchmäßig nachzuweisen. Regelmäßig sollen aufgezeichnet werden:
 
-1.
+1. die handelsübliche Bezeichnung und die Menge des ausgeführten Gegenstands;
 
-2.
+2. der Name und die Anschrift des Lieferers;
 
-3.
+3. der Name und die Anschrift des Empfängers;
 
-4.
+4. der Verwendungszweck im Drittlandsgebiet;
 
-5.
+5. der Tag der Ausfuhr des Gegenstands;
 
-6.
+6. die mit dem Kaufpreis für die Lieferung des Gegenstands bezahlte Steuer oder die für die Einfuhr oder den innergemeinschaftlichen Erwerb des Gegenstands entrichtete Steuer.
 
 ## -: Zu § 10 Abs. 6 des Gesetzes
 
@@ -462,13 +590,15 @@ Als Leistungen aus der Tätigkeit als Schausteller gelten Schaustellungen, Musik
 
 ### § 30a — Steuerschuldnerschaft bei unfreien Versendungen
 
-Lässt ein Absender einen Gegenstand durch einen im Ausland ansässigen Frachtführer oder Verfrachter unfrei zum Empfänger der Frachtsendung befördern oder eine solche Beförderung durch einen im Ausland ansässigen Spediteur unfrei besorgen, ist der Empfänger der Frachtsendung an Stelle des Leistungsempfängers Steuerschuldner nach § 13b Absatz 5 des Gesetzes, wenn Dies gilt auch, wenn die Leistung für den nichtunternehmerischen Bereich bezogen wird.
+Lässt ein Absender einen Gegenstand durch einen im Ausland ansässigen Frachtführer oder Verfrachter unfrei zum Empfänger der Frachtsendung befördern oder eine solche Beförderung durch einen im Ausland ansässigen Spediteur unfrei besorgen, ist der Empfänger der Frachtsendung an Stelle des Leistungsempfängers Steuerschuldner nach § 13b Absatz 5 des Gesetzes, wenn
 
-1.
+1. er ein Unternehmer oder eine juristische Person des öffentlichen Rechts ist,
 
-2.
+2. er die Entrichtung des Entgelts für die Beförderung oder für ihre Besorgung übernommen hat und
 
-3.
+3. aus der Rechnung über die Beförderung oder ihre Besorgung auch die in Nummer 2 bezeichnete Voraussetzung zu ersehen ist.
+
+Dies gilt auch, wenn die Leistung für den nichtunternehmerischen Bereich bezogen wird.
 
 ## -: Zu § 14 des Gesetzes
 
@@ -482,42 +612,47 @@ Lässt ein Absender einen Gegenstand durch einen im Ausland ansässigen Frachtf�
 
 (4) Als Zeitpunkt der Lieferung oder sonstigen Leistung (§ 14 Abs. 4 Satz 1 Nr. 6 des Gesetzes) kann der Kalendermonat angegeben werden, in dem die Leistung ausgeführt wird.
 
-(5) Eine Rechnung kann berichtigt werden, wenn Es müssen nur die fehlenden oder unzutreffenden Angaben durch ein Dokument, das spezifisch und eindeutig auf die Rechnung bezogen ist, übermittelt werden. Es gelten die gleichen Anforderungen an Form und Inhalt wie in § 14 des Gesetzes.
+(5) Eine Rechnung kann berichtigt werden, wenn
 
-a)
+a) sie nicht alle Angaben nach § 14 Abs. 4 oder § 14a des Gesetzes enthält oder
 
-b)
+b) Angaben in der Rechnung unzutreffend sind.
 
-### § 32 — Rechnungen über Umsätze, die verschiedenen Steuersätzen
-unterliegen
+Es müssen nur die fehlenden oder unzutreffenden Angaben durch ein Dokument, das spezifisch und eindeutig auf die Rechnung bezogen ist, übermittelt werden. Es gelten die gleichen Anforderungen an Form und Inhalt wie in § 14 des Gesetzes.
+
+### § 32 — Rechnungen über Umsätze, die verschiedenen Steuersätzen unterliegen
 
 Wird in einer Rechnung über Lieferungen oder sonstige Leistungen, die verschiedenen Steuersätzen unterliegen, der Steuerbetrag durch Maschinen automatisch ermittelt und durch diese in der Rechnung angegeben, ist der Ausweis des Steuerbetrages in einer Summe zulässig, wenn für die einzelnen Posten der Rechnung der Steuersatz angegeben wird.
 
 ### § 33 — Rechnungen über Kleinbeträge
 
-Eine Rechnung, deren Gesamtbetrag 250 Euro nicht übersteigt, muss mindestens folgende Angaben enthalten: Die §§ 31 und 32 sind entsprechend anzuwenden. Die Sätze 1 und 2 gelten nicht für Rechnungen über Leistungen im Sinne der §§ 3c, 6a und 13b des Gesetzes. Eine Rechnung nach Satz 1 kann abweichend von § 14 Absatz 2 Satz 2 des Gesetzes immer als sonstige Rechnung im Sinne von § 14 Absatz 1 Satz 4 des Gesetzes übermittelt werden.
+Eine Rechnung, deren Gesamtbetrag 250 Euro nicht übersteigt, muss mindestens folgende Angaben enthalten:
 
-1.
+1. den vollständigen Namen und die vollständige Anschrift des leistenden Unternehmers,
 
-2.
+2. das Ausstellungsdatum,
 
-3.
+3. die Menge und die Art der gelieferten Gegenstände oder den Umfang und die Art der sonstigen Leistung und
 
-4.
+4. das Entgelt und den darauf entfallenden Steuerbetrag für die Lieferung oder sonstige Leistung in einer Summe sowie den anzuwendenden Steuersatz oder im Fall einer Steuerbefreiung einen Hinweis darauf, dass für die Lieferung oder sonstige Leistung eine Steuerbefreiung gilt.
+
+Die §§ 31 und 32 sind entsprechend anzuwenden. Die Sätze 1 und 2 gelten nicht für Rechnungen über Leistungen im Sinne der §§ 3c, 6a und 13b des Gesetzes. Eine Rechnung nach Satz 1 kann abweichend von § 14 Absatz 2 Satz 2 des Gesetzes immer als sonstige Rechnung im Sinne von § 14 Absatz 1 Satz 4 des Gesetzes übermittelt werden.
 
 ### § 34 — Fahrausweise als Rechnungen
 
-(1) Fahrausweise, die für die Beförderung von Personen ausgegeben werden, gelten als Rechnungen im Sinne des § 14 des Gesetzes, wenn sie mindestens die folgenden Angaben enthalten: Eine Rechnung nach Satz 1 kann abweichend von § 14 Absatz 2 Satz 2 des Gesetzes immer als sonstige Rechnung im Sinne von § 14 Absatz 1 Satz 4 des Gesetzes übermittelt werden.
+(1) Fahrausweise, die für die Beförderung von Personen ausgegeben werden, gelten als Rechnungen im Sinne des § 14 des Gesetzes, wenn sie mindestens die folgenden Angaben enthalten:
 
-1.
+1. den vollständigen Namen und die vollständige Anschrift des Unternehmers, der die Beförderungsleistung ausführt. § 31 Abs. 2 ist entsprechend anzuwenden
 
-2.
+2. das Ausstellungsdatum
 
-3.
+3. das Entgelt und den darauf entfallenden Steuerbetrag in einer Summe
 
-4.
+4. den anzuwendenden Steuersatz, wenn die Beförderungsleistung nicht dem ermäßigten Steuersatz nach § 12 Abs. 2 Nr. 10 des Gesetzes unterliegt und
 
-5.
+5. im Fall der Anwendung des § 26 Abs. 3 des Gesetzes einen Hinweis auf die grenzüberschreitende Beförderung von Personen im Luftverkehr.
+
+Eine Rechnung nach Satz 1 kann abweichend von § 14 Absatz 2 Satz 2 des Gesetzes immer als sonstige Rechnung im Sinne von § 14 Absatz 1 Satz 4 des Gesetzes übermittelt werden.
 
 (2) Fahrausweise für eine grenzüberschreitende Beförderung im Personenverkehr und im internationalen Eisenbahn-Personenverkehr gelten nur dann als Rechnung im Sinne des § 14 des Gesetzes, wenn eine Bescheinigung des Beförderungsunternehmers oder seines Beauftragten darüber vorliegt, welcher Anteil des Beförderungspreises auf die Strecke im Inland entfällt. In der Bescheinigung ist der Steuersatz anzugeben, der auf den auf das Inland entfallenden Teil der Beförderungsleistung anzuwenden ist.
 
@@ -525,19 +660,21 @@ Eine Rechnung, deren Gesamtbetrag 250 Euro nicht übersteigt, muss mindestens fo
 
 ### § 34a — Rechnungen von Kleinunternehmern
 
-Eine Rechnung über Umsätze, die nach § 19 Absatz 1 des Gesetzes steuerfrei sind, muss mindestens folgende Angaben enthalten: Die §§ 33 und 34 bleiben unberührt. § 31 gilt entsprechend. Eine Rechnung nach Satz 1 kann abweichend von § 14 Absatz 2 Satz 2 des Gesetzes immer als sonstige Rechnung im Sinne von § 14 Absatz 1 Satz 4 des Gesetzes übermittelt werden.
+Eine Rechnung über Umsätze, die nach § 19 Absatz 1 des Gesetzes steuerfrei sind, muss mindestens folgende Angaben enthalten:
 
-1.
+1. den vollständigen Namen und die vollständige Anschrift des leistenden Unternehmers und des Leistungsempfängers,
 
-2.
+2. die dem leistenden Unternehmer vom Finanzamt erteilte Steuernummer oder die ihm vom Bundeszentralamt für Steuern erteilte Umsatzsteuer-Identifikationsnummer oder Kleinunternehmer-Identifikationsnummer,
 
-3.
+3. das Ausstellungsdatum,
 
-4.
+4. die Menge und die Art (handelsübliche Bezeichnung) der gelieferten Gegenstände oder den Umfang und die Art der sonstigen Leistung,
 
-5.
+5. das Entgelt für die Lieferung oder sonstige Leistung in einer Summe mit einem Hinweis darauf, dass für die Lieferung oder sonstige Leistung die Steuerbefreiung für Kleinunternehmer gilt (§ 19 des Gesetzes) und
 
-6.
+6. in den Fällen der Ausstellung der Rechnung durch den Leistungsempfänger oder durch einen von ihm beauftragten Dritten gemäß § 14 Absatz 2 Satz 5 des Gesetzes die Angabe „Gutschrift“.
+
+Die §§ 33 und 34 bleiben unberührt. § 31 gilt entsprechend. Eine Rechnung nach Satz 1 kann abweichend von § 14 Absatz 2 Satz 2 des Gesetzes immer als sonstige Rechnung im Sinne von § 14 Absatz 1 Satz 4 des Gesetzes übermittelt werden.
 
 ## -: Zu § 15 des Gesetzes
 
@@ -553,11 +690,11 @@ Eine Rechnung über Umsätze, die nach § 19 Absatz 1 des Gesetzes steuerfrei si
 
 (1) Lässt ein Absender einen Gegenstand durch einen Frachtführer oder Verfrachter unfrei zu einem Dritten befördern oder eine solche Beförderung durch einen Spediteur unfrei besorgen, so ist für den Vorsteuerabzug der Empfänger der Frachtsendung als Auftraggeber dieser Leistungen anzusehen. Der Absender darf die Steuer für diese Leistungen nicht als Vorsteuer abziehen. Der Empfänger der Frachtsendung kann diese Steuer unter folgenden Voraussetzungen abziehen:
 
-1.
+1. Er muss im Übrigen hinsichtlich der Beförderung oder ihrer Besorgung zum Abzug der Steuer berechtigt sein (§ 15 Abs. 1 Satz 1 Nr. 1 des Gesetzes).
 
-2.
+2. Er muss die Entrichtung des Entgelts zuzüglich der Steuer für die Beförderung oder für ihre Besorgung übernommen haben.
 
-3.
+3. Die in Nummer 2 bezeichnete Voraussetzung muss aus der Rechnung über die Beförderung oder ihre Besorgung zu ersehen sein. Die Rechnung ist vom Empfänger der Frachtsendung aufzubewahren.
 
 (2) Die Vorschriften des § 22 des Gesetzes sowie des § 35 Abs. 1 und § 63 dieser Verordnung gelten für den Empfänger der Frachtsendung entsprechend.
 
@@ -567,21 +704,21 @@ Eine Rechnung über Umsätze, die nach § 19 Absatz 1 des Gesetzes steuerfrei si
 
 Die den folgenden steuerfreien Umsätzen zuzuordnenden Vorsteuerbeträge sind nur dann vom Vorsteuerabzug ausgeschlossen, wenn sie diesen Umsätzen ausschließlich zuzuordnen sind:
 
-1.
+1. Umsätze von Geldforderungen, denen zum Vorsteuerabzug berechtigende Umsätze des Unternehmers zugrunde liegen;
 
-2.
+2. Umsätze von Wechseln, die der Unternehmer von einem Leistungsempfänger erhalten hat, weil er den Leistenden als Bürge oder Garantiegeber befriedigt. Das gilt nicht, wenn die Vorsteuern, die dem Umsatz dieses Leistenden zuzuordnen sind, vom Vorsteuerabzug ausgeschlossen sind;
 
-3.
+3. sonstige Leistungen, die im Austausch von gesetzlichen Zahlungsmitteln bestehen, Lieferungen von im Inland gültigen amtlichen Wertzeichen sowie Einlagen bei Kreditinstituten, wenn diese Umsätze als Hilfsumsätze anzusehen sind.
 
 ## -: Zu § 15a des Gesetzes
 
 ### § 44 — Vereinfachungen bei der Berichtigung des Vorsteuerabzugs
 
-(1) Eine Berichtigung des Vorsteuerabzugs nach § 15a des Gesetzes entfällt, wenn die auf die Anschaffungs- oder Herstellungskosten eines Wirtschaftsguts entfallende Vorsteuer 1 000 Euro nicht übersteigt.
+(1) Eine Berichtigung des Vorsteuerabzugs nach § 15a des Gesetzes entfällt, wenn die auf die Anschaffungs- oder Herstellungskosten eines Wirtschaftsguts entfallende Vorsteuer 1 000 Euro nicht übersteigt.
 
-(2) Haben sich bei einem Wirtschaftsgut in einem Kalenderjahr die für den ursprünglichen Vorsteuerabzug maßgebenden Verhältnisse um weniger als zehn Prozentpunkte geändert, entfällt bei diesem Wirtschaftsgut für dieses Kalenderjahr die Berichtigung des Vorsteuerabzugs. Das gilt nicht, wenn der Betrag, um den der Vorsteuerabzug für dieses Kalenderjahr zu berichtigen ist, 1 000 Euro übersteigt.
+(2) Haben sich bei einem Wirtschaftsgut in einem Kalenderjahr die für den ursprünglichen Vorsteuerabzug maßgebenden Verhältnisse um weniger als zehn Prozentpunkte geändert, entfällt bei diesem Wirtschaftsgut für dieses Kalenderjahr die Berichtigung des Vorsteuerabzugs. Das gilt nicht, wenn der Betrag, um den der Vorsteuerabzug für dieses Kalenderjahr zu berichtigen ist, 1 000 Euro übersteigt.
 
-(3) Übersteigt der Betrag, um den der Vorsteuerabzug bei einem Wirtschaftsgut für das Kalenderjahr zu berichtigen ist, nicht 6 000 Euro, so ist die Berichtigung des Vorsteuerabzugs nach § 15a des Gesetzes abweichend von § 18 Abs. 1 und 2 des Gesetzes erst im Rahmen der Steuerfestsetzung für den Besteuerungszeitraum durchzuführen, in dem sich die für den ursprünglichen Vorsteuerabzug maßgebenden Verhältnisse geändert haben. Wird das Wirtschaftsgut während des maßgeblichen Berichtigungszeitraums veräußert oder nach § 3 Abs. 1b des Gesetzes geliefert, so ist die Berichtigung des Vorsteuerabzugs für das Kalenderjahr der Lieferung und die folgenden Kalenderjahre des Berichtigungszeitraums abweichend von Satz 1 bereits bei der Berechnung der Steuer für den Voranmeldungszeitraum (§ 18 Abs. 1 und 2 des Gesetzes) durchzuführen, in dem die Lieferung stattgefunden hat.
+(3) Übersteigt der Betrag, um den der Vorsteuerabzug bei einem Wirtschaftsgut für das Kalenderjahr zu berichtigen ist, nicht 6 000 Euro, so ist die Berichtigung des Vorsteuerabzugs nach § 15a des Gesetzes abweichend von § 18 Abs. 1 und 2 des Gesetzes erst im Rahmen der Steuerfestsetzung für den Besteuerungszeitraum durchzuführen, in dem sich die für den ursprünglichen Vorsteuerabzug maßgebenden Verhältnisse geändert haben. Wird das Wirtschaftsgut während des maßgeblichen Berichtigungszeitraums veräußert oder nach § 3 Abs. 1b des Gesetzes geliefert, so ist die Berichtigung des Vorsteuerabzugs für das Kalenderjahr der Lieferung und die folgenden Kalenderjahre des Berichtigungszeitraums abweichend von Satz 1 bereits bei der Berechnung der Steuer für den Voranmeldungszeitraum (§ 18 Abs. 1 und 2 des Gesetzes) durchzuführen, in dem die Lieferung stattgefunden hat.
 
 (4) Die Absätze 1 bis 3 sind bei einer Berichtigung der auf nachträgliche Anschaffungs- oder Herstellungskosten und auf die in § 15a Abs. 3 und 4 des Gesetzes bezeichneten Leistungen entfallenden Vorsteuerbeträge entsprechend anzuwenden.
 
@@ -615,16 +752,15 @@ Das Finanzamt hat dem Unternehmer auf Antrag die Fristen für die Übermittlung 
 
 ## -: Verzicht auf die Steuererhebung
 
-### § 49 — Verzicht auf die Steuererhebung im Börsenhandel mit
-Edelmetallen
+### § 49 — Verzicht auf die Steuererhebung im Börsenhandel mit Edelmetallen
 
 Auf die Erhebung der Steuer für die Lieferungen von Gold, Silber und Platin sowie für die sonstigen Leistungen im Geschäft mit diesen Edelmetallen wird verzichtet, wenn
 
-1.
+1. die Umsätze zwischen Unternehmern ausgeführt werden, die an einer Wertpapierbörse im Inland mit dem Recht zur Teilnahme am Handel zugelassen sind,
 
-2.
+2. die bezeichneten Edelmetalle zum Handel an einer Wertpapierbörse im Inland zugelassen sind und
 
-3.
+3. keine Rechnungen mit gesondertem Ausweis der Steuer erteilt werden.
 
 ### § 50
 
@@ -664,24 +800,25 @@ Auf die Erhebung der Steuer für die Lieferungen von Gold, Silber und Platin sow
 
 (weggefallen)
 
-## -: Vergütung der Vorsteuerbeträge in einem
-besonderen Verfahren
+## -: Vergütung der Vorsteuerbeträge in einem besonderen Verfahren
 
 ### § 59 — Vergütungsberechtigte Unternehmer
 
-Die Vergütung der abziehbaren Vorsteuerbeträge (§ 15 des Gesetzes) an im Ausland ansässige Unternehmer ist abweichend von den §§ 16 und 18 Abs. 1 bis 4 des Gesetzes nach den §§ 60 bis 61a durchzuführen, wenn der Unternehmer im Vergütungszeitraum Ein im Ausland ansässiger Unternehmer im Sinne des Satzes 1 ist ein Unternehmer, der im Inland, auf der Insel Helgoland und in einem der in § 1 Absatz 3 des Gesetzes bezeichneten Gebiete weder einen Wohnsitz, seinen gewöhnlichen Aufenthalt, seinen Sitz, seine Geschäftsleitung noch eine Betriebsstätte hat, von der aus im Inland steuerbare Umsätze ausgeführt werden; ein im Ausland ansässiger Unternehmer ist auch ein Unternehmer, der ausschließlich einen Wohnsitz oder seinen gewöhnlichen Aufenthalt im Inland, aber im Ausland seinen Sitz, seine Geschäftsleitung oder eine Betriebsstätte hat, von der aus Umsätze ausgeführt werden. Maßgebend für die Ansässigkeit ist der jeweilige Vergütungszeitraum im Sinne des § 60, für den der Unternehmer eine Vergütung beantragt.
+Die Vergütung der abziehbaren Vorsteuerbeträge (§ 15 des Gesetzes) an im Ausland ansässige Unternehmer ist abweichend von den §§ 16 und 18 Abs. 1 bis 4 des Gesetzes nach den §§ 60 bis 61a durchzuführen, wenn der Unternehmer im Vergütungszeitraum
 
-1.
+1. im Inland keine Umsätze im Sinne des § 1 Abs. 1 Nr. 1 und 5 des Gesetzes oder nur steuerfreie Umsätze im Sinne des § 4 Nr. 3 des Gesetzes ausgeführt hat,
 
-2.
+2. nur Umsätze ausgeführt hat, für die der Leistungsempfänger die Steuer schuldet (§ 13b des Gesetzes) oder die der Beförderungseinzelbesteuerung (§ 16 Abs. 5 und § 18 Abs. 5 des Gesetzes) unterlegen haben,
 
-3.
+3. im Inland nur innergemeinschaftliche Erwerbe und daran anschließende Lieferungen im Sinne des § 25b Abs. 2 des Gesetzes ausgeführt hat
 
-4.
+4. im Inland als Steuerschuldner vor dem 1. Juli 2021 nur Umsätze im Sinne des § 3a Absatz 5 des Gesetzes erbracht und von dem Wahlrecht nach § 18 Absatz 4c des Gesetzes Gebrauch gemacht hat oder diese Umsätze in einem anderen Mitgliedstaat erklärt sowie die darauf entfallende Steuer entrichtet hat oder nach dem 30. Juni 2021 nur sonstige Leistungen an Empfänger nach § 3a Absatz 5 Satz 1 des Gesetzes erbracht und von dem Wahlrecht nach § 18i des Gesetzes Gebrauch gemacht hat,
 
-5.
+5. im Inland als Steuerschuldner vor dem 1. Juli 2021 nur Umsätze im Sinne des § 3a Absatz 5 des Gesetzes erbracht und von dem Wahlrecht nach § 18 Absatz 4e des Gesetzes Gebrauch gemacht hat oder nach dem 30. Juni 2021 nur Lieferungen nach § 3 Absatz 3a Satz 1 des Gesetzes innerhalb eines Mitgliedstaates, innergemeinschaftliche Fernverkäufe nach § 3c Absatz 1 Satz 2 und 3 des Gesetzes sowie sonstige Leistungen an Empfänger nach § 3a Absatz 5 Satz 1 des Gesetzes erbracht und von dem Wahlrecht nach § 18j des Gesetzes Gebrauch gemacht hat oder
 
-6.
+6. im Inland als Steuerschuldner nur Fernverkäufe nach § 3 Absatz 3a Satz 2 und § 3c Absatz 2 und 3 des Gesetzes erbracht und von dem Wahlrecht nach § 18k des Gesetzes Gebrauch gemacht hat.
+
+Ein im Ausland ansässiger Unternehmer im Sinne des Satzes 1 ist ein Unternehmer, der im Inland, auf der Insel Helgoland und in einem der in § 1 Absatz 3 des Gesetzes bezeichneten Gebiete weder einen Wohnsitz, seinen gewöhnlichen Aufenthalt, seinen Sitz, seine Geschäftsleitung noch eine Betriebsstätte hat, von der aus im Inland steuerbare Umsätze ausgeführt werden; ein im Ausland ansässiger Unternehmer ist auch ein Unternehmer, der ausschließlich einen Wohnsitz oder seinen gewöhnlichen Aufenthalt im Inland, aber im Ausland seinen Sitz, seine Geschäftsleitung oder eine Betriebsstätte hat, von der aus Umsätze ausgeführt werden. Maßgebend für die Ansässigkeit ist der jeweilige Vergütungszeitraum im Sinne des § 60, für den der Unternehmer eine Vergütung beantragt.
 
 > (+++ § 59: Zur Anwendung vgl. § 74a +++)
 
@@ -693,11 +830,11 @@ Vergütungszeitraum ist nach Wahl des Unternehmers ein Zeitraum von mindestens d
 
 (1) Der im übrigen Gemeinschaftsgebiet ansässige Unternehmer hat den Vergütungsantrag nach amtlich vorgeschriebenem Datensatz über die amtlich bestimmte Schnittstelle über das in dem Mitgliedstaat, in dem der Unternehmer ansässig ist, eingerichtete elektronische Portal dem Bundeszentralamt für Steuern zu übermitteln. Der Vergütungsantrag gilt nur dann als vorgelegt, wenn der Unternehmer
 
-1.
+1. alle Angaben gemacht hat, die in den Artikeln 8 und 9 Absatz 1 der Richtlinie 2008/9/EG des Rates vom 12. Februar 2008 zur Regelung der Erstattung der Mehrwertsteuer gemäß der Richtlinie 2006/112/EG an nicht im Mitgliedstaat der Erstattung, sondern in einem anderen Mitgliedstaat ansässige Steuerpflichtige (ABl. L 44 vom 20.2.2008, S. 23), die durch die Richtlinie 2010/66/EU (ABl. L 275 vom 20.10.2010, S. 1) geändert worden ist, in der jeweils geltenden Fassung gefordert werden, sowie
 
-2.
+2. eine Beschreibung seiner Geschäftstätigkeit anhand harmonisierter Codes vorgenommen hat, die gemäß Artikel 34a Absatz 3 Unterabsatz 2 der Verordnung (EG) Nr. 1798/2003 des Rates vom 7. Oktober 2003 über die Zusammenarbeit der Verwaltungsbehörden auf dem Gebiet der Mehrwertsteuer und zur Aufhebung der Verordnung (EWG) Nr. 218/92 (ABl. L 264 vom 15.10.2003, S. 1), die zuletzt durch die Verordnung (EU) Nr. 904/2010 (ABl. L 268 vom 12.10.2010, S. 1) geändert worden ist, in der jeweils geltenden Fassung bestimmt werden.
 
-(2) Die Vergütung ist binnen neun Monaten nach Ablauf des Kalenderjahres, in dem der Vergütungsanspruch entstanden ist, zu beantragen. Der Unternehmer hat die Vergütung selbst zu berechnen. Dem Vergütungsantrag sind die Rechnungen und Einfuhrbelege auf elektronischem Weg vollständig beizufügen, wenn das Entgelt für den Umsatz oder die Einfuhr mindestens 1 000 Euro, bei Rechnungen über den Bezug von Kraftstoffen mindestens 250 Euro beträgt. Bei begründeten Zweifeln an dem Recht auf Vorsteuerabzug in der beantragten Höhe kann das Bundeszentralamt für Steuern verlangen, dass die Vorsteuerbeträge durch Vorlage von Rechnungen und Einfuhrbelegen im Original nachgewiesen werden.
+(2) Die Vergütung ist binnen neun Monaten nach Ablauf des Kalenderjahres, in dem der Vergütungsanspruch entstanden ist, zu beantragen. Der Unternehmer hat die Vergütung selbst zu berechnen. Dem Vergütungsantrag sind die Rechnungen und Einfuhrbelege auf elektronischem Weg vollständig beizufügen, wenn das Entgelt für den Umsatz oder die Einfuhr mindestens 1 000 Euro, bei Rechnungen über den Bezug von Kraftstoffen mindestens 250 Euro beträgt. Bei begründeten Zweifeln an dem Recht auf Vorsteuerabzug in der beantragten Höhe kann das Bundeszentralamt für Steuern verlangen, dass die Vorsteuerbeträge durch Vorlage von Rechnungen und Einfuhrbelegen im Original nachgewiesen werden.
 
 (3) Die beantragte Vergütung muss mindestens 400 Euro betragen. Das gilt nicht, wenn der Vergütungszeitraum das Kalenderjahr oder der letzte Zeitraum des Kalenderjahres ist. Für diese Vergütungszeiträume muss die beantragte Vergütung mindestens 50 Euro betragen.
 
@@ -713,20 +850,21 @@ Vergütungszeitraum ist nach Wahl des Unternehmers ein Zeitraum von mindestens d
 
 (1) Der nicht im Gemeinschaftsgebiet ansässige Unternehmer hat den Vergütungsantrag nach amtlich vorgeschriebenem Datensatz über die amtlich bestimmte Schnittstelle an das Bundeszentralamt für Steuern zu übermitteln. Auf Antrag kann das Bundeszentralamt für Steuern zur Vermeidung von unbilligen Härten auf eine elektronische Übermittlung verzichten. In diesem Fall hat der nicht im Gemeinschaftsgebiet ansässige Unternehmer die Vergütung nach amtlich vorgeschriebenem Vordruck beim Bundeszentralamt für Steuern zu beantragen und den Vergütungsantrag eigenhändig zu unterschreiben. Der Bescheid über die Vergütung von Vorsteuerbeträgen ist durch Bereitstellung zum Datenabruf nach § 122a in Verbindung mit § 87a Absatz 8 der Abgabenordnung bekannt zu geben. Abweichend von § 122a Absatz 2 der Abgabenordnung kann das Bundeszentralamt für Steuern nur zur Vermeidung von unbilligen Härten einem Antrag auf einmalige postalischer Bekanntgabe nach § 122a Absatz 2 der Abgabenordnung entsprechen und den Bescheid, bis zum Widerruf des Antrags, postalisch bekannt geben.
 
-(2) Die Vergütung ist binnen sechs Monaten nach Ablauf des Kalenderjahres, in dem der Vergütungsanspruch entstanden ist, zu beantragen. Der Unternehmer hat die Vergütung selbst zu berechnen. In dem Antrag sind die Vorsteuerbeträge, deren Vergütung beantragt wird, im Einzelnen aufzuführen (Einzelaufstellung). Die Vorsteuerbeträge sind nachzuweisen, wenn der Gesamtbetrag der Rechnung oder des Einfuhrbeleges 250 Euro übersteigt. Das Bundeszentralamt für Steuern kann verlangen, dass die Vorsteuerbeträge durch Vorlage von Rechnungen und Einfuhrbelegen im Original nachgewiesen werden. In diesem Fall gilt der in Satz 4 genannte Schwellenwert nicht.
+(2) Die Vergütung ist binnen sechs Monaten nach Ablauf des Kalenderjahres, in dem der Vergütungsanspruch entstanden ist, zu beantragen. Der Unternehmer hat die Vergütung selbst zu berechnen. In dem Antrag sind die Vorsteuerbeträge, deren Vergütung beantragt wird, im Einzelnen aufzuführen (Einzelaufstellung). Die Vorsteuerbeträge sind
 
-1.
+1. durch Hochladen der Rechnungen und Einfuhrbelege im Online-Portal des Bundeszentralamts für Steuern oder
 
-2.
+2. in Ausnahmefällen durch Vorlage der Rechnungen und Einfuhrbelege auf einem Speichermedium
 
-(3) Die beantragte Vergütung muss mindestens 1 000 Euro betragen. Das gilt nicht, wenn der Vergütungszeitraum das Kalenderjahr oder der letzte Zeitraum des Kalenderjahres ist. Für diese Vergütungszeiträume muss die beantragte Vergütung mindestens 500 Euro betragen.
+nachzuweisen, wenn der Gesamtbetrag der Rechnung oder des Einfuhrbeleges 250 Euro übersteigt. Das Bundeszentralamt für Steuern kann verlangen, dass die Vorsteuerbeträge durch Vorlage von Rechnungen und Einfuhrbelegen im Original nachgewiesen werden. In diesem Fall gilt der in Satz 4 genannte Schwellenwert nicht.
+
+(3) Die beantragte Vergütung muss mindestens 1 000 Euro betragen. Das gilt nicht, wenn der Vergütungszeitraum das Kalenderjahr oder der letzte Zeitraum des Kalenderjahres ist. Für diese Vergütungszeiträume muss die beantragte Vergütung mindestens 500 Euro betragen.
 
 (4) Der Unternehmer muss der zuständigen Finanzbehörde durch behördliche Bescheinigung des Staates, in dem er ansässig ist, nachweisen, dass er als Unternehmer unter einer Steuernummer eingetragen ist.
 
 > (+++ § 61a: Zur Anwendung vgl. § 74a Abs. 1 +++) (+++ § 61a Abs. 1 u. 2 F 2014-12-30: Zur Anwendung vgl. § 74a Abs. 1 +++)
 
-## -: Sondervorschriften für die Besteuerung bestimmter
-Unternehmer
+## -: Sondervorschriften für die Besteuerung bestimmter Unternehmer
 
 ### § 62 — Berücksichtigung von Vorsteuerbeträgen, Belegnachweis
 
@@ -742,13 +880,15 @@ Unternehmer
 
 (2) Entgelte, Teilentgelte, Bemessungsgrundlagen nach § 10 Abs. 4 und 5 des Gesetzes, nach § 14c des Gesetzes geschuldete Steuerbeträge sowie Vorsteuerbeträge sind am Schluss jedes Voranmeldungszeitraums zusammenzurechnen. Im Falle des § 17 Abs. 1 Satz 6 des Gesetzes sind die Beträge der Entgeltsminderungen am Schluss jedes Voranmeldungszeitraums zusammenzurechnen.
 
-(3) Der Unternehmer kann die Aufzeichnungspflichten nach § 22 Abs. 2 Nr. 1 Satz 1, 3, 5 und 6, Nr. 2 Satz 1 und Nr. 3 Satz 1 des Gesetzes in folgender Weise erfüllen: § 22 Abs. 2 Nr. 1 Satz 2, Nr. 2 Satz 2 und Nr. 3 Satz 2 des Gesetzes gilt entsprechend. Am Schluss jedes Voranmeldungszeitraums hat der Unternehmer die Summe der Entgelte und Teilentgelte, der Bemessungsgrundlagen nach § 10 Abs. 4 und 5 des Gesetzes sowie der Entgeltsminderungen im Falle des § 17 Abs. 1 Satz 6 des Gesetzes zu errechnen und aufzuzeichnen.
+(3) Der Unternehmer kann die Aufzeichnungspflichten nach § 22 Abs. 2 Nr. 1 Satz 1, 3, 5 und 6, Nr. 2 Satz 1 und Nr. 3 Satz 1 des Gesetzes in folgender Weise erfüllen:
 
-1.
+1. Das Entgelt oder Teilentgelt und der Steuerbetrag werden in einer Summe statt des Entgelts oder des Teilentgelts aufgezeichnet.
 
-2.
+2. Die Bemessungsgrundlage nach § 10 Abs. 4 und 5 des Gesetzes und der darauf entfallende Steuerbetrag werden in einer Summe statt der Bemessungsgrundlage aufgezeichnet.
 
-3.
+3. Bei der Anwendung des § 17 Abs. 1 Satz 6 des Gesetzes werden die Entgeltsminderung und die darauf entfallende Minderung des Steuerbetrags in einer Summe statt der Entgeltsminderung aufgezeichnet.
+
+§ 22 Abs. 2 Nr. 1 Satz 2, Nr. 2 Satz 2 und Nr. 3 Satz 2 des Gesetzes gilt entsprechend. Am Schluss jedes Voranmeldungszeitraums hat der Unternehmer die Summe der Entgelte und Teilentgelte, der Bemessungsgrundlagen nach § 10 Abs. 4 und 5 des Gesetzes sowie der Entgeltsminderungen im Falle des § 17 Abs. 1 Satz 6 des Gesetzes zu errechnen und aufzuzeichnen.
 
 (4) Dem Unternehmer, dem wegen der Art und des Umfangs des Geschäfts eine Trennung der Entgelte und Teilentgelte nach Steuersätzen (§ 22 Abs. 2 Nr. 1 Satz 2 und Nr. 2 Satz 2 des Gesetzes) in den Aufzeichnungen nicht zuzumuten ist, kann das Finanzamt auf Antrag gestatten, dass er die Entgelte und Teilentgelte nachträglich auf der Grundlage der Wareneingänge oder, falls diese hierfür nicht verwendet werden können, nach anderen Merkmalen trennt. Entsprechendes gilt für die Trennung nach Steuersätzen bei den Bemessungsgrundlagen nach § 10 Abs. 4 und 5 des Gesetzes (§ 22 Abs. 2 Nr. 1 Satz 3 und Nr. 3 Satz 2 des Gesetzes). Das Finanzamt darf nur ein Verfahren zulassen, dessen steuerliches Ergebnis nicht wesentlich von dem Ergebnis einer nach Steuersätzen getrennten Aufzeichnung der Entgelte, Teilentgelte und sonstigen Bemessungsgrundlagen abweicht. Die Anwendung des Verfahrens kann auf einen in der Gliederung des Unternehmens gesondert geführten Betrieb beschränkt werden.
 
@@ -760,22 +900,21 @@ Der Aufzeichnungspflicht nach § 22 Absatz 2 Nummer 6 des Gesetzes ist genügt, 
 
 ### § 65 — Aufzeichnungspflichten der Kleinunternehmer
 
-Unternehmer, auf deren Umsätze § 19 Abs. 1 Satz 1 des Gesetzes anzuwenden ist, haben an Stelle der nach § 22 Abs. 2 bis 4 des Gesetzes vorgeschriebenen Angaben Folgendes aufzuzeichnen: Die Aufzeichnungspflichten nach § 22 Abs. 2 Nr. 4, 7, 8 und 9 des Gesetzes bleiben unberührt.
+Unternehmer, auf deren Umsätze § 19 Abs. 1 Satz 1 des Gesetzes anzuwenden ist, haben an Stelle der nach § 22 Abs. 2 bis 4 des Gesetzes vorgeschriebenen Angaben Folgendes aufzuzeichnen:
 
-1.
+1. die Werte der erhaltenen Gegenleistungen für die von ihnen ausgeführten Lieferungen und sonstigen Leistungen;
 
-2.
+2. die sonstigen Leistungen im Sinne des § 3 Abs. 9a Nr. 2 des Gesetzes. Für ihre Bemessung gilt Nummer 1 entsprechend.
+
+Die Aufzeichnungspflichten nach § 22 Abs. 2 Nr. 4, 7, 8 und 9 des Gesetzes bleiben unberührt.
 
 ### § 66 — (weggefallen)
 
-### § 66a — Aufzeichnungspflichten bei der Anwendung des Durchschnittssatzes
-für Körperschaften, Personenvereinigungen und Vermögensmassen im Sinne
-des § 5 Abs. 1 Nr. 9 des Körperschaftsteuergesetzes
+### § 66a — Aufzeichnungspflichten bei der Anwendung des Durchschnittssatzes für Körperschaften, Personenvereinigungen und Vermögensmassen im Sinne des § 5 Abs. 1 Nr. 9 des Körperschaftsteuergesetzes
 
 Der Unternehmer ist von den Aufzeichnungspflichten nach § 22 Abs. 2 Nr. 5 und 6 des Gesetzes befreit, soweit er die abziehbaren Vorsteuerbeträge nach dem in § 23a des Gesetzes festgesetzten Durchschnittssatz berechnet.
 
-### § 67 — Aufzeichnungspflichten bei der Anwendung der Durchschnittssätze
-für land- und forstwirtschaftliche Betriebe
+### § 67 — Aufzeichnungspflichten bei der Anwendung der Durchschnittssätze für land- und forstwirtschaftliche Betriebe
 
 Unternehmer, auf deren Umsätze § 24 des Gesetzes anzuwenden ist, sind für den land- und forstwirtschaftlichen Betrieb von den Aufzeichnungspflichten nach § 22 des Gesetzes befreit. Ausgenommen hiervon sind die Bemessungsgrundlagen für die Umsätze im Sinne des § 24 Abs. 1 Satz 1 Nr. 2 des Gesetzes. Die Aufzeichnungspflichten nach § 22 Abs. 2 Nr. 4, 7 und 8 des Gesetzes bleiben unberührt.
 
@@ -783,13 +922,13 @@ Unternehmer, auf deren Umsätze § 24 des Gesetzes anzuwenden ist, sind für den
 
 (1) Unternehmer im Sinne des § 22 Abs. 5 des Gesetzes sind von der Verpflichtung, ein Steuerheft zu führen, befreit,
 
-1.
+1. wenn sie im Inland eine gewerbliche Niederlassung besitzen und ordnungsmäßige Aufzeichnungen nach § 22 des Gesetzes in Verbindung mit den §§ 63 bis 66 dieser Verordnung führen;
 
-2.
+2. soweit ihre Umsätze nach den Durchschnittssätzen für land- und forstwirtschaftliche Betriebe (§ 24 Abs. 1 Satz 1 Nr. 1 und 3 des Gesetzes) besteuert werden;
 
-3.
+3. soweit sie mit Zeitungen und Zeitschriften handeln;
 
-4.
+4. soweit sie auf Grund gesetzlicher Vorschriften verpflichtet sind, Bücher zu führen, oder ohne eine solche Verpflichtung Bücher führen.
 
 (2) In den Fällen des Absatzes 1 Nr. 1 stellt das Finanzamt dem Unternehmer eine Bescheinigung über die Befreiung von der Führung des Steuerheftes aus.
 
@@ -801,8 +940,7 @@ Unternehmer, auf deren Umsätze § 24 des Gesetzes anzuwenden ist, sind für den
 
 ## -: Zu § 24 Abs. 4 des Gesetzes
 
-### § 71 — Verkürzung der zeitlichen Bindungen für land- und
-forstwirtschaftliche Betriebe
+### § 71 — Verkürzung der zeitlichen Bindungen für land- und forstwirtschaftliche Betriebe
 
 Der Unternehmer, der eine Erklärung nach § 24 Abs. 4 Satz 1 des Gesetzes abgegeben hat, kann von der Besteuerung des § 19 Abs. 1 des Gesetzes zur Besteuerung nach § 24 Abs. 1 bis 3 des Gesetzes mit Wirkung vom Beginn eines jeden folgenden Kalenderjahres an übergehen. Auf den Widerruf der Erklärung ist § 24 Abs. 4 Satz 4 des Gesetzes anzuwenden.
 
@@ -814,15 +952,15 @@ Der Unternehmer, der eine Erklärung nach § 24 Abs. 4 Satz 1 des Gesetzes abgeg
 
 (2) Der Unternehmer soll regelmäßig Folgendes aufzeichnen:
 
-1.
+1. die Leistung, die ganz oder zum Teil steuerfrei ist;
 
-2.
+2. den Tag der Leistung;
 
-3.
+3. die der Leistung zuzurechnenden einzelnen Reisevorleistungen im Sinne des § 25 Abs. 2 des Gesetzes und die dafür von dem Unternehmer aufgewendeten Beträge;
 
-4.
+4. den vom Leistungsempfänger für die Leistung aufgewendeten Betrag;
 
-5.
+5. die Bemessungsgrundlage für die steuerfreie Leistung oder für den steuerfreien Teil der Leistung.
 
 (3) (weggefallen)
 
@@ -834,9 +972,9 @@ Der Unternehmer, der eine Erklärung nach § 24 Abs. 4 Satz 1 des Gesetzes abgeg
 
 (1) Der Unternehmer hat die Voraussetzungen der in § 26 Abs. 5 des Gesetzes bezeichneten Steuerbefreiungen wie folgt nachzuweisen:
 
-1.
+1. bei Lieferungen und sonstigen Leistungen, die von einer amtlichen Beschaffungsstelle in Auftrag gegeben worden sind, durch eine Bescheinigung der amtlichen Beschaffungsstelle nach amtlich vorgeschriebenem Vordruck oder eine elektronische Version des Vordrucks (Abwicklungsschein);
 
-2.
+2. bei Lieferungen und sonstigen Leistungen, die von einer deutschen Behörde für eine amtliche Beschaffungsstelle in Auftrag gegeben worden sind, durch eine Bescheinigung der deutschen Behörde.
 
 (2) Zusätzlich zu Absatz 1 muss der Unternehmer die Voraussetzungen der Steuerbefreiungen im Geltungsbereich des Gesetzes buchmäßig nachweisen. Die Voraussetzungen müssen eindeutig und leicht nachprüfbar aus den Aufzeichnungen zu ersehen sein. In den Aufzeichnungen muss auf die in Absatz 1 bezeichneten Belege hingewiesen sein.
 

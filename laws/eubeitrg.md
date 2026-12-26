@@ -14,7 +14,11 @@
 
 (1) Dieses Gesetz regelt die Einzelheiten der Amtshilfe zwischen Deutschland und den anderen Mitgliedstaaten der Europäischen Union (Mitgliedstaaten) zur Geltendmachung von in den Mitgliedstaaten entstandenen Forderungen. Forderungen im Sinne dieses Gesetzes sind
 
-1. Steuern und Abgaben aller Art, die erhoben werden a)von einem oder für einen Mitgliedstaat oder dessen Gebiets- oder Verwaltungseinheiten einschließlich der lokalen Behörden oderb)für die Europäische Union; von einem oder für einen Mitgliedstaat oder dessen Gebiets- oder Verwaltungseinheiten einschließlich der lokalen Behörden oder für die Europäische Union;
+1. Steuern und Abgaben aller Art, die erhoben werden
+
+a) von einem oder für einen Mitgliedstaat oder dessen Gebiets- oder Verwaltungseinheiten einschließlich der lokalen Behörden oder
+
+b) für die Europäische Union;
 
 2. Erstattungen, Interventionen und andere Maßnahmen, die Bestandteil des Systems der vollständigen Finanzierung oder Teilfinanzierung des Europäischen Garantiefonds für die Landwirtschaft oder des Europäischen Landwirtschaftsfonds für die Entwicklung des ländlichen Raums sind, einschließlich der im Rahmen dieser Aktionen zu erhebenden Beiträge;
 
@@ -22,7 +26,11 @@
 
 (2) Der Anwendungsbereich dieses Gesetzes umfasst auch
 
-1. Geldstrafen, Geldbußen, Gebühren und Zuschläge in Bezug auf Forderungen, a)für deren Beitreibung gemäß Absatz 1 um Amtshilfe ersucht werden kann undb)die von den Behörden, die für die Erhebung der betreffenden Steuern oder Abgaben oder die Durchführung der dafür erforderlichen behördlichen Ermittlungen zuständig sind, verhängt wurden oder von Verwaltungsorganen oder Gerichten auf Antrag dieser Behörden bestätigt wurden; für deren Beitreibung gemäß Absatz 1 um Amtshilfe ersucht werden kann und die von den Behörden, die für die Erhebung der betreffenden Steuern oder Abgaben oder die Durchführung der dafür erforderlichen behördlichen Ermittlungen zuständig sind, verhängt wurden oder von Verwaltungsorganen oder Gerichten auf Antrag dieser Behörden bestätigt wurden;
+1. Geldstrafen, Geldbußen, Gebühren und Zuschläge in Bezug auf Forderungen,
+
+a) für deren Beitreibung gemäß Absatz 1 um Amtshilfe ersucht werden kann und
+
+b) die von den Behörden, die für die Erhebung der betreffenden Steuern oder Abgaben oder die Durchführung der dafür erforderlichen behördlichen Ermittlungen zuständig sind, verhängt wurden oder von Verwaltungsorganen oder Gerichten auf Antrag dieser Behörden bestätigt wurden;
 
 2. Gebühren für Bescheinigungen und ähnliche Dokumente, die im Zusammenhang mit Verwaltungsverfahren in Bezug auf Steuern oder Abgaben ausgestellt werden;
 
@@ -62,15 +70,39 @@
 
 2. für den Bereich der Zollverwaltung gemäß § 12 Absatz 2 des Finanzverwaltungsgesetzes die Bundesstelle Vollstreckung Zoll beim Hauptzollamt Hannover.
 
+Die Verbindungsbüros übernehmen die Kommunikation mit den ersuchenden Behörden, den anderen Verbindungsbüros oder der Europäischen Kommission. Die Verbindungsbüros prüfen Ersuchen auf ihre Zulässigkeit nach diesem Gesetz und bearbeiten diese. Ihnen obliegt außerdem die Prüfung, ob die Amtshilfe gemäß § 14 Absatz 2 zu unterbleiben hat.
+
 (2) Eingehende Ersuchen werden nach entsprechender Prüfung gemäß Absatz 1 Satz 4 und 5 von den Verbindungsbüros an die für die Durchführung der Amtshilfe in § 4 Absatz 1 genannten Vollstreckungsbehörden weitergeleitet. Ausgehende Ersuchen werden von den in § 4 Absatz 1 oder Absatz 2 genannten Vollstreckungsbehörden erstellt und über die Verbindungsbüros nach entsprechender Prüfung gemäß Absatz 1 Satz 4 an die zuständige ausländische Behörde geleitet.
 
 ### § 4 — Zuständigkeit für die Vollstreckung eingehender Ersuchen
 
 (1) Folgende Behörden nehmen nach Maßgabe dieses Gesetzes Amtshilfe in Anspruch und leisten danach Amtshilfe (Vollstreckungsbehörden):
 
-1. die Finanzämter für Forderungen a)von Steuern vom Einkommen, Ertrag oder Vermögen,b)von Umsatzsteuern, soweit diese nicht als Einfuhrabgaben geschuldet werden,c)von sonstigen Steuern und Abgaben im Sinne des § 1 Absatz 1 Nummer 1, soweit nicht die Hauptzollämter zuständig sind,d)gemäß § 1 Absatz 2, soweit sie mit den in den Buchstaben a bis c genannten Steuern zusammenhängen; von Steuern vom Einkommen, Ertrag oder Vermögen, von Umsatzsteuern, soweit diese nicht als Einfuhrabgaben geschuldet werden, von sonstigen Steuern und Abgaben im Sinne des § 1 Absatz 1 Nummer 1, soweit nicht die Hauptzollämter zuständig sind, gemäß § 1 Absatz 2, soweit sie mit den in den Buchstaben a bis c genannten Steuern zusammenhängen;
+1. die Finanzämter für Forderungen
 
-2. die Hauptzollämter für a)Erstattungen, Interventionen und andere Maßnahmen des Europäischen Garantiefonds für die Landwirtschaft und des Europäischen Landwirtschaftsfonds für die Entwicklung des ländlichen Raums nach den Verordnungen (EG) Nr. 1290/2005 des Rates vom 21. Juni 2005 über die Finanzierung der Gemeinsamen Agrarpolitik (ABl. L 209 vom 11.8.2005, S. 1), die zuletzt durch die Verordnung (EG) Nr. 473/2009 (ABl. L 144 vom 9.6.2009, S. 3) geändert worden ist, und (EG) Nr. 1698/2005 des Rates vom 20. September 2005 über die Förderung der Entwicklung des ländlichen Raums durch den Europäischen Landwirtschaftsfonds für die Entwicklung des ländlichen Raums (ABl. L 277 vom 21.10.2005, S. 1, L 67 vom 11.3.2008, S. 22), die zuletzt durch die Verordnung (EG) Nr. 473/2009 (ABl. L 144 vom 9.6.2009, S. 3) geändert worden ist, in der jeweils geltenden Fassung,b)Abschöpfungen und andere Abgaben im Sektor Zucker nach der Verordnung (EG) Nr. 1234/2007 des Rates vom 22. Oktober 2007 über eine gemeinsame Organisation der Agrarmärkte und mit Sondervorschriften für bestimmte landwirtschaftliche Erzeugnisse (ABl. L 299 vom 16.11.2007, S. 1) in der jeweils geltenden Fassung,c)Einfuhr- und Ausfuhrabgaben,d)Verbrauchsteuern,e)sonstige Steuern, deren Festsetzung, Erhebung oder Vollstreckung ebenfalls in die Zuständigkeit der Zollverwaltung fallen,f)Forderungen gemäß § 1 Absatz 2, soweit sie mit den in den Buchstaben a bis e genannten Abgaben und Steuern zusammenhängen. Erstattungen, Interventionen und andere Maßnahmen des Europäischen Garantiefonds für die Landwirtschaft und des Europäischen Landwirtschaftsfonds für die Entwicklung des ländlichen Raums nach den Verordnungen (EG) Nr. 1290/2005 des Rates vom 21. Juni 2005 über die Finanzierung der Gemeinsamen Agrarpolitik (ABl. L 209 vom 11.8.2005, S. 1), die zuletzt durch die Verordnung (EG) Nr. 473/2009 (ABl. L 144 vom 9.6.2009, S. 3) geändert worden ist, und (EG) Nr. 1698/2005 des Rates vom 20. September 2005 über die Förderung der Entwicklung des ländlichen Raums durch den Europäischen Landwirtschaftsfonds für die Entwicklung des ländlichen Raums (ABl. L 277 vom 21.10.2005, S. 1, L 67 vom 11.3.2008, S. 22), die zuletzt durch die Verordnung (EG) Nr. 473/2009 (ABl. L 144 vom 9.6.2009, S. 3) geändert worden ist, in der jeweils geltenden Fassung, Abschöpfungen und andere Abgaben im Sektor Zucker nach der Verordnung (EG) Nr. 1234/2007 des Rates vom 22. Oktober 2007 über eine gemeinsame Organisation der Agrarmärkte und mit Sondervorschriften für bestimmte landwirtschaftliche Erzeugnisse (ABl. L 299 vom 16.11.2007, S. 1) in der jeweils geltenden Fassung, Einfuhr- und Ausfuhrabgaben, Verbrauchsteuern, sonstige Steuern, deren Festsetzung, Erhebung oder Vollstreckung ebenfalls in die Zuständigkeit der Zollverwaltung fallen, Forderungen gemäß § 1 Absatz 2, soweit sie mit den in den Buchstaben a bis e genannten Abgaben und Steuern zusammenhängen.
+a) von Steuern vom Einkommen, Ertrag oder Vermögen,
+
+b) von Umsatzsteuern, soweit diese nicht als Einfuhrabgaben geschuldet werden,
+
+c) von sonstigen Steuern und Abgaben im Sinne des § 1 Absatz 1 Nummer 1, soweit nicht die Hauptzollämter zuständig sind,
+
+d) gemäß § 1 Absatz 2, soweit sie mit den in den Buchstaben a bis c genannten Steuern zusammenhängen;
+
+2. die Hauptzollämter für
+
+a) Erstattungen, Interventionen und andere Maßnahmen des Europäischen Garantiefonds für die Landwirtschaft und des Europäischen Landwirtschaftsfonds für die Entwicklung des ländlichen Raums nach den Verordnungen (EG) Nr. 1290/2005 des Rates vom 21. Juni 2005 über die Finanzierung der Gemeinsamen Agrarpolitik (ABl. L 209 vom 11.8.2005, S. 1), die zuletzt durch die Verordnung (EG) Nr. 473/2009 (ABl. L 144 vom 9.6.2009, S. 3) geändert worden ist, und (EG) Nr. 1698/2005 des Rates vom 20. September 2005 über die Förderung der Entwicklung des ländlichen Raums durch den Europäischen Landwirtschaftsfonds für die Entwicklung des ländlichen Raums (ABl. L 277 vom 21.10.2005, S. 1, L 67 vom 11.3.2008, S. 22), die zuletzt durch die Verordnung (EG) Nr. 473/2009 (ABl. L 144 vom 9.6.2009, S. 3) geändert worden ist, in der jeweils geltenden Fassung,
+
+b) Abschöpfungen und andere Abgaben im Sektor Zucker nach der Verordnung (EG) Nr. 1234/2007 des Rates vom 22. Oktober 2007 über eine gemeinsame Organisation der Agrarmärkte und mit Sondervorschriften für bestimmte landwirtschaftliche Erzeugnisse (ABl. L 299 vom 16.11.2007, S. 1) in der jeweils geltenden Fassung,
+
+c) Einfuhr- und Ausfuhrabgaben,
+
+d) Verbrauchsteuern,
+
+e) sonstige Steuern, deren Festsetzung, Erhebung oder Vollstreckung ebenfalls in die Zuständigkeit der Zollverwaltung fallen,
+
+f) Forderungen gemäß § 1 Absatz 2, soweit sie mit den in den Buchstaben a bis e genannten Abgaben und Steuern zusammenhängen.
+
+Die örtliche Zuständigkeit richtet sich nach dem Dritten Abschnitt des Ersten Teils der Abgabenordnung entsprechend.
 
 (2) Die Gemeinden und Gemeindeverbände können Amtshilfe nach Maßgabe dieses Gesetzes in Anspruch nehmen. Sie gelten insoweit als Vollstreckungsbehörde im Sinne dieses Gesetzes.
 
@@ -138,9 +170,17 @@
 
 2. die Forderung nicht angefochten ist oder nicht mehr angefochten werden kann.
 
+Satz 1 Nummer 2 gilt nicht, sofern der Einspruch offensichtlich aussichtslos ist beziehungsweise nicht in angemessener Zeit begründet wird und lediglich der Verzögerung der Vollstreckung dient. Ersuchen um Beitreibung angefochtener Forderungen sind nur ausnahmsweise zu stellen und auch nur zulässig, sofern die geltenden Rechts- und Verwaltungsvorschriften und die Verwaltungspraxis des ersuchten Mitgliedstaates dies zulassen; ein solches Ersuchen ist zu begründen.
+
 (2) Die Vollstreckungsbehörde muss zuvor alle nach der Abgabenordnung vorgesehenen Vollstreckungsmöglichkeiten ausgeschöpft haben, es sei denn,
 
-1. es ist offensichtlich, dass a)keine Vermögensgegenstände für die Vollstreckung in Deutschland vorhanden sind oderb)Vollstreckungsverfahren in Deutschland nicht zur vollständigen Begleichung der Forderung führen,und der Vollstreckungsbehörde oder dem Verbindungsbüro konkrete Informationen vorliegen, wonach Vermögensgegenstände der betreffenden Person im ersuchten Mitgliedstaat vorhanden sind; keine Vermögensgegenstände für die Vollstreckung in Deutschland vorhanden sind oder Vollstreckungsverfahren in Deutschland nicht zur vollständigen Begleichung der Forderung führen,
+1. es ist offensichtlich, dass
+
+a) keine Vermögensgegenstände für die Vollstreckung in Deutschland vorhanden sind oder
+
+b) Vollstreckungsverfahren in Deutschland nicht zur vollständigen Begleichung der Forderung führen,
+
+und der Vollstreckungsbehörde oder dem Verbindungsbüro konkrete Informationen vorliegen, wonach Vermögensgegenstände der betreffenden Person im ersuchten Mitgliedstaat vorhanden sind;
 
 2. die Durchführung solcher Vollstreckungsmaßnahmen wäre in Deutschland mit unverhältnismäßigen Schwierigkeiten verbunden.
 
@@ -178,9 +218,17 @@
 
 (1) Stellt das Verbindungsbüro ein Ersuchen, so sind die nach dem Dritten Abschnitt des Ersten Teils der Abgabenordnung zuständigen Behörden oder die nach Abschnitt V des Ersten Teils der Finanzgerichtsordnung zuständigen Gerichte zuständig für
 
-1. Rechtsbehelfe in Bezug auf a)die Forderung,b)den ursprünglichen Vollstreckungstitel für die Vollstreckung in Deutschland undc)den einheitlichen Vollstreckungstitel für die Vollstreckung im anderen Mitgliedstaat; die Forderung, den ursprünglichen Vollstreckungstitel für die Vollstreckung in Deutschland und den einheitlichen Vollstreckungstitel für die Vollstreckung im anderen Mitgliedstaat;
+1. Rechtsbehelfe in Bezug auf
+
+a) die Forderung,
+
+b) den ursprünglichen Vollstreckungstitel für die Vollstreckung in Deutschland und
+
+c) den einheitlichen Vollstreckungstitel für die Vollstreckung im anderen Mitgliedstaat;
 
 2. Streitigkeiten in Bezug auf die Gültigkeit einer Zustellung durch eine zuständige deutsche Behörde.
+
+Dies gilt auch für Streitigkeiten bei in Deutschland ergriffenen Vollstreckungsmaßnahmen oder Auseinandersetzungen im Zusammenhang mit der Gültigkeit einer Zustellungshilfe durch eine zuständige deutsche Behörde. Wurde ein Rechtsbehelf eingelegt, teilt das Verbindungsbüro dies nach Mitteilung durch die Vollstreckungsbehörde dem anderen Mitgliedstaat mit. Hierbei hat es insbesondere mitzuteilen, in welchem Umfang die Forderung nicht angefochten wird.
 
 (2) Ist Deutschland der ersuchte Mitgliedstaat und werden im Verlauf des Beitreibungsverfahrens die Forderung, der ursprüngliche Vollstreckungstitel oder der einheitliche Vollstreckungstitel von einer betroffenen Partei durch Rechtsbehelf angegriffen, so unterrichtet das Verbindungsbüro nach Mitteilung durch die Vollstreckungsbehörde diese Partei darüber, dass sie den Rechtsbehelf bei der zuständigen Instanz des anderen Mitgliedstaates nach dessen Recht einzulegen hat. Wurde von der ersuchenden Behörde eine Mitteilung entsprechend Absatz 1 Satz 3 erteilt, setzt die Vollstreckungsbehörde das Beitreibungsverfahren für den angefochtenen Teilbetrag der Forderung bis zur Entscheidung über den jeweiligen Rechtsbehelf aus. Satz 2 gilt nicht, wenn die ersuchende Behörde im Einklang mit Absatz 3 ein anderes Vorgehen wünscht. Die Vollstreckungsbehörde kann selbständig oder auf Ersuchen Maßnahmen für die Sicherstellung der Beitreibung treffen, soweit dies zulässig ist. Die Regelungen des § 12 bleiben unberührt.
 
@@ -197,6 +245,8 @@
 1. sich das ursprüngliche Ersuchen um Amtshilfe auf Forderungen bezieht, die älter als fünf Jahre waren;
 
 2. die Forderungen älter als zehn Jahre sind. Die Frist wird ab dem Zeitpunkt der Fälligkeit gerechnet.
+
+Die Frist nach Nummer 1 beginnt ab dem Zeitpunkt, zu dem die Forderung in dem Mitgliedstaat der ersuchenden Behörde fällig wurde, und endet zu dem Zeitpunkt, in dem das ursprüngliche Amtshilfeersuchen gestellt wurde. Wird gegen die Forderung oder den ursprünglichen Vollstreckungstitel ein Rechtsbehelf eingelegt, beginnt für die Vollstreckung im Mitgliedstaat der ersuchenden Behörde die Fünfjahresfrist ab dem Zeitpunkt, zu dem festgestellt wird, dass eine Anfechtung der Forderung oder des Vollstreckungstitels nicht mehr möglich ist. Gewähren die zuständigen Behörden des Mitgliedstaates der ersuchenden Behörde einen Zahlungsaufschub oder einen Aufschub des Ratenzahlungsplans, beginnt die Fünfjahresfrist mit Ablauf der gesamten Zahlungsfrist.
 
 (3) Gründe für die Ablehnung eines Ersuchens um Amtshilfe teilt das Verbindungsbüro dem anderen Mitgliedstaat mit.
 
@@ -235,6 +285,8 @@
 2. bei den behördlichen Ermittlungen anwesend sein dürfen, die auf deutschem Hoheitsgebiet geführt werden;
 
 3. Gerichtsverfahren, die auf deutschem Hoheitsgebiet geführt werden, unterstützen dürfen.
+
+Dabei stellt das Verbindungsbüro sicher, dass dem befugten Bediensteten der ersuchenden Behörde nur solche Informationen offenbart werden, die nach § 5 Absatz 1 erteilt werden dürfen und nicht unter § 5 Absatz 2 fallen.
 
 (2) Zur Ausübung der Möglichkeiten nach Absatz 1 ist die jederzeitige Vorlage einer schriftlichen Vollmacht notwendig. Aus der Vollmacht müssen die Identität und dienstliche Stellung des Bediensteten der ersuchenden Behörde hervorgehen.
 

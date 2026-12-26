@@ -1,5 +1,4 @@
-# Verordnung über die Übertragung von Zuständigkeiten im Bereich des
-technischen Arbeitsschutzes bei Eisenbahnen des Bundes
+# Verordnung über die Übertragung von Zuständigkeiten im Bereich des technischen Arbeitsschutzes bei Eisenbahnen des Bundes
 
 **Abkürzung:** EBArbSchV
 **Ausfertigungsdatum:** 1994-11-08

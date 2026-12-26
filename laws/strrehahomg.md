@@ -20,6 +20,8 @@
 
 5. des § 151 des Strafgesetzbuches der Deutschen Demokratischen Republik in der vom 1. Juli 1968 bis einschließlich 30. Juni 1989 geltenden Fassung
 
+ergangen sind, es sei denn, den Verurteilungen liegen sexuelle Handlungen mit Personen unter 16 Jahren oder Handlungen zugrunde, die den Tatbestand des § 174, des § 174a, des § 174b, des § 174c oder des § 182 des Strafgesetzbuches in der am 22. Juli 2017 geltenden Fassung erfüllen.
+
 (2) Absatz 1 gilt für strafgerichtliche Unterbringungsanordnungen entsprechend.
 
 (3) Die Aufhebung der Urteile nach den Absätzen 1 und 2 schließt alle darin ausgesprochenen Nebenstrafen und Nebenfolgen sowie alle Maßregeln der Besserung und Sicherung ein, die nicht in Absatz 2 genannt sind.

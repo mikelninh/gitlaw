@@ -50,6 +50,8 @@ Die Landesjustizverwaltungen übermitteln dem Transparenzregister folgende Index
 
 8. Tag der Eintragung oder Anordnung.
 
+§ 1 Absatz 2 und 3 gelten entsprechend.
+
 ### § 3 — Art der Datenübermittlung
 
 (1) Die Indexdaten sind in einem zwischen dem Betreiber des Transparenzregisters und den Landesjustizverwaltungen vereinbarten strukturierten Format zu übermitteln.

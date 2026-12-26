@@ -1,5 +1,4 @@
-# Verordnung über die Anwendung von Vorschriften des Bundesberggesetzes auf
-die Bergbau-Versuchsstrecke
+# Verordnung über die Anwendung von Vorschriften des Bundesberggesetzes auf die Bergbau-Versuchsstrecke
 
 **Abkürzung:** BergbVersStrV
 **Ausfertigungsdatum:** 1982-11-11

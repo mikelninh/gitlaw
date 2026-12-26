@@ -2,11 +2,42 @@
 
 **Abkürzung:** GenTVfV
 **Ausfertigungsdatum:** 1990-10-24
-**Stand:** Neugefasst durch Bek. v. 4.11.1996 I 1657;
+**Stand:** zuletzt geändert durch Art. 3 V v. 12.8.2019 I 1235
+**Hinweis:** Neugefasst durch Bek. v. 4.11.1996 I 1657;
 
 ---
 
 ### Inhaltsübersicht
+
+|  | 1. | Abschnitt |
+| --- | --- | --- |
+|  | Allgemeines |  |
+| § 1 | Anwendungsbereich |  |
+| § 2 | Beratung |  |
+| § 3 | Formvorschriften |  |
+|  | 2. | Abschnitt |
+|  | Anforderungen an Unterlagen |  |
+| § 4 | Unterlagen für gentechnische Anlagen, erstmalige oder weitere gentechnische Arbeiten |  |
+| § 5 | Unterlagen bei Freisetzungen |  |
+| § 6 | Unterlagen bei Inverkehrbringen |  |
+| § 7 | Ausnahmen von Angaben und Maßnahmen |  |
+| § 8 | Unterlagen für eingeschlossene Entscheidungen |  |
+|  | 3. | Abschnitt |
+|  | Genehmigungsverfahren |  |
+| § 9 | Beteiligung anderer Stellen |  |
+| § 10 | Bewertungsbericht |  |
+| § 11 | Vereinfachtes Verfahren für Freisetzungen |  |
+| § 12 | Form der Entscheidung, Bekanntgabe |  |
+|  | 4. | Abschnitt |
+|  | (weggefallen) |  |
+| § 13 | (weggefallen) |  |
+| § 14 | (weggefallen) |  |
+|  | 5. | Abschnitt |
+|  | Schlußvorschrift |  |
+| § 15 | (weggefallen) |  |
+| § 16 | (Inkrafttreten) |  |
+| Anlage (zu § 4) |  |  |
+|  | Angaben in den Unterlagen für gentechnische Anlagen oder gentechnische Arbeiten |  |
 
 ## 1. Abschnitt: Allgemeines
 
@@ -14,13 +45,41 @@
 
 Diese Verordnung regelt Einzelheiten des Verfahrens
 
-1. zur Entscheidung über die Erteilung einer Anlagengenehmigung füra)die Errichtung und den Betrieb gentechnischer Anlagen, in denen gentechnische Arbeiten in der Sicherheitsstufe 2, 3 oder 4 durchgeführt werden sollen, einschließlich der Durchführung bestimmter gentechnischer Arbeiten nach § 8 Abs. 1 und Abs. 2 Satz 2 des Gentechnikgesetzes;b)die wesentliche Änderung der Lage, der Beschaffenheit oder des Betriebs einer gentechnischen Anlage der Sicherheitsstufe 2, 3 oder 4 nach § 8 Abs. 4 Satz 1 und Satz 3 in Verbindung mit § 8 Abs. 1 des Gentechnikgesetzes;c)die Durchführung weiterer gentechnischer Arbeiten, die einer höheren Sicherheitsstufe zuzuordnen sind als die von der Anlagengenehmigung nach § 8 Abs. 1 Satz 2 oder von der Anmeldung nach § 8 Abs. 2 Satz 1 des Gentechnikgesetzes umfaßten Arbeiten, nach § 9 Abs. 4 des Gentechnikgesetzes;d)(weggefallen) die Errichtung und den Betrieb gentechnischer Anlagen, in denen gentechnische Arbeiten in der Sicherheitsstufe 2, 3 oder 4 durchgeführt werden sollen, einschließlich der Durchführung bestimmter gentechnischer Arbeiten nach § 8 Abs. 1 und Abs. 2 Satz 2 des Gentechnikgesetzes; die wesentliche Änderung der Lage, der Beschaffenheit oder des Betriebs einer gentechnischen Anlage der Sicherheitsstufe 2, 3 oder 4 nach § 8 Abs. 4 Satz 1 und Satz 3 in Verbindung mit § 8 Abs. 1 des Gentechnikgesetzes; die Durchführung weiterer gentechnischer Arbeiten, die einer höheren Sicherheitsstufe zuzuordnen sind als die von der Anlagengenehmigung nach § 8 Abs. 1 Satz 2 oder von der Anmeldung nach § 8 Abs. 2 Satz 1 des Gentechnikgesetzes umfaßten Arbeiten, nach § 9 Abs. 4 des Gentechnikgesetzes; (weggefallen)
+1. zur Entscheidung über die Erteilung einer Anlagengenehmigung für
 
-2. zur Entscheidung über die Erteilung einer Genehmigung füra)die Durchführung weiterer gentechnischer Arbeiten der Sicherheitsstufe 2, 3 oder 4 nach § 9 Abs. 2 Satz 2 und Abs. 3 des Gentechnikgesetzes;b)die Freisetzung gentechnisch veränderter Organismen nach § 14 Abs. 1 Satz 1 Nr. 1 des Gentechnikgesetzes;c)das Inverkehrbringen von Produkten, die gentechnisch veränderte Organismen enthalten oder aus solchen bestehen, nach § 14 Abs. 1 Satz 1 Nr. 2 des Gentechnikgesetzes;d)das Inverkehrbringen von Produkten, die gentechnisch veränderte Organismen enthalten oder aus solchen bestehen, zu einem anderen Zweck als der bisherigen bestimmungsgemäßen Verwendung nach § 14 Abs. 1 Satz 1 Nr. 3 des Gentechnikgesetzes; die Durchführung weiterer gentechnischer Arbeiten der Sicherheitsstufe 2, 3 oder 4 nach § 9 Abs. 2 Satz 2 und Abs. 3 des Gentechnikgesetzes; die Freisetzung gentechnisch veränderter Organismen nach § 14 Abs. 1 Satz 1 Nr. 1 des Gentechnikgesetzes; das Inverkehrbringen von Produkten, die gentechnisch veränderte Organismen enthalten oder aus solchen bestehen, nach § 14 Abs. 1 Satz 1 Nr. 2 des Gentechnikgesetzes; das Inverkehrbringen von Produkten, die gentechnisch veränderte Organismen enthalten oder aus solchen bestehen, zu einem anderen Zweck als der bisherigen bestimmungsgemäßen Verwendung nach § 14 Abs. 1 Satz 1 Nr. 3 des Gentechnikgesetzes;
+a) die Errichtung und den Betrieb gentechnischer Anlagen, in denen gentechnische Arbeiten in der Sicherheitsstufe 2, 3 oder 4 durchgeführt werden sollen, einschließlich der Durchführung bestimmter gentechnischer Arbeiten nach § 8 Abs. 1 und Abs. 2 Satz 2 des Gentechnikgesetzes;
 
-3. zur Anmeldunga)der Errichtung und des Betriebs gentechnischer Anlagen, in denen gentechnische Arbeiten in der Sicherheitsstufe 2 durchgeführt werden sollen, einschließlich der vorgesehenen gentechnischen Arbeiten nach § 8 Abs. 2 Satz 1 des Gentechnikgesetzes;b)der wesentlichen Änderung der Lage, der Beschaffenheit oder des Betriebs einer gentechnischen Anlage der Sicherheitsstufe 2 nach § 8 Abs. 4 Satz 2 in Verbindung mit § 8 Abs. 2 Satz 1 des Gentechnikgesetzesc) u. d)(weggefallen) der Errichtung und des Betriebs gentechnischer Anlagen, in denen gentechnische Arbeiten in der Sicherheitsstufe 2 durchgeführt werden sollen, einschließlich der vorgesehenen gentechnischen Arbeiten nach § 8 Abs. 2 Satz 1 des Gentechnikgesetzes; der wesentlichen Änderung der Lage, der Beschaffenheit oder des Betriebs einer gentechnischen Anlage der Sicherheitsstufe 2 nach § 8 Abs. 4 Satz 2 in Verbindung mit § 8 Abs. 2 Satz 1 des Gentechnikgesetzes (weggefallen)
+b) die wesentliche Änderung der Lage, der Beschaffenheit oder des Betriebs einer gentechnischen Anlage der Sicherheitsstufe 2, 3 oder 4 nach § 8 Abs. 4 Satz 1 und Satz 3 in Verbindung mit § 8 Abs. 1 des Gentechnikgesetzes;
 
-4. zur Anzeige a)der Errichtung und des Betriebs gentechnischer Anlagen, in denen gentechnische Arbeiten in der Sicherheitsstufe 1 durchgeführt werden sollen, einschließlich der vorgesehenen gentechnischen Arbeiten nach § 8 Abs. 2 Satz 1 des Gentechnikgesetzes;a1)der wesentlichen Änderung der Lage, der Beschaffenheit oder des Betriebs einer gentechnischen Anlage der Sicherheitsstufe 1 nach § 8 Abs. 4 Satz 2 in Verbindung mit § 8 Abs. 2 Satz 1 des Gentechnikgesetzes;b)der Durchführung weiterer gentechnischer Arbeiten der Sicherheitsstufe 2 nach § 9 Abs. 2 Satz 1 des Gentechnikgesetzes. der Errichtung und des Betriebs gentechnischer Anlagen, in denen gentechnische Arbeiten in der Sicherheitsstufe 1 durchgeführt werden sollen, einschließlich der vorgesehenen gentechnischen Arbeiten nach § 8 Abs. 2 Satz 1 des Gentechnikgesetzes; der wesentlichen Änderung der Lage, der Beschaffenheit oder des Betriebs einer gentechnischen Anlage der Sicherheitsstufe 1 nach § 8 Abs. 4 Satz 2 in Verbindung mit § 8 Abs. 2 Satz 1 des Gentechnikgesetzes; der Durchführung weiterer gentechnischer Arbeiten der Sicherheitsstufe 2 nach § 9 Abs. 2 Satz 1 des Gentechnikgesetzes.
+c) die Durchführung weiterer gentechnischer Arbeiten, die einer höheren Sicherheitsstufe zuzuordnen sind als die von der Anlagengenehmigung nach § 8 Abs. 1 Satz 2 oder von der Anmeldung nach § 8 Abs. 2 Satz 1 des Gentechnikgesetzes umfaßten Arbeiten, nach § 9 Abs. 4 des Gentechnikgesetzes;
+
+d) (weggefallen)
+
+2. zur Entscheidung über die Erteilung einer Genehmigung für
+
+a) die Durchführung weiterer gentechnischer Arbeiten der Sicherheitsstufe 2, 3 oder 4 nach § 9 Abs. 2 Satz 2 und Abs. 3 des Gentechnikgesetzes;
+
+b) die Freisetzung gentechnisch veränderter Organismen nach § 14 Abs. 1 Satz 1 Nr. 1 des Gentechnikgesetzes;
+
+c) das Inverkehrbringen von Produkten, die gentechnisch veränderte Organismen enthalten oder aus solchen bestehen, nach § 14 Abs. 1 Satz 1 Nr. 2 des Gentechnikgesetzes;
+
+d) das Inverkehrbringen von Produkten, die gentechnisch veränderte Organismen enthalten oder aus solchen bestehen, zu einem anderen Zweck als der bisherigen bestimmungsgemäßen Verwendung nach § 14 Abs. 1 Satz 1 Nr. 3 des Gentechnikgesetzes;
+
+3. zur Anmeldung
+
+a) der Errichtung und des Betriebs gentechnischer Anlagen, in denen gentechnische Arbeiten in der Sicherheitsstufe 2 durchgeführt werden sollen, einschließlich der vorgesehenen gentechnischen Arbeiten nach § 8 Abs. 2 Satz 1 des Gentechnikgesetzes;
+
+b) der wesentlichen Änderung der Lage, der Beschaffenheit oder des Betriebs einer gentechnischen Anlage der Sicherheitsstufe 2 nach § 8 Abs. 4 Satz 2 in Verbindung mit § 8 Abs. 2 Satz 1 des Gentechnikgesetzes
+
+c) u. d) (weggefallen)
+
+4. zur Anzeige
+
+a) der Errichtung und des Betriebs gentechnischer Anlagen, in denen gentechnische Arbeiten in der Sicherheitsstufe 1 durchgeführt werden sollen, einschließlich der vorgesehenen gentechnischen Arbeiten nach § 8 Abs. 2 Satz 1 des Gentechnikgesetzes;
+
+a₁) der wesentlichen Änderung der Lage, der Beschaffenheit oder des Betriebs einer gentechnischen Anlage der Sicherheitsstufe 1 nach § 8 Abs. 4 Satz 2 in Verbindung mit § 8 Abs. 2 Satz 1 des Gentechnikgesetzes;
+
+b) der Durchführung weiterer gentechnischer Arbeiten der Sicherheitsstufe 2 nach § 9 Abs. 2 Satz 1 des Gentechnikgesetzes.
 
 ### § 2 — Beratung
 
@@ -63,6 +122,8 @@ Die Anzeige, die Anmeldung oder der Antrag auf Erteilung einer Genehmigung nach 
 4a. der nach § 15 Abs. 1 Satz 2 Nr. 4a des Gentechnikgesetzes erforderliche Plan zur Ermittlung der Auswirkungen des freizusetzenden Organismus auf die menschliche Gesundheit und die Umwelt ist nach Maßgabe der im Einzelfall maßgeblichen Teile von Anhang III A der Richtlinie 2001/18/EG zu erstellen;
 
 5. die nach § 15 Abs. 1 Satz 2 Nr. 5 des Gentechnikgesetzes erforderliche Beschreibung der geplanten Überwachungsmaßnahmen sowie die Angaben über entstehende Reststoffe und ihre Behandlung sowie über Notfallpläne erfolgen nach Anhang III A Nr. V der Richtlinie 2001/18/EG.
+
+Für die in § 15 Abs. 1 Satz 2 des Gentechnikgesetzes bezeichneten Unterlagen zum Antrag auf Genehmigung einer Freisetzung höherer Pflanzen gilt Satz 1 entsprechend; dabei tritt an die Stelle von Anhang III A der Richtlinie 2001/18/EG deren Anhang III B.
 
 (2) Die sicherheitsrelevanten Eigenschaften des freizusetzenden Organismus nach Absatz 1 Nr. 3 sowie dessen sicherheitsrelevante Auswirkungen auf die in § 1 Nr. 1 des Gentechnikgesetzes genannten Rechtsgüter nach Absatz 1 Nr. 4 sind auf der Grundlage von Erfahrungen zu beurteilen, die bei gentechnischen Arbeiten im geschlossenen System gesammelt worden sind.
 
@@ -144,9 +205,11 @@ Der Bewertungsbericht nach § 16 Abs. 3 Satz 2 des Gentechnikgesetzes ist nach M
 
 (Inkrafttreten)
 
-### Anlage — (zu § 4)
+### Anlage — (zu § 4) Angaben in den Unterlagen für gentechnische Anlagen oder gentechnische Arbeiten
 
-Teil Ia
+( Fundstelle des Originaltextes: BGBl. I 2002, 3227 - 3228; bzgl. der einzelnen Änderungen vgl. Fußnote )
+
+Teil Ia Für die Errichtung und den Betrieb und für die wesentliche Änderung der Lage, der Beschaffenheit oder des Betriebs einer gentechnischen Anlage, in der gentechnische Arbeiten der Sicherheitsstufe 1 durchgeführt werden sollen, sowie für die darin vorgesehenen gentechnischen Arbeiten sind mindestens folgende Angaben erforderlich:
 
 1. Lage der gentechnischen Anlage;
 
@@ -162,7 +225,25 @@ Teil Ia
 
 7. Informationen über die Abfall- und Abwasserentsorgung.
 
-Teil II
+Teil Ib Für die Errichtung und den Betrieb und für die wesentliche Änderung der Lage, der Beschaffenheit oder des Betriebs einer gentechnischen Anlage, in der gentechnische Arbeiten der Sicherheitsstufe 2, 3 oder 4 durchgeführt werden sollen, sowie für die darin vorgesehenen gentechnischen Arbeiten sind mindestens folgende Angaben erforderlich:
+
+- Lage der gentechnischen Anlage;
+
+- Beschreibung der Teile der gentechnischen Anlage;
+
+- Beschreibung der Art der vorgesehenen gentechnischen Arbeit, einschließlich der Risikobewertung der dabei verwendeten Organismen;
+
+- voraussichtlicher Umfang des gentechnischen Vorhabens;
+
+- Risikobewertung der gentechnischen Arbeit;
+
+- Name des Projektleiters und Nachweis der erforderlichen Sachkunde;
+
+- Name des Beauftragten für die Biologische Sicherheit und Nachweis der erforderlichen Sachkunde;
+
+- Informationen über die Abfall- und Abwasserentsorgung.
+
+Teil II Bei gentechnischen Arbeiten in der Sicherheitsstufe 2, wenn für diese Stufe keine Genehmigung beantragt wird, sind außer den in Teil Ib geforderten Angaben mindestens noch folgende Angaben erforderlich:
 
 - verwendete(r) oder zu verwendende(r) Empfänger-/Spender- und/oder Ausgangsorganismus(en) oder gegebenenfalls verwendete(s) oder zu verwendende(s) Wirts-Vektor-System(e);
 
@@ -176,7 +257,7 @@ Teil II
 
 - Beschreibung der Schutz- und Einschließungsmaßnahmen.
 
-Teil III
+Teil III Bei gentechnischen Arbeiten in der Sicherheitsstufe 3 oder 4 sowie 2, wenn für diese Stufe eine Genehmigung beantragt wird, sind außer den in Teil Ib und II geforderten Angaben mindestens noch folgende Angaben erforderlich:
 
 - Informationen über Unfallverhütung und Notfallpläne, soweit vorhanden;
 

@@ -64,7 +64,11 @@ Das Gesetz regelt
 
 17. „UNESCO-Übereinkommen“ das Übereinkommen über Maßnahmen zum Verbot und zur Verhütung der rechtswidrigen Einfuhr, Ausfuhr und Übereignung von Kulturgut (BGBl. 2007 II S. 626, 627),
 
-18. die Verbringung von Kulturgut a)„vorübergehend“, wenn sie für einen von Anfang an befristeten Zeitraum von höchstens fünf Jahren erfolgt,b)„dauerhaft“, wenn sie für einen Zeitraum von mehr als fünf Jahren erfolgt, „vorübergehend“, wenn sie für einen von Anfang an befristeten Zeitraum von höchstens fünf Jahren erfolgt, „dauerhaft“, wenn sie für einen Zeitraum von mehr als fünf Jahren erfolgt,
+18. die Verbringung von Kulturgut
+
+a) „vorübergehend“, wenn sie für einen von Anfang an befristeten Zeitraum von höchstens fünf Jahren erfolgt,
+
+b) „dauerhaft“, wenn sie für einen Zeitraum von mehr als fünf Jahren erfolgt,
 
 19. „Vertragsstaat“ jeder andere Staat außer der Bundesrepublik Deutschland, für den das UNESCO-Übereinkommen bindend ist,
 
@@ -85,8 +89,6 @@ Das Gesetz regelt
 (2) Die zentrale Stelle der Bundesrepublik Deutschland im Sinne des Artikels 4 der Richtlinie 2014/60/EU des Europäischen Parlaments und des Rates vom 15. Mai 2014 über die Rückgabe von unrechtmäßig aus dem Hoheitsgebiet eines Mitgliedstaats verbrachten Kulturgütern und zur Änderung der Verordnung (EU) Nr. 1024/2012 (Neufassung) (ABl. L 159 vom 28.5.2014, S. 1), die durch die Berichtigung der Richtlinie 2014/60/EU des Europäischen Parlaments und des Rates vom 15. Mai 2014 über die Rückgabe von unrechtmäßig aus dem Hoheitsgebiet eines Mitgliedstaats verbrachten Kulturgütern und zur Änderung der Verordnung (EU) Nr. 1024/2012 (ABl. L 147 vom 12.6.2015, S. 24) berichtigt worden ist, für die Kontaktaufnahme und Zusammenarbeit zwischen den Mitgliedstaaten ist die für Kultur und Medien zuständige oberste Bundesbehörde.
 
 (3) Abweichend von Absatz 1 ist die zuständige Behörde im Sinne von Artikel 2 Nummer 5 der Verordnung (EU) 2019/880 die für Kultur und Medien zuständige oberste Bundesbehörde. Sie kann die Aufgabe gemäß Artikel 4 der Verordnung (EU) 2019/880 einer Einrichtung in ihrem Geschäftsbereich übertragen.
-
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 17.7.2025 I Nr. 167 +++)
 
 ### § 4 — Internetportal zum Kulturgutschutz
 
@@ -111,6 +113,8 @@ Das Gesetz regelt
 2. Beschlussfassung über Grundsätze des gemeinsamen Verfahrens nach § 79 und
 
 3. Zusammenarbeit zwischen Bund und Ländern.
+
+Der Verwaltungsausschuss berät darüber hinaus die oberste für Kultur und Medien zuständige Bundesbehörde bei dem Betrieb des Internetportals. Ihm gehören zwei Vertreter oder Vertreterinnen der für Kultur und Medien zuständigen obersten Bundesbehörde und ein Vertreter oder eine Vertreterin jedes Landes an.
 
 (4) Der Verwaltungsausschuss trifft seine Beschlüsse mit der Mehrheit der abgegebenen Stimmen. Bei Entscheidungen über Fragen, die nicht die Aufgaben der Länder nach diesem Gesetz betreffen, kann ein Beschluss nicht gegen die Stimmen der Vertreter der für Kultur und Medien zuständigen obersten Bundesbehörde getroffen werden. Die Beschlüsse sind verbindlich für alle Länder, wenn sie mit einer Mehrheit von drei Vierteln der abgegebenen Stimmen getroffen werden. Ein Mehrheitsbeschluss im schriftlichen Verfahren ist möglich, wenn nicht drei Viertel der Mitglieder des Verwaltungsausschusses dem widersprechen.
 
@@ -146,6 +150,8 @@ Nationales Kulturgut unterliegt als Teil des kulturellen Erbes Deutschlands dem 
 
 2. seine Abwanderung einen wesentlichen Verlust für den deutschen Kulturbesitz bedeuten würde und deshalb sein Verbleib im Bundesgebiet im herausragenden kulturellen öffentlichen Interesse liegt.
 
+Werke lebender Urheber oder Hersteller dürfen nur mit deren Zustimmung eingetragen werden.
+
 (2) Eine Sachgesamtheit ist auch dann nach Absatz 1 in ein Verzeichnis national wertvollen Kulturgutes einzutragen, wenn die Sachgesamtheit als solche, nicht aber zwingend ihre einzelnen Bestandteile die Kriterien nach Absatz 1 erfüllen. Einer Eintragung steht nicht entgegen, wenn eine Sachgesamtheit
 
 1. teilweise zerstört ist,
@@ -157,6 +163,8 @@ Nationales Kulturgut unterliegt als Teil des kulturellen Erbes Deutschlands dem 
 (3) Zuständig für die Eintragung in ein Verzeichnis national wertvollen Kulturgutes ist die oberste Landesbehörde des Landes, in dem sich das Kulturgut zum Zeitpunkt der Einleitung des Eintragungsverfahrens befindet. Die Zuständigkeit bleibt bestehen, bis die Entscheidung über die Eintragung unanfechtbar geworden ist.
 
 (4) Die Eintragung von Kulturgut im Eigentum der Kirchen und der als Körperschaften des öffentlichen Rechts anerkannten Religionsgemeinschaften richtet sich nach § 9.
+
+> (+++ § 7 Abs. 1 u. 2: Zur Anwendung vgl. § 9 Abs. 1 +++) (+++ § 7 Abs. 1 u. 2: Zur Anwendung vgl. § 10 Abs. 7 +++)
 
 ### § 8 — Nachträgliche Eintragung
 
@@ -248,6 +256,8 @@ Nationales Kulturgut unterliegt als Teil des kulturellen Erbes Deutschlands dem 
 
 (7) Der Eigentümer kann, sofern er nachweist, dass das Kulturgut die Alters- und Wertgrenzen der in § 24 Absatz 1 Nummer 1 in Bezug genommenen Verordnung übersteigt, entsprechend Absatz 1 auch unter Darlegung seines berechtigten Interesses und der Versicherung der Vollständigkeit und Wahrheit seiner Angaben beantragen, dass die zuständige Behörde verbindlich feststellt, dass die Voraussetzungen der Eintragung in das Verzeichnis national wertvollen Kulturgutes nicht vorliegen. Die zuständige Behörde kann den nach Absatz 2 berufenen Sachverständigenausschuss beteiligen. Die Absätze 4 und 6 Satz 5 gelten entsprechend. Die Ausfuhr von Kulturgut, für das eine solche verbindliche Feststellung vorliegt, unterliegt nicht der Genehmigungspflicht nach § 24 Absatz 1 Nummer 2.
 
+> (+++ § 14 Abs. 1 bis 5: Zur Anwendung vgl. § 13 Abs. 4 +++) (+++ § 14 Abs. 2: Zur Anwendung vgl. § 23 Abs. 4 +++)
+
 ### § 15 — Mitwirkungspflichten während des Eintragungsverfahrens
 
 (1) Im Verfahren zur Eintragung in ein Verzeichnis national wertvollen Kulturgutes ist der Eigentümer, hilfsweise der unmittelbare Besitzer, verpflichtet, der obersten Landesbehörde
@@ -257,6 +267,8 @@ Nationales Kulturgut unterliegt als Teil des kulturellen Erbes Deutschlands dem 
 2. geeignete Abbildungen des Kulturgutes zur Verfügung zu stellen oder deren Herstellung durch die zuständige oberste Landesbehörde oder eines oder einer durch sie Beauftragten zu gestatten und
 
 3. nicht ausschließliche, zeitlich unbefristete, weltweite Rechte zur Vervielfältigung und öffentlichen Zugänglichmachung der identifizierenden Angaben sowie der Abbildungen zur Nutzung für das Verzeichnis national wertvollen Kulturgutes einzuräumen oder zu übertragen.
+
+Urheberrechtliche Vorschriften bleiben unberührt.
 
 (2) Der Eigentümer, hilfsweise der unmittelbare Besitzer, ist während des Eintragungsverfahrens verpflichtet, jede Änderung der mitgeteilten Angaben nach Absatz 1 Satz 1 Nummer 1 unverzüglich der obersten Landesbehörde mitzuteilen.
 
@@ -334,6 +346,8 @@ Die Ausfuhr von Kulturgut ist verboten, wenn
 
 (6) Eine durch Drohung, Bestechung oder Kollusion erwirkte oder durch unrichtige oder unvollständige Angaben erschlichene Genehmigung ist nichtig.
 
+> (+++ § 22 Abs. 4 Satz 2: Zur Anwendung vgl. § 24 Abs. 6 +++) (+++ § 22 Abs. 4 u. 5: Zur Anwendung vgl. § 23 Abs. 10 +++) (+++ § 22 Abs. 5 u. 6: Zur Anwendung vgl. § 24 Abs. 9 +++)
+
 ### § 23 — Genehmigung der dauerhaften Ausfuhr von nationalem Kulturgut
 
 (1) Genehmigungspflichtig ist die dauerhafte Ausfuhr von nationalem Kulturgut nach § 6 in einen Mitgliedstaat oder einen Drittstaat.
@@ -355,6 +369,8 @@ Die Ausfuhr von Kulturgut ist verboten, wenn
 3. die Klärung ob und gegebenenfalls wann und in welcher Höhe eine Kulturgut bewahrende Einrichtung nach Nummer 1 Fördermittel für einen Ankauf aus öffentlichen und privaten Mitteln erhalten könnte,
 
 4. die sonstigen Modalitäten eines möglichen Ankaufes.
+
+Für die Festlegung eines angemessenen Preises nach Satz 3 Nummer 2 zieht die Kulturstiftung der Länder externen Sachverstand heran.
 
 (7) Sind die Bedingungen eines Ankaufes nach Absatz 6 geklärt, kann eine Kulturgut bewahrende Einrichtung nach Absatz 6 Nummer 1 dem Eigentümer auf dieser Basis und sofern die Finanzierung gesichert ist, ein Ankaufsangebot machen. Weist der Eigentümer nach, dass er den Ausfuhrantrag aufgrund einer wirtschaftlichen Notlage gestellt hat, wirken die beteiligten Bundes- und Landesbehörden darauf hin, dass die Finanzierung eines Ankaufes gesichert ist, und die Kulturgut bewahrende Einrichtung ein Ankaufsangebot unterbreitet. § 12 Absatz 2 bleibt unberührt.
 
@@ -385,6 +401,8 @@ Die Ausfuhr von Kulturgut ist verboten, wenn
 5. Nummer 14: 150 Jahre und 100 000 Euro;
 
 6. Nummer 15: 100 Jahre und 100 000 Euro.
+
+Münzen gelten nicht als archäologische Gegenstände nach Kategorie 1 des Anhangs I der Verordnung (EG) Nr. 116/2009, wenn es sie in großer Stückzahl gibt, sie für die Archäologie keinen relevanten Erkenntniswert haben und nicht von einem Mitgliedstaat als individualisierbare Einzelobjekte unter Schutz gestellt sind. Im Übrigen sind die Kategorien nach Absatz 2 Satz 1 im Lichte der Auslegung der Kategorien des Anhangs I der Verordnung (EG) Nr. 116/2009 anzuwenden.
 
 (3) Das für Kultur und Medien zuständige Mitglied der Bundesregierung wird ermächtigt, die Wertgrenzen zur Anpassung an die Preisentwicklungen in den für die in Absatz 2 Satz 1 genannten Kategorien relevanten Märkten in einer Rechtsverordnung, die der Zustimmung des Bundesrates bedarf, anzuheben.
 
@@ -476,7 +494,11 @@ Wer Kulturgut aus einem Mitgliedstaat einführt, hat, sofern es von einem Mitgli
 
 (1) Die Einfuhr von Kulturgut ist unrechtmäßig, wenn sie
 
-1. gegen § 28 Nummer 1 oder 2 verstößt und das Kulturgut a)nach dem 31. Dezember 1992 aus dem Hoheitsgebiet eines anderen Mitgliedstaates verbracht worden ist oderb)nach dem 26. April 2007 aus dem Hoheitsgebiet eines Vertragsstaates verbracht worden ist, nach dem 31. Dezember 1992 aus dem Hoheitsgebiet eines anderen Mitgliedstaates verbracht worden ist oder nach dem 26. April 2007 aus dem Hoheitsgebiet eines Vertragsstaates verbracht worden ist,
+1. gegen § 28 Nummer 1 oder 2 verstößt und das Kulturgut
+
+a) nach dem 31. Dezember 1992 aus dem Hoheitsgebiet eines anderen Mitgliedstaates verbracht worden ist oder
+
+b) nach dem 26. April 2007 aus dem Hoheitsgebiet eines Vertragsstaates verbracht worden ist,
 
 2. gegen § 28 Nummer 3 verstößt oder
 
@@ -488,9 +510,15 @@ Wer Kulturgut aus einem Mitgliedstaat einführt, hat, sofern es von einem Mitgli
 
 (1) Die zuständige Behörde hat Kulturgut sicherzustellen,
 
-1. wenn aufgrund konkreter Anhaltspunkte der hinreichende Verdacht besteht, dass es a)entgegen einem Verbot nach § 21 Nummer 1 bis 4 ausgeführt werden soll oderb)entgegen einem Verbot nach § 28 eingeführt worden ist, oder entgegen einem Verbot nach § 21 Nummer 1 bis 4 ausgeführt werden soll oder entgegen einem Verbot nach § 28 eingeführt worden ist, oder
+1. wenn aufgrund konkreter Anhaltspunkte der hinreichende Verdacht besteht, dass es
+
+a) entgegen einem Verbot nach § 21 Nummer 1 bis 4 ausgeführt werden soll oder
+
+b) entgegen einem Verbot nach § 28 eingeführt worden ist, oder
 
 2. wenn bei der Einfuhr die nach § 30 erforderlichen Unterlagen nicht vorgelegt werden.
+
+In den Fällen der Nummer 1 ist § 52 Absatz 2 entsprechend anwendbar.
 
 (2) Nach Sicherstellung des Kulturgutes ist dem bisherigen Gewahrsamsinhaber eine Bescheinigung auszuhändigen, die das sichergestellte Kulturgut und den Grund der Sicherstellung nennt. Wird Kulturgut während der Versendung sichergestellt, ist im Falle der Einfuhr dem im Bundesgebiet ansässigen Empfänger und im Falle der Ausfuhr dem im Bundesgebiet ansässigen Versender nach erfolgter Sicherstellung eine Bescheinigung im Sinne des Satzes 1 auszuhändigen. Kann eine Bescheinigung nicht ausgehändigt werden, so ist über die Sicherstellung eine Niederschrift aufzunehmen, die auch erkennen lässt, warum eine Bescheinigung nicht ausgestellt worden ist.
 
@@ -516,9 +544,19 @@ Wer Kulturgut aus einem Mitgliedstaat einführt, hat, sofern es von einem Mitgli
 
 2. die Voraussetzungen des § 33 Absatz 1 Nummer 1 Buchstabe a entfallen sind,
 
-3. im Falle des § 33 Absatz 1 Nummer 1 Buchstabe b a)die Voraussetzungen des Rückgabeanspruchs nach Kapitel 5 dieses Gesetzes offensichtlich nicht vorliegen oderb)die Verjährung des Rückgabeanspruchs nach Kapitel 5 dieses Gesetzes eingetreten ist, die Voraussetzungen des Rückgabeanspruchs nach Kapitel 5 dieses Gesetzes offensichtlich nicht vorliegen oder die Verjährung des Rückgabeanspruchs nach Kapitel 5 dieses Gesetzes eingetreten ist,
+3. im Falle des § 33 Absatz 1 Nummer 1 Buchstabe b
 
-4. im Falle des § 33 Absatz 1 Nummer 1 Buchstabe b die Sicherstellung im Hinblick auf einen Anspruch aus § 50 oder § 52 erfolgt ist und a)nicht innerhalb von sechs Kalendermonaten nach Unterrichtung nach § 62 Absatz 1 Nummer 1 oder Absatz 2 Nummer 1 um eine Rückgabe nach § 50 oder § 52 ersucht worden ist,b)eine gütliche Einigung zwischen dem ersuchenden Mitgliedstaat oder Vertragsstaat und dem Rückgabeschuldner erzielt worden ist oderc)die Entscheidung über die Klage auf Rückgabe rechtskräftig geworden ist, nicht innerhalb von sechs Kalendermonaten nach Unterrichtung nach § 62 Absatz 1 Nummer 1 oder Absatz 2 Nummer 1 um eine Rückgabe nach § 50 oder § 52 ersucht worden ist, eine gütliche Einigung zwischen dem ersuchenden Mitgliedstaat oder Vertragsstaat und dem Rückgabeschuldner erzielt worden ist oder die Entscheidung über die Klage auf Rückgabe rechtskräftig geworden ist,
+a) die Voraussetzungen des Rückgabeanspruchs nach Kapitel 5 dieses Gesetzes offensichtlich nicht vorliegen oder
+
+b) die Verjährung des Rückgabeanspruchs nach Kapitel 5 dieses Gesetzes eingetreten ist,
+
+4. im Falle des § 33 Absatz 1 Nummer 1 Buchstabe b die Sicherstellung im Hinblick auf einen Anspruch aus § 50 oder § 52 erfolgt ist und
+
+a) nicht innerhalb von sechs Kalendermonaten nach Unterrichtung nach § 62 Absatz 1 Nummer 1 oder Absatz 2 Nummer 1 um eine Rückgabe nach § 50 oder § 52 ersucht worden ist,
+
+b) eine gütliche Einigung zwischen dem ersuchenden Mitgliedstaat oder Vertragsstaat und dem Rückgabeschuldner erzielt worden ist oder
+
+c) die Entscheidung über die Klage auf Rückgabe rechtskräftig geworden ist,
 
 5. im Falle des § 33 Absatz 1 Nummer 1 Buchstabe b die Sicherstellung im Hinblick auf einen Anspruch aus § 51 erfolgt ist und eine Rückgabe erfolgen soll,
 
@@ -550,6 +588,8 @@ Wer Kulturgut aus einem Mitgliedstaat einführt, hat, sofern es von einem Mitgli
 
 2. das Kulturgut nicht innerhalb der Frist nach § 36 Absatz 2 Satz 2 abholt.
 
+Die Anordnung der Einziehung ist nach Landesrecht öffentlich bekannt zu machen und im Internetportal nach § 4 zu veröffentlichen. Sie ist unverzüglich der für Kultur und Medien zuständigen obersten Bundesbehörde zur Erfüllung der Aufgaben nach § 62 mitzuteilen.
+
 (2) Die zuständige Behörde kann das eingezogene Kulturgut einer Kulturgut bewahrenden Einrichtung in Verwahrung geben.
 
 ### § 38 — Folgen der Einziehung; Entschädigung
@@ -568,6 +608,8 @@ Wer Kulturgut aus einem Mitgliedstaat einführt, hat, sofern es von einem Mitgli
 
 3. es nach den Umständen, welche die Sicherstellung und Einziehung begründet haben, aufgrund anderer gesetzlicher Vorschriften zulässig wäre, das Kulturgut dem Eigentümer ohne Entschädigung dauernd zu entziehen.
 
+Satz 1 ist nicht anzuwenden, soweit die Nichtgewährung der Entschädigung eine unbillige Härte wäre.
+
 (5) In den Fällen des Absatzes 3 wird eine Entschädigung nicht gewährt, wenn
 
 1. der Dritte wenigstens leichtfertig dazu beigetragen hat, dass die Voraussetzungen der Sicherstellung des Kulturgutes vorlagen,
@@ -575,6 +617,8 @@ Wer Kulturgut aus einem Mitgliedstaat einführt, hat, sofern es von einem Mitgli
 2. der Dritte das Recht an dem Kulturgut in Kenntnis der Umstände, die die Einziehung zugelassen haben, erworben hat oder
 
 3. es nach den Umständen, die die Sicherstellung und Einziehung begründet haben, aufgrund anderer gesetzlicher Vorschriften zulässig wäre, das Recht an dem Kulturgut dem Dritten ohne Entschädigung dauernd zu entziehen.
+
+Satz 1 ist nicht anzuwenden, soweit die Nichtgewährung der Entschädigung eine unbillige Härte wäre.
 
 (6) Der Anspruch auf Entschädigung nach den Absätzen 2 oder 3 erlischt 30 Jahre nach der Bekanntmachung der Anordnung der Einziehung.
 
@@ -632,6 +676,8 @@ Die notwendigen Kosten (Gebühren und Auslagen) für die Sicherstellung, Verwahr
 
 7. eine schriftliche oder elektronisch übermittelte Erklärung des Einlieferers oder Veräußerers einzuholen, dass dieser berechtigt ist, über das Kulturgut zu verfügen.
 
+Die Pflichten nach Satz 1 Nummer 2 lassen urheberrechtliche Vorschriften unberührt. Die Pflichten nach Satz 1 Nummer 3 bis 6 sind nach Maßgabe des zumutbaren Aufwandes, insbesondere der wirtschaftlichen Zumutbarkeit, zu erfüllen.
+
 (2) Die zusätzlichen Sorgfaltspflichten nach Absatz 1 sind nicht anzuwenden
 
 1. für den gewerblichen Buchhandel mit Ausnahme des Antiquariatshandels und
@@ -644,6 +690,10 @@ Die notwendigen Kosten (Gebühren und Auslagen) für die Sicherstellung, Verwahr
 
 2. dessen Wert 5 000 Euro nicht übersteigt.
 
+Münzen gelten nicht als archäologisches Kulturgut im Sinne des Satzes 1 Nummer 1, wenn es sie in großer Stückzahl gibt und sie für die Archäologie keinen relevanten Erkenntniswert haben. Maßgeblicher Wert ist bei einem Kauf der gezahlte Preis, in sonstigen Fällen ein begründeter inländischer Schätzwert.
+
+> (+++ § 42 Abs. 2 u. 3: Zur Anwendung vgl. § 43 Satz 3 +++) (+++ § 42 Abs. 3: Zur Nichtanwendung vgl. § 44 Satz 2 +++)
+
 ### § 43 — Erleichterte Sorgfaltspflichten beim gewerblichen Inverkehrbringen
 
 Erleichterte Sorgfaltspflichten gelten, wenn
@@ -654,6 +704,8 @@ Erleichterte Sorgfaltspflichten gelten, wenn
 
 3. jemand für den Urheber oder Hersteller das von diesem geschaffene Kulturgut in Verkehr bringt.
 
+Die erleichterten Sorgfaltspflichten umfassen zusätzlich zu den Pflichten nach § 41 nur diejenigen nach § 42 Absatz 1 Nummer 1 und 2. § 42 Absatz 2 und 3 ist entsprechend anzuwenden.
+
 ### § 44 — Erhöhte Sorgfaltspflichten beim gewerblichen Inverkehrbringen
 
 Beim gewerblichen Inverkehrbringen ist der Maßstab des zumutbaren Aufwandes nach § 42 Absatz 1 Satz 3 nicht für Kulturgut anzuwenden,
@@ -662,7 +714,13 @@ Beim gewerblichen Inverkehrbringen ist der Maßstab des zumutbaren Aufwandes nac
 
 2. das aus einem Mitgliedstaat oder Vertragsstaat stammt, für den der Internationale Museumsrat eine Rote Liste gefährdeter Kulturgüter veröffentlicht hat, oder
 
-3. für das ein Verbot zur Ein- oder Ausfuhr sowie zum Inverkehrbringen nach einer Verordnung der Europäischen Union maßgebend ist, das folgenden Zwecken dient: a)der Durchführung einer vom Rat der Europäischen Union im Bereich der Gemeinsamen Außen- und Sicherheitspolitik beschlossenen wirtschaftlichen Sanktionsmaßnahme oderb)dem Artenschutz. der Durchführung einer vom Rat der Europäischen Union im Bereich der Gemeinsamen Außen- und Sicherheitspolitik beschlossenen wirtschaftlichen Sanktionsmaßnahme oder dem Artenschutz.
+3. für das ein Verbot zur Ein- oder Ausfuhr sowie zum Inverkehrbringen nach einer Verordnung der Europäischen Union maßgebend ist, das folgenden Zwecken dient:
+
+a) der Durchführung einer vom Rat der Europäischen Union im Bereich der Gemeinsamen Außen- und Sicherheitspolitik beschlossenen wirtschaftlichen Sanktionsmaßnahme oder
+
+b) dem Artenschutz.
+
+Auf Kulturgut nach Satz 1 ist § 42 Absatz 3 nicht anzuwenden.
 
 ### § 45 — Aufzeichnungs- und Aufbewahrungspflichten
 
@@ -679,6 +737,8 @@ Beim gewerblichen Inverkehrbringen ist der Maßstab des zumutbaren Aufwandes nac
 1. die Aufzeichnungen nach § 45 vorzulegen oder
 
 2. Auskunft über die nach § 41 Absatz 1 über ein Kulturgut gewonnenen Informationen zu erteilen.
+
+Die nach Satz 1 vorzulegenden Aufzeichnungen und zu erteilenden Auskünfte beschränken sich auf die Informationen, die für die zuständigen Behörden zur Durchführung ihrer Aufgaben nach diesem Gesetz erforderlich sind.
 
 (2) § 29 der Gewerbeordnung bleibt unberührt.
 
@@ -758,6 +818,8 @@ Ist Kulturgut entgegen einem im Amtsblatt der Europäischen Union veröffentlich
 
 2. in einem Bestandsverzeichnis kirchlicher oder anderer religiöser Einrichtungen in den Mitgliedstaaten aufgeführt ist, in denen es nach den in diesem Mitgliedstaat geltenden Rechtsvorschriften besonderen Schutzregelungen unterliegt.
 
+Die Ansprüche nach Satz 1 erlöschen 75 Jahre nach ihrem Entstehen. Ein Anspruch erlischt nicht nach Satz 2, wenn der ersuchende Mitgliedstaat in seinem Recht bestimmt, dass solche Rückgabeansprüche nicht erlöschen.
+
 (2) Rückgabeansprüche verjähren außer in den Fällen des Absatzes 1 ohne Rücksicht auf die Kenntnis in 30 Jahren ab dem Zeitpunkt der unrechtmäßigen Verbringung des Kulturgutes aus dem Hoheitsgebiet des ersuchenden Mitgliedstaates oder Vertragsstaates.
 
 (3) Alle anderen Ansprüche auf Rückgabe von Kulturgut nach diesem Abschnitt verjähren nach drei Jahren.
@@ -808,6 +870,8 @@ Stellen zu demselben Kulturgut mehrere Staaten oder zuständige Behörden des He
 
 7. Unterstützung des Bundes bei der Rückgabe von Kulturgut.
 
+(2) Zur Unterstützung nach Absatz 1 Nummer 3 ist die zuständige Behörde nur verpflichtet, wenn ein Mitgliedstaat innerhalb von sechs Monaten nach Unterrichtung nach § 62 Absatz 1 Nummer 1 der zuständigen Behörde mitteilt, dass es sich um ein Kulturgut im Sinne des Artikels 2 Nummer 1 der Richtlinie 2014/60/EU handelt. Lässt ein Mitgliedstaat diese Frist ohne diese Mitteilung verstreichen, so ist die zuständige Behörde nicht mehr verpflichtet, Maßnahmen nach Absatz 1 Nummer 4 und 5 zu ergreifen.
+
 ### § 62 — Aufgaben der obersten Bundesbehörden
 
 (1) Die für Kultur und Medien zuständige oberste Bundesbehörde hat folgende Aufgaben:
@@ -828,7 +892,13 @@ Stellen zu demselben Kulturgut mehrere Staaten oder zuständige Behörden des He
 
 (1) Die Klage eines ersuchenden Mitgliedstaates oder Vertragsstaates auf Rückgabe ist nur dann zulässig, wenn der Klageschrift folgende Unterlagen beigefügt sind:
 
-1. eine geeignete Beschreibung des Kulturgutes mit Angaben über a)die Identität und Herkunft,b)den tatsächlichen oder mutmaßlichen Zeitpunkt der Verbringung undc)den tatsächlichen oder mutmaßlichen Ort der Belegenheit im Bundesgebiet, die Identität und Herkunft, den tatsächlichen oder mutmaßlichen Zeitpunkt der Verbringung und den tatsächlichen oder mutmaßlichen Ort der Belegenheit im Bundesgebiet,
+1. eine geeignete Beschreibung des Kulturgutes mit Angaben über
+
+a) die Identität und Herkunft,
+
+b) den tatsächlichen oder mutmaßlichen Zeitpunkt der Verbringung und
+
+c) den tatsächlichen oder mutmaßlichen Ort der Belegenheit im Bundesgebiet,
 
 2. eine Erklärung, dass es sich um ein nach nationalen Rechtsvorschriften oder Verwaltungsverfahren des ersuchenden Mitgliedstaates oder Vertragsstaates nationales Kulturgut handelt, und
 
@@ -879,6 +949,8 @@ Hat die zuständige Behörde das Kulturgut, über dessen Rückgabe das Gericht z
 1. den Erwerb des Kulturgutes und
 
 2. die notwendigen Maßnahmen zur Erhaltung des Kulturgutes.
+
+Die Entschädigung darf die Aufwendungen nicht übersteigen. Für entgangenen Gewinn ist keine Entschädigung zu zahlen.
 
 (2) Bleibt das Kulturgut auch nach der Rückgabe Eigentum des Eigenbesitzers, so hat der ersuchende Mitgliedstaat oder Vertragsstaat dem Rückgabeschuldner abweichend von Absatz 1 nur die Aufwendungen zu erstatten, die dem Rückgabeschuldner daraus entstanden sind, dass er darauf vertraut hat, das Kulturgut im Bundesgebiet belassen zu dürfen.
 
@@ -942,6 +1014,8 @@ Wer Eigentümer des Kulturgutes ist, das unrechtmäßig ausgeführt worden ist u
 
 2. kein Verfahren zur Eintragung in ein Verzeichnis national wertvollen Kulturgutes eingeleitet werden kann.
 
+Die Rückgabezusage kann nicht aufgehoben, zurückgenommen oder widerrufen werden und ist für die Aufenthaltsdauer des Kulturgutes im Bundesgebiet sofort vollziehbar.
+
 (2) Bis zur Rückgabe des Kulturgutes an den Verleiher, höchstens jedoch für die Dauer der erteilten Rückgabezusage, sind gerichtliche Klagen auf Herausgabe, Arrestverfügungen, Pfändungen und Beschlagnahmen des Kulturgutes sowie behördliche Vollstreckungsmaßnahmen oder Sicherstellungen nach diesem Gesetz oder anderen Rechtsvorschriften nicht zulässig.
 
 (3) Die Ausfuhr nach Ablauf des Leihvertrages unterliegt nicht der Genehmigungspflicht nach § 24.
@@ -984,9 +1058,15 @@ Wer Eigentümer des Kulturgutes ist, das unrechtmäßig ausgeführt worden ist u
 
 (1) Die für Kultur und Medien zuständige oberste Bundesbehörde erteilt den zuständigen zentralen Stellen eines Mitgliedstaates auf begründetes Ersuchen,
 
-1. soweit es für deren Prüfung erforderlich ist, Auskunft, ob a)die Voraussetzungen für ein Rückgabeersuchen oder eine Klage auf Rückgabe gegeben sind oderb)die Voraussetzungen für die Erteilung einer Ausfuhrgenehmigung nach der Verordnung (EG) Nr. 116/2009 gegeben sind, sowie die Voraussetzungen für ein Rückgabeersuchen oder eine Klage auf Rückgabe gegeben sind oder die Voraussetzungen für die Erteilung einer Ausfuhrgenehmigung nach der Verordnung (EG) Nr. 116/2009 gegeben sind, sowie
+1. soweit es für deren Prüfung erforderlich ist, Auskunft, ob
+
+a) die Voraussetzungen für ein Rückgabeersuchen oder eine Klage auf Rückgabe gegeben sind oder
+
+b) die Voraussetzungen für die Erteilung einer Ausfuhrgenehmigung nach der Verordnung (EG) Nr. 116/2009 gegeben sind, sowie
 
 2. Auskünfte, die zur Auffindung und Rückgabe von gestohlenem oder unrechtmäßig in das Bundesgebiet eingeführtem Kulturgut beitragen können.
+
+Die Auskunftserteilung nach Satz 1 Nummer 1 und 2 umfasst neben nichtpersonenbezogenen Daten den Namen und die ladungsfähige Anschrift der derzeitigen oder vorherigen Eigentümer oder Besitzer, soweit dies für die Prüfung der zuständigen Stelle des anderen Mitgliedstaates erforderlich ist.
 
 (2) Das Auswärtige Amt erteilt einem Vertragsstaat auf begründetes Ersuchen
 
@@ -1089,6 +1169,8 @@ Ist eine Straftat nach § 83 oder eine Ordnungswidrigkeit nach § 84 Absatz 1 od
 1. Gegenstände, auf die sich die Straftat oder Ordnungswidrigkeit bezieht, oder
 
 2. Gegenstände, die durch sie hervorgebracht oder zu ihrer Begehung oder Vorbereitung gebraucht worden oder bestimmt gewesen sind.
+
+§ 74a des Strafgesetzbuches und § 23 des Gesetzes über Ordnungswidrigkeiten sind anzuwenden.
 
 ### § 86 — Besondere Voraussetzung der Verwertung von Kulturgut
 

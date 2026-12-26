@@ -1,6 +1,4 @@
-# Verordnung zur Übertragung der Ermächtigung zum Erlaß von
-Rechtsverordnungen nach dem Bundeswasserstraßengesetz über die Zulassung des
-Befahrens von Talsperren und Speicherbecken mit Wasserfahrzeugen
+# Verordnung zur Übertragung der Ermächtigung zum Erlaß von Rechtsverordnungen nach dem Bundeswasserstraßengesetz über die Zulassung des Befahrens von Talsperren und Speicherbecken mit Wasserfahrzeugen
 
 **Abkürzung:** WaStrGTalspErmV
 **Ausfertigungsdatum:** 1969-10-24
@@ -21,3 +19,5 @@ Die Generaldirektion Wasserstraßen und Schifffahrt wird ermächtigt, Rechtsvero
 Diese Verordnung tritt am Tage nach ihrer Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Verkehr und für das Post- und Fernmeldewesen

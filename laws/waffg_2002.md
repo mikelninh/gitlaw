@@ -2,11 +2,130 @@
 
 **Abkürzung:** WaffG 2002
 **Ausfertigungsdatum:** 2002-10-11
-**Stand:** Zuletzt geändert durch Art. 2 Abs. 10 G v. 20.3.2026 I Nr. 95
+**Stand:** Zuletzt geändert durch Art. 12 Abs. 20 G v. 22.10.2026 I Nr. 318
 
 ---
 
 ### Inhaltsübersicht
+
+| Abschnitt 1 |  |
+| --- | --- |
+| Allgemeine Bestimmungen |  |
+| § 1 | Gegenstand und Zweck des Gesetzes, Begriffsbestimmungen |
+| § 2 | Grundsätze des Umgangs mit Waffen oder Munition, Waffenliste |
+| § 3 | Umgang mit Waffen oder Munition durch Kinder und Jugendliche |
+| Abschnitt 2 |  |
+| Umgang mit Waffen oder Munition |  |
+| Unterabschnitt 1 |  |
+| Allgemeine Voraussetzungen für Waffen- und Munitionserlaubnisse |  |
+| § 4 | Voraussetzungen für eine Erlaubnis |
+| § 5 | Zuverlässigkeit |
+| § 6 | Persönliche Eignung |
+| § 6a | Nachbericht |
+| § 6b | Mitteilungspflichten der Waffenbehörden an die Jagdbehörden |
+| § 7 | Sachkunde |
+| § 8 | Bedürfnis, allgemeine Grundsätze |
+| § 9 | Inhaltliche Beschränkungen, Nebenbestimmungen und Anordnungen |
+| Unterabschnitt 2 |  |
+| Erlaubnisse für einzelne Arten des Umgangs mit Waffen oder Munition, Ausnahmen |  |
+| Ausnahmen |  |
+| § 10 | Erteilung von Erlaubnissen zum Erwerb, Besitz, Führen und Schießen |
+| § 11 | Erwerb und Besitz von Schusswaffen oder Munition mit Bezug zu einem anderen Mitgliedstaat |
+| § 12 | Ausnahmen von den Erlaubnispflichten |
+| Unterabschnitt 3 |  |
+| Besondere Erlaubnistatbestände für bestimmte Personengruppen |  |
+| § 13 | Erwerb und Besitz von Schusswaffen und Munition durch Jäger, Führen und Schießen zu Jagdzwecken |
+| § 14 | Erwerb und Besitz von Schusswaffen und Munition durch Sportschützen |
+| § 15 | Schießsportverbände, schießsportliche Vereine |
+| § 15a | Sportordnungen |
+| § 15b | Fachbeirat Schießsport |
+| § 16 | Erwerb und Besitz von Schusswaffen und Munition durch Brauchtumsschützen, Führen von Waffen und Schießen zur Brauchtumspflege |
+| § 17 | Erwerb und Besitz von Schusswaffen oder Munition durch Waffen- oder Munitionssammler |
+| § 18 | Erwerb und Besitz von Schusswaffen oder Munition durch Waffen- oder Munitionssachverständige |
+| § 19 | Erwerb und Besitz von Schusswaffen und Munition, Führen von Schusswaffen durch gefährdete Personen |
+| § 20 | Erwerb und Besitz von Schusswaffen durch Erwerber infolge eines Erbfalls |
+| Unterabschnitt 4 |  |
+| Besondere Erlaubnistatbestände für Waffenherstellung, Waffenhandel, Schießstätten, Bewachungsunternehmer |  |
+| § 21 | Gewerbsmäßige Waffenherstellung, Waffenhandel |
+| § 21a | Stellvertretungserlaubnis |
+| § 22 | Fachkunde |
+| § 23 | (weggefallen) |
+| § 24 | Kennzeichnungspflicht, Markenanzeigepflicht |
+| § 25 | Verordnungsermächtigungen |
+| § 25a | Anordnungen zur Kennzeichnung |
+| § 26 | Nichtgewerbsmäßige Waffenherstellung |
+| § 27 | Schießstätten, Schießen durch Minderjährige auf Schießstätten |
+| § 27a | Sicherheitstechnische Prüfung von Schießstätten; Verordnungsermächtigung |
+| § 28 | Erwerb, Besitz und Führen von Schusswaffen und Munition durch Bewachungsunternehmer und ihr Bewachungspersonal |
+| § 28a | Erwerb, Besitz und Führen von Schusswaffen und Munition durch Bewachungsunternehmen und ihr Bewachungspersonal für Bewachungsaufgaben nach § 31 Absatz 1 der Gewerbeordnung |
+| Unterabschnitt 5 |  |
+| Verbringen und Mitnahme von Waffen oder Munition in den, durch den oder aus dem Geltungsbereich des Gesetzes |  |
+| § 29 | Verbringen von Waffen oder Munition in den, durch den oder aus dem Geltungsbereich dieses Gesetzes |
+| § 30 | Allgemeine Erlaubnis zum Verbringen von Waffen oder Munition aus dem Geltungsbereich dieses Gesetzes in andere Mitgliedstaaten |
+| § 31 | (weggefallen) |
+| § 32 | Mitnahme von Waffen oder Munition in den, durch den oder aus dem Geltungsbereich des Gesetzes, Europäischer Feuerwaffenpass |
+| § 33 | Anmelde- und Nachweispflichten, Befugnisse der Überwachungsbehörden beim Verbringen oder der Mitnahme von Waffen oder Munition in den, durch den oder aus dem Geltungsbereich dieses Gesetzes |
+| Unterabschnitt 6 |  |
+| Obhutspflichten, Anzeige-, Hinweis- und Nachweispflichten |  |
+| § 34 | Überlassen von Waffen oder Munition, Prüfung der Erwerbsberechtigung, Anzeigepflicht |
+| § 35 | Werbung, Hinweispflichten, Handelsverbote |
+| § 36 | Aufbewahrung von Waffen oder Munition |
+| § 37 | Anzeigepflichten der gewerblichen Waffenhersteller und Waffenhändler |
+| § 37a | Anzeigepflichten der Inhaber einer Waffenbesitzkarte oder einer gleichgestellten anderen Erlaubnis zum Erwerb und Besitz und der Inhaber einer nichtgewerbsmäßigen Waffenherstellungserlaubnis |
+| § 37b | Anzeige der Vernichtung, der Unbrauchbarmachung und des Abhandenkommens |
+| § 37c | Anzeigepflichten bei Inbesitznahme |
+| § 37d | Anzeige von unbrauchbar gemachten Schusswaffen |
+| § 37e | Ausnahmen von der Anzeigepflicht |
+| § 37f | Inhalt der Anzeigen |
+| § 37g | Eintragungen in die Waffenbesitzkarte |
+| § 37h | Ausstellung einer Anzeigebescheinigung |
+| § 37i | Mitteilungspflicht bei Umzug ins Ausland und bei Umzug im Ausland |
+| § 38 | Ausweispflichten |
+| § 39 | Auskunfts- und Vorzeigepflicht, Nachschau |
+| § 39a | Verordnungsermächtigung für die Ersatzdokumentation |
+| Unterabschnitt 6a |  |
+| Besondere Regelungen zum Umgang mit Salutwaffen und unbrauchbar gemachten Schusswaffen, zur Unbrauchbarmachung von Schusswaffen und zur Aufbewahrung von Salutwaffen |  |
+| § 39b | Erwerb, Besitz und Aufbewahrung von Salutwaffen |
+| § 39c | Unbrauchbarmachung von Schusswaffen und Umgang mit unbrauchbar gemachten Schusswaffen; Verordnungsermächtigung |
+| Unterabschnitt 7 |  |
+| Verbote |  |
+| § 40 | Verbotene Waffen |
+| § 41 | Waffenverbote für den Einzelfall |
+| § 42 | Verbot des Führens von Waffen und Messern bei öffentlichen Veranstaltungen; Verordnungsermächtigungen für Verbotszonen |
+| § 42a | Verbot des Führens von Anscheinswaffen und bestimmten tragbaren Gegenständen |
+| § 42b | Verbot des Führens von Waffen und Messern im öffentlichen Personenfernverkehr; Verordnungsermächtigung für Verbotszonen |
+| § 42c | Kontrollbefugnis zum Verbot des Führens von Waffen und Messern bei öffentlichen Veranstaltungen, im öffentlichen Personenfernverkehr und in Verbotszonen |
+| Abschnitt 3 |  |
+| Sonstige waffenrechtliche Vorschriften |  |
+| § 43 | Erhebung und Übermittlung personenbezogener Daten |
+| § 44 | Übermittlung an und von Meldebehörden |
+| § 44a | Behördliche Aufbewahrungspflichten |
+| § 45 | Rücknahme und Widerruf |
+| § 46 | Weitere Maßnahmen |
+| § 47 | Verordnungen zur Erfüllung internationaler Vereinbarungen oder zur Angleichung an Gemeinschaftsrecht |
+| § 48 | Sachliche Zuständigkeit |
+| § 49 | Örtliche Zuständigkeit |
+| § 50 | (weggefallen) |
+| Abschnitt 4 |  |
+| Straf- und Bußgeldvorschriften |  |
+| § 51 | Strafvorschriften |
+| § 52 | Strafvorschriften |
+| § 52a | (weggefallen) |
+| § 53 | Bußgeldvorschriften |
+| § 54 | Einziehung |
+| Abschnitt 5 |  |
+| Ausnahmen von der Anwendung des Gesetzes |  |
+| § 55 | Ausnahmen für oberste Bundes- und Landesbehörden, Bundeswehr, Polizei und Zollverwaltung, erheblich gefährdete Hoheitsträger sowie Bedienstete anderer Staaten |
+| § 56 | Sondervorschriften für Staatsgäste und andere Besucher |
+| § 57 | Kriegswaffen |
+| Abschnitt 6 |  |
+| Übergangsvorschriften, Verwaltungsvorschriften |  |
+| § 58 | Altbesitz; Übergangsvorschriften |
+| § 59 | Verwaltungsvorschriften |
+| § 60 | (weggefallen) |
+| § 60a | Übergangsvorschrift zu den Waffenbüchern |
+| Anlage 1 (zu § 1 Abs. 4) Begriffsbestimmungen |  |
+| Anlage 2 (zu § 2 Abs. 2 bis 4) Waffenliste |  |
 
 ## Abschnitt 1: Allgemeine Bestimmungen
 
@@ -18,7 +137,11 @@
 
 1. Schusswaffen oder ihnen gleichgestellte Gegenstände und
 
-2. tragbare Gegenstände,a)die ihrem Wesen nach dazu bestimmt sind, die Angriffs- oder Abwehrfähigkeit von Menschen zu beseitigen oder herabzusetzen, insbesondere Hieb- und Stoßwaffen;b)die, ohne dazu bestimmt zu sein, insbesondere wegen ihrer Beschaffenheit, Handhabung oder Wirkungsweise geeignet sind, die Angriffs- oder Abwehrfähigkeit von Menschen zu beseitigen oder herabzusetzen, und die in diesem Gesetz genannt sind. die ihrem Wesen nach dazu bestimmt sind, die Angriffs- oder Abwehrfähigkeit von Menschen zu beseitigen oder herabzusetzen, insbesondere Hieb- und Stoßwaffen; die, ohne dazu bestimmt zu sein, insbesondere wegen ihrer Beschaffenheit, Handhabung oder Wirkungsweise geeignet sind, die Angriffs- oder Abwehrfähigkeit von Menschen zu beseitigen oder herabzusetzen, und die in diesem Gesetz genannt sind.
+2. tragbare Gegenstände,
+
+a) die ihrem Wesen nach dazu bestimmt sind, die Angriffs- oder Abwehrfähigkeit von Menschen zu beseitigen oder herabzusetzen, insbesondere Hieb- und Stoßwaffen;
+
+b) die, ohne dazu bestimmt zu sein, insbesondere wegen ihrer Beschaffenheit, Handhabung oder Wirkungsweise geeignet sind, die Angriffs- oder Abwehrfähigkeit von Menschen zu beseitigen oder herabzusetzen, und die in diesem Gesetz genannt sind.
 
 (3) Umgang mit einer Waffe oder Munition hat, wer diese erwirbt, besitzt, überlässt, führt, verbringt, mitnimmt, damit schießt, herstellt, bearbeitet, instand setzt oder damit Handel treibt. Umgang mit einer Schusswaffe hat auch, wer diese unbrauchbar macht.
 
@@ -40,6 +163,8 @@
 
 2. die zuständigen Behörden des Bundes und der Länder.
 
+Die nach Landesrecht zuständigen Behörden sind vor der Entscheidung zu hören. Die Entscheidung ist für den Geltungsbereich dieses Gesetzes allgemein verbindlich. Sie ist im Bundesanzeiger bekannt zu machen.
+
 > (+++ § 2 Abs. 1 bis 4: Zur Nichtanwendung vgl. § 2 Nr. 1 Buchst. a WaffGBundFreistV +++)
 
 ### § 3 — Umgang mit Waffen oder Munition durch Kinder und Jugendliche
@@ -50,8 +175,7 @@
 
 (3) Die zuständige Behörde kann für Kinder und Jugendliche allgemein oder für den Einzelfall Ausnahmen von Alterserfordernissen zulassen, wenn besondere Gründe vorliegen und öffentliche Interessen nicht entgegenstehen.
 
-## Unterabschnitt 1: Allgemeine Voraussetzungen für
-Waffen- und Munitionserlaubnisse
+## Unterabschnitt 1: Allgemeine Voraussetzungen für Waffen- und Munitionserlaubnisse
 
 ### § 4 — Voraussetzungen für eine Erlaubnis
 
@@ -81,17 +205,55 @@ Waffen- und Munitionserlaubnisse
 
 (1) Die erforderliche Zuverlässigkeit besitzen Personen nicht,
 
-1. die rechtskräftig verurteilt worden sind a)wegen eines Verbrechens,b)wegen sonstiger vorsätzlicher Straftaten zu einer Freiheitsstrafe von mindestens einem Jahr oderc)zu einer Freiheitsstrafe oder Geldstrafe von mindestens 90 Tagessätzen wegen einer Straftat nach den §§ 80a, 83 Absatz 2, § 84 Absatz 1 bis 3, § 85 Absatz 1 Satz 1 und Absatz 2, § 87 Absatz 1, den §§ 87a, 88 Absatz 1, § 89 Absatz 1, § 89a Absatz 1 bis 3 und 8, § 89b Absatz 1, § 89c Absatz 1, 2 und 8, § 91 Absatz 1, § 95 Absatz 1, § 96 Absatz 2 oder § 97b des Strafgesetzbuches, nach § 98 des Strafgesetzbuches, soweit nicht ein Fall des § 98 Absatz 2 des Strafgesetzbuches vorliegt, nach § 99 Absatz 1 des Strafgesetzbuches, soweit nicht ein Fall des § 99 Absatz 3 des Strafgesetzbuches vorliegt, nach § 100a Absatz 1 in Verbindung mit Absatz 4 des Strafgesetzbuches oder nach den §§ 129, 129a Absatz 3 und 5 des Strafgesetzbuches, auch in Verbindung mit § 129b Absatz 1 des Strafgesetzbuches,wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung zehn Jahre noch nicht verstrichen sind, wegen eines Verbrechens, wegen sonstiger vorsätzlicher Straftaten zu einer Freiheitsstrafe von mindestens einem Jahr oder zu einer Freiheitsstrafe oder Geldstrafe von mindestens 90 Tagessätzen wegen einer Straftat nach den §§ 80a, 83 Absatz 2, § 84 Absatz 1 bis 3, § 85 Absatz 1 Satz 1 und Absatz 2, § 87 Absatz 1, den §§ 87a, 88 Absatz 1, § 89 Absatz 1, § 89a Absatz 1 bis 3 und 8, § 89b Absatz 1, § 89c Absatz 1, 2 und 8, § 91 Absatz 1, § 95 Absatz 1, § 96 Absatz 2 oder § 97b des Strafgesetzbuches, nach § 98 des Strafgesetzbuches, soweit nicht ein Fall des § 98 Absatz 2 des Strafgesetzbuches vorliegt, nach § 99 Absatz 1 des Strafgesetzbuches, soweit nicht ein Fall des § 99 Absatz 3 des Strafgesetzbuches vorliegt, nach § 100a Absatz 1 in Verbindung mit Absatz 4 des Strafgesetzbuches oder nach den §§ 129, 129a Absatz 3 und 5 des Strafgesetzbuches, auch in Verbindung mit § 129b Absatz 1 des Strafgesetzbuches,
+1. die rechtskräftig verurteilt worden sind
 
-2. bei denen Tatsachen die Annahme rechtfertigen, dass sie a)Waffen oder Munition missbräuchlich oder leichtfertig verwenden werden,b)mit Waffen oder Munition nicht vorsichtig oder sachgemäß umgehen oder diese Gegenstände nicht sorgfältig verwahren werden,c)Waffen oder Munition Personen überlassen werden, die zur Ausübung der tatsächlichen Gewalt über diese Gegenstände nicht berechtigt sind. Waffen oder Munition missbräuchlich oder leichtfertig verwenden werden, mit Waffen oder Munition nicht vorsichtig oder sachgemäß umgehen oder diese Gegenstände nicht sorgfältig verwahren werden, Waffen oder Munition Personen überlassen werden, die zur Ausübung der tatsächlichen Gewalt über diese Gegenstände nicht berechtigt sind.
+a) wegen eines Verbrechens,
+
+b) wegen sonstiger vorsätzlicher Straftaten zu einer Freiheitsstrafe von mindestens einem Jahr oder
+
+c) zu einer Freiheitsstrafe oder Geldstrafe von mindestens 90 Tagessätzen wegen einer Straftat nach den §§ 80a, 83 Absatz 2, § 84 Absatz 1 bis 3, § 85 Absatz 1 Satz 1 und Absatz 2, § 87 Absatz 1, den §§ 87a, 88 Absatz 1, § 89 Absatz 1, § 89a Absatz 1 bis 3 und 8, § 89b Absatz 1, § 89c Absatz 1, 2 und 8, § 91 Absatz 1, § 95 Absatz 1, § 96 Absatz 2 oder § 97b des Strafgesetzbuches, nach § 98 des Strafgesetzbuches, soweit nicht ein Fall des § 98 Absatz 2 des Strafgesetzbuches vorliegt, nach § 99 Absatz 1 des Strafgesetzbuches, soweit nicht ein Fall des § 99 Absatz 3 des Strafgesetzbuches vorliegt, nach § 100a Absatz 1 in Verbindung mit Absatz 4 des Strafgesetzbuches oder nach den §§ 129, 129a Absatz 3 und 5 des Strafgesetzbuches, auch in Verbindung mit § 129b Absatz 1 des Strafgesetzbuches,
+
+wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung zehn Jahre noch nicht verstrichen sind,
+
+2. bei denen Tatsachen die Annahme rechtfertigen, dass sie
+
+a) Waffen oder Munition missbräuchlich oder leichtfertig verwenden werden,
+
+b) mit Waffen oder Munition nicht vorsichtig oder sachgemäß umgehen oder diese Gegenstände nicht sorgfältig verwahren werden,
+
+c) Waffen oder Munition Personen überlassen werden, die zur Ausübung der tatsächlichen Gewalt über diese Gegenstände nicht berechtigt sind.
 
 (2) Die erforderliche Zuverlässigkeit besitzen in der Regel Personen nicht,
 
-1. a)die wegen einer vorsätzlichen Straftat,b)die wegen einer fahrlässigen Straftat im Zusammenhang mit dem Umgang mit Waffen, Munition oder explosionsgefährlichen Stoffen oder wegen einer fahrlässigen gemeingefährlichen Straftat,c)die wegen einer Straftat nach dem Waffengesetz, dem Gesetz über die Kontrolle von Kriegswaffen, dem Sprengstoffgesetz oder dem Bundesjagdgesetz die wegen einer vorsätzlichen Straftat, die wegen einer fahrlässigen Straftat im Zusammenhang mit dem Umgang mit Waffen, Munition oder explosionsgefährlichen Stoffen oder wegen einer fahrlässigen gemeingefährlichen Straftat, die wegen einer Straftat nach dem Waffengesetz, dem Gesetz über die Kontrolle von Kriegswaffen, dem Sprengstoffgesetz oder dem Bundesjagdgesetz zu einer Freiheitsstrafe, Jugendstrafe, Geldstrafe von mindestens 60 Tagessätzen oder mindestens zweimal zu einer geringeren Geldstrafe rechtskräftig verurteilt worden sind oder bei denen die Verhängung von Jugendstrafe ausgesetzt worden ist, wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung fünf Jahre noch nicht verstrichen sind,
+1. a) die wegen einer vorsätzlichen Straftat,
 
-2. die Mitglieda)in einem Verein, der nach dem Vereinsgesetz als Organisation unanfechtbar verboten wurde oder der einem unanfechtbaren Betätigungsverbot nach dem Vereinsgesetz unterliegt, oderb)in einer Partei, deren Verfassungswidrigkeit das Bundesverfassungsgericht nach § 46 des Bundesverfassungsgerichtsgesetzes festgestellt hat, in einem Verein, der nach dem Vereinsgesetz als Organisation unanfechtbar verboten wurde oder der einem unanfechtbaren Betätigungsverbot nach dem Vereinsgesetz unterliegt, oder in einer Partei, deren Verfassungswidrigkeit das Bundesverfassungsgericht nach § 46 des Bundesverfassungsgerichtsgesetzes festgestellt hat, waren, wenn seit der Beendigung der Mitgliedschaft zehn Jahre noch nicht verstrichen sind,
+b) die wegen einer fahrlässigen Straftat im Zusammenhang mit dem Umgang mit Waffen, Munition oder explosionsgefährlichen Stoffen oder wegen einer fahrlässigen gemeingefährlichen Straftat,
 
-3. Bei denen Tatsachen die Annahme rechtfertigen, dass sie in den letzten fünf Jahren a)Bestrebungen einzeln verfolgt haben, die aa)gegen die verfassungsmäßige Ordnung gerichtet sind,bb)gegen den Gedanken der Völkerverständigung, insbesondere gegen das friedliche Zusammenleben der Völker, gerichtet sind odercc)durch Anwendung von Gewalt oder darauf gerichtete Vorbereitungshandlungen auswärtige Belange der Bundesrepublik Deutschland gefährden,b)Mitglied in einer Vereinigung waren, die solche Bestrebungen verfolgt oder verfolgt hat, oderc)eine solche Vereinigung unterstützt haben, Bestrebungen einzeln verfolgt haben, die aa)gegen die verfassungsmäßige Ordnung gerichtet sind,bb)gegen den Gedanken der Völkerverständigung, insbesondere gegen das friedliche Zusammenleben der Völker, gerichtet sind odercc)durch Anwendung von Gewalt oder darauf gerichtete Vorbereitungshandlungen auswärtige Belange der Bundesrepublik Deutschland gefährden, gegen die verfassungsmäßige Ordnung gerichtet sind, gegen den Gedanken der Völkerverständigung, insbesondere gegen das friedliche Zusammenleben der Völker, gerichtet sind oder durch Anwendung von Gewalt oder darauf gerichtete Vorbereitungshandlungen auswärtige Belange der Bundesrepublik Deutschland gefährden, Mitglied in einer Vereinigung waren, die solche Bestrebungen verfolgt oder verfolgt hat, oder eine solche Vereinigung unterstützt haben,
+c) die wegen einer Straftat nach dem Waffengesetz, dem Gesetz über die Kontrolle von Kriegswaffen, dem Sprengstoffgesetz oder dem Bundesjagdgesetz
+
+zu einer Freiheitsstrafe, Jugendstrafe, Geldstrafe von mindestens 60 Tagessätzen oder mindestens zweimal zu einer geringeren Geldstrafe rechtskräftig verurteilt worden sind oder bei denen die Verhängung von Jugendstrafe ausgesetzt worden ist, wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung fünf Jahre noch nicht verstrichen sind,
+
+2. die Mitglied
+
+a) in einem Verein, der nach dem Vereinsgesetz als Organisation unanfechtbar verboten wurde oder der einem unanfechtbaren Betätigungsverbot nach dem Vereinsgesetz unterliegt, oder
+
+b) in einer Partei, deren Verfassungswidrigkeit das Bundesverfassungsgericht nach § 46 des Bundesverfassungsgerichtsgesetzes festgestellt hat,
+
+waren, wenn seit der Beendigung der Mitgliedschaft zehn Jahre noch nicht verstrichen sind,
+
+3. Bei denen Tatsachen die Annahme rechtfertigen, dass sie in den letzten fünf Jahren
+
+a) Bestrebungen einzeln verfolgt haben, die
+
+aa) gegen die verfassungsmäßige Ordnung gerichtet sind,
+
+bb) gegen den Gedanken der Völkerverständigung, insbesondere gegen das friedliche Zusammenleben der Völker, gerichtet sind oder
+
+cc) durch Anwendung von Gewalt oder darauf gerichtete Vorbereitungshandlungen auswärtige Belange der Bundesrepublik Deutschland gefährden,
+
+b) Mitglied in einer Vereinigung waren, die solche Bestrebungen verfolgt oder verfolgt hat, oder
+
+c) eine solche Vereinigung unterstützt haben,
 
 4. die innerhalb der letzten fünf Jahre mehr als einmal wegen Gewalttätigkeit mit richterlicher Genehmigung in polizeilichem Präventivgewahrsam waren,
 
@@ -107,9 +269,11 @@ Waffen- und Munitionserlaubnisse
 
 2. die Auskunft aus dem zentralen staatsanwaltschaftlichen Verfahrensregister hinsichtlich der in Absatz 2 Nummer 1 genannten Straftaten;
 
-3. die Stellungnahmen der zuständigen Behörde der Landespolizei oder der zentralen Polizeidienststelle oder des zuständigen Landeskriminalamtes sowie der in der Rechtsverordnung nach § 58 Absatz 1 des Bundespolizeigesetzes bestimmten Bundespolizeibehörde und des Zollkriminalamtes sowie, soweit im Einzelfall erforderlich, des Bundeskriminalamtes (Bedarfsabfragebehörde), ob Tatsachen vorliegen, die Bedenken gegen die Zuverlässigkeit begründen; die zuständige Behörde der Landespolizei oder die zentrale Polizeidienststelle oder das zuständige Landeskriminalamt und die in der Rechtsverordnung nach § 58 Absatz 1 des Bundespolizeigesetzes bestimmte Bundespolizeibehörde schließen in ihre Stellungnahme das Ergebnis der von ihnen vorzunehmenden Prüfung nach Absatz 2 Nummer 4 ein;
+3. die Stellungnahmen der zuständigen Behörde der Landespolizei oder der zentralen Polizeidienststelle oder des zuständigen Landeskriminalamtes sowie der in der Rechtsverordnung nach § 93 Absatz 1 des Bundespolizeigesetzes bestimmten Bundespolizeibehörde und des Zollkriminalamtes sowie, soweit im Einzelfall erforderlich, des Bundeskriminalamtes (Bedarfsabfragebehörde), ob Tatsachen vorliegen, die Bedenken gegen die Zuverlässigkeit begründen; die zuständige Behörde der Landespolizei oder die zentrale Polizeidienststelle oder das zuständige Landeskriminalamt und die in der Rechtsverordnung nach § 93 Absatz 1 des Bundespolizeigesetzes bestimmte Bundespolizeibehörde schließen in ihre Stellungnahme das Ergebnis der von ihnen vorzunehmenden Prüfung nach Absatz 2 Nummer 4 ein;
 
 4. die Auskunft der für den Wohnsitz der betroffenen Person zuständigen Verfassungsschutzbehörde, ob Tatsachen bekannt sind, die Bedenken gegen die Zuverlässigkeit nach Absatz 2 Nummer 2 und 3 begründen; liegt der Wohnsitz der betroffenen Person außerhalb des Geltungsbereichs dieses Gesetzes, ist das Bundesamt für Verfassungsschutz für die Erteilung der Auskunft zuständig.
+
+Die nach Satz 1 Nummer 2 erhobenen personenbezogenen Daten dürfen nur für den Zweck der waffenrechtlichen Zuverlässigkeitsprüfung verwendet werden.
 
 ### § 6 — Persönliche Eignung
 
@@ -120,6 +284,18 @@ Waffen- und Munitionserlaubnisse
 2. abhängig von Alkohol oder anderen berauschenden Mitteln, psychisch krank oder debil sind oder
 
 3. auf Grund in der Person liegender Umstände mit Waffen oder Munition nicht vorsichtig oder sachgemäß umgehen oder diese Gegenstände nicht sorgfältig verwahren können oder dass die konkrete Gefahr einer Fremd- oder Selbstgefährdung besteht.
+
+Die erforderliche persönliche Eignung besitzen in der Regel Personen nicht, wenn Tatsachen die Annahme rechtfertigen, dass sie in ihrer Geschäftsfähigkeit beschränkt sind. Die zuständige Behörde holt die Stellungnahme der folgenden Behörden ein, ob dort Erkenntnisse nach den Sätzen 1 und 2 vorliegen:
+
+1. der zuständigen Behörde der Landespolizei oder der zentralen Polizeidienststelle oder des zuständigen Landeskriminalamtes,
+
+2. der Polizeidienststellen der innegehabten Wohnsitze im Inland der betroffenen Person, beschränkt auf die letzten zehn Jahre vor Durchführung der Prüfung der persönlichen Eignung,
+
+3. der in der Rechtsverordnung nach § 93 Absatz 1 des Bundespolizeigesetzes bestimmten Bundespolizeibehörde,
+
+4. des Zollkriminalamtes.
+
+Der persönlichen Eignung können auch im Erziehungsregister eingetragene Entscheidungen oder Anordnungen nach § 60 Abs. 1 Nr. 1 bis 7 des Bundeszentralregistergesetzes entgegenstehen.
 
 (2) Sind Tatsachen bekannt, die Bedenken gegen die persönliche Eignung nach Absatz 1 begründen, oder bestehen begründete Zweifel an vom Antragsteller beigebrachten Bescheinigungen, so hat die zuständige Behörde der betroffenen Person auf Kosten der betroffenen Person die Vorlage eines amts- oder fachärztlichen oder fachpsychologischen Zeugnisses über die geistige oder körperliche Eignung aufzugeben.
 
@@ -155,6 +331,8 @@ Der Nachweis eines Bedürfnisses ist erbracht, wenn gegenüber den Belangen der 
 
 2. die Geeignetheit und Erforderlichkeit der Waffen oder Munition für den beantragten Zweck
 
+glaubhaft gemacht sind.
+
 ### § 9 — Inhaltliche Beschränkungen, Nebenbestimmungen und Anordnungen
 
 (1) Eine Erlaubnis nach diesem Gesetz kann zur Abwehr von Gefahren für die öffentliche Sicherheit oder Ordnung inhaltlich beschränkt werden, insbesondere um Leben und Gesundheit von Menschen gegen die aus dem Umgang mit Schusswaffen oder Munition entstehenden Gefahren und erheblichen Nachteile zu schützen.
@@ -163,8 +341,7 @@ Der Nachweis eines Bedürfnisses ist erbracht, wenn gegenüber den Belangen der 
 
 (3) Gegenüber Personen, die die Waffenherstellung oder den Waffenhandel nach Anlage 2 Abschnitt 2 Unterabschnitt 2 Nr. 4 bis 6 oder eine Schießstätte nach § 27 Abs. 2 ohne Erlaubnis betreiben dürfen, können Anordnungen zu den in Absatz 1 genannten Zwecken getroffen werden.
 
-## Unterabschnitt 2: Erlaubnisse für einzelne Arten des
-Umgangs mit Waffen oder Munition, Ausnahmen
+## Unterabschnitt 2: Erlaubnisse für einzelne Arten des Umgangs mit Waffen oder Munition, Ausnahmen
 
 ### § 10 — Erteilung von Erlaubnissen zum Erwerb, Besitz, Führen und Schießen
 
@@ -188,19 +365,43 @@ Umgangs mit Waffen oder Munition, Ausnahmen
 
 2. eine schriftliche oder elektronische Erklärung vorlegt, dass und aus welchen Gründen sie die Schusswaffen oder die Munition nur im Geltungsbereich dieses Gesetzes zu besitzen beabsichtigt.
 
+Die Erlaubnis zum Erwerb oder Besitz einer Schusswaffe nach Anlage 1 Abschnitt 3 Nr. 2 (Kategorie B) oder Munition für eine solche darf nur erteilt werden, wenn über die Voraussetzungen des Satzes 1 hinaus eine vorherige Zustimmung dieses Mitgliedstaates hierzu vorgelegt wird.
+
 (2) Für eine Person mit gewöhnlichem Aufenthalt im Geltungsbereich dieses Gesetzes, die eine Schusswaffe nach Anlage 1 Abschnitt 3 Nr. 2 (Kategorie B) oder Munition für eine solche in einem anderen Mitgliedstaat mit einer Erlaubnis dieses Staates erwerben will, wird eine Erlaubnis erteilt, wenn die Voraussetzungen nach § 4 Abs. 1 Nr. 2 vorliegen.
 
 ### § 12 — Ausnahmen von den Erlaubnispflichten
 
 (1) Einer Erlaubnis zum Erwerb und Besitz einer Waffe bedarf nicht, wer diese
 
-1. als Inhaber einer Waffenbesitzkarte von einem Berechtigtena)lediglich vorübergehend, höchstens aber für einen Monat für einen von seinem Bedürfnis umfassten Zweck oder im Zusammenhang damit, oderb)vorübergehend zum Zweck der sicheren Verwahrung oder der Beförderung lediglich vorübergehend, höchstens aber für einen Monat für einen von seinem Bedürfnis umfassten Zweck oder im Zusammenhang damit, oder vorübergehend zum Zweck der sicheren Verwahrung oder der Beförderung erwirbt;
+1. als Inhaber einer Waffenbesitzkarte von einem Berechtigten
+
+a) lediglich vorübergehend, höchstens aber für einen Monat für einen von seinem Bedürfnis umfassten Zweck oder im Zusammenhang damit, oder
+
+b) vorübergehend zum Zweck der sicheren Verwahrung oder der Beförderung
+
+erwirbt;
 
 2. vorübergehend von einem Berechtigten zur gewerbsmäßigen Beförderung, zur gewerbsmäßigen Lagerung oder zur gewerbsmäßigen Ausführung von Verschönerungen oder ähnlicher Arbeiten an der Waffe erwirbt;
 
-3. von einem oder für einen Berechtigten erwirbt, wenn und solange era)auf Grund eines Arbeits- oder Ausbildungsverhältnisses,b)als Beauftragter oder Mitglied einer jagdlichen oder schießsportlichen Vereinigung, einer anderen sportlichen Vereinigung zur Abgabe von Startschüssen oder einer zur Brauchtumspflege Waffen tragenden Vereinigung,c)als Beauftragter einer in § 55 Abs. 1 Satz 1 bezeichneten Stelle,d)als Charterer von seegehenden Schiffen zur Abgabe von Seenotsignalen auf Grund eines Arbeits- oder Ausbildungsverhältnisses, als Beauftragter oder Mitglied einer jagdlichen oder schießsportlichen Vereinigung, einer anderen sportlichen Vereinigung zur Abgabe von Startschüssen oder einer zur Brauchtumspflege Waffen tragenden Vereinigung, als Beauftragter einer in § 55 Abs. 1 Satz 1 bezeichneten Stelle, als Charterer von seegehenden Schiffen zur Abgabe von Seenotsignalen den Besitz über die Waffe nur nach den Weisungen des Berechtigten ausüben darf;
+3. von einem oder für einen Berechtigten erwirbt, wenn und solange er
 
-4. von einem anderen,a)dem er die Waffe vorübergehend überlassen hat, ohne dass es hierfür der Eintragung in die Erlaubnisurkunde bedurfte, oderb)nach dem Abhandenkommen dem er die Waffe vorübergehend überlassen hat, ohne dass es hierfür der Eintragung in die Erlaubnisurkunde bedurfte, oder nach dem Abhandenkommen wieder erwirbt;
+a) auf Grund eines Arbeits- oder Ausbildungsverhältnisses,
+
+b) als Beauftragter oder Mitglied einer jagdlichen oder schießsportlichen Vereinigung, einer anderen sportlichen Vereinigung zur Abgabe von Startschüssen oder einer zur Brauchtumspflege Waffen tragenden Vereinigung,
+
+c) als Beauftragter einer in § 55 Abs. 1 Satz 1 bezeichneten Stelle,
+
+d) als Charterer von seegehenden Schiffen zur Abgabe von Seenotsignalen
+
+den Besitz über die Waffe nur nach den Weisungen des Berechtigten ausüben darf;
+
+4. von einem anderen,
+
+a) dem er die Waffe vorübergehend überlassen hat, ohne dass es hierfür der Eintragung in die Erlaubnisurkunde bedurfte, oder
+
+b) nach dem Abhandenkommen
+
+wieder erwirbt;
 
 5. auf einer Schießstätte (§ 27) lediglich vorübergehend zum Schießen auf dieser Schießstätte erwirbt;
 
@@ -230,13 +431,19 @@ Umgangs mit Waffen oder Munition, Ausnahmen
 
 (4) Einer Erlaubnis zum Schießen mit einer Schusswaffe bedarf nicht, wer auf einer Schießstätte (§ 27) schießt. Das Schießen außerhalb von Schießstätten ist darüber hinaus ohne Schießerlaubnis nur zulässig
 
-1. durch den Inhaber des Hausrechts oder mit dessen Zustimmung im befriedeten Besitztuma)mit Schusswaffen, deren Geschossen eine Bewegungsenergie von nicht mehr als 7,5 Joule (J) erteilt wird oder deren Bauart nach § 7 des Beschussgesetzes zugelassen ist, sofern die Geschosse das Besitztum nicht verlassen können,b)mit Schusswaffen, aus denen nur Kartuschenmunition verschossen werden kann, mit Schusswaffen, deren Geschossen eine Bewegungsenergie von nicht mehr als 7,5 Joule (J) erteilt wird oder deren Bauart nach § 7 des Beschussgesetzes zugelassen ist, sofern die Geschosse das Besitztum nicht verlassen können, mit Schusswaffen, aus denen nur Kartuschenmunition verschossen werden kann,
+1. durch den Inhaber des Hausrechts oder mit dessen Zustimmung im befriedeten Besitztum
+
+a) mit Schusswaffen, deren Geschossen eine Bewegungsenergie von nicht mehr als 7,5 Joule (J) erteilt wird oder deren Bauart nach § 7 des Beschussgesetzes zugelassen ist, sofern die Geschosse das Besitztum nicht verlassen können,
+
+b) mit Schusswaffen, aus denen nur Kartuschenmunition verschossen werden kann,
 
 2. durch Personen, die den Regeln entsprechend als Teilnehmer an genehmigten Sportwettkämpfen nach Absatz 3 Nr. 3 mit einer Langwaffe an Schießständen schießen,
 
 3. mit Schusswaffen, aus denen nur Kartuschenmunition verschossen werden kann,
 
-a) durch Mitwirkende an Theateraufführungen und diesen gleich zu achtenden Vorführungen,b)zum Vertreiben von Vögeln in landwirtschaftlichen Betrieben, zum Vertreiben von Vögeln in landwirtschaftlichen Betrieben,
+a) durch Mitwirkende an Theateraufführungen und diesen gleich zu achtenden Vorführungen,
+
+b) zum Vertreiben von Vögeln in landwirtschaftlichen Betrieben,
 
 4. mit Signalwaffen bei Not- und Rettungsübungen,
 
@@ -246,8 +453,7 @@ a) durch Mitwirkende an Theateraufführungen und diesen gleich zu achtenden Vorf
 
 > (+++ § 12 Abs. 4: Zur Nichtanwendung vgl. § 2 Nr. 1 Buchst. c WaffGBundFreistV +++)
 
-## Unterabschnitt 3: Besondere Erlaubnistatbestände für
-bestimmte Personengruppen
+## Unterabschnitt 3: Besondere Erlaubnistatbestände für bestimmte Personengruppen
 
 ### § 13 — Erwerb und Besitz von Schusswaffen und Munition durch Jäger, Führen und Schießen zu Jagdzwecken
 
@@ -283,9 +489,17 @@ bestimmte Personengruppen
 
 1. das Mitglied seit mindestens zwölf Monaten den Schießsport in einem Verein mit erlaubnispflichtigen Schusswaffen betreibt,
 
-2. das Mitglied den Schießsport in einem Verein innerhalb der vergangenen zwölf Monate mindestens a)einmal in jedem ganzen Monat dieses Zeitraums ausgeübt hat, oderb)18 Mal insgesamt innerhalb dieses Zeitraums ausgeübt hat,und einmal in jedem ganzen Monat dieses Zeitraums ausgeübt hat, oder 18 Mal insgesamt innerhalb dieses Zeitraums ausgeübt hat,
+2. das Mitglied den Schießsport in einem Verein innerhalb der vergangenen zwölf Monate mindestens
+
+a) einmal in jedem ganzen Monat dieses Zeitraums ausgeübt hat, oder
+
+b) 18 Mal insgesamt innerhalb dieses Zeitraums ausgeübt hat,
+
+und
 
 3. die zu erwerbende Waffe für eine Sportdisziplin nach der Sportordnung des Schießsportverbandes zugelassen und erforderlich ist.
+
+Innerhalb von sechs Monaten dürfen in der Regel nicht mehr als zwei Schusswaffen erworben werden.
 
 (4) Für das Bedürfnis zum Besitz von Schusswaffen und der dafür bestimmten Munition ist durch eine Bescheinigung des Schießsportverbandes oder eines ihm angegliederten Teilverbandes glaubhaft zu machen, dass das Mitglied in den letzten 24 Monaten vor Prüfung des Bedürfnisses den Schießsport in einem Verein mit einer eigenen erlaubnispflichtigen Waffe
 
@@ -293,11 +507,15 @@ bestimmte Personengruppen
 
 2. mindestens sechsmal innerhalb eines abgeschlossenen Zeitraums von jeweils zwölf Monaten betrieben hat.
 
+Besitzt das Mitglied sowohl Lang- als auch Kurzwaffen, so ist der Nachweis nach Satz 1 für Waffen beider Kategorien zu erbringen. Sind seit der ersten Eintragung einer Schusswaffe in die Waffenbesitzkarte oder der erstmaligen Ausstellung einer Munitionserwerbserlaubnis zehn Jahre vergangen, genügt für das Fortbestehen des Bedürfnisses des Sportschützen die Mitgliedschaft in einem Schießsportverein nach Absatz 2; die Mitgliedschaft ist im Rahmen der Folgeprüfungen nach § 4 Absatz 4 durch eine Bescheinigung des Schießsportvereins nachzuweisen.
+
 (5) Ein Bedürfnis von Sportschützen nach Absatz 2 für den Erwerb und Besitz von mehr als drei halbautomatischen Langwaffen und mehr als zwei mehrschüssigen Kurzwaffen für Patronenmunition sowie der hierfür erforderlichen Munition wird unter Beachtung des Absatzes 2 durch Vorlage einer Bescheinigung des Schießsportverbandes des Antragstellers glaubhaft gemacht, wonach die weitere Waffe
 
 1. von ihm zur Ausübung weiterer Sportdisziplinen benötigt wird oder
 
 2. zur Ausübung des Wettkampfsports erforderlich ist
+
+und der Antragsteller regelmäßig an Schießsportwettkämpfen teilgenommen hat.
 
 (6) Sportschützen, die dem Schießsport in einem Schießsportverband nach § 15 Absatz 1 als gemeldetes Mitglied nachgehen, wird abweichend von § 10 Absatz 1 Satz 3 unter Beachtung des Absatzes 3 Satz 1 Nummer 1 und 2 und Satz 2 eine unbefristete Erlaubnis erteilt, die zum Erwerb von insgesamt bis zu zehn Einzellader-Langwaffen mit glatten und gezogenen Läufen, Repetier-Langwaffen mit gezogenen Läufen sowie einläufigen Einzellader-Kurzwaffen für Patronenmunition und mehrschüssigen Kurz- und Langwaffen mit Zündhütchenzündung (Perkussionswaffen) berechtigt.
 
@@ -311,13 +529,23 @@ bestimmte Personengruppen
 
 3. den Schießsport als Breitensport und Leistungssport betreibt,
 
-4. a)auf eine sachgerechte Ausbildung in den schießsportlichen Vereinen undb)zur Förderung des Nachwuchses auf die Durchführung eines altersgerechten Schießsports für Kinder oder Jugendliche in diesen Vereinen auf eine sachgerechte Ausbildung in den schießsportlichen Vereinen und zur Förderung des Nachwuchses auf die Durchführung eines altersgerechten Schießsports für Kinder oder Jugendliche in diesen Vereinen hinwirkt,
+4. a) auf eine sachgerechte Ausbildung in den schießsportlichen Vereinen und
+
+b) zur Förderung des Nachwuchses auf die Durchführung eines altersgerechten Schießsports für Kinder oder Jugendliche in diesen Vereinen
+
+hinwirkt,
 
 5. regelmäßig überregionale Wettbewerbe organisiert oder daran teilnimmt,
 
 6. den sportlichen Betrieb in den Vereinen auf der Grundlage einer genehmigten Schießsportordnung organisiert und
 
-7. im Rahmen eines festgelegten Verfahrens die ihm angehörenden schießsportlichen Vereine verpflichtet und regelmäßig darauf überprüft, dass diesea)die ihnen nach diesem Gesetz oder auf Grund dieses Gesetzes obliegenden Pflichten erfüllen,b)einen Nachweis über die Häufigkeit der schießsportlichen Aktivitäten jedes ihrer Mitglieder während der letzten 24 Monate vor Prüfung des Bedürfnisses nach § 4 Absatz 4 führen, sofern nicht ein Fall des § 14 Absatz 4 Satz 3 vorliegt, undc)über eigene Schießstätten für die nach der Schießsportordnung betriebenen Disziplinen verfügen oder geregelte Nutzungsmöglichkeiten für derartige Schießstätten nachweisen. die ihnen nach diesem Gesetz oder auf Grund dieses Gesetzes obliegenden Pflichten erfüllen, einen Nachweis über die Häufigkeit der schießsportlichen Aktivitäten jedes ihrer Mitglieder während der letzten 24 Monate vor Prüfung des Bedürfnisses nach § 4 Absatz 4 führen, sofern nicht ein Fall des § 14 Absatz 4 Satz 3 vorliegt, und über eigene Schießstätten für die nach der Schießsportordnung betriebenen Disziplinen verfügen oder geregelte Nutzungsmöglichkeiten für derartige Schießstätten nachweisen.
+7. im Rahmen eines festgelegten Verfahrens die ihm angehörenden schießsportlichen Vereine verpflichtet und regelmäßig darauf überprüft, dass diese
+
+a) die ihnen nach diesem Gesetz oder auf Grund dieses Gesetzes obliegenden Pflichten erfüllen,
+
+b) einen Nachweis über die Häufigkeit der schießsportlichen Aktivitäten jedes ihrer Mitglieder während der letzten 24 Monate vor Prüfung des Bedürfnisses nach § 4 Absatz 4 führen, sofern nicht ein Fall des § 14 Absatz 4 Satz 3 vorliegt, und
+
+c) über eigene Schießstätten für die nach der Schießsportordnung betriebenen Disziplinen verfügen oder geregelte Nutzungsmöglichkeiten für derartige Schießstätten nachweisen.
 
 (2) Von den Voraussetzungen des Absatzes 1 Nr. 1, 2 oder 4 Buchstabe b kann abgewichen werden, wenn die besondere Eigenart des Verbandes dies erfordert, öffentliche Interessen nicht entgegenstehen und der Verband die Gewähr dafür bietet, die sonstigen Anforderungen nach Absatz 1 an die geordnete Ausübung des Schießsports zu erfüllen. Ein Abweichen von dem Erfordernis nach Absatz 1 Nr. 2 ist unter Beachtung des Satzes 1 nur bei Verbänden zulässig, die mindestens 2 000 Sportschützen, die mit Schusswaffen schießen, als Mitglieder in ihren Vereinen haben.
 
@@ -345,8 +573,7 @@ bestimmte Personengruppen
 
 Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates einen Ausschuss zu bilden, in den neben Vertretern der beteiligten Bundes- und Landesbehörden auch Vertreter des Sports zu berufen sind und der das Bundesverwaltungsamt in Fragen der Anerkennung eines Schießsportverbandes und der Genehmigung von Schießsportordnungen nach § 15a Abs. 2 und 3 unter Berücksichtigung waffentechnischer Fragen berät.
 
-### § 16 — Erwerb und Besitz von Schusswaffen und Munition durch
-Brauchtumsschützen, Führen von Waffen und Schießen zur Brauchtumspflege
+### § 16 — Erwerb und Besitz von Schusswaffen und Munition durch Brauchtumsschützen, Führen von Waffen und Schießen zur Brauchtumspflege
 
 (1) Ein Bedürfnis für den Erwerb und Besitz von Einzellader-Langwaffen und bis zu drei Repetier-Langwaffen sowie der dafür bestimmten Munition wird bei Mitgliedern einer zur Brauchtumspflege Waffen tragenden Vereinigung (Brauchtumsschützen) anerkannt, wenn sie durch eine Bescheinigung der Brauchtumsschützenvereinigung glaubhaft machen, dass sie diese Waffen zur Pflege des Brauchtums benötigen.
 
@@ -362,10 +589,11 @@ Brauchtumsschützen, Führen von Waffen und Schießen zur Brauchtumspflege
 
 4. kein Haftpflichtversicherungsschutz gemäß § 4 Abs. 1 Nr. 5 nachgewiesen ist.
 
+Die Erlaubnis nach Satz 1 kann mit der Ausnahmebewilligung nach Absatz 2 verbunden werden.
+
 (4) Brauchtumsschützen dürfen in den Fällen der Absätze 2 und 3 oder bei Vorliegen einer Ausnahmebewilligung nach § 42 Abs. 2 die Schusswaffen ohne Erlaubnis führen und damit schießen. Sie dürfen die zur Pflege des Brauchtums benötigten Schusswaffen auch im Zusammenhang mit Veranstaltungen, bei denen es Brauch ist, aus besonderem Anlass Waffen zu tragen, für die eine Erlaubnis nach Absatz 2 oder nach § 42 Abs. 2 erteilt wurde, ohne Erlaubnis führen.
 
-### § 17 — Erwerb und Besitz von Schusswaffen oder Munition durch Waffen- oder
-Munitionssammler
+### § 17 — Erwerb und Besitz von Schusswaffen oder Munition durch Waffen- oder Munitionssammler
 
 (1) Ein Bedürfnis zum Erwerb und Besitz von Schusswaffen oder Munition wird bei Personen anerkannt, die glaubhaft machen, dass sie Schusswaffen oder Munition für eine kulturhistorisch bedeutsame Sammlung (Waffensammler, Munitionssammler) benötigen; kulturhistorisch bedeutsam ist auch eine wissenschaftlich-technische Sammlung.
 
@@ -383,8 +611,9 @@ Munitionssammler
 
 2. unbefristet
 
-### § 19 — Erwerb und Besitz von Schusswaffen und Munition, Führen von Schusswaffen
-durch gefährdete Personen
+erteilt. Sie kann mit der Auflage verbunden werden, der Behörde in bestimmten Zeitabständen eine Aufstellung über den Bestand an Schusswaffen vorzulegen.
+
+### § 19 — Erwerb und Besitz von Schusswaffen und Munition, Führen von Schusswaffen durch gefährdete Personen
 
 (1) Ein Bedürfnis zum Erwerb und Besitz einer Schusswaffe und der dafür bestimmten Munition wird bei einer Person anerkannt, die glaubhaft macht,
 
@@ -408,8 +637,7 @@ durch gefährdete Personen
 
 (6) Die Waffenbehörde hat auf Antrag Ausnahmen von der Verpflichtung, alle Erbwaffen mit einem dem Stand der Sicherheitstechnik entsprechenden Blockiersystem zu sichern, zuzulassen, wenn oder so lange für eine oder mehrere Erbwaffen ein entsprechendes Blockiersystem noch nicht vorhanden ist. Eine Ausnahme kann auch für Erbwaffen erteilt werden, die Bestandteil einer kulturhistorisch bedeutsamen Sammlung gemäß § 17 sind oder werden sollen.
 
-## Unterabschnitt 4: Besondere Erlaubnistatbestände für
-Waffenherstellung, Waffenhandel, Schießstätten, Bewachungsunternehmer
+## Unterabschnitt 4: Besondere Erlaubnistatbestände für Waffenherstellung, Waffenhandel, Schießstätten, Bewachungsunternehmer
 
 ### § 21 — Gewerbsmäßige Waffenherstellung, Waffenhandel
 
@@ -453,6 +681,8 @@ Wer ein erlaubnisbedürftiges Waffengewerbe durch einen Stellvertreter betreiben
 
 3. die Anforderungen an Art, Umfang und Nachweis der beruflichen Tätigkeit nach Absatz 1 Satz 2
 
+zu erlassen.
+
 ### § 23 — (weggefallen)
 
 ### § 24 — Kennzeichnungspflicht, Markenanzeigepflicht
@@ -469,6 +699,24 @@ Wer ein erlaubnisbedürftiges Waffengewerbe durch einen Stellvertreter betreiben
 
 5. eine fortlaufende Nummer (Seriennummer).
 
+Die in Satz 1 Nummer 2, 4 und 5 genannten Angaben sind nicht anzubringen auf
+
+1. Schusswaffen,
+
+a) deren Bauart nach den §§ 7 und 8 des Beschussgesetzes zugelassen ist oder
+
+b) die der Anzeigepflicht nach § 9 des Beschussgesetzes unterliegen,
+
+sowie
+
+2. wesentlichen Teilen von erlaubnisfreien Schusswaffen.
+
+Satz 1 gilt nicht
+
+1. für Schusswaffen, die Bestandteil einer kulturhistorisch bedeutsamen Sammlung im Sinne des § 17 sind oder werden sollen;
+
+2. beim Verbringen unbrauchbar gemachter Schusswaffen in den Geltungsbereich dieses Gesetzes.
+
 (2) Schusswaffen, deren Geschossen eine Bewegungsenergie von nicht mehr als 7,5 Joule erteilt wird, müssen eine Typenbezeichnung sowie das Kennzeichen nach Anlage 1 Abbildung 1 zur Ersten Verordnung zum Waffengesetz vom 24. Mai 1976 (BGBl. I S. 1285) in der zum Zeitpunkt des Inkrafttretens dieses Gesetzes geltenden Fassung oder ein durch Rechtsverordnung nach § 25 Nummer 1 bestimmtes Zeichen tragen.
 
 (3) Auf Schusswaffen, die für die in § 55 Absatz 1 Satz 1 bezeichneten Stellen in den Geltungsbereich dieses Gesetzes verbracht werden oder im Geltungsbereich dieses Gesetzes hergestellt und den in § 55 Absatz 1 Satz 1 bezeichneten Stellen überlassen werden, sind neben den in Absatz 1 genannten Angaben zusätzlich Angaben anzubringen, aus denen die verfügungsberechtigte Stelle ersichtlich ist.
@@ -481,13 +729,19 @@ Wer ein erlaubnisbedürftiges Waffengewerbe durch einen Stellvertreter betreiben
 
 (7) Die Absätze 4 und 5 gelten nicht, sofern es sich um Munition handelt, die Teil einer Sammlung (§ 17 Abs. 1) oder für eine solche bestimmt ist.
 
+Die ISO-Norm ist im Beuth Verlag GmbH, 10772 Berlin, erschienen. Sie ist beim Deutschen Patent- und Markenamt archivmäßig gesichert hinterlegt.
+
 ### § 25 — Verordnungsermächtigungen
 
 Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates zur Durchführung des § 24
 
 1. Vorschriften zu erlassen über eine besondere Kennzeichnung bestimmter Waffen- und Munitionsarten sowie über die Art, Form und Aufbringung dieser Kennzeichnung,
 
-2. zu bestimmen, a)auf welchen wesentlichen Teilen der Schusswaffe die Kennzeichen anzubringen sind und wie die Schusswaffen nach einem Austausch, einer Veränderung oder einer Umarbeitung wesentlicher Teile zu kennzeichnen sind,b)dass bestimmte Waffen- und Munitionsarten von der in § 24 vorgeschriebenen Kennzeichnung ganz oder teilweise befreit sind. auf welchen wesentlichen Teilen der Schusswaffe die Kennzeichen anzubringen sind und wie die Schusswaffen nach einem Austausch, einer Veränderung oder einer Umarbeitung wesentlicher Teile zu kennzeichnen sind, dass bestimmte Waffen- und Munitionsarten von der in § 24 vorgeschriebenen Kennzeichnung ganz oder teilweise befreit sind.
+2. zu bestimmen,
+
+a) auf welchen wesentlichen Teilen der Schusswaffe die Kennzeichen anzubringen sind und wie die Schusswaffen nach einem Austausch, einer Veränderung oder einer Umarbeitung wesentlicher Teile zu kennzeichnen sind,
+
+b) dass bestimmte Waffen- und Munitionsarten von der in § 24 vorgeschriebenen Kennzeichnung ganz oder teilweise befreit sind.
 
 ### § 25a — Anordnungen zur Kennzeichnung
 
@@ -511,6 +765,8 @@ Sofern eine kennzeichnungspflichtige Schusswaffe nicht mit einer fortlaufenden N
 
 2. eine ortsveränderliche Anlage,
 
+die ausschließlich oder neben anderen Zwecken dem Schießsport oder sonstigen Schießsportübungen mit Schusswaffen, der Erprobung von Schusswaffen oder dem Schießen mit Schusswaffen zur Belustigung dient (Schießstätte), betreiben oder in ihrer Beschaffenheit oder in der Art ihrer Benutzung wesentlich ändern will, bedarf der Erlaubnis der zuständigen Behörde. Die Erlaubnis darf nur erteilt werden, wenn der Antragsteller die erforderliche Zuverlässigkeit (§ 5) und persönliche Eignung (§ 6) besitzt und eine Versicherung gegen Haftpflicht für aus dem Betrieb der Schießstätte resultierende Schädigungen in Höhe von mindestens 1 Million Euro – pauschal für Personen- und Sachschäden – sowie gegen Unfall für aus dem Betrieb der Schießstätte resultierende Schädigungen von bei der Organisation des Schießbetriebs mitwirkenden Personen in Höhe von mindestens 10 000 Euro für den Todesfall und 100 000 Euro für den Invaliditätsfall bei einem im Geltungsbereich dieses Gesetzes zum Geschäftsbetrieb befugten Versicherungsunternehmen nachweist. § 10 Abs. 2 Satz 2 bis 5 gilt entsprechend. Abweichend von Satz 2 richtet sich die Haftpflichtversicherung für Schießgeschäfte, die der Schaustellerhaftpflichtverordnung unterliegen, nach § 1 Abs. 2 Nr. 2 dieser Verordnung. Bei ortsveränderlichen Schießstätten ist eine einmalige Erlaubnis vor der erstmaligen Aufstellung ausreichend. Der Inhaber einer Erlaubnis nach Satz 5 hat Aufnahme und Beendigung des Betriebs der Schießstätte der örtlich zuständigen Behörde zwei Wochen vorher schriftlich oder elektronisch anzuzeigen.
+
 (2) Absatz 1 Satz 1 ist nicht anzuwenden auf Schießstätten, bei denen in geschlossenen Räumen ausschließlich zur Erprobung von Schusswaffen oder Munition durch Waffen- oder Munitionshersteller, durch Waffen- oder Munitionssachverständige oder durch wissenschaftliche Einrichtungen geschossen wird. Der Betreiber hat die Aufnahme und Beendigung des Betriebs der Schießstätte der zuständigen Behörde zwei Wochen vorher schriftlich oder elektronisch anzuzeigen.
 
 (3) Unter Obhut des zur Aufsichtsführung berechtigten Sorgeberechtigten oder verantwortlicher und zur Kinder- und Jugendarbeit für das Schießen geeigneter Aufsichtspersonen darf
@@ -518,6 +774,8 @@ Sofern eine kennzeichnungspflichtige Schusswaffe nicht mit einer fortlaufenden N
 1. Kindern, die das zwölfte Lebensjahr vollendet haben und noch nicht 14 Jahre alt sind, das Schießen in Schießstätten mit Druckluft-, Federdruckwaffen und Waffen, bei denen zum Antrieb der Geschosse kalte Treibgase verwendet werden (Anlage 2 Abschnitt 2 Unterabschnitt 2 Nr. 1.1 und 1.2),
 
 2. Jugendlichen, die das 14. Lebensjahr vollendet haben und noch nicht 18 Jahre alt sind, auch das Schießen mit sonstigen Schusswaffen bis zu einem Kaliber von 5,6 mm lfB (.22 l.r.) für Munition mit Randfeuerzündung, wenn die Mündungsenergie höchstens 200 Joule (J) beträgt und Einzellader-Langwaffen mit glatten Läufen mit Kaliber 12 oder kleiner
+
+gestattet werden, wenn der Sorgeberechtigte schriftlich oder elektronisch sein Einverständnis erklärt hat oder beim Schießen anwesend ist. Die verantwortlichen Aufsichtspersonen haben die schriftlichen Einverständniserklärungen der Sorgeberechtigten vor der Aufnahme des Schießens entgegenzunehmen und während des Schießens aufzubewahren. Sie sind der zuständigen Behörde oder deren Beauftragten auf Verlangen zur Prüfung auszuhändigen. Die verantwortliche Aufsichtsperson hat die Geeignetheit zur Kinder- und Jugendarbeit glaubhaft zu machen. Der in Satz 1 genannten besonderen Obhut bedarf es nicht beim Schießen durch Jugendliche mit Waffen nach Anlage 2 Abschnitt 2 Unterabschnitt 2 Nr. 1.1 und 1.2 und nicht beim Schießen mit sonstigen Schusswaffen durch Jugendliche, die das 16. Lebensjahr vollendet haben.
 
 (4) Die zuständige Behörde kann einem Kind zur Förderung des Leistungssports eine Ausnahme von dem Mindestalter des Absatzes 3 Satz 1 bewilligen. Diese soll bewilligt werden, wenn durch eine ärztliche Bescheinigung die geistige und körperliche Eignung und durch eine Bescheinigung des Vereins die schießsportliche Begabung glaubhaft gemacht sind.
 
@@ -529,7 +787,17 @@ Sofern eine kennzeichnungspflichtige Schusswaffe nicht mit einer fortlaufenden N
 
 1. die Benutzung von Schießstätten einschließlich der Aufsicht über das Schießen und der Anforderungen an das Aufsichtspersonal und dessen besondere Ausbildung für die Kinder- und Jugendarbeit zu regeln,
 
-2. Vorschriften über den Umfang der Verpflichtungen zu erlassen, die bei Lehrgängen zur Ausbildung in der Verteidigung mit Schusswaffen und bei Schießübungen dieser Art einzuhalten sind; darin kann bestimmt werden,a)dass die Durchführung dieser Veranstaltungen einer Anzeige bedarf,b)dass und in welcher Weise der Veranstalter die Einstellung und das Ausscheiden der verantwortlichen Aufsichtsperson und der Ausbilder anzuzeigen hat,c)dass nur Personen an den Veranstaltungen teilnehmen dürfen, die aus Gründen persönlicher Gefährdung, aus dienstlichen oder beruflichen Gründen zum Besitz oder zum Führen von Schusswaffen einer Erlaubnis bedürfen,d)dass und in welcher Weise der Veranstalter Aufzeichnungen zu führen, aufzubewahren und der zuständigen Behörde vorzulegen hat,e)dass die zuständige Behörde die Veranstaltungen untersagen darf, wenn der Veranstalter, die verantwortliche Aufsichtsperson oder ein Ausbilder die erforderliche Zuverlässigkeit, die persönliche Eignung oder Sachkunde nicht oder nicht mehr besitzt. dass die Durchführung dieser Veranstaltungen einer Anzeige bedarf, dass und in welcher Weise der Veranstalter die Einstellung und das Ausscheiden der verantwortlichen Aufsichtsperson und der Ausbilder anzuzeigen hat, dass nur Personen an den Veranstaltungen teilnehmen dürfen, die aus Gründen persönlicher Gefährdung, aus dienstlichen oder beruflichen Gründen zum Besitz oder zum Führen von Schusswaffen einer Erlaubnis bedürfen, dass und in welcher Weise der Veranstalter Aufzeichnungen zu führen, aufzubewahren und der zuständigen Behörde vorzulegen hat, dass die zuständige Behörde die Veranstaltungen untersagen darf, wenn der Veranstalter, die verantwortliche Aufsichtsperson oder ein Ausbilder die erforderliche Zuverlässigkeit, die persönliche Eignung oder Sachkunde nicht oder nicht mehr besitzt.
+2. Vorschriften über den Umfang der Verpflichtungen zu erlassen, die bei Lehrgängen zur Ausbildung in der Verteidigung mit Schusswaffen und bei Schießübungen dieser Art einzuhalten sind; darin kann bestimmt werden,
+
+a) dass die Durchführung dieser Veranstaltungen einer Anzeige bedarf,
+
+b) dass und in welcher Weise der Veranstalter die Einstellung und das Ausscheiden der verantwortlichen Aufsichtsperson und der Ausbilder anzuzeigen hat,
+
+c) dass nur Personen an den Veranstaltungen teilnehmen dürfen, die aus Gründen persönlicher Gefährdung, aus dienstlichen oder beruflichen Gründen zum Besitz oder zum Führen von Schusswaffen einer Erlaubnis bedürfen,
+
+d) dass und in welcher Weise der Veranstalter Aufzeichnungen zu führen, aufzubewahren und der zuständigen Behörde vorzulegen hat,
+
+e) dass die zuständige Behörde die Veranstaltungen untersagen darf, wenn der Veranstalter, die verantwortliche Aufsichtsperson oder ein Ausbilder die erforderliche Zuverlässigkeit, die persönliche Eignung oder Sachkunde nicht oder nicht mehr besitzt.
 
 > (+++ § 27 Abs. 1 u. 3, Abs. 7 Satz 1: Zur Nichtanwendung vgl. § 2 Nr. 1 Buchst. f WaffGBundFreistV +++)
 
@@ -577,9 +845,7 @@ Sofern eine kennzeichnungspflichtige Schusswaffe nicht mit einer fortlaufenden N
 
 (6) Eine auf der Grundlage des § 28 erteilte Erlaubnis gilt befristet bis zum 31. Dezember 2013 für Aufträge nach § 31 der Gewerbeordnung mit der Maßgabe fort, dass der Inhaber der Erlaubnis der zuständigen Behörde unverzüglich anzuzeigen hat, dass er Aufträge im Sinne des § 31 der Gewerbeordnung wahrnimmt oder wahrnehmen möchte. Die nach § 48 Absatz 1 Satz 1 zuständige Behörde übermittelt der nach § 48 Absatz 1 Satz 2 zuständigen Behörde die Anzeige einschließlich der für die Entscheidung erforderlichen Unterlagen. Weist der in Satz 1 genannte Inhaber der Erlaubnis der nach § 48 Absatz 1 Satz 2 zuständigen Behörde bis zum 31. Dezember 2013 die Zulassung nach § 31 Absatz 1 der Gewerbeordnung und das Vorliegen der Voraussetzungen nach Absatz 1 nach, erteilt diese eine auf die Durchführung von Bewachungsaufgaben nach § 31 Absatz 1 der Gewerbeordnung beschränkte Erlaubnis. Absatz 1 Satz 3, Absatz 2 Satz 1, 4 und 5 sowie Absatz 5 gelten für diese Erlaubnis entsprechend.
 
-## Unterabschnitt 5: Verbringen und Mitnahme von Waffen
-oder Munition in den, durch den oder aus dem Geltungsbereich des
-Gesetzes
+## Unterabschnitt 5: Verbringen und Mitnahme von Waffen oder Munition in den, durch den oder aus dem Geltungsbereich des Gesetzes
 
 ### § 29 — Verbringen von Waffen oder Munition in den, durch den oder aus dem Geltungsbereich dieses Gesetzes
 
@@ -609,6 +875,8 @@ Gewerbsmäßigen Waffenherstellern oder Waffenhändlern nach § 21 kann abweiche
 
 3. der sichere Transport durch den Antragsteller gewährleistet ist.
 
+Absatz 1 Satz 2 gilt entsprechend.
+
 (2) Eine Erlaubnis nach Absatz 1 darf Personen, die ihren gewöhnlichen Aufenthalt in einem anderen Mitgliedstaat haben und Schusswaffen nach Anlage 1 Abschnitt 3 (Kategorien A 1.2 bis C) und die dafür bestimmte Munition nach Absatz 1 mitnehmen wollen, nur erteilt werden, wenn sie Inhaber eines durch diesen Mitgliedstaat ausgestellten Europäischen Feuerwaffenpasses sind und die Waffen in den Europäischen Feuerwaffenpass eingetragen sind.
 
 (3) Sofern sie den Grund der Mitnahme nachweisen können, Inhaber eines Europäischen Feuerwaffenpasses sind und die Waffen in den Europäischen Feuerwaffenpass eingetragen sind, bedarf es einer Erlaubnis nach Absatz 1 oder Absatz 1a nicht für
@@ -629,6 +897,8 @@ Gewerbsmäßigen Waffenherstellern oder Waffenhändlern nach § 21 kann abweiche
 
 3. für Waffen und Munition, die an Bord von Schiffen oder Luftfahrzeugen mitgeführt, während des Aufenthalts im Geltungsbereich dieses Gesetzes unter Verschluss gehalten, der zuständigen Überwachungsbehörde unter Angabe des Hersteller- oder Warenzeichens, der Modellbezeichnung und, wenn die Waffen eine Herstellungsnummer haben, auch dieser, unverzüglich gemeldet und spätestens innerhalb eines Monats wieder aus dem Geltungsbereich des Gesetzes befördert werden.
 
+Ein Jagdschein im Sinne von § 15 Absatz 1 Satz 1 des Bundesjagdgesetzes stellt keine Erlaubnis im Sinne des Satzes 1 Nummer 1 dar.
+
 (6) Personen, die nach diesem Gesetz zum Besitz von Schusswaffen oder Munition nach Anlage 1 Abschnitt 3 (Kategorien A 1.2 bis C) berechtigt sind und diese Schusswaffen oder diese Munition in einen anderen Mitgliedstaat mitnehmen wollen, wird auf Antrag ein Europäischer Feuerwaffenpass ausgestellt.
 
 > (+++ §§ 29 bis 32: Zur Nichtanwendung vgl. § 2 Nr. 1 Buchst. h WaffGBundFreistV +++)
@@ -643,14 +913,15 @@ Gewerbsmäßigen Waffenherstellern oder Waffenhändlern nach § 21 kann abweiche
 
 3. die Berechtigung zum Verbringen oder zur Mitnahme nachzuweisen.
 
+Auf Verlangen sind diese Nachweise den Überwachungsbehörden zur Prüfung auszuhändigen.
+
 (2) Die nach Absatz 3 zuständigen Überwachungsbehörden können Beförderungsmittel und -behälter sowie deren Lade- und Verpackungsmittel anhalten, um zu prüfen, ob die für das Verbringen oder die Mitnahme in den, durch den oder aus dem Geltungsbereich dieses Gesetzes geltenden Bestimmungen eingehalten sind. Werden Verstöße gegen die in Satz 1 genannten Bestimmungen festgestellt, so können die zuständigen Überwachungsbehörden, soweit erforderlich, Vor-, Familien- und gegebenenfalls Geburtsname, Geburtsdatum und -ort, Wohnort und Staatsangehörigkeit der betroffenen Personen erheben und diese Daten sowie Feststellungen zum Sachverhalt den zuständigen Behörden zum Zweck der Ahndung übermitteln. Für Postsendungen gilt dies nur, wenn zureichende tatsächliche Anhaltspunkte für eine Straftat vorliegen. Das Brief- und Postgeheimnis nach Artikel 10 des Grundgesetzes wird nach Maßgabe der Sätze 2 und 3 eingeschränkt.
 
 (3) Das Bundesministerium der Finanzen bestimmt die Zolldienststellen, das Bundesministerium des Innern, für Bau und Heimat bestimmt die Behörden der Bundespolizei, die bei der Überwachung des Verbringens und der Mitnahme von Waffen oder Munition mitwirken. Soweit der grenzpolizeiliche Einzeldienst von Kräften der Länder wahrgenommen wird (§ 2 Abs. 1 und 3 des Bundespolizeigesetzes), wirken diese bei der Überwachung mit.
 
 > (+++ § 33 Abs. 1 u. 2: Zur Nichtanwendung vgl. § 2 Nr. 1 Buchst. h WaffGBundFreistV +++)
 
-## Unterabschnitt 6: Obhutspflichten, Anzeige-, Hinweis-
-und Nachweispflichten
+## Unterabschnitt 6: Obhutspflichten, Anzeige-, Hinweis- und Nachweispflichten
 
 ### § 34 — Überlassen von Waffen oder Munition, Prüfung der Erwerbsberechtigung, Anzeigepflicht
 
@@ -680,6 +951,8 @@ und Nachweispflichten
 
 3. bei verbotenen Waffen: Abgabe nur an Inhaber einer Ausnahmegenehmigung,
 
+sowie seinen Namen, seine Anschrift und gegebenenfalls seine eingetragene Marke bekannt zu geben. Anzeigen und Werbeschriften nach Satz 1 dürfen nur veröffentlicht werden, wenn sie den Namen und die Anschrift des Anbieters sowie die von ihm je nach Waffenart mitzuteilenden Hinweise enthalten. Satz 2 gilt nicht für die Bekanntgabe der Personalien des nicht gewerblichen Anbieters, wenn dieser der Bekanntgabe widerspricht. Derjenige, der die Anzeige oder Werbeschrift veröffentlicht, ist im Fall des Satzes 3 gegenüber der zuständigen Behörde verpflichtet, die Urkunden über den Geschäftsvorgang ein Jahr lang aufzubewahren und dieser auf Verlangen Einsicht zu gewähren.
+
 (2) Dürfen Schusswaffen nur mit Erlaubnis geführt oder darf mit ihnen nur mit Erlaubnis geschossen werden, so hat der Inhaber einer Erlaubnis nach § 21 Abs. 1 bei ihrem Überlassen im Einzelhandel den Erwerber auf das Erfordernis des Waffenscheins oder der Schießerlaubnis hinzuweisen. Beim Überlassen von Schreckschuss-, Reizstoff- oder Signalwaffen im Sinne des § 10 Abs. 4 Satz 4 hat der Inhaber einer Erlaubnis nach § 21 Abs. 1 überdies auf die Strafbarkeit des Führens ohne Erlaubnis (Kleiner Waffenschein) hinzuweisen und die Erfüllung dieser sowie der Hinweispflicht nach Satz 1 zu protokollieren.
 
 (3) Der Vertrieb und das Überlassen von Schusswaffen, Munition, Hieb- oder Stoßwaffen ist verboten:
@@ -689,6 +962,8 @@ und Nachweispflichten
 2. auf festgesetzten Veranstaltungen im Sinne des Titels IV der Gewerbeordnung (Messen, Ausstellungen, Märkte), ausgenommen die Entgegennahme von Bestellungen auf Messen und Ausstellungen,
 
 3. auf Volksfesten, Schützenfesten, Märkten, Sammlertreffen oder ähnlichen öffentlichen Veranstaltungen, ausgenommen das Überlassen der benötigten Schusswaffen oder Munition in einer Schießstätte sowie von Munition, die Teil einer Sammlung (§ 17 Abs. 1) oder für eine solche bestimmt ist.
+
+Die zuständige Behörde kann Ausnahmen von den Verboten für ihren Bezirk zulassen, wenn öffentliche Interessen nicht entgegenstehen.
 
 > (+++ § 35 Abs. 1 u. 5: Zur Anwendung vgl. § 1 WaffV 5 +++)
 
@@ -706,6 +981,8 @@ und Nachweispflichten
 
 2. für die Dauer der gemeinschaftlichen Aufbewahrung auch von berechtigten Personen mitgenutzt werden, die mit dem bisherigen Besitzer nach Nummer 1 in häuslicher Gemeinschaft leben.
 
+Die Berechtigung zur Nutzung nach Satz 2 Nummer 2 bleibt über den Tod des bisherigen Besitzers hinaus für eine berechtigte Person nach Satz 2 Nummer 2 bestehen, wenn sie infolge des Erbfalls Eigentümer des Sicherheitsbehältnisses wird; die berechtigte Person wird in diesem Fall nicht bisheriger Besitzer im Sinne des Satzes 2 Nummer 1. In den Fällen der Sätze 1 bis 3 finden § 53 Absatz 1 Nummer 19 und § 52a in der Fassung des Gesetzes vom 11. Oktober 2002 (BGBl. I S. 3970, 4592; 2003 I S. 1957), das zuletzt durch Artikel 6 Absatz 34 des Gesetzes vom 13. April 2017 (BGBl. I S. 872) geändert worden ist, und § 34 Nummer 12 der Allgemeinen Waffengesetz-Verordnung vom 27. Oktober 2003 (BGBl. I S. 2123), die zuletzt durch Artikel 108 des Gesetzes vom 29. März 2017 (BGBl. I S. 626) geändert worden ist, weiterhin Anwendung.
+
 (5) Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, nach Anhörung der beteiligten Kreise durch Rechtsverordnung mit Zustimmung des Bundesrates unter Berücksichtigung des Standes der Technik, der Art und Zahl der Waffen, der Munition oder der Örtlichkeit die Anforderungen an die Aufbewahrung oder an die Sicherung der Waffe festzulegen. Dabei können
 
 1. Anforderungen an technische Sicherungssysteme zur Verhinderung einer unberechtigten Wegnahme oder Nutzung von Schusswaffen,
@@ -713,6 +990,8 @@ und Nachweispflichten
 2. die Nachrüstung oder der Austausch vorhandener Sicherungssysteme,
 
 3. die Ausstattung der Schusswaffe mit mechanischen, elektronischen oder biometrischen Sicherungssystemen
+
+festgelegt werden.
 
 (6) Ist im Einzelfall, insbesondere wegen der Art und Zahl der aufzubewahrenden Waffen oder Munition oder wegen des Ortes der Aufbewahrung, ein höherer Sicherheitsstandard erforderlich, hat die zuständige Behörde die notwendigen Ergänzungen anzuordnen und zu deren Umsetzung eine angemessene Frist zu setzen.
 
@@ -728,7 +1007,13 @@ und Nachweispflichten
 
 3. den Erwerb,
 
-4. die Bearbeitung durch a)Umbau oderb)Austausch eines wesentlichen Teils. Umbau oder Austausch eines wesentlichen Teils.
+4. die Bearbeitung durch
+
+a) Umbau oder
+
+b) Austausch eines wesentlichen Teils.
+
+Die Pflicht zur Anzeige besteht auch dann, wenn ein Blockiersystem eingebaut oder entsperrt wird.
 
 (2) Für die elektronischen Anzeigen gilt § 9 des Waffenregistergesetzes.
 
@@ -742,7 +1027,15 @@ Der Inhaber einer Erlaubnis zum Erwerb und Besitz von Waffen nach § 10 Absatz 1
 
 2. den Erwerb,
 
-3. die Bearbeitung durch a)Umbau oderb)Austausch eines wesentlichen Teils. Umbau oder Austausch eines wesentlichen Teils.
+3. die Bearbeitung durch
+
+a) Umbau oder
+
+b) Austausch eines wesentlichen Teils.
+
+Der Inhaber einer Erlaubnis zur nichtgewerbsmäßigen Herstellung, Bearbeitung oder Instandsetzung von Schusswaffen nach § 26 Absatz 1 Satz 1 hat auch die Herstellung, jedoch erst nach Fertigstellung, gemäß Satz 1 anzuzeigen. Die Pflicht zur Anzeige nach Satz 1 besteht auch dann, wenn ein Blockiersystem eingebaut oder entsperrt wird.
+
+> (+++ §§ 36 bis 39: Zur Nichtanwendung vgl. § 2 Nr. 1 Buchst. i WaffGBundFreistV +++) (+++ § 37a Satz 1 Nr. 1: Zur Geltung vgl. § 25c Abs. 2 Satz 2 AWaffV +++)
 
 ### § 37b — Anzeige der Vernichtung,der Unbrauchbarmachung und des Abhandenkommens
 
@@ -756,6 +1049,8 @@ Der Inhaber einer Erlaubnis zum Erwerb und Besitz von Waffen nach § 10 Absatz 1
 
 (5) Ist bei der zuständigen Behörde eine Anzeige zum Abhandenkommen von Schusswaffen, von Munition oder Erlaubnisurkunden eingegangen, so unterrichtet sie die örtliche Polizeidienststelle über das Abhandenkommen.
 
+> (+++ §§ 36 bis 39: Zur Nichtanwendung vgl. § 2 Nr. 1 Buchst. i WaffGBundFreistV +++) (+++ § 37b Abs. 5: zur Geltung vgl. § 25a Abs. 1 Satz 3 AWaffV +++)
+
 ### § 37c — Anzeigepflichten bei Inbesitznahme
 
 (1) Wer Waffen oder Munition, deren Erwerb der Erlaubnis bedarf, in Besitz nimmt
@@ -764,11 +1059,19 @@ Der Inhaber einer Erlaubnis zum Erwerb und Besitz von Waffen nach § 10 Absatz 1
 
 2. als Insolvenzverwalter, Zwangsverwalter, Gerichtsvollzieher oder in ähnlicher Weise,
 
+hat dies der zuständigen Behörde unverzüglich anzuzeigen.
+
 (2) Die zuständige Behörde kann
 
 1. die Waffen oder Munition sicherstellen oder
 
-2. anordnen, dass die Waffen oder Munition innerhalb angemessener Frist a)unbrauchbar gemacht werden oderb)einem Berechtigten überlassen werden,c)und dies der zuständigen Behörde nachgewiesen wird. unbrauchbar gemacht werden oder einem Berechtigten überlassen werden, und dies der zuständigen Behörde nachgewiesen wird.
+2. anordnen, dass die Waffen oder Munition innerhalb angemessener Frist
+
+a) unbrauchbar gemacht werden oder
+
+b) einem Berechtigten überlassen werden,
+
+c) und dies der zuständigen Behörde nachgewiesen wird.
 
 (3) Nach fruchtlosem Ablauf der Frist kann die zuständige Behörde die Waffen oder Munition einziehen. Ein Erlös aus der Verwertung steht dem nach bürgerlichem Recht bisher Berechtigten zu.
 
@@ -783,6 +1086,8 @@ Der Inhaber einer Erlaubnis zum Erwerb und Besitz von Waffen nach § 10 Absatz 1
 2. erwirbt oder
 
 3. vernichtet,
+
+hat dies der zuständigen Behörde anzuzeigen.
 
 (2) Der Besitzer einer unbrauchbar gemachten Schusswaffe hat der zuständigen Behörde unverzüglich nach Feststellung des Abhandenkommens anzuzeigen, wenn die Waffe abhandengekommen ist.
 
@@ -804,6 +1109,8 @@ Der Inhaber einer Erlaubnis zum Erwerb und Besitz von Waffen nach § 10 Absatz 1
 
 3. vorübergehendem Überlassen zum Schießen auf einer Schießstätte nach § 12 Absatz 1 Nummer 5.
 
+Satz 1 gilt im Fall der Überlassung und des Erwerbs einer unbrauchbar gemachten Schusswaffe im Sinne von § 37d Absatz 1 Satz 1 Nummer 1 und 2 durch den Inhaber einer Erlaubnis nach § 21 Absatz 1 Satz 1 entsprechend.
+
 (2) Der Inhaber der Erlaubnis nach § 21 Absatz 1 Satz 1 kann von einer Anzeige des Erwerbs nach § 37 Absatz 1 Satz 1 Nummer 3 oder § 37d Absatz 1 Nummer 2 und bei der anschließenden Rücküberlassung an den Überlassenden von der Anzeige der Überlassung nach § 37 Absatz 1 Satz 1 Nummer 2 oder § 37d Absatz 1 Nummer 1 absehen, wenn der Inhaber der Erlaubnis nach § 21 Absatz 1 Satz 1 von einem Überlassenden erwirbt, der nicht Inhaber einer Erlaubnis nach § 21 Absatz 1 Satz 1 ist, und die Rücküberlassung innerhalb eines Monats nach dem Erwerb erfolgt. Erfolgt die Rücküberlassung im Fall des Satzes 1 nicht innerhalb eines Monats nach dem Erwerb, hat der Inhaber der Erlaubnis nach § 21 Absatz 1 Satz 1 die Anzeige des Erwerbs gemäß § 37 Absatz 1 Satz 1 Nummer 3 oder § 37d Absatz 1 Nummer 2 unverzüglich nachzuholen sowie die Rücküberlassung gemäß § 37 Absatz 1 Satz 1 Nummer 2 oder § 37d Absatz 1 Nummer 1 unverzüglich anzuzeigen. Im Fall des Satzes 1 sind Erwerb und Überlassung durch den Inhaber der Erlaubnis nach § 21 Absatz 1 Satz 1 schriftlich oder elektronisch zu dokumentieren (Ersatzdokumentation).
 
 (2a) Von der Anzeige einer Überlassung oder eines Erwerbs nach § 37 Absatz 1 Satz 1 Nummer 2 und 3 kann abgesehen werden, wenn
@@ -811,6 +1118,24 @@ Der Inhaber einer Erlaubnis zum Erwerb und Besitz von Waffen nach § 10 Absatz 1
 1. sowohl der Überlassende als auch der Erwerbende Inhaber der Erlaubnis nach § 21 Absatz 1 Satz 1 ist, und
 
 2. die Rücküberlassung und der Rückerwerb zwischen diesen beiden innerhalb von 14 Tagen nach dem Erwerb erfolgt.
+
+Erfolgt die Rücküberlassung im Fall des Satzes 1 nicht innerhalb von 14 Tagen nach dem Erwerb, hat
+
+1. der Erwerbende
+
+a) die Anzeige des Erwerbs gemäß § 37 Absatz 1 Satz 1 Nummer 3 und
+
+b) die Anzeige der Rücküberlassung gemäß § 37 Absatz 1 Satz 1 Nummer 2
+
+sowie
+
+2. der Überlassende
+
+a) die Anzeige der Überlassung gemäß § 37 Absatz 1 Satz 1 Nummer 2 und
+
+b) die Anzeige des Rückerwerbs gemäß § 37 Absatz 1 Satz 1 Nummer 3
+
+jeweils unverzüglich nachzuholen. Im Fall des Satzes 1 sind Erwerb und Überlassung durch die Inhaber der Erlaubnis nach § 21 Absatz 1 Satz 1 in der Ersatzdokumentation festzuhalten. Über die Nutzung der Ersatzdokumentation muss zwischen überlassendem und erwerbendem Inhaber der Erlaubnis nach § 21 Absatz 1 Satz 1 im Vorwege Einigung erzielt werden.
 
 (3) Die Pflicht zur Anzeige einer Überlassung gemäß § 37a Satz 1 Nummer 1 besteht nicht in den Fällen des § 12 Absatz 1 sowie beim Überlassen an einen Erlaubnisinhaber nach § 21 Absatz 1 Satz 1 zum Zweck
 
@@ -828,6 +1153,8 @@ Der Inhaber einer Erlaubnis zum Erwerb und Besitz von Waffen nach § 10 Absatz 1
 
 (5) Die Absätze 3 und 4 gelten im Fall der Überlassung und des Erwerbs einer unbrauchbar gemachten Schusswaffe im Sinne von § 37d Absatz 1 Satz 1 Nummer 1 und 2 durch Personen, die nicht Inhaber einer Erlaubnis nach § 21 Absatz 1 Satz 1 sind, entsprechend.
 
+> (+++ §§ 36 bis 39: Zur Nichtanwendung vgl. § 2 Nr. 1 Buchst. i WaffGBundFreistV +++) (+++ § 37e Abs. 3: Zur Geltung vgl. § 25c Abs. 2 Satz 2 AWaffV +++)
+
 ### § 37f — Inhalt der Anzeigen
 
 (1) Für die Anzeige nach den §§ 37 bis 37d hat der Anzeigende folgende Daten anzugeben:
@@ -836,13 +1163,63 @@ Der Inhaber einer Erlaubnis zum Erwerb und Besitz von Waffen nach § 10 Absatz 1
 
 2. das Datum, an dem der Sachverhalt eingetreten ist, bei Abhandenkommen das Datum der Feststellung des Abhandenkommens;
 
-3. die folgenden Daten des Anzeigenden: a)Familienname,b)früherer Name,c)Geburtsname,d)Vorname,e)Doktorgrad,f)Geburtstag,g)Geburtsort,h)Geschlecht,i)jede Staatsangehörigkeit sowiej)Straße, Hausnummer, Postleitzahl und Ort, bei einer ausländischen Adresse auch den betreffenden Staat (Anschrift); Familienname, früherer Name, Geburtsname, Vorname, Doktorgrad, Geburtstag, Geburtsort, Geschlecht, jede Staatsangehörigkeit sowie Straße, Hausnummer, Postleitzahl und Ort, bei einer ausländischen Adresse auch den betreffenden Staat (Anschrift);
+3. die folgenden Daten des Anzeigenden:
 
-4. die folgenden Daten zu einem Kaufmann, einer juristischen Person oder einer Personenvereinigung: a)Namen oder Firma,b)frühere Namen,c)Anschrift undd)bei Handelsgesellschaften und Vereinen den Gegenstand des Unternehmens oder des Vereins; Namen oder Firma, frühere Namen, Anschrift und bei Handelsgesellschaften und Vereinen den Gegenstand des Unternehmens oder des Vereins;
+a) Familienname,
 
-5. die folgenden Daten der Waffe, die Gegenstand der Anzeige ist: a)Hersteller,b)Modellbezeichnung,c)Kaliber- oder Munitionsbezeichnung,d)Seriennummer,e)Jahr der Fertigstellung,f)Verbringen in den Geltungsbereich dieses Gesetzes,g)Kategorie nach Anlage 1 Abschnitt 3,h)Art der Waffe; Hersteller, Modellbezeichnung, Kaliber- oder Munitionsbezeichnung, Seriennummer, Jahr der Fertigstellung, Verbringen in den Geltungsbereich dieses Gesetzes, Kategorie nach Anlage 1 Abschnitt 3, Art der Waffe;
+b) früherer Name,
 
-6. die folgenden Daten des Magazins, das Gegenstand der Anzeige ist: a)Kapazität des Magazins,b)kleinste verwendbare Munition undc)dauerhafte Beschriftung des Magazins, sofern vorhanden; Kapazität des Magazins, kleinste verwendbare Munition und dauerhafte Beschriftung des Magazins, sofern vorhanden;
+c) Geburtsname,
+
+d) Vorname,
+
+e) Doktorgrad,
+
+f) Geburtstag,
+
+g) Geburtsort,
+
+h) Geschlecht,
+
+i) jede Staatsangehörigkeit sowie
+
+j) Straße, Hausnummer, Postleitzahl und Ort, bei einer ausländischen Adresse auch den betreffenden Staat (Anschrift);
+
+4. die folgenden Daten zu einem Kaufmann, einer juristischen Person oder einer Personenvereinigung:
+
+a) Namen oder Firma,
+
+b) frühere Namen,
+
+c) Anschrift und
+
+d) bei Handelsgesellschaften und Vereinen den Gegenstand des Unternehmens oder des Vereins;
+
+5. die folgenden Daten der Waffe, die Gegenstand der Anzeige ist:
+
+a) Hersteller,
+
+b) Modellbezeichnung,
+
+c) Kaliber- oder Munitionsbezeichnung,
+
+d) Seriennummer,
+
+e) Jahr der Fertigstellung,
+
+f) Verbringen in den Geltungsbereich dieses Gesetzes,
+
+g) Kategorie nach Anlage 1 Abschnitt 3,
+
+h) Art der Waffe;
+
+6. die folgenden Daten des Magazins, das Gegenstand der Anzeige ist:
+
+a) Kapazität des Magazins,
+
+b) kleinste verwendbare Munition und
+
+c) dauerhafte Beschriftung des Magazins, sofern vorhanden;
 
 7. Art und Gültigkeit der Erlaubnis, die zur Art des anzuzeigenden Sachverhalts berechtigt oder verpflichtet;
 
@@ -852,15 +1229,51 @@ Der Inhaber einer Erlaubnis zum Erwerb und Besitz von Waffen nach § 10 Absatz 1
 
 (2) Bei Überlassung und Erwerb sind zusätzlich anzuzeigen
 
-1. folgende Daten des Erwerbers: a)Familienname,b)Vorname,c)Geburtsdatum,d)Geburtsort,e)Anschrift; Familienname, Vorname, Geburtsdatum, Geburtsort, Anschrift;
+1. folgende Daten des Erwerbers:
 
-2. bei Nachweis der Erwerbs- und Besitzberechtigung durch eine Waffenbesitzkarte: a)die Nummer der Waffenbesitzkarte undb)die ausstellende Behörde; die Nummer der Waffenbesitzkarte und die ausstellende Behörde;
+a) Familienname,
 
-3. folgende Daten des Überlassenden: a)Familienname,b)früherer Name,c)Geburtsname,d)Vorname,e)Doktorgrad,f)Geburtsdatum,g)Geburtsort,h)Geschlecht,i)jede Staatsangehörigkeit sowiej)Anschrift. Familienname, früherer Name, Geburtsname, Vorname, Doktorgrad, Geburtsdatum, Geburtsort, Geschlecht, jede Staatsangehörigkeit sowie Anschrift.
+b) Vorname,
+
+c) Geburtsdatum,
+
+d) Geburtsort,
+
+e) Anschrift;
+
+2. bei Nachweis der Erwerbs- und Besitzberechtigung durch eine Waffenbesitzkarte:
+
+a) die Nummer der Waffenbesitzkarte und
+
+b) die ausstellende Behörde;
+
+3. folgende Daten des Überlassenden:
+
+a) Familienname,
+
+b) früherer Name,
+
+c) Geburtsname,
+
+d) Vorname,
+
+e) Doktorgrad,
+
+f) Geburtsdatum,
+
+g) Geburtsort,
+
+h) Geschlecht,
+
+i) jede Staatsangehörigkeit sowie
+
+j) Anschrift.
 
 (3) Ist der Erwerber oder der Überlassende vom Anwendungsbereich dieses Gesetzes nicht erfasst, so sind ausschließlich sein Name und seine Anschrift anzuzeigen.
 
 (4) Anzuzeigen sind Änderungen der Daten der Waffe, die sich auf Grund einer der in § 37 Absatz 1 bezeichneten Umgangshandlungen ergeben.
+
+> (+++ §§ 36 bis 39: Zur Nichtanwendung vgl. § 2 Nr. 1 Buchst. i WaffGBundFreistV +++) (+++ § 37f: Zur Geltung vgl. § 25c Abs. 2 Satz 2 AWaffV +++)
 
 ### § 37g — Eintragungen in die Waffenbesitzkarte
 
@@ -882,6 +1295,8 @@ Der Inhaber einer Erlaubnis zum Erwerb und Besitz von Waffen nach § 10 Absatz 1
 
 3. des Besitzes eines Magazins oder Magazingehäuses nach § 58 Absatz 17 Satz 1
 
+hat die zuständige Behörde dem Anzeigenden eine Anzeigebescheinigung auszustellen. Satz 1 gilt nicht, wenn der Anzeigende Inhaber einer Erlaubnis nach § 21 Absatz 1 Satz 1 ist.
+
 (2) Die Anzeigebescheinigung enthält
 
 1. vom Anzeigenden die Daten nach § 37f Absatz 1 Nummer 3,
@@ -891,6 +1306,8 @@ Der Inhaber einer Erlaubnis zum Erwerb und Besitz von Waffen nach § 10 Absatz 1
 3. den Zeitpunkt, an dem der zuständigen Behörde die Anzeige zugegangen ist, sowie
 
 4. die Angaben nach § 37f Absatz 1 Nummer 5 und 6.
+
+> (+++ §§ 36 bis 39: Zur Nichtanwendung vgl. § 2 Nr. 1 Buchst. i WaffGBundFreistV +++) (+++ § 37h: Zur Geltung vgl. § 25c Abs. 2 Satz 2 AWaffV +++)
 
 ### § 37i — Mitteilungspflicht bei Umzug ins Ausland und bei Umzug im Ausland
 
@@ -902,9 +1319,31 @@ Zieht der Inhaber einer waffenrechtlichen Erlaubnis oder Bescheinigung ins Ausla
 
 (1) Wer eine Waffe führt, muss folgende Dokumente mit sich führen:
 
-1. seinen Personalausweis oder Pass und a)wenn es einer Erlaubnis zum Erwerb bedarf, die Waffenbesitzkarte oder, wenn es einer Erlaubnis zum Führen bedarf, den Waffenschein,b)im Fall des Verbringens einer Waffe oder von Munition gemäß § 29 den Erlaubnisschein,c)im Fall des Verbringens einer Waffe oder von Munition aus dem Geltungsbereich des Gesetzes gemäß § 30 den Erlaubnisschein oder eine Ablichtung hiervon sowie zusätzlich zum Erlaubnisschein oder der Ablichtung hiervon die Bestätigung der Anzeige durch das Bundesverwaltungsamt, bei elektronischer Anzeigebestätigung einen Ausdruck der Bestätigung des Bundesverwaltungsamts,d)im Fall der Mitnahme einer Waffe oder von Munition aus einem Drittstaat gemäß § 32 Absatz 1 den Erlaubnisschein, im Fall der Mitnahme auf Grund einer Erlaubnis nach § 32 Absatz 4 auch den Beleg für den Grund der Mitnahme,e)im Fall der Mitnahme einer Schusswaffe oder von Munition nach Anlage 1 Abschnitt 3 (Kategorien A 1.2 bis C) aa)aus einem anderen Mitgliedstaat gemäß § 32 Absatz 1 und 2 den Erlaubnisschein und den Europäischen Feuerwaffenpass,bb)aus dem Geltungsbereich dieses Gesetzes gemäß § 32 Absatz 1a den Erlaubnisschein,cc)aus einem anderen Mitgliedstaat oder aus dem Geltungsbereich dieses Gesetzes gemäß § 32 Absatz 3 den Europäischen Feuerwaffenpass und einen Beleg für den Grund der Mitnahme,f)im Fall der vorübergehenden Berechtigung zum Erwerb oder zum Führen auf Grund des § 12 Absatz 1 Nummer 1 und 2 oder § 28 Absatz 4 einen Beleg, aus dem der Name des Überlassers und des Besitzberechtigten sowie das Datum der Überlassung hervorgeht, oderg)im Fall des Schießens mit einer Schießerlaubnis nach § 10 Absatz 5 diese und wenn es einer Erlaubnis zum Erwerb bedarf, die Waffenbesitzkarte oder, wenn es einer Erlaubnis zum Führen bedarf, den Waffenschein, im Fall des Verbringens einer Waffe oder von Munition gemäß § 29 den Erlaubnisschein, im Fall des Verbringens einer Waffe oder von Munition aus dem Geltungsbereich des Gesetzes gemäß § 30 den Erlaubnisschein oder eine Ablichtung hiervon sowie zusätzlich zum Erlaubnisschein oder der Ablichtung hiervon die Bestätigung der Anzeige durch das Bundesverwaltungsamt, bei elektronischer Anzeigebestätigung einen Ausdruck der Bestätigung des Bundesverwaltungsamts, im Fall der Mitnahme einer Waffe oder von Munition aus einem Drittstaat gemäß § 32 Absatz 1 den Erlaubnisschein, im Fall der Mitnahme auf Grund einer Erlaubnis nach § 32 Absatz 4 auch den Beleg für den Grund der Mitnahme, im Fall der Mitnahme einer Schusswaffe oder von Munition nach Anlage 1 Abschnitt 3 (Kategorien A 1.2 bis C) aa)aus einem anderen Mitgliedstaat gemäß § 32 Absatz 1 und 2 den Erlaubnisschein und den Europäischen Feuerwaffenpass,bb)aus dem Geltungsbereich dieses Gesetzes gemäß § 32 Absatz 1a den Erlaubnisschein,cc)aus einem anderen Mitgliedstaat oder aus dem Geltungsbereich dieses Gesetzes gemäß § 32 Absatz 3 den Europäischen Feuerwaffenpass und einen Beleg für den Grund der Mitnahme, aus einem anderen Mitgliedstaat gemäß § 32 Absatz 1 und 2 den Erlaubnisschein und den Europäischen Feuerwaffenpass, aus dem Geltungsbereich dieses Gesetzes gemäß § 32 Absatz 1a den Erlaubnisschein, aus einem anderen Mitgliedstaat oder aus dem Geltungsbereich dieses Gesetzes gemäß § 32 Absatz 3 den Europäischen Feuerwaffenpass und einen Beleg für den Grund der Mitnahme, im Fall der vorübergehenden Berechtigung zum Erwerb oder zum Führen auf Grund des § 12 Absatz 1 Nummer 1 und 2 oder § 28 Absatz 4 einen Beleg, aus dem der Name des Überlassers und des Besitzberechtigten sowie das Datum der Überlassung hervorgeht, oder im Fall des Schießens mit einer Schießerlaubnis nach § 10 Absatz 5 diese und
+1. seinen Personalausweis oder Pass und
+
+a) wenn es einer Erlaubnis zum Erwerb bedarf, die Waffenbesitzkarte oder, wenn es einer Erlaubnis zum Führen bedarf, den Waffenschein,
+
+b) im Fall des Verbringens einer Waffe oder von Munition gemäß § 29 den Erlaubnisschein,
+
+c) im Fall des Verbringens einer Waffe oder von Munition aus dem Geltungsbereich des Gesetzes gemäß § 30 den Erlaubnisschein oder eine Ablichtung hiervon sowie zusätzlich zum Erlaubnisschein oder der Ablichtung hiervon die Bestätigung der Anzeige durch das Bundesverwaltungsamt, bei elektronischer Anzeigebestätigung einen Ausdruck der Bestätigung des Bundesverwaltungsamts,
+
+d) im Fall der Mitnahme einer Waffe oder von Munition aus einem Drittstaat gemäß § 32 Absatz 1 den Erlaubnisschein, im Fall der Mitnahme auf Grund einer Erlaubnis nach § 32 Absatz 4 auch den Beleg für den Grund der Mitnahme,
+
+e) im Fall der Mitnahme einer Schusswaffe oder von Munition nach Anlage 1 Abschnitt 3 (Kategorien A 1.2 bis C)
+
+aa) aus einem anderen Mitgliedstaat gemäß § 32 Absatz 1 und 2 den Erlaubnisschein und den Europäischen Feuerwaffenpass,
+
+bb) aus dem Geltungsbereich dieses Gesetzes gemäß § 32 Absatz 1a den Erlaubnisschein,
+
+cc) aus einem anderen Mitgliedstaat oder aus dem Geltungsbereich dieses Gesetzes gemäß § 32 Absatz 3 den Europäischen Feuerwaffenpass und einen Beleg für den Grund der Mitnahme,
+
+f) im Fall der vorübergehenden Berechtigung zum Erwerb oder zum Führen auf Grund des § 12 Absatz 1 Nummer 1 und 2 oder § 28 Absatz 4 einen Beleg, aus dem der Name des Überlassers und des Besitzberechtigten sowie das Datum der Überlassung hervorgeht, oder
+
+g) im Fall des Schießens mit einer Schießerlaubnis nach § 10 Absatz 5 diese und
 
 2. in den Fällen des § 13 Absatz 6 den Jagdschein.
+
+In den Fällen des § 13 Absatz 3 sowie im Fall des Führens einer Waffe, die auf Grund einer unbefristeten Erlaubnis gemäß § 14 Absatz 6 erworben wurde, genügt an Stelle der Waffenbesitzkarte ein schriftlicher Nachweis darüber, dass die Antragsfrist noch nicht verstrichen oder ein Antrag gestellt worden ist. Satz 1 gilt nicht in Fällen des § 12 Absatz 3 Nummer 1.
 
 (2) Die nach Absatz 1 Satz 1 und 2 mitzuführenden Dokumente sind Polizeibeamten oder sonst zur Personenkontrolle Befugten auf Verlangen zur Prüfung auszuhändigen.
 
@@ -921,6 +1360,8 @@ Zieht der Inhaber einer waffenrechtlichen Erlaubnis oder Bescheinigung ins Ausla
 1. Waffen oder Munition, deren Erwerb der Erlaubnis bedarf, oder
 
 2. in Anlage 2 Abschnitt 1 bezeichneten verbotenen Waffen
+
+ihr diese sowie Erlaubnisscheine oder Ausnahmebescheinigungen binnen angemessener, von ihr zu bestimmender Frist zur Prüfung vorlegt.
 
 > (+++ §§ 36 bis 39: Zur Nichtanwendung vgl. § 2 Nr. 1 Buchst. i WaffGBundFreistV +++)
 
@@ -939,6 +1380,8 @@ Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, durch Re
 2. Foto-, Film- oder Fernsehaufnahmen oder
 
 3. für die Teilnahme an kulturellen Veranstaltungen oder Veranstaltungen der Brauchtumspflege
+
+benötigt.
 
 (2) Ein Nachweis der Sachkunde nach § 7 ist für die Erteilung der Erlaubnis nicht erforderlich.
 
@@ -959,6 +1402,8 @@ Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, durch Re
 1. bestimmte Arten des Umgangs mit unbrauchbar gemachten Schusswaffen verbieten oder unter Genehmigungsvorbehalt stellen und
 
 2. Anzeigen oder Begleitdokumente vorschreiben.
+
+Durch die Verordnung können diejenigen Teile der Anlage 2 zu diesem Gesetz, die unbrauchbar gemachte Schusswaffen betreffen, aufgehoben werden.
 
 ## Unterabschnitt 7: Verbote
 
@@ -983,6 +1428,14 @@ Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, durch Re
 1. soweit es zur Verhütung von Gefahren für die Sicherheit oder zur Kontrolle des Umgangs mit diesen Gegenständen geboten ist oder
 
 2. wenn Tatsachen vorliegen, die die Annahme rechtfertigen, dass der rechtmäßige Besitzer oder Erwerbswillige abhängig von Alkohol oder anderen berauschenden Mitteln, psychisch krank oder debil ist oder sonst die erforderliche persönliche Eignung nicht besitzt oder ihm die für den Erwerb oder Besitz solcher Waffen oder Munition erforderliche Zuverlässigkeit fehlt.
+
+Tatsachen für das Fehlen der erforderlichen Zuverlässigkeit nach Satz 1 Nummer 2 liegen außer in den Fällen des § 5 Absatz 1 Nummer 1 Buchstabe a oder c, Nummer 2 oder Absatz 2 Nummer 2 bis 4 insbesondere vor, wenn die betroffene Person
+
+1. wegen einer vorsätzlichen Straftat gegen die körperliche Unversehrtheit oder einer vorsätzlichen Straftat, die mit Gewalt oder durch Drohung mit gegenwärtiger Gefahr für Leib oder Leben begangen wurde, zu einer Freiheitsstrafe, Jugendstrafe oder Geldstrafe von mindestens 90 Tagessätzen rechtskräftig verurteilt worden ist oder bei der die Verhängung von Jugendstrafe ausgesetzt worden ist, wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung fünf Jahre noch nicht verstrichen sind, oder
+
+2. wegen einer vorsätzlichen Straftat nach dem Waffengesetz, dem Gesetz über die Kontrolle von Kriegswaffen, dem Sprengstoffgesetz oder dem Bundesjagdgesetz zu einer Freiheitsstrafe, Jugendstrafe oder Geldstrafe von mindestens 90 Tagessätzen rechtskräftig verurteilt worden ist oder bei der die Verhängung von Jugendstrafe ausgesetzt worden ist, wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung fünf Jahre noch nicht verstrichen sind.
+
+Im Fall des Satzes 1 Nummer 2 ist die betroffene Person darauf hinzuweisen, dass sie die Annahme mangelnder persönlicher Eignung im Wege der Beibringung eines amts- oder fachärztlichen oder fachpsychologischen Zeugnisses über die geistige oder körperliche Eignung ausräumen kann; § 6 Absatz 2 findet entsprechende Anwendung.
 
 (2) Die zuständige Behörde kann jemandem den Besitz von Waffen oder Munition, deren Erwerb der Erlaubnis bedarf, untersagen, soweit es zur Verhütung von Gefahren für die Sicherheit oder Kontrolle des Umgangs mit diesen Gegenständen geboten ist.
 
@@ -1038,7 +1491,11 @@ Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, durch Re
 
 (5) Die Landesregierungen können durch Rechtsverordnung das Führen von Waffen im Sinne des § 1 Absatz 2 und von Messern verbieten oder beschränken
 
-1. auf bestimmten öffentlichen Straßen, Wegen oder Plätzen, soweit an dem jeweiligen Ort wiederholt begangen worden sind a)Straftaten unter Einsatz von Waffen oderb)Raubdelikte, Körperverletzungsdelikte, Bedrohungen, Nötigungen, Sexualdelikte, Freiheitsberaubungen oder Straftaten gegen das Leben, Straftaten unter Einsatz von Waffen oder Raubdelikte, Körperverletzungsdelikte, Bedrohungen, Nötigungen, Sexualdelikte, Freiheitsberaubungen oder Straftaten gegen das Leben,
+1. auf bestimmten öffentlichen Straßen, Wegen oder Plätzen, soweit an dem jeweiligen Ort wiederholt begangen worden sind
+
+a) Straftaten unter Einsatz von Waffen oder
+
+b) Raubdelikte, Körperverletzungsdelikte, Bedrohungen, Nötigungen, Sexualdelikte, Freiheitsberaubungen oder Straftaten gegen das Leben,
 
 2. auf bestimmten öffentlichen Straßen, Wegen oder Plätzen, auf denen Menschenansammlungen auftreten können,
 
@@ -1047,6 +1504,22 @@ Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, durch Re
 4. in bestimmten Jugend- und Bildungseinrichtungen sowie
 
 5. auf bestimmten öffentlichen Straßen, Wegen oder Plätzen, die an die in den Nummern 3 und 4 genannten Orte oder Einrichtungen angrenzen,
+
+wenn Tatsachen die Annahme rechtfertigen, dass im Fall der Nummer 1 auch künftig mit der Begehung solcher Straftaten zu rechnen ist oder im Fall der Nummern 2 bis 5 das Verbot oder die Beschränkung zur Abwehr von Gefahren für die öffentliche Sicherheit erforderlich ist. In der Rechtsverordnung nach Satz 1 ist eine Ausnahme vom Verbot oder von der Beschränkung für Fälle vorzusehen, in denen für das Führen der Waffe oder des Messers ein berechtigtes Interesse vorliegt. Ein berechtigtes Interesse liegt in der Regel vor
+
+1. für das Führen von Waffen
+
+a) für Inhaber waffenrechtlicher Erlaubnisse, mit Ausnahme einer Erlaubnis nach § 10 Absatz 4 Satz 4,
+
+b) für Personen, die eine Waffe nicht zugriffsbereit von einem Ort zum anderen befördern,
+
+c) in den Fällen des Satzes 1 Nummer 3 für Personen, die eine Waffe mit Zustimmung eines anderen in dessen Hausrechtsbereich nach Satz 1 Nummer 3 führen, wenn das Führen dem Zweck des Aufenthaltes in dem Hausrechtsbereich dient oder im Zusammenhang damit steht,
+
+d) für Rettungskräfte und Einsatzkräfte im Zivil- und Katastrophenschutz im Zusammenhang mit der Tätigkeit;
+
+2. für das Führen von Messern in den Fällen des Absatzes 4a Satz 2.
+
+Die Landesregierungen können die Ermächtigung nach Satz 1 in Verbindung mit Satz 2 durch Rechtsverordnung auf die zuständige oberste Landesbehörde übertragen; diese kann die Ermächtigung durch Rechtsverordnung weiter übertragen.
 
 > (+++ § 42 Abs. 1, 5 u. 6: Zur Nichtanwendung vgl. § 2 Nr. 1 Buchst. k WaffGBundFreistV +++)
 
@@ -1060,6 +1533,8 @@ Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, durch Re
 
 3. Messer mit einhändig feststellbarer Klinge (Einhandmesser) oder feststehende Messer mit einer Klingenlänge über 12 cm
 
+zu führen.
+
 (2) Absatz 1 gilt nicht
 
 1. für die Verwendung bei Foto-, Film- oder Fernsehaufnahmen oder Theateraufführungen,
@@ -1067,6 +1542,8 @@ Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, durch Re
 2. für den Transport in einem verschlossenen Behältnis,
 
 3. für das Führen der Gegenstände nach Absatz 1 Nr. 2 und 3, sofern ein berechtigtes Interesse vorliegt.
+
+Weitergehende Regelungen bleiben unberührt.
 
 (3) Ein berechtigtes Interesse nach Absatz 2 Satz 1 Nr. 3 liegt insbesondere vor, wenn das Führen der Gegenstände im Zusammenhang mit der Berufsausübung erfolgt, der Brauchtumspflege, dem Sport oder einem allgemein anerkannten Zweck dient.
 
@@ -1079,6 +1556,14 @@ Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, durch Re
 1. Waffen im Sinne des § 1 Absatz 2 oder
 
 2. Messer
+
+in Verkehrsmitteln des öffentlichen Personenfernverkehrs und in seitlich umschlossenen Einrichtungen des öffentlichen Personenfernverkehrs, insbesondere Gebäuden und Haltepunkten, zu führen, soweit nicht eine Rechtsverordnung nach Absatz 2 besteht. Satz 1 gilt nicht
+
+1. für das Führen von Waffen in den Fällen des § 42 Absatz 5 Satz 3 Nummer 1 Buchstabe a, b und d,
+
+2. für das Führen von Messern in den Fällen des § 42 Absatz 4a Satz 2,
+
+3. für Personen, die eine Waffe oder ein Messer mit Zustimmung des Verkehrsunternehmens führen, wenn das Führen dem Zweck des Aufenthalts in dem Hausrechtsbereich dient oder im Zusammenhang damit steht.
 
 (2) Für das Gebiet der Bahnanlagen der Eisenbahnen des Bundes wird das Bundesministerium des Innern und für Heimat ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates das Führen von Waffen im Sinne des § 1 Absatz 2 und von Messern zu verbieten oder zu beschränken, wenn das Verbot oder die Beschränkung zur Abwehr von Gefahren für die öffentliche Sicherheit erforderlich ist. In der Rechtsverordnung nach Satz 1 sind Ausnahmen vom Verbot oder von der Beschränkung entsprechend Absatz 1 Satz 2 vorzusehen. Die Ermächtigung nach Satz 1 kann durch Rechtsverordnung auf das Bundespolizeipräsidium übertragen werden. Die Befugnis der Bundespolizeibehörden, das Mitführen von Waffen und gefährlichen Gegenständen durch Allgemeinverfügung zu regeln, bleibt unberührt.
 
@@ -1120,6 +1605,8 @@ Die für die Ausführung dieses Gesetzes zuständigen Behörden haben alle Unter
 
 2. wegen fehlender persönlicher Eignung nach § 4 Absatz 1 Nummer 2 in Verbindung mit § 6 Absatz 1 Satz 1 und 2,
 
+einschließlich der Gründe hierfür, ergibt.
+
 ### § 45 — Rücknahme und Widerruf
 
 (1) Eine Erlaubnis nach diesem Gesetz ist zurückzunehmen, wenn nachträglich bekannt wird, dass die Erlaubnis hätte versagt werden müssen.
@@ -1148,6 +1635,8 @@ Die für die Ausführung dieses Gesetzes zuständigen Behörden haben alle Unter
 
 3. den Nachweis darüber gegenüber der Behörde führt.
 
+Nach fruchtlosem Ablauf der Frist stellt die zuständige Behörde die Waffe oder Munition sicher.
+
 (4) Die zuständige Behörde stellt Erlaubnisurkunden sowie die in den Absätzen 2 und 3 bezeichneten Waffen oder Munition sofort sicher
 
 1. in Fällen eines vollziehbaren Verbots nach § 41 Absatz 1 oder 2,
@@ -1155,6 +1644,12 @@ Die für die Ausführung dieses Gesetzes zuständigen Behörden haben alle Unter
 2. soweit Tatsachen die Annahme rechtfertigen, dass die Waffen oder Munition missbräuchlich verwendet sollen oder
 
 3. soweit Tatsachen vorliegen, die die Annahme rechtfertigen, dass die Waffen oder Munition von einem Nichtberechtigten erworben werden sollen.
+
+Die zuständige Behörde kann darüber hinaus für die Dauer der Prüfung von Rücknahme oder Widerruf Erlaubnisurkunden sowie Waffen oder Munition für einen Zeitraum von sechs Monaten sofort vorläufig sicherstellen,
+
+1. sofern Tatsachen vorliegen, die die Annahme rechtfertigen, dass Personen, denen eine Erlaubnis nach diesem Gesetz erteilt worden ist, nicht die erforderliche Zuverlässigkeit oder Eignung besitzen, und
+
+2. soweit tatsächliche Anhaltspunkte vorliegen, dass durch den weiteren Umgang mit Waffen oder Munition eine Gefährdung bedeutender Rechtsgüter droht.
 
 (5) Zum Zweck der sofortigen Sicherstellung nach Absatz 4 sind die Beauftragten der zuständigen Behörde berechtigt, die Wohnung der betroffenen Person zu betreten und diese Wohnung nach Urkunden, Waffen oder Munition zu durchsuchen; Durchsuchungen dürfen nur durch den Richter, bei Gefahr im Verzug auch durch die zuständige Behörde angeordnet werden; das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 des Grundgesetzes) wird insoweit eingeschränkt.
 
@@ -1202,7 +1697,11 @@ Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, mit Zust
 
 (1) Die Vorschriften der Verwaltungsverfahrensgesetze über die örtliche Zuständigkeit gelten mit der Maßgabe, dass örtlich zuständig ist
 
-1. für einen Antragsteller oder Erlaubnisinhaber, der keinen gewöhnlichen Aufenthalt im Geltungsbereich dieses Gesetzes hat,a)die Behörde, in deren Bezirk er sich aufhält oder aufhalten will, oder,b)soweit sich ein solcher Aufenthaltswille nicht ermitteln lässt, die Behörde, in deren Bezirk der Grenzübertritt erfolgt, die Behörde, in deren Bezirk er sich aufhält oder aufhalten will, oder, soweit sich ein solcher Aufenthaltswille nicht ermitteln lässt, die Behörde, in deren Bezirk der Grenzübertritt erfolgt,
+1. für einen Antragsteller oder Erlaubnisinhaber, der keinen gewöhnlichen Aufenthalt im Geltungsbereich dieses Gesetzes hat,
+
+a) die Behörde, in deren Bezirk er sich aufhält oder aufhalten will, oder,
+
+b) soweit sich ein solcher Aufenthaltswille nicht ermitteln lässt, die Behörde, in deren Bezirk der Grenzübertritt erfolgt,
 
 2. für Antragsteller oder Inhaber einer Erlaubnis nach § 21 Abs. 1 sowie Bewachungsunternehmer die Behörde, in deren Bezirk sich die gewerbliche Hauptniederlassung befindet oder errichtet werden soll.
 
@@ -1212,7 +1711,9 @@ Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, mit Zust
 
 2. Erlaubnisse nach § 27 Abs. 1 sowie für Maßnahmen auf Grund einer Rechtsverordnung nach § 27 Abs. 7 bei ortsfesten Schießstätten die Behörde, in deren Bezirk die ortsfeste Schießstätte betrieben wird oder betrieben oder geändert werden soll,
 
-3. a)Erlaubnisse nach § 27 Abs. 1 sowie für Maßnahmen auf Grund einer Rechtsverordnung nach § 27 Abs. 7 bei ortsveränderlichen Schießstätten die Behörde, in deren Bezirk der Betreiber seinen gewöhnlichen Aufenthalt hat,b)Auflagen bei den in Buchstabe a genannten Schießstätten die Behörde, in deren Bezirk die Schießstätte aufgestellt werden soll, Erlaubnisse nach § 27 Abs. 1 sowie für Maßnahmen auf Grund einer Rechtsverordnung nach § 27 Abs. 7 bei ortsveränderlichen Schießstätten die Behörde, in deren Bezirk der Betreiber seinen gewöhnlichen Aufenthalt hat, Auflagen bei den in Buchstabe a genannten Schießstätten die Behörde, in deren Bezirk die Schießstätte aufgestellt werden soll,
+3. a) Erlaubnisse nach § 27 Abs. 1 sowie für Maßnahmen auf Grund einer Rechtsverordnung nach § 27 Abs. 7 bei ortsveränderlichen Schießstätten die Behörde, in deren Bezirk der Betreiber seinen gewöhnlichen Aufenthalt hat,
+
+b) Auflagen bei den in Buchstabe a genannten Schießstätten die Behörde, in deren Bezirk die Schießstätte aufgestellt werden soll,
 
 4. Ausnahmebewilligungen nach § 35 Abs. 3 Satz 2 die Behörde, in deren Bezirk die Tätigkeit ausgeübt werden soll,
 
@@ -1240,7 +1741,15 @@ Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, mit Zust
 
 1. entgegen § 2 Absatz 3 in Verbindung mit Anlage 2 Abschnitt 1 Nr. 1.1 oder 1.3.4 eine dort genannte Schusswaffe oder einen dort genannten Gegenstand erwirbt, besitzt, überlässt, führt, verbringt, mitnimmt, herstellt, bearbeitet, instand setzt oder damit Handel treibt,
 
-2. ohne Erlaubnis nacha)§ 2 Abs. 2 in Verbindung mit Anlage 2 Abschnitt 2 Unterabschnitt 1 Satz 1, eine Schusswaffe oder Munition erwirbt, um sie entgegen § 34 Abs. 1 Satz 1 einem Nichtberechtigten zu überlassen,b)§ 2 Abs. 2 in Verbindung mit Anlage 2 Abschnitt 2 Unterabschnitt 1 Satz 1, eine halbautomatische Kurzwaffe zum Verschießen von Patronenmunition nach Anlage 1 Abschnitt 1 Unterabschnitt 3 Nr. 1.1 erwirbt, besitzt oder führt,c)§ 2 Abs. 2 in Verbindung mit Anlage 2 Abschnitt 2 Unterabschnitt 1 Satz 1 in Verbindung mit § 21 Abs. 1 Satz 1 oder § 21a eine Schusswaffe oder Munition herstellt, bearbeitet, instand setzt oder damit Handel treibt,d)§ 2 Abs. 2 in Verbindung mit Anlage 2 Abschnitt 2 Unterabschnitt 1 Satz 1 in Verbindung mit § 29 Absatz 1 Satz 1 oder § 32 Absatz 1 Satz 1 eine Schusswaffe oder Munition in den oder durch den Geltungsbereich dieses Gesetzes verbringt oder mitnimmt, § 2 Abs. 2 in Verbindung mit Anlage 2 Abschnitt 2 Unterabschnitt 1 Satz 1, eine Schusswaffe oder Munition erwirbt, um sie entgegen § 34 Abs. 1 Satz 1 einem Nichtberechtigten zu überlassen, § 2 Abs. 2 in Verbindung mit Anlage 2 Abschnitt 2 Unterabschnitt 1 Satz 1, eine halbautomatische Kurzwaffe zum Verschießen von Patronenmunition nach Anlage 1 Abschnitt 1 Unterabschnitt 3 Nr. 1.1 erwirbt, besitzt oder führt, § 2 Abs. 2 in Verbindung mit Anlage 2 Abschnitt 2 Unterabschnitt 1 Satz 1 in Verbindung mit § 21 Abs. 1 Satz 1 oder § 21a eine Schusswaffe oder Munition herstellt, bearbeitet, instand setzt oder damit Handel treibt, § 2 Abs. 2 in Verbindung mit Anlage 2 Abschnitt 2 Unterabschnitt 1 Satz 1 in Verbindung mit § 29 Absatz 1 Satz 1 oder § 32 Absatz 1 Satz 1 eine Schusswaffe oder Munition in den oder durch den Geltungsbereich dieses Gesetzes verbringt oder mitnimmt,
+2. ohne Erlaubnis nach
+
+a) § 2 Abs. 2 in Verbindung mit Anlage 2 Abschnitt 2 Unterabschnitt 1 Satz 1, eine Schusswaffe oder Munition erwirbt, um sie entgegen § 34 Abs. 1 Satz 1 einem Nichtberechtigten zu überlassen,
+
+b) § 2 Abs. 2 in Verbindung mit Anlage 2 Abschnitt 2 Unterabschnitt 1 Satz 1, eine halbautomatische Kurzwaffe zum Verschießen von Patronenmunition nach Anlage 1 Abschnitt 1 Unterabschnitt 3 Nr. 1.1 erwirbt, besitzt oder führt,
+
+c) § 2 Abs. 2 in Verbindung mit Anlage 2 Abschnitt 2 Unterabschnitt 1 Satz 1 in Verbindung mit § 21 Abs. 1 Satz 1 oder § 21a eine Schusswaffe oder Munition herstellt, bearbeitet, instand setzt oder damit Handel treibt,
+
+d) § 2 Abs. 2 in Verbindung mit Anlage 2 Abschnitt 2 Unterabschnitt 1 Satz 1 in Verbindung mit § 29 Absatz 1 Satz 1 oder § 32 Absatz 1 Satz 1 eine Schusswaffe oder Munition in den oder durch den Geltungsbereich dieses Gesetzes verbringt oder mitnimmt,
 
 3. entgegen § 35 Abs. 3 Satz 1 eine Schusswaffe, Munition oder eine Hieb- oder Stoßwaffe im Reisegewerbe oder auf einer dort genannten Veranstaltung vertreibt oder anderen überlässt oder
 
@@ -1252,11 +1761,21 @@ Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, mit Zust
 
 1. entgegen § 2 Absatz 3 in Verbindung mit Anlage 2 Abschnitt 1 Nummer 1.2.2 bis 1.2.4.2, 1.2.5, 1.3.1 bis 1.3.3, 1.3.5 bis 1.3.8, 1.4.1 Satz 1, Nr. 1.4.2 bis 1.4.4 oder 1.5.3 bis 1.5.7 einen dort genannten Gegenstand erwirbt, besitzt, überlässt, führt, verbringt, mitnimmt, herstellt, bearbeitet, instand setzt oder damit Handel treibt,
 
-2. ohne Erlaubnis nach § 2 Abs. 2 in Verbindung mit Anlage 2 Abschnitt 2 Unterabschnitt 1 Satz 1a)eine Schusswaffe erwirbt, besitzt, führt oderb)Munition erwirbt oder besitzt,wenn die Tat nicht in Absatz 1 Nr. 2 Buchstabe a oder b mit Strafe bedroht ist, eine Schusswaffe erwirbt, besitzt, führt oder Munition erwirbt oder besitzt,
+2. ohne Erlaubnis nach § 2 Abs. 2 in Verbindung mit Anlage 2 Abschnitt 2 Unterabschnitt 1 Satz 1
+
+a) eine Schusswaffe erwirbt, besitzt, führt oder
+
+b) Munition erwirbt oder besitzt,
+
+wenn die Tat nicht in Absatz 1 Nr. 2 Buchstabe a oder b mit Strafe bedroht ist,
 
 3. ohne Erlaubnis nach § 2 Abs. 2 in Verbindung mit Anlage 2 Abschnitt 2 Unterabschnitt 1 Satz 1 in Verbindung mit § 26 Abs. 1 Satz 1 eine Schusswaffe herstellt, bearbeitet oder instand setzt,
 
-4. ohne Erlaubnis nach § 2 Absatz 2 in Verbindung mit Anlage 2 Abschnitt 2 Unterabschnitt 1 Satz 1 in Verbindung mit a)§ 29 Absatz 1 Satz 1 eine dort genannte Schusswaffe oder Munition aus dem Geltungsbereich dieses Gesetzes in einen anderen Mitgliedstaat verbringt oderb)§ 32 Absatz 1a Satz 1 eine dort genannte Schusswaffe oder Munition in einen anderen Mitgliedstaat mitnimmt, § 29 Absatz 1 Satz 1 eine dort genannte Schusswaffe oder Munition aus dem Geltungsbereich dieses Gesetzes in einen anderen Mitgliedstaat verbringt oder § 32 Absatz 1a Satz 1 eine dort genannte Schusswaffe oder Munition in einen anderen Mitgliedstaat mitnimmt,
+4. ohne Erlaubnis nach § 2 Absatz 2 in Verbindung mit Anlage 2 Abschnitt 2 Unterabschnitt 1 Satz 1 in Verbindung mit
+
+a) § 29 Absatz 1 Satz 1 eine dort genannte Schusswaffe oder Munition aus dem Geltungsbereich dieses Gesetzes in einen anderen Mitgliedstaat verbringt oder
+
+b) § 32 Absatz 1a Satz 1 eine dort genannte Schusswaffe oder Munition in einen anderen Mitgliedstaat mitnimmt,
 
 5. entgegen § 28 Abs. 2 Satz 1 eine Schusswaffe führt,
 
@@ -1354,6 +1873,8 @@ Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, mit Zust
 
 2. die durch sie hervorgebracht oder zu ihrer Begehung oder Vorbereitung gebraucht worden oder bestimmt gewesen sind,
 
+eingezogen.
+
 (2) Ist eine sonstige Straftat nach § 52 oder eine Ordnungswidrigkeit nach § 53 begangen worden, so können in Absatz 1 bezeichnete Gegenstände eingezogen werden.
 
 (3) § 74a des Strafgesetzbuches und § 23 des Gesetzes über Ordnungswidrigkeiten sind anzuwenden.
@@ -1373,6 +1894,8 @@ Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, mit Zust
 3. die Polizeien des Bundes und der Länder,
 
 4. die Zollverwaltung
+
+und deren Bedienstete, soweit sie dienstlich tätig werden. Bei Polizeibediensteten und bei Bediensteten der Zollverwaltung mit Vollzugsaufgaben gilt dies, soweit sie durch Dienstvorschriften hierzu ermächtigt sind, auch für den Besitz über dienstlich zugelassene Waffen oder Munition und für das Führen dieser Waffen außerhalb des Dienstes.
 
 (2) Personen, die wegen der von ihnen wahrzunehmenden hoheitlichen Aufgaben des Bundes oder eines Landes erheblich gefährdet sind, wird an Stelle einer Waffenbesitzkarte, eines Waffenscheins oder einer Ausnahmebewilligung nach § 42 Abs. 2 eine Bescheinigung über die Berechtigung zum Erwerb und Besitz von Waffen oder Munition sowie eine Bescheinigung zum Führen dieser Waffen erteilt. Die Bescheinigung ist auf die voraussichtliche Dauer der Gefährdung zu befristen. Die Bescheinigung erteilt für Hoheitsträger des Bundes das Bundesministerium des Innern, für Bau und Heimat oder eine von ihm bestimmte Stelle.
 
@@ -1394,6 +1917,8 @@ Auf
 
 3. Personen aus anderen Staaten, denen der Schutz der in den Nummern 1 und 2 genannten Personen obliegt,
 
+sind § 10 und Abschnitt 2 Unterabschnitt 5 nicht anzuwenden, wenn ihnen das Bundesverwaltungsamt oder, soweit es sich nicht um Gäste des Bundes handelt, die nach § 48 Abs. 1 zuständige Behörde hierüber eine Bescheinigung erteilt hat. Die Bescheinigung, zu deren Wirksamkeit es der Bekanntgabe an die betroffene Person nicht bedarf, ist zu erteilen, wenn dies im öffentlichen Interesse, insbesondere zur Wahrung der zwischenstaatlichen Gepflogenheiten bei solchen Besuchen, geboten ist. Es muss gewährleistet sein, dass in den Geltungsbereich dieses Gesetzes verbrachte oder dort erworbene Schusswaffen oder Munition nach Beendigung des Besuches aus dem Geltungsbereich dieses Gesetzes verbracht oder einem Berechtigten überlassen werden. Sofern das Bundesverwaltungsamt in den Fällen des Satzes 1 nicht rechtzeitig tätig werden kann, entscheidet über die Erteilung der Bescheinigung die nach § 48 Abs. 1 zuständige Behörde. Das Bundesverwaltungsamt ist über die getroffene Entscheidung zu unterrichten.
+
 ### § 57 — Kriegswaffen
 
 (1) Dieses Gesetz gilt nicht für Kriegswaffen im Sinne des Gesetzes über die Kontrolle von Kriegswaffen. Auf tragbare Schusswaffen, für die eine Waffenbesitzkarte nach § 59 Abs. 4 Satz 2 des Waffengesetzes in der vor dem 1. Juli 1976 geltenden Fassung erteilt worden ist, sind unbeschadet der Vorschriften des Gesetzes über die Kontrolle von Kriegswaffen § 4 Abs. 3, § 45 Abs. 1 und 2 sowie § 36, die Vorschriften einer Rechtsverordnung nach § 36 Absatz 5 und § 52 Absatz 3 Nummer 7a anzuwenden. Auf Verstöße gegen § 59 Abs. 2 des Waffengesetzes in der vor dem 1. Juli 1976 geltenden Fassung und gegen § 58 Abs. 1 des Waffengesetzes in der vor dem 1. April 2003 geltenden Fassung ist § 52 Abs. 3 Nr. 1 anzuwenden. Zuständige Behörde für Maßnahmen nach Satz 2 ist das Bundesamt für Wirtschaft und Ausfuhrkontrolle.
@@ -1406,8 +1931,7 @@ Auf
 
 (5) Wird der Antrag nach Absatz 2 Satz 2 oder Absatz 3 nicht gestellt oder wird die Waffenbesitzkarte oder die Erlaubnis unanfechtbar versagt, so darf der Besitz über die Schusswaffen oder die Munition nach Ablauf der Antragsfrist oder nach der Versagung nicht mehr ausgeübt werden. § 46 Abs. 2 findet entsprechend Anwendung.
 
-## Abschnitt 6: Übergangsvorschriften,
-Verwaltungsvorschriften
+## Abschnitt 6: Übergangsvorschriften, Verwaltungsvorschriften
 
 ### § 58 — Altbesitz; Übergangsvorschriften
 
@@ -1428,6 +1952,8 @@ Verwaltungsvorschriften
 1. sie bis zum 1. Juli 2018 einen Antrag nach § 40 Absatz 4 stellt und
 
 2. ihr daraufhin eine Erlaubnis nach § 40 Absatz 4 erteilt wird.
+
+§ 46 Abs. 3 Satz 2 und Absatz 7 findet entsprechend Anwendung.
 
 (8) Wer eine am 6. Juli 2017 unerlaubt besessene Waffe oder unerlaubt besessene Munition bis zum 1. Juli 2018 der zuständigen Behörde oder einer Polizeidienststelle übergibt, wird nicht wegen unerlaubten Erwerbs, unerlaubten Besitzes, unerlaubten Führens auf dem direkten Weg zur Übergabe an die zuständige Behörde oder Polizeidienststelle oder wegen unerlaubten Verbringens bestraft. Satz 1 gilt nicht, wenn
 
@@ -1487,42 +2013,106 @@ Das Bundesministerium des Innern, für Bau und Heimat erlässt allgemeine Verwal
 
 (4) Die für die Ausführung dieses Gesetzes zuständigen Behörden haben die nach Absatz 2 Satz 2 oder Satz 3 übernommenen Waffenbücher bis zum Ablauf von 30 Jahren nach dem Tage der Übernahme aufzubewahren. Anschließend haben sie die Waffenbücher zu vernichten.
 
-### Anlage 1 — (zu § 1 Abs. 4)
+### Anlage 1 — (zu § 1 Abs. 4) Begriffsbestimmungen
 
-Abschnitt 1:
+( Fundstelle: BGBl. I 2002, 3994 - 3998; bzgl. der einzelnen Änderungen vgl. Fußnote )
+
+Abschnitt 1: Waffen- und munitionstechnische Begriffe, Einstufung von Gegenständen Unterabschnitt 1: Schusswaffen 1. Schusswaffen im Sinne des § 1 Abs. 2 Nr. 1 1.1 Schusswaffen Schusswaffen sind Gegenstände, die zum Angriff oder zur Verteidigung, zur Signalgebung, zur Jagd, zur Distanzinjektion, zur Markierung, zum Sport oder zum Spiel bestimmt sind und bei denen Geschosse durch einen Lauf getrieben werden. 1.2 Gleichgestellte Gegenstände Den Schusswaffen stehen gleich tragbare Gegenstände, 1.2.1 die zum Abschießen von Munition für die in Nummer 1.1 genannten Zwecke bestimmt sind, 1.2.2 die in Anhang IV Nummer 18 der Richtlinie 2006/42/EG des Europäischen Parlaments und des Rates vom 17. Mai 2006 über Maschinen und zur Änderung der Richtlinie 95/16/EG (Neufassung) (ABl. L 157 vom 9.6.2006, S. 24; L 76 vom 16.3.2007, S. 35), die zuletzt durch die Verordnung (EU) Nr. 167/2013 (ABl. L 60 vom 2.3.2013, S. 1) geändert worden ist, aufgeführt sind und zum Abschießen von Munition für andere als die in Nummer 1.1 genannten Zwecke (insbesondere Schlachtzwecke, technische und industrielle Zwecke) bestimmt sind (tragbare Befestigungsgeräte mit Treibladung und andere Schussgeräte), sofern
 
 a) sie nicht die Anforderungen des § 7 des Beschussgesetzes erfüllen und zum Nachweis das Kennzeichen der in § 20 Absatz 3 Satz 1 des Beschussgesetzes bezeichneten Stelle oder ein anerkanntes Prüfzeichen eines Staates, mit dem die gegenseitige Anerkennung der Prüfzeichen vereinbart ist, tragen oder
 
 b) bei ihnen nicht die Einhaltung der Anforderungen nach Anhang I Nummer 2.2.2.1 der Richtlinie 2006/42/EG durch Bescheinigung einer zuständigen Stelle eines Mitgliedstaates oder des Übereinkommens über den Europäischen Wirtschaftsraum nachgewiesen ist,
 
-Unterabschnitt 2:
+1.2.3 bei denen bestimmungsgemäß feste Körper gezielt verschossen werden, deren Antriebsenergie durch Muskelkraft oder eine andere Energiequelle eingebracht und durch eine Sperrvorrichtung gespeichert oder gehalten werden kann (zum Beispiel Armbrüste, Pfeilabschussgeräte). Dies gilt nicht für feste Körper, die mit elastischen Geschossspitzen (zum Beispiel Saugnapf aus Gummi) versehen sind, bei denen eine maximale Bewegungsenergie der Geschossspitzen je Flächeneinheit von 0,16 J/cm² nicht überschritten wird; 1.3 Wesentliche Teile von Schusswaffen, Schalldämpfer Wesentliche Teile von Schusswaffen und Schalldämpfer stehen, soweit in diesem Gesetz nichts anderes bestimmt ist, den Schusswaffen gleich, für die sie bestimmt sind. Dies gilt auch dann, wenn sie mit anderen Gegenständen verbunden sind und die Gebrauchsfähigkeit als Waffenteil nicht beeinträchtigt ist oder mit allgemein gebräuchlichen Werkzeugen wiederhergestellt werden kann. Teile von Kriegswaffen im Sinne des Gesetzes über die Kontrolle von Kriegswaffen, die nicht vom Gesetz über die Kontrolle von Kriegswaffen erfasst und nachstehend als wesentliche Teile aufgeführt sind sowie Schalldämpfer zu derartigen Waffen werden von diesem Gesetz erfasst; 1.3.1 Wesentliche Teile sind 1.3.1.1 der Lauf oder Gaslauf; der Lauf ist ein aus einem ausreichend festen Werkstoff bestehender rohrförmiger Gegenstand, der Geschossen, die hindurchgetrieben werden, ein gewisses Maß an Führung gibt, wobei dies in der Regel als gegeben anzusehen ist, wenn die Länge des Laufteils, der die Führung des Geschosses bestimmt, mindestens das Zweifache des Kalibers beträgt; der Gaslauf ist ein Lauf, der ausschließlich der Ableitung der Verbrennungsgase dient; 1.3.1.2 der Verschluss; der Verschluss ist die Baugruppe einer Schusswaffe, welche das Patronen- oder Kartuschenlager nach hinten abschließt; bei teilbaren Verschlüssen sind Verschlusskopf und Verschlussträger jeweils wesentliche Teile; der Verschlusskopf ist das unmittelbar das Patronen- oder Kartuschenlager oder den Lauf abschließende Teil; der Verschlussträger ist das Bauteil, welches das Verriegeln und Entriegeln des Verschlusskopfs steuert; 1.3.1.3 das Patronen- oder Kartuschenlager, wenn dieses nicht bereits Bestandteil des Laufes ist; das Patronen- oder Kartuschenlager ist ein Hohlkörper aus einem hinreichend festen Material, dessen Abmaße für die Aufnahme von Patronenmunition, Kartuschenmunition oder Ladungen mit oder ohne Geschoss eingerichtet sind und in dem die Munition oder Ladung gezündet wird; 1.3.1.4 bei Schusswaffen, bei denen zum Antrieb ein entzündbares flüssiges oder gasförmiges Gemisch verwendet wird, die Verbrennungskammer und die Einrichtung zur Erzeugung des Gemisches; 1.3.1.5 bei Schusswaffen mit anderem Antrieb die Antriebsvorrichtung, sofern diese fest mit der Schusswaffe verbunden ist; 1.3.1.6 das Gehäuse; das Gehäuse ist das Bauteil, welches den Lauf, die Abzugsmechanik und den Verschluss aufnimmt; setzt sich das Gehäuse aus einem Gehäuseober- und einem Gehäuseunterteil zusammen, sind beide Teile wesentliche Teile; das Gehäuseoberteil nimmt den Lauf und den Verschluss auf; das Gehäuseunterteil nimmt die Abzugsmechanik auf; bei Kurzwaffen wird das Gehäuseunterteil als Griffstück bezeichnet; 1.3.1.7 vorgearbeitete wesentliche Teile von Schusswaffen sowie Teile und Reststücke von Läufen und Laufrohlingen, wenn sie mit allgemein gebräuchlichen Werkzeugen fertiggestellt werden können. 1.3.2 Führendes wesentliches Teil ist das Gehäuse; wenn dieses aus Gehäuseober- und Gehäuseunterteil zusammengesetzt ist, das Gehäuseunterteil (Griffstück bei Kurzwaffen); wenn kein Gehäuse vorhanden ist, ist der Verschluss führendes wesentliches Teil; wenn kein Verschluss vorhanden ist, ist der Lauf führendes wesentliches Teil. 1.3.3 Schalldämpfer sind Vorrichtungen, die der wesentlichen Dämpfung des Mündungsknalls dienen und für Schusswaffen bestimmt sind. 1.4 Unbrauchbar gemachte Schusswaffen (Dekorationswaffen) Schusswaffen sind unbrauchbar gemacht, wenn die zuständige Behörde eines Mitgliedstaates der Europäischen Union für diese Schusswaffen eine Bescheinigung nach Artikel 3 Absatz 4 der Durchführungsverordnung (EU) 2015/2403 der Kommission vom 15. Dezember 2015 zur Festlegung gemeinsamer Leitlinien über Deaktivierungsstandards und -techniken, die gewährleisten, dass Feuerwaffen bei der Deaktivierung endgültig unbrauchbar gemacht werden (ABl. L 333 vom 19.12.2015, S. 62), die zuletzt durch die Durchführungsverordnung (EU) 2018/337 (ABl. L 65 vom 8.3.2018, S. 1) geändert worden ist, ausgestellt hat und die zuständige Behörde die Schusswaffen gemäß Artikel 5 der Durchführungsverordnung (EU) 2015/2403 gekennzeichnet hat. 1.5 Salutwaffen Salutwaffen sind 1.5.1 veränderte Langwaffen, die unter anderem für Theateraufführungen, Foto-, Film- oder Fernsehaufnahmen bestimmt sind, wenn sie die nachstehenden Anforderungen erfüllen:
+
+a) das Patronenlager muss dauerhaft so verändert sein, dass keine Patronen- oder pyrotechnische Munition geladen werden kann,
+
+b) der Lauf muss in dem dem Patronenlager zugekehrten Drittel mindestens sechs kalibergroße, offene Bohrungen oder andere gleichwertige Laufveränderungen aufweisen und vor diesen in Richtung der Laufmündung mit einem kalibergroßen gehärteten Stahlstift dauerhaft verschlossen sein,
+
+c) der Lauf muss mit dem Gehäuse fest verbunden sein, sofern es sich um Waffen handelt, bei denen der Lauf ohne Anwendung von Werkzeugen ausgetauscht werden kann,
+
+d) die Änderungen müssen so vorgenommen sein, dass sie nicht mit allgemein gebräuchlichen Werkzeugen rückgängig gemacht und die Gegenstände nicht so geändert werden können, dass aus ihnen Geschosse, Patronen- oder pyrotechnische Munition verschossen werden können, und
+
+e) der Verschluss muss ein Kennzeichen nach Abbildung 11 der Anlage II zur Beschussverordnung tragen;
+
+1.5.2 Schusswaffen, die vor dem 1. April 1976 entsprechend den Anforderungen des § 3 der Ersten Verordnung zum Waffengesetz vom 19. Dezember 1972 (BGBl. I S. 2522) verändert worden sind; 1.6 Anscheinswaffen Anscheinswaffen sind 1.6.1 Schusswaffen, die ihrer äußeren Form nach im Gesamterscheinungsbild den Anschein von Feuerwaffen (Anlage 1 Abschnitt 1 Unterabschnitt 1 Nr. 2.1) hervorrufen und bei denen zum Antrieb der Geschosse keine heißen Gase verwendet werden, 1.6.2 Nachbildungen von Schusswaffen mit dem Aussehen von Schusswaffen nach Nummer 1.6.1 oder 1.6.3 unbrauchbar gemachte Schusswaffen mit dem Aussehen von Schusswaffen nach Nummer 1.6.1. Ausgenommen sind solche Gegenstände, die erkennbar nach ihrem Gesamterscheinungsbild zum Spiel oder für Brauchtumsveranstaltungen bestimmt sind oder die Teil einer kulturhistorisch bedeutsamen Sammlung im Sinne des § 17 sind oder werden sollen oder Schusswaffen, für die gemäß § 10 Abs. 4 eine Erlaubnis zum Führen erforderlich ist. Erkennbar nach ihrem Gesamterscheinungsbild zum Spiel bestimmt sind insbesondere Gegenstände, deren Größe die einer entsprechenden Feuerwaffe um 50 Prozent über- oder unterschreiten, neonfarbene Materialien enthalten oder keine Kennzeichnungen von Feuerwaffen aufweisen. 2. Arten von Schusswaffen 2.1 Feuerwaffen; dies sind Schusswaffen nach Nummer 1.1, bei denen ein Geschoss mittels heißer Gase durch einen oder aus einem Lauf getrieben wird. 2.2 Automatische Schusswaffen; dies sind Schusswaffen, die nach Abgabe eines Schusses selbsttätig erneut schussbereit werden und bei denen aus demselben Lauf durch einmalige Betätigung des Abzuges oder einer anderen Schussauslösevorrichtung mehrere Schüsse abgegeben werden können (Vollautomaten) oder durch einmalige Betätigung des Abzuges oder einer anderen Schussauslösevorrichtung jeweils nur ein Schuss abgegeben werden kann (Halbautomaten). Als automatische Schusswaffen gelten auch Schusswaffen, die mit allgemein gebräuchlichen Werkzeugen in automatische Schusswaffen geändert werden können. Als Vollautomaten gelten auch in Halbautomaten geänderte Vollautomaten, die mit den in Satz 2 genannten Hilfsmitteln wieder in Vollautomaten zurückgeändert werden können. Double-Action-Revolver sind keine halbautomatischen Schusswaffen. Beim Double-Action-Revolver wird bei Betätigung des Abzuges durch den Schützen die Trommel weitergedreht, so dass das nächste Lager mit einer neuen Patrone vor den Lauf und den Schlagbolzen zu liegen kommt, und gleichzeitig die Feder gespannt. Beim weiteren Durchziehen des Abzuges schnellt der Hahn nach vorn und löst den Schuss aus. 2.3 Repetierwaffen; dies sind Schusswaffen, bei denen das Zuführen der Patrone aus einem Magazin, das Abfeuern und das Entfernen der Patrone oder Patronenhülse mit Hilfe eines nur von Hand zu betätigenden Mechanismus erfolgt. 2.4 Einzelladerwaffen; dies sind Schusswaffen ohne Magazin mit einem oder mehreren Läufen, die vor jedem Schuss aus demselben Lauf von Hand geladen werden. 2.5 Langwaffen; dies sind Schusswaffen, deren Lauf und Verschluss in geschlossener Stellung insgesamt länger als 30 cm sind und deren kürzeste bestimmungsgemäß verwendbare Gesamtlänge 60 cm überschreitet; Kurzwaffen sind alle anderen Schusswaffen. 2.6 Schreckschusswaffen; dies sind Schusswaffen mit einem Kartuschenlager, die zum Abschießen von Kartuschenmunition bestimmt sind. 2.7 Reizstoffwaffen; dies sind Schusswaffen mit einem Patronen- oder Kartuschenlager, die zum Verschießen von Reiz- oder anderen Wirkstoffen bestimmt sind. 2.8 Signalwaffen; dies sind Schusswaffen mit einem Patronen- oder Kartuschenlager oder tragbare Gegenstände nach Nummer 1.2.1, die zum Verschießen pyrotechnischer Munition bestimmt sind. 2.9 Druckluft- und Federdruckwaffen und Waffen, bei denen zum Antrieb der Geschosse kalte Treibgase verwendet werden; Federdruckwaffen sind Schusswaffen, bei denen entweder Federkraft direkt ein Geschoss antreibt (auch als Federkraftwaffen bezeichnet) oder ein federbelasteter Kolben in einem Zylinder bewegt wird und ein vom Kolben erzeugtes Luftpolster das Geschoss antreibt. Druckluftwaffen sind Schusswaffen, bei denen Luft in einen Druckbehälter vorkomprimiert und gespeichert sowie über ein Ventilsystem zum Geschossantrieb freigegeben wird. Waffen, bei denen zum Antrieb der Geschosse kalte Treibgase Verwendung finden, sind z. B. Druckgaswaffen. 3. Weitere Begriffe zu den wesentlichen Teilen 3.1 Austauschläufe sind Läufe für ein bestimmtes Waffenmodell oder -system, die ohne Nacharbeit ausgetauscht werden können. 3.2 Wechselläufe sind Läufe, die für eine bestimmte Waffe zum Austausch des vorhandenen Laufes vorgefertigt sind und die noch eingepasst werden müssen. 3.3 Einsteckläufe sind Läufe ohne eigenen Verschluss, die in die Läufe von Waffen größeren Kalibers eingesteckt werden können. 3.4 Wechseltrommeln sind Trommeln für ein bestimmtes Revolvermodell, die ohne Nacharbeit gewechselt werden können. 3.5 Wechselsysteme sind Austauschläufe einschließlich des für sie bestimmten Verschlusses sowie der für sie bestimmten Gehäuseteile, sofern diese Gehäuseteile technisch erforderlich sind und Austauschlauf, Verschluss und Gehäuseteile in ihrer Gesamtheit keine bestimmungsgemäß verwendbare Waffe ergeben. 3.6 Einstecksysteme sind Einsteckläufe einschließlich des für sie bestimmten Verschlusses sowie der für sie bestimmten Gehäuseteile, sofern diese Gehäuseteile technisch erforderlich sind und Einstecklauf, Verschluss und Gehäuseteile in ihrer Gesamtheit keine bestimmungsgemäß verwendbare Waffe ergeben. 3.7 Einsätze sind Teile, die den Innenmaßen des Patronenlagers der Schusswaffe angepasst und zum Verschießen von Munition kleinerer Abmessungen bestimmt sind. 4. Sonstige Vorrichtungen für Schusswaffen 4.1 Zielscheinwerfer sind für Schusswaffen bestimmte Vorrichtungen, die das Ziel beleuchten. Ein Ziel wird dann beleuchtet, wenn es mittels Lichtstrahlen bei ungünstigen Lichtverhältnissen oder Dunkelheit für den Schützen erkennbar dargestellt wird. Dabei ist es unerheblich, ob das Licht sichtbar oder unsichtbar (z. B. infrarot) ist und ob der Schütze weitere Hilfsmittel für die Zielerkennung benötigt. 4.2 Laser oder Zielpunktprojektoren sind für Schusswaffen bestimmte Vorrichtungen, die das Ziel markieren. Ein Ziel wird markiert, wenn auf diesem für den Schützen erkennbar ein Zielpunkt projiziert wird. 4.3 Nachtsichtgeräte oder Nachtzielgeräte sind für Schusswaffen bestimmte Vorrichtungen, die eine elektronische Verstärkung oder einen Bildwandler und eine Montageeinrichtung für Schusswaffen besitzen. Zu Nachtzielgeräten zählen auch Nachtsichtvorsätze und Nachtsichtaufsätze für Zielhilfsmittel (Zielfernrohre). 4.4 Magazine sind für die Verwendung in Schusswaffen bestimmte Munitionsbehältnisse, die der Aufbewahrung und Zuführung von Patronen im Rahmen des Ladevorgangs dienen. 4.4.1 Eingebaut sind Magazine, die während ihrer Befüllung bestimmungsgemäß mit der Schusswaffe verbunden bleiben. 4.4.2 Wechselmagazine sind Magazine, die während ihrer Befüllung bestimmungsgemäß von der Schusswaffe getrennt werden. 4.4.3 Magazingehäuse sind diejenigen Bestandteile von Wechselmagazinen, die dazu bestimmt sind, die Patronen aufzunehmen. 5. Reizstoffe sind Stoffe, die bei ihrer bestimmungsgemäßen Anwendung auf den Menschen eine belästigende Wirkung durch Haut- und Schleimhautreizung, insbesondere durch einen Augenreiz ausüben und resorptiv nicht giftig wirken. 6. Nachbildungen von Schusswaffen sind Gegenstände,
+
+— die nicht als Schusswaffen hergestellt wurden,
+
+— die die äußere Form einer Schusswaffe haben,
+
+— aus denen nicht geschossen werden kann und
+
+— die nicht mit allgemein gebräuchlichen Werkzeugen so umgebaut oder verändert werden können, dass aus ihnen Munition, Ladungen oder Geschosse verschossen werden können.
+
+Unterabschnitt 2: Tragbare Gegenstände 1. Tragbare Gegenstände nach § 1 Abs. 2 Nr. 2 Buchstabe a sind insbesondere 1.1 Hieb- und Stoßwaffen (Gegenstände, die ihrem Wesen nach dazu bestimmt sind, unter unmittelbarer Ausnutzung der Muskelkraft durch Hieb, Stoß, Stich, Schlag oder Wurf Verletzungen beizubringen), 1.2 Gegenstände, 1.2.1 die unter Ausnutzung einer anderen als mechanischen Energie Verletzungen beibringen (z. B. Elektroimpulsgeräte), 1.2.2 aus denen Reizstoffe versprüht oder ausgestoßen werden, die eine Reichweite bis zu 2 m haben (Reizstoffsprühgeräte), 1.2.3 bei denen in einer Entfernung von mehr als 2 m bei Menschen
 
 a) eine angriffsunfähig machende Wirkung durch ein gezieltes Versprühen oder Ausstoßen von Reiz- oder anderen Wirkstoffen oder
 
 b) eine gesundheitsschädliche Wirkung durch eine andere als kinetische Energie, insbesondere durch ein gezieltes Ausstrahlen einer elektromagnetischen Strahlung,
 
-Unterabschnitt 3:
+hervorgerufen werden kann, 1.2.4 bei denen gasförmige, flüssige oder feste Stoffe den Gegenstand gezielt und brennend mit einer Flamme von mehr als 20 cm Länge verlassen, 1.2.5 bei denen leicht entflammbare Stoffe so verteilt und entzündet werden, dass schlagartig ein Brand entstehen kann, oder in denen unter Verwendung explosionsgefährlicher oder explosionsfähiger Stoffe eine Explosion ausgelöst werden kann, 1.2.6 die nach ihrer Beschaffenheit und Handhabung dazu bestimmt sind, durch Drosseln die Gesundheit zu schädigen, 1.3 Schleudern, die zur Erreichung einer höchstmöglichen Bewegungsenergie eine Armstütze oder eine vergleichbare Vorrichtung besitzen oder für eine solche Vorrichtung eingerichtet sind (Präzisionsschleudern), sowie Armstützen und vergleichbare Vorrichtungen für die vorbezeichneten Gegenstände. 2. Tragbare Gegenstände im Sinne des § 1 Abs. 2 Nr. 2 Buchstabe b sind 2.1 Messer, 2.1.1 deren Klingen auf Knopf- oder Hebeldruck hervorschnellen und hierdurch oder beim Loslassen der Sperrvorrichtung festgestellt werden können (Springmesser), 2.1.2 deren Klingen beim Lösen einer Sperrvorrichtung durch ihre Schwerkraft oder durch eine Schleuderbewegung aus dem Griff hervorschnellen und selbsttätig oder beim Loslassen der Sperrvorrichtung festgestellt werden (Fallmesser), 2.1.3 mit einem quer zur feststehenden oder feststellbaren Klinge verlaufenden Griff, die bestimmungsgemäß in der geschlossenen Faust geführt oder eingesetzt werden (Faustmesser), 2.1.4 Faltmesser mit zweigeteilten, schwenkbaren Griffen (Butterflymesser), 2.2 Gegenstände, die bestimmungsgemäß unter Ausnutzung einer anderen als mechanischen Energie Tieren Schmerzen beibringen (z. B. Elektroimpulsgeräte), mit Ausnahme der ihrer Bestimmung entsprechend im Bereich der Tierhaltung oder bei der sachgerechten Hundeausbildung Verwendung findenden Gegenstände (z. B. Viehtreiber).
+
+Unterabschnitt 3: Munition und Geschosse 1. Munition ist zum Verschießen aus Schusswaffen bestimmte 1.1 Patronenmunition (Hülsen mit Ladungen, die ein Geschoss enthalten, und Geschosse mit Eigenantrieb), 1.2 Kartuschenmunition (Hülsen mit Ladungen, die ein Geschoss nicht enthalten), 1.3 hülsenlose Munition (Ladung mit oder ohne Geschoss, wobei die Treibladung eine den Innenabmessungen einer Schusswaffe oder eines Gegenstandes nach Unterabschnitt 1 Nr. 1.2 angepasste Form hat), 1.4 pyrotechnische Munition (dies sind Gegenstände, die Geschosse mit explosionsgefährlichen Stoffen oder Stoffgemischen [pyrotechnische Sätze] enthalten, die Licht-, Schall-, Rauch-, Nebel-, Heiz-, Druck- oder Bewegungswirkungen erzeugen und keine zweckbestimmte Durchschlagskraft im Ziel entfalten); hierzu gehört 1.4.1 pyrotechnische Patronenmunition (Patronenmunition, bei der das Geschoss einen pyrotechnischen Satz enthält), 1.4.2 unpatronierte pyrotechnische Munition (Geschosse, die einen pyrotechnischen Satz enthalten), 1.4.3 mit der Antriebsvorrichtung fest verbundene pyrotechnische Munition. 2. Ladungen sind die Hauptenergieträger, die in loser Schüttung in Munition oder als vorgefertigte Ladung oder in loser Form in Waffen nach Unterabschnitt 1 Nr. 1.1 oder Gegenstände nach Unterabschnitt 1 Nr. 1.2.1 eingegeben werden und
 
 - zum Antrieb von Geschossen oder Wirkstoffen oder
 
 - zur Erzeugung von Schall- oder Lichtimpulsen
 
-### Anlage 2 — (zu § 2 Abs. 2 bis 4)
+bestimmt sind, sowie Anzündsätze, die direkt zum Antrieb von Geschossen dienen. 3. Geschosse im Sinne dieses Gesetzes sind als Waffen oder für Schusswaffen bestimmte 3.1 feste Körper, 3.2 gasförmige, flüssige oder feste Stoffe in Umhüllungen.
 
-Abschnitt 1:
+Abschnitt 2: Waffenrechtliche Begriffe Im Sinne dieses Gesetzes 1. erwirbt eine Waffe oder Munition, wer die tatsächliche Gewalt darüber erlangt, 2. besitzt eine Waffe oder Munition, wer die tatsächliche Gewalt darüber ausübt, 3. überlässt eine Waffe oder Munition, wer die tatsächliche Gewalt darüber einem anderen einräumt, 4. führt eine Waffe, wer die tatsächliche Gewalt darüber außerhalb der eigenen Wohnung, Geschäftsräume, des eigenen befriedeten Besitztums oder einer Schießstätte ausübt, 5. verbringt eine Waffe oder Munition, wer diese Waffe oder Munition über die Grenze zum dortigen Verbleib oder mit dem Ziel des Besitzwechsels in den, durch den oder aus dem Geltungsbereich des Gesetzes zu einer anderen Person oder zu sich selbst transportieren lässt oder selbst transportiert, 6. nimmt eine Waffe oder Munition mit, wer diese Waffe oder Munition vorübergehend auf einer Reise ohne Aufgabe des Besitzes zur Verwendung über die Grenze in den, durch den oder aus dem Geltungsbereich des Gesetzes bringt, 7. schießt, wer mit einer Schusswaffe Geschosse durch einen Lauf verschießt, Kartuschenmunition abschießt, mit Patronen- oder Kartuschenmunition Reiz- oder andere Wirkstoffe verschießt oder pyrotechnische Munition verschießt, 8. 8.1 werden Waffen oder Munition hergestellt, wenn aus Rohteilen oder Materialien ein Endprodukt oder wesentliche Teile eines Endproduktes erzeugt werden oder bei einer Waffe das führende wesentliche Teil durch ein Teil, das noch nicht in einer Waffe verbaut war, ersetzt wird; eine Schusswaffe ist hergestellt, wenn sie weißfertig im Sinne von § 2 Absatz 5 des Beschussgesetzes ist oder der Austausch des führenden wesentlichen Teils abgeschlossen ist; als Herstellen von Munition gilt auch das Wiederladen von Hülsen, 8.1a ist eine Waffe fertiggestellt, sobald sie mit dem amtlichen Beschusszeichen nach § 6 des Beschussgesetzes versehen wurde oder, sofern die Waffe nicht der amtlichen Beschussprüfung unterliegt, sobald sie zum Inverkehrbringen bereitgehalten wird, 8.2 wird eine Schusswaffe bearbeitet, wenn 8.2.1 sie verkürzt, in der Schussfolge verändert oder so geändert wird, dass andere Munition oder Geschosse anderer Kaliber aus ihr verschossen werden können (Umbau), 8.2.2 wesentliche Teile, zu deren Einpassung eine Nacharbeit erforderlich ist, ausgetauscht werden, sofern nicht Nummer 8.1 zutrifft, 8.2.3 Arbeiten an der Schusswaffe durchgeführt werden, die eine Beschusspflicht gemäß § 3 Absatz 2 des Beschussgesetzes auslösen, wenn nicht die Nummern 8.1, 8.2.1 oder 8.2.2 zutreffen (Instandsetzung); eine Schusswaffe wird nicht bearbeitet, wenn lediglich geringfügige Änderungen, insbesondere am Schaft oder an der Zieleinrichtung, vorgenommen werden, 8.3 wird eine Schusswaffe unbrauchbar gemacht, wenn an ihr die Maßnahmen des Anhangs I Tabelle II bis III der Durchführungsverordnung (EU) 2015/2403 durchgeführt werden, 9. treibt Waffenhandel, wer gewerbsmäßig oder selbstständig im Rahmen einer wirtschaftlichen Unternehmung Schusswaffen oder Munition ankauft, feilhält, Bestellungen entgegennimmt oder aufsucht, anderen überlässt oder den Erwerb, den Vertrieb oder das Überlassen vermittelt, 10. sind Kinder Personen, die noch nicht 14 Jahre alt sind, 11. sind Jugendliche Personen, die mindestens 14, aber noch nicht 18 Jahre alt sind; 12. ist eine Waffe schussbereit, wenn sie geladen ist, das heißt, dass Munition oder Geschosse in der Trommel, im in die Waffe eingefügten Magazin oder im Patronen- oder Geschosslager sind, auch wenn sie nicht gespannt ist; 13. ist eine Schusswaffe zugriffsbereit, wenn sie unmittelbar in Anschlag gebracht werden kann; sie ist nicht zugriffsbereit, wenn sie in einem verschlossenen Behältnis mitgeführt wird, ein Messer ist nicht zugriffsbereit, wenn es nur mit mehr als drei Handgriffen erreicht werden kann; 14. sind Mitgliedstaaten die Mitgliedstaaten der Europäischen Union und gelten als Mitgliedstaaten auch die Vertragsstaaten des Schengener Übereinkommens.
+
+Abschnitt 3: Einteilung der Schusswaffen oder Munition in die Kategorien A bis C nach der Richtlinie 91/477/EWG des Rates vom 18. Juni 1991 über die Kontrolle des Erwerbs und des Besitzes von Waffen (ABl. L 256 vom 13.9.1991, S. 51), die zuletzt durch die Richtlinie (EU) 2017/853 des Europäischen Parlaments und des Rates vom 17. Mai 2017 (ABl. L 137 vom 24.5.2017, S. 22) geändert worden ist 1. Kategorie A 1.1 Kriegsschusswaffen der Nummern 29 und 30 der Kriegswaffenliste (Anlage zu § 1 Abs. 1 des Gesetzes über die Kontrolle von Kriegswaffen), 1.2 vollautomatische Schusswaffen, 1.3 als anderer Gegenstand getarnte Schusswaffen, 1.4 Pistolen- und Revolvermunition mit Expansivgeschossen sowie Geschosse für diese Munition mit Ausnahme solcher für Jagd- und Sportwaffen von Personen, die zur Benutzung dieser Waffen befugt sind, 1.5 panzerbrechende Munition, Munition mit Spreng- und Brandsätzen und Munition mit Leuchtspursätzen sowie Geschosse für diese Munition, soweit die Munition oder die Geschosse nicht von dem Gesetz über die Kontrolle von Kriegswaffen erfasst sind, 1.6 automatische Feuerwaffen, die zu halbautomatischen Feuerwaffen umgebaut wurden, unbeschadet des Artikels 7 Absatz 4a der Richtlinie 91/477/EWG des Rates vom 18. Juni 1991 über die Kontrolle des Erwerbs und des Besitzes von Waffen (ABl. L 256 vom 13.9.1991, S. 51), die zuletzt durch die Richtlinie (EU) 2017/853 des Europäischen Parlaments und des Rates vom 17. Mai 2017 (ABl. L 137 vom 24.5.2017, S. 22) geändert worden ist, 1.7 jede der folgenden halbautomatischen Zentralfeuerwaffen: 1.7.1 Kurz-Feuerwaffen, mit denen ohne Nachladen mehr als 21 Schüsse abgegeben werden können, sofern eine Ladevorrichtung mit einer Kapazität von mehr als 20 Patronen in diese Feuerwaffe eingebaut ist oder eine abnehmbare Ladevorrichtung mit einer Kapazität von mehr als 20 Patronen eingesetzt wird, 1.7.2 Lang-Feuerwaffen, mit denen ohne Nachladen mehr als elf Schüsse abgegeben werden können, sofern eine Ladevorrichtung mit einer Kapazität von mehr als zehn Patronen in diese Feuerwaffe eingebaut ist oder eine abnehmbare Ladevorrichtung mit einer Kapazität von mehr als zehn Patronen eingesetzt wird, 1.8 halbautomatische Lang-Feuerwaffen, die ursprünglich als Schulterwaffen vorgesehen sind und die ohne Funktionseinbuße mithilfe eines Klapp- oder Teleskopschafts oder eines ohne Verwendung eines Werkzeugs abnehmbaren Schafts auf eine Länge unter 60 cm gekürzt werden können, 1.9 sämtliche Feuerwaffen dieser Kategorie, die für das Abfeuern von Platzpatronen, Reizstoffen, sonstigen aktiven Substanzen oder pyrotechnischer Munition oder in Salutwaffen oder akustische Waffen umgebaut wurden. 2. Kategorie B 2.1 kurze Repetierfeuerwaffen, 2.2 kurze Einzellader-Feuerwaffen für Munition mit Zentralfeuerzündung, 2.3 kurze Einzellader-Feuerwaffen für Munition mit Randfeuerzündung mit einer Gesamtlänge von weniger als 28 cm, 2.4 halbautomatische Lang-Feuerwaffen, deren Ladevorrichtung und Patronenlager zusammen bei Randfeuerwaffen mehr als drei Patronen und bei Zentralfeuerwaffen mehr als drei aber weniger als zwölf Patronen aufnehmen können, 2.5 halbautomatische Kurz-Feuerwaffen, die nicht unter Nummer 1.7.1 aufgeführt sind, 2.6 halbautomatische Lang-Feuerwaffen, die unter Nummer 1.7.2 aufgeführt sind, deren Ladevorrichtung und Patronenlager zusammen nicht mehr als drei Patronen aufnehmen können, deren Ladevorrichtung auswechselbar ist oder bei denen nicht sichergestellt ist, dass sie mit allgemein gebräuchlichen Werkzeugen nicht zu Waffen, deren Ladevorrichtung und Patronenlager zusammen mehr als drei Patronen aufnehmen können, umgebaut werden können, 2.7 lange Repetier- und halbautomatische Lang-Feuerwaffen, jeweils mit glattem Lauf, deren Lauf nicht länger als 60 cm ist, 2.8 sämtliche Feuerwaffen dieser Kategorie, die für das Abfeuern von Platzpatronen, Reizstoffen, sonstigen aktiven Substanzen oder pyrotechnischer Munition oder in Salutwaffen oder akustische Waffen umgebaut wurden, 2.9 halbautomatische Feuerwaffen für den zivilen Gebrauch, die wie vollautomatische Waffen aussehen und die nicht unter den Nummern 1.6, 1.7 oder 1.8 aufgeführt sind. 3. Kategorie C 3.1 andere lange Repetier-Feuerwaffen als die, die unter Nummer 2.7 aufgeführt sind, 3.2 lange Einzellader-Feuerwaffen mit gezogenem Lauf/gezogenen Läufen, 3.3 andere halbautomatische Lang-Feuerwaffen als die, die unter Nummer 1 oder Nummer 2 aufgeführt sind, 3.4 kurze Einzellader-Feuerwaffen für Munition mit Randfeuerzündung, ab einer Gesamtlänge von 28 cm, 3.5 sämtliche Feuerwaffen dieser Kategorie, die für das Abfeuern von Platzpatronen, Reizstoffen, sonstigen aktiven Substanzen oder pyrotechnischer Munition oder in Salutwaffen oder akustische Waffen umgebaut wurden, 3.6 Feuerwaffen der Kategorien A oder B oder dieser Kategorie, die gemäß der Durchführungsverordnung (EU) 2015/2403 deaktiviert worden sind, 3.7 lange Einzellader-Feuerwaffen mit glattem Lauf oder glatten Läufen, die am oder nach dem 14. September 2018 in Verkehr gebracht wurden.
+
+### Anlage 2 — (zu § 2 Abs. 2 bis 4) Waffenliste
+
+(Fundstelle: BGBl. I 2002, 3999 - 4002; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Abschnitt 1: Verbotene Waffen Der Umgang, mit Ausnahme der Unbrauchbarmachung, mit folgenden Waffen und Munition ist verboten: 1.1 Waffen (§ 1 Abs. 2), mit Ausnahme halbautomatischer tragbarer Schusswaffen, die in der Anlage zum Gesetz über die Kontrolle von Kriegswaffen (Kriegswaffenliste) in der Fassung der Bekanntmachung vom 22. November 1990 (BGBl. I S. 2506) oder deren Änderungen aufgeführt sind, nach Verlust der Kriegswaffeneigenschaft; 1.2 Schusswaffen im Sinne des § 1 Absatz 2 Nummer 1 nach den Nummern 1.2.1 bis 1.2.3 sowie 1.2.5 bis 1.2.8 und Zubehör für Schusswaffen nach Nummer 1.2.4, die 1.2.1.1 Vollautomaten im Sinne der Anlage 1 Abschnitt 1 Unterabschnitt 1 Nr. 2.2 sind oder 1.2.1.2 Vorderschaftrepetierflinten, bei denen anstelle des Hinterschaftes ein Kurzwaffengriff vorhanden ist oder die Waffengesamtlänge in der kürzest möglichen Verwendungsform weniger als 95 cm oder die Lauflänge weniger als 45 cm beträgt, sind; 1.2.2 ihrer Form nach geeignet sind, einen anderen Gegenstand vorzutäuschen oder die mit Gegenständen des täglichen Gebrauchs verkleidet sind (z. B. Koppelschlosspistolen, Schießkugelschreiber, Stockgewehre, Taschenlampenpistolen); 1.2.3 über den für Jagd- und Sportzwecke allgemein üblichen Umfang hinaus zusammengeklappt, zusammengeschoben, verkürzt oder schnell zerlegt werden können; 1.2.4 für Schusswaffen bestimmte 1.2.4.1 Vorrichtungen sind, die das Ziel beleuchten (z. B. Zielscheinwerfer) oder markieren (z. B. Laser oder Zielpunktprojektoren); 1.2.4.2 Nachtsichtgeräte und Nachtzielgeräte mit Montagevorrichtung für Schusswaffen sowie Nachtsichtvorsätze und Nachtsichtaufsätze für Zielhilfsmittel (z. B. Zielfernrohre) sind, sofern die Gegenstände einen Bildwandler oder eine elektronische Verstärkung besitzen; 1.2.4.3 Wechselmagazine für Kurzwaffen für Zentralfeuermunition sind, die mehr als 20 Patronen des kleinsten nach Herstellerangabe bestimmungsgemäß verwendbaren Kalibers aufnehmen können; 1.2.4.4 Wechselmagazine für Langwaffen für Zentralfeuermunition sind, die mehr als zehn Patronen des kleinsten nach Herstellerangabe bestimmungsgemäß verwendbaren Kalibers aufnehmen können; ein Wechselmagazin, das sowohl in Kurz- als auch in Langwaffen verwendbar ist, gilt als Magazin für Kurzwaffen, wenn nicht der Besitzer gleichzeitig über eine Erlaubnis zum Besitz einer Langwaffe verfügt, in der das Magazin verwendet werden kann; 1.2.4.5 Magazingehäuse für Wechselmagazine nach den Nummern 1.2.4.3 und 1.2.4.4 sind; 1.2.5 mehrschüssige Kurzwaffen sind, deren Baujahr nach dem 1. Januar 1970 liegt, für Zentralfeuermunition in Kalibern unter 6,3 mm, wenn der Antrieb der Geschosse nicht ausschließlich durch den Zündsatz erfolgt; 1.2.6 halbautomatische Kurzwaffen für Zentralfeuermunition sind, die über ein eingebautes Magazin mit einer Kapazität von mehr als 20 Patronen des kleinsten nach Herstellerangabe bestimmungsgemäß verwendbaren Kalibers verfügen; 1.2.7 halbautomatische Langwaffen für Zentralfeuermunition sind, die über ein eingebautes Magazin mit einer Kapazität von mehr als zehn Patronen des kleinsten nach Herstellerangabe bestimmungsgemäß verwendbaren Kalibers verfügen; 1.2.8 nach diesem Abschnitt verbotene Schusswaffen sind, die zu Salutwaffen im Sinne von Anlage 1 Abschnitt 1 Unterabschnitt 1 Nummer 1.5 umgebaut worden sind; 1.3 Tragbare Gegenstände im Sinne des § 1 Abs. 2 Nr. 2 Buchstabe a nach den Nummern 1.3.1 bis 1.3.8 1.3.1 Hieb- oder Stoßwaffen, die ihrer Form nach geeignet sind, einen anderen Gegenstand vorzutäuschen, oder die mit Gegenständen des täglichen Gebrauchs verkleidet sind; 1.3.2 Stahlruten, Totschläger oder Schlagringe; 1.3.3 sternförmige Scheiben, die nach ihrer Beschaffenheit und Handhabung zum Wurf auf ein Ziel bestimmt und geeignet sind, die Gesundheit zu beschädigen (Wurfsterne); 1.3.4 Gegenstände, bei denen leicht entflammbare Stoffe so verteilt und entzündet werden, dass schlagartig ein Brand entstehen kann; oder in denen unter Verwendung explosionsgefährlicher oder explosionsfähiger Stoffe eine Explosion ausgelöst werden kann 1.3.5 Gegenstände mit Reiz- oder anderen Wirkstoffen, es sei denn, dass die Stoffe als gesundheitlich unbedenklich amtlich zugelassen sind und die Gegenstände
 
 - in der Reichweite und Sprühdauer begrenzt sind und
 
 - zum Nachweis der gesundheitlichen Unbedenklichkeit, der Reichweiten- und der Sprühdauerbegrenzung ein amtliches Prüfzeichen tragen;
 
-Abschnitt 2:
+1.3.6 Gegenstände, die unter Ausnutzung einer anderen als mechanischen Energie Verletzungen beibringen (z. B. Elektroimpulsgeräte), sofern sie nicht als gesundheitlich unbedenklich amtlich zugelassen sind und ein amtliches Prüfzeichen tragen zum Nachweis der gesundheitlichen Unbedenklichkeit; sowie Distanz-Elektroimpulsgeräte, die mit dem Abschuss- oder Auslösegerät durch einen leitungsfähigen Flüssigkeitsstrahl einen Elektroimpuls übertragen oder durch Leitung verbundene Elektroden zur Übertragung eines Elektroimpulses am Körper aufbringen 1.3.7 Präzisionsschleudern nach Anlage 1 Abschnitt 1 Unterabschnitt 2 Nr. 1.3 sowie Armstützen und vergleichbare Vorrichtungen für die vorbezeichneten Gegenstände; 1.3.8 Gegenstände, die nach ihrer Beschaffenheit und Handhabung dazu bestimmt sind, durch Drosseln die Gesundheit zu schädigen (z. B. Nun-Chakus); 1.4 Tragbare Gegenstände im Sinne des § 1 Abs. 2 Nr. 2 Buchstabe b nach den Nummern 1.4.1 bis 1.4.4 1.4.1 Spring- und Fallmesser nach Anlage 1 Abschnitt 1 Unterabschnitt 2 Nr. 2.1.1 und 2.1.2. Hiervon ausgenommen sind Springmesser, wenn die Klinge seitlich aus dem Griff herausspringt und der aus dem Griff herausragende Teil der Klinge
+
+- höchstens 8,5 cm lang ist und
+
+- nicht zweiseitig geschliffen ist, soweit ein berechtigtes Interesse besteht, das eine einhändige Nutzung erforderlich macht, oder der Umgang im Zusammenhang mit der Berufsausübung erfolgt;
+
+1.4.2 Faustmesser nach Anlage 1 Abschnitt 1 Unterabschnitt 2 Nr. 2.1.3, 1.4.3 Butterflymesser nach Anlage 1 Abschnitt 1 Unterabschnitt 2 Nr. 2.1.4, 1.4.4 Gegenstände, die unter Ausnutzung einer anderen als mechanischen Energie Tieren Verletzungen beibringen (z. B. Elektroimpulsgeräte), sofern sie nicht als gesundheitlich unbedenklich amtlich zugelassen sind und ein amtliches Prüfzeichen tragen zum Nachweis der gesundheitlichen Unbedenklichkeit oder bestimmungsgemäß in der Tierhaltung Verwendung finden; 1.5 Munition und Geschosse nach den Nummern 1.5.1 bis 1.5.7 1.5.1 Geschosse mit Betäubungsstoffen, die zu Angriffs- oder Verteidigungszwecken bestimmt sind; 1.5.2 Geschosse oder Kartuschenmunition mit Reizstoffen, die zu Angriffs- oder Verteidigungszwecken bestimmt sind ohne amtliches Prüfzeichen zum Nachweis der gesundheitlichen Unbedenklichkeit; 1.5.3 Patronenmunition für Schusswaffen mit gezogenen Läufen, deren Geschosse im Durchmesser kleiner sind als die Felddurchmesser der dazugehörigen Schusswaffen und die mit einer Treib- und Führungshülse umgeben sind, die sich nach Verlassen des Laufes vom Geschoss trennt; 1.5.4 Munition und Geschosse nach Anlage 1 Abschnitt 3 Nummer 1.5 sowie Munition mit Geschossen, die einen Hartkern (mindestens 400 HB 25 – Brinellhärte – bzw. 421 HV – Vickershärte –) enthalten, sowie entsprechende Geschosse, ausgenommen pyrotechnische Munition, die bestimmungsgemäß zur Signalgebung bei der Gefahrenabwehr dient; 1.5.5 Knallkartuschen, Reiz- und sonstige Wirkstoffmunition nach Tabelle 5 der Maßtafeln nach § 1 Abs. 3 Satz 3 der Dritten Verordnung zum Waffengesetz in der Fassung der Bekanntmachung vom 2. September 1991 (BGBl. I S. 1872), die zuletzt durch die Zweite Verordnung zur Änderung von waffenrechtlichen Verordnungen vom 24. Januar 2000 (BGBl. I S. 38) geändert wurde, in der jeweils geltenden Fassung (Maßtafeln), bei deren Verschießen in Entfernungen von mehr als 1,5 m vor der Mündung Verletzungen durch feste Bestandteile hervorgerufen werden können, ausgenommen Kartuschenmunition der Kaliber 16 und 12 mit einer Hülsenlänge von nicht mehr als 47 oder 49 mm; 1.5.6 Kleinschrotmunition, die in Lagern nach Tabelle 5 der Maßtafeln mit einem Durchmesser P(tief)1 bis 12,5 mm geladen werden kann; 1.5.7 Munition, die zur ausschließlichen Verwendung in Kriegswaffen oder durch die in § 55 Abs. 1 Satz 1 bezeichneten Stellen bestimmt ist, soweit die Munition nicht unter die Vorschriften des Gesetzes über die Kontrolle von Kriegswaffen oder des Sprengstoffgesetzes fällt.
+
+Abschnitt 2: Erlaubnispflichtige Waffen Unterabschnitt 1: Erlaubnispflicht Der Umgang, ausgenommen das Überlassen, mit Waffen im Sinne des § 1 Absatz 2 Nummer 1 (Anlage 1 Abschnitt 1 Unterabschnitt 1 Nummer 1 bis 4.3) und der dafür bestimmten Munition bedarf der Erlaubnis, soweit solche Waffen oder Munition nicht nach Unterabschnitt 2 für die dort bezeichneten Arten des Umgangs von der Erlaubnispflicht freigestellt sind. In Unterabschnitt 3 sind die Schusswaffen oder Munition aufgeführt, bei denen die Erlaubnis unter erleichterten Voraussetzungen erteilt wird. Ist eine erlaubnispflichtige Feuerwaffe in eine Waffe umgearbeitet worden, deren Erwerb und Besitz unter erleichterten und wegfallenden Erlaubnisvoraussetzungen möglich wäre, so richtet sich die Erlaubnispflicht nach derjenigen für die ursprüngliche Waffe, soweit nicht etwas anderes bestimmt ist. Unterabschnitt 2: Erlaubnisfreie Arten des Umgangs 1. Erlaubnisfreier Erwerb und Besitz 1.1 Druckluft-, Federdruckwaffen und Waffen, bei denen zum Antrieb der Geschosse kalte Treibgase Verwendung finden, wenn den Geschossen eine Bewegungsenergie von nicht mehr als 7,5 Joule erteilt wird, und die das Kennzeichen nach Anlage 1 Abbildung 1 zur Ersten Verordnung zum Waffengesetz vom 24. Mai 1976 (BGBl. I S. 1285) in der zum Zeitpunkt des Inkrafttretens dieses Gesetzes geltenden Fassung oder ein durch Rechtsverordnung nach § 25 Nummer 1 bestimmtes Zeichen tragen, sofern
 
 a) diese nicht nach ihrer Beschaffenheit in Bezug auf Geschosse mit einer Länge von mehr als 30 mm mehrschüssig sind und
 
 b) die Bestätigung zum Aufbringen des Kennzeichens nach § 11 Absatz 6 Satz 4 der Beschussverordnung oder das Aufbringen des Kennzeichens nach § 11 Absatz 6 Satz 5 der Beschussverordnung nicht vor dem 24. Juli 2025 erfolgt ist;
 
-Abschnitt 3:
+1.2 Druckluft-, Federdruckwaffen und Waffen, bei denen zum Antrieb der Geschosse kalte Treibgase Verwendung finden, die vor dem 1. Januar 1970 oder in dem in Artikel 3 des Einigungsvertrages genannten Gebiet vor dem 2. April 1991 hergestellt und entsprechend den zu diesem Zeitpunkt geltenden Bestimmungen in den Handel gebracht worden sind; 1.3 Schreckschuss-, Reizstoff- und Signalwaffen,
+
+a) die der zugelassenen Bauart nach § 8 des Beschussgesetzes entsprechen und das Zulassungszeichen nach Anlage 1 Abbildung 2 zur Ersten Verordnung zum Waffengesetz vom 24. Mai 1976 (BGBl. I S. 1285) in der zum Zeitpunkt des Inkrafttretens dieses Gesetzes geltenden Fassung oder ein durch Rechtsverordnung nach § 25 Nummer 1 bestimmtes Zeichen tragen oder
+
+b) die den Rechtsvorschriften eines anderen Mitgliedstaates entsprechen, die dieser der Europäischen Kommission nach Artikel 4 Absatz 2 der Durchführungsrichtlinie (EU) 2019/69 der Kommission vom 16. Januar 2019 zur Festlegung technischer Spezifikationen für Schreckschuss- und Signalwaffen gemäß der Richtlinie 91/477/EWG des Rates über die Kontrolle des Erwerbs und des Besitzes von Waffen als Maßnahme zur Umsetzung dieser Durchführungsrichtlinie mitgeteilt hat;
+
+1.4 Kartuschenmunition für die in Nummer 1.3 bezeichneten Schusswaffen; 1.5 einläufige Einzelladerwaffen mit Zündhütchenzündung (Perkussionswaffen), deren Modell vor dem 1. Januar 1871 entwickelt worden ist; 1.6 Schusswaffen mit Lunten- oder Funkenzündung, deren Modell vor dem 1. Januar 1871 entwickelt worden ist; 1.7 Schusswaffen mit Zündnadelzündung, deren Modell vor dem 1. Januar 1871 entwickelt worden ist; 1.8 Armbrüste; 1.9 Kartuschenmunition für die nach Anlage 1 Abschnitt 1 Unterabschnitt 1 Nummer 1.5 abgeänderten Schusswaffen sowie für Schussapparate nach § 7 des Beschussgesetzes; 1.10 pyrotechnische Munition, die das Zulassungszeichen nach Anlage II Abbildung 5 zur Dritten Verordnung zum Waffengesetz in der Fassung der Bekanntmachung vom 2. September 1991 (BGBl. I S. 1872) mit der Klassenbezeichnung PM I trägt. 2. Erlaubnisfreier Erwerb durch Inhaber einer Waffenbesitzkarte (unbeschadet der Anzeige- und Eintragungspflichten nach den §§ 37a und 37g) 2.1 Wechsel- und Austauschläufe gleichen oder geringeren Kalibers einschließlich der für diese Läufe erforderlichen auswechselbaren Verschlüsse (Wechselsysteme); 2.2 Wechseltrommeln, aus denen nur Munition verschossen werden kann, bei der gegenüber der für die Waffe bestimmten Munition Geschossdurchmesser und höchstzulässiger Gebrauchsgasdruck gleich oder geringer sind; für Schusswaffen, die bereits in der Waffenbesitzkarte des Inhabers einer Erlaubnis eingetragen sind. 2a. Erlaubnisfreier Erwerb und Besitz durch Inhaber einer Waffenbesitzkarte Einsteckläufe und dazugehörige Verschlüsse (Einstecksysteme) sowie Einsätze, die dazu bestimmt sind, Munition mit kleinerer Abmessung zu verschießen, und die keine Einsteckläufe sind; für Schusswaffen, die bereits in der Waffenbesitzkarte des Inhabers einer Erlaubnis eingetragen sind. 2b. Erlaubnisfreier Erwerb und Besitz und erlaubnisfreies Überlassen unbeschadet der Anzeigepflicht nach § 37d von unbrauchbar gemachten Schusswaffen. 3. Erlaubnisfreies Führen 3.1 Schusswaffen mit Lunten- oder Funkenzündung, deren Modell vor dem 1. Januar 1871 entwickelt worden ist; 3.2 Armbrüste; 3.3 unbrauchbar gemachte Schusswaffen. 4. Erlaubnisfreier Handel und erlaubnisfreie Herstellung 4.1 Schusswaffen mit Lunten- oder Funkenzündung, deren Modell vor dem 1. Januar 1871 entwickelt worden ist; 4.2 Armbrüste. 5. Erlaubnisfreier Handel 5.1 Einläufige Einzelladerwaffen mit Zündhütchenzündung (Perkussionswaffen), deren Modell vor dem 1. Januar 1871 entwickelt worden ist; 5.2 Schusswaffen mit Zündnadelzündung, deren Modell vor dem 1. Januar 1871 entwickelt worden ist; 5.3 unbrauchbar gemachte Schusswaffen. 6. Erlaubnisfreie nichtgewerbsmäßige Herstellung 6.1 Munition. 7. Erlaubnisfreies Verbringen und erlaubnisfreie Mitnahme in den, durch den oder aus dem Geltungsbereich des Gesetzes 7.1 Druckluft-, Federdruckwaffen und Waffen, bei denen zum Antrieb der Geschosse kalte Treibgase Verwendung finden, sofern sie den Voraussetzungen der Nummer 1.1 oder 1.2 entsprechen; 7.2 Schreckschuss-,Reizstoff- und Signalwaffen,
+
+a) die der zugelassenen Bauart nach § 8 des Beschussgesetzes entsprechen und das Zulassungszeichen nach Anlage 1 Abbildung 2 zur Ersten Verordnung zum Waffengesetz vom 24. Mai 1976 (BGBl. I S. 1285) in der zum Zeitpunkt des Inkrafttretens dieses Gesetzes geltenden Fassung oder ein durch Rechtsverordnung nach § 25 Nummer 1 bestimmtes Zeichen tragen oder
+
+b) die den Rechtsvorschriften eines anderen Mitgliedstaates entsprechen, die dieser der Europäischen Kommission nach Artikel 4 Absatz 2 der Durchführungsrichtlinie (EU) 2019/69 der Kommission vom 16. Januar 2019 zur Festlegung technischer Spezifikationen für Schreckschuss- und Signalwaffen gemäß der Richtlinie 91/477/EWG des Rates über die Kontrolle des Erwerbs und des Besitzes von Waffen als Maßnahme zur Umsetzung dieser Durchführungsrichtlinie mitgeteilt hat;
+
+7.3 unbrauchbar gemachte Schusswaffen; 7.4 Munition für die in Nummer 7.2 bezeichneten Waffen; 7.5 einläufige Einzelladerwaffen mit Zündhütchenzündung (Perkussionswaffen), deren Modell vor dem 1. Januar 1871 entwickelt worden ist; 7.6 Schusswaffen mit Lunten- oder Funkenzündung oder mit Zündnadelzündung, deren Modell vor dem 1. Januar 1871 entwickelt worden ist; 7.7 Armbrüste; 7.8 pyrotechnische Munition, die das Zulassungszeichen nach Anlage II Abbildung 5 zur Dritten Verordnung zum Waffengesetz in der Fassung der Bekanntmachung vom 2. September 1991 (BGBl. I S. 1872) mit der Klassenbezeichnung PM I trägt; 7.9 Kartuschenmunition für Salutwaffen nach Anlage 1 Abschnitt 1 Unterabschnitt 1 Nummer 1.5.1 sowie für Schussapparate nach § 7 des Beschussgesetzes. 8. Erlaubnisfreies Verbringen und erlaubnisfreie Mitnahme aus dem Geltungsbereich dieses Gesetzes in einen Staat, der nicht Mitgliedstaat ist (Drittstaat) 8.1 Sämtliche Waffen im Sinne des § 1 Absatz 2 und die hierfür bestimmte Munition. Außenwirtschaftsrechtliche Genehmigungspflichten, insbesondere nach der in § 48 Absatz 3a genannten Verordnung (EU) Nr. 258/2012, bleiben hiervon unberührt. 9. Erlaubnisfreies Verbringen aus dem Geltungsbereich des Gesetzes in andere Mitgliedstaaten Sämtliche Waffen im Sinne des § 1 Absatz 2 Nummer 1 und der dafür bestimmten Munition mit Ausnahme von Waffen oder Munition gemäß Anlage 1 Abschnitt 3. 10. Erlaubnisfreie Unbrauchbarmachung unbeschadet der Anzeigepflicht nach § 37b Absatz 2 Sämtliche Schusswaffen im Sinne des § 1 Absatz 2 Nummer 1. Unterabschnitt 3: Entbehrlichkeit einzelner Erlaubnisvoraussetzungen 1. Erwerb und Besitz ohne Bedürfnisnachweis (§ 4 Abs. 1 Nr. 4) 1.1 Feuerwaffen, deren Geschossen eine Bewegungsenergie von nicht mehr als 7,5 Joule erteilt wird und die das Kennzeichen nach Anlage 1 Abbildung 1 der Ersten Verordnung zum Waffengesetz vom 24. Mai 1976 (BGBl. I S. 1285) in der zum Zeitpunkt des Inkrafttretens dieses Gesetzes geltenden Fassung oder ein durch Rechtsverordnung nach § 25 Nummer 1 bestimmtes Zeichen tragen; 1.2 für Waffen nach Nummer 1.1 bestimmte Munition. 2. Führen ohne Sachkunde-, Bedürfnis- und Haftpflichtversicherungsnachweis (§ 4 Abs. 1 Nr. 3 bis 5) - Kleiner Waffenschein 2.1 Schreckschuss-, Reizstoff- und Signalwaffen nach Unterabschnitt 2 Nr. 1.3.
+
+Abschnitt 3: Vom Gesetz ganz oder teilweise ausgenommene Waffen Unterabschnitt 1: Vom Gesetz mit Ausnahme von § 2 Abs. 1 und § 41 ausgenommene Waffen Unterwassersportgeräte, bei denen zum Antrieb der Geschosse keine Munition verwendet wird (Harpunengeräte).
+
+Unterabschnitt 2: Vom Gesetz mit Ausnahme des § 42a ausgenommene Waffen 1. Schusswaffen (Anlage 1 Abschnitt 1 Unterabschnitt 1 Nummer 1.1, ausgenommen Blasrohre),
 
 a) die zum Spiel bestimmt sind, wenn aus ihnen nur Geschosse verschossen werden können, denen eine Bewegungsenergie von nicht mehr als 0,5 Joule (J) erteilt wird, es sei denn, sie können mit allgemein gebräuchlichen Werkzeugen so geändert werden, dass die Bewegungsenergie der Geschosse über 0,5 Joule (J) steigt, oder
 
-b) die Spielzeuge im Sinne von Artikel 2 Absatz 1 der Richtlinie 2009/48/EG des Europäischen Parlaments und des Rates vom 18. Juni 2009 über die Sicherheit von Spielzeug (ABI. L 170 vom 30.6.2009, S. 1) sind, wenn sie aa)die Anforderungen nach Artikel 10 in Verbindung mit Anhang II Abschnitt 1 Nummer 8 der Richtlinie 2009/48/EG in der jeweils geltenden Fassung erfüllen undbb)die nach Artikel 16 Absatz 1 der Richtlinie 2009/48/EG erforderliche Kennzeichnung aufweisen. die Anforderungen nach Artikel 10 in Verbindung mit Anhang II Abschnitt 1 Nummer 8 der Richtlinie 2009/48/EG in der jeweils geltenden Fassung erfüllen und die nach Artikel 16 Absatz 1 der Richtlinie 2009/48/EG erforderliche Kennzeichnung aufweisen.
+b) die Spielzeuge im Sinne von Artikel 2 Absatz 1 der Richtlinie 2009/48/EG des Europäischen Parlaments und des Rates vom 18. Juni 2009 über die Sicherheit von Spielzeug (ABI. L 170 vom 30.6.2009, S. 1) sind, wenn sie
+
+aa) die Anforderungen nach Artikel 10 in Verbindung mit Anhang II Abschnitt 1 Nummer 8 der Richtlinie 2009/48/EG in der jeweils geltenden Fassung erfüllen und
+
+bb) die nach Artikel 16 Absatz 1 der Richtlinie 2009/48/EG erforderliche Kennzeichnung aufweisen.
+
+2. Schusswaffen (Anlage 1 Abschnitt 1 Unterabschnitt 1 Nr. 1.1), bei denen feste Körper durch Muskelkraft ohne Möglichkeit der Speicherung der so eingebrachten Antriebsenergie durch eine Sperrvorrichtung angetrieben werden (z. B. Blasrohre). 3. Gegenstände, die zum Spiel bestimmt sind, wenn mit ihnen nur Zündblättchen, -bänder, -ringe (Amorces) oder Knallkorken abgeschossen werden können, es sei denn, sie können mit allgemein gebräuchlichen Werkzeugen in eine Schusswaffe oder einen anderen einer Schusswaffe gleichstehenden Gegenstand umgearbeitet werden. 4. Nachbildungen von Schusswaffen nach Anlage 1 Abschnitt 1 Unterabschnitt 1 Nr. 6.

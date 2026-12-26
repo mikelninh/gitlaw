@@ -20,7 +20,19 @@ Im Geltungsbereich dieses Gesetzes werden bei privaten Haushalten folgende repr�
 
 1. die Einnahmen der Haushalte nach Quellen;
 
-2. die Verwendung der Einnahmen füra)den privaten Verbrauch (nach Art, Menge und Betrag),b)Steuern und Abgaben,c)Beiträge zur Sozialversicherung und zu privaten Versicherungen, soweit sie nicht unter Buchstabe e fallen,d)Rückzahlung von Schulden,e)Vermögensbildung,f)sonstige Zwecke. den privaten Verbrauch (nach Art, Menge und Betrag), Steuern und Abgaben, Beiträge zur Sozialversicherung und zu privaten Versicherungen, soweit sie nicht unter Buchstabe e fallen, Rückzahlung von Schulden, Vermögensbildung, sonstige Zwecke.
+2. die Verwendung der Einnahmen für
+
+a) den privaten Verbrauch (nach Art, Menge und Betrag),
+
+b) Steuern und Abgaben,
+
+c) Beiträge zur Sozialversicherung und zu privaten Versicherungen, soweit sie nicht unter Buchstabe e fallen,
+
+d) Rückzahlung von Schulden,
+
+e) Vermögensbildung,
+
+f) sonstige Zwecke.
 
 (2) Außer den in Absatz 1 bezeichneten Tatbeständen erfassen die Erhebungen Angaben über die Zusammensetzung der Haushalte und ihre wirtschaftlichen und sozialen Verhältnisse sowie über die Ausrüstung der Haushalte mit technischen Gebrauchsgütern, soweit diese Angaben für die statistische Zuordnung der Haushalte und für die Darstellung der Ergebnisse erforderlich sind.
 
@@ -34,9 +46,11 @@ Im Geltungsbereich dieses Gesetzes werden bei privaten Haushalten folgende repr�
 
 (1) Die Erhebungen nach § 1 Nr. 1 erstrecken sich auf höchstens 2 000*) Haushalte in jedem Monat.
 
-(2) Die Erhebungen nach § 1 Nr. 2 erstrecken sich auf höchstens 0,3 vom Hundert aller Haushalte.
+(2) Die Erhebungen nach § 1 Nr. 2 erstrecken sich auf höchstens 0,3 vom Hundert aller Haushalte. -----
 
-*) Gemäß Art. 2 der Statistikanpassungsverordnung vom 26. März 1991 (BGBl. I S. 846) gilt abweichend von § 3 Abs. 1: "(1) Die Erhebungen nach § 1 Nr. 1 erstrecken sich auf höchstens 6 000 Haushalte, ab 1. Januar 1993 auf 2 000 Haushalte in jedem Monat."
+*) Gemäß Art. 2 der Statistikanpassungsverordnung vom 26. März 1991 (BGBl. I S. 846) gilt abweichend von § 3 Abs. 1:
+
+"(1) Die Erhebungen nach § 1 Nr. 1 erstrecken sich auf höchstens 6 000 Haushalte, ab 1. Januar 1993 auf 2 000 Haushalte in jedem Monat."
 
 ### § 4
 

@@ -2,7 +2,7 @@
 
 **Abkürzung:** PatAnwO
 **Ausfertigungsdatum:** 1966-09-07
-**Stand:** Zuletzt geändert durch Art. 12 G v. 11.1.2026 I Nr. 9
+**Stand:** Zuletzt geändert durch Art. 12 Abs. 3 G v. 29.6.2026 I Nr. 197
 
 ---
 
@@ -33,6 +33,8 @@ Der Patentanwalt ist in dem ihm durch dieses Gesetz zugewiesenen Aufgabenbereich
 3. in Verfahren wegen Erklärung der Nichtigkeit oder Zurücknahme des Patents oder ergänzenden Schutzzertifikats oder wegen Erteilung einer Zwangslizenz andere vor dem Bundesgerichtshof zu vertreten;
 
 4. in Angelegenheiten des Agrargeoschutzes, die Schutzbezeichnungen im Sinne des § 1 Absatz 2 oder 5 des Agrargeoschutz-Durchführungsgesetzes betreffen, andere vor der Bundesanstalt für Landwirtschaft und Ernährung zu vertreten;
+
+5. in Angelegenheiten des Sortenschutzes andere vor dem Bundessortenamt zu vertreten.
 
 (3) Der Patentanwalt ist ferner befugt, in Angelegenheiten, für die eine Frage von Bedeutung ist, die ein gewerbliches Schutzrecht, ein Datenverarbeitungsprogramm, eine nicht geschützte Erfindung oder eine sonstige die Technik bereichernde Leistung oder eine nicht geschützte, den Pflanzenbau bereichernde Leistung auf dem Gebiet der Pflanzenzüchtung betrifft oder für die eine mit einer solchen Frage zusammenhängende Rechtsfrage von Bedeutung ist,
 
@@ -80,6 +82,8 @@ Der Patentanwalt ist in dem ihm durch dieses Gesetz zugewiesenen Aufgabenbereich
 
 4. in dem Fall, in dem nicht lediglich eine Zulassung als Syndikuspatentanwalt erfolgen soll, nach bestandener Prüfung mindestens ein halbes Jahr bei einem Patentanwalt tätig gewesen ist.
 
+Die Ausbildung bei einem Patentanwalt nach § 7 Absatz 1 ist auf die Tätigkeit nach Satz 1 Nummer 4 anzurechnen. Ein Syndikuspatentanwalt gilt nicht als Patentanwalt im Sinne des Satzes 1 Nummer 4 und des Satzes 2.
+
 (3) (weggefallen)
 
 ### § 6 — Technische Befähigung
@@ -126,7 +130,11 @@ Die Prüfungskommission wird beim Deutschen Patent- und Markenamt gebildet. Das 
 
 (1) Abweichend von § 10 Absatz 2 kann zur Prüfung auch zugelassen werden, wer
 
-1. ein naturwissenschaftliches oder technisches Studium abgeschlossen hat, das a)den Anforderungen des § 6 Absatz 1 Satz 1 oder Absatz 2 entsprochen hat oderb)an einer Fachhochschule oder Hochschule für angewandte Wissenschaften absolviert worden ist, den Anforderungen des § 6 Absatz 1 Satz 1 oder Absatz 2 entsprochen hat oder an einer Fachhochschule oder Hochschule für angewandte Wissenschaften absolviert worden ist,
+1. ein naturwissenschaftliches oder technisches Studium abgeschlossen hat, das
+
+a) den Anforderungen des § 6 Absatz 1 Satz 1 oder Absatz 2 entsprochen hat oder
+
+b) an einer Fachhochschule oder Hochschule für angewandte Wissenschaften absolviert worden ist,
 
 2. nach dem Abschluss des Studiums im Inland mindestens zehn Jahre auf Grund eines ständigen Dienst- oder ähnlichen Beschäftigungsverhältnisses für einen Auftraggeber hauptberuflich eine Beratungs- oder Vertretungstätigkeit auf dem Gebiet des gewerblichen Rechtsschutzes ausgeübt hat, wobei die Tätigkeit innerhalb der letzten fünf Jahre vor dem Antrag auf Zulassung zumindest drei Jahre ausgeübt worden sein muss, und
 
@@ -185,6 +193,8 @@ Die Zulassung zur Patentanwaltschaft ist zu versagen,
 9. wenn die antragstellende Person sich im Vermögensverfall befindet; ein Vermögensverfall wird vermutet, wenn ein Insolvenzverfahren über das Vermögen der antragstellenden Person eröffnet oder die antragstellende Person in das Schuldnerverzeichnis (§ 882b der Zivilprozessordnung) eingetragen ist;
 
 10. wenn die antragstellende Person Richter, Beamter, Berufssoldat oder Soldat auf Zeit ist, es sei denn, dass sie die ihr übertragenen Aufgaben ehrenamtlich wahrnimmt oder dass ihre Rechte und Pflichten auf Grund der §§ 5, 6, 8 und 36 des Abgeordnetengesetzes oder entsprechender Rechtsvorschriften ruhen.
+
+Satz 1 Nummer 3 und 4 gilt nur, wenn seit Rechtskraft der Entscheidung noch keine acht Jahre verstrichen sind. Ein Fristablauf nach Satz 2 lässt die Anwendbarkeit des Satzes 1 Nummer 5 unberührt.
 
 ### (XXXX) §§ 15 bis 16 — (weggefallen)
 
@@ -356,7 +366,11 @@ Die Zulassung zur Patentanwaltschaft erlischt, wenn durch ein rechtskräftiges U
 
 5. die von der Berufsausübungsgesellschaft mitgeteilten Telekommunikationsdaten und Internetadressen der Kanzlei und bestehender weiterer Kanzleien, Zweigstellen und Zweigniederlassung;
 
-6. folgende Angaben zu den Gesellschaftern: a)bei natürlichen Personen: den Familiennamen, den oder die Vornamen und den in der Berufsausübungsgesellschaft ausgeübten Beruf;b)bei juristischen Personen und rechtsfähigen Personengesellschaften: deren Namen oder Firma, deren Sitz und, sofern gesetzlich vorgesehen, das für sie zuständige Register und die Registernummer; bei natürlichen Personen: den Familiennamen, den oder die Vornamen und den in der Berufsausübungsgesellschaft ausgeübten Beruf; bei juristischen Personen und rechtsfähigen Personengesellschaften: deren Namen oder Firma, deren Sitz und, sofern gesetzlich vorgesehen, das für sie zuständige Register und die Registernummer;
+6. folgende Angaben zu den Gesellschaftern:
+
+a) bei natürlichen Personen: den Familiennamen, den oder die Vornamen und den in der Berufsausübungsgesellschaft ausgeübten Beruf;
+
+b) bei juristischen Personen und rechtsfähigen Personengesellschaften: deren Namen oder Firma, deren Sitz und, sofern gesetzlich vorgesehen, das für sie zuständige Register und die Registernummer;
 
 7. bei juristischen Personen: die Familiennamen, den oder die Vornamen und die Berufe der Mitglieder des zur gesetzlichen Vertretung berufenen Organs;
 
@@ -419,6 +433,8 @@ Wird auf Ersuchen der Patentanwaltskammer für das Verwaltungsverfahren ein Vert
 1. sie schutzwürdige Interessen einer betroffenen Person beeinträchtigen würde und das Informationsinteresse des Empfängers das Interesse der betroffenen Person an dem Unterbleiben der Übermittlung nicht überwiegt oder
 
 2. besondere gesetzliche Verwendungsregelungen entgegenstehen.
+
+Satz 1 Nummer 2 gilt nicht für die Verschwiegenheitspflichten der für eine Berufskammer eines freien Berufs im Geltungsbereich dieses Gesetzes tätigen Personen und für das Steuergeheimnis nach § 30 der Abgabenordnung.
 
 ### § 35 — Ersetzung der Schriftform
 
@@ -486,7 +502,13 @@ Der Patentanwalt, der in seinem Beruf in Anspruch genommen wird und den Auftrag 
 
 (1) Der Patentanwalt darf nicht tätig werden, wenn er
 
-1. in derselben Rechtssache bereits tätig geworden ist als a)Richter, Staatsanwalt, Angehöriger des öffentlichen Dienstes oder als im Vorbereitungsdienst bei diesen Personen tätiger Referendar oder als Bewerber für den Beruf des Patentanwalts im Rahmen der Ausbildung,b)Schiedsrichter, Schlichter oder Mediator oderc)Notar, Notarvertretung, Notariatsverwalter, Notarassessor oder als im Vorbereitungsdienst bei einem Notar tätiger Referendar, Richter, Staatsanwalt, Angehöriger des öffentlichen Dienstes oder als im Vorbereitungsdienst bei diesen Personen tätiger Referendar oder als Bewerber für den Beruf des Patentanwalts im Rahmen der Ausbildung, Schiedsrichter, Schlichter oder Mediator oder Notar, Notarvertretung, Notariatsverwalter, Notarassessor oder als im Vorbereitungsdienst bei einem Notar tätiger Referendar,
+1. in derselben Rechtssache bereits tätig geworden ist als
+
+a) Richter, Staatsanwalt, Angehöriger des öffentlichen Dienstes oder als im Vorbereitungsdienst bei diesen Personen tätiger Referendar oder als Bewerber für den Beruf des Patentanwalts im Rahmen der Ausbildung,
+
+b) Schiedsrichter, Schlichter oder Mediator oder
+
+c) Notar, Notarvertretung, Notariatsverwalter, Notarassessor oder als im Vorbereitungsdienst bei einem Notar tätiger Referendar,
 
 2. in derselben Angelegenheit, mit der er bereits als Insolvenzverwalter, Nachlassverwalter, Testamentsvollstrecker, Betreuer oder in ähnlicher Funktion befasst war, gegen den Träger des von ihm verwalteten Vermögens vorgehen soll,
 
@@ -500,13 +522,15 @@ Der Patentanwalt, der in seinem Beruf in Anspruch genommen wird und den Auftrag 
 
 2. mit einem Angehörigen eines anderen Berufs nach § 52c Absatz 1 Satz 1, dem ein Tätigwerden bei entsprechender Anwendung des Absatzes 1 untersagt wäre.
 
+Satz 1 ist nicht anzuwenden, soweit dem Tätigkeitsverbot nach Absatz 1 eine Tätigkeit als Bewerber für den Beruf des Patentanwalts im Rahmen der Ausbildung nach Absatz 1 Nummer 1 Buchstabe a, als Referendar im Vorbereitungsdienst nach Absatz 1 Nummer 1 Buchstabe a oder c oder als wissenschaftlicher Mitarbeiter bei einem Patentanwalt oder in einer Berufsausübungsgesellschaft nach Absatz 1 Nummer 4 zugrunde liegt. Die Tätigkeit als wissenschaftlicher Mitarbeiter nach Satz 2 umfasst berufliche Tätigkeiten während des Erwerbs der technischen Befähigung (§ 6) und während der Ausbildung auf dem Gebiet des gewerblichen Rechtsschutzes (§ 7) bis zum Bestehen der Prüfung über die erforderlichen Rechtskenntnisse (§ 8).
+
 (3) Ein Tätigkeitsverbot nach Absatz 2 Satz 1 bleibt bestehen, wenn der nach Absatz 1 ausgeschlossene Patentanwalt die gemeinschaftliche Berufsausübung beendet. Absatz 2 Satz 1 findet in den Fällen, in denen das Tätigkeitsverbot auf Absatz 1 Nummer 3 oder 4 beruht, keine Anwendung, wenn die betroffenen Personen der Tätigkeit nach umfassender Information in Textform durch den Patentanwalt zugestimmt haben und geeignete Vorkehrungen die Verhinderung einer Offenbarung vertraulicher Informationen sicherstellen. Soweit es für die Prüfung eines Tätigkeitsverbots erforderlich ist, dürfen der Verschwiegenheit unterliegende Tatsachen einem Patentanwalt auch ohne Einwilligung der betroffenen Person offenbart werden.
 
 ### § 41a — Angestellte Patentanwälte und Syndikuspatentanwälte
 
 (1) Patentanwälte dürfen ihren Beruf als Angestellte solcher Arbeitgeber ausüben, die als Patentanwälte, Rechtsanwälte oder als rechts- oder patentanwaltliche Berufsausübungsgesellschaften tätig sind.
 
-(2) Angestellte anderer als der in Absatz 1 genannten Personen oder Gesellschaften üben ihren Beruf als Patentanwälte aus, sofern sie im Rahmen ihres Arbeitsverhältnisses für ihren Arbeitgeber patentanwaltlich mit der Wahrnehmung von Aufgaben gemäß § 3 Absatz 2 und 3 dieses Gesetzes sowie § 4 des Steuerberatungsgesetzes betraut sind (Syndikuspatentanwälte). Der Syndikuspatentanwalt bedarf zur Ausübung seiner Tätigkeit nach Satz 1 der Zulassung zur Patentanwaltschaft nach § 41b.
+(2) Angestellte anderer als der in Absatz 1 genannten Personen oder Gesellschaften üben ihren Beruf als Patentanwälte aus, sofern sie im Rahmen ihres Arbeitsverhältnisses für ihren Arbeitgeber patentanwaltlich mit der Wahrnehmung von Aufgaben gemäß § 3 Absatz 2 und 3 dieses Gesetzes sowie § 4 Absatz 2 Nummer 2 des Steuerberatungsgesetzes betraut sind (Syndikuspatentanwälte). Der Syndikuspatentanwalt bedarf zur Ausübung seiner Tätigkeit nach Satz 1 der Zulassung zur Patentanwaltschaft nach § 41b.
 
 (3) Eine patentanwaltliche Tätigkeit im Sinne des Absatzes 2 Satz 1 liegt vor, wenn das Arbeitsverhältnis durch folgende fachlich unabhängig und eigenverantwortlich auszuübende Tätigkeiten sowie durch folgende Merkmale geprägt ist:
 
@@ -540,6 +564,8 @@ Der Patentanwalt, der in seinem Beruf in Anspruch genommen wird und den Auftrag 
 
 3. die Tätigkeit den Anforderungen des § 41a Absatz 2 bis 5 entspricht.
 
+Die Zulassung nach Satz 1 kann für mehrere Arbeitsverhältnisse erteilt werden.
+
 (2) Über die Zulassung als Syndikuspatentanwalt entscheidet die Patentanwaltskammer nach Anhörung des Trägers der Rentenversicherung. Die Entscheidung ist zu begründen und dem Antragsteller sowie dem Träger der Rentenversicherung zuzustellen. Wie dem Antragsteller steht auch dem Träger der Rentenversicherung gegen die Entscheidung nach Satz 1 Rechtsschutz gemäß § 94a Absatz 1 und 2 zu. Der Träger der Rentenversicherung ist bei seiner Entscheidung über die Befreiung von der Versicherungspflicht in der gesetzlichen Rentenversicherung nach § 6 Absatz 1 Satz 1 Nummer 1 und Absatz 3 des Sechsten Buches Sozialgesetzbuch an die bestandskräftige Entscheidung der Patentanwaltskammer nach Satz 1 gebunden.
 
 (3) Dem Antrag auf Zulassung ist eine Ausfertigung oder eine amtlich beglaubigte Abschrift des Arbeitsvertrags oder der Arbeitsverträge beizufügen. Die Patentanwaltskammer kann die Vorlage weiterer Nachweise verlangen.
@@ -565,6 +591,8 @@ Der Patentanwalt, der in seinem Beruf in Anspruch genommen wird und den Auftrag 
 1. jede tätigkeitsbezogene Änderung des Arbeitsvertrags, dazu gehört auch die Aufnahme eines neuen Arbeitsverhältnisses,
 
 2. jede wesentliche Änderung der Tätigkeit innerhalb des Arbeitsverhältnisses.
+
+Im Fall des Satzes 1 Nummer 1 ist der Anzeige eine Ausfertigung oder eine amtlich beglaubigte Abschrift des geänderten Arbeitsvertrags beizufügen. § 50 gilt entsprechend.
 
 ### § 41d — Besondere Vorschriften für Syndikuspatentanwälte
 
@@ -676,6 +704,8 @@ Der Patentanwalt, der in seinem Beruf in Anspruch genommen wird und den Auftrag 
 
 2. durch vorformulierte Vertragsbedingungen für Fälle einfacher Fahrlässigkeit auf den vierfachen Betrag der Mindestversicherungssumme, wenn insoweit Versicherungsschutz besteht.
 
+Für Berufsausübungsgesellschaften gilt Satz 1 entsprechend.
+
 (2) Die Mitglieder einer Berufsausübungsgesellschaft ohne Haftungsbeschränkung haften aus dem zwischen ihr und dem Auftraggeber bestehenden Vertragsverhältnis als Gesamtschuldner. Die persönliche Haftung auf Schadensersatz kann auch durch vorformulierte Vertragsbedingungen beschränkt werden auf einzelne Mitglieder einer Berufsausübungsgesellschaft ohne Haftungsbeschränkung, die das Mandat im Rahmen ihrer eigenen beruflichen Befugnisse bearbeiten und namentlich bezeichnet sind. Die Zustimmungserklärung zu einer solchen Beschränkung darf keine anderen Erklärungen enthalten und bedarf der Textform.
 
 ### § 46 — Bestellung einer Vertretung
@@ -730,6 +760,8 @@ Der Patentanwalt, der in seinem Beruf in Anspruch genommen wird und den Auftrag 
 
 4. dass er Mitglied eines Geschäftsführungs- oder Aufsichtsorgans einer Berufsausübungsgesellschaft nach der Bundesrechtsanwaltsordnung oder dem Steuerberatungsgesetz ist.
 
+Dem Vorstand der Patentanwaltskammer sind auf Verlangen die Unterlagen über ein Beschäftigungsverhältnis vorzulegen.
+
 ### § 50 — Zwangsgeld bei Verletzung der besonderen Pflichten
 
 (1) Um einen Patentanwalt zur Erfüllung seiner Pflichten nach § 49 anzuhalten, kann der Vorstand der Patentanwaltskammer gegen ihn, auch zu wiederholten Malen, Zwangsgeld festsetzen. Das einzelne Zwangsgeld darf eintausend Euro nicht übersteigen.
@@ -762,15 +794,43 @@ Der Patentanwalt hat Bewerberinnen und Bewerber, die zur Ausbildung bei ihm besc
 
 (2) Die Berufsordnung kann im Rahmen der Vorschriften dieses Gesetzes näher regeln:
 
-1. die allgemeinen Berufspflichten und die Grundpflichten:a)Gewissenhaftigkeit,b)Wahrung der Unabhängigkeit,c)Verschwiegenheit,d)Sachlichkeit,e)Verbot der Vertretung widerstreitender Interessen,f)sorgfältiger Umgang mit fremden Vermögenswerten,g)Kanzleipflicht und Pflichten bei der Einrichtung und Unterhaltung von weiteren Kanzleien und Zweigstellen; Gewissenhaftigkeit, Wahrung der Unabhängigkeit, Verschwiegenheit, Sachlichkeit, Verbot der Vertretung widerstreitender Interessen, sorgfältiger Umgang mit fremden Vermögenswerten, Kanzleipflicht und Pflichten bei der Einrichtung und Unterhaltung von weiteren Kanzleien und Zweigstellen;
+1. die allgemeinen Berufspflichten und die Grundpflichten:
+
+a) Gewissenhaftigkeit,
+
+b) Wahrung der Unabhängigkeit,
+
+c) Verschwiegenheit,
+
+d) Sachlichkeit,
+
+e) Verbot der Vertretung widerstreitender Interessen,
+
+f) sorgfältiger Umgang mit fremden Vermögenswerten,
+
+g) Kanzleipflicht und Pflichten bei der Einrichtung und Unterhaltung von weiteren Kanzleien und Zweigstellen;
 
 2. die besonderen Berufspflichten im Zusammenhang mit der Werbung;
 
 3. die besonderen Berufspflichten im Zusammenhang mit der Versagung der Berufstätigkeit;
 
-4. die besonderen Berufspflichtena)im Zusammenhang mit der Annahme, Wahrnehmung und Beendigung eines Auftrags,b)gegenüber Rechtsuchenden im Rahmen von Beratungs- und Prozeßkostenhilfe,c)bei der Beratung von Rechtsuchenden mit geringem Einkommen,d)bei der Führung der Handakten; im Zusammenhang mit der Annahme, Wahrnehmung und Beendigung eines Auftrags, gegenüber Rechtsuchenden im Rahmen von Beratungs- und Prozeßkostenhilfe, bei der Beratung von Rechtsuchenden mit geringem Einkommen, bei der Führung der Handakten;
+4. die besonderen Berufspflichten
 
-5. die besonderen Berufspflichten gegenüber Gerichten und Behörden:a)Pflichten bei der Verwendung von zur Einsicht überlassenen Akten sowie der hieraus erlangten Kenntnisse,b)Pflichten bei Zustellungen,c)Tragen der Berufstracht; Pflichten bei der Verwendung von zur Einsicht überlassenen Akten sowie der hieraus erlangten Kenntnisse, Pflichten bei Zustellungen, Tragen der Berufstracht;
+a) im Zusammenhang mit der Annahme, Wahrnehmung und Beendigung eines Auftrags,
+
+b) gegenüber Rechtsuchenden im Rahmen von Beratungs- und Prozeßkostenhilfe,
+
+c) bei der Beratung von Rechtsuchenden mit geringem Einkommen,
+
+d) bei der Führung der Handakten;
+
+5. die besonderen Berufspflichten gegenüber Gerichten und Behörden:
+
+a) Pflichten bei der Verwendung von zur Einsicht überlassenen Akten sowie der hieraus erlangten Kenntnisse,
+
+b) Pflichten bei Zustellungen,
+
+c) Tragen der Berufstracht;
 
 6. die besonderen Berufspflichten bei der Vereinbarung und Abrechnung der Vergütung und bei deren Beitreibung;
 
@@ -794,7 +854,13 @@ Der Patentanwalt hat Bewerberinnen und Bewerber, die zur Ausbildung bei ihm besc
 
 2. Europäische Gesellschaften und
 
-3. Gesellschaften, die zulässig sind nach dem Recht a)eines Mitgliedstaats der Europäischen Union oderb)eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum. eines Mitgliedstaats der Europäischen Union oder eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum.
+3. Gesellschaften, die zulässig sind nach dem Recht
+
+a) eines Mitgliedstaats der Europäischen Union oder
+
+b) eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum.
+
+Für Berufsausübungsgesellschaften nach dem Gesellschaftsrecht eines Staates, der nicht Mitgliedstaat der Europäischen Union oder Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ist, gilt § 159.
 
 ### § 52c — Berufsausübungsgesellschaften mit Angehörigen anderer Berufe
 
@@ -807,6 +873,8 @@ Der Patentanwalt hat Bewerberinnen und Bewerber, die zur Ausbildung bei ihm besc
 3. mit Steuerberatern, Steuerbevollmächtigten, Wirtschaftsprüfern und vereidigten Buchprüfern anderer Staaten, die nach dem Steuerberatungsgesetz oder der Wirtschaftsprüferordnung ihren Beruf mit Steuerberatern, Steuerbevollmächtigten, Wirtschaftsprüfern oder vereidigten Buchprüfern in der Bundesrepublik Deutschland gemeinschaftlich ausüben dürfen,
 
 4. mit Personen, die in der Berufsausübungsgesellschaft einen freien Beruf nach § 1 Absatz 2 des Partnerschaftsgesellschaftsgesetzes ausüben, es sei denn, dass die Verbindung mit dem Beruf des Patentanwalts, insbesondere seiner Stellung als unabhängigem Organ der Rechtspflege, nicht vereinbar ist oder das Vertrauen in seine Unabhängigkeit gefährden kann.
+
+Eine Verbindung nach Satz 1 Nummer 4 kann insbesondere dann ausgeschlossen sein, wenn in der anderen Person ein Grund vorliegt, der bei einem Patentanwalt nach § 14 zur Versagung der Zulassung führen würde.
 
 (2) Unternehmensgegenstand der Berufsausübungsgesellschaft nach Absatz 1 ist die Beratung und Vertretung in patentanwaltlichen Angelegenheiten im Sinne des § 3. Daneben kann die Ausübung des jeweiligen nichtpatentanwaltlichen Berufs treten. Die §§ 52d bis 52p gelten nur für Berufsausübungsgesellschaften, die der Ausübung des Patentanwaltsberufs dienen.
 
@@ -842,7 +910,15 @@ Der Patentanwalt hat Bewerberinnen und Bewerber, die zur Ausbildung bei ihm besc
 
 1. Personengesellschaften, bei denen keine Beschränkung der Haftung der natürlichen Personen vorliegt und denen ausschließlich Patentanwälte oder Angehörige eines in § 52c Absatz 1 Satz 1 Nummer 1 genannten Berufs als Gesellschafter und als Mitglieder der Geschäftsführungs- und Aufsichtsorgane angehören, und
 
-2. Berufsausübungsgesellschaften, die als Personengesellschaften von a)mehreren zugelassenen Berufsausübungsgesellschaften nach diesem Gesetz oderb)einer oder mehreren zugelassenen Berufsausübungsgesellschaften nach diesem Gesetz und einem oder mehreren Patentanwältenfür die Bearbeitung eines einzelnen Mandats gegründet wurden (Mandatsgesellschaft). mehreren zugelassenen Berufsausübungsgesellschaften nach diesem Gesetz oder einer oder mehreren zugelassenen Berufsausübungsgesellschaften nach diesem Gesetz und einem oder mehreren Patentanwälten
+2. Berufsausübungsgesellschaften, die als Personengesellschaften von
+
+a) mehreren zugelassenen Berufsausübungsgesellschaften nach diesem Gesetz oder
+
+b) einer oder mehreren zugelassenen Berufsausübungsgesellschaften nach diesem Gesetz und einem oder mehreren Patentanwälten
+
+für die Bearbeitung eines einzelnen Mandats gegründet wurden (Mandatsgesellschaft).
+
+Die Gründung einer Mandatsgesellschaft ist der Patentanwaltskammer durch die an ihr beteiligten Berufsausübungsgesellschaften und Patentanwälte anzuzeigen. Unberührt von Satz 2 bleibt der freiwillige Antrag auf eine Zulassung.
 
 (2) Die Zulassung ist zu erteilen, wenn
 
@@ -851,6 +927,8 @@ Der Patentanwalt hat Bewerberinnen und Bewerber, die zur Ausbildung bei ihm besc
 2. die Berufsausübungsgesellschaft sich nicht in Vermögensverfall befindet und
 
 3. der Abschluss der Berufshaftpflichtversicherung nachgewiesen ist oder eine vorläufige Deckungszusage vorliegt.
+
+Ein Vermögensverfall nach Satz 1 Nummer 2 wird vermutet, wenn ein Insolvenzverfahren über das Vermögen der Berufsausübungsgesellschaft eröffnet ist oder die Berufsausübungsgesellschaft in das Schuldnerverzeichnis (§ 882b der Zivilprozessordnung) eingetragen ist.
 
 (3) Mit der Zulassung wird die Berufsausübungsgesellschaft Mitglied der zulassenden Patentanwaltskammer.
 
@@ -865,6 +943,8 @@ Der Patentanwalt hat Bewerberinnen und Bewerber, die zur Ausbildung bei ihm besc
 2. die Geschäftsanschriften der Niederlassungen der Berufsausübungsgesellschaft sowie
 
 3. Name und Beruf der Gesellschafter, der Mitglieder der Geschäftsführungs- und Aufsichtsorgane sowie aller mittelbar beteiligten Personen; sofern Gesellschafter eine zugelassene Berufsausübungsgesellschaft ist, müssen Name und Beruf der an ihr mittelbar beteiligten Personen nicht angegeben werden.
+
+Die Patentanwaltskammer kann zur Prüfung der Voraussetzungen des § 52f Absatz 2 die Vorlage geeigneter Nachweise einschließlich des Gesellschaftsvertrags oder der Satzung verlangen. § 50 gilt entsprechend.
 
 (2) Die Entscheidung über den Antrag auf Zulassung kann ausgesetzt werden, wenn gegen einen Gesellschafter oder ein Mitglied eines Geschäftsführungs- oder Aufsichtsorgans ein auf Rücknahme oder Widerruf seiner Zulassung oder Bestellung gerichtetes Verfahren betrieben wird oder ein vorläufiges Berufs- oder Vertretungsverbot erlassen worden ist.
 
@@ -886,13 +966,19 @@ Der Patentanwalt hat Bewerberinnen und Bewerber, die zur Ausbildung bei ihm besc
 
 3. der Patentanwaltskammer gegenüber schriftlich auf die Rechte aus der Zulassung verzichtet hat.
 
+Ein Vermögensverfall nach Satz 1 Nummer 2 wird vermutet, wenn ein Insolvenzverfahren über das Vermögen der Berufsausübungsgesellschaft eröffnet ist oder die Berufsausübungsgesellschaft in das Schuldnerverzeichnis (§ 882b der Zivilprozessordnung) eingetragen ist.
+
 (4) Die Zulassung kann widerrufen werden, wenn die Berufsausübungsgesellschaft
 
 1. nicht innerhalb von drei Monaten nach der Zulassung durch die Patentanwaltskammer nach § 52l Absatz 1 eine Kanzlei einrichtet,
 
 2. nicht innerhalb von drei Monaten, nachdem sie nach § 52l Absatz 4 in Verbindung mit § 27 Absatz 2 von der Pflicht, eine Kanzlei zu unterhalten, befreit worden ist oder ein bisheriger Zustellungsbevollmächtigter weggefallen ist, einen Zustellungsbevollmächtigten bestellt oder
 
-3. nicht innerhalb von drei Monaten einen Zustellungsbevollmächtigen bestellt, nachdem a)sie nach § 59l Absatz 4 in Verbindung mit § 27 Absatz 2 von der Pflicht, eine Kanzlei zu unterhalten, befreit worden ist oderb)ein bisheriger Zustellungsbevollmächtigter weggefallen ist, oder sie nach § 59l Absatz 4 in Verbindung mit § 27 Absatz 2 von der Pflicht, eine Kanzlei zu unterhalten, befreit worden ist oder ein bisheriger Zustellungsbevollmächtigter weggefallen ist, oder
+3. nicht innerhalb von drei Monaten einen Zustellungsbevollmächtigen bestellt, nachdem
+
+a) sie nach § 59l Absatz 4 in Verbindung mit § 27 Absatz 2 von der Pflicht, eine Kanzlei zu unterhalten, befreit worden ist oder
+
+b) ein bisheriger Zustellungsbevollmächtigter weggefallen ist, oder
 
 4. ihre Kanzlei aufgibt, ohne dass sie von der Pflicht des § 52l befreit worden ist.
 
@@ -992,7 +1078,11 @@ Berufsausübungsgesellschaften, bei denen Patentanwälte die Mehrheit der Stimmr
 
 2. Berufsausübungsgesellschaften, die von ihr zugelassen wurden,
 
-3. Mitglieder von Geschäftsführungs- und Aufsichtsorganen von Berufsausübungsgesellschaften nach Nummer 2, die nicht schon a)nach Nummer 1 Mitglied der Patentanwaltskammer sind oderb)Mitglied einer Rechtsanwaltskammer oder einer Steuerberaterkammer sind, und nach Nummer 1 Mitglied der Patentanwaltskammer sind oder Mitglied einer Rechtsanwaltskammer oder einer Steuerberaterkammer sind, und
+3. Mitglieder von Geschäftsführungs- und Aufsichtsorganen von Berufsausübungsgesellschaften nach Nummer 2, die nicht schon
+
+a) nach Nummer 1 Mitglied der Patentanwaltskammer sind oder
+
+b) Mitglied einer Rechtsanwaltskammer oder einer Steuerberaterkammer sind, und
 
 4. Mitglieder der Geschäftsleitung der deutschen Zweigniederlassungen von ausländischen Berufsausübungsgesellschaften (§ 159 Absatz 1 Nummer 4), die nicht schon nach Nummer 1 Mitglied der Patentanwaltskammer sind.
 
@@ -1002,7 +1092,13 @@ Berufsausübungsgesellschaften, bei denen Patentanwälte die Mehrheit der Stimmr
 
 2. in den Fällen des Absatzes 2 Nummer 2, wenn die Voraussetzungen des § 52h Absatz 1 bis 3 vorliegen,
 
-3. in den Fällen des Absatzes 2 Nummer 3, wenn bei der Berufsausübungsgesellschaft a)die Voraussetzungen der Nummer 2 vorliegen,b)gegen das Mitglied des Geschäftsführungs- oder Aufsichtsorgans eine bestandskräftige Entscheidung im Sinne des § 52j Absatz 5 Satz 3 ergangen ist oderc)die Geschäftsführungstätigkeit für die Berufsausübungsgesellschaft oder die Mitgliedschaft im Aufsichtsorgan beendet ist. die Voraussetzungen der Nummer 2 vorliegen, gegen das Mitglied des Geschäftsführungs- oder Aufsichtsorgans eine bestandskräftige Entscheidung im Sinne des § 52j Absatz 5 Satz 3 ergangen ist oder die Geschäftsführungstätigkeit für die Berufsausübungsgesellschaft oder die Mitgliedschaft im Aufsichtsorgan beendet ist.
+3. in den Fällen des Absatzes 2 Nummer 3, wenn bei der Berufsausübungsgesellschaft
+
+a) die Voraussetzungen der Nummer 2 vorliegen,
+
+b) gegen das Mitglied des Geschäftsführungs- oder Aufsichtsorgans eine bestandskräftige Entscheidung im Sinne des § 52j Absatz 5 Satz 3 ergangen ist oder
+
+c) die Geschäftsführungstätigkeit für die Berufsausübungsgesellschaft oder die Mitgliedschaft im Aufsichtsorgan beendet ist.
 
 ### § 54 — Aufgaben der Patentanwaltskammer
 
@@ -1160,6 +1256,8 @@ Der Vorstand ist beschlußfähig, wenn mindestens die Hälfte seiner Mitglieder 
 
 9. die patentanwaltlichen Mitglieder der Prüfungskommission (§ 9) vorzuschlagen.
 
+Ist ein Mitglied der Kammer auch Mitglied eines Geschäftsführungs- oder Aufsichtsorgans einer Berufsausübungsgesellschaft nach der Bundesrechtsanwaltsordnung oder dem Steuerberatungsgesetz, so umfassen die Aufgaben des Vorstandes nach Satz 1 Nummer 1 und 4 auch die Berufspflichten des Kammermitglieds als Mitglied dieses Geschäftsführungs- oder Aufsichtsorgans (§ 59d Absatz 1 bis 3 und § 59j Absatz 4 und 5 Satz 1 der Bundesrechtsanwaltsordnung oder § 51 Absatz 1 bis 3 und § 55b Absatz 4 und 5 Satz 1 des Steuerberatungsgesetzes).
+
 (3) In Beschwerdeverfahren setzt der Vorstand die Person, die die Beschwerde erhoben hatte von seiner Entscheidung in Kenntnis. Die Mitteilung erfolgt nach Abschluss des Verfahrens einschließlich des Einspruchsverfahrens und ist mit einer kurzen Darstellung der wesentlichen Gründe für die Entscheidung zu versehen. § 71 Absatz 1 bleibt unberührt. Die Mitteilung ist nicht anfechtbar.
 
 (4) Der Vorstand kann die in Absatz 2 Satz 1 Nr. 1 bis 3 und Absatz 3 bezeichneten Aufgaben einzelnen Mitgliedern des Vorstands übertragen.
@@ -1221,6 +1319,8 @@ Der Vorstand ist beschlußfähig, wenn mindestens die Hälfte seiner Mitglieder 
 3. die offenkundig sind oder
 
 4. die ihrer Bedeutung nach keiner Geheimhaltung bedürfen.
+
+Die Sätze 1 bis 3 gelten auch für Angestellte der Patentanwaltskammer und für Personen, die von der Patentanwaltskammer oder den Mitgliedern ihres Vorstands zur Mitarbeit herangezogen werden. Die in Satz 4 genannten Personen sind in Textform über ihre Verschwiegenheitspflicht zu belehren.
 
 (2) In Verfahren vor Gerichten und Behörden dürfen die in Absatz 1 genannten Personen über Angelegenheiten, die ihrer Verschwiegenheitspflicht unterliegen, ohne Genehmigung nicht aussagen. Die Genehmigung zur Aussage erteilt der Vorstand der Patentanwaltskammer nach pflichtgemäßem Ermessen. Die Genehmigung soll nur versagt werden, wenn dies mit Rücksicht auf die Stellung oder die Aufgaben der Patentanwaltskammer oder berechtigte Belange der Personen, über welche die Tatsachen bekannt geworden sind, unabweisbar erforderlich ist. § 28 Absatz 2 des Bundesverfassungsgerichtsgesetzes bleibt unberührt.
 
@@ -1290,6 +1390,8 @@ Die Kammerversammlung ist mindestens zwei Wochen vorher einzuberufen. Die Einber
 
 2. ausschließlich online (virtuelle Kammerversammlung).
 
+Das Nähere zu hybriden und virtuellen Kammerversammlungen bestimmt die Satzung. Die Satzung kann dabei vorsehen, dass bestimmte Gegenstände nicht in hybriden oder virtuellen Kammerversammlungen behandelt werden dürfen. In der Satzung soll insbesondere geregelt werden, ob und gegebenenfalls unter welchen Voraussetzungen eine Aufzeichnung der Versammlung zulässig ist. Sofern die Satzung keine abweichende Regelung trifft, bestimmt der Präsident die Form der Kammerversammlung bei deren Einberufung.
+
 (3) Sieht die Satzung der Kammer hybride oder virtuelle Kammerversammlungen vor, so dürfen diese nur abgehalten werden, wenn die folgenden Bedingungen eingehalten werden:
 
 1. in der Einberufung muss angegeben werden, wie sich die Mitglieder online zur Versammlung zuschalten können,
@@ -1299,6 +1401,8 @@ Die Kammerversammlung ist mindestens zwei Wochen vorher einzuberufen. Die Einber
 3. die online teilnehmenden Mitglieder müssen ihr Stimmrecht entweder während der Versammlung elektronisch oder im Anschluss an die Versammlung durch schriftliche Stimmabgabe ausüben können und
 
 4. die Rechte der Mitglieder nach diesem Gesetz und nach der Satzung der Kammer müssen gewahrt werden.
+
+Bei einer virtuellen Kammerversammlung muss in der Einberufung darauf hingewiesen werden, dass die Versammlung ausschließlich online stattfindet. § 78 Absatz 3 ist im Falle der virtuellen Kammerversammlung nicht anzuwenden.
 
 ### § 80 — Ankündigung der Tagesordnung
 
@@ -1546,6 +1650,12 @@ Im Fall einer Gesamtrechtsnachfolge oder einer partiellen Gesamtrechtsnachfolge 
 
 4. Ausschließung aus der Patentanwaltschaft.
 
+(1a) Im Fall des § 69 Absatz 2 Satz 2 tritt an die Stelle der Ausschließung aus der Patentanwaltschaft
+
+1. bei Mitgliedern von Geschäftsführungsorganen die Aberkennung der Eignung, eine Berufsausübungsgesellschaft zu vertreten und ihre Geschäfte zu führen, und
+
+2. bei Mitgliedern eines Aufsichtsorgans die Aberkennung der Eignung, Aufsichtsfunktionen einer Berufsausübungsgesellschaft wahrzunehmen.
+
 (2) Berufsgerichtliche Maßnahmen sind bei Verfahren gegen Berufsausübungsgesellschaften
 
 1. Warnung,
@@ -1585,6 +1695,8 @@ Von einer berufsgerichtlichen Ahndung ist abzusehen, wenn
 1. durch ein Gericht oder eine Behörde wegen desselben Verhaltens bereits eine Strafe, eine Geldbuße nach dem Gesetz über Ordnungswidrigkeiten oder eine berufsaufsichtliche Maßnahme verhängt worden ist oder
 
 2. das Verhalten nach § 153a Absatz 1 Satz 5, auch in Verbindung mit Absatz 2 Satz 2, der Strafprozessordnung nicht mehr als Vergehen verfolgt werden kann.
+
+Satz 1 gilt nicht, wenn eine berufsgerichtliche Maßnahme zusätzlich erforderlich ist, um den Patentanwalt zur Erfüllung seiner Pflichten anzuhalten. Die Erforderlichkeit einer Maßnahme nach § 96 Absatz 1 Nummer 4 oder Absatz 2 Nummer 4 bleibt durch eine anderweitige Ahndung unberührt.
 
 ## Erster Unterabschnitt: Allgemeine Verfahrensregeln
 
@@ -1697,6 +1809,8 @@ Das berufsgerichtliche Verfahren wird dadurch eingeleitet, daß die Staatsanwalt
 1. eine Pflichtverletzung nach § 95 Absatz 1 bis 3 festgestellt, das berufsgerichtliche Verfahren aber nicht eingeleitet wird, oder
 
 2. offengelassen wird, ob eine Pflichtverletzung nach § 95 Absatz 1 bis 3 vorliegt.
+
+Der Antrag ist binnen eines Monats nach der Bekanntmachung der Entschließung der Staatsanwaltschaft zu stellen.
 
 (3) Auf das Verfahren vor dem Oberlandesgericht ist § 173 Abs. 1 und 3 der Strafprozeßordnung entsprechend anzuwenden. Das Oberlandesgericht entscheidet durch Beschluß, ob eine Pflichtverletzung nach § 95 Absatz 1 bis 3 des Mitglieds der Patentanwaltskammer festzustellen ist. Der Beschluß ist mit Gründen zu versehen. Erachtet das Oberlandesgericht das Mitglied einer berufsgerichtlich zu ahnenden Pflichtverletzung für hinreichend verdächtig, so beschließt es die Einleitung des berufsgerichtlichen Verfahrens. Die Durchführung dieses Beschlusses obliegt der Staatsanwaltschaft.
 
@@ -1926,11 +2040,23 @@ Das Berufs- oder Vertretungsverbot tritt außer Kraft,
 
 (1) Eintragungen in den über das Mitglied der Patentanwaltskammer geführten Akten über die in den Sätzen 4 und 5 genannten Maßnahmen und Entscheidungen sind nach Ablauf der in den Sätzen 4 und 5 bestimmten Fristen zu tilgen. Dabei sind die über diese Maßnahmen und Entscheidungen entstandenen Vorgänge aus den Akten zu entfernen und zu vernichten. Die Sätze 1 und 2 gelten sinngemäß, wenn die Akten über das Mitglied der Patentanwaltskammer elektronisch geführt werden. Die Fristen betragen
 
-1. fünf Jahre bei a)Warnungen,b)Rügen,c)Belehrungen,d)Entscheidungen in Verfahren wegen der Verletzung von Berufspflichten nach diesem Gesetz, die nicht zu einer berufsgerichtlichen Maßnahme oder Rüge geführt haben,e)Entscheidungen und nicht Satz 5 unterfallende Maßnahmen in Verfahren wegen Straftaten oder Ordnungswidrigkeiten oder in berufsaufsichtlichen Verfahren anderer Berufe; Warnungen, Rügen, Belehrungen, Entscheidungen in Verfahren wegen der Verletzung von Berufspflichten nach diesem Gesetz, die nicht zu einer berufsgerichtlichen Maßnahme oder Rüge geführt haben, Entscheidungen und nicht Satz 5 unterfallende Maßnahmen in Verfahren wegen Straftaten oder Ordnungswidrigkeiten oder in berufsaufsichtlichen Verfahren anderer Berufe;
+1. fünf Jahre bei
+
+a) Warnungen,
+
+b) Rügen,
+
+c) Belehrungen,
+
+d) Entscheidungen in Verfahren wegen der Verletzung von Berufspflichten nach diesem Gesetz, die nicht zu einer berufsgerichtlichen Maßnahme oder Rüge geführt haben,
+
+e) Entscheidungen und nicht Satz 5 unterfallende Maßnahmen in Verfahren wegen Straftaten oder Ordnungswidrigkeiten oder in berufsaufsichtlichen Verfahren anderer Berufe;
 
 2. zehn Jahre bei Verweisen und Geldbußen;
 
 3. 20 Jahre bei einer Ausschließung aus der Patentanwaltschaft oder bei einer Aberkennung der Befugnis zur Beratung und Vertretung nach § 3, nach der das Mitglied der Patentanwaltskammer erneut zugelassen wurde.
+
+Für Maßnahmen, die in Verfahren wegen Straftaten oder Ordnungswidrigkeiten oder in berufsaufsichtlichen Verfahren anderer Berufe getroffen wurden und bei denen das zugrundeliegende Verhalten zugleich die patentanwaltlichen Berufspflichten verletzt hat, gelten die für die Tilgung der jeweiligen Maßnahmen geltenden Fristen entsprechend.
 
 (2) Die Frist beginnt mit dem Tag, an dem die Maßnahme oder Entscheidung unanfechtbar geworden ist. Im Fall der erneuten Zulassung nach einer Ausschließung aus der Patentanwaltschaft oder einer Aberkennung der Befugnis zur Beratung und Vertretung nach § 3 beginnt die Frist mit dieser Zulassung. Nach Fristablauf kann die Entfernung und Vernichtung nach Absatz 1 Satz 2 bis zum Ende des Kalenderjahres aufgeschoben werden.
 
@@ -2030,6 +2156,8 @@ Auslagen, die weder dem Mitglied der Patentanwaltskammer noch einem Dritten aufe
 
 2. mit einem Angehörigen eines anderen Berufs im Sinne des § 52c Absatz 1 Satz 1, dem ein Tätigwerden bei einer entsprechenden Anwendung des Absatzes 2 in Verbindung mit § 52d Absatz 3 untersagt wäre.
 
+Ein Tätigkeitsverbot nach Satz 1 bleibt bestehen, wenn der nach Absatz 2 ausgeschlossene Patentanwalt die gemeinschaftliche Berufsausübung beendet. Die Sätze 1 und 2 finden keine Anwendung, wenn die betroffenen Personen der Tätigkeit nach umfassender Information in Textform zugestimmt haben und geeignete Vorkehrungen die Verhinderung einer Offenbarung vertraulicher Informationen sicherstellen. Soweit es für die Prüfung eines Tätigkeitsverbots erforderlich ist, dürfen der Verschwiegenheit unterliegende Tatsachen einem Patentanwalt auch ohne Einwilligung der betroffenen Personen offenbart werden.
+
 ### § 156 — Auftreten vor den Gerichten
 
 Einem Patentassessor, der im Geltungsbereich dieses Gesetzes eine Tätigkeit auf dem Gebiet des gewerblichen Rechtsschutzes auf Grund eines ständigen Dienstverhältnisses ausübt, ist in den in § 4 bezeichneten Rechtsstreitigkeiten seines Dienstherrn oder des in § 155 Abs. 1 Nr. 1 oder Nr. 2 genannten Dritten auf Antrag der Partei das Wort zu gestatten.
@@ -2051,6 +2179,8 @@ Einem Patentassessor, der im Geltungsbereich dieses Gesetzes eine Tätigkeit auf
 2. der Vertragsstaaten des Europäischen Wirtschaftsraums und
 
 3. der Schweiz
+
+festlegen, die in Bezug auf die Ausbildung zum Beruf und die Befugnisse des Berufsträgers dem Beruf des Patentanwalts nach diesem Gesetz entsprechen. Das Bundesministerium der Justiz und für Verbraucherschutz kann durch Rechtsverordnung ohne Zustimmung des Bundesrates diejenigen Berufe aus Staaten, die nicht Mitgliedstaaten der Welthandelsorganisation sind, festlegen, die in Bezug auf die Ausbildung zum Beruf und die Befugnisse des Berufsträgers dem Beruf des Patentanwalts nach diesem Gesetz entsprechen und für die außerdem die Gegenseitigkeit verbürgt ist.
 
 (3) Die Befugnis zur Erbringung von patentanwaltlichen Rechtsdienstleistungen nach Absatz 1 erstreckt sich
 
@@ -2077,6 +2207,8 @@ Einem Patentassessor, der im Geltungsbereich dieses Gesetzes eine Tätigkeit auf
 1. sinngemäß der Zweite und Dritte Unterabschnitt des Ersten Abschnitts des Zweiten Teils mit Ausnahme des § 18 Absatz 2 Nummer 1 und Absatz 4 sowie der §§ 19 und 24, der Zweite Abschnitt des Zweiten Teils, der Dritte Teil mit Ausnahme des § 52j Absatz 3, der Vierte Teil, der Dritte Abschnitt des Fünften Teils, der Sechste, der Siebente, der Achte und der Elfte Teil und
 
 2. die auf Grund des § 29 Absatz 5 erlassene Rechtsverordnung.
+
+Für die Berufshaftpflichtversicherung gilt § 21 Absatz 2 Satz 1 des Gesetzes über die Tätigkeit europäischer Patentanwälte in Deutschland entsprechend. Vorläufige Berufs- oder Vertretungsverbote nach § 132 sind für den Geltungsbereich dieses Gesetzes auszusprechen. An die Stelle der Ausschließung aus der Patentanwaltschaft (§ 96 Absatz 1 Nummer 4) tritt das Verbot, im Geltungsbereich dieses Gesetzes fremde patentanwaltliche Angelegenheiten zu besorgen; mit der Rechtskraft dieser Entscheidung verliert der Verurteilte die Mitgliedschaft in der Patentanwaltskammer.
 
 (4) Der niedergelassene ausländische Patentanwalt hat die Berufsbezeichnung nach dem Recht des Herkunftsstaats zu führen. Er hat bei der Führung seiner Berufsbezeichnung den Herkunftsstaat in deutscher Sprache anzugeben. Wurde er als Syndikuspatentanwalt in die Patentanwaltskammer aufgenommen, so hat er seiner Berufsbezeichnung zudem die Bezeichnung „(Syndikus)“ nachzustellen. Der niedergelassene ausländische Patentanwalt ist berechtigt, im beruflichen Verkehr zugleich die Bezeichnung „Mitglied der Patentanwaltskammer“ zu verwenden.
 
@@ -2138,11 +2270,19 @@ Patentanwälte und Patentassessoren, die am 3. Oktober 1990 in die beim Patentam
 
 3. nicht schon nach Absatz 1 als zugelassen gelten,
 
+müssen bis zum 1. November 2022 eine Zulassung beantragen. Ihnen stehen bis zur Entscheidung der Patentanwaltskammer über den Antrag auf Zulassung die Befugnisse nach § 52k zu.
+
 ### § 163 — Übergangsvorschrift zu aufsichtsrechtlichen Verfahren bei Wegfall der doppelten Kammermitgliedschaft
+
+Die Zuständigkeit für am 1. Januar 2025 anhängige aufsichtsrechtliche Verfahren gegen ein Mitglied eines Geschäftsführungs- oder Aufsichtsorgans einer patentanwaltlichen Berufsausübungsgesellschaft, das auch Mitglied einer Rechtsanwaltskammer oder einer Steuerberaterkammer ist, geht am 1. Januar 2025 auf diejenige Stelle über, der von diesem Tag an nach der Rechtsanwaltsordnung oder dem Steuerberatungsgesetz die Zuständigkeit für das Verfahren zukommt.
 
 > § 163 Kursivdruck: Müsste richtig "Bundesrechtsanwaltsordnung" lauten
 
-### Anlage 1 — (zu § 52a Absatz 4 Satz 1)
+### Anlage 1 — (zu § 52a Absatz 4 Satz 1) Verhältnismäßigkeitsprüfung vor Erlass neuer Berufsreglementierungen
+
+(Fundstelle: BGBl. 2024 I Nr. 12, S. 4 – 6)
+
+I. Begriffsbestimmungen
 
 Im Rahmen dieser Anlage bezeichnen die Begriffe
 
@@ -2154,20 +2294,259 @@ Im Rahmen dieser Anlage bezeichnen die Begriffe
 
 4. „vorbehaltene Tätigkeit“ eine Form der Reglementierung eines Berufs, bei der der Zugang zu einer beruflichen Tätigkeit oder einer Gruppe von beruflichen Tätigkeiten auf Grund von Rechts- oder Verwaltungsvorschriften unmittelbar oder mittelbar Angehörigen eines reglementierten Berufs vorbehalten wird, die eine bestimmte Berufsqualifikation besitzen, und zwar auch dann, wenn diese Tätigkeit mit anderen reglementierten Berufen geteilt wird.
 
+II. Zu prüfende Kriterien
+
 Eine Vorschrift im Sinne des § 52a Absatz 3 Satz 2
 
 1. darf weder eine direkte noch eine indirekte Diskriminierung auf Grund der Staatsangehörigkeit oder des Wohnsitzes darstellen;
 
-2. muss durch zwingende Ziele des Allgemeininteresses objektiv gerechtfertigt sein; während Gründe, die rein wirtschaftlicher oder verwaltungstechnischer Natur sind, hierbei ausscheiden, kommen insbesondere in Betracht a)die öffentliche Sicherheit und Ordnung,b)die öffentliche Gesundheit,c)die geordnete Rechtspflege,d)der Schutz der Verbraucher und der sonstigen Dienstleistungsempfänger,e)der Schutz der Arbeitnehmer,f)die Lauterkeit des Handelsverkehrs,g)die Betrugsbekämpfung,h)die Verhinderung von Steuerhinterziehung und Steuervermeidung einschließlich der wirksamen Steueraufsicht,i)der Schutz des geistigen Eigentums,j)der Umweltschutz,k)die Sozialpolitik einschließlich des finanziellen Gleichgewichts der sozialen Sicherungssysteme undl)die Kulturpolitik einschließlich des Schutzes des Kulturerbes; die öffentliche Sicherheit und Ordnung, die öffentliche Gesundheit, die geordnete Rechtspflege, der Schutz der Verbraucher und der sonstigen Dienstleistungsempfänger, der Schutz der Arbeitnehmer, die Lauterkeit des Handelsverkehrs, die Betrugsbekämpfung, die Verhinderung von Steuerhinterziehung und Steuervermeidung einschließlich der wirksamen Steueraufsicht, der Schutz des geistigen Eigentums, der Umweltschutz, die Sozialpolitik einschließlich des finanziellen Gleichgewichts der sozialen Sicherungssysteme und die Kulturpolitik einschließlich des Schutzes des Kulturerbes;
+2. muss durch zwingende Ziele des Allgemeininteresses objektiv gerechtfertigt sein; während Gründe, die rein wirtschaftlicher oder verwaltungstechnischer Natur sind, hierbei ausscheiden, kommen insbesondere in Betracht
 
-3. muss zur Erreichung des angestrebten Ziels des Allgemeininteresses geeignet sein und darf nicht über das zur Erreichung dieses Ziels erforderliche Maß hinausgehen; hierbei sind zu berücksichtigen a)die Eigenarten der mit dem angestrebten Ziel verbundenen Risiken, insbesondere der Risiken für Verbraucher und sonstige Dienstleistungsempfänger, für Berufsangehörige und für Dritte;b)die Eignung bereits bestehender spezifischer oder allgemeiner Regelungen, etwa solcher des Verbraucherschutzes, das angestrebte Ziel zu erreichen;c)die Eignung der Vorschrift, das angestrebte Ziel angemessen, kohärent und systematisch zu erreichen, wobei insbesondere zu beachten ist, wie solchen Risiken entgegengewirkt werden soll, die bei vergleichbaren Tätigkeiten in ähnlicher Weise identifiziert wurden;d)die Auswirkungen auf den freien Personen- und Dienstleistungsverkehr innerhalb der Europäischen Union, den anderen Vertragsstaaten des Europäischen Wirtschaftsraums und der Schweiz;e)die Auswirkungen auf die Wahlmöglichkeiten der Verbraucher;f)die Auswirkungen auf die Qualität der bereitgestellten Dienstleistungen;g)die Möglichkeit, das angestrebte Ziel mit milderen Mitteln zu erreichen; hierbei ist in dem Fall, in dem die Vorschrift nur durch den Verbraucherschutz gerechtfertigt ist und sich die identifizierten Risiken auf das Verhältnis zwischen den Berufsangehörigen und den Verbrauchern beschränken und sich deshalb nicht negativ auf Dritte auswirken, insbesondere zu prüfen, ob mildere Mittel in Betracht kommen, als eine Tätigkeit einem reglementierten Beruf vorzubehalten;h)die positiven oder negativen Auswirkungen der Vorschrift, wenn sie mit anderen Vorschriften kombiniert wird, die den Zugang zu reglementierten Berufen oder deren Ausübung beschränken; hierbei ist insbesondere zu prüfen, wie die Vorschrift in der Kombination mit anderen Anforderungen zur Erreichung desselben im Allgemeininteresse liegenden Ziels beiträgt und ob sie hierfür notwendig ist; dies gilt insbesondere für folgende Anforderungen: aa)Tätigkeitsvorbehalte, geschützte Berufsbezeichnungen und sonstige Formen der Reglementierung im Sinne des Artikels 3 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG;bb)Verpflichtungen zur kontinuierlichen beruflichen Weiterbildung;cc)Vorgaben zur Berufsorganisation, zu Standesregeln und zur Aufsicht;dd)Pflichtmitgliedschaften in einer Berufsorganisation sowie Registrierungs- und Genehmigungsregelungen, und zwar insbesondere dann, wenn diese den Besitz einer bestimmten Berufsqualifikation implizieren;ee)quantitative Beschränkungen, insbesondere Anforderungen, die die Zahl der Zulassungen zur Ausübung eines Berufs begrenzen oder eine Mindest- oder Höchstzahl derjenigen Arbeitnehmer, Geschäftsführer oder Vertreter festsetzen, die bestimmte Berufsqualifikationen besitzen müssen oder dürfen;ff)Anforderungen an bestimmte Rechtsformen, an Beteiligungsstrukturen oder an die Geschäftsleitung eines Unternehmens, soweit diese Anforderungen unmittelbar mit der Ausübung des reglementierten Berufs zusammenhängen;gg)geografische Beschränkungen, einschließlich solcher Bestimmungen, die den Beruf in einigen Teilen der Bundesrepublik Deutschland in anderer Weise reglementieren als in anderen Teilen;hh)Anforderungen, die die gemeinschaftliche oder partnerschaftliche Ausübung eines reglementierten Berufs beschränken;ii)Unvereinbarkeitsregeln;jj)Anforderungen an den Versicherungsschutz oder andere Mittel des persönlichen oder kollektiven Schutzes in Bezug auf die Berufshaftpflicht;kk)Anforderungen an Sprachkenntnisse, die für die Ausübung des Berufs erforderlich sind;ll)Festlegungen zu Mindest- oder Höchstpreisen;mm)Anforderungen an die Werbung;i)die folgenden Kriterien, sofern sie für die Art oder den Inhalt der neuen oder geänderten Vorschrift relevant sind: aa)der Zusammenhang zwischen dem Umfang der von einem reglementierten Beruf erfassten oder ihm vorbehaltenen Tätigkeiten und der erforderlichen Berufsqualifikation;bb)der Zusammenhang zwischen der Komplexität der betroffenen Aufgaben und der Notwendigkeit einer bestimmten Berufsqualifikation der sie wahrnehmenden Personen, insbesondere in Bezug auf das Niveau, die Eigenart und die Dauer der erforderlichen Ausbildung oder Erfahrung;cc)die Möglichkeit, die berufliche Qualifikation auf alternativen Wegen zu erlangen;dd)die Eignung der einem bestimmten Beruf vorbehaltenen Tätigkeiten, mit anderen Berufen geteilt zu werden;ee)der Grad an Autonomie bei der Ausübung eines reglementierten Berufs und die Auswirkungen von Organisations- und Überwachungsmodalitäten auf die Erreichung des angestrebten Ziels, insbesondere wenn die mit dem Beruf zusammenhängenden Tätigkeiten unter der Kontrolle und Verantwortung einer ordnungsgemäß qualifizierten Fachkraft stehen;ff)die wissenschaftlichen und technologischen Entwicklungen, die die Informationsasymmetrie zwischen Berufsangehörigen und Verbrauchern verringern oder verstärken können; die Eigenarten der mit dem angestrebten Ziel verbundenen Risiken, insbesondere der Risiken für Verbraucher und sonstige Dienstleistungsempfänger, für Berufsangehörige und für Dritte; die Eignung bereits bestehender spezifischer oder allgemeiner Regelungen, etwa solcher des Verbraucherschutzes, das angestrebte Ziel zu erreichen; die Eignung der Vorschrift, das angestrebte Ziel angemessen, kohärent und systematisch zu erreichen, wobei insbesondere zu beachten ist, wie solchen Risiken entgegengewirkt werden soll, die bei vergleichbaren Tätigkeiten in ähnlicher Weise identifiziert wurden; die Auswirkungen auf den freien Personen- und Dienstleistungsverkehr innerhalb der Europäischen Union, den anderen Vertragsstaaten des Europäischen Wirtschaftsraums und der Schweiz; die Auswirkungen auf die Wahlmöglichkeiten der Verbraucher; die Auswirkungen auf die Qualität der bereitgestellten Dienstleistungen; die Möglichkeit, das angestrebte Ziel mit milderen Mitteln zu erreichen; hierbei ist in dem Fall, in dem die Vorschrift nur durch den Verbraucherschutz gerechtfertigt ist und sich die identifizierten Risiken auf das Verhältnis zwischen den Berufsangehörigen und den Verbrauchern beschränken und sich deshalb nicht negativ auf Dritte auswirken, insbesondere zu prüfen, ob mildere Mittel in Betracht kommen, als eine Tätigkeit einem reglementierten Beruf vorzubehalten; die positiven oder negativen Auswirkungen der Vorschrift, wenn sie mit anderen Vorschriften kombiniert wird, die den Zugang zu reglementierten Berufen oder deren Ausübung beschränken; hierbei ist insbesondere zu prüfen, wie die Vorschrift in der Kombination mit anderen Anforderungen zur Erreichung desselben im Allgemeininteresse liegenden Ziels beiträgt und ob sie hierfür notwendig ist; dies gilt insbesondere für folgende Anforderungen: aa)Tätigkeitsvorbehalte, geschützte Berufsbezeichnungen und sonstige Formen der Reglementierung im Sinne des Artikels 3 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG;bb)Verpflichtungen zur kontinuierlichen beruflichen Weiterbildung;cc)Vorgaben zur Berufsorganisation, zu Standesregeln und zur Aufsicht;dd)Pflichtmitgliedschaften in einer Berufsorganisation sowie Registrierungs- und Genehmigungsregelungen, und zwar insbesondere dann, wenn diese den Besitz einer bestimmten Berufsqualifikation implizieren;ee)quantitative Beschränkungen, insbesondere Anforderungen, die die Zahl der Zulassungen zur Ausübung eines Berufs begrenzen oder eine Mindest- oder Höchstzahl derjenigen Arbeitnehmer, Geschäftsführer oder Vertreter festsetzen, die bestimmte Berufsqualifikationen besitzen müssen oder dürfen;ff)Anforderungen an bestimmte Rechtsformen, an Beteiligungsstrukturen oder an die Geschäftsleitung eines Unternehmens, soweit diese Anforderungen unmittelbar mit der Ausübung des reglementierten Berufs zusammenhängen;gg)geografische Beschränkungen, einschließlich solcher Bestimmungen, die den Beruf in einigen Teilen der Bundesrepublik Deutschland in anderer Weise reglementieren als in anderen Teilen;hh)Anforderungen, die die gemeinschaftliche oder partnerschaftliche Ausübung eines reglementierten Berufs beschränken;ii)Unvereinbarkeitsregeln;jj)Anforderungen an den Versicherungsschutz oder andere Mittel des persönlichen oder kollektiven Schutzes in Bezug auf die Berufshaftpflicht;kk)Anforderungen an Sprachkenntnisse, die für die Ausübung des Berufs erforderlich sind;ll)Festlegungen zu Mindest- oder Höchstpreisen;mm)Anforderungen an die Werbung; Tätigkeitsvorbehalte, geschützte Berufsbezeichnungen und sonstige Formen der Reglementierung im Sinne des Artikels 3 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG; Verpflichtungen zur kontinuierlichen beruflichen Weiterbildung; Vorgaben zur Berufsorganisation, zu Standesregeln und zur Aufsicht; Pflichtmitgliedschaften in einer Berufsorganisation sowie Registrierungs- und Genehmigungsregelungen, und zwar insbesondere dann, wenn diese den Besitz einer bestimmten Berufsqualifikation implizieren; quantitative Beschränkungen, insbesondere Anforderungen, die die Zahl der Zulassungen zur Ausübung eines Berufs begrenzen oder eine Mindest- oder Höchstzahl derjenigen Arbeitnehmer, Geschäftsführer oder Vertreter festsetzen, die bestimmte Berufsqualifikationen besitzen müssen oder dürfen; Anforderungen an bestimmte Rechtsformen, an Beteiligungsstrukturen oder an die Geschäftsleitung eines Unternehmens, soweit diese Anforderungen unmittelbar mit der Ausübung des reglementierten Berufs zusammenhängen; geografische Beschränkungen, einschließlich solcher Bestimmungen, die den Beruf in einigen Teilen der Bundesrepublik Deutschland in anderer Weise reglementieren als in anderen Teilen; Anforderungen, die die gemeinschaftliche oder partnerschaftliche Ausübung eines reglementierten Berufs beschränken; Unvereinbarkeitsregeln; Anforderungen an den Versicherungsschutz oder andere Mittel des persönlichen oder kollektiven Schutzes in Bezug auf die Berufshaftpflicht; Anforderungen an Sprachkenntnisse, die für die Ausübung des Berufs erforderlich sind; Festlegungen zu Mindest- oder Höchstpreisen; Anforderungen an die Werbung; die folgenden Kriterien, sofern sie für die Art oder den Inhalt der neuen oder geänderten Vorschrift relevant sind: aa)der Zusammenhang zwischen dem Umfang der von einem reglementierten Beruf erfassten oder ihm vorbehaltenen Tätigkeiten und der erforderlichen Berufsqualifikation;bb)der Zusammenhang zwischen der Komplexität der betroffenen Aufgaben und der Notwendigkeit einer bestimmten Berufsqualifikation der sie wahrnehmenden Personen, insbesondere in Bezug auf das Niveau, die Eigenart und die Dauer der erforderlichen Ausbildung oder Erfahrung;cc)die Möglichkeit, die berufliche Qualifikation auf alternativen Wegen zu erlangen;dd)die Eignung der einem bestimmten Beruf vorbehaltenen Tätigkeiten, mit anderen Berufen geteilt zu werden;ee)der Grad an Autonomie bei der Ausübung eines reglementierten Berufs und die Auswirkungen von Organisations- und Überwachungsmodalitäten auf die Erreichung des angestrebten Ziels, insbesondere wenn die mit dem Beruf zusammenhängenden Tätigkeiten unter der Kontrolle und Verantwortung einer ordnungsgemäß qualifizierten Fachkraft stehen;ff)die wissenschaftlichen und technologischen Entwicklungen, die die Informationsasymmetrie zwischen Berufsangehörigen und Verbrauchern verringern oder verstärken können; der Zusammenhang zwischen dem Umfang der von einem reglementierten Beruf erfassten oder ihm vorbehaltenen Tätigkeiten und der erforderlichen Berufsqualifikation; der Zusammenhang zwischen der Komplexität der betroffenen Aufgaben und der Notwendigkeit einer bestimmten Berufsqualifikation der sie wahrnehmenden Personen, insbesondere in Bezug auf das Niveau, die Eigenart und die Dauer der erforderlichen Ausbildung oder Erfahrung; die Möglichkeit, die berufliche Qualifikation auf alternativen Wegen zu erlangen; die Eignung der einem bestimmten Beruf vorbehaltenen Tätigkeiten, mit anderen Berufen geteilt zu werden; der Grad an Autonomie bei der Ausübung eines reglementierten Berufs und die Auswirkungen von Organisations- und Überwachungsmodalitäten auf die Erreichung des angestrebten Ziels, insbesondere wenn die mit dem Beruf zusammenhängenden Tätigkeiten unter der Kontrolle und Verantwortung einer ordnungsgemäß qualifizierten Fachkraft stehen; die wissenschaftlichen und technologischen Entwicklungen, die die Informationsasymmetrie zwischen Berufsangehörigen und Verbrauchern verringern oder verstärken können;
+a) die öffentliche Sicherheit und Ordnung,
 
-4. muss, soweit sie spezifische Anforderungen im Zusammenhang mit der vorübergehenden oder gelegentlichen Erbringung von Dienstleistungen gemäß Titel II der Richtlinie 2005/36/EG enthält, insbesondere auch im Hinblick auf diese Anforderungen verhältnismäßig sein, es sei denn, dass es sich um Maßnahmen handelt, durch die die Einhaltung geltender Arbeits- und Beschäftigungsbedingungen gewährleistet werden soll und die im Einklang mit dem Recht der Europäischen Union angewendet werden; die Verhältnismäßigkeitsprüfung umfasst vor allem a)automatische vorübergehende Eintragungen oder Pro-forma-Mitgliedschaften bei einer Berufsorganisation im Sinne des Artikels 6 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG;b)vorherige Meldungen im Sinne des Artikels 7 Absatz 1 der Richtlinie 2005/36/EG, erforderliche Dokumente im Sinne des Artikels 7 Absatz 2 der Richtlinie 2005/36/EG und sonstige gleichwertige Anforderungen;c)Gebühren und Entgelte, die vom Dienstleistungserbringer für Verwaltungsverfahren im Zusammenhang mit dem Zugang zu einem reglementierten Beruf oder dessen Ausübung gefordert werden. automatische vorübergehende Eintragungen oder Pro-forma-Mitgliedschaften bei einer Berufsorganisation im Sinne des Artikels 6 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG; vorherige Meldungen im Sinne des Artikels 7 Absatz 1 der Richtlinie 2005/36/EG, erforderliche Dokumente im Sinne des Artikels 7 Absatz 2 der Richtlinie 2005/36/EG und sonstige gleichwertige Anforderungen; Gebühren und Entgelte, die vom Dienstleistungserbringer für Verwaltungsverfahren im Zusammenhang mit dem Zugang zu einem reglementierten Beruf oder dessen Ausübung gefordert werden.
+b) die öffentliche Gesundheit,
 
-### Anlage 2 — (zu § 146 Satz 1 und § 148 Satz 1)
+c) die geordnete Rechtspflege,
 
-(1) Im berufsgerichtlichen Verfahren bemessen sich die Gerichtsgebühren vorbehaltlich des Absatzes 2 für alle Rechtszüge nach der rechtskräftig verhängten Maßnahme.
+d) der Schutz der Verbraucher und der sonstigen Dienstleistungsempfänger,
 
-(2) Wird ein Rechtsmittel oder ein Antrag auf berufsgerichtliche Entscheidung nur teilweise verworfen oder zurückgewiesen, so hat das Gericht die Gebühr zu ermäßigen, soweit es unbillig wäre, das Mitglied der Patentanwaltskammer damit zu belasten.
+e) der Schutz der Arbeitnehmer,
 
-(3) Im Verfahren nach Wiederaufnahme werden die gleichen Gebühren wie für das wiederaufgenommene Verfahren erhoben. Wird jedoch nach Anordnung der Wiederaufnahme des Verfahrens das frühere Urteil aufgehoben, gilt für die Gebührenerhebung jeder Rechtszug des neuen Verfahrens mit dem jeweiligen Rechtszug des früheren Verfahrens zusammen als ein Rechtszug. Gebühren werden auch für Rechtszüge erhoben, die nur im früheren Verfahren stattgefunden haben.
+f) die Lauterkeit des Handelsverkehrs,
+
+g) die Betrugsbekämpfung,
+
+h) die Verhinderung von Steuerhinterziehung und Steuervermeidung einschließlich der wirksamen Steueraufsicht,
+
+i) der Schutz des geistigen Eigentums,
+
+j) der Umweltschutz,
+
+k) die Sozialpolitik einschließlich des finanziellen Gleichgewichts der sozialen Sicherungssysteme und
+
+l) die Kulturpolitik einschließlich des Schutzes des Kulturerbes;
+
+3. muss zur Erreichung des angestrebten Ziels des Allgemeininteresses geeignet sein und darf nicht über das zur Erreichung dieses Ziels erforderliche Maß hinausgehen; hierbei sind zu berücksichtigen
+
+a) die Eigenarten der mit dem angestrebten Ziel verbundenen Risiken, insbesondere der Risiken für Verbraucher und sonstige Dienstleistungsempfänger, für Berufsangehörige und für Dritte;
+
+b) die Eignung bereits bestehender spezifischer oder allgemeiner Regelungen, etwa solcher des Verbraucherschutzes, das angestrebte Ziel zu erreichen;
+
+c) die Eignung der Vorschrift, das angestrebte Ziel angemessen, kohärent und systematisch zu erreichen, wobei insbesondere zu beachten ist, wie solchen Risiken entgegengewirkt werden soll, die bei vergleichbaren Tätigkeiten in ähnlicher Weise identifiziert wurden;
+
+d) die Auswirkungen auf den freien Personen- und Dienstleistungsverkehr innerhalb der Europäischen Union, den anderen Vertragsstaaten des Europäischen Wirtschaftsraums und der Schweiz;
+
+e) die Auswirkungen auf die Wahlmöglichkeiten der Verbraucher;
+
+f) die Auswirkungen auf die Qualität der bereitgestellten Dienstleistungen;
+
+g) die Möglichkeit, das angestrebte Ziel mit milderen Mitteln zu erreichen; hierbei ist in dem Fall, in dem die Vorschrift nur durch den Verbraucherschutz gerechtfertigt ist und sich die identifizierten Risiken auf das Verhältnis zwischen den Berufsangehörigen und den Verbrauchern beschränken und sich deshalb nicht negativ auf Dritte auswirken, insbesondere zu prüfen, ob mildere Mittel in Betracht kommen, als eine Tätigkeit einem reglementierten Beruf vorzubehalten;
+
+h) die positiven oder negativen Auswirkungen der Vorschrift, wenn sie mit anderen Vorschriften kombiniert wird, die den Zugang zu reglementierten Berufen oder deren Ausübung beschränken; hierbei ist insbesondere zu prüfen, wie die Vorschrift in der Kombination mit anderen Anforderungen zur Erreichung desselben im Allgemeininteresse liegenden Ziels beiträgt und ob sie hierfür notwendig ist; dies gilt insbesondere für folgende Anforderungen:
+
+aa) Tätigkeitsvorbehalte, geschützte Berufsbezeichnungen und sonstige Formen der Reglementierung im Sinne des Artikels 3 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG;
+
+bb) Verpflichtungen zur kontinuierlichen beruflichen Weiterbildung;
+
+cc) Vorgaben zur Berufsorganisation, zu Standesregeln und zur Aufsicht;
+
+dd) Pflichtmitgliedschaften in einer Berufsorganisation sowie Registrierungs- und Genehmigungsregelungen, und zwar insbesondere dann, wenn diese den Besitz einer bestimmten Berufsqualifikation implizieren;
+
+ee) quantitative Beschränkungen, insbesondere Anforderungen, die die Zahl der Zulassungen zur Ausübung eines Berufs begrenzen oder eine Mindest- oder Höchstzahl derjenigen Arbeitnehmer, Geschäftsführer oder Vertreter festsetzen, die bestimmte Berufsqualifikationen besitzen müssen oder dürfen;
+
+ff) Anforderungen an bestimmte Rechtsformen, an Beteiligungsstrukturen oder an die Geschäftsleitung eines Unternehmens, soweit diese Anforderungen unmittelbar mit der Ausübung des reglementierten Berufs zusammenhängen;
+
+gg) geografische Beschränkungen, einschließlich solcher Bestimmungen, die den Beruf in einigen Teilen der Bundesrepublik Deutschland in anderer Weise reglementieren als in anderen Teilen;
+
+hh) Anforderungen, die die gemeinschaftliche oder partnerschaftliche Ausübung eines reglementierten Berufs beschränken;
+
+ii) Unvereinbarkeitsregeln;
+
+jj) Anforderungen an den Versicherungsschutz oder andere Mittel des persönlichen oder kollektiven Schutzes in Bezug auf die Berufshaftpflicht;
+
+kk) Anforderungen an Sprachkenntnisse, die für die Ausübung des Berufs erforderlich sind;
+
+ll) Festlegungen zu Mindest- oder Höchstpreisen;
+
+mm) Anforderungen an die Werbung;
+
+i) die folgenden Kriterien, sofern sie für die Art oder den Inhalt der neuen oder geänderten Vorschrift relevant sind:
+
+aa) der Zusammenhang zwischen dem Umfang der von einem reglementierten Beruf erfassten oder ihm vorbehaltenen Tätigkeiten und der erforderlichen Berufsqualifikation;
+
+bb) der Zusammenhang zwischen der Komplexität der betroffenen Aufgaben und der Notwendigkeit einer bestimmten Berufsqualifikation der sie wahrnehmenden Personen, insbesondere in Bezug auf das Niveau, die Eigenart und die Dauer der erforderlichen Ausbildung oder Erfahrung;
+
+cc) die Möglichkeit, die berufliche Qualifikation auf alternativen Wegen zu erlangen;
+
+dd) die Eignung der einem bestimmten Beruf vorbehaltenen Tätigkeiten, mit anderen Berufen geteilt zu werden;
+
+ee) der Grad an Autonomie bei der Ausübung eines reglementierten Berufs und die Auswirkungen von Organisations- und Überwachungsmodalitäten auf die Erreichung des angestrebten Ziels, insbesondere wenn die mit dem Beruf zusammenhängenden Tätigkeiten unter der Kontrolle und Verantwortung einer ordnungsgemäß qualifizierten Fachkraft stehen;
+
+ff) die wissenschaftlichen und technologischen Entwicklungen, die die Informationsasymmetrie zwischen Berufsangehörigen und Verbrauchern verringern oder verstärken können;
+
+4. muss, soweit sie spezifische Anforderungen im Zusammenhang mit der vorübergehenden oder gelegentlichen Erbringung von Dienstleistungen gemäß Titel II der Richtlinie 2005/36/EG enthält, insbesondere auch im Hinblick auf diese Anforderungen verhältnismäßig sein, es sei denn, dass es sich um Maßnahmen handelt, durch die die Einhaltung geltender Arbeits- und Beschäftigungsbedingungen gewährleistet werden soll und die im Einklang mit dem Recht der Europäischen Union angewendet werden; die Verhältnismäßigkeitsprüfung umfasst vor allem
+
+a) automatische vorübergehende Eintragungen oder Pro-forma-Mitgliedschaften bei einer Berufsorganisation im Sinne des Artikels 6 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG;
+
+b) vorherige Meldungen im Sinne des Artikels 7 Absatz 1 der Richtlinie 2005/36/EG, erforderliche Dokumente im Sinne des Artikels 7 Absatz 2 der Richtlinie 2005/36/EG und sonstige gleichwertige Anforderungen;
+
+c) Gebühren und Entgelte, die vom Dienstleistungserbringer für Verwaltungsverfahren im Zusammenhang mit dem Zugang zu einem reglementierten Beruf oder dessen Ausübung gefordert werden.
+
+### Anlage 2 — (zu § 146 Satz 1 und § 148 Satz 1) Gebührenverzeichnis
+
+(Fundstelle: BGBl. I 2006, 3430 - 3432; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| Gebührenverzeichnis Gliederung |  |
+| --- | --- |
+| Teil 1 | Berufsgerichtliches Verfahren |
+| Abschnitt 1 Verfahren vor dem Landgericht |  |
+| Unterabschnitt 1 | Berufsgerichtliches Verfahren erster Instanz |
+| Unterabschnitt 2 | Antrag auf gerichtliche Entscheidung über die Androhung oder die Festsetzung eines Zwangsgelds oder über die Rüge |
+| Abschnitt 2 Verfahren vor dem Oberlandesgericht |  |
+| Unterabschnitt 1 | Berufung |
+| Unterabschnitt 2 | Beschwerde |
+| Abschnitt 3 Verfahren vor dem Bundesgerichtshof |  |
+| Unterabschnitt 1 | Revision |
+| Unterabschnitt 2 | Beschwerde |
+| Abschnitt 4 Rüge wegen Verletzung des Anspruchs auf rechtliches Gehör |  |
+| Teil 2 | Gerichtliche Verfahren in verwaltungsrechtlichen Patentanwaltssachen |
+| Abschnitt 1 | Erster Rechtszug |
+| Unterabschnitt 1 | Oberlandesgericht |
+| Unterabschnitt 2 | Bundesgerichtshof |
+| Abschnitt 2 | Zulassung und Durchführung der Berufung |
+| Abschnitt 3 | Vorläufiger Rechtsschutz |
+| Unterabschnitt 1 | Oberlandesgericht |
+| Unterabschnitt 2 | Bundesgerichtshof als Rechtsmittelinstanz in der Hauptsache |
+| Unterabschnitt 3 | Bundesgerichtshof |
+| Abschnitt 4 | Rüge wegen Verletzung des Anspruchs auf rechtliches Gehör |
+
+Teil 1 Berufsgerichtliches Verfahren
+
+| Nr. | Gebührentatbestand | Gebührenbetrag oder Satz der jeweiligen Gebühr 1110 und 1111 |
+| --- | --- | --- |
+| Vorbemerkung 1: |  |  |
+| (1) Im berufsgerichtlichen Verfahren bemessen sich die Gerichtsgebühren vorbehaltlich des Absatzes 2 für alle Rechtszüge nach der rechtskräftig verhängten Maßnahme. (2) Wird ein Rechtsmittel oder ein Antrag auf berufsgerichtliche Entscheidung nur teilweise verworfen oder zurückgewiesen, so hat das Gericht die Gebühr zu ermäßigen, soweit es unbillig wäre, das Mitglied der Patentanwaltskammer damit zu belasten. (3) Im Verfahren nach Wiederaufnahme werden die gleichen Gebühren wie für das wiederaufgenommene Verfahren erhoben. Wird jedoch nach Anordnung der Wiederaufnahme des Verfahrens das frühere Urteil aufgehoben, gilt für die Gebührenerhebung jeder Rechtszug des neuen Verfahrens mit dem jeweiligen Rechtszug des früheren Verfahrens zusammen als ein Rechtszug. Gebühren werden auch für Rechtszüge erhoben, die nur im früheren Verfahren stattgefunden haben. |  |  |
+| Abschnitt 1 |  |  |
+| Verfahren vor dem Landgericht |  |  |
+| Unterabschnitt 1 |  |  |
+| Berufsgerichtliches Verfahren erster Instanz |  |  |
+| 1110 | Verfahren mit Urteil bei Verhängung einer oder mehrerer der folgenden Maßnahmen: |  |
+| 1. einer Warnung, |  |  |
+| 2. eines Verweises, |  |  |
+| 3. einer Geldbuße | 240,00 EUR |  |
+| 1111 | Verfahren mit Urteil bei Ausschließung aus der Patentanwaltschaft oder der Aberkennung der Befugnis zur Beratung und Vertretung nach § 3 | 480,00 EUR |
+| Unterabschnitt 2 |  |  |
+| Antrag auf gerichtliche Entscheidung über die Androhung oder die Festsetzung eines Zwangsgelds oder über die Rüge |  |  |
+| 1120 | Verfahren über den Antrag auf gerichtliche Entscheidung über die Androhung oder die Festsetzung eines Zwangsgelds nach § 50 Abs. 3 PAO: Der Antrag wird verworfen oder zurückgewiesen | 160,00 EUR |
+| 1121 | Verfahren über den Antrag auf gerichtliche Entscheidung über die Rüge nach § 70a Abs. 1 PAO: Der Antrag wird verworfen oder zurückgewiesen | 160,00 EUR |
+| Abschnitt 2 |  |  |
+| Verfahren vor dem Oberlandesgericht |  |  |
+| Unterabschnitt 1 |  |  |
+| Berufung |  |  |
+| 1210 | Berufungsverfahren mit Urteil | 1,5 |
+| 1211 | Erledigung des Berufungsverfahrens ohne Urteil | 0,5 |
+|  | Die Gebühr entfällt bei Zurücknahme der Berufung vor Ablauf der Begründungsfrist. |  |
+| Unterabschnitt 2 |  |  |
+| Beschwerde |  |  |
+| 1220 | Verfahren über Beschwerden im berufsgerichtlichen Verfahren, die nicht nach anderen Vorschriften gebührenfrei sind: Die Beschwerde wird verworfen oder zurückgewiesen | 50,00 EUR |
+| Von dem Mitglied der Patentanwaltskammer wird eine Gebühr nur erhoben, wenn gegen es rechtskräftig eine berufsgerichtliche Maßnahme verhängt worden ist. |  |  |
+| Abschnitt 3 |  |  |
+| Verfahren vor dem Bundesgerichtshof |  |  |
+| Unterabschnitt 1 |  |  |
+| Revision |  |  |
+| 1310 | Revisionsverfahren mit Urteil oder mit Beschluss nach § 98 Abs. 1 Satz 2 PAO i. V. m. § 349 Abs. 2 oder Abs. 4 StPO | 2,0 |
+| 1311 | Erledigung des Revisionsverfahrens ohne Urteil und ohne Beschluss nach § 98 Abs. 1 Satz 2 PAO i. V. m. § 349 Abs. 2 oder Abs. 4 StPO | 1,0 |
+| Die Gebühr entfällt bei Zurücknahme der Revision vor Ablauf der Begründungsfrist. |  |  |
+| Unterabschnitt 2 |  |  |
+| Beschwerde |  |  |
+| 1320 | Verfahren über die Beschwerde gegen die Nichtzulassung der Revision: Die Beschwerde wird verworfen oder zurückgewiesen | 1,0 |
+| 1321 | Verfahren über sonstige Beschwerden im berufsgerichtlichen Verfahren, die nicht nach anderen Vorschriften gebührenfrei sind: Die Beschwerde wird verworfen oder zurückgewiesen | 50,00 EUR |
+| Von dem Mitglied der Patentanwaltskammer wird eine Gebühr nur erhoben, wenn gegen es rechtskräftig eine berufsgerichtliche Maßnahme verhängt worden ist. |  |  |
+| Abschnitt 4 |  |  |
+| Rüge wegen Verletzung des Anspruchs auf rechtliches Gehör |  |  |
+| 1400 | Verfahren über die Rüge wegen Verletzung des Anspruchs auf rechtliches Gehör: Die Rüge wird in vollem Umfang verworfen oder zurückgewiesen | 50,00 EUR |
+
+Teil 2 Gerichtliche Verfahren in verwaltungsrechtlichen Patentanwaltssachen
+
+| Nr. | Gebührentatbestand | Gebührenbetrag oder Satz der Gebühr nach § 34 GKG |  |  |
+| --- | --- | --- | --- | --- |
+| Abschnitt 1 Erster Rechtszug |  |  |  |  |
+| Unterabschnitt 1 Oberlandesgericht |  |  |  |  |
+| 2110 | Verfahren im Allgemeinen | 4,0 |  |  |
+| 2111 | Beendigung des gesamten Verfahrens durch |  |  |  |
+|  | 1. | Zurücknahme der Klage |  |  |
+|  |  | a) | vor dem Schluss der mündlichen Verhandlung, |  |
+|  |  | b) | wenn eine solche nicht stattfindet, vor Ablauf des Tages, an dem das Urteil, der Gerichtsbescheid oder der Beschluss in der Hauptsache der Geschäftsstelle übermittelt wird, |  |
+|  |  | c) | im Fall des § 94b Abs. 1 Satz 1 PAO i. V. m. § 93a Abs. 2 VwGO vor Ablauf der Erklärungsfrist nach § 93a Abs. 2 Satz 1 VwGO, |  |
+|  | 2. | Anerkenntnis- oder Verzichtsurteil, |  |  |
+|  | 3. | gerichtlichen Vergleich oder |  |  |
+|  | 4. | Erledigungserklärungen nach § 94b Abs. 1 Satz 1 PAO i. V. m. § 161 Abs. 2 VwGO, wenn keine Entscheidung über die Kosten ergeht oder die Entscheidung einer zuvor mitgeteilten Einigung der Beteiligten über die Kostentragung oder der Kostenübernahmeerklärung eines Beteiligten folgt, |  |  |
+|  | es sei denn, dass bereits ein anderes als eines der in Nummer 2 genannten Urteile, ein Gerichtsbescheid oder Beschluss in der Hauptsache vorausgegangen ist: Die Gebühr 2110 ermäßigt sich auf | 2,0 |  |  |
+|  | Die Gebühr ermäßigt sich auch, wenn mehrere Ermäßigungstatbestände erfüllt sind. |  |  |  |
+| Unterabschnitt 2 Bundesgerichtshof |  |  |  |  |
+| 2120 | Verfahren im Allgemeinen | 5,0 |  |  |
+| 2121 | Beendigung des gesamten Verfahrens durch |  |  |  |
+|  | 1. | Zurücknahme der Klage |  |  |
+|  |  | a) | vor dem Schluss der mündlichen Verhandlung, |  |
+|  |  | b) | wenn eine solche nicht stattfindet, vor Ablauf des Tages, an dem das Urteil oder der Gerichtsbescheid der Geschäftsstelle übermittelt wird, |  |
+|  |  | c) | im Fall des § 94b Abs. 1 Satz 1 PAO i. V. m. § 93a Abs. 2 VwGO vor Ablauf der Erklärungsfrist nach § 93a Abs. 2 Satz 1 VwGO, |  |
+|  | 2. | Anerkenntnis- oder Verzichtsurteil, |  |  |
+|  | 3. | gerichtlichen Vergleich oder |  |  |
+|  | 4. | Erledigungserklärungen nach § 94b Abs. 1 Satz 1 PAO i. V. m. § 161 Abs. 2 VwGO, wenn keine Entscheidung über die Kosten ergeht oder die Entscheidung einer zuvor mitgeteilten Einigung der Beteiligten über die Kostentragung oder der Kostenübernahmeerklärung eines Beteiligten folgt, |  |  |
+|  | es sei denn, dass bereits ein anderes als eines der in Nummer 2 genannten Urteile, ein Gerichtsbescheid oder Beschluss in der Hauptsache vorausgegangen ist: Die Gebühr 2120 ermäßigt sich auf | 3,0 |  |  |
+|  | Die Gebühr ermäßigt sich auch, wenn mehrere Ermäßigungstatbestände erfüllt sind. |  |  |  |
+| Abschnitt 2 Zulassung und Durchführung der Berufung |  |  |  |  |
+| 2200 | Verfahren über die Zulassung der Berufung: Soweit der Antrag abgelehnt wird | 1,0 |  |  |
+| 2201 | Verfahren über die Zulassung der Berufung: Soweit der Antrag zurückgenommen oder das Verfahren durch anderweitige Erledigung beendet wird | 0,5 |  |  |
+|  | Die Gebühr entsteht nicht, soweit die Berufung zugelassen wird. |  |  |  |
+| 2202 | Verfahren im Allgemeinen | 5,0 |  |  |
+| 2203 | Beendigung des gesamten Verfahrens durch Zurücknahme der Berufung oder der Klage, bevor die Schrift zur Begründung der Berufung bei Gericht eingegangen ist: Die Gebühr 2202 ermäßigt sich auf | 1,0 |  |  |
+|  | Erledigungserklärungen nach § 94b Abs. 1 Satz 1 PAO i. V. m. § 161 Abs. 2 VwGO stehen der Zurücknahme gleich, wenn keine Entscheidung über die Kosten ergeht oder die Entscheidung einer zuvor mitgeteilten Einigung der Beteiligten über die Kostentragung oder der Kostenübernahmeerklärung eines Beteiligten folgt. |  |  |  |
+| 2204 | Beendigung des gesamten Verfahrens, wenn nicht Nummer 2203 erfüllt ist, durch |  |  |  |
+|  | 1. | Zurücknahme der Berufung oder der Klage |  |  |
+|  |  | a) | vor dem Schluss der mündlichen Verhandlung, |  |
+|  |  | b) | wenn eine solche nicht stattfindet, vor Ablauf des Tages, an dem das Urteil oder der Beschluss in der Hauptsache der Geschäftsstelle übermittelt wird, oder |  |
+|  |  | c) | im Fall des § 94b Abs. 1 Satz 1 PAO i. V. m. § 93a Abs. 2 VwGO vor Ablauf der Erklärungsfrist nach § 93a Abs. 2 Satz 1 VwGO, |  |
+|  | 2. | Anerkenntnis- oder Verzichtsurteil, |  |  |
+|  | 3. | gerichtlichen Vergleich oder |  |  |
+|  | 4. | Erledigungserklärungen nach § 94b Abs. 1 Satz 1 PAO i. V. m. § 161 Abs. 2 VwGO, wenn keine Entscheidung über die Kosten ergeht oder die Entscheidung einer zuvor mitgeteilten Einigung der Beteiligten über die Kostentragung oder der Kostenübernahmeerklärung eines Beteiligten folgt, |  |  |
+|  | es sei denn, dass bereits ein anderes als eines der in Nummer 2 genannten Urteile oder ein Beschluss in der Hauptsache vorausgegangen ist: Die Gebühr 2202 ermäßigt sich auf | 3,0 |  |  |
+|  | Die Gebühr ermäßigt sich auch, wenn mehrere Ermäßigungstatbestände erfüllt sind. |  |  |  |
+| Abschnitt 3 Vorläufiger Rechtsschutz |  |  |  |  |
+| Vorbemerkung 2.3: |  |  |  |  |
+| (1) Die Vorschriften dieses Abschnitts gelten für einstweilige Anordnungen und für Verfahren nach § 94b Abs. 1 Satz 1 PAO i. V. m. § 80 Abs. 5 und § 80a Abs. 3 VwGO. |  |  |  |  |
+| (2) Im Verfahren über den Antrag auf Erlass und im Verfahren über den Antrag auf Aufhebung einer einstweiligen Anordnung werden die Gebühren jeweils gesondert erhoben. Mehrere Verfahren nach § 94b Abs. 1 Satz 1 PAO i. V. m. § 80 Abs. 5 und 7 und § 80a Abs. 3 VwGO gelten innerhalb eines Rechtszugs als ein Verfahren. |  |  |  |  |
+| Unterabschnitt 1 Oberlandesgericht |  |  |  |  |
+| 2310 | Verfahren im Allgemeinen | 2,0 |  |  |
+| 2311 | Beendigung des gesamten Verfahrens durch |  |  |  |
+|  | 1. | Zurücknahme des Antrags |  |  |
+|  |  | a) | vor dem Schluss der mündlichen Verhandlung oder, |  |
+|  |  | b) | wenn eine solche nicht stattfindet, vor Ablauf des Tages, an dem der Beschluss der Geschäftsstelle übermittelt wird, |  |
+|  | 2. | gerichtlichen Vergleich oder |  |  |
+|  | 3. | Erledigungserklärungen nach § 94b Abs. 1 Satz 1 PAO i. V. m. § 161 Abs. 2 VwGO, wenn keine Entscheidung über die Kosten ergeht oder die Entscheidung einer zuvor mitgeteilten Einigung der Beteiligten über die Kostentragung oder der Kostenübernahmeerklärung eines Beteiligten folgt, |  |  |
+|  | es sei denn, dass bereits ein Beschluss über den Antrag vorausgegangen ist: Die Gebühr 2310 ermäßigt sich auf | 0,75 |  |  |
+|  | Die Gebühr ermäßigt sich auch, wenn mehrere Ermäßigungstatbestände erfüllt sind. |  |  |  |
+| Unterabschnitt 2 Bundesgerichtshof als Rechtsmittelgericht in der Hauptsache |  |  |  |  |
+| 2320 | Verfahren im Allgemeinen | 1,5 |  |  |
+| 2321 | Beendigung des gesamten Verfahrens durch |  |  |  |
+|  | 1. | Zurücknahme des Antrags |  |  |
+|  |  | a) | vor dem Schluss der mündlichen Verhandlung oder, |  |
+|  |  | b) | wenn eine solche nicht stattfindet, vor Ablauf des Tages, an dem der Beschluss der Geschäftsstelle übermittelt wird, |  |
+|  | 2. | gerichtlichen Vergleich oder |  |  |
+|  | 3. | Erledigungserklärungen nach § 94b Abs. 1 Satz 1 PAO i. V. m. § 161 Abs. 2 VwGO, wenn keine Entscheidung über die Kosten ergeht oder die Entscheidung einer zuvor mitgeteilten Einigung der Beteiligten über die Kostentragung oder der Kostenübernahmeerklärung eines Beteiligten folgt, |  |  |
+|  | es sei denn, dass bereits ein Beschluss über den Antrag vorausgegangen ist: Die Gebühr 2320 ermäßigt sich auf | 0,5 |  |  |
+|  | Die Gebühr ermäßigt sich auch, wenn mehrere Ermäßigungstatbestände erfüllt sind. |  |  |  |
+| Unterabschnitt 3 Bundesgerichtshof |  |  |  |  |
+| Vorbemerkung 2.3.3: |  |  |  |  |
+| Die Vorschriften dieses Unterabschnitts gelten, wenn der Bundesgerichtshof auch in der Hauptsache erstinstanzlich zuständig ist. |  |  |  |  |
+| 2330 | Verfahren im Allgemeinen | 2,5 |  |  |
+| 2331 | Beendigung des gesamten Verfahrens durch |  |  |  |
+|  | 1. | Zurücknahme des Antrags |  |  |
+|  |  | a) | vor dem Schluss der mündlichen Verhandlung oder, |  |
+|  |  | b) | wenn eine solche nicht stattfindet, vor Ablauf des Tages, an dem der Beschluss der Geschäftsstelle übermittelt wird, |  |
+|  | 2. | gerichtlichen Vergleich oder |  |  |
+|  | 3. | Erledigungserklärungen nach § 94b Abs. 1 Satz 1 PAO i. V. m. § 161 Abs. 2 VwGO, wenn keine Entscheidung über die Kosten ergeht oder die Entscheidung einer zuvor mitgeteilten Einigung der Beteiligten über die Kostentragung oder der Kostenübernahmeerklärung eines Beteiligten folgt, |  |  |
+|  | es sei denn, dass bereits ein Beschluss über den Antrag vorausgegangen ist: Die Gebühr 2330 ermäßigt sich auf | 1,0 |  |  |
+|  | Die Gebühr ermäßigt sich auch, wenn mehrere Ermäßigungstatbestände erfüllt sind. |  |  |  |
+| Abschnitt 4 Rüge wegen Verletzung des Anspruchs auf rechtliches Gehör |  |  |  |  |
+| 2400 | Verfahren über die Rüge wegen Verletzung des Anspruchs auf rechtliches Gehör: Die Rüge wird in vollem Umfang verworfen oder zurückgewiesen | 50,00 EUR |  |  |

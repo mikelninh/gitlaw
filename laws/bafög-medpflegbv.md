@@ -77,6 +77,8 @@ Auf Grund des § 2 Absatz 3 des Bundesausbildungsförderungsgesetzes in der Fass
 
 (2) Ausbildungsförderung wird nur geleistet, wenn die Ausbildung an einer durch die zuständige Landesbehörde als zur Ausbildung geeigneten staatlich anerkannten, staatlich genehmigten oder ermächtigten Ausbildungsstätte durchgeführt wird.
 
+> (+++ § 1 Abs. 1 Nr 22: Zur Nichtanwendung vgl. § 3 Abs. 2 Nr 1 § 1 Abs. 1 Nr 23: Zur Nichtanwendung vgl. § 3 Abs. 2 Nr 3 § 1 Abs. 1 Nr 24: Zur Nichtanwendung vgl. § 3 Abs. 2 Nr 3 +++)
+
 ### § 2 — Förderungsrechtliche Stellung der Auszubildenden
 
 Die Auszubildenden an den in § 1 Absatz 1 bezeichneten Ausbildungsstätten erhalten Ausbildungsförderung wie Auszubildende an Fachschulen, wenn der Besuch der Ausbildungsstätte eine abgeschlossene Berufsausbildung voraussetzt, im Übrigen wie Auszubildende an Berufsfachschulen.

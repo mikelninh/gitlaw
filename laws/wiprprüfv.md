@@ -12,8 +12,55 @@ Auf Grund der §§ 14 und 131l der Wirtschaftsprüferordnung in der Fassung der 
 
 ### Inhaltsübersicht
 
-## Erster Teil: Prüfungsverfahren nach § 14 der
-Wirtschaftsprüferordnung
+| Erster Teil |  |
+| --- | --- |
+|  | Prüfungsverfahren nach § 14 der Wirtschaftsprüferordnung |
+| § 1 | Antrag auf Zulassung zur Prüfung |
+| § 1a | Aufbewahrungsfristen |
+| § 2 | Prüfungskommission, Prüfungstermine |
+| § 3 | Berufung der Mitglieder der Prüfungskommission |
+| § 4 | Prüfungsgebiete |
+| § 4a | (weggefallen) |
+| § 5 | Gliederung der Prüfung |
+| § 6 | Verkürzte Prüfung |
+| § 7 | Schriftliche Prüfung |
+| § 8 | Aufgabenkommission |
+| § 9 | Widerspruchskommission |
+| § 10 | Aufsichtsarbeiten |
+| § 11 | Prüfungsnoten |
+| § 12 | Bewertung der Aufsichtsarbeiten |
+| § 13 | Ergebnis der schriftlichen Prüfung; Ausschluss von der mündlichen Prüfung |
+| § 14 | Vorberatung der Prüfungskommission |
+| § 15 | Mündliche Prüfung |
+| § 16 | Bewertung der mündlichen Prüfung |
+| § 17 | Modulgesamtnote |
+| § 18 | Prüfungsergebnis |
+| § 19 | Ergänzungsprüfung |
+| § 20 | Niederschrift der Prüfungskommission |
+| § 21 | Rücktritt von der Prüfung |
+| § 22 | Wiederholung einer Modulprüfung und der Prüfung |
+| § 23 | Mitteilung des Prüfungsergebnisses |
+| § 24 | Täuschungsversuch, Ordnungsverstöße |
+| § 24a | Einsicht in Prüfungsakten |
+| Zweiter Teil |  |
+|  | Prüfungsverfahren nach § 131l der Wirtschaftsprüferordnung |
+| § 25 | Antrag auf Zulassung zur Prüfung |
+| § 26 | Prüfungskommission, Prüfungstermine |
+| § 27 | Prüfungsgebiete |
+| § 28 | Verkürzte Prüfung; Erlass von Prüfungsleistungen |
+| § 29 | Schriftliche Prüfung |
+| § 30 | Mündliche Prüfung |
+| § 31 | Prüfungsergebnis |
+| § 32 | Rücktritt von der Prüfung |
+| § 33 | Wiederholung der Prüfung |
+| § 34 | Täuschungsversuch, Ordnungsverstöße |
+| § 35 | Einsicht in Prüfungsakten |
+| Dritter Teil |  |
+|  | Übergangsregelungen |
+| § 36 | Behandlung schwebender Verfahren |
+| § 37 | Verkürzte Prüfung nach § 13a der Wirtschaftsprüferordnung |
+
+## Erster Teil: Prüfungsverfahren nach § 14 der Wirtschaftsprüferordnung
 
 ### § 1 — Antrag auf Zulassung zur Prüfung
 
@@ -65,6 +112,8 @@ Wirtschaftsprüferordnung
 
 4. im Prüfungsgebiet Steuerrecht ein Vertreter oder eine Vertreterin der Finanzverwaltung.
 
+Eine prüfende Person muss die Befähigung zum Richteramt haben.
+
 (3) Die Kommission entscheidet mit Stimmenmehrheit. Bei Stimmengleichheit entscheidet die Stimme der vorsitzenden Person.
 
 (4) Die Mitglieder der Prüfungskommission haben über die ihnen bei ihrer Tätigkeit bekannt gewordenen Tatsachen Verschwiegenheit zu bewahren. Mitglieder, die keine Amtsträger sind, sind bei ihrer erstmaligen Berufung zur gewissenhaften Erfüllung ihrer Obliegenheiten zu verpflichten.
@@ -101,9 +150,25 @@ Wirtschaftsprüferordnung
 
 (2) Das Prüfungsgebiet Wirtschaftliches Prüfungswesen, Unternehmensbewertung und Berufsrecht umfasst:
 
-1. Rechnungslegung a)Buchführung, Jahresabschluss und Lagebericht,b)Konzernabschluss und Konzernlagebericht, Bericht über die Beziehungen zu verbundenen Unternehmen,c)international anerkannte Rechnungslegungsgrundsätze,d)Rechnungslegung in besonderen Fällen,e)Jahresabschlussanalyse; Buchführung, Jahresabschluss und Lagebericht, Konzernabschluss und Konzernlagebericht, Bericht über die Beziehungen zu verbundenen Unternehmen, international anerkannte Rechnungslegungsgrundsätze, Rechnungslegung in besonderen Fällen, Jahresabschlussanalyse;
+1. Rechnungslegung
 
-2. Prüfung a)Prüfung der Rechnungslegung: rechtliche Vorschriften und Prüfungsstandards, insbesondere Prüfungsgegenstand und Prüfungsauftrag, Prüfungsansatz und Prüfungsdurchführung, Bestätigungsvermerk, Prüfungsbericht und Bescheinigungen, andere Reporting-Aufträge,b)sonstige gesetzlich vorgeschriebene Prüfungen, insbesondere aktienrechtliche Sonderprüfungen, Prüfung von Risikofrüherkennungssystemen, Geschäftsführungsprüfungen,c)andere betriebswirtschaftliche Prüfungen, insbesondere Due-Diligence-Prüfungen, Kreditwürdigkeitsprüfungen, Unterschlagungsprüfungen, Wirtschaftlichkeitsprüfungen, Prüfung von Sanierungskonzepten; Prüfung der Rechnungslegung: rechtliche Vorschriften und Prüfungsstandards, insbesondere Prüfungsgegenstand und Prüfungsauftrag, Prüfungsansatz und Prüfungsdurchführung, Bestätigungsvermerk, Prüfungsbericht und Bescheinigungen, andere Reporting-Aufträge, sonstige gesetzlich vorgeschriebene Prüfungen, insbesondere aktienrechtliche Sonderprüfungen, Prüfung von Risikofrüherkennungssystemen, Geschäftsführungsprüfungen, andere betriebswirtschaftliche Prüfungen, insbesondere Due-Diligence-Prüfungen, Kreditwürdigkeitsprüfungen, Unterschlagungsprüfungen, Wirtschaftlichkeitsprüfungen, Prüfung von Sanierungskonzepten;
+a) Buchführung, Jahresabschluss und Lagebericht,
+
+b) Konzernabschluss und Konzernlagebericht, Bericht über die Beziehungen zu verbundenen Unternehmen,
+
+c) international anerkannte Rechnungslegungsgrundsätze,
+
+d) Rechnungslegung in besonderen Fällen,
+
+e) Jahresabschlussanalyse;
+
+2. Prüfung
+
+a) Prüfung der Rechnungslegung: rechtliche Vorschriften und Prüfungsstandards, insbesondere Prüfungsgegenstand und Prüfungsauftrag, Prüfungsansatz und Prüfungsdurchführung, Bestätigungsvermerk, Prüfungsbericht und Bescheinigungen, andere Reporting-Aufträge,
+
+b) sonstige gesetzlich vorgeschriebene Prüfungen, insbesondere aktienrechtliche Sonderprüfungen, Prüfung von Risikofrüherkennungssystemen, Geschäftsführungsprüfungen,
+
+c) andere betriebswirtschaftliche Prüfungen, insbesondere Due-Diligence-Prüfungen, Kreditwürdigkeitsprüfungen, Unterschlagungsprüfungen, Wirtschaftlichkeitsprüfungen, Prüfung von Sanierungskonzepten;
 
 3. Grundzüge und Prüfung der Informationstechnologie;
 
@@ -113,9 +178,25 @@ Wirtschaftsprüferordnung
 
 (3) Das Prüfungsgebiet Angewandte Betriebswirtschaftslehre, Volkswirtschaftslehre umfasst:
 
-1. Angewandte Betriebswirtschaftslehre a)Kosten- und Leistungsrechnung,b)Planungs- und Kontrollinstrumente,c)Unternehmensführung und Unternehmensorganisation,d)Unternehmensfinanzierung sowie Investitionsrechnung,einschließlich methodischer Problemstellungen der externen Rechnungslegung, der Corporate Governance und der Unternehmensbewertung; Kosten- und Leistungsrechnung, Planungs- und Kontrollinstrumente, Unternehmensführung und Unternehmensorganisation, Unternehmensfinanzierung sowie Investitionsrechnung,
+1. Angewandte Betriebswirtschaftslehre
 
-2. Volkswirtschaftslehre a)Grundzüge der Volkswirtschaftslehre und Volkswirtschaftspolitik,b)Grundzüge der Finanzwissenschaft; Grundzüge der Volkswirtschaftslehre und Volkswirtschaftspolitik, Grundzüge der Finanzwissenschaft;
+a) Kosten- und Leistungsrechnung,
+
+b) Planungs- und Kontrollinstrumente,
+
+c) Unternehmensführung und Unternehmensorganisation,
+
+d) Unternehmensfinanzierung sowie Investitionsrechnung,
+
+einschließlich methodischer Problemstellungen der externen Rechnungslegung, der Corporate Governance und der Unternehmensbewertung;
+
+2. Volkswirtschaftslehre
+
+a) Grundzüge der Volkswirtschaftslehre und Volkswirtschaftspolitik,
+
+b) Grundzüge der Finanzwissenschaft;
+
+die Nummern 1 und 2 umfassen Grundkenntnisse anwendungsorientierter Mathematik und Statistik.
 
 (4) Das Prüfungsgebiet Wirtschaftsrecht umfasst:
 
@@ -135,7 +216,15 @@ Wirtschaftsprüferordnung
 
 1. Abgabenordnung und Nebengesetze, Finanzgerichtsordnung;
 
-2. Recht der Steuerarten, insbesondere a)Einkommen-, Körperschaft- und Gewerbesteuer,b)Bewertungsgesetz, Erbschaftsteuer, Grundsteuer,c)Umsatzsteuer, Grunderwerbsteuer,d)Umwandlungssteuerrecht; Einkommen-, Körperschaft- und Gewerbesteuer, Bewertungsgesetz, Erbschaftsteuer, Grundsteuer, Umsatzsteuer, Grunderwerbsteuer, Umwandlungssteuerrecht;
+2. Recht der Steuerarten, insbesondere
+
+a) Einkommen-, Körperschaft- und Gewerbesteuer,
+
+b) Bewertungsgesetz, Erbschaftsteuer, Grundsteuer,
+
+c) Umsatzsteuer, Grunderwerbsteuer,
+
+d) Umwandlungssteuerrecht;
 
 3. Grundzüge des Internationalen Steuerrechts.
 
@@ -178,6 +267,30 @@ Für Entscheidungen nach § 5 Abs. 5 der Wirtschaftsprüferordnung wird bei der 
 Die Aufsicht bei den Aufsichtsarbeiten führen von der Prüfungsstelle bestimmte Personen. Über die Anfertigung der Aufsichtsarbeiten haben sie eine Niederschrift zu fertigen, in der die teilnehmenden Personen, der Zeitpunkt des Beginns und der Abgabe der Arbeiten, etwaige Ordnungsverstöße sowie alle sonstigen wesentlichen Vorkommnisse aufzunehmen sind.
 
 ### § 11 — Prüfungsnoten
+
+(1) Für die Bewertung der einzelnen Prüfungsleistungen werden sechs Notenstufen gebildet. Es bedeuten
+
+| Note 1 sehr gut | eine hervorragende Leistung, |
+| --- | --- |
+| Note 2 gut | eine erheblich über dem Durchschnitt liegende Leistung, |
+| Note 3 befriedigend | eine Leistung, die in jeder Hinsicht durchschnittlichen Anforderungen gerecht wird, |
+| Note 4 ausreichend | eine Leistung, die abgesehen von einzelnen Mängeln durchschnittlichen Anforderungen entspricht, |
+| Note 5 mangelhaft | eine an erheblichen Mängeln leidende, im Ganzen nicht mehr brauchbare Leistung, |
+| Note 6 ungenügend | eine völlig unbrauchbare Leistung. |
+
+Die Bewertung mit halben Zwischennoten ist zulässig.
+
+(2) Bei der Ermittlung von Gesamtnoten bedeuten
+
+| Note 1 | = sehr gut |
+| --- | --- |
+| Note 1,01 bis 2,00 | = gut |
+| Note 2,01 bis 3,00 | = befriedigend |
+| Note 3,01 bis 4,00 | = ausreichend |
+| Note 4,01 bis 5,00 | = mangelhaft |
+| Note 5,01 bis 6,00 | = ungenügend. |
+
+Gesamtnoten errechnen sich aus der Summe der einzelnen Noten, geteilt durch deren Zahl. Das Ergebnis ist auf zwei Dezimalstellen ohne Rundung zu berechnen.
 
 ### § 12 — Bewertung der Aufsichtsarbeiten
 
@@ -295,8 +408,7 @@ Die Prüfungsstelle teilt der geprüften Person das Prüfungsergebnis mit.
 
 Die geprüfte Person kann nach Bekanntgabe des Ergebnisses der Prüfung die Prüfungsakten persönlich einsehen.
 
-## Zweiter Teil: Prüfungsverfahren nach § 131l der
-Wirtschaftsprüferordnung
+## Zweiter Teil: Prüfungsverfahren nach § 131l der Wirtschaftsprüferordnung
 
 ### § 25 — Antrag auf Zulassung zur Prüfung
 
@@ -332,17 +444,47 @@ Wirtschaftsprüferordnung
 
 (1) In der Eignungsprüfung sind Prüfungsgebiete der schriftlichen Prüfung
 
-1. Wirtschaftsrecht a)Grundzüge des Bürgerlichen Rechts einschließlich Grundzüge des Arbeitsrechts, soweit es für die praktische Berufsarbeit des Wirtschaftsprüfers von Bedeutung ist, mit Ausnahme des Familienrechts und des Erbrechts,b)Grundzüge des Handelsrechts, insbesondere Handelsstand und -geschäfte,c)Gesellschaftsrecht (Personengesellschaften und Kapitalgesellschaften, Recht der verbundenen Unternehmen) und Corporate Governance,d)Umwandlungsrecht; Grundzüge des Bürgerlichen Rechts einschließlich Grundzüge des Arbeitsrechts, soweit es für die praktische Berufsarbeit des Wirtschaftsprüfers von Bedeutung ist, mit Ausnahme des Familienrechts und des Erbrechts, Grundzüge des Handelsrechts, insbesondere Handelsstand und -geschäfte, Gesellschaftsrecht (Personengesellschaften und Kapitalgesellschaften, Recht der verbundenen Unternehmen) und Corporate Governance, Umwandlungsrecht;
+1. Wirtschaftsrecht
 
-2. Steuerrecht I a)Abgabenordnung und Nebengesetze, Finanzgerichtsordnung,b)Einkommen- und Körperschaftsteuer,c)Bewertungsgesetz,d)Grundzüge des Internationalen Steuerrechts,e)Umwandlungssteuerrecht. Abgabenordnung und Nebengesetze, Finanzgerichtsordnung, Einkommen- und Körperschaftsteuer, Bewertungsgesetz, Grundzüge des Internationalen Steuerrechts, Umwandlungssteuerrecht.
+a) Grundzüge des Bürgerlichen Rechts einschließlich Grundzüge des Arbeitsrechts, soweit es für die praktische Berufsarbeit des Wirtschaftsprüfers von Bedeutung ist, mit Ausnahme des Familienrechts und des Erbrechts,
+
+b) Grundzüge des Handelsrechts, insbesondere Handelsstand und -geschäfte,
+
+c) Gesellschaftsrecht (Personengesellschaften und Kapitalgesellschaften, Recht der verbundenen Unternehmen) und Corporate Governance,
+
+d) Umwandlungsrecht;
+
+2. Steuerrecht I
+
+a) Abgabenordnung und Nebengesetze, Finanzgerichtsordnung,
+
+b) Einkommen- und Körperschaftsteuer,
+
+c) Bewertungsgesetz,
+
+d) Grundzüge des Internationalen Steuerrechts,
+
+e) Umwandlungssteuerrecht.
 
 (2) In der Eignungsprüfung sind Prüfungsgebiete der mündlichen Prüfung
 
-1. Wirtschaftliches Prüfungswesen a)rechtliche Vorschriften über Rechnungslegung: Buchführung, Jahresabschluss und Lagebericht,b)rechtliche Vorschriften über die Pflichtprüfung des Jahresabschlusses und des Lageberichts von Kapitalgesellschaften und Personenhandelsgesellschaften im Sinne des § 264a des Handelsgesetzbuchs einschließlich des Konzernabschlusses und des Konzernlageberichts; rechtliche Vorschriften über Rechnungslegung: Buchführung, Jahresabschluss und Lagebericht, rechtliche Vorschriften über die Pflichtprüfung des Jahresabschlusses und des Lageberichts von Kapitalgesellschaften und Personenhandelsgesellschaften im Sinne des § 264a des Handelsgesetzbuchs einschließlich des Konzernabschlusses und des Konzernlageberichts;
+1. Wirtschaftliches Prüfungswesen
+
+a) rechtliche Vorschriften über Rechnungslegung: Buchführung, Jahresabschluss und Lagebericht,
+
+b) rechtliche Vorschriften über die Pflichtprüfung des Jahresabschlusses und des Lageberichts von Kapitalgesellschaften und Personenhandelsgesellschaften im Sinne des § 264a des Handelsgesetzbuchs einschließlich des Konzernabschlusses und des Konzernlageberichts;
 
 2. Berufsrecht der Wirtschaftsprüfer, insbesondere Organisation des Berufs, Berufsaufsicht, Berufsgrundsätze und Unabhängigkeit;
 
-3. ein vom Bewerber zu bestimmendes Wahlfach; als Wahlfach können gewählt werden die Prüfungsgebiete a)Steuerrecht II (Erbschaftsteuer, Gewerbesteuer, Grundsteuer),b)Insolvenzrecht,c)Grundzüge des Kapitalmarktrechts. Steuerrecht II (Erbschaftsteuer, Gewerbesteuer, Grundsteuer), Insolvenzrecht, Grundzüge des Kapitalmarktrechts.
+3. ein vom Bewerber zu bestimmendes Wahlfach; als Wahlfach können gewählt werden die Prüfungsgebiete
+
+a) Steuerrecht II (Erbschaftsteuer, Gewerbesteuer, Grundsteuer),
+
+b) Insolvenzrecht,
+
+c) Grundzüge des Kapitalmarktrechts.
+
+Genügt eine Aufsichtsarbeit nicht den Anforderungen, so ist zusätzlich das Prüfungsgebiet, aus dem diese Arbeit entnommen wurde, Gegenstand der mündlichen Prüfung.
 
 (3) Die Prüfungsgebiete nach Absatz 1 Nummer 1 Buchstabe c sowie Absatz 2 Satz 1 Nummer 1 sind nur insoweit Prüfungsgegenstand, als sie nicht durch Richtlinien des Rates angeglichen worden sind oder das Recht der Bundesrepublik Deutschland, insbesondere auf Grund von in den Richtlinien eingeräumten Wahlmöglichkeiten, Besonderheiten enthält.
 
@@ -387,6 +529,8 @@ Wirtschaftsprüferordnung
 3. die Bewertung der mündlichen Prüfung;
 
 4. die Entscheidung der Prüfungskommission über das Ergebnis der Prüfung.
+
+Die Niederschrift ist von der vorsitzenden Person der Prüfungskommission zu unterschreiben.
 
 ### § 31 — Prüfungsergebnis
 

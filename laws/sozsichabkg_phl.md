@@ -17,6 +17,8 @@ Folgenden in Berlin am 19. September 2014 unterzeichneten zwischenstaatlichen Ü
 
 2. der Vereinbarung zur Durchführung des Abkommens vom 19. September 2014 zwischen der Bundesrepublik Deutschland und der Republik der Philippinen über Soziale Sicherheit.
 
+Das Abkommen und die Durchführungsvereinbarung werden nachstehend veröffentlicht.
+
 ### Art 2
 
 Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Vereinbarungen zur Durchführung des Abkommens sowie Änderungen der in Artikel 1 Nummer 2 genannten Durchführungsvereinbarung in Kraft zu setzen. Im Übrigen wird die Bundesregierung ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates die zur Durchführung des Abkommens erforderlichen innerstaatlichen Regelungen zu treffen. Dabei können zur Anwendung und Durchführung des Abkommens insbesondere über folgende Gegenstände Regelungen getroffen werden:

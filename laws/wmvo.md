@@ -12,8 +12,73 @@ Auf Grund des § 144 Abs. 2 des Neunten Buches Sozialgesetzbuch - Rehabilitation
 
 ### Inhaltsübersicht
 
-## Abschnitt 1: Anwendungsbereich,
-Errichtung, Zusammensetzung und Aufgaben des Werkstattrats
+| Abschnitt 1 |  |  |  |
+| --- | --- | --- | --- |
+|  | Anwendungsbereich, Errichtung, Zusammensetzung und Aufgaben des Werkstattrats |  |  |
+| § 1 | Anwendungsbereich |  |  |
+| § 2 | Errichtung von Werkstatträten |  |  |
+| § 3 | Zahl der Mitglieder des Werkstattrats |  |  |
+| § 4 | Allgemeine Aufgaben des Werkstattrats |  |  |
+| § 5 | Mitwirkungsrechte des Werkstattrats |  |  |
+| § 6 | Vermittlungsstelle |  |  |
+| § 7 | Unterrichtungsrechte des Werkstattrats |  |  |
+| § 8 | Zusammenarbeit |  |  |
+| § 9 | Werkstattversammlung |  |  |
+| Abschnitt 2 |  |  |  |
+|  | Wahl des Werkstattrats |  |  |
+|  |  | Unterabschnitt 1 |  |
+|  |  |  | Wahlberechtigung und Wählbarkeit; Zeitpunkt der Wahlen |
+| § 10 | Wahlberechtigung |  |  |
+| § 11 | Wählbarkeit |  |  |
+| § 12 | Zeitpunkt der Wahlen zum Werkstattrat |  |  |
+|  |  | Unterabschnitt 2 |  |
+|  |  |  | Vorbereitung der Wahl |
+| § 13 | Bestellung des Wahlvorstandes |  |  |
+| § 14 | Aufgaben des Wahlvorstandes |  |  |
+| § 15 | Erstellung der Liste der Wahlberechtigten |  |  |
+| § 16 | Bekanntmachung der Liste der Wahlberechtigten |  |  |
+| § 17 | Einspruch gegen die Liste der Wahlberechtigten |  |  |
+| § 18 | Wahlausschreiben |  |  |
+| § 19 | Wahlvorschläge |  |  |
+| § 20 | Bekanntmachung der Bewerber und Bewerberinnen |  |  |
+|  |  | Unterabschnitt 3 |  |
+|  |  |  | Durchführung der Wahl |
+| § 21 | Stimmabgabe |  |  |
+| § 22 | Wahlvorgang |  |  |
+| § 23 | Feststellung des Wahlergebnisses |  |  |
+| § 24 | Benachrichtigung der Gewählten und Annahme der Wahl |  |  |
+| § 25 | Bekanntmachung der Gewählten |  |  |
+| § 26 | Aufbewahrung der Wahlunterlagen |  |  |
+| § 27 | Wahlanfechtung |  |  |
+| § 28 | Wahlschutz und Wahlkosten |  |  |
+| Abschnitt 3 |  |  |  |
+|  | Amtszeit des Werkstattrats |  |  |
+| § 29 | Amtszeit des Werkstattrats |  |  |
+| § 30 | Erlöschen der Mitgliedschaft im Werkstattrat; Ersatzmitglieder |  |  |
+| Abschnitt 4 |  |  |  |
+|  | Geschäftsführung des Werkstattrats |  |  |
+| § 31 | Vorsitz des Werkstattrats |  |  |
+| § 32 | Einberufung der Sitzungen |  |  |
+| § 33 | Sitzungen des Werkstattrats |  |  |
+| § 34 | Beschlüsse des Werkstattrats |  |  |
+| § 35 | Sitzungsniederschrift |  |  |
+| § 36 | Geschäftsordnung des Werkstattrats |  |  |
+| § 37 | Persönliche Rechte und Pflichten der Mitglieder des Werkstattrats |  |  |
+| § 38 | Sprechstunden |  |  |
+| § 39 | Kosten und Sachaufwand des Werkstattrats |  |  |
+| Abschnitt 4a |  |  |  |
+|  | Frauenbeauftragte und Stellvertreterinnen |  |  |
+| § 39a | Aufgaben und Rechtsstellung |  |  |
+| § 39b | Wahlen und Amtszeit |  |  |
+| § 39c | Vorzeitiges Ausscheiden |  |  |
+| Abschnitt 5 |  |  |  |
+|  | Schlussvorschriften |  |  |
+| § 40 | Amtszeit der bestehenden Werkstatträte |  |  |
+| § 40a | (weggefallen) |  |  |
+| § 40b | (weggefallen) |  |  |
+| § 41 | Inkrafttreten |  |  |
+
+## Abschnitt 1: Anwendungsbereich, Errichtung, Zusammensetzung und Aufgaben des Werkstattrats
 
 ### § 1 — Anwendungsbereich
 
@@ -49,11 +114,21 @@ Errichtung, Zusammensetzung und Aufgaben des Werkstattrats
 
 (1) Der Werkstattrat hat folgende allgemeine Aufgaben:
 
-1. darüber zu wachen, dass die zugunsten der Werkstattbeschäftigten geltenden Gesetze, Verordnungen, Unfallverhütungsvorschriften und mit der Werkstatt getroffenen Vereinbarungen durchgeführt werden, vor allem, dassa)die auf das besondere arbeitnehmerähnliche Rechtsverhältnis zwischen den Werkstattbeschäftigten und der Werkstatt anzuwendenden arbeitsrechtlichen Vorschriften und Grundsätze, insbesondere über Beschäftigungszeit einschließlich Teilzeitbeschäftigung sowie der Erholungspausen und Zeiten der Teilnahme an Maßnahmen zur Erhaltung und Erhöhung der Leistungsfähigkeit und zur Weiterentwicklung der Persönlichkeit des Werkstattbeschäftigten, Urlaub, Entgeltfortzahlung im Krankheitsfall, Entgeltzahlung an Feiertagen, Mutterschutz, Elternzeit, Persönlichkeitsschutz und Haftungsbeschränkung,b)die in dem besonderen arbeitnehmerähnlichen Rechtsverhältnis aufgrund der Fürsorgepflicht geltenden Mitwirkungs- und Beschwerderechte undc)die Werkstattverträge die auf das besondere arbeitnehmerähnliche Rechtsverhältnis zwischen den Werkstattbeschäftigten und der Werkstatt anzuwendenden arbeitsrechtlichen Vorschriften und Grundsätze, insbesondere über Beschäftigungszeit einschließlich Teilzeitbeschäftigung sowie der Erholungspausen und Zeiten der Teilnahme an Maßnahmen zur Erhaltung und Erhöhung der Leistungsfähigkeit und zur Weiterentwicklung der Persönlichkeit des Werkstattbeschäftigten, Urlaub, Entgeltfortzahlung im Krankheitsfall, Entgeltzahlung an Feiertagen, Mutterschutz, Elternzeit, Persönlichkeitsschutz und Haftungsbeschränkung, die in dem besonderen arbeitnehmerähnlichen Rechtsverhältnis aufgrund der Fürsorgepflicht geltenden Mitwirkungs- und Beschwerderechte und die Werkstattverträge von der Werkstatt beachtet werden;
+1. darüber zu wachen, dass die zugunsten der Werkstattbeschäftigten geltenden Gesetze, Verordnungen, Unfallverhütungsvorschriften und mit der Werkstatt getroffenen Vereinbarungen durchgeführt werden, vor allem, dass
+
+a) die auf das besondere arbeitnehmerähnliche Rechtsverhältnis zwischen den Werkstattbeschäftigten und der Werkstatt anzuwendenden arbeitsrechtlichen Vorschriften und Grundsätze, insbesondere über Beschäftigungszeit einschließlich Teilzeitbeschäftigung sowie der Erholungspausen und Zeiten der Teilnahme an Maßnahmen zur Erhaltung und Erhöhung der Leistungsfähigkeit und zur Weiterentwicklung der Persönlichkeit des Werkstattbeschäftigten, Urlaub, Entgeltfortzahlung im Krankheitsfall, Entgeltzahlung an Feiertagen, Mutterschutz, Elternzeit, Persönlichkeitsschutz und Haftungsbeschränkung,
+
+b) die in dem besonderen arbeitnehmerähnlichen Rechtsverhältnis aufgrund der Fürsorgepflicht geltenden Mitwirkungs- und Beschwerderechte und
+
+c) die Werkstattverträge
+
+von der Werkstatt beachtet werden;
 
 2. Maßnahmen, die dem Betrieb der Werkstatt und den Werkstattbeschäftigten dienen, bei der Werkstatt zu beantragen;
 
 3. Anregungen und Beschwerden von Werkstattbeschäftigten entgegenzunehmen und, falls sie berechtigt erscheinen, durch Verhandlungen mit der Werkstatt auf eine Erledigung hinzuwirken; er hat die betreffenden Werkstattbeschäftigten über den Stand und das Ergebnis der Verhandlungen zu unterrichten.
+
+Dabei hat er vor allem die Interessen besonders betreuungs- und förderungsbedürftiger Werkstattbeschäftigter zu wahren und die Durchsetzung der tatsächlichen Gleichstellung von Frauen und Männern zu fördern.
 
 (2) Werden in Absatz 1 Nr. 1 genannte Angelegenheiten zwischen der Werkstatt und einem oder einer Werkstattbeschäftigten erörtert, so nimmt auf dessen oder deren Wunsch ein Mitglied des Werkstattrats an der Erörterung teil. Es ist verpflichtet, über Inhalt und Gegenstand der Erörterung Stillschweigen zu bewahren, soweit es von dem oder der Werkstattbeschäftigten im Einzelfall nicht von dieser Verpflichtung entbunden wird.
 
@@ -133,8 +208,7 @@ Errichtung, Zusammensetzung und Aufgaben des Werkstattrats
 
 Der Werkstattrat führt mindestens einmal im Kalenderjahr eine Versammlung der Werkstattbeschäftigten durch. Die in der Werkstatt für Versammlungen der Arbeitnehmer geltenden Vorschriften finden entsprechende Anwendung; Teil- sowie Abteilungsversammlungen sind zulässig. Der Werkstattrat kann im Einvernehmen mit der Werkstatt in Werkstattangelegenheiten erfahrene Personen sowie behinderte Menschen, die an Maßnahmen im Eingangsverfahren oder im Berufsbildungsbereich teilnehmen, einladen.
 
-## Unterabschnitt 1: Wahlberechtigung und Wählbarkeit;
-Zeitpunkt der Wahlen
+## Unterabschnitt 1: Wahlberechtigung und Wählbarkeit; Zeitpunkt der Wahlen
 
 ### § 10 — Wahlberechtigung
 
@@ -346,6 +420,8 @@ Die regelmäßige Amtszeit des Werkstattrats beträgt vier Jahre. Die Amtszeit b
 
 3. sichergestellt ist, dass Dritte vom Inhalt der Sitzung keine Kenntnis nehmen können.
 
+Eine Aufzeichnung der Sitzung ist unzulässig.
+
 (1b) Erfolgt die Sitzung des Werkstattrats mit der zusätzlichen Möglichkeit der Teilnahme mittels Video- und Telefonkonferenz, gilt auch eine Teilnahme vor Ort als erforderlich.
 
 (2) Der Werkstattrat kann die Vertrauensperson (§ 39 Abs. 3) und, wenn und soweit er es für erforderlich hält, ein Mitglied des Betriebs- oder Personalrats oder einer sonstigen Mitarbeitervertretung, eine Schreibkraft oder, nach näherer Vereinbarung mit der Werkstatt, einen Beauftragten oder eine Beauftragte einer in der Werkstatt vertretenen Gewerkschaft auf Antrag eines Viertels der Mitglieder des Werkstattrats, einen Vertreter oder eine Vertreterin eines Verbandes im Sinne des § 8 Abs. 1 oder sonstige Dritte zu seinen Sitzungen hinzuziehen. Für sie gelten die Geheimhaltungspflicht sowie die Offenbarungs- und Verwertungsverbote gemäß § 37 Abs. 6 entsprechend.
@@ -382,6 +458,8 @@ Der Werkstattrat kann sich für seine Arbeit eine schriftliche Geschäftsordnung
 
 2. ihnen wegen ihres Amtes bekannt gewordene und von der Werkstatt ausdrücklich als geheimhaltungsbedürftig bezeichnete Betriebs- und Geschäftsgeheimnisse nicht zu offenbaren und nicht zu verwerten.
 
+Die Pflichten gelten auch nach dem Ausscheiden aus dem Amt. Sie gelten nicht gegenüber den Mitgliedern des Werkstattrats und der Vertrauensperson (§ 39 Abs. 3) sowie im Verfahren vor der Vermittlungsstelle.
+
 ### § 38 — Sprechstunden
 
 (1) Der Werkstattrat kann während der Beschäftigungszeit Sprechstunden einrichten. Zeit und Ort sind mit der Werkstatt zu vereinbaren.
@@ -398,6 +476,8 @@ Der Werkstattrat kann sich für seine Arbeit eine schriftliche Geschäftsordnung
 
 (4) Die Kosten, die durch die Interessenvertretung der Werkstatträte auf Bundesebene entstehen, trägt der nach § 63 Absatz 2 des Neunten Buches Sozialgesetzbuch zuständige Träger. Dieser überweist jeweils zum 1. Februar eines jeden Jahres 1,81 Euro für jeden Werkstattbeschäftigten, der sich am 1. Januar dieses Jahres in seiner Zuständigkeit befindet, an die Interessenvertretung der Werkstatträte auf Bundesebene. Gleichzeitig unterrichtet er die Interessenvertretung über die Berechnungsgrundlagen seiner Zahlung. Die Interessenvertretung der Werkstatträte auf Bundesebene leitet jährlich zum 30. Juni jedem zuständigen Träger einen Bericht über die Verwendung der im Vorjahr insgesamt erhaltenen Mittel zu. Sie erörtert diese Berichte auf Verlangen mit den zuständigen Trägern oder deren überregionaler Vertretung. Der Betrag nach Satz 2 erhöht sich in entsprechender Anwendung des § 160 Absatz 3 Satz 1 bis 3 des Neunten Buches Sozialgesetzbuch jeweils zu dem Zeitpunkt, zu dem die nächste Neubestimmung der Beträge der Ausgleichsabgabe erfolgt. Die sich ergebenden Beträge sind auf zwei Nachkommastellen kaufmännisch zu runden. Das Bundesministerium für Arbeit und Soziales gibt den Erhöhungsbetrag und die sich nach Satz 7 ergebenden Beträge im Bundesanzeiger bekannt.
 
+> (+++ Hinweis: Betrag gem. § 39 Abs. 4 Satz 1 WMVO iVm § 160 Abs. 3 SGB IX: ab dem 1.1.2021 vgl. Nr. 4 Bek. 860-9-1-3-3 v. 19.11.2020 BAnz AT 30.11.2020 B1 (SGB92018§§160Abs3ua/WMVO§39Abs4Bek) ab dem 1.1.2025 vgl. Nr. 4 Bek. 860-9-1-3-4 v. 2.12.2024 BAnz AT 11.12.2024 B2 (SGB92018§§160Abs3ua/WMVO§39Abs4S6uaBek) +++)
+
 ## Abschnitt 4a: Frauenbeauftragte und Stellvertreterinnen
 
 ### § 39a — Aufgaben und Rechtsstellung
@@ -413,6 +493,8 @@ Der Werkstattrat kann sich für seine Arbeit eine schriftliche Geschäftsordnung
 (5) Die Frauenbeauftragte und ihre Stellvertreterinnen sind von ihrer Tätigkeit ohne Minderung des Arbeitsentgeltes zu befreien, wenn und soweit es zur Durchführung ihrer Aufgaben erforderlich ist. Die Tätigkeit steht der Werkstattbeschäftigung gleich. In Werkstätten mit mehr als 200 wahlberechtigten Frauen ist die Frauenbeauftragte auf Verlangen von der Tätigkeit freizustellen, in Werkstätten mit mehr als 700 wahlberechtigten Frauen auch die erste Stellvertreterin. Die Befreiung nach den Sätzen 1 und 3 erstreckt sich nicht auf Maßnahmen nach § 5 Absatz 3 der Werkstättenverordnung. Im Übrigen gelten § 37 Absatz 1 und 2, 4 bis 6 sowie die §§ 38 und 39 Absatz 1 bis 3 für die Frauenbeauftragte und die Stellvertreterinnen entsprechend.
 
 (6) Die Kosten, die durch die Interessenvertretung der Frauenbeauftragten auf Bundesebene entstehen, trägt der nach § 63 Absatz 2 des Neunten Buches Sozialgesetzbuch zuständige Träger. Dieser überweist jeweils zum 1. Februar eines jeden Jahres 1,81 Euro für jeden Werkstattbeschäftigten, der sich am 1. Januar dieses Jahres in seiner Zuständigkeit befindet, an die Interessenvertretung der Frauenbeauftragten auf Bundesebene. Gleichzeitig unterrichtet er die Interessenvertretung über die Berechnungsgrundlagen seiner Zahlung. Die Interessenvertretung der Frauenbeauftragten auf Bundesebene leitet jährlich zum 30. Juni jedem zuständigen Träger einen Bericht über die Verwendung der im Vorjahr insgesamt erhaltenen Mittel zu. Sie erörtert diese Berichte auf Verlangen mit den zuständigen Trägern oder deren überregionaler Vertretung. Der Betrag nach Satz 2 erhöht sich in entsprechender Anwendung des § 160 Absatz 3 Satz 1 bis 3 des Neunten Buches Sozialgesetzbuch jeweils zu dem Zeitpunkt, zu dem die nächste Neubestimmung der Beträge der Ausgleichsabgabe erfolgt. Die sich ergebenden Beträge sind auf zwei Nachkommastellen kaufmännisch zu runden. Das Bundesministerium für Arbeit und Soziales gibt den Erhöhungsbetrag und die sich nach Satz 7 ergebenden Beträge im Bundesanzeiger bekannt.
+
+> (+++ Hinweis: Betrag gem. § 39a Abs. 6 Satz 6 WMVO iVm § 160 Abs. 3 SGB IX: ab dem 1.1.2025 vgl. Nr. 4 Bek. 860-9-1-3-4 v. 2.12.2024 BAnz AT 11.12.2024 B2 (SGB92018§§160Abs3ua/WMVO§39Abs4S6uaBek) +++)
 
 ### § 39b — Wahlen und Amtszeit
 

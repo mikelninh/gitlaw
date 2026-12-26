@@ -1,5 +1,4 @@
-# Gesetz zu dem Internationalen Übereinkommen vom 2. Dezember 1946 zur
-Regelung des Walfangs
+# Gesetz zu dem Internationalen Übereinkommen vom 2. Dezember 1946 zur Regelung des Walfangs
 
 **Abkürzung:** WalfÜbkG
 **Ausfertigungsdatum:** 1982-06-18

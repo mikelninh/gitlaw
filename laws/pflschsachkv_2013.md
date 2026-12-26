@@ -60,7 +60,15 @@
 
 2. eine fortlaufende Nummer,
 
-3. die a)Endziffer 1 für eine Tätigkeit im Sinne des § 9 Absatz 1 Nummer 1 bis 3 des Pflanzenschutzgesetzes,b)die Endziffer 2 für eine Tätigkeit im Sinne des § 9 Absatz 1 Nummer 4 und 5 des Pflanzenschutzgesetzes,c)die Endziffer 3 für eine Tätigkeit im Sinne des § 9 Absatz 1 Nummer 1 bis 3 und 4 und 5 des Pflanzenschutzgesetzes. Endziffer 1 für eine Tätigkeit im Sinne des § 9 Absatz 1 Nummer 1 bis 3 des Pflanzenschutzgesetzes, die Endziffer 2 für eine Tätigkeit im Sinne des § 9 Absatz 1 Nummer 4 und 5 des Pflanzenschutzgesetzes, die Endziffer 3 für eine Tätigkeit im Sinne des § 9 Absatz 1 Nummer 1 bis 3 und 4 und 5 des Pflanzenschutzgesetzes.
+3. die
+
+a) Endziffer 1 für eine Tätigkeit im Sinne des § 9 Absatz 1 Nummer 1 bis 3 des Pflanzenschutzgesetzes,
+
+b) die Endziffer 2 für eine Tätigkeit im Sinne des § 9 Absatz 1 Nummer 4 und 5 des Pflanzenschutzgesetzes,
+
+c) die Endziffer 3 für eine Tätigkeit im Sinne des § 9 Absatz 1 Nummer 1 bis 3 und 4 und 5 des Pflanzenschutzgesetzes.
+
+Das Bundesministerium für Ernährung und Landwirtschaft macht die Kennzeichen der zuständigen Behörden sowie Änderungen im Bundesanzeiger bekannt.
 
 (3) Der Sachkundenachweis kann zusätzlich mit einem elektronischen Speichermedium versehen werden, auf dem die Registriernummer gespeichert ist, wenn dies zur technischen Abwicklung der Ausstellung von Fortbildungsnachweisen und Gebührenbescheiden durch die zuständigen Behörden der Länder erforderlich ist. Das Speichermedium ist durch entsprechende technisch-organisatorische Maßnahmen gegen unbefugtes Verändern, Löschen und Auslesen der gespeicherten Registriernummer zu sichern. Abweichend von Satz 1 kann die Registriernummer auch mittels einer verschlüsselten Buchstaben-Zahlen-Kombination oder einer elektronisch lesbaren grafischen Darstellung gespeichert werden, soweit jeweils sichergestellt ist, dass die Anforderungen des Satzes 2 hinsichtlich des Veränderns, des Löschens und des Auslesens der gespeicherten Registriernummer eingehalten werden. § 9 des Bundesdatenschutzgesetzes ist zu beachten.
 
@@ -71,6 +79,8 @@
 1. des § 9 Absatz 1 Nummer 1 bis 3 oder
 
 2. des § 9 Absatz 1 Nummer 4 und 5
+
+des Pflanzenschutzgesetzes besitzt.
 
 (2) Die Prüfungen bestehen jeweils aus einem fachtheoretischen und einem fachpraktischen Teil.
 
@@ -124,6 +134,8 @@
 
 3. die räumlichen oder technischen Voraussetzungen für die Durchführung der Fort- oder Weiterbildungsmaßnahme gegeben sind.
 
+Ein Antrag nach Satz 1 kann auch für mehrere Fort- oder Weiterbildungsmaßnahmen gestellt werden. Bei den in Satz 1 Nummer 1 genannten Inhalten ist auch auf aktuelle Erkenntnisse zu diesen Inhalten einschließlich aktueller Erkenntnisse zu Methoden des integrierten Pflanzenschutzes, zur Zulassungssituation bei Pflanzenschutzmitteln, zur Entwicklung der Gerätetechnik und zu Änderungen relevanter Rechtsvorschriften, einschließlich der Vorschriften des Pflanzenschutzrechtes, des Lebensmittelrechtes, des Futtermittelrechtes sowie des Umweltrechtes, insbesondere des Chemikalienrechtes und des Wasserrechtes einzugehen. Dabei können Schwerpunkte zu den unterschiedlichen Anwendungsbereichen von Pflanzenschutzmitteln gebildet werden. Die Fort- oder Weiterbildungsmaßnahme kann auch durch Personen gestaltet werden, die jeweils über besondere Kenntnisse und Fertigkeiten in einem der in Satz 1 Nummer 1 in Verbindung mit Satz 3 genannten Inhalte verfügen, wenn sichergestellt ist, dass alle Inhalte entsprechend abgedeckt sind.
+
 (2) Liegen die Voraussetzungen des Absatzes 1 vor, hat die zuständige Behörde die Anerkennung einer Fort- oder Weiterbildungsmaßnahme zu verweigern, wenn durch die sonstigen Inhalte der Fort- oder Weiterbildungsmaßnahme oder durch eine Verbindung mit sonstigen Veranstaltungen die Gefahr eines Interessenkonflikts mit den Zielen des Pflanzenschutzrechtes besteht.
 
 (3) Derjenige, der für die Durchführung einer anerkannten Fort- oder Weiterbildungsmaßnahme verantwortlich ist, ist verpflichtet, eine Liste der Teilnehmer mit Vorname und Familienname, Geburtsdatum, Anschrift und Unterschrift und soweit vorhanden der Registriernummer des Sachkundenachweises der Teilnehmer zu führen und diese innerhalb von 14 Tagen nach Ende der Fort- oder Weiterbildungsmaßnahme der anerkennenden Behörde zu übermitteln.
@@ -138,7 +150,11 @@ Die zuständige Behörde stellt dem jeweiligen Teilnehmer über die erfolgte Tei
 
 Die §§ 1a bis 1c der Pflanzenschutz-Sachkundeverordnung vom 28. Juli 1987 (BGBl. I S. 1752), die zuletzt durch Artikel 27 des Gesetzes vom 6. Dezember 2011 (BGBl. I S. 2515) geändert worden ist, sind noch bis zum Ablauf des 25. November 2013 anzuwenden.
 
-### Anlage 1 — (zu § 1 Absatz 1 und 2, § 3 Absatz 3 und § 6 Absatz 2)
+### Anlage 1 — (zu § 1 Absatz 1 und 2, § 3 Absatz 3 und § 6 Absatz 2) Erforderliche fachliche Kenntnisse und Fertigkeiten
+
+(Fundstelle: BGBl. I 2013, 1957)
+
+Teil A
 
 Kenntnisse über
 
@@ -150,17 +166,25 @@ Kenntnisse über
 
 4. Verfahren der Anwendung von Pflanzenschutzmitteln.
 
+Teil B
+
 Fertigkeiten im
 
 1. bestimmungsgemäßen und sachgerechten Umgang mit Pflanzenschutzmitteln und
 
 2. Verwenden, Reinigen und Warten von Pflanzenschutzgeräten.
 
+Teil C
+
 1. Kenntnisse und Fertigkeiten, die für eine sachgerechte Unterrichtung eines Erwerbers von Pflanzenschutzmitteln, der einen Sachkundenachweis besitzt, über die bestimmungsgemäße und sachgerechte Anwendung der Pflanzenschutzmittel und zur Vermeidung von Risiken für die Gesundheit von Mensch und Tier und für den Naturhaushalt erforderlich sind, und
 
 2. Kenntnisse und Fertigkeiten, für die sachgerechte Information eines Erwerbers von Pflanzenschutzmitteln für die nicht berufliche Anwendung, der keinen Sachkundenachweis besitzt, einschließlich der Bereitstellung von Informationen über Risiken der Verwendung von Pflanzenschutzmitteln für die Gesundheit von Mensch, Tier und Naturhaushalt einschließlich der bestimmungsgemäßen und sachgerechten Handhabung, Lagerung und Entsorgung sowie über Alternativen mit geringem Risiko.
 
-### Anlage 2 — (zu § 1 Absatz 1 und 2)
+### Anlage 2 — (zu § 1 Absatz 1 und 2) Liste der anerkannten Berufsabschlüsse
+
+(Fundstelle: BGBl. I 2013, 1958)
+
+Teil A
 
 1. Landwirt/Landwirtin,
 
@@ -182,10 +206,62 @@ Fertigkeiten im
 
 10. Pflanzentechnologe/Pflanzentechnologin nach der Verordnung über die Berufsausbildung zum Pflanzentechnologen und zur Pflanzentechnologin vom 12. März 2013 (BGBl. I S. 482).
 
+Teil B
+
 Florist/Floristin nach der Verordnung über die Berufsausbildung zum Floristen vom 28. Februar 1997 (BGBl. I S. 396), die durch Artikel 1 der Verordnung vom 2. Juli 2002 (BGBl. I S. 2480) geändert worden ist.
 
-### Anlage 3 — (zu § 2 Absatz 1)
+### Anlage 3 — (zu § 2 Absatz 1) Muster eines Sachkundenachweises
 
-### Anlage 4 — (zu § 4 Absatz 8)
+(Fundstelle: BGBl. I 2013, 1959; bzgl. einzelner Änderungen vgl. Fußnote)
 
-### Anlage 5 — (zu § 8)
+(nicht darstellbares Muster)
+
+### Anlage 4 — (zu § 4 Absatz 8) Muster eines Zeugnisses über eine Sachkundeprüfung
+
+(Fundstelle: BGBl. I 2013, 1960)
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . (Bezeichnung der zuständigen Stelle)
+
+Zeugnis über die Prüfung nach der Pflanzenschutz-Sachkundeverordnung
+
+| Herr/Frau . . . . . . . . . . |  |
+| --- | --- |
+| geboren am . . . . . . . . . . | in . . . . . . . . . . |
+| hat am . . . . . . . . . . |  |
+| die Prüfung über die erforderlichen Kenntnisse und Fertigkeiten für eine Tätigkeit |  |
+| im Sinne des § 9 Absatz 1 Nummer 1 bis 3 des Pflanzenschutzgesetzes |  |
+| im Sinne des § 9 Absatz 1 Nummer 4 und 5 des Pflanzenschutzgesetzes |  |
+| mit folgenden Ergebnissen bestanden: |  |
+
+| Prüfungsergebnis | Note |  |
+| --- | --- | --- |
+| Fachtheoretischer Teil |  |  |
+|  | Schriftliche Prüfung | . . . . . . . |
+|  | Mündliche Prüfung | . . . . . . . |
+| Fachpraktischer Teil | . . . . . . |  |
+
+Datum . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Unterschrift(en) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Siegel der zuständigen Stelle)
+
+### Anlage 5 — (zu § 8) Nachweis über die Teilnahme an einer Fort- oder Weiterbildungsmaßnahme zur Sachkunde im Pflanzenschutz
+
+(Fundstelle: BGBl. I 2013, 1961)
+
+| Hiermit wird bestätigt, dass |  |
+| --- | --- |
+| Herr/Frau* . . . . . . . . . . (Name des Sachkundigen) |  |
+| geboren am: . . . . . . . . . . (Geburtstag) |  |
+| am . . . . . . . . . . an der Fort- oder Weiterbildungsmaßnahme . . . . . . . . . . (Bezeichnung der Maßnahme), |  |
+| anerkannt durch . . . . . . . . . . (Bezeichnung der anerkennenden Behörde) |  |
+| zur Sachkunde nach § 9 Absatz 4 des Pflanzenschutzgesetzes teilgenommen hat. |  |
+|  | . . . . . . . . . . . . . (Ausstellungsort) |
+|  | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . (Name desjenigen, der für die Fort- oder Weiterbildungsmaßnahme verantwortlich ist) |
+
+|  | . . . . . . . . . . (Datum) |  |
+| --- | --- | --- |
+|  | . . . . . . . . . . (Unterschrift) |  |
+
+_________________ Nichtzutreffendes streichen.

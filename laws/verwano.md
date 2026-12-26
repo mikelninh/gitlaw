@@ -13,27 +13,29 @@ Zur Vermeidung oder Verminderung von Bergschäden und von anderen nachteiligen E
 
 (1) Diese Anordnung gilt für die Verwahrung von stillgelegten und stillzulegenden unterirdischen Anlagen, die durch Untersuchungs-, Gewinnungs- oder Speicherarbeiten im Sinne von § 1 des Berggesetzes der Deutschen Demokratischen Republik vom 12. Mai 1969 (GBl. I S. 29) hergestellt oder für die Durchführung dieser Arbeiten genutzt wurden oder künftig hergestellt oder genutzt werden.
 
-(2) Für die Verwahrung von gilt diese Anordnung nur, wenn diese Hohlräume oder Bauwerke für Untersuchungs-, Gewinnungs- oder Speicherarbeiten genutzt wurden oder genutzt werden.
+(2) Für die Verwahrung von
 
-a)
+a) natürlich entstandenen unterirdischen Hohlräumen (z.B. Höhlen und Grotten),
 
-b)
+b) unterirdischen Hohlräumen, die nicht für bergbauliche Zwecke hergestellt wurden,
 
-c)
+c) unterirdischen Bauwerken im Sinne der Anordnung Nr. 2 vom 2. Oktober 1958 über verfahrensrechtliche und bautechnische Bestimmungen im Bauwesen - Deutsche Bauordnung (DBO) - (Sonderdruck Nr. 287 des Gesetzblattes)
+
+gilt diese Anordnung nur, wenn diese Hohlräume oder Bauwerke für Untersuchungs-, Gewinnungs- oder Speicherarbeiten genutzt wurden oder genutzt werden.
 
 ### § 2
 
 (1) "Grubenbaue" im Sinne dieser Anordnung sind die im § 1 genannten unterirdischen Anlagen, Hohlräume und Bauwerke. Hierzu gehören insbesondere:
 
-a)
+a) unter Tage zum Zwecke einer bergbaulichen Nutzung hergestellte sowie im Versatz ausgesparte Hohlräume,
 
-b)
+b) Tagesschächte und Stollen,
 
-c)
+c) unterirdische behälterlose Speicher von Gasen oder Flüssigkeiten natürlichen oder künstlichen Ursprungs,
 
-d)
+d) zur bergbaulichen Nutzung hergestellte Bohrlöcher und infolge von Sprengungen oder Einbrüchen in Bohrlöchern entstandene Kavernen,
 
-e)
+e) festgestellte Hohlräume, die als Folgeerscheinung bergbaulicher Nutzung unbeabsichtigt im Lagerstättenhorizont oder im Deckgebirge entstanden sind.
 
 (2) "Bergbauliche Nutzung" von Grubenbauen ist jede Nutzung im Zusammenhang mit Untersuchungs-, Gewinnungs- oder Speicherarbeiten im Sinne des Berggesetzes der Deutschen Demokratischen Republik vom 12. Mai 1969.
 
@@ -47,19 +49,21 @@ e)
 
 (7) Zu den "nachteiligen Einwirkungen" gehören Bergschäden und, ohne daß die Voraussetzungen eines Bergschadens vorliegen müssen, die durch Grubenbaue verursachten
 
-a)
+a) Bodenbewegungen in der Erdkruste oder an der Tagesoberfläche, wie
 
--
+- Senkungen und Hebungen (vertikale Bewegungen)
 
--
+- Verschiebungen (horizontale Bewegungen)
 
-b)
+und die daraus abgeleiteten Streckungen, Stauchungen, Krümmungen, Schieflagen, Zerrungen und Pressungen,
 
-c)
+b) Überflutungen,
 
-d)
+c) Änderungen des Grundwasserspiegels,
 
-e)
+d) Beeinträchtigungen der Wassermenge oder -qualität der Gewässer im Sinne des Wassergesetzes vom 17. April 1963 (GBl. I S. 77),
+
+e) Verunreinigungen der Luft (z.B. durch Gasaustritte).
 
 (8) "Bergschadengefährdete Gebiete" sind Gebiete, in denen Bergschäden oder andere nachteilige Einwirkungen durch stillgelegte Grubenbaue oder sonstige stillgelegte bergbauliche Anlagen verursacht werden können oder bereits eingetreten sind.
 
@@ -69,11 +73,13 @@ e)
 
 (2) Die Bergbaubetriebe haben die künftig stillzulegenden Grubenbaue - mit Ausnahme von Bohrlöchern - und den voraussichtlichen Zeitpunkt der Stillegung in geeigneter Form so anzuzeigen, daß es möglich ist, die Zweckmäßigkeit und Art einer künftigen weiteren bergbaulichen Nutzung oder einer Nachnutzung zu prüfen.
 
-(3) Die Anzeige hat an das zuständige bilanzbeauftragte Organ*) des Staatssekretariats für Geologie zu erfolgen ------ *) z.Z. VEB Untergrundspeicher Stendal
+(3) Die Anzeige hat an das zuständige bilanzbeauftragte Organ*) des Staatssekretariats für Geologie zu erfolgen
 
-a)
+a) vor dem Beginn von Untersuchungs-, Gewinnungs- und Speicherarbeiten sowie
 
-b)
+b) im Zeitraum der Ausarbeitung des Fünfjahrplanes, in dem die Stillegung beabsichtigt ist, falls die Anzeige gemäß Buchst. a länger als 2 Jahre zurückliegt oder sich seitdem wesentliche Änderungen ergeben haben.
+
+------ *) z.Z. VEB Untergrundspeicher Stendal
 
 ### § 4
 
@@ -93,33 +99,33 @@ b)
 
 (2) Die bergschadenkundliche Analyse muß Angaben enthalten über
 
-a)
+a) den Zustand der Grubenbaue, insbesondere der tagesoberflächennahen Grubenbaue und der räumlichen Verbindungen zur Tagesoberfläche (Tagesschächte, Stollen),
 
-b)
+b) die Abbau- und Versatzverfahren,
 
-c)
+c) den geologischen, hydrogeologischen und geomechanischen Zustand der Lagerstätte und des Deckgebirges,
 
-d)
+d) bereits durchgeführte Verwahrungsarbeiten (z.B. Versatz),
 
-e)
+e) weitere Grubenbaue und unterirdische Hohlräume, die sich im Einwirkungsbereich der stillzulegenden und der bereits stillgelegten Grubenbaue befinden,
 
-f)
+f) die Nutzung und Bebauung der Tagesoberfläche,
 
-g)
+g) bereits eingetretene Bergschäden und andere nachteilige Einwirkungen und durchgeführte bergschadenkundliche Messungen (Lage- und Höhenmessungen),
 
-h)
+h) künftig noch zu erwartende Bergschäden und andere nachteilige Einwirkungen, unterteilt gemäß § 2 Abs. 7.
 
 (3) Der bergschadenkundlichen Analyse sind Übersichtskarten und rißliche Unterlagen beizufügen, auf denen insbesondere darzustellen sind
 
-a)
+a) Grubenbaue (insbesondere tagesoberflächennahe Grubenbaue, Tagesschächte und Stollen),
 
-b)
+b) der geologische und hydrogeologische Zustand der Lagerstätte und des Deckgebirges,
 
-c)
+c) weitere Grubenbaue und unterirdische Hohlräume, die sich im Einwirkungsbereich der stillzulegenden und der bereits stillgelegten Grubenbaue befinden,
 
-d)
+d) die Nutzung und Bebauung der Tagesoberfläche,
 
-e)
+e) bereits eingetretene sowie zu erwartende Bergschäden und andere nachteilige Einwirkungen (z.B. Senkungsgebiete, zu erwartende Änderungen des Grundwasserspiegels).
 
 (4) Für stillgelegte Bohrlöcher ist eine bergschadenkundliche Analyse nur erforderlich, wenn die Gefahr von Bergschäden oder anderen nachteiligen Einwirkungen (auch durch nicht geborgene, umschlossene Strahlenquellen oder durch im Bohrloch verbliebene Sprengmittel) besteht. Die bergschadenkundliche Analyse ist in vereinfachter Form, die mit der Bergbehörde abzustimmen ist, anzufertigen.
 
@@ -147,11 +153,11 @@ e)
 
 (2) Die Dokumentation gemäß Abs. 1 muß enthalten:
 
-a)
+a) einen schriftlichen Nachweis über die durchgeführten Verwahrungsarbeiten,
 
-b)
+b) Angaben über die Änderungen, die sich infolge der durchgeführten Verwahrungsarbeiten an der bergschadenkundlichen Analyse ergeben,
 
-c)
+c) Angaben über die nach Beendigung der Verwahrungsarbeiten noch zu erwartenden Bergschäden oder anderen nachteiligen Einwirkungen.
 
 (3) Der Dokumentation sind Übersichtskarten und rißliche Unterlagen beizufügen, auf denen insbesondere die verwahrten Grubenbaue und die noch zu erwartenden Bergschäden und anderen nachteiligen Einwirkungen dargestellt sind (z.B. Angabe von Einwirkungsbereichen). Ob und in welchem Umfang für verwahrte Bohrlöcher Übersichtskarten und andere rißliche Unterlagen erforderlich sind, ist mit der Bergbehörde abzustimmen.
 
@@ -177,13 +183,13 @@ c)
 
 (2) Soweit im Nachnutzungsvertrag keine abweichenden Vereinbarungen getroffen werden, gilt folgende Regelung:
 
-a)
+a) Bergschäden, die aus der bisherigen bergbaulichen Tätigkeit entstanden sind und nach dem Beginn der Nachnutzung auftreten, hat der Bergbaubetrieb zu ersetzen.
 
-b)
+b) Bergschäden, die durch die Nachnutzung der bergbaulichen Anlagen entstanden sind, hat der Nachnutzer zu ersetzen. Sind die Bergschäden durch die Nachnutzung lediglich vergrößert worden, ist der Nachnutzer entsprechend dem Anteil ersatzpflichtig.
 
-c)
+c) Die endgültige Verwahrung der stillgelegten bergbaulichen Anlagen obliegt dem Nachnutzer. Die §§ 6 bis 11 gelten entsprechend.
 
-d)
+d) Bergschäden, die aus der endgültigen Verwahrung der stillgelegten bergbaulichen Anlagen entstanden sind, hat der Nachnutzer zu ersetzen.
 
 ### § 14
 
@@ -195,13 +201,13 @@ d)
 
 (4) In der Anzeige sind anzugeben:
 
-a)
+a) Bezirk, Kreis und Gemeinde, in denen sich die stillgelegten Grubenbaue befinden,
 
-b)
+b) Bezeichnung der stillgelegten Grubenbaue (vollständiger Titel),
 
-c)
+c) Anschrift der Aufbewahrungsstelle des Schriftgutes,
 
-d)
+d) Anschrift des Anzeigenden.
 
 ### § 15
 
@@ -227,11 +233,11 @@ d)
 
 (3) In den Regelungen gemäß Abs. 2 ist insbesondere festzulegen,
 
-a)
+a) für welche Grubenbaue alten Bergbaus auf Grund des Grades der Gefährdung der Tagesoberfläche vorrangig bergschadenkundliche Analysen anzufertigen und Verwahrungsmaßnahmen einzuleiten sind,
 
-b)
+b) in welcher Reihenfolge für die Grubenbaue alten Bergbaus die bergschadenkundlichen Analysen anzufertigen sind,
 
-c)
+c) in welchen Fällen für Grubenbaue alten Bergbaus nach Einschätzung der Bergbehörde auf die Anfertigung der bergschadenkundlichen Analysen vorerst verzichtet werden kann.
 
 (4) Der Rat des Bezirkes leitet in Übereinstimmung mit der Bergbehörde langfristige Maßnahmen zur Vorbereitung und Durchführung der Verwahrung von Grubenbauen alten Bergbaus ein.
 
@@ -243,9 +249,9 @@ c)
 
 (3) Auf der Grundlage der beschlossenen Pläne veranlaßt der Rat des Bezirkes entsprechend den Schwerpunkten, die zur Vorbereitung und Durchführung der Verwahrung von Grubenbauen alten Bergbaus in den territorialen Entwicklungskonzeptionen vorgegeben sind,
 
-a)
+a) die Anfertigung bergschadenkundlicher Analysen gemäß § 17 Abs. 3 Buchstaben a und b und
 
-b)
+b) die notwendigen Maßnahmen zur Verwahrung von Grubenbauen alten Bergbaus und schafft die Voraussetzungen für die Durchführung der Verwahrungsarbeiten.
 
 (4) Der Rat des Bezirkes schließt zur Durchführung der mit den Jahresvolkswirtschaftsplänen bestätigten Maßnahmen gemäß Abs. 3 Wirtschaftsverträge mit Betrieben, Organen oder Einrichtungen ab, die für die Anfertigung bergschadenkundlicher Analysen und die Durchführung von Verwahrungsarbeiten geeignet sind. Er übergibt eine Ausfertigung der bergschadenkundlichen Analysen der Bergbehörde.
 
@@ -269,13 +275,13 @@ An die Stelle des Rates des Bezirkes tritt in den Fällen des § 17 Absätze 2 b
 
 (3) Die Anzeigen gemäß den Absätzen 1 und 2 müssen mindestens folgende Angaben erhalten:
 
-a)
+a) Art, Ort, Zeitpunkt und Ausmaß des eingetretenen Bergschadens oder der anderen nachteiligen Einwirkungen,
 
-b)
+b) eingetretene Gefährdungen und Erschwernisse,
 
-c)
+c) Art und Umfang der eingeleiteten Erstmaßnahmen,
 
-d)
+d) Name und Anschrift der die Anzeige abgebenden Person.
 
 (4) Die Absätze 1 und 2 gelten nur insoweit, als die Beschlüsse der Räte der Bezirke keine abweichenden Regelungen über die Meldung von Bergschäden und anderen nachteiligen Einwirkungen enthalten. Auch bei abweichenden Regelungen der Räte der Bezirke muß die unverzügliche Unterrichtung der Bergbehörde über Bergschäden und andere nachteilige Einwirkungen gewährleistet sein.
 
@@ -293,18 +299,18 @@ Diese Anordnung tritt mit ihrer Veröffentlichung in Kraft.
 
 Der Leiter der Obersten Bergbehörde beim Ministerrat der Deutschen Demokratischen Republik
 
-### Anhang EV — Auszug aus EinigVtr Anlage II Kapitel V Sachgebiet D Abschnitt III
+### Anhang EV — Auszug aus EinigVtr Anlage II Kapitel V Sachgebiet D Abschnitt III (BGBl. II 1990, 885, 1202)
 
-Abschnitt III
+Abschnitt III Folgendes Recht der Deutschen Demokratischen Republik bleibt mit folgenden Maßgaben in Kraft:
 
-1.
+1. a) Vorschriften der Deutschen Demokratischen Republik, die ganz oder teilweise auf Grund des Berggesetzes der Deutschen Demokratischen Republik vom 12. Mai 1969 (GBl. I Nr. 5 S. 29) oder der zu dessen Durchführung ergangenen Vorschriften erlassen worden sind und Regelungen enthalten, die nach § 64 Abs. 3, §§ 65 bis 68, 125 Abs. 4, § 129 Abs. 2 und § 131 Abs. 2 des Bundesberggesetzes vom 13. August 1980 (BGBl. I S. 1310), zuletzt geändert durch Gesetz vom 12. Februar 1990 (BGBl. I S. 215), erlassen werden können, gelten als Verordnungen im Sinne des § 176 Abs. 3 des Bundesberggesetzes
 
-a)
+mit folgenden Maßgaben:
 
-aa)
+aa) In § 176 Abs. 3 Satz 2 des Bundesberggesetzes tritt neben § 68 Abs. 1 der § 64 Abs. 3,
 
-bb)
+bb) in § 176 Abs. 3 Satz 3 des Bundesberggesetzes treten neben § 68 Abs. 2 die § 125 Abs. 4, § 129 Abs. 2 und § 131 Abs. 2.
 
-b)
+b) Die Vorschriften des Berggesetzes der Deutschen Demokratischen Republik und die auf Grund dessen erlassenen Vorschriften zur Gewährleistung der öffentlichen Sicherheit in stillgelegten Anlagen von bergbaulichen Gewinnungsbetrieben, für die ein Rechtsnachfolger nicht vorhanden oder nicht mehr feststellbar ist, oder die bis zum Tag des Wirksamwerdens des Beitritts endgültig eingestellt waren, gelten bis zum Erlaß entsprechender ordnungsbehördlicher Vorschriften der in Artikel 1 Abs. 1 des Vertrages genannten Länder und des Teiles des Landes Berlin, in dem das Grundgesetz bisher nicht galt, mit der Maßgabe weiter, daß an die Stelle der Räte der Bezirke die Landesregierungen treten.
 
-2.
+2. bis 4. ...

@@ -1,5 +1,4 @@
-# Gesetz zur Aufhebung des Fischwirtschaftsgesetzes
-und der Fischwirtschaftsverordnung
+# Gesetz zur Aufhebung des Fischwirtschaftsgesetzes und der Fischwirtschaftsverordnung
 
 **Abkürzung:** FischWiVorschrAufhG
 **Ausfertigungsdatum:** 1997-12-22

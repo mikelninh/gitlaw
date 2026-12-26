@@ -2,7 +2,8 @@
 
 **Abkürzung:** AgrarFrostBeih2024V
 **Ausfertigungsdatum:** 2024-11-11
-**Stand:** Die V tritt gem. § 10 Abs. 2 Satz 1 idF d. Art. 2 V v. 15.4.2025 I Nr. 115 mit Ablauf d. 31.12.2026 außer Kraft
+**Stand:** Geändert durch Art. 2 V v. 15.4.2025 I Nr. 115
+**Hinweis:** Die V tritt gem. § 10 Abs. 2 Satz 1 idF d. Art. 2 V v. 15.4.2025 I Nr. 115 mit Ablauf d. 31.12.2026 außer Kraft
 
 ---
 
@@ -32,6 +33,14 @@ Eine Beihilfe ist auf Antrag einem Unternehmen der landwirtschaftlichen Primärp
 
 3. dessen bereinigter Schaden nach § 4 Absatz 2 den Betrag von 7 500 Euro übersteigt.
 
+Für die Berechnung der frosteinbruchsbedingten Verringerung der Erzeugung im Schadjahr gegenüber der durchschnittlichen Erzeugung hat die zuständige Landesstelle als durchschnittliche Erzeugung den durchschnittlichen flächengebundenen Naturalertrag oder den durchschnittlichen Wert der flächengebundenen Erzeugung in Erlösen zugrunde zu legen, der
+
+1. im vorangegangenen Dreijahreszeitraum oder
+
+2. im vorhergehenden Fünfjahreszeitraums unter Ausschluss des höchsten und des niedrigsten Wertes
+
+(Basiszeitraum) erzielt wurde.
+
 ### § 3 — Antrag
 
 (1) Der Antrag auf Beihilfe ist vom Unternehmen der landwirtschaftlichen Primärproduktion bei der zuständigen Landesstelle unter Einhaltung der von der Landesstelle vorgegebenen Form und Frist, aber spätestens zum 8. Januar 2025 zu stellen. Anträge, die nach dem in Satz 1 genannten Zeitpunkt gestellt werden, sind abzulehnen.
@@ -46,9 +55,19 @@ Eine Beihilfe ist auf Antrag einem Unternehmen der landwirtschaftlichen Primärp
 
 4. die Höhe der durchschnittlichen Erzeugung nach § 2 Satz 2,
 
-5. bezogen auf die betroffenen Kulturarten jeweils die Höhe des Hektarertrags und der Erlöse a)im Durchschnitt im Basiszeitraum,b)im Schadjahr, im Durchschnitt im Basiszeitraum, im Schadjahr,
+5. bezogen auf die betroffenen Kulturarten jeweils die Höhe des Hektarertrags und der Erlöse
 
-6. die Erklärung, a)ob und in welcher Höhe dem Unternehmen Versicherungsleistungen oder sonstige Zahlungen nach § 6 Absatz 1 Satz 2 bewilligt oder gewährt wurden oder werden undb)dass der Datenabgleich nach Absatz 3 zur Kenntnis genommen wurde.Die zuständige Landesstelle kann zusätzliche Angaben sowie Nachweise verlangen, soweit dies zur Entscheidung über einen Antrag erforderlich ist. ob und in welcher Höhe dem Unternehmen Versicherungsleistungen oder sonstige Zahlungen nach § 6 Absatz 1 Satz 2 bewilligt oder gewährt wurden oder werden und dass der Datenabgleich nach Absatz 3 zur Kenntnis genommen wurde.
+a) im Durchschnitt im Basiszeitraum,
+
+b) im Schadjahr,
+
+6. die Erklärung,
+
+a) ob und in welcher Höhe dem Unternehmen Versicherungsleistungen oder sonstige Zahlungen nach § 6 Absatz 1 Satz 2 bewilligt oder gewährt wurden oder werden und
+
+b) dass der Datenabgleich nach Absatz 3 zur Kenntnis genommen wurde.
+
+Die zuständige Landesstelle kann zusätzliche Angaben sowie Nachweise verlangen, soweit dies zur Entscheidung über einen Antrag erforderlich ist.
 
 (3) Die zuständige Landesstelle ist insbesondere verpflichtet, Folgendes durchzuführen:
 
@@ -65,6 +84,8 @@ Eine Beihilfe ist auf Antrag einem Unternehmen der landwirtschaftlichen Primärp
 2. dem Hektarerlös im Schadjahr, der das Produkt aus Hektarertrag und Preis ist, und
 
 3. der Anbaufläche im Schadjahr in Hektar.
+
+Der Hektarerlös nach Nummer 2 ist vom Hektarerlös nach Nummer 1 zu subtrahieren. Die Differenz ist mit der Anbaufläche nach Nummer 3 zu multiplizieren. Der Schaden kann auch auf Basis von Durchschnitts- oder regionalen Referenzwerten berechnet werden.
 
 (2) Zur Berechnung des bereinigten Schadens ist der nach Absatz 1 berechnete Schaden um aufgrund des Frosteinbruchs nicht entstandene Kosten zu verringern. Die nicht entstandenen Kosten können von der zuständigen Landesstelle anhand von Durchschnitts- oder regionalen Referenzwerten bestimmt werden.
 
@@ -94,6 +115,8 @@ Zum Zweck der Überwachung haben die antragstellenden Unternehmen den zuständig
 
 4. die erforderliche Unterstützung zu gewähren.
 
+Fordert eine der in Satz 1 genannten Behörden ein antragstellendes Unternehmen schriftlich oder elektronisch auf, Auskünfte zu erteilen oder Belege einzureichen, so können die Auskünfte oder Belege schriftlich oder elektronisch übermittelt werden.
+
 ### § 8 — Datenschutz
 
 Zum Zwecke der Bewilligung eines Antrags auf Beihilfe sowie zur Durchführung von Kontrollen dürfen die zuständigen Landesstellen die erforderlichen personen- und betriebsbezogenen Daten nach der Anlage des Marktorganisationsgesetzes verarbeiten.
@@ -105,6 +128,8 @@ Zur Erfüllung der Mitteilungspflichten nach Artikel 2 Absatz 2 der Durchführun
 1. die Höhe der ausgezahlten Beihilfen sowie
 
 2. die Anzahl der Beihilfeempfänger, getrennt nach Obst- und Weinbauunternehmen.
+
+Betreibt ein Unternehmen sowohl Obst- als auch Weinbau, ist für die Zuordnung nach Nummer 2 ausschlaggebend, in welchem Sektor der höhere Schaden entstanden ist.
 
 ### § 10 — Inkrafttreten, Außerkrafttreten
 

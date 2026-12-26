@@ -2,7 +2,8 @@
 
 **Abkürzung:** SeeFischG
 **Ausfertigungsdatum:** 1984-07-12
-**Stand:** Neugefasst durch Bek. v. 6.7.1998 I 1791;
+**Stand:** zuletzt geändert durch Art. 8 G v. 18.6.2026 I Nr. 184
+**Hinweis:** Neugefasst durch Bek. v. 6.7.1998 I 1791;
 
 ---
 
@@ -12,7 +13,13 @@
 
 1. der Regelung der Seefischerei und
 
-2. der Durchführung der Bestimmungen des Vertrages über die Arbeitsweise der Europäischen Union sowie der Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union, die zur Regelung der Ausübung der Seefischerei oder der Freizeitfischerei im Hinblick auf den Schutz der Fischbestände und die Erhaltung der biologischen Schätze des Meeres, die Überwachung oder die Strukturpolitik der Europäischen Union für die Fischwirtschaft erlassen worden sind (Fischereirecht der Europäischen Union), insbesondere der a)Verordnung (EG) Nr. 1005/2008 des Rates vom 29. September 2008 über ein Gemeinschaftssystem zur Verhinderung, Bekämpfung und Unterbindung der illegalen, nicht gemeldeten und unregulierten Fischerei, zur Änderung der Verordnungen (EWG) Nr. 2847/93, (EG) Nr. 1936/2001 und (EG) Nr. 601/2004 und zur Aufhebung der Verordnungen (EG) Nr. 1093/94 und (EG) Nr. 1447/1999 (ABl. L 286 vom 29.10.2008, S. 1) in der jeweils geltenden Fassung,b)Verordnung (EG) Nr. 1224/2009 des Rates vom 20. November 2009 zur Einführung einer gemeinschaftlichen Kontrollregelung zur Sicherstellung der Einhaltung der Vorschriften der gemeinsamen Fischereipolitik und zur Änderung der Verordnungen (EG) Nr. 847/96, (EG) Nr. 2371/2002, (EG) Nr. 811/2004, (EG) Nr. 768/2005, (EG) Nr. 2115/2005, (EG) Nr. 2166/2005, (EG) Nr. 388/2006, (EG) Nr. 509/2007, (EG) Nr. 676/2007, (EG) Nr. 1098/2007, (EG) Nr. 1300/2008, (EG) Nr. 1342/2008 sowie zur Aufhebung der Verordnungen (EWG) Nr. 2847/93, (EG) Nr. 1627/94 und (EG) Nr. 1966/2006 (ABl. L 343 vom 22.12.2009, S. 1) in der jeweils geltenden Fassung undc)Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union, die im Rahmen der in den Buchstaben a und b genannten Verordnungen erlassen worden sind, in der jeweils geltenden Fassung. Verordnung (EG) Nr. 1005/2008 des Rates vom 29. September 2008 über ein Gemeinschaftssystem zur Verhinderung, Bekämpfung und Unterbindung der illegalen, nicht gemeldeten und unregulierten Fischerei, zur Änderung der Verordnungen (EWG) Nr. 2847/93, (EG) Nr. 1936/2001 und (EG) Nr. 601/2004 und zur Aufhebung der Verordnungen (EG) Nr. 1093/94 und (EG) Nr. 1447/1999 (ABl. L 286 vom 29.10.2008, S. 1) in der jeweils geltenden Fassung, Verordnung (EG) Nr. 1224/2009 des Rates vom 20. November 2009 zur Einführung einer gemeinschaftlichen Kontrollregelung zur Sicherstellung der Einhaltung der Vorschriften der gemeinsamen Fischereipolitik und zur Änderung der Verordnungen (EG) Nr. 847/96, (EG) Nr. 2371/2002, (EG) Nr. 811/2004, (EG) Nr. 768/2005, (EG) Nr. 2115/2005, (EG) Nr. 2166/2005, (EG) Nr. 388/2006, (EG) Nr. 509/2007, (EG) Nr. 676/2007, (EG) Nr. 1098/2007, (EG) Nr. 1300/2008, (EG) Nr. 1342/2008 sowie zur Aufhebung der Verordnungen (EWG) Nr. 2847/93, (EG) Nr. 1627/94 und (EG) Nr. 1966/2006 (ABl. L 343 vom 22.12.2009, S. 1) in der jeweils geltenden Fassung und Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union, die im Rahmen der in den Buchstaben a und b genannten Verordnungen erlassen worden sind, in der jeweils geltenden Fassung.
+2. der Durchführung der Bestimmungen des Vertrages über die Arbeitsweise der Europäischen Union sowie der Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union, die zur Regelung der Ausübung der Seefischerei oder der Freizeitfischerei im Hinblick auf den Schutz der Fischbestände und die Erhaltung der biologischen Schätze des Meeres, die Überwachung oder die Strukturpolitik der Europäischen Union für die Fischwirtschaft erlassen worden sind (Fischereirecht der Europäischen Union), insbesondere der
+
+a) Verordnung (EG) Nr. 1005/2008 des Rates vom 29. September 2008 über ein Gemeinschaftssystem zur Verhinderung, Bekämpfung und Unterbindung der illegalen, nicht gemeldeten und unregulierten Fischerei, zur Änderung der Verordnungen (EWG) Nr. 2847/93, (EG) Nr. 1936/2001 und (EG) Nr. 601/2004 und zur Aufhebung der Verordnungen (EG) Nr. 1093/94 und (EG) Nr. 1447/1999 (ABl. L 286 vom 29.10.2008, S. 1) in der jeweils geltenden Fassung,
+
+b) Verordnung (EG) Nr. 1224/2009 des Rates vom 20. November 2009 zur Einführung einer gemeinschaftlichen Kontrollregelung zur Sicherstellung der Einhaltung der Vorschriften der gemeinsamen Fischereipolitik und zur Änderung der Verordnungen (EG) Nr. 847/96, (EG) Nr. 2371/2002, (EG) Nr. 811/2004, (EG) Nr. 768/2005, (EG) Nr. 2115/2005, (EG) Nr. 2166/2005, (EG) Nr. 388/2006, (EG) Nr. 509/2007, (EG) Nr. 676/2007, (EG) Nr. 1098/2007, (EG) Nr. 1300/2008, (EG) Nr. 1342/2008 sowie zur Aufhebung der Verordnungen (EWG) Nr. 2847/93, (EG) Nr. 1627/94 und (EG) Nr. 1966/2006 (ABl. L 343 vom 22.12.2009, S. 1) in der jeweils geltenden Fassung und
+
+c) Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union, die im Rahmen der in den Buchstaben a und b genannten Verordnungen erlassen worden sind, in der jeweils geltenden Fassung.
 
 (2) In der Ausschließlichen Wirtschaftszone der Bundesrepublik Deutschland gelten das Fischereirecht der Europäischen Union, dieses Gesetz, die auf Grund dieses Gesetzes erlassenen Rechtsvorschriften sowie die sonstigen seefischereirechtlichen Vorschriften des Bundes auch für die Ausübung der Seefischerei von Fischereifahrzeugen aus, die nicht berechtigt sind, die Bundesflagge zu führen.
 
@@ -46,13 +53,29 @@
 
 (3) Sonstige Zuständigkeitsregelungen, insbesondere in diesem Gesetz sowie in den Bereichen der gemeinsamen Marktorganisation für Fischereierzeugnisse der Europäischen Union und der Strukturpolitik der Europäischen Union für die Fischwirtschaft, bleiben unberührt.
 
-(4) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates auf Antrag eines Landes die Zuständigkeit der Bundesanstalt zur Überwachung der Seefischerei nach Absatz 1 in Verbindung mit Nummer 1 der Anlage auf das in Satz 2 bezeichnete Gebiet des antragstellenden Landes auszudehnen, soweit dies für eine einheitliche Überwachungstätigkeit förderlich ist. Das Gebiet im Sinne des Satzes 1 ist durch die seewärtige Grenze des Küstenmeeres landwärts bis zu einer Linie, die drei Seemeilen von der Basislinie entfernt ist, bestimmt.
+(4) Das Bundesministerium für Landwirtschaft, Ernährung und Heimat wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates auf Antrag eines Landes die Zuständigkeit der Bundesanstalt zur Überwachung der Seefischerei nach Absatz 1 in Verbindung mit Nummer 1 der Anlage auf das in Satz 2 bezeichnete Gebiet des antragstellenden Landes auszudehnen, soweit dies für eine einheitliche Überwachungstätigkeit förderlich ist. Das Gebiet im Sinne des Satzes 1 ist durch die seewärtige Grenze des Küstenmeeres landwärts bis zu einer Linie, die drei Seemeilen von der Basislinie entfernt ist, bestimmt.
 
-(5) Das Bundesministerium für Ernährung und Landwirtschaft wird ferner ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates die Zuständigkeit der Bundesanstalt auf eine in der Rechtsverordnung näher zu bezeichnende Aufgabe im Rahmen des Fischereirechts der Europäischen Union auszudehnen, soweit dies für eine einheitliche Anwendung und Durchsetzung des Fischereirechts der Europäischen Union förderlich ist und die zusätzliche Aufgabe in einem sachlichen Zusammenhang zu einer von der Bundesanstalt nach Absatz 1 in Verbindung mit der Anlage oder nach § 6 wahrzunehmenden Aufgabe steht.
+(5) Das Bundesministerium für Landwirtschaft, Ernährung und Heimat wird ferner ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates die Zuständigkeit der Bundesanstalt auf eine in der Rechtsverordnung näher zu bezeichnende Aufgabe im Rahmen des Fischereirechts der Europäischen Union auszudehnen, soweit dies für eine einheitliche Anwendung und Durchsetzung des Fischereirechts der Europäischen Union förderlich ist und die zusätzliche Aufgabe in einem sachlichen Zusammenhang zu einer von der Bundesanstalt nach Absatz 1 in Verbindung mit der Anlage oder nach § 6 wahrzunehmenden Aufgabe steht.
 
 (6) Bei Festlegung von Art und Umfang der Maßnahmen zur Überwachung der Einhaltung von fischereilichen Rechtsvorschriften, die unmittelbar dem Schutz von Meeresgebieten im Bereich der Ausschließlichen Wirtschaftszone im Sinne des § 57 des Bundesnaturschutzgesetzes dienen, beteiligt die Bundesanstalt das Bundesamt für Naturschutz. Die Ergebnisse der Überwachung sind dem Bundesamt für Naturschutz zu übermitteln, soweit dies für dessen Aufgabenerfüllung nach Satz 1 erforderlich ist.
 
-(7) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates Behörden der Zollverwaltung oder der Bundespolizei ganz oder teilweise die Überwachung und Unterstützung der Seefischerei (Fischereiaufsicht) seewärts der äußeren Begrenzung des Küstenmeeres der Bundesrepublik Deutschland zu übertragen und dabei die Zusammenarbeit mit der Bundesanstalt zu regeln. Rechtsverordnungen nach Satz 1 bedürfen im Falle der Zollverwaltung des Einvernehmens des Bundesministeriums der Finanzen und im Falle der Bundespolizei des Einvernehmens des Bundesministeriums des Innern, für Bau und Heimat. In der Rechtsverordnung nach Satz 1 kann die Fischereiaufsicht auch auf das in einer Rechtsverordnung nach Absatz 4 bezeichnete Gebiet nach Anhörung des jeweiligen Landes übertragen werden. Soweit Behörden der Zollverwaltung oder der Bundespolizei Aufgaben nach Satz 1 übertragen werden, unterstehen sie der Fachaufsicht des Bundesministeriums für Ernährung und Landwirtschaft. Die Zuständigkeiten und Befugnisse der Bundesanstalt bleiben unberührt.
+(7) Das Bundesministerium für Landwirtschaft, Ernährung und Heimat wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates Behörden der Zollverwaltung oder der Bundespolizei ganz oder teilweise die Überwachung und Unterstützung der Seefischerei (Fischereiaufsicht) seewärts der äußeren Begrenzung des Küstenmeeres der Bundesrepublik Deutschland zu übertragen und dabei die Zusammenarbeit mit der Bundesanstalt zu regeln. Rechtsverordnungen nach Satz 1 bedürfen im Falle der Zollverwaltung des Einvernehmens des Bundesministeriums der Finanzen und im Falle der Bundespolizei des Einvernehmens des Bundesministeriums des Innern. In der Rechtsverordnung nach Satz 1 kann die Fischereiaufsicht auch auf das in einer Rechtsverordnung nach Absatz 4 bezeichnete Gebiet nach Anhörung des jeweiligen Landes übertragen werden. Soweit Behörden der Zollverwaltung oder der Bundespolizei Aufgaben nach Satz 1 übertragen werden, unterstehen sie der Fachaufsicht des Bundesministeriums für Landwirtschaft, Ernährung und Heimat. Die Zuständigkeiten und Befugnisse der Bundesanstalt bleiben unberührt.
+
+### § 2a — Fanglizenzen; Verordnungsermächtigung
+
+(1) Einer Person ohne Wohnsitz oder Sitz im Inland wird eine Fanglizenz nur erteilt, wenn sie der Bundesanstalt eine Person nach Absatz 3 (beauftragte Person) benennt.
+
+(2) Dem Fanglizenzinhaber ist die gewerbliche Nutzung lebender aquatischer Ressourcen mit einem Fischereifahrzeug untersagt, wenn
+
+1. er über keinen Wohnsitz oder Sitz im Inland verfügt und
+
+2. für ihn keine beauftragte Person benannt ist.
+
+Im Falle des Satzes 1 kann die Bundesanstalt eine Fanglizenz aufheben; die §§ 48 und 49 des Verwaltungsverfahrensgesetzes bleiben unberührt. Der Fanglizenzinhaber hat der Bundesanstalt den Eintritt eines Umstandes nach Satz 1 Nummer 1 oder 2 unverzüglich anzuzeigen.
+
+(3) Eine beauftragte Person ist eine Person mit Sitz oder Wohnsitz im Inland, die bevollmächtigt ist, den Fanglizenzinhaber in allen den Fischereibetrieb betreffenden Angelegenheiten zu vertreten. Die beauftragte Person ist Zustellungsadressatin für alle verwaltungsrechtlichen Angelegenheiten; sie ist verpflichtet, Maßnahmen der zuständigen Fischereibehörde und der sonstigen zuständigen Stellen der Fischereiverwaltung unverzüglich dem Fanglizenzinhaber mitzuteilen. Die beauftragte Person kann auch die beauftragte Person im Sinne von § 2 Absatz 4 des Flaggenrechtsgesetzes sein.
+
+(4) Das Bundesministerium für Landwirtschaft, Ernährung und Heimat wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates zur Durchführung des Absatzes 1 in Verbindung mit Absatz 3 den Nachweis der Verantwortlichkeit der beauftragten Person und die hierfür erforderlichen Anzeigepflichten zu regeln sowie die sich bei Wegfall dieses Nachweises ergebenden Folgen für die Fanglizenz zu bestimmen.
 
 ### § 3 — Fangerlaubnisse
 
@@ -63,6 +86,16 @@
 2. eine der drei zuletzt erteilten Fangerlaubnisse erheblich überschritten oder mißbraucht worden ist oder
 
 3. Tatsachen die Annahme rechtfertigen, daß der Antragsteller die Fangerlaubnis nicht selbst nutzen wird.
+
+Die Fangerlaubnis wird nur erteilt, soweit der Antragsteller die Seefischerei mit Fischereifahrzeugen ausüben will, die bereits in den Jahren 1986 oder 1987 auf Grund einer Fangerlaubnis betrieben wurden oder deren Bau oder Anschaffung mit Mitteln des Bundes oder der Länder gefördert wurde oder wird. Abweichend von Satz 4 kann eine Fangerlaubnis mit Zustimmung des Bundesministeriums für Landwirtschaft, Ernährung und Heimat für den Betrieb eines Fischereifahrzeuges erteilt werden,
+
+1. für das die Befugnis zum Führen der Bundesflagge gemäß § 11 Absatz 1 oder Absatz 2 des Flaggenrechtsgesetzes verliehen wurde,
+
+2. das ein Fahrzeug ersetzt, welches in Totalverlust geraten ist, sofern seine Bruttoraumzahl (BRZ) nicht größer oder seine Maschinenleistung in Kilowatt (kW) nicht stärker ist als die des verlorengegangenen Fahrzeugs,
+
+3. das ein Fahrzeug ersetzt, das einem Flottensegment angehört, bei dem die durch in § 1 Absatz 3 bezeichnete Rechtsakte festgesetzte Teilkapazitätsobergrenze für die deutsche Fischereiflotte bereits unterschritten ist, sofern seine Bruttoraumzahl nicht größer oder seine Maschinenleistung in Kilowatt nicht stärker ist als die des ersetzten Fahrzeugs; eine derartige Ersetzung ist jedoch auch dann möglich, wenn hierdurch die Kapazität in dem betreffenden Flottensegment verringert wird.
+
+Die Fangerlaubnis darf mit der Auflage versehen werden, dass die Fangdaten je Hol in das Logbuch einzutragen sind. Sie darf mit den Nebenbestimmungen versehen werden, die im fischereilichen Interesse oder zur Durchführung des Fischereirechts der Europäischen Union erforderlich sind.
 
 (2) Bei der Bemessung der Zuteilungen soll der Leistungsfähigkeit und Eignung der Fischereibetriebe, ihrer bisherigen Teilnahme an der betreffenden Fischerei, dem wirtschaftlichen Einsatz der Fischereiflotte und der bestmöglichen Versorgung des Marktes Rechnung getragen werden; ferner kann berücksichtigt werden, ob Fischereibetriebe durch ein Verbot oder eine andere Beschränkung des Fischfangs besonders betroffen sind.
 
@@ -79,6 +112,8 @@ Die Seefischerei bedarf einer besonderen Genehmigung, wenn sie
 1. von Fischereifahrzeugen aus, die nicht berechtigt sind, die Flagge eines Mitgliedstaates der Europäischen Union zu führen, in der Ausschließlichen Wirtschaftszone oder im Küstenmeer oder
 
 2. von Fischereifahrzeugen aus, die berechtigt sind, die Flagge eines anderen Mitgliedstaates der Europäischen Union als der Bundesrepublik Deutschland zu führen, innerhalb des Küstenmeeres
+
+ausgeübt wird, soweit diese Fahrzeuge nicht auf Grund des Fischereirechts der Europäischen Union einen Rechtsanspruch auf die Fischerei haben. Die besonderen Genehmigungen erteilt die Bundesanstalt. Die Genehmigung der Seefischerei im Küstenmeer nach den Sätzen 1 und 2 erfolgt im Benehmen mit der jeweils für Fischerei zuständigen Landesbehörde. § 3 Abs. 1, 2, 3 Satz 3 und Abs. 5 gilt entsprechend.
 
 ### § 5 — Überwachung der Fischerei auf See
 
@@ -116,6 +151,8 @@ Die Bundesanstalt und die Länder können ihre Kontrollbeamten zu Gemeinschaftsi
 
 2. Gesetzen und Rechtsverordnungen, die im Rahmen der in Nummer 1 bezeichneten Rechtsakte erlassen worden sind,
 
+unterliegen.
+
 (2) Die Zollbehörden können
 
 1. Sendungen einschließlich der Beförderungsmittel, Behälter, Lade- und Verpackungsmittel von Fischereierzeugnissen bei der Einfuhr, Ausfuhr und Durchfuhr zur Überprüfung anhalten,
@@ -126,7 +163,7 @@ Die Bundesanstalt und die Länder können ihre Kontrollbeamten zu Gemeinschaftsi
 
 ### § 9a — Datenverarbeitung durch Zollverwaltung und Bundespolizei
 
-(1) Soweit das Bundesministerium der Zollverwaltung oder der Bundespolizei durch Rechtsverordnung die Überwachung der Seefischerei nach § 2 Absatz 7 übertragen hat, sind die Zollverwaltung oder die Bundespolizei berechtigt, Daten über Position, Flagge, Name, Rufkennzeichen und Tätigkeit von Fischereifahrzeugen durch Sichtkontrollen zu erheben, zu speichern und unverzüglich an die Bundesanstalt zu übermitteln. Dies gilt, soweit
+(1) Soweit das Bundesministerium für Landwirtschaft, Ernährung und Heimat der Zollverwaltung oder der Bundespolizei durch Rechtsverordnung die Überwachung der Seefischerei nach § 2 Absatz 7 übertragen hat, sind die Zollverwaltung oder die Bundespolizei berechtigt, Daten über Position, Flagge, Name, Rufkennzeichen und Tätigkeit von Fischereifahrzeugen durch Sichtkontrollen zu erheben, zu speichern und unverzüglich an die Bundesanstalt zu übermitteln. Dies gilt, soweit
 
 1. die Daten erforderlich sind zur Überwachung der Seefischerei in Fanggebieten, die nicht von dem jeweiligen Schiffssicherheitszeugnis umfasst sind, oder
 
@@ -170,6 +207,14 @@ Die Bundesanstalt richtet eine Internetseite nach Maßgabe der Artikel 114 bis 1
 
 2. den Kapitän eines Fischereifahrzeugs, der auf Grund eines Befähigungszeugnisses der Bundesrepublik Deutschland für den nautischen Dienst auf Fischereifahrzeugen zum Führen von Fischereifahrzeugen befugt ist.
 
+Die Punkte werden für jeden schweren Verstoß
+
+1. im Fall des Inhabers einer Fanglizenz durch die Bundesanstalt,
+
+2. im Fall des Kapitäns eines Fischereifahrzeugs durch die für das Bußgeld- oder Strafverfahren zuständige Behörde
+
+festgesetzt. Die nach Satz 3 Nummer 2 zuständige Behörde hat unverzüglich die festgesetzten Punkte unter Angabe des Verstoßes der Bundesanstalt zur Eintragung in die nach § 14 errichtete nationale Verstoßdatei mitzuteilen.
+
 (2) Die näheren Einzelheiten zum Punktesystem in den Fällen des Absatzes 1 Satz 2 Nummer 1, einschließlich der für einen schweren Verstoß jeweils geltenden Punktzahl, bestimmen sich nach der Durchführungsverordnung (EU) Nr. 404/2011 der Kommission vom 8. April 2011 mit Durchführungsbestimmungen zu der Verordnung (EG) Nr. 1224/2009 des Rates zur Einführung einer gemeinschaftlichen Kontrollregelung zur Sicherstellung der Einhaltung der Vorschriften der gemeinsamen Fischereipolitik.
 
 (3) In Fällen des Absatzes 1 Satz 2 Nummer 2 wird für eine Straftat oder Ordnungswidrigkeit nach den §§ 18 und 19, die der Ahndung einer Vorschrift des Fischereirechts der Europäischen Union dient, die nach dem Fischereirecht der Europäischen Union Gegenstand der Punktevergabe bei schweren Verstößen in Fällen des Absatzes 1 Satz 2 Nummer 1 ist, eine bestimmte Anzahl von Punkten festgesetzt, soweit
@@ -177,6 +222,8 @@ Die Bundesanstalt richtet eine Internetseite nach Maßgabe der Artikel 114 bis 1
 1. die Straftat oder Ordnungswidrigkeit nach Maßgabe des Satzes 2 in einer Rechtsverordnung nach § 15 Absatz 1 Nummer 11 bezeichnet ist und
 
 2. die Tat darüber hinaus einen schweren Verstoß im Sinne des Artikels 3 Absatz 2 der Verordnung (EG) Nr. 1005/2008 darstellt.
+
+Bei der Bezeichnung im Sinne des Satzes 1 Nummer 1 sind die Straftaten und Ordnungswidrigkeiten unter Zugrundelegung der Einstufungen der zu ahndenden Vorschriften in das System zur Vergabe von Punkten nach dem Fischereirecht der Europäischen Union mit einem Punkt bis zu sieben Punkten zuzuordnen. Sind durch eine Handlung mehrere Zuwiderhandlungen begangen worden, so wird nur die Zuwiderhandlung mit der höchsten Punktzahl eingetragen. Bei der Festsetzung der Punkte ist die zuständige Behörde an die rechtskräftige Entscheidung über die Straftat oder die bestandskräftige oder rechtskräftige Entscheidung über die Ordnungswidrigkeit gebunden.
 
 (4) Hat der Kapitän eines Fischereifahrzeugs
 
@@ -187,6 +234,8 @@ Die Bundesanstalt richtet eine Internetseite nach Maßgabe der Artikel 114 bis 1
 3. zum dritten Mal 18 Punkte oder mehr erreicht, gilt er für einen Zeitraum von acht Monaten,
 
 4. zum vierten Mal 18 Punkte oder mehr erreicht, gilt er für einen Zeitraum von einem Jahr
+
+als unzuverlässig im Sinne der seeschifffahrtsrechtlichen Vorschriften über den Erwerb der Befähigungszeugnisse für nautische Schiffsoffiziere. Das Bundesamt für Seeschifffahrt und Hydrographie ordnet für den jeweiligen Zeitraum das Ruhen des Befähigungszeugnisses an. Der Kapitän hat das Befähigungszeugnis dem Bundesamt für Seeschifffahrt und Hydrographie unverzüglich zu übergeben. Die Erteilung oder Wiedererteilung eines Befähigungszeugnisses niedrigerer oder gleicher Ordnung für den nautischen Schiffsdienst auf Fischereifahrzeugen ist für die Dauer des Ruhens nicht zulässig; die Erteilung oder Wiedererteilung eines Befähigungszeugnisses für den nautischen oder technischen Schiffsdienst auf anderen Kauffahrteischiffen als Fischereifahrzeugen ist zulässig. Ein Befähigungszeugnis für den nautischen oder technischen Schiffsdienst auf anderen Kauffahrteischiffen als Fischereifahrzeugen ist auf Antrag zu erteilen oder wiederzuerteilen, soweit die Voraussetzungen für die Erteilung oder Wiedererteilung vorliegen. Nach dem Ablauf der sich aus Satz 1, auch in Verbindung mit Satz 7, ergebenden Frist werden alle Punkte unverzüglich gelöscht, wenn innerhalb der Frist keine weiteren Punkte gegen ihn festgesetzt worden sind. Anderenfalls verlängert sich die Frist und das Ruhen des Befähigungszeugnisses je Punkt um einen weiteren Monat.
 
 (5) Abweichend von Absatz 4 und über das Vorliegen der persönlichen Unzuverlässigkeit nach den seeschifffahrtsrechtlichen Vorschriften über den Erwerb der Befähigungszeugnisse für nautische Schiffsoffiziere hinaus gilt der Kapitän eines Fischereifahrzeugs, der zum fünften Mal 18 Punkte oder mehr erreicht hat, als persönlich ungeeignet für den Erwerb oder den Besitz eines Befähigungszeugnisses für den nautischen Schiffsdienst auf Fischereifahrzeugen. Das Bundesamt für Seeschifffahrt und Hydrographie hat das Befähigungszeugnis zu entziehen; im Übrigen sind die seeschifffahrtsrechtlichen Vorschriften über den Erwerb der Befähigungszeugnisse für nautische Schiffsoffiziere hinsichtlich des Erlöschens und der Übergabe des erloschenen Befähigungszeugnisses und des Eintrages in das Seeleute-Befähigungs-Verzeichnis anzuwenden. Ist die Entziehung des Befähigungszeugnisses infolge der Unzuverlässigkeit bestandskräftig angeordnet worden, werden alle Punkte unverzüglich gelöscht. Ein Befähigungszeugnis darf, unbeschadet der seeschifffahrtsrechtlichen Vorschriften über den Erwerb der Befähigungszeugnisse für nautische Schiffsoffiziere, frühestens ein Jahr nach Wirksamkeit der Entziehung wiedererteilt werden. Die Frist beginnt mit der Übergabe des Befähigungszeugnisses nach den seeschifffahrtsrechtlichen Vorschriften über den Erwerb der Befähigungszeugnisse für nautische Schiffsoffiziere an das Bundesamt für Seeschifffahrt und Hydrographie. Die Erteilung oder Wiedererteilung eines Befähigungszeugnisses für den nautischen oder technischen Schiffsdienst auf anderen Kauffahrteischiffen als Fischereifahrzeugen ist ungeachtet der Regelungen nach den Sätzen 1 bis 5 zulässig. Ein Befähigungszeugnis für den nautischen oder technischen Schiffsdienst auf anderen Kauffahrteischiffen als Fischereifahrzeugen ist auf Antrag zu erteilen oder wiederzuerteilen, soweit die Voraussetzungen für die Erteilung oder Wiedererteilung vorliegen.
 
@@ -200,6 +249,8 @@ Die Bundesanstalt richtet eine Internetseite nach Maßgabe der Artikel 114 bis 1
 
 2. zu Sanktionszwecken auch an die jeweils für die Verfolgung und Ahndung von Verstößen zuständige Behörde des Drittlands, dessen Flagge das Fischereifahrzeug führt,
 
+und setzt den Kapitän von der Übermittlung der Daten nach Nummer 1 oder 2 unverzüglich in Kenntnis.
+
 (9) Widerspruch und Anfechtungsklage gegen die Festsetzung von Punkten, die Aussetzung oder die Entziehung der Fanglizenz in Fällen des Absatzes 1 Satz 2 Nummer 1 sowie gegen die Anordnung des Ruhens oder die Entziehung des Befähigungszeugnisses in den Fällen des Absatzes 1 Satz 2 Nummer 2, auch in Verbindung mit Absatz 8, haben keine aufschiebende Wirkung.
 
 ### § 14 — Nationale Verstoßdatei
@@ -212,11 +263,15 @@ Die Bundesanstalt richtet eine Internetseite nach Maßgabe der Artikel 114 bis 1
 
 3. bei Ausübung der Seefischerei im Küstenmeer oder der Ausschließlichen Wirtschaftszone begangen worden sind.
 
+Die Gerichte, Staatsanwaltschaften und die Fischereiaufsichtsbehörden des Bundes und der Länder übermitteln der Bundesanstalt unverzüglich die nach Satz 2 zu speichernden oder zu einer Änderung oder Löschung einer Eintragung führenden Daten. Die Bundesanstalt trägt die ihr nach Satz 3, auch in Verbindung mit § 13 Absatz 1 Satz 3 Nummer 2, mitgeteilten Daten und die von ihr im Rahmen einer Festsetzung nach § 13 Absatz 1 Satz 3 Nummer 1 oder Nummer 2 zu speichernden oder zu einer Änderung oder Löschung einer Eintragung führenden Daten im Sinne des Satzes 2 in die nationale Verstoßdatei ein. Die für die Fischereiaufsicht zuständigen Behörden des Bundes und der Länder können in die nationale Verstoßdatei Einsicht nehmen und die Daten im Rahmen von Ordnungswidrigkeitenverfahren und Verfahren zur Punktefestsetzung nach § 13 verwenden.
+
 (2) Soweit das Löschen der in der Verstoßdatei gespeicherten Daten nicht in unmittelbar geltenden Rechtsakten der Europäischen Union über die Einführung einer gemeinschaftlichen Kontrollregelung zur Sicherstellung der Einhaltung der Vorschriften der gemeinsamen Fischereipolitik geregelt ist, wird eine Eintragung
 
 1. in Zusammenhang mit einer Straftat nach Ablauf von fünf Jahren ab dem auf das Jahr ihrer Aufzeichnung folgenden Jahr,
 
 2. in allen übrigen Fällen nach Ablauf von drei Kalenderjahren ab dem auf das Jahr ihrer Aufzeichnung folgenden Jahr
+
+unverzüglich gelöscht.
 
 (3) Die Bundesanstalt ist befugt, in der nationalen Verstoßdatei die folgenden Daten zu erheben und zu speichern:
 
@@ -242,9 +297,11 @@ Die Bundesanstalt richtet eine Internetseite nach Maßgabe der Artikel 114 bis 1
 
 11. rechtskräftige oder bestandskräftige Entscheidungen einer Behörde über die Aussetzung oder die Entziehung der Fanglizenz, Nebenbestimmungen, Datum der Rechtskraft oder Bestandskraft der Entscheidung,
 
-12. rechtskräftige oder bestandskräftige Entscheidungen einer Behörde über das Ruhen, die Entziehung oder die Wiedererteilung eines Befähigungszeugnisses für den nautischen Schiffsdienst auf Fischereifahrzeugen oder eines Anerkennungsvermerks nach den seeschifffahrtsrechtlichen Vorschriften über den Erwerb der Befähigungszeugnisse für nautische Schiffsoffiziere, Nebenbestimmungen, Datum der Rechtskraft oder Bestandskraft der Entscheidung und
+12. rechtskräftige oder bestandskräftige Entscheidungen einer Behörde über das Ruhen, die Entziehung oder die Wiedererteilung eines Befähigungszeugnisses für den nautischen Schiffsdienst auf Fischereifahrzeugen oder eines Anerkennungsvermerks nach den seeschifffahrtsrechtlichen Vorschriften über den Erwerb der Befähigungszeugnisse für nautische Schiffsoffiziere, Nebenbestimmungen, Datum der Rechtskraft oder Bestandskraft der Entscheidung,
 
-13. die nationale Referenz-Inspektionsberichtsnummer und das dazugehörige Aktenzeichen der jeweils zuständigen Behörde.
+13. die nationale Referenz-Inspektionsberichtsnummer und das dazugehörige Aktenzeichen der jeweils zuständigen Behörde sowie
+
+14. die Angabe, dass ein Verstoß als schwer einzustufen ist, soweit dies nicht bereits aus den Angaben nach Nummer 9 hervorgeht.
 
 ### § 14a — Antrag auf schriftliche Auskunft über Inhalte der nationalen Verstoßdatei
 
@@ -270,13 +327,17 @@ Die Bundesanstalt richtet eine Internetseite nach Maßgabe der Artikel 114 bis 1
 
 2. die Staatsangehörigkeit.
 
+Lässt das elektronische Speicher- und Verarbeitungsmedium die Übermittlung des Geburtsnamens nicht zu, ist der Geburtsname im Antrag anzugeben und anderweitig nachzuweisen. Bei der Datenübermittlung ist ein dem jeweiligen Stand der Technik entsprechendes sicheres Verfahren zu verwenden, das die Vertraulichkeit und Integrität des elektronisch übermittelten Datensatzes gewährleistet.
+
 (3) Vorzulegende Nachweise sind gleichzeitig mit dem Antrag in elektronischer Form einzureichen und ihre Echtheit sowie inhaltliche Richtigkeit sind an Eides statt zu versichern. Bei vorzulegenden Schriftstücken kann die Bundesanstalt im Einzelfall die Vorlage des Originals verlangen.
 
 (4) Die näheren technischen Einzelheiten des elektronischen Verfahrens legt die Bundesanstalt fest. Die Festlegung nach Satz 1 ist im Bundesanzeiger zu veröffentlichen.
 
+> (+++ § 14b: Zur Anwendung vgl. § 22a +++) (+++ Hinweis: Die Änderung d. Art. 6 Abs. 1 G v. 21.6.2019 I 846 durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 (Verschiebung d. Inkrafttretens auf d. 1.11.2020) ist nicht ausführbar, da Art. 5 d. G v. 21.6.2019 I 846 zum Zeitpunkt d. Inkrafttretens d. G v. 20.11.2019 I 1626 bereits mWv 1.11.2019 in Kraft getreten war +++)
+
 ### § 15 — Ermächtigung zum Erlass von Rechtsverordnungen
 
-(1) Das Bundesministerium für Ernährung und Landwirtschaft wird zur Durchführung dieses Gesetzes, zur Durchführung des Fischereirechts der Europäischen Union oder zur Erfüllung von Verpflichtungen aus internationalen Fischereiübereinkommen ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf,
+(1) Das Bundesministerium für Landwirtschaft, Ernährung und Heimat wird zur Durchführung dieses Gesetzes, zur Durchführung des Fischereirechts der Europäischen Union oder zur Erfüllung von Verpflichtungen aus internationalen Fischereiübereinkommen ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf,
 
 1. die Durchführung der Überwachung der Einfuhr, Ausfuhr und Wiederausfuhr von Fischereierzeugnissen gemäß Kapitel III der Verordnung (EG) Nr. 1005/2008 und hierbei insbesondere die Voraussetzungen und das Verfahren bei der Vorlage von Fangbescheinigungen und für die Erteilung des APEO-Status, die Beschränkung der Zulässigkeit der Einfuhren, Ausfuhren und Wiederausfuhren auf bestimmte Orte sowie andere Maßnahmen und Verfahren zur Verwaltungsvereinfachung,
 
@@ -306,11 +367,29 @@ Die Bundesanstalt richtet eine Internetseite nach Maßgabe der Artikel 114 bis 1
 
 14. Inhalt und Umfang der Pflichten des Kapitäns eines Fischereifahrzeugs zum Mitführen an Bord, Bereithalten und Zurverfügungstellen von Hilfsmitteln zur Ermöglichung einer Seekontrolle,
 
-15. die Zuständigkeit der Bundesanstalt für a)die Entgegennahme der Anträge auf finanzielle Beteiligung der Europäischen Union an den Ausgaben natürlicher oder juristischer Personen des Privatrechts, die durch die Durchführung bestimmter Vorschriften des Fischereirechts der Europäischen Union im Bereich der Fischereikontrolle entstehen, undb)die Ausschüttung dieser Finanzmittel an die jeweils Begünstigten sowie die Entgegennahme der Anträge auf finanzielle Beteiligung der Europäischen Union an den Ausgaben natürlicher oder juristischer Personen des Privatrechts, die durch die Durchführung bestimmter Vorschriften des Fischereirechts der Europäischen Union im Bereich der Fischereikontrolle entstehen, und die Ausschüttung dieser Finanzmittel an die jeweils Begünstigten sowie die dazu erforderlichen Überwachungs- und Verwaltungsverfahren,
+15. die Zuständigkeit der Bundesanstalt für
 
-(2) Das Bundesministerium für Ernährung und Landwirtschaft wird ferner zu den in Absatz 1 bezeichneten Zwecken ermächtigt, durch Rechtsverordnung, die der Zustimmung des Bundesrates bedarf,
+a) die Entgegennahme der Anträge auf finanzielle Beteiligung der Europäischen Union an den Ausgaben natürlicher oder juristischer Personen des Privatrechts, die durch die Durchführung bestimmter Vorschriften des Fischereirechts der Europäischen Union im Bereich der Fischereikontrolle entstehen, und
 
-1. eine Liste der bezeichneten Häfen oder küstennahen Orte, a)an denen Drittlandfischereifahrzeuge Fischereierzeugnisse anlanden oder umladen dürfen,b)an denen Drittlandfischereifahrzeugen Zugang zu Hafendienstleistungen gewährt werden darf,c)an denen Fischereifahrzeuge aus Mitgliedstaaten der Europäischen Union Fischereierzeugnisse umladen oderd)an denen Fänge einer Art, für die ein Mehrjahresplan gilt, nach Artikel 43 der Verordnung (EG) Nr. 1224/2009 angelandet werden dürfen, an denen Drittlandfischereifahrzeuge Fischereierzeugnisse anlanden oder umladen dürfen, an denen Drittlandfischereifahrzeugen Zugang zu Hafendienstleistungen gewährt werden darf, an denen Fischereifahrzeuge aus Mitgliedstaaten der Europäischen Union Fischereierzeugnisse umladen oder an denen Fänge einer Art, für die ein Mehrjahresplan gilt, nach Artikel 43 der Verordnung (EG) Nr. 1224/2009 angelandet werden dürfen, aufzustellen,
+b) die Ausschüttung dieser Finanzmittel an die jeweils Begünstigten sowie
+
+die dazu erforderlichen Überwachungs- und Verwaltungsverfahren,
+
+zu regeln.
+
+(2) Das Bundesministerium für Landwirtschaft, Ernährung und Heimat wird ferner zu den in Absatz 1 bezeichneten Zwecken ermächtigt, durch Rechtsverordnung, die der Zustimmung des Bundesrates bedarf,
+
+1. eine Liste der bezeichneten Häfen oder küstennahen Orte,
+
+a) an denen Drittlandfischereifahrzeuge Fischereierzeugnisse anlanden oder umladen dürfen,
+
+b) an denen Drittlandfischereifahrzeugen Zugang zu Hafendienstleistungen gewährt werden darf,
+
+c) an denen Fischereifahrzeuge aus Mitgliedstaaten der Europäischen Union Fischereierzeugnisse umladen oder
+
+d) an denen Fänge einer Art, für die ein Mehrjahresplan gilt, nach Artikel 43 der Verordnung (EG) Nr. 1224/2009 angelandet werden dürfen,
+
+aufzustellen,
 
 2. zur Verhinderung, Bekämpfung und Unterbindung der IUU-Fischerei das Zusammenwirken zwischen den Behörden des Bundes und der Länder im Hinblick auf Meldeverfahren und andere Verwaltungsabläufe sowie die Pflichten der Kapitäne und Betreiber von Fischereifahrzeugen, der Marktteilnehmer und anderer Wirtschaftsbeteiligter zu regeln,
 
@@ -324,7 +403,23 @@ Die Bundesanstalt richtet eine Internetseite nach Maßgabe der Artikel 114 bis 1
 
 4b. das Verfahren bei Vorlage, Überprüfung, Aufbewahrung, Speicherung und Verwendung von Voranmeldungen, Anlandeerklärungen, Umladeerklärungen und den Angaben aus den Logbüchern und die gegenseitige Unterrichtung der zuständigen Landesbehörden zu regeln,
 
-5. bei der Vermarktung von Seefischereierzeugnissen vom Erstverkauf bis zum Verkauf im Einzelhandel, einschließlich der Beförderung, Vorschriften zu erlassen über a)den Nachweis des Ursprungs der Erzeugnisse,b)das Packen in Lose von Seefischereierzeugnissen,c)die Einhaltung der Vermarktungsnormen,d)durch die Wirtschaftsbeteiligten einzurichtende Systeme und Verfahren zur Identifizierung von Marktteilnehmern zu den Zwecken der Rückverfolgbarkeit,e)die Kennzeichnung von Seefischereierzeugnissen,f)die Information des Verbrauchers im Einzelhandel,g)den Direktverkauf von Seefischereierzeugnissen undh)beim Erstverkauf geltende Bedingungen, den Nachweis des Ursprungs der Erzeugnisse, das Packen in Lose von Seefischereierzeugnissen, die Einhaltung der Vermarktungsnormen, durch die Wirtschaftsbeteiligten einzurichtende Systeme und Verfahren zur Identifizierung von Marktteilnehmern zu den Zwecken der Rückverfolgbarkeit, die Kennzeichnung von Seefischereierzeugnissen, die Information des Verbrauchers im Einzelhandel, den Direktverkauf von Seefischereierzeugnissen und beim Erstverkauf geltende Bedingungen,
+5. bei der Vermarktung von Seefischereierzeugnissen vom Erstverkauf bis zum Verkauf im Einzelhandel, einschließlich der Beförderung, Vorschriften zu erlassen über
+
+a) den Nachweis des Ursprungs der Erzeugnisse,
+
+b) das Packen in Lose von Seefischereierzeugnissen,
+
+c) die Einhaltung der Vermarktungsnormen,
+
+d) durch die Wirtschaftsbeteiligten einzurichtende Systeme und Verfahren zur Identifizierung von Marktteilnehmern zu den Zwecken der Rückverfolgbarkeit,
+
+e) die Kennzeichnung von Seefischereierzeugnissen,
+
+f) die Information des Verbrauchers im Einzelhandel,
+
+g) den Direktverkauf von Seefischereierzeugnissen und
+
+h) beim Erstverkauf geltende Bedingungen,
 
 6. das Verfahren beim Wiegen von Seefischereierzeugnissen vor dem Erstverkauf zu regeln,
 
@@ -334,7 +429,9 @@ Die Bundesanstalt richtet eine Internetseite nach Maßgabe der Artikel 114 bis 1
 
 9. das Verfahren bei Vorlage, Überprüfung, Aufbewahrung, Speicherung und Verwendung von Verkaufsbelegen, Übernahmeerklärungen, Wiegedokumenten, Fangbescheinigungen und Transportdokumenten und die gegenseitige Unterrichtung der zuständigen Landesbehörden zu regeln.
 
-(3) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates zur Erhaltung und wirtschaftlichen Nutzung von Fischbeständen, zur Durchführung des Fischereirechts der Europäischen Union oder zur Erfüllung von Verpflichtungen aus internationalen Fischerei-Übereinkommen
+In Rechtsverordnungen nach Satz 1 Nummer 6 ist vorzusehen, dass Ausnahmen von Wiegeverpflichtungen ermöglicht werden, soweit dies mit dem Fischereirecht der Europäischen Union vereinbar ist.
+
+(3) Das Bundesministerium für Landwirtschaft, Ernährung und Heimat wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates zur Erhaltung und wirtschaftlichen Nutzung von Fischbeständen, zur Durchführung des Fischereirechts der Europäischen Union oder zur Erfüllung von Verpflichtungen aus internationalen Fischerei-Übereinkommen
 
 1. zu verbieten oder vorzuschreiben, Fische bestimmter Arten oder bestimmte Meerestiere zu fangen, an Bord zu nehmen, zu behalten, zu bearbeiten, zu behandeln, auf eine bestimmte Art und Weise aufzubewahren, über Bord zu werfen, anzulanden, umzuladen, zu übernehmen oder umzusetzen,
 
@@ -356,13 +453,15 @@ Die Bundesanstalt richtet eine Internetseite nach Maßgabe der Artikel 114 bis 1
 
 8. zu verbieten, zu beschränken oder vorzuschreiben, in bestimmten Häfen oder zu bestimmten Zeiten anzulanden oder bestimmte Gebiete und Häfen anzusteuern oder zu verlassen.
 
-(4) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates zur Überwachung und zur Durchführung des Fischereirechts der Europäischen Union oder zur Erfüllung von Verpflichtungen aus internationalen Fischerei-Übereinkommen
+(4) Das Bundesministerium für Landwirtschaft, Ernährung und Heimat wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates zur Überwachung und zur Durchführung des Fischereirechts der Europäischen Union oder zur Erfüllung von Verpflichtungen aus internationalen Fischerei-Übereinkommen
 
 1. vorzuschreiben, dass Überwachungsmaßnahmen zu dulden und zu unterstützen sind, Weisungen eines Kontrollbeamten oder eines Unionsinspektors im Sinne der Verordnung (EG) Nr. 1224/2009 oder eines Inspektors einer regionalen Fischereiorganisation unverzüglich zu befolgen sind und dass dem Kontrollbeamten oder jeweiligen Inspektor Auskünfte über Fänge und Fangtätigkeit zu erteilen sind,
 
 2. zu verbieten, Überwachungsmaßnahmen zu behindern oder die Sicherheit von Kontrollbeamten, Unionsinspektoren im Sinne der Verordnung (EG) Nr. 1224/2009 oder Inspektoren regionaler Fischereiorganisationen zu gefährden.
 
-(5) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates technische Beschreibungen von Fanggerät zu erlassen. In der Rechtsverordnung sind die geografischen Gebiete, in denen die technische Beschreibung des jeweiligen Fanggeräts gilt, zu bezeichnen.
+Außerhalb der Betriebs- und Geschäftszeiten von Betriebs- und Geschäftsräumen und hinsichtlich der Räume, die zugleich Wohnzwecken dienen, dürfen Überwachungsmaßnahmen nach Satz 1 nur zur Verhütung dringender Gefahren für die öffentliche Sicherheit und Ordnung vorgesehen werden; insoweit wird das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 des Grundgesetzes) eingeschränkt.
+
+(5) Das Bundesministerium für Landwirtschaft, Ernährung und Heimat wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates technische Beschreibungen von Fanggerät zu erlassen. In der Rechtsverordnung sind die geografischen Gebiete, in denen die technische Beschreibung des jeweiligen Fanggeräts gilt, zu bezeichnen.
 
 ### § 16 — Eingriffsbefugnisse
 
@@ -400,13 +499,23 @@ Die Bundesanstalt richtet eine Internetseite nach Maßgabe der Artikel 114 bis 1
 
 (2) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1. ohne Erlaubnis nach § 3 Absatz 1 Satz 1 die Seefischerei ausübt,
+1. entgegen § 2a Absatz 2 Satz 1 eine aquatische Ressource nutzt,
+
+1a. entgegen § 2a Absatz 2 Satz 3 eine Anzeige nicht, nicht richtig, nicht rechtzeitig oder nicht vollständig erstattet,
+
+1b. ohne Erlaubnis nach § 3 Absatz 1 Satz 1 die Seefischerei ausübt,
 
 2. einer vollziehbaren Auflage nach § 3 Absatz 1 Satz 6 zuwiderhandelt,
 
 3. ohne Genehmigung nach § 4 Satz 1 die Seefischerei ausübt,
 
-4. einer Rechtsverordnung nach a)§ 15 Absatz 1 Nummer 2, 4 oder 10, Absatz 2 Nummer 2, 2a oder 5 Buchstabe b, c, d, g oder h, Absatz 3 Nummer 1, 1a, 2, 2a, 3 oder 8 oder Absatz 4 Satz 1 Nummer 2 oderb)§ 15 Absatz 1 Nummer 6, 7, 8 oder 13, Absatz 2 Nummer 4, 4a, 5 Buchstabe a, e oder f, Nummer 7 oder 8, Absatz 3 Nummer 4, 5 oder 6 oder Absatz 4 Satz 1 Nummer 1 § 15 Absatz 1 Nummer 2, 4 oder 10, Absatz 2 Nummer 2, 2a oder 5 Buchstabe b, c, d, g oder h, Absatz 3 Nummer 1, 1a, 2, 2a, 3 oder 8 oder Absatz 4 Satz 1 Nummer 2 oder § 15 Absatz 1 Nummer 6, 7, 8 oder 13, Absatz 2 Nummer 4, 4a, 5 Buchstabe a, e oder f, Nummer 7 oder 8, Absatz 3 Nummer 4, 5 oder 6 oder Absatz 4 Satz 1 Nummer 1 oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
+4. einer Rechtsverordnung nach
+
+a) § 15 Absatz 1 Nummer 2, 4 oder 10, Absatz 2 Nummer 2, 2a oder 5 Buchstabe b, c, d, g oder h, Absatz 3 Nummer 1, 1a, 2, 2a, 3 oder 8 oder Absatz 4 Satz 1 Nummer 2 oder
+
+b) § 15 Absatz 1 Nummer 6, 7, 8 oder 13, Absatz 2 Nummer 4, 4a, 5 Buchstabe a, e oder f, Nummer 7 oder 8, Absatz 3 Nummer 4, 5 oder 6 oder Absatz 4 Satz 1 Nummer 1
+
+oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
 
 5. einer vollziehbaren Anordnung nach § 16 Absatz 1 Satz 1 zuwiderhandelt,
 
@@ -422,7 +531,13 @@ Die Bundesanstalt richtet eine Internetseite nach Maßgabe der Artikel 114 bis 1
 
 10. entgegen § 17 Absatz 5 in Verbindung mit einer Rechtsverordnung nach § 15 Absatz 5 ein dort genanntes Fanggerät mitführt oder einsetzt oder
 
-11. einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union zuwiderhandelt, die inhaltlich einer Regelung entspricht, zu der die in Nummer 4 a)Buchstabe a oderb)Buchstabe bgenannten Vorschriften ermächtigen, soweit eine Rechtsverordnung nach Absatz 6 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist. Buchstabe a oder Buchstabe b
+11. einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union zuwiderhandelt, die inhaltlich einer Regelung entspricht, zu der die in Nummer 4
+
+a) Buchstabe a oder
+
+b) Buchstabe b
+
+genannten Vorschriften ermächtigen, soweit eine Rechtsverordnung nach Absatz 6 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
 
 (3) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
@@ -432,19 +547,49 @@ Die Bundesanstalt richtet eine Internetseite nach Maßgabe der Artikel 114 bis 1
 
 3. mit Fischereierzeugnissen handelt oder Fischereierzeugnisse einführt, die auf Fängen beruhen, die aus illegaler Fischerei nach Artikel 2 Nummer 2 Buchstabe a der Verordnung (EG) Nr. 1005/2008 oder aus nicht gemeldeter Fischerei nach Artikel 2 Nummer 3 Buchstabe a der Verordnung (EG) Nr. 1005/2008 stammen,
 
-4. als Kapitän eines Fischereifahrzeugs mit einer Länge von über alles zwölf Metern oder mehr, das berechtigt ist, die Bundesflagge zu führen, binnen 24 Stunden nach Ende einer Anlandung in einem Hafen außerhalb der Europäischen Union elektronisch eine Anlandeerklärung, in der a)die äußeren Kennbuchstaben und -ziffern und der Name des Fischereifahrzeugs,b)der FAO-3-Alfa-Code im Sinne des § 1a Absatz 5 jeder angelandeten Art und das geografische Gebiet, in dem die Fänge getätigt wurden,c)die Mengen jeder angelandeten Art in Kilogramm Erzeugnisgewicht, aufgeschlüsselt nach Art der Aufmachung oder der Anzahl der Tiere, undd)der Anlandehafen die äußeren Kennbuchstaben und -ziffern und der Name des Fischereifahrzeugs, der FAO-3-Alfa-Code im Sinne des § 1a Absatz 5 jeder angelandeten Art und das geografische Gebiet, in dem die Fänge getätigt wurden, die Mengen jeder angelandeten Art in Kilogramm Erzeugnisgewicht, aufgeschlüsselt nach Art der Aufmachung oder der Anzahl der Tiere, und der Anlandehafen angegeben werden, an die Bundesanstalt nicht oder nicht richtig übermittelt,
+4. als Kapitän eines Fischereifahrzeugs mit einer Länge von über alles zwölf Metern oder mehr, das berechtigt ist, die Bundesflagge zu führen, binnen 24 Stunden nach Ende einer Anlandung in einem Hafen außerhalb der Europäischen Union elektronisch eine Anlandeerklärung, in der
 
-5. als Kapitän eines Fischereifahrzeugs, das berechtigt ist, die Bundesflagge zu führen, binnen 48 Stunden nach dem Erstverkauf von Fischereierzeugnissen, wenn die Fänge in einem Hafen außerhalb der Europäischen Union angelandet worden sind und der Erstverkauf außerhalb der Europäischen Union erfolgt ist, elektronisch eine Kopie eines Verkaufsbelegs, in der a)die äußeren Kennbuchstaben und -ziffern sowie der Name des Fischereifahrzeugs, das die Erzeugnisse angelandet hat,b)der Hafen und das Datum der Anlandung,c)der Name des Fischereifahrzeugbetreibers oder -kapitäns und, wenn dieser nicht der Verkäufer ist, der Name des Verkäufers,d)der Name des Käufers und dessen Mehrwertsteuernummer, dessen Steuernummer oder eine andere individuelle Identifikationsnummer,e)der FAO-3-Alfa-Code im Sinne des § 1a Absatz 5 jeder angelandeten Art und das geografische Gebiet, in dem die Fänge getätigt wurden,f)die Mengen jeder angelandeten Art in Kilogramm Erzeugnisgewicht, aufgeschlüsselt nach Art der Aufmachung oder der Anzahl der Tiere,g)für Fischereierzeugnisse nach Artikel 2 der Verordnung (EU) Nr. 1379/2013 des Europäischen Parlaments und des Rates vom 11. Dezember 2013 über die gemeinsame Marktorganisation für Erzeugnisse der Fischerei und der Aquakultur, zur Änderung der Verordnungen (EG) Nr. 1184/2006 und (EG) Nr. 1224/2009 des Rates und zur Aufhebung der Verordnung (EG) Nr. 104/2000 des Rates (ABl. L 354 vom 28.12.2013, S. 1), die zuletzt durch die Verordnung (EU) 2015/812 (ABl. L 133 vom 29.5.2015, S. 1) geändert worden ist, Einzelgröße oder Gewicht, Klasse, Aufmachung und Frische,h)Ort und Datum des Verkaufs undi)der Preis die äußeren Kennbuchstaben und -ziffern sowie der Name des Fischereifahrzeugs, das die Erzeugnisse angelandet hat, der Hafen und das Datum der Anlandung, der Name des Fischereifahrzeugbetreibers oder -kapitäns und, wenn dieser nicht der Verkäufer ist, der Name des Verkäufers, der Name des Käufers und dessen Mehrwertsteuernummer, dessen Steuernummer oder eine andere individuelle Identifikationsnummer, der FAO-3-Alfa-Code im Sinne des § 1a Absatz 5 jeder angelandeten Art und das geografische Gebiet, in dem die Fänge getätigt wurden, die Mengen jeder angelandeten Art in Kilogramm Erzeugnisgewicht, aufgeschlüsselt nach Art der Aufmachung oder der Anzahl der Tiere, für Fischereierzeugnisse nach Artikel 2 der Verordnung (EU) Nr. 1379/2013 des Europäischen Parlaments und des Rates vom 11. Dezember 2013 über die gemeinsame Marktorganisation für Erzeugnisse der Fischerei und der Aquakultur, zur Änderung der Verordnungen (EG) Nr. 1184/2006 und (EG) Nr. 1224/2009 des Rates und zur Aufhebung der Verordnung (EG) Nr. 104/2000 des Rates (ABl. L 354 vom 28.12.2013, S. 1), die zuletzt durch die Verordnung (EU) 2015/812 (ABl. L 133 vom 29.5.2015, S. 1) geändert worden ist, Einzelgröße oder Gewicht, Klasse, Aufmachung und Frische, Ort und Datum des Verkaufs und der Preis angegeben werden, oder ein gleichwertiges Dokument, das dieselben Angaben enthält, an die Bundesanstalt nicht oder nicht richtig übermittelt,
+a) die äußeren Kennbuchstaben und -ziffern und der Name des Fischereifahrzeugs,
+
+b) der FAO-3-Alfa-Code im Sinne des § 1a Absatz 5 jeder angelandeten Art und das geografische Gebiet, in dem die Fänge getätigt wurden,
+
+c) die Mengen jeder angelandeten Art in Kilogramm Erzeugnisgewicht, aufgeschlüsselt nach Art der Aufmachung oder der Anzahl der Tiere, und
+
+d) der Anlandehafen
+
+angegeben werden, an die Bundesanstalt nicht oder nicht richtig übermittelt,
+
+5. als Kapitän eines Fischereifahrzeugs, das berechtigt ist, die Bundesflagge zu führen, binnen 48 Stunden nach dem Erstverkauf von Fischereierzeugnissen, wenn die Fänge in einem Hafen außerhalb der Europäischen Union angelandet worden sind und der Erstverkauf außerhalb der Europäischen Union erfolgt ist, elektronisch eine Kopie eines Verkaufsbelegs, in der
+
+a) die äußeren Kennbuchstaben und -ziffern sowie der Name des Fischereifahrzeugs, das die Erzeugnisse angelandet hat,
+
+b) der Hafen und das Datum der Anlandung,
+
+c) der Name des Fischereifahrzeugbetreibers oder -kapitäns und, wenn dieser nicht der Verkäufer ist, der Name des Verkäufers,
+
+d) der Name des Käufers und dessen Mehrwertsteuernummer, dessen Steuernummer oder eine andere individuelle Identifikationsnummer,
+
+e) der FAO-3-Alfa-Code im Sinne des § 1a Absatz 5 jeder angelandeten Art und das geografische Gebiet, in dem die Fänge getätigt wurden,
+
+f) die Mengen jeder angelandeten Art in Kilogramm Erzeugnisgewicht, aufgeschlüsselt nach Art der Aufmachung oder der Anzahl der Tiere,
+
+g) für Fischereierzeugnisse nach Artikel 2 der Verordnung (EU) Nr. 1379/2013 des Europäischen Parlaments und des Rates vom 11. Dezember 2013 über die gemeinsame Marktorganisation für Erzeugnisse der Fischerei und der Aquakultur, zur Änderung der Verordnungen (EG) Nr. 1184/2006 und (EG) Nr. 1224/2009 des Rates und zur Aufhebung der Verordnung (EG) Nr. 104/2000 des Rates (ABl. L 354 vom 28.12.2013, S. 1), die zuletzt durch die Verordnung (EU) 2015/812 (ABl. L 133 vom 29.5.2015, S. 1) geändert worden ist, Einzelgröße oder Gewicht, Klasse, Aufmachung und Frische,
+
+h) Ort und Datum des Verkaufs und
+
+i) der Preis
+
+angegeben werden, oder ein gleichwertiges Dokument, das dieselben Angaben enthält, an die Bundesanstalt nicht oder nicht richtig übermittelt,
 
 6. eine Manipulation an einer Maschine eines Fischereifahrzeugs mit dem Ziel vornimmt, die Dauerleistung über die im Maschinenzertifikat nach Artikel 40 in Verbindung mit Artikel 4 Nummer 27 der Verordnung (EG) Nr. 1224/2009 angegebene höchste Dauerleistung zu steigern, oder
 
 7. als Kapitän lebende aquatische Ressourcen gewerblich nutzt, ohne dass er für das Fischereifahrzeug über eine gültige Fanglizenz verfügt.
 
-(4) Die Ordnungswidrigkeit kann in den Fällen der Absätze 1, 2 Nummer 1 bis 3, 4 Buchstabe a, Nummer 7 bis 10 und 11 Buchstabe a und des Absatzes 3 mit einer Geldbuße bis zu einhunderttausend Euro, in den übrigen Fällen mit einer Geldbuße bis zu fünfzigtausend Euro geahndet werden.
+(4) Die Ordnungswidrigkeit kann in den Fällen der Absätze 1, 2 Nummer 1, 1b bis 3, 4 Buchstabe a, Nummer 7 bis 10 und 11 Buchstabe a und des Absatzes 3 mit einer Geldbuße bis zu einhunderttausend Euro, in den übrigen Fällen mit einer Geldbuße bis zu fünfzigtausend Euro geahndet werden.
 
-(5) Die Ordnungswidrigkeit kann in den Fällen der Absätze 1, 2 Nummer 1 bis 5, 8 bis 10, 11 und des Absatzes 3 Nummer 1 bis 3, 6 und 7 auch dann geahndet werden, wenn sie in der Ausschließlichen Wirtschaftszone auf einem Schiff begangen wird, das nicht berechtigt ist, die Bundesflagge zu führen.
+(5) Die Ordnungswidrigkeit kann in den Fällen der Absätze 1, 2 Nummer 1, 1b bis 5, 8 bis 10, 11 und des Absatzes 3 Nummer 1 bis 3, 6 und 7 auch dann geahndet werden, wenn sie in der Ausschließlichen Wirtschaftszone auf einem Schiff begangen wird, das nicht berechtigt ist, die Bundesflagge zu führen.
 
-(6) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, soweit dies zur Durchsetzung der Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union erforderlich ist, durch Rechtsverordnung ohne Zustimmung des Bundesrates die Tatbestände zu bezeichnen, die als Ordnungswidrigkeit nach Absatz 2 Nummer 11 geahndet werden können. Das Bundesministerium für Ernährung und Landwirtschaft kann die Ermächtigung nach Satz 1 durch Rechtsverordnung ohne Zustimmung des Bundesrates ganz oder teilweise auf die Bundesanstalt übertragen.
+(6) Das Bundesministerium für Landwirtschaft, Ernährung und Heimat wird ermächtigt, soweit dies zur Durchsetzung der Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union erforderlich ist, durch Rechtsverordnung ohne Zustimmung des Bundesrates die Tatbestände zu bezeichnen, die als Ordnungswidrigkeit nach Absatz 2 Nummer 11 geahndet werden können. Das Bundesministerium für Landwirtschaft, Ernährung und Heimat kann die Ermächtigung nach Satz 1 durch Rechtsverordnung ohne Zustimmung des Bundesrates ganz oder teilweise auf die Bundesanstalt übertragen.
 
 (7) Gegenstände, auf die sich eine Ordnungswidrigkeit nach Absatz 1, 2 oder Absatz 3 bezieht oder die zu ihrer Begehung oder Vorbereitung gebraucht worden oder bestimmt gewesen sind, können eingezogen werden.
 
@@ -456,26 +601,64 @@ Die Bundesanstalt richtet eine Internetseite nach Maßgabe der Artikel 114 bis 1
 
 2. eine in § 18 Absatz 2 Nummer 1 oder Nummer 3 oder Absatz 3 Nummer 1, 2, 3, 6 oder Nummer 7 bezeichnete Handlung wissentlich begeht
 
+und aus Gewinnsucht oder gewerbsmäßig handelt.
+
 (2) Ebenso wird bestraft, wer eine in § 18 Absatz 1 oder Absatz 2 Nummer 1 oder Nummer 3 oder Absatz 3 Nummer 1, 2, 3, 6 oder Nummer 7 bezeichnete Handlung beharrlich wiederholt.
 
 (3) Die Absätze 1 und 2 gelten auch in Verbindung mit § 18 Absatz 5.
 
 ### § 20 — Außenvertretung
 
-(1) Die Bundesanstalt kann zur wirksamen Anwendung und Durchführung der Vorschriften des Fischereirechts der Europäischen Union gegenüber anderen Mitgliedstaaten, Drittländern und den Stellen der Europäischen Union im Einvernehmen mit dem Bundesministerium für Ernährung und Landwirtschaft Amtshandlungen vornehmen. Wenn und soweit die Zuständigkeit der Länder berührt ist, soll mit den betroffenen Ländern Einvernehmen hergestellt werden.
+(1) Die Bundesanstalt kann zur wirksamen Anwendung und Durchführung der Vorschriften des Fischereirechts der Europäischen Union gegenüber anderen Mitgliedstaaten, Drittländern und den Stellen der Europäischen Union im Einvernehmen mit dem Bundesministerium für Landwirtschaft, Ernährung und Heimat Amtshandlungen vornehmen. Wenn und soweit die Zuständigkeit der Länder berührt ist, soll mit den betroffenen Ländern Einvernehmen hergestellt werden.
 
-(2) Die Bundesanstalt kann mit Zustimmung des Bundesministeriums für Ernährung und Landwirtschaft Meldungen, Berichte, Daten, Stellungnahmen, Stichprobenpläne oder andere Informationen erstellen oder zusammenstellen und an die zuständigen Stellen der Europäischen Union übermitteln, wenn und soweit die Bundesrepublik Deutschland auf Grund von Vorschriften der Gemeinsamen Fischereipolitik oder auf Grund einer Anforderung der Stellen der Europäischen Union zur Übermittlung verpflichtet ist. Die betroffenen Länder sind zu beteiligen; soweit die Erstellung oder Zusammenstellung von Meldungen, Berichten, Daten, Stellungnahmen, Stichprobenplänen oder anderen Informationen in den Zuständigkeitsbereich der Länder fällt, übermitteln die Länder diese der Bundesanstalt zu den in Satz 1 genannten Zwecken auf Anforderung unverzüglich.
+(2) Die Bundesanstalt kann mit Zustimmung des Bundesministeriums für Landwirtschaft, Ernährung und Heimat Meldungen, Berichte, Daten, Stellungnahmen, Stichprobenpläne oder andere Informationen erstellen oder zusammenstellen und an die zuständigen Stellen der Europäischen Union übermitteln, wenn und soweit die Bundesrepublik Deutschland auf Grund von Vorschriften der Gemeinsamen Fischereipolitik oder auf Grund einer Anforderung der Stellen der Europäischen Union zur Übermittlung verpflichtet ist. Die betroffenen Länder sind zu beteiligen; soweit die Erstellung oder Zusammenstellung von Meldungen, Berichten, Daten, Stellungnahmen, Stichprobenplänen oder anderen Informationen in den Zuständigkeitsbereich der Länder fällt, übermitteln die Länder diese der Bundesanstalt zu den in Satz 1 genannten Zwecken auf Anforderung unverzüglich.
 
 ### § 21 — Regelungsbefugnisse der Länder
 
-Die Länder können zur Regelung der Seefischerei oder zur Durchführung des Fischereirechts der Europäischen Union weitere Vorschriften erlassen, soweit dieses Gesetz keine Regelung trifft oder das Bundesministerium für Ernährung und Landwirtschaft von seinen Ermächtigungen nach § 15 keinen Gebrauch macht. Sie können im Interesse der auf Dauer bestmöglichen Nutzung und Erhaltung der Fischbestände die Ausübung des Fischfangs Beschränkungen unterwerfen, die über eine bundesrechtliche Regelung hinausgehen. Die Vorschriften der Länder haben sich im Rahmen des Fischereirechts der Europäischen Union zu halten.
+Die Länder können zur Regelung der Seefischerei oder zur Durchführung des Fischereirechts der Europäischen Union weitere Vorschriften erlassen, soweit dieses Gesetz keine Regelung trifft oder das Bundesministerium für Landwirtschaft, Ernährung und Heimat von seinen Ermächtigungen nach § 15 keinen Gebrauch macht. Sie können im Interesse der auf Dauer bestmöglichen Nutzung und Erhaltung der Fischbestände die Ausübung des Fischfangs Beschränkungen unterwerfen, die über eine bundesrechtliche Regelung hinausgehen. Die Vorschriften der Länder haben sich im Rahmen des Fischereirechts der Europäischen Union zu halten.
 
 ### § 22 — (weggefallen)
-
-### § 22a — Übergangs- und Anwendungsbestimmungen
-
-§ 14b ist ab dem 1. Juli 2018 anzuwenden.
 
 ### § 23 — (Inkrafttreten, Außerkrafttreten)
 
 ### Anlage — (zu § 2 Absatz 1)
+
+(Fundstelle: BGBl. I 2011, 3080 — 3081)
+
+Zuständigkeiten des Bundes nach § 2 Absatz 1
+
+| lfd. Nr. | Aufgabe |  |
+| --- | --- | --- |
+| 1 | Überwachung und Unterstützung der Seefischerei seewärts der äußeren Begrenzung des Küstenmeeres |  |
+| 1a) | Verfügung einer Ad-hoc-Schließung nach Artikel 53 der Verordnung (EG) Nr. 1224/2009 mit Festlegung des geografischen Gebiets der betroffenen Fanggründe, der Dauer der Schließung und der Bedingungen, die für die Fischereien während der Schließung in dem betreffenden Gebiet gelten, sowie die nach Artikel 53 der Verordnung (EG) Nr. 1224/2009 erforderlichen Mitteilungen. |  |
+| 2 | Überwachung der Seefischerei an Land bei Fischereifahrzeugen aus Mitgliedstaaten der Europäischen Union mit einer Bruttoraumzahl ab 500 |  |
+| 3 | Überwachung der Seefischerei an Land bei Fischereifahrzeugen aus Drittländern nach |  |
+|  | a) | Kapitel II der Verordnung (EG) Nr. 1005/2008 und den im Rahmen des Kapitels II der Verordnung (EG) Nr. 1005/2008 erlassenen Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union sowie |
+|  | b) | Gesetzen und Rechtsverordnungen, die im Rahmen der in Buchstabe a genannten Rechtsakte erlassen worden sind |
+| 4 | Überprüfung der in elektronischer oder in anderer Form aufzuzeichnenden und zu übermittelnden Angaben aus den Fischereilogbüchern und Anlande- und Umladeerklärungen |  |
+|  | a) | von Fischereifahrzeugen, die berechtigt sind, die Bundesflagge zu führen, bei Anlandungen in einem Hafen eines anderen Mitgliedstaats der Europäischen Union oder eines Drittlands, |
+|  | b) | von Fischereifahrzeugen aus Mitgliedstaaten der Europäischen Union mit einer Bruttoraumzahl ab 500 und von Fischereifahrzeugen aus Drittländern |
+| 5 | Entgegennahme, vorübergehende elektronische Speicherung und Weiterleitung der in elektronischer Form aufgezeichneten und übermittelten Angaben aus den Fischereilogbüchern und Anlande- und Umladeerklärungen aller Fischereifahrzeuge |  |
+| 6 | Entgegennahme, elektronische Ersterfassung, vorübergehende elektronische Speicherung und Weiterleitung der in anderer Form aufgezeichneten und übermittelten Angaben aus den Fischereilogbüchern und Anlande- und Umladeerklärungen |  |
+|  | a) | von Fischereifahrzeugen aus Mitgliedstaaten der Europäischen Union mit einer Bruttoraumzahl ab 500 und Drittlandfahrzeugen, |
+|  | b) | von Fischereifahrzeugen, die berechtigt sind, die Bundesflagge zu führen, mit einer Bruttoraumzahl unter 500, bei Anlandungen in einem Hafen eines anderen Mitgliedstaats der Europäischen Union oder eines Drittlands |
+| 7 | Vorübergehende elektronische Speicherung und Weiterleitung der in anderer Form aufgezeichneten und übermittelten Angaben aus den Fischereilogbüchern und Anlande- und Umladeerklärungen von Fischereifahrzeugen aus Mitgliedstaaten der Europäischen Union mit einer Bruttoraumzahl unter 500, unbeschadet der Regelung nach Nummer 6 Buchstabe b |  |
+| 8 | Entgegennahme, Überprüfung, vorübergehende Speicherung und Weiterleitung der Anmeldung vor der Ankunft im Hafen (Voranmeldung) von Fischereifahrzeugen aus Mitgliedstaaten der Europäischen Union mit einer Bruttoraumzahl ab 500 |  |
+| 9 | Entgegennahme, vorübergehende Speicherung und Weiterleitung der in elektronischer Form übermittelten Voranmeldung von Fischereifahrzeugen aus Mitgliedstaaten der Europäischen Union mit einer Bruttoraumzahl bis zu 500 |  |
+| 10 | Entgegennahme, Überprüfung, vorübergehende Speicherung und Weiterleitung der Anmeldung vor der Ankunft in einem Hafen eines anderen Mitgliedstaats der Europäischen Union von Fischereifahrzeugen, die berechtigt sind, die Bundesflagge zu führen |  |
+| 11 | Untersagung des Einlaufens in den Hafen von Fischereifahrzeugen aus Mitgliedstaaten der Europäischen Union mit einer Bruttoraumzahl ab 500, die nach den Vorschriften des Fischereirechts der Europäischen Union der Verpflichtung zur Voranmeldung unterliegen und die Voranmeldung nicht oder nicht vollständig übermitteln |  |
+| 12 | Genehmigung von Umladungen und der Wiederaufnahme von Umladungen durch Fischereifahrzeuge aus Mitgliedstaaten der Europäischen Union mit einer Bruttoraumzahl ab 500 |  |
+| 13 | Überwachung der Freizeitfischerei in der Ausschließlichen Wirtschaftszone |  |
+| 14 | Überwachung des Wiegens von Seefischereierzeugnissen bei oder nach der Anlandung oder an Bord eines Fischereifahrzeugs aus einem Mitgliedstaat der Europäischen Union mit einer Bruttoraumzahl ab 500 oder eines Fischereifahrzeugs aus einem Drittland |  |
+| 15 | Entgegennahme und Überprüfung der in elektronischer oder in anderer Form aufzuzeichnenden und zu übermittelnden Angaben aus den Verkaufsbelegen über den Erstverkauf von Seefischereierzeugnissen nach der Anlandung sowie der Angaben aus den Übernahmeerklärungen über Seefischereierzeugnisse, die für einen Erstverkauf zu einem späteren Zeitpunkt bestimmt sind, |  |
+|  | a) | von Fischereifahrzeugen, die berechtigt sind, die Bundesflagge zu führen, bei Anlandungen in einem Hafen eines anderen Mitgliedstaats der Europäischen Union oder eines Drittlands, |
+|  | b) | von Fischereifahrzeugen aus Mitgliedstaaten der Europäischen Union mit einer Bruttoraumzahl ab 500 und von Fischereifahrzeugen aus Drittländern |
+| 16 | Vorübergehende elektronische Speicherung und Weiterleitung der in elektronischer oder in anderer Form aufgezeichneten und übermittelten Angaben aus den Verkaufsbelegen und den Übernahmeerklärungen aller Fischereifahrzeuge |  |
+| 17 | Durchführung der Vorschriften des Fischereirechts der Europäischen Union über die Überwachung des Fischereiaufwands |  |
+| 18 | Erteilung von Fanglizenzen für Fahrzeuge, die berechtigt sind, die Bundesflagge zu führen |  |
+| 19 | Einrichtung und das Führen der nationalen Verstoßdatei nach § 14 |  |
+| 20 | Überwachung der Einfuhr, Ausfuhr und Wiederausfuhr von Fischereierzeugnissen, die einer Einfuhr-, Ausfuhr- oder Wiederausfuhrregelung nach |  |
+|  | a) | unmittelbar geltenden Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union, insbesondere nach Kapitel III der Verordnung (EG) Nr. 1005/2008 in der jeweils geltenden Fassung und den im Rahmen des Kapitels III der Verordnung (EG) Nr. 1005/2008 erlassenen Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union sowie |
+|  | b) | Gesetzen und Rechtsverordnungen, die im Rahmen der in Buchstabe a bezeichneten Rechtsakte erlassen worden sind, |
+|  | unterliegen, sowie die Bewilligung des Status eines „anerkannten Wirtschaftsbeteiligten“ nach den in den Buchstaben a und b genannten Rechtsakten |  |
+| 21 | Entgegennahme der Anträge auf finanzielle Beteiligung der Europäischen Union an den Fördermaßnahmen, die in der Verordnung (EU) Nr. 508/2014 festgelegt sind und die von der Bundesanstalt nach den einschlägigen nationalen Bestimmungen durchgeführt werden. |  |

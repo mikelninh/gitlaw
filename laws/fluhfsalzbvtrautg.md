@@ -1,7 +1,4 @@
-# Gesetz zu dem Vertrag vom 19. Dezember 1967 zwischen der Bundesrepublik
-Deutschland und der Republik Österreich über Auswirkungen der Anlage und des
-Betriebes des Flughafens Salzburg auf das Hoheitsgebiet der Bundesrepublik
-Deutschland
+# Gesetz zu dem Vertrag vom 19. Dezember 1967 zwischen der Bundesrepublik Deutschland und der Republik Österreich über Auswirkungen der Anlage und des Betriebes des Flughafens Salzburg auf das Hoheitsgebiet der Bundesrepublik Deutschland
 
 **Abkürzung:** FluHfSalzbVtrAUTG
 **Ausfertigungsdatum:** 1974-01-09
@@ -36,6 +33,10 @@ Dieses Gesetz gilt auch im Land Berlin, sofern das Land Berlin die Anwendung die
 
 ### Anlage — zum Vertragsgesetz (Artikel 2 Satz 3)
 
+Das Ausmaß des Bauschutzbereichs auf deutschem Hoheitsgebiet nach Artikel 2 Satz 3 bestimmt sich nach § 3 der Verordnung des österreichischen Bundesministers für Verkehr und Elektrizitätswirtschaft vom 2. Februar 1961 betreffend die Festlegung der Sicherheitszone für den Flughafen Salzburg (Österreichisches Nachrichtenblatt für Luftfahrer, Teil B/1961, B 13/61), der wie folgt lautet:
+
+"§ 3 Begrenzung der Sicherheitszone
+
 (1) Die Sicherheitszone des Flughafens Salzburg wird seitlich durch die im Sicherheitszonenplan (Anhang 1) stark ausgezogenen schwarzen Linien begrenzt.
 
 (2) Die untere Begrenzung der Sicherheitszone wird durch die im Sicherheitszonenplan dargestellten Flächen A - F gebildet. Überdecken sich in diesem zwei Flächen, so bildet die jeweils untere Fläche die untere Begrenzung der Sicherheitszone.
@@ -53,3 +54,5 @@ d) die Fläche D (soweit rosa angelegt) von 60 m über dem Bezugspunkt des südl
 e) die Fläche E (ocker angelegt) horizontal 45 m über der Flughafenbezugshöhe (§ 1 Abs. 2),
 
 f) die Flächen F (grau angelegt) als Kegelgrenzfläche von einer Höhe von 45 m über der Flughafenbezugshöhe (Schnittlinie mit der Fläche E) nach außen im Verhältnis 1 : 20 ansteigend."
+
+Die graphische Darstellung des Bauschutzbereichs ist aus dem Kartenausschnitt im Maßstab 1 : 25.000 und der beigefügten Übersichtsskizze ersichtlich.

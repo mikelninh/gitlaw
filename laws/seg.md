@@ -2,7 +2,8 @@
 
 **Abkürzung:** SEG
 **Ausfertigungsdatum:** 2021-08-20
-**Stand:** Zuletzt geändert durch Art. 1 V v. 10.6.2025 I Nr. 143
+**Stand:** Zuletzt geändert durch Art. 1 V v. 18.6.2026 I Nr. 185
+**Hinweis:** Das G tritt gem. Art. 90 Abs. 1 G v. 20.8.2021 I 3932 am 1.1.2025 in Kraft. Gem. Art. 90 Abs. 4 Satz 1 dieses G treten § 6 Abs. 5 u. § 18 Abs. 2 am 1.10.2021 in Kraft.
 
 ---
 
@@ -54,6 +55,8 @@ Dieses Gesetz gilt für
 
 7. die Großeltern der geschädigten Person, wenn die verstorbene geschädigte Person ihnen Unterhalt geleistet hat oder hätte.
 
+Stiefkinder nach Satz 1 Nummer 3 und Pflegekinder nach Satz 1 Nummer 4 stehen den Waisen nach Satz 1 Nummer 2 gleich. Berechtigte nach Satz 1 Nummer 6 und 7 stehen den Eltern nach Satz 1 Nummer 5 gleich.
+
 (7) Pflegekinder sind Personen, mit denen eine Soldatin oder ein Soldat oder eine geschädigte Person durch ein familienähnliches, auf Dauer angelegtes Band verbunden ist, sofern die Soldatin oder der Soldat oder die geschädigte Person die Personen nicht zu Erwerbszwecken in den Haushalt aufgenommen hat und das Obhuts- und Pflegeverhältnis zu den Eltern nicht mehr besteht.
 
 ### § 3 — Wehrdienstbeschädigung
@@ -66,11 +69,17 @@ Dieses Gesetz gilt für
 
 3. die dem Wehrdienst eigentümlichen Verhältnisse,
 
-4. einen Angriff auf die Soldatin oder den Soldaten a)wegen des pflichtgemäßen dienstlichen Verhaltens oderb)wegen des Status als Soldatin oder als Soldat, wegen des pflichtgemäßen dienstlichen Verhaltens oder wegen des Status als Soldatin oder als Soldat,
+4. einen Angriff auf die Soldatin oder den Soldaten
+
+a) wegen des pflichtgemäßen dienstlichen Verhaltens oder
+
+b) wegen des Status als Soldatin oder als Soldat,
 
 5. gesundheitsschädigende Verhältnisse während der Verwendung im Ausland oder
 
 6. einen Angriff auf die Soldatin oder den Soldaten bei Kriegshandlungen, Aufruhr oder Unruhen während der Verwendung im Ausland.
+
+Eine Wehrdienstbeschädigung liegt nicht vor, wenn die geschädigte Person die Gesundheitsstörung vorsätzlich herbeigeführt hat.
 
 (2) Zum Wehrdienst gehören auch
 
@@ -86,7 +95,11 @@ Dieses Gesetz gilt für
 
 (3) Als Wehrdienst gilt auch das Zurücklegen des mit dem Dienst zusammenhängenden Weges zu und von der Dienststelle. Hat die Soldatin oder der Soldat wegen der Entfernung ihrer oder seiner ständigen Familienwohnung vom Dienstort am Dienstort oder in dessen Nähe eine Unterkunft, so gilt Satz 1 auch für den Weg zwischen der Familienwohnung und der Dienststelle oder der Unterkunft am Dienstort. Der Zusammenhang mit dem Dienst gilt als nicht unterbrochen, wenn die Soldatin oder der Soldat
 
-1. von dem unmittelbaren Weg zwischen der Wohnung und der Dienststelle in vertretbarem Umfang abweicht, a)um ein eigenes Kind, für das ihr oder ihm dem Grunde nach Kindergeld zusteht, wegen ihrer oder seiner eigenen Berufstätigkeit oder der Berufstätigkeit ihres oder seines Ehegatten in fremde Obhut zu geben oder aus fremder Obhut abzuholen oderb)weil sie oder er mit anderen berufstätigen oder in der gesetzlichen Unfallversicherung versicherten Personen gemeinsam ein Fahrzeug für den Weg zu und von der Dienststelle benutzt oder um ein eigenes Kind, für das ihr oder ihm dem Grunde nach Kindergeld zusteht, wegen ihrer oder seiner eigenen Berufstätigkeit oder der Berufstätigkeit ihres oder seines Ehegatten in fremde Obhut zu geben oder aus fremder Obhut abzuholen oder weil sie oder er mit anderen berufstätigen oder in der gesetzlichen Unfallversicherung versicherten Personen gemeinsam ein Fahrzeug für den Weg zu und von der Dienststelle benutzt oder
+1. von dem unmittelbaren Weg zwischen der Wohnung und der Dienststelle in vertretbarem Umfang abweicht,
+
+a) um ein eigenes Kind, für das ihr oder ihm dem Grunde nach Kindergeld zusteht, wegen ihrer oder seiner eigenen Berufstätigkeit oder der Berufstätigkeit ihres oder seines Ehegatten in fremde Obhut zu geben oder aus fremder Obhut abzuholen oder
+
+b) weil sie oder er mit anderen berufstätigen oder in der gesetzlichen Unfallversicherung versicherten Personen gemeinsam ein Fahrzeug für den Weg zu und von der Dienststelle benutzt oder
 
 2. in ihrer oder seiner Wohnung Dienst leistet und Wege zurücklegt, um ein Kind im Sinne der Nummer 1 Buchstabe a in fremde Obhut zu geben oder aus fremder Obhut abzuholen.
 
@@ -97,6 +110,8 @@ Dieses Gesetz gilt für
 2. während des Erscheinens auf Anordnung einer Behörde oder eines Gerichts wegen der Wehrdienstbeschädigung oder
 
 3. auf dem jeweils erforderlichen Hin- und Rückweg.
+
+Ein Unfall, den die Soldatin oder der Soldat bei der Gewährung der unentgeltlichen truppenärztlichen Versorgung oder auf einem hierzu notwendigen Weg erleidet, gilt ebenfalls als Unfall nach Absatz 1 Satz 1 Nummer 1.
 
 (5) Als Wehrdienstbeschädigung gilt auch, wenn statt der primären Gesundheitsstörung die Beschädigung oder der Verlust eines im oder am Körper getragenen Hilfsmittels vorliegt.
 
@@ -109,6 +124,8 @@ Dieses Gesetz gilt für
 2. einen Unfall oder eine Erkrankung im Zusammenhang mit einer Verschleppung oder einer Gefangenschaft in dem ausländischen Staat, in dem die Soldatin oder der Soldat verwendet wird, oder den Umstand, dass die Soldatin oder der Soldat aus sonstigen, mit dem Dienst zusammenhängenden Gründen, die sie oder er nicht zu vertreten hat, dem Einflussbereich des Dienstherrn entzogen ist, oder
 
 3. einen gegen die Soldatin oder den Soldaten oder eine andere Person gerichteten vorsätzlichen, rechtswidrigen tätlichen Angriff oder durch dessen rechtmäßige Abwehr; einem tätlichen Angriff steht die vorsätzliche Beibringung von Gift sowie die wenigstens fahrlässige Herbeiführung einer Gefahr für Leib und Leben eines anderen durch ein mit gemeingefährlichen Mitteln begangenes Verbrechen gleich.
+
+Satz 1 Nummer 3 gilt auch, wenn sich der tätliche Angriff oder dessen rechtmäßige Abwehr auf dem Hinweg ins Ausland oder auf dem Rückweg ereignet.
 
 (2) Als Wehrdienstbeschädigung gilt auch, wenn
 
@@ -214,15 +231,15 @@ Ansprüche auf Leistungen der Soldatenentschädigung gehen Ansprüchen auf Leist
 
 (1) Geschädigte Personen erhalten einen Ausgleich für gesundheitliche Schädigungsfolgen als monatliche Zahlung in Höhe von
 
-1. 434 Euro bei einem Grad der Schädigungsfolgen von 30 und 40,
+1. 452 Euro bei einem Grad der Schädigungsfolgen von 30 und 40,
 
-2. 868 Euro bei einem Grad der Schädigungsfolgen von 50 und 60,
+2. 905 Euro bei einem Grad der Schädigungsfolgen von 50 und 60,
 
-3. 1 302 Euro bei einem Grad der Schädigungsfolgen von 70 und 80,
+3. 1 357 Euro bei einem Grad der Schädigungsfolgen von 70 und 80,
 
-4. 1 736 Euro bei einem Grad der Schädigungsfolgen von 90,
+4. 1 810 Euro bei einem Grad der Schädigungsfolgen von 90,
 
-5. 2 169 Euro bei einem Grad der Schädigungsfolgen von 100.
+5. 2 261 Euro bei einem Grad der Schädigungsfolgen von 100.
 
 (2) Der Ausgleich nach Absatz 1 Nummer 5 erhöht sich für geschädigte Personen mit besonderer Belastung durch schwerste Schädigungsfolgen um 20 Prozent. Eine besondere Belastung durch schwerste Schädigungsfolgen liegt insbesondere dann vor, wenn in mindestens zwei Funktionssystemen eine Schädigungsfolge anerkannt ist, die bei Einzelbewertung bereits einen Grad der Schädigungsfolgen von 100 und zusätzlich von mindestens 80 bedingt.
 
@@ -294,7 +311,7 @@ Die Leistungen der medizinischen Versorgung umfassen insbesondere:
 
 ### § 17 — Leistungen bei Pflegebedürftigkeit
 
-(1) § 44 des Siebten Buches Sozialgesetzbuch gilt entsprechend. Für die Berechnung der Höhe des Pflegegeldes ist ein Mindestbetrag von 467 Euro und ein Höchstbetrag von 2 075 Euro zugrunde zu legen.
+(1) § 44 des Siebten Buches Sozialgesetzbuch gilt entsprechend. Für die Berechnung der Höhe des Pflegegeldes ist ein Mindestbetrag von 487 Euro und ein Höchstbetrag von 2 163 Euro zugrunde zu legen.
 
 (2) § 13 gilt entsprechend.
 
@@ -334,7 +351,7 @@ Die Leistungen der medizinischen Versorgung umfassen insbesondere:
 
 (3) Für den Fall, dass die geschädigte Person im Zeitpunkt der Beendigung des Wehrdienstverhältnisses infolge einer anerkannten Wehrdienstbeschädigung arbeitsunfähig ist, gelten, wenn dies für die Person günstiger ist, als Regelentgelt die bei der Beendigung des Wehrdienstverhältnisses bezogenen Geld- und Sachbezüge.
 
-(4) Ein Anspruch auf Krankengeld der Soldatenentschädigung besteht nicht, wenn unmittelbar vor der Arbeitsunfähigkeit Bürgergeld bezogen wurde.
+(4) Ein Anspruch auf Krankengeld der Soldatenentschädigung besteht nicht, wenn unmittelbar vor der Arbeitsunfähigkeit Grundsicherungsgeld nach dem Zweiten Buch Sozialgesetzbuch bezogen wurde.
 
 (5) Die Berechnungsgrundlage, die dem Krankengeld der Soldatenentschädigung zugrunde liegt, wird entsprechend § 70 des Neunten Buches Sozialgesetzbuch angepasst.
 
@@ -355,6 +372,8 @@ Die Leistungen der medizinischen Versorgung umfassen insbesondere:
 3. auf Grund eines Gesetzes, eines Tarifvertrags, einer Betriebsvereinbarung oder einer Vereinbarung mit dem Arbeitgeber von der Möglichkeit des vorzeitigen Übergangs in den Ruhestand unter Verzicht auf Erwerbseinkommen Gebrauch macht und deswegen ihre Erwerbstätigkeit aufgibt oder
 
 4. die Regelaltersgrenze nach § 35 Satz 2 des Sechsten Buches Sozialgesetzbuch erreicht hat.
+
+Satz 1 Nummer 4 gilt nicht, wenn die geschädigte Person im Zeitpunkt des Erreichens der Regelaltersgrenze nach § 35 Satz 2 des Sechsten Buches Sozialgesetzbuch, die für sie maßgebliche Regelaltersgrenze ihrer berufsständischen Versicherungs- oder Versorgungseinrichtung noch nicht erreicht hat.
 
 (5) Wenn mit dem Wiedereintritt der Arbeitsfähigkeit nicht zu rechnen ist und Leistungen zur Teilhabe am Arbeitsleben nicht zu erbringen sind, endet das Krankengeld der Soldatenentschädigung
 
@@ -388,6 +407,8 @@ Das Krankengeld der Soldatenentschädigung wird um die Zahlbeträge der folgende
 
 2. nach Maßgabe des § 3 Satz 1 Nummer 3 des Sechsten Buches Sozialgesetzbuch in der gesetzlichen Rentenversicherung
 
+versichert. Die Leistungsträger entrichten für die Leistungsberechtigten die Beiträge an die Bundesagentur für Arbeit. Näheres zu den Beiträgen und zum Verfahren regeln die §§ 345, 347 und 349 des Dritten Buches Sozialgesetzbuch. Ferner entrichten die Leistungsträger für die Leistungsberechtigten die Beiträge an die Träger der Rentenversicherung. Näheres zu diesen Beiträgen und zum Verfahren regeln die §§ 166, 170 und 173 des Sechsten Buches Sozialgesetzbuch.
+
 (2) Geschädigten Personen, die wegen einer Beschäftigung oder selbstständigen Tätigkeit Pflichtmitglied in einer berufsständischen Versicherungs- oder Versorgungseinrichtung sind oder wären, wenn sie ihre Tätigkeit im Zuständigkeitsbereich der Versicherungs- oder Versorgungseinrichtung, der sie freiwillig angehören, ausübten, werden auf Antrag für die Zeit, für die sie Krankengeld der Soldatenentschädigung erhalten, die Aufwendungen für die Alterssicherung erstattet. Die Erstattung erfolgt bis zur Höhe der Beiträge, die zur gesetzlichen Rentenversicherung für die Zeit des Bezugs von Krankengeld der Soldatenentschädigung zu entrichten wären, wenn die geschädigte Person rentenversicherungspflichtig wäre.
 
 (3) Geschädigten Personen, die nicht rentenversicherungspflichtig sind oder von der Rentenversicherungspflicht befreit sind, werden auf Antrag für die Zeit, für die sie Krankengeld der Soldatenentschädigung erhalten, die nachgewiesenen Aufwendungen für die Alterssicherung erstattet. Aufwendungen für die Alterssicherung sind insbesondere
@@ -395,6 +416,8 @@ Das Krankengeld der Soldatenentschädigung wird um die Zahlbeträge der folgende
 1. freiwillige Beiträge zur gesetzlichen Rentenversicherung,
 
 2. Beiträge für eine eigene kapitalgedeckte Altersvorsorge in Form einer lebenslangen Leibrente, wenn der Vertrag nur die Zahlung einer monatlichen auf das Leben der geschädigten Person bezogenen lebenslangen Leibrente nicht vor Vollendung des 60. Lebensjahres vorsieht.
+
+Die Erstattung erfolgt bis zur Höhe der Beiträge, die zur gesetzlichen Rentenversicherung für die Zeit des Bezugs von Krankengeld der Soldatenentschädigung zu entrichten wären, wenn die geschädigte Person rentenversicherungspflichtig wäre.
 
 ## Unterabschnitt 3: Kostenerstattung
 
@@ -450,6 +473,8 @@ Geschädigte Personen erhalten Leistungen zur Teilhabe am Arbeitsleben, wenn sie
 
 5. die Förderung der Aufnahme einer selbstständigen Tätigkeit und sonstige Hilfen zur Förderung der Teilhabe am Arbeitsleben.
 
+Bei der Auswahl der Leistungen werden Eignung, Neigung, bisherige Tätigkeit sowie Lage und Entwicklung auf dem Arbeitsmarkt angemessen berücksichtigt. Soweit notwendig, wird dabei die berufliche Eignung abgeklärt oder eine Arbeitserprobung durchgeführt.
+
 (3) Soweit erforderlich, enthalten die Leistungen zur Teilhabe am Arbeitsleben auch die notwendigen Leistungen zur Teilhabe an Bildung.
 
 ### § 30 — Übergangsgeld bei Leistungen zur Teilhabe am Arbeitsleben
@@ -479,6 +504,8 @@ Leistungen zur Teilhabe am Arbeitsleben nach den §§ 6 bis 10 des Soldatenverso
 3. Reisekosten und Verdienstausfall nach § 43 des Siebten Buches Sozialgesetzbuch,
 
 4. Leistungen der Haushaltshilfe und Übernahme der Kinderbetreuungskosten nach § 42 des Siebten Buches Sozialgesetzbuch in Verbindung mit § 74 Absatz 1 bis 3 des Neunten Buches Sozialgesetzbuch,
+
+soweit diese nicht bereits anderweitig erbracht werden.
 
 ## Kapitel 5: Soziale Teilhabe und besondere Leistungen im Einzelfall
 
@@ -538,19 +565,21 @@ Derzeitiges Einkommen sind die in § 18a des Vierten Buches Sozialgesetzbuch gen
 
 (1) Das monatliche Referenzeinkommen beträgt bei einer geschädigten Person
 
-1. ohne abgeschlossene Schulausbildung 2 300 Euro,
+1. ohne abgeschlossene Schulausbildung 2 398 Euro,
 
-2. ohne abgeschlossene Berufsausbildung 2 379 Euro,
+2. ohne abgeschlossene Berufsausbildung 2 480 Euro,
 
-3. mit abgeschlossener Berufsausbildung 2 710 Euro,
+3. mit abgeschlossener Berufsausbildung 2 825 Euro,
 
-4. mit Techniker- oder Meisterprüfung 3 178 Euro,
+4. mit Techniker- oder Meisterprüfung 3 313 Euro,
 
-5. mit einem Bachelor- oder vergleichbaren Hochschulabschluss 3 971 Euro und
+5. mit einem Bachelor- oder vergleichbaren Hochschulabschluss 4 140 Euro und
 
-6. mit einem Master- oder vergleichbaren Hochschulabschluss 5 277 Euro.
+6. mit einem Master- oder vergleichbaren Hochschulabschluss 5 501 Euro.
 
-(2) Hat eine geschädigte Person in dem Beruf, den sie vor der Auswirkung der Schädigungsfolge ausgeübt hat, ein höheres Einkommen als das nach Absatz 1 festgelegte Referenzeinkommen erzielt, ist als Referenzeinkommen das vor der Auswirkung der Schädigungsfolge in den letzten zwölf Monaten oder, wenn dies günstiger ist, in den letzten 36 Monaten vor der Auswirkung der Schädigungsfolgen regelmäßig erzielte und nach § 38 zu ermittelnde Einkommen, höchstens jedoch 6 638 Euro, zugrunde zu legen. Bei monatlich feststehendem Einkommen wird auf die Ermittlung eines durchschnittlichen Einkommens verzichtet, wenn dies günstiger ist.
+Die Zuordnung des monatlichen Referenzeinkommens zu der geschädigten Person erfolgt anhand der Verhältnisse vor der erstmaligen Auswirkung der Schädigungsfolgen.
+
+(2) Hat eine geschädigte Person in dem Beruf, den sie vor der Auswirkung der Schädigungsfolge ausgeübt hat, ein höheres Einkommen als das nach Absatz 1 festgelegte Referenzeinkommen erzielt, ist als Referenzeinkommen das vor der Auswirkung der Schädigungsfolge in den letzten zwölf Monaten oder, wenn dies günstiger ist, in den letzten 36 Monaten vor der Auswirkung der Schädigungsfolgen regelmäßig erzielte und nach § 38 zu ermittelnde Einkommen, höchstens jedoch 6 920 Euro, zugrunde zu legen. Bei monatlich feststehendem Einkommen wird auf die Ermittlung eines durchschnittlichen Einkommens verzichtet, wenn dies günstiger ist.
 
 (3) Wirkt sich die anerkannte Schädigungsfolge vor dem Abschluss einer Berufs- oder Hochschulausbildung auf die Fähigkeit aus, eine solche zu absolvieren, wird das Referenzeinkommen wie folgt festgesetzt: Bei geschädigten Personen,
 
@@ -559,6 +588,8 @@ Derzeitiges Einkommen sind die in § 18a des Vierten Buches Sozialgesetzbuch gen
 2. die über das Zeugnis der Realschule oder über einen als gleichwertig anerkannten Bildungsstand verfügen, zunächst nach Absatz 1 Nummer 2, nach Ablauf von drei Jahren nach Absatz 1 Nummer 3 und nach Ablauf von weiteren sechs Jahren nach Absatz 1 Nummer 4,
 
 3. die über das Zeugnis der allgemeinen Hochschulreife, der fachgebundenen Hochschulreife, der Fachhochschulreife oder über einen als gleichwertig anerkannten Bildungsstand verfügen, zunächst nach Absatz 1 Nummer 2, nach Ablauf von drei Jahren nach Absatz 1 Nummer 4 und nach Ablauf von weiteren sechs Jahren nach Absatz 1 Nummer 5.
+
+Die Ermittlung des Referenzeinkommens nach Absatz 2 bleibt unberührt.
 
 (4) Das Referenzeinkommen wird mit einem Anpassungsfaktor an die Veränderung der Bruttolöhne und -gehälter je Arbeitnehmer angepasst. Bruttolöhne und -gehälter je Arbeitnehmer sind die durch das Statistische Bundesamt ermittelten Bruttolöhne und -gehälter je Arbeitnehmer ohne Personen in Arbeitsgelegenheiten mit Entschädigungen für Mehraufwendungen jeweils nach der Systematik der Volkswirtschaftlichen Gesamtrechnungen (§ 68 Absatz 2 Satz 1 des Sechsten Buches Sozialgesetzbuch). Der Anpassungsfaktor für die Veränderung der Bruttolöhne und -gehälter je Arbeitnehmer wird ermittelt, indem deren Wert für das vergangene Kalenderjahr durch den Wert für das vorvergangene Kalenderjahr geteilt wird. § 68 Absatz 7 und § 121 Absatz 1 des Sechsten Buches Sozialgesetzbuch gelten entsprechend. Eine Minderung des aktuellen Referenzeinkommens erfolgt nicht.
 
@@ -576,6 +607,8 @@ Der Anspruch auf Erwerbsschadensausgleich endet mit Ablauf des Kalendermonats, d
 
 4. die Regelaltersgrenze nach § 35 Satz 2 des Sechsten Buches Sozialgesetzbuch erreicht hat.
 
+Satz 1 Nummer 4 gilt nicht, wenn die geschädigte Person zum Zeitpunkt des Erreichens der Regelaltersgrenze nach § 35 Satz 2 des Sechsten Buches Sozialgesetzbuch die für sie maßgebliche Regelaltersgrenze ihrer berufsständischen Versicherungs- oder Versorgungseinrichtung noch nicht erreicht hat.
+
 ### § 41 — Soziale Sicherung der Erwerbsschadensausgleichsempfänger
 
 (1) Die zuständige Behörde hat die Versicherungspflicht nach § 4 Absatz 3 Satz 1 Nummer 3 des Sechsten Buches Sozialgesetzbuch für geschädigte Personen für die Zeit, für die sie Erwerbsschadensausgleich erhalten, zu beantragen.
@@ -585,6 +618,8 @@ Der Anspruch auf Erwerbsschadensausgleich endet mit Ablauf des Kalendermonats, d
 1. die neben dem Bezug des Erwerbsschadensausgleichs wegen einer Beschäftigung oder selbstständigen Tätigkeit Pflichtmitglied in einer öffentlich-rechtlichen berufsständischen Versicherungs- oder Versorgungseinrichtung sind oder wären, wenn sie ihre Tätigkeit im Zuständigkeitsbereich der Versicherungs- oder Versorgungseinrichtung, der sie freiwillig angehören, ausübten, die für den Bezug von Erwerbsschadensausgleich zusätzliche Beiträge entgegennimmt, und
 
 2. die einen Antrag auf Erstattung der zusätzlich für den Bezug von Erwerbsschadensausgleich an die öffentlich-rechtliche berufsständische Versicherungs- und Versorgungseinrichtung zu entrichtenden Beiträge stellen.
+
+Die Erstattung erfolgt für nachgewiesene entrichtete Beiträge bis zur Höhe der Beiträge, die zur gesetzlichen Rentenversicherung für die Zeit des Bezugs von Erwerbsschadensausgleich zu entrichten wären, wenn für die geschädigte Person nach Absatz 1 eine Rentenversicherungspflicht beantragt worden wäre.
 
 (3) In der gesetzlichen Krankenversicherung nach § 5 Absatz 1 Nummer 13 des Fünften Buches Sozialgesetzbuch versicherungspflichtig oder freiwillig in der gesetzlichen Krankenversicherung versicherte Empfängerinnen und Empfänger von Erwerbsschadensausgleich können auf Antrag einen Beitragszuschuss zu ihren Beiträgen zur gesetzlichen Kranken- und zur sozialen Pflegeversicherung in Höhe desjenigen Betrages erhalten, um den sich die Beiträge durch Berücksichtigung des Erwerbsschadensausgleichs bei der Beitragsbemessung erhöhen. Der Beitragszuschuss ist bei der Beitragsbemessung nach § 240 des Fünften Buches Sozialgesetzbuch nicht zu berücksichtigen. Der Anspruch nach Satz 1 ist ausgeschlossen, wenn die Empfängerin oder der Empfänger einen Anspruch auf einen Beitragszuschuss des Arbeitgebers nach § 257 Absatz 1 Satz 1 des Fünften Buches Sozialgesetzbuch und § 61 Absatz 1 Satz 1 des Elften Buches Sozialgesetzbuch hat.
 
@@ -596,9 +631,11 @@ Der Anspruch auf Erwerbsschadensausgleich endet mit Ablauf des Kalendermonats, d
 
 (2) Der Tod gilt als Schädigungsfolge, wenn die geschädigte Person an einer Gesundheitsstörung verstirbt, für die zum Zeitpunkt des Versterbens Ausgleich für gesundheitliche Schädigungsfolgen gewährt wurde.
 
+> (+++ § 42 Abs. 2: Zur Anwendung vgl. § 47 Abs. 3 § 42 Abs. 2: Zur Anwendung vgl. § 48 Abs. 3 +++)
+
 ### § 43 — Ausgleichszahlung an Witwen und Witwer
 
-(1) Die Witwe oder der Witwer der geschädigten Person erhält eine monatliche Ausgleichszahlung in Höhe von 778 Euro. § 13 gilt entsprechend.
+(1) Die Witwe oder der Witwer der geschädigten Person erhält eine monatliche Ausgleichszahlung in Höhe von 811 Euro. § 13 gilt entsprechend.
 
 (2) Der Anspruch auf die monatliche Ausgleichszahlung erlischt, wenn die Witwe oder der Witwer wieder heiratet.
 
@@ -609,6 +646,8 @@ Der Anspruch auf Erwerbsschadensausgleich endet mit Ablauf des Kalendermonats, d
 2. Waisen der verstorbenen geschädigten Person, die wegen körperlicher, geistiger oder seelischer Behinderung außerstande sind, sich selbst zu unterhalten, erzieht und mit diesen Waisen in häuslicher Gemeinschaft lebt oder
 
 3. voll erwerbsgemindert oder erwerbsunfähig nach dem Sechsten Buch Sozialgesetzbuch ist.
+
+Mit Erreichen der Regelaltersgrenze beträgt die Ausgleichszahlung 30 Prozent des zugrunde zu legenden Referenzeinkommens der geschädigten Person nach § 39 Absatz 1.
 
 (4) Für die Dauer des Bezugs der Ausgleichszahlung nach Absatz 3 wird folgendes Einkommen auf diese Leistung angerechnet:
 
@@ -636,9 +675,9 @@ Der Anspruch auf Erwerbsschadensausgleich endet mit Ablauf des Kalendermonats, d
 
 ### § 44 — Ausgleichszahlung an Waisen
 
-(1) Waisen erhalten eine monatliche Ausgleichszahlung in Höhe von 415 Euro. § 13 gilt entsprechend.
+(1) Waisen erhalten eine monatliche Ausgleichszahlung in Höhe von 433 Euro. § 13 gilt entsprechend.
 
-(2) Waisen, die durch das Versterben des anderen Elternteils zu Vollwaisen werden, erhalten eine monatliche Ausgleichszahlung in Höhe von 674 Euro. § 13 gilt entsprechend.
+(2) Waisen, die durch das Versterben des anderen Elternteils zu Vollwaisen werden, erhalten eine monatliche Ausgleichszahlung in Höhe von 703 Euro. § 13 gilt entsprechend.
 
 (3) Die Ausgleichszahlung wird bis zu dem Kalendermonat gezahlt, in dem die Waise das 27. Lebensjahr vollendet.
 
@@ -654,7 +693,9 @@ Der Anspruch auf Erwerbsschadensausgleich endet mit Ablauf des Kalendermonats, d
 
 3. das 60. Lebensjahr vollendet haben,
 
-(2) Die monatliche Ausgleichszahlung an Eltern beträgt für jedes Kind, das an der Schädigungsfolge der Wehrdienstbeschädigung verstorben ist, 311 Euro. Sind mehrere anspruchsberechtigte Elternteile vorhanden, so wird die monatliche Ausgleichszahlung unter den anspruchsberechtigten Elternteilen zu gleichen Teilen aufgeteilt.
+frühestens jedoch von dem Kalendermonat an, in dem die geschädigte Person das 18. Lebensjahr vollendet hätte.
+
+(2) Die monatliche Ausgleichszahlung an Eltern beträgt für jedes Kind, das an der Schädigungsfolge der Wehrdienstbeschädigung verstorben ist, 324 Euro. Sind mehrere anspruchsberechtigte Elternteile vorhanden, so wird die monatliche Ausgleichszahlung unter den anspruchsberechtigten Elternteilen zu gleichen Teilen aufgeteilt.
 
 (3) § 13 gilt entsprechend.
 
@@ -695,6 +736,8 @@ Der Anspruch auf Erwerbsschadensausgleich endet mit Ablauf des Kalendermonats, d
 2. die Waisen der geschädigten Person,
 
 3. die Eltern der geschädigten Person,
+
+wenn sie mit der geschädigten Person zum Zeitpunkt des Todes in häuslicher Gemeinschaft gelebt haben. Hat die geschädigte Person mit keiner dieser Personen in häuslicher Gemeinschaft gelebt, so ist das Sterbegeld nach der Rangfolge des Satzes 1 derjenigen Person zu zahlen, die von der geschädigten Person unterhalten wurde.
 
 (3) Der Anspruch auf Sterbegeld ruht in Höhe der Leistung des Sterbegeldes nach den §§ 56 und 59 des Soldatenversorgungsgesetzes.
 
@@ -970,6 +1013,8 @@ Für die Auskunft an die geschädigte Person auf Grund ihres Auskunftsrechts nac
 
 2. Leistungen nach § 80 in Verbindung mit § 108 Absatz 2 Satz 1 Nummer 1 bis 3 des Soldatenversorgungsgesetzes in der am 31. Dezember 2024 geltenden Fassung sowie Berufsschadensausgleich nach § 80 des Soldatenversorgungsgesetzes in der am 31. Dezember 2024 geltenden Fassung in Verbindung mit § 30 des Bundesversorgungsgesetzes in der am 31. Dezember 2023 geltenden Fassung
 
+erhalten. Die bisher anerkannten Schädigungsfolgen sowie die Bemessung des Grades der Schädigungsfolgen für die Entscheidung über die Leistungen gelten als rechtsverbindlich festgestellt. Führt die Anwendung des § 11 zu geringeren Leistungen, werden mindestens die Leistungen in Höhe eines monatlichen Gesamtbetrages nach § 83 Absatz 1 erbracht.
+
 (4) Hinterbliebene, die im Dezember 2024 ausschließlich Leistungen nach § 80 in Verbindung mit § 108 Absatz 2 Satz 1 Nummer 4 und 5 des Soldatenversorgungsgesetzes in der am 31. Dezember 2024 geltenden Fassung erhalten und deren Ansprüche vor dem 1. Januar 2025 unanfechtbar festgestellt worden sind, erhalten Geldleistungen nach § 43 Absatz 1 oder § 44. Führt die Anwendung des § 43 Absatz 1 oder des § 44 zu geringeren Leistungen, werden mindestens die Leistungen in Höhe eines monatlichen Gesamtbetrages nach § 83 Absatz 1 erbracht. Satz 1 gilt nicht für Waisen, die im Dezember 2024 Leistungen nach § 80 in Verbindung mit § 108 Absatz 1 des Soldatenversorgungsgesetzes in der am 31. Dezember 2024 geltenden Fassung in Verbindung mit § 45 Absatz 3 Satz 1 Buchstabe d des Bundesversorgungsgesetzes in der bis zum 31. Dezember 2023 geltenden Fassung erhalten.
 
 ### § 81 — Leistungen der Heil- und Krankenbehandlung
@@ -1002,6 +1047,8 @@ Personen, die im Dezember 2024 Berufsschadensausgleich nach § 30 Absatz 3 bis 1
 
 5. der Pflegeausgleich nach § 40b des Bundesversorgungsgesetzes.
 
+Ist eine Rente nach § 72 oder § 78a des Bundesversorgungsgesetzes in der bis zum 31. Dezember 2023 geltenden Fassung oder nach § 1 Absatz 1 der Rentenkapitalisierungsgesetz-KOV vom 27. April 1970 (BGBl. I S. 413) kapitalisiert, verringert sich der Betrag nach Satz 1 während des Abfindungszeitraums um den kapitalisierten Betrag.
+
 (2) Personen, die im Dezember 2024 folgende einkommensabhängige Geldleistungen beziehen, erhalten einen monatlichen Gesamtbetrag, der sich aus der Summe dieser Geldleistungen ergibt:
 
 1. die Ausgleichsrente nach den §§ 32, 34, 41 und 47 des Bundesversorgungsgesetzes,
@@ -1013,6 +1060,8 @@ Personen, die im Dezember 2024 Berufsschadensausgleich nach § 30 Absatz 3 bis 1
 4. der Schadensausgleich nach § 40a des Bundesversorgungsgesetzes sowie
 
 5. die Elternrente nach den §§ 49 bis 52 des Bundesversorgungsgesetzes.
+
+Der so errechnete Gesamtbetrag wird um 25 Prozent erhöht. Wird an eine Witwe oder einen Witwer die Leistung nach Satz 1 gewährt, besteht kein Anspruch auf eine zusätzliche Ausgleichszahlung nach § 43 Absatz 3.
 
 (3) Personen, die im Dezember 2024 Witwen- oder Waisenbeihilfe nach § 48 des Bundesversorgungsgesetzes beziehen, erhalten ab dem 1. Januar 2025 monatlich 125 Prozent dieser Geldleistungen. § 80 Absatz 4 und § 85 gelten nicht.
 
@@ -1029,6 +1078,8 @@ Personen, die im Dezember 2024 Berufsschadensausgleich nach § 30 Absatz 3 bis 1
 1. den Anteil des Ehegattenzuschlags nach § 33a des Bundesversorgungsgesetzes sowie
 
 2. den Anteil des Kinderzuschlags nach § 33b des Bundesversorgungsgesetzes,
+
+wenn die Anspruchsvoraussetzungen der Leistungen dem Grunde nach wegfallen. Der Betrag nach Absatz 2 verringert sich nicht, wenn die Voraussetzungen auf Grund einer Neufestsetzung des Grades der Schädigungsfolgen nach § 86 wegfallen.
 
 (7) Die nach den Absätzen 1 bis 3 errechneten Beträge werden jährlich nach § 13 angepasst.
 
@@ -1062,7 +1113,15 @@ Personen, die im Dezember 2024 Berufsschadensausgleich nach § 30 Absatz 3 bis 1
 
 4. an die Stelle der Einkommensfreibeträge nach der Verordnung zur Kriegsopferfürsorge in der am 31. Dezember 2023 geltenden Fassung die Einkommensfreibeträge der Verordnung nach § 109 des Vierzehnten Buches Sozialgesetzbuch treten und
 
-5. bei der Ermittlung der Vermögensschonbeträge nach § 25f des Bundesversorgungsgesetzes in der am 31. Dezember 2023 geltenden Fassung anstelle des Betrages von a)40 Prozent des Bemessungsbetrages ein Betrag in Höhe des 40-Fachen der Regelbedarfsstufe 1 nach der Anlage zu § 28 des Zwölften Buches Sozialgesetzbuch zugrunde gelegt wird,b)35 Prozent des Bemessungsbetrages ein Betrag in Höhe des 35-Fachen der Regelbedarfsstufe 1 nach der Anlage zu § 28 des Zwölften Buches Sozialgesetzbuch zugrunde gelegt wird,c)20 Prozent des Bemessungsbetrages ein Betrag in Höhe des 20-Fachen der Regelbedarfsstufe 1 nach der Anlage zu § 28 des Zwölften Buches Sozialgesetzbuch zugrunde gelegt wird undd)2 Prozent des Bemessungsbetrages ein Betrag in Höhe des Zweifachen der Regelbedarfsstufe 1 nach der Anlage zu § 28 des Zwölften Buches Sozialgesetzbuch zugrunde gelegt wird. 40 Prozent des Bemessungsbetrages ein Betrag in Höhe des 40-Fachen der Regelbedarfsstufe 1 nach der Anlage zu § 28 des Zwölften Buches Sozialgesetzbuch zugrunde gelegt wird, 35 Prozent des Bemessungsbetrages ein Betrag in Höhe des 35-Fachen der Regelbedarfsstufe 1 nach der Anlage zu § 28 des Zwölften Buches Sozialgesetzbuch zugrunde gelegt wird, 20 Prozent des Bemessungsbetrages ein Betrag in Höhe des 20-Fachen der Regelbedarfsstufe 1 nach der Anlage zu § 28 des Zwölften Buches Sozialgesetzbuch zugrunde gelegt wird und 2 Prozent des Bemessungsbetrages ein Betrag in Höhe des Zweifachen der Regelbedarfsstufe 1 nach der Anlage zu § 28 des Zwölften Buches Sozialgesetzbuch zugrunde gelegt wird.
+5. bei der Ermittlung der Vermögensschonbeträge nach § 25f des Bundesversorgungsgesetzes in der am 31. Dezember 2023 geltenden Fassung anstelle des Betrages von
+
+a) 40 Prozent des Bemessungsbetrages ein Betrag in Höhe des 40-Fachen der Regelbedarfsstufe 1 nach der Anlage zu § 28 des Zwölften Buches Sozialgesetzbuch zugrunde gelegt wird,
+
+b) 35 Prozent des Bemessungsbetrages ein Betrag in Höhe des 35-Fachen der Regelbedarfsstufe 1 nach der Anlage zu § 28 des Zwölften Buches Sozialgesetzbuch zugrunde gelegt wird,
+
+c) 20 Prozent des Bemessungsbetrages ein Betrag in Höhe des 20-Fachen der Regelbedarfsstufe 1 nach der Anlage zu § 28 des Zwölften Buches Sozialgesetzbuch zugrunde gelegt wird und
+
+d) 2 Prozent des Bemessungsbetrages ein Betrag in Höhe des Zweifachen der Regelbedarfsstufe 1 nach der Anlage zu § 28 des Zwölften Buches Sozialgesetzbuch zugrunde gelegt wird.
 
 (4) Für den Einsatz von Einkommen und Vermögen bei der Erbringung der Leistungen der Eingliederungshilfe für Menschen mit Behinderungen nach Absatz 2 Nummer 5 gilt § 27d Absatz 5 des Bundesversorgungsgesetzes in der am 31. Dezember 2023 geltenden Fassung.
 
@@ -1082,7 +1141,7 @@ Personen, die im Dezember 2024 Berufsschadensausgleich nach § 30 Absatz 3 bis 1
 
 ### § 87 — Anrechnungsvorschrift
 
-Die Geldleistung nach § 83 bleibt bei anderen Sozialleistungen und bei den Leistungen nach dem Asylbewerberleistungsgesetz als Einkommen unberücksichtigt, soweit sie den Betrag von 1 209 Euro nicht überschreitet. § 13 gilt entsprechend.
+Die Geldleistung nach § 83 bleibt bei anderen Sozialleistungen und bei den Leistungen nach dem Asylbewerberleistungsgesetz als Einkommen unberücksichtigt, soweit sie den Betrag von 1 260 Euro nicht überschreitet. § 13 gilt entsprechend.
 
 ### § 88 — Pflegeausgleich
 
@@ -1096,6 +1155,8 @@ Witwen und Witwer erhalten einen monatlichen Pflegeausgleich, wenn
 
 4. sie nicht eine monatliche Geldleistung nach § 83 Absatz 1 erhalten, in der eine Geldleistung nach § 83 Absatz 1 Satz 1 Nummer 5 enthalten ist.
 
+Der monatliche Pflegeausgleich beträgt für jedes Jahr der über zehn Jahre hinausgehenden Pflegezeit 20 Euro. Kalendermonate, in denen die Pflege nicht unentgeltlich geleistet wurde, werden dabei nicht mitgezählt. Die anzurechnende Gesamtpflegezeit wird auf volle Jahre aufgerundet.
+
 ### § 89 — Ausgleichszahlung für Witwen und Witwer bei nicht schädigungsbedingtem Tod
 
 (1) Witwen und Witwer einer nicht schädigungsbedingt verstorbenen geschädigten Person erhalten eine monatliche Ausgleichszahlung, wenn
@@ -1106,7 +1167,15 @@ Witwen und Witwer erhalten einen monatlichen Pflegeausgleich, wenn
 
 3. die Witwe oder der Witwer keine monatliche Geldleistung nach § 83 Absatz 3 erhält und
 
-4. die geschädigte Person Anspruch hatte a)im Zeitpunkt ihres Todes aa)auf eine Leistung nach § 83 Absatz 1 oder § 11 Absatz 1, der ein Grad der Schädigungsfolgen von 100 zu Grunde liegt, oderbb)auf Pflegegeld nach § 17 oderb)mindestens fünf Jahre auf Berufsschadensausgleich nach § 80 des Soldatenversorgungsgesetzes in der am 31. Dezember 2024 geltenden Fassung in Verbindung mit § 30 des Bundesversorgungsgesetzes in der am 31. Dezember 2023 geltenden Fassung oder nach § 82. im Zeitpunkt ihres Todes aa)auf eine Leistung nach § 83 Absatz 1 oder § 11 Absatz 1, der ein Grad der Schädigungsfolgen von 100 zu Grunde liegt, oderbb)auf Pflegegeld nach § 17 oder auf eine Leistung nach § 83 Absatz 1 oder § 11 Absatz 1, der ein Grad der Schädigungsfolgen von 100 zu Grunde liegt, oder auf Pflegegeld nach § 17 oder mindestens fünf Jahre auf Berufsschadensausgleich nach § 80 des Soldatenversorgungsgesetzes in der am 31. Dezember 2024 geltenden Fassung in Verbindung mit § 30 des Bundesversorgungsgesetzes in der am 31. Dezember 2023 geltenden Fassung oder nach § 82.
+4. die geschädigte Person Anspruch hatte
+
+a) im Zeitpunkt ihres Todes
+
+aa) auf eine Leistung nach § 83 Absatz 1 oder § 11 Absatz 1, der ein Grad der Schädigungsfolgen von 100 zu Grunde liegt, oder
+
+bb) auf Pflegegeld nach § 17 oder
+
+b) mindestens fünf Jahre auf Berufsschadensausgleich nach § 80 des Soldatenversorgungsgesetzes in der am 31. Dezember 2024 geltenden Fassung in Verbindung mit § 30 des Bundesversorgungsgesetzes in der am 31. Dezember 2023 geltenden Fassung oder nach § 82.
 
 (2) Die monatliche Ausgleichszahlung beträgt
 

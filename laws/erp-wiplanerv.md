@@ -2,7 +2,7 @@
 
 **Abkürzung:** ERP-WiPlanErV
 **Ausfertigungsdatum:** 2024-06-04
-**Stand:** Die V tritt gem. § 2 Satz 2 dieser V am Tag der Verkündung des ERPWirtschaftsplangesetzes 2025, frühestens jedoch am 31. Dezember 2024, außer Kraft
+**Hinweis:** Die V tritt gem. § 2 Satz 2 dieser V am Tag der Verkündung des ERPWirtschaftsplangesetzes 2025, frühestens jedoch am 31. Dezember 2024, außer Kraft
 
 ---
 

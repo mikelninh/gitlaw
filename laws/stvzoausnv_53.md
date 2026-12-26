@@ -1,5 +1,4 @@
-# Dreiundfünfzigste Verordnung über Ausnahmen von den
-Vorschriften der Straßenverkehrs-Zulassungs-Ordnung
+# Dreiundfünfzigste Verordnung über Ausnahmen von den Vorschriften der Straßenverkehrs-Zulassungs-Ordnung
 
 **Abkürzung:** StVZOAusnV 53
 **Ausfertigungsdatum:** 1997-07-02
@@ -15,11 +14,11 @@ Auf Grund des § 6 Abs. 1 Nr. 3 Buchstabe a in Verbindung mit Abs. 3 des Straße
 
 (1) Abweichend von § 34 Abs. 5 Nr. 1 der Straßenverkehrs-Zulassungs-Ordnung darf das zulässige Gesamtgewicht von Anhängern mit nicht mehr als zwei Achsen unter Beachtung der Vorschriften für die Achslasten 20,00 t und abweichend von § 34 Abs. 6 Nr. 6 der Straßenverkehrs-Zulassungs-Ordnung darf das zulässige Gesamtgewicht bei Fahrzeugkombinationen (Züge und Sattelkraftfahrzeuge) mit mehr als vier Achsen unter Beachtung der Vorschriften für Achslasten und Einzelfahrzeuge 44,00 t nicht überschreiten. Satz 1 gilt nur für Fahrzeuge, die für diese Achslasten und Gesamtgewichte zugelassen sind bei Fahrten im Kombinierten Verkehr
 
-1.
+1. Schiene/Straße zwischen Be- oder Entladestelle und nächstgelegenem geeigneten Bahnhof; im begleitenden Kombinierten Verkehr (Rollende Landstraße) zwischen Be- oder Entladestelle und einem höchstens 150 km Luftlinie entfernten geeigneten Bahnhof,
 
-2.
+2. Binnenwasserstraße/Straße zwischen Be- oder Entladestelle und einem höchstens 150 km Luftlinie entfernten Binnenhafen und
 
-3.
+3. See/Straße (mit einer Seestrecke von mehr als 100 km Luftlinie) zwischen Be- oder Entladestelle und einem höchstens 150 km Luftlinie entfernten Seehafen.
 
 (2) Kombinierter Verkehr im Sinne des Absatzes 1 sind Güterbeförderungen, bei denen der Lastkraftwagen, der Anhänger, der Sattelanhänger mit oder ohne Zugmaschine, der Wechselbehälter oder der Container von mindestens 20 Fuß Länge die Zu- und Ablaufstrecke auf der Straße und den übrigen Teil der Strecke auf der Schiene oder auf einer Binnenwasserstraße oder auf See zurücklegt.
 

@@ -12,7 +12,11 @@
 
 20. Die Sätze des Grundgehalts in der Anlage I des Bundesbesoldungsgesetzes in der Fassung des Siebenten Gesetzes zur Änderung des Bundesbesoldungsgesetzes vom 15. April 1970 (Bundesgesetzbl. I S. 339) werden durch die Sätze in der Anlage 1 dieses Gesetzes ersetzt.
 
-21. Die Sätze der in den Vorbemerkungen zur Bundesbesoldungsordnung, in den Fußnoten zu den Besoldungsgruppen der Besoldungsordnungen A und B sowie in den Fußnoten zu der Anlage IV des Bundesbesoldungsgesetzes aufgeführten Zulagen werdena)für die Zeit vom 1. Januar bis 30. April 1971 durch die Sätze in der Anlage 2a dieses Gesetzes, b)für die Zeit ab 1. Mai 1971 durch die Sätze in der Anlage 2b dieses Gesetzes für die Zeit vom 1. Januar bis 30. April 1971 durch die Sätze in der Anlage 2a dieses Gesetzes, für die Zeit ab 1. Mai 1971 durch die Sätze in der Anlage 2b dieses Gesetzes
+21. Die Sätze der in den Vorbemerkungen zur Bundesbesoldungsordnung, in den Fußnoten zu den Besoldungsgruppen der Besoldungsordnungen A und B sowie in den Fußnoten zu der Anlage IV des Bundesbesoldungsgesetzes aufgeführten Zulagen werden
+
+a) für die Zeit vom 1. Januar bis 30. April 1971 durch die Sätze in der Anlage 2a dieses Gesetzes,
+
+b) für die Zeit ab 1. Mai 1971 durch die Sätze in der Anlage 2b dieses Gesetzes
 
 ersetzt. 22. Die Sätze des Ortszuschlages in der Anlage II des Bundesbesoldungsgesetzes in der Fassung des Siebenten Gesetzes zur Änderung des Bundesbesoldungsgesetzes werden durch die Sätze in der Anlage 3 dieses Gesetzes ersetzt.
 
@@ -32,8 +36,7 @@ Ein Beamter, Richter oder Soldat, dessen Ortszuschlag sich auf Grund der Regelun
 
 (3) Die Beträge in § 12 Abs. 2 des Bundesbesoldungsgesetzes erhöhen sich zu den in den Absätzen 1 und 2 genannten Zeitpunkten entsprechend.
 
-## Art II: Übergangsvorschriften zur
-Vereinheitlichung der Besoldungsstruktur in Bund und Ländern
+## Art II: Übergangsvorschriften zur Vereinheitlichung der Besoldungsstruktur in Bund und Ländern
 
 ### (XXXX) §§ 1 bis 9 — (weggefallen)
 
@@ -47,8 +50,24 @@ Regelungen über die Gewährung von Zulage zur Abgeltung besonderer bei der Bewe
 
 ### § 11 — Stufenregelung zu den §§ 4 bis 8
 
-## Abschnitt 2: Vorschriften für den Bereich der
-Länder
+Die §§ 4 bis 8 gelten bis zum 30. Juni 1972 mit folgenden Maßgaben:
+
+| Die Zulagen betragen ab 1. Mai 1971 nach | -- in DM -- |
+| --- | --- |
+| § 4 | 50-- statt 100-- |
+| § 5 Abs. 1 | 34-- statt 67-- |
+|  | 50-- statt 100-- |
+| § 5 Abs. 2 | 46-- statt 20-- |
+|  | 59-- statt 45-- |
+| § 6 Abs. 1 | 20-- statt 40-- |
+| § 6 Abs. 2 | 34-- statt 67-- |
+| § 6 Abs. 3 | 50-- statt 100-- |
+| § 6 Abs. 4 | 50-- statt 100-- |
+| § 7 Abs. 1 und 3 |  |
+| § 8 Abs. 1 |  |
+|  | Beträge wie § 6. |
+
+## Abschnitt 2: Vorschriften für den Bereich der Länder
 
 ### § 12
 
@@ -56,8 +75,7 @@ Länder
 
 (2) Die Länder erlassen zu § 13 Abs. 5 und 6 sowie zu den §§ 15, 17, soweit es danach notwendig ist, Vorschriften zur Ausführung.
 
-## 1. Titel: Grundgehalt, Ortszuschlag,
-Kinderzuschlag
+## 1. Titel: Grundgehalt, Ortszuschlag, Kinderzuschlag
 
 ### § 13
 
@@ -91,6 +109,20 @@ Kinderzuschlag
 
 2. Die Beträge können zusammen mit einer allgemeinen Erhöhung der Grundgehälter bis zum gleichen Ausmaß unter Wahrung der Abstände zu den darunter und darüber liegenden Grundgehaltsätzen angehoben werden; dies gilt nicht für Zulagen oder Zwischenbesoldungsgruppen, die für "herausgehobene Dienstposten" oder unter ähnlicher generalisierender Kennzeichnung ausgebracht sind. Satz 1 Halbsatz 1 gilt für Amtszulagen und Stellenzulagen sowie Grundgehalterhöhungsbeträge nur, soweit
 
+| im einfachen Dienst | 40 DM, |
+| --- | --- |
+| im mittleren Dienst | 67 DM, |
+| im gehobenen Dienst | 100 DM, |
+| im höheren Dienst | 100 DM |
+
+nicht überschritten werden oder die Beträge an für den Bereich des Bundes geltende Sätze angepaßt werden.
+
+3. Neue Zulagen oder Zwischenbesoldungsgruppen dürfen nur eingeführt werden, wenn dies durch das Bundesbesoldungsgesetz bestimmt oder zugelassen wird.
+
+4. Vorschriften über Zulagen und Vorschriften über die Zuordnung von Ämtern in Zwischenbesoldungsgruppen treten am 30. Juni 1972 außer Kraft, soweit die Zulagen oder Ämter für 'herausgehobene Dienstposten', 'nach Maßgabe des Haushalts', 'nur in den von der zuständigen Behörde bestimmten Stellen' oder unter ähnlich generalisierender Kennzeichnung ausgebracht sind. Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Vorschriften zur Überleitung der in Ämtern nach Satz 1 befindlichen Beamten und zur Feststellung dieser Ämter und der nach Satz 1 weggefallenen Zulagen zu erlassen.
+
+5. Vorschriften über Inselzulagen und andere Zulagen, die wegen der Abgelegenheit einer Dienststelle gewährt werden, treten am 21. März 1971 außer Kraft; dies gilt auch für Zulagen oder Zuwendungen zur Abgeltung besonderer bei der Bewertung des Amtes nicht berücksichtigter Erschwernisse, die für diesen Bereich gewährt werden. Zuwendungen zur Abgeltung von Aufwand auf Grund von in Satz 1 bezeichneten Tatbeständen dürfen nicht gewährt werden.
+
 (2) Landesregelungen über die Gewährung von Zuwendungen oder Zulagen zur Abgeltung besonderer bei der Bewertung des Amtes nicht berücksichtigter Erschwernisse, die bis zur Verkündung dieses Gesetzes erlassen sind, gelten für den jeweiligen Geltungsbereich nach Maßgabe des Abschnitts 1 § 10 weiter; zur Anpassung an eine Regelung des Bundes kann eine Landesregelung erlassen werden.
 
 (3) Die Einrichtung oder Gewährung von Zuwendungen auf Grund von Haushaltsermächtigungen ist nur zur Abgeltung von Aufwand zulässig.
@@ -121,12 +153,34 @@ Kinderzuschlag
 
 (1) An die Stelle der Sätze der ruhegehaltfähigen Zulagen in den Anlage I und IV des Bundesbesoldungsgesetzes, die den Versorgungsbezügen am Tage vor dem Inkrafttreten dieses Abschnitts zugrunde liegen, treten die nach Anlage 2a dieses Gesetzes maßgebenden Sätze. Den Versorgungsbezügen zugrunde liegende Zulagen, die für das zu berücksichtigende Amt in der Anlage 2a dieses Gesetzes nicht mehr aufgeführt sind, werden um sieben vom Hundert erhöht.
 
+(2) Die ruhegehaltfähigen Zulagen in der Anlage VII des Bundesbesoldungsgesetzes und in der Anlage 5 des Zweiten Gesetzes zur Neuregelung des Besoldungsrechts werden wie folgt erhöht:
+
+41,10 DM auf 43,98 DM,
+
+48,60 DM auf 52,01 DM,
+
+90,80 DM auf 97,16 DM.
+
+Die ruhegehaltfähigen Zulagen nach Fußnote 1) der Anlage VII des Bundesbesoldungsgesetzes und nach Fußnote 1) der Anlage 5 des Zweiten Gesetzes zur Neuregelung des Besoldungsrechts werden um sieben vom Hundert erhöht.
+
+(3) Die ruhegehaltfähigen Zulagen und die Grundgehaltserhöhungsbeträge in der Anlage 8 des Zweiten Gesetzes zur Neuregelung des Besoldungsrechts und die ruhegehaltfähigen Zulagen in der Überleitungsübersicht nach Artikel 7 des Siebenten Gesetzes zur Änderung des Bundesbesoldungsgesetzes werden wie folgt erhöht:
+
+| 33,50 DM | auf | 35,85 DM, |
+| --- | --- | --- |
+| 43,20 DM | auf | 46,23 DM, |
+| 65,90 DM | auf | 70,52 DM, |
+| 67,00 DM | auf | 71,69 DM, |
+| 144,80 DM | auf | 154,94 DM, |
+| 162,00 DM | auf | 173,34 DM, |
+| 259,20 DM | auf | 277,35 DM. |
+
+Soweit auf die bisherigen ruhegehaltfähigen Zulagen nach Fußnote 2) zur Besoldungsgruppe A9 und nach Fußnote 1) zu den Besoldungsgruppen A10 und A11 verwiesen wird, gilt Absatz 1 Satz 2 entsprechend.
+
 ### § 3
 
 Die Ausgleichszulagen nach § 48a Abs. 3 Satz 2 des Bundesbesoldungsgesetzes oder nach § 5a Abs. 5 des Gesetzes zur Einführung von Beamtenrecht des Bundes im Saarland in der Fassung des Artikels VI des Dritten Gesetzes zur Änderung beamtenrechtlicher und besoldungsrechtlicher Vorschriften vom 31. August 1965 (Bundesgesetzbl. I S. 1007) oder nach Artikel II § 4 Abs. 2 des Vierten Gesetzes zur Änderung des Bundesbesoldungsgesetzes vom 19. Juli 1968 (Bundesgesetzbl. I S. 843) vermindern sich um den Betrag, um den sich nach diesem Abschnitt das Grundgehalt (einschließlich ruhegehaltfähiger Zulagen) erhöht.
 
-## Abschnitt 2: Übergangsvorschriften für
-Versorgungsbezüge
+## Abschnitt 2: Übergangsvorschriften für Versorgungsbezüge
 
 ### § 4
 
@@ -139,6 +193,8 @@ Versorgungsbezüge
 Die ruhegehaltfähigen Stellenzulagen nach Artikel II dieses Gesetzes werden mit Wirkung vom Inkrafttreten dieses Abschnitts auch den Versorgungsbezügen, denen ein Grundgehalt der Besoldungsordnungen des Bundesbesoldungsgesetzes zugrunde liegt, beim Vorliegen der in Artikel II dieses Gesetzes geforderten Voraussetzungen und mit den darin genannten Maßgaben zugrunde gelegt. Entsprechendes gilt für Ämter, die mit ihrem Amtsinhalt mit den in Satz 1 erfaßten Ämtern übereinstimmen, auch wenn die Amtsbezeichnung abweicht.
 
 ### § 6
+
+(1) § 5 gilt entsprechend für Versorgungsempfänger aus dem Personenkreis der früheren Polizeivollzugsbeamten, die nach dem Gesetz zur Regelung der Rechtsverhältnisse der unter Artikel 131 des Grundgesetzes fallenden Personen in der Fassung der Bekanntmachung vom 13. Oktober 1965 (Bundesgesetzblatt I S. 1685), zuletzt geändert durch das Fünfte Gesetz zur Änderung beamtenrechtlicher und besoldungsrechtlicher Vorschriften vom 19. Juli 1968 (Bundesgesetzbl. I S. 848), anspruchsberechtigt sind.
 
 (2) Für Versorgungsempfänger aus dem Personenkreis der früheren Berufssoldaten, die nach dem in Absatz 1 bezeichneten Gesetz anspruchsberechtigt sind, gilt § 5 Satz 1 in Verbindung mit den Regelungen für Berufssoldaten der Bundeswehr nach Artikel II dieses Gesetzes entsprechend.
 
@@ -184,16 +240,13 @@ Abschnitt 1 § 3 dieses Artikels gilt entsprechend.
 
 Bleiben die sich nach den §§ 11 bis 14 dieses Abschnitts ergebenden Versorgungsbezüge hinter den bisherigen Versorgungsbezügen zurück, wird den Versorgungsempfängern ein Ausgleichsbetrag in Höhe dieses Unterschieds gewährt. Erhöhen sich die Versorgungsbezüge, so verringert sich der Ausgleichsbetrag entsprechend.
 
-## Abschnitt 4: Stellenzulagen nach Vorbemerkung
-Nummer 4 zu den Besoldungsordnungen A und B des
-Bundesbesoldungsgesetzes
+## Abschnitt 4: Stellenzulagen nach Vorbemerkung Nummer 4 zu den Besoldungsordnungen A und B des Bundesbesoldungsgesetzes
 
 ### § 16
 
 Die Zulagen nach Vorbemerkung Nummer 4 der Anlage I des Bundesbesoldungsgesetzes in der Fassung des Artikels I dieses Gesetzes werden mit Wirkung vom Inkrafttreten dieser Vorschrift den Bezügen der vorhandenen Versorgungsempfänger aus dem in der Vorbemerkung Nummer 4 bezeichneten Personenkreis zugrunde gelegt, wie wenn diese Vorschrift bereits bei Eintritt des Versorgungsfalles gegolten hätte. Abschnitt 1 § 3 dieses Artikels gilt entsprechend.
 
-## Abschnitt 5: Vorschriften für den Bereich der
-Länder
+## Abschnitt 5: Vorschriften für den Bereich der Länder
 
 ### § 17
 
@@ -233,8 +286,7 @@ Bei Versorgungsempfängern, deren Versorgungsbezügen ein Grundgehalt der Besold
 
 -
 
-## Abschnitt 2: Vorschriften für den Bereich
-der Länder
+## Abschnitt 2: Vorschriften für den Bereich der Länder
 
 ### § 6 — (weggefallen)
 
@@ -290,11 +342,103 @@ Die Bundesregierung hat dem vorstehenden Gesetz die nach Artikel 113 des Grundge
 
 ### Anlage 1 — Grundgehaltssätze in der Anlage I des Bundesbesoldungsgesetzes
 
-### Anlage 2a — - für die Zeit vom 1. Januar 1971 bis 30. April 1971 -
+(Inhalt: nicht darstellbare Tabelle, Fundstelle: BGBl. I 1971, 225)
 
-### Anlage 2b — - ab 1. Mai 1971 -
+### Anlage 2a — - für die Zeit vom 1. Januar 1971 bis 30. April 1971 - Sätze der Amtszulagen und Stellenzulagen in der Anlage I des Bundesbesoldungsgesetzes sowie der ruhegehaltfähigen Zulagen in der Anlage IV des Bundesbesoldungsgesetzes
+
+Fundstelle des Originaltextes: BGBl. I 1971, 226
+
+| 1. | Amtszulagen |
+| --- | --- |
+| Besoldungsgruppe A 2, Fußnote 1: | 28,89 DM |
+| Besoldungsgruppe A 3, Fußnote 1: | 28,89 DM |
+| Besoldungsgruppe A 4, Fußnote 2: | 28,89 DM |
+| Besoldungsgruppe A 7, Fußnote 3: | 35,85 DM |
+| Besoldungsgruppe A 8, Fußnote 3: | 46,23 DM |
+| Besoldungsgruppe A 12, Fußnote 1: | 115,56 DM |
+| Besoldungsgruppe A 15, Fußnote 4: | 173,34 DM, |
+| ab 15.DASt: | 277,35 DM |
+| Besoldungsgruppe B 9, Fußnote 2: | 485,36 DM |
+| Besoldungsgruppe B 10, Fußnoten 1 und 2: | 346,68 DM |
+| 2. | Ruhegehaltfähige Stellenzulagen |
+| Vorbemerkung Nummer 6: | 71,69 DM |
+| Besoldungsgruppe A 2, Fußnote 3: | 27,-- DM |
+| Besoldungsgruppe A 3, Fußnote 2: | 27,-- DM |
+| Besoldungsgruppe A 4, Fußnote 1a: | 33,50 DM |
+| Besoldungsgruppe A 4, Fußnote 1b: | 27,-- DM |
+| Besoldungsgruppe A 13, Fußnote 1: | 173,34 DM |
+| Besoldungsgruppe A 14, Fußnote 3: | 92,45 DM |
+| Besoldungsgruppe A 14, Fußnote 4: | 180,30 DM |
+| 3. | Nichtruhegehaltfähige Stellenzulagen |
+| Vorbemerkung Nummer 5: | 71,69 DM |
+| Besoldungsgruppe A 2, Fußnote 2: | 34,67 DM |
+| Besoldungsgruppe A 7, Fußnote 2: | 35,85 DM |
+| Besoldungsgruppe A 8, Fußnote 2: | 35,85 DM |
+| 4. | Ruhegehaltfähige Zulagen |
+| Anlage IV, Nr. 1, Fußnote 1: | 97,16 DM |
+| Anlage IV, Nr. 1, Fußnote 2: | 52,01 DM |
+| Anlage IV, Nr. 1, Fußnote 3: | 43,98 DM |
+
+### Anlage 2b — - ab 1. Mai 1971 - Sätze der Amtszulagen und Stellenzulagen in der Anlage I des Bundesbesoldungsgesetzes sowie der ruhegehaltfähigen Zulagen in der Anlage IV des Bundesbesoldungsgesetzes
+
+Fundstelle des Originaltextes: BGBl. I 1971, 227
+
+| 1. | Zulagen, die mit Ablauf des 30. Juni 1971 entfallen: |  |  |
+| --- | --- | --- | --- |
+|  | Besoldungsgruppe A 12, Fußnote 1: | 115,56 DM |  |
+|  | Besoldungsgruppe A 13, Fußnote 1: | 173,34 DM |  |
+|  | Besoldungsgruppe A 14, Fußnote 3: | 92,45 DM |  |
+|  | Besoldungsgruppe A 14, Fußnote 4: | 180,30 DM |  |
+|  | Besoldungsgruppe A 15, Fußnote 4: | 173,34 DM, |  |
+|  | ab 15.DASt: | 277,35 DM |  |
+| 2. | Zulagen ab 1. Mai 1971: |  |  |
+|  | 2.1. | Amtszulagen |  |
+|  |  | Besoldungsgruppe A 2, Fußnote 1: | 28,89 DM |
+|  |  | Besoldungsgruppe A 3, Fußnote 1: | 28,89 DM |
+|  |  | Besoldungsgruppe A 4, Fußnote 2: | 28,89 DM |
+|  |  | Besoldungsgruppe A 7, Fußnote 3: | 35,85 DM |
+|  |  | Besoldungsgruppe A 8, Fußnote 3: | 46,23 DM |
+|  |  | Besoldungsgruppe A 15, Fußnote 4: | 277,35 DM |
+|  |  | Besoldungsgruppe B 9, Fußnote 2: | 485,36 DM |
+|  |  | Besoldungsgruppe B 10, Fußnoten 1 und 2: | 346,68 DM |
+|  | 2.2. | Ruhegehaltfähige Stellenzulagen |  |
+|  |  | Besoldungsgruppe A 2, Fußnote 3: | 20,-- DM |
+|  |  | Besoldungsgruppe A 3, Fußnote 2: | 20,-- DM |
+|  |  | Besoldungsgruppe A 4, Fußnote 1a: | 40,-- DM |
+|  |  | Besoldungsgruppe A 4, Fußnote 1b: | 40,-- DM |
+|  |  | Besoldungsgruppe A 13, Fußnote 1: | 100,-- DM |
+|  |  | Besoldungsgruppe A 14, Fußnote 3: | 180,30 DM |
+|  | 2.3. | Nichtruhegehaltfähige Stellenzulagen |  |
+|  |  | Besoldungsgruppe A 2, Fußnote 2: | 34,67 DM |
+|  |  | Besoldungsgruppe A 7, Fußnote 2: | 35,85 DM |
+|  |  | Besoldungsgruppe A 8, Fußnote 2: | 35,85 DM |
+|  | 2.4. | Ruhegehaltfähige Zulagen |  |
+|  |  | Anlage IV, Nr. 1, Fußnote 1: | 97,16 DM |
+|  |  | Anlage IV, Nr. 1, Fußnote 2: | 52,01 DM |
+|  |  | Anlage IV, Nr. 1, Fußnote 3: | 43,98 DM |
 
 ### Anlage 3 — Ortszuschlag
 
-### Anlage 4 — Überleitungsübersicht zu
-Artikel IV § 11 Abs. 1 des 1. BesVNG
+(Fundstelle des Originaltextes: BGBl. I 1971, 228)
+
+| Tarif klasse | Zu der Tarifklasse gehörende Besoldungsgruppen | Ortsklasse | Stufe 1 | Stufe 2 | Stufe 3 (bei einem kinderzuschlagsberechtigten Kind) |
+| --- | --- | --- | --- | --- | --- |
+| Monatsbeträge in DM |  |  |  |  |  |
+| I a | B 3 bis B 11 | S | 374 | 456 | 499 |
+| A | 329 | 405 | 448 |  |  |
+| I b | B 1 und B 2, A 13 bis A 16 | S | 306 | 387 | 430 |
+| A | 271 | 342 | 385 |  |  |
+| I c | A 9 bis A 12 | S | 265 | 335 | 378 |
+| A | 251 | 315 | 358 |  |  |
+| II | A 1 bis A 8 | S | 243 | 314 | 357 |
+| A | 229 | 293 | 336 |  |  |
+
+Bei mehr als einem kinderzuschlagsberechtigten Kind erhöht sich der Ortszuschlag für jedes weitere zu berücksichtigende Kind, und zwar
+
+| für das zweite bis zum fünften Kind | um je 50 DM, |
+| --- | --- |
+| für das sechste und die weiteren Kinder | um je 62 DM. |
+
+### Anlage 4 — Überleitungsübersicht zu Artikel IV § 11 Abs. 1 des 1. BesVNG
+
+(Inhalt: nicht darstellbare Tabelle, Fundstelle: BGBl. I 1971, 229 - 232)

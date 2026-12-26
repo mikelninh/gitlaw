@@ -110,6 +110,8 @@
 
 3. bei der Überwachung des sicheren Betriebs von Lasern nach Satz 1.
 
+Bei der Wahrnehmung seiner Aufgaben arbeitet der Laserschutzbeauftragte mit der Fachkraft für Arbeitssicherheit und dem Betriebsarzt zusammen.
+
 ## Abschnitt 3: Expositionsgrenzwerte für und Schutzmaßnahmen gegen künstliche optische Strahlung
 
 ### § 6 — Expositionsgrenzwerte für künstliche optische Strahlung
@@ -162,6 +164,8 @@
 
 6. die sachgerechte Verwendung der persönlichen Schutzausrüstung.
 
+Die Unterweisung muss in einer für die Beschäftigten verständlichen Form und Sprache erfolgen.
+
 (2) Können bei Tätigkeiten am Arbeitsplatz die Grenzwerte nach § 6 für künstliche optische Strahlung überschritten werden, stellt der Arbeitgeber sicher, dass die betroffenen Beschäftigten arbeitsmedizinisch beraten werden. Die Beschäftigten sind dabei auch über den Zweck der arbeitsmedizinischen Vorsorgeuntersuchungen zu informieren und darüber, unter welchen Voraussetzungen sie Anspruch auf diese haben. Die Beratung kann im Rahmen der Unterweisung nach Absatz 1 erfolgen. Falls erforderlich, hat der Arbeitgeber den Arzt nach § 7 Absatz 1 der Verordnung zur arbeitsmedizinischen Vorsorge zu beteiligen.
 
 ### § 9 — Beratung durch den Ausschuss für Betriebssicherheit
@@ -183,6 +187,8 @@ Das Bundesministerium für Arbeit und Soziales wird in allen Fragen der Sicherhe
 4. dem Stand der Technik bezüglich der Tätigkeiten und der Arbeitsverfahren sowie zu den technischen, organisatorischen und persönlichen Schutzmaßnahmen,
 
 5. den Lösungsvorschlägen, wie die Exposition der Beschäftigten reduziert werden kann, um die Expositionswerte einzuhalten, sowie einen Zeitplan hierfür.
+
+Der Antrag des Arbeitgebers kann in Papierform oder elektronisch übermittelt werden.
 
 (2) Eine Ausnahme nach Absatz 1 Satz 1 kann auch im Zusammenhang mit Verwaltungsverfahren nach anderen Rechtsvorschriften beantragt werden.
 

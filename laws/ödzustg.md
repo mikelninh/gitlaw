@@ -1,5 +1,4 @@
-# Gesetz über die Zuständigkeit auf dem Gebiet des Rechts des öffentlichen
-Dienstes
+# Gesetz über die Zuständigkeit auf dem Gebiet des Rechts des öffentlichen Dienstes
 
 **Abkürzung:** ÖDZustG
 **Ausfertigungsdatum:** 1960-08-20

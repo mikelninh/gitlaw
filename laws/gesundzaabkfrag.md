@@ -17,6 +17,8 @@ Folgenden zwischenstaatlichen Übereinkünften wird zugestimmt:
 
 2. der in Berlin am 9. März 2006 unterzeichneten Verwaltungsvereinbarung zwischen dem Bundesministerium für Gesundheit der Bundesrepublik Deutschland und dem Minister für Gesundheit und Solidarität der Französischen Republik über die Durchführungsmodalitäten des Rahmenabkommens vom 22. Juli 2005 über die grenzüberschreitende Zusammenarbeit im Gesundheitsbereich.
 
+Das Rahmenabkommen und die Verwaltungsvereinbarung werden nachstehend veröffentlicht.
+
 ### Art 2
 
 Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Vereinbarungen zur Durchführung des Rahmenabkommens sowie Änderungen der genannten Verwaltungsvereinbarung in Kraft zu setzen. Im Übrigen wird die Bundesregierung ermächtigt, die zur Durchführung des Artikels 5 des Rahmenabkommens erforderlichen innerstaatlichen Regelungen zu treffen.

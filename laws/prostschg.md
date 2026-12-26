@@ -112,6 +112,8 @@ Dieses Gesetz ist anzuwenden auf die Ausübung der Prostitution durch Personen �
 
 6. die ausstellende Behörde.
 
+Das Lichtbild ist untrennbar mit der Anmeldebescheinigung zu verbinden.
+
 (2) Die Aliasbescheinigung enthält ein Lichtbild sowie die folgenden Angaben:
 
 1. den für die Prostitutionstätigkeit gewählten Alias,
@@ -125,6 +127,8 @@ Dieses Gesetz ist anzuwenden auf die Ausübung der Prostitution durch Personen �
 5. die Gültigkeitsdauer und
 
 6. die ausstellende Behörde.
+
+Das Lichtbild ist untrennbar mit der Aliasbescheinigung zu verbinden.
 
 (3) In einer Anmeldebescheinigung, die auf Grundlage einer nach § 5 Absatz 3 Satz 1 getroffenen landesrechtlichen Regelung ergeht, ist der räumliche Gültigkeitsbereich der Anmeldebescheinigung anzugeben.
 
@@ -179,6 +183,8 @@ Dieses Gesetz ist anzuwenden auf die Ausübung der Prostitution durch Personen �
 3. die ausstellende Stelle und
 
 4. das Datum der gesundheitlichen Beratung.
+
+Die Bescheinigung kann auf Wunsch der beratenen Person auch auf den in einer gültigen Aliasbescheinigung nach § 6 Absatz 2 verwendeten Alias ausgestellt werden.
 
 (5) Die Bescheinigung über die gesundheitliche Beratung gilt auch als Nachweis, soweit nach § 3 Absatz 2 weitere Anmeldungen erforderlich sind.
 
@@ -270,7 +276,17 @@ Dieses Gesetz ist anzuwenden auf die Ausübung der Prostitution durch Personen �
 
 (1) Die erforderliche Zuverlässigkeit besitzt in der Regel nicht,
 
-1. wer innerhalb der letzten fünf Jahre vor der Antragstellung rechtskräftig verurteilt worden ist a)wegen eines Verbrechens,b)wegen eines Vergehens gegen die sexuelle Selbstbestimmung, gegen die körperliche Unversehrtheit oder gegen die persönliche Freiheit,c)wegen Erpressung, Betrugs, Geldwäsche, Bestechung, Vorenthaltens und Veruntreuens von Arbeitsentgelt oder Urkundenfälschung,d)wegen eines Vergehens gegen das Aufenthaltsgesetz, das Arbeitnehmerüberlassungsgesetz oder das Schwarzarbeitsbekämpfungsgesetz odere)wegen eines Vergehens gegen das Betäubungsmittelgesetz zu einer Freiheitsstrafe von mindestens zwei Jahren, wegen eines Verbrechens, wegen eines Vergehens gegen die sexuelle Selbstbestimmung, gegen die körperliche Unversehrtheit oder gegen die persönliche Freiheit, wegen Erpressung, Betrugs, Geldwäsche, Bestechung, Vorenthaltens und Veruntreuens von Arbeitsentgelt oder Urkundenfälschung, wegen eines Vergehens gegen das Aufenthaltsgesetz, das Arbeitnehmerüberlassungsgesetz oder das Schwarzarbeitsbekämpfungsgesetz oder wegen eines Vergehens gegen das Betäubungsmittelgesetz zu einer Freiheitsstrafe von mindestens zwei Jahren,
+1. wer innerhalb der letzten fünf Jahre vor der Antragstellung rechtskräftig verurteilt worden ist
+
+a) wegen eines Verbrechens,
+
+b) wegen eines Vergehens gegen die sexuelle Selbstbestimmung, gegen die körperliche Unversehrtheit oder gegen die persönliche Freiheit,
+
+c) wegen Erpressung, Betrugs, Geldwäsche, Bestechung, Vorenthaltens und Veruntreuens von Arbeitsentgelt oder Urkundenfälschung,
+
+d) wegen eines Vergehens gegen das Aufenthaltsgesetz, das Arbeitnehmerüberlassungsgesetz oder das Schwarzarbeitsbekämpfungsgesetz oder
+
+e) wegen eines Vergehens gegen das Betäubungsmittelgesetz zu einer Freiheitsstrafe von mindestens zwei Jahren,
 
 2. wem innerhalb der letzten fünf Jahre vor Antragstellung die Erlaubnis zur Ausübung eines Prostitutionsgewerbes entzogen wurde oder wem die Ausübung eines Prostitutionsgewerbes versagt wurde oder
 
@@ -281,6 +297,8 @@ Dieses Gesetz ist anzuwenden auf die Ausübung der Prostitution durch Personen �
 1. ein Führungszeugnis für Behörden (§ 30 Absatz 5, §§ 31 und 32 Absatz 3 und 4 des Bundeszentralregistergesetzes) und
 
 2. eine Stellungnahme der für den Wohnort zuständigen Behörde der Landespolizei, einer zentralen Polizeidienststelle oder des jeweiligen Landeskriminalamtes, ob und welche tatsächlichen Anhaltspunkte bekannt sind, die Bedenken gegen die Zuverlässigkeit begründen können, soweit Zwecke der Strafverfolgung oder Gefahrenabwehr einer Übermittlung der tatsächlichen Anhaltspunkte nicht entgegenstehen.
+
+Bei Verurteilungen, die länger als fünf Jahre zurückliegen, oder bei Vorliegen sonstiger Erkenntnisse ist im konkreten Einzelfall zu prüfen, ob sich daraus Zweifel an der Zuverlässigkeit der Person ergeben.
 
 (3) Die zuständige Behörde überprüft die Zuverlässigkeit des Betreibers und der als Stellvertretung, Leitung oder Beaufsichtigung des Betriebes eingesetzten Personen in regelmäßigen Abständen erneut, spätestens jedoch nach drei Jahren.
 
@@ -294,7 +312,11 @@ Dieses Gesetz ist anzuwenden auf die Ausübung der Prostitution durch Personen �
 
 1. die typischen organisatorischen Abläufe sowie die Rahmenbedingungen, die die antragstellende Person für die Erbringung sexueller Dienstleistungen schafft,
 
-2. Maßnahmen, mit denen sichergestellt wird, dass im Prostitutionsgewerbe der antragstellenden Person zur Erbringung sexueller Dienstleistungen keine Personen tätig werden, die a)unter 18 Jahre alt sind,b)als Personen unter 21 Jahren oder als Opfer einer Straftat des Menschenhandels durch Dritte zur Aufnahme oder Fortsetzung der Prostitution gebracht werden, unter 18 Jahre alt sind, als Personen unter 21 Jahren oder als Opfer einer Straftat des Menschenhandels durch Dritte zur Aufnahme oder Fortsetzung der Prostitution gebracht werden,
+2. Maßnahmen, mit denen sichergestellt wird, dass im Prostitutionsgewerbe der antragstellenden Person zur Erbringung sexueller Dienstleistungen keine Personen tätig werden, die
+
+a) unter 18 Jahre alt sind,
+
+b) als Personen unter 21 Jahren oder als Opfer einer Straftat des Menschenhandels durch Dritte zur Aufnahme oder Fortsetzung der Prostitution gebracht werden,
 
 3. Maßnahmen, die dazu dienen, das Übertragungsrisiko sexuell übertragbarer Infektionen zu verringern,
 
@@ -318,11 +340,15 @@ Dieses Gesetz ist anzuwenden auf die Ausübung der Prostitution durch Personen �
 
 4. zur Abwehr anderer erheblicher Beeinträchtigungen oder Gefahren für sonstige Belange des öffentlichen Interesses, insbesondere zum Schutz von Anwohnerinnen und Anwohnern, von Anliegern oder der Allgemeinheit vor Lärmimmissionen, verhaltensbedingten oder sonstigen Belästigungen.
 
+Unter denselben Voraussetzungen ist die nachträgliche Aufnahme, Ergänzung und Änderung von Auflagen zulässig.
+
 (2) Die Erlaubnis kann unter den Voraussetzungen des Absatzes 1 insbesondere mit einer Begrenzung der Anzahl der in diesem Prostitutionsgewerbe regelmäßig tätig werdenden Prostituierten oder der Anzahl der für sexuelle Dienstleistungen vorgesehenen Räume versehen werden sowie auf bestimmte Betriebszeiten beschränkt werden.
 
 (3) Unter den Voraussetzungen des Absatzes 1 können jederzeit selbständige Anordnungen erteilt werden.
 
 (4) Vorschriften und Anordnungen, die auf der Grundlage einer nach Artikel 297 des Einführungsgesetzes zum Strafgesetzbuch ergangenen Verordnung beruhen, bleiben unberührt.
+
+> (+++ § 17 Abs. 2 u. 4: Zur Anwendung vgl. § 20 Abs. 3 +++) (+++ § 17 Abs. 2 u. 4: Zur Anwendung vgl. § 21 Abs. 3 +++)
 
 ### § 18 — Mindestanforderungen an zum Prostitutionsgewerbe genutzte Anlagen
 
@@ -582,6 +608,8 @@ Die Erlaubnis erlischt, wenn die Erlaubnisinhaberin oder der Erlaubnisinhaber de
 
 3. unter Hinweis auf die Gelegenheit zum Geschlechtsverkehr mit Schwangeren, auch wenn der Hinweis in mittelbarer oder sprachlich verdeckter Form erfolgt.
 
+Dem Verbreiten steht das der Öffentlichkeit Zugänglichmachen gleich.
+
 ### § 33 — Bußgeldvorschriften
 
 (1) Ordnungswidrig handelt, wer
@@ -608,7 +636,13 @@ Die Erlaubnis erlischt, wenn die Erlaubnisinhaberin oder der Erlaubnisinhaber de
 
 7. entgegen § 25 Absatz 1 eine dort genannte Person in seinem Prostitutionsgewerbe tätig werden lässt,
 
-8. entgegen a)§ 27 Absatz 1 oderb)§ 32 Absatz 2einen Hinweis nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig gibt, § 27 Absatz 1 oder § 32 Absatz 2
+8. entgegen
+
+a) § 27 Absatz 1 oder
+
+b) § 32 Absatz 2
+
+einen Hinweis nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig gibt,
 
 9. entgegen § 27 Absatz 2 sich ein dort genanntes Dokument nicht oder nicht rechtzeitig vorlegen lässt,
 
@@ -649,6 +683,8 @@ Die Erlaubnis erlischt, wenn die Erlaubnisinhaberin oder der Erlaubnisinhaber de
 2. die Kenntnis der Daten zur Abwehr einer konkreten Gefahr für die öffentliche Sicherheit oder erheblicher Nachteile für das Gemeinwohl erforderlich ist oder
 
 3. die Kenntnis der Daten zur Erfüllung der Aufgaben nach Abschnitt 2 oder Abschnitt 5 erforderlich ist.
+
+Für die Weitergabe von Daten innerhalb der zuständigen öffentlichen Stellen gelten die Übermittlungsregelungen nach Satz 1 entsprechend. Unter den Voraussetzungen nach Satz 1 Nummer 1 ist eine Übermittlung auch zulässig an nichtöffentliche Stellen, soweit diese durch Landesrecht mit der Wahrnehmung von Aufgaben nach diesem Gesetz betraut worden sind. Der Empfänger darf die übermittelten Daten nur für den Zweck verarbeiten, zu dem sie ihm übermittelt werden oder übermittelt werden dürften.
 
 (6) Die zuständige Behörde übermittelt die Daten aus der Anmeldung an die an den angemeldeten Tätigkeitsorten der oder des Prostituierten für Aufgaben nach Abschnitt 2 oder Abschnitt 5 zuständigen Behörden.
 

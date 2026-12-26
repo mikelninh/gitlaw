@@ -114,8 +114,7 @@ Der Lotsdienst auf dem Seelotsrevier Ems obliegt den in der Lotsenbrüderschaft 
 
 Von der Lotsenannahmepflicht ausgenommen sind die Führer von Dienstschiffen des Bundes und der Häfen- und Schifffahrtsverwaltungen der Länder sowie Führer von Tankschiffen mit einer Länge bis einschließlich 60 m und einer Breite bis einschließlich 10 m im Verkehr zwischen Emden und Delfzijl oder Eemshaven und Delfzijl oder Eemshaven und Emden.
 
-### § 8 — Befreiung von der Annahmepflicht eines Bordlotsen ohne Antrag für
-Seeschiffe
+### § 8 — Befreiung von der Annahmepflicht eines Bordlotsen ohne Antrag für Seeschiffe
 
 (1) Von der Lotsenannahmepflicht befreit sind Führer von Seeschiffen mit einer Länge bis einschließlich 120 m, einer Breite bis einschließlich 19 m und einem Tiefgang bis einschließlich 6 m
 
@@ -157,6 +156,8 @@ Seeschiffe
 
 2. solange der Tiefgang unter 6 m liegt.
 
+Die Tiefgangsbeschränkung nach Satz 1 Nr. 2 gilt nicht für Fahrzeuge nach Absatz 2.
+
 (4) Nach bestandener Prüfung wird dem Schiffsführer eine auf seinen und den Namen des Schiffes oder Fahrzeuges lautende Bescheinigung über die Befreiung von der Lotsenannahmepflicht ausgestellt und ausgehändigt, die an Bord mitzuführen ist. Die Befreiung gilt für die Dauer von 12 Monaten.
 
 (5) Die Befreiung kann auf Antrag um jeweils 12 Monate verlängert werden, wenn der Schiffsführer in den vorangegangenen 12 Monaten mit dem Schiff nach Absatz 1 die Fahrtstrecke mindestens zwölfmal oder mit dem Fahrzeug nach Absatz 2 mindestens dreimal befahren hat.
@@ -169,7 +170,19 @@ Seeschiffe
 
 1. Führer eines See- oder Binnentankschiffes als Einhüllenoder Doppelhüllenschiff mit einer Länge bis einschließlich 60 m und einer Breite bis einschließlich 10 m,
 
-2. Führer eines See- oder Binnentankschiffes mit einer Länge bis einschließlich 90 m, einer Breite bis einschließlich 13 m und einem Tiefgang von nicht mehr als 6,00 m, welches die Voraussetzungena)als Doppelhüllenschiffaa)nach Nummer 13 F Abs. 3 der Anlage 1 des Internationalen Übereinkommens vom 2. November 1973 zur Verhütung der Meeresverschmutzung durch Schiffe mit dem Protokoll vom 17. Februar 1978 zu dem Übereinkommen (BGBl. 1982 II S. 2) in der jeweils geltenden Fassung oderbb)im Sinne der Gefahrgutverordnung Binnenschifffahrt in der jeweils geltenden Fassung oderb)als Einhüllenschiff mit einem AIS-Gerät mit graphischer Zieldarstellungaa)nach der Richtlinie 96/98 EG des Rates vom 20. Dezember 1996 über Schiffsausrüstung (ABl. EG Nr. L 46, Anhang A.1/4.32) oderbb)nach der Verordnung (EG) Nr. 415/2007 der Kommission vom 13. März 2007 zu den technischen Spezifikationen für Schiffsverfolgungs- und -aufspürungssysteme nach Artikel 5 der Richtlinie 2005/44/EG des Europäischen Parlaments und des Rates über harmonisierte Binnenschifffahrtsinformationsdienste (RIS) auf den Binnenwasserstraßen der Gemeinschaft (ABl. EU Nr. L 105 S. 35) erfüllt. als Doppelhüllenschiffaa)nach Nummer 13 F Abs. 3 der Anlage 1 des Internationalen Übereinkommens vom 2. November 1973 zur Verhütung der Meeresverschmutzung durch Schiffe mit dem Protokoll vom 17. Februar 1978 zu dem Übereinkommen (BGBl. 1982 II S. 2) in der jeweils geltenden Fassung oderbb)im Sinne der Gefahrgutverordnung Binnenschifffahrt in der jeweils geltenden Fassung oder nach Nummer 13 F Abs. 3 der Anlage 1 des Internationalen Übereinkommens vom 2. November 1973 zur Verhütung der Meeresverschmutzung durch Schiffe mit dem Protokoll vom 17. Februar 1978 zu dem Übereinkommen (BGBl. 1982 II S. 2) in der jeweils geltenden Fassung oder im Sinne der Gefahrgutverordnung Binnenschifffahrt in der jeweils geltenden Fassung oder als Einhüllenschiff mit einem AIS-Gerät mit graphischer Zieldarstellungaa)nach der Richtlinie 96/98 EG des Rates vom 20. Dezember 1996 über Schiffsausrüstung (ABl. EG Nr. L 46, Anhang A.1/4.32) oderbb)nach der Verordnung (EG) Nr. 415/2007 der Kommission vom 13. März 2007 zu den technischen Spezifikationen für Schiffsverfolgungs- und -aufspürungssysteme nach Artikel 5 der Richtlinie 2005/44/EG des Europäischen Parlaments und des Rates über harmonisierte Binnenschifffahrtsinformationsdienste (RIS) auf den Binnenwasserstraßen der Gemeinschaft (ABl. EU Nr. L 105 S. 35) erfüllt. nach der Richtlinie 96/98 EG des Rates vom 20. Dezember 1996 über Schiffsausrüstung (ABl. EG Nr. L 46, Anhang A.1/4.32) oder nach der Verordnung (EG) Nr. 415/2007 der Kommission vom 13. März 2007 zu den technischen Spezifikationen für Schiffsverfolgungs- und -aufspürungssysteme nach Artikel 5 der Richtlinie 2005/44/EG des Europäischen Parlaments und des Rates über harmonisierte Binnenschifffahrtsinformationsdienste (RIS) auf den Binnenwasserstraßen der Gemeinschaft (ABl. EU Nr. L 105 S. 35) erfüllt.
+2. Führer eines See- oder Binnentankschiffes mit einer Länge bis einschließlich 90 m, einer Breite bis einschließlich 13 m und einem Tiefgang von nicht mehr als 6,00 m, welches die Voraussetzungen
+
+a) als Doppelhüllenschiff
+
+aa) nach Nummer 13 F Abs. 3 der Anlage 1 des Internationalen Übereinkommens vom 2. November 1973 zur Verhütung der Meeresverschmutzung durch Schiffe mit dem Protokoll vom 17. Februar 1978 zu dem Übereinkommen (BGBl. 1982 II S. 2) in der jeweils geltenden Fassung oder
+
+bb) im Sinne der Gefahrgutverordnung Binnenschifffahrt in der jeweils geltenden Fassung oder
+
+b) als Einhüllenschiff mit einem AIS-Gerät mit graphischer Zieldarstellung
+
+aa) nach der Richtlinie 96/98 EG des Rates vom 20. Dezember 1996 über Schiffsausrüstung (ABl. EG Nr. L 46, Anhang A.1/4.32) oder
+
+bb) nach der Verordnung (EG) Nr. 415/2007 der Kommission vom 13. März 2007 zu den technischen Spezifikationen für Schiffsverfolgungs- und -aufspürungssysteme nach Artikel 5 der Richtlinie 2005/44/EG des Europäischen Parlaments und des Rates über harmonisierte Binnenschifffahrtsinformationsdienste (RIS) auf den Binnenwasserstraßen der Gemeinschaft (ABl. EU Nr. L 105 S. 35) erfüllt.
 
 (2) Hinsichtlich der Länge und Breite eines Schiffes kann nach Maßgabe des §1 Abs. 8 interpoliert werden. Dabei gelten folgende Obergrenzen:
 
@@ -181,7 +194,15 @@ Seeschiffe
 
 (3) Die Befreiung kann erteilt werden, wenn der Schiffsführer
 
-1. eine Fahrtstrecke innerhalb der letzten zwölf Monate mita)einem See- oder Binnentankschiff nach Absatz 1 Nr. 1 sechsmalb)demselben Schiff nach Absatz 1 Nr. 2 Buchstabe a mindestens zwölfmal oderc)demselben Schiff nach Absatz 1 Nr. 2 Buchstabe b mindestens sechzehnmal einem See- oder Binnentankschiff nach Absatz 1 Nr. 1 sechsmal demselben Schiff nach Absatz 1 Nr. 2 Buchstabe a mindestens zwölfmal oder demselben Schiff nach Absatz 1 Nr. 2 Buchstabe b mindestens sechzehnmal unter Lotsenberatung an Bord befahren hat und er den Nachweis darüber durch eine Bescheinigung nach der Anlage 2 erbringt,
+1. eine Fahrtstrecke innerhalb der letzten zwölf Monate mit
+
+a) einem See- oder Binnentankschiff nach Absatz 1 Nr. 1 sechsmal
+
+b) demselben Schiff nach Absatz 1 Nr. 2 Buchstabe a mindestens zwölfmal oder
+
+c) demselben Schiff nach Absatz 1 Nr. 2 Buchstabe b mindestens sechzehnmal
+
+unter Lotsenberatung an Bord befahren hat und er den Nachweis darüber durch eine Bescheinigung nach der Anlage 2 erbringt,
 
 2. in einer Prüfung vor der Schifffahrtspolizeibehörde ausreichende Kenntnisse der Fahrwasserverhältnisse, der Verkehrsvorschriften und des Notfallmanagements nachweist und
 
@@ -201,8 +222,7 @@ Seeschiffe
 
 Die Vorschriften der §§ 8 bis 10 über die Befreiung von der Lotsenannahmepflicht gelten auch für den Stellvertreter des Schiffführers, wenn er die nautische Führung des Schiffes übernimmt. Der Stellvertreter kann seine Befreiung nur dann in Anspruch nehmen, wenn auch der Schiffsführer von der Lotsenannahmepflicht befreit ist.
 
-### § 12 — Befreiung von der Lotsenannahmepflicht in besonderen
-Fällen
+### § 12 — Befreiung von der Lotsenannahmepflicht in besonderen Fällen
 
 Die Schifffahrtspolizeibehörde kann den Führer eines Schiffes in besonderen Einzelfällen über die Vorschriften der §§ 8 bis 10 hinaus nach Anhörung der Lotsenbrüderschaft von der Lotsenannahmepflicht befreien.
 
@@ -218,8 +238,7 @@ Die Schifffahrtspolizeibehörde kann den Führer eines Schiffes in besonderen Ei
 
 (5) Die Möglichkeit der Inanspruchnahme der Landradarberatung nach Absatz 3 wird dadurch eingeschränkt, dass eine generelle Verpflichtung zur Vorhaltung der Landradarberatung nicht besteht. Gleiches gilt bei einer Anforderung der Landradarberatung durch eine Schiffsführung nach Absatz 4, wenn keine rechtzeitige Anforderung der Landradarberatung nach § 5 Abs. 1 und 3 erfolgt.
 
-### § 14 — Anordnung zur Annahme von Seelotsen zur Abwehr einer
-Gefahr/Widerruf von Befreiungen
+### § 14 — Anordnung zur Annahme von Seelotsen zur Abwehr einer Gefahr/Widerruf von Befreiungen
 
 (1) Die Schifffahrtspolizeibehörde kann über die Vorschriften der §§ 6 und 13 hinaus aus schifffahrtspolizeilichen Gründen die Annahme eines oder mehrerer Lotsen oder eine Landradarberatung durch Lotsen anordnen.
 
@@ -273,8 +292,27 @@ Ordnungswidrig im Sinne des § 47 Abs. 1 Nr. 7 des Seelotsgesetzes handelt, wer 
 
 Diese Verordnung tritt am 1. März 2003 in Kraft.
 
-### Anlage 1 — (zu § 5 Absatz 3)
+### Anlage 1 — (zu § 5 Absatz 3) Ort und Anmeldung für die Lotsenanforderung
+
+(Fundstelle: BGBl. 2024 I Nr. 262, S. 3)
+
+| Ort der Übernahme des Seelotsen | Anmeldezeit für die Anforderung des Seelotsen | a) Empfänger der Lotsenanforderung b) UKW-Kanal c) E-Mail d) Telefonnummer e) Telefax-Nummer |  |
+| --- | --- | --- | --- |
+| 1. | Von See einlaufende Schiffe |  |  |
+|  | Lotsenversetzposition bei Leuchttonne „GW/TG“ | Mindestens 24 Stunden sowie zusätzlich zwölf und zwei Stunden vor der voraussichtlichen Ankunftszeit an der Lotsenversetzposition. | a) Lotsenstation Emden (Emslotse Emden) b) VHF 09 c) pilotstation@emspilots.de d) +49 4921 24000 e) +49 4921 32919 |
+|  | Lotsenversetzposition im Bereich der Leuchttonne „Westerems“ | Mindestens 24 Stunden sowie zusätzlich zwölf und zwei Stunden vor der voraussichtlichen Ankunftszeit an der Leuchttonne „Westerems“. | a) Lotsenstation Emden (Emslotse Emden) b) VHF 09 c) pilotstation@emspilots.de d) +49 4921 24000 e) +49 4921 32919 |
+| Beträgt die Reisezeit von nahe gelegenen Häfen oder Liegeplätzen voraussichtlich weniger als zwölf Stunden, muss der Seelotse unverzüglich nach der letzten Abfahrt angefordert werden. |  |  |  |
+| 2. | Teilstreckenverkehr und auslaufende Schiffe |  |  |
+|  | Häfen und Liegeplätze im Seelotsrevier Ems | Mindestens zwei Stunden vor der voraussichtlichen Abfahrtszeit. | a) Lotsenstation Emden (Emslotse Emden) b) VHF 12 c) pilotstation@emspilots.de d) +49 4921 24000 e) +49 4921 32919 |
 
 Bei der Anforderung muss die Anfahrtszeit des Seelotsen mit öffentlichen Verkehrsmitteln berücksichtigt werden. Bei Abfahren in der Zeit zwischen 21 Uhr und 7 Uhr muss die beabsichtigte Anforderung des Seelotsen bis 18 Uhr angezeigt werden.
 
-### Anlage 2 — (zu § 8 Abs. 1, § 9 Abs. 1 und 2 und § 10 Abs. 3)
+### Anlage 2 — (zu § 8 Abs. 1, § 9 Abs. 1 und 2 und § 10 Abs. 3) Bescheinigung zum Nachweis der Befreiung von der Lotsenannahmepflicht *)
+
+Fundstelle des Originaltextes: BAnz. 2008, Nr. 64, 1512
+
+Bescheinigung zum Nachweis der Voraussetzungen zur Befreiung von der Lotsenannahmepflicht *) (bitte in Druckschrift ausfüllen) Schiffsname: .................................................................. Rufzeichen/IMO-Nummer ......................................................... BRT/BRZ/Länge ü. a./Breite ü. a. .............................................. Name und Kontaktadresse des Schiffsführers/Stellvertreter des Schiffsführers **) ............................................................ Ich versichere hiermit als Schiffsführer/Stellvertreter des Schiffsführers **), die Richtigkeit der nachstehenden Angaben und dass ich über ausreichende deutsche Sprachkenntnisse verfüge. ............................... Datum, Unterschrift --------------------------------------------------------------------------------- I I Fahrstrecke I Unterschrift I Lotse I I---------------------I des Schiffs- I----------------------- I I I I führers/ I I I Datum I I I Stellvertreters Name in I lfd. I der I I I des Schiffs- I Druck- I Nr. I Lotsung I von I nach I führers **) I schrift I Unterschrift --------------------------------------------------------------------------------- 1 I I I I I I --------------------------------------------------------------------------------- 2 I I I I I I --------------------------------------------------------------------------------- 3 I I I I I I --------------------------------------------------------------------------------- 4 I I I I I I --------------------------------------------------------------------------------- 5 I I I I I I --------------------------------------------------------------------------------- 6 I I I I I I --------------------------------------------------------------------------------- 7 I I I I I I --------------------------------------------------------------------------------- 8 I I I I I I --------------------------------------------------------------------------------- 9 I I I I I I --------------------------------------------------------------------------------- 10 I I I I I I --------------------------------------------------------------------------------- 11 I I I I I I --------------------------------------------------------------------------------- 12 I I I I I I --------------------------------------------------------------------------------- 13 I I I I I I --------------------------------------------------------------------------------- 14 I I I I I I --------------------------------------------------------------------------------- 15 I I I I I I --------------------------------------------------------------------------------- 16 I I I I I I --------------------------------------------------------------------------------- 17 I I I I I I --------------------------------------------------------------------------------- 18 I I I I I I --------------------------------------------------------------------------------- 19 I I I I I I --------------------------------------------------------------------------------- 20 I I I I I I --------------------------------------------------------------------------------- 21 I I I I I I --------------------------------------------------------------------------------- 22 I I I I I I --------------------------------------------------------------------------------- 23 I I I I I I --------------------------------------------------------------------------------- 24 I I I I I I ---------------------------------------------------------------------------------
+
+Bemerkungen des Lotsen (z. B. Sprachkenntnisse, Anwesenheit des Schiffsführers/Stellvertreters des Schiffsführers oder sonstige Vorkommnisse während der Beratung):
+
+*) Diese Bescheinigung ist in zweifacher Ausfertigung zu erstellen. Eine Ausfertigung ist zu Kontrollzwecken an Bord verfügbar zu halten. Eine Ausfertigung ist vor Antritt der ersten Reise ohne Lotsenberatung der Schifffahrtspolizeibehörde zuzuleiten. **) Nichtzutreffendes ist zu streichen.

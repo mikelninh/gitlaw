@@ -46,6 +46,92 @@ Diese Verordnung tritt am 1. Januar 1986 in Kraft.
 
 ### Schlußformel
 
-### Anlage 1 — (zu § 1)
+Der Bundesminister für Wirtschaft
 
-### Anlage 2 — (zu § 1)
+### Anlage 1 — (zu § 1) Gesetzliche Einheiten mit besonderem Namen
+
+(Fundstelle: BGBl. I 1985, 2273 - 2274; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+|  | Einheit | Größe |  |
+| --- | --- | --- | --- |
+| Nr. | Name | Zeichen |  |
+| 1 | 2 | 3 | 4 |
+| 1 | Ampere | A | elektrische Stromstärke |
+| 2 | Ar | a | Fläche von Grundstücken und Flurstücken |
+| 3 | Atomare Masseneinheit | u | Masse in der Atomphysik |
+| 4 | Bar | bar | Druck |
+| 5 | Barn | b | Wirkungsquerschnitt |
+| 6 | Becquerel | Bq | Aktivität einer radioaktiven Substanz |
+| 7 | Candela | cd | Lichtstärke |
+| 8 | Coulomb | C | elektrische Ladung, Elektrizitätsmenge |
+| 9 | Dioptrie | dpt | Brechwert von optischen Systemen |
+| 10 | Elektronvolt | eV | Energie in der Atomphysik |
+| 11 | Farad | F | elektrische Kapazität |
+| 12 | Gon | gon | ebener Winkel |
+| 13 | Grad | ° | ebener Winkel |
+| 14 | Grad Celsius | °C | Celsius-Temperatur |
+| 15 | Gramm | g | Masse |
+| 16 | Gray | Gy | Energiedosis, spezifische Energie, Kerma, Energiedosisindex |
+| 17 | Hektar | ha | Fläche von Grundstücken und Flurstücken |
+| 18 | Henry | H | Induktivität |
+| 19 | Hertz | Hz | Frequenz |
+| 20 | Joule | J | Energie, Arbeit, Wärmemenge |
+| 21 | Katal | kat | katalytische Aktivität |
+| 22 | Kelvin | K | thermodynamische Temperatur |
+| 23 | Kilogramm | kg | Masse |
+| 24 | Liter | l, L | Volumen |
+| 25 | Lumen | lm | Lichtstrom |
+| 26 | Lux | lx | Beleuchtungsstärke |
+| 27 | Meter | m | Länge |
+| 28 | metrisches Karat |  | Masse von Edelsteinen |
+| 29 | Millimeter-Quecksilbersäule | mmHg | Blutdruck und Druck anderer Körperflüssigkeiten |
+| 30 | Minute | ΄ | ebener Winkel |
+| 31 | Minute | min | Zeit |
+| 32 | Mol | mol | Stoffmenge |
+| 33 | Newton | N | Kraft |
+| 34 | Ohm | Ω | elektrischer Widerstand |
+| 35 | Pascal | Pa | Druck |
+| 36 | Radiant | rad | ebener Winkel |
+| 37 | Sekunde | ˝ | ebener Winkel |
+| 38 | Sekunde | s | Zeit |
+| 39 | Siemens | S | elektrischer Leitwert |
+| 40 | Sievert | Sv | Äquivalentdosis |
+| 41 | Steradiant | sr | Raumwinkel |
+| 42 | Stunde | h | Zeit |
+| 43 | Tag | d | Zeit |
+| 44 | Tesla | T | magnetische Flußdichte |
+| 45 | Tex | tex | längenbezogene Masse von textilen Fasern und Garnen |
+| 46 | Tonne | t | Masse |
+| 47 | Var | var | Blindleistung in der elektrischen Energietechnik |
+| 48 | Vollwinkel |  | ebener Winkel |
+| 49 | Volt | V | elektrisches Potential, elektrische Spannung |
+| 50 | Watt | W | Leistung, Energiestrom |
+| 51 | Weber | Wb | magnetischer Fluß |
+
+### Anlage 2 — (zu § 1) Vorsätze und Vorsatzzeichen zur Bezeichnung von dezimalen Vielfachen und Teilen von Einheiten
+
+(Fundstelle: BGBl. I 2000, 214)
+
+| Nr. | Faktor, mit dem die Einheit multipliziert wird | Vorsatz | Vorsatzzeichen |
+| --- | --- | --- | --- |
+| 1 | 2 | 3 | 4 |
+| 1 | 10²⁴ | Yotta | Y |
+| 2 | 10²¹ | Zetta | Z |
+| 3 | 10¹⁸ | Exa | E |
+| 4 | 10¹⁵ | Peta | P |
+| 5 | 10¹² | Tera | T |
+| 6 | 10⁹ | Giga | G |
+| 7 | 10⁶ | Mega | M |
+| 8 | 10³ | Kilo | k |
+| 9 | 10² | Hekto | h |
+| 10 | 10¹ | Deka | da |
+| 11 | 10⁻¹ | Dezi | d |
+| 12 | 10⁻² | Zenti | c |
+| 13 | 10⁻³ | Milli | m |
+| 14 | 10⁻⁶ | Mikro | μ |
+| 15 | 10⁻⁹ | Nano | n |
+| 16 | 10⁻¹² | Piko | p |
+| 17 | 10⁻¹⁵ | Femto | f |
+| 18 | 10⁻¹⁸ | Atto | a |
+| 19 | 10⁻²¹ | Zepto | z |
+| 20 | 10⁻²⁴ | Yokto | y |

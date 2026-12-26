@@ -2,7 +2,7 @@
 
 **Abkürzung:** PolVBDVorgV
 **Ausfertigungsdatum:** 2020-06-24
-**Stand:** Ersetzt V 2031-4-28 v. 16.10.2008 I 2004 (BDG§82V 2008)
+**Hinweis:** Ersetzt V 2031-4-28 v. 16.10.2008 I 2004 (BDG§82V 2008)
 
 ---
 
@@ -20,9 +20,41 @@ Auf Grund des § 82 des Bundesdisziplinargesetzes vom 9. Juli 2001 (BGBl. I S. 1
 
 3. die Präsidentin oder der Präsident einer Bundespolizeidirektion, die Präsidentin oder der Präsident der Bundespolizeiakademie und die Leiterin oder der Leiter des Fachbereichs Bundespolizei der Hochschule des Bundes für öffentliche Verwaltung,
 
-4. die Führerinnen oder Führer oder Leiterinnen oder Leiter a)der Bundespolizeiabteilungen,b)der Bundespolizeiinspektionen,c)der Bundespolizeiaus- und -fortbildungszentren,d)der Studienorganisation beim Fachbereich Bundespolizei der Hochschule des Bundes für öffentliche Verwaltung,e)der Bundespolizeisportschulen,f)der Bundespolizei See,g)der Bundespolizei Flughafen München,h)der Bundespolizei-Fliegergruppe,i)der GSG 9 der Bundespolizei,j)der Dienststelle Polizeiliche Schutzaufgaben Ausland der Bundespolizei,k)der Dienststelle Besondere Schutzaufgaben Luftverkehr der Bundespolizei,l)der Einsatz- und Ermittlungsunterstützung der Bundespolizei,m)der Mobilen Kontroll- und Überwachungseinheiten, der Bundespolizeiabteilungen, der Bundespolizeiinspektionen, der Bundespolizeiaus- und -fortbildungszentren, der Studienorganisation beim Fachbereich Bundespolizei der Hochschule des Bundes für öffentliche Verwaltung, der Bundespolizeisportschulen, der Bundespolizei See, der Bundespolizei Flughafen München, der Bundespolizei-Fliegergruppe, der GSG 9 der Bundespolizei, der Dienststelle Polizeiliche Schutzaufgaben Ausland der Bundespolizei, der Dienststelle Besondere Schutzaufgaben Luftverkehr der Bundespolizei, der Einsatz- und Ermittlungsunterstützung der Bundespolizei, der Mobilen Kontroll- und Überwachungseinheiten,
+4. die Führerinnen oder Führer oder Leiterinnen oder Leiter
 
-5. die Führerinnen oder Führer oder Leiterinnen oder Leiter a)der Bundespolizei-Fliegerstaffeln,b)der Einsatzbereiche der Einsatz- und Ermittlungsunterstützung der Bundespolizei,c)der Hundertschaften. der Bundespolizei-Fliegerstaffeln, der Einsatzbereiche der Einsatz- und Ermittlungsunterstützung der Bundespolizei, der Hundertschaften.
+a) der Bundespolizeiabteilungen,
+
+b) der Bundespolizeiinspektionen,
+
+c) der Bundespolizeiaus- und -fortbildungszentren,
+
+d) der Studienorganisation beim Fachbereich Bundespolizei der Hochschule des Bundes für öffentliche Verwaltung,
+
+e) der Bundespolizeisportschulen,
+
+f) der Bundespolizei See,
+
+g) der Bundespolizei Flughafen München,
+
+h) der Bundespolizei-Fliegergruppe,
+
+i) der GSG 9 der Bundespolizei,
+
+j) der Dienststelle Polizeiliche Schutzaufgaben Ausland der Bundespolizei,
+
+k) der Dienststelle Besondere Schutzaufgaben Luftverkehr der Bundespolizei,
+
+l) der Einsatz- und Ermittlungsunterstützung der Bundespolizei,
+
+m) der Mobilen Kontroll- und Überwachungseinheiten,
+
+5. die Führerinnen oder Führer oder Leiterinnen oder Leiter
+
+a) der Bundespolizei-Fliegerstaffeln,
+
+b) der Einsatzbereiche der Einsatz- und Ermittlungsunterstützung der Bundespolizei,
+
+c) der Hundertschaften.
 
 (2) Dienstvorgesetzte der ihnen nachgeordneten Polizeivollzugsbeamtinnen und Polizeivollzugsbeamten der Bundespolizei im Sinne des § 33 Absatz 3 Nummer 2 und Absatz 5 des Bundesdisziplinargesetzes sind die in Absatz 1 Nummer 2 und 3 genannten Vorgesetzten.
 

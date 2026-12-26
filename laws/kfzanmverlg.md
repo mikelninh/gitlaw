@@ -1,5 +1,4 @@
-# Gesetz zur Verlängerung der Regelung über die Anmietung von
-Kraftfahrzeugen im Werkverkehr nach dem Einigungsvertrag
+# Gesetz zur Verlängerung der Regelung über die Anmietung von Kraftfahrzeugen im Werkverkehr nach dem Einigungsvertrag
 
 **Abkürzung:** KfzAnmVerlG
 **Ausfertigungsdatum:** 1993-01-11

@@ -3,6 +3,7 @@
 **Abkürzung:** EWRAbkAG
 **Ausfertigungsdatum:** 1993-04-27
 **Stand:** Zuletzt geändert durch Art. 8 G v. 31.3.2016 I 518
+**Hinweis:** Das G tritt nach seinem Art. 117 Satz 1 iVm Bek. v. 16.12.1993 I 2436 mWv 1.1.1994 in Kraft.
 
 ---
 

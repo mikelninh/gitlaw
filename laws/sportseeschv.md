@@ -2,7 +2,8 @@
 
 **Abkürzung:** SportSeeSchV
 **Ausfertigungsdatum:** 1992-12-17
-**Stand:** Neugefasst durch Bek. v. 3.3.1998 I 394;
+**Stand:** Zuletzt geändert durch Art. 5 V v. 3.3.2020 I 412
+**Hinweis:** Neugefasst durch Bek. v. 3.3.1998 I 394;
 
 ---
 
@@ -15,6 +16,8 @@
 2. in den küstennahen Seegewässern einen Sportseeschifferschein und
 
 3. in der weltweiten Fahrt eine Sporthochseeschifferschein
+
+nach den Vorschriften dieser Verordnung erwerben. Traditionsschiffe mit einer Rumpflänge unter 15 Meter und nicht mehr als 25 Personen an Bord gelten als Yachten.
 
 (2) Küstengewässer im Sinne dieser Verordnung sind die Gewässer aller Meere bis zu 12 Seemeilen Abstand von der Festlandküste. Küstennahe Seegewässer im Sinne dieser Verordnung sind die Gewässer aller Meere bis zu 30 Seemeilen Abstand von der Festlandküste sowie die Seegebiete der Ost- und Nordsee, des Kanals, des Bristolkanals, der Irischen und Schottischen See, des Mittelmeeres und des Schwarzen Meeres. Die weltweite Fahrt umfaßt alle Meere.
 
@@ -102,7 +105,11 @@ Der Deutsche Motoryachtverband e. V. und der Deutsche Segler-Verband e. V. werde
 
 1. im Besitz des Sportbootführerscheins für den Geltungsbereich Seeschifffahrtsstraßen nach § 1 der Sportbootführerscheinverordnung ist,
 
-2. a)im Besitz des Sportküstenschifferscheins ist und zusätzlich nachweist, daß er nach dem Erwerb des Sportküstenschifferscheins mindestens 700 Seemeilen auf Yachten mit der jeweiligen Antriebsart im Seebereich zurückgelegt hat,b)im Besitz eines vor dem 1. Oktober 1999 vom Deutschen Segler-Verband e.V. ausgestellten BR-Scheins ist und zusätzlich nachweist, daß er nach dem Erwerb des BR-Scheins mindestens 700 Seemeilen auf Yachten im Seebereich zurückgelegt hat, oderc)nachweist, daß er nach Erwerb des Sportbootführerscheins für den Geltungsbereich Seeschifffahrtsstraßen mindestens 1.000 Seemeilen auf Yachten mit der jeweiligen Antriebsart im Seebereich, davon mindestens 500 Seemeilen vor der theoretischen Prüfung als Wachtführer oder dessen Vertreter auf Yachten mit der jeweiligen Antriebsart, zurückgelegt hat, und im Besitz des Sportküstenschifferscheins ist und zusätzlich nachweist, daß er nach dem Erwerb des Sportküstenschifferscheins mindestens 700 Seemeilen auf Yachten mit der jeweiligen Antriebsart im Seebereich zurückgelegt hat, im Besitz eines vor dem 1. Oktober 1999 vom Deutschen Segler-Verband e.V. ausgestellten BR-Scheins ist und zusätzlich nachweist, daß er nach dem Erwerb des BR-Scheins mindestens 700 Seemeilen auf Yachten im Seebereich zurückgelegt hat, oder nachweist, daß er nach Erwerb des Sportbootführerscheins für den Geltungsbereich Seeschifffahrtsstraßen mindestens 1.000 Seemeilen auf Yachten mit der jeweiligen Antriebsart im Seebereich, davon mindestens 500 Seemeilen vor der theoretischen Prüfung als Wachtführer oder dessen Vertreter auf Yachten mit der jeweiligen Antriebsart, zurückgelegt hat, und
+2. a) im Besitz des Sportküstenschifferscheins ist und zusätzlich nachweist, daß er nach dem Erwerb des Sportküstenschifferscheins mindestens 700 Seemeilen auf Yachten mit der jeweiligen Antriebsart im Seebereich zurückgelegt hat,
+
+b) im Besitz eines vor dem 1. Oktober 1999 vom Deutschen Segler-Verband e.V. ausgestellten BR-Scheins ist und zusätzlich nachweist, daß er nach dem Erwerb des BR-Scheins mindestens 700 Seemeilen auf Yachten im Seebereich zurückgelegt hat, oder
+
+c) nachweist, daß er nach Erwerb des Sportbootführerscheins für den Geltungsbereich Seeschifffahrtsstraßen mindestens 1.000 Seemeilen auf Yachten mit der jeweiligen Antriebsart im Seebereich, davon mindestens 500 Seemeilen vor der theoretischen Prüfung als Wachtführer oder dessen Vertreter auf Yachten mit der jeweiligen Antriebsart, zurückgelegt hat, und
 
 3. in einer theoretischen und praktischen Prüfung seine Befähigung zum Führen einer Yacht in küstennahen Seegewässern nachgewiesen hat.
 
@@ -118,8 +125,7 @@ Der Deutsche Motoryachtverband e. V. und der Deutsche Segler-Verband e. V. werde
 
 (4) Die mit dem Sportbootführerschein für den Geltungsbereich Seeschifffahrtsstraßen erteilten Auflagen sind auch in den Sportküstenschifferschein, den Sportseeschifferschein und den Sporthochseeschifferschein aufzunehmen.
 
-### § 7 — Prüfungsanforderungen zum Erwerb des
-Sportküsten-, Sportsee- und Sporthochseeschifferscheins
+### § 7 — Prüfungsanforderungen zum Erwerb des Sportküsten-, Sportsee- und Sporthochseeschifferscheins
 
 (1) Die Prüfung zum Erwerb des Sportküstenschifferscheins soll zeigen, ob der Bewerber
 
@@ -127,11 +133,15 @@ Sportküsten-, Sportsee- und Sporthochseeschifferscheins
 
 2. die erforderlichen navigatorischen und seemännisch-technischen Kenntnisse zur sicheren Führung einer Yacht in den Küstengewässern
 
+hat und zu ihrer praktischen Anwendung fähig ist.
+
 (2) Die Prüfung zum Erwerb des Sportseeschifferscheins soll zeigen, ob der Bewerber
 
 1. ausreichende Kenntnisse der maßgebenden schiffahrtsrechtlichen Vorschriften und
 
 2. die erforderlichen navigatorischen und seemännisch-technischen Kenntnisse zur sicheren Führung einer Yacht in küstennahen Seegewässern
+
+hat und zu ihrer praktischen Anwendung fähig ist.
 
 (3) Die Prüfung zum Erwerb des Sporthochseeschifferscheins soll zeigen, ob der Bewerber
 
@@ -139,10 +149,11 @@ Sportküsten-, Sportsee- und Sporthochseeschifferscheins
 
 2. die erforderlichen navigatorischen und seemännisch-technischen Kenntnisse für das Führen einer Yacht in der weltweiten Fahrt
 
+hat.
+
 (4) Die Einzelheiten des Inhalts und der Durchführung der Prüfung zum Erwerb des Sportküsten-, des Sportsee- und des Sporthochseeschifferscheins werden in Durchführungsrichtlinien für den Sportküstenschifferschein und den Sportsee-/Sporthochseeschifferschein geregelt.
 
-### § 8 — Durchführung der Prüfungen zum Erwerb des
-Sportküsten-, Sportsee- und Sporthochseeschifferscheins
+### § 8 — Durchführung der Prüfungen zum Erwerb des Sportküsten-, Sportsee- und Sporthochseeschifferscheins
 
 (1) Die theoretische Prüfung zum Erwerb des Sportküstenschifferscheins und des Sportseeschifferscheins besteht aus einer schriftlichen und erforderlichenfalls einer mündlichen Prüfung. Die theoretische Prüfung zum Erwerb des Sporthochseeschifferscheins besteht aus einer schriftlichen und einer obligatorischen mündlichen Prüfung. Die praktische Prüfung wird an Bord einer Yacht durchgeführt.
 
@@ -154,17 +165,13 @@ Sportküsten-, Sportsee- und Sporthochseeschifferscheins
 
 (5) Die Einzelheiten des Prüfungsverfahrens zum Erwerb des Sportküsten-, des Sportsee- und des Sporthochseeschifferscheins werden in Durchführungsrichtlinien nach § 7 Abs. 4 geregelt.
 
-### § 9 — Prüfungsanforderungen zum Erwerb der Zusatzeinträge für die
-Traditionsschiffahrt und zum Erwerb des Befähigungsnachweises zum
-Maschinisten
+### § 9 — Prüfungsanforderungen zum Erwerb der Zusatzeinträge für die Traditionsschiffahrt und zum Erwerb des Befähigungsnachweises zum Maschinisten
 
 (1) Die Feststellung einer Befähigung als Schiffer im Sinne des § 1 Abs. 5 oder Maschinist im Sinne des § 1 Abs. 6 von Traditionsschiffen kann erst dann erfolgen, wenn die entsprechende Qualifikation und der Erfahrungsnachweis vorliegen.
 
 (2) Die Einzelheiten des Inhalts und des Feststellungsverfahrens zu der Befähigung zum Schiffer oder Maschinisten werden in den Durchführungsrichtlinien (Traditionsschiffahrt) geregelt.
 
-### § 10 — Voraussetzungen zum Erwerb der Zusatzeinträge für die
-Traditionsschiffahrt und zum Erwerb des Befähigungsnachweises
-zum Maschinisten
+### § 10 — Voraussetzungen zum Erwerb der Zusatzeinträge für die Traditionsschiffahrt und zum Erwerb des Befähigungsnachweises zum Maschinisten
 
 (1) Ein Bewerber muß das 20. Lebensjahr vollendet haben.
 
@@ -250,17 +257,125 @@ zum Maschinisten
 
 ### Anlage 1
 
+Fundstelle des Originaltextes: BGBl. I 1999, 1944 - 1945
+
+BUNDESREPUBLIK DEUTSCHLAND FEDERAL REPUBLIC OF GERMANY ... (Bundesadler) INTERNATIONALES ZERTIFIKAT FÜR FÜHRER VON SPORT- UND FREIZEITFAHRZEUGEN IN KÜSTENGEWÄSSERN BIS 30 SEEMEILEN In Übereinstimmung mit der Resolution Nr. 40 der Hauptarbeitsgruppe "Binnenschiffahrt" Wirtschaftskommission der Vereinten Nationen für Europa INTERNATIONAL CERTIFICATE FOR OPERATORS OF PLEASURE CRAFT IN COASTAL WATERS NOT EXCEEDING 30 NAUTICAL MILES In conformity with resolution No. 40 of the Working Party on Inland Water Transport United Nations Economic Commission for Europe Befähigung/Qualification/Qualification/Habilitacion Der Inhaber (Angaben umstehend) ist befähigt zum Führen von Yachten mit Antriebsmaschine *)/unter Segel *) auf den Küstengewässern aller Meere bis zu 30 Seemeilen Abstand von der Festlandküste sowie für die Seegebiete der Ost- und Nordsee, des Kanals, des Bristolkanals, der Irischen und Schottischen See sowie des Mittelmeeres und des Schwarzen Meeres (§ 1 Sportseeschifferscheinverordnung). The holder (See overleaf) is duly qualified to navigate any powerdriven *)/ sailing yacht *) in the coastal waters of any sea at any distance not exceeding 30 nautical miles from the nearest land as well as anywhere in the Baltic and the North Sea, the English and the Bristol Channel, the Irish, the Scottish, the Mediterranean and the Black Sea. Le titulaire (Voir au verso) est dument qualifie a naviguer tout yacht a propulsion par moteur *)/a voile *) dans les eaux cotieres de toute mer a toute distance de la terre la plus proche ne depassant pas 30 miles marins ainsi que partout dans la Mer Baltique, la Mer du Nord, la Manche, le Canal de Bristol, la Mer d'Irlande, la Mer d'Ecosse, le Mediterrannee et la Mer Noire. El titular (Vease a la vuelta) es apto para conducir yates a maquina motriz *)/ a la vela *) en las aguas costeras de todos los mares en una distancia de hasta 30 millas marinas de la costa asi como en las aguas del Mar Baltico y del Mar del Norte, del Canal de la Mancha, del Canal de Bristol, del Mar de Irlanda y del Mar Escocia, del Mar Mediterraneo y del Mar Negro. *) Siehe Innenseite/See inside/Voir page interieure/Vease adentro
+
+BUNDESREPUBLIK DEUTSCHLAND ... (Bundesadler) SPORTSEE-SCHIFFERSCHEIN
+
+........................................................ Eigenhändige Unterschrift des Inhabers/Holders Signature ........................................................ Vor- und Zuname/Name and Surname ........................................................ Geburtsland und -ort/Place and Country of Birth ........................................................ Geburtsdatum/Date of Birth ........................................................ Staatsangehörigkeit/Nationality ........................................................ Anschrift/Address ........................................................ Anschrift/Address
+
+*) Nichtzutreffendes bitte streichen
+
+*) Cancel if not applicable
+
+ZERTIFIKAT/CERTIFICATE Nr. 000000-D GÜLTIG FÜR/VALID FOR YACHTEN MIT ANTRIEBSMASCHINE *)/UNTER SEGEL )* IN KÜSTENGEWÄSSERN BIS 30 SEEMEILEN MOTORIZED *)/SAILING *) YACHTS IN COASTAL WATERS NOT EXCEEDING 30 NAUTICAL MILES FROM THE NEAREST COAST
+
+... (Lichtbild des Inhabers)
+
+..................................................... Ort und Datum der Ausstellung/Place and Date of Issue
+
+Ausgestellt durch/Issued by DEUTSCHER MOTORYACHTVERBAND E.V. DEUTSCHER SEGLER-VERBAND E.V.
+
+...................... Unterschrift/Signature
+
+Ermächtigt durch/Authorized by BUNDESMINISTERIUM FÜR VERKEHR UND DIGITALE INFRASTRUKTUR
+
+Auflagen nach § 6 Abs. 4 Sportseeschifferscheinverordnung/Conditions:
+
 ### Anlage 1a
+
+Fundstelle des Originaltextes: BGBl. I 1999, 1946 - 1947
+
+BUNDESREPUBLIK DEUTSCHLAND FEDERAL REPUBLIC OF GERMANY ... (Bundesadler) INTERNATIONALES ZERTIFIKAT FÜR FÜHRER VON SPORT- UND FREIZEITFAHRZEUGEN IN KÜSTENGEWÄSSERN BIS 12 SEEMEILEN In Übereinstimmung mit der Resolution Nr. 40 der Hauptarbeitsgruppe "Binnenschiffahrt" Wirtschaftskommission der Vereinten Nationen für Europa INTERNATIONAL CERTIFICATE FOR OPERATORS OF PLEASURE CRAFT IN COASTAL WATERS NOT EXCEEDING 12 NAUTICAL MILES In conformity with resolution No. 40 of the Working Party on Inland Water Transport United Nations Economic Commission for Europe Befähigung/Qualification/Qualification/Habilitacion Der Inhaber (Angaben umstehend) ist befähigt zum Führen von Yachten mit Antriebsmaschine *)/unter Segel *) auf den Küstengewässern aller Meere bis zu 12 Seemeilen Abstand von der Festlandküste (§ 1 Sportseeschifferscheinverordnung). The holder (See overleaf) is duly qualified to navigate any powerdriven *)/ sailing yacht *) in the coastal waters of any sea at any distance not exceeding 12 nautical miles from the nearest land. Le titulaire (Voir au verso) est dument qualifie a naviguer tout yacht a propulsion par moteura voile* dans les eaux cotieres de toute mer a toute distance de la terre la plus proche ne depassant pas 12 miles marins. El titular (Vease a la vuelta) es apto para conducir yates a maquina motriz* /a la vela* en las aguas costeras de todos los mares en una distancia de hasta 12 millas marinas de la costa.
+
+*) Siehe Innenseite/See inside/Voir page interieure/Vease adentro
+
+BUNDESREPUBLIK DEUTSCHLAND ... (Bundesadler) SPORTKÜSTEN-SCHIFFERSCHEIN
+
+........................................................ Eigenhändige Unterschrift des Inhabers/Holders Signature ........................................................ Vor- und Zuname/Name and Surname ........................................................ Geburtsland und -ort/Place and Country of Birth ........................................................ Geburtsdatum/Date of Birth ........................................................ Staatsangehörigkeit/Nationality ........................................................ Anschrift/Address ........................................................ Anschrift/Address
+
+* Nichtzutreffendes bitte streichen
+
+* Cancel if not applicable
+
+ZERTIFIKAT/CERTIFICATE Nr. 000000-C GÜLTIG FÜR/VALID FOR YACHTEN MIT ANTRIEBSMASCHINE *)/UNTER SEGEL *) IN KÜSTENGEWÄSSERN BIS 12 SEEMEILEN MOTORIZED *)/SAILING *) YACHTS IN COASTAL WATERS NOT EXCEEDING 12 NAUTICAL MILES FROM THE NEAREST COAST
+
+... (Lichtbild des Inhabers)
+
+..................................................... Ort und Datum der Ausstellung/Place and Date of Issue
+
+Ausgestellt durch/Issued by DEUTSCHER MOTORYACHTVERBAND E.V. DEUTSCHER SEGLER-VERBAND E.V.
+
+...................... Unterschrift/Signature
+
+Ermächtigt durch/Authorized by BUNDESMINISTERIUM FÜR VERKEHR UND DIGITALE INFRASTRUKTUR
+
+Auflagen nach § 6 Abs. 4 Sportseeschifferscheinverordnung/Conditions:
 
 ### Anlage 2
 
+Fundstelle des Originaltextes: BGBl. I 1999, 1948 - 1949
+
+BUNDESREPUBLIK DEUTSCHLAND FEDERAL REPUBLIC OF GERMANY ... (Bundesadler) INTERNATIONALES ZERTIFIKAT FÜR FÜHRER VON SPORT- UND FREIZEITFAHRZEUGEN IN ALLEN KÜSTENGEWÄSSERN In Übereinstimmung mit der Resolution Nr. 40 der Hauptarbeitsgruppe "Binnenschiffahrt" Wirtschaftskommission der Vereinten Nationen für Europa INTERNATIONAL CERTIFICATE FOR OPERATORS OF PLEASURE CRAFT IN COASTAL WATERS In conformity with resolution No. 40 of the Working Party on Inland Water Transport United Nations Economic Commission for Europe Befähigung/Qualification/Qualification/Habilitacion Der Inhaber (Angaben umstehend) ist befähigt zum Führen von Yachten mit Antriebsmaschine *)/unter Segel *) auf allen Meeren (§ 1 Sportseeschifferscheinverordnung). The holder (See overleaf) is duly qualified to navigate any powerdriven *)/ sailing yacht *) in any sea area. Le titulaire (Voir au verso) est dument qualifie a naviguer tout yacht a propulsion par moteur *)/a voile *) en tout mer. El titular (Vease a la vuelta) es apto para conducir yates a maquina motriz *) /a la vela *) en todos los mares.
+
+*) Siehe Innenseite/See inside/Voir page interieure/Vease adentro
+
+BUNDESREPUBLIK DEUTSCHLAND ... (Bundesadler) SPORTHOCHSEE-SCHIFFERSCHEIN
+
+........................................................ Eigenhändige Unterschrift des Inhabers/Holders Signature ........................................................ Vor- und Zuname/Name and Surname ........................................................ Geburtsland und -ort/Place and Country of Birth ........................................................ Geburtsdatum/Date of Birth ........................................................ Staatsangehörigkeit/Nationality ........................................................ Anschrift/Address ........................................................ Anschrift/Address
+
+*) Nichtzutreffendes bitte streichen *) Cancel if not applicable
+
+ZERTIFIKAT/CERTIFICATE Nr. 000000-E GÜLTIG FÜR/VALID FOR YACHTEN MIT ANTRIEBSMASCHINE *)/UNTER SEGEL *) MOTORIZED *)/SAILING *) YACHTS
+
+... (Lichtbild des Inhabers)
+
+..................................................... Ort und Datum der Ausstellung/Place and Date of Issue
+
+Ausgestellt durch/Issued by DEUTSCHER MOTORYACHTVERBAND E.V. DEUTSCHER SEGLER-VERBAND E.V.
+
+...................... Unterschrift/Signature
+
+Ermächtigt durch/Authorized by BUNDESMINISTERIUM FÜR VERKEHR UND DIGITALE INFRASTRUKTUR
+
+Auflagen nach § 6 Abs. 4 Sportseeschifferscheinverordnung/CONDITIONS:
+
 ### Anlage 2a
+
+Fundstelle des Originaltextes: BGBl. I 2002, 3738
+
+Allgemeines Funkbetriebszeugnis (LRC) Der Inhaber des Allgemeinen Funkbetriebszeugnisses (LRC) ist berechtigt zur uneingeschränkten Ausübung des Seefunkdienstes bei Sprech-Seefunkstellen, Schiffs-Erdfunkstellen und Funkeinrichtungen des weltweiten Seenot- und Sicherheitsfunksystems (GMDSS) auf Sportfahrzeugen sowie auf Schiffen, für die dies in einer Richtlinie im Sinne von § 6 der Schiffssicherheitsverordnung vorgesehen ist. Dieses Zeugnis wurde in Übereinstimmung mit Artikel S47 der Vollzugsordnung für den Funkdienst ausgestellt. The holder of the Long Range Certificate (LRC) is authorized to operate any radiotelephone ship stations, ship earth stations and radio equipment for the Global Maritime Distress and Safety System (GMDSS) aboard pleasure craft as well as ships for which this is provided for in a legal guideline as defined by § 6 of the Ship Safety Ordinance. This certificate was issued in accordance with Article S47 of the Radio Regulations. BUNDESREPUBLIK DEUTSCHLAND FEDERAL REPUBLIC OF GERMANY ... (Bundesadler) ALLGEMEINES FUNKBETRIEBSZEUGNIS LONG RANGE CERTIFICATE - LRC -
+
+ZEUGNIS/CERTIFICATE - LRC - ------------------------------------------ Nr. 000000-G Vor- und Zuname/Name and Surname -------------------------- I I ------------------------------------------ I Lichtbild des Inhabers I Geburtsort/Place of birth I I I I ------------------------------------------ I I Geburtsdatum/Date of birth I I I I Besondere Vermerke/Special Remarks: I I I I Ort und Datum der Ausstellung/ I I Place and Date of Issue I I I I ausgestellt durch/Issued by I I DEUTSCHER MOTORYACHTVERBAND E.V. -------------------------- DEUTSCHER SEGLER-VERBAND E.V.
+
+------------------------------------ Unterschrift/Signature
+
+Ermächtigt durch/Authorized by BUNDESMINISTERIUM FÜR VERKEHR UND DIGITALE INFRASTRUKTUR --------------------------------------- Eigenhändige Unterschrift des Inhabers/ Signature of the Holder
 
 ### Anlage 2b
 
+Fundstelle des Originaltextes: BGBl. I 2002, 3739
+
+Allgemeines Funkbetriebszeugnis (SRC) Der Inhaber des Beschränkt Gültigen Funkbetriebszeugnisses (SRC) ist berechtigt zur Ausübung des Seefunkdienstes bei Sprech-Seefunkstellen für UKW und Funkeinrichtungen des weltweiten Seenot- und Sicherheitsfunksystems (GMDSS) für UKW auf Sportfahrzeugen sowie auf Schiffen, für die dies in einer Richtlinie im Sinne von § 6 der Schiffssicherheitsverordnung vorgesehen ist. Dieses Zeugnis wurde in Übereinstimmung mit Artikel S47 der Vollzugsordnung für den Funkdienst ausgestellt. The holder of the Short Range Certificate (SRC) is authorized to operate VHF radiotelephone ship stations and VHF radio equipment for the Global Maritime Distress and Safety System (GMDSS) aboard pleasure craft as well as ships for which this is provided for in a legal guideline as defined by § 6 of the Ship Safety Ordinance. This certificate was issued in accordance with Article S47 of the Radio Regulations. BUNDESREPUBLIK DEUTSCHLAND FEDERAL REPUBLIC OF GERMANY ... (Bundesadler) BESCHRÄNKT GÜLTIGES FUNKBETRIEBSZEUGNIS SHORT RANGE CERTIFICATE - SRC -
+
+ZEUGNIS/CERTIFICATE - SRC - ------------------------------------------ Nr. 000000-F Vor- und Zuname/Name and Surname -------------------------- I I ------------------------------------------ I Lichtbild des Inhabers I Geburtsort/Place of birth I I I I ------------------------------------------ I I Geburtsdatum/Date of birth I I I I Besondere Vermerke/Special Remarks: I I I I Ort und Datum der Ausstellung/ I I Place and Date of Issue I I I I ausgestellt durch/Issued by I I DEUTSCHER MOTORYACHTVERBAND E.V. -------------------------- DEUTSCHER SEGLER-VERBAND E.V.
+
+------------------------------------ Unterschrift/Signature
+
+Ermächtigt durch/Authorized by BUNDESMINISTERIUM FÜR VERKEHR UND DIGITALE INFRASTRUKTUR --------------------------------------- Eigenhändige Unterschrift des Inhabers/ Signature of the Holder
+
 ### Anlage 3 — (zu § 2 Abs. 1)
 
-### Anlage 4 — (zu § 11 Abs. 2)
+Fundstelle des Originaltextes: BGBl. I 1998, 402; bzgl. der einzelnen Änderungen vgl. Fußnote
+
+Rückseite Vorderseite ----------------------------------- ------------------------------------ I I I I I I I I I Befähigung: I I BUNDESREPUBLIK DEUTSCHLAND I I I I I I I I I I I I ... (Bundesadler) I I I I I I I I I I I I I I Der Inhaber dieses Zertifikates I I Befähigungsnachweis I I ist befähigt, Maschinenanlagen I I für Maschinisten auf Traditions- I I (Motor*)/Dampf*)) auf I I schiffen I I Traditionsschiffen bis 55 m I I - S e e - I I Rumpflänge zu betreiben I I I I (§ 1 Abs. 6 Sportseeschiffer- I I I I scheinverordnung). I I I I I I I I The holder of the present I I I certificate is duly qualified I I I I to operate the propulsion plant I I I I (motor*)/steam*)) on traditional I I I vessels with a hull length of I I I I up to 55 m (§ 1 Abs. 6 I I I I Sportseeschifferscheinverordnung). I I I I I I I Le titulaire du present I I I I certificat est dument I I I I qualifie a commander la machine I I I I de motrice (moteur*)/vapeur*)) I I I I sur bateaux traditionnelles I I I I dont la coque ne depasse pas I I I I jusqu'a 55 m de longeur I I I I (§ 1 Abs. 6 Sportseeschiffer- I I I I scheinverordnung I I I I I I I I El titular de este certificado I I I I es apto para manejar la I I I I maquina motriz (motor*)/vapor*)) I I I en buques tradicionales con I I I I un casco de hasta 55 m de largo I I I I (§ 1 Abs. 6 Sportseeschiffer- I I I I scheinverordnung). I I I I *) Nichtzutreffendes streichen I I I I (siehe Innenseite). I I I I *) Cancel if not applicable I I I I (see inside) I I I I *) Biffer la mention inutile I I I I (voir page interieure). I I I I *) Tachese lo que no proceda I I I I (vease a dentro). I I I I I I I I I I I I I I ----------------------------------- ------------------------------------ Innenseiten ----------------------------------- ------------------------------------ I Herrn I I I I Frau .......................... I I I I (Vor- und Zuname) I I I I geboren am .................... I I I I geboren in .................... I I Lichtbild des Inhabers I I Anschrift ..................... I I (35 x 45 mm) I I ............................... I I I I wird hiermit im Auftrag des I I Stempel I I Bundesministeriums für Verkehr, I I I I und digitale Infrastruktur I I ................................ I I die Befähigung zum Betreiben I I (Eigenhändige Unterschrift des I I von Maschinenanlagen auf I I Inhabers) I I Traditionsschiffen mit einer I I ................................ I I Rumpflänge von 25 Meter bis I I (Ort und Datum der Ausstellung) I I 55 Meter mit Motoren*)/ I I I I Dampfmaschinen*) bescheinigt I I I I und der Befähigungsnachweis I I Deutscher Motoryachtverband e.V. I I I I Deutscher Segler-Verband e.V. I I Nr. I I I I I I Stempel I I ausgestellt I I ................................ I I Sportseeschifferscheinverordnung) I (Unterschrift) I I *) Nichtzutreffendes bitte I I I I streichen I I I ----------------------------------- ------------------------------------
+
+### Anlage 4 — (zu § 11 Abs. 2) Regelbesatzung von Traditionsschiffen mit Inhabern von nautischen und technischen Befähigungsnachweisen
+
+Fundstelle des Originaltextes: BGBl. I 1998, 403; bzgl. der einzelnen Änderungen vgl. Fußnote
+
+Grundsätze
 
 1. Traditionsschiffe mit einer Rumpflänge bis zu 15 Meter und weniger als 25 Personen an Bord sind mit Inhabern von Befähigungsnachweisen wie vergleichbare Sportfahrzeuge zu besetzen.
 
@@ -268,7 +383,21 @@ zum Maschinisten
 
 3. Auf Traditionsschiffen mit einer Rumpflänge über 25 Meter, die Verholtörns oder Besichtigungsfahrten bis zu einer Dauer von höchstens zehn Stunden durchführen, kann die nautische Besetzung um eine Person verringert werden.
 
-4. Traditionsschiffe mit einer Rumpflänge von über 15 Meter bis 55 Meter müssen im Regelfall mit Inhabern von nautischen und technischen Befähigungsnachweisen mindestens entsprechend der nachstehenden Tabelle (Regelbesatzung) besetzt sein. Auf Segelschiffen muß mindestens ein Mitglied des nautischen Führungspersonalsa)bei einer Rumpflänge über 15 Meter bis 25 Meter Inhaber eines Sportseeschifferscheins/Segel beziehungsweise Sporthochseeschifferscheins/Segel und bei einer Rumpflänge über 25 Meter bis 55 Meter einer der Inhaber eines Befähigungsnachweises als Schiffer von Traditionsschiffen Inhaber des Sportseeschifferscheins/Segel beziehungsweise Sporthochseeschifferscheins/Segel sein oderb)Inhaber eines entsprechenden nautischen Befähigungszeugnisses mit einer dem Erfahrungsnachweis vergleichbaren Segelerfahrung sein. bei einer Rumpflänge über 15 Meter bis 25 Meter Inhaber eines Sportseeschifferscheins/Segel beziehungsweise Sporthochseeschifferscheins/Segel und bei einer Rumpflänge über 25 Meter bis 55 Meter einer der Inhaber eines Befähigungsnachweises als Schiffer von Traditionsschiffen Inhaber des Sportseeschifferscheins/Segel beziehungsweise Sporthochseeschifferscheins/Segel sein oder Inhaber eines entsprechenden nautischen Befähigungszeugnisses mit einer dem Erfahrungsnachweis vergleichbaren Segelerfahrung sein.
+4. Traditionsschiffe mit einer Rumpflänge von über 15 Meter bis 55 Meter müssen im Regelfall mit Inhabern von nautischen und technischen Befähigungsnachweisen mindestens entsprechend der nachstehenden Tabelle (Regelbesatzung) besetzt sein. Auf Segelschiffen muß mindestens ein Mitglied des nautischen Führungspersonals
+
+a) bei einer Rumpflänge über 15 Meter bis 25 Meter Inhaber eines Sportseeschifferscheins/Segel beziehungsweise Sporthochseeschifferscheins/Segel und bei einer Rumpflänge über 25 Meter bis 55 Meter einer der Inhaber eines Befähigungsnachweises als Schiffer von Traditionsschiffen Inhaber des Sportseeschifferscheins/Segel beziehungsweise Sporthochseeschifferscheins/Segel sein oder
+
+b) Inhaber eines entsprechenden nautischen Befähigungszeugnisses mit einer dem Erfahrungsnachweis vergleichbaren Segelerfahrung sein.
+
+| Regelbesatzung |  |  |
+| --- | --- | --- |
+| Rumpflänge/Fahrtbereich | Nautische Besetzung | Technische Besetzung |
+| 15 m bis 25 m in |  |  |
+| - Küstengewässern und küstennahen Seegewässern | ein Inhaber eines Sportseeschifferscheins oder eines Sportbootführerscheins-See mit zusätzlichem Sportseeschifferzeugnis und bei Fahrten von mehr als 10 Stunden innerhalb von 24 Stunden bei mehr als 12 Personen an Bord zusätzlich ein Inhaber eines Sportbootführerscheins-See |  |
+| - weltweiter Fahrt | ein Inhaber eines Sporthochseeschifferscheins oder eines Sportbootführerscheins-See mit zusätzlichem Sporthochseeschifferzeugnis und ein Inhaber eines Sportseeschifferscheins oder eines Sportbootführerscheins-See mit zusätzlichem Sportseeschifferzeugnis | ein Mitglied der Regelbesatzung muß zusätzlich über ausreichende Kenntnisse der Maschinenanlage verfügen |
+| über 25 m bis 55 m in |  | auf Segelschiffen ein Inhaber eines Befähigungsnachweises für Maschinisten auf Traditionsschiffen (Motor) |
+| - Küstengewässern und küstennahen Seegewässern | zwei Inhaber eines Sportseeschifferscheins mit Zusatzeintrag nach § 1 Abs. 5 und § 10 Abs. 2 |  |
+| - weltweiter Fahrt | drei Inhaber eines Sporthochseeschifferscheins mit Zusatzeintrag nach § 1 Abs. 5, § 10 Abs. 2 | auf Maschinenfahrzeugen zwei Inhaber eines Befähigungsnachweises für Maschinisten auf Traditionsschiffen (Motor oder Dampf, je nach Antriebsanlage) |
 
 ### Anlage 5 — (zu § 11a)
 

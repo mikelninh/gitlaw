@@ -1,5 +1,4 @@
-# Anordnung über die Übertragung von Zuständigkeiten auf dem Gebiet des
-Disziplinarrechts auf das Bundesverwaltungsamt
+# Anordnung über die Übertragung von Zuständigkeiten auf dem Gebiet des Disziplinarrechts auf das Bundesverwaltungsamt
 
 **Abkürzung:** BVwADisRZustAnO
 **Ausfertigungsdatum:** 1960-01-04
@@ -27,3 +26,5 @@ Die auf den Bundesminister der Finanzen, den Bundesminister für das Post- und F
 Diese Anordnung tritt zugleich mit dem Gesetz über die Errichtung des Bundesverwaltungsamtes vom 28. Dezember 1959 (Bundesgesetzbl. I S. 829) in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister des Innern

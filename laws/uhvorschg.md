@@ -2,7 +2,8 @@
 
 **Abkürzung:** UhVorschG
 **Ausfertigungsdatum:** 1979-07-23
-**Stand:** Neugefasst durch Bek. v. 17.7.2007 I 1446;
+**Stand:** zuletzt geändert durch Art. 44 G v. 2.12.2024 I Nr. 387
+**Hinweis:** Neugefasst durch Bek. v. 17.7.2007 I 1446;
 
 ---
 
@@ -10,41 +11,47 @@
 
 (1) Anspruch auf Unterhaltsvorschuss oder -ausfallleistung nach diesem Gesetz (Unterhaltsleistung) hat, wer
 
-1.
+1. das zwölfte Lebensjahr noch nicht vollendet hat,
 
-2.
+2. im Geltungsbereich dieses Gesetzes bei einem seiner Elternteile lebt, der ledig, verwitwet oder geschieden ist oder von seinem Ehegatten oder Lebenspartner dauernd getrennt lebt, und
 
-3.
+3. nicht oder nicht regelmäßig
 
-a)
+a) Unterhalt von dem anderen Elternteil oder,
 
-b)
+b) wenn dieser oder ein Stiefelternteil gestorben ist, Waisenbezüge
 
-(1a) Über Absatz 1 Nummer 1 hinaus besteht Anspruch auf Unterhaltsleistung bis zur Vollendung des 18. Lebensjahres des Kindes, wenn Für die Feststellung der Vermeidung der Hilfebedürftigkeit und der Höhe des Einkommens nach Satz 1 ist der für den Monat der Vollendung des zwölften Lebensjahres, bei späterer Antragstellung der für diesen Monat und bei Überprüfung zu einem späteren Zeitpunkt der für diesen Monat zuletzt bekanntgegebene Bescheid des Jobcenters zugrunde zu legen. Die jeweilige Feststellung wirkt für die Zeit von dem jeweiligen Monat bis einschließlich des Monats der nächsten Überprüfung.
+mindestens in der in § 2 Abs. 1 und 2 bezeichneten Höhe erhält.
 
-1.
+(1a) Über Absatz 1 Nummer 1 hinaus besteht Anspruch auf Unterhaltsleistung bis zur Vollendung des 18. Lebensjahres des Kindes, wenn
 
-2.
+1. das Kind keine Leistungen nach dem Zweiten Buch Sozialgesetzbuch bezieht oder durch die Unterhaltsleistung die Hilfebedürftigkeit des Kindes nach § 9 des Zweiten Buches Sozialgesetzbuch vermieden werden kann oder
+
+2. der Elternteil nach Absatz 1 Nummer 2 mit Ausnahme des Kindergeldes über Einkommen im Sinne des § 11 Absatz 1 Satz 1 des Zweiten Buches Sozialgesetzbuch in Höhe von mindestens 600 Euro verfügt, wobei Beträge nach § 11b des Zweiten Buches Sozialgesetzbuch nicht abzusetzen sind.
+
+Für die Feststellung der Vermeidung der Hilfebedürftigkeit und der Höhe des Einkommens nach Satz 1 ist der für den Monat der Vollendung des zwölften Lebensjahres, bei späterer Antragstellung der für diesen Monat und bei Überprüfung zu einem späteren Zeitpunkt der für diesen Monat zuletzt bekanntgegebene Bescheid des Jobcenters zugrunde zu legen. Die jeweilige Feststellung wirkt für die Zeit von dem jeweiligen Monat bis einschließlich des Monats der nächsten Überprüfung.
 
 (2) Ein Elternteil, bei dem das Kind lebt, gilt als dauernd getrennt lebend im Sinne des Absatzes 1 Nr. 2, wenn im Verhältnis zum Ehegatten oder Lebenspartner ein Getrenntleben im Sinne des § 1567 des Bürgerlichen Gesetzbuchs vorliegt oder wenn sein Ehegatte oder Lebenspartner wegen Krankheit oder Behinderung oder auf Grund gerichtlicher Anordnung für voraussichtlich wenigstens sechs Monate in einer Anstalt untergebracht ist.
 
-(2a) Ein nicht freizügigkeitsberechtigter Ausländer hat einen Anspruch nach Absatz 1 oder Absatz 1a nur, wenn er oder sein Elternteil nach Absatz 1 Nummer 2 Abweichend von Satz 1 Nummer 3 erste Alternative ist ein minderjähriger nicht freizügigkeitsberechtigter Ausländer unabhängig von einer Erwerbstätigkeit anspruchsberechtigt.
+(2a) Ein nicht freizügigkeitsberechtigter Ausländer hat einen Anspruch nach Absatz 1 oder Absatz 1a nur, wenn er oder sein Elternteil nach Absatz 1 Nummer 2
 
-1.
+1. eine Niederlassungserlaubnis oder eine Erlaubnis zum Daueraufenthalt-EU besitzt,
 
-2.
+2. eine Blaue Karte EU, eine ICT-Karte, eine Mobiler-ICT-Karte oder eine Aufenthaltserlaubnis besitzt, die für einen Zeitraum von mindestens sechs Monaten zur Ausübung einer Erwerbstätigkeit berechtigen oder berechtigt haben oder diese erlauben, es sei denn, die Aufenthaltserlaubnis wurde
 
-a)
+a) nach § 16e des Aufenthaltsgesetzes zu Ausbildungszwecken, nach § 19c Absatz 1 des Aufenthaltsgesetzes zum Zweck der Beschäftigung als Au-Pair oder zum Zweck der Saisonbeschäftigung, nach § 19e des Aufenthaltsgesetzes zum Zweck der Teilnahme an einem Europäischen Freiwilligendienst oder nach § 20a Absatz 5 Satz 1 des Aufenthaltsgesetzes zur Suche nach einer Erwerbstätigkeit oder nach Maßnahmen zur Anerkennung ausländischer Berufsqualifikationen erteilt,
 
-b)
+b) nach § 16b des Aufenthaltsgesetzes zum Zweck eines Studiums, nach § 16d des Aufenthaltsgesetzes für Maßnahmen zur Anerkennung ausländischer Berufsqualifikationen, nach § 20 des Aufenthaltsgesetzes zur Suche nach einer Erwerbstätigkeit oder nach § 20a Absatz 5 Satz 2 des Aufenthaltsgesetzes zur Suche nach einer Erwerbstätigkeit oder nach Maßnahmen zur Anerkennung ausländischer Berufsqualifikationen erteilt und er ist weder erwerbstätig noch nimmt er Elternzeit nach § 15 des Bundeselterngeld- und Elternzeitgesetzes oder laufende Geldleistungen nach dem Dritten Buch Sozialgesetzbuch in Anspruch,
 
-c)
+c) nach § 23 Absatz 1 des Aufenthaltsgesetzes wegen eines Krieges in seinem Heimatland oder nach den § 23a oder § 25 Absatz 3 bis 5 des Aufenthaltsgesetzes erteilt,
 
-3.
+3. eine in Nummer 2 Buchstabe c genannte Aufenthaltserlaubnis besitzt und im Bundesgebiet berechtigt erwerbstätig ist oder Elternzeit nach § 15 des Bundeselterngeld- und Elternzeitgesetzes oder laufende Geldleistungen nach dem Dritten Buch Sozialgesetzbuch in Anspruch nimmt,
 
-4.
+4. eine in Nummer 2 Buchstabe c genannte Aufenthaltserlaubnis besitzt und sich seit mindestens 15 Monaten erlaubt, gestattet oder geduldet im Bundesgebiet aufhält oder
 
-5.
+5. eine Beschäftigungsduldung gemäß § 60d in Verbindung mit § 60a Absatz 2 Satz 3 des Aufenthaltsgesetzes besitzt.
+
+Abweichend von Satz 1 Nummer 3 erste Alternative ist ein minderjähriger nicht freizügigkeitsberechtigter Ausländer unabhängig von einer Erwerbstätigkeit anspruchsberechtigt.
 
 (3) Anspruch auf Unterhaltsleistung nach diesem Gesetz besteht nicht, wenn der in Absatz 1 Nr. 2 bezeichnete Elternteil mit dem anderen Elternteil zusammenlebt oder sich weigert, die Auskünfte, die zur Durchführung dieses Gesetzes erforderlich sind, zu erteilen oder bei der Feststellung der Vaterschaft oder des Aufenthalts des anderen Elternteils mitzuwirken.
 
@@ -58,9 +65,9 @@ c)
 
 (3) Auf die sich nach den Absätzen 1 und 2 ergebende Unterhaltsleistung werden folgende in demselben Monat erzielte Einkünfte des Berechtigten angerechnet:
 
-1.
+1. Unterhaltszahlungen des Elternteils, bei dem der Berechtigte nicht lebt,
 
-2.
+2. Waisenbezüge einschließlich entsprechender Schadenersatzleistungen, die wegen des Todes des in Nummer 1 bezeichneten Elternteils oder eines Stiefelternteils gezahlt werden.
 
 (4) Für Berechtigte, die keine allgemeinbildende Schule mehr besuchen, mindert sich die nach den Absätzen 1 bis 3 ergebende Unterhaltsleistung, soweit ihre in demselben Monat erzielten Einkünfte des Vermögens und der Ertrag ihrer zumutbaren Arbeit zum Unterhalt ausreichen. Als Ertrag der zumutbaren Arbeit des Berechtigten aus nichtselbstständiger Arbeit gelten die Einnahmen in Geld entsprechend der für die maßgeblichen Monate erstellten Lohn- und Gehaltsbescheinigungen des Arbeitgebers abzüglich eines Zwölftels des Arbeitnehmer-Pauschbetrags; bei Auszubildenden sind zusätzlich pauschal 100 Euro als ausbildungsbedingter Aufwand abzuziehen. Einkünfte und Erträge nach den Sätzen 1 und 2 sind nur zur Hälfte zu berücksichtigen.
 
@@ -78,9 +85,9 @@ Die Unterhaltsleistung wird bis zum Entfallen des Anspruchs auf die Unterhaltsle
 
 (1) Haben die Voraussetzungen für die Zahlung der Unterhaltsleistung in dem Kalendermonat, für den sie gezahlt worden ist, nicht oder nicht durchgehend vorgelegen, so hat der Elternteil, bei dem der Berechtigte lebt, oder der gesetzliche Vertreter des Berechtigten den geleisteten Betrag insoweit zu ersetzen, als er
 
-1.
+1. die Zahlung der Unterhaltsleistung dadurch herbeigeführt hat, dass er vorsätzlich oder fahrlässig falsche oder unvollständige Angaben gemacht oder eine Anzeige nach § 6 unterlassen hat, oder
 
-2.
+2. gewusst oder infolge Fahrlässigkeit nicht gewusst hat, dass die Voraussetzungen für die Zahlung der Unterhaltsleistung nicht erfüllt waren.
 
 (2) Haben die Voraussetzungen für die Zahlung der Unterhaltsleistung in dem Kalendermonat, für den sie gezahlt worden ist, nicht vorgelegen, weil der Berechtigte nach Stellung des Antrages auf Unterhaltsleistungen Einkommen im Sinne des § 2 Absatz 3 oder Einkünfte und Erträge im Sinne des § 2 Absatz 4 erzielt hat, die bei der Bewilligung der Unterhaltsleistung nicht berücksichtigt worden sind, so hat der Berechtigte insoweit den geleisteten Betrag zurückzuzahlen.
 
@@ -106,9 +113,9 @@ Die Unterhaltsleistung wird bis zum Entfallen des Anspruchs auf die Unterhaltsle
 
 (2) Für die Vergangenheit kann der in Absatz 1 bezeichnete Elternteil nur von dem Zeitpunkt an in Anspruch genommen werden, in dem
 
-1.
+1. die Voraussetzungen des § 1613 des Bürgerlichen Gesetzbuchs vorgelegen haben oder
 
-2.
+2. der in Absatz 1 bezeichnete Elternteil von dem Antrag auf Unterhaltsleistung Kenntnis erhalten hat und er darüber belehrt worden ist, dass er für den geleisteten Unterhalt nach diesem Gesetz in Anspruch genommen werden kann.
 
 (3) Ansprüche nach Absatz 1 sind rechtzeitig und vollständig nach den Bestimmungen des Haushaltsrechts durchzusetzen. Der Übergang eines Unterhaltsanspruchs kann nicht zum Nachteil des Unterhaltsberechtigten geltend gemacht werden, soweit dieser für eine spätere Zeit, für die er keine Unterhaltsleistung nach diesem Gesetz erhalten hat oder erhält, Unterhalt von dem Unterhaltspflichtigen verlangt.
 
@@ -138,9 +145,9 @@ Die Unterhaltsleistung wird bis zum Entfallen des Anspruchs auf die Unterhaltsle
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1.
+1. entgegen § 6 Abs. 1 oder 2 auf Verlangen eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht innerhalb der von der zuständigen Stelle gesetzten Frist erteilt oder
 
-2.
+2. entgegen § 6 Abs. 4 eine Änderung in den dort bezeichneten Verhältnissen nicht richtig, nicht vollständig oder nicht unverzüglich mitteilt.
 
 (2) Die Ordnungswidrigkeit kann mit einer Geldbuße geahndet werden.
 

@@ -38,11 +38,27 @@ Auf Grund des § 108 Absatz 3 Satz 1 der Gewerbeordnung, der durch Artikel 8 des
 
 (2) In der Entgeltbescheinigung sind mindestens folgende Entgeltbestandteile der Arbeitnehmerin oder des Arbeitnehmers darzustellen:
 
-1. die Bezeichnung und der Betrag sämtlicher Bezüge und Abzüge, außer den Beiträgen und Arbeitgeberzuschüssen zu einer freiwilligen oder privaten Kranken- und Pflegeversicherung sowie dem Arbeitgeberanteil zu einer berufsständischen Versorgungseinrichtung, einzeln nach Art aufgeführt und jeweils mit der Angabe, ob a)sie sich auf den steuerpflichtigen Arbeitslohn, das Sozialversicherungsbruttoentgelt und das Gesamtbruttoentgelt auswirken undb)es sich dabei um laufende oder einmalige Bezüge oder Abzüge handelt; sie sich auf den steuerpflichtigen Arbeitslohn, das Sozialversicherungsbruttoentgelt und das Gesamtbruttoentgelt auswirken und es sich dabei um laufende oder einmalige Bezüge oder Abzüge handelt;
+1. die Bezeichnung und der Betrag sämtlicher Bezüge und Abzüge, außer den Beiträgen und Arbeitgeberzuschüssen zu einer freiwilligen oder privaten Kranken- und Pflegeversicherung sowie dem Arbeitgeberanteil zu einer berufsständischen Versorgungseinrichtung, einzeln nach Art aufgeführt und jeweils mit der Angabe, ob
 
-2. der Saldo der Bezüge und Abzüge nach Nummer 1 als a)steuerpflichtiger Arbeitslohn, getrennt nach laufenden und sonstigen Bezügen und Abzügen,b)Sozialversicherungsbruttoentgelt, gegebenenfalls abweichend je Versicherungszweig und getrennt nach laufenden und einmaligen Bezügen und Abzügen,c)Gesamtbruttoentgelt ohne Trennung nach laufenden und einmaligen Bezügen und Abzügen,d)pauschal besteuerte Bezüge nach den §§ 37b, 40 Absatz 1 und 2, nach § 40a Absatz 2 und § 40b sowie § 52 Absatz 40 des Einkommensteuergesetzes jeweils nach ihrer gesetzlichen Grundlage getrennt, als sonstiges Pauschalsteuerbrutto alle weiteren pauschal besteuerten Bezüge; steuerpflichtiger Arbeitslohn, getrennt nach laufenden und sonstigen Bezügen und Abzügen, Sozialversicherungsbruttoentgelt, gegebenenfalls abweichend je Versicherungszweig und getrennt nach laufenden und einmaligen Bezügen und Abzügen, Gesamtbruttoentgelt ohne Trennung nach laufenden und einmaligen Bezügen und Abzügen, pauschal besteuerte Bezüge nach den §§ 37b, 40 Absatz 1 und 2, nach § 40a Absatz 2 und § 40b sowie § 52 Absatz 40 des Einkommensteuergesetzes jeweils nach ihrer gesetzlichen Grundlage getrennt, als sonstiges Pauschalsteuerbrutto alle weiteren pauschal besteuerten Bezüge;
+a) sie sich auf den steuerpflichtigen Arbeitslohn, das Sozialversicherungsbruttoentgelt und das Gesamtbruttoentgelt auswirken und
 
-3. die gesetzlichen Abzüge vom steuerpflichtigen Arbeitslohn und Sozialversicherungsbruttoentgelt, getrennt nach laufendem und einmaligem Bruttoentgelt a)der Lohnsteuer, der Kirchensteuer und des Solidaritätszuschlages undb)der Arbeitnehmerbeiträge zur gesetzlichen Kranken-, Renten- und Pflegeversicherung, zur Seemannskasse sowie nach dem Recht der Arbeitsförderung; der Lohnsteuer, der Kirchensteuer und des Solidaritätszuschlages und der Arbeitnehmerbeiträge zur gesetzlichen Kranken-, Renten- und Pflegeversicherung, zur Seemannskasse sowie nach dem Recht der Arbeitsförderung;
+b) es sich dabei um laufende oder einmalige Bezüge oder Abzüge handelt;
+
+2. der Saldo der Bezüge und Abzüge nach Nummer 1 als
+
+a) steuerpflichtiger Arbeitslohn, getrennt nach laufenden und sonstigen Bezügen und Abzügen,
+
+b) Sozialversicherungsbruttoentgelt, gegebenenfalls abweichend je Versicherungszweig und getrennt nach laufenden und einmaligen Bezügen und Abzügen,
+
+c) Gesamtbruttoentgelt ohne Trennung nach laufenden und einmaligen Bezügen und Abzügen,
+
+d) pauschal besteuerte Bezüge nach den §§ 37b, 40 Absatz 1 und 2, nach § 40a Absatz 2 und § 40b sowie § 52 Absatz 40 des Einkommensteuergesetzes jeweils nach ihrer gesetzlichen Grundlage getrennt, als sonstiges Pauschalsteuerbrutto alle weiteren pauschal besteuerten Bezüge;
+
+3. die gesetzlichen Abzüge vom steuerpflichtigen Arbeitslohn und Sozialversicherungsbruttoentgelt, getrennt nach laufendem und einmaligem Bruttoentgelt
+
+a) der Lohnsteuer, der Kirchensteuer und des Solidaritätszuschlages und
+
+b) der Arbeitnehmerbeiträge zur gesetzlichen Kranken-, Renten- und Pflegeversicherung, zur Seemannskasse sowie nach dem Recht der Arbeitsförderung;
 
 4. das Nettoentgelt als Differenz des Gesamtbruttoentgeltes nach Nummer 2 Buchstabe c und den gesetzlichen Abzügen nach Nummer 3;
 
@@ -54,11 +70,25 @@ Auf Grund des § 108 Absatz 3 Satz 1 der Gewerbeordnung, der durch Artikel 8 des
 
 (3) Bei der Ermittlung des Gesamtbruttoentgeltes nach Absatz 2 Nummer 2 Buchstabe c wirken sich folgende Werte wie folgt aus:
 
-1. erhöhend die Werte für a)die Entgeltaufstockung nach dem Altersteilzeitgesetz,b)Nebenbezüge (geldwerte Vorteile, Sachbezüge, steuerpflichtige Bestandteile von sonstigen Personalnebenkosten, zum Beispiel Reisekosten, Umzugskosten, Trennungsgelder) sowiec)Arbeitgeberzuschüsse zu Entgeltersatzleistungen und die Entgeltaufstockung nach dem Altersteilzeitgesetz, Nebenbezüge (geldwerte Vorteile, Sachbezüge, steuerpflichtige Bestandteile von sonstigen Personalnebenkosten, zum Beispiel Reisekosten, Umzugskosten, Trennungsgelder) sowie Arbeitgeberzuschüsse zu Entgeltersatzleistungen und
+1. erhöhend die Werte für
 
-2. mindernd die Werte für a)Arbeitgeberleistungen, die von der Arbeitnehmerin oder dem Arbeitnehmer übernommen wurden, beispielsweise die abgewälzte pauschale Lohnsteuer, sowieb)die Einstellung in ein Wertguthaben auf Veranlassung der Arbeitnehmerin oder des Arbeitnehmers und Arbeitgeberleistungen, die von der Arbeitnehmerin oder dem Arbeitnehmer übernommen wurden, beispielsweise die abgewälzte pauschale Lohnsteuer, sowie die Einstellung in ein Wertguthaben auf Veranlassung der Arbeitnehmerin oder des Arbeitnehmers und
+a) die Entgeltaufstockung nach dem Altersteilzeitgesetz,
 
-3. weder erhöhend noch mindernd die Werte für a)Entgeltumwandlungen im Sinne des § 1 Absatz 2 Nummer 3 des Betriebsrentengesetzes,b)Beiträge der Arbeitgeber sowie der Arbeitnehmerinnen und Arbeitnehmer zur Zukunftssicherung, im öffentlichen Dienst auch Umlagen und Sanierungsgelder. Entgeltumwandlungen im Sinne des § 1 Absatz 2 Nummer 3 des Betriebsrentengesetzes, Beiträge der Arbeitgeber sowie der Arbeitnehmerinnen und Arbeitnehmer zur Zukunftssicherung, im öffentlichen Dienst auch Umlagen und Sanierungsgelder.
+b) Nebenbezüge (geldwerte Vorteile, Sachbezüge, steuerpflichtige Bestandteile von sonstigen Personalnebenkosten, zum Beispiel Reisekosten, Umzugskosten, Trennungsgelder) sowie
+
+c) Arbeitgeberzuschüsse zu Entgeltersatzleistungen und
+
+2. mindernd die Werte für
+
+a) Arbeitgeberleistungen, die von der Arbeitnehmerin oder dem Arbeitnehmer übernommen wurden, beispielsweise die abgewälzte pauschale Lohnsteuer, sowie
+
+b) die Einstellung in ein Wertguthaben auf Veranlassung der Arbeitnehmerin oder des Arbeitnehmers und
+
+3. weder erhöhend noch mindernd die Werte für
+
+a) Entgeltumwandlungen im Sinne des § 1 Absatz 2 Nummer 3 des Betriebsrentengesetzes,
+
+b) Beiträge der Arbeitgeber sowie der Arbeitnehmerinnen und Arbeitnehmer zur Zukunftssicherung, im öffentlichen Dienst auch Umlagen und Sanierungsgelder.
 
 (4) Die Entgeltbescheinigung ist als Bescheinigung nach § 108 Absatz 3 Satz 1 der Gewerbeordnung zu kennzeichnen.
 

@@ -29,9 +29,13 @@ Für die Fristberechnung gelten § 108, für den Zeitpunkt der Zahlung § 224 Ab
 
 2. alle Ausgaben, soweit sie auf Grund unrichtiger, unvollständiger oder unterlassener Angaben zu Unrecht bei der Festsetzung der Gewerbesteuer der Erhebungszeiträume 1993 bis 2002 berücksichtigt wurden. Ausgaben im Sinne dieser Vorschrift sind Betriebsvermögensminderungen, Betriebsausgaben und Veräußerungskosten.
 
+Satz 1 Nr. 2 ist nicht anzuwenden, soweit Ausgaben bereits nach Absatz 2 Nr. 2 berücksichtigt wurden.
+
 (4) Wurde Umsatzsteuer verkürzt, gelten als Einnahmen im Sinne des Absatzes 1 Satz 1 Nr. 1:
 
-1. 30 vom Hundert der Gegenleistungen für Lieferungen, sonstige Leistungen und innergemeinschaftliche Erwerbe, soweit sie auf Grund unrichtiger, unvollständiger oder unterlassener Angaben zu Unrecht bei der Festsetzung der Umsatzsteuer der Besteuerungszeiträume 1993 bis 2002 nicht berücksichtigt wurden; 2. 200 vom Hundert der auf Grund unrichtiger, unvollständiger oder unterlassener Angaben bei der Festsetzung der Umsatzsteuer der Besteuerungszeiträume 1993 bis 2002 zu Unrecht berücksichtigten Vorsteuerbeträge.
+1. 30 vom Hundert der Gegenleistungen für Lieferungen, sonstige Leistungen und innergemeinschaftliche Erwerbe, soweit sie auf Grund unrichtiger, unvollständiger oder unterlassener Angaben zu Unrecht bei der Festsetzung der Umsatzsteuer der Besteuerungszeiträume 1993 bis 2002 nicht berücksichtigt wurden; 2.
+
+200 vom Hundert der auf Grund unrichtiger, unvollständiger oder unterlassener Angaben bei der Festsetzung der Umsatzsteuer der Besteuerungszeiträume 1993 bis 2002 zu Unrecht berücksichtigten Vorsteuerbeträge.
 
 (5) Wurde Erbschaftsteuer oder Schenkungsteuer verkürzt, gelten als Einnahmen im Sinne des Absatzes 1 Satz 1 Nr. 1 20 vom Hundert der nach dem Erbschaftsteuer- und Schenkungsteuergesetz steuerpflichtigen Erwerbe, soweit sie auf Grund unrichtiger, unvollständiger oder unterlassener Angaben zu Unrecht bei der Besteuerung der Schenkung oder Erbschaft nicht berücksichtigt wurden. Zu berücksichtigen sind nur Erwerbe, die nach dem 31. Dezember 1992 und vor dem 1. Januar 2003 angefallen sind.
 
@@ -75,14 +79,17 @@ Die §§ 1 bis 5 gelten bei Steuerordnungswidrigkeiten nach §§ 378 bis 380 der
 
 Straf- oder Bußgeldfreiheit tritt nicht ein, soweit vor Eingang der strafbefreienden Erklärung wegen einer Tat im Sinne des § 1 Abs. 1 Satz 1 oder einer Handlung im Sinne des § 6
 
-1. a)bei dem Erklärenden oder seinem Vertreter ein Amtsträger der Finanzbehörde zur steuerlichen Prüfung oder zur Ermittlung einer Steuerstraftat oder einer Steuerordnungswidrigkeit erschienen ist oder b)die Tat bereits entdeckt war und der Erklärende dies wusste oder bei verständiger Würdigung der Sachlage damit rechnen musste, bei dem Erklärenden oder seinem Vertreter ein Amtsträger der Finanzbehörde zur steuerlichen Prüfung oder zur Ermittlung einer Steuerstraftat oder einer Steuerordnungswidrigkeit erschienen ist oder die Tat bereits entdeckt war und der Erklärende dies wusste oder bei verständiger Würdigung der Sachlage damit rechnen musste,
+1. a) bei dem Erklärenden oder seinem Vertreter ein Amtsträger der Finanzbehörde zur steuerlichen Prüfung oder zur Ermittlung einer Steuerstraftat oder einer Steuerordnungswidrigkeit erschienen ist oder
+
+b) die Tat bereits entdeckt war und der Erklärende dies wusste oder bei verständiger Würdigung der Sachlage damit rechnen musste,
 
 2. einem Tatbeteiligten (Täter oder Teilnehmer) oder seinem Vertreter die Einleitung des Straf- oder Bußgeldverfahrens bekannt gegeben worden ist und der Erklärende dies wusste oder bei verständiger Würdigung der Sachlage damit rechnen musste oder
 
 3. der Erklärende unrichtige oder unvollständige Angaben bei der Finanzbehörde berichtigt oder ergänzt oder unterlassene Angaben nachgeholt hat.
 
-## Zweiter Abschnitt: Steuerrechtliche Wirkung der
-strafbefreienden Erklärung
+Ist das Verfahren im Sinne des Satzes 1 Nr. 1 oder 2 vor Eingang der strafbefreienden Erklärung abgeschlossen worden, kann Straf- oder Bußgeldfreiheit eintreten, soweit sich die strafbefreiende Erklärung auf Einnahmen bezieht, die im Rahmen dieses Verfahrens nicht festgestellt worden sind.
+
+## Zweiter Abschnitt: Steuerrechtliche Wirkung der strafbefreienden Erklärung
 
 ### § 8 — Sachlicher Umfang der Abgeltungswirkung
 
@@ -106,8 +113,7 @@ Die Abgeltungswirkung nach § 8 erstreckt sich neben dem Steuerschuldner auf all
 
 (4) Die §§ 156, 163, 222, 227, 240 und 361 der Abgabenordnung und § 69 der Finanzgerichtsordnung sind nicht anzuwenden.
 
-## Dritter Abschnitt: Verjährung für Besteuerungszeiträume vor
-1993
+## Dritter Abschnitt: Verjährung für Besteuerungszeiträume vor 1993
 
 ### § 11 — Besondere Verfolgungsverjährung
 

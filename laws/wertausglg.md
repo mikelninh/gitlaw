@@ -18,8 +18,7 @@ Ist mit einem Grundstück, das durch eine Besatzungsmacht zur Nutzung oder zum G
 
 War ein Grundstück nur zum Teil in Anspruch genommen, so ist dieses Gesetz nur auf den in Anspruch genommenen Teil anzuwenden. War ein Grundstück im ganzen in Anspruch genommen, ist die Sache aber nur mit einem Teil des Grundstücks verbunden worden, so ist dieses Gesetz nur auf den Teil des Grundstücks anzuwenden, mit dem die Sache verbunden worden ist. Waren außer dem Grundstück oder Grundstücksteil, mit dem die Sache verbunden worden ist, andere Grundstücke oder Grundstücksteile in Anspruch genommen, so ist dieses Gesetz auch auf diese Grundstücke und Grundstücksteile nach deren Freigabe insoweit anzuwenden, als sie für die wirtschaftliche Nutzung der Sache erforderlich sind.
 
-## Zweiter Abschnitt: Regelung der Rechtsverhältnisse,
-Wertausgleich
+## Zweiter Abschnitt: Regelung der Rechtsverhältnisse, Wertausgleich
 
 ### § 3
 
@@ -63,8 +62,7 @@ b) der Ausgleich auf andere Weise, insbesondere durch Verrechnung mit Ansprüche
 
 Die Ausgleichsverpflichtung soll tunlichst durch Vereinbarung zwischen dem Grundstückseigentümer und der Bundesrepublik geregelt werden. Kommt eine Vereinbarung nicht zustande, so entscheidet auf Antrag des Grundstückseigentümers oder der Bundesrepublik die von der Landesregierung hierfür bestimmte Behörde nach Anhörung der Beteiligten durch Bescheid über das Bestehen einer Ausgleichsverpflichtung, die Höhe des Ausgleichsbetrages und seine Fälligkeit. In dem Bescheid sind erforderlichenfalls die Sicherheitsleistung nach Art und Höhe und die Tilgung zu regeln.
 
-## Dritter Abschnitt: Erwerbspflicht der
-Bundesrepublik
+## Dritter Abschnitt: Erwerbspflicht der Bundesrepublik
 
 ### § 10
 
@@ -194,7 +192,15 @@ Endet ein Enteignungsverfahren nach dem Landbeschaffungsgesetz, ohne daß die Re
 
 (1) § 16 wird im Land Berlin in folgender Fassung angewandt:
 
+"§ 16
+
+Auf das Verfahren nach den §§ 11 bis 15 sind die §§ 107 bis 113 (dieser ohne Absatz 1 Satz 2), §§ 117 bis 119, 149 und 151 des Bundesbaugesetzes sinngemäß anzuwenden".
+
 (2) § 17 wird im Land Berlin in folgender Fassung angewandt:
+
+"§ 17
+
+Ist der Entschädigungsbetrag, aus dem andere Entschädigungsberechtigte nach § 14 Abs. 3 und 4 zu befriedigen sind, in Anwendung des § 118 Abs. 1 des Bundesbaugesetzes unter Verzicht auf das Recht der Rücknahme zu hinterlegen, so ist in den Festsetzungsbescheid eine entsprechende Anordnung aufzunehmen".
 
 (3) Die §§ 26 und 27 sind im Land Berlin nicht anwendbar.
 
@@ -204,7 +210,15 @@ Endet ein Enteignungsverfahren nach dem Landbeschaffungsgesetz, ohne daß die Re
 
 (1) § 1 wird für das in Artikel 3 des Einigungsvertrages genannte Gebiet in folgender Fassung angewandt:
 
+"§ 1
+
+(1) Ist im Aufenthaltsgebiet im Sinne des Artikels 1 Nr. 4 des deutsch-sowjetischen Vertrages über die Bedingungen des befristeten Aufenthalts und die Modalitäten des planmäßigen Abzugs der sowjetischen Truppen aus dem Gebiet der Bundesrepublik Deutschland vom 12. Oktober 1990 (BGBl. 1991 II S. 258) mit einem Grundstück, das durch die sowjetische Besatzungsmacht oder die im Aufenthaltsgebiet stationierten sowjetischen Truppen zur Nutzung oder zum Gebrauch in Anspruch genommen worden war, während der Dauer der Inanspruchnahme auf Veranlassung der sowjetischen Besatzungsmacht oder der im Aufenthaltsgebiet stationierten sowjetischen Truppen eine Sache verbunden worden, so bestimmen sich die Rechtsverhältnisse an dem Grundstück und an der Sache nach den nachstehenden Vorschriften.
+
+(2) Ansprüche auf Wertausgleich oder Entschädigung nach den Vorschriften dieses Gesetzes sind ausgeschlossen, wenn die Befriedigung dieser Ansprüche nach den Vorschriften des Gesetzes zur Regelung offener Vermögensfragen, des Entschädigungsgesetzes oder des Ausgleichsleistungsgesetzes verlangt werden konnte oder kann."
+
 (2) § 7 Buchstabe a wird für das in Artikel 3 des Einigungsvertrages genannte Gebiet wie folgt ergänzt:
+
+"Öffentlichen Mitteln stehen die Mittel gleich, mit denen die sowjetische Seite eine Sache finanziert hat, die sie mit einem ihr zur Nutzung zugewiesenen Grundstück verbunden hat."
 
 (3) Die §§ 26, 27 und 29 finden für das in Artikel 3 des Einigungsvertrages genannte Gebiet keine Anwendung.
 

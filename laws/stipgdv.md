@@ -24,11 +24,17 @@ Die Hochschulen schreiben ihre zu vergebenden Stipendien mindestens einmal im Ja
 
 5. die Bewerbungsfristen.
 
+Vorschriften der Hochschulen zur weiteren Ausgestaltung der Bewerbungs- und Auswahlverfahren bleiben unberührt.
+
 ### § 2 — Auswahlkriterien
 
 (1) Leistung und Begabung im Sinne des § 3 Satz 1 des Gesetzes können insbesondere wie folgt nachgewiesen werden:
 
-1. für Studienanfängerinnen und Studienanfänger durch a)die Durchschnittsnote der Hochschulzugangsberechtigung unter besonderer Berücksichtigung der für das gewählte Studienfach relevanten Einzelnoten oderb)die besondere Qualifikation, die zum Studium an dieser Hochschule berechtigt, die Durchschnittsnote der Hochschulzugangsberechtigung unter besonderer Berücksichtigung der für das gewählte Studienfach relevanten Einzelnoten oder die besondere Qualifikation, die zum Studium an dieser Hochschule berechtigt,
+1. für Studienanfängerinnen und Studienanfänger durch
+
+a) die Durchschnittsnote der Hochschulzugangsberechtigung unter besonderer Berücksichtigung der für das gewählte Studienfach relevanten Einzelnoten oder
+
+b) die besondere Qualifikation, die zum Studium an dieser Hochschule berechtigt,
 
 2. für bereits immatrikulierte Studierende durch die bisher erbrachten Studienleistungen, insbesondere die erreichten ECTS-Punkte oder Ergebnisse einer Zwischenprüfung oder eines Vordiploms, für Studierende eines Master-Studiengangs auch die Abschlussnote des vorausgegangenen Studiums,
 
@@ -65,6 +71,8 @@ Die Hochschulen prüfen mindestens einmal jährlich, ob die Begabung und Leistun
 6. eine Vertreterin oder einen Vertreter der Wissenschaft sowie
 
 7. eine Vertreterin oder einen Vertreter des Deutschen Studentenwerk e. V.
+
+Die Mitglieder nach Satz 2 Nummer 1 und 3 werden auf Vorschlag des Bundesrates, die Mitglieder nach Nummer 2 auf Vorschlag der Hochschulrektorenkonferenz berufen. Das Bundesministerium für Bildung und Forschung kann ein Mitglied vorzeitig abberufen, wenn sich die Verhältnisse wesentlich verändert haben, die für die Berufung in den Beirat maßgebend waren.
 
 (2) Die Geschäfte des Beirates führt das Bundesministerium für Bildung und Forschung oder eine von diesem beauftragte Stelle. Der Beirat gibt sich eine Geschäftsordnung, die der Zustimmung des Bundesministeriums für Bildung und Forschung bedarf.
 

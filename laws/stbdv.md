@@ -12,8 +12,93 @@ Auf Grund des § 158 des Steuerberatungsgesetzes in der Fassung der Bekanntmachu
 
 ### Inhaltsübersicht
 
-## Erster Teil: Prüfungsordnung für Steuerberater
-und Steuerbevollmächtigte
+Erster Teil
+
+Prüfungsordnung für Steuerberater und Steuerbevollmächtigte
+
+| § 1 | Zulassungsverfahren |
+| --- | --- |
+| §§ 2 und 3 | (weggefallen) |
+| § 4 | Antrag auf Zulassung zur Prüfung |
+| § 5 | Sonstige Nachweise |
+| § 6 | Zulassung zur Prüfung |
+| § 7 | Antrag auf Erteilung einer verbindlichen Auskunft |
+| § 8 | Antrag auf Befreiung von der Prüfung |
+| § 9 | (weggefallen) |
+| § 10 | Berufung der Mitglieder der Prüfungsausschüsse |
+| § 11 | Ende der Amtszeit der Mitglieder der Prüfungsausschüsse |
+| § 12 | Rechtsstellung der Mitglieder der Prüfungsausschüsse |
+| § 13 | Entscheidungen der Prüfungsausschüsse |
+| § 14 | Durchführung der Prüfungen |
+| § 15 | Prüfungsnoten, Gesamtnoten |
+| § 16 | Schriftliche Prüfung |
+| § 17 | Ladung zur schriftlichen Prüfung |
+| § 18 | Fertigung der Aufsichtsarbeiten |
+| § 19 | Aufsicht |
+| § 20 | Verhalten während der schriftlichen Prüfung |
+| § 21 | Rücktritt von der Prüfung |
+| § 22 | Niederschrift über die Aufsichtsarbeit |
+| § 23 | Täuschungsversuche, Ordnungsverstöße |
+| § 24 | Bewertung der Aufsichtsarbeiten |
+| § 25 | Ergebnis der schriftlichen Prüfung und Ausschluss von der mündlichen Prüfung |
+| § 26 | Mündliche Prüfung |
+| § 27 | Bewertung der mündlichen Prüfung |
+| § 28 | Ergebnis der Prüfung, Wiederholung der Prüfung |
+| § 29 | Überdenken der Prüfungsbewertung |
+| § 30 | Nichtteilnahme an der mündlichen Prüfung |
+| § 31 | Niederschrift über die mündliche Prüfung |
+| § 32 | Aufbewahrungspflichten |
+| § 33 | (weggefallen) |
+
+Zweiter Teil
+
+Bestellung als Steuerberater oder Steuerbevollmächtigter
+
+| § 34 | Bestellungsverfahren |
+| --- | --- |
+| § 33 | Berufsurkunde |
+| §§ 36 und 37 | (weggefallen) |
+| § 38 | Wiederbestellung |
+| § 39 | (weggefallen) |
+
+Dritter Teil
+
+Anerkennung als Berufsausübungsgesellschaft
+
+| § 40 | Verfahren |
+| --- | --- |
+| § 41 | Anerkennungsurkunde |
+
+Vierter Teil
+
+Verleihung der Berechtigung zur Führung der Bezeichnung „Landwirtschaftliche Buchstelle“
+
+| § 42 | Nachweis der besonderen Sachkunde |
+| --- | --- |
+| § 43 | Sachkunde-Ausschuss |
+| § 44 | Verleihung, Verleihungsurkunde |
+
+Fünfter Teil
+
+(weggefallen)
+
+| §§ 45 bis 50 | (weggefallen) |
+| --- | --- |
+
+Sechster Teil
+
+Berufshaftpflichtversicherung
+
+| § 51 | Versicherungspflicht |
+| --- | --- |
+| § 52 | Mindestversicherungssumme |
+| § 53 | Weiterer Inhalt des Versicherungsvertrages |
+| § 53a | Ausschlüsse |
+| § 54 | Anerkennung anderer Berufshaftpflichtversicherungen |
+| § 55 | Nachweis des Versicherungsabschlusses |
+| § 56 | Anzeige von Veränderungen |
+
+## Erster Teil: Prüfungsordnung für Steuerberater und Steuerbevollmächtigte
 
 ### § 1 — Zulassungsverfahren
 
@@ -97,7 +182,13 @@ und Steuerbevollmächtigte
 
 1. in den Fällen des § 38 Abs. 1 Nr. 1 des Steuerberatungsgesetzes die Bescheinigung einer deutschen Hochschule, der er angehört oder angehört hat, über Art und Dauer seiner Lehrtätigkeit auf dem Gebiet der von den Bundes- oder Landesfinanzbehörden verwalteten Steuern;
 
-2. in den Fällen des § 38 Abs. 1 Nr. 2 bis 4 des Steuerberatungsgesetzes eine Bescheinigunga)der letzten Dienstbehörde oderb)des Fraktionsvorstands, wenn er bei einer Fraktion des Deutschen Bundestages angestellt gewesen ist, der letzten Dienstbehörde oder des Fraktionsvorstands, wenn er bei einer Fraktion des Deutschen Bundestages angestellt gewesen ist, über Art und Dauer seiner Tätigkeit auf dem Gebiet der von den Bundes- oder Landesfinanzbehörden verwalteten Steuern.
+2. in den Fällen des § 38 Abs. 1 Nr. 2 bis 4 des Steuerberatungsgesetzes eine Bescheinigung
+
+a) der letzten Dienstbehörde oder
+
+b) des Fraktionsvorstands, wenn er bei einer Fraktion des Deutschen Bundestages angestellt gewesen ist,
+
+über Art und Dauer seiner Tätigkeit auf dem Gebiet der von den Bundes- oder Landesfinanzbehörden verwalteten Steuern.
 
 ### § 9
 
@@ -142,6 +233,18 @@ und Steuerbevollmächtigte
 (2) Die Prüfungen und die Beratungen des Prüfungsausschusses sind nicht öffentlich. An der mündlichen Prüfung können Vertreter der für die Finanzverwaltung zuständigen obersten Landesbehörde und des Vorstandes der zuständigen Steuerberaterkammer teilnehmen. Anderen Personen kann der Vorsitzende des Prüfungsausschusses die Anwesenheit gestatten.
 
 ### § 15 — Prüfungsnoten, Gesamtnoten
+
+(1) Für die Bewertung der einzelnen Prüfungsleistungen werden sechs Notenstufen gebildet. Es bedeuten
+
+| Note 1 sehr gut | eine hervorragende Leistung, |
+| --- | --- |
+| Note 2 gut | eine erheblich über dem Durchschnitt liegende Leistung, |
+| Note 3 befriedigend | eine Leistung, die in jeder Hinsicht durchschnittlichen Anforderungen gerecht wird, |
+| Note 4 ausreichend | eine Leistung, die, abgesehen von einzelnen Mängeln, durchschnittlichen Anforderungen entspricht, |
+| Note 5 mangelhaft | eine an erheblichen Mängeln leidende, im ganzen nicht mehr brauchbare Leistung, |
+| Note 6 ungenügend | eine völlig unbrauchbare Leistung. |
+
+Die Bewertung mit halben Zwischennoten ist zulässig.
 
 (2) Gesamtnoten errechnen sich aus der Summe der einzelnen Noten, geteilt durch deren Zahl. Das Ergebnis ist auf zwei Dezimalstellen zu berechnen; die dritte Dezimalstelle bleibt unberücksichtigt.
 
@@ -315,8 +418,7 @@ Der Aufsichtführende hat an jedem Prüfungstag jeweils eine Niederschrift zu fe
 
 -
 
-## Zweiter Teil: Bestellung als Steuerberater oder
-Steuerbevollmächtigter
+## Zweiter Teil: Bestellung als Steuerberater oder Steuerbevollmächtigter
 
 ### § 34 — Bestellungsverfahren
 
@@ -342,6 +444,8 @@ Steuerbevollmächtigter
 
 8. dass er bei der Meldebehörde die Erteilung eines Führungszeugnisses zur Vorlage bei der zuständigen Steuerberaterkammer beantragt hat.
 
+Ein Bewerber, der nach § 38 Abs. 1 des Steuerberatungsgesetzes von der Prüfung befreit wurde, muss außerdem eine Erklärung darüber abgeben, ob innerhalb der letzten zwölf Monate disziplinarrechtliche Maßnahmen gegen ihn verhängt worden sind und ob disziplinarrechtliche Ermittlungen gegen ihn anhängig sind oder innerhalb der letzten zwölf Monate anhängig waren.
+
 (4) Dem Antrag ist eine beglaubigte Abschrift der Bescheinigung der zuständigen Stelle über die erfolgreich abgelegte Steuerberaterprüfung oder die Befreiung von dieser Prüfung beizulegen. Ist der Bewerber Rechtsanwalt, niedergelassener europäischer Rechtsanwalt, Wirtschaftsprüfer oder vereidigter Buchprüfer, so hat er außerdem eine Bescheinigung der für ihn zuständigen Berufsorganisation oder sonst zuständigen Stelle beizufügen, dass keine Tatsachen bekannt sind, die die Rücknahme oder den Widerruf der Zulassung oder Bestellung oder die Einleitung eines berufsaufsichtlichen Verfahrens gegen ihn rechtfertigen.
 
 (5) Die Steuerberaterkammer prüft die Angaben des Bewerbers auf Vollständigkeit und Richtigkeit. Sie kann vor einer Entscheidung erforderlichenfalls weitere Ermittlungen anstellen.
@@ -361,6 +465,8 @@ Die Berufsurkunde enthält
 5. Dienstsiegel und
 
 6. Unterschrift.
+
+Weitere Berufsbezeichnungen des Bewerbers sind in die Berufsurkunde nicht aufzunehmen. Akademische Grade oder staatlich verliehene Graduierungen sind nur aufzunehmen, wenn sie nachgewiesen worden sind.
 
 ### § 36
 
@@ -416,8 +522,9 @@ Die Anerkennungsurkunde enthält
 
 6. Unterschrift.
 
-## Vierter Teil: Verleihung der Berechtigung zur Führung
-der Bezeichnung "Landwirtschaftliche Buchstelle"
+Außer der Firma oder dem Namen sind keine weiteren Bezeichnungen der Berufsausübungsgesellschaft in die Anerkennungsurkunde aufzunehmen.
+
+## Vierter Teil: Verleihung der Berechtigung zur Führung der Bezeichnung "Landwirtschaftliche Buchstelle"
 
 ### § 42 — Nachweis der besonderen Sachkunde
 
@@ -439,6 +546,8 @@ der Bezeichnung "Landwirtschaftliche Buchstelle"
 
 6. landwirtschaftliche Betriebswirtschaft einschließlich Rechnungswesen und Statistik.
 
+Nicht erforderlich ist, dass alle Gebiete Gegenstand der Prüfung sind. Die auf jeden Antragsteller entfallende Prüfungszeit soll sechzig Minuten nicht übersteigen.
+
 (4) Die Steuerberaterkammer hat die Antragsteller, die an der mündlichen Prüfung teilnehmen, hierzu spätestens zwei Wochen vorher zu laden.
 
 (5) Die mündliche Prüfung wird vom Vorsitzenden des Sachkunde-Ausschusses geleitet. Er ist berechtigt, jederzeit in die Prüfung einzugreifen. Im unmittelbaren Anschluss an die mündliche Prüfung berät der Sachkunde-Ausschuss über das Ergebnis der Prüfung. Der Vorsitzende eröffnet hierauf den Antragstellern, ob sie die Prüfung nach der Entscheidung des Sachkunde-Ausschusses bestanden haben; eine Note wird nicht erteilt.
@@ -450,6 +559,8 @@ der Bezeichnung "Landwirtschaftliche Buchstelle"
 1. ein erfolgreich abgeschlossenes Hochschulstudium der Agrarwissenschaften oder
 
 2. sonstige Ausbildungsgänge im Sinne des Satzes 1, die mit einer Prüfung abgeschlossen werden.
+
+Die Teilnahme an einem fachbezogenen Seminar bzw. Lehrgang ohne Abschlussprüfung oder sonstigen Leistungsnachweis der einzelnen Teilnehmer reicht nicht aus.
 
 (8) Nachweise über eine einschlägige Ausbildung und über die praktische Tätigkeit im Sinne des § 44 Abs. 2 Satz 2 des Steuerberatungsgesetzes sind dem Antrag beizufügen. Antrag und Nachweise hat die Steuerberaterkammer der für die Landwirtschaft zuständigen obersten Landesbehörde oder der von ihr benannten Behörde und, soweit der Antragsteller Rechtsanwalt oder niedergelassener europäischer Rechtsanwalt ist, der für die berufliche Niederlassung zuständigen Rechtsanwaltskammer zur Stellungnahme zuzuleiten.
 

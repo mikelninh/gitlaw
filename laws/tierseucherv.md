@@ -12,49 +12,57 @@ Auf Grund des § 79 Abs. 1 Nr. 1 in Verbindung mit § 17 Abs. 1 Nr. 16 des Tiers
 
 ### § 1 — Begriffsbestimmung
 
-Diese Verordnung gilt für vermehrungsfähige Erreger oder vermehrungsfähige Teile von Erregern (Tierseuchenerreger).
+Diese Verordnung gilt für vermehrungsfähige Erreger oder vermehrungsfähige Teile von Erregern
 
-1.
+1. anzeigepflichtiger Tierseuchen und
 
-2.
+2. anderer auf Haustiere oder Süßwasserfische übertragbarer Krankheiten
+
+(Tierseuchenerreger).
 
 ### § 2 — Erlaubnis
 
-(1) Wer bedarf einer Erlaubnis der zuständigen Behörde.
+(1) Wer
 
-1.
+1. mit Tierseuchenerregern arbeiten, insbesondere
 
-a)
+a) Versuche,
 
-b)
+b) mikrobiologische oder serologische Untersuchungen zur Feststellung übertragbarer Tierkrankheiten oder
 
-c)
+c) Fortzüchtung
 
-2.
+vornehmen will oder
+
+2. Tierseuchenerreger erwerben oder abgeben will,
+
+bedarf einer Erlaubnis der zuständigen Behörde.
 
 (2) Eine nach den bisherigen Vorschriften erteilte Erlaubnis für eine Tätigkeit nach Absatz 1 gilt als Erlaubnis im Sinne dieser Verordnung.
 
 ### § 3 — Erlaubnisfreies Arbeiten, Erwerben oder Abgeben
 
-(1) Der Erlaubnis bedarf nicht, wer vornimmt.
+(1) Der Erlaubnis bedarf nicht, wer
 
-1.
+1. Sterilitätsprüfungen und Bestimmungen der Koloniezahl
 
-a)
+a) im Zusammenhang mit der Herstellung und bei der Prüfung von Arzneimitteln,
 
-b)
+b) bei der Herstellung und der Prüfung von Lebensmitteln einschließlich Trinkwasser, Tabakerzeugnissen, kosmetischen Mitteln und Bedarfsgegenständen sowie
 
-c)
+c) bei der Untersuchung von Wasser, das zum Schwimmen oder Baden genutzt wird, oder
 
-2.
+2. nach einer mindestens dreimonatigen hierfür vorgeschriebenen Ausbildung die bakteriologische Fleischuntersuchung in tierärztlich geleiteten amtlichen Untersuchungsstellen
+
+vornimmt.
 
 (2) Der Erlaubnis zum Arbeiten mit den in § 1 Nr. 2 bezeichneten Tierseuchenerregern oder zum Erwerben oder Abgeben dieser Tierseuchenerreger bedürfen nicht
 
-1.
+1. Tierärzte und Ärzte für diagnostische Untersuchungen oder therapeutische Maßnahmen im Rahmen ihrer Praxis,
 
-2.
+2. Tierkliniken und Krankenhäuser für diagnostische Untersuchungen oder therapeutische Maßnahmen in ihrem Arbeitsbereich unter tierärztlicher oder ärztlicher Leitung,
 
-3.
+3. tierärztlich oder ärztlich geleitete staatliche oder kommunale Veterinärämter, Veterinäruntersuchungsämter, Medizinaluntersuchungsämter, Hygiene-Institute, Gesundheitsämter und Tiergesundheitsämter sowie öffentliche Forschungsinstitute oder Laboratorien, deren Aufgabe das Arbeiten mit Tierseuchenerregern erfordert.
 
 (3) Der Erlaubnis bedarf nicht, wer unter Aufsicht des Inhabers einer Erlaubnis oder desjenigen tätig ist, der nach Absatz 1 oder 2 keiner Erlaubnis bedarf.
 
@@ -66,21 +74,21 @@ c)
 
 (1) Die Erlaubnis ist zu versagen, wenn
 
-1.
+1. der Antragsteller
 
-a)
+a) die erforderliche Sachkenntnis nicht hat,
 
-b)
+b) sich als unzuverlässig in bezug auf die Tätigkeiten erwiesen hat, für deren Ausübung die Erlaubnis begehrt wird,
 
-2.
+2. geeignete Räume oder Einrichtungen nicht vorhanden sind oder
 
-3.
+3. Belange der Tierseuchenbekämpfung entgegenstehen.
 
 (2) Die erforderliche Sachkenntnis wird nachgewiesen durch
 
-1.
+1. die Approbation als Tierarzt, Arzt oder Apotheker oder den Abschluß eines Hochschulstudiums der Biologie, der Lebensmittelchemie und
 
-2.
+2. eine mindestens dreijährige Tätigkeit auf allen in § 2 Abs. 1 Nr. 1 genannten Gebieten oder auf dem Gebiet, für das eine Erlaubnis beantragt worden ist.
 
 (3) Wenn der Antragsteller nicht selbst die Leitung der Tätigkeiten übernimmt, so darf bei ihm der Versagungsgrund nach Absatz 1 Nr. 1 Buchstabe b und dürfen bei der von ihm mit der Leitung beauftragten Person die Versagungsgründe nach Absatz 1 Nr. 1 nicht vorliegen. Bei juristischen Personen und Handelsgesellschaften darf der Versagungsgrund nach Absatz 1 Nr. 1 Buchstabe b bei den nach Gesetz, Satzung oder Gesellschaftsvertrag zur Vertretung berufenen Personen nicht vorliegen.
 
@@ -96,9 +104,9 @@ Wer eine Tätigkeit nach § 3 Abs. 1 oder 2 aufnehmen will, hat dies der zustän
 
 (1) Die zuständige Behörde kann Tätigkeiten nach § 3 Abs. 1 oder 2 untersagen, wenn
 
-1.
+1. eine Person, die die Tätigkeiten ausführt oder zu leiten hat, sich als unzuverlässig oder ungeeignet in bezug auf das Arbeiten mit Tierseuchenerregern erwiesen hat,
 
-2.
+2. geeignete Räume oder Einrichtungen fehlen.
 
 (2) Die zuständige Behörde kann ferner Tätigkeiten nach § 3 Abs. 1 oder 2 beschränken oder verbieten, wenn sie die Gefahr für gegeben hält, daß sich auf Grund dieser Tätigkeiten eine Tierseuche ausbreitet.
 
@@ -114,19 +122,19 @@ Wer auf Grund des § 2 oder des § 3 Abs. 1 oder 2 mit Tierseuchenerregern arbei
 
 Ordnungswidrig im Sinne des § 32 Absatz 2 Nummer 4 Buchstabe a des Tiergesundheitsgesetzes handelt, wer vorsätzlich oder fahrlässig
 
-1.
+1. ohne Erlaubnis nach § 2 Absatz 1 mit einem Tierseuchenerreger arbeitet oder einen Tierseuchenerreger erwirbt oder abgibt,
 
-2.
+2. einer mit einer Erlaubnis nach § 2 Absatz 1 verbundenen vollziehbaren Auflage zuwiderhandelt,
 
-3.
+3. entgegen § 5 oder § 6 eine Anzeige nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet,
 
-4.
+4. einer vollziehbaren Anordnung nach § 7 zuwiderhandelt,
 
-5.
+5. entgegen § 8 einen Tierseuchenerreger oder dort genanntes Material abgibt,
 
-6.
+6. entgegen § 9 Satz 1 nicht, nicht richtig oder nicht vollständig Buch führt oder
 
-7.
+7. entgegen § 9 Satz 4 ein Buch nicht oder nicht mindestens fünf Jahre aufbewahrt.
 
 ### § 11 — Inkrafttreten
 

@@ -40,6 +40,30 @@ Auf Grund des § 9 Abs. 2 des Behindertengleichstellungsgesetzes vom 27. April 2
 
 4. Kommunikationsmittel.
 
+Kommunikationshelferinnen und Kommunikationshelfer nach Satz 1 Nummer 2 sind insbesondere
+
+1. Schriftdolmetscherinnen und Schriftdolmetscher,
+
+2. Simultanschriftdolmetscherinnen und Simultanschriftdolmetscher,
+
+3. Oraldolmetscherinnen und Oraldolmetscher,
+
+4. Kommunikationsassistentinnen und Kommunikationsassistenten oder
+
+5. sonstige Personen des Vertrauens der Berechtigten.
+
+Kommunikationsmethoden nach Satz 1 Nummer 3 sind insbesondere
+
+1. Lormen und taktil wahrnehmbare Gebärden oder
+
+2. gestützte Kommunikation für Menschen mit autistischer Störung.
+
+Kommunikationsmittel nach Satz 1 Nummer 4 sind insbesondere
+
+1. akustisch-technische Hilfen oder
+
+2. grafische Symbol-Systeme.
+
 ### § 4 — Art und Weise der Bereitstellung von geeigneten Kommunikationshilfen
 
 (1) Geeignete Kommunikationshilfen werden von dem Träger öffentlicher Gewalt kostenfrei bereitgestellt, es sei denn, die Berechtigten machen von ihrem Wahlrecht nach § 2 Absatz 2 Satz 2 Gebrauch.

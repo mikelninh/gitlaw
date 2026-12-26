@@ -12,6 +12,25 @@ Auf Grund des § 126 des Betriebsverfassungsgesetzes in der Fassung der Bekanntm
 
 ### Inhaltsübersicht
 
+|  | §§ |  |  |  |
+| --- | --- | --- | --- | --- |
+| Erster Teil | Wahl des Betriebsrats (§ 14 des Gesetzes) | 1 - 27 |  |  |
+|  | Erster Abschnitt | Allgemeine Vorschriften | 1 - 5 |  |
+|  | Zweiter Abschnitt | Wahl von mehr als fünf Betriebsratsmitgliedern (aufgrund von Vorschlagslisten) | 6 - 23 |  |
+|  |  | Erster Unterabschnitt | Einreichung und Bekanntmachung von Vorschlagslisten | 6 - 10 |
+|  |  | Zweiter Unterabschnitt | Wahlverfahren bei mehreren Vorschlagslisten (§ 14 Abs. 2 Satz 1 des Gesetzes) | 11 - 19 |
+|  |  | Dritter Unterabschnitt | Wahlverfahren bei nur einer Vorschlagsliste (§ 14 Abs. 2 Satz 2 erster Halbsatz des Gesetzes) | 20 - 23 |
+|  | Dritter Abschnitt | Schriftliche Stimmabgabe | 24 - 26 |  |
+|  | Vierter Abschnitt | Wahlvorschläge der Gewerkschaften | 27 |  |
+| Zweiter Teil | Wahl des Betriebsrats im vereinfachten Wahlverfahren (§ 14a des Gesetzes) | 28 - 37 |  |  |
+|  | Erster Abschnitt | Wahl des Betriebsrats im zweistufigen Verfahren (§ 14a Abs. 1 des Gesetzes) | 28 - 35 |  |
+|  |  | Erster Unterabschnitt | Wahl des Wahlvorstands | 28 - 29 |
+|  |  | Zweiter Unterabschnitt | Wahl des Betriebsrats | 30 - 35 |
+|  | Zweiter Abschnitt | Wahl des Betriebsrats im einstufigen Verfahren (§ 14a Abs. 3 des Gesetzes) | 36 |  |
+|  | Dritter Abschnitt | Wahl des Betriebsrats in Betrieben mit in der Regel 101 bis 200 Wahlberechtigten (§ 14a Abs. 5 des Gesetzes) | 37 |  |
+| Dritter Teil | Wahl der Jugend- und Auszubildendenvertretung | 38 - 40 |  |  |
+| Vierter Teil | Übergangs- und Schlussvorschriften | 41 - 43 |  |  |
+
 ## Erster Abschnitt: Allgemeine Vorschriften
 
 ### § 1 — Wahlvorstand
@@ -29,6 +48,8 @@ Auf Grund des § 126 des Betriebsverfassungsgesetzes in der Fassung der Bekanntm
 2. zur Prüfung eingereichter Vorschlagslisten nach § 7 Absatz 2 Satz 2,
 
 3. zur Durchführung eines Losverfahrens nach § 10 Absatz 1.
+
+Es muss sichergestellt sein, dass Dritte vom Inhalt der Sitzung keine Kenntnis nehmen können. Eine Aufzeichnung der Sitzung ist unzulässig. Die mittels Video- und Telefonkonferenz Teilnehmenden bestätigen ihre Teilnahme gegenüber der oder dem Vorsitzenden in Textform. Die Bestätigung ist der Niederschrift nach Absatz 3 beizufügen.
 
 (5) Erfolgt die Sitzung des Wahlvorstands mit der zusätzlichen Möglichkeit der Teilnahme mittels Video- und Telefonkonferenz, gilt auch eine Teilnahme vor Ort als erforderlich.
 
@@ -94,8 +115,7 @@ Auf Grund des § 126 des Betriebsverfassungsgesetzes in der Fassung der Bekanntm
 
 (2) Unter den so gefundenen Teilzahlen werden so viele Höchstzahlen ausgesondert und der Größe nach geordnet, wie Betriebsratsmitglieder zu wählen sind. Das Geschlecht in der Minderheit erhält so viele Mitgliedersitze zugeteilt, wie Höchstzahlen auf es entfallen. Wenn die niedrigste in Betracht kommende Höchstzahl auf beide Geschlechter zugleich entfällt, so entscheidet das Los darüber, welchem Geschlecht dieser Sitz zufällt.
 
-## Erster Unterabschnitt: Einreichung und Bekanntmachung
-von Vorschlagslisten
+## Erster Unterabschnitt: Einreichung und Bekanntmachung von Vorschlagslisten
 
 ### § 6 — Vorschlagslisten
 
@@ -137,6 +157,8 @@ von Vorschlagslisten
 
 3. wenn die Vorschlagsliste infolge von Streichung gemäß § 6 Abs. 5 nicht mehr die erforderliche Zahl von Unterschriften aufweist,
 
+falls diese Mängel trotz Beanstandung nicht binnen einer Frist von drei Arbeitstagen beseitigt werden.
+
 ### § 9 — Nachfrist für Vorschlagslisten
 
 (1) Ist nach Ablauf der in § 6 Abs. 1 genannten Frist keine gültige Vorschlagsliste eingereicht, so hat dies der Wahlvorstand sofort in der gleichen Weise bekannt zu machen wie das Wahlausschreiben und eine Nachfrist von einer Woche für die Einreichung von Vorschlagslisten zu setzen. In der Bekanntmachung ist darauf hinzuweisen, dass die Wahl nur stattfinden kann, wenn innerhalb der Nachfrist mindestens eine gültige Vorschlagsliste eingereicht wird.
@@ -149,8 +171,7 @@ von Vorschlagslisten
 
 (2) Spätestens eine Woche vor Beginn der Stimmabgabe hat der Wahlvorstand die als gültig anerkannten Vorschlagslisten bis zum Abschluss der Stimmabgabe in gleicher Weise bekannt zu machen wie das Wahlausschreiben nach § 3 Absatz 4 Satz 1 bis 3.
 
-## Zweiter Unterabschnitt: Wahlverfahren bei mehreren
-Vorschlagslisten (§ 14 Abs. 2 Satz 1 des Gesetzes)
+## Zweiter Unterabschnitt: Wahlverfahren bei mehreren Vorschlagslisten (§ 14 Abs. 2 Satz 1 des Gesetzes)
 
 ### § 11 — Stimmabgabe
 
@@ -240,8 +261,7 @@ Sobald die Namen der Betriebsratsmitglieder endgültig feststehen, hat der Wahlv
 
 Der Betriebsrat hat die Wahlakten mindestens bis zur Beendigung seiner Amtszeit aufzubewahren.
 
-## Dritter Unterabschnitt: Wahlverfahren bei nur einer
-Vorschlagsliste (§ 14 Abs. 2 Satz 2 erster Halbsatz des Gesetzes)
+## Dritter Unterabschnitt: Wahlverfahren bei nur einer Vorschlagsliste (§ 14 Abs. 2 Satz 2 erster Halbsatz des Gesetzes)
 
 ### § 20 — Stimmabgabe
 
@@ -287,11 +307,15 @@ Nach Öffnung der Wahlurne entnimmt der Wahlvorstand die Stimmzettel und zählt 
 
 5. einen größeren Freiumschlag, der die Anschrift des Wahlvorstands und als Absender den Namen und die Anschrift der oder des Wahlberechtigten sowie den Vermerk "Schriftliche Stimmabgabe" trägt,
 
+auszuhändigen oder zu übersenden. Die Wahlumschläge müssen sämtlich die gleiche Größe, Farbe, Beschaffenheit und Beschriftung haben. Der Wahlvorstand soll der Wählerin oder dem Wähler ferner ein Merkblatt über die Art und Weise der schriftlichen Stimmabgabe (§ 25) aushändigen oder übersenden. Der Wahlvorstand hat die Aushändigung oder die Übersendung der Unterlagen in der Wählerliste zu vermerken.
+
 (2) Wahlberechtigte, von denen dem Wahlvorstand bekannt ist, dass sie
 
 1. im Zeitpunkt der Wahl nach der Eigenart ihres Beschäftigungsverhältnisses, insbesondere im Außendienst oder mit Telearbeit Beschäftigte und in Heimarbeit Beschäftigte, oder
 
 2. vom Erlass des Wahlausschreibens bis zum Zeitpunkt der Wahl aus anderen Gründen, insbesondere bei Ruhen des Arbeitsverhältnisses oder Arbeitsunfähigkeit,
+
+voraussichtlich nicht im Betrieb anwesend sein werden, erhalten die in Absatz 1 bezeichneten Unterlagen, ohne dass es eines Verlangens der Wahlberechtigten bedarf. Der Arbeitgeber hat dem Wahlvorstand die dazu erforderlichen Informationen zur Verfügung zu stellen.
 
 (3) Für Betriebsteile und Kleinstbetriebe, die räumlich weit vom Hauptbetrieb entfernt sind, kann der Wahlvorstand die schriftliche Stimmabgabe beschließen. Absatz 2 gilt entsprechend.
 
@@ -304,6 +328,8 @@ Die Stimmabgabe erfolgt in der Weise, dass die Wählerin oder der Wähler
 2. die vorgedruckte Erklärung unter Angabe des Orts und des Datums unterschreibt und
 
 3. den Wahlumschlag und die unterschriebene vorgedruckte Erklärung in dem Freiumschlag verschließt und diesen so rechtzeitig an den Wahlvorstand absendet oder übergibt, dass er vor Abschluss der Stimmabgabe vorliegt.
+
+Die Wählerin oder der Wähler kann unter den Voraussetzungen des § 12 Abs. 4 die in den Nummern 1 bis 3 bezeichneten Tätigkeiten durch eine Person des Vertrauens verrichten lassen.
 
 ### § 26 — Verfahren bei der Stimmabgabe
 
@@ -425,8 +451,7 @@ Besteht der zu wählende Betriebsrat aus mindestens drei Mitgliedern, so hat der
 
 (5) Nachdem alle ordnungsgemäß nachträglich abgegebenen Stimmzettel in die Wahlurne gelegt worden sind, nimmt der Wahlvorstand im Anschluss die Auszählung der Stimmen vor. § 34 Abs. 3 bis 5 gilt entsprechend.
 
-## Zweiter Abschnitt: Wahl des Betriebsrats im einstufigen
-Verfahren (§ 14a Abs. 3 des Gesetzes)
+## Zweiter Abschnitt: Wahl des Betriebsrats im einstufigen Verfahren (§ 14a Abs. 3 des Gesetzes)
 
 ### § 36 — Wahlvorstand, Wahlverfahren
 
@@ -440,6 +465,8 @@ Verfahren (§ 14a Abs. 3 des Gesetzes)
 
 2. Abweichend von Nummer 8 hat der Wahlvorstand anzugeben, dass die Wahlvorschläge spätestens eine Woche vor dem Tag der Wahlversammlung zur Wahl des Betriebsrats beim Wahlvorstand einzureichen sind (§ 14a Abs. 3 Satz 2 des Gesetzes); der letzte Tag der Frist und im Fall des § 41 Absatz 2 zusätzlich die Uhrzeit sind anzugeben.
 
+Für die Bekanntmachung des Wahlausschreibens gilt § 31 Abs. 2 entsprechend.
+
 (4) Die Vorschriften über die Bestimmung der Mindestsitze nach § 32, das Wahlverfahren nach § 34 und die nachträgliche Stimmabgabe nach § 35 gelten entsprechend.
 
 (5) Für Wahlvorschläge gilt § 33 Abs. 1 entsprechend mit der Maßgabe, dass die Wahlvorschläge von den Wahlberechtigten und den im Betrieb vertretenen Gewerkschaften spätestens eine Woche vor der Wahlversammlung zur Wahl des Betriebsrats beim Wahlvorstand schriftlich einzureichen sind (§ 14a Abs. 3 Satz 2 zweiter Halbsatz des Gesetzes). § 6 Abs. 2 bis 5 und die §§ 7 und 8 gelten entsprechend mit der Maßgabe, dass die in § 6 Abs. 5 und § 8 Abs. 2 genannten Fristen nicht die gesetzliche Mindestfrist zur Einreichung der Wahlvorschläge nach § 14a Abs. 3 Satz 2 erster Halbsatz des Gesetzes überschreiten dürfen. Nach Ablauf der gesetzlichen Mindestfrist zur Einreichung der Wahlvorschläge hat der Wahlvorstand die als gültig anerkannten Wahlvorschläge bis zum Abschluss der Stimmabgabe in gleicher Weise bekannt zu machen wie das Wahlausschreiben (Absatz 3).
@@ -452,8 +479,7 @@ Verfahren (§ 14a Abs. 3 des Gesetzes)
 
 Haben Arbeitgeber und Wahlvorstand in einem Betrieb mit in der Regel 101 bis 200 Wahlberechtigten die Wahl des Betriebsrats im vereinfachten Wahlverfahren vereinbart (§ 14a Abs. 5 des Gesetzes), richtet sich das Wahlverfahren nach § 36.
 
-## Dritter Teil: Wahl der Jugend- und
-Auszubildendenvertretung
+## Dritter Teil: Wahl der Jugend- und Auszubildendenvertretung
 
 ### § 38 — Wahlvorstand, Wahlvorbereitung
 

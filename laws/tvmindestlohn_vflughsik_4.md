@@ -2,21 +2,35 @@
 
 **Abkürzung:** TVMindestlohn VFlughSiK 4
 **Ausfertigungsdatum:** 2025-12-17
-**Stand:** Die zugehörige V v. 17.12.2025 I Nr. 334 (VFlughSiKArbbV 4) tritt gem. § 3 dieser V mit Ablauf des 31.12.2026 außer Kraft
+**Hinweis:** Die zugehörige V v. 17.12.2025 I Nr. 334 (VFlughSiKArbbV 4) tritt gem. § 3 dieser V mit Ablauf des 31.12.2026 außer Kraft
 
 ---
 
 ### § 1 — Geltungsbereich
 
-1.
+1. Dieser Tarifvertrag gilt
 
-–
+räumlich
 
-–
+für alle Flughäfen und Flächen, auf denen das Luftsicherheitsgesetz (LuftSiG) Anwendung findet; dies gilt nicht für Flächen, auf denen keine Kontrollmittel oder Kontrollverfahren nach
 
-–
+– Nummer 6.2.1.5 (Fracht und Post) Buchstaben b und e oder c oder
 
-2.
+– Nummer 8.1.2.3 (Bordvorräte) Buchstaben c und e oder Buchstabe d oder
+
+– Nummer 9.1.2.3 (Flughafenlieferungen) Buchstaben c und e oder Buchstabe d
+
+des Anhangs zur Durchführungsverordnung (EU) 2015/1998 eingesetzt bzw. durchgeführt werden,
+
+fachlich
+
+für alle Sicherheitsunternehmen, die Sicherheitsmaßnahmen nach dem LuftSiG oder Service- und Fluggastdienste durchführen,
+
+persönlich
+
+für alle Beschäftigten, die den Vorgaben des Kapitel 11 – Einstellung und Schulung von Personal – des Anhanges zur Durchführungsverordnung (EU) 2015/1998 unterliegen, die Beschäftigten in den Entgeltgruppen IV und V dieses Tarifvertrags sowie die operativ tätigen betrieblichen Angestellten mit Ausnahme der Beschäftigten im Sinne des § 5 Absatz 3 des BetrVG.
+
+2. Aus Gründen der vereinfachten Lesbarkeit wurde eine geschlechtsneutrale Formulierung genutzt. An den Stellen, an denen dies nicht möglich war, wurde die männliche Schreibweise verwendet. Es sind jedoch immer alle Geschlechter im Sinne der Gleichbehandlung angesprochen.
 
 [Nummer 3 ist von der Verordnung nicht umfasst und daher nicht abgedruckt.]
 
@@ -24,7 +38,7 @@
 
 [Die Nummern 1 bis 3 sind von der Verordnung nicht umfasst und daher nicht abgedruckt.]
 
-4.
+4. Die Stundenentgelte in den Entgeltgruppen II bis IV sind zugleich Mindestentgelte im Sinne des § 5 Satz 1 Nummer 1 Arbeitnehmer-Entsendegesetz.
 
 [Nummer 4 Satz 2 ist von der Verordnung nicht umfasst und daher nicht abgedruckt.]
 
@@ -36,7 +50,7 @@ Luftsicherheitskontrollpersonal (LSKP) mit einer der Kompetenzen nach Nummer 11.
 
 Entgeltgruppe III
 
-Luftsicherheitskontrollpersonal (LSKP) mit Kompetenzen nach Nummer 11.2.3.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 sowie Sicherheitspersonal für Sicherheitsdienstleistungen nach §§ 8, 9, 9a LuftSiG, mit entsprechender Tätigkeit (z. B.: Bordkartenkontrolle, Profiling (Interviewing), Sicherung der Grenze zum sicherheitsempfindlichen Bereich gemäß § 8 LuftSiG gegen unberechtigten Zutritt, Flugzeugbewachung, Dokumentenkontrolle, Bewachung von Flächen, auf denen Kontrollmittel oder Kontrollverfahren gem. des Anhangs zur Durchführungsverordnung (EU) 2015/1998 eingesetzt bzw. durchgeführt werden).
+Luftsicherheitskontrollpersonal (LSKP) mit Kompetenzen nach Nummer 11.2.3.5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 sowie Sicherheitspersonal für Sicherheitsdienstleistungen nach §§ 8, 9, 9a LuftSiG, mit entsprechender Tätigkeit (z. B.: Bordkartenkontrolle, Profiling (Interviewing), Sicherung der Grenze zum sicherheitsempfindlichen Bereich gemäß § 8 LuftSiG gegen unberechtigten Zutritt, Flugzeugbewachung, Dokumentenkontrolle, Bewachung von Flächen, auf denen Kontrollmittel oder Kontrollverfahren gem. des Anhangs zur Durchführungsverordnung (EU) 2015/1998 eingesetzt bzw. durchgeführt werden).
 
 Entgeltgruppe IV
 
@@ -48,18 +62,34 @@ Anderes Personal mit qualifizierten Servicetätigkeiten und Fluggastdiensten, di
 
 ### § 11 — Ausschlussfristen
 
-1.
+1. Ansprüche aus dem Arbeitsverhältnis verfallen, wenn sie nicht innerhalb einer Ausschlussfrist von sechs Monaten nach Fälligkeit von den Beschäftigten oder vom Arbeitgeber in Textform geltend gemacht werden.
 
-2.
+2. Lehnt die Gegenpartei den Anspruch ab, so verfällt dieser, wenn er nicht innerhalb von sechs Monaten nach der Ablehnung gerichtlich geltend gemacht wird.
 
-3.
+3. Von dieser Ausschlussfrist werden Schadensersatzansprüche, die auf vorsätzlichen oder grob fahrlässigen Handlungen beruhen, nicht erfasst. Dies gilt auch für den Anspruch von Beschäftigten auf den gesetzlichen Mindestlohn. Über den Mindestlohn hinausgehende Vergütungsansprüche von Beschäftigten unterliegen weiterhin den tarifvertraglich geltenden Ausschlussfristen.
 
 [§§ 12 bis 15 sind von der Verordnung nicht umfasst und daher nicht abgedruckt.]
 
-### Anhang — (zu § 2 der Anlage)
+### Anhang — (zu § 2 der Anlage) Auszug aus der Anlage 1 zum Entgelttarifvertrag für Sicherheitskräfte an Verkehrsflughäfen vom 8. April 2025
+
+(Fundstelle: BGBl. 2025 I Nr. 334, S. 5)
 
 Stundenentgelte ab dem 1. Mai 2025
 
+| Entgeltgruppe | Stundenentgelt in € |
+| --- | --- |
+| Entgeltgruppe II | 23,09 |
+| Entgeltgruppe III |  |
+| Alle Flughäfen und für Flächen auf dem Betriebsgelände der Flughäfen, die in Verantwortung der Flughafenbetreiber zugangskontrolliert sind | 21,24 |
+| Entgeltgruppe IV | 17,21 |
+
 Stundenentgelte ab dem 1. April 2026
+
+| Entgeltgruppe | Stundenentgelt in € |
+| --- | --- |
+| Entgeltgruppe II | 24,09 |
+| Entgeltgruppe III |  |
+| Alle Flughäfen und für Flächen auf dem Betriebsgelände der Flughäfen, die in Verantwortung der Flughafenbetreiber zugangskontrolliert sind | 22,24 |
+| Entgeltgruppe IV | 18,21 |
 
 [Die Entgeltgruppen I, III bei Tätigkeiten außerhalb der Flughäfen und der Flächen auf dem Betriebsgelände der Flughäfen, die in Verantwortung der Flughafenbetreiber zugangskontrolliert sind, und V sind von der Verordnung ausgenommen und daher nicht abgedruckt.]

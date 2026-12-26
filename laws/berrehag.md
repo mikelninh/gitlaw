@@ -2,7 +2,8 @@
 
 **Abkürzung:** BerRehaG
 **Ausfertigungsdatum:** 1994-06-23
-**Stand:** Neugefasst durch Bek. v. 1.7.1997 I 1625;
+**Stand:** zuletzt geändert durch durch Art. 5 G v. 25.2.2025 I Nr. 63
+**Hinweis:** Neugefasst durch Bek. v. 1.7.1997 I 1625;
 
 ---
 
@@ -20,6 +21,8 @@
 
 4. durch eine andere Maßnahme im Beitrittsgebiet, wenn diese der politischen Verfolgung gedient hat,
 
+zumindest zeitweilig weder seinen bisher ausgeübten, begonnenen, erlernten oder durch den Beginn einer berufsbezogenen Ausbildung nachweisbar angestrebten noch einen sozial gleichwertigen Beruf ausüben konnte (Verfolgter), hat Anspruch auf Leistungen nach diesem Gesetz.
+
 (2) In den Fällen des Absatzes 1 Nr. 1 bis 3 muß der Zeitraum einer zu Unrecht erlittenen Freiheitsentziehung in einem Rehabilitierungs- oder Kassationsverfahren oder der Zeitraum eines Gewahrsams in einer Bescheinigung nach § 10 Abs. 4 des Häftlingshilfegesetzes festgestellt sein oder die Aufhebung oder Feststellung der Rechtsstaatswidrigkeit der Maßnahme nach dem Verwaltungsrechtlichen Rehabilitierungsgesetz erfolgt sein.
 
 ### § 2 — Verfolgungszeit
@@ -29,6 +32,8 @@
 1. der gemäß § 1 Abs. 2 festgestellte Zeitraum einer zu Unrecht erlittenen Freiheitsentziehung oder eines Gewahrsams sowie
 
 2. die Zeit, in der der Verfolgte auf Grund einer Maßnahme nach § 1 Abs. 1 Nr. 3 oder 4 oder als Folge einer Maßnahme nach § 1 Abs. 1 Nr. 1 oder 2 seine bisherige oder eine angestrebte Erwerbstätigkeit nicht ausgeübt oder ein geringeres Einkommen als aus der bisherigen Erwerbstätigkeit erzielt hat.
+
+Die Verfolgungszeit nach Satz 1 Nr. 2 endet mit dem Verlassen des Beitrittsgebiets, spätestens mit Ablauf des 2. Oktober 1990.
 
 (2) Die Zeit, während derer der Verfolgte das Fortwirken der beruflichen Benachteiligung zu vertreten hat, ist keine Verfolgungszeit.
 
@@ -46,6 +51,8 @@
 
 5. die Ausbildung an einer anderen als einer zur Hochschulreife führenden Bildungseinrichtung nicht fortsetzen konnte,
 
+hat Anspruch auf Leistungen nach dem Zweiten und Dritten Abschnitt. Die Regelung über Verfolgungszeiten als Anrechnungszeiten in § 12 Abs. 2 ist anzuwenden.
+
 (2) § 1 Abs. 2 gilt entsprechend.
 
 ### § 4 — Ausschließungsgründe
@@ -56,8 +63,7 @@ Leistungen nach diesem Gesetz werden nicht gewährt, wenn der Verfolgte gegen di
 
 Andere Ansprüche wegen einer aus politischen Gründen erfolgten Benachteiligung im Beruf oder in der Ausbildung sind ausgeschlossen, wenn sie Verbindlichkeiten im Sinne des Artikels 135a Abs. 2 des Grundgesetzes betreffen.
 
-## Zweiter Abschnitt: Bevorzugte berufliche
-Fortbildung und Umschulung
+## Zweiter Abschnitt: Bevorzugte berufliche Fortbildung und Umschulung
 
 ### § 6 — Arbeitslosengeld bei beruflicher Weiterbildung
 
@@ -85,6 +91,8 @@ Verfolgte, die an nach den Vorschriften des Dritten Buches Sozialgesetzbuch für
 
 2. der Kosten der Unterkunft, einschließlich der Heizkosten, in tatsächlicher Höhe.
 
+Bei der Einkommensermittlung bleiben Arbeitsförderungsgeld sowie staatliche Sonderleistungen, die anlässlich besonderer Krisen zu einem bestimmten Zweck gezahlt werden, unberücksichtigt. Für Personen, die eine Lebenspartnerschaft führen oder in eheähnlicher oder lebenspartnerschaftsähnlicher Gemeinschaft leben, gelten die Sätze 1 und 2 entsprechend.
+
 (4) Übersteigt das ermittelte Einkommen die maßgebliche Einkommensgrenze um einen Betrag, der geringer ist als der Betrag der Ausgleichsleistungen nach Absatz 1, erhält der Verfolgte Ausgleichsleistungen in Höhe des Differenzbetrages.
 
 (5) Die Ausgleichsleistungen werden monatlich im voraus, beginnend mit dem auf die Antragstellung folgenden Monat, gezahlt.
@@ -101,8 +109,7 @@ Verfolgte, die an nach den Vorschriften des Dritten Buches Sozialgesetzbuch für
 
 Die Vorschriften dieses Abschnitts ergänzen zugunsten des Verfolgten die allgemein anzuwendenden rentenrechtlichen Vorschriften. Leistungen nach diesem Abschnitt werden auf Antrag erbracht; im Einzelfall können sie auch von Amts wegen erbracht werden.
 
-## Zweiter Unterabschnitt: Renten nach den
-Vorschriften des Sechsten Buches Sozialgesetzbuch
+## Zweiter Unterabschnitt: Renten nach den Vorschriften des Sechsten Buches Sozialgesetzbuch
 
 ### § 11 — Verfolgungszeiten als Pflichtbeitragszeiten
 
@@ -122,8 +129,7 @@ Für Verfolgungszeiten, in denen der Verfolgte eine die Versicherungs- und Beitr
 
 (2) Ist wegen einer Verfolgungsmaßnahme eine Schulausbildung, Fachschulausbildung oder Hochschulausbildung unterbrochen, jedoch später wieder aufgenommen und abgeschlossen oder eine neue Ausbildung begonnen und abgeschlossen worden, sind die Ausbildungszeiten als Anrechnungszeiten bis zum Doppelten der allgemein geltenden Höchstdauer anzuerkennen.
 
-### § 13 — Entgeltpunkte für Verfolgungszeiten als
-Pflichtbeitragszeiten
+### § 13 — Entgeltpunkte für Verfolgungszeiten als Pflichtbeitragszeiten
 
 (1) Zur Ermittlung von Entgeltpunkten für Verfolgungszeiten werden für ein Kalenderjahr als Beitragsbemessungsgrundlage
 
@@ -131,20 +137,37 @@ Pflichtbeitragszeiten
 
 2. für Zeiten nach dem 31. Dezember 1949 die sich aus den Anlagen 13 und 14 zum Sechsten Buch Sozialgesetzbuch ergebenden und um 20 vom Hundert erhöhten Durchschnittsverdienste
 
+berücksichtigt. Für Verfolgungszeiten, in denen ohne die Verfolgung die Fachschul- oder Hochschulausbildung bis zum regelmäßigen Abschluß fortgesetzt worden wäre, werden für jeden Kalendermonat die sich aus der Gesamtleistungsbewertung für Anrechnungszeiten wegen des Besuchs einer Fachschule oder Hochschule ergebenden Entgeltpunkte zugrunde gelegt.
+
 (1a) Für jeden Kalendermonat mit Verfolgungszeit wird der monatliche Durchschnitt aus Entgeltpunkten für vollwertige Pflichtbeiträge auf Grund einer versicherten Beschäftigung oder selbständigen Tätigkeit oder für freiwillige Beiträge im letzten Kalenderjahr oder, wenn dies günstiger ist, in den letzten drei Kalenderjahren vor Beginn der Verfolgung berücksichtigt, wenn diese durchschnittliche Entgeltpunkteposition eine höhere Rente ergibt. Im Fall der Anwendung von Absatz 2 sind jedoch höchstens die sich daraus ergebenden Entgeltpunkte zu berücksichtigen.
 
 (2) Für Verfolgungszeiten in der Zeit vom 1. Januar 1977 bis zum 30. Juni 1990 werden als Beitragsbemessungsgrundlage für ein Kalenderjahr höchstens
 
 1. die um 20 vom Hundert erhöhten Beträge der Anlage 16 zum Sechsten Buch Sozialgesetzbuch berücksichtigt, wenn der Verfolgte in dieser Zeit ein tatsächliches Einkommen von mehr als 600 Mark monatlich erzielt hat und der Freiwilligen Zusatzrentenversicherung (FZR) nicht angehört hat,
 
-2. die Beträge nach Nummer 1 doppelt berücksichtigt, wenn der Verfolgtea)als Arbeiter, Angestellter oder Mitglied einer Produktionsgenossenschaft oder b)in der Zeit nach dem 30. November 1989 als Mitglied der Kollegien der Rechtsanwälte, in eigener Praxis tätiger Arzt, Zahnarzt oder Tierarzt, freiberuflich tätiger Kultur- und Kunstschaffender, Inhaber eines Handwerks- Handwerks- oder Gewerbebetriebes, freiberuflich Tätiger und anderer selbständig Tätiger sowie als deren ständig mitarbeitender Ehegatte als Arbeiter, Angestellter oder Mitglied einer Produktionsgenossenschaft oder in der Zeit nach dem 30. November 1989 als Mitglied der Kollegien der Rechtsanwälte, in eigener Praxis tätiger Arzt, Zahnarzt oder Tierarzt, freiberuflich tätiger Kultur- und Kunstschaffender, Inhaber eines Handwerks- Handwerks- oder Gewerbebetriebes, freiberuflich Tätiger und anderer selbständig Tätiger sowie als deren ständig mitarbeitender Ehegatte ein tatsächliches Einkommen von mehr als 1.200 Mark monatlich erzielt hat und sich nicht für eine Beitragszahlung zur FZR für das Einkommen über 1.200 Mark monatlich erklärt hat.
+2. die Beträge nach Nummer 1 doppelt berücksichtigt, wenn der Verfolgte
+
+a) als Arbeiter, Angestellter oder Mitglied einer Produktionsgenossenschaft oder
+
+b) in der Zeit nach dem 30. November 1989 als Mitglied der Kollegien der Rechtsanwälte, in eigener Praxis tätiger Arzt, Zahnarzt oder Tierarzt, freiberuflich tätiger Kultur- und Kunstschaffender, Inhaber eines Handwerks- Handwerks- oder Gewerbebetriebes, freiberuflich Tätiger und anderer selbständig Tätiger sowie als deren ständig mitarbeitender Ehegatte
+
+ein tatsächliches Einkommen von mehr als 1.200 Mark monatlich erzielt hat und sich nicht für eine Beitragszahlung zur FZR für das Einkommen über 1.200 Mark monatlich erklärt hat.
+
+Satz 1 gilt nicht, wenn der Verfolgte zu Beginn der Verfolgung
+
+1. sich in einer Fachschul- oder Hochschulausbildung befunden hat,
+
+2. der FZR angehört hat,
+
+3. sich für eine Beitragszahlung zur FZR für das Einkommen über 1.200 Mark monatlich erklärt hat oder nicht mindestens 24 Kalendermonate die Möglichkeit zur Abgabe der Erklärung gehabt hat oder
+
+4. der FZR nicht angehören konnte oder nicht mindestens 24 Kalendermonate die Möglichkeit des Beitritts zur FZR gehabt hat.
 
 (3) Absatz 2 ist für Verfolgte, die während Zeiten der Verfolgung einem Zusatz- oder Sonderversorgungssystem (Anlagen 1 und 2 zum Anspruchs- und Anwartschaftsüberführungsgesetz) angehört haben oder wegen einer Verfolgungsmaßnahme aus einem Zusatz- oder Sonderversorgungssystem ausgeschieden sind, nicht anzuwenden. Auf die nach Absatz 1 ermittelten oder sich aus Absatz 1a ergebenden, durch die Werte der Anlage 10 zum Sechsten Buch Sozialgesetzbuch geteilten Beitragsbemessungsgrundlagen sind die Vorschriften des Anspruchs- und Anwartschaftsüberführungsgesetzes anzuwenden.
 
 (4) Für jeden Teilzeitraum wird der entsprechende Anteil der Werte nach den Absätzen 1 bis 3 zugrunde gelegt.
 
-## Dritter Unterabschnitt: Renten nach
-den Vorschriften des Beitrittsgebiets
+## Dritter Unterabschnitt: Renten nach den Vorschriften des Beitrittsgebiets
 
 ### § 14 — Verfolgungszeiten als rentenrechtliche Zeiten
 
@@ -153,6 +176,8 @@ den Vorschriften des Beitrittsgebiets
 1. Zeiten einer versicherungspflichtigen Tätigkeit und
 
 2. Beitragszeiten zur FZR,
+
+soweit sie nicht nach den allgemein anzuwendenden Vorschriften Zeiten einer versicherungspflichtigen Tätigkeit oder Beitragszeiten zur FZR sind.
 
 (2) Verfolgungszeiten werden
 
@@ -165,6 +190,8 @@ den Vorschriften des Beitrittsgebiets
 4. Zeiten der Beschäftigung bei der Deutschen Reichsbahn nach der Eisenbahner-Verordnung vom 28. März 1973 (GBl. I Nr. 25 S. 217) und der Versorgungsordnung der Deutschen Reichsbahn oder
 
 5. Zeiten der Beschäftigung in Einrichtungen nach der Anordnung über die Berechnung von Renten der Sozialversicherung für bestimmte Gruppen von Werktätigen vom 12. April 1976
+
+zugeordnet, wenn zu Beginn der Verfolgung eine Beschäftigung oder selbständige Tätigkeit im Sinne der Nummern 1 bis 5 ausgeübt worden ist.
 
 ### § 15 — Durchschnittseinkommen für Verfolgungszeiten
 
@@ -236,7 +263,13 @@ Der Antrag soll enthalten
 
 5. Angaben über eine wegen Verfolgungsmaßnahmen nicht abgeschlossene Fach- oder Hochschulausbildung oder sonstige berufsbezogene Ausbildung sowie die voraussichtliche Dauer dieser Ausbildung bis zum regelmäßigen Abschluß,
 
-6. Angaben über die Beschäftigung oder selbständige Tätigkeit, die ohne die Verfolgung ausgeübt worden wäre, einschließlich Angaben über diea)Leistungsgruppe nach den Anlagen 1 bis 16 des Fremdrentengesetzes für Verfolgungszeiten vor dem 1. Januar 1950,b)Qualifikationsgruppe nach Anlage 13 und den Bereich nach Anlage 14 zum Sechsten Buch Sozialgesetzbuch für Verfolgungszeiten nach dem 31. Dezember 1949,c)tatsächliche oder ohne die Verfolgung gegebene Zugehörigkeit zu einem zu benennenden Zusatz- oder Sonderversorgungssystem und die jeweilige Tätigkeit oder Funktion, Leistungsgruppe nach den Anlagen 1 bis 16 des Fremdrentengesetzes für Verfolgungszeiten vor dem 1. Januar 1950, Qualifikationsgruppe nach Anlage 13 und den Bereich nach Anlage 14 zum Sechsten Buch Sozialgesetzbuch für Verfolgungszeiten nach dem 31. Dezember 1949, tatsächliche oder ohne die Verfolgung gegebene Zugehörigkeit zu einem zu benennenden Zusatz- oder Sonderversorgungssystem und die jeweilige Tätigkeit oder Funktion,
+6. Angaben über die Beschäftigung oder selbständige Tätigkeit, die ohne die Verfolgung ausgeübt worden wäre, einschließlich Angaben über die
+
+a) Leistungsgruppe nach den Anlagen 1 bis 16 des Fremdrentengesetzes für Verfolgungszeiten vor dem 1. Januar 1950,
+
+b) Qualifikationsgruppe nach Anlage 13 und den Bereich nach Anlage 14 zum Sechsten Buch Sozialgesetzbuch für Verfolgungszeiten nach dem 31. Dezember 1949,
+
+c) tatsächliche oder ohne die Verfolgung gegebene Zugehörigkeit zu einem zu benennenden Zusatz- oder Sonderversorgungssystem und die jeweilige Tätigkeit oder Funktion,
 
 7. Angaben über eine Beschäftigung oder selbständige Tätigkeit zu Beginn der Verfolgung in einem der in § 14 Abs. 2 genannten Bereiche oder im Bereich der knappschaftlichen Rentenversicherung.
 
@@ -247,6 +280,8 @@ Der Antrag soll enthalten
 2. die Bestätigung, daß Ausschließungsgründe nach § 4 nicht vorliegen,
 
 3. Zeitraum einer zu Unrecht erlittenen Freiheitsentziehung (§ 1 Abs. 2) und Dauer der verfolgungsbedingten Unterbrechung der Ausbildung vor dem 3. Oktober 1990.
+
+Soweit die Bescheinigung nicht zur Vorlage bei den für die Ausführung des § 60 des Bundesausbildungsförderungsgesetzes zuständigen Behörden benötigt wird, sind nur die Angaben zu den Nummern 1 und 2 erforderlich.
 
 (2a) Die Bescheinigung hat in den Fällen des § 11a die folgenden Angaben zu enthalten:
 
@@ -262,8 +297,7 @@ Der Antrag soll enthalten
 
 ### § 23 — (weggefallen)
 
-### § 24 — Zuständigkeit für Leistungen nach dem Zweiten
-und Dritten Abschnitt
+### § 24 — Zuständigkeit für Leistungen nach dem Zweiten und Dritten Abschnitt
 
 (1) Leistungen nach dem Zweiten Abschnitt werden von der Bundesagentur für Arbeit als einem für diese Aufgabe entliehenen Organ des Landes, in dem der Betroffene seinen Wohnsitz hat, gewährt.
 

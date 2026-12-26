@@ -2,11 +2,148 @@
 
 **Abkürzung:** PStG
 **Ausfertigungsdatum:** 2007-02-19
-**Stand:** Zuletzt geändert durch Art. 4 G v. 24.6.2024 I Nr. 212
+**Stand:** Zuletzt geändert durch Art. 8 G v. 8.12.2026 I Nr. 372
 
 ---
 
 ### Inhaltsübersicht
+
+| Kapitel 1 |  |
+| --- | --- |
+| Allgemeine Bestimmungen |  |
+| § 1 | Personenstand, Aufgaben des Standesamts |
+| § 2 | Standesbeamte |
+| Kapitel 2 |  |
+| Führung der Personenstandsregister |  |
+| § 3 | Personenstandsregister |
+| § 4 | Sicherungsregister |
+| § 5 | Fortführung der Personenstandsregister |
+| § 6 | Aktenführung |
+| § 7 | Aufbewahrung |
+| § 8 | Verlust eines Personenstandsregisters |
+| § 9 | Beurkundungsgrundlagen |
+| § 10 | Auskunfts- und Nachweispflicht |
+| Kapitel 3 |  |
+| Eheschließung |  |
+|  | Abschnitt 1 |
+|  | Zuständigkeit, Anmeldung und Eheschließung |
+| § 11 | Zuständigkeit und Standesamtsvorbehalt |
+| § 12 | Anmeldung der Eheschließung |
+| § 12a | Anmeldung der erneuten Eheschließung nach § 1305 Absatz 2 des Bürgerlichen Gesetzbuchs |
+| § 13 | Prüfung der Ehevoraussetzungen |
+| § 14 | Eheschließung |
+| § 15 | Eintragung in das Eheregister |
+|  | Abschnitt 2 |
+|  | Fortführung des Eheregisters |
+| § 16 | Fortführung |
+| Kapitel 4 |  |
+| Lebenspartnerschaft |  |
+| § 17 | Fortführung des Lebenspartnerschaftsregisters |
+| Kapitel 5 |  |
+| Geburt |  |
+|  | Abschnitt 1 |
+|  | Anzeige und Beurkundung |
+| § 18 | Anzeige |
+| § 19 | Anzeige durch Personen |
+| § 20 | Anzeige durch Einrichtungen |
+| § 21 | Eintragung in das Geburtenregister |
+|  | Abschnitt 2 |
+|  | Besonderheiten |
+| § 22 | Fehlende Angaben |
+| § 23 | Zwillings- oder Mehrgeburten |
+| § 24 | Findelkind |
+| § 25 | Person mit ungewissem Personenstand |
+| § 26 | Nachträgliche Ermittlung des Personenstandes |
+|  | Abschnitt 3 |
+|  | Fortführung des Geburtenregisters |
+| § 27 | Feststellung und Änderung des Personenstandes, sonstige Fortführung |
+| Kapitel 6 |  |
+| Sterbefall |  |
+|  | Abschnitt 1 |
+|  | Anzeige und Beurkundung |
+| § 28 | Anzeige |
+| § 29 | Anzeige durch Personen |
+| § 30 | Anzeige durch Einrichtungen und Behörden |
+| § 31 | Eintragung in das Sterberegister |
+|  | Abschnitt 2 |
+|  | Fortführung des Sterberegisters; Todeserklärungen |
+| § 32 | Fortführung |
+| § 33 | Todeserklärungen |
+| Kapitel 7 |  |
+| Besondere Beurkundungen |  |
+|  | Abschnitt 1 |
+|  | Beurkundungen mit Auslandsbezug; besondere Beurkundungsfälle |
+| § 34 | Eheschließungen im Ausland oder vor ermächtigten Personen im Inland |
+| § 35 | Begründung von Lebenspartnerschaften im Ausland |
+| § 36 | Geburten und Sterbefälle im Ausland |
+| § 37 | Geburten und Sterbefälle auf Seeschiffen |
+| § 38 | Sterbefälle in ehemaligen Konzentrationslagern |
+| § 39 | Ehefähigkeitszeugnis |
+| § 40 | Zweifel über örtliche Zuständigkeit für Beurkundung |
+|  | Abschnitt 2 |
+|  | Familienrechtliche Beurkundungen |
+| § 41 | Erklärungen zur Namensführung von Ehegatten |
+| § 42 | (weggefallen) |
+| § 43 | Erklärungen zur Namensangleichung |
+| § 44 | Erklärungen zur Anerkennung der Vaterschaft und der Mutterschaft |
+| § 44a | Nachweise nach einer Anerkennung trotz bestehender Vaterschaft |
+| § 44b | Feststellung der Abstammung in Fällen eines Aufenthaltsrechtsgefälles |
+| § 45 | Erklärungen zur Namensführung des Kindes |
+| § 45a | Erklärung zur Reihenfolge der Vornamen |
+| § 45b | Erklärungen nach dem Gesetz über die Selbstbestimmung in Bezug auf den Geschlechtseintrag |
+| Kapitel 8 |  |
+| Berichtigungen und gerichtliches Verfahren |  |
+|  | Abschnitt 1 |
+|  | Berichtigungen ohne Mitwirkung des Gerichts |
+| § 46 | Änderung einer Anzeige |
+| § 47 | Berichtigung nach Abschluss der Beurkundung |
+|  | Abschnitt 2 |
+|  | Gerichtliches Verfahren |
+| § 48 | Berichtigung auf Anordnung des Gerichts |
+| § 49 | Anweisung durch das Gericht |
+| § 50 | Sachliche und örtliche Zuständigkeit der Gerichte |
+| § 51 | Gerichtliches Verfahren |
+| § 52 | Öffentliche Bekanntmachung der Entscheidung |
+| § 53 | Wirksamwerden gerichtlicher Entscheidungen; Beschwerde |
+| Kapitel 9 |  |
+| Beweiskraft und Benutzung der Personenstandsregister |  |
+|  | Abschnitt 1 |
+|  | Beweiskraft; Personenstandsurkunden |
+| § 54 | Beweiskraft der Personenstandsregister und -urkunden |
+| § 55 | Personenstandsurkunden |
+| § 56 | Allgemeine Vorschriften für die Ausstellung von Personenstandsurkunden |
+| § 57 | Eheurkunde |
+| § 58 | Lebenspartnerschaftsurkunde |
+| § 59 | Geburtsurkunde |
+| § 60 | Sterbeurkunde |
+|  | Abschnitt 2 |
+|  | Benutzung der Personenstandsregister |
+| § 61 | Allgemeine Vorschriften für die Benutzung |
+| § 62 | Urkundenerteilung, Auskunft, Einsicht |
+| § 63 | Benutzung in besonderen Fällen |
+| § 64 | Sperrvermerke |
+| § 65 | Benutzung durch Behörden und Gerichte |
+| § 66 | Benutzung für wissenschaftliche Zwecke |
+| § 67 | Zentrale Register |
+| § 68 | Datenaustausch zwischen Standesämtern, Behörden und Gerichten |
+| § 68a | Rechte der betroffenen Person |
+| Kapitel 10 |  |
+| Zwangsmittel, Bußgeldvorschriften, Besonderheiten |  |
+| § 69 | Erzwingung von Anzeigen |
+| § 70 | Bußgeldvorschriften |
+| § 71 | Personenstandsbücher aus Grenzgebieten |
+| § 72 | (weggefallen) |
+| Kapitel 11 |  |
+| Verordnungsermächtigungen |  |
+| § 73 | Ermächtigungen zum Erlass von Rechtsverordnungen |
+| § 74 | Rechtsverordnungen der Landesregierungen |
+| Kapitel 12 |  |
+| Übergangsvorschriften |  |
+| § 75 | Übergangsbeurkundung |
+| § 76 | Fortführung, Benutzung und Aufbewahrung der Altregister |
+| § 77 | Fortführung, Aufbewahrung und Benutzung der Familienbücher |
+| § 78 | Übergangsregelung |
+| § 79 | Altfallregelung |
 
 ## Kapitel 1: Allgemeine Bestimmungen
 
@@ -42,6 +179,8 @@
 
 4. ein Sterberegister (§ 31).
 
+Die Registereinträge bestehen aus einem urkundlichen Teil (Haupteintrag und Folgebeurkundungen) und einem Hinweisteil.
+
 (2) Die Personenstandsregister werden elektronisch geführt. Die Beurkundungen in den Personenstandsregistern sind jährlich fortlaufend zu nummerieren und mit der Angabe des Familiennamens des zugriffsberechtigten Standesbeamten abzuschließen. Die Identität der Person, die die Eintragung vornimmt, muss jederzeit erkennbar sein. Das Programm muss eine automatisierte Suche anhand der in die Personenstandsregister aufzunehmenden Angaben zulassen; die Register müssen jederzeit nach Jahreseinträgen ausgewertet werden können.
 
 (3) Den Registereinträgen werden als funktionale Ordnungsmerkmale außerhalb des urkundlichen Teils und des Hinweisteils
@@ -51,6 +190,8 @@
 2. die Sperrvermerke nach § 64 und
 
 3. die Identifikationsnummern nach dem Identifikationsnummerngesetz für die beurkundeten Personen
+
+zugeordnet.
 
 ### § 4 — Sicherungsregister
 
@@ -110,7 +251,7 @@ Dokumente, die einzelne Beurkundungen in den Personenstandsregistern betreffen, 
 
 (2) Auskunftspflichtig unter den Voraussetzungen des Absatzes 1 sind weitere Personen, die Angaben zu Tatsachen machen können, die für Beurkundungen in den Personenstandsregistern benötigt werden.
 
-(3) Werden dem Standesamt mit einer qualifizierten elektronischen Signatur oder einem qualifizierten elektronischen Siegel versehene elektronische Dokumente übermittelt, so ist die Gültigkeit der Signatur oder des Siegels unter Berücksichtigung des aktuellen Standes der Technik zu prüfen und zu dokumentieren sowie der Beweiswert im Bedarfsfall gemäß § 15 des Vertrauensdienstegesetzes vom 18. Juli 2017 (BGBl. I S. 2745) sicherzustellen.
+(3) Werden dem Standesamt mit einer qualifizierten elektronischen Signatur oder einem qualifizierten elektronischen Siegel versehene elektronische Dokumente übermittelt, so ist die Gültigkeit der Signatur oder des Siegels unter Berücksichtigung des aktuellen Standes der Technik zu prüfen und zu dokumentieren sowie der Beweiswert im Bedarfsfall gemäß § 13 des Vertrauensdienstegesetzes sicherzustellen.
 
 (4) Eine Auskunfts- und Nachweispflicht besteht nicht bei einer vertraulichen Geburt nach § 25 Absatz 1 des Schwangerschaftskonfliktgesetzes.
 
@@ -210,6 +351,8 @@ Dokumente, die einzelne Beurkundungen in den Personenstandsregistern betreffen, 
 
 7. Berichtigungen.
 
+Auf die Wiederverheiratung oder die Begründung einer Lebenspartnerschaft wird hingewiesen.
+
 (2) Der Eheeintrag wird nicht mehr fortgeführt, wenn nach Absatz 1 Nummer 4 eine Folgebeurkundung über das Nichtbestehen der Ehe eingetragen worden ist. Wurde zum Eheeintrag eine Folgebeurkundung über die Auflösung der Ehe oder die Todeserklärung oder die gerichtliche Feststellung der Todeszeit eines Ehegatten nach Absatz 1 Nummer 1 bis 3 aufgenommen, ist eine weitere Folgebeurkundung nur über die Änderung des Namens, Berichtigungen sowie in den Fällen des Absatzes 1 Nummer 2 über die Aufhebung eines Beschlusses und die Auflösung der Ehe durch Eheschließung des anderen Ehegatten einzutragen. Die Änderung der Vornamen oder des Geschlechts ist nicht einzutragen, wenn die Änderung nach § 2 Absatz 3 des Gesetzes über die Selbstbestimmung in Bezug auf den Geschlechtseintrag, durch Erklärung nach § 45b oder in einem Adoptionsverfahren erfolgt ist. Für einen Ehegatten, der wieder geheiratet oder eine Lebenspartnerschaft begründet hat, ist nur eine Folgebeurkundung über Berichtigungen nach Absatz 1 Nummer 7 einzutragen.
 
 ## Kapitel 4: Lebenspartnerschaft
@@ -236,6 +379,8 @@ Für die Fortführung des Lebenspartnerschaftsregisters gilt § 16 entsprechend.
 
 2. von den in § 20 Satz 1 und 2 genannten Einrichtungen schriftlich.
 
+Ist ein Kind tot geboren, so muss die Anzeige spätestens am dritten auf die Geburt folgenden Werktag erstattet werden. In den Fällen des Satzes 1 Nummer 1 haben die anzeigenden Personen die Geburt des Kindes glaubhaft zu machen.
+
 (2) Bei einer vertraulichen Geburt nach § 25 Absatz 1 des Schwangerschaftskonfliktgesetzes sind in der Anzeige auch das Pseudonym der Mutter und die für das Kind gewünschten Vornamen anzugeben.
 
 ### § 19 — Anzeige durch Personen
@@ -245,6 +390,8 @@ Zur Anzeige sind verpflichtet
 1. jeder Elternteil des Kindes, wenn er sorgeberechtigt ist,
 
 2. jede andere Person, die bei der Geburt zugegen war oder von der Geburt aus eigenem Wissen unterrichtet ist.
+
+Eine Anzeigepflicht nach Nummer 2 besteht nur, wenn die sorgeberechtigten Eltern an der Anzeige gehindert oder unbekannten Aufenthalts sind.
 
 ### § 20 — Anzeige durch Einrichtungen
 
@@ -348,6 +495,8 @@ Der Tod eines Menschen muss dem Standesamt, in dessen Zuständigkeitsbereich er 
 
 2. von den in § 30 Abs. 1 genannten Einrichtungen schriftlich
 
+spätestens am dritten auf den Tod folgenden Werktag angezeigt werden.
+
 ### § 29 — Anzeige durch Personen
 
 Zur Anzeige sind verpflichtet
@@ -357,6 +506,8 @@ Zur Anzeige sind verpflichtet
 2. die Person, in deren Wohnung sich der Sterbefall ereignet hat,
 
 3. jede andere Person, die bei dem Tod zugegen war oder von dem Sterbefall aus eigenem Wissen unterrichtet ist.
+
+Eine Anzeigepflicht besteht nur, wenn eine in der Reihenfolge früher genannte Person nicht vorhanden oder an der Anzeige gehindert ist.
 
 ### § 30 — Anzeige durch Einrichtungen und Behörden
 
@@ -386,8 +537,7 @@ Zur Anzeige sind verpflichtet
 
 3. bei Verstorbenen, die eine Lebenspartnerschaft führten, auf die Begründung der Lebenspartnerschaft.
 
-## Abschnitt 2: Fortführung des Sterberegisters;
-Todeserklärungen
+## Abschnitt 2: Fortführung des Sterberegisters; Todeserklärungen
 
 ### § 32 — Fortführung
 
@@ -397,8 +547,7 @@ Zum Sterbeeintrag werden Folgebeurkundungen über Berichtigungen aufgenommen. Au
 
 Ausfertigungen der Beschlüsse über Todeserklärungen und gerichtliche Feststellungen der Todeszeit werden von dem Standesamt I in Berlin in einer Sammlung dauernd aufbewahrt.
 
-## Abschnitt 1: Beurkundungen mit Auslandsbezug; besondere
-Beurkundungsfälle
+## Abschnitt 1: Beurkundungen mit Auslandsbezug; besondere Beurkundungsfälle
 
 ### § 34 — Eheschließungen im Ausland oder vor ermächtigten Personen im Inland
 
@@ -482,7 +631,13 @@ Beurkundungsfälle
 
 2. Erklärung, durch die ein Ehegatte seinen Geburtsnamen oder den zur Zeit der Erklärung über die Bestimmung des Ehenamens geführten Familiennamen dem Ehenamen voranstellt oder anfügt oder durch die er diese Erklärung widerruft,
 
-3. Erklärung, durch die ein verwitweter oder geschiedener Ehegatte a)seinen Geburtsnamen wieder annimmt,b)den bis zur Bestimmung des Ehenamens geführten Namen wieder annimmt oderc)dem Ehenamen seinen Geburtsnamen oder den bis zur Erklärung über die Bestimmung des Ehenamens geführten Namen voranstellt oder anfügt oder diese Erklärung widerruft, seinen Geburtsnamen wieder annimmt, den bis zur Bestimmung des Ehenamens geführten Namen wieder annimmt oder dem Ehenamen seinen Geburtsnamen oder den bis zur Erklärung über die Bestimmung des Ehenamens geführten Namen voranstellt oder anfügt oder diese Erklärung widerruft,
+3. Erklärung, durch die ein verwitweter oder geschiedener Ehegatte
+
+a) seinen Geburtsnamen wieder annimmt,
+
+b) den bis zur Bestimmung des Ehenamens geführten Namen wieder annimmt oder
+
+c) dem Ehenamen seinen Geburtsnamen oder den bis zur Erklärung über die Bestimmung des Ehenamens geführten Namen voranstellt oder anfügt oder diese Erklärung widerruft,
 
 4. Erklärung, durch die Ehegatten nach der Eheschließung ihren künftig zu führenden Namen gemäß Artikel 10 Absatz 2 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche wählen,
 
@@ -506,11 +661,37 @@ Beurkundungsfälle
 
 (2) Die Erklärung, durch welche die Mutterschaft zu einem Kind anerkannt wird, und die etwa erforderliche Zustimmungserklärung des gesetzlichen Vertreters der Mutter können auch von den Standesbeamten beurkundet werden.
 
-(3) Dem Standesamt, das den Geburtseintrag des Kindes führt, ist eine beglaubigte Abschrift der Erklärungen zu übersenden. Ist die Geburt des Kindes nicht im Inland beurkundet, so ist die beglaubigte Abschrift dem Standesamt I in Berlin zu übersenden.
+(3) Dem Standesamt, das den Geburtseintrag des Kindes führt, ist vorbehaltlich des § 46 Absatz 2 Satz 2 der Personenstandsverordnung eine beglaubigte Abschrift der Erklärungen sowie eine vorliegende Entscheidung über die Zustimmung der Ausländerbehörde zur Anerkennung der Vaterschaft gemäß § 85a des Aufenthaltsgesetzes zu übermitteln. Ist die Geburt des Kindes nicht im Inland beurkundet, so ist die Abschrift nach Satz 1 dem Standesamt I in Berlin zu übersenden, über eine Entscheidung zur Zustimmung der Ausländerbehörde nach Satz 1 wird das Standesamt I in Berlin benachrichtigt. Das Standesamt I in Berlin führt ein Verzeichnis der nach den Sätzen 1 und 2 eingegangenen Entscheidungen.
+
+(4) Sind der Anerkennende oder die Mutter nicht deutsche Staatsangehörige und wird das Standesamt nicht zugleich um Eintragung der Vaterschaft im Geburtseintrag des Kindes ersucht, so hat das Standesamt bei der Beurkundung den Anerkennenden und die Mutter
+
+1. darauf hinzuweisen, dass die Wirksamkeit der Anerkennung der Vaterschaft und der Zustimmung der Mutter nach § 1598 des Bürgerlichen Gesetzbuchs von der Zustimmung der Ausländerbehörde zur Anerkennung der Vaterschaft abhängen kann, und
+
+2. an die zuständige Ausländerbehörde zu verweisen.
 
 ### § 44a — Nachweise nach einer Anerkennung trotz bestehender Vaterschaft
 
 Zur Prüfung der leiblichen Abstammung des Kindes von dem anerkennenden Mann nach § 1595a Absatz 1 des Bürgerlichen Gesetzbuchs verlangt das Standesamt die Vorlage des Ergebnisses einer genetischen Abstammungsuntersuchung nach § 17 des Gendiagnostikgesetzes, dem zufolge der anerkennende Mann der leibliche Vater des Kindes ist.
+
+### § 44b — Feststellung der Abstammung in Fällen eines Aufenthaltsrechtsgefälles
+
+(1) Zur Prüfung der Wirksamkeit einer Anerkennung der Vaterschaft in den Fällen des § 1598 Absatz 1 Satz 2 des Bürgerlichen Gesetzbuchs verlangt das Standesamt die Vorlage der Zustimmungserklärung der für die Beteiligten zuständigen Ausländerbehörde.
+
+(2) Absatz 1 gilt nicht, wenn
+
+1. der Anerkennende oder die Mutter dem Standesamt durch Vorlage des Ergebnisses einer genetischen Untersuchung zur Klärung des Abstammung nach § 17 des Gendiagnostikgesetzes nachweisen, dass der Anerkennende der leibliche Vater des Kindes oder eines anderen Kindes der Mutter ist, oder
+
+2. das Standesamt feststellt, dass
+
+a) in einem deutschen Geburtenregister Anerkennender und Mutter als die Eltern eines anderen Kindes eingetragen sind und es keine Anhaltspunkte für eine unmittelbar bevorstehende Berichtigung des Geburtenregisters gibt,
+
+b) im Zeitpunkt der öffentlichen Beurkundung der Anerkennungserklärung in einem deutschen Eheregister die Ehe zwischen dem Anerkennenden und der Mutter eingetragen ist, oder
+
+c) im Zeitpunkt der öffentlichen Beurkundung der Anerkennungserklärung der Anerkennende und die Mutter seit mindestens 14 Monaten in einem deutschen Melderegister mit gemeinsamem Hauptwohnsitz geführt werden und sie über das Zusammenleben seit mindestens 14 Monaten in einem gemeinsamen Haushalt in einer Wohnung eine Erklärung an Eides statt abgegeben haben.
+
+(3) Liegt die Zustimmungserklärung der Ausländerbehörde nicht vor und machen die Beteiligten gleichwohl die Wirksamkeit der Anerkennung der Vaterschaft geltend, haben die Beteiligten gegenüber dem Standesamt die Antragstellung nach § 85c Absatz 1 des Aufenthaltsgesetzes unter Benennung der Ausländerbehörde und des Zeitpunkts der Antragstellung glaubhaft zu machen. Genügen die bisherigen Darlegungen und Nachweise nicht zur Glaubhaftmachung der in Satz 1 benannten Tatsachen, weist das Standesamt die Beteiligten darauf und auf die Möglichkeit einer Erklärung an Eides statt hin. Das Standesamt unterrichtet die Ausländerbehörde über die Geltendmachung nach Satz 1 und die glaubhaft gemachten Umstände, sobald die Frist nach § 85c Absatz 3 Satz 1 des Aufenthaltsgesetzes nach den glaubhaft gemachten Umständen verstrichen ist. Die Eintragung ist vorzunehmen, wenn die Ausländerbehörde nicht innerhalb einer Frist von einem Monat nach Eingang der Unterrichtung nach Satz 4 das Standesamt darüber informiert, dass kein Antrag auf Erteilung einer Zustimmung gestellt wurde, die Zustimmungsfiktion nach § 85c Absatz 3 des Aufenthaltsgesetzes noch nicht eingetreten ist oder die Erteilung der Zustimmung abgelehnt wurde.
+
+(4) Zur Abnahme einer Erklärung an Eides statt nach Absatz 2 Nummer 2 Buchstabe c und nach Absatz 3 Satz 2 ist das Standesamt die zuständige Behörde im Sinne des § 156 des Strafgesetzbuchs.
 
 ### § 45 — Erklärungen zur Namensführung des Kindes
 
@@ -537,6 +718,8 @@ Zur Prüfung der leiblichen Abstammung des Kindes von dem anerkennenden Mann nac
 10. Erklärung, durch die ein Elternteil nach der Beurkundung der Geburt den Geburtsnamen des Kindes dem Geschlecht des Kindes anpasst, durch die das volljährige Kind seinen Geburtsnamen seinem Geschlecht anpasst oder durch die eine solche Erklärung widerrufen wird,
 
 11. Erklärung, durch die eine volljährige Person ihren Geburtsnamen neu bestimmt.
+
+Satz 1 gilt auch für die etwa erforderliche Einwilligung eines Elternteils oder des Kindes oder Zustimmung des gesetzlichen Vertreters zu einer der in Satz 1 genannten Erklärungen.
 
 (2) Zur Entgegennahme der Erklärungen ist das Standesamt zuständig, das das Geburtenregister, in dem die Geburt des Kindes beurkundet ist, führt. Ist die Geburt des Kindes nicht in einem deutschen Geburtenregister beurkundet, so ist das Standesamt zuständig, in dessen Zuständigkeitsbereich das Kind oder ein Elternteil seinen Wohnsitz hat oder zuletzt hatte oder seinen gewöhnlichen Aufenthalt hat. Ergibt sich danach keine Zuständigkeit, so ist das Standesamt I in Berlin zuständig. Das Standesamt I in Berlin führt ein Verzeichnis der nach den Sätzen 2 und 3 entgegengenommenen Erklärungen.
 
@@ -577,6 +760,14 @@ Sind in der schriftlichen Anzeige einer Geburt oder eines Sterbefalls Angaben un
 4. in allen Personenstandsregistern die Registrierungsdaten eines Personenstandseintrags,
 
 5. in allen Personenstandsregistern die Elementbezeichnungen und Leittextangaben.
+
+Ferner können sonstige unrichtige oder unvollständige Eintragungen berichtigt werden, wenn der richtige oder vollständige Sachverhalt festgestellt wird durch
+
+1. Personenstandsurkunden,
+
+2. Dokumente des Heimatstaates, die zum Grenzübertritt berechtigen, soweit dadurch ein erläuternder Zusatz zur Identität oder zur Namensführung im Personenstandsregister gestrichen werden soll.
+
+Eintragungen auf Grund einer Anerkennung, die nach § 1594 Absatz 5 Satz 1 des Bürgerlichen Gesetzbuchs nicht wirksam war, sind zu berichtigen, wenn die Vaterschaft des anderen Mannes durch Gerichtsbeschluss festgestellt wird.
 
 (2) Gehen dem Standesamt berichtigende Mitteilungen oder Anzeigen zu, so sind außerdem zu berichtigen
 
@@ -656,6 +847,8 @@ Sind in der schriftlichen Anzeige einer Geburt oder eines Sterbefalls Angaben un
 
 6. aus der Sammlung der Beschlüsse über Todeserklärungen beglaubigte Abschriften oder beglaubigte Ausdrucke der elektronisch gespeicherten gerichtlichen Entscheidungen.
 
+Darüber hinaus stellt das Standesamt aus allen elektronisch geführten Personenstandsregistern Personenstandsbescheinigungen als elektronische Dokumente mit den Daten einer entsprechenden Geburts-, Ehe-, Lebenspartnerschafts- oder Sterbeurkunde nach Satz 1 Nummer 1 bis 4 aus. Die Vorschriften über Beweiskraft von Personenstandsurkunden sind für elektronische Personenstandsbescheinigungen entsprechend anzuwenden.
+
 (2) Für die Ausstellung der Personenstandsurkunde und elektronischen Personenstandsbescheinigung ist vorbehaltlich des § 67 Absatz 3 das Standesamt zuständig, bei dem der entsprechende Registereintrag geführt wird. Die Personenstandsurkunde kann auch bei einem anderen Standesamt beantragt werden, wenn diesem die hierfür erforderlichen Daten elektronisch übermittelt werden können. Voraussetzung für die elektronische Übermittlung ist, dass das empfangende Standesamt und das den betreffenden Registereintrag führende Standesamt über technische Einrichtungen zur Versendung und zum Empfang elektronischer Daten verfügen und hierfür einen Zugang eröffnet haben.
 
 (3) Nach Ablauf der in § 5 Abs. 5 festgelegten Fristen für die Führung der Personenstandsregister werden keine Personenstandsurkunden und elektronischen Personenstandsbescheinigungen mehr ausgestellt; für die Erteilung von Nachweisen aus diesen Personenstandsregistern sind die archivrechtlichen Vorschriften maßgebend.
@@ -680,6 +873,18 @@ Sind in der schriftlichen Anzeige einer Geburt oder eines Sterbefalls Angaben un
 
 3. Ort und Tag der Eheschließung.
 
+In dem Feld „Weitere Angaben aus dem Register“ sind anzugeben
+
+1. die Auflösung der Ehe,
+
+2. das Nichtbestehen der Ehe,
+
+3. die Nichtigerklärung der Ehe,
+
+4. die Todeserklärung oder gerichtliche Feststellung der Todeszeit eines Ehegatten,
+
+5. die Umwandlung der Lebenspartnerschaft in eine Ehe.
+
 (2) In die Eheurkunde wird außerhalb des Beurkundungstextes ein Hinweis auf die Beurkundung der Geburt der Ehegatten aufgenommen.
 
 (3) Auf Verlangen der Ehegatten werden in die Eheurkunde die vor der Eheschließung geführten Vornamen nicht aufgenommen.
@@ -693,6 +898,16 @@ Sind in der schriftlichen Anzeige einer Geburt oder eines Sterbefalls Angaben un
 2. Ort und Tag der Geburt der Lebenspartner,
 
 3. Ort und Tag der Begründung der Lebenspartnerschaft.
+
+In dem Feld „Weitere Angaben aus dem Register“ sind anzugeben
+
+1. die Auflösung der Lebenspartnerschaft,
+
+2. das Nichtbestehen der Lebenspartnerschaft,
+
+3. die Todeserklärung oder gerichtliche Feststellung der Todeszeit eines Lebenspartners,
+
+4. die Umwandlung der Lebenspartnerschaft in eine Ehe.
 
 (2) In die Lebenspartnerschaftsurkunde wird außerhalb des Beurkundungstextes ein Hinweis auf die Beurkundung der Geburt der Lebenspartner aufgenommen.
 
@@ -750,6 +965,8 @@ In die Sterbeurkunde werden aufgenommen
 
 2. eine Ehe- oder Lebenspartnerschaftsurkunde aus dem Ehe- oder Lebenspartnerschaftseintrag darf nur der betroffenen Person selbst sowie ihrem Ehegatten oder Lebenspartner erteilt werden.
 
+Diese Beschränkungen entfallen mit dem Tod der betroffenen Person; § 13 des Gesetzes über die Selbstbestimmung in Bezug auf den Geschlechtseintrag bleibt unberührt.
+
 (3) Die Absätze 1 und 2 gelten entsprechend für Auskunft aus einem und Einsicht in einen Registereintrag sowie Auskunft aus den und Einsicht in die Sammelakten.
 
 (4) Ist die Anerkennung trotz bestehender Vaterschaft erfolgt, so darf abweichend von § 62 Auskunft aus einem und Einsicht in ein in die Sammelakten aufgenommenes Ergebnis einer genetischen Abstammungsuntersuchung nach § 17 des Gendiagnostikgesetzes nur dem Anerkennenden, der Mutter, dem Kind und dem anderen Mann, dessen Zustimmung nach § 1595a des Bürgerlichen Gesetzbuchs erforderlich ist, erteilt werden.
@@ -779,6 +996,8 @@ In die Sterbeurkunde werden aufgenommen
 2. eine Nutzung anonymisierter Daten zu diesem Zweck nicht möglich oder die Anonymisierung mit einem unverhältnismäßigen Aufwand verbunden ist und
 
 3. das öffentliche Interesse an der Durchführung des Forschungsvorhabens die schutzwürdigen Belange des Betroffenen an dem Ausschluss der Benutzung erheblich überwiegt.
+
+Gleiches gilt für Auskunft aus den und Einsicht in die Sammelakten.
 
 (2) Die Benutzung der Personenstandsregister nach Absatz 1 setzt voraus, dass die empfangende Stelle technische und organisatorische Maßnahmen trifft, die nach den anzuwendenden datenschutzrechtlichen Vorschriften zum Schutz der Daten erforderlich und angemessen sind. Die Benutzung bedarf der Zustimmung der für den Fachbereich des Forschungsvorhabens zuständigen obersten Bundes- oder Landesbehörde oder einer von dieser bestimmten Stelle; die Zuständigkeit der obersten Landesbehörde richtet sich nach dem Sitz der Forschungseinrichtung. Die Zustimmung muss den Empfänger, die Art der Nutzung der Personenstandseinträge, den Kreis der Betroffenen und das Forschungsvorhaben bezeichnen; sie ist dem zuständigen Datenschutzbeauftragten mitzuteilen.
 
@@ -816,6 +1035,8 @@ In die Sterbeurkunde werden aufgenommen
 
 4. ein Registereintrag nach § 47 Absatz 4 Satz 2 stillgelegt worden ist.
 
+Datenübermittlungen und Auskünfte zwischen den Standesämtern sind gebührenfrei.
+
 (3) Die Einrichtung eines automatisierten Abrufverfahrens, das die Übermittlung personenbezogener Daten an andere Stellen als Standesämter ermöglicht, ist nur zulässig, soweit dies durch Bundes- oder Landesrecht unter Festlegung der Datenempfänger, der Art der zu übermittelnden Daten und des Zwecks der Übermittlung bestimmt wird. Absatz 2 gilt entsprechend.
 
 (4) Die Übermittlung von elektronischen Personenstandsbescheinigungen nach § 55 Absatz 1 Satz 2 an öffentliche Stellen anderer Mitgliedstaaten der Europäischen Union ist zulässig, soweit die abrufende Stelle zum Abruf berechtigt ist und dies zur Erfüllung ihrer Aufgaben für eines der Verfahren nach Artikel 14 Absatz 1 der Verordnung (EU) 2018/1724 des Europäischen Parlaments und des Rates vom 2. Oktober 2018 über die Einrichtung eines einheitlichen digitalen Zugangstors zu Informationen, Verfahren, Hilfs- und Problemlösungsdiensten und zur Änderung der Verordnung (EU) Nr. 1024/2012 (ABl. L 295 vom 21.11.2018, S. 1) in der jeweils geltenden Fassung erforderlich ist. Für die Übermittlung sind die sich aus der Verordnung (EU) 2018/1724 ergebenden technischen Anforderungen einzuhalten.
@@ -852,6 +1073,8 @@ Wer auf Grund dieses Gesetzes zu Anzeigen oder zu sonstigen Handlungen verpflich
 
 5. als Träger einer Einrichtung nach § 30 Abs. 1 in Verbindung mit § 20 Satz 1 entgegen § 28 Nr. 2
 
+eine Anzeige nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig erstattet.
+
 (3) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 mit einer Geldbuße bis zu fünftausend Euro und in den übrigen Fällen mit einer Geldbuße bis zu eintausend Euro geahndet werden.
 
 ### § 71 — Personenstandsbücher aus Grenzgebieten
@@ -870,7 +1093,11 @@ Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, im Beneh
 
 2. die Führung, Fortführung, Benutzung und Aufbewahrung der von deutschen Konsularbeamten errichteten Personenstandseinträge,
 
-3. die Anforderungen an elektronische Verfahrena)zur Führung der Personenstandsregister und Sicherungsregister sowie die Aufbewahrung dieser Register einschließlich der Anforderungen an Anlagen und Programme sowie deren Sicherung (§§ 3, 4),b)mittels derer die Identität der Person, die die Eintragung vorgenommen hat, erkennbar ist (§ 3 Abs. 2 Satz 3), zur Führung der Personenstandsregister und Sicherungsregister sowie die Aufbewahrung dieser Register einschließlich der Anforderungen an Anlagen und Programme sowie deren Sicherung (§§ 3, 4), mittels derer die Identität der Person, die die Eintragung vorgenommen hat, erkennbar ist (§ 3 Abs. 2 Satz 3),
+3. die Anforderungen an elektronische Verfahren
+
+a) zur Führung der Personenstandsregister und Sicherungsregister sowie die Aufbewahrung dieser Register einschließlich der Anforderungen an Anlagen und Programme sowie deren Sicherung (§§ 3, 4),
+
+b) mittels derer die Identität der Person, die die Eintragung vorgenommen hat, erkennbar ist (§ 3 Abs. 2 Satz 3),
 
 4. den Aufbau und die Darstellung der elektronischen Register am Bildschirm und die Formulare für die Personenstandsurkunden (§§ 3 bis 5, 55),
 
@@ -963,6 +1190,8 @@ Die zwischen dem 1. Januar 2009 und dem 31. Dezember 2013 in einem Papierregiste
 2. die Ausstellung einer Personenstandsurkunde aus einem der in Nummer 1 genannten Register beantragt wird oder
 
 3. durch eine automatisierte Datenabfrage Daten aus einem papiergebundenen Altregister nach Nummer 1 abgefragt werden.
+
+Im Übrigen sollen sie elektronisch erfasst werden. Eine Nacherfassung im elektronischen Personenstandsregister nach den Sätzen 1 und 2 ist nicht erforderlich, wenn bereits die Hälfte der nach § 5 Absatz 5 für den entsprechenden Personenstandseintrag geltenden Fortführungsfrist abgelaufen ist oder die elektronische Nacherfassung aufgrund der in dem papiergebundenen Registereintrag beurkundeten Daten aus anderen Gründen nicht angezeigt ist.
 
 ### § 77 — Fortführung, Aufbewahrung und Benutzung der Familienbücher
 

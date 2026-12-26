@@ -2,6 +2,7 @@
 
 **Abkürzung:** FinAusglG2019DV 1
 **Ausfertigungsdatum:** 2019-03-18
+**Status:** Seit 2026-06-25 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

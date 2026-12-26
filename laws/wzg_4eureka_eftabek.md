@@ -15,11 +15,15 @@ Auf Grund des § 4 Abs. 2 Nr. 3a des Warenzeichengesetzes in der Fassung der Bek
 
 - der Weltorganisation für geistiges Eigentum in chinesischer Schreibweise (Anlage 3)
 
+von der Eintragung als Warenzeichen ausgeschlossen sind. Das in Anlage 2 wiedergegebene Kennzeichen tritt an die Stelle des in der Anlage zu der Bekanntmachung vom 13. März 1986 (BGBl. I S. 370) wiedergegebenen Kennzeichens.
+
 ### II.
 
 Auf Grund des § 4 Abs. 2 Nr. 3 desselben Gesetzes werden nationale Kennzeichen bekanntgemacht, die
 
 - in Tunesien für die Konformität mit tunesischen Standards
+
+eingeführt sind (Anlage 4).
 
 ### III.
 
@@ -27,10 +31,28 @@ Diese Bekanntmachung ergeht im Anschluß an die Bekanntmachung vom 14. Januar 19
 
 ### Schlußformel
 
+Der Bundesminister der Justiz
+
 ### Anlage 1
+
+Fundstelle: BGBl. I 1992, 1025)
+
+[Abbildung: siehe amtliche Fassung]
 
 ### Anlage 2
 
+Fundstelle: BGBl. I 1992, 1025)
+
+[Abbildung: siehe amtliche Fassung]
+
 ### Anlage 3
 
+Fundstelle: BGBl. I 1992, 1026)
+
+[Abbildung: siehe amtliche Fassung]
+
 ### Anlage 4
+
+Fundstelle: BGBl. I 1992, 1026)
+
+[Abbildung: siehe amtliche Fassung]

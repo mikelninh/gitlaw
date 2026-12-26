@@ -12,6 +12,32 @@ Auf Grund des § 11 Abs. 4, § 31 Abs. 7 Satz 1 und § 37 Abs. 2 Satz 1 des Wert
 
 ### Inhaltsübersicht
 
+| Erster Abschnitt |  |
+| --- | --- |
+|  | Anwendungsbereich |
+| § 1 | Anwendungsbereich |
+| Zweiter Abschnitt |  |
+|  | Inhalt der Angebotsunterlage |
+| § 2 | Ergänzende Angaben der Angebotsunterlage |
+| Dritter Abschnitt |  |
+|  | Gegenleistung bei Übernahmeangeboten und Pflichtangeboten |
+| § 3 | Grundsatz |
+| § 4 | Berücksichtigung von Vorerwerben |
+| § 5 | Berücksichtigung inländischer Börsenkurse |
+| § 6 | Berücksichtigung ausländischer Börsenkurse |
+| § 7 | Bestimmung des Wertes der Gegenleistung |
+| Vierter Abschnitt |  |
+|  | Befreiung von der Verpflichtung zur Veröffentlichung und zur Abgabe eines Angebots |
+| § 8 | Antragstellung |
+| § 9 | Befreiungstatbestände |
+| § 10 | Antragsinhalt |
+| § 11 | Antragsunterlagen |
+| § 12 | Prüfung der Vollständigkeit des Antrags |
+| § 12a | Übergangsvorschriften |
+| Fünfter Abschnitt |  |
+|  | Schlussvorschrift |
+| § 13 | Inkrafttreten |
+
 ## Erster Abschnitt: Anwendungsbereich
 
 ### § 1 — Anwendungsbereich
@@ -26,7 +52,11 @@ Der Bieter hat in seine Angebotsunterlage folgende ergänzende Angaben aufzunehm
 
 1. Name oder Firma und Anschrift oder Sitz der mit dem Bieter und der Zielgesellschaft gemeinsam handelnden Personen und der Personen, deren Stimmrechte aus Aktien der Zielgesellschaft nach § 30 des Wertpapiererwerbs- und Übernahmegesetzes Stimmrechten des Bieters gleichstehen oder ihm zuzurechnen sind, sowie, wenn es sich bei diesen Personen um Gesellschaften handelt, die Rechtsform und das Verhältnis der Gesellschaften zum Bieter und zur Zielgesellschaft;
 
-2. sofern Wertpapiere als Gegenleistung angeboten werden, a)für als Gegenleistung im Rahmen eines Übernahme- oder Pflichtangebots angebotene Wertpapiere Angaben nach der Delegierten Verordnung (EU) 2021/528 der Kommission vom 16. Dezember 2020 zur Ergänzung der Verordnung (EU) 2017/1129 des Europäischen Parlaments und des Rates im Hinblick auf die Mindestinformationen des Dokuments, das der Öffentlichkeit bei einer Ausnahme von der Prospektpflicht im Zusammenhang mit einer Übernahme im Wege eines Tauschangebots, einer Verschmelzung oder einer Spaltung zur Verfügung zu stellen ist (ABl. L 106 vom 26.3.2021, S. 32);b)für als Gegenleistung außerhalb eines Übernahme- oder Pflichtangebots angebotene Wertpapiere Angaben nach Artikel 13 Absatz 1, Artikel 14 Absatz 1 und 2 oder Artikel 15 Absatz 1 der Verordnung (EU) 2017/1129 des Europäischen Parlaments und des Rates vom 14. Juni 2017 über den Prospekt, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel an einem geregelten Markt zu veröffentlichen ist und zur Aufhebung der Richtlinie 2003/71/EG (ABl. L 168 vom 30.6.2017, S. 12), die zuletzt durch die Verordnung (EU) 2021/337 (ABl. L 68 vom 26.2.2021, S. 1) geändert worden ist, in Verbindung mit den jeweiligen Vorgaben der Kapitel II bis IV der Delegierten Verordnung (EU) 2019/980 der Kommission vom 14. März 2019 zur Ergänzung der Verordnung (EU) 2017/1129 des Europäischen Parlaments und des Rates hinsichtlich der Aufmachung, des Inhalts, der Prüfung und der Billigung des Prospekts, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel an einem geregelten Markt zu veröffentlichen ist, und zur Aufhebung der Verordnung (EG) Nr. 809/2004 der Kommission (ABl. L 166 vom 21.6.2019, S. 26), die zuletzt durch die Delegierte Verordnung (EU) 2020/1273 (ABl. L 300 vom 14.9.2020, S. 6) geändert worden ist. für als Gegenleistung im Rahmen eines Übernahme- oder Pflichtangebots angebotene Wertpapiere Angaben nach der Delegierten Verordnung (EU) 2021/528 der Kommission vom 16. Dezember 2020 zur Ergänzung der Verordnung (EU) 2017/1129 des Europäischen Parlaments und des Rates im Hinblick auf die Mindestinformationen des Dokuments, das der Öffentlichkeit bei einer Ausnahme von der Prospektpflicht im Zusammenhang mit einer Übernahme im Wege eines Tauschangebots, einer Verschmelzung oder einer Spaltung zur Verfügung zu stellen ist (ABl. L 106 vom 26.3.2021, S. 32); für als Gegenleistung außerhalb eines Übernahme- oder Pflichtangebots angebotene Wertpapiere Angaben nach Artikel 13 Absatz 1, Artikel 14 Absatz 1 und 2 oder Artikel 15 Absatz 1 der Verordnung (EU) 2017/1129 des Europäischen Parlaments und des Rates vom 14. Juni 2017 über den Prospekt, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel an einem geregelten Markt zu veröffentlichen ist und zur Aufhebung der Richtlinie 2003/71/EG (ABl. L 168 vom 30.6.2017, S. 12), die zuletzt durch die Verordnung (EU) 2021/337 (ABl. L 68 vom 26.2.2021, S. 1) geändert worden ist, in Verbindung mit den jeweiligen Vorgaben der Kapitel II bis IV der Delegierten Verordnung (EU) 2019/980 der Kommission vom 14. März 2019 zur Ergänzung der Verordnung (EU) 2017/1129 des Europäischen Parlaments und des Rates hinsichtlich der Aufmachung, des Inhalts, der Prüfung und der Billigung des Prospekts, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel an einem geregelten Markt zu veröffentlichen ist, und zur Aufhebung der Verordnung (EG) Nr. 809/2004 der Kommission (ABl. L 166 vom 21.6.2019, S. 26), die zuletzt durch die Delegierte Verordnung (EU) 2020/1273 (ABl. L 300 vom 14.9.2020, S. 6) geändert worden ist.
+2. sofern Wertpapiere als Gegenleistung angeboten werden,
+
+a) für als Gegenleistung im Rahmen eines Übernahme- oder Pflichtangebots angebotene Wertpapiere Angaben nach der Delegierten Verordnung (EU) 2021/528 der Kommission vom 16. Dezember 2020 zur Ergänzung der Verordnung (EU) 2017/1129 des Europäischen Parlaments und des Rates im Hinblick auf die Mindestinformationen des Dokuments, das der Öffentlichkeit bei einer Ausnahme von der Prospektpflicht im Zusammenhang mit einer Übernahme im Wege eines Tauschangebots, einer Verschmelzung oder einer Spaltung zur Verfügung zu stellen ist (ABl. L 106 vom 26.3.2021, S. 32);
+
+b) für als Gegenleistung außerhalb eines Übernahme- oder Pflichtangebots angebotene Wertpapiere Angaben nach Artikel 13 Absatz 1, Artikel 14 Absatz 1 und 2 oder Artikel 15 Absatz 1 der Verordnung (EU) 2017/1129 des Europäischen Parlaments und des Rates vom 14. Juni 2017 über den Prospekt, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel an einem geregelten Markt zu veröffentlichen ist und zur Aufhebung der Richtlinie 2003/71/EG (ABl. L 168 vom 30.6.2017, S. 12), die zuletzt durch die Verordnung (EU) 2021/337 (ABl. L 68 vom 26.2.2021, S. 1) geändert worden ist, in Verbindung mit den jeweiligen Vorgaben der Kapitel II bis IV der Delegierten Verordnung (EU) 2019/980 der Kommission vom 14. März 2019 zur Ergänzung der Verordnung (EU) 2017/1129 des Europäischen Parlaments und des Rates hinsichtlich der Aufmachung, des Inhalts, der Prüfung und der Billigung des Prospekts, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel an einem geregelten Markt zu veröffentlichen ist, und zur Aufhebung der Verordnung (EG) Nr. 809/2004 der Kommission (ABl. L 166 vom 21.6.2019, S. 26), die zuletzt durch die Delegierte Verordnung (EU) 2020/1273 (ABl. L 300 vom 14.9.2020, S. 6) geändert worden ist.
 
 2a. Angaben nach § 7 des Vermögensanlagengesetzes in Verbindung mit der Vermögensanlagen-Verkaufsprospektverordnung, sofern Vermögensanlagen im Sinne des § 1 Absatz 2 des Vermögensanlagengesetzes als Gegenleistung angeboten werden; wurde für die Vermögensanlagen innerhalb von zwölf Monaten vor Veröffentlichung der Angebotsunterlage ein Verkaufsprospekt im Inland in deutscher Sprache veröffentlicht, genügt die Angabe, dass ein Verkaufsprospekt veröffentlicht wurde und wo dieser erhältlich ist, sowie die Angabe der seit der Veröffentlichung des Verkaufsprospekts eingetretenen Änderungen;
 
@@ -54,8 +84,9 @@ Der Bieter hat in seine Angebotsunterlage folgende ergänzende Angaben aufzunehm
 
 12. Angaben darüber, welchem Recht die sich aus der Annahme des Angebots ergebenden Verträge zwischen dem Bieter und den Inhabern der Wertpapiere der Zielgesellschaft unterliegen, und die Angabe des Gerichtsstands.
 
-## Dritter Abschnitt: Gegenleistung bei Übernahmeangeboten
-und Pflichtangeboten
+Wurde in den Fällen des Satzes 1 Nummer 2 für die Wertpapiere vor Veröffentlichung der Angebotsunterlage ein Prospekt, auf Grund dessen die Wertpapiere öffentlich angeboten oder zum Handel an einem organisierten Markt zugelassen worden sind, im Inland in deutscher Sprache veröffentlicht und ist für die als Gegenleistung angebotenen Wertpapiere während der gesamten Laufzeit des Angebots ein gültiger Prospekt veröffentlicht, genügt die Angabe, dass ein Prospekt veröffentlicht wurde und wo dieser jeweils erhältlich ist.
+
+## Dritter Abschnitt: Gegenleistung bei Übernahmeangeboten und Pflichtangeboten
 
 ### § 3 — Grundsatz
 
@@ -93,8 +124,7 @@ Die Gegenleistung für die Aktien der Zielgesellschaft muss mindestens dem Wert 
 
 Besteht die vom Bieter angebotene Gegenleistung in Aktien, sind für die Bestimmung des Wertes dieser Aktien die §§ 5 und 6 entsprechend anzuwenden.
 
-## Vierter Abschnitt: Befreiung von der Verpflichtung zur
-Veröffentlichung und zur Abgabe eines Angebots
+## Vierter Abschnitt: Befreiung von der Verpflichtung zur Veröffentlichung und zur Abgabe eines Angebots
 
 ### § 8 — Antragstellung
 
@@ -115,6 +145,14 @@ Die Bundesanstalt kann insbesondere eine Befreiung von den in § 8 Satz 1 genann
 5. auf Grund einer Verringerung der Gesamtzahl der Stimmrechte an der Zielgesellschaft,
 
 6. ohne dass dies vom Bieter beabsichtigt war, soweit die Schwelle des § 29 Abs. 2 des Wertpapiererwerbs- und Übernahmegesetzes nach der Antragstellung unverzüglich wieder unterschritten wird.
+
+Eine Befreiung kann ferner erteilt werden, wenn
+
+1. ein Dritter über einen höheren Anteil an Stimmrechten verfügt, die weder dem Bieter noch mit diesem gemeinsam handelnden Personen gemäß § 30 des Wertpapiererwerbs- und Übernahmegesetzes gleichstehen oder zuzurechnen sind,
+
+2. auf Grund des in den zurückliegenden drei ordentlichen Hauptversammlungen vertretenen stimmberechtigten Kapitals nicht zu erwarten ist, dass der Bieter in der Hauptversammlung der Zielgesellschaft über mehr als 50 Prozent der vertretenen Stimmrechte verfügen wird,
+
+3. auf Grund der Erlangung der Kontrolle über eine Gesellschaft mittelbar die Kontrolle an einer Zielgesellschaft im Sinne des § 2 Abs. 3 des Wertpapiererwerbs- und Übernahmegesetzes erlangt wurde und der Buchwert der Beteiligung der Gesellschaft an der Zielgesellschaft weniger als 20 Prozent des buchmäßigen Aktivvermögens der Gesellschaft beträgt.
 
 ### § 10 — Antragsinhalt
 

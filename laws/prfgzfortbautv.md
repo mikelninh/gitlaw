@@ -26,3 +26,14 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 Der Bundesrat hat zugestimmt.
 
 ### Anlage — (zu § 2)
+
+( Fundstelle: BGBl. I 2007, 2601 )
+
+| Bezeichnung des österreichischen Zeugnisses | Bezeichnung des deutschen Prüfungszeugnisses |  |
+| --- | --- | --- |
+| Jahres- und Abschlusszeugnis oder Abschlussprüfungszeugnis über das Bestehen der Werkmeisterschulen für Berufstätige für | Zeugnis über das Bestehen der Prüfung zum anerkannten Abschluss |  |
+| 1. | Bauwesen | Geprüfter Polier |
+| 2. | Elektrotechnik | Geprüfter Industriemeister/ Geprüfte Industriemeisterin Fachrichtung Elektrotechnik |
+| 3. | Kunststofftechnik | Geprüfter Industriemeister/ Geprüfte Industriemeisterin Fachrichtung Kunststoff und Kautschuk |
+| 4. | Papierindustrie | Geprüfter Industriemeister/ Geprüfte Industriemeisterin Fachrichtung Papiererzeugung |
+| 5. | Technische Chemie und Umwelttechnik | Geprüfter Industriemeister/ Geprüfte Industriemeisterin Fachrichtung Chemie |

@@ -1,5 +1,4 @@
-# Verordnung über einige zur menschlichen Ernährung bestimmte
-Zuckerarten
+# Verordnung über einige zur menschlichen Ernährung bestimmte Zuckerarten
 
 **Abkürzung:** ZuckArtV 2003
 **Ausfertigungsdatum:** 2003-10-23
@@ -33,6 +32,8 @@ Das Bundesministerium für Verbraucherschutz, Ernährung und Landwirtschaft vero
 
 2. der Gehalt an Leitfähigkeitsasche 0,1 Prozent in Gewicht bei Anwendung der in Anlage 2 für dieses Merkmal vorgesehenen Methode
 
+nicht übersteigt.
+
 (4) Enthalten die in Anlage 1 Nr. 7 oder 8 aufgeführten Erzeugnisse mehr als 5 Prozent Fruktose in Gewicht in der Trockenmasse, so sind sie als "Glukose-Fruktose-Sirup", als "Fruktose-Glukose-Sirup", als "getrockneter Glukose-Fruktose-Sirup" oder als "getrockneter Fruktose-Glukose-Sirup" zu bezeichnen, abhängig davon, ob der Glukose- oder Fruktoseanteil überwiegt.
 
 (5) Die in Anlage 1 aufgeführten Erzeugnisse können zusätzlich zu den nach den Absätzen 1 und 4 vorgeschriebenen Bezeichnungen der Lebensmittel andere übliche Bezeichnungen tragen, sofern der Verbraucher dadurch nicht irregeführt wird.
@@ -54,6 +55,8 @@ Gewerbsmäßig dürfen nicht in den Verkehr gebracht werden
 1. Lebensmittel, die mit einer in Anlage 1 aufgeführten Bezeichnung versehen sind, ohne der betreffenden Begriffsbestimmung zu entsprechen,
 
 2. Lebensmittel nach Anlage 1 Nr. 4, 5 oder 6, die nach § 2 Abs. 3 als "weiß" bezeichnet sind, ohne den Anforderungen dieser Bestimmung zu entsprechen.
+
+Im Falle des Satzes 1 Nr. 1 bleibt § 2 Abs. 6 unberührt.
 
 ### § 4 — Analysemethoden
 
@@ -81,8 +84,114 @@ Bis zum 11. Juli 2004 dürfen Erzeugnisse nach den bis zum 31. Oktober 2003 gelt
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage 1 — (zu den §§ 1 bis 4)
+### Anlage 1 — (zu den §§ 1 bis 4) Bezeichnungen und Begriffsbestimmungen
 
-1. Halbweißzucker Gereinigte und kristallisierte Saccharose von einwandfreier und handelsüblicher Qualität mit folgenden Merkmalen:
+Fundstelle des Originaltextes: BGBl. I 2003, 2100 - 2101
 
-### Anlage 2 — (zu § 2 Abs. 3 und § 4)
+1. Halbweißzucker
+
+Gereinigte und kristallisierte Saccharose von einwandfreier und handelsüblicher Qualität mit folgenden Merkmalen:
+
+| a) | Polarisation | mindestens 99,5 Grad Z, |
+| --- | --- | --- |
+| b) | Gehalt in Invertzucker | höchstens 0,1% in Gewicht, |
+| c) | Verlust beim Trocknen | höchstens 0,1% in Gewicht. |
+
+2. Zucker oder Weißzucker
+
+Gereinigte und kristallisierte Saccharose von einwandfreier und handelsüblicher Qualität mit folgenden Merkmalen:
+
+| a) | Polarisation | mindestens 99,7 Grad Z, |
+| --- | --- | --- |
+| b) | Gehalt in Invertzucker | höchstens 0,04% in Gewicht, |
+| c) | Verlust beim Trocknen | höchstens 0,06% in Gewicht, |
+| d) | Farbtype | höchstens 9 Punkte. |
+
+3. Raffinierter Zucker, raffinierter Weißzucker oder Raffinade
+
+Erzeugnis, das den in Nummer 2 Buchstabe a, b und c aufgeführten Merkmalen entspricht und dessen nach den in Anlage 2 vorgeschriebenen Analysemethoden ermittelte Punktzahl insgesamt 8 nicht übersteigt und höchstens beträgt:
+
+| - | 4 für die Farbtype, |
+| --- | --- |
+| - | 6 für den Gehalt an Leitfähigkeitsasche, |
+| - | 3 für die Farbe in Lösung. |
+
+4. Flüssigzucker
+
+Wässrige Lösung von Saccharose mit folgenden Merkmalen:
+
+| a) | Trockenmasse | mindestens 62% in Gewicht, |
+| --- | --- | --- |
+| b) | Gehalt an Invertzucker (Verhältnis von D-Fruktose zu D-Glukose: 1,0 +- 0,2) | höchstens 3% in Gewicht in der Trockenmasse, |
+| c) | Leitfähigkeitsasche | höchstens 0,1% in Gewicht in der Trockenmasse, |
+| d) | Farbe in Lösung | höchstens 45 ICUMSA-Einheiten. |
+
+5. Invertflüssigzucker
+
+Wässrige Lösung von teilweise durch Hydrolyse invertierter Saccharose, in welcher der Anteil an Invertzucker nicht vorherrscht und die folgenden Merkmalen entspricht:
+
+| a) | Trockenmasse | mindestens 62% in Gewicht, |
+| --- | --- | --- |
+| b) | Gehalt an Invertzucker (Verhältnis von D-Fruktose zu D-Glukose: 1,0 +- 0,1) | über 3%, jedoch höchstens 50% in Gewicht in der Trockenmasse, |
+| c) | Leitfähigkeitsasche | höchstens 0,4% in Gewicht in der Trockenmasse, |
+
+6. Invertzuckersirup
+
+Wässrige, auch kristallisierte Lösung von teilweise durch Hydrolyse invertierter Saccharose, in welcher der Anteil an Invertzucker (Verhältnis von D-Fruktose zu D-Glucose 1,0 +- 0,1) in Trockenmasse mehr als 50 Prozent in Gewicht beträgt und die außerdem den Anforderungen gemäß Nummer 5 Buchstabe a und c entspricht.
+
+7. Glukosesirup
+
+Gereinigte und konzentrierte Lösung von zur Ernährung geeigneten, aus Stärke oder Inulin gewonnenen Sacchariden, mit folgenden Merkmalen:
+
+| a) | Trockenmasse | mindestens 70% in Gewicht, |
+| --- | --- | --- |
+| b) | Dextroseäquivalent | mindestens 20% in Gewicht in der Trockenmasse, in D-Glukose ausgedrückt, |
+| c) | Sulfatasche | höchstens 1% in Gewicht in der Trockenmasse. |
+
+8. Getrockneter Glukosesirup
+
+Teilweise getrockneter Glukosesirup, bei dem die Trockenmasse mindestens 93 Prozent in Gewicht beträgt und der den Anforderungen gemäß Nummer 7 Buchstabe b und c entspricht.
+
+9. Dextrose, kristallwasserhaltig oder Traubenzucker, kristallwasserhaltig
+
+Gereinigte und kristallisierte D-Glukose mit einem Molekül Kristallwasser, die folgenden Merkmalen entspricht:
+
+| a) | Dextrose (D-Glukose) | mindestens 99,5% in Gewicht in der Trockenmasse, |
+| --- | --- | --- |
+| b) | Trockenmasse | mindestens 90% in Gewicht, |
+| c) | Sulfatasche | höchstens 0,25% in Gewicht in der Trockenmasse. |
+
+10. Dextrose, kristallwasserfrei oder Traubenzucker, kristallwasserfrei
+
+Gereinigte und kristallisierte D-Glukose ohne Kristallwasser, bei der die Trockenmasse mindestens 98 Prozent in Gewicht beträgt und die den Anforderungen gemäß Nummer 9 Buchstabe a und c entspricht:
+
+11. Fruktose
+
+Gereinigte und kristallisierte D-Fruktose mit folgenden Merkmalen:
+
+| Fruktosegehalt | mindestens 98,0% in Gewicht, |
+| --- | --- |
+| Glukosegehalt | höchstens 0,5% in Gewicht, |
+| Verlust beim Trocknen | höchstens 0,5% in Gewicht, |
+| Leitfähigkeitsasche | höchstens 0,1% in Gewicht in der Trockenmasse. |
+
+### Anlage 2 — (zu § 2 Abs. 3 und § 4) Analysemethoden
+
+Fundstelle des Originaltextes: BGBl. I 2003, 2102
+
+Die jeweils anzuwendende Methode ist aus der nachstehenden Aufstellung zu ersehen. Die Beschreibung der Methoden ergibt sich aus der Verordnung (EWG) Nr. 1265/69 der Kommission vom 1. Juli 1969 über die Methoden zur Bestimmung der Qualität von Zucker, der von den Interventionsstellen gekauft wird (ABl. EG Nr. L 163 S. 1) und der Ersten Richtlinie (79/796/EWG) der Kommission vom 26. Juli 1979 zur Festlegung gemeinschaftlicher Analysenmethoden für die Kontrolle von zur menschlichen Ernährung bestimmten Zuckerarten (ABl. EG Nr. L 239 S. 24).
+
+| Merkmale | Zuckerart (Nummer der Anlage 1) | Methode |  |
+| --- | --- | --- | --- |
+| Gehalt an Leitfähigkeitsasche | 3, 4, 5, 6, 11 | Nr. 1 | Abschnitt A des Anhangs der Verordnung (EWG) Nr. 1265/69 |
+| Farbtype | 2, 3 | Nr. 2 | Abschnitt A des Anhangs der Verordnung (EWG) Nr. 1265/69 |
+| Farbe in Lösung | 3, 4, 5, 6 | Nr. 3 | Abschnitt A des Anhangs der Verordnung (EWG) Nr. 1265/69 |
+| Verlust beim Trocknen | 1, 2, 3 | Nr. 1 | Anlage II der Richtlinie 79/796/EWG |
+| Trockenmasse | 7, 8, 9, 10 | Nr. 2 | Anlage II der Richtlinie 79/796/EWG |
+|  | 4, 5, 6 | Nr. 3 | Anlage II der Richtlinie 79/796/EWG |
+| Gehalt an Invertzucker | 1 | Nr. 4 | Anlage II der Richtlinie 79/796/EWG |
+|  | 2, 3 | Nr. 5 | Anlage II der Richtlinie 79/796/EWG |
+|  | 4, 5, 6 | Nr. 6 | Anlage II der Richtlinie 79/796/EWG |
+| Dextrose (D-Glukose), Dextroseäquivalent | 7, 8, 9, 10 | Nr. 6 | Anlage II der Richtlinie 79/796/EWG |
+| Sulfatasche | 7, 8, 9, 10 | Nr. 9 | Anlage II der Richtlinie 79/796/EWG |
+| Polarisation | 1, 2, 3 | Nr. 10 | Anlage II der Richtlinie 79/796/EWG |

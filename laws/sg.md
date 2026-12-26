@@ -2,11 +2,183 @@
 
 **Abkürzung:** SG
 **Ausfertigungsdatum:** 1956-03-19
-**Stand:** Neugefasst durch Bek. v. 30.5.2005 I 1482;
+**Stand:** zuletzt geändert Art. 5 G v. 9.1.2026 I Nr. 7
+**Hinweis:** Neugefasst durch Bek. v. 30.5.2005 I 1482;
 
 ---
 
 ### Inhaltsübersicht
+
+| Erster Abschnitt |  |
+| --- | --- |
+| Gemeinsame Vorschriften |  |
+| 1. Allgemeines |  |
+| § 1 | Begriffsbestimmungen |
+| § 2 | Dauer des Wehrdienstverhältnisses; Dienstzeitberechnung |
+| § 3 | Ernennungs- und Verwendungsgrundsätze |
+| § 4 | Ernennung, Dienstgradbezeichnungen, Uniform |
+| § 4a | (weggefallen) |
+| § 5 | Gnadenrecht |
+| 2. Pflichten und Rechte der Soldaten |  |
+| § 6 | Staatsbürgerliche Rechte des Soldaten |
+| § 7 | Grundpflicht des Soldaten |
+| § 8 | Eintreten für die demokratische Grundordnung |
+| § 9 | Eid und feierliches Gelöbnis |
+| § 10 | Pflichten des Vorgesetzten |
+| § 11 | Gehorsam |
+| § 12 | Kameradschaft |
+| § 13 | Wahrheit |
+| § 14 | Verschwiegenheit |
+| § 15 | Politische Betätigung |
+| § 16 | Verhalten in anderen Staaten |
+| § 17 | Verhalten im und außer Dienst |
+| § 17a | Gesunderhaltungspflicht und Patientenrechte |
+| § 18 | Gemeinschaftsunterkunft und Gemeinschaftsverpflegung |
+| § 19 | Verbot der Annahme von Belohnungen oder Geschenken, Herausgabe- und Auskunftspflicht |
+| § 20 | Nebentätigkeit |
+| § 20a | Tätigkeit nach dem Ausscheiden aus dem Wehrdienst |
+| § 21 | Vormundschaft und Ehrenämter |
+| § 22 | Verbot der Ausübung des Dienstes |
+| § 23 | Dienstvergehen |
+| § 24 | Haftung |
+| § 25 | Wahlrecht; Amtsverhältnisse |
+| § 26 | Verlust des Dienstgrades |
+| § 27 | Laufbahnvorschriften |
+| § 27a | Dienstliche Beurteilung; Verordnungsermächtigung |
+| § 27b | Referenzgruppen; Verordnungsermächtigung |
+| § 28 | Urlaub |
+| § 28a | Urlaub bis zum Beginn des Ruhestandes |
+| § 29 | Personalakte |
+| § 29a | Verarbeitung von besonderen Kategorien personenbezogener Daten |
+| § 29b | Datenverarbeitung durch und Datenübermittlung an Feldjäger |
+| § 29c | Gesundheitsakte |
+| § 29d | Personalaktenführende Stelle |
+| § 29e | Aufbewahrung von Personalakten |
+| § 29f | Befugtes Offenbaren von Privatgeheimnissen |
+| § 30 | Geld- und Sachbezüge, Versorgung |
+| § 30a | Teilzeitbeschäftigung, Familienpflegezeit und Pflegezeit |
+| § 30b | Zusammentreffen von Urlaub und Teilzeitbeschäftigung |
+| § 30c | Arbeitszeit |
+| § 30d | Höchstzulässige Arbeitszeit bei bestimmten Tätigkeiten |
+| § 31 | Fürsorge |
+| § 31a | Zahlung durch den Dienstherrn bei Schmerzensgeldansprüchen |
+| § 31b | Zuschuss zum Erwerb einer Fahrerlaubnis der Klasse B |
+| § 31c | Zuschuss zum Erwerb einer Fahrerlaubnis der Klasse C oder C1 |
+| § 32 | Dienstzeitbescheinigung und Dienstzeugnis |
+| § 33 | Staatsbürgerlicher und völkerrechtlicher Unterricht |
+| § 34 | Beschwerde |
+| § 35 | Beteiligungsrechte der Soldaten |
+| § 35a | Beteiligung an der Gestaltung des Dienstrechts |
+| § 36 | Seelsorge |
+| Zweiter Abschnitt |  |
+| Rechtsstellung der Berufssoldaten und der Soldaten auf Zeit |  |
+| 1. Begründung des Dienstverhältnisses |  |
+| § 37 | Voraussetzung der Berufung |
+| § 38 | Hindernisse der Berufung |
+| § 39 | Begründung des Dienstverhältnisses eines Berufssoldaten |
+| § 40 | Begründung des Dienstverhältnisses eines Soldaten auf Zeit |
+| § 41 | Form der Begründung und der Umwandlung |
+| 2. Beförderung |  |
+| § 42 | Form der Beförderung |
+| 3. Beendigung des Dienstverhältnisses |  |
+| a) Beendigung des Dienstverhältnisses eines Berufssoldaten |  |
+| § 43 | Beendigungsgründe |
+| § 44 | Eintritt und Versetzung in den Ruhestand |
+| § 45 | Altersgrenzen |
+| § 45a | Umwandlung |
+| § 46 | Entlassung |
+| § 47 | Zuständigkeit, Anhörungspflicht und Fristen bei der Entlassung |
+| § 47a | Besondere Verfahrensvorschriften für die Entlassung nach § 46 Absatz 2a |
+| § 48 | Verlust der Rechtsstellung eines Berufssoldaten |
+| § 49 | Folgen der Entlassung und des Verlustes der Rechtsstellung eines Berufssoldaten |
+| § 50 | Versetzung in den einstweiligen Ruhestand |
+| § 51 | Wiederverwendung |
+| § 51a | (weggefallen) |
+| § 52 | Wiederaufnahme des Verfahrens |
+| § 53 | Verurteilung nach Beendigung des Dienstverhältnisses |
+| b) Beendigung des Dienstverhältnisses eines Soldaten auf Zeit |  |
+| § 54 | Beendigungsgründe |
+| § 55 | Entlassung |
+| § 56 | Folgen der Entlassung und des Verlustes der Rechtsstellung eines Soldaten auf Zeit |
+| § 57 | Wiederaufnahme des Verfahrens, Verurteilungen nach Beendigung des Dienstverhältnisses |
+| Dritter Abschnitt |  |
+| Wehrdienst nach dem Wehrpflichtgesetz; Reservewehrdienstverhältnis; freiwilliger Wehrdienst als besonderes staatsbürgerliches Engagement |  |
+| 1. Wehrdienst nach dem Wehrpflichtgesetz |  |
+| § 58 | Wehrdienst nach dem Wehrpflichtgesetz |
+| 2. Reservewehrdienstverhältnis |  |
+| § 58a | Reservewehrdienstverhältnis |
+| 3. Freiwilliger Wehrdienst als besonderes staatsbürgerliches Engagement; Datenverarbeitung |  |
+| § 58b | Freiwilliger Wehrdienst als besonderes staatsbürgerliches Engagement |
+| § 58c | Verwendung und Löschung von Daten bei der Übersendung von Informationsmaterial |
+| § 58d | Beratung und Untersuchung |
+| § 58e | Verpflichtung |
+| § 58f | Status |
+| § 58g | Dienstantritt |
+| § 58h | Beendigung des freiwilligen Wehrdienstes nach § 58b |
+| § 58i | Freiwillige Bereitschaftserklärung; Datenverarbeitung |
+| Vierter Abschnitt |  |
+| Dienstleistungspflicht |  |
+| 1. Umfang und Arten der Dienstleistungen |  |
+| § 59 | Personenkreis |
+| § 60 | Arten der Dienstleistungen |
+| § 61 | Übungen |
+| § 62 | Besondere Auslandsverwendungen |
+| § 63 | Hilfeleistungen im Innern |
+| § 63a | Hilfeleistungen im Ausland |
+| § 63b | Wehrdienst zur temporären Verbesserung der personellen Einsatzbereitschaft |
+| 2. Dienstleistungsausnahmen |  |
+| § 64 | Dienstunfähigkeit |
+| § 65 | Ausschluss von Dienstleistungen |
+| § 66 | Befreiung von Dienstleistungen |
+| § 67 | Zurückstellung von Dienstleistungen |
+| § 68 | Unabkömmlichstellung |
+| 3. Heranziehungsverfahren |  |
+| § 69 | Zuständigkeit |
+| § 69a | Register für der Dienstleistungsüberwachung unterliegende Personen |
+| § 70 | Verfahren |
+| § 71 | Ärztliche Untersuchung, Anhörung |
+| § 72 | Heranziehung von ungedienten Dienstleistungspflichtigen |
+| § 73 | Heranziehung von gedienten Dienstleistungspflichtigen |
+| 4. Beendigung der Dienstleistungen und Verlust des Dienstgrades |  |
+| § 74 | Beendigung der Dienstleistungen |
+| § 75 | Entlassung aus den Dienstleistungen |
+| § 76 | Ausschluss von Dienstleistungen und Verlust des Dienstgrades |
+| 5. Überwachung und Durchsetzung der Dienstleistungspflicht |  |
+| § 77 | Dienstleistungsüberwachung; Haftung |
+| § 78 | Aufenthaltsfeststellungsverfahren |
+| § 79 | Vorführung und Zuführung |
+| 6. Verhältnis zur Wehrpflicht |  |
+| § 80 | Konkurrenzregelung |
+| Fünfter Abschnitt |  |
+| Dienstliche Veranstaltungen |  |
+| § 81 | Zuziehung zu dienstlichen Veranstaltungen |
+| Sechster Abschnitt |  |
+| Rechtsschutz |  |
+| 1. Rechtsweg |  |
+| § 82 | Zuständigkeiten |
+| 2. Rechtsbehelfe und Rechtsmittel gegen Verwaltungsakte nach dem Vierten Abschnitt |  |
+| § 83 | Besondere Vorschriften für das Vorverfahren |
+| § 84 | Rechtsmittel gegen Entscheidungen des Verwaltungsgerichts |
+| § 85 | Besondere Vorschriften für die Anfechtungsklage |
+| Siebter Abschnitt |  |
+| Sonderregelungen, Bußgeld-, Übergangs- und Schlussvorschriften |  |
+| § 86 | Bußgeldvorschriften |
+| § 87 | Einstellung von anderen Bewerbern |
+| § 88 | Entlassung von anderen Bewerbern |
+| § 89 | Mitteilungen in Strafsachen |
+| § 90 | Organisationsgesetz |
+| § 91 | Aufwuchs des aktiven militärischen Personals und der Reserve |
+| § 91a | Bericht über den Aufwuchs des militärischen Personals und der Reserve |
+| § 92 | Übergangsvorschrift für die Laufbahnen |
+| § 93 | Verordnungsermächtigungen |
+| § 94 | Übergangsvorschrift aus Anlass des Änderungsgesetzes vom 24. Februar 1983 (BGBl. I S. 179) |
+| § 95 | Übergangsvorschrift aus Anlass des Änderungsgesetzes vom 6. Dezember 1990 (BGBl. I S. 2588) |
+| § 96 | Übergangsvorschrift aus Anlass des Dienstrechtsneuordnungsgesetzes |
+| § 97 | Übergangsvorschrift aus Anlass des Änderungsgesetzes vom 19. Dezember 2000 (BGBl. I S. 1815) |
+| § 98 | Übergangsvorschrift aus Anlass des Wehrrechtsänderungsgesetzes 2011 |
+| § 99 | Übergangsvorschrift aus Anlass des Einsatzversorgungs-Verbesserungsgesetzes |
+| § 100 | Übergangsvorschrift aus Anlass des Gesetzes zur Beitragsentlastung der Versicherten in der gesetzlichen Krankenversicherung |
+| § 101 | Übergangsvorschrift aus Anlass des Wehrdienst-Modernisierungsgesetzes |
 
 ## 1.: Allgemeines
 
@@ -46,25 +218,9 @@
 
 2. einen Einsatzunfall im Sinne des § 87 Absatz 2 des Soldatenversorgungsgesetzes.
 
+Satz 1 gilt nicht, wenn der Soldat die Schädigung vorsätzlich oder grob fahrlässig verursacht hat, es sei denn, dass der Ausschluss eine unbillige Härte bedeuten würde.
+
 (3) Absatz 2 gilt entsprechend für die Wiedereinstellung früherer Soldaten, denen kein Anspruch nach dem Einsatz-Weiterverwendungsgesetz zusteht.
-
-### § 3a — Intensivierte erweiterte Sicherheitsüberprüfung mit Sicherheitsermittlungen
-
-(1) Ein Soldat, der in einer Verwendung mit besonders hohen Sicherheitsanforderungen eingesetzt werden soll, ist zuvor einer intensivierten erweiterten Sicherheitsüberprüfung mit Sicherheitsermittlungen zu unterziehen. Ist ein Soldat bereits in einer solchen Verwendung eingesetzt, so ist unverzüglich eine intensivierte erweiterte Sicherheitsüberprüfung mit Sicherheitsermittlungen durchzuführen.
-
-(2) Die Verwendungen mit besonders hohen Sicherheitsanforderungen werden durch Rechtsverordnung festgelegt.
-
-(3) Die Vorschriften des Sicherheitsüberprüfungsgesetzes für erweiterte Sicherheitsprüfungen mit Sicherheitsermittlungen gelten mit den Maßgaben, dass
-
-1. abweichend von § 12 Absatz 5 Satz 1 des Sicherheitsüberprüfungsgesetzes die mitwirkende Behörde die betroffene Person auch dann selbst befragt, wenn eine sicherheitserhebliche Erkenntnis für das Erfordernis einer solchen Befragung nicht vorliegt,
-
-2. abweichend von § 17 Absatz 1 Satz 1 des Sicherheitsüberprüfungsgesetzes der betroffenen Person bereits nach 30 Monaten ihre Sicherheitserklärung zur Aktualisierung zugeleitet wird,
-
-3. abweichend von § 17 Absatz 1 Satz 3 des Sicherheitsüberprüfungsgesetzes anlässlich der Aktualisierung der Sicherheitserklärung zusätzlich bei der betroffenen Person und mitbetroffenen Person die Maßnahmen nach § 12 Absatz 1 Nummer 1 bis 3, 5 und 6 sowie Absatz 2 des Sicherheitsüberprüfungsgesetzes durchgeführt werden,
-
-4. abweichend von § 17 Absatz 2 Satz 1 des Sicherheitsüberprüfungsgesetzes Wiederholungsüberprüfungen bereits nach fünf Jahren eingeleitet werden und
-
-5. die Aktualisierung der Sicherheitserklärung mit den Maßnahmen der Wiederholungsüberprüfung nach Nummer 3 nicht eingeleitet wird, solange a)die Wiederholungsüberprüfung noch nicht abgeschlossen ist oderb)nach dem Abschluss der letzten Wiederholungsüberprüfung noch nicht 30 Monate vergangen sind. die Wiederholungsüberprüfung noch nicht abgeschlossen ist oder nach dem Abschluss der letzten Wiederholungsüberprüfung noch nicht 30 Monate vergangen sind.
 
 ### § 4 — Ernennung, Dienstgradbezeichnungen, Uniform
 
@@ -107,6 +263,10 @@ Der Soldat hat die Pflicht, der Bundesrepublik Deutschland treu zu dienen und da
 Der Soldat muss die freiheitliche demokratische Grundordnung im Sinne des Grundgesetzes anerkennen und durch sein gesamtes Verhalten für ihre Erhaltung eintreten.
 
 ### § 9 — Eid und feierliches Gelöbnis
+
+(1) Berufssoldaten und Soldaten auf Zeit haben folgenden Diensteid zu leisten: "Ich schwöre, der Bundesrepublik Deutschland treu zu dienen und das Recht und die Freiheit des deutschen Volkes tapfer zu verteidigen, so wahr mir Gott helfe." Der Eid kann auch ohne die Worte "so wahr mir Gott helfe" geleistet werden. Lehnt ein Soldat aus Glaubens- oder Gewissensgründen die Ablegung des vorgeschriebenen Eides ab, so kann er an Stelle der Worte „ich schwöre“ eine andere Beteuerungsformel sprechen.
+
+(2) Soldaten, die freiwilligen Wehrdienst nach § 58b oder Wehrdienst nach Maßgabe des Wehrpflichtgesetzes leisten, bekennen sich zu ihren Pflichten durch das folgende feierliche Gelöbnis: "Ich gelobe, der Bundesrepublik Deutschland treu zu dienen und das Recht und die Freiheit des deutschen Volkes tapfer zu verteidigen."
 
 ### § 10 — Pflichten des Vorgesetzten
 
@@ -152,6 +312,8 @@ Der Zusammenhalt der Bundeswehr beruht wesentlich auf Kameradschaft. Sie verpfli
 
 4. Informationen unter den Voraussetzungen des Hinweisgeberschutzgesetzes an eine zuständige Meldestelle weitergegeben oder offengelegt werden.
 
+Im Übrigen bleiben die gesetzlich begründeten Pflichten, geplante Straftaten anzuzeigen und für die Erhaltung der freiheitlichen demokratischen Grundordnung einzutreten, von Satz 1 unberührt.
+
 (2) Der Soldat darf ohne Genehmigung über solche Angelegenheiten weder vor Gericht noch außergerichtlich aussagen oder Erklärungen abgeben. Die Genehmigung erteilt der Disziplinarvorgesetzte, nach dem Ausscheiden aus dem Wehrdienst der letzte Disziplinarvorgesetzte. Die §§ 68 und 69 des Bundesbeamtengesetzes gelten entsprechend.
 
 (3) Der Soldat hat, auch nach seinem Ausscheiden aus dem Wehrdienst, auf Verlangen seines Disziplinarvorgesetzten oder des letzten Disziplinarvorgesetzten dienstliche Schriftstücke, Zeichnungen, bildliche Darstellungen und, wenn es im Einzelfall aus Gründen der Geheimhaltung erforderlich ist, Aufzeichnungen jeder Art über dienstliche Vorgänge, auch soweit es sich um Wiedergaben handelt, herauszugeben. Die gleiche Pflicht trifft seine Hinterbliebenen und seine Erben.
@@ -192,6 +354,8 @@ Außerhalb des Geltungsbereichs des Grundgesetzes ist dem Soldaten jede Einmisch
 
 2. der Feststellung seiner Dienst- oder Verwendungsfähigkeit dienen.
 
+Das Grundrecht auf körperliche Unversehrtheit (Artikel 2 Absatz 2 Satz 1 des Grundgesetzes) wird insoweit eingeschränkt. In den Fällen des Satzes 1 Nummer 1 bleibt § 25 Absatz 3 Satz 3 des Infektionsschutzgesetzes unberührt.
+
 (3) Einfache ärztliche Maßnahmen wie Blutentnahmen aus Kapillaren oder peripheren Venen und röntgenologische Untersuchungen hat der Soldat zu dulden.
 
 (4) Lehnt der Soldat eine zumutbare ärztliche Maßnahme ab und wird dadurch seine Dienst- oder Erwerbsfähigkeit beeinträchtigt, kann ihm die Versorgung insoweit versagt werden. Nicht zumutbar ist eine ärztliche Maßnahme, die mit einer erheblichen Gefahr für Leben oder Gesundheit verbunden ist.
@@ -216,6 +380,8 @@ Der Soldat ist auf dienstliche Anordnung verpflichtet, in einer Gemeinschaftsunt
 
 2. Eintritt in ein Organ eines Unternehmens mit Ausnahme einer Genossenschaft.
 
+Als Nebentätigkeit gilt nicht die Wahrnehmung öffentlicher Ehrenämter; ihre Übernahme hat der Soldat vor Aufnahme seinem Disziplinarvorgesetzten schriftlich anzuzeigen.
+
 (2) Die Genehmigung ist zu versagen, wenn zu besorgen ist, dass durch die Nebentätigkeit dienstliche Interessen beeinträchtigt werden. Ein solcher Versagungsgrund liegt insbesondere vor, wenn die Nebentätigkeit
 
 1. nach Art und Umfang den Soldaten in einem Maße in Anspruch nimmt, dass die ordnungsgemäße Erfüllung der dienstlichen Pflichten behindert werden kann,
@@ -225,6 +391,8 @@ Der Soldat ist auf dienstliche Anordnung verpflichtet, in einer Gemeinschaftsunt
 3. die Unparteilichkeit oder Unbefangenheit des Soldaten beeinflussen kann,
 
 4. zu einer wesentlichen Einschränkung der künftigen dienstlichen Verwendbarkeit des Soldaten führen kann.
+
+Ein solcher Versagungsgrund liegt in der Regel auch vor, wenn sich die Nebentätigkeit wegen gewerbsmäßiger Dienst- oder Arbeitsleistung oder sonst nach Art, Umfang, Dauer oder Häufigkeit als Ausübung eines Zweitberufs darstellt. Die Voraussetzung des Satzes 2 Nr. 1 gilt in der Regel als erfüllt, wenn die zeitliche Beanspruchung durch eine oder mehrere Nebentätigkeiten in der Woche ein Fünftel der regelmäßigen wöchentlichen Arbeitszeit überschreitet. Soweit der Gesamtbetrag der Vergütung für eine oder mehrere Nebentätigkeiten 40 Prozent des jährlichen Endgrundgehalts des Dienstgrades des Soldaten übersteigt, liegt ein Versagungsgrund vor. Der zuständige Disziplinarvorgesetzte kann Ausnahmen zulassen, wenn der Soldat durch Angabe bestimmter Tatsachen nachweist, dass die zeitliche Beanspruchung in der Woche acht Stunden nicht übersteigt oder die Versagung unter Berücksichtigung der Umstände des Einzelfalls nicht angemessen wäre oder wenn dienstliche Interessen die Genehmigung einer Nebentätigkeit rechtfertigen. Bei Anwendung der Sätze 4 bis 6 sind genehmigungs- und anzeigepflichtige Nebentätigkeiten zusammen zu berücksichtigen. Die Genehmigung ist auf längstens fünf Jahre zu befristen; sie kann mit Auflagen und Bedingungen versehen werden. Ergibt sich eine Beeinträchtigung dienstlicher Interessen nach Erteilung der Genehmigung, ist diese zu widerrufen.
 
 (3) Der Soldat darf Nebentätigkeiten nur außerhalb des Dienstes ausüben, es sei denn, sie werden auf Verlangen seines Disziplinarvorgesetzten ausgeübt oder es besteht ein dienstliches Interesse an der Ausübung der Nebentätigkeit. Das dienstliche Interesse ist aktenkundig zu machen. Ausnahmen dürfen nur in besonders begründeten Fällen, insbesondere im öffentlichen Interesse, auf schriftlichen Antrag zugelassen werden, wenn dienstliche Gründe dem nicht entgegenstehen und die versäumte Dienstzeit nachgeleistet wird.
 
@@ -242,6 +410,8 @@ Der Soldat ist auf dienstliche Anordnung verpflichtet, in einer Gemeinschaftsunt
 
 4. Tätigkeiten zur Wahrung von Berufsinteressen in Gewerkschaften oder Berufsverbänden oder in Selbsthilfeeinrichtungen der Soldaten.
 
+Tätigkeiten nach Satz 1 Nr. 2 und 3 sowie eine Tätigkeit in Selbsthilfeeinrichtungen nach Satz 1 Nr. 4 hat der Soldat der zuständigen Stelle schriftlich vor ihrer Aufnahme anzuzeigen, wenn für sie ein Entgelt oder ein geldwerter Vorteil geleistet wird. Hierbei hat er insbesondere Art und Umfang der Nebentätigkeit sowie die voraussichtliche Höhe der Entgelte und geldwerten Vorteile anzugeben. Der Soldat hat jede Änderung unverzüglich schriftlich mitzuteilen. Der zuständige Disziplinarvorgesetzte kann im Übrigen aus begründetem Anlass verlangen, dass der Soldat über eine ausgeübte nicht genehmigungspflichtige Nebentätigkeit schriftlich Auskunft erteilt, insbesondere über deren Art und Umfang. Eine nicht genehmigungspflichtige Nebentätigkeit ist ganz oder teilweise zu untersagen, wenn der Soldat bei ihrer Ausübung dienstliche Pflichten verletzt.
+
 (7) § 97 Abs. 1 bis 3, §§ 98 und 102 bis 104 des Bundesbeamtengesetzes gelten entsprechend.
 
 (8) Einem Soldaten, der freiwilligen Wehrdienst nach § 58b oder Wehrdienst nach Maßgabe des Wehrpflichtgesetzes leistet, darf die Ausübung einer Nebentätigkeit nur untersagt werden, wenn sie seine Dienstfähigkeit gefährdet oder den dienstlichen Erfordernissen zuwiderläuft. Gleiches gilt bei einem Soldaten, der zu einer Dienstleistung nach dem Vierten Abschnitt herangezogen worden ist.
@@ -250,7 +420,7 @@ Der Soldat ist auf dienstliche Anordnung verpflichtet, in einer Gemeinschaftsunt
 
 (1) Ein Berufssoldat im Ruhestand oder ein früherer Soldat mit Anspruch auf Dienstzeitversorgung hat eine Erwerbstätigkeit oder sonstige Beschäftigung außerhalb des öffentlichen Dienstes, die mit seiner dienstlichen Tätigkeit in den letzten fünf Jahren vor seinem Ausscheiden aus dem Wehrdienst im Zusammenhang steht und durch die dienstliche Interessen beeinträchtigt werden können, vor ihrer Aufnahme schriftlich oder elektronisch anzuzeigen. Die Anzeigepflicht endet fünf Jahre nach dem Ausscheiden aus dem Wehrdienst. Die Sätze 1 und 2 gelten auch für frühere Soldaten mit Anspruch auf Altersgeld nach dem Altersgeldgesetz.
 
-(1a) Frühere Berufssoldaten oder frühere Soldaten auf Zeit bedürfen für die Aufnahme einer Erwerbstätigkeit oder sonstigen Beschäftigung für eine fremde Macht oder einen ihrer Mittelsmänner der vorherigen Genehmigung, sofern die beabsichtigte Erwerbstätigkeit oder sonstige Beschäftigung im Zusammenhang mit der früheren dienstlichen Tätigkeit steht. Die Pflicht zur Einholung der Genehmigung endet zehn Jahre nach dem Ausscheiden aus dem Wehrdienst.
+(1a) Frühere Berufssoldaten oder frühere Soldaten auf Zeit bedürfen für die Aufnahme einer Erwerbstätigkeit oder sonstigen Beschäftigung für eine fremde Macht oder einen ihrer Mittelsmänner der vorherigen Genehmigung, sofern die beabsichtigte Erwerbstätigkeit oder sonstige Beschäftigung im Zusammenhang mit der früheren dienstlichen Tätigkeit steht.
 
 (2) Die Erwerbstätigkeit oder sonstige Beschäftigung im Sinne des Absatzes 1 ist zu untersagen, soweit zu besorgen ist, dass durch sie dienstliche Interessen beeinträchtigt werden. Die Untersagung ist für den Zeitraum bis zum Ende der Anzeigepflicht auszusprechen, es sei denn, die Voraussetzungen für eine Untersagung liegen nur für einen kürzeren Zeitraum vor. Satz 1 gilt für die Versagung der Genehmigung der Tätigkeit oder sonstigen Beschäftigung im Sinne des Absatzes 1a entsprechend.
 
@@ -308,9 +478,21 @@ Der Soldat verliert seinen Dienstgrad nur kraft Gesetzes oder durch Richterspruc
 
 (2) Bei Berufssoldaten und Soldaten auf Zeit sind mindestens zu fordern
 
-1. für die Laufbahnen der Unteroffizierea)der Hauptschulabschluss oder ein als gleichwertig anerkannter Bildungsstand,b)eine Dienstzeit von einem Jahr,c)die Ablegung einer Unteroffizierprüfung, der Hauptschulabschluss oder ein als gleichwertig anerkannter Bildungsstand, eine Dienstzeit von einem Jahr, die Ablegung einer Unteroffizierprüfung,
+1. für die Laufbahnen der Unteroffiziere
 
-2. für die Laufbahnen der Offizierea)eine zu einem Hochschulstudium berechtigende Schulbildung oder ein als gleichwertig anerkannter Bildungsstand,b)eine Dienstzeit von drei Jahren,c)die Ablegung einer Offizierprüfung, eine zu einem Hochschulstudium berechtigende Schulbildung oder ein als gleichwertig anerkannter Bildungsstand, eine Dienstzeit von drei Jahren, die Ablegung einer Offizierprüfung,
+a) der Hauptschulabschluss oder ein als gleichwertig anerkannter Bildungsstand,
+
+b) eine Dienstzeit von einem Jahr,
+
+c) die Ablegung einer Unteroffizierprüfung,
+
+2. für die Laufbahnen der Offiziere
+
+a) eine zu einem Hochschulstudium berechtigende Schulbildung oder ein als gleichwertig anerkannter Bildungsstand,
+
+b) eine Dienstzeit von drei Jahren,
+
+c) die Ablegung einer Offizierprüfung,
 
 3. für die Laufbahn der Offiziere des Sanitätsdienstes die Approbation als Arzt, Zahnarzt, Tierarzt oder Apotheker.
 
@@ -323,6 +505,8 @@ Der Soldat verliert seinen Dienstgrad nur kraft Gesetzes oder durch Richterspruc
 (6) Die Rechtsverordnung trifft ferner Bestimmungen für die Fälle, in denen für eine bestimmte militärische Verwendung ein abgeschlossenes Studium an einer wissenschaftlichen Hochschule oder Fachhochschule oder eine abgeschlossene Fachschulausbildung erforderlich ist, sowie darüber, inwieweit an Stelle der allgemeinen Vorbildung eine gleichwertige technische oder sonstige Fachausbildung gefordert werden kann. Sie kann für einzelne Gruppen von Offizierbewerbern bestimmen, dass der erfolgreiche Besuch einer Realschule oder ein als gleichwertig anerkannter Bildungsstand genügt und dass die Dienstzeit nach Absatz 2 Nr. 2 Buchstabe b bis auf zwei Jahre gekürzt wird.
 
 (7) Die besonderen Vorschriften für die Unteroffizierprüfungen und die Offizierprüfungen werden nach den Grundsätzen der Absätze 2 bis 6 in einer Rechtsverordnung bestimmt.
+
+(8) Auf den Bundespersonalausschuss in der Zusammensetzung für die Angelegenheiten der Soldaten sind die Vorschriften des Abschnittes 8 des Bundesbeamtengesetzes entsprechend anzuwenden, § 120 Abs. 2 und 3 mit folgender Maßgabe: Ständige ordentliche Mitglieder sind der Präsident des Bundesrechnungshofes als Vorsitzender, der Leiter der Dienstrechtsabteilung des Bundesministeriums des Innern und der Leiter der Personalabteilung des Bundesministeriums der Verteidigung. Nichtständige ordentliche Mitglieder sind der Leiter der Personalabteilung einer anderen obersten Bundesbehörde und drei Berufssoldaten. Stellvertretende Mitglieder sind je ein Beamter des Bundesrechnungshofes und des Bundesministeriums des Innern, der Leiter der Personalabteilung einer anderen obersten Bundesbehörde, ein Beamter oder Berufssoldat des Bundesministeriums der Verteidigung und drei weitere Berufssoldaten. Der Beamte oder Berufssoldat des Bundesministeriums der Verteidigung und die übrigen Berufssoldaten werden vom Bundespräsidenten auf Vorschlag des Bundesministers der Verteidigung bestellt.
 
 ### § 27a — Dienstliche Beurteilung; Verordnungsermächtigung
 
@@ -368,11 +552,17 @@ Der Soldat verliert seinen Dienstgrad nur kraft Gesetzes oder durch Richterspruc
 
 6. in staatlichen Stellen außerhalb des Geschäftsbereichs des Bundesministeriums der Verteidigung verwendet werden, sofern dort keine militärischen Vorgesetzten mit Beurteilungsbefugnis verfügbar sind.
 
+Satz 1 gilt nicht für Soldaten, die zur Ausübung einer gleichwertigen hauptberuflichen Tätigkeit bei einer Fraktion des Deutschen Bundestages, bei einer gesetzgebenden Körperschaft eines Landes oder des Europäischen Parlaments beurlaubt sind.
+
 (2) Referenzgruppen haben neben der referenzierten Person in der Regel aus zehn Referenzpersonen zu bestehen. Die Anzahl von vier Referenzpersonen darf nicht unterschritten werden. Die Referenzpersonen sind auf der Grundlage dienstlicher Beurteilungen oder, sofern solche nicht vorliegen, anderer geeigneter Bewertungen von Eignung, Befähigung und Leistung auszuwählen. Die Referenzpersonen sollen
 
 1. über das gleiche Eignungs-, Befähigungs- und Leistungsbild und über die gleiche Entwicklungsprognose wie die referenzierte Person verfügen,
 
-2. im gleichen Jahr wie die referenzierte Person a)in einer entsprechenden Vergleichsgruppe beurteilt worden sein undb)erstmals in einer entsprechend besoldeten Verwendung eingesetzt, zum jetzigen Dienstgrad befördert oder ohne Beförderung in eine Planstelle der jetzigen Besoldungsgruppe eingewiesen worden sein sowie in einer entsprechenden Vergleichsgruppe beurteilt worden sein und erstmals in einer entsprechend besoldeten Verwendung eingesetzt, zum jetzigen Dienstgrad befördert oder ohne Beförderung in eine Planstelle der jetzigen Besoldungsgruppe eingewiesen worden sein sowie
+2. im gleichen Jahr wie die referenzierte Person
+
+a) in einer entsprechenden Vergleichsgruppe beurteilt worden sein und
+
+b) erstmals in einer entsprechend besoldeten Verwendung eingesetzt, zum jetzigen Dienstgrad befördert oder ohne Beförderung in eine Planstelle der jetzigen Besoldungsgruppe eingewiesen worden sein sowie
 
 3. derselben Laufbahn angehören wie die referenzierte Person und innerhalb dieser Laufbahn vergleichbar sein.
 
@@ -394,6 +584,8 @@ Der Soldat verliert seinen Dienstgrad nur kraft Gesetzes oder durch Richterspruc
 
 2. einen nach ärztlichem Gutachten pflegebedürftigen sonstigen Angehörigen
 
+tatsächlich betreut oder pflegt. Bei einem Soldaten auf Zeit ist die Gewährung nur insoweit zulässig, als er nicht mehr verpflichtet ist, auf Grund der Wehrpflicht Grundwehrdienst zu leisten. Der Antrag auf Verlängerung einer Beurlaubung ist spätestens sechs Monate vor Ablauf der genehmigten Beurlaubung zu stellen. Während der Beurlaubung dürfen nur solche Nebentätigkeiten genehmigt werden, die dem Zweck der Beurlaubung nicht zuwiderlaufen. Ein bereits bewilligter Urlaub kann aus zwingenden Gründen der Verteidigung widerrufen werden.
+
 (6) Stimmt ein Berufssoldat oder Soldat auf Zeit seiner Aufstellung als Bewerber für die Wahl zum Europäischen Parlament, zum Deutschen Bundestag oder zu der gesetzgebenden Körperschaft eines Landes zu, ist ihm auf Antrag innerhalb der letzten zwei Monate vor dem Wahltag der zur Vorbereitung seiner Wahl erforderliche Urlaub unter Wegfall der Geld- und Sachbezüge zu gewähren.
 
 (7) Soldaten haben Anspruch auf Elternzeit unter Wegfall der Geld- und Sachbezüge mit Ausnahme der unentgeltlichen truppenärztlichen Versorgung. Das Nähere wird durch eine Rechtsverordnung geregelt, die die Eigenart des militärischen Dienstes berücksichtigt.
@@ -410,13 +602,25 @@ Der Soldat verliert seinen Dienstgrad nur kraft Gesetzes oder durch Richterspruc
 
 Für jeden Soldaten ist eine Personalakte zu führen. Sofern in den §§ 29a bis 29e nichts anderes bestimmt ist, gelten die §§ 106 bis 112, 113 Absatz 2 bis 4 und § 114 des Bundesbeamtengesetzes entsprechend. § 112 Absatz 1 Satz 1 des Bundesbeamtengesetzes gilt mit der Maßgabe, dass § 8 der Wehrdisziplinarordnung an die Stelle des § 16 Absatz 3 und 4 Satz 1 des Bundesdisziplinargesetzes tritt, und § 112 Absatz 2 des Bundesbeamtengesetzes gilt mit der Maßgabe, dass § 8 der Wehrdisziplinarordnung vorrangig anzuwenden ist.
 
+> (+++ Hinweis: § 29 wird gem. Art. 64 Nr. 1 G v. 20.11.2019 I 1626 mWv 26.11.2019 wie folgt geändert: Absatz 1 Satz 1 wird durch die folgenden Sätze ersetzt: „Über jeden Soldaten ist eine Personalakte zu führen. Sie ist vertraulich zu behandeln und durch technische und organisatorische Maßnahmen nach den Artikeln 24, 25 und 32 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1;L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2) in der jeweils geltenden Fassung vor unbefugter Einsichtnahme zu schützen.“ In Absatz 1 wird in dem neuen Satz 6 das Wort „verwendet“ durch das Wort „verarbeitet“ ersetzt. In Absatz 1 wird der neue Satz 7 aufgehoben. In Absatz 2 werden die Wörter „erheben und verwenden“ durch das Wort „verarbeiten“ ersetzt. In Absatz 3 werden die Sätze 3 bis 5 durch die folgenden Sätze ersetzt: „Den mit Angelegenheiten der Innenrevision beauftragten Beschäftigten ist Einsicht in die Personalakte zu gewähren, soweit sie die zur Erfüllung ihrer Aufgaben erforderlichen Erkenntnisse nicht durch eine in sonstiger Weise erteilte Auskunft aus der Personalakte gewinnen können. Jede Einsichtnahme nach Satz 3 ist zu dokumentieren.“ In Absatz 3 Satz 10 wird das Wort „Betroffenen“ durch die Wörter „betroffenen Personen“ ersetzt. In Absatz 4 wird Satz 4 wie folgt gefasst: „Die personenbezogenen Daten sind zu anonymisieren, sobald dies nach dem Forschungszweck möglich ist; § 27 Absatz 3 Satz 2 und 3 des Bundesdatenschutzgesetzes gilt entsprechend.“ Die Absätze 7 und 8 werden durch folgenden Absatz 7 ersetzt: „(7) § 110 des Bundesbeamtengesetzes gilt entsprechend.“ Absatz 9 wird Absatz 8. Die Änderungsanweisungen sind wegen textlicher Unstimmigkeit nicht ausführbar! +++)
+
 ### § 29a — Verarbeitung von besonderen Kategorien personenbezogener Daten
 
 (1) Abweichend von Artikel 9 Absatz 1 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2) dürfen folgende Stellen nach Maßgabe der folgenden Absätze sowie der §§ 29c bis 29e verarbeiten:
 
-1. der Sanitätsdienst der Bundeswehr: a)Gesundheitsdaten, biometrische Daten und genetische Daten von Soldaten für Zwecke der unentgeltlichen truppenärztlichen Versorgung und der eindeutigen Identifizierung sowie zur Prüfung von Ansprüchen aus dem Dienstverhältnis,b)Gesundheitsdaten von Bewerbern und Soldaten für Zwecke der Feststellung der medizinischen Eignung, Gesundheitsdaten, biometrische Daten und genetische Daten von Soldaten für Zwecke der unentgeltlichen truppenärztlichen Versorgung und der eindeutigen Identifizierung sowie zur Prüfung von Ansprüchen aus dem Dienstverhältnis, Gesundheitsdaten von Bewerbern und Soldaten für Zwecke der Feststellung der medizinischen Eignung,
+1. der Sanitätsdienst der Bundeswehr:
 
-2. der Psychologische Dienst der Bundeswehr: a)Gesundheitsdaten von Bewerbern und Soldaten für Zwecke der Feststellung der psychologischen Eignung und der Analyse des psychologischen Potenzials,b)nach Buchstabe a erhobene Daten von Soldaten für Zwecke der Qualitätssicherung und Weiterentwicklung der Verfahren zur Feststellung der psychologischen Eignung und der Analyse des psychologischen Potenzials sowie zur Prüfung von Ansprüchen aus dem Dienstverhältnis. Gesundheitsdaten von Bewerbern und Soldaten für Zwecke der Feststellung der psychologischen Eignung und der Analyse des psychologischen Potenzials, nach Buchstabe a erhobene Daten von Soldaten für Zwecke der Qualitätssicherung und Weiterentwicklung der Verfahren zur Feststellung der psychologischen Eignung und der Analyse des psychologischen Potenzials sowie zur Prüfung von Ansprüchen aus dem Dienstverhältnis.
+a) Gesundheitsdaten, biometrische Daten und genetische Daten von Soldaten für Zwecke der unentgeltlichen truppenärztlichen Versorgung und der eindeutigen Identifizierung sowie zur Prüfung von Ansprüchen aus dem Dienstverhältnis,
+
+b) Gesundheitsdaten von Bewerbern und Soldaten für Zwecke der Feststellung der medizinischen Eignung,
+
+2. der Psychologische Dienst der Bundeswehr:
+
+a) Gesundheitsdaten von Bewerbern und Soldaten für Zwecke der Feststellung der psychologischen Eignung und der Analyse des psychologischen Potenzials,
+
+b) nach Buchstabe a erhobene Daten von Soldaten für Zwecke der Qualitätssicherung und Weiterentwicklung der Verfahren zur Feststellung der psychologischen Eignung und der Analyse des psychologischen Potenzials sowie zur Prüfung von Ansprüchen aus dem Dienstverhältnis.
+
+Mit der Verarbeitung der Daten dürfen nur Personen betraut werden, die in § 203 des Strafgesetzbuchs genannt sind.
 
 (2) Biometrische Daten von Soldaten dürfen von Stellen im Geschäftsbereich des Bundesministeriums der Verteidigung, die nicht dem Sanitätsdienst der Bundeswehr angehören, zum Zweck der eindeutigen Identifizierung verarbeitet werden, wenn dies aus dienstlichen Gründen erforderlich ist. Die Daten sind durch technische und organisatorische Maßnahmen nach den Artikeln 24, 25 und 32 der Verordnung (EU) 2016/679 vor unbefugter Einsichtnahme zu schützen.
 
@@ -438,17 +642,47 @@ Für jeden Soldaten ist eine Personalakte zu führen. Sofern in den §§ 29a bis
 
 (3) Abweichend von Artikel 9 Absatz 1 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2) dürfen durch die Feldjäger verarbeitet werden:
 
-1. Gesundheitsdaten von Soldaten und zivilen Angehörigen der Bundeswehr zum Zweck a)der Aufnahme von Verkehrsunfällen, soweit dies für Erhebungen hinsichtlich der Unfallursachen, der Personalien der Unfallbeteiligten und zur Sicherung von Ansprüchen des Dienstherrn gegen Unfallbeteiligte erforderlich ist,b)von Fahrtüchtigkeitskontrollen von Kraftfahrern der Bundeswehr, soweit dies zur Erfüllung der Aufgabe des militärischen Verkehrsdienstes, die Verkehrssicherheit zu gewährleisten, erforderlich ist,c)der Tatort-, Ereignisort- und Spurensicherung, soweit dies für die Durchführung von Erhebungen und Ermittlungen im Rahmen des Verteidigungsauftrags erforderlich ist,d)der Ingewahrsamnahme, soweit dies für die Betreuung der in Gewahrsam genommenen Person, zum Eigenschutz der mit der Ingewahrsamnahme betrauten Feldjäger oder für eine gerichtsfeste Dokumentation der Ingewahrsamnahme erforderlich ist,e)des Personen- und Begleitschutzes durch das durch eine entsprechende Spezialausbildung befähigte Personenschutzpersonal, soweit dies für die Betreuung der Schutzperson, zum Eigenschutz der mit dem Personen- und Begleitschutz betrauten Feldjäger oder für eine gerichtsfeste Dokumentation der Maßnahme erforderlich ist, sowief)der Nachforschung nach unerlaubt Abwesenden, soweit dies für die Betreuung der gesuchten Person und zum Eigenschutz der mit der Nachforschung betrauten Feldjäger erforderlich ist, der Aufnahme von Verkehrsunfällen, soweit dies für Erhebungen hinsichtlich der Unfallursachen, der Personalien der Unfallbeteiligten und zur Sicherung von Ansprüchen des Dienstherrn gegen Unfallbeteiligte erforderlich ist, von Fahrtüchtigkeitskontrollen von Kraftfahrern der Bundeswehr, soweit dies zur Erfüllung der Aufgabe des militärischen Verkehrsdienstes, die Verkehrssicherheit zu gewährleisten, erforderlich ist, der Tatort-, Ereignisort- und Spurensicherung, soweit dies für die Durchführung von Erhebungen und Ermittlungen im Rahmen des Verteidigungsauftrags erforderlich ist, der Ingewahrsamnahme, soweit dies für die Betreuung der in Gewahrsam genommenen Person, zum Eigenschutz der mit der Ingewahrsamnahme betrauten Feldjäger oder für eine gerichtsfeste Dokumentation der Ingewahrsamnahme erforderlich ist, des Personen- und Begleitschutzes durch das durch eine entsprechende Spezialausbildung befähigte Personenschutzpersonal, soweit dies für die Betreuung der Schutzperson, zum Eigenschutz der mit dem Personen- und Begleitschutz betrauten Feldjäger oder für eine gerichtsfeste Dokumentation der Maßnahme erforderlich ist, sowie der Nachforschung nach unerlaubt Abwesenden, soweit dies für die Betreuung der gesuchten Person und zum Eigenschutz der mit der Nachforschung betrauten Feldjäger erforderlich ist,
+1. Gesundheitsdaten von Soldaten und zivilen Angehörigen der Bundeswehr zum Zweck
 
-2. biometrische Daten von Soldaten und Zivilpersonen zum Zweck a)der Ingewahrsamnahme, soweit es erforderlich ist, um Personen eindeutig voneinander unterscheiden und identifizieren zu können,b)der Tatort-, Ereignisort- und Spurensicherung sowie der Sicherstellung erkennungsdienstlicher Kriterien in Aktenform, soweit dies zur gerichtsfesten Dokumentation des festgestellten Sachverhalts erforderlich ist, undc)der Nachforschung nach unerlaubt Abwesenden, soweit dies für die Identifizierung der gesuchten Person und eine gerichtsfeste Dokumentation der Maßnahme erforderlich ist, und der Ingewahrsamnahme, soweit es erforderlich ist, um Personen eindeutig voneinander unterscheiden und identifizieren zu können, der Tatort-, Ereignisort- und Spurensicherung sowie der Sicherstellung erkennungsdienstlicher Kriterien in Aktenform, soweit dies zur gerichtsfesten Dokumentation des festgestellten Sachverhalts erforderlich ist, und der Nachforschung nach unerlaubt Abwesenden, soweit dies für die Identifizierung der gesuchten Person und eine gerichtsfeste Dokumentation der Maßnahme erforderlich ist, und
+a) der Aufnahme von Verkehrsunfällen, soweit dies für Erhebungen hinsichtlich der Unfallursachen, der Personalien der Unfallbeteiligten und zur Sicherung von Ansprüchen des Dienstherrn gegen Unfallbeteiligte erforderlich ist,
+
+b) von Fahrtüchtigkeitskontrollen von Kraftfahrern der Bundeswehr, soweit dies zur Erfüllung der Aufgabe des militärischen Verkehrsdienstes, die Verkehrssicherheit zu gewährleisten, erforderlich ist,
+
+c) der Tatort-, Ereignisort- und Spurensicherung, soweit dies für die Durchführung von Erhebungen und Ermittlungen im Rahmen des Verteidigungsauftrags erforderlich ist,
+
+d) der Ingewahrsamnahme, soweit dies für die Betreuung der in Gewahrsam genommenen Person, zum Eigenschutz der mit der Ingewahrsamnahme betrauten Feldjäger oder für eine gerichtsfeste Dokumentation der Ingewahrsamnahme erforderlich ist,
+
+e) des Personen- und Begleitschutzes durch das durch eine entsprechende Spezialausbildung befähigte Personenschutzpersonal, soweit dies für die Betreuung der Schutzperson, zum Eigenschutz der mit dem Personen- und Begleitschutz betrauten Feldjäger oder für eine gerichtsfeste Dokumentation der Maßnahme erforderlich ist, sowie
+
+f) der Nachforschung nach unerlaubt Abwesenden, soweit dies für die Betreuung der gesuchten Person und zum Eigenschutz der mit der Nachforschung betrauten Feldjäger erforderlich ist,
+
+2. biometrische Daten von Soldaten und Zivilpersonen zum Zweck
+
+a) der Ingewahrsamnahme, soweit es erforderlich ist, um Personen eindeutig voneinander unterscheiden und identifizieren zu können,
+
+b) der Tatort-, Ereignisort- und Spurensicherung sowie der Sicherstellung erkennungsdienstlicher Kriterien in Aktenform, soweit dies zur gerichtsfesten Dokumentation des festgestellten Sachverhalts erforderlich ist, und
+
+c) der Nachforschung nach unerlaubt Abwesenden, soweit dies für die Identifizierung der gesuchten Person und eine gerichtsfeste Dokumentation der Maßnahme erforderlich ist, und
 
 3. genetische Daten von Soldaten und Zivilpersonen zum Zweck der Tatort-, Ereignisort- und Spurensicherung sowie der Sicherstellung erkennungsdienstlicher Kriterien in Aktenform, soweit dies im Rahmen der Sachverhaltsaufklärung und gerichtsfesten Dokumentation erforderlich ist.
 
 (4) Die Feldjäger dürfen folgende Kategorien von personenbezogenen Daten verarbeiten, soweit dies zum Zweck der Durchführung militärischer Evakuierungsoperationen, die von der Bundeswehr im Ausland durchgeführt oder unterstützt werden, erforderlich ist:
 
-1. von Soldaten, zivilen Angehörigen der Bundeswehr und Zivilpersonen außerhalb der Bundeswehr: a)Gesundheitsdaten,b)biometrische Daten sowiec)genetische Daten und Gesundheitsdaten, biometrische Daten sowie genetische Daten und
+1. von Soldaten, zivilen Angehörigen der Bundeswehr und Zivilpersonen außerhalb der Bundeswehr:
 
-2. von Zivilpersonen außerhalb der Bundeswehr: a)Angaben zu religiösen oder weltanschaulichen Überzeugungen sowieb)Angaben zu politischen Meinungen. Angaben zu religiösen oder weltanschaulichen Überzeugungen sowie Angaben zu politischen Meinungen.
+a) Gesundheitsdaten,
+
+b) biometrische Daten sowie
+
+c) genetische Daten und
+
+2. von Zivilpersonen außerhalb der Bundeswehr:
+
+a) Angaben zu religiösen oder weltanschaulichen Überzeugungen sowie
+
+b) Angaben zu politischen Meinungen.
+
+Daten nach Satz 1 Nummer 1 Buchstabe a dürfen nur verarbeitet werden, soweit dies für die Betreuung der betroffenen Personen oder zum Eigenschutz der Feldjäger, die die Evakuierungsoperation durchführen, erforderlich ist. Daten nach Satz 1 Nummer 1 Buchstabe b und c dürfen nur verarbeitet werden, soweit dies erforderlich ist, um die betroffenen Personen eindeutig voneinander unterscheiden und identifizieren zu können. Angaben nach Satz 1 Nummer 2 dürfen nur verarbeitet werden, soweit dies für die Sicherheit der betroffenen Personen und der Feldjäger, die die Evakuierungsoperation durchführen, zwingend erforderlich ist.
 
 (5) Die Daten sind durch technische und organisatorische Maßnahmen nach den Artikeln 24, 25 und 32 der Verordnung (EU) 2016/679 vor unbefugter Einsichtnahme zu schützen. Für die Verarbeitung von Daten nach den Absätzen 3 und 4 gilt § 22 Absatz 2 des Bundesdatenschutzgesetzes entsprechend.
 
@@ -466,6 +700,8 @@ Für jeden Soldaten ist eine Personalakte zu führen. Sofern in den §§ 29a bis
 
 3. Eingriffe und ihre Wirkungen.
 
+Alle Aufklärungen und Einwilligungen sind in der Gesundheitsakte zu dokumentieren, Arztbriefe stets aufzunehmen.
+
 (4) Die Dokumentation in der Gesundheitsakte hat in unmittelbarem zeitlichen Zusammenhang mit der Untersuchung, Behandlung und Begutachtung zu erfolgen. Änderungen von Eintragungen sind so vorzunehmen, dass die ursprüngliche Eintragung erkennbar bleibt und zudem erkennbar ist, wann und von wem die Änderung vorgenommen worden ist.
 
 (5) Die wesentlichen Informationen zu Untersuchungen, Behandlungen und Begutachtungen, die in Gesundheitsteilakten dokumentiert sind, sind auch in der Gesundheitsgrundakte zu dokumentieren.
@@ -482,6 +718,8 @@ Für jeden Soldaten ist eine Personalakte zu führen. Sofern in den §§ 29a bis
 
 3. für frühere Soldaten mit Ausnahme der in Nummer 1 genannten bei dem für die Dienstleistungsüberwachung und Wehrüberwachung zuständigen Karrierecenter der Bundeswehr.
 
+Teilakten können, ihrer Zweckbestimmung entsprechend, von anderen Stellen geführt werden.
+
 (2) Personalakten, die in einem Karrierecenter der Bundeswehr geführt werden, können beim Bundesamt für das Personalmanagement der Bundeswehr aufbewahrt werden.
 
 (3) Die Gesundheitsgrundakte wird von der für die truppenärztliche Versorgung des Soldaten zuständigen Stelle des Sanitätsdienstes der Bundeswehr geführt. Eine Gesundheitsteilakte wird von der Stelle des Sanitätsdienstes der Bundeswehr geführt, die die jeweilige medizinische Maßnahme vornimmt.
@@ -490,7 +728,15 @@ Für jeden Soldaten ist eine Personalakte zu führen. Sofern in den §§ 29a bis
 
 1. die Gesundheitsgrundakte ab dem Ende des Wehrdienstverhältnisses und
 
-2. die Gesundheitsteilakten ab a)dem fünften Jahr nach der letzten Eintragung,b)dem Ende des Wehrdienstverhältnisses oderc)der Außerdienststellung der aktenführenden Sanitätseinrichtung,je nachdem, welche Voraussetzung zuerst erfüllt ist. dem fünften Jahr nach der letzten Eintragung, dem Ende des Wehrdienstverhältnisses oder der Außerdienststellung der aktenführenden Sanitätseinrichtung,
+2. die Gesundheitsteilakten ab
+
+a) dem fünften Jahr nach der letzten Eintragung,
+
+b) dem Ende des Wehrdienstverhältnisses oder
+
+c) der Außerdienststellung der aktenführenden Sanitätseinrichtung,
+
+je nachdem, welche Voraussetzung zuerst erfüllt ist.
 
 (5) Die Personalakte unanfechtbar anerkannter Kriegsdienstverweigerer ist bei Umwandlung des Wehrdienstverhältnisses in ein Zivildienstverhältnis an das Bundesamt für Familie und zivilgesellschaftliche Aufgaben abzugeben. Aus der Gesundheitsakte sind jedoch nur diejenigen Teile abzugeben, die die körperliche Eignung betreffen.
 
@@ -502,7 +748,19 @@ Für jeden Soldaten ist eine Personalakte zu führen. Sofern in den §§ 29a bis
 
 2. bei den übrigen Reservisten bis zum Ende des Jahres, in dem sie das 65. Lebensjahr vollendet haben,
 
-3. bei früheren Soldaten, die a)nicht mehr dienstfähig sind,b)nicht mehr wehrdienstfähig sind, sofern keine Dienstleistung nach dem Soldatengesetz in Betracht kommt,c)vom Wehrdienst ausgeschlossen oder befreit worden sind,d)aus anderen als aus Altersgründen aus der Dienstleistungspflicht oder der Wehrpflicht ausgeschieden sind odere)verstorben sind, nicht mehr dienstfähig sind, nicht mehr wehrdienstfähig sind, sofern keine Dienstleistung nach dem Soldatengesetz in Betracht kommt, vom Wehrdienst ausgeschlossen oder befreit worden sind, aus anderen als aus Altersgründen aus der Dienstleistungspflicht oder der Wehrpflicht ausgeschieden sind oder verstorben sind, bis zum Ablauf von fünf Jahren nach Eintritt des Ereignisses oder Zustands.
+3. bei früheren Soldaten, die
+
+a) nicht mehr dienstfähig sind,
+
+b) nicht mehr wehrdienstfähig sind, sofern keine Dienstleistung nach dem Soldatengesetz in Betracht kommt,
+
+c) vom Wehrdienst ausgeschlossen oder befreit worden sind,
+
+d) aus anderen als aus Altersgründen aus der Dienstleistungspflicht oder der Wehrpflicht ausgeschieden sind oder
+
+e) verstorben sind,
+
+bis zum Ablauf von fünf Jahren nach Eintritt des Ereignisses oder Zustands.
 
 (2) Gesundheitsakten früherer Soldaten sind bis zur Vollendung des 90. Lebensjahres aufzubewahren und danach zu vernichten.
 
@@ -538,6 +796,8 @@ Werden Privatgeheimnisse, die zugleich Daten im Sinne des § 29c Absatz 3 oder A
 
 2. im Umfang von weniger als der Hälfte der regelmäßigen wöchentlichen Arbeitszeit.
 
+Die Pflegebedürftigkeit ist nachzuweisen durch ein ärztliches Gutachten oder durch eine Bescheinigung der Pflegekasse oder des Medizinischen Dienstes der Krankenversicherung oder durch eine entsprechende Bescheinigung einer privaten Pflegeversicherung. Soweit Anspruch auf Elternzeit nach § 28 Absatz 7 besteht, kann anstelle von Elternzeit eine Teilzeitbeschäftigung auch im Umfang von weniger als der Hälfte der regelmäßigen Arbeitszeit bewilligt werden. Der Anspruch auf Elternzeit vermindert sich um die Zeit, in der diese Teilzeitbeschäftigung in Anspruch genommen wird.
+
 (2) Über den Antrag entscheidet das Bundesministerium der Verteidigung oder die von ihm beauftragte Stelle. Die Ablehnung von Anträgen ist im Einzelnen zu begründen. Einem Antrag darf nur entsprochen werden, wenn der Soldat sich verpflichtet, während des Bewilligungszeitraumes Nebentätigkeiten nur in dem Umfang einzugehen, in dem nach § 20 den in Vollzeit beschäftigten Soldaten die Ausübung von Nebentätigkeiten gestattet ist. Es dürfen nur solche Nebentätigkeiten genehmigt werden, die dem Zweck der Teilzeitbewilligung nicht zuwiderlaufen. Wird die Verpflichtung nach Satz 3 schuldhaft verletzt, soll die Bewilligung widerrufen werden.
 
 (3) Die zuständige Stelle kann auch nachträglich die Dauer der Teilzeitbeschäftigung beschränken, den Umfang der zu leistenden Arbeitszeit erhöhen oder deren Bewilligung widerrufen, soweit zwingende dienstliche Gründe dies erfordern. Sie soll den Übergang zur Vollzeitbeschäftigung zulassen, wenn dem Soldaten die Teilzeitbeschäftigung nicht mehr zugemutet werden kann und dienstliche Belange nicht entgegenstehen.
@@ -553,6 +813,8 @@ Werden Privatgeheimnisse, die zugleich Daten im Sinne des § 29c Absatz 3 oder A
 1. abweichend von Absatz 1 Teilzeitbeschäftigung oder
 
 2. Urlaub unter Wegfall der Geld- und Sachbezüge mit Ausnahme der unentgeltlichen truppenärztlichen Versorgung
+
+als Pflegezeit mit Vorschuss bewilligt. Im Übrigen gelten für die Bewilligung von Teilzeitbeschäftigung nach Satz 1 Nummer 1 die Absätze 2 bis 5 entsprechend.
 
 ### § 30b — Zusammentreffen von Urlaub und Teilzeitbeschäftigung
 
@@ -574,7 +836,21 @@ Urlaube nach § 28 Absatz 5 und den §§ 28a und 30a Absatz 7 sowie Zeiten einer
 
 (4) Die Absätze 1 bis 3 sind nicht anzuwenden bei Tätigkeiten im Rahmen von
 
-1. Einsätzen, einschließlich der unmittelbaren Vorbereitung, sowie anderen Tätigkeiten der Streitkräfte, bei denen militärspezifische Besonderheiten der Anwendung der Absätze 1 bis 3 zwingend entgegenstehen, insbesonderea)im Rahmen mandatierter Auslandseinsätze,b)zur Landesverteidigung, im Spannungsfall oder im Rahmen des inneren Notstandes,c)im Rahmen nationaler Krisenvorsorge,d)zur Bündnisverteidigung im Rahmen der Organisation des Nordatlantikvertrages,e)zur Beteiligung an militärischen Aufgaben im Rahmen der Vereinten Nationen, der Organisation des Nordatlantikvertrages oder der Gemeinsamen Sicherheits- und Verteidigungspolitik der Europäischen Union,f)im Rahmen der nuklearen Teilhabe undg)zur Sicherung des deutschen Luftraums und des Luftraums des Gebietes der Organisation des Nordatlantikvertrages, im Rahmen mandatierter Auslandseinsätze, zur Landesverteidigung, im Spannungsfall oder im Rahmen des inneren Notstandes, im Rahmen nationaler Krisenvorsorge, zur Bündnisverteidigung im Rahmen der Organisation des Nordatlantikvertrages, zur Beteiligung an militärischen Aufgaben im Rahmen der Vereinten Nationen, der Organisation des Nordatlantikvertrages oder der Gemeinsamen Sicherheits- und Verteidigungspolitik der Europäischen Union, im Rahmen der nuklearen Teilhabe und zur Sicherung des deutschen Luftraums und des Luftraums des Gebietes der Organisation des Nordatlantikvertrages,
+1. Einsätzen, einschließlich der unmittelbaren Vorbereitung, sowie anderen Tätigkeiten der Streitkräfte, bei denen militärspezifische Besonderheiten der Anwendung der Absätze 1 bis 3 zwingend entgegenstehen, insbesondere
+
+a) im Rahmen mandatierter Auslandseinsätze,
+
+b) zur Landesverteidigung, im Spannungsfall oder im Rahmen des inneren Notstandes,
+
+c) im Rahmen nationaler Krisenvorsorge,
+
+d) zur Bündnisverteidigung im Rahmen der Organisation des Nordatlantikvertrages,
+
+e) zur Beteiligung an militärischen Aufgaben im Rahmen der Vereinten Nationen, der Organisation des Nordatlantikvertrages oder der Gemeinsamen Sicherheits- und Verteidigungspolitik der Europäischen Union,
+
+f) im Rahmen der nuklearen Teilhabe und
+
+g) zur Sicherung des deutschen Luftraums und des Luftraums des Gebietes der Organisation des Nordatlantikvertrages,
 
 2. Amtshilfe bei Naturkatastrophen oder besonders schweren Unglücksfällen und im Rahmen der dringenden Eilhilfe, humanitärer Hilfsdienste und Hilfeleistungen nach § 2 Absatz 2 Satz 3 des Parlamentsbeteiligungsgesetzes,
 
@@ -590,9 +866,19 @@ Urlaube nach § 28 Absatz 5 und den §§ 28a und 30a Absatz 7 sowie Zeiten einer
 
 (5) Eine Rechtsverordnung bestimmt für im Geschäftsbereich des Bundesministeriums der Verteidigung verwendete Soldaten das Nähere
 
-1. zur Regelung der Arbeitszeit, insbesondere a)zu ihrer Dauer,b)zu Möglichkeiten ihrer flexiblen Ausgestaltung,c)zur Kontrolle ihrer Einhaltung undd)zum Zeitausgleich, sowie zu ihrer Dauer, zu Möglichkeiten ihrer flexiblen Ausgestaltung, zur Kontrolle ihrer Einhaltung und zum Zeitausgleich, sowie
+1. zur Regelung der Arbeitszeit, insbesondere
+
+a) zu ihrer Dauer,
+
+b) zu Möglichkeiten ihrer flexiblen Ausgestaltung,
+
+c) zur Kontrolle ihrer Einhaltung und
+
+d) zum Zeitausgleich, sowie
 
 2. zur Gewährleistung eines bestmöglichen Arbeits- und Gesundheitsschutzes bei den Tätigkeiten nach Absatz 4.
+
+Eine Kontrolle der Einhaltung der Arbeitszeit mittels automatisierter Datenverarbeitungssysteme ist zulässig, soweit diese Systeme eine Mitwirkung des Soldaten erfordern. Die erhobenen Daten dürfen nur für Zwecke der Arbeitszeitkontrolle, der Wahrung arbeitsschutzrechtlicher Vorschriften und des gezielten Personaleinsatzes verwendet werden, soweit dies zur Aufgabenwahrnehmung der jeweils zuständigen Stelle erforderlich ist. In der Rechtsverordnung sind Löschfristen für die erhobenen Daten vorzusehen. Die Rechtsverordnung kann die Erprobung innovativer und flexibler Arbeitszeitmodelle mit Langzeitkonten gestatten und hierbei vorsehen, dass Erholungsurlaub auf Antrag einem Langzeitkonto gutgeschrieben werden darf. Die Rechtsverordnung kann auch das Ermessen bindende Vorgaben zur Bewilligung von Urlaub im Zusammenhang mit den Tätigkeiten nach Absatz 4 vorsehen.
 
 (6) Soldaten, die im Geschäftsbereich des Bundesministeriums der Verteidigung bei militärischen Stellen verwendet werden, in denen Teile von Streitkräften mehrerer Staaten zusammengeschlossen sind, können durch Rechtsverordnung von der Anwendung der Absätze 1 bis 3 und der Rechtsverordnung nach Absatz 5 ausgenommen werden.
 
@@ -600,9 +886,17 @@ Urlaube nach § 28 Absatz 5 und den §§ 28a und 30a Absatz 7 sowie Zeiten einer
 
 (1) Die höchstzulässige wöchentliche Arbeitszeit in einem Zeitraum von zwölf Monaten kann durch Rechtsverordnung längstens bis zum 31. Dezember 2030 von 48 auf 54 Stunden angehoben werden,
 
-1. soweit Soldaten eine der folgenden Tätigkeiten ausüben: a)als fliegende Besatzung zur Überwachung des nationalen Luftraums,b)als fliegende Besatzung im maritimen Such- oder Rettungsdienst oderc)als Schiffsbesatzung zur betriebstechnischen Überwachung seegehender Einheiten während Aufenthalten im Heimathafen, im Marinearsenal oder in Werften, und als fliegende Besatzung zur Überwachung des nationalen Luftraums, als fliegende Besatzung im maritimen Such- oder Rettungsdienst oder als Schiffsbesatzung zur betriebstechnischen Überwachung seegehender Einheiten während Aufenthalten im Heimathafen, im Marinearsenal oder in Werften, und
+1. soweit Soldaten eine der folgenden Tätigkeiten ausüben:
+
+a) als fliegende Besatzung zur Überwachung des nationalen Luftraums,
+
+b) als fliegende Besatzung im maritimen Such- oder Rettungsdienst oder
+
+c) als Schiffsbesatzung zur betriebstechnischen Überwachung seegehender Einheiten während Aufenthalten im Heimathafen, im Marinearsenal oder in Werften, und
 
 2. soweit die Tätigkeiten nach Nummer 1 andernfalls nicht im erforderlichen Umfang ausgeübt werden können.
+
+Sobald die Voraussetzungen für eine Anhebung nach Satz 1 nicht mehr erfüllt sind, ist die Rechtsverordnung aufzuheben. § 30c Absatz 1 bis 3 bleibt unberührt.
 
 (2) Für Soldaten, deren Arbeitszeit nach Absatz 1 Satz 1 angehoben ist, bestimmt eine Rechtsverordnung das Nähere zur Gewährleistung eines bestmöglichen Arbeits- und Gesundheitsschutzes.
 
@@ -726,8 +1020,6 @@ Der Soldat hat einen Anspruch auf Seelsorge und ungestörte Religionsausübung. 
 
 (2) Das Bundesministerium der Verteidigung kann in Einzelfällen Ausnahmen von Absatz 1 Nr. 1 zulassen, wenn dafür ein dienstliches Bedürfnis besteht.
 
-(3) Für Personen, deren erstmalige Berufung in ein Dienstverhältnis als Berufssoldat oder Soldat auf Zeit beabsichtigt ist, ist eine einfache Sicherheitsüberprüfung nach dem Sicherheitsüberprüfungsgesetz durchzuführen.
-
 ### § 38 — Hindernisse der Berufung
 
 (1) In das Dienstverhältnis eines Berufssoldaten oder eines Soldaten auf Zeit darf nicht berufen werden, wer
@@ -778,6 +1070,8 @@ In das Dienstverhältnis eines Berufssoldaten können berufen werden
 
 2. bei der Umwandlung die die Art des Dienstverhältnisses bestimmenden Worte nach Nummer 1.
 
+An Stelle der Worte "unter Berufung" können die Worte "ich berufe" verwendet werden.
+
 (2) Die Begründung und die Umwandlung werden mit dem Tag der Aushändigung der Ernennungsurkunde wirksam, wenn nicht in der Urkunde ausdrücklich ein späterer Tag bestimmt ist.
 
 (3) Wird bei der Berufung in das Dienstverhältnis eines Soldaten auf Zeit ein späterer Tag als der Tag der Aushändigung der Urkunde für das Wirksamwerden der Ernennung bestimmt, so hat der Soldat an diesem Tag seinen Dienst anzutreten. Die Ernennung ist vor ihrem Wirksamwerden zurückzunehmen, wenn sich herausstellt, dass die Berufung in das Dienstverhältnis eines Soldaten auf Zeit nach § 37 Abs. 1 und § 38 unzulässig ist.
@@ -796,8 +1090,7 @@ In das Dienstverhältnis eines Berufssoldaten können berufen werden
 
 (3) Für die Beförderung durch Aushändigung einer Urkunde gilt § 41 Abs. 2 und, wenn die Beförderung mehrerer Soldaten in einer Urkunde verfügt wird, § 41 Abs. 4 Satz 2 entsprechend. In Ausnahmefällen, insbesondere bei Aufenthalt des zu Befördernden außerhalb des Bundesgebietes, kann die ernennende Stelle die dienstliche Bekanntgabe der Beförderung anordnen. Insoweit gilt Absatz 2 entsprechend mit der Maßgabe, dass dem Soldaten die Urkunde oder die Ausfertigung alsbald auszuhändigen ist.
 
-## a): Beendigung des Dienstverhältnisses
-eines Berufssoldaten
+## a): Beendigung des Dienstverhältnisses eines Berufssoldaten
 
 ### § 43 — Beendigungsgründe
 
@@ -828,6 +1121,8 @@ eines Berufssoldaten
 1. eine Dienstzeit von mindestens fünf Jahren abgeleistet hat oder
 
 2. infolge einer Wehrdienstbeschädigung, die er sich ohne grobes Verschulden zugezogen hat, dienstunfähig geworden ist oder als dienstunfähig angesehen werden kann.
+
+Die Berechnung der Dienstzeit im Sinne der Nummer 1 regelt das Soldatenversorgungsgesetz.
 
 (6) Die Versetzung in den Ruhestand wird von der Stelle verfügt, die nach § 4 Abs. 2 für die Ernennung des Berufssoldaten zuständig wäre. Die Verfügung ist dem Berufssoldaten schriftlich zuzustellen. Sie kann bis zum Beginn des Ruhestandes widerrufen werden, wenn die Fortsetzung des Dienstverhältnisses unter Berücksichtigung der persönlichen, insbesondere häuslichen, beruflichen oder wirtschaftlichen Verhältnisse zumutbar ist oder wenn der Spannungs- oder Verteidigungsfall festgestellt ist. In den Fällen des Absatzes 2 ist dem Berufssoldaten wenigstens ein Jahr vor dem Tag des Ausscheidens mitzuteilen, dass seine Versetzung in den Ruhestand beabsichtigt ist; die Entscheidung, durch die er in den Ruhestand versetzt wird, muss ihm wenigstens drei Monate vor dem Tag des Ausscheidens zugestellt werden. In den Fällen des Absatzes 3 beginnt der Ruhestand mit dem Ende der drei Monate, die auf den Monat folgen, in dem die Versetzung in den Ruhestand dem Berufssoldaten mitgeteilt worden ist.
 
@@ -891,11 +1186,21 @@ eines Berufssoldaten
 
 8. wenn er ohne Genehmigung des Bundesministeriums der Verteidigung seinen Wohnsitz oder dauernden Aufenthalt außerhalb des Geltungsbereichs dieses Gesetzes nimmt.
 
+In den Fällen des Satzes 1 Nummer 2 kann das Bundesministerium der Verteidigung wegen besonderer Härte eine Ausnahme zulassen. In den Fällen des Satzes 1 Nummer 8 kann das Bundesministerium der Verteidigung seine Zuständigkeit auf andere Stellen übertragen.
+
 (2a) Ein Berufssoldat ist zu entlassen, wenn
 
-1. er als Einzelperson in schwerwiegender Weise Bestrebungen verfolgt oder verfolgt hat, a)die gegen die freiheitliche demokratische Grundordnung, den Bestand oder die Sicherheit des Bundes oder eines Landes gerichtet sind oder eine ungesetzliche Beeinträchtigung der Amtsführung der Verfassungsorgane des Bundes oder eines Landes oder ihrer Mitglieder zum Ziele haben,b)die durch Anwendung von Gewalt oder darauf gerichtete Vorbereitungshandlungen auswärtige Belange der Bundesrepublik Deutschland gefährden oderc)die gegen den Gedanken der Völkerverständigung (Artikel 9 Absatz 2 des Grundgesetzes), insbesondere gegen das friedliche Zusammenleben der Völker (Artikel 26 Absatz 1 des Grundgesetzes) gerichtet sind, und die gegen die freiheitliche demokratische Grundordnung, den Bestand oder die Sicherheit des Bundes oder eines Landes gerichtet sind oder eine ungesetzliche Beeinträchtigung der Amtsführung der Verfassungsorgane des Bundes oder eines Landes oder ihrer Mitglieder zum Ziele haben, die durch Anwendung von Gewalt oder darauf gerichtete Vorbereitungshandlungen auswärtige Belange der Bundesrepublik Deutschland gefährden oder die gegen den Gedanken der Völkerverständigung (Artikel 9 Absatz 2 des Grundgesetzes), insbesondere gegen das friedliche Zusammenleben der Völker (Artikel 26 Absatz 1 des Grundgesetzes) gerichtet sind, und
+1. er als Einzelperson in schwerwiegender Weise Bestrebungen verfolgt oder verfolgt hat,
+
+a) die gegen die freiheitliche demokratische Grundordnung, den Bestand oder die Sicherheit des Bundes oder eines Landes gerichtet sind oder eine ungesetzliche Beeinträchtigung der Amtsführung der Verfassungsorgane des Bundes oder eines Landes oder ihrer Mitglieder zum Ziele haben,
+
+b) die durch Anwendung von Gewalt oder darauf gerichtete Vorbereitungshandlungen auswärtige Belange der Bundesrepublik Deutschland gefährden oder
+
+c) die gegen den Gedanken der Völkerverständigung (Artikel 9 Absatz 2 des Grundgesetzes), insbesondere gegen das friedliche Zusammenleben der Völker (Artikel 26 Absatz 1 des Grundgesetzes) gerichtet sind, und
 
 2. sein Verbleiben in seinem Dienstverhältnis die militärische Ordnung oder das Vertrauen der Allgemeinheit in die Funktionsfähigkeit der Bundeswehr ernstlich gefährden würde.
+
+Ebenso wird entlassen, wer einen Personenzusammenschluss nachdrücklich unterstützt oder unterstützt hat, der seinerseits die in Satz 1 genannten Bestrebungen verfolgt oder verfolgt hat.
 
 (2b) Das bis zur Unanfechtbarkeit der Entlassungsverfügung nach Absatz 2a zu gewährende Überbrückungsgeld regelt das Soldatenversorgungsgesetz.
 
@@ -906,6 +1211,8 @@ eines Berufssoldaten
 1. in ein Beamtenverhältnis als Ehrenbeamter oder
 
 2. als Professor, Juniorprofessor, wissenschaftlicher oder künstlerischer Mitarbeiter an einer nach Landesrecht staatlich anerkannten oder genehmigten Hochschule, deren Personal im Dienste des Bundes steht, in ein Beamtenverhältnis auf Zeit
+
+berufen wird. Satz 1 gilt ebenfalls nicht, solange das Bundesministerium der Verteidigung oder eine von ihm bestimmte Stelle in seinem Geschäftsbereich der Entlassung nach Satz 1 nicht zugestimmt hat. Die Zustimmung ist zu erteilen, wenn der Soldat nach Absatz 3 seine Entlassung verlangen könnte. Im Übrigen kann die Zustimmung unter Berücksichtigung der dienstlichen Interessen der Bundeswehr erteilt werden.
 
 (4) Hat der Berufssoldat Elternzeit nach § 28 Abs. 7 im Anschluss an ein Studium oder eine Fachausbildung in Anspruch genommen, verlängert sich die Dienstzeit nach Absatz 3 um diese Zeit entsprechend, soweit das Studium oder die Fachausbildung mehr als sechs Monate gedauert hat; die Höchstdauer von zehn Jahren bleibt unberührt. Gleiches gilt für einen Berufssoldaten, der eine Teilzeitbeschäftigung nach § 30a in Anspruch genommen hat; die Dienstzeit nach Absatz 3 verlängert sich um die Differenz der Teilzeitbeschäftigung zur Vollzeitbeschäftigung.
 
@@ -951,6 +1258,8 @@ Der Berufssoldat verliert seine Rechtsstellung, wenn gegen ihn durch Urteil eine
 
 3. auf Freiheitsstrafe von mindestens sechs Monaten wegen Bestechlichkeit, soweit sich die Tat auf eine Diensthandlung im Wehrdienst bezieht.
 
+Entsprechendes gilt, wenn der Berufssoldat auf Grund einer Entscheidung des Bundesverfassungsgerichts gemäß Artikel 18 des Grundgesetzes ein Grundrecht verwirkt hat.
+
 ### § 49 — Folgen der Entlassung und des Verlustes der Rechtsstellung eines Berufssoldaten
 
 (1) Die Zugehörigkeit des Berufssoldaten zur Bundeswehr endet mit der Beendigung seines Dienstverhältnisses durch Entlassung nach § 46 oder durch Verlust seiner Rechtsstellung als Berufssoldat nach § 48.
@@ -970,6 +1279,8 @@ Der Berufssoldat verliert seine Rechtsstellung, wenn gegen ihn durch Urteil eine
 4. seine Rechtsstellung verloren hat oder
 
 5. durch Urteil in einem gerichtlichen Disziplinarverfahren aus dem Dienstverhältnis entfernt worden ist,
+
+muss die entstandenen Kosten des Studiums oder der Fachausbildung erstatten. Unter den gleichen Voraussetzungen muss ein früherer Berufssoldat in der Laufbahn der Offiziere des Sanitätsdienstes das ihm als Sanitätsoffizieranwärter gewährte Ausbildungsgeld erstatten. Auf die Erstattung kann ganz oder teilweise verzichtet werden, wenn sie für den früheren Soldaten eine besondere Härte bedeuten würde. Gestundete Erstattungsbeträge sind nach Ablauf eines Monats nach der Bekanntgabe des Rückforderungsbescheids bis zum Ablauf des Kalendermonats vor der Zahlung mit 5 Prozentpunkten über dem jeweiligen Basiszinssatz nach § 247 des Bürgerlichen Gesetzbuchs zu verzinsen.
 
 (5) Einem entlassenen Berufssoldaten kann das Bundesministerium der Verteidigung die Erlaubnis erteilen, seinen Dienstgrad mit dem Zusatz "außer Dienst (a. D.)" zu führen. Die Erlaubnis ist zurückzunehmen, wenn der frühere Berufssoldat sich ihrer als nicht würdig erweist. Das Bundesministerium der Verteidigung kann seine Zuständigkeit auf andere Stellen übertragen.
 
@@ -1007,12 +1318,19 @@ Wird ein Urteil mit den Folgen des § 48 im Wiederaufnahmeverfahren durch ein Ur
 
 1. gegen den wegen einer Tat, die er vor der Beendigung seines Dienstverhältnisses begangen hat, eine Entscheidung ergangen ist, die nach § 48 zum Verlust seiner Rechtsstellung als Berufssoldat geführt hätte, oder
 
-2. der wegen einer nach Beendigung seines Dienstverhältnisses begangenen Tat durch ein deutsches Gericht im Geltungsbereich des Grundgesetzesa)wegen einer vorsätzlichen Tat zu Freiheitsstrafe von mindestens zwei Jahren oderb)wegen einer vorsätzlichen Tat, die nach den Vorschriften über Friedensverrat, Hochverrat, Gefährdung des demokratischen Rechtsstaates oder Landesverrat, Gefährdung der äußeren Sicherheit oder Volksverhetzung strafbar ist, zu Freiheitsstrafe von mindestens sechs Monaten wegen einer vorsätzlichen Tat zu Freiheitsstrafe von mindestens zwei Jahren oder wegen einer vorsätzlichen Tat, die nach den Vorschriften über Friedensverrat, Hochverrat, Gefährdung des demokratischen Rechtsstaates oder Landesverrat, Gefährdung der äußeren Sicherheit oder Volksverhetzung strafbar ist, zu Freiheitsstrafe von mindestens sechs Monaten verurteilt worden ist,
+2. der wegen einer nach Beendigung seines Dienstverhältnisses begangenen Tat durch ein deutsches Gericht im Geltungsbereich des Grundgesetzes
+
+a) wegen einer vorsätzlichen Tat zu Freiheitsstrafe von mindestens zwei Jahren oder
+
+b) wegen einer vorsätzlichen Tat, die nach den Vorschriften über Friedensverrat, Hochverrat, Gefährdung des demokratischen Rechtsstaates oder Landesverrat, Gefährdung der äußeren Sicherheit oder Volksverhetzung strafbar ist, zu Freiheitsstrafe von mindestens sechs Monaten
+
+verurteilt worden ist,
+
+verliert seinen Dienstgrad und seine Ansprüche auf Versorgung mit Ausnahme der Beschädigtenversorgung. Entsprechendes gilt, wenn ein Berufssoldat im Ruhestand oder ein früherer Berufssoldat auf Grund einer Entscheidung des Bundesverfassungsgerichts gemäß Artikel 18 des Grundgesetzes ein Grundrecht verwirkt hat. § 52 gilt entsprechend.
 
 (2) § 30 Abs. 2 des Wehrpflichtgesetzes findet keine Anwendung.
 
-## b): Beendigung des Dienstverhältnisses
-eines Soldaten auf Zeit
+## b): Beendigung des Dienstverhältnisses eines Soldaten auf Zeit
 
 ### § 54 — Beendigungsgründe
 
@@ -1031,6 +1349,8 @@ eines Soldaten auf Zeit
 1. allgemein durch Rechtsverordnung oder
 
 2. in Einzelfällen durch das Bundesministerium der Verteidigung
+
+um einen Zeitraum von bis zu drei Monaten verlängert werden.
 
 (4) Ein Soldat auf Zeit, dessen Rechte und Pflichten auf Grund der §§ 5, 6, 8 und 36 des Abgeordnetengesetzes oder entsprechender Rechtsvorschriften ruhen, kann auf seinen Antrag zu Dienstleistungen nach § 60 bis zu drei Monaten Dauer herangezogen werden.
 
@@ -1055,6 +1375,8 @@ eines Soldaten auf Zeit
 5. ein Feldwebelanwärter, der sich nicht zum Feldwebel eignet, und
 
 6. ein Unteroffizieranwärter, der sich nicht zum Unteroffizier eignet.
+
+Ist er zuvor in einer anderen Laufbahn verwendet worden, soll er nicht entlassen, sondern in diese zurückgeführt werden, soweit er noch einen dieser Laufbahn entsprechenden Dienstgrad führt.
 
 (5) Ein Soldat auf Zeit kann während der ersten vier Dienstjahre fristlos entlassen werden, wenn er seine Dienstpflichten schuldhaft verletzt hat und sein Verbleiben in seinem Dienstverhältnis die militärische Ordnung oder das Ansehen der Bundeswehr ernstlich gefährden würde.
 
@@ -1084,8 +1406,9 @@ eines Soldaten auf Zeit
 
 6. durch Urteil in einem gerichtlichen Disziplinarverfahren aus dem Dienstverhältnis entfernt worden ist.
 
-### § 57 — Wiederaufnahme des Verfahrens, Verurteilungen nach
-Beendigung des Dienstverhältnisses
+Unter den gleichen Voraussetzungen muss ein früherer Soldat auf Zeit in der Laufbahn der Offiziere des Sanitätsdienstes das ihm als Sanitätsoffizieranwärter gewährte Ausbildungsgeld erstatten. Auf die Erstattung kann ganz oder teilweise verzichtet werden, wenn sie für den früheren Soldaten eine besondere Härte bedeuten würde. Gestundete Erstattungsbeträge sind nach Ablauf eines Monats nach der Bekanntgabe des Rückforderungsbescheids bis zum Ablauf des Kalendermonats vor der Zahlung mit 5 Prozentpunkten über dem jeweiligen Basiszinssatz nach § 247 des Bürgerlichen Gesetzbuchs zu verzinsen.
+
+### § 57 — Wiederaufnahme des Verfahrens, Verurteilungen nach Beendigung des Dienstverhältnisses
 
 (1) Für die Wiederaufnahme des Verfahrens und für die Folgen von Verurteilungen nach Beendigung des Dienstverhältnisses als Soldat auf Zeit gelten die §§ 52 und 53 entsprechend.
 
@@ -1187,6 +1510,8 @@ Regelungen in anderen Gesetzen oder Rechtsverordnungen, die an die Ableistung de
 
 2. Personalbearbeitung, wenn die Person in der Bereitschaftserklärung nach § 15a des Wehrpflichtgesetzes Interesse an einem Wehrdienst bekundet.
 
+Das Bundesamt für das Personalmanagement der Bundeswehr hat die in einer freiwillig abgegebenen Bereitschaftserklärung angegebenen Daten unverzüglich zu löschen, sofern die Person bekundet hat, dass sie kein Interesse an einem Wehrdienst hat oder wenn die Daten zur Personalbearbeitung nicht mehr benötigt werden. Die Daten sind ebenfalls unverzüglich zu löschen, wenn es innerhalb von drei Jahren nach der Übersendung von Informationen über Tätigkeiten in den Streitkräften nach Satz 1 Nummer 1 nicht zu einer Kontaktaufnahme durch die betroffene Person gekommen ist.
+
 ## 1.: Umfang und Arten der Dienstleistungen
 
 ### § 59 — Personenkreis
@@ -1201,7 +1526,9 @@ Regelungen in anderen Gesetzen oder Rechtsverordnungen, die an die Ableistung de
 
 3. mit seiner freiwilligen schriftlichen Verpflichtung auch bis zum Ablauf des Monats, in dem er das 65. Lebensjahr vollendet hat,
 
-(3) Andere als die in den Absätzen 1 und 2 genannten Personen können auf Grund freiwilliger schriftlicher Verpflichtung bis zum Ablauf des Monats, in dem sie das 65. Lebensjahr vollenden, zu den in § 60 genannten Dienstleistungen herangezogen werden. § 9 Absatz 2 und § 37 Absatz 3 gelten entsprechend. Personen, denen auf Grund einer Wehrdienstleistung ein höherer Dienstgrad nicht nur für die Dauer der Verwendung verliehen worden ist, können auch ohne freiwillige Verpflichtung bis zum Ablauf des Monats, in dem sie das 60. Lebensjahr vollenden, herangezogen werden
+zu den in § 60 genannten Dienstleistungen herangezogen werden. Absatz 1 Satz 2 gilt entsprechend.
+
+(3) Andere als die in den Absätzen 1 und 2 genannten Personen können auf Grund freiwilliger schriftlicher Verpflichtung bis zum Ablauf des Monats, in dem sie das 65. Lebensjahr vollenden, zu den in § 60 genannten Dienstleistungen herangezogen werden. § 9 Absatz 2 gilt entsprechend. Personen, denen auf Grund einer Wehrdienstleistung ein höherer Dienstgrad nicht nur für die Dauer der Verwendung verliehen worden ist, können auch ohne freiwillige Verpflichtung bis zum Ablauf des Monats, in dem sie das 60. Lebensjahr vollenden, herangezogen werden
 
 1. zum unbefristeten Wehrdienst im Spannungs- oder Verteidigungsfall und
 
@@ -1267,6 +1594,14 @@ Dienstleistungen sind
 
 2. der Bewältigung anders nicht rechtzeitig zu bewältigender Auftragsspitzen.
 
+Er ist nur zulässig, wenn für Reservisten
+
+1. eine Wiederverwendung als Berufssoldat oder
+
+2. eine erneute Berufung in das Dienstverhältnis eines Soldaten auf Zeit
+
+nicht möglich ist.
+
 (2) Wehrdienst zur temporären Verbesserung der Einsatzbereitschaft darf höchstens zehn Monate im Kalenderjahr geleistet werden. Er wird auf die Gesamtdauer der Übungen nach § 61 Absatz 2 nicht angerechnet.
 
 ## 2.: Dienstleistungsausnahmen
@@ -1313,11 +1648,27 @@ Von Dienstleistungen sind befreit
 
 (4) Auf Antrag soll ein Dienstleistungspflichtiger von einer Dienstleistung zeitlich befristet zurückgestellt werden, wenn und solange die Heranziehung zur Dienstleistung für ihn wegen persönlicher, insbesondere häuslicher, wirtschaftlicher oder beruflicher Gründe eine besondere, im Bereitschafts-, Spannungs- und Verteidigungsfall eine unzumutbare Härte bedeuten würde. Eine besondere Härte liegt in der Regel vor, wenn
 
-1. im Fall der Heranziehung des Dienstleistungspflichtigena)die Versorgung seiner Familie, hilfsbedürftiger Angehöriger oder anderer hilfsbedürftiger Personen, für deren Lebensunterhalt er aus rechtlicher oder sittlicher Verpflichtung aufzukommen hat, gefährdet würde oderb)für Verwandte ersten Grades besondere Notstände zu erwarten sind, die Versorgung seiner Familie, hilfsbedürftiger Angehöriger oder anderer hilfsbedürftiger Personen, für deren Lebensunterhalt er aus rechtlicher oder sittlicher Verpflichtung aufzukommen hat, gefährdet würde oder für Verwandte ersten Grades besondere Notstände zu erwarten sind,
+1. im Fall der Heranziehung des Dienstleistungspflichtigen
+
+a) die Versorgung seiner Familie, hilfsbedürftiger Angehöriger oder anderer hilfsbedürftiger Personen, für deren Lebensunterhalt er aus rechtlicher oder sittlicher Verpflichtung aufzukommen hat, gefährdet würde oder
+
+b) für Verwandte ersten Grades besondere Notstände zu erwarten sind,
 
 2. der Dienstleistungspflichtige für die Erhaltung und Fortführung eines eigenen Betriebes unentbehrlich ist,
 
-3. die Heranziehung des Dienstleistungspflichtigen a)eine zu einem schulischen Abschluss führende Ausbildung,b)ein Hochschulstudium, bei dem zum vorgesehenen Diensteintritt das dritte Semester erreicht ist,c)einen zum vorgesehenen Diensteintritt begonnenen dualen Bildungsgang (Studium mit studienbegleitender betrieblicher Ausbildung), dessen Regelstudienzeit acht Semester nicht überschreitet und bei dem das Studium spätestens drei Monate nach Beginn der betrieblichen Ausbildung aufgenommen wird,d)einen zum vorgesehenen Diensteintritt zu einem Drittel absolvierten sonstigen Ausbildungsabschnitt odere)eine bereits begonnene Berufsausbildungunterbrechen oder die Aufnahme einer rechtsverbindlich zugesagten oder vertraglich gesicherten Berufsausbildung verhindern würde. eine zu einem schulischen Abschluss führende Ausbildung, ein Hochschulstudium, bei dem zum vorgesehenen Diensteintritt das dritte Semester erreicht ist, einen zum vorgesehenen Diensteintritt begonnenen dualen Bildungsgang (Studium mit studienbegleitender betrieblicher Ausbildung), dessen Regelstudienzeit acht Semester nicht überschreitet und bei dem das Studium spätestens drei Monate nach Beginn der betrieblichen Ausbildung aufgenommen wird, einen zum vorgesehenen Diensteintritt zu einem Drittel absolvierten sonstigen Ausbildungsabschnitt oder eine bereits begonnene Berufsausbildung
+3. die Heranziehung des Dienstleistungspflichtigen
+
+a) eine zu einem schulischen Abschluss führende Ausbildung,
+
+b) ein Hochschulstudium, bei dem zum vorgesehenen Diensteintritt das dritte Semester erreicht ist,
+
+c) einen zum vorgesehenen Diensteintritt begonnenen dualen Bildungsgang (Studium mit studienbegleitender betrieblicher Ausbildung), dessen Regelstudienzeit acht Semester nicht überschreitet und bei dem das Studium spätestens drei Monate nach Beginn der betrieblichen Ausbildung aufgenommen wird,
+
+d) einen zum vorgesehenen Diensteintritt zu einem Drittel absolvierten sonstigen Ausbildungsabschnitt oder
+
+e) eine bereits begonnene Berufsausbildung
+
+unterbrechen oder die Aufnahme einer rechtsverbindlich zugesagten oder vertraglich gesicherten Berufsausbildung verhindern würde.
 
 (5) Von Dienstleistungen kann ein Dienstleistungspflichtiger ferner zurückgestellt werden, wenn gegen ihn ein Strafverfahren anhängig ist, in dem Freiheitsstrafe, Strafarrest, Jugendstrafe oder eine freiheitsentziehende Maßregel der Besserung und Sicherung zu erwarten ist, oder wenn seine Heranziehung die militärische Ordnung oder das Ansehen der Bundeswehr ernstlich gefährden würde.
 
@@ -1399,8 +1750,7 @@ Ungediente Personen, die sich gemäß § 59 Abs. 3 Satz 1 freiwillig zu Dienstle
 
 Dienstleistungspflichtige, die bereits in der Bundeswehr gedient haben, werden nach Feststellung ihrer Verfügbarkeit durch die Wehrersatzbehörden zu Dienstleistungen herangezogen. Sie sind zu hören, wenn seit dem Ausscheiden aus dem Wehrdienst mehr als drei Jahre verstrichen sind, und auf Antrag oder, wenn Anhaltspunkte für eine Veränderung des Gesundheitszustandes vorliegen oder dies für eine vorgesehene Verwendung im Wehrdienst erforderlich ist, erneut ärztlich zu untersuchen. Auf die Untersuchung finden § 17a Absatz 2 bis 4 sowie § 71 Satz 5 und 6 entsprechende Anwendung. Die Dienstleistungspflichtigen haben sich nach Aufforderung durch die Karrierecenter der Bundeswehr vorzustellen und ärztlich untersuchen zu lassen. Sie haben sich entsprechend dem Heranziehungsbescheid zu Dienstleistungen im Geschäftsbereich des Bundesministeriums der Verteidigung zu stellen. § 72 Abs. 1 und 3 gilt entsprechend.
 
-## 4.: Beendigung der Dienstleistungen und Verlust des
-Dienstgrades
+## 4.: Beendigung der Dienstleistungen und Verlust des Dienstgrades
 
 ### § 74 — Beendigung der Dienstleistungen
 
@@ -1536,6 +1886,8 @@ Die Dienstleistungen enden
 
 4. das Geschäftszeichen.
 
+Das Bundesverwaltungsamt hat diese Daten jeweils unter Angabe der ausschreibenden Behörde zu speichern.
+
 (2) Das Bundesverwaltungsamt hat die Daten zu dem in Absatz 1 genannten Zweck in regelmäßigen Abständen in einer Datei zusammengefasst folgenden Stellen zu übermitteln:
 
 1. den Wehrersatzbehörden,
@@ -1543,6 +1895,8 @@ Die Dienstleistungen enden
 2. dem Auswärtigen Amt,
 
 3. den Behörden, die für die polizeiliche Kontrolle des grenzüberschreitenden Verkehrs zuständig sind.
+
+Diese Stellen dürfen die Daten zu dem Zweck, zu dem sie ihnen übermittelt worden sind, verarbeiten. Wird diesen Stellen der Aufenthaltsort eines Dienstleistungspflichtigen bekannt, haben sie ihn der ausschreibenden Behörde mitzuteilen, soweit keine besonderen Verwendungsregelungen entgegenstehen. Sodann löschen sie unverzüglich die ihnen vom Bundesverwaltungsamt übermittelten Daten der betroffenen Person. Die ausschreibende Behörde unterrichtet das Bundesverwaltungsamt sowie die übrigen Stellen nach Satz 1 davon, dass der Aufenthaltsort festgestellt worden und eine weitere Speicherung nicht mehr erforderlich ist. Diese Stellen haben die Daten der betroffenen Person nach der Unterrichtung zu löschen.
 
 (3) Die ausschreibende Behörde unterrichtet das Bundesverwaltungsamt rechtzeitig, wenn für eine betroffene Person die Dienstleistungspflicht nach § 59 Abs. 1 bis 3 endet. Das Bundesverwaltungsamt hat die Daten der betroffenen Person spätestens mit Ende der Dienstleistungspflicht zu löschen; Gleiches gilt für die übrigen Stellen nach Absatz 2 Satz 1, die durch das Bundesverwaltungsamt über das Ende der Dienstleistungspflicht unverzüglich zu unterrichten sind.
 
@@ -1582,8 +1936,7 @@ Für Wehrpflichtige nach § 1 des Wehrpflichtgesetzes ist im Spannungs- oder Ver
 
 (4) Soweit Aufgaben des Bundesministeriums der Verteidigung in den Geschäftsbereich eines anderen Bundesministeriums übertragen worden sind, ist vor allen Klagen ein Vorverfahren nach den Vorschriften des 8. Abschnitts der Verwaltungsgerichtsordnung durchzuführen. Den Widerspruchsbescheid erlässt das Bundesministerium der Verteidigung. Es kann die Entscheidung durch allgemeine Anordnung anderen Behörden übertragen. Die Anordnung ist im Bundesgesetzblatt zu veröffentlichen.
 
-## 2.: Rechtsbehelfe und Rechtsmittel gegen
-Verwaltungsakte nach dem Vierten Abschnitt
+## 2.: Rechtsbehelfe und Rechtsmittel gegen Verwaltungsakte nach dem Vierten Abschnitt
 
 ### § 83 — Besondere Vorschriften für das Vorverfahren
 
@@ -1643,11 +1996,28 @@ Ein Bewerber nach § 87 Abs. 1, der in das Dienstverhältnis eines Berufssoldate
 
 2. in den übrigen Fällen zum Zweck der Weiterleitung an die zuständige Stelle an das Bundesamt für das Personalmanagement der Bundeswehr.
 
+Die Mitteilungen sind als "Vertrauliche Personalsache" zu kennzeichnen. Im Fall des Satzes 1 Nr. 2 dürfen nur die Personendaten des Beschuldigten, die für die Ermittlung der zuständigen Stelle erforderlich sind, dem Bundesamt für das Personalmanagement der Bundeswehr zugänglich gemacht werden; die übrigen Daten sind ihm zur Weiterleitung in einem verschlossenen Umschlag zu übermitteln.
+
 ### § 90 — Organisationsgesetz
 
 Die Organisation der Verteidigung, insbesondere die Spitzengliederung der Bundeswehr und die endgültige Organisation des Bundesministeriums der Verteidigung, bleiben besonderer gesetzlicher Regelung vorbehalten.
 
 ### § 91 — Aufwuchs des aktiven militärischen Personals und der Reserve
+
+(1) Bis 2035 ist der Aufwuchs der Streitkräfte auf 460 000 Soldatinnen und Soldaten, davon bis zu 260 000 aktive Soldatinnen und Soldaten und mindestens 200 000 Reservistinnen und Reservisten zur Erfüllung der NATO-Fähigkeitsziele, vorgesehen. Dem liegt folgender Aufwuchspfad zugrunde:
+
+| Jahr | Aktive Soldatinnen und Soldaten | Reservistinnen und Reservisten |
+| --- | --- | --- |
+| 2026 | 186 000 bis 190 000 | 70 000 bis 80 000 |
+| 2027 | 190 000 bis 193 000 | 80 000 bis 100 000 |
+| 2028 | 193 000 bis 198 000 | 100 000 bis 120 000 |
+| 2029 | 198 000 bis 205 000 | 120 000 bis 140 000 |
+| 2030 | 204 000 bis 212 000 | 140 000 bis 160 000 |
+| 2031 | 210 000 bis 220 000 | 160 000 bis 180 000 |
+| 2032 | 218 000 bis 230 000 | 180 000 bis 200 000 |
+| 2033 | 228 000 bis 242 000 | mindestens 200 000 |
+| 2034 | 240 000 bis 256 000 | mindestens 200 000 |
+| 2035 | 255 000 bis 270 000 | mindestens 200 000 |
 
 (2) Die Festlegung der zahlenmäßigen Stärke der Streitkräfte durch den Haushaltsplan gemäß Artikel 87a Absatz 1 Satz 2 des Grundgesetzes bleibt davon unberührt.
 
@@ -1711,42 +2081,206 @@ In der Rechtsverordnung nach § 27 Abs. 1 kann für die Dauer des Spannungs- ode
 
 3. Erstattung der Kosten für die Bestattung eines Soldaten in einem Ehrengrab der Bundeswehr nach § 31 Absatz 9.
 
-(4) Das Bundesministerium der Verteidigung erlässt im Einvernehmen mit dem Bundesministerium des Innern die Rechtsverordnung über die Festlegung der Verwendungen mit besonders hohen Sicherheitsanforderungen nach § 3a Absatz 2.
-
-(5) Die Rechtsverordnung nach Absatz 1 Nr. 9 bedarf der Zustimmung des Bundesrates.
+(4) Die Rechtsverordnung nach Absatz 1 Nr. 9 bedarf der Zustimmung des Bundesrates.
 
 > (+++ § 93 Abs. 2 Nr. 9: Aufgrund der rückwirkenden Einfügung der Nr. 3 durch Art. 5 Nr. 10 Buchst. a G v. 20.8.2021 I 3932 mWv 1.1.2021 wird die frühere Nr. 8 ab dem 7.7.2021 die Nr. 9 +++)
 
-### § 94 — Übergangsvorschrift aus Anlass des Änderungsgesetzes vom 24. Februar 1983
-(BGBl. I S. 179)
+### § 94 — Übergangsvorschrift aus Anlass des Änderungsgesetzes vom 24. Februar 1983 (BGBl. I S. 179)
 
 Auf Berufssoldaten und Soldaten auf Zeit, die vor dem 2. März 1983 ein Studium oder eine Fachausbildung im Rahmen ihrer militärischen Ausbildung abgeschlossen haben, sind die bisherigen Vorschriften anzuwenden.
 
-### § 95 — Übergangsvorschrift aus Anlass des Änderungsgesetzes
-vom 6. Dezember 1990 (BGBl. I S. 2588)
+### § 95 — Übergangsvorschrift aus Anlass des Änderungsgesetzes vom 6. Dezember 1990 (BGBl. I S. 2588)
 
 Die Vorschriften der § 40 Abs. 4, § 46 Abs. 4 finden nur auf Soldaten auf Zeit und Berufssoldaten Anwendung, die Elternzeit nach Inkrafttreten des Vierzehnten Gesetzes zur Änderung des Soldatengesetzes vom 6. Dezember 1990 (BGBl. I S. 2588) beantragt haben.
 
 ### § 96 — Übergangsvorschrift aus Anlass des Dienstrechtsneuordnungsgesetzes
 
+(1) Abweichend von § 45 Abs. 1 Nr. 1 wird die allgemeine Altersgrenze in den Jahren 2008 bis 2012 auf das vollendete 62. Lebensjahr festgesetzt und ab dem Jahr 2013 wie folgt angehoben:
+
+| im Jahr | Anhebung um Monate | Anspruch ab Alter |  |
+| --- | --- | --- | --- |
+| Jahr | Monat |  |  |
+| 2013 | 3 | 62 | 3 |
+| 2014 | 6 | 62 | 6 |
+| 2015 | 9 | 62 | 9 |
+| 2016 | 12 | 63 | 0 |
+| 2017 | 15 | 63 | 3 |
+| 2018 | 18 | 63 | 6 |
+| 2019 | 21 | 63 | 9 |
+| 2020 | 24 | 64 | 0 |
+| 2021 | 27 | 64 | 3 |
+| 2022 | 30 | 64 | 6 |
+| 2023 | 33 | 64 | 9 |
+
 (2) Abweichend von § 45 Abs. 2 werden die besonderen Altersgrenzen wie folgt festgesetzt:
 
 1. für Generale sowie für Offiziere in den Laufbahnen des Sanitätsdienstes, des Militärmusikdienstes und des Geoinformationsdienstes der Bundeswehr wird bis zum 31. Dezember 2012 keine besondere Altersgrenze festgesetzt,
 
-2. für nicht von Nummer 1 erfasste Oberste a)in den Jahren 2008 bis 2012 die Vollendung des 61. Lebensjahres, hiervon abweichend des 60. Lebensjahres für vor dem 1. Januar 1999 zum Berufssoldaten ernannte Oberste in der Besoldungsgruppe A 16,b)ab dem Jahr 2013 die Vollendung des 61. Lebensjahres mit folgenden Anhebungen: im JahrAnhebung um MonateErreichen mit AlterJahrMonat2013 161 12014 261 22015 361 32016 461 42017 561 52018 661 62019 761 72020 861 82021 961 920221061102023116111Dies gilt mit der Maßgabe, dass vor dem 1. Januar 1999 zum Berufssoldaten ernannte Oberste in der Besoldungsgruppe A 16 die besondere Altersgrenze aa)in den Jahren 2013 und 2014 mit Vollendung des 60. Lebensjahres,bb)in den Jahren 2015 bis 2023 mit Vollendung des 61. Lebensjahres mit folgenden Anhebungen erreichen:im JahrAnhebung um MonateErreichen mit AlterJahrMonat2015 061 02016 161 12017 261 22018 361 32019 461 42020 561 52021 661 62022 861 82023106110 in den Jahren 2008 bis 2012 die Vollendung des 61. Lebensjahres, hiervon abweichend des 60. Lebensjahres für vor dem 1. Januar 1999 zum Berufssoldaten ernannte Oberste in der Besoldungsgruppe A 16, ab dem Jahr 2013 die Vollendung des 61. Lebensjahres mit folgenden Anhebungen: im JahrAnhebung um MonateErreichen mit AlterJahrMonat2013 161 12014 261 22015 361 32016 461 42017 561 52018 661 62019 761 72020 861 82021 961 920221061102023116111 Dies gilt mit der Maßgabe, dass vor dem 1. Januar 1999 zum Berufssoldaten ernannte Oberste in der Besoldungsgruppe A 16 die besondere Altersgrenze aa)in den Jahren 2013 und 2014 mit Vollendung des 60. Lebensjahres,bb)in den Jahren 2015 bis 2023 mit Vollendung des 61. Lebensjahres mit folgenden Anhebungen erreichen:im JahrAnhebung um MonateErreichen mit AlterJahrMonat2015 061 02016 161 12017 261 22018 361 32019 461 42020 561 52021 661 62022 861 82023106110 in den Jahren 2013 und 2014 mit Vollendung des 60. Lebensjahres, in den Jahren 2015 bis 2023 mit Vollendung des 61. Lebensjahres mit folgenden Anhebungen erreichen: im JahrAnhebung um MonateErreichen mit AlterJahrMonat2015 061 02016 161 12017 261 22018 361 32019 461 42020 561 52021 661 62022 861 82023106110
+2. für nicht von Nummer 1 erfasste Oberste
 
-3. für nicht von Nummer 1 erfasste Oberstleutnante a)in den Jahren 2008 bis 2012 die Vollendung des 59. Lebensjahres, hiervon abweichend des 58. Lebensjahres für vor dem 1. Januar 1999 zum Berufssoldaten ernannte Oberstleutnante in der Besoldungsgruppe A 14,b)ab dem Jahr 2013 die Vollendung des 59. Lebensjahres mit folgenden Anhebungen:im JahrAnhebung um MonateErreichen mit AlterJahrMonat2013 259 22014 459 42015 659 62016 859 8201710591020181260 020191460 220201660 420211860 620222060 82023226010Dies gilt mit der Maßgabe, dass vor dem 1. Januar 1999 zum Berufssoldaten ernannte Oberstleutnante in der Besoldungsgruppe A 14 die besondere Altersgrenze aa)in den Jahren 2013 und 2014 mit Vollendung des 58. Lebensjahres,bb)in den Jahren 2015 bis 2023 mit Vollendung des 59. Lebensjahres mit folgenden Anhebungen erreichen:im JahrAnhebung um MonateErreichen mit AlterJahrMonat2015 059 02016 259 22017 459 42018 659 62019 859 8202010591020211260 020221660 420232060 8 in den Jahren 2008 bis 2012 die Vollendung des 59. Lebensjahres, hiervon abweichend des 58. Lebensjahres für vor dem 1. Januar 1999 zum Berufssoldaten ernannte Oberstleutnante in der Besoldungsgruppe A 14, ab dem Jahr 2013 die Vollendung des 59. Lebensjahres mit folgenden Anhebungen: im JahrAnhebung um MonateErreichen mit AlterJahrMonat2013 259 22014 459 42015 659 62016 859 8201710591020181260 020191460 220201660 420211860 620222060 82023226010 Dies gilt mit der Maßgabe, dass vor dem 1. Januar 1999 zum Berufssoldaten ernannte Oberstleutnante in der Besoldungsgruppe A 14 die besondere Altersgrenze aa)in den Jahren 2013 und 2014 mit Vollendung des 58. Lebensjahres,bb)in den Jahren 2015 bis 2023 mit Vollendung des 59. Lebensjahres mit folgenden Anhebungen erreichen:im JahrAnhebung um MonateErreichen mit AlterJahrMonat2015 059 02016 259 22017 459 42018 659 62019 859 8202010591020211260 020221660 420232060 8 in den Jahren 2013 und 2014 mit Vollendung des 58. Lebensjahres, in den Jahren 2015 bis 2023 mit Vollendung des 59. Lebensjahres mit folgenden Anhebungen erreichen: im JahrAnhebung um MonateErreichen mit AlterJahrMonat2015 059 02016 259 22017 459 42018 659 62019 859 8202010591020211260 020221660 420232060 8
+a) in den Jahren 2008 bis 2012 die Vollendung des 61. Lebensjahres, hiervon abweichend des 60. Lebensjahres für vor dem 1. Januar 1999 zum Berufssoldaten ernannte Oberste in der Besoldungsgruppe A 16,
 
-4. für nicht von Nummer 1 erfasste Majore und Stabshauptleute a)in den Jahren 2008 bis 2012 die Vollendung des 57. Lebensjahres, hiervon abweichend des 56. Lebensjahres für vor dem 1. Januar 1999 zum Berufssoldaten ernannte Majore,b)ab dem Jahr 2013 die Vollendung des 57. Lebensjahres mit folgenden Anhebungen:im JahrAnhebung um MonateErreichen mit AlterJahrMonat2013 257 22014 457 42015 657 62016 857 8201710571020181258 020191458 220201658 420211858 620222058 82023225810Dies gilt mit der Maßgabe, dass vor dem 1. Januar 1999 zum Berufssoldaten ernannte Majore die besondere Altersgrenze aa)in den Jahren 2013 und 2014 mit Vollendung des 56. Lebensjahres,bb)in den Jahren 2015 bis 2023 mit Vollendung des 57. Lebensjahres mit folgenden Anhebungen erreichen:im JahrAnhebung um MonateErreichen mit AlterJahrMonat2015 057 02016 257 22017 457 42018 657 62019 857 8202010571020211258 020221658 420232058 8 in den Jahren 2008 bis 2012 die Vollendung des 57. Lebensjahres, hiervon abweichend des 56. Lebensjahres für vor dem 1. Januar 1999 zum Berufssoldaten ernannte Majore, ab dem Jahr 2013 die Vollendung des 57. Lebensjahres mit folgenden Anhebungen: im JahrAnhebung um MonateErreichen mit AlterJahrMonat2013 257 22014 457 42015 657 62016 857 8201710571020181258 020191458 220201658 420211858 620222058 82023225810 Dies gilt mit der Maßgabe, dass vor dem 1. Januar 1999 zum Berufssoldaten ernannte Majore die besondere Altersgrenze aa)in den Jahren 2013 und 2014 mit Vollendung des 56. Lebensjahres,bb)in den Jahren 2015 bis 2023 mit Vollendung des 57. Lebensjahres mit folgenden Anhebungen erreichen:im JahrAnhebung um MonateErreichen mit AlterJahrMonat2015 057 02016 257 22017 457 42018 657 62019 857 8202010571020211258 020221658 420232058 8 in den Jahren 2013 und 2014 mit Vollendung des 56. Lebensjahres, in den Jahren 2015 bis 2023 mit Vollendung des 57. Lebensjahres mit folgenden Anhebungen erreichen: im JahrAnhebung um MonateErreichen mit AlterJahrMonat2015 057 02016 257 22017 457 42018 657 62019 857 8202010571020211258 020221658 420232058 8
+b) ab dem Jahr 2013 die Vollendung des 61. Lebensjahres mit folgenden Anhebungen:
 
-5. für nicht von Nummer 1 erfasste Hauptleute, Oberleutnante und Leutnante a)in den Jahren 2008 bis 2012 die Vollendung des 55. Lebensjahres, hiervon abweichend in den Jahren 2008 bis 2010 des 54. Lebensjahres für vor dem 1. Januar 1999 zum Berufssoldaten Ernannte,b)ab dem Jahr 2013 die Vollendung des 55. Lebensjahres mit folgenden Anhebungen: im JahrAnhebung um MonateErreichen mit AlterJahrMonat2013 155 12014 255 22015 355 32016 455 42017 555 52018 655 62019 755 72020 855 82021 955 920221055102023115511 in den Jahren 2008 bis 2012 die Vollendung des 55. Lebensjahres, hiervon abweichend in den Jahren 2008 bis 2010 des 54. Lebensjahres für vor dem 1. Januar 1999 zum Berufssoldaten Ernannte, ab dem Jahr 2013 die Vollendung des 55. Lebensjahres mit folgenden Anhebungen: im JahrAnhebung um MonateErreichen mit AlterJahrMonat2013 155 12014 255 22015 355 32016 455 42017 555 52018 655 62019 755 72020 855 82021 955 920221055102023115511
+| im Jahr | Anhebung um Monate | Erreichen mit Alter |  |
+| --- | --- | --- | --- |
+| Jahr | Monat |  |  |
+| 2013 | 1 | 61 | 1 |
+| 2014 | 2 | 61 | 2 |
+| 2015 | 3 | 61 | 3 |
+| 2016 | 4 | 61 | 4 |
+| 2017 | 5 | 61 | 5 |
+| 2018 | 6 | 61 | 6 |
+| 2019 | 7 | 61 | 7 |
+| 2020 | 8 | 61 | 8 |
+| 2021 | 9 | 61 | 9 |
+| 2022 | 10 | 61 | 10 |
+| 2023 | 11 | 61 | 11 |
 
-6. für Berufsunteroffiziere a)in den Jahren 2008 bis 2012 die Vollendung des 54. Lebensjahres, hiervon abweichend des 53. Lebensjahres für vor dem 1. Januar 1999 zum Berufssoldaten ernannte Berufsunteroffiziere,b)ab dem Jahr 2013 die Vollendung des 54. Lebensjahres mit folgenden Anhebungen:im JahrAnhebung um MonateErreichen mit AlterJahrMonat2013 154 12014 254 22015 354 32016 454 42017 554 52018 654 62019 754 72020 854 82021 954 920221054102023115411 in den Jahren 2008 bis 2012 die Vollendung des 54. Lebensjahres, hiervon abweichend des 53. Lebensjahres für vor dem 1. Januar 1999 zum Berufssoldaten ernannte Berufsunteroffiziere, ab dem Jahr 2013 die Vollendung des 54. Lebensjahres mit folgenden Anhebungen: im JahrAnhebung um MonateErreichen mit AlterJahrMonat2013 154 12014 254 22015 354 32016 454 42017 554 52018 654 62019 754 72020 854 82021 954 920221054102023115411
+Dies gilt mit der Maßgabe, dass vor dem 1. Januar 1999 zum Berufssoldaten ernannte Oberste in der Besoldungsgruppe A 16 die besondere Altersgrenze
+
+aa) in den Jahren 2013 und 2014 mit Vollendung des 60. Lebensjahres,
+
+bb) in den Jahren 2015 bis 2023 mit Vollendung des 61. Lebensjahres mit folgenden Anhebungen erreichen:
+
+| im Jahr | Anhebung um Monate | Erreichen mit Alter |  |
+| --- | --- | --- | --- |
+| Jahr | Monat |  |  |
+| 2015 | 0 | 61 | 0 |
+| 2016 | 1 | 61 | 1 |
+| 2017 | 2 | 61 | 2 |
+| 2018 | 3 | 61 | 3 |
+| 2019 | 4 | 61 | 4 |
+| 2020 | 5 | 61 | 5 |
+| 2021 | 6 | 61 | 6 |
+| 2022 | 8 | 61 | 8 |
+| 2023 | 10 | 61 | 10 |
+
+3. für nicht von Nummer 1 erfasste Oberstleutnante
+
+a) in den Jahren 2008 bis 2012 die Vollendung des 59. Lebensjahres, hiervon abweichend des 58. Lebensjahres für vor dem 1. Januar 1999 zum Berufssoldaten ernannte Oberstleutnante in der Besoldungsgruppe A 14,
+
+b) ab dem Jahr 2013 die Vollendung des 59. Lebensjahres mit folgenden Anhebungen:
+
+| im Jahr | Anhebung um Monate | Erreichen mit Alter |  |
+| --- | --- | --- | --- |
+| Jahr | Monat |  |  |
+| 2013 | 2 | 59 | 2 |
+| 2014 | 4 | 59 | 4 |
+| 2015 | 6 | 59 | 6 |
+| 2016 | 8 | 59 | 8 |
+| 2017 | 10 | 59 | 10 |
+| 2018 | 12 | 60 | 0 |
+| 2019 | 14 | 60 | 2 |
+| 2020 | 16 | 60 | 4 |
+| 2021 | 18 | 60 | 6 |
+| 2022 | 20 | 60 | 8 |
+| 2023 | 22 | 60 | 10 |
+
+Dies gilt mit der Maßgabe, dass vor dem 1. Januar 1999 zum Berufssoldaten ernannte Oberstleutnante in der Besoldungsgruppe A 14 die besondere Altersgrenze
+
+aa) in den Jahren 2013 und 2014 mit Vollendung des 58. Lebensjahres,
+
+bb) in den Jahren 2015 bis 2023 mit Vollendung des 59. Lebensjahres mit folgenden Anhebungen erreichen:
+
+| im Jahr | Anhebung um Monate | Erreichen mit Alter |  |
+| --- | --- | --- | --- |
+| Jahr | Monat |  |  |
+| 2015 | 0 | 59 | 0 |
+| 2016 | 2 | 59 | 2 |
+| 2017 | 4 | 59 | 4 |
+| 2018 | 6 | 59 | 6 |
+| 2019 | 8 | 59 | 8 |
+| 2020 | 10 | 59 | 10 |
+| 2021 | 12 | 60 | 0 |
+| 2022 | 16 | 60 | 4 |
+| 2023 | 20 | 60 | 8 |
+
+4. für nicht von Nummer 1 erfasste Majore und Stabshauptleute
+
+a) in den Jahren 2008 bis 2012 die Vollendung des 57. Lebensjahres, hiervon abweichend des 56. Lebensjahres für vor dem 1. Januar 1999 zum Berufssoldaten ernannte Majore,
+
+b) ab dem Jahr 2013 die Vollendung des 57. Lebensjahres mit folgenden Anhebungen:
+
+| im Jahr | Anhebung um Monate | Erreichen mit Alter |  |
+| --- | --- | --- | --- |
+| Jahr | Monat |  |  |
+| 2013 | 2 | 57 | 2 |
+| 2014 | 4 | 57 | 4 |
+| 2015 | 6 | 57 | 6 |
+| 2016 | 8 | 57 | 8 |
+| 2017 | 10 | 57 | 10 |
+| 2018 | 12 | 58 | 0 |
+| 2019 | 14 | 58 | 2 |
+| 2020 | 16 | 58 | 4 |
+| 2021 | 18 | 58 | 6 |
+| 2022 | 20 | 58 | 8 |
+| 2023 | 22 | 58 | 10 |
+
+Dies gilt mit der Maßgabe, dass vor dem 1. Januar 1999 zum Berufssoldaten ernannte Majore die besondere Altersgrenze
+
+aa) in den Jahren 2013 und 2014 mit Vollendung des 56. Lebensjahres,
+
+bb) in den Jahren 2015 bis 2023 mit Vollendung des 57. Lebensjahres mit folgenden Anhebungen erreichen:
+
+| im Jahr | Anhebung um Monate | Erreichen mit Alter |  |
+| --- | --- | --- | --- |
+| Jahr | Monat |  |  |
+| 2015 | 0 | 57 | 0 |
+| 2016 | 2 | 57 | 2 |
+| 2017 | 4 | 57 | 4 |
+| 2018 | 6 | 57 | 6 |
+| 2019 | 8 | 57 | 8 |
+| 2020 | 10 | 57 | 10 |
+| 2021 | 12 | 58 | 0 |
+| 2022 | 16 | 58 | 4 |
+| 2023 | 20 | 58 | 8 |
+
+5. für nicht von Nummer 1 erfasste Hauptleute, Oberleutnante und Leutnante
+
+a) in den Jahren 2008 bis 2012 die Vollendung des 55. Lebensjahres, hiervon abweichend in den Jahren 2008 bis 2010 des 54. Lebensjahres für vor dem 1. Januar 1999 zum Berufssoldaten Ernannte,
+
+b) ab dem Jahr 2013 die Vollendung des 55. Lebensjahres mit folgenden Anhebungen:
+
+| im Jahr | Anhebung um Monate | Erreichen mit Alter |  |
+| --- | --- | --- | --- |
+| Jahr | Monat |  |  |
+| 2013 | 1 | 55 | 1 |
+| 2014 | 2 | 55 | 2 |
+| 2015 | 3 | 55 | 3 |
+| 2016 | 4 | 55 | 4 |
+| 2017 | 5 | 55 | 5 |
+| 2018 | 6 | 55 | 6 |
+| 2019 | 7 | 55 | 7 |
+| 2020 | 8 | 55 | 8 |
+| 2021 | 9 | 55 | 9 |
+| 2022 | 10 | 55 | 10 |
+| 2023 | 11 | 55 | 11 |
+
+6. für Berufsunteroffiziere
+
+a) in den Jahren 2008 bis 2012 die Vollendung des 54. Lebensjahres, hiervon abweichend des 53. Lebensjahres für vor dem 1. Januar 1999 zum Berufssoldaten ernannte Berufsunteroffiziere,
+
+b) ab dem Jahr 2013 die Vollendung des 54. Lebensjahres mit folgenden Anhebungen:
+
+| im Jahr | Anhebung um Monate | Erreichen mit Alter |  |
+| --- | --- | --- | --- |
+| Jahr | Monat |  |  |
+| 2013 | 1 | 54 | 1 |
+| 2014 | 2 | 54 | 2 |
+| 2015 | 3 | 54 | 3 |
+| 2016 | 4 | 54 | 4 |
+| 2017 | 5 | 54 | 5 |
+| 2018 | 6 | 54 | 6 |
+| 2019 | 7 | 54 | 7 |
+| 2020 | 8 | 54 | 8 |
+| 2021 | 9 | 54 | 9 |
+| 2022 | 10 | 54 | 10 |
+| 2023 | 11 | 54 | 11 |
 
 (3) Die Altersgrenzen nach Absatz 2 gelten auch für die Berufssoldaten der Marine mit entsprechenden Dienstgraden.
 
-### § 97 — Übergangsvorschrift aus Anlass des Änderungsgesetzes vom
-19. Dezember 2000 (BGBl. I S. 1815)
+### § 97 — Übergangsvorschrift aus Anlass des Änderungsgesetzes vom 19. Dezember 2000 (BGBl. I S. 1815)
 
 (1) Auf Berufssoldaten und Soldaten auf Zeit, die vor Inkrafttreten des Gesetzes zur Änderung des Soldatengesetzes und anderer Vorschriften vom 19. Dezember 2000 (BGBl. I S. 1815) ein Studium oder eine Fachausbildung begonnen haben, sind § 49 Abs. 4 und § 56 Abs. 4 in der bisherigen Fassung anzuwenden.
 
@@ -1758,7 +2292,15 @@ Die Vorschriften der § 40 Abs. 4, § 46 Abs. 4 finden nur auf Soldaten auf Zeit
 
 1. das die Dienstleistungspflicht begründende Dienstverhältnis als Soldat auf Zeit oder als Berufssoldat nach dem 30. Juni 2011 begründet worden ist oder
 
-2. am 30. Juni 2011 eine den Dienstleistungspflichten nach dem Vierten Abschnitt entsprechende Pflicht zur Wehrdienstleistung a)nach diesem Gesetz oderb)nach dem Wehrpflichtgesetz in der an diesem Tag geltenden Fassungbestanden hat; Buchstabe b gilt nicht für frühere Soldaten, die ausschließlich Grundwehrdienst geleistet haben. nach diesem Gesetz oder nach dem Wehrpflichtgesetz in der an diesem Tag geltenden Fassung
+2. am 30. Juni 2011 eine den Dienstleistungspflichten nach dem Vierten Abschnitt entsprechende Pflicht zur Wehrdienstleistung
+
+a) nach diesem Gesetz oder
+
+b) nach dem Wehrpflichtgesetz in der an diesem Tag geltenden Fassung
+
+bestanden hat; Buchstabe b gilt nicht für frühere Soldaten, die ausschließlich Grundwehrdienst geleistet haben.
+
+Für die Heranziehung zu Dienstleistungen ohne Zustimmung nach § 59 Absatz 3 Satz 3 gilt Satz 1 entsprechend.
 
 (2) Für frühere Soldaten, die am 30. Juni 2011 nach § 24 des Wehrpflichtgesetzes in der bis zu diesem Tag geltenden Fassung der Wehrüberwachung unterliegen und nach § 59 Absatz 3 Satz 3 zu einer Dienstleistung herangezogen werden können, beginnt die Dienstleistungsüberwachung nach § 77 Absatz 1 Satz 1 am 1. Juli 2011. Für Soldaten, deren Wehrdienstverhältnis nach dem Wehrpflichtgesetz vor dem 30. Juni 2011 begonnen hat und nach dem 29. Juni 2011 endet, beginnt sie im Anschluss an dieses Wehrdienstverhältnis, es sei denn, dass ausschließlich Grundwehrdienst geleistet wird.
 

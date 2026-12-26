@@ -2,7 +2,7 @@
 
 **Abkürzung:** BMIWidVertrAnO 2017
 **Ausfertigungsdatum:** 2017-07-17
-**Stand:** Ersetzt AnO 2030-14-215 v. 27.12.2016 I 3453 (BMIWidVertrAnO)
+**Hinweis:** Ersetzt AnO 2030-14-215 v. 27.12.2016 I 3453 (BMIWidVertrAnO)
 
 ---
 
@@ -56,6 +56,8 @@ Nach § 126 Absatz 3 Satz 2 und § 127 Absatz 3 Satz 1 des Bundesbeamtengesetzes
 
 21. dem Bundesinstitut für Sportwissenschaft,
 
+soweit diese oder ihnen nachgeordnete Behörden die Maßnahme getroffen oder abgelehnt haben.
+
 (2) Ist die Behördenleiterin oder der Behördenleiter selbst betroffen, erlässt das Bundesministerium des Innern den Widerspruchsbescheid.
 
 (3) Richtet sich der Widerspruch gegen eine dienstliche Beurteilung, entscheiden die genannten Behörden nur dann, wenn ihnen durch die Anordnung über die Ernennung und Entlassung von Beamtinnen und Beamten im Geschäftsbereich des Bundesministeriums des Innern vom 25. Mai 2017 (GMBl S. 366) in der jeweils geltenden Fassung die Befugnis zur Ernennung und Entlassung übertragen worden ist.
@@ -75,3 +77,5 @@ Das Bundesministerium des Innern kann im Einzelfall die Zuständigkeit nach § 1
 (2) Gleichzeitig tritt die Anordnung zur Übertragung von Zuständigkeiten für den Erlass von Widerspruchsbescheiden und für die Vertretung der Bundesrepublik Deutschland bei Klagen aus dem Beamtenverhältnis im Geschäftsbereich des Bundesministeriums des Innern vom 27. Dezember 2016 (BGBl. I S. 3453) außer Kraft.
 
 ### Schlussformel
+
+Der Bundesminister des Innern

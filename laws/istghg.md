@@ -8,9 +8,98 @@
 
 ### Inhaltsübersicht
 
+| Teil 1 |  |  |  |
+| --- | --- | --- | --- |
+| Anwendungsbereich |  |  |  |
+|  |  | § 1 | Anwendungsbereich |
+| Teil 2 |  |  |  |
+| Überstellung |  |  |  |
+|  |  | § 2 | Grundsatz |
+|  |  | § 3 | Überstellungsersuchen und früheres Strafverfahren vor dem Gerichtshof oder in einem ausländischen Staat |
+|  |  | § 4 | Überstellungsersuchen und Auslieferungsersuchen |
+|  |  | § 5 | Überstellungsunterlagen |
+|  |  | § 6 | Bewilligung der Überstellung |
+|  |  | § 7 | Sachliche Zuständigkeit |
+|  |  | § 8 | Örtliche Zuständigkeit |
+|  |  | § 9 | Fahndungsmaßnahmen |
+|  |  | § 10 | Überstellungshaft |
+|  |  | § 11 | Vorläufige Überstellungshaft |
+|  |  | § 12 | Überstellungshaftbefehl |
+|  |  | § 13 | Vorläufige Festnahme |
+|  |  | § 14 | Verfahren nach Ergreifung auf Grund eines Überstellungshaftbefehls |
+|  |  | § 15 | Verfahren nach vorläufiger Festnahme |
+|  |  | § 16 | Haftentscheidungen, Aussetzung des Vollzuges des Überstellungshaftbefehls |
+|  |  | § 17 | Haftprüfung |
+|  |  | § 18 | Vollzug der Haft |
+|  |  | § 19 | Vernehmung des Verfolgten |
+|  |  | § 20 | Zulässigkeitsverfahren |
+|  |  | § 21 | Durchführung der mündlichen Verhandlung |
+|  |  | § 22 | Entscheidung über die Zulässigkeit |
+|  |  | § 23 | Erneute Entscheidung über die Zulässigkeit |
+|  |  | § 24 | Haft zur Durchführung der Überstellung |
+|  |  | § 25 | Spezialität |
+|  |  | § 26 | Überstellungsersuchen nach vorheriger Auslieferung |
+|  |  | § 27 | Vorübergehende Überstellung |
+|  |  | § 28 | Deutsches Strafverfahren und Überstellungsersuchen |
+|  |  | § 29 | Herausgabe von Gegenständen im Überstellungsverfahren |
+|  |  | § 30 | Beschlagnahme und Durchsuchung |
+|  |  | § 31 | Rechtsbeistand |
+|  |  | § 32 | Vereinfachte Überstellung |
+|  |  | § 33 | Anrufung des Bundesgerichtshofes |
+| Teil 3 |  |  |  |
+| Durchbeförderung |  |  |  |
+|  |  | § 34 | Grundsatz |
+|  |  | § 35 | Durchbeförderungsunterlagen |
+|  |  | § 36 | Zuständigkeit |
+|  |  | § 37 | Durchbeförderungsverfahren |
+|  |  | § 38 | Mehrfache Durchbeförderung |
+|  |  | § 39 | Unvorhergesehene Zwischenlandung |
+| Teil 4 |  |  |  |
+| Rechtshilfe durch die Vollstreckung von Entscheidungen und Anordnungen des Gerichtshofes |  |  |  |
+|  |  | § 40 | Grundsatz |
+|  |  | § 41 | Vollstreckung von Freiheitsstrafen |
+|  |  | § 42 | Flucht und Spezialität |
+|  |  | § 43 | Vollstreckung von Geldstrafen |
+|  |  | § 44 | Vollstreckung von Anordnungen der Einziehung von Taterträgen |
+|  |  | § 45 | Vollstreckung von Wiedergutmachungsanordnungen |
+|  |  | § 46 | Zuständigkeit, Anrufung des Bundesgerichtshofes, Rechtsbeistand |
+| Teil 5 |  |  |  |
+| Sonstige Rechtshilfe |  |  |  |
+|  |  | § 47 | Grundsatz |
+|  |  | § 48 | Aufschub der Erledigung |
+|  |  | § 49 | Zuständigkeit |
+|  |  | § 50 | Gerichtliche Entscheidung |
+|  |  | § 51 | Herausgabe von Gegenständen |
+|  |  | § 52 | Beschlagnahme und Durchsuchung, Vermögensbeschlagnahme |
+|  |  | § 53 | Persönliches Erscheinen von Zeugen |
+|  |  | § 54 | Vorübergehende Übergabe |
+|  |  | § 55 | Vorübergehende Übernahme und Verbringung |
+|  |  | § 56 | Schutz von Personen |
+|  |  | § 57 | Zustellungen |
+|  |  | § 58 | Weitergabe von dienstlich erlangten Erkenntnissen und Informationen |
+|  |  | § 59 | Telekommunikationsüberwachung und sonstige Maßnahmen ohne Wissen des Betroffenen |
+|  |  | § 60 | Anwesenheit bei Rechtshilfehandlungen |
+|  |  | § 61 | Gerichtliche Anhörungen |
+|  |  | § 62 | Unmittelbare Erledigung durch den Gerichtshof |
+|  |  | § 63 | Einleitung eines deutschen Strafverfahrens |
+| Teil 6 |  |  |  |
+| Ausgehende Ersuchen |  |  |  |
+|  |  | § 64 | Form und Inhalt der Ersuchen |
+|  |  | § 65 | Rücküberstellung |
+|  |  | § 66 | Vorübergehende Übergabe für ein deutsches Verfahren |
+|  |  | § 67 | Bedingungen |
+| Teil 7 |  |  |  |
+| Gemeinsame Vorschriften |  |  |  |
+|  |  | § 68 | Zuständigkeit des Bundes |
+|  |  | § 69 | Deutsches Strafverfahren und früheres Strafverfahren vor dem Gerichtshof |
+|  |  | § 70 | Benachrichtigung |
+|  |  | § 71 | Kosten |
+|  |  | § 72 | Anwendung anderer Verfahrensvorschriften |
+|  |  | § 73 | Einschränkung von Grundrechten |
+
 ## Teil 1: Anwendungsbereich
 
-### § 1 — Anwendungsbereich
+### § 1 — Anwendungsbereich (Zu Artikel 1, Artikel 17, Artikel 86 und Artikel 34 des Römischen Statuts)
 
 (1) Der Internationale Strafgerichtshof ergänzt die deutsche Strafgerichtsbarkeit. Die Bundesrepublik Deutschland arbeitet nach diesem Gesetz und dem Römischen Statut des Internationalen Strafgerichtshofs (Römisches Statut) vom 17. Juli 1998 (BGBl. 2000 II S. 1393) mit dem Internationalen Strafgerichtshof zusammen.
 
@@ -18,18 +107,17 @@
 
 ## Teil 2: Überstellung
 
-### § 2 — Grundsatz
+### § 2 — Grundsatz (Zu Artikel 89 Abs. 1, Artikel 91 Abs. 2 und 3 des Römischen Statuts)
 
 (1) Personen, um deren Überstellung der Gerichtshof in Übereinstimmung mit dem Römischen Statut ersucht hat und die sich im Inland aufhalten, werden zur Strafverfolgung und zur Strafvollstreckung nach Maßgabe des Römischen Statuts und dieses Gesetzes überstellt.
 
 (2) Eine Überstellung zur Strafvollstreckung kann im Einvernehmen mit dem Gerichtshof auch durch die direkte Übergabe des Verfolgten an die zuständigen Stellen des Staates, in dem eine vom Gerichtshof verhängte Freiheitsstrafe vollstreckt werden soll (Vollstreckungsstaat), vollzogen werden.
 
-### § 3 — Überstellungsersuchen und früheres Strafverfahren vor dem Gerichtshof
-oder in einem ausländischen Staat
+### § 3 — Überstellungsersuchen und früheres Strafverfahren vor dem Gerichtshof oder in einem ausländischen Staat (Zu Artikel 89 Abs. 2 Satz 1 des Römischen Statuts)
 
 Macht der Verfolgte während des Überstellungsverfahrens geltend, wegen der Tat, derentwegen der Gerichtshof um Überstellung ersucht, schon vom Gerichtshof oder dem Gericht eines Staates verurteilt oder freigesprochen worden zu sein, so unterrichtet die Stelle, der gegenüber der Verfolgte dies vorbringt, unbeschadet des § 68 Abs. 3 Satz 3 und 4, unverzüglich die Staatsanwaltschaft bei dem Oberlandesgericht. Das Oberlandesgericht setzt das Überstellungsverfahren nach Artikel 89 Abs. 2 Satz 3 des Römischen Statuts einstweilig aus, bis der Gerichtshof über die Zulässigkeit entscheidet. Der Verfolgte wird nicht überstellt, wenn der Gerichtshof entscheidet, dass die Durchführung eines Strafverfahrens nicht zulässig ist.
 
-### § 4 — Überstellungsersuchen und Auslieferungsersuchen
+### § 4 — Überstellungsersuchen und Auslieferungsersuchen (Zu Artikel 90 des Römischen Statuts)
 
 (1) Ersucht ein ausländischer Staat um Auslieferung einer Person wegen einer der Gerichtsbarkeit des Gerichtshofes unterliegenden Tat, kann der Gerichtshof von der Stellung des Ersuchens unterrichtet werden. Auf Ersuchen wird dem Gerichtshof eine Abschrift des Auslieferungsersuchens und der beigefügten Unterlagen übermittelt, wenn der ausländische Staat der Übermittlung nicht widerspricht und die Übermittlung nicht im Widerspruch zu sonstigen völkerrechtlichen Vereinbarungen steht.
 
@@ -45,7 +133,7 @@ Macht der Verfolgte während des Überstellungsverfahrens geltend, wegen der Tat
 
 (7) Der Gerichtshof wird in allen Fällen über die Entscheidung über das Auslieferungsersuchen unterrichtet.
 
-### § 5 — Überstellungsunterlagen
+### § 5 — Überstellungsunterlagen (Zu Artikel 91 Abs. 2 und 3, Artikel 111 des Römischen Statuts)
 
 (1) Die Überstellung an den Gerichtshof ist nur zulässig, wenn die in Artikel 91 Abs. 2 des Römischen Statuts (Überstellung zur Strafverfolgung) oder die in Artikel 91 Abs. 3 des Römischen Statuts (Überstellung zur Strafvollstreckung) bezeichneten Unterlagen vorgelegt worden sind. Wird um Überstellung zur Verfolgung mehrerer Taten ersucht, so genügt hinsichtlich der weiteren Taten anstelle eines Haftbefehls eine Urkunde des Gerichtshofes, aus der sich die dem Verfolgten zur Last gelegte Tat ergibt. In den in Artikel 91 Abs. 2 Buchstabe c des Römischen Statuts bezeichneten Unterlagen sind die anwendbaren Bestimmungen darzustellen. Soweit es sich um Vorschriften des Statuts handelt, reicht die Angabe der Bezeichnung dieser Bestimmungen aus.
 
@@ -73,17 +161,17 @@ Die Überstellung darf, außer im Falle des § 32, nur bewilligt werden, wenn da
 
 (3) Solange der Aufenthalt des Verfolgten nicht bekannt ist, richtet sich die Zuständigkeit nach dem Sitz der Bundesregierung.
 
-### § 9 — Fahndungsmaßnahmen
+### § 9 — Fahndungsmaßnahmen (Zu Artikel 59 Abs. 1 des Römischen Statuts)
 
 (1) Nach Eingang eines Ersuchens des Gerichtshofes um Festnahme und Überstellung nach Artikel 89 Abs. 1 des Römischen Statuts oder vorläufige Festnahme nach Artikel 92 Abs. 1 des Römischen Statuts werden die erforderlichen Maßnahmen zur Feststellung des Aufenthaltes und zur Festnahme des Verfolgten ergriffen. Die Vorschriften des Abschnitts 9a des Ersten Buches der Strafprozessordnung sind entsprechend anwendbar.
 
 (2) Zur Anordnung einzelner Fahndungsmaßnahmen bedarf es keines gesonderten Ersuchens des Gerichtshofes. Zuständig für die Ausschreibung zur Festnahme ist die Staatsanwaltschaft bei dem Oberlandesgericht.
 
-### § 10 — Überstellungshaft
+### § 10 — Überstellungshaft (Zu Artikel 59 Abs. 1 des Römischen Statuts)
 
 Nach Eingang des Festnahme- und Überstellungsersuchens, dem im Falle einer Überstellung zur Strafverfolgung die in Artikel 91 Abs. 2 des Römischen Statuts oder im Falle einer Überstellung zur Strafvollstreckung die in Artikel 91 Abs. 3 des Römischen Statuts bezeichneten Unterlagen beigefügt sind, wird gegen den Verfolgten die Überstellungshaft angeordnet.
 
-### § 11 — Vorläufige Überstellungshaft
+### § 11 — Vorläufige Überstellungshaft (Zu Artikel 59 Abs. 1, Artikel 92 des Römischen Statuts)
 
 (1) Liegen ein Ersuchen des Gerichtshofes um vorläufige Festnahme und die in Artikel 92 Abs. 2 des Römischen Statuts bezeichneten Unterlagen vor, wird vorläufige Überstellungshaft angeordnet. Der Überstellungshaftbefehl ist aufzuheben, wenn der Verfolgte seit dem Tag der Ergreifung oder der vorläufigen Festnahme insgesamt 60 Tage zum Zweck der Überstellung in Haft ist, ohne dass ein Ersuchen des Gerichtshofes um Festnahme und Überstellung und die nach dem Statut vorzulegenden Überstellungsunterlagen bei der nach § 68 Abs. 1 zuständigen Stelle eingegangen sind oder sich der Verfolgte innerhalb dieser Frist nicht mit seiner vereinfachten Überstellung (§ 33) einverstanden erklärt hat.
 
@@ -92,6 +180,8 @@ Nach Eingang des Festnahme- und Überstellungsersuchens, dem im Falle einer Übe
 1. die Gefahr besteht, dass sich der Verfolgte dem Überstellungsverfahren oder der Durchführung der Überstellung entziehen werde oder
 
 2. auf Grund bestimmter Tatsachen der dringende Verdacht begründet ist, dass der Verfolgte die Ermittlung der Wahrheit in dem Verfahren des Gerichtshofes oder Überstellungsverfahren erschweren werde.
+
+Gegen einen Verfolgten, der der Begehung eines Völkermordes (Artikel 6 des Römischen Statuts) oder eines Verbrechens gegen die Menschlichkeit (Artikel 7 des Römischen Statuts) dringend verdächtig ist, darf die vorläufige Überstellungshaft auch angeordnet werden, wenn bestimmte Tatsachen die Gefahr begründen, dass ohne Festnahme des Verfolgten die Aufklärung der Tat, die ihm vorgeworfen wird, durch den Gerichtshof gefährdet sein könnte. Durch geeignete Maßnahmen ist sicherzustellen, dass die nach § 68 Abs. 1 zuständige Stelle den Gerichtshof von der Anordnung der Haft nach Satz 1 oder Satz 2 in Kenntnis setzen kann.
 
 (3) Der vorläufige Überstellungshaftbefehl nach Absatz 2 wird aufgehoben, wenn der Gerichtshof erklärt, ein entsprechendes Ersuchen nicht stellen zu wollen oder der Verfolgte seit dem Tag der Ergreifung oder der vorläufigen Festnahme insgesamt einen Monat zum Zweck der Überstellung in Haft ist, ohne dass ein Ersuchen des Gerichtshofes um Festnahme und Überstellung oder um vorläufige Festnahme bei der nach § 68 Abs. 1 zuständigen Stelle eingegangen ist. Mit Eingang eines Ersuchens des Gerichtshofes um Festnahme und Überstellung oder um vorläufige Festnahme ist die in Absatz 1 Satz 2 genannte Frist anzuwenden.
 
@@ -117,7 +207,7 @@ Nach Eingang des Festnahme- und Überstellungsersuchens, dem im Falle einer Übe
 
 (3) Liegt ein Überstellungshaftbefehl vor, so ist er dem Verfolgten unverzüglich bekannt zu geben. Der Verfolgte erhält eine Abschrift.
 
-### § 14 — Verfahren nach Ergreifung auf Grund eines Überstellungshaftbefehls
+### § 14 — Verfahren nach Ergreifung auf Grund eines Überstellungshaftbefehls (Zu Artikel 59 Abs. 2 des Römischen Statuts)
 
 (1) Wird der Verfolgte auf Grund eines Überstellungshaftbefehls ergriffen, so ist er unverzüglich, spätestens am Tag nach der Ergreifung, dem Richter des nächsten Amtsgerichts vorzuführen.
 
@@ -131,11 +221,15 @@ Nach Eingang des Festnahme- und Überstellungsersuchens, dem im Falle einer Übe
 
 3. der Vollzug des Überstellungshaftbefehls ausgesetzt ist,
 
+so ordnet der Richter beim Amtsgericht die Freilassung an. Die Entscheidung ergeht nach Anhörung der Staatsanwaltschaft bei dem Oberlandesgericht, das für die Entscheidung über die Zulässigkeit der Überstellung zuständig ist.
+
 (4) Ist der Überstellungshaftbefehl aufgehoben oder der Vollzug ausgesetzt, so ordnet der Richter beim Amtsgericht an, dass der Verfolgte bis zur Entscheidung des Oberlandesgerichts festzuhalten ist, wenn
 
 1. die Voraussetzungen eines neuen Überstellungshaftbefehls wegen der Tat vorliegen oder
 
 2. Gründe dafür vorliegen, den Vollzug des Überstellungshaftbefehls anzuordnen.
+
+Die Staatsanwaltschaft bei dem Oberlandesgericht führt unverzüglich die Entscheidung des Oberlandesgerichts herbei.
 
 (5) Beantragt der Verfolgte die Außervollzugsetzung des Überstellungshaftbefehls oder erhebt er gegen den Überstellungshaftbefehl oder gegen dessen Vollzug sonstige Einwendungen, die nicht offensichtlich unbegründet sind, oder hat der Richter beim Amtsgericht Bedenken gegen die Aufrechterhaltung der Haft, so teilt er dies unbeschadet der Vorschrift des § 68 Abs. 3 Satz 3 und 4 unverzüglich der Staatsanwaltschaft bei dem Oberlandesgericht mit. Die Staatsanwaltschaft bei dem Oberlandesgericht führt unverzüglich die Entscheidung des Oberlandesgerichts herbei; § 16 Abs. 2 bis 4 ist entsprechend anzuwenden.
 
@@ -151,7 +245,7 @@ Nach Eingang des Festnahme- und Überstellungsersuchens, dem im Falle einer Übe
 
 (3) Ergibt sich bei der Vernehmung, dass der Ergriffene nicht die Person ist, auf die sich das Ersuchen oder die Tatsachen im Sinne des § 11 Abs. 2 beziehen, so ordnet der Richter beim Amtsgericht seine Freilassung an. Andernfalls ordnet der Richter beim Amtsgericht an, dass der Verfolgte bis zur Entscheidung des Oberlandesgerichts festzuhalten ist. Die Staatsanwaltschaft bei dem Oberlandesgericht führt unverzüglich die Entscheidung des Oberlandesgerichts herbei; die Beteiligung des Gerichtshofes richtet sich nach Artikel 59 Abs. 4 bis 6 des Römischen Statuts. § 14 Abs. 5 bis 7 gilt entsprechend.
 
-### § 16 — Haftentscheidungen, Aussetzung des Vollzuges des Überstellungshaftbefehls
+### § 16 — Haftentscheidungen, Aussetzung des Vollzuges des Überstellungshaftbefehls (Zu Artikel 59 Abs. 4 bis 6 des Römischen Statuts)
 
 (1) Über Einwendungen des Verfolgten gegen den Überstellungshaftbefehl oder gegen dessen Vollzug entscheidet das Oberlandesgericht.
 
@@ -217,7 +311,7 @@ Der Beschluss über die Zulässigkeit der Überstellung ist zu begründen. Er wi
 
 Ist der Vollzug eines Überstellungshaftbefehls ausgesetzt, so ordnet das Oberlandesgericht nach Bewilligung der Überstellung den Vollzug an, sofern nicht gewichtige Gründe gegen die Inhaftnahme sprechen und die Durchführung der Überstellung auf andere Weise gewährleistet ist.
 
-### § 25 — Spezialität
+### § 25 — Spezialität (Zu Artikel 101 des Römischen Statuts)
 
 (1) Der Gerichtshof kann nach Maßgabe des Artikels 101 Abs. 2 des Römischen Statuts einen an ihn überstellten Verfolgten auch wegen anderer Taten als derjenigen, derentwegen die Überstellung bewilligt wurde, strafrechtlich verfolgen, bestrafen oder einer Beschränkung seiner persönlichen Freiheit unterwerfen, soweit die Taten seiner Gerichtsbarkeit unterliegen.
 
@@ -233,11 +327,13 @@ Ist der Vollzug eines Überstellungshaftbefehls ausgesetzt, so ordnet das Oberla
 
 2. nachgewiesen worden ist, dass der Verfolgte sich zu Protokoll eines Richters des Gerichtshofes oder des Staates, an den er ausgeliefert wurde, mit der Verfolgung oder mit der Vollstreckung der Strafe einverstanden erklärt hat, und wegen der Tat die Überstellung zulässig wäre.
 
+Liegt den Ersuchen dieselbe Tat zu Grunde, wird der Gerichtshof hierauf hingewiesen.
+
 (2) Für das Verfahren gelten § 20 Abs. 1 mit der Maßgabe, dass an die Stelle des Einverständnisses des Verfolgten mit der vereinfachten Überstellung sein Einverständnis im Sinne des Absatzes 1 Satz 1 Nr. 2 tritt, sowie § 20 Abs. 2 und 3 Satz 2 und 3, § 21 Abs. 1, 2 Satz 2, Abs. 4, §§ 22, 23 Abs. 1 und 2 entsprechend. Zuständig für die gerichtliche Entscheidung nach Absatz 1 Satz 1 Nr. 1 ist das Oberlandesgericht, das im Auslieferungsverfahren zur Entscheidung über die Zulässigkeit der Auslieferung zuständig war.
 
 (3) Ist die Auslieferung noch nicht durchgeführt, so wird auf ein Ersuchen der in Absatz 1 bezeichneten Art die Zustimmung erteilt, wenn wegen der Tat die Überstellung an den Gerichtshof zulässig wäre. Absatz 1 Satz 2 ist entsprechend anzuwenden. Für das Verfahren gelten die §§ 19 bis 23 entsprechend.
 
-### § 27 — Vorübergehende Überstellung
+### § 27 — Vorübergehende Überstellung (Zu Artikel 89 Abs. 4 des Römischen Statuts)
 
 (1) Wird die bewilligte Überstellung aufgeschoben, weil im Inland gegen den Verfolgten ein Strafverfahren geführt wird oder eine Freiheitsstrafe oder eine freiheitsentziehende Maßregel der Besserung und Sicherung zu vollstrecken ist, so kann der Verfolgte vorübergehend überstellt werden, wenn der Gerichtshof zusichert, ihn bis zu einem bestimmten Zeitpunkt zurückzuüberstellen.
 
@@ -301,7 +397,7 @@ Ist der Vollzug eines Überstellungshaftbefehls ausgesetzt, so ordnet das Oberla
 
 (7) Die Vorschriften des Elften Abschnittes des Ersten Buches der Strafprozessordnung mit Ausnahme der §§ 139, 140, 141, 141a, 142 Absatz 2 und 3, von § 143 Absatz 1 und 2 Satz 2 bis 4 sowie § 143a Absatz 3 gelten entsprechend. § 142 Absatz 7, § 143 Absatz 3 und § 143a Absatz 4 der Strafprozessordnung gelten mit der Maßgabe entsprechend, dass über die sofortige Beschwerde das Gericht entscheidet, das für die Entscheidung über die Zulässigkeit der Überstellung zuständig ist. Entscheidungen des Oberlandesgerichts nach Absatz 5 Satz 2 sind unanfechtbar.
 
-### § 32 — Vereinfachte Überstellung
+### § 32 — Vereinfachte Überstellung (Zu Artikel 92 Abs. 3 Satz 2 des Römischen Statuts)
 
 (1) Die Überstellung einer Person, gegen die ein Überstellungshaftbefehl besteht und um deren Festnahme und Überstellung oder um deren vorläufige Festnahme der Gerichtshof ersucht, kann ohne Durchführung des förmlichen Überstellungsverfahrens bewilligt werden, wenn sich der Verfolgte nach Belehrung zu richterlichem Protokoll mit dieser vereinfachten Überstellung einverstanden erklärt hat.
 
@@ -319,11 +415,11 @@ Ist der Vollzug eines Überstellungshaftbefehls ausgesetzt, so ordnet das Oberla
 
 ## Teil 3: Durchbeförderung
 
-### § 34 — Grundsatz
+### § 34 — Grundsatz (Zu Artikel 89 Abs. 3 des Römischen Statuts)
 
 Personen, um deren Durchbeförderung der Gerichtshof oder mit dessen Einverständnis der Staat, aus dem der Verfolgte an den Gerichtshof überstellt werden soll (Überstellungsstaat) oder der Vollstreckungsstaat ersucht hat, werden zur Strafverfolgung oder zur Strafvollstreckung nach Maßgabe des Statuts und dieses Gesetzes durch das Bundesgebiet befördert.
 
-### § 35 — Durchbeförderungsunterlagen
+### § 35 — Durchbeförderungsunterlagen (Zu Artikel 89 Abs. 3 des Römischen Statuts)
 
 (1) Eine Durchbeförderung an den Gerichtshof nach Artikel 89 Abs. 3 des Römischen Statuts zur Strafverfolgung oder Strafvollstreckung ist auf dessen Ersuchen nur zulässig, wenn die in Artikel 89 Abs. 3 Buchstabe b Ziffern i bis iii des Römischen Statuts bezeichneten Unterlagen vorgelegt worden sind.
 
@@ -343,7 +439,7 @@ Personen, um deren Durchbeförderung der Gerichtshof oder mit dessen Einverstän
 
 (3) Ist eine Zuständigkeit nach Absatz 2 Nr. 2 nicht begründet, so ist das Oberlandesgericht Frankfurt am Main zuständig.
 
-### § 37 — Durchbeförderungsverfahren
+### § 37 — Durchbeförderungsverfahren (Zu Artikel 89 Abs. 3 Buchstabe c des Römischen Statuts)
 
 (1) Erscheint die Durchbeförderung zulässig, so wird der Verfolgte zu ihrer Sicherung in Haft gehalten.
 
@@ -371,7 +467,7 @@ Personen, um deren Durchbeförderung der Gerichtshof oder mit dessen Einverstän
 
 (3) Absatz 1 und 2 ist für den Fall einer Rücküberstellung nach einer vorangegangenen vorübergehenden Überstellung an den Überstellungsstaat entsprechend anwendbar, sofern der Umstand der späteren Rücküberstellung bei der ersten Durchbeförderung erkennbar war.
 
-### § 39 — Unvorhergesehene Zwischenlandung
+### § 39 — Unvorhergesehene Zwischenlandung (Zu Artikel 89 Abs. 3 Buchstabe e des Römischen Statuts)
 
 (1) Im Falle einer unvorhergesehenen Zwischenlandung im Inland unterrichtet die Stelle, der die Zwischenlandung zuerst bekannt und die auf Grund dieses Gesetzes tätig wird, unverzüglich den Gerichtshof und die nach § 68 Abs. 1 zuständige Stelle von der Zwischenlandung. Die nach § 68 Abs. 1 zuständige Stelle bittet den Gerichtshof um ein Durchbeförderungsersuchen nach Artikel 89 Abs. 3 Buchstabe b des Römischen Statuts. Die Staatsanwaltschaft und die Beamten des Polizeidienstes sind zur vorläufigen Festnahme befugt.
 
@@ -379,20 +475,21 @@ Personen, um deren Durchbeförderung der Gerichtshof oder mit dessen Einverstän
 
 (3) Im Übrigen sind die §§ 35 bis 37 entsprechend anwendbar.
 
-## Teil 4: Rechtshilfe durch die Vollstreckung von
-Entscheidungen und Anordnungen des Gerichtshofes
+## Teil 4: Rechtshilfe durch die Vollstreckung von Entscheidungen und Anordnungen des Gerichtshofes
 
 ### § 40 — Grundsatz
 
 Rechtshilfe wird durch Vollstreckung einer vom Gerichtshof rechtskräftig verhängten Strafe nach Maßgabe des Römischen Statuts sowie dieses Gesetzes geleistet. Vollstreckt werden auch Anordnungen der Einziehung von Taterträgen nach Artikel 77 Abs. 2 Buchstabe b des Römischen Statuts sowie Entscheidungen nach Artikel 75 des Römischen Statuts.
 
-### § 41 — Vollstreckung von Freiheitsstrafen
+### § 41 — Vollstreckung von Freiheitsstrafen (Zu Artikel 77 Abs. 1, Artikel 103 Abs. 1 und 2, Artikel 105, Artikel 106, Artikel 110 des Römischen Statuts)
 
 (1) Freiheitsstrafen werden vollstreckt, wenn
 
 1. der Gerichtshof unter Vorlage der vollständigen rechtskräftigen und vollstreckbaren Erkenntnisse zum Schuldspruch und zum Strafspruch darum ersucht hat und
 
 2. sich der Gerichtshof und die nach § 68 Abs. 1 zuständige Stelle über die Übernahme der Vollstreckung geeinigt haben.
+
+Bei Übernahme des Verurteilten muss eine Erklärung des Gerichtshofes über den noch zu vollstreckenden Teil der verhängten Strafe vorliegen.
 
 (2) Die Freiheitsstrafe wird in der vom Gerichtshof mitgeteilten Höhe vollstreckt. Die Vorschriften des Strafgesetzbuches zur Aussetzung der Vollstreckung des Restes einer zeitigen oder lebenslangen Freiheitsstrafe (§§ 57 bis 57b des Strafgesetzbuches) und der Strafprozessordnung zur Vollstreckung einer Freiheitsstrafe finden keine Anwendung. Die Vollstreckung ist zu beenden, wenn der Gerichtshof dies mitteilt.
 
@@ -404,7 +501,7 @@ Rechtshilfe wird durch Vollstreckung einer vom Gerichtshof rechtskräftig verhä
 
 (6) Die aus Anlass der Vollstreckung entstehenden Kosten werden vom Bund entsprechend einer mit den Ländern zu schließenden Vereinbarung getragen. Dies gilt nicht, soweit Kosten nach dem Statut oder anderen Bestimmungen vom Gerichtshof übernommen werden.
 
-### § 42 — Flucht und Spezialität
+### § 42 — Flucht und Spezialität (Zu Artikel 108, Artikel 111 des Römischen Statuts)
 
 (1) Entweicht der Verurteilte oder entzieht er sich sonst dem Vollzug, erlässt die nach § 46 Abs. 1 zuständige Stelle Haftbefehl und ergreift die weiteren Maßnahmen, die zur Feststellung des Aufenthaltes und zur Festnahme des Verfolgten erforderlich sind. Zur Anordnung einzelner Fahndungsmaßnahmen bedarf es keines Ersuchens des Gerichtshofes. § 31 Abs. 2 Satz 1 des Rechtspflegergesetzes gilt entsprechend. Der Gerichtshof wird von der Flucht unverzüglich unterrichtet; im Übrigen richtet sich das Verfahren nach Artikel 111 des Römischen Statuts.
 
@@ -412,13 +509,15 @@ Rechtshilfe wird durch Vollstreckung einer vom Gerichtshof rechtskräftig verhä
 
 (3) Ersucht ein ausländischer Staat um Auslieferung, vorübergehende Auslieferung, Abschiebung oder sonstige Verbringung in seinen Hoheitsbereich zur Strafverfolgung oder Vollstreckung einer Strafe oder sonstigen Sanktion, so kann die Zustimmung erteilt werden, wenn der Gerichtshof vorbehaltlich der Bestimmung des Artikels 108 Abs. 3 des Römischen Statuts zuvor zugestimmt hat und die Auslieferung nach den im Verhältnis zum ersuchenden Staat anwendbaren Auslieferungsvorschriften zulässig ist.
 
-### § 43 — Vollstreckung von Geldstrafen
+### § 43 — Vollstreckung von Geldstrafen (Zu Artikel 77 Abs. 2 Buchstabe a, Artikel 109 Abs. 1 des Römischen Statuts)
 
 (1) Geldstrafen werden vollstreckt, wenn
 
 1. der Gerichtshof unter Vorlage der vollständigen rechtskräftigen und vollstreckbaren Erkenntnisse zum Schuldspruch und zum Strafspruch darum ersucht hat und
 
 2. in dem Ersuchen angegeben wird, bis zu welcher Höhe die Geldstrafe im Inland zu vollstrecken ist, sofern der Gerichtshof mehrere Staaten um Vollstreckung der Geldstrafe ersucht.
+
+Soweit die Höhe der zu vollstreckenden Geldstrafe in einer anderen Währung als Euro angegeben ist, ist für die Umrechnung der am Tag des Eingangs des Ersuchens amtlich festgesetzte Umrechnungskurs zu Grunde zu legen.
 
 (2) Für die Vollstreckung der Geldstrafe gelten die Vorschriften des Justizbeitreibungsgesetzes soweit dieses Gesetz nichts anderes bestimmt.
 
@@ -448,15 +547,19 @@ Rechtshilfe wird durch Vollstreckung einer vom Gerichtshof rechtskräftig verhä
 
 3. die Entscheidung bezieht sich auf Rechte Dritter an einem im Inland belegenen Grundstück oder Grundstücksrecht; zu den Rechten Dritter gehören auch Vormerkungen.
 
+Liegt einer der Fälle des Satzes 1 vor, ist dem Gerichtshof in dem Verfahren des § 68 Abs. 1 Gelegenheit zur Stellungnahme zu geben. Rechte Dritter an dem Gegenstand bleiben in dem vom Statut vorgesehenen Umfang bestehen. Dritte, die den Umständen des Falles nach Rechte an dem Gegenstand geltend machen könnten, erhalten vor der Entscheidung Gelegenheit, sich zu äußern, soweit sie sich nicht bereits vor dem Gerichtshof äußern konnten. Sie können sich in jeder Lage des Verfahrens eines Rechtsbeistands bedienen.
+
 (5) Soweit bei einem Gegenstand auf Grund eines Ersuchens des Gerichtshofes die Anordnung der Einziehung von Taterträgen in Betracht kommt, kann er zur Sicherung des Einziehungsverfahrens beschlagnahmt werden. Zu diesem Zweck kann auch eine Durchsuchung vorgenommen werden. Die Zuständigkeit richtet sich nach § 46 Abs. 3. Im Übrigen gelten die §§ 111b bis 111m und 111p der Strafprozessordnung entsprechend. § 111n findet unter der Maßgabe entsprechende Anwendung, dass vor einer Herausgabe an den Verletzten die Stellungnahme des Gerichtshofes eingeholt wird; die Herausgabe unterbleibt, soweit sich der Gerichtshof in seiner Stellungnahme gegen sie ausspricht.
 
-### § 45 — Vollstreckung von Wiedergutmachungsanordnungen
+### § 45 — Vollstreckung von Wiedergutmachungsanordnungen (Zu Artikel 75 Abs. 2, Artikel 109 des Römischen Statuts)
 
 Wiedergutmachungsanordnungen, die auf die Zahlung einer Geldsumme gerichtet sind, werden vollstreckt, wenn
 
 1. der Gerichtshof unter Vorlage der vollständigen rechtskräftigen und vollstreckbaren Erkenntnisse zum Schuldspruch und zum Strafspruch sowie der Anordnung nach Artikel 75 des Römischen Statuts darum ersucht hat und
 
 2. in dem Ersuchen angegeben wird, bis zu welcher Höhe die Wiedergutmachungsanordnung im Inland zu vollstrecken ist, sofern der Gerichtshof mehrere Staaten um Vollstreckung ersucht.
+
+Im Übrigen richtet sich die Vollstreckung nach § 43.
 
 ### § 46 — Zuständigkeit, Anrufung des Bundesgerichtshofes, Rechtsbeistand
 
@@ -474,7 +577,7 @@ Wiedergutmachungsanordnungen, die auf die Zahlung einer Geldsumme gerichtet sind
 
 ## Teil 5: Sonstige Rechtshilfe
 
-### § 47 — Grundsatz
+### § 47 — Grundsatz (Zu Artikel 93 Abs. 1, Artikel 96 Abs. 1 und 2 des Römischen Statuts)
 
 (1) Vorbehaltlich § 58 Abs. 2 wird dem Gerichtshof auf Ersuchen sonstige Rechtshilfe nach Maßgabe des Römischen Statuts und dieses Gesetzes geleistet.
 
@@ -544,7 +647,7 @@ In den Fällen der Artikel 93 Abs. 3 bis 5, 9 Buchstabe b, Artikel 94 Abs. 1 und
 
 (2) Soweit der Gerichtshof einer Person zusichert, ihre Aussage nicht zu verwenden, dürfen die Angaben der Person ohne ihre Zustimmung im Umfang der Zusicherung des Gerichtshofes in einem deutschen Strafverfahren nicht verwertet werden. Aussagen vor dem Gerichtshof dürfen ohne Zustimmung der Person in einem deutschen Strafverfahren auch nicht verwertet werden, wenn die Person verpflichtet war, vor dem Gerichtshof Angaben zu machen, sie nach deutschem Recht aber die Angaben hätte verweigern können.
 
-### § 54 — Vorübergehende Übergabe
+### § 54 — Vorübergehende Übergabe (Zu Artikel 93 Abs. 1 und 7 des Römischen Statuts)
 
 Wer sich im Inland in Untersuchungs- oder Strafhaft befindet oder auf Grund der Anordnung einer freiheitsentziehenden Maßregel der Besserung und Sicherung untergebracht ist, wird auf Ersuchen des Gerichtshofes für dort gegen einen anderen geführte Ermittlungen oder ein dort anhängiges, gegen einen anderen gerichtetes Verfahren zu einer Beweiserhebung oder einem anderen in Artikel 93 Abs. 7 Buchstabe a Satz 1 des Römischen Statuts vorgesehenen Zweck dem Gerichtshof oder den Behörden eines vom Gerichtshof bezeichneten Staates vorübergehend übergeben, wenn
 
@@ -555,6 +658,8 @@ Wer sich im Inland in Untersuchungs- oder Strafhaft befindet oder auf Grund der 
 3. gewährleistet ist, dass der Betroffene während der Zeit seiner Übergabe mit Ausnahme von Maßnahmen wegen Taten nach Artikel 70 und 71 des Römischen Statuts nicht bestraft, einer sonstigen Sanktion unterworfen oder durch Maßnahmen, die nicht auch in seiner Abwesenheit getroffen werden können, verfolgt werden wird und dass er im Falle seiner Freilassung den Gaststaat oder den vom Gerichtshof bezeichneten Staat verlassen darf, und
 
 4. gewährleistet ist, dass der Betroffene unverzüglich nach der Beweiserhebung zurückübergeben werden wird, es sei denn, dass darauf verzichtet worden ist.
+
+Das Einverständnis (Satz 1 Nr. 1) kann nicht widerrufen werden. Die aus Anlass der Übergabe erlittene Freiheitsentziehung wird auf die im Inland zu vollziehende Freiheitsentziehung angerechnet. § 27 Abs. 4 gilt entsprechend. Dies gilt nicht für Freiheitsstrafen, die gemäß Artikel 70 Abs. 3 des Römischen Statuts vom Gerichtshof verhängt und vollstreckt worden sind.
 
 ### § 55 — Vorübergehende Übernahme und Verbringung
 
@@ -569,6 +674,8 @@ Wer sich im Inland in Untersuchungs- oder Strafhaft befindet oder auf Grund der 
 3. die Angaben des Gerichtshofes zu der Stelle, an welche die Rückübergabe erfolgen soll, sowie
 
 4. der Haftgrund.
+
+§ 13 Abs. 3, § 14 Abs. 1, 2 Satz 1 und 3, Abs. 5 sowie § 18 gelten entsprechend.
 
 (3) Der Haftbefehl wird aufgehoben, wenn
 
@@ -586,11 +693,11 @@ Wer sich im Inland in Untersuchungs- oder Strafhaft befindet oder auf Grund der 
 
 (6) Wer sich außerhalb des Geltungsbereichs dieses Gesetzes in Untersuchungs- oder Strafhaft befindet oder auf Grund der Anordnung einer freiheitsentziehenden Maßregel untergebracht ist, wird auf Ersuchen des Gerichtshofes für dort gegen einen anderen geführte Ermittlungen oder ein dort anhängiges, gegen einen anderen gerichtetes Verfahren zu einer Beweiserhebung durch den Geltungsbereich dieses Gesetzes verbracht und nach der Beweiserhebung zurückverbracht. Absatz 1 Satz 2 sowie Absatz 2 bis 5 gelten mit der Maßgabe entsprechend, dass an die Stelle der Frist des Absatzes 5 von zwei Monaten eine Frist von einem Monat tritt. Ferner finden § 14 Abs. 5, §§ 18, 20 Abs. 2, § 37 Abs. 4 und 5 Satz 1, 2 und 4 entsprechende Anwendung.
 
-### § 56 — Schutz von Personen
+### § 56 — Schutz von Personen (Zu Artikel 93 Abs. 1 Buchstabe j des Römischen Statuts)
 
 Die Vorschriften zum Schutz von Opfern von Straftaten und zum Schutz von Personen, die an einem deutschen Strafverfahren beteiligt sind, finden auf mutmaßliche Geschädigte einer der Gerichtsbarkeit des Gerichtshofes unterliegenden Straftat oder auf Zeugen in einem Verfahren vor dem Gerichtshof entsprechende Anwendung.
 
-### § 57 — Zustellungen
+### § 57 — Zustellungen (Zu Artikel 58 Abs. 7 Satz 4, Artikel 93 Abs. 1 Buchstabe d des Römischen Statuts)
 
 (1) Für das Verfahren bei Zustellungen gelten die Vorschriften der Zivilprozessordnung entsprechend.
 
@@ -604,6 +711,8 @@ Die Vorschriften zum Schutz von Opfern von Straftaten und zum Schutz von Persone
 
 2. sonstige Erkenntnisse nur nach vorheriger Zustimmung der nach § 68 Abs. 1 zuständigen Stelle an Stellen außerhalb des Gerichtshofes übermittelt werden.
 
+Bei der Übermittlung der Erkenntnisse ist in geeigneter Weise auf die nach deutschem Recht geltenden Höchstfristen für die Aufbewahrung der Erkenntnisse sowie darauf hinzuweisen, dass die übermittelten Erkenntnisse nur zur Erfüllung der dem Gerichtshof nach dem Römischen Statut übertragenen Aufgaben verwendet werden dürfen. Stellt sich heraus, dass unrichtige Erkenntnisse oder Erkenntnisse, die nicht hätten übermittelt werden dürfen, übermittelt worden sind, ist der Gerichtshof unverzüglich zu unterrichten und um Berichtigung oder Löschung der Erkenntnisse zu ersuchen.
+
 (2) Vorbehaltlich des Absatzes 3 dürfen Erkenntnisse im Sinne des Absatzes 1 mit Ausnahme von Auskünften aus dem Bundeszentralregister dem Gerichtshof ohne Ersuchen übermittelt werden, wenn die Voraussetzungen nach Absatz 1 Satz 1 im Übrigen erfüllt sind und die Übermittlung geeignet ist,
 
 1. ein Verfahren vor dem Gerichtshof einzuleiten,
@@ -612,9 +721,11 @@ Die Vorschriften zum Schutz von Opfern von Straftaten und zum Schutz von Persone
 
 3. ein Rechtshilfeersuchen des Gerichtshofes vorzubereiten.
 
+Absatz 1 Satz 2 und 3 gilt entsprechend.
+
 (3) Ersucht der Gerichtshof um Übermittlung von Informationen, die einem deutschen Gericht oder einer deutschen Behörde von einem ausländischen Staat oder einer zwischen- oder überstaatlichen Einrichtung mit der Bitte um vertrauliche Behandlung überlassen wurden, so dürfen die Informationen dem Gerichtshof nicht übermittelt werden, solange die Zustimmung des Urhebers nach Artikel 73 Satz 1 des Römischen Statuts nicht vorliegt. Der Gerichtshof ist zu unterrichten.
 
-### § 59 — Telekommunikationsüberwachung und sonstige Maßnahmen ohne Wissen des Betroffenen
+### § 59 — Telekommunikationsüberwachung und sonstige Maßnahmen ohne Wissen des Betroffenen (Zu Artikel 93 Abs. 1 Buchstabe l des Römischen Statuts)
 
 (1) Die Anordnung der Überwachung der Telekommunikation (§ 100a der Strafprozessordnung) und die Übermittlung der durch die Überwachung erlangten Erkenntnisse sind nur zulässig, wenn
 
@@ -626,27 +737,27 @@ Die Vorschriften zum Schutz von Opfern von Straftaten und zum Schutz von Persone
 
 (2) Auf Ersuchen des Gerichtshofes werden die in §§ 100b, 100c und 100f der Strafprozessordnung bezeichneten Maßnahmen ohne Wissen des Betroffenen angeordnet. Absatz 1 gilt entsprechend.
 
-### § 60 — Anwesenheit bei Rechtshilfehandlungen
+### § 60 — Anwesenheit bei Rechtshilfehandlungen (Zu Artikel 99 Abs. 1 des Römischen Statuts)
 
 Angehörigen und Bevollmächtigten des Gerichtshofes sowie anderen im Ersuchen des Gerichtshofes genannten Personen wird auf Ersuchen die Anwesenheit bei der Vornahme von Rechtshilfehandlungen im Inland gestattet; sie können Fragen oder Maßnahmen anregen. Die Angehörigen des Gerichtshofes können Niederschriften sowie Ton-, Bild- oder Videoaufzeichnungen der Rechtshilfehandlung fertigen. Soweit die betroffenen Personen zustimmen, sind Ton-, Bild- und Videoaufzeichnungen auch zulässig, ohne dass hierfür die Voraussetzungen der Strafprozessordnung vorliegen. Aufzeichnungen, die nach Satz 3 angefertigt worden sind, dürfen in einem deutschen Strafverfahren nicht verwertet werden.
 
-### § 61 — Gerichtliche Anhörungen
+### § 61 — Gerichtliche Anhörungen (Zu Artikel 3 Abs. 2 des Römischen Statuts)
 
 (1) Auf Ersuchen des Gerichtshofes wird diesem gestattet, gerichtliche Anhörungen im Inland durchzuführen.
 
 (2) Auf die Vollstreckung einer Geldstrafe nach Artikel 71 Abs. 1 des Römischen Statuts findet § 43 entsprechende Anwendung.
 
-### § 62 — Unmittelbare Erledigung durch den Gerichtshof
+### § 62 — Unmittelbare Erledigung durch den Gerichtshof (Zu Artikel 99 Abs. 4 Buchstabe b des Römischen Statuts)
 
 Auf besonderes Ersuchen wird Angehörigen und Bevollmächtigten des Gerichtshofes in Absprache mit den zuständigen deutschen Behörden gestattet, Vernehmungen, Augenscheinseinnahmen und ähnliche Beweiserhebungen im Inland selbständig vorzunehmen. Die Rechtshilfe kann unter Bedingungen im Sinne des Artikels 99 Abs. 4 Buchstabe b des Römischen Statuts bewilligt werden. Die Anordnung und Durchführung von Zwangsmaßnahmen bleibt in allen Fällen den zuständigen deutschen Behörden vorbehalten und richtet sich nach deutschem Recht.
 
-### § 63 — Einleitung eines deutschen Strafverfahrens
+### § 63 — Einleitung eines deutschen Strafverfahrens (Zu Artikel 70 Abs. 4 des Römischen Statuts)
 
 Ersucht der Gerichtshof nach Artikel 70 Abs. 4 Buchstabe b des Römischen Statuts um Einleitung eines Strafverfahrens gegen eine Person, die einer Tat nach Artikel 70 Abs. 1 des Römischen Statuts verdächtigt wird, so wird der Gerichtshof sobald wie möglich von dem auf Grund des Ersuchens Veranlassten unterrichtet. Nach Abschluss des Verfahrens wird ihm eine Ausfertigung oder eine beglaubigte Abschrift der endgültigen Entscheidung übersandt. Überlassene Gegenstände und Akten sind zurückzugeben, sofern der Gerichtshof darum ersucht.
 
 ## Teil 6: Ausgehende Ersuchen
 
-### § 64 — Form und Inhalt der Ersuchen
+### § 64 — Form und Inhalt der Ersuchen (Zu Artikel 93 Abs. 10, Artikel 96 Abs. 4 des Römischen Statuts)
 
 An den Gerichtshof nach Artikel 93 Abs. 10 Buchstabe a des Römischen Statuts gerichtete Ersuchen um Rechtshilfe oder Überstellung sowie die beizufügenden Unterlagen müssen die in Artikel 96 Abs. 1 in Verbindung mit Abs. 4 des Römischen Statuts vorgeschriebene Form und den in Artikel 96 Abs. 2 in Verbindung mit Abs. 4 des Römischen Statuts bezeichneten Inhalt haben.
 
@@ -694,7 +805,7 @@ Bedingungen, die der Gerichtshof an die Rechtshilfe geknüpft hat, sind zu beach
 
 (4) Die Befugnisse des Bundeskriminalamtes zur Datenübermittlung, Ausschreibung und Identitätsfeststellung auf ein Ersuchen des Gerichtshofes richten sich nach § 27 Abs. 1 Satz 1 Nr. 2 des Bundeskriminalamtgesetzes und § 33 Absatz 1 bis 4 des Bundeskriminalamtgesetzes.
 
-### § 69 — Deutsches Strafverfahren und früheres Strafverfahren vor dem Gerichtshof
+### § 69 — Deutsches Strafverfahren und früheres Strafverfahren vor dem Gerichtshof (Zu Artikel 20 Abs. 2, Artikel 70 Abs. 2 des Römischen Statuts)
 
 (1) Niemand darf wegen eines in Artikel 5 des Römischen Statuts bezeichneten Verbrechens oder einer in Artikel 70 Abs. 1 des Römischen Statuts bezeichneten Straftat, derentwegen er vom Gerichtshof bereits verurteilt oder freigesprochen wurde, vor ein anderes Gericht gestellt werden.
 
@@ -702,11 +813,11 @@ Bedingungen, die der Gerichtshof an die Rechtshilfe geknüpft hat, sind zu beach
 
 (3) Einer zu treffenden Entscheidung über die Entschädigung für Strafverfolgungsmaßnahmen wird die Entscheidung des Gerichtshofes zur Schuld- und Straffrage zu Grunde gelegt.
 
-### § 70 — Benachrichtigung
+### § 70 — Benachrichtigung (Zu Artikel 27 des Römischen Statuts)
 
 Richtet sich ein Ersuchen des Gerichtshofes um Überstellung oder sonstige Rechtshilfe gegen ein Mitglied des Deutschen Bundestages oder ein Gesetzgebungsorgan eines Landes oder auf Ermittlungshandlungen in deren Räumen, so unterrichtet das Bundesministerium der Justiz und für Verbraucherschutz oder die sonst nach § 68 Abs. 1 zuständige Stelle den Präsidenten der Körperschaft, welcher der Betroffene angehört oder die von der erbetenen Ermittlungshandlung betroffen wird, über den Eingang des Ersuchens. Durch geeignete Maßnahmen ist sicherzustellen, dass die Durchführung des Verfahrens vor dem Gerichtshof oder des Überstellungsverfahrens infolge der Unterrichtung nicht gefährdet wird.
 
-### § 71 — Kosten
+### § 71 — Kosten (Zu Artikel 100, Artikel 107 Abs. 2 des Römischen Statuts)
 
 Auf die Erstattung der vom Gerichtshof zu tragenden Kosten der Rechtshilfe kann verzichtet werden.
 

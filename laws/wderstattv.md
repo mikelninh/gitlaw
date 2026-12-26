@@ -1,7 +1,4 @@
-# Verordnung über die Erstattung von notwendigen Auslagen,
-Verdienstausfall und Vertretungskosten der Wehrpflichtigen und
-Dienstleistungspflichtigen im Rahmen der Wehrüberwachung und
-Dienstleistungsüberwachung
+# Verordnung über die Erstattung von notwendigen Auslagen, Verdienstausfall und Vertretungskosten der Wehrpflichtigen und Dienstleistungspflichtigen im Rahmen der Wehrüberwachung und Dienstleistungsüberwachung
 
 **Abkürzung:** WDErstattV
 **Ausfertigungsdatum:** 2005-06-09

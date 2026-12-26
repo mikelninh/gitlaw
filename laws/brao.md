@@ -40,6 +40,8 @@ Zur Rechtsanwaltschaft kann nur zugelassen werden, wer
 
 3. über eine Bescheinigung nach § 16a Absatz 5 des Gesetzes über die Tätigkeit europäischer Rechtsanwälte in Deutschland verfügt.
 
+Das Berufsqualifikationsfeststellungsgesetz ist nicht anzuwenden.
+
 ### § 5 — (weggefallen)
 
 ### § 6 — Antrag auf Zulassung zur Rechtsanwaltschaft
@@ -72,6 +74,8 @@ Die Zulassung zur Rechtsanwaltschaft ist zu versagen,
 
 10. wenn die antragstellende Person Richter, Beamter, Berufssoldat oder Soldat auf Zeit ist, es sei denn, dass sie die ihr übertragenen Aufgaben ehrenamtlich wahrnimmt oder dass ihre Rechte und Pflichten auf Grund der §§ 5, 6, 8 und 36 des Abgeordnetengesetzes oder entsprechender Rechtsvorschriften ruhen.
 
+Satz 1 Nummer 3 und 4 gilt nur, wenn seit Rechtskraft der Entscheidung noch keine acht Jahre verstrichen sind. Ein Fristablauf nach Satz 2 lässt die Anwendbarkeit des Satzes 1 Nummer 5 unberührt.
+
 ### § 8 — (weggefallen)
 
 ### § 9 — (weggefallen)
@@ -98,9 +102,13 @@ Die Entscheidung über den Antrag auf Zulassung zur Rechtsanwaltschaft kann ausg
 
 ### § 12a — Vereidigung
 
+(1) Der Bewerber hat folgenden Eid vor der Rechtsanwaltskammer zu leisten: "Ich schwöre bei Gott dem Allmächtigen und Allwissenden, die verfassungsmäßige Ordnung zu wahren und die Pflichten eines Rechtsanwalts gewissenhaft zu erfüllen, so wahr mir Gott helfe."
+
 (2) Der Eid kann auch ohne religiöse Beteuerung geleistet werden.
 
 (3) Gestattet ein Gesetz den Mitgliedern einer Religionsgemeinschaft, an Stelle des Eides eine andere Beteuerungsformel zu gebrauchen, so kann, wer Mitglied einer solchen Religionsgemeinschaft ist, diese Beteuerungsformel sprechen.
+
+(4) Wer aus Glaubens- oder Gewissensgründen keinen Eid leisten will, muss folgendes Gelöbnis leisten: "Ich gelobe, die verfassungsmäßige Ordnung zu wahren und die Pflichten eines Rechtsanwalts gewissenhaft zu erfüllen."
 
 (5) Leistet eine Bewerberin den Eid nach Absatz 1 oder das Gelöbnis nach Absatz 4, so treten an die Stelle der Wörter "eines Rechtsanwalts" die Wörter "einer Rechtsanwältin".
 
@@ -260,7 +268,11 @@ Die Zulassung zur Rechtsanwaltschaft erlischt, wenn durch ein rechtskräftiges U
 
 5. die von der Berufsausübungsgesellschaft mitgeteilten Telekommunikationsdaten und Internetadressen der Kanzlei und bestehender weiterer Kanzleien, Zweigstellen und Zweigniederlassungen;
 
-6. folgende Angaben zu den Gesellschaftern: a)bei natürlichen Personen: den Familiennamen, den oder die Vornamen und den in der Berufsausübungsgesellschaft ausgeübten Beruf;b)bei juristischen Personen und rechtsfähigen Personengesellschaften: deren Namen oder Firma, deren Sitz und, sofern gesetzlich vorgesehen, das für sie zuständige Register und die Registernummer; bei natürlichen Personen: den Familiennamen, den oder die Vornamen und den in der Berufsausübungsgesellschaft ausgeübten Beruf; bei juristischen Personen und rechtsfähigen Personengesellschaften: deren Namen oder Firma, deren Sitz und, sofern gesetzlich vorgesehen, das für sie zuständige Register und die Registernummer;
+6. folgende Angaben zu den Gesellschaftern:
+
+a) bei natürlichen Personen: den Familiennamen, den oder die Vornamen und den in der Berufsausübungsgesellschaft ausgeübten Beruf;
+
+b) bei juristischen Personen und rechtsfähigen Personengesellschaften: deren Namen oder Firma, deren Sitz und, sofern gesetzlich vorgesehen, das für sie zuständige Register und die Registernummer;
 
 7. bei juristischen Personen: zu jedem Mitglied des zur gesetzlichen Vertretung berufenen Organs den Familiennamen, den oder die Vornamen und den Beruf;
 
@@ -326,7 +338,19 @@ Das Bundesministerium der Justiz und für Verbraucherschutz regelt durch Rechtsv
 
 2. der Datenerhebung für das Gesamtverzeichnis, der Führung des Gesamtverzeichnisses und der Einsichtnahme in das Gesamtverzeichnis,
 
-3. der besonderen elektronischen Anwaltspostfächer, insbesondere Einzelheiten a)ihrer Einrichtung und der hierzu erforderlichen Datenübermittlung,b)ihrer technischen Ausgestaltung einschließlich ihrer Barrierefreiheit,c)ihrer Führung,d)der Zugangsberechtigung und der Nutzung,e)des Löschens von Nachrichten undf)ihrer Löschung, ihrer Einrichtung und der hierzu erforderlichen Datenübermittlung, ihrer technischen Ausgestaltung einschließlich ihrer Barrierefreiheit, ihrer Führung, der Zugangsberechtigung und der Nutzung, des Löschens von Nachrichten und ihrer Löschung,
+3. der besonderen elektronischen Anwaltspostfächer, insbesondere Einzelheiten
+
+a) ihrer Einrichtung und der hierzu erforderlichen Datenübermittlung,
+
+b) ihrer technischen Ausgestaltung einschließlich ihrer Barrierefreiheit,
+
+c) ihrer Führung,
+
+d) der Zugangsberechtigung und der Nutzung,
+
+e) des Löschens von Nachrichten und
+
+f) ihrer Löschung,
 
 4. des Abrufs des Gesamtverzeichnisses über das Europäische Rechtsanwaltsverzeichnis.
 
@@ -353,6 +377,8 @@ Das Bundesministerium der Justiz und für Verbraucherschutz regelt durch Rechtsv
 3. in deren Bezirk die Berufsausübungsgesellschaft ihren Sitz oder ihre Zweigniederlassung hat oder
 
 4. bei der die Berufsausübungsgesellschaft den Antrag auf Befreiung von der Kanzleipflicht nach § 59m Absatz 4 in Verbindung mit § 29a Absatz 2 oder den Antrag auf Befreiung von der Zweigniederlassungspflicht nach § 59m Absatz 5 in Verbindung mit § 29a Absatz 2 gestellt hat, sofern nicht die Zuständigkeit einer anderen Rechtsanwaltskammer nach Nummer 3 gegeben ist.
+
+Wird die Aufnahme in eine andere Rechtsanwaltskammer beantragt (§ 27 Absatz 3), so entscheidet diese über den Antrag.
 
 ### § 34 — Zustellung
 
@@ -381,6 +407,8 @@ Wird auf Ersuchen der Rechtsanwaltskammer für das Verwaltungsverfahren ein Vert
 1. sie schutzwürdige Interessen einer betroffenen Person beeinträchtigen würde und das Informationsinteresse des Empfängers das Interesse der betroffenen Person am Unterbleiben der Übermittlung nicht überwiegt oder
 
 2. besondere gesetzliche Verwendungsregelungen entgegenstehen.
+
+Satz 1 Nummer 2 gilt nicht für die Verschwiegenheitspflichten der für eine Berufskammer eines freien Berufs im Geltungsbereich dieses Gesetzes tätigen Personen und für das Steuergeheimnis nach § 30 der Abgabenordnung.
 
 ### § 37 — Ersetzung der Schriftform
 
@@ -500,7 +528,13 @@ Der Rechtsanwalt, der in seinem Beruf in Anspruch genommen wird und den Auftrag 
 
 (1) Der Rechtsanwalt darf nicht tätig werden, wenn er
 
-1. in derselben Rechtssache bereits tätig geworden ist als a)Richter, Staatsanwalt, Angehöriger des öffentlichen Dienstes oder als im Vorbereitungsdienst bei diesen Personen tätiger Referendar,b)Schiedsrichter, Schlichter oder Mediator oderc)Notar, Notarvertretung, Notariatsverwalter, Notarassessor oder als im Vorbereitungsdienst bei einem Notar tätiger Referendar, Richter, Staatsanwalt, Angehöriger des öffentlichen Dienstes oder als im Vorbereitungsdienst bei diesen Personen tätiger Referendar, Schiedsrichter, Schlichter oder Mediator oder Notar, Notarvertretung, Notariatsverwalter, Notarassessor oder als im Vorbereitungsdienst bei einem Notar tätiger Referendar,
+1. in derselben Rechtssache bereits tätig geworden ist als
+
+a) Richter, Staatsanwalt, Angehöriger des öffentlichen Dienstes oder als im Vorbereitungsdienst bei diesen Personen tätiger Referendar,
+
+b) Schiedsrichter, Schlichter oder Mediator oder
+
+c) Notar, Notarvertretung, Notariatsverwalter, Notarassessor oder als im Vorbereitungsdienst bei einem Notar tätiger Referendar,
 
 2. in derselben Angelegenheit, mit der er bereits als Insolvenzverwalter, Nachlassverwalter, Testamentsvollstrecker oder Betreuer oder in ähnlicher Funktion befasst war, gegen den Träger des von ihm verwalteten Vermögens vorgehen soll, oder
 
@@ -511,6 +545,8 @@ Der Rechtsanwalt, der in seinem Beruf in Anspruch genommen wird und den Auftrag 
 1. mit einem Rechtsanwalt, der nach Absatz 1 nicht tätig werden darf, oder
 
 2. mit einem Angehörigen eines anderen Berufs nach § 59c Absatz 1 Satz 1, dem ein Tätigwerden bei entsprechender Anwendung des Absatzes 1 untersagt wäre.
+
+Satz 1 ist nicht anzuwenden, soweit dem Tätigkeitsverbot nach Absatz 1 eine Tätigkeit als Referendar im Vorbereitungsdienst nach Absatz 1 Nummer 1 Buchstabe a oder c oder als wissenschaftlicher Mitarbeiter bei einem Rechtsanwalt oder in einer Berufsausübungsgesellschaft nach Absatz 1 Nummer 3 zugrunde liegt. Die Tätigkeit als wissenschaftlicher Mitarbeiter nach Satz 2 umfasst berufliche Tätigkeiten während des rechtswissenschaftlichen Studiums und in der Zeit nach dem Bestehen der ersten Prüfung bis zum Bestehen der zweiten Staatsprüfung.
 
 (3) Ein Tätigkeitsverbot nach Absatz 2 Satz 1 bleibt bestehen, wenn der nach Absatz 1 ausgeschlossene Rechtsanwalt die gemeinschaftliche Berufsausübung beendet. Absatz 2 Satz 1 findet in den Fällen, in denen das Tätigkeitsverbot auf Absatz 1 Nummer 3 beruht, keine Anwendung, wenn die betroffenen Personen der Tätigkeit nach umfassender Information in Textform durch den Rechtsanwalt zugestimmt haben und geeignete Vorkehrungen die Verhinderung einer Offenbarung vertraulicher Informationen sicherstellen. Soweit es für die Prüfung eines Tätigkeitsverbots erforderlich ist, dürfen der Verschwiegenheit unterliegende Tatsachen einem Rechtsanwalt auch ohne Einwilligung der betroffenen Person offenbart werden.
 
@@ -552,6 +588,8 @@ Der Rechtsanwalt, der in seinem Beruf in Anspruch genommen wird und den Auftrag 
 
 3. die Tätigkeit den Anforderungen des § 46 Absatz 2 bis 5 entspricht.
 
+Die Zulassung nach Satz 1 kann für mehrere Arbeitsverhältnisse erteilt werden.
+
 (2) Über die Zulassung als Syndikusrechtsanwalt entscheidet die örtlich zuständige Rechtsanwaltskammer nach Anhörung des Trägers der Rentenversicherung. Die Entscheidung ist zu begründen und dem Antragsteller sowie dem Träger der Rentenversicherung zuzustellen. Wie dem Antragsteller steht auch dem Träger der Rentenversicherung gegen die Entscheidung nach Satz 1 Rechtsschutz gemäß § 112a Absatz 1 und 2 zu. Der Träger der Rentenversicherung ist bei seiner Entscheidung über die Befreiung von der Versicherungspflicht in der gesetzlichen Rentenversicherung nach § 6 Absatz 1 Satz 1 Nummer 1 und Absatz 3 des Sechsten Buches Sozialgesetzbuch an die bestandskräftige Entscheidung der Rechtsanwaltskammer nach Satz 1 gebunden.
 
 (3) Dem Antrag auf Zulassung ist eine Ausfertigung oder eine amtlich beglaubigte Abschrift des Arbeitsvertrags oder der Arbeitsverträge beizufügen. Die Rechtsanwaltskammer kann die Vorlage weiterer Nachweise verlangen.
@@ -578,6 +616,8 @@ Der Rechtsanwalt, der in seinem Beruf in Anspruch genommen wird und den Auftrag 
 
 2. jede wesentliche Änderung der Tätigkeit innerhalb des Arbeitsverhältnisses.
 
+Im Fall des Satzes 1 Nummer 1 ist der Anzeige eine Ausfertigung oder eine amtlich beglaubigte Abschrift des geänderten Arbeitsvertrags beizufügen. § 57 gilt entsprechend.
+
 ### § 46c — Besondere Vorschriften für Syndikusrechtsanwälte
 
 (1) Soweit gesetzlich nichts anderes bestimmt ist, gelten für Syndikusrechtsanwälte die Vorschriften über Rechtsanwälte.
@@ -587,6 +627,8 @@ Der Rechtsanwalt, der in seinem Beruf in Anspruch genommen wird und den Auftrag 
 1. vor den Landgerichten, Oberlandesgerichten und dem Bundesgerichtshof in zivilrechtlichen Verfahren und Verfahren der freiwilligen Gerichtsbarkeit, sofern die Parteien oder die Beteiligten sich durch einen Rechtsanwalt vertreten lassen müssen oder vorgesehen ist, dass ein Schriftsatz von einem Rechtsanwalt unterzeichnet sein muss, und
 
 2. vor den in § 11 Absatz 4 Satz 1 des Arbeitsgerichtsgesetzes genannten Gerichten, es sei denn, der Arbeitgeber ist ein vertretungsbefugter Bevollmächtigter im Sinne des § 11 Absatz 4 Satz 2 des Arbeitsgerichtsgesetzes.
+
+In Straf- oder Bußgeldverfahren, die sich gegen den Arbeitgeber oder dessen Mitarbeiter richten, dürfen Syndikusrechtsanwälte nicht als deren Verteidiger oder Vertreter tätig werden; dies gilt, wenn Gegenstand des Straf- oder Bußgeldverfahrens ein unternehmensbezogener Tatvorwurf ist, auch in Bezug auf eine Tätigkeit als Rechtsanwalt im Sinne des § 4.
 
 (3) Auf die Tätigkeit von Syndikusrechtsanwälten finden die §§ 44, 48 bis 49a und 50 Absatz 2 und 3 sowie die §§ 51 bis 55 keine Anwendung.
 
@@ -692,6 +734,8 @@ Der Rechtsanwalt ist verpflichtet, Schutzschriften ausschließlich zum Schutzsch
 
 2. durch vorformulierte Vertragsbedingungen für Fälle einfacher Fahrlässigkeit auf den vierfachen Betrag der Mindestversicherungssumme, wenn insoweit Versicherungsschutz besteht.
 
+Für Berufsausübungsgesellschaften gilt Satz 1 entsprechend.
+
 (2) Die Mitglieder einer Berufsausübungsgesellschaft ohne Haftungsbeschränkung haften aus dem zwischen ihr und dem Auftraggeber bestehenden Vertragsverhältnis als Gesamtschuldner. Die persönliche Haftung auf Schadensersatz kann auch durch vorformulierte Vertragsbedingungen beschränkt werden auf einzelne Mitglieder einer Berufsausübungsgesellschaft ohne Haftungsbeschränkung, die das Mandat im Rahmen ihrer eigenen beruflichen Befugnisse bearbeiten und namentlich bezeichnet sind. Die Zustimmungserklärung zu einer solchen Beschränkung darf keine anderen Erklärungen enthalten und bedarf der Textform.
 
 ### § 53 — Bestellung einer Vertretung
@@ -748,6 +792,8 @@ Der Rechtsanwalt ist verpflichtet, Schutzschriften ausschließlich zum Schutzsch
 
 4. dass er Mitglied eines Geschäftsführungs- oder Aufsichtsorgans einer Berufsausübungsgesellschaft nach der Patentanwaltsordnung oder dem Steuerberatungsgesetz ist.
 
+Dem Vorstand der Rechtsanwaltskammer sind auf Verlangen die Unterlagen über ein Beschäftigungsverhältnis vorzulegen.
+
 ### § 57 — Zwangsgeld bei Verletzung der besonderen Pflichten
 
 (1) Um einen Rechtsanwalt zur Erfüllung seiner Pflichten nach § 56 anzuhalten, kann der Vorstand der Rechtsanwaltskammer gegen ihn, auch zu wiederholten Malen, Zwangsgeld festsetzen. Das einzelne Zwangsgeld darf eintausend Euro nicht übersteigen.
@@ -782,17 +828,51 @@ Der Rechtsanwalt soll in angemessenem Umfang an der Ausbildung der Referendare m
 
 (2) Die Berufsordnung kann im Rahmen der Vorschriften dieses Gesetzes näher regeln:
 
-1. die allgemeinen Berufspflichten und Grundpflichten:a)Gewissenhaftigkeit,b)Wahrung der Unabhängigkeit,c)Verschwiegenheit,d)Sachlichkeit,e)Verbot der Vertretung widerstreitender Interessen,f)sorgfältiger Umgang mit fremden Vermögenswerten,g)Kanzleipflicht und Pflichten bei der Einrichtung und Unterhaltung von weiteren Kanzleien und Zweigstellen,h)Kenntnisse im Berufsrecht; Gewissenhaftigkeit, Wahrung der Unabhängigkeit, Verschwiegenheit, Sachlichkeit, Verbot der Vertretung widerstreitender Interessen, sorgfältiger Umgang mit fremden Vermögenswerten, Kanzleipflicht und Pflichten bei der Einrichtung und Unterhaltung von weiteren Kanzleien und Zweigstellen, Kenntnisse im Berufsrecht;
+1. die allgemeinen Berufspflichten und Grundpflichten:
 
-2. die besonderen Berufspflichten im Zusammenhang mit dem Führen der Fachanwaltsbezeichnung; hierbei betrifft die Regelungsbefugnisa)die Bestimmung der Rechtsgebiete, in denen weitere Fachanwaltsbezeichnungen verliehen werden können,b)die Regelung der Voraussetzungen für die Verleihung der Fachanwaltsbezeichnung und des Verfahrens der Erteilung, der Rücknahme und des Widerrufs der Erlaubnis; die Bestimmung der Rechtsgebiete, in denen weitere Fachanwaltsbezeichnungen verliehen werden können, die Regelung der Voraussetzungen für die Verleihung der Fachanwaltsbezeichnung und des Verfahrens der Erteilung, der Rücknahme und des Widerrufs der Erlaubnis;
+a) Gewissenhaftigkeit,
+
+b) Wahrung der Unabhängigkeit,
+
+c) Verschwiegenheit,
+
+d) Sachlichkeit,
+
+e) Verbot der Vertretung widerstreitender Interessen,
+
+f) sorgfältiger Umgang mit fremden Vermögenswerten,
+
+g) Kanzleipflicht und Pflichten bei der Einrichtung und Unterhaltung von weiteren Kanzleien und Zweigstellen,
+
+h) Kenntnisse im Berufsrecht;
+
+2. die besonderen Berufspflichten im Zusammenhang mit dem Führen der Fachanwaltsbezeichnung; hierbei betrifft die Regelungsbefugnis
+
+a) die Bestimmung der Rechtsgebiete, in denen weitere Fachanwaltsbezeichnungen verliehen werden können,
+
+b) die Regelung der Voraussetzungen für die Verleihung der Fachanwaltsbezeichnung und des Verfahrens der Erteilung, der Rücknahme und des Widerrufs der Erlaubnis;
 
 3. die besonderen Berufspflichten im Zusammenhang mit der Werbung und Angaben über selbst benannte Interessenschwerpunkte;
 
 4. die besonderen Berufspflichten im Zusammenhang mit der Versagung der Berufstätigkeit;
 
-5. die besonderen Berufspflichtena)im Zusammenhang mit der Annahme, Wahrnehmung und Beendigung eines Auftrags,b)gegenüber Rechtsuchenden im Rahmen von Beratungs-, Verfahrenskosten- und Prozesskostenhilfe,c)bei der Beratung von Rechtsuchenden mit geringem Einkommen,d)bei der Führung der Handakten; im Zusammenhang mit der Annahme, Wahrnehmung und Beendigung eines Auftrags, gegenüber Rechtsuchenden im Rahmen von Beratungs-, Verfahrenskosten- und Prozesskostenhilfe, bei der Beratung von Rechtsuchenden mit geringem Einkommen, bei der Führung der Handakten;
+5. die besonderen Berufspflichten
 
-6. die besonderen Berufspflichten gegenüber Gerichten und Behörden:a)Pflichten bei der Verwendung von zur Einsicht überlassenen Akten sowie der hieraus erlangten Kenntnisse,b)Pflichten bei Zustellungen,c)Tragen der Berufstracht; Pflichten bei der Verwendung von zur Einsicht überlassenen Akten sowie der hieraus erlangten Kenntnisse, Pflichten bei Zustellungen, Tragen der Berufstracht;
+a) im Zusammenhang mit der Annahme, Wahrnehmung und Beendigung eines Auftrags,
+
+b) gegenüber Rechtsuchenden im Rahmen von Beratungs-, Verfahrenskosten- und Prozesskostenhilfe,
+
+c) bei der Beratung von Rechtsuchenden mit geringem Einkommen,
+
+d) bei der Führung der Handakten;
+
+6. die besonderen Berufspflichten gegenüber Gerichten und Behörden:
+
+a) Pflichten bei der Verwendung von zur Einsicht überlassenen Akten sowie der hieraus erlangten Kenntnisse,
+
+b) Pflichten bei Zustellungen,
+
+c) Tragen der Berufstracht;
 
 7. die besonderen Berufspflichten bei der Vereinbarung und Abrechnung der anwaltlichen Gebühren und bei deren Beitreibung;
 
@@ -816,7 +896,13 @@ Der Rechtsanwalt soll in angemessenem Umfang an der Ausbildung der Referendare m
 
 2. Europäische Gesellschaften und
 
-3. Gesellschaften, die zulässig sind nach dem Recht a)eines Mitgliedstaats der Europäischen Union oderb)eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum. eines Mitgliedstaats der Europäischen Union oder eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum.
+3. Gesellschaften, die zulässig sind nach dem Recht
+
+a) eines Mitgliedstaats der Europäischen Union oder
+
+b) eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum.
+
+Für Berufsausübungsgesellschaften nach dem Gesellschaftsrecht eines Staates, der nicht Mitgliedstaat der Europäischen Union oder Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ist, gilt § 207a.
 
 ### § 59c — Berufsausübungsgesellschaften mit Angehörigen anderer Berufe
 
@@ -829,6 +915,8 @@ Der Rechtsanwalt soll in angemessenem Umfang an der Ausbildung der Referendare m
 3. mit Steuerberatern, Steuerbevollmächtigten, Wirtschaftsprüfern und vereidigten Buchprüfern anderer Staaten, die nach dem Steuerberatungsgesetz oder der Wirtschaftsprüferordnung ihren Beruf mit Steuerberatern, Steuerbevollmächtigten, Wirtschaftsprüfern oder vereidigten Buchprüfern in der Bundesrepublik Deutschland gemeinschaftlich ausüben dürfen,
 
 4. mit Personen, die in der Berufsausübungsgesellschaft einen freien Beruf nach § 1 Absatz 2 des Partnerschaftsgesellschaftsgesetzes ausüben, es sei denn, dass die Verbindung mit dem Beruf des Rechtsanwalts, insbesondere seiner Stellung als unabhängigem Organ der Rechtspflege, nicht vereinbar ist oder das Vertrauen in seine Unabhängigkeit gefährden kann.
+
+Eine Verbindung nach Satz 1 Nummer 4 kann insbesondere dann ausgeschlossen sein, wenn in der anderen Person ein Grund vorliegt, der bei einem Rechtsanwalt nach § 7 zur Versagung der Zulassung führen würde.
 
 (2) Unternehmensgegenstand der Berufsausübungsgesellschaft nach Absatz 1 ist die Beratung und Vertretung in Rechtsangelegenheiten. Daneben kann die Ausübung des jeweiligen nichtanwaltlichen Berufs treten. Die §§ 59d bis 59q gelten nur für Berufsausübungsgesellschaften, die der Ausübung des Rechtsanwaltsberufs dienen.
 
@@ -864,7 +952,15 @@ Der Rechtsanwalt soll in angemessenem Umfang an der Ausbildung der Referendare m
 
 1. Personengesellschaften, bei denen keine Beschränkung der Haftung der natürlichen Personen vorliegt und denen ausschließlich Rechtsanwälte oder Angehörige eines in § 59c Absatz 1 Satz 1 Nummer 1 genannten Berufs als Gesellschafter und als Mitglieder der Geschäftsführungs- und Aufsichtsorgane angehören, und
 
-2. Berufsausübungsgesellschaften, die als Personengesellschaften von a)mehreren zugelassenen Berufsausübungsgesellschaften nach diesem Gesetz oderb)einer oder mehreren zugelassenen Berufsausübungsgesellschaften nach diesem Gesetz und einem oder mehreren Rechtsanwältenfür die Bearbeitung eines einzelnen Mandats gegründet wurden (Mandatsgesellschaft). mehreren zugelassenen Berufsausübungsgesellschaften nach diesem Gesetz oder einer oder mehreren zugelassenen Berufsausübungsgesellschaften nach diesem Gesetz und einem oder mehreren Rechtsanwälten
+2. Berufsausübungsgesellschaften, die als Personengesellschaften von
+
+a) mehreren zugelassenen Berufsausübungsgesellschaften nach diesem Gesetz oder
+
+b) einer oder mehreren zugelassenen Berufsausübungsgesellschaften nach diesem Gesetz und einem oder mehreren Rechtsanwälten
+
+für die Bearbeitung eines einzelnen Mandats gegründet wurden (Mandatsgesellschaft).
+
+Die Gründung einer Mandatsgesellschaft ist durch die an ihr beteiligten Berufsausübungsgesellschaften und Rechtsanwälte denjenigen Rechtsanwaltskammern anzuzeigen, bei denen die beteiligten Berufsausübungsgesellschaften und Rechtsanwälte zugelassen sind. Unberührt von Satz 2 bleibt der freiwillige Antrag auf eine Zulassung.
 
 (2) Die Zulassung ist zu erteilen, wenn
 
@@ -873,6 +969,8 @@ Der Rechtsanwalt soll in angemessenem Umfang an der Ausbildung der Referendare m
 2. die Berufsausübungsgesellschaft sich nicht in Vermögensverfall befindet und
 
 3. der Abschluss der Berufshaftpflichtversicherung nachgewiesen ist oder eine vorläufige Deckungszusage vorliegt.
+
+Ein Vermögensverfall nach Satz 1 Nummer 2 wird vermutet, wenn ein Insolvenzverfahren über das Vermögen der Berufsausübungsgesellschaft eröffnet ist oder die Berufsausübungsgesellschaft in das Schuldnerverzeichnis (§ 882b der Zivilprozessordnung) eingetragen ist.
 
 (3) Mit der Zulassung wird die Berufsausübungsgesellschaft Mitglied der zulassenden Rechtsanwaltskammer.
 
@@ -887,6 +985,8 @@ Der Rechtsanwalt soll in angemessenem Umfang an der Ausbildung der Referendare m
 2. die Geschäftsanschriften der Niederlassungen der Berufsausübungsgesellschaft sowie
 
 3. Name und Beruf der Gesellschafter, der Mitglieder der Geschäftsführungs- und Aufsichtsorgane sowie aller mittelbar beteiligten Personen; sofern Gesellschafter eine zugelassene Berufsausübungsgesellschaft ist, müssen Name und Beruf der an ihr mittelbar beteiligten Personen nicht angegeben werden.
+
+Die zuständige Rechtsanwaltskammer kann zur Prüfung der Voraussetzungen des § 59f Absatz 2 die Vorlage geeigneter Nachweise einschließlich des Gesellschaftsvertrags oder der Satzung verlangen. § 57 gilt entsprechend.
 
 (2) Die Entscheidung über den Antrag auf Zulassung kann ausgesetzt werden, wenn gegen einen Gesellschafter oder ein Mitglied eines Geschäftsführungs- oder Aufsichtsorgans ein auf Rücknahme oder Widerruf seiner Zulassung oder Bestellung gerichtetes Verfahren betrieben wird oder ein vorläufiges Berufs- oder Vertretungsverbot erlassen worden ist.
 
@@ -908,13 +1008,19 @@ Der Rechtsanwalt soll in angemessenem Umfang an der Ausbildung der Referendare m
 
 3. der Rechtsanwaltskammer gegenüber schriftlich auf die Rechte aus der Zulassung verzichtet hat.
 
+Ein Vermögensverfall nach Satz 1 Nummer 2 wird vermutet, wenn ein Insolvenzverfahren über das Vermögen der Berufsausübungsgesellschaft eröffnet ist oder die Berufsausübungsgesellschaft in das Schuldnerverzeichnis (§ 882b der Zivilprozessordnung) eingetragen ist.
+
 (4) Die Zulassung kann widerrufen werden, wenn die Berufsausübungsgesellschaft
 
 1. nicht innerhalb von drei Monaten nach der Zulassung im Bezirk der Rechtsanwaltskammer nach § 59m Absatz 1 eine Kanzlei einrichtet,
 
 2. nicht innerhalb von drei Monaten eine ihr bei einer Befreiung nach § 59m Absatz 4 in Verbindung mit § 29a Absatz 2 erteilte Auflage erfüllt,
 
-3. nicht innerhalb von drei Monaten einen Zustellungsbevollmächtigten bestellt, nachdem a)sie nach § 59m Absatz 4 in Verbindung mit § 29a Absatz 2 von der Pflicht, eine Kanzlei zu unterhalten, befreit worden ist oderb)ein bisheriger Zustellungsbevollmächtigter weggefallen ist, oder sie nach § 59m Absatz 4 in Verbindung mit § 29a Absatz 2 von der Pflicht, eine Kanzlei zu unterhalten, befreit worden ist oder ein bisheriger Zustellungsbevollmächtigter weggefallen ist, oder
+3. nicht innerhalb von drei Monaten einen Zustellungsbevollmächtigten bestellt, nachdem
+
+a) sie nach § 59m Absatz 4 in Verbindung mit § 29a Absatz 2 von der Pflicht, eine Kanzlei zu unterhalten, befreit worden ist oder
+
+b) ein bisheriger Zustellungsbevollmächtigter weggefallen ist, oder
 
 4. ihre Kanzlei aufgibt, ohne dass sie von der Pflicht des § 59m befreit worden ist.
 
@@ -1022,7 +1128,11 @@ Berufsausübungsgesellschaften, bei denen Rechtsanwälte die Mehrheit der Stimmr
 
 2. Berufsausübungsgesellschaften, die von ihr zugelassen wurden,
 
-3. Mitglieder von Geschäftsführungs- und Aufsichtsorganen von Berufsausübungsgesellschaften nach Nummer 2, die nicht schon a)nach Nummer 1 Mitglied einer Rechtsanwaltskammer sind oderb)Mitglied der Patentanwaltskammer oder einer Steuerberaterkammer sind, und nach Nummer 1 Mitglied einer Rechtsanwaltskammer sind oder Mitglied der Patentanwaltskammer oder einer Steuerberaterkammer sind, und
+3. Mitglieder von Geschäftsführungs- und Aufsichtsorganen von Berufsausübungsgesellschaften nach Nummer 2, die nicht schon
+
+a) nach Nummer 1 Mitglied einer Rechtsanwaltskammer sind oder
+
+b) Mitglied der Patentanwaltskammer oder einer Steuerberaterkammer sind, und
 
 4. Mitglieder der Geschäftsleitung der deutschen Zweigniederlassungen von ausländischen Berufsausübungsgesellschaften (§ 207a Absatz 1 Nummer 4), die nicht schon nach Nummer 1 Mitglied einer Rechtsanwaltskammer sind.
 
@@ -1032,7 +1142,13 @@ Berufsausübungsgesellschaften, bei denen Rechtsanwälte die Mehrheit der Stimmr
 
 2. in den Fällen des Absatzes 2 Nummer 2, wenn die Voraussetzungen des § 59h Absatz 1 bis 3 oder des § 59m Absatz 3 in Verbindung mit § 27 Absatz 3 Satz 3 vorliegen,
 
-3. in den Fällen des Absatzes 2 Nummer 3, wenn a)bei der Berufsausübungsgesellschaft die Voraussetzungen der Nummer 2 vorliegen,b)gegen das Mitglied des Geschäftsführungs- oder Aufsichtsorgans eine bestandskräftige Entscheidung im Sinne des § 59j Absatz 5 Satz 3 ergangen ist oderc)die Geschäftsführungstätigkeit für die Berufsausübungsgesellschaft oder die Mitgliedschaft im Aufsichtsorgan beendet ist. bei der Berufsausübungsgesellschaft die Voraussetzungen der Nummer 2 vorliegen, gegen das Mitglied des Geschäftsführungs- oder Aufsichtsorgans eine bestandskräftige Entscheidung im Sinne des § 59j Absatz 5 Satz 3 ergangen ist oder die Geschäftsführungstätigkeit für die Berufsausübungsgesellschaft oder die Mitgliedschaft im Aufsichtsorgan beendet ist.
+3. in den Fällen des Absatzes 2 Nummer 3, wenn
+
+a) bei der Berufsausübungsgesellschaft die Voraussetzungen der Nummer 2 vorliegen,
+
+b) gegen das Mitglied des Geschäftsführungs- oder Aufsichtsorgans eine bestandskräftige Entscheidung im Sinne des § 59j Absatz 5 Satz 3 ergangen ist oder
+
+c) die Geschäftsführungstätigkeit für die Berufsausübungsgesellschaft oder die Mitgliedschaft im Aufsichtsorgan beendet ist.
 
 ### § 61 — (weggefallen)
 
@@ -1108,6 +1224,10 @@ Die Wahl zum Mitglied des Vorstandes kann ablehnen,
 
 (1) Ein Rechtsanwalt scheidet als Mitglied des Vorstandes aus,
 
+1. wenn er nicht mehr Mitglied der Kammer ist oder seine Wählbarkeit aus den in § 66 Absatz 1 Nummer 3, 4 und 6 angegebenen Gründen verliert;
+
+2. wenn er sein Amt niederlegt.
+
 (2) Der Rechtsanwalt hat die Erklärung, daß er das Amt niederlege, dem Vorstand gegenüber schriftlich abzugeben. Die Erklärung kann nicht widerrufen werden.
 
 (3) Scheidet ein Mitglied des Vorstandes vorzeitig aus, so ist es für den Rest seiner Amtszeit durch ein neues Mitglied zu ersetzen. Davon kann abgesehen werden, wenn die Zahl der Mitglieder des Vorstandes nicht unter sieben sinkt. Die Ersetzung kann durch das Nachrücken einer bei der letzten Wahl nicht gewählten Person oder durch eine Nachwahl erfolgen. Das Nähere bestimmt die Geschäftsordnung der Kammer.
@@ -1161,6 +1281,8 @@ Der Vorstand ist beschlußfähig, wenn mindestens die Hälfte seiner Mitglieder 
 8. Gutachten zu erstatten, die eine Landesjustizverwaltung, ein Gericht oder eine Verwaltungsbehörde des Landes anfordert;
 
 9. bei der Ausbildung und Prüfung der Studierenden und der Referendare mitzuwirken, insbesondere qualifizierte Arbeitsgemeinschaftsleiter und die anwaltlichen Mitglieder der juristischen Prüfungsausschüsse vorzuschlagen.
+
+Ist ein Mitglied der Kammer auch Mitglied eines Geschäftsführungs- oder Aufsichtsorgans einer Berufsausübungsgesellschaft nach der Patentanwaltsordnung oder dem Steuerberatungsgesetz, so umfassen die Aufgaben des Vorstandes nach Satz 1 Nummer 1 und 4 auch die Berufspflichten des Kammermitglieds als Mitglied dieses Geschäftsführungs- oder Aufsichtsorgans (§ 52d Absatz 1 bis 3 und § 52j Absatz 4 und 5 Satz 1 der Patentanwaltsordnung oder § 51 Absatz 1 bis 3 und § 55b Absatz 4 und 5 Satz 1 des Steuerberatungsgesetzes).
 
 (3) In Beschwerdeverfahren setzt der Vorstand die Person, die die Beschwerde erhoben hatte von seiner Entscheidung in Kenntnis. Die Mitteilung erfolgt nach Abschluss des Verfahrens einschließlich des Einspruchsverfahrens und ist mit einer kurzen Darstellung der wesentlichen Gründe für die Entscheidung zu versehen. § 76 Absatz 1 bleibt unberührt. Die Mitteilung ist nicht anfechtbar.
 
@@ -1232,6 +1354,8 @@ Die Mitglieder des Vorstandes üben ihre Tätigkeit unentgeltlich aus. Sie erhal
 
 4. die ihrer Bedeutung nach keiner Geheimhaltung bedürfen.
 
+Die Sätze 1 bis 3 gelten auch für Angestellte der Rechtsanwaltskammern und für Personen, die von den Rechtsanwaltskammern oder den Mitgliedern ihres Vorstands zur Mitarbeit herangezogen werden. Die in Satz 4 genannten Personen sind in Textform über ihre Verschwiegenheitspflicht zu belehren.
+
 (2) In Verfahren vor Gerichten und Behörden dürfen die in Absatz 1 genannten Personen über Angelegenheiten, die ihrer Verschwiegenheitspflicht unterliegen, ohne Genehmigung nicht aussagen. Die Genehmigung zur Aussage erteilt der Vorstand der Rechtsanwaltskammer nach pflichtgemäßem Ermessen. Die Genehmigung soll nur versagt werden, wenn dies mit Rücksicht auf die Stellung oder die Aufgaben der Rechtsanwaltskammer oder berechtigte Belange der Personen, über welche die Tatsachen bekannt geworden sind, unabweisbar erforderlich ist. § 28 Absatz 2 des Bundesverfassungsgerichtsgesetzes bleibt unberührt.
 
 (3) Für die Inanspruchnahme von Dienstleistungen durch Rechtsanwaltskammern gilt in Bezug auf Angelegenheiten, die der Verschwiegenheitspflicht des Rechtsanwalts nach § 43a Absatz 2 unterliegen, § 43e Absatz 1 bis 4, 7 und 8 sinngemäß.
@@ -1255,6 +1379,14 @@ Die Mitglieder des Vorstandes üben ihre Tätigkeit unentgeltlich aus. Sie erhal
 (1) Der Vorstand wählt aus seiner Mitte ein Präsidium.
 
 (2) Das Präsidium besteht aus
+
+1. dem Präsidenten,
+
+2. dem Vizepräsidenten,
+
+3. dem Schriftführer,
+
+4. dem Schatzmeister.
 
 (3) Der Vorstand kann die Zahl der Mitglieder des Präsidiums erhöhen.
 
@@ -1324,6 +1456,8 @@ Die Kammerversammlung ist mindestens zwei Wochen vorher durch schriftliche oder 
 
 2. ausschließlich online (virtuelle Kammerversammlung).
 
+Das Nähere zu hybriden und virtuellen Kammerversammlungen bestimmt die Geschäftsordnung. Die Geschäftsordnung kann dabei vorsehen, dass bestimmte Gegenstände nicht in hybriden oder virtuellen Kammerversammlungen behandelt werden dürfen. In der Geschäftsordnung soll insbesondere geregelt werden, ob und gegebenenfalls unter welchen Voraussetzungen eine Aufzeichnung der Versammlung zulässig ist. Sofern die Geschäftsordnung keine abweichende Regelung trifft, bestimmt der Präsident die Form der Kammerversammlung bei deren Einberufung.
+
 (3) Sieht die Geschäftsordnung der Kammer hybride oder virtuelle Kammerversammlungen vor, so dürfen diese nur abgehalten werden, wenn die folgenden Bedingungen eingehalten werden:
 
 1. in der Einberufung muss angegeben werden, wie sich die Mitglieder online zur Versammlung zuschalten können,
@@ -1333,6 +1467,8 @@ Die Kammerversammlung ist mindestens zwei Wochen vorher durch schriftliche oder 
 3. die online teilnehmenden Mitglieder müssen ihr Stimmrecht entweder während der Versammlung elektronisch oder im Anschluss an die Versammlung durch schriftliche Stimmabgabe ausüben können und
 
 4. die Rechte der Mitglieder nach diesem Gesetz und nach der Geschäftsordnung der Kammer müssen gewahrt werden.
+
+Bei einer virtuellen Kammerversammlung muss in der Einberufung darauf hingewiesen werden, dass die Versammlung ausschließlich online stattfindet. § 85 Absatz 3 ist im Falle der virtuellen Kammerversammlung nicht anzuwenden.
 
 ### § 87 — Ankündigung der Tagesordnung
 
@@ -1366,7 +1502,11 @@ Die Kammerversammlung ist mindestens zwei Wochen vorher durch schriftliche oder 
 
 4. die Mittel zu bewilligen, die erforderlich sind, um den Aufwand für die gemeinschaftlichen Angelegenheiten zu bestreiten;
 
-5. Richtlinien für die Aufwandsentschädigung und die Reisekostenvergütung aufzustellen, die a)den in § 43c Absatz 3 und den §§ 75, 95, 140 und 191b genannten Personen zu gewähren ist;b)nach Maßgabe des § 40 Absatz 6 und des § 77 Absatz 3 des Berufsbildungsgesetzes für die dort genannten Tätigkeiten zu gewähren ist; den in § 43c Absatz 3 und den §§ 75, 95, 140 und 191b genannten Personen zu gewähren ist; nach Maßgabe des § 40 Absatz 6 und des § 77 Absatz 3 des Berufsbildungsgesetzes für die dort genannten Tätigkeiten zu gewähren ist;
+5. Richtlinien für die Aufwandsentschädigung und die Reisekostenvergütung aufzustellen, die
+
+a) den in § 43c Absatz 3 und den §§ 75, 95, 140 und 191b genannten Personen zu gewähren ist;
+
+b) nach Maßgabe des § 40 Absatz 6 und des § 77 Absatz 3 des Berufsbildungsgesetzes für die dort genannten Tätigkeiten zu gewähren ist;
 
 6. die Abrechnung des Vorstandes über die Einnahmen und Ausgaben der Kammer sowie über die Verwaltung des Vermögens zu prüfen und über die Entlastung zu beschließen.
 
@@ -1417,6 +1557,8 @@ Die Kammerversammlung ist mindestens zwei Wochen vorher durch schriftliche oder 
 2. wenn nachträglich ein Umstand eintritt, welcher der Ernennung entgegensteht;
 
 3. wenn es eine Amtspflicht grob verletzt.
+
+Über den Antrag entscheidet der Anwaltsgerichtshof. Vor der Entscheidung sind der Rechtsanwalt und der Vorstand der Rechtsanwaltskammer zu hören. Die Entscheidung ist endgültig.
 
 (3) Die Landesjustizverwaltung kann ein Mitglied des Anwaltsgerichts auf seinen Antrag aus dem Amt entlassen, wenn es aus gesundheitlichen Gründen auf nicht absehbare Zeit gehindert oder es ihm aus gewichtigen persönlichen Gründen nicht zuzumuten ist, sein Amt weiter auszuüben.
 
@@ -1602,6 +1744,8 @@ Gegen Endurteile einschließlich der Teilurteile, Grundurteile und Zwischenurtei
 
 2. im Fall der Klage gegen eine Rechtsanwaltskammer durch ein Mitglied der Rechtsanwaltskammer; im Fall der Klage gegen die Bundesrechtsanwaltskammer durch eine Rechtsanwaltskammer.
 
+In den Fällen des Satzes 1 Nummer 2 ist die Klage gegen einen Beschluss nur zulässig, wenn der Kläger geltend macht, durch den Beschluss in seinen Rechten verletzt zu sein.
+
 (3) In den Fällen des Absatzes 2 Satz 1 Nummer 2 kann die Klage nur innerhalb eines Monats nach der Wahl oder Beschlussfassung erhoben werden.
 
 ### § 112g — Rechtsschutz bei überlangen Gerichtsverfahren
@@ -1700,6 +1844,8 @@ Im Fall einer Gesamtrechtsnachfolge oder einer partiellen Gesamtrechtsnachfolge 
 
 2. nach 20 Jahren, wenn die Pflichtverletzung eine Maßnahme nach § 114 Absatz 1 Nummer 5 oder Absatz 2 Nummer 5 rechtfertigt.
 
+Die Verjährung beginnt, sobald die Tat beendet ist.
+
 (2) Für das Ruhen der Verjährung gilt § 78b Absatz 1 bis 3 des Strafgesetzbuches entsprechend. Die Verjährung ruht zudem für die Dauer
 
 1. eines wegen desselben Verhaltens eingeleiteten Straf- oder Bußgeldverfahrens,
@@ -1723,6 +1869,8 @@ Von einer anwaltsgerichtlichen Ahndung ist abzusehen, wenn
 1. durch ein Gericht oder eine Behörde wegen desselben Verhaltens bereits eine Strafe, eine Geldbuße nach dem Gesetz über Ordnungswidrigkeiten oder eine berufsaufsichtliche Maßnahme verhängt worden ist oder
 
 2. das Verhalten nach § 153a Absatz 1 Satz 5, auch in Verbindung mit Absatz 2 Satz 2, der Strafprozessordnung nicht mehr als Vergehen verfolgt werden kann.
+
+Satz 1 gilt nicht, wenn eine anwaltsgerichtliche Maßnahme zusätzlich erforderlich ist, um den Rechtsanwalt oder die Berufsausübungsgesellschaft zur Erfüllung seiner oder ihrer Pflichten anzuhalten. Die Erforderlichkeit einer Maßnahme nach § 114 Absatz 1 Nummer 4 und 5 oder Absatz 2 Nummer 4 und 5 bleibt durch eine anderweitige Ahndung unberührt.
 
 ## Erster Unterabschnitt: Allgemeine Verfahrensregeln
 
@@ -1835,6 +1983,8 @@ Das anwaltsgerichtliche Verfahren wird dadurch eingeleitet, daß die Staatsanwal
 1. eine Pflichtverletzung nach § 113 Absatz 1 bis 3 festgestellt, das anwaltsgerichtliche Verfahren aber nicht eingeleitet wird oder
 
 2. offengelassen wird, ob eine Pflichtverletzung nach § 113 Absatz 1 bis 3 vorliegt.
+
+Der Antrag ist binnen eines Monats nach der Bekanntmachung der Entschließung der Staatsanwaltschaft zu stellen.
 
 (3) Auf das Verfahren vor dem Anwaltsgerichtshof ist § 173 Abs. 1 und 3 der Strafprozeßordnung entsprechend anzuwenden. Der Anwaltsgerichtshof entscheidet durch Beschluss, ob eine Pflichtverletzung nach § 113 Absatz 1 bis 3 des Mitglieds der Rechtsanwaltskammer festzustellen ist. Der Beschluß ist mit Gründen zu versehen. Erachtet der Anwaltsgerichtshof das Mitglied einer anwaltsgerichtlich zu ahndenden Pflichtverletzung für hinreichend verdächtig, so beschließt er die Einleitung des anwaltsgerichtlichen Verfahrens. Die Durchführung dieses Beschlusses obliegt der Staatsanwaltschaft.
 
@@ -2098,6 +2248,8 @@ Für die Rechtsanwaltschaft bei dem Bundesgerichtshof gelten der Erste bis Siebe
 
 ### § 163 — Sachliche Zuständigkeit
 
+Von den Aufgaben, die nach den Vorschriften des Ersten bis Siebenten Teils dieses Gesetzes der Rechtsanwaltskammer zugewiesen sind, nimmt das Bundesministerium der Justiz und für Verbraucherschutz die Aufgaben wahr, die die Zulassung zur Rechtsanwaltschaft und als Berufsausübungsgesellschaft und ihr Erlöschen, die Kanzlei sowie die Bestellung einer Vertretung oder eines Abwicklers betreffen. Das Bundesministerium der Justiz und für Verbraucherschutz ist die zuständige Stelle nach § 51 Absatz 7. Es nimmt auch die Aufgaben wahr, die der Landesjustizverwaltung zugewiesen sind. Die Wahrnehmung der übrigen Aufgaben obliegt der Rechtsanwaltskammer bei dem Bundesgerichtshof. An die Stelle des Anwaltsgerichts und des Anwaltsgerichtshofes tritt in Verfahren zur Ahndung von Pflichtverletzungen der Bundesgerichtshof. Der Generalbundesanwalt beim Bundesgerichtshof nimmt die Aufgaben der Staatsanwaltschaft wahr.
+
 > § 163 Satz 1 Kursivdruck: Das Wort "zugewiesenen" wurde wegen offensichtlicher Unrichtigkeit in "zugewiesen" geändert
 
 ## Zweiter Abschnitt: Zulassung als Rechtsanwalt bei dem Bundesgerichtshof
@@ -2123,6 +2275,10 @@ Bei dem Bundesgerichtshof kann als Rechtsanwalt nur zugelassen werden, wer durch
 (1) Die Wahl findet auf Grund von Vorschlagslisten statt.
 
 (2) Vorschlagslisten können einreichen
+
+1. die Bundesrechtsanwaltskammer auf Grund von Vorschlägen der Rechtsanwaltskammern,
+
+2. die Rechtsanwaltskammer bei dem Bundesgerichtshof.
 
 (3) In die Vorschlagslisten kann nur aufgenommen werden, wer das fünfunddreißigste Lebensjahr vollendet hat und den Beruf des Rechtsanwalts seit mindestens fünf Jahren ohne Unterbrechung ausübt.
 
@@ -2258,6 +2414,12 @@ Der beim Bundesgerichtshof zugelassene Rechtsanwalt hat seine Kanzlei am Sitz de
 
 (2) Das Präsidium besteht aus
 
+1. dem Präsidenten,
+
+2. mindestens drei Vizepräsidenten,
+
+3. dem Schatzmeister.
+
 (3) Das Präsidium gibt sich eine Geschäftsordnung.
 
 (4) Die Hauptversammlung kann weitere Vizepräsidenten bestimmen.
@@ -2272,6 +2434,10 @@ Der beim Bundesgerichtshof zugelassene Rechtsanwalt hat seine Kanzlei am Sitz de
 
 Die Wahl zum Mitglied des Präsidiums kann ablehnen,
 
+1. wer das fünfundsechzigste Lebensjahr vollendet hat;
+
+2. wer in den letzten vier Jahren Mitglied des Präsidiums gewesen ist.
+
 ### § 182 — Wahlperiode und vorzeitiges Ausscheiden
 
 (1) Die Mitglieder des Präsidiums werden auf vier Jahre gewählt.
@@ -2283,6 +2449,8 @@ Die Wahl zum Mitglied des Präsidiums kann ablehnen,
 1. wenn er nicht mehr Mitglied des Vorstandes einer Rechtsanwaltskammer ist;
 
 2. wenn er sein Amt niederlegt.
+
+Der Rechtsanwalt hat die Erklärung, daß er das Amt niederlege, dem Präsidium gegenüber schriftlich abzugeben. Die Erklärung kann nicht widerrufen werden.
 
 (4) Die Mitgliedschaft im Präsidium ruht, solange die Mitgliedschaft im Vorstand einer Rechtsanwaltskammer ruht.
 
@@ -2359,6 +2527,8 @@ Die Bundesrechtsanwaltskammer faßt ihre Beschlüsse regelmäßig auf Versammlun
 8. die Stimme einer Rechtsanwaltskammer mit bis zu 20 000 Mitgliedern achtfach,
 
 9. die Stimme einer Rechtsanwaltskammer mit mehr als 20 000 Mitgliedern neunfach.
+
+Berufsausübungsgesellschaften bleiben bei der Ermittlung der Mitgliederzahl unberücksichtigt. Maßgeblich sind die zum 1. Januar des Jahres ermittelten Mitgliederzahlen.
 
 (2) Die Voraussetzungen, unter denen die Hauptversammlung beschlußfähig ist, werden durch die Satzung geregelt.
 
@@ -2530,11 +2700,23 @@ Im anwaltsgerichtlichen Verfahren, im Verfahren über den Antrag auf Entscheidun
 
 (1) Eintragungen in den über das Mitglied der Rechtsanwaltskammer geführten Akten über die in den Sätzen 4 und 5 genannten Maßnahmen und Entscheidungen sind nach Ablauf der in den Sätzen 4 und 5 bestimmten Fristen zu tilgen. Dabei sind die über diese Maßnahmen und Entscheidungen entstandenen Vorgänge aus den Akten zu entfernen und zu vernichten. Die Sätze 1 und 2 gelten sinngemäß, wenn die Akten über das Mitglied elektronisch geführt werden. Die Fristen betragen
 
-1. fünf Jahre bei a)Warnungen,b)Rügen,c)Belehrungen,d)Entscheidungen in Verfahren wegen der Verletzung von Berufspflichten nach diesem Gesetz, die nicht zu einer anwaltsgerichtlichen Maßnahme oder Rüge geführt haben,e)Entscheidungen und nicht Satz 5 unterfallende Maßnahmen in Verfahren wegen Straftaten oder Ordnungswidrigkeiten oder in berufsaufsichtlichen Verfahren anderer Berufe; Warnungen, Rügen, Belehrungen, Entscheidungen in Verfahren wegen der Verletzung von Berufspflichten nach diesem Gesetz, die nicht zu einer anwaltsgerichtlichen Maßnahme oder Rüge geführt haben, Entscheidungen und nicht Satz 5 unterfallende Maßnahmen in Verfahren wegen Straftaten oder Ordnungswidrigkeiten oder in berufsaufsichtlichen Verfahren anderer Berufe;
+1. fünf Jahre bei
+
+a) Warnungen,
+
+b) Rügen,
+
+c) Belehrungen,
+
+d) Entscheidungen in Verfahren wegen der Verletzung von Berufspflichten nach diesem Gesetz, die nicht zu einer anwaltsgerichtlichen Maßnahme oder Rüge geführt haben,
+
+e) Entscheidungen und nicht Satz 5 unterfallende Maßnahmen in Verfahren wegen Straftaten oder Ordnungswidrigkeiten oder in berufsaufsichtlichen Verfahren anderer Berufe;
 
 2. zehn Jahre bei Verweisen und Geldbußen, auch wenn sie nebeneinander verhängt werden;
 
 3. 20 Jahre bei Vertretungsverboten (§ 114 Absatz 1 Nummer 4, Absatz 2 Nummer 4) und bei einer Ausschließung aus der Rechtsanwaltschaft oder einer Aberkennung der Rechtsdienstleistungsbefugnis, nach der das Mitglied erneut zugelassen wurde.
+
+Für Maßnahmen, die in Verfahren wegen Straftaten oder Ordnungswidrigkeiten oder in berufsaufsichtlichen Verfahren anderer Berufe getroffen wurden und bei denen das zugrundeliegende Verhalten zugleich die anwaltlichen Berufspflichten verletzt hat, gelten die für die Tilgung der jeweiligen Maßnahmen geltenden Fristen entsprechend.
 
 (2) Die Frist beginnt mit dem Tage, an dem die Maßnahme oder Entscheidung unanfechtbar geworden ist. Im Fall der erneuten Zulassung nach einer Ausschließung aus der Rechtsanwaltschaft oder einer Aberkennung der Rechtsdienstleistungsbefugnis beginnt die Frist mit dieser Zulassung. Nach Fristablauf kann die Entfernung und Vernichtung nach Absatz 1 Satz 2 bis zum Ende des Kalenderjahres aufgeschoben werden.
 
@@ -2570,6 +2752,8 @@ Im anwaltsgerichtlichen Verfahren, im Verfahren über den Antrag auf Entscheidun
 
 3. der Schweiz
 
+festlegen, die in Bezug auf die Ausbildung zum Beruf und die Befugnisse des Berufsträgers dem Beruf des Rechtsanwalts nach diesem Gesetz entsprechen. Das Bundesministerium der Justiz und für Verbraucherschutz kann durch Rechtsverordnung ohne Zustimmung des Bundesrates diejenigen Berufe aus Staaten, die nicht Mitgliedstaaten der Welthandelsorganisation sind, festlegen, die in Bezug auf die Ausbildung zum Beruf und die Befugnisse des Berufsträgers dem Beruf des Rechtsanwalts nach diesem Gesetz entsprechen und für die außerdem die Gegenseitigkeit verbürgt ist.
+
 (3) Die Befugnis zur Erbringung von Rechtsdienstleistungen nach Absatz 1 erstreckt sich
 
 1. für Angehörige von Berufen nach Absatz 2 Satz 1 auf die Gebiete des Rechts des Herkunftsstaats und des Völkerrechts,
@@ -2595,6 +2779,8 @@ Im anwaltsgerichtlichen Verfahren, im Verfahren über den Antrag auf Entscheidun
 1. sinngemäß der Zweite Teil mit Ausnahme der §§ 4 und 12 Absatz 2 Nummer 1 und Absatz 4 sowie der §§ 12a und 17, der Dritte Teil mit Ausnahme des § 59j Absatz 3, der Vierte Teil, der Vierte Abschnitt des Fünften Teils, der Sechste, Siebente, Zehnte, Elfte und Dreizehnte Teil und
 
 2. die auf Grund des § 31d erlassene Rechtsverordnung.
+
+Für die Berufshaftpflichtversicherung gilt § 7 Absatz 1 und 2 des Gesetzes über die Tätigkeit europäischer Rechtsanwälte in Deutschland entsprechend. Vertretungsverbote nach § 114 Absatz 1 Nummer 4 sowie nach den §§ 150 und 161a sind für den Geltungsbereich dieses Gesetzes auszusprechen. An die Stelle der Ausschließung aus der Rechtsanwaltschaft (§ 114 Absatz 1 Nummer 5) tritt das Verbot, im Geltungsbereich dieses Gesetzes fremde Rechtsangelegenheiten zu besorgen; mit der Rechtskraft dieser Entscheidung verliert der Verurteilte die Mitgliedschaft in der Rechtsanwaltskammer.
 
 (4) Der niedergelassene ausländische Rechtsanwalt hat die Berufsbezeichnung nach dem Recht des Herkunftsstaats zu führen. Er hat bei der Führung seiner Berufsbezeichnung den Herkunftsstaat in deutscher Sprache anzugeben. Wurde er als Syndikusrechtsanwalt in die Rechtsanwaltskammer aufgenommen, so hat er seiner Berufsbezeichnung zudem die Bezeichnung „(Syndikus)“ nachzustellen. Der niedergelassene ausländische Rechtsanwalt ist berechtigt, im beruflichen Verkehr zugleich die Bezeichnung „Mitglied der Rechtsanwaltskammer“ zu verwenden.
 
@@ -2662,6 +2848,8 @@ Ist durch Landesgesetz in Verfahren vor Schiedspersonen oder vor anderen Güte- 
 
 3. nicht schon nach Absatz 1 als zugelassen gelten,
 
+müssen bis zum 1. November 2022 eine Zulassung beantragen. Ihnen stehen bis zur Entscheidung der zuständigen Rechtsanwaltskammer über den Antrag auf Zulassung die Befugnisse nach den §§ 59k und 59l zu.
+
 ### § 210 — Bestehenbleiben von Rechtsanwaltskammern
 
 Am 1. September 2009 bestehende Rechtsanwaltskammern, die ihren Sitz nicht am Ort eines Oberlandesgerichts haben, bleiben bestehen.
@@ -2676,7 +2864,11 @@ Am 1. September 2009 bestehende Rechtsanwaltskammern, die ihren Sitz nicht am Or
 
 Die Zuständigkeit für am 1. Januar 2025 anhängige aufsichtsrechtliche Verfahren gegen ein Mitglied eines Geschäftsführungs- oder Aufsichtsorgans einer anwaltlichen Berufsausübungsgesellschaft, das auch Mitglied der Patentanwaltskammer oder einer Steuerberaterkammer ist, geht am 1. Januar 2025 auf diejenige Stelle über, der von diesem Tag an nach der Patentanwaltsordnung oder dem Steuerberatungsgesetz die Zuständigkeit für das Verfahren zukommt.
 
-### Anlage 1 — (zu § 59a Absatz 4 Satz 1)
+### Anlage 1 — (zu § 59a Absatz 4 Satz 1) Verhältnismäßigkeitsprüfung vor Erlass neuer Berufsreglementierungen
+
+(Fundstelle: BGBl. 2024 I Nr. 12, S. 1 – 3)
+
+I. Begriffsbestimmungen
 
 Im Rahmen dieser Anlage bezeichnen die Begriffe
 
@@ -2688,16 +2880,240 @@ Im Rahmen dieser Anlage bezeichnen die Begriffe
 
 4. „vorbehaltene Tätigkeit“ eine Form der Reglementierung eines Berufs, bei der der Zugang zu einer beruflichen Tätigkeit oder einer Gruppe von beruflichen Tätigkeiten auf Grund von Rechts- oder Verwaltungsvorschriften unmittelbar oder mittelbar Angehörigen eines reglementierten Berufs vorbehalten wird, die eine bestimmte Berufsqualifikation besitzen, und zwar auch dann, wenn diese Tätigkeit mit anderen reglementierten Berufen geteilt wird.
 
+II. Zu prüfende Kriterien
+
 Eine Vorschrift im Sinne des § 59a Absatz 3 Satz 2
 
 1. darf weder eine direkte noch eine indirekte Diskriminierung auf Grund der Staatsangehörigkeit oder des Wohnsitzes darstellen;
 
-2. muss durch zwingende Ziele des Allgemeininteresses objektiv gerechtfertigt sein; während Gründe, die rein wirtschaftlicher oder verwaltungstechnischer Natur sind, hierbei ausscheiden, kommen insbesondere in Betracht a)die öffentliche Sicherheit und Ordnung,b)die öffentliche Gesundheit,c)die geordnete Rechtspflege,d)der Schutz der Verbraucher und der sonstigen Dienstleistungsempfänger,e)der Schutz der Arbeitnehmer,f)die Lauterkeit des Handelsverkehrs,g)die Betrugsbekämpfung,h)die Verhinderung von Steuerhinterziehung und Steuervermeidung einschließlich der wirksamen Steueraufsicht,i)der Schutz des geistigen Eigentums,j)der Umweltschutz,k)die Sozialpolitik einschließlich des finanziellen Gleichgewichts der sozialen Sicherungssysteme undl)die Kulturpolitik einschließlich des Schutzes des Kulturerbes; die öffentliche Sicherheit und Ordnung, die öffentliche Gesundheit, die geordnete Rechtspflege, der Schutz der Verbraucher und der sonstigen Dienstleistungsempfänger, der Schutz der Arbeitnehmer, die Lauterkeit des Handelsverkehrs, die Betrugsbekämpfung, die Verhinderung von Steuerhinterziehung und Steuervermeidung einschließlich der wirksamen Steueraufsicht, der Schutz des geistigen Eigentums, der Umweltschutz, die Sozialpolitik einschließlich des finanziellen Gleichgewichts der sozialen Sicherungssysteme und die Kulturpolitik einschließlich des Schutzes des Kulturerbes;
+2. muss durch zwingende Ziele des Allgemeininteresses objektiv gerechtfertigt sein; während Gründe, die rein wirtschaftlicher oder verwaltungstechnischer Natur sind, hierbei ausscheiden, kommen insbesondere in Betracht
 
-3. muss zur Erreichung des angestrebten Ziels des Allgemeininteresses geeignet sein und darf nicht über das zur Erreichung dieses Ziels erforderliche Maß hinausgehen; hierbei sind zu berücksichtigen a)die Eigenarten der mit dem angestrebten Ziel verbundenen Risiken, insbesondere der Risiken für Verbraucher und sonstige Dienstleistungsempfänger, für Berufsangehörige und für Dritte;b)die Eignung bereits bestehender spezifischer oder allgemeiner Regelungen, etwa solcher des Verbraucherschutzes, das angestrebte Ziel zu erreichen;c)die Eignung der Vorschrift, das angestrebte Ziel angemessen, kohärent und systematisch zu erreichen, wobei insbesondere zu beachten ist, wie solchen Risiken entgegengewirkt werden soll, die bei vergleichbaren Tätigkeiten in ähnlicher Weise identifiziert wurden;d)die Auswirkungen auf den freien Personen- und Dienstleistungsverkehr innerhalb der Europäischen Union, den anderen Vertragsstaaten des Europäischen Wirtschaftsraums und der Schweiz;e)die Auswirkungen auf die Wahlmöglichkeiten der Verbraucher;f)die Auswirkungen auf die Qualität der bereitgestellten Dienstleistungen;g)die Möglichkeit, das angestrebte Ziel mit milderen Mitteln zu erreichen; hierbei ist in dem Fall, in dem die Vorschrift nur durch den Verbraucherschutz gerechtfertigt ist und sich die identifizierten Risiken auf das Verhältnis zwischen den Berufsangehörigen und den Verbrauchern beschränken und sich deshalb nicht negativ auf Dritte auswirken, insbesondere zu prüfen, ob mildere Mittel in Betracht kommen, als eine Tätigkeit einem reglementierten Beruf vorzubehalten;h)die positiven oder negativen Auswirkungen der Vorschrift, wenn sie mit anderen Vorschriften kombiniert wird, die den Zugang zu reglementierten Berufen oder deren Ausübung beschränken; hierbei ist insbesondere zu prüfen, wie die Vorschrift in der Kombination mit anderen Anforderungen zur Erreichung desselben im Allgemeininteresse liegenden Ziels beiträgt und ob sie hierfür notwendig ist; dies gilt insbesondere für folgende Anforderungen: aa)Tätigkeitsvorbehalte, geschützte Berufsbezeichnungen und sonstige Formen der Reglementierung im Sinne des Artikels 3 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG;bb)Verpflichtungen zur kontinuierlichen beruflichen Weiterbildung;cc)Vorgaben zur Berufsorganisation, zu Standesregeln und zur Aufsicht;dd)Pflichtmitgliedschaften in einer Berufsorganisation sowie Registrierungs- und Genehmigungsregelungen, und zwar insbesondere dann, wenn diese den Besitz einer bestimmten Berufsqualifikation implizieren;ee)quantitative Beschränkungen, insbesondere Anforderungen, die die Zahl der Zulassungen zur Ausübung eines Berufs begrenzen oder eine Mindest- oder Höchstzahl derjenigen Arbeitnehmer, Geschäftsführer oder Vertreter festsetzen, die bestimmte Berufsqualifikationen besitzen müssen oder dürfen;ff)Anforderungen an bestimmte Rechtsformen, an Beteiligungsstrukturen oder an die Geschäftsleitung eines Unternehmens, soweit diese Anforderungen unmittelbar mit der Ausübung des reglementierten Berufs zusammenhängen;gg)geografische Beschränkungen, einschließlich solcher Bestimmungen, die den Beruf in einigen Teilen der Bundesrepublik Deutschland in anderer Weise reglementieren als in anderen Teilen;hh)Anforderungen, die die gemeinschaftliche oder partnerschaftliche Ausübung eines reglementierten Berufs beschränken;ii)Unvereinbarkeitsregeln;jj)Anforderungen an den Versicherungsschutz oder andere Mittel des persönlichen oder kollektiven Schutzes in Bezug auf die Berufshaftpflicht;kk)Anforderungen an Sprachkenntnisse, die für die Ausübung des Berufs erforderlich sind;ll)Festlegungen zu Mindest- oder Höchstpreisen;mm)Anforderungen an die Werbung;i)die folgenden Kriterien, sofern sie für die Art oder den Inhalt der neuen oder geänderten Vorschrift relevant sind: aa)der Zusammenhang zwischen dem Umfang der von einem reglementierten Beruf erfassten oder ihm vorbehaltenen Tätigkeiten und der erforderlichen Berufsqualifikation;bb)der Zusammenhang zwischen der Komplexität der betroffenen Aufgaben und der Notwendigkeit einer bestimmten Berufsqualifikation der sie wahrnehmenden Personen, insbesondere in Bezug auf das Niveau, die Eigenart und die Dauer der erforderlichen Ausbildung oder Erfahrung;cc)die Möglichkeit, die berufliche Qualifikation auf alternativen Wegen zu erlangen;dd)die Eignung der einem bestimmten Beruf vorbehaltenen Tätigkeiten, mit anderen Berufen geteilt zu werden;ee)der Grad an Autonomie bei der Ausübung eines reglementierten Berufs und die Auswirkungen von Organisations- und Überwachungsmodalitäten auf die Erreichung des angestrebten Ziels, insbesondere wenn die mit dem Beruf zusammenhängenden Tätigkeiten unter der Kontrolle und Verantwortung einer ordnungsgemäß qualifizierten Fachkraft stehen;ff)die wissenschaftlichen und technologischen Entwicklungen, die die Informationsasymmetrie zwischen Berufsangehörigen und Verbrauchern verringern oder verstärken können; die Eigenarten der mit dem angestrebten Ziel verbundenen Risiken, insbesondere der Risiken für Verbraucher und sonstige Dienstleistungsempfänger, für Berufsangehörige und für Dritte; die Eignung bereits bestehender spezifischer oder allgemeiner Regelungen, etwa solcher des Verbraucherschutzes, das angestrebte Ziel zu erreichen; die Eignung der Vorschrift, das angestrebte Ziel angemessen, kohärent und systematisch zu erreichen, wobei insbesondere zu beachten ist, wie solchen Risiken entgegengewirkt werden soll, die bei vergleichbaren Tätigkeiten in ähnlicher Weise identifiziert wurden; die Auswirkungen auf den freien Personen- und Dienstleistungsverkehr innerhalb der Europäischen Union, den anderen Vertragsstaaten des Europäischen Wirtschaftsraums und der Schweiz; die Auswirkungen auf die Wahlmöglichkeiten der Verbraucher; die Auswirkungen auf die Qualität der bereitgestellten Dienstleistungen; die Möglichkeit, das angestrebte Ziel mit milderen Mitteln zu erreichen; hierbei ist in dem Fall, in dem die Vorschrift nur durch den Verbraucherschutz gerechtfertigt ist und sich die identifizierten Risiken auf das Verhältnis zwischen den Berufsangehörigen und den Verbrauchern beschränken und sich deshalb nicht negativ auf Dritte auswirken, insbesondere zu prüfen, ob mildere Mittel in Betracht kommen, als eine Tätigkeit einem reglementierten Beruf vorzubehalten; die positiven oder negativen Auswirkungen der Vorschrift, wenn sie mit anderen Vorschriften kombiniert wird, die den Zugang zu reglementierten Berufen oder deren Ausübung beschränken; hierbei ist insbesondere zu prüfen, wie die Vorschrift in der Kombination mit anderen Anforderungen zur Erreichung desselben im Allgemeininteresse liegenden Ziels beiträgt und ob sie hierfür notwendig ist; dies gilt insbesondere für folgende Anforderungen: aa)Tätigkeitsvorbehalte, geschützte Berufsbezeichnungen und sonstige Formen der Reglementierung im Sinne des Artikels 3 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG;bb)Verpflichtungen zur kontinuierlichen beruflichen Weiterbildung;cc)Vorgaben zur Berufsorganisation, zu Standesregeln und zur Aufsicht;dd)Pflichtmitgliedschaften in einer Berufsorganisation sowie Registrierungs- und Genehmigungsregelungen, und zwar insbesondere dann, wenn diese den Besitz einer bestimmten Berufsqualifikation implizieren;ee)quantitative Beschränkungen, insbesondere Anforderungen, die die Zahl der Zulassungen zur Ausübung eines Berufs begrenzen oder eine Mindest- oder Höchstzahl derjenigen Arbeitnehmer, Geschäftsführer oder Vertreter festsetzen, die bestimmte Berufsqualifikationen besitzen müssen oder dürfen;ff)Anforderungen an bestimmte Rechtsformen, an Beteiligungsstrukturen oder an die Geschäftsleitung eines Unternehmens, soweit diese Anforderungen unmittelbar mit der Ausübung des reglementierten Berufs zusammenhängen;gg)geografische Beschränkungen, einschließlich solcher Bestimmungen, die den Beruf in einigen Teilen der Bundesrepublik Deutschland in anderer Weise reglementieren als in anderen Teilen;hh)Anforderungen, die die gemeinschaftliche oder partnerschaftliche Ausübung eines reglementierten Berufs beschränken;ii)Unvereinbarkeitsregeln;jj)Anforderungen an den Versicherungsschutz oder andere Mittel des persönlichen oder kollektiven Schutzes in Bezug auf die Berufshaftpflicht;kk)Anforderungen an Sprachkenntnisse, die für die Ausübung des Berufs erforderlich sind;ll)Festlegungen zu Mindest- oder Höchstpreisen;mm)Anforderungen an die Werbung; Tätigkeitsvorbehalte, geschützte Berufsbezeichnungen und sonstige Formen der Reglementierung im Sinne des Artikels 3 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG; Verpflichtungen zur kontinuierlichen beruflichen Weiterbildung; Vorgaben zur Berufsorganisation, zu Standesregeln und zur Aufsicht; Pflichtmitgliedschaften in einer Berufsorganisation sowie Registrierungs- und Genehmigungsregelungen, und zwar insbesondere dann, wenn diese den Besitz einer bestimmten Berufsqualifikation implizieren; quantitative Beschränkungen, insbesondere Anforderungen, die die Zahl der Zulassungen zur Ausübung eines Berufs begrenzen oder eine Mindest- oder Höchstzahl derjenigen Arbeitnehmer, Geschäftsführer oder Vertreter festsetzen, die bestimmte Berufsqualifikationen besitzen müssen oder dürfen; Anforderungen an bestimmte Rechtsformen, an Beteiligungsstrukturen oder an die Geschäftsleitung eines Unternehmens, soweit diese Anforderungen unmittelbar mit der Ausübung des reglementierten Berufs zusammenhängen; geografische Beschränkungen, einschließlich solcher Bestimmungen, die den Beruf in einigen Teilen der Bundesrepublik Deutschland in anderer Weise reglementieren als in anderen Teilen; Anforderungen, die die gemeinschaftliche oder partnerschaftliche Ausübung eines reglementierten Berufs beschränken; Unvereinbarkeitsregeln; Anforderungen an den Versicherungsschutz oder andere Mittel des persönlichen oder kollektiven Schutzes in Bezug auf die Berufshaftpflicht; Anforderungen an Sprachkenntnisse, die für die Ausübung des Berufs erforderlich sind; Festlegungen zu Mindest- oder Höchstpreisen; Anforderungen an die Werbung; die folgenden Kriterien, sofern sie für die Art oder den Inhalt der neuen oder geänderten Vorschrift relevant sind: aa)der Zusammenhang zwischen dem Umfang der von einem reglementierten Beruf erfassten oder ihm vorbehaltenen Tätigkeiten und der erforderlichen Berufsqualifikation;bb)der Zusammenhang zwischen der Komplexität der betroffenen Aufgaben und der Notwendigkeit einer bestimmten Berufsqualifikation der sie wahrnehmenden Personen, insbesondere in Bezug auf das Niveau, die Eigenart und die Dauer der erforderlichen Ausbildung oder Erfahrung;cc)die Möglichkeit, die berufliche Qualifikation auf alternativen Wegen zu erlangen;dd)die Eignung der einem bestimmten Beruf vorbehaltenen Tätigkeiten, mit anderen Berufen geteilt zu werden;ee)der Grad an Autonomie bei der Ausübung eines reglementierten Berufs und die Auswirkungen von Organisations- und Überwachungsmodalitäten auf die Erreichung des angestrebten Ziels, insbesondere wenn die mit dem Beruf zusammenhängenden Tätigkeiten unter der Kontrolle und Verantwortung einer ordnungsgemäß qualifizierten Fachkraft stehen;ff)die wissenschaftlichen und technologischen Entwicklungen, die die Informationsasymmetrie zwischen Berufsangehörigen und Verbrauchern verringern oder verstärken können; der Zusammenhang zwischen dem Umfang der von einem reglementierten Beruf erfassten oder ihm vorbehaltenen Tätigkeiten und der erforderlichen Berufsqualifikation; der Zusammenhang zwischen der Komplexität der betroffenen Aufgaben und der Notwendigkeit einer bestimmten Berufsqualifikation der sie wahrnehmenden Personen, insbesondere in Bezug auf das Niveau, die Eigenart und die Dauer der erforderlichen Ausbildung oder Erfahrung; die Möglichkeit, die berufliche Qualifikation auf alternativen Wegen zu erlangen; die Eignung der einem bestimmten Beruf vorbehaltenen Tätigkeiten, mit anderen Berufen geteilt zu werden; der Grad an Autonomie bei der Ausübung eines reglementierten Berufs und die Auswirkungen von Organisations- und Überwachungsmodalitäten auf die Erreichung des angestrebten Ziels, insbesondere wenn die mit dem Beruf zusammenhängenden Tätigkeiten unter der Kontrolle und Verantwortung einer ordnungsgemäß qualifizierten Fachkraft stehen; die wissenschaftlichen und technologischen Entwicklungen, die die Informationsasymmetrie zwischen Berufsangehörigen und Verbrauchern verringern oder verstärken können;
+a) die öffentliche Sicherheit und Ordnung,
 
-4. muss, soweit sie spezifische Anforderungen im Zusammenhang mit der vorübergehenden oder gelegentlichen Erbringung von Dienstleistungen gemäß Titel II der Richtlinie 2005/36/EG enthält, insbesondere auch im Hinblick auf diese Anforderungen verhältnismäßig sein, es sei denn, dass es sich um Maßnahmen handelt, durch die die Einhaltung geltender Arbeits- und Beschäftigungsbedingungen gewährleistet werden soll und die im Einklang mit dem Recht der Europäischen Union angewendet werden; die Verhältnismäßigkeitsprüfung umfasst vor allem a)automatische vorübergehende Eintragungen oder Pro-forma-Mitgliedschaften bei einer Berufsorganisation im Sinne des Artikels 6 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG;b)vorherige Meldungen im Sinne des Artikels 7 Absatz 1 der Richtlinie 2005/36/EG, erforderliche Dokumente im Sinne des Artikels 7 Absatz 2 der Richtlinie 2005/36/EG und sonstige gleichwertige Anforderungen;c)Gebühren und Entgelte, die vom Dienstleistungserbringer für Verwaltungsverfahren im Zusammenhang mit dem Zugang zu einem reglementierten Beruf oder dessen Ausübung gefordert werden. automatische vorübergehende Eintragungen oder Pro-forma-Mitgliedschaften bei einer Berufsorganisation im Sinne des Artikels 6 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG; vorherige Meldungen im Sinne des Artikels 7 Absatz 1 der Richtlinie 2005/36/EG, erforderliche Dokumente im Sinne des Artikels 7 Absatz 2 der Richtlinie 2005/36/EG und sonstige gleichwertige Anforderungen; Gebühren und Entgelte, die vom Dienstleistungserbringer für Verwaltungsverfahren im Zusammenhang mit dem Zugang zu einem reglementierten Beruf oder dessen Ausübung gefordert werden.
+b) die öffentliche Gesundheit,
 
-### Anlage 2 — (zu § 193 Satz 1 und § 195 Satz 1)
+c) die geordnete Rechtspflege,
 
-Teil 1 Anwaltsgerichtliche VerfahrenAbschnitt 1 Verfahren vor dem Anwaltsgericht Unterabschnitt 1 Anwaltsgerichtliches Verfahren erster Instanz Unterabschnitt 2 Antrag auf gerichtliche Entscheidung über die RügeAbschnitt 2 Verfahren vor dem Anwaltsgerichtshof Unterabschnitt 1 Berufung Unterabschnitt 2 Beschwerde Unterabschnitt 3 Antrag auf gerichtliche Entscheidung über die Androhung oder die Festsetzung eines ZwangsgeldsAbschnitt 3 Verfahren vor dem Bundesgerichtshof Unterabschnitt 1 Revision Unterabschnitt 2 Beschwerde Unterabschnitt 3 Verfahren wegen bei dem Bundesgerichtshof zugelassenen Rechtsanwälten oder BerufsausübungsgesellschaftenAbschnitt 4 Rüge wegen Verletzung des Anspruchs auf rechtliches Gehör Verfahren vor dem Anwaltsgericht Unterabschnitt 1 Anwaltsgerichtliches Verfahren erster Instanz Unterabschnitt 2 Antrag auf gerichtliche Entscheidung über die Rüge Anwaltsgerichtliches Verfahren erster Instanz Antrag auf gerichtliche Entscheidung über die Rüge Verfahren vor dem Anwaltsgerichtshof Unterabschnitt 1 Berufung Unterabschnitt 2 Beschwerde Unterabschnitt 3 Antrag auf gerichtliche Entscheidung über die Androhung oder die Festsetzung eines Zwangsgelds Berufung Beschwerde Antrag auf gerichtliche Entscheidung über die Androhung oder die Festsetzung eines Zwangsgelds Verfahren vor dem Bundesgerichtshof Unterabschnitt 1 Revision Unterabschnitt 2 Beschwerde Unterabschnitt 3 Verfahren wegen bei dem Bundesgerichtshof zugelassenen Rechtsanwälten oder Berufsausübungsgesellschaften Revision Beschwerde Verfahren wegen bei dem Bundesgerichtshof zugelassenen Rechtsanwälten oder Berufsausübungsgesellschaften Rüge wegen Verletzung des Anspruchs auf rechtliches Gehör
+d) der Schutz der Verbraucher und der sonstigen Dienstleistungsempfänger,
+
+e) der Schutz der Arbeitnehmer,
+
+f) die Lauterkeit des Handelsverkehrs,
+
+g) die Betrugsbekämpfung,
+
+h) die Verhinderung von Steuerhinterziehung und Steuervermeidung einschließlich der wirksamen Steueraufsicht,
+
+i) der Schutz des geistigen Eigentums,
+
+j) der Umweltschutz,
+
+k) die Sozialpolitik einschließlich des finanziellen Gleichgewichts der sozialen Sicherungssysteme und
+
+l) die Kulturpolitik einschließlich des Schutzes des Kulturerbes;
+
+3. muss zur Erreichung des angestrebten Ziels des Allgemeininteresses geeignet sein und darf nicht über das zur Erreichung dieses Ziels erforderliche Maß hinausgehen; hierbei sind zu berücksichtigen
+
+a) die Eigenarten der mit dem angestrebten Ziel verbundenen Risiken, insbesondere der Risiken für Verbraucher und sonstige Dienstleistungsempfänger, für Berufsangehörige und für Dritte;
+
+b) die Eignung bereits bestehender spezifischer oder allgemeiner Regelungen, etwa solcher des Verbraucherschutzes, das angestrebte Ziel zu erreichen;
+
+c) die Eignung der Vorschrift, das angestrebte Ziel angemessen, kohärent und systematisch zu erreichen, wobei insbesondere zu beachten ist, wie solchen Risiken entgegengewirkt werden soll, die bei vergleichbaren Tätigkeiten in ähnlicher Weise identifiziert wurden;
+
+d) die Auswirkungen auf den freien Personen- und Dienstleistungsverkehr innerhalb der Europäischen Union, den anderen Vertragsstaaten des Europäischen Wirtschaftsraums und der Schweiz;
+
+e) die Auswirkungen auf die Wahlmöglichkeiten der Verbraucher;
+
+f) die Auswirkungen auf die Qualität der bereitgestellten Dienstleistungen;
+
+g) die Möglichkeit, das angestrebte Ziel mit milderen Mitteln zu erreichen; hierbei ist in dem Fall, in dem die Vorschrift nur durch den Verbraucherschutz gerechtfertigt ist und sich die identifizierten Risiken auf das Verhältnis zwischen den Berufsangehörigen und den Verbrauchern beschränken und sich deshalb nicht negativ auf Dritte auswirken, insbesondere zu prüfen, ob mildere Mittel in Betracht kommen, als eine Tätigkeit einem reglementierten Beruf vorzubehalten;
+
+h) die positiven oder negativen Auswirkungen der Vorschrift, wenn sie mit anderen Vorschriften kombiniert wird, die den Zugang zu reglementierten Berufen oder deren Ausübung beschränken; hierbei ist insbesondere zu prüfen, wie die Vorschrift in der Kombination mit anderen Anforderungen zur Erreichung desselben im Allgemeininteresse liegenden Ziels beiträgt und ob sie hierfür notwendig ist; dies gilt insbesondere für folgende Anforderungen:
+
+aa) Tätigkeitsvorbehalte, geschützte Berufsbezeichnungen und sonstige Formen der Reglementierung im Sinne des Artikels 3 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG;
+
+bb) Verpflichtungen zur kontinuierlichen beruflichen Weiterbildung;
+
+cc) Vorgaben zur Berufsorganisation, zu Standesregeln und zur Aufsicht;
+
+dd) Pflichtmitgliedschaften in einer Berufsorganisation sowie Registrierungs- und Genehmigungsregelungen, und zwar insbesondere dann, wenn diese den Besitz einer bestimmten Berufsqualifikation implizieren;
+
+ee) quantitative Beschränkungen, insbesondere Anforderungen, die die Zahl der Zulassungen zur Ausübung eines Berufs begrenzen oder eine Mindest- oder Höchstzahl derjenigen Arbeitnehmer, Geschäftsführer oder Vertreter festsetzen, die bestimmte Berufsqualifikationen besitzen müssen oder dürfen;
+
+ff) Anforderungen an bestimmte Rechtsformen, an Beteiligungsstrukturen oder an die Geschäftsleitung eines Unternehmens, soweit diese Anforderungen unmittelbar mit der Ausübung des reglementierten Berufs zusammenhängen;
+
+gg) geografische Beschränkungen, einschließlich solcher Bestimmungen, die den Beruf in einigen Teilen der Bundesrepublik Deutschland in anderer Weise reglementieren als in anderen Teilen;
+
+hh) Anforderungen, die die gemeinschaftliche oder partnerschaftliche Ausübung eines reglementierten Berufs beschränken;
+
+ii) Unvereinbarkeitsregeln;
+
+jj) Anforderungen an den Versicherungsschutz oder andere Mittel des persönlichen oder kollektiven Schutzes in Bezug auf die Berufshaftpflicht;
+
+kk) Anforderungen an Sprachkenntnisse, die für die Ausübung des Berufs erforderlich sind;
+
+ll) Festlegungen zu Mindest- oder Höchstpreisen;
+
+mm) Anforderungen an die Werbung;
+
+i) die folgenden Kriterien, sofern sie für die Art oder den Inhalt der neuen oder geänderten Vorschrift relevant sind:
+
+aa) der Zusammenhang zwischen dem Umfang der von einem reglementierten Beruf erfassten oder ihm vorbehaltenen Tätigkeiten und der erforderlichen Berufsqualifikation;
+
+bb) der Zusammenhang zwischen der Komplexität der betroffenen Aufgaben und der Notwendigkeit einer bestimmten Berufsqualifikation der sie wahrnehmenden Personen, insbesondere in Bezug auf das Niveau, die Eigenart und die Dauer der erforderlichen Ausbildung oder Erfahrung;
+
+cc) die Möglichkeit, die berufliche Qualifikation auf alternativen Wegen zu erlangen;
+
+dd) die Eignung der einem bestimmten Beruf vorbehaltenen Tätigkeiten, mit anderen Berufen geteilt zu werden;
+
+ee) der Grad an Autonomie bei der Ausübung eines reglementierten Berufs und die Auswirkungen von Organisations- und Überwachungsmodalitäten auf die Erreichung des angestrebten Ziels, insbesondere wenn die mit dem Beruf zusammenhängenden Tätigkeiten unter der Kontrolle und Verantwortung einer ordnungsgemäß qualifizierten Fachkraft stehen;
+
+ff) die wissenschaftlichen und technologischen Entwicklungen, die die Informationsasymmetrie zwischen Berufsangehörigen und Verbrauchern verringern oder verstärken können;
+
+4. muss, soweit sie spezifische Anforderungen im Zusammenhang mit der vorübergehenden oder gelegentlichen Erbringung von Dienstleistungen gemäß Titel II der Richtlinie 2005/36/EG enthält, insbesondere auch im Hinblick auf diese Anforderungen verhältnismäßig sein, es sei denn, dass es sich um Maßnahmen handelt, durch die die Einhaltung geltender Arbeits- und Beschäftigungsbedingungen gewährleistet werden soll und die im Einklang mit dem Recht der Europäischen Union angewendet werden; die Verhältnismäßigkeitsprüfung umfasst vor allem
+
+a) automatische vorübergehende Eintragungen oder Pro-forma-Mitgliedschaften bei einer Berufsorganisation im Sinne des Artikels 6 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG;
+
+b) vorherige Meldungen im Sinne des Artikels 7 Absatz 1 der Richtlinie 2005/36/EG, erforderliche Dokumente im Sinne des Artikels 7 Absatz 2 der Richtlinie 2005/36/EG und sonstige gleichwertige Anforderungen;
+
+c) Gebühren und Entgelte, die vom Dienstleistungserbringer für Verwaltungsverfahren im Zusammenhang mit dem Zugang zu einem reglementierten Beruf oder dessen Ausübung gefordert werden.
+
+### Anlage 2 — (zu § 193 Satz 1 und § 195 Satz 1) Gebührenverzeichnis
+
+(Fundstelle: BGBl. I 2006, 3418 - 3420 bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Gliederung
+
+Teil 1 Anwaltsgerichtliche Verfahren
+
+Abschnitt 1 Verfahren vor dem Anwaltsgericht
+
+Unterabschnitt 1 Anwaltsgerichtliches Verfahren erster Instanz
+
+Unterabschnitt 2 Antrag auf gerichtliche Entscheidung über die Rüge
+
+Abschnitt 2 Verfahren vor dem Anwaltsgerichtshof
+
+Unterabschnitt 1 Berufung
+
+Unterabschnitt 2 Beschwerde
+
+Unterabschnitt 3 Antrag auf gerichtliche Entscheidung über die Androhung oder die Festsetzung eines Zwangsgelds
+
+Abschnitt 3 Verfahren vor dem Bundesgerichtshof
+
+Unterabschnitt 1 Revision
+
+Unterabschnitt 2 Beschwerde
+
+Unterabschnitt 3 Verfahren wegen bei dem Bundesgerichtshof zugelassenen Rechtsanwälten oder Berufsausübungsgesellschaften
+
+Abschnitt 4 Rüge wegen Verletzung des Anspruchs auf rechtliches Gehör
+
+Teil 2 Gerichtliche Verfahren in verwaltungsrechtlichen Anwaltssachen
+
+Abschnitt 1 Erster Rechtszug
+
+Unterabschnitt 1 Anwaltsgerichtshof
+
+Unterabschnitt 2 Bundesgerichtshof
+
+Abschnitt 2 Zulassung und Durchführung der Berufung
+
+Abschnitt 3 Vorläufiger Rechtsschutz
+
+Unterabschnitt 1 Anwaltsgerichtshof
+
+Unterabschnitt 2 Bundesgerichtshof als Rechtsmittelgericht in der Hauptsache
+
+Unterabschnitt 3 Bundesgerichtshof
+
+Abschnitt 4 Rüge wegen Verletzung des Anspruchs auf rechtliches Gehör
+
+Teil 1 Anwaltsgerichtliche Verfahren
+
+| Nr. | Gebührentatbestand | Gebührenbetrag oder Satz der jeweiligen Gebühr 1110 bis 1112 |
+| --- | --- | --- |
+| Vorbemerkung 1: |  |  |
+| (1) Im anwaltsgerichtlichen Verfahren bemessen sich die Gerichtsgebühren vorbehaltlich des Absatzes 2 für alle Rechtszüge nach der rechtskräftig verhängten Maßnahme. |  |  |
+| (2) Wird ein Rechtsmittel oder ein Antrag auf anwaltsgerichtliche Entscheidung nur teilweise verworfen oder zurückgewiesen, so hat das Gericht die Gebühr zu ermäßigen, soweit es unbillig wäre, das Mitglied der Rechtsanwaltskammer damit zu belasten. |  |  |
+| (3) Im Verfahren nach Wiederaufnahme werden die gleichen Gebühren wie für das wiederaufgenommene Verfahren erhoben. Wird jedoch nach Anordnung der Wiederaufnahme des Verfahrens das frühere Urteil aufgehoben, gilt für die Gebührenerhebung jeder Rechtszug des neuen Verfahrens mit dem jeweiligen Rechtszug des früheren Verfahrens zusammen als ein Rechtszug. Gebühren werden auch für Rechtszüge erhoben, die nur im früheren Verfahren stattgefunden haben. |  |  |
+| Abschnitt 1 Verfahren vor dem Anwaltsgericht |  |  |
+| Unterabschnitt 1 Anwaltsgerichtliches Verfahren erster Instanz |  |  |
+| 1110 | Verfahren mit Urteil bei Verhängung einer oder mehrerer der folgenden Maßnahmen: 1. einer Warnung, 2. eines Verweises, 3. einer Geldbuße | 240,00 EUR |
+| 1111 | Verfahren mit Urteil bei Verhängung eines Vertretungs- oder Beistandsverbots nach § 114 Abs. 1 Nr. 4 oder Abs. 2 Nr. 4 BRAO | 360,00 EUR |
+| 1112 | Verfahren mit Urteil bei Ausschließung aus der Rechtsanwaltschaft oder Aberkennung der Rechtsdienstleistungsbefugnis | 480,00 EUR |
+| Unterabschnitt 2 Antrag auf gerichtliche Entscheidung über die Rüge |  |  |
+| 1120 | Verfahren über den Antrag auf gerichtliche Entscheidung über die Rüge nach § 74a Abs. 1 BRAO: Der Antrag wird verworfen oder zurückgewiesen..... | 160,00 EUR |
+| Abschnitt 2 Verfahren vor dem Anwaltsgerichtshof |  |  |
+| Unterabschnitt 1 Berufung |  |  |
+| 1210 | Berufungsverfahren mit Urteil | 1,5 |
+| 1211 | Erledigung des Berufungsverfahrens ohne Urteil | 0,5 |
+|  | Die Gebühr entfällt bei Zurücknahme der Berufung vor Ablauf der Begründungsfrist. |  |
+| Unterabschnitt 2 Beschwerde |  |  |
+| 1220 | Verfahren über Beschwerden im anwaltsgerichtlichen Verfahren, die nicht nach anderen Vorschriften gebührenfrei sind: |  |
+|  | Die Beschwerde wird verworfen oder zurückgewiesen..... | 50,00 EUR |
+|  | Von dem Mitglied der Rechtsanwaltskammer wird eine Gebühr nur erhoben, wenn gegen es rechtskräftig eine anwaltsgerichtliche Maßnahme verhängt worden ist. |  |
+| Unterabschnitt 3 Antrag auf gerichtliche Entscheidung über die Androhung oder die Festsetzung eines Zwangsgelds |  |  |
+| 1230 | Verfahren über den Antrag auf gerichtliche Entscheidung über die Androhung oder die Festsetzung eines Zwangsgelds nach § 57 Abs. 3 BRAO: Der Antrag wird verworfen oder zurückgewiesen..... | 200,00 EUR |
+| Abschnitt 3 Verfahren vor dem Bundesgerichtshof |  |  |
+| Unterabschnitt 1 Revision |  |  |
+| 1310 | Revisionsverfahren mit Urteil oder mit Beschluss nach § 116 Abs. 1 Satz 2 BRAO i. V. m. § 349 Abs. 2 oder Abs. 4 StPO | 2,0 |
+| 1311 | Erledigung des Revisionsverfahrens ohne Urteil und ohne Beschluss nach § 116 Abs. 1 Satz 2 BRAO i. V. m. § 349 Abs. 2 oder Abs. 4 StPO | 1,0 |
+|  | Die Gebühr entfällt bei Zurücknahme der Revision vor Ablauf der Begründungsfrist. |  |
+| Unterabschnitt 2 Beschwerde |  |  |
+| 1320 | Verfahren über die Beschwerde gegen die Nichtzulassung der Revision: Die Beschwerde wird verworfen oder zurückgewiesen..... | 1,0 |
+| 1321 | Verfahren über sonstige Beschwerden im anwaltsgerichtlichen Verfahren, die nicht nach anderen Vorschriften gebührenfrei sind: Die Beschwerde wird verworfen oder zurückgewiesen..... | 50,00 EUR |
+|  | Von dem Mitglied der Rechtsanwaltskammer wird eine Gebühr nur erhoben, wenn gegen es rechtskräftig eine anwaltsgerichtliche Maßnahme verhängt worden ist. |  |
+| Unterabschnitt 3 Verfahren wegen bei dem Bundesgerichtshof zugelassenen Rechtsanwälten oder Berufsausübungsgesellschaften |  |  |
+| 1330 | Anwaltsgerichtliches Verfahren mit Urteil bei Verhängung einer Maßnahme | 1,5 |
+| 1331 | Verfahren über den Antrag auf gerichtliche Entscheidung über die Androhung oder die Festsetzung eines Zwangsgelds nach § 57 Abs. 3 i. V. m. § 163 Satz 2 BRAO: Der Antrag wird verworfen oder zurückgewiesen..... | 240,00 EUR |
+| 1332 | Verfahren über den Antrag auf gerichtliche Entscheidung über die Rüge nach § 74a Abs. 1 i. V. m. § 163 Satz 2 BRAO: Der Antrag wird verworfen oder zurückgewiesen | 240,00 EUR |
+| Abschnitt 4 Rüge wegen Verletzung des Anspruchs auf rechtliches Gehör |  |  |
+| 1400 | Verfahren über die Rüge wegen Verletzung des Anspruchs auf rechtliches Gehör: Die Rüge wird in vollem Umfang verworfen oder zurückgewiesen..... | 50,00 EUR |
+
+Teil 2 Gerichtliche Verfahren in verwaltungsrechtlichen Anwaltssachen
+
+| Nr. | Gebührentatbestand | Gebührenbetrag oder Satz der Gebühr nach § 34 GKG |
+| --- | --- | --- |
+| Abschnitt 1 Erster Rechtszug |  |  |
+| Unterabschnitt 1 Anwaltsgerichtshof |  |  |
+| 2110 | Verfahren im Allgemeinen | 4,0 |
+| 2111 | Beendigung des gesamten Verfahrens durch 1. Zurücknahme der Klage a) vor dem Schluss der mündlichen Verhandlung, b) wenn eine solche nicht stattfindet, vor Ablauf des Tages, an dem das Urteil, der Gerichtsbescheid oder der Beschluss in der Hauptsache der Geschäftsstelle übermittelt wird, c) im Fall des § 112c Abs. 1 Satz 1 BRAO i. V. m. § 93a Abs. 2 VwGO vor Ablauf der Erklärungsfrist nach § 93a Abs. 2 Satz 1 VwGO, 2. Anerkenntnis- oder Verzichtsurteil, 3. gerichtlichen Vergleich oder 4. Erledigungserklärungen nach § 112c Abs. 1 Satz 1 BRAO i. V. m. § 161 Abs. 2 VwGO, wenn keine Entscheidung über die Kosten ergeht oder die Entscheidung einer zuvor mitgeteilten Einigung der Beteiligten über die Kostentragung oder der Kostenübernahmeerklärung eines Beteiligten folgt, |  |
+|  | es sei denn, dass bereits ein anderes als eines der in Nummer 2 genannten Urteile, ein Gerichtsbescheid oder Beschluss in der Hauptsache vorausgegangen ist: Die Gebühr 2110 ermäßigt sich auf | 2,0 |
+|  | Die Gebühr ermäßigt sich auch, wenn mehrere Ermäßigungstatbestände erfüllt sind. |  |
+| Unterabschnitt 2 Bundesgerichtshof |  |  |
+| 2120 | Verfahren im Allgemeinen | 5,0 |
+| 2121 | Beendigung des gesamten Verfahrens durch 1. Zurücknahme der Klage a) vor dem Schluss der mündlichen Verhandlung, b) wenn eine solche nicht stattfindet, vor Ablauf des Tages, an dem das Urteil oder der Gerichtsbescheid der Geschäftsstelle übermittelt wird, c) im Fall des § 112c Abs. 1 Satz 1 BRAO i. V. m. § 93a Abs. 2 VwGO vor Ablauf der Erklärungsfrist nach § 93a Abs. 2 Satz 1 VwGO, 2. Anerkenntnis- oder Verzichtsurteil, 3. gerichtlichen Vergleich oder 4. Erledigungserklärungen nach § 112c Abs. 1 Satz 1 BRAO i. V. m. § 161 Abs. 2 VwGO, wenn keine Entscheidung über die Kosten ergeht oder die Entscheidung einer zuvor mitgeteilten Einigung der Beteiligten über die Kostentragung oder der Kostenübernahmeerklärung eines Beteiligten folgt, |  |
+|  | es sei denn, dass bereits ein anderes als eines der in Nummer 2 genannten Urteile, ein Gerichtsbescheid oder Beschluss in der Hauptsache vorausgegangen ist: Die Gebühr 2120 ermäßigt sich auf | 3,0 |
+|  | Die Gebühr ermäßigt sich auch, wenn mehrere Ermäßigungstatbestände erfüllt sind. |  |
+| Abschnitt 2 Zulassung und Durchführung der Berufung |  |  |
+| 2200 | Verfahren über die Zulassung der Berufung: Soweit der Antrag abgelehnt wird | 1,0 |
+| 2201 | Verfahren über die Zulassung der Berufung: Soweit der Antrag zurückgenommen oder das Verfahren durch anderweitige Erledigung beendet wird | 0,5 |
+|  | Die Gebühr entsteht nicht, soweit die Berufung zugelassen wird. |  |
+| 2202 | Verfahren im Allgemeinen | 5,0 |
+| 2203 | Beendigung des gesamten Verfahrens durch Zurücknahme der Berufung oder der Klage, bevor die Schrift zur Begründung der Berufung bei Gericht eingegangen ist: Die Gebühr 2202 ermäßigt sich auf | 1,0 |
+|  | Erledigungserklärungen nach § 112c Abs. 1 Satz 1 BRAO i. V. m. § 161 Abs. 2 VwGO stehen der Zurücknahme gleich, wenn keine Entscheidung über die Kosten ergeht oder die Entscheidung einer zuvor mitgeteilten Einigung der Beteiligten über die Kostentragung oder der Kostenübernahmeerklärung eines Beteiligten folgt. |  |
+| 2204 | Beendigung des gesamten Verfahrens, wenn nicht Nummer 2203 erfüllt ist, durch 1. Zurücknahme der Berufung oder der Klage a) vor dem Schluss der mündlichen Verhandlung, b) wenn eine solche nicht stattfindet, vor Ablauf des Tages, an dem das Urteil oder der Beschluss in der Hauptsache der Geschäftsstelle übermittelt wird, oder c) im Fall des § 112c Abs. 1 Satz 1 BRAO i. V. m. § 93a Abs. 2 VwGO vor Ablauf der Erklärungsfrist nach § 93a Abs. 2 Satz 1 VwGO, 2. Anerkenntnis- oder Verzichtsurteil, 3. gerichtlichen Vergleich oder 4. Erledigungserklärungen nach § 112c Abs. 1 Satz 1 BRAO i. V. m. § 161 Abs. 2 VwGO, wenn keine Entscheidung über die Kosten ergeht oder die Entscheidung einer zuvor mitgeteilten Einigung der Beteiligten über die Kostentragung oder der Kostenübernahmeerklärung eines Beteiligten folgt, |  |
+|  | es sei denn, dass bereits ein anderes als eines der in Nummer 2 genannten Urteile oder ein Beschluss in der Hauptsache vorausgegangen ist: Die Gebühr 2202 ermäßigt sich auf | 3,0 |
+|  | Die Gebühr ermäßigt sich auch, wenn mehrere Ermäßigungstatbestände erfüllt sind. |  |
+| Abschnitt 3 Vorläufiger Rechtsschutz |  |  |
+| Vorbemerkung 2.3: (1) Die Vorschriften dieses Abschnitts gelten für einstweilige Anordnungen und für Verfahren nach § 112c Abs. 1 Satz 1 BRAO i. V. m. § 80 Abs. 5 und § 80a Abs. 3 VwGO. (2) Im Verfahren über den Antrag auf Erlass und im Verfahren über den Antrag auf Aufhebung einer einstweiligen Anordnung werden die Gebühren jeweils gesondert erhoben. Mehrere Verfahren nach § 112c Abs. 1 Satz 1 BRAO i. V. m. § 80 Abs. 5 und 7 und § 80a Abs. 3 VwGO gelten innerhalb eines Rechtszugs als ein Verfahren. |  |  |
+| Unterabschnitt 1 Anwaltsgerichtshof |  |  |
+| 2310 | Verfahren im Allgemeinen | 2,0 |
+| 2311 | Beendigung des gesamten Verfahrens durch 1. Zurücknahme des Antrags a) vor dem Schluss der mündlichen Verhandlung oder, b) wenn eine solche nicht stattfindet, vor Ablauf des Tages, an dem der Beschluss der Geschäftsstelle übermittelt wird, 2. gerichtlichen Vergleich oder 3. Erledigungserklärungen nach § 112c Abs. 1 Satz 1 BRAO i. V. m. § 161 Abs. 2 VwGO, wenn keine Entscheidung über die Kosten ergeht oder die Entscheidung einer zuvor mitgeteilten Einigung der Beteiligten über die Kostentragung oder der Kostenübernahmeerklärung eines Beteiligten folgt, |  |
+|  | es sei denn, dass bereits ein Beschluss über den Antrag vorausgegangen ist: Die Gebühr 2310 ermäßigt sich auf | 0,75 |
+|  | Die Gebühr ermäßigt sich auch, wenn mehrere Ermäßigungstatbestände erfüllt sind. |  |
+| Unterabschnitt 2 Bundesgerichtshof als Rechtsmittelgericht in der Hauptsache |  |  |
+| 2320 | Verfahren im Allgemeinen | 1,5 |
+| 2321 | Beendigung des gesamten Verfahrens durch 1. Zurücknahme des Antrags a) vor dem Schluss der mündlichen Verhandlung oder, b) wenn eine solche nicht stattfindet, vor Ablauf des Tages, an dem der Beschluss der Geschäftsstelle übermittelt wird, 2. gerichtlichen Vergleich oder 3. Erledigungserklärungen nach § 112c Abs. 1 Satz 1 BRAO i. V. m. § 161 Abs. 2 VwGO, wenn keine Entscheidung über die Kosten ergeht oder die Entscheidung einer zuvor mitgeteilten Einigung der Beteiligten über die Kostentragung oder der Kostenübernahmeerklärung eines Beteiligten folgt, |  |
+|  | es sei denn, dass bereits ein Beschluss über den Antrag vorausgegangen ist: Die Gebühr 2320 ermäßigt sich auf | 0,5 |
+|  | Die Gebühr ermäßigt sich auch, wenn mehrere Ermäßigungstatbestände erfüllt sind. |  |
+| Unterabschnitt 3 Bundesgerichtshof |  |  |
+| Vorbemerkung 2.3.3: Die Vorschriften dieses Unterabschnitts gelten, wenn der Bundesgerichtshof auch in der Hauptsache erstinstanzlich zuständig ist. |  |  |
+| 2330 | Verfahren im Allgemeinen | 2,5 |
+| 2331 | Beendigung des gesamten Verfahrens durch 1. Zurücknahme des Antrags a) vor dem Schluss der mündlichen Verhandlung oder, b) wenn eine solche nicht stattfindet, vor Ablauf des Tages, an dem der Beschluss der Geschäftsstelle übermittelt wird, 2. gerichtlichen Vergleich oder 3. Erledigungserklärungen nach § 112c Abs. 1 Satz 1 BRAO i. V. m. § 161 Abs. 2 VwGO, wenn keine Entscheidung über die Kosten ergeht oder die Entscheidung einer zuvor mitgeteilten Einigung der Beteiligten über die Kostentragung oder der Kostenübernahmeerklärung eines Beteiligten folgt, |  |
+|  | es sei denn, dass bereits ein Beschluss über den Antrag vorausgegangen ist: Die Gebühr 2330 ermäßigt sich auf | 1,0 |
+|  | Die Gebühr ermäßigt sich auch, wenn mehrere Ermäßigungstatbestände erfüllt sind. |  |
+| Abschnitt 4 Rüge wegen Verletzung des Anspruchs auf rechtliches Gehör |  |  |
+| 2400 | Verfahren über die Rüge wegen Verletzung des Anspruchs auf rechtliches Gehör: Die Rüge wird in vollem Umfang verworfen oder zurückgewiesen | 50,00 EUR |

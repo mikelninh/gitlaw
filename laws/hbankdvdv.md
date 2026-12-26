@@ -3,6 +3,7 @@
 **Abkürzung:** HBankDVDV
 **Ausfertigungsdatum:** 2017-08-30
 **Stand:** Geändert durch Art. 3 V vom 12.8.2025 I Nr. 199
+**Hinweis:** Ersetzt V 2030-8-3-3 v. 28.8.2012 I 1858 (HBankDAPrV)
 
 ---
 
@@ -29,6 +30,28 @@ Erholungsurlaub wird nur während der berufspraktischen Ausbildung gewährt.
 (2) Über die Gewährung von Erleichterungen im Auswahlverfahren entscheidet die oberste Dienstbehörde oder eine von ihr bestimmte Stelle. Bei Leistungstests entscheidet die Ausbildungsleiterin oder der Ausbildungsleiter. In der schriftlichen Abschlussprüfung entscheidet die oberste Dienstbehörde oder eine von ihr bestimmte Stelle, in der mündlichen Abschlussprüfung die oder der Vorsitzende der Prüfungskommission.
 
 ### § 5 — Bewertung der Leistungen
+
+(1) Die Leistungen der Referendarinnen und Referendare werden wie folgt bewertet:
+
+|  | Rangpunkte/ Rangpunktzahl | Note | Notendefinition |
+| --- | --- | --- | --- |
+|  | 1 | 2 | 3 |
+| 1 | 15 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 2 | 14 |  |  |
+| 3 | 13 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 4 | 12 |  |  |
+| 5 | 11 |  |  |
+| 6 | 10 | befriedigend | eine Leistung, die im Allgemeinen den Anforderungen entspricht |
+| 7 | 9 |  |  |
+| 8 | 8 |  |  |
+| 9 | 7 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 10 | 6 |  |  |
+| 11 | 5 |  |  |
+| 12 | 4 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden können |
+| 13 | 3 |  |  |
+| 14 | 2 |  |  |
+| 15 | 1 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden können |
+| 16 | 0 |  |  |
 
 (2) Bei der Bewertung sind neben dem fachlichen Inhalt auch die Gliederung, die Klarheit der Darstellung und das Ausdrucksvermögen zu berücksichtigen.
 
@@ -74,6 +97,8 @@ Der schriftliche Teil des Auswahlverfahrens besteht aus drei Abschnitten, und zw
 
 3. einem Aufsatz.
 
+Der Test nach Satz 1 Nummer 1 umfasst einen Leistungstest und einen Persönlichkeitstest.
+
 ### § 10 — Mündlicher Teil
 
 (1) Der mündliche Teil des Auswahlverfahrens besteht aus drei Abschnitten, und zwar aus
@@ -89,6 +114,20 @@ Der schriftliche Teil des Auswahlverfahrens besteht aus drei Abschnitten, und zw
 (3) Näheres zu den Kompetenzbereichen, ihrer Zuordnung zu den Abschnitten und zur Gewichtung der drei Abschnitte für die Ermittlung der Teilnoten der Kompetenzbereiche nach § 11 Absatz 3 wird in den Auswahlrichtlinien festgelegt.
 
 ### § 11 — Bewertung der im Auswahlverfahren erbrachten Leistungen
+
+(1) Für die Einzelbewertungen der im Auswahlverfahren erbrachten Leistungen gelten folgende Noten und Notendefinitionen:
+
+|  | Note | Notendefinition |
+| --- | --- | --- |
+|  | 1 | 2 |
+| 1 | 1 | Die Eignung liegt deutlich über den Anforderungen. Mit hoher Wahrscheinlichkeit ist eine sehr gute Bewährung in der Laufbahn zu erwarten. |
+| 2 | 1,5 | Die Eignung liegt über den Anforderungen. Mit hoher Wahrscheinlichkeit ist mindestens eine gute Bewährung in der Laufbahn zu erwarten. |
+| 3 | 2 | Die Eignung entspricht den Anforderungen in vollem Umfang. Mit hoher Wahrscheinlichkeit ist eine gute Bewährung in der Laufbahn zu erwarten. |
+| 4 | 2,5 | Die Eignung entspricht den Anforderungen überwiegend. Die Prognose für eine gute Bewährung in der Laufbahn ist noch günstig und nur mit geringen Risiken behaftet. |
+| 5 | 3 | Die Eignung entspricht den Anforderungen weitgehend. Die Prognose für eine befriedigende Bewährung in der Laufbahn ist günstig und nur mit geringen Risiken behaftet. |
+| 6 | 3,5 | Die Eignung entspricht den Anforderungen nur teilweise. Es liegen mehrere die Eignung einschränkende Abweichungen von den Anforderungen vor. Eine befriedigende Bewährung in der Laufbahn ist mit Einschränkungen noch zu erwarten, jedoch mit gewissen Risiken verbunden. |
+| 7 | 4 | Die Eignung entspricht den Anforderungen nur wenig. Es liegen viele die Eignung einschränkende Abweichungen von den Anforderungen vor. Eine ausreichende Bewährung in der Laufbahn ist mit deutlichen Einschränkungen noch zu erwarten, jedoch mit hohen Risiken verbunden. |
+| 8 | 5 | Die Eignung entspricht nicht den Anforderungen. Die Abweichungen liegen so deutlich unter den Anforderungen, dass die Wahrscheinlichkeit einer Bewährung in der Laufbahn sehr gering ist. |
 
 (2) Jeder Abschnitt des schriftlichen Teils wird gesondert bewertet. Die Tests nach § 9 Satz 1 Nummer 1 und 3 dürfen mit Unterstützung durch Informationstechnik ausgewertet werden.
 
@@ -119,6 +158,8 @@ Eine Bewerberin oder ein Bewerber wird von der weiteren Teilnahme am Auswahlverf
 3. die Bewertung der Kompetenzbereiche der Gruppenaufgabe und des strukturierten Interviews mit 50 Prozent sowie
 
 4. das Fachgespräch mit 10 Prozent.
+
+Das Bestehen des Sprachtests nach § 9 Satz 1 Nummer 2 ist Voraussetzung für den Nachweis der erforderlichen Sprachkenntnisse; das Ergebnis des Sprachtests fließt nicht in die Ermittlung des Gesamtergebnisses ein.
 
 (2) Anhand der errechneten Gesamtergebnisse wird für die Bewerberinnen und Bewerber, die alle Abschnitte des Auswahlverfahrens absolviert haben, eine Rangfolge gebildet.
 
@@ -243,6 +284,8 @@ Die oberste Dienstbehörde oder eine von ihr bestimmte Stelle organisiert die La
 1. je einem Prüfungsgespräch in den beiden Fachgebieten nach § 16 Absatz 3 und
 
 2. einem Referat mit anschließender Diskussion.
+
+Für das Referat werden den Referendarinnen und Referendaren Materialien bereitgestellt; diese können in englischer Sprache abgefasst sein.
 
 (4) Die oder der Vorsitzende der Prüfungskommission leitet die mündliche Abschlussprüfung.
 

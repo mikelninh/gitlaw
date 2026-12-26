@@ -1,6 +1,4 @@
-# Verordnung über die Gewährung von Vorrechten und Immunitäten an den
-Internationalen Zinnrat nach dem Fünften Internationalen Zinn-Übereinkommen vom
-21. Juni 1975
+# Verordnung über die Gewährung von Vorrechten und Immunitäten an den Internationalen Zinnrat nach dem Fünften Internationalen Zinn-Übereinkommen vom 21. Juni 1975
 
 **Abkürzung:** ZinnRVorRV
 **Ausfertigungsdatum:** 1976-09-13

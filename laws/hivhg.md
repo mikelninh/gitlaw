@@ -1,5 +1,4 @@
-# Gesetz über die humanitäre Hilfe für durch Blutprodukte HIV-infizierte
-Personen
+# Gesetz über die humanitäre Hilfe für durch Blutprodukte HIV-infizierte Personen
 
 **Abkürzung:** HIVHG
 **Ausfertigungsdatum:** 1995-07-24
@@ -110,6 +109,8 @@ Die Stiftung wird aufgehoben, wenn der Stiftungszweck erfüllt ist.
 1. mit dem HIV infiziert worden sind oder
 
 2. mit dem HIV infiziert worden und als Folge davon an AIDS erkrankt sind.
+
+Eine AIDS-Erkrankung ist anzunehmen, wenn entweder eine CD4-Helferzahl von weniger als 200 oder eine CD4-Helferzahl von regelmäßig weniger als 400, verbunden mit einer opportunistischen Infektion, nachgewiesen wird.
 
 (2) Leistungen aus der Stiftung erhalten auch Personen, die als Ehepartner, Verlobte oder Lebenspartner durch Personen nach Absatz 1 infiziert worden sind.
 

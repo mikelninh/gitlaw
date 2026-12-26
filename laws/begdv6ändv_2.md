@@ -1,5 +1,4 @@
-# Zweite Verordnung zur Änderung der Sechsten Verordnung zur Durchführung
-des Bundesentschädigungsgesetzes
+# Zweite Verordnung zur Änderung der Sechsten Verordnung zur Durchführung des Bundesentschädigungsgesetzes
 
 **Abkürzung:** BEGDV6ÄndV 2
 **Ausfertigungsdatum:** 1977-09-20

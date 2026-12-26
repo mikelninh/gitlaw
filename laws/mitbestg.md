@@ -16,11 +16,15 @@
 
 2. in der Regel mehr als 2.000 Arbeitnehmer beschäftigen,
 
+haben die Arbeitnehmer ein Mitbestimmungsrecht nach Maßgabe dieses Gesetzes.
+
 (2) Dieses Gesetz ist nicht anzuwenden auf die Mitbestimmung in Organen von Unternehmen, in denen die Arbeitnehmer nach
 
 1. dem Gesetz über die Mitbestimmung der Arbeitnehmer in den Aufsichtsräten und Vorständen der Unternehmen des Bergbaus und der Eisen und Stahl erzeugenden Industrie vom 21. Mai 1951 (Bundesgesetzbl. I S. 347) - Montan-Mitbestimmungsgesetz -, oder
 
 2. dem Gesetz zur Ergänzung des Gesetzes über die Mitbestimmung der Arbeitnehmer in den Aufsichtsräten und Vorständen der Unternehmen des Bergbaus und der Eisen und Stahl erzeugenden Industrie vom 7. August 1956 (Bundesgesetzbl. I S. 707) - Mitbestimmungsergänzungsgesetz -
+
+ein Mitbestimmungsrecht haben.
 
 (3) Die Vertretung der Arbeitnehmer in den Aufsichtsräten von Unternehmen, in denen die Arbeitnehmer nicht nach Absatz 1 oder nach den in Absatz 2 bezeichneten Gesetzen ein Mitbestimmungsrecht haben, bestimmt sich nach den Vorschriften des Drittelbeteiligungsgesetzes (BGBl. 2004 I S. 974).
 
@@ -29,6 +33,8 @@
 1. politischen, koalitionspolitischen, konfessionellen, karitativen, erzieherischen, wissenschaftlichen oder künstlerischen Bestimmungen oder
 
 2. Zwecken der Berichterstattung oder Meinungsäußerung, auf die Artikel 5 Abs. 1 Satz 2 des Grundgesetzes anzuwenden ist,
+
+dienen. Dieses Gesetz ist nicht anzuwenden auf Religionsgemeinschaften und ihre karitativen und erzieherischen Einrichtungen unbeschadet deren Rechtsform.
 
 ### § 2 — Anteilseigner
 
@@ -41,6 +47,8 @@ Anteilseigner im Sinne dieses Gesetzes sind je nach der Rechtsform der in § 1 A
 1. die in § 5 Abs. 1 des Betriebsverfassungsgesetzes bezeichneten Personen mit Ausnahme der in § 5 Abs. 3 des Betriebsverfassungsgesetzes bezeichneten leitenden Angestellten,
 
 2. die in § 5 Abs. 3 des Betriebsverfassungsgesetzes bezeichneten leitenden Angestellten.
+
+Keine Arbeitnehmer im Sinne dieses Gesetzes sind die in § 5 Abs. 2 des Betriebsverfassungsgesetzes bezeichneten Personen.
 
 (2) Betriebe im Sinne dieses Gesetzes sind solche des Betriebsverfassungsgesetzes. § 4 Abs. 2 des Betriebsverfassungsgesetzes ist anzuwenden.
 
@@ -78,6 +86,8 @@ Anteilseigner im Sinne dieses Gesetzes sind je nach der Rechtsform der in § 1 A
 
 3. mit in der Regel mehr als 20 000 Arbeitnehmern setzt sich zusammen aus je zehn Aufsichtsratsmitgliedern der Anteilseigner und der Arbeitnehmer.
 
+Bei den in Satz 1 Nr. 1 bezeichneten Unternehmen kann die Satzung (der Gesellschaftsvertrag) bestimmen, daß Satz 1 Nr. 2 oder 3 anzuwenden ist. Bei den in Satz 1 Nr. 2 bezeichneten Unternehmen kann die Satzung (der Gesellschaftsvertrag) bestimmen, daß Satz 1 Nr. 3 anzuwenden ist.
+
 (2) Unter den Aufsichtsratsmitgliedern der Arbeitnehmer müssen sich befinden
 
 1. in einem Aufsichtsrat, dem sechs Aufsichtsratsmitglieder der Arbeitnehmer angehören, vier Arbeitnehmer des Unternehmens und zwei Vertreter von Gewerkschaften;
@@ -94,8 +104,7 @@ Anteilseigner im Sinne dieses Gesetzes sind je nach der Rechtsform der in § 1 A
 
 > § 7 Abs. 1 u. 2: IVm § 31 mit dem GG vereinbar gem. BVerfGE v. 1.3.1979 I 354 - 1 BvR 532/77, 1 BvR 533/77, 1 BvR 419/78, 1 BvL 21/78 -
 
-## Erster Unterabschnitt: Aufsichtsratsmitglieder
-der Anteilseigner
+## Erster Unterabschnitt: Aufsichtsratsmitglieder der Anteilseigner
 
 ### § 8
 
@@ -103,8 +112,7 @@ der Anteilseigner
 
 (2) § 101 Abs. 2 des Aktiengesetzes bleibt unberührt.
 
-## Zweiter Unterabschnitt: Aufsichtsratsmitglieder
-der Arbeitnehmer, Grundsatz
+## Zweiter Unterabschnitt: Aufsichtsratsmitglieder der Arbeitnehmer, Grundsatz
 
 ### § 9
 
@@ -114,8 +122,7 @@ der Arbeitnehmer, Grundsatz
 
 (3) Zur Abstimmung darüber, ob die Wahl durch Delegierte oder unmittelbar erfolgen soll, bedarf es eines Antrags, der von einem Zwanzigstel der wahlberechtigten Arbeitnehmer des Unternehmens unterzeichnet sein muß. Die Abstimmung ist geheim. Ein Beschluß nach Absatz 1 oder 2 kann nur unter Beteiligung von mindestens der Hälfte der wahlberechtigten Arbeitnehmer und nur mit der Mehrheit der abgegebenen Stimmen gefaßt werden.
 
-## Dritter Unterabschnitt: Wahl der
-Aufsichtsratsmitglieder der Arbeitnehmer durch Delegierte
+## Dritter Unterabschnitt: Wahl der Aufsichtsratsmitglieder der Arbeitnehmer durch Delegierte
 
 ### § 10 — Wahl der Delegierten
 
@@ -142,6 +149,8 @@ Aufsichtsratsmitglieder der Arbeitnehmer durch Delegierte
 5. 125 Delegierte, so vermindert sich die Zahl der zu wählenden Delegierten auf ein Sechstel; diese Delegierten erhalten je sechs Stimmen;
 
 6. 150 Delegierte, so vermindert sich die Zahl der zu wählenden Delegierten auf ein Siebtel; diese Delegierten erhalten je sieben Stimmen.
+
+Bei der Errechnung der Zahl der Delegierten werden Teilzahlen voll gezählt, wenn sie mindestens die Hälfte der vollen Zahl betragen.
 
 (2) Unter den Delegierten müssen in jedem Betrieb die in § 3 Abs. 1 Nr. 1 bezeichneten Arbeitnehmer und die leitenden Angestellten entsprechend ihrem zahlenmäßigen Verhältnis vertreten sein. Sind in einem Betrieb mindestens neun Delegierte zu wählen, so entfällt auf die in § 3 Abs. 1 Nr. 1 bezeichneten Arbeitnehmer und die leitenden Angestellten mindestens je ein Delegierter; dies gilt nicht, soweit in dem Betrieb nicht mehr als fünf in § 3 Abs. 1 Nr. 1 bezeichnete Arbeitnehmer oder leitende Angestellte wahlberechtigt sind. Soweit auf die in § 3 Abs. 1 Nr. 1 bezeichneten Arbeitnehmer und die leitenden Angestellten lediglich nach Satz 2 Delegierte entfallen, vermehrt sich die nach Absatz 1 errechnete Zahl der Delegierten des Betriebs entsprechend.
 
@@ -171,8 +180,7 @@ Aufsichtsratsmitglieder der Arbeitnehmer durch Delegierte
 
 (4) Abweichend von Absatz 1 endet die Amtszeit der Delegierten eines Betriebs, wenn nach Eintreten aller Ersatzdelegierten des Wahlvorschlags, dem die zu ersetzenden Delegierten angehören, die Gesamtzahl der Delegierten des Betriebs unter die im Zeitpunkt ihrer Wahl vorgeschriebene Zahl der auf den Betrieb entfallenden Delegierten gesunken ist.
 
-### § 14 — Vorzeitige Beendigung der Amtszeit oder Verhinderung von
-Delegierten
+### § 14 — Vorzeitige Beendigung der Amtszeit oder Verhinderung von Delegierten
 
 (1) Die Amtszeit eines Delegierten endet vor dem in § 13 bezeichneten Zeitpunkt
 
@@ -184,8 +192,7 @@ Delegierten
 
 (2) Endet die Amtszeit eines Delegierten vorzeitig oder ist er verhindert, so tritt an seine Stelle ein Ersatzdelegierter. Die Ersatzdelegierten werden der Reihe nach aus den nicht gewählten Arbeitnehmern derjenigen Wahlvorschläge entnommen, denen die zu ersetzenden Delegierten angehören.
 
-### § 15 — Wahl der unternehmensangehörigen Aufsichtsratsmitglieder
-der Arbeitnehmer
+### § 15 — Wahl der unternehmensangehörigen Aufsichtsratsmitglieder der Arbeitnehmer
 
 (1) Die Delegierten wählen die Aufsichtsratsmitglieder, die nach § 7 Abs. 2 Arbeitnehmer des Unternehmens sein müssen, geheim und nach den Grundsätzen der Verhältniswahl für die Zeit, die im Gesetz oder in der Satzung (im Gesellschaftsvertrag) für die durch das Wahlorgan der Anteilseigner zu wählenden Mitglieder des Aufsichtsrats bestimmt ist. Dem Aufsichtsrat muss ein leitender Angestellter angehören.
 
@@ -211,8 +218,7 @@ der Arbeitnehmer
 
 (3) Im Fall des § 96 Absatz 2 Satz 3 des Aktiengesetzes ist das Nachrücken eines Ersatzmitgliedes ausgeschlossen, wenn dadurch der Anteil von Frauen und Männern unter den Aufsichtsratsmitgliedern der Arbeitnehmer nicht mehr den Vorgaben des § 7 Absatz 3 entspricht; § 18a Absatz 2 Satz 2 gilt entsprechend.
 
-## Vierter Unterabschnitt: Unmittelbare Wahl der
-Aufsichtsratsmitglieder der Arbeitnehmer
+## Vierter Unterabschnitt: Unmittelbare Wahl der Aufsichtsratsmitglieder der Arbeitnehmer
 
 ### § 18
 
@@ -233,6 +239,8 @@ Sind nach § 9 die Aufsichtsratsmitglieder der Arbeitnehmer in unmittelbarer Wah
 1. bei einer Mehrheitswahl in dem jeweiligen Wahlgang nach der Reihenfolge der auf die Bewerber entfallenden Stimmenzahlen die niedrigsten Stimmenzahlen erhalten haben oder
 
 2. bei einer Verhältniswahl in dem jeweiligen Wahlgang nach der Reihenfolge der auf die Bewerber entfallenden Höchstzahlen die niedrigsten Höchstzahlen erhalten haben.
+
+Die durch unwirksame Wahl nach Satz 1 nicht besetzten Aufsichtsratssitze werden im Wege der gerichtlichen Ersatzbestellung nach § 104 des Aktiengesetzes oder der Nachwahl besetzt.
 
 ## Sechster Unterabschnitt: Weitere Vorschriften über das Wahlverfahren sowie über die Bestellung und Abberufung von Aufsichtsratsmitgliedern
 
@@ -262,6 +270,8 @@ Das zur gesetzlichen Vertretung des Unternehmens befugte Organ hat die Namen der
 
 4. das zur gesetzlichen Vertretung des Unternehmens befugte Organ.
 
+Die Anfechtung ist nur binnen einer Frist von zwei Wochen, vom Tag der Bekanntgabe des Wahlergebnisses an gerechnet, zulässig.
+
 ### § 22 — Anfechtung der Wahl von Aufsichtsratsmitgliedern der Arbeitnehmer
 
 (1) Die Wahl eines Aufsichtsratsmitglieds oder eines Ersatzmitglieds der Arbeitnehmer kann beim Arbeitsgericht angefochten werden, wenn gegen wesentliche Vorschriften über das Wahlrecht, die Wählbarkeit oder das Wahlverfahren verstoßen worden und eine Berichtigung nicht erfolgt ist, es sei denn, daß durch den Verstoß das Wahlergebnis nicht geändert oder beeinflußt werden konnte.
@@ -282,6 +292,8 @@ Das zur gesetzlichen Vertretung des Unternehmens befugte Organ hat die Namen der
 
 7. das zur gesetzlichen Vertretung des Unternehmens befugte Organ.
 
+Die Anfechtung ist nur binnen einer Frist von zwei Wochen, vom Tag der Veröffentlichung im Bundesanzeiger an gerechnet, zulässig.
+
 ### § 23 — Abberufung von Aufsichtsratsmitgliedern der Arbeitnehmer
 
 (1) Ein Aufsichtsratsmitglied der Arbeitnehmer kann vor Ablauf der Amtszeit auf Antrag abberufen werden. Antragsberechtigt sind für die Abberufung eines
@@ -298,16 +310,13 @@ Das zur gesetzlichen Vertretung des Unternehmens befugte Organ hat die Namen der
 
 (4) Die Absätze 1 bis 3 sind für die Abberufung von Ersatzmitgliedern entsprechend anzuwenden.
 
-### § 24 — Verlust der Wählbarkeit und Änderung
-der Zuordnung unternehmensangehöriger
-Aufsichtsratsmitglieder
+### § 24 — Verlust der Wählbarkeit und Änderung der Zuordnung unternehmensangehöriger Aufsichtsratsmitglieder
 
 (1) Verliert ein Aufsichtsratsmitglied, das nach § 7 Abs. 2 Arbeitnehmer des Unternehmens sein muß, die Wählbarkeit, so erlischt sein Amt.
 
 (2) Die Änderung der Zuordnung eines Aufsichtsratsmitglieds zu den in § 3 Abs. 1 Nr. 1 oder § 3 Abs. 1 Nr. 2 genannten Arbeitnehmern führt nicht zum Erlöschen seines Amtes.
 
-## Dritter Abschnitt: Innere Ordnung, Rechte und
-Pflichten des Aufsichtsrats
+## Dritter Abschnitt: Innere Ordnung, Rechte und Pflichten des Aufsichtsrats
 
 ### § 25 — Grundsatz
 
@@ -318,6 +327,8 @@ Pflichten des Aufsichtsrats
 2. für Gesellschaften mit beschränkter Haftung nach § 90 Abs. 3, 4 und 5 Satz 1 und 2, den §§ 107 bis 116, 118 Abs. 3, § 125 Abs. 3 und 4 und den §§ 170, 171 und 268 Abs. 2 des Aktiengesetzes,
 
 3. für Genossenschaften nach dem Genossenschaftsgesetz.
+
+§ 4 Abs. 2 des Gesetzes über die Überführung der Anteilsrechte an der Volkswagenwerk Gesellschaft mit beschränkter Haftung in private Hand vom 21. Juli 1960 (Bundesgesetzbl. I S. 585), zuletzt geändert durch das Zweite Gesetz zur Änderung des Gesetzes über die Überführung der Anteilsrechte an der Volkswagenwerk Gesellschaft mit beschränkter Haftung in private Hand vom 31. Juli 1970 (Bundesgesetzbl. I S. 1149), bleibt unberührt.
 
 (2) Andere gesetzliche Vorschriften und Bestimmungen der Satzung (des Gesellschaftsvertrags) oder der Geschäftsordnung des Aufsichtsrats über die innere Ordnung, die Beschlußfassung sowie die Rechte und Pflichten des Aufsichtsrats bleiben unberührt, soweit Absatz 1 dem nicht entgegensteht.
 
@@ -400,6 +411,8 @@ Die Zusammensetzung, die Rechte und Pflichten des zur gesetzlichen Vertretung de
 ### § 36 — Verweisungen
 
 (1) Soweit in anderen Vorschriften auf Vorschriften des Betriebsverfassungsgesetzes 1952 über die Vertretung der Arbeitnehmer in den Aufsichtsräten von Unternehmen verwiesen wird, gelten diese Verweisungen für die in § 1 Abs. 1 dieses Gesetzes bezeichneten Unternehmen als Verweisungen auf dieses Gesetz.
+
+(2) Soweit in anderen Vorschriften für das Gesetz über die Mitbestimmung der Arbeitnehmer in den Aufsichtsräten und Vorständen der Unternehmen des Bergbaus und der Eisen und Stahl erzeugenden Industrie vom 21. Mai 1951 (Bundesgesetzbl. I S. 347) die Bezeichnung "Mitbestimmungsgesetz" verwendet wird, tritt an ihre Stelle die Bezeichnung "Montan-Mitbestimmungsgesetz".
 
 ### § 37 — Erstmalige Anwendung des Gesetzes auf ein Unternehmen
 

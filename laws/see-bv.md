@@ -2,7 +2,7 @@
 
 **Abkürzung:** See-BV
 **Ausfertigungsdatum:** 2014-05-08
-**Stand:** Zuletzt geändert durch Art. 4 V v. 25.3.2025 I Nr. 100
+**Stand:** Zuletzt geändert durch Art. 2 V v. 7.9.2026 I Nr. 257
 
 ---
 
@@ -27,6 +27,8 @@ Diese Verordnung regelt
 2. die Zulassung von Lehrgängen und
 
 3. das Verfahren zur Anerkennung von Berufseingangsprüfungen,
+
+soweit dies nicht auf Grund anderer Vorschriften besonders geregelt ist.
 
 ### § 2 — Begriffsbestimmungen
 
@@ -90,6 +92,8 @@ Diese Verordnung regelt
 
 24. „Antriebsleistung“ die in Kilowatt ausgedrückte höchste Gesamtdauerleistung aller Hauptantriebsmaschinen des Schiffes, die im Schiffszertifikat oder in einem anderen amtlichen Dokument ausgewiesen ist.
 
+Im Falle des Satzes 1 Nummer 20 verläuft bei Fahrzeugen, die mit Kielfall entworfen sind, die Wasserlinie, in der diese Länge gemessen wird, parallel zur Konstruktionswasserlinie. Die Berufseingangsprüfung nach Satz 1 Nummer 21 hat in Form von Prüfungsleistungen und einer praktischen Abschlussprüfung zu erfolgen. Die praktische Abschlussprüfung hat zum Ende eines berufsrechtlich akkreditierten seefahrtbezogenen Studiengangs oder einer seefahrtbezogenen schulischen Ausbildung an einer nach Landesrecht eingerichteten Ausbildungsstätte zu erfolgen.
+
 (7) Für die Zwecke dieser Verordnung werden zur Bezeichnung der Befähigungszeugnisse und Befähigungsnachweise im nautischen Schiffsdienst, Seefunkdienst, technischen und elektrotechnischen Schiffsdienst, im Gesamtschiffsbetrieb, Schiffssicherheitsdienst und in der Gefahrenabwehr, im Schiffsdienst für besondere Schiffstypen, ausgenommen dem Schiffsdienst auf Fahrgastschiffen, die in Anlage 1 genannten Abkürzungen verwendet.
 
 ### § 3 — Zuständigkeiten
@@ -112,6 +116,8 @@ Diese Verordnung regelt
 
 8. für die Überwachung der Durchführung der Ausbildung nach § 49 Absatz 4 Nummer 1 Buchstabe b und Absatz 6 Nummer 1 Buchstabe b und § 50 Absatz 4 Nummer 1 Buchstabe b.
 
+Das Bundesamt kann bei der Überwachung der Durchführung der praktischen Ausbildung und Seefahrtzeit nach Nummer 7 die Berufsbildungsstelle Seeschifffahrt e. V. beteiligen.
+
 (2) Abweichend von Absatz 1 Nummer 1 ist für die Erteilung von Befähigungszeugnissen zum Nautischen Wachoffizier oder Technischen Wachoffizier für einen Bewerber oder eine Bewerberin (Bewerber) mit einem Abschlusszeugnis der nach dem Recht des Landes Mecklenburg-Vorpommern eingerichteten Ausbildungsstätten, die vom Land auf Grund der Verwaltungsvereinbarung zwischen der Bundesrepublik Deutschland und dem Land Mecklenburg-Vorpommern vom 5. August 2005 (BAnz. S. 12 875) benannte Verwaltungsbehörde zuständig.
 
 (3) Abweichend von Absatz 1 Nummer 1 bedarf es im Falle der Qualifikationsnachweise für den Dienst auf Fahrgastschiffen und der Qualifikationsnachweise für die Aufrechterhaltung der Befähigungen nach den §§ 44 bis 46 keiner Bescheinigung des Bundesamtes, wenn Bescheinigungen nach Maßgabe des § 51 Absatz 6 oder des § 54 Absatz 2 ausgestellt werden.
@@ -125,6 +131,8 @@ Diese Verordnung regelt
 2. die Veröffentlichung einer Liste mit den nach Nummer 1 festgestellten Ausbildungsberufen und
 
 3. die Überwachung der Durchführung der praktischen Ausbildung und Seefahrtzeit der Offiziersassistenten.
+
+Sie untersteht hierbei der Fachaufsicht des Bundesministeriums für Verkehr und digitale Infrastruktur. Die Feststellung und Veröffentlichung nach Nummer 1 bedarf des Einvernehmens des Bundesamtes.
 
 ### § 4 — Muster für Bescheinigungen
 
@@ -140,17 +148,33 @@ Die Muster der nach dieser Verordnung vorgeschriebenen Befähigungszeugnisse, Be
 
 2. seine persönliche Eignung nach § 7,
 
-3. seine fachliche Eignung a)im Rahmen der landesrechtlichen Ausbildungsgänge durch eine Berufseingangsprüfung oderb)im Rahmen von zugelassenen Lehrgängen zum Erwerb von Befähigungen im deutschen Seeschifffahrtsrecht nach Anlage 2, im Schiffssicherheitsdienst und in der Gefahrenabwehr, für den Schiffsdienst auf besonderen Schiffstypen und sonstigen beruflichen Fortbildungen, im Rahmen der landesrechtlichen Ausbildungsgänge durch eine Berufseingangsprüfung oder im Rahmen von zugelassenen Lehrgängen zum Erwerb von Befähigungen im deutschen Seeschifffahrtsrecht nach Anlage 2, im Schiffssicherheitsdienst und in der Gefahrenabwehr, für den Schiffsdienst auf besonderen Schiffstypen und sonstigen beruflichen Fortbildungen,
+3. seine fachliche Eignung
+
+a) im Rahmen der landesrechtlichen Ausbildungsgänge durch eine Berufseingangsprüfung oder
+
+b) im Rahmen von zugelassenen Lehrgängen zum Erwerb von Befähigungen im deutschen Seeschifffahrtsrecht nach Anlage 2, im Schiffssicherheitsdienst und in der Gefahrenabwehr, für den Schiffsdienst auf besonderen Schiffstypen und sonstigen beruflichen Fortbildungen,
 
 4. die jeweils nach dieser Verordnung vorgeschriebene praktische Ausbildung und Seefahrtzeit und
 
 5. den Abschluss eines zugelassenen Lehrgangs nach den Anforderungen des Abschnitts A-VI/1 des STCW-Codes in Verbindung mit § 54 Absatz 1 und 2 und einen entsprechenden gültigen Befähigungsnachweis
+
+nachzuweisen. Satz 1 Nummer 5 gilt nicht für Bewerber um
+
+1. ein Befähigungszeugnis für GMDSS-Funker,
+
+2. einen Befähigungsnachweis über eine Sicherheitsgrundausbildung oder für die Gefahrenabwehr auf dem Schiff,
+
+3. einen Befähigungsnachweis für den Schiffsdienst auf Schiffen, die in Polargewässern verkehren und
+
+4. einen Qualifikationsnachweis nach § 51 Absatz 1.
 
 (2) Wer ein Befähigungszeugnis für den nautischen Schiffsdienst erwerben will, muss zusätzlich zu den Anforderungen des Absatzes 1
 
 1. im Falle der nationalen Fahrt, der küstennahen Fahrt oder der Küstenfischerei ein Beschränkt Gültiges Betriebszeugnis ROC für GMDSS-Funker und
 
 2. im Übrigen ein Allgemeines Betriebszeugnis GOC für GMDSS-Funker
+
+nachweisen.
 
 (3) Absatz 1 Satz 1 Nummer 1 und 2 ist auf die Erteilung von Anerkennungsvermerken und Gleichwertigkeitsbescheinigungen entsprechend anzuwenden. Für die Erteilung von Seeleute-Ausweisen ist Absatz 1 Satz 1 Nummer 1 entsprechend anzuwenden.
 
@@ -177,6 +201,8 @@ Die Muster der nach dieser Verordnung vorgeschriebenen Befähigungszeugnisse, Be
 7. den Schiffsdienst auf Schiffen, die in Polargewässern verkehren sowie
 
 8. für einen Qualifikationsnachweis für den Schiffsdienst auf Fahrgastschiffen.
+
+Satz 1 gilt entsprechend für den Erwerb eines Seeleute-Ausweises.
 
 (3) In den Fällen des Absatzes 2 können die Befähigungen auch schon vor dem 16. Geburtstag erworben und erforderliche Prüfungen auch vor diesem Zeitpunkt abgelegt werden. Befähigungsnachweise dürfen jedoch erst zu dem in Absatz 2 genannten Zeitpunkt erteilt werden.
 
@@ -208,7 +234,13 @@ Die Muster der nach dieser Verordnung vorgeschriebenen Befähigungszeugnisse, Be
 
 1. ein Führungszeugnis nach § 30 des Bundeszentralregistergesetzes zur Vorlage beim Bundesamt zu beantragen hat oder
 
-2. ein a)verkehrspsychologisches Gutachten oderb)medizinisch-psychologisches Gutachtenvorzulegen hat. verkehrspsychologisches Gutachten oder medizinisch-psychologisches Gutachten
+2. ein
+
+a) verkehrspsychologisches Gutachten oder
+
+b) medizinisch-psychologisches Gutachten
+
+vorzulegen hat.
 
 (6) Sind Tatsachen bekannt, die Bedenken gegen das Vorliegen der Seediensttauglichkeit eines Inhabers eines Seediensttauglichkeitszeugnisses begründen, soll das Bundesamt den Seeärztlichen Dienst der Berufsgenossenschaft informieren.
 
@@ -236,6 +268,8 @@ Die Muster der nach dieser Verordnung vorgeschriebenen Befähigungszeugnisse, Be
 
 2. des Abschlusses eines Lehrgangs, der Voraussetzung für die begehrte Bescheinigung ist.
 
+Die Befristung endet im Falle der Erteilung oder Gültigkeitsverlängerung von Befähigungszeugnissen für den nautischen Schiffsdienst mit dem Datum der Befristung der Erlaubnis für die Ausübung des Seefunkdienstes. Es ist auf das zeitlich erste Ereignis abzustellen. Liegt das Ereignis nicht länger als sechs Monate zurück, ist für den Fristbeginn das Datum der Ausstellung der jeweiligen Bescheinigung maßgeblich.
+
 ### § 9 — Einschränkungen
 
 (1) Das Bundesamt erteilt ein Befähigungszeugnis und verlängert dieses in seiner Gültigkeitsdauer mit den sich aus § 13 Absatz 1 des Seearbeitsgesetzes, dieser Verordnung und den sich aus den Regeln der Anlage zum STCW-Übereinkommen ergebenden Einschränkungen, soweit zutreffend, hinsichtlich der Schiffsgröße, der Antriebsleistung, des Fahrtgebietes, der nautischen oder der technischen Ausrüstung.
@@ -256,15 +290,27 @@ Die Muster der nach dieser Verordnung vorgeschriebenen Befähigungszeugnisse, Be
 
 4. zum Kapitän, soweit durch diese Verordnung vorgesehen,
 
+müssen ihre fachliche Eignung durch eine Berufseingangsprüfung nachweisen.
+
 (2) Berufseingangsprüfungen können an nach Landesrecht eingerichteten Ausbildungsstätten absolviert werden.
 
 (3) Zu den Berufseingangsprüfungen ist zugelassen, wer
 
 1. den Abschluss der jeweils vorgeschriebenen praktischen Ausbildung und Seefahrtzeit,
 
-2. die Ausbildung an einer nach Landesrecht eingerichteten Ausbildungsstätte a)entsprechend den nach dieser Verordnung sowie nach Landesrecht jeweils vorgesehenen Ausbildungsinhalten,b)in der jeweils nach dieser Verordnung sowie nach Landesrecht vorgesehenen Dauer und entsprechend den nach dieser Verordnung sowie nach Landesrecht jeweils vorgesehenen Ausbildungsinhalten, in der jeweils nach dieser Verordnung sowie nach Landesrecht vorgesehenen Dauer und
+2. die Ausbildung an einer nach Landesrecht eingerichteten Ausbildungsstätte
 
-3. das Bestehen von Prüfungsleistungen a)in allen im STCW-Übereinkommen und den Anlagen zum STCW-Übereinkommen erfassten Ausbildungsbereichen,b)im deutschen Seeschifffahrtsrecht nach Anlage 2 Nummer 5 in allen im STCW-Übereinkommen und den Anlagen zum STCW-Übereinkommen erfassten Ausbildungsbereichen, im deutschen Seeschifffahrtsrecht nach Anlage 2 Nummer 5
+a) entsprechend den nach dieser Verordnung sowie nach Landesrecht jeweils vorgesehenen Ausbildungsinhalten,
+
+b) in der jeweils nach dieser Verordnung sowie nach Landesrecht vorgesehenen Dauer und
+
+3. das Bestehen von Prüfungsleistungen
+
+a) in allen im STCW-Übereinkommen und den Anlagen zum STCW-Übereinkommen erfassten Ausbildungsbereichen,
+
+b) im deutschen Seeschifffahrtsrecht nach Anlage 2 Nummer 5
+
+nachweist.
 
 (4) Die Anforderungen an die Berufseingangsprüfung nach den §§ 11 und 12 gelten
 
@@ -324,17 +370,37 @@ Lehrgänge im Sinne des § 5 Absatz 1 Satz 1 Nummer 3 Buchstabe b bedürfen der 
 
 1. eine Lehrgangsbezeichnung,
 
-2. einen Ausbildungsrahmen mit mindestens folgenden Inhalten: a)zeitlicher Umfang der Ausbildung,b)Eingangsvoraussetzungen für die Teilnehmer hinsichtlich Vorbildung, Ausbildungsstand, persönliche Eignung und deren Kontrolle,c)Muster einer Teilnahmebescheinigung oder eines Qualifikationsnachweises,d)kleinste und größte zulässige Teilnehmerzahl unde)Beschreibung der Unterrichtsräume und deren Ausstattung einschließlich der Einrichtungen für praktische Übungen, zeitlicher Umfang der Ausbildung, Eingangsvoraussetzungen für die Teilnehmer hinsichtlich Vorbildung, Ausbildungsstand, persönliche Eignung und deren Kontrolle, Muster einer Teilnahmebescheinigung oder eines Qualifikationsnachweises, kleinste und größte zulässige Teilnehmerzahl und Beschreibung der Unterrichtsräume und deren Ausstattung einschließlich der Einrichtungen für praktische Übungen,
+2. einen Ausbildungsrahmen mit mindestens folgenden Inhalten:
+
+a) zeitlicher Umfang der Ausbildung,
+
+b) Eingangsvoraussetzungen für die Teilnehmer hinsichtlich Vorbildung, Ausbildungsstand, persönliche Eignung und deren Kontrolle,
+
+c) Muster einer Teilnahmebescheinigung oder eines Qualifikationsnachweises,
+
+d) kleinste und größte zulässige Teilnehmerzahl und
+
+e) Beschreibung der Unterrichtsräume und deren Ausstattung einschließlich der Einrichtungen für praktische Übungen,
 
 3. die zu verwendenden Lehr- und Lernmittel,
 
-4. einen Ausbildungsplan mit mindestens folgenden Inhalten: a)Inhaltsübersicht mit Angabe des Zeitrahmens für die einzelnen Themenbereiche, differenziert nach theoretischem Unterricht und praktischer Übung (Stundenplan),b)ausführlicher Lehrplan mit eingehender Darstellung der zu erlangenden Befähigungen,c)Darstellung der anzuwendenden Unterrichtsmethodik und Unterrichtstechnik undd)Darstellung des Verfahrens zur Bewertung der Befähigungen der Teilnehmer einschließlich des Verfahrens der Zulassung zur Prüfung und der Möglichkeiten und Modalitäten einer Nachprüfung, Inhaltsübersicht mit Angabe des Zeitrahmens für die einzelnen Themenbereiche, differenziert nach theoretischem Unterricht und praktischer Übung (Stundenplan), ausführlicher Lehrplan mit eingehender Darstellung der zu erlangenden Befähigungen, Darstellung der anzuwendenden Unterrichtsmethodik und Unterrichtstechnik und Darstellung des Verfahrens zur Bewertung der Befähigungen der Teilnehmer einschließlich des Verfahrens der Zulassung zur Prüfung und der Möglichkeiten und Modalitäten einer Nachprüfung,
+4. einen Ausbildungsplan mit mindestens folgenden Inhalten:
+
+a) Inhaltsübersicht mit Angabe des Zeitrahmens für die einzelnen Themenbereiche, differenziert nach theoretischem Unterricht und praktischer Übung (Stundenplan),
+
+b) ausführlicher Lehrplan mit eingehender Darstellung der zu erlangenden Befähigungen,
+
+c) Darstellung der anzuwendenden Unterrichtsmethodik und Unterrichtstechnik und
+
+d) Darstellung des Verfahrens zur Bewertung der Befähigungen der Teilnehmer einschließlich des Verfahrens der Zulassung zur Prüfung und der Möglichkeiten und Modalitäten einer Nachprüfung,
 
 5. eine Liste der Ausbilder und Prüfer mit Darstellung ihrer Ausbildung, Qualifikation, Fortbildung, Lehrbefähigung und einschlägigen Lehrtätigkeit und
 
 6. die Darstellung des Verfahrens zur Einhaltung der Standards für Ausbildung und Prüfungsleistungen nach § 11.
 
-(2) Sofern die eingereichten Unterlagen vollständig und geeignet sind, eine den Anforderungen entsprechende Ausbildung zu belegen, kann für die Dauer von höchstens sechs Monaten eine vorläufige Zulassung erteilt werden. Innerhalb der Laufzeit der vorläufigen Zulassung überprüft die jeweils zuständige Behörde den Lehrgang bei der Ausbildungseinrichtung. Der erste Termin zur Durchführung des vorläufig zugelassenen Lehrgangs wird in Abstimmung mit dem Bundesamt vereinbart. Entspricht er den Anforderungen, wird die Zulassung für die Dauer von höchstens drei Jahren erteilt. Sie kann, auch nachträglich, mit Nebenbestimmungen versehen werden.
+Die Anforderungen an die Qualitätssicherung nach § 12 Absatz 1 und 2 gelten entsprechend.
+
+(2) Sofern die eingereichten Unterlagen vollständig und geeignet sind, eine den Anforderungen entsprechende Ausbildung zu belegen, kann für die Dauer von höchstens sechs Monaten eine vorläufige Zulassung erteilt werden. Innerhalb der Laufzeit der vorläufigen Zulassung überprüft die jeweils zuständige Behörde den Lehrgang bei der Ausbildungseinrichtung. Der erste Termin zur Durchführung des vorläufig zugelassenen Lehrgangs ist mit der jeweils zuständigen Behörde zu vereinbaren. Entspricht der Lehrgang den Anforderungen, so wird die Zulassung für die Dauer von höchstens fünf Jahren erteilt. Sie kann, auch nachträglich, mit Nebenbestimmungen versehen werden.
 
 (3) Änderungen zulassungsrelevanter Sachverhalte sind der jeweils zuständigen Behörde unverzüglich anzuzeigen.
 
@@ -345,6 +411,8 @@ Lehrgänge im Sinne des § 5 Absatz 1 Satz 1 Nummer 3 Buchstabe b bedürfen der 
 1. durch arglistige Täuschung, Drohung oder Bestechung oder
 
 2. vorsätzlich oder grob fahrlässig durch Angaben, die in wesentlicher Beziehung unrichtig oder unvollständig waren,
+
+erwirkt hat. Die Zulassung ist zu widerrufen, wenn der Anbieter nicht mehr über die notwendigen fachlichen Kenntnisse, die erforderliche Unabhängigkeit oder Zuverlässigkeit verfügt. Im Übrigen bleiben die §§ 48 und 49 des Verwaltungsverfahrensgesetzes unberührt.
 
 (6) Für die Zulassung von Modulen im Rahmen der berufsrechtlichen Akkreditierung nach § 10, die zur Ausstellung von Befähigungsnachweisen, Qualifikationsnachweisen oder Teilnahmebescheinigungen führen sollen, gelten die Absätze 1, 3, 4 und 5 entsprechend. Innerhalb der Laufzeit der Zulassung kann das Bundesamt das Modul bei der nach Landesrecht eingerichteten Ausbildungsstätte überprüfen. Die Dauer der Zulassung des Moduls richtet sich nach der Dauer der zugrundeliegenden berufsrechtlichen Akkreditierung.
 
@@ -359,6 +427,8 @@ Lehrgänge im Sinne des § 5 Absatz 1 Satz 1 Nummer 3 Buchstabe b bedürfen der 
 2. die Bezeichnung und BSH-Zulassungsnummer des Lehrgangs einschließlich des Zeitraums, an dem der einzelne Teilnehmer teilgenommen hat sowie
 
 3. die Teilnahmebescheinigungs- oder Qualifikationsnachweisnummern der einzelnen Teilnehmer sowie das Datum der Erteilung der Bescheinigung
+
+aufzunehmen.
 
 (3) Kann der Anbieter seinen Pflichten nach Absatz 1 nicht mehr nachkommen, ist das Teilnehmerverzeichnis unverzüglich in digitaler Form an die zulassende Stelle zu übermitteln. Nach der Übermittlung nach Satz 1 ist das Teilnehmerverzeichnis nach Absatz 1 vom Anbieter unverzüglich, bei Speicherung in elektronischer Form automatisiert, zu löschen.
 
@@ -450,6 +520,8 @@ Inhaber von Bescheinigungen sind verpflichtet, diese in Urschrift oder als ein i
 
 3. Kapitän NK.
 
+Das Befähigungszeugnis zum Nautischen Wachoffizier schließt die Befähigung zum Ersten Offizier auf Kauffahrteischiffen mit einer Bruttoraumzahl von weniger als 3 000 ein.
+
 (2) Für den nautischen Schiffsdienst mit einer Bruttoraumzahl von weniger als 500 in der küstennahen Fahrt im Sinne der Regel II/3 der Anlage zum STCW-Übereinkommen werden auf Antrag Befähigungszeugnisse erteilt über die Befähigung zum
 
 1. Nautischen Wachoffizier in der küstennahen Fahrt NWO 500 und
@@ -462,6 +534,8 @@ Inhaber von Bescheinigungen sind verpflichtet, diese in Urschrift oder als ein i
 
 2. auf Börtebooten
 
+wird auf Antrag das Befähigungszeugnis zum Kapitän NK 100 im Sinne der Regel II/3 Absatz 7 der Anlage zum STCW-Übereinkommen erteilt. Befähigungszeugnisse für den nautischen Schiffsdienst nach den Absätzen 1 und 2 schließen die Befugnis zum Kapitän NK 100 ein.
+
 (4) Für den nautischen Schiffsdienst auf der Unterstützungsebene werden auf Antrag Befähigungsnachweise erteilt für die
 
 1. Wachbefähigung Brücke NWB, die berechtigt, der Brückenwache anzugehören und
@@ -472,11 +546,17 @@ Inhaber von Bescheinigungen sind verpflichtet, diese in Urschrift oder als ein i
 
 (1) Für den Erwerb des Zeugnisses über die Befähigung zum Nautischen Wachoffizier NWO hat der Bewerber
 
-1. den a)Besitz des Zeugnisses über die Abschlussprüfung im Ausbildungsberuf Schiffsmechaniker oderb)Abschluss einer zugelassenen praktischen Ausbildung und Seefahrtzeit als nautischer Offiziersassistent nach Maßgabe der Richtlinien für die Ausbildung von nautischen Offiziersassistenten in der Seeschifffahrt vom 26. April 2018 (VkBl. 2018 S. 365) von mindestens zwölf Monaten, Besitz des Zeugnisses über die Abschlussprüfung im Ausbildungsberuf Schiffsmechaniker oder Abschluss einer zugelassenen praktischen Ausbildung und Seefahrtzeit als nautischer Offiziersassistent nach Maßgabe der Richtlinien für die Ausbildung von nautischen Offiziersassistenten in der Seeschifffahrt vom 26. April 2018 (VkBl. 2018 S. 365) von mindestens zwölf Monaten,
+1. den
+
+a) Besitz des Zeugnisses über die Abschlussprüfung im Ausbildungsberuf Schiffsmechaniker oder
+
+b) Abschluss einer zugelassenen praktischen Ausbildung und Seefahrtzeit als nautischer Offiziersassistent nach Maßgabe der Richtlinien für die Ausbildung von nautischen Offiziersassistenten in der Seeschifffahrt vom 26. April 2018 (VkBl. 2018 S. 365) von mindestens zwölf Monaten,
 
 2. den Abschluss einer mindestens zweijährigen Ausbildung nach den Anforderungen der Abschnitte A-II/1, A-II/2, A-IV/2, A-VI/4 und A-VI/5 des STCW-Codes an einer nach Landesrecht eingerichteten Ausbildungsstätte,
 
 3. den Besitz gültiger Befähigungsnachweise nach den Anforderungen der Abschnitte A-VI/2 Absatz 1 bis 4 und A-VI/3 Absatz 1 bis 4 des STCW-Codes
+
+nachzuweisen. Im Falle des Satzes 1 Nummer 1 Buchstabe b kann die Ausbildung und Seefahrtzeit auch als schulrechtliches Praktikum oder in Form von Praxissemestern während der Ausbildung an einer nach Landesrecht eingerichteten Ausbildungsstätte abgeleistet werden. Der Bewerber hat im Falle des Satzes 2 ein Ausbildungsberichtsheft zu führen, in dem der Kapitän oder ein befähigter Schiffsoffizier bestätigt, dass während der vorgeschriebenen Seefahrtzeit mindestens sechs Monate lang unter der Aufsicht des Kapitäns oder eines befähigten Schiffsoffiziers Wachdienst auf der Brücke geleistet und mit der Ausbildung an Bord die entsprechenden Anforderungen des Abschnittes A-II/1 des STCW-Codes erfüllt wurden.
 
 (2) Für den Erwerb des Zeugnisses über die Befähigung zum Ersten Offizier NEO hat der Bewerber eine Seefahrtzeit von mindestens zwölf Monaten in der Dienststellung als Nautischer Wachoffizier NWO nachzuweisen. Zum Zeitpunkt der Antragstellung muss der Fortbestand der Befähigung nach § 53 nachgewiesen werden.
 
@@ -484,11 +564,21 @@ Inhaber von Bescheinigungen sind verpflichtet, diese in Urschrift oder als ein i
 
 (4) Für den Erwerb des Zeugnisses über die Befähigung zum Nautischen Wachoffizier NWO 500 hat der Bewerber
 
-1. den a)Besitz des Zeugnisses über die Abschlussprüfung im Ausbildungsberuf Schiffsmechaniker,b)Abschluss einer zugelassenen praktischen Ausbildung und Seefahrtzeit als nautischer Offiziersassistent in der Seeschifffahrt nach Maßgabe der Richtlinien für die Ausbildung von nautischen Offiziersassistenten in der Seeschifffahrt von mindestens zwölf Monaten,c)Besitz des Zeugnisses über die Abschlussprüfung im Ausbildungsberuf Fischwirt mit Schwerpunkt Kleine Hochsee- und Küstenfischerei und eine anschließende Seefahrtzeit von zwölf Monaten im Decksdienst oderd)eine Seefahrtzeit von mindestens 36 Monaten im Decksdienst, Besitz des Zeugnisses über die Abschlussprüfung im Ausbildungsberuf Schiffsmechaniker, Abschluss einer zugelassenen praktischen Ausbildung und Seefahrtzeit als nautischer Offiziersassistent in der Seeschifffahrt nach Maßgabe der Richtlinien für die Ausbildung von nautischen Offiziersassistenten in der Seeschifffahrt von mindestens zwölf Monaten, Besitz des Zeugnisses über die Abschlussprüfung im Ausbildungsberuf Fischwirt mit Schwerpunkt Kleine Hochsee- und Küstenfischerei und eine anschließende Seefahrtzeit von zwölf Monaten im Decksdienst oder eine Seefahrtzeit von mindestens 36 Monaten im Decksdienst,
+1. den
+
+a) Besitz des Zeugnisses über die Abschlussprüfung im Ausbildungsberuf Schiffsmechaniker,
+
+b) Abschluss einer zugelassenen praktischen Ausbildung und Seefahrtzeit als nautischer Offiziersassistent in der Seeschifffahrt nach Maßgabe der Richtlinien für die Ausbildung von nautischen Offiziersassistenten in der Seeschifffahrt von mindestens zwölf Monaten,
+
+c) Besitz des Zeugnisses über die Abschlussprüfung im Ausbildungsberuf Fischwirt mit Schwerpunkt Kleine Hochsee- und Küstenfischerei und eine anschließende Seefahrtzeit von zwölf Monaten im Decksdienst oder
+
+d) eine Seefahrtzeit von mindestens 36 Monaten im Decksdienst,
 
 2. den Abschluss einer Ausbildung nach den Anforderungen der Abschnitte A-II/3, A-IV/2 und A-VI/4 Absatz 1 bis 3 des STCW-Codes von in der Regel einem Schulhalbjahr an einer nach Landesrecht eingerichteten Ausbildungsstätte und
 
 3. den Besitz gültiger Befähigungsnachweise nach den Anforderungen der Abschnitte A-VI/2 Absatz 1 bis 4 und A-VI/3 Absatz 1 bis 4 des STCW-Codes
+
+nachzuweisen. Der Bewerber hat in den Fällen des Satzes 1 Nummer 1 Buchstabe b ein Ausbildungsberichtsheft zu führen, in dem der Kapitän oder ein befähigter Schiffsoffizier bestätigt, dass mit der Ausbildung an Bord die entsprechenden Anforderungen des Abschnittes A-II/3 des STCW-Codes erfüllt wurden.
 
 (5) Für den Erwerb des Zeugnisses über die Befähigung zum Kapitän NK 500 hat der Bewerber eine Seefahrtzeit von mindestens zwölf Monaten in der Dienststellung als Nautischer Wachoffizier NWO 500 nachzuweisen. Zum Zeitpunkt der Antragstellung muss der Fortbestand der Befähigung nach § 53 nachgewiesen werden.
 
@@ -498,13 +588,21 @@ Inhaber von Bescheinigungen sind verpflichtet, diese in Urschrift oder als ein i
 
 2. den Abschluss einer Ausbildung nach den Anforderungen der Regel II/3 Absatz 7 in Verbindung mit den Abschnitten A-II/3 und A-IV/2 des STCW-Codes an einer nach Landesrecht eingerichteten Ausbildungsstätte nach Anlage 3 von in der Regel mindestens drei Monaten
 
+nachzuweisen.
+
 ### § 31 — Voraussetzungen für den Erwerb der Befähigungsnachweise
 
 (1) Für den Erwerb des Befähigungsnachweises Wachbefähigung Brücke NWB hat der Bewerber nachzuweisen
 
-1. eine a)Seefahrtzeit von mindestens sechs Monaten oderb)Seefahrtzeit von mindestens zwei Monaten zusätzlich zu einer besonderen Ausbildung oder eines zugelassenen Lehrgangs entweder an Bord eines Schiffes oder an Land und Seefahrtzeit von mindestens sechs Monaten oder Seefahrtzeit von mindestens zwei Monaten zusätzlich zu einer besonderen Ausbildung oder eines zugelassenen Lehrgangs entweder an Bord eines Schiffes oder an Land und
+1. eine
+
+a) Seefahrtzeit von mindestens sechs Monaten oder
+
+b) Seefahrtzeit von mindestens zwei Monaten zusätzlich zu einer besonderen Ausbildung oder eines zugelassenen Lehrgangs entweder an Bord eines Schiffes oder an Land und
 
 2. die Befähigung nach Abschnitt A-II/4 des STCW-Codes.
+
+Die Seefahrtzeit und Ausbildung nach Satz 1 Nummer 1 muss sich auf die Aufgaben im Brückenwachdienst beziehen und unter der unmittelbaren Aufsicht des Kapitäns, eines Nautischen Wachoffiziers oder eines anderen nach diesem Abschnitt befähigten Besatzungsmitgliedes ausgeführt werden. In Fällen von Satz 1 Nummer 1 Buchstabe a erfolgt der Nachweis der Befähigung nach Satz 1 Nummer 2 durch eine Prüfung auf Antrag durch das Bundesamt nach Anlage 4. Das Bundesamt kann bei der Durchführung der Prüfung die Berufsbildungsstelle Seeschifffahrt e. V. beteiligen.
 
 (2) Für den Erwerb eines Befähigungsnachweises zum Vollmatrosen im Decksbereich NVM hat der Bewerber nachzuweisen
 
@@ -522,9 +620,17 @@ Seefahrtzeiten im Sinne dieses Abschnittes müssen auf Fischereifahrzeugen von m
 
 (1) Für den nautischen Schiffsdienst auf Fischereifahrzeugen von 24 oder mehr Metern Länge werden auf Antrag erteilt
 
-1. über die Befähigung zum Kapitän das Befähigungszeugnis a)Kapitän BG mit den Befugnissen zum Kapitän und zum Ersten Offizier in der Großen Hochseefischerei undb)Kapitän BK mit den Befugnissen zum Kapitän in der Kleinen Hochseefischerei, Kapitän BG mit den Befugnissen zum Kapitän und zum Ersten Offizier in der Großen Hochseefischerei und Kapitän BK mit den Befugnissen zum Kapitän in der Kleinen Hochseefischerei,
+1. über die Befähigung zum Kapitän das Befähigungszeugnis
 
-2. über die Befähigung zum Schiffsoffizier das Befähigungszeugnis a)Nautischer Wachoffizier BGW mit der Befugnis zum Wachoffizier in der Großen Hochseefischerei undb)Nautischer Wachoffizier BKW mit der Befugnis zum Wachoffizier in der Kleinen Hochseefischerei. Nautischer Wachoffizier BGW mit der Befugnis zum Wachoffizier in der Großen Hochseefischerei und Nautischer Wachoffizier BKW mit der Befugnis zum Wachoffizier in der Kleinen Hochseefischerei.
+a) Kapitän BG mit den Befugnissen zum Kapitän und zum Ersten Offizier in der Großen Hochseefischerei und
+
+b) Kapitän BK mit den Befugnissen zum Kapitän in der Kleinen Hochseefischerei,
+
+2. über die Befähigung zum Schiffsoffizier das Befähigungszeugnis
+
+a) Nautischer Wachoffizier BGW mit der Befugnis zum Wachoffizier in der Großen Hochseefischerei und
+
+b) Nautischer Wachoffizier BKW mit der Befugnis zum Wachoffizier in der Kleinen Hochseefischerei.
 
 (2) Für den nautischen Schiffsdienst auf Fischereifahrzeugen von weniger als 24 Metern Länge in der Küstenfischerei wird auf Antrag das Befähigungszeugnis erteilt über die Befähigung zum Kapitän BKü. Vor dem 1. Juni 2014 erworbene Befähigungszeugnisse zum Kapitän BKü behalten ihre Geltung hinsichtlich des Führens von Fischereifahrzeugen bis zu einem Raumgehalt von 75 BRT/BRZ 150 unabhängig von der Länge des Fahrzeuges.
 
@@ -540,11 +646,15 @@ Seefahrtzeiten im Sinne dieses Abschnittes müssen auf Fischereifahrzeugen von m
 
 2. den Besitz des Zeugnisses über die Abschlussprüfung im Ausbildungsberuf Schiffsmechaniker, Matrose oder Fischwirt mit Schwerpunkt Kleine Hochsee- und Küstenfischerei sowie eine anschließende Seefahrtzeit von zwölf Monaten im Decksdienst auf Fahrzeugen der Seefischerei.
 
+Ferner hat der Bewerber den Abschluss einer mindestens zweijährigen Ausbildung nach den Anforderungen der Anlage 5 an einer nach Landesrecht eingerichteten Ausbildungsstätte nachzuweisen.
+
 (2) Für den Erwerb des Zeugnisses über die Befähigung zum Nautischen Wachoffizier BKW und zum Kapitän BKü hat der Bewerber den Besitz des Zeugnisses über die Abschlussprüfung im Ausbildungsberuf Schiffsmechaniker, Matrose oder Fischwirt mit Schwerpunkt Kleine Hochsee-und Küstenfischerei sowie eine anschließende Seefahrtzeit von zwölf Monaten im Decksdienst auf Fahrzeugen der Seefischerei sowie im Falle
 
 1. des Erwerbs des Befähigungszeugnisses zum Nautischen Wachoffizier BKW den erfolgreichen Abschluss einer Ausbildung mit einer Dauer von mindestens zwei Halbjahren und
 
 2. des Erwerbs des Befähigungszeugnisses zum Kapitän BKü den erfolgreichen Abschluss einer Ausbildung mit einer Dauer von mindestens einem halben Halbjahr
+
+nach den Anforderungen der Anlage 5 an einer nach Landesrecht eingerichteten Ausbildungsstätte nachzuweisen.
 
 (3) Für den Erwerb des Zeugnisses über die Befähigung zum Kapitän BG hat der Bewerber eine Seefahrtzeit von 24 Monaten in der Dienststellung als Nautischer Wachoffizier in der Großen Hochseefischerei nachzuweisen.
 
@@ -586,6 +696,8 @@ Für den Erwerb des Befähigungszeugnisses zum GMDSS-Funker hat der Bewerber den
 
 3. Leiter der Maschinenanlage TLM.
 
+Das Befähigungszeugnis zum Zweiten technischen Schiffsoffizier schließt die Befähigung zum Leiter der Maschinenanlage für Antriebsanlagen von weniger als 3 000 Kilowatt Leistung ein; ausgenommen sind Befähigungszeugnisse, die unter der Voraussetzung des § 53 Absatz 1 Satz 1 Nummer 2 Buchstabe b ausgestellt werden.
+
 (2) Für den technischen Schiffsdienst für Antriebsanlagen von weniger als 750 Kilowatt Leistung wird auf Antrag das Befähigungszeugnis über die Befähigung zum Schiffsmaschinisten TSM erteilt.
 
 (3) Für den technischen Schiffsdienst in einem besetzten Maschinenraum oder im Bereitschaftsdienst in zeitweise unbesetzten Maschinenräumen mit einer Antriebsanlage von 750 Kilowatt Leistung oder mehr auf der Unterstützungsebene werden auf Antrag Befähigungsnachweise erteilt für die
@@ -598,11 +710,21 @@ Für den Erwerb des Befähigungszeugnisses zum GMDSS-Funker hat der Bewerber den
 
 (1) Für den Erwerb des Zeugnisses über die Befähigung zum Technischen Wachoffizier TWO hat der Bewerber
 
-1. den a)Besitz des Zeugnisses über die Abschlussprüfung im Ausbildungsberuf Schiffsmechaniker,b)Besitz des Zeugnisses über die Abschlussprüfung in einem nach § 3 Absatz 5 Satz 1 Nummer 1 anerkannten Ausbildungsberuf der Metall- oder Elektrotechnik, der eine Ausbildung in der Metallbearbeitung nach Anlage 6 von mindestens 14 Wochen sowie eine Vertiefung dieser Fachkunde durch die praktische Anwendung der Ausbildungsinhalte während der Dauer der Berufsausbildung beinhaltet und den Abschluss einer zugelassenen praktischen Ausbildung und Seefahrtzeit als technischer Offiziersassistent nach Maßgabe der Richtlinien für die Ausbildung von technischen Offiziersassistenten in der Seeschifffahrt vom 17. November 2020 (VkBl. 2020 S. 802) von mindestens zwölf Monaten,c)Besitz eines Zeugnisses über die Abschlussprüfung Schiffsbetriebstechnischer Assistent-Technik und den Abschluss einer zugelassenen praktischen Ausbildung und Seefahrtzeit als technischer Offiziersassistent nach Maßgabe der Richtlinien für die Ausbildung von technischen Offiziersassistenten in der Seeschifffahrt von mindestens zwölf Monaten oderd)Abschluss einer zugelassenen praktischen Ausbildung und Seefahrtzeit als technischer Offiziersassistent nach Maßgabe der Richtlinien für die Ausbildung von technischen Offiziersassistenten in der Seeschifffahrt von mindestens 18 Monaten, Besitz des Zeugnisses über die Abschlussprüfung im Ausbildungsberuf Schiffsmechaniker, Besitz des Zeugnisses über die Abschlussprüfung in einem nach § 3 Absatz 5 Satz 1 Nummer 1 anerkannten Ausbildungsberuf der Metall- oder Elektrotechnik, der eine Ausbildung in der Metallbearbeitung nach Anlage 6 von mindestens 14 Wochen sowie eine Vertiefung dieser Fachkunde durch die praktische Anwendung der Ausbildungsinhalte während der Dauer der Berufsausbildung beinhaltet und den Abschluss einer zugelassenen praktischen Ausbildung und Seefahrtzeit als technischer Offiziersassistent nach Maßgabe der Richtlinien für die Ausbildung von technischen Offiziersassistenten in der Seeschifffahrt vom 17. November 2020 (VkBl. 2020 S. 802) von mindestens zwölf Monaten, Besitz eines Zeugnisses über die Abschlussprüfung Schiffsbetriebstechnischer Assistent-Technik und den Abschluss einer zugelassenen praktischen Ausbildung und Seefahrtzeit als technischer Offiziersassistent nach Maßgabe der Richtlinien für die Ausbildung von technischen Offiziersassistenten in der Seeschifffahrt von mindestens zwölf Monaten oder Abschluss einer zugelassenen praktischen Ausbildung und Seefahrtzeit als technischer Offiziersassistent nach Maßgabe der Richtlinien für die Ausbildung von technischen Offiziersassistenten in der Seeschifffahrt von mindestens 18 Monaten,
+1. den
+
+a) Besitz des Zeugnisses über die Abschlussprüfung im Ausbildungsberuf Schiffsmechaniker,
+
+b) Besitz des Zeugnisses über die Abschlussprüfung in einem nach § 3 Absatz 5 Satz 1 Nummer 1 anerkannten Ausbildungsberuf der Metall- oder Elektrotechnik, der eine Ausbildung in der Metallbearbeitung nach Anlage 6 von mindestens 14 Wochen sowie eine Vertiefung dieser Fachkunde durch die praktische Anwendung der Ausbildungsinhalte während der Dauer der Berufsausbildung beinhaltet und den Abschluss einer zugelassenen praktischen Ausbildung und Seefahrtzeit als technischer Offiziersassistent nach Maßgabe der Richtlinien für die Ausbildung von technischen Offiziersassistenten in der Seeschifffahrt vom 17. November 2020 (VkBl. 2020 S. 802) von mindestens zwölf Monaten,
+
+c) Besitz eines Zeugnisses über die Abschlussprüfung Schiffsbetriebstechnischer Assistent-Technik und den Abschluss einer zugelassenen praktischen Ausbildung und Seefahrtzeit als technischer Offiziersassistent nach Maßgabe der Richtlinien für die Ausbildung von technischen Offiziersassistenten in der Seeschifffahrt von mindestens zwölf Monaten oder
+
+d) Abschluss einer zugelassenen praktischen Ausbildung und Seefahrtzeit als technischer Offiziersassistent nach Maßgabe der Richtlinien für die Ausbildung von technischen Offiziersassistenten in der Seeschifffahrt von mindestens 18 Monaten,
 
 2. den Abschluss einer mindestens zweijährigen Ausbildung nach den Anforderungen der Abschnitte A-III/1 und A-III/2, einschließlich des Abschnittes A-VI/4 Absatz 1 bis 3 des STCW-Codes an einer nach Landesrecht eingerichteten Ausbildungsstätte und
 
 3. den den Besitz gültiger Befähigungsnachweise nach den Anforderungen der Abschnitte A-VI/2 Absatz 1 bis 4 und A-VI/3 Absatz 1 bis 4 des STCW-Codes,
+
+nachzuweisen. Im Falle des Satzes 1 Nummer 1 Buchstabe d kann Ausbildung und Seefahrtzeit auch als schulrechtliches Praktikum oder in Form von Praxissemestern während der Ausbildung an einer nach Landesrecht eingerichteten Ausbildungsstätte abgeleistet werden. Der Bewerber hat im Falle des Satzes 2 ein Ausbildungsberichtsheft zu führen, in dem der Leiter der Maschinenanlage oder ein befähigter Schiffsoffizier bestätigt, dass während der vorgeschriebenen Seefahrtzeit mindestens sechs Monate lang unter der Aufsicht des Leiters der Maschinenanlage oder eines befähigten Schiffsoffiziers Maschinenwachdienst geleistet und mit der Ausbildung an Bord die entsprechenden Anforderungen des Abschnittes A-III/1 des STCW-Codes erfüllt wurden.
 
 (2) Für den Erwerb des Zeugnisses über die Befähigung zum Zweiten technischen Schiffsoffizier TZO hat der Bewerber eine Seefahrtzeit von mindestens zwölf Monaten in der Dienststellung als Technischer Wachoffizier TWO nachzuweisen. Zum Zeitpunkt der Antragstellung muss der Fortbestand der Befähigung nach § 53 nachgewiesen werden.
 
@@ -610,7 +732,15 @@ Für den Erwerb des Befähigungszeugnisses zum GMDSS-Funker hat der Bewerber den
 
 (4) Für den Erwerb des Zeugnisses über die Befähigung zum Schiffsmaschinisten TSM hat der Bewerber nachzuweisen
 
-1. den a)Besitz des Zeugnisses über die Abschlussprüfung im Ausbildungsberuf Schiffsmechaniker,b)Besitz des Zeugnisses über die Abschlussprüfung in einem nach § 3 Absatz 5 Satz 1 Nummer 1 anerkannten Ausbildungsberuf der Metall- oder Elektrotechnik, der eine Ausbildung in der Metallbearbeitung nach Anlage 6 von mindestens sieben Wochen beinhaltet, und eine Seefahrtzeit im Maschinendienst von mindestens sechs Monaten oderc)Besitz eines nautischen Befähigungszeugnisses nach Teil 2 ausgenommen des Befähigungszeugnisses nach § 29 Absatz 3 sowie eine Ausbildung in der Metallbearbeitung nach Anlage 6 von mindestens sieben Wochen oderd)Besitz des Zeugnisses über die Abschlussprüfung zum berufsqualifizierenden Bildungsgang Schiffsbetriebstechnischer Assistent SBTA Technik und Besitz des Zeugnisses über die Abschlussprüfung im Ausbildungsberuf Schiffsmechaniker, Besitz des Zeugnisses über die Abschlussprüfung in einem nach § 3 Absatz 5 Satz 1 Nummer 1 anerkannten Ausbildungsberuf der Metall- oder Elektrotechnik, der eine Ausbildung in der Metallbearbeitung nach Anlage 6 von mindestens sieben Wochen beinhaltet, und eine Seefahrtzeit im Maschinendienst von mindestens sechs Monaten oder Besitz eines nautischen Befähigungszeugnisses nach Teil 2 ausgenommen des Befähigungszeugnisses nach § 29 Absatz 3 sowie eine Ausbildung in der Metallbearbeitung nach Anlage 6 von mindestens sieben Wochen oder Besitz des Zeugnisses über die Abschlussprüfung zum berufsqualifizierenden Bildungsgang Schiffsbetriebstechnischer Assistent SBTA Technik und
+1. den
+
+a) Besitz des Zeugnisses über die Abschlussprüfung im Ausbildungsberuf Schiffsmechaniker,
+
+b) Besitz des Zeugnisses über die Abschlussprüfung in einem nach § 3 Absatz 5 Satz 1 Nummer 1 anerkannten Ausbildungsberuf der Metall- oder Elektrotechnik, der eine Ausbildung in der Metallbearbeitung nach Anlage 6 von mindestens sieben Wochen beinhaltet, und eine Seefahrtzeit im Maschinendienst von mindestens sechs Monaten oder
+
+c) Besitz eines nautischen Befähigungszeugnisses nach Teil 2 ausgenommen des Befähigungszeugnisses nach § 29 Absatz 3 sowie eine Ausbildung in der Metallbearbeitung nach Anlage 6 von mindestens sieben Wochen oder
+
+d) Besitz des Zeugnisses über die Abschlussprüfung zum berufsqualifizierenden Bildungsgang Schiffsbetriebstechnischer Assistent SBTA Technik und
 
 2. den Abschluss einer Ausbildung nach den Anforderungen der Anlage 7 von in der Regel einem halben Schulhalbjahr an einer nach Landesrecht eingerichteten Ausbildungsstätte.
 
@@ -618,9 +748,15 @@ Für den Erwerb des Befähigungszeugnisses zum GMDSS-Funker hat der Bewerber den
 
 (1) Für den Erwerb des Befähigungsnachweises Wachbefähigung Maschine TWB hat der Bewerber nachzuweisen
 
-1. eine a)Seefahrtzeit von mindestens sechs Monaten und eine Ausbildung in der Metallbearbeitung nach Anlage 6 von mindestens sieben Wochen oder den Besitz des Zeugnisses über die Abschlussprüfung in einem nach § 3 Absatz 5 Satz 1 Nummer 1 anerkannten Ausbildungsberuf der Metall- oder Elektrotechnik, der eine Ausbildung in der Metallbearbeitung nach Anlage 6 von mindestens sieben Wochen sowie eine Vertiefung der Fachkunde durch die praktische Anwendung der Ausbildungsinhalte während der Dauer der Berufsausbildung beinhaltet, oderb)Seefahrtzeit von mindestens zwei Monaten zusätzlich zu einer besonderen Ausbildung oder einem zugelassenen Lehrgang, die eine Ausbildung in der Metallbearbeitung nach Anlage 6 von mindestens sieben Wochen beinhalten, und Seefahrtzeit von mindestens sechs Monaten und eine Ausbildung in der Metallbearbeitung nach Anlage 6 von mindestens sieben Wochen oder den Besitz des Zeugnisses über die Abschlussprüfung in einem nach § 3 Absatz 5 Satz 1 Nummer 1 anerkannten Ausbildungsberuf der Metall- oder Elektrotechnik, der eine Ausbildung in der Metallbearbeitung nach Anlage 6 von mindestens sieben Wochen sowie eine Vertiefung der Fachkunde durch die praktische Anwendung der Ausbildungsinhalte während der Dauer der Berufsausbildung beinhaltet, oder Seefahrtzeit von mindestens zwei Monaten zusätzlich zu einer besonderen Ausbildung oder einem zugelassenen Lehrgang, die eine Ausbildung in der Metallbearbeitung nach Anlage 6 von mindestens sieben Wochen beinhalten, und
+1. eine
+
+a) Seefahrtzeit von mindestens sechs Monaten und eine Ausbildung in der Metallbearbeitung nach Anlage 6 von mindestens sieben Wochen oder den Besitz des Zeugnisses über die Abschlussprüfung in einem nach § 3 Absatz 5 Satz 1 Nummer 1 anerkannten Ausbildungsberuf der Metall- oder Elektrotechnik, der eine Ausbildung in der Metallbearbeitung nach Anlage 6 von mindestens sieben Wochen sowie eine Vertiefung der Fachkunde durch die praktische Anwendung der Ausbildungsinhalte während der Dauer der Berufsausbildung beinhaltet, oder
+
+b) Seefahrtzeit von mindestens zwei Monaten zusätzlich zu einer besonderen Ausbildung oder einem zugelassenen Lehrgang, die eine Ausbildung in der Metallbearbeitung nach Anlage 6 von mindestens sieben Wochen beinhalten, und
 
 2. die Befähigung nach Abschnitt A-III/4 des STCW-Codes.
+
+Die Seefahrtzeit und Ausbildung nach Satz 1 müssen sich auf die Aufgaben im Maschinenwachdienst beziehen und unter der unmittelbaren Aufsicht eines Technischen Offiziers oder eines anderen nach diesem Abschnitt befähigten Besatzungsmitgliedes, ausgeführt werden. In Fällen von Satz 1 Nummer 1 Buchstabe a erfolgt der Nachweis der Befähigung nach Satz 1 Nummer 2 durch eine Prüfung auf Antrag durch das Bundesamt entsprechend Anlage 4. Das Bundesamt kann bei der Durchführung der Prüfung die Berufsbildungsstelle Seeschifffahrt e. V. beteiligen.
 
 (2) Für den Erwerb eines Befähigungsnachweises zum Vollmatrosen im Maschinenbereich TVM hat der Bewerber nachzuweisen
 
@@ -638,11 +774,21 @@ Für den elektrotechnischen Schiffsdienst auf Schiffen mit einer Antriebsleistun
 
 (1) Für den Erwerb des Zeugnisses über die Befähigung zum Elektrotechnischen Schiffsoffizier ETO hat der Bewerber
 
-1. den a)Besitz des Zeugnisses über die Abschlussprüfung im Ausbildungsberuf Schiffsmechaniker und den Abschluss einer zugelassenen praktischen Ausbildung und Seefahrtzeit als elektrotechnischer Offiziersassistent nach Maßgabe der Richtlinien für die Ausbildung von elektrotechnischen Offiziersassistenten in der Seeschifffahrt vom 5. Dezember 2018 (VkBl. 2018 S. 883) von mindestens sechs Monaten,b)Besitz des Zeugnisses über die Abschlussprüfung in einem nach § 3 Absatz 5 Satz 1 Nummer 1 anerkannten Ausbildungsberuf der Elektrotechnik, der eine Ausbildung in der Elektrofertigung und Metallbearbeitung nach Anlage 6a von mindestens neun Wochen sowie eine Vertiefung dieser Fachkunde durch die praktische Anwendung der Ausbildungsinhalte während der Dauer der Berufsausbildung beinhaltet und den Abschluss einer zugelassenen praktischen Ausbildung und Seefahrtzeit als elektrotechnischer Offiziersassistent nach Maßgabe der Richtlinien für die Ausbildung von elektrotechnischen Offiziersassistenten in der Seeschifffahrt in der jeweils geltenden Fassung von mindestens sechs Monaten,c)Besitz des Zeugnisses über den Abschluss einer Fachschulausbildung oder eines Hochschul- oder Universitätsstudiums, die eine Ausbildung in der Elektrofertigung und Metallbearbeitung nach Anlage 6a von mindestens neun Wochen sowie eine Vertiefung dieser Fachkunde durch die praktische Anwendung der Ausbildungsinhalte während der Dauer des Studiums beinhalten und den Abschluss einer zugelassenen praktischen Ausbildung und Seefahrtzeit als elektrotechnischer Offiziersassistent nach Maßgabe der Richtlinien für die Ausbildung von elektrotechnischen Offiziersassistenten in der Seeschifffahrt in der jeweils geltenden Fassung von mindestens sechs Monaten, oderd)Abschluss einer zugelassenen praktischen Ausbildung und Seefahrtzeit als elektrotechnischer Offiziersassistent nach Maßgabe der Richtlinien für die Ausbildung von elektrotechnischen Offiziersassistenten in der Seeschifffahrt von zwölf Monaten, Besitz des Zeugnisses über die Abschlussprüfung im Ausbildungsberuf Schiffsmechaniker und den Abschluss einer zugelassenen praktischen Ausbildung und Seefahrtzeit als elektrotechnischer Offiziersassistent nach Maßgabe der Richtlinien für die Ausbildung von elektrotechnischen Offiziersassistenten in der Seeschifffahrt vom 5. Dezember 2018 (VkBl. 2018 S. 883) von mindestens sechs Monaten, Besitz des Zeugnisses über die Abschlussprüfung in einem nach § 3 Absatz 5 Satz 1 Nummer 1 anerkannten Ausbildungsberuf der Elektrotechnik, der eine Ausbildung in der Elektrofertigung und Metallbearbeitung nach Anlage 6a von mindestens neun Wochen sowie eine Vertiefung dieser Fachkunde durch die praktische Anwendung der Ausbildungsinhalte während der Dauer der Berufsausbildung beinhaltet und den Abschluss einer zugelassenen praktischen Ausbildung und Seefahrtzeit als elektrotechnischer Offiziersassistent nach Maßgabe der Richtlinien für die Ausbildung von elektrotechnischen Offiziersassistenten in der Seeschifffahrt in der jeweils geltenden Fassung von mindestens sechs Monaten, Besitz des Zeugnisses über den Abschluss einer Fachschulausbildung oder eines Hochschul- oder Universitätsstudiums, die eine Ausbildung in der Elektrofertigung und Metallbearbeitung nach Anlage 6a von mindestens neun Wochen sowie eine Vertiefung dieser Fachkunde durch die praktische Anwendung der Ausbildungsinhalte während der Dauer des Studiums beinhalten und den Abschluss einer zugelassenen praktischen Ausbildung und Seefahrtzeit als elektrotechnischer Offiziersassistent nach Maßgabe der Richtlinien für die Ausbildung von elektrotechnischen Offiziersassistenten in der Seeschifffahrt in der jeweils geltenden Fassung von mindestens sechs Monaten, oder Abschluss einer zugelassenen praktischen Ausbildung und Seefahrtzeit als elektrotechnischer Offiziersassistent nach Maßgabe der Richtlinien für die Ausbildung von elektrotechnischen Offiziersassistenten in der Seeschifffahrt von zwölf Monaten,
+1. den
+
+a) Besitz des Zeugnisses über die Abschlussprüfung im Ausbildungsberuf Schiffsmechaniker und den Abschluss einer zugelassenen praktischen Ausbildung und Seefahrtzeit als elektrotechnischer Offiziersassistent nach Maßgabe der Richtlinien für die Ausbildung von elektrotechnischen Offiziersassistenten in der Seeschifffahrt vom 5. Dezember 2018 (VkBl. 2018 S. 883) von mindestens sechs Monaten,
+
+b) Besitz des Zeugnisses über die Abschlussprüfung in einem nach § 3 Absatz 5 Satz 1 Nummer 1 anerkannten Ausbildungsberuf der Elektrotechnik, der eine Ausbildung in der Elektrofertigung und Metallbearbeitung nach Anlage 6a von mindestens neun Wochen sowie eine Vertiefung dieser Fachkunde durch die praktische Anwendung der Ausbildungsinhalte während der Dauer der Berufsausbildung beinhaltet und den Abschluss einer zugelassenen praktischen Ausbildung und Seefahrtzeit als elektrotechnischer Offiziersassistent nach Maßgabe der Richtlinien für die Ausbildung von elektrotechnischen Offiziersassistenten in der Seeschifffahrt in der jeweils geltenden Fassung von mindestens sechs Monaten,
+
+c) Besitz des Zeugnisses über den Abschluss einer Fachschulausbildung oder eines Hochschul- oder Universitätsstudiums, die eine Ausbildung in der Elektrofertigung und Metallbearbeitung nach Anlage 6a von mindestens neun Wochen sowie eine Vertiefung dieser Fachkunde durch die praktische Anwendung der Ausbildungsinhalte während der Dauer des Studiums beinhalten und den Abschluss einer zugelassenen praktischen Ausbildung und Seefahrtzeit als elektrotechnischer Offiziersassistent nach Maßgabe der Richtlinien für die Ausbildung von elektrotechnischen Offiziersassistenten in der Seeschifffahrt in der jeweils geltenden Fassung von mindestens sechs Monaten, oder
+
+d) Abschluss einer zugelassenen praktischen Ausbildung und Seefahrtzeit als elektrotechnischer Offiziersassistent nach Maßgabe der Richtlinien für die Ausbildung von elektrotechnischen Offiziersassistenten in der Seeschifffahrt von zwölf Monaten,
 
 2. den Abschluss einer mindestens zweijährigen Ausbildung nach den Anforderungen des Abschnitts A-III/6, einschließlich des Abschnitts A-VI/4 Absatz 1 bis 3 des STCW-Codes an einer nach Landesrecht eingerichteten Ausbildungsstätte und
 
 3. den Besitz gültiger Befähigungsnachweise nach den Anforderungen der Abschnitte A-VI/2 Absatz 1 bis 4 und A-VI/3 Absatz 1 bis 4 des STCW-Codes
+
+nachzuweisen.
 
 (2) Im Falle des Absatzes 1 Nummer 1 Buchstabe d können Ausbildung und Seefahrtzeit auch als schulrechtliches Praktikum oder in Form von Praxissemestern während der Ausbildung an einer nach Landesrecht eingerichteten Ausbildungsstelle abgeleistet werden. Der Bewerber hat im Falle des Satzes 1 ein Ausbildungsberichtsheft zu führen, in dem der Leiter der Maschinenanlage oder ein befähigter Schiffsoffizier bestätigt, dass mit der Ausbildung an Bord die entsprechenden Anforderungen des Abschnitts A-III/6 des STCW-Codes erfüllt wurden.
 
@@ -702,6 +848,8 @@ Für den elektrotechnischen Schiffsdienst auf Schiffen mit einer Antriebsleistun
 
 2. den Abschluss eines zugelassenen Lehrgangs nach den Anforderungen des Abschnittes A-VI/2 Absatz 1 bis 4 des STCW-Codes.
 
+Die Ausbildung nach Satz 1 Nummer 2 muss auch die Fachkunde im sicheren Umgang mit Freifallrettungsbooten vermitteln.
+
 (3) Für den Schiffsdienst auf schnellen Bereitschaftsbooten wird auf Antrag der Befähigungsnachweis über die Befähigung zum Führen von schnellen Bereitschaftsbooten SBB erteilt.
 
 (4) Für den Erwerb des Befähigungsnachweises nach Absatz 3 hat der Bewerber nachzuweisen
@@ -758,7 +906,11 @@ Für den Dienst als Beauftragter für die Gefahrenabwehr auf dem Schiff wird auf
 
 (4) Für den Erwerb des Befähigungsnachweises nach Absatz 3 hat der Bewerber nachzuweisen
 
-1. zusätzlich zu der nach Absatz 2 erworbenen und aufrechterhaltenen Befähigung a)eine Seefahrtzeit von mindestens drei Monaten auf Öltankschiffen oderb)den Abschluss einer vom Bundesamt zugelassenen verkürzten Ausbildung als überzähliges Besatzungsmitglied auf Tankschiffen von mindestens einem Monat an Bord von Öltankschiffen als überzähliges Besatzungsmitglied, in der mindestens drei Lade- und drei Löschvorgänge durchgeführt worden und die Ausbildung in einem zugelassenen Ausbildungsberichtsheft nach Maßgabe der Anleitung in Abschnitt B-V/1 des STCW-Codes dokumentiert sind, und eine Seefahrtzeit von mindestens drei Monaten auf Öltankschiffen oder den Abschluss einer vom Bundesamt zugelassenen verkürzten Ausbildung als überzähliges Besatzungsmitglied auf Tankschiffen von mindestens einem Monat an Bord von Öltankschiffen als überzähliges Besatzungsmitglied, in der mindestens drei Lade- und drei Löschvorgänge durchgeführt worden und die Ausbildung in einem zugelassenen Ausbildungsberichtsheft nach Maßgabe der Anleitung in Abschnitt B-V/1 des STCW-Codes dokumentiert sind, und
+1. zusätzlich zu der nach Absatz 2 erworbenen und aufrechterhaltenen Befähigung
+
+a) eine Seefahrtzeit von mindestens drei Monaten auf Öltankschiffen oder
+
+b) den Abschluss einer vom Bundesamt zugelassenen verkürzten Ausbildung als überzähliges Besatzungsmitglied auf Tankschiffen von mindestens einem Monat an Bord von Öltankschiffen als überzähliges Besatzungsmitglied, in der mindestens drei Lade- und drei Löschvorgänge durchgeführt worden und die Ausbildung in einem zugelassenen Ausbildungsberichtsheft nach Maßgabe der Anleitung in Abschnitt B-V/1 des STCW-Codes dokumentiert sind, und
 
 2. den Abschluss eines zugelassenen Lehrgangs ÖL-F nach den Anforderungen des Abschnitts A-V/1-1 Absatz 2 des STCW-Codes.
 
@@ -766,7 +918,11 @@ Für den Dienst als Beauftragter für die Gefahrenabwehr auf dem Schiff wird auf
 
 (6) Für den Erwerb des Befähigungsnachweises nach Absatz 5 hat der Bewerber nachzuweisen
 
-1. zusätzlich zu der nach Absatz 2 erworbenen und aufrechterhaltenen Befähigung a)eine Seefahrtzeit von mindestens drei Monaten auf Chemikalientankschiffen oderb)den Abschluss einer vom Bundesamt zugelassenen verkürzten Ausbildung als überzähliges Besatzungsmitglied auf Tankschiffen von mindestens einem Monat an Bord von Chemikalientankschiffen als überzähliges Besatzungsmitglied, in der mindestens drei Lade- und drei Löschvorgänge durchgeführt worden und die Ausbildung in einem zugelassenen Ausbildungsberichtsheft nach Maßgabe der Anleitung in Abschnitt B-V/1 des STCW-Codes dokumentiert sind, und eine Seefahrtzeit von mindestens drei Monaten auf Chemikalientankschiffen oder den Abschluss einer vom Bundesamt zugelassenen verkürzten Ausbildung als überzähliges Besatzungsmitglied auf Tankschiffen von mindestens einem Monat an Bord von Chemikalientankschiffen als überzähliges Besatzungsmitglied, in der mindestens drei Lade- und drei Löschvorgänge durchgeführt worden und die Ausbildung in einem zugelassenen Ausbildungsberichtsheft nach Maßgabe der Anleitung in Abschnitt B-V/1 des STCW-Codes dokumentiert sind, und
+1. zusätzlich zu der nach Absatz 2 erworbenen und aufrechterhaltenen Befähigung
+
+a) eine Seefahrtzeit von mindestens drei Monaten auf Chemikalientankschiffen oder
+
+b) den Abschluss einer vom Bundesamt zugelassenen verkürzten Ausbildung als überzähliges Besatzungsmitglied auf Tankschiffen von mindestens einem Monat an Bord von Chemikalientankschiffen als überzähliges Besatzungsmitglied, in der mindestens drei Lade- und drei Löschvorgänge durchgeführt worden und die Ausbildung in einem zugelassenen Ausbildungsberichtsheft nach Maßgabe der Anleitung in Abschnitt B-V/1 des STCW-Codes dokumentiert sind, und
 
 2. den Abschluss eines zugelassenen Lehrgangs CHEM-F nach den Anforderungen des Abschnitts A-V/1-1 Absatz 3 des STCW-Codes.
 
@@ -784,7 +940,11 @@ Für den Dienst als Beauftragter für die Gefahrenabwehr auf dem Schiff wird auf
 
 (4) Für den Erwerb des Befähigungsnachweises nach Absatz 3 hat der Bewerber nachzuweisen
 
-1. zusätzlich zu der nach Absatz 2 erworbenen und aufrechterhaltenen Befähigung a)eine Seefahrtzeit von mindestens drei Monaten auf Flüssiggastankschiffen oderb)den Abschluss einer vom Bundesamt zugelassenen verkürzten Ausbildung als überzähliges Besatzungsmitglied auf Tankschiffen von mindestens einem Monat an Bord von Flüssiggastankschiffen als überzähliges Besatzungsmitglied, in der mindestens drei Lade- und drei Löschvorgänge durchgeführt worden und die Ausbildung in einem zugelassenen Ausbildungsberichtsheft nach Maßgabe der Anleitung in Abschnitt B-V/1 des STCW-Codes dokumentiert sind, und eine Seefahrtzeit von mindestens drei Monaten auf Flüssiggastankschiffen oder den Abschluss einer vom Bundesamt zugelassenen verkürzten Ausbildung als überzähliges Besatzungsmitglied auf Tankschiffen von mindestens einem Monat an Bord von Flüssiggastankschiffen als überzähliges Besatzungsmitglied, in der mindestens drei Lade- und drei Löschvorgänge durchgeführt worden und die Ausbildung in einem zugelassenen Ausbildungsberichtsheft nach Maßgabe der Anleitung in Abschnitt B-V/1 des STCW-Codes dokumentiert sind, und
+1. zusätzlich zu der nach Absatz 2 erworbenen und aufrechterhaltenen Befähigung
+
+a) eine Seefahrtzeit von mindestens drei Monaten auf Flüssiggastankschiffen oder
+
+b) den Abschluss einer vom Bundesamt zugelassenen verkürzten Ausbildung als überzähliges Besatzungsmitglied auf Tankschiffen von mindestens einem Monat an Bord von Flüssiggastankschiffen als überzähliges Besatzungsmitglied, in der mindestens drei Lade- und drei Löschvorgänge durchgeführt worden und die Ausbildung in einem zugelassenen Ausbildungsberichtsheft nach Maßgabe der Anleitung in Abschnitt B-V/1 des STCW-Codes dokumentiert sind, und
 
 2. den Abschluss eines zugelassenen Lehrgangs GAS-F nach den Anforderungen des Abschnitts A-V/1-2 Absatz 2 des STCW-Codes.
 
@@ -808,11 +968,21 @@ Für den Dienst als Beauftragter für die Gefahrenabwehr auf dem Schiff wird auf
 
 2. den Abschluss eines zugelassenen Lehrgangs IGF-F nach den Anforderungen des Abschnitts A-V/3 Absatz 2 des STCW-Codes
 
+nachzuweisen. Zwei der drei Bunkervorgänge nach Satz 1 Nummer 1 können im Rahmen des Lehrgangs nach Satz 1 Nummer 2 durch eine zugelassene Ausbildung am Simulator in Bezug auf Bunkervorgänge ersetzt werden.
+
 (5) Für den Erwerb des Befähigungsnachweises nach Absatz 3 hat der Bewerber zusätzlich zu dem nach § 50 Absatz 3 erteilten gültigen Befähigungsnachweis
 
 1. die Teilnahme an mindestens drei Bunkervorgängen im Verlauf der vorangegangenen fünf Jahre an Bord von Schiffen, die dem IGF-Code unterliegen, oder an drei Lade- oder Löschvorgängen auf Flüssiggastankschiffen und
 
-2. eine Seefahrtzeit von insgesamt drei Monaten im Verlauf der vorangegangenen fünf Jahren an Bord von a)Schiffen, die dem IGF-Code unterliegen,b)Tankschiffen, die vom IGF-Code erfasste Brennstoffe als Ladung befördern, oderc)Schiffen, die Gase oder Brennstoffe mit niedrigem Flammpunkt als Brennstoff verwenden, Schiffen, die dem IGF-Code unterliegen, Tankschiffen, die vom IGF-Code erfasste Brennstoffe als Ladung befördern, oder Schiffen, die Gase oder Brennstoffe mit niedrigem Flammpunkt als Brennstoff verwenden,
+2. eine Seefahrtzeit von insgesamt drei Monaten im Verlauf der vorangegangenen fünf Jahren an Bord von
+
+a) Schiffen, die dem IGF-Code unterliegen,
+
+b) Tankschiffen, die vom IGF-Code erfasste Brennstoffe als Ladung befördern, oder
+
+c) Schiffen, die Gase oder Brennstoffe mit niedrigem Flammpunkt als Brennstoff verwenden,
+
+nachzuweisen.
 
 ## Abschnitt 3: Befähigungen für den Schiffsdienst auf Schiffen, die in Polargewässern verkehren
 
@@ -829,6 +999,8 @@ Für den Dienst als Beauftragter für die Gefahrenabwehr auf dem Schiff wird auf
 1. eine Seefahrtzeit von mindestens zwei Monaten Dauer im Decksbereich, auf der Führungsebene oder bei der Wahrnehmung des Wachdienstes auf der Betriebsebene in Polargewässern oder eine andere gleichwertige Seefahrtzeit und
 
 2. den Abschluss eines zugelassenen Lehrgangs PLR-F nach den Anforderungen des Abschnitts A-V/4 Absatz 2 des STCW-Codes
+
+nachzuweisen.
 
 ## Abschnitt 4: Befähigungen für den Schiffsdienst auf Fahrgastschiffen
 
@@ -862,11 +1034,23 @@ Für den Dienst als Beauftragter für die Gefahrenabwehr auf dem Schiff wird auf
 
 (1) Ein Kapitän oder ein Schiffsoffizier muss zur Verlängerung der Gültigkeitsdauer seines Befähigungszeugnisses den Fortbestand der Befähigung nachweisen durch
 
-1. eine Seefahrtzeit, in welcher, ungeachtet der Dienststellung, Funktionen wahrgenommen wurden, die dem in der Gültigkeitsdauer zu verlängerndem Zeugnis entsprechen und zwar von mindestens a)insgesamt zwölf Monaten im Verlauf der vorangegangenen fünf Jahre oderb)insgesamt drei Monaten im Verlauf der dem Verlängerungsantrag unmittelbar vorangegangenen sechs Monate oderc)insgesamt ein und einem halben Monat im Verlauf der vorangegangenen fünf Jahre, und zusätzlich die Ausübung von zugelassenen Tätigkeiten von mindestens zwölf Monaten im Verlauf der vorangegangenen fünf Jahre oder insgesamt zwölf Monaten im Verlauf der vorangegangenen fünf Jahre oder insgesamt drei Monaten im Verlauf der dem Verlängerungsantrag unmittelbar vorangegangenen sechs Monate oder insgesamt ein und einem halben Monat im Verlauf der vorangegangenen fünf Jahre, und zusätzlich die Ausübung von zugelassenen Tätigkeiten von mindestens zwölf Monaten im Verlauf der vorangegangenen fünf Jahre oder
+1. eine Seefahrtzeit, in welcher, ungeachtet der Dienststellung, Funktionen wahrgenommen wurden, die dem in der Gültigkeitsdauer zu verlängerndem Zeugnis entsprechen und zwar von mindestens
 
-2. eine Seefahrtzeit von mindestens drei Monaten a)entweder als ausschließlich zu Ausbildungszwecken mitfahrendes Besatzungsmitglied, welches Funktionen wahrgenommen hat, die dem in der Gültigkeitsdauer zu verlängernden Zeugnis entsprechen, oderb)unmittelbar vor Eintritt in die Dienststellung entsprechend dem in der Gültigkeitsdauer zu verlängernden Befähigungszeugnis als Schiffsoffizier in einer niedrigeren Dienststellung, als es die höchste Befugnis des zur Gültigkeitsverlängerung vorliegenden Befähigungszeugnisses zulässt oder entweder als ausschließlich zu Ausbildungszwecken mitfahrendes Besatzungsmitglied, welches Funktionen wahrgenommen hat, die dem in der Gültigkeitsdauer zu verlängernden Zeugnis entsprechen, oder unmittelbar vor Eintritt in die Dienststellung entsprechend dem in der Gültigkeitsdauer zu verlängernden Befähigungszeugnis als Schiffsoffizier in einer niedrigeren Dienststellung, als es die höchste Befugnis des zur Gültigkeitsverlängerung vorliegenden Befähigungszeugnisses zulässt oder
+a) insgesamt zwölf Monaten im Verlauf der vorangegangenen fünf Jahre oder
+
+b) insgesamt drei Monaten im Verlauf der dem Verlängerungsantrag unmittelbar vorangegangenen sechs Monate oder
+
+c) insgesamt ein und einem halben Monat im Verlauf der vorangegangenen fünf Jahre, und zusätzlich die Ausübung von zugelassenen Tätigkeiten von mindestens zwölf Monaten im Verlauf der vorangegangenen fünf Jahre oder
+
+2. eine Seefahrtzeit von mindestens drei Monaten
+
+a) entweder als ausschließlich zu Ausbildungszwecken mitfahrendes Besatzungsmitglied, welches Funktionen wahrgenommen hat, die dem in der Gültigkeitsdauer zu verlängernden Zeugnis entsprechen, oder
+
+b) unmittelbar vor Eintritt in die Dienststellung entsprechend dem in der Gültigkeitsdauer zu verlängernden Befähigungszeugnis als Schiffsoffizier in einer niedrigeren Dienststellung, als es die höchste Befugnis des zur Gültigkeitsverlängerung vorliegenden Befähigungszeugnisses zulässt oder
 
 3. die erfolgreiche Teilnahme an einem zugelassenen Lehrgang nach Abschnitt A-I/11 Nummer 1.4 des STCW-Codes.
+
+Fahrtzeiten nach Satz 1 Nummer 1 und 2 müssen mit einem für die ausgeübten Funktionen gültigen Befähigungszeugnis nach dieser Verordnung nachgewiesen werden.
 
 (2) Ein GMDSS-Funker muss zur Verlängerung der Gültigkeitsdauer seines Befähigungszeugnisses den Fortbestand der Befähigung nachweisen durch
 
@@ -875,6 +1059,8 @@ Für den Dienst als Beauftragter für die Gefahrenabwehr auf dem Schiff wird auf
 2. die erfolgreiche Teilnahme an einem zugelassenen Lehrgang nach Abschnitt A-I/11 Nummer 1.4 des STCW-Codes oder
 
 3. die erfolgreiche Teilnahme an einer Prüfung für den Seefunkdienst nach Anlage 4, die auf Antrag vom Bundesamt durchgeführt wird.
+
+Im Falle des Absatzes 1 Satz 1 Nummer 1 Buchstabe c können die eineinhalb Monate in Abhängigkeit von der zugelassenen Tätigkeit entfallen oder innerhalb der zwölf Monate der Ausübung der zugelassenen Tätigkeit nachgewiesen werden. Absatz 1 Satz 2 gilt entsprechend.
 
 (3) Um das Ableisten der Seefahrtzeiten nach Absatz 1 Satz 1 Nummer 2 zu ermöglichen, kann das Bundesamt auf Antrag ein Befähigungszeugnis in der entsprechend niedrigeren Dienststellung unter Berücksichtigung der sonstigen Voraussetzungen ausstellen.
 
@@ -903,6 +1089,8 @@ Für den Dienst als Beauftragter für die Gefahrenabwehr auf dem Schiff wird auf
 1. den Abschluss eines zugelassenen Lehrgangs im Verlauf der vorangegangenen fünf Jahre oder
 
 2. eine Seefahrtzeit von mindestens drei Monaten im Verlauf der vorangegangenen fünf Jahre, in denen Befugnisse entsprechend des Befähigungsnachweises ausgeübt wurden.
+
+§ 50a Absatz 2 Nummer 2 und Absatz 5 Nummer 2 Buchstabe b und c gelten entsprechend.
 
 (5) Inhaber von Befähigungsnachweisen für den Schiffsdienst auf Schiffen, die in Polargewässern verkehren, müssen, wenn der Erwerb des Befähigungsnachweises mehr als fünf Jahre zurückliegt, zur Verlängerung der Gültigkeitsdauer des Befähigungsnachweises nachweisen
 
@@ -998,6 +1186,8 @@ Zuständigkeiten und Befugnisse nach Maßgabe des Seefischereigesetzes und ander
 
 6. ausstellende Behörde.
 
+Die Begriffe des Satzes 1 können zusätzlich in englischer Übersetzung verwendet werden.
+
 ## Teil 10: Datenschutz
 
 ### § 63 — Umgang mit personenbezogenen Daten
@@ -1016,7 +1206,15 @@ Zuständigkeiten und Befugnisse nach Maßgabe des Seefischereigesetzes und ander
 
 (2) Soweit durch diese Rechtsverordnung die Gültigkeitsdauer von Befähigungszeugnissen und Befähigungsnachweisen zeitlich befristet ist, gilt diese Befristung mit dem Inkrafttreten dieser Verordnung gleichfalls für entsprechende Zeugnisse und Nachweise, die nach den bisher geltenden Vorschriften erteilt worden sind.
 
-(3) Inhaber eines Befähigungszeugnisses zum Schiffsführer NSF sowie Inhaber eines Sportküstenschifferscheins, die ein gültiges Seediensttauglichkeitszeugnis für den Decksdienst sowie ein beschränkt gültiges Funkbetriebszeugnis (SRC) nachweisen können, gelten bis zum Ablauf des 31. Dezember 2023 als befähigt im Sinne des § 30 Absatz 6.
+(3) Inhaber eines Sportküstenschifferscheins, Sportseeschifferscheins oder Sporthochseeschifferscheins gelten bis zum Ablauf des 31. Dezember 2028 als für die gewerbsmäßige Nutzung eines nach dem 30. November 2024 neu zugelassenen Fahrzeugs befähigt im Sinne des § 30 Absatz 6, wenn sie Folgendes besitzen:
+
+1. ein gültiges Seediensttauglichkeitszeugnis für den Decksdienst nach § 12 des Seearbeitsgesetzes,
+
+2. ein beschränkt gültiges Funkbetriebszeugnis nach der Anlage 3 der Schiffssicherheitsverordnung und
+
+3. einen gültigen Befähigungsnachweis über eine Sicherheitsgrundausbildung nach § 44 oder im Fall der bereits abgelaufenen Gültigkeit einen Qualifikationsnachweis über einen Auffrischungslehrgang.
+
+Personen nach Satz 1 müssen nachweisen, dass sie an einer nach Landesrecht eingerichteten Ausbildungsstätte für einen zugelassenen Lehrgang zum Erwerb des Befähigungszeugnisses NK 100 angemeldet sind.
 
 (4) Befähigungsnachweise über eine Grundausbildung oder Fortbildung für den Schiffsdienst auf Schiffen, die dem IGF-Code unterliegen, die vor dem Inkrafttreten der Ersten Verordnung zur Änderung der Seeleute-Befähigungsverordnung erteilt worden sind, sind bis längstens fünf Jahre nach Ausstellung gültig.
 
@@ -1032,21 +1230,84 @@ Zuständigkeiten und Befugnisse nach Maßgabe des Seefischereigesetzes und ander
 
 2. die Seemannsamtsverordnung vom 21. Oktober 1981 (BGBl. I S. 1146), die zuletzt durch Artikel 4 der Verordnung vom 27. Oktober 2006 (BGBl. I S. 2403) geändert worden ist.
 
-### Anlage 1 — (zu § 2)
+### Anlage 1 — (zu § 2) Abkürzungen
+
+(Fundstelle: BGBl. I 2014, 482; bezüglich der einzelnen Änderungen vgl. Fußnote)
 
 Für Befähigungszeugnisse und Befähigungsnachweise im nautischen Schiffsdienst, Seefunkdienst, technischen und elektrotechnischen Schiffsdienst, Gesamtschiffsbetrieb, Schiffssicherheitsdienst, in der Gefahrenabwehr und für den Schiffsdienst auf besonderen Schiffstypen werden die nachfolgenden Abkürzungen verwendet:
 
-### Anlage 2 — (zu § 5)
+| 1. | Nautischer Schiffsdienst mit Ausnahme der Fischereifahrzeuge |  |
+| --- | --- | --- |
+|  | NWO | Nautischer Wachoffizier |
+|  | NEO | Erster Offizier |
+|  | NK | Kapitän |
+|  | NWO 500 | Nautischer Wachoffizier küstennahe Fahrt BRZ 500 |
+|  | NK 500 | Kapitän küstennahe Fahrt BRZ 500 |
+|  | NK 100 | Kapitän nationale Fahrt BRZ 100 |
+|  | NWB | Wachbefähigung Brücke |
+|  | NVM | Vollmatrose Deck |
+| 2. | Nautischer Schiffsdienst auf Fischereifahrzeugen |  |
+|  | BKW | Nautischer Wachoffizier in der Kleinen Hochseefischerei |
+|  | BGW | Nautischer Wachoffizier in der Hochseefischerei |
+|  | BKü | Kapitän in der Küstenfischerei |
+|  | BK | Kapitän in der Kleinen Hochseefischerei |
+|  | BG | Kapitän in der Großen Hochseefischerei |
+| 3. | Seefunkdienst |  |
+|  | GOC | Allgemeines Betriebszeugnis für GMDSS-Funker |
+|  | ROC | Beschränkt gültiges Betriebszeugnis für GMDSS-Funker |
+| 4. | Gesamtschiffsbetrieb |  |
+|  | GSM | Schiffsmechaniker |
+| 5. | Technischer Schiffsdienst |  |
+|  | TWO | Technischer Wachoffizier |
+|  | TZO | Zweiter technischer Schiffsoffizier |
+|  | TLM | Leiter der Maschinenanlage |
+|  | TSM | Schiffsmaschinist |
+|  | TWB | Wachbefähigung Maschine |
+|  | TVM | Vollmatrose Maschine |
+| 6. | Elektrotechnischer Schiffsdienst |  |
+|  | ETO | Elektrotechnischer Schiffsoffizier |
+|  | ESE | Schiffselektriker |
+| 7. | Schiffssicherheitsdienst und Gefahrenabwehr |  |
+|  | SGA | Sicherheitsgrundausbildung |
+|  | SÜB | Führen von Überlebensfahrzeugen und Bereitschaftsbooten |
+|  | SBB | Führen von schnellen Bereitschaftsbooten |
+|  | SLB | Leitung von Brandbekämpfungsmaßnahmen |
+|  | SRT | Grundausbildung in der Gefahrenabwehr auf dem Schiff |
+|  | SSO | Beauftragter für die Gefahrenabwehr auf dem Schiff |
+| 8. | Schiffsdienst auf besonderen Schiffstypen |  |
+|  | ÖL-CHEM-G | Tankergrundausbildung Öl- und Chemikalientankschiffe |
+|  | GAS-G | Tankergrundausbildung Flüssiggastankschiffe |
+|  | ÖL-F | Fortbildung Öltankschiffe |
+|  | CHEM-F | Fortbildung Chemikalientankschiffe |
+|  | GAS-F | Fortbildung Flüssiggastankschiffe |
+|  | IGF-G | Grundausbildung flüssiggasbetriebene Schiffe |
+|  | IGF-F | Fortbildung flüssiggasbetriebene Schiffe |
+|  | PLR-G | Grundausbildung Schiffe in Polargewässern |
+|  | PLR-F | Fortbildung Schiffe in Polargewässern |
 
-1. Lehrgänge Die Lehrgänge im deutschen Seeschifffahrtsrecht richten sich an Schiffsoffiziere auf der Führungsebene und an Kapitäne.
+### Anlage 2 — (zu § 5) Zulassung von Lehrgängen im deutschen Seeschifffahrtsrecht
 
-2. Anforderungen Lehrgänge nach Nummer 1 müssen mindestens die Inhalte nach dieser Anlage vermitteln.
+(Fundstelle: BGBl. I 2014, 483; bezüglich der einzelnen Änderungen vgl. Fußnote)
 
-3. Teilnehmer An den Lehrgängen nach Nummer 1 sollen Personen teilnehmen, die über ein gültiges Befähigungszeugnis als Schiffsoffizier oder Kapitän für den nautischen oder technischen Schiffsdienst verfügen, das nach Maßgabe dieser Verordnung vom Bundesamt anerkannt werden soll.
+1. Lehrgänge
 
-4. Lehrgangsziele Lehrgänge für Schiffsoffiziere sollen grundlegende, Lehrgänge für Kapitäne sollen vertiefte Kenntnisse im deutschen Seerecht vermitteln und die Teilnehmer insbesondere befähigen, durch die Anwendung der jeweiligen deutschen Vorschriften ihrer jeweils zugewiesenen Verantwortung für das menschliche Leben, den Schutz der Meeresumwelt und von Sachwerten nachzukommen und Gefahren auf See abzuwehren.
+Die Lehrgänge im deutschen Seeschifffahrtsrecht richten sich an Schiffsoffiziere auf der Führungsebene und an Kapitäne.
 
-5. Lehrgangsinhalte Der Lehrgang soll die folgenden Inhalte erfassen:
+2. Anforderungen
+
+Lehrgänge nach Nummer 1 müssen mindestens die Inhalte nach dieser Anlage vermitteln.
+
+3. Teilnehmer
+
+An den Lehrgängen nach Nummer 1 sollen Personen teilnehmen, die über ein gültiges Befähigungszeugnis als Schiffsoffizier oder Kapitän für den nautischen oder technischen Schiffsdienst verfügen, das nach Maßgabe dieser Verordnung vom Bundesamt anerkannt werden soll.
+
+4. Lehrgangsziele
+
+Lehrgänge für Schiffsoffiziere sollen grundlegende, Lehrgänge für Kapitäne sollen vertiefte Kenntnisse im deutschen Seerecht vermitteln und die Teilnehmer insbesondere befähigen, durch die Anwendung der jeweiligen deutschen Vorschriften ihrer jeweils zugewiesenen Verantwortung für das menschliche Leben, den Schutz der Meeresumwelt und von Sachwerten nachzukommen und Gefahren auf See abzuwehren.
+
+5. Lehrgangsinhalte
+
+Der Lehrgang soll die folgenden Inhalte erfassen:
 
 5.1 Rechtssystem der Bundesrepublik Deutschland,
 
@@ -1070,11 +1331,15 @@ Für Befähigungszeugnisse und Befähigungsnachweise im nautischen Schiffsdienst
 
 5.11 Sozialrecht.
 
-### Anlage 3 — (zu § 30)
+### Anlage 3 — (zu § 30) Anforderungen für den Nachweis der fachlichen Eignung zum Erwerb des Befähigungszeugnisses zum Kapitän NK 100
+
+(Fundstelle: BGBl. I 2021, 3253 - 3256)
 
 Die nach § 30 Absatz 6 Nummer 2 notwendigen Kompetenzen müssen die Bewerber befähigen, die nachstehend in Nummer 1 aufgeführten Tätigkeiten auszuüben. Unter Beachtung der unter Nummer 2 aufgeführten allgemeinen Ausbildungsziele hat sich die Ausbildung auf die Vermittlung der nach den in Nummer 3 genannten Lernbereichen zu erwerbenden notwendigen Kompetenzen zu erstrecken.
 
-1. Tätigkeiten der Kapitäne NK 100 Sie haben im Rahmen ihrer Befugnisse folgende Tätigkeiten im nautischen Dienst auf Kleinfahrzeugen auszuüben:
+1. Tätigkeiten der Kapitäne NK 100
+
+Sie haben im Rahmen ihrer Befugnisse folgende Tätigkeiten im nautischen Dienst auf Kleinfahrzeugen auszuüben:
 
 1.1 Navigieren und Manövrieren eines Schiffes, Bedienen und Überwachen der technischen Einrichtungen auf der Brücke, Organisieren und Überwachen des Brücken- und Wachdienstes,
 
@@ -1102,63 +1367,265 @@ Die nach § 30 Absatz 6 Nummer 2 notwendigen Kompetenzen müssen die Bewerber be
 
 1.13 Durchführen der vom Reeder übertragenen Aufgaben.
 
-2. Allgemeine Ausbildungsziele Kapitäne NK 100 müssen in der Lage sein, die in den in Nummer 3 aufgeführten Lernbereichen zu erwerbenden Kompetenzen sicher anzuwenden und die fachlichen Zusammenhänge und technischen Vorgänge im Schiffsbetrieb zu beurteilen.
+2. Allgemeine Ausbildungsziele
 
-3. Kompetenzen Für den Erwerb des Befähigungszeugnisses zum Kapitän NK 100 sind die notwendigen Kompetenzen in den folgenden Lernbereichen nachzuweisen:
+Kapitäne NK 100 müssen in der Lage sein, die in den in Nummer 3 aufgeführten Lernbereichen zu erwerbenden Kompetenzen sicher anzuwenden und die fachlichen Zusammenhänge und technischen Vorgänge im Schiffsbetrieb zu beurteilen.
+
+3. Kompetenzen
+
+Für den Erwerb des Befähigungszeugnisses zum Kapitän NK 100 sind die notwendigen Kompetenzen in den folgenden Lernbereichen nachzuweisen:
 
 3.1 Gesellschaft und Kommunikation
 
-3.1.1 Bedarfsgerechte Kommunikation Englische Fachsprache mündlich und schriftlich IMO-Standardredewendungen
+3.1.1 Bedarfsgerechte Kommunikation
 
-3.1.2 Sozial- und Arbeitsrecht Sozialversicherungswesen Seearbeitsrecht Tarifvertragswesen
+Englische Fachsprache mündlich und schriftlich
 
-3.1.3 Arbeitsschutz an Bord Arbeitsschutzrecht Gestaltung von Arbeitsplätzen, Arbeitsaufgaben, Arbeitsorganisation, Arbeitszeiten, Ruhezeiten und Ruhepausen Durch- und Umsetzung von Arbeitsschutzmaßnahmen, Wirkungskontrollen und die Integration des Arbeitsschutzes in die betriebliche Organisation
+IMO-Standardredewendungen
+
+3.1.2 Sozial- und Arbeitsrecht
+
+Sozialversicherungswesen
+
+Seearbeitsrecht
+
+Tarifvertragswesen
+
+3.1.3 Arbeitsschutz an Bord
+
+Arbeitsschutzrecht
+
+Gestaltung von Arbeitsplätzen, Arbeitsaufgaben, Arbeitsorganisation, Arbeitszeiten, Ruhezeiten und Ruhepausen
+
+Durch- und Umsetzung von Arbeitsschutzmaßnahmen, Wirkungskontrollen und die Integration des Arbeitsschutzes in die betriebliche Organisation
 
 3.2 Schiffsführung
 
-3.2.1 Terrestrische Navigation Schiffsortbestimmung mit Landmarken, Seezeichen und Koppelnavigation Arbeiten in der Seekarte Seezeichen und Betonnungssysteme Nautische Veröffentlichungen Absetzen von Fahrtrouten entlang der Küste Kursbestimmung Stromnavigation
+3.2.1 Terrestrische Navigation
 
-3.2.2 Praktische Navigation Schiffsführung im Rahmen einer Wache Schiffsführung in besonderen Situationen Ein-Mann-Fahr- und Wachbetrieb Bahnplanung, -ausführung und -kontrolle mit rationellen Methoden und Hilfsmitteln Beurteilung und Erhalt der Seeverkehrssicherheit Überwachung der technischen Systeme und Entscheidungsfindung im Störfall Klare, eindeutige und effektive Durchführung der internen und externen Kommunikation
+Schiffsortbestimmung mit Landmarken, Seezeichen und Koppelnavigation
 
-3.2.3 Nautische Informationssysteme Meldungen nach den Allgemeinen Grundsätzen für Schiffsmeldesysteme sowie den einschlägigen VTS-Verfahren
+Arbeiten in der Seekarte
 
-3.2.4 Radarnavigation inklusive ARPA Aufbau und Arbeitsweise des Radargerätes sowie die verschiedenen Darstellungsarten Bedienung des Radargerätes (inklusive ARPA-Funktionalitäten) Auswertung und Deutung der gewonnenen Informationen Beurteilung der Leistungsgrenzen Erkennung von Fehlechos
+Seezeichen und Betonnungssysteme
 
-3.2.5 Gezeitenkunde Wirkung der Gezeiten Hoch- und Niedrigwasserzeiten für einen bestimmten Ort Bestimmung der Höhe der Gezeit anhand der Gezeitentafeln
+Nautische Veröffentlichungen
 
-3.2.6 Technische Navigationssysteme Funktionsprinzipien, Leistungsgrenzen und Bedienung von: Kompassanlagen Kursreglern Bahnreglern Fahrtmessanlagen Echolotanlagen Satellitennavigationsanlagen Automatic Identification System (AIS)
+Absetzen von Fahrtrouten entlang der Küste
 
-3.2.7 Seeverkehrsrecht Kollisionsverhütungsregeln von 1972 in ihrer jeweils geltende Fassung (KVR) Seeschifffahrtsstraßenordnung Regelungen zum Wachdienst
+Kursbestimmung
 
-3.2.8 Schiffbau und Stabilität Schiffbauteile und -verbände Werftunterlagen, Vermessung und Klassifikation Methoden zur Feststellung, Beurteilung und Beeinflussung von Stabilität und Trimm Stabilität und Schwimmfähigkeit des beschädigten Schiffes Organisation notwendiger Wartungs- und Instandhaltungsarbeiten
+Stromnavigation
 
-3.2.9 Manöverkunde Manövrierverhalten und Handhabung von Schiffen im Hafen, im Revier und auf See, in schwerem Wetter und im Eis Drehen auf engem Seeraum Berücksichtigung von Sogeffekten beim Heranfahren/Längsseitsgehen an größere Schiffe An- und Ablegen unter Berücksichtigung des Einflusses von Strom und Wind Leinenführung Ankermanöver
+3.2.2 Praktische Navigation
 
-3.2.10 Meteorologie Aufbau, Wirkungsweise und Ablesen meteorologischer Instrumente Informationsdienste, die verlässliche meteorologische Daten regelmäßig zur Verfügung stellen Bewertung meteorologischer Daten Wetterlagebeurteilung in Bezug auf die sichere Durchführung der Seereise Erkennen von Wetterverschlechterungen und Ableiten von Maßnahmen
+Schiffsführung im Rahmen einer Wache
 
-3.2.11 Funkverkehr Beschränkt gültiges Betriebszeugnis für GMDSS-Funker (ROC) Gefahrenverhütung beim Umgang mit Funkgeräten Funkverkehr in Notfallsituationen
+Schiffsführung in besonderen Situationen
+
+Ein-Mann-Fahr- und Wachbetrieb
+
+Bahnplanung, -ausführung und -kontrolle mit rationellen Methoden und Hilfsmitteln
+
+Beurteilung und Erhalt der Seeverkehrssicherheit
+
+Überwachung der technischen Systeme und Entscheidungsfindung im Störfall
+
+Klare, eindeutige und effektive Durchführung der internen und externen Kommunikation
+
+3.2.3 Nautische Informationssysteme
+
+Meldungen nach den Allgemeinen Grundsätzen für Schiffsmeldesysteme sowie den einschlägigen VTS-Verfahren
+
+3.2.4 Radarnavigation inklusive ARPA
+
+Aufbau und Arbeitsweise des Radargerätes sowie die verschiedenen Darstellungsarten
+
+Bedienung des Radargerätes (inklusive ARPA-Funktionalitäten)
+
+Auswertung und Deutung der gewonnenen Informationen
+
+Beurteilung der Leistungsgrenzen
+
+Erkennung von Fehlechos
+
+3.2.5 Gezeitenkunde
+
+Wirkung der Gezeiten
+
+Hoch- und Niedrigwasserzeiten für einen bestimmten Ort
+
+Bestimmung der Höhe der Gezeit anhand der Gezeitentafeln
+
+3.2.6 Technische Navigationssysteme
+
+Funktionsprinzipien, Leistungsgrenzen und Bedienung von:
+
+Kompassanlagen
+
+Kursreglern
+
+Bahnreglern
+
+Fahrtmessanlagen
+
+Echolotanlagen
+
+Satellitennavigationsanlagen
+
+Automatic Identification System (AIS)
+
+3.2.7 Seeverkehrsrecht
+
+Kollisionsverhütungsregeln von 1972 in ihrer jeweils geltende Fassung (KVR)
+
+Seeschifffahrtsstraßenordnung
+
+Regelungen zum Wachdienst
+
+3.2.8 Schiffbau und Stabilität
+
+Schiffbauteile und -verbände
+
+Werftunterlagen, Vermessung und Klassifikation
+
+Methoden zur Feststellung, Beurteilung und Beeinflussung von Stabilität und Trimm
+
+Stabilität und Schwimmfähigkeit des beschädigten Schiffes
+
+Organisation notwendiger Wartungs- und Instandhaltungsarbeiten
+
+3.2.9 Manöverkunde
+
+Manövrierverhalten und Handhabung von Schiffen im Hafen, im Revier und auf See, in schwerem Wetter und im Eis
+
+Drehen auf engem Seeraum
+
+Berücksichtigung von Sogeffekten beim Heranfahren/Längsseitsgehen an größere Schiffe
+
+An- und Ablegen unter Berücksichtigung des Einflusses von Strom und Wind
+
+Leinenführung
+
+Ankermanöver
+
+3.2.10 Meteorologie
+
+Aufbau, Wirkungsweise und Ablesen meteorologischer Instrumente
+
+Informationsdienste, die verlässliche meteorologische Daten regelmäßig zur Verfügung stellen
+
+Bewertung meteorologischer Daten
+
+Wetterlagebeurteilung in Bezug auf die sichere Durchführung der Seereise
+
+Erkennen von Wetterverschlechterungen und Ableiten von Maßnahmen
+
+3.2.11 Funkverkehr
+
+Beschränkt gültiges Betriebszeugnis für GMDSS-Funker (ROC)
+
+Gefahrenverhütung beim Umgang mit Funkgeräten
+
+Funkverkehr in Notfallsituationen
 
 3.3 Steuerung des Schiffsbetriebes und Fürsorge für Personen an Bord
 
-3.3.1 Nationales Recht Nationale Vorschriften kennen und anwenden Zeugnisse sowie andere Dokumente, die an Bord mitgeführt werden müssen Maßnahmen zum sicheren Schiffsbetrieb nach Maßgabe nationaler Vorschriften (Verantwortlichkeiten, Organisation und Durchführung) Flaggenstaatskontrolle Kontrolle der Klassifikationsgesellschaften Fahrgastregistrierung
+3.3.1 Nationales Recht
 
-3.3.2 Maritimer Umweltschutz Meeresverschmutzungsverhütungsvorschriften Verhütung der Verschmutzung der Meeresumwelt Entsorgung jeglicher umweltverschmutzender Substanzen Dokumentation durchgeführter Maßnahmen
+Nationale Vorschriften kennen und anwenden
 
-3.3.3 Maßnahmen in Notfällen Notfallpläne zur Eigen- und Fremdrettung, Kollision und weiterer Notlagen Notfallübungen Beurteilung der Schiffssicherheit Verhalten bei Schiffsunfällen Vorbeugende Maßnahmen zur Verbesserung der Schiffssicherheit Einsatzbereitschaft der Geräte und Anlagen der Schiffssicherheit
+Zeugnisse sowie andere Dokumente, die an Bord mitgeführt werden müssen
 
-3.3.4 Suche und Rettung (SAR) Handbuch zur internationalen Suche und Rettung (IAMSAR Manual) Koordinierung von Rettungsmaßnahmen Suchmuster bei Mann-über-Bord Situationen Verfahren zur Rettung von Personen aus dem Wasser
+Maßnahmen zum sicheren Schiffsbetrieb nach Maßgabe nationaler Vorschriften (Verantwortlichkeiten, Organisation und Durchführung)
+
+Flaggenstaatskontrolle
+
+Kontrolle der Klassifikationsgesellschaften
+
+Fahrgastregistrierung
+
+3.3.2 Maritimer Umweltschutz
+
+Meeresverschmutzungsverhütungsvorschriften
+
+Verhütung der Verschmutzung der Meeresumwelt
+
+Entsorgung jeglicher umweltverschmutzender Substanzen
+
+Dokumentation durchgeführter Maßnahmen
+
+3.3.3 Maßnahmen in Notfällen
+
+Notfallpläne zur Eigen- und Fremdrettung, Kollision und weiterer Notlagen
+
+Notfallübungen
+
+Beurteilung der Schiffssicherheit
+
+Verhalten bei Schiffsunfällen
+
+Vorbeugende Maßnahmen zur Verbesserung der Schiffssicherheit
+
+Einsatzbereitschaft der Geräte und Anlagen der Schiffssicherheit
+
+3.3.4 Suche und Rettung (SAR)
+
+Handbuch zur internationalen Suche und Rettung (IAMSAR Manual)
+
+Koordinierung von Rettungsmaßnahmen
+
+Suchmuster bei Mann-über-Bord Situationen
+
+Verfahren zur Rettung von Personen aus dem Wasser
 
 3.4 Schiffsbetriebstechnik
 
-3.4.1 Antriebsanlagen bis 300 Kilowatt; Bedienung und Systemüberwachung Beschreibung schiffstechnischer Anlagen Funktion von Antriebssystemen und elektrischen Anlagen Anlagenteile, wie z. B. Kraftstofffilter, Schmierölfilter, Luftfilter, Ölpeilstäbe, Stevenrohrabdichtung erkennen und Verschleißteile aus technischen Unterlagen zuordnen Verständnis der Betriebshandbücher der schiffstechnischen Anlagen Verständnis der notwendigen schiffstechnischen Unterlagen Betrieb, Kontrolle und Fehlersuche sowie Fehlerbeseitigung Typenschilder und Kennzeichnungen Systeme für den Betrieb von Motoren einschließlich des Bilgensystems Verschleißteile wechseln, zuordnen und Ersatz bestellen Kontrolle der Füllstände, Beurteilung der Verbräuche und Ableitung von Maßnahmen Durchführung von Betriebsbeobachtungen, Ablesung der Betriebswerte und Ableitung von Maßnahmen Reaktion auf Alarme und Ableitung von Maßnahmen
+3.4.1 Antriebsanlagen bis 300 Kilowatt; Bedienung und Systemüberwachung
 
-### Anlage 4 — (zu den §§ 31, 40 und 53)
+Beschreibung schiffstechnischer Anlagen
 
-1. Allgemeines Aus Gründen der besseren Lesbarkeit wird in dieser Prüfungsordnung auf die gleichzeitige Verwendung männlicher und weiblicher Sprachformen verzichtet. Sämtliche Personenbezeichnungen gelten gleichwohl für alle Geschlechter.
+Funktion von Antriebssystemen und elektrischen Anlagen
+
+Anlagenteile, wie z. B. Kraftstofffilter, Schmierölfilter, Luftfilter, Ölpeilstäbe, Stevenrohrabdichtung erkennen und Verschleißteile aus technischen Unterlagen zuordnen
+
+Verständnis der Betriebshandbücher der schiffstechnischen Anlagen
+
+Verständnis der notwendigen schiffstechnischen Unterlagen
+
+Betrieb, Kontrolle und Fehlersuche sowie Fehlerbeseitigung
+
+Typenschilder und Kennzeichnungen
+
+Systeme für den Betrieb von Motoren einschließlich des Bilgensystems
+
+Verschleißteile wechseln, zuordnen und Ersatz bestellen
+
+Kontrolle der Füllstände, Beurteilung der Verbräuche und Ableitung von Maßnahmen
+
+Durchführung von Betriebsbeobachtungen, Ablesung der Betriebswerte und Ableitung von Maßnahmen
+
+Reaktion auf Alarme und Ableitung von Maßnahmen
+
+### Anlage 4 — (zu den §§ 31, 40 und 53) Prüfungsordnung des Bundesamtes
+
+(Fundstelle: BGBl. I 2021, 3257 - 3258)
+
+1. Allgemeines
+
+Aus Gründen der besseren Lesbarkeit wird in dieser Prüfungsordnung auf die gleichzeitige Verwendung männlicher und weiblicher Sprachformen verzichtet. Sämtliche Personenbezeichnungen gelten gleichwohl für alle Geschlechter.
 
 2. Anwendungsbereich
 
-2.1 Diese Prüfungsordnung regelt die Prüfungen zur Feststellung der Befähigung .1nach Abschnitt A-II/4 des STCW-Codes (Wachbefähigung Brücke),.2nach Abschnitt A-III/4 des STCW-Codes (Wachbefähigung Maschine) und.3für den Seefunkdienst hinsichtlich des Fortbestandes der Befähigung nach Abschnitt A-IV/2 in Verbindung mit Abschnitt A-I/11 1.1.3 des STCW-Codes und § 53 Absatz 2 Nummer 3 dieser Verordnungim Zuständigkeitsbereich des Bundesamtes. nach Abschnitt A-II/4 des STCW-Codes (Wachbefähigung Brücke), nach Abschnitt A-III/4 des STCW-Codes (Wachbefähigung Maschine) und für den Seefunkdienst hinsichtlich des Fortbestandes der Befähigung nach Abschnitt A-IV/2 in Verbindung mit Abschnitt A-I/11 1.1.3 des STCW-Codes und § 53 Absatz 2 Nummer 3 dieser Verordnung
+2.1 Diese Prüfungsordnung regelt die Prüfungen zur Feststellung der Befähigung
+
+.1 nach Abschnitt A-II/4 des STCW-Codes (Wachbefähigung Brücke),
+
+.2 nach Abschnitt A-III/4 des STCW-Codes (Wachbefähigung Maschine) und
+
+.3 für den Seefunkdienst hinsichtlich des Fortbestandes der Befähigung nach Abschnitt A-IV/2 in Verbindung mit Abschnitt A-I/11 1.1.3 des STCW-Codes und § 53 Absatz 2 Nummer 3 dieser Verordnung
+
+im Zuständigkeitsbereich des Bundesamtes.
 
 3. Anmeldung zur Prüfung
 
@@ -1178,7 +1645,13 @@ Die nach § 30 Absatz 6 Nummer 2 notwendigen Kompetenzen müssen die Bewerber be
 
 5. Inhalt der Prüfung, Prüfungsablauf
 
-5.1 Prüfungsgegenstand sind die Befähigungen nach Abschnitt .1A-II/4 des STCW-Codes (Wachbefähigung Brücke),.2A-III/4 des STCW-Codes (Wachbefähigung Maschine) oder.3A-IV/2 des STCW-Codes (Seefunk). Die Anforderungen für die Befähigung nach Tabelle A-IV/2 des STCW-Codes finden auf das UKW-Betriebszeugnis für Funker, das Beschränkt Gültige Betriebszeugnis für Funker I und II und das Allgemeine Betriebszeugnis für Funker entsprechende Anwendung. A-II/4 des STCW-Codes (Wachbefähigung Brücke), A-III/4 des STCW-Codes (Wachbefähigung Maschine) oder A-IV/2 des STCW-Codes (Seefunk). Die Anforderungen für die Befähigung nach Tabelle A-IV/2 des STCW-Codes finden auf das UKW-Betriebszeugnis für Funker, das Beschränkt Gültige Betriebszeugnis für Funker I und II und das Allgemeine Betriebszeugnis für Funker entsprechende Anwendung.
+5.1 Prüfungsgegenstand sind die Befähigungen nach Abschnitt
+
+.1 A-II/4 des STCW-Codes (Wachbefähigung Brücke),
+
+.2 A-III/4 des STCW-Codes (Wachbefähigung Maschine) oder
+
+.3 A-IV/2 des STCW-Codes (Seefunk). Die Anforderungen für die Befähigung nach Tabelle A-IV/2 des STCW-Codes finden auf das UKW-Betriebszeugnis für Funker, das Beschränkt Gültige Betriebszeugnis für Funker I und II und das Allgemeine Betriebszeugnis für Funker entsprechende Anwendung.
 
 5.2 Zeitpunkt und Ort der Prüfung werden durch die Prüfungsbehörde festgesetzt und dem Bewerber oder im Fall der Nummer 3.2 dieser Anlage dem Ansprechpartner mitgeteilt.
 
@@ -1214,7 +1687,13 @@ Die nach § 30 Absatz 6 Nummer 2 notwendigen Kompetenzen müssen die Bewerber be
 
 7.1 Hat der Bewerber die Prüfung nicht bestanden, so kann er die Prüfung wiederholen. Die Wiederholungsprüfung umfasst die gesamte Prüfung und kann frühestens fünf Werktage und spätestens sechs Monate nach dem Zeitpunkt der nicht bestandenen Prüfung stattfinden.
 
-7.2 Wurde die Wiederholungsprüfung zwei Mal nicht bestanden, so ist vor der erneuten Anmeldung des Bewerbers zur Prüfung von diesem .1für die Wachbefähigung Brücke eine Seefahrtzeit nach § 31 Nummer 1 Buchstabe a von mindestens zwei Monaten,.2für die Wachbefähigung Maschine eine Seefahrtzeit nach § 40 Nummer 1 Buchstabe a von mindestens zwei Monatennachzuweisen. für die Wachbefähigung Brücke eine Seefahrtzeit nach § 31 Nummer 1 Buchstabe a von mindestens zwei Monaten, für die Wachbefähigung Maschine eine Seefahrtzeit nach § 40 Nummer 1 Buchstabe a von mindestens zwei Monaten nachzuweisen.
+7.2 Wurde die Wiederholungsprüfung zwei Mal nicht bestanden, so ist vor der erneuten Anmeldung des Bewerbers zur Prüfung von diesem
+
+.1 für die Wachbefähigung Brücke eine Seefahrtzeit nach § 31 Nummer 1 Buchstabe a von mindestens zwei Monaten,
+
+.2 für die Wachbefähigung Maschine eine Seefahrtzeit nach § 40 Nummer 1 Buchstabe a von mindestens zwei Monaten
+
+nachzuweisen.
 
 8. Gebühren
 
@@ -1228,11 +1707,15 @@ Die nach § 30 Absatz 6 Nummer 2 notwendigen Kompetenzen müssen die Bewerber be
 
 9.3 Als Täuschungsversuche oder Täuschungshandlungen gelten insbesondere die Kommunikation mit anderen Bewerbern im Prüfungsraum, die Mitnahme von Prüfungsanlagen und Aufzeichnungsbögen aus dem Prüfungsraum, sowie das Mitbringen nicht erlaubter Arbeitsmittel und Geräte in den Prüfungsraum. Hierzu zählen insbesondere alle Arten von elektronischen Geräten (wie Mobiltelefone, Tablets und Smartwatches) sowie Bücher und jegliche Art von Notizzetteln oder Ähnliches.
 
-### Anlage 5 — (zu § 34)
+### Anlage 5 — (zu § 34) Anforderungen für den Nachweis der fachlichen Eignung zum Erwerb der Befähigungszeugnisse für den nautischen Schiffsdienst auf Fischereifahrzeugen
+
+(Fundstelle: BGBl. I 2014, 488-493)
 
 Die nach § 34 Absatz 1 Satz 1 Nummer 2 und Absatz 2 notwendigen Kenntnisse und Fertigkeiten müssen die Bewerber befähigen, die nachstehend in Nummer 1 aufgeführten Tätigkeiten auszuüben. Unter Beachtung der unter Nummer 2 aufgeführten allgemeinen Ausbildungsziele hat sich die Ausbildung auf die Vermittlung der notwendigen Kenntnisse und Fertigkeiten auf den in Nummer 3 genannten Gebieten zu erstrecken.
 
-1. Tätigkeiten der Schiffsoffiziere und Kapitäne mit Befähigungszeugnissen nach § 33 Schiffsoffiziere und Kapitäne haben im Rahmen ihrer Befugnisse folgende Tätigkeiten im nautischen Dienst auf Fischereifahrzeugen auszuüben:
+1. Tätigkeiten der Schiffsoffiziere und Kapitäne mit Befähigungszeugnissen nach § 33
+
+Schiffsoffiziere und Kapitäne haben im Rahmen ihrer Befugnisse folgende Tätigkeiten im nautischen Dienst auf Fischereifahrzeugen auszuüben:
 
 1.1 Navigieren und Manövrieren eines Schiffes, Bedienen und Überwachen der technischen Einrichtungen auf der Brücke, Organisieren und Überwachen des Brücken- und Wachdienstes,
 
@@ -1264,11 +1747,164 @@ Die nach § 34 Absatz 1 Satz 1 Nummer 2 und Absatz 2 notwendigen Kenntnisse und 
 
 1.15 Durchführen der vom Reeder übertragenen Aufgaben.
 
-2. Allgemeine Ausbildungsziele Nautische Wachoffiziere BKW und Kapitäne BKü sollen in der Lage sein, die Kenntnisse und Fertigkeiten auf den in Nummer 3 aufgeführten Gebieten sicher anzuwenden. Nautische Wachoffiziere BGW sollen in der Lage sein, die Kenntnisse und Fertigkeiten auf den in Nummer 3 aufgeführten Gebieten sicher anzuwenden und die fachlichen Zusammenhänge und technischen Vorgänge im Schiffsbetrieb zu beurteilen.
+2. Allgemeine Ausbildungsziele
 
-3. Kenntnis- und Fertigkeitsgebiete Für den Erwerb des Befähigungszeugnisses zum Nautischen Wachoffizier BGW, BKW oder zum Kapitän BKü sind die notwendigen Kenntnisse und Fertigkeiten auf den folgenden Gebieten nachzuweisen:
+Nautische Wachoffiziere BKW und Kapitäne BKü sollen in der Lage sein, die Kenntnisse und Fertigkeiten auf den in Nummer 3 aufgeführten Gebieten sicher anzuwenden. Nautische Wachoffiziere BGW sollen in der Lage sein, die Kenntnisse und Fertigkeiten auf den in Nummer 3 aufgeführten Gebieten sicher anzuwenden und die fachlichen Zusammenhänge und technischen Vorgänge im Schiffsbetrieb zu beurteilen.
 
-### Anlage 6 — (zu den §§ 39, 40)
+3. Kenntnis- und Fertigkeitsgebiete
+
+Für den Erwerb des Befähigungszeugnisses zum Nautischen Wachoffizier BGW, BKW oder zum Kapitän BKü sind die notwendigen Kenntnisse und Fertigkeiten auf den folgenden Gebieten nachzuweisen:
+
+|  | Gebiete | Entfällt bei BGW | Entfällt bei BKW | Entfällt bei BKü |
+| --- | --- | --- | --- | --- |
+| 3.1 | Navigation |  |  |  |
+| 3.1.1 | Terrestrische Navigation |  |  |  |
+|  | Kursbestimmung |  |  |  |
+|  | Standlinien, Schiffsorte und Koppeln |  |  |  |
+|  | Loxodromische und orthodromische Navigation |  | X | X |
+|  | Stromnavigation |  |  |  |
+|  | Nautische Druckschriften und Veröffentlichungen |  |  |  |
+|  | Arbeiten in der Seekarte, Seezeichen und Betonnungssysteme |  |  |  |
+|  | Kompasskontrollverfahren |  |  |  |
+|  | Grundlagen der Gezeiten |  |  |  |
+| 3.1.2 | Astronomische Navigation |  |  | X |
+|  | Standlinien und Schiffsorte |  |  |  |
+|  | Orientierung am Sternenhimmel |  |  |  |
+|  | Kompasskontrollverfahren |  |  |  |
+| 3.1.3 | Technische Navigation |  |  |  |
+|  | Lot- und Fahrtmessanlagen, Bedienung, Aufbau und Wirkungsweise |  |  |  |
+|  | Hydroakustische Grundlagen, Schall und Schallausbreitung im Wasser |  |  |  |
+|  | Grundverfahren der Ortung unter Wasser |  |  | X |
+|  | Echolote, Sonare, Netzsonde und Catchsensoren, Aufbau, Wirkungsweise, Bedienung und Auswertung von Lotbilder |  |  | X |
+|  | Auswertung der Messergebnisse von Lot- und Fahrtmessanlagen |  |  |  |
+|  | Kompassanlagen, Bedienung, Aufbau und Wirkungsweise |  |  |  |
+|  | Erd- und Schiffsmagnetismus, Kompensation |  |  |  |
+|  | Satellitennavigationsverfahren |  |  |  |
+|  | Radaranlagen, Aufbau, Wirkungsweise und Bedienung |  |  |  |
+|  | Radarnavigations- und Plottverfahren, ARPA-Anlagen |  |  |  |
+|  | ECDIS, Aufbau, Wirkungsweise und Bedienung |  |  | X |
+|  | Bridgeteam Management |  |  | X |
+|  | Selbststeueranlagen, Bedienung, Aufbau und Wirkungsweise |  |  |  |
+| 3.2 | Seeschifffahrtsrecht |  |  |  |
+| 3.2.1 | Öffentliches Schifffahrtsrecht und Seearbeitsrecht |  |  |  |
+|  | Vorschriften über die Aufgaben des Bundes auf dem Gebiet der Seeschifffahrt |  |  |  |
+|  | Flaggenrecht |  |  | X |
+|  | Seesicherheits-Untersuchungsgesetz |  |  |  |
+|  | Seearbeitsgesetz und die auf Grund dieses Gesetzes erlassenen Verordnungen |  |  |  |
+|  | Schiffssicherheitsgesetz, Schiffssicherheitsverordnung und Umweltschutz |  |  |  |
+|  | SOLAS |  |  | X |
+|  | Internationale und nationale Vorschriften zum Schutze der Meere (MARPOL) |  |  |  |
+|  | Internationale und nationale Verkehrsvorschriften (KVR) |  |  |  |
+|  | Fischereirecht |  |  |  |
+|  | Seevölkerrecht |  |  | X |
+|  | Vorschriften über das Führen von Schiffs-, Fang- und Öltagebüchern; elektronisches Fangtagebuch |  |  |  |
+|  | Schiffsregisterordnung |  |  | X |
+|  | Konsular-, Pass- und Ausländerrecht |  |  | X |
+|  | Strandordnung |  |  |  |
+|  | Amtliche Schiffspapiere |  |  |  |
+|  | Arbeitsschutz- und Unfallverhütungsvorschriften |  |  |  |
+|  | Die für die Schiffssicherheit und Arbeitsschutz zuständigen Stellen und ihre wesentlichen Aufgaben |  |  | X |
+|  | Sozialversicherungsrecht, Kündigungsschutzgesetz, Betriebsverfassungsgesetz und Tarifvertragsrecht |  |  | X |
+| 3.3 | Seemannschaft |  |  |  |
+| 3.3.1 | Sicherheitstechnik |  |  |  |
+|  | Brandschutz, Brandbekämpfung |  |  |  |
+|  | Rettung von Personen, Schiff und Ladung, Verhalten bei Schiffsunfällen |  |  |  |
+|  | Überleben in Seenot, Sicherheitsdienst |  |  |  |
+|  | Instandhaltung der Sicherheitseinrichtungen |  |  |  |
+| 3.3.2 | Ladungs- und Fangtechnik |  |  |  |
+|  | Aufbau, Wirkungsweise und Handhabung von pelagischen Schleppnetzen, Grundschleppnetzen und Langleinenfischerei |  |  |  |
+|  | Berechnungen am Fanggerät, Netzen und Netzteilen, Schnittrhythmus, Anstellung von Netzteilen, schräge Kante und Laschenverstärkung |  |  |  |
+|  | Scherbretter, Aufbau, Wirkungsweise, Handhabung, Anstellung und Berechnung |  |  |  |
+|  | Pflege und Behandlung von Kurrleinen an Bord |  |  |  |
+|  | Ladungs- und Seetüchtigkeit |  |  |  |
+|  | Umschlageinrichtungen, Laderaumeinrichtungen und Ballastverteilung |  |  |  |
+|  | Tragfähigkeit und Arbeitsfähigkeit des Schiffes |  |  |  |
+| 3.3.3 | Konstruktion und Bau des Schiffes |  |  |  |
+|  | Schiffsbauteile, Schiffbau und Schiffsverbände |  |  | X |
+|  | Fischbearbeitungsanlagen |  |  | X |
+|  | Werftunterlagen, Freibord, Vermessung und Klassifikation |  |  |  |
+|  | Bau- und Reparaturaufsicht |  |  | X |
+| 3.3.4 | Stabilität und Trimm des Schiffes |  |  |  |
+|  | Methoden zur Feststellung, Beurteilung und Beeinflussung von Stabilität und Trimm |  |  |  |
+|  | Einflüsse auf die Stabilität |  |  | X |
+|  | Stabilität und Schwimmfähigkeit des beschädigten Schiffes |  |  | X |
+| 3.3.5 | Manövrieren |  |  |  |
+|  | Manövrierverhalten und Handhabung von Schiffen im Hafen, auf dem Revier, auf See, in schwerem Wetter, im Eis und während des Aussetzens, Schleppens und Hieven des Fanggerätes |  |  |  |
+|  | Aufbau und Wirkungsweise von Steuereinrichtungen |  |  | X |
+|  | Manövriereigenschaften, Manöverversuche und Manöverunterlagen |  |  |  |
+|  | Anker- und Schleppmanöver |  |  |  |
+|  | Maßnahmen bei Suche und Rettung und Hilfeleistung |  |  |  |
+|  | Sicheres Führen des Fanggerätes über den Meeresgrund |  |  | X |
+| 3.4 | Schiffsbetriebstechnik |  |  |  |
+|  | Kraft- und Arbeitsmaschinen |  |  | X |
+|  | Apparate und Behälter, Aufbau, Wirkungsweise und Einsatz |  |  |  |
+|  | Lesen von technischen Zeichnungen |  |  |  |
+|  | Wellenleitung, Propeller und Ruderanlagen; Aufbau und Wirkungsweise |  |  | X |
+|  | Stromverteilung, Grundlagen der Schiffsautomation |  |  | X |
+|  | Hydraulik |  |  | X |
+|  | Antriebsanlagen bis 300 Kilowatt; Bedienung und Systemüberwachung | X | X |  |
+| 3.5 | Meteorologie und Ozeanographie |  |  |  |
+|  | Grundlagen der Meteorologie und Ozeanographie |  |  |  |
+|  | Aufbereitung meteorologischer und ozeanographischer Informationen |  |  |  |
+|  | Meteorologische Instrumente, Ablesen, Aufbau und Wirkungsweise |  |  | X |
+|  | Wetterlagen und Wetterentwicklungen |  |  |  |
+|  | Typische Wetterlagen und Klimate |  |  |  |
+| 3.6 | Fischereibiologie und Lebensmittelhygiene |  |  |  |
+|  | Mariner Lebensraum |  |  |  |
+|  | Nutzfischarten |  |  |  |
+|  | Nachhaltige Fischerei |  |  |  |
+|  | Lebensmittelhygiene Verordnung, Hygienekonzept HACCP |  |  |  |
+|  | Postmortale Veränderungen, Totenstarre (Rigor mortes) |  |  |  |
+|  | Fischverderb, Verderbgeschwindigkeit und Einfluss der Temperatur |  |  |  |
+|  | Qualitätseinschätzung der gefangenen Rohware; Karlsruher Schema, Qualitätsindexmethode |  |  |  |
+|  | Konservierungsmethoden auf See; Kühlen und Frosten |  |  |  |
+| 3.7 | Nachrichtenwesen und Funkverkehr |  |  |  |
+|  | Nachrichteverkehr nach dem Internationalen Signalbuch |  |  |  |
+|  | Allgemeines Betriebszeugnis für Funker (GOC) |  |  | X |
+|  | Beschränkt gültiges Betriebszeugnis für Funker (ROC) |  |  |  |
+| 3.8 | Medizinische Behandlung von Verletzten und Erkrankungen |  |  |  |
+|  | Diagnose und Behandlung |  |  | X |
+|  | Grundlagen der Schifffahrtsmedizin |  |  |  |
+|  | Anatomie |  |  | X |
+|  | Physiologie, einschließlich Ernährungs-, Arbeits- und Klimaphysiologie |  |  | X |
+|  | Medizinische Schiffsausrüstung, Anwendung der Arzneimittel |  |  | X |
+|  | Maritime Medizin-Verordnung |  |  | X |
+|  | Funkärztliche Beratung |  |  |  |
+|  | Injektionstechnik, Verbandlehre, Krankenpflege und Wundbehandlung |  |  | X |
+|  | Erkrankungen und Verletzungen von Hals, Nase, Ohren, Augen und Haut |  |  | X |
+|  | Innere Erkrankungen und Infektionskrankheiten, Impfungen |  |  | X |
+|  | Nerven- und psychische Erkrankungen, Suchtprobleme |  |  | X |
+|  | Not- und Unfallbehandlung (Schnittwunden, Knochenbrüche etc.) |  |  | X |
+|  | Vergiftungen |  |  | X |
+|  | Medizinische Probleme bei Seenot |  |  |  |
+|  | Tropenkrankheiten |  | X | X |
+|  | Unfallmeldungen |  |  | X |
+|  | Erweiterte Erste Hilfe Kursus | X | X |  |
+| 3.9 | Personalführung |  |  | X |
+|  | Soziales Verhalten |  |  |  |
+|  | Personalführung |  |  |  |
+|  | Aufgaben des Vorgesetzten |  |  |  |
+|  | Führungsmittel und Führungsstil |  |  |  |
+|  | Gruppenprobleme |  |  |  |
+|  | Beurteilung von Mitarbeitern |  |  |  |
+|  | Ausbildung und Unterweisung am Arbeitsplatz |  |  |  |
+|  | Konfliktmanagement |  |  |  |
+| 3.10 | Betriebswirtschaft |  |  | X |
+|  | Funktion und Struktur von Seeschifffahrtsunternehmen |  |  |  |
+|  | Wettbewerbsfähigkeit in der Seeschifffahrt |  |  |  |
+|  | Preisbildung auf den Seefischmärkten (nur allgemeine Informationen) |  |  |  |
+|  | Internationale und nationale Fischereipolitik |  |  |  |
+|  | Risiken und Versicherungen in der Seeschifffahrt, Fischerei |  |  |  |
+|  | Reedereikosten und -leistungen |  |  |  |
+| 3.11 | Englisch |  |  |  |
+|  | Englische Fachsprache |  |  |  |
+|  | Seefahrtstandardvokabular |  |  | X |
+|  | Seeprotest und Berichte |  |  | X |
+|  | Fischereistandardvokabular (Fischarten, Fanggeräte, Teile vom Fanggerät, Fanggebiete und fischereirechtliche Bestimmungen) |  |  | X |
+
+### Anlage 6 — (zu den §§ 39, 40) Anforderungen an die Ausbildung in der Metallbearbeitung
+
+(Fundstelle: BGBl. I 2021, 3264 - 3267)
 
 Eine Ausbildung in der Metallbearbeitung muss mindestens folgende Kenntnisse, Verständnisse und Fachkunde vermitteln:
 
@@ -1542,7 +2178,9 @@ Metallbearbeitung in einer Lehrwerkstatt bzw. überbetrieblichen Ausbildungsstä
 
 12.10 Aufzählen der Arten von Schraubensicherungsmitteln (Kleber, Lack)
 
-### Anlage 6a — (zu § 42)
+### Anlage 6a — (zu § 42) Anforderungen an die Ausbildung in der Elektrofertigung und Metallbearbeitung
+
+(Fundstelle: BGBl. I 2021, 3268 - 3270; bezüglich der einzelnen Änderungen vgl. Fußnote)
 
 Eine Ausbildung in der Elektrofertigung und Metallbearbeitung muss mindestens folgende Kenntnisse, Verständnisse und Fachkunde vermitteln:
 
@@ -1720,7 +2358,9 @@ Elektrofertigung in einer Lehrwerkstatt oder überbetrieblichen Ausbildungsstät
 
 7.2 Routinemäßige Funktionsprüfungen und Wartungsarbeiten an den Leistungsschaltern der Schalttafel
 
-### Anlage 7 — (zu § 39)
+### Anlage 7 — (zu § 39) Anforderungen für den Nachweis der fachlichen Eignung zum Erwerb des Befähigungszeugnisses zum Schiffsmaschinisten
+
+(Fundstelle: BGBl. I 2014, 495)
 
 Für den Erwerb des Befähigungszeugnisses zum Schiffsmaschinisten auf Kauffahrteischiffen mit einer Antriebsleistung von weniger als 750 Kilowatt sind ausreichende Befähigungen auf folgenden Gebieten nachzuweisen:
 

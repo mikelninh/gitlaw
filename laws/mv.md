@@ -2,7 +2,7 @@
 
 **Abkürzung:** MV
 **Ausfertigungsdatum:** 1993-09-07
-**Stand:** Neugefasst durch Bek. v. 14.1.2025 I Nr. 14
+**Hinweis:** Neugefasst durch Bek. v. 14.1.2025 I Nr. 14
 
 ---
 
@@ -27,6 +27,8 @@ Auf Grund des § 93a der Abgabenordnung vom 16. März 1976 (BGBl. I S. 613, 1977
 2. ein Steuerabzug durchgeführt wird oder
 
 3. die Zahlungen aufgrund anderweitiger Rechtsvorschriften den Finanzbehörden mitzuteilen sind.
+
+Satz 2 Nummer 1 gilt nicht für Zahlungen an Berufsbetreuer im Sinne von § 292 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit sowie für Vergütungen an Sachverständige, Dolmetscher und Übersetzer im Sinne von Abschnitt 3 des Justizvergütungs- und ‑entschädigungsgesetzes.
 
 (2) Die Finanzbehörden können Ausnahmen von der Mitteilungspflicht zulassen, wenn die Zahlungen geringe oder keine steuerliche Bedeutung haben.
 
@@ -90,7 +92,7 @@ Die Flurbereinigungsbehörden haben Ausgleichs- und Abfindungszahlungen nach dem
 
 (3) (weggefallen)
 
-> (+++ § 7 Abs. 2 Satz 1: Zur erstmaligen Anwendung vgl. Art. 97 § 4 AOEG 1977 +++)
+> (+++ § 7 Abs. 2 Satz 1: Zur erstmaligen Anwendung vgl. Art. 97 § 4 EGAO +++)
 
 ## 2. Teil: Mitteilungen
 
@@ -98,9 +100,21 @@ Die Flurbereinigungsbehörden haben Ausgleichs- und Abfindungszahlungen nach dem
 
 (1) Die Mitteilungen sind den Finanzbehörden nach Maßgabe des § 93c der Abgabenordnung nach amtlich vorgeschriebenem Datensatz über die amtlich bestimmte Schnittstelle zu übermitteln. Zur Sicherstellung der Besteuerung sind neben den in § 93c Absatz 1 Nummer 2 der Abgabenordnung genannten Angaben auch folgende Angaben zu übermitteln:
 
-1. bei Mitteilungen über Zahlungen: a)der Grund der Zahlung oder die Art des der Zahlung zugrundeliegenden Anspruchs,b)die Höhe der jeweils gewährten Zahlung,c)der Zeitraum oder Zeitpunkt, für den die Zahlung gewährt wird,d)das Datum der Zahlung oder der Zahlungsanordnung sowiee)bei unbarer Zahlung die Bankverbindung für das Konto, auf das die Leistung erbracht wurde. der Grund der Zahlung oder die Art des der Zahlung zugrundeliegenden Anspruchs, die Höhe der jeweils gewährten Zahlung, der Zeitraum oder Zeitpunkt, für den die Zahlung gewährt wird, das Datum der Zahlung oder der Zahlungsanordnung sowie bei unbarer Zahlung die Bankverbindung für das Konto, auf das die Leistung erbracht wurde.
+1. bei Mitteilungen über Zahlungen:
+
+a) der Grund der Zahlung oder die Art des der Zahlung zugrundeliegenden Anspruchs,
+
+b) die Höhe der jeweils gewährten Zahlung,
+
+c) der Zeitraum oder Zeitpunkt, für den die Zahlung gewährt wird,
+
+d) das Datum der Zahlung oder der Zahlungsanordnung sowie
+
+e) bei unbarer Zahlung die Bankverbindung für das Konto, auf das die Leistung erbracht wurde.
 
 2. bei Mitteilungen über Verwaltungsakte der Gegenstand und der Umfang der Genehmigung, Erlaubnis oder gewährten Leistung.
+
+Werden mitzuteilende Zahlungen in einem späteren Kalenderjahr ganz oder teilweise zurückerstattet, ist die Rückzahlung abweichend von § 93c Absatz 3 der Abgabenordnung eigenständig und unter Angabe des Datums, an dem die Zahlung bei der mitteilungspflichtigen Stelle eingegangen ist, mitzuteilen.
 
 (2) Mitteilungen nach § 6 Absatz 2 sind abweichend von § 93c Absatz 1 Nummer 1 der Abgabenordnung unverzüglich zu übermitteln. Mitteilungen nach den §§ 4 und 6 Absatz 1 sind abweichend von § 93c Absatz 1 Nummer 1 der Abgabenordnung mindestens vierteljährlich zu übermitteln.
 
@@ -136,9 +150,13 @@ Die Flurbereinigungsbehörden haben Ausgleichs- und Abfindungszahlungen nach dem
 
 4. bei unbarer Zahlung die Bankverbindung für das Konto, auf das die Zahlungen geleistet wurden.
 
+Werden nach Satz 1 mitzuteilende Zahlungen in einem späteren Kalenderjahr ganz oder teilweise zurückerstattet, ist die Rückzahlung abweichend von § 93c Absatz 3 der Abgabenordnung vom Bundesamt für Wirtschaft und Ausfuhrkontrolle unter Angabe des Datums, an dem die Zahlung bei ihm eingegangen ist, mitzuteilen.
+
 (3) Mitteilungen über im Kalenderjahr 2022 ausgezahlte Leistungen sind abweichend von § 93c Absatz 1 Nummer 1 der Abgabenordnung nach Veröffentlichung des amtlich vorgeschriebenen Datensatzes und der Freigabe der amtlich bestimmten Schnittstelle bis zum 31. Dezember 2025 zu übermitteln. Das Bundesministerium der Finanzen kann im Einvernehmen mit den obersten Finanzbehörden der Länder die Frist nach Satz 1 durch ein im Bundessteuerblatt Teil I zu veröffentlichendes Schreiben verlängern, sofern die technischen Voraussetzungen für die Annahme der Mitteilungen nicht rechtzeitig vorliegen. Auf begründeten Antrag des Bundesamts für Wirtschaft und Ausfuhrkontrolle kann die oberste Finanzbehörde desjenigen Landes, in dem das Bundesamt für Wirtschaft und Ausfuhrkontrolle seinen Sitz hat, diesem die Frist nach den Sätzen 1 oder 2 um längstens zehn Monate verlängern, sofern die technischen Voraussetzungen für die Übersendung der Mitteilungen bei dem Bundesamt für Wirtschaft und Ausfuhrkontrolle nicht rechtzeitig vorliegen; das Bundesministerium der Finanzen ist über eine gewährte Fristverlängerung zu unterrichten.
 
 (4) Von den Absätzen 1 bis 3 abweichende Bestimmungen dieser Verordnung sind nicht anzuwenden. § 1 Absatz 2 und § 2 Absatz 2 bleiben unberührt. Mitteilungspflichten über Leistungen im Sinne des Absatzes 1 Satz 1, die sich nach anderen Bestimmungen dieser Verordnung ergeben, sind nicht anzuwenden.
+
+§ 13a tritt gemäß Artikel 11 Absatz 4 der Verordnung vom 19. Dezember 2022 (BGBl. I S. 2432) am 1. Januar 2030 außer Kraft.
 
 ### § 14 — Mitteilungen über öffentliche Hilfsleistungen aus Anlass der Starkregen- und Hochwasserkatastrophe im Juli 2021
 
@@ -166,9 +184,13 @@ Die Flurbereinigungsbehörden haben Ausgleichs- und Abfindungszahlungen nach dem
 
 5. bei unbarer Zahlung die Bankverbindung für das Konto, auf das die Zahlung geleistet wurde.
 
+Werden nach Satz 1 mitzuteilende Zahlungen in einem späteren Kalenderjahr ganz oder teilweise zurückerstattet, ist die Rückzahlung abweichend von § 93c Absatz 3 der Abgabenordnung von der mitteilungspflichtigen Stelle unter Angabe des Datums, an dem die Zahlung bei der mitteilungspflichtigen Stelle eingegangen ist, mitzuteilen.
+
 (3) Abweichend von § 93c Absatz 1 Nummer 1 der Abgabenordnung sind Mitteilungen nach Absatz 1 nach Veröffentlichung des amtlich vorgeschriebenen Datensatzes und der Freigabe der amtlich bestimmten Schnittstelle für im Kalenderjahr 2021 ausgezahlte Leistungen bis zum 31. Dezember 2022 sowie für in den Folgejahren ausgezahlte Leistungen bis zum 30. April des auf das Jahr der Auszahlung folgenden Jahres zu übermitteln. Das Bundesministerium der Finanzen kann im Einvernehmen mit den obersten Finanzbehörden der Länder die Frist nach Satz 1 durch ein im Bundessteuerblatt Teil I zu veröffentlichendes Schreiben verlängern, sofern die technischen Voraussetzungen für die Annahme der Mitteilungen nicht rechtzeitig vorliegen. Auf begründeten Antrag einer mitteilungspflichtigen Stelle kann die oberste Finanzbehörde desjenigen Landes, in dem die mitteilungspflichtige Stelle ihren Sitz hat, dieser die Frist nach Satz 1 oder Satz 2 für im Kalenderjahr 2021 ausgezahlte Leistungen um längstens zehn Monate und für im Kalenderjahr 2022 ausgezahlte Leistungen um längstens sechs Monate verlängern, sofern die technischen Voraussetzungen für die Übersendung der Mitteilungen bei der mitteilungspflichtigen Stelle nicht rechtzeitig vorliegen; das Bundesministerium der Finanzen ist über eine gewährte Fristverlängerung zu unterrichten.
 
 (4) Von den Absätzen 1 bis 3 abweichende Bestimmungen oder andere Mitteilungspflichten nach dieser Verordnung sind nicht anzuwenden. § 1 Absatz 2 bleibt unberührt. Das Bundesministerium der Finanzen oder die obersten Finanzbehörden der Länder können Ausnahmen von der Mitteilungspflicht nach Absatz 1 zulassen.
+
+§ 14 tritt gemäß Artikel 3 Absatz 3 der Verordnung vom 25. Mai 2022 (BGBl. I S. 816) am 1. Januar 2030 außer Kraft.
 
 ### Schlußformel
 

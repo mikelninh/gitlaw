@@ -16,11 +16,11 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 (2) Voraussetzung für Unterstützung ist
 
-1.
+1. die Durchführung eines medizinischen Eingriffs, der zu einer erheblichen Gesundheitsschädigung geführt hat, die im krassen Mißverhältnis zu dem Risiko stehen muß, von dem nach den Erfahrungen der medizinischen Wissenschaft und den Erfahrungen der ärztlichen Praxis zum Zeitpunkt des Eingriffs ausgegangen werden konnte. Medizinische Eingriffe im Sinne dieses Gesetze sind alle diagnostischen und therapeutischen Maßnahmen, die mit operativ-chirurgischen oder anderen instrumentellen Handlungen verbunden sind. Dazu zählen auch funktionsdiagnostische und physiotherapeutische Maßnahmen sowie therapeutische Maßnahmen unter Anwendung von Quellen ionisierender Strahlung;
 
-2.
+2. die bestimmungsgemäße Anwendung eines ärztlich verordneten Arzneimittels mit der Folge einer erheblichen Gesundheitsschädigung, die nach dem damaligen Stand der medizinischen Wissenschaft auf damals nicht bekannte oder nicht vorhersehbare schädliche Wirkungen des Arzneimittels zurückzuführen ist;
 
-3.
+3. die ärztlich angewiesene und bestimmungsgemäße Anwendung eines medizintechnischen Erzeugnisses mit der Folge einer erheblichen Gesundheitsschädigung, die nach dem damaligen Stand der medizinischen Wissenschaft auf damals nicht bekannte oder nicht vorhersehbare schädliche Wirkungen oder auf technisches Versagen des medizintechnischen Erzeugnisses zurückzuführen ist.
 
 (3) Ein Anspruch auf Unterstützung besteht nicht, wenn dem Geschädigten ein zivilrechtlicher Schadensersatzanspruch zusteht.
 
@@ -52,13 +52,18 @@ Die Unterstützung besteht aus laufenden und einmaligen Zahlungen.
 
 (1) Eine einmalige Zahlung erhalten Geschädigte, die wegen der Gesundheitsschädigung nur in beschränktem Umfang am gesellschaftlichen Leben teilnehmen können oder deren Wohlbefinden erheblich oder für längere Zeit beeinträchtigt wird und deren Grad der Schädigungsfolgen mindestens 20 beträgt. Die einmalige Zahlung beträgt bei einem Grad der Schädigungsfolgen
 
+| von 20 bis 40 | 2 556 Euro, |
+| --- | --- |
+| von mehr als 40 bis 70 | 3 835 Euro, |
+| von mehr als 70 | 5 113 Euro. |
+
 (2) Für Geschädigte, die einen Anspruch auf eine Pflegezulage haben, beträgt die einmalige Zahlung 7.669 Euro.
 
 (3) Bereits nach der EmU-Anordnung, die nach Anlage II Kapitel X Sachgebiet D Abschnitt III Nr. 6 des Einigungsvertrages vom 31. August 1990 in Verbindung mit Artikel 1 des Gesetzes vom 23. September 1990 (BGBl. II S. 885, 1220) mit Maßgaben fortgilt, geleistete Abschlagszahlungen sind anzurechnen, vor dem 1. Juli 1990 gezahlte Beträge im Verhältnis 2:1.
 
 ### § 6 — Härteregelung
 
-Soweit sich aus den Vorschriften dieses Gesetzes eine besondere Härte ergibt, kann  mit Zustimmung der obersten Landesbehörde ein Ausgleich gewährt werden. Eine Härte kann insbesondere vorliegen, wenn eine bisherige Dauerleistung durch die Anwendung dieses Gesetzes wegfällt.
+Soweit sich aus den Vorschriften dieses Gesetzes eine besondere Härte ergibt, kann mit Zustimmung der obersten Landesbehörde ein Ausgleich gewährt werden. Eine Härte kann insbesondere vorliegen, wenn eine bisherige Dauerleistung durch die Anwendung dieses Gesetzes wegfällt.
 
 ### § 7 — Antragstellung, Änderung, Beendigung und Zahlung
 

@@ -27,9 +27,25 @@
 
 (1) Hat ein Unternehmer den Verdacht oder wird ihm bekannt, dass ein Schadorganismus, der
 
-1. nicht als a)Unionsquarantäneschädling nach Anhang II der Durchführungsverordnung (EU) 2019/2072,b)Schutzgebiets-Quarantäneschädling nach Anhang III der Durchführungsverordnung (EU) 2019/2072 oderc)unionsgeregelter Nicht-Quarantäneschädling nach Anhang IV der Durchführungsverordnung (EU) 2019/2072 Unionsquarantäneschädling nach Anhang II der Durchführungsverordnung (EU) 2019/2072, Schutzgebiets-Quarantäneschädling nach Anhang III der Durchführungsverordnung (EU) 2019/2072 oder unionsgeregelter Nicht-Quarantäneschädling nach Anhang IV der Durchführungsverordnung (EU) 2019/2072 aufgeführt ist und
+1. nicht als
+
+a) Unionsquarantäneschädling nach Anhang II der Durchführungsverordnung (EU) 2019/2072,
+
+b) Schutzgebiets-Quarantäneschädling nach Anhang III der Durchführungsverordnung (EU) 2019/2072 oder
+
+c) unionsgeregelter Nicht-Quarantäneschädling nach Anhang IV der Durchführungsverordnung (EU) 2019/2072
+
+aufgeführt ist und
 
 2. dessen Vorkommen im jeweiligen Land nicht bekannt war,
+
+bei Pflanzen, Pflanzenerzeugnissen oder anderen Gegenständen auftritt, für die er verantwortlich ist, hat er dies unverzüglich der zuständigen Behörde anzuzeigen. Ferner hat ein Unternehmer der zuständigen Behörde auch das Fehlen einer Markierung nach ISPM 15 Standard unverzüglich anzuzeigen, wenn er
+
+1. Verpackungsmaterial aus Holz aus einem Drittland in das Gebiet der Union eingeführt oder verbracht hat oder
+
+2. Verpackungsmaterial aus Holz aus einem auf Grund des Durchführungsbeschlusses der Kommission vom 26. September 2012 über Sofortmaßnahmen gegen die Ausbreitung von Bursaphelenchus xylophilus (Steiner et Buhrer) Nickle et al. (Kiefernfadenwurm) in der Union 2012/535/EU (ABl. L 266 vom 2.10.2012, S. 42), zuletzt geändert durch Durchführungsbeschluss (EU) 2018/618 der Kommission vom 19. April 2018 (ABl. L 102 vom 23.4.2018, S. 17), abgegrenzten Gebietes innerhalb der Gemeinschaft eingeführt oder verbracht hat.
+
+Die Anforderung nach Satz 2 Nummer 1 gilt nicht für Verpackungsmaterial mit dem Ursprung in der Schweiz. Artikel 14 Absatz 1 Satz 2 der Verordnung (EU) 2016/2031 gilt entsprechend. Artikel 9 Absatz 3 der Verordnung (EU) 2016/2031 bleibt unberührt.
 
 (2) Ergänzend zu den Anzeigepflichten nach Artikel 15 Absatz 1 der Verordnung (EU) 2016/2031 hat jede Person, die Kenntnis erlangt vom Auftreten oder dem Verdacht des Auftretens
 
@@ -37,11 +53,15 @@
 
 2. eines Schadorganismus, für den Maßnahmen auf Grund eines nach Artikel 30 Absatz 1 Unterabsatz 2 oder Absatz 7 der Verordnung (EU) 2016/2031 erlassenen Durchführungsrechtsakts gelten,
 
+dies unverzüglich unter Angabe des Standortes der Pflanzen oder des Lagerortes der Pflanzenerzeugnisse der zuständigen Behörde anzuzeigen.
+
 (3) Zur unverzüglichen Anzeige sind auch verpflichtet
 
 1. öffentliche oder
 
 2. private Untersuchungsstellen,
+
+die Untersuchungen an Pflanzen, Pflanzenerzeugnissen oder Verpackungsmaterial aus Holz durchführen, wenn sie Kenntnis über das Auftreten oder den Verdacht des Auftretens eines Schadorganismus nach Absatz 1 Satz 1 oder Absatz 2 erhalten.
 
 ### § 3 — Neue Schadorganismen
 
@@ -50,6 +70,8 @@
 1. eines Schadorganismus, der nicht in der Durchführungsverordnung (EU) 2019/2072 aufgeführt ist und der im Zuständigkeitsbereich der zuständigen Behörde nicht angesiedelt ist, oder
 
 2. von Pflanzen, Pflanzenerzeugnissen und sonstigen Gegenständen, die von einem Schadorganismus nach Artikel 29 Absatz 1 der Verordnung (EU) 2016/2031 befallen oder befallsverdächtig sind,
+
+zu verbieten, zu beschränken oder von einer Entseuchung oder Entwesung abhängig zu machen, wenn auf Grund einer Risikoanalyse des Julius Kühn-Instituts Anlass zur Annahme besteht, dass sich der Schadorganismus im Geltungsbereich der Verordnung (EU) 2016/2031 ansiedeln und nicht unerhebliche Schäden verursachen kann und die zuständige Behörde festgestellt hat, dass die Gefahr einer Ein- oder Verschleppung besteht. Bis zum Vorliegen der Risikoanalyse kann die zuständige Behörde vorläufige Maßnahmen anordnen, die erforderlich sind, um die Gefahr einer Ein- oder Verschleppung zu verhindern. Sie kann gestatten, dass die befallenen Pflanzen, Pflanzenerzeugnisse oder sonstigen Gegenstände an einen anderen Ort verbracht werden, soweit dies erforderlich ist, um ein Absterben oder einen Verderb zu verhindern und eine getrennte Lagerung sichergestellt ist. Die zuständige Behörde hat dabei die erforderlichen Maßnahmen anzuordnen, um eine Ausbreitung des Schadorganismus zu verhindern.
 
 (2) Abweichend von Absatz 1 kann die zuständige Behörde auf Grund einer Risikoanalyse des Julius Kühn-Instituts auf Antrag das Einführen eines Schadorganismus nach Absatz 1 Nummer 1 in ihr Hoheitsgebiet, die Verbringung innerhalb dieses Gebietes sowie die Haltung und Vermehrung in diesem Gebiet vorübergehend genehmigen, sofern diese Schadorganismen für amtliche Tests, für wissenschaftliche Zwecke oder für Bildungszwecke, Versuche, Sortenauslese bzw. Züchtungsvorhaben verwendet werden. Die Regelungen der Artikel 8 und 48 der Verordnung (EU) 2016/2031 sowie der Delegierten Verordnung (EU) 2019/829 bleiben unberührt.
 
@@ -145,6 +167,8 @@
 
 2. Art und Weise der Behandlung des Holzes, insbesondere die Dauer der Wärmebehandlung oder im Falle von chemischen Behandlungsverfahren über das Mittel, die Wirkstoffe, die Menge, die Dauer und soweit zutreffend den verwendeten physikalischen Druck
 
+enthalten. Die Aufzeichnungen können anhand der Lieferscheine und Rechnungen über die Holzlieferungen geführt werden, sofern die Angaben nach Satz 1 enthalten sind und dadurch eine Rückverfolgbarkeit der Lieferströme sichergestellt ist.
+
 (3) Ein Unternehmer nach Artikel 98 Absatz 2 der Verordnung (EU) 2016/2031 darf Holz, das in einer Einrichtung eines anderen Unternehmers nach ISPM 15 Standard behandelt wurde, nur dann verwenden, wenn er nachweisen kann, dass der andere Unternehmer von der zuständigen Behörde nach Artikel 98 Absatz 1 der Verordnung (EU) 2016/2031 ermächtigt wurde. Als Nachweis genügt auch eine Kopie des gültigen Bescheids über die Ermächtigung nach Artikel 98 Absatz 2 Buchstabe a Ziffer i der Verordnung (EU) 2016/2031 des Lieferanten. Diese ist vom Erwerber des Holzes aufzubewahren.
 
 (4) Ein Unternehmer nach Absatz 1 darf Holz, das in einer Einrichtung in einem Drittland nach ISPM 15 Standard behandelt wurde, nur dann verwenden, wenn er nachweisen kann, dass die Behandlungseinrichtung von der nationalen Pflanzenschutzbehörde dieses Drittlands zugelassen ist. Als Nachweis genügt auch eine Kopie des aktuellen Zulassungsbescheids der für Pflanzengesundheit zuständigen Behörde des Drittlands. Dieser ist vom Erwerber des Holzes aufzubewahren.
@@ -156,6 +180,8 @@
 1. Absatz 2 und
 
 2. den Absätzen 3 und 4
+
+sind vom Unternehmer drei Jahre ab der Empfangnahme des jeweils gelieferten Holzes durch ihn aufzubewahren.
 
 > (+++ § 10: Zur Geltung vgl. § 13 Abs. 1 und 2 +++)
 
@@ -185,6 +211,8 @@
 
 2. nicht-hölzernen Materialien oder Holzwerkstoffen nach Kapitel 2.1 des ISPM 15 Standards.
 
+Eine Reparatur nach Artikel 97 Absatz 1 der Verordnung (EU) 2016/2031 liegt vor, wenn bis zu einem Drittel des Volumens des Verpackungsmaterials aus Holz ausgetauscht wird. Werden mehr als ein Drittel des Volumens an Bestandteilen des Verpackungsmaterials aus Holz ersetzt, liegt eine Wiederaufarbeitung vor. § 10 gilt entsprechend.
+
 (2) Im Falle einer Wiederaufarbeitung nach Absatz 1 Satz 3 hat der Unternehmer vor Durchführung der Wiederaufarbeitungsarbeiten alle auf dem Holz bereits vorhandenen Markierungen nach dem ISPM 15 Standard dauerhaft zu entfernen. Er darf neue Markierungen nur anbringen, wenn das Verpackungsmaterial aus Holz nach seiner Wiederaufarbeitung erneut nach den Anforderungen des ISPM 15 Standards behandelt worden ist. § 10 gilt entsprechend.
 
 (3) Ein Unternehmer, der nach ISPM 15 Standard markiertes Verpackungsmaterial aus Holz repariert oder wiederaufarbeitet und dabei hölzerne Materialien verwendet, die nicht nach ISPM 15 Standard behandelt sind, hat alle ursprünglichen Markierungen dauerhaft zu entfernen, bevor er dieses Verpackungsmaterial aus Holz in Verkehr bringt.
@@ -196,6 +224,8 @@
 1. Verpackungsmaterial aus Holz oder Stauholz im Sinne des Artikels 43 Absatz 1 Unterabsatz 1 der Verordnung (EU) 2016/2031 enthalten oder
 
 2. mit solchem Verpackungsmaterial oder Stauholz verpackt sind und
+
+in einer nach Artikel 2 der Delegierten Verordnung (EU) 2019/2125 durch das Julius Kühn-Institut nach § 16 Absatz 1 bekannt gemachten Risikowarenliste (BAnz AT 15.12.2021 B5) aufgeführt sind, ist verpflichtet, dies mindestens einen Werktag vor Eintreffen der Sendung im Gebiet der Bundesrepublik Deutschland unter Angabe des Ursprungslandes des Verpackungsmaterials und der eingeführten Waren der zuständigen Behörde in TRACES anzuzeigen.
 
 (2) Abweichend von Absatz 1 kann die für die Grenzkontrollstelle zuständige Behörde eine spätere Anmeldung noch als fristgerecht anerkennen, soweit dadurch die ordnungsgemäße Durchführung der Einfuhrkontrolle nicht behindert wird. Diese Regelung gilt unbeschadet der Vorschriften in der Durchführungsverordnung (EU) 2021/127.
 
@@ -244,6 +274,8 @@
 ### § 18 — Ausstellung von Pflanzengesundheitszeugnissen nach den Artikeln 100 und 101 und Vorausfuhrzeugnissen nach Artikel 102 der Verordnung (EU) 2016/2031
 
 (1) Für das Pflanzengesundheitszeugnis ist ein vom Bundesministerium für Ernährung und Landwirtschaft im Bundesanzeiger bekannt gemachter und amtlich hergestellter Vordruck zu verwenden, der den Anforderungen des Artikels 100 Absatz 3 der Verordnung (EU) 2016/2031 genügt. Es kann auch das Pflanzengesundheitszeugnis in elektronischer Form in einem nationalen System ausgestellt und mit einem System nach Artikel 100 Absatz 5 der Verordnung (EU) 2016/2031 übermittelt oder direkt in einem System nach Artikel 100 Absatz 5 der Verordnung (EU) 2016/2031 ausgestellt werden.
+
+(2) Das benötigte Pflanzengesundheitszeugnis ist von der zuständigen Behörde auf Antrag des Unternehmers unverzüglich auszustellen. Dabei sind insbesondere Art und Umfang sowie Verwendungszweck der Pflanzen oder Pflanzenerzeugnisse oder sonstigen Gegenstände, die phytosanitären Risiken und die damit einhergehenden Untersuchungen zu berücksichtigen. Ein vollständig ausgefüllter Antrag ist der zuständigen Behörde fünf Arbeitstage vor der geplanten Ausfuhr vorzulegen. Artikel 100 Absatz 1 Unterabsatz 2 der Verordnung (EU) 2016/2031 bleibt unberührt.
 
 (3) Für das Pflanzengesundheitszeugnis für die Wiederausfuhr ist ein vom Bundesministerium für Ernährung und Landwirtschaft im Bundesanzeiger bekannt gemachter und amtlich hergestellter Vordruck zu verwenden, der den Anforderungen des Artikels 101 Absatz 4 der Verordnung (EU) 2016/2031 genügt. Es kann auch das Pflanzengesundheitszeugnis für die Wiederausfuhr aus dem Gebiet der Union in elektronischer Form in einem nationalen System ausgestellt und mit einem System nach Artikel 100 Absatz 5 der Verordnung (EU) 2016/2031 übermittelt oder direkt in einem System nach Artikel 101 Absatz 6 der Verordnung (EU) 2016/2031 ausgestellt werden.
 
@@ -331,9 +363,15 @@ Verweisungen in dieser Verordnung auf Vorschriften in Rechtsakten der Europäisc
 
 ### Anlage 1 — (zu § 18 Absatz 6)
 
+(Fundstelle: BGBl. 2023 I Nr. 277, S. 15)
+
+[Abbildung: siehe amtliche Fassung]
+
 Muster eines bundeseinheitlichen Stempels: XX bezeichnet das Bundesland, in dem die zuständige Behörde ansässig ist, YY bezeichnet eine mitarbeiterbezogene Nummer.
 
-### Anlage 2 — (zu § 23)
+### Anlage 2 — (zu § 23) Fundstellenverzeichnis der Rechtsakte der Europäischen Union
+
+(Fundstelle: BGBl. 2023 I Nr. 277, S. 16 - 17)
 
 1. Verordnung (EU) 2016/2031 des Europäischen Parlaments und des Rates vom 26. Oktober 2016 über Maßnahmen zum Schutz vor Pflanzenschädlingen, zur Änderung der Verordnungen (EU) Nr. 228/2013, (EU) Nr. 652/2014 und (EU) Nr. 1143/2014 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinien 69/464/EWG, 74/647/EWG, 93/85/EWG, 98/57/EG, 2000/29/EG, 2006/91/EG und 2007/33/EG des Rates (ABl. L 317 vom 23.11.2016, S. 4; L 137 vom 24.5.2017, S. 40; L 322 vom 18.12.2018, S. 85; L 35 vom 7. Februar 2020, S. 51; L 65 vom 25.2.2021, S. 61),
 

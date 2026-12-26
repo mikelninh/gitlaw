@@ -28,6 +28,8 @@ Auf Grund des § 42 der Handwerksordnung, der zuletzt durch Artikel 146 der Vero
 
 6. die Personalgewinnung und -entwicklung strategisch planen und umsetzen sowie Personal führen.
 
+Mit einem strategisch ausgerichteten Verständnis des Handelns soll der Geprüfte Betriebswirt nach der Handwerksordnung und die Geprüfte Betriebswirtin nach der Handwerksordnung diese Aufgaben mit betriebswirtschaftlicher Fachkompetenz, verbunden mit Methoden-, Führungs- und Sozialkompetenz wahrnehmen. Bei der Erarbeitung neuer Lösungen sind die ökonomischen, ökologischen und sozialen Dimensionen eines nachhaltigen Wirtschaftens zu berücksichtigen.
+
 (3) Die erfolgreich abgelegte Prüfung führt zum anerkannten Fortbildungsabschluss Geprüfter Betriebswirt nach der Handwerksordnung oder Geprüfte Betriebswirtin nach der Handwerksordnung.
 
 ### § 2 — Zulassungsvoraussetzungen
@@ -41,6 +43,8 @@ Auf Grund des § 42 der Handwerksordnung, der zuletzt durch Artikel 146 der Vero
 3. einen anerkannten Fortbildungsabschluss nach einer Regelung auf Grund des Berufsbildungsgesetzes zum Industriemeister und zur Industriemeisterin, Fachwirt und Fachwirtin, Fachkaufmann und Fachkauffrau, zu einem Fachmeister oder einen Abschluss zum Staatlich geprüften Techniker und Staatlich geprüften Technikerin oder einer staatlichen oder staatlich anerkannten Hochschule mit vergleichbaren Qualifikationen und eine mindestens einjährige Berufspraxis oder
 
 4. einen Fortbildungsabschluss mit anderen einschlägigen Qualifikationen und eine mindestens dreijährige Berufspraxis
+
+nachweist.
 
 (2) Die Berufspraxis nach Absatz 1 Nummer 3 und 4 muss inhaltlich wesentliche Bezüge zu den in § 1 Absatz 2 genannten Aufgaben haben.
 
@@ -66,6 +70,8 @@ Auf Grund des § 42 der Handwerksordnung, der zuletzt durch Artikel 146 der Vero
 
 3. Unternehmensstrategie planen.
 
+Die Prüfung wird schriftlich durchgeführt.
+
 (3) Im Prüfungsteil „Unternehmensführung“ wird in folgenden Handlungsbereichen geprüft:
 
 1. Unternehmensführung und -organisation gestalten,
@@ -76,11 +82,15 @@ Auf Grund des § 42 der Handwerksordnung, der zuletzt durch Artikel 146 der Vero
 
 4. Wertschöpfung optimieren.
 
+Die Prüfung wird schriftlich durchgeführt.
+
 (4) Im Prüfungsteil „Personalmanagement“ wird in folgenden Handlungsbereichen geprüft:
 
 1. Personal planen und gewinnen,
 
 2. Personal führen und entwickeln.
+
+Die Prüfung wird schriftlich durchgeführt.
 
 (5) Im Prüfungsteil „Innovationsmanagement“ wird die Qualifikation nach § 7 im Rahmen einer Projektarbeit, einer Präsentation und eines Fachgesprächs durchgeführt. Mit diesem Prüfungsteil ist innerhalb eines Jahres nach Ablegen der Prüfungsteile nach Absatz 1 Nummer 1 bis 3 zu beginnen.
 
@@ -258,6 +268,8 @@ Wird die zu prüfende Person nach § 42c Absatz 2 der Handwerksordnung von der A
 
 2. die mündliche Prüfungsleistung nach § 11 Absatz 2.
 
+Aus den Bewertungen der Projektarbeit und der mündlichen Prüfungsleistung nach § 11 Absatz 2 wird als zusammengefasste Bewertung für den Prüfungsteil „Innovationsmanagement“ das arithmetische Mittel berechnet.
+
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
 ### § 14 — Bestehen der Prüfung, Gesamtnote
@@ -318,11 +330,71 @@ Diese Verordnung tritt am 1. April 2011 in Kraft.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 1 — (zu den §§ 13 und 14)
+### Anlage 1 — (zu den §§ 13 und 14) Bewertungsmaßstab und -schlüssel
+
+(Fundstelle: BGBl. I 2019, 2169 - 2170)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 2 — (zu § 15)
+### Anlage 2 — (zu § 15) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2019, 2170 -2171)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -336,15 +408,31 @@ Diese Verordnung tritt am 1. April 2011 in Kraft.
 
 6. Datum der Ausstellung des Zeugnisses samt Unterschrift der zuständigen Stelle.
 
+Teil B – Zeugnis mit Prüfungsergebnissen:
+
 Alle Angaben des Teils A sowie zusätzlich:
 
-1. zum Prüfungsteil „Unternehmensstrategie“ a)Benennung dieses Prüfungsteils und Bewertung mit Punkten sowieb)Benennung der drei Handlungsbereiche und Bewertung mit Punkten, Benennung dieses Prüfungsteils und Bewertung mit Punkten sowie Benennung der drei Handlungsbereiche und Bewertung mit Punkten,
+1. zum Prüfungsteil „Unternehmensstrategie“
+
+a) Benennung dieses Prüfungsteils und Bewertung mit Punkten sowie
+
+b) Benennung der drei Handlungsbereiche und Bewertung mit Punkten,
 
 2. zum Prüfungsteil „Unternehmensführung“ Benennung dieses Prüfungsteils und Bewertung mit Punkten,
 
-3. zum Prüfungsteil „Personalmanagement“ a)Benennung dieses Prüfungsteils und Bewertung mit Punkten sowieb)Benennung der beiden Handlungsbereiche und Bewertung mit Punkten, Benennung dieses Prüfungsteils und Bewertung mit Punkten sowie Benennung der beiden Handlungsbereiche und Bewertung mit Punkten,
+3. zum Prüfungsteil „Personalmanagement“
 
-4. zum Prüfungsteil „Innovationsmanagement“ a)Benennung dieses Prüfungsteils und Bewertung mit Punkten,b)Benennung der Projektarbeit und Bewertung mit Punkten sowiec)Benennung der Präsentation und des Fachgesprächs und zusammengefasste Bewertung mit Punkten, Benennung dieses Prüfungsteils und Bewertung mit Punkten, Benennung der Projektarbeit und Bewertung mit Punkten sowie Benennung der Präsentation und des Fachgesprächs und zusammengefasste Bewertung mit Punkten,
+a) Benennung dieses Prüfungsteils und Bewertung mit Punkten sowie
+
+b) Benennung der beiden Handlungsbereiche und Bewertung mit Punkten,
+
+4. zum Prüfungsteil „Innovationsmanagement“
+
+a) Benennung dieses Prüfungsteils und Bewertung mit Punkten,
+
+b) Benennung der Projektarbeit und Bewertung mit Punkten sowie
+
+c) Benennung der Präsentation und des Fachgesprächs und zusammengefasste Bewertung mit Punkten,
 
 5. die errechnete Gesamtpunktzahl für die gesamte Prüfung,
 

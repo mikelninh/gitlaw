@@ -23,4 +23,11 @@ Der Entwurf der nationalen Seite wurde von Yves Sampo (Monnaie de Paris), Stefan
 
 ### Schlussformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX)
+
+(Fundstelle: BGBl. I 2013, 259)
+
+| [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| --- | --- |

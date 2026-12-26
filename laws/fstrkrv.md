@@ -9,7 +9,15 @@
 
 (1) Zur Kreuzungsanlage im Sinne des § 13 Abs. 1 FStrG, die der Baulastträger der Bundesfernstraße zu unterhalten hat, gehören
 
-1. von der die Bundesfernstraße kreuzenden Straße vom Anfang ihrer Eckausrundungen an-die befestigten Fahrstreifen einschließlich Trenn-, Seiten- und Randstreifen, -die Verkehrszeichen und -einrichtungen sowie Verkehrsanlagen aller Art, insbesondere Verkehrsinseln, -die Gehwege außerhalb der Ortsdurchfahrten und die Radwege, soweit diese Wege mit der kreuzenden Straße in Zusammenhang stehen und mit dieser gleichlaufen, -die Durchlässe, Dämme, Gräben, Böschungen und Stützmauern, die befestigten Fahrstreifen einschließlich Trenn-, Seiten- und Randstreifen, die Verkehrszeichen und -einrichtungen sowie Verkehrsanlagen aller Art, insbesondere Verkehrsinseln, die Gehwege außerhalb der Ortsdurchfahrten und die Radwege, soweit diese Wege mit der kreuzenden Straße in Zusammenhang stehen und mit dieser gleichlaufen, die Durchlässe, Dämme, Gräben, Böschungen und Stützmauern,
+1. von der die Bundesfernstraße kreuzenden Straße vom Anfang ihrer Eckausrundungen an
+
+- die befestigten Fahrstreifen einschließlich Trenn-, Seiten- und Randstreifen,
+
+- die Verkehrszeichen und -einrichtungen sowie Verkehrsanlagen aller Art, insbesondere Verkehrsinseln,
+
+- die Gehwege außerhalb der Ortsdurchfahrten und die Radwege, soweit diese Wege mit der kreuzenden Straße in Zusammenhang stehen und mit dieser gleichlaufen,
+
+- die Durchlässe, Dämme, Gräben, Böschungen und Stützmauern,
 
 2. die durch die Kreuzung bedingten Lichtzeichenanlagen.
 

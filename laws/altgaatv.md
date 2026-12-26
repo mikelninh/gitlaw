@@ -1,10 +1,8 @@
-# Verordnung über die Tilgung der Anteilrechte von Inhabern mit Wohnsitz
-außerhalb der Deutschen Demokratischen Republik an der
-Altguthaben-Ablösungs-Anleihe
+# Verordnung über die Tilgung der Anteilrechte von Inhabern mit Wohnsitz außerhalb der Deutschen Demokratischen Republik an der Altguthaben-Ablösungs-Anleihe
 
 **Abkürzung:** AltgAATV
 **Ausfertigungsdatum:** 1990-06-27
-**Stand:** Neugefasst durch Bek. v. 26.8.1997 I 2214
+**Hinweis:** Neugefasst durch Bek. v. 26.8.1997 I 2214
 
 ---
 

@@ -22,9 +22,25 @@ An Bundeswehrfachschulen können folgende Abschlüsse erlangt werden:
 
 2. mittlerer Schulabschluss/Realschulabschluss,
 
-3. Fachschulreife a)in der Fachrichtung Sozialpädagogik,b)in der Fachrichtung Technik,c)in der Fachrichtung Wirtschaft,d)in weiteren Fachrichtungen, für die die bundesweite Anerkennung des Abschlusses gewährleistet ist, in der Fachrichtung Sozialpädagogik, in der Fachrichtung Technik, in der Fachrichtung Wirtschaft, in weiteren Fachrichtungen, für die die bundesweite Anerkennung des Abschlusses gewährleistet ist,
+3. Fachschulreife
 
-4. Fachhochschulreife a)in der Fachrichtung Sozialpädagogik,b)in der Fachrichtung Technik,c)in der Fachrichtung Wirtschaft,d)in weiteren Fachrichtungen, für die die bundesweite Anerkennung des Abschlusses gewährleistet ist. in der Fachrichtung Sozialpädagogik, in der Fachrichtung Technik, in der Fachrichtung Wirtschaft, in weiteren Fachrichtungen, für die die bundesweite Anerkennung des Abschlusses gewährleistet ist.
+a) in der Fachrichtung Sozialpädagogik,
+
+b) in der Fachrichtung Technik,
+
+c) in der Fachrichtung Wirtschaft,
+
+d) in weiteren Fachrichtungen, für die die bundesweite Anerkennung des Abschlusses gewährleistet ist,
+
+4. Fachhochschulreife
+
+a) in der Fachrichtung Sozialpädagogik,
+
+b) in der Fachrichtung Technik,
+
+c) in der Fachrichtung Wirtschaft,
+
+d) in weiteren Fachrichtungen, für die die bundesweite Anerkennung des Abschlusses gewährleistet ist.
 
 ### § 2 — Zugangsvoraussetzungen
 
@@ -36,9 +52,17 @@ An Bundeswehrfachschulen können folgende Abschlüsse erlangt werden:
 
 2. für den Lehrgang zur Erlangung des mittleren Schulabschlusses/Realschulabschlusses der Hauptschulabschluss oder ein als gleichwertig anerkannter Bildungsabschluss,
 
-3. für die Lehrgänge zur Erlangung der Fachschulreife a)der Hauptschulabschluss oder ein als gleichwertig anerkannter Bildungsabschluss undb)das Zeugnis über eine entsprechende abgeschlossene Berufsausbildung oder ein als gleichwertig anerkannter Abschluss einer Berufsfachschule oder der Nachweis einer hinreichenden, mindestens dreijährigen einschlägigen Berufserfahrung, der Hauptschulabschluss oder ein als gleichwertig anerkannter Bildungsabschluss und das Zeugnis über eine entsprechende abgeschlossene Berufsausbildung oder ein als gleichwertig anerkannter Abschluss einer Berufsfachschule oder der Nachweis einer hinreichenden, mindestens dreijährigen einschlägigen Berufserfahrung,
+3. für die Lehrgänge zur Erlangung der Fachschulreife
 
-4. für die Lehrgänge zur Erlangung der Fachhochschulreife a)der Realschulabschluss oder ein als gleichwertig anerkannter Bildungsabschluss undb)der Nachweis einer einschlägigen abgeschlossenen Berufsausbildung oder einer hinreichenden einschlägigen Berufserfahrung. der Realschulabschluss oder ein als gleichwertig anerkannter Bildungsabschluss und der Nachweis einer einschlägigen abgeschlossenen Berufsausbildung oder einer hinreichenden einschlägigen Berufserfahrung.
+a) der Hauptschulabschluss oder ein als gleichwertig anerkannter Bildungsabschluss und
+
+b) das Zeugnis über eine entsprechende abgeschlossene Berufsausbildung oder ein als gleichwertig anerkannter Abschluss einer Berufsfachschule oder der Nachweis einer hinreichenden, mindestens dreijährigen einschlägigen Berufserfahrung,
+
+4. für die Lehrgänge zur Erlangung der Fachhochschulreife
+
+a) der Realschulabschluss oder ein als gleichwertig anerkannter Bildungsabschluss und
+
+b) der Nachweis einer einschlägigen abgeschlossenen Berufsausbildung oder einer hinreichenden einschlägigen Berufserfahrung.
 
 (3) Die Teilnahme an einer Abschlussprüfung ist nicht zulässig, wenn der angestrebte Abschluss bereits erworben wurde.
 
@@ -65,6 +89,8 @@ An Bundeswehrfachschulen können folgende Abschlüsse erlangt werden:
 4. die Fachlehrkräfte, die in der jeweiligen Prüfungsklasse unterrichtet haben, als Fachprüferinnen und Fachprüfer und
 
 5. eine Fachlehrkraft einer Bundeswehrfachschule als Protokollführerin oder Protokollführer.
+
+Die oder der Beauftragte der obersten Schulaufsichtsbehörde des Landes kann den Vorsitz auf die Schulleiterin oder den Schulleiter übertragen.
 
 (3) Die Mitglieder des Prüfungsausschusses sind zur Verschwiegenheit verpflichtet.
 
@@ -146,7 +172,13 @@ Die Schulleitung erstellt eine Prüfungsliste mit allen zur Prüfung zugelassene
 
 3. eine 180-minütige Klausur im Fach Mathematik und
 
-4. eine 120-minütige Klausur, und zwar a)in der Fachrichtung Sozialpädagogik im Fach Pädagogik,b)in der Fachrichtung Technik im Fach Physik,c)in der Fachrichtung Wirtschaft im Fach Wirtschaftslehre mit Rechnungswesen. in der Fachrichtung Sozialpädagogik im Fach Pädagogik, in der Fachrichtung Technik im Fach Physik, in der Fachrichtung Wirtschaft im Fach Wirtschaftslehre mit Rechnungswesen.
+4. eine 120-minütige Klausur, und zwar
+
+a) in der Fachrichtung Sozialpädagogik im Fach Pädagogik,
+
+b) in der Fachrichtung Technik im Fach Physik,
+
+c) in der Fachrichtung Wirtschaft im Fach Wirtschaftslehre mit Rechnungswesen.
 
 (4) Zur schriftlichen Abschlussprüfung zur Erlangung der Fachhochschulreife gehören:
 
@@ -156,7 +188,13 @@ Die Schulleitung erstellt eine Prüfungsliste mit allen zur Prüfung zugelassene
 
 3. eine 180-minütige Klausur im Fach Mathematik und
 
-4. eine 180-minütige Klausur, und zwar a)in der Fachrichtung Sozialpädagogik im Fach Pädagogik und Psychologie,b)in der Fachrichtung Technik im Fach Physik,c)in der Fachrichtung Wirtschaft im Fach Betriebs- und Volkswirtschaftslehre. in der Fachrichtung Sozialpädagogik im Fach Pädagogik und Psychologie, in der Fachrichtung Technik im Fach Physik, in der Fachrichtung Wirtschaft im Fach Betriebs- und Volkswirtschaftslehre.
+4. eine 180-minütige Klausur, und zwar
+
+a) in der Fachrichtung Sozialpädagogik im Fach Pädagogik und Psychologie,
+
+b) in der Fachrichtung Technik im Fach Physik,
+
+c) in der Fachrichtung Wirtschaft im Fach Betriebs- und Volkswirtschaftslehre.
 
 (5) Die Bearbeitungszeiten nach den vorstehenden Absätzen umfassen Einlesezeiten.
 
@@ -242,9 +280,19 @@ Die Prüfungsaufgabe, die zulässigen Hilfsmittel, den Erwartungshorizont und da
 
 (2) In den Fächern, in denen weder eine mündliche noch eine schriftliche Abschlussprüfung durchgeführt wird, sind die Vornoten als Endnoten festzusetzen. In den übrigen Fächern ist die jeweilige Endnote das arithmetische Mittel, kaufmännisch auf eine ganze Zahl gerundet, und zwar
 
-1. in den Fächern mit schriftlicher Abschlussprüfung aus a)der Vornote undb)der in der schriftlichen Abschlussprüfung erreichten Note sowiec)der in einer mündlichen Abschlussprüfung erreichten Note, der Vornote und der in der schriftlichen Abschlussprüfung erreichten Note sowie der in einer mündlichen Abschlussprüfung erreichten Note,
+1. in den Fächern mit schriftlicher Abschlussprüfung aus
 
-2. in den Fächern ohne schriftliche, aber mit mündlicher Abschlussprüfung aus a)der Vornote undb)der in der mündlichen Abschlussprüfung erreichten Note. der Vornote und der in der mündlichen Abschlussprüfung erreichten Note.
+a) der Vornote und
+
+b) der in der schriftlichen Abschlussprüfung erreichten Note sowie
+
+c) der in einer mündlichen Abschlussprüfung erreichten Note,
+
+2. in den Fächern ohne schriftliche, aber mit mündlicher Abschlussprüfung aus
+
+a) der Vornote und
+
+b) der in der mündlichen Abschlussprüfung erreichten Note.
 
 ### § 20 — Gesamtergebnis und Bestehen der Prüfung
 

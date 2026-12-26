@@ -1,5 +1,4 @@
-# Gesetz zu dem Übereinkommen vom 26. Oktober 1979 über den physischen
-Schutz von Kernmaterial
+# Gesetz zu dem Übereinkommen vom 26. Oktober 1979 über den physischen Schutz von Kernmaterial
 
 **Abkürzung:** AtSchÜbkG
 **Ausfertigungsdatum:** 1990-04-24
@@ -16,6 +15,8 @@ Der Bundestag hat das folgende Gesetz beschlossen:
 Dem in Wien am 13. Juni 1980 von der Bundesrepublik Deutschland unterzeichneten Übereinkommen vom 26. Oktober 1979 über den physischen Schutz von Kernmaterial wird zugestimmt. Das Übereinkommen wird nachstehend mit einer amtlichen deutschen Übersetzung veröffentlicht.
 
 ### Art 2
+
+§ 311 Abs. 1 und 2 sowie § 328 Abs. 1 Nr. 1 des Strafgesetzbuches gelten mit folgender Maßgabe: Einer verwaltungsrechtlichen Pflicht im Sinne des § 311 Abs. 1 und einer Genehmigung und Untersagung im Sinne des § 328 Abs. 1 Nr. 1 stehen eine entsprechende ausländische verwaltungsrechtliche Pflicht, Genehmigung und Untersagung gleich.
 
 ### Art 3
 

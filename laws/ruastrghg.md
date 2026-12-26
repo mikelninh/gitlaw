@@ -1,5 +1,4 @@
-# Gesetz über die Zusammenarbeit mit dem Internationalen
-Strafgerichtshof für Ruanda
+# Gesetz über die Zusammenarbeit mit dem Internationalen Strafgerichtshof für Ruanda
 
 **Abkürzung:** RUAStrGHG
 **Ausfertigungsdatum:** 1998-05-04
@@ -17,7 +16,13 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 (2) Gerichtshof im Sinne dieses Gesetzes ist
 
-1. der durch Resolution 955 (1994) des Sicherheitsrats der Vereinten Nationen vom 8. November 1994 eingesetzte Internationale Strafgerichtshof a)zur Verfolgung von Personen, die für schwere Verstöße gegen das humanitäre Völkerrecht verantwortlich sind, welche zwischen dem 1. Januar 1994 und dem 31. Dezember 1994 im Hoheitsgebiet Ruandas begangen wurden, undb)zur Verfolgung von ruandischen Staatsangehörigen, die für Völkermord und andere derartige Verstöße verantwortlich sind, welche zwischen dem 1. Januar 1994 und dem 31. Dezember 1994 im Hoheitsgebiet von Nachbarstaaten Ruandas begangen wurden,einschließlich seiner Kammern, seiner Anklagebehörde und der Angehörigen des Gerichts und der Anklagebehörde, sowie zur Verfolgung von Personen, die für schwere Verstöße gegen das humanitäre Völkerrecht verantwortlich sind, welche zwischen dem 1. Januar 1994 und dem 31. Dezember 1994 im Hoheitsgebiet Ruandas begangen wurden, und zur Verfolgung von ruandischen Staatsangehörigen, die für Völkermord und andere derartige Verstöße verantwortlich sind, welche zwischen dem 1. Januar 1994 und dem 31. Dezember 1994 im Hoheitsgebiet von Nachbarstaaten Ruandas begangen wurden,
+1. der durch Resolution 955 (1994) des Sicherheitsrats der Vereinten Nationen vom 8. November 1994 eingesetzte Internationale Strafgerichtshof
+
+a) zur Verfolgung von Personen, die für schwere Verstöße gegen das humanitäre Völkerrecht verantwortlich sind, welche zwischen dem 1. Januar 1994 und dem 31. Dezember 1994 im Hoheitsgebiet Ruandas begangen wurden, und
+
+b) zur Verfolgung von ruandischen Staatsangehörigen, die für Völkermord und andere derartige Verstöße verantwortlich sind, welche zwischen dem 1. Januar 1994 und dem 31. Dezember 1994 im Hoheitsgebiet von Nachbarstaaten Ruandas begangen wurden,
+
+einschließlich seiner Kammern, seiner Anklagebehörde und der Angehörigen des Gerichts und der Anklagebehörde, sowie
 
 2. der durch Resolution 1966 (2010) des Sicherheitsrats der Vereinten Nationen vom 22. Dezember 2010 eingesetzte Internationale Residualmechanismus für die Ad-hoc-Strafgerichtshöfe, der die verbliebenen Aufgaben des in Nummer 1 bezeichneten Internationalen Strafgerichtshofs fortführt.
 

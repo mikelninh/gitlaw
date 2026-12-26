@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5
-Deutschen Mark (Leibniz-Gedenkmünze)
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5 Deutschen Mark (Leibniz-Gedenkmünze)
 
 **Abkürzung:** Münz5DMBek 1967-02
 **Ausfertigungsdatum:** 1967-02-07
@@ -26,4 +25,8 @@ Deutschen Mark (Leibniz-Gedenkmünze)
 
 ### Schlußformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Inhalt: nicht darstellbare Abbildung) Fundstelle: BGBl I 1967, 186

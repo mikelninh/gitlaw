@@ -1,6 +1,4 @@
-# Gesetz über die Zulassung von nach § 19 des Zahnheilkundegesetzes
-berechtigten Personen zur Behandlung der Versicherten in der gesetzlichen
-Krankenversicherung
+# Gesetz über die Zulassung von nach § 19 des Zahnheilkundegesetzes berechtigten Personen zur Behandlung der Versicherten in der gesetzlichen Krankenversicherung
 
 **Abkürzung:** ZHG§19ZG
 **Ausfertigungsdatum:** 1970-04-27

@@ -2,7 +2,8 @@
 
 **Abkürzung:** BArchG 2017
 **Ausfertigungsdatum:** 2017-03-10
-**Stand:** Neugefasst durch Bek. v. 6.9.2021 I 4122;
+**Stand:** geändert durch Art. 26 G v. 20.12.2022 I 2759
+**Hinweis:** Neugefasst durch Bek. v. 6.9.2021 I 4122;; Ersetzt V 224-8 v. 6.1.1988 I 62 (BArchG)
 
 ---
 
@@ -20,9 +21,17 @@ Im Sinne dieses Gesetzes ist oder sind
 
 5. Entstehung: der Zeitpunkt der letzten inhaltlichen Bearbeitung der Unterlagen eines Vorgangs;
 
-6. Kinofilme: Filmwerke, a)die für eine öffentliche Aufführung in einem Kino bestimmt sind oder auf einem national oder international bedeutsamen Festival oder bei einer national oder international bedeutsamen Preisverleihung öffentlich aufgeführt werden undb)bei denen nicht im Sinne von § 3 Absatz 4 des Gesetzes über die Deutsche Nationalbibliothek vom 22. Juni 2006 (BGBl. I S. 1338), das zuletzt durch Artikel 2 des Gesetzes vom 1. September 2017 (BGBl. I S. 3346) geändert worden ist, die Musik im Vordergrund steht; die für eine öffentliche Aufführung in einem Kino bestimmt sind oder auf einem national oder international bedeutsamen Festival oder bei einer national oder international bedeutsamen Preisverleihung öffentlich aufgeführt werden und bei denen nicht im Sinne von § 3 Absatz 4 des Gesetzes über die Deutsche Nationalbibliothek vom 22. Juni 2006 (BGBl. I S. 1338), das zuletzt durch Artikel 2 des Gesetzes vom 1. September 2017 (BGBl. I S. 3346) geändert worden ist, die Musik im Vordergrund steht;
+6. Kinofilme: Filmwerke,
 
-7. national oder international bedeutsame Festivals und Preisverleihungen: die Festivals und Preisverleihungen, einschließlich sämtlicher Festivalreihen, die genannt werden in der jeweils geltenden Fassung a)des Filmförderungsgesetzes vom 23. Dezember 2016 (BGBl. I S. 3413) undb)der zum Filmförderungsgesetz gehörenden Richtlinien; des Filmförderungsgesetzes vom 23. Dezember 2016 (BGBl. I S. 3413) und der zum Filmförderungsgesetz gehörenden Richtlinien;
+a) die für eine öffentliche Aufführung in einem Kino bestimmt sind oder auf einem national oder international bedeutsamen Festival oder bei einer national oder international bedeutsamen Preisverleihung öffentlich aufgeführt werden und
+
+b) bei denen nicht im Sinne von § 3 Absatz 4 des Gesetzes über die Deutsche Nationalbibliothek vom 22. Juni 2006 (BGBl. I S. 1338), das zuletzt durch Artikel 2 des Gesetzes vom 1. September 2017 (BGBl. I S. 3346) geändert worden ist, die Musik im Vordergrund steht;
+
+7. national oder international bedeutsame Festivals und Preisverleihungen: die Festivals und Preisverleihungen, einschließlich sämtlicher Festivalreihen, die genannt werden in der jeweils geltenden Fassung
+
+a) des Filmförderungsgesetzes vom 23. Dezember 2016 (BGBl. I S. 3413) und
+
+b) der zum Filmförderungsgesetz gehörenden Richtlinien;
 
 8. personenbezogene Informationen im Sinne dieses Gesetzes: Einzelangaben über persönliche oder sachliche Verhältnisse einer bestimmten oder bestimmbaren lebenden oder verstorbenen Person;
 
@@ -30,7 +39,17 @@ Im Sinne dieses Gesetzes ist oder sind
 
 10. Unterlagen: Aufzeichnungen jeder Art, unabhängig von der Art ihrer Speicherung;
 
-11. Unterlagen von bleibendem Wert: Unterlagen, a)denen insbesondere wegen ihrer politischen, rechtlichen, wirtschaftlichen, sozialen oder kulturellen Inhalte besondere Bedeutung zukommt aa)für die Erforschung und das Verständnis von Geschichte und Gegenwart, auch im Hinblick auf künftige Entwicklungen,bb)für die Sicherung berechtigter Interessen der Bürger und Bürgerinnen odercc)für die Gesetzgebung, vollziehende Gewalt oder Rechtsprechung, oderb)die nach einer Rechtsvorschrift oder Vereinbarung dauerhaft aufzubewahren sind; denen insbesondere wegen ihrer politischen, rechtlichen, wirtschaftlichen, sozialen oder kulturellen Inhalte besondere Bedeutung zukommt aa)für die Erforschung und das Verständnis von Geschichte und Gegenwart, auch im Hinblick auf künftige Entwicklungen,bb)für die Sicherung berechtigter Interessen der Bürger und Bürgerinnen odercc)für die Gesetzgebung, vollziehende Gewalt oder Rechtsprechung, oder für die Erforschung und das Verständnis von Geschichte und Gegenwart, auch im Hinblick auf künftige Entwicklungen, für die Sicherung berechtigter Interessen der Bürger und Bürgerinnen oder für die Gesetzgebung, vollziehende Gewalt oder Rechtsprechung, oder die nach einer Rechtsvorschrift oder Vereinbarung dauerhaft aufzubewahren sind;
+11. Unterlagen von bleibendem Wert: Unterlagen,
+
+a) denen insbesondere wegen ihrer politischen, rechtlichen, wirtschaftlichen, sozialen oder kulturellen Inhalte besondere Bedeutung zukommt
+
+aa) für die Erforschung und das Verständnis von Geschichte und Gegenwart, auch im Hinblick auf künftige Entwicklungen,
+
+bb) für die Sicherung berechtigter Interessen der Bürger und Bürgerinnen oder
+
+cc) für die Gesetzgebung, vollziehende Gewalt oder Rechtsprechung, oder
+
+b) die nach einer Rechtsvorschrift oder Vereinbarung dauerhaft aufzubewahren sind;
 
 12. Zwischenarchivgut des Bundes: Unterlagen, die das Bundesarchiv vor Ablauf der Aufbewahrungsfristen vorläufig übernommen hat und in einem Zwischenarchiv oder digitalen Zwischenarchiv verwahrt.
 
@@ -55,6 +74,8 @@ Der Bund unterhält ein Bundesarchiv als selbstständige Bundesoberbehörde, die
 5. Unterlagen der Sozialistischen Einheitspartei Deutschlands, der mit dieser Partei verbundenen Organisationen und juristischen Personen sowie der Massenorganisationen der Deutschen Demokratischen Republik und
 
 6. Unterlagen der anderen Parteien und der mit diesen Parteien verbundenen Organisationen und juristischen Personen der Deutschen Demokratischen Republik.
+
+Das Bundesarchiv stellt den bleibenden Wert der Unterlagen im Benehmen mit der anbietenden Stelle fest.
 
 (3) Das Bundesarchiv kann auch Unterlagen anderer als der in § 1 Nummer 9 genannten öffentlichen Stellen sowie Unterlagen nichtöffentlicher Einrichtungen und natürlicher Personen als Archivgut des Bundes übernehmen oder erwerben, wenn ihm diese Unterlagen angeboten werden und es den bleibenden Wert dieser Unterlagen festgestellt hat.
 
@@ -84,6 +105,8 @@ Der Bund unterhält ein Bundesarchiv als selbstständige Bundesoberbehörde, die
 
 4. Erteilung sonstiger personenbezogener Auskünfte.
 
+Zur Erfüllung seiner Aufgaben nach Satz 2 erteilt das Bundesarchiv mündliche und schriftliche Auskünfte einschließlich erforderlicher Bescheinigungen oder Stellungnahmen an betroffene Personen, Angehörige, öffentliche und nicht öffentliche Stellen.
+
 (3) Ergänzend zu Absatz 2 gelten für die Unterlagen die Zugangsvorschriften der §§ 10 bis 16 entsprechend. Soweit in Absatz 1 bezeichnete Unterlagen nicht mehr bearbeitet werden und ihnen bleibender Wert zukommt, können sie als Archivgut gewidmet werden.
 
 ### § 3b — Wahrnehmung der Aufgaben nach dem Stasi-Unterlagen-Gesetz
@@ -107,6 +130,8 @@ Das Bundesarchiv erfasst, verwahrt, verwaltet und verwendet die in ihrem Gesamtb
 1. sie die Unterlagen zur Erfüllung ihrer öffentlichen Aufgaben einschließlich der Wahrung der Sicherheit der Bundesrepublik Deutschland oder eines ihrer Länder nicht mehr benötigen und
 
 2. ihnen die weitere Aufbewahrung der Unterlagen nicht durch besondere Rechtsvorschriften gestattet ist.
+
+Vorbehaltlich des Satzes 1 sollen Unterlagen spätestens 30 Jahre nach ihrer Entstehung dem Bundesarchiv angeboten werden.
 
 (2) Zur Feststellung des bleibenden Werts ist den Mitarbeitern des Bundesarchivs im Einvernehmen mit der zuständigen öffentlichen Stelle des Bundes Einsicht in die nach Maßgabe des Absatzes 1 anzubietenden Unterlagen und die dazugehörigen Registraturhilfsmittel zu gewähren. Wird der bleibende Wert der Unterlagen festgestellt, hat die anbietende öffentliche Stelle die Unterlagen mit Ablieferungsverzeichnissen an das Bundesarchiv abzugeben. Das Bundesarchiv kann auf die Anbietung und Abgabe von Unterlagen ohne bleibenden Wert verzichten.
 
@@ -134,6 +159,8 @@ Das Bundesarchiv erfasst, verwahrt, verwaltet und verwendet die in ihrem Gesamtb
 
 2. die schutzwürdigen Belange Betroffener in gleicher Weise zu beachten wie die abgebende Stelle.
 
+Amtsträger und für den öffentlichen Dienst besonders Verpflichtete in öffentlichen Archiven unterliegen allen für die Bediensteten der abgebenden Stellen geltenden Geheimhaltungsvorschriften.
+
 (4) Unterlagen, die den Rechtsvorschriften des Bundes über die Geheimhaltung oder dem Steuergeheimnis nach § 30 der Abgabenordnung unterliegen oder Angaben über Verhältnisse eines anderen oder fremde Betriebs- oder Geschäftsgeheimnisse enthalten, dürfen dem Bundesarchiv oder, im Fall des § 7, dem zuständigen Landes- oder Kommunalarchiv auch von anderen Stellen als den öffentlichen Stellen des Bundes zur Archivierung angeboten und abgegeben werden.
 
 ### § 7 — Anbietung und Abgabe von Unterlagen an Landes- oder Kommunalarchive
@@ -159,6 +186,8 @@ Archivgut des Bundes ist unveräußerlich.
 (2) Die Nutzung kann zum Schutz öffentlicher Belange und zur Wahrung schutzwürdiger Interessen Betroffener mit Auflagen verbunden oder unter dem Vorbehalt des Widerrufs genehmigt werden.
 
 (3) Verlangen die Antragsteller eine bestimmte Art der Nutzung, so darf eine andere Art der Nutzung nur aus wichtigem Grund bestimmt werden.
+
+> (+++ § 10: Zur Anwendung vgl. § 11 Abs. 6 +++) (+++ § 10 Abs. 3: Zur Anwendung vgl. § 14 Abs. 1 +++)
 
 ### § 11 — Schutzfristen
 
@@ -192,6 +221,8 @@ Archivgut des Bundes ist unveräußerlich.
 
 (4) Ist das Archivgut des Bundes bei einer öffentlichen Stelle des Bundes entstanden, bedarf die Verkürzung oder Verlängerung der Schutzfristen nach den Absätzen 1 bis 3 der Einwilligung dieser Stelle. Die Einwilligung ist entbehrlich, soweit dies durch eine vorherige allgemeine Vereinbarung mit der abgebenden Stelle festgelegt worden ist.
 
+> (+++ § 12: Zur Anwendung vgl. § 11 Abs. 6 +++) (+++ § 12 Abs. 4: Zur Anwendung vgl. § 16 Abs. 1 +++)
+
 ### § 13 — Einschränkungs- und Versagungsgründe
 
 (1) Das Bundesarchiv hat die Nutzung nach den §§ 10 bis 12 einzuschränken oder zu versagen, wenn
@@ -201,6 +232,8 @@ Archivgut des Bundes ist unveräußerlich.
 2. Grund zu der Annahme besteht, dass der Nutzung schutzwürdige Interessen Betroffener oder ihrer Angehörigen entgegenstehen oder
 
 3. durch die Nutzung Rechtsvorschriften des Bundes über die Geheimhaltung verletzt würden.
+
+Bei der Abwägung der in Satz 1 Nummer 2 genannten Belange ist insbesondere zu berücksichtigen, ob die Informationserhebung erkennbar auf einer Menschenrechtsverletzung beruht.
 
 (2) Im Übrigen kann das Bundesarchiv die Nutzung einschränken oder versagen, wenn durch die Nutzung
 

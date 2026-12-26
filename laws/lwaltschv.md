@@ -12,6 +12,8 @@ Auf Grund des § 9 Abs. 4 des Landwirtschafts-Altschuldengesetzes vom 25. Juni 2
 
 ### § 1 — Angemessenheit der Vergütungen
 
+(1) Die Angemessenheit der nach § 2 Abs. 5 des Landwirtschafts-Altschuldengesetzes absetzbaren Vergütungen, die ein Gesellschafter einer rechtsfähigen Personengesellschaft erhält, wird nach den Absätzen 2 bis 4 bestimmt.
+
 (2) Vergütungen zugunsten eines Gesellschafters für seine Tätigkeit im Dienst der Gesellschaft gelten als angemessen, soweit sie dem tarifvertraglich festgelegten Lohn entsprechen. Vergütungen für nicht tarifvertraglich geregelte Tätigkeiten gelten als angemessen, wenn die Bruttojahresvergütung (einschließlich der Sonderzuwendungen, ohne Arbeitgeberanteile zur Sozialversicherung) 40.000 Euro nicht überschreitet. Höhere Vergütungen können als angemessen gelten, wenn die Gewinnsituation des Unternehmens dies rechtfertigt.
 
 (3) Stellt ein Gesellschafter seiner Gesellschaft ein Darlehen zur Verfügung, dürfen höchstens marktübliche Zinsen angesetzt werden.
@@ -56,10 +58,19 @@ Auf Grund des § 9 Abs. 4 des Landwirtschafts-Altschuldengesetzes vom 25. Juni 2
 
 (3) Sind mehrere Unternehmen gemeinsam Kreditnehmer im Sinne von § 1 Abs. 2 des Landwirtschafts-Altschuldengesetzes und erzielen einzelne einbezogene Unternehmen im Durchschnitt des Prognosezeitraumes Verluste, ist davon auszugehen, dass der Kreditnehmer alle Anstrengungen unternimmt, um diese Verluste zukünftig zu reduzieren. In die Ermittlung der Bemessungsgrundlage fließen daher in diesen Fällen nur 25 vom Hundert des durchschnittlichen Verlustes dieser Unternehmen ein. Betreibt das Unternehmen im Wesentlichen Vermögensverwaltung, können die durchschnittlichen Verluste dieses Unternehmens zu 50 vom Hundert berücksichtigt werden.
 
+(4) Bei der Ermittlung des Ablösebetrages sind die für die Gewinnermittlung maßgeblichen neuen Rahmenbedingungen der Agrarreform in dem Prognosezeitraum zugrunde zu legen. Ergeben sich über den Prognosezeitraum hinaus aus der Umgestaltung der Beihilfegewährung bei einzelnen Unternehmen besonders gravierende Gewinnänderungen, kann dies berücksichtigt werden. Von einer besonders gravierenden Gewinnänderung ist auszugehen, wenn im Jahr 2013 der Wert der Zahlungsansprüche des Kreditnehmers nach § 6 Abs. 1 des Betriebsprämiendurchführungsgesetzes in der Fassung der Bekanntmachung vom 26. Juli 2004 (BGBl. I S. 1869) in der jeweils geltenden Fassung im Vergleich zu dem am 15. Mai 2006 zur Verfügung stehenden Wert der Zahlungsansprüche um mehr als 75 Euro pro Hektar abweichen, mindestens jedoch um 10 000 Euro pro Kreditnehmer. In diesen Fällen kann der nach den Absätzen 2 und 3 gebildete Durchschnitt um bis zu 50 vom Hundert der nach Satz 3 ermittelten Differenz korrigiert werden, jedoch höchstens bis zu 50 vom Hundert des nach den Absätzen 2 und 3 gebildeten Durchschnitts. Die insoweit korrigierte durchschnittliche Bemessungsgrundlage kann bei der Berechnung des Ablösebetrages ab dem Geschäftsjahr, das in 2012 endet, berücksichtigt werden. Für die Berechnung nach Satz 3 werden für das Jahr 2013 die folgenden kalkulatorischen Beträge zugrunde gelegt:
+
+| Region | Kalkulatorischer Betrag für landwirtschaftliche Flächen in Euro je Hektar |
+| --- | --- |
+| Brandenburg und Berlin | 293 |
+| Mecklenburg-Vorpommern | 322 |
+| Sachsen | 349 |
+| Sachsen-Anhalt | 341 |
+| Thüringen | 345 |
+
 (5) Auf die gemäß Absatz 1 bis 4 ermittelte Bemessungsgrundlage wird der jeweils geltende Abführungssatz (für das Geschäftsjahr, das im Jahr 2005 endet: 20 vom Hundert; für Folgejahre: 55 vom Hundert) angewendet; von dem Abführungsbetrag wird ein Risikoabschlag von 15 vom Hundert vorgenommen.
 
-### § 5 — Ermittlung des Barwertes der zukünftigen Zahlungen aus der
-Veräußerung nicht betriebsnotwendigen Vermögens
+### § 5 — Ermittlung des Barwertes der zukünftigen Zahlungen aus der Veräußerung nicht betriebsnotwendigen Vermögens
 
 (1) Vermögenswerte werden zur Ermittlung des Ablösebetrages auf der Grundlage der entsprechenden Regelungen in der Rangrücktrittsvereinbarung und unter Berücksichtigung von § 4 des Landwirtschafts-Altschuldengesetzes herangezogen.
 
@@ -67,13 +78,11 @@ Veräußerung nicht betriebsnotwendigen Vermögens
 
 (3) Bei Anlagegütern, die sich bereits bei Abschluss der Rangrücktrittsvereinbarung im Eigentum des Kreditnehmers befanden, inzwischen jedoch betrieblich nicht mehr benötigt werden und bis zum Zeitpunkt der Antragstellung noch nicht veräußert wurden (Anlagegüter aus Anhang, Anlage 4.1), wird unterstellt, dass sie im Jahr 2006 zum aktuellen Verkehrswert veräußert werden und die hierauf zu leistende Zahlung gemäß Nummer 1 Abs. 5 der Rangrücktrittsvereinbarung zum 31. Dezember 2006 erfolgt.
 
-### § 6 — Berücksichtigung noch ausstehender Zahlungsverpflichtungen aus der
-Rangrücktrittsvereinbarung
+### § 6 — Berücksichtigung noch ausstehender Zahlungsverpflichtungen aus der Rangrücktrittsvereinbarung
 
 Ausstehende fällige Zahlungsverpflichtungen aus der Rangrücktrittsvereinbarung für Geschäftsjahre, die vor dem Jahr 2005 enden, werden ohne Abzinsung dem Ablösebetrag hinzugerechnet. Soweit bei Antragstellung die Abführungsverpflichtung für das Geschäftsjahr, das im Jahr 2004 endet, noch nicht feststeht, ist sie durch den Kreditnehmer zu schätzen. Soweit Stundungsvereinbarungen mit der Gläubigerbank getroffen wurden, ist der Barwert der gestundeten Zahlungen dem Ablösebetrag hinzuzurechnen.
 
-### § 7 — Ermittlung des Mindestablösebetrages nach § 7 Abs. 1 Satz 4 des
-Landwirtschafts-Altschuldengesetzes
+### § 7 — Ermittlung des Mindestablösebetrages nach § 7 Abs. 1 Satz 4 des Landwirtschafts-Altschuldengesetzes
 
 (1) Als entfallende Bankgebühren sind die vertraglich vereinbarten Verwaltungskostenpauschalen anzusetzen.
 
@@ -84,6 +93,15 @@ Landwirtschafts-Altschuldengesetzes
 (4) Zusätzlich zum Mindestablösebetrag sind die Zahlungsverpflichtungen aus § 6 zu erfüllen.
 
 ### § 8 — Barwertberechnung
+
+Der Barwert der zukünftigen Zahlungen entspricht der Summe der Barwerte der jährlichen Zahlungen für die Jahre 2005 bis einschließlich zum Jahr der vollständigen Tilgung der Altschulden. Dabei wird unterstellt, dass die jährlichen Zahlungen auf die Rangrücktrittsvereinbarung am Ende des Kalenderjahres erfolgen, in dem das abzurechnende Geschäftsjahr endet. Der Barwert der einzelnen jährlichen Zahlung wird nach folgender Formel berechnet:
+
+|  |  | [Abbildung: siehe amtliche Fassung] |  |
+| --- | --- | --- | --- |
+| BWL | = | Barwert der Zahlung im Kalenderjahr L |  |
+| BL | = | Zahlung im Kalenderjahr L |  |
+| Z | = | EU-Referenzzinssatz in vom Hundert gemäß § 7 Abs. 2 des Landwirtschafts-Altschuldengesetzes in Verbindung mit § 3 Abs. 2 Satz 2 und 3 dieser Verordnung |  |
+| L | = | Kalenderjahr |  |
 
 ### § 9 — Verfahrensgrundsätze zur Bestimmung des Ablösebetrages
 
@@ -103,28 +121,60 @@ Diese Verordnung tritt am 1. Dezember 2004 in Kraft.
 
 ### Anhang — (zu § 2 Abs. 1 LwAltschV - Kalenderjahr)
 
+(... nicht darstellbare Vordrucke, "Seite 1 bis 5 - Antrag auf Ablösung landwirtschaftlicher Altschulden" Fundstelle: BGBl. I 2004, 2865 - 2869)
+
 ### Anlage 1
+
+(nicht darstellbare Vordrucke, Fundstelle: BGBl. I 2004, 2870 - 2876)
+
+"Seite 1 - Übersicht über Flächenausstattung und Hauptproduktionsrichtung, Seite 2 - Gewinnermittlung für den Prognosezeitraum, Seite 3 - Ermittlung der Bemessungsgrundlage (BMG) für den Prognosezeitraum, Seite 4 - Ermittlung der BMG für den Prognosezeitraum für Kreditnehmer mit durch gesonderte Verträge in die RRV einbezogenen Unternehmen, Seite 5 - Berücksichtigung besonders gravierender Auswirkungen der Agrarreform gemäß § 4 Abs. 4 LwAltschV, Seite 6 - Ermittlung BMG gemäß § 2 Abs. 3 letzter Satz LwAltschV für das Geschäftsjahr 1.1.2005 bis 31.12.2005, Seite 7 - BMG für die Barwertermittlung"
 
 ### Anlage 2
 
+(... nicht darstellbarer Vordruck, "Investitionsübersicht gemäß § 8 Abs. 2 Nr. 3 LwAltSchG" Fundstelle: BGBl. I 2004, 2877)
+
 ### Anlage 3
+
+(... nicht darstellbarer Vordruck, "Darstellung der Finanz- und Liquiditätslage per 31.12.2004" Fundstelle: BGBl. I 2004, 2878)
 
 ### Anlage 4.1
 
+(... nicht darstellbarer Vordruck, "Betriebsnotwendige und nicht betriebsnotwendige Vermögenswerte gemäß § 8 Absatz 2 Nr. 5 LwAltschG, deren Verkehrswert im Zeitpunkt der Antragstellung 10.000 Euro überschreitet" Fundstelle: BGBl. I 2004, 2879)
+
 ### Anlage 4.2
 
+(... nicht darstellbarer Vordruck, "Veräußerte Vermögenswerte gemäß § 8 Absatz 2 Nr. 6 LwAltschG, deren Erlös im Einzelnen mehr als 10.000 Euro betragen hat" Fundstelle: BGBl. I 2004, 2880)
+
 ### Anlage 4.3
+
+(... nicht darstellbarer Vordruck, "Noch nicht veräußerte Vermögenswerte aus Anlage 2 zur RRV gemäß § 8 Abs. 2 Nr. 7 LwAltschG, sofern die Veräußerungspflicht nicht durch vertragliche Vereinbarung mit der Bank erloschen ist" Fundstelle: BGBl. I 2004, 2881)
 
 ### Anhang — (zu § 2 Abs. 1 LwAltschV - Wirtschaftsjahr)
 
+(... nicht darstellbare Vordrucke, "Seite 1 bis 5 - Antrag auf Ablösung landwirtschaftlicher Altschulden" Fundstelle: BGBl. I 2004, 2882 - 2886)
+
 ### Anlage 1
+
+(... nicht darstellbare Vordrucke, Fundstelle: BGBl. I 2004, 2887 - 2893)
+
+"Seite 1 - Übersicht über Flächenausstattung und Hauptproduktionsrichtung, Seite 2 - Gewinnermittlung für den Prognosezeitraum, Seite 3 - Ermittlung der Bemessungsgrundlage (BMG) für den Prognosezeitraum, Seite 4 - Ermittlung der BMG für den Prognosezeitraum für Kreditnehmer mit durch gesonderte Verträge in die RRV einbezogenen Unternehmen, Seite 5 - Berücksichtigung besonders gravierender Auswirkungen der Agrarreform gemäß § 4 Abs. 4 LwAltschV, Seite 6 - Ermittlung BMG gemäß § 2 Abs. 3 letzter Satz LwAltschV für das Geschäftsjahr 1.7.2004 bis 30.6.2005, Seite 7 - BMG für die Barwertermittlung"
 
 ### Anlage 2
 
+(... nicht darstellbarer Vordruck, "Investitionsübersicht gemäß § 8 Abs. 2 Nr. 3 LwAltSchG" Fundstelle: BGBl. I 2004, 2894)
+
 ### Anlage 3
+
+(... nicht darstellbarer Vordruck, "Darstellung der Finanz- und Liquiditätslage per 31.12.2004" Fundstelle: BGBl. I 2004, 2895)
 
 ### Anlage 4.1
 
+(... nicht darstellbarer Vordruck, "Betriebsnotwendige und nicht betriebsnotwendige Vermögenswerte gemäß § 8 Absatz 2 Nr. 5 LwAltschG, deren Verkehrswert im Zeitpunkt der Antragstellung 10.000 Euro überschreitet" Fundstelle: BGBl. I 2004, 2896)
+
 ### Anlage 4.2
 
+(... nicht darstellbarer Vordruck, "Veräußerte Vermögenswerte gemäß § 8 Absatz 2 Nr. 6 LwAltschG, deren Erlös im Einzelnen mehr als 10.000 Euro betragen hat" Fundstelle: BGBl. I 2004, 2897)
+
 ### Anlage 4.3
+
+(... nicht darstellbarer Vordruck, "Noch nicht veräußerte Vermögenswerte aus Anlage 2 zur RRV gemäß § 8 Abs. 2 Nr. 7 LwAltschG, sofern die Veräußerungspflicht nicht durch vertragliche Vereinbarung mit der Bank erloschen ist" Fundstelle: BGBl. I 2004, 2898)

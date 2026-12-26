@@ -5,6 +5,7 @@ Kauffrau im Eisenbahn- und Straßenverkehr
 **Abkürzung:** VerkKfmAusbV 1999
 **Ausfertigungsdatum:** 1999-07-12
 **Stand:** V aufgeh. durch § 10 idF d. Art. 3 V v. 14.1.2026 I Nr. 15 mWv 1.8.2026
+**Status:** Seit 2026-08-01 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

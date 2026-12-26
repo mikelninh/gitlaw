@@ -1,6 +1,4 @@
-# Gesetz zu dem Übereinkommen vom 8. September 1976
-über die Ausstellung mehrsprachiger Auszüge aus
-Personenstandsbüchern
+# Gesetz zu dem Übereinkommen vom 8. September 1976 über die Ausstellung mehrsprachiger Auszüge aus Personenstandsbüchern
 
 **Abkürzung:** PersStdAuszÜbkG
 **Ausfertigungsdatum:** 1997-04-16

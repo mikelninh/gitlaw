@@ -3,6 +3,7 @@
 **Abkürzung:** StromPBG
 **Ausfertigungsdatum:** 2022-12-20
 **Stand:** Zuletzt geändert durch Art. 19 G v. 18.12.2025 I Nr. 347
+**Hinweis:** Das G ist gem. Art. 12 Abs. 1 G v. 20.12.2022 I 2512 am 24.12.2022 in Kraft getreten
 
 ---
 
@@ -14,7 +15,11 @@
 
 Zweck dieses Gesetzes ist die Entlastung der von stark steigenden Stromkosten betroffenen Letztverbraucher. Diese Entlastung soll insbesondere durch eine Abschöpfung von erzielten Überschusserlösen der Betreiber von Stromerzeugungsanlagen finanziert werden. Zu diesem Zweck regelt dieses Gesetz
 
-1. die Entlastung der Letztverbraucher a)durch Entlastungsbeträge zu ihren gestiegenen Stromkosten undb)durch einen Zuschuss an die Übertragungsnetzbetreiber zur anteiligen Finanzierung der Übertragungsnetzkosten, durch Entlastungsbeträge zu ihren gestiegenen Stromkosten und durch einen Zuschuss an die Übertragungsnetzbetreiber zur anteiligen Finanzierung der Übertragungsnetzkosten,
+1. die Entlastung der Letztverbraucher
+
+a) durch Entlastungsbeträge zu ihren gestiegenen Stromkosten und
+
+b) durch einen Zuschuss an die Übertragungsnetzbetreiber zur anteiligen Finanzierung der Übertragungsnetzkosten,
 
 2. die Abschöpfung von Überschusserlösen bei Betreibern von Stromerzeugungsanlagen,
 
@@ -32,13 +37,35 @@ Im Sinn dieses Gesetzes ist oder sind
 
 3. „Bundesgebiet“ das Staatsgebiet der Bundesrepublik Deutschland einschließlich der deutschen ausschließlichen Wirtschaftszone,
 
-4. „durchschnittliche Beschaffungskosten“ der Betrag in Cent pro Kilowattstunde, der sich für einen Letztverbraucher aus der Summe a)der Gesamtbezugskosten aller Terminkontrakte für einen Kalendermonat einschließlich langfristiger Lieferverträge undb)der Kosten aus dem kurzfristigen vortäglichen und zwischentäglichen Ausgleich für einen Kalendermonatgeteilt durch die insgesamt vom Letztverbraucher in dem betreffenden Kalendermonat über alle Netzentnahmestellen verbrauchten Kilowattstunden ergibt, wobei Kosten und Erlöse aus Regel- und Ausgleichsenergiegeschäften sowie die Strommengen aus derartigen Geschäften außer Acht zu lassen sind, der Gesamtbezugskosten aller Terminkontrakte für einen Kalendermonat einschließlich langfristiger Lieferverträge und der Kosten aus dem kurzfristigen vortäglichen und zwischentäglichen Ausgleich für einen Kalendermonat
+4. „durchschnittliche Beschaffungskosten“ der Betrag in Cent pro Kilowattstunde, der sich für einen Letztverbraucher aus der Summe
 
-5. „Entlastungssumme“ die Summe aller staatlichen Beihilfen für Mehrkosten aufgrund des außergewöhnlich starken Anstiegs der Preise für Strom, Erdgas und Wärme, die vor dem 1. Januar 2024 gewährt worden sind und auf Grundlage des Befristeten Krisenrahmens für staatliche Beihilfen zur Stützung der Wirtschaft infolge der Aggression Russlands gegen die Ukraine vom 28. Oktober 2022 (ABl. C 426 vom 9.11.2022, S. 1) von der Europäischen Kommission genehmigt worden sind oder unter die von der Europäischen Kommission genehmigte Regelung zur vorrübergehenden Gewährung geringfügiger Beihilfen im Geltungsbereich der Bundesrepublik Deutschland auf der Grundlage des Befristeten Krisenrahmens (BKR) der Europäischen Kommission für staatliche Beihilfen zur Stützung der Wirtschaft infolge der Aggression Russlands gegen die Ukraine („BKR-Bundesregelung Kleinbeihilfen 2022“) vom 22. April 2022 (BAnz AT 27.04.2022 B2) in der jeweils geltenden Fassung fallen; zu diesen Maßnahmen gehören insbesondere a)Entlastungsbeträge nach den Teilen 2 und 2a,b)Entlastungsbeträge nach dem Erdgas-Wärme-Soforthilfegesetz,c)Entlastungsbeträge nach dem Erdgas-Wärme-Preisbremsengesetz,d)Beihilfen nach der BKR-Bundesregelung Kleinbeihilfen 2022 in der jeweils geltenden Fassung,e)Billigkeitsleistungen nach der Richtlinie des Bundesministeriums für Wirtschaft und Klimaschutz über die Gewährung von Billigkeitsleistungen zur temporären Kostendämpfung des Erdgas- und Strompreisanstiegs (Energiekostendämpfungsprogramm) vom 12. Juli 2022 (BAnz AT 15.07.2022 B2) in der jeweils geltenden Fassung undf)alle weiteren Maßnahmen, die durch Bund, Länder oder Kommunen oder aufgrund einer Regelung des Bundes, eines Landes oder einer Kommune zu dem in dieser Nummer genannten Zweck gewährt worden sind, Entlastungsbeträge nach den Teilen 2 und 2a, Entlastungsbeträge nach dem Erdgas-Wärme-Soforthilfegesetz, Entlastungsbeträge nach dem Erdgas-Wärme-Preisbremsengesetz, Beihilfen nach der BKR-Bundesregelung Kleinbeihilfen 2022 in der jeweils geltenden Fassung, Billigkeitsleistungen nach der Richtlinie des Bundesministeriums für Wirtschaft und Klimaschutz über die Gewährung von Billigkeitsleistungen zur temporären Kostendämpfung des Erdgas- und Strompreisanstiegs (Energiekostendämpfungsprogramm) vom 12. Juli 2022 (BAnz AT 15.07.2022 B2) in der jeweils geltenden Fassung und alle weiteren Maßnahmen, die durch Bund, Länder oder Kommunen oder aufgrund einer Regelung des Bundes, eines Landes oder einer Kommune zu dem in dieser Nummer genannten Zweck gewährt worden sind,
+a) der Gesamtbezugskosten aller Terminkontrakte für einen Kalendermonat einschließlich langfristiger Lieferverträge und
+
+b) der Kosten aus dem kurzfristigen vortäglichen und zwischentäglichen Ausgleich für einen Kalendermonat
+
+geteilt durch die insgesamt vom Letztverbraucher in dem betreffenden Kalendermonat über alle Netzentnahmestellen verbrauchten Kilowattstunden ergibt, wobei Kosten und Erlöse aus Regel- und Ausgleichsenergiegeschäften sowie die Strommengen aus derartigen Geschäften außer Acht zu lassen sind,
+
+5. „Entlastungssumme“ die Summe aller staatlichen Beihilfen für Mehrkosten aufgrund des außergewöhnlich starken Anstiegs der Preise für Strom, Erdgas und Wärme, die vor dem 1. Januar 2024 gewährt worden sind und auf Grundlage des Befristeten Krisenrahmens für staatliche Beihilfen zur Stützung der Wirtschaft infolge der Aggression Russlands gegen die Ukraine vom 28. Oktober 2022 (ABl. C 426 vom 9.11.2022, S. 1) von der Europäischen Kommission genehmigt worden sind oder unter die von der Europäischen Kommission genehmigte Regelung zur vorrübergehenden Gewährung geringfügiger Beihilfen im Geltungsbereich der Bundesrepublik Deutschland auf der Grundlage des Befristeten Krisenrahmens (BKR) der Europäischen Kommission für staatliche Beihilfen zur Stützung der Wirtschaft infolge der Aggression Russlands gegen die Ukraine („BKR-Bundesregelung Kleinbeihilfen 2022“) vom 22. April 2022 (BAnz AT 27.04.2022 B2) in der jeweils geltenden Fassung fallen; zu diesen Maßnahmen gehören insbesondere
+
+a) Entlastungsbeträge nach den Teilen 2 und 2a,
+
+b) Entlastungsbeträge nach dem Erdgas-Wärme-Soforthilfegesetz,
+
+c) Entlastungsbeträge nach dem Erdgas-Wärme-Preisbremsengesetz,
+
+d) Beihilfen nach der BKR-Bundesregelung Kleinbeihilfen 2022 in der jeweils geltenden Fassung,
+
+e) Billigkeitsleistungen nach der Richtlinie des Bundesministeriums für Wirtschaft und Klimaschutz über die Gewährung von Billigkeitsleistungen zur temporären Kostendämpfung des Erdgas- und Strompreisanstiegs (Energiekostendämpfungsprogramm) vom 12. Juli 2022 (BAnz AT 15.07.2022 B2) in der jeweils geltenden Fassung und
+
+f) alle weiteren Maßnahmen, die durch Bund, Länder oder Kommunen oder aufgrund einer Regelung des Bundes, eines Landes oder einer Kommune zu dem in dieser Nummer genannten Zweck gewährt worden sind,
 
 6. „Elektrizitätsversorgungsunternehmen“ jede natürliche oder juristische Person, die Strom über ein Netz an Letztverbraucher liefert,
 
-7. „energieintensive Letztverbraucher“ Letztverbraucher, deren Energiebeschaffungskosten einschließlich der Beschaffungskosten für andere Energieerzeugnisse als Erdgas und Strom sich nach ihren Geschäftsberichten a)für das Kalenderjahr 2021 auf mindestens 3 Prozent des Produktionswertes oder des Umsatzes belaufen oderb)für das erste Halbjahr des Kalenderjahres 2022 auf mindestens 6 Prozent des Produktionswertes oder des Umsatzes belaufen, für das Kalenderjahr 2021 auf mindestens 3 Prozent des Produktionswertes oder des Umsatzes belaufen oder für das erste Halbjahr des Kalenderjahres 2022 auf mindestens 6 Prozent des Produktionswertes oder des Umsatzes belaufen,
+7. „energieintensive Letztverbraucher“ Letztverbraucher, deren Energiebeschaffungskosten einschließlich der Beschaffungskosten für andere Energieerzeugnisse als Erdgas und Strom sich nach ihren Geschäftsberichten
+
+a) für das Kalenderjahr 2021 auf mindestens 3 Prozent des Produktionswertes oder des Umsatzes belaufen oder
+
+b) für das erste Halbjahr des Kalenderjahres 2022 auf mindestens 6 Prozent des Produktionswertes oder des Umsatzes belaufen,
 
 8. „Erlös auf der Basis des energieträgerspezifischen Monatsmarktwerts“ der Betrag, der sich aus dem Produkt des erzeugten und eingespeisten Stroms von Stromerzeugungsanlagen in einem Kalendermonat in Kilowattstunden und dem energieträgerspezifischen Monatsmarktwert nach Anlage 1 Nummer 3.3 des Erneuerbare-Energien-Gesetzes ergibt,
 
@@ -76,7 +103,11 @@ Im Sinn dieses Gesetzes ist oder sind
 
 25. „Unternehmen“ jeder Rechtsträger, der einen nach Art und Umfang in kaufmännischer Weise eingerichteten Geschäftsbetrieb unter Beteiligung am allgemeinen wirtschaftlichen Verkehr betreibt,
 
-26. „Unternehmen, das im Fischerei- und Aquakultursektor tätig ist“, jedes Unternehmen, dessen gewerbliche oder selbstständige berufliche Tätigkeit die Erzeugung oder Verarbeitung und Vermarktung von Erzeugnissen der Fischerei oder der Aquakultur beinhaltet; dabei sind a)Erzeugnisse der Aquakultur aquatische Organismen in jeder Phase ihres Lebenszyklus, die aus Aquakulturanlagen stammen, oder davon abgeleitete Erzeugnisse gemäß Anhang I der Verordnung (EU) Nr. 1379/2013 des Europäischen Parlaments und des Rates vom 11. Dezember 2013 über die gemeinsame Marktorganisation für Erzeugnisse der Fischerei und der Aquakultur, zur Änderung der Verordnungen (EG) Nr. 1184/2006 und (EG) Nr. 1224/2009 des Rates und zur Aufhebung der Verordnung (EG) Nr. 104/2000 des Rates (ABl. L 354 vom 28.12.2013, S. 1), die zuletzt durch die Verordnung (EU) 2020/560 (ABl. L 130 vom 24.4.2020, S. 11) geändert worden ist, undb)Erzeugnisse der Fischerei aquatische Organismen, die eingesammelt oder gefangen werden, oder davon abgeleitete Erzeugnisse gemäß Anhang I der Verordnung (EU) Nr. 1379/2013, Erzeugnisse der Aquakultur aquatische Organismen in jeder Phase ihres Lebenszyklus, die aus Aquakulturanlagen stammen, oder davon abgeleitete Erzeugnisse gemäß Anhang I der Verordnung (EU) Nr. 1379/2013 des Europäischen Parlaments und des Rates vom 11. Dezember 2013 über die gemeinsame Marktorganisation für Erzeugnisse der Fischerei und der Aquakultur, zur Änderung der Verordnungen (EG) Nr. 1184/2006 und (EG) Nr. 1224/2009 des Rates und zur Aufhebung der Verordnung (EG) Nr. 104/2000 des Rates (ABl. L 354 vom 28.12.2013, S. 1), die zuletzt durch die Verordnung (EU) 2020/560 (ABl. L 130 vom 24.4.2020, S. 11) geändert worden ist, und Erzeugnisse der Fischerei aquatische Organismen, die eingesammelt oder gefangen werden, oder davon abgeleitete Erzeugnisse gemäß Anhang I der Verordnung (EU) Nr. 1379/2013,
+26. „Unternehmen, das im Fischerei- und Aquakultursektor tätig ist“, jedes Unternehmen, dessen gewerbliche oder selbstständige berufliche Tätigkeit die Erzeugung oder Verarbeitung und Vermarktung von Erzeugnissen der Fischerei oder der Aquakultur beinhaltet; dabei sind
+
+a) Erzeugnisse der Aquakultur aquatische Organismen in jeder Phase ihres Lebenszyklus, die aus Aquakulturanlagen stammen, oder davon abgeleitete Erzeugnisse gemäß Anhang I der Verordnung (EU) Nr. 1379/2013 des Europäischen Parlaments und des Rates vom 11. Dezember 2013 über die gemeinsame Marktorganisation für Erzeugnisse der Fischerei und der Aquakultur, zur Änderung der Verordnungen (EG) Nr. 1184/2006 und (EG) Nr. 1224/2009 des Rates und zur Aufhebung der Verordnung (EG) Nr. 104/2000 des Rates (ABl. L 354 vom 28.12.2013, S. 1), die zuletzt durch die Verordnung (EU) 2020/560 (ABl. L 130 vom 24.4.2020, S. 11) geändert worden ist, und
+
+b) Erzeugnisse der Fischerei aquatische Organismen, die eingesammelt oder gefangen werden, oder davon abgeleitete Erzeugnisse gemäß Anhang I der Verordnung (EU) Nr. 1379/2013,
 
 27. „Unternehmen, das in der Primärproduktion landwirtschaftlicher Erzeugnisse tätig ist“, jedes Unternehmen, dessen gewerbliche oder selbstständige berufliche Tätigkeit in der Erzeugung von in Anhang I zum Vertrag über die Arbeitsweise der Europäischen Union aufgeführten Erzeugnissen des Bodens und der Viehzucht ohne weitere Vorgänge, die die Beschaffenheit solcher Erzeugnisse verändern, besteht,
 
@@ -110,7 +141,15 @@ Im Sinn dieses Gesetzes ist oder sind
 
 1. wenn sie Unternehmen sind, für Netzentnahmestellen, die der Erzeugung, Umwandlung oder Verteilung von Energie dienen, soweit der Entlastungsbetrag des Unternehmens insgesamt über 2 Millionen Euro liegt, oder
 
-2. wenn und solange die Europäische Union gegen sie Sanktionen verhängt hat; dies bezieht sich auf a)Personen, Organisationen oder Einrichtungen, die in den Rechtsakten der Europäischen Union, mit denen diese Sanktionen verhängt wurden, ausdrücklich genannt sind,b)Unternehmen, die im Eigentum oder unter der Kontrolle von Personen, Organisationen oder Einrichtungen stehen, gegen die die Europäische Union Sanktionen verhängt hat, undc)Unternehmen, die in Wirtschaftszweigen tätig sind, gegen die die Europäische Union Sanktionen verhängt hat, soweit Beihilfen die Ziele der betreffenden Sanktionen untergraben würden. Personen, Organisationen oder Einrichtungen, die in den Rechtsakten der Europäischen Union, mit denen diese Sanktionen verhängt wurden, ausdrücklich genannt sind, Unternehmen, die im Eigentum oder unter der Kontrolle von Personen, Organisationen oder Einrichtungen stehen, gegen die die Europäische Union Sanktionen verhängt hat, und Unternehmen, die in Wirtschaftszweigen tätig sind, gegen die die Europäische Union Sanktionen verhängt hat, soweit Beihilfen die Ziele der betreffenden Sanktionen untergraben würden.
+2. wenn und solange die Europäische Union gegen sie Sanktionen verhängt hat; dies bezieht sich auf
+
+a) Personen, Organisationen oder Einrichtungen, die in den Rechtsakten der Europäischen Union, mit denen diese Sanktionen verhängt wurden, ausdrücklich genannt sind,
+
+b) Unternehmen, die im Eigentum oder unter der Kontrolle von Personen, Organisationen oder Einrichtungen stehen, gegen die die Europäische Union Sanktionen verhängt hat, und
+
+c) Unternehmen, die in Wirtschaftszweigen tätig sind, gegen die die Europäische Union Sanktionen verhängt hat, soweit Beihilfen die Ziele der betreffenden Sanktionen untergraben würden.
+
+Wenn Letztverbraucher die Voraussetzungen nach Satz 1 Nummer 1 oder Nummer 2 erfüllen, müssen sie dies ihrem Elektrizitätsversorgungsunternehmen unverzüglich vor der Inanspruchnahme eines Entlastungsbetrags mitteilen.
 
 (6) Der Anspruch des Letztverbrauchers auf den Entlastungsbetrag ist unpfändbar. Satz 1 ist nicht für Pfändungen wegen Rückforderungen von Entlastungsbeiträgen anzuwenden. Eine Saldierung durch das Elektrizitätsversorgungsunternehmen im Rahmen der jeweiligen Kostenabrechnungen mit dem Entlastungsanspruch ist zulässig.
 
@@ -126,6 +165,18 @@ Im Sinn dieses Gesetzes ist oder sind
 
 2. über 30 000 Kilowattstunden entnommen werden, 13 Cent pro Kilowattstunde vor Netzentgelten, Messstellenentgelten und staatlich veranlassten Preisbestandteilen einschließlich der Umsatzsteuer.
 
+Maßgeblich für die Einordnung nach Satz 1 Nummer 1 oder Nummer 2 ist im Fall einer Netzentnahmestelle, an der die Netzentnahme
+
+1. über standardisierte Lastprofile bilanziert wird, die jeweils aktuelle dem Elektrizitätsversorgungsunternehmen vorliegende Jahresverbrauchsprognose des Netzbetreibers nach § 13 Absatz 1 der Stromnetzzugangsverordnung,
+
+2. nicht über standardisierte Lastprofile bilanziert wird,
+
+a) die Strommenge, die der zuständige Messstellenbetreiber für das Kalenderjahr 2021 gemessen oder anderweitig festgestellt hat, oder
+
+b) die nach den Vorgaben nach Satz 3 geschätzte Strommenge, falls Messdaten nicht für den vollen Zeitraum nach Buchstabe a, aber mindestens für drei volle Kalendermonate nach dem 31. Dezember 2021 verfügbar sind.
+
+Wenn der Jahresverbrauch nach Satz 2 Nummer 2 Buchstabe b zu schätzen ist, beträgt der anzusetzende Jahresverbrauch den jeden Monat erneut auf ein volles Kalenderjahr hochzurechnenden, vom Messstellenbetreiber laufend gemessenen Verbrauch. Die laufende Hochrechnung nach Satz 3 muss mit dem Monat beginnen, für den erstmals nach dem 31. Dezember 2020 vollständige Messdaten verfügbar sind. Für die laufende Hochrechnung sind maximal zwölf zusammenhängende Kalendermonate zu verwenden. Für Netzentnahmestellen, an denen eine elektrisch angetriebene Wärmepumpe in Betrieb genommen wird, die über einen eigenen Zählpunkt mit dem Netz verbunden ist, oder eine bereits in Betrieb genommene elektrisch angetriebene Wärmepumpe über einen eigenen Zählpunkt mit dem Netz verbunden ist, ist Satz 2 Nummer 2 Buchstabe b mit der Maßgabe entsprechend anzuwenden, dass eine Schätzung nach den Vorgaben nach Satz 3 bereits dann erfolgt, wenn ein voller Kalendermonat nach dem 31. Dezember 2021 verfügbar ist. Sofern nicht Messdaten für mindestens drei volle, dem 31. Dezember 2021 folgende Kalendermonate verfügbar sind, kann für die Einordnung nach Satz 1 Nummer 1 oder Nummer 2 für die jeweilige Netzentnahmestelle die aktuellste, dem Elektrizitätsversorgungsunternehmen vorliegende Jahresverbrauchsprognose des Netzbetreibers nach § 13 Absatz 1 der Stromnetzzugangsverordnung zu Grunde gelegt werden.
+
 (3) Wird eine Netzentnahmestelle nach Absatz 2 Satz 1 Nummer 1 über einen tageszeitvariablen Tarif beliefert, der einen Schwachlast- oder Niedertarif und einen Hochtarif vorsieht, ergibt sich der für diese Netzentnahmestelle maßgebliche Referenzpreis für Netzentnahmen ab dem 1. August 2023 einschließlich Netzentgelten, Messstellenentgelten und staatlich veranlassten Preisbestandteilen einschließlich der Umsatzsteuer abweichend von Absatz 2 Satz 1 Nummer 1 aus dem gewichteten Durchschnitt von 28 Cent je Kilowattstunde, gewichtet mit der zeitlichen Gültigkeit des Schwachlast- oder Niedertarifs innerhalb einer Woche, und 40 Cent je Kilowattstunde, gewichtet mit der zeitlichen Gültigkeit des Hochtarifs innerhalb einer Woche. Elektrizitätsversorgungsunternehmen sind abweichend von § 4 Absatz 1 dieses Gesetzes dazu berechtigt, die zusätzliche Entlastung, die sich für den Zeitraum von August bis Dezember 2023 aus der Differenz der Referenzpreise nach Satz 1 und nach Absatz 2 Satz 1 Nummer 1 berechnet, bis zum 31. Dezember 2023 auch im Wege einer einmaligen Entlastung zu gewähren. Das Elektrizitätsversorgungsunternehmen hat den Letztverbraucher im Rahmen seiner Informationspflicht nach § 12 Absatz 2 Satz 2 dieses Gesetzes darüber zu informieren, sofern es die zusätzliche Entlastung nach Satz 2 im Wege einer einmaligen Entlastung im Sinne von Satz 2, und nicht über die monatliche Entlastung nach § 4 Absatz 1 dieses Gesetzes gewährt.
 
 > (+++ § 5: Zur Anwendung vgl. § 7 Abs. 2 +++)
@@ -134,11 +185,35 @@ Im Sinn dieses Gesetzes ist oder sind
 
 Der Differenzbetrag nach § 5 wird gewährt für ein Entlastungskontingent. Dieses beträgt pro Kalendermonat für
 
-1. Netzentnahmestellen, für die der Referenzpreis nach § 5 Absatz 2 Satz 1 Nummer 1 oder Absatz 3 anzuwenden ist, 80 Prozent a)im Fall von Netzentnahmestellen, die über standardisierte Lastprofile bilanziert werden, der aktuellen dem Elektrizitätsversorgungsunternehmen vorliegenden Jahresverbrauchsprognose für die Netzentnahmestelle geteilt durch zwölf oderb)im Fall von Netzentnahmestellen, die nicht über standardisierte Lastprofile beliefert werden, der Netzentnahme, aa)die der zuständige Messstellenbetreiber für das Kalenderjahr 2021 gemessen oder anderweitig festgestellt hat, geteilt durch zwölf, oderbb)die nach § 5 Absatz 2 Satz 2 Nummer 2 Buchstabe b geschätzt wurde, geteilt durch zwölf, im Fall von Netzentnahmestellen, die über standardisierte Lastprofile bilanziert werden, der aktuellen dem Elektrizitätsversorgungsunternehmen vorliegenden Jahresverbrauchsprognose für die Netzentnahmestelle geteilt durch zwölf oder im Fall von Netzentnahmestellen, die nicht über standardisierte Lastprofile beliefert werden, der Netzentnahme, aa)die der zuständige Messstellenbetreiber für das Kalenderjahr 2021 gemessen oder anderweitig festgestellt hat, geteilt durch zwölf, oderbb)die nach § 5 Absatz 2 Satz 2 Nummer 2 Buchstabe b geschätzt wurde, geteilt durch zwölf, die der zuständige Messstellenbetreiber für das Kalenderjahr 2021 gemessen oder anderweitig festgestellt hat, geteilt durch zwölf, oder die nach § 5 Absatz 2 Satz 2 Nummer 2 Buchstabe b geschätzt wurde, geteilt durch zwölf,
+1. Netzentnahmestellen, für die der Referenzpreis nach § 5 Absatz 2 Satz 1 Nummer 1 oder Absatz 3 anzuwenden ist, 80 Prozent
 
-2. Netzentnahmestellen, für die der Referenzpreis nach § 5 Absatz 2 Satz 1 Nummer 2 anzuwenden ist, 70 Prozent a)im Fall von Netzentnahmestellen, die über standardisierte Lastprofile bilanziert werden, der aktuellen dem Elektrizitätsversorgungsunternehmen vorliegenden Jahresverbrauchsprognose für die Netzentnahmestelle geteilt durch zwölf oderb)im Fall von Netzentnahmestellen, die nicht über standardisierte Lastprofile beliefert werden, der Netzentnahme, aa)die der zuständige Messstellenbetreiber für den Zeitraum zwischen dem 1. Januar und dem 31. Dezember 2021 gemessen oder anderweitig festgestellt hat, geteilt durch zwölf, oderbb)die nach § 5 Absatz 2 Satz 2 Nummer 2 Buchstabe b geschätzt wurde, geteilt durch zwölf, im Fall von Netzentnahmestellen, die über standardisierte Lastprofile bilanziert werden, der aktuellen dem Elektrizitätsversorgungsunternehmen vorliegenden Jahresverbrauchsprognose für die Netzentnahmestelle geteilt durch zwölf oder im Fall von Netzentnahmestellen, die nicht über standardisierte Lastprofile beliefert werden, der Netzentnahme, aa)die der zuständige Messstellenbetreiber für den Zeitraum zwischen dem 1. Januar und dem 31. Dezember 2021 gemessen oder anderweitig festgestellt hat, geteilt durch zwölf, oderbb)die nach § 5 Absatz 2 Satz 2 Nummer 2 Buchstabe b geschätzt wurde, geteilt durch zwölf, die der zuständige Messstellenbetreiber für den Zeitraum zwischen dem 1. Januar und dem 31. Dezember 2021 gemessen oder anderweitig festgestellt hat, geteilt durch zwölf, oder die nach § 5 Absatz 2 Satz 2 Nummer 2 Buchstabe b geschätzt wurde, geteilt durch zwölf,
+a) im Fall von Netzentnahmestellen, die über standardisierte Lastprofile bilanziert werden, der aktuellen dem Elektrizitätsversorgungsunternehmen vorliegenden Jahresverbrauchsprognose für die Netzentnahmestelle geteilt durch zwölf oder
 
-3. Netzentnahmestellen von Schienenbahnen 90 Prozent der Netzentnahme, die abzüglich der rückgespeisten Energie unmittelbar für den Fahrbetrieb im Schienenverkehr a)im Kalenderjahr 2021 von der Schienenbahn selbst verbraucht wurde geteilt durch zwölf, oderb)für das Kalenderjahr 2023 aufgrund der aktuellen dem Elektrizitätsversorgungsunternehmen vorliegenden Jahresverbrauchsprognose geteilt durch zwölf prognostiziert wurde. im Kalenderjahr 2021 von der Schienenbahn selbst verbraucht wurde geteilt durch zwölf, oder für das Kalenderjahr 2023 aufgrund der aktuellen dem Elektrizitätsversorgungsunternehmen vorliegenden Jahresverbrauchsprognose geteilt durch zwölf prognostiziert wurde.
+b) im Fall von Netzentnahmestellen, die nicht über standardisierte Lastprofile beliefert werden, der Netzentnahme,
+
+aa) die der zuständige Messstellenbetreiber für das Kalenderjahr 2021 gemessen oder anderweitig festgestellt hat, geteilt durch zwölf, oder
+
+bb) die nach § 5 Absatz 2 Satz 2 Nummer 2 Buchstabe b geschätzt wurde, geteilt durch zwölf,
+
+2. Netzentnahmestellen, für die der Referenzpreis nach § 5 Absatz 2 Satz 1 Nummer 2 anzuwenden ist, 70 Prozent
+
+a) im Fall von Netzentnahmestellen, die über standardisierte Lastprofile bilanziert werden, der aktuellen dem Elektrizitätsversorgungsunternehmen vorliegenden Jahresverbrauchsprognose für die Netzentnahmestelle geteilt durch zwölf oder
+
+b) im Fall von Netzentnahmestellen, die nicht über standardisierte Lastprofile beliefert werden, der Netzentnahme,
+
+aa) die der zuständige Messstellenbetreiber für den Zeitraum zwischen dem 1. Januar und dem 31. Dezember 2021 gemessen oder anderweitig festgestellt hat, geteilt durch zwölf, oder
+
+bb) die nach § 5 Absatz 2 Satz 2 Nummer 2 Buchstabe b geschätzt wurde, geteilt durch zwölf,
+
+3. Netzentnahmestellen von Schienenbahnen 90 Prozent der Netzentnahme, die abzüglich der rückgespeisten Energie unmittelbar für den Fahrbetrieb im Schienenverkehr
+
+a) im Kalenderjahr 2021 von der Schienenbahn selbst verbraucht wurde geteilt durch zwölf, oder
+
+b) für das Kalenderjahr 2023 aufgrund der aktuellen dem Elektrizitätsversorgungsunternehmen vorliegenden Jahresverbrauchsprognose geteilt durch zwölf prognostiziert wurde.
+
+Für Netzentnahmestellen nach Satz 2 Nummer 1 Buchstabe a, an denen während des Entlastungszeitraums eine elektrisch angetriebene Wärmepumpe oder eine Ladeeinrichtung für Elektrofahrzeuge in Betrieb genommen wird, die ohne eigenen Zählpunkt mit dem Netz verbunden ist, ist bei der Ermittlung des Entlastungskontingents eine angepasste Jahresverbrauchsprognose nach § 13 Absatz 1 der Stromnetzzugangsverordnung für den verbleibenden Entlastungszeitraum zugrunde zu legen, wenn der Betreiber der Wärmepumpe oder der Ladeeinrichtung die Verwendung dieses zusätzlichen Verbrauchsgeräts dem Betreiber des Elektrizitätsverteilernetzes nach § 19 Absatz 2 Satz 1 oder Satz 2 der Niederspannungsanschlussverordnung mitgeteilt hat. Elektrizitätsversorgungsunternehmen und Letztverbraucher können einvernehmlich eine von Satz 2 abweichende monatliche Verteilung des Jahreskontingents in den Fällen des § 5 Absatz 2 Satz 2 Nummer 2 mit Wirkung für den verbleibenden Entlastungszeitraum vereinbaren.
+
+> (+++ § 6: Zur Anwendung vgl. § 7 Abs. 2 +++) § 6 Satz 2 Nr. 1 Buchst. b DBuchst. aa Kursivdruck: Auf Grund offensichtlicher Unrichtigkeit wird die Angabe "2021gemessen" durch die Angabe "2021 gemessen" ersetzt
 
 ### § 7 — Entlastungsbetrag von sonstigen Letztverbrauchern
 
@@ -176,15 +251,51 @@ Bei einem Wechsel des eine Netzentnahmestelle beliefernden Elektrizitätsversorg
 
 (1) Wenn der Letztverbraucher ein Unternehmen ist, darf die Entlastungssumme für sämtliche Netzentnahmestellen des Letztverbrauchers und sämtliche Netzentnahmestellen von den mit dem Letztverbraucher verbundenen Unternehmen vor Abzug von Steuern und sonstigen Abgaben insgesamt nicht übersteigen:
 
-1. bei Letztverbrauchern, deren besondere Betroffenheit von den hohen Energiepreisen von der Prüfbehörde nach § 11 festgestellt wurde, a)150 Millionen Euro bei Letztverbrauchern, für die durch die Prüfbehörde zudem festgestellt wurde, dass sie energieintensiv sind und einer Branche nach Anlage 2 zuzuordnen sind,b)50 Millionen Euro bei Letztverbrauchern, für die durch die Prüfbehörde zudem festgestellt wurde, dass sie energieintensiv sind, oderc)100 Millionen Euro, 150 Millionen Euro bei Letztverbrauchern, für die durch die Prüfbehörde zudem festgestellt wurde, dass sie energieintensiv sind und einer Branche nach Anlage 2 zuzuordnen sind, 50 Millionen Euro bei Letztverbrauchern, für die durch die Prüfbehörde zudem festgestellt wurde, dass sie energieintensiv sind, oder 100 Millionen Euro,
+1. bei Letztverbrauchern, deren besondere Betroffenheit von den hohen Energiepreisen von der Prüfbehörde nach § 11 festgestellt wurde,
 
-2. bei sonstigen Letztverbrauchern, die nicht unter Nummer 1 fallen, a)4 Millionen Euro oderb)2 Millionen Euro. 4 Millionen Euro oder 2 Millionen Euro.
+a) 150 Millionen Euro bei Letztverbrauchern, für die durch die Prüfbehörde zudem festgestellt wurde, dass sie energieintensiv sind und einer Branche nach Anlage 2 zuzuordnen sind,
+
+b) 50 Millionen Euro bei Letztverbrauchern, für die durch die Prüfbehörde zudem festgestellt wurde, dass sie energieintensiv sind, oder
+
+c) 100 Millionen Euro,
+
+2. bei sonstigen Letztverbrauchern, die nicht unter Nummer 1 fallen,
+
+a) 4 Millionen Euro oder
+
+b) 2 Millionen Euro.
+
+In den Fällen des Satzes 1 Nummer 2 Buchstabe b ist anstelle des Wertes von 2 Millionen Euro anzusetzen:
+
+1. bei Unternehmen, die in der Primärproduktion landwirtschaftlicher Erzeugnisse tätig sind, der Betrag von 250 000 Euro und
+
+2. bei Unternehmen, die im Fischerei- und Aquakultursektor tätig sind, der Betrag von 300 000 Euro.
+
+Bei Letztverbrauchern, die Teil von verbundenen Unternehmen sind, muss jeder Letztverbraucher im Unternehmensverbund insgesamt die höchste einschlägige Höchstgrenze nach den Sätzen 1 und 2 anteilig einhalten, wobei bei jeweils unterschiedlichen einschlägigen Höchstgrenzen
+
+1. für sämtliche Letztverbraucher, die selbst die Kriterien einer höheren Höchstgrenze erfüllen, diese Höchstgrenze untereinander anteilig aufgeteilt wird und
+
+2. für sämtliche Letztverbraucher, für die eine niedrigere Höchstgrenze gilt, diese geringeren Höchstgrenzen von der höchsten Höchstgrenze nach Nummer 1 abgezogen werden.
 
 (2) Die Entlastungssumme
 
-1. darf nicht übersteigen: a)in den Fällen von Absatz 1 Satz 1 Nummer 1 Buchstabe a höchstens 80 Prozent der krisenbedingten Energiemehrkosten des Letztverbrauchers,b)in den Fällen von Absatz 1 Satz 1 Nummer 1 Buchstabe b höchstens 65 Prozent der krisenbedingten Energiemehrkosten des Letztverbrauchers,c)in den Fällen von Absatz 1 Satz 1 Nummer 1 Buchstabe c höchstens 40 Prozent der krisenbedingten Energiemehrkosten des Letztverbrauchers,d)in den Fällen von Absatz 1 Satz 1 Nummer 2 Buchstabe a höchstens 50 Prozent der krisenbedingten Energiemehrkosten des Letztverbrauchers unde)in den Fällen von Absatz 1 Satz 1 Nummer 2 Buchstabe b oder des Satzes 2 bis zu 100 Prozent der krisenbedingten Energiemehrkosten des Letztverbrauchers, in den Fällen von Absatz 1 Satz 1 Nummer 1 Buchstabe a höchstens 80 Prozent der krisenbedingten Energiemehrkosten des Letztverbrauchers, in den Fällen von Absatz 1 Satz 1 Nummer 1 Buchstabe b höchstens 65 Prozent der krisenbedingten Energiemehrkosten des Letztverbrauchers, in den Fällen von Absatz 1 Satz 1 Nummer 1 Buchstabe c höchstens 40 Prozent der krisenbedingten Energiemehrkosten des Letztverbrauchers, in den Fällen von Absatz 1 Satz 1 Nummer 2 Buchstabe a höchstens 50 Prozent der krisenbedingten Energiemehrkosten des Letztverbrauchers und in den Fällen von Absatz 1 Satz 1 Nummer 2 Buchstabe b oder des Satzes 2 bis zu 100 Prozent der krisenbedingten Energiemehrkosten des Letztverbrauchers,
+1. darf nicht übersteigen:
 
-2. darf in den Fällen des Absatzes 1 Satz 1 Nummer 1 nicht einen Wert übersteigen, der dazu führt, dass das EBITDA des Letztverbrauchers im Entlastungszeitraum a)mehr als 70 Prozent des EBITDA im den Kalendermonaten entsprechenden Zeitraum des Kalenderjahres 2021 beträgt oderb)den Wert null übersteigt, wenn das EBITDA im den in Kalendermonaten entsprechenden Zeitraum des Kalenderjahres 2021 negativ war. mehr als 70 Prozent des EBITDA im den Kalendermonaten entsprechenden Zeitraum des Kalenderjahres 2021 beträgt oder den Wert null übersteigt, wenn das EBITDA im den in Kalendermonaten entsprechenden Zeitraum des Kalenderjahres 2021 negativ war.
+a) in den Fällen von Absatz 1 Satz 1 Nummer 1 Buchstabe a höchstens 80 Prozent der krisenbedingten Energiemehrkosten des Letztverbrauchers,
+
+b) in den Fällen von Absatz 1 Satz 1 Nummer 1 Buchstabe b höchstens 65 Prozent der krisenbedingten Energiemehrkosten des Letztverbrauchers,
+
+c) in den Fällen von Absatz 1 Satz 1 Nummer 1 Buchstabe c höchstens 40 Prozent der krisenbedingten Energiemehrkosten des Letztverbrauchers,
+
+d) in den Fällen von Absatz 1 Satz 1 Nummer 2 Buchstabe a höchstens 50 Prozent der krisenbedingten Energiemehrkosten des Letztverbrauchers und
+
+e) in den Fällen von Absatz 1 Satz 1 Nummer 2 Buchstabe b oder des Satzes 2 bis zu 100 Prozent der krisenbedingten Energiemehrkosten des Letztverbrauchers,
+
+2. darf in den Fällen des Absatzes 1 Satz 1 Nummer 1 nicht einen Wert übersteigen, der dazu führt, dass das EBITDA des Letztverbrauchers im Entlastungszeitraum
+
+a) mehr als 70 Prozent des EBITDA im den Kalendermonaten entsprechenden Zeitraum des Kalenderjahres 2021 beträgt oder
+
+b) den Wert null übersteigt, wenn das EBITDA im den in Kalendermonaten entsprechenden Zeitraum des Kalenderjahres 2021 negativ war.
 
 (3) Wenn ein Letztverbraucher in den Fällen von Absatz 1 Satz 2 auch in anderen als den dort genannten wirtschaftlichen Sektoren tätig ist, sind die krisenbedingten Energiemehrkosten von dem Letztverbraucher für jeden Sektor getrennt zu dokumentieren und ist die jeweils einschlägige Höchstgrenze für jeden dieser Sektoren einzuhalten, wobei insgesamt die Höchstgrenze nach Absatz 1 Satz 1 Nummer 2 Buchstabe b nicht überschritten werden darf. Wenn der Letztverbraucher ausschließlich in den wirtschaftlichen Sektoren nach Absatz 1 Satz 2 tätig ist, darf der Höchstbetrag von 300 000 Euro nicht überschritten werden.
 
@@ -196,9 +307,19 @@ Bei einem Wechsel des eine Netzentnahmestelle beliefernden Elektrizitätsversorg
 
 (5) Die für die jeweilige Netzentnahmestelle pro Kalendermonat anzuwendende absolute Höchstgrenze nach Absatz 1
 
-1. beträgt 150 000 Euro, solange a)keine Mitteilung des Letztverbrauchers nach § 30 Absatz 1 Nummer 1 vorliegt undb)kein Fall des Satzes 2 vorliegt, keine Mitteilung des Letztverbrauchers nach § 30 Absatz 1 Nummer 1 vorliegt und kein Fall des Satzes 2 vorliegt,
+1. beträgt 150 000 Euro, solange
 
-2. ergibt sich aus der Mitteilung nach a)§ 30 Absatz 1 Nummer 1 oder Absatz 4 ab dem ersten Tag des auf den Eingang der Mitteilung beim Elektrizitätsversorgungsunternehmen folgenden Kalendermonats bis zur Mitteilung nach § 30 Absatz 1 Nummer 2 oderb)§ 30 Absatz 1 Nummer 2, sobald diese vorliegt. § 30 Absatz 1 Nummer 1 oder Absatz 4 ab dem ersten Tag des auf den Eingang der Mitteilung beim Elektrizitätsversorgungsunternehmen folgenden Kalendermonats bis zur Mitteilung nach § 30 Absatz 1 Nummer 2 oder § 30 Absatz 1 Nummer 2, sobald diese vorliegt.
+a) keine Mitteilung des Letztverbrauchers nach § 30 Absatz 1 Nummer 1 vorliegt und
+
+b) kein Fall des Satzes 2 vorliegt,
+
+2. ergibt sich aus der Mitteilung nach
+
+a) § 30 Absatz 1 Nummer 1 oder Absatz 4 ab dem ersten Tag des auf den Eingang der Mitteilung beim Elektrizitätsversorgungsunternehmen folgenden Kalendermonats bis zur Mitteilung nach § 30 Absatz 1 Nummer 2 oder
+
+b) § 30 Absatz 1 Nummer 2, sobald diese vorliegt.
+
+Die für die jeweilige Netzentnahmestelle pro Kalendermonat anzuwendende Höchstgrenze beträgt null, wenn ein Letztverbraucher für diese Netzentnahmestelle eine Mitteilung nach § 30 Absatz 1 Nummer 1, aber bis zum 31. Mai 2024 keine Mitteilung nach § 30 Absatz 1 Nummer 2 abgegeben hat.
 
 (6) Für Entlastungsbeträge, die über die nach Absatz 5 Satz 1 Nummer 1 und 2 Buchstabe a anzuwendende monatliche Höchstgrenze hinaus von einem Elektrizitätsversorgungsunternehmen gewährt werden, besteht kein Anspruch auf Belastungsausgleich nach § 20 oder nach § 7.
 
@@ -226,7 +347,13 @@ Für Schienenbahnen ist § 9 nicht anzuwenden. Der Entlastungsbetrag für Schien
 
 (1) Auf Antrag des Letztverbrauchers stellt die Prüfbehörde netzentnahmestellenbezogen für Strom und entnahmestellenbezogen für leitungsgebundenes Erdgas und für Wärme für sämtliche Netzentnahme- und Entnahmestellen eines Letztverbrauchers oder Kunden eines Wärmeversorgungsunternehmens (Kunde) sowie dessen verbundene Unternehmen fest:
 
-1. dass ein Letztverbraucher oder Kunde a)nach § 9 Absatz 4 dieses Gesetzes oder § 18 Absatz 4 des Erdgas-Wärme-Preisbremsengesetzes besonders betroffen von hohen Energiepreisen ist,b)nach § 2 Nummer 7 dieses Gesetzes oder § 2 Nummer 3 des Erdgas-Wärme-Preisbremsengesetzes energieintensiv ist,c)einer Branche nach Anlage 2 zuzuordnen ist, nach § 9 Absatz 4 dieses Gesetzes oder § 18 Absatz 4 des Erdgas-Wärme-Preisbremsengesetzes besonders betroffen von hohen Energiepreisen ist, nach § 2 Nummer 7 dieses Gesetzes oder § 2 Nummer 3 des Erdgas-Wärme-Preisbremsengesetzes energieintensiv ist, einer Branche nach Anlage 2 zuzuordnen ist,
+1. dass ein Letztverbraucher oder Kunde
+
+a) nach § 9 Absatz 4 dieses Gesetzes oder § 18 Absatz 4 des Erdgas-Wärme-Preisbremsengesetzes besonders betroffen von hohen Energiepreisen ist,
+
+b) nach § 2 Nummer 7 dieses Gesetzes oder § 2 Nummer 3 des Erdgas-Wärme-Preisbremsengesetzes energieintensiv ist,
+
+c) einer Branche nach Anlage 2 zuzuordnen ist,
 
 2. die für den Letztverbraucher oder Kunden und etwaige verbundene Unternehmen anzuwendende Höchstgrenze nach § 9 Absatz 1 dieses Gesetzes oder § 18 Absatz 1 des Erdgas-Wärme-Preisbremsengesetzes (absolute Höchstgrenze),
 
@@ -236,11 +363,41 @@ Für Schienenbahnen ist § 9 nicht anzuwenden. Der Entlastungsbetrag für Schien
 
 1. die besondere Betroffenheit des Letztverbrauchers oder Kunden von hohen Energiepreisen nach § 9 Absatz 4 dieses Gesetzes oder § 18 Absatz 4 des Erdgas-Wärme-Preisbremsengesetzes durch die Vorlage des EBITDA des jeweiligen Letztverbrauchers oder Kunden für das Kalenderjahr 2021 und des EBITDA für den Zeitraum nach dem 31. Januar 2022 und vor dem 1. Januar 2024 aus dem geprüften Jahresabschluss des jeweiligen Letztverbrauchers oder Kunden,
 
-2. die Energieintensität des jeweiligen Letztverbrauchers oder Kunden nach § 2 Nummer 7 dieses Gesetzes oder § 2 Nummer 3 des Erdgas-Wärme-Preisbremsengesetzes durch a)Vorlage der Energielieferverträge und der Energierechnungen für Energielieferungen im Kalenderjahr 2021 oder im ersten Halbjahr des Kalenderjahres 2022,b)Vorlage des Prüfungsvermerks eines Prüfers zu den aus dem Netz jeweils bezogenen und selbst verbrauchten sowie weitergeleiteten Energiemengen, aufgeschlüsselt nach Entnahmestelle, Energieträger und Preis,c)Vorlage des Geschäftsberichtes,d)Vorlage des geprüften Jahresabschlusses für das letzte abgeschlossene Geschäftsjahr unde)den Prüfvermerk eines Prüfers zu aa)den Energiebeschaffungskosten des Letztverbrauchers oder Kunden undbb)Angaben zu Strommengen, leitungsgebundenen Erdgasmengen und Wärmemengen und zu den durchschnittlichen Kosten nach Buchstabe a, Vorlage der Energielieferverträge und der Energierechnungen für Energielieferungen im Kalenderjahr 2021 oder im ersten Halbjahr des Kalenderjahres 2022, Vorlage des Prüfungsvermerks eines Prüfers zu den aus dem Netz jeweils bezogenen und selbst verbrauchten sowie weitergeleiteten Energiemengen, aufgeschlüsselt nach Entnahmestelle, Energieträger und Preis, Vorlage des Geschäftsberichtes, Vorlage des geprüften Jahresabschlusses für das letzte abgeschlossene Geschäftsjahr und den Prüfvermerk eines Prüfers zu aa)den Energiebeschaffungskosten des Letztverbrauchers oder Kunden undbb)Angaben zu Strommengen, leitungsgebundenen Erdgasmengen und Wärmemengen und zu den durchschnittlichen Kosten nach Buchstabe a, den Energiebeschaffungskosten des Letztverbrauchers oder Kunden und Angaben zu Strommengen, leitungsgebundenen Erdgasmengen und Wärmemengen und zu den durchschnittlichen Kosten nach Buchstabe a,
+2. die Energieintensität des jeweiligen Letztverbrauchers oder Kunden nach § 2 Nummer 7 dieses Gesetzes oder § 2 Nummer 3 des Erdgas-Wärme-Preisbremsengesetzes durch
 
-3. die Zugehörigkeit des jeweiligen Letztverbrauchers oder Kunden zu einer Branche nach Anlage 2 durch a)die Klassifizierung des Letztverbrauchers oder Kunden durch die statistischen Ämter der Länder in Anwendung der Klassifikation der Wirtschaftszweige des Statistischen Bundesamtes, Ausgabe 2008, und die Einwilligung des Unternehmens, dass sich die Prüfbehörde von den statistischen Ämtern der Länder die Klassifizierung des bei ihnen registrierten Letztverbrauchers oder Kunden und seiner Betriebsstätten übermitteln lassen kann, undb)den Prüfvermerk eines Prüfers mit Angaben zum Betriebszweck und zu der Betriebstätigkeit des Letztverbrauchers oder Kunden, die Klassifizierung des Letztverbrauchers oder Kunden durch die statistischen Ämter der Länder in Anwendung der Klassifikation der Wirtschaftszweige des Statistischen Bundesamtes, Ausgabe 2008, und die Einwilligung des Unternehmens, dass sich die Prüfbehörde von den statistischen Ämtern der Länder die Klassifizierung des bei ihnen registrierten Letztverbrauchers oder Kunden und seiner Betriebsstätten übermitteln lassen kann, und den Prüfvermerk eines Prüfers mit Angaben zum Betriebszweck und zu der Betriebstätigkeit des Letztverbrauchers oder Kunden,
+a) Vorlage der Energielieferverträge und der Energierechnungen für Energielieferungen im Kalenderjahr 2021 oder im ersten Halbjahr des Kalenderjahres 2022,
 
-4. für die auf den jeweiligen Letztverbraucher oder Kunden anzuwendende relative Höchstgrenze einschließlich der anzusetzenden entlastungsfähigen krisenbedingten Energiemehrkosten des jeweiligen Letztverbrauchers oder Kunden durch a)Vorlage der Energielieferverträge und der Energierechnungen für Energielieferungen aa)im Kalenderjahr 2021 undbb)im Zeitraum zwischen dem 1. Februar 2022 und dem 31. Dezember 2023 undb)den Prüfvermerk eines Prüfers zu aa)den Energiebeschaffungskosten des Letztverbrauchers oder Kunden undbb)Angaben zu Strommengen, leitungsgebundenen Erdgasmengen und Wärmemengen und zu den durchschnittlichen Kosten nach Buchstabe a. Vorlage der Energielieferverträge und der Energierechnungen für Energielieferungen aa)im Kalenderjahr 2021 undbb)im Zeitraum zwischen dem 1. Februar 2022 und dem 31. Dezember 2023 und im Kalenderjahr 2021 und im Zeitraum zwischen dem 1. Februar 2022 und dem 31. Dezember 2023 und den Prüfvermerk eines Prüfers zu aa)den Energiebeschaffungskosten des Letztverbrauchers oder Kunden undbb)Angaben zu Strommengen, leitungsgebundenen Erdgasmengen und Wärmemengen und zu den durchschnittlichen Kosten nach Buchstabe a. den Energiebeschaffungskosten des Letztverbrauchers oder Kunden und Angaben zu Strommengen, leitungsgebundenen Erdgasmengen und Wärmemengen und zu den durchschnittlichen Kosten nach Buchstabe a.
+b) Vorlage des Prüfungsvermerks eines Prüfers zu den aus dem Netz jeweils bezogenen und selbst verbrauchten sowie weitergeleiteten Energiemengen, aufgeschlüsselt nach Entnahmestelle, Energieträger und Preis,
+
+c) Vorlage des Geschäftsberichtes,
+
+d) Vorlage des geprüften Jahresabschlusses für das letzte abgeschlossene Geschäftsjahr und
+
+e) den Prüfvermerk eines Prüfers zu
+
+aa) den Energiebeschaffungskosten des Letztverbrauchers oder Kunden und
+
+bb) Angaben zu Strommengen, leitungsgebundenen Erdgasmengen und Wärmemengen und zu den durchschnittlichen Kosten nach Buchstabe a,
+
+3. die Zugehörigkeit des jeweiligen Letztverbrauchers oder Kunden zu einer Branche nach Anlage 2 durch
+
+a) die Klassifizierung des Letztverbrauchers oder Kunden durch die statistischen Ämter der Länder in Anwendung der Klassifikation der Wirtschaftszweige des Statistischen Bundesamtes, Ausgabe 2008, und die Einwilligung des Unternehmens, dass sich die Prüfbehörde von den statistischen Ämtern der Länder die Klassifizierung des bei ihnen registrierten Letztverbrauchers oder Kunden und seiner Betriebsstätten übermitteln lassen kann, und
+
+b) den Prüfvermerk eines Prüfers mit Angaben zum Betriebszweck und zu der Betriebstätigkeit des Letztverbrauchers oder Kunden,
+
+4. für die auf den jeweiligen Letztverbraucher oder Kunden anzuwendende relative Höchstgrenze einschließlich der anzusetzenden entlastungsfähigen krisenbedingten Energiemehrkosten des jeweiligen Letztverbrauchers oder Kunden durch
+
+a) Vorlage der Energielieferverträge und der Energierechnungen für Energielieferungen
+
+aa) im Kalenderjahr 2021 und
+
+bb) im Zeitraum zwischen dem 1. Februar 2022 und dem 31. Dezember 2023 und
+
+b) den Prüfvermerk eines Prüfers zu
+
+aa) den Energiebeschaffungskosten des Letztverbrauchers oder Kunden und
+
+bb) Angaben zu Strommengen, leitungsgebundenen Erdgasmengen und Wärmemengen und zu den durchschnittlichen Kosten nach Buchstabe a.
 
 (3) Dem Antrag ist eine Liste der Netzentnahmestellen des Letztverbrauchers für Strom und der Entnahmestellen für leitungsgebundenes Erdgas und für Wärme des Letztverbrauchers oder Kunden sowie eine Liste sämtlicher mit dem Letztverbraucher oder Kunden verbundener Unternehmen und deren Netzentnahmestellen für Strom oder Entnahmestellen für leitungsgebundenes Erdgas oder Wärme beizufügen.
 
@@ -276,15 +433,31 @@ Für Schienenbahnen ist § 9 nicht anzuwenden. Der Entlastungsbetrag für Schien
 
 (3) Dem Antrag nach Absatz 2 sind folgende Nachweise beizufügen:
 
-1. Energielieferverträge und Energierechnungen für Energielieferungen a)für das Kalenderjahr 2021 undb)für den Zeitraum zwischen dem 1. Februar 2022 und dem Ablauf des 31. Dezember 2023 und für das Kalenderjahr 2021 und für den Zeitraum zwischen dem 1. Februar 2022 und dem Ablauf des 31. Dezember 2023 und
+1. Energielieferverträge und Energierechnungen für Energielieferungen
 
-2. der Prüfvermerk eines Prüfers zu a)den Energiebeschaffungskosten der Schienenbahn undb)Angaben zu den Strommengen nach § 6 Satz 2 Nummer 3 Buchstabe a oder Buchstabe b und zu den durchschnittlichen Kosten nach Nummer 1. den Energiebeschaffungskosten der Schienenbahn und Angaben zu den Strommengen nach § 6 Satz 2 Nummer 3 Buchstabe a oder Buchstabe b und zu den durchschnittlichen Kosten nach Nummer 1.
+a) für das Kalenderjahr 2021 und
+
+b) für den Zeitraum zwischen dem 1. Februar 2022 und dem Ablauf des 31. Dezember 2023 und
+
+2. der Prüfvermerk eines Prüfers zu
+
+a) den Energiebeschaffungskosten der Schienenbahn und
+
+b) Angaben zu den Strommengen nach § 6 Satz 2 Nummer 3 Buchstabe a oder Buchstabe b und zu den durchschnittlichen Kosten nach Nummer 1.
+
+Die Prüfbehörde kann weitergehende Informationen, die zur Feststellung der jeweiligen relativen Höchstgrenze nach § 10 Satz 2 dienlich sind, bei der Schienenbahn und bei deren Elektrizitätsversorgungsunternehmen anfordern.
 
 (4) Abweichend von Absatz 3 hat eine Schienenbahn, die in den Kalenderjahren 2022 und 2023 erstmals eine Schienenverkehrsleistung im Schienenpersonenfernverkehr, Schienenpersonennahverkehr oder im Schienengüterverkehr erbracht hat, ihrem Antrag nach Absatz 2 folgende Nachweise beizufügen:
 
 1. Energielieferverträge und vorhandene Energierechnungen für das Kalenderjahr 2023
 
-2. den Prüfvermerk eines Prüfers zu a)den Energiebeschaffungskosten der Schienenbahn undb)Angaben zu den Strommengen und zu den durchschnittlichen Kosten nach Nummer 1. den Energiebeschaffungskosten der Schienenbahn und Angaben zu den Strommengen und zu den durchschnittlichen Kosten nach Nummer 1.
+2. den Prüfvermerk eines Prüfers zu
+
+a) den Energiebeschaffungskosten der Schienenbahn und
+
+b) Angaben zu den Strommengen und zu den durchschnittlichen Kosten nach Nummer 1.
+
+Absatz 3 Satz 2 ist entsprechend anzuwenden.
 
 (5) Die Prüfbehörde gibt den Bescheid nach Absatz 1 gegenüber der Schienenbahn, ihren Elektrizitätsversorgungsunternehmen und den regelzonenverantwortlichen Übertragungsnetzbetreibern bekannt.
 
@@ -302,11 +475,15 @@ Für Schienenbahnen ist § 9 nicht anzuwenden. Der Entlastungsbetrag für Schien
 
 3. eine Absenkung des Grundpreises erfolgt, sofern der Grundpreis nach Absenkung den Betrag von 60 Euro im Jahr oder von 5 Euro im Monat pro Entnahmestelle des Letztverbrauchers nicht unterschreitet.
 
+Eine Vereinbarung über den Grundpreis ist unwirksam, soweit darin ein anderer Grundpreis vereinbart wurde, als nach den Sätzen 4 und 5 vereinbart werden durfte.
+
 (2) Elektrizitätsversorgungsunternehmen müssen in ihren Rechnungen für Elektrizitätslieferungen an Letztverbraucher neben den Angaben nach den §§ 40 bis 40c des Energiewirtschaftsgesetzes netzentnahmestellebezogen zusätzlich gesondert ausweisen sowie, soweit möglich, bis zum Ablauf des 15. Februar 2023, in jedem Fall jedoch vor dem 1. März 2023, in Textform mitteilen:
 
 1. die Höhe der dem Letztverbraucher im Abrechnungszeitraum gewährten Entlastungsbeträge und
 
 2. das dem Letztverbraucher im Abrechnungszeitraum insgesamt gewährte Entlastungskontingent absolut sowie als Prozentsatz in Relation zu dem Referenzwert nach § 6, der dem Entlastungskontingent zugrunde liegt.
+
+Satz 1 ist für den nach § 5 Absatz 3 geänderten Referenzpreis mit der Maßgabe entsprechend anzuwenden, dass die Mitteilung in Textform vor dem 1. Oktober 2023 erfolgen muss. Die Berücksichtigung des Entlastungsbetrags ist keine Preisänderung im Sinn des § 41 Absatz 5 des Energiewirtschaftsgesetzes und berechtigt nicht zur Kündigung des Vertrages.
 
 (2a) Das Elektrizitätsversorgungsunternehmen und im Falle eines sonstigen Letztverbrauchers nach § 7 der regelzonenverantwortliche Übertragungsnetzbetreiber hat gegen den Letztverbraucher oder Kunden einen Anspruch auf Rückzahlung des dem Letztverbraucher oder Kunden gewährten Entlastungsbetrages, soweit dieser Betrag die im Bescheid nach § 11 oder § 11a festgestellte absolute oder relative Höchstgrenze überschreitet. Das Elektrizitätsversorgungsunternehmen hat den Anspruch nach Satz 1 bis zum Ablauf des 30. Juni 2024 geltend zu machen, es sei denn, der Anspruch ist bereits durch oder auf Grund der Rechtsverordnung nach § 48 Absatz 1 Nummer 4a auf die Prüfbehörde oder den Bund übergegangen.
 
@@ -314,7 +491,27 @@ Für Schienenbahnen ist § 9 nicht anzuwenden. Der Entlastungsbetrag für Schien
 
 1. neben den Angaben nach Absatz 2 im Fall eines Lieferantenwechsels im Kalenderjahr 2023 die dem Letztverbraucher an der betreffenden Netzentnahmestelle insgesamt gewährten Entlastungsbeträge und das insgesamt gewährte Entlastungskontingent im Kalenderjahr 2023 absolut sowie als Prozentsatz in Relation zu dem Referenzwert nach § 6, der dem Entlastungskontingent zugrunde liegt, ausweist und
 
-2. sicherstellt, dass a)das dem Letztverbraucher tatsächlich gewährte Entlastungskontingent die Höchstgrenzen des § 6 nicht überschreitet undb)bei Letztverbrauchern, die aa)bis zum 31. März 2024 keine Mitteilung nach § 30 Absatz 2 oder eine Mitteilung nach § 30 Absatz 1 Nummer 2 Buchstabe d abgegeben haben, die dem Letztverbraucher von dem Elektrizitätsversorgungsunternehmen gewährten Entlastungsbeträge in Summe den Wert von 2 Millionen Euro nicht überschreiten,bb)eine Mitteilung nach § 30 Absatz 1 Nummer 2 Buchstabe c abgegeben haben, die dem Letztverbraucher aaa)gewährte Entlastungssumme den Betrag von 4 Millionen Euro in Umsetzung des Prüfvermerks des Prüfers nicht überschreitet, undbbb)von dem Elektrizitätsversorgungsunternehmen gewährten Entlastungsbeträge die Höchstgrenze des § 9 Absatz 2 Nummer 1 Buchstabe d nicht überschreitet, odercc)eine Mitteilung nach § 30 Absatz 1 Nummer 2 Buchstabe b abgegeben haben, die dem Letztverbraucher aaa)gewährte Entlastungssumme die in dem Bescheid nach § 11 ausgewiesenen Höchstgrenzen nach § 9 Absatz 1 in Umsetzung der Vorgaben des Bescheides nicht überschreitet, undbbb)von dem Elektrizitätsversorgungsunternehmen gewährten Entlastungsbeträge die in dem Bescheid nach § 11 ausgewiesenen Höchstgrenzen nach § 9 Absatz 2 nicht überschreiten;c)bei einer Schienenbahn, die eine Mitteilung nach § 30a Absatz 2 abgegeben hat, die ihr gewährten Entlastungsbeträge die in dem Bescheid nach § 11a ausgewiesene Höchstgrenze nach § 10 Satz 2 nicht überschreiten. das dem Letztverbraucher tatsächlich gewährte Entlastungskontingent die Höchstgrenzen des § 6 nicht überschreitet und bei Letztverbrauchern, die aa)bis zum 31. März 2024 keine Mitteilung nach § 30 Absatz 2 oder eine Mitteilung nach § 30 Absatz 1 Nummer 2 Buchstabe d abgegeben haben, die dem Letztverbraucher von dem Elektrizitätsversorgungsunternehmen gewährten Entlastungsbeträge in Summe den Wert von 2 Millionen Euro nicht überschreiten,bb)eine Mitteilung nach § 30 Absatz 1 Nummer 2 Buchstabe c abgegeben haben, die dem Letztverbraucher aaa)gewährte Entlastungssumme den Betrag von 4 Millionen Euro in Umsetzung des Prüfvermerks des Prüfers nicht überschreitet, undbbb)von dem Elektrizitätsversorgungsunternehmen gewährten Entlastungsbeträge die Höchstgrenze des § 9 Absatz 2 Nummer 1 Buchstabe d nicht überschreitet, odercc)eine Mitteilung nach § 30 Absatz 1 Nummer 2 Buchstabe b abgegeben haben, die dem Letztverbraucher aaa)gewährte Entlastungssumme die in dem Bescheid nach § 11 ausgewiesenen Höchstgrenzen nach § 9 Absatz 1 in Umsetzung der Vorgaben des Bescheides nicht überschreitet, undbbb)von dem Elektrizitätsversorgungsunternehmen gewährten Entlastungsbeträge die in dem Bescheid nach § 11 ausgewiesenen Höchstgrenzen nach § 9 Absatz 2 nicht überschreiten; bis zum 31. März 2024 keine Mitteilung nach § 30 Absatz 2 oder eine Mitteilung nach § 30 Absatz 1 Nummer 2 Buchstabe d abgegeben haben, die dem Letztverbraucher von dem Elektrizitätsversorgungsunternehmen gewährten Entlastungsbeträge in Summe den Wert von 2 Millionen Euro nicht überschreiten, eine Mitteilung nach § 30 Absatz 1 Nummer 2 Buchstabe c abgegeben haben, die dem Letztverbraucher aaa)gewährte Entlastungssumme den Betrag von 4 Millionen Euro in Umsetzung des Prüfvermerks des Prüfers nicht überschreitet, undbbb)von dem Elektrizitätsversorgungsunternehmen gewährten Entlastungsbeträge die Höchstgrenze des § 9 Absatz 2 Nummer 1 Buchstabe d nicht überschreitet, oder gewährte Entlastungssumme den Betrag von 4 Millionen Euro in Umsetzung des Prüfvermerks des Prüfers nicht überschreitet, und von dem Elektrizitätsversorgungsunternehmen gewährten Entlastungsbeträge die Höchstgrenze des § 9 Absatz 2 Nummer 1 Buchstabe d nicht überschreitet, oder eine Mitteilung nach § 30 Absatz 1 Nummer 2 Buchstabe b abgegeben haben, die dem Letztverbraucher aaa)gewährte Entlastungssumme die in dem Bescheid nach § 11 ausgewiesenen Höchstgrenzen nach § 9 Absatz 1 in Umsetzung der Vorgaben des Bescheides nicht überschreitet, undbbb)von dem Elektrizitätsversorgungsunternehmen gewährten Entlastungsbeträge die in dem Bescheid nach § 11 ausgewiesenen Höchstgrenzen nach § 9 Absatz 2 nicht überschreiten; gewährte Entlastungssumme die in dem Bescheid nach § 11 ausgewiesenen Höchstgrenzen nach § 9 Absatz 1 in Umsetzung der Vorgaben des Bescheides nicht überschreitet, und von dem Elektrizitätsversorgungsunternehmen gewährten Entlastungsbeträge die in dem Bescheid nach § 11 ausgewiesenen Höchstgrenzen nach § 9 Absatz 2 nicht überschreiten; bei einer Schienenbahn, die eine Mitteilung nach § 30a Absatz 2 abgegeben hat, die ihr gewährten Entlastungsbeträge die in dem Bescheid nach § 11a ausgewiesene Höchstgrenze nach § 10 Satz 2 nicht überschreiten.
+2. sicherstellt, dass
+
+a) das dem Letztverbraucher tatsächlich gewährte Entlastungskontingent die Höchstgrenzen des § 6 nicht überschreitet und
+
+b) bei Letztverbrauchern, die
+
+aa) bis zum 31. März 2024 keine Mitteilung nach § 30 Absatz 2 oder eine Mitteilung nach § 30 Absatz 1 Nummer 2 Buchstabe d abgegeben haben, die dem Letztverbraucher von dem Elektrizitätsversorgungsunternehmen gewährten Entlastungsbeträge in Summe den Wert von 2 Millionen Euro nicht überschreiten,
+
+bb) eine Mitteilung nach § 30 Absatz 1 Nummer 2 Buchstabe c abgegeben haben, die dem Letztverbraucher
+
+aaa) gewährte Entlastungssumme den Betrag von 4 Millionen Euro in Umsetzung des Prüfvermerks des Prüfers nicht überschreitet, und
+
+bbb) von dem Elektrizitätsversorgungsunternehmen gewährten Entlastungsbeträge die Höchstgrenze des § 9 Absatz 2 Nummer 1 Buchstabe d nicht überschreitet, oder
+
+cc) eine Mitteilung nach § 30 Absatz 1 Nummer 2 Buchstabe b abgegeben haben, die dem Letztverbraucher
+
+aaa) gewährte Entlastungssumme die in dem Bescheid nach § 11 ausgewiesenen Höchstgrenzen nach § 9 Absatz 1 in Umsetzung der Vorgaben des Bescheides nicht überschreitet, und
+
+bbb) von dem Elektrizitätsversorgungsunternehmen gewährten Entlastungsbeträge die in dem Bescheid nach § 11 ausgewiesenen Höchstgrenzen nach § 9 Absatz 2 nicht überschreiten;
+
+c) bei einer Schienenbahn, die eine Mitteilung nach § 30a Absatz 2 abgegeben hat, die ihr gewährten Entlastungsbeträge die in dem Bescheid nach § 11a ausgewiesene Höchstgrenze nach § 10 Satz 2 nicht überschreiten.
 
 (4) Elektrizitätsversorgungsunternehmen müssen an einer Netzentnahmestelle gewährte Entlastungsbeträge unverzüglich und vollständig bis spätestens zum Ablauf des 30. Juni 2024 zurückfordern, wenn der Letztverbraucher für diese Netzentnahmestelle eine Mitteilung nach § 30 Absatz 1 Nummer 1 abgegeben hat, aber bis zum Ablauf des 31. Mai 2024 keine Mitteilung nach § 30 Absatz 1 Nummer 2 abgegeben hat. Gleiches ist anzuwenden, wenn eine Schienenbahn als Letztverbraucher für deren Netzentnahmestelle eine Mitteilung nach § 30a Absatz 1 abgegeben hat, aber bis zum Ablauf des 31. Mai 2024 keine Mitteilung nach § 30a Absatz 2 abgegeben hat.
 
@@ -331,6 +528,8 @@ Für Schienenbahnen ist § 9 nicht anzuwenden. Der Entlastungsbetrag für Schien
 1. die Vorauszahlungen des Mieters für Betriebskosten aufgrund der steigenden Kosten für Strom seit dem 1. Januar 2022 erhöht wurden oder
 
 2. seit dem 1. Januar 2022 Betriebskostenvorauszahlungen für Strom erstmalig vereinbart wurden,
+
+passt der Vermieter nach dem Zugang der Informationen nach § 12 Absatz 2 unverzüglich die Betriebskostenvorauszahlungen auf eine angemessene Höhe an. Die Anpassung kann entfallen, wenn die Betriebskostenvorauszahlungen lediglich um einen Betrag von weniger als 10 Prozent der bisher vereinbarten Betriebskostenvorauszahlungen anzupassen wären. Nimmt der Vermieter bis zum 1. April 2023 die jährliche Abrechnung der Betriebskosten für die vergangene Abrechnungsperiode vor, so kann die Anpassung in unmittelbarem Zusammenhang mit dieser Abrechnung erfolgen. Absatz 2 ist nicht anzuwenden, wenn der Vermieter nach § 26 Absatz 2 des Erdgas-Wärme-Preisbremsengesetzes zu einer Anpassung der Betriebskostenvorauszahlungen verpflichtet ist.
 
 (3) Der Vermieter unterrichtet den Mieter unverzüglich nach Zugang der Informationen nach § 12 Absatz 2 in Textform über Ursprung, Höhe und Laufzeit der Entlastung sowie über deren Berücksichtigung in der Betriebskostenabrechnung. Ist der Vermieter zur Anpassung der Betriebskostenvorauszahlung nach Absatz 2 verpflichtet, unterrichtet er den Mieter auch über den neuen Vorauszahlungsbetrag. Satz 1 ist nicht anzuwenden, wenn das Gebäude nicht mit Wärme aus Strom versorgt wird und der Vermieter zugleich nach § 26 Absatz 3 Satz 1 des Erdgas-Wärme-Preisbremsengesetzes zur Unterrichtung des Mieters verpflichtet ist.
 
@@ -354,7 +553,11 @@ Für Schienenbahnen ist § 9 nicht anzuwenden. Der Entlastungsbetrag für Schien
 
 (1) Ein Letztverbraucher, der über eine Netzentnahmestelle, an der die Netzentnahme nicht über ein standardisiertes Lastprofil bilanziert wird, mit Strom beliefert wird, kann bei der Prüfbehörde einen Antrag auf Gewährung eines zusätzlichen Entlastungsbetrags stellen, wenn
 
-1. er nachweist, dass er für einen Zeitraum im Kalenderjahr 2021 a)Corona-Überbrückungshilfen für kleine und mittelständische Unternehmen, Soloselbständige und Angehörige der Freien Berufe, die in Folge der Corona-Krise erhebliche Umsatzausfälle erlitten haben, oder Mittel aus dem Fonds „Aufbauhilfe 2021“ durch ein Land erhalten hat, oder,b)Versicherungsleistungen erhalten hat, die einem Erhalt von Mitteln aus dem Fonds „Aufbauhilfe 2021“ nach Buchstabe a entgegenstehen, Corona-Überbrückungshilfen für kleine und mittelständische Unternehmen, Soloselbständige und Angehörige der Freien Berufe, die in Folge der Corona-Krise erhebliche Umsatzausfälle erlitten haben, oder Mittel aus dem Fonds „Aufbauhilfe 2021“ durch ein Land erhalten hat, oder, Versicherungsleistungen erhalten hat, die einem Erhalt von Mitteln aus dem Fonds „Aufbauhilfe 2021“ nach Buchstabe a entgegenstehen,
+1. er nachweist, dass er für einen Zeitraum im Kalenderjahr 2021
+
+a) Corona-Überbrückungshilfen für kleine und mittelständische Unternehmen, Soloselbständige und Angehörige der Freien Berufe, die in Folge der Corona-Krise erhebliche Umsatzausfälle erlitten haben, oder Mittel aus dem Fonds „Aufbauhilfe 2021“ durch ein Land erhalten hat, oder,
+
+b) Versicherungsleistungen erhalten hat, die einem Erhalt von Mitteln aus dem Fonds „Aufbauhilfe 2021“ nach Buchstabe a entgegenstehen,
 
 2. er nachweist, dass die Strommenge, die durch den zuständigen Messstellenbetreiber an seinen Netzentnahmestellen für den Zeitraum des Kalenderjahres 2021 gemessen wurde, um jeweils mindestens 40 Prozent niedriger war, als die Strommenge, die für den Zeitraum des Kalenderjahres 2019 gemessen wurde,
 
@@ -363,6 +566,8 @@ Für Schienenbahnen ist § 9 nicht anzuwenden. Der Entlastungsbetrag für Schien
 4. sein zusätzlicher Entlastungsbetrag nach Absatz 2 den Betrag von 1 000 Euro überschreitet und
 
 5. im Rahmen der Gewährung des zusätzlichen Entlastungsbetrages die Vorgaben der Regelung zur vorübergehenden Gewährung geringfügiger Beihilfen im Geltungsbereich der Bundesrepublik Deutschland auf der Grundlage des Befristeten Krisenrahmens der Europäischen Kommission für staatliche Beihilfen zur Stützung der Wirtschaft infolge der Aggression Russlands gegen die Ukraine vom 23. November 2022 (BAnz AT 06.12.2022 B1) in der zum Zeitpunkt der Antragsstellung jeweils gültigen Fassung eingehalten werden.
+
+Der Nachweis der Voraussetzungen nach Satz 1 Nummer 1 hat bei Antragstellung durch Vorlage eines bestandskräftigen Bescheides der zuständigen Landesbehörde bei der Prüfbehörde zu erfolgen. Soweit der Bescheid noch nicht in Bestandskraft erwachsen ist, genügt die Vorlage des Bescheides.
 
 (2) Der zusätzliche Entlastungsbetrag nach Absatz 1 ergibt sich als Produkt aus der originären Entlastungssumme nach Satz 2, der Höhe des Ausgleichfaktors nach Satz 3 und dem Anpassungsfaktor nach Satz 4. Die originäre Entlastungssumme ist die Summe der dem Letztverbraucher bis zum Ablauf des 31. August 2023 durch den Lieferanten an allen seinen Netzentnahmestellen nach diesem Gesetz gewährten Entlastungsbeträge. Der Ausgleichfaktor beträgt 1,5. Der Anpassungsfaktor entspricht der Differenz, die sich rechnerisch ergibt, wenn die an allen Netzentnahmestellen des Letztverbrauchers gemessene Strommenge im Kalenderjahr 2019 durch die an allen Netzentnahmestellen gemessene Strommenge im Kalenderjahr 2021 dividiert wird und sodann von dem sich hieraus ergebenden Quotienten der Wert 1 abgezogen wird.
 
@@ -384,7 +589,11 @@ Für Schienenbahnen ist § 9 nicht anzuwenden. Der Entlastungsbetrag für Schien
 
 7. die Erklärung, dass die Höchstgrenze nach § 9 Absatz 1 Satz 1 Nummer 2 Buchstabe b auch unter Berücksichtigung der zusätzlichen Entlastungssumme voraussichtlich nicht überschritten wird; an die Stelle der Höchstgrenze nach § 9 Absatz 1 Satz 1 Nummer 2 Buchstabe b tritt die Höchstgrenze nach § 9 Absatz 1 Satz 2 Nummer 1, sofern das Unternehmen in der Primärproduktion landwirtschaftlicher Erzeugnisse tätig ist, sowie die Höchstgrenze nach § 9 Absatz 1 Satz 2 Nummer 2, sofern das Unternehmen im Fischerei- oder Aquakultursektor tätig ist,
 
-8. eine Liste aller mit dem Antragsteller verbundenen Unternehmen sowie deren Netzentnahmestellen, aufgeschlüsselt nach a)dem die jeweilige Netzentnahmestelle beliefernden Elektrizitätsversorgungsunternehmen undb)dem an der jeweiligen Netzentnahmestelle nach diesem Gesetz bis zum Ablauf des 31. August 2023 erhaltenen Entlastungsbetrag, und dem die jeweilige Netzentnahmestelle beliefernden Elektrizitätsversorgungsunternehmen und dem an der jeweiligen Netzentnahmestelle nach diesem Gesetz bis zum Ablauf des 31. August 2023 erhaltenen Entlastungsbetrag, und
+8. eine Liste aller mit dem Antragsteller verbundenen Unternehmen sowie deren Netzentnahmestellen, aufgeschlüsselt nach
+
+a) dem die jeweilige Netzentnahmestelle beliefernden Elektrizitätsversorgungsunternehmen und
+
+b) dem an der jeweiligen Netzentnahmestelle nach diesem Gesetz bis zum Ablauf des 31. August 2023 erhaltenen Entlastungsbetrag, und
 
 9. die sonstigen von der Unternehmensgruppe des Antragstellers erhaltenen Geldbeträge bis zum Ablauf des 31. August 2023 aus Entlastungsmaßnahmen im Sinne des § 2 Nummer 5 und deren Summen.
 
@@ -412,7 +621,15 @@ Für Schienenbahnen ist § 9 nicht anzuwenden. Der Entlastungsbetrag für Schien
 
 1. Strom aus Stromerzeugungsanlagen, wenn sie in einem Kalendermonat Strom ausschließlich oder ganz überwiegend auf der Basis von leichtem Heizöl, Flüssiggas, Erdgas, Biomethan, Steinkohle, Gichtgas, Hochofengas, Kokereigas oder Sondergasen aus Produktionsprozessen der Chemieindustrie und der Rußindustrie erzeugen,
 
-2. Strom aus a)Biogasanlagen mit einer Bemessungsleistung von bis zu 1 Megawatt im Jahr 2021, wobei zur Bestimmung der Bemessungsleistung § 3 Nummer 6 des Erneuerbare-Energien-Gesetzes oder die entsprechende Bestimmung des Erneuerbare-Energien-Gesetzes in der für die Biogasanlage maßgeblichen Fassung anzuwenden sind; für Biogasanlagen, für die für das Jahr 2021 keine Bemessungsleistung bestimmt werden kann, wird auf die Bemessungsleistung im Jahr 2022 abgestellt; für Biogasanlagen, für die für die Jahre 2021 und 2022 keine Bemessungsleistung bestimmt werden kann, wird auf die Bemessungsleistung für das Jahr 2023 abgestellt,b)sonstigen Erneuerbare-Energien-Anlagen mit einer installierten Leistung von bis zu 1 Megawatt, wobei zur Bestimmung der installierten Leistung § 3 Nummer 31 des Erneuerbare-Energien-Gesetzes und zur Bestimmung der Größe der Stromerzeugungsanlage § 24 Absatz 1 des Erneuerbare-Energien-Gesetzes oder die entsprechende Bestimmung des Erneuerbare-Energien-Gesetzes in der für die Stromerzeugungsanlage maßgeblichen Fassung entsprechend anzuwenden sind,c)Kraft-Wärme-Kopplungsanlagen mit einer elektrischen Leistung von bis zu 1 Megawatt, wobei zur Bestimmung der elektrischen Leistung § 2 Nummer 7 des Kraft-Wärme-Kopplungsgesetzes und zur Bestimmung der Größe der Stromerzeugungsanlage § 2 Nummer 14 des Kraft-Wärme-Kopplungsgesetzes entsprechend anzuwenden sind, oderd)sonstigen Stromerzeugungsanlagen mit einer elektrischen Nennleistung von bis zu 1 Megawatt, Biogasanlagen mit einer Bemessungsleistung von bis zu 1 Megawatt im Jahr 2021, wobei zur Bestimmung der Bemessungsleistung § 3 Nummer 6 des Erneuerbare-Energien-Gesetzes oder die entsprechende Bestimmung des Erneuerbare-Energien-Gesetzes in der für die Biogasanlage maßgeblichen Fassung anzuwenden sind; für Biogasanlagen, für die für das Jahr 2021 keine Bemessungsleistung bestimmt werden kann, wird auf die Bemessungsleistung im Jahr 2022 abgestellt; für Biogasanlagen, für die für die Jahre 2021 und 2022 keine Bemessungsleistung bestimmt werden kann, wird auf die Bemessungsleistung für das Jahr 2023 abgestellt, sonstigen Erneuerbare-Energien-Anlagen mit einer installierten Leistung von bis zu 1 Megawatt, wobei zur Bestimmung der installierten Leistung § 3 Nummer 31 des Erneuerbare-Energien-Gesetzes und zur Bestimmung der Größe der Stromerzeugungsanlage § 24 Absatz 1 des Erneuerbare-Energien-Gesetzes oder die entsprechende Bestimmung des Erneuerbare-Energien-Gesetzes in der für die Stromerzeugungsanlage maßgeblichen Fassung entsprechend anzuwenden sind, Kraft-Wärme-Kopplungsanlagen mit einer elektrischen Leistung von bis zu 1 Megawatt, wobei zur Bestimmung der elektrischen Leistung § 2 Nummer 7 des Kraft-Wärme-Kopplungsgesetzes und zur Bestimmung der Größe der Stromerzeugungsanlage § 2 Nummer 14 des Kraft-Wärme-Kopplungsgesetzes entsprechend anzuwenden sind, oder sonstigen Stromerzeugungsanlagen mit einer elektrischen Nennleistung von bis zu 1 Megawatt,
+2. Strom aus
+
+a) Biogasanlagen mit einer Bemessungsleistung von bis zu 1 Megawatt im Jahr 2021, wobei zur Bestimmung der Bemessungsleistung § 3 Nummer 6 des Erneuerbare-Energien-Gesetzes oder die entsprechende Bestimmung des Erneuerbare-Energien-Gesetzes in der für die Biogasanlage maßgeblichen Fassung anzuwenden sind; für Biogasanlagen, für die für das Jahr 2021 keine Bemessungsleistung bestimmt werden kann, wird auf die Bemessungsleistung im Jahr 2022 abgestellt; für Biogasanlagen, für die für die Jahre 2021 und 2022 keine Bemessungsleistung bestimmt werden kann, wird auf die Bemessungsleistung für das Jahr 2023 abgestellt,
+
+b) sonstigen Erneuerbare-Energien-Anlagen mit einer installierten Leistung von bis zu 1 Megawatt, wobei zur Bestimmung der installierten Leistung § 3 Nummer 31 des Erneuerbare-Energien-Gesetzes und zur Bestimmung der Größe der Stromerzeugungsanlage § 24 Absatz 1 des Erneuerbare-Energien-Gesetzes oder die entsprechende Bestimmung des Erneuerbare-Energien-Gesetzes in der für die Stromerzeugungsanlage maßgeblichen Fassung entsprechend anzuwenden sind,
+
+c) Kraft-Wärme-Kopplungsanlagen mit einer elektrischen Leistung von bis zu 1 Megawatt, wobei zur Bestimmung der elektrischen Leistung § 2 Nummer 7 des Kraft-Wärme-Kopplungsgesetzes und zur Bestimmung der Größe der Stromerzeugungsanlage § 2 Nummer 14 des Kraft-Wärme-Kopplungsgesetzes entsprechend anzuwenden sind, oder
+
+d) sonstigen Stromerzeugungsanlagen mit einer elektrischen Nennleistung von bis zu 1 Megawatt,
 
 3. Strom im Sinn von Nummer 1 oder Nummer 2, der vor der Netzeinspeisung zwischengespeichert worden ist,
 
@@ -452,13 +669,27 @@ Für Schienenbahnen ist § 9 nicht anzuwenden. Der Entlastungsbetrag für Schien
 
 1. bei Erneuerbare-Energien-Anlagen, soweit ihr Strom in der Veräußerungsform der Marktprämie direkt vermarktet wird, das Produkt aus der erzeugten und eingespeisten Strommenge und dem anzulegenden Wert, der für den in diesem Kalendermonat eingespeisten Strom nach der für die Stromerzeugungsanlage maßgeblichen Fassung des Erneuerbare-Energien-Gesetzes gilt, zuzüglich eines Sicherheitszuschlags von 3 Cent pro Kilowattstunde,
 
-2. bei Erneuerbare-Energien-Anlagen, soweit ihr Strom in der sonstigen Direktvermarktung vermarktet wird, a)das Produkt aus der erzeugten Strommenge und dem anzulegenden Wert, der für den in diesem Kalendermonat erzeugten und eingespeisten Strom nach der für die Stromerzeugungsanlage maßgeblichen Fassung des Erneuerbare-Energien-Gesetzes im Fall eines Wechsels in die Veräußerungsform der Marktprämie gelten würde, zuzüglich eines Sicherheitszuschlags von 3 Cent pro Kilowattstunde, oderb)das Produkt aus der erzeugten und eingespeisten Strommenge und dem Wert von 10 Cent pro Kilowattstunde zuzüglich eines Sicherheitszuschlags von 3 Cent pro Kilowattstunde, wenn für den Strom aus dieser Stromerzeugungsanlage in dem betreffenden Kalendermonat kein anzulegender Wert bestimmt oder bestimmbar ist, dabei verringert sich der Sicherheitszuschlag auf null, wenn es sich um Strom aus einer ausgeförderten Erneuerbare-Energien-Anlage im Sinn des § 3 Nummer 3a des Erneuerbare-Energien-Gesetzes handelt, das Produkt aus der erzeugten Strommenge und dem anzulegenden Wert, der für den in diesem Kalendermonat erzeugten und eingespeisten Strom nach der für die Stromerzeugungsanlage maßgeblichen Fassung des Erneuerbare-Energien-Gesetzes im Fall eines Wechsels in die Veräußerungsform der Marktprämie gelten würde, zuzüglich eines Sicherheitszuschlags von 3 Cent pro Kilowattstunde, oder das Produkt aus der erzeugten und eingespeisten Strommenge und dem Wert von 10 Cent pro Kilowattstunde zuzüglich eines Sicherheitszuschlags von 3 Cent pro Kilowattstunde, wenn für den Strom aus dieser Stromerzeugungsanlage in dem betreffenden Kalendermonat kein anzulegender Wert bestimmt oder bestimmbar ist, dabei verringert sich der Sicherheitszuschlag auf null, wenn es sich um Strom aus einer ausgeförderten Erneuerbare-Energien-Anlage im Sinn des § 3 Nummer 3a des Erneuerbare-Energien-Gesetzes handelt,
+2. bei Erneuerbare-Energien-Anlagen, soweit ihr Strom in der sonstigen Direktvermarktung vermarktet wird,
 
-3. bei Stromerzeugungsanlagen, die Strom auf der Basis von Kernenergie erzeugen, das Produkt aus der erzeugten und einspeisten Strommenge und dem Wert von a)4 Cent pro Kilowattstunde für Strom, der nach dem 30. November 2022 und vor dem 1. Januar 2023 erzeugt und eingespeist worden ist, oderb)9 Cent pro Kilowattstunde für Strom, der nach dem 31. Dezember 2022 und vor dem 16. April 2023 erzeugt und eingespeist worden ist, dabei erhöht sich dieser Wert um 2 Cent pro Kilowattstunde, wenn der Betreiber der Stromerzeugungsanlage nachweist, dass aufgrund des Weiterbetriebs nach § 7 Absatz 1e des Atomgesetzes in diesem Zeitraum die Dekontaminationsarbeiten am Primärkreislauf hinsichtlich seines weiterbetriebenen Kernkraftwerks verschoben werden müssen und diese Arbeiten vor dem 1. November 2022 für diesen Zeitraum vertraglich vereinbart worden waren,zuzüglich eines Sicherheitszuschlags von 3 Cent pro Kilowattstunde, 4 Cent pro Kilowattstunde für Strom, der nach dem 30. November 2022 und vor dem 1. Januar 2023 erzeugt und eingespeist worden ist, oder 9 Cent pro Kilowattstunde für Strom, der nach dem 31. Dezember 2022 und vor dem 16. April 2023 erzeugt und eingespeist worden ist, dabei erhöht sich dieser Wert um 2 Cent pro Kilowattstunde, wenn der Betreiber der Stromerzeugungsanlage nachweist, dass aufgrund des Weiterbetriebs nach § 7 Absatz 1e des Atomgesetzes in diesem Zeitraum die Dekontaminationsarbeiten am Primärkreislauf hinsichtlich seines weiterbetriebenen Kernkraftwerks verschoben werden müssen und diese Arbeiten vor dem 1. November 2022 für diesen Zeitraum vertraglich vereinbart worden waren,
+a) das Produkt aus der erzeugten Strommenge und dem anzulegenden Wert, der für den in diesem Kalendermonat erzeugten und eingespeisten Strom nach der für die Stromerzeugungsanlage maßgeblichen Fassung des Erneuerbare-Energien-Gesetzes im Fall eines Wechsels in die Veräußerungsform der Marktprämie gelten würde, zuzüglich eines Sicherheitszuschlags von 3 Cent pro Kilowattstunde, oder
+
+b) das Produkt aus der erzeugten und eingespeisten Strommenge und dem Wert von 10 Cent pro Kilowattstunde zuzüglich eines Sicherheitszuschlags von 3 Cent pro Kilowattstunde, wenn für den Strom aus dieser Stromerzeugungsanlage in dem betreffenden Kalendermonat kein anzulegender Wert bestimmt oder bestimmbar ist, dabei verringert sich der Sicherheitszuschlag auf null, wenn es sich um Strom aus einer ausgeförderten Erneuerbare-Energien-Anlage im Sinn des § 3 Nummer 3a des Erneuerbare-Energien-Gesetzes handelt,
+
+3. bei Stromerzeugungsanlagen, die Strom auf der Basis von Kernenergie erzeugen, das Produkt aus der erzeugten und einspeisten Strommenge und dem Wert von
+
+a) 4 Cent pro Kilowattstunde für Strom, der nach dem 30. November 2022 und vor dem 1. Januar 2023 erzeugt und eingespeist worden ist, oder
+
+b) 9 Cent pro Kilowattstunde für Strom, der nach dem 31. Dezember 2022 und vor dem 16. April 2023 erzeugt und eingespeist worden ist, dabei erhöht sich dieser Wert um 2 Cent pro Kilowattstunde, wenn der Betreiber der Stromerzeugungsanlage nachweist, dass aufgrund des Weiterbetriebs nach § 7 Absatz 1e des Atomgesetzes in diesem Zeitraum die Dekontaminationsarbeiten am Primärkreislauf hinsichtlich seines weiterbetriebenen Kernkraftwerks verschoben werden müssen und diese Arbeiten vor dem 1. November 2022 für diesen Zeitraum vertraglich vereinbart worden waren,
+
+zuzüglich eines Sicherheitszuschlags von 3 Cent pro Kilowattstunde,
 
 4. bei Stromerzeugungsanlagen, die Strom auf der Basis von Abfall oder Torf erzeugen und die keine Erneuerbare-Energien-Anlagen sind, das Produkt aus der erzeugten und eingespeisten Strommenge und dem Wert von 7 Cent pro Kilowattstunde zuzüglich eines Sicherheitszuschlags von 3 Cent pro Kilowattstunde,
 
-5. bei Stromerzeugungsanlagen, die Strom auf der Basis von Braunkohle erzeugen, das Produkt aus der erzeugten und eingespeisten Strommenge und der Summe aus dem Fixkostendeckungsbeitrag nach Buchstabe a oder Buchstabe b, den spezifischen Kohlendioxid-Kosten nach Anlage 3 und einem Sicherheitszuschlag von 3 Cent pro Kilowattstunde; der Fixkostendeckungsbeitrag hat einen Wert von a)5 Cent pro Kilowattstunde für Stromerzeugungsanlagen, deren endgültiges Stilllegungsdatum nach Anlage 2 des Kohleverstromungsbeendigungsgesetzes mit dem Gesetz zur Beschleunigung des Braunkohleausstiegs im Rheinischen Revier vom 31. Dezember 2038 auf den 31. März 2030 vorgezogen wurde, undb)3 Cent pro Kilowattstunde für alle anderen Stromerzeugungsanlagen, 5 Cent pro Kilowattstunde für Stromerzeugungsanlagen, deren endgültiges Stilllegungsdatum nach Anlage 2 des Kohleverstromungsbeendigungsgesetzes mit dem Gesetz zur Beschleunigung des Braunkohleausstiegs im Rheinischen Revier vom 31. Dezember 2038 auf den 31. März 2030 vorgezogen wurde, und 3 Cent pro Kilowattstunde für alle anderen Stromerzeugungsanlagen,
+5. bei Stromerzeugungsanlagen, die Strom auf der Basis von Braunkohle erzeugen, das Produkt aus der erzeugten und eingespeisten Strommenge und der Summe aus dem Fixkostendeckungsbeitrag nach Buchstabe a oder Buchstabe b, den spezifischen Kohlendioxid-Kosten nach Anlage 3 und einem Sicherheitszuschlag von 3 Cent pro Kilowattstunde; der Fixkostendeckungsbeitrag hat einen Wert von
+
+a) 5 Cent pro Kilowattstunde für Stromerzeugungsanlagen, deren endgültiges Stilllegungsdatum nach Anlage 2 des Kohleverstromungsbeendigungsgesetzes mit dem Gesetz zur Beschleunigung des Braunkohleausstiegs im Rheinischen Revier vom 31. Dezember 2038 auf den 31. März 2030 vorgezogen wurde, und
+
+b) 3 Cent pro Kilowattstunde für alle anderen Stromerzeugungsanlagen,
 
 6. bei Stromerzeugungsanlagen, die Strom auf der Basis von Mineralölprodukten, soweit diese nicht nach § 13 Absatz 3 Nummer 1 ausgenommen sind, erzeugen, das Produkt aus der erzeugten und eingespeisten Strommenge und dem Wert von 25 Cent pro Kilowattstunde zuzüglich eines Sicherheitszuschlags von 3 Cent pro Kilowattstunde und
 
@@ -484,7 +715,15 @@ Für Schienenbahnen ist § 9 nicht anzuwenden. Der Entlastungsbetrag für Schien
 
 Der nach § 16 ermittelte Überschusserlös jeder Stromerzeugungsanlage wird um das Ergebnis aus Absicherungsgeschäften für die Stromerzeugungsanlage im Abrechnungszeitraum korrigiert
 
-1. im Fall von Absicherungsgeschäften, die vor dem 1. November 2022 abgeschlossen worden sind, nach Maßgabe von Anlage 4, wenn der Betreiber der Stromerzeugungsanlage a)Absicherungsgeschäfte dem regelzonenverantwortlichen Übertragungsnetzbetreiber nach § 29 Absatz 1 Nummer 4 Buchstabe a gemeldet hat,b)einer Abrechnung nach dieser Nummer auch in zukünftigen Abrechnungszeiträumen gegenüber dem regelzonenverantwortlichen Übertragungsnetzbetreiber zugestimmt hat,c)sich gegenüber dem regelzonenverantwortlichen Übertragungsnetzbetreiber verpflichtet hat, die nach § 29 Absatz 1 Nummer 4 Buchstabe a erforderlichen Erklärungen zu den Absicherungsgeschäften für die folgenden Abrechnungszeiträume fristgerecht und vollständig abzugeben, undd)gegenüber dem regelzonenverantwortlichen Übertragungsnetzbetreiber die Erklärung nach § 29 Absatz 1 Nummer 5 abgegeben hat oder Absicherungsgeschäfte dem regelzonenverantwortlichen Übertragungsnetzbetreiber nach § 29 Absatz 1 Nummer 4 Buchstabe a gemeldet hat, einer Abrechnung nach dieser Nummer auch in zukünftigen Abrechnungszeiträumen gegenüber dem regelzonenverantwortlichen Übertragungsnetzbetreiber zugestimmt hat, sich gegenüber dem regelzonenverantwortlichen Übertragungsnetzbetreiber verpflichtet hat, die nach § 29 Absatz 1 Nummer 4 Buchstabe a erforderlichen Erklärungen zu den Absicherungsgeschäften für die folgenden Abrechnungszeiträume fristgerecht und vollständig abzugeben, und gegenüber dem regelzonenverantwortlichen Übertragungsnetzbetreiber die Erklärung nach § 29 Absatz 1 Nummer 5 abgegeben hat oder
+1. im Fall von Absicherungsgeschäften, die vor dem 1. November 2022 abgeschlossen worden sind, nach Maßgabe von Anlage 4, wenn der Betreiber der Stromerzeugungsanlage
+
+a) Absicherungsgeschäfte dem regelzonenverantwortlichen Übertragungsnetzbetreiber nach § 29 Absatz 1 Nummer 4 Buchstabe a gemeldet hat,
+
+b) einer Abrechnung nach dieser Nummer auch in zukünftigen Abrechnungszeiträumen gegenüber dem regelzonenverantwortlichen Übertragungsnetzbetreiber zugestimmt hat,
+
+c) sich gegenüber dem regelzonenverantwortlichen Übertragungsnetzbetreiber verpflichtet hat, die nach § 29 Absatz 1 Nummer 4 Buchstabe a erforderlichen Erklärungen zu den Absicherungsgeschäften für die folgenden Abrechnungszeiträume fristgerecht und vollständig abzugeben, und
+
+d) gegenüber dem regelzonenverantwortlichen Übertragungsnetzbetreiber die Erklärung nach § 29 Absatz 1 Nummer 5 abgegeben hat oder
 
 2. im Fall von Absicherungsgeschäften, die nach dem 31. Oktober 2022 abgeschlossen worden sind, nach Maßgabe von Anlage 5, wenn der Betreiber der Stromerzeugungsanlage die Absicherungsgeschäfte der Bundesnetzagentur nach § 29 Absatz 3 gemeldet hat.
 
@@ -536,11 +775,15 @@ Die Übertragungsnetzbetreiber haben untereinander einen finanziellen Anspruch a
 
 2. der Summe der Entlastungskontingente nach § 6 Satz 1 Nummer 1 für diese Letztverbraucher in dem Vorauszahlungszeitraum.
 
+Für den Monat März 2023 schließt der Vorauszahlungsanspruch nach Absatz 1 zusätzlich die nach § 49 Absatz 1 zu gewährenden Entlastungen für die Monate Januar und Februar 2023 mit ein. Absatz 1 ist insoweit mit der Maßgabe entsprechend anzuwenden, dass anstelle des zum Beginn des Vorauszahlungszeitraums geltenden Arbeitspreises der am 1. März 2023 geltende Arbeitspreis heranzuziehen ist.
+
 (3) Für nach § 4 Absatz 1 zu gewährende Entlastungsbeträge für Netzentnahmestellen eines Letztverbrauchers, an denen nach § 5 Absatz 2 Nummer 2 über 30 000 Kilowattstunden entnommen werden, entspricht der Anspruch nach Absatz 1 dem Produkt aus
 
 1. dem mengengewichteten Durchschnitt der für diese Netzentnahmestellen geltenden Differenzbeträge nach § 5 und
 
 2. der Summe der Entlastungskontingente nach § 6 Satz 1 Nummer 2 für diese Letztverbraucher in dem Vorauszahlungszeitraum.
+
+Bei der Berechnung nach Satz 1 sind für Letztverbraucher, die dem Elektrizitätsversorgungsunternehmen eine Selbsterklärung nach § 30 Absatz 1 Nummer 1 oder Nummer 2 übermittelt haben, Entlastungskontingente nur insoweit aufzunehmen, als bei Berücksichtigung des Entlastungskontingents die anteilige individuelle Höchstgrenze nach § 30 Absatz 1 Nummer 2 Buchstabe a nicht überschritten wird.
 
 (4) Ein Elektrizitätsversorgungsunternehmen, das einen Vorauszahlungsanspruch nach Absatz 1 geltend machen will, muss dem regelzonenverantwortlichen Übertragungsnetzbetreiber mindestens folgende Angaben übermitteln:
 
@@ -553,6 +796,8 @@ Die Übertragungsnetzbetreiber haben untereinander einen finanziellen Anspruch a
 4. die Summe der dem Antrag zugrunde liegenden Entlastungskontingente und Gesamtzahl von Letztverbrauchern sowie die Jahresliefermenge und Gesamtzahl von Kunden und Letztverbrauchern im Jahr 2021, und
 
 5. die Anzahl der Unternehmen, auf die die Rechtsverordnung gemäß der Verordnungsermächtigung nach § 48 Absatz 1 Nummer 2 anzuwenden ist.
+
+Für die Bestimmung der nach den Absätzen 2 und 3 zur Anspruchsberechnung zu berücksichtigenden Letztverbraucher und Arbeitspreise kann das Elektrizitätsversorgungsunternehmen auf einen bis zu einem Monat vor Beginn des Vorauszahlungszeitraums liegenden einheitlichen Zeitpunkt zurückgreifen. Soweit die Möglichkeit nach Satz 2 in Anspruch genommen wird, ist auch der von dem Elektrizitätsversorgungsunternehmen herangezogene Zeitpunkt zu benennen. Das Elektrizitätsversorgungsunternehmen hat dem regelzonenverantwortlichen Übertragungsnetzbetreiber auf Aufforderung weitere für die Prüfung des Anspruchs nach Absatz 1 benötigte Auskünfte zu erteilen.
 
 ### § 23 — Abschlagszahlungen
 
@@ -610,7 +855,35 @@ Betreiber von Stromerzeugungsanlagen, Netzbetreiber, Letztverbraucher, die Unter
 
 3. den Überschusserlös nach § 14, der im Abrechnungszeitraum erwirtschaftet worden ist, sowie den Abschöpfungsbetrag,
 
-4. die Berechnung des Überschusserlöses sowie des Abschöpfungsbetrags, einschließlich der Annahmen und Belege, auf deren Grundlage die Berechnung erfolgt ist; insbesondere a)in den Fällen des § 17 Nummer 1 aa)die Angaben nach Anlage 4, insbesondere in der erstmaligen Meldung die Darstellung zu der Methodik, die der Betreiber der Stromerzeugungsanlage in dieser und allen folgenden Meldungen anwendet,bb)die Erklärungen nach § 17 Nummer 1 Buchstabe b, c und d undcc)den Prüfungsvermerk eines Prüfers zu der Einhaltung der Vorgaben nach Anlage 4; auf die Prüfung sind § 319 Absatz 2 bis 4, § 319b Absatz 1, § 320 Absatz 2 und § 323 des Handelsgesetzbuches entsprechend anzuwenden; erfolgt die Prüfung durch einen genossenschaftlichen Prüfungsverband, sind abweichend hiervon § 55 Absatz 2, § 57 Absatz 1 Satz 1 und § 62 Absatz 1, 2, 4 und 5 des Genossenschaftsgesetzes entsprechend anzuwenden,b)in den Fällen des § 17 Nummer 2 das Ergebnis aus Preissicherungsmeldungen nach Anlage 5,c)in den Fällen des § 18 aa)Datum des Vertragsabschlusses sowie Beginn und Ende des anlagenbezogenen Vermarktungsvertrags,bb)Name und Anschrift des Vertragspartners,cc)Datum der Inbetriebnahme der Stromerzeugungsanlage,dd)die Angabe, ob für die Stromerzeugungsanlage ein Zuschlag in einer Ausschreibung nach dem Erneuerbare-Energien-Gesetz erteilt worden ist,ee)den mit dem anlagenbezogenen Vermarktungsvertrag vermarkteten Anteil der Erzeugung der Stromerzeugungsanlage sowie die Leistung der Stromerzeugungsanlage insgesamt,ff)die Angabe, ob es sich bei dem Vertragspartner um ein Unternehmen im Sinn des § 18 Absatz 3 Satz 1 handelt,gg)den Erlös aus dem anlagenbezogenen Vermarktungsvertrag in Euro pro Kilowattstunde für den erzeugten und eingespeisten Strom während des Abrechnungszeitraums; falls der Preis nicht für die gesamte Laufzeit des Vertrags von vornherein feststeht, ist der Preis vierteljährlich für den Abrechnungszeitraum zu melden, undhh)in den Fällen des § 18 Absatz 3 zusätzlich die Angabe, dass der anlagenbezogene Vermarktungsvertrag von einem Unternehmen oder Gesellschafter, der mit dem Betreiber der Stromerzeugungsanlage in einem der in § 18 Absatz 3 Satz 1 genannten Rechtsverhältnisse steht, mit einem Dritten geschlossen worden ist, die erforderlichen Angaben zu diesem Vertrag sowie geeignete Nachweise für das Bestehen des Rechtsverhältnisses, in den Fällen des § 17 Nummer 1 aa)die Angaben nach Anlage 4, insbesondere in der erstmaligen Meldung die Darstellung zu der Methodik, die der Betreiber der Stromerzeugungsanlage in dieser und allen folgenden Meldungen anwendet,bb)die Erklärungen nach § 17 Nummer 1 Buchstabe b, c und d undcc)den Prüfungsvermerk eines Prüfers zu der Einhaltung der Vorgaben nach Anlage 4; auf die Prüfung sind § 319 Absatz 2 bis 4, § 319b Absatz 1, § 320 Absatz 2 und § 323 des Handelsgesetzbuches entsprechend anzuwenden; erfolgt die Prüfung durch einen genossenschaftlichen Prüfungsverband, sind abweichend hiervon § 55 Absatz 2, § 57 Absatz 1 Satz 1 und § 62 Absatz 1, 2, 4 und 5 des Genossenschaftsgesetzes entsprechend anzuwenden, die Angaben nach Anlage 4, insbesondere in der erstmaligen Meldung die Darstellung zu der Methodik, die der Betreiber der Stromerzeugungsanlage in dieser und allen folgenden Meldungen anwendet, die Erklärungen nach § 17 Nummer 1 Buchstabe b, c und d und den Prüfungsvermerk eines Prüfers zu der Einhaltung der Vorgaben nach Anlage 4; auf die Prüfung sind § 319 Absatz 2 bis 4, § 319b Absatz 1, § 320 Absatz 2 und § 323 des Handelsgesetzbuches entsprechend anzuwenden; erfolgt die Prüfung durch einen genossenschaftlichen Prüfungsverband, sind abweichend hiervon § 55 Absatz 2, § 57 Absatz 1 Satz 1 und § 62 Absatz 1, 2, 4 und 5 des Genossenschaftsgesetzes entsprechend anzuwenden, in den Fällen des § 17 Nummer 2 das Ergebnis aus Preissicherungsmeldungen nach Anlage 5, in den Fällen des § 18 aa)Datum des Vertragsabschlusses sowie Beginn und Ende des anlagenbezogenen Vermarktungsvertrags,bb)Name und Anschrift des Vertragspartners,cc)Datum der Inbetriebnahme der Stromerzeugungsanlage,dd)die Angabe, ob für die Stromerzeugungsanlage ein Zuschlag in einer Ausschreibung nach dem Erneuerbare-Energien-Gesetz erteilt worden ist,ee)den mit dem anlagenbezogenen Vermarktungsvertrag vermarkteten Anteil der Erzeugung der Stromerzeugungsanlage sowie die Leistung der Stromerzeugungsanlage insgesamt,ff)die Angabe, ob es sich bei dem Vertragspartner um ein Unternehmen im Sinn des § 18 Absatz 3 Satz 1 handelt,gg)den Erlös aus dem anlagenbezogenen Vermarktungsvertrag in Euro pro Kilowattstunde für den erzeugten und eingespeisten Strom während des Abrechnungszeitraums; falls der Preis nicht für die gesamte Laufzeit des Vertrags von vornherein feststeht, ist der Preis vierteljährlich für den Abrechnungszeitraum zu melden, undhh)in den Fällen des § 18 Absatz 3 zusätzlich die Angabe, dass der anlagenbezogene Vermarktungsvertrag von einem Unternehmen oder Gesellschafter, der mit dem Betreiber der Stromerzeugungsanlage in einem der in § 18 Absatz 3 Satz 1 genannten Rechtsverhältnisse steht, mit einem Dritten geschlossen worden ist, die erforderlichen Angaben zu diesem Vertrag sowie geeignete Nachweise für das Bestehen des Rechtsverhältnisses, Datum des Vertragsabschlusses sowie Beginn und Ende des anlagenbezogenen Vermarktungsvertrags, Name und Anschrift des Vertragspartners, Datum der Inbetriebnahme der Stromerzeugungsanlage, die Angabe, ob für die Stromerzeugungsanlage ein Zuschlag in einer Ausschreibung nach dem Erneuerbare-Energien-Gesetz erteilt worden ist, den mit dem anlagenbezogenen Vermarktungsvertrag vermarkteten Anteil der Erzeugung der Stromerzeugungsanlage sowie die Leistung der Stromerzeugungsanlage insgesamt, die Angabe, ob es sich bei dem Vertragspartner um ein Unternehmen im Sinn des § 18 Absatz 3 Satz 1 handelt, den Erlös aus dem anlagenbezogenen Vermarktungsvertrag in Euro pro Kilowattstunde für den erzeugten und eingespeisten Strom während des Abrechnungszeitraums; falls der Preis nicht für die gesamte Laufzeit des Vertrags von vornherein feststeht, ist der Preis vierteljährlich für den Abrechnungszeitraum zu melden, und in den Fällen des § 18 Absatz 3 zusätzlich die Angabe, dass der anlagenbezogene Vermarktungsvertrag von einem Unternehmen oder Gesellschafter, der mit dem Betreiber der Stromerzeugungsanlage in einem der in § 18 Absatz 3 Satz 1 genannten Rechtsverhältnisse steht, mit einem Dritten geschlossen worden ist, die erforderlichen Angaben zu diesem Vertrag sowie geeignete Nachweise für das Bestehen des Rechtsverhältnisses,
+4. die Berechnung des Überschusserlöses sowie des Abschöpfungsbetrags, einschließlich der Annahmen und Belege, auf deren Grundlage die Berechnung erfolgt ist; insbesondere
+
+a) in den Fällen des § 17 Nummer 1
+
+aa) die Angaben nach Anlage 4, insbesondere in der erstmaligen Meldung die Darstellung zu der Methodik, die der Betreiber der Stromerzeugungsanlage in dieser und allen folgenden Meldungen anwendet,
+
+bb) die Erklärungen nach § 17 Nummer 1 Buchstabe b, c und d und
+
+cc) den Prüfungsvermerk eines Prüfers zu der Einhaltung der Vorgaben nach Anlage 4; auf die Prüfung sind § 319 Absatz 2 bis 4, § 319b Absatz 1, § 320 Absatz 2 und § 323 des Handelsgesetzbuches entsprechend anzuwenden; erfolgt die Prüfung durch einen genossenschaftlichen Prüfungsverband, sind abweichend hiervon § 55 Absatz 2, § 57 Absatz 1 Satz 1 und § 62 Absatz 1, 2, 4 und 5 des Genossenschaftsgesetzes entsprechend anzuwenden,
+
+b) in den Fällen des § 17 Nummer 2 das Ergebnis aus Preissicherungsmeldungen nach Anlage 5,
+
+c) in den Fällen des § 18
+
+aa) Datum des Vertragsabschlusses sowie Beginn und Ende des anlagenbezogenen Vermarktungsvertrags,
+
+bb) Name und Anschrift des Vertragspartners,
+
+cc) Datum der Inbetriebnahme der Stromerzeugungsanlage,
+
+dd) die Angabe, ob für die Stromerzeugungsanlage ein Zuschlag in einer Ausschreibung nach dem Erneuerbare-Energien-Gesetz erteilt worden ist,
+
+ee) den mit dem anlagenbezogenen Vermarktungsvertrag vermarkteten Anteil der Erzeugung der Stromerzeugungsanlage sowie die Leistung der Stromerzeugungsanlage insgesamt,
+
+ff) die Angabe, ob es sich bei dem Vertragspartner um ein Unternehmen im Sinn des § 18 Absatz 3 Satz 1 handelt,
+
+gg) den Erlös aus dem anlagenbezogenen Vermarktungsvertrag in Euro pro Kilowattstunde für den erzeugten und eingespeisten Strom während des Abrechnungszeitraums; falls der Preis nicht für die gesamte Laufzeit des Vertrags von vornherein feststeht, ist der Preis vierteljährlich für den Abrechnungszeitraum zu melden, und
+
+hh) in den Fällen des § 18 Absatz 3 zusätzlich die Angabe, dass der anlagenbezogene Vermarktungsvertrag von einem Unternehmen oder Gesellschafter, der mit dem Betreiber der Stromerzeugungsanlage in einem der in § 18 Absatz 3 Satz 1 genannten Rechtsverhältnisse steht, mit einem Dritten geschlossen worden ist, die erforderlichen Angaben zu diesem Vertrag sowie geeignete Nachweise für das Bestehen des Rechtsverhältnisses,
 
 5. in den Fällen des § 17 Nummer 1 zudem die Erklärung des Betreibers der Stromerzeugungsanlage, dass die Angaben nach Nummer 4 Buchstabe a richtig und vollständig sind.
 
@@ -630,13 +903,41 @@ Betreiber von Stromerzeugungsanlagen, Netzbetreiber, Letztverbraucher, die Unter
 
 (1) Letztverbraucher, die Unternehmen sind und deren Entlastungsbeträge an sämtlichen Netzentnahmestellen einen Betrag von 150 000 Euro in einem Monat übersteigen werden, müssen ihrem Elektrizitätsversorgungsunternehmen mitteilen,
 
-1. bis zum 31. März 2023, anderenfalls unverzüglich, a)welche Höchstgrenzen nach § 9 voraussichtlich auf diesen Letztverbraucher einschließlich etwaiger verbundener Unternehmen anzuwenden sein werden,b)welcher Anteil von den Höchstgrenzen nach Buchstabe a vorläufig auf das mit diesem Elektrizitätsversorgungsunternehmen bestehende Elektrizitätslieferverhältnis anzuwenden sein soll (individuelle Höchstgrenze),c)welcher Anteil von der individuellen Höchstgrenze vorläufig auf die von diesem Elektrizitätsversorgungsunternehmen belieferten Netzentnahmestellen pro Kalendermonat entfallen soll und welche Höchstgrenzen nach § 9 voraussichtlich auf diesen Letztverbraucher einschließlich etwaiger verbundener Unternehmen anzuwenden sein werden, welcher Anteil von den Höchstgrenzen nach Buchstabe a vorläufig auf das mit diesem Elektrizitätsversorgungsunternehmen bestehende Elektrizitätslieferverhältnis anzuwenden sein soll (individuelle Höchstgrenze), welcher Anteil von der individuellen Höchstgrenze vorläufig auf die von diesem Elektrizitätsversorgungsunternehmen belieferten Netzentnahmestellen pro Kalendermonat entfallen soll und
+1. bis zum 31. März 2023, anderenfalls unverzüglich,
 
-2. im Fall des § 11 Absatz 11 Satz 1 einen Monat nach Zugang der Feststellung nach § 11 Absatz 1 oder 9 Satz 1, andernfalls unverzüglich nach dem 31. Dezember 2023 spätestens bis zum 31. Mai 2024 a)die tatsächlich anzuwendende Höchstgrenze nach § 9 Absatz 1,b)wenn die tatsächlich anzuwendende Höchstgrenze nach Buchstabe a eine der Höchstgrenzen nach § 9 Absatz 1 Satz 1 Nummer 1 benennt, den Bescheid der Prüfbehörde nach § 11,c)wenn die endgültig anzuwendende Höchstgrenze nach Buchstabe a die Höchstgrenze nach § 9 Absatz 1 Satz 1 Nummer 2 Buchstabe a benennt, den Prüfvermerk eines Prüfers, der aa)die nach Anlage 1 ermittelten krisenbedingten Mehrkosten des Letztverbrauchers ausweist,bb)bestätigt, dass nicht überschritten wurden aaa)die absolute Höchstgrenze nach § 9 Absatz 1 Satz 1 Nummer 2 Buchstabe a undbbb)die relative Höchstgrenze nach § 9 Absatz 2 Nummer 1 Buchstabe d, odercc)für jedes Energielieferverhältnis die auszugleichenden Fehlbeträge ausweist, mit denen eine Einhaltung der Höchstgrenzen nach Dreifachbuchstabe aaa und Dreifachbuchstabe bbb sichergestellt wird,d)wenn die endgültig anzuwendende Höchstgrenze nach Buchstabe a die Höchstgrenze nach § 9 Absatz 1 Satz 1 Nummer 2 Buchstabe b benennt, die Bestätigung, dass die von dem Letztverbraucher einschließlich etwaiger verbundener Unternehmen insgesamt erhaltene Entlastungssumme den Betrag von 2 Millionen Euro nicht überschritten hat. die tatsächlich anzuwendende Höchstgrenze nach § 9 Absatz 1, wenn die tatsächlich anzuwendende Höchstgrenze nach Buchstabe a eine der Höchstgrenzen nach § 9 Absatz 1 Satz 1 Nummer 1 benennt, den Bescheid der Prüfbehörde nach § 11, wenn die endgültig anzuwendende Höchstgrenze nach Buchstabe a die Höchstgrenze nach § 9 Absatz 1 Satz 1 Nummer 2 Buchstabe a benennt, den Prüfvermerk eines Prüfers, der aa)die nach Anlage 1 ermittelten krisenbedingten Mehrkosten des Letztverbrauchers ausweist,bb)bestätigt, dass nicht überschritten wurden aaa)die absolute Höchstgrenze nach § 9 Absatz 1 Satz 1 Nummer 2 Buchstabe a undbbb)die relative Höchstgrenze nach § 9 Absatz 2 Nummer 1 Buchstabe d, odercc)für jedes Energielieferverhältnis die auszugleichenden Fehlbeträge ausweist, mit denen eine Einhaltung der Höchstgrenzen nach Dreifachbuchstabe aaa und Dreifachbuchstabe bbb sichergestellt wird, die nach Anlage 1 ermittelten krisenbedingten Mehrkosten des Letztverbrauchers ausweist, bestätigt, dass nicht überschritten wurden aaa)die absolute Höchstgrenze nach § 9 Absatz 1 Satz 1 Nummer 2 Buchstabe a undbbb)die relative Höchstgrenze nach § 9 Absatz 2 Nummer 1 Buchstabe d, oder die absolute Höchstgrenze nach § 9 Absatz 1 Satz 1 Nummer 2 Buchstabe a und die relative Höchstgrenze nach § 9 Absatz 2 Nummer 1 Buchstabe d, oder für jedes Energielieferverhältnis die auszugleichenden Fehlbeträge ausweist, mit denen eine Einhaltung der Höchstgrenzen nach Dreifachbuchstabe aaa und Dreifachbuchstabe bbb sichergestellt wird, wenn die endgültig anzuwendende Höchstgrenze nach Buchstabe a die Höchstgrenze nach § 9 Absatz 1 Satz 1 Nummer 2 Buchstabe b benennt, die Bestätigung, dass die von dem Letztverbraucher einschließlich etwaiger verbundener Unternehmen insgesamt erhaltene Entlastungssumme den Betrag von 2 Millionen Euro nicht überschritten hat.
+a) welche Höchstgrenzen nach § 9 voraussichtlich auf diesen Letztverbraucher einschließlich etwaiger verbundener Unternehmen anzuwenden sein werden,
+
+b) welcher Anteil von den Höchstgrenzen nach Buchstabe a vorläufig auf das mit diesem Elektrizitätsversorgungsunternehmen bestehende Elektrizitätslieferverhältnis anzuwenden sein soll (individuelle Höchstgrenze),
+
+c) welcher Anteil von der individuellen Höchstgrenze vorläufig auf die von diesem Elektrizitätsversorgungsunternehmen belieferten Netzentnahmestellen pro Kalendermonat entfallen soll und
+
+2. im Fall des § 11 Absatz 11 Satz 1 einen Monat nach Zugang der Feststellung nach § 11 Absatz 1 oder 9 Satz 1, andernfalls unverzüglich nach dem 31. Dezember 2023 spätestens bis zum 31. Mai 2024
+
+a) die tatsächlich anzuwendende Höchstgrenze nach § 9 Absatz 1,
+
+b) wenn die tatsächlich anzuwendende Höchstgrenze nach Buchstabe a eine der Höchstgrenzen nach § 9 Absatz 1 Satz 1 Nummer 1 benennt, den Bescheid der Prüfbehörde nach § 11,
+
+c) wenn die endgültig anzuwendende Höchstgrenze nach Buchstabe a die Höchstgrenze nach § 9 Absatz 1 Satz 1 Nummer 2 Buchstabe a benennt, den Prüfvermerk eines Prüfers, der
+
+aa) die nach Anlage 1 ermittelten krisenbedingten Mehrkosten des Letztverbrauchers ausweist,
+
+bb) bestätigt, dass nicht überschritten wurden
+
+aaa) die absolute Höchstgrenze nach § 9 Absatz 1 Satz 1 Nummer 2 Buchstabe a und
+
+bbb) die relative Höchstgrenze nach § 9 Absatz 2 Nummer 1 Buchstabe d, oder
+
+cc) für jedes Energielieferverhältnis die auszugleichenden Fehlbeträge ausweist, mit denen eine Einhaltung der Höchstgrenzen nach Dreifachbuchstabe aaa und Dreifachbuchstabe bbb sichergestellt wird,
+
+d) wenn die endgültig anzuwendende Höchstgrenze nach Buchstabe a die Höchstgrenze nach § 9 Absatz 1 Satz 1 Nummer 2 Buchstabe b benennt, die Bestätigung, dass die von dem Letztverbraucher einschließlich etwaiger verbundener Unternehmen insgesamt erhaltene Entlastungssumme den Betrag von 2 Millionen Euro nicht überschritten hat.
 
 (2) Letztverbraucher, die Unternehmen sind und bei denen die ihnen, einschließlich verbundener Unternehmen, gewährte Entlastungssumme einen Betrag von 2 Millionen Euro überschreitet, sind verpflichtet, dies ihren Elektrizitätsversorgungsunternehmen und der Prüfbehörde unverzüglich nach Kenntnis mitzuteilen. Der Prüfbehörde ist gleichzeitig mitzuteilen
 
-1. eine Liste aller verbundenen Unternehmen sowie deren Netzentnahmestellen aufgeschlüsselt nach a)dem die jeweilige Netzentnahmestelle beliefernden Elektrizitätsversorgungsunternehmen,b)den an der jeweiligen Netzentnahmestelle nach diesem Gesetz erhaltenen Entlastungsbetrag, dem die jeweilige Netzentnahmestelle beliefernden Elektrizitätsversorgungsunternehmen, den an der jeweiligen Netzentnahmestelle nach diesem Gesetz erhaltenen Entlastungsbetrag,
+1. eine Liste aller verbundenen Unternehmen sowie deren Netzentnahmestellen aufgeschlüsselt nach
+
+a) dem die jeweilige Netzentnahmestelle beliefernden Elektrizitätsversorgungsunternehmen,
+
+b) den an der jeweiligen Netzentnahmestelle nach diesem Gesetz erhaltenen Entlastungsbetrag,
 
 2. die sonstigen von dem Letztverbraucher und den verbundenen Unternehmen erhaltenen Geldbeträge aus Entlastungsmaßnahmen im Sinn des § 2 Nummer 5 und deren Summen.
 
@@ -662,6 +963,8 @@ Betreiber von Stromerzeugungsanlagen, Netzbetreiber, Letztverbraucher, die Unter
 
 6. den Hauptwirtschaftszweig, in dem der Letztverbraucher tätig ist, auf Ebene der NACE-Gruppe nach der Verordnung (EG) Nr. 1893/2006 des Europäischen Parlaments und des Rates vom 20. Dezember 2006 zur Aufstellung der statistischen Systematik der Wirtschaftszweige NACE Revision 2 und zur Änderung der Verordnung (EWG) Nr. 3037/90 des Rates sowie einiger Verordnungen der EG über bestimmte Bereiche der Statistik (ABl. L 393 vom 30.12.2006, S. 1) in der jeweils geltenden Fassung.
 
+Wenn der Letztverbraucher ein Unternehmen ist, das in der Primärproduktion landwirtschaftlicher Erzeugnisse oder im Fischerei- und Aquakultursektor tätig ist, ist Satz 1 mit der Maßgabe entsprechend anzuwenden, dass die Mitteilungspflicht bereits dann besteht, wenn die Entlastungsbeträge an sämtlichen Netzentnahmestellen des Letztverbrauchers einen Betrag von 10 000 Euro übersteigen. Betrifft die Mitteilung nach diesem Absatz Netzentnahmestellen in verschiedenen Regelzonen, muss der Letztverbraucher eine Gesamtmitteilung an einen Übertragungsnetzbetreiber tätigen. Übertragungsnetzbetreiber melden eingegangene Mitteilungen unverzüglich an andere Übertragungsnetzbetreiber im Bundesgebiet. Wer zur Mitteilung nach diesem Absatz verpflichtet ist, muss dem Übertragungsnetzbetreiber auf Verlangen geeignete Nachweise zur Überprüfung der Angaben vorlegen. Satz 1 ist im Verhältnis zwischen den Netzbetreibern entsprechend anzuwenden.
+
 (5a) Wenn die Übertragungsnetzbetreiber ein abweichendes Verfahren zur Übermittlung der Angaben nach Absatz 5 vorsehen und Formularvorlagen zu Form und Inhalt der Mitteilung der Angaben nach Absatz 5 bereitstellen, müssen die Angaben unter Verwendung dieser Formularvorlagen nach dem vorgegebenen Verfahren übermittelt werden.
 
 (6) Letztverbraucher, bei denen die Summe der Entlastungsbeträge aller Netzentnahmestellen den Betrag von 50 Millionen Euro übersteigt, müssen der Prüfbehörde bis zum 31. Dezember 2024 einen Plan vorlegen, der darlegt, wie der Letztverbraucher
@@ -675,6 +978,8 @@ Betreiber von Stromerzeugungsanlagen, Netzbetreiber, Letztverbraucher, die Unter
 4. sonstige Maßnahmen beabsichtigt, um den Kohlendioxid-Fußabdruck seines Energieverbrauchs zu verringern oder zu kompensieren, oder
 
 5. Investitionen tätigen wird, um eine bessere Anpassung von Betriebsprozessen an Preissignale auf den Strommärkten zu erreichen.
+
+Die Pflicht nach Satz 1 gilt bei Unternehmen mit einem Begrenzungsbescheid nach Teil 4 Abschnitt 4 des Energiefinanzierungsgesetzes für das Begrenzungsjahr 2024 als erfüllt.
 
 (7) Ein Lieferant oder ein Übertragungsnetzbetreiber, der Selbsterklärungen nach dieser Vorschrift erhalten hat, ist verpflichtet, diese unverzüglich, jedoch nicht vor dem 15. Juli 2023 der Prüfbehörde zu übermitteln.
 
@@ -696,17 +1001,65 @@ Betreiber von Stromerzeugungsanlagen, Netzbetreiber, Letztverbraucher, die Unter
 
 2. den Bescheid nach § 11a und
 
-3. den Vermerk eines Prüfers, der a)ausweist, welcher Anteil von der Höchstgrenze nach Nummer 1 in dem mit diesem Elektrizitätsunternehmen bestehenden Elektrizitätslieferverhältnis in Form von Entlastungen gewährt wird undb)bestätigt, dass die Summe aller Entlastungen, die Schienenbahnen nach § 6 Satz 2 Nummer 3 erhalten, die Höchstgrenze nach § 10 nicht überschreitet. ausweist, welcher Anteil von der Höchstgrenze nach Nummer 1 in dem mit diesem Elektrizitätsunternehmen bestehenden Elektrizitätslieferverhältnis in Form von Entlastungen gewährt wird und bestätigt, dass die Summe aller Entlastungen, die Schienenbahnen nach § 6 Satz 2 Nummer 3 erhalten, die Höchstgrenze nach § 10 nicht überschreitet.
+3. den Vermerk eines Prüfers, der
+
+a) ausweist, welcher Anteil von der Höchstgrenze nach Nummer 1 in dem mit diesem Elektrizitätsunternehmen bestehenden Elektrizitätslieferverhältnis in Form von Entlastungen gewährt wird und
+
+b) bestätigt, dass die Summe aller Entlastungen, die Schienenbahnen nach § 6 Satz 2 Nummer 3 erhalten, die Höchstgrenze nach § 10 nicht überschreitet.
 
 ### § 31 — Elektrizitätsversorgungsunternehmen
 
 (1) Elektrizitätsversorgungsunternehmen sind verpflichtet mitzuteilen
 
-1. dem regelzonenverantwortlichen Übertragungsnetzbetreiber a)unverzüglich nachdem die Formularvorlagen nach § 35 zur Verfügung stehen, aa)bilanzkreisscharf aaa)die an Letztverbraucher über das Netz gelieferten Strommengen insgesamt,bbb)die an Letztverbraucher über das Netz gelieferten Strommengen, für die ein Arbeitspreis oberhalb des jeweiligen Referenzpreises nach § 5 Absatz 2 Satz 1 oder Absatz 3 mit dem Letztverbraucher vereinbart ist und die nach § 4 in Verbindung mit § 6 zu entlasten sind,ccc)die den Letztverbrauchern gewährten jeweiligen monatlichen Entlastungsbeträge,bb)den gewichteten Durchschnittspreis für die über das Netz gelieferten Strommengen nach Doppelbuchstabe aa Dreifachbuchstabe bbb insgesamt sowie aufgeschlüsselt nach aaa)den vom Elektrizitätsversorgungsunternehmen angebotenen Preissegmenten,bbb)dem jeweils geltenden Referenzpreis nach § 5 Absatz 2 Satz 1 oder Absatz 3,b)unverzüglich nach der Endabrechnung nach § 12, jeweils bis zum 31. Mai eines Kalenderjahres zusammengefasst die Endabrechnung der im Vorjahr gewährten Entlastungsbeträge, unverzüglich nachdem die Formularvorlagen nach § 35 zur Verfügung stehen, aa)bilanzkreisscharf aaa)die an Letztverbraucher über das Netz gelieferten Strommengen insgesamt,bbb)die an Letztverbraucher über das Netz gelieferten Strommengen, für die ein Arbeitspreis oberhalb des jeweiligen Referenzpreises nach § 5 Absatz 2 Satz 1 oder Absatz 3 mit dem Letztverbraucher vereinbart ist und die nach § 4 in Verbindung mit § 6 zu entlasten sind,ccc)die den Letztverbrauchern gewährten jeweiligen monatlichen Entlastungsbeträge,bb)den gewichteten Durchschnittspreis für die über das Netz gelieferten Strommengen nach Doppelbuchstabe aa Dreifachbuchstabe bbb insgesamt sowie aufgeschlüsselt nach aaa)den vom Elektrizitätsversorgungsunternehmen angebotenen Preissegmenten,bbb)dem jeweils geltenden Referenzpreis nach § 5 Absatz 2 Satz 1 oder Absatz 3, bilanzkreisscharf aaa)die an Letztverbraucher über das Netz gelieferten Strommengen insgesamt,bbb)die an Letztverbraucher über das Netz gelieferten Strommengen, für die ein Arbeitspreis oberhalb des jeweiligen Referenzpreises nach § 5 Absatz 2 Satz 1 oder Absatz 3 mit dem Letztverbraucher vereinbart ist und die nach § 4 in Verbindung mit § 6 zu entlasten sind,ccc)die den Letztverbrauchern gewährten jeweiligen monatlichen Entlastungsbeträge, die an Letztverbraucher über das Netz gelieferten Strommengen insgesamt, die an Letztverbraucher über das Netz gelieferten Strommengen, für die ein Arbeitspreis oberhalb des jeweiligen Referenzpreises nach § 5 Absatz 2 Satz 1 oder Absatz 3 mit dem Letztverbraucher vereinbart ist und die nach § 4 in Verbindung mit § 6 zu entlasten sind, die den Letztverbrauchern gewährten jeweiligen monatlichen Entlastungsbeträge, den gewichteten Durchschnittspreis für die über das Netz gelieferten Strommengen nach Doppelbuchstabe aa Dreifachbuchstabe bbb insgesamt sowie aufgeschlüsselt nach aaa)den vom Elektrizitätsversorgungsunternehmen angebotenen Preissegmenten,bbb)dem jeweils geltenden Referenzpreis nach § 5 Absatz 2 Satz 1 oder Absatz 3, den vom Elektrizitätsversorgungsunternehmen angebotenen Preissegmenten, dem jeweils geltenden Referenzpreis nach § 5 Absatz 2 Satz 1 oder Absatz 3, unverzüglich nach der Endabrechnung nach § 12, jeweils bis zum 31. Mai eines Kalenderjahres zusammengefasst die Endabrechnung der im Vorjahr gewährten Entlastungsbeträge,
+1. dem regelzonenverantwortlichen Übertragungsnetzbetreiber
 
-2. der Prüfbehörde a)auf Verlangen letztverbraucher- und netzentnahmestellenbezogen aa)die Endabrechnungen und Buchungsbelege der gewährten oder zurückgeforderten Entlastungsbeträge,bb)die zwischen Letztverbraucher und Elektrizitätsversorgungsunternehmen bestehende Preisvereinbarung sowie etwaige Preisanpassungen mit den jeweiligen Zeiträumen ihrer Geltung,b)sämtliche Letztverbraucher mit Namen und Anschrift, aa)deren Vorbehalt der Rückforderung das Elektrizitätsversorgungsunternehmen nach § 4 Absatz 3 Satz 2 in den Fällen des § 12 Absatz 3 Nummer 2 Buchstabe b Doppelbuchstabe aa aufgehoben hat undbb)denen das Elektrizitätsversorgungsunternehmen insgesamt Entlastungsbeträge von mehr als 1 Million Euro gewährt hat, auf Verlangen letztverbraucher- und netzentnahmestellenbezogen aa)die Endabrechnungen und Buchungsbelege der gewährten oder zurückgeforderten Entlastungsbeträge,bb)die zwischen Letztverbraucher und Elektrizitätsversorgungsunternehmen bestehende Preisvereinbarung sowie etwaige Preisanpassungen mit den jeweiligen Zeiträumen ihrer Geltung, die Endabrechnungen und Buchungsbelege der gewährten oder zurückgeforderten Entlastungsbeträge, die zwischen Letztverbraucher und Elektrizitätsversorgungsunternehmen bestehende Preisvereinbarung sowie etwaige Preisanpassungen mit den jeweiligen Zeiträumen ihrer Geltung, sämtliche Letztverbraucher mit Namen und Anschrift, aa)deren Vorbehalt der Rückforderung das Elektrizitätsversorgungsunternehmen nach § 4 Absatz 3 Satz 2 in den Fällen des § 12 Absatz 3 Nummer 2 Buchstabe b Doppelbuchstabe aa aufgehoben hat undbb)denen das Elektrizitätsversorgungsunternehmen insgesamt Entlastungsbeträge von mehr als 1 Million Euro gewährt hat, deren Vorbehalt der Rückforderung das Elektrizitätsversorgungsunternehmen nach § 4 Absatz 3 Satz 2 in den Fällen des § 12 Absatz 3 Nummer 2 Buchstabe b Doppelbuchstabe aa aufgehoben hat und denen das Elektrizitätsversorgungsunternehmen insgesamt Entlastungsbeträge von mehr als 1 Million Euro gewährt hat,
+a) unverzüglich nachdem die Formularvorlagen nach § 35 zur Verfügung stehen,
 
-3. bei einem Lieferantenwechsel im Kalenderjahr 2023 a)dem neuen Elektrizitätsversorgungsunternehmen, unverzüglich, spätestens innerhalb von sechs Wochen nach Beendigung des Energielieferungsverhältnisses, aa)das bislang an der Netzentnahmestelle gewährte Entlastungskontingent absolut sowie als Prozentsatz in Relation zu dem Referenzwert, der dem Entlastungskontingent nach § 6 zugrunde liegt,bb)den dem Entlastungskontingent zugrunde liegenden Referenzwert sowie die Angabe, auf welcher Basis dieser gebildet wurde,cc)die Höhe der dem Letztverbraucher im Abrechnungszeitraum gewährten Entlastungsbeträge,dd)sofern einschlägig, den Schätzbetrag nach § 5 Absatz 2 Satz 2 Nummer 2 Buchstabe b,ee)sofern einschlägig, die vereinbarte monatliche Verteilung des Entlastungskontingents,b)dem Letztverbraucher in der Schlussrechnung die Angaben nach Buchstabe a und dem neuen Elektrizitätsversorgungsunternehmen, unverzüglich, spätestens innerhalb von sechs Wochen nach Beendigung des Energielieferungsverhältnisses, aa)das bislang an der Netzentnahmestelle gewährte Entlastungskontingent absolut sowie als Prozentsatz in Relation zu dem Referenzwert, der dem Entlastungskontingent nach § 6 zugrunde liegt,bb)den dem Entlastungskontingent zugrunde liegenden Referenzwert sowie die Angabe, auf welcher Basis dieser gebildet wurde,cc)die Höhe der dem Letztverbraucher im Abrechnungszeitraum gewährten Entlastungsbeträge,dd)sofern einschlägig, den Schätzbetrag nach § 5 Absatz 2 Satz 2 Nummer 2 Buchstabe b,ee)sofern einschlägig, die vereinbarte monatliche Verteilung des Entlastungskontingents, das bislang an der Netzentnahmestelle gewährte Entlastungskontingent absolut sowie als Prozentsatz in Relation zu dem Referenzwert, der dem Entlastungskontingent nach § 6 zugrunde liegt, den dem Entlastungskontingent zugrunde liegenden Referenzwert sowie die Angabe, auf welcher Basis dieser gebildet wurde, die Höhe der dem Letztverbraucher im Abrechnungszeitraum gewährten Entlastungsbeträge, sofern einschlägig, den Schätzbetrag nach § 5 Absatz 2 Satz 2 Nummer 2 Buchstabe b, sofern einschlägig, die vereinbarte monatliche Verteilung des Entlastungskontingents, dem Letztverbraucher in der Schlussrechnung die Angaben nach Buchstabe a und
+aa) bilanzkreisscharf
+
+aaa) die an Letztverbraucher über das Netz gelieferten Strommengen insgesamt,
+
+bbb) die an Letztverbraucher über das Netz gelieferten Strommengen, für die ein Arbeitspreis oberhalb des jeweiligen Referenzpreises nach § 5 Absatz 2 Satz 1 oder Absatz 3 mit dem Letztverbraucher vereinbart ist und die nach § 4 in Verbindung mit § 6 zu entlasten sind,
+
+ccc) die den Letztverbrauchern gewährten jeweiligen monatlichen Entlastungsbeträge,
+
+bb) den gewichteten Durchschnittspreis für die über das Netz gelieferten Strommengen nach Doppelbuchstabe aa Dreifachbuchstabe bbb insgesamt sowie aufgeschlüsselt nach
+
+aaa) den vom Elektrizitätsversorgungsunternehmen angebotenen Preissegmenten,
+
+bbb) dem jeweils geltenden Referenzpreis nach § 5 Absatz 2 Satz 1 oder Absatz 3,
+
+b) unverzüglich nach der Endabrechnung nach § 12, jeweils bis zum 31. Mai eines Kalenderjahres zusammengefasst die Endabrechnung der im Vorjahr gewährten Entlastungsbeträge,
+
+2. der Prüfbehörde
+
+a) auf Verlangen letztverbraucher- und netzentnahmestellenbezogen
+
+aa) die Endabrechnungen und Buchungsbelege der gewährten oder zurückgeforderten Entlastungsbeträge,
+
+bb) die zwischen Letztverbraucher und Elektrizitätsversorgungsunternehmen bestehende Preisvereinbarung sowie etwaige Preisanpassungen mit den jeweiligen Zeiträumen ihrer Geltung,
+
+b) sämtliche Letztverbraucher mit Namen und Anschrift,
+
+aa) deren Vorbehalt der Rückforderung das Elektrizitätsversorgungsunternehmen nach § 4 Absatz 3 Satz 2 in den Fällen des § 12 Absatz 3 Nummer 2 Buchstabe b Doppelbuchstabe aa aufgehoben hat und
+
+bb) denen das Elektrizitätsversorgungsunternehmen insgesamt Entlastungsbeträge von mehr als 1 Million Euro gewährt hat,
+
+3. bei einem Lieferantenwechsel im Kalenderjahr 2023
+
+a) dem neuen Elektrizitätsversorgungsunternehmen, unverzüglich, spätestens innerhalb von sechs Wochen nach Beendigung des Energielieferungsverhältnisses,
+
+aa) das bislang an der Netzentnahmestelle gewährte Entlastungskontingent absolut sowie als Prozentsatz in Relation zu dem Referenzwert, der dem Entlastungskontingent nach § 6 zugrunde liegt,
+
+bb) den dem Entlastungskontingent zugrunde liegenden Referenzwert sowie die Angabe, auf welcher Basis dieser gebildet wurde,
+
+cc) die Höhe der dem Letztverbraucher im Abrechnungszeitraum gewährten Entlastungsbeträge,
+
+dd) sofern einschlägig, den Schätzbetrag nach § 5 Absatz 2 Satz 2 Nummer 2 Buchstabe b,
+
+ee) sofern einschlägig, die vereinbarte monatliche Verteilung des Entlastungskontingents,
+
+b) dem Letztverbraucher in der Schlussrechnung die Angaben nach Buchstabe a und
 
 4. Letztverbrauchern bei Neuabschlüssen von Energielieferverträgen die Informationen nach Absatz 2 in Textform.
 
@@ -722,9 +1075,27 @@ Betreiber von Stromerzeugungsanlagen, Netzbetreiber, Letztverbraucher, die Unter
 
 (1) Verteilernetzbetreiber müssen der Bundesnetzagentur
 
-1. die folgenden Angaben unverzüglich, nachdem sie verfügbar sind, zusammengefasst für jeden Abrechnungszeitraum mitteilen: a)gegliedert nach den in § 16 Absatz 1 gebildeten Anlagenkategorien soweit möglich die Strommenge, die von den an ihr Netz angeschlossenen Stromerzeugungsanlagen jeweils eingespeist worden ist, und auf Verlangen den stundenscharfen Lastverlauf, dabei ist die eingespeiste Strommenge um Anpassungen der Einspeisung nach § 13a Absatz 1 und § 14 Absatz 1 und 1c des Energiewirtschaftsgesetzes zu korrigieren; nach diesen Vorschriften angepasste anlagenscharfe Lastgänge sind auf Verlangen der Bundesnetzagentur stundenscharf zu benennen und auszuweisen,b)anlagenscharf den jeweiligen anzulegenden Wert,c)gegliedert nach den in § 16 Absatz 1 gebildeten Anlagenkategorien eine Übersicht der Stromerzeugungsanlagen, für die der Verteilernetzbetreiber eine Mitteilung des Betreibers der Stromerzeugungsanlage nach § 29 Absatz 2 Nummer 1 erhalten hat,d)gegliedert nach den in § 16 Absatz 1 gebildeten Anlagenkategorien eine Übersicht über die Zahlungen der einzelnen Betreiber von Stromerzeugungsanlagen,e)die Summe der nach Teil 3 von den Betreibern von Stromerzeugungsanlagen vereinnahmten Abschöpfungsbeträge,f)die Zahl der in ihrem Netz vorhandenen Entnahmestellen, aufgeschlüsselt nach dem zu dieser Entnahmestelle bekannten Letztverbrauch, wobei dieser Verbrauch in Spannen pro Kalenderjahr wie folgt anzugeben ist: 0 bis 10 000 Kilowattstunden, 10 001 bis 100 000 Kilowattstunden, 100 001 bis 2 000 000 Kilowattstunden, mehr als 2 000 000 Kilowattstunden, gegliedert nach den in § 16 Absatz 1 gebildeten Anlagenkategorien soweit möglich die Strommenge, die von den an ihr Netz angeschlossenen Stromerzeugungsanlagen jeweils eingespeist worden ist, und auf Verlangen den stundenscharfen Lastverlauf, dabei ist die eingespeiste Strommenge um Anpassungen der Einspeisung nach § 13a Absatz 1 und § 14 Absatz 1 und 1c des Energiewirtschaftsgesetzes zu korrigieren; nach diesen Vorschriften angepasste anlagenscharfe Lastgänge sind auf Verlangen der Bundesnetzagentur stundenscharf zu benennen und auszuweisen, anlagenscharf den jeweiligen anzulegenden Wert, gegliedert nach den in § 16 Absatz 1 gebildeten Anlagenkategorien eine Übersicht der Stromerzeugungsanlagen, für die der Verteilernetzbetreiber eine Mitteilung des Betreibers der Stromerzeugungsanlage nach § 29 Absatz 2 Nummer 1 erhalten hat, gegliedert nach den in § 16 Absatz 1 gebildeten Anlagenkategorien eine Übersicht über die Zahlungen der einzelnen Betreiber von Stromerzeugungsanlagen, die Summe der nach Teil 3 von den Betreibern von Stromerzeugungsanlagen vereinnahmten Abschöpfungsbeträge, die Zahl der in ihrem Netz vorhandenen Entnahmestellen, aufgeschlüsselt nach dem zu dieser Entnahmestelle bekannten Letztverbrauch, wobei dieser Verbrauch in Spannen pro Kalenderjahr wie folgt anzugeben ist: 0 bis 10 000 Kilowattstunden, 10 001 bis 100 000 Kilowattstunden, 100 001 bis 2 000 000 Kilowattstunden, mehr als 2 000 000 Kilowattstunden,
+1. die folgenden Angaben unverzüglich, nachdem sie verfügbar sind, zusammengefasst für jeden Abrechnungszeitraum mitteilen:
 
-2. bis zum 31. Mai eines Jahres die Endabrechnung für das jeweils vorangegangene Kalenderjahr vorlegen a)für jede einzelne Stromerzeugungsanlage unter Angabe der eindeutigen Nummer des Registers sowie zusammengefasst; § 24 Absatz 3 des Erneuerbare-Energien-Gesetzes ist entsprechend anzuwenden,b)für jede einzelne Entnahmestelle unter Angabe der für diese Entnahmestelle geltenden Identifikationsnummer sowie zusammengefasst undc)für die auszugleichenden Mehrkosten nach § 22 Absatz 2. für jede einzelne Stromerzeugungsanlage unter Angabe der eindeutigen Nummer des Registers sowie zusammengefasst; § 24 Absatz 3 des Erneuerbare-Energien-Gesetzes ist entsprechend anzuwenden, für jede einzelne Entnahmestelle unter Angabe der für diese Entnahmestelle geltenden Identifikationsnummer sowie zusammengefasst und für die auszugleichenden Mehrkosten nach § 22 Absatz 2.
+a) gegliedert nach den in § 16 Absatz 1 gebildeten Anlagenkategorien soweit möglich die Strommenge, die von den an ihr Netz angeschlossenen Stromerzeugungsanlagen jeweils eingespeist worden ist, und auf Verlangen den stundenscharfen Lastverlauf, dabei ist die eingespeiste Strommenge um Anpassungen der Einspeisung nach § 13a Absatz 1 und § 14 Absatz 1 und 1c des Energiewirtschaftsgesetzes zu korrigieren; nach diesen Vorschriften angepasste anlagenscharfe Lastgänge sind auf Verlangen der Bundesnetzagentur stundenscharf zu benennen und auszuweisen,
+
+b) anlagenscharf den jeweiligen anzulegenden Wert,
+
+c) gegliedert nach den in § 16 Absatz 1 gebildeten Anlagenkategorien eine Übersicht der Stromerzeugungsanlagen, für die der Verteilernetzbetreiber eine Mitteilung des Betreibers der Stromerzeugungsanlage nach § 29 Absatz 2 Nummer 1 erhalten hat,
+
+d) gegliedert nach den in § 16 Absatz 1 gebildeten Anlagenkategorien eine Übersicht über die Zahlungen der einzelnen Betreiber von Stromerzeugungsanlagen,
+
+e) die Summe der nach Teil 3 von den Betreibern von Stromerzeugungsanlagen vereinnahmten Abschöpfungsbeträge,
+
+f) die Zahl der in ihrem Netz vorhandenen Entnahmestellen, aufgeschlüsselt nach dem zu dieser Entnahmestelle bekannten Letztverbrauch, wobei dieser Verbrauch in Spannen pro Kalenderjahr wie folgt anzugeben ist: 0 bis 10 000 Kilowattstunden, 10 001 bis 100 000 Kilowattstunden, 100 001 bis 2 000 000 Kilowattstunden, mehr als 2 000 000 Kilowattstunden,
+
+2. bis zum 31. Mai eines Jahres die Endabrechnung für das jeweils vorangegangene Kalenderjahr vorlegen
+
+a) für jede einzelne Stromerzeugungsanlage unter Angabe der eindeutigen Nummer des Registers sowie zusammengefasst; § 24 Absatz 3 des Erneuerbare-Energien-Gesetzes ist entsprechend anzuwenden,
+
+b) für jede einzelne Entnahmestelle unter Angabe der für diese Entnahmestelle geltenden Identifikationsnummer sowie zusammengefasst und
+
+c) für die auszugleichenden Mehrkosten nach § 22 Absatz 2.
 
 (2) Verteilernetzbetreiber müssen die Informationen nach Absatz 1 Nummer 1 Buchstabe a und Nummer 2 zeitgleich dem vorgelagerten Übertragungsnetzbetreiber mitteilen.
 
@@ -734,9 +1105,17 @@ Betreiber von Stromerzeugungsanlagen, Netzbetreiber, Letztverbraucher, die Unter
 
 (1) Die Übertragungsnetzbetreiber übermitteln der Bundesnetzagentur
 
-1. unverzüglich, nachdem sie verfügbar sind a)nach Ablauf eines Kalendermonats sämtliche zur Aufgabenerfüllung erforderlichen Angaben, insbesondere über bei ihnen eingegangene Zahlungen der Verteilernetzbetreiber, die auf von den Verteilernetzbetreibern vereinnahmte Abschöpfungsbeträge nach Teil 3 entfallen,b)die Angaben nach § 31 Absatz 1 Nummer 1 zusammengefasst,c)die Angaben nach § 31 Absatz 1 Nummer 1 zusammen mit der Firma und der Anschrift des Elektrizitätsversorgungsunternehmens für die 5 Prozent aller in diesem Monat meldenden Elektrizitätsversorgungsunternehmen, deren gewichteter Durchschnittspreis nach § 31 Absatz 1 Nummer 1 Buchstabe a Doppelbuchstabe bb am weitesten oberhalb des einschlägigen Referenzpreises nach § 5 Absatz 2 Satz 1 oder Absatz 3 liegt, nach Ablauf eines Kalendermonats sämtliche zur Aufgabenerfüllung erforderlichen Angaben, insbesondere über bei ihnen eingegangene Zahlungen der Verteilernetzbetreiber, die auf von den Verteilernetzbetreibern vereinnahmte Abschöpfungsbeträge nach Teil 3 entfallen, die Angaben nach § 31 Absatz 1 Nummer 1 zusammengefasst, die Angaben nach § 31 Absatz 1 Nummer 1 zusammen mit der Firma und der Anschrift des Elektrizitätsversorgungsunternehmens für die 5 Prozent aller in diesem Monat meldenden Elektrizitätsversorgungsunternehmen, deren gewichteter Durchschnittspreis nach § 31 Absatz 1 Nummer 1 Buchstabe a Doppelbuchstabe bb am weitesten oberhalb des einschlägigen Referenzpreises nach § 5 Absatz 2 Satz 1 oder Absatz 3 liegt,
+1. unverzüglich, nachdem sie verfügbar sind
+
+a) nach Ablauf eines Kalendermonats sämtliche zur Aufgabenerfüllung erforderlichen Angaben, insbesondere über bei ihnen eingegangene Zahlungen der Verteilernetzbetreiber, die auf von den Verteilernetzbetreibern vereinnahmte Abschöpfungsbeträge nach Teil 3 entfallen,
+
+b) die Angaben nach § 31 Absatz 1 Nummer 1 zusammengefasst,
+
+c) die Angaben nach § 31 Absatz 1 Nummer 1 zusammen mit der Firma und der Anschrift des Elektrizitätsversorgungsunternehmens für die 5 Prozent aller in diesem Monat meldenden Elektrizitätsversorgungsunternehmen, deren gewichteter Durchschnittspreis nach § 31 Absatz 1 Nummer 1 Buchstabe a Doppelbuchstabe bb am weitesten oberhalb des einschlägigen Referenzpreises nach § 5 Absatz 2 Satz 1 oder Absatz 3 liegt,
 
 2. bis zum 31. Juli zusammengefasst die Angaben nach § 31 Absatz 1 Nummer 1 Buchstabe b.
+
+Die Angaben nach Satz 1 Nummer 1 Buchstabe b und c und Nummer 2 haben die Übertragungsnetzbetreiber zeitgleich mit der Übermittlung an die Bundesnetzagentur auch der Prüfbehörde zu übermitteln. Die Prüfbehörde kann diese Angaben auf Anfrage auch dem Bundeskartellamt übermitteln, soweit dies zur Wahrnehmung seiner Aufgaben nach § 39 erforderlich ist.
 
 (2) Soweit Stromerzeugungsanlagen direkt an das Netz des regelzonenverantwortlichen Übertragungsnetzbetreibers angeschlossen sind, ist § 32 Absatz 1 entsprechend anzuwenden.
 
@@ -749,6 +1128,8 @@ Die zusammengefassten Endabrechnungen der Elektrizitätsversorgungsunternehmen n
 1. die höchstrichterliche Rechtsprechung und
 
 2. die Entscheidungen der Bundesnetzagentur nach § 40.
+
+Für die Prüfungen nach diesem Gesetz sind § 319 Absatz 2 bis 4, § 319b Absatz 1, § 320 Absatz 2 und § 323 des Handelsgesetzbuches entsprechend anzuwenden. Erfolgen die Prüfungen durch einen genossenschaftlichen Prüfungsverband, sind abweichend von Satz 4 § 55 Absatz 2, § 57 Absatz 1 Satz 1 und § 62 Absatz 1, 2, 4 und 5 des Genossenschaftsgesetzes entsprechend anzuwenden.
 
 ### § 35 — Formularvorgaben und digitale Übermittlung
 
@@ -784,6 +1165,8 @@ Die Länder müssen dem Bundesministerium für Wirtschaft und Klimaschutz unverz
 
 2. die Erklärungen nach Absatz 1 Satz 2.
 
+Erfolgt bis zum 31. Juli 2023 kein Nachweis, haben Letztverbraucher nur einen Anspruch auf Gesamtentlastung nach diesem Gesetz und dem Erdgas-Wärme-Preisbremsengesetzes in Höhe von bis zu 2 Millionen Euro. Die Prüfbehörde hat übersteigende Entlastungsbeträge im Fall von Satz 2 zurückzufordern. Die Rückzahlungsbeträge sind entsprechend § 49a Absatz 3 Satz 1 des Verwaltungsverfahrensgesetzes zu verzinsen.
+
 (3) Im Rahmen eines Abschlussberichts legt der Letztverbraucher, der unter Absatz 1 Satz 2 fällt, der Prüfbehörde einen durch Prüfer testierten Nachweis vor, der die Arbeitsplatzentwicklung darstellt. Im Fall eines Arbeitsplatzabbaus sind die Gründe dafür darzulegen. Sollte der Letztverbraucher Investitionen nach Absatz 4 Satz 2 Nummer 3 getätigt haben, ist ein entsprechender Investitionsplan dem Abschlussbericht beizufügen.
 
 (4) Die Prüfbehörde soll nach pflichtgemäßem Ermessen die gewährte Entlastung, die 2 Millionen Euro übersteigt, ganz oder teilweise zurückfordern, wenn der Letztverbraucher die Verpflichtung nach Absatz 1 Satz 2 Nummer 2 nicht erfüllt. Dabei berücksichtigt die Prüfbehörde insbesondere folgende Grundsätze:
@@ -795,6 +1178,8 @@ Die Länder müssen dem Bundesministerium für Wirtschaft und Klimaschutz unverz
 3. Eine Unterschreitung der vereinbarten oder zugesicherten Zahl an zu erhaltenen Arbeitsplatz-Vollzeitäquivalenten um bis zu 50 Prozent kann durch Investitionen in Höhe von mindestens 50 Prozent der Summe des nach diesem Gesetz, dem Erdgas-Wärme-Preisbremsengesetz und dem Energiekostendämpfungsprogramm erhaltenen Förderbetrags ausgeglichen werden. Die Höhe der Investition soll zu einem Anstieg der Investitionsquote des Letztverbrauchers um mindestens 20 Prozent im Zeitraum der Jahre 2023 bis 2026 gegenüber dem Zeitraum der Jahre 2019 bis 2021 beitragen. Die Investition soll eine der Anforderungen nach Randnummer 33 des „Befristeten Krisenrahmens für staatliche Beihilfen zur Stützung der Wirtschaft infolge der Aggression Russlands gegen die Ukraine“ der Europäischen Kommission vom 28. Oktober 2022 erfüllen oder einen wesentlichen Beitrag zur Erfüllung der Ziele leisten, die in Artikel 9 der Verordnung (EU) 2020/852 des Europäischen Parlaments und des Rates vom 18. Juni 2020 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen und zur Änderung der Verordnung (EU) 2019/2088 (ABl. L 198 vom 22.6.2020, S. 13; L 156 vom 9.6.2022, S. 159), die zuletzt durch die Delegierte Verordnung (EU) 2021/2178 (ABl. L 443 vom 10.12.2021, S. 9) geändert worden ist, genannt sind.
 
 4. Die wirtschaftliche Situation des Letztverbrauchers und seines Wirtschaftszweiges ist bei der Entscheidung zu beachten.
+
+Die Rückzahlungsbeträge sind entsprechend § 49a Absatz 3 Satz 1 des Verwaltungsverfahrensgesetzes zu verzinsen, die Prüfbehörde kann von der Geltendmachung des Zinsanspruchs entsprechend § 49a Absatz 3 Satz 2 des Verwaltungsverfahrensgesetzes absehen.
 
 ### § 37a — Boni- und Dividendenverbot
 
@@ -814,7 +1199,11 @@ Die Länder müssen dem Bundesministerium für Wirtschaft und Klimaschutz unverz
 
 (8) Im Sinne dieses Paragraphen ist oder sind
 
-1. „Unternehmen“ a)Unternehmen nach § 2 Nummer 25, soweit sie selbst eine Entlastungssumme von mehr als 25 Millionen Euro oder 50 Millionen Euro beziehen,b)verbundene Unternehmen nach § 2 Nummer 28 einschließlich der Muttergesellschaft, soweit die von ihnen nach § 2 Nummer 28 beherrschten oder gehaltenen Unternehmen insgesamt eine Entlastungssumme von mehr als 25 Millionen Euro oder 50 Millionen Euro Entlastungssumme beziehen. Unternehmen nach § 2 Nummer 25, soweit sie selbst eine Entlastungssumme von mehr als 25 Millionen Euro oder 50 Millionen Euro beziehen, verbundene Unternehmen nach § 2 Nummer 28 einschließlich der Muttergesellschaft, soweit die von ihnen nach § 2 Nummer 28 beherrschten oder gehaltenen Unternehmen insgesamt eine Entlastungssumme von mehr als 25 Millionen Euro oder 50 Millionen Euro Entlastungssumme beziehen.
+1. „Unternehmen“
+
+a) Unternehmen nach § 2 Nummer 25, soweit sie selbst eine Entlastungssumme von mehr als 25 Millionen Euro oder 50 Millionen Euro beziehen,
+
+b) verbundene Unternehmen nach § 2 Nummer 28 einschließlich der Muttergesellschaft, soweit die von ihnen nach § 2 Nummer 28 beherrschten oder gehaltenen Unternehmen insgesamt eine Entlastungssumme von mehr als 25 Millionen Euro oder 50 Millionen Euro Entlastungssumme beziehen.
 
 2. „gewähren“, das Versprechen, das Auszahlen, das Begründen, auch in bedingter oder sonstiger Form, und das Inaussichtstellen.
 
@@ -834,11 +1223,15 @@ Letztverbraucher, die Unternehmen sind, Elektrizitätsversorgungsunternehmen und
 
 2. vom Elektrizitätsversorgungsunternehmen im regulatorischen Sinn nicht beeinflussbaren Preis- und Kostenbestandteilen.
 
+Eine sachliche Rechtfertigung scheidet aus, soweit ein Anstieg der Beschaffungskosten ursächlich auf einer Veräußerung vor dem 25. November 2022 beschaffter Energiemengen und teurerer Wiederbeschaffung beruht.
+
 (2) Das Bundeskartellamt kann ein Elektrizitätsversorgungsunternehmen, das seine Verhaltensmöglichkeiten zur Erzielung von Erstattungs- und Vorauszahlungsansprüchen im Sinn des Absatzes 1 missbräuchlich ausnutzt, verpflichten, sein missbräuchliches Handeln abzustellen. Es kann dem Elektrizitätsversorgungsunternehmen alle Maßnahmen aufgeben, die erforderlich sind, um das missbräuchliche Handeln wirksam abzustellen. Es kann insbesondere
 
 1. anordnen, dass die Erstattungen nach § 20 und Vorauszahlungen nach § 22a von dem Elektrizitätsversorgungsunternehmen ganz oder teilweise an die Übertragungsnetzbetreiber zurückzuerstatten sind sowie
 
 2. die Abschöpfung sonstiger wirtschaftlicher Vorteile des Elektrizitätsversorgungsunternehmens anordnen und dem Elektrizitätsversorgungsunternehmen die Zahlung des entsprechenden Geldbetrags auferlegen.
+
+Die Höhe des Rückerstattungsbetrags und des wirtschaftlichen Vorteils kann geschätzt werden. Der abzuführende Geldbetrag ist zahlenmäßig zu bestimmen. Eine Weitergabe wirtschaftlicher Vorteile des Elektrizitätsversorgungsunternehmens an Letztverbraucher oder Dritte bleibt außer Betracht. Maßnahmen des Bundeskartellamtes sind als individuell zurechenbare öffentlich-rechtliche Leistungen gebührenpflichtig; die Höhe der Gebühr, mit der die Kosten, die mit der individuell zurechenbaren Leistung verbunden sind, gedeckt werden sollen, darf 50 000 Euro nicht übersteigen. Die §§ 32b, 50e, 50f, 86a, 91, 92, 94, 95 sowie die Vorschriften des dritten Kapitels des zweiten Teils und des ersten Kapitels des dritten Teils des Gesetzes gegen Wettbewerbsbeschränkungen sind entsprechend anzuwenden. Dies gilt auch für die von ihnen in Bezug genommenen und auf sie verweisenden Vorschriften. Die §§ 59, 59a und 59b des Gesetzes gegen Wettbewerbsbeschränkungen sind mit der Maßgabe anzuwenden, dass das Auskunftsverlangen einen gegen konkrete Elektrizitätsversorgungsunternehmen gerichteten Anfangsverdacht eines missbräuchlichen Verhaltens nicht voraussetzt. Das Bundeskartellamt und die in § 2 Nummer 17 und 24 benannten Stellen können zur Erfüllung ihrer Aufgaben nach diesem Gesetz in entsprechender Anwendung von § 50f Absatz 1 des Gesetzes gegen Wettbewerbsbeschränkungen Informationen austauschen. Rechtsbehelfe gegen die Abstellungsverfügungen nach Satz 2 oder die Anordnungen nach Satz 3 Nummer 1 haben keine aufschiebende Wirkung.
 
 (3) Die Vorschriften des Gesetzes gegen Wettbewerbsbeschränkungen bleiben anwendbar. Die Aufgaben und Zuständigkeiten der Kartellbehörden bleiben unberührt.
 
@@ -848,9 +1241,25 @@ Letztverbraucher, die Unternehmen sind, Elektrizitätsversorgungsunternehmen und
 
 (1) Die Bundesnetzagentur hat vorbehaltlich weiterer Aufgaben, die ihr durch Rechtsverordnung aufgrund dieses Gesetzes übertragen werden, die Aufgabe zu überwachen, dass
 
-1. die Betreiber von Stromerzeugungsanlagen ordnungsgemäß nach den Vorgaben dieses Gesetzes a)ihren Mitteilungspflichten nach § 29 nachkommen,b)die nach Teil 3 abzuführenden Überschusserlöse ermitteln,c)ihre Zahlungspflicht nach § 14 Absatz 1 erfüllen undd)ihren sonstigen Pflichten nach diesem Gesetz nachkommen, ihren Mitteilungspflichten nach § 29 nachkommen, die nach Teil 3 abzuführenden Überschusserlöse ermitteln, ihre Zahlungspflicht nach § 14 Absatz 1 erfüllen und ihren sonstigen Pflichten nach diesem Gesetz nachkommen,
+1. die Betreiber von Stromerzeugungsanlagen ordnungsgemäß nach den Vorgaben dieses Gesetzes
 
-2. die Netzbetreiber ordnungsgemäß nach den Vorgaben dieses Gesetzes a)ihren Kontoführungs-, Mitteilungs- und Veröffentlichungspflichten nach Teil 5 nachkommen,b)die nach Teil 3 von den Betreibern von Stromerzeugungsanlagen abzuführenden Überschusserlöse vereinnahmen,c)den Ausgleichsmechanismus nach Teil 4 durchführen undd)ihren sonstigen Pflichten nach diesem Gesetz nachkommen, ihren Kontoführungs-, Mitteilungs- und Veröffentlichungspflichten nach Teil 5 nachkommen, die nach Teil 3 von den Betreibern von Stromerzeugungsanlagen abzuführenden Überschusserlöse vereinnahmen, den Ausgleichsmechanismus nach Teil 4 durchführen und ihren sonstigen Pflichten nach diesem Gesetz nachkommen,
+a) ihren Mitteilungspflichten nach § 29 nachkommen,
+
+b) die nach Teil 3 abzuführenden Überschusserlöse ermitteln,
+
+c) ihre Zahlungspflicht nach § 14 Absatz 1 erfüllen und
+
+d) ihren sonstigen Pflichten nach diesem Gesetz nachkommen,
+
+2. die Netzbetreiber ordnungsgemäß nach den Vorgaben dieses Gesetzes
+
+a) ihren Kontoführungs-, Mitteilungs- und Veröffentlichungspflichten nach Teil 5 nachkommen,
+
+b) die nach Teil 3 von den Betreibern von Stromerzeugungsanlagen abzuführenden Überschusserlöse vereinnahmen,
+
+c) den Ausgleichsmechanismus nach Teil 4 durchführen und
+
+d) ihren sonstigen Pflichten nach diesem Gesetz nachkommen,
 
 3. die Elektrizitätsversorgungsunternehmen ordnungsgemäß nach den Vorgaben dieses Gesetzes ihren Erstattungsanspruch gegenüber den Übertragungsnetzbetreibern abrechnen und
 
@@ -867,6 +1276,8 @@ Letztverbraucher, die Unternehmen sind, Elektrizitätsversorgungsunternehmen und
 1. seine Mitteilungspflicht nach § 29 Absatz 1 oder Absatz 2 verletzt oder
 
 2. seiner Zahlungspflicht nach § 14 Absatz 1 nicht nachkommt.
+
+Die Mitteilung nach Satz 1 muss auch dann erfolgen, wenn dem Netzbetreiber begründete Anhaltspunkte dafür vorliegen, dass ein Betreiber von Stromerzeugungsanlagen entgegen § 29 Absatz 1 oder Absatz 2 unrichtige oder unvollständige Angaben macht, die für die Höhe der abschöpfbaren Überschusserlöse erheblich sein können, oder seiner Zahlungspflicht nach § 14 Absatz 1 nicht ordnungsgemäß nachkommt.
 
 (3) Die Berechnung und Festsetzung des Geldbetrags nach Absatz 1 Satz 2 erfolgt auf der Grundlage der §§ 14 und 16 mit den Maßgaben, dass
 
@@ -924,6 +1335,8 @@ Letztverbraucher, die Unternehmen sind, Elektrizitätsversorgungsunternehmen und
 
 3. von mehr als 10 Millionen Euro kann abweichend von Absatz 2 Nummer 3 eine Ordnungswidrigkeit nach Absatz 1 Nummer 1 mit einer Geldbuße bis zu 1 Prozent
 
+des in dem der Behördenentscheidung vorausgegangenen Geschäftsjahres erzielten Gesamtumsatzes geahndet werden. Bei der Ermittlung des Gesamtumsatzes ist der weltweite Umsatz aller natürlichen und juristischen Personen sowie Personenvereinigungen zugrunde zu legen, die als wirtschaftliche Einheit operieren. Die Höhe des Gesamtumsatzes kann geschätzt werden.
+
 (4) Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten ist
 
 1. in den Fällen des Absatzes 1 Nummer 1, 2 und 7 das Bundeskartellamt,
@@ -972,7 +1385,13 @@ Die gesetzlichen Vertreter juristischer Personen sowie von nicht rechtsfähigen 
 
 (3) Die Prüfbehörde hat vorbehaltlich weiterer Aufgaben, die ihr durch Rechtsverordnung aufgrund dieses Gesetzes übertragen werden, die Aufgaben zu überwachen, dass
 
-1. die Elektrizitätsversorgungsunternehmen ordnungsgemäß nach den Vorgaben dieses Gesetzes a)den Entlastungsbetrag nach Teil 2 dieses Gesetzes berechnen, auszahlen und endabrechnen, dabei insbesondere die Höchstwerte nach den §§ 9 und 10 einhalten sowie etwaige Rückforderungen im Rahmen der Endabrechnung nach § 12 erheben,b)ihren Mitteilungspflichten nach § 31 nachkommen undc)ihren sonstigen Pflichten nach diesem Gesetz nachkommen, den Entlastungsbetrag nach Teil 2 dieses Gesetzes berechnen, auszahlen und endabrechnen, dabei insbesondere die Höchstwerte nach den §§ 9 und 10 einhalten sowie etwaige Rückforderungen im Rahmen der Endabrechnung nach § 12 erheben, ihren Mitteilungspflichten nach § 31 nachkommen und ihren sonstigen Pflichten nach diesem Gesetz nachkommen,
+1. die Elektrizitätsversorgungsunternehmen ordnungsgemäß nach den Vorgaben dieses Gesetzes
+
+a) den Entlastungsbetrag nach Teil 2 dieses Gesetzes berechnen, auszahlen und endabrechnen, dabei insbesondere die Höchstwerte nach den §§ 9 und 10 einhalten sowie etwaige Rückforderungen im Rahmen der Endabrechnung nach § 12 erheben,
+
+b) ihren Mitteilungspflichten nach § 31 nachkommen und
+
+c) ihren sonstigen Pflichten nach diesem Gesetz nachkommen,
 
 2. die sonstigen Letztverbraucher nach § 7 ordnungsgemäß nach den Vorgaben dieses Gesetz den Entlastungsbetrag nach § 7 berechnen, von den Übertragungsnetzbetreibern verlangen und endabrechnen, dabei insbesondere die Höchstwerte nach den §§ 9 und 10 einhalten sowie etwaig zu viel erhaltene Entlastungsbeträge zurückzahlen,
 
@@ -986,9 +1405,19 @@ Die gesetzlichen Vertreter juristischer Personen sowie von nicht rechtsfähigen 
 
 (1) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates
 
-1. den zeitlichen Anwendungsbereich des Teils 2 bis zum 30. April 2024 zu verlängern und die hierfür erforderlichen Bestimmungen zu regeln, wobei sie zwischen verschiedenen Gruppen von Letztverbrauchern unterscheiden kann, dabei kann sie insbesondere a)die Berechnung der krisenbedingten Energiemehrkosten nach § 2 Nummer 11 und Anlage 1, die Höhe und Berechnung des Differenzbetrags nach § 5, des Entlastungskontingents nach § 6 und der Höchstgrenzen nach § 9 neu bestimmen, soweit dies für die beihilferechtliche Genehmigung der Entlastung erforderlich ist, undb)die erforderlichen Nachweis-, Informations- und Mitteilungspflichten regeln, die Berechnung der krisenbedingten Energiemehrkosten nach § 2 Nummer 11 und Anlage 1, die Höhe und Berechnung des Differenzbetrags nach § 5, des Entlastungskontingents nach § 6 und der Höchstgrenzen nach § 9 neu bestimmen, soweit dies für die beihilferechtliche Genehmigung der Entlastung erforderlich ist, und die erforderlichen Nachweis-, Informations- und Mitteilungspflichten regeln,
+1. den zeitlichen Anwendungsbereich des Teils 2 bis zum 30. April 2024 zu verlängern und die hierfür erforderlichen Bestimmungen zu regeln, wobei sie zwischen verschiedenen Gruppen von Letztverbrauchern unterscheiden kann, dabei kann sie insbesondere
 
-2. den zeitlichen Anwendungsbereich des Teils 3 abweichend von § 13 Absatz 1 zu regeln und unter Beachtung der Voraussetzungen des § 13 Absatz 2 Satz 3 und der Höchstdauer nach § 13 Absatz 2 Satz 4 zu bestimmen, dass Teil 3 auch anzuwenden ist auf a)Strommengen, die nach dem 30. Juni 2023 im Bundesgebiet erzeugt wurden, oderb)Absicherungsgeschäfte, die nach dem 30. Juni 2023 im Bundesgebiet ganz oder teilweise erfüllt werden müssen;im Fall einer Verlängerung des zeitlichen Anwendungsbereichs über den 31. Dezember 2023 hinaus kann die Bundesregierung in dieser Verordnung auch die Werte neu bestimmen, bei deren Überschreitung Überschusserlöse im Sinn des § 16 Absatz 1 vorliegen; für Stromerzeugungsanlagen, die Strom auf der Basis von Abfall erzeugen, müssen neue Werte bestimmt werden. Strommengen, die nach dem 30. Juni 2023 im Bundesgebiet erzeugt wurden, oder Absicherungsgeschäfte, die nach dem 30. Juni 2023 im Bundesgebiet ganz oder teilweise erfüllt werden müssen;
+a) die Berechnung der krisenbedingten Energiemehrkosten nach § 2 Nummer 11 und Anlage 1, die Höhe und Berechnung des Differenzbetrags nach § 5, des Entlastungskontingents nach § 6 und der Höchstgrenzen nach § 9 neu bestimmen, soweit dies für die beihilferechtliche Genehmigung der Entlastung erforderlich ist, und
+
+b) die erforderlichen Nachweis-, Informations- und Mitteilungspflichten regeln,
+
+2. den zeitlichen Anwendungsbereich des Teils 3 abweichend von § 13 Absatz 1 zu regeln und unter Beachtung der Voraussetzungen des § 13 Absatz 2 Satz 3 und der Höchstdauer nach § 13 Absatz 2 Satz 4 zu bestimmen, dass Teil 3 auch anzuwenden ist auf
+
+a) Strommengen, die nach dem 30. Juni 2023 im Bundesgebiet erzeugt wurden, oder
+
+b) Absicherungsgeschäfte, die nach dem 30. Juni 2023 im Bundesgebiet ganz oder teilweise erfüllt werden müssen;
+
+im Fall einer Verlängerung des zeitlichen Anwendungsbereichs über den 31. Dezember 2023 hinaus kann die Bundesregierung in dieser Verordnung auch die Werte neu bestimmen, bei deren Überschreitung Überschusserlöse im Sinn des § 16 Absatz 1 vorliegen; für Stromerzeugungsanlagen, die Strom auf der Basis von Abfall erzeugen, müssen neue Werte bestimmt werden.
 
 (2) Die Rechtsverordnungen aufgrund des Absatzes 1 bedürfen der Zustimmung des Bundestages. Der Bundestag kann seine Zustimmung davon abhängig machen, dass seine Änderungswünsche übernommen werden. Übernimmt der Verordnungsgeber die Änderungen, ist eine erneute Beschlussfassung durch den Bundestag nicht erforderlich. Hat sich der Bundestag nach Ablauf von drei Sitzungswochen seit Eingang der Rechtsverordnung nicht abschließend mit ihr befasst, gilt seine Zustimmung zu der unveränderten Rechtsverordnung als erteilt.
 
@@ -1004,13 +1433,27 @@ Die gesetzlichen Vertreter juristischer Personen sowie von nicht rechtsfähigen 
 
 3. abweichend oder zusätzlich zu den Nachweisvorgaben nach § 11 Absatz 2 dieses Gesetzes und nach § 19 Absatz 2 des Erdgas-Wärme-Preisbremsengesetzes weitere Vorgaben zu den im Rahmen des Verfahrens nach § 11 dieses Gesetzes und nach § 19 des Erdgas-Wärme-Preisbremsengesetzes beizubringenden Nachweisen näher zu bestimmen,
 
-4. näher zu bestimmen und auszugestalten: a)das Verfahren, nach dem die Prüfbehörde die Geltendmachung der Rückforderungsansprüche und die Korrektur der Entlastungen nach § 11 Absatz 7 dieses Gesetzes und § 19 Absatz 7 des Erdgas-Wärme-Preisbremsengesetzes anordnet, sowie Vorgaben zum Inhalt der Anordnung in Bezug auf die gerichtliche oder außergerichtliche Geltendmachung der Rückforderungsansprüche durch Lieferanten oder Elektrizitätsversorgungsunternehmen,b)Vorgaben, nach denen ein Lieferant oder Elektrizitätsversorgungsunternehmen einen Rückforderungsanspruch nach § 12 Absatz 2a oder Absatz 4 dieses Gesetzes oder § 20 Absatz 1a oder Absatz 3 des Erdgas-Wärme-Preisbremsengesetzes außergerichtlich sowie gerichtlich geltend macht, hiermit verbundene Rechtsfolgen, die an die Verletzung dieser Vorgaben geknüpft sind, sowie Vorgaben zur Stellung eines Antrags durch den Lieferanten oder das Elektrizitätsversorgungsunternehmen zur Eröffnung eines Insolvenzverfahrens gegen den Letztverbraucher oder Kunden,c)das Verfahren, nach dem die Prüfbehörde nach § 11 Absatz 10 Satz 1 dieses Gesetzes und § 19 Absatz 10 Satz 1 des Erdgas-Wärme-Preisbremsengesetzes einen Letztverbraucher oder Kunde auffordert, die die jeweiligen Höchstgrenzen übersteigenden Entlastungen an die Prüfbehörde oder den Bund auszukehren, insbesondere ob die Aufforderung durch Verwaltungsakt oder auf zivilrechtlichem Weg zu erfolgen hat,d)das Verfahren, nach dem ein Letztverbraucher oder Kunde die die jeweiligen Höchstgrenzen übersteigenden Entlastungen auf Basis einer Aufforderung nach § 11 Absatz 10 Satz 1 dieses Gesetzes und § 19 Absatz 10 Satz 1 des Erdgas-Wärme-Preisbremsengesetzes an die Prüfbehörde oder den Bund auskehrt, Vorgaben zur außergerichtlichen und gerichtlichen Geltendmachung des Auskehrverlangens, Vorgaben zu den Rechtsfolgen, sofern ein Letztverbraucher oder Kunde die Entlastungen auskehrt, sowie Vorgaben zur Stellung eines Antrags durch die Prüfbehörde zur Eröffnung eines Insolvenzverfahrens gegen den Letztverbraucher oder Kunden. das Verfahren, nach dem die Prüfbehörde die Geltendmachung der Rückforderungsansprüche und die Korrektur der Entlastungen nach § 11 Absatz 7 dieses Gesetzes und § 19 Absatz 7 des Erdgas-Wärme-Preisbremsengesetzes anordnet, sowie Vorgaben zum Inhalt der Anordnung in Bezug auf die gerichtliche oder außergerichtliche Geltendmachung der Rückforderungsansprüche durch Lieferanten oder Elektrizitätsversorgungsunternehmen, Vorgaben, nach denen ein Lieferant oder Elektrizitätsversorgungsunternehmen einen Rückforderungsanspruch nach § 12 Absatz 2a oder Absatz 4 dieses Gesetzes oder § 20 Absatz 1a oder Absatz 3 des Erdgas-Wärme-Preisbremsengesetzes außergerichtlich sowie gerichtlich geltend macht, hiermit verbundene Rechtsfolgen, die an die Verletzung dieser Vorgaben geknüpft sind, sowie Vorgaben zur Stellung eines Antrags durch den Lieferanten oder das Elektrizitätsversorgungsunternehmen zur Eröffnung eines Insolvenzverfahrens gegen den Letztverbraucher oder Kunden, das Verfahren, nach dem die Prüfbehörde nach § 11 Absatz 10 Satz 1 dieses Gesetzes und § 19 Absatz 10 Satz 1 des Erdgas-Wärme-Preisbremsengesetzes einen Letztverbraucher oder Kunde auffordert, die die jeweiligen Höchstgrenzen übersteigenden Entlastungen an die Prüfbehörde oder den Bund auszukehren, insbesondere ob die Aufforderung durch Verwaltungsakt oder auf zivilrechtlichem Weg zu erfolgen hat, das Verfahren, nach dem ein Letztverbraucher oder Kunde die die jeweiligen Höchstgrenzen übersteigenden Entlastungen auf Basis einer Aufforderung nach § 11 Absatz 10 Satz 1 dieses Gesetzes und § 19 Absatz 10 Satz 1 des Erdgas-Wärme-Preisbremsengesetzes an die Prüfbehörde oder den Bund auskehrt, Vorgaben zur außergerichtlichen und gerichtlichen Geltendmachung des Auskehrverlangens, Vorgaben zu den Rechtsfolgen, sofern ein Letztverbraucher oder Kunde die Entlastungen auskehrt, sowie Vorgaben zur Stellung eines Antrags durch die Prüfbehörde zur Eröffnung eines Insolvenzverfahrens gegen den Letztverbraucher oder Kunden.
+4. näher zu bestimmen und auszugestalten:
+
+a) das Verfahren, nach dem die Prüfbehörde die Geltendmachung der Rückforderungsansprüche und die Korrektur der Entlastungen nach § 11 Absatz 7 dieses Gesetzes und § 19 Absatz 7 des Erdgas-Wärme-Preisbremsengesetzes anordnet, sowie Vorgaben zum Inhalt der Anordnung in Bezug auf die gerichtliche oder außergerichtliche Geltendmachung der Rückforderungsansprüche durch Lieferanten oder Elektrizitätsversorgungsunternehmen,
+
+b) Vorgaben, nach denen ein Lieferant oder Elektrizitätsversorgungsunternehmen einen Rückforderungsanspruch nach § 12 Absatz 2a oder Absatz 4 dieses Gesetzes oder § 20 Absatz 1a oder Absatz 3 des Erdgas-Wärme-Preisbremsengesetzes außergerichtlich sowie gerichtlich geltend macht, hiermit verbundene Rechtsfolgen, die an die Verletzung dieser Vorgaben geknüpft sind, sowie Vorgaben zur Stellung eines Antrags durch den Lieferanten oder das Elektrizitätsversorgungsunternehmen zur Eröffnung eines Insolvenzverfahrens gegen den Letztverbraucher oder Kunden,
+
+c) das Verfahren, nach dem die Prüfbehörde nach § 11 Absatz 10 Satz 1 dieses Gesetzes und § 19 Absatz 10 Satz 1 des Erdgas-Wärme-Preisbremsengesetzes einen Letztverbraucher oder Kunde auffordert, die die jeweiligen Höchstgrenzen übersteigenden Entlastungen an die Prüfbehörde oder den Bund auszukehren, insbesondere ob die Aufforderung durch Verwaltungsakt oder auf zivilrechtlichem Weg zu erfolgen hat,
+
+d) das Verfahren, nach dem ein Letztverbraucher oder Kunde die die jeweiligen Höchstgrenzen übersteigenden Entlastungen auf Basis einer Aufforderung nach § 11 Absatz 10 Satz 1 dieses Gesetzes und § 19 Absatz 10 Satz 1 des Erdgas-Wärme-Preisbremsengesetzes an die Prüfbehörde oder den Bund auskehrt, Vorgaben zur außergerichtlichen und gerichtlichen Geltendmachung des Auskehrverlangens, Vorgaben zu den Rechtsfolgen, sofern ein Letztverbraucher oder Kunde die Entlastungen auskehrt, sowie Vorgaben zur Stellung eines Antrags durch die Prüfbehörde zur Eröffnung eines Insolvenzverfahrens gegen den Letztverbraucher oder Kunden.
 
 4a. zu bestimmen, wie und unter welchen Voraussetzungen ein nach § 12 Absatz 2a dieses Gesetzes oder § 20 Absatz 1a des Erdgas-Wärme-Preisbremsengesetzes bestehender Rückforderungsanspruch des Elektrizitätsversorgungsunternehmens oder des Lieferanten durch oder aufgrund der Rechtsverordnung auf die Prüfbehörde oder den Bund übergeht, sowie nähere Regelungen zum Verfahren des Forderungsübergangs, einschließlich einer möglichen Anzeige des Forderungsübergangs gegenüber dem Schuldner, zur Art und Weise der Rückforderung, insbesondere ob die Rückforderung durch Verwaltungsakt oder auf zivilrechtlichem Weg zu erfolgen hat, zur Berechtigung und Verpflichtung der Prüfbehörde, im Falle des Forderungsübergangs auf den Bund für diesen außergerichtlich und gerichtlich zurückzufordern und zu vollstrecken, sowie in Vertretung für den Bund einen Antrag zur Eröffnung eines Insolvenzverfahrens gegen den Letztverbraucher oder Kunden zu stellen, und zu den mit dem Forderungsübergang verbundenen Rechtsfolgen zu erlassen.
 
 5. nähere Bestimmungen zur Umsetzung der Vereinbarung nach § 27 Absatz 4 Satz 2 zu regeln und
 
-6. zu regeln, dass Teil 3 abweichend von § 13 Absatz 3 Nummer 1 auch auf Strom aus Stromerzeugungsanlagen anzuwenden ist, die Strom ausschließlich oder ganz überwiegend auf der Basis von Steinkohle erzeugen; hierbei ist a)ein technologiespezifischer Wert im Sinn des § 16 Absatz 1 zu bestimmen,b)die Entwicklung der Strompreise und der Preise für Steinkohle und Gas angemessen zu berücksichtigen undc)sicherzustellen, dass die Abschöpfung der Überschusserlöse nicht zu einem Mehrverbrauch von Gas in der Stromerzeugung führt, und ein technologiespezifischer Wert im Sinn des § 16 Absatz 1 zu bestimmen, die Entwicklung der Strompreise und der Preise für Steinkohle und Gas angemessen zu berücksichtigen und sicherzustellen, dass die Abschöpfung der Überschusserlöse nicht zu einem Mehrverbrauch von Gas in der Stromerzeugung führt, und
+6. zu regeln, dass Teil 3 abweichend von § 13 Absatz 3 Nummer 1 auch auf Strom aus Stromerzeugungsanlagen anzuwenden ist, die Strom ausschließlich oder ganz überwiegend auf der Basis von Steinkohle erzeugen; hierbei ist
+
+a) ein technologiespezifischer Wert im Sinn des § 16 Absatz 1 zu bestimmen,
+
+b) die Entwicklung der Strompreise und der Preise für Steinkohle und Gas angemessen zu berücksichtigen und
+
+c) sicherzustellen, dass die Abschöpfung der Überschusserlöse nicht zu einem Mehrverbrauch von Gas in der Stromerzeugung führt, und
 
 7. ergänzende oder abweichende Bestimmungen zu den Anlagen 4 und 5 zu erlassen.
 
@@ -1042,6 +1485,8 @@ Die gesetzlichen Vertreter juristischer Personen sowie von nicht rechtsfähigen 
 
 2. jeweils nach den Vorgaben des § 4 Absatz 2 aus dem Produkt des Differenzbetrags und des Entlastungskontingents für den Monat März 2023 ermittelt.
 
+Eine nachträgliche Korrektur von Rechnungen, die das Elektrizitätsversorgungsunternehmen dem Letztverbraucher für die Monate Januar oder Februar 2023 gestellt hat, hat aufgrund der Vorgaben des Satzes 1 nicht zu erfolgen.
+
 (2) Abweichend von § 4 Absatz 4 kann die Berücksichtigung des Entlastungsbetrags, wenn für den Monat März 2023 eine Abschlags- oder Vorauszahlung vertraglich vereinbart ist, dadurch erfolgen, dass das Elektrizitätsversorgungsunternehmen
 
 1. die für den Monat März 2023 mit einem Letztverbraucher vertraglich vereinbarte Abschlags- oder Vorauszahlung zusätzlich um die auf die Monate Januar oder Februar 2023 entfallenden Entlastungsbeträge reduziert und im Fall, dass die Summe der Entlastungsbeträge für die Monate Januar oder Februar 2023 die vertraglich vereinbarte Abschlags- oder Vorauszahlung für den Monat März übersteigt, den verbleibenden Entlastungsbetrag in der nächsten Rechnung nach den §§ 40 bis 40c des Energiewirtschaftsgesetzes verrechnet,
@@ -1066,12 +1511,190 @@ Dieses Gesetz darf erst nach der beihilferechtlichen Genehmigung durch die Europ
 
 > (+++ Zur Anwendung dieses G ab dem 24.12.2022 bzw. 25.2.2023 vgl. Bek. v. 28.12.2022 I 2894 u. Bek. v. 24.2.2023 I Nr. 52 +++)
 
-### Anlage 1 — (zu § 2 Nummer 11)
+### Anlage 1 — (zu § 2 Nummer 11) Krisenbedingte Energiemehrkosten
 
-### Anlage 2 — (zu § 9)
+(Fundstelle: BGBl. I 2022, 2541)
 
-### Anlage 3 — (zu § 16 Absatz 1 Nummer 5)
+| 1. | Begriffsbestimmungen |
+| --- | --- |
+|  | Im Sinn dieser Anlage ist |
+|  | „kMk(g)“ die gesamten krisenbedingten Energiemehrkosten eines Letztverbrauchers im gesamten Entlastungszeitraum |
+|  | „kMk(m)“ die krisenbedingten Energiemehrkosten eines Unternehmens für den monatlichen Entlastungszeitraum |
+|  | „t(m)“ der monatliche Entlastungszeitraum als ein Zeitraum von einem Kalendermonat zwischen dem 1. Februar 2022 und dem 31. Dezember 2023, in dem der Letztverbraucher auszugleichende Fehlbeträge aufweist und mitgeteilt hat |
+|  | „t(g)“ der gesamte zusammenhängende Entlastungszeitraum der Kalendermonate zwischen dem 1. Februar 2022 und dem 31. Dezember 2023, in denen der Letztverbraucher oder Kunde zuerst und zuletzt auszugleichende Fehlbeträge aufweist und mitgeteilt hat |
+|  | „ref(g)“ der Referenzzeitraum der Zeitraum zwischen dem 1. Januar 2021 und dem 31. Dezember 2021 |
+|  | „ref(m)“ der monatliche Referenzzeitraum als ein Kalendermonat in dem Zeitraum zwischen dem 1. Januar 2021 und dem 31. Dezember 2021 |
+|  | „p(t(m))“ der durchschnittliche Preis des Letztverbrauchers pro verbrauchter Energieträgereinheit im jeweiligen monatlichen Entlastungszeitraum in Cent pro Energieträgereinheit |
+|  | „p(ref(m))“ der durchschnittliche Preis des Letztverbrauchers pro verbrauchter Energieträgereinheit im jeweiligen p(t(m)) entsprechenden monatlichen Referenzzeitraum in Cent pro Energieträgereinheit |
+|  | „q(ref(m))“ die von externen Anbietern gelieferte und vom Letztverbraucher oder Kunden selbst verbrauchte monatliche Menge des jeweiligen Energieträgers im jeweils berücksichtigten Referenzmonat aus dem Jahr 2021, wobei die Referenzmonate aus dem Jahr 2021 jeweils für die entsprechenden Monate aus den Jahren 2022 und 2023 benutzt werden und ab dem Monat September 2022 der Wert auf 70 % zu begrenzen ist. |
+| 2. | Berechnung der krisenbedingten Mehrkosten |
+|  | Die krisenbedingten Energiemehrkosten werden zwischen dem 1. Februar 2022 und dem 31. Dezember 2023 für jeden Kalendermonat in diesem Zeitraum für jeden Energieträger nach folgender Formel berechnet: |
+|  | Februar 2022 – August 2022: kMk(m) = ((p(t(m)) – p(ref(m) * 1,5)) * q(ref)(m)). |
+|  | September 2022 – Dezember 2023: kMk(m) = ((p(t(m)) – p(ref(m) * 1,5)) * (q(ref)(m) * 0,7)). |
+|  | Zur Bestimmung der krisenbedingten Energiemehrkosten im Sinn des § 2 Nummer 11 sind sodann die nach vorstehender Vorgabe ermittelten monatlichen krisenbedingten Energiemehrkosten für jeden Energieträger zu addieren, wobei nur solche Monate addiert werden, in denen (p(t(m)) – p(ref(m)) x 1,5 > 0: |
+|  | kMk(g) = kMk(m Feb. 22) + kMk(m Mär. 22) + […] + kMk(m Dez. 23) |
 
-### Anlage 4 — (zu § 17 Nummer 1)
+Vom Empfänger/Adressaten zum Beispiel anhand der betreffenden Rechnung nachzuweisen. Es zählt nur der Energieverbrauch der Endnutzer ohne Verkauf und Eigenproduktion. Der Energieverbrauch des Energiesektors selbst und Verluste bei der Umwandlung und Verteilung von Energie werden nicht einbezogen.
 
-### Anlage 5 — (zu § 17 Nummer 2)
+### Anlage 2 — (zu § 9) Besonders von hohen Energiepreisen betroffene Sektoren und Teilsektoren
+
+(Fundstelle: BGBl. I 2022, 2542 - 2543)
+
+|  | WZ-2008-Code | Beschreibung |
+| --- | --- | --- |
+| 1 | 0510 | Steinkohlenbergbau |
+| 2 | 0610 | Gewinnung von Erdöl |
+| 3 | 0710 | Eisenerzbergbau |
+| 4 | 0729 | Sonstiger NE-Metallerzbergbau |
+| 5 | 0891 | Bergbau auf chemische und Düngemittelminerale |
+| 6 | 0893 | Gewinnung von Salz |
+| 7 | 0899 | Gewinnung von Steinen und Erden a. n. g. |
+| 8 | 1041 | Herstellung von Ölen und Fetten (ohne Margarine u. ä. Nahrungsfette) |
+| 9 | 1062 | Herstellung von Stärke und Stärkeerzeugnissen |
+| 10 | 1081 | Herstellung von Zucker |
+| 11 | 1106 | Herstellung von Malz |
+| 12 | 1310 | Spinnstoffaufbereitung und Spinnerei |
+| 13 | 1330 | Veredlung von Textilien und Bekleidung |
+| 14 | 1395 | Herstellung von Vliesstoff und Erzeugnissen daraus (ohne Bekleidung) |
+| 15 | 1411 | Herstellung von Lederbekleidung |
+| 16 | 1621 | Herstellung von Furnier-, Sperrholz-, Holzfaser- und Holzspanplatten |
+| 17 | 1711 | Herstellung von Holz- und Zellstoff |
+| 18 | 1712 | Herstellung von Papier, Karton und Pappe |
+| 19 | 1910 | Kokerei |
+| 20 | 1920 | Mineralölverarbeitung |
+| 21 | 2011 | Herstellung von Industriegasen |
+| 22 | 2012 | Herstellung von Farbstoffen und Pigmenten |
+| 23 | 2013 | Herstellung von sonstigen anorganischen Grundstoffen und Chemikalien |
+| 24 | 2014 | Herstellung von sonstigen organischen Grundstoffen und Chemikalien |
+| 25 | 2015 | Herstellung von Düngemitteln und Stickstoffverbindungen |
+| 26 | 2016 | Herstellung von Kunststoffen in Primärformen |
+| 27 | 2017 | Herstellung von synthetischem Kautschuk in Primärformen |
+| 28 | 2060 | Herstellung von Chemiefasern |
+| 29 | 2110 | Herstellung von pharmazeutischen Grundstoffen |
+| 30 | 2311 | Herstellung von Flachglas |
+| 31 | 2313 | Herstellung von Hohlglas |
+| 32 | 2314 | Herstellung von Glasfasern und Waren daraus |
+| 33 | 2319 | Herstellung, Veredlung und Bearbeitung von sonstigem Glas einschließlich technischen Glaswaren |
+| 34 | 2320 | Herstellung von feuerfesten keramischen Werkstoffen und Waren |
+| 35 | 2331 | Herstellung von keramischen Wand- und Bodenfliesen und -platten |
+| 36 | 2332 | Herstellung von Ziegeln und sonstiger Baukeramik |
+| 37 | 2341 | Herstellung von keramischen Haushaltswaren und Ziergegenständen |
+| 38 | 2342 | Herstellung von Sanitärkeramik |
+| 39 | 2351 | Herstellung von Zement |
+| 40 | 2352 | Herstellung von Kalk und gebranntem Gips |
+| 41 | 2399 | Herstellung von sonstigen Erzeugnissen aus nichtmetallischen Mineralien a. n. g. |
+| 42 | 2410 | Erzeugung von Roheisen, Stahl und Ferrolegierungen |
+| 43 | 2420 | Herstellung von Stahlrohren, Rohrform-, Rohrverschluss- und Rohrverbindungsstücken aus Stahl |
+| 44 | 2431 | Herstellung von Blankstahl |
+| 45 | 2442 | Erzeugung und erste Bearbeitung von Aluminium |
+| 46 | 2443 | Erzeugung und erste Bearbeitung von Blei, Zink und Zinn |
+| 47 | 2444 | Erzeugung und erste Bearbeitung von Kupfer |
+| 48 | 2445 | Erzeugung und erste Bearbeitung von sonstigen NE-Metallen |
+| 49 | 2446 | Aufbereitung von Kernbrennstoffen |
+| 50 | 2451 | Eisengießereien |
+
+|  | Prodcom-Code | Beschreibung |
+| --- | --- | --- |
+| 1 | 81221 | Kaolin und anderer kaolinhaltiger Ton und Lehm, roh oder gebrannt |
+| 2 | 10311130 | Verarbeitete Kartoffeln, ohne Essig oder Essigsäure zubereitet oder haltbar gemacht, gefroren (auch ganz oder teilweise in Öl gegart und dann gefroren) |
+| 3 | 10311300 | Mehl, Grieß, Flocken, Granulat und Pellets aus getrockneten Kartoffeln |
+| 4 | 10391725 | Tomatenmark, konzentriert |
+| 5 | 105122 | Vollmilch- und Rahmpulver |
+| 6 | 105121 | Magermilch- und Rahmpulver |
+| 7 | 105153 | Casein |
+| 8 | 105154 | Lactose und Lactosesirup |
+| 9 | 10515530 | Molke, auch modifiziert, in Form von Pulver und Granulat oder in anderer fester Form; auch konzentriert oder gesüßt |
+| 10 | 10891334 | Backhefen |
+| 11 | 20302150 | Schmelzglasuren und andere verglasbare Massen, Engoben und ähnliche Zubereitungen für die Keramik-, Emaillier- oder Glasindustrie |
+| 12 | 20302170 | Flüssige Glanzmittel und ähnliche Zubereitungen; Glasfritte und anderes Glas in Form von Pulver, Granalien, Schuppen oder Flocken |
+| 13 | 25501134 | Eisenhaltige Freiformschmiedestücke für Maschinenwellen, Kurbelwellen, Nockenwellen und Kurbeln |
+
+### Anlage 3 — (zu § 16 Absatz 1 Nummer 5) Kohlendioxid-Kosten Braunkohle
+
+(Fundstelle: BGBl. I 2022, 2544)
+
+| 1. | Begriffsbestimmungen |
+| --- | --- |
+|  | Im Sinn dieser Anlage ist |
+|  | – E die spezifischen CO₂-Emissionen in Höhe von 1 236 g CO₂/kWh für Braunkohlekraftwerke, |
+|  | – PCO₂ der durchschnittliche CO₂-Preis für 1 Tonne CO₂ in Euro (EUA: European Union Allowance) am ICE-Terminmarkt im Abrechnungsmonat für EUAs für den Dezemberkontrakt des Kalenderjahres, in dem der betreffende Abrechnungsmonat liegt. Falls der Abrechnungsmonat ein Dezember ist, wird stattdessen der Preis des darauffolgenden März-Kontrakts genutzt. |
+|  | – KCO₂ die spezifischen CO₂-Kosten eines Braunkohlekraftwerks im Abrechnungsmonat |
+| 2. | Berechnung |
+|  | Die spezifischen CO₂-Kosten eines Braunkohlekraftwerks berechnen sich durch die Multiplikation der für den jeweiligen Abrechnungsmonat gültigen CO₂-Preise mit den spezifischen Emissionen in Höhe von 1 236 g CO₂/kWh |
+|  | KCO₂= PCO₂x E |
+
+### Anlage 4 — (zu § 17 Nummer 1) Absicherungsgeschäfte, die vor dem 1. November 2022 abgeschlossen worden sind
+
+(Fundstelle: BGBl. I 2022, 2545 - 2546)
+
+| 1. | Definitionen |
+| --- | --- |
+| 1.1 | Ergebnis aus Absicherungsgeschäften im Sinn dieser Anlage ist das Fair Value Ergebnis von Absicherungsgeschäften für die geplante Einspeisung im Abrechnungszeitraum der Stromerzeugungsanlage aus Verträgen, die vor dem 1. November 2022 geschlossen wurden. |
+| 1.2 | Als geplant gilt die Planungsperspektive zum Zeitpunkt des Abschlusses des Absicherungsgeschäftes. |
+| 1.3 | Als Fair Value gilt der beizulegende Zeitwert, der als der Preis definiert ist, der in einem geordneten Geschäftsvorfall zwischen Marktteilnehmern am Bemessungsstichtag für den Verkauf eines Vermögenswerts eingenommen bzw. für die Übertragung einer Schuld gezahlt würde bzw. wird. |
+| 2. | Ermittlung und Meldung der Ergebnisse |
+| 2.1 | Bei der Mitteilung nach § 29 Absatz 1 Nummer 4 Buchstabe a ist das Ergebnis aus Absicherungsgeschäften je Abrechnungszeitraum und je Stromerzeugungsanlage in Euro mitzuteilen. |
+| 2.2 | Dabei sind alle Absicherungsgeschäfte zu ermitteln und mitzuteilen, die nachweisbar zum Zwecke der Absicherung der Stromvermarktung (inklusive der Absicherung über Proxy-Hedges) oder der Kohlendioxid-Kosten eingegangen wurden und die nach den Bestimmungen dieser Anlage der jeweiligen Stromerzeugungsanlage für den Abrechnungszeitraum zuzuordnen sind und die Anforderungen nach dieser Anlage erfüllen. |
+| 2.3 | Es werden sowohl finanzielle als auch physische Geschäfte berücksichtigt. Alle zum Zwecke der Absicherung eingegangenen Geschäfte werden berücksichtigt. Es ist nicht notwendig, dass sie realisiert oder glattgestellt wurden. Insbesondere bei CO₂-Zertifikate-Absicherungsgeschäften muss deren Ergebnis auch dann berücksichtigt werden, wenn diese zwar für die Stromerzeugung des Abrechnungszeitraums geplant waren, aber nicht realisiert wurden. |
+| 2.4 | Im Fall eines Absicherungsgeschäft mit mehreren Preiskomponenten (Festpreis, Kapazitätszahlung etc.) sind alle Komponenten zu berücksichtigen, mit dem Anteil, wie sie auf den Erfüllungszeitraum entfallen. |
+| 3. | Methodik |
+| 3.1 | Die Abgrenzung von Absicherungsgeschäften zum Eigenhandel, die Zuordnung von Absicherungsgeschäften zur Stromerzeugung und damit die Abgrenzung zu anderen Geschäftsbereichen wie dem Vertrieb sowie die Zuordnung von Absicherungsgeschäften zu Abrechnungszeiträumen, Erzeugungstechnologien und Stromerzeugungsanlagen hat nach objektiv nachvollziehbaren Unternehmensregeln zu erfolgen, die dokumentiert und den Übertragungsnetzbetreibern in der Frist des § 29 Absatz 1 übermittelt werden. |
+| 3.2 | Soweit anwendbar, müssen diese Regeln den Grundsätzen des Risikomanagements und der bestehenden Buch-/Portfoliostruktur sowie den bis zum 31. Oktober 2022 durch den Betreiber der Stromerzeugungsanlage verwendeten Zuordnungsregeln entsprechen. |
+| 3.3 | Alle Zuordnungsregeln müssen über den gesamten zeitlichen Anwendungsbereich des Teils 3 konsistent angewendet werden. Maßgeblich ist die Methodik, die bei der ersten Meldung dargelegt und begründet worden ist. |
+| 4. | Weitere Maßgaben |
+| 4.1 | Absicherungsgeschäfte innerhalb des Unternehmens oder mit Unternehmen nach § 15 dürfen nicht berücksichtigt werden. In diesem Fall sind Absicherungsgeschäfte dieser Parteien mit Dritten dem Betreiber der Stromerzeugungsanlage zuzurechnen, soweit eine klare Zuordnung anhand der Bestimmungen dieser Anlage zu der Erzeugung der Stromerzeugungsanlage möglich ist. |
+| 4.2 | Eigenhandel muss von Absicherungsgeschäften abgegrenzt sein; letztere müssen objektiv messbar und abgrenzbar dazu dienen, die wirtschaftlichen Risiken der Stromerzeugung aus der Stromerzeugungsanlage abzusichern und zu reduzieren und eindeutig und abgrenzbar zu diesem Zweck abgeschlossen worden sein. |
+| 4.3 | Die Zuordnung von Emissionsberechtigungen (EUA) oder Absicherungsgeschäften, die der Absicherung der Kosten für EUA dienen, zu Quartalen erfolgt nach dem durchschnittlichen Preis aller EUA oder entsprechender vertraglicher Absicherungspreise, die vor dem 1. November 2022 beschafft oder abgeschlossen worden sind. Die Zuordnung auf einzelne Stromerzeugungsanlagen erfolgt entsprechend zur Zuordnung der Absicherungsgeschäfte, jedoch korrigiert um die Kohlendioxid-Intensität der entsprechenden Stromerzeugung. |
+| 4.4 | Anlagenbezogene Vermarktungsverträge gelten nicht als Absicherungsgeschäft im Sinn dieser Anlage. |
+| 4.5 | Die Summe des den Meldungen nach dieser Anlage und Anlage 5 zugrundeliegenden Volumens an Absicherungsgeschäften darf die erwartete Erzeugung in keinem Kalendermonat überschreiten und darf in keiner Stunde die maximal technisch mögliche Stromerzeugung überschreiten. |
+| 4.6 | Soweit bei einem Betreiber mehrerer Stromerzeugungsanlagen vor dem 1. November 2022 keine eindeutige Zuordnung von Absicherungsgeschäften des Erzeugungsportfolios zu einzelnen Erzeugungsanlagen des Portfolios dokumentiert ist, erfolgt die Zuordnung nach den im Folgenden dargestellten typischen Einsatzstunden von Stromerzeugungs-Technologien: |
+
+|  |  |  | Typische Einsatzstunden von Stromerzeugungs-Technologien pro Jahr |  |
+| --- | --- | --- | --- | --- |
+|  |  | Braunkohle | 6 120 |  |
+|  |  | Steinkohle | 3 684 |  |
+|  |  | Kernenergie | 8 061 |  |
+|  |  | Erdgas-Gasturbinen ohne Kraft-Wärme-Kopplung | 400 |  |
+|  |  | Erdgas (alle anderen) | 3 185 |  |
+|  |  | Mineralöl | 1 420 |  |
+|  |  | Wind onshore | 1 564 |  |
+|  |  | Wind offshore | 3 089 |  |
+|  |  | Wasserkraft | 3 880 |  |
+|  |  | Biomasse | 4 409 |  |
+|  |  | Photovoltaik | 827 |  |
+|  |  | Geothermie | 3 439 |  |
+|  |  | Sonstige (inkl. regenerativer und fossiler Anteil des Mülls, Grubengas und sonstige Energieträger wie Gichtgase) | 3 914 |  |
+
+### Anlage 5 — (zu § 17 Nummer 2) Absicherungsgeschäfte, die nach dem 31. Oktober 2022 abgeschlossen worden sind
+
+(Fundstelle: BGBl. I 2022, 2547 - 2549)
+
+| 1. | Definitionen |
+| --- | --- |
+| 1.1 | Preissicherungsmeldung ist die gemeldete Kombination aus Handelsprodukt und positiver oder negativer Menge in Megawattstunden (MWh) im Fall von Strom und Tonnen (t) im Fall von Kohlendioxid, für die mit Wirkung für einen Börsenhandelstag eine Preissicherung erfolgen soll. Dabei dürfen Absicherungsgeschäfte für Kohlendioxid ausschließlich von Stromerzeugungsanlagen auf Basis von Braunkohle getätigt werden. |
+| 1.2 | Handelsprodukt im Sinn dieser Anlage sind alle am jeweiligen Börsenhandelstag an der Energiebörse European Energy Exchange AG in Leipzig (EEX) für die Gebotszone Deutschland und Luxemburg handelbaren Absicherungsgeschäfte für – Strom (EEX German Power Base und Peak Futures) mit Fälligkeit von einem Monat, Quartal oder Jahr, – Terminmarktprodukte für Emissionsberechtigungen (EEX European Union Allowance Futures) mit Fälligkeit im März oder Dezember. Eine Preissicherungsmeldung kann auch für solche Geschäfte erfolgen, die nicht an der EEX gehandelt werden, die aber in ihrer Absicherungsfunktion mit den in Satz 1 genannten Absicherungsgeschäften vergleichbar sind. Dies gilt auch für Preissicherungsmeldungen, die im Zeitraum zwischen dem 15. Februar 2023 und dem 27. April 2023 bereits gemeldet wurden, sofern sie die Voraussetzungen von Satz 2 erfüllen. In den Fällen der Sätze 2 und 3 kann die Meldung erfolgen, indem für die Preissicherungsmeldung dasjenige EEX-Produkt gewählt wird, das dem Geschäft strukturell am ähnlichsten ist. Werden solche Preissicherungsmeldungen für unternehmensinterne Absicherungsgeschäfte oder für Absicherungsgeschäfte mit Gesellschaftern und Unternehmen nach § 15 getätigt, so muss die Eigenschaft des Geschäfts als Absicherung des Verkaufs von erzeugtem Strom sowie die Wahl des EEX-Produkts, über das die Preissicherungsmeldung getätigt wird, hinreichend plausibilisierbar sein und intern revisionssicher abgelegt werden. |
+| 1.3 | Eine positive Menge liegt vor, wenn im Fall von Strom ein Stromverkauf und im Fall von Kohlendioxid ein Kauf von Emissionsberechtigungen (EUA) abgesichert wird. |
+| 1.4 | Eine negative Menge liegt vor, wenn im Fall von Strom eine vorherige Absicherung eines Stromverkaufs und im Fall von Kohlendioxid eine vorherige Absicherung des Kaufs von Emissionsberechtigungen (EUA) ganz oder teilweise aufgelöst wird. Dies kann sich auch auf das Auflösen von Positionen nach Anlage 4 beziehen. |
+| 2. | Preissicherungsmeldungen |
+| 2.1 | Preissicherungsmeldungen dürfen nur zum Zweck der Absicherung von Risiken abgegeben werden, die aus Absicherungsgeschäften für die Erzeugung von Strom, die Gegenstand der Abschöpfung von Überschusserlösen nach diesem Gesetz ist, resultieren. Preissicherungsmeldungen sind für Absicherungsgeschäfte mit Erfüllung bis zum Verlängerungszeitpunkt gemäß § 13 Absatz 2 Satz 3 abzugeben. Für Absicherungsgeschäfte mit Erfüllung nach diesem Zeitpunkt und bis zum 31. Dezember 2027 hat der Betreiber der Stromerzeugungsanlage die Preissicherungsmeldungen intern revisionssicher abzulegen. Betreiber von Stromerzeugungsanlagen, die Strom ausschließlich oder ganz überwiegend auf Basis von Steinkohle erzeugen, müssen Preissicherungsmeldungen für Absicherungsgeschäfte mit Abschluss ab dem 1. November 2022 und mit Erfüllung bis zum 31. Dezember 2027 intern revisionssicher ablegen. |
+| 2.2 | Preissicherungsmeldungen können mit Wirkung für zukünftige Börsenhandelstage sowie bis zum Ablauf des jeweiligen Börsenhandelstags mit Wirkung für diesen Börsenhandelstag erfolgen. Es dürfen keine Preissicherungsmeldungen für ein Handelsprodukt abgegeben werden, dessen Erfüllungszeitraum bereits begonnen hat. |
+| 2.3 | Eine Korrektur bereits gemeldeter Mengen ist bis zu dem in Nummer 2.2 genannten Zeitpunkt mit Wirkung für denselben Börsenhandelstag und künftige Börsenhandelstage möglich. |
+| 2.4 | Preissicherungsmeldungen sind über alle Stromerzeugungsanlagen eines Betreibers am Tag der Wirksamkeit des Absicherungsgeschäftes auf das tatsächliche Gesamtmarktvolumen der getätigten Absicherungsgeschäfte im jeweiligen Handelsprodukt an diesem Tag an der EEX beschränkt. Bei CO₂-Zertifikaten wird das Limit erhöht um das Gesamtmarktvolumen des vergleichbaren Intercontinental Exchange (ICE) European Emission Allowance (EUA) Terminmarktprodukts. Falls die Obergrenze nach dieser Nummer (2.4) bindend ist, ist die Preissicherungsmeldung so zu werten, als sei sie in Höhe der Obergrenze (mit dem gewünschten positiven/negativen Vorzeichen der Meldung) erfolgt. |
+| 2.5 | Die Summe der Mengen aus Preissicherungsmeldungen, die für eine Stromerzeugungsanlage mit Wirkung für einen Börsenhandelstag maximal gemeldet werden darf, darf für jede Stunde des Erfüllungszeitraums der Handelsprodukte, auf die sich die Preissicherungsmeldungen beziehen, sowohl für Strom als auch für Kohlendioxid einen Betrag nicht übersteigen oder unterschreiten, der im Bereich zwischen minus 2 Prozent und 2 Prozent der Menge liegt, die für die Stromerzeugungsanlage insgesamt maximal gemeldet werden darf. Abweichend von Satz 1 dürfen höhere Mengen gemeldet werden, deren Beträge bis zur Mindesthandelsmenge in den jeweiligen Handelsprodukten der Terminbörsen reichen, wenn diese Mindesthandelsmenge für alle vom Anlagenbetreiber gemeldete Anlagen über dem oberen Schwellenwert aus Satz 1 liegt. In diesem Fall ist eine erneute Preissicherungsmeldung mit Wirkung für spätere Börsenhandelstage erst ab dem Tag wieder möglich, an dem die nach Satz 2 gemeldete Menge die Bedingung an die zu meldende Menge nach Satz 1 in Summe über alle Börsenhandelstage seit dieser Meldung erfüllt. |
+| 2.6 | Für keine Stunde des Abrechnungszeitraums darf die Summe des Volumens der Absicherungsgeschäfte nach § 17 Nummer 1, die in dem Abrechnungszeitraum ganz oder teilweise erfüllt werden, und der nach dieser Anlage gemeldeten Absicherungsgeschäfte, die in dem Abrechnungszeitraum ganz oder teilweise erfüllt werden, die theoretisch maximale Erzeugungsmenge der Stromerzeugungsanlage (Erzeugung bei Nennleistung während einer Stunde) überschreiten oder einen Wert von null unterschreiten; dabei sind die Strommengen aus Absicherungsgeschäften nach § 17 Nummer 1 und aus den nach dieser Anlage gemeldeten Absicherungsgeschäften gleichmäßig auf alle Stunden des Erfüllungszeitraums des jeweiligen Handelsproduktes zu verteilen. Zusätzlich darf das Volumen der gemeldeten Absicherungsgeschäfte für einen Kalendermonat die erwartete Produktionsmenge pro Kalendermonat nicht übersteigen. |
+| 2.7 | Im Fall von Absicherungsgeschäften für Kohlendioxid darf in keiner Stunde des Abrechnungszeitraums die kumuliert gemeldete Menge aus Absicherungsgeschäften nach § 17 Nummer 1 die im Abrechnungszeitraum ganz oder teilweise erfüllt werden, und der nach dieser Anlage kumuliert gemeldeten Absicherungsgeschäfte die Erzeugungskapazität der Stromerzeugungsanlage in MW multipliziert mit den spezifischen Emissionen des Erzeugungsanlage (in t Kohlendioxid pro MWh), jedoch maximal einem Wert von 1,236 t Kohlendioxid pro MWh, überschreiten oder einen Wert von null unterschreiten; dabei sind die Kohlendioxid-Mengen aus Absicherungsgeschäften nach § 17 Nummer 1 und aus den nach dieser Anlage gemeldeten Absicherungsgeschäften gleichmäßig auf alle Stunden des Erfüllungszeitraums des jeweiligen Handelsproduktes zu verteilen. |
+| 2.8 | Wird keine Preissicherungsmeldung gemeldet, ist von einer gemeldeten Menge von null auszugehen. |
+| 2.9 | Preissicherungsmeldungen sind spätestens zum Ende des Tages der Wirksamkeit unternehmensintern revisionssicher abzulegen und zu dokumentieren und bis mindestens drei Jahre nach der finalen Abrechnung nach diesem Gesetz aufzubewahren. Dies gilt auch bereits während der Übergangszeit nach Nummer 3.1, in der die Meldungen noch nicht tagesgleich übermittelt werden können, ab dem 24. Dezember 2022. |
+| 2.10 | Die Bundesnetzagentur kann weitere technische Anforderungen an Preissicherungsmeldungen definieren, insbesondere den Versand der Meldung oder einer Prüfsumme per E-Mail an die Bundesnetzagentur. Diese Befugnis gilt auch für die Übergangsregelung nach Nummer 3. |
+| 3. | Übergangsregelung |
+| 3.1 | Absicherungsgeschäfte, die zwischen dem 1. November 2022 und dem Tag, an dem die tagesgleiche Meldemöglichkeit über die Schnittstelle nach § 35 Absatz 5 erstmals zur Verfügung steht, abgeschlossen worden sind, können einmalig bis fünf Tage nach diesem Tage nachgemeldet werden. In der Nachmeldung nach Satz 1 sind für den Zeitraum ab dem 24. Dezember 2022 bis zum Tag, an dem die tagesgleiche Meldemöglichkeit im Sinn von § 35 Absatz 5 erstmals zur Verfügung steht, die nach Nummer 2.9 dokumentierten Preissicherungsmeldungen zu verwenden. |
+| 3.2 | Im Fall der Nummer 3.1 sind alle erforderlichen Angaben nach dieser Anlage pro Börsenhandelstag zu melden. |
+| 3.3 | Im Fall der Nummer 3.1 gilt abweichend von Nummer 2.5, dass die börsenhandelstägliche Meldung für jede Stunde des Erfüllungszeitraums der gemeldeten Absicherungsgeschäfte sowohl für die Summe aller Absicherungsgeschäfte für Strom als auch für die Summe aller Absicherungsgeschäfte für Kohlendioxid nur um einen Betrag verändert werden darf, der im Bereich zwischen 0 Prozent und 0,3 Prozent der kumuliert maximal zulässigen gemeldeten Menge liegt. Negative Meldungen sind erst 30 Tage nach dem Tag, an dem die tagesgleiche Meldemöglichkeit erstmals zur Verfügung steht, zulässig. Im Fall der Nummer 3.1 gilt abweichend von Nummer 1.2, dass keine Preissicherungsmeldungen für Monats-Terminmarktprodukte abgegeben werden können. |
+| 4. | Ermittlung und Meldung der Ergebnisse aus Preissicherungsmeldungen |
+| 4.1 | Zu melden ist das Ergebnis aus Absicherungsgeschäften, über die eine Preissicherungsmeldung erfolgt ist, je Abrechnungszeitraum und je Stromerzeugungsanlage als Euro-Betrag. Das Ergebnis aus Absicherungsgeschäften im Sinn dieser Anlage ist die Summe des finanziellen Werts aller Preissicherungsmeldungen, deren Erfüllungszeitraum ganz oder teilweise im Abrechnungszeitraum liegt. |
+| 4.2 | Fällt der Erfüllungszeitraum eines Handelsproduktes, auf das sich eine Preissicherungsmeldung bezieht, nur teilweise in den Abrechnungszeitraum, so wird nur der Anteil berücksichtigt, der in den Abrechnungszeitraum fällt. Dabei berechnet sich der Anteil aus der Zahl der Stunden des Erfüllungszeitraums, der in den Abrechnungszeitraum fällt, im Verhältnis zu allen Stunden des Erfüllungszeitraums. |
+| 4.3 | Es werden bei Absicherungsgeschäften für Strom positiv gemeldete Mengen positiv gezählt und negative Mengen negativ und bei Absicherungsgeschäften für Kohlendioxid positive Mengen negativ gezählt und negative Mengen positiv. |
+| 4.4 | Der finanzielle Wert jeder Preissicherungsmeldung ist das Produkt der gemeldeten Menge mit der Differenz aus dem Abrechnungspreis des entsprechenden Handelsprodukts am Tag des Abschlusses und dem Glattstellungspreis. |
+| 4.5 | Der Glattstellungspreis ist im Fall von Strom der mittlere Preis des Basiswerts der EEX German Power Futures in den Stunden des Erfüllungszeitraums eines Handelsproduktes, die auf den Abrechnungszeitraum entfallen. |
+| 4.6 | Der Glattstellungspreis bei Kohlendioxid ist der Schlussabrechnungspreis des jeweiligen Handelsproduktes. |
+| 4.7 | Bei der Berechnung des finanziellen Werts der Preissicherungsmeldungen wird im Fall von Strom ein Betrag von 10 Euro pro Megawattstunde zum Glattstellungspreis hinzuaddiert. |

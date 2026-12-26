@@ -14,11 +14,31 @@ Diese Verordnung regelt die Einzelheiten zu den Angaben im Mautdienstregister un
 
 Unbeschadet des § 9 Absatz 2 Satz 1 des Mautsystemgesetzes übermitteln die in Bund und Ländern für die Erhebung der Maut zuständigen Behörden dem Bundesamt für Logistik und Mobilität die Angaben nach
 
-1. § 21 Absatz 1 Satz 2 Nummer 1 Buchstabe a des Mautsystemgesetzes, einschließlich der a)Bezeichnung der Behörde,b)Anschrift,c)Internetadresse, Bezeichnung der Behörde, Anschrift, Internetadresse,
+1. § 21 Absatz 1 Satz 2 Nummer 1 Buchstabe a des Mautsystemgesetzes, einschließlich der
+
+a) Bezeichnung der Behörde,
+
+b) Anschrift,
+
+c) Internetadresse,
 
 2. § 21 Absatz 1 Satz 2 Nummer 1 Buchstabe b und c des Mautsystemgesetzes und
 
-3. § 21 Absatz 1 Satz 2 Nummer 1 Buchstabe d des Mautsystemgesetzes, einschließlich a)Firmenbezeichnung,b)Name des gesetzlichen Vertreters,c)Geschäftsadresse,d)Internetadresse,e)Zeitpunkt der Zulassung zum Mautdienst undf)Art der Zulassung Firmenbezeichnung, Name des gesetzlichen Vertreters, Geschäftsadresse, Internetadresse, Zeitpunkt der Zulassung zum Mautdienst und Art der Zulassung
+3. § 21 Absatz 1 Satz 2 Nummer 1 Buchstabe d des Mautsystemgesetzes, einschließlich
+
+a) Firmenbezeichnung,
+
+b) Name des gesetzlichen Vertreters,
+
+c) Geschäftsadresse,
+
+d) Internetadresse,
+
+e) Zeitpunkt der Zulassung zum Mautdienst und
+
+f) Art der Zulassung
+
+zum Zweck der Aufnahme in das Mautdienstregister nach § 21 Absatz 1 des Mautsystemgesetzes.
 
 ### § 3 — Angaben im Mautdienstregister
 
@@ -26,7 +46,13 @@ Das Bundesamt für Logistik und Mobilität veröffentlicht im Mautdienstregister
 
 1. den nach § 2 Nummer 1, 2, 3 Buchstabe a und c bis f übermittelten Angaben,
 
-2. den nach § 5 des Mautsystemgesetzes registrierten Anbietern einschließlich deren a)Firmenbezeichnung,b)Geschäftsadresse,c)Internetadresse, Firmenbezeichnung, Geschäftsadresse, Internetadresse,
+2. den nach § 5 des Mautsystemgesetzes registrierten Anbietern einschließlich deren
+
+a) Firmenbezeichnung,
+
+b) Geschäftsadresse,
+
+c) Internetadresse,
 
 3. den Schlussfolgerungen des Audits nach § 5 Nummer 6 des Mautsystemgesetzes und Angaben über Änderungen aus den Ergebnissen der Überprüfungen nach § 7 Absatz 2 Satz 1 des Mautsystemgesetzes sowie
 

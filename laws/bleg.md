@@ -8,6 +8,22 @@
 
 ### Inhaltsübersicht
 
+| § 1 | Rechtsform, Name, Sitz |
+| --- | --- |
+| § 2 | Aufgaben |
+| § 3 | Organe |
+| § 4 | Präsident |
+| § 5 | Verwaltungsrat |
+| § 6 | Rechte und Aufgaben des Verwaltungsrats |
+| § 7 | Fachbeiräte |
+| § 8 | Satzungsgebung und Aufsicht |
+| § 9 | Verwaltungshaushaltsplan |
+| § 10 | Wirtschaftsplan, Kreditermächtigung |
+| § 11 | Beamte |
+| § 12 | Angestellte, Arbeiter |
+| §§ 13 | bis 15 (weggefallen) |
+| § 16 | Berichtigung von Bezeichnungen |
+
 ### § 1 — Rechtsform, Name, Sitz
 
 Im Geschäftsbereich des Bundesministeriums für Ernährung und Landwirtschaft (Bundesministerium) wird eine bundesunmittelbare rechtsfähige Anstalt des öffentlichen Rechts durch Zusammenlegung der Bundesanstalt für landwirtschaftliche Marktordnung und des Bundesamtes für Ernährung und Forstwirtschaft errichtet. Die Anstalt trägt die Bezeichnung "Bundesanstalt für Landwirtschaft und Ernährung" (Bundesanstalt). Sie hat ihren Sitz in Bonn.
@@ -74,6 +90,8 @@ Im Geschäftsbereich des Bundesministeriums für Ernährung und Landwirtschaft (
 
 12. vier Vertretern der Obersten Landesbehörden für Ernährung, Landwirtschaft und Forsten.
 
+Die Mitglieder des Verwaltungsrats müssen die Voraussetzungen für die Wählbarkeit zum Deutschen Bundestag erfüllen.
+
 (2) Die Vertreter der Gruppen nach Absatz 1 Satz 1 Nr. 1 bis 8 (Wirtschaftsgruppen) werden vom Bundesministerium auf Vorschlag der jeweiligen Spitzenverbände bestellt und abberufen. Ihre Bestellung erfolgt auf die Dauer von vier Jahren; scheidet ein Vertreter vorzeitig aus, so wird sein Nachfolger für den Rest der Amtszeit bestellt.
 
 (3) Die Vertreter der Bundesministerien werden von den zuständigen Bundesministerien, die Vertreter der Obersten Landesbehörden vom Bundesrat bestellt und abberufen.
@@ -87,6 +105,8 @@ Im Geschäftsbereich des Bundesministeriums für Ernährung und Landwirtschaft (
 1. berät die Bundesanstalt bei Erfüllung ihrer fachlichen Aufgaben, insbesondere kann er im Hinblick auf die künftige Tätigkeit zu dem Geschäftsbericht und dem Rechnungsabschluß Stellung nehmen; er ist vom Präsidenten regelmäßig über die Tätigkeit der Bundesanstalt zu unterrichten; insoweit steht ihm gegenüber dem Präsidenten ein Recht auf Auskunftserteilung und auf Anhörung zu,
 
 2. befindet über die Einsetzung von Fachbeiräten und stimmt deren Tätigkeit untereinander ab.
+
+Er unterbreitet dem Bundesministerium Vorschläge in Angelegenheiten aus dem fachlichen Aufgabenbereich der Bundesanstalt und wird vom Bundesministerium in allen die Bundesanstalt betreffenden grundsätzlichen Fragen, insbesondere bei der Ernennung des Präsidenten und des Vizepräsidenten sowie bei einer Änderung der Satzung, gehört. Die Sätze 1 und 2 finden keine Anwendung auf die Aufgaben nach § 2 Abs. 1 Satz 2 Nr. 2.
 
 (2) Die Vertreter der Wirtschaftsgruppen sind an keinerlei Aufträge oder Weisungen gebunden und haben ihr Amt nach bestem Wissen und Gewissen zu versehen.
 

@@ -12,6 +12,46 @@ Auf Grund des § 34 Abs. 6 und des § 63 Abs. 4 des Patentgesetzes in der Fassun
 
 ### Inhaltsübersicht
 
+| Abschnitt 1 |  |
+| --- | --- |
+|  | Allgemeines |
+| § 1 | Anwendungsbereich |
+| § 2 | DIN-Normen, Einheiten im Messwesen, Symbole und Zeichen |
+| Abschnitt 2 |  |
+|  | Patentanmeldungen; Patentverfahren |
+| § 3 | Form der Einreichung |
+| § 4 | Anmeldung zur Erteilung eines Patents |
+| § 5 | Anmeldungsunterlagen |
+| § 6 | Formerfordernisse der Anmeldung |
+| § 7 | Benennung des Erfinders |
+| § 8 | Nichtnennung des Erfinders; Änderungen der Erfindernennung |
+| § 9 | Patentansprüche |
+| § 10 | Beschreibung |
+| § 11 | Darstellung von Nukleotid- und Aminosäuresequenzen; Sequenzprotokolle |
+| § 11a | Einreichung des Sequenzprotokolls als elektronisches Dokument; sprachbezogene Anforderungen an Sequenzprotokolle |
+| § 11b | Geänderte und nachgereichte Sequenzprotokolle |
+| § 12 | Zeichnungen |
+| § 13 | Zusammenfassung |
+| § 14 | Fremdsprachige Dokumente |
+| Abschnitt 3 |  |
+|  | Sonstige Formerfordernisse |
+| § 15 | Nachgereichte Anmeldungsunterlagen; Änderung von Anmeldungsunterlagen |
+| § 16 | Modelle und Proben |
+| § 17 | Öffentliche Beglaubigung von Unterschriften |
+| § 18 | (weggefallen) |
+| Abschnitt 4 |  |
+|  | Ergänzende Schutzzertifikate |
+| § 19 | Form der Einreichung |
+| § 20 | Ergänzende Schutzzertifikate für Arzneimittel |
+| § 21 | Ergänzende Schutzzertifikate für Pflanzenschutzmittel |
+| Abschnitt 5 |  |
+|  | Übergangs- und Schlussbestimmungen |
+| § 22 | Übergangsregelung |
+| § 23 | Inkrafttreten; Außerkrafttreten |
+| Anlagen |  |
+| Anlage 1 | (weggefallen) |
+| Anlage 2 (zu § 12) | Standards für die Einreichung von Zeichnungen |
+
 ## Abschnitt 1: Allgemeines
 
 ### § 1 — Anwendungsbereich
@@ -36,7 +76,15 @@ Die Anmeldung (§ 34 des Patentgesetzes) und die Zusammenfassung (§ 36 des Pate
 
 (2) Die Anmeldung muss enthalten:
 
-1. folgende Angaben zum Anmelder: a)wenn der Anmelder eine natürliche Person ist: Vornamen und Namen oder, falls die Eintragung unter der Firma des Anmelders erfolgen soll, die Firma, wie sie im Handelsregister eingetragen ist, sowie die Anschrift des Wohn- oder Firmensitzes mit Angabe von Straße, Hausnummer, Postleitzahl und Ort,b)wenn der Anmelder eine juristische Person oder eine rechtsfähige Personengesellschaft ist: aa)Name oder Firma, Rechtsform sowie Anschrift mit Angabe von Straße, Hausnummer, Postleitzahl und Ort des Sitzes; die Bezeichnung der Rechtsform kann auf übliche Weise abgekürzt werden; wenn die juristische Person oder rechtsfähige Personengesellschaft in einem Register eingetragen ist, müssen die Angaben dem Registereintrag entsprechen;bb)bei einer Gesellschaft bürgerlichen Rechts, die nicht im Gesellschaftsregister eingetragen ist, zusätzlich Name und Anschrift mit Angabe von Straße, Hausnummer, Postleitzahl und Ort mindestens eines vertretungsberechtigten Gesellschafters; wenn der Anmelder eine natürliche Person ist: Vornamen und Namen oder, falls die Eintragung unter der Firma des Anmelders erfolgen soll, die Firma, wie sie im Handelsregister eingetragen ist, sowie die Anschrift des Wohn- oder Firmensitzes mit Angabe von Straße, Hausnummer, Postleitzahl und Ort, wenn der Anmelder eine juristische Person oder eine rechtsfähige Personengesellschaft ist: aa)Name oder Firma, Rechtsform sowie Anschrift mit Angabe von Straße, Hausnummer, Postleitzahl und Ort des Sitzes; die Bezeichnung der Rechtsform kann auf übliche Weise abgekürzt werden; wenn die juristische Person oder rechtsfähige Personengesellschaft in einem Register eingetragen ist, müssen die Angaben dem Registereintrag entsprechen;bb)bei einer Gesellschaft bürgerlichen Rechts, die nicht im Gesellschaftsregister eingetragen ist, zusätzlich Name und Anschrift mit Angabe von Straße, Hausnummer, Postleitzahl und Ort mindestens eines vertretungsberechtigten Gesellschafters; Name oder Firma, Rechtsform sowie Anschrift mit Angabe von Straße, Hausnummer, Postleitzahl und Ort des Sitzes; die Bezeichnung der Rechtsform kann auf übliche Weise abgekürzt werden; wenn die juristische Person oder rechtsfähige Personengesellschaft in einem Register eingetragen ist, müssen die Angaben dem Registereintrag entsprechen; bei einer Gesellschaft bürgerlichen Rechts, die nicht im Gesellschaftsregister eingetragen ist, zusätzlich Name und Anschrift mit Angabe von Straße, Hausnummer, Postleitzahl und Ort mindestens eines vertretungsberechtigten Gesellschafters;
+1. folgende Angaben zum Anmelder:
+
+a) wenn der Anmelder eine natürliche Person ist: Vornamen und Namen oder, falls die Eintragung unter der Firma des Anmelders erfolgen soll, die Firma, wie sie im Handelsregister eingetragen ist, sowie die Anschrift des Wohn- oder Firmensitzes mit Angabe von Straße, Hausnummer, Postleitzahl und Ort,
+
+b) wenn der Anmelder eine juristische Person oder eine rechtsfähige Personengesellschaft ist:
+
+aa) Name oder Firma, Rechtsform sowie Anschrift mit Angabe von Straße, Hausnummer, Postleitzahl und Ort des Sitzes; die Bezeichnung der Rechtsform kann auf übliche Weise abgekürzt werden; wenn die juristische Person oder rechtsfähige Personengesellschaft in einem Register eingetragen ist, müssen die Angaben dem Registereintrag entsprechen;
+
+bb) bei einer Gesellschaft bürgerlichen Rechts, die nicht im Gesellschaftsregister eingetragen ist, zusätzlich Name und Anschrift mit Angabe von Straße, Hausnummer, Postleitzahl und Ort mindestens eines vertretungsberechtigten Gesellschafters;
 
 2. eine kurze und genaue Bezeichnung der Erfindung;
 
@@ -71,6 +119,16 @@ Die Anmeldung (§ 34 des Patentgesetzes) und die Zusammenfassung (§ 36 des Pate
 (2) Die Patentansprüche, die Beschreibung, die Zeichnungen sowie der Text und die Zeichnung der Zusammenfassung sind auf gesonderten Blättern einzureichen. Die Blätter müssen das Format 21 x 29,7 Zentimeter (DIN A4) haben und im Hochformat verwendet werden. Für die Zeichnungen können die Blätter auch im Querformat verwendet werden, wenn dies sachdienlich ist; in diesem Fall ist der Kopf der Abbildungen auf der linken Seite des Blattes im Hochformat anzuordnen. Entsprechendes gilt für die Darstellung chemischer und mathematischer Formeln sowie für Tabellen. Alle Blätter müssen frei von Knicken und Rissen und dürfen nicht gefaltet oder gefalzt sein. Sie müssen aus nicht durchscheinendem, biegsamem, festem, glattem, mattem und widerstandsfähigem Papier sein.
 
 (3) Die Blätter dürfen nur einseitig beschriftet oder mit Zeichnungen versehen sein. Sie müssen so miteinander verbunden sein, dass sie leicht voneinander getrennt und wieder zusammengefügt werden können. Die Patentansprüche, die Beschreibung, die Zeichnungen sowie der Text und die Zeichnung der Zusammenfassung sind jeweils auf einem gesonderten Blatt anzugeben. Die Blätter der Beschreibung sind in arabischen Ziffern mit einer fortlaufenden Nummerierung zu versehen. Die Blattnummern sind unterhalb des oberen Rands in der Mitte anzubringen. Zeilen- und Absatzzähler oder ähnliche Nummerierungen sollen nicht verwendet werden.
+
+(4) Als Mindestränder sind auf den Blättern der Patentansprüche, der Beschreibung und der Zusammenfassung folgende Flächen unbeschriftet zu lassen:
+
+| Oberer Rand: | 2 Zentimeter |
+| --- | --- |
+| Linker Seitenrand: | 2,5 Zentimeter |
+| Rechter Seitenrand: | 2 Zentimeter |
+| Unterer Rand: | 2 Zentimeter. |
+
+Die Mindestränder können den Namen, die Firma oder die sonstige Bezeichnung des Anmelders und das Aktenzeichen der Anmeldung enthalten.
 
 (5) Die Patentansprüche, die Beschreibung und die Zusammenfassung müssen einspaltig mit Maschine geschrieben oder gedruckt sein. Blocksatz soll nicht verwendet werden. Die Buchstaben der verwendeten Schrift müssen deutlich voneinander getrennt sein und dürfen sich nicht berühren. Graphische Symbole und Schriftzeichen, chemische oder mathematische Formeln können handgeschrieben oder gezeichnet sein, wenn dies notwendig ist. Der Zeilenabstand muss 1 1/2-zeilig sein. Die Texte müssen mit Schriftzeichen, deren Großbuchstaben eine Mindesthöhe von 0,21 Zentimeter (Schriftgrad mindestens 10 Punkt) besitzen, und mit dunkler, unauslöschlicher Farbe geschrieben sein. Das Schriftbild muss scharfe Konturen aufweisen und kontrastreich sein. Jedes Blatt muss weitgehend frei von Radierstellen, Änderungen, Überschreibungen und Zwischenbeschriftungen sein. Von diesem Erfordernis kann abgesehen werden, wenn es sachdienlich ist. Der Text soll keine Unterstreichungen, Kursivschreibungen, Fettdruck oder Sperrungen beinhalten.
 
@@ -148,7 +206,11 @@ Die Anmeldung (§ 34 des Patentgesetzes) und die Zusammenfassung (§ 36 des Pate
 
 (1) Sind in der Patentanmeldung Nukleotid- oder Aminosäuresequenzen offenbart, die nach Satz 2 in ein Sequenzprotokoll aufgenommen werden müssen, so muss die Beschreibung nach § 34 Absatz 3 Nummer 4 des Patentgesetzes neben dem Hauptteil der Beschreibung (§ 10) als separaten Teil ein Sequenzprotokoll enthalten. In ein Sequenzprotokoll aufgenommen werden muss jede Sequenz, die an einer beliebigen Stelle in der Anmeldung durch Aufzählung der Reste offenbart wird und dargestellt werden kann
 
-1. als unverzweigte Sequenz oder lineare Region einer verzweigten Sequenz aus zehn oder mehr spezifisch definierten Nukleotiden, wobei benachbarte Nukleotide verbunden sind durch a)eine 3´-5´- (oder 5´-3´-)Phosphodiesterbindung oderb)eine beliebige chemische Bindung, die zu einer Anordnung benachbarter Nukleinbasen führt, mit der die Anordnung der Nukleinbasen in natürlich vorkommenden Nukleinsäuren nachgeahmt wird, oder eine 3´-5´- (oder 5´-3´-)Phosphodiesterbindung oder eine beliebige chemische Bindung, die zu einer Anordnung benachbarter Nukleinbasen führt, mit der die Anordnung der Nukleinbasen in natürlich vorkommenden Nukleinsäuren nachgeahmt wird, oder
+1. als unverzweigte Sequenz oder lineare Region einer verzweigten Sequenz aus zehn oder mehr spezifisch definierten Nukleotiden, wobei benachbarte Nukleotide verbunden sind durch
+
+a) eine 3´-5´- (oder 5´-3´-)Phosphodiesterbindung oder
+
+b) eine beliebige chemische Bindung, die zu einer Anordnung benachbarter Nukleinbasen führt, mit der die Anordnung der Nukleinbasen in natürlich vorkommenden Nukleinsäuren nachgeahmt wird, oder
 
 2. als unverzweigte Sequenz oder lineare Region einer verzweigten Sequenz, die vier oder mehr spezifisch definierte Aminosäuren enthält, die ein einziges Peptid-Rückgrat bilden, das heißt, benachbarte Aminosäuren werden durch Peptidbindungen zusammengehalten.
 
@@ -199,6 +261,8 @@ Eingereichte Zeichnungen müssen den in der Anlage 2 enthaltenen Standards entsp
 1. nicht zu den Unterlagen der Anmeldung zählen und
 
 2. in englischer, französischer, italienischer oder spanischer Sprache eingereicht wurden,
+
+sind nur auf Anforderung des Deutschen Patent- und Markenamts nachzureichen. Das Deutsche Patent- und Markenamt setzt für die Nachreichung eine angemessene Frist.
 
 (4) Werden sonstige Dokumente, die nicht zu den Unterlagen der Anmeldung zählen, in anderen Sprachen eingereicht als in Absatz 3 Satz 1 Nummer 2 aufgeführt, so sind Übersetzungen in die deutsche Sprache innerhalb eines Monats nach Eingang der Dokumente nachzureichen.
 
@@ -262,8 +326,44 @@ Diese Verordnung tritt am 15. Oktober 2003 in Kraft.
 
 ### Anlage 1 — (weggefallen)
 
-### Anlage 2 — (zu § 12)
+### Anlage 2 — (zu § 12) Standards für die Einreichung von Zeichnungen
 
-1. Die Zeichnungen sind auf Blättern mit folgenden Mindesträndern auszuführen: Oberer Rand:2,5 cmlinker Seitenrand:2,5 cmrechter Seitenrand:1,5 cmunterer Rand:1 cm.
+(Fundstelle: BGBl. I 2003, 1726 - 1727; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+1. Die Zeichnungen sind auf Blättern mit folgenden Mindesträndern auszuführen:
+
+| Oberer Rand: | 2,5 cm |
+| --- | --- |
+| linker Seitenrand: | 2,5 cm |
+| rechter Seitenrand: | 1,5 cm |
+| unterer Rand: | 1 cm. |
+
+Die für die Abbildungen benutzte Fläche darf 26,2 cm x 17 cm nicht überschreiten; bei der Zeichnung der Zusammenfassung kann sie auch 8,1 cm x 9,4 cm im Hochformat oder 17,4 cm x 4,5 cm im Querformat betragen.
+
+2. Die Zeichnungen sind mit ausreichendem Kontrast, in dauerhaften, schwarzen, ausreichend festen und dunklen, in sich gleichmäßigen und scharf begrenzten Linien und Strichen ohne Farben auszuführen.
+
+3. Zur Darstellung der Erfindung können neben Ansichten und Schnittzeichnungen auch perspektivische Ansichten oder Explosionsdarstellungen verwendet werden. Querschnitte sind durch Schraffierungen kenntlich zu machen, die die Erkennbarkeit der Bezugszeichen und Führungslinien nicht beeinträchtigen dürfen.
+
+4. Der Maßstab der Zeichnungen und die Klarheit der zeichnerischen Ausführung müssen gewährleisten, dass nach elektronischer Erfassung (scannen) auch bei Verkleinerungen auf zwei Drittel alle Einzelheiten noch ohne Schwierigkeiten erkennbar sind. Wird der Maßstab in Ausnahmefällen auf der Zeichnung angegeben, so ist er zeichnerisch darzustellen.
+
+5. Die Linien der Zeichnungen sollen nicht freihändig, sondern mit Zeichengeräten gezogen werden. Die für die Zeichnungen verwendeten Ziffern und Buchstaben müssen mindestens 0,32 cm hoch sein. Für die Beschriftung der Zeichnungen sind lateinische und, soweit üblich, griechische Buchstaben zu verwenden.
+
+6. Ein Zeichnungsblatt kann mehrere Abbildungen enthalten. Die einzelnen Abbildungen sind ohne Platzverschwendung, aber eindeutig voneinander getrennt und vorzugsweise im Hochformat anzuordnen und mit arabischen Ziffern fortlaufend zu nummerieren. Den Stand der Technik betreffende Zeichnungen, die dem Verständnis der Erfindung dienen, sind zulässig; sie müssen jedoch deutlich mit dem Vermerk "Stand der Technik" gekennzeichnet sein. Bilden Abbildungen auf zwei oder mehr Blättern eine zusammenhängende Figur, so sind die Abbildungen auf den einzelnen Blättern so anzuordnen, dass die vollständige Figur ohne Verdeckung einzelner Teile zusammengesetzt werden kann. Alle Teile einer Figur sind im gleichen Maßstab darzustellen, sofern nicht die Verwendung unterschiedlicher Maßstäbe für die Übersichtlichkeit der Figur unerlässlich ist.
+
+7. Bezugszeichen dürfen in den Zeichnungen nur insoweit verwendet werden, als sie in der Beschreibung und gegebenenfalls in den Patentansprüchen aufgeführt sind und umgekehrt. Entsprechendes gilt für die Zusammenfassung und deren Zeichnung.
+
+8. Die Zeichnungen dürfen keine Erläuterungen enthalten; ausgenommen sind kurze unentbehrliche Angaben wie "Wasser", "Dampf", "offen", "zu", "Schnitt nach A-B" sowie in elektrischen Schaltplänen und Blockschaltbildern oder Flussdiagrammen kurze Stichworte, die für das Verständnis unentbehrlich sind.
 
 9. Folgende Formate für Bilddateien sind bei einer elektronischen Patentanmeldung beim Deutschen Patent- und Markenamt zulässig:
+
+| Grafikformat | Kompression | Farbtiefe | Beschreibung |
+| --- | --- | --- | --- |
+| TIFF | keine oder LZW oder FAX Group 4 | 1 bit/p oder (Schwarzweiß) | Maximale Größe 21 x 29,7 Zentimeter (DIN A4) und eine Auflösung von 300*300 dpi entsprechend einer Pixelzahl (B*L) von 2480*3508 Pixel |
+| TIFF | keine oder LZW oder FAX Group 4 | 8 bit/p (256 Graustufen) | Maximale Größe 21 x 29,7 Zentimeter (DIN A4) und eine Auflösung von 150*150 dpi entsprechend einer Pixelzahl (B*L) von 1240*1754 |
+| JPEG | individuell | 24 bit/p | Maximale Größe 21 x 29,7 Zentimeter (DIN A4) und eine Auflösung von 150*150 dpi Nur Grauschattierungen werden akzeptiert. |
+| PDF | keine | Nur Schwarzweiß zulässig | Folgende Schriften (Fonts) sind erlaubt: |
+| - | Times (Serifen-Schrift, proportional) |  |  |
+| - | Helvetica (ohne Serifen, proportional) |  |  |
+| - | Courier |  |  |
+| - | Symbol (Symbole) |  |  |
+| Farbige Grafiken sind unzulässig. Eine Verwendung von bei PDF-Dateien möglichen Nutzungseinschränkungen auf Dateiebene durch kryptographische Mittel (Verschlüsselung, Deaktivierung der Druckmöglichkeit) ist nicht zulässig. |  |  |  |

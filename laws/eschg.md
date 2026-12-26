@@ -6,8 +6,7 @@
 
 ---
 
-### § 1 — Mißbräuchliche Anwendung von
-Fortpflanzungstechniken
+### § 1 — Mißbräuchliche Anwendung von Fortpflanzungstechniken
 
 (1) Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer
 
@@ -31,6 +30,8 @@ Fortpflanzungstechniken
 
 2. eine menschliche Samenzelle in eine menschliche Eizelle künstlich verbringt,
 
+ohne eine Schwangerschaft der Frau herbeiführen zu wollen, von der die Eizelle stammt.
+
 (3) Nicht bestraft werden
 
 1. in den Fällen des Absatzes 1 Nr. 1, 2 und 6 die Frau, von der die Eizelle oder der Embryo stammt, sowie die Frau, auf die die Eizelle übertragen wird oder der Embryo übertragen werden soll, und
@@ -39,8 +40,7 @@ Fortpflanzungstechniken
 
 (4) In den Fällen des Absatzes 1 Nr. 6 und des Absatzes 2 ist der Versuch strafbar.
 
-### § 2 — Mißbräuchliche Verwendung menschlicher
-Embryonen
+### § 2 — Mißbräuchliche Verwendung menschlicher Embryonen
 
 (1) Wer einen extrakorporal erzeugten oder einer Frau vor Abschluß seiner Einnistung in der Gebärmutter entnommenen menschlichen Embryo veräußert oder zu einem nicht seiner Erhaltung dienenden Zweck abgibt, erwirbt oder verwendet, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
 
@@ -66,15 +66,23 @@ Wer es unternimmt, eine menschliche Eizelle mit einer Samenzelle künstlich zu b
 
 3. durch einen hierfür qualifizierten Arzt in für die Präimplantationsdiagnostik zugelassenen Zentren, die über die für die Durchführung der Maßnahmen der Präimplantationsdiagnostik notwendigen diagnostischen, medizinischen und technischen Möglichkeiten verfügen,
 
+vorgenommen werden. Die im Rahmen der Präimplantationsdiagnostik durchgeführten Maßnahmen, einschließlich der von den Ethikkommissionen abgelehnten Fälle, werden von den zugelassenen Zentren an eine Zentralstelle in anonymisierter Form gemeldet und dort dokumentiert. Die Bundesregierung bestimmt durch Rechtsverordnung mit Zustimmung des Bundesrates das Nähere
+
+1. zu der Anzahl und den Voraussetzungen für die Zulassung von Zentren, in denen die Präimplantationsdiagnostik durchgeführt werden darf, einschließlich der Qualifikation der dort tätigen Ärzte und der Dauer der Zulassung,
+
+2. zur Einrichtung, Zusammensetzung, Verfahrensweise und Finanzierung der Ethikkommissionen für Präimplantationsdiagnostik,
+
+3. zur Einrichtung und Ausgestaltung der Zentralstelle, der die Dokumentation von im Rahmen der Präimplantationsdiagnostik durchgeführten Maßnahmen obliegt,
+
+4. zu den Anforderungen an die Meldung von im Rahmen der Präimplantationsdiagnostik durchgeführten Maßnahmen an die Zentralstelle und den Anforderungen an die Dokumentation.
+
 (4) Ordnungswidrig handelt, wer entgegen Absatz 3 Satz 1 eine Präimplantationsdiagnostik vornimmt. Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu fünfzigtausend Euro geahndet werden.
 
 (5) Kein Arzt ist verpflichtet, eine Maßnahme nach Absatz 2 durchzuführen oder an ihr mitzuwirken. Aus der Nichtmitwirkung darf kein Nachteil für den Betreffenden erwachsen.
 
 (6) Die Bundesregierung erstellt alle vier Jahre einen Bericht über die Erfahrungen mit der Präimplantationsdiagnostik. Der Bericht enthält auf der Grundlage der zentralen Dokumentation und anonymisierter Daten die Zahl der jährlich durchgeführten Maßnahmen sowie eine wissenschaftliche Auswertung.
 
-### § 4 — Eigenmächtige Befruchtung, eigenmächtige
-Embryoübertragung und künstliche Befruchtung
-nach dem Tode
+### § 4 — Eigenmächtige Befruchtung, eigenmächtige Embryoübertragung und künstliche Befruchtung nach dem Tode
 
 (1) Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer
 
@@ -86,8 +94,7 @@ nach dem Tode
 
 (2) Nicht bestraft wird im Fall des Absatzes 1 Nr. 3 die Frau, bei der die künstliche Befruchtung vorgenommen wird.
 
-### § 5 — Künstliche Veränderung menschlicher
-Keimbahnzellen
+### § 5 — Künstliche Veränderung menschlicher Keimbahnzellen
 
 (1) Wer die Erbinformation einer menschlichen Keimbahnzelle künstlich verändert, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft.
 
@@ -99,7 +106,13 @@ Keimbahnzellen
 
 1. eine künstliche Veränderung der Erbinformation einer außerhalb des Körpers befindlichen Keimzelle, wenn ausgeschlossen ist, daß diese zur Befruchtung verwendet wird,
 
-2. eine künstliche Veränderung der Erbinformation einer sonstigen körpereigenen Keimbahnzelle, die einer toten Leibesfrucht, einem Menschen oder einem Verstorbenen entnommen worden ist, wenn ausgeschlossen ist, daßa)diese auf einen Embryo, Foetus oder Menschen übertragen wird oder b)aus ihr eine Keimzelle entsteht, diese auf einen Embryo, Foetus oder Menschen übertragen wird oder aus ihr eine Keimzelle entsteht, sowie
+2. eine künstliche Veränderung der Erbinformation einer sonstigen körpereigenen Keimbahnzelle, die einer toten Leibesfrucht, einem Menschen oder einem Verstorbenen entnommen worden ist, wenn ausgeschlossen ist, daß
+
+a) diese auf einen Embryo, Foetus oder Menschen übertragen wird oder
+
+b) aus ihr eine Keimzelle entsteht,
+
+sowie
 
 3. Impfungen, strahlen-, chemotherapeutische oder andere Behandlungen, mit denen eine Veränderung der Erbinformation von Keimbahnzellen nicht beabsichtigt ist.
 
@@ -121,9 +134,17 @@ Keimbahnzellen
 
 3. durch Befruchtung einer menschlichen Eizelle mit dem Samen eines Tieres oder durch Befruchtung einer tierischen Eizelle mit dem Samen eines Menschen einen differenzierungsfähigen Embryo zu erzeugen,
 
+wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft.
+
 (2) Ebenso wird bestraft, wer es unternimmt,
 
-1. einen durch eine Handlung nach Absatz 1 entstandenen Embryo aufa)eine Frau oder b)ein Tier eine Frau oder ein Tier zu übertragen oder
+1. einen durch eine Handlung nach Absatz 1 entstandenen Embryo auf
+
+a) eine Frau oder
+
+b) ein Tier
+
+zu übertragen oder
 
 2. einen menschlichen Embryo auf ein Tier zu übertragen.
 
@@ -160,6 +181,8 @@ Niemand ist verpflichtet, Maßnahmen der in § 9 bezeichneten Art vorzunehmen od
 2. entgegen § 9 Nummer 2 eine Präimplantationsdiagnostik vornimmt oder
 
 3. entgegen § 9 Nummer 3 einen menschlichen Embryo auf eine Frau überträgt,
+
+wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft.
 
 (2) Nicht bestraft werden im Fall des § 9 Nr. 1 die Frau, die eine künstliche Insemination bei sich vornimmt, und der Mann, dessen Samen zu einer künstlichen Insemination verwendet wird.
 

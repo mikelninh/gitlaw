@@ -1,6 +1,4 @@
-# Gesetz zur Ausführung des Seerechtsübereinkommens der Vereinten Nationen
-vom 10. Dezember 1982 sowie des Übereinkommens vom 28. Juli 1994 zur
-Durchführung des Teils XI des Seerechtsübereinkommens
+# Gesetz zur Ausführung des Seerechtsübereinkommens der Vereinten Nationen vom 10. Dezember 1982 sowie des Übereinkommens vom 28. Juli 1994 zur Durchführung des Teils XI des Seerechtsübereinkommens
 
 **Abkürzung:** SeeRÜbkAG
 **Ausfertigungsdatum:** 1995-06-06

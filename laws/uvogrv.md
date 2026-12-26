@@ -3,6 +3,7 @@
 **Abkürzung:** UVOGrV
 **Ausfertigungsdatum:** 2016-11-25
 **Stand:** Geändert durch Art. 2 V v. 15.12.2020 I 2933
+**Hinweis:** Ersetzt V 2032-11-2-2 v. 12.10.2004 I 2617 (EinstufHöGrV)
 
 ---
 
@@ -18,11 +19,11 @@ Auf Grund des Artikels VIII § 1 Absatz 6 Satz 1 des Zweiten Gesetzes zur Verein
 
 (3) Bei der Berechnung der Obergrenzen nach den Absätzen 1 und 2 bleiben unberücksichtigt:
 
-1.
+1. die Planstellen der Geschäftsführerin oder des Geschäftsführers und der stellvertretenden Geschäftsführerin oder des stellvertretenden Geschäftsführers,
 
-2.
+2. im Falle des § 36 Absatz 4 Satz 1 des Vierten Buches Sozialgesetzbuch die Stellen der Mitglieder der Geschäftsführung und
 
-3.
+3. die Planstellen der leitenden technischen Aufsichtspersonen.
 
 ### § 2 — Inkrafttreten, Außerkrafttreten
 

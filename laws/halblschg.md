@@ -58,6 +58,8 @@
 
 3. für Fristen in Topografieangelegenheiten eine für alle Dienststellen des Deutschen Patent- und Markenamts geltende Regelung über die zu berücksichtigenden gesetzlichen Feiertage zu treffen.
 
+Es kann diese Ermächtigung durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, ganz oder teilweise auf das Deutsche Patent- und Markenamt übertragen.
+
 (4) Sind die Erfordernisse für eine ordnungsgemäße Anmeldung nach Absatz 2 Nr. 1 bis 3 nicht erfüllt, so teilt das Deutsche Patent- und Markenamt dem Anmelder die Mängel mit und fordert ihn auf, diese innerhalb einer Frist von zwei Monaten nach Zustellung der Nachricht zu beheben. Wird der Mangel innerhalb der Frist behoben, so gilt der Zeitpunkt des Eingangs des Schriftsatzes beim Deutschen Patent- und Markenamt als Zeitpunkt der Anmeldung der Topographie. Das Deutsche Patent- und Markenamt stellt diesen Zeitpunkt fest und teilt ihn dem Anmelder mit.
 
 (5) Werden die in Absatz 4 genannten Mängel innerhalb der Frist nach Absatz 4 nicht behoben, so gilt die Anmeldung als zurückgenommen.
@@ -77,6 +79,8 @@
 2. die Mitteilungspflicht gemäß Artikel 19 Satz 2 der Verordnung (EU) 2016/679 und
 
 3. das Recht auf Widerspruch gemäß Artikel 21 Absatz 1 der Verordnung (EU) 2016/679.
+
+Das Recht auf Erhalt einer Kopie nach Artikel 15 Absatz 3 der Verordnung (EU) 2016/679 wird dadurch erfüllt, dass die betroffene Person Einsicht in das Register oder in öffentlich zugängliche elektronische Informationsdienste des Deutschen Patent- und Markenamtes nehmen kann.
 
 (4) Für Anträge in Angelegenheiten des Schutzes der Topographien (Topographieschutzsachen) mit Ausnahme der Löschungsanträge (§ 8) wird im Deutschen Patent- und Markenamt eine Topographiestelle gebildet, die von einem vom Präsidenten des Deutschen Patent- und Markenamts bestimmten rechtskundigen Mitglied geleitet wird. Über Löschungsanträge (§ 8) beschließt eine im Deutschen Patent- und Markenamt zu bildende Topographieabteilung, die mit zwei technischen Mitgliedern und einem rechtskundigen Mitglied zu besetzen ist. Im übrigen sind die Vorschriften des Gebrauchsmustergesetzes über die Gebrauchsmusterstelle und die Gebrauchsmusterabteilungen (§ 10), über die Rechtsmittel und Rechtsmittelverfahren (§ 18) und über die Geheimgebrauchsmuster (§ 9) entsprechend anzuwenden.
 

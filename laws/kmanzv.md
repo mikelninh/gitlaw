@@ -109,15 +109,29 @@ Die Bundesanstalt für Finanzdienstleistungsaufsicht verordnet aufgrund des § 1
 
 14. gegebenenfalls das Datum der letzten und der nächsten geplanten Prüfung durch das Institut beim Auslagerungsunternehmen,
 
-15. gegebenenfalls die Firmen und die Handelsregisternummern oder andere eindeutige Identifikationsnummern von durch das Auslagerungsunternehmen beauftragten Subunternehmen, an die wesentliche Teile einer wesentlichen Aktivität oder eines wesentlichen Prozesses weiter ausgelagert werden sollen oder wurden, jeweils einschließlich a)des Staates, in dem diese beauftragten Unternehmen registriert sind,b)des Standorts, an dem die Dienstleistung erbracht werden soll oder wird, undc)gegebenenfalls des Standorts, an dem die Daten gespeichert werden sollen oder werden, des Staates, in dem diese beauftragten Unternehmen registriert sind, des Standorts, an dem die Dienstleistung erbracht werden soll oder wird, und gegebenenfalls des Standorts, an dem die Daten gespeichert werden sollen oder werden,
+15. gegebenenfalls die Firmen und die Handelsregisternummern oder andere eindeutige Identifikationsnummern von durch das Auslagerungsunternehmen beauftragten Subunternehmen, an die wesentliche Teile einer wesentlichen Aktivität oder eines wesentlichen Prozesses weiter ausgelagert werden sollen oder wurden, jeweils einschließlich
 
-16. das Ergebnis der Bewertung der Ersetzbarkeit des Auslagerungsunternehmens durch a)die Zuordnung zu den Kategorien „leicht“, „schwierig“ oder „unmöglich“,b)die Angabe der Möglichkeit einer Wiedereingliederung der wesentlichen Aktivität oder des wesentlichen Prozesses in das Institut undc)die Angabe der Auswirkungen einer etwaigen Einstellung der wesentlichen Aktivität oder des wesentlichen Prozesses, die Zuordnung zu den Kategorien „leicht“, „schwierig“ oder „unmöglich“, die Angabe der Möglichkeit einer Wiedereingliederung der wesentlichen Aktivität oder des wesentlichen Prozesses in das Institut und die Angabe der Auswirkungen einer etwaigen Einstellung der wesentlichen Aktivität oder des wesentlichen Prozesses,
+a) des Staates, in dem diese beauftragten Unternehmen registriert sind,
+
+b) des Standorts, an dem die Dienstleistung erbracht werden soll oder wird, und
+
+c) gegebenenfalls des Standorts, an dem die Daten gespeichert werden sollen oder werden,
+
+16. das Ergebnis der Bewertung der Ersetzbarkeit des Auslagerungsunternehmens durch
+
+a) die Zuordnung zu den Kategorien „leicht“, „schwierig“ oder „unmöglich“,
+
+b) die Angabe der Möglichkeit einer Wiedereingliederung der wesentlichen Aktivität oder des wesentlichen Prozesses in das Institut und
+
+c) die Angabe der Auswirkungen einer etwaigen Einstellung der wesentlichen Aktivität oder des wesentlichen Prozesses,
 
 17. die Angabe, ob alternative Auslagerungsunternehmen gemäß der Bewertung nach Nummer 16 Buchstabe a vorhanden sind,
 
 18. die Angabe, ob die auszulagernde oder ausgelagerte wesentliche Aktivität oder der auszulagernde oder ausgelagerte wesentliche Prozess Geschäftsvorgänge unterstützt, die zeitkritisch sind, und
 
 19. das für die Auslagerung veranschlagte jährliche Budget oder die damit verbundenen Kosten.
+
+Bei Anzeigen nach Satz 1 ist der Auslagerungsvertrag auf Verlangen der Bundesanstalt einzureichen.
 
 (2) Anzeigen nach § 21 Absatz 1 Nummer 10 des Kryptomärkteaufsichtsgesetzes über wesentliche Änderungen einer bestehenden wesentlichen Auslagerung die einen wesentlichen Einfluss auf die Geschäftstätigkeit des Instituts haben können, sind insbesondere einzureichen bei
 
@@ -138,6 +152,8 @@ Die Bundesanstalt für Finanzdienstleistungsaufsicht verordnet aufgrund des § 1
 8. Kündigung oder sonstiger Beendigung des Auslagerungsvertrags,
 
 9. Kenntnis des Instituts von der Übernahme der Kontrolle über das Auslagerungsunternehmen durch ein anderes Unternehmen.
+
+Zeigt ein Institut eine wesentliche Änderung einer wesentlichen Auslagerung an, die zum Zeitpunkt des Inkrafttretens dieser Verordnung bereits bestand, sind zudem die Angaben nach Absatz 1 mitzuteilen.
 
 (3) Anzeigen nach den Absätzen 1 und 2 sind elektronisch über die Melde- und Veröffentlichungsplattform der Bundesanstalt einzureichen.
 
@@ -185,19 +201,148 @@ Wird der Jahresabschluss ohne Änderungen festgestellt, so genügt die Mitteilun
 
 Diese Verordnung tritt am 1. Juli 2026 in Kraft.
 
-### Anlage 1 — (zu § 3 Absatz 1 und 2)
+### Anlage 1 — (zu § 3 Absatz 1 und 2) Passivische Beteiligungsanzeige
+
+(Fundstelle: BGBl. 2026 I Nr. 153, S. 7 - 9)
+
+| Bundesanstalt für Finanzdienstleistungsaufsicht | Deutsche Bundesbank Hauptverwaltung |  |
+| --- | --- | --- |
+|  | ___________________________ |  |
+|  | Institut: _____________________ |  |
+
+| ☐ Einzelanzeige | ☐ Sammelanzeige | mit Wirkung vom: _____________ |
+| --- | --- | --- |
+|  | Dies ist Teilanzeige Nr. ___ von insgesamt ___ Teilanzeigen. |  |
+
+1. Art der Anzeige
+
+| ☐ | Qualifizierte Beteiligung (§ 21 Abs. 1 Nr. 7, Abs. 2 Nr. 3 KMAG) |
+| --- | --- |
+| ☐ | Enge Verbindung (§ 21 Abs. 1 Nr. 9, Abs. 2 Nr. 1 KMAG) |
+
+2. Anlass der Anzeige (Nur auszufüllen bei Abgabe einer Einzelanzeige)
+
+| ☐ | Entstehen | ☐ | Veränderung | ☐ | Beendigung |
+| --- | --- | --- | --- | --- | --- |
+
+3. Anteilseigner,
+
+| ☐ | CRR-Kreditinstitut (§ 1 Abs. 3d Satz 1 KWG) | ☐ | Wertpapierinstitut (§ 2 Abs. 1 WpIG) | ☐ | E-Geld-Institut (§ 1 Abs. 2 Satz 1 Nr. 1 ZAG) |
+| --- | --- | --- | --- | --- | --- |
+| ☐ | sonstiges Kreditinstitut (§ 1 Abs. 1 KWG) | ☐ | Finanzdienstleistungsinstitut (§ 1 Abs. 1a KWG) | ☐ | Kapitalverwaltungsgesellschaft (§ 17 KAGB) |
+| ☐ | Finanzinstitut (Art. 4 Abs. 1 Nr. 26 CRR) | ☐ | Finanzunternehmen (§ 1 Abs. 3 KWG) | ☐ | Anbieter von Nebendienstleistungen (Art. 4 Abs. 1 Nr. 18 CRR) |
+| ☐ | Finanzholding-Gesellschaft (Art. 4 Abs. 1 Nr. 20 CRR) | ☐ | gemischte Finanzholding-Gesellschaft (Art. 4 Abs. 1 Nr. 21 CRR) | ☐ | Versicherungsunternehmen (§ 7 Nr. 33 VAG) |
+| ☐ | Versicherungsunternehmen eines Drittstaats (§ 7 Nr. 34 VAG) | ☐ | Versicherungs-Holdinggesellschaft (§ 7 Nr. 31 VAG) | ☐ | Zahlungsinstitut (§ 1 Abs. 1 Satz 1 Nr. 1 ZAG) |
+| ☐ | Kryptowerte-Dienstleister (§ 2 Abs. 4 Nr. 3 KMAG) | ☐ | Emittent von ART (§ 2 Abs. 4 Nr. 1 KMAG) | ☐ | Sonstiger Anteilseigner |
+| ☐ | sonstiges Unternehmen |  |  |  |  |
+
+| Name/Firma und Rechtsform des Anteilseigners (lt. Registereintragung)/Geburtsdatum bei natürlichen Personen | Identnummer (falls bekannt) |  |  |
+| --- | --- | --- | --- |
+| PLZ | Sitz |  | Land |
+| Register-Nr./Amtsgericht | Rechtsträgerkennung | Wirtschaftszweig | Servicenummer |
+
+4. Nur auszufüllen bei der Anzeige eines Schwesterunternehmens
+
+| Firma und Rechtsform des Schwesterunternehmens (lt. Registereintragung) | Identnummer (falls bekannt) |  |  |
+| --- | --- | --- | --- |
+| PLZ² | Sitz |  | Land |
+| Register-Nr./Amtsgericht | Rechtsträgerkennung | Wirtschaftszweig | Servicenummer |
+
+5. Angaben zu den Beteiligungsquoten,
+
+| Wird durch die BBk ausgefüllt | Firma, Rechtsform und Sitz (lt. Registereintragung) mit PLZ und Staat; Register-Nr./Amtsgericht, Rechtsträgerkennung, Wirtschaftszweig; bei natürlichen Personen zusätzlich Angabe des Geburtsdatums; Identnummer (falls bekannt); Servicenummer | Kapitalanteil, | Kapital des Unter- nehmens Tsd. Euro | Stimm- rechts- anteil, in Prozent | Verhältnis zum Institut |
+| --- | --- | --- | --- | --- | --- |
+| In Prozent | In Tsd. Euro |  |  |  |  |
 
 Der Anteilseigner hält an dem Institut eine durchgerechnete Kapitalquote in Höhe von ___ Prozent.
 
+6. Weitere Angaben Nur auszufüllen bei der Anzeige bedeutender Beteiligungen
+
 Die Beteiligung an dem Institut wird von dem Anteilseigner im Zusammenwirken mit anderen Personen oder Unternehmen gehalten
 
+☐ ja
+
 Falls „ja“ angekreuzt wurde, sind in der Unternehmensliste der Anlage für komplexe Beteiligungsstrukturen nähere Angaben zu den anderen Personen oder Unternehmen zu machen.
+
+Nur auszufüllen, wenn keine oder weniger als 10 % der Kapital- oder Stimmrechtsanteile gehalten werden
+
+☐ Auf die Geschäftsführung kann ein maßgeblicher Einfluss ausgeübt werden:
+
+| Besondere Bemerkungen |  |  |
+| --- | --- | --- |
+| Sachbearbeiter/in | Telefon-Nr. | E-Mail |
+| Ort/Datum |  | Firma/Unterschrift |
 
 Fußnoten:
 
 Diese Seite ist nicht mit einzureichen.
 
-### Anlage 2 — (zu § 3 Absatz 4 Satz 3 und § 4 Absatz 3 Satz 2)
+Mehrfachauswahl ist nicht zulässig. Treffen gleichzeitig mehrere Varianten zu, ist die speziellere anzukreuzen. Ist eine speziellere Auswahl nicht festlegbar, ist diejenige auszuwählen, die dem größten Anteil am Geschäft des Unternehmens entspricht. Die Auswahl „sonstiger Anteilseigner“ ist nur für Anteilseigner ohne Unternehmenseigenschaft zu treffen.
+
+Nur bei inländischen Anteilseignern anzugeben.
+
+Sofern eine einheitliche Identifikationsnummer „Legal Entity Identifier“ (LEI) existiert, ist diese anzugeben. Vorläufer der LEI, sog. Pre-LEI sind ebenfalls zu berücksichtigen.
+
+Dreistellige Schlüsselnummer entsprechend „Kundensystematik für die Bankenstatistik“.
+
+Servicefeld für die elektronische Einreichung.
+
+Einzutragen ist die vollständige Beteiligungskette mit den jeweiligen unmittelbaren Beteiligungsquoten zwischen den Beteiligungsunternehmen. Die Kette beginnt in der ersten Zeile mit dem anzuzeigenden Anteilseigner laut Nummer 3 und endet mit dem anzeigepflichtigen Institut nach § 2 Abs. 4 KMAG. In der ersten Zeile ist neben der Firma des Anteilseigners lediglich dessen Verhältnis zum Institut nach § 2 Abs. 4 KMAG anzugeben. Ab der zweiten Zeile sind auch die Angaben zu den Anteilen auszufüllen.
+
+Angaben zu den Beteiligungsquoten sind immer zu machen. Der Hauptvordruck ist dabei nur geeignet für einfache mittelbare Beteiligungsverhältnisse bis zu maximal drei Hierarchieebenen. Für komplexe Beteiligungsstrukturen oder mittelbare Beteiligungsverhältnisse über mehr als drei Ebenen sind die Angaben zu den Beteiligungsquoten in der Anlage für komplexe Beteiligungsstrukturen zu machen. In diesem Fall ist Nummer 5 des Hauptvordrucks nicht auszufüllen. Ggf. ist zusätzlich ein Organigramm beizufügen. Die Anlage für komplexe Beteiligungsstrukturen ist in jedem Fall einzureichen, wenn
+
+– in den Beteiligungsstrukturen Treuhandverhältnisse vorkommen,
+
+– die Beteiligung von einem Anteilseigner gleichzeitig unmittelbar und mittelbar oder über mehrere Beteiligungsketten gehalten wird,
+
+– sich die Tochtereigenschaft eines zwischengeschalteten Beteiligungsunternehmens nicht aus der Höhe des Kapital- und/oder Stimmrechtsanteils herleiten lässt,
+
+– enge Verbindungen zu Schwesterunternehmen nach § 1 Abs. 7 KWG angezeigt werden. In der Anlage für komplexe Beteiligungsstrukturen ist dabei lediglich die vollständige Beteiligungskette vom gemeinsamen Mutterunternehmen zum Schwesterunternehmen anzugeben.
+
+Zu dem unter Nummer 3 angezeigten Anteilseigner müssen die Angaben zum Unternehmen [Firma, Rechtsform und Sitz (lt. Registereintragung) mit PLZ und Land; Register-Nr./Amtsgericht, Rechtsträgerkennung, Wirtschaftszweig; Identnummer (falls bekannt); Servicenummer], die schon unter Nummer 3 gemacht wurden, in den Angaben zu den Beteiligungsquoten nicht wiederholt werden. Lediglich die Firma des Anteilseigners muss eingetragen werden.
+
+Beteiligung am Nennwert (Nennkapital, Summe der Kapitalanteile); bei Personenhandelsgesellschaften und Gesellschaften des bürgerlichen Rechts ist auf das durch den Gesellschaftsvertrag festgelegte Beteiligungsverhältnis abzustellen. Angaben in Prozent mit einer Stelle nach dem Komma. Fremdwährungsbeträge sind in Euro umzurechnen. Sofern der Nennwert nicht auf Euro lautet, ist zusätzlich der Nennwert in ausländischer Währung (in Tsd) anzugeben. Der Nennwert ist zum Kurs des Meldestichtages umzurechnen.
+
+Unmittelbarer Anteil des vorhergehenden Anteilseigners der Beteiligungskette an dem hier genannten Beteiligungsunternehmen (keine durchgerechneten Quoten).
+
+Sofern das Kapital des Unternehmens nicht auf Euro lautet, ist zusätzlich das Kapital in ausländischer Währung (in Tsd) anzugeben. Das Kapital ist zum Kurs des Meldestichtages umzurechnen.
+
+Nur auszufüllen, soweit vom Kapitalanteil abweichend; Angaben in Prozent mit einer Stelle nach dem Komma.
+
+Ist das Beteiligungsunternehmen ein Mutterunternehmen des anzeigepflichtigen Zahlungsinstituts, ist „Mutter“ einzutragen. Ansonsten ist das Feld nicht auszufüllen.
+
+Namensaktien, Vinkulierte Namensaktien, ohne Nennkapital, Komplementär, Kommanditist, Anteil nicht voll einbezahlt, Kapitalveränderung, Fusion, Kapital reduziert um eigene Anteile, Stammdatenänderung, abweichende Stimmrechtsanteile, Beteiligung resultiert ganz oder teilweise aus einem stillen Beteiligungsverhältnis, Unterbeteiligung.
+
+Mehrfachauswahl ist zulässig.
+
+Bei der Anzeige eines Schwesterunternehmens sind die Angaben zum gemeinsamen Mutterunternehmen unter Nummer 3 zu machen.
+
+Verordnung (EU) Nr. 575/2013.
+
+### Anlage 2 — (zu § 3 Absatz 4 Satz 3 und § 4 Absatz 3 Satz 2) Anlage für komplexe Beteiligungsstrukturen,
+
+(Fundstelle: BGBl. 2026 I Nr. 153, S. 10 - 11)
+
+Unternehmensliste
+
+| wird durch die Dt. Bundesbank ausgefüllt Ident-Nr. des Unternehmens | Nr. | Firma, Rechtsform, Sitz (lt. Registereintragung) mit PLZ²; und Land; Register-Nr./Amtsgericht², Rechtsträgerkennung³, Wirtschaftszweig⁴; bei natürlichen Personen zusätzlich Angabe des Geburtsdatums; Identnummer (falls bekannt); Servicenummer⁵ | Kapital des Unternehmens¹¹ | Verhältnis zum Institut |
+| --- | --- | --- | --- | --- |
+| Tsd. Euro | Fremdwährung |  |  |  |
+| Währung | Tsd. |  |  |  |
+
+Die geplante durchgerechnete Kapitalquote am Institut beträgt ___ Prozent.
+
+Beteiligungsstruktur
+
+| Beteiligtes Unternehmen | Beteiligungs- unternehmen | Besonderer Vermittler | Art | Kapitalanteil9, 10 | Stimmrechts- anteil10, 12 in Prozent | beherr- schender Einfluss |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| in Prozent | in Tsd. Euro |  |  |  |  |  |  |
+|  |  |  |  |  |  |  | ☐ |
+|  |  |  |  |  |  |  | ☐ |
+|  |  |  |  |  |  |  | ☐ |
+|  |  |  |  |  |  |  | ☐ |
+|  |  |  |  |  |  |  | ☐ |
+|  |  |  |  |  |  |  | ☐ |
 
 Fußnoten:
 
@@ -205,16 +350,249 @@ Die Fußnoten 2 bis 11 entsprechen den Fußnoten auf Anlage 3 (aktivische Beteil
 
 Diese Seite ist nicht mit einzureichen.
 
-### Anlage 3 — (zu § 4 Absatz 1 und 2)
+Sofern die Anlage für komplexe Beteiligungsstrukturen beigefügt ist, sind in Nummer 4 des Hauptvordrucks der aktivischen Beteiligung bzw. in Nummer 5 des Hauptvordrucks der passivischen Beteiligung keine Angaben zu machen.
+
+Führt eine mittelbare Beteiligungsbeziehung über mehrere Beteiligungsketten vom Zahlungsinstitut zum Beteiligungsunternehmen (bei aktivischer Beteiligung) bzw. vom Anteilseigner zum Zahlungsinstitut oder vom gemeinsamen Mutterunternehmen zum Schwesterunternehmen (bei passivischer Beteiligungsanzeige), so ist nur eine Anzeige mit einer Anlage für komplexe Beteiligungsstrukturen einzureichen, die alle vorhandenen Beteiligungsketten darstellt.
+
+Die Unternehmensliste enthält alle Unternehmen, die in der Beteiligungsstruktur vorkommen. Das anzeigepflichtige Zahlungsinstitut steht bei aktivischen Beteiligungen immer an erster Stelle, bei passivischen an letzter Stelle. Bei der Anzeige von Schwesterunternehmen steht das gemeinsame Mutterunternehmen an erster und das Schwesterunternehmen an letzter Stelle. Die Anzahl der Zeilen in der Unternehmensliste und der Beteiligungsstruktur ist bei Bedarf beliebig erweiterbar.
+
+Ist das Beteiligungsunternehmen ein Tochterunternehmen des anzeigepflichtigen Zahlungsinstituts, ist „Tochter“ einzutragen. Ist das Beteiligungsunternehmen ein Mutterunternehmen, ist „Mutter“ einzutragen; bei Unternehmensbeziehungen zu Schwesterunternehmen ist „Schwester“ einzutragen.
+
+Liegt eines der folgenden besonderen Zurechnungsverhältnisse vor, ist in der Spalte „besonderer Vermittler“ die Nummer der Person oder des Unternehmens laut Unternehmensliste einzutragen, die oder das die besondere Vermittlerposition gemäß der folgenden Übersicht einnimmt. In der Spalte „Art“ ist der entsprechende Kennbuchstabe des besonderen Zurechnungsverhältnisses zu vermerken. Eine Mehrfachauswahl ist zulässig.
+
+| Verhältnis | besondere Position | Spalte Art |
+| --- | --- | --- |
+| § 34 Abs. 1 Satz 1 Nr. 2 WpHG | Dritter im Sinne des § 34 Abs. 1 Satz 1 Nr. 2 WpHG (insb. Treuhänder) | „T“ |
+| § 34 Abs. 1 Satz 1 Nr. 3 WpHG | Sicherungsnehmer | „S“ |
+| § 34 Abs. 1 Satz 1 Nr. 4 WpHG | Nießbrauchsgeber | „N“ |
+| § 34 Abs. 1 Satz 1 Nr. 5 WpHG | Erklärungsempfänger | „E“ |
+| § 34 Abs. 1 Satz 1 Nr. 6 WpHG | Vertretener im Sinne des § 34 Abs. 1 Satz 1 Nr. 6 WpHG | „V“ |
+| § 34 Abs. 1 Satz 1 Nr. 7 WpHG | auf Grund einer Vereinbarung zur Ausübung der Stimmrechte Berechtigter im Sinne des § 34 Abs. 1 Satz 1 Nr. 7 WpHG | „A“ |
+| § 34 Abs. 1 Satz 1 Nr. 8 WpHG | Verwahrung im Sinne des § 34 Abs. 1 Satz 1 Nr. 8 WpHG | „W“ |
+| § 34 Abs. 2 Satz 1 WpHG | Dritter im Sinne des § 34 Abs. 2 Satz 1 WpHG | „D“ |
+| Unterbeteiligungsverhältnis | Hauptbeteiligter | „H“ |
+| Zusammenwirken in sonstiger Weise | Vermittelnder | „Z“ |
+
+Nur anzukreuzen, wenn sich die Tochtereigenschaft eines zwischengeschalteten Beteiligungsunternehmens nicht aus der Höhe des Kapital- und/oder Stimmrechtsanteils herleiten lässt. Angaben zu den Kapital- und ggf. abweichenden Stimmrechtsanteilen sind in jedem Fall zu machen.
+
+### Anlage 3 — (zu § 4 Absatz 1 und 2) Aktivische Beteiligungsanzeige
+
+(Fundstelle: BGBl. 2026 I Nr. 153, S. 12 - 14)
+
+| Bundesanstalt für Finanzdienstleistungsaufsicht | Deutsche Bundesbank Hauptverwaltung |  |
+| --- | --- | --- |
+|  | ___________________________ |  |
+|  | Institut: _____________________ |  |
+
+| ☐ Einzelanzeige | ☐ Sammelanzeige | mit Wirkung vom: _____________ |
+| --- | --- | --- |
+|  | Dies ist Teilanzeige Nr. ___ von insgesamt ___ Teilanzeigen. |  |
+
+1. Art der Anzeige
+
+| ☐ | Qualifizierte Beteiligung (§ 21 Abs. 2 Nr. 2 KMAG) |
+| --- | --- |
+| ☐ | Enge Verbindung (§ 21 Abs. 1 Nr. 9, Abs. 2 Nr. 1 KMAG) |
+
+2. Anlass der Anzeige (Nur auszufüllen bei Abgabe einer Einzelanzeige)
+
+| ☐ | Entstehen | ☐ | Veränderung | ☐ | Beendigung |
+| --- | --- | --- | --- | --- | --- |
+
+3. Beteiligungsunternehmen
+
+| ☐ | CRR-Kreditinstitut (§ 1 Abs. 3d Satz 1 KWG) | ☐ | Wertpapierinstitut (§ 2 Abs. 1 WpIG) | ☐ | E-Geld-Institut (§ 1 Abs. 2 Satz 1 Nr. 1 ZAG) |
+| --- | --- | --- | --- | --- | --- |
+| ☐ | sonstiges Kreditinstitut (§ 1 Abs. 1 KWG) | ☐ | Finanzdienstleistungsinstitut (§ 1 Abs. 1a KWG) | ☐ | Kapitalverwaltungsgesellschaft (§ 17 KAGB) |
+| ☐ | Finanzinstitut (Art. 4 Abs. 1 Nr. 26 CRR¹⁵) | ☐ | Finanzunternehmen (§ 1 Abs. 3 KWG) | ☐ | Anbieter von Nebendienstleistungen (Art. 4 Abs. 1 Nr. 18 CRR) |
+| ☐ | Finanzholding-Gesellschaft (Art. 4 Abs. 1 Nr. 20 CRR) | ☐ | gemischte Finanzholding-Gesellschaft (Art. 4 Abs. 1 Nr. 21 CRR) | ☐ | Versicherungsunternehmen (§ 7 Nr. 33 VAG) |
+| ☐ | Versicherungsunternehmen eines Drittstaats (§ 7 Nr. 34 VAG) | ☐ | Versicherungs-Holdinggesellschaft (§ 7 Nr. 31 VAG) | ☐ | Zahlungsinstitut (§ 1 Abs. 1 Satz 1 Nr. 1 ZAG) |
+| ☐ | Kryptowerte-Dienstleister (§ 2 Abs. 4 Nr. 3 KMAG) | ☐ | Emittent von ART (§ 2 Abs. 4 Nr. 1 KMAG) | ☐ | Sonstiger Anteilseigner |
+| ☐ | sonstiges Unternehmen |  |  |  |  |
+
+| Firma und Rechtsform des Beteiligungsunternehmens (lt. Registereintragung) | Identnummer (falls bekannt) |  |  |
+| --- | --- | --- | --- |
+| PLZ | Sitz |  | Land |
+| Register-Nr./Amtsgericht | Rechtsträgerkennung | Wirtschaftszweig | Servicenummer |
+
+4. Angaben zu den Beteiligungsquoten,
+
+| Wird durch die BBk ausgefüllt | Firma, Rechtsform und Sitz (lt. Registereintragung) mit PLZ und Staat; Register-Nr./Amtsgericht, Rechtsträgerkennung, Wirtschaftszweig; Identnummer (falls bekannt); Servicenummer | Kapitalanteil, | Kapital des Unter- nehmens Tsd. Euro | Stimmrechts- anteil, in Prozent | Verhältnis zum Institut |
+| --- | --- | --- | --- | --- | --- |
+| In Prozent | In Tsd. Euro |  |  |  |  |
+| Nenn- wert | Buch- wert |  |  |  |  |
+
+Der Anteilseigner hält an dem Institut eine durchgerechnete Kapitalquote in Höhe von ___ Prozent.
+
+| Besondere Bemerkungen |  |  |
+| --- | --- | --- |
+| Sachbearbeiter/in | Telefon-Nr. | E-Mail |
+| Ort/Datum |  | Firma/Unterschrift |
 
 Fußnoten:
 
 Diese Seite ist nicht mit einzureichen.
 
-### Anlage 4 — (zu § 7 Absatz 1)
+Mehrfachauswahl ist nicht zulässig. Treffen gleichzeitig mehrere Varianten zu, ist die speziellere anzukreuzen. Ist eine speziellere Auswahl nicht festlegbar, ist diejenige Variante zu wählen, die dem größten Anteil am Geschäft des Unternehmens entspricht.
 
-### Anlage 5 — (zu § 7 Absatz 2)
+Nur bei inländischen Unternehmen anzugeben.
+
+Sofern eine einheitliche Identifikationsnummer „Legal Entity Identifier“ (LEI) existiert, ist diese anzugeben. Vorläufer der LEI, sog. Pre-LEI sind ebenfalls zu berücksichtigen.
+
+Dreistellige Schlüsselnummer entsprechend „Kundensystematik für die Bankenstatistik“.
+
+Servicefeld für die elektronische Einreichung.
+
+Für mittelbar gehaltene Beteiligungen gilt: Einzutragen ist die vollständige Beteiligungskette mit den jeweiligen unmittelbar gehaltenen Beteiligungsquoten zwischen den Beteiligungsunternehmen. Die Kette beginnt mit der unmittelbar gehaltenen Beteiligung des anzeigepflichtigen Instituts und endet mit dem anzuzeigenden mittelbar gehaltenen Beteiligungsunternehmen unter Nummer 3.
+
+Angaben zu den Beteiligungsquoten sind immer zu machen. Der Hauptvordruck ist dabei nur geeignet für einfache mittelbare Beteiligungsverhältnisse bis zu maximal vier Hierarchieebenen. Für komplexe Beteiligungsstrukturen oder mittelbare Beteiligungsverhältnisse über mehr als vier Ebenen sind die Angaben zu den Beteiligungsquoten in der Anlage für komplexe Beteiligungsstrukturen zu machen. In diesem Fall ist Nummer 4 des Hauptvordrucks nicht auszufüllen. Ggf. ist zusätzlich ein Organigramm beizufügen. Die Anlage für komplexe Beteiligungsstrukturen ist in jedem Fall einzureichen, wenn
+
+– in den Beteiligungsstrukturen Treuhandverhältnisse vorkommen,
+
+– Beteiligungen gleichzeitig unmittelbar und mittelbar oder über mehrere Beteiligungsketten gehalten werden,
+
+– sich die Tochtereigenschaft eines zwischengeschalteten Beteiligungsunternehmens nicht aus der Höhe des Kapital- und/oder Stimmrechtsanteils herleiten lässt.
+
+Zu dem unter Nummer 3 angegebenen Unternehmen müssen die weiteren Angaben [Rechtsform und Sitz (lt. Registereintragung) mit PLZ und Staat; Register-Nr./Amtsgericht, Rechtsträgerkennung, Wirtschaftszweig; Identnummer (falls bekannt); Servicenummer], die schon unter Nummer 3 gemacht wurden, in den Angaben zu den Beteiligungsquoten nicht wiederholt werden. Lediglich die Firma des Unternehmens muss eingetragen werden.
+
+Beteiligung am Nennwert (Nennkapital, Summe der Kapitalanteile); bei Personenhandelsgesellschaften und Gesellschaften des bürgerlichen Rechts ist auf das durch den Gesellschaftsvertrag festgelegte Beteiligungsverhältnis abzustellen. Angaben in Prozent mit einer Stelle nach dem Komma. Sofern der Nennwert nicht auf Euro lautet, ist zusätzlich der Nennwert in ausländischer Währung (in Tsd.) anzugeben. Der Nennwert ist zum Kurs des Meldestichtages umzurechnen.
+
+Unmittelbarer Anteil des vorhergehenden (Tochter-)Unternehmens der Beteiligungskette an dem hier genannten Beteiligungsunternehmen (keine durchgerechneten Quoten).
+
+Sofern das Kapital des Unternehmens nicht auf Euro lautet, ist zusätzlich das Kapital in ausländischer Währung (in Tsd.) anzugeben. Das Kapital ist zum Kurs des Meldestichtages umzurechnen.
+
+Nur auszufüllen, soweit vom Kapitalanteil abweichend; Angaben in Prozent mit einer Stelle nach dem Komma.
+
+Ist das Beteiligungsunternehmen ein Tochterunternehmen des anzeigepflichtigen Instituts, ist „Tochter“ einzutragen. Ansonsten ist das Feld nicht auszufüllen.
+
+Namensaktien, vinkulierte Namensaktien, ohne Nennkapital, Komplementär, Kommanditist, Anteil nicht voll einbezahlt, Kapitalveränderung, Fusion, Kapital reduziert um eigene Anteile, Stammdatenänderung, abweichende Stimmrechtsanteile, Beteiligung resultiert ganz oder teilweise aus einem stillen Beteiligungsverhältnis, Unterbeteiligung.
+
+Verordnung (EU) Nr. 575/2013.
+
+Beteiligung am Nennwert (Nennkapital, Summe der Kapitalanteile); bei Personenhandelsgesellschaften und Gesellschaften des bürgerlichen Rechts ist auf das durch den Gesellschaftsvertrag festgelegte Beteiligungsverhältnis abzustellen. Angaben in Prozent mit einer Stelle nach dem Komma. Sofern der Nennwert nicht auf Euro lautet, ist zusätzlich der Nennwert in ausländischer Währung (in Tsd.) anzugeben. Der Nennwert ist zum Kurs des Meldestichtages umzurechnen.
+
+Der Buchwert ist entsprechend dem vom Institut angewandten Buchführungsstandard (beispielsweise HGB, IFRS oder US GAAP) zu ermitteln.
+
+### Anlage 4 — (zu § 7 Absatz 1) Anzeige von Nebentätigkeiten von Geschäftsleitern
+
+(Fundstelle: BGBl. 2026 I Nr. 153, S. 15 - 16)
+
+| Bundesanstalt für Finanzdienstleistungsaufsicht |  | Deutsche Bundesbank Hauptverwaltung |  | wird durch die Dt. Bundesbank ausgefüllt |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  | ___________________________ |  | Identnummer Geschäftsleiter/in |  |
+|  |  |  |  | Identnummer des Instituts |  |
+
+1. Angaben zur Person
+
+| ☐ Herr | ☐ Frau |
+| --- | --- |
+
+| Nachname, sämtliche Vornamen |  |
+| --- | --- |
+| Geburtsdatum | Geburtsort |
+| Wohnsitz (Straße, Hausnummer, PLZ, Ort, Staat) |  |
+| als Geschäftsleiter/in tätig bei (Firma, Rechtsform und Sitz des Instituts [lt. Registereintragung] mit PLZ) | Identnummer (falls bekannt) |
+
+2. Angaben zur anzuzeigenden Tätigkeit bei einem anderen Unternehmen
+
+| ☐ | Institut (Kreditinstitut gem. § 1 Abs. 1 KWG, Finanzdienstleistungsinstitut gem. § 1 Abs. 1a KWG, Finanzholding- oder gemischte Finanzholding-Gesellschaft gem. Art. 4 Abs. 1 Nr. 20 und 21 CRR, Zahlungsinstitut gem. § 1 Abs. 1 Nr. 1 ZAG, E-Geld-Institut gem. § 1 Abs. 2 Nr. 1 ZAG, Wertpapierinstitut gem. § 2 Abs. 1 WpIG oder Institut gem. § 2 Abs. 4 Nr. 1 bis 3 KMAG) | ☐ | sonstigen Unternehmen |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  |  | mit Wirkung vom: _____________ |  |
+| ☐ | Beginn der zusätzlichen Tätigkeit |  |  |  |  |
+| ☐ | Beendigung der zusätzlichen Tätigkeit |  |  |  |  |
+| ☐ | als Geschäftsleiter/in | ☐ | als Aufsichtsratsmitglied | ☐ | als Verwaltungsratsmitglied |
+| ☐ | als Mitglied des Beirats |  |  |  |  |
+
+| Firma, Rechtsform und Sitz (lt. Registereintragung) mit PLZ und Staat; Register-Nr./Amtsgericht, Wirtschaftszweig; Identnummer (falls bekannt) |  | wird durch die Dt. Bundesbank ausgefüllt |  |
+| --- | --- | --- | --- |
+|  |  | Kreditnehmereinheit-Nr. des Unternehmens |  |
+|  |  | Identnummer des Unternehmens |  |
+
+3. Angaben zur zeitlichen Beanspruchung aufgrund der Nebentätigkeit (ggf. auf gesondertem Blatt auszuführen)
+
+| Ort/Datum | eigenhändige Unterschrift Geschäftsleiter/in |
+| --- | --- |
+
+oder als für die Geschäftsleitung des Instituts verantwortliche Person
+
+Verordnung (EU) Nr. 575/2013.
+
+Mandate in Beiräten sind anzugeben, wenn die Aufgaben und Befugnisse des Beirats denen eines Verwaltungs- oder Aufsichtsorgans entsprechen und gesetzlich, per Satzung oder Gesellschaftsvertrag geregelt sind.
+
+### Anlage 5 — (zu § 7 Absatz 2) Beteiligungen von Geschäftsleitern und den für die Geschäftsleitung des Instituts verantwortlichen Personen
+
+(Fundstelle: BGBl. 2026 I Nr. 153, S. 17 - 19)
+
+| Bundesanstalt für Finanzdienstleistungsaufsicht |  | Deutsche Bundesbank Hauptverwaltung |  | wird durch die Dt. Bundesbank ausgefüllt |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  | ___________________________ |  | Identnummer Geschäftsleiter/in |  |
+|  |  |  |  | Identnummer des Instituts |  |
+
+| ☐ Herr | ☐ Frau |
+| --- | --- |
+
+| Nachname, sämtliche Vornamen |  |  |  |
+| --- | --- | --- | --- |
+| Geburtsdatum | Geburtsort |  | Servicenummer |
+| Wohnsitz (Straße, Hausnummer, PLZ, Ort, Staat) |  |  |  |
+| als Geschäftsleiter/in tätig bei (Firma, Rechtsform und Sitz des Instituts [lt. Registereintragung] mit PLZ) | BAK-Nummer (sechsstellig), Identnummer (falls bekannt) |  |  |
+
+1. Anlass der Anzeige
+
+| ☐ | Übernahme | ☐ | Veränderung | ☐ | Aufgabe | mit Wirkung vom: ___________ |
+| --- | --- | --- | --- | --- | --- | --- |
+
+2. Beteiligungsunternehmen
+
+| ☐ | CRR-Kreditinstitut (§ 1 Abs. 3d Satz 1 KWG) | ☐ | Wertpapierinstitut (§ 2 Abs. 1 WpIG) | ☐ | E-Geld-Institut (§ 1 Abs. 2 Satz 1 Nr. 1 ZAG) |
+| --- | --- | --- | --- | --- | --- |
+| ☐ | sonstiges Kreditinstitut (§ 1 Abs. 1 KWG) | ☐ | Finanzdienstleistungsinstitut (§ 1 Abs. 1a KWG) | ☐ | Kapitalverwaltungsgesellschaft (§ 17 KAGB) |
+| ☐ | Finanzinstitut (Art. 4 Abs. 1 Nr. 26 CRR) | ☐ | Finanzunternehmen (§ 1 Abs. 3 KWG) | ☐ | Anbieter von Nebendienstleistungen (Art. 4 Abs. 1 Nr. 18 CRR) |
+| ☐ | Finanzholding-Gesellschaft (Art. 4 Abs. 1 Nr. 20 CRR) | ☐ | gemischte Finanzholding-Gesellschaft (Art. 4 Abs. 1 Nr. 21 CRR) | ☐ | Versicherungsunternehmen (§ 7 Nr. 33 VAG) |
+| ☐ | Versicherungsunternehmen eines Drittstaats (§ 7 Nr. 34 VAG) | ☐ | Versicherungs-Holdinggesellschaft (§ 7 Nr. 31 VAG) | ☐ | Zahlungsinstitut (§ 1 Abs. 1 Satz 1 Nr. 1 ZAG) |
+| ☐ | Kryptowerte-Dienstleister (§ 2 Abs. 4 Nr. 3 KMAG) | ☐ | Emittent von ART (§ 2 Abs. 4 Nr. 1 KMAG) | ☐ | Sonstiger Anteilseigner |
+| ☐ | sonstiges Unternehmen |  |  |  |  |
+
+| Firma und Rechtsform des Beteiligungsunternehmens (lt. Registereintragung) | Identnummer (falls bekannt) |  |  |
+| --- | --- | --- | --- |
+| PLZ | Sitz |  | Land |
+| Register-Nr./Amtsgericht | Rechtsträgerkennung | Wirtschaftszweig | Servicenummer |
+
+3. Angaben zu den Beteiligungsquoten
+
+| wird durch die BBk ausgefüllt | Kapitalanteil | Kapital des Unternehmens in Tsd. Euro | Stimmrechts- anteil in Prozent |
+| --- | --- | --- | --- |
+| Ident-Nr. des Beteiligungs- unternehmens | in Prozent | in Tsd. Euro |  |
+
+| Besondere Bemerkungen |  |  |
+| --- | --- | --- |
+| Sachbearbeiter/in | Telefon-Nr. | E-Mail |
+| Ort/Datum | eigenhändige Unterschrift Geschäftsleiter/in |  |
 
 Fußnoten:
 
 Diese Seite ist nicht mit einzureichen.
+
+oder als für die Geschäftsleitung des Instituts verantwortliche Person oder, soweit es sich um ein Unternehmen handelt, das neben der Erbringung von Zahlungsdiensten oder dem E-Geld-Geschäft anderen Geschäftsaktivitäten nachgeht, als für die Führung der Zahlungsdienstgeschäfte oder dem E-Geld-Geschäft des Instituts verantwortliche Person.
+
+Servicefeld für die elektronische Einreichung.
+
+Mehrfachauswahl ist nicht zulässig. Treffen gleichzeitig mehrere Varianten zu, ist die speziellere anzukreuzen. Ist eine speziellere Auswahl nicht festlegbar, ist diejenige auszuwählen, die dem größten Anteil am Geschäft des Unternehmens entspricht.
+
+Verordnung (EU) Nr. 575/2013.
+
+Nur bei inländischen Unternehmen anzugeben.
+
+Sofern eine einheitliche Identifikationsnummer „Legal Entity Identifier“ (LEI) existiert, ist diese anzugeben. Vorläufer der LEI, sog. Pre-LEI sind ebenfalls zu berücksichtigen.
+
+Dreistellige Schlüsselnummer entsprechend „Kundensystematik für die Bankenstatistik“.
+
+Für Beteiligungsstrukturen, in denen Treuhandverhältnisse vorkommen, ist neben dem Hauptvordruck die Anlage für komplexe Beteiligungsstrukturen einzureichen. In diesem Fall ist Nummer 3 des Hauptvordrucks nicht auszufüllen.
+
+Beteiligung am Nennwert (Nennkapital, Summe der Kapitalanteile); bei Personenhandelsgesellschaften und Gesellschaften des bürgerlichen Rechts ist auf das durch den Gesellschaftsvertrag festgelegte Beteiligungsverhältnis abzustellen. Angaben in Prozent mit einer Stelle nach dem Komma. Sofern der Nennwert nicht auf Euro lautet, ist zusätzlich der Nennwert in ausländischer Währung (in Tsd.) anzugeben. Der Nennwert ist zum Kurs des Meldestichtages umzurechnen.
+
+Sofern das Kapital des Unternehmens nicht auf Euro lautet, ist zusätzlich das Kapital in ausländischer Währung (in Tsd.) anzugeben. Das Kapital ist zum Kurs des Meldestichtages umzurechnen.
+
+Nur auszufüllen, soweit vom Kapitalanteil abweichend; Angaben in Prozent mit einer Stelle nach dem Komma.
+
+Namensaktien, vinkulierte Namensaktien, ohne Nennkapital, Komplementär, Kommanditist, Anteil nicht voll einbezahlt, Kapitalveränderung, Fusion, Kapital reduziert um eigene Anteile, Stammdatenänderung, abweichende Stimmrechtsanteile, Beteiligung resultiert ganz oder teilweise aus einem stillen Beteiligungsverhältnis, Unterbeteiligung.

@@ -14,11 +14,17 @@ Auf Grund des § 81 Abs. 4 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 
 (1) Durch die Meisterprüfung ist festzustellen, ob der Prüfungsteilnehmer die notwendigen Fähigkeiten und Erfahrungen besitzt, folgende Aufgaben eines Forstwirtschaftsmeisters/einer Forstwirtschaftsmeisterin als Fach- und Führungskraft wahrzunehmen:
 
-1. Produktion und Dienstleistungen: Erarbeiten von Planungen und Kalkulationen für Produktion und Dienstleistungen in der Waldbewirtschaftung, der Ernte von Forsterzeugnissen, der Forsttechnik, dem Naturschutz und der Landschaftspflege sowie der Öffentlichkeitsarbeit unter Beachtung der Betriebs- und Marktverhältnisse; Entscheiden über Art und Zeitpunkt dieser Maßnahmen; Durchführen, Kontrollieren und Bewerten der Arbeiten unter Beachtung der Anforderungen des Marktes und der Belange des Umweltschutzes; Anbieten und Vermarkten von Erzeugnissen und Dienstleistungen; Vorbereiten und Durchführen der erforderlichen Maßnahmen des Arbeits- und Gesundheitsschutzes;
+1. Produktion und Dienstleistungen:
 
-2. Betriebs- und Unternehmensführung: Kaufmännische Disposition beim Beschaffen von Betriebsmitteln, beim Arbeits-, Material- und Maschineneinsatz sowie beim Absatz der Erzeugnisse; ökonomische Kontrolle des Betriebes; Vorbereiten und Durchführen der Projekt- und Einsatzleitung; Analysieren und Planen der betrieblichen Abläufe und der Betriebsorganisation nach wirtschaftlichen Gesichtspunkten und unter Beachtung sozialer, ökologischer und rechtlicher Erfordernisse sowie der Prinzipien der Nachhaltigkeit; Planen, Kalkulieren und Bewerten von Investitionen; Zusammenarbeiten mit Marktpartnern und anderen Betrieben; Nutzen der Möglichkeiten der Information und Beratung;
+Erarbeiten von Planungen und Kalkulationen für Produktion und Dienstleistungen in der Waldbewirtschaftung, der Ernte von Forsterzeugnissen, der Forsttechnik, dem Naturschutz und der Landschaftspflege sowie der Öffentlichkeitsarbeit unter Beachtung der Betriebs- und Marktverhältnisse; Entscheiden über Art und Zeitpunkt dieser Maßnahmen; Durchführen, Kontrollieren und Bewerten der Arbeiten unter Beachtung der Anforderungen des Marktes und der Belange des Umweltschutzes; Anbieten und Vermarkten von Erzeugnissen und Dienstleistungen; Vorbereiten und Durchführen der erforderlichen Maßnahmen des Arbeits- und Gesundheitsschutzes;
 
-3. Berufsausbildung und Mitarbeiterführung: Prüfen der betrieblichen und persönlichen Ausbildungsvoraussetzungen; Planen der Ausbildung unter inhaltlichen, methodischen und zeitlichen Aspekten entsprechend der Vorgaben der Ausbildungsordnung; Auswählen und Einstellen von Auszubildenden; Durchführen der Ausbildung unter Anwenden geeigneter Methoden bei der Vermittlung von Ausbildungsinhalten; Hinführen der Auszubildenden zu selbständigem Handeln, Vorbereiten auf Prüfungen, Informieren und Beraten über Fortbildungsmöglichkeiten; Auswählen und Einstellen von Mitarbeitern; Übertragen von Aufgaben auf Mitarbeiter entsprechend ihrer Leistungsfähigkeit, Qualifikation und Eignung; Anleiten und Kontrollieren von Mitarbeitern in Arbeitsprozessen, kooperatives Führen, Fördern und Motivieren; Unterstützen der beruflichen Weiterbildung von Mitarbeitern.
+2. Betriebs- und Unternehmensführung:
+
+Kaufmännische Disposition beim Beschaffen von Betriebsmitteln, beim Arbeits-, Material- und Maschineneinsatz sowie beim Absatz der Erzeugnisse; ökonomische Kontrolle des Betriebes; Vorbereiten und Durchführen der Projekt- und Einsatzleitung; Analysieren und Planen der betrieblichen Abläufe und der Betriebsorganisation nach wirtschaftlichen Gesichtspunkten und unter Beachtung sozialer, ökologischer und rechtlicher Erfordernisse sowie der Prinzipien der Nachhaltigkeit; Planen, Kalkulieren und Bewerten von Investitionen; Zusammenarbeiten mit Marktpartnern und anderen Betrieben; Nutzen der Möglichkeiten der Information und Beratung;
+
+3. Berufsausbildung und Mitarbeiterführung:
+
+Prüfen der betrieblichen und persönlichen Ausbildungsvoraussetzungen; Planen der Ausbildung unter inhaltlichen, methodischen und zeitlichen Aspekten entsprechend der Vorgaben der Ausbildungsordnung; Auswählen und Einstellen von Auszubildenden; Durchführen der Ausbildung unter Anwenden geeigneter Methoden bei der Vermittlung von Ausbildungsinhalten; Hinführen der Auszubildenden zu selbständigem Handeln, Vorbereiten auf Prüfungen, Informieren und Beraten über Fortbildungsmöglichkeiten; Auswählen und Einstellen von Mitarbeitern; Übertragen von Aufgaben auf Mitarbeiter entsprechend ihrer Leistungsfähigkeit, Qualifikation und Eignung; Anleiten und Kontrollieren von Mitarbeitern in Arbeitsprozessen, kooperatives Führen, Fördern und Motivieren; Unterstützen der beruflichen Weiterbildung von Mitarbeitern.
 
 (2) Die erfolgreich abgelegte Prüfung führt zum anerkannten Abschluss Forstwirtschaftsmeister/Forstwirtschaftsmeisterin.
 
@@ -31,6 +37,8 @@ Auf Grund des § 81 Abs. 4 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 2. eine mit Erfolg abgelegte Abschlussprüfung in einem anerkannten landwirtschaftlichen Ausbildungsberuf und danach eine mindestens dreijährige Berufspraxis oder
 
 3. eine mindestens fünfjährige Berufspraxis
+
+nachweist.
 
 (2) Die Berufspraxis nach Absatz 1 muss im Bereich der Forstwirtschaft nachgewiesen werden.
 

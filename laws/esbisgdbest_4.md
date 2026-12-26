@@ -1,6 +1,4 @@
-# Vierte Durchführungsbestimmung zum Gesetz über das einheitliche
-sozialistische Bildungssystem - Bildung und Erziehung im zweisprachigen Gebiet
-der Bezirke Cottbus und Dresden -
+# Vierte Durchführungsbestimmung zum Gesetz über das einheitliche sozialistische Bildungssystem - Bildung und Erziehung im zweisprachigen Gebiet der Bezirke Cottbus und Dresden -
 
 **Abkürzung:** ESBiSGDBest 4
 **Ausfertigungsdatum:** 1968-12-20
@@ -26,3 +24,5 @@ In Anwendung des Artikels 40 der Verfassung der Deutschen Demokratischen Republi
 ### (XXXX) §§ 3 bis 13 — (weggefallen)
 
 ### Schlußformel
+
+Der Minister für Volksbildung

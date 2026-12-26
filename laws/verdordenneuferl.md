@@ -1,5 +1,4 @@
-# Erlaß über die Neufassung des Statuts des "Verdienstordens der
-Bundesrepublik Deutschland"
+# Erlaß über die Neufassung des Statuts des "Verdienstordens der Bundesrepublik Deutschland"
 
 **Abkürzung:** VerdOrdenNeufErl
 **Ausfertigungsdatum:** 1955-12-08

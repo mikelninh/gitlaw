@@ -2,7 +2,7 @@
 
 **Abkürzung:** LuftVGBV 2024
 **Ausfertigungsdatum:** 2024-10-18
-**Stand:** Ersetzt V 96-1-55 v. 15.9.2019 I 1402 (LuftVGBV)
+**Hinweis:** Ersetzt V 96-1-55 v. 15.9.2019 I 1402 (LuftVGBV)
 
 ---
 

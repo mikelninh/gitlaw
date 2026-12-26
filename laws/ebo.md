@@ -2,15 +2,102 @@
 
 **Abkürzung:** EBO
 **Ausfertigungsdatum:** 1967-05-08
-**Stand:** Zuletzt geändert durch Art. 2 V v. 5.4.2019 I 479
+**Stand:** Zuletzt geändert durch Art. 1 V v. 2.11.2026 I Nr. 330
 
 ---
-
-### Inhaltsübersicht
 
 ### Eingangsformel
 
 Auf Grund des § 3 Abs. 1 des Allgemeinen Eisenbahngesetzes vom 29. März 1951 (Bundesgesetzbl. I S. 225), geändert durch das Gesetz vom 1. August 1961 (Bundesgesetzbl. I S. 1161), in Verbindung mit § 1 der Verordnung über die Ermächtigung des Bundesministers für Verkehr zum Erlaß von Rechtsverordnungen auf dem Gebiet des Eisenbahnwesens vom 28. September 1955 (Bundesgesetzbl. I S. 654) wird mit Zustimmung des Bundesrates verordnet:
+
+### Inhaltsübersicht
+
+| Erster Abschnitt |  |
+| --- | --- |
+| Allgemeines |  |
+| Geltungsbereich | § 1 |
+| Allgemeine Anforderungen | § 2 |
+| Ausnahmen, Genehmigungen | § 3 |
+| Grenzbetriebsstrecken und Durchgangsstrecken | § 3a |
+| Zweiter Abschnitt |  |
+| Bahnanlagen |  |
+| Begriffserklärungen | § 4 |
+| Spurweite | § 5 |
+| Gleisbogen | § 6 |
+| Gleisneigung | § 7 |
+| Belastbarkeit des Oberbaus und der Bauwerke | § 8 |
+| Regellichtraum | § 9 |
+| Gleisabstand | § 10 |
+| Bahnübergänge | § 11 |
+| Höhengleiche Kreuzungen von Schienenbahnen | § 12 |
+| Bahnsteige, Rampen | § 13 |
+| Signale und Weichen | § 14 |
+| Streckenblock, Zugbeeinflussung | § 15 |
+| Fernmeldeanlagen | § 16 |
+| Untersuchen und Überwachen der Bahnanlagen | § 17 |
+| Dritter Abschnitt |  |
+| Fahrzeuge |  |
+| Einteilung, Begriffserklärungen | § 18 |
+| Radsatzlasten und Fahrzeuggewichte je Längeneinheit | § 19 |
+| Radsatzabstand und Bogenlauf | § 20 |
+| Räder und Radsätze | § 21 |
+| Begrenzung der Fahrzeuge | § 22 |
+| Bremsen | § 23 |
+| Zug- und Stoßeinrichtungen | § 24 |
+| Freie Räume und Bauteile an den Fahrzeugenden | § 25 |
+| (weggefallen) | § 26 |
+| (weggefallen) | § 27 |
+| Ausrüstung und Anschriften | § 28 |
+| (weggefallen) | §§ 29 bis 31 |
+| Abnahme und Untersuchung der Fahrzeuge | § 32 |
+| Überwachungsbedürftige Anlagen der Fahrzeuge | § 33 |
+| Vierter Abschnitt |  |
+| Bahnbetrieb |  |
+| Begriff, Art und Länge der Züge | § 34 |
+| Bremsen der Züge | § 35 |
+| Zusammenstellen der Züge | § 36 |
+| Ausrüsten der Züge mit Mitteln zur ersten Hilfeleistung | § 37 |
+| Fahrordnung | § 38 |
+| Zugfolge | § 39 |
+| Fahrgeschwindigkeit | § 40 |
+| (weggefallen) | § 41 |
+| Rangieren, Hemmschuhe | § 42 |
+| Sichern stillstehender Fahrzeuge | § 43 |
+| (weggefallen) | § 44 |
+| Besetzen der Triebfahrzeuge und Züge | § 45 |
+| (weggefallen) | § 46 |
+| Fünfter Abschnitt |  |
+| Personal |  |
+| Betriebsbeamte | § 47 |
+| Anforderungen an Betriebsbeamte | § 48 |
+| (weggefallen) | §§ 49 bis 53 |
+| Ausbildung, Prüfung | § 54 |
+| Sechster Abschnitt |  |
+| Sicherheit und Ordnung auf dem Gebiet der Bahnanlagen |  |
+| (weggefallen) | §§ 55 bis 61 |
+| Betreten und Benutzen der Bahnanlagen und Fahrzeuge | § 62 |
+| Verhalten auf dem Gebiet der Bahnanlagen | § 63 |
+| Beschädigen der Bahn und betriebsstörende Handlungen | § 64 |
+| Eisenbahnbedienstete | § 64a |
+| Ordnungswidrigkeiten | § 64b |
+| Siebter Abschnitt |  |
+| Schlußbestimmungen |  |
+| Übergangsregelung | § 65 |
+| Inkrafttreten | § 66 |
+
+| Anlagen |  |
+| --- | --- |
+| 1 | Regellichtraum |
+| 2 | Ermittlung der Grenzlinie |
+| 3 | Ermittlung der Grenzlinie bei Oberleitung |
+| 4 | Gleisabstand |
+| 5 | - |
+| 6 | Räder und Radsätze |
+| 7 | Bezugslinie G1 |
+| 8 | Bezugslinie G2 |
+| 9 | Einschränkung der Fahrzeugmaße |
+| 10 | Zug- und Stoßeinrichtungen |
+| 11 | Freizuhaltende Räume an den Fahrzeugenden |
 
 ## Erster Abschnitt: Allgemeines
 
@@ -23,6 +110,11 @@ Auf Grund des § 3 Abs. 1 des Allgemeinen Eisenbahngesetzes vom 29. März 1951 (
 1. für die Eisenbahnen des Bundes das jeweilige Unternehmen,
 
 2. für Eisenbahnen, die nicht zum Netz der Eisenbahnen des Bundes gehören (nichtbundeseigene Eisenbahnen), die zuständige Landesbehörde.
+
+(3) Die in voller Breite einer Seite gedruckten Vorschriften dieser Verordnung gelten für Haupt- und Nebenbahnen,
+
+| die auf der linken Hälfte einer Seite nur für Hauptbahnen. | die auf der rechten Hälfte einer Seite nur für Nebenbahnen. |
+| --- | --- |
 
 (4) Die Vorschriften für Neubauten gelten auch für umfassende Umbauten bestehender Bahnanlagen und Fahrzeuge; sie sollen auch bei der Unterhaltung und Erneuerung berücksichtigt werden.
 
@@ -44,9 +136,17 @@ Auf Grund des § 3 Abs. 1 des Allgemeinen Eisenbahngesetzes vom 29. März 1951 (
 
 (1) Ausnahmen können zulassen
 
-1. von allen Vorschriften dieser Verordnung zur Berücksichtigung besonderer Verhältnissea)für Eisenbahnen des Bundes sowie für Eisenbahnverkehrsunternehmen mit Sitz im Ausland das Bundesministerium für Verkehr und digitale Infrastruktur; die zuständigen Landesbehörden sind zu unterrichten, wenn die Einheit des Eisenbahnwesens berührt wird;b)für die nichtbundeseigenen Eisenbahnen die zuständige Landesbehörde im Benehmen mit dem Bundesministerium für Verkehr und digitale Infrastruktur, für Eisenbahnen des Bundes sowie für Eisenbahnverkehrsunternehmen mit Sitz im Ausland das Bundesministerium für Verkehr und digitale Infrastruktur; die zuständigen Landesbehörden sind zu unterrichten, wenn die Einheit des Eisenbahnwesens berührt wird; für die nichtbundeseigenen Eisenbahnen die zuständige Landesbehörde im Benehmen mit dem Bundesministerium für Verkehr und digitale Infrastruktur,
+1. von allen Vorschriften dieser Verordnung zur Berücksichtigung besonderer Verhältnisse
 
-2. im übrigen, soweit Ausnahmen in den Vorschriften dieser Verordnung unter Hinweis auf diesen Absatz ausdrücklich vorgesehen sind,a)für Eisenbahnen des Bundes sowie für Eisenbahnverkehrsunternehmen mit Sitz im Ausland das Eisenbahn-Bundesamt,b)für die nichtbundeseigenen Eisenbahnen die zuständige Aufsichtsbehörde. für Eisenbahnen des Bundes sowie für Eisenbahnverkehrsunternehmen mit Sitz im Ausland das Eisenbahn-Bundesamt, für die nichtbundeseigenen Eisenbahnen die zuständige Aufsichtsbehörde.
+a) für Eisenbahnen des Bundes sowie für Eisenbahnverkehrsunternehmen mit Sitz im Ausland das Bundesministerium für Verkehr und digitale Infrastruktur; die zuständigen Landesbehörden sind zu unterrichten, wenn die Einheit des Eisenbahnwesens berührt wird;
+
+b) für die nichtbundeseigenen Eisenbahnen die zuständige Landesbehörde im Benehmen mit dem Bundesministerium für Verkehr und digitale Infrastruktur,
+
+2. im übrigen, soweit Ausnahmen in den Vorschriften dieser Verordnung unter Hinweis auf diesen Absatz ausdrücklich vorgesehen sind,
+
+a) für Eisenbahnen des Bundes sowie für Eisenbahnverkehrsunternehmen mit Sitz im Ausland das Eisenbahn-Bundesamt,
+
+b) für die nichtbundeseigenen Eisenbahnen die zuständige Aufsichtsbehörde.
 
 (2) Genehmigungen, die in den Vorschriften dieser Verordnung unter Hinweis auf diesen Absatz vorgesehen sind, erteilen
 
@@ -60,7 +160,11 @@ Auf Grund des § 3 Abs. 1 des Allgemeinen Eisenbahngesetzes vom 29. März 1951 (
 
 (2) Zur Gewährleistung eines sicheren und flüssigen Eisenbahnbetriebs auf Grenzbetriebsstrecken und Durchgangsstrecken kann das Eisenbahninfrastrukturunternehmen neben Deutsch die Betriebssprache des angrenzenden ausländischen Eisenbahninfrastrukturunternehmens als zweite Betriebssprache zulassen.
 
+(3) Auf Grenzbetriebsstrecken und Durchgangsstrecken, auf denen das Eisenbahninfrastrukturunternehmen neben Deutsch eine zweite Betriebssprache zugelassen hat, müssen sich die Fahrdienstleiter in Deutsch und in der zweiten zugelassenen Betriebssprache jeweils auf dem Niveau B 1 des Gemeinsamen europäischen Referenzrahmens für Sprachen mündlich und schriftlich verständigen können.
+
 (4) Auf Grenzbetriebsstrecken und Durchgangsstrecken können abweichend von Absatz 3 die bis zum Ablauf des 2. Dezember 2015 bestehenden örtlichen, zwischen den Eisenbahnen, den zuständigen Behörden oder den Staaten abgeschlossenen Vereinbarungen zur Nutzung der Sprache eines Nachbarstaates weiter angewendet werden.
+
+Amtlicher Hinweis: Dieser Referenzrahmen ist erschienen unter dem Titel „Gemeinsamer europäischer Referenzrahmen für Sprachen: lernen, lehren, beurteilen“, 2013, Klett-Langenscheidt Verlag, München.
 
 ## Zweiter Abschnitt: Bahnanlagen
 
@@ -94,17 +198,67 @@ Auf Grund des § 3 Abs. 1 des Allgemeinen Eisenbahngesetzes vom 29. März 1951 (
 
 (2) Das Grundmaß der Spurweite beträgt 1.435 mm.
 
+(3) Die Spurweite darf nicht größer sein als
+
+| 1.465 mm in Hauptgleisen, | 1.470 mm; |
+| --- | --- |
+| 1.470 mm in Nebengleisen; |  |
+
+sie darf nicht kleiner sein als 1.430 mm.
+
+(4) In Bogen mit Radien unter 175 m darf die Spurweite folgende Werte nicht unterschreiten:
+
+| Bogenradien | Spurweite |
+| --- | --- |
+| m | mm |
+| unter 175 bis 150 | 1.435 |
+| unter 150 bis 125 | 1.440 |
+| unter 125 bis 100 | 1.445 |
+
 ### § 6 — Gleisbogen
+
+(1) Der Bogenradius in durchgehenden Hauptgleisen soll bei Neubauten nicht weniger als
+
+| 300 m | 180 m |
+| --- | --- |
+
+betragen.
 
 (2) Die Richtung durchgehender Hauptgleise darf sich in der Regel nur stetig ändern. Wo erforderlich, sind Übergangsbogen anzulegen.
 
 (3) In den Bogen der durchgehenden Hauptgleise muß in der Regel die äußere Schiene höher liegen als die innere (Überhöhung). Die Überhöhung ist in Abhängigkeit von der Beschaffenheit des Oberbaus, von der Bauart der Fahrzeuge sowie von der Ladung und deren Sicherung festzulegen; sie darf unter Einbeziehung der sich im Betrieb einstellenden Abweichungen 180 mm nicht überschreiten.
 
+(4) Jede Änderung der Überhöhung ist durch eine Überhöhungsrampe zu vermitteln, deren Neigung nicht größer sein darf als
+
+| 1:400. | 1:300. |
+| --- | --- |
+
 ### § 7 — Gleisneigung
+
+(1) Die Längsneigung auf freier Strecke soll bei Neubauten
+
+| 12,5v.T. | 40v.T. |
+| --- | --- |
+
+nicht überschreiten.
+
+(2) Die Längsneigung von Bahnhofsgleisen, ausgenommen Rangiergleise und solche Bahnhofsgleise, in denen die Güterzüge durch Schwerkraft aufgelöst oder gebildet werden, soll bei Neubauten 2,5v.T. nicht überschreiten.
 
 (3) Neigungswechsel in Hauptgleisen sind auszurunden.
 
 ### § 8 — Belastbarkeit des Oberbaus und der Bauwerke
+
+(1) Oberbau und Bauwerke müssen Fahrzeuge mit der jeweils zugelassenen Radsatzlast und dem jeweils zugelassenen Fahrzeuggewicht je Längeneinheit bei der zugelassenen Geschwindigkeit aufnehmen können, mindestens aber Fahrzeuge
+
+| mit einer Radsatzlast von 18 t und einem Fahrzeuggewicht je Längeneinheit von 5,6t/m. | mit einer Radsatzlast von 16 t und einem Fahrzeuggewicht je Längeneinheit von 4,5 t/m. Ausnahmen von diesen Mindestwerten sind zulässig (§ 3 Abs. 1 Nr. 2). |
+| --- | --- |
+
+(2) Der Oberbau muß beim Neubau und bei der Erneuerung zusammenhängender Gleisabschnitte so hergestellt werden, daß er Radsatzlasten von
+
+| mindestens 20 t | möglichst 18 t |
+| --- | --- |
+
+aufnehmen kann.
 
 (3) Bauwerke müssen beim Neubau und bei der Erneuerung mindestens für Radsatzlasten von 25 t und für Fahrzeuggewichte je Längeneinheit von 8 t/m bemessen werden. Bauwerke unter Gleisen, auf denen ausschließlich Stadtschnellbahnen verkehren, dürfen für geringere Lasten bemessen werden, mindestens jedoch für Radsatzlasten von 20 t und für Fahrzeuggewichte je Längeneinheit von 6 t/m.
 
@@ -136,6 +290,9 @@ Auf Grund des § 3 Abs. 1 des Allgemeinen Eisenbahngesetzes vom 29. März 1951 (
 
 (1) Bahnübergänge sind höhengleiche Kreuzungen von Eisenbahnen mit Straßen, Wegen und Plätzen. Übergänge, die nur dem innerdienstlichen Verkehr dienen, und Übergänge für Reisende gelten nicht als Bahnübergänge.
 
+| (2) Auf Strecken mit einer zugelassenen Geschwindigkeit von mehr als 160 km/h sind Bahnübergänge unzulässig. |  |
+| --- | --- |
+
 (3) Auf Bahnübergängen hat der Eisenbahnverkehr Vorrang vor dem Straßenverkehr. Der Vorrang ist durch Aufstellen von Andreaskreuzen (Anlage 5 Bild 1) zu kennzeichnen. Dies ist nicht erforderlich an Bahnübergängen von
 
 1. Feld- und Waldwegen, wenn die Bahnübergänge ausreichend erkennbar sind,
@@ -160,15 +317,25 @@ Auf Grund des § 3 Abs. 1 des Allgemeinen Eisenbahngesetzes vom 29. März 1951 (
 
 4. Schranken
 
-1. bei schwachem Verkehr (Absatz 13) durch die Übersicht auf die Bahnstrecke (Absatz 12) oder bei fehlender Übersicht auf die Bahnstrecke an eingleisigen Bahnen durch hörbare Signale der Eisenbahnfahrzeuge (Absatz 18), wenn die Geschwindigkeit der Eisenbahnfahrzeuge am Bahnübergang höchstens 20 km/h - an Bahnübergängen von Feld- und Waldwegen höchstens 60 km/h - beträgt;
+technisch zu sichern, soweit nachstehend keine andere Sicherung zugelassen ist. Als neue technische Sicherungen sollen Blinklichter und Blinklichter mit Halbschranken nicht mehr verwendet werden.
 
-2. bei mäßigem Verkehr (Absatz 13) und eingleisigen Bahnen durch die Übersicht auf die Bahnstrecke in Verbindung mit hörbaren Signalen der Eisenbahnfahrzeuge (Absatz 18) oder bei fehlender Übersicht auf die Bahnstrecke - mit besonderer Genehmigung (§ 3 Abs. 2) - durch hörbare Signale der Eisenbahnfahrzeuge, wenn die Geschwindigkeit der Eisenbahnfahrzeuge am Bahnübergang höchstens 20 km/h - an Bahnübergängen von Feld- und Waldwegen höchstens 60 km/h - beträgt.
+|  | (7) Bahnübergänge dürfen gesichert werden 1. bei schwachem Verkehr (Absatz 13) durch die Übersicht auf die Bahnstrecke (Absatz 12) oder bei fehlender Übersicht auf die Bahnstrecke an eingleisigen Bahnen durch hörbare Signale der Eisenbahnfahrzeuge (Absatz 18), wenn die Geschwindigkeit der Eisenbahnfahrzeuge am Bahnübergang höchstens 20 km/h - an Bahnübergängen von Feld- und Waldwegen höchstens 60 km/h - beträgt; 2. bei mäßigem Verkehr (Absatz 13) und eingleisigen Bahnen durch die Übersicht auf die Bahnstrecke in Verbindung mit hörbaren Signalen der Eisenbahnfahrzeuge (Absatz 18) oder bei fehlender Übersicht auf die Bahnstrecke - mit besonderer Genehmigung (§ 3 Abs. 2) - durch hörbare Signale der Eisenbahnfahrzeuge, wenn die Geschwindigkeit der Eisenbahnfahrzeuge am Bahnübergang höchstens 20 km/h - an Bahnübergängen von Feld- und Waldwegen höchstens 60 km/h - beträgt. |
+| --- | --- |
+| (8) Bahnübergänge über Nebengleise dürfen wie Bahnübergänge über Nebenbahnen (Absatz 7) gesichert werden. |  |
+
+(9) Bahnübergänge von Fuß- und Radwegen dürfen durch die Übersicht auf die Bahnstrecke (Absatz 12) oder durch hörbare Signale der Eisenbahnfahrzeuge (Absatz 18) gesichert werden. Außerdem
+
+| müssen | dürfen |
+| --- | --- |
+
+Umlaufsperren oder ähnlich wirkende Einrichtungen angebracht sein.
 
 (10) Bahnübergänge von Privatwegen
 
-a) durch die Übersicht auf die Bahnstrecke (Absatz 12) und Abschlüsse oder
+| ohne öffentlichen Verkehr, die als solche gekennzeichnet sind, dürfen gesichert werden bei einer Geschwindigkeit der Eisenbahnfahrzeuge am Bahnübergang von höchstens 140 km/h a) durch die Übersicht auf die Bahnstrecke (Absatz 12) und Abschlüsse oder b) durch Abschlüsse in Verbindung mit einer Sprechanlage zum zuständigen Betriebsbeamten. | 1. ohne öffentlichen Verkehr, die als solche gekennzeichnet sind, dürfen gesichert werden a) durch die Übersicht auf die Bahnstrecke (Absatz 12) oder b) durch hörbare Signale der Eisenbahnfahrzeuge (Absatz 18), wenn ihre Geschwindigkeit am Bahnübergang höchstens 60 km/h beträgt, oder c) durch Abschlüsse in Verbindung mit einer Sprechanlage zum zuständigen Betriebsbeamten oder d) - mit besonderer Genehmigung (§ 3 Abs. 2) - durch Abschlüsse; 2. mit öffentlichem Verkehr in Hafen - und Industriegebieten dürfen bei schwachem und mäßigem Verkehr (Absatz 13) gesichert werden a) durch die Übersicht oder b) durch Abschlüsse, wenn die Geschwindigkeit der Eisenbahnfahrzeuge am Bahnübergang höchstens 20 km/h beträgt. |
+| --- | --- |
 
-b) durch Abschlüsse in Verbindung mit einer Sprechanlage zum zuständigen Betriebsbeamten.
+Abschlüsse (z. B. Sperrbalken, Tore) sind von demjenigen, dem die Verkehrssicherungspflicht obliegt, verschlossen, mit besonderer Genehmigung (§ 3 Abs. 2) nur geschlossen zu halten.
 
 (11) Eine Sicherung nach den Absätzen 6 bis 10 ist nicht erforderlich, wenn der Bahnübergang durch Posten gesichert wird. Der Posten hat die Wegebenutzer so lange durch Zeichen anzuhalten, bis das erste Eisenbahnfahrzeug etwa die Straßenmitte erreicht hat.
 
@@ -216,6 +383,14 @@ b) durch Abschlüsse in Verbindung mit einer Sprechanlage zum zuständigen Betri
 
 (2) Feste Gegenstände auf Personenbahnsteigen (Säulen und dergleichen) müssen bis zu einer Höhe von 3,05 m über Schienenoberkante mindestens 3,00 m von Gleismitte entfernt sein. Bei bestehenden Anlagen mit geringem Verkehr darf das Maß von 3,00 m bis auf 2,70 m unterschritten werden; Ausnahmen von diesem Mindestmaß sind zulässig (§ 3 Abs. 1 Nr. 2).
 
+| (3) Auf Bahnsteigen an Gleisen, die mit einer Geschwindigkeit von mehr als 160 km/h befahren werden, sind die bei Durchfahrten freizuhaltenden Flächen zu kennzeichnen; bei mehr als 200 km/h sind Vorkehrungen zu treffen, daß sich keine Reisenden im Gefahrenbereich auf den Bahnsteigen aufhalten. |  |
+| --- | --- |
+
+(4) Für den Schutz der Reisenden, die Übergänge (§ 11 Abs. 1 Satz 2) überschreiten müssen, ist zu sorgen.
+
+| Bei Gleisen, die mit einer Geschwindigkeit von mehr als 160 km/h befahren werden, sind Übergänge unzulässig. |  |
+| --- | --- |
+
 (5) Seitenrampen, an denen Güterwagen mit nach außen aufschlagenden Türen be- oder entladen werden sollen, dürfen nicht höher als 1,10 m sein. Die Höhe darf 1,00 m nicht überschreiten, wenn dort nach außen aufschlagende Einsteigetüren von Reisezugwagen geöffnet werden müssen. Andere Seitenrampen zum Be- oder Entladen von Wagen dürfen - ausgenommen an Hauptgleisen - bis zu 1,20 m über Schienenoberkante hoch sein.
 
 (6) Für die Dauer von Bauarbeiten darf von den Vorschriften der Absätze 1, 2, 4 Satz 2 und Absatz 5 abgewichen werden, wenn die erforderlichen Sicherheitsmaßnahmen getroffen sind.
@@ -224,33 +399,118 @@ b) durch Abschlüsse in Verbindung mit einer Sprechanlage zum zuständigen Betri
 
 (1) Ist nach den Vorschriften dieser Verordnung die Anwendung von Signalen vorgesehen, so dürfen nur die in der Eisenbahn-Signalordnung vorgeschriebenen Signale benutzt werden. Den Signalen am Fahrweg sind entsprechende Anzeigen im Führerraum gleichgestellt; sie dürfen die Signale am Fahrweg ersetzen.
 
+(2) Die Einfahrten in Bahnhöfe sind
+
+|  | bei einer Einfahrgeschwindigkeit von mehr als 50 km/h |
+| --- | --- |
+
+durch Hauptsignale (Einfahrsignale) zu sichern. Ausnahmen sind zulässig (§ 3 Abs. 1 Nr. 2).
+
+(3) Die Ausfahrten aus Bahnhöfen sind
+
+|  | bei einer Ausfahrtgeschwindigkeit von mehr als 60 km/h |
+| --- | --- |
+
+durch Hauptsignale (Ausfahrsignale) zu sichern. Ausnahmen sind zulässig (§ 3 Abs. 1 Nr. 2).
+
 (4) Die Grundstellung für Hauptsignale ist die Stellung "Zughalt". Eine andere Stellung ist zulässig
 
 1. für Hauptsignale in Streckenabschnitten mit selbsttätiger Streckenblockung,
 
 2. für Hauptsignale von Betriebsstellen, die für längere Dauer oder in regelmäßig wiederkehrenden Zeitabschnitten an der Regelung der Zugfolge nicht beteiligt
 
+| sind. | sind, |
+| --- | --- |
+|  | 3. für Einfahrsignale bei Zugleitbetrieb. |
+
+(5) Blockstellen, Abzweigstellen, Überleitstellen und Gleisverschlingungen sind durch Hauptsignale
+
+| zu sichern. | zu sichern, wenn dort mit mehr als 60 km/h - beim Befahren von Weichen gegen die Spitze mit mehr als 50 km/h - gefahren wird. Ausnahmen sind zulässig (§ 3 Abs. 1 Nr.2). |
+| --- | --- |
+
 (6) Bewegliche Brücken sind örtlich durch Signale so zu sichern, daß die Signale in der Haltstellung verschlossen sind, solange die Brücke entriegelt ist, und daß die Brücke bei Fahrtstellung der Signale nicht entriegelt werden kann.
 
 (7) Höhengleiche Kreuzungen zweier Schienenbahnen, die dieser Verordnung unterstehen, sind durch Hauptsignale in gegenseitiger Abhängigkeit zu sichern. Untersteht eine der Bahnen nicht dieser Verordnung, so ist mit der Zulassung (§ 3 Abs. 2) der Kreuzung zu bestimmen, ob und wie sie zu sichern ist.
 
+(8) Auf der freien Strecke liegende
+
+| Weichen | Weichen, die mit mehr als 50 km/h gegen die Spitze befahren werden, |
+| --- | --- |
+
+und damit zusammenhängende Gleiskreuzungen sind durch Signale zu sichern. Anschlußstellen können auch durch Signale benachbarter Zugfolgestellen gesichert werden, wenn zwischen Anschlußweichen, Flankenschutzeinrichtungen und Signalen Abhängigkeit besteht.
+
+(9) Weichen, die
+
+|  | mit mehr als 50 km/h |
+| --- | --- |
+
+gegen die Spitze befahren werden, müssen von den für die Zugfahrt gültigen Signalen derart abhängig sein, daß die Signale nur dann in Fahrtstellung gebracht werden können, wenn die Weichen für den Fahrweg richtig liegen und verschlossen sind (Signalabhängigkeit). Hierbei sind ferngestellte Weichen, die von Reisezügen gegen die Spitze befahren werden, gegen Umstellen unter dem Zug festzulegen oder einzeln zu sichern.
+
+(10) Ist die Signalabhängigkeit von Weichen, die von Zügen gegen die Spitze befahren werden, vorübergehend aufgehoben oder
+
+| beeinträchtigt, | beeinträchtigt, oder werden nichtsignalabhängige Weichen, ausgenommen Rückfallweichen, von Reisezügen mit mehr als 40 km/h bis höchstens 50 km/h gegen die Spitze befahren, |
+| --- | --- |
+
+so sind sie technisch zu sichern oder zu bewachen.
+
+(11) Für
+
+| Reisezüge | Reisezüge, die mit mehr als 50 km/h fahren, |
+| --- | --- |
+| sind Flankenschutzvorkehrungen zu treffen. |  |
+| Der Flankenschutz für Gleise, die mit mehr als 160 km/h befahren werden, muß in Bahnhöfen und auf Anschlußstellen durch Schutzweichen gewährleistet sein. |  |
+
+(12) Mit den Einfahrsignalen und den Hauptsignalen auf der freien Strecke sind Vorsignale
+
+| zu verbinden. | zu verbinden, wenn im Bremswegabstand vor dem Hauptsignal mit mehr als 60 km/h gefahren wird. Ist hiernach kein Vorsignal erforderlich, so muß der Bremswegabstand durch eine Signaltafel gekennzeichnet werden. |
+| --- | --- |
+
+Ausnahmen sind zulässig (§ 3 Abs. 1 Nr. 2).
+
 (13) Der Abstand zwischen dem Hauptsignal und dem zugehörigen Vorsignal soll mindestens so groß sein wie der zugelassene größte Bremsweg (§ 35 Abs. 4). Kürzere Vorsignalabstände sind zulässig, wenn dies aus örtlichen Gründen nicht zu umgehen ist; bei Verkürzungen um mehr als 5% müssen besondere Bremstafeln für den jeweils vorhandenen Vorsignalabstand (Bremsweg) aufgestellt sein.
 
+(14) Das Hauptsignal "Langsamfahrt" ist durch das Vorsignal "Langsamfahrt erwarten"
+
+| anzukündigen. | anzukündigen, wenn vom Vorsignal ab mit mehr als 60 km/h gefahren wird. |
+| --- | --- |
+
+Hiervon kann bei Ausfahrsignalen an Ausweichgleisen, auf denen keine Durchfahrten zugelassen sind, abgesehen werden.
+
 (15) Für nicht an ein Gleisbildstellwerk angeschlossene Weichen ist eine Grundstellung zu bestimmen, wenn Fahrten über diese Weichen Fahrten auf den Hauptgleisen gefährden können.
+
+(16) Weichen in Hauptgleisen müssen mit Weichensignalen versehen sein, wenn sie von den für die Zugfahrt gültigen Signalen nicht abhängig
+
+| sind. | sind oder im allgemeinen nicht verschlossen gehalten werden. Bei ausreichender Beleuchtung sind Weichensignale nicht erforderlich. |
+| --- | --- |
 
 (17) Zwischen zusammenlaufenden Gleisen muß ein Grenzzeichen vorhanden sein, bis zu dem ein Gleis ohne Gefährdung von Fahrzeugen im Nachbargleis besetzt sein darf. Der Mindestgleisabstand am Grenzzeichen ergibt sich aus Anlage 4. Bei ungünstigen örtlichen Verhältnissen darf statt des Grenzzeichens eine andere Kennzeichnung verwendet werden.
 
 ### § 15 — Streckenblock, Zugbeeinflussung
 
-1. mehrere Züge gleichzeitig verkehren und
-
-2. Reisezugverkehr stattfindet oder mehr als 50 km/h zugelassen sind,
+| (1) Auf Bahnen mit besonders dichter Zugfolge muß das Signal für die Fahrt in eine Blockstrecke unter Verschluß der nächsten Blockstelle liegen. |  |
+| --- | --- |
+| (2) Strecken | mit Signalen, die nach § 14 vorgeschrieben sind und auf denen mehr als 80 km/h zugelassen sind, |
+| müssen mit Zugbeeinflussung ausgerüstet sein, durch die ein Zug selbsttätig zum Halten gebracht und ein unzulässiges Anfahren gegen Halt zeigende Signale überwacht werden kann. |  |
+|  | Strecken mit Signalen, die nach § 14 vorgeschrieben sind, auf denen 1. mehrere Züge gleichzeitig verkehren und 2. Reisezugverkehr stattfindet oder mehr als 50 km/h zugelassen sind, müssen mit Zugbeeinflussung ausgerüstet sein, durch die ein Zug selbsttätig zum Halten gebracht werden kann. Zugleitstrecken, bei denen die Voraussetzungen des Satzes 2 Nummer 1 und 2 vorliegen, sind mit technischen Einrichtungen auszurüsten, durch die ein Zug selbsttätig zum Halten gebracht werden kann. Ausnahmen von Satz 2 und Satz 3 sind nach § 3 Absatz 1 Nummer 2 zulässig. |
+| (3) Strecken, auf denen mehr als 160 km/h zugelassen sind, müssen mit Zugbeeinflussung ausgerüstet sein, durch die ein Zug selbsttätig zum Halten gebracht und außerdem geführt werden kann. |  |
 
 (4) Für weitere Strecken können die zuständigen Eisenbahnaufsichtsbehörden die Ausrüstung mit Zugbeeinflussung oder technischen Einrichtungen vorschreiben, wenn die örtlichen Verhältnisse oder eine besondere Gefahrensituation dies erfordern.
 
 ### § 16 — Fernmeldeanlagen
 
-1. Strecken, auf denen mehr als 160 km/h zugelassen sind,
+| (1) Zugfolgestellen |  |
+| --- | --- |
+|  | und Zuglaufmeldestellen |
+| sind durch Fernmeldeanlagen zu verbinden. Schrankenposten und Streckenfernsprecher sind in die Verbindung einzuschalten. |  |
+|  | Ausnahmen sind zulässig (§ 3 Abs. 1 Nr. 2). |
+| (2) Auf Strecken ohne Streckenblockeinrichtung, |  |
+|  | die von Reisezügen oder von Zügen mit mehr als 60 km/h befahren werden, |
+| sind fernmündliche Zugmeldungen durch Sprachspeicher aufzuzeichnen. Ausnahmen sind zulässig (§ 3 Abs. 1 Nr. 2). |  |
+| (3) Streckenfernsprecher sind auf freier Strecke einzubauen, soweit es erforderlich ist. |  |
+| (4) Strecken, die von Reisezügen befahren werden, sollen mit Zugfunkeinrichtungen ausgerüstet sein. Mit Zugfunkeinrichtungen müssen ausgerüstet sein |  |
+| 1. Strecken, auf denen mehr als 160 km/h zugelassen sind, |  |
+| 2. Strecken ohne Streckenblockeinrichtungen, auf denen a) Reisezüge oder b) Züge mit mehr als 60 km/h verkehren. Ausnahmen sind zulässig (§ 3 Abs. 1 Nr. 2). |  |
+| (5) Bahnsteige an Gleisen, die mit mehr als 160 km/h befahren werden, sollen mit Lautsprecheranlagen ausgerüstet sein. |  |
 
 ### § 17 — Untersuchen und Überwachen der Bahnanlagen
 
@@ -268,11 +528,17 @@ b) durch Abschlüsse in Verbindung mit einer Sprechanlage zum zuständigen Betri
 
 (3) Die Triebfahrzeuge werden eingeteilt in Lokomotiven, Triebwagen und Kleinlokomotiven.
 
-(4) Die Triebfahrzeuge werden entweder unmittelbar bedient oder werden gesteuert. Steuerung ist die Regelung der Antriebs- und Bremskraft durch eine Steuereinrichtung von einem führenden Fahrzeug aus oder durch Fernsteuerung.
+(4) Die Triebfahrzeuge werden entweder unmittelbar bedient oder werden gesteuert. Steuerung ist die Regelung der Antriebs- und Bremskraft durch eine Steuereinrichtung von einem führenden Fahrzeug aus, durch Fernsteuerung oder durch vollautomatisierte Systeme gemäß § 46.
 
 (5) Die Wagen werden eingeteilt in Reisezugwagen und Güterwagen. Zu den Reisezugwagen zählen Personen-, Reisezuggepäck-, Autoreisezug- und Postwagen. Zu den Güterwagen zählen auch die Güterzuggepäckwagen.
 
 ### § 19 — Radsatzlasten und Fahrzeuggewichte je Längeneinheit
+
+(1) Bei stillstehenden Fahrzeugen, deren Radsatzabstände 1.500 mm nicht unterschreiten, sind Radsatzlasten
+
+bis zu 18 t I bis zu 16 t und Fahrzeuggewichte je Längeneinheit bis zu 5,6 t/m I bis zu 4,5 t/m
+
+zulässig. Höhere Radsatzlasten und Fahrzeuggewichte je Längeneinheit sind zulässig, wenn sie vom Oberbau und von den Bauwerken sicher aufgenommen werden können. Bei Radsatzabständen unter 1.500 mm sind die zulässigen Radsatzlasten und Fahrzeuggewichte je Längeneinheit entsprechend der Belastbarkeit des Oberbaus und der Bauwerke einzuschränken.
 
 (2) Die Radsatzlast ist der auf einen Radsatz, das Fahrzeuggewicht je Längeneinheit ist der auf 1,00 m Fahrzeuglänge (Länge über Puffer gemessen) entfallende Anteil der Gesamtlast.
 
@@ -380,7 +646,11 @@ b) durch Abschlüsse in Verbindung mit einer Sprechanlage zum zuständigen Betri
 
 6. Sicherheitsfahrschaltung, die bei Geschwindigkeiten von 20 km/h und mehr anspricht und bei Dienstunfähigkeit des Triebfahrzeugführers selbsttätig das Anhalten des Zuges oder der Rangierfahrt bewirkt. Bei vorhandenen Kleinlokomotiven ist diese Ausrüstung nur erforderlich, wenn das Fahrzeug in Zügen mit dem Triebfahrzeugführer oder Bediener allein besetzt werden soll,
 
-7. Zugfunkeinrichtungen, wenna)die zulässige Geschwindigkeit der Fahrzeuge mehr als 100 km/h beträgt oderb)die Fahrzeuge auf Strecken nach § 16 Abs. 4 Nr. 2 verkehren, die zulässige Geschwindigkeit der Fahrzeuge mehr als 100 km/h beträgt oder die Fahrzeuge auf Strecken nach § 16 Abs. 4 Nr. 2 verkehren,
+7. Zugfunkeinrichtungen, wenn
+
+a) die zulässige Geschwindigkeit der Fahrzeuge mehr als 100 km/h beträgt oder
+
+b) die Fahrzeuge auf Strecken nach § 16 Abs. 4 Nr. 2 verkehren,
 
 8. Funkenfänger und verschließbare Aschkasten, wenn feste Brennstoffe verfeuert werden.
 
@@ -414,7 +684,7 @@ b) durch Abschlüsse in Verbindung mit einer Sprechanlage zum zuständigen Betri
 
 ### § 32 — Abnahme und Untersuchung der Fahrzeuge
 
-(1) Neue Fahrzeuge dürfen erst in Betrieb genommen werden, wenn sie abgenommen worden sind (§ 3 Abs. 2).
+(1) Neue Fahrzeuge dürfen erst in Betrieb genommen werden, wenn sie abgenommen worden sind (§ 3 Absatz 2). Bei vollautomatisierten Fahrfunktionen gemäß § 46 ist im Rahmen der Abnahme nachzuweisen, dass mindestens die gleiche Sicherheit gemäß § 2 Absatz 2 gewährleistet ist.
 
 (2) Die Fahrzeuge sind planmäßig wiederkehrend zu untersuchen.
 
@@ -430,9 +700,23 @@ b) durch Abschlüsse in Verbindung mit einer Sprechanlage zum zuständigen Betri
 
 (3) Durch Wasserdruck sind zu prüfen
 
-1. Lokomotivdampfkessela)bei der Prüfung vor Inbetriebnahme, b)bei der inneren Prüfung, c)nach Kesselarbeiten, die die Betriebssicherheit beeinflussen können, bei der Prüfung vor Inbetriebnahme, bei der inneren Prüfung, nach Kesselarbeiten, die die Betriebssicherheit beeinflussen können,
+1. Lokomotivdampfkessel
 
-2. sonstige Dampfkessela)bei der Prüfung vor Inbetriebnahme, b)mindestens alle 9 Jahre, c)nach Kesselarbeiten, die die Betriebssicherheit beeinflussen können, d)vor einer Wiederinbetriebnahme, wenn der Kessel länger als zwei Jahre außer Betrieb war. bei der Prüfung vor Inbetriebnahme, mindestens alle 9 Jahre, nach Kesselarbeiten, die die Betriebssicherheit beeinflussen können, vor einer Wiederinbetriebnahme, wenn der Kessel länger als zwei Jahre außer Betrieb war.
+a) bei der Prüfung vor Inbetriebnahme,
+
+b) bei der inneren Prüfung,
+
+c) nach Kesselarbeiten, die die Betriebssicherheit beeinflussen können,
+
+2. sonstige Dampfkessel
+
+a) bei der Prüfung vor Inbetriebnahme,
+
+b) mindestens alle 9 Jahre,
+
+c) nach Kesselarbeiten, die die Betriebssicherheit beeinflussen können,
+
+d) vor einer Wiederinbetriebnahme, wenn der Kessel länger als zwei Jahre außer Betrieb war.
 
 (4) Die Prüfungen und Fristverlängerungen sind von zugelassenen Sachverständigen durchzuführen; sie dürfen in einfachen Fällen bei Druckbehältern und sonstigen überwachungsbedürftigen Anlagen von Sachkundigen durchgeführt werden.
 
@@ -476,6 +760,14 @@ b) durch Abschlüsse in Verbindung mit einer Sprechanlage zum zuständigen Betri
 
 2. für die nichtbundeseigenen Eisenbahnen von der zuständigen Landesbehörde.
 
+(4) Als größte Bremswege sind zulässig
+
+1 000 m. I 700 m.
+
+Für bestimmte Strecken können die in Absatz 3 genannten Behörden auch Bremswege zulassen, die über 1 000 m oder 700 m hinausgehen. Für Züge, die mit Zugbeeinflussung gemäß § 15 Abs. 3 geführt werden, gelten besondere Bremswege.
+
+(5) Die Eisenbahnverwaltungen haben über das Bremsen auf Strecken mit einer Neigung von mehr als 40v.T. besondere Vorschriften aufzustellen und den in Absatz 3 genannten Aufsichtsbehörden zur Genehmigung vorzulegen.
+
 (6) Das letzte oder vorletzte Fahrzeug eines Zuges muß eine wirkende Bremse haben. Hat das letzte Fahrzeug keine wirkende Bremse, so soll es nicht mit Reisenden besetzt sein.
 
 (7) Bevor ein mit durchgehender Bremse fahrender Zug den Anfangsbahnhof verläßt, ist eine Bremsprobe vorzunehmen. Die Bremsprobe ist zu wiederholen, so oft der Führerstand gewechselt oder der Zug ergänzt oder getrennt wird, es sei denn, daß Fahrzeuge nur am Schluß abgehängt werden. Für Züge, die während mehrerer Fahrten unverändert bleiben, sind Ausnahmen zulässig (§ 3 Abs. 1 Nr. 2).
@@ -518,6 +810,19 @@ Auf zweigleisigen Bahnen ist rechts zu fahren. Hiervon kann abgewichen werden
 
 (1) Die Folge der Züge wird durch Zugfolgestellen, die Reihenfolge durch Zugmeldestellen, die stets auch Zugfolgestellen sind, geregelt. Für die Zugfolge ist der Fahrdienstleiter verantwortlich. Örtlich nicht besetzte Zugfolgestellen sind einem Fahrdienstleiter zuzuordnen.
 
+| (2) | Bei Zugleitbetrieb wird der Zuglauf über Zuglaufmeldestellen geregelt. Für den Zuglauf ist der Zugleiter verantwortlich. |
+| --- | --- |
+
+(3) Züge dürfen auf Bahnen mit einer zugelassenen Geschwindigkeit von mehr als 30 km/h nur im Abstand der Zugfolgestellen einander folgen; bei eingleisigem Betrieb darf das Gleis bis zur nächsten Ausweichstelle nicht durch einen Zug der Gegenrichtung beansprucht sein. Hiervon darf abgewichen werden bei Störungen oder Gleissperrungen,
+
+|  | ferner beim Fahren im Sichtabstand und bei Zugleitbetrieb, wenn die Sicherheit durch betriebliche Anweisungen oder durch technische Einrichtungen gewährleistet ist. |
+| --- | --- |
+
+(4) Die Ein-, Aus- oder Durchfahrt eines Zuges darf nur zugelassen werden, wenn sein Fahrweg frei ist. Wenn bei gestörter Gleisfreimeldeanlage das Freisein des Fahrwegs nicht durch Augenschein festgestellt werden kann oder wenn der Einfahrweg in einem Stumpfgleis oder besetzten Gleis endet, muß die Sicherheit durch betriebliche Anweisungen oder technische Einrichtungen gewährleistet sein.
+
+|  | Bei Zugleitbetrieb darf dem Zugführer die Fahrwegprüfung für den nächsten Zug - ohne Meldung an den Zugleiter - übertragen werden. |
+| --- | --- |
+
 (5) An Haltsignalen dürfen Züge nur mit besonderem Auftrag vorbeifahren.
 
 (6) Die Annäherung der Züge ist den Schrankenwärtern und Posten (§ 11 Abs. 11) anzukündigen.
@@ -527,6 +832,13 @@ Auf zweigleisigen Bahnen ist rechts zu fahren. Hiervon kann abgewichen werden
 (8) Gleisabschnitte, auf denen die zugelassene Geschwindigkeit ermäßigt werden muß, sind durch Signale kenntlich zu machen oder schriftlich bekanntzugeben.
 
 (9) Unbefahrbare Gleisabschnitte sind abzuriegeln, auch wenn kein Zug erwartet wird.
+
+(10) Regelfahrzeuge, die nicht in Zügen befördert werden, und Nebenfahrzeuge dürfen nur mit Wissen der benachbarten Zugmeldestellen,
+
+|  | bei Zugleitbetrieb mit Zustimmung des Zugleiters, |
+| --- | --- |
+
+auf die freie Strecke gelassen werden. Ihre Annäherung ist den Schrankenwärtern und Posten (§ 11 Abs. 11) anzukündigen.
 
 ### § 40 — Fahrgeschwindigkeit
 
@@ -542,11 +854,19 @@ Auf zweigleisigen Bahnen ist rechts zu fahren. Hiervon kann abgewichen werden
 
 5. den betrieblichen Verhältnissen
 
+und von den Vorschriften der folgenden Absätze.
+
 (2) Die zulässige Geschwindigkeit beträgt
 
-1. für Reisezüge mit durchgehender Bremse 250 km/h,wenn Strecke und führende Fahrzeuge mit Zugbeeinflussung (§ 15 Absatz 3, § 28 Absatz 1 Nummer 5) ausgerüstet sind und diese wirksam ist, oder 160 km/h, wenn Strecke und führende Fahrzeuge mit Zugbeeinflussung (§ 15 Absatz 2 Satz 1, § 28 Absatz 1 Nummer 4) ausgerüstet sind und diese wirksam ist, sonst 50 km/h;100 km/h,wenn die in den §§ 5, 6, 11, 15 Absatz 1, § 16 Absatz 1 und § 35 Absatz 4 genannten, für Hauptbahnen geltenden Vorschriften eingehalten sind, sonst 80 km/h; abweichend davon beträgt die zulässige Geschwindigkeit 50 km/h, wenn die Zugbeeinflussung der Strecke oder des führenden Fahrzeuges vorübergehend nicht wirksam ist oder bei Zugleitbetrieb die Sicherheit durch technische Einrichtungen vorübergehend nicht gewährleistet ist;
+1. für Reisezüge mit durchgehender Bremse
 
-2. für Güterzüge mit durchgehender Bremse 120 km/h,wenn Strecke und führende Fahrzeuge mit Zugbeeinflussung (§ 15 Absatz 2 Satz 1, § 28 Absatz 1 Nummer 4) ausgerüstet sind und diese wirksam ist, sonst 50 km/h;80 km/h;abweichend davon beträgt die zulässige Geschwindigkeit 50 km/h, wenn die Zugbeeinflussung der Strecke oder des führenden Fahrzeuges vorübergehend nicht wirksam ist oder bei Zugleitbetrieb die Sicherheit durch technische Einrichtungen vorübergehend nicht gewährleistet ist;
+| 250 km/h, wenn Strecke und führende Fahrzeuge mit Zugbeeinflussung (§ 15 Absatz 3, § 28 Absatz 1 Nummer 5) ausgerüstet sind und diese wirksam ist, oder 160 km/h, wenn Strecke und führende Fahrzeuge mit Zugbeeinflussung (§ 15 Absatz 2 Satz 1, § 28 Absatz 1 Nummer 4) ausgerüstet sind und diese wirksam ist, sonst 50 km/h; | 100 km/h, wenn die in den §§ 5, 6, 11, 15 Absatz 1, § 16 Absatz 1 und § 35 Absatz 4 genannten, für Hauptbahnen geltenden Vorschriften eingehalten sind, sonst 80 km/h; abweichend davon beträgt die zulässige Geschwindigkeit 50 km/h, wenn die Zugbeeinflussung der Strecke oder des führenden Fahrzeuges vorübergehend nicht wirksam ist oder bei Zugleitbetrieb die Sicherheit durch technische Einrichtungen vorübergehend nicht gewährleistet ist; |
+| --- | --- |
+
+2. für Güterzüge mit durchgehender Bremse
+
+| 120 km/h, wenn Strecke und führende Fahrzeuge mit Zugbeeinflussung (§ 15 Absatz 2 Satz 1, § 28 Absatz 1 Nummer 4) ausgerüstet sind und diese wirksam ist, sonst 50 km/h; | 80 km/h; abweichend davon beträgt die zulässige Geschwindigkeit 50 km/h, wenn die Zugbeeinflussung der Strecke oder des führenden Fahrzeuges vorübergehend nicht wirksam ist oder bei Zugleitbetrieb die Sicherheit durch technische Einrichtungen vorübergehend nicht gewährleistet ist; |
+| --- | --- |
 
 3. für Züge ohne durchgehende Bremse 50 km/h.
 
@@ -558,11 +878,28 @@ Auf zweigleisigen Bahnen ist rechts zu fahren. Hiervon kann abgewichen werden
 
 3. bei einmännig besetzten führenden Fahrzeugen die Sicherheitsfahrschaltung gestört ist.
 
+(4) Geschobene Züge dürfen höchstens 30 km/h fahren,
+
+|  | über Bahnübergänge ohne technische Sicherung (vgl. § 11 Abs. 3) höchstens 20 km/h. |
+| --- | --- |
+
 (5) Nachgeschobene Züge dürfen höchstens 60 km/h fahren. Ist das nachschiebende Triebfahrzeug an die durchgehende Bremse angeschlossen, darf der Zug höchstens 80 km/h fahren.
 
 (6) Hilfszüge (z. B. Gerätewagen, Hilfslokomotiven) dürfen auch bei Dienstruhe verkehren, wenn ihre Geschwindigkeit höchstens 50 km/h beträgt. Bahnübergänge mit offenen Schranken sowie mit fernüberwachten oder nicht eingeschalteten Lichtzeichen oder Blinklichtern dürfen dabei ohne Sicherung durch Posten mit höchstens 10 km/h befahren werden.
 
 (7) In Gleisbogen darf die Geschwindigkeit betragen
+
+v = Wurzel aus r/11,8 x (u + u(tief)f)
+
+v = Geschwindigkeit in km/h
+
+r = Bogenradius in m
+
+u = Überhöhung in mm.
+
+u(tief)f = Überhöhungsfehlbetrag in mm
+
+Der Überhöhungsfehlbetrag ist in Abhängigkeit von der Beschaffenheit des Oberbaus, von der Bauart der Fahrzeuge sowie von der Ladung und deren Sicherung festzulegen; er soll nicht größer sein als 150 mm.
 
 (8) Für Probefahrten (Versuchszüge) sind Ausnahmen von vorstehenden Vorschriften zulässig (§ 3 Abs. 1 Nr. 2), ausgenommen von der Vorschrift in Absatz 6.
 
@@ -573,6 +910,10 @@ Auf zweigleisigen Bahnen ist rechts zu fahren. Hiervon kann abgewichen werden
 ### § 42 — Rangieren, Hemmschuhe
 
 (1) Rangierbewegungen, die eine Zugfahrt oder eine andere Rangierfahrt gefährden können, dürfen nicht ausgeführt werden.
+
+(2) Das Rangieren auf dem Einfahrgleis über das Einfahrsignal hinaus ist in der Regel verboten. Läßt es sich im Einzelfall nicht vermeiden, so ist dazu die schriftliche Erlaubnis des Fahrdienstleiters oder Zugleiters einzuholen.
+
+Auf Bahnhöfen ohne Einfahrsignale ist das Rangieren über die Einfahrweiche oder die Trapeztafel hinaus gestattet, wenn die Sicherheit durch betriebliche Anweisungen gewährleistet ist.
 
 (3) Die Höhe der Hemmschuhe darf das Maß von 125 mm über Schienenoberkante nicht überschreiten.
 
@@ -602,9 +943,13 @@ Auf zweigleisigen Bahnen ist rechts zu fahren. Hiervon kann abgewichen werden
 
 (7) Reisezüge sind mit mindestens einem Zugbegleiter zu besetzen, sofern dessen betriebliche Aufgaben nicht von einem anderen Betriebsbeamten oder von technischen Einrichtungen übernommen werden. Sie dürfen ohne Zugbegleiter verkehren, wenn das Schließen der Wagentüren auf den Fahrgastwechsel abgestimmt und das Geschlossensein der Wagentüren vor Abfahrt dem Triebfahrzeugführer angezeigt oder bei einfachen Verhältnissen von ihm festgestellt wird.
 
-### § 46
+### § 46 — Einsatz vollautomatisierter Fahrfunktionen
 
-(weggefallen)
+(1) Der Betrieb eines Triebfahrzeugs gemäß § 18 Absatz 4 mittels vollautomatisierter Fahrfunktion auf einer hierfür ausgerüsteten Strecke ist zulässig, wenn die Funktion bestimmungsgemäß verwendet wird und ein Betrieb mit mindestens gleicher Sicherheit gemäß § 2 Absatz 2 gewährleistet ist.
+
+(2) Vollautomatisierte Fahrfunktionen übernehmen die Fahraufgaben vollständig innerhalb des festgelegten Betriebsbereiches.
+
+(3) Für den Einsatz vollautomatisierter Fahrfunktionen ist im Rahmen der Abnahme nach § 32 nachzuweisen, dass die Auswirkungen technischer Störungen oder Fehlhandlungen beherrscht werden und die sichere Betriebsführung jederzeit gewährleistet bleibt.
 
 ## Fünfter Abschnitt: Personal
 
@@ -672,8 +1017,7 @@ Auf zweigleisigen Bahnen ist rechts zu fahren. Hiervon kann abgewichen werden
 
 (3)
 
-## Sechster Abschnitt: Sicherheit und Ordnung auf dem Gebiet
-der Bahnanlagen
+## Sechster Abschnitt: Sicherheit und Ordnung auf dem Gebiet der Bahnanlagen
 
 ### (XXXX) §§ 55 bis 61 — (weggefallen)
 
@@ -735,7 +1079,7 @@ Die Vorschriften der §§ 62 bis 64 gelten nicht für Bedienstete der Eisenbahne
 
 6. den Bahnübergang eines Privatwegs mit öffentlichem Verkehr anlegt und dem öffentlichen Verkehr überläßt, ohne dies mit dem Bahnunternehmer vereinbart oder ihm obliegende Sicherungsmaßnahmen durchgeführt zu haben.
 
-(3) Die Zuständigkeit für die Verfolgung und Ahndung von Ordnungswidrigkeiten nach den Absätzen 1 und 2 wird im Bereich der Eisenbahnen des Bundes auf die in der Rechtsverordnung nach § 58 Abs. 1 des Bundespolizeigesetzes bestimmte Bundespolizeibehörde übertragen.
+(3) Die Zuständigkeit für die Verfolgung und Ahndung von Ordnungswidrigkeiten nach den Absätzen 1 und 2 wird im Bereich der Eisenbahnen des Bundes auf die in der Rechtsverordnung nach § 93 Absatz 1 des Bundespolizeigesetzes bestimmte Bundespolizeibehörde übertragen.
 
 ### § 65 — Übergangsregelung
 
@@ -745,35 +1089,136 @@ Strecken, die am 1. Dezember 2012 die Voraussetzungen nach § 15 Absatz 2 nicht 
 
 (1) Diese Verordnung tritt am 28. Mai 1967 in Kraft.
 
-(2)
+(2) Am gleichen Tag treten außer Kraft
 
 1.
 
 2.
 
-3. die Eisenbahn-Befähigungsverordnung (EBefVO) vom 22. August 1957 (Bundesgesetzbl. II S. 1234). Die Befähigungsanforderungen für das Personal der unter die Eisenbahn-Bau- und Betriebsordnung für Schmalspurbahnen (BOS) vom 25. Juni 1943 (Reichsgesetzbl. II S. 285) fallenden Eisenbahnen richten sich bis zum Inkrafttreten einer Neuregelung nach den §§ 48 bis 54 und § 60 Abs. 3 dieser Verordnung.
+3. die Eisenbahn-Befähigungsverordnung (EBefVO) vom 22. August 1957 (Bundesgesetzbl. II S. 1234).
+
+Die Befähigungsanforderungen für das Personal der unter die Eisenbahn-Bau- und Betriebsordnung für Schmalspurbahnen (BOS) vom 25. Juni 1943 (Reichsgesetzbl. II S. 285) fallenden Eisenbahnen richten sich bis zum Inkrafttreten einer Neuregelung nach den §§ 48 bis 54 und § 60 Abs. 3 dieser Verordnung.
 
 > § 66 Abs. 2 Nr. 3 Satz 2 Kursivdruck: Jetzt ESBO v. 25.2.1972 933-11
 
 ### Schlußformel
 
+Der Bundesminister für Verkehr
+
 ### Anlage 1 — (zu § 9)
 
+(Fundstelle: BGBl I 1991, Nr. 30 Anlageband S. 2 - 5)
+
+Bild 1
+
+Regellichtraum
+
+in der Geraden und in Bogen bei Radien von 250 m und mehr
+
+[Abbildung: siehe amtliche Fassung]
+
+| Die Maße beziehen sich auf die Verbindungslinie der Schienen- oberkanten (SO) in Sollage; die Mittellinie steht senkrecht auf der Verbindungslinie. | Unterer Teil der Grenzlinie siehe Bild 2 |
+| --- | --- |
+
 Zu Bild 1
+
+Bereich A:
+
+Zulässig sind Einragungen von baulichen Anlagen, wenn es der Bahnbetrieb erfordert (z. B. Bahnsteige, Rampen, Rangiereinrichtungen, Signalanlagen), sowie Einragungen bei Bauarbeiten, wenn die erforderlichen Sicherheitsmaßnahmen getroffen sind.
+
+Bereich B:
+
+Zulässig sind Einragungen bei Bauarbeiten, wenn die erforderlichen Sicherheitsmaßnahmen getroffen sind.
+
+_____________________________
 
 1) Bei Gleisen, auf denen ausschließlich Stadtschnellbahnfahrzeuge verkehren, dürfen die Maße um 100 mm verringert werden. In Tunneln sowie unmittelbar angrenzenden Einschnittsbereichen ist die Verringerung der halben Breite des Regellichtraums auf 1900 mm zulässig, sofern besondere Fluchtwege vorhanden sind. Die Neigung der Schrägen ändert sich nicht.
 
 2) Bei Gleisen, auf denen überwiegend Stadtschnellbahnfahrzeuge verkehren, 960 mm.
 
-3) Den Grenzlinien liegen die Bezugslinie G 2, der Regelwert so= 0,4 des Neigungskoeffizienten eines Fahrzeugs und folgende bautechnische Einflußgrößen zugrunde: große Grenzlinie kleine GrenzlinieRadius (r)250 mₒₒÜberhöhung (u)160 mm50 mmÜberhöhungsfehlbetrag (uf)150 mm50 mmSpurbreite (l)1470 mm1445 mmAusrundungsradius bei Neigungswechsel (ra)2000 m2000 mHebungsreserve50 mm50 mmSchienenabnutzung10 mm10 mmBei Gleisen mit Oberleitung zusätzlich:Arbeitshöhe der Stromabnehmer5600 mm5600 mmMindestabstand von der Oberleitung (15 kV Wechselstrom)150 mm150 mm
+3) Den Grenzlinien liegen die Bezugslinie G 2, der Regelwert so= 0,4 des Neigungskoeffizienten eines Fahrzeugs und folgende bautechnische Einflußgrößen zugrunde:
+
+|  |  | große Grenzlinie | kleine Grenzlinie |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Radius (r) |  | 250 | m | ₒₒ |  |  |
+| Überhöhung (u) |  | 160 | mm | 50 | mm |  |
+| Überhöhungsfehlbetrag (uf) |  | 150 | mm | 50 | mm |  |
+| Spurbreite (l) |  | 1470 | mm | 1445 | mm |  |
+| Ausrundungsradius bei Neigungswechsel (ra) |  | 2000 | m | 2000 | m |  |
+| Hebungsreserve |  | 50 | mm | 50 | mm |  |
+| Schienenabnutzung |  | 10 | mm | 10 | mm |  |
+| Bei Gleisen mit Oberleitung zusätzlich: |  |  |  |  |  |  |
+| Arbeitshöhe der Stromabnehmer |  | 5600 | mm | 5600 | mm |  |
+| Mindestabstand von der Oberleitung (15 kV Wechselstrom) |  | 150 | mm | 150 | mm |  |
 
 4) Den Grenzlinien bei Oberleitung liegt der Neigungskoeffizient so= 0,225 eines Triebfahrzeuges und das halbe Breitenmaß eines Stromabnehmers von 975 mm zugrunde.
 
+Zu Bild 1
+
+Tabelle 1
+
+Maße des Regellichtraums bei Oberleitung in Gleisbogen mit Radien von 250 m und mehr
+
+| Stromart | Nenn- spannung | Mindest- höhe | Halbe Mindestbreite b im Arbeitshöhenbereich des Stromabnehmers über SO | Abschrägung der Ecken |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | a | ≤ 5300 | über 5300 bis 5500 | über 5500 bis 5900 | über 5900 bis 6500 | c | d |
+|  | kV | mm |  |  |  |  |  |  |
+| Wechsel- | 15 | 5200 | 1430 | 1440 | 1470 | 1510 | 300 | 400 |
+| strom | 25 | 5340 | 1500 | 1510 | 1540 | 1580 | 335 | 447 |
+| Gleich- | bis 1,5 | 5000 | 1315 | 1325 | 1355 | 1395 | 250 | 350 |
+| strom | 3 | 5030 | 1330 | 1340 | 1370 | 1410 | 250 | 350 |
+
+Tabelle 2
+
+Vergrößerung des Regellichtraums in Gleisbogen mit Radien unter 250 m
+
+| Bogenradius | Erforderliche Vergrößerung der halben Breitenmaße |  |  |
+| --- | --- | --- | --- |
+|  | des Regellichtraums | des Regellichtraums |  |
+|  | an der Bogen- innenseite | an der Bogen- außenseite | bei Oberleitung |
+| m | mm |  |  |
+| 250 | 0 | 0 | 0 |
+| 225 | 25 | 30 | 10 |
+| 200 | 50 | 65 | 20 |
+| 190 | 65 | 80 | 25 |
+| 180 | 80 | 100 | 30 |
+| 150 | 135 | 170 | 50 |
+| 120 | 335 | 365 | 80 |
+| 100 | 530 | 570 | 110 |
+
+Zwischenwerte dürfen geradlinig eingeschaltet werden.
+
+Bild 2 Unterer Teil der Grenzlinie
+
+Maße in Millimeter
+
 a) bei Gleisen, die von allen Fahrzeugen befahren werden dürfen
+
+[Abbildung: siehe amtliche Fassung]
 
 b) bei Gleisen, die ausschließlich von Fahrzeugen befahren werden, die die Bezugslinie der Anlagen 7 und 8 Bilder 2 einhalten
 
-### Anlage 2 — (zu § 9)
+[Abbildung: siehe amtliche Fassung]
+
+a ≥ 150 mm für unbewegliche Gegenstände, die nicht fest mit der Schiene verbunden sind. a ≥ 135 mm für unbewegliche Gegenstände, die fest mit der Schiene verbunden sind. b = 41 mm für Einrichtungen, die das Rad an der inneren Stirnfläche führen. b ≥ 45 mm an Bahnübergängen und Übergängen (§ 11 Abs. 1) b ≥ 70 mm für alle übrigen Fälle. z = Ecken, die ausgerundet werden dürfen.
+
+Die Höhenmaße der Grenzlinien beziehen sich auf die Verbindungslinie der Schienenoberkanten (SO) in Istlage (Berücksichtigung der Schienenabnutzung).
+
+Bereich C: Raum für das Durchrollen der Räder. Zulässig sind Einragungen von Einrichtungen und Geräten, wenn es deren Zweck erfordert (z. B. Rangiereinrichtungen).
+
+### Anlage 2 — (zu § 9) Ermittlung der Grenzlinie
+
+(Fundstelle: BGBl. I 1991, Nr. 30 Anlageband S. 6 - 9)
+
+1 Die halben Breitenmaße der Grenzlinie für feste Anlagen sind durch Addition folgender horizontal wirkender Einflußgrößen zu berechnen:
+
+1.1 Halbes Breitenmaß der Bezugslinie G 2; Vergrößerungen der Bezugslinie für Fahrzeuge gemäß § 22 Abs. 2 sind zu berücksichtigen.
+
+1.2 Überschreitungen der Bezugslinie, die sich aus der Verschiebung infolge der Stellung eines Fahrzeugs im Gleisbogen und unter Berücksichtigung der Spurweite des Gleises ergibt (Ausladung).
+
+1.3 Verschiebung aus quasistatischer Seitenneigung, die sich beim Stand eines Fahrzeugs in einem Gleis mit Überhöhung oder bei Fahrt in einem Gleisbogen mit Überhöhungsfehlbetrag ergibt, wobei nur der Wert in Ansatz gebracht wird, der den bereits in der Bezugslinie enthaltenen Anteil von 50 mm übersteigt.
+
+1.4 Zufallsbedingte Verschiebungen aus
 
 a) Gleislageunregelmäßigkeiten,
 
@@ -781,27 +1226,284 @@ b) Schwingungen infolge der Wechselwirkung zwischen Fahrzeug und Gleis und
 
 c) dem Einfluß der Unsymmetrie bis zu 1 Grad, die sich aus den Bau- und Einstellungstoleranzen der Fahrzeuge und einer ungleichmäßigen Lastverteilung ergibt.
 
+Hierbei darf die geringe Wahrscheinlichkeit des gleichzeitigen Auftretens aller ungünstigen Einflüsse berücksichtigt werden.
+
+2 Die Verschiebungen nach 1.2 bis 1.4 dürfen bei Geschwindigkeiten bis 160 km/h auch nach den folgenden Tabellen ermittelt werden:
+
+2.1 Ausladung (zu 1.2)
+
+2.1.1. bei Radien von 250 m und mehr
+
+| Radius m | Ausladung mm |  |
+| --- | --- | --- |
+| Spurweite | Spurweite |  |
+| ≤ 1445 mm | ≤ 1470 mm |  |
+| 250 | 20 | 33 |
+| 300 | 18 | 30 |
+| 400 | 14 | 27 |
+| 500 | 13 | 25 |
+| 600 | 11 | 24 |
+| 800 | 10 | 22 |
+| 1000 | 9 | 21 |
+| 2000 | 7 | 20 |
+| 3000 | 6 | 19 |
+| ₒₒ | 5 | 18 |
+
 2.1.2 bei Radien unter 250 m
 
-a: Auf der Bogeninnenseite
+| Radius m | Ausladung mm |  |
+| --- | --- | --- |
+| Bogeninnenseite | Bogenaußenseite |  |
+| 225 | 55 | 60 |
+| 200 | 85 | 95 |
+| 190 | 95 | 110 |
+| 180 | 110 | 130 |
+| 170 | 130 | 145 |
+| 150 | 165 | 195 |
+| 120 | 365 | 395 |
+| 100 | 560 | 600 |
+
+Für Höhen bis 400 mm über SO dürfen die Tabellenwerte um 5 mm verringert werden.
+
+Zu 2.1.1 und 2.1.2: Zwischenwerte dürfen geradlinig eingeschaltet werden.
+
+2.2 Verschiebung aus quasistatischer Seitenneigung (zu 1.3)
+
+| Höhe der Bezugslinie | Verschiebung bei Überhöhung oder Überhöhungsfehlbetrag mm |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 50 | 75 | 100 | 130 | 150 | 160 |  |
+| mm | mm |  |  |  |  |  |
+| 4680 | 0 | 28 | 56 | 90 | 112 | 123 |
+| 3835 | 0 | 23 | 45 | 72 | 89 | 98 |
+| 3530 | 0 | 21 | 41 | 65 | 81 | 89 |
+| 1170 | 0 | 5 | 9 | 15 | 18 | 20 |
+| ≤ 400 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+Zwischenwerte dürfen geradlinig eingeschaltet werden.
+
+2.3 Zufallsbedingte Verschiebung (zu 1.4)
+
+|  | Verschiebung |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Höhe der Bezugslinie | bei nicht festgelegtem Gleis | bei festgelegtem Gleis | bei festgelegtem Gleis und einem Überhöhungs- oder Querhöhenfehler ≤ 5 mm |  |  |  |
+|  | a | b | a | b | a | b |
+| mm | mm |  |  |  |  |  |
+| 4680 | 110 | 140 | 106 | 137 | 78 | 116 |
+| 3835 | 91 | 114 | 85 | 110 | 62 | 93 |
+| 3530 | 84 | 104 | 78 | 100 | 57 | 84 |
+| 1170 | 37 | 40 | 21 | 25 | 14 | 19 |
+| ≤ 400 | 30 | 31 | 6 | 6 | 2 | 3 |
+
+a: Auf der Bogeninnenseite b: Auf der Bogenaußenseite und im geraden Gleis
+
+3 Die Höhenmaße der Grenzlinie sind — ausgenommen im Bereich ≤ 125 mm — aus den Höhenmaßen der Bezugslinie G 2 zu berechnen und
+
+3.1 im Bereich ≥ 3530 mm zu vergrößern um
 
 a) den Einfluß des Wechsels der Längsneigung und
 
 b) die Hebungsreserve für die Unterhaltung des Gleises,
 
-### Anlage 3 — (zu § 9)
+3.2 im Bereich ≤ 1170 mm zu vermindern um
+
+a) den Einfluß des Wechsels der Längsneigung und
+
+b) die Abnutzung der Schienen und das Absinken des Gleises im Betrieb.
+
+Zu 3.1 und 3.2: Der Einfluß des Wechsels der Längsneigung wird wie folgt berechnet:
+
+| 50 000 ra | [mm] |
+| --- | --- |
+| ra = Ausrundungsradius in m |  |
+
+4 Für die Höhenmaße der Grenzlinie im Bereich ≤ 125 mm gilt Anlage 1 Bild 2.
+
+5 Bei Geschwindigkeiten von mehr als 160 km/h sind aerodynamische Einflüsse zu berücksichtigen.
+
+Bei einem Neigungskoeffizienten s = 0,4
+
+### Anlage 3 — (zu § 9) Ermittlung der Grenzlinie bei Oberleitung
+
+(Fundstelle: BGBl. I 1991, Nr. 30 Anlageband S. 10 - 12)
+
+1 Die halben Breitenmaße der Grenzlinie bei Oberleitung sind durch Addition folgender horizontal wirkender Einflußgrößen zu berechnen:
+
+1.1 Halbes Breitenmaß des Stromabnehmers,
+
+1.2 Schwingung des Stromabnehmers,
+
+1.3 Auslenkung des Stromabnehmers im Gleisbogen,
+
+1.4 Verschiebung infolge der Stellung eines Fahrzeugs im Gleisbogen und unter Berücksichtigung der Spurweite des Gleises (Ausladung),
+
+1.5 Verschiebung aus quasistatischer Seitenneigung, die sich beim Stand eines Fahrzeugs in einem Gleis mit Überhöhung oder bei Fahrt in einem Gleisbogen mit Überhöhungsfehlbetrag ergibt, wobei nur der Wert in Ansatz gebracht wird, der den bereits in 1.2 enthaltenen Anteil von 66 mm überschreitet,
+
+1.6 Zufallsbedingte Verschiebungen aus Gleislageunregelmäßigkeiten; hierbei darf die geringe Wahrscheinlichkeit des gleichzeitigen Auftretens aller ungünstigen Einflüsse berücksichtigen werden.
+
+1.7 Mindestabstand von der Oberleitung
+
+| Nennspannung kV | Abstand mm |  |  |
+| --- | --- | --- | --- |
+| Wechselstrom | 15 | 150 | (100) |
+| Wechselstrom | 25 | 220 | (150) |
+| Gleichstrom | 1,5 | 35 | (25) |
+| Gleichstrom | 3 | 50 | (35) |
+
+2 Die Verschiebungen nach 1.2 bis 1.6 dürfen bei Geschwindigkeiten bis 160 km/h auch nach den folgenden Tabellen ermittelt werden:
+
+2.1 Schwingung und Auslenkung (zu 1.2 und 1.3)
+
+| Arbeitshöhe des Stromabnehmers mm | Verschiebung mm |
+| --- | --- |
+| 6500 | 170 |
+| 5000 | 110 |
 
 Zwischenwerte dürfen geradlinig eingeschaltet werden.
 
-### Anlage 4 — (zu § 10)
+2.2 Ausladung bei Radien von 100 m und mehr (zu 1.4)
+
+| Radius m | Ausladung mm |  |
+| --- | --- | --- |
+| Spurweite | Spurweite |  |
+| ≤ 1445 mm | ≤ 1470 mm |  |
+| 100 |  | 43 |
+| 120 |  | 39 |
+| 150 |  | 34 |
+| 200 |  | 30 |
+| 250 | 15 | 28 |
+| 300 | 13 | 26 |
+| 400 | 11 | 24 |
+| 500 | 10 | 23 |
+| 600 | 9 | 22 |
+| 800 | 8 | 21 |
+| 1000 | 8 | 20 |
+| 2000 | 6 | 19 |
+| 3000 | 6 | 18 |
+| ₒₒ | 5 | 18 |
+
+Zwischenwerte dürfen geradlinig eingeschaltet werden.
+
+2.3 Verschiebung aus quasistatischer Seitenneigung (zu 1.5)
+
+| Arbeitshöhe des Stromabnehmers | Verschiebung bei Überhöhung oder Überhöhungsfehlbetrag mm |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| 66 | 100 | 130 | 150 | 160 |  |
+| mm | mm |  |  |  |  |
+| 6500 | 0 | 31 | 58 | 76 | 85 |
+| 5000 | 0 | 23 | 44 | 57 | 64 |
+
+Zwischenwerte dürfen geradlinig eingeschaltet werden.
+
+2.4 Zufallsbedingte Verschiebungen (zu 1.6)
+
+| Arbeitshöhe des Stromabnehmers | Verschiebung |  |  |
+| --- | --- | --- | --- |
+|  | bei nicht festgelegtem Gleis | bei festgelegtem Gleis | bei festgelegtem Gleis und einem Überhöhungs- oder Querhöhenfehler ≤ 5 mm |
+| mm | mm |  |  |
+| 6500 | 99 | 95 | 32 |
+| 6000 | 92 | 87 | 29 |
+| 5500 | 85 | 80 | 27 |
+| 5000 | 79 | 73 | 25 |
+
+Zwischenwerte dürfen geradlinig eingeschaltet werden.
+
+3 Mindestfahrdrahthöhe über Schienenoberkante
+
+| Nennspannung kV | Höhe mm |  |
+| --- | --- | --- |
+| Wechselstrom | 15 | 4950 |
+| Wechselstrom | 25 | 5020 |
+| Gleichstrom | 1,5 | 4850 |
+| Gleichstrom | 3 | 4865 |
+
+Die Werte in Klammern dürfen nur bei vorübergehender Annäherung des Stromabnehmers an ortsfeste Bauteile angewendet werden.
+
+Bei einem Neigungskoeffizienten s = 0,225
+
+### Anlage 4 — (zu § 10) Gleisabstand
+
+(Fundstelle: BGBl. I 1991, Nr. 30 Anlageband S. 13 - 14)
+
+1 Der Mindestgleisabstand ist durch Addition der halben Breitenmaße der Grenzlinien zu berechnen.
+
+2.1 Der Mindestgleisabstand darf auch wie folgt ermittelt werden:
+
+| Radius | Mindestgleisabstand bei einer Geschwindigkeit von km/h |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 160 | 140 | 120 | 100 | 80 | 70 | 60 | 50 | 40 | 30 |  |  |  |  |  |  |  |  |
+| m | m |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 2100 | 3,50 | 3,50 | 3,50 | 3,50 | 3,50 | 3,50 | 3,50 | 3,50 | 3,50 | 3,50 |  |  |  |  |  |  |  |
+| 1600 | 3,54 | 3,50 | ▼ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 1300 | 3,58 | 3,53 | 3,50 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 1100 | 3,61 | 3,56 | 3,51 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 950 |  |  | 3,59 | 3,53 | ▼ |  |  |  |  |  |  |  |  |  |  |  |  |
+| 850 |  |  | 3,61 | 3,55 | 3,50 |  |  |  |  |  |  |  |  |  |  |  |  |
+| 700 |  |  |  |  | 3,59 | 3,53 | ▼ |  |  |  |  |  |  |  |  |  |  |
+| 600 |  |  |  |  | 3,62 | 3,55 | 3,50 |  |  |  |  |  |  |  |  |  |  |
+| 500 |  |  |  |  |  |  | 3,59 | 3,52 | ▼ |  |  |  |  |  |  |  |  |
+| 450 |  |  |  |  |  |  | 3,61 | 3,54 | 3,50 | ▼ |  |  |  |  |  |  |  |
+| 400 |  |  |  |  |  |  |  |  | 3,55 | 3,52 | 3,50 | ▼ |  |  |  |  |  |
+| 300 |  |  |  |  |  |  |  |  | 3,61 | 3,56 | 3,52 | 3,50 | ▼ |  |  |  |  |
+| 250 |  |  |  |  |  |  |  |  |  |  | 3,60 | 3,55 | 3,51 | 3,50 | ▼ |  |  |
+| 225 |  |  |  |  |  |  |  |  |  |  |  |  | 3,63 | 3,58 | 3,56 | 3,50 |  |
+| 200 |  |  |  |  |  |  |  |  |  |  |  |  | 3,71 | 3,66 | 3,62 | 3,62 |  |
+| 180 |  |  |  |  |  |  |  |  |  |  |  |  | 3,80 | 3,74 | 3,69 | 3,68 |  |
+
+Zwischenwerte dürfen geradlinig eingeschaltet werden.
+
+2.2 Hat das äußere Gleis eine größere Überhöhung (ua) als das innere Gleis (ui), so ist der Mindestgleisabstand zu vergrößern um
+
+| 3,53 1,50 | · ( ua - ui ) [mm] |
+| --- | --- |
+
+3 Bei Radien unter 250 m müssen die Gleisabstände von 4,00 m und 3,80 m (§ 10 Abs. 2) sowie von 4,00 m und 4,50 m (§ 10 Abs. 3) wie folgt vergrößert werden:
+
+| Radius m | Vergrößerung mm |
+| --- | --- |
+| 250 | 0 |
+| 225 | 55 |
+| 200 | 120 |
+| 180 | 180 |
+| 170 | 215 |
+| 150 | 305 |
+| 120 | 700 |
+| 100 | 1100 |
+
+Zwischenwerte dürfen geradlinig eingeschaltet werden.
 
 ### Anlage 5 — (zu § 11)
+
+(Fundstelle: BGBl. I 1991, Nr. 30 Anlageband S. 15 - 19)
+
+Maße in Millimetern
+
+Bild 1 Andreaskreuz
+
+| [Abbildung: siehe amtliche Fassung] | 1. Wenn das Andreaskreuz nur für den Straßenverkehr in einer abzweigenden Richtung gelten soll, ist dies durch ein Zusatzschild mit schwarzem Pfeil zu kennzeichnen. 2. Bei Gleisen mit elektrischer Fahrleitung sind die Andreaskreuze in der Mitte mit einem Blitzpfeil zu versehen. 3. In Ortschaften oder bei beengten Verhältnissen sind Abweichungen vom Höhenmaß “~ 1 000" zulässig. |
+| --- | --- |
+
+Bild 2 Lichtzeichen
+
+|  | Farbfolge GELB-ROT |
+| --- | --- |
+| [Abbildung: siehe amtliche Fassung] | 1. Wenn Lichtzeichen nur für den Straßenverkehr in einer abzweigenden Richtung gelten sollen, sind sie in Pfeilform auszuführen. An Fußwegen dürfen die Lichtzeichen mit Fußgänger-Symbolen versehen werden. 2. Zusätzlich zu den Lichtzeichen dürfen Wecker oder andere hörbare Zeichen verwendet werden. 3. Bei mehrgleisigen Strecken sind Lichtzeichen nur in Verbindung mit Halbschranken oder Schranken zu verwenden. 4. In Ortschaften oder bei beengten Verhältnissen darf das Andreaskreuz neben oder über dem Lichtzeichen angebracht sein. Bei Lichtzeichen für Fußwege darf auf das Andreaskreuz verzichtet werden. |
+|  | Siehe auch Erläuterungen zu Bild 1 |
+
+Bild 3 Lichtzeichen mit Halbschranke oder Schranke
+
+[Abbildung: siehe amtliche Fassung]
 
 1. Die Schrankenbäume müssen ausreichend erkennbar sein, solange sie bewegt werden oder geschlossen sind.
 
 2. Die Schraffen sind senkrecht auszuführen; sie dürfen bis zur Erneuerung schräg sein.
 
 3. Halbschranken sperren nur die Zufahrt auf den Bahnübergang; ihre Länge ist so zu bemessen, daß der Straßenverkehrsteilnehmer ungehindert den Bahnübergang räumen kann.
+
+Siehe auch Erläuterungen zu den Bildern 1 und 2
+
+Bild 4 Rotes Blinklicht
+
+[Abbildung: siehe amtliche Fassung]
 
 1. Zusätzlich zum Blinklicht dürfen Wecker oder andere hörbare Zeichen verwendet werden.
 
@@ -813,21 +1515,134 @@ Zwischenwerte dürfen geradlinig eingeschaltet werden.
 
 5. An mehrgleisigen Strecken dürfen Bahnübergänge mit schachem Verkehr durch Blinklichter in Verbindung mit einer im Signalschirm angebrachten gelben Leuchtschrift “2 Züge” und Wecker oder andere hörbare Zeichen gesichert werden. Die zusätzlichen Sicherungen werden wirksam, wenn und solange der Bahnübergang für einen weiteren Zug gesperrt bleibt.
 
+Siehe auch Erläuterungen zu Bild 1
+
+Bild 5 Rotes Blinklicht mit Halbschranke
+
+[Abbildung: siehe amtliche Fassung]
+
 Siehe Erläuterungen zu den Bildern 1, 3 und 4
 
-### Anlage 6 — (zu § 21)
+### Anlage 6 — (zu § 21) Räder und Radsätze
+
+(Fundstelle: BGBl. I 1991, Nr. 30 Anlageband S. 20 - 21)
+
+| Bezeichnung | Meßkreisdurchmesser der Räder | Mindestmaß | Höchstmaß |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Spurmaß (SR) | > 840 | 1 410 | 1 426 |  |  |
+| - - - - - - - - - - - - | - - - - - - - - - - | - - - - - - - - - - |  |  |  |
+| 840 bis 330 | 1 415 | 1 426 |  |  |  |
+| Abstand der inneren | > 840 | 1 357 | 1 363 |  |  |
+| Stirnfläche (AR) | 840 bis 330 | 1 359 | 1 363 |  |  |
+| Radreifen-/Radkranzbreite (BR) | ≥ 330 | 130 | 133 | 150 | 140 |
+| Spurkranzdicke (Sd) | > 840 | 20 | 22 | 33 |  |
+| 840 bis 330 | 27,5 | 33 |  |  |  |
+| Spurkranzhöhe (Sh) | > 760 | 26 | 36 |  |  |
+| 760 bis 330 | 32 | 38 |  |  |  |
+| Dicke des Radreifens in Meßkreisebene (Rd) | ≥ 330 | 25 | 35 | - |  |
+| Spurkranzflankenmaß (qR) | ≥ 330 | 6,5 | - |  |  |
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+Bei Zwischenradsätzen beträgt das Mindestmaß 1395 mm
+
+Nennmaß 1360 mm
+
+133 mm, wenn Balkengleisbremsen wirksam werden sollen
+
+Fahrzeuge im grenzüberschreitenden Verkehr
+
+Reisezugwagen im grenzüberschreitenden Verkehr
+
+Maß zur Beurteilung der Spurkranzflankenabnutzung
 
 ### Anlage 7 — (zu § 22)
 
+(Fundstelle: BGBl. I 1991, Nr. 30 Anlageband S. 22 - 23)
+
+Maße in Millimetern
+
+Bezugslinie G 1
+
+für Fahrzeuge, die auch im grenzüberschreitenden Verkehr eingesetzt werden
+
+Bild 1
+
+[Abbildung: siehe amtliche Fassung]
+
+|  | Unterer Teil der Bezugslinie siehe Bilder 2 und 3 |  |
+| --- | --- | --- |
+
+Bild 2 Bezugslinie für die unteren Teile der Fahrzeuge (ausgenommen besetzte Personenwagen)
+
+[Abbildung: siehe amtliche Fassung]
+
+Bild 3 Bezugslinie für die unteren Teile besetzter Personenwagen
+
+[Abbildung: siehe amtliche Fassung]
+
 ### Anlage 8 — (zu § 22)
 
-### Anlage 9 — (zu § 22)
+(Fundstelle: BGBl. I 1991, Nr. 30 Anlageband S. 24 - 25)
 
-1. Für die Berechnung der Fahrzeugabmessungen sind die Maße der Bezugslinien (Anlage 7 und 8) einzuschränken um die Einflüsse aus:1.1den horizontalen Verschiebungen, die sich aus den Querspielen zwischen Fahrzeugaufbau und den Radsätzen sowie aus der Stellung der Radsätze im Gleisbogen und in der Geraden ergeben,1.2der Veränderung der Fahrzeughöhe infolge Abnutzung,1.3den senkrechten Ausschlägen,1.4der senkrechten Verschiebungen, die sich aus der Stellung des Fahrzeugs in Kuppen- und Wannenausrundungen ergibt,1.5der quasistatischen Seitenneigung, die sich bei Stand in einem Gleis mit 50 mm Überhöhung oder bei Fahrt in einem Gleisbogen mit 50 mm Überhöhungsfehlbetrag ergibt und1.6der über 1 Grad hinausgehender Unsymmetrie, die sich aus den Bau- und Einstellungstoleranzen des Fahrzeugs und der vorgesehenen Belastung ergibt. den horizontalen Verschiebungen, die sich aus den Querspielen zwischen Fahrzeugaufbau und den Radsätzen sowie aus der Stellung der Radsätze im Gleisbogen und in der Geraden ergeben, der Veränderung der Fahrzeughöhe infolge Abnutzung, den senkrechten Ausschlägen, der senkrechten Verschiebungen, die sich aus der Stellung des Fahrzeugs in Kuppen- und Wannenausrundungen ergibt, der quasistatischen Seitenneigung, die sich bei Stand in einem Gleis mit 50 mm Überhöhung oder bei Fahrt in einem Gleisbogen mit 50 mm Überhöhungsfehlbetrag ergibt und der über 1 Grad hinausgehender Unsymmetrie, die sich aus den Bau- und Einstellungstoleranzen des Fahrzeugs und der vorgesehenen Belastung ergibt.
+Maße in Millimetern
+
+Bezugslinie G 2
+
+für Fahrzeuge, die nicht im grenzüberschreitenden Verkehr eingesetzt werden
+
+Bild 1
+
+[Abbildung: siehe amtliche Fassung]
+
+| * Zulässige Höhe für Fahrzeugteile, aus denen Dampf ausströmen kann |  | Unterer Teil der Bezugslinie Siehe Bilder 2 und 3 |
+| --- | --- | --- |
+
+Bild 2
+
+Bezugslinie für die unteren Teile der Fahrzeuge
+
+[Abbildung: siehe amtliche Fassung]
+
+Bild 3
+
+Bezugslinie für die unteren Teile der Fahrzeuge, die nicht über Gleise fahren dürfen, deren Einrichtungen nach der Grenzlinie für feste Anlagen gemäß Anlage 1 Bild 2 Buchstabe b bemessen sind (Ablaufberge, Rangiereinrichtungen).
+
+[Abbildung: siehe amtliche Fassung]
+
+### Anlage 9 — (zu § 22) Einschränkung der Fahrzeugmaße
+
+(Fundstelle: BGBl. I 1991, Nr. 30 Anlageband S. 26)
+
+1. Für die Berechnung der Fahrzeugabmessungen sind die Maße der Bezugslinien (Anlage 7 und 8) einzuschränken um die Einflüsse aus:
+
+1.1 den horizontalen Verschiebungen, die sich aus den Querspielen zwischen Fahrzeugaufbau und den Radsätzen sowie aus der Stellung der Radsätze im Gleisbogen und in der Geraden ergeben,
+
+1.2 der Veränderung der Fahrzeughöhe infolge Abnutzung,
+
+1.3 den senkrechten Ausschlägen,
+
+1.4 der senkrechten Verschiebungen, die sich aus der Stellung des Fahrzeugs in Kuppen- und Wannenausrundungen ergibt,
+
+1.5 der quasistatischen Seitenneigung, die sich bei Stand in einem Gleis mit 50 mm Überhöhung oder bei Fahrt in einem Gleisbogen mit 50 mm Überhöhungsfehlbetrag ergibt und
+
+1.6 der über 1 Grad hinausgehender Unsymmetrie, die sich aus den Bau- und Einstellungstoleranzen des Fahrzeugs und der vorgesehenen Belastung ergibt.
 
 2. Die vorgenannten Einschränkungen dürfen wie folgt verringert werden:
 
-### Anlage 10 — (zu § 24)
+[Abbildung: siehe amtliche Fassung]
+
+l = Spurweite des Gleises; die Spurweite ist mit 1,465 m anzusetzen; für Wagen mit Drehgestellen im Gleisborgen l = 1,435 m
+
+### Anlage 10 — (zu § 24) Zug- und Stoßeinrichtungen
+
+(Fundstelle: BGBl. I 1991, Nr. 30 Anlageband S. 27)
+
+[Abbildung: siehe amtliche Fassung]
 
 1. Die Pufferscheiben müssen so bemessen sein, daß die Puffer beim Durchfahren der in § 21 Abs. 1 genannten Gleisbogen nicht hintereinandergreifen können.
 
@@ -835,4 +1650,12 @@ Siehe Erläuterungen zu den Bildern 1, 3 und 4
 
 3. Die Pufferteller müssen einen Kreis mit dem Durchmesser von 370 mm überdecken, der oben und unten um jeweils 15 mm abgeflacht sein darf.
 
-### Anlage 11 — (zu § 25)
+### Anlage 11 — (zu § 25) Freizuhaltende Räume an den Fahrzeugenden
+
+(Fundstelle: BGBl. I 1991, Nr. 30 Anlageband S. 28)
+
+Maße in Millimetern
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]

@@ -16,3 +16,7 @@
 Der Bundesminister der Justiz
 
 ### Anlage
+
+(Fundstelle: BGBl. I 1972, 185)
+
+Abkürzung der französischen Bezeichnung des Internationalen Verbandes zum Schutz von Pflanzenzüchtungen UPOV

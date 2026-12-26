@@ -164,8 +164,7 @@ Die §§ 1326 bis 1343, 1348 bis 1350, 1353 bis 1355, 1358 bis 1360 der Reichsve
 
 (2) § 5 Abs. 3 und § 6 gelten entsprechend.
 
-## Vierter Abschnitt: Rentenversicherung der
-Angestellten
+## Vierter Abschnitt: Rentenversicherung der Angestellten
 
 ### § 29
 
@@ -197,8 +196,7 @@ Die §§ 1 bis 14, 17 und 29 des Gesetzes über die Errichtung der Bundesversich
 
 -
 
-## Fünfter Abschnitt: Hüttenknappschaftliche
-Pensionsversicherung
+## Fünfter Abschnitt: Hüttenknappschaftliche Pensionsversicherung
 
 ### § 34
 
@@ -232,11 +230,11 @@ Die Saarknappschaft gehört der Arbeitsgemeinschaft der Knappschaften der Bundes
 
 Im Saarland werden folgende Vorschriften eingeführt:
 
-1.
+1. die Verordnung über die Vergütung der Krankenkassen für die Einziehung der Beiträge zur Bundesanstalt für Arbeitsvermittlung und Arbeitslosenversicherung vom 29. Oktober 1955 (Bundesanzeiger Nr. 214 vom 4. November 1955),
 
-2.
+2. die Zweite Verordnung zur Durchführung des Gesetzes über Arbeitsvermittlung und Arbeitslosenversicherung (Verordnung zu § 161 AVAVG) vom 25. Juli 1957 (Bundesgesetzbl. I S. 766),
 
-3.
+3. die Verordnung über die Höhe der an die Einzugsstellen zu leistenden Vergütung für den Einzug der Beiträge zu den Rentenversicherungen der Arbeiter und der Angestellten vom 21. August 1957 (Bundesgesetzbl. I S. 1274).
 
 > § 39 Nr. 2 Kursivdruck: V zu § 161 AVAVG außer Kraft durch § 242 Abs. 47 AFG 810-1, vgl. jetzt BeitragseinzugsVO v. 27.4.1972 I 754 § 39 Nr. 3 Kursivdruck: V außer Kraft durch § 3 V v. 27.5.1971 I 801 mWv 1.1.1971, vgl. früher RVBeitrEinzVergV 1973 v. 28.6.1973 I 722, V aufgeh. durch § 4 Abs. 2 V v. 10.7.1985 I 1497 mWv 1.1.1984; derzeit RVBeitrEinzVergV 1985, 8232-34-2
 

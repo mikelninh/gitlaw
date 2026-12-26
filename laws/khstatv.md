@@ -24,9 +24,13 @@ Auf Grund des § 28 Abs. 2 des Krankenhausfinanzierungsgesetzes in der Fassung d
 
 (3) Im Sinne dieser Verordnung sind
 
-1. Krankenhäuser die Krankenhäuser nach § 2 Nr. 1 des Krankenhausfinanzierungsgesetzes einschließlich der in den §§ 3 und 5 des Krankenhausfinanzierungsgesetzes genannten Krankenhäuser, soweit sie zu den Krankenhäusern nach § 107 Abs. 1 des Fünften Buches Sozialgesetzbuch gehören,
+1. Krankenhäuser
 
-2. Vorsorge- oder Rehabilitationseinrichtungen die Krankenhäuser nach § 2 Nr. 1 des Krankenhausfinanzierungsgesetzes einschließlich der in den §§ 3 und 5 des Krankenhausfinanzierungsgesetzes genannten Krankenhäuser und Einrichtungen, soweit sie zu den Vorsorge- oder Rehabilitationseinrichtungen nach § 107 Abs. 2 des Fünften Buches Sozialgesetzbuch gehören.
+die Krankenhäuser nach § 2 Nr. 1 des Krankenhausfinanzierungsgesetzes einschließlich der in den §§ 3 und 5 des Krankenhausfinanzierungsgesetzes genannten Krankenhäuser, soweit sie zu den Krankenhäusern nach § 107 Abs. 1 des Fünften Buches Sozialgesetzbuch gehören,
+
+2. Vorsorge- oder Rehabilitationseinrichtungen
+
+die Krankenhäuser nach § 2 Nr. 1 des Krankenhausfinanzierungsgesetzes einschließlich der in den §§ 3 und 5 des Krankenhausfinanzierungsgesetzes genannten Krankenhäuser und Einrichtungen, soweit sie zu den Vorsorge- oder Rehabilitationseinrichtungen nach § 107 Abs. 2 des Fünften Buches Sozialgesetzbuch gehören.
 
 ### § 2 — Erhebungseinheiten
 
@@ -80,6 +84,8 @@ Erhebungsmerkmale sind:
 
 20. auf der Grundlage der Krankenhaus-Buchführungsverordnung die Aufwendungen des Krankenhauses nach den Kontenuntergruppen 600 bis 720, 730 bis 742, 781 und 782, nachrichtlich die Zahlungen für Ausbildungsfonds sowie die Höhe der Aufwendungen, die in den vorgenannten Kontenuntergruppen auf Leistungen entfallen, die nicht zu den allgemeinen voll- und teilstationären Krankenhausleistungen gehören (Abzüge), gegliedert nach einzelnen Personal- und Sachkostenarten; soweit die Ermittlung der Abzüge mit unverhältnismäßig hohem Aufwand verbunden ist, sind sie wirklichkeitsnah zu schätzen.
 
+Die Erhebungsmerkmale nach Satz 1 Nummer 3 bis 9 und 14 bis 19 sind ab dem 1. Januar 2020 für Krankenhäuser nach Standorten gegliedert zu erfassen.
+
 ### § 4 — Hilfsmerkmale
 
 Hilfsmerkmale sind:
@@ -121,6 +127,8 @@ Die Erhebungen werden jährlich durchgeführt. Die Angaben nach § 3 Satz 1 Numm
 1. die Verwendung gegenüber den gesetzgebenden Körperschaften und
 
 2. Zwecke der Planung, jedoch nicht für die Regelung von Einzelfällen.
+
+Satz 1 gilt auch, wenn Tabellenfelder nur einen einzigen Fall ausweisen. Für Tabellen mit statistischen Ergebnissen mit diagnosebezogenen Daten nach § 3 Satz 1 Nummer 14 gilt, dass diese nicht Daten unterhalb der Kreisebene ausweisen dürfen.
 
 (2) Die Statistischen Landesämter dürfen den obersten Landesbehörden für Zwecke der Krankenhausplanung Tabellen mit statistischen Ergebnissen nach Absatz 1 Satz 1 mit diagnosebezogenen Daten nach § 3 Satz 1 Nummer 14 für einzelne Krankenhäuser übermitteln, wenn nicht mehr als die folgenden Daten verbunden werden:
 

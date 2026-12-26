@@ -1,5 +1,4 @@
-# Sechste Durchführungsverordnung zum Bereinigungsgesetz für deutsche
-Auslandsbonds (Belgien)
+# Sechste Durchführungsverordnung zum Bereinigungsgesetz für deutsche Auslandsbonds (Belgien)
 
 **Abkürzung:** AuslWBGDV 6
 **Ausfertigungsdatum:** 1953-10-01

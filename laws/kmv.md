@@ -28,6 +28,8 @@ Im Sinne dieser Verordnung ist oder sind
 
 2. in anderen als den in Nummer 1 genannten Fällen die in der Anlage bezeichneten Lebensmittel, deren Gehalt an Kontaminanten die dort für sie jeweils festgesetzten Höchstgehalte überschreitet,
 
+unvermischt oder nach Vermischung in den Verkehr zu bringen.
+
 (2) Für andere als in Absatz 1 bezeichnete Lebensmittel, bei deren Herstellung in der Anlage bezeichnete Lebensmittel als Zutaten verwendet worden sind, gilt, soweit in der Anlage nichts Abweichendes geregelt ist, Absatz 1 entsprechend, sofern
 
 1. der Gehalt eines Kontaminanten in einer einzelnen Zutat einen für sie festgesetzten Höchstgehalt überschreitet oder
@@ -43,6 +45,8 @@ Im Sinne dieser Verordnung ist oder sind
 1. Sortierverfahren, durch die sichergestellt ist, dass die in Abschnitt 1 Nummer 1.1, 1.2 und 2 der Anlage aufgeführten Höchstgehalte für Mykotoxine nicht überschritten werden,
 
 2. sonstige physikalische Behandlungsverfahren, durch die sichergestellt ist, dass die in Abschnitt 1 Nummer 1.1, 1.2 und 2 der Anlage aufgeführten Höchstgehalte für Mykotoxine nicht überschritten und gesundheitlich bedenkliche Abbau- oder Reaktionsprodukte der Mykotoxine vollständig beseitigt werden sowie diese Behandlungsverfahren keine sonstigen schädlichen Rückstände zur Folge haben,
+
+vornehmen.
 
 (2) Es ist verboten, die in Abschnitt 1 der Anlage genannten Lebensmittel, deren Mykotoxingehalt die dort für sie jeweils festgesetzten Höchstgehalte überschreitet, durch chemische Behandlung zu entgiften.
 
@@ -69,6 +73,8 @@ Bei der amtlichen Kontrolle des Mykotoxingehalts von Lebensmitteln, die nicht be
 1. die Sammelprobe oder die daraus hergestellten Teilproben im Labor nach den Vorschriften der Verordnung (EG) Nr. 401/2006 sowie unter Anwendung der einschlägigen Untersuchungsverfahren gemäß den Gliederungsnummern L 00.00-111/1 und L 00.00-111/2 der Amtlichen Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches homogenisiert werden muss und
 
 2. aus jeder homogenisierten Probe mindestens zwei Parallelproben entnommen werden müssen.
+
+Der Hersteller kann auf die Entnahme der Parallelproben für ein zweites Sachverständigengutachten verzichten.
 
 (2) Sämtliche durchgeführten Verfahrensschritte, verwendeten Geräte und die Verfahrensdauer zur Herstellung der Parallelproben sowie der Zeitpunkt der Einlagerung sind schriftlich zu dokumentieren.
 
@@ -119,3 +125,67 @@ Bei der amtlichen Kontrolle des Nitratgehalts der in Abschnitt 2 der Anlage beze
 Wer eine in § 6 Absatz 4, 5 oder 6 bezeichnete Handlung fahrlässig begeht, handelt nach § 60 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches ordnungswidrig.
 
 ### Anlage — (zu § 2, § 3, § 4 Absatz 1 und 2 Satz 1 und § 5)
+
+(Fundstelle: BGBl. I 2010, 289 - 290 bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Abschnitt 1
+
+Mykotoxine
+
+| Lebensmittel | Höchstgehalt in µg/kg |  |  |  |
+| --- | --- | --- | --- | --- |
+| 1. | Aflatoxine | B₁ | Summe aus B₁, B₂, G₁ und G₂ | M₁ |
+| 1.1 | Lebensmittel, ausgenommen – in Abschnitt 2 Nr. 2.1 des Anhangs der Verordnung (EG) Nr. 1881/2006 bezeichnete Lebensmittel, – Enzyme und Enzymzubereitungen, die zur Herstellung von Lebensmitteln bestimmt sind, und – diätetische Lebensmittel für Säuglinge oder Kleinkinder | 2,0 | 4,0 | – |
+| 1.2 | Enzyme und Enzymzubereitungen, die zur Herstellung von Lebensmitteln bestimmt sind | – | 0,05 | – |
+| 1.3 | diätetische Lebensmittel für Säuglinge oder Kleinkinder, ausgenommen in Abschnitt 2 Nr. 2.1.15, 2.1.16 und 2.1.17 des Anhangs der Verordnung (EG) Nr. 1881/2006 genannte Lebensmittel | – | 0,05 | 0,01 |
+| 2. | Ochratoxin A |  |  |  |
+| 2.1 | Trockenobst, ausgenommen – in Abschnitt 2 Nr. 2.2.3 des Anhangs der Verordnung (EG) Nr. 1881/2006 genannte Lebensmittel und – getrocknete Feigen | 2,0 |  |  |
+| 2.2 | getrocknete Feigen | 8,0 |  |  |
+
+Abschnitt 2
+
+Nitrat
+
+| Lebensmittel | Höchstgehalt in mg/kg |
+| --- | --- |
+| diätetische Lebensmittel für Säuglinge oder Kleinkinder, ausgenommen in Abschnitt 1 Nr. 1.6 des Anhangs der Verordnung (EG) Nr. 1881/2006 bezeichnete Lebensmittel | 250 |
+
+Abschnitt 3
+
+Halogenierte Lösungsmittel
+
+| Lebensmittel | Höchstgehalt in mg/kg |  |  |  |
+| --- | --- | --- | --- | --- |
+| Trichlormethan | Trichlorethen | Tetrachlorethen | Summe aus Trichlormethan, Trichlorethen, Tetrachlorethen |  |
+| alle Lebensmittel | 0,1 | 0,1 | 0,1 | 0,2 |
+
+Abschnitt 4
+
+nicht dioxinähnliche Polychlorierte Biphenyle (ndl-PCB)
+
+| Lebensmittel | Höchstgehalt in mg/kg |  |
+| --- | --- | --- |
+| 2,4,4'-Trichlorbiphenyl (28) 2,2',5,5'-Tetrachlorbiphenyl (52) 2,2',4,5,5'-Pentachlorbiphenyl (101) 2,2'3,4,4',5,5'-Heptachlorbiphenyl (180) jeweils | 2,2',3,4,4',5'-Hexachlorbiphenyl (138) 2,2',4,4',5,5'-Hexachlorbiphenyl (153) jeweils |  |
+| Fleisch vom Pferd, Ziege und Kaninchen, Federwild und Haarwild sowie von Wildschweinen mit einem Fettgehalt bis zu 10 % | 0,008 | 0,01 |
+| Fleischerzeugnisse ausgenommen in Abschnitt 5.1 des Anhangs der Verordnung (EG) 1881/2006 genannte Lebensmittel mit einem Fettgehalt bis zu 10 % |  |  |
+| Fleisch vom Federwild und Haarwild sowie von Wildschweinen mit einem Fettgehalt von mehr als 10 % | 0,08 | 0,1 |
+| Fleischerzeugnisse ausgenommen in Abschnitt 5.1 des Anhangs der Verordnung (EG) 1881/2006 genannte Lebensmittel mit einem Fettgehalt von mehr als 10 % |  |  |
+| Eier und Eiprodukte ausgenommen in Abschnitt 5.9 des Anhangs der Verordnung (EG) 1881/2006 genannte Lebensmittel | 0,02 |  |
+
+Der Höchstgehalt bezieht sich auf den zum Verzehr bestimmten Teil der Erzeugnisse.
+
+Der Höchstgehalt bezieht sich auf das verzehrfertige Erzeugnis.
+
+Der Höchstgehalt bezieht sich auf das verzehrfertige Erzeugnis.
+
+Ausgenommen sind alle Kategorien von Olivenölen gemäß Artikel 7 der Verordnung (EWG) Nr. 2568/91 der Kommission vom 11. Juli 1991 über die Merkmale von Olivenölen und Oliventresterölen sowie die Verfahren zu ihrer Bestimmung (ABl. L 248 vom 5.9.1991, S. 1), die zuletzt durch die Durchführungsverordnung (EU) 2019/1604 (ABl. L 250 vom 30.9.2019, S. 14) geändert worden ist.
+
+Der Höchstgehalt bezieht sich auf das Gesamtgewicht der verzehrfähigen Teile in der Angebotsform.
+
+Systematische Nummerierung der PCB-Komponenten nach den Regeln der Internationalen Union für reine und angewandte Chemie (IUPAC) [K. Ballschmiter, M. Zell, Z. Anal. Chem. (1980) 302, 20-31].
+
+Die angegebenen Höchstgehalte beziehen sich auf das Gesamtgewicht der Lebensmittel ohne Knochen. Bei Erzeugnissen ist der Berechnung der Anteil des zu ihrer Herstellung verwendeten Fleisches am Gesamtgewicht zugrunde zu legen. Der für die Einstufung der Lebensmittel maßgebende Fettgehalt ist analytisch zu bestimmen; bei ganzen Körpern von Pferd, Ziege und Kaninchen sowie von Federwild und Haarwild mit Ausnahme von Wildschweinen sowie bei Tierkörperhälften und -vierteln von Pferden ist zu unterstellen, dass der Fettgehalt jeweils 5 % beträgt.
+
+Die angegebenen Höchstgehalte gelten für das im Lebensmittel enthaltene Fett.
+
+Die angegebenen Höchstgehalte beziehen sich auf das Gewicht der verwendeten Eier ohne Schale.

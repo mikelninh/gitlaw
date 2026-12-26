@@ -2,7 +2,8 @@
 
 **Abkürzung:** Butt/KäseuaPrV
 **Ausfertigungsdatum:** 1997-11-27
-**Stand:** Neugefasst durch Bek. v. 3.6.2011 I 1020;
+**Stand:** zuletzt geändert durch Art. 5 V v. 24.11.2025 I Nr. 280
+**Hinweis:** Neugefasst durch Bek. v. 3.6.2011 I 1020;
 
 ---
 
@@ -33,6 +34,8 @@
 2. für das Gebiet der übrigen Länder.
 
 (2) Eine Notierungskommission kommt zustande, wenn sich so viele Länder eines in Absatz 1 beschriebenen Gebietes an der Bildung der jeweiligen Notierungskommission beteiligen, dass mindestens 75 Prozent der in dem Gebiet hergestellten Menge des zu notierenden Erzeugnisses erfasst werden, und die beteiligten Länder den Sitz der Kommission vereinbaren.
+
+(2a) Die Länder, in denen die Notierungskommissionen ihren Sitz haben, können im Einvernehmen mit den anderen Ländern vereinbaren, dass eine Notierungskommission die Notierung für beide in Abatz 1 genannten Gebiete vornimmt.
 
 (3) Jede Notierungskommission gibt sich eine Geschäftsordnung, die der Genehmigung der nach Landesrecht zuständigen Behörde des Landes bedarf, in dem die Notierungskommission ihren Sitz hat (zuständige Behörde). Diese führt hierzu das Einvernehmen mit den zuständigen Behörden der Länder herbei, die an der Vereinbarung nach den Absätzen 2 und 2a teilnehmen (beteiligte Behörden).
 
@@ -114,13 +117,27 @@ Meldende Unternehmen haben die für die Meldungen nach § 5 erforderlichen Aufze
 
 ### § 10 — (Inkrafttreten, Außerkrafttreten)
 
-### Anlage I — (zu § 4 Absatz 1 Satz 2)
+### Anlage I — (zu § 4 Absatz 1 Satz 2) Liste für Preisnotierungen
 
-1. Markenbutter –geformt in Alu-Folie, 250 g–lose in 25 kg-Blocks geformt in Alu-Folie, 250 g lose in 25 kg-Blocks
+(Fundstelle: BGBl. I 2011, 1024; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-2. Käse –Gouda (zwei Monate alt) 45 % und 48 % Fett i. Tr.–Edamer 40 % Fett i. Tr.–Emmentaler 45 % Fett i. Tr. Gouda (zwei Monate alt) 45 % und 48 % Fett i. Tr. Edamer 40 % Fett i. Tr. Emmentaler 45 % Fett i. Tr.
+1. Markenbutter
 
-### Anlage II — (zu § 6 Absatz 1 Satz 1)
+– geformt in Alu-Folie, 250 g
+
+– lose in 25 kg-Blocks
+
+2. Käse
+
+– Gouda (zwei Monate alt) 45 % und 48 % Fett i. Tr.
+
+– Edamer 40 % Fett i. Tr.
+
+– Emmentaler 45 % Fett i. Tr.
+
+### Anlage II — (zu § 6 Absatz 1 Satz 1) Liste für die repräsentative Preisermittlung
+
+(Fundstelle: BGBl. I 2011, 1024; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 1. Magermilchpulver, Lebensmittel- und Futtermittelqualität
 
@@ -128,8 +145,14 @@ Meldende Unternehmen haben die für die Meldungen nach § 5 erforderlichen Aufze
 
 3. Molkenpulver
 
-### Anlage III — (zu § 6a Absatz 1 Satz 1)
+### Anlage III — (zu § 6a Absatz 1 Satz 1) Liste für die repräsentative Preiserhebung
 
-1. Käse –Magerquark–Mozzarella 40 % und 45 % Fett i. Tr. Magerquark Mozzarella 40 % und 45 % Fett i. Tr.
+(Fundstelle: BGBl. I 2011, 1024; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+1. Käse
+
+– Magerquark
+
+– Mozzarella 40 % und 45 % Fett i. Tr.
 
 2. Kasein

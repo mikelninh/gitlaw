@@ -29,7 +29,9 @@ Auf Grund des Art. 6 § 6 Nr. 1 des Umweltrahmengesetzes vom 29. Juni 1990 (GBl.
 
 4. Im Westen grenzt der Nationalpark an die niedersächsische Landesgrenze unmittelbar an.
 
-5. Dementsprechend ist die Begrenzung des Nationalparkes mit folgenden Forstabteilungslinien identisch (die benannten Abteilungen befinden sich im Nationalpark): 599, 501, 512, 517, 637, 627, 626, 625, 657, 656, 655, 652, 133, 222, 132, 149, 162, 163, 174, 175, 177, 187, 399, 300, 301, 303, 304, 315, 439, 440, 445, 448, 449, 450, 588, 587, 583, 582, 581, 592, 593, 595, 596, 899, 702, 711, 713, 710.
+5. Dementsprechend ist die Begrenzung des Nationalparkes mit folgenden Forstabteilungslinien identisch (die benannten Abteilungen befinden sich im Nationalpark):
+
+599, 501, 512, 517, 637, 627, 626, 625, 657, 656, 655, 652, 133, 222, 132, 149, 162, 163, 174, 175, 177, 187, 399, 300, 301, 303, 304, 315, 439, 440, 445, 448, 449, 450, 588, 587, 583, 582, 581, 592, 593, 595, 596, 899, 702, 711, 713, 710.
 
 (3) Der Hohnehof, einschließlich seines umzäunten Umgriffs, gehört nicht zum Nationalpark.
 
@@ -65,7 +67,7 @@ Auf Grund des Art. 6 § 6 Nr. 1 des Umweltrahmengesetzes vom 29. Juni 1990 (GBl.
 
 5. Totalreservat Hohneklippen mit der Forstabteilung 183a 1.
 
-(3) Die Schutzzone II (Entwicklungs- und Pflegezone) gliedert sich in eine Entwicklungszone IIa und eine Pflegezone IIb. Die Entwicklungszone IIa besteht aus den nachfolgend genannten Forstabteilungen (Abt.):
+(3) Die Schutzzone II (Entwicklungs- und Pflegezone) gliedert sich in eine Entwicklungszone IIa und eine Pflegezone IIb. Die Entwicklungszone IIa besteht aus den nachfolgend genannten Forstabteilungen (Abt.): 133, 134, 135, 167, 168, 169, 171, 172, 184, 222, 679, 680, 681 sowie die Abt. 183 a 2-3; im Forstrevier Hanneckenbruch die Abteilungen 307, 308, 384, 385, 396, 397, 398, 435, 436; im Forstrevier Winterberg Abt. 501, 502, 503, 504, 505, 506, 507, 508, 512, 513, 517, 518, 519, 520, 521, 522, 523, 524, 525, 530, 538, 541, 542, 543, 545, 546, 547, 548, 549, 550, 551, 552, 553, und 599; Abt. 563, 565, 566, 567 und 568 des Forstreviers Scharfenstein; im Forstrevier Schierke die Abteilungen 624, 628, 629, 630, 631, 632, 633, 634, 636, 637, 639, 640, 641, 649, 672, 673, 674, 675, 676, 677 und 678 sowie die Abteilungen 730, 731, 732, 733, 734, 735, 736, 737, 738, 739, 740, 741, 742, 743, 744, 745, 746, 747, 752, 753, 754, 755, 773, 774, 775, und 776 des Forstreviers Zinne. Die Pflegezone IIb umfaßt alle nicht unter Absatz 1 und 2 genannten Flächen des Nationalparks. Es sind die Forstabteilungen:
 
 1. 514, 515, 516, 522, 523, 524, 525, 526, 527, 528, 529, 559, 560, 561, 562, 570, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590, 591, 592, 593, 594, 595, 596 und 597;
 
@@ -151,7 +153,15 @@ Auf Grund des Art. 6 § 6 Nr. 1 des Umweltrahmengesetzes vom 29. Juni 1990 (GBl.
 
 24. des weiteren ist es verboten, Anlagen und Werbeeinrichtungen im Sinne der Bauordnung zu errichten und zu verändern, auch wenn hierfür keine Baugenehmigung erforderlich ist; dies gilt insbesondere für alle Einrichtungen, die dem stationären und ambulanten Handel dienen, Wohnwagen und andere Einrichtungen;
 
-25. bauliche Anlagen aller Art zu errichten oder bestehende Anlagen wesentlich zu verändern; dies gilt insbesondere füra)feste Wege und Straßen; Schotterung mit ortsfremdem Material, b)Anlagen der Touristenlenkung, c)ortsfeste Draht- oder oberirdische Versorgungsleitungen, d)Einfriedungen oder Absperrungen, die nicht dem Schutzziel dienen; feste Wege und Straßen; Schotterung mit ortsfremdem Material, Anlagen der Touristenlenkung, ortsfeste Draht- oder oberirdische Versorgungsleitungen, Einfriedungen oder Absperrungen, die nicht dem Schutzziel dienen;
+25. bauliche Anlagen aller Art zu errichten oder bestehende Anlagen wesentlich zu verändern; dies gilt insbesondere für
+
+a) feste Wege und Straßen; Schotterung mit ortsfremdem Material,
+
+b) Anlagen der Touristenlenkung,
+
+c) ortsfeste Draht- oder oberirdische Versorgungsleitungen,
+
+d) Einfriedungen oder Absperrungen, die nicht dem Schutzziel dienen;
 
 26. Felsen, Steinbrüche, Gesteinswände und -flächen zu beschädigen oder zu zerstören (vergl. § 7 Abs. 13).
 
@@ -177,7 +187,11 @@ Auf Grund des Art. 6 § 6 Nr. 1 des Umweltrahmengesetzes vom 29. Juni 1990 (GBl.
 
 (1) Von den Verboten des § 6 kann auf Antrag im Einzelfall Befreiung gewährt werden, wenn
 
-1. die Durchführung der Vorschrifta)zu einer nicht beabsichtigten Härte führen würde und die Abweichung mit dem Schutzzweck des Nationalparks (§ 3) zu vereinbaren ist oder b)zu einer nicht gewollten Beeinträchtigung von Natur und Landschaft führen würde oder zu einer nicht beabsichtigten Härte führen würde und die Abweichung mit dem Schutzzweck des Nationalparks (§ 3) zu vereinbaren ist oder zu einer nicht gewollten Beeinträchtigung von Natur und Landschaft führen würde oder
+1. die Durchführung der Vorschrift
+
+a) zu einer nicht beabsichtigten Härte führen würde und die Abweichung mit dem Schutzzweck des Nationalparks (§ 3) zu vereinbaren ist oder
+
+b) zu einer nicht gewollten Beeinträchtigung von Natur und Landschaft führen würde oder
 
 2. überwiegende Gründe des Gemeinwohls die Befreiung erfordern.
 
@@ -207,9 +221,28 @@ Die Verordnung tritt mit Wirkung vom 1. Oktober 1990 in Kraft.
 
 ### Schlußformel
 
+Der Ministerrat der Deutschen Demokratischen Republik
+
 ### Anlage
 
-### Anhang EV — Auszug aus Artikel 3 der Vereinbarung zur Durchführung und
-Auslegung des Einigungsvertrages vom 18.9.1990 (EinigVtrVbg)
+(Inhalt: nicht darstellbare Karte, Fundstelle: GBl. 1990, Sonderdruck Nr. 1469)
+
+### Anhang EV — Auszug aus Artikel 3 der Vereinbarung zur Durchführung und Auslegung des Einigungsvertrages vom 18.9.1990 (EinigVtrVbg) (BGBl. II 1990, 885, 1239)
+
+Artikel 3 Das nachfolgend aufgeführte Recht der Deutschen Demokratischen Republik bleibt nach Wirksamwerden des Beitritts in Kraft. Artikel 9 Abs. 4 des Vertrags gilt entsprechend. ...
 
 1. bis 29. ...
+
+Zu Kapitel XII (Geschäftsbereich des Bundesministers für Umwelt, Naturschutz und Reaktorsicherheit)
+
+30. a) bis c) ...
+
+d) Verordnung über die Festsetzung des Nationalparks Hochharz vom 12. September 1990 (Sonderdruck Nr. 1469 des Gesetzblattes)
+
+e) bis n) ...
+
+mit folgender Maßgabe:
+
+Die Verordnungen gelten mit der Maßgabe, daß sie auf den Neubau, den Ausbau und die Unterhaltung von Bundesverkehrswegen keine Anwendung finden. Bei der Durchführung der genannten Maßnahmen ist der Schutzzweck der Verordnungen zu berücksichtigen.
+
+...

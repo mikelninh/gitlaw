@@ -25,4 +25,11 @@ Der Entwurf der Bildseite stammt von der Künstlerin Natalie Tekampe aus Egenhof
 
 ### Schlussformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX)
+
+(Fundstelle: BGBl. I 2021, 2265)
+
+| [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| --- | --- |

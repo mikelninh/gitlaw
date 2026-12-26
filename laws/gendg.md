@@ -2,7 +2,7 @@
 
 **Abkürzung:** GenDG
 **Ausfertigungsdatum:** 2009-07-31
-**Stand:** Zuletzt geändert durch Art. 15 Abs. 4 G v. 4.5.2021 I 882
+**Stand:** Zuletzt geändert durch Art. 12 Abs. 14 G v. 22.10.2026 I Nr. 318
 
 ---
 
@@ -22,15 +22,31 @@ Zweck dieses Gesetzes ist es, die Voraussetzungen für genetische Untersuchungen
 
 1. zu Forschungszwecken,
 
-2. auf Grund von Vorschriften a)über das Strafverfahren, über die internationale Rechtshilfe in Strafsachen, des Bundeskriminalamtgesetzes und der Polizeigesetze der Länder,b)des Infektionsschutzgesetzes und der auf Grund des Infektionsschutzgesetzes erlassenen Rechtsverordnungen. über das Strafverfahren, über die internationale Rechtshilfe in Strafsachen, des Bundeskriminalamtgesetzes und der Polizeigesetze der Länder, des Infektionsschutzgesetzes und der auf Grund des Infektionsschutzgesetzes erlassenen Rechtsverordnungen.
+2. auf Grund von Vorschriften
+
+a) über das Strafverfahren, über die internationale Rechtshilfe in Strafsachen, des Bundeskriminalamtgesetzes und der Polizeigesetze des Bundes und der Länder,
+
+b) des Infektionsschutzgesetzes und der auf Grund des Infektionsschutzgesetzes erlassenen Rechtsverordnungen.
 
 ### § 3 — Begriffsbestimmungen
 
 Im Sinne dieses Gesetzes
 
-1. ist genetische Untersuchung eine auf den Untersuchungszweck gerichtete a)genetische Analyse zur Feststellung genetischer Eigenschaften oderb)vorgeburtliche Risikoabklärungeinschließlich der Beurteilung der jeweiligen Ergebnisse, genetische Analyse zur Feststellung genetischer Eigenschaften oder vorgeburtliche Risikoabklärung
+1. ist genetische Untersuchung eine auf den Untersuchungszweck gerichtete
 
-2. ist genetische Analyse eine auf die Feststellung genetischer Eigenschaften gerichtete Analyse a)der Zahl und der Struktur der Chromosomen (zytogenetische Analyse),b)der molekularen Struktur der Desoxyribonukleinsäure oder der Ribonukleinsäure (molekulargenetische Analyse) oderc)der Produkte der Nukleinsäuren (Genproduktanalyse), der Zahl und der Struktur der Chromosomen (zytogenetische Analyse), der molekularen Struktur der Desoxyribonukleinsäure oder der Ribonukleinsäure (molekulargenetische Analyse) oder der Produkte der Nukleinsäuren (Genproduktanalyse),
+a) genetische Analyse zur Feststellung genetischer Eigenschaften oder
+
+b) vorgeburtliche Risikoabklärung
+
+einschließlich der Beurteilung der jeweiligen Ergebnisse,
+
+2. ist genetische Analyse eine auf die Feststellung genetischer Eigenschaften gerichtete Analyse
+
+a) der Zahl und der Struktur der Chromosomen (zytogenetische Analyse),
+
+b) der molekularen Struktur der Desoxyribonukleinsäure oder der Ribonukleinsäure (molekulargenetische Analyse) oder
+
+c) der Produkte der Nukleinsäuren (Genproduktanalyse),
 
 3. ist vorgeburtliche Risikoabklärung eine Untersuchung des Embryos oder Fötus, mit der die Wahrscheinlichkeit für das Vorliegen bestimmter genetischer Eigenschaften mit Bedeutung für eine Erkrankung oder gesundheitliche Störung des Embryos oder Fötus ermittelt werden soll,
 
@@ -40,9 +56,21 @@ Im Sinne dieses Gesetzes
 
 6. ist genetische Untersuchung zu medizinischen Zwecken eine diagnostische oder eine prädiktive genetische Untersuchung,
 
-7. ist eine diagnostische genetische Untersuchung eine genetische Untersuchung mit dem Ziel a)der Abklärung einer bereits bestehenden Erkrankung oder gesundheitlichen Störung,b)der Abklärung, ob genetische Eigenschaften vorliegen, die zusammen mit der Einwirkung bestimmter äußerer Faktoren oder Fremdstoffe eine Erkrankung oder gesundheitliche Störung auslösen können,c)der Abklärung, ob genetische Eigenschaften vorliegen, die die Wirkung eines Arzneimittels beeinflussen können, oderd)der Abklärung, ob genetische Eigenschaften vorliegen, die den Eintritt einer möglichen Erkrankung oder gesundheitlichen Störung ganz oder teilweise verhindern können, der Abklärung einer bereits bestehenden Erkrankung oder gesundheitlichen Störung, der Abklärung, ob genetische Eigenschaften vorliegen, die zusammen mit der Einwirkung bestimmter äußerer Faktoren oder Fremdstoffe eine Erkrankung oder gesundheitliche Störung auslösen können, der Abklärung, ob genetische Eigenschaften vorliegen, die die Wirkung eines Arzneimittels beeinflussen können, oder der Abklärung, ob genetische Eigenschaften vorliegen, die den Eintritt einer möglichen Erkrankung oder gesundheitlichen Störung ganz oder teilweise verhindern können,
+7. ist eine diagnostische genetische Untersuchung eine genetische Untersuchung mit dem Ziel
 
-8. ist prädiktive genetische Untersuchung eine genetische Untersuchung mit dem Ziel der Abklärung a)einer erst zukünftig auftretenden Erkrankung oder gesundheitlichen Störung oderb)einer Anlageträgerschaft für Erkrankungen oder gesundheitliche Störungen bei Nachkommen, einer erst zukünftig auftretenden Erkrankung oder gesundheitlichen Störung oder einer Anlageträgerschaft für Erkrankungen oder gesundheitliche Störungen bei Nachkommen,
+a) der Abklärung einer bereits bestehenden Erkrankung oder gesundheitlichen Störung,
+
+b) der Abklärung, ob genetische Eigenschaften vorliegen, die zusammen mit der Einwirkung bestimmter äußerer Faktoren oder Fremdstoffe eine Erkrankung oder gesundheitliche Störung auslösen können,
+
+c) der Abklärung, ob genetische Eigenschaften vorliegen, die die Wirkung eines Arzneimittels beeinflussen können, oder
+
+d) der Abklärung, ob genetische Eigenschaften vorliegen, die den Eintritt einer möglichen Erkrankung oder gesundheitlichen Störung ganz oder teilweise verhindern können,
+
+8. ist prädiktive genetische Untersuchung eine genetische Untersuchung mit dem Ziel der Abklärung
+
+a) einer erst zukünftig auftretenden Erkrankung oder gesundheitlichen Störung oder
+
+b) einer Anlageträgerschaft für Erkrankungen oder gesundheitliche Störungen bei Nachkommen,
 
 9. ist genetische Reihenuntersuchung eine genetische Untersuchung zu medizinischen Zwecken, die systematisch der gesamten Bevölkerung oder bestimmten Personengruppen in der gesamten Bevölkerung angeboten wird, ohne dass bei der jeweiligen betroffenen Person notwendigerweise Grund zu der Annahme besteht, sie habe die genetischen Eigenschaften, deren Vorhandensein mit der Untersuchung geklärt werden soll,
 
@@ -50,7 +78,21 @@ Im Sinne dieses Gesetzes
 
 11. sind genetische Daten die durch eine genetische Untersuchung oder die im Rahmen einer genetischen Untersuchung durchgeführte genetische Analyse gewonnenen Daten über genetische Eigenschaften,
 
-12. sind Beschäftigte a)Arbeitnehmerinnen und Arbeitnehmer,b)die zu ihrer Berufsbildung Beschäftigten,c)Teilnehmer an Leistungen zur Teilhabe am Arbeitsleben sowie an Abklärungen der beruflichen Eignung oder Arbeitserprobung (Rehabilitanden),d)die in anerkannten Werkstätten für behinderte Menschen Beschäftigten,e)Personen, die nach dem Jugendfreiwilligendienstegesetz beschäftigt werden,f)Personen, die wegen ihrer wirtschaftlichen Unselbstständigkeit als arbeitnehmerähnliche Personen anzusehen sind; zu diesen gehören auch die in Heimarbeit Beschäftigten und die ihnen Gleichgestellten,g)Bewerberinnen und Bewerber für ein Beschäftigungsverhältnis sowie Personen, deren Beschäftigungsverhältnis beendet ist, Arbeitnehmerinnen und Arbeitnehmer, die zu ihrer Berufsbildung Beschäftigten, Teilnehmer an Leistungen zur Teilhabe am Arbeitsleben sowie an Abklärungen der beruflichen Eignung oder Arbeitserprobung (Rehabilitanden), die in anerkannten Werkstätten für behinderte Menschen Beschäftigten, Personen, die nach dem Jugendfreiwilligendienstegesetz beschäftigt werden, Personen, die wegen ihrer wirtschaftlichen Unselbstständigkeit als arbeitnehmerähnliche Personen anzusehen sind; zu diesen gehören auch die in Heimarbeit Beschäftigten und die ihnen Gleichgestellten, Bewerberinnen und Bewerber für ein Beschäftigungsverhältnis sowie Personen, deren Beschäftigungsverhältnis beendet ist,
+12. sind Beschäftigte
+
+a) Arbeitnehmerinnen und Arbeitnehmer,
+
+b) die zu ihrer Berufsbildung Beschäftigten,
+
+c) Teilnehmer an Leistungen zur Teilhabe am Arbeitsleben sowie an Abklärungen der beruflichen Eignung oder Arbeitserprobung (Rehabilitanden),
+
+d) die in anerkannten Werkstätten für behinderte Menschen Beschäftigten,
+
+e) Personen, die nach dem Jugendfreiwilligendienstegesetz beschäftigt werden,
+
+f) Personen, die wegen ihrer wirtschaftlichen Unselbstständigkeit als arbeitnehmerähnliche Personen anzusehen sind; zu diesen gehören auch die in Heimarbeit Beschäftigten und die ihnen Gleichgestellten,
+
+g) Bewerberinnen und Bewerber für ein Beschäftigungsverhältnis sowie Personen, deren Beschäftigungsverhältnis beendet ist,
 
 13. sind Arbeitgeber (Arbeitgeberinnen und Arbeitgeber) natürliche oder juristische Personen oder rechtsfähige Personengesellschaften, die Personen nach Nummer 12 beschäftigen, bei in Heimarbeit Beschäftigten und den ihnen Gleichgestellten die Auftraggeber oder Zwischenmeister oder bei Beschäftigten, die einem Dritten zur Arbeitsleistung überlassen werden, auch die Dritten.
 
@@ -71,6 +113,8 @@ Im Sinne dieses Gesetzes
 3. die Anforderungen an die Aufbewahrung und Vernichtung der Ergebnisse der genetischen Analysen nach § 12 sowie an die Verwendung und Vernichtung genetischer Proben nach § 13 einhalten und hierfür die erforderlichen organisatorischen und technischen Maßnahmen treffen und
 
 4. die erfolgreiche Teilnahme an geeigneten externen Qualitätssicherungsmaßnahmen nachweisen.
+
+Die Einrichtungen werden für die im Akkreditierungsantrag benannten Analysearten sowie Analyseverfahren akkreditiert. Die Akkreditierung ist auf längstens fünf Jahre zu befristen.
 
 (2) Einrichtungen oder Personen, die genetische Analysen zu medizinischen Zwecken im Rahmen genetischer Untersuchungen vornehmen, müssen die in Absatz 1 Satz 2 Nr. 1 bis 4 genannten Anforderungen erfüllen.
 
@@ -142,6 +186,8 @@ Das Bundesministerium für Gesundheit kann durch Rechtsverordnung mit Zustimmung
 
 2. soweit diese Person nach § 8 Abs. 1 Satz 1 in Verbindung mit Satz 2 entschieden hat, dass die Ergebnisse der genetischen Untersuchungen und Analysen zu vernichten sind.
 
+Soweit Grund zu der Annahme besteht, dass durch eine Vernichtung schutzwürdige Interessen der betroffenen Person beeinträchtigt würden oder wenn die betroffene Person eine längere Aufbewahrung schriftlich oder in elektronischer Form verlangt, hat die verantwortliche ärztliche Person die Ergebnisse anstelle einer Vernichtung nach Satz 2 Nr. 1 in der Verarbeitung einzuschränken und dies der nach § 7 Abs. 2 beauftragten Person oder Einrichtung mitzuteilen. Satz 2 Nr. 2 gilt auch, wenn die betroffene Person ihre Einwilligung nach § 8 Abs. 2 widerrufen hat, soweit ihr die Ergebnisse nicht bereits bekannt sind.
+
 (2) Absatz 1 gilt für die Aufbewahrung, Vernichtung und Einschränkung der Verarbeitung des Ergebnisses einer genetischen Analyse durch die nach § 7 Abs. 2 beauftragte Person oder Einrichtung entsprechend.
 
 ### § 13 — Verwendung und Vernichtung genetischer Proben
@@ -192,6 +238,8 @@ Das Bundesministerium für Gesundheit kann durch Rechtsverordnung mit Zustimmung
 
 3. der Vertreter nach § 8 Abs. 1 eingewilligt hat.
 
+Die §§ 1627 und 1821 Absatz 2 bis 4 des Bürgerlichen Gesetzbuchs finden Anwendung.
+
 ### § 16 — Genetische Reihenuntersuchungen
 
 (1) Eine genetische Reihenuntersuchung darf nur vorgenommen werden, wenn mit der Untersuchung geklärt werden soll, ob die betroffenen Personen genetische Eigenschaften mit Bedeutung für eine Erkrankung oder gesundheitliche Störung haben, die nach dem allgemein anerkannten Stand der Wissenschaft und Technik vermeidbar oder behandelbar ist oder der vorgebeugt werden kann.
@@ -214,6 +262,8 @@ Das Bundesministerium für Gesundheit kann durch Rechtsverordnung mit Zustimmung
 
 3. die Person voraussichtlich allenfalls geringfügig und nicht über die mit der Untersuchung und der Gewinnung der dafür erforderlichen genetischen Probe in der Regel verbundenen Risiken hinaus gesundheitlich beeinträchtigt wird.
 
+Für die Aufklärung und die Einwilligung des Vertreters gelten Absatz 1 Satz 1 und 2 und Absatz 2 entsprechend. Die §§ 1627 und 1821 Absatz 2 bis 4 des Bürgerlichen Gesetzbuchs finden Anwendung.
+
 (4) Genetische Untersuchungen zur Klärung der Abstammung dürfen nur durch Ärztinnen oder Ärzte oder durch auf dem Gebiet der Abstammungsbegutachtung erfahrene nichtärztliche Sachverständige mit abgeschlossener naturwissenschaftlicher Hochschulausbildung vorgenommen werden. § 7 Abs. 2 gilt entsprechend.
 
 (5) § 11 Abs. 2 bis 4 über die Mitteilung der Ergebnisse und § 13 über die Verwendung und Vernichtung der Proben gelten entsprechend; § 12 über die Aufbewahrung und Vernichtung der Ergebnisse gilt entsprechend mit der Maßgabe, dass die Ergebnisse der genetischen Untersuchung 30 Jahre aufzubewahren sind.
@@ -230,6 +280,8 @@ Das Bundesministerium für Gesundheit kann durch Rechtsverordnung mit Zustimmung
 
 3. Absatz 5, soweit er auf § 12 Abs. 1 Satz 1 verweist.
 
+Auf die Aufklärung und die Einwilligung des Vertreters nach Absatz 3 Satz 1 Nr. 2 findet Absatz 3 Satz 2 in Verbindung mit Absatz 1 Satz 1 und 2 keine Anwendung, soweit er auf die Entscheidung, ob und inwieweit das Untersuchungsergebnis zur Kenntnis zu geben oder zu vernichten ist, nach § 8 Abs. 1 Satz 2 und auf § 9 Abs. 2 Nr. 2 und 5 verweist. Die Aufklärung nach den Absätzen 1 und 3 kann abweichend von Absatz 1 Satz 2 erster Halbsatz im Verfahren vor einer Auslandsvertretung von einer anderen als der für die Untersuchung verantwortlichen Person vorgenommen werden, die nicht die Anforderungen nach Absatz 4 erfüllen muss. Ergibt sich der Verdacht einer Straftat, dürfen abweichend von Absatz 5 das Ergebnis der genetischen Untersuchung und die genetische Probe auch nach einem Widerruf der Einwilligung zum Zwecke der Strafverfolgung übermittelt werden; § 11 Abs. 4, § 12 Abs. 1 Satz 4 und § 13 Abs. 1 finden in diesem Fall keine Anwendung.
+
 ## Abschnitt 4: Genetische Untersuchungen im Versicherungsbereich
 
 ### § 18 — Genetische Untersuchungen und Analysen im Zusammenhang mit dem Abschluss eines Versicherungsvertrages
@@ -239,6 +291,8 @@ Das Bundesministerium für Gesundheit kann durch Rechtsverordnung mit Zustimmung
 1. die Vornahme genetischer Untersuchungen oder Analysen verlangen oder
 
 2. die Mitteilung von Ergebnissen oder Daten aus bereits vorgenommenen genetischen Untersuchungen oder Analysen verlangen oder solche Ergebnisse oder Daten entgegennehmen oder verwenden.
+
+Für die Lebensversicherung, die Berufsunfähigkeitsversicherung, die Erwerbsunfähigkeitsversicherung und die Pflegerentenversicherung gilt Satz 1 Nr. 2 nicht, wenn eine Leistung von mehr als 300 000 Euro oder mehr als 30 000 Euro Jahresrente vereinbart wird.
 
 (2) Vorerkrankungen und Erkrankungen sind anzuzeigen; insoweit sind die §§ 19 bis 22 und 47 des Versicherungsvertragsgesetzes anzuwenden.
 
@@ -270,6 +324,8 @@ Der Arbeitgeber darf von Beschäftigten weder vor noch nach Begründung des Besc
 
 3. die jeweilige genetische Untersuchung eine geeignete und die für die Beschäftigte oder den Beschäftigten schonendste Untersuchungsmethode ist, um die genetischen Eigenschaften festzustellen.
 
+Absatz 2 Satz 2 gilt entsprechend.
+
 (4) Die §§ 7 bis 16 gelten entsprechend.
 
 ### § 21 — Arbeitsrechtliches Benachteiligungsverbot
@@ -296,9 +352,23 @@ Es gelten entsprechend
 
 (2) Die Gendiagnostik-Kommission erstellt in Bezug auf den allgemein anerkannten Stand der Wissenschaft und Technik Richtlinien insbesondere für
 
-1. die Beurteilung genetischer Eigenschaften hinsichtlich a)ihrer Bedeutung für Erkrankungen oder gesundheitliche Störungen sowie die Möglichkeiten, sie zu vermeiden, ihnen vorzubeugen oder sie zu behandeln,b)ihrer Bedeutung für die Wirkung eines Arzneimittels bei einer Behandlung,c)der Erforderlichkeit einer genetischen Untersuchung nach § 14 Abs. 1 Nr. 1, um eine genetisch bedingte Erkrankung oder gesundheitliche Störung zu vermeiden oder zu behandeln oder dieser vorzubeugen, oder nach § 14 Abs. 2 Nr. 1 zur Klärung, ob eine bestimmte genetisch bedingte Erkrankung oder gesundheitliche Störung bei einem künftigen Abkömmling der genetisch verwandten Person auftreten kann,d)ihrer Bedeutung nach § 15 Abs. 1 Satz 1 für eine Beeinträchtigung der Gesundheit des Embryos oder des Fötus während der Schwangerschaft oder nach der Geburt,e)ihrer Bedeutung für die nach § 20 Abs. 3 maßgeblichen Voraussetzungen für den Erlass einer Rechtsverordnung, ihrer Bedeutung für Erkrankungen oder gesundheitliche Störungen sowie die Möglichkeiten, sie zu vermeiden, ihnen vorzubeugen oder sie zu behandeln, ihrer Bedeutung für die Wirkung eines Arzneimittels bei einer Behandlung, der Erforderlichkeit einer genetischen Untersuchung nach § 14 Abs. 1 Nr. 1, um eine genetisch bedingte Erkrankung oder gesundheitliche Störung zu vermeiden oder zu behandeln oder dieser vorzubeugen, oder nach § 14 Abs. 2 Nr. 1 zur Klärung, ob eine bestimmte genetisch bedingte Erkrankung oder gesundheitliche Störung bei einem künftigen Abkömmling der genetisch verwandten Person auftreten kann, ihrer Bedeutung nach § 15 Abs. 1 Satz 1 für eine Beeinträchtigung der Gesundheit des Embryos oder des Fötus während der Schwangerschaft oder nach der Geburt, ihrer Bedeutung für die nach § 20 Abs. 3 maßgeblichen Voraussetzungen für den Erlass einer Rechtsverordnung,
+1. die Beurteilung genetischer Eigenschaften hinsichtlich
 
-2. die Anforderungen an die Qualifikation a)zur genetischen Beratung nach § 7 Abs. 3,b)der auf dem Gebiet der Abstammungsbegutachtung erfahrenen ärztlichen und nichtärztlichen Sachverständigen nach § 17 Abs. 4, zur genetischen Beratung nach § 7 Abs. 3, der auf dem Gebiet der Abstammungsbegutachtung erfahrenen ärztlichen und nichtärztlichen Sachverständigen nach § 17 Abs. 4,
+a) ihrer Bedeutung für Erkrankungen oder gesundheitliche Störungen sowie die Möglichkeiten, sie zu vermeiden, ihnen vorzubeugen oder sie zu behandeln,
+
+b) ihrer Bedeutung für die Wirkung eines Arzneimittels bei einer Behandlung,
+
+c) der Erforderlichkeit einer genetischen Untersuchung nach § 14 Abs. 1 Nr. 1, um eine genetisch bedingte Erkrankung oder gesundheitliche Störung zu vermeiden oder zu behandeln oder dieser vorzubeugen, oder nach § 14 Abs. 2 Nr. 1 zur Klärung, ob eine bestimmte genetisch bedingte Erkrankung oder gesundheitliche Störung bei einem künftigen Abkömmling der genetisch verwandten Person auftreten kann,
+
+d) ihrer Bedeutung nach § 15 Abs. 1 Satz 1 für eine Beeinträchtigung der Gesundheit des Embryos oder des Fötus während der Schwangerschaft oder nach der Geburt,
+
+e) ihrer Bedeutung für die nach § 20 Abs. 3 maßgeblichen Voraussetzungen für den Erlass einer Rechtsverordnung,
+
+2. die Anforderungen an die Qualifikation
+
+a) zur genetischen Beratung nach § 7 Abs. 3,
+
+b) der auf dem Gebiet der Abstammungsbegutachtung erfahrenen ärztlichen und nichtärztlichen Sachverständigen nach § 17 Abs. 4,
 
 3. die Anforderungen an die Inhalte der Aufklärung und der genetischen Beratung,
 

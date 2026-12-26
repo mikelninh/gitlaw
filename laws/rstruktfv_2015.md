@@ -3,6 +3,7 @@
 **Abkürzung:** RStruktFV 2015
 **Ausfertigungsdatum:** 2015-07-14
 **Stand:** Geändert durch Art. 9 G v. 23.12.2016 I 3171
+**Hinweis:** Ersetzt V 660-8-1 v. 20.7.2011 I 1406 (RStruktFV)
 
 ---
 
@@ -30,7 +31,13 @@ Auf Grund des § 12g des Restrukturierungsfondsgesetzes, der durch Artikel 3 Num
 
 6. Institute, bei denen die Summe der Verbindlichkeiten im Sinne von Artikel 3 Satz 2 Nummer 11 der Delegierten Verordnung (EU) Nr. 2015/63 abzüglich Eigenmittel im Sinne der Absätze 4 und 5 und gedeckter Einlagen im Sinne von Artikel 3 Satz 2 Nummer 10 der Delegierten Verordnung (EU) Nr. 2015/63 mehr als 250 Millionen Euro und höchstens 300 Millionen Euro beträgt, zahlen als Jahresbeitrag für jeden Beitragszeitraum eine Pauschale in Höhe von 50 000 Euro;
 
-7. Institute, bei denen die Summe der Verbindlichkeiten im Sinne von Artikel 3 Satz 2 Nummer 11 der Delegierten Verordnung (EU) Nr. 2015/63 abzüglich Eigenmittel im Sinne der Absätze 4 und 5 und gedeckter Einlagen im Sinne von Artikel 3 Satz 2 Nummer 10 der Delegierten Verordnung (EU) Nr. 2015/63 mehr als 300 Millionen Euro beträgt, zahlen als Jahresbeitrag für jeden Beitragszeitraum a)eine Pauschale in Höhe von 50 000 Euro sowieb)zuzüglich 25 000 Euro je angefangene 100 Millionen Euro oberhalb der Summe der Verbindlichkeiten im Sinne von Artikel 3 Satz 2 Nummer 11 der Delegierten Verordnung (EU) Nr. 2015/63 abzüglich Eigenmittel im Sinne der Absätze 4 und 5 und gedeckter Einlagen im Sinne von Artikel 3 Satz 2 Nummer 10 der Delegierten Verordnung (EU) Nr. 2015/63 von 300 Millionen Euro. eine Pauschale in Höhe von 50 000 Euro sowie zuzüglich 25 000 Euro je angefangene 100 Millionen Euro oberhalb der Summe der Verbindlichkeiten im Sinne von Artikel 3 Satz 2 Nummer 11 der Delegierten Verordnung (EU) Nr. 2015/63 abzüglich Eigenmittel im Sinne der Absätze 4 und 5 und gedeckter Einlagen im Sinne von Artikel 3 Satz 2 Nummer 10 der Delegierten Verordnung (EU) Nr. 2015/63 von 300 Millionen Euro.
+7. Institute, bei denen die Summe der Verbindlichkeiten im Sinne von Artikel 3 Satz 2 Nummer 11 der Delegierten Verordnung (EU) Nr. 2015/63 abzüglich Eigenmittel im Sinne der Absätze 4 und 5 und gedeckter Einlagen im Sinne von Artikel 3 Satz 2 Nummer 10 der Delegierten Verordnung (EU) Nr. 2015/63 mehr als 300 Millionen Euro beträgt, zahlen als Jahresbeitrag für jeden Beitragszeitraum
+
+a) eine Pauschale in Höhe von 50 000 Euro sowie
+
+b) zuzüglich 25 000 Euro je angefangene 100 Millionen Euro oberhalb der Summe der Verbindlichkeiten im Sinne von Artikel 3 Satz 2 Nummer 11 der Delegierten Verordnung (EU) Nr. 2015/63 abzüglich Eigenmittel im Sinne der Absätze 4 und 5 und gedeckter Einlagen im Sinne von Artikel 3 Satz 2 Nummer 10 der Delegierten Verordnung (EU) Nr. 2015/63 von 300 Millionen Euro.
+
+Die Berechnung des Jahresbeitrags nach Satz 1 erfolgt auf Basis des in Artikel 14 Absatz 1 der Delegierten Verordnung (EU) Nr. 2015/63 genannten Bezugsjahres des Jahresabschlusses. Artikel 13 Absatz 5 der Delegierten Verordnung (EU) Nr. 2015/63 gilt entsprechend.
 
 (4) Bei der Berechnung der Beiträge nach Absatz 3 für die in Absatz 1 genannten Institute bestimmen sich die Eigenmittel nach Maßgabe von Artikel 3 Satz 2 Nummer 16 der Delegierten Verordnung (EU) Nr. 2015/63.Für die Ermittlung der Eigenmittel nach Satz 1 gilt § 3 Absatz 1 und 4 entsprechend.
 
@@ -82,19 +89,43 @@ Auf Grund des § 12g des Restrukturierungsfondsgesetzes, der durch Artikel 3 Num
 
 (2) Der Indikator „Handelstätigkeit“ gemäß Artikel 6 Absatz 5 Satz 1 Buchstabe a der Delegierten Verordnung (EU) Nr. 2015/63 setzt sich zu gleichen Gewichten aus den folgenden drei Teilindikatoren zusammen:
 
-1. dem Quotienten aus a)der Summe aus dem Aktivposten Nummer 6a „Handelsbestand“ und dem Passivposten Nummer 3a „Handelsbestand“ aus Formblatt 1 der Kreditinstituts-Rechnungslegungsverordnung undb)der Summe der Vermögenswerte gemäß Artikel 3 Satz 2 Nummer 12 der Delegierten Verordnung (EU) Nr. 2015/63; der Summe aus dem Aktivposten Nummer 6a „Handelsbestand“ und dem Passivposten Nummer 3a „Handelsbestand“ aus Formblatt 1 der Kreditinstituts-Rechnungslegungsverordnung und der Summe der Vermögenswerte gemäß Artikel 3 Satz 2 Nummer 12 der Delegierten Verordnung (EU) Nr. 2015/63;
+1. dem Quotienten aus
 
-2. dem Quotienten aus a)der Summe aus dem Aktivposten Nummer 6a „Handelsbestand“ und dem Passivposten Nummer 3a „Handelsbestand“ aus Formblatt 1 der Kreditinstituts-Rechnungslegungsverordnung undb)dem haftenden Eigenkapital gemäß § 10 Absatz 2 des Kreditwesengesetzes in der zum 31. Dezember 2013 geltenden Fassung; der Summe aus dem Aktivposten Nummer 6a „Handelsbestand“ und dem Passivposten Nummer 3a „Handelsbestand“ aus Formblatt 1 der Kreditinstituts-Rechnungslegungsverordnung und dem haftenden Eigenkapital gemäß § 10 Absatz 2 des Kreditwesengesetzes in der zum 31. Dezember 2013 geltenden Fassung;
+a) der Summe aus dem Aktivposten Nummer 6a „Handelsbestand“ und dem Passivposten Nummer 3a „Handelsbestand“ aus Formblatt 1 der Kreditinstituts-Rechnungslegungsverordnung und
 
-3. dem Quotienten aus a)der Summe aus dem Aktivposten Nummer 6a „Handelsbestand“ und dem Passivposten Nummer 3a „Handelsbestand“ aus Formblatt 1 der Kreditinstituts-Rechnungslegungsverordnung undb)der mit 12,5 multiplizierten Summe aus den Eigenkapitalanforderungen für Adressrisiken, für das operationelle Risiko und für Marktrisikopositionen gemäß § 2 Absatz 1 der Solvabilitätsverordnung in der zum 31. Dezember 2013 geltenden Fassung. der Summe aus dem Aktivposten Nummer 6a „Handelsbestand“ und dem Passivposten Nummer 3a „Handelsbestand“ aus Formblatt 1 der Kreditinstituts-Rechnungslegungsverordnung und der mit 12,5 multiplizierten Summe aus den Eigenkapitalanforderungen für Adressrisiken, für das operationelle Risiko und für Marktrisikopositionen gemäß § 2 Absatz 1 der Solvabilitätsverordnung in der zum 31. Dezember 2013 geltenden Fassung.
+b) der Summe der Vermögenswerte gemäß Artikel 3 Satz 2 Nummer 12 der Delegierten Verordnung (EU) Nr. 2015/63;
+
+2. dem Quotienten aus
+
+a) der Summe aus dem Aktivposten Nummer 6a „Handelsbestand“ und dem Passivposten Nummer 3a „Handelsbestand“ aus Formblatt 1 der Kreditinstituts-Rechnungslegungsverordnung und
+
+b) dem haftenden Eigenkapital gemäß § 10 Absatz 2 des Kreditwesengesetzes in der zum 31. Dezember 2013 geltenden Fassung;
+
+3. dem Quotienten aus
+
+a) der Summe aus dem Aktivposten Nummer 6a „Handelsbestand“ und dem Passivposten Nummer 3a „Handelsbestand“ aus Formblatt 1 der Kreditinstituts-Rechnungslegungsverordnung und
+
+b) der mit 12,5 multiplizierten Summe aus den Eigenkapitalanforderungen für Adressrisiken, für das operationelle Risiko und für Marktrisikopositionen gemäß § 2 Absatz 1 der Solvabilitätsverordnung in der zum 31. Dezember 2013 geltenden Fassung.
 
 (3) Der Indikator „außerbilanzielle Risiken“ gemäß Artikel 6 Absatz 5 Satz 1 Buchstabe a der Delegierten Verordnung (EU) Nr. 2015/63 setzt sich zu gleichen Gewichten aus den folgenden drei Teilindikatoren zusammen:
 
-1. dem Quotienten aus a)der Summe aus dem Posten Nummer 1 unter dem Strich „Eventualverbindlichkeiten“ und dem Posten Nummer 2 unter dem Strich „Andere Verpflichtungen“ aus Formblatt 1 der Kreditinstituts-Rechnungslegungsverordnung undb)der Summe der Vermögenswerte gemäß Artikel 3 Satz 2 Nummer 12 der Delegierten Verordnung (EU) Nr. 2015/63; der Summe aus dem Posten Nummer 1 unter dem Strich „Eventualverbindlichkeiten“ und dem Posten Nummer 2 unter dem Strich „Andere Verpflichtungen“ aus Formblatt 1 der Kreditinstituts-Rechnungslegungsverordnung und der Summe der Vermögenswerte gemäß Artikel 3 Satz 2 Nummer 12 der Delegierten Verordnung (EU) Nr. 2015/63;
+1. dem Quotienten aus
 
-2. dem Quotienten aus a)der Summe aus dem Posten Nummer 1 unter dem Strich „Eventualverbindlichkeiten“ und dem Posten Nummer 2 unter dem Strich „Andere Verpflichtungen“ aus Formblatt 1 der Kreditinstituts-Rechnungslegungsverordnung undb)dem haftenden Eigenkapital gemäß § 10 Absatz 2 des Kreditwesengesetzes in der zum 31. Dezember 2013 geltenden Fassung; der Summe aus dem Posten Nummer 1 unter dem Strich „Eventualverbindlichkeiten“ und dem Posten Nummer 2 unter dem Strich „Andere Verpflichtungen“ aus Formblatt 1 der Kreditinstituts-Rechnungslegungsverordnung und dem haftenden Eigenkapital gemäß § 10 Absatz 2 des Kreditwesengesetzes in der zum 31. Dezember 2013 geltenden Fassung;
+a) der Summe aus dem Posten Nummer 1 unter dem Strich „Eventualverbindlichkeiten“ und dem Posten Nummer 2 unter dem Strich „Andere Verpflichtungen“ aus Formblatt 1 der Kreditinstituts-Rechnungslegungsverordnung und
 
-3. dem Quotienten aus a)der Summe aus dem Posten Nummer 1 unter dem Strich „Eventualverbindlichkeiten“ und dem Posten Nummer 2 unter dem Strich „Andere Verpflichtungen“ aus Formblatt 1 der Kreditinstituts-Rechnungslegungsverordnung undb)der mit 12,5 multiplizierten Summe aus den Eigenkapitalanforderungen für Adressrisiken, für das operationelle Risiko und für Marktrisikopositionen gemäß § 2 Absatz 1 der Solvabilitätsverordnung in der zum 31. Dezember 2013 geltenden Fassung. der Summe aus dem Posten Nummer 1 unter dem Strich „Eventualverbindlichkeiten“ und dem Posten Nummer 2 unter dem Strich „Andere Verpflichtungen“ aus Formblatt 1 der Kreditinstituts-Rechnungslegungsverordnung und der mit 12,5 multiplizierten Summe aus den Eigenkapitalanforderungen für Adressrisiken, für das operationelle Risiko und für Marktrisikopositionen gemäß § 2 Absatz 1 der Solvabilitätsverordnung in der zum 31. Dezember 2013 geltenden Fassung.
+b) der Summe der Vermögenswerte gemäß Artikel 3 Satz 2 Nummer 12 der Delegierten Verordnung (EU) Nr. 2015/63;
+
+2. dem Quotienten aus
+
+a) der Summe aus dem Posten Nummer 1 unter dem Strich „Eventualverbindlichkeiten“ und dem Posten Nummer 2 unter dem Strich „Andere Verpflichtungen“ aus Formblatt 1 der Kreditinstituts-Rechnungslegungsverordnung und
+
+b) dem haftenden Eigenkapital gemäß § 10 Absatz 2 des Kreditwesengesetzes in der zum 31. Dezember 2013 geltenden Fassung;
+
+3. dem Quotienten aus
+
+a) der Summe aus dem Posten Nummer 1 unter dem Strich „Eventualverbindlichkeiten“ und dem Posten Nummer 2 unter dem Strich „Andere Verpflichtungen“ aus Formblatt 1 der Kreditinstituts-Rechnungslegungsverordnung und
+
+b) der mit 12,5 multiplizierten Summe aus den Eigenkapitalanforderungen für Adressrisiken, für das operationelle Risiko und für Marktrisikopositionen gemäß § 2 Absatz 1 der Solvabilitätsverordnung in der zum 31. Dezember 2013 geltenden Fassung.
 
 (4) Der Indikator „Derivate“ gemäß Artikel 6 Absatz 5 Satz 1 Buchstabe a der Delegierten Verordnung (EU) Nr. 2015/63 setzt sich zu gleichen Gewichten aus den folgenden drei Teilindikatoren zusammen:
 
@@ -103,6 +134,8 @@ Auf Grund des § 12g des Restrukturierungsfondsgesetzes, der durch Artikel 3 Num
 2. dem Nominalvolumen der Termingeschäfte, die nach § 36 der Kreditinstituts-Rechnungslegungsverordnung in den Anhang des Jahresabschlusses zum Bilanzstichtag des relevanten Bezugsjahres aufgenommen worden sind, dividiert durch das haftende Eigenkapital gemäß § 10 Absatz 2 des Kreditwesengesetzes in der zum 31. Dezember 2013 geltenden Fassung;
 
 3. dem Nominalvolumen der Termingeschäfte, die nach § 36 der Kreditinstituts-Rechnungslegungsverordnung in den Anhang des Jahresabschlusses zum Bilanzstichtag des relevanten Bezugsjahres aufgenommen worden sind, dividiert durch die mit 12,5 multiplizierte Summe aus den Eigenkapitalanforderungen für Adressrisiken, für das operationelle Risiko und für Marktrisikopositionen gemäß § 2 Absatz 1 der Solvabilitätsverordnung in der zum 31. Dezember 2013 geltenden Fassung.
+
+Für die Berechnung der drei Teilindikatoren wird das Nominalvolumen nach § 36 der Kreditinstituts-Rechnungslegungsverordnung jeweils um die Hälfte des Anteils derjenigen Derivate am Nominalvolumen vermindert, die nach Artikel 6 Absatz 6 Buchstabe b (i) der Delegierten Verordnung (EU) Nr. 2015/63 über eine zentrale Gegenpartei abgewickelt worden sind.
 
 (5) Den in den Absätzen 2 bis 4 definierten zusätzlichen Risikoindikatoren wird für die Berechnung nach Anhang I der Delegierten Verordnung (EU) Nr. 2015/63 jeweils ein positives Vorzeichen zugewiesen. Das Verfahren gemäß Anhang I Schritt 2 der Delegierten Verordnung (EU) Nr. 2015/63 ist für jeden der insgesamt neun in den Absätzen 2 bis 4 definierten Teilindikatoren einzeln anzuwenden. Auf die zusätzlichen Risikoindikatoren nach den Absätzen 2 bis 4 entfällt jeweils ein Drittel des in Artikel 7 Absatz 4 Satz 1 Buchstabe a der Delegierten Verordnung (EU) Nr. 2015/63 genannten relativen Gewichts.
 
@@ -133,6 +166,8 @@ Auf Grund des § 12g des Restrukturierungsfondsgesetzes, der durch Artikel 3 Num
 2. die Höhe der gedeckten Einlagen im Sinne von Artikel 3 Satz 2 Nummer 10 der Delegierten Verordnung (EU) Nr. 2015/63 unter Berücksichtigung von § 1 Absatz 4 und 5;
 
 3. die Höhe der Eigenmittel gemäß § 1 Absatz 4 und 5.
+
+Artikel 14 Absatz 3 und 5 sowie Artikel 17 Absatz 1, 3 und 4 der Delegierten Verordnung (EU) Nr. 2015/63 gelten entsprechend.
 
 (3) Die Abwicklungsbehörde kann den nach § 2 des Restrukturierungsfondsgesetzes beitragspflichtigen Instituten die Vorgaben bezüglich der Übermittlung der Informationen nach der Delegierten Verordnung (EU) Nr. 2015/63 und nach dieser Verordnung auch mittels Veröffentlichung auf ihrer Internetseite mitteilen.
 

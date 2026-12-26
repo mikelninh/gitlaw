@@ -97,6 +97,8 @@ Erholungsurlaub ist in der Regel während der praxisintegrierenden Studienphasen
 
 2. mindestens einer oder einem Angehörigen des höheren oder gehobenen Dienstes als Beisitzerin oder Beisitzer.
 
+In begründeten Fällen kann eine Tarifbeschäftigte oder ein Tarifbeschäftigter je Auswahlkommission als Beisitzerin oder Beisitzer bestellt werden, wenn sie oder er eine mit den Personen nach Satz 1 Nummer 2 vergleichbare Qualifikation vorweist.
+
 (3) Die Dienstbehörde bestellt die Mitglieder der Auswahlkommission und eine ausreichende Zahl von Vertreterinnen oder Vertretern in der Regel für die Dauer von einem Jahr. Wiederbestellung ist zulässig.
 
 (4) Eine Auswahlkommission soll geschlechterparitätisch besetzt sein. Ist eine geschlechterparitätische Besetzung aus gewichtigen Gründen nicht möglich, sind diese Gründe aktenkundig zu machen.
@@ -201,6 +203,8 @@ Das Auswahlverfahren besteht aus einem schriftlichen und einem mündlichen Teil.
 
 2. die Auswahlkommission festgestellt hat, dass sie von der Eignung der Bewerberin oder des Bewerbers überzeugt ist.
 
+Die Gesamtmindestpunktzahl ermittelt sich aus der Summe der Mindestpunktzahlen für das Bestehen des schriftlichen Teils des Auswahlverfahrens multipliziert mit 20 Prozent und der Mindestpunktzahl für das Bestehen des mündlichen Teils des Auswahlverfahrens multipliziert mit 80 Prozent.
+
 (2) Wer nach Absatz 1 in der Rangfolge aufgenommen wird, jedoch einen Platz jenseits der festgelegten Grenze der maximalen Teilnehmerzahl belegt, hat erfolglos am Auswahlverfahren teilgenommen.
 
 ### § 18 — Täuschung
@@ -230,6 +234,22 @@ Das Auswahlverfahren besteht aus einem schriftlichen und einem mündlichen Teil.
 (1) Die Regelstudienzeit beträgt drei Jahre.
 
 (2) Das Studium ist als dualer Studiengang konzipiert und besteht aus Fachstudien am Fachbereich Landwirtschaftliche Sozialversicherung der Hochschule des Bundes und aus praxisintegrierenden Studienphasen.
+
+(3) Das Studium gliedert sich in folgende Studienabschnitte:
+
+|  | Studienabschnitt | Studienart | Dauer |
+| --- | --- | --- | --- |
+|  | 1 | 2 | 3 |
+| 1 | Einführungspraktikum | praxisintegrierende Studienphase | ein Monat |
+| 2 | Grundstudium | Fachstudien | sechs Monate |
+| 3 | Praktikum I | praxisintegrierende Studienphase | sechs Monate |
+| 4 | Hauptstudium I | Fachstudien | drei Monate |
+| 5 | Praktikum II | praxisintegrierende Studienphase | fünf Monate |
+| 6 | Hauptstudium II | Fachstudien | drei Monate |
+| 7 | Praktikum III | praxisintegrierende Studienphase | drei Monate |
+| 8 | Hauptstudium III | Fachstudien | drei Monate |
+| 9 | Hauptstudium IV | Fachstudien | drei Monate |
+| 10 | Praktikum IV | praxisintegrierende Studienphase | drei Monate |
 
 ### § 21 — Studienplan
 
@@ -371,7 +391,51 @@ Das Auswahlverfahren besteht aus einem schriftlichen und einem mündlichen Teil.
 
 ### § 30 — Bewertung
 
+(1) Die Prüfungsleistungen werden mit folgenden Rangpunkten und Noten bewertet:
+
+|  | Note | Rangpunkte | Beschreibung |
+| --- | --- | --- | --- |
+|  | 1 | 2 | 3 |
+| 1 | sehr gut | 15 | Eine Leistung, die den Anforderungen in besonderem Maße entspricht. |
+| 14 |  |  |  |
+| 2 | gut | 13 | Eine Leistung, die den Anforderungen voll entspricht. |
+| 12 |  |  |  |
+| 11 |  |  |  |
+| 3 | befriedigend | 10 | Eine Leistung, die im Allgemeinen den Anforderungen entspricht. |
+| 9 |  |  |  |
+| 8 |  |  |  |
+| 4 | ausreichend | 7 | Eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht. |
+| 6 |  |  |  |
+| 5 |  |  |  |
+| 5 | mangelhaft | 4 | Eine Leistung, die den Anforderungen nicht entspricht, die jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden könnten. |
+| 3 |  |  |  |
+| 2 |  |  |  |
+| 6 | ungenügend | 1 | Eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden könnten. |
+| 0 |  |  |  |
+
 (2) Aus den Rangpunkten werden Durchschnittsrangpunktzahlen errechnet. Sie sind auf zwei Dezimalstellen hinter dem Komma ohne Auf- oder Abrundung zu berechnen. Für die Zuordnung zu einer Note nach der Tabelle in Absatz 1 ist die errechnete Durchschnittsrangpunktzahl aufzurunden, wenn sie mindestens 5 beträgt und der Wert der beiden Dezimalstellen gleich oder größer 50 ist. Im Übrigen bleiben Dezimalstellen bei der Zuordnung zu einer Note unberücksichtigt.
+
+(3) Als Bewertungshilfsgröße können Bewertungspunkte verwendet werden. Die Zuordnung von Bewertungspunkten zu dem numerischen Notenwert wird wie folgt bestimmt:
+
+|  | Bewertungspunkte (Prozentanteile) | Rangpunkte | Note |
+| --- | --- | --- | --- |
+|  | 1 | 2 | 3 |
+| 1 | ab 93,7 | 15 | sehr gut |
+| ab 87,5 | 14 |  |  |
+| 2 | ab 83,4 | 13 | gut |
+| ab 79,2 | 12 |  |  |
+| ab 75,0 | 11 |  |  |
+| 3 | ab 70,9 | 10 | befriedigend |
+| ab 66,7 | 9 |  |  |
+| ab 62,5 | 8 |  |  |
+| 4 | ab 58,4 | 7 | ausreichend |
+| ab 54,2 | 6 |  |  |
+| ab 50,0 | 5 |  |  |
+| 5 | ab 41,7 | 4 | mangelhaft |
+| ab 33,4 | 3 |  |  |
+| ab 25,0 | 2 |  |  |
+| 6 | ab 12,5 | 1 | ungenügend |
+| unter 12,5 | 0 |  |  |
 
 (4) Die Note „ausreichend“ setzt voraus, dass die Anforderungen mindestens zur Hälfte erfüllt sind.
 
@@ -429,7 +493,11 @@ Das Auswahlverfahren besteht aus einem schriftlichen und einem mündlichen Teil.
 
 1. ein wichtiger Grund für die Verhinderung vorliegt und
 
-2. die oder der Studierende a)den Antrag unverzüglich stellt, nachdem ihr oder ihm der Grund für die Verhinderung bekannt ist, undb)den Grund für die Verhinderung unverzüglich nachweist. den Antrag unverzüglich stellt, nachdem ihr oder ihm der Grund für die Verhinderung bekannt ist, und den Grund für die Verhinderung unverzüglich nachweist.
+2. die oder der Studierende
+
+a) den Antrag unverzüglich stellt, nachdem ihr oder ihm der Grund für die Verhinderung bekannt ist, und
+
+b) den Grund für die Verhinderung unverzüglich nachweist.
 
 (2) Eine Erkrankung ist durch Vorlage eines ärztlichen Attestes nachzuweisen. Auf Verlangen des Prüfungsamtes des Fachbereichs Landwirtschaftliche Sozialversicherung ist ein amtsärztliches Attest vorzulegen.
 
@@ -467,7 +535,13 @@ Das Auswahlverfahren besteht aus einem schriftlichen und einem mündlichen Teil.
 
 1. Studienleistungen und Prüfungsleistungen aus anderen Studiengängen staatlicher Hochschulen oder staatlich anerkannter Hochschulen sowie
 
-2. Prüfungsleistungen, die erfolgreich abgelegt worden sind a)an einer öffentlichen Bildungseinrichtung,b)an einer staatlich anerkannten Bildungseinrichtung oderc)vor einem staatlichen Prüfungsausschuss. an einer öffentlichen Bildungseinrichtung, an einer staatlich anerkannten Bildungseinrichtung oder vor einem staatlichen Prüfungsausschuss.
+2. Prüfungsleistungen, die erfolgreich abgelegt worden sind
+
+a) an einer öffentlichen Bildungseinrichtung,
+
+b) an einer staatlich anerkannten Bildungseinrichtung oder
+
+c) vor einem staatlichen Prüfungsausschuss.
 
 (2) In dem Antrag auf Anerkennung von Studien- oder Prüfungsleistungen hat die oder der Studierende die für die Anerkennung erforderlichen Unterlagen vorzulegen.
 
@@ -502,6 +576,8 @@ Das Auswahlverfahren besteht aus einem schriftlichen und einem mündlichen Teil.
 ### § 39 — Praktikumsbewertungen
 
 (1) Die oder der Ausbildungsverantwortliche erstellt für die Praktika I bis IV jeweils eine Praktikumsbewertung über die Leistungen und den Befähigungsstand der oder des Studierenden. Die Ausbilderinnen und Ausbilder für die Teilabschnitte sind ins Benehmen zu setzen. Die Praktikumsbewertung soll insbesondere auf das Ergebnis selbständiger Bearbeitung von berufspraktischen Aufgaben am Arbeitsplatz gestützt werden. Der Entwurf der Bewertung der Teilabschnitte wird durch die Ausbildungsverantwortliche oder den Ausbildungsverantwortlichen oder die Ausbilderin oder den Ausbilder der oder dem Studierenden eröffnet und mit dieser oder diesem erörtert. Die oder der Studierende kann schriftlich oder elektronisch Stellung nehmen.
+
+(2) Für die Bewertung können Teilabschnitte je nach der Bedeutung, die sie für die zu erwerbende Befähigung haben, zusammengefasst werden. Die Praktikumsbewertung wird der oder dem Studierenden schriftlich oder elektronisch mitgeteilt. Studienabschnitt, Art des Nachweises, Rangpunkte und Note sind zu bezeichnen.
 
 (3) Zum Ende des Studiums stellt das Prüfungsamt des Fachbereichs Landwirtschaftliche Sozialversicherung der oder dem Studierenden ein Zeugnis in schriftlicher oder elektronischer Form aus, in dem die Praxisbewertungen mit den Rangpunkten und Noten aufgeführt werden.
 

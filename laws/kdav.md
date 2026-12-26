@@ -34,11 +34,29 @@ Diese Verordnung gilt für diejenigen Erbringer von öffentlich zugänglichen Te
 
 (1) Ein personenbasiertes Ersuchen muss neben den Angaben nach § 2 Absatz 1 in der Regel folgende Angaben enthalten:
 
-1. den Namen, und zwar a)bei natürlichen Personen den Vor- und Nachnamen,b)bei juristischen Personen den Namen,c)bei Kaufleuten die Firma, bei natürlichen Personen den Vor- und Nachnamen, bei juristischen Personen den Namen, bei Kaufleuten die Firma,
+1. den Namen, und zwar
+
+a) bei natürlichen Personen den Vor- und Nachnamen,
+
+b) bei juristischen Personen den Namen,
+
+c) bei Kaufleuten die Firma,
 
 2. die Straße und Hausnummer oder das Postfach und
 
 3. die Postleitzahl und den Ort.
+
+Abweichend von Satz 1 kann auf eine der folgenden Angaben verzichtet werden:
+
+1. bei natürlichen Personen auf den Vornamen,
+
+2. bei natürlichen Personen auf den Nachnamen,
+
+3. auf die Hausnummer,
+
+4. auf die Postleitzahl oder
+
+5. auf den Ort.
 
 (2) Ein personenbasiertes Ersuchen kann folgende Angaben enthalten:
 
@@ -48,6 +66,8 @@ Diese Verordnung gilt für diejenigen Erbringer von öffentlich zugänglichen Te
 
 3. einen Geburtszeitraum von höchstens 20 Jahren.
 
+Liegt das Geburtsdatum vor, so kann neben der Angabe nach Absatz 1 Satz 2 zusätzlich auf die Angabe des Vornamens oder des Nachnamens oder der Straße und der Hausnummer oder des Postfachs verzichtet werden. Liegt die Angabe des Geburtszeitraums von höchstens 20 Jahren vor, so kann neben der Angabe nach Absatz 1 Satz 2 zusätzlich auf die Angabe des Vornamens, des Nachnamens oder der Hausnummer verzichtet werden.
+
 (3) Unbekannte Zeichen in den Angaben zum Personen-, Straßen- oder Ortsnamen nach Absatz 1 können durch die Platzhalter „?” , „[ ]” oder „*” ersetzt werden. Dabei steht
 
 1. „?” für genau ein beliebiges Zeichen,
@@ -55,6 +75,8 @@ Diese Verordnung gilt für diejenigen Erbringer von öffentlich zugänglichen Te
 2. „[ ]” für genau eines der in der Klammer vorgegebenen Zeichen und
 
 3. „*” für beliebig viele Zeichen.
+
+Die Platzhalter dürfen in einer Angabe nicht als einziges Zeichen gesetzt werden. In einem Ersuchen dürfen die Platzhalter „?” oder „*“ jeweils einmal in unterschiedlichen Angaben verwendet werden. Der Platzhalter „[ ]” darf in einer Angabe mehrfach verwendet werden. Der Platzhalter „*” darf nicht am Anfang einer der in Satz 1 genannten Angaben eingesetzt werden.
 
 (4) Eine phonetische Suche kann bei unterschiedlichen Schreibweisen der Angaben zum Personen-, Straßen- oder Ortsnamen nach Absatz 1 verwendet werden. Dabei werden mittels eines sprachwissenschaftlich anerkannten Verfahrens diese Angaben in die Suche und das Suchergebnis mit einbezogen, soweit sie eine phonetische Ähnlichkeit zum gesuchten Begriff aufweisen. Die Bundesnetzagentur legt in der Technischen Richtlinie das sprachwissenschaftliche Verfahren fest, das für die deutsche Sprache am besten geeignet ist. Es ist von allen Verpflichteten gleichermaßen anzuwenden.
 
@@ -76,6 +98,8 @@ Wenn es zur Ermittlung von Rufnummern zu einer bestimmten Anschrift erforderlich
 
 3. den Ort.
 
+Das anschriftenbasierte Ersuchen kann zusätzlich das Datum eines ermittlungsrelevanten Stichtags oder die Angabe des ermittlungsrelevanten Zeitraums enthalten.
+
 ### § 6 — Abfrage der Daten
 
 (1) Die Bundesnetzagentur übernimmt aus dem Ersuchen die Daten ohne die Angaben nach § 2 Absatz 1 und leitet die Daten unverzüglich an die in Betracht kommenden Verpflichteten weiter.
@@ -95,6 +119,8 @@ Wenn es zur Ermittlung von Rufnummern zu einer bestimmten Anschrift erforderlich
 3. bei der Verwendung einer phonetischen Suche oder
 
 4. für ein anschriftenbasiertes Ersuchen,
+
+teilt der Verpflichtete der Bundesnetzagentur als Antwort ausschließlich die Anzahl der gefundenen Datensätze mit.
 
 ### § 8 — Datenübermittlung durch die Bundesnetzagentur
 
@@ -119,6 +145,8 @@ Die Bundesnetzagentur leitet die erhaltenen Antworten als Ergebnis an die ersuch
 2. das anschriftenbasierte Ersuchen und
 
 3. die Höchstgrenze der zu übermittelnden Datensätze.
+
+Hierbei ist die Weiterentwicklung der Kommunikationstechnik zu berücksichtigen.
 
 ### § 11 — Inkrafttreten
 

@@ -15,6 +15,8 @@ Das Bundesministerium für Arbeit und Soziales erlässt
 
 – nach § 40 Absatz 2 Satz 2 des Arbeitsgerichtsgesetzes in der Fassung der Bekanntmachung vom 2. Juli 1979 (BGBl. I S. 853, 1036), der zuletzt durch Artikel 170 der Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist, in Verbindung mit § 1 Absatz 2 des Zuständigkeitsanpassungsgesetzes vom 16. August 2002 (BGBl. I S. 3165) und dem Organisationserlass vom 8. Dezember 2021 (BGBl. I S. 5176) im Einvernehmen mit dem Bundesministerium der Justiz,
 
+die folgende Anordnung:
+
 ### I. — Übertragung von Disziplinarbefugnissen
 
 Der oder dem
@@ -26,6 +28,18 @@ Der oder dem
 3. Präsidentin oder Präsidenten des Bundesamts für Soziale Sicherung,
 
 4. Präsidentin und Professorin oder Präsidenten und Professor der Bundesanstalt für Arbeitsschutz und Arbeitsmedizin
+
+werden für die ihr oder ihm nachgeordneten Beamtinnen und Beamten folgende Befugnisse übertragen:
+
+a) die Befugnis, nach § 34 Absatz 2 Nummer 1 des Bundesdisziplinargesetzes die Kürzung der Dienstbezüge bis zum Höchstmaß festzusetzen,
+
+b) die Befugnis, nach § 34 Absatz 4 des Bundesdisziplinargesetzes gegenüber Beamtinnen und Beamten der Besoldungsgruppen bis A 15 der Bundesbesoldungsordnung A (Anlage I des Bundesbesoldungsgesetzes) die Zurückstufung oder die Entfernung aus dem Beamtenverhältnis auszusprechen,
+
+c) die Befugnis, nach § 84 Satz 1 des Bundesdisziplinargesetzes gegenüber Ruhestandsbeamtinnen und Ruhestandsbeamten die Disziplinarbefugnisse auszuüben,
+
+d) die Zuständigkeit, nach § 42 Absatz 1 Satz 1 des Bundesdisziplinargesetzes den Widerspruchsbescheid für die von ihr oder ihm erlassenen Verwaltungsakte zu erlassen,
+
+e) die Befugnis nach § 127 Absatz 1 Satz 1 des Bundesbeamtengesetzes zur Vertretung des Dienstherrn bei Klagen in disziplinarrechtlichen Angelegenheiten, soweit sich diese gegen die von ihr oder ihm erlassenen Verwaltungsakte richten.
 
 ### II. — Unterrichtung
 

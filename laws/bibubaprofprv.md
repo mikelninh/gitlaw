@@ -2,7 +2,8 @@
 
 **Abkürzung:** BibuBAProFPrV
 **Ausfertigungsdatum:** 2020-12-18
-**Stand:** Ersetzt V 806-22-6-53 v. 26.10.2015 I 1819 (BibuchhFPrV)
+**Stand:** Geändert durch Art. 1 V v. 4.11.2026 I Nr. 332
+**Hinweis:** Ersetzt V 806-22-6-53 v. 26.10.2015 I 1819 (BibuchhFPrV)
 
 ---
 
@@ -60,9 +61,17 @@ Diese Verordnung regelt
 
 1. eine erfolgreich abgelegte Abschlussprüfung in einem anerkannten kaufmännischen oder verwaltenden Ausbildungsberuf mit einer Berufsausbildungsdauer von drei Jahren,
 
-2. einen der folgenden Abschlüsse: a)einen anerkannten Fortbildungsabschluss nach einer Regelung auf Grund des Berufsbildungsgesetzes als Fachwirt oder Fachwirtin oder als Fachkaufmann oder Fachkauffrau,b)einen Abschluss als Staatlich geprüfter Betriebswirt oder als Staatlich geprüfte Betriebswirtin oderc)einen wirtschaftswissenschaftlichen Diplom- oder Bachelorabschluss einer staatlichen oder staatlich anerkannten Hochschule oder einer Berufsakademie oder eines akkreditierten betriebswirtschaftlichen Ausbildungsganges einer Berufsakademie und eine darauf folgende, mindestens einjährige Berufspraxis oder einen anerkannten Fortbildungsabschluss nach einer Regelung auf Grund des Berufsbildungsgesetzes als Fachwirt oder Fachwirtin oder als Fachkaufmann oder Fachkauffrau, einen Abschluss als Staatlich geprüfter Betriebswirt oder als Staatlich geprüfte Betriebswirtin oder einen wirtschaftswissenschaftlichen Diplom- oder Bachelorabschluss einer staatlichen oder staatlich anerkannten Hochschule oder einer Berufsakademie oder eines akkreditierten betriebswirtschaftlichen Ausbildungsganges einer Berufsakademie und eine darauf folgende, mindestens einjährige Berufspraxis oder
+2. einen der folgenden Abschlüsse:
+
+a) einen anerkannten Fortbildungsabschluss nach einer Regelung auf Grund des Berufsbildungsgesetzes als Fachwirt oder Fachwirtin oder als Fachkaufmann oder Fachkauffrau,
+
+b) einen Abschluss als Staatlich geprüfter Betriebswirt oder als Staatlich geprüfte Betriebswirtin oder
+
+c) einen wirtschaftswissenschaftlichen Diplom- oder Bachelorabschluss einer staatlichen oder staatlich anerkannten Hochschule oder einer Berufsakademie oder eines akkreditierten betriebswirtschaftlichen Ausbildungsganges einer Berufsakademie und eine darauf folgende, mindestens einjährige Berufspraxis oder
 
 3. eine mindestens fünfjährige Berufspraxis.
+
+Die Berufspraxis nach Absatz 1 Satz 1 Nummer 2 Buchstabe c und Nummer 3 muss inhaltlich wesentliche Bezüge zu den in § 2 Absatz 3 genannten Aufgaben haben und dabei überwiegend im betrieblichen Finanz- und Rechnungswesen erworben worden sein.
 
 (2) Abweichend von Absatz 1 ist zur Prüfung auch zuzulassen, wer durch Vorlage von Zeugnissen oder auf andere Weise glaubhaft macht, Fertigkeiten, Kenntnisse und Fähigkeiten erworben zu haben, die der beruflichen Handlungsfähigkeit vergleichbar sind und die Zulassung zur Prüfung rechtfertigen.
 
@@ -94,7 +103,15 @@ Diese Verordnung regelt
 
 (3) Die Bearbeitungszeit beträgt für jede Aufgabenstellung 240 Minuten.
 
-(4) Die drei Aufgabenstellungen müssen aus der Beschreibung der betrieblichen Situation abgeleitet und aufeinander abgestimmt sein sowie der zu prüfenden Person eigenständige Lösungen ohne Antwortvorgaben ermöglichen. Die Aufgabenstellungen sind so zu gestalten, dass jeweils ein anderer Handlungsbereich nach § 4 Absatz 2 Nummer 1, 2 und 3 einen Schwerpunkt bildet und die übrigen Handlungsbereiche nach § 4 Absatz 2 insgesamt mindestens einmal in den drei Aufgabenstellungen situationsbezogen thematisiert werden.
+(4) Die drei Aufgabenstellungen müssen aus der Beschreibung der betrieblichen Situation abgeleitet und aufeinander abgestimmt sein sowie der zu prüfenden Person eigenständige Lösungen ohne Antwortvorgaben ermöglichen. In jeder Aufgabenstellung bildet ein Handlungsbereich nach § 4 Absatz 2 den Schwerpunkt, und zwar:
+
+1. in der ersten Aufgabenstellung der Handlungsbereich nach § 4 Absatz 2 Nummer 1 „Geschäftsvorfälle erfassen und nach Rechnungslegungsvorschriften zu Abschlüssen führen”,
+
+2. in der zweiten Aufgabenstellung der Handlungsbereich nach § 4 Absatz 2 Nummer 2 „Jahresabschlüsse aufbereiten und auswerten” und
+
+3. in der dritten Aufgabenstellung der Handlungsbereich nach § 4 Absatz 2 Nummer 3 „betriebliche Sachverhalte steuerlich darstellen”.
+
+Jeder der übrigen Handlungsbereiche nach § 4 Absatz 2 Nummer 4 bis 7 muss mindestens einmal in die drei Aufgabenstellungen eingebunden werden.
 
 ### § 6 — Mündliche Prüfung
 
@@ -232,6 +249,12 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 2. das Fachgespräch nach § 6 Absatz 6.
 
+Aus den beiden Bewertungen wird als Bewertung der mündlichen Prüfung das gewichtete arithmetische Mittel berechnet. Dabei werden gewichtet:
+
+1. die Bewertung der Präsentation mit einem Drittel und
+
+2. die Bewertung des Fachgesprächs mit zwei Dritteln.
+
 ### § 10 — Bestehen der Prüfung, Gesamtnote
 
 (1) Die Prüfung ist bestanden, wenn in jeder der drei Aufgabenstellungen der schriftlichen Prüfung und in der nicht gerundeten Bewertung der mündlichen Prüfung jeweils mindestens 50 Punkte erreicht worden sind.
@@ -262,11 +285,11 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 (2) Die zu prüfende Person hat die Wiederholungsprüfung bei der zuständigen Stelle zu beantragen.
 
-(3) Wer die Wiederholung der mündlichen Prüfung innerhalb von zwei Jahren, gerechnet vom Tag der nicht bestandenen Prüfung an, beantragt, ist von der schriftlichen Prüfung zu befreien, wenn die in der vorangegangenen schriftlichen Prüfung erbrachte Leistung mit mindestens „ausreichend“ bewertet worden ist.
+(3) Wer die Wiederholung der schriftlichen Prüfung innerhalb von einem Jahr, gerechnet vom Tag der Bekanntgabe des Bescheids über das Nichtbestehen der schriftlichen Prüfung an, beantragt, ist von denjenigen Aufgabenstellungen nach § 5 Absatz 2 zu befreien, die in der vorangegangenen Prüfung mit mindestens „ausreichend“ bewertet worden sind. Voraussetzung ist, dass von den drei Aufgabenstellungen nach § 5 Absatz 2 zwei Aufgabenstellungen mit mindestens 50 Punkten und eine Aufgabenstellung mit mindestens 30 Punkten bewertet worden ist. Ist die Voraussetzung nach Satz 2 nicht erfüllt, so sind alle Aufgabenstellungen zu wiederholen.
 
-(4) Auf Antrag kann im Fall der Wiederholung einer nicht bestandenen Prüfung auch eine bereits bestandene Prüfung wiederholt werden. In diesem Fall gilt nur das Ergebnis der letzten Prüfung.
+(4) Wer die Wiederholung der mündlichen Prüfung innerhalb von zwei Jahren, gerechnet vom Tag der nicht bestandenen Prüfung an, beantragt, ist von der schriftlichen Prüfung zu befreien, wenn die in der vorangegangenen schriftlichen Prüfung erbrachte Leistung mit mindestens „ausreichend“ bewertet worden ist.
 
-> (+++ § 12 Abs. 3: Zur Nichtanwendung vgl. § 15 Abs. 1 Satz 3 +++)
+(5) Auf Antrag kann im Fall der Wiederholung einer nicht bestandenen Prüfung auch eine bereits bestandene Prüfung wiederholt werden. In diesem Fall gilt nur das Ergebnis der letzten Prüfung.
 
 ### § 13 — Ausbildereignung
 
@@ -298,6 +321,34 @@ Wer die Prüfung nach dieser Verordnung bestanden hat, ist vom schriftlichen Tei
 
 3. außensteuerliche Sachverhalte sowie Sachverhalte der internationalen Finanzierung und des internationalen Zahlungsverkehrs zu bearbeiten.
 
+In diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
+
+1. Bilanzen erstellen,
+
+2. unterschiedliche Verfahren zur Ermittlung des Gesamtergebnisses anwenden,
+
+3. Ergebnis je Aktie ermitteln,
+
+4. Eigenkapitalveränderungsrechnung aufstellen,
+
+5. Kapitalflussrechnung erstellen,
+
+6. Anhang erstellen,
+
+7. Lagebericht erstellen,
+
+8. Segmente auswählen und den Segmentbericht erstellen,
+
+9. im Rahmen der Konzernrechnungslegung notwendige Konsolidierungen durchführen und einen Konzernabschluss erstellen,
+
+10. internationale Abschlüsse im Hinblick auf die Vermögens-, Finanz- und Ertragslage des Unternehmens analysieren und interpretieren sowie Zwischenberichterstattung durchführen,
+
+11. Finanzierungsmöglichkeiten der Unternehmen im Außenhandel ermitteln und Finanzierungsarten auf internationalen Märkten auswählen und anwenden,
+
+12. Methoden zur Vermeidung einer Doppelbesteuerung im Ertragsteuerrecht unter Beachtung des Außensteuerrechts darstellen,
+
+13. umsatzsteuerliche Vorschriften bei grenzüberschreitendem Waren- und Dienstleistungsverkehr beachten.
+
 (7) Jede Prüfungsleistung ist mit Punkten nach Maßgabe der Anlage 1 zu bewerten; die Prüfung ist bestanden, wenn in jeder Prüfungsleistung jeweils mindestens 50 Punkte erreicht worden sind.
 
 (8) Die Prüfung kann zweimal wiederholt werden. Die zu prüfende Person hat die Wiederholungsprüfung bei der zuständigen Stelle zu beantragen.
@@ -308,15 +359,79 @@ Wer die Prüfung nach dieser Verordnung bestanden hat, ist vom schriftlichen Tei
 
 ### § 15 — Übergangsvorschriften
 
-(1) Nach der Bilanzbuchhalterprüfungsverordnung vom 26. Oktober 2015 (BGBl. I S. 1819), die durch Artikel 76 der Verordnung vom 9. Dezember 2019 (BGBl. I S. 2153) geändert worden ist, begonnene Prüfungsverfahren sind nach den Vorschriften der vorstehend bezeichneten Verordnung zu Ende zu führen. Die zuständige Stelle hat auf Antrag der zu prüfenden Person eine erforderliche Wiederholungsprüfung nach dieser Verordnung durchzuführen. § 12 Absatz 3 findet in diesem Fall Anwendung, wenn in jeder der drei Aufgabenstellungen der schriftlichen Prüfung mindestens 50 Punkte erreicht worden sind.
+(1) Nach der Bilanzbuchhalterprüfungsverordnung vom 26. Oktober 2015 (BGBl. I S. 1819), die durch Artikel 76 der Verordnung vom 9. Dezember 2019 (BGBl. I S. 2153) geändert worden ist, begonnene Prüfungsverfahren sind nach den Vorschriften der vorstehend bezeichneten Verordnung zu Ende zu führen. Die zuständige Stelle hat auf Antrag der zu prüfenden Person eine erforderliche Wiederholungsprüfung nach dieser Verordnung durchzuführen. § 12 Absatz 4 findet in diesem Fall Anwendung, wenn in jeder der drei Aufgabenstellungen der schriftlichen Prüfung mindestens 50 Punkte erreicht worden sind.
+
+(2) Bei einer Anmeldung zur Prüfung ab dem 1. Januar 2020 hat die zuständige Stelle auf Antrag der zu prüfenden Person die Prüfung nach dieser Verordnung durchzuführen. Nach der in Absatz 1 Satz 1 bezeichneten Bilanzbuchhalterprüfungsverordnung erfolgreich abgelegte Prüfungsbestandteile sind auf die nach dieser Verordnung erforderlichen Prüfungsbestandteile anzurechnen. Die schriftliche Prüfung wird dabei nur angerechnet, wenn in jeder der drei Aufgabenstellungen der schriftlichen Prüfung mindestens 50 Punkte erreicht worden sind.
+
+(3) § 12 Absatz 3 in der ab dem 10. November 2026 geltenden Fassung ist auch anzuwenden, wenn die schriftliche Prüfung vor diesem Tag nicht bestanden worden ist.
 
 ### § 16 — Inkrafttreten, Außerkrafttreten
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt die Bilanzbuchhalterprüfungsverordnung vom 26. Oktober 2015 (BGBl. I S. 1819), die durch Artikel 76 der Verordnung vom 9. Dezember 2019 (BGBl. I S. 2153) geändert worden ist, außer Kraft.
 
-### Anlage 1 — (zu den §§ 9, 10 und 14)
+### Anlage 1 — (zu den §§ 9, 10 und 14) Bewertungsmaßstab und -schlüssel
 
-### Anlage 2 — (zu den §§ 11 und 14)
+(Fundstelle: BGBl. I 2020, 3076 - 3077)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
+
+### Anlage 2 — (zu den §§ 11 und 14) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2020, 3078)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -329,6 +444,8 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt 
 5. Bezeichnung und Fundstelle dieser Fortbildungsordnung nach den Angaben im Bundesgesetzblatt unter Berücksichtigung erfolgter Änderungen dieser Verordnung,
 
 6. Datum der Ausstellung des Zeugnisses samt Faksimile oder Unterschrift einer zeichnungsberechtigten Person der zuständigen Stelle.
+
+Teil B – Zeugnis mit Prüfungsergebnissen:
 
 Alle Angaben des Teils A sowie zusätzlich:
 

@@ -22,45 +22,91 @@ Auf Grund des § 23 Absatz 1 in Verbindung mit § 48b sowie des § 59 des Bundes
 
 1. Feuerungsanlagen, die nach dem Stand der Technik ohne eine Einrichtung zur Ableitung der Abgase betrieben werden können, insbesondere Infrarotheizstrahler,
 
-2. Feuerungsanlagen, die dazu bestimmt sind, a)Güter durch unmittelbare Berührung mit heißen Abgasen zu trocknen,b)Speisen durch unmittelbare Berührung mit heißen Abgasen zu backen oder in ähnlicher Weise zuzubereiten,c)Alkohol in Kleinbrennereien mit einer jährlichen Erzeugung von nicht mehr als 10 Hektoliter Alkohol und einer jährlichen Betriebszeit von nicht mehr als 20 Tagen herzustellen oderd)Warmwasser in Badeöfen zu erzeugen, Güter durch unmittelbare Berührung mit heißen Abgasen zu trocknen, Speisen durch unmittelbare Berührung mit heißen Abgasen zu backen oder in ähnlicher Weise zuzubereiten, Alkohol in Kleinbrennereien mit einer jährlichen Erzeugung von nicht mehr als 10 Hektoliter Alkohol und einer jährlichen Betriebszeit von nicht mehr als 20 Tagen herzustellen oder Warmwasser in Badeöfen zu erzeugen,
+2. Feuerungsanlagen, die dazu bestimmt sind,
+
+a) Güter durch unmittelbare Berührung mit heißen Abgasen zu trocknen,
+
+b) Speisen durch unmittelbare Berührung mit heißen Abgasen zu backen oder in ähnlicher Weise zuzubereiten,
+
+c) Alkohol in Kleinbrennereien mit einer jährlichen Erzeugung von nicht mehr als 10 Hektoliter Alkohol und einer jährlichen Betriebszeit von nicht mehr als 20 Tagen herzustellen oder
+
+d) Warmwasser in Badeöfen zu erzeugen,
 
 3. Feuerungsanlagen, von denen nach den Umständen zu erwarten ist, dass sie nicht länger als während der drei Monate, die auf die Inbetriebnahme folgen, an demselben Ort betrieben werden.
+
+Die §§ 14 und 19 bleiben in den Fällen von Satz 1 Nummer 2 Buchstabe b auf ab dem 20. Juni 2019 errichtete oder wesentlich geänderte stationäre Feuerungsanlagen zum Grillen oder Backen von Speisen zu gewerblichen Zwecken, die feste Brennstoffe nach § 3 Absatz 1 einsetzen, anwendbar.
 
 ### § 2 — Begriffsbestimmungen
 
 In dieser Verordnung gelten die folgenden Begriffsbestimmungen:
 
-1. Abgasverlust: die Differenz zwischen dem Wärmeinhalt des Abgases und dem Wärmeinhalt der Verbrennungsluft bezogen auf den Heizwert des Brennstoffes;
+1. Abgasverlust:
 
-2. Brennwertgerät: Wärmeerzeuger, bei dem die Verdampfungswärme des im Abgas enthaltenen Wasserdampfes konstruktionsbedingt durch Kondensation nutzbar gemacht wird;
+die Differenz zwischen dem Wärmeinhalt des Abgases und dem Wärmeinhalt der Verbrennungsluft bezogen auf den Heizwert des Brennstoffes;
 
-3. Einzelraumfeuerungsanlage: Feuerungsanlage, die vorrangig zur Beheizung des Aufstellraumes verwendet wird, sowie Herde mit oder ohne indirekt beheizte Backvorrichtung;
+2. Brennwertgerät:
 
-4. Emissionen: die von einer Feuerungsanlage ausgehenden Luftverunreinigungen; Konzentrationsangaben beziehen sich auf das Abgasvolumen im Normzustand (273 Kelvin, 1 013 Hektopascal) nach Abzug des Feuchtegehaltes an Wasserdampf;
+Wärmeerzeuger, bei dem die Verdampfungswärme des im Abgas enthaltenen Wasserdampfes konstruktionsbedingt durch Kondensation nutzbar gemacht wird;
 
-5. Feuerungsanlage: eine Anlage, bei der durch Verfeuerung von Brennstoffen Wärme erzeugt wird; zur Feuerungsanlage gehören Feuerstätte und, soweit vorhanden, Einrichtungen zur Verbrennungsluftzuführung, Verbindungsstück und Abgaseinrichtung;
+3. Einzelraumfeuerungsanlage:
 
-6. Feuerungswärmeleistung: der auf den unteren Heizwert bezogene Wärmeinhalt des Brennstoffs, der einer Feuerungsanlage im Dauerbetrieb je Zeiteinheit zugeführt werden kann;
+Feuerungsanlage, die vorrangig zur Beheizung des Aufstellraumes verwendet wird, sowie Herde mit oder ohne indirekt beheizte Backvorrichtung;
 
-7. Holzschutzmittel: bei der Be- und Verarbeitung des Holzes eingesetzte Stoffe mit biozider Wirkung gegen holzzerstörende Insekten oder Pilze sowie holzverfärbende Pilze; ferner Stoffe zur Herabsetzung der Entflammbarkeit von Holz;
+4. Emissionen:
 
-8. Kern des Abgasstromes: der Teil des Abgasstromes, der im Querschnitt des Abgaskanals im Bereich der Messöffnung die höchste Temperatur aufweist;
+die von einer Feuerungsanlage ausgehenden Luftverunreinigungen; Konzentrationsangaben beziehen sich auf das Abgasvolumen im Normzustand (273 Kelvin, 1 013 Hektopascal) nach Abzug des Feuchtegehaltes an Wasserdampf;
 
-9. naturbelassenes Holz: Holz, das ausschließlich mechanischer Bearbeitung ausgesetzt war und bei seiner Verwendung nicht mehr als nur unerheblich mit Schadstoffen kontaminiert wurde;
+5. Feuerungsanlage:
 
-10. Nennwärmeleistung: die höchste von der Feuerungsanlage im Dauerbetrieb nutzbar abgegebene Wärmemenge je Zeiteinheit; ist die Feuerungsanlage für einen Nennwärmeleistungsbereich eingerichtet, so ist die Nennwärmeleistung die in den Grenzen des Nennwärmeleistungsbereichs fest eingestellte und auf einem Zusatzschild angegebene höchste nutzbare Wärmeleistung; ohne Zusatzschild gilt als Nennwärmeleistung der höchste Wert des Nennwärmeleistungsbereichs;
+eine Anlage, bei der durch Verfeuerung von Brennstoffen Wärme erzeugt wird; zur Feuerungsanlage gehören Feuerstätte und, soweit vorhanden, Einrichtungen zur Verbrennungsluftzuführung, Verbindungsstück und Abgaseinrichtung;
 
-11. Nutzungsgrad: das Verhältnis der von einer Feuerungsanlage nutzbar abgegebenen Wärmemenge zu dem der Feuerungsanlage mit dem Brennstoff zugeführten Wärmeinhalt bezogen auf eine Heizperiode mit festgelegter Wärmebedarfs-Häufigkeitsverteilung nach Anlage 3 Nummer 1;
+6. Feuerungswärmeleistung:
 
-12. offener Kamin: Feuerstätte für feste Brennstoffe, die bestimmungsgemäß offen betrieben werden kann, soweit die Feuerstätte nicht ausschließlich für die Zubereitung von Speisen bestimmt ist;
+der auf den unteren Heizwert bezogene Wärmeinhalt des Brennstoffs, der einer Feuerungsanlage im Dauerbetrieb je Zeiteinheit zugeführt werden kann;
 
-13. Grundofen: Einzelraumfeuerungsanlage als Wärmespeicherofen aus mineralischen Speichermaterialien, die an Ort und Stelle handwerklich gesetzt werden;
+7. Holzschutzmittel:
 
-14. Ölderivate: schwerflüchtige organische Substanzen, die sich bei der Bestimmung der Rußzahl auf dem Filterpapier niederschlagen;
+bei der Be- und Verarbeitung des Holzes eingesetzte Stoffe mit biozider Wirkung gegen holzzerstörende Insekten oder Pilze sowie holzverfärbende Pilze; ferner Stoffe zur Herabsetzung der Entflammbarkeit von Holz;
 
-15. Rußzahl: die Kennzahl für die Schwärzung, die die im Abgas enthaltenen staubförmigen Emissionen bei der Rußzahlbestimmung nach DIN 51402 Teil 1, Ausgabe Oktober 1986, hervorrufen; Maßstab für die Schwärzung ist das optische Reflexionsvermögen; einer Erhöhung der Rußzahl um 1 entspricht eine Abnahme des Reflexionsvermögens um 10 Prozent;
+8. Kern des Abgasstromes:
 
-16. wesentliche Änderung: eine Änderung an einer Feuerungsanlage, die die Art oder Menge der Emissionen erheblich verändern kann; eine wesentliche Änderung liegt regelmäßig vor bei a)Umstellung einer Feuerungsanlage auf einen anderen Brennstoff, es sei denn, die Feuerungsanlage ist bereits für wechselweisen Brennstoffeinsatz eingerichtet,b)Austausch eines Kessels; Umstellung einer Feuerungsanlage auf einen anderen Brennstoff, es sei denn, die Feuerungsanlage ist bereits für wechselweisen Brennstoffeinsatz eingerichtet, Austausch eines Kessels;
+der Teil des Abgasstromes, der im Querschnitt des Abgaskanals im Bereich der Messöffnung die höchste Temperatur aufweist;
+
+9. naturbelassenes Holz:
+
+Holz, das ausschließlich mechanischer Bearbeitung ausgesetzt war und bei seiner Verwendung nicht mehr als nur unerheblich mit Schadstoffen kontaminiert wurde;
+
+10. Nennwärmeleistung:
+
+die höchste von der Feuerungsanlage im Dauerbetrieb nutzbar abgegebene Wärmemenge je Zeiteinheit; ist die Feuerungsanlage für einen Nennwärmeleistungsbereich eingerichtet, so ist die Nennwärmeleistung die in den Grenzen des Nennwärmeleistungsbereichs fest eingestellte und auf einem Zusatzschild angegebene höchste nutzbare Wärmeleistung; ohne Zusatzschild gilt als Nennwärmeleistung der höchste Wert des Nennwärmeleistungsbereichs;
+
+11. Nutzungsgrad:
+
+das Verhältnis der von einer Feuerungsanlage nutzbar abgegebenen Wärmemenge zu dem der Feuerungsanlage mit dem Brennstoff zugeführten Wärmeinhalt bezogen auf eine Heizperiode mit festgelegter Wärmebedarfs-Häufigkeitsverteilung nach Anlage 3 Nummer 1;
+
+12. offener Kamin:
+
+Feuerstätte für feste Brennstoffe, die bestimmungsgemäß offen betrieben werden kann, soweit die Feuerstätte nicht ausschließlich für die Zubereitung von Speisen bestimmt ist;
+
+13. Grundofen:
+
+Einzelraumfeuerungsanlage als Wärmespeicherofen aus mineralischen Speichermaterialien, die an Ort und Stelle handwerklich gesetzt werden;
+
+14. Ölderivate:
+
+schwerflüchtige organische Substanzen, die sich bei der Bestimmung der Rußzahl auf dem Filterpapier niederschlagen;
+
+15. Rußzahl:
+
+die Kennzahl für die Schwärzung, die die im Abgas enthaltenen staubförmigen Emissionen bei der Rußzahlbestimmung nach DIN 51402 Teil 1, Ausgabe Oktober 1986, hervorrufen; Maßstab für die Schwärzung ist das optische Reflexionsvermögen; einer Erhöhung der Rußzahl um 1 entspricht eine Abnahme des Reflexionsvermögens um 10 Prozent;
+
+16. wesentliche Änderung:
+
+eine Änderung an einer Feuerungsanlage, die die Art oder Menge der Emissionen erheblich verändern kann; eine wesentliche Änderung liegt regelmäßig vor bei
+
+a) Umstellung einer Feuerungsanlage auf einen anderen Brennstoff, es sei denn, die Feuerungsanlage ist bereits für wechselweisen Brennstoffeinsatz eingerichtet,
+
+b) Austausch eines Kessels;
 
 17. bestehende Feuerungsanlagen: Feuerungsanlagen, die vor dem 22. März 2010 errichtet worden sind.
 
@@ -140,6 +186,27 @@ In dieser Verordnung gelten die folgenden Begriffsbestimmungen:
 
 ### § 5 — Feuerungsanlagen mit einer Nennwärmeleistung von 4 Kilowatt oder mehr
 
+(1) Feuerungsanlagen für feste Brennstoffe mit einer Nennwärmeleistung von 4 Kilowatt oder mehr, ausgenommen Einzelraumfeuerungsanlagen, sind so zu errichten und zu betreiben, dass die nach Anlage 2 ermittelten Massenkonzentrationen die folgenden Emissionsgrenzwerte für Staub und Kohlenstoffmonoxid (CO) nicht überschreiten:
+
+|  | Brennstoff nach § 3 Absatz 1 | Nennwärme- leistung (Kilowatt) | Staub (g/m³) | CO (g/m³) |
+| --- | --- | --- | --- | --- |
+| Stufe 1: Anlagen, die ab dem 22. März 2010 errichtet werden | Nummer 1 bis 3a | ≥ 4 ≤ 500 | 0,09 | 1,0 |
+| >500 | 0,09 | 0,5 |  |  |
+| Nummer 4 bis 5 | ≥4 ≤ 500 | 0,10 | 1,0 |  |
+| > 500 | 0,10 | 0,5 |  |  |
+| Nummer 5a | ≥ 4 ≤ 500 | 0,06 | 0,8 |  |
+| > 500 | 0,06 | 0,5 |  |  |
+| Nummer 6 bis 7 | ≥ 30 ≤ 100 | 0,10 | 0,8 |  |
+| > 100 ≤ 500 | 0,10 | 0,5 |  |  |
+| > 500 | 0,10 | 0,3 |  |  |
+| Nummer 8 und 13 | ≥ 4 < 100 | 0,10 | 1,0 |  |
+| Stufe 2: Anlagen, die nach dem 31.12.2014 errichtet werden | Nummer 1 bis 5a | ≥4 | 0,02 | 0,4 |
+| Nummer 6 bis 7 | ≥ 30 ≤ 500 | 0,02 | 0,4 |  |
+| > 500 | 0,02 | 0,3 |  |  |
+| Nummer 8 und 13 | ≥ 4 < 100 | 0,02 | 0,4 |  |
+
+. Abweichend von Satz 1 gelten bei Feuerungsanlagen, in denen ausschließlich Brennstoffe nach § 3 Absatz 1 Nummer 4 in Form von Scheitholz eingesetzt werden, die Grenzwerte der Stufe 2 erst für Anlagen, die nach dem 31. Dezember 2016 errichtet werden.
+
 (2) Die in § 3 Absatz 1 Nummer 6 oder Nummer 7 genannten Brennstoffe dürfen nur in Feuerungsanlagen mit einer Nennwärmeleistung von 30 Kilowatt oder mehr und nur in Betrieben der Holzbearbeitung oder Holzverarbeitung eingesetzt werden.
 
 (3) Die in § 3 Absatz 1 Nummer 8 und 13 genannten Brennstoffe dürfen nur in automatisch beschickten Feuerungsanlagen eingesetzt werden, die nach Angaben des Herstellers für diese Brennstoffe geeignet sind und die im Rahmen der Typprüfung nach § 4 Absatz 7 mit den jeweiligen Brennstoffen geprüft wurden. Die in § 3 Absatz 1 Nummer 8 genannten Brennstoffe, ausgenommen Stroh und ähnliche pflanzliche Stoffe, dürfen nur in Betrieben der Land- und Forstwirtschaft, des Gartenbaus und in Betrieben des agrargewerblichen Sektors, die Umgang mit Getreide haben, insbesondere Mühlen und Agrarhandel, eingesetzt werden.
@@ -158,9 +225,25 @@ In dieser Verordnung gelten die folgenden Begriffsbestimmungen:
 
 (1) Öl- und Gasfeuerungsanlagen zur Beheizung von Gebäuden oder Räumen mit Wasser als Wärmeträger und einer Feuerungswärmeleistung unter 1 Megawatt, die ab dem 22. März 2010 errichtet werden, dürfen nur betrieben werden, wenn für die eingesetzten Kessel-Brenner-Einheiten, Kessel und Brenner durch eine Bescheinigung des Herstellers belegt wird, dass der unter Prüfbedingungen nach dem Verfahren der Anlage 3 Nummer 2 ermittelte Gehalt des Abgases an Stickstoffoxiden, angegeben als Stickstoffdioxid, in Abhängigkeit von der Nennwärmeleistung die folgenden Werte nicht überschreitet:
 
-1. bei Einsatz von Heizöl EL im Sinne des § 3 Absatz 1 Nummer 9: Nennwärmeleistung (kW)Emissionen in mg/kWh≤ 120110> 120 ≤ 400120> 400185
+1. bei Einsatz von Heizöl EL im Sinne des § 3 Absatz 1 Nummer 9:
 
-2. bei Einsatz von Gasen der öffentlichen Gasversorgung: Nennwärmeleistung (kW)Emissionen in mg/kWh≤ 12060>120 ≤ 40080> 400120.
+| Nennwärmeleistung (kW) | Emissionen in mg/kWh |
+| --- | --- |
+| ≤ 120 | 110 |
+| > 120 ≤ 400 | 120 |
+| > 400 | 185 |
+
+2. bei Einsatz von Gasen der öffentlichen Gasversorgung:
+
+| Nennwärmeleistung (kW) | Emissionen in mg/kWh |
+| --- | --- |
+| ≤ 120 | 60 |
+| >120 ≤ 400 | 80 |
+| > 400 | 120 |
+
+.
+
+Die Möglichkeiten, die Emissionen an Stickstoffoxid durch feuerungstechnische Maßnahmen nach dem Stand der Technik weiter zu vermindern, sind auszuschöpfen.
 
 (2) In Öl- und Gasfeuerungsanlagen zur Beheizung von Gebäuden oder Räumen mit Wasser als Wärmeträger, die ab dem 22. März 2010 errichtet oder durch Austausch des Kessels wesentlich geändert werden, dürfen Heizkessel mit einer Nennwärmeleistung von mehr als 400 Kilowatt nur eingesetzt werden, soweit durch eine Bescheinigung des Herstellers belegt werden kann, dass ihr unter Prüfbedingungen nach dem Verfahren der Anlage 3 Nummer 1 ermittelter Nutzungsgrad von 94 Prozent nicht unterschritten wird.
 
@@ -180,6 +263,8 @@ In dieser Verordnung gelten die folgenden Begriffsbestimmungen:
 
 4. die Kohlenstoffmonoxidemissionen einen Wert von 1 300 Milligramm je Kilowattstunde nicht überschreiten.
 
+Bei Anlagen mit einer Nennwärmeleistung von 11 Kilowatt oder weniger, die vor dem 1. November 1996 errichtet worden sind, darf abweichend von Satz 1 Nummer 1 die Rußzahl 3 nicht überschritten werden.
+
 ### § 8 — Ölfeuerungsanlagen mit Zerstäubungsbrenner
 
 Ölfeuerungsanlagen mit Zerstäubungsbrenner sind so zu errichten und zu betreiben, dass
@@ -192,6 +277,8 @@ In dieser Verordnung gelten die folgenden Begriffsbestimmungen:
 
 4. die Kohlenstoffmonoxidemissionen einen Wert von 1 300 Milligramm je Kilowattstunde nicht überschreiten.
 
+Bei Anlagen, die bis zum 1. Oktober 1988, in dem in Artikel 3 des Einigungsvertrages genannten Gebiet bis zum 3. Oktober 1990, errichtet worden sind, darf abweichend von Satz 1 Nummer 1 die Rußzahl 2 nicht überschritten werden, es sei denn, die Anlagen sind nach diesen Zeitpunkten wesentlich geändert worden oder werden wesentlich geändert.
+
 ### § 9 — Gasfeuerungsanlagen
 
 (1) Für Feuerungsanlagen, die regelmäßig mit Gasen der öffentlichen Gasversorgung und während höchstens 300 Stunden im Jahr mit Heizöl EL im Sinne des § 3 Absatz 1 Nummer 9 betrieben werden, gilt während des Betriebs mit Heizöl EL für alle Betriebstemperaturen ein Emissionsgrenzwert für Stickstoffoxide von 250 Milligramm je Kilowattstunde Abgas.
@@ -199,6 +286,16 @@ In dieser Verordnung gelten die folgenden Begriffsbestimmungen:
 (2) Gasfeuerungsanlagen sind so zu errichten und zu betreiben, dass die Grenzwerte für die Abgasverluste nach § 10 Absatz 1 eingehalten werden.
 
 ### § 10 — Begrenzung der Abgasverluste
+
+(1) Bei Öl- und Gasfeuerungsanlagen dürfen die nach dem Verfahren der Anlage 2 Nummer 3.4 für die Feuerstätte ermittelten Abgasverluste die nachfolgend genannten Prozentsätze nicht überschreiten:
+
+| Nennwärmeleistung in Kilowatt | Grenzwerte für die Abgasverluste in Prozent |
+| --- | --- |
+| ≥ 4 ≤ 25 | 11 |
+| > 25 ≤ 50 | 10 |
+| > 50 | 9 |
+
+. Kann bei einer Öl- oder Gasfeuerungsanlage, die mit einem Heizkessel ausgerüstet ist, der die Anforderungen der Richtlinie 92/42/EWG des Rates vom 21. Mai 1992 über die Wirkungsgrade von mit flüssigen oder gasförmigen Brennstoffen beschickten neuen Warmwasserheizkesseln (ABl. L 167 vom 22.6.1992, S. 17, L 195 vom 14.7.1992, S. 32), die zuletzt durch die Richtlinie 2008/28/EG (ABl. L 81 vom 20.3.2008, S. 48) geändert worden ist, an den Wirkungsgrad des Heizkessels erfüllt, der Abgasverlust-Grenzwert nach Satz 1 auf Grund der Bauart des Kessels nicht eingehalten werden, so gilt ein um 1 Prozentpunkt höherer Wert, wenn der Heizkessel in der Konformitätserklärung nach Artikel 7 Absatz 2 der Richtlinie 92/42/EWG als Standardheizkessel nach Artikel 2 der Richtlinie 92/42/EWG ausgewiesen und mit einem CE-Kennzeichen nach Artikel 7 Absatz 1 der Richtlinie 92/42/EWG gekennzeichnet ist.
 
 (2) Öl- und Gasfeuerungsanlagen, bei denen die Grenzwerte für die Abgasverluste nach Absatz 1 auf Grund ihrer bestimmungsgemäßen Funktionen nicht eingehalten werden können, sind so zu errichten und zu betreiben, dass sie dem Stand der Technik des jeweiligen Prozesses oder der jeweiligen Bauart entsprechen.
 
@@ -256,6 +353,8 @@ Der Betreiber einer Feuerungsanlage, für die nach den §§ 14 und 15 Messungen 
 
 2. einmal in jedem zweiten Kalenderjahr bei Anlagen, deren Inbetriebnahme oder wesentliche Änderung nach § 2 Nummer 16 Buchstabe b mehr als zwölf Jahre zurückliegt,
 
+von einer Schornsteinfegerin oder einem Schornsteinfeger durch Messungen feststellen zu lassen. Abweichend von Satz 1 hat der Betreiber einer Anlage mit selbstkalibrierender kontinuierlicher Regelung des Verbrennungsprozesses die Einhaltung der Anforderungen einmal in jedem fünften Kalenderjahr von einer Schornsteinfegerin oder einem Schornsteinfeger durch Messungen feststellen zu lassen.
+
 (4) Die Absätze 1 bis 3 gelten nicht für
 
 1. Feuerungsanlagen nach § 14 Absatz 3 sowie
@@ -288,11 +387,37 @@ Der Bezirksschornsteinfegermeister meldet die Ergebnisse der Messungen nach den 
 
 2. den First um mindestens 40 Zentimeter überragt.
 
+Firstnah angeordnet ist die Austrittsöffnung eines Schornsteins, wenn
+
+1. ihr horizontaler Abstand vom First kleiner ist als ihr horizontaler Abstand von der Traufe und
+
+2. ihr vertikaler Abstand vom First größer ist als ihr horizontaler Abstand vom First.
+
+Bei einer Dachneigung von weniger als 20 Grad ist die Höhe der Austrittsöffnung gemäß Satz 1 Nummer 2 auf einen fiktiven Dachfirst zu beziehen, dessen Höhe unter Zugrundelegung einer Dachneigung von 20 Grad zu berechnen ist. Von den Anforderungen nach den Sätzen 1 bis 3 darf nur abgewichen werden, wenn die Höhe der Austrittsöffnung für das Einzelgebäude nach Abschnitt 6.2.1 der Richtlinie VDI 3781 Blatt 4 (Ausgabe Juli 2017) bestimmt worden ist. Der Schornstein ist so auszuführen, dass die Austrittsöffnung des Schornsteins bei einer Gesamtwärmeleistung der Feuerungsanlage
+
+1. bis 50 Kilowatt in einem Umkreis von 15 Metern die Oberkanten der Lüftungsöffnungen, Fenster und Türen um mindestens 1 Meter überragt,
+
+2. von mehr als 50 bis 100 Kilowatt in einem Umkreis von 17 Metern die Oberkanten der Lüftungsöffnungen, Fenster und Türen um mindestens 2 Meter überragt,
+
+3. von mehr als 100 bis 150 Kilowatt in einem Umkreis von 19 Metern die Oberkanten der Lüftungsöffnungen, Fenster und Türen um mindestens 3 Meter überragt,
+
+4. von mehr als 150 bis 200 Kilowatt in einem Umkreis von 21 Metern die Oberkanten der Lüftungsöffnungen, Fenster und Türen um mindestens 3 Meter überragt oder
+
+5. von mehr als 200 Kilowatt die Oberkanten der Lüftungsöffnungen, Fenster und Türen in demjenigen Umkreis um diejenigen Mindesthöhen überragt, die in Tabelle 3 auf Seite 32 der Richtlinie VDI 3781 Blatt 4 (Ausgabe Juli 2017) vorgegeben sind.
+
+Können mit der Ausführung des Schornsteins nach den Sätzen 1 bis 5 schädliche Umwelteinwirkungen nicht verhindert werden, muss der Schornstein gemäß der Richtlinie VDI 3781 Blatt 4 (Ausgabe Juli 2017) unter Berücksichtigung der vorgelagerten Bebauung und der Hanglage ausgeführt werden. Bei der Errichtung von Feuerungsanlagen für feste Brennstoffe in einem Gebäude, das vor dem 1. Januar 2022 errichtet wurde oder für das vor dem 1. Januar 2022 eine Baugenehmigung erteilt worden ist, ist Absatz 2 anzuwenden, wenn die Anforderungen der Sätze 1 bis 6 im Einzelfall unverhältnismäßig sind.
+
 (2) Die Austrittsöffnung von Schornsteinen bei Feuerungsanlagen für feste Brennstoffe, die vor dem 1. Januar 2022 errichtet und in Betrieb genommen wurden und ab dem 1. Januar 2022 wesentlich geändert werden, muss
 
-1. bei Dachneigungen a)bis einschließlich 20 Grad den First um mindestens 40 Zentimeter überragen oder von der Dachfläche mindestens 1 Meter entfernt sein,b)von mehr als 20 Grad den First um mindestens 40 Zentimeter überragen oder einen horizontalen Abstand von der Dachfläche von mindestens 2 Meter und 30 Zentimeter haben; bis einschließlich 20 Grad den First um mindestens 40 Zentimeter überragen oder von der Dachfläche mindestens 1 Meter entfernt sein, von mehr als 20 Grad den First um mindestens 40 Zentimeter überragen oder einen horizontalen Abstand von der Dachfläche von mindestens 2 Meter und 30 Zentimeter haben;
+1. bei Dachneigungen
+
+a) bis einschließlich 20 Grad den First um mindestens 40 Zentimeter überragen oder von der Dachfläche mindestens 1 Meter entfernt sein,
+
+b) von mehr als 20 Grad den First um mindestens 40 Zentimeter überragen oder einen horizontalen Abstand von der Dachfläche von mindestens 2 Meter und 30 Zentimeter haben;
 
 2. bei Feuerungsanlagen mit einer Gesamtwärmeleistung bis 50 Kilowatt in einem Umkreis von 15 Metern die Oberkanten von Lüftungsöffnungen, Fenstern oder Türen um mindestens 1 Meter überragen; der Umkreis vergrößert sich um 2 Meter je weitere angefangene 50 Kilowatt bis auf höchstens 40 Meter.
+
+Satz 1 gilt für den Austausch der Feuerstätte entsprechend. Die Übergangsvorschriften der §§ 25 und 26 bleiben unberührt.Die Anforderungen des Satzes 1 gelten entsprechend, wenn eine Feuerungsanlage für flüssige oder gasförmige Brennstoffe, die vor dem 1. Januar 2022 errichtet und in Betrieb genommen wurde und ab dem 1. Januar 2022 durch eine Feuerungsanlage für feste Brennstoffe ersetzt wird.
 
 ### § 20 — Anzeige und Nachweise
 
@@ -352,6 +477,40 @@ Ordnungswidrig im Sinne des § 62 Absatz 1 Nummer 7 des Bundes-Immissionsschutzg
 
 ### § 25 — Übergangsregelung für Feuerungsanlagen für feste Brennstoffe, ausgenommen Einzelraumfeuerungsanlagen
 
+(1) Bestehende Feuerungsanlagen, ausgenommen Einzelraumfeuerungsanlagen, für feste Brennstoffe dürfen nur weiterbetrieben werden, wenn die Grenzwerte der Stufe 1 des § 5 Absatz 1 Satz 1 in Abhängigkeit vom Zeitpunkt ihrer Errichtung ab folgenden Zeitpunkten eingehalten werden:
+
+| Zeitpunkt der Errichtung | Zeitpunkt der Einhaltung der Grenzwerte der Stufe 1 des § 5 Absatz 1 |
+| --- | --- |
+| bis einschließlich 31. Dezember 1994 | 1. Januar 2015 |
+| vom 1. Januar 1995 bis einschließlich 31. Dezember 2004 | 1. Januar 2019 |
+| vom 1. Januar 2005 bis einschließlich 21. März 2010 | 1. Januar 2025 |
+
+. Die Feststellung des Zeitpunktes, ab wann die Anlagen die Grenzwerte nach Satz 1 einhalten müssen, erfolgt spätestens bis zum 31. Dezember 2012 durch den Bezirksschornsteinfegermeister im Rahmen der Feuerstättenschau. Sofern bis zum 31. Dezember 2012 keine Feuerstättenschau durchgeführt wird, kann die Feststellung des Zeitpunktes der Errichtung auch im Zusammenhang mit anderen Schornsteinfegerarbeiten erfolgen.
+
+(2) Vom 22. März 2010 bis zu den in Absatz 1 Satz 1 genannten Zeitpunkten gelten für bestehende Feuerungsanlagen für feste Brennstoffe mit einer Nennwärmeleistung von mehr als 15 Kilowatt, ausgenommen Einzelraumfeuerungsanlagen, in Abhängigkeit von den eingesetzten Brennstoffen folgende Grenzwerte, die nach Anlage 2 zu ermitteln sind:
+
+| Brennstoff nach § 3 Absatz 1 Nennwärme- leistung in kW | Nummer 1 bis 3a | Nummer 4 bis 5a |  |
+| --- | --- | --- | --- |
+| Staub [g/m³] | Staub [g/m³] | CO [g/m³] |  |
+| > 15 ≤ 50 | 0,15 | 0,15 | 4 |
+| > 50 ≤ 150 | 0,15 | 0,15 | 2 |
+| > 150 ≤ 500 | 0,15 | 0,15 | 1 |
+| > 500 | 0,15 | 0,15 | 0,5 |
+
+| Brennstoff nach § 3 Absatz 1 Nennwärme- leistung in kW | Nummer 6 und 7 |  |
+| --- | --- | --- |
+| Staub [g/m³] | CO [g/m³] |  |
+| > 50 ≤ 100 | 0,15 | 0,8 |
+| > 100 ≤ 500 | 0,15 | 0,5 |
+| > 500 | 0,15 | 0,3 |
+
+| Brennstoff nach § 3 Absatz 1 Nennwärme- leistung in kW | Nummer 8 |  |
+| --- | --- | --- |
+| Staub [g/m³] | CO [g/m³] |  |
+| > 15 ≤ 100 | 0,15 | 4 |
+
+. Abweichend von § 4 Absatz 2 beziehen sich bis zu den in Absatz 1 Satz 1 genannten Zeitpunkten die Emissionsbegrenzungen bei den Brennstoffen nach § 3 Absatz 1 Nummer 1 bis 3a auf einen Volumengehalt an Sauerstoff im Abgas von 8 Prozent. Bei handbeschickten Feuerungsanlagen ohne Pufferspeicher sind bei Einsatz der in § 3 Absatz 1 Nummer 4 bis 8 genannten Brennstoffe die Anforderungen bei gedrosselter Verbrennungsluftzufuhr einzuhalten.
+
 (3) Für Feuerungsanlagen für feste Brennstoffe mit einer Nennwärmeleistung von 4 Kilowatt und mehr, ausgenommen Einzelraumfeuerungsanlagen, die ab dem 22. März 2010 und vor dem 1. Januar 2015 errichtet werden, gelten die Grenzwerte der Stufe 1 des § 5 Absatz 1 nach dem 1. Januar 2015 weiter.
 
 (4) Der Betreiber einer bestehenden Feuerungsanlage für feste Brennstoffe, für die in Absatz 2 Anforderungen festgelegt sind, hat die Einhaltung der Anforderungen bis einschließlich 31. Dezember 2011 und anschließend alle zwei Jahre von einer Schornsteinfegerin oder einem Schornsteinfeger überwachen zu lassen. Im Rahmen der Überwachung nach Satz 1 ist die Einhaltung der Anforderungen nach § 3 Absatz 3, § 4 Absatz 1 und § 5 Absatz 2 und 3 Satz 1 überprüfen zu lassen. § 14 Absatz 3 und 5 gilt entsprechend.
@@ -366,6 +525,8 @@ Ordnungswidrig im Sinne des § 62 Absatz 1 Nummer 7 des Bundes-Immissionsschutzg
 
 2. Feuerungsanlagen für den Einsatz der in § 3 Absatz 1 Nummer 6 oder Nummer 7 genannten festen Brennstoffe mit einer Nennwärmeleistung über 50 Kilowatt
 
+erst sechs Monate nach der Bekanntgabe einer geeigneten Messeinrichtung im Sinne des § 13 Absatz 2 überprüfen zu lassen. § 15 Absatz 1 Satz 2 bleibt unberührt.
+
 ### § 26 — Übergangsregelung für Einzelraumfeuerungsanlagen für feste Brennstoffe
 
 (1) Einzelraumfeuerungsanlagen für feste Brennstoffe, die vor dem 22. März 2010 errichtet und in Betrieb genommen wurden, dürfen nur weiterbetrieben werden, wenn nachfolgende Grenzwerte nicht überschritten werden:
@@ -373,6 +534,25 @@ Ordnungswidrig im Sinne des § 62 Absatz 1 Nummer 7 des Bundes-Immissionsschutzg
 1. Staub: 0,15 Gramm je Kubikmeter,
 
 2. Kohlenmonoxid: 4 Gramm je Kubikmeter.
+
+Der Nachweis der Einhaltung der Grenzwerte kann
+
+1. durch Vorlage einer Prüfstandsmessbescheinigung des Herstellers oder
+
+2. durch eine Messung unter entsprechender Anwendung der Bestimmungen der Anlage 4 Nummer 3 durch eine Schornsteinfegerin oder einen Schornsteinfeger
+
+geführt werden.
+
+(2) Kann ein Nachweis über die Einhaltung der Grenzwerte bis einschließlich 31. Dezember 2013 nicht geführt werden, sind bestehende Einzelraumfeuerungsanlagen in Abhängigkeit des Datums auf dem Typschild zu folgenden Zeitpunkten mit einer Einrichtung zur Reduzierung der Staubemissionen nach dem Stand der Technik nachzurüsten oder außer Betrieb zu nehmen:
+
+| Datum auf dem Typschild | Zeitpunkt der Nachrüstung oder Außerbetriebnahme |
+| --- | --- |
+| bis einschließlich 31. Dezember 1974 oder Datum nicht mehr feststellbar | 31. Dezember 2014 |
+| 1. Januar 1975 bis 31. Dezember 1984 | 31. Dezember 2017 |
+| 1. Januar 1985 bis 31. Dezember 1994 | 31. Dezember 2020 |
+| 1. Januar 1995 bis einschließlich 21. März 2010 | 31. Dezember 2024 |
+
+. § 4 Absatz 6 gilt entsprechend.
 
 (3) Die Absätze 1 und 2 gelten nicht für
 
@@ -408,7 +588,9 @@ Diese Verordnung tritt am 22. März 2010 in Kraft. Gleichzeitig tritt die Verord
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage 1 — (zu § 12)
+### Anlage 1 — (zu § 12) Messöffnung
+
+(Fundstelle: BGBl. I 2010, 50)
 
 1. Die Messöffnung ist grundsätzlich im Verbindungsstück zwischen Wärmeerzeuger und Schornstein hinter dem letzten Wärmetauscher anzubringen. Wird die Feuerungsanlage in Verbindung mit einer Abgasreinigungseinrichtung betrieben, ist die Messöffnung hinter der Abgasreinigungseinrichtung anzubringen. Die Messöffnung soll in einem Abstand, der etwa dem zweifachen Durchmesser des Verbindungsstücks entspricht, hinter dem Abgasstutzen des Wärmetauschers oder der Abgasreinigungseinrichtung angebracht sein.
 
@@ -416,19 +598,190 @@ Der Bundesrat hat zugestimmt.
 
 3. An der Messöffnung dürfen keine Staub- oder Rußablagerungen vorhanden sein, die die Messungen wesentlich beeinträchtigen können.
 
-### Anlage 2 — (zu § 5 Absatz 1, §§ 7, 8, 10, 14 Absatz 4, § 15 Absatz 5, § 25 Absatz 2)
+### Anlage 2 — (zu § 5 Absatz 1, §§ 7, 8, 10, 14 Absatz 4, § 15 Absatz 5, § 25 Absatz 2) Anforderungen an die Durchführung der Messungen im Betrieb
 
-1. Allgemeine Anforderungen Messung des Feuchtegehaltes Die Bestimmung des Feuchtegehaltes ist mit Messgeräten, die die elektrische Leitfähigkeit messen, durchzuführen. Andere gleichwertige Meßmethoden zur Bestimmung des Feuchtegehaltes können angewendet werden. Messung von Abgasparametern1.1Die Messungen sind an der Messöffnung im Kern des Abgasstromes durchzuführen. Besitzt eine Feuerungsanlage mehrere Messöffnungen, sind die Messungen an jeder Messöffnung durchzuführen.1.2Vor den Messungen ist die Funktionsfähigkeit der Messgeräte zu überprüfen. Die in den Betriebsanleitungen enthaltenen Anweisungen der Hersteller sind zu beachten.1.3Die Messungen sind im ungestörten Dauerbetriebszustand der Feuerungsanlagen bei Nennwärmeleistung, ersatzweise bei der höchsten einstellbaren Wärmeleistung, so durchzuführen, dass die Ergebnisse repräsentativ und bei vergleichbaren Feuerungsanlagen und Betriebsbedingungen miteinander vergleichbar sind.1.4Zur Beurteilung des Betriebszustandes sind die Druckdifferenz zwischen Abgas und Umgebungsluft sowie die Temperatur des Abgases zu messen. Das Ergebnis der Temperaturmessung nach Nummer 3.4.1 kann verwendet werden. Die von den Betriebsmessgeräten angezeigte Temperatur des Wärmeträgers im oder hinter dem Wärmeerzeuger ist zu erfassen. Bei Feuerungsanlagen mit mehrstufigen oder stufenlos geregelten Brennern ist die bei der Messung eingestellte Leistung zu erfassen.1.5Das Messprogramm ist immer vollständig durchzuführen. Es soll nicht abgebrochen werden, wenn eine einzelne Messung negativ ausfällt. Die Messungen sind an der Messöffnung im Kern des Abgasstromes durchzuführen. Besitzt eine Feuerungsanlage mehrere Messöffnungen, sind die Messungen an jeder Messöffnung durchzuführen. Vor den Messungen ist die Funktionsfähigkeit der Messgeräte zu überprüfen. Die in den Betriebsanleitungen enthaltenen Anweisungen der Hersteller sind zu beachten. Die Messungen sind im ungestörten Dauerbetriebszustand der Feuerungsanlagen bei Nennwärmeleistung, ersatzweise bei der höchsten einstellbaren Wärmeleistung, so durchzuführen, dass die Ergebnisse repräsentativ und bei vergleichbaren Feuerungsanlagen und Betriebsbedingungen miteinander vergleichbar sind. Zur Beurteilung des Betriebszustandes sind die Druckdifferenz zwischen Abgas und Umgebungsluft sowie die Temperatur des Abgases zu messen. Das Ergebnis der Temperaturmessung nach Nummer 3.4.1 kann verwendet werden. Die von den Betriebsmessgeräten angezeigte Temperatur des Wärmeträgers im oder hinter dem Wärmeerzeuger ist zu erfassen. Bei Feuerungsanlagen mit mehrstufigen oder stufenlos geregelten Brennern ist die bei der Messung eingestellte Leistung zu erfassen. Das Messprogramm ist immer vollständig durchzuführen. Es soll nicht abgebrochen werden, wenn eine einzelne Messung negativ ausfällt.
+(Fundstelle: BGBl. I 2010, 51 - 53)
 
-2. Messungen an Feuerungsanlagen für feste Brennstoffe2.1Zur Erfüllung der Anforderungen nach Nummer 1.3 sind die Messungen bei einer Kesseltemperatur von mindestens 60 Grad Celsius durchzuführen. Bei handbeschickten Feuerungsanlagen soll darüber hinaus mit den Messungen fünf Minuten, nachdem die größte vom Hersteller in der Bedienungsanleitung genannte Brennstoffmenge auf eine für die Entzündung ausreichende Glutschicht aufgegeben wurde, begonnen werden.2.2Die Emissionen sind jeweils zeitgleich mit dem Sauerstoffgehalt im Abgas als Viertelstundenmittelwert zu ermitteln. Die Emissionen sind mit einer eignungsgeprüften Messeinrichtung zu bestimmen. Die gemessenen Emissionen sind nach der Beziehung EB =21 – O2BxEM21 – O2 auf den Bezugssauerstoffgehalt umzurechnen. Es bedeuten: EB =Emissionen, bezogen auf den BezugssauerstoffgehaltEM =gemessene EmissionenO2B =Bezugssauerstoffgehalt in VolumenprozentO2 =Volumengehalt an Sauerstoff im trockenen Abgas.2.3Das Ergebnis der Messungen ist nach Umrechnung auf den Normzustand und den Bezugssauerstoffgehalt des Abgases mit einer Dezimalstelle mehr als der Zahlenwert des festgelegten Emissionsgrenzwertes zu ermitteln. Es ist nach Nummer 4.5.1 der DIN 1333, Ausgabe Februar 1992, zu runden. Der Emissionsgrenzwert ist eingehalten, wenn ihn der gemessene Wert abzüglich der Messunsicherheit nicht überschreitet.2.4Bei Messungen im Teillastbereich nach § 25 Absatz 2 ist wie folgt vorzugehen: 2.4.1Bei Feuerungsanlagen ohne Verbrennungsluftgebläse ist in den ersten fünf Minuten bei geöffneter und in den restlichen zehn Minuten bei geschlossener Verbrennungsluftklappe zu messen.2.4.2Bei Feuerungsanlagen mit ungeregeltem Verbrennungsluftgebläse (Ein/Aus-Regelung) ist fünf Minuten bei laufendem und zehn Minuten bei abgeschaltetem Gebläse zu messen.2.4.3Bei Feuerungsanlagen mit geregeltem Verbrennungsluftgebläse (Drehzahlregelung, Stufenregelung, Luftmengenregelung mittels Drosselscheibe, -blende oder -klappe u. Ä.) ist 15 Minuten lang mit verminderter Verbrennungsluftzufuhr zu messen. Zur Erfüllung der Anforderungen nach Nummer 1.3 sind die Messungen bei einer Kesseltemperatur von mindestens 60 Grad Celsius durchzuführen. Bei handbeschickten Feuerungsanlagen soll darüber hinaus mit den Messungen fünf Minuten, nachdem die größte vom Hersteller in der Bedienungsanleitung genannte Brennstoffmenge auf eine für die Entzündung ausreichende Glutschicht aufgegeben wurde, begonnen werden. Die Emissionen sind jeweils zeitgleich mit dem Sauerstoffgehalt im Abgas als Viertelstundenmittelwert zu ermitteln. Die Emissionen sind mit einer eignungsgeprüften Messeinrichtung zu bestimmen. Die gemessenen Emissionen sind nach der Beziehung EB =21 – O2BxEM21 – O2 auf den Bezugssauerstoffgehalt umzurechnen. Es bedeuten: EB =Emissionen, bezogen auf den BezugssauerstoffgehaltEM =gemessene EmissionenO2B =Bezugssauerstoffgehalt in VolumenprozentO2 =Volumengehalt an Sauerstoff im trockenen Abgas. Das Ergebnis der Messungen ist nach Umrechnung auf den Normzustand und den Bezugssauerstoffgehalt des Abgases mit einer Dezimalstelle mehr als der Zahlenwert des festgelegten Emissionsgrenzwertes zu ermitteln. Es ist nach Nummer 4.5.1 der DIN 1333, Ausgabe Februar 1992, zu runden. Der Emissionsgrenzwert ist eingehalten, wenn ihn der gemessene Wert abzüglich der Messunsicherheit nicht überschreitet. Bei Messungen im Teillastbereich nach § 25 Absatz 2 ist wie folgt vorzugehen: 2.4.1Bei Feuerungsanlagen ohne Verbrennungsluftgebläse ist in den ersten fünf Minuten bei geöffneter und in den restlichen zehn Minuten bei geschlossener Verbrennungsluftklappe zu messen.2.4.2Bei Feuerungsanlagen mit ungeregeltem Verbrennungsluftgebläse (Ein/Aus-Regelung) ist fünf Minuten bei laufendem und zehn Minuten bei abgeschaltetem Gebläse zu messen.2.4.3Bei Feuerungsanlagen mit geregeltem Verbrennungsluftgebläse (Drehzahlregelung, Stufenregelung, Luftmengenregelung mittels Drosselscheibe, -blende oder -klappe u. Ä.) ist 15 Minuten lang mit verminderter Verbrennungsluftzufuhr zu messen. Bei Feuerungsanlagen ohne Verbrennungsluftgebläse ist in den ersten fünf Minuten bei geöffneter und in den restlichen zehn Minuten bei geschlossener Verbrennungsluftklappe zu messen. Bei Feuerungsanlagen mit ungeregeltem Verbrennungsluftgebläse (Ein/Aus-Regelung) ist fünf Minuten bei laufendem und zehn Minuten bei abgeschaltetem Gebläse zu messen. Bei Feuerungsanlagen mit geregeltem Verbrennungsluftgebläse (Drehzahlregelung, Stufenregelung, Luftmengenregelung mittels Drosselscheibe, -blende oder -klappe u. Ä.) ist 15 Minuten lang mit verminderter Verbrennungsluftzufuhr zu messen.
+1. Allgemeine Anforderungen
 
-3. Messungen an Öl- und Gasfeuerungsanlagen3.1Zur Erfüllung der Anforderungen nach Nummer 1.3 soll bei Ölfeuerungsanlagen mit Zerstäubungsbrenner und bei Gasfeuerungsanlagen frühestens zwei Minuten nach dem Einschalten des Brenners und bei Ölfeuerungsanlagen mit Verdampfungsbrenner frühestens zwei Minuten nach dem Einstellen der Nennwärmeleistung mit den Messungen begonnen werden. Bei Warmwasserheizungsanlagen soll die Kesselwassertemperatur bei Beginn der Messungen wenigstens 60 Grad Celsius betragen. Dies gilt nicht für Warmwasserheizungsanlagen, deren Kessel bestimmungsgemäß bei Temperaturen unter 60 Grad Celsius betrieben werden (Brennwertgeräte, Niedertemperaturkessel mit gleitender Regelung).3.2Die Bestimmung der Rußzahl ist nach dem Verfahren der DIN 51402, Teil 1, Ausgabe Oktober 1986, visuell durchzuführen. Es sind drei Einzelmessungen vorzunehmen. Eine weitere Einzelmessung ist jeweils durchzuführen, wenn das beaufschlagte Filterpapier durch Kondensatbildung merklich feucht wurde oder einen ungleichmäßigen Schwärzungsgrad aufweist. Aus den Einzelmessungen ist das arithmetische Mittel zu bilden. Das auf die nächste ganze Zahl gerundete Ergebnis entspricht dieser Verordnung, wenn die festgelegte Rußzahl nicht überschritten wird.3.3Die Prüfung des Abgases auf das Vorhandensein von Ölderivaten ist anhand der bei der Rußzahlbestimmung beaufschlagten Filterpapiere vorzunehmen. Die beaufschlagten Filterpapiere sind jeweils zunächst mit bloßem Auge auf Ölderivate zu untersuchen. Wird dabei eine Verfärbung festgestellt, ist der Filter für die Rußzahlbestimmung zu verwerfen. Ist eine eindeutige Entscheidung nicht möglich, muss nach der Rußzahlbestimmung ein Fließmitteltest nach DIN 51402, Teil 2, Ausgabe März 1979, durchgeführt werden. Die Anforderungen dieser Verordnung sind erfüllt, wenn an keiner der drei Filterproben Ölderivate festgestellt werden.3.4Bestimmung der Abgasverluste 3.4.1Der Sauerstoffgehalt des Abgases sowie die Abgastemperatur sind quasikontinuierlich als Mittelwert über einen Zeitraum von 30 Sekunden jeweils zeitgleich im gleichen Punkt zu bestimmen. Die Temperatur der Verbrennungsluft wird in der Nähe der Ansaugöffnung des Wärmeerzeugers, bei raumluftunabhängigen Feuerungsanlagen an geeigneter Stelle im Zuführungsrohr gemessen.Der Abgasverlust wird aus den Mittelwerten der quasikontinuierlichen Messung von Abgastemperatur und Sauerstoffgehalt sowie aus den gemessenen Werten für Sauerstoffgehalt und Temperatur der Verbrennungsluft nach folgender Formel errechnet: qA = (tA – tL) •(A + B)21 – O2,AEs bedeuten: qA =Abgasverlust in ProzenttA =Abgastemperatur in Grad CelsiustL =Verbrennungslufttemperatur in Grad CelsiusO2,A =Volumengehalt an Sauerstoff im trockenen Abgas in ProzentHeizöl EL, naturbelassene Pflanzenöle, PflanzenölmethylesterGase der öffentlichen GasversorgungKokereigasFlüssiggas und Flüssiggas-Luft-GemischeA =0,680,660,600,63B =0,0070,0090,0110,008.3.4.2Nummer 2.3 gilt entsprechend. Zur Erfüllung der Anforderungen nach Nummer 1.3 soll bei Ölfeuerungsanlagen mit Zerstäubungsbrenner und bei Gasfeuerungsanlagen frühestens zwei Minuten nach dem Einschalten des Brenners und bei Ölfeuerungsanlagen mit Verdampfungsbrenner frühestens zwei Minuten nach dem Einstellen der Nennwärmeleistung mit den Messungen begonnen werden. Bei Warmwasserheizungsanlagen soll die Kesselwassertemperatur bei Beginn der Messungen wenigstens 60 Grad Celsius betragen. Dies gilt nicht für Warmwasserheizungsanlagen, deren Kessel bestimmungsgemäß bei Temperaturen unter 60 Grad Celsius betrieben werden (Brennwertgeräte, Niedertemperaturkessel mit gleitender Regelung). Die Bestimmung der Rußzahl ist nach dem Verfahren der DIN 51402, Teil 1, Ausgabe Oktober 1986, visuell durchzuführen. Es sind drei Einzelmessungen vorzunehmen. Eine weitere Einzelmessung ist jeweils durchzuführen, wenn das beaufschlagte Filterpapier durch Kondensatbildung merklich feucht wurde oder einen ungleichmäßigen Schwärzungsgrad aufweist. Aus den Einzelmessungen ist das arithmetische Mittel zu bilden. Das auf die nächste ganze Zahl gerundete Ergebnis entspricht dieser Verordnung, wenn die festgelegte Rußzahl nicht überschritten wird. Die Prüfung des Abgases auf das Vorhandensein von Ölderivaten ist anhand der bei der Rußzahlbestimmung beaufschlagten Filterpapiere vorzunehmen. Die beaufschlagten Filterpapiere sind jeweils zunächst mit bloßem Auge auf Ölderivate zu untersuchen. Wird dabei eine Verfärbung festgestellt, ist der Filter für die Rußzahlbestimmung zu verwerfen. Ist eine eindeutige Entscheidung nicht möglich, muss nach der Rußzahlbestimmung ein Fließmitteltest nach DIN 51402, Teil 2, Ausgabe März 1979, durchgeführt werden. Die Anforderungen dieser Verordnung sind erfüllt, wenn an keiner der drei Filterproben Ölderivate festgestellt werden. Bestimmung der Abgasverluste 3.4.1Der Sauerstoffgehalt des Abgases sowie die Abgastemperatur sind quasikontinuierlich als Mittelwert über einen Zeitraum von 30 Sekunden jeweils zeitgleich im gleichen Punkt zu bestimmen. Die Temperatur der Verbrennungsluft wird in der Nähe der Ansaugöffnung des Wärmeerzeugers, bei raumluftunabhängigen Feuerungsanlagen an geeigneter Stelle im Zuführungsrohr gemessen.Der Abgasverlust wird aus den Mittelwerten der quasikontinuierlichen Messung von Abgastemperatur und Sauerstoffgehalt sowie aus den gemessenen Werten für Sauerstoffgehalt und Temperatur der Verbrennungsluft nach folgender Formel errechnet: qA = (tA – tL) •(A + B)21 – O2,AEs bedeuten: qA =Abgasverlust in ProzenttA =Abgastemperatur in Grad CelsiustL =Verbrennungslufttemperatur in Grad CelsiusO2,A =Volumengehalt an Sauerstoff im trockenen Abgas in ProzentHeizöl EL, naturbelassene Pflanzenöle, PflanzenölmethylesterGase der öffentlichen GasversorgungKokereigasFlüssiggas und Flüssiggas-Luft-GemischeA =0,680,660,600,63B =0,0070,0090,0110,008.3.4.2Nummer 2.3 gilt entsprechend. Der Sauerstoffgehalt des Abgases sowie die Abgastemperatur sind quasikontinuierlich als Mittelwert über einen Zeitraum von 30 Sekunden jeweils zeitgleich im gleichen Punkt zu bestimmen. Die Temperatur der Verbrennungsluft wird in der Nähe der Ansaugöffnung des Wärmeerzeugers, bei raumluftunabhängigen Feuerungsanlagen an geeigneter Stelle im Zuführungsrohr gemessen. Der Abgasverlust wird aus den Mittelwerten der quasikontinuierlichen Messung von Abgastemperatur und Sauerstoffgehalt sowie aus den gemessenen Werten für Sauerstoffgehalt und Temperatur der Verbrennungsluft nach folgender Formel errechnet: qA = (tA – tL) •(A + B)21 – O2,A Es bedeuten: qA =Abgasverlust in ProzenttA =Abgastemperatur in Grad CelsiustL =Verbrennungslufttemperatur in Grad CelsiusO2,A =Volumengehalt an Sauerstoff im trockenen Abgas in Prozent Heizöl EL, naturbelassene Pflanzenöle, PflanzenölmethylesterGase der öffentlichen GasversorgungKokereigasFlüssiggas und Flüssiggas-Luft-GemischeA =0,680,660,600,63B =0,0070,0090,0110,008. Nummer 2.3 gilt entsprechend.
+Messung des Feuchtegehaltes
 
-4. Inhalt der Bescheinigung über die Überwachungsmessungen an Feuerungsanlagen für flüssige und gasförmige Brennstoffe Die Bescheinigung nach § 14 Absatz 4 oder § 15 Absatz 5 muss mindestens folgende Informationen enthalten: Allgemeine Informationen Name und Anschrift der Schornsteinfegerin oder des Schornsteinfegers bzw. des Bezirksschornsteinfegermeisters Name und Anschrift des Eigentümers Aufstellort der Anlage Rechtliche Grundlage der Überprüfung Wärmetauscher: Hersteller, Typ, Jahr der Errichtung, Leistungsbereich und Nennleistung Brenner: Hersteller, Typ, Jahr der Errichtung, Leistungsbereich und Leistung bei der Messung Art des Brenners (mit Gebläse, ohne Gebläse, Verdampfungsbrenner) Eingesetzter Brennstoff (Bezeichnung und Nummer nach § 3 Absatz 1) Art der Anlage (z. B. Zentralheizung, Einzelraumfeuerungsanlage, Heizung mit Warmwassererzeugung, Warmwassererzeugung) Messergebnis Wärmeträgertemperatur Verbrennungslufttemperatur Abgastemperatur Sauerstoffgehalt im Abgas Druckdifferenz Ermittelter Abgasverlust unter Angabe der Messunsicherheit Bei Anlagen mit flüssigen Brennstoffen: Rußzahl aus allen Einzelmessungen sowie Mittelwert der Rußzahl Bei Anlagen mit flüssigen Brennstoffen: Ergebnis der Überprüfung auf Ölderivate Für die Anlage relevante Grenzwerte dieser Verordnung Sonstige Überwachungstätigkeiten Information über die Überprüfung der Anforderungen nach § 6 Absatz 2 (Herstellerbescheinigung)
+Die Bestimmung des Feuchtegehaltes ist mit Messgeräten, die die elektrische Leitfähigkeit messen, durchzuführen. Andere gleichwertige Meßmethoden zur Bestimmung des Feuchtegehaltes können angewendet werden.
 
-5. Inhalt der Bescheinigung über die Überwachungsmessungen an Feuerungsanlagen für feste Brennstoffe Die Bescheinigung nach § 14 Absatz 4 oder § 15 Absatz 5 muss mindestens folgende Angaben enthalten: Allgemeine Informationen Name und Anschrift der Schornsteinfegerin oder des Schornsteinfegers bzw. des Bezirksschornsteinfegermeisters Name und Anschrift des Eigentümers Aufstellort der Anlage Rechtliche Grundlage der Überprüfung und Messung Feuerstätte: Hersteller, Typ, Jahr der Errichtung, Leistungsbereich und Nennleistung, Feuerstättenbauart, Beschickungsart Eingesetzter Brennstoff (Bezeichnung und Nummer nach § 3 Absatz 1) Art der Anlage (z. B. Zentralheizung, Einzelraumfeuerungsanlage, Heizung mit Warmwassererzeugung, Warmwassererzeugung) Messergebnis Wärmeträgertemperatur Abgastemperatur Sauerstoffgehalt im Abgas Druckdifferenz Ermittelter Staubgehalt im Abgas unter Angabe der Messunsicherheit Ermittelter Kohlenstoffmonoxidgehalt im Abgas unter Angabe der Messunsicherheit Für die Anlage relevante Grenzwerte dieser Verordnung Sonstige Überwachungstätigkeiten Ermittelter Feuchtigkeitsgehalt der in § 3 Absatz 1 Nummer 4, 5 und 6 bis 8 genannten Brennstoffe Information über die Überprüfung der Anforderungen nach § 4 Absatz 1 Nur bei Inbetriebnahme Information über die Durchführung einer Beratung nach § 4 Absatz 8 Information über die Überprüfung der Anforderungen nach § 4 Absatz 3 und 6, § 6 Absatz 1 (Herstellerbescheinigungen)
+Messung von Abgasparametern
 
-### Anlage 3 — (zu § 2 Nummer 11, § 6)
+1.1 Die Messungen sind an der Messöffnung im Kern des Abgasstromes durchzuführen. Besitzt eine Feuerungsanlage mehrere Messöffnungen, sind die Messungen an jeder Messöffnung durchzuführen.
+
+1.2 Vor den Messungen ist die Funktionsfähigkeit der Messgeräte zu überprüfen. Die in den Betriebsanleitungen enthaltenen Anweisungen der Hersteller sind zu beachten.
+
+1.3 Die Messungen sind im ungestörten Dauerbetriebszustand der Feuerungsanlagen bei Nennwärmeleistung, ersatzweise bei der höchsten einstellbaren Wärmeleistung, so durchzuführen, dass die Ergebnisse repräsentativ und bei vergleichbaren Feuerungsanlagen und Betriebsbedingungen miteinander vergleichbar sind.
+
+1.4 Zur Beurteilung des Betriebszustandes sind die Druckdifferenz zwischen Abgas und Umgebungsluft sowie die Temperatur des Abgases zu messen. Das Ergebnis der Temperaturmessung nach Nummer 3.4.1 kann verwendet werden. Die von den Betriebsmessgeräten angezeigte Temperatur des Wärmeträgers im oder hinter dem Wärmeerzeuger ist zu erfassen. Bei Feuerungsanlagen mit mehrstufigen oder stufenlos geregelten Brennern ist die bei der Messung eingestellte Leistung zu erfassen.
+
+1.5 Das Messprogramm ist immer vollständig durchzuführen. Es soll nicht abgebrochen werden, wenn eine einzelne Messung negativ ausfällt.
+
+2. Messungen an Feuerungsanlagen für feste Brennstoffe
+
+2.1 Zur Erfüllung der Anforderungen nach Nummer 1.3 sind die Messungen bei einer Kesseltemperatur von mindestens 60 Grad Celsius durchzuführen. Bei handbeschickten Feuerungsanlagen soll darüber hinaus mit den Messungen fünf Minuten, nachdem die größte vom Hersteller in der Bedienungsanleitung genannte Brennstoffmenge auf eine für die Entzündung ausreichende Glutschicht aufgegeben wurde, begonnen werden.
+
+2.2 Die Emissionen sind jeweils zeitgleich mit dem Sauerstoffgehalt im Abgas als Viertelstundenmittelwert zu ermitteln. Die Emissionen sind mit einer eignungsgeprüften Messeinrichtung zu bestimmen. Die gemessenen Emissionen sind nach der Beziehung
+
+| EB = | 21 – O2B | xEM |
+| --- | --- | --- |
+| 21 – O₂ |  |  |
+
+auf den Bezugssauerstoffgehalt umzurechnen. Es bedeuten:
+
+| EB = | Emissionen, bezogen auf den Bezugssauerstoffgehalt |
+| --- | --- |
+| EM = | gemessene Emissionen |
+| O2B = | Bezugssauerstoffgehalt in Volumenprozent |
+| O₂ = | Volumengehalt an Sauerstoff im trockenen Abgas. |
+
+2.3 Das Ergebnis der Messungen ist nach Umrechnung auf den Normzustand und den Bezugssauerstoffgehalt des Abgases mit einer Dezimalstelle mehr als der Zahlenwert des festgelegten Emissionsgrenzwertes zu ermitteln. Es ist nach Nummer 4.5.1 der DIN 1333, Ausgabe Februar 1992, zu runden. Der Emissionsgrenzwert ist eingehalten, wenn ihn der gemessene Wert abzüglich der Messunsicherheit nicht überschreitet.
+
+2.4 Bei Messungen im Teillastbereich nach § 25 Absatz 2 ist wie folgt vorzugehen:
+
+2.4.1 Bei Feuerungsanlagen ohne Verbrennungsluftgebläse ist in den ersten fünf Minuten bei geöffneter und in den restlichen zehn Minuten bei geschlossener Verbrennungsluftklappe zu messen.
+
+2.4.2 Bei Feuerungsanlagen mit ungeregeltem Verbrennungsluftgebläse (Ein/Aus-Regelung) ist fünf Minuten bei laufendem und zehn Minuten bei abgeschaltetem Gebläse zu messen.
+
+2.4.3 Bei Feuerungsanlagen mit geregeltem Verbrennungsluftgebläse (Drehzahlregelung, Stufenregelung, Luftmengenregelung mittels Drosselscheibe, -blende oder -klappe u. Ä.) ist 15 Minuten lang mit verminderter Verbrennungsluftzufuhr zu messen.
+
+3. Messungen an Öl- und Gasfeuerungsanlagen
+
+3.1 Zur Erfüllung der Anforderungen nach Nummer 1.3 soll bei Ölfeuerungsanlagen mit Zerstäubungsbrenner und bei Gasfeuerungsanlagen frühestens zwei Minuten nach dem Einschalten des Brenners und bei Ölfeuerungsanlagen mit Verdampfungsbrenner frühestens zwei Minuten nach dem Einstellen der Nennwärmeleistung mit den Messungen begonnen werden. Bei Warmwasserheizungsanlagen soll die Kesselwassertemperatur bei Beginn der Messungen wenigstens 60 Grad Celsius betragen. Dies gilt nicht für Warmwasserheizungsanlagen, deren Kessel bestimmungsgemäß bei Temperaturen unter 60 Grad Celsius betrieben werden (Brennwertgeräte, Niedertemperaturkessel mit gleitender Regelung).
+
+3.2 Die Bestimmung der Rußzahl ist nach dem Verfahren der DIN 51402, Teil 1, Ausgabe Oktober 1986, visuell durchzuführen. Es sind drei Einzelmessungen vorzunehmen. Eine weitere Einzelmessung ist jeweils durchzuführen, wenn das beaufschlagte Filterpapier durch Kondensatbildung merklich feucht wurde oder einen ungleichmäßigen Schwärzungsgrad aufweist. Aus den Einzelmessungen ist das arithmetische Mittel zu bilden. Das auf die nächste ganze Zahl gerundete Ergebnis entspricht dieser Verordnung, wenn die festgelegte Rußzahl nicht überschritten wird.
+
+3.3 Die Prüfung des Abgases auf das Vorhandensein von Ölderivaten ist anhand der bei der Rußzahlbestimmung beaufschlagten Filterpapiere vorzunehmen. Die beaufschlagten Filterpapiere sind jeweils zunächst mit bloßem Auge auf Ölderivate zu untersuchen. Wird dabei eine Verfärbung festgestellt, ist der Filter für die Rußzahlbestimmung zu verwerfen. Ist eine eindeutige Entscheidung nicht möglich, muss nach der Rußzahlbestimmung ein Fließmitteltest nach DIN 51402, Teil 2, Ausgabe März 1979, durchgeführt werden. Die Anforderungen dieser Verordnung sind erfüllt, wenn an keiner der drei Filterproben Ölderivate festgestellt werden.
+
+3.4 Bestimmung der Abgasverluste
+
+3.4.1 Der Sauerstoffgehalt des Abgases sowie die Abgastemperatur sind quasikontinuierlich als Mittelwert über einen Zeitraum von 30 Sekunden jeweils zeitgleich im gleichen Punkt zu bestimmen. Die Temperatur der Verbrennungsluft wird in der Nähe der Ansaugöffnung des Wärmeerzeugers, bei raumluftunabhängigen Feuerungsanlagen an geeigneter Stelle im Zuführungsrohr gemessen.
+
+Der Abgasverlust wird aus den Mittelwerten der quasikontinuierlichen Messung von Abgastemperatur und Sauerstoffgehalt sowie aus den gemessenen Werten für Sauerstoffgehalt und Temperatur der Verbrennungsluft nach folgender Formel errechnet:
+
+| qA = (tA – tL) • | ( | A | + B | ) |
+| --- | --- | --- | --- | --- |
+| 21 – O2,A |  |  |  |  |
+
+Es bedeuten:
+
+| qA = | Abgasverlust in Prozent |
+| --- | --- |
+| tA = | Abgastemperatur in Grad Celsius |
+| tL = | Verbrennungslufttemperatur in Grad Celsius |
+| O2,A = | Volumengehalt an Sauerstoff im trockenen Abgas in Prozent |
+
+|  | Heizöl EL, naturbelassene Pflanzenöle, Pflanzenölmethylester | Gase der öffentlichen Gasversorgung | Kokereigas | Flüssiggas und Flüssiggas-Luft-Gemische |
+| --- | --- | --- | --- | --- |
+| A = | 0,68 | 0,66 | 0,60 | 0,63 |
+| B = | 0,007 | 0,009 | 0,011 | 0,008 |
+
+.
+
+3.4.2 Nummer 2.3 gilt entsprechend.
+
+4. Inhalt der Bescheinigung über die Überwachungsmessungen an Feuerungsanlagen für flüssige und gasförmige Brennstoffe
+
+Die Bescheinigung nach § 14 Absatz 4 oder § 15 Absatz 5 muss mindestens folgende Informationen enthalten:
+
+Allgemeine Informationen
+
+Name und Anschrift der Schornsteinfegerin oder des Schornsteinfegers bzw. des Bezirksschornsteinfegermeisters
+
+Name und Anschrift des Eigentümers
+
+Aufstellort der Anlage
+
+Rechtliche Grundlage der Überprüfung
+
+Wärmetauscher: Hersteller, Typ, Jahr der Errichtung, Leistungsbereich und Nennleistung
+
+Brenner: Hersteller, Typ, Jahr der Errichtung, Leistungsbereich und Leistung bei der Messung
+
+Art des Brenners (mit Gebläse, ohne Gebläse, Verdampfungsbrenner)
+
+Eingesetzter Brennstoff (Bezeichnung und Nummer nach § 3 Absatz 1)
+
+Art der Anlage (z. B. Zentralheizung, Einzelraumfeuerungsanlage, Heizung mit Warmwassererzeugung, Warmwassererzeugung)
+
+Messergebnis
+
+Wärmeträgertemperatur
+
+Verbrennungslufttemperatur
+
+Abgastemperatur
+
+Sauerstoffgehalt im Abgas
+
+Druckdifferenz
+
+Ermittelter Abgasverlust unter Angabe der Messunsicherheit
+
+Bei Anlagen mit flüssigen Brennstoffen: Rußzahl aus allen Einzelmessungen sowie Mittelwert der Rußzahl
+
+Bei Anlagen mit flüssigen Brennstoffen: Ergebnis der Überprüfung auf Ölderivate
+
+Für die Anlage relevante Grenzwerte dieser Verordnung
+
+Sonstige Überwachungstätigkeiten
+
+Information über die Überprüfung der Anforderungen nach § 6 Absatz 2 (Herstellerbescheinigung)
+
+5. Inhalt der Bescheinigung über die Überwachungsmessungen an Feuerungsanlagen für feste Brennstoffe
+
+Die Bescheinigung nach § 14 Absatz 4 oder § 15 Absatz 5 muss mindestens folgende Angaben enthalten:
+
+Allgemeine Informationen
+
+Name und Anschrift der Schornsteinfegerin oder des Schornsteinfegers bzw. des Bezirksschornsteinfegermeisters
+
+Name und Anschrift des Eigentümers
+
+Aufstellort der Anlage
+
+Rechtliche Grundlage der Überprüfung und Messung
+
+Feuerstätte: Hersteller, Typ, Jahr der Errichtung, Leistungsbereich und Nennleistung, Feuerstättenbauart, Beschickungsart
+
+Eingesetzter Brennstoff (Bezeichnung und Nummer nach § 3 Absatz 1)
+
+Art der Anlage (z. B. Zentralheizung, Einzelraumfeuerungsanlage, Heizung mit Warmwassererzeugung, Warmwassererzeugung)
+
+Messergebnis
+
+Wärmeträgertemperatur
+
+Abgastemperatur
+
+Sauerstoffgehalt im Abgas
+
+Druckdifferenz
+
+Ermittelter Staubgehalt im Abgas unter Angabe der Messunsicherheit
+
+Ermittelter Kohlenstoffmonoxidgehalt im Abgas unter Angabe der Messunsicherheit
+
+Für die Anlage relevante Grenzwerte dieser Verordnung
+
+Sonstige Überwachungstätigkeiten
+
+Ermittelter Feuchtigkeitsgehalt der in § 3 Absatz 1 Nummer 4, 5 und 6 bis 8 genannten Brennstoffe
+
+Information über die Überprüfung der Anforderungen nach § 4 Absatz 1
+
+Nur bei Inbetriebnahme
+
+Information über die Durchführung einer Beratung nach § 4 Absatz 8
+
+Information über die Überprüfung der Anforderungen nach § 4 Absatz 3 und 6, § 6 Absatz 1 (Herstellerbescheinigungen)
+
+### Anlage 3 — (zu § 2 Nummer 11, § 6) Bestimmung des Nutzungsgrades und des Stickstoffoxidgehaltes unter Prüfbedingungen
+
+(Fundstelle: BGBl. I 2010, 54)
 
 1. Bestimmung des Nutzungsgrades
 
@@ -446,12 +799,68 @@ Der Bundesrat hat zugestimmt.
 
 2.3 Für die Kalibrierung der Messgeräte sind zertifizierte Kalibriergase zu verwenden. Bei Gasbrennern und bei Gasbrenner-Kessel-Kombinationen ist als Prüfgas G20 (Methan) zu verwenden.
 
-2.4 Die Anforderungen an den Stickstoffoxidgehalt des Abgases gelten als eingehalten, wenn unter Berücksichtigung der Messtoleranzen nach DIN EN 267, Ausgabe November 1999, a)bei einstufigen Brennern die in den Prüfpunkten des Arbeitsfeldes ermittelten Werte die festgelegten Grenzwerte nicht überschreiten,b)bei Kesseln und Kessel-Brenner-Einheiten der nach DIN EN 303-5, Ausgabe Juni 1999, sowie bei mehrstufigen oder modulierenden Brennern der in Anlehnung an diese Norm ermittelte Norm-Emissionsfaktor EN die festgelegten Grenzwerte nicht überschreitet. bei einstufigen Brennern die in den Prüfpunkten des Arbeitsfeldes ermittelten Werte die festgelegten Grenzwerte nicht überschreiten, bei Kesseln und Kessel-Brenner-Einheiten der nach DIN EN 303-5, Ausgabe Juni 1999, sowie bei mehrstufigen oder modulierenden Brennern der in Anlehnung an diese Norm ermittelte Norm-Emissionsfaktor EN die festgelegten Grenzwerte nicht überschreitet.
+2.4 Die Anforderungen an den Stickstoffoxidgehalt des Abgases gelten als eingehalten, wenn unter Berücksichtigung der Messtoleranzen nach DIN EN 267, Ausgabe November 1999,
 
-### Anlage 4 — (zu § 3 Absatz 5 Nummer 2, § 4 Absatz 3, 5 und 7, § 26 Absatz 1 Satz 2 Nummer 2, Absatz 6)
+a) bei einstufigen Brennern die in den Prüfpunkten des Arbeitsfeldes ermittelten Werte die festgelegten Grenzwerte nicht überschreiten,
 
-1. Emissionsgrenzwerte und Mindestwirkungsgrade für Einzelraumfeuerungsanlagen für feste Brennstoffe (Anforderungen bei der Typprüfung)Stufe 1: Errichtung ab dem 22. März 2010Stufe 2: Errichtung nach dem 31. Dezember 2014Errichtung ab dem 22. März 2010FeuerstättenartTechnische RegelnCO [g/m3]Staub [g/m3]CO [g/m3]Staub [g/m3]Mindest-wirkungsgrad [%]Raumheizer mit FlachfeuerungDIN EN 13240 (Ausgabe Oktober 2005) Zeitbrand2,00,0751,250,0473Raumheizer mit FüllfeuerungDIN EN 13240 (Ausgabe Oktober 2005) Dauerbrand2,50,0751,250,0470Speichereinzel-feuerstättenDIN EN 15250/A1 (Ausgabe Juni 2007)2,00,0751,250,0475Kamineinsätze (geschlossene Betriebsweise)DIN EN 13229 (Ausgabe Oktober 2005)2,00,0751,250,0475Kachelofeneinsätze mit FlachfeuerungDIN EN 13229/A1 (Ausgabe Oktober 2005)2,00,0751,250,0480Kachelofeneinsätze mit FüllfeuerungDIN EN 13229/A1 (Ausgabe Oktober 2005)2,50,0751,250,0480HerdeDIN EN 12815 (Ausgabe September 2005)3,00,0751,500,0470HeizungsherdeDIN EN 12815 (Ausgabe September 2005)3,50,0751,500,0475Pelletöfen ohne WassertascheDIN EN 14785 (Ausgabe September 2006)0,400,050,250,0385Pelletöfen mit WassertascheDIN EN 14785 (Ausgabe September 2006)0,400,030,250,0290. Sonstige Einzelraumfeuerungsanlagen zum Beheizen, die nicht einer in der Tabelle genannten Feuerstättenart bzw. technischen Regeln zuzuordnen sind, müssen die Anforderungen der Raumheizer mit Flachfeuerung (DIN EN 13240, Ausgabe Oktober 2005) einhalten. Sonstige Einzelraumfeuerungsanlagen zum Kochen und Backen bzw. zum Kochen, Backen und Heizen, die nicht einer in der Tabelle genannten Feuerstättenart bzw. technischen Regeln unterzuordnen sind, müssen die Anforderungen für Herde (DIN EN 12815, Ausgabe September 2005) einhalten. Typprüfungen können nur von benannten Stellen durchgeführt werden, die Prüfungen entsprechend den Normen nach der Richtlinie 89/106/EWG des Rates vom 21. Dezember 1988 zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über Bauprodukte (ABl. L 40 vom 11.2.1989, S. 12), die zuletzt durch die Verordnung (EG) Nr. 1882/2003 (ABl. L 284 vom 31.10.2003, S. 1) geändert worden ist, durchführen dürfen.
+b) bei Kesseln und Kessel-Brenner-Einheiten der nach DIN EN 303-5, Ausgabe Juni 1999, sowie bei mehrstufigen oder modulierenden Brennern der in Anlehnung an diese Norm ermittelte Norm-Emissionsfaktor EN die festgelegten Grenzwerte nicht überschreitet.
 
-2. Grenzwerte für Anlagen mit den in § 3 Absatz 1 Nummer 8 und 13 genannten Brennstoffen (Anforderungen bei der Typprüfung) Dioxine und Furane: 0,1 ng/m3 Stickstoffoxide: Anlagen, die ab dem 22. März 2010 errichtet werden: 0,6 g/m3 Anlagen, die nach dem 31. Dezember 2014 errichtet werden: 0,5 g/m3 Kohlenstoffmonoxid: 0,25 g/m3.
+### Anlage 4 — (zu § 3 Absatz 5 Nummer 2, § 4 Absatz 3, 5 und 7, § 26 Absatz 1 Satz 2 Nummer 2, Absatz 6) Anforderungen bei der Typprüfung
 
-3. Durchführung der Messungen und Bestimmung des Wirkungsgrades:3.1KohlenstoffmonoxidDie Ermittlung der Kohlenstoffmonoxidemissionen erfolgt bei Nennwärmeleistung als Mittelwert über die Abbrandperiode nach den entsprechenden Normen. Bei Anlagen für Brennstoffe nach § 3 Absatz 1 Nummer 8 erfolgt die Messung der Kohlenstoffmonoxidemissionen parallel zur Messung der Stickstoffoxidemissionen.3.2StaubDie Ermittlung der staubförmigen Emissionen erfolgt bei Nennwärmeleistung als Halbstundenmittelwert (Messbeginn drei Minuten nach Brennstoffaufgabe) nach VDI 2066 Blatt 1, Ausgabe November 2006, oder nach dem Zertifizierungsprogramm DINplus in Anlehnung an VDI 2066 Blatt 1, Ausgabe November 2006. Andere Verfahren können bei Gleichwertigkeit ebenso angewendet werden.3.3WirkungsgradDie Bestimmung des Wirkungsgrades erfolgt bei Nennwärmeleistung über Abgasverlust und Brennstoffdurchsatz nach den entsprechenden Normen.3.4StickstoffoxideDie Ermittlung erfolgt nach DIN EN 14792, Ausgabe April 2006. Die Probenahmedauer beträgt eine halbe Stunde bei Nennwärmeleistung; es sind mindestens drei Bestimmungen für jede Brennstoffart durchzuführen.3.5Dioxine und FuraneDie Ermittlung erfolgt nach DIN EN 1948, Ausgabe Juni 2006. Die Probenahmedauer beträgt sechs Stunden bei Nennwärmeleistung; es sind mindestens drei Bestimmungen für jede Brennstoffart durchzuführen. Kohlenstoffmonoxid Die Ermittlung der Kohlenstoffmonoxidemissionen erfolgt bei Nennwärmeleistung als Mittelwert über die Abbrandperiode nach den entsprechenden Normen. Bei Anlagen für Brennstoffe nach § 3 Absatz 1 Nummer 8 erfolgt die Messung der Kohlenstoffmonoxidemissionen parallel zur Messung der Stickstoffoxidemissionen. Staub Die Ermittlung der staubförmigen Emissionen erfolgt bei Nennwärmeleistung als Halbstundenmittelwert (Messbeginn drei Minuten nach Brennstoffaufgabe) nach VDI 2066 Blatt 1, Ausgabe November 2006, oder nach dem Zertifizierungsprogramm DINplus in Anlehnung an VDI 2066 Blatt 1, Ausgabe November 2006. Andere Verfahren können bei Gleichwertigkeit ebenso angewendet werden. Wirkungsgrad Die Bestimmung des Wirkungsgrades erfolgt bei Nennwärmeleistung über Abgasverlust und Brennstoffdurchsatz nach den entsprechenden Normen. Stickstoffoxide Die Ermittlung erfolgt nach DIN EN 14792, Ausgabe April 2006. Die Probenahmedauer beträgt eine halbe Stunde bei Nennwärmeleistung; es sind mindestens drei Bestimmungen für jede Brennstoffart durchzuführen. Dioxine und Furane Die Ermittlung erfolgt nach DIN EN 1948, Ausgabe Juni 2006. Die Probenahmedauer beträgt sechs Stunden bei Nennwärmeleistung; es sind mindestens drei Bestimmungen für jede Brennstoffart durchzuführen.
+(Fundstelle: BGBl. I 2010, 55 - 56)
+
+1. Emissionsgrenzwerte und Mindestwirkungsgrade für Einzelraumfeuerungsanlagen für feste Brennstoffe (Anforderungen bei der Typprüfung)
+
+|  |  | Stufe 1: Errichtung ab dem 22. März 2010 | Stufe 2: Errichtung nach dem 31. Dezember 2014 | Errichtung ab dem 22. März 2010 |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Feuerstättenart | Technische Regeln | CO [g/m³] | Staub [g/m³] | CO [g/m³] | Staub [g/m³] | Mindest- wirkungsgrad [%] |
+| Raumheizer mit Flachfeuerung | DIN EN 13240 (Ausgabe Oktober 2005) Zeitbrand | 2,0 | 0,075 | 1,25 | 0,04 | 73 |
+| Raumheizer mit Füllfeuerung | DIN EN 13240 (Ausgabe Oktober 2005) Dauerbrand | 2,5 | 0,075 | 1,25 | 0,04 | 70 |
+| Speichereinzel- feuerstätten | DIN EN 15250/A1 (Ausgabe Juni 2007) | 2,0 | 0,075 | 1,25 | 0,04 | 75 |
+| Kamineinsätze (geschlossene Betriebsweise) | DIN EN 13229 (Ausgabe Oktober 2005) | 2,0 | 0,075 | 1,25 | 0,04 | 75 |
+| Kachelofeneinsätze mit Flachfeuerung | DIN EN 13229/A1 (Ausgabe Oktober 2005) | 2,0 | 0,075 | 1,25 | 0,04 | 80 |
+| Kachelofeneinsätze mit Füllfeuerung | DIN EN 13229/A1 (Ausgabe Oktober 2005) | 2,5 | 0,075 | 1,25 | 0,04 | 80 |
+| Herde | DIN EN 12815 (Ausgabe September 2005) | 3,0 | 0,075 | 1,50 | 0,04 | 70 |
+| Heizungsherde | DIN EN 12815 (Ausgabe September 2005) | 3,5 | 0,075 | 1,50 | 0,04 | 75 |
+| Pelletöfen ohne Wassertasche | DIN EN 14785 (Ausgabe September 2006) | 0,40 | 0,05 | 0,25 | 0,03 | 85 |
+| Pelletöfen mit Wassertasche | DIN EN 14785 (Ausgabe September 2006) | 0,40 | 0,03 | 0,25 | 0,02 | 90 |
+
+.
+
+Sonstige Einzelraumfeuerungsanlagen zum Beheizen, die nicht einer in der Tabelle genannten Feuerstättenart bzw. technischen Regeln zuzuordnen sind, müssen die Anforderungen der Raumheizer mit Flachfeuerung (DIN EN 13240, Ausgabe Oktober 2005) einhalten.
+
+Sonstige Einzelraumfeuerungsanlagen zum Kochen und Backen bzw. zum Kochen, Backen und Heizen, die nicht einer in der Tabelle genannten Feuerstättenart bzw. technischen Regeln unterzuordnen sind, müssen die Anforderungen für Herde (DIN EN 12815, Ausgabe September 2005) einhalten.
+
+Typprüfungen können nur von benannten Stellen durchgeführt werden, die Prüfungen entsprechend den Normen nach der Richtlinie 89/106/EWG des Rates vom 21. Dezember 1988 zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über Bauprodukte (ABl. L 40 vom 11.2.1989, S. 12), die zuletzt durch die Verordnung (EG) Nr. 1882/2003 (ABl. L 284 vom 31.10.2003, S. 1) geändert worden ist, durchführen dürfen.
+
+2. Grenzwerte für Anlagen mit den in § 3 Absatz 1 Nummer 8 und 13 genannten Brennstoffen (Anforderungen bei der Typprüfung)
+
+Dioxine und Furane: 0,1 ng/m³
+
+Stickstoffoxide: Anlagen, die ab dem 22. März 2010 errichtet werden: 0,6 g/m³
+
+Anlagen, die nach dem 31. Dezember 2014 errichtet werden: 0,5 g/m³
+
+Kohlenstoffmonoxid: 0,25 g/m³.
+
+3. Durchführung der Messungen und Bestimmung des Wirkungsgrades:
+
+3.1 Kohlenstoffmonoxid
+
+Die Ermittlung der Kohlenstoffmonoxidemissionen erfolgt bei Nennwärmeleistung als Mittelwert über die Abbrandperiode nach den entsprechenden Normen. Bei Anlagen für Brennstoffe nach § 3 Absatz 1 Nummer 8 erfolgt die Messung der Kohlenstoffmonoxidemissionen parallel zur Messung der Stickstoffoxidemissionen.
+
+3.2 Staub
+
+Die Ermittlung der staubförmigen Emissionen erfolgt bei Nennwärmeleistung als Halbstundenmittelwert (Messbeginn drei Minuten nach Brennstoffaufgabe) nach VDI 2066 Blatt 1, Ausgabe November 2006, oder nach dem Zertifizierungsprogramm DINplus in Anlehnung an VDI 2066 Blatt 1, Ausgabe November 2006. Andere Verfahren können bei Gleichwertigkeit ebenso angewendet werden.
+
+3.3 Wirkungsgrad
+
+Die Bestimmung des Wirkungsgrades erfolgt bei Nennwärmeleistung über Abgasverlust und Brennstoffdurchsatz nach den entsprechenden Normen.
+
+3.4 Stickstoffoxide
+
+Die Ermittlung erfolgt nach DIN EN 14792, Ausgabe April 2006. Die Probenahmedauer beträgt eine halbe Stunde bei Nennwärmeleistung; es sind mindestens drei Bestimmungen für jede Brennstoffart durchzuführen.
+
+3.5 Dioxine und Furane
+
+Die Ermittlung erfolgt nach DIN EN 1948, Ausgabe Juni 2006. Die Probenahmedauer beträgt sechs Stunden bei Nennwärmeleistung; es sind mindestens drei Bestimmungen für jede Brennstoffart durchzuführen.

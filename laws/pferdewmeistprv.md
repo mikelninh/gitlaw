@@ -21,11 +21,61 @@ Auf Grund des § 53 Absatz 3 in Verbindung mit Absatz 2 des Berufsbildungsgesetz
 
 (3) Durch die Erweiterung der beruflichen Handlungsfähigkeit soll der Pferdewirtschaftsmeister oder die Pferdewirtschaftsmeisterin in der Lage sein, die in den drei Bereichen (Nummern 1 bis 3) genannten Aufgaben wirtschaftlich und nachhaltig in unterschiedlich strukturierten Unternehmen der Pferdewirtschaft oder der Landwirtschaft mit Pferdehaltung wahrzunehmen, diese Unternehmen eigenverantwortlich zu führen und Leitungsaufgaben auszuüben sowie auf sich verändernde Anforderungen und Rahmenbedingungen zu reagieren:
 
-1. Pferdehaltung, Pferdeeinsatz, Pferdezucht und Dienstleistungen: a)Planen, Kalkulieren und Organisieren der Pferdehaltung, der Pferdezucht, des Einsatzes von Pferden, der Ausbildung von Pferden und Kunden sowie sonstiger Dienstleistungen, des Personal- und Technikeinsatzes sowie der Öffentlichkeitsarbeit unter Beachtung der Betriebsverhältnisse und der Anforderungen des Marktes,b)Entwickeln und Umsetzen von betrieblichen Qualitäts- und Quantitätsvorgaben,c)Entscheiden über Art, Umfang, Zielsetzung und Zeitpunkt betrieblicher Maßnahmen und Abläufe,d)Durchführen, Kontrollieren und Bewerten der Maßnahmen und Arbeiten unter Beachtung von Nachhaltigkeitsaspekten einschließlich des Umwelt- und Verbraucherschutzes, der Anforderungen des Marktes und der Belange des Gesundheitsschutzes, der Unfallverhütung, des Tierschutzes, der Tierhygiene und des Tierwohls,e)Vermarkten von Pferden, betrieblichen Dienstleistungen und Produkten,f)Vorbereiten und Durchführen der erforderlichen Maßnahmen des Arbeits- und Gesundheitsschutzes in Zusammenarbeit mit den mit der Arbeitssicherheit befassten Stellen; Planen, Kalkulieren und Organisieren der Pferdehaltung, der Pferdezucht, des Einsatzes von Pferden, der Ausbildung von Pferden und Kunden sowie sonstiger Dienstleistungen, des Personal- und Technikeinsatzes sowie der Öffentlichkeitsarbeit unter Beachtung der Betriebsverhältnisse und der Anforderungen des Marktes, Entwickeln und Umsetzen von betrieblichen Qualitäts- und Quantitätsvorgaben, Entscheiden über Art, Umfang, Zielsetzung und Zeitpunkt betrieblicher Maßnahmen und Abläufe, Durchführen, Kontrollieren und Bewerten der Maßnahmen und Arbeiten unter Beachtung von Nachhaltigkeitsaspekten einschließlich des Umwelt- und Verbraucherschutzes, der Anforderungen des Marktes und der Belange des Gesundheitsschutzes, der Unfallverhütung, des Tierschutzes, der Tierhygiene und des Tierwohls, Vermarkten von Pferden, betrieblichen Dienstleistungen und Produkten, Vorbereiten und Durchführen der erforderlichen Maßnahmen des Arbeits- und Gesundheitsschutzes in Zusammenarbeit mit den mit der Arbeitssicherheit befassten Stellen;
+1. Pferdehaltung, Pferdeeinsatz, Pferdezucht und Dienstleistungen:
 
-2. Betriebs- und Unternehmensführung: a)Entwickeln von Zielen, Konzepten und Maßnahmen für die Pferdehaltung, die Pferdezucht, den Einsatz von Pferden, die Ausbildung von Pferden und Kunden, für sonstige Dienstleistungen sowie für das Vermarkten von Pferden, Dienstleistungen und Produkten unter Beachtung der Betriebsverhältnisse und der Anforderungen des Marktes,b)Analysieren und Planen der betrieblichen Abläufe und der Betriebsorganisation nach wirtschaftlichen Gesichtspunkten und unter Beachtung sozialer, ökologischer und rechtlicher Erfordernisse sowie der Prinzipien der Nachhaltigkeit,c)kaufmännische Disposition beim Beschaffen von Betriebsmitteln und Dienstleistungen, beim Arbeits-, Material- und Maschineneinsatz sowie bei der Vermarktung von Pferden, von betrieblichen Dienstleistungen und von Produkten,d)ökonomische Kontrolle der Betriebszweige und des Gesamtbetriebes,e)Planen, Kalkulieren und Beurteilen von Investitionen,f)Zusammenarbeiten mit Marktpartnern und anderen Betrieben undg)Nutzen der Möglichkeiten von Information, Beratung und Förderung; Entwickeln von Zielen, Konzepten und Maßnahmen für die Pferdehaltung, die Pferdezucht, den Einsatz von Pferden, die Ausbildung von Pferden und Kunden, für sonstige Dienstleistungen sowie für das Vermarkten von Pferden, Dienstleistungen und Produkten unter Beachtung der Betriebsverhältnisse und der Anforderungen des Marktes, Analysieren und Planen der betrieblichen Abläufe und der Betriebsorganisation nach wirtschaftlichen Gesichtspunkten und unter Beachtung sozialer, ökologischer und rechtlicher Erfordernisse sowie der Prinzipien der Nachhaltigkeit, kaufmännische Disposition beim Beschaffen von Betriebsmitteln und Dienstleistungen, beim Arbeits-, Material- und Maschineneinsatz sowie bei der Vermarktung von Pferden, von betrieblichen Dienstleistungen und von Produkten, ökonomische Kontrolle der Betriebszweige und des Gesamtbetriebes, Planen, Kalkulieren und Beurteilen von Investitionen, Zusammenarbeiten mit Marktpartnern und anderen Betrieben und Nutzen der Möglichkeiten von Information, Beratung und Förderung;
+a) Planen, Kalkulieren und Organisieren der Pferdehaltung, der Pferdezucht, des Einsatzes von Pferden, der Ausbildung von Pferden und Kunden sowie sonstiger Dienstleistungen, des Personal- und Technikeinsatzes sowie der Öffentlichkeitsarbeit unter Beachtung der Betriebsverhältnisse und der Anforderungen des Marktes,
 
-3. Berufsausbildung und Mitarbeiterführung: a)Prüfen der betrieblichen und persönlichen Ausbildungsvoraussetzungen,b)Planen der Ausbildung unter inhaltlichen, methodischen und zeitlichen Aspekten entsprechend den Vorgaben der Ausbildungsordnung,c)Auswählen und Einstellen von Auszubildenden,d)Durchführen der Ausbildung unter Anwendung geeigneter Methoden bei der Vermittlung von Ausbildungsinhalten,e)Hinführen der Auszubildenden zu selbständigem Handeln,f)Vorbereiten auf Prüfungen,g)Informieren und Beraten über Fortbildungsmöglichkeiten,h)Auswählen und Einstellen von Mitarbeitern und Mitarbeiterinnen,i)Übertragen von Aufgaben auf Mitarbeiter und Mitarbeiterinnen entsprechend ihrer Leistungsfähigkeit, Qualifikation und Eignung,j)Anleiten und Kontrollieren von Mitarbeitern und Mitarbeiterinnen in Arbeitsprozessen,k)kooperatives Führen sowie Fördern und Motivieren von Mitarbeitern und Mitarbeiterinnen undl)Unterstützen der beruflichen Weiterbildung von Mitarbeitern und Mitarbeiterinnen. Prüfen der betrieblichen und persönlichen Ausbildungsvoraussetzungen, Planen der Ausbildung unter inhaltlichen, methodischen und zeitlichen Aspekten entsprechend den Vorgaben der Ausbildungsordnung, Auswählen und Einstellen von Auszubildenden, Durchführen der Ausbildung unter Anwendung geeigneter Methoden bei der Vermittlung von Ausbildungsinhalten, Hinführen der Auszubildenden zu selbständigem Handeln, Vorbereiten auf Prüfungen, Informieren und Beraten über Fortbildungsmöglichkeiten, Auswählen und Einstellen von Mitarbeitern und Mitarbeiterinnen, Übertragen von Aufgaben auf Mitarbeiter und Mitarbeiterinnen entsprechend ihrer Leistungsfähigkeit, Qualifikation und Eignung, Anleiten und Kontrollieren von Mitarbeitern und Mitarbeiterinnen in Arbeitsprozessen, kooperatives Führen sowie Fördern und Motivieren von Mitarbeitern und Mitarbeiterinnen und Unterstützen der beruflichen Weiterbildung von Mitarbeitern und Mitarbeiterinnen.
+b) Entwickeln und Umsetzen von betrieblichen Qualitäts- und Quantitätsvorgaben,
+
+c) Entscheiden über Art, Umfang, Zielsetzung und Zeitpunkt betrieblicher Maßnahmen und Abläufe,
+
+d) Durchführen, Kontrollieren und Bewerten der Maßnahmen und Arbeiten unter Beachtung von Nachhaltigkeitsaspekten einschließlich des Umwelt- und Verbraucherschutzes, der Anforderungen des Marktes und der Belange des Gesundheitsschutzes, der Unfallverhütung, des Tierschutzes, der Tierhygiene und des Tierwohls,
+
+e) Vermarkten von Pferden, betrieblichen Dienstleistungen und Produkten,
+
+f) Vorbereiten und Durchführen der erforderlichen Maßnahmen des Arbeits- und Gesundheitsschutzes in Zusammenarbeit mit den mit der Arbeitssicherheit befassten Stellen;
+
+2. Betriebs- und Unternehmensführung:
+
+a) Entwickeln von Zielen, Konzepten und Maßnahmen für die Pferdehaltung, die Pferdezucht, den Einsatz von Pferden, die Ausbildung von Pferden und Kunden, für sonstige Dienstleistungen sowie für das Vermarkten von Pferden, Dienstleistungen und Produkten unter Beachtung der Betriebsverhältnisse und der Anforderungen des Marktes,
+
+b) Analysieren und Planen der betrieblichen Abläufe und der Betriebsorganisation nach wirtschaftlichen Gesichtspunkten und unter Beachtung sozialer, ökologischer und rechtlicher Erfordernisse sowie der Prinzipien der Nachhaltigkeit,
+
+c) kaufmännische Disposition beim Beschaffen von Betriebsmitteln und Dienstleistungen, beim Arbeits-, Material- und Maschineneinsatz sowie bei der Vermarktung von Pferden, von betrieblichen Dienstleistungen und von Produkten,
+
+d) ökonomische Kontrolle der Betriebszweige und des Gesamtbetriebes,
+
+e) Planen, Kalkulieren und Beurteilen von Investitionen,
+
+f) Zusammenarbeiten mit Marktpartnern und anderen Betrieben und
+
+g) Nutzen der Möglichkeiten von Information, Beratung und Förderung;
+
+3. Berufsausbildung und Mitarbeiterführung:
+
+a) Prüfen der betrieblichen und persönlichen Ausbildungsvoraussetzungen,
+
+b) Planen der Ausbildung unter inhaltlichen, methodischen und zeitlichen Aspekten entsprechend den Vorgaben der Ausbildungsordnung,
+
+c) Auswählen und Einstellen von Auszubildenden,
+
+d) Durchführen der Ausbildung unter Anwendung geeigneter Methoden bei der Vermittlung von Ausbildungsinhalten,
+
+e) Hinführen der Auszubildenden zu selbständigem Handeln,
+
+f) Vorbereiten auf Prüfungen,
+
+g) Informieren und Beraten über Fortbildungsmöglichkeiten,
+
+h) Auswählen und Einstellen von Mitarbeitern und Mitarbeiterinnen,
+
+i) Übertragen von Aufgaben auf Mitarbeiter und Mitarbeiterinnen entsprechend ihrer Leistungsfähigkeit, Qualifikation und Eignung,
+
+j) Anleiten und Kontrollieren von Mitarbeitern und Mitarbeiterinnen in Arbeitsprozessen,
+
+k) kooperatives Führen sowie Fördern und Motivieren von Mitarbeitern und Mitarbeiterinnen und
+
+l) Unterstützen der beruflichen Weiterbildung von Mitarbeitern und Mitarbeiterinnen.
 
 (4) Die erfolgreich abgelegte Prüfung führt zum anerkannten Fortbildungsabschluss Pferdewirtschaftsmeister oder Pferdewirtschaftsmeisterin mit Angabe der nach § 2 gewählten Fachrichtung.
 
@@ -340,6 +390,20 @@ Für die Befreiung von einzelnen Prüfungsteilen nach § 4 oder von Prüfungen n
 ### § 19 — Bewertungen in den Prüfungen
 
 (1) Die drei Prüfungsteile nach § 4 sind gesondert zu bewerten.
+
+(2) Für die Bewertung des Prüfungsteils „Pferdehaltung, Pferdeeinsatz, Pferdezucht und Dienstleistungen“ ist eine Note aus der Bewertung des Arbeitsprojektes (§ 7) und der Bewertung der schriftlichen Prüfung (§ 8) nach folgender Formel zu bilden:
+
+[Abbildung: siehe amtliche Fassung]
+
+(3) Für die Bewertung des Prüfungsteils „Betriebs- und Unternehmensführung“ ist eine Note aus der Bewertung des Arbeitsprojektes (§ 11) und der Bewertung der schriftlichen Prüfung (§ 12) nach folgender Formel zu bilden:
+
+[Abbildung: siehe amtliche Fassung]
+
+(4) Im Prüfungsteil „Berufsausbildung und Mitarbeiterführung“ ist zunächst eine Note für die Bewertung des Abschnitts „Berufsausbildung“ aus der Bewertung der Ausbildungssituation (§ 15) und der Bewertung der schriftlichen Prüfung (§ 16) nach folgender Formel zu bilden:
+
+[Abbildung: siehe amtliche Fassung] Anschließend ist für die Bewertung des Prüfungsteils „Berufsausbildung und Mitarbeiterführung“ eine Note aus der Bewertung der Leistung im Abschnitt Berufsausbildung nach Satz 1 und der Bewertung der Fallstudie (§ 17) nach folgender Formel zu bilden:
+
+[Abbildung: siehe amtliche Fassung]
 
 (5) Über die Gesamtleistung in der Prüfung ist eine Note zu bilden; sie wird als arithmetisches Mittel aus den Noten für die einzelnen Prüfungsteile errechnet. Im Falle der Befreiung von einzelnen Prüfungsbestandteilen nach § 18 entfällt diese Verpflichtung.
 

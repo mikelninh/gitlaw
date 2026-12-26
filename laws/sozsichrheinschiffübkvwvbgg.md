@@ -1,6 +1,4 @@
-# Gesetz zu der Verwaltungsvereinbarung vom 26. November 1987 zur
-Durchführung des Übereinkommens vom 30. November 1979 über die Soziale
-Sicherheit der Rheinschiffer
+# Gesetz zu der Verwaltungsvereinbarung vom 26. November 1987 zur Durchführung des Übereinkommens vom 30. November 1979 über die Soziale Sicherheit der Rheinschiffer
 
 **Abkürzung:** SozSichRheinSchiffÜbkVwVbgG
 **Ausfertigungsdatum:** 1990-04-30

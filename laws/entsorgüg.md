@@ -3,6 +3,7 @@
 **Abkürzung:** EntsorgÜG
 **Ausfertigungsdatum:** 2017-01-27
 **Stand:** Zuletzt geändert durch Art. 2 G v. 25.6.2021 I 2137
+**Hinweis:** Das G ist gem. Bek. v. 16.6.2017 I 1676 am 16.6.2017 in Kraft getreten
 
 ---
 
@@ -28,6 +29,8 @@ Die folgenden künftigen Verpflichtungen des Betreibers einer in Anhang 1 des En
 
 2. radioaktive Abfälle aus der Aufarbeitung bestrahlter Brennelemente in Transport- und Lagerbehältern angedient werden, die den Annahmebedingungen des jeweiligen von dem Dritten nach Absatz 1 Satz 1 bestimmten Zwischenlagers entsprechen, und dies von der zuständigen Aufsichtsbehörde festgestellt wird.
 
+Bestrahlte Kernbrennstoffe aus dem Betrieb einer Anlage zur Spaltung von Kernbrennstoffen zur gewerblichen Erzeugung von Elektrizität sollen an das jeweilige am Standort befindliche Standortzwischenlager abgegeben werden. Radioaktive Abfälle aus der Aufarbeitung bestrahlter Kernbrennstoffe können nur an das von dem Dritten nach Absatz 1 Satz 1 bestimmte Zwischenlager abgegeben werden.
+
 (4) Der Betreiber einer in Anhang 1 des Entsorgungsfondsgesetzes aufgeführten Anlage zur Spaltung von Kernbrennstoffen zur gewerblichen Erzeugung von Elektrizität sowie die RWE AG für die dem Versuchsatomkraftwerk Kahl zugeordneten radioaktiven Abfälle und die EnBW Energie Baden-Württemberg AG für die dem Mehrzweckforschungsreaktor Karlsruhe zugeordneten radioaktiven Abfälle haben einen Anspruch auf die Annahme radioaktiver Abfälle mit vernachlässigbarer Wärmeentwicklung, wenn für die Anlage der nach § 7 Absatz 2 des Entsorgungsfondsgesetzes fällige Grundbetrag oder die erste Rate auf Grundlage einer nach § 7 Absatz 4 Satz 3 des Entsorgungsfondsgesetzes wirksamen Ratenzahlungsvereinbarung erfüllt wurde und die radioaktiven Abfälle den Voraussetzungen des Absatzes 5 entsprechen. Die Annahme erfolgt mit Anlieferung an das von dem Dritten nach Absatz 1 Satz 1 am Standort betriebene Lager. Wenn am Standort kein vom Dritten nach Absatz 1 Satz 1 betriebenes Lager zur Verfügung steht, gilt die Annahme zum Zeitpunkt der Feststellung der Erfüllung der Voraussetzungen des Absatzes 5 als erfolgt; die Annahme in diesem Sinne kann ab der Aufgabenübertragung an den Dritten nach Absatz 1 Satz 1, spätestens ab 1. Juli 2018 erfolgen. Im Falle einer Annahme im Sinne von Satz 3 bleibt die uneingeschränkte atomrechtliche Verantwortung für die Lagerung der radioaktiven Abfälle bis zum Transport an ein vom Dritten nach Absatz 1 Satz 1 betriebenes Lager bei dem Betreiber des Zwischenlagers. Die übergangsweise Lagerung bis zum Transport an ein vom Dritten nach Absatz 1 Satz 1 betriebenes Lager erfolgt ohne einen gesonderten finanziellen Ausgleich des Bundes an den Betreiber der Anlage.
 
 (5) Die Abgabe nach Absatz 1 Satz 1 ist nur zulässig, wenn:
@@ -35,6 +38,8 @@ Die folgenden künftigen Verpflichtungen des Betreibers einer in Anhang 1 des En
 1. radioaktive Abfälle mit vernachlässigbarer Wärmeentwicklung als Abfallgebinde angedient werden, für die der Dritte nach § 9a Absatz 3 Satz 2 zweiter Halbsatz des Atomgesetzes die Voraussetzungen für die Abgabe an den Dritten nach Absatz 1 Satz 1 festgestellt hat, und
 
 2. die radioaktiven Stoffe nicht nach den zum Zeitpunkt der Abgabe geltenden Rechtsvorschriften über die Freigabe zum Zweck der Entlassung aus der Überwachung nach dem Atomgesetz oder dem Strahlenschutzgesetz oder einer aufgrund des Atomgesetzes oder des Strahlenschutzgesetzes erlassenen Rechtsverordnung freigebbar sind.
+
+Grundlage für die Feststellung nach Satz 1 Nummer 1 sind die aufgrund von § 74 Absatz 1 Satz 2 zweiter Halbsatz der Strahlenschutzverordnung in der am 16. Juni 2017 geltenden Fassung bestehenden Anforderungen für radioaktive Abfälle mit vernachlässigbarer Wärmeentwicklung zum Zeitpunkt des Inkrafttretens dieses Gesetzes mit Ausnahme der Anforderungen, die erst zum Zeitpunkt der Anlieferung an das Endlager Konrad erfüllt werden können; dies betrifft die Herstellung der Drucklosigkeit, die Entfernung freier Flüssigkeit und die Prüfung der Funktionstüchtigkeit der Behälterdichtung. Der Betreiber einer in Anhang 1 des Entsorgungsfondsgesetzes aufgeführten Anlage zur Spaltung von Kernbrennstoffen zur gewerblichen Erzeugung von Elektrizität als Antragsteller hat Anspruch auf Erteilung eines Zwischenbescheids durch den Dritten nach § 9a Absatz 3 Satz 2 zweiter Halbsatz des Atomgesetzes, wenn die Bedingungen für die Abgabe nach Absatz 1 Satz 1 erfüllt sind.
 
 (6) Bei der Abgabe der Abfälle hat der Betreiber dem Dritten nach Absatz 1 Satz 1 die für die spätere Ablieferung an ein Endlager benötigten Abfallerzeugerdaten, die Dokumentation der Abfälle sowie alle Daten aus dem elektronischen Buchführungssystem gemäß § 2 Absatz 2 der Atomrechtlichen Entsorgungsverordnung zu übergeben.
 
@@ -63,3 +68,86 @@ Die folgenden künftigen Verpflichtungen des Betreibers einer in Anhang 1 des En
 Das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit kann im Einvernehmen mit dem Bundesministerium für Wirtschaft und Energie den Fonds nach dem Entsorgungsfondsgesetz durch Bescheid verpflichten, Zahlungen für Kosten von Maßnahmen zu leisten, die dazu dienen, die Kosten für die sichere Entsorgung radioaktiver Abfälle nach § 2 Absatz 2 des Entsorgungsfondsgesetzes nicht nur unerheblich zu reduzieren. In dem Bescheid sind insbesondere der Zahlungsbetrag, die Zahlungsmodalitäten und der Zahlungsempfänger festzusetzen.
 
 ### Anhang
+
+(Fundstelle: BGBl. I 2017, 123 - 124)
+
+Tabelle 1
+
+Zwischenlager für bestrahlte Brennelemente und radioaktive Abfälle aus der Aufarbeitung bestrahlter Kernbrennstoffe nach § 6 des Atomgesetzes (AtG), deren Genehmigungen am 1. Januar 2019 durch Gesetz auf den Dritten nach § 2 Absatz 1 Satz 1 übertragen werden
+
+Zwischenlager
+
+Biblis
+
+Brokdorf
+
+Brunsbüttel
+
+Grafenrheinfeld
+
+Grohnde
+
+Gundremmingen
+
+Isar
+
+Krümmel
+
+Emsland
+
+Neckarwestheim
+
+Obrigheim
+
+Philippsburg
+
+Unterweser
+
+Ahaus
+
+Gorleben***
+
+Tabelle 2
+
+Zwischenlager für sonstige radioaktive Abfälle, deren Genehmigungen nach § 12 Absatz 1 Nummer 3 des Strahlenschutzgesetzes (StrlSchG) am Stichtag 1. Januar 2020 durch Gesetz auf den Dritten nach § 2 Absatz 1 Satz 1 übertragen werden. Soweit Genehmigungen nach § 12 Absatz 1 Nummer 3 des Strahlenschutzgesetzes noch nicht erteilt sind, tritt der Dritte nach § 2 Absatz 1 Satz 1 als Antragsteller dem Genehmigungsverfahren bei
+
+| Standort | Zwischenlager | Genehmigung |
+| --- | --- | --- |
+| Biblis* | LAW-Lager | § 7 Absatz 1 AtG |
+| LAW 2 | § 12 Absatz 1 Nummer 3 StrlSchG |  |
+| Brunsbüttel | LasmA | § 12 Absatz 1 Nummer 3 StrlSchG |
+| Grafenrheinfeld | BeHa | § 12 Absatz 1 Nummer 3 StrlSchG |
+| Krümmel | LasmA a.Z. | § 12 Absatz 1 Nummer 3 StrlSchG |
+| Neckarwestheim | SAL GKN | § 12 Absatz 1 Nummer 3 StrlSchG |
+| Obrigheim** | Bau 39/52 | § 7 Absatz 3 AtG |
+| Philippsburg | SAL KKP | § 12 Absatz 1 Nummer 3 StrlSchG |
+| Unterweser | LUW (Lager Unterweser) | § 12 Absatz 1 Nummer 3 StrlSchG |
+| LUnA | § 12 Absatz 1 Nummer 3 StrlSchG |  |
+| Stade** | LarA (Lager für radioaktive Abfälle) | § 7 Absatz 3 AtG |
+| Würgassen | Transportbereitstellungshalle | § 12 Absatz 1 Nummer 3 StrlSchG |
+| Ahaus*** | Lagerbereich I | § 12 Absatz 1 Nummer 3 StrlSchG |
+| Gorleben*** | ALG Abfalllager Gorleben | § 12 Absatz 1 Nummer 3 StrlSchG |
+
+Tabelle 3
+
+Zwischenlager für sonstige radioaktive Abfälle, deren Betrieb durch den Fonds finanziert wird
+
+| Standort | Zwischenlager | Genehmigung |
+| --- | --- | --- |
+| Brunsbüttel | Transportbereitstellungshalle I | § 12 Absatz 1 Nummer 3 StrlSchG |
+| Transportbereitstellungshalle II | § 12 Absatz 1 Nummer 3 StrlSchG |  |
+| Neckarwestheim | Lagergebäude UKT | § 7 Absatz 1 AtG |
+| Philippsburg | Transportbereitstellunghalle | § 7 Absatz 1 AtG |
+| Mitterteich | EVU-Lagerhalle | § 12 Absatz 1 Nummer 3 StrlSchG |
+
+Soweit eine Genehmigung am 1. Januar 2019 noch nicht vorliegt, tritt der Dritte nach § 2 Absatz 1 Satz 1 dem Genehmigungsverfahren bei.
+
+Soweit die vorgesehene Verbringung der bestrahlten Brennelemente in das Standortzwischenlager Neckarwestheim nicht durchgeführt werden kann, tritt der Dritte nach § 2 Absatz 1 Satz 1 dem Genehmigungsverfahren bei.
+
+Der Genehmigungsübergang erfolgt im Rahmen gesellschaftsrechtlicher Übertragung.
+
+Die Genehmigung nach § 7 Absatz 1 AtG erstreckt sich ausschließlich auf die Lagerung sonstiger radioaktiver Abfälle.
+
+Anstelle der für die Lagerung sonstiger radioaktiver Abfälle bestehenden Genehmigungen nach § 7 Absatz 3 AtG wird ein Genehmigungsverfahren nach § 12 Absatz 1 Nummer 3 StrlSchG durch den Betreiber eingeleitet.
+
+Der Genehmigungsübergang erfolgt im Rahmen gesellschaftsrechtlicher Übertragung.

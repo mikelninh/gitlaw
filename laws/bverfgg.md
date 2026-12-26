@@ -2,12 +2,12 @@
 
 **Abkürzung:** BVerfGG
 **Ausfertigungsdatum:** 1951-03-12
-**Stand:** Neugefasst durch Bek. v. 11.8.1993 I 1473;
+**Stand:** zuletzt geändert durch Art. 3 G v. 22.12.2025 I Nr. 349
+**Hinweis:** Neugefasst durch Bek. v. 11.8.1993 I 1473;
 
 ---
 
-## I. Teil: Verfassung und Zuständigkeit des
-Bundesverfassungsgerichts
+## I. Teil: Verfassung und Zuständigkeit des Bundesverfassungsgerichts
 
 ### § 1
 
@@ -104,6 +104,10 @@ Der Bundespräsident ernennt die Gewählten.
 ### § 11
 
 (1) Die Richter des Bundesverfassungsgerichts leisten bei Antritt ihres Amtes vor dem Bundespräsidenten folgenden Eid:
+
+"Ich schwöre, daß ich als gerechter Richter allezeit das Grundgesetz der Bundesrepublik Deutschland getreulich wahren und meine richterlichen Pflichten gegenüber jedermann gewissenhaft erfüllen werde. So wahr mir Gott helfe."
+
+Wird der Eid durch eine Richterin geleistet, so treten an die Stelle der Worte "als gerechter Richter" die Worte "als gerechte Richterin".
 
 (2) Bekennt sich der Richter zu einer Religionsgemeinschaft, deren Angehörigen das Gesetz die Verwendung einer anderen Beteuerungsformel gestattet, so kann er diese gebrauchen.
 
@@ -207,6 +211,8 @@ Soweit in diesem Gesetz nichts anderes bestimmt ist, sind hinsichtlich der Öffe
 
 2. bei der öffentlichen Verkündung von Entscheidungen.
 
+Die Tonübertragung in einen Arbeitsraum für Personen, die für Presse, Hörfunk, Fernsehen oder für andere Medien berichten, kann durch Anordnung des oder der Vorsitzenden zugelassen werden.
+
 (2) Zur Wahrung schutzwürdiger Interessen der Beteiligten oder Dritter sowie eines ordnungsgemäßen Ablaufs des Verfahrens kann der oder die Vorsitzende die Aufnahmen nach Absatz 1 Satz 2 oder deren Übertragung sowie die Übertragung nach Absatz 1 Satz 3 ganz oder teilweise untersagen oder von der Einhaltung von Auflagen abhängig machen.
 
 (3) Tonaufnahmen der Verhandlung vor dem Bundesverfassungsgericht einschließlich der Verkündung von Entscheidungen können zu wissenschaftlichen und historischen Zwecken durch Senatsbeschluss zugelassen werden, wenn es sich um ein Verfahren von herausragender zeitgeschichtlicher Bedeutung für die Bundesrepublik Deutschland handelt. Zur Wahrung schutzwürdiger Interessen der Beteiligten oder Dritter oder zur Wahrung eines ordnungsgemäßen Ablaufs des Verfahrens können die Aufnahmen durch den Vorsitzenden oder die Vorsitzende teilweise untersagt werden. Die Aufnahmen sind nicht zu den Akten zu nehmen und dürfen weder herausgegeben noch für Zwecke des aufgenommenen oder eines anderen Verfahrens genutzt oder verwertet werden. Die Aufnahmen sind vom Gericht nach Abschluss des Verfahrens dem Bundesarchiv zur Übernahme anzubieten, das nach dem Bundesarchivgesetz festzustellen hat, ob den Aufnahmen ein bleibender Wert zukommt. Nimmt das Bundesarchiv die Aufnahmen nicht an, sind die Aufnahmen durch das Gericht zu löschen. § 25a Satz 2 bleibt unberührt.
@@ -282,6 +288,8 @@ Wenn das Verfahren von einer Personengruppe oder gegen eine Personengruppe beant
 4. der Übermittlungsweg zwischen einem nach Durchführung eines Identifizierungsverfahrens genutzten Postfach- und Versanddienst eines Nutzerkontos im Sinne des § 2 Absatz 5 des Onlinezugangsgesetzes und der elektronischen Poststelle des Bundesverfassungsgerichts,
 
 5. sonstige bundeseinheitliche Übermittlungswege, die durch Rechtsverordnung der Bundesregierung mit Zustimmung des Bundesrates festgelegt werden, bei denen die Authentizität und Integrität der Daten sowie die Barrierefreiheit gewährleistet sind.
+
+Für die Übermittlungswege gemäß Satz 1 Nummer 2 bis 4 gelten die näheren Regelungen der Elektronischer-Rechtsverkehr-Verordnung entsprechend.
 
 (5) Ein elektronisches Dokument ist eingegangen, sobald es auf der für den Empfang bestimmten Einrichtung des Bundesverfassungsgerichts gespeichert ist. Dem Absender ist eine automatisierte Bestätigung über den Zeitpunkt des Eingangs zu erteilen.
 
@@ -431,6 +439,8 @@ Auskunft aus oder Einsicht in Akten des Bundesverfassungsgerichts kann gewährt 
 
 2. Privatpersonen und anderen nichtöffentlichen Stellen einschließlich früherer Beteiligter nach Abschluss ihres Verfahrens, soweit sie ein berechtigtes Interesse darlegen und die datenschutzrechtlichen Belange Dritter gewahrt bleiben.
 
+Einer Unterrichtung des Betroffenen von der Übermittlung seiner Daten bedarf es nicht; die Erteilung der Auskunft und die Gewährung der Akteneinsicht sind in der Akte zu vermerken. Auskunft oder Akteneinsicht kann auch gewährt werden, soweit der Betroffene eingewilligt hat.
+
 (2) Akteneinsicht kann nur gewährt werden, wenn unter Angabe von Gründen dargelegt wird, daß die Erteilung einer Auskunft zur Erfüllung der Aufgaben der die Akteneinsicht begehrenden öffentlichen Stelle (Absatz 1 Satz 1 Nummer 1) oder zur Wahrnehmung des berechtigten Interesses der die Akteneinsicht begehenden Privatperson oder anderen nicht-öffentlichen Stelle (Absatz 1 Satz 1 Nummer 2) nicht ausreichen würde oder die Erteilung einer Auskunft einen unverhältnismäßigen Aufwand erfordern würde.
 
 (3) Aus beigezogenen Akten, die nicht Aktenbestandteil sind, dürfen Auskünfte nur erteilt werden, wenn der Antragsteller die Zustimmung der Stelle nachweist, um deren Akten es sich handelt; gleiches gilt für die Akteneinsicht.
@@ -447,8 +457,7 @@ Auskunft aus oder Einsicht in Akten des Bundesverfassungsgerichts kann gewährt 
 
 Das Bundesverfassungsgericht darf in einem verfassungsgerichtlichen Verfahren zu den Akten gelangte personenbezogene Daten für ein anderes verfassungsgerichtliches Verfahren verarbeiten.
 
-## Erster Abschnitt: Verfahren in den Fällen des
-§ 13 Nr. 1
+## Erster Abschnitt: Verfahren in den Fällen des § 13 Nr. 1
 
 ### § 36
 
@@ -514,8 +523,7 @@ Das Bundesverfassungsgericht gibt dem Vertretungsberechtigten (§ 44) Gelegenhei
 
 Die Vorschriften der §§ 38 und 41 gelten entsprechend.
 
-## Dritter Abschnitt: Verfahren in den Fällen
-des § 13 Nr. 3
+## Dritter Abschnitt: Verfahren in den Fällen des § 13 Nr. 3
 
 ### § 48
 
@@ -525,8 +533,7 @@ des § 13 Nr. 3
 
 (3) Erweist sich bei Prüfung der Beschwerde einer wahlberechtigten Person oder einer Gruppe von wahlberechtigten Personen, dass deren Rechte verletzt wurden, stellt das Bundesverfassungsgericht diese Verletzung fest, wenn es nicht die Wahl für ungültig erklärt.
 
-## Vierter Abschnitt: Verfahren in den Fällen
-des § 13 Nr. 4
+## Vierter Abschnitt: Verfahren in den Fällen des § 13 Nr. 4
 
 ### § 49
 
@@ -586,8 +593,7 @@ Das Bundesverfassungsgericht kann nach Erhebung der Anklage durch einstweilige A
 
 Eine Ausfertigung des Urteils samt Gründen ist dem Bundestag, dem Bundesrat und der Bundesregierung zu übersenden.
 
-## Fünfter Abschnitt: Verfahren in den Fällen
-des § 13 Nr. 9
+## Fünfter Abschnitt: Verfahren in den Fällen des § 13 Nr. 9
 
 ### § 58
 
@@ -625,8 +631,7 @@ Solange ein Verfahren vor dem Bundesverfassungsgericht anhängig ist, wird das w
 
 Soweit gemäß Artikel 98 Abs. 5 Satz 2 des Grundgesetzes fortgeltendes Landesverfassungsrecht nichts Abweichendes bestimmt, gelten die Vorschriften dieses Abschnitts auch, wenn das Gesetz eines Landes für Landesrichter eine dem Artikel 98 Abs. 2 des Grundgesetzes entsprechende Regelung trifft.
 
-## Sechster Abschnitt: Verfahren in den Fällen
-des § 13 Nr. 5
+## Sechster Abschnitt: Verfahren in den Fällen des § 13 Nr. 5
 
 ### § 63
 
@@ -660,10 +665,11 @@ In Verfahren nach § 13 Nr. 5 in Verbindung mit § 2 Abs. 3 des Untersuchungsaus
 
 Das Bundesverfassungsgericht stellt in seiner Entscheidung fest, ob die beanstandete Maßnahme oder Unterlassung des Antragsgegners gegen eine Bestimmung des Grundgesetzes verstößt. Die Bestimmung ist zu bezeichnen. Das Bundesverfassungsgericht kann in der Entscheidungsformel zugleich eine für die Auslegung der Bestimmung des Grundgesetzes erhebliche Rechtsfrage entscheiden, von der die Feststellung gemäß Satz 1 abhängt.
 
-## Siebenter Abschnitt: Verfahren in den Fällen
-des § 13 Nr. 7
+## Siebenter Abschnitt: Verfahren in den Fällen des § 13 Nr. 7
 
 ### § 68
+
+Antragsteller und Antragsgegner können nur sein: für den Bund die Bundesregierung, für ein Land die Landesregierung.
 
 ### § 69
 
@@ -673,18 +679,23 @@ Die Vorschriften der §§ 64 bis 67 gelten entsprechend.
 
 Der Beschluß des Bundesrates nach Artikel 84 Abs. 4 Satz 1 des Grundgesetzes kann nur binnen eines Monats nach der Beschlußfassung angefochten werden.
 
-## Achter Abschnitt: Verfahren in den Fällen des
-§ 13 Nr. 8
+## Achter Abschnitt: Verfahren in den Fällen des § 13 Nr. 8
 
 ### § 71
 
 (1) Antragsteller und Antragsgegner können nur sein
 
-1. bei öffentlich-rechtlichen Streitigkeiten gemäß Artikel 94 Absatz 1 Nummer 4 des Grundgesetzes zwischen dem Bund und den Ländern: die Bundesregierung und die Landesregierungen;
+1. bei öffentlich-rechtlichen Streitigkeiten gemäß Artikel 94 Absatz 1 Nummer 4 des Grundgesetzes zwischen dem Bund und den Ländern:
 
-2. bei öffentlich-rechtlichen Streitigkeiten gemäß Artikel 94 Absatz 1 Nummer 4 des Grundgesetzes zwischen den Ländern: die Landesregierungen;
+die Bundesregierung und die Landesregierungen;
 
-3. bei öffentlich-rechtlichen Streitigkeiten gemäß Artikel 94 Absatz 1 Nummer 4 des Grundgesetzes innerhalb eines Landes: die obersten Organe des Landes und die in der Landesverfassung oder in der Geschäftsordnung eines obersten Organs des Landes mit eigenen Rechten ausgestatteten Teile dieser Organe, wenn sie durch den Streitgegenstand in ihren Rechten oder Zuständigkeiten unmittelbar berührt sind.
+2. bei öffentlich-rechtlichen Streitigkeiten gemäß Artikel 94 Absatz 1 Nummer 4 des Grundgesetzes zwischen den Ländern:
+
+die Landesregierungen;
+
+3. bei öffentlich-rechtlichen Streitigkeiten gemäß Artikel 94 Absatz 1 Nummer 4 des Grundgesetzes innerhalb eines Landes:
+
+die obersten Organe des Landes und die in der Landesverfassung oder in der Geschäftsordnung eines obersten Organs des Landes mit eigenen Rechten ausgestatteten Teile dieser Organe, wenn sie durch den Streitgegenstand in ihren Rechten oder Zuständigkeiten unmittelbar berührt sind.
 
 (2) Die Vorschrift des § 64 Abs. 3 gilt entsprechend.
 
@@ -700,8 +711,7 @@ Der Beschluß des Bundesrates nach Artikel 84 Abs. 4 Satz 1 des Grundgesetzes ka
 
 (2) In dem Verfahren nach § 71 Abs. 1 Nr. 3 stellt das Bundesverfassungsgericht fest, ob die beanstandete Maßnahme oder Unterlassung des Antragsgegners gegen eine Bestimmung der Landesverfassung verstößt. Die Vorschriften des § 67 Satz 2 und 3 gelten entsprechend.
 
-## Neunter Abschnitt: Verfahren in den Fällen
-des § 13 Nr. 10
+## Neunter Abschnitt: Verfahren in den Fällen des § 13 Nr. 10
 
 ### § 73
 
@@ -717,8 +727,7 @@ Bestimmt das Landesrecht nicht, welchen Inhalt und welche Wirkung die Entscheidu
 
 Für das Verfahren gelten die allgemeinen Vorschriften des II. Teiles dieses Gesetzes entsprechend.
 
-## Zehnter Abschnitt: Verfahren in den Fällen
-des § 13 Nr. 6 und 6a
+## Zehnter Abschnitt: Verfahren in den Fällen des § 13 Nr. 6 und 6a
 
 ### § 76
 
@@ -738,6 +747,8 @@ Das Bundesverfassungsgericht gibt
 
 2. in den Fällen des § 76 Abs. 2 dem Bundestag, dem Bundesrat, der Bundesregierung sowie den Volksvertretungen und Regierungen der Länder
 
+binnen einer zu bestimmenden Frist Gelegenheit zur Äußerung.
+
 ### § 78
 
 Kommt das Bundesverfassungsgericht zu der Überzeugung, daß Bundesrecht mit dem Grundgesetz oder Landesrecht mit dem Grundgesetz oder dem sonstigen Bundesrecht unvereinbar ist, so erklärt es das Gesetz für nichtig. Sind weitere Bestimmungen des gleichen Gesetzes aus denselben Gründen mit dem Grundgesetz oder sonstigem Bundesrecht unvereinbar, so kann sie das Bundesverfassungsgericht gleichfalls für nichtig erklären.
@@ -748,8 +759,7 @@ Kommt das Bundesverfassungsgericht zu der Überzeugung, daß Bundesrecht mit dem
 
 (2) Im übrigen bleiben vorbehaltlich der Vorschrift des § 95 Abs. 2 oder einer besonderen gesetzlichen Regelung die nicht mehr anfechtbaren Entscheidungen, die auf einer gemäß § 78 für nichtig erklärten Norm beruhen, unberührt. Die Vollstreckung aus einer solchen Entscheidung ist unzulässig. Soweit die Zwangsvollstreckung nach den Vorschriften der Zivilprozeßordnung durchzuführen ist, gilt die Vorschrift des § 767 der Zivilprozeßordnung entsprechend. Ansprüche aus ungerechtfertigter Bereicherung sind ausgeschlossen.
 
-## Elfter Abschnitt: Verfahren in den Fällen des
-§ 13 Nr. 11 und 11a
+## Elfter Abschnitt: Verfahren in den Fällen des § 13 Nr. 11 und 11a
 
 ### § 80
 
@@ -785,8 +795,7 @@ Die Kammer kann durch einstimmigen Beschluß die Unzulässigkeit eines Antrages 
 
 (3) Das Bundesverfassungsgericht kann ohne mündliche Verhandlung entscheiden.
 
-## Zwölfter Abschnitt: Verfahren in den Fällen
-des § 13 Nr. 12
+## Zwölfter Abschnitt: Verfahren in den Fällen des § 13 Nr. 12
 
 ### § 83
 
@@ -798,8 +807,7 @@ des § 13 Nr. 12
 
 Die Vorschriften der §§ 80 und 82 Abs. 3 gelten entsprechend.
 
-## Dreizehnter Abschnitt: Verfahren in den Fällen
-des § 13 Nr. 13
+## Dreizehnter Abschnitt: Verfahren in den Fällen des § 13 Nr. 13
 
 ### § 85
 
@@ -809,8 +817,7 @@ des § 13 Nr. 13
 
 (3) Das Bundesverfassungsgericht entscheidet nur über die Rechtsfrage.
 
-## Vierzehnter Abschnitt: Verfahren in den Fällen des
-§ 13 Nr. 14
+## Vierzehnter Abschnitt: Verfahren in den Fällen des § 13 Nr. 14
 
 ### § 86
 
@@ -832,8 +839,7 @@ Die Vorschrift des § 82 gilt entsprechend.
 
 Das Bundesverfassungsgericht spricht aus, ob das Gesetz ganz oder teilweise in dem gesamten Bundesgebiet oder einem bestimmten Teil des Bundesgebiets als Bundesrecht fortgilt.
 
-## Fünfzehnter Abschnitt: Verfahren in den Fällen
-des § 13 Nr. 8a
+## Fünfzehnter Abschnitt: Verfahren in den Fällen des § 13 Nr. 8a
 
 ### § 90
 

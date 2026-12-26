@@ -30,6 +30,8 @@ Auf Grund des § 4 Abs. 4 und des § 18 Abs. 2 und 3 des Kraftfahrsachverständi
 
 6. Organisation der Verkehrsverwaltung in Bund und Ländern.
 
+Für Bewerber um die amtliche Anerkennung als Sachverständiger mit Teilbefugnissen, als Prüfer und als Prüfer mit Teilbefugnissen können die Ausbildungsgebiete nach Maßgabe ihrer künftigen Befugnisse eingeschränkt werden.
+
 (4) Für die Ausbildung nach Absatz 3 ist von der Technischen Prüfstelle ein Ausbildungsplan umzusetzen, der den Vorgaben eines im Verkehrsblatt vom Bundesministerium für Verkehr und digitale Infrastruktur im Benehmen mit den zuständigen obersten Landesbehörden bekannt gemachten Rahmenlehrplanes für amtlich anerkannte Sachverständige oder Prüfer entspricht.
 
 (5) Der Bewerber hat über seinen Ausbildungsgang Wochenberichte anzufertigen, die er seinem Ausbildungsleiter vorzulegen hat. Der Ausbildungsleiter stellt dem Bewerber während der Ausbildungszeit mindestens zwei schriftliche Hausarbeiten aus dem Bereich seiner künftigen Befugnisse. Diese Arbeiten sind vom Ausbildungsleiter zu beurteilen und dem Antrag auf Zulassung zur Prüfung beizufügen. Auf Verlangen der Anerkennungsbehörde sind die Wochenberichte beizufügen.
@@ -82,6 +84,8 @@ Die Prüfung umfaßt einen praktischen, einen schriftlichen und einen mündliche
 
 3. Tätigkeit des Sachverständigen.
 
+Darin eingeschlossen ist der Nachweis, daß der Bewerber mit den Gefahren des Straßenverkehrs und den zu ihrer Abwehr erforderlichen Verhaltensweisen vertraut ist.
+
 (2) Für den Bewerber um die amtliche Anerkennung als Sachverständiger mit Teilbefugnissen oder als Prüfer gilt Absatz 1 entsprechend; jedoch genügen hinreichende Kenntnisse der Kraftfahrzeugtechnik und der maßgebenden gesetzlichen Vorschriften. Bei der Anerkennung als Prüfer mit Teilbefugnissen genügen die Kenntnisse des für seine Befugnisse erforderlichen Wissensstoffs.
 
 (3) Im schriftlichen Teil der Prüfung hat der Bewerber unter Aufsicht aus den Fachgebieten des Absatzes 1 je eine Aufgabe zu behandeln. Die drei Aufgaben sind in längstens fünf Stunden Dauer in übersichtlicher Form zu behandeln. Eine Ergänzung durch Handskizzen kann verlangt werden.
@@ -95,6 +99,16 @@ Der mündliche Teil der Prüfung dient dem zusammenfassenden Nachweis des Fachwi
 ### § 9 — Bewertung der Prüfung
 
 (1) Der praktische Teil der Prüfung ist als bestanden oder als nicht bestanden zu bewerten.
+
+(2) Im schriftlichen und mündlichen Teil sind die drei Fachgebiete jeweils getrennt zu bewerten. Für jedes Fachgebiet sind aus den Einzelnoten des schriftlichen und mündlichen Teils Gesamtnoten zu bilden. Es ist nach folgenden Noten zu bewerten:
+
+| sehr gut | (1) = eine besonders hervorragende Leistung; |
+| --- | --- |
+| gut | (2) = eine erheblich über dem Durchschnitt liegende Leistung; |
+| befriedigend | (3) = eine über dem Durchschnitt liegende Leistung; |
+| ausreichend | (4) = eine Leistung, die durchschnittlichen Anforderungen entspricht; |
+| mangelhaft | (5) = eine Leistung mit erheblichen Mängeln; |
+| ungenügend | (6) = eine völlig unbrauchbare Leistung. |
 
 ### § 10 — Bestehen der Prüfung
 
@@ -117,6 +131,8 @@ Die Gesamtprüfung ist bestanden, wenn
 1. der Bewerber den praktischen Teil der Prüfung nicht bestanden hat oder
 
 2. die Leistungen des Bewerbers im schriftlichen oder mündlichen Teil der Prüfung in einem Fachgebiet mit der Einzelnote "ungenügend" bewertet worden sind.
+
+Die Prüfung gilt auch in diesen Fällen als nicht bestanden.
 
 (4) Hat der Bewerber die Prüfung nicht bestanden, so entscheidet der Prüfungsausschuß, ob der praktische Teil oder Leistungen in einzelnen Fachgebieten auf die Wiederholungsprüfung angerechnet werden können. Es dürfen jedoch nur Leistungen in Fachgebieten angerechnet werden, die mindestens mit der Gesamtnote "befriedigend" bewertet worden sind. Eine Anrechnung ist nur möglich, wenn die Wiederholungsprüfung innerhalb eines Jahres durchgeführt wird.
 
@@ -150,21 +166,77 @@ Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes vom 4. Januar
 
 ### Schlußformel
 
-### Anlage 1 — (zu § 1 Absatz 3 Nummer 2)
+Der Bundesminister für Verkehr
+
+### Anlage 1 — (zu § 1 Absatz 3 Nummer 2) Anforderungen an amtlich anerkannte Sachverständige oder Prüfer für den Kraftfahrzeugverkehr nach § 15 der Fahrerlaubnis-Verordnung (Fahrerlaubnisprüfungen)
+
+1. Erforderliche Befähigung von Fahrerlaubnisprüfern
 
 Bewerber im Sinne des § 1 Absatz 3 Nummer 2 müssen in den nachfolgend aufgeführten Sachgebieten unterwiesen werden:
 
 a) Befähigung, die Fahrleistung eines Bewerbers zu bewerten, der eine Fahrerlaubnis der Klasse erhalten möchte, für die die Fahrprüfung stattfindet.
 
-b) Kenntnisse und Verständnis in Bezug auf das Führen eines Fahrzeugs und Bewertung aa)der Theorie des Fahrverhaltens,bb)der Gefahrenerkennung und Unfallvermeidung,cc)der Anforderungen an die Fahrprüfung,dd)der einschlägigen Straßenverkehrsvorschriften einschließlich der einschlägigen gemeinschaftlichen und nationalen Rechtsvorschriften und Auslegungsleitlinien,ee)der Theorie und Praxis der Bewertung,ff)des defensiven Fahrens. der Theorie des Fahrverhaltens, der Gefahrenerkennung und Unfallvermeidung, der Anforderungen an die Fahrprüfung, der einschlägigen Straßenverkehrsvorschriften einschließlich der einschlägigen gemeinschaftlichen und nationalen Rechtsvorschriften und Auslegungsleitlinien, der Theorie und Praxis der Bewertung, des defensiven Fahrens.
+b) Kenntnisse und Verständnis in Bezug auf das Führen eines Fahrzeugs und Bewertung
 
-c) Bewertungsfähigkeiten Befähigung, die Leistung des Bewerbers insgesamt genau zu beobachten, zu kontrollieren und zu bewerten, und zwar insbesondere in Bezug auf aa)das richtige und umfassende Erkennen gefährlicher Situationen,bb)die genaue Bestimmung von Ursache und voraussichtlicher Auswirkung derartiger Situationen,cc)das Tauglichkeitsniveau und die Erkennung von Fehlern,dd)die Einheitlichkeit und Kohärenz der Bewertung,ee)zügige Aneignung von Informationen und Herausfiltern von Kernpunkten,ff)vorausschauendes Handeln, Erkennung potenzieller Probleme und Entwicklung von entsprechenden Abhilfestrategien,gg)rechtzeitige und konstruktive Rückmeldungen. das richtige und umfassende Erkennen gefährlicher Situationen, die genaue Bestimmung von Ursache und voraussichtlicher Auswirkung derartiger Situationen, das Tauglichkeitsniveau und die Erkennung von Fehlern, die Einheitlichkeit und Kohärenz der Bewertung, zügige Aneignung von Informationen und Herausfiltern von Kernpunkten, vorausschauendes Handeln, Erkennung potenzieller Probleme und Entwicklung von entsprechenden Abhilfestrategien, rechtzeitige und konstruktive Rückmeldungen.
+aa) der Theorie des Fahrverhaltens,
 
-d) Persönliche Fahrfähigkeiten Fahrerlaubnisprüfer müssen in der Lage sein, Kraftfahrzeuge des betreffenden Typs mit beständig hohem Fahrniveau zu führen.
+bb) der Gefahrenerkennung und Unfallvermeidung,
 
-e) Qualität der Dienstleistung Die Dienstleistung des Fahrerlaubnisprüfers hat insbesondere zu umfassen: aa)eine Festlegung und Vermittlung der Prüfungsinhalte,bb)eine klare Kommunikation, wobei Inhalt, Stil und Wortwahl der Zielgruppe entsprechen müssen und auf Fragen der Bewerber einzugehen ist,cc)eine klare Rückmeldung in Bezug auf das Prüfungsergebnis,dd)eine nichtdiskriminierende und respektvolle Behandlung aller Bewerber. eine Festlegung und Vermittlung der Prüfungsinhalte, eine klare Kommunikation, wobei Inhalt, Stil und Wortwahl der Zielgruppe entsprechen müssen und auf Fragen der Bewerber einzugehen ist, eine klare Rückmeldung in Bezug auf das Prüfungsergebnis, eine nichtdiskriminierende und respektvolle Behandlung aller Bewerber.
+cc) der Anforderungen an die Fahrprüfung,
 
-f) Fahrzeugtechnische und physikalische Kenntnisse Fahrerlaubnisprüfer müssen über folgende Kenntnisse verfügen: aa)Fahrzeugtechnische Kenntnisse, z. B. über Lenkung, Reifen, Bremsen, Scheinwerfer und Leuchten, insbesondere bei Motorrädern und Lastkraftwagen,bb)Kenntnisse der Ladungssicherung,cc)Kenntnisse der Fahrzeugphysik wie Geschwindigkeit, Reibung, Dynamik, Energie,dd)Kenntnisse über die Kraftstoff (Energie) sparende und umweltfreundliche Fahrweise. Fahrzeugtechnische Kenntnisse, z. B. über Lenkung, Reifen, Bremsen, Scheinwerfer und Leuchten, insbesondere bei Motorrädern und Lastkraftwagen, Kenntnisse der Ladungssicherung, Kenntnisse der Fahrzeugphysik wie Geschwindigkeit, Reibung, Dynamik, Energie, Kenntnisse über die Kraftstoff (Energie) sparende und umweltfreundliche Fahrweise.
+dd) der einschlägigen Straßenverkehrsvorschriften einschließlich der einschlägigen gemeinschaftlichen und nationalen Rechtsvorschriften und Auslegungsleitlinien,
+
+ee) der Theorie und Praxis der Bewertung,
+
+ff) des defensiven Fahrens.
+
+c) Bewertungsfähigkeiten
+
+Befähigung, die Leistung des Bewerbers insgesamt genau zu beobachten, zu kontrollieren und zu bewerten, und zwar insbesondere in Bezug auf
+
+aa) das richtige und umfassende Erkennen gefährlicher Situationen,
+
+bb) die genaue Bestimmung von Ursache und voraussichtlicher Auswirkung derartiger Situationen,
+
+cc) das Tauglichkeitsniveau und die Erkennung von Fehlern,
+
+dd) die Einheitlichkeit und Kohärenz der Bewertung,
+
+ee) zügige Aneignung von Informationen und Herausfiltern von Kernpunkten,
+
+ff) vorausschauendes Handeln, Erkennung potenzieller Probleme und Entwicklung von entsprechenden Abhilfestrategien,
+
+gg) rechtzeitige und konstruktive Rückmeldungen.
+
+d) Persönliche Fahrfähigkeiten
+
+Fahrerlaubnisprüfer müssen in der Lage sein, Kraftfahrzeuge des betreffenden Typs mit beständig hohem Fahrniveau zu führen.
+
+e) Qualität der Dienstleistung
+
+Die Dienstleistung des Fahrerlaubnisprüfers hat insbesondere zu umfassen:
+
+aa) eine Festlegung und Vermittlung der Prüfungsinhalte,
+
+bb) eine klare Kommunikation, wobei Inhalt, Stil und Wortwahl der Zielgruppe entsprechen müssen und auf Fragen der Bewerber einzugehen ist,
+
+cc) eine klare Rückmeldung in Bezug auf das Prüfungsergebnis,
+
+dd) eine nichtdiskriminierende und respektvolle Behandlung aller Bewerber.
+
+f) Fahrzeugtechnische und physikalische Kenntnisse
+
+Fahrerlaubnisprüfer müssen über folgende Kenntnisse verfügen:
+
+aa) Fahrzeugtechnische Kenntnisse, z. B. über Lenkung, Reifen, Bremsen, Scheinwerfer und Leuchten, insbesondere bei Motorrädern und Lastkraftwagen,
+
+bb) Kenntnisse der Ladungssicherung,
+
+cc) Kenntnisse der Fahrzeugphysik wie Geschwindigkeit, Reibung, Dynamik, Energie,
+
+dd) Kenntnisse über die Kraftstoff (Energie) sparende und umweltfreundliche Fahrweise.
+
+2. Allgemeine Bedingungen
 
 Fahrerlaubnisprüfer müssen:
 
@@ -172,14 +244,20 @@ a) die Fahrerlaubnis für Kraftfahrzeuge sämtlicher Fahrerlaubnisklassen besitz
 
 b) amtlich anerkannte Sachverständige oder Prüfer für den Kraftfahrzeugverkehr im Sinne des § 1 sein und anschließend die Qualitätssicherung und die regelmäßigen Weiterbildungsmaßnahmen gemäß Nummer 4 absolviert haben.
 
+3. Qualitätssicherung
+
 a) Fahrerlaubnisprüfer müssen im Rahmen der Qualitätssicherungssysteme nach § 11 Absatz 1a des Kraftfahrsachverständigengesetzes mindestens einmal im Jahr überwacht werden.
 
 b) Zusätzlich muss jeder Fahrerlaubnisprüfer einmal innerhalb von fünf Jahren für einen Mindestzeitraum von insgesamt einem halben Tag bei der Abnahme von Fahrerlaubnisprüfungen beobachtet werden. Die Überwachung erfolgt durch die Qualitätsmanagementbeauftragten der Technischen Prüfstelle für den Kraftfahrzeugverkehr.
+
+4. Weiterbildung
 
 Jeder Fahrerlaubnisprüfer muss im Rahmen der Qualitätssicherungssysteme nach § 11 Absatz 1a und 2 des Kraftfahrsachverständigengesetzes
 
 a) an einer regelmäßigen Weiterbildung von insgesamt vier Tagen in einem Zeitraum von zwei Jahren teilnehmen, um die erforderlichen Kenntnisse und die Prüfungsfähigkeiten zu erhalten und aufzufrischen, neue Befähigungen, die zur Ausübung des Berufs erforderlich geworden sind, zu entwickeln, dafür zu sorgen, dass ein Fahrerlaubnisprüfer die Prüfungen nach wie vor nach fairen und einheitlichen Anforderungen durchführt;
 
 b) an einer regelmäßigen Weiterbildung von insgesamt fünf Tagen Dauer in einem Zeitraum von fünf Jahren teilnehmen, um die erforderlichen praktischen Fahrfähigkeiten zu entwickeln und zu erhalten.
+
+Die regelmäßige Weiterbildung kann in Form von Besprechungen, Unterricht, herkömmlicher oder computergestützter Vermittlung erfolgen und sie kann einzeln oder in der Gruppe vermittelt werden.
 
 Hat ein Fahrerlaubnisprüfer innerhalb eines Zeitraums von 24 Monaten für eine Klasse keine Fahrprüfungen abgenommen, so hat er sich einer entsprechenden Wiederholungsprüfung zu unterziehen, bevor er in dieser Klasse weitere Fahrprüfungen abnehmen darf. Die Wiederholungsprüfung erfolgt im Rahmen der Weiterbildung unter den in dieser Nummer 4 genannten Anforderungen.

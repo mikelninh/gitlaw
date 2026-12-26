@@ -16,3 +16,7 @@
 Der Bundesminister der Justiz
 
 ### Anlage
+
+Fundstelle: BGBl. I 1973, 912)
+
+Zeichen der Umwelt-Konferenz der Vereinten Nationen [Abbildung: siehe amtliche Fassung]

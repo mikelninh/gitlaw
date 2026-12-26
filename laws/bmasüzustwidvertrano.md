@@ -17,6 +17,8 @@ Das Bundesministerium für Arbeit und Soziales erlässt nach
 
 – § 126 Absatz 3 Satz 2 und § 127 Absatz 3 Satz 1 des Bundesbeamtengesetzes vom 5. Februar 2009 (BGBl. I S. 160), das zuletzt durch Artikel 8 des Gesetzes vom 11. Januar 2026 (BGBl. 2026 I Nr. 6) geändert worden ist, in Verbindung mit § 143 Absatz 8 Satz 1 des Sechsten Buchs Sozialgesetzbuch – Gesetzliche Rentenversicherung – in der Fassung der Bekanntmachung vom 19. Februar 2002 (BGBl. I S. 754, 1404, 3384), das zuletzt durch Artikel 2 Absatz 10 des Gesetzes vom 12. Mai 2026 (BGBl. 2026 I Nr. 143) geändert worden ist,
 
+die folgende Anordnung:
+
 ### § 1 — Übertragung von Zuständigkeiten nach dem Beamtenversorgungsgesetz
 
 Dem Vorstand der Deutschen Rentenversicherung Bund und dem Vorstand der Deutschen Rentenversicherung Knappschaft-Bahn-See wird jeweils für seinen Geschäftsbereich die Befugnis zur Festsetzung der Versorgungsbezüge, der Bestimmung der Person des Zahlungsempfangenden, die Entscheidung über die Berücksichtigung von Zeiten als ruhegehaltfähige Dienstzeit sowie über die Bewilligung von Versorgungsbezügen auf Grund von Kannvorschriften für die Mitglieder des Direktoriums der Deutschen Rentenversicherung Bund beziehungsweise für die Mitglieder der Geschäftsführung der Deutschen Rentenversicherung Knappschaft-Bahn-See übertragen. Eine weitere Delegation ist ausgeschlossen.

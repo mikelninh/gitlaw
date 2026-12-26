@@ -20,6 +20,16 @@ Eine Vergütung für Bereitschaftsdienst und Rufbereitschaft erhalten Soldatinne
 
 ### § 2 — Bereitschaftsdienst
 
+(1) Die während eines Kalendermonats geleisteten Zeiten eines Bereitschaftsdienstes werden entsprechend der durchschnittlich anfallenden tatsächlichen Inanspruchnahme während des Bereitschaftsdienstes wie folgt berücksichtigt:
+
+| Stufe | Durchschnittlich anfallende tatsächliche Inanspruchnahme | Berücksichtigung zu |
+| --- | --- | --- |
+| I | bis zu 25 % | 60 % |
+| II | mehr als 25 % | 75 % |
+| III | mehr als 40 % | 90 % |
+
+Die tatsächliche Inanspruchnahme während des Bereitschaftsdienstes ist damit abgegolten.
+
 (2) Die Anspruchsberechtigten werden jeweils einer der in Absatz 1 Satz 1 genannten Stufen zugeordnet. Die Zuordnung richtet sich nach der jeweils durchschnittlich anfallenden tatsächlichen Inanspruchnahme aller Anspruchsberechtigten in einer Abteilung oder Sektion während aller Bereitschaftsdienste der betroffenen Dienstgradgruppen. Der Berechnung werden drei zusammenhängende Kalendermonate zugrunde gelegt. Nicht berücksichtigt werden Zeiten einer Tätigkeit, für die Gebühren nach der Gebührenordnung für Ärzte oder nach der Gebührenordnung für Zahnärzte berechnet werden können. Die Zuordnung ist mindestens einmal jährlich zu überprüfen. Sie kann nur mit Wirkung für die Zukunft geändert werden.
 
 ### § 3 — Rufbereitschaft
@@ -36,15 +46,30 @@ Die berücksichtigten Zeiten eines Kalendermonats sind zu addieren und danach au
 
 Je Stunde der Gesamtzeit erhalten Vollzeitbeschäftigte
 
-1. der Besoldungsgruppen A 5bis A 817,64 Euro,
+1.
 
-2. der Besoldungsgruppen A 9bis A 1222,68 Euro,
+| der Besoldungsgruppen A 5 bis A 8 | 17,64 Euro, |
+| --- | --- |
 
-3. der Besoldungsgruppe A 1330,24 Euro,
+2.
 
-4. der Besoldungsgruppe A 1432,76 Euro,
+| der Besoldungsgruppen A 9 bis A 12 | 22,68 Euro, |
+| --- | --- |
 
-5. der Besoldungsgruppen A 15und A 1635,28 Euro.
+3.
+
+| der Besoldungsgruppe A 13 | 30,24 Euro, |
+| --- | --- |
+
+4.
+
+| der Besoldungsgruppe A 14 | 32,76 Euro, |
+| --- | --- |
+
+5.
+
+| der Besoldungsgruppen A 15 und A 16 | 35,28 Euro. |
+| --- | --- |
 
 ### § 6 — Vergütung bei Teilzeitbeschäftigung
 

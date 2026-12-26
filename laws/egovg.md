@@ -3,6 +3,7 @@
 **Abkürzung:** EGovG
 **Ausfertigungsdatum:** 2013-07-25
 **Stand:** Zuletzt geändert durch Art. 11 G v. 2.12.2025 I Nr. 301
+**Hinweis:** § 2 Abs. 2 ist gem. Bek. v. 21.4.2015 I 678 mWv 24.3.2016 in Kraft getreten.
 
 ---
 
@@ -96,6 +97,8 @@
 
 2. indem der Antragsteller den jeweiligen Nachweis elektronisch einreicht.
 
+Die §§ 24 bis 27 des Verwaltungsverfahrensgesetzes bleiben unberührt. Die Verantwortung für die Zulässigkeit der Nachweiserhebung und des Nachweisabrufs nach Satz 1 Nummer 1 in Verbindung mit den Absätzen 3 bis 5 trägt die nachweisanfordernde Stelle.
+
 (2) Nachweise im Sinne dieses Gesetzes sind Unterlagen und Daten jeder Art unabhängig vom verwendeten Medium, die zur Ermittlung des Sachverhalts geeignet sind. Nachweisanfordernde Stelle kann die für die Entscheidung über den Antrag zuständige Behörde oder auch eine andere öffentliche Stelle sein, die dafür zuständig ist, Nachweise einzuholen und an die für die Entscheidung über den Antrag zuständige Behörde weiterzuleiten. Nachweisliefernde Stelle ist diejenige öffentliche Stelle, die dafür zuständig ist, den Nachweis auszustellen.
 
 (3) Hat sich der Antragsteller für den automatisierten Nachweisabruf entschieden, darf die nachweisanfordernde Stelle den Nachweis des Antragstellers bei der nachweisliefernden Stelle abrufen und die nachweisliefernde Stelle darf den Nachweis an die nachweisanfordernde Stelle übermitteln, wenn
@@ -103,6 +106,8 @@
 1. dies zur Erfüllung der Aufgabe der nachweisanfordernden Stelle erforderlich ist und
 
 2. die nachweisanfordernde Stelle den Nachweis auch aufgrund anderer Rechtsvorschriften beim Antragsteller erheben dürfte.
+
+Die in Absatz 2 Satz 2 genannte andere öffentliche Stelle darf den Nachweis an die für die Entscheidung über den Antrag zuständige Stelle übermitteln. Die Datenübermittlungen zwischen öffentlichen Stellen nach diesem Absatz sind durch die jeweiligen Stellen in einer Weise zu protokollieren, die eine Kontrolle der Zulässigkeit von Datenabrufen technisch unterstützt. Die Pflicht nach Satz 3 gilt ab dem Tag, der dem Tag folgt, an dem das Bundesministerium des Innern und für Heimat im Bundesanzeiger bekannt gibt, dass die technischen und rechtlichen Voraussetzungen für eine Anzeige der Datenübermittlungen nach diesem Absatz im Datenschutzcockpit nach § 10 des Onlinezugangsgesetzes vorliegen. § 9 Absatz 2 und 3 des Identifikationsnummerngesetzes gilt ab diesem Zeitpunkt entsprechend.
 
 (4) Soll der Nachweis aus einem Register, welches in der Anlage zum Identifikationsnummerngesetz vom 28. März 2021 (BGBl. I S. 591), das durch Artikel 15 des Gesetzes vom 28. Juni 2021 (BGBl. I S. 2250) geändert worden ist, aufgeführt ist, abgerufen werden, darf die nachweisanfordernde Stelle die Identifikationsnummer nach § 1 des Identifikationsnummerngesetzes zur Zuordnung der Datensätze zum Antragsteller und zum Abruf des Nachweises an die nachweisliefernde Stelle übermitteln. Das Nachweisabrufersuchen darf zusätzlich weitere Daten im Sinne von § 4 Absatz 2 und 3 des Identifikationsnummerngesetzes, in der Regel das Geburtsdatum, zur Validierung der Zuordnung enthalten. Zu diesem Zweck darf die nachweisliefernde Stelle diese Daten verarbeiten.
 
@@ -170,7 +175,13 @@ Soweit ein Recht auf Akteneinsicht besteht, können die Behörden des Bundes, di
 
 4. Bereitstellung eines sicheren Übermittlungswegs, über den Nutzer auch strukturierte Daten und elektronische Informationen, einschließlich erforderlicher Nachweise, zur Abwicklung elektronischer Verwaltungsleistungen, die in der Zuständigkeit des Bundes liegen und von Behörden des Bundes ausgeführt werden, übermitteln können,
 
-5. Ermöglichung eines sicheren elektronischen Übermittlungswegs für die Behörden des Bundes, die an das Verwaltungsportal des Bundes angeschlossen sind, mit dem sie a)Online-Formulare empfangen und herunterladen können,b)Bescheide, elektronische Dokumente, Informationen und Nachrichten hochladen und elektronisch an das Nutzerkonto des Nutzers übermitteln können undc)elektronische Dokumente, Informationen und Nachrichten aus dem Nutzerkonto des Nutzers empfangen können und Online-Formulare empfangen und herunterladen können, Bescheide, elektronische Dokumente, Informationen und Nachrichten hochladen und elektronisch an das Nutzerkonto des Nutzers übermitteln können und elektronische Dokumente, Informationen und Nachrichten aus dem Nutzerkonto des Nutzers empfangen können und
+5. Ermöglichung eines sicheren elektronischen Übermittlungswegs für die Behörden des Bundes, die an das Verwaltungsportal des Bundes angeschlossen sind, mit dem sie
+
+a) Online-Formulare empfangen und herunterladen können,
+
+b) Bescheide, elektronische Dokumente, Informationen und Nachrichten hochladen und elektronisch an das Nutzerkonto des Nutzers übermitteln können und
+
+c) elektronische Dokumente, Informationen und Nachrichten aus dem Nutzerkonto des Nutzers empfangen können und
 
 6. Ermöglichung der Teilnahme an verschiedenen im elektronischen Geschäftsverkehr üblichen, möglichst barrierefreien und hinreichend sicheren Zahlungsverfahren für die Behörden des Bundes.
 
@@ -228,13 +239,25 @@ Fasst der Planungsrat für die IT-Zusammenarbeit der öffentlichen Verwaltung zw
 
 3. nicht das Ergebnis einer Bearbeitung anderer Daten durch eine Behörde des Bundes sind,
 
-4. nach der Erhebung keine Bearbeitung erfahren haben, ausgenommen eine Bearbeitung, a)die der Fehlerbereinigung dient oderb)die aus rechtlichen oder aus tatsächlichen Gründen erfolgt ist und ohne die eine Veröffentlichung der Daten nicht möglich wäre, und die der Fehlerbereinigung dient oder die aus rechtlichen oder aus tatsächlichen Gründen erfolgt ist und ohne die eine Veröffentlichung der Daten nicht möglich wäre, und
+4. nach der Erhebung keine Bearbeitung erfahren haben, ausgenommen eine Bearbeitung,
 
-5. bei Personenbezug derart umgewandelt wurden, dass a)sie sich nicht mehr auf eine identifizierte oder identifizierbare natürliche Person beziehen oderb)die betroffene Person nicht oder nicht mehr identifiziert werden kann. sie sich nicht mehr auf eine identifizierte oder identifizierbare natürliche Person beziehen oder die betroffene Person nicht oder nicht mehr identifiziert werden kann.
+a) die der Fehlerbereinigung dient oder
+
+b) die aus rechtlichen oder aus tatsächlichen Gründen erfolgt ist und ohne die eine Veröffentlichung der Daten nicht möglich wäre, und
+
+5. bei Personenbezug derart umgewandelt wurden, dass
+
+a) sie sich nicht mehr auf eine identifizierte oder identifizierbare natürliche Person beziehen oder
+
+b) die betroffene Person nicht oder nicht mehr identifiziert werden kann.
 
 (3) Abweichend von Absatz 1 Satz 1 müssen die Daten nicht bereitgestellt werden, wenn
 
-1. an den Daten a)kein oder nur ein eingeschränktes Zugangsrecht insbesondere gemäß den §§ 3, 4 und 6 des Informationsfreiheitsgesetzes besteht oderb)ein Zugangsrecht erst nach der Beteiligung Dritter bestünde, kein oder nur ein eingeschränktes Zugangsrecht insbesondere gemäß den §§ 3, 4 und 6 des Informationsfreiheitsgesetzes besteht oder ein Zugangsrecht erst nach der Beteiligung Dritter bestünde,
+1. an den Daten
+
+a) kein oder nur ein eingeschränktes Zugangsrecht insbesondere gemäß den §§ 3, 4 und 6 des Informationsfreiheitsgesetzes besteht oder
+
+b) ein Zugangsrecht erst nach der Beteiligung Dritter bestünde,
 
 2. die Daten ohne Auftrag der Behörde von Dritten erstellt und ihr ohne rechtliche Verpflichtung übermittelt werden,
 

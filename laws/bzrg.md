@@ -2,7 +2,8 @@
 
 **Abkürzung:** BZRG
 **Ausfertigungsdatum:** 1971-03-18
-**Stand:** Neugefasst durch Bek. v. 21.9.1984 I 1229, 1985 I 195;
+**Stand:** zuletzt geändert durch Art. 4 G v. 18.6.2026 I Nr. 183
+**Hinweis:** Neugefasst durch Bek. v. 21.9.1984 I 1229, 1985 I 195;; Änderung durch Art. 15 Abs. 15 G v. 3.7.2026 I Nr. 199 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet; Mittelbare Änderung durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten war
 
 ---
 
@@ -12,14 +13,13 @@
 
 (1) Für den Geltungsbereich dieses Gesetzes führt das Bundesamt für Justiz ein Zentralregister und ein Erziehungsregister (Bundeszentralregister).
 
-(2) Die näheren Bestimmungen trifft das Bundesministerium der Justiz. Soweit die Bestimmungen die Erfassung und Aufbereitung der Daten sowie die Auskunftserteilung betreffen, werden sie von der Bundesregierung mit Zustimmung des Bundesrates erlassen.
+(2) Die näheren Bestimmungen trifft das Bundesministerium der Justiz und für Verbraucherschutz. Soweit die Bestimmungen die Erfassung und Aufbereitung der Daten sowie die Auskunftserteilung betreffen, werden sie von der Bundesregierung mit Zustimmung des Bundesrates erlassen.
 
 ### § 2 — (weggefallen)
 
 -
 
-## Erster Abschnitt: Inhalt und Führung des
-Registers
+## Erster Abschnitt: Inhalt und Führung des Registers
 
 ### § 3 — Inhalt des Registers
 
@@ -49,11 +49,13 @@ In das Register sind die rechtskräftigen Entscheidungen einzutragen, durch die 
 
 4. nach § 27 des Jugendgerichtsgesetzes die Schuld eines Jugendlichen oder Heranwachsenden festgestellt
 
+hat.
+
 ### § 5 — Inhalt der Eintragung
 
 (1) Einzutragen sind
 
-1. die Personendaten der betroffenen Person; dazu gehören der Geburtsname, ein hiervon abweichender Familienname, die Vornamen, das Geschlecht, das Geburtsdatum, der Geburtsort, die Staatsangehörigkeit und die Anschrift sowie abweichende Personendaten,
+1. die Personendaten der betroffenen Person; dazu gehören der Geburtsname, ein hiervon abweichender Familienname, die Vornamen, das Geschlecht, das Geburtsdatum, der Geburtsort, der Geburtsstaat, die Staatsangehörigkeit und die Anschrift sowie abweichende Personendaten,
 
 2. die entscheidende Stelle samt Geschäftsnummer,
 
@@ -97,7 +99,11 @@ Wird aus mehreren Einzelstrafen nachträglich eine Gesamtstrafe gebildet oder ei
 
 2. ein Paß versagt, entzogen oder in seinem Geltungsbereich beschränkt oder angeordnet wird, daß ein Personalausweis nicht zum Verlassen des Gebiets des Geltungsbereichs des Grundgesetzes über eine Auslandsgrenze berechtigt,
 
-3. a)nach dem Waffengesetz der Besitz und Erwerb von Waffen und Munition untersagt wird,b)die Erteilung einer Waffenbesitzkarte, eines Munitionserwerbsscheins, eines Waffenscheins, eines Jagdscheins oder einer Erlaubnis nach § 27 des Sprengstoffgesetzes wegen Unzuverlässigkeit oder fehlender persönlicher Eignung abgelehnt oder nach § 34 des Sprengstoffgesetzes, zurückgenommen oder widerrufen wird. nach dem Waffengesetz der Besitz und Erwerb von Waffen und Munition untersagt wird, die Erteilung einer Waffenbesitzkarte, eines Munitionserwerbsscheins, eines Waffenscheins, eines Jagdscheins oder einer Erlaubnis nach § 27 des Sprengstoffgesetzes wegen Unzuverlässigkeit oder fehlender persönlicher Eignung abgelehnt oder nach § 34 des Sprengstoffgesetzes, zurückgenommen oder widerrufen wird.
+3. a) nach dem Waffengesetz der Besitz und Erwerb von Waffen und Munition untersagt wird,
+
+b) die Erteilung einer Waffenbesitzkarte, eines Munitionserwerbsscheins, eines Waffenscheins, eines Jagdscheins oder einer Erlaubnis nach § 27 des Sprengstoffgesetzes wegen Unzuverlässigkeit oder fehlender persönlicher Eignung abgelehnt oder nach § 34 des Sprengstoffgesetzes, zurückgenommen oder widerrufen wird.
+
+Einzutragen sind auch der Verzicht auf die Erlaubnis zum Erwerb und Besitz von Waffen (§ 10 Absatz 1 des Waffengesetzes) oder Munition (§ 10 Absatz 3 des Waffengesetzes), zum Führen einer Waffe (§ 10 Absatz 4 des Waffengesetzes), zur Ausübung der Jagd (§ 15 des Bundesjagdgesetzes) sowie der Verzicht auf die Erlaubnis nach § 27 des Sprengstoffgesetzes, wenn der jeweilige Verzicht während eines Rücknahme- oder Widerrufsverfahrens wegen Unzuverlässigkeit oder fehlender persönlicher Eignung oder nach § 34 des Sprengstoffgesetzes erfolgt.
 
 (2) In das Register sind auch die vollziehbaren und die nicht mehr anfechtbaren Entscheidungen einer Verwaltungsbehörde sowie rechtskräftige gerichtliche Entscheidungen einzutragen, durch die wegen Unzuverlässigkeit, Ungeeignetheit oder Unwürdigkeit
 
@@ -109,6 +115,8 @@ Wird aus mehreren Einzelstrafen nachträglich eine Gesamtstrafe gebildet oder ei
 
 4. die Beschäftigung, Beaufsichtigung, Anweisung oder Ausbildung von Kindern und Jugendlichen verboten
 
+wird; richtet sich die Entscheidung nicht gegen eine natürliche Person, so ist die Eintragung bei der vertretungsberechtigten natürlichen Person vorzunehmen, die unzuverlässig, ungeeignet oder unwürdig ist. Einzutragen sind auch Verzichte auf eine Zulassung zu einem Beruf während eines Rücknahme- oder Widerrufsverfahrens wegen Unzuverlässigkeit, Ungeeignetheit oder Unwürdigkeit.
+
 (3) Wird eine nach Absatz 1 oder 2 eingetragene vollziehbare Entscheidung unanfechtbar, so ist dies in das Register einzutragen.
 
 ### § 11 — Schuldunfähigkeit
@@ -118,6 +126,8 @@ Wird aus mehreren Einzelstrafen nachträglich eine Gesamtstrafe gebildet oder ei
 1. gerichtliche Entscheidungen und Verfügungen einer Strafverfolgungsbehörde, durch die ein Strafverfahren wegen erwiesener oder nicht auszuschließender Schuldunfähigkeit oder auf psychischer Krankheit beruhender Verhandlungsunfähigkeit ohne Verurteilung abgeschlossen wird,
 
 2. gerichtliche Entscheidungen, durch die der Antrag der Staatsanwaltschaft, eine Maßregel der Besserung und Sicherung selbständig anzuordnen (§ 413 der Strafprozessordnung), mit der Begründung abgelehnt wird, dass von dem Beschuldigten erhebliche rechtswidrige Taten nicht zu erwarten seien oder dass er für die Allgemeinheit trotzdem nicht gefährlich sei,
+
+sofern die Entscheidung oder Verfügung auf Grund eines medizinischen Sachverständigengutachtens in einem Strafverfahren ergangen ist und das Gutachten bei der Entscheidung nicht älter als fünf Jahre ist. Das Datum des Gutachtens ist einzutragen. Verfügungen der Staatsanwaltschaft werden eingetragen, wenn auf Grund bestimmter Tatsachen davon auszugehen ist, dass weitere Ermittlungen zur Erhebung der öffentlichen Klage führen würden. § 5 findet entsprechende Anwendung. Ferner ist einzutragen, ob es sich bei der Tat um ein Vergehen oder ein Verbrechen handelt.
 
 (2) Die Registerbehörde unterrichtet die betroffene Person von der Eintragung.
 
@@ -213,8 +223,7 @@ Ist eine Freiheitsstrafe, ein Strafarrest, eine Jugendstrafe oder eine Maßregel
 
 (2) Wird auf Freiheitsstrafe von nicht mehr als zwei Jahren erkannt und hat das Gericht festgestellt, daß der Verurteilte die Tat auf Grund einer Betäubungsmittelabhängigkeit begangen hat, so ist diese Feststellung in das Register einzutragen; dies gilt auch bei einer Gesamtstrafe von nicht mehr als zwei Jahren, wenn der Verurteilte alle oder den ihrer Bedeutung nach überwiegenden Teil der abgeurteilten Straftaten auf Grund einer Betäubungsmittelabhängigkeit begangen hat.
 
-### § 18 — Straftaten im Zusammenhang mit der Ausübung eines
-Gewerbes
+### § 18 — Straftaten im Zusammenhang mit der Ausübung eines Gewerbes
 
 Ist eine Verurteilung im Falle des § 32 Abs. 4 in ein Führungszeugnis aufzunehmen, so ist dies in das Register einzutragen.
 
@@ -258,6 +267,8 @@ Ist eine Verurteilung im Falle des § 32 Abs. 4 in ein Führungszeugnis aufzuneh
 
 8. Datum und Aktenzeichen des zugrundeliegenden Rechtsaktes.
 
+Die Mitteilung ist ungeachtet des Offenbarungsverbots nach § 13 Absatz 1 Satz 1 des Gesetzes über die Selbstbestimmung in Bezug auf den Geschlechtseintrag und des Adoptionsgeheimnisses nach § 1758 Abs. 1 des Bürgerlichen Gesetzbuchs zulässig.
+
 (2) Enthält das Register eine Eintragung oder einen Suchvermerk über diejenige Person, deren Geburtsname, Familienname, Vorname oder Geburtsdatum sich geändert hat, ist der geänderte Name oder das geänderte Geburtsdatum in den Eintrag oder den Suchvermerk aufzunehmen.
 
 (3) Eine Mitteilung nach Absatz 1 darf nur für die in Absatz 2, § 494 Absatz 1 der Strafprozeßordnung oder in § 153a Abs. 2 der Gewerbeordnung genannten Zwecke verwendet werden. Liegen diese Voraussetzungen nicht vor, so ist die Mitteilung von der Registerbehörde unverzüglich zu vernichten.
@@ -271,6 +282,8 @@ Soweit dies zur Durchführung der Aufgaben der Registerbehörde, insbesondere na
 2. aus dem Ausländerzentralregister sowie
 
 3. von Ausländerbehörden und Standesämtern.
+
+Im Rahmen eines solchen Auskunftsersuchens darf die Registerbehörde den ersuchten öffentlichen Stellen die hierzu erforderlichen personenbezogenen Daten übermitteln. Die ersuchten öffentlichen Stellen haben die von der Registerbehörde übermittelten personenbezogenen Daten spätestens nach Erteilung der Auskunft unverzüglich zu löschen.
 
 ### § 21 — Automatisiertes Auskunftsverfahren
 
@@ -292,7 +305,9 @@ Die Einrichtung eines automatisierten Anfrage- und Auskunftsverfahrens für die 
 
 6. die Namen der Bediensteten, die die Mitteilung gemacht haben, oder eine Kennung, außer bei Abrufen im automatisierten Verfahren,
 
-7. das Aktenzeichen, außer bei Führungszeugnissen nach § 30 Absatz 1, den §§ 30a und 30b.
+7. das Aktenzeichen, außer bei Führungszeugnissen nach § 30 Absatz 1, den §§ 30a und 30b,
+
+8. die Angabe, ob die Auskunft mit Eintragungen erteilt worden ist.
 
 (2) Die Protokolldaten nach Absatz 1 dürfen nur für Mitteilungen über Berichtigungen nach § 20, zu internen Prüfzwecken, zur Datenschutzkontrolle und zur Auskunft aus Protokolldaten entsprechend Absatz 3 verarbeitet werden. Sie sind durch geeignete Vorkehrungen gegen Missbrauch zu schützen. Protokolldaten, soweit sie sich nicht auf Datenverarbeitungsvorgänge nach Artikel 31 der Verordnung (EU) 2019/816 beziehen, sowie Nachweise nach § 30c Absatz 3 sind nach einem Jahr zu löschen, es sei denn, sie werden für Zwecke nach Satz 1 benötigt. Danach sind sie unverzüglich zu löschen.
 
@@ -309,6 +324,8 @@ Die Einrichtung eines automatisierten Anfrage- und Auskunftsverfahrens für die 
 3. die Zurückstellung der Vollstreckung oder die Aussetzung einer Strafe, eines Strafrestes oder einer Maßregel der Besserung und Sicherung zur Bewährung,
 
 4. den Erlaß oder Teilerlaß der Strafe,
+
+so wird die Behörde, welche die Mitteilung gemacht hat, von der Registerbehörde unterrichtet, wenn eine Mitteilung über eine weitere Verurteilung eingeht, bevor sich aus dem Register ergibt, daß die Entscheidung nicht mehr widerrufen werden kann. Ist eine Maßregel der Besserung und Sicherung ausgesetzt, so stehen in den Fällen der Nummer 3 Mitteilungen nach § 11 einer Mitteilung über eine Verurteilung gleich.
 
 (2) Das gleiche gilt, wenn eine Mitteilung über die Bewilligung einer weiteren in Absatz 1 bezeichneten Anordnung oder ein Suchvermerk eingeht.
 
@@ -336,7 +353,7 @@ Ist bei Eintragung einer Verurteilung in das Register ersichtlich, daß im Regis
 
 (1) Die Registerbehörde kann auf Antrag oder von Amts wegen im Benehmen mit der Stelle, welche die Entscheidung getroffen hat, insbesondere im Interesse der Rehabilitierung der betroffenen Person anordnen, daß Eintragungen nach den §§ 10 und 11 vorzeitig aus dem Register entfernt werden, soweit nicht das öffentliche Interesse einer solchen Anordnung entgegensteht. Vor ihrer Entscheidung soll sie in den Fällen des § 11 die Anhörung einer oder eines in der Psychiatrie erfahrenen medizinischen Sachverständigen durchführen.
 
-(2) Gegen die Ablehnung eines Antrags auf Entfernung einer Eintragung steht der antragstellenden Person innerhalb zwei Wochen nach der Bekanntgabe der Entscheidung die Beschwerde zu. Hilft die Registerbehörde der Beschwerde nicht ab, so entscheidet das Bundesministerium der Justiz.
+(2) Gegen die Ablehnung eines Antrags auf Entfernung einer Eintragung steht der antragstellenden Person innerhalb zwei Wochen nach der Bekanntgabe der Entscheidung die Beschwerde zu. Hilft die Registerbehörde der Beschwerde nicht ab, so entscheidet das Bundesministerium der Justiz und für Verbraucherschutz.
 
 ### § 26 — Zu Unrecht entfernte Eintragungen
 
@@ -357,6 +374,8 @@ Auf Grund einer Ausschreibung zur Festnahme oder zur Feststellung des Aufenthalt
 2. die Behörde, die mitgeteilt hat, sowie
 
 3. die letzte mitgeteilte Anschrift der gesuchten Person.
+
+Entsprechend ist zu verfahren, wenn ein Antrag auf Erteilung eines Führungszeugnisses oder auf Auskunft aus dem Register eingeht.
 
 (2) Liegen von verschiedenen Behörden Anfragen vor, welche dieselbe Person betreffen, so ist jeder Behörde von der Anfrage der anderen Behörde Mitteilung zu machen. Entsprechendes gilt, wenn Anfragen von derselben Behörde unter verschiedenen Geschäftsnummern vorliegen.
 
@@ -388,7 +407,11 @@ Auf Grund einer Ausschreibung zur Festnahme oder zur Feststellung des Aufenthalt
 
 1. wenn die Erteilung in gesetzlichen Bestimmungen unter Bezugnahme auf diese Vorschrift vorgesehen ist oder
 
-2. wenn dieses Führungszeugnis benötigt wird für a)eine berufliche oder ehrenamtliche Beaufsichtigung, Betreuung, Erziehung oder Ausbildung Minderjähriger oderb)eine Tätigkeit, die in einer Buchstabe a vergleichbaren Weise geeignet ist, Kontakt zu Minderjährigen aufzunehmen. eine berufliche oder ehrenamtliche Beaufsichtigung, Betreuung, Erziehung oder Ausbildung Minderjähriger oder eine Tätigkeit, die in einer Buchstabe a vergleichbaren Weise geeignet ist, Kontakt zu Minderjährigen aufzunehmen.
+2. wenn dieses Führungszeugnis benötigt wird für
+
+a) eine berufliche oder ehrenamtliche Beaufsichtigung, Betreuung, Erziehung oder Ausbildung Minderjähriger oder
+
+b) eine Tätigkeit, die in einer Buchstabe a vergleichbaren Weise geeignet ist, Kontakt zu Minderjährigen aufzunehmen.
 
 (2) Wer einen Antrag auf Erteilung eines erweiterten Führungszeugnisses stellt, hat eine schriftliche Aufforderung vorzulegen, in der die Person, die das erweiterte Führungszeugnis von der antragstellenden Person verlangt, bestätigt, dass die Voraussetzungen nach Absatz 1 vorliegen. Im Übrigen gilt § 30 entsprechend.
 
@@ -401,6 +424,8 @@ Auf Grund einer Ausschreibung zur Festnahme oder zur Feststellung des Aufenthalt
 1. für Personen, die die Staatsangehörigkeit eines anderen Mitgliedstaates der Europäischen Union besitzen, sowie
 
 2. für Drittstaatsangehörige.
+
+Nicht aufgenommen werden Entscheidungen deutscher Gerichte. § 30 gilt entsprechend.
 
 (1a) Absatz 1 gilt entsprechend für die Mitteilung über Eintragungen im Strafregister eines Partnerstaates zu dessen Staatsangehörigen. Partnerstaat nach Satz 1 ist ein Drittstaat, mit dem die Europäische Union in einem Abkommen den elektronischen Austausch von Strafregisterinformationen vereinbart hat.
 
@@ -424,11 +449,27 @@ Auf Grund einer Ausschreibung zur Festnahme oder zur Feststellung des Aufenthalt
 
 2. Familienname, Geburtsname, Vornamen, Geburtsort sowie Geburtsdatum, Staatsangehörigkeit und Anschrift.
 
+Lässt das elektronische Speicher- und Verarbeitungsmedium die Übermittlung des Geburtsnamens nicht zu, ist der Geburtsname im Antrag anzugeben und nachzuweisen. Bei der Datenübermittlung ist ein dem jeweiligen Stand der Technik entsprechendes sicheres Verfahren zu verwenden, das die Vertraulichkeit und Integrität des elektronisch übermittelten Datensatzes gewährleistet.
+
 (3) Vorzulegende Nachweise sind gleichzeitig mit dem Antrag elektronisch einzureichen und ihre Echtheit sowie inhaltliche Richtigkeit sind an Eides statt zu versichern. Bei vorzulegenden Schriftstücken kann die Registerbehörde im Einzelfall die Vorlage des Originals verlangen.
 
 (4) Die näheren Einzelheiten des elektronischen Verfahrens regelt die Registerbehörde. Im Übrigen gilt § 30 entsprechend.
 
 > (+++ Hinweis: Die Änderung d. Art. 6 Abs. 1 G v. 21.6.2019 I 846 (Verschiebung d. Inkrafttretens zum 1.11.2020) durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 mWv 26.11.2019 ist nicht ausführbar, da Art. 5 d. G v. 21.6.2019 I 846 zum Zeitpunkt d. Inkrafttretens d. G v. 20.11.2019 I 1626 bereits mWv 1.11.2019 in Kraft getreten war +++)
+
+### § 30d — Digitales Führungszeugnis
+
+(1) Wird das Führungszeugnis elektronisch beantragt (§ 30c), so wird es in digitaler Form erteilt (Digitales Führungszeugnis), wenn
+
+1. die antragstellende Person dies verlangt und
+
+2. es sich nicht um ein Führungszeugnis zur Vorlage bei einer Behörde (§ 30 Absatz 5) handelt.
+
+(2) Das Digitale Führungszeugnis wird erteilt, indem es über das Nutzerkonto der antragstellenden Person nach § 3 Absatz 1 Satz 1 des Onlinezugangsgesetzes zum Abruf bereitgestellt wird. Die Erteilung auf anderem Wege ist unzulässig.
+
+(3) Die Ausstellung durch die Registerbehörde, das Erteilungsdatum sowie die Unverändertheit des Digitalen Führungszeugnisses können elektronisch verifiziert werden.
+
+(4) Die näheren Einzelheiten der Bereitstellung nach Absatz 2 Satz 1 und der Verifizierung nach Absatz 3 regelt die Registerbehörde.
 
 ### § 31 — Erteilung des Führungszeugnisses und des erweiterten Führungszeugnisses an Behörden
 
@@ -450,9 +491,21 @@ Auf Grund einer Ausschreibung zur Festnahme oder zur Feststellung des Aufenthalt
 
 4. Verurteilungen, durch die auf Jugendstrafe erkannt worden ist, wenn der Strafmakel gerichtlich oder im Gnadenweg als beseitigt erklärt und die Beseitigung nicht widerrufen worden ist,
 
-5. Verurteilungen, durch die aufa)Geldstrafe von nicht mehr als neunzig Tagessätzen,b)Freiheitsstrafe oder Strafarrest von nicht mehr als drei Monatenerkannt worden ist, wenn im Register keine weitere Strafe eingetragen ist, Geldstrafe von nicht mehr als neunzig Tagessätzen, Freiheitsstrafe oder Strafarrest von nicht mehr als drei Monaten
+5. Verurteilungen, durch die auf
 
-6. Verurteilungen, durch die auf Freiheitsstrafe von nicht mehr als zwei Jahren erkannt worden ist, wenn die Vollstreckung der Strafe oder eines Strafrestesa)nach § 35 oder § 36 des Betäubungsmittelgesetzes – auch in Verbindung mit § 39 des Konsumcannabisgesetzes oder § 30 des Medizinal-Cannabisgesetzes – zurückgestellt oder zur Bewährung ausgesetzt oderb)nach § 56 oder § 57 des Strafgesetzbuchs zur Bewährung ausgesetzt worden ist und sich aus dem Register ergibt, daß der Verurteilte die Tat oder bei Gesamtstrafen alle oder den ihrer Bedeutung nach überwiegenden Teil der Taten auf Grund einer Betäubungsmittelabhängigkeit begangen hat,diese Entscheidungen nicht widerrufen worden sind und im Register keine weitere Strafe eingetragen ist, nach § 35 oder § 36 des Betäubungsmittelgesetzes – auch in Verbindung mit § 39 des Konsumcannabisgesetzes oder § 30 des Medizinal-Cannabisgesetzes – zurückgestellt oder zur Bewährung ausgesetzt oder nach § 56 oder § 57 des Strafgesetzbuchs zur Bewährung ausgesetzt worden ist und sich aus dem Register ergibt, daß der Verurteilte die Tat oder bei Gesamtstrafen alle oder den ihrer Bedeutung nach überwiegenden Teil der Taten auf Grund einer Betäubungsmittelabhängigkeit begangen hat,
+a) Geldstrafe von nicht mehr als neunzig Tagessätzen,
+
+b) Freiheitsstrafe oder Strafarrest von nicht mehr als drei Monaten
+
+erkannt worden ist, wenn im Register keine weitere Strafe eingetragen ist,
+
+6. Verurteilungen, durch die auf Freiheitsstrafe von nicht mehr als zwei Jahren erkannt worden ist, wenn die Vollstreckung der Strafe oder eines Strafrestes
+
+a) nach § 35 oder § 36 des Betäubungsmittelgesetzes – auch in Verbindung mit § 39 des Konsumcannabisgesetzes oder § 30 des Medizinal-Cannabisgesetzes – zurückgestellt oder zur Bewährung ausgesetzt oder
+
+b) nach § 56 oder § 57 des Strafgesetzbuchs zur Bewährung ausgesetzt worden ist und sich aus dem Register ergibt, daß der Verurteilte die Tat oder bei Gesamtstrafen alle oder den ihrer Bedeutung nach überwiegenden Teil der Taten auf Grund einer Betäubungsmittelabhängigkeit begangen hat,
+
+diese Entscheidungen nicht widerrufen worden sind und im Register keine weitere Strafe eingetragen ist,
 
 7. Verurteilungen, durch die neben Jugendstrafe oder Freiheitsstrafe von nicht mehr als zwei Jahren die Unterbringung in einer Entziehungsanstalt angeordnet worden ist, wenn die Vollstreckung der Strafe, des Strafrestes oder der Maßregel nach § 35 des Betäubungsmittelgesetzes – auch in Verbindung mit § 39 des Konsumcannabisgesetzes oder § 30 des Medizinal-Cannabisgesetzes – zurückgestellt worden ist und im übrigen die Voraussetzungen der Nummer 3 oder 6 erfüllt sind,
 
@@ -480,7 +533,13 @@ Auf Grund einer Ausschreibung zur Festnahme oder zur Feststellung des Aufenthalt
 
 1. bei oder in Zusammenhang mit der Ausübung eines Gewerbes oder dem Betrieb einer sonstigen wirtschaftlichen Unternehmung oder
 
-2. bei der Tätigkeit in einem Gewerbe oder einer sonstigen wirtschaftlichen Unternehmunga)von einem Vertreter oder Beauftragten im Sinne des § 14 des Strafgesetzbuchs oderb)von einer Person, die in einer Rechtsvorschrift ausdrücklich als verantwortlich bezeichnet ist, von einem Vertreter oder Beauftragten im Sinne des § 14 des Strafgesetzbuchs oder von einer Person, die in einer Rechtsvorschrift ausdrücklich als verantwortlich bezeichnet ist,
+2. bei der Tätigkeit in einem Gewerbe oder einer sonstigen wirtschaftlichen Unternehmung
+
+a) von einem Vertreter oder Beauftragten im Sinne des § 14 des Strafgesetzbuchs oder
+
+b) von einer Person, die in einer Rechtsvorschrift ausdrücklich als verantwortlich bezeichnet ist,
+
+begangen worden sind, wenn das Führungszeugnis für die in § 149 Abs. 2 Satz 1 Nr. 1 der Gewerbeordnung bezeichneten Entscheidungen bestimmt ist.
 
 (5) Soweit in Absatz 2 Nummer 3 bis 9 Ausnahmen für die Aufnahme von Eintragungen zugelassen werden, gelten diese nicht bei einer Verurteilung wegen einer Straftat nach den §§ 171, 180a, 181a, 183 bis 184g, 184i bis 184l, 201a Absatz 3, den §§ 225, 232 bis 233a, 234, 235 oder § 236 des Strafgesetzbuchs, wenn ein erweitertes Führungszeugnis nach § 30a oder § 31 Absatz 2 erteilt wird.
 
@@ -496,13 +555,33 @@ Auf Grund einer Ausschreibung zur Festnahme oder zur Feststellung des Aufenthalt
 
 3. die Unterbringung in einem psychiatrischen Krankenhaus angeordnet worden ist, wenn ein Führungszeugnis für Behörden (§ 30 Abs. 5, § 31) beantragt wird oder
 
-4. wegen einer Straftat nach den §§ 176c oder 176d des Strafgesetzbuches erkannt worden ist a)auf Freiheitsstrafe von mindestens fünf Jahren oderb)auf Freiheitsstrafe von mindestens drei Jahren bei zwei oder mehr im Register eingetragenen Verurteilungen nach den §§ 176c oder 176d des Strafgesetzbuches,wenn ein erweitertes Führungszeugnis oder ein erweitertes Führungszeugnis für Behörden (§ 30 Absatz 5, § 31) beantragt wird. auf Freiheitsstrafe von mindestens fünf Jahren oder auf Freiheitsstrafe von mindestens drei Jahren bei zwei oder mehr im Register eingetragenen Verurteilungen nach den §§ 176c oder 176d des Strafgesetzbuches,
+4. wegen einer Straftat nach den §§ 176c oder 176d des Strafgesetzbuches erkannt worden ist
+
+a) auf Freiheitsstrafe von mindestens fünf Jahren oder
+
+b) auf Freiheitsstrafe von mindestens drei Jahren bei zwei oder mehr im Register eingetragenen Verurteilungen nach den §§ 176c oder 176d des Strafgesetzbuches,
+
+wenn ein erweitertes Führungszeugnis oder ein erweitertes Führungszeugnis für Behörden (§ 30 Absatz 5, § 31) beantragt wird.
 
 ### § 34 — Länge der Frist
 
 (1) Die Frist, nach deren Ablauf eine Verurteilung nicht mehr in das Führungszeugnis aufgenommen wird, beträgt
 
-1. drei Jahre bei a)Verurteilungen zu aa)Geldstrafe undbb)Freiheitsstrafe oder Strafarrest von nicht mehr als drei Monaten,wenn die Voraussetzungen des § 32 Absatz 2 nicht vorliegen,b)Verurteilungen zu Freiheitsstrafe oder Strafarrest von mehr als drei Monaten, aber nicht mehr als einem Jahr, wenn die Vollstreckung der Strafe oder eines Strafrestes gerichtlich oder im Gnadenweg zur Bewährung ausgesetzt, diese Entscheidung nicht widerrufen worden und im Register nicht außerdem Freiheitsstrafe, Strafarrest oder Jugendstrafe eingetragen ist,c)Verurteilungen zu Jugendstrafe von nicht mehr als einem Jahr, wenn die Voraussetzungen des § 32 Absatz 2 nicht vorliegen,d)Verurteilungen zu Jugendstrafe von mehr als zwei Jahren, wenn ein Strafrest nach Ablauf der Bewährungszeit gerichtlich oder im Gnadenweg erlassen worden ist, Verurteilungen zu aa)Geldstrafe undbb)Freiheitsstrafe oder Strafarrest von nicht mehr als drei Monaten,wenn die Voraussetzungen des § 32 Absatz 2 nicht vorliegen, Geldstrafe und Freiheitsstrafe oder Strafarrest von nicht mehr als drei Monaten, Verurteilungen zu Freiheitsstrafe oder Strafarrest von mehr als drei Monaten, aber nicht mehr als einem Jahr, wenn die Vollstreckung der Strafe oder eines Strafrestes gerichtlich oder im Gnadenweg zur Bewährung ausgesetzt, diese Entscheidung nicht widerrufen worden und im Register nicht außerdem Freiheitsstrafe, Strafarrest oder Jugendstrafe eingetragen ist, Verurteilungen zu Jugendstrafe von nicht mehr als einem Jahr, wenn die Voraussetzungen des § 32 Absatz 2 nicht vorliegen, Verurteilungen zu Jugendstrafe von mehr als zwei Jahren, wenn ein Strafrest nach Ablauf der Bewährungszeit gerichtlich oder im Gnadenweg erlassen worden ist,
+1. drei Jahre bei
+
+a) Verurteilungen zu
+
+aa) Geldstrafe und
+
+bb) Freiheitsstrafe oder Strafarrest von nicht mehr als drei Monaten,
+
+wenn die Voraussetzungen des § 32 Absatz 2 nicht vorliegen,
+
+b) Verurteilungen zu Freiheitsstrafe oder Strafarrest von mehr als drei Monaten, aber nicht mehr als einem Jahr, wenn die Vollstreckung der Strafe oder eines Strafrestes gerichtlich oder im Gnadenweg zur Bewährung ausgesetzt, diese Entscheidung nicht widerrufen worden und im Register nicht außerdem Freiheitsstrafe, Strafarrest oder Jugendstrafe eingetragen ist,
+
+c) Verurteilungen zu Jugendstrafe von nicht mehr als einem Jahr, wenn die Voraussetzungen des § 32 Absatz 2 nicht vorliegen,
+
+d) Verurteilungen zu Jugendstrafe von mehr als zwei Jahren, wenn ein Strafrest nach Ablauf der Bewährungszeit gerichtlich oder im Gnadenweg erlassen worden ist,
 
 2. zehn Jahre bei Verurteilungen wegen einer Straftat nach den §§ 174 bis 180 oder 182 des Strafgesetzbuches zu einer Freiheitsstrafe oder Jugendstrafe von mehr als einem Jahr,
 
@@ -510,7 +589,11 @@ Auf Grund einer Ausschreibung zur Festnahme oder zur Feststellung des Aufenthalt
 
 (2) Die Frist, nach deren Ablauf eine Verurteilung wegen einer Straftat nach den §§ 171, 174 bis 180a, 181a, 182 bis 184g, 184i bis 184l, 201a Absatz 3, den §§ 225, 232 bis 233a, 234, 235 oder § 236 des Strafgesetzbuches nicht mehr in ein erweitertes Führungszeugnis aufgenommen wird, beträgt
 
-1. zehn Jahre a)bei Verurteilungen zu Geldstrafe oder Freiheitsstrafe oder Strafarrest oder Jugendstrafe,b)bei einer Verurteilung, durch die eine freiheitsentziehende Maßregel der Besserung und Sicherung allein angeordnet worden ist, bei Verurteilungen zu Geldstrafe oder Freiheitsstrafe oder Strafarrest oder Jugendstrafe, bei einer Verurteilung, durch die eine freiheitsentziehende Maßregel der Besserung und Sicherung allein angeordnet worden ist,
+1. zehn Jahre
+
+a) bei Verurteilungen zu Geldstrafe oder Freiheitsstrafe oder Strafarrest oder Jugendstrafe,
+
+b) bei einer Verurteilung, durch die eine freiheitsentziehende Maßregel der Besserung und Sicherung allein angeordnet worden ist,
 
 2. zwanzig Jahre bei einer Verurteilung wegen einer Straftat nach den §§ 176 bis 176d des Strafgesetzbuches zu Freiheitsstrafe oder Jugendstrafe von mehr als einem Jahr.
 
@@ -556,7 +639,7 @@ Die Frist beginnt mit dem Tag des ersten Urteils (§ 5 Abs. 1 Nr. 4). Dieser Tag
 
 (2) Haben Verurteilte infolge der Verurteilung durch ein Gericht im Geltungsbereich dieses Gesetzes die Fähigkeit, öffentliche Ämter zu bekleiden und Rechte aus öffentlichen Wahlen zu erlangen, oder das Recht, in öffentlichen Angelegenheiten zu wählen oder zu stimmen, verloren, so darf eine Anordnung nach Absatz 1 nicht ergehen, solange sie diese Fähigkeit oder dieses Recht nicht wiedererlangt haben.
 
-(3) Gegen die Ablehnung einer Anordnung nach Absatz 1 steht der antragstellenden Person innerhalb zwei Wochen nach der Bekanntgabe der Entscheidung die Beschwerde zu. Hilft die Registerbehörde der Beschwerde nicht ab, so entscheidet das Bundesministerium der Justiz.
+(3) Gegen die Ablehnung einer Anordnung nach Absatz 1 steht der antragstellenden Person innerhalb zwei Wochen nach der Bekanntgabe der Entscheidung die Beschwerde zu. Hilft die Registerbehörde der Beschwerde nicht ab, so entscheidet das Bundesministerium der Justiz und für Verbraucherschutz.
 
 ### § 40 — Nachträgliche Eintragung
 
@@ -580,7 +663,7 @@ Wird eine weitere Verurteilung im Register eingetragen oder erfolgt eine weitere
 
 6. den Einbürgerungsbehörden für Einbürgerungsverfahren,
 
-7. den Ausländerbehörden, den mit der polizeilichen Kontrolle des grenzüberschreitenden Verkehrs beauftragten Behörden und dem Bundesamt für Migration und Flüchtlinge, wenn sich die Auskunft auf einen Ausländer bezieht,
+7. den Ausländerbehörden, den mit der polizeilichen Kontrolle des grenzüberschreitenden Verkehrs beauftragten Behörden, den für die Überprüfung nach § 15b des Aufenthaltsgesetzes zuständigen Behörden des Bundes und der Länder und dem Bundesamt für Migration und Flüchtlinge, wenn sich die Auskunft auf einen Ausländer bezieht,
 
 8. den Gnadenbehörden für Gnadensachen,
 
@@ -614,13 +697,17 @@ Das Auskunftsrecht nach Artikel 15 Absatz 1 der Verordnung (EU) 2016/679 wird da
 
 3. das öffentliche Interesse an der Forschungsarbeit das schutzwürdige Interesse der betroffenen Person an dem Ausschluss der Übermittlung erheblich überwiegt.
 
-(1a) Die mehrfache Übermittlung von personenbezogenen Daten für eine wissenschaftliche Forschungsarbeit kann für einen angemessenen Zeitraum nach Anhörung des Bundesbeauftragten für den Datenschutz und die Informationsfreiheit mit Zustimmung des Bundesministeriums der Justiz zugelassen werden, wenn
+Bei der Abwägung nach Satz 1 Nr. 3 ist im Rahmen des öffentlichen Interesses das wissenschaftliche Interesse an dem Forschungsvorhaben besonders zu berücksichtigen.
+
+(1a) Die mehrfache Übermittlung von personenbezogenen Daten für eine wissenschaftliche Forschungsarbeit kann für einen angemessenen Zeitraum nach Anhörung des Bundesbeauftragten für den Datenschutz und die Informationsfreiheit mit Zustimmung des Bundesministeriums der Justiz und für Verbraucherschutz zugelassen werden, wenn
 
 1. die Voraussetzungen von Absatz 1 Nummer 1 und 2 vorliegen,
 
 2. ein bedeutendes öffentliches Interesse an der Forschungsarbeit besteht und
 
 3. das bedeutende öffentliche Interesse an der Forschungsarbeit das schutzwürdige Interesse der betroffenen Personen an dem Ausschluss der Übermittlung erheblich überwiegt.
+
+Die übermittelten Daten sollen pseudonymisiert werden; ein Verzicht auf eine Pseudonymisierung ist nur zulässig, wenn dies zur Erreichung des Forschungszweckes unerlässlich ist. Absatz 1 Satz 2 gilt entsprechend. Der Zeitraum ist insbesondere unter Berücksichtigung des Forschungszweckes, einer beabsichtigten Pseudonymisierung der Daten, der Schwere der untersuchten Straftaten und der Länge der gesetzlichen Tilgungsfristen festzusetzen; ein Übermittlungszeitraum, der im Ergebnis die Tilgungsfristen mehr als verdoppelt, ist in der Regel nicht mehr angemessen. Die Sätze 1 bis 4 gelten entsprechend, wenn bei einmaliger Übermittlung personenbezogene Daten mit früher übermittelten, noch nicht anonymisierten Daten eines anderen Forschungsvorhabens zusammengeführt werden sollen.
 
 (2) Personenbezogene Daten werden nur an solche Personen übermittelt, die Amtsträger oder für den öffentlichen Dienst besonders Verpflichtete sind oder die zur Geheimhaltung verpflichtet worden sind. § 1 Abs. 2, 3 und Abs. 4 Nr. 2 des Verpflichtungsgesetzes findet auf die Verpflichtung zur Geheimhaltung entsprechende Anwendung.
 
@@ -636,8 +723,7 @@ Das Auskunftsrecht nach Artikel 15 Absatz 1 der Verordnung (EU) 2016/679 wird da
 
 (8) Ist es der Registerbehörde mit vertretbarem Aufwand möglich, kann sie mit den Registerdaten vorbereitende Analysen durchführen.
 
-### § 42b — Auskünfte zur Vorbereitung von Rechtsvorschriften
-und allgemeinen Verwaltungsvorschriften
+### § 42b — Auskünfte zur Vorbereitung von Rechtsvorschriften und allgemeinen Verwaltungsvorschriften
 
 Die Registerbehörde kann öffentlichen Stellen zur Vorbereitung und Überprüfung von Rechtsvorschriften und allgemeinen Verwaltungsvorschriften Auskünfte in anonymisierter Form erteilen. § 42a Abs. 8 gilt entsprechend.
 
@@ -661,24 +747,27 @@ Oberste Bundes- oder Landesbehörden dürfen Eintragungen, die in ein Führungsz
 
 5. zur Erledigung eines Suchvermerks
 
+erforderlich ist.
+
 (2) Die §§ 18 bis 22 des Einführungsgesetzes zum Gerichtsverfassungsgesetz gelten entsprechend.
 
 ### § 44 — Vertrauliche Behandlung der Auskünfte
 
 Auskünfte aus dem Register an Behörden (§ 30 Abs. 5, §§ 31, 41, 43) dürfen nur den mit der Entgegennahme oder Bearbeitung betrauten Bediensteten zur Kenntnis gebracht werden.
 
-## 4.: Versagung der Auskunft zu Zwecken des
-Zeugenschutzes
+## 4.: Versagung der Auskunft zu Zwecken des Zeugenschutzes
 
-### § 44a — Versagung der Auskunft
+### § 44a — Maßnahmen zu Zwecken des Zeugenschutzes
 
-(1) Die Registerbehörde sperrt den Datensatz einer im Register eingetragenen Person für die Auskunftserteilung, wenn eine Zeugenschutzstelle mitteilt, dass dies zum Schutz der Person als Zeuge oder Zeugin erforderlich ist.
+(1) Die Registerbehörde sperrt den Datensatz einer im Register eingetragenen Person für die Auskunftserteilung, wenn eine Zeugenschutzdienststelle mitteilt, dass dies zum Schutz der Person als Zeuge oder Zeugin erforderlich ist.
 
-(2) Die Registerbehörde soll die Erteilung einer Auskunft aus dem Register über die gesperrten Personendaten versagen, soweit entgegenstehende öffentliche Interessen oder schutzwürdige Interessen Dritter nicht überwiegen. Sie gibt der Zeugenschutzstelle zuvor Gelegenheit zur Stellungnahme; die Beurteilung der Zeugenschutzstelle, dass die Versagung der Auskunft für Zwecke des Zeugenschutzes erforderlich ist, ist für die Registerbehörde bindend. Die Versagung der Auskunft bedarf keiner Begründung.
+(2) Die Registerbehörde soll die Erteilung einer Auskunft aus dem Register über die gesperrten Personendaten versagen, soweit entgegenstehende öffentliche Interessen oder schutzwürdige Interessen Dritter nicht überwiegen. Sie gibt der Zeugenschutzdienststelle zuvor Gelegenheit zur Stellungnahme; die Beurteilung der Zeugenschutzdienststelle, dass die Versagung der Auskunft für Zwecke des Zeugenschutzes erforderlich ist, ist für die Registerbehörde bindend. Die Versagung der Auskunft bedarf keiner Begründung.
 
-(3) Die Registerbehörde legt über eine Person, über die keine Eintragung vorhanden ist, einen besonders gekennzeichneten Personendatensatz an, wenn die Zeugenschutzstelle darlegt, dass dies zum Schutze dieser Person als Zeuge oder Zeugin vor Ausforschung durch missbräuchliche Auskunftsersuchen erforderlich ist. Über diesen Datensatz werden Auskünfte nicht erteilt. Die Registerbehörde unterrichtet die Zeugenschutzstelle über jeden Antrag auf Erteilung einer Auskunft, der zu dieser Person oder zu sonst von der Zeugenschutzstelle bestimmten Daten eingeht.
+(3) Die Registerbehörde legt über eine Person, über die keine Eintragung vorhanden ist, einen besonders gekennzeichneten Personendatensatz an, wenn die Zeugenschutzdienststelle darlegt, dass dies zum Schutze dieser Person als Zeuge oder Zeugin vor Ausforschung durch missbräuchliche Auskunftsersuchen erforderlich ist. Über diesen Datensatz werden Auskünfte nicht erteilt. Die Registerbehörde unterrichtet die Zeugenschutzdienststelle über jeden Antrag auf Erteilung einer Auskunft, der zu dieser Person oder zu sonst von der Zeugenschutzdienststelle bestimmten Daten eingeht.
 
-(4) Die §§ 161, 161a der Strafprozessordnung bleiben unberührt.
+(4) Die Registerbehörde darf auf Ersuchen einer Zeugenschutzdienststelle Eintragungen zu einer zu schützenden Person zum Aufbau oder zur Aufrechterhaltung einer vorübergehend geänderten Identität mit den von der Zeugenschutzdienststelle mitgeteilten Daten vorübergehend verändern sowie die veränderten Daten verarbeiten, wenn die Zeugenschutzdienststelle mitteilt, dass dies zum Schutz der Person als Zeuge oder Zeugin erforderlich ist. Die Beurteilung der Erforderlichkeit der Maßnahme durch die Zeugenschutzdienststelle ist für die Registerbehörde bindend. Die Registerbehörde soll dem Ersuchen entsprechen, soweit entgegenstehende öffentliche Interessen oder schutzwürdige Interessen Dritter nicht überwiegen.
+
+(5) Die §§ 161, 161a der Strafprozessordnung bleiben unberührt.
 
 ## Vierter Abschnitt: Tilgung
 
@@ -694,21 +783,59 @@ Zeugenschutzes
 
 2. bei Anordnung der Unterbringung in der Sicherungsverwahrung oder in einem psychiatrischen Krankenhaus oder
 
-3. bei Verurteilungen wegen einer Straftat nach den §§ 176c oder 176d des Strafgesetzbuches, durch die erkannt worden ist a)auf Freiheitsstrafe von mindestens fünf Jahren oderb)auf Freiheitsstrafe von mindestens drei Jahren bei zwei oder mehr im Register eingetragenen Verurteilungen nach den §§ 176c oder 176d des Strafgesetzbuches. auf Freiheitsstrafe von mindestens fünf Jahren oder auf Freiheitsstrafe von mindestens drei Jahren bei zwei oder mehr im Register eingetragenen Verurteilungen nach den §§ 176c oder 176d des Strafgesetzbuches.
+3. bei Verurteilungen wegen einer Straftat nach den §§ 176c oder 176d des Strafgesetzbuches, durch die erkannt worden ist
+
+a) auf Freiheitsstrafe von mindestens fünf Jahren oder
+
+b) auf Freiheitsstrafe von mindestens drei Jahren bei zwei oder mehr im Register eingetragenen Verurteilungen nach den §§ 176c oder 176d des Strafgesetzbuches.
 
 ### § 46 — Länge der Tilgungsfrist
 
 (1) Die Tilgungsfrist beträgt
 
-1. fünf Jahre bei Verurteilungena)zu Geldstrafe von nicht mehr als neunzig Tagessätzen, wenn keine Freiheitsstrafe, kein Strafarrest und keine Jugendstrafe im Register eingetragen ist,b)zu Freiheitsstrafe oder Strafarrest von nicht mehr als drei Monaten, wenn im Register keine weitere Strafe eingetragen ist,c)zu Jugendstrafe von nicht mehr als einem Jahr,d)zu Jugendstrafe von nicht mehr als zwei Jahren, wenn die Vollstreckung der Strafe oder eines Strafrestes gerichtlich oder im Gnadenweg zur Bewährung ausgesetzt worden ist,e)zu Jugendstrafe von mehr als zwei Jahren, wenn ein Strafrest nach Ablauf der Bewährungszeit gerichtlich oder im Gnadenweg erlassen worden ist,f)zu Jugendstrafe, wenn der Strafmakel gerichtlich oder im Gnadenweg als beseitigt erklärt worden ist,g)durch welche eine Maßnahme (§ 11 Abs. 1 Nr. 8 des Strafgesetzbuchs) mit Ausnahme der Sperre für die Erteilung einer Fahrerlaubnis für immer und des Berufsverbots für immer, eine Nebenstrafe oder eine Nebenfolge allein oder in Verbindung miteinander oder in Verbindung mit Erziehungsmaßregeln oder Zuchtmitteln angeordnet worden ist, zu Geldstrafe von nicht mehr als neunzig Tagessätzen, wenn keine Freiheitsstrafe, kein Strafarrest und keine Jugendstrafe im Register eingetragen ist, zu Freiheitsstrafe oder Strafarrest von nicht mehr als drei Monaten, wenn im Register keine weitere Strafe eingetragen ist, zu Jugendstrafe von nicht mehr als einem Jahr, zu Jugendstrafe von nicht mehr als zwei Jahren, wenn die Vollstreckung der Strafe oder eines Strafrestes gerichtlich oder im Gnadenweg zur Bewährung ausgesetzt worden ist, zu Jugendstrafe von mehr als zwei Jahren, wenn ein Strafrest nach Ablauf der Bewährungszeit gerichtlich oder im Gnadenweg erlassen worden ist, zu Jugendstrafe, wenn der Strafmakel gerichtlich oder im Gnadenweg als beseitigt erklärt worden ist, durch welche eine Maßnahme (§ 11 Abs. 1 Nr. 8 des Strafgesetzbuchs) mit Ausnahme der Sperre für die Erteilung einer Fahrerlaubnis für immer und des Berufsverbots für immer, eine Nebenstrafe oder eine Nebenfolge allein oder in Verbindung miteinander oder in Verbindung mit Erziehungsmaßregeln oder Zuchtmitteln angeordnet worden ist,
+1. fünf Jahre
 
-1a. zehn Jahre bei Verurteilungen wegen einer Straftat nach den §§ 171, 174 bis 180a, 181a, 182 bis 184g, 184i bis 184l, 201a Absatz 3, den §§ 225, 232 bis 233a, 234, 235 oder § 236 des Strafgesetzbuches, wenn a)es sich um Fälle der Nummer 1 Buchstabe a bis f handelt,b)durch sie allein die Unterbringung in einer Entziehungsanstalt angeordnet worden ist, es sich um Fälle der Nummer 1 Buchstabe a bis f handelt, durch sie allein die Unterbringung in einer Entziehungsanstalt angeordnet worden ist,
+bei Verurteilungen
 
-2. zehn Jahre bei Verurteilungen zua)Geldstrafe und Freiheitsstrafe oder Strafarrest von nicht mehr als drei Monaten, wenn die Voraussetzungen der Nummer 1 Buchstabe a und b nicht vorliegen,b)Freiheitsstrafe oder Strafarrest von mehr als drei Monaten, aber nicht mehr als einem Jahr, wenn die Vollstreckung der Strafe oder eines Strafrestes gerichtlich oder im Gnadenweg zur Bewährung ausgesetzt worden und im Register nicht außerdem Freiheitsstrafe, Strafarrest oder Jugendstrafe eingetragen ist,c)Jugendstrafe von mehr als einem Jahr, außer in den Fällen der Nummer 1 Buchstabe d bis f,d)(weggefallen) Geldstrafe und Freiheitsstrafe oder Strafarrest von nicht mehr als drei Monaten, wenn die Voraussetzungen der Nummer 1 Buchstabe a und b nicht vorliegen, Freiheitsstrafe oder Strafarrest von mehr als drei Monaten, aber nicht mehr als einem Jahr, wenn die Vollstreckung der Strafe oder eines Strafrestes gerichtlich oder im Gnadenweg zur Bewährung ausgesetzt worden und im Register nicht außerdem Freiheitsstrafe, Strafarrest oder Jugendstrafe eingetragen ist, Jugendstrafe von mehr als einem Jahr, außer in den Fällen der Nummer 1 Buchstabe d bis f, (weggefallen)
+a) zu Geldstrafe von nicht mehr als neunzig Tagessätzen, wenn keine Freiheitsstrafe, kein Strafarrest und keine Jugendstrafe im Register eingetragen ist,
+
+b) zu Freiheitsstrafe oder Strafarrest von nicht mehr als drei Monaten, wenn im Register keine weitere Strafe eingetragen ist,
+
+c) zu Jugendstrafe von nicht mehr als einem Jahr,
+
+d) zu Jugendstrafe von nicht mehr als zwei Jahren, wenn die Vollstreckung der Strafe oder eines Strafrestes gerichtlich oder im Gnadenweg zur Bewährung ausgesetzt worden ist,
+
+e) zu Jugendstrafe von mehr als zwei Jahren, wenn ein Strafrest nach Ablauf der Bewährungszeit gerichtlich oder im Gnadenweg erlassen worden ist,
+
+f) zu Jugendstrafe, wenn der Strafmakel gerichtlich oder im Gnadenweg als beseitigt erklärt worden ist,
+
+g) durch welche eine Maßnahme (§ 11 Abs. 1 Nr. 8 des Strafgesetzbuchs) mit Ausnahme der Sperre für die Erteilung einer Fahrerlaubnis für immer und des Berufsverbots für immer, eine Nebenstrafe oder eine Nebenfolge allein oder in Verbindung miteinander oder in Verbindung mit Erziehungsmaßregeln oder Zuchtmitteln angeordnet worden ist,
+
+1a. zehn Jahre
+
+bei Verurteilungen wegen einer Straftat nach den §§ 171, 174 bis 180a, 181a, 182 bis 184g, 184i bis 184l, 201a Absatz 3, den §§ 225, 232 bis 233a, 234, 235 oder § 236 des Strafgesetzbuches, wenn
+
+a) es sich um Fälle der Nummer 1 Buchstabe a bis f handelt,
+
+b) durch sie allein die Unterbringung in einer Entziehungsanstalt angeordnet worden ist,
+
+2. zehn Jahre
+
+bei Verurteilungen zu
+
+a) Geldstrafe und Freiheitsstrafe oder Strafarrest von nicht mehr als drei Monaten, wenn die Voraussetzungen der Nummer 1 Buchstabe a und b nicht vorliegen,
+
+b) Freiheitsstrafe oder Strafarrest von mehr als drei Monaten, aber nicht mehr als einem Jahr, wenn die Vollstreckung der Strafe oder eines Strafrestes gerichtlich oder im Gnadenweg zur Bewährung ausgesetzt worden und im Register nicht außerdem Freiheitsstrafe, Strafarrest oder Jugendstrafe eingetragen ist,
+
+c) Jugendstrafe von mehr als einem Jahr, außer in den Fällen der Nummer 1 Buchstabe d bis f,
+
+d) (weggefallen)
 
 3. zwanzig Jahre bei Verurteilungen wegen einer Straftat nach den §§ 174 bis 180 oder 182 des Strafgesetzbuches zu einer Freiheitsstrafe oder Jugendstrafe von mehr als einem Jahr,
 
-4. fünfzehn Jahre in allen übrigen Fällen.
+4. fünfzehn Jahre
+
+in allen übrigen Fällen.
 
 (2) Die Aussetzung der Strafe oder eines Strafrestes zur Bewährung oder die Beseitigung des Strafmakels bleiben bei der Berechnung der Frist unberücksichtigt, wenn diese Entscheidungen widerrufen worden sind.
 
@@ -732,7 +859,7 @@ Ist die Verurteilung ausschließlich wegen einer Handlung eingetragen, für die 
 
 (2) Hat der Verurteilte infolge der Verurteilung durch ein Gericht im Geltungsbereich dieses Gesetzes die Fähigkeit, öffentliche Ämter zu bekleiden und Rechte aus öffentlichen Wahlen zu erlangen, oder das Recht, in öffentlichen Angelegenheiten zu wählen oder zu stimmen, verloren, so darf eine Anordnung nach Absatz 1 nicht ergehen, solange er diese Fähigkeit oder dieses Recht nicht wiedererlangt hat.
 
-(3) Gegen die Ablehnung einer Anordnung nach Absatz 1 steht dem Antragsteller innerhalb zwei Wochen nach der Bekanntgabe der Entscheidung die Beschwerde zu. Hilft die Registerbehörde der Beschwerde nicht ab, so entscheidet das Bundesministerium der Justiz.
+(3) Gegen die Ablehnung einer Anordnung nach Absatz 1 steht dem Antragsteller innerhalb zwei Wochen nach der Bekanntgabe der Entscheidung die Beschwerde zu. Hilft die Registerbehörde der Beschwerde nicht ab, so entscheidet das Bundesministerium der Justiz und für Verbraucherschutz.
 
 ### § 50 — Zu Unrecht getilgte Eintragungen
 
@@ -766,14 +893,15 @@ Die Registerbehörde hat vor ihrer Entscheidung darüber, ob eine zu Unrecht im 
 
 2. zur Ergreifung von Maßnahmen nach dem Fahreignungs-Bewertungssystem nach § 4 Absatz 5 des Straßenverkehrsgesetzes
 
-## Sechster Abschnitt: Begrenzung von Offenbarungspflichten
-des Verurteilten
+berücksichtigt werden, solange die Verurteilung nach den Vorschriften der §§ 28 bis 30b des Straßenverkehrsgesetzes verwertet werden darf. Außerdem dürfen für die Prüfung der Berechtigung zum Führen von Kraftfahrzeugen Entscheidungen der Gerichte nach den §§ 69 bis 69b des Strafgesetzbuches verwertet werden.
+
+## Sechster Abschnitt: Begrenzung von Offenbarungspflichten des Verurteilten
 
 ### § 53 — Offenbarungspflicht bei Verurteilungen
 
 (1) Verurteilte dürfen sich als unbestraft bezeichnen und brauchen den der Verurteilung zugrunde liegenden Sachverhalt nicht zu offenbaren, wenn die Verurteilung
 
-1. nicht in das Führungszeugnis oder nur in ein Führungszeugnis nach § 32 Abs. 3, 4 aufzunehmen oder
+1. nicht in das Führungszeugnis oder nur in ein Führungszeugnis für Behörden (§ 30 Absatz 5, § 31) aufzunehmen ist oder
 
 2. zu tilgen ist.
 
@@ -803,15 +931,23 @@ Die Eintragung einer Verurteilung, die nicht durch ein deutsches Gericht im Gelt
 
 2. bei der Übermittlung einer Strafnachricht mitgeteilte Bedingungen, die die Verwendung des Mitgeteilten beschränken,
 
-3. soweit es sich um eine Verurteilung aus einem Mitgliedstaat der Europäischen Union handelt, Mitteilungen zu a)der Tilgung,b)dem Ort der Tatbegehung undc)den Rechtsverlusten, die sich aus der Verurteilung ergeben, der Tilgung, dem Ort der Tatbegehung und den Rechtsverlusten, die sich aus der Verurteilung ergeben,
+3. soweit es sich um eine Verurteilung aus einem Mitgliedstaat der Europäischen Union handelt, Mitteilungen zu
+
+a) der Tilgung,
+
+b) dem Ort der Tatbegehung und
+
+c) den Rechtsverlusten, die sich aus der Verurteilung ergeben,
 
 4. eine deutsche Entscheidung, durch die die ausländische Freiheitsstrafe oder Maßregel der Besserung und Sicherung für vollstreckbar erklärt wurde.
+
+Wird eine eingetragene Verurteilung durch die Eintragung einer Folgemaßnahme ergänzt, ist § 55 Absatz 2 nicht anzuwenden.
 
 ### § 55 — Verfahren bei der Eintragung
 
 (1) Die Registerbehörde trägt eine Verurteilung, die nicht durch ein deutsches Gericht im Geltungsbereich dieses Gesetzes ergangen ist, ein, wenn ihr die Verurteilung von einer Behörde des Staates, der sie ausgesprochen hat, mitgeteilt worden ist und sich aus der Mitteilung nicht ergibt, daß die Voraussetzungen des § 54 nicht vorliegen.
 
-(2) Die betroffene Person soll unverzüglich zu der Eintragung gehört werden, wenn ihr Aufenthalt feststellbar ist. Ergibt sich, daß bei einer Verurteilung oder einem abtrennbaren Teil einer Verurteilung die Voraussetzungen des § 54 Abs. 1 nicht vorliegen, so ist die Eintragung insoweit zu entfernen. Lehnt die Registerbehörde einen Antrag der betroffenen Person auf Entfernung der Eintragung ab, so steht der betroffenen Person innerhalb von zwei Wochen nach der Bekanntgabe der Entscheidung die Beschwerde zu. Hilft die Registerbehörde der Beschwerde nicht ab, so entscheidet das Bundesministerium der Justiz.
+(2) Die betroffene Person soll unverzüglich zu der Eintragung gehört werden, wenn ihr Aufenthalt feststellbar ist. Ergibt sich, daß bei einer Verurteilung oder einem abtrennbaren Teil einer Verurteilung die Voraussetzungen des § 54 Abs. 1 nicht vorliegen, so ist die Eintragung insoweit zu entfernen. Lehnt die Registerbehörde einen Antrag der betroffenen Person auf Entfernung der Eintragung ab, so steht der betroffenen Person innerhalb von zwei Wochen nach der Bekanntgabe der Entscheidung die Beschwerde zu. Hilft die Registerbehörde der Beschwerde nicht ab, so entscheidet das Bundesministerium der Justiz und für Verbraucherschutz.
 
 ### § 56 — Behandlung von Eintragungen
 
@@ -989,8 +1125,7 @@ Im Erziehungsregister können Suchvermerke unter den Voraussetzungen des § 27 n
 
 (2) Soweit Gerichte oder Behörden ein Recht auf Auskunft aus dem Erziehungsregister haben, kann die betroffene Person ihnen gegenüber keine Rechte aus Absatz 1 herleiten, falls sie hierüber belehrt wird.
 
-## Vierter Teil: Übernahme des Strafregisters beim
-Generalstaatsanwalt der Deutschen Demokratischen Republik
+## Vierter Teil: Übernahme des Strafregisters beim Generalstaatsanwalt der Deutschen Demokratischen Republik
 
 ### § 64a — Strafregister der Deutschen Demokratischen Republik
 
@@ -1005,6 +1140,8 @@ Generalstaatsanwalt der Deutschen Demokratischen Republik
 2. über Verurteilungen oder Erkenntnisse, bei denen sich ergibt, daß diese mit rechtsstaatlichen Maßstäben nicht vereinbar sind,
 
 3. von Untersuchungsorganen und von Staatsanwaltschaften im Sinne des Strafregistergesetzes der Deutschen Demokratischen Republik.
+
+Für Verurteilungen, die nicht übernommen wurden, gelten die §§ 51 bis 53.
 
 (4) Bis zur Entscheidung über die Übernahme sind die Eintragungen nach Absatz 1 außerhalb des Zentralregisters oder des Erziehungsregisters zu speichern und für Auskünfte nach diesem Gesetz zu sperren. Dies gilt auch für Eintragungen, deren Übernahme abgelehnt worden ist. Die in das Zentralregister oder das Erziehungsregister zu übernehmenden Eintragungen werden vom Zeitpunkt der Übernahmeentscheidung an nach den Vorschriften dieses Gesetzes behandelt.
 
@@ -1042,8 +1179,7 @@ Generalstaatsanwalt der Deutschen Demokratischen Republik
 
 (5) Die in das Zentralregister zu übernehmenden Eintragungen werden nach den Vorschriften dieses Gesetzes behandelt.
 
-### § 66 — Bei Inkrafttreten dieses Gesetzes getilgte oder tilgungsreife
-Eintragungen
+### § 66 — Bei Inkrafttreten dieses Gesetzes getilgte oder tilgungsreife Eintragungen
 
 Für die Verurteilungen, die bei dem Inkrafttreten dieses Gesetzes im Strafregister getilgt oder tilgungsreif sind oder die nach § 65 Abs. 2 nicht in das Zentralregister übernommen werden, gelten die §§ 51 bis 53.
 
@@ -1052,6 +1188,8 @@ Für die Verurteilungen, die bei dem Inkrafttreten dieses Gesetzes im Strafregis
 Die bei dem Inkrafttreten dieses Gesetzes vorhandenen Eintragungen in der gerichtlichen Erziehungskartei sind in das Erziehungsregister zu übernehmen.
 
 ### § 68 — Bestimmungen und Bezeichnungen in anderen Vorschriften
+
+Soweit in anderen Vorschriften auf das Gesetz über beschränkte Auskunft aus dem Strafregister und die Tilgung von Strafvermerken oder auf Bestimmungen des Jugendgerichtsgesetzes, welche die Behandlung von Verurteilungen nach Jugendstrafrecht im Strafregister betreffen, verwiesen wird oder Bezeichnungen verwendet werden, die durch dieses Gesetz aufgehoben oder geändert werden, treten an ihre Stelle die entsprechenden Bestimmungen und Bezeichnungen dieses Gesetzes.
 
 ### § 69 — Übergangsvorschriften
 

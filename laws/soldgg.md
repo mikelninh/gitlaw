@@ -64,13 +64,11 @@ Dieses Gesetz dient dem Schutz von
 
 (2) Jede Belästigung, sexuelle Belästigung und Anweisung zu einer solchen Handlungsweise ist eine Verletzung dienstlicher Pflichten und Soldatinnen und Soldaten untersagt.
 
-### § 8 — Zulässige unterschiedliche Behandlung wegen beruflicher
-Anforderungen
+### § 8 — Zulässige unterschiedliche Behandlung wegen beruflicher Anforderungen
 
 Eine unterschiedliche Behandlung wegen eines in § 1 Abs. 1 genannten Grundes ist zulässig, wenn dieser Grund wegen der Art der dienstlichen Tätigkeit oder der Bedingungen ihrer Ausübung eine wesentliche und entscheidende berufliche Anforderung darstellt, sofern der Zweck rechtmäßig und die Anforderung angemessen ist.
 
-## Unterabschnitt 2: Organisationspflichten des
-Dienstherrn
+## Unterabschnitt 2: Organisationspflichten des Dienstherrn
 
 ### § 9 — Personalwerbung; Dienstpostenbekanntgabe
 
@@ -123,6 +121,8 @@ Anzeigen der Personalwerbung sowie Dienstposten für Soldatinnen und Soldaten d�
 1. einem Berufsverband der Soldatinnen und Soldaten,
 
 2. einer sonstigen Interessenvertretung von Soldatinnen und Soldaten, insbesondere wenn deren Mitglieder einer bestimmten Verwendungsgruppe angehören, wenn ein grundlegendes Interesse am Erwerb der Mitgliedschaft besteht,
+
+sowie deren jeweiligen Zusammenschlüssen.
 
 (2) Wenn die Ablehnung einen Verstoß gegen das Benachteiligungsverbot des § 7 Abs. 1 darstellt, besteht ein Anspruch auf Mitgliedschaft oder Mitwirkung in den in Absatz 1 genannten Vereinigungen.
 

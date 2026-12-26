@@ -14,9 +14,13 @@ Die Verordnung regelt die von Lebensmittelunternehmern zu ergreifenden lebensmit
 
 Im Sinne dieser Verordnung sind:
 
-1. Zoonosen: Krankheiten oder Infektionen, die auf natürliche Weise direkt oder indirekt zwischen Menschen und Tieren übertragen werden können,
+1. Zoonosen:
 
-2. Zoonoseerreger: Viren, Bakterien, Pilze, Parasiten oder sonstige biologische Agenzien, die Zoonosen verursachen können.
+Krankheiten oder Infektionen, die auf natürliche Weise direkt oder indirekt zwischen Menschen und Tieren übertragen werden können,
+
+2. Zoonoseerreger:
+
+Viren, Bakterien, Pilze, Parasiten oder sonstige biologische Agenzien, die Zoonosen verursachen können.
 
 ### § 3 — Betriebseigene Kontrollen
 
@@ -28,13 +32,19 @@ Im Sinne dieser Verordnung sind:
 
 3. nach Artikel 5 Absatz 2 Unterabsatz 1 und 2 der Verordnung (EG) Nr. 2073/2005 einschließlich Untersuchungen zur Prüfung des Reinigungs- und Desinfektionserfolgs insbesondere von Arbeitsflächen, Rohrleitungssystemen oder Transportbehältnissen, die mit verzehrfertigen Lebensmitteln nach Artikel 2 Buchstabe g der Verordnung (EG) Nr. 2073/2005 in Berührung kommen können, auf Listeria monocytogenes,
 
+hat zum Zweck der Durchführung von weitergehenden Untersuchungen Rückstellproben des Probenmaterials soweit möglich anzufertigen und bis zum Vorliegen des Ergebnisses der Untersuchungen in geeigneter Weise aufzubewahren.
+
 (2) Wer durch Untersuchungen nach Absatz 1 Zoonoseerreger nachgewiesen hat, hat
 
 1. das Untersuchungsergebnis unverzüglich nach Kenntnisnahme der zuständigen Behörde mitzuteilen,
 
 2. Isolate der nachgewiesenen Zoonoseerreger herzustellen, soweit eine Erregerkultur zu einem Isolat führt, und
 
-3. die Rückstellproben des Probenmaterials und die Isolatea)während eines von der zuständigen Behörde festzusetzenden Zeitraumes, jedoch nicht länger als drei Monate, in geeigneter Weise aufzubewahren undb)der zuständigen Behörde auf Verlangen vorzulegen und auszuhändigen. während eines von der zuständigen Behörde festzusetzenden Zeitraumes, jedoch nicht länger als drei Monate, in geeigneter Weise aufzubewahren und der zuständigen Behörde auf Verlangen vorzulegen und auszuhändigen.
+3. die Rückstellproben des Probenmaterials und die Isolate
+
+a) während eines von der zuständigen Behörde festzusetzenden Zeitraumes, jedoch nicht länger als drei Monate, in geeigneter Weise aufzubewahren und
+
+b) der zuständigen Behörde auf Verlangen vorzulegen und auszuhändigen.
 
 (3) Eine Mitteilung nach Absatz 2 Nr. 1 oder eine Aushändigung einer Rückstellprobe oder eines Isolates nach Absatz 2 Nr. 3 darf nicht zur strafrechtlichen Verfolgung des Mitteilenden oder Aushändigenden oder für ein Verfahren nach dem Gesetz über Ordnungswidrigkeiten gegen den Mitteilenden oder Aushändigenden verwendet werden.
 

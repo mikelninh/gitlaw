@@ -1,6 +1,4 @@
-# Gesetz über die Aufnahme und Bereitstellung von Krediten zur Belebung der
-Investitionstätigkeit und zur Sicherung eines stetigen Wirtschaftswachstums im
-Rechnungsjahr 1967
+# Gesetz über die Aufnahme und Bereitstellung von Krediten zur Belebung der Investitionstätigkeit und zur Sicherung eines stetigen Wirtschaftswachstums im Rechnungsjahr 1967
 
 **Abkürzung:** KredFinG 1967
 **Ausfertigungsdatum:** 1967-04-11
@@ -23,6 +21,32 @@ für Zwecke des Bundesfernstraßenbaues bis zum Betrag von 534.000.000 Deutsche 
 
 im Bereich der Deutschen Bundespost bis zum Betrag von 485.000.000 Deutsche Mark,
 
+für Wohnungsbau und Aufschließungsmaßnahmen zur Unterbringung von Angehörigen der Bundeswehr
+
+bis zum Betrag von 200.000.000 Deutsche Mark,
+
+für den sozialen Wohnungsbau bis zum Betrag von 150.000.000 Deutsche Mark,
+
+im Bereich der Landwirtschaft, insbesondere für den Landeskulturbau
+
+bis zum Betrag von 200.000.000 Deutsche Mark,
+
+für Zwecke der Wissenschaft und Forschung
+
+bis zum Betrag von 73.000.000 Deutsche Mark,
+
+für Zwecke des Bundeswasserstraßenbaues
+
+bis zum Betrag von 50.000.000 Deutsche Mark,
+
+für Hochbaumaßnahmen des Bundes bis zum Betrag von 18.000.000 Deutsche Mark,
+
+zur Förderung der Entwicklung der elektronischen Datenverarbeitung
+
+bis zum Betrag von 20.000.000 Deutsche Mark,
+
+für den Bau von Studentenwohnheimen bis zum Betrag von 20.000.000 Deutsche Mark.
+
 (2) Bei der Vergabe von Aufträgen sind Gebiete mit überdurchschnittlicher Arbeitslosigkeit bevorzugt zu berücksichtigen.
 
 ### § 3
@@ -39,7 +63,15 @@ der Deutschen Bundesbahn über einen Betrag bis zu 300.000.000 Deutsche Mark,
 
 des Bundesfernstraßenbaus bis zum Betrag von 200.000.000 Deutsche Mark,
 
-der Deutschen Bundespost bis zum Betrag von 250.000.000 Deutsche Mark und
+der Deutschen Bundespost bis zum Betrag von 250.000.000 Deutsche Mark
+
+und
+
+der Landwirtschaft, insbesondere für den Landeskulturbau
+
+bis zum Betrag von 100.000.000 Deutsche Mark
+
+mit dem Inkrafttreten dieses Gesetzes verfügt werden.
 
 ### § 5
 

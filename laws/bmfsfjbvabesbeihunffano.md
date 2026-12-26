@@ -15,6 +15,8 @@ Nach
 
 – § 44 Absatz 2 Satz 1 und § 45 Absatz 3 Satz 2 des Beamtenversorgungsgesetzes in der Fassung der Bekanntmachung vom 24. Februar 2010 (BGBl. I S. 150),
 
+ordnet das Bundesministerium für Familie, Senioren, Frauen und Jugend an:
+
 ### § 1 — Erlass von Widerspruchsbescheiden
 
 Die Zuständigkeit für den Erlass des Widerspruchsbescheids nach § 126 Absatz 3 Satz 1 des Bundesbeamtengesetzes in Angelegenheiten der Besoldung und der Beihilfe wird dem Bundesverwaltungsamt widerruflich übertragen, soweit Widerspruchsführerin oder Widerspruchsführer eine Beamtin oder ein Beamter des Bundesministeriums für Familie, Senioren, Frauen und Jugend (Bundesministerium) oder einer nachgeordneten Behörde des Bundesministeriums ist und das Bundesministerium die Maßnahme nicht selbst getroffen hat.

@@ -37,6 +37,8 @@ Diese Verordnung regelt für Betreiber von Wasserstoffnetzen, die nach § 28j Ab
 
 (2) Kommen innerhalb von zehn Jahren nach Herstellung des Netzanschlusses weitere Anschlüsse hinzu und wird der Netzanschluss dadurch teilweise zum Bestandteil eines Wasserstoffnetzes, so hat der Betreiber dieses Wasserstoffnetzes die Kosten insoweit rückwirkend den Netzkosten zuzuordnen und dem Anschlussnehmer, dessen Netzanschluss teilweise zum Bestandteil eines Wasserstoffnetzes geworden ist, einen zu viel gezahlten Betrag zu erstatten.
 
+> (+++ § 4 Abs. 2: Zur Anwendung vgl. § 5 Abs. 3 Satz 2 § 4: Zur Anwendung vgl. § 2 Abs. 3 Satz 6 +++)
+
 ### § 5 — Baukostenzuschüsse
 
 (1) Der Betreiber eines Wasserstoffnetzes kann von dem Anschlussnehmer auf der Einspeise- oder Entnahmeseite einen angemessenen Baukostenzuschuss zur Deckung der bei wirtschaftlich effizienter Betriebsführung notwendigen Kosten für die Erstellung oder Verstärkung des Wasserstoffnetzes verlangen, soweit sich diese Anlagen ganz oder teilweise dem Netzbereich zuordnen lassen, in dem der Anschluss erfolgt. Baukostenzuschüsse dürfen bis zu 100 Prozent dieser Kosten betragen, abzüglich erhaltener Förderzuschüsse im Sinne des § 3 Absatz 1.
@@ -107,27 +109,47 @@ Diese Verordnung regelt für Betreiber von Wasserstoffnetzen, die nach § 28j Ab
 
 (3) Der Tagesneuwert ist der unter Berücksichtigung der technischen Entwicklung maßgebliche Anschaffungswert zum jeweiligen Bewertungszeitpunkt. Die Umrechnung der historischen Anschaffungs- und Herstellungskosten der betriebsnotwendigen Anlagegüter auf Tagesneuwerte zum jeweiligen Stichtag erfolgt unter Verwendung von Indexreihen nach Maßgabe der Absätze 4 und 5. Im Falle von auf reinen Wasserstofftransport umgestellten Altanlagen aus Gasversorgungsnetzen in Berlin, Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen können für jene Anlagegüter, deren Errichtung zeitlich vor ihrer erstmaligen Bewertung in Deutscher Mark liegt, die Anschaffungs- und Herstellungskosten unter Verwendung üblicher Anschaffungs- und Herstellungskosten für im vergleichbaren Zeitraum errichteter und in Deutscher Mark bewerteter Anlagegüter und einer Rückrechnung mittels der anwendbaren Indizes ermittelt werden.
 
-(4) Bei der Ermittlung der Tagesneuwerte nach Absatz 3 sind folgende Indizes des Statistischen Bundesamtes
+(4) Bei der Ermittlung der Tagesneuwerte nach Absatz 3 sind folgende Indizes des Statistischen Bundesamtes heranzuziehen:
 
 1. für die Anlagengruppen Grundstücksanlagen, Betriebsgebäude; Verwaltungsgebäude, Gebäude, Verkehrswege und Gebäude (Mess-, Regel- und Zähleranlagen) die Indexreihe Gewerbliche Betriebsgebäude, Bauleistungen am Bauwerk, ohne Umsatzsteuer, deren Indizes enthalten sind in der vom Statistischen Bundesamt herausgegebenen Fachserie 17 Reihe 4 „Preisindizes für die Bauwirtschaft“;
 
 2. für die Anlagengruppen Rohrleitungen und Hausanschlussleitungen, Stahlleitungen PE ummantelt, Stahlleitungen kathodisch geschützt, Stahlleitungen bitumiert, Grauguss (> DN 150), Duktiler Guss, Polyethylen (PE-HD) und Polyvenylchlorid (PVC) die Indexreihe Ortskanäle, Bauleistungen am Bauwerk (Tiefbau), ohne Umsatzsteuer, deren Indizes enthalten sind in der vom Statistischen Bundesamt herausgegebenen Fachserie 17 Reihe 4 „Preisindizes für die Bauwirtschaft“;
 
-3. für die Anlagengruppen Stahlleitungen PE ummantelt, Stahlleitungen kathodisch geschützt und Stahlleitungen bitumiert, die für den Gastransport mit einem Druck größer als 16 bar ausgelegt sind, a)die Indexreihe Stahlrohre, Rohrform-, Rohrverschluss- und Rohrverbindungsstücke aus Eisen und Stahl, deren Indizes enthalten sind in der vom Statistischen Bundesamt herausgegebenen Fachserie 17 Reihe 2 „Preise – Preise und Preisindizes für gewerbliche Produkte (Erzeugerpreise)“, mit einem Anteil von 40 Prozent undb)die Indexreihe Ortskanäle, Bauleistungen am Bauwerk (Tiefbau), ohne Umsatzsteuer, deren Indizes enthalten sind in der vom Statistischen Bundesamt herausgegebenen Fachserie 17 Reihe 4 „Preisindizes für die Bauwirtschaft“, mit einem Anteil von 60 Prozent; die Indexreihe Stahlrohre, Rohrform-, Rohrverschluss- und Rohrverbindungsstücke aus Eisen und Stahl, deren Indizes enthalten sind in der vom Statistischen Bundesamt herausgegebenen Fachserie 17 Reihe 2 „Preise – Preise und Preisindizes für gewerbliche Produkte (Erzeugerpreise)“, mit einem Anteil von 40 Prozent und die Indexreihe Ortskanäle, Bauleistungen am Bauwerk (Tiefbau), ohne Umsatzsteuer, deren Indizes enthalten sind in der vom Statistischen Bundesamt herausgegebenen Fachserie 17 Reihe 4 „Preisindizes für die Bauwirtschaft“, mit einem Anteil von 60 Prozent;
+3. für die Anlagengruppen Stahlleitungen PE ummantelt, Stahlleitungen kathodisch geschützt und Stahlleitungen bitumiert, die für den Gastransport mit einem Druck größer als 16 bar ausgelegt sind,
+
+a) die Indexreihe Stahlrohre, Rohrform-, Rohrverschluss- und Rohrverbindungsstücke aus Eisen und Stahl, deren Indizes enthalten sind in der vom Statistischen Bundesamt herausgegebenen Fachserie 17 Reihe 2 „Preise – Preise und Preisindizes für gewerbliche Produkte (Erzeugerpreise)“, mit einem Anteil von 40 Prozent und
+
+b) die Indexreihe Ortskanäle, Bauleistungen am Bauwerk (Tiefbau), ohne Umsatzsteuer, deren Indizes enthalten sind in der vom Statistischen Bundesamt herausgegebenen Fachserie 17 Reihe 4 „Preisindizes für die Bauwirtschaft“, mit einem Anteil von 60 Prozent;
 
 4. für alle übrigen Anlagengruppen, mit Ausnahme der Anlagengruppe Grundstücke, der Index der Erzeugerpreise für gewerbliche Produkte (Inlandsabsatz), enthalten in der vom Statistischen Bundesamt herausgegebenen Fachserie 17 Reihe 2 „Preise – Preise und Preisindizes für gewerbliche Produkte (Erzeugerpreise)“.
 
 (5) Sofern die für die Indexreihen nach Absatz 4 heranzuziehenden Indizes des Statistischen Bundesamtes nicht für den notwendigen Zeitraum der Vergangenheit verfügbar sind, sind der Ermittlung der Tagesneuwerte Ersatzindexreihen zu Grunde zu legen, die mit den in Absatz 4 genannten Indexreihen zu verketten sind. Die Verkettungsfaktoren ergeben sich jeweils aus der Division des am weitesten in der Vergangenheit liegenden Indexwertes der Indexreihe gemäß Absatz 4 durch den Indexwert der Ersatzindexreihe für dasselbe Beobachtungsjahr. Es sind folgende Ersatzindexreihen heranzuziehen:
 
-1. für die Indexreihe Gewerbliche Betriebsgebäude, Bauleistungen am Bauwerk, ohne Umsatzsteuer a)für den Zeitraum von 1958 bis 1968 die Indexreihe Gewerbliche Betriebsgebäude, Bauleistungen am Bauwerk, mit Umsatzsteuer, deren Indizes enthalten sind in der vom Statistischen Bundesamt herausgegebenen Fachserie 17 Reihe 4 „Preisindizes für die Bauwirtschaft“ undb)für den Zeitraum vor 1958 die Indexreihe Wiederherstellungswerte für 1913/1914 erstellte Wohngebäude, deren Indizes enthalten sind in der vom Statistischen Bundesamt herausgegebenen Fachserie 17 Reihe 4 „Preisindizes für die Bauwirtschaft“; für den Zeitraum von 1958 bis 1968 die Indexreihe Gewerbliche Betriebsgebäude, Bauleistungen am Bauwerk, mit Umsatzsteuer, deren Indizes enthalten sind in der vom Statistischen Bundesamt herausgegebenen Fachserie 17 Reihe 4 „Preisindizes für die Bauwirtschaft“ und für den Zeitraum vor 1958 die Indexreihe Wiederherstellungswerte für 1913/1914 erstellte Wohngebäude, deren Indizes enthalten sind in der vom Statistischen Bundesamt herausgegebenen Fachserie 17 Reihe 4 „Preisindizes für die Bauwirtschaft“;
+1. für die Indexreihe Gewerbliche Betriebsgebäude, Bauleistungen am Bauwerk, ohne Umsatzsteuer
 
-2. für die Indexreihe Ortskanäle, Bauleistungen am Bauwerk (Tiefbau), ohne Umsatzsteuer a)für den Zeitraum von 1958 bis 1968 die Indexreihe Ortskanäle, Bauleistungen am Bauwerk (Tiefbau), mit Umsatzsteuer, deren Indizes enthalten sind in der vom Statistischen Bundesamt herausgegebenen Fachserie 17 Reihe 4 „ Preisindizes für die Bauwirtschaft“, undb)für den Zeitraum vor 1958 die Indexreihe Wiederherstellungswerte für 1913/1914 erstellte Wohngebäude, deren Indizes enthalten sind in der vom Statistischen Bundesamt herausgegebenen Fachserie 17 Reihe 4 „Preisindizes für die Bauwirtschaft“; für den Zeitraum von 1958 bis 1968 die Indexreihe Ortskanäle, Bauleistungen am Bauwerk (Tiefbau), mit Umsatzsteuer, deren Indizes enthalten sind in der vom Statistischen Bundesamt herausgegebenen Fachserie 17 Reihe 4 „ Preisindizes für die Bauwirtschaft“, und für den Zeitraum vor 1958 die Indexreihe Wiederherstellungswerte für 1913/1914 erstellte Wohngebäude, deren Indizes enthalten sind in der vom Statistischen Bundesamt herausgegebenen Fachserie 17 Reihe 4 „Preisindizes für die Bauwirtschaft“;
+a) für den Zeitraum von 1958 bis 1968 die Indexreihe Gewerbliche Betriebsgebäude, Bauleistungen am Bauwerk, mit Umsatzsteuer, deren Indizes enthalten sind in der vom Statistischen Bundesamt herausgegebenen Fachserie 17 Reihe 4 „Preisindizes für die Bauwirtschaft“ und
 
-3. für die Indexreihe Stahlrohre, Rohrform-, Rohrverschluss- und Rohrverbindungsstücke aus Eisen und Stahl a)für den Zeitraum von 2000 bis 2004 die Indexreihe Rohre aus Eisen und Stahl, deren Indizes enthalten sind in der vom Statistischen Bundesamt herausgegebenen Fachserie 17 Reihe 4 „Preisindizes für die Bauwirtschaft“,b)für den Zeitraum von 1968 bis 1999 die Indexreihe Präzisionsstahlrohre, nahtlos und geschweißt, deren Indizes enthalten sind in der vom Statistischen Bundesamt herausgegebenen Fachserie 17 Reihe 2 „Preise – Preise und Preisindizes für gewerbliche Produkte (Erzeugerpreise)“ undc)für den Zeitraum vor 1968 die Indexreihe Eisen und Stahl, deren Indizes enthalten sind in der vom Statistischen Bundesamt herausgegebenen Fachserie 17 Reihe 2 „Preise – Preise und Preisindizes für gewerbliche Produkte (Erzeugerpreise)“; für den Zeitraum von 2000 bis 2004 die Indexreihe Rohre aus Eisen und Stahl, deren Indizes enthalten sind in der vom Statistischen Bundesamt herausgegebenen Fachserie 17 Reihe 4 „Preisindizes für die Bauwirtschaft“, für den Zeitraum von 1968 bis 1999 die Indexreihe Präzisionsstahlrohre, nahtlos und geschweißt, deren Indizes enthalten sind in der vom Statistischen Bundesamt herausgegebenen Fachserie 17 Reihe 2 „Preise – Preise und Preisindizes für gewerbliche Produkte (Erzeugerpreise)“ und für den Zeitraum vor 1968 die Indexreihe Eisen und Stahl, deren Indizes enthalten sind in der vom Statistischen Bundesamt herausgegebenen Fachserie 17 Reihe 2 „Preise – Preise und Preisindizes für gewerbliche Produkte (Erzeugerpreise)“;
+b) für den Zeitraum vor 1958 die Indexreihe Wiederherstellungswerte für 1913/1914 erstellte Wohngebäude, deren Indizes enthalten sind in der vom Statistischen Bundesamt herausgegebenen Fachserie 17 Reihe 4 „Preisindizes für die Bauwirtschaft“;
+
+2. für die Indexreihe Ortskanäle, Bauleistungen am Bauwerk (Tiefbau), ohne Umsatzsteuer
+
+a) für den Zeitraum von 1958 bis 1968 die Indexreihe Ortskanäle, Bauleistungen am Bauwerk (Tiefbau), mit Umsatzsteuer, deren Indizes enthalten sind in der vom Statistischen Bundesamt herausgegebenen Fachserie 17 Reihe 4 „ Preisindizes für die Bauwirtschaft“, und
+
+b) für den Zeitraum vor 1958 die Indexreihe Wiederherstellungswerte für 1913/1914 erstellte Wohngebäude, deren Indizes enthalten sind in der vom Statistischen Bundesamt herausgegebenen Fachserie 17 Reihe 4 „Preisindizes für die Bauwirtschaft“;
+
+3. für die Indexreihe Stahlrohre, Rohrform-, Rohrverschluss- und Rohrverbindungsstücke aus Eisen und Stahl
+
+a) für den Zeitraum von 2000 bis 2004 die Indexreihe Rohre aus Eisen und Stahl, deren Indizes enthalten sind in der vom Statistischen Bundesamt herausgegebenen Fachserie 17 Reihe 4 „Preisindizes für die Bauwirtschaft“,
+
+b) für den Zeitraum von 1968 bis 1999 die Indexreihe Präzisionsstahlrohre, nahtlos und geschweißt, deren Indizes enthalten sind in der vom Statistischen Bundesamt herausgegebenen Fachserie 17 Reihe 2 „Preise – Preise und Preisindizes für gewerbliche Produkte (Erzeugerpreise)“ und
+
+c) für den Zeitraum vor 1968 die Indexreihe Eisen und Stahl, deren Indizes enthalten sind in der vom Statistischen Bundesamt herausgegebenen Fachserie 17 Reihe 2 „Preise – Preise und Preisindizes für gewerbliche Produkte (Erzeugerpreise)“;
 
 4. für die Indexreihe der Erzeugerpreise gewerblicher Produkte gesamt (ohne Mineralölerzeugnisse) für den Zeitraum vor 1976 die Indexreihe der Erzeugerpreise gewerblicher Produkte gesamt, deren Indizes enthalten sind in der vom Statistischen Bundesamt herausgegebenen Fachserie 17 Reihe 2 „Preise – Preise und Preisindizes für gewerbliche Produkte (Erzeugerpreise)“.
 
 (6) Kalkulatorische Abschreibungen für zusätzliche Investitionen in Altanlagen nach Absatz 1, insbesondere um diese Altanlagen technisch für das Wasserstoffnetz nutzbar zu machen, richten sich ausschließlich nach § 8.
+
+Zu beziehen beim Statistischen Bundesamt, Wiesbaden.
 
 > (+++ § 9: Zur Anwendung vgl. § 2 Abs. 3 Satz 6 +++)
 
@@ -142,6 +164,8 @@ Diese Verordnung regelt für Betreiber von Wasserstoffnetzen, die nach § 28j Ab
 3. der kalkulatorischen Restwerte des Sachanlagevermögens der betriebsnotwendigen Anlagen eines Wasserstoffnetzes, bewertet zu historischen Anschaffungs- und Herstellungskosten und
 
 4. der Bilanzwerte der betriebsnotwendigen Finanzanlagen und Bilanzwerte des betriebsnotwendigen Umlaufvermögens unter Abzug des Steueranteils der Sonderposten mit Rücklageanteil.
+
+Das Abzugskapital und das verzinsliche Fremdkapital werden bei der Ermittlung nach Satz 1 abgezogen. Grundstücke sind zu den Anschaffungskosten anzusetzen. Es ist jeweils der Mittelwert aus Jahresanfangs- und Jahresendbestand anzusetzen. Soweit das ermittelte betriebsnotwendige Eigenkapital einen Anteil von 40 Prozent des sich aus der Summe der Werte nach den Sätzen 2 und 3 ergebenden betriebsnotwendigen Vermögens übersteigt, ist der übersteigende Anteil dieses Eigenkapitals nach Absatz 5 zu verzinsen.
 
 (2) Als Abzugskapital ist das zinslos zur Verfügung stehende Kapital zu behandeln. Es ist jeweils der Mittelwert aus Jahresanfangs- und Jahresendbestand der folgenden Positionen anzusetzen:
 
@@ -166,6 +190,8 @@ Diese Verordnung regelt für Betreiber von Wasserstoffnetzen, die nach § 28j Ab
 1. die Umlaufsrenditen inländischer Inhaberschuldverschreibungen – Anleihen der öffentlichen Hand und
 
 2. die Umlaufsrenditen inländischer Inhaberschuldverschreibungen – Anleihen von Unternehmen.
+
+Bei der Bestimmung des gewichteten Durchschnitts wird der Durchschnitt der Umlaufsrenditen nach Satz 1 Nummer 1 einfach gewichtet und der Durchschnitt der Umlaufsrenditen nach Satz 1 Nummer 2 zweifach gewichtet. Weitere Zuschläge auf den anzuwendenden Eigenkapitalzinssatz sind unzulässig.
 
 > (+++ § 10: Zur Anwendung vgl. § 2 Abs. 3 Satz 6 +++)
 
@@ -209,6 +235,8 @@ Ab dem Zeitpunkt, in dem Anlagen, die bisher der Gasversorgung dienten, in einem
 
 2. den für diese Kalkulationsperiode nach Absatz 3 Satz 3 genehmigten Netzkosten.
 
+Liegen die Erlöse nach Satz 1 Nummer 1 über den Kosten nach Satz 1 Nummer 2, ist der Differenzbetrag zuzüglich einer Verzinsung des durchschnittlich gebundenen Differenzbetrages kostenmindernd in Ansatz zu bringen. Liegen die Erlöse nach Satz 1 Nummer 1 unter den Kosten nach Satz 1 Nummer 2, ist der Differenzbetrag zuzüglich einer Verzinsung des durchschnittlichen Differenzbetrages kostenerhöhend in Ansatz zu bringen. Die Verzinsung nach den Sätzen 2 und 3 richtet sich nach dem auf die letzten zehn abgeschlossenen Kalenderjahre bezogenen Durchschnitt der von der Deutschen Bundesbank veröffentlichten Umlaufrendite festverzinslicher Wertpapiere inländischer Emittenten. Der durchschnittlich gebundene Betrag ergibt sich aus dem Mittelwert von Jahresanfangs- und Jahresendbestand der Differenz aus den erzielten Erlösen und den genehmigten Kosten. Die nach den Sätzen 1 bis 5 ermittelte und verzinste Differenz des letzten abgeschlossenen Kalenderjahres wird annuitätisch über bis zu zehn Kalenderjahre, die auf die jeweilige Kalkulationsperiode folgen, durch Zu- und Abschläge auf die Netzkosten verteilt. Der Zeitraum, über den die annuitätische Verteilung nach Satz 6 erfolgen soll, ist der Bundesnetzagentur vom Betreiber eines Wasserstoffnetzes jeweils vor Beginn der erstmaligen Auflösung des Differenzbetrags anzuzeigen.
+
 (2) Der Betreiber eines Wasserstoffnetzes ermittelt jährlich zum 30. September nach den §§ 6 bis 13 die für das folgende Kalenderjahr zu erwartenden Kosten des Wasserstoffnetzbetriebs und übermittelt diese einschließlich der zugrunde liegenden Kalkulationsgrundlage an die Bundesnetzagentur. Die Kalkulationsgrundlage ist so zu gestalten, dass ein sachkundiger Dritter ohne weitere Informationen die Ermittlung der Kosten und Kostenbestandteile nachvollziehen kann. Die Bundesnetzagentur prüft die für das folgende Kalenderjahr zu erwartenden Kosten des Wasserstoffnetzbetriebs und entscheidet binnen drei Monaten über die Genehmigung dieser Kosten. Wird die Kalkulationsgrundlage nach Satz 1 bis zum 30. September eines Kalenderjahres nicht oder nur unvollständig übermittelt, beginnt die Frist nach Satz 3 erst mit Eingang der vollständigen Kalkulationsgrundlage. Nach Ablauf der Frist nach Satz 3 gilt die Genehmigung in Höhe der vom Betreiber von Wasserstoffnetzen angesetzten Kosten für seine Entgeltbildung als erteilt.
 
 (3) Der Betreiber eines Wasserstoffnetzes ermittelt jährlich zum 30. September nach den §§ 6 bis 13 die im vorangegangenen Kalenderjahr tatsächlich entstandenen anerkennungsfähigen Kosten und übermittelt diese einschließlich der zugrundeliegenden Kalkulationsgrundlage an die Bundesnetzagentur. Die Kalkulationsgrundlage ist so zu gestalten, dass ein sachkundiger Dritter ohne weitere Informationen die Ermittlung der Kosten und Kostenbestandteile nachvollziehen kann. Die Bundesnetzagentur prüft die für das vorangegangene Kalenderjahr tatsächlich entstandenen anerkennungsfähigen Kosten des Wasserstoffnetzbetriebs und entscheidet binnen 15 Monaten über die Genehmigung dieser Kosten. Wird die Kalkulationsgrundlage nach Satz 1 bis zum 30. September nicht oder nur unvollständig übermittelt, beginnt die Frist nach Satz 3 erst mit Eingang der vollständigen Kalkulationsgrundlage. Nach Ablauf der Frist nach Satz 3 gilt die Genehmigung in Höhe der vom Betreiber eines Wasserstoffnetzes ermittelten Kosten für die Ermittlung des Differenzbetrags nach Absatz 1 als erteilt.
@@ -226,6 +254,8 @@ Ab dem Zeitpunkt, in dem Anlagen, die bisher der Gasversorgung dienten, in einem
 2. eine vollständige Darstellung der Grundlagen und des Ablaufs der Ermittlung der Netzentgelte nach § 2 sowie sonstiger Aspekte, die aus Sicht des Betreibers eines Wasserstoffnetzes für die Netzentgelte von Relevanz sind und
 
 3. einen Anhang mit dem in Absatz 2 genannten Inhalt.
+
+Die Angaben nach Satz 2 Nummer 1 und 2 müssen einen sachkundigen Dritten in die Lage versetzen, ohne weitere Informationen die Ermittlung der Netzentgelte vollständig nachzuvollziehen. Der Bericht ist zehn Jahre aufzubewahren.
 
 (2) Der zu dem Bericht nach Absatz 1 Satz 2 Nummer 3 zu erstellende Anhang muss enthalten:
 

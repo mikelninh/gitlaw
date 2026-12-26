@@ -3,6 +3,7 @@
 **Abkürzung:** BSWAG
 **Ausfertigungsdatum:** 1993-11-15
 **Stand:** Zuletzt geändert durch Art. 1 G v. 3.7.2024 I Nr. 224
+**Hinweis:** Änderung durch Art. 2 G v. 22.7.2026 I Nr. 224 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 
 ---
 
@@ -12,15 +13,17 @@
 
 (2) Die Feststellung des Bedarfs im Bedarfsplan ist für die Planfeststellung nach § 18 des Allgemeinen Eisenbahngesetzes verbindlich.
 
-(3) Der Bau oder die Änderung eines Bundesschienenweges, der fest disponiert ist oder für den der Bedarfsplan einen Vordringlichen Bedarf feststellt, liegt im überragenden öffentlichen Interesse. Im überragenden öffentlichen Interesse liegen auch folgende Vorhaben und Maßnahmen in Bezug auf die Bundesschienenwege:
+(3) Der Ausbau, Neubau und Ersatzneubau von Schienenwegen der Eisenbahnen des Bundes liegt im überragenden öffentlichen Interesse und dient der öffentlichen Sicherheit. Dies gilt insbesondere für den Bau oder die Änderung eines Bundesschienenweges, der fest disponiert ist oder für den der Bedarfsplan einen Vordringlichen Bedarf feststellt sowie für folgende Vorhaben und Maßnahmen in Bezug auf die Bundesschienenwege:
 
 1. Vorhaben zur Verbesserung der Verkehrsverhältnisse für den Schienenpersonennahverkehr, deren Finanzierung ganz oder teilweise mit Mitteln auf Grundlage des Gemeindeverkehrsfinanzierungsgesetzes erfolgt,
 
-2. Vorhaben, die in Anlage 4 Abschnitt 2 und Anlage 5 Abschnitt 2 zum Investitionsgesetz Kohleregionen vom 8. August 2020 (BGBl. I S. 1795) bezeichnet sind,
+2. Vorhaben, die in Anlage 4 Abschnitt 2 und Anlage 5 Abschnitt 2 zum Investitionsgesetz Kohleregionen vom 8. August 2020 (BGBl. I S. 1795), das durch Artikel 9 des Gesetzes vom 22. Dezember 2023 (BGBl. 2023 I Nr. 409) geändert worden ist, bezeichnet sind,
 
-3. mehrere Schienenwegabschnitte übergreifende Maßnahmen zur Änderung, Unterhaltung, Instandsetzung und Erneuerung von Betriebsanlagen, die mindestens einen nach § 55 Absatz 1 Satz 1 des Eisenbahnregulierungsgesetzes als überlastet erklärten Schienenweg umfassen sowie
+3. mehrere Schienenwegabschnitte übergreifende Maßnahmen zur Änderung, Unterhaltung, Instandsetzung und Erneuerung von Betriebsanlagen, die mindestens einen nach § 55 Absatz 1 Satz 1 des Eisenbahnregulierungsgesetzes als überlastet erklärten Schienenweg umfassen,
 
-4. Maßnahmen zur Digitalisierung von Schienenwegen und Schienenknoten, priorisiert Schienenkorridoren des transeuropäischen Verkehrsnetzes, soweit das Unionsrecht eine Pflicht zur durchgehenden Ausrüstung der Schienenverkehrsinfrastruktur des Kernnetzes mit dem Europäischen Eisenbahnverkehrsleitsystem vorschreibt.
+4. Maßnahmen zur Digitalisierung von Schienenwegen und Schienenknoten, soweit das Unionsrecht eine Pflicht zur durchgehenden Ausrüstung der Schienenverkehrsinfrastruktur des Kernnetzes mit dem Europäischen Eisenbahnverkehrsleitsystem vorschreibt, sowie
+
+5. Maßnahmen zur Herstellung des Transformatorennetzes nach § 53b Absatz 2 Satz 1 des Energiewirtschaftsgesetz vom 7. Juli 2005 (BGBl. I S. 1970, 3621), das zuletzt durch Artikel 5 des Gesetzes vom 29. März 2026 (BGBl. 2026 I Nr. 84) geändert worden ist.
 
 ### § 2 — Bedarfsplan, Einzelmaßnahmen
 
@@ -34,17 +37,17 @@
 
 (2) Der Bedarfsplan für die Bundesschienenwege und die entsprechenden Pläne für andere Verkehrsträger sind im Rahmen der Bundesverkehrswegeplanung aufeinander abzustimmen. Hierbei sind auch Ausbaupläne für den europäischen Eisenbahnverkehr und kombinierten Verkehr, Belange des Umweltschutzes und Zielsetzungen der Raumplanung angemessen zu berücksichtigen.
 
-(3) Für Maßnahmen, die der Erhöhung der Netzresilienz bei einem Vorhaben des Bedarfsplans für die Bundesschienenwege dienen, hat das Bundesministerium für Digitales und Verkehr die Modalitäten für das anzuwendende Verfahren des Nachweises der Wirtschaftlichkeit festzulegen.
+(3) Für Maßnahmen, die der Erhöhung der Netzresilienz bei einem Vorhaben des Bedarfsplans für die Bundesschienenwege dienen, hat das Bundesministerium für Verkehr die Modalitäten für das anzuwendende Verfahren des Nachweises der Wirtschaftlichkeit festzulegen.
 
 ### § 4 — Überprüfung des Bedarfs
 
-(1) Spätestens nach Ablauf von jeweils fünf Jahren prüft das Bundesministerium für Digitales und Verkehr ob der Bedarfsplan der zwischenzeitlich eingetretenen Wirtschafts- und Verkehrsentwicklung anzupassen ist. Die Anpassung und Aufstellung erfolgen durch Gesetz.
+(1) Spätestens nach Ablauf von jeweils fünf Jahren prüft das Bundesministerium für Verkehr ob der Bedarfsplan der zwischenzeitlich eingetretenen Wirtschafts- und Verkehrsentwicklung anzupassen ist. Die Anpassung und Aufstellung erfolgen durch Gesetz.
 
 (2) Das Gesetz zur Förderung der Stabilität und des Wachstums der Wirtschaft vom 8. Juni 1967 (BGBl. I S. 582) bleibt unberührt.
 
 ### § 5 — Planungszeitraum
 
-Zur Verwirklichung des Ausbaus nach dem Bedarfsplan stellt das Bundesministerium für Digitales und Verkehr Fünfjahrespläne auf. Die Fünfjahrespläne bilden die Grundlage für die Aufstellung von Ausbauplänen für die Bundesschienenwege.
+Zur Verwirklichung des Ausbaus nach dem Bedarfsplan stellt das Bundesministerium für Verkehr Fünfjahrespläne auf. Die Fünfjahrespläne bilden die Grundlage für die Aufstellung von Ausbauplänen für die Bundesschienenwege.
 
 ### § 6 — Unvorhergesehener Bedarf
 
@@ -52,7 +55,7 @@ Soweit ein unvorhergesehener Verkehrsbedarf insbesondere auf Grund einer Änderu
 
 ### § 7 — Berichtspflicht
 
-Das Bundesministerium für Digitales und Verkehr berichtet dem Deutschen Bundestag jährlich über den Fortgang des Ausbaus des Schienenwegenetzes nach dem Stand vom 31. Dezember des Vorjahres.
+Das Bundesministerium für Verkehr berichtet dem Deutschen Bundestag jährlich über den Fortgang des Ausbaus des Schienenwegenetzes nach dem Stand vom 31. Dezember des Vorjahres.
 
 ### § 8 — Investitionen
 
@@ -84,6 +87,8 @@ Die Durchführung der in den Bedarfsplan aufgenommenen Baumaßnahmen sowie deren
 
 2. er gewährleistet, dass die ihm übertragenen Schienenwege langfristig, mindestens jedoch bis zum Ende der möglichen und üblichen Nutzungszeit der vom Bund finanzierten Anlagen als öffentliche Eisenbahninfrastruktur im Sinne des § 3 Abs. 1 des Allgemeinen Eisenbahngesetzes betrieben werden.
 
+Unterschreitet der übernehmende Infrastrukturbetreiber diese Nutzungszeit, ist er dem Bund anteilig zur Erstattung der nach Absatz 1 fälligen Rückzahlungen verpflichtet.
+
 (3) Soweit der übernehmende Infrastrukturbetreiber für die Übernahme der Infrastruktur ein Entgelt an die Eisenbahnen des Bundes zu entrichten hat, steht dieses Entgelt bis zur Höhe der nach Absatz 1 bei Stilllegung, Zweckentfremdung oder Nichtbetriebsbereithalten der Infrastruktur zurückzuzahlenden Bundesmittel dem Bund zu. Ist die übertragene Infrastruktur mit zinslosen Darlehen des Bundes finanziert, haben die beteiligten Eisenbahnen des Bundes und der übernehmende Infrastrukturbetreiber gesamtschuldnerisch die Darlehenstilgung zu gewährleisten. In diesem Fall steht das zwischen den Eisenbahnen des Bundes und dem übernehmenden Infrastrukturbetreiber vereinbarte Nutzungsentgelt dem Bund nicht zu.
 
 (4) Eine zukünftige Förderung eines einmal abgegebenen Schienenweges durch den Bund ist nach diesem Gesetz ausgeschlossen, soweit für den Schienenweg der Bedarf nicht nach § 1 festgestellt und der Schienenweg von den Eisenbahnen des Bundes betrieben wird. Die Anwendung des Absatzes 2 ist ausgeschlossen, wenn die Verwendung der Fördermittel des Bundes durch die Eisenbahnen des Bundes mit dem Ziel erfolgt ist, die Schienenwege an andere Eisenbahninfrastrukturbetreiber zu übertragen.
@@ -110,9 +115,17 @@ Die Durchführung der in den Bedarfsplan aufgenommenen Baumaßnahmen sowie deren
 
 (4) Der Bund kann sich im Rahmen der Digitalisierung der Schienenwege der Eisenbahnen des Bundes an den folgenden infrastruktur- und fahrzeugseitigen Kosten beteiligen:
 
-1. Kosten für die infrastruktur- und fahrzeugseitige Ausrüstung auf dem übergeordneten Netz im Sinne von § 2b des Allgemeinen Eisenbahngesetzes mit Betriebsleitsystemen, Kommunikationssystemen, Kapazitätsmanagementsystemen und Verkehrsmanagementsystemen, die a)die Sicherheit des Eisenbahnbetriebs gewährleisten,b)die Kapazität der Schienenwege steuern oder steigern oderc)andere aufwendigere Investitionen in diese vermeiden; die Sicherheit des Eisenbahnbetriebs gewährleisten, die Kapazität der Schienenwege steuern oder steigern oder andere aufwendigere Investitionen in diese vermeiden;
+1. Kosten für die infrastruktur- und fahrzeugseitige Ausrüstung auf dem übergeordneten Netz im Sinne von § 2b des Allgemeinen Eisenbahngesetzes mit Betriebsleitsystemen, Kommunikationssystemen, Kapazitätsmanagementsystemen und Verkehrsmanagementsystemen, die
+
+a) die Sicherheit des Eisenbahnbetriebs gewährleisten,
+
+b) die Kapazität der Schienenwege steuern oder steigern oder
+
+c) andere aufwendigere Investitionen in diese vermeiden;
 
 2. Kosten für infrastruktur- und fahrzeugseitige IT-Leistungen, inklusive Entwicklungs- und Zulassungsleistungen, soweit diese im unmittelbaren Zusammenhang mit den Schienenwegen der Eisenbahnen des Bundes stehen und nicht die Kosten für reine Forschungsleistungen und Entwicklungsleistungen ohne unmittelbaren Bezug zur jeweiligen IT-Leistung beinhalten.
+
+Satz 1 gilt nur für Fahrzeuge, die das übergeordnete Netz befahren. Die Förderung der Ausrüstung von Neufahrzeugen nach Satz 1 ist ausgeschlossen. Der Bund kann die Kosten der Ausrüstung von Vorserienfahrzeugen („First of Class“) bis zu 90 Prozent und der Ausrüstung von Serienfahrzeugen bis zu 60 Prozent finanzieren, sofern dafür die nach dem Beihilferecht der Europäischen Union zu beachtenden Voraussetzungen vorliegen. Die Einzelheiten sind vom Bundesministerium für Verkehr in einer Förderrichtlinie zu regeln. In dieser sind Anreize für die zügige Ausrüstung von Vorserienfahrzeugen aufzunehmen. Diese Förderrichtlinie wird zum 31. Dezember 2028 vom Bundesministerium für Verkehr im Hinblick auf ihre Zielerreichung und die Höhe der Förderung evaluiert. § 11b Absatz 1, 2, 4 und 5 findet auf diesen Absatz keine Anwendung.
 
 (5) Der Bund kann sich an den Kosten für die Instandhaltung von Anlagen zur Herstellung von Barrierefreiheit an Verkehrsstationen oder für freiwillige Lärmsanierungsmaßnahmen an bestehenden Schienenwegen der Eisenbahnen des Bundes beteiligen, soweit die Errichtung solcher Anlagen oder die Durchführung solcher Maßnahmen
 
@@ -124,7 +137,7 @@ Die Durchführung der in den Bedarfsplan aufgenommenen Baumaßnahmen sowie deren
 
 (7) Die Eisenbahnen des Bundes haben die für das Bestandsnetz zur Verfügung gestellten Haushaltsmittel für Generalsanierungen der insbesondere in § 11c Absatz 2 Satz 1 benannten Hochleistungskorridore und für die Erhaltung, Erneuerung und Digitalisierung der übrigen Schienenwege der Eisenbahnen des Bundes einzusetzen.
 
-(8) Die operative Steuerung des infrastruktur- und fahrzeugseitigen Rollouts der Digitalisierung der Schiene nach Absatz 4 erfolgt durch eine Koordinierungsstelle. Diese wird in Zusammenarbeit der betroffenen Eisenbahnverkehrsunternehmen, Eisenbahninfrastrukturunternehmen der Eisenbahnen des Bundes, Länder und Aufgabenträger errichtet und betrieben. Das Bundesministerium für Digitales und Verkehr unterstützt die Arbeit der Koordinierungsstelle.
+(8) Die operative Steuerung des infrastruktur- und fahrzeugseitigen Rollouts der Digitalisierung der Schiene nach Absatz 4 erfolgt durch eine Koordinierungsstelle. Diese wird in Zusammenarbeit der betroffenen Eisenbahnverkehrsunternehmen, Eisenbahninfrastrukturunternehmen der Eisenbahnen des Bundes, Länder und Aufgabenträger errichtet und betrieben. Das Bundesministerium für Verkehr unterstützt die Arbeit der Koordinierungsstelle.
 
 ### § 11b — Finanzierungsvorbehalte; Ablösung einer Vorfinanzierung
 
@@ -142,7 +155,7 @@ Die Durchführung der in den Bedarfsplan aufgenommenen Baumaßnahmen sowie deren
 
 ### § 11c — Generalsanierung Hochleistungskorridore
 
-(1) Das Konzept der Generalsanierung von Hochleistungskorridoren der Schienenwege der Eisenbahnen des Bundes hat das Vorziehen und die Bündelung von Instandhaltungsmaßnahmen, Ersatzinvestitionen und weiteren investiven Maßnahmen während einer einmaligen, mehrmonatigen Vollsperrung vorzusehen. Das zuständige Eisenbahninfrastrukturunternehmen der Eisenbahnen des Bundes kann in Abstimmung mit dem Bundesministerium für Digitales und Verkehr von der einmaligen, mehrmonatigen Vollsperrung gemäß Satz 1 abweichen.
+(1) Das Konzept der Generalsanierung von Hochleistungskorridoren der Schienenwege der Eisenbahnen des Bundes hat das Vorziehen und die Bündelung von Instandhaltungsmaßnahmen, Ersatzinvestitionen und weiteren investiven Maßnahmen während einer einmaligen, mehrmonatigen Vollsperrung vorzusehen. Das zuständige Eisenbahninfrastrukturunternehmen der Eisenbahnen des Bundes kann in Abstimmung mit dem Bundesministerium für Verkehr von der einmaligen, mehrmonatigen Vollsperrung gemäß Satz 1 abweichen.
 
 (2) Hochleistungskorridore im Sinne von Absatz 1 Satz 1 sind insbesondere:
 
@@ -242,9 +255,120 @@ Die Durchführung der in den Bedarfsplan aufgenommenen Baumaßnahmen sowie deren
 
 Dieses Gesetz tritt am Tage nach der Verkündung in Kraft.
 
-### Anlage — (zu § 1 Absatz 1)
+### Anlage — (zu § 1 Absatz 1) Bedarfsplan für die Bundesschienenwege
+
+(Fundstelle: BGBl. 2023 I Nr. 409, S. 23 - 26)
+
+Abschnitt 1
+
+Laufende und fest disponierte Vorhaben des Vordringlichen Bedarfs
+
+| Lfd. Nr. | Vorhaben |
+| --- | --- |
+| 1 | Maßnahmen mit einem Restvolumen < 50 Mio. Euro |
+| 2 | ABS Lübeck/Hagenow Land – Rostock – Stralsund |
+| 3 | ABS Berlin – Dresden |
+| 4 | ABS/NBS Nürnberg – Erfurt |
+| 5 | ABS/NBS Leipzig – Dresden |
+| 6 | ABS Karlsruhe – Stuttgart – Nürnberg – Leipzig/Dresden |
+| 7 | ABS Berlin – Frankfurt (Oder) – Grenze D/PL |
+| 8 | ABS Köln – Aachen |
+| 9 | ABS Ludwigshafen – Saarbrücken, ABS Kehl – Appenweier |
+| 10 | ABS/NBS Stuttgart – Ulm – Augsburg |
+| 11 | ABS/NBS München – Mühldorf – Freilassing – Grenze D/A / – Simbach – Grenze D/A |
+| 12 | Ausbau von Knoten (Berlin, Dresden, Erfurt, Halle/Leipzig, Magdeburg) |
+| 13 | ABS Oldenburg – Wilhelmshaven |
+| 14 | ABS Grenze D/NL – Emmerich – Oberhausen |
+| 15 | ABS München – Lindau – Grenze D/A |
+| 16 | Kombinierter Verkehr/Rangierbahnhöfe (2. Stufe) |
+
+Abschnitt 2
 
 Neue Vorhaben
+
+Unterabschnitt 1
+
+Vordringlicher Bedarf (VB-E (in Fettdruck) u. VB)
+
+| Lfd. Nr. | Vorhaben |
+| --- | --- |
+| 1 | Projektbündel 1: ABS Berlin – Wittenberge – Hamburg, ABS Berlin – Rostock |
+| 2 | Projektbündel 2: ABS/NBS Hannover – Hamburg |
+| 3 | Projektbündel 3: ABS Bremerhaven – Bremen – Langwedel – Uelzen, ABS Magdeburg – Stendal – Uelzen, ABS Magdeburg – Halle, ABS Wunstorf – Verden – Rotenburg, ABS Minden – Nienburg, ABS Elze – Hameln, ABS Lehrte – Braunschweig – Magdeburg – Roßlau – Falkenberg, ABS Sandersleben – Halle |
+| 4 | Projektbündel 4: ABS/NBS Frankfurt am Main – Aschaffenburg – Würzburg – Nürnberg– Ingolstadt – München |
+| 5 | Projektbündel 5: ABS/NBS Hanau/Gießen – Fulda, ABS/NBS Berlin – Halle/Leipzig – Erfurt – Fulda |
+| 6 | Projektbündel 6: ABS Dortmund/Köln – Frankfurt am Main, ABS/NBS Mainz – Frankfurt am Main, ABS/NBS Frankfurt am Main – Mannheim, ABS/NBS Mannheim – Karlsruhe, ABS/NBS Mannheim – Stuttgart – Ulm, ABS/NBS München – Augsburg – Ulm, ABS Köln/Hagen – Siegen – Hanau |
+| 7 | Projektbündel 7: ABS/NBS Karlsruhe – Basel, ABS Appenweier – Kehl – Grenze D/F |
+| 8 | Projektbündel 8: ABS/NBS Dortmund – Hamm, ABS/NBS Hannover – Bielefeld – Hamm, ABS Berlin – Hannover |
+| 9 | Projektbündel 9: ABS München – Landshut – Obertraubling – Regensburg – Marktredwitz – Hof, ABS Mühldorf – Landshut, ABS Nürnberg – Schwandorf – Furth im Wald – Grenze D/CZ |
+| 10 | Projektbündel 10: ABS Oldenburg – Bremen, ABS Oldenburg – Emden |
+| 11 | Projektbündel 11: ABS Regensburg – Ingolstadt – Donauwörth – Ulm |
+| 12 | ABS Ulm – Friedrichshafen – Lindau |
+| 13 | ABS/NBS München – Rosenheim – Kiefersfelden – Grenze D/A |
+| 14 | ABS/NBS Hamburg – Lübeck – Puttgarden |
+| 15 | ABS Nürnberg – Passau |
+| 16 | ABS/NBS Paderborn – Halle |
+| 17 | ABS Nürnberg – Marktredwitz – Hof/Grenze D/CZ |
+| 18 | ABS Köln – Düsseldorf – Dortmund/Münster |
+| 19 | ABS Angermünde – Grenze D/PL |
+| 20 | ABS/NBS Stuttgart – Singen – Grenze D/CH |
+| 21 | Projekte des Potentiellen Bedarfs (Streckenmaßnahmen) |
+| 22 | Großknoten (Frankfurt, Hamburg, Hannover, Köln, Mannheim, München) |
+| 23 | Knoten (Aachen, Leipzig) |
+| 24 | ABS Grenze D/NL – Kaldenkirchen – Viersen – Rheydt-Odenkirchen |
+| 25 | ABS Augsburg – Donauwörth |
+| 26 | ABS Gotha – Leinefelde |
+| 27 | ABS Stuttgart – Nürnberg |
+| 28 | ABS Landshut – Plattling |
+| 29 | ABS Lübeck – Schwerin/Büchen – Lüneburg |
+| 30 | ABS Weimar – Gera – Gößnitz |
+| 31 | ABS Niebüll – Klanxbüll – Westerland |
+| 32 | NBS Dresden – Grenze D/CZ |
+| 33 | ABS Cuxhaven – Stade |
+| 34 | ABS Münster – Lünen |
+| 35 | ABS Leipzig – Chemnitz |
+| 36 | ABS Itzehoe – Wilster – Brunsbüttel |
+| 37 | ABS Berlin – Angermünde – Pasewalk – Stralsund – Sassnitz |
+| 38 | Überholgleise für 740m-Züge |
+| 39 | Bahnhof Fangschleuse |
+| 40 | Projekte des Potenziellen Bedarfs (weitere Knoten, mikroskopische Maßnahmen) |
+| 41 | Kombinierter Verkehr/Rangierbahnhöfe |
+
+Unterabschnitt 2
+
+Vorhaben des Potentiellen Bedarfs, die in den Vordringlichen Bedarf (VB) aufsteigen können. Sobald nachgewiesen ist, dass diese Projekte die Kriterien für die Aufnahme in den VB erfüllen, werden sie in den VB aufgenommen.
+
+| Lfd. Nr. | Vorhaben |
+| --- | --- |
+| 1 | ABS Bremerhaven – Bremervörde – Rotenburg – Verden |
+| 2 | Korridor Mittelrhein: Zielnetz II |
+| 3 | ABS Grenze D/NL – Bad Bentheim – Löhne |
+| 4 | ABS Nürnberg – Weiden – Hof/Schirnding – Grenze D/CZ |
+| 5 | ABS Hochstadt-Marktzeuln – Hof/Nürnberg – Bayreuth – Neuenmarkt-Wirsberg |
+| 6 | ABS Cottbus – Görlitz |
+| 7 | ABS Dresden – Görlitz – Grenze D/PL |
+| 8 | ABS Gruiten – Wuppertal – Schwelm |
+| 9 | ABS Ludwigshafen – Saarbrücken – Grenze D/F |
+| 10 | NBS Rheydter Kurve |
+| 11 | ABS Köln – Aachen |
+| 12 | ABS Berlin – Neustrelitz – Neubrandenburg – Stralsund |
+| 13 | ABS Koblenz – Mainz |
+| 14 | ABS Cottbus – Forst (Lausitz) – Grenze D/PL |
+| 15 | Weitere Streckenmaßnahmen zur Engpassauflösung |
+| 16 | Weitere Knotenmaßnahmen, mikroskopische Maßnahmen |
+| 17 | Kombinierter Verkehr/Rangierbahnhöfe |
+| 18 | ABS/NBS Ingolstadt – München mit Anbindung Flughafen München |
+| 19 | ABS Berlin – Müncheberg – Grenze D/PL |
+| 20 | ABS Oldenburg – Osnabrück |
+| 21 | ABS Hockeroda – Blankenstein – Marxgrün |
+| 22 | ABS/NBS Ducherow – Usedom – Seebad Heringsdorf/Swinoujscie |
+| 23 | Knoten Berlin |
+| 24 | ABS Bingen – Hochspeyer, Neustadt – Wörth |
+| 25 | ABS Öhringen – Schwäbisch Hall |
+| 26 | ABS Hildesheim/Braunschweig – Dessau – Halle |
+| 27 | Elektrifizierung Chemnitz Hbf – Chemnitz Süd |
+
+Unterabschnitt 3
 
 Neue Vorhaben, Weiterer Bedarf (WB)
 
@@ -259,3 +383,17 @@ VB: Vordringlicher Bedarf
 VB-E: Vordringlicher Bedarf – Engpassbeseitigung
 
 WB: Weiterer Bedarf
+
+Die Maßnahmen dienen der Umsetzung des Deutschlandtakts.
+
+Bei der baulichen Umsetzung der Abschnitte Veerßen – Salzwedel und Hohenwulsch – Stendal sollen die aktuellen Standards des vorsorgenden Lärmschutzes angewendet werden. Der Abschnitt Salzwedel – Hohenwulsch ist nachträglich mit vergleichbarem vorsorgenden Lärmschutz auszustatten.
+
+Mit Infrastruktur für Fernverkehrshalt in Aschaffenburg.
+
+Aus- und Neubau für eine Zielreisezeit im Taktfahrplan Hamburg – Kopenhagen von unter 150 Minuten und Berlin – Kopenhagen von unter 240 Minuten.
+
+Mit Halt Köln-Mülheim ohne Infrastrukturausbau laut Betriebsprogramm der Aufgabenträger.
+
+Unter Berücksichtigung des viergleisigen Ausbaus des Bahnhofs Elmshorn.
+
+Oder mit stadtverträglicher umfahrender Alternative zur Viersener Kurve – Prüfung und Planung kann zu nachrangiger Umsetzung des Teilabschnitts führen.

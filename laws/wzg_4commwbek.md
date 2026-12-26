@@ -17,3 +17,7 @@
 Der Bundesminister der Justiz
 
 ### Anlage — Kennzeichen des Sekretariats des Commonwealth
+
+(Inhalt: Nicht darstellbare Kennzeichen,
+
+Fundstelle: BGBl. I 1975, 747)

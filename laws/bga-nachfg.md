@@ -6,9 +6,7 @@
 
 ---
 
-## -: Errichtung von Bundesinstituten, Aufgabenstellung,
-Kostenerhebung, Dienstverhältnisse von Beamten und
-Arbeitnehmern
+## -: Errichtung von Bundesinstituten, Aufgabenstellung, Kostenerhebung, Dienstverhältnisse von Beamten und Arbeitnehmern
 
 ### § 1 — Bundesinstitut für Arzneimittel und Medizinprodukte
 
@@ -32,8 +30,7 @@ Arbeitnehmern
 
 7. Koordinierung des Datenzugangs im Gesundheitswesen für die forschungsbezogene Zusammenführung und Verknüpfung von Gesundheitsdaten.
 
-### § 2 — Robert Koch-Institut - Bundesinstitut für
-Infektionskrankheiten und nicht übertragbare Krankheiten -
+### § 2 — Robert Koch-Institut - Bundesinstitut für Infektionskrankheiten und nicht übertragbare Krankheiten -
 
 (1) Im Geschäftsbereich des Bundesministeriums für Gesundheit wird unter dem Namen "Robert Koch-Institut" ein Bundesinstitut für Infektionskrankheiten und nicht übertragbare Krankheiten als selbständige Bundesoberbehörde errichtet.
 

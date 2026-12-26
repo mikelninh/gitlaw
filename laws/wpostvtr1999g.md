@@ -22,6 +22,8 @@ Den folgenden in Peking am 15. September 1999 von der Bundesrepublik Deutschland
 
 4. Postzahlungsdienste-Übereinkommen,
 
+wird zugestimmt. Die Verträge nebst Schlussprotokoll werden nachstehend mit einer amtlichen deutschen Übersetzung veröffentlicht.
+
 ### Art 2
 
 Das Bundesministerium für Wirtschaft und Energie kann den Wortlaut der Satzung in der vom Inkrafttreten des Sechsten Zusatzprotokolls an geltenden Fassung mit einer amtlichen deutschen Übersetzung in der Neufassung im Bundesgesetzblatt bekannt machen.
@@ -33,6 +35,8 @@ Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, durch Rechts
 ### Art 4
 
 (1) Für die Bundesrepublik Deutschland nimmt die Deutsche Post AG die Rechte und Pflichten wahr, die sich für eine Postverwaltung im Verhältnis zu den Benutzern und zu anderen Postverwaltungen aus dem Weltpostvertrag nebst Schlussprotokoll und aus Artikel 13 des Postzahlungsdienste-Übereinkommens sowie den dazugehörigen Ergänzenden Bestimmungen und deren Schlussprotokollen ergeben. Dies gilt nicht für die in Artikel 6 des Weltpostvertrages geregelte Herausgabe von amtlichen Postwertzeichen; diese werden ausschließlich vom Bundesministerium der Finanzen herausgegeben.
+
+(2) Zur Wahrnehmung der in Absatz 1 Satz 1 genannten Rechte und Pflichten können auf Antrag auch andere Unternehmen zugelassen werden. Die Zulassung ist ausgeschlossen, soweit ausschließliche Rechte, die der Deutschen Post AG durch Bundesgesetz eingeräumt sind, entgegenstehen. Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates die erforderlichen Einzelheiten der Zulassung zu bestimmen; dabei ist das Auswahlverfahren zu regeln sowie zu bestimmen, welchen Inhalt die Zulassung hat und für welchen Zeitraum sie gilt. Für die Zulassung und deren Widerruf oder Rücknahme, in den Fällen der Rücknahme oder Ablehnung eines Antrages sowie bei Zurückweisung eines Widerspruchs werden Kosten (Gebühren und Auslagen) erhoben. Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates die Gebührentatbestände und Gebührensätze nach Maßgabe des Verwaltungskostengesetzes näher zu bestimmen. Die Rechtsverordnungen nach den Sätzen 3 und 5 ergehen im Einvernehmen mit dem Bundesministerium der Finanzen und dem Bundesministerium des Innern, für Bau und Heimat.
 
 (3) Ein Unternehmen, das die in Absatz 1 Satz 1 genannten Rechte und Pflichten bisher wahrgenommen hat und beabsichtigt, diese zukünftig nicht mehr oder nicht mehr in vollem Umfang wahrzunehmen, hat dies der Regulierungsbehörde für Telekommunikation und Post nach § 44 des Postgesetzes vom 22. Dezember 1997 (BGBl. I S. 3294) spätestens sechs Monate vor Beginn der Einschränkung mitzuteilen. Wenn und soweit das Unternehmen bisher in seinem geografischen Tätigkeitsbereich als einziges diese Rechte und Pflichten in der Bundesrepublik Deutschland wahrgenommen hat, ist eine solche Mitteilung nur bis spätestens sechs Monate vor Beginn des nächsten Weltpostkongresses mit Wirkung zum Ablauf der Gültigkeit des Weltpostvertrages und des Postzahlungsdienste-Übereinkommens zulässig.
 

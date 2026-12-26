@@ -3,6 +3,7 @@
 **Abkürzung:** PflegeArbbV 6
 **Ausfertigungsdatum:** 2023-11-28
 **Stand:** V aufgeh. durch § 6 dieser V mWv 1.7.2026
+**Status:** Seit 2026-07-01 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

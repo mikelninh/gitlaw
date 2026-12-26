@@ -2,7 +2,8 @@
 
 **Abkürzung:** AusglLeistG
 **Ausfertigungsdatum:** 1994-09-27
-**Stand:** Neugefasst durch Bek. v. 13.7.2004 I 1665,
+**Stand:** zuletzt geändert durch Art. 34 Abs. 12 G v. 22.12.2023 I Nr. 411
+**Hinweis:** Neugefasst durch Bek. v. 13.7.2004 I 1665,; Das G ist gem. Art. 13 Satz 3 G v. 27.9.1994 I 2624 am 1.12.1994 in Kraft getreten
 
 ---
 
@@ -40,6 +41,13 @@
 
 (1) Ausgleichsleistungen sind vorbehaltlich der §§ 3 und 5 aus dem Entschädigungsfonds nach Maßgabe der §§ 1 und 9 des Entschädigungsgesetzes zu erbringen. Sie werden, soweit dieses Gesetz nicht besondere Regelungen enthält, nach den §§ 1 bis 8 des Entschädigungsgesetzes bemessen und erfüllt. Beim Zusammentreffen mit Entschädigungen nach dem Vermögensgesetz sind die einzelnen Ansprüche vor Anwendung des § 7 des Entschädigungsgesetzes zusammenzurechnen.
 
+(2) Auf Reichsmark lautende privatrechtliche geldwerte Ansprüche, die nicht in einen Einheitswert einbezogen sind, sind mit folgendem Anteil am jeweiligen Nennbetrag zu bemessen:
+
+| - | für die ersten 100 Reichsmark: | 50 vom Hundert, |
+| --- | --- | --- |
+| - | für den übersteigenden Betrag bis 1.000 Reichsmark: | 10 vom Hundert, |
+| - | für 1.000 Reichsmark übersteigende Beträge: | 5 vom Hundert. |
+
 (3) Auf Deutsche Mark der Deutschen Notenbank lautende privatrechtliche geldwerte Ansprüche sind mit 50 vom Hundert ihres jeweiligen Nennbetrages zu bemessen.
 
 (4) Die Bemessungsgrundlage für in Wertpapieren verbriefte Forderungen ist gemäß § 16 des Beweissicherungs- und Feststellungsgesetzes in der bis zum 30. Juli 1992 geltenden Fassung und § 17 des Feststellungsgesetzes zu ermitteln. Die Ausgleichsleistung beträgt 5 vom Hundert der Bemessungsgrundlage. Lauten Wertpapiere im Sinne des Satzes 1 auf Mark der Deutschen Notenbank, sind die Ausgleichsleistungen mit 50 vom Hundert zu bemessen.
@@ -64,6 +72,12 @@
 
 (6) Gegenüber einem Pächter muss sich der Erwerber nach Absatz 5 bereit erklären, bestehende langfristige Pachtverträge bis zu einer Gesamtlaufzeit von 18 Jahren zu verlängern. Ist die für die Privatisierung zuständige Stelle gegenüber dem Pächter verpflichtet, die verpachteten Flächen an ihn zu veräußern, so sind diese Flächen in den Grenzen der Absätze 1 bis 4 für einen Erwerb nach Absatz 5 nur mit Zustimmung des Pächters verfügbar. Satz 1 gilt nicht, wenn der Pachtvertrag nach dem 1. Januar 2007 abgeschlossen oder erstmalig zu einem langfristigen Pachtvertrag verlängert wurde.
 
+(7) Der Wertansatz für landwirtschaftliche Flächen ist der Verkehrswert, von dem ein Abschlag in Höhe von 35 vom Hundert vorgenommen wird. Der Wertansatz für Flächen mit Gebäuden oder sonstigen aufstehenden baulichen Anlagen, einschließlich eines angemessenen Flächenumgriffs, ist der Verkehrswert. Für Kaufbewerber, deren Kaufantrag nach § 7 Flächenerwerbsverordnung in der am 30. Dezember 1995 geltenden Fassung (BGBl. I S. 2072) wegen Nichterfüllung der Ortsansässigkeit am 3. Oktober 1990 gemäß Absatz 2 in der am 1. Dezember 1994 geltenden Fassung (BGBl. I S. 2624, 2628) abgelehnt wurde, wird der Wertansatz für landwirtschaftliche Flächen in benachteiligten Gebieten im Sinne der Verordnung 950/97 EG (ABl. EG Nr. L 142 S. 1) nach Satz 1 in derselben Fassung bemessen. Für Waldflächen mit einem Anteil hiebsreifer Bestände von weniger als 10 vom Hundert ist der Wertansatz auf der Grundlage des dreifachen Ersatzeinheitswertes zum Einheitswert 1935 nach §§ 1 bis 7 der Zehnten Verordnung zur Durchführung des Feststellungsgesetzes vom 15. April 1958 (Bundesgesetzblatt Teil III, Gliederungsnummer 611-1-DV10) unter Beachtung des gegenwärtigen Waldzustandes zu ermitteln. Für Waldflächen bis zehn Hektar können entsprechend § 8 Abs. 1 dieser Verordnung Pauschhektarsätze gebildet werden. Diese sind mit den Flächenrichtzahlen der Anlage 3 dieser Verordnung zu multiplizieren. Werden Waldflächen in den Jahren 1995 und 1996 erworben, können Abschläge bis zu 200 Deutsche Mark pro Hektar vorgenommen werden. Beträgt der Anteil hiebsreifer Bestände 10 vom Hundert oder mehr, ist insoweit der nach Nummer 6.5 der Waldwertermittlungsrichtlinien vom 25. Februar 1991 (BAnz. Nr. 100a vom 5. Juni 1991) ermittelte Abtriebswert zuzüglich des örtlichen Waldbodenverkehrswertes anzusetzen. Die für die Privatisierung zuständige Stelle kann im Einzelfall verlangen, dass der Berechtigte anderweitig nicht verwertbare Restflächen zum Verkehrswert mitübernimmt.
+
+(7a) Bei Verkäufen an Berechtigte nach Absatz 5 gilt der Wert als Verkehrswert im Sinne von Absatz 7 Satz 1, wie er sich aus den im Bundesanzeiger vom 21. Juli 2004 veröffentlichten Werten der „Bekanntmachung der Regionalen Wertansätze 2004 für Ackerland und Grünland nach der Flächenerwerbsverordnung“ ergibt. Liegen keine regionalen Wertansätze vor, ist der Verkehrswert gemäß § 5 Absatz 1 Satz 1 der Flächenerwerbsverordnung zum Wertermittlungsstichtag 1. Januar 2004 zu ermitteln. Auf den so bestimmten Kaufpreis werden 75 Prozent der Zinsen, die der Berechtigte auf Grund des Ausgleichsleistungs- oder Entschädigungsbescheides, für einen Betrag bis zur Höhe des Kaufpreises längstens seit dem 1. Januar 2004 erhalten hat, aufgeschlagen. Der Kaufpreisaufschlag ist nach erfolgter Festsetzung der Zinsen gemäß § 1 Absatz 1 Satz 7 des Entschädigungsgesetzes fällig.
+
+(7b) Wer im Zeitraum vom 1. Januar 2004 bis zum Inkrafttreten des Zweiten Flächenerwerbsänderungsgesetzes zur Ausübung des Erwerbsrechts nach Absatz 5 berechtigt gewesen ist, ohne davon Gebrauch zu machen, kann Flächen nach Maßgabe von Absatz 7a erwerben. Hat ein Berechtigter nach Absatz 5 innerhalb des Zeitraumes nach Satz 1 sein Erwerbsrecht bereits ausgeübt, kann er weitere Flächen nur erwerben, soweit die Kaufpreisbestimmung nach Absatz 7a zu einem höheren Erwerbsumfang im Rahmen der Obergrenzen des Absatzes 5 Satz 2 führt. Will der Berechtigte seine Erwerbsmöglichkeit nach Satz 1 oder Satz 2 wahrnehmen, hat er dies der für die Privatisierung zuständigen Stelle innerhalb einer Ausschlussfrist von sechs Monaten ab Inkrafttreten des Zweiten Flächenerwerbsänderungsgesetzes zu erklären. Für die Übertragung der Erwerbsmöglichkeiten nach diesem Absatz gelten Absatz 5 Satz 8 und Satz 9 entsprechend.
+
 (8) Natürliche Personen, die nach Absatz 5 Satz 1 zum Erwerb berechtigt sind und einen forstwirtschaftlichen Betrieb neu einrichten und diesen Betrieb allein oder als unbeschränkt haftender Gesellschafter in einer rechtsfähigen Personengesellschaft selbst bewirtschaften, können ehemals volkseigene, von der Treuhandanstalt zu privatisierende Waldflächen bis zu 1 000 Hektar erwerben, wenn sie keine landwirtschaftlichen Flächen nach den Absätzen 1 bis 7 erwerben. Als forstwirtschaftlicher Betrieb im Sinne des Satzes 1 gilt auch der forstwirtschaftliche Teil eines land- und forstwirtschaftlichen Betriebes. Absatz 7 gilt entsprechend.
 
 (9) Sind ehemals volkseigene, von der Treuhandanstalt zu privatisierende landwirtschaftliche Flächen bis zum 31. Dezember 2003 nicht nach den Absätzen 1 bis 5 veräußert worden, können sie von den nach diesen Vorschriften Berechtigten erworben werden. Der Kaufantrag muss bis spätestens 30. Juni 2004 bei der für die Privatisierung zuständigen Stelle eingegangen sein. Absatz 7 gilt entsprechend. Erwerb nach Absatz 3 und Satz 1 ist nur bis zu einer Obergrenze von insgesamt 800 000 Ertragsmesszahlen, Erwerb nach Absatz 5 und Satz 1 ist nur bis zu einer Obergrenze von insgesamt 400 000 Ertragsmesszahlen möglich. Die Begrenzung des Eigentumsanteils nach Absatz 3 Satz 4 gilt auch für die erweiterte Erwerbsmöglichkeit nach diesem Absatz.
@@ -81,6 +95,8 @@
 - weitere bis zu 20 000 Hektar an forstwirtschaftlich genutzten Flächen vorrangig in Nationalparken sowie in Kernzonen von Biosphärenreservaten, in Einzelfällen auch einschließlich damit zusammenhängender kleinerer landwirtschaftlicher Flächen und
 
 - weitere bis zu 10 000 Hektar an forstwirtschaftlich genutzten Flächen unter 30 Hektar vorrangig in Nationalparken sowie in Kernzonen von Biosphärenreservaten.
+
+Die übrigen Flächen können von den Ländern bis zu dem in Absatz 12 genannten Gesamtumfang jeweils zu den Wertansätzen gemäß Absatz 7 in Verbindung mit den §§ 5 und 6 der Flächenerwerbsverordnung getauscht werden. Anstelle eines Tausches können Forstflächen unter 30 Hektar oder landwirtschaftliche Flächen zum Verkehrswert erworben werden. Von der Eigentumsübertragung auf die Länder, Naturschutzverbände oder -stiftungen ausgenommen sind Flächen, die benötigt werden, um den Erwerb nach Absatz 1 bis 5 zu ermöglichen. Vermessungskosten sowie sonstige mit dem Eigentumsübergang zusammenhängende Kosten trägt der Erwerber.
 
 (14) Unter Anrechnung der nach Absatz 13 bereits tatsächlich unentgeltlich übertragenen und noch unentgeltlich zu übertragenden Flächen im Sinne von Absatz 12 können insgesamt bis zu 73 000 Hektar für den Naturschutz besonders wertvolle Flächen unentgeltlich an die in Absatz 12 genannten Empfänger, an eine Umweltstiftung des Bundes oder an Träger von Naturschutzgroßprojekten des Bundes mit gesamtstaatlich repräsentativer Bedeutung oder an andere gemeinnützige Naturschutzträger übertragen werden. Absatz 13 Satz 4 und 5 gilt entsprechend.
 

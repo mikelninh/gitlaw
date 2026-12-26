@@ -48,6 +48,8 @@ Gegenstand der Flugzeugbeleihungswertermittlung sind Flugzeuge im Sinne des § 1
 
 3. das Ergebnis der Plausibilitätsprüfung dokumentiert wird.
 
+Gutachten, die vom Darlehensnehmer oder Flugzeugeigentümer vorgelegt oder in Auftrag gegeben worden sind, dürfen nicht zugrunde gelegt werden.
+
 (3) Im Gutachten ist auf die in § 4 genannten Parameter einzugehen.
 
 (4) Im Gutachten sind das Flugzeugmuster und seine praktische Verwendbarkeit, insbesondere hinsichtlich Nutzlast-Reichweite-Profil, Leistungsdaten und Treibstoffverbrauch, unter Berücksichtigung der vorhandenen Ausrüstung, insbesondere auch in Bezug auf Flugsicherungs- und Navigationsausrüstung, Triebwerkshersteller und Triebwerksvariante sowie Leistungsvariante (Berücksichtigung der höchstzulässigen Abflugmasse), darzustellen. Auf Vorzüge und Mängel des Flugzeugs ist hinzuweisen.

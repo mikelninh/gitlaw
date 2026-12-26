@@ -2,11 +2,61 @@
 
 **Abkürzung:** SchwarzArbG 2004
 **Ausfertigungsdatum:** 2004-07-23
-**Stand:** Zuletzt geändert durch Art. 20 G v. 20.12.2025 I Nr. 369
+**Stand:** Zuletzt geändert durch Art. 8 Abs. 1 G v. 12.5.2026 I Nr. 137
 
 ---
 
 ### Inhaltsübersicht
+
+| Abschnitt 1 |  |
+| --- | --- |
+| Zweck |  |
+| § 1 | Zweck des Gesetzes |
+| Abschnitt 2 |  |
+| Prüfungen |  |
+| § 2 | Prüfungsaufgaben |
+| § 2a | Mitführungs- und Vorlagepflicht von Ausweispapieren |
+| § 3 | Befugnisse bei der Prüfung von Personen |
+| § 4 | Befugnisse bei der Prüfung von Unterlagen und Daten |
+| § 5 | Duldungs- und Mitwirkungspflichten |
+| § 5a | Elektronische Einsichtnahme in und Übermittlung von Unterlagen und Daten |
+| § 5b | Unzulässiges Anbieten und Nachfragen der Arbeitskraft |
+| § 6 | Unterrichtung von und Zusammenarbeit mit Behörden im Inland und in der Europäischen Union sowie im Europäischen Wirtschaftsraum |
+| § 6a | Übermittlung personenbezogener Daten an Mitgliedstaaten der Europäischen Union |
+| § 7 | Auskunftsansprüche bei anonymen Angeboten und Werbemaßnahmen |
+| Abschnitt 3 |  |
+| Bußgeld- und Strafvorschriften |  |
+| § 8 | Bußgeldvorschriften |
+| § 9 | Strafvorschriften |
+| § 10 | Beschäftigung von Ausländerinnen und Ausländern ohne Genehmigung, Aufenthaltstitel, Erlaubnis oder Berechtigung und zu ungünstigen Arbeitsbedingungen |
+| § 10a | Beschäftigung von Ausländern ohne Aufenthaltstitel, die Opfer von Menschenhandel sind |
+| § 11 | Erwerbstätigkeit von Ausländern ohne Genehmigung oder ohne Aufenthaltstitel in größerem Umfang oder von minderjährigen Ausländern |
+| Abschnitt 4 |  |
+| Ermittlungen |  |
+| § 12 | Allgemeines zu den Ordnungswidrigkeiten |
+| § 13 | Zusammenarbeit in Bußgeldverfahren |
+| § 14 | Ermittlungsbefugnisse |
+| § 14a | Selbstständige Durchführung von Ermittlungsverfahren |
+| § 14b | Rechte und Pflichten bei der selbstständigen Durchführung von Ermittlungsverfahren |
+| § 14c | Sachliche und örtliche Zuständigkeit bei der selbstständigen Durchführung von Ermittlungsverfahren |
+| Abschnitt 5 |  |
+| Datenschutz |  |
+| § 15 | Allgemeine Datenverarbeitung |
+| § 16 | Zentrales Informationssystem für die Finanzkontrolle Schwarzarbeit |
+| § 17 | Übermittlung von Daten aus dem zentralen Informationssystem |
+| § 18 | Auskunft an die betroffene Person |
+| § 19 | Löschung |
+| Abschnitt 6 |  |
+| Verwaltungsverfahren, Rechtsweg |  |
+| § 20 | Entschädigung der Zeugen und Sachverständigen |
+| § 21 | Ausschluss von öffentlichen Aufträgen |
+| § 22 | Verwaltungsverfahren |
+| § 23 | Rechtsweg |
+| Abschnitt 7 |  |
+| Zentralstelle und Risikomanagement |  |
+| § 24 | Zentralstelle |
+| § 25 | Zentrales Risikomanagement |
+| § 26 | Operatives Informations- und Datenanalysesystem; Verordnungsermächtigung |
 
 ## Abschnitt 1: Zweck
 
@@ -26,13 +76,23 @@
 
 5. als Erbringer von Dienst- oder Werkleistungen ein zulassungspflichtiges Handwerk als stehendes Gewerbe selbstständig betreibt, ohne in der Handwerksrolle eingetragen zu sein (§ 1 der Handwerksordnung).
 
+Schwarzarbeit leistet auch, wer vortäuscht, eine Dienst- oder Werkleistung zu erbringen oder ausführen zu lassen, und wenn er selbst oder ein Dritter dadurch Sozialleistungen nach dem Zweiten oder Dritten Buch Sozialgesetzbuch zu Unrecht bezieht.
+
 (3) Illegale Beschäftigung übt aus, wer
 
 1. als Arbeitgeber Ausländer und Ausländerinnen unerlaubt beschäftigt oder als Entleiher unerlaubt tätig werden lässt,
 
 2. als Ausländer oder Ausländerin unerlaubt eine Erwerbstätigkeit ausübt,
 
-3. als Arbeitgeber Arbeitnehmer und Arbeitnehmerinnen a)ohne erforderliche Erlaubnis nach § 1 Absatz 1 Satz 1 des Arbeitnehmerüberlassungsgesetzes oderb)entgegen den Bestimmungen nach § 1 Absatz 1 Satz 5 und 6, § 1a oder § 1b des Arbeitnehmerüberlassungsgesetzesc)(weggefallen)überlässt oder für sich tätig werden lässt, ohne erforderliche Erlaubnis nach § 1 Absatz 1 Satz 1 des Arbeitnehmerüberlassungsgesetzes oder entgegen den Bestimmungen nach § 1 Absatz 1 Satz 5 und 6, § 1a oder § 1b des Arbeitnehmerüberlassungsgesetzes (weggefallen)
+3. als Arbeitgeber Arbeitnehmer und Arbeitnehmerinnen
+
+a) ohne erforderliche Erlaubnis nach § 1 Absatz 1 Satz 1 des Arbeitnehmerüberlassungsgesetzes oder
+
+b) entgegen den Bestimmungen nach § 1 Absatz 1 Satz 5 und 6, § 1a oder § 1b des Arbeitnehmerüberlassungsgesetzes
+
+c) (weggefallen)
+
+überlässt oder für sich tätig werden lässt,
 
 4. als Arbeitgeber Arbeitnehmer und Arbeitnehmerinnen beschäftigt, ohne dass die Arbeitsbedingungen nach Maßgabe des Mindestlohngesetzes, des Arbeitnehmer-Entsendegesetzes oder des § 8 Absatz 5 des Arbeitnehmerüberlassungsgesetzes in Verbindung mit einer Rechtsverordnung nach § 3a Absatz 2 Satz 1 des Arbeitnehmerüberlassungsgesetzes eingehalten werden,
 
@@ -50,6 +110,8 @@
 
 4. im Wege der Selbsthilfe im Sinne des § 36 Abs. 2 und 4 des Zweiten Wohnungsbaugesetzes in der Fassung der Bekanntmachung vom 19. August 1994 (BGBl. I S. 2137) oder als Selbsthilfe im Sinne des § 12 Abs. 1 Satz 2 des Wohnraumförderungsgesetzes vom 13. September 2001 (BGBl. I S. 2376), zuletzt geändert durch Artikel 7 des Gesetzes vom 29. Dezember 2003 (BGBl. I S. 3076),
 
+erbracht werden. Als nicht nachhaltig auf Gewinn gerichtet gilt insbesondere eine Tätigkeit, die gegen geringes Entgelt erbracht wird.
+
 ## Abschnitt 2: Prüfungen
 
 ### § 2 — Prüfungsaufgaben
@@ -62,9 +124,17 @@
 
 3. die Angaben des Arbeitgebers, die für die Sozialleistungen nach dem Zweiten und Dritten Buch Sozialgesetzbuch erheblich sind, zutreffend bescheinigt wurden,
 
-4. Ausländer und Ausländerinnen a)entgegen § 4a Absatz 5 Satz 1 oder 2 des Aufenthaltsgesetzes beschäftigt oder beauftragt werden oder wurden oderb)entgegen § 284 Absatz 1 des Dritten Buches Sozialgesetzbuch beschäftigt werden oder wurden, entgegen § 4a Absatz 5 Satz 1 oder 2 des Aufenthaltsgesetzes beschäftigt oder beauftragt werden oder wurden oder entgegen § 284 Absatz 1 des Dritten Buches Sozialgesetzbuch beschäftigt werden oder wurden,
+4. Ausländer und Ausländerinnen
 
-5. Arbeitnehmer und Arbeitnehmerinnen a)ohne erforderliche Erlaubnis nach § 1 Absatz 1 Satz 1 des Arbeitnehmerüberlassungsgesetzes ver- oder entliehen werden oder wurden oderb)entgegen den Bestimmungen nach § 1 Absatz 1 Satz 5 und 6, § 1a oder § 1b des Arbeitnehmerüberlassungsgesetzes ver- oder entliehen werden oder wurden, ohne erforderliche Erlaubnis nach § 1 Absatz 1 Satz 1 des Arbeitnehmerüberlassungsgesetzes ver- oder entliehen werden oder wurden oder entgegen den Bestimmungen nach § 1 Absatz 1 Satz 5 und 6, § 1a oder § 1b des Arbeitnehmerüberlassungsgesetzes ver- oder entliehen werden oder wurden,
+a) entgegen § 4a Absatz 5 Satz 1 oder 2 des Aufenthaltsgesetzes beschäftigt oder beauftragt werden oder wurden oder
+
+b) entgegen § 284 Absatz 1 des Dritten Buches Sozialgesetzbuch beschäftigt werden oder wurden,
+
+5. Arbeitnehmer und Arbeitnehmerinnen
+
+a) ohne erforderliche Erlaubnis nach § 1 Absatz 1 Satz 1 des Arbeitnehmerüberlassungsgesetzes ver- oder entliehen werden oder wurden oder
+
+b) entgegen den Bestimmungen nach § 1 Absatz 1 Satz 5 und 6, § 1a oder § 1b des Arbeitnehmerüberlassungsgesetzes ver- oder entliehen werden oder wurden,
 
 6. die Arbeitsbedingungen nach Maßgabe des Mindestlohngesetzes, des Arbeitnehmer-Entsendegesetzes und des § 8 Absatz 5 des Arbeitnehmerüberlassungsgesetzes in Verbindung mit einer Rechtsverordnung nach § 3a Absatz 2 Satz 1 des Arbeitnehmerüberlassungsgesetzes eingehalten werden oder wurden,
 
@@ -72,7 +142,15 @@
 
 8. die Arbeitskraft im öffentlichen Raum entgegen § 5b angeboten oder nachgefragt wird oder wurde und
 
-9. entgegen § 6a oder § 7 Absatz 1 des Gesetzes zur Sicherung von Arbeitnehmerrechten in der Fleischwirtschaft a)ein Betrieb oder eine übergreifende Organisation, in dem oder in der geschlachtet wird, Schlachtkörper zerlegt werden oder Fleisch verarbeitet wird, nicht durch einen alleinigen Inhaber geführt wird oder wurde,b)die Nutzung eines Betriebes oder einer übergreifenden Organisation, in dem oder in der geschlachtet wird, Schlachtkörper zerlegt werden oder Fleisch verarbeitet wird, ganz oder teilweise einem anderen gestattet wird oder wurde, oderc)Personen im Bereich der Schlachtung einschließlich der Zerlegung von Schlachtkörpern sowie im Bereich der Fleischverarbeitung tätig werden oder wurden. ein Betrieb oder eine übergreifende Organisation, in dem oder in der geschlachtet wird, Schlachtkörper zerlegt werden oder Fleisch verarbeitet wird, nicht durch einen alleinigen Inhaber geführt wird oder wurde, die Nutzung eines Betriebes oder einer übergreifenden Organisation, in dem oder in der geschlachtet wird, Schlachtkörper zerlegt werden oder Fleisch verarbeitet wird, ganz oder teilweise einem anderen gestattet wird oder wurde, oder Personen im Bereich der Schlachtung einschließlich der Zerlegung von Schlachtkörpern sowie im Bereich der Fleischverarbeitung tätig werden oder wurden.
+9. entgegen § 6a oder § 7 Absatz 1 des Gesetzes zur Sicherung von Arbeitnehmerrechten in der Fleischwirtschaft
+
+a) ein Betrieb oder eine übergreifende Organisation, in dem oder in der geschlachtet wird, Schlachtkörper zerlegt werden oder Fleisch verarbeitet wird, nicht durch einen alleinigen Inhaber geführt wird oder wurde,
+
+b) die Nutzung eines Betriebes oder einer übergreifenden Organisation, in dem oder in der geschlachtet wird, Schlachtkörper zerlegt werden oder Fleisch verarbeitet wird, ganz oder teilweise einem anderen gestattet wird oder wurde, oder
+
+c) Personen im Bereich der Schlachtung einschließlich der Zerlegung von Schlachtkörpern sowie im Bereich der Fleischverarbeitung tätig werden oder wurden.
+
+Zur Erfüllung ihrer Mitteilungspflicht nach § 6 Absatz 1 Satz 1 in Verbindung mit § 6 Absatz 4 Nummer 4 prüfen die Behörden der Zollverwaltung im Rahmen ihrer Prüfungen nach Satz 1 auch, ob Anhaltspunkte dafür bestehen, dass Steuerpflichtige den sich aus den Dienst- oder Werkleistungen ergebenden steuerlichen Pflichten im Sinne von § 1 Absatz 2 Satz 1 Nummer 2 nicht nachgekommen sind. Zur Erfüllung ihrer Mitteilungspflicht nach § 6 Absatz 1 Satz 1 in Verbindung mit § 6 Absatz 4 Nummer 4 und 7 prüfen die Behörden der Zollverwaltung im Rahmen ihrer Prüfungen nach Satz 1 auch, ob Anhaltspunkte dafür bestehen, dass Kindergeldempfänger ihren Mitwirkungspflichten nicht nachgekommen sind.
 
 (2) Die Prüfung der Erfüllung steuerlicher Pflichten nach § 1 Absatz 2 Satz 1 Nummer 2 obliegt den zuständigen Landesfinanzbehörden und die Prüfung der Erfüllung kindergeldrechtlicher Mitwirkungspflichten den zuständigen Familienkassen. Die Behörden der Zollverwaltung sind zur Mitwirkung an Prüfungen der Landesfinanzbehörden und der Familienkassen bei der Bundesagentur für Arbeit berechtigt. Grundsätze der Zusammenarbeit der Behörden der Zollverwaltung mit den Landesfinanzbehörden werden von den obersten Finanzbehörden des Bundes und der Länder im gegenseitigen Einvernehmen geregelt. Grundsätze der Zusammenarbeit der Behörden der Zollverwaltung mit den Familienkassen bei der Bundesagentur für Arbeit werden von den Behörden der Zollverwaltung und den Familienkassen bei der Bundesagentur für Arbeit im Einvernehmen mit den Fachaufsichtsbehörden geregelt.
 
@@ -118,11 +196,15 @@
 
 17. den nach Landesrecht für die Überprüfung der Einhaltung der Vergabe- und Tariftreuegesetze der Länder zuständigen Prüfungs- oder Kontrollstellen,
 
+17a. der Prüfstelle Bundestariftreue nach § 8 Absatz 1 des Bundestariftreuegesetzes,
+
 18. den nach Landesrecht für die Entgegennahme der Anmeldung von Prostituierten nach § 3 des Prostituiertenschutzgesetzes und für die Erlaubniserteilung an Prostitutionsgewerbetreibende nach § 12 des Prostituiertenschutzgesetzes zuständigen Behörden,
 
 19. den nach Landesrecht für die Erlaubniserteilung nach § 34a der Gewerbeordnung zuständigen Behörden und
 
 20. den gemeinsamen Einrichtungen der Tarifvertragsparteien im Sinne des § 4 Absatz 2 des Tarifvertragsgesetzes.
+
+Die Aufgaben dieser Stellen nach anderen Rechtsvorschriften bleiben unberührt. Die Prüfungen können mit anderen Prüfungen der in diesem Absatz genannten Stellen verbunden werden; die Vorschriften über die Unterrichtung und Zusammenarbeit bleiben hiervon unberührt. Verwaltungskosten der unterstützenden Stellen werden nicht erstattet.
 
 (5) Die Entscheidung über die Durchführung von Prüfungen nach Absatz 1 liegt im pflichtgemäßen Ermessen der Behörden der Zollverwaltung. Die Prüfungen werden auf Grundlage eines risikoorientierten Ansatzes durchgeführt. Die Auswahl der zu prüfenden Sachverhalte erfolgt anhand einer Risikobewertung auf der Grundlage von Risikokriterien. Bei der Entscheidung über die Auswahl der zu prüfenden Sachverhalte können die Behörden der Zollverwaltung die Risikohinweise nach § 26 Absatz 5 Satz 4 berücksichtigen. Die Auswahl einer hinreichenden Anzahl von Prüfungen von Sachverhalten, zu denen keine Risikohinweise vorliegen, wird durch die Behörden der Zollverwaltung gewährleistet.
 
@@ -176,6 +258,8 @@
 
 2. die elektronische Übermittlung nach § 5a Absatz 2 verlangen.
 
+Die Erteilung von Auskünften nach Absatz 1a Nummer 1 und die Vorlage und Übersendung nach Absatz 1a Nummer 2 können innerhalb einer angemessenen Frist verlangt werden. Für Satz 1 Nummer 1 und 2 gilt § 4 Absatz 1 Satz 2 und 3 entsprechend, unabhängig vom Einsatzort der Datenverarbeitungssysteme der Behörden der Zollverwaltung.
+
 (2) Ist eine Person zur Ausführung von Dienst- oder Werkleistungen bei Dritten tätig, gilt Absatz 1 entsprechend. Bietet eine Person im öffentlichen Raum Dienst- oder Werkleistungen an, gilt Absatz 1 Satz 2 entsprechend.
 
 (3) Zur Durchführung der Prüfungen nach § 2 Absatz 1 sind die Behörden der Zollverwaltung und die sie gemäß § 2 Absatz 4 unterstützenden Stellen befugt, die Personalien zu überprüfen
@@ -185,6 +269,8 @@
 2. des Selbstständigen und
 
 3. der Personen, die ihre Arbeitskraft entgegen § 5b Absatz 1 Satz 1 anbieten oder eine Arbeitskraft entgegen § 5b Absatz 1 Satz 2 nachfragen.
+
+Sie können zu diesem Zweck die in Satz 1 genannten Personen anhalten, sie nach ihren Personalien (Vor-, Familien- und Geburtsnamen, Ort und Tag der Geburt, Beruf, Wohnort, Wohnung und Staatsangehörigkeit) befragen und verlangen, dass sie mitgeführte Ausweispapiere zur Überprüfung nach Satz 1 aushändigen. Dabei dürfen die Behörden der Zollverwaltung die Echtheit der ausgehändigten Ausweispapiere überprüfen sowie die Identität des Inhabers der Ausweispapiere feststellen.
 
 (3a) Die Behörden der Zollverwaltung können zum Zweck der Feststellung der Identität einer Person nach Absatz 3 Satz 1 Lichtbilder und Fingerabdrücke dieser Person erheben, sofern die Kenntnis über die Identität der Person zur Durchführung der Prüfungen nach § 2 Absatz 1 erforderlich ist und die Identität in anderer Weise nicht oder nicht rechtzeitig oder nur unter erheblichen Schwierigkeiten festgestellt werden kann.
 
@@ -216,6 +302,8 @@
 
 3. die elektronische Übermittlung der Unterlagen und Daten nach § 5a Absatz 2 verlangen.
 
+Für Satz 1 Nummer 2 und 3 gilt Absatz 1 Satz 4 entsprechend, und zwar unabhängig vom Einsatzort der Datenverarbeitungssysteme der Behörden der Zollverwaltung. Die Behörden der Zollverwaltung können die Vorlage und Übersendung nach Satz 1 Nummer 1, die elektronische Einsichtnahme nach Satz 1 Nummer 2 sowie die elektronische Übermittlung nach Satz 1 Nummer 3 innerhalb einer angemessenen Frist verlangen.
+
 (2) Zur Durchführung der Prüfungen nach § 2 Absatz 3 sind die Behörden, die für die Verfolgung und Ahndung von Ordnungswidrigkeiten nach diesem Gesetz nach Landesrecht zuständig sind, befugt, unangekündigt Geschäftsräume und Grundstücke der Prüfbeteiligten während der Geschäftszeiten zu betreten und dort Einsicht in die Unterlagen und Daten zu nehmen, von denen anzunehmen ist, dass aus ihnen Umfang, Art und Dauer der Ausübung eines Gewerbes, eines Reisegewerbes oder eines zulassungspflichtigen Handwerks oder der Beschäftigungsverhältnisse hervorgehen oder abgeleitet werden können, sofern Anhaltspunkte dafür vorliegen, dass Schwarzarbeit im Sinne des § 1 Absatz 2 Satz 1 Nummer 4 und 5 geleistet wird. Absatz 1 Satz 2 bis 4 und die Absätze 1a und 1b gelten entsprechend.
 
 (3) Die Behörden der Zollverwaltung sind zur Durchführung der Prüfungen nach § 2 Abs. 1 befugt, Einsicht in die Unterlagen zu nehmen, aus denen die Vergütung der tatsächlich erbrachten oder vorgetäuschten Dienst- oder Werkleistungen hervorgeht, die natürliche oder juristische Personen oder Personenvereinigungen in Auftrag gegeben haben. Satz 1 gilt im Rahmen der Durchführung der Prüfung nach § 2 Absatz 1 Nummer 4, 5 und 6 entsprechend für Unterlagen, aus denen die Vergütung des Leiharbeitsverhältnisses hervorgeht.
@@ -232,9 +320,15 @@
 
 2. in den Fällen des § 3 Absatz 1, 2 und 6 sowie des § 4 Absatz 1, 2 und 3 auch das Betreten der Grundstücke und der Geschäftsräume zu dulden,
 
-3. in den Fällen des § 2 Absatz 1 auf Verlangen der Behörden der Zollverwaltung und in den Fällen des § 2 Absatz 3 auf Verlangen der Behörden, die für die Verfolgung und Ahndung von Ordnungswidrigkeiten nach diesem Gesetz nach Landesrecht zuständig sind, a)in schriftlicher oder elektronischer Form oder an Amtsstelle in mündlicher Form Auskünfte zu erteilen undb)die in den §§ 3 und 4 genannten Unterlagen für die Mitnahme zu einer Prüfung an Amtsstelle bereitzustellen oder an Amtsstelle vorzulegen, in schriftlicher oder elektronischer Form oder an Amtsstelle in mündlicher Form Auskünfte zu erteilen und die in den §§ 3 und 4 genannten Unterlagen für die Mitnahme zu einer Prüfung an Amtsstelle bereitzustellen oder an Amtsstelle vorzulegen,
+3. in den Fällen des § 2 Absatz 1 auf Verlangen der Behörden der Zollverwaltung und in den Fällen des § 2 Absatz 3 auf Verlangen der Behörden, die für die Verfolgung und Ahndung von Ordnungswidrigkeiten nach diesem Gesetz nach Landesrecht zuständig sind,
+
+a) in schriftlicher oder elektronischer Form oder an Amtsstelle in mündlicher Form Auskünfte zu erteilen und
+
+b) die in den §§ 3 und 4 genannten Unterlagen für die Mitnahme zu einer Prüfung an Amtsstelle bereitzustellen oder an Amtsstelle vorzulegen,
 
 4. bei der Vorlage oder Übersendung von Unterlagen und Daten auf Datenträgern diese ausgesondert zur Verfügung zu stellen und bei der elektronischen Übermittlung von Unterlagen und Daten auf Anforderung der Behörden der Zollverwaltung und in den Fällen des § 2 Absatz 3 auf Verlangen der Behörden, die für die Verfolgung und Ahndung von Ordnungswidrigkeiten nach diesem Gesetz nach Landesrecht zuständig sind, die Einsicht kostenfrei zu ermöglichen.
+
+Auskünfte, die die verpflichtete Person oder einen ihrer in § 15 der Abgabenordnung bezeichneten Angehörigen der Gefahr aussetzen würden, wegen einer Straftat oder Ordnungswidrigkeit verfolgt zu werden, können verweigert werden.
 
 (2) Die Behörden der Zollverwaltung sind insbesondere dann befugt, eine mündliche Auskunft an Amtsstelle zu verlangen, wenn trotz Aufforderung keine schriftliche Auskunft erteilt worden ist oder wenn eine schriftliche Auskunft nicht zu einer Klärung des Sachverhalts geführt hat. Über die mündliche Auskunft an Amtsstelle ist auf Antrag des Auskunftspflichtigen eine Niederschrift aufzunehmen. Die Niederschrift soll den Namen der anwesenden Personen, den Ort, den Tag und den wesentlichen Inhalt der Auskunft enthalten. Sie soll von dem Amtsträger, dem die mündliche Auskunft erteilt wird, und dem Auskunftspflichtigen unterschrieben werden. Den Beteiligten ist eine Abschrift der Niederschrift zu überlassen.
 
@@ -272,6 +366,8 @@
 
 2. die Datenbestände der Bundesagentur für Arbeit als verantwortliche Stelle für die zentral verwalteten IT-Verfahren nach § 50 Absatz 3 des Zweiten Buches Sozialgesetzbuch über Leistungsempfänger nach dem Zweiten Buch Sozialgesetzbuch.
 
+Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates die Voraussetzungen für das Abrufverfahren nach Satz 4 sowie die Durchführung des Abrufverfahrens festzulegen.
+
 (3) Die Behörden der Zollverwaltung dürfen die beim Bundeszentralamt für Steuern nach § 5 Absatz 1 Nummer 13 des Finanzverwaltungsgesetzes vorgehaltenen Daten abrufen, soweit dies zur Wahrnehmung ihrer Prüfungsaufgaben nach § 2 Absatz 1 oder für die damit unmittelbar zusammenhängenden Bußgeld- und Strafverfahren erforderlich ist. Für den Abruf der nach § 30 der Abgabenordnung dem Steuergeheimnis unterliegenden Daten ist ein automatisiertes Verfahren auf Abruf einzurichten. Die Verantwortung für die Zulässigkeit des einzelnen Abrufs trägt die Behörde der Zollverwaltung, die die Daten abruft. Die abrufende Stelle darf die Daten nach Satz 1 zu dem Zweck verarbeiten, zu dem sie die Daten abgerufen hat. Ist zu befürchten, dass ein Datenabruf nach Satz 1 den Untersuchungszweck eines Ermittlungsverfahrens im Sinne des § 30 Absatz 2 Nummer 1 Buchstabe b der Abgabenordnung gefährdet, so kann die für dieses Verfahren zuständige Finanzbehörde oder die zuständige Staatsanwaltschaft anordnen, dass kein Datenabruf erfolgen darf. § 480 Absatz 1 Satz 1 und 2 der Strafprozessordnung findet Anwendung, wenn die Daten Verfahren betreffen, die zu einem Strafverfahren geführt haben. Weitere Einzelheiten insbesondere zum automatischen Verfahren auf Abruf einschließlich der Protokollierung sowie zum Nachweis der aus den Artikeln 24, 25 und 32 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung; ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2) oder § 64 des Bundesdatenschutzgesetzes erforderlichen technischen und organisatorischen Maßnahmen regelt eine Rechtsverordnung des Bundesministeriums der Finanzen, die der Zustimmung des Bundesrates bedarf.
 
 (4) Die Behörden der Zollverwaltung unterrichten die jeweils zuständigen Stellen, wenn sich bei der Durchführung ihrer Aufgaben nach diesem Gesetz Anhaltspunkte ergeben für Verstöße gegen
@@ -302,9 +398,13 @@
 
 13. das Mindestlohngesetz,
 
-14. die Arbeitsschutzgesetze oder
+14. die Arbeitsschutzgesetze,
 
-15. die Vergabe- und Tariftreuegesetze der Länder.
+15. die Vergabe- und Tariftreuegesetze der Länder oder
+
+16. das Bundestariftreuegesetz.
+
+Nach § 5 Absatz 3 Satz 1 in Verwahrung genommene Urkunden sind der Ausländerbehörde unverzüglich zu übermitteln.
 
 (5) Bestehen Anhaltspunkte dafür, dass eine nach § 5 Absatz 3 Satz 1 in Verwahrung genommene Urkunde unecht oder verfälscht ist, ist sie an die zuständige Polizeivollzugsbehörde zu übermitteln.
 
@@ -378,7 +478,17 @@
 
 (1) Ordnungswidrig handelt, wer
 
-1. a)(weggefallen)b)(weggefallen)c)(weggefallen)d)der Verpflichtung zur Anzeige vom Beginn des selbstständigen Betriebes eines stehenden Gewerbes (§ 14 der Gewerbeordnung) nicht nachgekommen ist oder die erforderliche Reisegewerbekarte (§ 55 der Gewerbeordnung) nicht erworben hat odere)ein zulassungspflichtiges Handwerk als stehendes Gewerbe selbstständig betreibt, ohne in die Handwerksrolle eingetragen zu sein (§ 1 der Handwerksordnung) (weggefallen) (weggefallen) (weggefallen) der Verpflichtung zur Anzeige vom Beginn des selbstständigen Betriebes eines stehenden Gewerbes (§ 14 der Gewerbeordnung) nicht nachgekommen ist oder die erforderliche Reisegewerbekarte (§ 55 der Gewerbeordnung) nicht erworben hat oder ein zulassungspflichtiges Handwerk als stehendes Gewerbe selbstständig betreibt, ohne in die Handwerksrolle eingetragen zu sein (§ 1 der Handwerksordnung) und Dienst- oder Werkleistungen in erheblichem Umfang erbringt oder
+1. a) (weggefallen)
+
+b) (weggefallen)
+
+c) (weggefallen)
+
+d) der Verpflichtung zur Anzeige vom Beginn des selbstständigen Betriebes eines stehenden Gewerbes (§ 14 der Gewerbeordnung) nicht nachgekommen ist oder die erforderliche Reisegewerbekarte (§ 55 der Gewerbeordnung) nicht erworben hat oder
+
+e) ein zulassungspflichtiges Handwerk als stehendes Gewerbe selbstständig betreibt, ohne in die Handwerksrolle eingetragen zu sein (§ 1 der Handwerksordnung)
+
+und Dienst- oder Werkleistungen in erheblichem Umfang erbringt oder
 
 2. Dienst- oder Werkleistungen in erheblichem Umfang ausführen lässt, indem er eine oder mehrere Personen beauftragt, von der oder denen er weiß oder fahrlässig nicht weiß, dass diese Leistungen unter vorsätzlichem Verstoß gegen eine in Nummer 1 genannte Vorschrift erbringen.
 
@@ -388,7 +498,13 @@
 
 2. entgegen § 2a Absatz 2 einen Hinweis nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig gibt, nicht oder nicht für die vorgeschriebene Dauer aufbewahrt oder nicht oder nicht rechtzeitig vorlegt,
 
-3. entgegena)§ 5 Absatz 1 Satz 1 Nummer 1 oderb)§ 5 Absatz 4 Satz 1 § 5 Absatz 1 Satz 1 Nummer 1 oder § 5 Absatz 4 Satz 1 eine Prüfung oder das Betreten eines Grundstücks oder eines Geschäftsraumes nicht duldet oder bei einer Prüfung nicht mitwirkt,
+3. entgegen
+
+a) § 5 Absatz 1 Satz 1 Nummer 1 oder
+
+b) § 5 Absatz 4 Satz 1
+
+eine Prüfung oder das Betreten eines Grundstücks oder eines Geschäftsraumes nicht duldet oder bei einer Prüfung nicht mitwirkt,
 
 4. entgegen § 5 Absatz 1 Satz 1 Nummer 3 Buchstabe a eine dort genannte Auskunft nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig erteilt,
 
@@ -410,6 +526,8 @@
 
 2. einen in Nummer 1 genannten Beleg in den Verkehr bringt
 
+und dadurch Schwarzarbeit im Sinne des § 1 Absatz 2 oder illegale Beschäftigung im Sinne des § 1 Absatz 3 ermöglicht.
+
 (5) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 4 mit einer Geldbuße bis zu hunderttausend Euro, in den Fällen des Absatzes 1 Nummer 1 Buchstabe d und e und Nummer 2 sowie in den Fällen des Absatzes 3 mit einer Geldbuße bis zu fünfzigtausend Euro, in den Fällen des Absatzes 2 Nummer 3 Buchstabe a und Nummer 9 mit einer Geldbuße bis zu dreißigtausend Euro, in den Fällen des Absatzes 2 Nummer 1 und 8 mit einer Geldbuße bis zu fünftausend Euro und in den übrigen Fällen mit einer Geldbuße bis zu tausend Euro geahndet werden.
 
 (6) Absatz 1 findet keine Anwendung für nicht nachhaltig auf Gewinn gerichtete Dienst- oder Werkleistungen, die
@@ -421,6 +539,8 @@
 3. im Wege der Nachbarschaftshilfe oder
 
 4. im Wege der Selbsthilfe im Sinne des § 36 Abs. 2 und 4 des Zweiten Wohnungsbaugesetzes in der Fassung der Bekanntmachung vom 19. August 1994 (BGBl. I S. 2137) oder als Selbsthilfe im Sinne des § 12 Abs. 1 Satz 2 des Wohnraumförderungsgesetzes vom 13. September 2001 (BGBl. I S. 2376), zuletzt geändert durch Artikel 7 des Gesetzes vom 29. Dezember 2003 (BGBl. I S. 3076),
+
+erbracht werden. Als nicht nachhaltig auf Gewinn gerichtet gilt insbesondere eine Tätigkeit, die gegen geringes Entgelt erbracht wird.
 
 (7) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Vorschriften über Regelsätze für Geldbußen wegen einer Ordnungswidrigkeit nach Absatz 1 oder 2 zu erlassen.
 
@@ -452,9 +572,21 @@ Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer en
 
 1. gleichzeitig mehr als fünf Ausländer entgegen § 284 Abs. 1 des Dritten Buches Sozialgesetzbuch beschäftigt oder entgegen § 4a Absatz 5 Satz 1 oder 2 des Aufenthaltsgesetzes beschäftigt oder mit Dienst- oder Werkleistungen beauftragt,
 
-2. eine ina)§ 404 Abs. 2 Nr. 3 des Dritten Buches Sozialgesetzbuch,b)§ 404 Abs. 2 Nr. 4 des Dritten Buches Sozialgesetzbuch,c)§ 98 Absatz 2b Nummer 1 des Aufenthaltsgesetzes oderd)§ 98 Abs. 3 Nr. 1 des Aufenthaltsgesetzes § 404 Abs. 2 Nr. 3 des Dritten Buches Sozialgesetzbuch, § 404 Abs. 2 Nr. 4 des Dritten Buches Sozialgesetzbuch, § 98 Absatz 2b Nummer 1 des Aufenthaltsgesetzes oder § 98 Abs. 3 Nr. 1 des Aufenthaltsgesetzes bezeichnete vorsätzliche Handlung beharrlich wiederholt oder
+2. eine in
+
+a) § 404 Abs. 2 Nr. 3 des Dritten Buches Sozialgesetzbuch,
+
+b) § 404 Abs. 2 Nr. 4 des Dritten Buches Sozialgesetzbuch,
+
+c) § 98 Absatz 2b Nummer 1 des Aufenthaltsgesetzes oder
+
+d) § 98 Abs. 3 Nr. 1 des Aufenthaltsgesetzes
+
+bezeichnete vorsätzliche Handlung beharrlich wiederholt oder
 
 3. entgegen § 4a Absatz 5 Satz 1 oder 2 des Aufenthaltsgesetzes eine Person unter 18 Jahren beschäftigt,
+
+wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft.
 
 (2) Handelt der Täter in den Fällen des Absatzes 1 Nummer 1, Nummer 2 Buchstabe a oder Buchstabe c oder Nummer 3 aus grobem Eigennutz, ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe.
 
@@ -512,6 +644,8 @@ Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer en
 
 2. § 263 des Strafgesetzbuches bei der auf Grund der Dienst- oder Werkleistungen oder der Vortäuschung von Dienst- oder Werkleistungen Sozialleistungen nach dem Zweiten oder Dritten Buch Sozialgesetzbuch zu Unrecht bezogen werden oder wurden.
 
+Die allgemeinen Gesetze über das Strafverfahren sind anzuwenden.
+
 (2) Absatz 1 gilt nicht, wenn besondere Umstände es angezeigt erscheinen lassen, dass das Ermittlungsverfahren unter der Verantwortung der Staatsanwaltschaft zu führen ist. Dies ist insbesondere der Fall, wenn
 
 1. der Verdacht besonders schwerer Fälle von Straftaten nach Absatz 1 Satz 1 gegeben ist,
@@ -526,9 +660,21 @@ Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer en
 
 6. eine Freiheitsstrafe zu erwarten ist, die nicht im Strafbefehlsverfahren festgesetzt werden kann,
 
-7. gegen die folgenden Personen ermittelt werden soll: a)Mitglieder des Europäischen Parlaments, des Deutschen Bundestages oder einer gesetzgebenden Körperschaft eines Landes,b)Mitglieder diplomatischer Vertretungen und andere von der inländischen Gerichtsbarkeit befreite Personen,c)Mitglieder einer Truppe oder eines zivilen Gefolges eines NATO-Staates oder deren Angehörige,d)Personen, die in den Anwendungsbereich des Jugendgerichtsgesetzes fallen, odere)Personen, bei denen Anhaltspunkte dafür vorliegen, dass sie vermindert schuldfähig (§ 21 des Strafgesetzbuches) oder aus psychischen Gründen in ihrer Verteidigung behindert sind, oder Mitglieder des Europäischen Parlaments, des Deutschen Bundestages oder einer gesetzgebenden Körperschaft eines Landes, Mitglieder diplomatischer Vertretungen und andere von der inländischen Gerichtsbarkeit befreite Personen, Mitglieder einer Truppe oder eines zivilen Gefolges eines NATO-Staates oder deren Angehörige, Personen, die in den Anwendungsbereich des Jugendgerichtsgesetzes fallen, oder Personen, bei denen Anhaltspunkte dafür vorliegen, dass sie vermindert schuldfähig (§ 21 des Strafgesetzbuches) oder aus psychischen Gründen in ihrer Verteidigung behindert sind, oder
+7. gegen die folgenden Personen ermittelt werden soll:
+
+a) Mitglieder des Europäischen Parlaments, des Deutschen Bundestages oder einer gesetzgebenden Körperschaft eines Landes,
+
+b) Mitglieder diplomatischer Vertretungen und andere von der inländischen Gerichtsbarkeit befreite Personen,
+
+c) Mitglieder einer Truppe oder eines zivilen Gefolges eines NATO-Staates oder deren Angehörige,
+
+d) Personen, die in den Anwendungsbereich des Jugendgerichtsgesetzes fallen, oder
+
+e) Personen, bei denen Anhaltspunkte dafür vorliegen, dass sie vermindert schuldfähig (§ 21 des Strafgesetzbuches) oder aus psychischen Gründen in ihrer Verteidigung behindert sind, oder
 
 8. ein Amtsträger der Zollverwaltung der Beteiligung verdächtig ist.
+
+Besteht bei den Behörden der Zollverwaltung Unsicherheit darüber, ob ein Ermittlungsverfahren unter der Verantwortung der Staatsanwaltschaft zu führen ist, legen die Behörden der Zollverwaltung das entsprechende Verfahren der zuständigen Staatsanwaltschaft vor. Diese entscheidet, ob sie die Strafsache in eigener Zuständigkeit weiterführen will.
 
 (3) Ergibt sich erst während der selbstständigen Durchführung des Ermittlungsverfahrens, dass ein Fall des Absatzes 2 vorliegt, gibt die Behörde der Zollverwaltung die Strafsache an die Staatsanwaltschaft ab.
 
@@ -560,6 +706,8 @@ Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer en
 
 3. in dessen Bezirk der Beschuldigte zum Zeitpunkt der Einleitung des Ermittlungsverfahrens seinen Wohnsitz hat; hat der Beschuldigte im räumlichen Geltungsbereich dieses Gesetzes keinen Wohnsitz, so wird die Zuständigkeit durch den Ort des gewöhnlichen Aufenthalts bestimmt.
 
+Sind nach Satz 1 mehrere Hauptzollämter zuständig, so gebührt der Vorzug demjenigen Hauptzollamt, das wegen der Tat zuerst ein Strafverfahren eingeleitet hat. Auf Ersuchen dieses Hauptzollamts hat ein anderes zuständiges Hauptzollamt die Strafsache zu übernehmen, wenn dies für die Ermittlungen sachdienlich erscheint. In Zweifelsfällen entscheidet die Zentralstelle.
+
 (3) Ändert sich in den Fällen des Absatzes 2 Satz 1 Nummer 3 der Wohnsitz oder der Ort des gewöhnlichen Aufenthalts des Beschuldigten nach Einleitung des Ermittlungsverfahrens, so ist auch das Hauptzollamt örtlich zuständig, in dessen Bezirk der neue Wohnsitz oder Ort des gewöhnlichen Aufenthalts liegt.
 
 ## Abschnitt 5: Datenschutz
@@ -574,9 +722,15 @@ Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer en
 
 2. zur Verhütung, Verfolgung, Ahndung und Vollstreckung von Straftaten und Ordnungswidrigkeiten, die mit einem der in § 2 Absatz 1 genannten Prüfgegenstände zusammenhängen.
 
+§ 100e Absatz 6, § 161 Absatz 3 und 4 sowie § 479 Absatz 2 der Strafprozessordnung finden entsprechend Anwendung.
+
 (3) Absatz 2 gilt nicht für personenbezogene Daten, die durch den Einsatz verdeckter Maßnahmen nach Maßgabe der Strafprozessordnung oder der Polizeigesetze erhoben wurden. Diese personenbezogenen Daten dürfen die Behörden der Zollverwaltung nur dann zu anderen als dem Erhebungszweck weiterverarbeiten, wenn
 
-1. mindestens a)vergleichbar gewichtige Straftaten verhütet, aufgedeckt oder verfolgt werden sollen oderb)vergleichbar gewichtige Rechtsgüter geschützt werden sollen und vergleichbar gewichtige Straftaten verhütet, aufgedeckt oder verfolgt werden sollen oder vergleichbar gewichtige Rechtsgüter geschützt werden sollen und
+1. mindestens
+
+a) vergleichbar gewichtige Straftaten verhütet, aufgedeckt oder verfolgt werden sollen oder
+
+b) vergleichbar gewichtige Rechtsgüter geschützt werden sollen und
 
 2. sich im Einzelfall konkrete Ermittlungsansätze zur Verhütung, Aufdeckung oder Verfolgung solcher Straftaten ergeben.
 
@@ -603,6 +757,8 @@ Das Bundesministerium der Finanzen kann durch Rechtsverordnung ergänzend weiter
 2. zur Verhütung, Verfolgung, Ahndung und Vollstreckung von Straftaten und Ordnungswidrigkeiten, die mit einem der in § 2 Absatz 1 genannten Prüfgegenstände zusammenhängen, oder
 
 3. zur Durchführung des zentralen Risikomanagements nach § 25
+
+erforderlich sind.
 
 (3) Im zentralen Informationssystem für die Finanzkontrolle Schwarzarbeit dürfen personenbezogene Daten nur zu folgenden Zwecken verarbeitet werden:
 
@@ -642,6 +798,8 @@ Das Bundesministerium der Finanzen kann durch Rechtsverordnung ergänzend weiter
 
 10. die Verpflichtung zur Erstellung und zur Pflege eines Rollen- und Berechtigungskonzeptes.
 
+Die oder der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit ist vor Erlass der Errichtungsanordnung anzuhören.
+
 ### § 17 — Übermittlung von Daten aus dem zentralen Informationssystem
 
 (1) Die Übermittlung von Daten aus dem zentralen Informationssystem für die Finanzkontrolle Schwarzarbeit erfolgt auf Ersuchen an
@@ -668,6 +826,8 @@ Das Bundesministerium der Finanzen kann durch Rechtsverordnung ergänzend weiter
 
 11. das Zollkriminalamt zur Erfüllung seiner Aufgaben nach § 3 Absatz 7 Satz 1 Nummer 3 und 4 des Zollfahndungsdienstgesetzes.
 
+Soweit durch eine Übermittlung von Daten die Gefährdung des Untersuchungszwecks eines Ermittlungsverfahrens zu besorgen ist, kann die für dieses Verfahren zuständige Behörde der Zollverwaltung oder die zuständige Staatsanwaltschaft anordnen, dass keine Übermittlung von Daten erfolgen darf. § 480 Absatz 1 Satz 1 und 2 der Strafprozessordnung findet Anwendung, wenn die Daten Verfahren betreffen, die zu einem Strafverfahren geführt haben.
+
 (2) Die Übermittlung der Daten erfolgt im Wege eines automatisierten Abrufverfahrens oder eines automatisierten Anfrage- und Auskunftsverfahrens, im Fall einer Störung der Datenfernübertragung oder bei außergewöhnlicher Dringlichkeit telefonisch oder durch Telefax. Die beteiligten Stellen haben zu gewährleisten, dass dem jeweiligen Stand der Technik entsprechende Maßnahmen zur Sicherstellung von Datenschutz und Datensicherheit getroffen werden, die insbesondere die Vertraulichkeit und Unversehrtheit der Daten gewährleisten; im Fall der Nutzung allgemein zugänglicher Netze sind dem jeweiligen Stand der Technik entsprechende Verschlüsselungsverfahren anzuwenden. Es gilt § 79 Abs. 2 bis 4 des Zehnten Buches Sozialgesetzbuch.
 
 ### § 18 — Auskunft an die betroffene Person
@@ -680,11 +840,27 @@ Die Daten im zentralen Informationssystem für die Finanzkontrolle Schwarzarbeit
 
 1. ein Jahr nach Ablauf des Kalenderjahres, in dem eine Prüfung nach § 2 ohne Einleitung eines Straf- oder Bußgeldverfahrens abgeschlossen worden ist,
 
-2. fünf Jahre nach Ablauf des Kalenderjahres, in dem a)ein Strafverfahren rechtskräftig abgeschlossen worden ist oderb)ein Bußgeldverfahren rechtskräftig abgeschlossen worden ist und die Bußgeldentscheidung beglichen oder vollstreckt wurde, ein Strafverfahren rechtskräftig abgeschlossen worden ist oder ein Bußgeldverfahren rechtskräftig abgeschlossen worden ist und die Bußgeldentscheidung beglichen oder vollstreckt wurde,
+2. fünf Jahre nach Ablauf des Kalenderjahres, in dem
 
-3. zwei Jahre nach Ablauf des Kalenderjahres, in dem ein Strafverfahren abgeschlossen worden ist, wenn a)die Person, über die Daten nach § 16 gespeichert wurden, von dem betreffenden Tatvorwurf rechtskräftig freigesprochen worden ist,b)die Eröffnung des Hauptverfahrens unanfechtbar abgelehnt worden ist oderc)das Verfahren nicht nur vorläufig eingestellt worden ist und keine Anhaltspunkte dafür vorhanden sind, dass die Tat als Ordnungswidrigkeit verfolgt werden kann, oder die Person, über die Daten nach § 16 gespeichert wurden, von dem betreffenden Tatvorwurf rechtskräftig freigesprochen worden ist, die Eröffnung des Hauptverfahrens unanfechtbar abgelehnt worden ist oder das Verfahren nicht nur vorläufig eingestellt worden ist und keine Anhaltspunkte dafür vorhanden sind, dass die Tat als Ordnungswidrigkeit verfolgt werden kann, oder
+a) ein Strafverfahren rechtskräftig abgeschlossen worden ist oder
 
-4. ein Jahr nach Ablauf des Kalenderjahres, in dem a)der Hinweis durch einen Hinweisgeber übermittelt worden ist oderb)der Risikohinweis nach § 26 Absatz 5 Satz 4 übermittelt worden ist. der Hinweis durch einen Hinweisgeber übermittelt worden ist oder der Risikohinweis nach § 26 Absatz 5 Satz 4 übermittelt worden ist.
+b) ein Bußgeldverfahren rechtskräftig abgeschlossen worden ist und die Bußgeldentscheidung beglichen oder vollstreckt wurde,
+
+3. zwei Jahre nach Ablauf des Kalenderjahres, in dem ein Strafverfahren abgeschlossen worden ist, wenn
+
+a) die Person, über die Daten nach § 16 gespeichert wurden, von dem betreffenden Tatvorwurf rechtskräftig freigesprochen worden ist,
+
+b) die Eröffnung des Hauptverfahrens unanfechtbar abgelehnt worden ist oder
+
+c) das Verfahren nicht nur vorläufig eingestellt worden ist und keine Anhaltspunkte dafür vorhanden sind, dass die Tat als Ordnungswidrigkeit verfolgt werden kann, oder
+
+4. ein Jahr nach Ablauf des Kalenderjahres, in dem
+
+a) der Hinweis durch einen Hinweisgeber übermittelt worden ist oder
+
+b) der Risikohinweis nach § 26 Absatz 5 Satz 4 übermittelt worden ist.
+
+Die Löschfrist für Hinweise und Risikohinweise nach Satz 1 Nummer 4 Buchstabe a und b gilt, sofern diesen Hinweisen keine Prüfung nach § 2 oder ein Ermittlungsverfahren gefolgt ist. Die Daten nach Satz 1 Nummer 4 Buchstabe a sind unverzüglich zu löschen, sofern sie für die weitere Aufgabenerfüllung nicht mehr erforderlich sind.
 
 ## Abschnitt 6: Verwaltungsverfahren, Rechtsweg
 
@@ -703,6 +879,8 @@ Werden Zeugen und Sachverständige von den Behörden der Zollverwaltung herangez
 3. den §§ 15, 15a, 16 Absatz 1 Nummer 1, 1a, 1c, 1d, 1f, 2, 7b oder 11 bis 17 des Arbeitnehmerüberlassungsgesetzes oder
 
 4. § 266a Absatz 1 bis 4 des Strafgesetzbuches
+
+zu einer Freiheitsstrafe von mehr als drei Monaten oder einer Geldstrafe von mehr als neunzig Tagessätzen verurteilt oder mit einer Geldbuße von wenigstens zweitausendfünfhundert Euro belegt worden sind. Das Gleiche gilt auch schon vor Durchführung eines Straf- oder Bußgeldverfahrens, wenn im Einzelfall angesichts der Beweislage kein vernünftiger Zweifel an einer schwerwiegenden Verfehlung nach Satz 1 besteht. Die für die Verfolgung oder Ahndung zuständigen Behörden nach Satz 1 Nr. 1 bis 4 dürfen den öffentlichen Auftraggebern nach § 99 des Gesetzes gegen Wettbewerbsbeschränkungen und solchen Stellen, die von öffentlichen Auftraggebern zugelassene Präqualifikationsverzeichnisse oder Unternehmer- und Lieferantenverzeichnisse führen, auf Verlangen die erforderlichen Auskünfte geben. Öffentliche Auftraggeber nach Satz 3 fordern im Rahmen ihrer Tätigkeit Auskünfte aus dem Wettbewerbsregister an oder verlangen vom Bewerber eine Erklärung, dass die Voraussetzungen für einen Ausschluss nach Satz 1 oder 2 nicht vorliegen; auch im Falle einer Erklärung des Bewerbers können öffentliche Auftraggeber Auskünfte aus dem Wettbewerbsregister jederzeit anfordern. Für den Bewerber, der den Zuschlag erhalten soll, fordert der öffentliche Auftraggeber nach Satz 3 bei Aufträgen mit einem geschätzten Auftragswert ab 50 000 Euro ohne Umsatzsteuer vor Zuschlagserteilung eine Auskunft aus dem Wettbewerbsregister an. Der Bewerber ist vor der Entscheidung über den Ausschluss zu hören.
 
 (2) Eine Verfehlung nach Absatz 1 steht einer Verletzung von Pflichten nach § 241 Abs. 2 des Bürgerlichen Gesetzbuchs gleich.
 
@@ -729,6 +907,8 @@ In öffentlich-rechtlichen Streitigkeiten über Verwaltungshandeln der Behörden
 3. auf dem Gebiet der internationalen Amtshilfe zur Bekämpfung der Schwarzarbeit und der illegalen Beschäftigung sowie
 
 4. durch ein zentrales Risikomanagement nach § 25.
+
+Die Zentralstelle kann personenbezogene Daten verarbeiten, soweit dies zur Erfüllung der Aufgaben nach Satz 1 erforderlich ist und dieses Gesetz oder andere Vorschriften keine zusätzlichen Voraussetzungen vorsehen.
 
 (3) Die Zentralstelle kann den Hauptzollämtern zur Wahrnehmung ihrer Aufgaben und Befugnisse nach diesem Gesetz Weisungen erteilen.
 
@@ -762,9 +942,33 @@ In öffentlich-rechtlichen Streitigkeiten über Verwaltungshandeln der Behörden
 
 1. von den Landesfinanzbehörden: die zu einem Arbeitgeber oder Unternehmer gespeicherten Grundinformationen aus dem Stammdatendienst, Daten aus Umsatzsteuer-Voranmeldungen nach § 18 des Umsatzsteuergesetzes, Lohnsteuer-Anmeldungen nach § 41a des Einkommensteuergesetzes sowie Gewinnermittlungsdaten nach § 4 Absatz 1 und 3 sowie § 5 des Einkommensteuergesetzes,
 
-2. von der Datenstelle der Rentenversicherung: a)Daten aus der Datenselektion nach § 28p Absatz 8 Satz 9 bis 13 des Vierten Buches Sozialgesetzbuch,b)Daten nach § 150 Absatz 3a des Sechsten Buches Sozialgesetzbuch, Daten aus der Datenselektion nach § 28p Absatz 8 Satz 9 bis 13 des Vierten Buches Sozialgesetzbuch, Daten nach § 150 Absatz 3a des Sechsten Buches Sozialgesetzbuch,
+2. von der Datenstelle der Rentenversicherung:
+
+a) Daten aus der Datenselektion nach § 28p Absatz 8 Satz 9 bis 13 des Vierten Buches Sozialgesetzbuch,
+
+b) Daten nach § 150 Absatz 3a des Sechsten Buches Sozialgesetzbuch,
 
 3. Meldedaten der Zollverwaltung: Daten der Meldungen nach § 16 des Mindestlohngesetzes, nach § 18 des Arbeitnehmer-Entsendegesetzes und nach § 17b des Arbeitnehmerüberlassungsgesetzes.
+
+Zur Identifikation des Arbeitgebers oder des Unternehmers darf die Zentralstelle mit dem Datenabruf oder der Datenübermittlung nach Satz 1 bei den dort genannten Stellen und soweit bei diesen vorhanden, folgende Daten zu Arbeitgebern und Unternehmern von der Zentralstelle zusätzlich automatisiert abrufen oder übermittelt bekommen und speichern:
+
+1. Name,
+
+2. Sitz oder Ort der Geschäftsleitung,
+
+3. Rechtsform,
+
+4. Registernummer und -ort,
+
+5. Adressdaten,
+
+6. Name der vertretungsberechtigten Person,
+
+7. Betriebsnummer,
+
+8. Wirtschaftsidentifikationsnummer und
+
+9. Wirtschaftszweigklassifikation oder Gewerbekennzahl.
 
 (3) Die Kosten für die Datenselektion nach § 28p Absatz 8 Satz 9 bis 13 des Vierten Buches Sozialgesetzbuch sind der Deutschen Rentenversicherung Bund zu erstatten. Die Daten aus der Datenselektion dürfen nur für die Aufgaben des zentralen Risikomanagements nach § 25 verwendet werden. Das Nähere zur Verwaltungskostenerstattung wird durch Verwaltungsvereinbarung zwischen der Generalzolldirektion und der Deutschen Rentenversicherung Bund einvernehmlich geregelt.
 

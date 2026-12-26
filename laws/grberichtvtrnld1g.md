@@ -28,6 +28,8 @@ Die Regierungen der Länder Niedersachsen und Nordrhein-Westfalen werden ermäch
 
 2. Vorschriften zur Überleitung solcher Rechte an Grundstücken zu treffen, die in vergleichbare Einrichtungen des deutschen Rechts übergeleitet werden können.
 
+Die Regierungen der Länder Niedersachsen und Nordrhein-Westfalen können die Ermächtigung auf die Landesjustizverwaltung übertragen.
+
 ### (XXXX) Art 4 und 5 — (weggefallen)
 
 ### Art 6

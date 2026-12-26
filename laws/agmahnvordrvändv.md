@@ -1,5 +1,4 @@
-# Verordnung zur Änderung von Vordrucken für das arbeitsgerichtliche
-Mahnverfahren
+# Verordnung zur Änderung von Vordrucken für das arbeitsgerichtliche Mahnverfahren
 
 **Abkürzung:** AGMahnVordrVÄndV
 **Ausfertigungsdatum:** 2001-03-07

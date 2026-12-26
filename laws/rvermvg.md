@@ -1,5 +1,4 @@
-# Gesetz zur vorläufigen Regelung der Rechtsverhältnisse des
-Reichsvermögens und der preußischen Beteiligungen
+# Gesetz zur vorläufigen Regelung der Rechtsverhältnisse des Reichsvermögens und der preußischen Beteiligungen
 
 **Abkürzung:** RVermVG
 **Ausfertigungsdatum:** 1951-07-21

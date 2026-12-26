@@ -3,6 +3,7 @@
 **Abkürzung:** GebAV 3
 **Ausfertigungsdatum:** 1994-12-16
 **Stand:** Geändert durch § 4 Satz 3 V v. 27.9.1996 I 1488
+**Hinweis:** V mit Ausnahme d. § 3 Satz 2 aufgeh. durch § 4 Satz 3 V 105-3-10-4 v. 27.9.1996 I 1488 mWv 1.10.1996
 
 ---
 

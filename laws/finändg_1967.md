@@ -36,6 +36,8 @@ Wer bei Inkrafttreten dieses Gesetzes einen Betrag nach § 381 Abs. 4 der Reichs
 
 ### § 1
 
+Das Gesetz über Bildung und Verwaltung eines Sondervermögens für berufliche Leistungsförderung in der Wirtschaft (Leistungsförderungsgesetz) vom 22. April 1965 (Bundesgesetzbl. I S. 341), zuletzt geändert durch das Finanzplanungsgesetz vom 23. Dezember 1966 (Bundesgesetzbl. I S. 697), wird aufgehoben.
+
 ### § 2
 
 Das Sondervermögen für berufliche Leistungsförderung wird aufgelöst.
@@ -48,9 +50,7 @@ Ausgabereste sowie Rückflüsse aus gewährten Zuwendungen fließen dem Bundesha
 
 Die Rechte und Pflichten aus dem Sondervermögen gehen auf den Bund über.
 
-## Art 11: Bundesbesoldungsgesetz,
-Soldatenversorgungsgesetz, Unterhaltssicherungsgesetz,
-Wehrpflichtgesetz, Schutzbereichgesetz, Bundespolizeibeamtengesetz
+## Art 11: Bundesbesoldungsgesetz, Soldatenversorgungsgesetz, Unterhaltssicherungsgesetz, Wehrpflichtgesetz, Schutzbereichgesetz, Bundespolizeibeamtengesetz
 
 ### § 1
 
@@ -77,7 +77,13 @@ Das Bundesgesetz zur Regelung der rückerstattungsrechtlichen Geldverbindlichkei
 
 1. Die Aufwendungen für die durch Geldleistungen zu erfüllenden Ansprüche nach dem Bundesrückerstattungsgesetz und für Härteleistungen nach den §§ 44 und 44a dieses Gesetzes werden für die Rechnungsjahre 1968 bis 1971 auf jeweils 200.000.000 Deutsche Mark festgesetzt.
 
-2. Die Bundesregierung wird ermächtigt, jeweils für ein Rechnungsjahr durch Rechtsverordnung die Fälligkeit von Leistungen nach dem Bundesrückerstattungsgesetz ganz oder teilweise hinauszuschieben. Dabei sollen von dem Hinausschieben der Fälligkeit ausgenommen werden Rechtsansprüche bis zu einer bestimmten Höhe, Rechtsansprüche von Berechtigten oder Härteausgleichszahlungen an Antragsteller, die ein bestimmtes Alter erreicht haben. Rechtsansprüche, deren Fälligkeit ganz oder teilweise hinausgeschoben wird, sind im folgenden Rechnungsjahr im Rahmen des nach Ziffer 1 zur Verfügung stehenden Betrages vorrangig zu befriedigen.
+2. Die Bundesregierung wird ermächtigt, jeweils für ein Rechnungsjahr durch Rechtsverordnung die Fälligkeit von Leistungen nach dem Bundesrückerstattungsgesetz ganz oder teilweise hinauszuschieben. Dabei sollen von dem Hinausschieben der Fälligkeit ausgenommen werden
+
+Rechtsansprüche bis zu einer bestimmten Höhe,
+
+Rechtsansprüche von Berechtigten oder Härteausgleichszahlungen an Antragsteller, die ein bestimmtes Alter erreicht haben.
+
+Rechtsansprüche, deren Fälligkeit ganz oder teilweise hinausgeschoben wird, sind im folgenden Rechnungsjahr im Rahmen des nach Ziffer 1 zur Verfügung stehenden Betrages vorrangig zu befriedigen.
 
 ## Art 15: -
 
@@ -87,9 +93,28 @@ Das Bundesgesetz zur Regelung der rückerstattungsrechtlichen Geldverbindlichkei
 ## Art 19: Wohnungsbaugesetz für das Saarland
 
 
-1. Das Wohnungsbaugesetz für das Saarland in der Fassung vom 26. Oktober 1965 (Amtsblatt des Saarlandes S. 889) wird entsprechend den in Artikel 18 dieses Gesetzes enthaltenen Änderungen des Zweiten Wohnungsbaugesetzes geändert, und zwar mit folgenden Maßgaben:a)§ 14 wird entsprechend § 25 des Zweiten Wohnungsbaugesetzes gemäß Artikel 18 Nr. 2 geändert. b)§ 15 Abs. 2 ist bis zum 31. Dezember 1971 in der Fassung entsprechend § 26 Abs. 2 des Zweiten Wohnungsbaugesetzes gemäß Artikel 18 Nr. 3 anzuwenden. c)§ 27 wird entsprechend § 45 des Zweiten Wohnungsbaugesetzes gemäß Artikel 18 Nr. 5 geändert. d)Im Vierten Titel des Teils V wird die Überschrift entsprechend dem Ersten Abschnitt des Teils V des Zweiten Wohnungsbaugesetzes geändert. § 51a wird entsprechend § 88 des Zweiten Wohnungsbaugesetzes geändert. Es wird ein § 51b entsprechend § 88a Abs. 1 des Zweiten Wohnungsbaugesetzes neu eingefügt.Es wird ein neuer § 51c entsprechend § 88b Abs. 1 und 2 des Zweiten Wohnungsbaugesetzes eingefügt; § 51c Abs. 2 Satz 4 erhält jedoch folgende Fassung:"Für die Ermittlung der Kostenmiete und ihre Änderung gelten im übrigen die Durchführungsvorschriften, die die für das Wohnungs- und Siedlungswesen zuständige oberste Landesbehörde auf Grund dieses Gesetzes für öffentlich geförderte Wohnungen erlassen hat, entsprechend." e)§ 53b wird entsprechend § 115 des Zweiten Wohnungsbaugesetzes gemäß Artikel 18 Nr. 7 geändert. f)Soweit in den unter Buchstaben a bis e bezeichneten Vorschriften des Zweiten Wohnungsbaugesetzes auf andere Vorschriften des Zweiten Wohnungsbaugesetzes verwiesen ist, treten an deren Stelle in den geänderten Vorschriften des Wohnungsbaugesetzes für das Saarland Verweisungen auf die entsprechenden Vorschriften des Wohnungsbaugesetzes für das Saarland. § 14 wird entsprechend § 25 des Zweiten Wohnungsbaugesetzes gemäß Artikel 18 Nr. 2 geändert. § 15 Abs. 2 ist bis zum 31. Dezember 1971 in der Fassung entsprechend § 26 Abs. 2 des Zweiten Wohnungsbaugesetzes gemäß Artikel 18 Nr. 3 anzuwenden. § 27 wird entsprechend § 45 des Zweiten Wohnungsbaugesetzes gemäß Artikel 18 Nr. 5 geändert. Im Vierten Titel des Teils V wird die Überschrift entsprechend dem Ersten Abschnitt des Teils V des Zweiten Wohnungsbaugesetzes geändert. § 51a wird entsprechend § 88 des Zweiten Wohnungsbaugesetzes geändert. Es wird ein § 51b entsprechend § 88a Abs. 1 des Zweiten Wohnungsbaugesetzes neu eingefügt. Es wird ein neuer § 51c entsprechend § 88b Abs. 1 und 2 des Zweiten Wohnungsbaugesetzes eingefügt; § 51c Abs. 2 Satz 4 erhält jedoch folgende Fassung: "Für die Ermittlung der Kostenmiete und ihre Änderung gelten im übrigen die Durchführungsvorschriften, die die für das Wohnungs- und Siedlungswesen zuständige oberste Landesbehörde auf Grund dieses Gesetzes für öffentlich geförderte Wohnungen erlassen hat, entsprechend." § 53b wird entsprechend § 115 des Zweiten Wohnungsbaugesetzes gemäß Artikel 18 Nr. 7 geändert. Soweit in den unter Buchstaben a bis e bezeichneten Vorschriften des Zweiten Wohnungsbaugesetzes auf andere Vorschriften des Zweiten Wohnungsbaugesetzes verwiesen ist, treten an deren Stelle in den geänderten Vorschriften des Wohnungsbaugesetzes für das Saarland Verweisungen auf die entsprechenden Vorschriften des Wohnungsbaugesetzes für das Saarland.
+1. Das Wohnungsbaugesetz für das Saarland in der Fassung vom 26. Oktober 1965 (Amtsblatt des Saarlandes S. 889) wird entsprechend den in Artikel 18 dieses Gesetzes enthaltenen Änderungen des Zweiten Wohnungsbaugesetzes geändert, und zwar mit folgenden Maßgaben:
+
+a) § 14 wird entsprechend § 25 des Zweiten Wohnungsbaugesetzes gemäß Artikel 18 Nr. 2 geändert.
+
+b) § 15 Abs. 2 ist bis zum 31. Dezember 1971 in der Fassung entsprechend § 26 Abs. 2 des Zweiten Wohnungsbaugesetzes gemäß Artikel 18 Nr. 3 anzuwenden.
+
+c) § 27 wird entsprechend § 45 des Zweiten Wohnungsbaugesetzes gemäß Artikel 18 Nr. 5 geändert.
+
+d) Im Vierten Titel des Teils V wird die Überschrift entsprechend dem Ersten Abschnitt des Teils V des Zweiten Wohnungsbaugesetzes geändert. § 51a wird entsprechend § 88 des Zweiten Wohnungsbaugesetzes geändert. Es wird ein § 51b entsprechend § 88a Abs. 1 des Zweiten Wohnungsbaugesetzes neu eingefügt.
+
+Es wird ein neuer § 51c entsprechend § 88b Abs. 1 und 2 des Zweiten Wohnungsbaugesetzes eingefügt; § 51c Abs. 2 Satz 4 erhält jedoch folgende Fassung:
+
+"Für die Ermittlung der Kostenmiete und ihre Änderung gelten im übrigen die Durchführungsvorschriften, die die für das Wohnungs- und Siedlungswesen zuständige oberste Landesbehörde auf Grund dieses Gesetzes für öffentlich geförderte Wohnungen erlassen hat, entsprechend."
+
+e) § 53b wird entsprechend § 115 des Zweiten Wohnungsbaugesetzes gemäß Artikel 18 Nr. 7 geändert.
+
+f) Soweit in den unter Buchstaben a bis e bezeichneten Vorschriften des Zweiten Wohnungsbaugesetzes auf andere Vorschriften des Zweiten Wohnungsbaugesetzes verwiesen ist, treten an deren Stelle in den geänderten Vorschriften des Wohnungsbaugesetzes für das Saarland Verweisungen auf die entsprechenden Vorschriften des Wohnungsbaugesetzes für das Saarland.
 
 2. Die Regierung des Saarlandes wird ermächtigt, das Wohnungsbaugesetz für das Saarland in der nach diesem Gesetz geltenden Fassung bekanntzumachen und dabei Unstimmigkeiten des Wortlauts zu beseitigen.
+
+
+Soweit in anderen Vorschriften auf Bestimmungen verwiesen wird oder Bezeichnungen verwendet werden, die durch dieses Gesetz geändert werden, treten an ihre Stelle die entsprechenden Bestimmungen und Bezeichnungen dieses Gesetzes.
 
 ## Art 21: Berlin-Klausel
 

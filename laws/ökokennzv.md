@@ -24,6 +24,8 @@ Auf Grund des § 2 Abs. 1 des Öko-Kennzeichengesetzes vom 10. Dezember 2001 (BG
 
 2. vorbehaltlich des Satzes 3 eine Breite von bis zu 33 Millimeter erreichen, soweit die Größe des Schriftzuges "Bio" unter Beachtung des Absatzes 3 nicht mehr als 60 vom Hundert der Größe des Schriftzuges der Produktbezeichnung des gekennzeichneten Erzeugnisses beträgt.
 
+Es darf um höchstens 15 Grad gedreht werden. Bei einer Verwendung im Sinne des § 2 Abs. 2 darf die höchstzulässige Breite des Öko-Kennzeichens nach Satz 1 Nr. 2 überschritten werden.
+
 (3) Das Größenverhältnis und das räumliche Verhältnis der Wort- und Grafikbestandteile des Öko-Kennzeichens zueinander darf nicht verändert werden. Eine unverhältnismäßige Vergrößerung des Schriftzuges "nach EG-Öko-Verordnung" innerhalb der höchstzulässigen Breite des Öko-Kennzeichens ist zulässig, soweit dies erforderlich ist, um die Lesbarkeit zu gewährleisten. Im Falle des Absatzes 1 Satz 2 Nr. 1 darf von Satz 1 abgewichen werden, sofern dies auf Grund der Übersetzung erforderlich ist.
 
 (4) Abweichend von den in Anlage 1 festgelegten Farbkombinationen darf das Öko-Kennzeichen auch einfarbig in Schwarz oder in angepasster Farbe verwendet werden. Als Fond und Kontur ist Weiß oder der jeweils vorhandene Untergrund zulässig.
@@ -36,15 +38,23 @@ Auf Grund des § 2 Abs. 1 des Öko-Kennzeichengesetzes vom 10. Dezember 2001 (BG
 
 (1) Das Öko-Kennzeichen ist
 
-1. bei der Abgabe verpackter Erzeugnisse auf der Verpackunga)durch Aufdruck, Aufkleber oder einem auf sonstige Weise mit der Verpackung verbundenen Etikett, b)an gut sichtbarer Stelle, deutlich lesbar und unverwischbar oder durch Aufdruck, Aufkleber oder einem auf sonstige Weise mit der Verpackung verbundenen Etikett, an gut sichtbarer Stelle, deutlich lesbar und unverwischbar oder
+1. bei der Abgabe verpackter Erzeugnisse auf der Verpackung
+
+a) durch Aufdruck, Aufkleber oder einem auf sonstige Weise mit der Verpackung verbundenen Etikett,
+
+b) an gut sichtbarer Stelle, deutlich lesbar und unverwischbar oder
 
 2. bei der Abgabe unverpackter Erzeugnisse unmittelbar auf dem Erzeugnis oder auf einem Schild unmittelbar neben dem Erzeugnis nach Maßgabe der Nummer 1 Buchstabe b
+
+anzubringen.
 
 (2) Die Verwendung des Öko-Kennzeichens für Zwecke der Werbung oder der sonstigen Unterrichtung des Verbrauchers ist zulässig, soweit
 
 1. ein Erzeugnis, das mit dem Öko-Kennzeichen gekennzeichnet werden darf, oder
 
 2. unabhängig von einem Erzeugnis der ökologische Landbau
+
+angepriesen wird.
 
 ### § 3 — Anzeigepflicht
 
@@ -64,10 +74,40 @@ Die Verordnung tritt am Tag nach der Verkündung in Kraft.
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage 1 — (zu § 1 Abs. 1)
+### Anlage 1 — (zu § 1 Abs. 1) Öko-Kennzeichen Muster
 
-a) Das Kennzeichen ist vierfarbig mit weißem Fond und weißer Kontur in der Stärke des grünen Rahmens zu drucken. Rahmen, Buchstabe "i" und Bogen sind in Grün, Buchstaben "B", i-Punkt und "O" sowie "nach EG-Öko-Verordnung" sind in Schwarz zu drucken. Für die Farbanwendungen gilt: Vierfarbig nach Euroskala (4c): Grün-Anteil (cyan = 60%, magenta = 0%, yellow = 100%, black = 0%). Schwarz-Anteil (black = 100%). Pantone (pant): Grün-Anteil (Pantone 375). Schwarz-Anteil (black = 100%). HKS (hks): Grün-Anteil (HKS 66). Schwarz-Anteil (black = 100%).
+(Inhalt: nicht darstellbares Muster Öko-Kennzeichen; Fundstelle: BGBl. I 2002, 591)
 
-b) Das Öko-Kennzeichen ist in der Version mit Verlauf zu verwenden (Schwarz-Anteil bei Verlauf: black = 100%, black = 65%; bei angepassten Farben ist der Verlauf in den entsprechenden Farbanteilen einzufärben). Bei einfarbiger Verwendung des Kennzeichens im Sinne von § 1 Abs. 4 ist die Strich-Version des Öko-Kennzeichens zulässig (Schwarz-Anteil bei Strich: black = 100% bzw. in der entsprechenden Farbe eingefärbt).
+Technische Beschreibung:
 
-### Anlage 2 — (zu § 3 Abs. 1)
+a) Das Kennzeichen ist vierfarbig mit weißem Fond und weißer Kontur in der Stärke des grünen Rahmens zu drucken.
+
+Rahmen, Buchstabe "i" und Bogen sind in Grün, Buchstaben "B", i-Punkt und "O" sowie "nach EG-Öko-Verordnung" sind in Schwarz zu drucken.
+
+Für die Farbanwendungen gilt:
+
+Vierfarbig nach Euroskala (4c):
+
+Grün-Anteil (cyan = 60%, magenta = 0%, yellow = 100%, black = 0%).
+
+Schwarz-Anteil (black = 100%).
+
+Pantone (pant):
+
+Grün-Anteil (Pantone 375).
+
+Schwarz-Anteil (black = 100%).
+
+HKS (hks):
+
+Grün-Anteil (HKS 66).
+
+Schwarz-Anteil (black = 100%).
+
+b) Das Öko-Kennzeichen ist in der Version mit Verlauf zu verwenden (Schwarz-Anteil bei Verlauf: black = 100%, black = 65%; bei angepassten Farben ist der Verlauf in den entsprechenden Farbanteilen einzufärben).
+
+Bei einfarbiger Verwendung des Kennzeichens im Sinne von § 1 Abs. 4 ist die Strich-Version des Öko-Kennzeichens zulässig (Schwarz-Anteil bei Strich: black = 100% bzw. in der entsprechenden Farbe eingefärbt).
+
+### Anlage 2 — (zu § 3 Abs. 1) Formblattmuster für die Anzeige VERPFLICHTENDE ANGABEN!
+
+(nicht darstellbares Formblatt; Fundstelle: BGBl. I 2005, 3384 - 3385)

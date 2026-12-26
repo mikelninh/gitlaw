@@ -19,6 +19,8 @@ a) Halden, die dauerhaft durch Aufschüttung, Ablagerung oder Verkippung von tro
 
 b) Restlöcher, die mit der Beendigung der bergbaulichen Nutzung von Tagebauen oder Teilen von Tagebauen
 
+entstehen oder entstanden sind.
+
 (2) Diese Anordnung gilt nicht für
 
 a) die Verkippung von Abraum in Tagebauen,
@@ -31,11 +33,17 @@ d) Restlöcher, die als industrielle Absetzanlagen genutzt werden.
 
 (3) Bei Halden im Sinne des Abs. 1 Buchst. a, die nicht dauerhaft entstehen oder entstanden sind, kann die Bergbehörde in Abstimmung mit dem Rat des Bezirkes entscheiden, in welchem Umfang die Bestimmungen dieser Anordnung anzuwenden sind. Der Rat des Bezirkes kann diese Aufgabe dem Rat des Kreises übertragen.
 
-(4) Diese Anordnung gilt auch für Bürger hinsichtlich ihres Verhaltens an Bereichen von Halden und Restlöchern.
+(4) Diese Anordnung gilt auch für Bürger hinsichtlich ihres Verhaltens an Bereichen von Halden und Restlöchern. ------- *1) Für Bergbauhalden gelten neben den zutreffenden Bestimmungen dieser Anordnung die besonderen Bestimmungen der Bergbausicherheit
 
-- Arbeitsschutz- und Brandschutzanordnung 120/2 vom 5. Oktober 1973 - Bergbausicherheit im Bergbau unter Tage - (Sonderdruck Nr. 767 des Gesetzblattes),
+- Arbeitsschutz- und Brandschutzanordnung 120/2 vom 5. Oktober 1973
 
-- Arbeitsschutz- und Brandschutzanordnung 122/1 vom 5. Oktober 1973 - Bergbausicherheit im Bergbau über Tage - (Sonderdruck Nr. 768 des Gesetzblattes) i.d.F. der Änderungsanordnung Nr. 1 vom 28. März 1978 (GBl. I Nr. 12 S. 156).
+- Bergbausicherheit im Bergbau unter Tage - (Sonderdruck Nr. 767 des Gesetzblattes),
+
+- Arbeitsschutz- und Brandschutzanordnung 122/1 vom 5. Oktober 1973
+
+- Bergbausicherheit im Bergbau über Tage - (Sonderdruck Nr. 768 des Gesetzblattes) i.d.F. der Änderungsanordnung Nr. 1 vom 28. März 1978 (GBl. I Nr. 12 S. 156).
+
+*2) Z.Z. gilt die Vierte Durchführungsverordnung vom 13. Juli 1977 zum Berggesetz der Deutschen Demokratischen Republik - Untersuchung und Nutzung von mineralischen Begleitrohstoffen - (GBl. I Nr. 25 S. 309). *3) Z.Z. gilt die Anordnung vom 22. Mai 1969 über Vorbereitung, Bau, Betrieb und Instandhaltung sowie Außerbetriebsetzung industrieller Absetzanlagen (GBl. II Nr. 47 S. 297).
 
 ### § 2
 
@@ -63,7 +71,7 @@ b) den landeskulturellen Anforderungen *1) und den Forderungen des Strahlenschut
 
 c) die Art der Nutzung gewährleistet wird, die vom Rat des Bezirkes bzw. vom Rat des Kreises in Abstimmung mit dem Rat der Gemeinde oder der Stadt bzw. des Stadtbezirkes festgelegt wurde.
 
-(2) Die Erfüllung der Forderungen gemäß Abs. 1 ist im Stadium der Vorbereitung von Investitionen, bei der Projektierung und der Betriebsplanung sowie beim Betreiben von Halden und beim Entstehen von Restlöchern zu gewährleisten.
+(2) Die Erfüllung der Forderungen gemäß Abs. 1 ist im Stadium der Vorbereitung von Investitionen, bei der Projektierung und der Betriebsplanung sowie beim Betreiben von Halden und beim Entstehen von Restlöchern zu gewährleisten. ------- *1) Z.Z. gelten:
 
 - Gesetz vom 14. Mai 1970 über die planmäßige Gestaltung der sozialistischen Landeskultur in der Deutschen Demokratischen Republik - Landeskulturgesetz - (GBl. I Nr. 12 S. 67),
 
@@ -73,11 +81,13 @@ c) die Art der Nutzung gewährleistet wird, die vom Rat des Bezirkes bzw. vom Ra
 
 - Sechste Durchführungsverordnung vom 11. September 1975 zum Landeskulturgesetz - Nutzbarmachung und schadlose Beseitigung von Abprodukten - (GBl. I Nr. 39 S. 662).
 
+*2) Z.Z. gilt die Anordnung vom 17. November 1980 zur Gewährleistung des Strahlenschutzes bei Halden und industriellen Absetzanlagen und bei der Verwendung darin abgelagerter Materialien (GBl. I Nr. 34 S. 347).
+
 ### § 5
 
 (1) Für die territoriale Eingliederung, die Wiedernutzbarmachung der Bodenflächen, vorrangig für die land- und forstwirtschaftliche Nutzung, und die Folgenutzung von Bergbauhalden und Restlöchern von Betrieben und Organen gemäß § 2 Buchst. a gelten die bergrechtlichen Bestimmungen über die Wiedernutzbarmachung *).
 
-(2) Für Althalden und -restlöcher und für Nichtbergbauhalden trifft der Rat des Bezirkes in Abstimmung mit dem Rat des Kreises und der Bergbehörde die erforderlichen Regelungen insbesondere über die territoriale Einordnung, die Folgenutzung und die notwendigen Maßnahmen zur Gewährleistung der öffentlichen Sicherheit.
+(2) Für Althalden und -restlöcher und für Nichtbergbauhalden trifft der Rat des Bezirkes in Abstimmung mit dem Rat des Kreises und der Bergbehörde die erforderlichen Regelungen insbesondere über die territoriale Einordnung, die Folgenutzung und die notwendigen Maßnahmen zur Gewährleistung der öffentlichen Sicherheit. ------- *) Z.Z. gelten:
 
 - Anordnung vom 10. April 1970 über die Wiederurbarmachung bergbaulich genutzter Bodenflächen - Wiederurbarmachungsanordnung - (GBl. II Nr. 38 S. 279),
 
@@ -101,13 +111,21 @@ b) klassifizierten Nichtbergbauhalden sowie
 
 c) klassifizierten Althalden und -restlöchern
 
+anzuzeigen.
+
 (2) Zu den Arbeiten oder Maßnahmen gemäß Abs. 1 gehören bei
 
-a) Halden Planung, Betreiben, Stillegung, Wiederinbetriebnahme (auch von unklassifizierten Halden, wenn im Endstand eine klassifizierte Halde erreicht werden soll), Entnahme von Haldenmaterial, Erreichen des vollständigen Abtrags,
+a) Halden
 
-b) Restlöchern Planung, Herstellung, Stillegung (Zurücklassen), Beginn und Erreichen der vollständigen Verfüllung,
+Planung, Betreiben, Stillegung, Wiederinbetriebnahme (auch von unklassifizierten Halden, wenn im Endstand eine klassifizierte Halde erreicht werden soll), Entnahme von Haldenmaterial, Erreichen des vollständigen Abtrags,
 
-c) Halden und Restlöchern Wechsel des Rechtsträgers, Nutzers oder Eigentümers, Änderung der Nutzungsart, Abschluß der Wiederurbarmachungsmaßnahmen.
+b) Restlöchern
+
+Planung, Herstellung, Stillegung (Zurücklassen), Beginn und Erreichen der vollständigen Verfüllung,
+
+c) Halden und Restlöchern
+
+Wechsel des Rechtsträgers, Nutzers oder Eigentümers, Änderung der Nutzungsart, Abschluß der Wiederurbarmachungsmaßnahmen.
 
 (3) Die Anzeigen sind spätestens 4 Wochen vorher, bei der Stillegung jedoch spätestens 8 Wochen vorher zu erstatten.
 
@@ -117,7 +135,11 @@ a) Angaben gemäß § 6 Abs. 2 und
 
 b) Zeitpunkt und Ergebnis der Abstimmung mit dem örtlichen Staatsorgan.
 
+Der Bergbehörde sind auf Verlangen weitere Unterlagen insbesondere zu § 15 Abs. 2 Buchstaben i bis l einzureichen.
+
 (5) Die Bergbehörde erteilt entsprechend den Erfordernissen Verfügungen zu den angezeigten Arbeiten oder Maßnahmen.
+
+(6) Die Anzeige an die Bergbehörde entbindet nicht von Genehmigungen, Anzeigen und Bestätigungen auf Grund anderer Rechtsvorschriften, wie für Deponien zur schadlosen Beseitigung toxischer Abprodukte und anderer Schadstoffe *1), zur Gewährleistung des Strahlenschutzes bei der Lagerung und Verwendung radioaktiver Haldenmaterialien *2). ------- *1) Z.Z. gilt die Zweite Durchführungsbestimmung vom 21. April 1977 zur Sechsten Durchführungsverordnung zum Landeskulturgesetz - Schadlose Beseitigung toxischer Abprodukte und anderer Schadstoffe - (GBl. I Nr. 15 S. 161). *2) Z.Z. gilt die Erste Durchführungsbestimmung vom 26. November 1969 zur Strahlenschutzverordnung (GBl. II Nr. 99 S. 635).
 
 ### § 8 — Haldenauflageflächen
 
@@ -149,6 +171,14 @@ a) bis 5 m Böschungshöhe darf dem Schüttwinkel entsprechen,
 
 b) über 5 bis 10 m Böschungshöhe darf nicht steiler als 1:2 sein.
 
+(3) Die Generalneigung bleibender Böschungssysteme von geplanten und betriebenen Halden, die nicht zum Braunkohlenbergbau oder zu Steine-und-Erden-Betrieben gehören, darf bei einer örtlichen Haldenhöhe
+
+| a) | bis 20 m | 1:2,25 |
+| --- | --- | --- |
+| b) | über 20 bis 35 m | 1:2,5 |
+
+nicht übersteigen.
+
 (4) Die Absätze 1 bis 3 gelten nicht für Halden aus überwiegend grobstückigem, verwitterungsbeständigem Haldenmaterial oder solchem, das sich selbst verfestigt, wie Kalirückstände und flüssige Schlacken.
 
 (5) Bleibende Einzelböschungen geplanter und entstehender Restlöcher im Lockergestein, die nicht zum Braunkohlenbergbau oder zu Steine-und-Erden-Betrieben gehören, dürfen nicht steiler als 1:1,75 sein.
@@ -171,13 +201,21 @@ c) die örtliche Haldenhöhe 35 m übersteigt oder
 
 d) die örtliche Tiefe von Restlöchern im Lockergestein 30 m übersteigt oder
 
-e) die örtliche Tiefe von Restlöchern im Festgestein bei vorangegangener-Haufwerksgewinnung 50 m, -Werksteingewinnung 80 m Haufwerksgewinnung 50 m, Werksteingewinnung 80 m übersteigt oder
+e) die örtliche Tiefe von Restlöchern im Festgestein bei vorangegangener
+
+- Haufwerksgewinnung 50 m,
+
+- Werksteingewinnung 80 m
+
+übersteigt oder
 
 f) die Bergbehörde es fordert.
 
 (2) Für bestehende bleibende Einzelböschungen und bleibende Böschungssysteme ist die Standsicherheit durch einen Standsicherheitsnachweis bzw. eine Standsicherheitseinschätzung zu belegen, wenn die Bedingungen gemäß Abs. 1 Buchstaben a sowie c bis e zutreffen oder es die Bergbehörde fordert.
 
 (3) Standsicherheitsnachweise und Standsicherheitseinschätzungen für Böschungen und Böschungssysteme sind durch Sachverständige für Böschungen, die gemäß den geltenden Rechtsvorschriften *1) von der Obersten Bergbehörde anerkannt sind, anzufertigen oder zu bestätigen.
+
+(4) Standsicherheitsnachweise und Standsicherheitseinschätzungen sind in Anlehnung an die Gliederung in den Rechtsvorschriften und anderen Bestimmungen der Bergbausicherheit *2) anzufertigen. ------- *1) Z.Z. gilt die Anordnung vom 24. April 1974 über die Rechte, Pflichten und die Anerkennung von Sachverständigen der Obersten Bergbehörde - Sachverständigenanordnung - (GBl. I Nr. 23 S. 245). *2) Z.Z. gilt die Anlage 5 der Arbeitsschutz- und Brandschutzanordnung 122/1 vom 5. Oktober 1973 - Bergbausicherheit im Bergbau über Tage - (Sonderdruck Nr. 768 des Gesetzblattes) i.d.F. der Änderungsanordnung Nr. 1 vom 28. März 1978 (GBl. I Nr. 12 S. 156).
 
 ### § 11
 
@@ -191,11 +229,13 @@ a) der Unterkante bleibender Einzelböschungen und bleibender Böschungssysteme 
 
 b) geplanter zu schützender Objekte von der Ober- bzw. Unterkante bleibender Einzelböschungen und bleibender Böschungssysteme einer stillgelegten Halde oder eines Restloches
 
+ist so zu bemessen, daß diese Objekte nicht gefährdet werden.
+
 (2) In Standsicherheitsnachweisen oder Standsicherheitseinschätzungen für Böschungen und Böschungssysteme sind Aussagen zum Sicherheitsabstand zu treffen.
 
 (3) Ist der Nachweis der Standsicherheit gemäß § 10 Absätze 1 und 2 durch einen Standsicherheitsnachweis bzw. eine Standsicherheitseinschätzung nicht erforderlich, so kann als Sicherheitsabstand der Richtwert verwendet werden, wie er sich aus Anlage 2 ergibt.
 
-(4) Durch die Festlegungen der Absätze 1 bis 3 werden die auf Grund anderer Rechtsvorschriften und Bestimmungen einzuhaltenden Abstände, wie zu Verkehrsbauten *), aus hygienischen Gründen zu Wohn- und Arbeitsstätten, nicht berührt.
+(4) Durch die Festlegungen der Absätze 1 bis 3 werden die auf Grund anderer Rechtsvorschriften und Bestimmungen einzuhaltenden Abstände, wie zu Verkehrsbauten *), aus hygienischen Gründen zu Wohn- und Arbeitsstätten, nicht berührt. ------- *) Z.Z. gelten:
 
 - Anordnung vom 2. Juni 1972 über den Bau und Betrieb von Anschlußbahnen - Bau- und Betriebsordnung für Anschlußbahnen (BOA) - (Sonderdruck Nr. 740 des Gesetzblattes),
 
@@ -223,6 +263,8 @@ b) Absturz oder
 
 c) abrollendes Material
 
+besteht oder nicht ausgeschlossen werden kann, sind in ausreichender Entfernung von der zutreffenden Böschungsoberkante und/oder -unterkante Verbotsschilder aufzustellen und bei Erfordernis Absperrungen, wie Erdwälle, Hecken, Seil- oder Kettenabsperrungen, Barrieren, gegen unberechtigtes Betreten anzulegen.
+
 (2) Bei Absperrungen durch Erdwälle in Verbindung mit Gräben sind die Gräben auf der dem Gefahrenbereich zugekehrten Seite des Erdwalles anzuordnen.
 
 (3) Notwendigkeit, Art, Umfang und Abmaße der Absperrungen, die Standorte und Abstände der Verbotsschilder sowie Kontrollmaßnahmen sind vom Betriebsleiter bzw. vom Leiter des Organs festzulegen. Dabei ist der Abstand zwischen 2 Verbotsschildern der Übersichtlichkeit des Geländes anzupassen und darf nicht größer sein als 50 m. Verbotsschilder müssen entsprechend der Anlage 4 gestaltet sein. Absperrungen und Verbotsschilder sind ständig in einem ordnungsgemäßen Zustand zu erhalten.
@@ -233,7 +275,11 @@ a) eine dauerhafte Absperrung, die mit auffallendem Mehrfarbenanstrich (weiß-ro
 
 b) einen Erdwall mit weiß-rotem festeingebauten Sperrgerät
 
+zu sichern und zusätzlich durch Verkehrszeichen nach den Bestimmungen über das Verhalten im Straßenverkehr *) zu kennzeichnen.
+
 (5) Das unberechtigte Betreten der abgesperrten oder mit Verbotsschildern gekennzeichneten Bereiche an Halden und Restlöchern ist verboten. Das Betreten ist nur Personen gestattet, die dazu auf Grund von Rechtsvorschriften oder einer schriftlichen Genehmigung des Betriebsleiters bzw. des Leiters des Organs berechtigt sind und die vom Betriebsleiter bzw. vom Leiter des Organs festzulegenden Verhaltensanforderungen kennen. Absperrungen und Verbotsschilder dürfen nicht unberechtigt verändert, beseitigt oder in sonstiger Weise in ihrer Wirksamkeit beeinträchtigt werden.
+
+(6) Der Betriebsleiter bzw. der Leiter des Organs und die von diesem schriftlich beauftragten Mitarbeiter des Betriebes bzw. des Organs haben das Recht, von Personen, die Absperrungen oder Verbotsschilder mißachten oder diese verändern, beseitigen oder in sonstiger Weise in ihrer Wirksamkeit beeinträchtigen, die Personalien festzustellen und den gemäß § 28 Absätze 5 und 6 zuständigen Ordnungsstrafbefugten Vorschläge für die Einleitung von Ordnungsstrafverfahren zu unterbreiten. Die Geltendmachung von Ansprüchen aus Besitz- und Eigentumsstörungen bleibt davon unberührt. ------- *) Z.Z. gilt die Verordnung vom 26. Mai 1977 über das Verhalten im Straßenverkehr (Straßenverkehrs-Ordnung - StVO -) (GBl. I Nr. 20 S. 257).
 
 ## -: Technische Dokumentation
 
@@ -265,7 +311,11 @@ j) geplante und zur Zeit durchgeführte Kontroll- und Sicherungsmaßnahmen,
 
 k) ausgeführte Standsicherheitsnachweise oder Standsicherheitseinschätzungen bzw. Beurteilung ihrer Notwendigkeit,
 
-l) zeichnerische Unterlagen gemäß § 16 für-betriebene klassifizierte Halden, -Restlöcher und stillgelegte Halden, an denen Anzeichen für Gefahren für die öffentliche Sicherheit und die Volkswirtschaft erkannt werden. betriebene klassifizierte Halden, Restlöcher und stillgelegte Halden, an denen Anzeichen für Gefahren für die öffentliche Sicherheit und die Volkswirtschaft erkannt werden.
+l) zeichnerische Unterlagen gemäß § 16 für
+
+- betriebene klassifizierte Halden,
+
+- Restlöcher und stillgelegte Halden, an denen Anzeichen für Gefahren für die öffentliche Sicherheit und die Volkswirtschaft erkannt werden.
 
 ### § 16
 
@@ -283,7 +333,17 @@ c) für alle übrigen Halden und Restlöcher nach den Angaben in Anlage 3, sofer
 
 a) auf Halden und in Restlöchern und
 
-b) in geringerer Entfernung von der Haldenunterkante bzw. Restlochoberkante als die-2fache örtliche Haldenhöhe, -3fache örtliche Restlochtiefe bei Böschungen im gekippten Lockergestein (bei Gefahr von Setzungsfließen bis zum natürlich gelagerten Lockergestein, maximal 10fache örtliche Restlochtiefe), -2fache örtliche Restlochtiefe bei Böschungen im natürlich gelagerten Lockergestein, -1,5fache örtliche Restlochtiefe im Festgestein 2fache örtliche Haldenhöhe, 3fache örtliche Restlochtiefe bei Böschungen im gekippten Lockergestein (bei Gefahr von Setzungsfließen bis zum natürlich gelagerten Lockergestein, maximal 10fache örtliche Restlochtiefe), 2fache örtliche Restlochtiefe bei Böschungen im natürlich gelagerten Lockergestein, 1,5fache örtliche Restlochtiefe im Festgestein
+b) in geringerer Entfernung von der Haldenunterkante bzw. Restlochoberkante als die
+
+- 2fache örtliche Haldenhöhe,
+
+- 3fache örtliche Restlochtiefe bei Böschungen im gekippten Lockergestein (bei Gefahr von Setzungsfließen bis zum natürlich gelagerten Lockergestein, maximal 10fache örtliche Restlochtiefe),
+
+- 2fache örtliche Restlochtiefe bei Böschungen im natürlich gelagerten Lockergestein,
+
+- 1,5fache örtliche Restlochtiefe im Festgestein
+
+befinden.
 
 ## -: Kontroll- und Sicherungsmaßnahmen
 
@@ -369,6 +429,8 @@ a) vor der Übergabe einer Halde oder eines Restloches die künftig erforderlich
 
 b) beim Wechsel des Rechtsträgers, Nutzers oder Eigentümers die technische Dokumentation gemäß § 15 sowie weitere vorhandene Unterlagen für die Kontrolle, Unterhaltung und Sicherung der Halde oder des Restloches zu übergeben,
 
+wenn der Übernehmende für die Kontrolle, Unterhaltung und Sicherung die Verantwortung trägt.
+
 ### § 25 — Verantwortung
 
 (1) Nutzen mehrere Betriebe und Organe gleichzeitig Halden oder Restlöcher, ist die Abgrenzung der Verantwortung zwischen den beteiligten Betrieben und Organen vertraglich zu regeln. Kommt kein Vertrag zwischen den beteiligten Betrieben und Organen zustande, legt der Rat des Bezirkes die Verantwortung fest. Der Rat des Bezirkes kann den Räten der Kreise diese Aufgabe übertragen.
@@ -401,6 +463,8 @@ b) den Verfügungen und Anweisungen der Obersten Bergbehörde, der Bergbehörden
 
 c) den Auflagen der zuständigen örtlichen Staatsorgane, die auf Grund dieser Anordnung getroffen sind,
 
+zuwiderhandelt, kann mit Verweis oder Ordnungsstrafe von 10 bis 500 M belegt werden.
+
 (2) Ebenso kann zur Verantwortung gezogen werden, wer vorsätzlich unberechtigt
 
 a) abgesperrte oder mit Verbotsschildern gekennzeichnete Bereiche von Halden und Restlöchern betritt oder
@@ -425,6 +489,8 @@ a) durch die für die unmittelbare Kontrolle der öffentlichen Sicherheit an Hal
 
 b) durch die Angehörigen der Deutschen Volkspolizei
 
+eine Verwarnung mit Ordnungsgeld von 1 bis 20 M ausgesprochen werden.
+
 (7) Für die Durchführung der Ordnungsstrafverfahren und den Ausspruch von Ordnungsstrafmaßnahmen gilt das Gesetz vom 12. Januar 1968 zur Bekämpfung von Ordnungswidrigkeiten - OWG - (GBl. I Nr. 3 S. 101).
 
 ## -: Schlußbestimmungen
@@ -436,6 +502,8 @@ b) durch die Angehörigen der Deutschen Volkspolizei
 a) bei Halden und Restlöchern gemäß § 7 Abs. 1 die Bergbehörde,
 
 b) bei allen übrigen Halden und Restlöchern der Rat des Bezirkes
+
+berechtigt, in Ausnahmefällen aus zwingenden Gründen befristete Sonderregelungen zu den Bestimmungen dieser Anordnung zu genehmigen. Im Falle des Buchst. b kann der Rat des Bezirkes diese Aufgabe dem Rat des Kreises übertragen.
 
 (2) Sonderregelungen bedürfen der Schriftform. Werden sie unter Einschränkungen erteilt, ist dies besonders zum Ausdruck zu bringen. Sonderregelungen können jederzeit widerrufen werden.
 
@@ -457,7 +525,7 @@ b) bei allen übrigen Halden und Restlöchern der Rat des Bezirkes
 
 (1) Diese Anordnung tritt am 1. Februar 1981 in Kraft.
 
-(2)
+(2) Gleichzeitig treten außer Kraft:
 
 a) Anordnung vom 2. April 1968 zur Gewährleistung der öffentlichen Sicherheit und zum Schutz der Volkswirtschaft an Halden und Restlöchern (GBl. II Nr. 38 S. 225),
 
@@ -465,7 +533,9 @@ b) § 21 der Anordnung vom 24. April 1974 über die Rechte, Pflichten und die An
 
 ### Schlußformel
 
-### Anlage 1 — zu § 3 vorstehender Anordnung
+Der Leiter der Obersten Bergbehörde beim Ministerrat der Deutschen Demokratischen Republik
+
+### Anlage 1 — zu § 3 vorstehender Anordnung Begriffsbestimmungen
 
 Im Sinne dieser Anordnung gelten folgende Begriffsbestimmungen:
 
@@ -495,7 +565,17 @@ Im Sinne dieser Anordnung gelten folgende Begriffsbestimmungen:
 
 13. "Kippe" - Halde in einem Restloch.
 
-14. "Klassifizierte Halde" - eine Haldea)über Gelände, wenn-die geplante oder tatsächliche Höhe mindestens 5 m und die geplante oder tatsächliche Grundfläche mindestens 0,5 ha oder -die geplante oder tatsächliche Höhe unabhängig von der Grundfläche mindestens 15 m beträgt, b)in einem Restloch (Kippe), wenn die geplante oder tatsächliche Höhe mindestens 5 m beträgt. über Gelände, wenn-die geplante oder tatsächliche Höhe mindestens 5 m und die geplante oder tatsächliche Grundfläche mindestens 0,5 ha oder -die geplante oder tatsächliche Höhe unabhängig von der Grundfläche mindestens 15 m die geplante oder tatsächliche Höhe mindestens 5 m und die geplante oder tatsächliche Grundfläche mindestens 0,5 ha oder die geplante oder tatsächliche Höhe unabhängig von der Grundfläche mindestens 15 m beträgt, in einem Restloch (Kippe), wenn die geplante oder tatsächliche Höhe mindestens 5 m beträgt.
+14. "Klassifizierte Halde" - eine Halde
+
+a) über Gelände, wenn
+
+- die geplante oder tatsächliche Höhe mindestens 5 m und die geplante oder tatsächliche Grundfläche mindestens 0,5 ha oder
+
+- die geplante oder tatsächliche Höhe unabhängig von der Grundfläche mindestens 15 m
+
+beträgt,
+
+b) in einem Restloch (Kippe), wenn die geplante oder tatsächliche Höhe mindestens 5 m beträgt.
 
 15. "Klassifiziertes Restloch" - ein Restloch, dessen geplante oder tatsächliche Tiefe mindestens 10 m und die geplante oder tatsächliche Grundfläche mindestens 0,5 ha beträgt.
 
@@ -511,7 +591,27 @@ Im Sinne dieser Anordnung gelten folgende Begriffsbestimmungen:
 
 21. "Rutschung" - vertikale und horizontale geometrische Lageveränderung einer Böschung oder eines Böschungssystems infolge Schwerkrafteinwirkung.
 
-22. "Rutschungsbegünstigende Verhältnisse" - Gefahrenmomente, die die Standsicherheit von Böschungen und Böschungssystemen negativ beeinflussen. Sie liegen vor, wenn z.B.a)sich Schwächezonen in der Halde bilden infolge Konzentration von Haldenmaterial geringer Scherfestigkeit oder Verringerung der Scherfestigkeit aufgrund späterer Veränderungen des Haldenmaterials, b)der Haldenuntergrund-Schichten geringer Tragfähigkeit besitzt, wie bindige Lockergesteine weicher Konsistenz, -starken Lageveränderungen ausgesetzt ist oder wird, z.B. durch Grubenbaue und andere unterirdische Hohlräume, c)die Neigung der Auflagefläche von Halden mit Einfallen aus der Böschung oder die Neigung der Sohle von Restlöchern mit Lockergestein in Richtung des offenen Restloches 6 Grad übersteigt, d)Böschungen von Halden mit mehr als 15 m Höhe sich an Erhebungen über der Auflagefläche, wie Bauwerke, Dämme, anlehnen, die nicht als Widerlager geplant sind, e)Veränderungen des Grundwasserspiegels im Haldenmaterial oder im Lockergestein im Bereich der Restlochböschungen oder des freien Wasserspiegels im Restloch entstehen und wahrgenommen werden, f)an Haldenböschungen oder an Böschungen von Restlöchern im Lockergestein Wasser austritt, g)bei Halden Voraussetzungen für ein Setzungsfließen vorhanden sind, wie Bodenmaterial in lockerer Lagerung mit hohem Wassergehalt, h)Anzeichen für Rutschungen erkannt oder andere Umstände wahrgenommen werden, die die Standsicherheit der Böschung beeinträchtigen. sich Schwächezonen in der Halde bilden infolge Konzentration von Haldenmaterial geringer Scherfestigkeit oder Verringerung der Scherfestigkeit aufgrund späterer Veränderungen des Haldenmaterials, der Haldenuntergrund-Schichten geringer Tragfähigkeit besitzt, wie bindige Lockergesteine weicher Konsistenz, -starken Lageveränderungen ausgesetzt ist oder wird, z.B. durch Grubenbaue und andere unterirdische Hohlräume, Schichten geringer Tragfähigkeit besitzt, wie bindige Lockergesteine weicher Konsistenz, starken Lageveränderungen ausgesetzt ist oder wird, z.B. durch Grubenbaue und andere unterirdische Hohlräume, die Neigung der Auflagefläche von Halden mit Einfallen aus der Böschung oder die Neigung der Sohle von Restlöchern mit Lockergestein in Richtung des offenen Restloches 6 Grad übersteigt, Böschungen von Halden mit mehr als 15 m Höhe sich an Erhebungen über der Auflagefläche, wie Bauwerke, Dämme, anlehnen, die nicht als Widerlager geplant sind, Veränderungen des Grundwasserspiegels im Haldenmaterial oder im Lockergestein im Bereich der Restlochböschungen oder des freien Wasserspiegels im Restloch entstehen und wahrgenommen werden, an Haldenböschungen oder an Böschungen von Restlöchern im Lockergestein Wasser austritt, bei Halden Voraussetzungen für ein Setzungsfließen vorhanden sind, wie Bodenmaterial in lockerer Lagerung mit hohem Wassergehalt, Anzeichen für Rutschungen erkannt oder andere Umstände wahrgenommen werden, die die Standsicherheit der Böschung beeinträchtigen.
+22. "Rutschungsbegünstigende Verhältnisse" - Gefahrenmomente, die die Standsicherheit von Böschungen und Böschungssystemen negativ beeinflussen. Sie liegen vor, wenn z.B.
+
+a) sich Schwächezonen in der Halde bilden infolge Konzentration von Haldenmaterial geringer Scherfestigkeit oder Verringerung der Scherfestigkeit aufgrund späterer Veränderungen des Haldenmaterials,
+
+b) der Haldenuntergrund
+
+- Schichten geringer Tragfähigkeit besitzt, wie bindige Lockergesteine weicher Konsistenz,
+
+- starken Lageveränderungen ausgesetzt ist oder wird, z.B. durch Grubenbaue und andere unterirdische Hohlräume,
+
+c) die Neigung der Auflagefläche von Halden mit Einfallen aus der Böschung oder die Neigung der Sohle von Restlöchern mit Lockergestein in Richtung des offenen Restloches 6 Grad übersteigt,
+
+d) Böschungen von Halden mit mehr als 15 m Höhe sich an Erhebungen über der Auflagefläche, wie Bauwerke, Dämme, anlehnen, die nicht als Widerlager geplant sind,
+
+e) Veränderungen des Grundwasserspiegels im Haldenmaterial oder im Lockergestein im Bereich der Restlochböschungen oder des freien Wasserspiegels im Restloch entstehen und wahrgenommen werden,
+
+f) an Haldenböschungen oder an Böschungen von Restlöchern im Lockergestein Wasser austritt,
+
+g) bei Halden Voraussetzungen für ein Setzungsfließen vorhanden sind, wie Bodenmaterial in lockerer Lagerung mit hohem Wassergehalt,
+
+h) Anzeichen für Rutschungen erkannt oder andere Umstände wahrgenommen werden, die die Standsicherheit der Böschung beeinträchtigen.
 
 23. "Schwächeflächen" - Schichten, Gänge und Klüfte mit geringerer Scherfestigkeit als das umgebende Festgestein. Sie beeinträchtigen insbesondere die Standsicherheit bei Einfallen aus der Böschung.
 
@@ -529,20 +629,96 @@ Im Sinne dieser Anordnung gelten folgende Begriffsbestimmungen:
 
 30. "Zu schützende Objekte" - Bauwerke, Anlagen und Einrichtungen, wie Straßen, Bahnlinien, Vorfluter und andere Gewässer, Wohn- und öffentliche Gebäude, Fabrikanlagen, Werkstätten, Versorgungsleitungen.
 
-### Anlage 2 — zu § 12 Abs. 3 vorstehender Anordnung
+### Anlage 2 — zu § 12 Abs. 3 vorstehender Anordnung Richtwerte für den Sicherheitsabstand (S)
 
-a) Von der Haldenunterkante ergibt sich der Sicherheitsabstand in Abhängigkeit von der örtlichen Haldenhöhe (hö) und der Generalneigung (im Verhältnis von 1:n ausgedrückt) bzw. von der Höhe und Neigung einer Einzelböschung bei einem Einfallen der Auflagefläche bis 6 Grad in die Böschung oder aus der Böschung aus der Formel bis zu einem Verhältnis 1:n von 1:3S = hö x (2,1 - 0,7 n) in Meter, S = hö x (2,1 - 0,7 n) in Meter, S = hö x (2,1 - 0,7 n) in Meter, S = hö x (2,1 - 0,7 n) in Meter, mindestens jedoch 3 m. Bei einem Ansteigen der Haldenauflagefläche vor der Böschung sind die aus der Formel ermittelten Sicherheitsabstände wie folgt zu verringern:
+a) Von der Haldenunterkante ergibt sich der Sicherheitsabstand in Abhängigkeit von der örtlichen Haldenhöhe (hö) und der Generalneigung (im Verhältnis von 1:n ausgedrückt) bzw. von der Höhe und Neigung einer Einzelböschung bei einem Einfallen der Auflagefläche bis 6 Grad in die Böschung oder aus der Böschung aus der Formel bis zu einem Verhältnis 1:n von 1:3
 
-### Anlage 3 — zu § 16 Abs. 1 Buchst. c vorstehender Anordnung
+S = hö x (2,1 - 0,7 n) in Meter,
 
-1. In der rechten unteren Blattecke der zeichnerischen Unterlagen sind anzugeben:a)Bezeichnung der Halde oder des Restloches (gegebenenfalls Nummer nach Systematik der örtlichen Organe), b)Betrieb, c)Standort und d)Anfertigungsdatum der zeichnerischen Unterlagen. Bezeichnung der Halde oder des Restloches (gegebenenfalls Nummer nach Systematik der örtlichen Organe), Betrieb, Standort und Anfertigungsdatum der zeichnerischen Unterlagen.
+mindestens jedoch 3 m.
+
+Bei einem Ansteigen der Haldenauflagefläche vor der Böschung sind die aus der Formel ermittelten Sicherheitsabstände wie folgt zu verringern:
+
+über 6 Grad bis 12 Grad um 10%
+
+über 12 Grad bis 20 Grad um 25%
+
+Ergibt sich bei einem flachen Böschungssystem für die unterste Böschung ein größerer Wert als für das gesamte Böschungssystem, so ist dieser zu verwenden.
+
+b) Von der Haldenoberkante beträgt der Sicherheitsabstand den 2fachen Wert, wie er sich aus der Formel unter Buchst. a ergibt, wobei anstelle der untersten Böschung die oberste zu berücksichtigen ist.
+
+c) Von der Oberkante von Restlöchern im gewachsenen Lockergestein beträgt der Sicherheitsabstand den 1,5fachen Wert, wie er sich aus der Formel unter Buchst. a ergibt, wobei anstelle von hö die örtliche Restlochtiefe einzusetzen und anstelle der untersten Böschung die oberste zu berücksichtigen ist.
+
+d) Von der Oberkante von Restlöchern im Festgestein beträgt der Sicherheitsabstand 1/3 der örtlichen Restlochtiefe, mindestens jedoch 3 m.
+
+### Anlage 3 — zu § 16 Abs. 1 Buchst. c vorstehender Anordnung Grundsätze für zeichnerische Unterlagen
+
+1. In der rechten unteren Blattecke der zeichnerischen Unterlagen sind anzugeben:
+
+a) Bezeichnung der Halde oder des Restloches (gegebenenfalls Nummer nach Systematik der örtlichen Organe),
+
+b) Betrieb,
+
+c) Standort und
+
+d) Anfertigungsdatum der zeichnerischen Unterlagen.
 
 2. Als Maßstab der zeichnerischen Unterlagen wird in Abhängigkeit von der Größe der Halde oder des Restloches empfohlen:
 
-### Anlage 4 — zu § 14 Abs. 3 vorstehender Anordnung
+| a) | bis 5 ha | 1: 500 |
+| --- | --- | --- |
+| b) | über 5 bis 30 ha | 1:1.000 |
+| c) | über 30 ha | 1:2.000. |
 
-### Anhang EV — Auszug aus EinigVtr Anlage II Kapitel V Sachgebiet D Abschnitt III
+3. Für die zeichnerischen Unterlagen können aktuelle geodätische oder kartographische Erzeugnisse verwendet werden. Der lage- und höhenmäßige Bezug zum angrenzenden Territorium ist darzustellen.
 
-1. a)Vorschriften der Deutschen Demokratischen Republik, die ganz oder teilweise auf Grund des Berggesetzes der Deutschen Demokratischen Republik vom 12. Mai 1969 (GBl. I Nr. 5 S. 29) oder der zu dessen Durchführung ergangenen Vorschriften erlassen worden sind und Regelungen enthalten, die nach § 64 Abs. 3, §§ 65 bis 68, 125 Abs. 4, § 129 Abs. 2 und § 131 Abs. 2 des Bundesberggesetzes vom 13. August 1980 (BGBl. I S. 1310), zuletzt geändert durch Gesetz vom 12. Februar 1990 (BGBl. I S. 215), erlassen werden können, gelten als Verordnungen im Sinne des § 176 Abs. 3 des Bundesberggesetzesmit folgenden Maßgaben:aa)In § 176 Abs. 3 Satz 2 des Bundesberggesetzes tritt neben § 68 Abs. 1 der § 64 Abs. 3, bb)in § 176 Abs. 3 Satz 3 des Bundesberggesetzes treten neben § 68 Abs. 2 die § 125 Abs. 4, § 129 Abs. 2 und § 131 Abs. 2. b)Die Vorschriften des Berggesetzes der Deutschen Demokratischen Republik und die auf Grund dessen erlassenen Vorschriften zur Gewährleistung der öffentlichen Sicherheit in stillgelegten Anlagen von bergbaulichen Gewinnungsbetrieben, für die ein Rechtsnachfolger nicht vorhanden oder nicht mehr feststellbar ist, oder die bis zum Tag des Wirksamwerdens des Beitritts endgültig eingestellt waren, gelten bis zum Erlaß entsprechender ordnungsbehördlicher Vorschriften der in Artikel 1 Abs. 1 des Vertrages genannten Länder und des Teiles des Landes Berlin, in dem das Grundgesetz bisher nicht galt, mit der Maßgabe weiter, daß an die Stelle der Räte der Bezirke die Landesregierungen treten. Vorschriften der Deutschen Demokratischen Republik, die ganz oder teilweise auf Grund des Berggesetzes der Deutschen Demokratischen Republik vom 12. Mai 1969 (GBl. I Nr. 5 S. 29) oder der zu dessen Durchführung ergangenen Vorschriften erlassen worden sind und Regelungen enthalten, die nach § 64 Abs. 3, §§ 65 bis 68, 125 Abs. 4, § 129 Abs. 2 und § 131 Abs. 2 des Bundesberggesetzes vom 13. August 1980 (BGBl. I S. 1310), zuletzt geändert durch Gesetz vom 12. Februar 1990 (BGBl. I S. 215), erlassen werden können, gelten als Verordnungen im Sinne des § 176 Abs. 3 des Bundesberggesetzes mit folgenden Maßgaben:aa)In § 176 Abs. 3 Satz 2 des Bundesberggesetzes tritt neben § 68 Abs. 1 der § 64 Abs. 3, bb)in § 176 Abs. 3 Satz 3 des Bundesberggesetzes treten neben § 68 Abs. 2 die § 125 Abs. 4, § 129 Abs. 2 und § 131 Abs. 2. In § 176 Abs. 3 Satz 2 des Bundesberggesetzes tritt neben § 68 Abs. 1 der § 64 Abs. 3, in § 176 Abs. 3 Satz 3 des Bundesberggesetzes treten neben § 68 Abs. 2 die § 125 Abs. 4, § 129 Abs. 2 und § 131 Abs. 2. Die Vorschriften des Berggesetzes der Deutschen Demokratischen Republik und die auf Grund dessen erlassenen Vorschriften zur Gewährleistung der öffentlichen Sicherheit in stillgelegten Anlagen von bergbaulichen Gewinnungsbetrieben, für die ein Rechtsnachfolger nicht vorhanden oder nicht mehr feststellbar ist, oder die bis zum Tag des Wirksamwerdens des Beitritts endgültig eingestellt waren, gelten bis zum Erlaß entsprechender ordnungsbehördlicher Vorschriften der in Artikel 1 Abs. 1 des Vertrages genannten Länder und des Teiles des Landes Berlin, in dem das Grundgesetz bisher nicht galt, mit der Maßgabe weiter, daß an die Stelle der Räte der Bezirke die Landesregierungen treten.
+4. Auf zeichnerischen Unterlagen, die nur aus einem Blatt bestehen, ist erforderlichenfalls eine kleinmaßstäbliche Skizze oder ein Auszug aus einer topographischen Karte anzubringen, wenn die großmaßstäbliche Darstellung den Bezug zum angrenzenden Territorium nicht eindeutig erkennen läßt. Bei zeichnerischen Unterlagen, die aus mehreren Blättern bestehen, ist eine Übersichtszeichnung anzufertigen, auf der die Lage der Objekte und Anlagen und die Anordnung der Einzelblätter ersichtlich sind.
+
+5. Der Betriebsleiter hat die zeichnerischen Unterlagen sowie Vervielfältigungen und Auszüge zu unterschreiben. Er hat mit der Unterschrift die Vollständigkeit der Darstellung sowie die Nachtragung zu bestätigen. Seine Unterschrift ist keine Beurkundung der Darstellung im Sinne der markscheiderischen Beurkundung.
+
+6. Für die Genauigkeit der Darstellung und Höhenangaben der zeichnerischen Unterlagen gelten folgende Richtwerte:
+
+| a) | Lagegenauigkeit | +- 2 m |
+| --- | --- | --- |
+| b) | Höhengenauigkeit | +- 0,5 m. |
+
+7. In einem Bereich gemäß § 16 Abs. 3 sind neben den ober- und unterirdisch zu schützenden Objekten einzutragen:
+
+a) Böschungen mit Ober- und Unterkanten,
+
+b) Gefahrenbereiche,
+
+c) Vermessungsfestpunkte,
+
+d) ständige Wasseransammlungen,
+
+e) Nutzungsarten für Bereiche.
+
+8. Auf jedem Blatt der zeichnerischen Unterlagen ist die Nordrichtung einzutragen.
+
+### Anlage 4 — zu § 14 Abs. 3 vorstehender Anordnung Verbotsschild des Betretens der Gefahrenbereiche an oder auf Halden sowie an oder in Restlöchern
+
+(Fundstelle: GBl. DDR I 1982, 363)
+
+|  | BETRETEN VERBOTEN! LEBENSGEFAHR ZUWIDERHANDLUNGEN WERDEN BESTRAFT |  |
+| --- | --- | --- |
+|  | Das Schild muß das Format A 2 haben. Die Grundfarbe des Schildes ist weiß. Die Worte 'BETRETEN VERBOTEN!' und 'ZUWIDERHANDLUNGEN WERDEN BESTRAFT' sind in schwarzer, das Wort 'LEBENSGEFAHR' ist in roter Farbe zu gestalten. |  |
+|  | ______________ |  |
+
+Das Verbotsschild wird von DEWAG Signograph Leipzig gefertigt und ist in den DEWAG-Industrieläden erhältlich.
+
+### Anhang EV — Auszug aus EinigVtr Anlage II Kapitel V Sachgebiet D Abschnitt III (BGBl. II 1990, 885, 1202)
+
+Abschnitt III Folgendes Recht der Deutschen Demokratischen Republik bleibt mit folgenden Maßgaben in Kraft:
+
+1. a) Vorschriften der Deutschen Demokratischen Republik, die ganz oder teilweise auf Grund des Berggesetzes der Deutschen Demokratischen Republik vom 12. Mai 1969 (GBl. I Nr. 5 S. 29) oder der zu dessen Durchführung ergangenen Vorschriften erlassen worden sind und Regelungen enthalten, die nach § 64 Abs. 3, §§ 65 bis 68, 125 Abs. 4, § 129 Abs. 2 und § 131 Abs. 2 des Bundesberggesetzes vom 13. August 1980 (BGBl. I S. 1310), zuletzt geändert durch Gesetz vom 12. Februar 1990 (BGBl. I S. 215), erlassen werden können, gelten als Verordnungen im Sinne des § 176 Abs. 3 des Bundesberggesetzes
+
+mit folgenden Maßgaben:
+
+aa) In § 176 Abs. 3 Satz 2 des Bundesberggesetzes tritt neben § 68 Abs. 1 der § 64 Abs. 3,
+
+bb) in § 176 Abs. 3 Satz 3 des Bundesberggesetzes treten neben § 68 Abs. 2 die § 125 Abs. 4, § 129 Abs. 2 und § 131 Abs. 2.
+
+b) Die Vorschriften des Berggesetzes der Deutschen Demokratischen Republik und die auf Grund dessen erlassenen Vorschriften zur Gewährleistung der öffentlichen Sicherheit in stillgelegten Anlagen von bergbaulichen Gewinnungsbetrieben, für die ein Rechtsnachfolger nicht vorhanden oder nicht mehr feststellbar ist, oder die bis zum Tag des Wirksamwerdens des Beitritts endgültig eingestellt waren, gelten bis zum Erlaß entsprechender ordnungsbehördlicher Vorschriften der in Artikel 1 Abs. 1 des Vertrages genannten Länder und des Teiles des Landes Berlin, in dem das Grundgesetz bisher nicht galt, mit der Maßgabe weiter, daß an die Stelle der Räte der Bezirke die Landesregierungen treten.
 
 2. bis 4. ...

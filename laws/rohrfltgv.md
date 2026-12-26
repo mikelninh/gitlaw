@@ -3,6 +3,7 @@
 **Abkürzung:** RohrFLtgV
 **Ausfertigungsdatum:** 2002-09-27
 **Stand:** Zuletzt geändert durch Art. 224 V v. 19.6.2020 I 1328
+**Status:** Seit 2026-11-25 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

@@ -1,5 +1,4 @@
-# Gesetz zu dem Basler Übereinkommen vom 22. März 1989 über die Kontrolle
-der grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer Entsorgung
+# Gesetz zu dem Basler Übereinkommen vom 22. März 1989 über die Kontrolle der grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer Entsorgung
 
 **Abkürzung:** BaslÜbkG
 **Ausfertigungsdatum:** 1994-09-30

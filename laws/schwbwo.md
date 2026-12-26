@@ -2,11 +2,59 @@
 
 **Abkürzung:** SchwbWO
 **Ausfertigungsdatum:** 1975-07-22
-**Stand:** Neugefasst durch Bek. v. 23.4.1990 I 811;
+**Stand:** Zuletzt geändert durch Art. 1 V v. 18.3.2022 I 477
+**Hinweis:** Neugefasst durch Bek. v. 23.4.1990 I 811;
 
 ---
 
 ### Inhaltsübersicht
+
+| Erster Teil |  |
+| --- | --- |
+|  | Wahl der Schwerbehindertenvertretung in Betrieben und Dienststellen |
+| Erster Abschnitt |  |
+|  | Vorbereitung der Wahl |
+| § 1 | Bestellung des Wahlvorstandes |
+| § 2 | Aufgaben des Wahlvorstandes |
+| § 3 | Liste der Wahlberechtigten |
+| § 4 | Einspruch gegen die Liste der Wahlberechtigten |
+| § 5 | Wahlausschreiben |
+| § 6 | Wahlvorschläge |
+| § 7 | Nachfrist für Wahlvorschläge |
+| § 8 | Bekanntmachung der Bewerber und Bewerberinnen |
+| Zweiter Abschnitt |  |
+|  | Durchführung der Wahl |
+| § 9 | Stimmabgabe |
+| § 10 | Wahlvorgang |
+| § 11 | Schriftliche Stimmabgabe |
+| § 12 | Behandlung der schriftlich abgegebenen Stimmen |
+| § 13 | Feststellung des Wahlergebnisses |
+| § 14 | Benachrichtigung der Gewählten und Annahme der Wahl |
+| § 15 | Bekanntmachung der Gewählten |
+| § 16 | Aufbewahrung der Wahlunterlagen |
+| § 17 | Nachwahl des stellvertretenden Mitglieds |
+| Dritter Abschnitt |  |
+|  | Vereinfachtes Wahlverfahren |
+| § 18 | Voraussetzungen |
+| § 19 | Vorbereitung der Wahl |
+| § 20 | Durchführung der Wahl |
+| § 21 | Nachwahl des stellvertretenden Mitglieds |
+| Zweiter Teil |  |
+|  | Wahl der Konzern-, Gesamt-, Bezirks- und Hauptschwerbehindertenvertretung in Betrieben und Dienststellen |
+| § 22 | Wahlverfahren |
+| Dritter Teil |  |
+|  | Wahl der Schwerbehindertenvertretung, Bezirks- und Hauptschwerbehindertenvertretung der schwerbehinderten Staatsanwälte und Staatsanwältinnen |
+| § 23 | Wahlverfahren |
+| Vierter Teil |  |
+|  | Wahl der Schwerbehindertenvertretung, Bezirks- und Hauptschwerbehindertenvertretung der Schwerbehinderten Richter und Richterinnen |
+| § 24 | Vorbereitung der Wahl der Schwerbehindertenvertretung der Richter und Richterinnen |
+| § 25 | Durchführung der Wahl |
+| § 26 | Nachwahl des stellvertretenden Mitglieds |
+| § 27 | Wahl der Bezirks- und Hauptschwerbehindertenvertretung der schwerbehinderten Richter und Richterinnen |
+| Fünfter Teil |  |
+|  | Schlußvorschriften |
+| § 28 | (weggefallen) |
+| § 29 | Inkrafttreten |
 
 ## Erster Abschnitt: Vorbereitung der Wahl
 
@@ -142,6 +190,8 @@ Der Wahlvorstand macht spätestens eine Woche vor Beginn der Stimmabgabe die Nam
 
 4. einen größeren Freiumschlag, der die Anschrift des Wahlvorstandes und als Absender Namen und Anschrift der wahlberechtigten Person sowie den Vermerk "Schriftliche Stimmabgabe" trägt.
 
+In der Erklärung nach Nummer 3 versichert der Wähler oder die Wählerin gegenüber dem Wahlvorstand, dass er oder sie den Stimmzettel persönlich gekennzeichnet hat oder unter den Voraussetzungen des § 10 Abs. 4 durch eine andere Person hat kennzeichnen lassen. Der Wahlvorstand soll zusätzlich zu den Unterlagen nach den Nummern 1 bis 4 ein Merkblatt über die schriftliche Stimmabgabe übersenden oder übergeben. Er vermerkt die Übergabe oder Übersendung der Unterlagen in der Liste der Wahlberechtigten.
+
 (2) Der Wahlvorstand kann die schriftliche Stimmabgabe beschließen. Für diesen Fall sind die in Absatz 1 bezeichneten Unterlagen den Wahlberechtigten unaufgefordert zu übersenden.
 
 (3) Die Stimmabgabe erfolgt in der Weise, dass der Wähler oder die Wählerin
@@ -151,6 +201,8 @@ Der Wahlvorstand macht spätestens eine Woche vor Beginn der Stimmabgabe die Nam
 2. die vorgedruckte Erklärung unter Angabe des Ortes und des Datums unterschreibt und
 
 3. den Wahlumschlag und die unterschriebene, vorgedruckte Erklärung in dem Freiumschlag verschließt und diesen so rechtzeitig an den Wahlvorstand absendet oder übergibt, daß er vor Abschluß der Wahl vorliegt.
+
+Der Wähler oder die Wählerin kann unter den Voraussetzungen des § 10 Abs. 4 die in den Nummern 1 bis 3 bezeichneten Tätigkeiten durch eine andere Person verrichten lassen.
 
 ### § 12 — Behandlung der schriftlich abgegebenen Stimmen
 
@@ -214,8 +266,7 @@ Besteht der Betrieb oder die Dienststelle nicht aus räumlich weiter auseinander
 
 Scheidet das einzige stellvertretende Mitglied aus oder ist ein stellvertretendes Mitglied noch nicht gewählt, lädt die Schwerbehindertenvertretung die Wahlberechtigten unverzüglich zur Wahlversammlung zur Wahl eines oder mehrerer stellvertretender Mitglieder ein. Im übrigen gelten die §§ 18 bis 20 entsprechend.
 
-## Zweiter Teil: Wahl der Konzern-, Gesamt-, Bezirks- und
-Hauptschwerbehindertenvertretung in Betrieben und Dienststellen
+## Zweiter Teil: Wahl der Konzern-, Gesamt-, Bezirks- und Hauptschwerbehindertenvertretung in Betrieben und Dienststellen
 
 ### § 22 — Wahlverfahren
 
@@ -225,17 +276,13 @@ Hauptschwerbehindertenvertretung in Betrieben und Dienststellen
 
 (3) Sofern rechtzeitig vor Ablauf der Amtszeit der Konzern-, Gesamt-, Bezirks- oder Hauptschwerbehindertenvertretung eine Versammlung nach § 180 Absatz 8 des Neunten Buches Sozialgesetzbuch stattfindet, kann die Wahl abweichend von Absatz 1 im Rahmen dieser Versammlung durchgeführt werden. § 20 findet entsprechende Anwendung.
 
-## Dritter Teil: Wahl der Schwerbehindertenvertretung,
-Bezirks- und Hauptschwerbehindertenvertretung der schwerbehinderten
-Staatsanwälte und Staatsanwältinnen
+## Dritter Teil: Wahl der Schwerbehindertenvertretung, Bezirks- und Hauptschwerbehindertenvertretung der schwerbehinderten Staatsanwälte und Staatsanwältinnen
 
 ### § 23 — Wahlverfahren
 
 Für die Wahl der Schwerbehindertenvertretung, der Bezirks- und Hauptschwerbehindertenvertretung der schwerbehinderten Staatsanwälte und Staatsanwältinnen in den Fällen des § 177 Absatz 1 Satz 3 des Neunten Buches Sozialgesetzbuch gelten die Vorschriften des Ersten und Zweiten Teils entsprechend.
 
-## Vierter Teil: Wahl der Schwerbehindertenvertretung,
-Bezirks- und Hauptschwerbehindertenvertretung der schwerbehinderten
-Richter und Richterinnen
+## Vierter Teil: Wahl der Schwerbehindertenvertretung, Bezirks- und Hauptschwerbehindertenvertretung der schwerbehinderten Richter und Richterinnen
 
 ### § 24 — Vorbereitung der Wahl der Schwerbehindertenvertretung der Richter und Richterinnen
 
@@ -261,8 +308,7 @@ Richter und Richterinnen
 
 Scheidet das einzige stellvertretende Mitglied vorzeitig aus dem Amt aus oder ist ein stellvertretendes Mitglied noch nicht gewählt, lädt die Schwerbehindertenvertretung der schwerbehinderten Richter und Richterinnen unverzüglich zur Wahlversammlung zur Wahl eines oder mehrerer stellvertretender Mitglieder für den Rest ihrer Amtszeit ein. Im übrigen gelten die §§ 24 und 25 entsprechend.
 
-### § 27 — Wahl der Bezirks- und Hauptschwerbehindertenvertretung der
-schwerbehinderten Richter und Richterinnen
+### § 27 — Wahl der Bezirks- und Hauptschwerbehindertenvertretung der schwerbehinderten Richter und Richterinnen
 
 Für die Wahl der Bezirks- und Hauptschwerbehindertenvertretung der schwerbehinderten Richter und Richterinnen gelten die §§ 24 bis 26 entsprechend.
 

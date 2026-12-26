@@ -1,5 +1,4 @@
-# Verordnung über die Gewährung von Beihilfen für die private Lagerhaltung
-bestimmter Milcherzeugnisse
+# Verordnung über die Gewährung von Beihilfen für die private Lagerhaltung bestimmter Milcherzeugnisse
 
 **Abkürzung:** PrLagerhBeihV
 **Ausfertigungsdatum:** 1979-02-20
@@ -43,7 +42,13 @@ Unbeschadet weitergehender Bestimmungen in den in § 1 genannten Rechtsakten ist
 
 3. jede Veränderung hinsichtlich der Voraussetzungen für die Gewährung der Beihilfe der Bundesanstalt unverzüglich mitzuteilen,
 
-4. der Bundesanstalt nach dem von dieser im Bundesanzeiger bekanntgemachten Muster den Zugang und Abgang oder den sonstigen Verbleib sowie den Bestanda)an Butter und Rahm bis zum fünften Tag eines jeden Monats für den vorangegangenen Monat, b)an lagerfähigen Käsesorten oder Magermilchpulver innerhalb der in den in § 1 genannten Rechtsakten vorgeschriebenen Frist an Butter und Rahm bis zum fünften Tag eines jeden Monats für den vorangegangenen Monat, an lagerfähigen Käsesorten oder Magermilchpulver innerhalb der in den in § 1 genannten Rechtsakten vorgeschriebenen Frist zu melden, soweit er Gegenstand eines Lagervertrages ist,
+4. der Bundesanstalt nach dem von dieser im Bundesanzeiger bekanntgemachten Muster den Zugang und Abgang oder den sonstigen Verbleib sowie den Bestand
+
+a) an Butter und Rahm bis zum fünften Tag eines jeden Monats für den vorangegangenen Monat,
+
+b) an lagerfähigen Käsesorten oder Magermilchpulver innerhalb der in den in § 1 genannten Rechtsakten vorgeschriebenen Frist
+
+zu melden, soweit er Gegenstand eines Lagervertrages ist,
 
 5. die in den Nummern 1 und 2 genannten Unterlagen und die sich darauf beziehenden geschäftlichen Belege sieben Jahre lang aufzubewahren, soweit nicht längere Aufbewahrungsfristen nach anderen Vorschriften bestehen,
 
@@ -62,3 +67,5 @@ Zum Zwecke der Überwachung hat der Einlagerer den Beauftragten der Bundesanstal
 Diese Verordnung tritt am 1. April 1979 in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Ernährung, Landwirtschaft und Forsten

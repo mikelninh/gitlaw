@@ -1,5 +1,4 @@
-# Gesetz zu dem Abkommen vom 26. Januar 1960 über die Internationale
-Entwicklungsorganisation
+# Gesetz zu dem Abkommen vom 26. Januar 1960 über die Internationale Entwicklungsorganisation
 
 **Abkürzung:** IEntwOrgAbkG
 **Ausfertigungsdatum:** 1960-08-18

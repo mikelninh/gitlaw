@@ -2,7 +2,8 @@
 
 **Abkürzung:** VerkSiG
 **Ausfertigungsdatum:** 1965-08-24
-**Stand:** Neugefasst durch Bek. v. 8.10.1968 I 1082;
+**Stand:** zuletzt geändert durch Art. 40 G v. 15.7.2024 I Nr. 236
+**Hinweis:** Neugefasst durch Bek. v. 8.10.1968 I 1082;
 
 ---
 
@@ -12,37 +13,37 @@
 
 (1) Um die für Zwecke der Verteidigung erforderlichen lebenswichtigen Verkehrsleistungen, insbesondere zur Versorgung der Zivilbevölkerung und der Streitkräfte, sicherzustellen, können durch Rechtsverordnung Vorschriften erlassen werden über
 
-1.
+1. die Benutzung und den Betrieb einschließlich der Ausrüstung von Verkehrsmitteln, -wegen, -anlagen und -einrichtungen,
 
-2.
+2. die Lenkung, Beschleunigung und Beschränkung der Beförderung von Personen und Gütern, des Umschlags und der An- und Abfuhr sowie über die Behandlung von Gütern im Verkehr,
 
-3.
+3. die Beschränkung der Veräußerung oder der sonstigen rechtsgeschäftlichen Überlassung von ihrer Zweckbestimmung zugeführten Verkehrsmitteln an Ausländer (§ 2 Absatz 5 des Außenwirtschaftsgesetzes).
 
 (2) Für die in Absatz 1 genannten Zwecke können durch Rechtsverordnung Vorschriften auch erlassen werden über
 
-1.
+1. den Bau, die Instandsetzung und die Unterhaltung von Verkehrswegen, -anlagen und -einrichtungen,
 
-2.
+2. die Zulassung, die personelle Besetzung und die Reihenfolge der Instandsetzungen von Verkehrsmitteln sowie über die technischen Anforderungen an Verkehrsmittel,
 
-3.
+3. die Begründung, Erweiterung oder Beschränkung von Betriebs- und Beförderungspflichten,
 
-4.
+4. das Verhalten bei der Benutzung von Verkehrsmitteln, -wegen, -anlagen und -einrichtungen sowie die Verpflichtung, bestimmte Verkehrswege, -anlagen und -einrichtungen zu benutzen.
 
 (3) Im Sinne dieses Gesetzes gelten als
 
-1.
+1. Verkehrsunternehmen auch Umschlags- und Speditionsunternehmen sowie Unternehmen der Lagerei, soweit sie dem Verkehr dienen,
 
-2.
+2. Verkehrsleistungen auch die mit ihnen verbundenen Nebenleistungen, insbesondere Umschlags- und Speditionsleistungen sowie Leistungen der Lagerei, soweit sie dem Verkehr dienen,
 
-3.
+3. Verkehrsanlagen und -einrichtungen auch Umschlags- und Speditionsanlagen und -einrichtungen sowie Anlagen und Einrichtungen von Unternehmen der Lagerei, soweit sie dem Verkehr dienen.
 
 ### § 2 — Voraussetzungen und Grenzen der Rechtsverordnungen
 
 (1) Rechtsverordnungen nach § 1 dürfen nur erlassen werden,
 
-1.
+1. um eine Gefährdung des lebenswichtigen Verkehrs zu beheben oder zu verhindern und
 
-2.
+2. wenn ihr Zweck durch andere Maßnahmen nicht, nicht rechtzeitig oder nur mit unverhältnismäßigen Mitteln erreicht werden kann.
 
 (2) Die Rechtsverordnungen sind auf das unerläßliche Maß zu beschränken. Sie sind inhaltlich so zu gestalten, daß in die wirtschaftliche Betätigungsfreiheit der Beteiligten so wenig wie möglich eingegriffen und die Leistungsfähigkeit der Gesamtwirtschaft möglichst wenig beeinträchtigt wird.
 
@@ -66,11 +67,13 @@ Durch Rechtsverordnung können zu den in § 1 genannten Zwecken Meldepflichten �
 
 (1) Rechtsverordnungen nach den §§ 1, 3 und 4 erläßt die Bundesregierung. Die Bundesregierung kann diese Befugnis durch Rechtsverordnung ohne Zustimmung des Bundesrates auf das Bundesministerium für Verkehr und digitale Infrastruktur übertragen.
 
-(2) Rechtsverordnungen nach den §§ 1, 3 und 4 erläßt das Bundesministerium für Verkehr und digitale Infrastruktur wenn die Voraussetzung des § 2 Abs. 3 vorliegt. Es kann diese Befugnis durch Rechtsverordnung ohne Zustimmung des Bundesrates auf übertragen.
+(2) Rechtsverordnungen nach den §§ 1, 3 und 4 erläßt das Bundesministerium für Verkehr und digitale Infrastruktur wenn die Voraussetzung des § 2 Abs. 3 vorliegt. Es kann diese Befugnis durch Rechtsverordnung ohne Zustimmung des Bundesrates auf
 
-1.
+1. die ihm nachgeordneten Bundesober- oder -mittelbehörden,
 
-2.
+2. die Landesregierungen, auch mit der Ermächtigung zur Weiterübertragung der Befugnis,
+
+übertragen.
 
 ### § 6 — Zustimmungsbedürftigkeit der Rechtsverordnungen
 
@@ -102,19 +105,21 @@ Die Rechtsverordnungen der Bundesregierung oder des Bundesministeriums für Verk
 
 (1) Öffentliche Eisenbahnen sind gegenüber den Behörden und Dienststellen, die zur Erfüllung ihrer Aufgaben auf Verkehrsleistungen angewiesen sind, verpflichtet, mit ihren Verkehrsmitteln (Schienen-, Kraft- und Wasserfahrzeugen) Verkehrsleistungen zu erbringen.
 
-(2) Die öffentlichen Eisenbahnen können zu sonstigen Leistungen verpflichtet werden. Sie können insbesondere verpflichtet werden, Die Verpflichtung nimmt das Bundesministerium für Verkehr und digitale Infrastruktur vor, soweit es sich nicht um Kraftfahrzeugverkehr handelt. Die Verpflichtung für den Kraftfahrzeugverkehr nehmen die Länder vor.
+(2) Die öffentlichen Eisenbahnen können zu sonstigen Leistungen verpflichtet werden. Sie können insbesondere verpflichtet werden,
 
-1.
+1. ihre Schienenstrecken und sonstigen Verkehrsanlagen sowie ihre Betriebs- und Instandsetzungsanlagen anderen Eisenbahnen des öffentlichen Verkehrs zum vorübergehenden Gebrauch oder Mitgebrauch oder zu einer anderen zeitlich beschränkten Nutzung zu überlassen,
 
-2.
+2. ihre Verkehrs-, Betriebs- und Instandsetzungsmittel anderen Eisenbahnen des öffentlichen Verkehrs zum vorübergehenden Gebrauch oder Mitgebrauch oder zu einer anderen zeitlich beschränkten Nutzung oder zu Eigentum zu überlassen, zu Eigentum jedoch nur, sofern der Verbrauch, ein langandauernder Gebrauch oder die Durchführung wesentlicher Veränderungen der Sache oder die Vornahme erheblicher Aufwendungen für sie wahrscheinlich ist,
 
-3.
+3. die ihrem Betrieb dienenden Verkehrsmittel, -anlagen und -einrichtungen zu erhalten, zu ändern, wiederherzustellen oder neue Verkehrsmittel, -anlagen und -einrichtungen zu bauen,
 
-4.
+4. Änderungen vorhandener Verkehrsmittel, -anlagen und -einrichtungen zu unterlassen,
 
-5.
+5. bei der Herstellung oder Änderung von Verkehrsmitteln, -anlagen und -einrichtungen besondere Auflagen über technische Anforderungen zu erfüllen,
 
-6.
+6. Leistungen nach den Nummern 1 bis 5 und nach Absatz 1 vorzubereiten.
+
+Die Verpflichtung nimmt das Bundesministerium für Verkehr und digitale Infrastruktur vor, soweit es sich nicht um Kraftfahrzeugverkehr handelt. Die Verpflichtung für den Kraftfahrzeugverkehr nehmen die Länder vor.
 
 (3)
 
@@ -134,21 +139,23 @@ Die Rechtsverordnungen der Bundesregierung oder des Bundesministeriums für Verk
 
 (1) Eisenbahnen des Bundes und die DFS Deutsche Flugsicherung GmbH können vom Bundesministerium für Verkehr und digitale Infrastruktur verpflichtet werden, Maßnahmen zu treffen, die dem Zivilschutz nach § 1 des Zivilschutz- und Katastrophenhilfegesetzes dienen. Dazu gehören insbesondere:
 
-1.
+1. bauliche Maßnahmen, die Arbeitsplätze des erforderlichen betriebswichtigen Personals und Anlagen oder Einrichtungen insoweit sichern, als es nach der Zivilverteidigungsplanung zur Weiterarbeit auch während unmittelbarer Kampfhandlungen unerläßlich ist,
 
-2.
+2. besondere Maßnahmen des Brandschutzes und des ABC-Schutzes.
 
 (2) Das Bundesministerium für Verkehr und digitale Infrastruktur legt für den Bereich der Bundesfernstraßen besondere Maßnahmen nach Absatz 1 Satz 2 fest.
 
 ### § 10b — Vorhaltung der Eisenbahninfrastruktur
 
-(1) Eisenbahnen des Bundes sind verpflichtet, dem Bundesminister für Verkehr und digitale Infrastruktur jede beabsichtigte mitzuteilen.
+(1) Eisenbahnen des Bundes sind verpflichtet, dem Bundesminister für Verkehr und digitale Infrastruktur jede beabsichtigte
 
-1.
+1. Einstellung des Gesamtbetriebes auf einer Strecke,
 
-2.
+2. Übertragung des Gesamtbetriebes auf einer Strecke an eine nichtbundeseigene Eisenbahn,
 
-3.
+3. Aufgabe einer Strecke mit dem Ziel der Veräußerung der entsprechenden Grundstücke
+
+mitzuteilen.
 
 (2) Sollen zur Erfüllung von Aufgaben der Verteidigung einschließlich des Schutzes der Zivilbevölkerung eine Strecke betriebsbereit gehalten, der Gesamtbetrieb auf dieser Strecke nicht an eine nichtbundeseigene Eisenbahn übertragen oder die entsprechenden Grundstücke nicht veräußert werden, kann das Bundesministerium für Verkehr und digitale Infrastruktur dies gegenüber der Eisenbahn anordnen. Geschieht dies nicht innerhalb von 3 Monaten nach Eingang der Mitteilung gemäß Absatz 1, so kann die Eisenbahn die von ihr beabsichtigte Maßnahme durchführen. Die bei Anordnung der weiteren Vorhaltung entstehenden Mehraufwendungen, Investitionsausgaben oder Mindererträge sind der Eisenbahn zu erstatten.
 
@@ -160,11 +167,11 @@ Die Rechtsverordnungen der Bundesregierung oder des Bundesministeriums für Verk
 
 (1) Die öffentlich-rechtlichen Träger von Bau- und Unterhaltungslasten an Straßen und schiffbaren Gewässern einschließlich Häfen können verpflichtet werden,
 
-1.
+1. ihre Verkehrswege, -anlagen und -einrichtungen zu ändern, zu verstärken, zu erweitern, wiederherzustellen, zu erhalten oder neue Verkehrswege, -anlagen und -einrichtungen zu bauen,
 
-2.
+2. Änderungen vorhandener Verkehrswege, -anlagen und -einrichtungen zu unterlassen,
 
-3.
+3. bei der Herstellung oder Änderung von Verkehrswegen, -anlagen und -einrichtungen besondere Auflagen über technische Anforderungen zu erfüllen.
 
 (2) Maßnahmen der Behörden der Bundeswehrverwaltung nach dem Bundesleistungsgesetz bleiben unberührt. § 3 Abs. 2 des Bundesleistungsgesetzes ist insoweit nicht anzuwenden. Das Benehmen nach § 5 Abs. 3 und das Einvernehmen nach § 36 Abs. 3 Satz 3 des Bundesleistungsgesetzes haben die Behörden der Bundeswehrverwaltung mit den zur Ausführung des Absatzes 1 zuständigen Behörden herzustellen.
 
@@ -176,9 +183,9 @@ Verkehrsunternehmen, die einer gesetzlichen Betriebs- und Beförderungspflicht u
 
 (1) Die Eigentümer, Besitzer und Führer von See- und Binnenschiffen, Luftfahrzeugen, Straßenfahrzeugen und Schienenfahrzeugen sowie die Eigentümer und Besitzer von Verkehrsanlagen und -einrichtungen können verpflichtet werden,
 
-1.
+1. verschlossene Schriftstücke, die Zwecken dieses Gesetzes dienen, anzunehmen, ungeöffnet zu verwahren und erst beim Vorliegen der festgesetzten Voraussetzungen von ihrem Inhalt Kenntnis zu nehmen,
 
-2.
+2. Fernmeldemittel sowie Gegenstände, die der Sicherung der Nachrichtenübermittlung dienen, anzunehmen, zu verwahren und erst beim Vorliegen der festgesetzten Voraussetzungen zu verwenden.
 
 (2) Die Verpflichtung kann mit Auflagen über die Art der Verwahrung und über die Verwendung verbunden werden.
 
@@ -222,29 +229,29 @@ Der Bund, die Länder, die Gemeinden und Gemeindeverbände haben die personellen
 
 Für Zustellungen durch die Verwaltungsbehörden gelten die Vorschriften des Verwaltungszustellungsgesetzes mit folgender Maßgabe:
 
-1.
+1. In dringenden Fällen kann, soweit eine Zustellung gemäß den §§ 3 bis 5 des Verwaltungszustellungsgesetzes nicht möglich ist, die Zustellung auch durch schriftliche oder fernschriftliche, mündliche oder fernmündliche Mitteilung oder - auch wenn die Voraussetzungen für eine öffentliche Zustellung nach § 10 des Verwaltungszustellungsgesetzes nicht vorliegen - durch öffentliche Bekanntmachung in der Presse, im Rundfunk oder in einer sonstigen ortsüblichen und geeigneten Weise vorgenommen werden. In diesen Fällen gilt die Zustellung mit dem auf die Bekanntgabe folgenden Tag als bewirkt.
 
-2.
+2. Zustellungen an Führer von Seeschiffen, Binnenschiffen und Luftfahrzeugen können auch durch Funkspruch vorgenommen werden. Eine Ausfertigung der Verfügung ist gleichzeitig dem Eigentümer oder Besitzer zu übermitteln.
 
 ### § 19 — Ausführung des Gesetzes für Verteidigungszwecke
 
 (1) Die Ausführung dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Rechtsverordnungen obliegt für die in § 1 genannten Zwecke
 
-1.
+1. dem Bund hinsichtlich
 
-a)
+a) der Eisenbahnen im Sinne des Allgemeinen Eisenbahngesetzes, soweit es sich nicht um deren Kraftfahrzeugverkehr handelt,
 
-b)
+b) der Seeschiffahrt,
 
-c)
+c) der Binnenschiffahrt auf den Bundeswasserstraßen und den mit ihnen in Verbindung stehenden schiffbaren Gewässern, ausgenommen die Häfen,
 
-d)
+d) des Verkehrs mit Luftfahrzeugen,
 
-e)
+e) der Bundeswasserstraßen,
 
-f)
+f) Aufgaben auf dem Gebiet des Straßenverkehrs, soweit sie über den Bereich eines Landes hinausgehen,
 
-2.
+2. im übrigen den Ländern, einschließlich der Gemeinden und Gemeindeverbände, im Auftrag des Bundes.
 
 (2) Die Landesregierungen können bestimmen, daß die nach diesem Gesetz oder auf Grund dieses Gesetzes kreisangehörigen Gemeinden zugewiesenen Aufgaben von kommunalen Zusammenschlüssen oder Gemeindeverbänden wahrgenommen werden.
 
@@ -270,9 +277,9 @@ Die Ausführung dieses Gesetzes für die in § 9 Abs. 2 genannten Zwecke obliegt
 
 (1) In Rechtsverordnungen nach den §§ 1, 3 und 4 kann bestimmt werden, daß
 
-1.
+1. Verbände und Zusammenschlüsse oder Körperschaften und Anstalten des öffentlichen Rechts, die Aufgaben des Verkehrs wahrnehmen, bei der Ausführung der Rechtsverordnungen beratend mitwirken, soweit Interessen der Verkehrswirtschaft betroffen sind,
 
-2.
+2. die Ausführung der Rechtsverordnungen ganz oder teilweise auf Körperschaften und Anstalten des öffentlichen Rechts, die Aufgaben des Verkehrs wahrnehmen, übertragen wird. Die Körperschaften und Anstalten des öffentlichen Rechts unterstehen insoweit den Weisungen der in der Rechtsverordnung bestimmten Behörde.
 
 (2) Die zuständige Behörde kann sich bei der Durchführung von einzelnen Aufgaben, die sie für Zwecke der §§ 1, 3 und 4 auf Grund dieses Gesetzes oder auf Grund dieses Gesetzes erlassener Rechtsverordnungen zu erfüllen hat, der in Absatz 1 genannten Stellen mit deren Zustimmung bedienen. Diese Stellen unterstehen insoweit den Weisungen der zuständigen Behörde, die Verbände und Zusammenschlüsse insoweit auch deren Aufsicht.
 
@@ -320,9 +327,9 @@ In einem verwaltungsgerichtlichen Verfahren über Maßnahmen nach diesem Gesetz 
 
 Eine Zuwiderhandlung im Sinne des Wirtschaftsstrafgesetzes 1954 begeht, wer vorsätzlich oder fahrlässig
 
-1.
+1. gegen eine Vorschrift einer auf Grund der §§ 1, 3 oder 4 erlassenen Rechtsverordnung oder gegen eine auf Grund einer solchen Rechtsverordnung ergangene vollziehbare Verfügung verstößt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Vorschrift verweist, oder
 
-2.
+2. eine Leistung nach § 12 nicht, nicht rechtzeitig, nicht ordnungsgemäß oder nicht vollständig erbringt oder einer ihm auf Grund des § 12 auferlegten Verpflichtung zur Unterlassung zuwiderhandelt oder eine Auflage nicht erfüllt.
 
 ### § 27
 
@@ -332,13 +339,13 @@ Eine Zuwiderhandlung im Sinne des Wirtschaftsstrafgesetzes 1954 begeht, wer vors
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1.
+1. eine Verpflichtung nach § 13 über die Annahme, die Verwahrung, die Kenntnisnahme, die Verwendung oder eine mit der Verpflichtung verbundene Auflage nicht erfüllt,
 
-2.
+2. entgegen einer Verpflichtung nach § 14 Abs. 1 ein Verkehrsmittel nicht an den ihm bezeichneten Ort bringt oder dabei einen anderen als den bestimmten Weg benutzt oder gegen die Verpflichtung, zusätzliche Betriebsstoffe oder Ersatzteile mitzuführen oder das Verkehrsmittel an dem bezeichneten Ort zu belassen oder innerhalb eines bestimmten Gebiets zu verwenden, verstößt,
 
-3.
+3. entgegen einer Verpflichtung nach § 14 Abs. 2 Verkehrseinrichtungen nicht an den bezeichneten Ort bringt oder gegen die Verpflichtung, zusätzliche Betriebsstoffe oder Ersatzteile mitzuführen oder die Verkehrseinrichtung an dem bezeichneten Ort zu belassen, verstößt oder
 
-4.
+4. entgegen § 15 eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt oder eine sonstige ihm nach § 15 obliegende oder auferlegte Verpflichtung verletzt.
 
 (2) Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu zehntausend Euro geahndet werden.
 
@@ -346,13 +353,17 @@ Eine Zuwiderhandlung im Sinne des Wirtschaftsstrafgesetzes 1954 begeht, wer vors
 
 Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungswidrigkeiten ist bei Zuwiderhandlungen gegen
 
-1.
+1. Verfügungen, die auf Grund dieses Gesetzes ergangen sind, die Behörde, die die Verfügung erlassen hat,
 
-2.
+2. eine nach den §§ 1, 3 oder 4 erlassene Rechtsverordnung oder gegen eine auf Grund einer solchen Rechtsverordnung ergangene Verfügung,
 
-a)
+a) soweit Bundesbehörden zur Durchführung zuständig sind,
 
-b)
+das Bundesministerium für Verkehr und digitale Infrastruktur oder die in der Rechtsverordnung bestimmte Behörde,
+
+b) soweit Landesbehörden zur Durchführung zuständig sind,
+
+die zuständige oberste Landesbehörde oder die in der Rechtsverordnung bestimmte Behörde.
 
 ## Sechster Abschnitt: Schlußvorschriften
 

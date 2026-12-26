@@ -1,6 +1,4 @@
-# Gesetz zu dem Übereinkommen Nr. 121 der Internationalen
-Arbeitsorganisation vom 8. Juli 1964 über Leistungen bei Arbeitsunfällen und
-Berufskrankheiten
+# Gesetz zu dem Übereinkommen Nr. 121 der Internationalen Arbeitsorganisation vom 8. Juli 1964 über Leistungen bei Arbeitsunfällen und Berufskrankheiten
 
 **Abkürzung:** IAOÜbk121G
 **Ausfertigungsdatum:** 1971-10-29

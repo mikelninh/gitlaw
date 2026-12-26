@@ -3,6 +3,7 @@
 **Abkürzung:** EnVKV
 **Ausfertigungsdatum:** 1997-10-30
 **Stand:** Zuletzt geändert durch Art. 1 V v. 19.2.2021 I 310
+**Status:** Seit 2026-11-01 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

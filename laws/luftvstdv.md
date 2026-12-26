@@ -3,6 +3,7 @@
 **Abkürzung:** LuftVStDV
 **Ausfertigungsdatum:** 2012-08-22
 **Stand:** Zuletzt geändert durch Art. 8 V v. 14.8.2020 I 1960
+**Hinweis:** Mittelbare Änderung durch Art. 154a Nr. 2 u. 3 Buchst. a G v. 20.11.2019 I 1626 ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten war
 
 ---
 
@@ -15,6 +16,8 @@ Es verordnen
 – das Bundesministerium der Finanzen im Benehmen mit dem Bundesministerium des Innern auf Grund des § 18 Absatz 3 Satz 1 Nummer 7 sowie
 
 – das Bundesministerium der Finanzen im Einvernehmen mit dem Bundesministerium für Verkehr, Bau und Stadtentwicklung auf Grund des § 18 Absatz 2 Nummer 1
+
+des Luftverkehrsteuergesetzes vom 9. Dezember 2010 (BGBl. I S. 1885):
 
 ### Inhaltsübersicht
 
@@ -38,7 +41,13 @@ Als Luftverkehrsunternehmen im Sinne des § 2 Nummer 2 des Gesetzes gilt auch, w
 
 Als Anzeichen für eine Gefährdung der Steuer nach § 9 des Gesetzes ist es insbesondere anzusehen, wenn eine oder mehrere der folgenden Voraussetzungen erfüllt sind:
 
-1. der Steuerschuldnera)verweigert unberechtigt Auskünfte über seine wirtschaftliche Lage einschließlich der Herkunft des Betriebskapitals,b)lehnt die Prüfung seiner wirtschaftlichen Lage ab oderc)legt die für die Prüfung erforderlichen Bilanzen, Inventare, Bücher und Aufzeichnungen nicht, nicht rechtzeitig oder nicht mit richtigem Inhalt vor; verweigert unberechtigt Auskünfte über seine wirtschaftliche Lage einschließlich der Herkunft des Betriebskapitals, lehnt die Prüfung seiner wirtschaftlichen Lage ab oder legt die für die Prüfung erforderlichen Bilanzen, Inventare, Bücher und Aufzeichnungen nicht, nicht rechtzeitig oder nicht mit richtigem Inhalt vor;
+1. der Steuerschuldner
+
+a) verweigert unberechtigt Auskünfte über seine wirtschaftliche Lage einschließlich der Herkunft des Betriebskapitals,
+
+b) lehnt die Prüfung seiner wirtschaftlichen Lage ab oder
+
+c) legt die für die Prüfung erforderlichen Bilanzen, Inventare, Bücher und Aufzeichnungen nicht, nicht rechtzeitig oder nicht mit richtigem Inhalt vor;
 
 2. weitere Angaben, die zur Sicherung des Steueraufkommens erforderlich sind, werden nach § 7 Absatz 3 des Gesetzes durch ein Luftverkehrsunternehmen oder nach § 8 Absatz 3 Satz 3 des Gesetzes durch einen Antragsteller unberechtigt nicht, nicht rechtzeitig oder nicht mit richtigem Inhalt gemacht;
 
@@ -50,7 +59,13 @@ Als Anzeichen für eine Gefährdung der Steuer nach § 9 des Gesetzes ist es ins
 
 6. der Steuerschuldner lässt die Luftverkehrsteuer mehrmals durch einen Dritten entrichten, ohne dass er nachweisen kann, dass aus einem wirtschaftlich begründeten gegenseitigen Vertrag Ansprüche auf die Zahlung durch den Dritten bestehen;
 
-7. der Steuerschuldner oder, soweit es sich um ein Unternehmen handelt, Personen, die in nicht unerheblichem Maße am Kapital des Unternehmens oder in nicht unerheblichem Maße an der Erfüllung der Pflichten des Unternehmens nach dem Luftverkehrsteuergesetz beteiligt sind,a)wurden rechtskräftig wegen vorsätzlicher oder leichtfertiger Verkürzung von Luftverkehrsteuer oder wegen Teilnahme an einer solchen Tat verurteilt,b)sind nach den im Einzelfall vorliegenden zureichenden tatsächlichen Anhaltspunkten Täter oder Teilnehmer einer Steuerstraftat oderc)sind oder waren in einen Fall von Zahlungsunfähigkeit verwickelt, auf Grund derer die Luftverkehrsteuer nicht in voller Höhe vereinnahmt werden konnte; wurden rechtskräftig wegen vorsätzlicher oder leichtfertiger Verkürzung von Luftverkehrsteuer oder wegen Teilnahme an einer solchen Tat verurteilt, sind nach den im Einzelfall vorliegenden zureichenden tatsächlichen Anhaltspunkten Täter oder Teilnehmer einer Steuerstraftat oder sind oder waren in einen Fall von Zahlungsunfähigkeit verwickelt, auf Grund derer die Luftverkehrsteuer nicht in voller Höhe vereinnahmt werden konnte;
+7. der Steuerschuldner oder, soweit es sich um ein Unternehmen handelt, Personen, die in nicht unerheblichem Maße am Kapital des Unternehmens oder in nicht unerheblichem Maße an der Erfüllung der Pflichten des Unternehmens nach dem Luftverkehrsteuergesetz beteiligt sind,
+
+a) wurden rechtskräftig wegen vorsätzlicher oder leichtfertiger Verkürzung von Luftverkehrsteuer oder wegen Teilnahme an einer solchen Tat verurteilt,
+
+b) sind nach den im Einzelfall vorliegenden zureichenden tatsächlichen Anhaltspunkten Täter oder Teilnehmer einer Steuerstraftat oder
+
+c) sind oder waren in einen Fall von Zahlungsunfähigkeit verwickelt, auf Grund derer die Luftverkehrsteuer nicht in voller Höhe vereinnahmt werden konnte;
 
 8. der Steuerschuldner kommt den Aufzeichnungspflichten nach § 13 des Gesetzes nicht oder nur ungenügend nach und erschwert dadurch die Überprüfung oder Ermittlung der Luftverkehrsteuer nicht unerheblich;
 

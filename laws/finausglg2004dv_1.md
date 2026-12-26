@@ -1,5 +1,4 @@
-# Erste Verordnung zur Durchführung des Finanzausgleichsgesetzes im
-Ausgleichsjahr 2004
+# Erste Verordnung zur Durchführung des Finanzausgleichsgesetzes im Ausgleichsjahr 2004
 
 **Abkürzung:** FinAusglG2004DV 1
 **Ausfertigungsdatum:** 2004-03-18
@@ -10,8 +9,27 @@ Ausgleichsjahr 2004
 
 Auf Grund des § 14 Abs. 3 des Finanzausgleichsgesetzes vom 23. Juni 1993 (BGBl. I S. 944, 977) verordnet das Bundesministerium der Finanzen:
 
-### § 1 — Vollzug der Umsatzsteuerverteilung und des Finanzausgleichs im
-Ausgleichsjahr 2004
+### § 1 — Vollzug der Umsatzsteuerverteilung und des Finanzausgleichs im Ausgleichsjahr 2004
+
+(1) Zum vorläufigen Vollzug der Umsatzsteuerverteilung und des Finanzausgleichs unter den Ländern im Ausgleichsjahr 2004 wird der Zahlungsverkehr nach § 14 Abs. 1 des Gesetzes in der Weise durchgeführt, dass die Ablieferung des Bundesanteils von 49,47608609 vom Hundert an der durch Landesfinanzbehörden verwalteten Umsatzsteuer auf die folgenden Vomhundertsätze erhöht oder vermindert wird:
+
+| Baden-Württemberg | 71,8 v. H. |
+| --- | --- |
+| Bayern | 69,2 v. H. |
+| Berlin | - |
+| Brandenburg | - |
+| Bremen | - |
+| Hamburg | 92,6 v. H. |
+| Hessen | 84,1 v. H. |
+| Mecklenburg-Vorpommern | - |
+| Niedersachsen | - |
+| Nordrhein-Westfalen | 72,4 v. H. |
+| Rheinland-Pfalz | 42,4 v. H. |
+| Saarland | 52,9 v. H. |
+| Sachsen | - |
+| Sachsen-Anhalt | - |
+| Schleswig-Holstein | 54,5 v. H. |
+| Thüringen | -. |
 
 (2) Die zuständigen Landeskassen überweisen die vorläufigen Einnahmen des Bundes nach Absatz 1 telegrafisch an die zuständigen Bundeskassen einen Arbeitstag nach dem Zugang der Steuerzahlungen. Soweit aus zwingenden Gründen eine solche Ablieferung nach dem tatsächlichen Aufkommen nicht möglich ist, sind die Bundesanteile täglich nach Schätzwerten abzuliefern, wobei auch die in Verwahrung gebuchten Steuereinnahmen zu berücksichtigen sind; der Ausgleich mit dem tatsächlichen Aufkommen ist unverzüglich durchzuführen.
 

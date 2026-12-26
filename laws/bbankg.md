@@ -2,12 +2,12 @@
 
 **Abkürzung:** BBankG
 **Ausfertigungsdatum:** 1957-07-26
-**Stand:** Neugefasst durch Bek. v. 22.10.1992 I 1782;
+**Stand:** zuletzt geändert durch Art. 8 G v. 19.7.2024 I Nr. 247
+**Hinweis:** Neugefasst durch Bek. v. 22.10.1992 I 1782;
 
 ---
 
-## Erster Abschnitt: Rechtsform und
-Aufgabe
+## Erster Abschnitt: Rechtsform und Aufgabe
 
 ### § 1
 
@@ -121,6 +121,8 @@ Die Deutsche Bundesbank ist bei der Ausübung der Befugnisse, die ihr nach diese
 
 Die Deutsche Bundesbank ist berechtigt, zur Erfüllung ihrer Aufgabe Statistiken auf dem Gebiet des Bank- und Geldwesens bei allen Kreditinstituten, Kapitalverwaltungsgesellschaften und extern verwalteten Investmentgesellschaften anzuordnen und durchzuführen. §§ 9, 15 und 16 des Bundesstatistikgesetzes sind entsprechend anzuwenden. Die Deutsche Bundesbank kann die Ergebnisse der Statistiken für allgemeine Zwecke veröffentlichen. Die Veröffentlichungen dürfen keine Einzelangaben enthalten. Den nach § 13 Abs. 1 Auskunftsberechtigten dürfen Einzelangaben nur mitgeteilt werden, wenn und soweit es in der Anordnung über die Statistik vorgesehen ist.
 
+> (+++ § 18 Satz 5: Zur Geltung vgl. § 7 Abs. 3 Satz 3 Halbsatz 2 KredWG +++) (+++ § 18: Zur Anwendung vgl. § 51 Abs. 4 Satz 2 u. § 54 Abs. 4 Satz 2 KAGB +++)
+
 ## Fünfter Abschnitt: Geschäftskreis
 
 ### § 19 — Geschäfte mit Kreditinstituten und anderen Marktteilnehmern
@@ -178,8 +180,7 @@ Die Deutsche Bundesbank soll andere als die in den §§ 19, 20, 22 und 23 oder a
 
 ### (XXXX) §§ 25a bis 25d — (weggefallen)
 
-## Sechster Abschnitt: Jahresabschluss, Kostenrechnung,
-Gewinnverteilung
+## Sechster Abschnitt: Jahresabschluss, Kostenrechnung, Gewinnverteilung
 
 ### § 26 — Jahresabschluss, Kostenrechnung
 
@@ -231,13 +232,25 @@ Der Präsident der Deutschen Bundesbank kann für die Zwecke des § 11 Abs. 3 Ur
 
 (4) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates die Rechtsverhältnisse der Beamten, Angestellten und Arbeiter der Deutschen Bundesbank zu regeln, soweit die Bedürfnisse eines geordneten und leistungsfähigen Bankbetriebes es erfordern. In der Rechtsverordnung nach Satz 1 kann nur bestimmt werden,
 
-1. dass für die Beamten der Deutschen Bundesbank von folgenden Vorschriften des Bundesbeamtenrechts abgewichen wird: a)von den §§ 19, 22 Absatz 5, § 28 Abs. 1 und 2, § 33 Abs. 2, § 99 Abs. 1 Satz 2 Nr. 3 und § 100 Abs. 1 Nr. 2 des Bundesbeamtengesetzes und von § 11 Nr. 3 Buchstabe a des Beamtenversorgungsgesetzes;b)von den §§ 42 bis 49 des Bundesbesoldungsgesetzes in ihrer jeweils geltenden Fassung, soweit eine widerrufliche, nicht ruhegehaltfähige Bankzulage für eine Verwendung in der Zentrale bis zur Höhe von 9 vom Hundert des Grundgehalts und für eine Verwendung in den Hauptverwaltungen bis zur Höhe von 5 vom Hundert sowie in der Zentrale, den Hauptverwaltungen und Filialen eine Zuwendung für besondere Leistungen in Form einer Zulage oder einer Einmalzahlung gewährt werden;c)von den Vorschriften über die Gewährung von Unterhaltszuschüssen für Beamte im Vorbereitungsdienst; von den §§ 19, 22 Absatz 5, § 28 Abs. 1 und 2, § 33 Abs. 2, § 99 Abs. 1 Satz 2 Nr. 3 und § 100 Abs. 1 Nr. 2 des Bundesbeamtengesetzes und von § 11 Nr. 3 Buchstabe a des Beamtenversorgungsgesetzes; von den §§ 42 bis 49 des Bundesbesoldungsgesetzes in ihrer jeweils geltenden Fassung, soweit eine widerrufliche, nicht ruhegehaltfähige Bankzulage für eine Verwendung in der Zentrale bis zur Höhe von 9 vom Hundert des Grundgehalts und für eine Verwendung in den Hauptverwaltungen bis zur Höhe von 5 vom Hundert sowie in der Zentrale, den Hauptverwaltungen und Filialen eine Zuwendung für besondere Leistungen in Form einer Zulage oder einer Einmalzahlung gewährt werden; von den Vorschriften über die Gewährung von Unterhaltszuschüssen für Beamte im Vorbereitungsdienst;
+1. dass für die Beamten der Deutschen Bundesbank von folgenden Vorschriften des Bundesbeamtenrechts abgewichen wird:
+
+a) von den §§ 19, 22 Absatz 5, § 28 Abs. 1 und 2, § 33 Abs. 2, § 99 Abs. 1 Satz 2 Nr. 3 und § 100 Abs. 1 Nr. 2 des Bundesbeamtengesetzes und von § 11 Nr. 3 Buchstabe a des Beamtenversorgungsgesetzes;
+
+b) von den §§ 42 bis 49 des Bundesbesoldungsgesetzes in ihrer jeweils geltenden Fassung, soweit eine widerrufliche, nicht ruhegehaltfähige Bankzulage für eine Verwendung in der Zentrale bis zur Höhe von 9 vom Hundert des Grundgehalts und für eine Verwendung in den Hauptverwaltungen bis zur Höhe von 5 vom Hundert sowie in der Zentrale, den Hauptverwaltungen und Filialen eine Zuwendung für besondere Leistungen in Form einer Zulage oder einer Einmalzahlung gewährt werden;
+
+c) von den Vorschriften über die Gewährung von Unterhaltszuschüssen für Beamte im Vorbereitungsdienst;
 
 2. dass, soweit die Bankzulage nach Nummer 1 Buchstabe b durch das Haushaltsbegleitgesetz 2006 mit Wirkung vom 1. August 2006 weggefallen oder gekürzt wurde, eine Ausgleichszulage gewährt wird in Höhe des Unterschiedsbetrages zwischen der bisherigen und der neuen Zulage, bei Wegfall der Zulage in Höhe der bisherigen Zulage. Maßgebend ist die Höhe der am 31. Juli 2006 gewährten Bankzulage. Für an diesem Tag Beurlaubte ist die Bankzulage maßgebend, die ohne Beurlaubung an diesem Tag zugestanden hätte. Die Ausgleichszulage wird gezahlt, soweit und solange die bisherigen Anspruchsvoraussetzungen weiter erfüllt sind. Die Ausgleichszulage vermindert sich bei jeder Erhöhung der Dienstbezüge um die Hälfte des Erhöhungsbetrages; dies gilt nicht für Erhöhungen, die der Anpassung an die Bezüge im bisherigen Bundesgebiet dienen. Dienstbezüge in diesem Sinne sind Grundgehalt, Amts- und Stellenzulagen. Zu den Dienstbezügen rechnen auch Überleitungszulagen und Ausgleichszulagen, soweit sie wegen des Wegfalls oder der Verminderung solcher Dienstbezüge gewährt werden;
 
-3. dass die Angestellten der Deutschen Bundesbanka)zur Ausübung einer der in § 99 Abs. 1 Satz 2 Nr. 3 und § 100 Abs. 1 Nr. 2 des Bundesbeamtengesetzes bezeichneten Nebentätigkeiten der vorherigen Genehmigung bedürfen,b)die in Nummer 1 Buchstabe b bezeichneten Bezüge sowie die Ausgleichszulage nach Nummer 2 entsprechend erhalten; zur Ausübung einer der in § 99 Abs. 1 Satz 2 Nr. 3 und § 100 Abs. 1 Nr. 2 des Bundesbeamtengesetzes bezeichneten Nebentätigkeiten der vorherigen Genehmigung bedürfen, die in Nummer 1 Buchstabe b bezeichneten Bezüge sowie die Ausgleichszulage nach Nummer 2 entsprechend erhalten;
+3. dass die Angestellten der Deutschen Bundesbank
+
+a) zur Ausübung einer der in § 99 Abs. 1 Satz 2 Nr. 3 und § 100 Abs. 1 Nr. 2 des Bundesbeamtengesetzes bezeichneten Nebentätigkeiten der vorherigen Genehmigung bedürfen,
+
+b) die in Nummer 1 Buchstabe b bezeichneten Bezüge sowie die Ausgleichszulage nach Nummer 2 entsprechend erhalten;
 
 4. dass die Arbeiter die in Nummer 1 Buchstabe b bezeichnete Zuwendung für besondere Leistungen erhalten.
+
+Die Bundesregierung kann die Befugnis nach Satz 1 durch Rechtsverordnung ohne Zustimmung des Bundesrates auf den Vorstand der Deutschen Bundesbank übertragen. Rechtsverordnungen des Vorstandes der Deutschen Bundesbank bedürfen des Einvernehmens des Bundesministeriums des Innern, für Bau und Heimat und des Bundesministeriums der Finanzen.
 
 (5) Die in Absatz 4 Satz 2 Nr. 1 Buchstabe b bezeichneten Zuwendungen für besondere Leistungen dürfen insgesamt ein Zwanzigstel der Ausgaben für die Besoldung und Vergütung und Löhne der Beamten, Angestellten und Arbeiter der Deutschen Bundesbank nicht übersteigen. Die Bankzulage nimmt ab dem 1. August 2006 nicht an allgemeinen Erhöhungen der Besoldung teil.
 
@@ -251,6 +264,8 @@ Der Präsident der Deutschen Bundesbank kann für die Zwecke des § 11 Abs. 3 Ur
 
 3. zu den Nebenpflichten, die mit der Lehrverpflichtung verbunden sind.
 
+Die Bundesregierung kann die Ermächtigung nach Satz 1 durch Rechtsverordnung, die der Zustimmung des Bundesrates nicht bedarf, auf den Vorstand der Deutschen Bundesbank übertragen.
+
 ### § 32 — Schweigepflicht
 
 Sämtliche Personen im Dienste der Deutschen Bundesbank haben über die Angelegenheiten und Einrichtungen der Bank sowie über die von ihr geschlossenen Geschäfte Schweigen zu bewahren. Sie dürfen über die ihnen hierüber bei ihrer Tätigkeit bekanntgewordenen Tatsachen auch nach ihrem Ausscheiden aus dem Dienste der Bank ohne Genehmigung weder vor Gericht noch außergerichtlich aussagen oder Erklärungen abgegeben. Die Genehmigung wird, soweit es sich um das Interesse der Bank handelt, den Mitgliedern des Vorstands von diesem, anderen Bediensteten der Bank vom Präsidenten erteilt, der diese Befugnis auf ein Mitglied des Vorstands mit der Möglichkeit der Weiterübertragung übertragen kann; die Genehmigung darf für eine gerichtliche Vernehmung nur versagt werden, wenn es das Wohl des Bundes oder die Interessen der Allgemeinheit erfordern.
@@ -263,8 +278,7 @@ Die Deutsche Bundesbank hat ihre für die Öffentlichkeit bestimmten Bekanntmach
 
 (weggefallen)
 
-## Achter Abschnitt: Strafbestimmungen und Vorschriften
-über das Anhalten von Falschgeld
+## Achter Abschnitt: Strafbestimmungen und Vorschriften über das Anhalten von Falschgeld
 
 ### § 35 — Unbefugte Ausgabe und Verwendung von Geldzeichen
 
@@ -320,6 +334,8 @@ Das Bundesministerium der Finanzen wird ermächtigt, im Benehmen mit der Deutsch
 
 (2) Die Deutsche Bundesbank kann, auch ohne besonderen Anlass, bei den Verpflichteten nach § 36 Absatz 1 Prüfungen vornehmen und die Geschäftsräume innerhalb der üblichen Betriebs- und Geschäftszeiten betreten; das gilt auch für Unternehmen, auf die die Verpflichteten ihre Tätigkeiten ausgelagert haben. Die Betroffenen haben diese Maßnahmen zu dulden.
 
+(3) Verstößt ein Verpflichteter nach § 36 Absatz 1 gegen die nach dem Beschluss EZB/2010/14 der- Europäischen Zentralbank vom 16. September 2010 über die Prüfung der Echtheit und Umlauffähigkeit und über die Wiederausgabe von Euro-Banknoten (ABl. L 267 vom 9.10.2010, S. 1) zu erfüllenden Prüfpflichten, soll die Deutsche Bundesbank dem Verpflichteten untersagen, Banknoten oder bestimmte Banknotenstückelungen wieder in den Umlauf zu geben oder mittels bestimmter Systeme zur Banknotenbearbeitung zu prüfen.
+
 > § 36a Abs. 3 Kursivdruck: Das Wort "der-" müsste richtig "der" lauten
 
 ## Neunter Abschnitt: Übergangs- und Schlußbestimmungen
@@ -328,8 +344,7 @@ Das Bundesministerium der Finanzen wird ermächtigt, im Benehmen mit der Deutsch
 
 Die Mitglieder des Direktoriums, mit Ausnahme des Präsidenten, scheiden mit Inkrafttreten des Änderungsgesetzes aus ihren Ämtern aus; sie erhalten für die restliche Dauer ihrer vertraglich vorgesehenen Amtszeit die Amtsbezüge als Ruhegehalt und anschließend die vertragliche Regelversorgung, es sei denn, ein Vertrag nach § 7 Abs. 4 Satz 2 des Gesetzes über die Deutsche Bundesbank in der Fassung der Bekanntmachung vom 22. Oktober 1992 (BGBl. I S. 1782) enthält eine abweichende Regelung über die Folgen des Ausscheidens vor Ablauf der Amtszeit aufgrund eines Gesetzes zur Änderung des Gesetzes über die Deutsche Bundesbank. Die Präsidenten der Landeszentralbanken werden für die restliche Dauer ihrer vertraglich vorgesehenen Amtszeit unter Fortgeltung ihrer Verträge im Übrigen als Präsidenten der Hauptverwaltungen übernommen. Die Vizepräsidenten und weiteren Vorstandsmitglieder der Landeszentralbanken, deren Verträge die Beendigung ihres Vertragsverhältnisses im Falle eines Ausscheidens aufgrund eines Gesetzes zur Änderung des Gesetzes über die Deutsche Bundesbank vorsehen, scheiden mit Inkrafttreten des Änderungsgesetzes aus ihren Ämtern aus; die übrigen Vizepräsidenten und weiteren Vorstandsmitglieder werden für die restliche Dauer ihrer vertraglich vorgesehenen Amtszeit unter Fortgeltung ihrer Verträge im Übrigen unter Beachtung von § 8 dieses Gesetzes übernommen.
 
-### § 39 — Übergangsvorschrift für die Vorstände der Landeszentralbanken
-und die Beiräte
+### § 39 — Übergangsvorschrift für die Vorstände der Landeszentralbanken und die Beiräte
 
 (1) Die Mitglieder der Vorstände der am 1. November 1992 bestehenden Landeszentralbanken, deren Bereiche sich gemäß § 8 Abs. 1 Nr. 4, 5 und 8 verändern, scheiden am 1. November 1992 aus ihren Ämtern. Sie erhalten für die restliche Dauer ihrer vertraglich vorgesehenen Amtszeit die Amtsbezüge als Ruhegehalt und anschließend die vertragliche Regelversorgung.
 
@@ -351,12 +366,13 @@ und die Beiräte
 
 2. bei denen als Angehörigen oder ehemaligen Angehörigen der Bank deutscher Länder, der bisherigen Landeszentralbanken oder der Berliner Zentralbank die Voraussetzungen des § 22 Abs. 3 des Gesetzes zur Regelung der Wiedergutmachung nationalsozialistischen Unrechts für Angehörige des öffentlichen Dienstes gegeben sind,
 
+richten sich gegen die Deutsche Bundesbank. Dies gilt in den Fällen der Nummer 1 nicht, wenn ein anderer Dienstherr nach § 22 Abs. 3 des vorgenannten Gesetzes zur Wiedergutmachung verpflichtet ist.
+
 (6) Für Personen, die Versorgungsbezüge nach dem Gesetz zur Regelung der Rechtsverhältnisse der unter Artikel 131 des Grundgesetzes fallenden Personen erhielten oder hätten erhalten können, gilt § 41 dieses Gesetzes.
 
 (7) (gegenstandslose Überleitungsvorschrift)
 
-### § 41 — Rechtsverhältnisse der unter Artikel 131 des Grundgesetzes
-fallenden Personen
+### § 41 — Rechtsverhältnisse der unter Artikel 131 des Grundgesetzes fallenden Personen
 
 (1) Die Deutsche Bundesbank ist entsprechende Einrichtung im Sinne des § 61 des Gesetzes zur Regelung der Rechtsverhältnisse der unter Artikel 131 des Grundgesetzes fallenden Personen gegenüber der Deutschen Reichsbank, der Nationalbank für Böhmen und Mähren und ausländischen Notenbanken (Nr. 19 der Anlage A zu § 2 Abs. 1 des Gesetzes).
 
@@ -366,12 +382,15 @@ fallenden Personen
 
 2. vor Inkrafttreten des in Absatz 1 bezeichneten Gesetzes das fünfundsechzigste Lebensjahr vollendet haben oder dienstunfähig geworden sind und aus anderen als beamten- oder tarifrechtlichen Gründen keine oder keine entsprechende Versorgung erhalten,
 
+ist § 62 des in Absatz 1 bezeichneten Gesetzes entsprechend anzuwenden.
+
+(3) Bei Ruhestandsbeamten der Deutschen Reichsbank, die vor dem 1. September 1953 in den Ruhestand getreten sind (§ 5 Abs. 1 Nr. 1, § 6 Abs. 2, § 35 Abs. 1, § 48 des in Absatz 1 bezeichneten Gesetzes), bleibt es vorbehaltlich der Abweichungen, die sich aus §§ 7, 8, 29 Abs. 2 und 3 sowie §§ 30, 31 und 35 Abs. 3 des in Absatz 1 bezeichneten Gesetzes und §§ 108, 112, 117 Abs. 1, § 140 Abs. 2 und 3 Satz 1 und 2, § 156 Abs. 1, §§ 181a und 181b des Bundesbeamtengesetzes ergeben, bei der bisherigen Bemessungsgrundlage nach dem Deutschen Beamtengesetz in der Bundesfassung (ruhegehaltfähige Dienstbezüge, Ruhegehaltssätze); liegt der Berechnung der ruhegehaltfähigen Dienstzeit eine dem § 117 Abs. 2 des Bundesbeamtengesetzes oder dem § 181 Abs. 5 des Bundesbeamtengesetzes in der am 30. Juni 1975 geltenden Fassung entsprechende Vorschriften zugrunde, gilt § 117 Abs. 3 des Bundesbeamtengesetzes entsprechend. Das Ruhegehalt darf fünfundsiebzig vom Hundert der ruhegehaltfähigen Dienstbezüge nicht übersteigen. Entsprechendes gilt für die Hinterbliebenen. § 64 Abs. 1 Satz 6 Halbsatz 2 des in Absatz 1 bezeichneten Gesetzes ist anzuwenden.
+
 (4) Der Präsident der Deutschen Bundesbank ist oberste Dienstbehörde für die Personen, auf die die Vorschriften der Absätze 1 und 2 anzuwenden sind. Er vertritt insoweit die Bank gerichtlich und außergerichtlich. Er kann seine Aufgaben und Befugnisse nach den Sätzen 1 und 2 auf ein Mitglied des Vorstands übertragen. In den Fällen des Absatzes 1 tritt er, soweit in dem dort bezeichneten Gesetz und den danach anzuwendenden beamtenrechtlichen Vorschriften die Mitwirkung des Bundesministeriums der Finanzen vorgesehen ist, an dessen Stelle.
 
 > § 41 Abs. 3 Satz 1 Kursivdruck: Aufgeh. durch § 92 Abs. 1 Nr. 5 u. 10 G v. 24.8.1976 I 2485
 
-### § 42 — Ausgabe von Liquiditätspapieren
-offenen Markt
+### § 42 — Ausgabe von Liquiditätspapieren offenen Markt
 
 (1) Der Bund hat der Deutschen Bundesbank auf Verlangen Schatzwechsel oder unverzinsliche Schatzanweisungen in einer Stückelung und Ausstattung nach deren Wahl als Liquiditätspapiere bis zum Höchstbetrag von 25 Milliarden Euro zur Verfügung zu stellen. Die Liquiditätspapiere sind bei der Bank zahlbar. Die Bank ist gegenüber dem Bund verpflichtet, alle Verbindlichkeiten aus den Liquiditätspapieren zu erfüllen.
 

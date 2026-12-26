@@ -1,5 +1,4 @@
-# Gesetz zu dem Europäischen Übereinkommen vom 28. Juni 1978 über die
-Kontrolle des Erwerbs und Besitzes von Schußwaffen durch Einzelpersonen
+# Gesetz zu dem Europäischen Übereinkommen vom 28. Juni 1978 über die Kontrolle des Erwerbs und Besitzes von Schußwaffen durch Einzelpersonen
 
 **Abkürzung:** EuWaffKontrÜbkG
 **Ausfertigungsdatum:** 1980-08-16

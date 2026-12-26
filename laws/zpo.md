@@ -2,14 +2,1323 @@
 
 **Abkürzung:** ZPO
 **Ausfertigungsdatum:** 1950-09-12
-**Stand:** Neugefasst durch Bek. v. 5.12.2005 I 3202; 2006 I 431; 2007 I 1781;
+**Stand:** zuletzt geändert durch Art. 3 G v. 20.5.2026 I Nr. 152
+**Hinweis:** Neugefasst durch Bek. v. 5.12.2005 I 3202; 2006 I 431; 2007 I 1781;; Mittelbare Änderung durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten war
 
 ---
 
 ### Inhaltsübersicht
 
-## Titel 1: Sachliche Zuständigkeit der
-Gerichte und Wertvorschriften
+| Buch 1 |  |
+| --- | --- |
+| Allgemeine Vorschriften |  |
+| Abschnitt 1 |  |
+| Gerichte |  |
+|  | Titel 1 |
+|  | Sachliche Zuständigkeit der Gerichte und Wertvorschriften |
+| § 1 | Sachliche Zuständigkeit |
+| § 2 | Bedeutung des Wertes |
+| § 3 | Wertfestsetzung nach freiem Ermessen |
+| § 4 | Wertberechnung; Nebenforderungen |
+| § 5 | Mehrere Ansprüche |
+| § 6 | Besitz; Sicherstellung; Pfandrecht |
+| § 7 | Grunddienstbarkeit |
+| § 8 | Pacht- oder Mietverhältnis |
+| § 9 | Wiederkehrende Nutzungen oder Leistungen |
+| § 10 | (weggefallen) |
+| § 11 | Bindende Entscheidung über Unzuständigkeit |
+|  | Titel 2 |
+|  | Gerichtsstand |
+| § 12 | Allgemeiner Gerichtsstand; Begriff |
+| § 13 | Allgemeiner Gerichtsstand des Wohnsitzes |
+| § 14 | (weggefallen) |
+| § 15 | Allgemeiner Gerichtsstand für exterritoriale Deutsche |
+| § 16 | Allgemeiner Gerichtsstand wohnsitzloser Personen |
+| § 17 | Allgemeiner Gerichtsstand juristischer Personen |
+| § 18 | Allgemeiner Gerichtsstand des Fiskus |
+| § 19 | Mehrere Gerichtsbezirke am Behördensitz |
+| § 19a | Allgemeiner Gerichtsstand des Insolvenzverwalters |
+| § 19b | Ausschließlicher Gerichtsstand bei restrukturierungsbezogenen Klagen; Verordnungsermächtigung |
+| § 20 | Besonderer Gerichtsstand des Aufenthaltsorts |
+| § 21 | Besonderer Gerichtsstand der Niederlassung |
+| § 22 | Besonderer Gerichtsstand der Mitgliedschaft |
+| § 23 | Besonderer Gerichtsstand des Vermögens und des Gegenstands |
+| § 24 | Ausschließlicher dinglicher Gerichtsstand |
+| § 25 | Dinglicher Gerichtsstand des Sachzusammenhanges |
+| § 26 | Dinglicher Gerichtsstand für persönliche Klagen |
+| § 27 | Besonderer Gerichtsstand der Erbschaft |
+| § 28 | Erweiterter Gerichtsstand der Erbschaft |
+| § 29 | Besonderer Gerichtsstand des Erfüllungsorts |
+| § 29a | Ausschließlicher Gerichtsstand bei Miet- oder Pachträumen |
+| § 29b | (weggefallen) |
+| § 29c | Besonderer Gerichtsstand für Haustürgeschäfte |
+| § 30 | Gerichtsstand bei Beförderungen |
+| § 30a | Gerichtsstand bei Bergungsansprüchen |
+| § 31 | Besonderer Gerichtsstand der Vermögensverwaltung |
+| § 32 | Besonderer Gerichtsstand der unerlaubten Handlung |
+| § 32a | Ausschließlicher Gerichtsstand der Umwelteinwirkung |
+| § 32b | Ausschließlicher Gerichtsstand bei musterverfahrensfähigen Ansprüchen |
+| § 33 | Besonderer Gerichtsstand der Widerklage |
+| § 34 | Besonderer Gerichtsstand des Hauptprozesses |
+| § 35 | Wahl unter mehreren Gerichtsständen |
+| § 36 | Gerichtliche Bestimmung der Zuständigkeit |
+| § 37 | Verfahren bei gerichtlicher Bestimmung |
+|  | Titel 3 |
+|  | Vereinbarung über die Zuständigkeit der Gerichte |
+| § 38 | Zugelassene Gerichtsstandsvereinbarung |
+| § 39 | Zuständigkeit infolge rügeloser Verhandlung |
+| § 40 | Unwirksame und unzulässige Gerichtsstandsvereinbarung |
+|  | Titel 4 |
+|  | Ausschließung und Ablehnung der Gerichtspersonen |
+| § 41 | Ausschluss von der Ausübung des Richteramtes |
+| § 42 | Ablehnung eines Richters |
+| § 43 | Verlust des Ablehnungsrechts |
+| § 44 | Ablehnungsgesuch |
+| § 45 | Entscheidung über das Ablehnungsgesuch |
+| § 46 | Entscheidung und Rechtsmittel |
+| § 47 | Unaufschiebbare Amtshandlungen |
+| § 48 | Selbstablehnung; Ablehnung von Amts wegen |
+| § 49 | Urkundsbeamte |
+| Abschnitt 2 |  |
+| Parteien |  |
+|  | Titel 1 |
+|  | Parteifähigkeit; Prozessfähigkeit |
+| § 50 | Parteifähigkeit |
+| § 51 | Prozessfähigkeit; gesetzliche Vertretung; Prozessführung |
+| § 52 | Umfang der Prozessfähigkeit |
+| § 53 | Prozessfähigkeit bei rechtlicher Betreuung |
+| § 54 | Besondere Ermächtigung zu Prozesshandlungen |
+| § 55 | Prozessfähigkeit von Ausländern |
+| § 56 | Prüfung von Amts wegen |
+| § 57 | Prozesspfleger |
+| § 58 | Prozesspfleger bei herrenlosem Grundstück oder Schiff |
+|  | Titel 2 |
+|  | Streitgenossenschaft |
+| § 59 | Streitgenossenschaft bei Rechtsgemeinschaft oder Identität des Grundes |
+| § 60 | Streitgenossenschaft bei Gleichartigkeit der Ansprüche |
+| § 61 | Wirkung der Streitgenossenschaft |
+| § 62 | Notwendige Streitgenossenschaft |
+| § 63 | Prozessbetrieb; Ladungen |
+|  | Titel 3 |
+|  | Beteiligung Dritter am Rechtsstreit |
+| § 64 | Hauptintervention |
+| § 65 | Aussetzung des Hauptprozesses |
+| § 66 | Nebenintervention |
+| § 67 | Rechtsstellung des Nebenintervenienten |
+| § 68 | Wirkung der Nebenintervention |
+| § 69 | Streitgenössische Nebenintervention |
+| § 70 | Beitritt des Nebenintervenienten |
+| § 71 | Zwischenstreit über Nebenintervention |
+| § 72 | Zulässigkeit der Streitverkündung |
+| § 73 | Form der Streitverkündung |
+| § 74 | Wirkung der Streitverkündung |
+| § 75 | Gläubigerstreit |
+| § 76 | Urheberbenennung bei Besitz |
+| § 77 | Urheberbenennung bei Eigentumsbeeinträchtigung |
+|  | Titel 4 |
+|  | Prozessbevollmächtigte und Beistände |
+| § 78 | Anwaltsprozess |
+| § 78a | (weggefallen) |
+| § 78b | Notanwalt |
+| § 78c | Auswahl des Rechtsanwalts |
+| § 79 | Parteiprozess |
+| § 80 | Prozessvollmacht |
+| § 81 | Umfang der Prozessvollmacht |
+| § 82 | Geltung für Nebenverfahren |
+| § 83 | Beschränkung der Prozessvollmacht |
+| § 84 | Mehrere Prozessbevollmächtigte |
+| § 85 | Wirkung der Prozessvollmacht |
+| § 86 | Fortbestand der Prozessvollmacht |
+| § 87 | Erlöschen der Vollmacht |
+| § 88 | Mangel der Vollmacht |
+| § 89 | Vollmachtloser Vertreter |
+| § 90 | Beistand |
+|  | Titel 5 |
+|  | Prozesskosten |
+| § 91 | Grundsatz und Umfang der Kostenpflicht |
+| § 91a | Kosten bei Erledigung der Hauptsache |
+| § 92 | Kosten bei teilweisem Obsiegen |
+| § 93 | Kosten bei sofortigem Anerkenntnis |
+| § 93a | (weggefallen) |
+| § 93b | Kosten bei Räumungsklagen |
+| § 94 | Kosten bei übergegangenem Anspruch |
+| § 95 | Kosten bei Säumnis oder Verschulden |
+| § 96 | Kosten erfolgloser Angriffs- oder Verteidigungsmittel |
+| § 97 | Rechtsmittelkosten |
+| § 98 | Vergleichskosten |
+| § 99 | Anfechtung von Kostenentscheidungen |
+| § 100 | Kosten bei Streitgenossen |
+| § 101 | Kosten einer Nebenintervention |
+| § 102 | Änderung der Kostenentscheidung |
+| § 103 | Kostenfestsetzungsgrundlage; Kostenfestsetzungsantrag |
+| § 104 | Kostenfestsetzungsverfahren |
+| § 105 | Vereinfachter Kostenfestsetzungsbeschluss |
+| § 106 | Verteilung nach Quoten |
+| § 107 | Änderung nach Streitwertfestsetzung |
+|  | Titel 6 |
+|  | Sicherheitsleistung |
+| § 108 | Art und Höhe der Sicherheit |
+| § 109 | Rückgabe der Sicherheit |
+| § 110 | Prozesskostensicherheit |
+| § 111 | Nachträgliche Prozesskostensicherheit |
+| § 112 | Höhe der Prozesskostensicherheit |
+| § 113 | Fristbestimmung für Prozesskostensicherheit |
+|  | Titel 7 |
+|  | Prozesskostenhilfe und Prozesskostenvorschuss |
+| § 114 | Voraussetzungen |
+| § 115 | Einsatz von Einkommen und Vermögen |
+| § 116 | Partei kraft Amtes; juristische Person; parteifähige Vereinigung |
+| § 117 | Antrag; Verordnungsermächtigung |
+| § 118 | Bewilligungsverfahren |
+| § 119 | Bewilligung |
+| § 120 | Festsetzung von Zahlungen |
+| § 120a | Änderung der Bewilligung |
+| § 121 | Beiordnung eines Rechtsanwalts |
+| § 122 | Wirkung der Prozesskostenhilfe |
+| § 123 | Kostenerstattung |
+| § 124 | Aufhebung der Bewilligung |
+| § 125 | Einziehung der Kosten |
+| § 126 | Beitreibung der Rechtsanwaltskosten |
+| § 127 | Entscheidungen |
+| Abschnitt 3 |  |
+| Verfahren |  |
+|  | Titel 1 |
+|  | Mündliche Verhandlung |
+| § 128 | Grundsatz der Mündlichkeit; schriftliches Verfahren |
+| § 128a | Videoverhandlung |
+| § 129 | Vorbereitende Schriftsätze |
+| § 129a | Anträge und Erklärungen zu Protokoll |
+| § 130 | Inhalt der Schriftsätze |
+| § 130a | Elektronisches Dokument; Verordnungsermächtigung |
+| § 130b | Gerichtliches elektronisches Dokument |
+| § 130c | Formulare; Verordnungsermächtigung |
+| § 130d | Nutzungspflicht für Rechtsanwälte und Behörden |
+| § 130e | Formfiktion |
+| § 131 | Beifügung von Urkunden |
+| § 132 | Fristen für Schriftsätze |
+| § 133 | Abschriften |
+| § 134 | Einsicht von Urkunden |
+| § 135 | Mitteilung von Urkunden unter Rechtsanwälten |
+| § 136 | Prozessleitung durch Vorsitzenden |
+| § 137 | Gang der mündlichen Verhandlung |
+| § 138 | Erklärungspflicht über Tatsachen; Wahrheitspflicht |
+| § 139 | Materielle Prozessleitung |
+| § 140 | Beanstandung von Prozessleitung oder Fragen |
+| § 141 | Anordnung des persönlichen Erscheinens |
+| § 142 | Anordnung der Urkundenvorlegung |
+| § 143 | Anordnung der Aktenübermittlung |
+| § 144 | Augenschein; Sachverständige |
+| § 145 | Prozesstrennung |
+| § 146 | Beschränkung auf einzelne Angriffs- und Verteidigungsmittel |
+| § 147 | Prozessverbindung |
+| § 148 | Aussetzung bei Vorgreiflichkeit |
+| § 149 | Aussetzung bei Verdacht einer Straftat |
+| § 150 | Aufhebung von Trennung, Verbindung oder Aussetzung |
+| § 151 | (weggefallen) |
+| § 152 | Aussetzung bei Eheaufhebungsantrag |
+| § 153 | Aussetzung bei Vaterschaftsanfechtungsklage |
+| § 154 | Aussetzung bei Ehe- oder Kindschaftsstreit |
+| § 155 | Aufhebung der Aussetzung bei Verzögerung |
+| § 156 | Wiedereröffnung der Verhandlung |
+| § 157 | Untervertretung in der Verhandlung |
+| § 158 | Entfernung infolge Prozessleitungsanordnung |
+| § 159 | Protokollaufnahme |
+| § 160 | Inhalt des Protokolls |
+| § 160a | Vorläufige Protokollaufzeichnung |
+| § 161 | Entbehrliche Feststellungen |
+| § 162 | Genehmigung des Protokolls |
+| § 163 | Unterschreiben des Protokolls |
+| § 164 | Protokollberichtigung |
+| § 165 | Beweiskraft des Protokolls |
+|  | Titel 2 |
+|  | Verfahren bei Zustellungen |
+|  | Untertitel 1 |
+|  | Zustellungen von Amts wegen |
+| § 166 | Zustellung |
+| § 167 | Rückwirkung der Zustellung |
+| § 168 | Aufgaben der Geschäftsstelle |
+| § 169 | Bescheinigung des Zeitpunktes der Zustellung; Beglaubigung |
+| § 170 | Zustellung an Vertreter |
+| § 170a | Zustellung bei rechtlicher Betreuung |
+| § 171 | Zustellung an Bevollmächtigte |
+| § 172 | Zustellung an Prozessbevollmächtigte |
+| § 173 | Zustellung von elektronischen Dokumenten |
+| § 174 | Zustellung durch Aushändigung an der Amtsstelle |
+| § 175 | Zustellung von Schriftstücken gegen Empfangsbekenntnis |
+| § 176 | Zustellung durch Einschreiben mit Rückschein; Zustellungsauftrag |
+| § 177 | Ort der Zustellung |
+| § 178 | Ersatzzustellung in der Wohnung, in Geschäftsräumen und Einrichtungen |
+| § 179 | Zustellung bei verweigerter Annahme |
+| § 180 | Ersatzzustellung durch Einlegen in den Briefkasten |
+| § 181 | Ersatzzustellung durch Niederlegung |
+| § 182 | Zustellungsurkunde |
+| § 183 | Zustellung im Ausland |
+| § 184 | Zustellungsbevollmächtigter; Zustellung durch Aufgabe zur Post |
+| § 185 | Öffentliche Zustellung |
+| § 186 | Bewilligung und Ausführung der öffentlichen Zustellung |
+| § 187 | Veröffentlichung der Benachrichtigung |
+| § 188 | Zeitpunkt der öffentlichen Zustellung |
+| § 189 | Heilung von Zustellungsmängeln |
+| § 190 | Einheitliche Zustellungsformulare |
+|  | Untertitel 2 |
+|  | Zustellungen auf Betreiben der Parteien |
+| § 191 | Zustellung |
+| § 192 | Zustellung durch Gerichtsvollzieher |
+| § 193 | Zustellung von Schriftstücken |
+| § 193a | Zustellung von elektronischen Dokumenten |
+| § 194 | Zustellungsauftrag |
+| § 195 | Zustellung von Anwalt zu Anwalt |
+| §§ 195a bis 213a | (weggefallen) |
+|  | Titel 3 |
+|  | Ladungen, Termine und Fristen |
+| § 214 | Ladung zum Termin |
+| § 215 | Notwendiger Inhalt der Ladung zur mündlichen Verhandlung |
+| § 216 | Terminsbestimmung |
+| § 217 | Ladungsfrist |
+| § 218 | Entbehrlichkeit der Ladung |
+| § 219 | Terminsort |
+| § 220 | Aufruf der Sache; versäumter Termin |
+| § 221 | Fristbeginn |
+| § 222 | Fristberechnung |
+| § 223 | (weggefallen) |
+| § 224 | Fristkürzung; Fristverlängerung |
+| § 225 | Verfahren bei Friständerung |
+| § 226 | Abkürzung von Zwischenfristen |
+| § 227 | Terminsänderung |
+| § 228 | (weggefallen) |
+| § 229 | Beauftragter oder ersuchter Richter |
+|  | Titel 4 |
+|  | Folgen der Versäumung; Rechtsbehelfsbelehrung; Wiedereinsetzung in den vorigen Stand |
+| § 230 | Allgemeine Versäumungsfolge |
+| § 231 | Keine Androhung; Nachholung der Prozesshandlung |
+| § 232 | Rechtsbehelfsbelehrung |
+| § 233 | Wiedereinsetzung in den vorigen Stand |
+| § 234 | Wiedereinsetzungsfrist |
+| § 235 | (weggefallen) |
+| § 236 | Wiedereinsetzungsantrag |
+| § 237 | Zuständigkeit für Wiedereinsetzung |
+| § 238 | Verfahren bei Wiedereinsetzung |
+|  | Titel 5 |
+|  | Unterbrechung und Aussetzung des Verfahrens |
+| § 239 | Unterbrechung durch Tod der Partei |
+| § 240 | Unterbrechung durch Insolvenzverfahren |
+| § 241 | Unterbrechung durch Prozessunfähigkeit |
+| § 242 | Unterbrechung durch Nacherbfolge |
+| § 243 | Aufnahme bei Nachlasspflegschaft und Testamentsvollstreckung |
+| § 244 | Unterbrechung durch Anwaltsverlust |
+| § 245 | Unterbrechung durch Stillstand der Rechtspflege |
+| § 246 | Aussetzung bei Vertretung durch Prozessbevollmächtigten |
+| § 247 | Aussetzung bei abgeschnittenem Verkehr |
+| § 248 | Verfahren bei Aussetzung |
+| § 249 | Wirkung von Unterbrechung und Aussetzung |
+| § 250 | Form von Aufnahme und Anzeige |
+| § 251 | Ruhen des Verfahrens |
+| § 251a | Säumnis beider Parteien; Entscheidung nach Lage der Akten |
+| § 252 | Rechtsmittel bei Aussetzung |
+| Buch 2 |  |
+| Verfahren im ersten Rechtszug |  |
+| Abschnitt 1 |  |
+| Verfahren vor den Landgerichten |  |
+|  | Titel 1 |
+|  | Verfahren bis zum Urteil |
+| § 253 | Klageschrift |
+| § 254 | Stufenklage |
+| § 255 | Fristbestimmung im Urteil |
+| § 256 | Feststellungsklage |
+| § 257 | Klage auf künftige Zahlung oder Räumung |
+| § 258 | Klage auf wiederkehrende Leistungen |
+| § 259 | Klage wegen Besorgnis nicht rechtzeitiger Leistung |
+| § 260 | Anspruchshäufung |
+| § 261 | Rechtshängigkeit |
+| § 262 | Sonstige Wirkungen der Rechtshängigkeit |
+| § 263 | Klageänderung |
+| § 264 | Keine Klageänderung |
+| § 265 | Veräußerung oder Abtretung der Streitsache |
+| § 266 | Veräußerung eines Grundstücks |
+| § 267 | Vermutete Einwilligung in die Klageänderung |
+| § 268 | Unanfechtbarkeit der Entscheidung |
+| § 269 | Klagerücknahme |
+| § 270 | Zustellung; formlose Mitteilung |
+| § 271 | Zustellung der Klageschrift |
+| § 272 | Bestimmung der Verfahrensweise |
+| § 273 | Vorbereitung des Termins |
+| § 273a | Geheimhaltung |
+| § 274 | Ladung der Parteien; Einlassungsfrist |
+| § 275 | Früher erster Termin |
+| § 276 | Schriftliches Vorverfahren |
+| § 277 | Klageerwiderung; Replik |
+| § 278 | Gütliche Streitbeilegung, Güteverhandlung, Vergleich |
+| § 278a | Mediation, außergerichtliche Konfliktbeilegung |
+| § 279 | Mündliche Verhandlung |
+| § 280 | Abgesonderte Verhandlung über Zulässigkeit der Klage |
+| § 281 | Verweisung bei Unzuständigkeit |
+| § 282 | Rechtzeitigkeit des Vorbringens |
+| § 283 | Schriftsatzfrist für Erklärungen zum Vorbringen des Gegners |
+| § 283a | Sicherungsanordnung |
+| § 284 | Beweisaufnahme |
+| § 285 | Verhandlung nach Beweisaufnahme |
+| § 286 | Freie Beweiswürdigung |
+| § 287 | Schadensermittlung; Höhe der Forderung |
+| § 288 | Gerichtliches Geständnis |
+| § 289 | Zusätze beim Geständnis |
+| § 290 | Widerruf des Geständnisses |
+| § 291 | Offenkundige Tatsachen |
+| § 292 | Gesetzliche Vermutungen |
+| § 292a | (weggefallen) |
+| § 293 | Fremdes Recht; Gewohnheitsrecht; Statuten |
+| § 294 | Glaubhaftmachung |
+| § 295 | Verfahrensrügen |
+| § 296 | Zurückweisung verspäteten Vorbringens |
+| § 296a | Vorbringen nach Schluss der mündlichen Verhandlung |
+| § 297 | Form der Antragstellung |
+| § 298 | Aktenausdruck |
+| § 298a | Elektronische Akte; Verordnungsermächtigung |
+| § 299 | Akteneinsicht; Abschriften |
+| § 299a | Datenträgerarchiv |
+|  | Titel 2 |
+|  | Urteil |
+| § 300 | Endurteil |
+| § 301 | Teilurteil |
+| § 302 | Vorbehaltsurteil |
+| § 303 | Zwischenurteil |
+| § 304 | Zwischenurteil über den Grund |
+| § 305 | Urteil unter Vorbehalt erbrechtlich beschränkter Haftung |
+| § 305a | Urteil unter Vorbehalt seerechtlich beschränkter Haftung |
+| § 305b | Urteil unter Vorbehalt spaltungsrechtlicher Haftungsbeschränkung |
+| § 306 | Verzicht |
+| § 307 | Anerkenntnis |
+| § 308 | Bindung an die Parteianträge |
+| § 308a | Entscheidung ohne Antrag in Mietsachen |
+| § 309 | Erkennende Richter |
+| § 310 | Termin der Urteilsverkündung |
+| § 311 | Form der Urteilsverkündung |
+| § 312 | Anwesenheit der Parteien |
+| § 313 | Form und Inhalt des Urteils |
+| § 313a | Weglassen von Tatbestand und Entscheidungsgründen |
+| § 313b | Versäumnis-, Anerkenntnis- und Verzichtsurteil |
+| § 314 | Beweiskraft des Tatbestandes |
+| § 315 | Unterschrift der Richter |
+| § 316 | (weggefallen) |
+| § 317 | Urteilszustellung und -ausfertigung |
+| § 318 | Bindung des Gerichts |
+| § 319 | Berichtigung des Urteils |
+| § 320 | Berichtigung des Tatbestandes |
+| § 321 | Ergänzung des Urteils |
+| § 321a | Abhilfe bei Verletzung des Anspruchs auf rechtliches Gehör |
+| § 322 | Materielle Rechtskraft |
+| § 323 | Abänderung von Urteilen |
+| § 323a | Abänderung von Vergleichen und Urkunden |
+| § 323b | Verschärfte Haftung |
+| § 324 | Nachforderungsklage zur Sicherheitsleistung |
+| § 325 | Subjektive Rechtskraftwirkung |
+| § 325a | Feststellungswirkung des Musterentscheids |
+| § 326 | Rechtskraft bei Nacherbfolge |
+| § 327 | Rechtskraft bei Testamentsvollstreckung |
+| § 328 | Anerkennung ausländischer Urteile |
+| § 329 | Beschlüsse und Verfügungen |
+|  | Titel 3 |
+|  | Versäumnisurteil |
+| § 330 | Versäumnisurteil gegen den Kläger |
+| § 331 | Versäumnisurteil gegen den Beklagten |
+| § 331a | Entscheidung nach Aktenlage |
+| § 332 | Begriff des Verhandlungstermins |
+| § 333 | Nichtverhandeln der erschienenen Partei |
+| § 334 | Unvollständiges Verhandeln |
+| § 335 | Unzulässigkeit einer Versäumnisentscheidung |
+| § 336 | Rechtsmittel bei Zurückweisung |
+| § 337 | Vertagung von Amts wegen |
+| § 338 | Einspruch |
+| § 339 | Einspruchsfrist |
+| § 340 | Einspruchsschrift |
+| § 340a | Zustellung der Einspruchsschrift |
+| § 341 | Einspruchsprüfung |
+| § 341a | Einspruchstermin |
+| § 342 | Wirkung des zulässigen Einspruchs |
+| § 343 | Entscheidung nach Einspruch |
+| § 344 | Versäumniskosten |
+| § 345 | Zweites Versäumnisurteil |
+| § 346 | Verzicht und Zurücknahme des Einspruchs |
+| § 347 | Verfahren bei Widerklage und Zwischenstreit |
+|  | Titel 4 |
+|  | Verfahren vor dem Einzelrichter |
+| § 348 | Originärer Einzelrichter |
+| § 348a | Obligatorischer Einzelrichter |
+| § 349 | Vorsitzender der Kammer für Handelssachen |
+| § 350 | Rechtsmittel |
+| §§ 351 bis 354 | (weggefallen) |
+|  | Titel 5 |
+|  | Allgemeine Vorschriften über die Beweisaufnahme |
+| § 355 | Unmittelbarkeit der Beweisaufnahme |
+| § 356 | Beibringungsfrist |
+| § 357 | Parteiöffentlichkeit |
+| § 357a | (weggefallen) |
+| § 358 | Notwendigkeit eines Beweisbeschlusses |
+| § 358a | Beweisbeschluss und Beweisaufnahme vor mündlicher Verhandlung |
+| § 359 | Inhalt des Beweisbeschlusses |
+| § 360 | Änderung des Beweisbeschlusses |
+| § 361 | Beweisaufnahme durch beauftragten Richter |
+| § 362 | Beweisaufnahme durch ersuchten Richter |
+| § 363 | Beweisaufnahme im Ausland |
+| § 364 | Parteimitwirkung bei Beweisaufnahme im Ausland |
+| § 365 | Abgabe durch beauftragten oder ersuchten Richter |
+| § 366 | Zwischenstreit |
+| § 367 | Ausbleiben der Partei |
+| § 368 | Neuer Beweistermin |
+| § 369 | Ausländische Beweisaufnahme |
+| § 370 | Fortsetzung der mündlichen Verhandlung |
+|  | Titel 6 |
+|  | Beweis durch Augenschein |
+| § 371 | Beweis durch Augenschein |
+| § 371a | Beweiskraft elektronischer Dokumente |
+| § 371b | Beweiskraft gescannter öffentlicher Urkunden |
+| § 372 | Beweisaufnahme |
+| § 372a | Untersuchungen zur Feststellung der Abstammung |
+|  | Titel 7 |
+|  | Zeugenbeweis |
+| § 373 | Beweisantritt |
+| § 374 | (weggefallen) |
+| § 375 | Beweisaufnahme durch beauftragten oder ersuchten Richter |
+| § 376 | Vernehmung bei Amtsverschwiegenheit |
+| § 377 | Zeugenladung |
+| § 378 | Aussageerleichternde Unterlagen |
+| § 379 | Auslagenvorschuss |
+| § 380 | Folgen des Ausbleibens des Zeugen |
+| § 381 | Genügende Entschuldigung des Ausbleibens |
+| § 382 | Vernehmung an bestimmten Orten |
+| § 383 | Zeugnisverweigerung aus persönlichen Gründen |
+| § 384 | Zeugnisverweigerung aus sachlichen Gründen |
+| § 385 | Ausnahmen vom Zeugnisverweigerungsrecht |
+| § 386 | Erklärung der Zeugnisverweigerung |
+| § 387 | Zwischenstreit über Zeugnisverweigerung |
+| § 388 | Zwischenstreit über schriftliche Zeugnisverweigerung |
+| § 389 | Zeugnisverweigerung vor beauftragtem oder ersuchtem Richter |
+| § 390 | Folgen der Zeugnisverweigerung |
+| § 391 | Zeugenbeeidigung |
+| § 392 | Nacheid; Eidesnorm |
+| § 393 | Uneidliche Vernehmung |
+| § 394 | Einzelvernehmung |
+| § 395 | Wahrheitsermahnung; Vernehmung zur Person |
+| § 396 | Vernehmung zur Sache |
+| § 397 | Fragerecht der Parteien |
+| § 398 | Wiederholte und nachträgliche Vernehmung |
+| § 399 | Verzicht auf Zeugen |
+| § 400 | Befugnisse des mit der Beweisaufnahme betrauten Richters |
+| § 401 | Zeugenentschädigung |
+|  | Titel 8 |
+|  | Beweis durch Sachverständige |
+| § 402 | Anwendbarkeit der Vorschriften für Zeugen |
+| § 403 | Beweisantritt |
+| § 404 | Sachverständigenauswahl |
+| § 404a | Leitung der Tätigkeit des Sachverständigen |
+| § 405 | Auswahl durch den mit der Beweisaufnahme betrauten Richter |
+| § 406 | Ablehnung eines Sachverständigen |
+| § 407 | Pflicht zur Erstattung des Gutachtens |
+| § 407a | Weitere Pflichten des Sachverständigen |
+| § 408 | Gutachtenverweigerungsrecht |
+| § 409 | Folgen des Ausbleibens oder der Gutachtenverweigerung |
+| § 410 | Sachverständigenbeeidigung |
+| § 411 | Schriftliches Gutachten |
+| § 411a | Verwertung von Sachverständigengutachten aus anderen Verfahren |
+| § 412 | Neues Gutachten |
+| § 413 | Sachverständigenvergütung |
+| § 414 | Sachverständige Zeugen |
+|  | Titel 9 |
+|  | Beweis durch Urkunden |
+| § 415 | Beweiskraft öffentlicher Urkunden über Erklärungen |
+| § 416 | Beweiskraft von Privaturkunden |
+| § 416a | Beweiskraft des Ausdrucks eines öffentlichen elektronischen Dokuments |
+| § 417 | Beweiskraft öffentlicher Urkunden über amtliche Anordnung, Verfügung oder Entscheidung |
+| § 418 | Beweiskraft öffentlicher Urkunden mit anderem Inhalt |
+| § 419 | Beweiskraft mangelbehafteter Urkunden |
+| § 420 | Vorlegung durch Beweisführer; Beweisantritt |
+| § 421 | Vorlegung durch den Gegner; Beweisantritt |
+| § 422 | Vorlegungspflicht des Gegners nach bürgerlichem Recht |
+| § 423 | Vorlegungspflicht des Gegners bei Bezugnahme |
+| § 424 | Antrag bei Vorlegung durch Gegner |
+| § 425 | Anordnung der Vorlegung durch Gegner |
+| § 426 | Vernehmung des Gegners über den Verbleib |
+| § 427 | Folgen der Nichtvorlegung durch Gegner |
+| § 428 | Vorlegung durch Dritte; Beweisantritt |
+| § 429 | Vorlegungspflicht Dritter |
+| § 430 | Antrag bei Vorlegung durch Dritte |
+| § 431 | Vorlegungsfrist bei Vorlegung durch Dritte |
+| § 432 | Vorlegung durch Behörden oder Beamte; Beweisantritt |
+| § 433 | (weggefallen) |
+| § 434 | Vorlegung vor beauftragtem oder ersuchtem Richter |
+| § 435 | Vorlegung öffentlicher Urkunden in Urschrift oder beglaubigter Abschrift |
+| § 436 | Verzicht nach Vorlegung |
+| § 437 | Echtheit inländischer öffentlicher Urkunden |
+| § 438 | Echtheit ausländischer öffentlicher Urkunden |
+| § 439 | Erklärung über Echtheit von Privaturkunden |
+| § 440 | Beweis der Echtheit von Privaturkunden |
+| § 441 | Schriftvergleichung |
+| § 442 | Würdigung der Schriftvergleichung |
+| § 443 | Verwahrung verdächtiger Urkunden |
+| § 444 | Folgen der Beseitigung einer Urkunde |
+|  | Titel 10 |
+|  | Beweis durch Parteivernehmung |
+| § 445 | Vernehmung des Gegners; Beweisantritt |
+| § 446 | Weigerung des Gegners |
+| § 447 | Vernehmung der beweispflichtigen Partei auf Antrag |
+| § 448 | Vernehmung von Amts wegen |
+| § 449 | Vernehmung von Streitgenossen |
+| § 450 | Beweisbeschluss |
+| § 451 | Ausführung der Vernehmung |
+| § 452 | Beeidigung der Partei |
+| § 453 | Beweiswürdigung bei Parteivernehmung |
+| § 454 | Ausbleiben der Partei |
+| § 455 | Prozessunfähige |
+| §§ 456 bis 477 | (weggefallen) |
+|  | Titel 11 |
+|  | Abnahme von Eiden und Bekräftigungen |
+| § 478 | Eidesleistung in Person |
+| § 479 | Eidesleistung vor beauftragtem oder ersuchtem Richter |
+| § 480 | Eidesbelehrung |
+| § 481 | Eidesleistung; Eidesformel |
+| § 482 | (weggefallen) |
+| § 483 | Eidesleistung sprach- oder hörbehinderter Personen |
+| § 484 | Eidesgleiche Bekräftigung |
+|  | Titel 12 |
+|  | Selbständiges Beweisverfahren |
+| § 485 | Zulässigkeit |
+| § 486 | Zuständiges Gericht |
+| § 487 | Inhalt des Antrages |
+| §§ 488, 489 | (weggefallen) |
+| § 490 | Entscheidung über den Antrag |
+| § 491 | Ladung des Gegners |
+| § 492 | Beweisaufnahme |
+| § 493 | Benutzung im Prozess |
+| § 494 | Unbekannter Gegner |
+| § 494a | Frist zur Klageerhebung |
+| Abschnitt 2 |  |
+| Verfahren vor den Amtsgerichten |  |
+| § 495 | Anzuwendende Vorschriften |
+| § 495a | Verfahren nach billigem Ermessen |
+| § 496 | Einreichung von Schriftsätzen; Erklärungen zu Protokoll |
+| § 497 | Ladungen |
+| § 498 | Zustellung des Protokolls über die Klage |
+| § 499 | Belehrungen |
+| §§ 499a - 503 | (weggefallen) |
+| § 504 | Hinweis bei Unzuständigkeit des Amtsgerichts |
+| § 505 | (weggefallen) |
+| § 506 | Nachträgliche sachliche Unzuständigkeit |
+| §§ 507 - 509 | (weggefallen) |
+| § 510 | Erklärung über Urkunden |
+| § 510a | Inhalt des Protokolls |
+| § 510b | Urteil auf Vornahme einer Handlung |
+| § 510c | (weggefallen) |
+| Buch 3 |  |
+| Rechtsmittel |  |
+| Abschnitt 1 |  |
+| Berufung |  |
+| § 511 | Statthaftigkeit der Berufung |
+| § 512 | Vorentscheidungen im ersten Rechtszug |
+| § 513 | Berufungsgründe |
+| § 514 | Versäumnisurteile |
+| § 515 | Verzicht auf Berufung |
+| § 516 | Zurücknahme der Berufung |
+| § 517 | Berufungsfrist |
+| § 518 | Berufungsfrist bei Urteilsergänzung |
+| § 519 | Berufungsschrift |
+| § 520 | Berufungsbegründung |
+| § 521 | Zustellung der Berufungsschrift und -begründung |
+| § 522 | Zulässigkeitsprüfung; Zurückweisungsbeschluss |
+| § 523 | Terminsbestimmung |
+| § 524 | Anschlussberufung |
+| § 525 | Allgemeine Verfahrensgrundsätze |
+| § 526 | Entscheidender Richter |
+| § 527 | Vorbereitender Einzelrichter |
+| § 528 | Bindung an die Berufungsanträge |
+| § 529 | Prüfungsumfang des Berufungsgerichts |
+| § 530 | Verspätet vorgebrachte Angriffs- und Verteidigungsmittel |
+| § 531 | Zurückgewiesene und neue Angriffs- und Verteidigungsmittel |
+| § 532 | Rügen der Unzulässigkeit der Klage |
+| § 533 | Klageänderung; Aufrechnungserklärung; Widerklage |
+| § 534 | Verlust des Rügerechts |
+| § 535 | Gerichtliches Geständnis |
+| § 536 | Parteivernehmung |
+| § 537 | Vorläufige Vollstreckbarkeit |
+| § 538 | Zurückverweisung |
+| § 539 | Versäumnisverfahren |
+| § 540 | Inhalt des Berufungsurteils |
+| § 541 | Prozessakten |
+| Abschnitt 2 |  |
+| Revision |  |
+| § 542 | Statthaftigkeit der Revision |
+| § 543 | Zulassungsrevision |
+| § 544 | Nichtzulassungsbeschwerde |
+| § 545 | Revisionsgründe |
+| § 546 | Begriff der Rechtsverletzung |
+| § 547 | Absolute Revisionsgründe |
+| § 548 | Revisionsfrist |
+| § 549 | Revisionseinlegung |
+| § 550 | Zustellung der Revisionsschrift |
+| § 551 | Revisionsbegründung |
+| § 552 | Zulässigkeitsprüfung |
+| § 552a | Zurückweisungsbeschluss |
+| § 552b | Bestimmung zum Leitentscheidungsverfahren |
+| § 553 | Terminsbestimmung; Einlassungsfrist |
+| § 554 | Anschlussrevision |
+| § 555 | Anwendbare Vorschriften |
+| § 556 | Verlust des Rügerechts |
+| § 557 | Umfang der Revisionsprüfung |
+| § 558 | Vorläufige Vollstreckbarkeit |
+| § 559 | Beschränkte Nachprüfung tatsächlicher Feststellungen |
+| § 560 | Nicht revisible Gesetze |
+| § 561 | Revisionszurückweisung |
+| § 562 | Aufhebung des angefochtenen Urteils |
+| § 563 | Zurückverweisung; eigene Sachentscheidung |
+| § 564 | Keine Begründung der Entscheidung bei Rügen von Verfahrensmängeln |
+| § 565 | Leitentscheidung |
+| § 566 | Sprungrevision |
+| Abschnitt 3 |  |
+| Beschwerde |  |
+|  | Titel 1 |
+|  | Sofortige Beschwerde |
+| § 567 | Sofortige Beschwerde; Anschlussbeschwerde |
+| § 568 | Originärer Einzelrichter |
+| § 569 | Frist und Form |
+| § 570 | Aufschiebende Wirkung; einstweilige Anordnungen |
+| § 571 | Begründung, Präklusion, Ausnahmen vom Anwaltszwang |
+| § 572 | Gang des Beschwerdeverfahrens |
+| § 573 | Erinnerung |
+|  | Titel 2 |
+|  | Rechtsbeschwerde |
+| § 574 | Rechtsbeschwerde; Anschlussrechtsbeschwerde |
+| § 575 | Frist, Form und Begründung der Rechtsbeschwerde |
+| § 576 | Gründe der Rechtsbeschwerde |
+| § 577 | Prüfung und Entscheidung der Rechtsbeschwerde |
+| Buch 4 |  |
+| Wiederaufnahme des Verfahrens |  |
+| § 578 | Arten der Wiederaufnahme |
+| § 579 | Nichtigkeitsklage |
+| § 580 | Restitutionsklage |
+| § 581 | Besondere Voraussetzungen der Restitutionsklage |
+| § 582 | Hilfsnatur der Restitutionsklage |
+| § 583 | Vorentscheidungen |
+| § 584 | Ausschließliche Zuständigkeit für Nichtigkeits- und Restitutionsklagen |
+| § 585 | Allgemeine Verfahrensgrundsätze |
+| § 586 | Klagefrist |
+| § 587 | Klageschrift |
+| § 588 | Inhalt der Klageschrift |
+| § 589 | Zulässigkeitsprüfung |
+| § 590 | Neue Verhandlung |
+| § 591 | Rechtsmittel |
+| Buch 5 |  |
+| Urkunden- und Wechselprozess |  |
+| § 592 | Zulässigkeit |
+| § 593 | Klageinhalt; Urkunden |
+| § 594 | (weggefallen) |
+| § 595 | Keine Widerklage; Beweismittel |
+| § 596 | Abstehen vom Urkundenprozess |
+| § 597 | Klageabweisung |
+| § 598 | Zurückweisung von Einwendungen |
+| § 599 | Vorbehaltsurteil |
+| § 600 | Nachverfahren |
+| § 601 | (weggefallen) |
+| § 602 | Wechselprozess |
+| § 603 | Gerichtsstand |
+| § 604 | Klageinhalt; Ladungsfrist |
+| § 605 | Beweisvorschriften |
+| § 605a | Scheckprozess |
+| Buch 6 |  |
+| Weitere besondere Verfahren |  |
+| Abschnitt 1 |  |
+| Englischsprachige Verfahren |  |
+| § 606 | Klageschrift |
+| § 607 | Beteiligung Dritter am Rechtsstreit |
+| § 608 | Übersetzung |
+| § 609 | Rechtsmittelschrift |
+| Abschnitt 2 |  |
+| Verfahren vor den Commercial Courts und den Commercial Chambers |  |
+| § 610 | Anwendbare Vorschriften vor den Commercial Courts; Klageschrift |
+| § 611 | Verweisung an den Commercial Court |
+| § 612 | Organisationstermin |
+| § 613 | Wortprotokoll |
+| § 614 | Rechtsmittel gegen Urteile des Commercial Courts |
+| §§ 615 bis 687 | (weggefallen) |
+| Buch 7 |  |
+| Mahnverfahren |  |
+| § 688 | Zulässigkeit |
+| § 689 | Zuständigkeit; maschinelle Bearbeitung |
+| § 690 | Mahnantrag |
+| § 691 | Zurückweisung des Mahnantrags |
+| § 692 | Mahnbescheid |
+| § 693 | Zustellung des Mahnbescheids |
+| § 694 | Widerspruch gegen den Mahnbescheid |
+| § 695 | Mitteilung des Widerspruchs; Abschriften |
+| § 696 | Verfahren nach Widerspruch |
+| § 697 | Einleitung des Streitverfahrens |
+| § 698 | Abgabe des Verfahrens am selben Gericht |
+| § 699 | Vollstreckungsbescheid |
+| § 700 | Einspruch gegen den Vollstreckungsbescheid |
+| § 701 | Wegfall der Wirkung des Mahnbescheids |
+| § 702 | Form von Anträgen und Erklärungen |
+| § 703 | Kein Nachweis der Vollmacht |
+| § 703a | Urkunden-, Wechsel- und Scheckmahnverfahren |
+| § 703b | Sonderregelungen für maschinelle Bearbeitung |
+| § 703c | Formulare; Einführung der maschinellen Bearbeitung |
+| § 703d | Antragsgegner ohne allgemeinen inländischen Gerichtsstand |
+| Buch 8 |  |
+| Zwangsvollstreckung |  |
+|  | Abschnitt 1 |
+|  | Allgemeine Vorschriften |
+| § 704 | Vollstreckbare Endurteile |
+| § 705 | Formelle Rechtskraft |
+| § 706 | Rechtskraft- und Notfristzeugnis |
+| § 707 | Einstweilige Einstellung der Zwangsvollstreckung |
+| § 708 | Vorläufige Vollstreckbarkeit ohne Sicherheitsleistung |
+| § 709 | Vorläufige Vollstreckbarkeit gegen Sicherheitsleistung |
+| § 710 | Ausnahmen von der Sicherheitsleistung des Gläubigers |
+| § 711 | Abwendungsbefugnis |
+| § 712 | Schutzantrag des Schuldners |
+| § 713 | Unterbleiben von Schuldnerschutzanordnungen |
+| § 714 | Anträge zur vorläufigen Vollstreckbarkeit |
+| § 715 | Rückgabe der Sicherheit |
+| § 716 | Ergänzung des Urteils |
+| § 717 | Wirkungen eines aufhebenden oder abändernden Urteils |
+| § 718 | Vorabentscheidung über vorläufige Vollstreckbarkeit |
+| § 719 | Einstweilige Einstellung bei Rechtsmittel und Einspruch |
+| § 720 | Hinterlegung bei Abwendung der Vollstreckung |
+| § 720a | Sicherungsvollstreckung |
+| § 721 | Räumungsfrist |
+| § 722 | Vollstreckbarkeit ausländischer Urteile; Verordnungsermächtigung |
+| § 723 | Vollstreckungsurteil |
+| § 724 | Vollstreckbare Ausfertigung |
+| § 725 | Vollstreckungsklausel |
+| § 726 | Vollstreckbare Ausfertigung bei bedingten Leistungen |
+| § 727 | Vollstreckbare Ausfertigung für und gegen Rechtsnachfolger |
+| § 728 | Vollstreckbare Ausfertigung bei Nacherbe oder Testamentsvollstrecker |
+| § 729 | Vollstreckbare Ausfertigung gegen Vermögens- und Firmenübernehmer |
+| § 730 | Anhörung des Schuldners |
+| § 731 | Klage auf Erteilung der Vollstreckungsklausel |
+| § 732 | Erinnerung gegen Erteilung der Vollstreckungsklausel |
+| § 733 | Weitere vollstreckbare Ausfertigung |
+| § 734 | Vermerk über Ausfertigungserteilung auf der Urteilsurschrift |
+| § 735 | (weggefallen) |
+| § 736 | Zwangsvollstreckung für oder gegen eine Gesellschaft bürgerlichen Rechts bei nachträglicher Eintragung im Gesellschaftsregister |
+| § 737 | Zwangsvollstreckung bei Vermögens- oder Erbschaftsnießbrauch |
+| § 738 | Vollstreckbare Ausfertigung gegen Nießbraucher |
+| § 739 | Gewahrsamsvermutung bei Zwangsvollstreckung gegen Ehegatten und Lebenspartner |
+| § 740 | Zwangsvollstreckung in das Gesamtgut |
+| § 741 | Zwangsvollstreckung in das Gesamtgut bei Erwerbsgeschäft |
+| § 742 | Vollstreckbare Ausfertigung bei Gütergemeinschaft während des Rechtsstreits |
+| § 743 | Beendete Gütergemeinschaft |
+| § 744 | Vollstreckbare Ausfertigung bei beendeter Gütergemeinschaft |
+| § 744a | Zwangsvollstreckung bei Eigentums- und Vermögensgemeinschaft |
+| § 745 | Zwangsvollstreckung bei fortgesetzter Gütergemeinschaft |
+| § 746 | (weggefallen) |
+| § 747 | Zwangsvollstreckung in ungeteilten Nachlass |
+| § 748 | Zwangsvollstreckung bei Testamentsvollstrecker |
+| § 749 | Vollstreckbare Ausfertigung für und gegen Testamentsvollstrecker |
+| § 750 | Voraussetzungen der Zwangsvollstreckung |
+| § 751 | Bedingungen für Vollstreckungsbeginn |
+| § 752 | Sicherheitsleistung bei Teilvollstreckung |
+| § 752a | Versicherung der Vollmacht für Prozesshandlungen in der Zwangsvollstreckung |
+| § 753 | Vollstreckung durch Gerichtsvollzieher; elektronischer Rechtsverkehr; Verordnungsermächtigungen |
+| § 753a | Versicherung der Geldempfangsvollmacht bei der Vollstreckung durch Gerichtsvollzieher |
+| § 754 | Ermächtigung des Gerichtsvollziehers |
+| § 754a | Elektronischer Vollstreckungsauftrag |
+| § 755 | Ermittlung des Aufenthaltsorts des Schuldners |
+| § 756 | Zwangsvollstreckung bei Leistung Zug um Zug |
+| § 757 | Bestätigung empfangener Leistungen |
+| § 757a | Auskunfts- und Unterstützungsersuchen |
+| § 758 | Durchsuchung; Gewaltanwendung |
+| § 758a | Richterliche Durchsuchungsanordnung; Vollstreckung zur Unzeit |
+| § 759 | Zuziehung von Zeugen |
+| § 760 | Akteneinsicht; Aktenabschrift |
+| § 761 | (weggefallen) |
+| § 762 | Protokoll über Vollstreckungshandlungen |
+| § 763 | Aufforderungen und Mitteilungen |
+| § 764 | Vollstreckungsgericht |
+| § 765 | Vollstreckungsgerichtliche Anordnungen bei Leistung Zug um Zug |
+| § 765a | Vollstreckungsschutz |
+| § 766 | Erinnerung gegen Art und Weise der Zwangsvollstreckung |
+| § 767 | Vollstreckungsabwehrklage |
+| § 768 | Klage gegen Vollstreckungsklausel |
+| § 769 | Einstweilige Anordnungen |
+| § 770 | Einstweilige Anordnungen im Urteil |
+| § 771 | Drittwiderspruchsklage |
+| § 772 | Drittwiderspruchsklage bei Veräußerungsverbot |
+| § 773 | Drittwiderspruchsklage des Nacherben |
+| § 774 | Drittwiderspruchsklage des Ehegatten oder Lebenspartners |
+| § 775 | Einstellung oder Beschränkung der Zwangsvollstreckung |
+| § 776 | Aufhebung von Vollstreckungsmaßregeln |
+| § 777 | Erinnerung bei genügender Sicherung des Gläubigers |
+| § 778 | Zwangsvollstreckung vor Erbschaftsannahme |
+| § 779 | Fortsetzung der Zwangsvollstreckung nach dem Tod des Schuldners |
+| § 780 | Vorbehalt der beschränkten Erbenhaftung |
+| § 781 | Beschränkte Erbenhaftung in der Zwangsvollstreckung |
+| § 782 | Einreden des Erben gegen Nachlassgläubiger |
+| § 783 | Einreden des Erben gegen persönliche Gläubiger |
+| § 784 | Zwangsvollstreckung bei Nachlassverwaltung und -insolvenzverfahren |
+| § 785 | Vollstreckungsabwehrklage des Erben |
+| § 786 | Vollstreckungsabwehrklage bei beschränkter Haftung |
+| § 786a | See- und binnenschifffahrtsrechtliche Haftungsbeschränkung |
+| § 787 | Zwangsvollstreckung bei herrenlosem Grundstück oder Schiff |
+| § 788 | Kosten der Zwangsvollstreckung |
+| § 789 | Einschreiten von Behörden |
+| § 790 | (weggefallen) |
+| § 791 | (weggefallen) |
+| § 792 | Erteilung von Urkunden an Gläubiger |
+| § 793 | Sofortige Beschwerde |
+| § 794 | Weitere Vollstreckungstitel |
+| § 794a | Zwangsvollstreckung aus Räumungsvergleich |
+| § 795 | Anwendung der allgemeinen Vorschriften auf die weiteren Vollstreckungstitel |
+| § 795a | Zwangsvollstreckung aus Kostenfestsetzungsbeschluss |
+| § 795b | Vollstreckbarerklärung des gerichtlichen Vergleichs |
+| § 796 | Zwangsvollstreckung aus Vollstreckungsbescheiden |
+| § 796a | Voraussetzungen für die Vollstreckbarerklärung des Anwaltsvergleichs |
+| § 796b | Vollstreckbarerklärung durch das Prozessgericht |
+| § 796c | Vollstreckbarerklärung durch einen Notar |
+| § 797 | Verfahren bei vollstreckbaren Urkunden |
+| § 797a | Verfahren bei Gütestellenvergleichen |
+| § 798 | Wartefrist |
+| § 798a | (weggefallen) |
+| § 799 | Vollstreckbare Urkunde bei Rechtsnachfolge |
+| § 799a | Schadensersatzpflicht bei der Vollstreckung aus Urkunden durch andere Gläubiger |
+| § 800 | Vollstreckbare Urkunde gegen den jeweiligen Grundstückseigentümer |
+| § 800a | Vollstreckbare Urkunde bei Schiffshypothek |
+| § 801 | Landesrechtliche Vollstreckungstitel |
+| § 802 | Ausschließlichkeit der Gerichtsstände |
+| Abschnitt 2 |  |
+| Zwangsvollstreckung wegen Geldforderungen |  |
+|  | Titel 1 |
+|  | Allgemeine Vorschriften |
+| § 802a | Grundsätze der Vollstreckung; Regelbefugnisse des Gerichtsvollziehers |
+| § 802b | Gütliche Erledigung; Vollstreckungsaufschub bei Zahlungsvereinbarung |
+| § 802c | Vermögensauskunft des Schuldners |
+| § 802d | Weitere Vermögensauskunft |
+| § 802e | Zuständigkeit |
+| § 802f | Abnahme der Vermögensauskunft |
+| § 802g | Erzwingungshaft |
+| § 802h | Unzulässigkeit der Haftvollstreckung |
+| § 802i | Vermögensauskunft des verhafteten Schuldners |
+| § 802j | Dauer der Haft; erneute Haft |
+| § 802k | Zentrale Verwaltung der Vermögensverzeichnisse |
+| § 802l | Auskunftsrechte des Gerichtsvollziehers |
+|  | Titel 2 |
+|  | Zwangsvollstreckung in des bewegliche Vermögen |
+|  | Untertitel 1 |
+|  | Allgemeine Vorschriften |
+| § 803 | Pfändung |
+| § 804 | Pfändungspfandrecht |
+| § 805 | Klage auf vorzugsweise Befriedigung |
+| § 806 | Keine Gewährleistung bei Pfandveräußerung |
+| § 806a | Mitteilungen und Befragung durch den Gerichtsvollzieher |
+| § 806b | (weggefallen) |
+| § 807 | Abnahme der Vermögensauskunft nach Pfändungsversuch |
+|  | Untertitel 2 |
+|  | Zwangsvollstreckung in körperliche Sachen |
+| § 808 | Pfändung beim Schuldner |
+| § 809 | Pfändung beim Gläubiger oder bei Dritten |
+| § 810 | Pfändung ungetrennter Früchte |
+| § 811 | Unpfändbare Sachen und Tiere |
+| § 811a | Austauschpfändung |
+| § 811b | Vorläufige Austauschpfändung |
+| § 811c | Vorwegpfändung |
+| § 812 | (weggefallen) |
+| § 813 | Schätzung |
+| § 813a | (weggefallen) |
+| § 813b | (weggefallen) |
+| § 814 | Öffentliche Versteigerung |
+| § 815 | Gepfändetes Geld |
+| § 816 | Zeit und Ort der Versteigerung |
+| § 817 | Zuschlag und Ablieferung |
+| § 817a | Mindestgebot |
+| § 818 | Einstellung der Versteigerung |
+| § 819 | Wirkung des Erlösempfanges |
+| § 820 | (weggefallen) |
+| § 821 | Verwertung von Wertpapieren |
+| § 822 | Umschreibung von Namenspapieren |
+| § 823 | Außer Kurs gesetzte Inhaberpapiere |
+| § 824 | Verwertung ungetrennter Früchte |
+| § 825 | Andere Verwertungsart |
+| § 826 | Anschlusspfändung |
+| § 827 | Verfahren bei mehrfacher Pfändung |
+|  | Untertitel 3 |
+|  | Zwangsvollstreckung in Forderungen und andere Vermögensrechte |
+| § 828 | Zuständigkeit des Vollstreckungsgerichts |
+| § 829 | Pfändung einer Geldforderung; Verordnungsermächtigung |
+| § 829a | Elektronischer Antrag auf Erlass eines Pfändungs- und Überweisungsbeschlusses |
+| § 830 | Pfändung einer Hypothekenforderung |
+| § 830a | Pfändung einer Schiffshypothekenforderung |
+| § 831 | Pfändung indossabler Papiere |
+| § 832 | Pfändungsumfang bei fortlaufenden Bezügen |
+| § 833 | Pfändungsumfang bei Arbeits- und Diensteinkommen |
+| § 833a | Pfändungsumfang bei Kontoguthaben |
+| § 834 | Keine Anhörung des Schuldners |
+| § 835 | Überweisung einer Geldforderung |
+| § 836 | Wirkung der Überweisung |
+| § 837 | Überweisung einer Hypothekenforderung |
+| § 837a | Überweisung einer Schiffshypothekenforderung |
+| § 838 | Einrede des Schuldners bei Faustpfand |
+| § 839 | Überweisung bei Abwendungsbefugnis |
+| § 840 | Erklärungspflicht des Drittschuldners |
+| § 841 | Pflicht zur Streitverkündung |
+| § 842 | Schadenersatz bei verzögerter Beitreibung |
+| § 843 | Verzicht des Pfandgläubigers |
+| § 844 | Andere Verwertungsart |
+| § 845 | Vorpfändung |
+| § 846 | Zwangsvollstreckung in Herausgabeansprüche |
+| § 847 | Herausgabeanspruch auf eine bewegliche Sache |
+| § 847a | Herausgabeanspruch auf ein Schiff |
+| § 848 | Herausgabeanspruch auf eine unbewegliche Sache |
+| § 849 | Keine Überweisung an Zahlungs statt |
+| § 850 | Pfändungsschutz für Arbeitseinkommen |
+| § 850a | Unpfändbare Bezüge |
+| § 850b | Bedingt pfändbare Bezüge |
+| § 850c | Pfändungsgrenzen für Arbeitseinkommen |
+| § 850d | Pfändbarkeit bei Unterhaltsansprüchen |
+| § 850e | Berechnung des pfändbaren Arbeitseinkommens |
+| § 850f | Änderung des unpfändbaren Betrages |
+| § 850g | Änderung der Unpfändbarkeitsvoraussetzungen |
+| § 850h | Verschleiertes Arbeitseinkommen |
+| § 850i | Pfändungsschutz für sonstige Einkünfte |
+| § 850k | Einrichtung und Beendigung des Pfändungsschutzkontos |
+| § 850l | Pfändung des Gemeinschaftskontos |
+| § 851 | Nicht übertragbare Forderungen |
+| § 851a | Pfändungsschutz für Landwirte |
+| § 851b | Pfändungsschutz bei Miet- und Pachtzinsen |
+| § 851c | Pfändungsschutz bei Altersrenten |
+| § 851d | Pfändungsschutz bei steuerlich gefördertem Altersvorsorgevermögen |
+| § 852 | Beschränkt pfändbare Forderungen |
+| § 853 | Mehrfache Pfändung einer Geldforderung |
+| § 854 | Mehrfache Pfändung eines Anspruchs auf bewegliche Sachen |
+| § 855 | Mehrfache Pfändung eines Anspruchs auf eine unbewegliche Sache |
+| § 855a | Mehrfache Pfändung eines Anspruchs auf ein Schiff |
+| § 856 | Klage bei mehrfacher Pfändung |
+| § 857 | Zwangsvollstreckung in andere Vermögensrechte |
+| § 858 | Zwangsvollstreckung in Schiffspart |
+| § 859 | Pfändung von Gesamthandanteilen |
+| § 860 | Pfändung von Gesamtgutanteilen |
+| §§ 861, 862 | (weggefallen) |
+| § 863 | Pfändungsbeschränkungen bei Erbschaftsnutzungen |
+|  | Titel 3 |
+|  | Zwangsvollstreckung in das unbewegliche Vermögen |
+| § 864 | Gegenstand der Immobiliarvollstreckung |
+| § 865 | Verhältnis zur Mobiliarvollstreckung |
+| § 866 | Arten der Vollstreckung |
+| § 867 | Zwangshypothek |
+| § 868 | Erwerb der Zwangshypothek durch den Eigentümer |
+| § 869 | Zwangsversteigerung und Zwangsverwaltung |
+| § 870 | Grundstücksgleiche Rechte |
+| § 870a | Zwangsvollstreckung in ein Schiff oder Schiffsbauwerk |
+| § 871 | Landesrechtlicher Vorbehalt bei Eisenbahnen |
+|  | Titel 4 |
+|  | Verteilungsverfahren |
+| § 872 | Voraussetzungen |
+| § 873 | Aufforderung des Verteilungsgerichts |
+| § 874 | Teilungsplan |
+| § 875 | Terminsbestimmung |
+| § 876 | Termin zur Erklärung und Ausführung |
+| § 877 | Säumnisfolgen |
+| § 878 | Widerspruchsklage |
+| § 879 | Zuständigkeit für die Widerspruchsklage |
+| § 880 | Inhalt des Urteils |
+| § 881 | Versäumnisurteil |
+| § 882 | Verfahren nach dem Urteil |
+|  | Titel 5 |
+|  | Zwangsvollstreckung in Sachen, die der Erfüllung öffentlicher Aufgaben dienen |
+| § 882a | Zwangsvollstreckung wegen einer Geldforderung |
+|  | Titel 6 |
+|  | Schuldnerverzeichnis |
+| § 882b | Inhalt des Schuldnerverzeichnisses |
+| § 882c | Eintragungsanordnung |
+| § 882d | Vollziehung der Eintragungsanordnung |
+| § 882e | Löschung |
+| § 882f | Einsicht in das Schuldnerverzeichnis |
+| § 882g | Erteilung von Abdrucken |
+| § 882h | Zuständigkeit; Ausgestaltung des Schuldnerverzeichnisses |
+| § 882i | Rechte der Betroffenen |
+| Abschnitt 3 |  |
+| Zwangsvollstreckung zur Erwirkung der Herausgabe von Sachen und zur Erwirkung von Handlungen oder Unterlassungen |  |
+| § 883 | Herausgabe bestimmter beweglicher Sachen |
+| § 884 | Leistung einer bestimmten Menge vertretbarer Sachen |
+| § 885 | Herausgabe von Grundstücken oder Schiffen |
+| § 885a | Beschränkter Vollstreckungsauftrag |
+| § 886 | Herausgabe bei Gewahrsam eines Dritten |
+| § 887 | Vertretbare Handlungen |
+| § 888 | Nicht vertretbare Handlungen |
+| § 888a | Keine Handlungsvollstreckung bei Entschädigungspflicht |
+| § 889 | Eidesstattliche Versicherung nach bürgerlichem Recht |
+| § 890 | Erzwingung von Unterlassungen und Duldungen |
+| § 891 | Verfahren; Anhörung des Schuldners; Kostenentscheidung |
+| § 892 | Widerstand des Schuldners |
+| § 893 | Klage auf Leistung des Interesses |
+| § 894 | Fiktion der Abgabe einer Willenserklärung |
+| § 895 | Willenserklärung zwecks Eintragung bei vorläufig vollstreckbarem Urteil |
+| § 896 | Erteilung von Urkunden an Gläubiger |
+| § 897 | Übereignung; Verschaffung von Grundpfandrechten |
+| § 898 | Gutgläubiger Erwerb |
+| Abschnitt 4 |  |
+| Wirkungen des Pfändungsschutzkontos |  |
+| § 899 | Pfändungsfreier Betrag; Übertragung |
+| § 900 | Moratorium bei Überweisung an den Gläubiger |
+| § 901 | Verbot der Aufrechnung und Verrechnung |
+| § 902 | Erhöhungsbeträge |
+| § 903 | Nachweise über Erhöhungsbeträge |
+| § 904 | Nachzahlung von Leistungen |
+| § 905 | Festsetzung der Erhöhungsbeträge durch das Vollstreckungsgericht |
+| § 906 | Festsetzung eines abweichenden pfändungsfreien Betrages durch das Vollstreckungsgericht |
+| § 907 | Festsetzung der Unpfändbarkeit von Kontoguthaben auf dem Pfändungsschutzkonto |
+| § 908 | Aufgaben des Kreditinstituts |
+| § 909 | Datenweitergabe; Löschungspflicht |
+| § 910 | Verwaltungsvollstreckung |
+| §§ 911 bis 915h | (weggefallen) |
+| Abschnitt 5 |  |
+| Arrest und einstweilige Verfügung |  |
+| § 916 | Arrestanspruch |
+| § 917 | Arrestgrund bei dinglichem Arrest |
+| § 918 | Arrestgrund bei persönlichem Arrest |
+| § 919 | Arrestgericht |
+| § 920 | Arrestgesuch |
+| § 921 | Entscheidung über das Arrestgesuch |
+| § 922 | Arresturteil und Arrestbeschluss |
+| § 923 | Abwendungsbefugnis |
+| § 924 | Widerspruch |
+| § 925 | Entscheidung nach Widerspruch |
+| § 926 | Anordnung der Klageerhebung |
+| § 927 | Aufhebung wegen veränderter Umstände |
+| § 928 | Vollziehung des Arrestes |
+| § 929 | Vollstreckungsklausel; Vollziehungsfrist |
+| § 930 | Vollziehung in bewegliches Vermögen und Forderungen |
+| § 931 | Vollziehung in eingetragenes Schiff oder Schiffsbauwerk |
+| § 932 | Arresthypothek |
+| § 933 | Vollziehung des persönlichen Arrestes |
+| § 934 | Aufhebung der Arrestvollziehung |
+| § 935 | Einstweilige Verfügung bezüglich Streitgegenstand |
+| § 936 | Anwendung der Arrestvorschriften |
+| § 937 | Zuständiges Gericht |
+| § 938 | Inhalt der einstweiligen Verfügung |
+| § 939 | Aufhebung gegen Sicherheitsleistung |
+| § 940 | Einstweilige Verfügung zur Regelung eines einstweiligen Zustandes |
+| § 940a | Räumung von Wohnraum |
+| § 941 | Ersuchen um Eintragungen im Grundbuch usw. |
+| § 942 | Zuständigkeit des Amtsgerichts der belegenen Sache |
+| § 943 | Gericht der Hauptsache |
+| § 944 | Entscheidung des Vorsitzenden bei Dringlichkeit |
+| § 945 | Schadensersatzpflicht |
+| § 945a | Einreichung von Schutzschriften |
+| § 945b | Verordnungsermächtigung |
+| Abschnitt 6 |  |
+| Grenzüberschreitende vorläufige Kontenpfändung |  |
+|  | Titel 1 |
+|  | Erlass des Beschlusses zur vorläufigen Kontenpfändung |
+| § 946 | Zuständigkeit |
+| § 947 | Verfahren |
+| § 948 | Ersuchen um Einholung von Kontoinformationen |
+| § 949 | Nicht rechtzeitige Einleitung des Hauptsacheverfahrens |
+|  | Titel 2 |
+|  | Vollziehung des Beschlusses zur vorläufigen Kontenpfändung |
+| § 950 | Anwendbare Vorschriften |
+| § 951 | Vollziehung von im Inland erlassenen Beschlüssen |
+| § 952 | Vollziehung von in einem anderen Mitgliedstaat erlassenen Beschlüssen |
+|  | Titel 3 |
+|  | Rechtsbehelfe |
+| § 953 | Rechtsbehelfe des Gläubigers |
+| § 954 | Rechtsbehelfe nach den Artikeln 33 bis 35 der Verordnung (EU) Nr. 655/2014 |
+| § 955 | Sicherheitsleistung nach Artikel 38 der Verordnung (EU) Nr. 655/2014 |
+| § 956 | Rechtsmittel gegen die Entscheidungen nach § 954 Absatz 1 bis 3 und § 955 |
+| § 957 | Ausschluss der Rechtsbeschwerde |
+|  | Titel 4 |
+|  | Schadensersatz; Verordnungsermächtigung |
+| § 958 | Schadensersatz |
+| § 959 | Verordnungsermächtigung |
+| Buch 9 |  |
+| (weggefallen) |  |
+| Buch 10 |  |
+| Schiedsrichterliches Verfahren |  |
+| Abschnitt 1 |  |
+| Allgemeine Vorschriften |  |
+| § 1025 | Anwendungsbereich |
+| § 1026 | Umfang gerichtlicher Tätigkeit |
+| § 1027 | Verlust des Rügerechts |
+| § 1028 | Empfang schriftlicher Mitteilungen bei unbekanntem Aufenthalt |
+| Abschnitt 2 |  |
+| Schiedsvereinbarung |  |
+| § 1029 | Begriffsbestimmung |
+| § 1030 | Schiedsfähigkeit |
+| § 1031 | Form der Schiedsvereinbarung |
+| § 1032 | Schiedsvereinbarung und Klage vor Gericht |
+| § 1033 | Schiedsvereinbarung und einstweilige gerichtliche Maßnahmen |
+| Abschnitt 3 |  |
+| Bildung des Schiedsgerichts |  |
+| § 1034 | Zusammensetzung des Schiedsgerichts |
+| § 1035 | Bestellung der Schiedsrichter |
+| § 1036 | Ablehnung eines Schiedsrichters |
+| § 1037 | Ablehnungsverfahren |
+| § 1038 | Untätigkeit oder Unmöglichkeit der Aufgabenerfüllung |
+| § 1039 | Bestellung eines Ersatzschiedsrichters |
+| Abschnitt 4 |  |
+| Zuständigkeit des Schiedsgerichts |  |
+| § 1040 | Befugnis des Schiedsgerichts zur Entscheidung über die eigene Zuständigkeit |
+| § 1041 | Maßnahmen des einstweiligen Rechtsschutzes |
+| Abschnitt 5 |  |
+| Durchführung des schiedsrichterlichen Verfahrens |  |
+| § 1042 | Allgemeine Verfahrensregeln |
+| § 1043 | Ort des schiedsrichterlichen Verfahrens |
+| § 1044 | Beginn des schiedsrichterlichen Verfahrens |
+| § 1045 | Verfahrenssprache |
+| § 1046 | Klage und Klagebeantwortung |
+| § 1047 | Mündliche Verhandlung und schriftliches Verfahren |
+| § 1048 | Säumnis einer Partei |
+| § 1049 | Vom Schiedsgericht bestellter Sachverständiger |
+| § 1050 | Gerichtliche Unterstützung bei der Beweisaufnahme und sonstige richterliche Handlungen |
+| Abschnitt 6 |  |
+| Schiedsspruch und Beendigung des Verfahrens |  |
+| § 1051 | Anwendbares Recht |
+| § 1052 | Entscheidung durch ein Schiedsrichterkollegium |
+| § 1053 | Vergleich |
+| § 1054 | Form und Inhalt des Schiedsspruchs |
+| § 1055 | Wirkungen des Schiedsspruchs |
+| § 1056 | Beendigung des schiedsrichterlichen Verfahrens |
+| § 1057 | Entscheidung über die Kosten |
+| § 1058 | Berichtigung, Auslegung und Ergänzung des Schiedsspruchs |
+| Abschnitt 7 |  |
+| Rechtsbehelf gegen den Schiedsspruch |  |
+| § 1059 | Aufhebungsantrag |
+| Abschnitt 8 |  |
+| Voraussetzungen der Anerkennung und Vollstreckung von Schiedssprüchen |  |
+| § 1060 | Inländische Schiedssprüche |
+| § 1061 | Ausländische Schiedssprüche |
+| Abschnitt 9 |  |
+| Gerichtliches Verfahren |  |
+| § 1062 | Zuständigkeit |
+| § 1063 | Allgemeine Vorschriften |
+| § 1064 | Besonderheiten bei der Vollstreckbarerklärung von Schiedssprüchen |
+| § 1065 | Rechtsmittel |
+| Abschnitt 10 |  |
+| Außervertragliche Schiedsgerichte |  |
+| § 1066 | Entsprechende Anwendung der Vorschriften des Buches 10 |
+| Buch 11 |  |
+| Justizielle Zusammenarbeit in der Europäischen Union |  |
+| Abschnitt 1 |  |
+| Zustellung nach der Verordnung (EU) 2020/1784 |  |
+| § 1067 | Zustellung durch Auslandsvertretungen |
+| § 1068 | Elektronische Zustellung |
+| § 1069 | Zuständigkeiten nach der Verordnung (EU) 2020/1784; Verordnungsermächtigungen |
+| § 1070 | Sprache eingehender Anträge, Bescheinigungen und Mitteilungen |
+| § 1071 | Zustellung nach dem Abkommen zwischen der Europäischen Gemeinschaft und dem Königreich Dänemark vom 19. Oktober 2005 über die Zustellung gerichtlicher und außergerichtlicher Schriftstücke in Zivil- oder Handelssachen |
+| Abschnitt 2 |  |
+| Beweisaufnahme nach der Verordnung (EU) 2020/1783 |  |
+| § 1072 | Beweisaufnahme in den Mitgliedstaaten der Europäischen Union |
+| § 1073 | Teilnahmerechte |
+| § 1074 | Zuständigkeiten nach der Verordnung (EU) 2020/1783; Verordnungsermächtigung |
+| § 1075 | Sprache eingehender Ersuchen |
+| Abschnitt 3 |  |
+| Prozesskostenhilfe nach der Richtlinie 2003/8/EG |  |
+| § 1076 | Anwendbare Vorschriften |
+| § 1077 | Ausgehende Ersuchen |
+| § 1078 | Eingehende Ersuchen |
+| Abschnitt 4 |  |
+| Europäische Vollstreckungstitel nach der Verordnung (EG) Nr. 805/2004 |  |
+|  | Titel 1 |
+|  | Bestätigung inländischer Titel als Europäische Vollstreckungstitel |
+| § 1079 | Zuständigkeit |
+| § 1080 | Entscheidung |
+| § 1081 | Berichtigung und Widerruf |
+|  | Titel 2 |
+|  | Zwangsvollstreckung aus Europäischen Vollstreckungstiteln im Inland |
+| § 1082 | Vollstreckungstitel |
+| § 1083 | Übersetzung |
+| § 1084 | Anträge nach den Artikeln 21 und 23 der Verordnung (EG) Nr. 805/2004 |
+| § 1085 | Einstellung der Zwangsvollstreckung |
+| § 1086 | Vollstreckungsabwehrklage |
+| Abschnitt 5 |  |
+| Europäisches Mahnverfahren nach der Verordnung (EG) Nr. 1896/2006 |  |
+|  | Titel 1 |
+|  | Allgemeine Vorschriften |
+| § 1087 | Zuständigkeit |
+| § 1088 | Maschinelle Bearbeitung |
+| § 1089 | Zustellung |
+|  | Titel 2 |
+|  | Einspruch gegen den Europäischen Zahlungsbefehl |
+| § 1090 | Verfahren nach Einspruch |
+| § 1091 | Einleitung des Streitverfahrens |
+|  | Titel 3 |
+|  | Überprüfung des Europäischen Zahlungsbefehls in Ausnahmefällen |
+| § 1092 | Verfahren |
+| § 1092a | Rechtsbehelf bei Nichtzustellung oder bei nicht ordnungsgemäßer Zustellung des Europäischen Zahlungsbefehls |
+|  | Titel 4 |
+|  | Zwangsvollstreckung aus dem Europäischen Zahlungsbefehl |
+| § 1093 | Vollstreckungsklausel |
+| § 1094 | Übersetzung |
+| § 1095 | Vollstreckungsschutz und Vollstreckungsabwehrklage gegen den im Inland erlassenen Europäischen Zahlungsbefehl |
+| § 1096 | Anträge nach den Artikeln 22 und 23 der Verordnung (EG) Nr. 1896/2006; Vollstreckungsabwehrklage |
+| Abschnitt 6 |  |
+| Europäisches Verfahren für geringfügige Forderungen nach der Verordnung (EG) Nr. 861/2007 |  |
+|  | Titel 1 |
+|  | Erkenntnisverfahren |
+| § 1097 | Einleitung und Durchführung des Verfahrens |
+| § 1098 | Annahmeverweigerung auf Grund der verwendeten Sprache |
+| § 1099 | Widerklage |
+| § 1100 | Mündliche Verhandlung |
+| § 1101 | Beweisaufnahme |
+| § 1102 | Urteil |
+| § 1103 | Säumnis |
+| § 1104 | Abhilfe bei unverschuldeter Säumnis des Beklagten |
+| § 1104a | Gemeinsame Gerichte |
+|  | Titel 2 |
+|  | Zwangsvollstreckung |
+| § 1105 | Zwangsvollstreckung inländischer Titel |
+| § 1106 | Bestätigung inländischer Titel |
+| § 1107 | Ausländische Vollstreckungstitel |
+| § 1108 | Übersetzung |
+| § 1109 | Anträge nach den Artikeln 22 und 23 der Verordnung (EG) Nr. 861/2007; Vollstreckungsabwehrklage |
+| Abschnitt 7 |  |
+| Anerkennung und Vollstreckung nach der Verordnung (EU) Nr. 1215/2012 |  |
+|  | Titel 1 |
+|  | Bescheinigung über inländische Titel |
+| § 1110 | Zuständigkeit |
+| § 1111 | Verfahren |
+|  | Titel 2 |
+|  | Anerkennung und Vollstreckung ausländischer Titel im Inland |
+| § 1112 | Entbehrlichkeit der Vollstreckungsklausel |
+| § 1113 | Übersetzung oder Transliteration |
+| § 1114 | Anfechtung der Anpassung eines Titels |
+| § 1115 | Versagung der Anerkennung oder der Vollstreckung |
+| § 1116 | Wegfall oder Beschränkung der Vollstreckbarkeit im Ursprungsmitgliedstaat |
+| § 1117 | Vollstreckungsabwehrklage |
+| Abschnitt 8 |  |
+| Beweis der Echtheit ausländischer öffentlicher Urkunden nach der Verordnung (EU) 2016/1191 |  |
+| § 1118 | Zentralbehörde |
+| § 1119 | Verwaltungszusammenarbeit |
+| § 1120 | Mehrsprachige Formulare |
+| Buch 12 |  |
+| Erprobung und Evaluierung |  |
+| Abschnitt 1 |  |
+| Allgemeine Vorschriften |  |
+| § 1121 | Zielsetzung und Anwendungsbereich |
+| Abschnitt 2 |  |
+| Erprobung eines Online-Verfahrens |  |
+|  | Titel 1 |
+|  | Anwendungsbereich |
+| § 1122 | Umfang der Erprobung |
+| § 1123 | Verordnungsermächtigungen |
+|  | Titel 2 |
+|  | Verfahren |
+| § 1124 | Digitale Kommunikation; Verordnungsermächtigung |
+| § 1125 | Digitale Eingabesysteme im Online-Verfahren; Verordnungsermächtigung |
+| § 1126 | Digitale Strukturierung |
+| § 1127 | Verhandlung |
+| § 1128 | Versäumnisurteil |
+| § 1129 | Beweisaufnahme |
+| § 1130 | Benachrichtigung; Ersetzung der Verkündung |
+|  | Titel 3 |
+|  | Kommunikationsplattform |
+| § 1131 | Entwicklung und Bereitstellung; Verordnungsermächtigungen |
+| § 1132 | Kommunikations-, Austausch- und Übermittlungsformen |
+| § 1133 | Nutzungspflichten; Gelegenheit zur Identifizierung |
+|  | Titel 4 |
+|  | Evaluierung |
+| § 1134 | Evaluierung |
+| Abschnitt 3 |  |
+| Erprobung weiterer digitaler Eingabesysteme |  |
+| § 1135 | Umfang der Erprobung |
+| § 1136 | Evaluierung |
+
+## Titel 1: Sachliche Zuständigkeit der Gerichte und Wertvorschriften
 
 ### § 1 — Sachliche Zuständigkeit
 
@@ -249,8 +1558,7 @@ Unter mehreren zuständigen Gerichten hat der Kläger die Wahl.
 
 (2) Der Beschluss, der das zuständige Gericht bestimmt, ist nicht anfechtbar.
 
-## Titel 3: Vereinbarung über die
-Zuständigkeit der Gerichte
+## Titel 3: Vereinbarung über die Zuständigkeit der Gerichte
 
 ### § 38 — Zugelassene Gerichtsstandsvereinbarung
 
@@ -278,8 +1586,9 @@ Die Zuständigkeit eines Gerichts des ersten Rechtszuges wird ferner dadurch beg
 
 2. für die Klage ein ausschließlicher Gerichtsstand begründet ist.
 
-## Titel 4: Ausschließung und Ablehnung
-der Gerichtspersonen
+In diesen Fällen wird die Zuständigkeit eines Gerichts auch nicht durch rügeloses Verhandeln zur Hauptsache begründet.
+
+## Titel 4: Ausschließung und Ablehnung der Gerichtspersonen
 
 ### § 41 — Ausschluss von der Ausübung des Richteramtes
 
@@ -353,8 +1662,7 @@ Das für die Erledigung eines Ablehnungsgesuchs zuständige Gericht hat auch dan
 
 Die Vorschriften dieses Titels sind auf den Urkundsbeamten der Geschäftsstelle entsprechend anzuwenden; die Entscheidung ergeht durch das Gericht, bei dem er angestellt ist.
 
-## Titel 1: Parteifähigkeit;
-Prozessfähigkeit
+## Titel 1: Parteifähigkeit; Prozessfähigkeit
 
 ### § 50 — Parteifähigkeit
 
@@ -428,8 +1736,7 @@ Streitgenossen stehen, soweit nicht aus den Vorschriften des bürgerlichen Recht
 
 Das Recht zur Betreibung des Prozesses steht jedem Streitgenossen zu; zu allen Terminen sind sämtliche Streitgenossen zu laden.
 
-## Titel 3: Beteiligung Dritter am
-Rechtsstreit
+## Titel 3: Beteiligung Dritter am Rechtsstreit
 
 ### § 64 — Hauptintervention
 
@@ -515,8 +1822,7 @@ Wird von dem verklagten Schuldner einem Dritten, der die geltend gemachte Forder
 
 Ist von dem Eigentümer einer Sache oder von demjenigen, dem ein Recht an einer Sache zusteht, wegen einer Beeinträchtigung des Eigentums oder seines Rechts Klage auf Beseitigung der Beeinträchtigung oder auf Unterlassung weiterer Beeinträchtigungen erhoben, so sind die Vorschriften des § 76 entsprechend anzuwenden, sofern der Beklagte die Beeinträchtigung in Ausübung des Rechtes eines Dritten vorgenommen zu haben behauptet.
 
-## Titel 4: Prozessbevollmächtigte und
-Beistände
+## Titel 4: Prozessbevollmächtigte und Beistände
 
 ### § 78 — Anwaltsprozess
 
@@ -560,6 +1866,8 @@ Beistände
 
 4. Personen, die Inkassodienstleistungen erbringen (registrierte Personen nach § 10 Absatz 1 Satz 1 Nummer 1 des Rechtsdienstleistungsgesetzes), und Kreditdienstleistungsinstitute mit einer Erlaubnis nach § 10 Absatz 1 des Kreditzweitmarktgesetzes im Mahnverfahren bis zur Abgabe an das Streitgericht und im Verfahren der Zwangsvollstreckung wegen Geldforderungen in das bewegliche Vermögen mit Ausnahme von Handlungen, die ein streitiges Verfahren einleiten oder innerhalb eines streitigen Verfahrens vorzunehmen sind.
 
+Bevollmächtigte, die keine natürlichen Personen sind, handeln durch ihre Organe und mit der Prozessvertretung beauftragten Vertreter.
+
 (3) Das Gericht weist Bevollmächtigte, die nicht nach Maßgabe des Absatzes 2 vertretungsbefugt sind, durch unanfechtbaren Beschluss zurück. Prozesshandlungen eines nicht vertretungsbefugten Bevollmächtigten und Zustellungen oder Mitteilungen an diesen Bevollmächtigten sind bis zu seiner Zurückweisung wirksam. Das Gericht kann den in Absatz 2 Satz 2 Nr. 1 bis 3 bezeichneten Bevollmächtigten durch unanfechtbaren Beschluss die weitere Vertretung untersagen, wenn sie nicht in der Lage sind, das Sach- und Streitverhältnis sachgerecht darzustellen.
 
 (4) Richter dürfen nicht als Bevollmächtigte vor einem Gericht auftreten, dem sie angehören. Ehrenamtliche Richter dürfen, außer in den Fällen des Absatzes 2 Satz 2 Nr. 1, nicht vor einem Spruchkörper auftreten, dem sie angehören. Absatz 3 Satz 1 und 2 gilt entsprechend.
@@ -591,6 +1899,8 @@ Mehrere Bevollmächtigte sind berechtigt, sowohl gemeinschaftlich als einzeln di
 (1) Die von dem Bevollmächtigten vorgenommenen Prozesshandlungen sind für die Partei in gleicher Art verpflichtend, als wenn sie von der Partei selbst vorgenommen wären. Dies gilt von Geständnissen und anderen tatsächlichen Erklärungen, insoweit sie nicht von der miterschienenen Partei sofort widerrufen oder berichtigt werden.
 
 (2) Das Verschulden des Bevollmächtigten steht dem Verschulden der Partei gleich.
+
+> § 85 Abs. 2: Mit dem GG nach Maßgabe der Entscheidungsformel vereinbar, BVerfGE v. 20.4.1982 I 1169 - 2 BvL 26/81 -
 
 ### § 86 — Fortbestand der Prozessvollmacht
 
@@ -712,9 +2022,23 @@ Die Kosten eines abgeschlossenen Vergleichs sind als gegeneinander aufgehoben an
 
 (2) Gilt der Nebenintervenient als Streitgenosse der Hauptpartei (§ 69), so sind die Vorschriften des § 100 maßgebend.
 
-### § 102
+### § 102 — Änderung der Kostenentscheidung
 
-(weggefallen)
+(1) Wird die Wertfestsetzung für die Gerichtsgebühren
+
+1. nach § 63 Absatz 3 des Gerichtskostengesetzes,
+
+2. nach § 55 Absatz 3 des Gesetzes über Gerichtskosten in Familiensachen,
+
+3. infolge einer Beschwerde gegen die Festsetzung des Streitwerts nach § 68 des Gerichtskostengesetzes oder
+
+4. infolge einer Beschwerde gegen die Festsetzung des Verfahrenswerts nach § 59 des Gesetzes über Gerichtskosten in Familiensachen
+
+geändert, so kann das Gericht seine getroffene Kostenentscheidung von Amts wegen ändern. Wird die Kostenentscheidung nach Satz 1 geändert, ist auch eine bereits erfolgte Kostenfestsetzung von Amts wegen zu ändern.
+
+(2) Für die Entscheidung nach Absatz 1 Satz 1 gilt § 319 Absatz 2 entsprechend. Vor der Entscheidung sind die Parteien zu hören. Die Änderung der Kostenentscheidung ist nur innerhalb von sechs Monaten zulässig, nachdem die Änderung der Wertfestsetzung Rechtskraft erlangt hat. Die Änderung der Kostenentscheidung hat keine Änderung der übrigen Teile des Urteils oder des Beschlusses zur Folge.
+
+(3) Entscheidungen nach Absatz 1 Satz 1 sind unanfechtbar. Auf Entscheidungen nach Absatz 1 Satz 2 ist § 104 Absatz 3 anzuwenden.
 
 ### § 103 — Kostenfestsetzungsgrundlage; Kostenfestsetzungsantrag
 
@@ -802,8 +2126,7 @@ Der Beklagte kann auch dann Sicherheit verlangen, wenn die Voraussetzungen für 
 
 Das Gericht hat dem Kläger bei Anordnung der Sicherheitsleistung eine Frist zu bestimmen, binnen der die Sicherheit zu leisten ist. Nach Ablauf der Frist ist auf Antrag des Beklagten, wenn die Sicherheit bis zur Entscheidung nicht geleistet ist, die Klage für zurückgenommen zu erklären oder, wenn über ein Rechtsmittel des Klägers zu verhandeln ist, dieses zu verwerfen.
 
-## Titel 7: Prozesskostenhilfe und
-Prozesskostenvorschuss
+## Titel 7: Prozesskostenhilfe und Prozesskostenvorschuss
 
 ### § 114 — Voraussetzungen
 
@@ -815,9 +2138,13 @@ Prozesskostenvorschuss
 
 (1) Die Partei hat ihr Einkommen einzusetzen. Zum Einkommen gehören alle Einkünfte in Geld oder Geldeswert. Von ihm sind abzusetzen:
 
-1. a)die in § 82 Abs. 2 des Zwölften Buches Sozialgesetzbuch bezeichneten Beträge;b)bei Parteien, die ein Einkommen aus Erwerbstätigkeit erzielen, ein Betrag in Höhe von 50 vom Hundert des Regelsatzes, der für den alleinstehenden oder alleinerziehenden Leistungsberechtigten vom Bund gemäß der Regelbedarfsstufe 1 nach der Anlage zu § 28 des Zwölften Buches Sozialgesetzbuch festgesetzt oder fortgeschrieben worden ist; die in § 82 Abs. 2 des Zwölften Buches Sozialgesetzbuch bezeichneten Beträge; bei Parteien, die ein Einkommen aus Erwerbstätigkeit erzielen, ein Betrag in Höhe von 50 vom Hundert des Regelsatzes, der für den alleinstehenden oder alleinerziehenden Leistungsberechtigten vom Bund gemäß der Regelbedarfsstufe 1 nach der Anlage zu § 28 des Zwölften Buches Sozialgesetzbuch festgesetzt oder fortgeschrieben worden ist;
+1. a) die in § 82 Abs. 2 des Zwölften Buches Sozialgesetzbuch bezeichneten Beträge;
 
-2. a)für die Partei und ihren Ehegatten oder ihren Lebenspartner jeweils ein Betrag in Höhe des um 10 vom Hundert erhöhten Regelsatzes, der für den alleinstehenden oder alleinerziehenden Leistungsberechtigten vom Bund gemäß der Regelbedarfsstufe 1 nach der Anlage zu § 28 des Zwölften Buches Sozialgesetzbuch festgesetzt oder fortgeschrieben worden ist;b)bei weiteren Unterhaltsleistungen auf Grund gesetzlicher Unterhaltspflicht für jede unterhaltsberechtigte Person jeweils ein Betrag in Höhe des um 10 vom Hundert erhöhten Regelsatzes, der für eine Person ihres Alters vom Bund gemäß den Regelbedarfsstufen 3 bis 6 nach der Anlage zu § 28 des Zwölften Buches Sozialgesetzbuch festgesetzt oder fortgeschrieben worden ist; für die Partei und ihren Ehegatten oder ihren Lebenspartner jeweils ein Betrag in Höhe des um 10 vom Hundert erhöhten Regelsatzes, der für den alleinstehenden oder alleinerziehenden Leistungsberechtigten vom Bund gemäß der Regelbedarfsstufe 1 nach der Anlage zu § 28 des Zwölften Buches Sozialgesetzbuch festgesetzt oder fortgeschrieben worden ist; bei weiteren Unterhaltsleistungen auf Grund gesetzlicher Unterhaltspflicht für jede unterhaltsberechtigte Person jeweils ein Betrag in Höhe des um 10 vom Hundert erhöhten Regelsatzes, der für eine Person ihres Alters vom Bund gemäß den Regelbedarfsstufen 3 bis 6 nach der Anlage zu § 28 des Zwölften Buches Sozialgesetzbuch festgesetzt oder fortgeschrieben worden ist;
+b) bei Parteien, die ein Einkommen aus Erwerbstätigkeit erzielen, ein Betrag in Höhe von 50 vom Hundert des Regelsatzes, der für den alleinstehenden oder alleinerziehenden Leistungsberechtigten vom Bund gemäß der Regelbedarfsstufe 1 nach der Anlage zu § 28 des Zwölften Buches Sozialgesetzbuch festgesetzt oder fortgeschrieben worden ist;
+
+2. a) für die Partei und ihren Ehegatten oder ihren Lebenspartner jeweils ein Betrag in Höhe des um 10 vom Hundert erhöhten Regelsatzes, der für den alleinstehenden oder alleinerziehenden Leistungsberechtigten vom Bund gemäß der Regelbedarfsstufe 1 nach der Anlage zu § 28 des Zwölften Buches Sozialgesetzbuch festgesetzt oder fortgeschrieben worden ist;
+
+b) bei weiteren Unterhaltsleistungen auf Grund gesetzlicher Unterhaltspflicht für jede unterhaltsberechtigte Person jeweils ein Betrag in Höhe des um 10 vom Hundert erhöhten Regelsatzes, der für eine Person ihres Alters vom Bund gemäß den Regelbedarfsstufen 3 bis 6 nach der Anlage zu § 28 des Zwölften Buches Sozialgesetzbuch festgesetzt oder fortgeschrieben worden ist;
 
 3. die Kosten der Unterkunft und Heizung, soweit sie nicht in einem auffälligen Missverhältnis zu den Lebensverhältnissen der Partei stehen;
 
@@ -825,11 +2152,15 @@ Prozesskostenvorschuss
 
 5. weitere Beträge, soweit dies mit Rücksicht auf besondere Belastungen angemessen ist; § 1610a des Bürgerlichen Gesetzbuchs gilt entsprechend.
 
+Maßgeblich sind die Beträge, die zum Zeitpunkt der Bewilligung der Prozesskostenhilfe gelten. Soweit am Wohnsitz der Partei aufgrund einer Neufestsetzung oder Fortschreibung nach § 29 Absatz 2 bis 4 des Zwölften Buches Sozialgesetzbuch höhere Regelsätze gelten, sind diese heranzuziehen. Das Bundesministerium der Justiz und für Verbraucherschutz gibt bei jeder Neufestsetzung oder jeder Fortschreibung die maßgebenden Beträge nach Satz 3 Nummer 1 Buchstabe b und Nummer 2 und nach Satz 5 im Bundesgesetzblatt bekannt. Diese Beträge sind, soweit sie nicht volle Euro ergeben, bis zu 0,49 Euro abzurunden und von 0,50 Euro an aufzurunden. Die Unterhaltsfreibeträge nach Satz 3 Nr. 2 vermindern sich um eigenes Einkommen der unterhaltsberechtigten Person. Wird eine Geldrente gezahlt, so ist sie an Stelle des Freibetrages abzusetzen, soweit dies angemessen ist.
+
 (2) Von dem nach den Abzügen verbleibenden Teil des monatlichen Einkommens (einzusetzendes Einkommen) sind Monatsraten in Höhe der Hälfte des einzusetzenden Einkommens festzusetzen; die Monatsraten sind auf volle Euro abzurunden. Beträgt die Höhe einer Monatsrate weniger als 10 Euro, ist von der Festsetzung von Monatsraten abzusehen. Bei einem einzusetzenden Einkommen von mehr als 600 Euro beträgt die Monatsrate 300 Euro zuzüglich des Teils des einzusetzenden Einkommens, der 600 Euro übersteigt. Unabhängig von der Zahl der Rechtszüge sind höchstens 48 Monatsraten aufzubringen.
 
 (3) Die Partei hat ihr Vermögen einzusetzen, soweit dies zumutbar ist. § 90 des Zwölften Buches Sozialgesetzbuch gilt entsprechend.
 
 (4) Prozesskostenhilfe wird nicht bewilligt, wenn die Kosten der Prozessführung der Partei vier Monatsraten und die aus dem Vermögen aufzubringenden Teilbeträge voraussichtlich nicht übersteigen.
+
+> (+++ Hinweis: Zur Höhe der nach § 115 Abs. 1 Satz 3 Nr. 1 Buchst. b und Nr. 2 sowie Satz 5 maßgebenden Beträge ab dem 1.1.2021 vgl. Bek. v. 28.12.2020 I 3344 (PKHB 2021) ab dem 1.1.2022 vgl. Bek. v. 17.12.2021 I 5239 (PKHB 2022) ab dem 1.1.2023 vgl. Bek. v. 22.12.2022 I 2843 (PKHB 2023) ab dem 1.1.2024 vgl. Bek. v. 22.12.2023 I Nr. 403 (PKHB 2024) ab dem 1.1.2025 vgl. Bek. v. 18.12.2024 I Nr. 429 (PKHB 2025) ab dem 1.1.2026 vgl. Bek. v. 19.12.2025 I Nr. 360 (PKHB 2026) +++)
 
 ### § 116 — Partei kraft Amtes; juristische Person; parteifähige Vereinigung
 
@@ -838,6 +2169,8 @@ Prozesskostenhilfe erhalten auf Antrag
 1. eine Partei kraft Amtes, wenn die Kosten aus der verwalteten Vermögensmasse nicht aufgebracht werden können und den am Gegenstand des Rechtsstreits wirtschaftlich Beteiligten nicht zuzumuten ist, die Kosten aufzubringen;
 
 2. eine juristische Person oder parteifähige Vereinigung, die im Inland, in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum gegründet und dort ansässig ist, wenn die Kosten weder von ihr noch von den am Gegenstand des Rechtsstreits wirtschaftlich Beteiligten aufgebracht werden können und wenn die Unterlassung der Rechtsverfolgung oder Rechtsverteidigung allgemeinen Interessen zuwiderlaufen würde.
+
+§ 114 Absatz 1 Satz 1 letzter Halbsatz und Absatz 2 ist anzuwenden. Können die Kosten nur zum Teil oder nur in Teilbeträgen aufgebracht werden, so sind die entsprechenden Beträge zu zahlen.
 
 ### § 117 — Antrag; Verordnungsermächtigung
 
@@ -903,7 +2236,13 @@ Prozesskostenhilfe erhalten auf Antrag
 
 (1) Die Bewilligung der Prozesskostenhilfe bewirkt, dass
 
-1. die Bundes- oder Landeskassea)die rückständigen und die entstehenden Gerichtskosten und Gerichtsvollzieherkosten, b)die auf sie übergegangenen Ansprüche der beigeordneten Rechtsanwälte gegen die Partei die rückständigen und die entstehenden Gerichtskosten und Gerichtsvollzieherkosten, die auf sie übergegangenen Ansprüche der beigeordneten Rechtsanwälte gegen die Partei nur nach den Bestimmungen, die das Gericht trifft, gegen die Partei geltend machen kann,
+1. die Bundes- oder Landeskasse
+
+a) die rückständigen und die entstehenden Gerichtskosten und Gerichtsvollzieherkosten,
+
+b) die auf sie übergegangenen Ansprüche der beigeordneten Rechtsanwälte gegen die Partei
+
+nur nach den Bestimmungen, die das Gericht trifft, gegen die Partei geltend machen kann,
 
 2. die Partei von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten befreit ist,
 
@@ -1032,6 +2371,8 @@ Die vorbereitenden Schriftsätze sollen enthalten:
 4. der Übermittlungsweg zwischen einem nach Durchführung eines Identifizierungsverfahrens genutzten Postfach- und Versanddienst eines Nutzerkontos im Sinne des § 2 Absatz 5 des Onlinezugangsgesetzes und der elektronischen Poststelle des Gerichts,
 
 5. sonstige bundeseinheitliche Übermittlungswege, die durch Rechtsverordnung der Bundesregierung mit Zustimmung des Bundesrates festgelegt werden, bei denen die Authentizität und Integrität der Daten sowie die Barrierefreiheit gewährleistet sind.
+
+Das Nähere zu den Übermittlungswegen gemäß Satz 1 Nummer 2 bis 4 regelt die Rechtsverordnung nach Absatz 2 Satz 2.
 
 (5) Ein elektronisches Dokument ist eingegangen, sobald es auf der für den Empfang bestimmten Einrichtung des Gerichts gespeichert ist. Dem Absender ist eine automatisierte Bestätigung über den Zeitpunkt des Eingangs zu erteilen.
 
@@ -1505,6 +2846,8 @@ Ist die Zustellung nach § 178 Abs. 1 Nr. 1 oder 2 nicht ausführbar, kann das S
 
 2. des Abkommens zwischen der Europäischen Gemeinschaft und dem Königreich Dänemark vom 19. Oktober 2005 über die Zustellung gerichtlicher und außergerichtlicher Schriftstücke in Zivil- oder Handelssachen (ABl. L 300 vom 17.11.2005, S. 55; L 120 vom 5.5.2006, S. 23), das durch die Mitteilung Dänemarks vom 22. Dezember 2020 (ABl. L 19 vom 21.1.2021, S. 1) geändert worden ist,
 
+gelten § 1067 Absatz 1, § 1069 Absatz 1 sowie die §§ 1070 und 1071. Soweit nicht für die Zustellung im Ausland die vorgenannten Regelungen maßgeblich sind, gelten für die Zustellung im Ausland die Absätze 2 bis 6.
+
 (2) Eine Zustellung im Ausland ist nach den völkerrechtlichen Vereinbarungen vorzunehmen, die im Verhältnis zu dem jeweiligen Staat gelten. Wenn Schriftstücke aufgrund solcher Vereinbarungen unmittelbar durch die Post zugestellt werden dürfen, dann soll dies durch Einschreiben mit Rückschein oder mittels eines gleichwertigen Nachweises bewirkt werden, anderenfalls soll die Zustellung auf Ersuchen des Vorsitzenden des Prozessgerichts unmittelbar durch die Behörden des ausländischen Staates erfolgen. Eine Zustellung durch die zuständige deutsche Auslandsvertretung soll nur in den Fällen des Absatzes 4 erfolgen.
 
 (3) Bestehen keine völkerrechtlichen Vereinbarungen zur Zustellung, so erfolgt die Zustellung vorbehaltlich des Absatzes 4 auf Ersuchen des Vorsitzenden des Prozessgerichts durch die Behörden des ausländischen Staates.
@@ -1553,6 +2896,8 @@ Die Zustellung kann durch öffentliche Bekanntmachung (öffentliche Zustellung) 
 
 4. die Stelle, wo das Schriftstück eingesehen werden kann.
 
+Die Benachrichtigung muss den Hinweis enthalten, dass ein Schriftstück öffentlich zugestellt wird und Fristen in Gang gesetzt werden können, nach deren Ablauf Rechtsverluste drohen können. Bei der Zustellung einer Ladung muss die Benachrichtigung den Hinweis enthalten, dass das Schriftstück eine Ladung zu einem Termin enthält, dessen Versäumung Rechtsnachteile zur Folge haben kann.
+
 (3) In den Akten ist zu vermerken, wann die Benachrichtigung ausgehängt und wann sie abgenommen wurde.
 
 ### § 187 — Veröffentlichung der Benachrichtigung
@@ -1589,6 +2934,8 @@ Die von den Parteien zu betreibenden Zustellungen erfolgen unbeschadet der Zuste
 
 2. als elektronisches Dokument auf einem sicheren Übermittlungsweg.
 
+Im Falle des Satzes 1 Nummer 1 beglaubigt der Gerichtsvollzieher die Abschriften; er kann fehlende Abschriften selbst herstellen. Im Falle des Satzes 1 Nummer 2 fertigt der Gerichtsvollzieher die erforderlichen Abschriften als Ausdrucke selbst und beglaubigt diese.
+
 (2) Der Gerichtsvollzieher beurkundet im Falle des Absatzes 1 Satz 1 Nummer 1 auf der Urschrift des zuzustellenden Schriftstücks oder auf dem mit der Urschrift zu verbindenden hierfür vorgesehenen Formular die Ausführung der Zustellung nach § 182 Abs. 2 und vermerkt die Person, in deren Auftrag er zugestellt hat. Im Falle des Absatzes 1 Satz 1 Nummer 2 gilt Satz 1 mit der Maßgabe, dass der Gerichtsvollzieher die Beurkundung auf einem Ausdruck des zuzustellenden elektronischen Dokuments oder auf dem mit dem Ausdruck zu verbindenden hierfür vorgesehenen Formular vornimmt. Bei Zustellung durch Aufgabe zur Post ist das Datum und die Anschrift, unter der die Aufgabe erfolgte, zu vermerken.
 
 (3) Der Gerichtsvollzieher vermerkt auf dem zu übergebenden Schriftstück den Tag der Zustellung, sofern er nicht eine beglaubigte Abschrift der Zustellungsurkunde übergibt.
@@ -1602,6 +2949,8 @@ Die von den Parteien zu betreibenden Zustellungen erfolgen unbeschadet der Zuste
 1. elektronisch auf einem sicheren Übermittlungsweg oder
 
 2. als Schriftstück.
+
+Im Falle des Satzes 1 Nummer 2 überträgt der Gerichtsvollzieher das Schriftstück in ein elektronisches Dokument.
 
 (2) Als Nachweis der Zustellung dient die automatisierte Eingangsbestätigung. Der Zeitpunkt der Zustellung ist der in der automatisierten Eingangsbestätigung ausgewiesene Zeitpunkt des Eingangs in dem vom Empfänger eröffneten elektronischen Postfach. Im Falle des Absatzes 1 Satz 1 Nummer 1 ist die automatisierte Eingangsbestätigung mit dem zuzustellenden elektronischen Dokument zu verbinden und der Partei zu übermitteln, für die zugestellt wurde. Im Falle des Absatzes 1 Satz 1 Nummer 2 fertigt der Gerichtsvollzieher einen Ausdruck der automatisierten Eingangsbestätigung, verbindet den Ausdruck mit dem zuzustellenden Schriftstück und übermittelt dieses der Partei, für die zugestellt wurde.
 
@@ -1709,6 +3058,8 @@ Zu Terminen, die in verkündeten Entscheidungen bestimmt sind, ist eine Ladung d
 
 3. das Einvernehmen der Parteien allein.
 
+Von einer Terminsänderung soll abgesehen werden, wenn sich der Termin für eine Durchführung als Videoverhandlung nach § 128a oder als Beweisaufnahme nach § 284 Absatz 2 eignet und die erheblichen Gründe nach Satz 1 dadurch entfallen.
+
 (2) Die erheblichen Gründe sind auf Verlangen des Vorsitzenden, für eine Vertagung auf Verlangen des Gerichts glaubhaft zu machen.
 
 (3) Ein für die Zeit vom 1. Juli bis 31. August bestimmter Termin, mit Ausnahme eines Termins zur Verkündung einer Entscheidung, ist auf Antrag innerhalb einer Woche nach Zugang der Ladung oder Terminsbestimmung zu verlegen. Dies gilt nicht für
@@ -1728,6 +3079,8 @@ Zu Terminen, die in verkündeten Entscheidungen bestimmt sind, ist eine Ladung d
 7. Zwangsvollstreckungsverfahren oder
 
 8. Verfahren der Vollstreckbarerklärung oder zur Vornahme richterlicher Handlungen im Schiedsverfahren;
+
+dabei genügt es, wenn nur einer von mehreren Ansprüchen die Voraussetzungen erfüllt. Wenn das Verfahren besonderer Beschleunigung bedarf, ist dem Verlegungsantrag nicht zu entsprechen.
 
 (4) Ein Antrag auf Terminsverlegung soll eine Äußerung dazu enthalten, ob gegen die Durchführung einer Videoverhandlung (§ 128a) Bedenken bestehen.
 
@@ -1793,8 +3146,7 @@ War eine Partei ohne ihr Verschulden verhindert, eine Notfrist oder die Frist zu
 
 (4) Die Kosten der Wiedereinsetzung fallen dem Antragsteller zur Last, soweit sie nicht durch einen unbegründeten Widerspruch des Gegners entstanden sind.
 
-## Titel 5: Unterbrechung und
-Aussetzung des Verfahrens
+## Titel 5: Unterbrechung und Aussetzung des Verfahrens
 
 ### § 239 — Unterbrechung durch Tod der Partei
 
@@ -2152,6 +3504,8 @@ Kann sich eine Partei in der mündlichen Verhandlung auf ein Vorbringen des Gegn
 
 2. die Anordnung nach Abwägung der beiderseitigen Interessen zur Abwendung besonderer Nachteile für den Kläger gerechtfertigt ist. Hinsichtlich der abzuwägenden Interessen genügt deren Glaubhaftmachung.
 
+Streiten die Parteien um das Recht des Klägers, die Geldforderung zu erhöhen, erfasst die Sicherungsanordnung den Erhöhungsbetrag nicht. Gegen die Entscheidung über die Sicherungsanordnung findet die sofortige Beschwerde statt.
+
 (2) Der Beklagte hat die Sicherheitsleistung binnen einer vom Gericht zu bestimmenden Frist nachzuweisen.
 
 (3) Soweit der Kläger obsiegt, ist in einem Endurteil oder einer anderweitigen den Rechtsstreit beendenden Regelung auszusprechen, dass er berechtigt ist, sich aus der Sicherheit zu befriedigen.
@@ -2338,6 +3692,8 @@ Ist ein Zwischenstreit zur Entscheidung reif, so kann die Entscheidung durch Zwi
 
 2. die Summe der Ansprüche die Haftungshöchstbeträge übersteigt, die für diese Ansprüche in Artikel 6 oder 7 des Haftungsbeschränkungsübereinkommens (§ 611 Absatz 1 Satz 1 des Handelsgesetzbuchs) oder in den §§ 612, 613 oder 615 des Handelsgesetzbuchs bestimmt sind,
 
+so kann das Gericht das Recht auf Beschränkung der Haftung bei der Entscheidung unberücksichtigt lassen, wenn die Erledigung des Rechtsstreits wegen Ungewissheit über Grund oder Betrag der weiteren Ansprüche nach der freien Überzeugung des Gerichts nicht unwesentlich erschwert wäre. Das Gleiche gilt, wenn der in der Klage geltend gemachte Anspruch der Haftungsbeschränkung nach den §§ 4 bis 5n des Binnenschifffahrtsgesetzes unterliegt und der Beklagte geltend macht, dass aus demselben Ereignis weitere Ansprüche entstanden sind, für die er die Haftung beschränken kann und die in ihrer Summe die für sie in den §§ 5e bis 5k des Binnenschifffahrtsgesetzes bestimmten Haftungshöchstbeträge übersteigen.
+
 (2) Lässt das Gericht das Recht auf Beschränkung der Haftung unberücksichtigt, so ergeht das Urteil
 
 1. im Falle des Absatzes 1 Satz 1 unter dem Vorbehalt, dass der Beklagte das Recht auf Beschränkung der Haftung geltend machen kann, wenn ein Fonds nach dem Haftungsbeschränkungsübereinkommen errichtet worden ist oder bei Geltendmachung des Rechts auf Beschränkung der Haftung errichtet wird,
@@ -2506,6 +3862,8 @@ Das Gericht ist an die Entscheidung, die in den von ihm erlassenen End- und Zwis
 
 2. das Gericht den Anspruch dieser Partei auf rechtliches Gehör in entscheidungserheblicher Weise verletzt hat.
 
+Gegen eine der Endentscheidung vorausgehende Entscheidung findet die Rüge nicht statt.
+
 (2) Die Rüge ist innerhalb einer Notfrist von zwei Wochen nach Kenntnis von der Verletzung des rechtlichen Gehörs zu erheben; der Zeitpunkt der Kenntniserlangung ist glaubhaft zu machen. Nach Ablauf eines Jahres seit Bekanntgabe der angegriffenen Entscheidung kann die Rüge nicht mehr erhoben werden. Formlos mitgeteilte Entscheidungen gelten mit dem vierten Tag nach Aufgabe zur Post als bekannt gegeben. Die Rüge ist schriftlich bei dem Gericht zu erheben, dessen Entscheidung angegriffen wird. Die Rüge muss die angegriffene Entscheidung bezeichnen und das Vorliegen der in Absatz 1 Satz 1 Nr. 2 genannten Voraussetzungen darlegen.
 
 (3) Dem Gegner ist, soweit erforderlich, Gelegenheit zur Stellungnahme zu geben.
@@ -2672,6 +4030,8 @@ Der Partei, gegen die ein Versäumnisurteil erlassen ist, steht gegen das Urteil
 
 2. die Erklärung, dass gegen dieses Urteil Einspruch eingelegt werde.
 
+Soll das Urteil nur zum Teil angefochten werden, so ist der Umfang der Anfechtung zu bezeichnen.
+
 (3) In der Einspruchsschrift hat die Partei ihre Angriffs- und Verteidigungsmittel, soweit es nach der Prozesslage einer sorgfältigen und auf Förderung des Verfahrens bedachten Prozessführung entspricht, sowie Rügen, die die Zulässigkeit der Klage betreffen, vorzubringen. Auf Antrag kann der Vorsitzende für die Begründung die Frist verlängern, wenn nach seiner freien Überzeugung der Rechtsstreit durch die Verlängerung nicht verzögert wird oder wenn die Partei erhebliche Gründe darlegt. § 296 Abs. 1, 3, 4 ist entsprechend anzuwenden. Auf die Folgen einer Fristversäumung ist bei der Zustellung des Versäumnisurteils hinzuweisen.
 
 ### § 340a — Zustellung der Einspruchsschrift
@@ -2714,8 +4074,7 @@ Für den Verzicht auf den Einspruch und seine Zurücknahme gelten die Vorschrift
 
 (2) War ein Termin lediglich zur Verhandlung über einen Zwischenstreit bestimmt, so beschränkt sich das Versäumnisverfahren und das Versäumnisurteil auf die Erledigung dieses Zwischenstreits. Die Vorschriften dieses Titels gelten entsprechend.
 
-## Titel 4: Verfahren vor dem
-Einzelrichter
+## Titel 4: Verfahren vor dem Einzelrichter
 
 ### § 348 — Originärer Einzelrichter
 
@@ -2723,7 +4082,29 @@ Einzelrichter
 
 1. das Mitglied Richter auf Probe ist und noch nicht über einen Zeitraum von einem Jahr geschäftsverteilungsplanmäßig Rechtsprechungsaufgaben in bürgerlichen Rechtsstreitigkeiten wahrzunehmen hatte oder
 
-2. die Zuständigkeit der Kammer nach § 72a Absatz 1 und 2 des Gerichtsverfassungsgesetzes oder nach dem Geschäftsverteilungsplan des Gerichts wegen der Zuordnung des Rechtsstreits zu den nachfolgenden Sachgebieten begründet ist:a)(weggefallen)b)Streitigkeiten aus Bank- und Finanzgeschäften;c)Streitigkeiten aus Bau- und Architektenverträgen sowie aus Ingenieurverträgen, soweit sie im Zusammenhang mit Bauleistungen stehen;d)Streitigkeiten aus der Berufstätigkeit der Rechtsanwälte, Patentanwälte, Notare, Steuerberater, Steuerbevollmächtigten, Wirtschaftsprüfer und vereidigten Buchprüfer;e)(weggefallen)f)Streitigkeiten aus Handelssachen im Sinne des § 95 des Gerichtsverfassungsgesetzes;g)Streitigkeiten über Ansprüche aus Fracht-, Speditions- und Lagergeschäften;h)Streitigkeiten aus Versicherungsvertragsverhältnissen;i)Streitigkeiten aus den Bereichen des Urheber- und Verlagsrechts;j)Streitigkeiten aus den Bereichen der Kommunikations- und Informationstechnologie;k)Streitigkeiten, die dem Landgericht ohne Rücksicht auf den Streitwert zugewiesen sind. (weggefallen) Streitigkeiten aus Bank- und Finanzgeschäften; Streitigkeiten aus Bau- und Architektenverträgen sowie aus Ingenieurverträgen, soweit sie im Zusammenhang mit Bauleistungen stehen; Streitigkeiten aus der Berufstätigkeit der Rechtsanwälte, Patentanwälte, Notare, Steuerberater, Steuerbevollmächtigten, Wirtschaftsprüfer und vereidigten Buchprüfer; (weggefallen) Streitigkeiten aus Handelssachen im Sinne des § 95 des Gerichtsverfassungsgesetzes; Streitigkeiten über Ansprüche aus Fracht-, Speditions- und Lagergeschäften; Streitigkeiten aus Versicherungsvertragsverhältnissen; Streitigkeiten aus den Bereichen des Urheber- und Verlagsrechts; Streitigkeiten aus den Bereichen der Kommunikations- und Informationstechnologie; Streitigkeiten, die dem Landgericht ohne Rücksicht auf den Streitwert zugewiesen sind.
+2. die Zuständigkeit der Kammer nach § 72a Absatz 1 und 2 des Gerichtsverfassungsgesetzes oder nach dem Geschäftsverteilungsplan des Gerichts wegen der Zuordnung des Rechtsstreits zu den nachfolgenden Sachgebieten begründet ist:
+
+a) (weggefallen)
+
+b) Streitigkeiten aus Bank- und Finanzgeschäften;
+
+c) Streitigkeiten aus Bau- und Architektenverträgen sowie aus Ingenieurverträgen, soweit sie im Zusammenhang mit Bauleistungen stehen;
+
+d) Streitigkeiten aus der Berufstätigkeit der Rechtsanwälte, Patentanwälte, Notare, Steuerberater, Steuerbevollmächtigten, Wirtschaftsprüfer und vereidigten Buchprüfer;
+
+e) (weggefallen)
+
+f) Streitigkeiten aus Handelssachen im Sinne des § 95 des Gerichtsverfassungsgesetzes;
+
+g) Streitigkeiten über Ansprüche aus Fracht-, Speditions- und Lagergeschäften;
+
+h) Streitigkeiten aus Versicherungsvertragsverhältnissen;
+
+i) Streitigkeiten aus den Bereichen des Urheber- und Verlagsrechts;
+
+j) Streitigkeiten aus den Bereichen der Kommunikations- und Informationstechnologie;
+
+k) Streitigkeiten, die dem Landgericht ohne Rücksicht auf den Streitwert zugewiesen sind.
 
 (2) Bei Zweifeln über das Vorliegen der Voraussetzungen des Absatzes 1 entscheidet die Kammer durch unanfechtbaren Beschluss.
 
@@ -2734,6 +4115,8 @@ Einzelrichter
 2. die Rechtssache grundsätzliche Bedeutung hat oder
 
 3. die Parteien dies übereinstimmend beantragen.
+
+Die Kammer übernimmt den Rechtsstreit, wenn die Voraussetzungen nach Satz 1 Nr. 1 oder 2 vorliegen. Sie entscheidet hierüber durch Beschluss. Eine Zurückübertragung auf den Einzelrichter ist ausgeschlossen.
 
 (4) Auf eine erfolgte oder unterlassene Vorlage oder Übernahme kann ein Rechtsmittel nicht gestützt werden.
 
@@ -2752,6 +4135,8 @@ Einzelrichter
 1. sich aus einer wesentlichen Änderung der Prozesslage besondere tatsächliche oder rechtliche Schwierigkeiten der Sache oder die grundsätzliche Bedeutung der Rechtssache ergeben oder
 
 2. die Parteien dies übereinstimmend beantragen.
+
+Die Kammer übernimmt den Rechtsstreit, wenn die Voraussetzungen nach Satz 1 Nr. 1 vorliegen. Sie entscheidet hierüber nach Anhörung der Parteien durch Beschluss. Eine erneute Übertragung auf den Einzelrichter ist ausgeschlossen.
 
 (3) Auf eine erfolgte oder unterlassene Übertragung, Vorlage oder Übernahme kann ein Rechtsmittel nicht gestützt werden.
 
@@ -2795,8 +4180,7 @@ Für die Anfechtung der Entscheidungen des Einzelrichters (§§ 348, 348a) und d
 
 ### (XXXX) §§ 351 bis 354 — (weggefallen)
 
-## Titel 5: Allgemeine Vorschriften
-über die Beweisaufnahme
+## Titel 5: Allgemeine Vorschriften über die Beweisaufnahme
 
 ### § 355 — Unmittelbarkeit der Beweisaufnahme
 
@@ -2928,6 +4312,8 @@ Entspricht die von einer ausländischen Behörde vorgenommene Beweisaufnahme den
 
 2. einer notariell beglaubigten elektronischen Unterschrift oder einem notariell beglaubigten elektronischen Handzeichen.
 
+Der Anschein der Echtheit einer in elektronischer Form vorliegenden Erklärung, der sich auf Grund der Prüfung der qualifizierten elektronischen Signatur nach Artikel 32 der Verordnung (EU) Nr. 910/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG (ABl. L 257 vom 28.8.2014, S. 73) ergibt, kann nur durch Tatsachen erschüttert werden, die ernstliche Zweifel daran begründen, dass die Erklärung von der verantwortenden Person abgegeben worden ist.
+
 (2) Hat sich eine natürliche Person bei einem ihr allein zugeordneten De-Mail-Konto sicher angemeldet (§ 4 Absatz 1 Satz 2 des De-Mail-Gesetzes), so kann für eine von diesem De-Mail-Konto versandte elektronische Nachricht der Anschein der Echtheit, der sich aus der Überprüfung der Absenderbestätigung gemäß § 5 Absatz 5 des De-Mail-Gesetzes ergibt, nur durch Tatsachen erschüttert werden, die ernstliche Zweifel daran begründen, dass die Nachricht von dieser Person mit diesem Inhalt versandt wurde.
 
 (3) Auf elektronische Dokumente, die von einer Behörde innerhalb der Grenzen ihrer Amtsbefugnisse oder von einer mit öffentlichem Glauben versehenen Person innerhalb des ihr zugewiesenen Geschäftskreises in der vorgeschriebenen Form erstellt worden sind (öffentliche elektronische Dokumente), finden die Vorschriften über die Beweiskraft öffentlicher Urkunden entsprechende Anwendung. Ist das Dokument von der Behörde mit einer qualifizierten elektronischen Signatur oder einem qualifizierten elektronischen Siegel oder von der mit öffentlichem Glauben versehenen Person mit einer qualifizierten elektronischen Signatur versehen, so gilt § 437 entsprechend. Das Gleiche gilt, wenn das Dokument im Auftrag der Behörde oder der mit öffentlichem Glauben versehenen Person durch einen akkreditierten Diensteanbieter mit seiner qualifizierten elektronischen Signatur gemäß § 5 Absatz 5 des De-Mail-Gesetzes versehen ist und die Absenderbestätigung die Behörde oder die mit öffentlichem Glauben versehene Person als Nutzer des De-Mail-Kontos ausweist. Auf ausländische öffentliche elektronische Dokumente ist § 438 entsprechend anzuwenden.
@@ -3033,6 +4419,12 @@ Das Gericht kann die Ladung des Zeugen davon abhängig machen, dass der Beweisf�
 (2) Die Mitglieder des Bundestages, des Bundesrates, eines Landtages oder einer zweiten Kammer sind während ihres Aufenthaltes am Sitz der Versammlung dort zu vernehmen.
 
 (3) Zu einer Abweichung von den vorstehenden Vorschriften bedarf es:
+
+für die Mitglieder der Bundesregierung der Genehmigung der Bundesregierung,
+
+für die Mitglieder einer Landesregierung der Genehmigung der Landesregierung,
+
+für die Mitglieder einer der im Absatz 2 genannten Versammlungen der Genehmigung dieser Versammlung.
 
 ### § 383 — Zeugnisverweigerung aus persönlichen Gründen
 
@@ -3312,8 +4704,7 @@ Privaturkunden begründen, sofern sie von den Ausstellern unterschrieben oder mi
 
 Der mit einem Beglaubigungsvermerk versehene Ausdruck eines öffentlichen elektronischen Dokuments gemäß § 371a Absatz 3, den eine öffentliche Behörde innerhalb der Grenzen ihrer Amtsbefugnisse oder eine mit öffentlichem Glauben versehene Person innerhalb des ihr zugewiesenen Geschäftskreises in der vorgeschriebenen Form erstellt hat, sowie der Ausdruck eines gerichtlichen elektronischen Dokuments, der einen Vermerk des zuständigen Gerichts gemäß § 298 Absatz 3 enthält, stehen einer öffentlichen Urkunde in beglaubigter Abschrift gleich.
 
-### § 417 — Beweiskraft öffentlicher Urkunden über amtliche Anordnung,
-Verfügung oder Entscheidung
+### § 417 — Beweiskraft öffentlicher Urkunden über amtliche Anordnung, Verfügung oder Entscheidung
 
 Die von einer Behörde ausgestellten, eine amtliche Anordnung, Verfügung oder Entscheidung enthaltenden öffentlichen Urkunden begründen vollen Beweis ihres Inhalts.
 
@@ -3461,8 +4852,7 @@ Urkunden, deren Echtheit bestritten ist oder deren Inhalt verändert sein soll, 
 
 Ist eine Urkunde von einer Partei in der Absicht, ihre Benutzung dem Gegner zu entziehen, beseitigt oder zur Benutzung untauglich gemacht, so können die Behauptungen des Gegners über die Beschaffenheit und den Inhalt der Urkunde als bewiesen angesehen werden.
 
-## Titel 10: Beweis durch
-Parteivernehmung
+## Titel 10: Beweis durch Parteivernehmung
 
 ### § 445 — Vernehmung des Gegners; Beweisantritt
 
@@ -3526,8 +4916,7 @@ Für die Vernehmung einer Partei gelten die Vorschriften der §§ 375, 376, 395 
 
 ### (XXXX) §§ 456 bis 477 — (weggefallen)
 
-## Titel 11: Abnahme von Eiden
-und Bekräftigungen
+## Titel 11: Abnahme von Eiden und Bekräftigungen
 
 ### § 478 — Eidesleistung in Person
 
@@ -3544,6 +4933,10 @@ Der Eid muss von dem Schwurpflichtigen in Person geleistet werden.
 Vor der Leistung des Eides hat der Richter den Schwurpflichtigen in angemessener Weise über die Bedeutung des Eides sowie darüber zu belehren, dass er den Eid mit religiöser oder ohne religiöse Beteuerung leisten kann.
 
 ### § 481 — Eidesleistung; Eidesformel
+
+(1) Der Eid mit religiöser Beteuerung wird in der Weise geleistet, dass der Richter die Eidesnorm mit der Eingangsformel: "Sie schwören bei Gott dem Allmächtigen und Allwissenden" vorspricht und der Schwurpflichtige darauf die Worte spricht (Eidesformel): "Ich schwöre es, so wahr mir Gott helfe."
+
+(2) Der Eid ohne religiöse Beteuerung wird in der Weise geleistet, dass der Richter die Eidesnorm mit der Eingangsformel: "Sie schwören" vorspricht und der Schwurpflichtige darauf die Worte spricht (Eidesformel): "Ich schwöre es."
 
 (3) Gibt der Schwurpflichtige an, dass er als Mitglied einer Religions- oder Bekenntnisgemeinschaft eine Beteuerungsformel dieser Gemeinschaft verwenden wolle, so kann er diese dem Eid anfügen.
 
@@ -3565,6 +4958,8 @@ Vor der Leistung des Eides hat der Richter den Schwurpflichtigen in angemessener
 
 (1) Gibt der Schwurpflichtige an, dass er aus Glaubens- oder Gewissensgründen keinen Eid leisten wolle, so hat er eine Bekräftigung abzugeben. Diese Bekräftigung steht dem Eid gleich; hierauf ist der Verpflichtete hinzuweisen.
 
+(2) Die Bekräftigung wird in der Weise abgegeben, dass der Richter die Eidesnorm als Bekräftigungsnorm mit der Eingangsformel: "Sie bekräftigen im Bewusstsein Ihrer Verantwortung vor Gericht" vorspricht und der Verpflichtete darauf spricht: "Ja".
+
 (3) § 481 Abs. 3, 5, § 483 gelten entsprechend.
 
 ## Titel 12: Selbständiges Beweisverfahren
@@ -3580,6 +4975,8 @@ Vor der Leistung des Eides hat der Richter den Schwurpflichtigen in angemessener
 2. die Ursache eines Personenschadens, Sachschadens oder Sachmangels,
 
 3. der Aufwand für die Beseitigung eines Personenschadens, Sachschadens oder Sachmangels
+
+festgestellt wird. Ein rechtliches Interesse ist anzunehmen, wenn die Feststellung der Vermeidung eines Rechtsstreits dienen kann.
 
 (3) Soweit eine Begutachtung bereits gerichtlich angeordnet worden ist, findet eine neue Begutachtung nur statt, wenn die Voraussetzungen des § 412 erfüllt sind.
 
@@ -3645,8 +5042,7 @@ Der Antrag muss enthalten:
 
 (2) Kommt der Antragsteller dieser Anordnung nicht nach, hat das Gericht auf Antrag durch Beschluss auszusprechen, dass er die dem Gegner entstandenen Kosten zu tragen hat. Die Entscheidung unterliegt der sofortigen Beschwerde.
 
-## Abschnitt 2: Verfahren vor den
-Amtsgerichten
+## Abschnitt 2: Verfahren vor den Amtsgerichten
 
 ### § 495 — Anzuwendende Vorschriften
 
@@ -3729,6 +5125,8 @@ Erfolgt die Verurteilung zur Vornahme einer Handlung, so kann der Beklagte zugle
 1. die Rechtssache grundsätzliche Bedeutung hat oder die Fortbildung des Rechts oder die Sicherung einer einheitlichen Rechtsprechung eine Entscheidung des Berufungsgerichts erfordert und
 
 2. die Partei durch das Urteil mit nicht mehr als 1 000 Euro beschwert ist.
+
+Das Berufungsgericht ist an die Zulassung gebunden.
 
 ### § 512 — Vorentscheidungen im ersten Rechtszug
 
@@ -3824,6 +5222,8 @@ Wird innerhalb der Berufungsfrist ein Urteil durch eine nachträgliche Entscheid
 
 4. eine mündliche Verhandlung nicht geboten ist.
 
+Das Berufungsgericht oder der Vorsitzende hat zuvor die Parteien auf die beabsichtigte Zurückweisung der Berufung und die Gründe hierfür hinzuweisen und dem Berufungsführer binnen einer zu bestimmenden Frist Gelegenheit zur Stellungnahme zu geben. Der Beschluss nach Satz 1 ist zu begründen, soweit die Gründe für die Zurückweisung nicht bereits in dem Hinweis nach Satz 2 enthalten sind. Ein anfechtbarer Beschluss hat darüber hinaus eine Bezugnahme auf die tatsächlichen Feststellungen im angefochtenen Urteil mit Darstellung etwaiger Änderungen oder Ergänzungen zu enthalten.
+
 (3) Gegen den Beschluss nach Absatz 2 Satz 1 steht dem Berufungsführer das Rechtsmittel zu, das bei einer Entscheidung durch Urteil zulässig wäre.
 
 > (+++ § 522 Abs. 3: Zur Anwendung vgl. § 38a ZPOEG +++)
@@ -3865,6 +5265,8 @@ Auf das weitere Verfahren sind die im ersten Rechtszuge für das Verfahren vor d
 1. sich aus einer wesentlichen Änderung der Prozesslage besondere tatsächliche oder rechtliche Schwierigkeiten der Sache oder die grundsätzliche Bedeutung der Rechtssache ergeben oder
 
 2. die Parteien dies übereinstimmend beantragen.
+
+Das Berufungsgericht übernimmt den Rechtsstreit, wenn die Voraussetzungen nach Satz 1 Nr. 1 vorliegen. Es entscheidet hierüber nach Anhörung der Parteien durch Beschluss. Eine erneute Übertragung auf den Einzelrichter ist ausgeschlossen.
 
 (3) Auf eine erfolgte oder unterlassene Übertragung, Vorlage oder Übernahme kann ein Rechtsmittel nicht gestützt werden.
 
@@ -3922,6 +5324,8 @@ Werden Angriffs- oder Verteidigungsmittel entgegen den §§ 520 und 521 Abs. 2 n
 
 3. im ersten Rechtszug nicht geltend gemacht worden sind, ohne dass dies auf einer Nachlässigkeit der Partei beruht.
 
+Das Berufungsgericht kann die Glaubhaftmachung der Tatsachen verlangen, aus denen sich die Zulässigkeit der neuen Angriffs- und Verteidigungsmittel ergibt.
+
 ### § 532 — Rügen der Unzulässigkeit der Klage
 
 Verzichtbare Rügen, die die Zulässigkeit der Klage betreffen und die entgegen den §§ 520 und 521 Abs. 2 nicht rechtzeitig vorgebracht werden, sind nur zuzulassen, wenn die Partei die Verspätung genügend entschuldigt. Dasselbe gilt für verzichtbare neue Rügen, die die Zulässigkeit der Klage betreffen, wenn die Partei sie im ersten Rechtszug hätte vorbringen können. Der Entschuldigungsgrund ist auf Verlangen des Gerichts glaubhaft zu machen.
@@ -3974,6 +5378,8 @@ Das im ersten Rechtszuge abgelegte gerichtliche Geständnis behält seine Wirksa
 
 7. wenn das angefochtene Urteil ein entgegen den Voraussetzungen des § 301 erlassenes Teilurteil ist
 
+und eine Partei die Zurückverweisung beantragt. Im Fall der Nummer 3 hat das Berufungsgericht sämtliche Rügen zu erledigen. Im Fall der Nummer 7 bedarf es eines Antrags nicht.
+
 ### § 539 — Versäumnisverfahren
 
 (1) Erscheint der Berufungskläger im Termin zur mündlichen Verhandlung nicht, so ist seine Berufung auf Antrag durch Versäumnisurteil zurückzuweisen.
@@ -3989,6 +5395,8 @@ Das im ersten Rechtszuge abgelegte gerichtliche Geständnis behält seine Wirksa
 1. die Bezugnahme auf die tatsächlichen Feststellungen im angefochtenen Urteil mit Darstellung etwaiger Änderungen oder Ergänzungen,
 
 2. eine kurze Begründung für die Abänderung, Aufhebung oder Bestätigung der angefochtenen Entscheidung.
+
+Wird das Urteil in dem Termin, in dem die mündliche Verhandlung geschlossen worden ist, verkündet, so können die nach Satz 1 erforderlichen Darlegungen auch in das Protokoll aufgenommen werden.
 
 (2) Die §§ 313a, 313b gelten entsprechend.
 
@@ -4014,11 +5422,15 @@ Das im ersten Rechtszuge abgelegte gerichtliche Geständnis behält seine Wirksa
 
 2. das Revisionsgericht auf Beschwerde gegen die Nichtzulassung
 
+zugelassen hat.
+
 (2) Die Revision ist zuzulassen, wenn
 
 1. die Rechtssache grundsätzliche Bedeutung hat oder
 
 2. die Fortbildung des Rechts oder die Sicherung einer einheitlichen Rechtsprechung eine Entscheidung des Revisionsgerichts erfordert.
+
+Das Revisionsgericht ist an die Zulassung durch das Berufungsgericht gebunden.
 
 ### § 544 — Nichtzulassungsbeschwerde
 
@@ -4082,6 +5494,8 @@ Die Frist für die Einlegung der Revision (Revisionsfrist) beträgt einen Monat;
 
 2. die Erklärung, dass gegen dieses Urteil Revision eingelegt werde.
 
+§ 544 Absatz 8 Satz 2 bleibt unberührt.
+
 (2) Die allgemeinen Vorschriften über die vorbereitenden Schriftsätze sind auch auf die Revisionsschrift anzuwenden.
 
 ### § 550 — Zustellung der Revisionsschrift
@@ -4100,7 +5514,13 @@ Die Frist für die Einlegung der Revision (Revisionsfrist) beträgt einen Monat;
 
 1. die Erklärung, inwieweit das Urteil angefochten und dessen Aufhebung beantragt werde (Revisionsanträge);
 
-2. die Angabe der Revisionsgründe, und zwar:a)die bestimmte Bezeichnung der Umstände, aus denen sich die Rechtsverletzung ergibt;b)soweit die Revision darauf gestützt wird, dass das Gesetz in Bezug auf das Verfahren verletzt sei, die Bezeichnung der Tatsachen, die den Mangel ergeben. die bestimmte Bezeichnung der Umstände, aus denen sich die Rechtsverletzung ergibt; soweit die Revision darauf gestützt wird, dass das Gesetz in Bezug auf das Verfahren verletzt sei, die Bezeichnung der Tatsachen, die den Mangel ergeben.
+2. die Angabe der Revisionsgründe, und zwar:
+
+a) die bestimmte Bezeichnung der Umstände, aus denen sich die Rechtsverletzung ergibt;
+
+b) soweit die Revision darauf gestützt wird, dass das Gesetz in Bezug auf das Verfahren verletzt sei, die Bezeichnung der Tatsachen, die den Mangel ergeben.
+
+Ist die Revision auf Grund einer Nichtzulassungsbeschwerde zugelassen worden, kann zur Begründung der Revision auf die Begründung der Nichtzulassungsbeschwerde Bezug genommen werden.
 
 (4) § 549 Abs. 2 und § 550 Abs. 2 sind auf die Revisionsbegründung entsprechend anzuwenden.
 
@@ -4226,6 +5646,8 @@ Die Entscheidung braucht nicht begründet zu werden, soweit das Revisionsgericht
 
 2. das Revisionsgericht die Sprungrevision zulässt.
 
+Der Antrag auf Zulassung der Sprungrevision sowie die Erklärung der Einwilligung gelten als Verzicht auf das Rechtsmittel der Berufung.
+
 (2) Die Zulassung ist durch Einreichung eines Schriftsatzes (Zulassungsschrift) bei dem Revisionsgericht zu beantragen. Die §§ 548 bis 550 gelten entsprechend. In dem Antrag müssen die Voraussetzungen für die Zulassung der Sprungrevision (Absatz 4) dargelegt werden. Die schriftliche Erklärung der Einwilligung des Antragsgegners ist dem Zulassungsantrag beizufügen; sie kann auch von dem Prozessbevollmächtigten des ersten Rechtszuges oder, wenn der Rechtsstreit im ersten Rechtszug nicht als Anwaltsprozess zu führen gewesen ist, zu Protokoll der Geschäftsstelle abgegeben werden.
 
 (3) Der Antrag auf Zulassung der Sprungrevision hemmt die Rechtskraft des Urteils. § 719 Abs. 2 und 3 ist entsprechend anzuwenden. Die Geschäftsstelle des Revisionsgerichts hat, nachdem der Antrag eingereicht ist, unverzüglich von der Geschäftsstelle des Gerichts des ersten Rechtszuges die Prozessakten einzufordern.
@@ -4235,6 +5657,8 @@ Die Entscheidung braucht nicht begründet zu werden, soweit das Revisionsgericht
 1. die Rechtssache grundsätzliche Bedeutung hat oder
 
 2. die Fortbildung des Rechts oder die Sicherung einer einheitlichen Rechtsprechung eine Entscheidung des Revisionsgerichts erfordert.
+
+Die Sprungrevision kann nicht auf einen Mangel des Verfahrens gestützt werden.
 
 (5) Das Revisionsgericht entscheidet über den Antrag auf Zulassung der Sprungrevision durch Beschluss. Der Beschluss ist den Parteien zuzustellen.
 
@@ -4265,6 +5689,8 @@ Das Beschwerdegericht entscheidet durch eines seiner Mitglieder als Einzelrichte
 1. die Sache besondere Schwierigkeiten tatsächlicher oder rechtlicher Art aufweist oder
 
 2. die Rechtssache grundsätzliche Bedeutung hat.
+
+Auf eine erfolgte oder unterlassene Übertragung kann ein Rechtsmittel nicht gestützt werden.
 
 ### § 569 — Frist und Form
 
@@ -4326,6 +5752,8 @@ Das Beschwerdegericht entscheidet durch eines seiner Mitglieder als Einzelrichte
 
 2. das Beschwerdegericht, das Berufungsgericht oder das Oberlandesgericht im ersten Rechtszug sie in dem Beschluss zugelassen hat.
 
+§ 542 Abs. 2 gilt entsprechend.
+
 (2) In den Fällen des Absatzes 1 Nr. 1 ist die Rechtsbeschwerde nur zulässig, wenn
 
 1. die Rechtssache grundsätzliche Bedeutung hat oder
@@ -4344,6 +5772,8 @@ Das Beschwerdegericht entscheidet durch eines seiner Mitglieder als Einzelrichte
 
 2. die Erklärung, dass gegen diese Entscheidung Rechtsbeschwerde eingelegt werde.
 
+Mit der Rechtsbeschwerdeschrift soll eine Ausfertigung oder beglaubigte Abschrift der angefochtenen Entscheidung vorgelegt werden.
+
 (2) Die Rechtsbeschwerde ist, sofern die Beschwerdeschrift keine Begründung enthält, binnen einer Frist von einem Monat zu begründen. Die Frist beginnt mit der Zustellung der angefochtenen Entscheidung. § 551 Abs. 2 Satz 5 und 6 gilt entsprechend.
 
 (3) Die Begründung der Rechtsbeschwerde muss enthalten:
@@ -4352,7 +5782,11 @@ Das Beschwerdegericht entscheidet durch eines seiner Mitglieder als Einzelrichte
 
 2. in den Fällen des § 574 Abs. 1 Nr. 1 eine Darlegung zu den Zulässigkeitsvoraussetzungen des § 574 Abs. 2,
 
-3. die Angabe der Rechtsbeschwerdegründe, und zwara)die bestimmte Bezeichnung der Umstände, aus denen sich die Rechtsverletzung ergibt; b)soweit die Rechtsbeschwerde darauf gestützt wird, dass das Gesetz in Bezug auf das Verfahren verletzt sei, die Bezeichnung der Tatsachen, die den Mangel ergeben. die bestimmte Bezeichnung der Umstände, aus denen sich die Rechtsverletzung ergibt; soweit die Rechtsbeschwerde darauf gestützt wird, dass das Gesetz in Bezug auf das Verfahren verletzt sei, die Bezeichnung der Tatsachen, die den Mangel ergeben.
+3. die Angabe der Rechtsbeschwerdegründe, und zwar
+
+a) die bestimmte Bezeichnung der Umstände, aus denen sich die Rechtsverletzung ergibt;
+
+b) soweit die Rechtsbeschwerde darauf gestützt wird, dass das Gesetz in Bezug auf das Verfahren verletzt sei, die Bezeichnung der Tatsachen, die den Mangel ergeben.
 
 (4) Die allgemeinen Vorschriften über die vorbereitenden Schriftsätze sind auch auf die Beschwerde- und die Begründungsschrift anzuwenden. Die Beschwerde- und die Begründungsschrift sind der Gegenpartei zuzustellen.
 
@@ -4418,7 +5852,11 @@ Die Restitutionsklage findet statt:
 
 6. wenn das Urteil eines ordentlichen Gerichts, eines früheren Sondergerichts oder eines Verwaltungsgerichts, auf welches das Urteil gegründet ist, durch ein anderes rechtskräftiges Urteil aufgehoben ist;
 
-7. wenn die Parteia)ein in derselben Sache erlassenes, früher rechtskräftig gewordenes Urteil oder b)eine andere Urkunde auffindet oder zu benutzen in den Stand gesetzt wird, die eine ihr günstigere Entscheidung herbeigeführt haben würde; ein in derselben Sache erlassenes, früher rechtskräftig gewordenes Urteil oder eine andere Urkunde auffindet oder zu benutzen in den Stand gesetzt wird, die eine ihr günstigere Entscheidung herbeigeführt haben würde;
+7. wenn die Partei
+
+a) ein in derselben Sache erlassenes, früher rechtskräftig gewordenes Urteil oder
+
+b) eine andere Urkunde auffindet oder zu benutzen in den Stand gesetzt wird, die eine ihr günstigere Entscheidung herbeigeführt haben würde;
 
 8. wenn der Europäische Gerichtshof für Menschenrechte eine Verletzung der Europäischen Konvention zum Schutz der Menschenrechte und Grundfreiheiten oder ihrer Protokolle festgestellt hat und das Urteil auf dieser Verletzung beruht.
 
@@ -4626,6 +6064,8 @@ Soll ein Verfahren nach Maßgabe des § 184a Absatz 1 des Gerichtsverfassungsges
 
 2. der Beklagte der Verweisung bis zum Ende der Klageerwiderungsfrist zustimmt.
 
+Satz 1 gilt entsprechend, wenn der Beklagte in der Klageerwiderung die Verweisung an den Commercial Court beantragt und der Kläger innerhalb der hierfür vom Gericht gesetzten Frist zustimmt.
+
 (2) Wird durch Widerklage oder durch Erweiterung des Klageantrags (§ 264 Nummer 2 oder 3) ein Anspruch erhoben, der die Zuständigkeit des Commercial Courts begründet, so hat sich das angerufene Gericht auf Antrag einer Partei für unzuständig zu erklären und den Rechtsstreit an den Commercial Court zu verweisen, sofern die Parteien die Anrufung des Commercial Courts vereinbart haben oder mit der Verweisung einverstanden sind.
 
 (3) Die Vorschrift des § 281 Absatz 2 und 3 Satz 1 gilt entsprechend.
@@ -4699,6 +6139,8 @@ Gegen Urteile des Commercial Courts findet die Revision statt. Die Revision gege
 1. wenn er den Vorschriften der §§ 688, 689, 690, 702 Absatz 2, § 703c Abs. 2 nicht entspricht;
 
 2. wenn der Mahnbescheid nur wegen eines Teiles des Anspruchs nicht erlassen werden kann.
+
+Vor der Zurückweisung ist der Antragsteller zu hören.
 
 (2) Sollte durch die Zustellung des Mahnbescheids eine Frist gewahrt werden oder die Verjährung neu beginnen oder nach § 204 des Bürgerlichen Gesetzbuchs gehemmt werden, so tritt die Wirkung mit der Einreichung oder Anbringung des Antrags auf Erlass des Mahnbescheids ein, wenn innerhalb eines Monats seit der Zustellung der Zurückweisung des Antrags Klage eingereicht und diese demnächst zugestellt wird.
 
@@ -4842,6 +6284,8 @@ Im Mahnverfahren bedarf es des Nachweises einer Vollmacht nicht. Wer als Bevollm
 
 4. Mahnverfahren, in denen der Mahnbescheid nach Artikel 32 des Zusatzabkommens zum NATO-Truppenstatut vom 3. August 1959 (BGBl. 1961 II S. 1183, 1218) zuzustellen ist,
 
+können unterschiedliche Formulare eingeführt werden.
+
 (2) Soweit nach Absatz 1 Formulare für Anträge und Erklärungen der Parteien eingeführt sind, müssen sich die Parteien ihrer bedienen.
 
 (3) Die Landesregierungen bestimmen durch Rechtsverordnung den Zeitpunkt, in dem bei einem Amtsgericht die maschinelle Bearbeitung der Mahnverfahren eingeführt wird; sie können die Ermächtigung durch Rechtsverordnung auf die Landesjustizverwaltungen übertragen.
@@ -4972,6 +6416,8 @@ a) bewegliches Vermögen gepfändet wird,
 
 b) im Wege der Zwangsvollstreckung in das unbewegliche Vermögen eine Sicherungshypothek oder Schiffshypothek eingetragen wird.
 
+Der Gläubiger kann sich aus dem belasteten Gegenstand nur nach Leistung der Sicherheit befriedigen.
+
 (2) Für die Zwangsvollstreckung in das bewegliche Vermögen gilt § 930 Abs. 2, 3 entsprechend.
 
 (3) Der Schuldner ist befugt, die Zwangsvollstreckung nach Absatz 1 durch Leistung einer Sicherheit in Höhe des Hauptanspruchs abzuwenden, wegen dessen der Gläubiger vollstrecken kann, wenn nicht der Gläubiger vorher die ihm obliegende Sicherheit geleistet hat.
@@ -5019,6 +6465,8 @@ b) im Wege der Zwangsvollstreckung in das unbewegliche Vermögen eine Sicherungs
 (2) Die vollstreckbare Ausfertigung wird von dem Urkundsbeamten der Geschäftsstelle des Gerichts des ersten Rechtszuges erteilt. Ist der Rechtsstreit bei einem höheren Gericht anhängig, so kann die vollstreckbare Ausfertigung auch von dem Urkundsbeamten der Geschäftsstelle dieses Gerichts erteilt werden.
 
 ### § 725 — Vollstreckungsklausel
+
+Die Vollstreckungsklausel: "Vorstehende Ausfertigung wird dem usw. (Bezeichnung der Partei) zum Zwecke der Zwangsvollstreckung erteilt" ist der Ausfertigung des Urteils am Schluss beizufügen, von dem Urkundsbeamten der Geschäftsstelle zu unterschreiben und mit dem Gerichtssiegel zu versehen.
 
 ### § 726 — Vollstreckbare Ausfertigung bei bedingten Leistungen
 
@@ -5160,11 +6608,25 @@ Auf die Erteilung einer vollstreckbaren Ausfertigung eines für oder gegen den E
 
 ### § 750 — Voraussetzungen der Zwangsvollstreckung
 
-(1) Die Zwangsvollstreckung darf nur beginnen, wenn die Personen, für und gegen die sie stattfinden soll, in dem Urteil oder in der ihm beigefügten Vollstreckungsklausel namentlich bezeichnet sind und das Urteil bereits zugestellt ist oder gleichzeitig zugestellt wird. Eine Zustellung durch den Gläubiger genügt; in diesem Fall braucht die Ausfertigung des Urteils Tatbestand und Entscheidungsgründe nicht zu enthalten.
+(1) Die Zwangsvollstreckung darf nur beginnen, wenn
 
-(2) Handelt es sich um die Vollstreckung eines Urteils, dessen vollstreckbare Ausfertigung nach § 726 Abs. 1 erteilt worden ist, oder soll ein Urteil, das nach den §§ 727 bis 729, 738, 742, 744, dem § 745 Abs. 2 und dem § 749 für oder gegen eine der dort bezeichneten Personen wirksam ist, für oder gegen eine dieser Personen vollstreckt werden, so muss außer dem zu vollstreckenden Urteil auch die ihm beigefügte Vollstreckungsklausel und, sofern die Vollstreckungsklausel auf Grund öffentlicher oder öffentlich beglaubigter Urkunden erteilt ist, auch eine Abschrift dieser Urkunden vor Beginn der Zwangsvollstreckung zugestellt sein oder gleichzeitig mit ihrem Beginn zugestellt werden.
+1. die Personen, für und gegen die die Zwangsvollstreckung stattfinden soll, in dem Urteil oder in der ihm beigefügten Vollstreckungsklausel namentlich bezeichnet sind, und
 
-(3) Eine Zwangsvollstreckung nach § 720a darf nur beginnen, wenn das Urteil und die Vollstreckungsklausel mindestens zwei Wochen vorher zugestellt sind.
+2. den Personen, gegen die die Zwangsvollstreckung stattfinden soll, Folgendes zugestellt ist oder gleichzeitig zugestellt wird:
+
+a) das Urteil,
+
+b) die dem Urteil beigefügte Vollstreckungsklausel, sofern
+
+aa) diese nach § 726 Absatz 1 erteilt worden ist oder
+
+bb) ein Urteil, das nach den §§ 727 bis 729, 738, 742, 744, 745 Absatz 2 oder nach § 749 für oder gegen eine der dort bezeichneten Personen wirksam ist, für oder gegen eine dieser Personen vollstreckt werden soll, sowie
+
+c) eine Abschrift der öffentlichen oder öffentlich beglaubigten Urkunden, wenn die Vollstreckungsklausel auf Grundlage dieser Urkunden erteilt worden ist.
+
+Eine Zustellung der in Satz 1 Nummer 2 genannten Dokumente durch den Gläubiger genügt; in diesem Fall braucht die Ausfertigung des Urteils Tatbestand und Entscheidungsgründe nicht zu enthalten.
+
+(2) Eine Zwangsvollstreckung nach § 720a darf nur beginnen, wenn das Urteil und, sofern nach Absatz 1 Satz 1 Nummer 2 Buchstabe b oder c erforderlich, die dort genannten Dokumente mindestens zwei Wochen vorher zugestellt worden sind.
 
 ### § 751 — Bedingungen für Vollstreckungsbeginn
 
@@ -5176,47 +6638,95 @@ Auf die Erteilung einer vollstreckbaren Ausfertigung eines für oder gegen den E
 
 Vollstreckt der Gläubiger im Fall des § 751 Abs. 2 nur wegen eines Teilbetrages, so bemisst sich die Höhe der Sicherheitsleistung nach dem Verhältnis des Teilbetrages zum Gesamtbetrag. Darf der Schuldner in den Fällen des § 709 die Vollstreckung gemäß § 712 Abs. 1 Satz 1 abwenden, so gilt für ihn Satz 1 entsprechend.
 
-### § 753 — Vollstreckung durch Gerichtsvollzieher; Verordnungsermächtigung
+### § 752a — Versicherung der Vollmacht für Prozesshandlungen in der Zwangsvollstreckung
+
+(1) In Verfahren der Zwangsvollstreckung wegen Geldforderungen in das bewegliche Vermögen haben die in § 79 Absatz 2 Satz 1 und 2 Nummer 3 und 4 Genannten die ihnen erteilten Vollmachten zur Vornahme der Prozesshandlungen, die durch die Zwangsvollstreckung veranlasst werden, abweichend von § 80 Satz 1 dem jeweils zuständigen Vollstreckungsorgan ausschließlich zu versichern.
+
+(2) Die Versicherung ist in Textform zu übermitteln.
+
+(3) Die Wirkung der Versicherung der Vollmacht entfällt mit der Anzeige des Erlöschens der Vollmacht bei dem Vollstreckungsorgan.
+
+### § 753 — Vollstreckung durch Gerichtsvollzieher; elektronischer Rechtsverkehr; Verordnungsermächtigungen
 
 (1) Die Zwangsvollstreckung wird, soweit sie nicht den Gerichten zugewiesen ist, durch Gerichtsvollzieher durchgeführt, die sie im Auftrag des Gläubigers zu bewirken haben.
 
 (2) Der Gläubiger kann wegen Erteilung des Auftrags zur Zwangsvollstreckung die Mitwirkung der Geschäftsstelle in Anspruch nehmen. Der von der Geschäftsstelle beauftragte Gerichtsvollzieher gilt als von dem Gläubiger beauftragt.
 
-(3) Das Bundesministerium der Justiz und für Verbraucherschutz wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates verbindliche Formulare für den Auftrag einzuführen. Für elektronisch eingereichte Aufträge können besondere Formulare vorgesehen werden.
+(3) Das Bundesministerium der Justiz und für Verbraucherschutz wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates verbindliche Formulare für den Auftrag einzuführen. Die Rechtsverordnung kann für diese Formulare besondere technische Rahmenbedingungen für die Übermittlung und die Eignung zur Bearbeitung bestimmen.
 
-(4) Schriftlich einzureichende Anträge und Erklärungen der Parteien sowie schriftlich einzureichende Auskünfte, Aussagen, Gutachten, Übersetzungen und Erklärungen Dritter können als elektronisches Dokument beim Gerichtsvollzieher eingereicht werden. Für das elektronische Dokument gelten § 130a, auf dieser Grundlage erlassene Rechtsverordnungen sowie § 298 entsprechend. Die Bundesregierung kann in der Rechtsverordnung nach § 130a Absatz 2 Satz 2 besondere technische Rahmenbedingungen für die Übermittlung und Bearbeitung elektronischer Dokumente in Zwangsvollstreckungsverfahren durch Gerichtsvollzieher bestimmen.
+(4) Rechtsanwälte, Behörden oder juristische Personen des öffentlichen Rechts einschließlich der von ihnen zur Erfüllung ihrer öffentlichen Aufgaben gebildeten Zusammenschlüsse haben dem Gerichtsvollzieher vorzulegende Dokumente mit Ausnahme der in § 754a Absatz 1 Satz 1 Nummer 1 bis 3 genannten Dokumente als elektronische Dokumente zu übermitteln. Für Übermittlungen nach Satz 1 gilt § 130d Satz 2 und 3 entsprechend.
 
-(5) § 130d gilt entsprechend.
+(5) Zur Übermittlung als elektronische Dokumente sind Schriftstücke in elektronische Dokumente zu übertragen, die bildlich und inhaltlich mit den übertragenen Schriftstücken übereinzustimmen haben. Für elektronische Dokumente gelten § 130a Absatz 2, 3, 5 und 6, auf dessen Grundlage erlassene Rechtsverordnungen sowie § 298 entsprechend.
 
-### § 753a — Vollmachtsnachweis
+(6) Sichere Übermittlungswege für den elektronischen Rechtsverkehr mit dem Gerichtsvollzieher sind:
 
-Bei der Durchführung der Zwangsvollstreckung wegen Geldforderungen in das bewegliche Vermögen haben Bevollmächtigte nach § 79 Absatz 2 Satz 1 und 2 Nummer 3 und 4 ihre ordnungsgemäße Bevollmächtigung zu versichern; des Nachweises einer Vollmacht bedarf es in diesen Fällen nicht. Satz 1 gilt nicht für Anträge nach § 802g.
+1. bei einer Kommunikation mit dem Gerichtsvollzieher über das Amtsgericht als Verteilerstelle die Übermittlungswege nach § 130a Absatz 4 Satz 1;
 
-### § 754 — Vollstreckungsauftrag und vollstreckbare Ausfertigung
+2. bei einer Kommunikation mit dem Gerichtsvollzieher selbst
 
-(1) Durch den Vollstreckungsauftrag und die Übergabe der vollstreckbaren Ausfertigung wird der Gerichtsvollzieher ermächtigt, Leistungen des Schuldners entgegenzunehmen und diese zu quittieren sowie mit Wirkung für den Gläubiger Zahlungsvereinbarungen nach Maßgabe des § 802b zu treffen.
+a) der Übermittlungsweg nach § 130a Absatz 4 Satz 1 Nummer 5 sowie
 
-(2) Dem Schuldner und Dritten gegenüber wird der Gerichtsvollzieher zur Vornahme der Zwangsvollstreckung und der in Absatz 1 bezeichneten Handlungen durch den Besitz der vollstreckbaren Ausfertigung ermächtigt. Der Mangel oder die Beschränkung des Auftrags kann diesen Personen gegenüber von dem Gläubiger nicht geltend gemacht werden.
+b) die Übermittlungswege nach § 130a Absatz 4 Satz 1 Nummer 1 bis 4; ein Postfach des Gerichtsvollziehers nach § 130a Absatz 4 Satz 1 Nummer 3 oder ein den Anforderungen des § 4 Absatz 1 Nummer 2 der Elektronischer-Rechtsverkehr-Verordnung entsprechendes elektronisches Postfach des Gerichtsvollziehers tritt an die Stelle der elektronischen Poststelle des Gerichts.
 
-### § 754a — Vereinfachter Vollstreckungsauftrag bei Vollstreckungsbescheiden
+§ 130a Absatz 4 Satz 2 gilt entsprechend.
 
-(1) Im Fall eines elektronisch eingereichten Auftrags zur Zwangsvollstreckung aus einem Vollstreckungsbescheid, der einer Vollstreckungsklausel nicht bedarf, ist bei der Zwangsvollstreckung wegen Geldforderungen die Übermittlung der Ausfertigung des Vollstreckungsbescheides entbehrlich, wenn
+(7) Der Gerichtsvollzieher darf den in Absatz 4 Satz 1 Genannten oder sonstigen in professioneller Eigenschaft am Verfahren beteiligten Personen, Vereinigungen und Organisationen, bei denen von einer erhöhten Zuverlässigkeit ausgegangen werden kann, elektronische Dokumente übermitteln. Anderen als den in Satz 1 Genannten darf er elektronische Dokumente nur dann übermitteln, wenn diese Personen einer solchen Übermittlung für das jeweilige Vollstreckungsverfahren zugestimmt haben. Die Zustimmung nach Satz 2 gilt mit der Übermittlung eines elektronischen Dokuments im jeweiligen Vollstreckungsverfahren als erteilt. Andere als natürliche Personen können die Zustimmung auch allgemein erteilen.
 
-1. die sich aus dem Vollstreckungsbescheid ergebende fällige Geldforderung einschließlich titulierter Nebenforderungen und Kosten nicht mehr als 5 000 Euro beträgt; Kosten der Zwangsvollstreckung sind bei der Berechnung der Forderungshöhe nur zu berücksichtigen, wenn sie allein Gegenstand des Vollstreckungsauftrags sind;
+(8) Für Zwangsvollstreckungsverfahren durch Gerichtsvollzieher kann die Bundesregierung in der Rechtsverordnung nach § 130a Absatz 2 Satz 2 besondere technische Rahmenbedingungen für die Übermittlung und die Eignung zur Bearbeitung elektronischer Dokumente bestimmen.
 
-2. die Vorlage anderer Urkunden als der Ausfertigung des Vollstreckungsbescheides nicht vorgeschrieben ist;
+### § 753a — Versicherung der Geldempfangsvollmacht bei der Vollstreckung durch Gerichtsvollzieher
 
-3. der Gläubiger dem Auftrag eine Abschrift des Vollstreckungsbescheides nebst Zustellungsbescheinigung als elektronisches Dokument beifügt und
+(1) In Verfahren der Zwangsvollstreckung durch Gerichtsvollzieher wegen Geldforderungen in das bewegliche Vermögen haben die in § 79 Absatz 2 Satz 1 und 2 Nummer 3 und 4 Genannten die ihnen erteilten Vollmachten, die Gelder in Empfang zu nehmen, die der Gerichtsvollzieher auf Grund des der Zwangsvollstreckung zugrundeliegenden Vollstreckungsauftrags vereinnahmt (Geldempfangsvollmacht), dem Gerichtsvollzieher ausdrücklich zu versichern. Eines Nachweises der Vollmacht bedarf es nicht.
 
-4. der Gläubiger versichert, dass ihm eine Ausfertigung des Vollstreckungsbescheides und eine Zustellungsbescheinigung vorliegen und die Forderung in Höhe des Vollstreckungsauftrags noch besteht.
+(2) § 79 Absatz 2 Satz 3, § 80 Satz 2, die §§ 84 bis 86 sowie 752a Absatz 2 und 3 sind auf die Geldempfangsvollmacht entsprechend anzuwenden.
 
-(2) Hat der Gerichtsvollzieher Zweifel an dem Vorliegen einer Ausfertigung des Vollstreckungsbescheides oder der übrigen Vollstreckungsvoraussetzungen, teilt er dies dem Gläubiger mit und führt die Zwangsvollstreckung erst durch, nachdem der Gläubiger die Ausfertigung des Vollstreckungsbescheides übermittelt oder die übrigen Vollstreckungsvoraussetzungen nachgewiesen hat.
+### § 754 — Ermächtigung des Gerichtsvollziehers
 
-(3) (weggefallen)
+(1) Der Gerichtsvollzieher wird durch den Vollstreckungsauftrag des Gläubigers und durch entweder die Übergabe der vollstreckbaren Ausfertigung oder die Übermittlung der vollstreckbaren Ausfertigung als elektronisches Dokument nach Maßgabe des § 754a, sofern er das ihm übermittelte elektronische Dokument der Ausführung seines Vollstreckungsauftrags nach § 754a Absatz 4 Satz 2 noch zugrunde legen darf, ermächtigt, Leistungen des Schuldners entgegenzunehmen und zu quittieren sowie mit Wirkung für den Gläubiger Zahlungsvereinbarungen nach Maßgabe des § 802b zu treffen.
+
+(2) Der Gerichtsvollzieher wird dem Schuldner und Dritten gegenüber zur Vornahme der Zwangsvollstreckung sowie der in Absatz 1 bezeichneten Handlungen dadurch ermächtigt, dass er entweder im Besitz der vollstreckbaren Ausfertigung ist oder ihm die vollstreckbare Ausfertigung nach Maßgabe des § 754a als elektronisches Dokument übermittelt worden ist und er das ihm übermittelte elektronische Dokument der Ausführung seines Vollstreckungsauftrags nach § 754a Absatz 4 Satz 2 noch zugrunde legen darf. Ein Mangel oder eine Beschränkung des Auftrags können von dem Gläubiger gegenüber dem Schuldner und Dritten nicht geltend gemacht werden.
+
+### § 754a — Elektronischer Vollstreckungsauftrag
+
+(1) Sofern bei einem Auftrag an den Gerichtsvollzieher zur Durchführung der Zwangsvollstreckung wegen Geldforderungen die Übergabe oder die Vorlage
+
+1. der Ausfertigung des Vollstreckungstitels,
+
+2. der Vollstreckungsklausel oder
+
+3. weiterer Urkunden zum Nachweis der Vollstreckungsvoraussetzungen
+
+erforderlich ist, genügt es bei einem elektronischen Vollstreckungsauftrag, die Schriftstücke in elektronische Dokumente zu übertragen und diese dem Gerichtsvollzieher zu übermitteln. Sollen Kosten der Zwangsvollstreckung vollstreckt werden, sind dem Vollstreckungsauftrag zusätzlich eine nachprüfbare Aufstellung der Kosten und entsprechende Belege als elektronische Dokumente beizufügen.
+
+(2) Kann der Gerichtsvollzieher anhand der übermittelten elektronischen Dokumente nicht zweifelsfrei feststellen, dass die Voraussetzungen der Zwangsvollstreckung vorliegen, teilt er dies dem Auftraggeber mit und fordert die für die zweifelsfreie Feststellung erforderlichen Dokumente als elektronische Dokumente oder als Schriftstücke an.
+
+(3) Übermittelt der Auftraggeber Schriftstücke nach Absatz 1 Satz 1 Nummer 1 bis 3 als elektronische Dokumente, so hat er dem Gerichtsvollzieher zu versichern, dass
+
+1. die übermittelten elektronischen Dokumente jeweils bildlich und inhaltlich mit den Schriftstücken übereinstimmen und
+
+2. die Forderung in Höhe des Vollstreckungsauftrags noch besteht.
+
+Die Versicherung ist in Textform zu übermitteln.
+
+(4) Bestehen die in Absatz 1 Satz 1 Nummer 1 bis 3 bezeichneten Schriftstücke nicht mehr oder treten Änderungen an ihnen auf, nachdem sie als elektronische Dokumente übermittelt worden sind, hat der Auftraggeber
+
+1. den Gerichtsvollzieher hierüber unverzüglich zu informieren und
+
+2. die geänderten Schriftstücke in elektronische Dokumente zu übertragen und diese dem Gerichtsvollzieher zu übermitteln.
+
+Der Gerichtsvollzieher darf die ursprünglich übermittelten elektronischen Dokumente der Ausführung seines Vollstreckungsauftrags nicht mehr zugrunde legen, nachdem die Information nach Satz 1 Nummer 1 erfolgt ist.
 
 ### § 755 — Ermittlung des Aufenthaltsorts des Schuldners
 
-(1) Ist der Wohnsitz oder gewöhnliche Aufenthaltsort des Schuldners nicht bekannt, darf der Gerichtsvollzieher auf Grund des Vollstreckungsauftrags und der Übergabe der vollstreckbaren Ausfertigung zur Ermittlung des Aufenthaltsorts des Schuldners bei der Meldebehörde die gegenwärtigen Anschriften sowie Angaben zur Haupt- und Nebenwohnung des Schuldners erheben. Der Gerichtsvollzieher darf auch beauftragt werden, die gegenwärtigen Anschriften, den Ort der Hauptniederlassung oder den Sitz des Schuldners zu erheben
+(1) Der Gerichtsvollzieher darf zur Ermittlung des Aufenthaltsorts des Schuldners bei der Meldebehörde die gegenwärtigen Anschriften sowie Angaben zur Haupt- und zur Nebenwohnung des Schuldners erheben, wenn
+
+1. der Wohnsitz oder der gewöhnliche Aufenthaltsort des Schuldners nicht bekannt ist,
+
+2. der Gerichtsvollzieher mit der Vollstreckung gegen diesen Schuldner beauftragt ist und
+
+3. dem Gerichtsvollzieher die vollstreckbare Ausfertigung entweder übergeben worden ist oder ihm die vollstreckbare Ausfertigung nach Maßgabe des § 754a als elektronisches Dokument übermittelt worden ist und er das ihm übermittelte elektronische Dokument der Ausführung seines Vollstreckungsauftrags nach § 754a Absatz 4 Satz 2 noch zugrunde legen darf.
+
+Der Gerichtsvollzieher darf auch beauftragt werden, die gegenwärtigen Anschriften, den Ort der Hauptniederlassung oder den Sitz des Schuldners zu erheben
 
 1. durch Einsicht in das Handels-, Genossenschafts-, Partnerschafts-, Unternehmens- oder Vereinsregister oder
 
@@ -5230,6 +6740,8 @@ Bei der Durchführung der Zwangsvollstreckung wegen Geldforderungen in das beweg
 
 3. bei dem Kraftfahrt-Bundesamt die Halterdaten nach § 33 Abs. 1 Satz 1 Nr. 2 des Straßenverkehrsgesetzes
 
+erheben. Ist der Schuldner Unionsbürger, darf der Gerichtsvollzieher die Daten nach Satz 1 Nummer 1 nur erheben, wenn ihm tatsächliche Anhaltspunkte für die Vermutung der Feststellung des Nichtbestehens oder des Verlusts des Freizügigkeitsrechts vorliegen. Eine Übermittlung der Daten nach Satz 1 Nummer 1 an den Gerichtsvollzieher ist ausgeschlossen, wenn der Schuldner Unionsbürger ist, für den eine Feststellung des Nichtbestehens oder des Verlusts des Freizügigkeitsrechts nicht vorliegt. Die Erhebung nach Satz 1 Nummer 2 bei einer berufsständischen Versorgungseinrichtung darf der Gerichtsvollzieher nur durchführen, wenn der Gläubiger die berufsständische Versorgungseinrichtung bezeichnet und tatsächliche Anhaltspunkte nennt, die nahelegen, dass der Schuldner Mitglied dieser berufsständischen Versorgungseinrichtung ist.
+
 (3) Nach Absatz 1 oder Absatz 2 erhobene Daten, die innerhalb der letzten drei Monate bei dem Gerichtsvollzieher eingegangen sind, darf dieser auch in einem Zwangsvollstreckungsverfahren eines weiteren Gläubigers gegen denselben Schuldner verarbeiten, wenn die Voraussetzungen für die Datenerhebung auch bei diesem Gläubiger vorliegen.
 
 ### § 756 — Zwangsvollstreckung bei Leistung Zug um Zug
@@ -5238,11 +6750,17 @@ Bei der Durchführung der Zwangsvollstreckung wegen Geldforderungen in das beweg
 
 (2) Der Gerichtsvollzieher darf mit der Zwangsvollstreckung beginnen, wenn der Schuldner auf das wörtliche Angebot des Gerichtsvollziehers erklärt, dass er die Leistung nicht annehmen werde.
 
-### § 757 — Übergabe des Titels und Quittung
+### § 757 — Bestätigung empfangener Leistungen
 
-(1) Der Gerichtsvollzieher hat nach Empfang der Leistungen dem Schuldner die vollstreckbare Ausfertigung nebst einer Quittung auszuliefern, bei teilweiser Leistung diese auf der vollstreckbaren Ausfertigung zu vermerken und dem Schuldner Quittung zu erteilen.
+(1) Der Gerichtsvollzieher hat nach Empfang der Leistungen dem Schuldner eine Quittung zu erteilen. Das Recht des Schuldners, nachträglich eine Quittung des Gläubigers zu fordern, wird durch diese Vorschrift nicht berührt.
 
-(2) Das Recht des Schuldners, nachträglich eine Quittung des Gläubigers selbst zu fordern, wird durch diese Vorschriften nicht berührt.
+(2) Ist der Gerichtsvollzieher im Besitz der vollstreckbaren Ausfertigung, so hat er
+
+1. dem Schuldner die vollstreckbare Ausfertigung nach Empfang der vollständigen Leistung auszuliefern oder
+
+2. den Betrag der teilweisen Leistung auf der vollstreckbaren Ausfertigung zu vermerken.
+
+(3) Ist der Gerichtsvollzieher im Fall eines elektronischen Vollstreckungsauftrags nach § 754a nicht im Besitz der vollstreckbaren Ausfertigung, so hat er dem Schuldner nach Empfang der vollständigen Leistung den Empfang zu bescheinigen und den Gläubiger aufzufordern, die vollstreckbare Ausfertigung an den Schuldner auszuliefern.
 
 ### § 757a — Auskunfts- und Unterstützungsersuchen
 
@@ -5266,6 +6784,8 @@ Bei der Durchführung der Zwangsvollstreckung wegen Geldforderungen in das beweg
 
 2. sich die Gefahr aus der Art der Vollstreckungshandlung ergibt.
 
+Auf Unterstützungsersuchen nach Satz 1 ist Absatz 2 entsprechend anzuwenden; bei Unterstützungsersuchen nach Satz 1 Nummer 1 hat der Gerichtsvollzieher zusätzlich die tatsächlichen Anhaltspunkte für das Vorliegen einer Gefahr nach Absatz 1 und, sofern die Gefahr von einer dritten Person ausgeht, die ihm bekannten Daten nach Absatz 2 Nummer 2 bis 4 über die dritte Person anzugeben.
+
 (5) Über die Durchführung eines Auskunfts- oder eines Unterstützungsersuchens setzt der Gerichtsvollzieher den Schuldner oder, sofern Daten einer dritten Person nach Absatz 4 Satz 2 Halbsatz 2 übermittelt worden sind, die dritte Person unverzüglich nach Erledigung des Vollstreckungsauftrags in Kenntnis. Abweichend von § 760 Satz 1 darf in Bezug auf Inhalte der Akten des Gerichtsvollziehers, die in Zusammenhang mit einem Auskunfts- oder einem Unterstützungsersuchen stehen, neben dem Schuldner nur der dritten Person, deren Daten übermittelt worden sind, Akteneinsicht gestattet und eine Abschrift erteilt werden; § 760 Satz 2 bleibt unberührt.
 
 ### § 758 — Durchsuchung; Gewaltanwendung
@@ -5286,9 +6806,9 @@ Bei der Durchführung der Zwangsvollstreckung wegen Geldforderungen in das beweg
 
 (4) Der Gerichtsvollzieher nimmt eine Vollstreckungshandlung zur Nachtzeit und an Sonn- und Feiertagen nicht vor, wenn dies für den Schuldner und die Mitgewahrsamsinhaber eine unbillige Härte darstellt oder der zu erwartende Erfolg in einem Missverhältnis zu dem Eingriff steht, in Wohnungen nur auf Grund einer besonderen Anordnung des Richters bei dem Amtsgericht. Die Nachtzeit umfasst die Stunden von 21 bis 6 Uhr.
 
-(5) Die Anordnung nach Absatz 1 ist bei der Zwangsvollstreckung vorzuzeigen.
+(5) Der Gerichtsvollzieher händigt dem Schuldner von Amts wegen bei der Durchsuchung eine Abschrift der Anordnung nach Absatz 1 aus.
 
-(6) Das Bundesministerium der Justiz und für Verbraucherschutz wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Formulare für den Antrag auf Erlass einer richterlichen Durchsuchungsanordnung nach Absatz 1 einzuführen. Soweit nach Satz 1 Formulare eingeführt sind, muss sich der Antragsteller ihrer bedienen. Für Verfahren bei Gerichten, die die Verfahren elektronisch bearbeiten, und für Verfahren bei Gerichten, die die Verfahren nicht elektronisch bearbeiten, können unterschiedliche Formulare eingeführt werden.
+(6) Das Bundesministerium der Justiz und für Verbraucherschutz wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Formulare für den Antrag auf Erlass einer richterlichen Durchsuchungsanordnung nach Absatz 1 einzuführen. Soweit nach Satz 1 Formulare eingeführt sind, muss sich der Antragsteller ihrer bedienen. Die Rechtsverordnung kann für diese Formulare besondere technische Rahmenbedingungen für die Übermittlung und die Eignung zur Bearbeitung bestimmen.
 
 ### § 759 — Zuziehung von Zeugen
 
@@ -5616,19 +7136,37 @@ Bei Vergleichen, die vor einem deutschen Gericht geschlossen sind (§ 794 Abs. 1
 
 1. gerichtlichen Urkunden von dem Urkundsbeamten der Geschäftsstelle des die Urkunde verwahrenden Gerichts,
 
-2. notariellen Urkunden von a)dem die Urkunde verwahrenden Notar,b)der die Urkunde verwahrenden Notarkammer oderc)dem die Urkunde verwahrenden Amtsgericht. dem die Urkunde verwahrenden Notar, der die Urkunde verwahrenden Notarkammer oder dem die Urkunde verwahrenden Amtsgericht.
+2. notariellen Urkunden von
+
+a) dem die Urkunde verwahrenden Notar,
+
+b) der die Urkunde verwahrenden Notarkammer oder
+
+c) dem die Urkunde verwahrenden Amtsgericht.
 
 (2) Die Entscheidung über die Erteilung einer weiteren vollstreckbaren Ausfertigung wird getroffen bei
 
 1. gerichtlichen Urkunden von dem die Urkunde verwahrenden Gericht,
 
-2. notariellen Urkunden von a)dem die Urkunde verwahrenden Notar,b)der die Urkunde verwahrenden Notarkammer oderc)dem die Urkunde verwahrenden Amtsgericht. dem die Urkunde verwahrenden Notar, der die Urkunde verwahrenden Notarkammer oder dem die Urkunde verwahrenden Amtsgericht.
+2. notariellen Urkunden von
+
+a) dem die Urkunde verwahrenden Notar,
+
+b) der die Urkunde verwahrenden Notarkammer oder
+
+c) dem die Urkunde verwahrenden Amtsgericht.
 
 (3) Die Entscheidung über Einwendungen, welche die Zulässigkeit der Vollstreckungsklausel und die Zulässigkeit der Erteilung einer weiteren vollstreckbaren Ausfertigung betreffen, wird getroffen bei
 
 1. gerichtlichen Urkunden von dem die Urkunde verwahrenden Gericht,
 
-2. notariellen Urkunden von dem Amtsgericht, a)in dessen Bezirk der die Urkunde verwahrende Notar seinen Amtssitz hat,b)in dessen Bezirk die die Urkunde verwahrende Notarkammer ihren Sitz hat oderc)das die Urkunde verwahrt. in dessen Bezirk der die Urkunde verwahrende Notar seinen Amtssitz hat, in dessen Bezirk die die Urkunde verwahrende Notarkammer ihren Sitz hat oder das die Urkunde verwahrt.
+2. notariellen Urkunden von dem Amtsgericht,
+
+a) in dessen Bezirk der die Urkunde verwahrende Notar seinen Amtssitz hat,
+
+b) in dessen Bezirk die die Urkunde verwahrende Notarkammer ihren Sitz hat oder
+
+c) das die Urkunde verwahrt.
 
 (4) Auf die Geltendmachung von Einwendungen, die den Anspruch selbst betreffen, ist § 767 Absatz 2 nicht anzuwenden.
 
@@ -5639,6 +7177,8 @@ Bei Vergleichen, die vor einem deutschen Gericht geschlossen sind (§ 794 Abs. 1
 2. Klagen, durch welche die den Anspruch selbst betreffenden Einwendungen geltend gemacht werden, und
 
 3. Klagen, durch welche der bei der Erteilung der Vollstreckungsklausel als bewiesen angenommene Eintritt der Voraussetzung für die Erteilung der Vollstreckungsklausel bestritten wird.
+
+Hat der Schuldner im Inland keinen allgemeinen Gerichtsstand, so ist das Gericht zuständig, bei dem nach § 23 gegen den Schuldner Klage erhoben werden kann.
 
 (6) Auf Beschlüsse nach § 796c sind die Absätze 1 bis 5 entsprechend anzuwenden.
 
@@ -5664,7 +7204,7 @@ Aus einem Kostenfestsetzungsbeschluss, der nicht auf das Urteil gesetzt ist, aus
 
 Hat sich der Eigentümer eines mit einer Hypothek, einer Grundschuld oder einer Rentenschuld belasteten Grundstücks in einer nach § 794 Abs. 1 Nr. 5 aufgenommenen Urkunde der sofortigen Zwangsvollstreckung unterworfen und ist dem Rechtsnachfolger des Gläubigers eine vollstreckbare Ausfertigung erteilt, so ist die Zustellung der die Rechtsnachfolge nachweisenden öffentlichen oder öffentlich beglaubigten Urkunde nicht erforderlich, wenn der Rechtsnachfolger als Gläubiger im Grundbuch eingetragen ist.
 
-### § 799a — Schadensersatzpflicht bei der
+### § 799a — Schadensersatzpflicht bei der Vollstreckung aus Urkunden durch andere Gläubiger
 
 Hat sich der Eigentümer eines Grundstücks in Ansehung einer Hypothek oder Grundschuld in einer Urkunde nach § 794 Abs. 1 Nr. 5 der sofortigen Zwangsvollstreckung in das Grundstück unterworfen und betreibt ein anderer als der in der Urkunde bezeichnete Gläubiger die Vollstreckung, so ist dieser, soweit die Vollstreckung aus der Urkunde für unzulässig erklärt wird, dem Schuldner zum Ersatz des Schadens verpflichtet, der diesem durch die Vollstreckung aus der Urkunde oder durch eine zur Abwendung der Vollstreckung erbrachte Leistung entsteht. Satz 1 gilt entsprechend, wenn sich der Schuldner wegen der Forderungen, zu deren Sicherung das Grundpfandrecht bestellt worden ist, oder wegen der Forderung aus einem demselben Zweck dienenden Schuldanerkenntnis der sofortigen Vollstreckung in sein Vermögen unterworfen hat.
 
@@ -5698,7 +7238,7 @@ Die in diesem Buch angeordneten Gerichtsstände sind ausschließliche.
 
 (1) Der Gerichtsvollzieher wirkt auf eine zügige, vollständige und Kosten sparende Beitreibung von Geldforderungen hin.
 
-(2) Auf Grund eines entsprechenden Vollstreckungsauftrags und der Übergabe der vollstreckbaren Ausfertigung ist der Gerichtsvollzieher unbeschadet weiterer Zuständigkeiten befugt,
+(2) Der Gerichtsvollzieher ist auf Grund eines entsprechenden Vollstreckungsauftrags und entweder auf Grund der Übergabe der vollstreckbaren Ausfertigung oder der Übermittlung der vollstreckbaren Ausfertigung als elektronisches Dokument nach Maßgabe des § 754a, sofern er das ihm übermittelte elektronische Dokument der Ausführung seines Vollstreckungsauftrags nach § 754a Absatz 4 Satz 2 noch zugrunde legen darf, unbeschadet weiterer Zuständigkeiten befugt,
 
 1. eine gütliche Erledigung der Sache (§ 802b) zu versuchen,
 
@@ -5709,6 +7249,8 @@ Die in diesem Buch angeordneten Gerichtsstände sind ausschließliche.
 4. die Pfändung und Verwertung körperlicher Sachen zu betreiben,
 
 5. eine Vorpfändung (§ 845) durchzuführen; hierfür bedarf es nicht der vorherigen Erteilung einer vollstreckbaren Ausfertigung und der Zustellung des Schuldtitels.
+
+Die Maßnahmen sind in dem Vollstreckungsauftrag zu bezeichnen, die Maßnahme nach Satz 1 Nr. 1 jedoch nur dann, wenn sich der Auftrag hierauf beschränkt.
 
 ### § 802b — Gütliche Erledigung; Vollstreckungsaufschub bei Zahlungsvereinbarung
 
@@ -5728,13 +7270,15 @@ Die in diesem Buch angeordneten Gerichtsstände sind ausschließliche.
 
 2. die unentgeltlichen Leistungen des Schuldners, die dieser in den letzten vier Jahren vor dem Termin nach § 802f Absatz 2 und bis zur Abgabe der Vermögensauskunft vorgenommen hat, sofern sie sich nicht auf gebräuchliche Gelegenheitsgeschenke geringen Wertes richteten.
 
+Sachen, die nach § 811 Absatz 1 Nummer 1 Buchstabe a und Nummer 2 der Pfändung offensichtlich nicht unterworfen sind, brauchen nicht angegeben zu werden, es sei denn, dass eine Austauschpfändung in Betracht kommt.
+
 (3) Der Schuldner hat zu Protokoll an Eides statt zu versichern, dass er die Angaben nach den Absätzen 1 und 2 nach bestem Wissen und Gewissen richtig und vollständig gemacht habe. Die Vorschriften der §§ 478 bis 480, 483 gelten entsprechend.
 
 ### § 802d — Weitere Vermögensauskunft
 
 (1) Der Schuldner ist innerhalb von zwei Jahren nach Abgabe der Vermögensauskunft nach § 802c oder nach § 284 der Abgabenordnung nicht verpflichtet, eine weitere Vermögensauskunft abzugeben, es sei denn, ein Gläubiger macht Tatsachen glaubhaft, die auf eine wesentliche Veränderung der Vermögensverhältnisse des Schuldners schließen lassen. Besteht keine Pflicht zur Abgabe einer Vermögensauskunft nach Satz 1, leitet der Gerichtsvollzieher dem Gläubiger einen Ausdruck des letzten abgegebenen Vermögensverzeichnisses zu; ein Verzicht des Gläubigers auf die Zuleitung ist unbeachtlich. Der Gläubiger darf die erlangten Daten nur zu Vollstreckungszwecken verarbeiten und hat die Daten nach Zweckerreichung zu löschen; hierauf ist er vom Gerichtsvollzieher hinzuweisen. Von der Zuleitung eines Ausdrucks nach Satz 2 setzt der Gerichtsvollzieher den Schuldner in Kenntnis und belehrt ihn über die Möglichkeit der Eintragung in das Schuldnerverzeichnis (§ 882c).
 
-(2) Anstelle der Zuleitung eines Ausdrucks kann dem Gläubiger auf Antrag das Vermögensverzeichnis als elektronisches Dokument übermittelt werden, wenn dieses mit einer qualifizierten elektronischen Signatur versehen und gegen unbefugte Kenntnisnahme geschützt ist.
+(2) Anstelle der Zuleitung eines Ausdrucks kann dem Gläubiger das Vermögensverzeichnis als elektronisches Dokument übermittelt werden.
 
 ### § 802e — Zuständigkeit
 
@@ -5761,6 +7305,8 @@ Die in diesem Buch angeordneten Gerichtsstände sind ausschließliche.
 3. an einem nicht in den Nummern 1 und 2 genannten geeigneten Ort oder
 
 4. per Bild- und Tonübertragung
+
+stattfindet.
 
 (3) Bei einem Termin per Bild- und Tonübertragung nach Absatz 2 Satz 4 Nummer 4 wird die Übertragung nicht aufgezeichnet. Der Gerichtsvollzieher weist zu Beginn des Termins alle Teilnehmer auf das Aufzeichnungsverbot hin.
 
@@ -5796,7 +7342,7 @@ Die in diesem Buch angeordneten Gerichtsstände sind ausschließliche.
 
 ### § 802g — Erzwingungshaft
 
-(1) Auf Antrag des Gläubigers erlässt das Gericht gegen den Schuldner, der dem Termin zur Abgabe der Vermögensauskunft unentschuldigt fernbleibt oder die Abgabe der Vermögensauskunft gemäß § 802c ohne Grund verweigert, zur Erzwingung der Abgabe einen Haftbefehl. In dem Haftbefehl sind der Gläubiger, der Schuldner und der Grund der Verhaftung zu bezeichnen. Einer Zustellung des Haftbefehls vor seiner Vollziehung bedarf es nicht.
+(1) Auf Antrag des Gläubigers erlässt das Gericht gegen den Schuldner, der dem Termin zur Abgabe der Vermögensauskunft unentschuldigt fernbleibt oder die Abgabe der Vermögensauskunft gemäß § 802c ohne Grund verweigert, zur Erzwingung der Abgabe einen Haftbefehl. In dem Haftbefehl sind der Gläubiger, der Schuldner und der Grund der Verhaftung zu bezeichnen. Einer Zustellung des Haftbefehls vor seiner Vollziehung bedarf es nicht. Auf Antrag des Gläubigers übersendet das Gericht den Haftbefehl und eine beglaubigte Abschrift davon an den zuständigen Gerichtsvollzieher.
 
 (2) Die Verhaftung des Schuldners erfolgt durch einen Gerichtsvollzieher. Der Gerichtsvollzieher händigt dem Schuldner von Amts wegen bei der Verhaftung eine beglaubigte Abschrift des Haftbefehls aus.
 
@@ -5834,6 +7380,8 @@ Die in diesem Buch angeordneten Gerichtsstände sind ausschließliche.
 
 3. durch Bundesgesetz oder durch Landesgesetz dazu befugt sind, vom Schuldner die Abgabe einer Vermögensauskunft nach § 802c gegenüber dem Gerichtsvollzieher zu verlangen.
 
+Zur Einsicht befugt sind ferner Vollstreckungsgerichte, Insolvenzgerichte und Registergerichte sowie Strafverfolgungsbehörden, soweit dies zur Erfüllung der ihnen obliegenden Aufgaben erforderlich ist.
+
 (3) Die Landesregierungen bestimmen durch Rechtsverordnung, welches Gericht die Aufgaben des zentralen Vollstreckungsgerichts nach Absatz 1 wahrzunehmen hat. Sie können diese Befugnis auf die Landesjustizverwaltungen übertragen. Das zentrale Vollstreckungsgericht nach Absatz 1 kann andere Stellen mit der Datenverarbeitung beauftragen; die datenschutzrechtlichen Vorschriften über die Verarbeitung personenbezogener Daten im Auftrag sind zu beachten.
 
 (4) Das Bundesministerium der Justiz wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates die Einzelheiten des Inhalts, der Form, Aufnahme, Übermittlung, Verwaltung und Löschung der Vermögensverzeichnisse nach § 802f Absatz 7 dieses Gesetzes und nach § 284 Abs. 7 der Abgabenordnung oder gleichwertigen Regelungen im Sinne von Absatz 1 Satz 2 sowie der Einsichtnahme, insbesondere durch ein automatisiertes Abrufverfahren, zu regeln. Die Rechtsverordnung hat geeignete Regelungen zur Sicherung des Datenschutzes und der Datensicherheit vorzusehen. Insbesondere ist sicherzustellen, dass die Vermögensverzeichnisse
@@ -5857,6 +7405,22 @@ Die in diesem Buch angeordneten Gerichtsstände sind ausschließliche.
 2. Ersuchen an das Bundeszentralamt für Steuern, bei den Kreditinstituten die in § 93b Absatz 1 und 1a der Abgabenordnung bezeichneten Daten, ausgenommen die Identifikationsnummer nach § 139b der Abgabenordnung, abzurufen (§ 93 Absatz 8 der Abgabenordnung);
 
 3. Erhebung der Fahrzeug- und Halterdaten nach § 33 Absatz 1 des Straßenverkehrsgesetzes beim Kraftfahrt-Bundesamt zu einem Fahrzeug, als dessen Halter der Schuldner eingetragen ist.
+
+Maßnahmen nach Satz 1 sind nur zulässig, wenn
+
+1. die Ladung zu dem Termin zur Abgabe der Vermögensauskunft an den Schuldner nicht zustellbar ist und
+
+a) die Anschrift, unter der die Zustellung ausgeführt werden sollte, mit der Anschrift übereinstimmt, die von einer der in § 755 Absatz 1 und 2 genannten Stellen innerhalb von drei Monaten vor oder nach dem Zustellungsversuch mitgeteilt wurde, oder
+
+b) die Meldebehörde nach dem Zustellungsversuch die Auskunft erteilt, dass ihr keine derzeitige Anschrift des Schuldners bekannt ist, oder
+
+c) die Meldebehörde innerhalb von drei Monaten vor Erteilung des Vollstreckungsauftrags die Auskunft erteilt hat, dass ihr keine derzeitige Anschrift des Schuldners bekannt ist;
+
+2. der Schuldner seiner Pflicht zur Abgabe der Vermögensauskunft in dem der Maßnahme nach Satz 1 zugrundeliegenden Vollstreckungsverfahren nicht nachkommt oder
+
+3. bei einer Vollstreckung in die in der Vermögensauskunft aufgeführten Vermögensgegenstände eine vollständige Befriedigung des Gläubigers nicht zu erwarten ist.
+
+Die Erhebung nach Satz 1 Nummer 1 bei einer berufsständischen Versorgungseinrichtung ist zusätzlich zu den Voraussetzungen des Satzes 2 nur zulässig, wenn der Gläubiger die berufsständische Versorgungseinrichtung bezeichnet und tatsächliche Anhaltspunkte nennt, die nahelegen, dass der Schuldner Mitglied dieser berufsständischen Versorgungseinrichtung ist.
 
 (2) Daten, die für die Zwecke der Vollstreckung nicht erforderlich sind, hat der Gerichtsvollzieher unverzüglich zu löschen oder deren Verarbeitung einzuschränken. Die Löschung ist zu protokollieren.
 
@@ -5912,6 +7476,8 @@ Wird ein Gegenstand auf Grund der Pfändung veräußert, so steht dem Erwerber w
 
 2. ergibt der Pfändungsversuch, dass eine Pfändung voraussichtlich nicht zu einer vollständigen Befriedigung des Gläubigers führen wird,
 
+so kann der Gerichtsvollzieher dem Schuldner die Vermögensauskunft auf Antrag des Gläubigers abweichend von § 802f sofort abnehmen. § 802f Absatz 7 und 8 findet Anwendung.
+
 (2) Der Schuldner kann einer sofortigen Abnahme widersprechen. In diesem Fall verfährt der Gerichtsvollzieher nach § 802f; der Setzung einer Zahlungsfrist bedarf es nicht.
 
 ## Untertitel 2: Zwangsvollstreckung in körperliche Sachen
@@ -5938,11 +7504,25 @@ Die vorstehenden Vorschriften sind auf die Pfändung von Sachen, die sich im Gew
 
 (1) Nicht der Pfändung unterliegen
 
-1. Sachen, die der Schuldner oder eine Person, mit der er in einem gemeinsamen Haushalt zusammenlebt, benötigt a)für eine bescheidene Lebens- und Haushaltsführung;b)für die Ausübung einer Erwerbstätigkeit oder eine damit in Zusammenhang stehende Aus- oder Fortbildung;c)aus gesundheitlichen Gründen;d)zur Ausübung von Religion oder Weltanschauung oder als Gegenstand religiöser oder weltanschaulicher Verehrung, wenn ihr Wert 500 Euro nicht übersteigt; für eine bescheidene Lebens- und Haushaltsführung; für die Ausübung einer Erwerbstätigkeit oder eine damit in Zusammenhang stehende Aus- oder Fortbildung; aus gesundheitlichen Gründen; zur Ausübung von Religion oder Weltanschauung oder als Gegenstand religiöser oder weltanschaulicher Verehrung, wenn ihr Wert 500 Euro nicht übersteigt;
+1. Sachen, die der Schuldner oder eine Person, mit der er in einem gemeinsamen Haushalt zusammenlebt, benötigt
+
+a) für eine bescheidene Lebens- und Haushaltsführung;
+
+b) für die Ausübung einer Erwerbstätigkeit oder eine damit in Zusammenhang stehende Aus- oder Fortbildung;
+
+c) aus gesundheitlichen Gründen;
+
+d) zur Ausübung von Religion oder Weltanschauung oder als Gegenstand religiöser oder weltanschaulicher Verehrung, wenn ihr Wert 500 Euro nicht übersteigt;
 
 2. Gartenhäuser, Wohnlauben und ähnliche Einrichtungen, die der Schuldner oder dessen Familie als ständige Unterkunft nutzt und die der Zwangsvollstreckung in das bewegliche Vermögen unterliegen;
 
-3. Bargeld a)für den Schuldner, der eine natürliche Person ist, in Höhe von einem Fünftel,b)für jede weitere Person, mit der der Schuldner in einem gemeinsamen Haushalt zusammenlebt, in Höhe von einem Zehnteldes täglichen Freibetrages nach § 850c Absatz 1 Nummer 3 in Verbindung mit Absatz 4 Nummer 1 für jeden Kalendertag ab dem Zeitpunkt der Pfändung bis zu dem Ende des Monats, in dem die Pfändung bewirkt wird; der Gerichtsvollzieher kann im Einzelfall nach pflichtgemäßem Ermessen einen abweichenden Betrag festsetzen; für den Schuldner, der eine natürliche Person ist, in Höhe von einem Fünftel, für jede weitere Person, mit der der Schuldner in einem gemeinsamen Haushalt zusammenlebt, in Höhe von einem Zehntel
+3. Bargeld
+
+a) für den Schuldner, der eine natürliche Person ist, in Höhe von einem Fünftel,
+
+b) für jede weitere Person, mit der der Schuldner in einem gemeinsamen Haushalt zusammenlebt, in Höhe von einem Zehntel
+
+des täglichen Freibetrages nach § 850c Absatz 1 Nummer 3 in Verbindung mit Absatz 4 Nummer 1 für jeden Kalendertag ab dem Zeitpunkt der Pfändung bis zu dem Ende des Monats, in dem die Pfändung bewirkt wird; der Gerichtsvollzieher kann im Einzelfall nach pflichtgemäßem Ermessen einen abweichenden Betrag festsetzen;
 
 4. Unterlagen, zu deren Aufbewahrung eine gesetzliche Verpflichtung besteht oder die der Schuldner oder eine Person, mit der er in einem gemeinsamen Haushalt zusammenlebt, zu Buchführungs- oder Dokumentationszwecken benötigt;
 
@@ -5952,7 +7532,13 @@ Die vorstehenden Vorschriften sind auf die Pfändung von Sachen, die sich im Gew
 
 7. Trauringe, Orden und Ehrenzeichen;
 
-8. Tiere, die der Schuldner oder eine Person, mit der er in einem gemeinsamen Haushalt zusammenlebt, a)nicht zu Erwerbszwecken hält oderb)für die Ausübung einer Erwerbstätigkeit benötigt,sowie das für diese Tiere erforderliche Futter und die erforderliche Streu. nicht zu Erwerbszwecken hält oder für die Ausübung einer Erwerbstätigkeit benötigt,
+8. Tiere, die der Schuldner oder eine Person, mit der er in einem gemeinsamen Haushalt zusammenlebt,
+
+a) nicht zu Erwerbszwecken hält oder
+
+b) für die Ausübung einer Erwerbstätigkeit benötigt,
+
+sowie das für diese Tiere erforderliche Futter und die erforderliche Streu.
 
 (2) Eine in Absatz 1 Nummer 1 Buchstabe a und b sowie Nummer 2 bezeichnete Sache oder ein in Absatz 1 Nummer 8 Buchstabe b bezeichnetes Tier kann abweichend von Absatz 1 gepfändet werden, wenn der Verkäufer wegen einer durch Eigentumsvorbehalt gesicherten Geldforderung aus dem Verkauf der Sache oder des Tieres vollstreckt. Die Vereinbarung des Eigentumsvorbehaltes ist durch eine Urkunde nachzuweisen.
 
@@ -6004,6 +7590,8 @@ Die vorstehenden Vorschriften sind auf die Pfändung von Sachen, die sich im Gew
 
 4. landwirtschaftliche Erzeugnisse
 
+gepfändet werden, so soll ein landwirtschaftlicher Sachverständiger herangezogen werden, sofern anzunehmen ist, dass der Wert dieser Sachen und Tiere insgesamt den Betrag von 2 000 Euro übersteigt.
+
 (4) Die Landesjustizverwaltung kann bestimmen, dass auch in anderen Fällen ein Sachverständiger zugezogen werden soll.
 
 ### § 813a — (weggefallen)
@@ -6012,11 +7600,15 @@ Die vorstehenden Vorschriften sind auf die Pfändung von Sachen, die sich im Gew
 
 ### § 814 — Öffentliche Versteigerung
 
+(1) Die gepfändeten Sachen sind von dem Gerichtsvollzieher öffentlich zu versteigern; Kostbarkeiten sind vor der Versteigerung durch einen Sachverständigen abzuschätzen.*)
+
 (2) Eine öffentliche Versteigerung kann nach Wahl des Gerichtsvollziehers
 
 1. als Versteigerung vor Ort oder
 
 2. als allgemein zugängliche Versteigerung im Internet über eine Versteigerungsplattform
+
+erfolgen.
 
 (3) Die Landesregierungen bestimmen für die Versteigerung im Internet nach Absatz 2 Nummer 2 durch Rechtsverordnung
 
@@ -6033,6 +7625,8 @@ Die vorstehenden Vorschriften sind auf die Pfändung von Sachen, die sich im Gew
 6. die Anonymisierung der Angaben zur Person des Schuldners vor ihrer Veröffentlichung und die Möglichkeit der Anonymisierung der Daten der Bieter,
 
 7. das sonstige zu beachtende besondere Verfahren.
+
+Sie können die Ermächtigung durch Rechtsverordnung auf die Landesjustizverwaltungen übertragen.
 
 > (+++ Hinweis: Die Änderung d. Art. 6 Abs. 1 G v. 21.6.2019 I 846 (Verschiebung d. Inkrafttretens zum 1.11.2020) durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 mWv 26.11.2019 ist nicht ausführbar, da Art. 5 d. G v. 21.6.2019 I 846 zum Zeitpunkt d. Inkrafttretens d. G v. 20.11.2019 I 1626 bereits mWv 1.11.2019 in Kraft getreten war +++)
 
@@ -6134,7 +7728,7 @@ Die Versteigerung gepfändeter, von dem Boden noch nicht getrennter Früchte ist
 
 (3) Ist das angegangene Gericht nicht zuständig, gibt es die Sache auf Antrag des Gläubigers an das zuständige Gericht ab. Die Abgabe ist nicht bindend.
 
-### § 829 — Pfändung einer Geldforderung
+### § 829 — Pfändung einer Geldforderung; Verordnungsermächtigung
 
 (1) Soll eine Geldforderung gepfändet werden, so hat das Gericht dem Drittschuldner zu verbieten, an den Schuldner zu zahlen. Zugleich hat das Gericht an den Schuldner das Gebot zu erlassen, sich jeder Verfügung über die Forderung, insbesondere ihrer Einziehung, zu enthalten. Die Pfändung mehrerer Geldforderungen gegen verschiedene Drittschuldner soll auf Antrag des Gläubigers durch einheitlichen Beschluss ausgesprochen werden, soweit dies für Zwecke der Vollstreckung geboten erscheint und kein Grund zu der Annahme besteht, dass schutzwürdige Interessen der Drittschuldner entgegenstehen.
 
@@ -6142,23 +7736,35 @@ Die Versteigerung gepfändeter, von dem Boden noch nicht getrennter Früchte ist
 
 (3) Mit der Zustellung des Beschlusses an den Drittschuldner ist die Pfändung als bewirkt anzusehen.
 
-(4) Das Bundesministerium der Justiz und für Verbraucherschutz wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Formulare für den Antrag auf Erlass eines Pfändungs- und Überweisungsbeschlusses einzuführen. Soweit nach Satz 1 Formulare eingeführt sind, muss sich der Antragsteller ihrer bedienen. Für Verfahren bei Gerichten, die die Verfahren elektronisch bearbeiten, und für Verfahren bei Gerichten, die die Verfahren nicht elektronisch bearbeiten, können unterschiedliche Formulare eingeführt werden.
+(4) Das Bundesministerium der Justiz und für Verbraucherschutz wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Formulare für den Antrag auf Erlass eines Pfändungs- und Überweisungsbeschlusses einzuführen. Die Rechtsverordnung kann für diese Formulare besondere technische Rahmenbedingungen für die Übermittlung und die Eignung zur Bearbeitung bestimmen. Soweit nach Satz 1 Formulare eingeführt sind, muss sich der Antragsteller ihrer bedienen.
 
-### § 829a — Vereinfachter Vollstreckungsantrag bei Vollstreckungsbescheiden
+### § 829a — Elektronischer Antrag auf Erlass eines Pfändungs- und Überweisungsbeschlusses
 
-(1) Im Fall eines elektronischen Antrags zur Zwangsvollstreckung aus einem Vollstreckungsbescheid, der einer Vollstreckungsklausel nicht bedarf, ist bei Pfändung und Überweisung einer Geldforderung (§§ 829, 835) die Übermittlung der Ausfertigung des Vollstreckungsbescheides entbehrlich, wenn
+(1) Sofern bei einem Antrag auf Pfändung einer Geldforderung (§ 829), auf Pfändung und Überweisung einer Geldforderung (§§ 829, 835) oder auf Überweisung einer Geldforderung (§ 835) die Übergabe oder Vorlage
 
-1. die sich aus dem Vollstreckungsbescheid ergebende fällige Geldforderung einschließlich titulierter Nebenforderungen und Kosten nicht mehr als 5 000 Euro beträgt; Kosten der Zwangsvollstreckung sind bei der Berechnung der Forderungshöhe nur zu berücksichtigen, wenn sie allein Gegenstand des Vollstreckungsantrags sind;
+1. der Ausfertigung des Vollstreckungstitels,
 
-2. die Vorlage anderer Urkunden als der Ausfertigung des Vollstreckungsbescheides nicht vorgeschrieben ist;
+2. der Vollstreckungsklausel oder
 
-3. der Gläubiger eine Abschrift des Vollstreckungsbescheides nebst Zustellungsbescheinigung als elektronisches Dokument dem Antrag beifügt und
+3. weiterer Urkunden zum Nachweis der Vollstreckungsvoraussetzungen
 
-4. der Gläubiger versichert, dass ihm eine Ausfertigung des Vollstreckungsbescheides und eine Zustellungsbescheinigung vorliegen und die Forderung in Höhe des Vollstreckungsantrags noch besteht.
+erforderlich ist, genügt es bei einem elektronischen Vollstreckungsantrag, die Schriftstücke in elektronische Dokumente zu übertragen und diese dem Gericht zu übermitteln. § 130d Satz 1 ist auf die in Satz 1 Nummer 1 bis 3 genannten Dokumente nicht anzuwenden. Sollen Kosten der Zwangsvollstreckung vollstreckt werden, sind dem Vollstreckungsantrag zusätzlich eine nachprüfbare Aufstellung der Kosten und entsprechende Belege als elektronische Dokumente beizufügen.
 
-(2) Hat das Gericht an dem Vorliegen einer Ausfertigung des Vollstreckungsbescheides oder der übrigen Vollstreckungsvoraussetzungen Zweifel, teilt es dies dem Gläubiger mit und führt die Zwangsvollstreckung erst durch, nachdem der Gläubiger die Ausfertigung des Vollstreckungsbescheides übermittelt oder die übrigen Vollstreckungsvoraussetzungen nachgewiesen hat.
+(2) Kann das Gericht anhand der übermittelten elektronischen Dokumente nicht zweifelsfrei feststellen, dass die Voraussetzungen der Zwangsvollstreckung vorliegen, teilt es dies dem Antragsteller mit und fordert die für die zweifelsfreie Feststellung erforderlichen Dokumente als elektronische Dokumente oder als Schriftstücke an.
 
-(3) (weggefallen)
+(3) Übermittelt der Antragsteller Schriftstücke nach Absatz 1 Satz 1 Nummer 1 bis 3 als elektronische Dokumente, so hat er dem Gericht zu versichern, dass
+
+1. die übermittelten elektronischen Dokumente jeweils bildlich und inhaltlich mit den Schriftstücken übereinstimmen und
+
+2. die Forderung in Höhe des Vollstreckungsantrags noch besteht.
+
+(4) Bestehen die in Absatz 1 Satz 1 Nummer 1 bis 3 genannten Schriftstücke nicht mehr oder treten Änderungen an ihnen auf, nachdem sie als elektronische Dokumente übermittelt worden sind, hat der Antragsteller
+
+1. das Gericht hierüber unverzüglich zu informieren und
+
+2. die geänderten Schriftstücke in elektronische Dokumente zu übertragen und diese dem Gericht zu übermitteln.
+
+Das Gericht darf die ursprünglich übermittelten elektronischen Dokumente der Entscheidung über den Vollstreckungsantrag nicht mehr zugrunde legen, nachdem die Information nach Satz 1 Nummer 1 erfolgt ist.
 
 ### § 830 — Pfändung einer Hypothekenforderung
 
@@ -6254,7 +7860,7 @@ Darf der Schuldner nach § 711 Satz 1, § 712 Abs. 1 Satz 1 die Vollstreckung du
 
 5. ob es sich bei dem Konto, dessen Guthaben gepfändet worden ist, um ein Pfändungsschutzkonto im Sinne des § 850k oder ein Gemeinschaftskonto im Sinne des § 850l handelt; bei einem Gemeinschaftskonto ist zugleich anzugeben, ob der Schuldner nur gemeinsam mit einer oder mehreren anderen Personen verfügungsbefugt ist.
 
-(2) Die Aufforderung zur Abgabe dieser Erklärungen muss in die Zustellungsurkunde aufgenommen werden; bei Zustellungen nach § 193a muss die Aufforderung als elektronisches Dokument zusammen mit dem Pfändungsbeschluss übermittelt werden. Der Drittschuldner haftet dem Gläubiger für den aus der Nichterfüllung seiner Verpflichtung entstehenden Schaden.
+(2) Die Aufforderung zur Abgabe dieser Erklärungen muss zusammen mit dem Pfändungsbeschluss übermittelt werden. Der Drittschuldner haftet dem Gläubiger für den aus der Nichterfüllung seiner Verpflichtung entstehenden Schaden.
 
 (3) Die Erklärungen des Drittschuldners können innerhalb der in Absatz 1 bestimmten Frist auch gegenüber dem Gerichtsvollzieher abgegeben werden. Werden die Erklärungen bei einer Zustellung des Pfändungsbeschlusses nach § 193 abgegeben, so sind sie in die Zustellungsurkunde aufzunehmen und von dem Drittschuldner zu unterschreiben.
 
@@ -6374,6 +7980,8 @@ Unpfändbar sind
 
 3. 54,25 Euro täglich
 
+beträgt.
+
 (2) Gewährt der Schuldner auf Grund einer gesetzlichen Verpflichtung seinem Ehegatten, einem früheren Ehegatten, seinem Lebenspartner, einem früheren Lebenspartner, einem Verwandten oder nach den §§ 1615l und 1615n des Bürgerlichen Gesetzbuchs einem Elternteil Unterhalt, so erhöht sich der Betrag nach Absatz 1 für die erste Person, der Unterhalt gewährt wird, und zwar um
 
 1. 443,57 Euro monatlich,
@@ -6381,6 +7989,14 @@ Unpfändbar sind
 2. 102,08 Euro wöchentlich oder
 
 3. 20,42 Euro täglich.
+
+Für die zweite bis fünfte Person, der Unterhalt gewährt wird, erhöht sich der Betrag nach Absatz 1 um je
+
+1. 247,12 Euro monatlich,
+
+2. 56,87 Euro wöchentlich oder
+
+3. 11,37 Euro täglich.
 
 (3) Übersteigt das Arbeitseinkommen den Betrag nach Absatz 1, so ist es hinsichtlich des überschießenden Teils in Höhe von drei Zehnteln unpfändbar. Gewährt der Schuldner nach Absatz 2 Unterhalt, so sind für die erste Person weitere zwei Zehntel und für die zweite bis fünfte Person jeweils ein weiteres Zehntel unpfändbar. Der Teil des Arbeitseinkommens, der
 
@@ -6390,6 +8006,8 @@ Unpfändbar sind
 
 3. 166,30 Euro täglich
 
+übersteigt, bleibt bei der Berechnung des unpfändbaren Betrages unberücksichtigt.
+
 (4) Das Bundesministerium der Justiz und für Verbraucherschutz macht im Bundesgesetzblatt Folgendes bekannt (Pfändungsfreigrenzenbekanntmachung):
 
 1. die Höhe des unpfändbaren Arbeitseinkommens nach Absatz 1,
@@ -6397,6 +8015,8 @@ Unpfändbar sind
 2. die Höhe der Erhöhungsbeträge nach Absatz 2,
 
 3. die Höhe der in Absatz 3 Satz 3 genannten Höchstbeträge.
+
+Die Beträge werden jeweils zum 1. Juli eines Jahres entsprechend der im Vergleich zum jeweiligen Vorjahreszeitraum sich ergebenden prozentualen Entwicklung des Grundfreibetrages nach § 32a Absatz 1 Satz 2 Nummer 1 des Einkommensteuergesetzes angepasst; der Berechnung ist die am 1. Januar des jeweiligen Jahres geltende Fassung des § 32a Absatz 1 Satz 2 Nummer 1 des Einkommensteuergesetzes zugrunde zu legen.
 
 (5) Um den nach Absatz 3 pfändbaren Teil des Arbeitseinkommens zu berechnen, ist das Arbeitseinkommen, gegebenenfalls nach Abzug des nach Absatz 3 Satz 3 pfändbaren Betrages, auf eine Zahl abzurunden, die bei einer Auszahlung für
 
@@ -6406,7 +8026,11 @@ Unpfändbar sind
 
 3. Tage bei einer Teilung durch 0,5 eine natürliche Zahl ergibt.
 
+Die sich aus der Berechnung nach Satz 1 ergebenden Beträge sind in der Pfändungsfreigrenzenbekanntmachung als Tabelle enthalten. Im Pfändungsbeschluss genügt die Bezugnahme auf die Tabelle.
+
 (6) Hat eine Person, welcher der Schuldner auf Grund gesetzlicher Verpflichtung Unterhalt gewährt, eigene Einkünfte, so kann das Vollstreckungsgericht auf Antrag des Gläubigers nach billigem Ermessen bestimmen, dass diese Person bei der Berechnung des unpfändbaren Teils des Arbeitseinkommens ganz oder teilweise unberücksichtigt bleibt; soll die Person nur teilweise berücksichtigt werden, so ist Absatz 5 Satz 3 nicht anzuwenden.
+
+> (+++ Hinweis: Unpfändbare Beträge nach § 850c für den Zeitraum ab 1. Juli 2021 vgl. Bek. v. 10.5.2021 I 1099 (Pfändungsfreigrenzenbekanntmachung 2021), für die Zeit ab 1. Juli 2022 vgl. Bek. v. 25.5.2022 I 825 (Pfändungsfreigrenzenbekanntmachung 2022), für die Zeit ab 1. Juli 2023 vgl. Bek. v. 15.3.2023 I Nr. 79 (Pfändungsfreigrenzenbekanntmachung 2023) u. für die Zeit ab 1. Juli 2024 vgl. Bek. v. 10.5.2024 I Nr. 160 (Pfändungsfreigrenzenbekanntmachung 2024) für die Zeit ab 1. Juli 2025 vgl. Bek. v. 2.4.2025 I Nr. 110 (Pfändungsfreigrenzenbekanntmachung 2025) für die Zeit ab 1. Juli 2026 vgl. Bek. v. 19.3.2026 I Nr. 80 (Pfändungsfreigrenzenbekanntmachung 2026) +++)
 
 ### § 850d — Pfändbarkeit bei Unterhaltsansprüchen
 
@@ -6420,7 +8044,11 @@ Unpfändbar sind
 
 Für die Berechnung des pfändbaren Arbeitseinkommens gilt Folgendes:
 
-1. Nicht mitzurechnen sind die nach § 850a der Pfändung entzogenen Bezüge, ferner Beträge, die unmittelbar auf Grund steuerrechtlicher oder sozialrechtlicher Vorschriften zur Erfüllung gesetzlicher Verpflichtungen des Schuldners abzuführen sind. Diesen Beträgen stehen gleich die auf den Auszahlungszeitraum entfallenden Beträge, die der Schuldnera)nach den Vorschriften der Sozialversicherungsgesetze zur Weiterversicherung entrichtet oder b)an eine Ersatzkasse oder an ein Unternehmen der privaten Krankenversicherung leistet, soweit sie den Rahmen des Üblichen nicht übersteigen. nach den Vorschriften der Sozialversicherungsgesetze zur Weiterversicherung entrichtet oder an eine Ersatzkasse oder an ein Unternehmen der privaten Krankenversicherung leistet, soweit sie den Rahmen des Üblichen nicht übersteigen.
+1. Nicht mitzurechnen sind die nach § 850a der Pfändung entzogenen Bezüge, ferner Beträge, die unmittelbar auf Grund steuerrechtlicher oder sozialrechtlicher Vorschriften zur Erfüllung gesetzlicher Verpflichtungen des Schuldners abzuführen sind. Diesen Beträgen stehen gleich die auf den Auszahlungszeitraum entfallenden Beträge, die der Schuldner
+
+a) nach den Vorschriften der Sozialversicherungsgesetze zur Weiterversicherung entrichtet oder
+
+b) an eine Ersatzkasse oder an ein Unternehmen der privaten Krankenversicherung leistet, soweit sie den Rahmen des Üblichen nicht übersteigen.
 
 2. Mehrere Arbeitseinkommen sind auf Antrag vom Vollstreckungsgericht bei der Pfändung zusammenzurechnen. Der unpfändbare Grundbetrag ist in erster Linie dem Arbeitseinkommen zu entnehmen, das die wesentliche Grundlage der Lebenshaltung des Schuldners bildet.
 
@@ -6439,6 +8067,8 @@ Für die Berechnung des pfändbaren Arbeitseinkommens gilt Folgendes:
 2. besondere Bedürfnisse des Schuldners aus persönlichen oder beruflichen Gründen oder
 
 3. der besondere Umfang der gesetzlichen Unterhaltspflichten des Schuldners, insbesondere die Zahl der Unterhaltsberechtigten, dies erfordern
+
+und überwiegende Belange des Gläubigers nicht entgegenstehen.
 
 (2) Wird die Zwangsvollstreckung wegen einer Forderung aus einer vorsätzlich begangenen unerlaubten Handlung betrieben, so kann das Vollstreckungsgericht auf Antrag des Gläubigers den pfändbaren Teil des Arbeitseinkommens ohne Rücksicht auf die in § 850c vorgesehenen Beschränkungen bestimmen; dem Schuldner ist jedoch so viel zu belassen, wie er für seinen notwendigen Unterhalt und zur Erfüllung seiner laufenden gesetzlichen Unterhaltspflichten bedarf.
 
@@ -6520,9 +8150,15 @@ Für die Berechnung des pfändbaren Arbeitseinkommens gilt Folgendes:
 
 (2) Beträge, die der Schuldner anspart, um in Erfüllung eines Vertrages nach Absatz 1 eine angemessene Alterssicherung aufzubauen, unterliegen nicht der Pfändung, soweit sie
 
-1. jährlich nicht mehr betragen als a)6 000 Euro bei einem Schuldner vom 18. bis zum vollendeten 27. Lebensjahr undb)7 000 Euro bei einem Schuldner vom 28. bis zum vollendeten 67. Lebensjahr und 6 000 Euro bei einem Schuldner vom 18. bis zum vollendeten 27. Lebensjahr und 7 000 Euro bei einem Schuldner vom 28. bis zum vollendeten 67. Lebensjahr und
+1. jährlich nicht mehr betragen als
+
+a) 6 000 Euro bei einem Schuldner vom 18. bis zum vollendeten 27. Lebensjahr und
+
+b) 7 000 Euro bei einem Schuldner vom 28. bis zum vollendeten 67. Lebensjahr und
 
 2. einen Gesamtbetrag von 340 000 Euro nicht übersteigen.
+
+Die in Satz 1 genannten Beträge werden jeweils zum 1. Juli eines jeden fünften Jahres, erstmals zum 1. Juli 2027, entsprechend der Entwicklung auf dem Kapitalmarkt, dem Sterblichkeitsrisiko und der Höhe der Pfändungsfreigrenze angepasst und die angepassten Beträge werden vom Bundesministerium der Justiz und für Verbraucherschutz in der Pfändungsfreigrenzenbekanntmachung im Sinne des § 850c Absatz 4 Satz 1 bekannt gemacht. Übersteigt der Rückkaufwert der Alterssicherung den unpfändbaren Betrag, sind drei Zehntel des überschießenden Betrags unpfändbar. Satz 3 gilt nicht für den Teil des Rückkaufwerts, der den dreifachen Wert des in Satz 1 Nummer 2 genannten Betrags übersteigt.
 
 (3) § 850e Nr. 2 und 2a gilt entsprechend.
 
@@ -6748,6 +8384,8 @@ Auf Grund des erlassenen Urteils wird die Auszahlung oder das anderweite Verteil
 
 2. der Bund, das Land, die Körperschaft, Anstalt oder Stiftung des öffentlichen Rechts.
 
+Voraussetzung für die Antragsberechtigung nach Satz 2 Nummer 2 ist, dass die Sache zur Erfüllung der jeweiligen öffentlichen Aufgaben der in Satz 2 Nummer 2 genannten Antragsberechtigten dient. Vor der Entscheidung ist das zuständige Ministerium zu hören.
+
 (5) Der Ankündigung der Zwangsvollstreckung und der Einhaltung einer Wartefrist nach Maßgabe der Absätze 1 und 3 bedarf es nicht, wenn es sich um den Vollzug einer einstweiligen Verfügung handelt.
 
 ## Titel 6: Schuldnerverzeichnis
@@ -6770,6 +8408,8 @@ Auf Grund des erlassenen Urteils wird die Auszahlung oder das anderweite Verteil
 
 3. Wohnsitze des Schuldners oder Sitz des Schuldners,
 
+einschließlich abweichender Personendaten.
+
 (3) Im Schuldnerverzeichnis werden weiter angegeben:
 
 1. Aktenzeichen und Gericht oder Vollstreckungsbehörde der Vollstreckungssache oder des Insolvenzverfahrens,
@@ -6789,6 +8429,8 @@ Auf Grund des erlassenen Urteils wird die Auszahlung oder das anderweite Verteil
 2. eine Vollstreckung nach dem Inhalt des Vermögensverzeichnisses offensichtlich nicht geeignet wäre, zu einer vollständigen Befriedigung des Gläubigers zu führen, auf dessen Antrag die Vermögensauskunft erteilt oder dem die erteilte Auskunft zugeleitet wurde, oder
 
 3. der Schuldner dem Gerichtsvollzieher nicht innerhalb eines Monats nach Abgabe der Vermögensauskunft oder Bekanntgabe der Zuleitung nach § 802d Abs. 1 Satz 2 die vollständige Befriedigung des Gläubigers nachweist, auf dessen Antrag die Vermögensauskunft erteilt oder dem die erteilte Auskunft zugeleitet wurde. Dies gilt nicht, solange ein Zahlungsplan nach § 802b festgesetzt und nicht hinfällig ist.
+
+Die Anordnung der Eintragung des Schuldners in das Schuldnerverzeichnis ist Teil des Vollstreckungsverfahrens.
 
 (2) Die Eintragungsanordnung soll kurz begründet werden. Der Gerichtsvollzieher stellt sie dem Schuldner von Amts wegen zu, soweit sie ihm nicht mündlich bekannt gegeben und in das Protokoll aufgenommen wird (§ 763 Absatz 1). Über die Bewilligung der öffentlichen Zustellung entscheidet abweichend von § 186 Absatz 1 Satz 1 der Gerichtsvollzieher.
 
@@ -6835,6 +8477,8 @@ Auf Grund des erlassenen Urteils wird die Auszahlung oder das anderweite Verteil
 6. zur Auskunft über ihn selbst betreffende Eintragungen;
 
 7. für Zwecke der Dienstaufsicht über Justizbedienstete, die mit dem Schuldnerverzeichnis befasst sind.
+
+Die Informationen dürfen nur für den Zweck verarbeitet werden, für den sie übermittelt worden sind; sie sind nach Zweckerreichung zu löschen. Nichtöffentliche Stellen sind darauf bei der Übermittlung hinzuweisen.
 
 (2) Das Recht auf Einsichtnahme durch Dritte erstreckt sich nicht auf Angaben nach § 882b Absatz 2 Nummer 3, wenn glaubhaft gemacht wird, dass zugunsten des Schuldners eine Auskunftssperre gemäß § 51 des Bundesmeldegesetzes eingetragen oder ein bedingter Sperrvermerk gemäß § 52 des Bundesmeldegesetzes eingerichtet wurde. Der Schuldner hat das Bestehen einer solchen Auskunftssperre oder eines solchen Sperrvermerks gegenüber dem Gerichtsvollzieher glaubhaft zu machen. Satz 2 gilt entsprechend gegenüber dem zentralen Vollstreckungsgericht, wenn die Eintragungsanordnung an dieses gemäß § 882d Absatz 1 Satz 3 übermittelt worden ist. Satz 1 ist nicht anzuwenden auf die Einsichtnahme in das Schuldnerverzeichnis durch Gerichte und Behörden für die in Absatz 1 Satz 1 Nummer 2 und 5 bezeichneten Zwecke.
 
@@ -6886,6 +8530,8 @@ Auf Grund des erlassenen Urteils wird die Auszahlung oder das anderweite Verteil
 
 4. nur von registrierten Nutzern nach Angabe des Verwendungszwecks abgerufen werden können, jeder Abrufvorgang protokolliert wird und Nutzer im Fall des missbräuchlichen Datenabrufs oder einer missbräuchlichen Datenverarbeitung von der Einsichtnahme ausgeschlossen werden können.
 
+Die Daten der Nutzer dürfen nur für die in Satz 3 Nr. 4 genannten Zwecke verarbeitet werden.
+
 ### § 882i — Rechte der Betroffenen
 
 (1) Das Auskunftsrecht nach Artikel 15 Absatz 1 und das Recht auf Erhalt einer Kopie nach Artikel 15 Absatz 3 der Verordnung (EU) 2016/679 wird in Bezug auf die personenbezogenen Daten, die im Schuldnerverzeichnis und in den an das zentrale Vollstreckungsgericht übermittelten Anordnungen der Eintragung in das Schuldnerverzeichnis enthalten sind, dadurch gewährt, dass die betroffene Person Einsicht in das Schuldnerverzeichnis über die zentrale und länderübergreifende Abfrage im Internet nach § 882h Absatz 1 Satz 2 nehmen kann. Eine Information der betroffenen Person über konkrete Empfänger, gegenüber denen die in Satz 1 genannten personenbezogenen Daten offengelegt werden, erfolgt nur insoweit, als Daten zu diesen Empfängern nach den Vorschriften für Zwecke der Datenschutzkontrolle zu speichern sind.
@@ -6894,9 +8540,7 @@ Auf Grund des erlassenen Urteils wird die Auszahlung oder das anderweite Verteil
 
 (3) Das Widerspruchsrecht gemäß Artikel 21 der Verordnung (EU) 2016/679 gilt nicht in Bezug auf die personenbezogenen Daten, die im Schuldnerverzeichnis und in den an das zentrale Vollstreckungsgericht übermittelten Anordnungen der Eintragung in das Schuldnerverzeichnis enthalten sind.
 
-## Abschnitt 3: Zwangsvollstreckung zur
-Erwirkung der Herausgabe von Sachen und zur Erwirkung von Handlungen
-oder Unterlassungen
+## Abschnitt 3: Zwangsvollstreckung zur Erwirkung der Herausgabe von Sachen und zur Erwirkung von Handlungen oder Unterlassungen
 
 ### § 883 — Herausgabe bestimmter beweglicher Sachen
 
@@ -7042,7 +8686,13 @@ Auf einen Erwerb, der sich nach den §§ 894, 897 vollzieht, sind die Vorschrift
 
 Neben dem pfändungsfreien Betrag nach § 899 Absatz 1 Satz 1 werden folgende Erhöhungsbeträge nicht von der Pfändung des Guthabens auf einem Pfändungsschutzkonto erfasst:
 
-1. die pfändungsfreien Beträge nach § 850c Absatz 2 in Verbindung mit Absatz 4, wenn der Schuldner a)einer Person oder mehreren Personen auf Grund gesetzlicher Verpflichtung Unterhalt gewährt;b)Geldleistungen nach dem Zweiten oder Zwölften Buch Sozialgesetzbuch für Personen entgegennimmt, die mit ihm in einer Bedarfsgemeinschaft im Sinne des § 7 Absatz 3 des Zweiten Buches Sozialgesetzbuch oder in einer Gemeinschaft nach den §§ 19, 20, 27, 39 Satz 1 oder § 43 des Zwölften Buches Sozialgesetzbuch leben und denen er nicht auf Grund gesetzlicher Vorschriften zum Unterhalt verpflichtet ist;c)Geldleistungen nach dem Asylbewerberleistungsgesetz für Personen entgegennimmt, mit denen er in einem gemeinsamen Haushalt zusammenlebt und denen er nicht auf Grund gesetzlicher Vorschriften zum Unterhalt verpflichtet ist; einer Person oder mehreren Personen auf Grund gesetzlicher Verpflichtung Unterhalt gewährt; Geldleistungen nach dem Zweiten oder Zwölften Buch Sozialgesetzbuch für Personen entgegennimmt, die mit ihm in einer Bedarfsgemeinschaft im Sinne des § 7 Absatz 3 des Zweiten Buches Sozialgesetzbuch oder in einer Gemeinschaft nach den §§ 19, 20, 27, 39 Satz 1 oder § 43 des Zwölften Buches Sozialgesetzbuch leben und denen er nicht auf Grund gesetzlicher Vorschriften zum Unterhalt verpflichtet ist; Geldleistungen nach dem Asylbewerberleistungsgesetz für Personen entgegennimmt, mit denen er in einem gemeinsamen Haushalt zusammenlebt und denen er nicht auf Grund gesetzlicher Vorschriften zum Unterhalt verpflichtet ist;
+1. die pfändungsfreien Beträge nach § 850c Absatz 2 in Verbindung mit Absatz 4, wenn der Schuldner
+
+a) einer Person oder mehreren Personen auf Grund gesetzlicher Verpflichtung Unterhalt gewährt;
+
+b) Geldleistungen nach dem Zweiten oder Zwölften Buch Sozialgesetzbuch für Personen entgegennimmt, die mit ihm in einer Bedarfsgemeinschaft im Sinne des § 7 Absatz 3 des Zweiten Buches Sozialgesetzbuch oder in einer Gemeinschaft nach den §§ 19, 20, 27, 39 Satz 1 oder § 43 des Zwölften Buches Sozialgesetzbuch leben und denen er nicht auf Grund gesetzlicher Vorschriften zum Unterhalt verpflichtet ist;
+
+c) Geldleistungen nach dem Asylbewerberleistungsgesetz für Personen entgegennimmt, mit denen er in einem gemeinsamen Haushalt zusammenlebt und denen er nicht auf Grund gesetzlicher Vorschriften zum Unterhalt verpflichtet ist;
 
 2. Geldleistungen im Sinne des § 54 Absatz 2 oder Absatz 3 Nummer 3 des Ersten Buches Sozialgesetzbuch;
 
@@ -7053,6 +8703,8 @@ Neben dem pfändungsfreien Betrag nach § 899 Absatz 1 Satz 1 werden folgende Er
 5. das Kindergeld nach dem Einkommensteuergesetz und andere gesetzliche Geldleistungen für Kinder, es sei denn, dass wegen einer Unterhaltsforderung des Kindes, für das die Leistungen gewährt oder bei dem sie berücksichtigt werden, gepfändet wird;
 
 6. Geldleistungen, die dem Schuldner nach landesrechtlichen oder anderen als in den Nummern 1 bis 5 genannten bundesrechtlichen Rechtsvorschriften gewährt werden, in welchen die Unpfändbarkeit der Geldleistung festgelegt wird.
+
+Für die Erhöhungsbeträge nach Satz 1 gilt § 899 Absatz 2 entsprechend.
 
 ### § 903 — Nachweise über Erhöhungsbeträge
 
@@ -7073,6 +8725,12 @@ Neben dem pfändungsfreien Betrag nach § 899 Absatz 1 Satz 1 werden folgende Er
 2. in welcher Höhe die Leistung zu welcher der in § 902 Satz 1 Nummer 1 Buchstabe b und c sowie Nummer 2 bis 6 genannten Leistungsarten gehört,
 
 3. für welchen Zeitraum die Leistung gewährt wird.
+
+Darüber hinaus ist die in Absatz 1 Satz 2 Nummer 1 genannte Stelle verpflichtet, soweit sie Kenntnis hiervon hat, Folgendes zu bescheinigen:
+
+1. die Anzahl der Personen, denen der Schuldner auf Grund gesetzlicher Verpflichtung Unterhalt gewährt,
+
+2. das Geburtsdatum der minderjährigen unterhaltsberechtigten Personen.
 
 (4) Das Kreditinstitut hat die Angaben in der Bescheinigung nach Absatz 1 Satz 2 ab dem zweiten auf die Vorlage der Bescheinigung folgenden Geschäftstag zu beachten.
 
@@ -7095,6 +8753,8 @@ Macht der Schuldner glaubhaft, dass er eine Bescheinigung im Sinne des § 903 Ab
 1. zunächst bei einer in § 903 Absatz 1 Satz 2 Nummer 1 genannten Stelle, von der er eine Leistung bezieht, und nachfolgend
 
 2. bei einer weiteren Stelle, die zur Erteilung der Bescheinigung berechtigt ist,
+
+nachgesucht hat, nicht in zumutbarer Weise von diesen Stellen erlangen konnte, hat das Vollstreckungsgericht in dem Beschluss auf Antrag die Erhöhungsbeträge nach § 902 festzusetzen und die Angaben nach § 903 Absatz 3 Satz 2 zu bestimmen. Dabei hat das Vollstreckungsgericht den Schuldner auf die Möglichkeit der Stellung eines Antrags nach § 907 Absatz 1 Satz 1 hinzuweisen, wenn nach dem Vorbringen des Schuldners unter Beachtung der von ihm vorgelegten Unterlagen die Voraussetzungen dieser Vorschrift erfüllt sein könnten. Der Beschluss des Vollstreckungsgerichts nach Satz 1 gilt als Bescheinigung im Sinne des § 903 Absatz 1 Satz 2.
 
 ### § 906 — Festsetzung eines abweichenden pfändungsfreien Betrages durch das Vollstreckungsgericht
 
@@ -7119,6 +8779,8 @@ Macht der Schuldner glaubhaft, dass er eine Bescheinigung im Sinne des § 903 Ab
 1. nachweist, dass dem Konto in den letzten sechs Monaten vor Antragstellung ganz überwiegend nur unpfändbare Beträge gutgeschrieben worden sind, und
 
 2. glaubhaft macht, dass auch innerhalb der nächsten sechs Monate ganz überwiegend nur die Gutschrift unpfändbarer Beträge zu erwarten ist.
+
+Die Festsetzung ist abzulehnen, wenn ihr überwiegende Belange des Gläubigers entgegenstehen.
 
 (2) Auf Antrag jedes Gläubigers ist die Festsetzung der Unpfändbarkeit aufzuheben, wenn deren Voraussetzungen nicht mehr vorliegen oder die Festsetzung den überwiegenden Belangen des den Antrag stellenden Gläubigers entgegensteht. Der Schuldner hat die Gläubiger auf eine wesentliche Veränderung seiner Vermögensverhältnisse unverzüglich hinzuweisen.
 
@@ -7576,8 +9238,7 @@ Eine Schiedsvereinbarung schließt nicht aus, dass ein Gericht vor oder nach Beg
 
 ## Abschnitt 4: Zuständigkeit des Schiedsgerichts
 
-### § 1040 — Befugnis des Schiedsgerichts zur Entscheidung über die eigene
-Zuständigkeit
+### § 1040 — Befugnis des Schiedsgerichts zur Entscheidung über die eigene Zuständigkeit
 
 (1) Das Schiedsgericht kann über die eigene Zuständigkeit und im Zusammenhang hiermit über das Bestehen oder die Gültigkeit der Schiedsvereinbarung entscheiden. Hierbei ist eine Schiedsklausel als eine von den übrigen Vertragsbestimmungen unabhängige Vereinbarung zu behandeln.
 
@@ -7595,8 +9256,7 @@ Zuständigkeit
 
 (4) Erweist sich die Anordnung einer Maßnahme nach Absatz 1 als von Anfang an ungerechtfertigt, so ist die Partei, welche ihre Vollziehung erwirkt hat, verpflichtet, dem Gegner den Schaden zu ersetzen, der ihm aus der Vollziehung der Maßnahme oder dadurch entsteht, dass er Sicherheit leistet, um die Vollziehung abzuwenden. Der Anspruch kann im anhängigen schiedsrichterlichen Verfahren geltend gemacht werden.
 
-## Abschnitt 5: Durchführung des schiedsrichterlichen
-Verfahrens
+## Abschnitt 5: Durchführung des schiedsrichterlichen Verfahrens
 
 ### § 1042 — Allgemeine Verfahrensregeln
 
@@ -7658,13 +9318,11 @@ Haben die Parteien nichts anderes vereinbart, so beginnt das schiedsrichterliche
 
 (3) Auf den vom Schiedsgericht bestellten Sachverständigen sind die §§ 1036, 1037 Abs. 1 und 2 entsprechend anzuwenden.
 
-### § 1050 — Gerichtliche Unterstützung bei der Beweisaufnahme und sonstige
-richterliche Handlungen
+### § 1050 — Gerichtliche Unterstützung bei der Beweisaufnahme und sonstige richterliche Handlungen
 
 Das Schiedsgericht oder eine Partei mit Zustimmung des Schiedsgerichts kann bei Gericht Unterstützung bei der Beweisaufnahme oder die Vornahme sonstiger richterlicher Handlungen, zu denen das Schiedsgericht nicht befugt ist, beantragen. Das Gericht erledigt den Antrag, sofern es ihn nicht für unzulässig hält, nach seinen für die Beweisaufnahme oder die sonstige richterliche Handlung geltenden Verfahrensvorschriften. Die Schiedsrichter sind berechtigt, an einer gerichtlichen Beweisaufnahme teilzunehmen und Fragen zu stellen.
 
-## Abschnitt 6: Schiedsspruch und Beendigung des
-Verfahrens
+## Abschnitt 6: Schiedsspruch und Beendigung des Verfahrens
 
 ### § 1051 — Anwendbares Recht
 
@@ -7714,7 +9372,11 @@ Der Schiedsspruch hat unter den Parteien die Wirkungen eines rechtskräftigen ge
 
 (2) Das Schiedsgericht stellt durch Beschluss die Beendigung des schiedsrichterlichen Verfahrens fest, wenn
 
-1. der Klägera)es versäumt, seine Klage nach § 1046 Abs. 1 einzureichen und kein Fall des § 1048 Abs. 4 vorliegt, oder b)seine Klage zurücknimmt, es sei denn, dass der Beklagte dem widerspricht und das Schiedsgericht ein berechtigtes Interesse des Beklagten an der endgültigen Beilegung der Streitigkeit anerkennt; oder es versäumt, seine Klage nach § 1046 Abs. 1 einzureichen und kein Fall des § 1048 Abs. 4 vorliegt, oder seine Klage zurücknimmt, es sei denn, dass der Beklagte dem widerspricht und das Schiedsgericht ein berechtigtes Interesse des Beklagten an der endgültigen Beilegung der Streitigkeit anerkennt; oder
+1. der Kläger
+
+a) es versäumt, seine Klage nach § 1046 Abs. 1 einzureichen und kein Fall des § 1048 Abs. 4 vorliegt, oder
+
+b) seine Klage zurücknimmt, es sei denn, dass der Beklagte dem widerspricht und das Schiedsgericht ein berechtigtes Interesse des Beklagten an der endgültigen Beilegung der Streitigkeit anerkennt; oder
 
 2. die Parteien die Beendigung des Verfahrens vereinbaren; oder
 
@@ -7754,9 +9416,21 @@ Der Schiedsspruch hat unter den Parteien die Wirkungen eines rechtskräftigen ge
 
 (2) Ein Schiedsspruch kann nur aufgehoben werden,
 
-1. wenn der Antragsteller begründet geltend macht, dassa)eine der Parteien, die eine Schiedsvereinbarung nach den §§ 1029, 1031 geschlossen haben, nach dem Recht, das für sie persönlich maßgebend ist, hierzu nicht fähig war, oder dass die Schiedsvereinbarung nach dem Recht, dem die Parteien sie unterstellt haben oder, falls die Parteien hierüber nichts bestimmt haben, nach deutschem Recht ungültig ist oder b)er von der Bestellung eines Schiedsrichters oder von dem schiedsrichterlichen Verfahren nicht gehörig in Kenntnis gesetzt worden ist oder dass er aus einem anderen Grund seine Angriffs- oder Verteidigungsmittel nicht hat geltend machen können oder c)der Schiedsspruch eine Streitigkeit betrifft, die in der Schiedsabrede nicht erwähnt ist oder nicht unter die Bestimmungen der Schiedsklausel fällt, oder dass er Entscheidungen enthält, welche die Grenzen der Schiedsvereinbarung überschreiten; kann jedoch der Teil des Schiedsspruchs, der sich auf Streitpunkte bezieht, die dem schiedsrichterlichen Verfahren unterworfen waren, von dem Teil, der Streitpunkte betrifft, die ihm nicht unterworfen waren, getrennt werden, so kann nur der letztgenannte Teil des Schiedsspruchs aufgehoben werden; oder d)die Bildung des Schiedsgerichts oder das schiedsrichterliche Verfahren einer Bestimmung dieses Buches oder einer zulässigen Vereinbarung der Parteien nicht entsprochen hat und anzunehmen ist, dass sich dies auf den Schiedsspruch ausgewirkt hat; oder eine der Parteien, die eine Schiedsvereinbarung nach den §§ 1029, 1031 geschlossen haben, nach dem Recht, das für sie persönlich maßgebend ist, hierzu nicht fähig war, oder dass die Schiedsvereinbarung nach dem Recht, dem die Parteien sie unterstellt haben oder, falls die Parteien hierüber nichts bestimmt haben, nach deutschem Recht ungültig ist oder er von der Bestellung eines Schiedsrichters oder von dem schiedsrichterlichen Verfahren nicht gehörig in Kenntnis gesetzt worden ist oder dass er aus einem anderen Grund seine Angriffs- oder Verteidigungsmittel nicht hat geltend machen können oder der Schiedsspruch eine Streitigkeit betrifft, die in der Schiedsabrede nicht erwähnt ist oder nicht unter die Bestimmungen der Schiedsklausel fällt, oder dass er Entscheidungen enthält, welche die Grenzen der Schiedsvereinbarung überschreiten; kann jedoch der Teil des Schiedsspruchs, der sich auf Streitpunkte bezieht, die dem schiedsrichterlichen Verfahren unterworfen waren, von dem Teil, der Streitpunkte betrifft, die ihm nicht unterworfen waren, getrennt werden, so kann nur der letztgenannte Teil des Schiedsspruchs aufgehoben werden; oder die Bildung des Schiedsgerichts oder das schiedsrichterliche Verfahren einer Bestimmung dieses Buches oder einer zulässigen Vereinbarung der Parteien nicht entsprochen hat und anzunehmen ist, dass sich dies auf den Schiedsspruch ausgewirkt hat; oder
+1. wenn der Antragsteller begründet geltend macht, dass
 
-2. wenn das Gericht feststellt, dassa)der Gegenstand des Streites nach deutschem Recht nicht schiedsfähig ist oder b)die Anerkennung oder Vollstreckung des Schiedsspruchs zu einem Ergebnis führt, das der öffentlichen Ordnung (ordre public) widerspricht. der Gegenstand des Streites nach deutschem Recht nicht schiedsfähig ist oder die Anerkennung oder Vollstreckung des Schiedsspruchs zu einem Ergebnis führt, das der öffentlichen Ordnung (ordre public) widerspricht.
+a) eine der Parteien, die eine Schiedsvereinbarung nach den §§ 1029, 1031 geschlossen haben, nach dem Recht, das für sie persönlich maßgebend ist, hierzu nicht fähig war, oder dass die Schiedsvereinbarung nach dem Recht, dem die Parteien sie unterstellt haben oder, falls die Parteien hierüber nichts bestimmt haben, nach deutschem Recht ungültig ist oder
+
+b) er von der Bestellung eines Schiedsrichters oder von dem schiedsrichterlichen Verfahren nicht gehörig in Kenntnis gesetzt worden ist oder dass er aus einem anderen Grund seine Angriffs- oder Verteidigungsmittel nicht hat geltend machen können oder
+
+c) der Schiedsspruch eine Streitigkeit betrifft, die in der Schiedsabrede nicht erwähnt ist oder nicht unter die Bestimmungen der Schiedsklausel fällt, oder dass er Entscheidungen enthält, welche die Grenzen der Schiedsvereinbarung überschreiten; kann jedoch der Teil des Schiedsspruchs, der sich auf Streitpunkte bezieht, die dem schiedsrichterlichen Verfahren unterworfen waren, von dem Teil, der Streitpunkte betrifft, die ihm nicht unterworfen waren, getrennt werden, so kann nur der letztgenannte Teil des Schiedsspruchs aufgehoben werden; oder
+
+d) die Bildung des Schiedsgerichts oder das schiedsrichterliche Verfahren einer Bestimmung dieses Buches oder einer zulässigen Vereinbarung der Parteien nicht entsprochen hat und anzunehmen ist, dass sich dies auf den Schiedsspruch ausgewirkt hat; oder
+
+2. wenn das Gericht feststellt, dass
+
+a) der Gegenstand des Streites nach deutschem Recht nicht schiedsfähig ist oder
+
+b) die Anerkennung oder Vollstreckung des Schiedsspruchs zu einem Ergebnis führt, das der öffentlichen Ordnung (ordre public) widerspricht.
 
 (3) Sofern die Parteien nichts anderes vereinbaren, muss der Aufhebungsantrag innerhalb einer Frist von drei Monaten bei Gericht eingereicht werden. Die Frist beginnt mit dem Tag, an dem der Antragsteller den Schiedsspruch empfangen hat. Ist ein Antrag nach § 1058 gestellt worden, verlängert sich die Frist um höchstens einen Monat nach Empfang der Entscheidung über diesen Antrag. Der Antrag auf Aufhebung des Schiedsspruchs kann nicht mehr gestellt werden, wenn der Schiedsspruch von einem deutschen Gericht für vollstreckbar erklärt worden ist.
 
@@ -7764,8 +9438,7 @@ Der Schiedsspruch hat unter den Parteien die Wirkungen eines rechtskräftigen ge
 
 (5) Die Aufhebung des Schiedsspruchs hat im Zweifel zur Folge, dass wegen des Streitgegenstandes die Schiedsvereinbarung wiederauflebt.
 
-## Abschnitt 8: Voraussetzungen der Anerkennung und
-Vollstreckung von Schiedssprüchen
+## Abschnitt 8: Voraussetzungen der Anerkennung und Vollstreckung von Schiedssprüchen
 
 ### § 1060 — Inländische Schiedssprüche
 
@@ -7899,6 +9572,8 @@ Soll die Beweisaufnahme nach der Verordnung (EU) 2020/1783 erfolgen, so kann das
 
 2. als zuständige Stelle über Ersuchen um unmittelbare Beweisaufnahme nach Artikel 19 Absatz 1 der Verordnung (EU) 2020/1783 entscheidet.
 
+Die Aufgaben nach den Nummern 1 und 2 können in jedem Land nur jeweils einer Stelle zugewiesen werden.
+
 (4) Zentralstelle des Bundes nach Artikel 4 der Verordnung (EU) 2020/1783 ist das Bundesamt für Justiz. Es unterstützt bei Bedarf die zuständigen Behörden der Länder.
 
 (5) Die Landesregierungen können die Befugnis zum Erlass einer Rechtsverordnung nach den Absätzen 2 und 3 Satz 1 einer obersten Landesbehörde übertragen.
@@ -7907,8 +9582,7 @@ Soll die Beweisaufnahme nach der Verordnung (EU) 2020/1783 erfolgen, so kann das
 
 Aus dem Ausland eingehende Ersuchen auf Beweisaufnahme sowie Mitteilungen nach der Verordnung (EU) 2020/1783 müssen in deutscher Sprache abgefasst oder von einer Übersetzung in die deutsche Sprache begleitet sein.
 
-## Abschnitt 3: Prozesskostenhilfe nach der Richtlinie
-2003/8/EG
+## Abschnitt 3: Prozesskostenhilfe nach der Richtlinie 2003/8/EG
 
 ### § 1076 — Anwendbare Vorschriften
 
@@ -7928,6 +9602,8 @@ a) in eine der Amtssprachen des Mitgliedstaats der zuständigen Empfangsstelle, 
 
 b) in eine andere von diesem Mitgliedstaat zugelassene Sprache.
 
+Die Übermittlungsstelle prüft die Vollständigkeit des Antrags und wirkt darauf hin, dass Anlagen, die nach ihrer Kenntnis zur Entscheidung über den Antrag erforderlich sind, beigefügt werden.
+
 (5) Die Übermittlungsstelle übersendet den Antrag und die beizufügenden Anlagen ohne Legalisation oder gleichwertige Förmlichkeiten an die zuständige Empfangsstelle des Mitgliedstaats des Gerichtsstands oder des Vollstreckungsmitgliedstaats. Die Übermittlung erfolgt innerhalb von 14 Tagen nach Vorliegen der gemäß Absatz 4 zu fertigenden Übersetzungen.
 
 (6) Hat die zuständige Stelle des anderen Mitgliedstaats das Ersuchen um Prozesskostenhilfe auf Grund der persönlichen und wirtschaftlichen Verhältnisse des Antragstellers abgelehnt oder eine Ablehnung angekündigt, so stellt die Übermittlungsstelle auf Antrag eine Bescheinigung der Bedürftigkeit aus, wenn der Antragsteller in einem entsprechenden deutschen Verfahren nach § 115 Abs. 1 und 2 als bedürftig anzusehen wäre. Absatz 4 Satz 1 gilt für die Übersetzung der Bescheinigung entsprechend. Die Übermittlungsstelle übersendet der Empfangsstelle des anderen Mitgliedstaats die Bescheinigung der Bedürftigkeit zwecks Ergänzung des ursprünglichen Ersuchens um grenzüberschreitende Prozesskostenhilfe.
@@ -7942,8 +9618,7 @@ b) in eine andere von diesem Mitgliedstaat zugelassene Sprache.
 
 (4) Wurde grenzüberschreitende Prozesskostenhilfe bewilligt, so gilt für jeden weiteren Rechtszug, der von dem Antragsteller oder dem Gegner eingeleitet wird, ein neuerliches Ersuchen um grenzüberschreitende Prozesskostenhilfe als gestellt. Das Gericht hat dahin zu wirken, dass der Antragsteller die Voraussetzungen für die Bewilligung der grenzüberschreitenden Prozesskostenhilfe für den jeweiligen Rechtszug darlegt.
 
-## Titel 1: Bestätigung inländischer Titel als
-Europäische Vollstreckungstitel
+## Titel 1: Bestätigung inländischer Titel als Europäische Vollstreckungstitel
 
 ### § 1079 — Zuständigkeit
 
@@ -7952,6 +9627,8 @@ Für die Ausstellung der Bestätigungen nach
 1. Artikel 9 Abs. 1, Artikel 24 Abs. 1, Artikel 25 Abs. 1 und
 
 2. Artikel 6 Abs. 2 und 3
+
+der Verordnung (EG) Nr. 805/2004 sind die Gerichte, Behörden oder Notare zuständig, denen die Erteilung einer vollstreckbaren Ausfertigung des Titels obliegt.
 
 ### § 1080 — Entscheidung
 
@@ -8046,6 +9723,8 @@ Für die Bearbeitung von Anträgen auf Erlass und Überprüfung sowie die Vollst
 1. nicht zugestellt wurde oder
 
 2. in einer nicht den Anforderungen der Artikel 13 bis 15 der Verordnung (EG) Nr. 1896/2006 genügenden Weise zugestellt wurde.
+
+Der Antrag muss innerhalb eines Monats ab dem Zeitpunkt gestellt werden, zu dem der Antragsgegner Kenntnis vom Erlass des Europäischen Zahlungsbefehls oder des Zustellungsmangels gehabt hat oder hätte haben können. Gibt das Gericht dem Antrag aus einem der in Satz 1 genannten Gründe statt, wird der Europäische Zahlungsbefehl für nichtig erklärt.
 
 (2) Hat das Gericht zum Zeitpunkt der Antragstellung nach Absatz 1 Satz 1 den Europäischen Zahlungsbefehl bereits nach Artikel 18 der Verordnung (EG) Nr. 1896/2006 für vollstreckbar erklärt und gibt es dem Antrag nunmehr statt, so erklärt es die Zwangsvollstreckung aus dem Zahlungsbefehl für unzulässig. Absatz 1 Satz 3 gilt entsprechend.
 
@@ -8249,6 +9928,8 @@ Mehrsprachige Formulare gemäß Artikel 7 der Verordnung (EU) 2016/1191 werden d
 
 3. den Zeitpunkt, in dem bei einem nach Nummer 1 an der Erprobung teilnehmenden Amtsgericht eine Kommunikationsplattform nach § 1131 eingeführt wird.
 
+Die Landesregierungen können die Teilnahme eines Amtsgerichts nach Satz 1 Nummer 1 auf Streitigkeiten über Ansprüche nach der Verordnung (EG) Nr. 261/2004 beschränken. Die Landesregierungen können die in Satz 1 genannte Ermächtigung durch Rechtsverordnung auf die Landesjustizverwaltungen übertragen.
+
 (2) Die Landesregierungen werden ferner ermächtigt, durch Rechtsverordnung die Zuständigkeit eines Amtsgerichts für die Bezirke mehrerer Amtsgerichte für die Teilnahme an der Erprobung, auch für einzelne Sachgebiete, zu bestimmen, sofern dies für die sachdienliche Förderung oder die schnellere Erledigung von Verfahren zweckmäßig ist. Die Landesregierungen können die in Satz 1 genannte Ermächtigung durch Rechtsverordnung auf die Landesjustizverwaltungen übertragen.
 
 (3) Mehrere Länder können vereinbaren, ein gemeinsames Amtsgericht zur Teilnahme an der Erprobung, auch für einzelne Sachgebiete, zu bestimmen, das über die Landesgrenzen hinaus zuständig ist.
@@ -8259,9 +9940,15 @@ Mehrsprachige Formulare gemäß Artikel 7 der Verordnung (EU) 2016/1191 werden d
 
 (1) Das Online-Verfahren ist eröffnet, sofern die Klage
 
-1. mittels eines digitalen Eingabesystems erstellt und wie folgt bei Gericht eingereicht wird: a)auf einem sicheren Übermittlungsweg nach § 130a Absatz 4 Satz 1 Nummer 1 durch Rechtsanwälte oder nach § 130a Absatz 4 Satz 1 Nummer 3 und 4 durch Nutzer eines Postfachs oderb)über die Kommunikationsplattform nach § 1131 durch Eingabe nach § 1132 Absatz 1 oder auf einem sicheren Übermittlungsweg nach § 130a Absatz 4 Satz 1 Nummer 1 durch Rechtsanwälte oder nach § 130a Absatz 4 Satz 1 Nummer 3 und 4 durch Nutzer eines Postfachs oder über die Kommunikationsplattform nach § 1131 durch Eingabe nach § 1132 Absatz 1 oder
+1. mittels eines digitalen Eingabesystems erstellt und wie folgt bei Gericht eingereicht wird:
+
+a) auf einem sicheren Übermittlungsweg nach § 130a Absatz 4 Satz 1 Nummer 1 durch Rechtsanwälte oder nach § 130a Absatz 4 Satz 1 Nummer 3 und 4 durch Nutzer eines Postfachs oder
+
+b) über die Kommunikationsplattform nach § 1131 durch Eingabe nach § 1132 Absatz 1 oder
 
 2. über die Kommunikationsplattform nach § 1131 durch Übermittlung nach § 1132 Absatz 2 bei Gericht eingereicht wird.
+
+Reicht eine andere berechtigte Person für den Rechtsanwalt die Klage ein, muss diese mit einer qualifizierten elektronischen Signatur des verantwortenden Rechtsanwaltes versehen sein.
 
 (2) Für Anträge und Erklärungen der Parteien, die im Anschluss an die Klageeinreichung nach Absatz 1 erstellt werden, können weitere digitale Eingabesysteme genutzt werden. Für die Einreichung bei Gericht gilt Absatz 1 Satz 1 Nummer 1 und Satz 2 entsprechend.
 
@@ -8270,6 +9957,8 @@ Mehrsprachige Formulare gemäß Artikel 7 der Verordnung (EU) 2016/1191 werden d
 1. bei Ansprüchen nach der Verordnung (EG) Nr. 261/2004 oder
 
 2. bei Ansprüchen, die den durch Rechtsverordnung nach Absatz 4 bestimmten Anwendungsgebieten für eine Vielzahl gleichgelagerter und standardisierbarer Verfahren unterfallen.
+
+Satz 1 gilt nicht für Parteien, die natürliche Personen sind und nicht anwaltlich vertreten sind; diesen steht auch die Einreichung von Anträgen und Erklärungen bei Gericht nach den allgemeinen Vorschriften offen.
 
 (4) Das Bundesministerium der Justiz und für Verbraucherschutz wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Anwendungsgebiete für eine Vielzahl gleichgelagerter und standardisierbarer Verfahren im Sinne des Absatzes 3 Satz 1 Nummer 2 zu bestimmen.
 
@@ -8282,6 +9971,8 @@ Mehrsprachige Formulare gemäß Artikel 7 der Verordnung (EU) 2016/1191 werden d
 3. der Antragsteller seinen Anspruch nach § 697 Absatz 1 Satz 1 ungeachtet der dort genannten Frist unter Nutzung eines digitalen Eingabesystems nach Absatz 1 begründet und
 
 4. das Gericht bis zum Eingang der Begründung nach Nummer 3 keine verfahrensleitenden Maßnahmen getroffen hat.
+
+Entsprechendes gilt nach einem Einspruch gegen einen Vollstreckungsbescheid gemäß § 700 Absatz 3. Kommt eine Fortführung im Online-Verfahren nach Satz 1 Nummer 1 und 2 in Betracht, ist der Antragsteller mit der Aufforderung zur Anspruchsbegründung nach § 697 Absatz 1 Satz 1 auf diese Möglichkeit hinzuweisen.
 
 ### § 1125 — Digitale Eingabesysteme im Online-Verfahren; Verordnungsermächtigung
 
@@ -8314,6 +10005,8 @@ Mehrsprachige Formulare gemäß Artikel 7 der Verordnung (EU) 2016/1191 werden d
 3. wenn es diese zum Zweck der gütlichen Beilegung des Rechtsstreits für erforderlich erachtet oder
 
 4. wenn mindestens eine der Parteien die mündliche Verhandlung beantragt; Artikel 5 Absatz 1a Satz 2 bis 4 der Verordnung (EG) Nr. 861/2007 gilt entsprechend.
+
+Für die Bestimmung eines Termins zur Durchführung einer Güteverhandlung gilt Satz 2 Nummer 3 entsprechend.
 
 (2) Bei einer Entscheidung ohne mündliche Verhandlung bestimmt das Gericht alsbald den Zeitpunkt, bis zu dem Anträge und Erklärungen der Parteien eingereicht werden können, und den Termin der Entscheidung.
 
@@ -8367,6 +10060,8 @@ Mehrsprachige Formulare gemäß Artikel 7 der Verordnung (EU) 2016/1191 werden d
 
 2. für die Identifizierung anderer Verfahrensbeteiligter: ein Verfahren über ein Nutzerkonto nach § 2 Absatz 5 in Verbindung mit § 3 Absatz 4 des Onlinezugangsgesetzes.
 
+Reicht im Fall von Satz 1 Nummer 1 eine andere berechtigte Person für den Rechtsanwalt Anträge und Erklärungen ein, müssen diese mit einer qualifizierten elektronischen Signatur des verantwortenden Rechtsanwaltes versehen sein. Wurde der Nachweis der Identität nach Satz 1 erbracht, so kann die spätere Authentisierung des Inhabers des Identitätsnachweises auch durch andere geeignete Authentisierungsmittel erfolgen.
+
 (2) Eine in diesem Gesetz angeordnete Schriftform kann auch durch Übermittlung elektronischer Dokumente über die Kommunikationsplattform ersetzt werden, sofern
 
 1. ein Identifizierungsverfahren nach Absatz 1 genutzt wird,
@@ -8374,6 +10069,8 @@ Mehrsprachige Formulare gemäß Artikel 7 der Verordnung (EU) 2016/1191 werden d
 2. bei der Datenübermittlung ein sicheres Verfahren verwendet wird, das die Authentizität und Integrität der Daten gewährleistet, und
 
 3. für die elektronischen Dokumente auf der Kommunikationsplattform eine automatisierte Bearbeitung durch das Gericht eröffnet ist.
+
+§ 130e gilt entsprechend.
 
 (3) Schriftlich einzureichenden Anträgen und Erklärungen ist ein strukturierter Datensatz beizufügen, der mindestens die Angaben nach § 2 Absatz 3 der Elektronischer-Rechtsverkehr-Verordnung enthält. Schriftlich einzureichende Anträge und Erklärungen sind als strukturierte Datensätze zu übermitteln, soweit die für die Übermittlung und Bearbeitung von Daten geltenden Standards und Dateiformate in der Rechtsverordnung nach § 1131 Absatz 5 als verbindlich festgelegt sind.
 
@@ -8388,6 +10085,8 @@ Mehrsprachige Formulare gemäß Artikel 7 der Verordnung (EU) 2016/1191 werden d
 1. bei einer Zustellung durch das Gericht abweichend von § 173 Absatz 1 und 3,
 
 2. bei einer Zustellung von Anwalt zu Anwalt abweichend von § 195 Absatz 1 Satz 5 und Absatz 2.
+
+Die Zeitpunkte der Bereitstellung und des Abrufs sind automatisiert zu bestätigen. § 173 Absatz 4 Satz 4 und 5 ist entsprechend anzuwenden.
 
 ### § 1133 — Nutzungspflichten
 
@@ -8441,10 +10140,38 @@ Mehrsprachige Formulare gemäß Artikel 7 der Verordnung (EU) 2016/1191 werden d
 
 4. inwieweit Fortentwicklungen, insbesondere hinsichtlich des Anwendungsbereichs, sowie Verstetigungen der Gesetzgebung zu den digitalen Eingabesystemen geboten sind.
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel III Sachgebiet A Abschnitte III und IV
+### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel III Sachgebiet A Abschnitte III und IV (BGBl. II 1990, 889, 927, 940) Abschnitt III - Maßgaben für das beigetretene Gebiet (Art. 3 EinigVtr) - Abschnitt IV - Sonderregelung für das Land Berlin -
 
-5. Zivilprozeßordnung in der im Bundesgesetzblatt Teil III, Gliederungsnummer 310-4, veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 4 des Gesetzes vom 17. Mai 1990 (BGBl. I S. 926), mit folgenden Maßgaben:a)bis i) (nicht mehr anzuwenden)j)Entscheidungen der gesellschaftlichen Gerichte können nicht für vollstreckbar erklärt werden.k)bis l) (nicht mehr anzuwenden) bis i) (nicht mehr anzuwenden) Entscheidungen der gesellschaftlichen Gerichte können nicht für vollstreckbar erklärt werden. bis l) (nicht mehr anzuwenden)
+Abschnitt III Bundesrecht tritt ... vorbehaltlich der Sonderregelung für das Land Berlin in Abschnitt IV in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft: ...
 
-Abschnitt IV
+5. Zivilprozeßordnung in der im Bundesgesetzblatt Teil III, Gliederungsnummer 310-4, veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 4 des Gesetzes vom 17. Mai 1990 (BGBl. I S. 926),
 
-3. Für folgende in Abschnitt III genannte Rechtsvorschriften gelten im Land Berlin folgende Besonderheiten: ...c)Zivilprozeßordnung in der im Bundesgesetzblatt Teil III, Gliederungsnummer 310-4 veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 4 des Gesetzes vom 17. Mai 1990 (BGBl. I S. 926),mit folgenden Maßgaben:(nicht mehr anzuwenden) Zivilprozeßordnung in der im Bundesgesetzblatt Teil III, Gliederungsnummer 310-4 veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 4 des Gesetzes vom 17. Mai 1990 (BGBl. I S. 926), mit folgenden Maßgaben: (nicht mehr anzuwenden)
+mit folgenden Maßgaben:
+
+a) bis i) (nicht mehr anzuwenden)
+
+j) Entscheidungen der gesellschaftlichen Gerichte können nicht für vollstreckbar erklärt werden.
+
+k) bis l) (nicht mehr anzuwenden)
+
+...
+
+28. Im übrigen gelten, falls in den Nummern 1 bis 27 nichts anderes bestimmt ist, die folgenden
+
+allgemeinen Maßgaben:
+
+(nicht mehr anzuwenden)
+
+Abschnitt IV ...
+
+3. Für folgende in Abschnitt III genannte Rechtsvorschriften gelten im Land Berlin folgende Besonderheiten:
+
+...
+
+c) Zivilprozeßordnung in der im Bundesgesetzblatt Teil III, Gliederungsnummer 310-4 veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 4 des Gesetzes vom 17. Mai 1990 (BGBl. I S. 926),
+
+mit folgenden Maßgaben:
+
+(nicht mehr anzuwenden)
+
+...

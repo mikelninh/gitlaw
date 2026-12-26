@@ -11,6 +11,43 @@ Auf Grund des § 81 Abs. 1 Nr. 1, 3 und 4 sowie der Absätze 2 und 3 des Gesetze
 
 ### (XXXX)
 
+| Teil I |  |
+| --- | --- |
+|  | Allgemeine Vorschriften |
+| § 1 | Begriffe |
+| Teil II |  |
+|  | Bauvorschriften |
+| § 2 | Zu- und Abfahrten |
+| § 3 | Rampen |
+| § 4 | Einstellplätze und Verkehrsflächen |
+| § 5 | Lichte Höhe |
+| § 6 | Tragende Wände, Decken, Dächer |
+| § 7 | Außenwände |
+| § 8 | Trennwände |
+| § 9 | Brandwände |
+| § 10 | Pfeiler und Stützen |
+| § 11 | Rauchabschnitte |
+| § 12 | Verbindungen zu Garagen und zwischen Garagengeschossen |
+| § 13 | Rettungswege |
+| § 14 | Beleuchtung |
+| § 15 | Lüftung |
+| § 16 | Feuerlöschanlagen |
+| § 17 | Brandmeldeanlagen |
+| Teil III |  |
+|  | Betriebsvorschriften |
+| § 18 | Betriebsvorschriften für Garagen |
+| § 19 | Abstellen von Kraftfahrzeugen in anderen Räumen als Garagen |
+| Teil IV |  |
+|  | Zusätzliche Bauvorlagen, Prüfungen |
+| § 20 | Zusätzliche Bauvorlagen |
+| § 21 | Prüfungen |
+| Teil V |  |
+|  | Schlußvorschriften |
+| § 22 | Ausnahmen und weitergehende Anforderungen |
+| § 23 | Ordnungswidrigkeiten |
+| § 24 | Übergangsvorschriften |
+| § 25 | Inkrafttreten |
+
 ## Teil I: Allgemeine Vorschriften
 
 ### § 1 — Begriffe
@@ -71,9 +108,21 @@ Auf Grund des § 81 Abs. 1 Nr. 1, 3 und 4 sowie der Absätze 2 und 3 des Gesetze
 
 2. 2,40 m, wenn eine Längsseite
 
-3. 2,50 m, wenn jede Längsseite des Einstellplatzes im Abstand bis zu 0,10 m durch Wände, Stützen, andere Bauteile oder Einrichtungen begrenzt ist;
+3. 2,50 m, wenn jede Längsseite
+
+des Einstellplatzes im Abstand bis zu 0,10 m durch Wände, Stützen, andere Bauteile oder Einrichtungen begrenzt ist;
 
 4. 3,50 m, wenn der Einstellplatz für Behinderte bestimmt ist.
+
+Einstellplätze auf kraftbetriebenen Hebebühnen brauchen nur 2,30 m breit zu sein.
+
+(2) Fahrgassen müssen, soweit sie unmittelbar der Zu- oder Abfahrt von Einstellplätzen dienen, hinsichtlich ihrer Breite mindestens die Anforderungen der folgenden Tabelle erfüllen; Zwischenwerte sind gradlinig einzuschalten:
+
+| Anordnung der Einstellplätze zur Fahrgasse | Erforderliche Fahrgassenbreite einer Einstellplatzbreite von | (in m) bei |  |
+| --- | --- | --- | --- |
+| 2,30 m | 2,40 m | 2,50 m |  |
+| 90 Grad | 6,50 | 6,00 | 5,50 |
+| bis 45 Grad | 3,50 | 3,25 | 3,00 |
 
 (3) Fahrgassen müssen, soweit sie nicht unmittelbar der Zu- oder Abfahrt von Einstellplätzen dienen, mindestens 2,75 m breit sein.
 
@@ -111,6 +160,8 @@ Mittel- und Großgaragen müssen in zum Begehen bestimmten Bereichen, auch unter
 
 3. die Kleingaragen in Gebäuden liegen, an deren tragende oder aussteifende Wände und Decken keine Anforderungen hinsichtlich des Brandschutzes gestellt werden.
 
+In den Fällen des Satzes 1 Nr. 1 bleiben Abstellräume mit nicht mehr als 20 qm Grundfläche unberücksichtigt.
+
 (5) Für befahrbare Dächer von Garagen gelten die Anforderungen an Decken.
 
 (6) Untere Verkleidungen und Dämmschichten von Decken und Dächern über Garagen müssen
@@ -129,6 +180,8 @@ Mittel- und Großgaragen müssen in zum Begehen bestimmten Bereichen, auch unter
 
 2. Kleingaragen einschließlich Abstellräumen mit nicht mehr als 20 qm Grundfläche,
 
+soweit sich aus § 27 BauO nichts anderes ergibt.
+
 (3) Auf Außenwände von offenen Kleingaragen findet § 6 Abs. 7 BauO keine Anwendung.
 
 ### § 8 — Trennwände
@@ -140,6 +193,8 @@ Mittel- und Großgaragen müssen in zum Begehen bestimmten Bereichen, auch unter
 1. bei Mittel- und Großgaragen feuerbeständig sein,
 
 2. bei Kleingaragen mindestens feuerhemmend sein,
+
+soweit sich aus § 28 BauO keine weitergehenden Anforderungen ergeben.
 
 (3) Absatz 2 gilt nicht für Trennwände
 
@@ -169,18 +224,21 @@ Für Pfeiler und Stützen gelten die §§ 6 bis 9 sinngemäß.
 
 2. in sonstigen geschlossenen Garagen höchstens 2.500 qm
 
+betragen; sie darf höchstens doppelt so groß sein, wenn die Garagen selbsttätige Feuerlöschanlagen haben. Ein Rauchabschnitt darf sich auch über mehrere Geschosse erstrecken.
+
 (2) Öffnungen in den Wänden zwischen den Rauchabschnitten müssen mit selbstschließenden und mindestens feuerhemmenden Abschlüssen versehen sein. Die Abschlüsse müssen Haltevorrichtungen haben, die bei Raucheinwirkung ein selbsttätiges Schließen bewirken; sie müssen auch von Hand geschlossen werden können.
 
 (3) § 29 Abs. 1 Nr. 2 BauO gilt nicht für Garagen.
 
-### § 12 — Verbindungen zu Garagen und zwischen
-Garagengeschossen
+### § 12 — Verbindungen zu Garagen und zwischen Garagengeschossen
 
 (1) Flure, Treppenräume und Aufzüge, die nicht nur den Benutzern der Garage dienen, dürfen
 
 1. mit geschlossenen Mittel- und Großgaragen nur durch Räume mit feuerbeständigen Wänden und Decken sowie selbstschließenden und mindestens feuerhemmenden, in Fluchtrichtung aufschlagenden Türen (Sicherheitsschleusen),
 
 2. mit anderen Garagen unmittelbar nur durch Öffnungen mit selbstschließenden und mindestens feuerhemmenden Türen
+
+verbunden sein.
 
 (2) Garagen dürfen mit sonstigen nicht zur Garage gehörenden Räumen sowie mit anderen Gebäuden unmittelbar nur durch Öffnungen mit selbstschließenden und mindestens feuerhemmenden Türen verbunden sein.
 
@@ -201,6 +259,8 @@ Garagengeschossen
 1. bei offenen Mittel- und Großgaragen in einer Entfernung von höchstens 50 m,
 
 2. bei geschlossenen Mittel- und Großgaragen in einer Entfernung von höchstens 30 m
+
+erreichbar sein. Die Entfernung ist in der Luftlinie, jedoch nicht durch Bauteile zu messen.
 
 (3) In Mittel- und Großgaragen müssen dauerhafte und leicht erkennbare Hinweise auf die Ausgänge vorhanden sein. In Großgaragen müssen die zu den notwendigen Treppen oder zu den Ausgängen ins Freie führenden Wege auf dem Fußboden durch dauerhafte und leicht erkennbare Markierungen sowie an den Wänden durch beleuchtete Hinweise gekennzeichnet sein.
 
@@ -225,6 +285,16 @@ Garagengeschossen
 3. unverschließbar sein und
 
 4. so über die Garage verteilt sein, daß eine ständige Querlüftung gesichert ist.
+
+Die Lüftungsschächte müssen
+
+1. untereinander in einem Abstand von höchstens 20 m angeordnet sein und
+
+2. bei einer Höhe bis zu 2 m einen freien Gesamtquerschnitt von mindestens 1.500 qcm je Garageneinstellplatz und bei einer Höhe von mehr als 2 m einen freien Gesamtquerschnitt von mindestens 3.000 qcm je Garageneinstellplatz haben.
+
+(3) Für geschlossene Mittel- und Großgaragen genügt abweichend von den Absätzen 1 und 2 eine natürliche Lüftung, wenn im Einzelfall nach dem Gutachten eines nach Bauordnungsrecht anerkannten Sachverständigen zu erwarten ist, daß der Mittelwert des Volumengehalts an Kohlenmonoxyd in der Luft, gemessen über jeweils eine halbe Stunde und in einer Höhe von 1,50 m über dem Fußboden (CO-Halbstundenmittelwert), auch während der regelmäßigen Verkehrsspitzen im Mittel nicht mehr als 100 ppm (= 100 ccm/cbm) betragen wird und wenn dies auf der Grundlage von Messungen, die nach Inbetriebnahme der Garage über einen Zeitraum von mindestens einem Monat durchzuführen sind, von einem nach Bauordnungsrecht anerkannten Sachverständigen bestätigt wird.
+
+(4) Die maschinellen Abluftanlagen sind so zu bemessen und zu betreiben, daß der CO-Halbstundenmittelwert unter Berücksichtigung der regelmäßig zu erwartenden Verkehrsspitzen nicht mehr als 100 ppm beträgt. Diese Anforderungen gelten als erfüllt, wenn die Abluftanlage in Garagen mit geringem Zu- und Abgangsverkehr mindestens 6 cbm, bei anderen Garagen mindestens 12 cbm Abluft in der Stunde je qm Garagennutzfläche abführen kann; für Garagen mit regelmäßig besonders hohen Verkehrsspitzen kann im Einzelfall ein Nachweis der nach Satz 1 erforderlichen Leistungen der Abluftanlage verlangt werden.
 
 (5) Maschinelle Abluftanlagen müssen in jedem Lüftungssystem mindestens zwei gleich große Ventilatoren haben, die bei gleichzeitigem Betrieb zusammen den erforderlichen Gesamtvolumenstrom erbringen. Jeder Ventilator einer maschinellen Zu- oder Abluftanlage muß aus einem eigenen Stromkreis gespeist werden, an dem andere elektrische Anlagen nicht angeschlossen werden können. Soll das Lüftungssystem zeitweise nur mit einem Ventilator betrieben werden, müssen die Ventilatoren so geschaltet sein, daß sich bei Ausfall eines Ventilators der andere selbständig einschaltet.
 
@@ -252,8 +322,7 @@ Geschlossene Mittel- und Großgaragen müssen Brandmeldeanlagen haben, wenn sie 
 
 (4) In Mittel- und Großgaragen dürfen brennbare Stoffe außerhalb von Kraftfahrzeugen nicht aufbewahrt werden. In Kleingaragen dürfen bis zu 200 l Dieselkraftstoff und bis zu 20 l Benzin in dicht verschlossenen, bruchsicheren Behältern aufbewahrt werden.
 
-### § 19 — Abstellen von Kraftfahrzeugen in
-anderen Räumen als Garagen
+### § 19 — Abstellen von Kraftfahrzeugen in anderen Räumen als Garagen
 
 (1) Kraftfahrzeuge dürfen in Treppenräumen, Fluren und Kellergängen nicht abgestellt werden.
 
@@ -284,6 +353,8 @@ Die Bauvorlagen müssen zusätzliche Angaben enthalten über:
 5. die Sicherheitsbeleuchtung.
 
 ### § 21 — Prüfungen
+
+(1) Folgende Anlagen müssen vor der ersten Inbetriebnahme der Garage, nach einer wesentlichen Änderung sowie mindestens alle 3 Jahre durch einen anerkannten Sachverständigen auf ihre Wirksamkeit und Betriebssicherheit geprüft werden: Sicherheitsbeleuchtung (§ 14) Maschinelle Lüftungsanlagen (§ 15) CO-Warnanlagen (§ 15) Feuerlöschanlagen (§ 16) Brandmeldeanlagen (§ 17). Die wiederkehrenden Prüfungen sowie die Prüfungen nach einer wesentlichen Änderung der Anlagen und Einrichtungen hat der Betreiber zu veranlassen.
 
 (2) Für die Prüfungen sind die nötigen Vorrichtungen und fachlich geeignete Arbeitskräfte bereitzustellen und die erforderlichen Unterlagen bereitzuhalten.
 
@@ -318,3 +389,5 @@ Auf die zum Zeitpunkt des Inkrafttretens dieser Anordnung bestehenden Garagen si
 Diese Anordnung tritt am Tage nach der Veröffentlichung in Kraft.
 
 ### Schlußformel
+
+Der Minister für Bauwesen, Städtebau und Wohnungswirtschaft

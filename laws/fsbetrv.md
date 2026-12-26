@@ -72,8 +72,7 @@ Die Flugverkehrskontrolle ist durchzuführen als
 
 (2) Die Durchführung der Flugverkehrskontrolle hat Vorrang vor der Herausgabe von Verkehrsinformationen.
 
-## 3. Abschnitt: Verkehrsflußregelung, Steuerung
-der Luftraumnutzung und Vorrang
+## 3. Abschnitt: Verkehrsflußregelung, Steuerung der Luftraumnutzung und Vorrang
 
 ### § 9 — Verkehrsflußregelung
 
@@ -137,7 +136,13 @@ c) für die Notstufe: DETRESFA.
 
 1. innerhalb von 30 Minuten nach einer fälligen Meldung keine Nachricht über das Luftfahrzeug eingegangen ist oder
 
-2. ein Luftfahrzeug innerhalb von 30 Minutena)nach der vorgesehenen Ankunftszeit, die der Flugverkehrskontrollstelle übermittelt wurde, oder b)nach der von der Flugverkehrskontrollstelle errechneten späteren Ankunftszeit nach der vorgesehenen Ankunftszeit, die der Flugverkehrskontrollstelle übermittelt wurde, oder nach der von der Flugverkehrskontrollstelle errechneten späteren Ankunftszeit noch nicht angekommen ist.
+2. ein Luftfahrzeug innerhalb von 30 Minuten
+
+a) nach der vorgesehenen Ankunftszeit, die der Flugverkehrskontrollstelle übermittelt wurde, oder
+
+b) nach der von der Flugverkehrskontrollstelle errechneten späteren Ankunftszeit
+
+noch nicht angekommen ist.
 
 (3) Die Bereitschaftsstufe ist zu erklären, wenn
 
@@ -227,8 +232,7 @@ Der Flugfernmeldedienst hat die für eine sichere, geordnete und flüssige Abwic
 
 ## 8. Abschnitt: Dokumentation von Betriebsdaten
 
-### § 24 — Aufzeichnung des Flugfernmeldeverkehrs und der
-Radardaten
+### § 24 — Aufzeichnung des Flugfernmeldeverkehrs und der Radardaten
 
 (1) Der Flugfernmeldeverkehr ist aufzuzeichnen. Dasselbe gilt für die in der Flugverkehrskontrolle verwendeten Radardaten.
 

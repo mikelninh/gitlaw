@@ -2,6 +2,7 @@
 
 **Abkürzung:** VollstrPV
 **Ausfertigungsdatum:** 2014-12-04
+**Stand:** Geändert durch Art. 1 V v. 9.10.2026 I Nr. 305
 
 ---
 

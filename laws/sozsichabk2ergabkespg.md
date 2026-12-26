@@ -1,6 +1,4 @@
-# Gesetz zu dem Abkommen vom 4. Dezember 1973 zwischen der Bundesrepublik
-Deutschland und dem Spanischen Staat über Soziale Sicherheit und dem
-Ergänzungsabkommen vom 17. Dezember 1975
+# Gesetz zu dem Abkommen vom 4. Dezember 1973 zwischen der Bundesrepublik Deutschland und dem Spanischen Staat über Soziale Sicherheit und dem Ergänzungsabkommen vom 17. Dezember 1975
 
 **Abkürzung:** SozSichAbk2ErgAbkESPG
 **Ausfertigungsdatum:** 1977-07-29
@@ -36,11 +34,15 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 2. nach Artikel 10 Abs. 2 oder Artikel 11 Abs. 2 der Zusatzvereinbarung
 
+in Kraft zu setzen.
+
 (2) Soweit die Zuständigkeit landesunmittelbarer Träger berührt ist, erfolgt die Bestimmung
 
 1. des zuständigen Trägers gemäß Artikel 1 Nr. 7 und des Trägers des Aufenthaltsortes gemäß Artikel 1 Nr. 8 des Abkommens vom 4. Dezember 1973 und
 
 2. anderer Verbindungsstellen sowie anderer zuständiger Träger gemäß Artikel 4 der Zusatzvereinbarung
+
+durch Rechtsverordnung des Bundesministers für Arbeit und Sozialordnung mit Zustimmung des Bundesrates.
 
 ### Art 5
 

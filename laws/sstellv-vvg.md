@@ -1,5 +1,4 @@
-# Verordnung über die Schlichtungsstelle für die Beilegung von
-Verbraucherstreitigkeiten bei Fernabsatzverträgen über Versicherungen
+# Verordnung über die Schlichtungsstelle für die Beilegung von Verbraucherstreitigkeiten bei Fernabsatzverträgen über Versicherungen
 
 **Abkürzung:** SStellV-VVG
 **Ausfertigungsdatum:** 2005-02-16

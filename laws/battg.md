@@ -3,6 +3,7 @@
 **Abkürzung:** BattG
 **Ausfertigungsdatum:** 2009-06-25
 **Stand:** G aufgeh. durch Art. 10 Satz 1 G v. 30.9.2025 I Nr. 233 mWv 7.10.2025 mit Ausnahme des § 17 Abs. 6, dieser tritt gem. Art. 10 Satz 2 G v. 30.9.2025 I Nr. 233 mWv 18.8.2026 außer Kraft
+**Status:** Seit 2026-08-18 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

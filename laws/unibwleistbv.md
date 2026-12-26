@@ -18,29 +18,29 @@ Diese Verordnung regelt die Vergabe von Leistungsbezügen sowie von Forschungs- 
 
 Leistungsbezüge werden in den Besoldungsgruppen W 2 und W 3 vergeben
 
-1.
+1. aus Anlass von Berufungs- und Bleibeverhandlungen (Berufungs- und Bleibe-Leistungsbezüge),
 
-2.
+2. für besondere Leistungen in Forschung, Lehre, Weiterbildung und Nachwuchsförderung (besondere Leistungsbezüge) und
 
-3.
+3. für die Wahrnehmung von Funktionen oder besonderen Aufgaben im Rahmen der Selbstverwaltung oder der Leitung der Universität (Funktions-Leistungsbezüge).
 
 ### § 3 — Berufungs- und Bleibe-Leistungsbezüge
 
 (1) Leistungsbezüge können aus Anlass der Berufung vergeben werden, soweit dies erforderlich ist, um qualifizierte Professorinnen und Professoren für die Universität zu gewinnen. Bei der Bemessung der Leistungsbezüge können insbesondere berücksichtigt werden
 
-1.
+1. die Qualifikation,
 
-2.
+2. die Managementerfahrung in Wissenschaft und Wirtschaft,
 
-3.
+3. die Qualität der Forschungs- oder Wissenschaftsleistung,
 
-4.
+4. die Beteiligung an Forschungs- und Entwicklungsvorhaben,
 
-5.
+5. das Engagement in der Aus- und Weiterbildung (Lehre) und in der Förderung des wissenschaftlichen Nachwuchses,
 
-6.
+6. die besondere Bedeutung der Professur und
 
-7.
+7. die Bewerbungs- und Arbeitsmarktlage.
 
 (2) Leistungsbezüge können aus Anlass von Bleibeverhandlungen vergeben werden, soweit dies erforderlich ist, um die Abwanderung einer Professorin oder eines Professors an eine andere Hochschule außerhalb der Bundeswehr oder in die Wirtschaft abzuwenden. Absatz 1 Satz 2 gilt entsprechend. Die Vergabe setzt voraus, dass die Professorin oder der Professor das Einstellungsinteresse eines anderen Dienstherrn oder Arbeitgebers nachweist.
 
@@ -52,45 +52,45 @@ Leistungsbezüge werden in den Besoldungsgruppen W 2 und W 3 vergeben
 
 (2) Besondere Leistungen in der Forschung können insbesondere nachgewiesen werden durch
 
-1.
+1. Auszeichnungen und Forschungsevaluationen,
 
-2.
+2. Publikationen oder wissenschaftliche Redaktion von Fachzeitschriften,
 
-3.
+3. Erfindungen, Patente oder Forschungstransfer,
 
-4.
+4. Aufbau und Leitung wissenschaftlicher Arbeitsgruppen,
 
-5.
+5. besondere Aktivitäten beim Technologietransfer sowie in der angewandten Forschung und Entwicklung auch im Fachhochschulbereich, insbesondere im Rahmen begutachteter Programme, und
 
-6.
+6. Einwerbung von öffentlichen Drittmitteln für Forschungsvorhaben.
 
 (3) Besondere Leistungen in der Lehre können außer durch Lehrevaluation insbesondere nachgewiesen werden durch
 
-1.
+1. eine über die Lehrverpflichtung hinausgehende Lehrtätigkeit,
 
-2.
+2. die Entwicklung von besonderen Studienangeboten,
 
-3.
+3. die Entwicklung von besonderen Formen der Lehre und von Lehr- und Lernmaterialien (z. B. multimediale Lehrangebote),
 
-4.
+4. besondere Belastungen durch Prüfungstätigkeiten oder Betreuung von Diplomarbeiten und Praktika im Zusammenhang mit den Lehraufgaben und
 
-5.
+5. Einwerbung von öffentlichen Drittmitteln für Lehrvorhaben.
 
 (4) Besondere Leistungen in der Weiterbildung können insbesondere nachgewiesen werden durch
 
-1.
+1. über die Lehrverpflichtung hinausgehende Lehrtätigkeiten in der Weiterbildung,
 
-2.
+2. einen überdurchschnittlichen Betreuungsaufwand in der Weiterbildung und
 
-3.
+3. besondere Initiativen bei der Entwicklung von Weiterbildungsangeboten.
 
 (5) Besondere Leistungen in der Nachwuchsförderung können insbesondere nachgewiesen werden durch
 
-1.
+1. die Betreuung von Promotionen und weiterführenden wissenschaftlichen Qualifikationen,
 
-2.
+2. Betreuung und Angebot von Promotionsstudien, die nicht auf die Erfüllung der Lehrverpflichtung angerechnet werden oder über diese hinausgehen, und
 
-3.
+3. die Durchführung besonderer Aktivitäten zur Förderung des wissenschaftlichen Nachwuchses.
 
 (6) Leistungsbezüge nach Absatz 1 können als Einmalzahlung oder als befristete monatliche Zahlung für einen Zeitraum von mindestens einem bis zu höchstens fünf Jahren vergeben werden. Leistungsbezüge können unbefristet vergeben werden, wenn sie insgesamt mehr als drei Jahre als befristete Bezüge gewährt wurden und zu erwarten ist, dass besondere Leistungen dauerhaft erbracht werden. Dies gilt auch für Professorinnen und Professoren, die die Voraussetzungen des § 77 Abs. 1 Satz 2 des Bundesbesoldungsgesetzes erfüllen und zum Zeitpunkt des Wechsels in ein Amt der Bundesbesoldungsordnung W mehr als drei Jahre besondere Leistungen im Sinne des Absatzes 1 erbracht haben. Die wiederholte Vergabe einer Einmalzahlung ist frühestens nach Ablauf eines Jahres möglich. Gleiches gilt für eine nach einer Einmalzahlung aus gleichem Grund beabsichtigte befristete monatliche Zahlung.
 
@@ -106,11 +106,11 @@ Leistungsbezüge werden in den Besoldungsgruppen W 2 und W 3 vergeben
 
 (1) An Professorinnen und Professoren, die Mittel privater Dritter für Forschungs- oder Lehrvorhaben der Universität (Drittmittel) einwerben und diese Vorhaben durchführen, kann für die Dauer des Drittmittelflusses aus diesen Mitteln eine nicht ruhegehaltfähige Zulage vergeben werden, soweit
 
-1.
+1. der Drittmittelgeber bestimmte Mittel ausdrücklich zu diesem Zweck vorgesehen hat,
 
-2.
+2. neben den übrigen Kosten des Forschungs- oder Lehrvorhabens auch die Zulagen durch die Drittmittel gedeckt sind und
 
-3.
+3. bei der Durchführung von Lehrvorhaben die Lehrtätigkeit der Professorin oder des Professors nicht auf die Regellehrverpflichtung angerechnet wird.
 
 (2) In einem Kalenderjahr dürfen an eine Professorin oder einen Professor Forschungs- und Lehrzulagen insgesamt bis zur Höhe ihres oder seines Jahresgrundgehalts vergeben werden; bei einem Wechsel der Besoldungsgruppe während eines Kalenderjahres ist die höhere Besoldungsgruppe maßgebend. In Ausnahmefällen, insbesondere wenn für die Bindung eines Forschungs- oder Lehrvorhabens an eine Universität der Bundeswehr ein besonderes Bundesinteresse besteht, kann der in Satz 1 festgelegte Höchstsatz überschritten werden.
 

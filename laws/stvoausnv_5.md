@@ -1,5 +1,4 @@
-# Fünfte Verordnung über Ausnahmen von den Vorschriften der
-Straßenverkehrs-Ordnung
+# Fünfte Verordnung über Ausnahmen von den Vorschriften der Straßenverkehrs-Ordnung
 
 **Abkürzung:** StVOAusnV 5
 **Ausfertigungsdatum:** 1994-03-24

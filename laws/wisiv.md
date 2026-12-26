@@ -1,5 +1,4 @@
-# Verordnung über die Sicherstellung von Leistungen auf dem
-Gebiet der gewerblichen Wirtschaft
+# Verordnung über die Sicherstellung von Leistungen auf dem Gebiet der gewerblichen Wirtschaft
 
 **Abkürzung:** WiSiV
 **Ausfertigungsdatum:** 2004-08-12
@@ -11,8 +10,7 @@ Gebiet der gewerblichen Wirtschaft
 
 Auf Grund des § 1 Abs. 1 Satz 1 Nr. 1 bis 3, 5, 7 und 8, der §§ 2, 3 und 5 Abs. 1, des § 6, des § 8 Abs. 1 und 6 und der §§ 9 und 21 Nr. 2 des Wirtschaftssicherstellungsgesetzes in der Fassung der Bekanntmachung vom 3. Oktober 1968 (BGBl. I S. 1069), von denen § 5 Abs. 1, die §§ 6, 9 und 21 Nr. 2 durch Artikel 100 der Verordnung vom 25. November 2003 (BGBl. I S. 2304) geändert worden sind, verordnet die Bundesregierung:
 
-## Erster Abschnitt: Anwendungsbereich, Voraussetzungen und
-Grenzen
+## Erster Abschnitt: Anwendungsbereich, Voraussetzungen und Grenzen
 
 ### § 1 — Anwendungsbereich
 
@@ -24,11 +22,15 @@ Grenzen
 
 3. Produktionsmittel der gewerblichen Wirtschaft im Sinne des § 1 Abs. 1 Nr. 7 des Wirtschaftssicherstellungsgesetzes.
 
+Die Vorschriften dieser Verordnung gelten nicht für Waren, Werkleistungen und Produktionsmittel, die einer gesonderten Regelung nach der Mineralölbewirtschaftungs-Verordnung, der Elektrizitätslastverteilungs-Verordnung oder der Gaslastverteilungs-Verordnung in der jeweils geltenden Fassung unterliegen.
+
 (2) Maßnahmen nach dieser Verordnung dürfen nur ergriffen werden,
 
 1. um die für Zwecke der Verteidigung, insbesondere die zur Deckung des Bedarfs der Zivilbevölkerung und der Streitkräfte erforderliche Versorgung mit Gütern und Leistungen sicherzustellen und
 
 2. wenn eine Gefährdung der Versorgung durch marktgerechte Maßnahmen nicht, nicht rechtzeitig oder nur mit unverhältnismäßigen Mitteln zu beheben oder zu verhindern ist.
+
+Sie sind auf das unerlässliche Maß zu beschränken.
 
 ## Zweiter Abschnitt: Vorrangverträge
 
@@ -38,7 +40,9 @@ Grenzen
 
 (2) Andere Verpflichtungen sind konkurrierend, wenn
 
-1. a)sie die gleiche Art der Ware oder Werkleistungen betreffen oder b)ihre Erfüllung betriebliche Mittel erfordert, die für die Erfüllung des Vorrangvertrages benötigt werden, und sie die gleiche Art der Ware oder Werkleistungen betreffen oder ihre Erfüllung betriebliche Mittel erfordert, die für die Erfüllung des Vorrangvertrages benötigt werden, und
+1. a) sie die gleiche Art der Ware oder Werkleistungen betreffen oder
+
+b) ihre Erfüllung betriebliche Mittel erfordert, die für die Erfüllung des Vorrangvertrages benötigt werden, und
 
 2. ihre Erfüllung zu einer Verzögerung der Erfüllung des Vorrangvertrages führen würde.
 
@@ -60,7 +64,15 @@ Grenzen
 
 (2) Antragsberechtigt sind
 
-1. a)der Bund, auch soweit es sich um den Bedarf der verbündeten Staaten und von Organisationen im Rahmen eines Bündnisvertrages handelt, b)die Länder, c)die Gemeindeverbände, d)die Gemeinden sowie e)die sonstigen juristischen Personen des öffentlichen Rechts; der Bund, auch soweit es sich um den Bedarf der verbündeten Staaten und von Organisationen im Rahmen eines Bündnisvertrages handelt, die Länder, die Gemeindeverbände, die Gemeinden sowie die sonstigen juristischen Personen des öffentlichen Rechts;
+1. a) der Bund, auch soweit es sich um den Bedarf der verbündeten Staaten und von Organisationen im Rahmen eines Bündnisvertrages handelt,
+
+b) die Länder,
+
+c) die Gemeindeverbände,
+
+d) die Gemeinden sowie
+
+e) die sonstigen juristischen Personen des öffentlichen Rechts;
 
 2. Personen und Personenvereinigungen des privaten Rechts mit öffentlichen Ver- oder Entsorgungsaufgaben oder soweit sie für Kulturgüter im Sinne des Artikels 1 der Haager Konvention zum Schutz von Kulturgut bei bewaffneten Konflikten verantwortlich sind;
 
@@ -91,6 +103,8 @@ Grenzen
 1. wenn der Besteller seine Vorrangbestellung zurücknimmt oder dem Unternehmer erklärt, dass er einen Antrag nach Absatz 4 nicht stellen wird,
 
 2. im Übrigen vier Werktage nach Ablehnung der Vorrangbestellung durch den Unternehmer.
+
+Beantragt der Besteller eine Verpflichtung nach Absatz 4, so kann die zuständige Behörde die Dauer des Unterlassungsgebots bis zum Zeitpunkt des Zuganges der Entscheidung nach § 6 verlängern.
 
 ## Dritter Abschnitt: Verpflichtung durch Verwaltungsakt
 
@@ -178,11 +192,25 @@ Für Zwecke der Zuteilung und des Bezuges von Waren der gewerblichen Wirtschaft 
 
 (1) Zuständig sind
 
-1. das Bundesministerium für Wirtschaft und Energie für die Erteilung von Ermächtigungen nach § 3 Abs. 1 ana)die obersten Bundesbehörden,b)die Bundesoberbehörden; die obersten Bundesbehörden, die Bundesoberbehörden;
+1. das Bundesministerium für Wirtschaft und Energie für die Erteilung von Ermächtigungen nach § 3 Abs. 1 an
 
-2. die für die gewerbliche Wirtschaft zuständigen obersten Landesbehörden für die Erteilung von Ermächtigungen nach § 3 Abs. 1 ana)die obersten Landesbehörden,b)die Oberfinanzdirektionen; die obersten Landesbehörden, die Oberfinanzdirektionen;
+a) die obersten Bundesbehörden,
 
-3. die höheren Verwaltungsbehörden füra)die Erteilung von Ermächtigungen nach § 3 Abs. 1 an alle nicht unter den Nummern 1 und 2 genannten Stellen,b)Entscheidungen nach § 2 Abs. 8; die Erteilung von Ermächtigungen nach § 3 Abs. 1 an alle nicht unter den Nummern 1 und 2 genannten Stellen, Entscheidungen nach § 2 Abs. 8; Länder ohne höhere Verwaltungsbehörden können in eigener Zuständigkeit entscheiden;
+b) die Bundesoberbehörden;
+
+2. die für die gewerbliche Wirtschaft zuständigen obersten Landesbehörden für die Erteilung von Ermächtigungen nach § 3 Abs. 1 an
+
+a) die obersten Landesbehörden,
+
+b) die Oberfinanzdirektionen;
+
+3. die höheren Verwaltungsbehörden für
+
+a) die Erteilung von Ermächtigungen nach § 3 Abs. 1 an alle nicht unter den Nummern 1 und 2 genannten Stellen,
+
+b) Entscheidungen nach § 2 Abs. 8;
+
+Länder ohne höhere Verwaltungsbehörden können in eigener Zuständigkeit entscheiden;
 
 4. die Behörden der allgemeinen Verwaltung auf der Kreisstufe für Entscheidungen nach § 6;
 
@@ -216,6 +244,8 @@ Für Zwecke der Zuteilung und des Bezuges von Waren der gewerblichen Wirtschaft 
 
 10. entgegen § 11 Abs. 1 eine Meldung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
 
+begeht eine Zuwiderhandlung im Sinne des § 18 des Wirtschaftssicherstellungsgesetzes, die als Straftat nach § 1 Abs. 1 Nr. 1, Abs. 2 bis 4 des Wirtschaftsstrafgesetzes 1954 zu ahnden ist oder als Ordnungswidrigkeit nach § 2 des Wirtschaftsstrafgesetzes 1954 geahndet werden kann.
+
 (2) Zuständige Verwaltungsbehörde im Sinne des § 21 Nr. 2 des Wirtschaftssicherstellungsgesetzes ist
 
 1. in den Fällen des Absatzes 1 Nr. 1 und 3 bis 6 die höhere Verwaltungsbehörde, in Ländern, in denen diese nicht besteht, die für die gewerbliche Wirtschaft zuständige oberste Landesbehörde,
@@ -225,6 +255,8 @@ Für Zwecke der Zuteilung und des Bezuges von Waren der gewerblichen Wirtschaft 
 3. in den Fällen des Absatzes 1 Nr. 7 die Behörde, die den Bezugschein erteilt hat,
 
 4. in den übrigen Fällen die Behörde der allgemeinen Verwaltung auf der Kreisstufe.
+
+Die übergeordnete Behörde ist in den Fällen des § 12 Abs. 2 zuständig.
 
 ### § 14 — Inkrafttreten und Anwendbarkeit
 

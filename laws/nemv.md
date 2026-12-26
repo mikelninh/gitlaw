@@ -44,11 +44,15 @@ Ein Nahrungsergänzungsmittel, das zur Abgabe an den Verbraucher bestimmt ist, d
 
 5. ein Hinweis darauf, dass die Produkte außerhalb der Reichweite von kleinen Kindern zu lagern sind.
 
+Abweichend von Satz 1 Nr. 3 kann auch ein gleichsinniger Warnhinweis angegeben werden.
+
 (3) Ein Nahrungsergänzungsmittel darf gewerbsmäßig nur in den Verkehr gebracht werden, wenn auf der Verpackung zusätzlich
 
 1. die Menge der Nährstoffe oder sonstigen Stoffe mit ernährungsspezifischer oder physiologischer Wirkung im Nahrungsergänzungsmittel, bezogen auf die auf dem Etikett angegebene tägliche Verzehrsmenge in den in Anhang I der Richtlinie 2002/46/EG, in der am 30. November 2009 geltenden Fassung (ABl. L 314 vom 30.11.2009, S. 36), jeweils genannten Maßeinheiten als Durchschnittswerte, die auf der Analyse des Erzeugnisses durch den Hersteller beruhen, und
 
 2. die in dem Nahrungsergänzungsmittel enthaltenen Vitamine und Mineralstoffe jeweils als Prozentsatz der in Anhang XIII Teil A der Verordnung (EU) Nr. 1169/2011 angegebenen Referenzwerte, sofern dort für diese Stoffe Referenzwerte festgelegt sind,
+
+angegeben sind. Die Angabe nach Satz 1 Nummer 2 kann auch in grafischer Form erfolgen.
 
 (4) Ein Nahrungsergänzungsmittel darf gewerbsmäßig nicht unter Bezeichnungen, Angaben oder Aufmachungen in den Verkehr gebracht werden sowie nicht mit Darstellungen oder sonstigen Aussagen beworben werden, mit denen behauptet oder unterstellt wird, dass bei einer ausgewogenen, abwechslungsreichen Ernährung im Allgemeinen die Zufuhr angemessener Nährstoffmengen nicht möglich sei.
 

@@ -2,7 +2,8 @@
 
 **Abkürzung:** MPG
 **Ausfertigungsdatum:** 1994-08-02
-**Stand:** Neugefasst durch Bek. v. 7.8.2002 I 3146;
+**Stand:** zuletzt geändert Art. 223 V v. 19.6.2020 I 1328
+**Hinweis:** Neugefasst durch Bek. v. 7.8.2002 I 3146;; §§ 1 bis 32a u. 34 bis 44 aufgeh. durch Art. 17 Abs. 1 Satz 3 G v. 28.4.2020 I 960 idF d. Art. 15 Abs. 2 Nr. 1 G v. 19.5.2020 I 1018 mWv 26.5.2021
 
 ---
 
@@ -22,6 +23,8 @@
 
 ### (XXXX) §§ 15 bis 18 — (weggefallen)
 
+> (+++ § 15 (F 25.5.2020): Zur Anwendung bis 27.5.2024 vgl. § 99 Abs. 2 Satz 2 u. § 100 Abs. 2 Satz 2 MPDG +++) (+++ § 18 (F 25.5.2020): Zur Anwendung vgl. § 96 MPDG +++)
+
 ## Vierter Abschnitt: (weggefallen)
 
 ### (XXXX) §§ 19 bis 24 — (weggefallen)
@@ -34,8 +37,7 @@
 
 > (+++ § 25 (F 25.5.2020): Zur Geltung vgl. § 96 MPDG +++)
 
-## Sechster Abschnitt: Zuständige Behörden, Rechtsverordnungen,
-sonstige Bestimmungen
+## Sechster Abschnitt: Zuständige Behörden, Rechtsverordnungen, sonstige Bestimmungen
 
 ### (XXXX) §§ 32 und 32a — (weggefallen)
 
@@ -56,6 +58,8 @@ sonstige Bestimmungen
 5. Aufbau und Unterhaltung von Zugängen zu Datenbanken, die einen Bezug zu Medizinprodukten haben.
 
 (3) Das in Absatz 1 genannte Bundesinstitut ergreift im Einvernehmen mit dem Bundesbeauftragten für den Datenschutz und die Informationsfreiheit die notwendigen Maßnahmen, damit Daten nur dazu befugten Personen übermittelt werden oder diese Zugang zu diesen Daten erhalten.
+
+> (+++ § 33 in der bis 25.5.2021 geltenden Fassung: Zur Geltung vgl. § 96 Abs. 1 u. § 96a Abs. 1 MPDG +++) (+++ § 33 in der bis 25.5.2021 geltenden Fassung: Zur Anwendung vgl. § 96 Abs. 2 Satz 2 u. § 96a Abs. 2 Satz 2 MPDG +++)
 
 ### (XXXX) §§ 34 bis 37a — (weggefallen)
 

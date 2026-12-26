@@ -8,6 +8,52 @@
 
 ### Inhaltsübersicht
 
+| Teil 1 |  |
+| --- | --- |
+| Allgemeine Vorschriften |  |
+| § 1 | Anwendungsbereich, Begriffsbestimmungen |
+| § 2 | Netzanschlussverhältnis |
+| § 3 | Anschlussnutzungsverhältnis |
+| § 4 | Inhalt des Vertrages und der Bestätigung des Netzbetreibers |
+| Teil 2 |  |
+| Netzanschluss |  |
+| § 5 | Netzanschluss |
+| § 6 | Herstellung des Netzanschlusses |
+| § 7 | Art des Netzanschlusses |
+| § 8 | Betrieb des Netzanschlusses |
+| § 9 | Kostenerstattung für die Herstellung oder Änderung des Netzanschlusses |
+| § 10 | Druckregelgeräte, besondere Einrichtungen |
+| § 11 | Baukostenzuschüsse |
+| § 12 | Grundstücksbenutzung |
+| § 13 | Gasanlage |
+| § 13a | Installateurverzeichnis |
+| § 14 | Inbetriebsetzung der Gasanlage |
+| § 15 | Überprüfung der Gasanlage |
+| Teil 3 |  |
+| Anschlussnutzung |  |
+| § 16 | Nutzung des Anschlusses |
+| § 17 | Unterbrechung der Anschlussnutzung |
+| § 18 | Haftung bei Störungen der Anschlussnutzung |
+| Teil 4 |  |
+| Gemeinsame Vorschriften |  |
+|  | Abschnitt 1 |
+|  | Anlagenbetrieb und Rechte des Netzbetreibers |
+| § 19 | Betrieb von Gasanlagen und Verbrauchsgeräten, Eigenerzeugung |
+| § 20 | Technische Anschlussbedingungen |
+| § 21 | Zutrittsrecht |
+| § 22 | Messeinrichtungen |
+|  | Abschnitt 2 |
+|  | Fälligkeit, Folgen von Zuwiderhandlungen, Beendigung der Rechtsverhältnisse |
+| § 23 | Zahlung, Verzug |
+| § 24 | Unterbrechung des Anschlusses und der Anschlussnutzung |
+| § 25 | Kündigung des Netzanschlussverhältnisses |
+| § 26 | Beendigung des Anschlussnutzungsverhältnisses |
+| § 27 | Fristlose Kündigung oder Beendigung |
+| Teil 5 |  |
+| Schlussbestimmungen |  |
+| § 28 | Gerichtsstand |
+| § 29 | Übergangsregelung |
+
 ## Teil 1: Allgemeine Vorschriften
 
 ### § 1 — Anwendungsbereich, Begriffsbestimmungen
@@ -42,6 +88,8 @@
 
 2. dem Anschlussnutzer oder dessen Lieferanten ein Recht auf Netzzugang nach § 20 des Energiewirtschaftsgesetzes zusteht.
 
+Bei Kenntnis über den Wegfall der Voraussetzungen nach Satz 1 Nr. 2 ist der Netzbetreiber verpflichtet, den Anschlussnutzer und den Grundversorger hierüber unverzüglich in Textform zu unterrichten und den Anschlussnutzer auf die Grundversorgung nach § 36 des Energiewirtschaftsgesetzes und die Ersatzversorgung nach § 38 des Energiewirtschaftsgesetzes hinzuweisen.
+
 (3) Der Anschlussnutzer ist verpflichtet, dem Netzbetreiber die Aufnahme der Nutzung des Netzanschlusses zur Entnahme von Gas unverzüglich in Textform mitzuteilen. Der Netzbetreiber hat dem Anschlussnutzer die Mitteilung unverzüglich in Textform zu bestätigen. In der Bestätigung ist auf die Allgemeinen Bedingungen einschließlich der ergänzenden Bedingungen und auf die Haftung des Netzbetreibers nach § 18 hinzuweisen.
 
 > (+++ § 3 Abs. 2 bis 5: Zur Anwendung ab 1.1.2022 vgl. § 13a Abs. 6 +++)
@@ -57,6 +105,8 @@
 3. Angaben zum Netzbetreiber (Firma, Registergericht, Registernummer und Adresse) und
 
 4. gegenüber dem Anschlussnehmer auch die am Ende des Netzanschlusses vorzuhaltende Leistung.
+
+Soweit die Angaben nach Satz 1 Nr. 1 nicht vorliegen, ist der Anschlussnehmer oder -nutzer verpflichtet, diese dem Netzbetreiber auf Anforderung mitzuteilen.
 
 (2) Der Netzbetreiber ist verpflichtet, jedem Neukunden bei Entstehen des Netzanschlussverhältnisses oder des Anschlussnutzungsverhältnisses und auf Verlangen den übrigen Kunden die Allgemeinen Bedingungen unentgeltlich in Textform zur Verfügung zu stellen. Er hat die Allgemeinen Bedingungen auf seiner Internetseite zu veröffentlichen. Sofern ein Neukunde dies verlangt, sind ihm die Allgemeinen Bedingungen in Papierform auszuhändigen.
 
@@ -98,6 +148,8 @@ Der Netzanschluss verbindet das Gasversorgungsnetz der allgemeinen Versorgung mi
 
 2. die Änderungen des Netzanschlusses, die durch eine Änderung oder Erweiterung der Kundenanlage erforderlich oder aus anderen Gründen vom Anschlussnehmer veranlasst werden,
 
+zu verlangen. Die Kosten können auf der Grundlage der durchschnittlich für vergleichbare Fälle entstehenden Kosten pauschal berechnet werden. Im Falle einer pauschalierten Kostenberechnung sind Eigenleistungen des Anschlussnehmers angemessen zu berücksichtigen. Die Netzanschlusskosten sind so darzustellen, dass der Anschlussnehmer die Anwendung des pauschalierten Berechnungsverfahrens einfach nachvollziehen kann; wesentliche Berechnungsbestandteile sind auszuweisen.
+
 (2) Der Netzbetreiber ist berechtigt, für die Herstellung oder Änderungen des Netzanschlusses Vorauszahlung zu verlangen, wenn nach den Umständen des Einzelfalles Grund zu der Annahme besteht, dass der Anschlussnehmer seinen Zahlungsverpflichtungen nicht oder nicht rechtzeitig nachkommt. Werden von einem Anschlussnehmer mehrere Netzanschlüsse beauftragt, ist der Netzbetreiber berechtigt, angemessene Abschlagszahlungen zu verlangen.
 
 (3) Kommen innerhalb von zehn Jahren nach Herstellung des Netzanschlusses weitere Anschlüsse hinzu und wird der Netzanschluss dadurch teilweise zum Bestandteil des Verteilernetzes, so hat der Netzbetreiber die Kosten neu aufzuteilen und dem Anschlussnehmer einen zu viel gezahlten Betrag zu erstatten.
@@ -132,6 +184,8 @@ Der Netzanschluss verbindet das Gasversorgungsnetz der allgemeinen Versorgung mi
 
 3. für die die Möglichkeit des Netzanschlusses sonst wirtschaftlich vorteilhaft ist.
 
+Sie besteht nicht, wenn die Inanspruchnahme der Grundstücke den Eigentümer mehr als notwendig oder in unzumutbarer Weise belasten würde; insbesondere ist die Inanspruchnahme des Grundstücks zwecks Anschlusses eines anderen Grundstücks an das Gasversorgungsnetz grundsätzlich verwehrt, wenn der Anschluss über das eigene Grundstück des anderen Anschlussnehmers möglich und dem Netzbetreiber zumutbar ist.
+
 (2) Der Anschlussnehmer ist rechtzeitig über Art und Umfang der beabsichtigten Inanspruchnahme des Grundstücks zu benachrichtigen.
 
 (3) Der Grundstückseigentümer kann die Verlegung der Einrichtungen verlangen, wenn sie an der bisherigen Stelle für ihn nicht mehr zumutbar sind. Die Kosten der Verlegung hat der Netzbetreiber zu tragen; dies gilt nicht, soweit die Einrichtungen ausschließlich dem Anschluss des Grundstücks dienen.
@@ -149,6 +203,8 @@ Der Netzanschluss verbindet das Gasversorgungsnetz der allgemeinen Versorgung mi
 1. in einem anderen Mitgliedstaat der Europäischen Union oder der Türkei rechtmäßig hergestellt oder in den Verkehr gebracht worden sind oder
 
 2. in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum rechtmäßig hergestellt worden sind
+
+und die den technischen Spezifikationen der Zeichen im Sinne des Satzes 6 nicht entsprechen, werden einschließlich der von den vorgenannten Staaten durchgeführten Prüfungen und Überwachungen als gleichwertig behandelt, wenn mit ihnen das geforderte Schutzniveau gleichermaßen dauerhaft erreicht wird. Der Netzbetreiber ist berechtigt, die Ausführung der Arbeiten zu überwachen.
 
 (3) Anlagenteile, die sich vor den Messeinrichtungen befinden, können vom Netzbetreiber plombiert werden. Die dafür erforderliche Ausstattung der Anlage ist nach den Angaben des Netzbetreibers vom Anschlussnehmer zu veranlassen.
 
@@ -206,6 +262,8 @@ Der Netzanschluss verbindet das Gasversorgungsnetz der allgemeinen Versorgung mi
 
 2. die Beseitigung von bereits eingetretenen Unterbrechungen verzögern würde.
 
+In den Fällen des Satzes 3 ist der Netzbetreiber verpflichtet, dem Anschlussnutzer auf Nachfrage nachträglich mitzuteilen, aus welchem Grund die Unterbrechung vorgenommen worden ist.
+
 ### § 18 — Haftung bei Störungen der Anschlussnutzung
 
 (1) Soweit der Netzbetreiber für Schäden, die ein Anschlussnutzer durch Unterbrechung oder durch Unregelmäßigkeiten in der Anschlussnutzung erleidet, aus Vertrag, Anschlussnutzungsverhältnis oder unerlaubter Handlung haftet und dabei Verschulden des Unternehmens oder eines Erfüllungs- oder Verrichtungsgehilfen vorausgesetzt wird, wird
@@ -213,6 +271,8 @@ Der Netzanschluss verbindet das Gasversorgungsnetz der allgemeinen Versorgung mi
 1. hinsichtlich eines Vermögensschadens widerleglich vermutet, dass Vorsatz oder grobe Fahrlässigkeit vorliegt,
 
 2. hinsichtlich der Beschädigung einer Sache widerleglich vermutet, dass Vorsatz oder Fahrlässigkeit vorliegt.
+
+Bei Vermögensschäden nach Satz 1 Nr. 1 ist die Haftung für sonstige Fahrlässigkeit ausgeschlossen.
 
 (2) Bei weder vorsätzlich noch grob fahrlässig verursachten Sachschäden ist die Haftung des Netzbetreibers gegenüber seinen Anschlussnutzern auf jeweils 5 000 Euro begrenzt. Die Haftung für nicht vorsätzlich verursachte Sachschäden ist je Schadensereignis insgesamt begrenzt auf
 
@@ -225,6 +285,8 @@ Der Netzanschluss verbindet das Gasversorgungsnetz der allgemeinen Versorgung mi
 4. 30 Millionen Euro bei 200 001 bis einer Million an das eigene Netz angeschlossenen Anschlussnutzern;
 
 5. 40 Millionen Euro bei mehr als einer Million an das eigene Netz angeschlossene Anschlussnutzern.
+
+In diese Höchstgrenzen werden auch Schäden von Anschlussnutzern in Mittel- und Hochdruck einbezogen, wenn die Haftung ihnen gegenüber im Einzelfall entsprechend Satz 1 begrenzt ist.
 
 (3) Die Absätze 1 und 2 sind auch auf Ansprüche von Anschlussnutzern anzuwenden, die diese gegen einen dritten Netzbetreiber im Sinne des § 3 Nummer 77 des Energiewirtschaftsgesetzes aus unerlaubter Handlung geltend machen. Die Haftung dritter Netzbetreiber im Sinne des § 3 Nummer 77 des Energiewirtschaftsgesetzes ist je Schadensereignis insgesamt begrenzt auf das Dreifache des Höchstbetrages, für den sie nach Absatz 2 Satz 2 eigenen Anschlussnutzern gegenüber haften. Hat der dritte Netzbetreiber im Sinne des § 3 Nummer 77 des Energiewirtschaftsgesetzes keine eigenen an das Netz angeschlossenen Anschlussnutzer im Sinne dieser Verordnung, so ist die Haftung insgesamt auf 200 Millionen Euro begrenzt. In den Höchstbetrag nach den Sätzen 2 und 3 können auch Schadensersatzansprüche von nicht unter diese Verordnung fallenden Kunden einbezogen werden, die diese gegen das dritte Unternehmen aus unerlaubter Handlung geltend machen, wenn deren Ansprüche im Einzelfall entsprechend Absatz 2 Satz 1 begrenzt sind. Der Netzbetreiber ist verpflichtet, seinen Anschlussnutzern auf Verlangen über die mit der Schadensverursachung durch einen dritten Netzbetreiber im Sinne des § 3 Nummer 77 des Energiewirtschaftsgesetzes zusammenhängenden Tatsachen insoweit Auskunft zu geben, als sie ihm bekannt sind oder von ihm in zumutbarer Weise aufgeklärt werden können und ihre Kenntnis zur Geltendmachung des Schadensersatzes erforderlich ist.
 
@@ -262,8 +324,7 @@ Der Anschlussnehmer oder -nutzer hat nach vorheriger Benachrichtigung dem mit ei
 
 (3) Der Anschlussnehmer oder -nutzer hat dafür Sorge zu tragen, dass die Mess- und Steuereinrichtungen zugänglich sind. Er hat den Verlust, Beschädigungen und Störungen von Messeinrichtungen dem Netzbetreiber und dem Messstellenbetreiber unverzüglich mitzuteilen.
 
-## Abschnitt 2: Fälligkeit, Folgen von Zuwiderhandlungen,
-Beendigung der Rechtsverhältnisse
+## Abschnitt 2: Fälligkeit, Folgen von Zuwiderhandlungen, Beendigung der Rechtsverhältnisse
 
 ### § 23 — Zahlung, Verzug
 
@@ -282,6 +343,8 @@ Beendigung der Rechtsverhältnisse
 2. die Anschlussnutzung unter Umgehung, Beeinflussung oder vor Anbringung der Messeinrichtungen zu verhindern oder
 
 3. zu gewährleisten, dass Störungen anderer Anschlussnehmer oder -nutzer oder störende Rückwirkungen auf Einrichtungen des Netzbetreibers oder Dritter ausgeschlossen sind.
+
+Der Netzbetreiber ist verpflichtet, dem Anschlussnehmer oder -nutzer auf Nachfrage mitzuteilen, aus welchem Grund die Unterbrechung vorgenommen worden ist.
 
 (2) Bei anderen Zuwiderhandlungen, insbesondere bei Nichterfüllung einer Zahlungsverpflichtung trotz Mahnung, ist der Netzbetreiber berechtigt, den Netzanschluss und die Anschlussnutzung vier Wochen nach Androhung zu unterbrechen. Dies gilt nicht, wenn die Folgen der Unterbrechung außer Verhältnis zur Schwere der Zuwiderhandlung stehen oder der Anschlussnehmer oder -nutzer darlegt, dass hinreichende Aussicht besteht, dass er seinen Verpflichtungen nachkommt.
 

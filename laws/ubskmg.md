@@ -13,11 +13,11 @@
 
 (1) Ziel des Gesetzes ist es, dass die staatliche Gemeinschaft Kinder und Jugendliche vor sexueller Gewalt und Ausbeutung schützt. Zur Verwirklichung dessen sollen durch dieses Gesetz geeignete Maßnahmen getroffen werden, insbesondere
 
-1.
+1. um Schutz durch Prävention und Intervention in allen Lebensbereichen zu gewährleisten, insbesondere in Einrichtungen, die der Beaufsichtigung, Betreuung, Erziehung oder Ausbildung von Kindern und Jugendlichen dienen oder deren Aufgaben und Ziele in vergleichbarer Weise Kontakt zu Kindern und Jugendlichen beinhalten,
 
-2.
+2. um für Menschen, die in ihrer Kindheit oder Jugend sexuelle Gewalt oder Ausbeutung erfahren oder erfahren haben, Beratung, Unterstützung und Aufarbeitung zu gewährleisten und
 
-3.
+3. um die Qualitätsentwicklung im Kinderschutz sicherzustellen sowie die gesamtgesellschaftliche Aufarbeitung zu fördern.
 
 (2) Präventive Maßnahmen zum Schutz vor sexueller Gewalt und Ausbeutung umfassen insbesondere zielgruppenspezifische Sensibilisierung und Aufklärung, präventive Erziehung sowie Schutzkonzepte in Einrichtungen, Organisationen, Strukturen und digitalen Diensten, die Kinder und Jugendliche nutzen.
 
@@ -35,11 +35,11 @@ Beim Bundesministerium für Familie, Senioren, Frauen und Jugend wird das Amt de
 
 Die oder der Unabhängige Bundesbeauftragte stellt ein bundeszentrales Beratungssystem bereit, durch das Menschen, die in ihrer Kindheit oder Jugend sexuelle Gewalt oder Ausbeutung erfahren haben, bei der individuellen Aufarbeitung der sexuellen Gewalt oder Ausbeutung unterstützt werden. Die Ziele des Beratungssystems sind insbesondere
 
-1.
+1. eine systematische Bereitstellung von Informationen zur Orientierung in Aufarbeitungsprozessen,
 
-2.
+2. die Sicherstellung einer zentralen Erstberatung bei individuellen Anliegen zur Aufarbeitung und
 
-3.
+3. eine Vernetzung mit weiteren spezialisierten Fachberatungs- und Aufarbeitungsstrukturen, um individuelle Aufarbeitungsprozesse zu unterstützen.
 
 ## Unterabschnitt 1: Rechtsstellung, Aufgaben und Pflichten
 
@@ -51,23 +51,25 @@ Die oder der Unabhängige Bundesbeauftragte stellt ein bundeszentrales Beratungs
 
 (3) Die oder der Unabhängige Bundesbeauftragte wird bei der Erfüllung ihrer oder seiner Aufgaben durch einen Arbeitsstab unterstützt, der im Bundesministerium für Familie, Senioren, Frauen und Jugend eingerichtet wird und mit den notwendigen Personal- und Sachmitteln ausgestattet wird. Die Leitung des Arbeitsstabes kann die Unabhängige Bundesbeauftragte oder den Unabhängigen Bundesbeauftragten gegenüber Bundesbehörden und der Öffentlichkeit vertreten. Die dafür erforderlichen Haushaltsmittel sind im Einzelplan des Bundesministeriums für Familie, Senioren, Frauen und Jugend in einem eigenen Kapitel auszuweisen.
 
-(4) Bei der oder dem Unabhängigen Bundesbeauftragten werden ein Betroffenenrat (§ 19) und eine Unabhängige Kommission des Bundes zur Aufarbeitung sexuellen Kindesmissbrauchs (Unabhängige Aufarbeitungskommission) (§ 25) eingerichtet.
+(4) Bei der oder dem Unabhängigen Bundesbeauftragten werden ein Betroffenenrat (§ 19) und eine Unabhängige Kommission des Bundes zur Aufarbeitung sexuellen Kindesmissbrauchs (Unabhängige Aufarbeitungskommission) (§ 25) eingerichtet.
 
 ### § 6 — Aufgaben
 
-(1) Die oder der Unabhängige Bundesbeauftragte nimmt folgende Aufgaben in unabhängiger Weise wahr, um den Schutz von Kindern und Jugendlichen vor sexueller Gewalt und Ausbeutung dauerhaft zu verbessern: Die Aufgaben beziehen sich auch auf den Schutz von Kindern und Jugendlichen vor sexueller Gewalt und Ausbeutung im digitalen Raum. Der oder die Bundesbeauftragte arbeitet dabei mit der Bundeszentrale für Kinder- und Jugendmedienschutz zusammen.
+(1) Die oder der Unabhängige Bundesbeauftragte nimmt folgende Aufgaben in unabhängiger Weise wahr, um den Schutz von Kindern und Jugendlichen vor sexueller Gewalt und Ausbeutung dauerhaft zu verbessern:
 
-1.
+1. Eintreten für die Belange und die Beteiligung von Menschen, die in ihrer Kindheit oder Jugend sexuelle Gewalt oder Ausbeutung erfahren oder erfahren haben,
 
-2.
+2. Entwicklung von Vorschlägen und Maßnahmen zur Verbesserung der Prävention und Intervention,
 
-3.
+3. Förderung des Zugangs zu Hilfe- und Unterstützungsleistungen,
 
-4.
+4. Förderung einer unabhängigen, systematischen und transparenten Aufarbeitung auf politischer Ebene,
 
-5.
+5. Initiierung und Durchführung von Forschungs- und Untersuchungsvorhaben und
 
-6.
+6. Öffentlichkeitsarbeit.
+
+Die Aufgaben beziehen sich auch auf den Schutz von Kindern und Jugendlichen vor sexueller Gewalt und Ausbeutung im digitalen Raum. Der oder die Bundesbeauftragte arbeitet dabei mit der Bundeszentrale für Kinder- und Jugendmedienschutz zusammen.
 
 (2) Alle Bundesministerien, alle sonstigen Bundesbehörden und alle öffentlichen Stellen im Bereich des Bundes sind verpflichtet, die Unabhängige Bundesbeauftragte oder den Unabhängigen Bundesbeauftragten bei der Erfüllung ihrer oder seiner Aufgaben zu unterstützen. Die oder der Unabhängige Bundesbeauftragte ist bei allen Vorhaben, die ihre oder seine Aufgaben nach Absatz 1 berühren, zu beteiligen. Die Bestimmungen zum Schutz personenbezogener Daten bleiben unberührt.
 
@@ -117,15 +119,15 @@ Die oder der Unabhängige Bundesbeauftragte muss zur Erfüllung ihrer oder seine
 
 (2) Das Amtsverhältnis endet
 
-1.
+1. mit dem Ablauf der Amtszeit oder
 
-2.
+2. mit der vorzeitigen Entlassung der oder des Unabhängigen Bundesbeauftragten aus dem Amt.
 
 (3) Entlassen wird die oder der Unabhängige Bundesbeauftragte
 
-1.
+1. auf eigenes Verlangen oder
 
-2.
+2. auf Vorschlag der Bundesregierung, wenn die oder der Unabhängige Bundesbeauftragte eine schwere Verfehlung begangen hat oder die Voraussetzungen für die Wahrnehmung ihrer oder seiner Aufgaben nicht mehr erfüllt.
 
 (4) Die Entlassung erfolgt durch die Bundespräsidentin oder den Bundespräsidenten. Sie wird mit der Aushändigung der Entlassungsurkunde wirksam. Die Aushändigung kann durch amtliche Veröffentlichung ersetzt werden.
 
@@ -135,7 +137,7 @@ Die oder der Unabhängige Bundesbeauftragte muss zur Erfüllung ihrer oder seine
 
 (2) Der Anspruch auf Amtsbezüge besteht für die Zeit vom ersten Tag des Kalendermonats, in dem das Amtsverhältnis beginnt, bis zum letzten Tag des Kalendermonats, in dem das Amtsverhältnis endet. Werden die Geschäfte über das Ende des Amtsverhältnisses hinaus noch bis zur Neuwahl weitergeführt, so besteht der Anspruch für die Zeit bis zum letzten Tag des Kalendermonats, in dem die Geschäftsführung endet. Bezieht die oder der Unabhängige Bundesbeauftragte für einen Zeitraum, für den sie oder er Amtsbezüge erhält, ein Einkommen aus einer Verwendung im öffentlichen Dienst, so ruht der Anspruch auf dieses Einkommen bis zur Höhe der Amtsbezüge. Die Amtsbezüge werden monatlich im Voraus gezahlt.
 
-(3) Für Ansprüche auf Beihilfe und Versorgung gelten der § 12 Absatz 6 und die §§ 13 bis 18 und 20 des Bundesministergesetzes entsprechend mit der Maßgabe, dass an die Stelle der vierjährigen Amtszeit nach § 15 Absatz 1 des Bundesministergesetzes eine Amtszeit als Unabhängige Bundesbeauftragte oder Unabhängiger Bundesbeauftragter von fünf Jahren tritt. Ein Anspruch auf Übergangsgeld besteht längstens bis zum Ablauf des Kalendermonats, in dem die für Bundesbeamtinnen und Bundesbeamte geltende Regelaltersgrenze nach § 51 Absatz 1 und 2 des Bundesbeamtengesetzes erreicht wird. Ist § 18 Absatz 2 des Bundesministergesetzes nicht anzuwenden, weil das Beamtenverhältnis einer Bundesbeamtin oder eines Bundesbeamten nach Beendigung des Amtsverhältnisses als Unabhängige Bundesbeauftragte oder Unabhängiger Bundesbeauftragter fortgesetzt wird, so ist die Amtszeit als Unabhängige Bundesbeauftragte oder Unabhängiger Bundesbeauftragter bei der wegen Eintritt oder Versetzung der Bundesbeamtin oder des Bundesbeamten in den Ruhestand durchzuführenden Festsetzung des Ruhegehalts als ruhegehaltfähige Dienstzeit zu berücksichtigen.
+(3) Für Ansprüche auf Beihilfe und Versorgung gelten der § 12 Absatz 6 und die §§ 13 bis 18 und 20 des Bundesministergesetzes entsprechend mit der Maßgabe, dass an die Stelle der vierjährigen Amtszeit nach § 15 Absatz 1 des Bundesministergesetzes eine Amtszeit als Unabhängige Bundesbeauftragte oder Unabhängiger Bundesbeauftragter von fünf Jahren tritt. Ein Anspruch auf Übergangsgeld besteht längstens bis zum Ablauf des Kalendermonats, in dem die für Bundesbeamtinnen und Bundesbeamte geltende Regelaltersgrenze nach § 51 Absatz 1 und 2 des Bundesbeamtengesetzes erreicht wird. Ist § 18 Absatz 2 des Bundesministergesetzes nicht anzuwenden, weil das Beamtenverhältnis einer Bundesbeamtin oder eines Bundesbeamten nach Beendigung des Amtsverhältnisses als Unabhängige Bundesbeauftragte oder Unabhängiger Bundesbeauftragter fortgesetzt wird, so ist die Amtszeit als Unabhängige Bundesbeauftragte oder Unabhängiger Bundesbeauftragter bei der wegen Eintritt oder Versetzung der Bundesbeamtin oder des Bundesbeamten in den Ruhestand durchzuführenden Festsetzung des Ruhegehalts als ruhegehaltfähige Dienstzeit zu berücksichtigen.
 
 (4) Die oder der Unabhängige Bundesbeauftragte erhält Reisekostenvergütung und Umzugskostenvergütung entsprechend den für Bundesbeamtinnen und Bundesbeamte geltenden Vorschriften.
 
@@ -157,11 +159,11 @@ Die oder der Unabhängige Bundesbeauftragte hat der Präsidentin oder dem Präsi
 
 (2) Die oder der Unabhängige Bundesbeauftragte darf während ihrer oder seiner Amtszeit und während einer anschließenden Geschäftsführung keine entgeltlichen oder unentgeltlichen Tätigkeiten ausüben, die mit ihrem oder seinem Amt nicht zu vereinbaren sind. Insbesondere darf sie oder er nicht
 
-1.
+1. ein besoldetes Amt, ein Gewerbe oder einen Beruf ausüben,
 
-2.
+2. dem Vorstand, Aufsichtsrat oder Verwaltungsrat eines auf Erwerb gerichteten Unternehmens oder einer Regierung oder einer gesetzgebenden Körperschaft des Bundes oder eines Landes angehören und
 
-3.
+3. gegen Entgelt außergerichtliche Gutachten abgeben.
 
 ### § 17 — Verschwiegenheitspflicht
 
@@ -175,7 +177,7 @@ Die oder der Unabhängige Bundesbeauftragte hat der Präsidentin oder dem Präsi
 
 (1) Die oder der Unabhängige Bundesbeauftragte ist befugt, personenbezogene Daten zu verarbeiten, soweit dies zur Erfüllung der in § 6 Absatz 1 bezeichneten Aufgaben erforderlich ist.
 
-(2) Abweichend von Artikel 9 Absatz 1 der Verordnung (EU) Nr. 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2; L 74 vom 4.3.2021, S. 35) ist die Verarbeitung besonderer Kategorien personenbezogener Daten zulässig, wenn dies zur Erfüllung der Aufgaben der oder des Unabhängigen Bundesbeauftragten nach § 6 Absatz 1 Nummer 1 und Nummer 3 erforderlich ist. Die oder der Unabhängige Bundesbeauftragte hat hierfür spezifische und angemessene Maßnahmen zur Wahrung der Interessen der betroffenen Person vorzusehen; § 22 Absatz 2 Satz 2 des Bundesdatenschutzgesetzes ist entsprechend anzuwenden.
+(2) Abweichend von Artikel 9 Absatz 1 der Verordnung (EU) Nr. 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2; L 74 vom 4.3.2021, S. 35) ist die Verarbeitung besonderer Kategorien personenbezogener Daten zulässig, wenn dies zur Erfüllung der Aufgaben der oder des Unabhängigen Bundesbeauftragten nach § 6 Absatz 1 Nummer 1 und Nummer 3 erforderlich ist. Die oder der Unabhängige Bundesbeauftragte hat hierfür spezifische und angemessene Maßnahmen zur Wahrung der Interessen der betroffenen Person vorzusehen; § 22 Absatz 2 Satz 2 des Bundesdatenschutzgesetzes ist entsprechend anzuwenden.
 
 (3) Die personenbezogenen Daten nach Absatz 2 sind spätestens fünf Jahre nach ihrer Erhebung zu löschen.
 
@@ -189,9 +191,9 @@ Der Betroffenenrat wird durch die Unabhängige Bundesbeauftragte oder den Unabh�
 
 (1) Der Betroffenenrat nimmt insbesondere folgende Aufgaben wahr:
 
-1.
+1. Vertretung der Belange und Eintreten für die Beteiligung von Menschen, die in ihrer Kindheit oder Jugend sexuelle Gewalt oder Ausbeutung erfahren oder erfahren haben,
 
-2.
+2. Beratung der oder des Unabhängigen Bundesbeauftragten und Begleitung ihrer oder seiner Vorhaben und der Vorhaben der Unabhängigen Aufarbeitungskommission durch kontinuierlichen Austausch auch mit dem Arbeitsstab sowie durch eigene Vorschläge.
 
 (2) Der Betroffenenrat berichtet zum Ende jeder Berufungsphase über seine Tätigkeit.
 
@@ -229,15 +231,15 @@ Die Unabhängige Aufarbeitungskommission wird durch die Unabhängige Bundesbeauf
 
 (1) Die Unabhängige Aufarbeitungskommission fördert, unterstützt, beobachtet und begleitet die individuelle, institutionelle und gesellschaftliche Aufarbeitung von sexueller Gewalt und Ausbeutung gegen Kinder und Jugendliche insbesondere in der Bundesrepublik Deutschland und der ehemaligen Deutschen Demokratischen Republik. Sie nimmt folgende Aufgaben in unabhängiger Weise wahr:
 
-1.
+1. vertrauliche Anhörung von Menschen, die in ihrer Kindheit oder Jugend sexuelle Gewalt oder Ausbeutung erfahren oder erfahren haben oder die sexuelle Gewalt oder Ausbeutung an Kindern und Jugendlichen bezeugen können; die vertraulichen Anhörungen können durch von der Unabhängigen Aufarbeitungskommission beauftragte Personen durchgeführt werden,
 
-2.
+2. öffentliche Anhörung von Menschen, die in ihrer Kindheit oder Jugend sexuelle Gewalt oder Ausbeutung erfahren oder erfahren haben oder die sexuelle Gewalt oder Ausbeutung an Kindern und Jugendlichen bezeugen können,
 
-3.
+3. Beobachtung, Begleitung und Bewertung des Fortschritts institutioneller Aufarbeitungsprozesse in Deutschland,
 
-4.
+4. Initiierung und Durchführung von Forschungs- und Untersuchungsvorhaben, auch unter Verwertung von Ergebnissen der Anhörungen nach den Nummern 1 und 2, sowie
 
-5.
+5. Öffentlichkeitsarbeit.
 
 (2) Die Unabhängige Aufarbeitungskommission wird inhaltlich und organisatorisch durch eine Arbeitseinheit im Arbeitsstab der oder des Unabhängigen Bundesbeauftragten unterstützt.
 
@@ -253,7 +255,7 @@ Die Mitglieder der Unabhängigen Aufarbeitungskommission sind zur Verschwiegenhe
 
 (1) Die Unabhängige Aufarbeitungskommission ist befugt, personenbezogene Daten zu verarbeiten, soweit dies zur Erfüllung der in § 26 Absatz 1 bezeichneten Aufgaben erforderlich ist.
 
-(2) Abweichend von Artikel 9 Absatz 1 der Verordnung (EU) 2016/679 ist die Verarbeitung besonderer Kategorien personenbezogener Daten zulässig, wenn dies zur Erfüllung der Aufgaben der Unabhängigen Aufarbeitungskommission nach § 26 Absatz 1 Satz 2 Nummer 1 und Nummer 4 erforderlich ist. Die Unabhängige Aufarbeitungskommission hat hierfür spezifische und angemessene Maßnahmen zur Wahrung der Interessen der betroffenen Person vorzusehen; § 22 Absatz 2 Satz 2 des Bundesdatenschutzgesetzes ist entsprechend anzuwenden. Die Verarbeitung solcher Daten für Forschungszwecke gemäß § 26 Absatz 1 Satz 2 Nummer 4 erfolgt in pseudonymisierter Form, falls die Verarbeitung anonymisierter Daten nicht gleich geeignet ist, die Forschungszwecke im erheblichen öffentlichen Interesse zu verwirklichen.
+(2) Abweichend von Artikel 9 Absatz 1 der Verordnung (EU) 2016/679 ist die Verarbeitung besonderer Kategorien personenbezogener Daten zulässig, wenn dies zur Erfüllung der Aufgaben der Unabhängigen Aufarbeitungskommission nach § 26 Absatz 1 Satz 2 Nummer 1 und Nummer 4 erforderlich ist. Die Unabhängige Aufarbeitungskommission hat hierfür spezifische und angemessene Maßnahmen zur Wahrung der Interessen der betroffenen Person vorzusehen; § 22 Absatz 2 Satz 2 des Bundesdatenschutzgesetzes ist entsprechend anzuwenden. Die Verarbeitung solcher Daten für Forschungszwecke gemäß § 26 Absatz 1 Satz 2 Nummer 4 erfolgt in pseudonymisierter Form, falls die Verarbeitung anonymisierter Daten nicht gleich geeignet ist, die Forschungszwecke im erheblichen öffentlichen Interesse zu verwirklichen.
 
 (3) Die personenbezogenen Daten nach Absatz 2 sind fünf Jahre nach ihrer Erhebung zu löschen. Sie können für eine angemessene Frist länger gespeichert werden, wenn und soweit dies für die Aufgabenerfüllung gemäß § 26 Absatz 1 Satz 2 Nummer 1 und Nummer 4 erforderlich ist, jedoch nicht länger als dreißig Jahre.
 

@@ -1,5 +1,4 @@
-# Allgemeine Anordnung über die Zuständigkeit des Bundesversicherungsamtes
-auf dem Gebiete des Reisekostenrechts
+# Allgemeine Anordnung über die Zuständigkeit des Bundesversicherungsamtes auf dem Gebiete des Reisekostenrechts
 
 **Abkürzung:** BVARKAnO
 **Ausfertigungsdatum:** 1969-01-02
@@ -15,3 +14,5 @@ Auf Grund der §§ 172 und 174 Abs. 3 des Bundesbeamtengesetzes in der Fassung v
 Diese Anordnung tritt am Tage nach ihrer Veröffentlichung in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Arbeit und Sozialordnung

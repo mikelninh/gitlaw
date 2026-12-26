@@ -2,7 +2,7 @@
 
 **Abkürzung:** BioStoffV 2013
 **Ausfertigungsdatum:** 2013-07-15
-**Stand:** Zuletzt geändert durch Art. 3 V v. 2.12.2024 I Nr. 384
+**Stand:** Zuletzt geändert durch Art. 2 V v. 11.5.2026 I Nr. 136
 
 ---
 
@@ -28,6 +28,8 @@
 
 2. mit Transmissibler Spongiformer Enzephalopathie (TSE) assoziierte Agenzien,
 
+die den Menschen durch Infektionen, infektionsbedingte akute oder chronische Krankheiten, Toxinbildung oder sensibilisierende Wirkungen gefährden können.
+
 (2) Den Biostoffen gleichgestellt sind
 
 1. Ektoparasiten, die beim Menschen eigenständige Erkrankungen verursachen oder sensibilisierende oder toxische Wirkungen hervorrufen können,
@@ -40,7 +42,7 @@
 
 (5) Toxine im Sinne von Absatz 1 sind Stoffwechselprodukte oder Zellbestandteile von Biostoffen, die infolge von Einatmen, Verschlucken oder Aufnahme über die Haut beim Menschen toxische Wirkungen hervorrufen und dadurch akute oder chronische Gesundheitsschäden oder den Tod bewirken können.
 
-(6) Biostoffe der Risikogruppe 3, die mit (**) gekennzeichnet sind, sind solche Biostoffe, bei denen das Infektionsrisiko für Beschäftigte begrenzt ist, weil eine Übertragung über den Luftweg normalerweise nicht erfolgen kann. Diese Biostoffe sind in Anhang III der Richtlinie 2000/54/EG des Europäischen Parlaments und des Rates vom 18. September 2000 über den Schutz der Arbeitnehmer gegen Gefährdung durch biologische Arbeitsstoffe bei der Arbeit (ABl. L 262 vom 17.10.2000, S. 21) sowie in den Bekanntmachungen nach § 19 Absatz 4 Nummer 1 entsprechend aufgeführt.
+(6) Biostoffe der Risikogruppe 3, die mit (**) gekennzeichnet sind, sind solche Biostoffe, bei denen das Infektionsrisiko für Beschäftigte begrenzt ist, weil eine Übertragung über den Luftweg normalerweise nicht erfolgen kann. Diese Biostoffe sind in Anhang III der Richtlinie 2000/54/EG in der Fassung vom 18. September 2000 sowie in den Bekanntmachungen nach § 19 Absatz 4 Nummer 1 entsprechend aufgeführt.
 
 (7) Tätigkeiten sind
 
@@ -56,6 +58,8 @@
 
 3. die Exposition der Beschäftigten im Normalbetrieb hinreichend bekannt oder abschätzbar ist.
 
+Nicht gezielte Tätigkeiten liegen vor, wenn mindestens eine Voraussetzung nach Satz 1 nicht vorliegt. Dies ist insbesondere bei Tätigkeiten nach Absatz 7 Nummer 2 gegeben.
+
 (9) Beschäftigte sind Personen, die nach § 2 Absatz 2 des Arbeitsschutzgesetzes als solche bestimmt sind. Den Beschäftigten stehen folgende Personen gleich, sofern sie Tätigkeiten mit Biostoffen durchführen:
 
 1. Schülerinnen und Schüler,
@@ -65,6 +69,8 @@
 3. sonstige Personen, insbesondere in wissenschaftlichen Einrichtungen und in Einrichtungen des Gesundheitsdienstes Tätige,
 
 4. in Heimarbeit Beschäftigte nach § 1 Absatz 1 des Heimarbeitsgesetzes.
+
+Auf Schülerinnen und Schüler, Studierende sowie sonstige Personen nach Nummer 3 finden die Regelungen dieser Verordnung über die Beteiligung der Vertretungen keine Anwendung.
 
 (10) Arbeitgeber ist, wer nach § 2 Absatz 3 des Arbeitsschutzgesetzes als solcher bestimmt ist. Dem Arbeitgeber stehen gleich
 
@@ -94,9 +100,9 @@
 
 4. Risikogruppe 4: Biostoffe, die eine schwere Krankheit beim Menschen hervorrufen und eine ernste Gefahr für Beschäftigte darstellen; die Gefahr einer Verbreitung in der Bevölkerung ist unter Umständen groß; normalerweise ist eine wirksame Vorbeugung oder Behandlung nicht möglich.
 
-(2) Für die Einstufung der Biostoffe in die Risikogruppen 2 bis 4 gilt Anhang III der Richtlinie 2000/54/EG des Europäischen Parlaments und des Rates vom 18. September 2000 über den Schutz der Arbeitnehmer gegen Gefährdung durch biologische Arbeitsstoffe bei der Arbeit (ABl. L 262 vom 17.10.2000, S. 21). Wird dieser Anhang im Verfahren nach Artikel 19 dieser Richtlinie an den technischen Fortschritt angepasst, so kann die geänderte Fassung bereits ab ihrem Inkrafttreten angewendet werden. Sie ist nach Ablauf der festgelegten Umsetzungsfrist anzuwenden.
+(2) Für die Einstufung der Biostoffe in die Risikogruppen 2 bis 4 gilt Anhang III der Richtlinie 2000/54/EG in der Fassung vom 18. September 2000. Wird dieser Anhang im Verfahren nach Artikel 19 dieser Richtlinie an den technischen Fortschritt angepasst, so kann die geänderte Fassung bereits ab ihrem Inkrafttreten angewendet werden. Sie ist nach Ablauf der festgelegten Umsetzungsfrist anzuwenden.
 
-(3) Ist ein Biostoff nicht nach Absatz 2 eingestuft, kann das Bundesministerium für Arbeit und Soziales nach Beratung durch den Ausschuss nach § 19 die Einstufung in eine Risikogruppe nach Absatz 1 vornehmen. Die Einstufungen werden im Gemeinsamen Ministerialblatt bekannt gegeben. Der Arbeitgeber hat diese Einstufungen zu beachten.
+(3) Ist ein Biostoff nicht nach Absatz 2 eingestuft, kann das Bundesministerium für Arbeit und Soziales nach Beratung durch den Ausschuss nach § 19 die Einstufung in eine Risikogruppe nach Absatz 1 vornehmen. Der Arbeitgeber hat diese Einstufungen zu beachten. Die Fundstellen, die die Listen mit den Einstufungen enthalten, werden im Gemeinsamen Ministerialblatt bekannt gegeben.
 
 (4) Liegt für einen Biostoff weder eine Einstufung nach Absatz 2 noch eine nach Absatz 3 vor, hat der Arbeitgeber, der eine gezielte Tätigkeit mit diesem Biostoff beabsichtigt, diesen in eine der Risikogruppen nach Absatz 1 einzustufen. Dabei hat der Arbeitgeber Folgendes zu beachten:
 
@@ -118,6 +124,8 @@
 
 2. die Prüfung von Funktion und Wirksamkeit der Schutzmaßnahmen ergeben hat, dass die festgelegten Schutzmaßnahmen nicht wirksam sind.
 
+Ansonsten hat der Arbeitgeber die Gefährdungsbeurteilung mindestens jedes zweite Jahr zu überprüfen und bei Bedarf zu aktualisieren. Ergibt die Überprüfung, dass eine Aktualisierung der Gefährdungsbeurteilung nicht erforderlich ist, so hat der Arbeitgeber dies unter Angabe des Datums der Überprüfung in der Dokumentation nach § 7 zu vermerken.
+
 (3) Für die Gefährdungsbeurteilung hat der Arbeitgeber insbesondere Folgendes zu ermitteln:
 
 1. Identität, Risikogruppeneinstufung und Übertragungswege der Biostoffe, deren mögliche sensibilisierende und toxische Wirkungen und Aufnahmepfade, soweit diese Informationen ermittelt werden können,
@@ -128,7 +136,13 @@
 
 4. Möglichkeit des Einsatzes von Biostoffen, Arbeitsverfahren oder Arbeitsmitteln, die zu keiner oder einer geringeren Gefährdung der Beschäftigten führen würden (Substitutionsprüfung),
 
-5. tätigkeitsbezogene Erkenntnisse a)über Belastungs- und Expositionssituationen, einschließlich psychischer Belastungen,b)über bekannte Erkrankungen und die zu ergreifenden Gegenmaßnahmen,c)aus der arbeitsmedizinischen Vorsorge. über Belastungs- und Expositionssituationen, einschließlich psychischer Belastungen, über bekannte Erkrankungen und die zu ergreifenden Gegenmaßnahmen, aus der arbeitsmedizinischen Vorsorge.
+5. tätigkeitsbezogene Erkenntnisse
+
+a) über Belastungs- und Expositionssituationen, einschließlich psychischer Belastungen,
+
+b) über bekannte Erkrankungen und die zu ergreifenden Gegenmaßnahmen,
+
+c) aus der arbeitsmedizinischen Vorsorge.
 
 (4) Der Arbeitgeber hat auf der Grundlage der nach Absatz 3 ermittelten Informationen die Infektionsgefährdung und die Gefährdungen durch sensibilisierende oder toxische Wirkungen unabhängig voneinander zu beurteilen. Diese Einzelbeurteilungen sind zu einer Gesamtbeurteilung zusammenzuführen, auf deren Grundlage die Schutzmaßnahmen festzulegen und zu ergreifen sind. Dies gilt auch, wenn bei einer Tätigkeit mehrere Biostoffe gleichzeitig auftreten oder verwendet werden.
 
@@ -142,7 +156,15 @@
 
 1. bei gezielten Tätigkeiten nach der Risikogruppe des ermittelten Biostoffs; werden Tätigkeiten mit mehreren Biostoffen ausgeübt, so richtet sich die Schutzstufenzuordnung nach dem Biostoff mit der höchsten Risikogruppe,
 
-2. bei nicht gezielten Tätigkeiten nach der Risikogruppe des Biostoffs, der aufgrund a)der Wahrscheinlichkeit seines Auftretens,b)der Art der Tätigkeit,c)der Art, Dauer, Höhe und Häufigkeit der ermittelten Expositionden Grad der Infektionsgefährdung der Beschäftigten bestimmt. der Wahrscheinlichkeit seines Auftretens, der Art der Tätigkeit, der Art, Dauer, Höhe und Häufigkeit der ermittelten Exposition
+2. bei nicht gezielten Tätigkeiten nach der Risikogruppe des Biostoffs, der aufgrund
+
+a) der Wahrscheinlichkeit seines Auftretens,
+
+b) der Art der Tätigkeit,
+
+c) der Art, Dauer, Höhe und Häufigkeit der ermittelten Exposition
+
+den Grad der Infektionsgefährdung der Beschäftigten bestimmt.
 
 ### § 6 — Tätigkeiten ohne Schutzstufenzuordnung
 
@@ -177,6 +199,8 @@
 1. den Beschäftigten die sie betreffenden Angaben in dem Verzeichnis zugänglich zu machen; der Schutz der personenbezogenen Daten ist zu gewährleisten,
 
 2. bei Beendigung des Beschäftigungsverhältnisses dem Beschäftigten einen Auszug über die ihn betreffenden Angaben des Verzeichnisses auszuhändigen; der Nachweis über die Aushändigung ist vom Arbeitgeber wie Personalunterlagen aufzubewahren.
+
+Das Verzeichnis über die Beschäftigten kann zusammen mit dem Biostoffverzeichnis nach Absatz 2 geführt werden.
 
 (4) Auf die Dokumentation der Angaben nach Absatz 1 Satz 2 Nummer 2 und 5 sowie auf das Verzeichnis nach Absatz 2 kann verzichtet werden, wenn ausschließlich Tätigkeiten mit Biostoffen der Risikogruppe 1 ohne sensibilisierende oder toxische Wirkungen durchgeführt werden.
 
@@ -254,7 +278,11 @@
 
 (1) Zusätzlich zu den Schutzmaßnahmen nach § 9 hat der Arbeitgeber vor Aufnahme der Tätigkeiten der Schutzstufe 2, 3 oder 4 in Laboratorien, in der Versuchstierhaltung oder in der Biotechnologie
 
-1. entsprechend der Schutzstufenzuordnung a)geeignete räumliche Schutzstufenbereiche festzulegen und mit der Schutzstufenbezeichnung sowie mit dem Symbol für Biogefährdung nach Anhang I zu kennzeichnen,b)die Schutzmaßnahmen nach Anhang II oder III zu ergreifen; die als empfohlen bezeichneten Schutzmaßnahmen sind zu ergreifen, wenn dadurch die Gefährdung der Beschäftigten verringert werden kann, geeignete räumliche Schutzstufenbereiche festzulegen und mit der Schutzstufenbezeichnung sowie mit dem Symbol für Biogefährdung nach Anhang I zu kennzeichnen, die Schutzmaßnahmen nach Anhang II oder III zu ergreifen; die als empfohlen bezeichneten Schutzmaßnahmen sind zu ergreifen, wenn dadurch die Gefährdung der Beschäftigten verringert werden kann,
+1. entsprechend der Schutzstufenzuordnung
+
+a) geeignete räumliche Schutzstufenbereiche festzulegen und mit der Schutzstufenbezeichnung sowie mit dem Symbol für Biogefährdung nach Anhang I zu kennzeichnen,
+
+b) die Schutzmaßnahmen nach Anhang II oder III zu ergreifen; die als empfohlen bezeichneten Schutzmaßnahmen sind zu ergreifen, wenn dadurch die Gefährdung der Beschäftigten verringert werden kann,
 
 2. gebrauchte spitze und scharfe Arbeitsmittel entsprechend der Anforderung nach § 11 Absatz 4 sicher zu entsorgen,
 
@@ -262,11 +290,21 @@
 
 (2) Der Arbeitgeber hat vor Aufnahme von Tätigkeiten der Schutzstufe 3 oder 4 eine Person zu benennen, die zuverlässig ist und über eine Fachkunde verfügt, die der hohen Gefährdung entspricht. Er hat diese Person mit folgenden Aufgaben zu beauftragen:
 
-1. Beratung bei a)der Gefährdungsbeurteilung nach § 4,b)sonstigen sicherheitstechnisch relevanten Fragestellungen, der Gefährdungsbeurteilung nach § 4, sonstigen sicherheitstechnisch relevanten Fragestellungen,
+1. Beratung bei
 
-2. Unterstützung bei der a)Kontrolle der Wirksamkeit der Schutzmaßnahmen,b)Durchführung der Unterweisung nach § 14 Absatz 2, Kontrolle der Wirksamkeit der Schutzmaßnahmen, Durchführung der Unterweisung nach § 14 Absatz 2,
+a) der Gefährdungsbeurteilung nach § 4,
+
+b) sonstigen sicherheitstechnisch relevanten Fragestellungen,
+
+2. Unterstützung bei der
+
+a) Kontrolle der Wirksamkeit der Schutzmaßnahmen,
+
+b) Durchführung der Unterweisung nach § 14 Absatz 2,
 
 3. Überprüfung der Einhaltung der Schutzmaßnahmen.
+
+Der Arbeitgeber hat die Aufgaben und die Befugnisse dieser Person schriftlich festzulegen. Sie darf wegen der Erfüllung der ihr übertragenen Aufgaben nicht benachteiligt werden. Ihr ist für die Durchführung der Aufgaben ausreichend Zeit zur Verfügung zu stellen. Satz 1 gilt nicht für Tätigkeiten mit Biostoffen der Risikogruppe 3, die mit (**) gekennzeichnet sind.
 
 ### § 11 — Zusätzliche Schutzmaßnahmen und Anforderungen in Einrichtungen des Gesundheitsdienstes
 
@@ -310,6 +348,8 @@ Die Verordnung zur arbeitsmedizinischen Vorsorge in der jeweils geltenden Fassun
 
 4. dass getestet wird, ob bei Betriebsstörungen oder Unfällen die verwendeten Biostoffe in die Arbeitsumgebung gelangt sind, soweit dies technisch möglich ist und validierte Testverfahren bestehen.
 
+Die Festlegungen sind gemäß § 14 Absatz 1 Satz 4 Nummer 3 ein Bestandteil der Betriebsanweisung.
+
 (2) Der Arbeitgeber hat die Beschäftigten über die festgelegten Maßnahmen und ihre Anwendung zu informieren. Tritt eine Betriebsstörung oder ein Unfall im Sinne von Absatz 1 Satz 1 ein, so hat der Arbeitgeber unverzüglich die gemäß Absatz 1 Satz 2 festgelegten Maßnahmen zu ergreifen. Dabei dürfen im Gefahrenbereich nur die Personen verbleiben, die erforderlich sind, um die in Absatz 1 genannten Ziele zu erreichen.
 
 (3) Vor Aufnahme von Tätigkeiten der Schutzstufe 3 oder 4 in Laboratorien, in der Versuchstierhaltung, in der Biotechnologie sowie vor Aufnahme von Tätigkeiten der Schutzstufe 4 in Einrichtungen des Gesundheitsdienstes hat der Arbeitgeber ergänzend zu den Festlegungen nach Absatz 1 einen innerbetrieblichen Plan darüber zu erstellen, wie Gefahren abzuwehren sind, die beim Versagen einer Einschließungsmaßnahme durch eine Freisetzung von Biostoffen auftreten können. Darin hat er die spezifischen Gefahren und die Namen der für die innerbetrieblichen Rettungsmaßnahmen zuständigen Personen festzulegen. Die Festlegungen sind regelmäßig zu aktualisieren. Satz 1 gilt nicht für Tätigkeiten mit Biostoffen der Risikogruppe 3, die mit (**) gekennzeichnet sind.
@@ -322,13 +362,25 @@ Die Verordnung zur arbeitsmedizinischen Vorsorge in der jeweils geltenden Fassun
 
 (1) Der Arbeitgeber hat auf der Grundlage der Gefährdungsbeurteilung nach § 4 vor Aufnahme der Tätigkeit eine schriftliche Betriebsanweisung arbeitsbereichs- und biostoffbezogen zu erstellen. Satz 1 gilt nicht, wenn ausschließlich Tätigkeiten mit Biostoffen der Risikogruppe 1 ohne sensibilisierende oder toxische Wirkungen ausgeübt werden. Die Betriebsanweisung ist den Beschäftigten zur Verfügung zu stellen. Sie muss in einer für die Beschäftigten verständlichen Form und Sprache verfasst sein und insbesondere folgende Informationen enthalten:
 
-1. die mit den vorgesehenen Tätigkeiten verbundenen Gefahren für die Beschäftigten, insbesondere zu a)der Art der Tätigkeit,b)den am Arbeitsplatz verwendeten oder auftretenden, tätigkeitsrelevanten Biostoffen einschließlich der Risikogruppe, Übertragungswege und gesundheitlichen Wirkungen, der Art der Tätigkeit, den am Arbeitsplatz verwendeten oder auftretenden, tätigkeitsrelevanten Biostoffen einschließlich der Risikogruppe, Übertragungswege und gesundheitlichen Wirkungen,
+1. die mit den vorgesehenen Tätigkeiten verbundenen Gefahren für die Beschäftigten, insbesondere zu
 
-2. Informationen über Schutzmaßnahmen und Verhaltensregeln, die die Beschäftigten zu ihrem eigenen Schutz und zum Schutz anderer Beschäftigter am Arbeitsplatz durchzuführen oder einzuhalten haben; dazu gehören insbesondere a)innerbetriebliche Hygienevorgaben,b)Informationen über Maßnahmen, die zur Verhütung einer Exposition zu ergreifen sind, einschließlich der richtigen Verwendung scharfer oder spitzer medizinischer Instrumente,c)Informationen zum Tragen, Verwenden und Ablegen persönlicher Schutzausrüstung einschließlich Schutzkleidung, innerbetriebliche Hygienevorgaben, Informationen über Maßnahmen, die zur Verhütung einer Exposition zu ergreifen sind, einschließlich der richtigen Verwendung scharfer oder spitzer medizinischer Instrumente, Informationen zum Tragen, Verwenden und Ablegen persönlicher Schutzausrüstung einschließlich Schutzkleidung,
+a) der Art der Tätigkeit,
+
+b) den am Arbeitsplatz verwendeten oder auftretenden, tätigkeitsrelevanten Biostoffen einschließlich der Risikogruppe, Übertragungswege und gesundheitlichen Wirkungen,
+
+2. Informationen über Schutzmaßnahmen und Verhaltensregeln, die die Beschäftigten zu ihrem eigenen Schutz und zum Schutz anderer Beschäftigter am Arbeitsplatz durchzuführen oder einzuhalten haben; dazu gehören insbesondere
+
+a) innerbetriebliche Hygienevorgaben,
+
+b) Informationen über Maßnahmen, die zur Verhütung einer Exposition zu ergreifen sind, einschließlich der richtigen Verwendung scharfer oder spitzer medizinischer Instrumente,
+
+c) Informationen zum Tragen, Verwenden und Ablegen persönlicher Schutzausrüstung einschließlich Schutzkleidung,
 
 3. Anweisungen zum Verhalten und zu Maßnahmen bei Verletzungen, bei Unfällen und Betriebsstörungen sowie zu deren innerbetrieblicher Meldung und zur Ersten Hilfe,
 
 4. Informationen zur sachgerechten Inaktivierung oder Entsorgung von Biostoffen und kontaminierten Gegenständen, Materialien oder Arbeitsmitteln.
+
+Die Betriebsanweisung muss bei jeder maßgeblichen Veränderung der Arbeitsbedingungen aktualisiert werden.
 
 (2) Der Arbeitgeber hat sicherzustellen, dass die Beschäftigten auf der Grundlage der jeweils aktuellen Betriebsanweisung nach Absatz 1 Satz 1 über alle auftretenden Gefährdungen und erforderlichen Schutzmaßnahmen mündlich unterwiesen werden. Die Unterweisung ist so durchzuführen, dass bei den Beschäftigten ein Sicherheitsbewusstsein geschaffen wird. Die Beschäftigten sind auch über die Voraussetzungen zu informieren, unter denen sie Anspruch auf arbeitsmedizinische Vorsorge nach der Verordnung zur arbeitsmedizinischen Vorsorge haben. Im Rahmen der Unterweisung ist auch eine allgemeine arbeitsmedizinische Beratung durchzuführen mit Hinweisen zu besonderen Gefährdungen zum Beispiel bei verminderter Immunabwehr. Soweit erforderlich ist bei der Beratung die Ärztin oder der Arzt nach § 7 Absatz 1 der Verordnung zur arbeitsmedizinischen Vorsorge zu beteiligen.
 
@@ -362,11 +414,17 @@ Die Verordnung zur arbeitsmedizinischen Vorsorge in der jeweils geltenden Fassun
 
 5. Beschreibung der vorgesehenen Tätigkeiten,
 
-6. Ergebnis der Gefährdungsbeurteilung unter Angabe a)der eingesetzten oder vorkommenden Biostoffe und der Schutzstufe der Tätigkeit,b)der baulichen, technischen, organisatorischen und persönlichen Schutzmaßnahmen einschließlich der Angaben zur geplanten Wartung und Instandhaltung der baulichen und technischen Maßnahmen, der eingesetzten oder vorkommenden Biostoffe und der Schutzstufe der Tätigkeit, der baulichen, technischen, organisatorischen und persönlichen Schutzmaßnahmen einschließlich der Angaben zur geplanten Wartung und Instandhaltung der baulichen und technischen Maßnahmen,
+6. Ergebnis der Gefährdungsbeurteilung unter Angabe
+
+a) der eingesetzten oder vorkommenden Biostoffe und der Schutzstufe der Tätigkeit,
+
+b) der baulichen, technischen, organisatorischen und persönlichen Schutzmaßnahmen einschließlich der Angaben zur geplanten Wartung und Instandhaltung der baulichen und technischen Maßnahmen,
 
 7. Plan nach § 13 Absatz 3,
 
 8. Informationen über die Abfall- und Abwasserentsorgung.
+
+Bei Bedarf kann die zuständige Behörde weitere Unterlagen anfordern. Erfolgt die Antragstellung elektronisch, kann die zuständige Behörde Mehrfertigungen sowie die Übermittlung der dem Antrag beizufügenden Unterlagen auch in schriftlicher Form verlangen.
 
 (4) Die Erlaubnis ist zu erteilen, wenn die Anforderungen dieser Verordnung erfüllt werden, die erforderlich sind, um den Schutz der Beschäftigten und anderer Personen vor den Gefährdungen durch Biostoffe sicherzustellen.
 
@@ -374,7 +432,13 @@ Die Verordnung zur arbeitsmedizinischen Vorsorge in der jeweils geltenden Fassun
 
 (1) Der Arbeitgeber hat der zuständigen Behörde nach Maßgabe der Absätze 2 und 3 anzuzeigen:
 
-1. die erstmalige Aufnahme a)gezielter Tätigkeiten mit Biostoffen der Risikogruppe 2 sowie mit Biostoffen der Risikogruppe 3, die mit (**) gekennzeichnet sind,b)nicht gezielter Tätigkeiten der Schutzstufe 2 mit Biostoffen der Risikogruppe 3 einschließlich solcher, die mit (**) gekennzeichnet sind, sofern die Tätigkeiten auf diese Biostoffe ausgerichtet sind und regelmäßig durchgeführt werden sollen,in Laboratorien, in der Versuchstierhaltung und in der Biotechnologie, gezielter Tätigkeiten mit Biostoffen der Risikogruppe 2 sowie mit Biostoffen der Risikogruppe 3, die mit (**) gekennzeichnet sind, nicht gezielter Tätigkeiten der Schutzstufe 2 mit Biostoffen der Risikogruppe 3 einschließlich solcher, die mit (**) gekennzeichnet sind, sofern die Tätigkeiten auf diese Biostoffe ausgerichtet sind und regelmäßig durchgeführt werden sollen,
+1. die erstmalige Aufnahme
+
+a) gezielter Tätigkeiten mit Biostoffen der Risikogruppe 2 sowie mit Biostoffen der Risikogruppe 3, die mit (**) gekennzeichnet sind,
+
+b) nicht gezielter Tätigkeiten der Schutzstufe 2 mit Biostoffen der Risikogruppe 3 einschließlich solcher, die mit (**) gekennzeichnet sind, sofern die Tätigkeiten auf diese Biostoffe ausgerichtet sind und regelmäßig durchgeführt werden sollen,
+
+in Laboratorien, in der Versuchstierhaltung und in der Biotechnologie,
 
 2. jede Änderung der erlaubten oder angezeigten Tätigkeiten, wenn diese für die Sicherheit und den Gesundheitsschutz bedeutsam sind, zum Beispiel Tätigkeiten, die darauf abzielen, die Virulenz des Biostoffs zu erhöhen oder die Aufnahme von Tätigkeiten mit weiteren Biostoffen der Risikogruppe 3 oder 4,
 
@@ -447,6 +511,8 @@ Die zuständige Behörde kann auf schriftlichen oder elektronischen Antrag des A
 3. wissenschaftliche Bewertungen von Biostoffen vorzunehmen und deren Einstufung in Risikogruppen vorzuschlagen,
 
 4. das Bundesministerium für Arbeit und Soziales in Fragen der biologischen Sicherheit, insbesondere zu epidemischen Lagen von nationaler Tragweite im Sinne von § 5 Absatz 1 Satz 6 des Infektionsschutzgesetzes vom 20. Juli 2000 (BGBl. I S. 1045) in der am 31. März 2021 geltenden Fassung, zu beraten.
+
+Das Arbeitsprogramm des Ausschusses wird mit dem Bundesministerium für Arbeit und Soziales abgestimmt. Der Ausschuss arbeitet eng mit den anderen Ausschüssen beim Bundesministerium für Arbeit und Soziales zusammen.
 
 (4) Nach Prüfung kann das Bundesministerium für Arbeit und Soziales
 
@@ -534,14 +600,65 @@ Bei Tätigkeiten, die vor dem 23. Juli 2013 aufgenommen worden sind, besteht kei
 
 2. die der Anzeige zugrundeliegenden baulichen, technischen und organisatorischen Bedingungen nach dem 30. September 2021 nicht wesentlich verändert wurden.
 
+Die Anzeigepflicht nach § 16 Absatz 1 Nummer 4 bleibt unberührt.
+
 ### Anhang I — Symbol für Biogefährdung
+
+(Fundstelle: BGBl. I 2013, 2525)
+
+[Abbildung: siehe amtliche Fassung]
 
 ### Anhang II — Zusätzliche Schutzmaßnahmen bei Tätigkeiten in Laboratorien und vergleichbaren Einrichtungen sowie in der Versuchstierhaltung
 
-1. Der Schutzstufenbereich ist von anderen Schutzstufen- oder Arbeitsbereichen in demselben Gebäude abzugrenzen.
+(Fundstelle: BGBl. I 2013, 2526 – 2527)
+
+| A Schutzmaßnahmen | B Schutzstufen |  |  |
+| --- | --- | --- | --- |
+| 2 | 3 | 4 |  |
+| 1. Der Schutzstufenbereich ist von anderen Schutzstufen- oder Arbeitsbereichen in demselben Gebäude abzugrenzen. | empfohlen | verbindlich | verbindlich |
+| 2. Der Schutzstufenbereich muss als Zugang eine Schleuse mit gegeneinander verriegelbaren Türen haben. | nein | verbindlich, wenn die Übertragung über die Luft erfolgen kann | verbindlich |
+| 3. Der Zugang zum Schutzstufenbereich ist auf benannte Beschäftigte zu beschränken. | verbindlich bei gelisteten humanpathogenen Biostoffen mit Zugangskontrolle | verbindlich mit Zugangskontrolle | verbindlich mit Zugangskontrolle |
+| 4. Im Schutzstufenbereich muss ein ständiger Unterdruck aufrechterhalten werden. | nein | verbindlich alarmüberwacht, wenn die Übertragung über die Luft erfolgen kann | verbindlich alarmüberwacht |
+| 5. Zu- und Abluft müssen durch Hochleistungsschwebstoff-Filter oder eine vergleichbare Vorrichtung geführt werden. | nein | verbindlich für Abluft, wenn die Übertragung über die Luft erfolgen kann | verbindlich für Zu- und Abluft |
+| 6. Der Schutzstufenbereich muss zum Zweck der Begasung abdichtbar sein. | nein | verbindlich, wenn die Übertragung über die Luft erfolgen kann | verbindlich |
+| 7. Eine mikrobiologische Sicherheitswerkbank oder eine technische Einrichtung mit gleichwertigem Schutzniveau muss verwendet werden. | verbindlich für Tätigkeiten mit Aerosolbildung | verbindlich | verbindlich |
+| 8. Jeder Schutzstufenbereich muss über eine eigene Ausrüstung verfügen. | empfohlen | verbindlich | verbindlich |
+| 9. Jeder Schutzstufenbereich muss über einen Autoklaven oder eine gleichwertige Sterilisationseinheit verfügen. | empfohlen | verbindlich, wenn die Übertragung über die Luft erfolgen kann | verbindlich |
+| 10. Kontaminierte Prozessabluft darf nicht in den Arbeitsbereich abgegeben werden. | verbindlich | verbindlich | verbindlich |
+| 11. Wirksame Desinfektions- und Inaktivierungsverfahren sind festzulegen. | verbindlich | verbindlich | verbindlich |
+| 12. Die jeweils genannten Flächen müssen wasserundurchlässig und leicht zu reinigen sein. | Werkbänke, Fußböden | Werkbänke, Fußböden sowie andere Flächen, die aufgrund der Gefährdungsbeurteilung festzulegen sind | Werkbänke, Wände, Fußböden und Decken |
+| 13. Oberflächen müssen beständig gegen die verwendeten Chemikalien und Desinfektionsmittel sein. | verbindlich | verbindlich | verbindlich |
+| 14. Dekontaminations- und Wascheinrichtungen für die Beschäftigten müssen vorhanden sein. | verbindlich | verbindlich | verbindlich |
+| 15. Beschäftigte müssen vor dem Verlassen des Schutzstufenbereichs duschen. | nein | empfohlen | verbindlich |
+| 16. Kontaminierte feste und flüssige Abfälle sind vor der endgültigen Entsorgung mittels erprobter physikalischer oder chemischer Verfahren zu inaktivieren. | verbindlich, wenn keine sachgerechte Auftragsentsorgung erfolgt | verbindlich, wenn die Übertragung über die Luft erfolgen kann; ansonsten grundsätzlich verbindlich, nur in ausreichend begründeten Einzelfällen ist eine sachgerechte Auftragsentsorgung möglich | verbindlich |
+| 17. Abwässer sind mittels erprobter physikalischer oder chemischer Verfahren vor der endgültigen Entsorgung zu inaktivieren. | nein für Handwasch- und Duschwasser oder vergleichbare Abwässer | empfohlen für Handwasch- und Duschwasser | verbindlich |
+| 18. Ein Sichtfenster oder eine vergleichbare Vorrichtung zur Einsicht in den Arbeitsbereich ist vorzusehen. | verbindlich | verbindlich | verbindlich |
+| 19. Bei Alleinarbeit ist eine Notrufmöglichkeit vorzusehen. | empfohlen | verbindlich | verbindlich |
+| 20. Fenster dürfen nicht zu öffnen sein. | nein; Fenster müssen während der Tätigkeit geschlossen sein | verbindlich | verbindlich |
+| 21. Für sicherheitsrelevante Einrichtungen ist eine Notstromversorgung vorzusehen. | empfohlen | verbindlich | verbindlich |
+| 22. Biostoffe sind unter Verschluss aufzubewahren. | verbindlich bei gelisteten humanpathogenen Biostoffen | verbindlich bei gelisteten humanpathogenen Biostoffen | verbindlich |
+| 23. Eine wirksame Kontrolle von Vektoren (zum Beispiel von Nagetieren und Insekten) ist durchzuführen. | empfohlen | verbindlich | verbindlich |
+| 24. Sichere Entsorgung von infizierten Tierkörpern, zum Beispiel durch thermische Inaktivierung, Verbrennungsanlagen für Tierkörper oder andere geeignete Einrichtungen zur Sterilisation/Inaktivierung. | verbindlich | verbindlich | verbindlich vor Ort |
+
+Anmerkung: Gemäß § 10 Absatz 1 sind die als empfohlen bezeichneten Schutzmaßnahmen dann zu ergreifen, wenn dadurch die Gefährdung der Beschäftigten verringert werden kann.
+
+In Anhang I der Verordnung (EU) 2021/821 in der Fassung vom 8. September 2025, unter 1C351 gelistete human- und tierpathogene Erreger sowie „Toxine“ und unter 1C353 aufgeführte genetisch modifizierte Organismen.
 
 ### Anhang III — Zusätzliche Schutzmaßnahmen bei Tätigkeiten in der Biotechnologie
 
+(Fundstelle: BGBl. I 2013, 2528)
+
 Es gelten die Anforderungen nach Anhang II. Für Tätigkeiten mit Biostoffen in bioverfahrenstechnischen Apparaturen, zum Beispiel Bioreaktoren und Separatoren, gilt darüber hinaus:
 
-1. Die Apparatur muss den Prozess physisch von der Umwelt trennen.
+| A Schutzmaßnahmen | B Schutzstufen |  |  |
+| --- | --- | --- | --- |
+| 2 | 3 | 4 |  |
+| 1. Die Apparatur muss den Prozess physisch von der Umwelt trennen. | verbindlich | verbindlich | verbindlich |
+| 2. Die Apparatur oder eine vergleichbare Anlage muss innerhalb eines entsprechenden Schutzstufenbereichs liegen. | verbindlich | verbindlich | verbindlich |
+| 3. Die Prozessabluft der Apparatur muss so behandelt werden, dass ein Freisetzen von Biostoffen | minimiert wird. | verhindert wird. | zuverlässig verhindert wird. |
+| 4. Das Öffnen der Apparatur zum Beispiel zur Probenahme, zum Hinzufügen von Substanzen oder zur Übertragung von Biostoffen muss so durchgeführt werden, dass ein Freisetzen von Biostoffen | minimiert wird. | verhindert wird. | zuverlässig verhindert wird. |
+| 5. Kulturflüssigkeiten dürfen zur Weiterverarbeitung nur aus der Apparatur entnommen werden, wenn die Entnahme in einem geschlossenen System erfolgt oder die Biostoffe durch wirksame physikalische oder chemische Verfahren inaktiviert worden sind. | verbindlich | verbindlich | verbindlich |
+| 6. Dichtungen an der Apparatur müssen so beschaffen sein, dass ein unbeabsichtigtes Freisetzen von Biostoffen | minimiert wird. | verhindert wird. | zuverlässig verhindert wird. |
+| 7. Der gesamte Inhalt der Apparatur muss aufgefangen werden können. | verbindlich | verbindlich | verbindlich |
+
+Anmerkung: Gemäß § 10 Absatz 1 sind die als empfohlen bezeichneten Schutzmaßnahmen dann zu ergreifen, wenn dadurch die Gefährdung der Beschäftigten verringert werden kann.

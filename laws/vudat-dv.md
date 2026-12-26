@@ -2,7 +2,7 @@
 
 **Abkürzung:** VUDat-DV
 **Ausfertigungsdatum:** 2011-12-21
-**Stand:** Zuletzt geändert durch Art. 30 G v. 2.3.2023 I Nr. 56
+**Stand:** Zuletzt geändert durch Art. 1 V v. 5.3.2026 I Nr. 63
 
 ---
 
@@ -38,7 +38,23 @@ Das Bundesamt für Logistik und Mobilität (Bundesamt) betreibt die Verkehrsunte
 
 9. Anzahl der eingesetzten Kraftomnibusse,
 
-10. Art, Anzahl, Nummer und aktueller Status, der erteilten a)Erlaubnisse nach § 3 des Güterkraftverkehrsgesetzes in der am 26. Februar 2026 geltenden Fassung,b)Gemeinschaftslizenzen nach Artikel 4 der Verordnung (EG) Nr. 1072/2009 in der Fassung vom 15. Juli 2020,c)Gemeinschaftslizenzen nach Artikel 4 Absatz 1 der Verordnung (EG) Nr. 1073/2009 in der Fassung vom 13. Mai 2013,d)CEMT-Genehmigungen im Sinne des § 1 Absatz 5 Nummer 2 des Güterkraftverkehrsgesetzes,e)CEMT-Umzugsgenehmigungen im Sinne des § 1 Absatz 5 Nummer 3 des Güterkraftverkehrsgesetzes,f)bilateralen Genehmigungen für den grenzüberschreitenden gewerblichen Güterkraftverkehr im Sinne des § 1 Absatz 5 Nummer 6 des Güterkraftverkehrsgesetzes,g)Genehmigungen nach dem Personenbeförderungsgesetz zur Beförderung von Personen mit Kraftomnibussen im Linienverkehr oder im Gelegenheitsverkehr,einschließlich der entsprechenden Angaben zu Abschriften, Ausfertigungen und beglaubigten Kopien sowie die zuständige Erteilungsbehörde und der Gültigkeitszeitraum, Erlaubnisse nach § 3 des Güterkraftverkehrsgesetzes in der am 26. Februar 2026 geltenden Fassung, Gemeinschaftslizenzen nach Artikel 4 der Verordnung (EG) Nr. 1072/2009 in der Fassung vom 15. Juli 2020, Gemeinschaftslizenzen nach Artikel 4 Absatz 1 der Verordnung (EG) Nr. 1073/2009 in der Fassung vom 13. Mai 2013, CEMT-Genehmigungen im Sinne des § 1 Absatz 5 Nummer 2 des Güterkraftverkehrsgesetzes, CEMT-Umzugsgenehmigungen im Sinne des § 1 Absatz 5 Nummer 3 des Güterkraftverkehrsgesetzes, bilateralen Genehmigungen für den grenzüberschreitenden gewerblichen Güterkraftverkehr im Sinne des § 1 Absatz 5 Nummer 6 des Güterkraftverkehrsgesetzes, Genehmigungen nach dem Personenbeförderungsgesetz zur Beförderung von Personen mit Kraftomnibussen im Linienverkehr oder im Gelegenheitsverkehr,
+10. Art, Anzahl, Nummer und aktueller Status, der erteilten
+
+a) Erlaubnisse nach § 3 des Güterkraftverkehrsgesetzes in der am 26. Februar 2026 geltenden Fassung,
+
+b) Gemeinschaftslizenzen nach Artikel 4 der Verordnung (EG) Nr. 1072/2009 in der Fassung vom 15. Juli 2020,
+
+c) Gemeinschaftslizenzen nach Artikel 4 Absatz 1 der Verordnung (EG) Nr. 1073/2009 in der Fassung vom 13. Mai 2013,
+
+d) CEMT-Genehmigungen im Sinne des § 1 Absatz 5 Nummer 2 des Güterkraftverkehrsgesetzes,
+
+e) CEMT-Umzugsgenehmigungen im Sinne des § 1 Absatz 5 Nummer 3 des Güterkraftverkehrsgesetzes,
+
+f) bilateralen Genehmigungen für den grenzüberschreitenden gewerblichen Güterkraftverkehr im Sinne des § 1 Absatz 5 Nummer 6 des Güterkraftverkehrsgesetzes,
+
+g) Genehmigungen nach dem Personenbeförderungsgesetz zur Beförderung von Personen mit Kraftomnibussen im Linienverkehr oder im Gelegenheitsverkehr,
+
+einschließlich der entsprechenden Angaben zu Abschriften, Ausfertigungen und beglaubigten Kopien sowie die zuständige Erteilungsbehörde und der Gültigkeitszeitraum,
 
 11. bei der Rücknahme oder dem Widerruf der Berechtigung durch eine Erteilungsbehörde der Grund der Entscheidung und der Tag der Unanfechtbarkeit oder sofortigen Vollziehbarkeit der Entscheidung,
 
@@ -84,7 +100,15 @@ Das Bundesamt für Logistik und Mobilität (Bundesamt) betreibt die Verkehrsunte
 
 1. die nach Bundes- oder Landesrecht für Kontrollen zuständigen Behörden,
 
-2. die für Kontrollen zuständigen Behörden und Stellen a)in einem anderen Mitgliedstaat der Europäischen Union,b)in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oderc)in der Schweiz in einem anderen Mitgliedstaat der Europäischen Union, in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweiz
+2. die für Kontrollen zuständigen Behörden und Stellen
+
+a) in einem anderen Mitgliedstaat der Europäischen Union,
+
+b) in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder
+
+c) in der Schweiz
+
+die Daten der Verkehrsunternehmen nach § 2 Absatz 1 Nummer 1, 2, 4 sowie 8 bis 15 abrufen, soweit dies für Vorbereitung und Durchführung von Verkehrs-, Grenz- und Betriebskontrollen erforderlich ist.
 
 (3) Die Verantwortung für die Zulässigkeit des einzelnen automatisierten Abrufs nach Absatz 2 oder Absatz 2a trägt der Empfänger. Das Bundesamt prüft die Zulässigkeit der Abrufe nur, wenn dazu Anlass besteht. Es hat bei jedem zehnten Abruf Protokolle zu fertigen, die zumindest die bei der Durchführung der Abrufe verwendeten Daten, den Tag und die Uhrzeit der Abrufe, die abrufenden öffentlichen Stellen und die abgerufenen Daten enthalten müssen. Die nach Satz 3 protokollierten Daten dürfen nur für Zwecke der Datenschutzkontrolle, der Datensicherung oder zur Sicherstellung eines ordnungsgemäßen Betriebs der Datenverarbeitungsanlage verwendet werden. Die Protokolldaten nach Satz 3 sind durch geeignete technische und organisatorische Maßnahmen gegen zweckfremde Nutzung und gegen sonstigen Missbrauch zu schützen und sechs Monate nach der Protokollierung nach Satz 3 zu löschen.
 
@@ -102,13 +126,25 @@ Das Bundesamt für Logistik und Mobilität (Bundesamt) betreibt die Verkehrsunte
 
 4. den Übermittlungszeitpunkt.
 
+Die Protokolldaten sind durch geeignete Vorkehrungen gegen zweckfremde Verwendung sowie gegen sonstigen Missbrauch zu schützen und sechs Monate nach ihrer Erstellung automatisiert zu löschen. Ergibt sich innerhalb dieser Frist der Bedarf für eine längere Speicherung zum Zwecke der Datenschutzkontrolle oder der Datensicherheit, so sind die Protokolldaten unverzüglich nach Fortfall dieses Bedarfs zu löschen.
+
 (3) Die Verkehrsunternehmen haben zum Zwecke der Speicherung in der Verkehrsunternehmensdatei über eine vom Bundesamt betriebene Portalanwendung an die Verkehrsunternehmensdatei zu übermitteln:
 
-1. das Kennzeichen jedes Fahrzeugs nach § 2 Absatz 1 Nummer 12 a)vor Beginn des Zeitraums, in dem das Fahrzeug dem Verkehrsunternehmen zur Verfügung steht, undb)unverzüglich nach Ende des Zeitraums, in dem das Fahrzeug dem Verkehrsunternehmen zur Verfügung steht, vor Beginn des Zeitraums, in dem das Fahrzeug dem Verkehrsunternehmen zur Verfügung steht, und unverzüglich nach Ende des Zeitraums, in dem das Fahrzeug dem Verkehrsunternehmen zur Verfügung steht,
+1. das Kennzeichen jedes Fahrzeugs nach § 2 Absatz 1 Nummer 12
 
-2. das Kennzeichen jedes Fahrzeugs nach § 2 Absatz 1 Nummer 13 a)vor Beginn des Einsatzes des Fahrzeugs undb)unverzüglich nach Ende des Einsatzes des Fahrzeugs, vor Beginn des Einsatzes des Fahrzeugs und unverzüglich nach Ende des Einsatzes des Fahrzeugs,
+a) vor Beginn des Zeitraums, in dem das Fahrzeug dem Verkehrsunternehmen zur Verfügung steht, und
+
+b) unverzüglich nach Ende des Zeitraums, in dem das Fahrzeug dem Verkehrsunternehmen zur Verfügung steht,
+
+2. das Kennzeichen jedes Fahrzeugs nach § 2 Absatz 1 Nummer 13
+
+a) vor Beginn des Einsatzes des Fahrzeugs und
+
+b) unverzüglich nach Ende des Einsatzes des Fahrzeugs,
 
 3. die Anzahl der beschäftigten Personen nach § 2 Absatz 1 Nummer 14 bis zum Ablauf des 31. März des Folgejahres.
+
+Das Bundesamt kann eine Schnittstelle anbieten, über die der Datenaustausch der Verkehrsunternehmensdatei mit den Verkehrsunternehmen erfolgen kann. Dabei sind die technischen Anforderungen des Bundesamtes für Sicherheit in der Informationstechnik zu beachten.
 
 (4) Das Bundesamt hat folgende Daten in der Verkehrsunternehmensdatei automatisiert zu löschen:
 
@@ -116,7 +152,11 @@ Das Bundesamt für Logistik und Mobilität (Bundesamt) betreibt die Verkehrsunte
 
 2. das Kennzeichen nach § 2 Absatz 1 Nummer 13 unverzüglich nach der Übermittlung nach Absatz 3 Satz 1 Nummer 2 Buchstabe b,
 
-3. die Anzahl der beschäftigten Personen nach § 2 Absatz 1 Nummer 14 a)unverzüglich nach der Übermittlung der Anzahl der am 31. Dezember des Folgejahres im Verkehrsunternehmen beschäftigten Personen oderb)an dem Tag, bis zu dem die Übermittlung der Anzahl der am 31. Dezember des Folgejahres beschäftigten Personen nach Absatz 3 Satz 1 Nummer 3 hätte erfolgen müssen, falls die Übermittlung nicht rechtzeitig erfolgt ist. unverzüglich nach der Übermittlung der Anzahl der am 31. Dezember des Folgejahres im Verkehrsunternehmen beschäftigten Personen oder an dem Tag, bis zu dem die Übermittlung der Anzahl der am 31. Dezember des Folgejahres beschäftigten Personen nach Absatz 3 Satz 1 Nummer 3 hätte erfolgen müssen, falls die Übermittlung nicht rechtzeitig erfolgt ist.
+3. die Anzahl der beschäftigten Personen nach § 2 Absatz 1 Nummer 14
+
+a) unverzüglich nach der Übermittlung der Anzahl der am 31. Dezember des Folgejahres im Verkehrsunternehmen beschäftigten Personen oder
+
+b) an dem Tag, bis zu dem die Übermittlung der Anzahl der am 31. Dezember des Folgejahres beschäftigten Personen nach Absatz 3 Satz 1 Nummer 3 hätte erfolgen müssen, falls die Übermittlung nicht rechtzeitig erfolgt ist.
 
 ### § 4a — Datenübermittlung an das Bundesamt zum Zwecke der Führung der Datei über abgeschlossene Bußgeldverfahren und Datenabruf
 
@@ -170,10 +210,10 @@ Das Bundesamt für Logistik und Mobilität (Bundesamt) betreibt die Verkehrsunte
 
 Ordnungswidrig im Sinne des § 19 Absatz 1 Nummer 2 Buchstabe b des Güterkraftverkehrsgesetzes handelt, wer vorsätzlich oder fahrlässig entgegen § 4 Absatz 3 Satz 1 ein Kennzeichen oder die dort genannte Anzahl der Personen nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig übermittelt.
 
-### Schlussformel
-
-Der Bundesrat hat zugestimmt.
-
 ### § 9 — Inkrafttreten
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
+
+### Schlussformel
+
+Der Bundesrat hat zugestimmt.

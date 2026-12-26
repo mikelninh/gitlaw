@@ -20,19 +20,35 @@ Auf Grund
 
 Im Sinne dieser Verordnung ist
 
-1. Fähre: ein Wasserfahrzeug, das dem Übersetzverkehr von einem Ufer zum anderen dient und von der Strom- und Schiffahrtspolizeibehörde als Fähre behandelt wird,
+1. Fähre:
 
-2. Kahnfähre: eine zur Beförderung von Personen gebaute, offene Fähre, die durch Muskelkraft fortbewegt wird,
+ein Wasserfahrzeug, das dem Übersetzverkehr von einem Ufer zum anderen dient und von der Strom- und Schiffahrtspolizeibehörde als Fähre behandelt wird,
 
-3. Fährinhaber: der für den Betrieb und die Unterhaltung der Fähre verantwortliche Fährberechtigte oder Pächter der Fährberechtigung,
+2. Kahnfähre:
 
-4. Fährführer: der für die Führung einer Fähre sowie für den Verkehr auf der Fähre Verantwortliche,
+eine zur Beförderung von Personen gebaute, offene Fähre, die durch Muskelkraft fortbewegt wird,
 
-5. Fährpersonal: der Fährführer, die sonstigen Besatzungsmitglieder und der vom Fährinhaber mit der Verkehrsregelung auf der Fähre oder an der Anlegestelle zusätzlich Beauftragte,
+3. Fährinhaber:
 
-6. Anlegestelle: Anlagen und Einrichtungen am Ufer zum An- und Ablegen der Fähre,
+der für den Betrieb und die Unterhaltung der Fähre verantwortliche Fährberechtigte oder Pächter der Fährberechtigung,
 
-7. Aufsichtsbehörde: das örtlich zuständige Wasserstraßen- und Schifffahrtsamt.
+4. Fährführer:
+
+der für die Führung einer Fähre sowie für den Verkehr auf der Fähre Verantwortliche,
+
+5. Fährpersonal:
+
+der Fährführer, die sonstigen Besatzungsmitglieder und der vom Fährinhaber mit der Verkehrsregelung auf der Fähre oder an der Anlegestelle zusätzlich Beauftragte,
+
+6. Anlegestelle:
+
+Anlagen und Einrichtungen am Ufer zum An- und Ablegen der Fähre,
+
+7. Aufsichtsbehörde:
+
+das örtlich zuständige Wasserstraßen- und Schifffahrtsamt.
+
+Im Falle einer Kahnfähre kann ein Hilfsantrieb ein- oder angebaut sein.
 
 ### § 2 — Anwendungsbereich
 
@@ -87,6 +103,8 @@ Der Fährinhaber und der Fährführer dürfen den Fährbetrieb nur von Anlegeste
 2. vorgeschriebene Absperrvorrichtungen der Fähre während der Fahrt geschlossen sind,
 
 3. nach dem Festlegen der Fähre nur der landseitige Zugang geöffnet ist und daß dieser bei Dunkelheit oder unsichtigem Wetter ausreichend beleuchtet wird.
+
+Nummer 2 gilt für von der Aufsichtsbehörde vorgeschriebene zusätzliche Absperrvorrichtungen, wie Sicherungsbohlen und Absperrketten an Land, entsprechend.
 
 (4) Der Fährführer hat dafür zu sorgen, daß die landseitigen Verschlüsse der Landebrücken oder -stege nur so lange geöffnet sind, wie die Fähre zum Ein- und Aussteigen oder Be- und Entladen an der Landebrücke oder dem Landesteg liegt.
 
@@ -146,9 +164,35 @@ Nach § 4 Absatz 1 Satz 4 dieser Verordnung in der am 31. Dezember 2012 geltende
 
 Ordnungswidrig im Sinne des § 7 Abs. 1 des Binnenschiffahrtsaufgabengesetzes handelt, wer vorsätzlich oder fahrlässig
 
-1. als Fährinhabera)entgegen § 4 Absatz 2 Satz 2 eine Probefahrt nicht oder nicht rechtzeitig durchführt oder nicht duldet,b)entgegen § 5 Abs. 1 eine Mitteilung nicht oder nicht rechtzeitig macht,c)entgegen § 6 den Fährbetrieb von einer anderen als den dort genannten Anlegestellen aus durchführt oder durchführen läßt,d)entgegen § 7 Abs. 5 Satz 2 oder § 14 Abs. 1 Satz 1 nicht dafür sorgt, daß die dort genannten Hinweistafeln angebracht werden, odere)entgegen § 14 Abs. 2 Satz 2 eine Hinweistafel entfernt, verändert oder unkenntlich macht, entgegen § 4 Absatz 2 Satz 2 eine Probefahrt nicht oder nicht rechtzeitig durchführt oder nicht duldet, entgegen § 5 Abs. 1 eine Mitteilung nicht oder nicht rechtzeitig macht, entgegen § 6 den Fährbetrieb von einer anderen als den dort genannten Anlegestellen aus durchführt oder durchführen läßt, entgegen § 7 Abs. 5 Satz 2 oder § 14 Abs. 1 Satz 1 nicht dafür sorgt, daß die dort genannten Hinweistafeln angebracht werden, oder entgegen § 14 Abs. 2 Satz 2 eine Hinweistafel entfernt, verändert oder unkenntlich macht,
+1. als Fährinhaber
 
-2. als Fährführera)entgegen § 4 Absatz 2 Satz 2 eine Probefahrt nicht oder nicht rechtzeitig durchführt oder nicht duldet,b)entgegen § 6 den Fährbetrieb von einer anderen als den dort genannten Anlegestellen aus durchführt,c)einer Vorschrift des § 7 Absatz 1 Satz 1, Absatz 2 bis 4, 6 oder 7 über die Sicherheit an Bord zuwiderhandelt,d)entgegen § 8 Satz 1 das Betreten, Befahren oder Verlassen der Fähre zuläßt,e)entgegen § 12 Absatz 1 eine Kahnfähre einsetzt,f)entgegen § 12 Absatz 2 den Fährverkehr nicht einstellt,g)entgegen § 13 die Fähre gegen unbefugte Benutzung nicht sichert oderh)entgegen § 15 Satz 2 oder Satz 3 ein dort genanntes Buch nicht mitführt. entgegen § 4 Absatz 2 Satz 2 eine Probefahrt nicht oder nicht rechtzeitig durchführt oder nicht duldet, entgegen § 6 den Fährbetrieb von einer anderen als den dort genannten Anlegestellen aus durchführt, einer Vorschrift des § 7 Absatz 1 Satz 1, Absatz 2 bis 4, 6 oder 7 über die Sicherheit an Bord zuwiderhandelt, entgegen § 8 Satz 1 das Betreten, Befahren oder Verlassen der Fähre zuläßt, entgegen § 12 Absatz 1 eine Kahnfähre einsetzt, entgegen § 12 Absatz 2 den Fährverkehr nicht einstellt, entgegen § 13 die Fähre gegen unbefugte Benutzung nicht sichert oder entgegen § 15 Satz 2 oder Satz 3 ein dort genanntes Buch nicht mitführt.
+a) entgegen § 4 Absatz 2 Satz 2 eine Probefahrt nicht oder nicht rechtzeitig durchführt oder nicht duldet,
+
+b) entgegen § 5 Abs. 1 eine Mitteilung nicht oder nicht rechtzeitig macht,
+
+c) entgegen § 6 den Fährbetrieb von einer anderen als den dort genannten Anlegestellen aus durchführt oder durchführen läßt,
+
+d) entgegen § 7 Abs. 5 Satz 2 oder § 14 Abs. 1 Satz 1 nicht dafür sorgt, daß die dort genannten Hinweistafeln angebracht werden, oder
+
+e) entgegen § 14 Abs. 2 Satz 2 eine Hinweistafel entfernt, verändert oder unkenntlich macht,
+
+2. als Fährführer
+
+a) entgegen § 4 Absatz 2 Satz 2 eine Probefahrt nicht oder nicht rechtzeitig durchführt oder nicht duldet,
+
+b) entgegen § 6 den Fährbetrieb von einer anderen als den dort genannten Anlegestellen aus durchführt,
+
+c) einer Vorschrift des § 7 Absatz 1 Satz 1, Absatz 2 bis 4, 6 oder 7 über die Sicherheit an Bord zuwiderhandelt,
+
+d) entgegen § 8 Satz 1 das Betreten, Befahren oder Verlassen der Fähre zuläßt,
+
+e) entgegen § 12 Absatz 1 eine Kahnfähre einsetzt,
+
+f) entgegen § 12 Absatz 2 den Fährverkehr nicht einstellt,
+
+g) entgegen § 13 die Fähre gegen unbefugte Benutzung nicht sichert oder
+
+h) entgegen § 15 Satz 2 oder Satz 3 ein dort genanntes Buch nicht mitführt.
 
 ### § 17 — Inkrafttreten, Außerkrafttreten
 

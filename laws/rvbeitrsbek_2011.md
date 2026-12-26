@@ -12,3 +12,5 @@ Auf Grund des § 158 Absatz 4 des Sechsten Buches Sozialgesetzbuch – Gesetzlic
 Der Beitragssatz für das Jahr 2011 beträgt in der allgemeinen Rentenversicherung 19,9 Prozent und in der knappschaftlichen Rentenversicherung 26,4 Prozent.
 
 ### Schlussformel
+
+Bundesministerium für Arbeit und Soziales

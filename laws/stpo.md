@@ -2,7 +2,8 @@
 
 **Abkürzung:** StPO
 **Ausfertigungsdatum:** 1950-09-12
-**Stand:** Neugefasst durch Bek. v. 7.4.1987 I 1074, 1319;
+**Stand:** zuletzt geändert durch Art. 1 G v. 30.11.2026 I Nr. 360
+**Hinweis:** Neugefasst durch Bek. v. 7.4.1987 I 1074, 1319;; Mittelbare Änderung durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten war
 
 ---
 
@@ -166,6 +167,8 @@ Ein Richter ist von der Ausübung des Richteramtes kraft Gesetzes ausgeschlossen
 
 2. die Ablehnung unverzüglich geltend gemacht wird.
 
+Nach dem letzten Wort des Angeklagten ist die Ablehnung nicht mehr zulässig.
+
 ### § 26 — Ablehnungsverfahren
 
 (1) Das Ablehnungsgesuch ist bei dem Gericht, dem der Richter angehört, anzubringen; es kann vor der Geschäftsstelle zu Protokoll erklärt werden. Das Gericht kann dem Antragsteller aufgeben, ein in der Hauptverhandlung angebrachtes Ablehnungsgesuch innerhalb einer angemessenen Frist schriftlich zu begründen.
@@ -214,6 +217,8 @@ Ein Richter ist von der Ausübung des Richteramtes kraft Gesetzes ausgeschlossen
 
 2. mit dem Tag des Eingangs der schriftlichen Begründung, wenn das Gericht dem Antragsteller gemäß § 26 Absatz 1 Satz 2 aufgegeben hat, das Ablehnungsgesuch innerhalb der vom Gericht bestimmten Frist schriftlich zu begründen.
 
+Findet der übernächste Verhandlungstag erst nach Ablauf von zwei Wochen statt, so kann über die Ablehnung spätestens bis zu dessen Beginn entschieden werden.
+
 (4) Wird die Ablehnung für begründet erklärt und muss die Hauptverhandlung nicht deshalb ausgesetzt werden, so ist ihr nach der Anbringung des Ablehnungsgesuchs liegender Teil zu wiederholen. Dies gilt nicht für solche Teile der Hauptverhandlung, deren Wiederholung nicht oder nur mit unzumutbarem Aufwand möglich ist.
 
 ### § 30 — Ablehnung eines Richters bei Selbstanzeige und von Amts wegen
@@ -256,6 +261,8 @@ Das für die Erledigung eines Ablehnungsgesuchs zuständige Gericht hat auch dan
 
 5. sonstige bundeseinheitliche Übermittlungswege, die durch Rechtsverordnung der Bundesregierung mit Zustimmung des Bundesrates festgelegt werden, bei denen die Authentizität und Integrität der Daten sowie die Barrierefreiheit gewährleistet sind.
 
+Das Nähere zu den Übermittlungswegen gemäß Satz 1 Nummer 2 bis 4 regelt die Rechtsverordnung nach Absatz 2 Satz 2.
+
 (5) Ein elektronisches Dokument ist eingegangen, sobald es auf der für den Empfang bestimmten Einrichtung der Behörde oder des Gerichts gespeichert ist. Dem Absender ist eine automatisierte Bestätigung über den Zeitpunkt des Eingangs zu erteilen.
 
 (6) Ist ein elektronisches Dokument für die Bearbeitung durch die Behörde oder das Gericht nicht geeignet, ist dies dem Absender unter Hinweis auf die Unwirksamkeit des Eingangs unverzüglich mitzuteilen. Das elektronische Dokument gilt als zum Zeitpunkt seiner früheren Einreichung eingegangen, sofern der Absender es unverzüglich in einer für die Behörde oder für das Gericht zur Bearbeitung geeigneten Form nachreicht und glaubhaft macht, dass es mit dem zuerst eingereichten Dokument inhaltlich übereinstimmt.
@@ -291,6 +298,8 @@ Verteidiger und Rechtsanwälte sollen den Strafverfolgungsbehörden und Gerichte
 4. die Privatklage und
 
 5. die Anschlusserklärung bei der Nebenklage.
+
+Ist dies aus technischen Gründen vorübergehend nicht möglich, ist die Übermittlung in Papierform zulässig. Die vorübergehende Unmöglichkeit ist bei der Ersatzeinreichung oder unverzüglich danach glaubhaft zu machen; auf Anforderung ist ein elektronisches Dokument nachzureichen.
 
 ### § 32e — Übertragung von Dokumenten zu Aktenführungszwecken
 
@@ -446,6 +455,8 @@ War jemand ohne Verschulden verhindert, eine Frist einzuhalten, so ist ihm auf A
 
 3. inwieweit auf nicht unerlässliche Fragen zum persönlichen Lebensbereich des Zeugen nach § 68a Absatz 1 verzichtet werden kann.
 
+Dabei sind die persönlichen Verhältnisse des Zeugen sowie Art und Umstände der Straftat zu berücksichtigen.
+
 (2) Bei Taten zum Nachteil eines minderjährigen Verletzten müssen die ihn betreffenden Verhandlungen, Vernehmungen und sonstigen Untersuchungshandlungen besonders beschleunigt durchgeführt werden, soweit dies unter Berücksichtigung der persönlichen Verhältnisse des Zeugen sowie der Art und Umstände der Straftat zu seinem Schutz oder zur Vermeidung von Beweisverlusten geboten ist.
 
 ### § 49 — Vernehmung des Bundespräsidenten
@@ -457,6 +468,8 @@ Der Bundespräsident ist in seiner Wohnung zu vernehmen. Zur Hauptverhandlung wi
 (1) Die Mitglieder des Bundestages, des Bundesrates, eines Landtages oder einer zweiten Kammer sind während ihres Aufenthaltes am Sitz der Versammlung dort zu vernehmen.
 
 (2) Die Mitglieder der Bundesregierung oder einer Landesregierung sind an ihrem Amtssitz oder, wenn sie sich außerhalb ihres Amtssitzes aufhalten, an ihrem Aufenthaltsort zu vernehmen.
+
+(3) Zu einer Abweichung von den vorstehenden Vorschriften bedarf es für die Mitglieder eines in Absatz 1 genannten Organs der Genehmigung dieses Organs, für die Mitglieder der Bundesregierung der Genehmigung der Bundesregierung, für die Mitglieder einer Landesregierung der Genehmigung der Landesregierung.
 
 (4) Die Mitglieder der in Absatz 1 genannten Organe der Gesetzgebung und die Mitglieder der Bundesregierung oder einer Landesregierung werden, wenn sie außerhalb der Hauptverhandlung vernommen worden sind, zu dieser nicht geladen. Das Protokoll über ihre richterliche Vernehmung ist in der Hauptverhandlung zu verlesen.
 
@@ -502,6 +515,8 @@ Der Bundespräsident ist in seiner Wohnung zu vernehmen. Zur Hauptverhandlung wi
 
 5. Personen, die bei der Vorbereitung, Herstellung oder Verbreitung von Druckwerken, Rundfunksendungen, Filmberichten oder der Unterrichtung oder Meinungsbildung dienenden Informations- und Kommunikationsdiensten berufsmäßig mitwirken oder mitgewirkt haben.
 
+Die in Satz 1 Nr. 5 genannten Personen dürfen das Zeugnis verweigern über die Person des Verfassers oder Einsenders von Beiträgen und Unterlagen oder des sonstigen Informanten sowie über die ihnen im Hinblick auf ihre Tätigkeit gemachten Mitteilungen, über deren Inhalt sowie über den Inhalt selbst erarbeiteter Materialien und den Gegenstand berufsbezogener Wahrnehmungen. Dies gilt nur, soweit es sich um Beiträge, Unterlagen, Mitteilungen und Materialien für den redaktionellen Teil oder redaktionell aufbereitete Informations- und Kommunikationsdienste handelt.
+
 (2) Die in Absatz 1 Satz 1 Nr. 2 bis 3b Genannten dürfen das Zeugnis nicht verweigern, wenn sie von der Verpflichtung zur Verschwiegenheit entbunden sind. Die Berechtigung zur Zeugnisverweigerung der in Absatz 1 Satz 1 Nr. 5 Genannten über den Inhalt selbst erarbeiteter Materialien und den Gegenstand entsprechender Wahrnehmungen entfällt, wenn die Aussage zur Aufklärung eines Verbrechens beitragen soll oder wenn Gegenstand der Untersuchung
 
 1. eine Straftat des Friedensverrats und der Gefährdung des demokratischen Rechtsstaats oder des Landesverrats und der Gefährdung der äußeren Sicherheit (§§ 80a, 85, 87, 88, 95, auch in Verbindung mit § 97b, §§ 97a, 98 bis 100a des Strafgesetzbuches),
@@ -509,6 +524,8 @@ Der Bundespräsident ist in seiner Wohnung zu vernehmen. Zur Hauptverhandlung wi
 2. eine Straftat gegen die sexuelle Selbstbestimmung nach den §§ 174 bis 174c, 176a, 176b, 177 Absatz 2 Nummer 1 des Strafgesetzbuches oder
 
 3. eine Geldwäsche nach § 261 des Strafgesetzbuches, deren Vortat mit einer im Mindestmaß erhöhten Freiheitsstrafe bedroht ist,
+
+ist und die Erforschung des Sachverhalts oder die Ermittlung des Aufenthaltsortes des Beschuldigten auf andere Weise aussichtslos oder wesentlich erschwert wäre. Der Zeuge kann jedoch auch in diesen Fällen die Aussage verweigern, soweit sie zur Offenbarung der Person des Verfassers oder Einsenders von Beiträgen und Unterlagen oder des sonstigen Informanten oder der ihm im Hinblick auf seine Tätigkeit nach Absatz 1 Satz 1 Nr. 5 gemachten Mitteilungen oder deren Inhalts führen würde.
 
 ### § 53a — Zeugnisverweigerungsrecht der mitwirkenden Personen
 
@@ -519,6 +536,8 @@ Der Bundespräsident ist in seiner Wohnung zu vernehmen. Zur Hauptverhandlung wi
 2. einer berufsvorbereitenden Tätigkeit oder
 
 3. einer sonstigen Hilfstätigkeit
+
+an deren beruflicher Tätigkeit mitwirken. Über die Ausübung des Rechts dieser Personen, das Zeugnis zu verweigern, entscheiden die Berufsgeheimnisträger, es sei denn, dass diese Entscheidung in absehbarer Zeit nicht herbeigeführt werden kann.
 
 (2) Die Entbindung von der Verpflichtung zur Verschwiegenheit (§ 53 Absatz 2 Satz 1) gilt auch für die nach Absatz 1 mitwirkenden Personen.
 
@@ -560,6 +579,8 @@ Vor der Vernehmung werden die Zeugen zur Wahrheit ermahnt und über die strafrec
 
 2. zu besorgen ist, dass der Zeuge in der Hauptverhandlung nicht vernommen werden kann und die Aufzeichnung zur Erforschung der Wahrheit erforderlich ist.
 
+Die Vernehmung muss nach Würdigung der dafür jeweils maßgeblichen Umstände aufgezeichnet werden und als richterliche Vernehmung erfolgen, wenn damit die schutzwürdigen Interessen von Personen, die durch Straftaten gegen die sexuelle Selbstbestimmung (§§ 174 bis 184j des Strafgesetzbuches) verletzt worden sind, besser gewahrt werden können und der Zeuge der Bild-Ton-Aufzeichnung vor der Vernehmung zugestimmt hat.
+
 (2) Die Verwendung der Bild-Ton-Aufzeichnung ist nur für Zwecke der Strafverfolgung und nur insoweit zulässig, als dies zur Erforschung der Wahrheit erforderlich ist. § 101 Abs. 8 gilt entsprechend. Die §§ 147, 406e sind entsprechend anzuwenden, mit der Maßgabe, dass den zur Akteneinsicht Berechtigten Kopien der Aufzeichnung überlassen werden können. Die Kopien dürfen weder vervielfältigt noch weitergegeben werden. Sie sind an die Staatsanwaltschaft herauszugeben, sobald kein berechtigtes Interesse an der weiteren Verwendung besteht. Die Überlassung der Aufzeichnung oder die Herausgabe von Kopien an andere als die vorbezeichneten Stellen bedarf der Einwilligung des Zeugen.
 
 (3) Widerspricht der Zeuge der Überlassung einer Kopie der Aufzeichnung seiner Vernehmung nach Absatz 2 Satz 3, so tritt an deren Stelle die Überlassung des Protokolls an die zur Akteneinsicht Berechtigten nach Maßgabe der §§ 147, 406e. Das Recht zur Besichtigung der Aufzeichnung nach Maßgabe der §§ 147, 406e bleibt unberührt. Der Zeuge ist auf sein Widerspruchsrecht nach Satz 1 hinzuweisen.
@@ -594,6 +615,8 @@ Im vorbereitenden Verfahren ist die Vereidigung zulässig, wenn
 
 2. der Zeuge voraussichtlich am Erscheinen in der Hauptverhandlung verhindert sein wird
 
+und die Voraussetzungen des § 59 Abs. 1 vorliegen.
+
 ### § 63 — Vereidigung bei Vernehmung durch den beauftragten oder ersuchten Richter
 
 Wird ein Zeuge durch einen beauftragten oder ersuchten Richter vernommen, muss die Vereidigung, soweit sie zulässig ist, erfolgen, wenn es in dem Auftrag oder in dem Ersuchen des Gerichts verlangt wird.
@@ -602,7 +625,19 @@ Wird ein Zeuge durch einen beauftragten oder ersuchten Richter vernommen, muss d
 
 (1) Der Eid mit religiöser Beteuerung wird in der Weise geleistet, dass der Richter an den Zeugen die Worte richtet:
 
+"Sie schwören bei Gott dem Allmächtigen und Allwissenden, dass Sie nach bestem Wissen die reine Wahrheit gesagt und nichts verschwiegen haben"
+
+und der Zeuge hierauf die Worte spricht:
+
+"Ich schwöre es, so wahr mir Gott helfe".
+
 (2) Der Eid ohne religiöse Beteuerung wird in der Weise geleistet, dass der Richter an den Zeugen die Worte richtet:
+
+"Sie schwören, dass Sie nach bestem Wissen die reine Wahrheit gesagt und nichts verschwiegen haben"
+
+und der Zeuge hierauf die Worte spricht:
+
+"Ich schwöre es".
 
 (3) Gibt ein Zeuge an, dass er als Mitglied einer Religions- oder Bekenntnisgemeinschaft eine Beteuerungsformel dieser Gemeinschaft verwenden wolle, so kann er diese dem Eid anfügen.
 
@@ -613,6 +648,12 @@ Wird ein Zeuge durch einen beauftragten oder ersuchten Richter vernommen, muss d
 (1) Gibt ein Zeuge an, dass er aus Glaubens- oder Gewissensgründen keinen Eid leisten wolle, so hat er die Wahrheit der Aussage zu bekräftigen. Die Bekräftigung steht dem Eid gleich; hierauf ist der Zeuge hinzuweisen.
 
 (2) Die Wahrheit der Aussage wird in der Weise bekräftigt, dass der Richter an den Zeugen die Worte richtet:
+
+"Sie bekräftigen im Bewusstsein Ihrer Verantwortung vor Gericht, dass Sie nach bestem Wissen die reine Wahrheit gesagt und nichts verschwiegen haben"
+
+und der Zeuge hierauf spricht:
+
+"Ja".
 
 (3) § 64 Abs. 3 gilt entsprechend.
 
@@ -776,6 +817,8 @@ Ist damit zu rechnen, daß die Unterbringung des Beschuldigten in einem psychiat
 
 4. die entsprechende Eintragung im Bundeszentralregister noch nicht getilgt ist.
 
+Wenn auf Grund bestimmter Tatsachen und bei Würdigung der Umstände des Einzelfalles die Gefahr besteht, dass der Beschuldigte sich dieser Maßnahme entziehen werde, dann dürfen die Fingerabdrücke abweichend von Satz 1 Nummer 2 bereits vor der Rechtskraft der Entscheidung aufgenommen werden.
+
 (3) Für die Erstellung eines Datensatzes gemäß Artikel 5 Absatz 1 Buchstabe b der Verordnung (EU) 2019/816 sind die nach Absatz 1 für die Zwecke der Durchführung des Strafverfahrens, die nach Absatz 2 oder die nach § 163b Absatz 1 Satz 3 aufgenommenen Fingerabdrücke an das Bundeskriminalamt zu übermitteln.
 
 (4) Für die Erstellung eines Datensatzes gemäß Artikel 5 Absatz 1 Buchstabe b der Verordnung (EU) 2019/816 darf das Bundeskriminalamt die nach den Absätzen 1 und 2 sowie die nach § 163b Absatz 1 Satz 3 aufgenommenen und ihm übermittelten Fingerabdrücke verarbeiten. Bei den nach Absatz 1 für die Zwecke der Durchführung des Strafverfahrens, den nach Absatz 2 Satz 2 und den nach § 163b Absatz 1 Satz 3 aufgenommenen Fingerabdrücken ist eine über die Speicherung hinausgehende Verarbeitung nach Satz 1 unzulässig, solange die Entscheidung noch nicht rechtskräftig ist. Die Verarbeitung nach Satz 1 ist ferner unzulässig, wenn
@@ -785,6 +828,8 @@ Ist damit zu rechnen, daß die Unterbringung des Beschuldigten in einem psychiat
 2. das Verfahren nicht nur vorläufig eingestellt wurde oder
 
 3. die alleinige Anordnung einer freiheitsentziehenden Maßregel der Besserung und Sicherung gegen den Beschuldigten rechtskräftig unterbleibt.
+
+Satz 3 gilt entsprechend in den Fällen des Absatzes 2 Satz 2, wenn der Beschuldigte rechtskräftig zu einer anderen Strafe als Freiheitsstrafe oder Jugendstrafe verurteilt wurde. Ist die Verarbeitung der Fingerabdrücke nach Satz 3 oder 4 unzulässig, so sind die Fingerabdrücke zu löschen.
 
 (5) Für die Verarbeitung für andere Zwecke als die Erstellung eines Datensatzes gemäß Artikel 5 Absatz 1 Buchstabe b der Verordnung (EU) 2019/816 gelten die §§ 481 bis 485. Die Verarbeitung der nach Absatz 2 Satz 2 aufgenommenen Fingerabdrücke ist jedoch erst zulässig, wenn die Entscheidung rechtskräftig und die Verarbeitung für die Erstellung eines Datensatzes nicht nach Absatz 4 Satz 3 oder 4 unzulässig ist. Die übrigen Bestimmungen über die Verarbeitung der nach Absatz 1 oder 2 oder nach § 163b aufgenommenen Fingerabdrücke bleiben unberührt.
 
@@ -842,11 +887,15 @@ Ist damit zu rechnen, daß die Unterbringung des Beschuldigten in einem psychiat
 
 3. fehlender oder nicht auszuschließender fehlender Verantwortlichkeit (§ 3 des Jugendgerichtsgesetzes)
 
+nicht verurteilt worden ist und die entsprechende Eintragung im Bundeszentralregister oder Erziehungsregister noch nicht getilgt ist.
+
 (5) Die erhobenen Daten dürfen beim Bundeskriminalamt gespeichert und nach Maßgabe des Bundeskriminalamtgesetzes verwendet werden. Das Gleiche gilt
 
 1. unter den in Absatz 1 genannten Voraussetzungen für die nach § 81e Abs. 1 erhobenen Daten eines Beschuldigten sowie
 
 2. für die nach § 81e Abs. 2 Satz 1 erhobenen Daten.
+
+Die Daten dürfen nur für Zwecke eines Strafverfahrens, der Gefahrenabwehr und der internationalen Rechtshilfe hierfür übermittelt werden. Im Fall des Satzes 2 Nr. 1 ist der Beschuldigte unverzüglich von der Speicherung zu benachrichtigen und darauf hinzuweisen, dass er die gerichtliche Entscheidung beantragen kann.
 
 ### § 81h — DNA-Reihenuntersuchung
 
@@ -857,6 +906,8 @@ Ist damit zu rechnen, daß die Unterbringung des Beschuldigten in einem psychiat
 2. diese zur Feststellung des DNA-Identifizierungsmusters und des Geschlechts molekulargenetisch untersucht und
 
 3. die festgestellten DNA-Identifizierungsmuster mit den DNA-Identifizierungsmustern von Spurenmaterial automatisiert abgeglichen werden,
+
+soweit dies zur Feststellung erforderlich ist, ob das Spurenmaterial von diesen Personen oder von ihren Verwandten in gerader Linie oder in der Seitenlinie bis zum dritten Grad stammt, und die Maßnahme insbesondere im Hinblick auf die Anzahl der von ihr betroffenen Personen nicht außer Verhältnis zur Schwere der Tat steht. Die Einwilligung ist schriftlich zu erklären oder von der Staatsanwaltschaft oder ihren Ermittlungspersonen in Gegenwart der einwilligenden Person zu protokollieren oder auf sonstige Weise zu dokumentieren.
 
 (2) Eine Maßnahme nach Absatz 1 bedarf der gerichtlichen Anordnung. Diese ergeht schriftlich. Sie muss die betroffenen Personen anhand bestimmter Prüfungsmerkmale bezeichnen und ist zu begründen. Einer vorherigen Anhörung der betroffenen Personen bedarf es nicht. Die Entscheidung, mit der die Maßnahme angeordnet wird, ist nicht anfechtbar.
 
@@ -1022,6 +1073,8 @@ Die Vorlegung oder Auslieferung von Akten oder anderen in amtlicher Verwahrung b
 
 6. von einem Bandenmitglied oder in anderer Weise organisiert
 
+begangen worden ist, so dürfen, unbeschadet §§ 94, 110, 161, personenbezogene Daten von Personen, die bestimmte, auf den Täter vermutlich zutreffende Prüfungsmerkmale erfüllen, mit anderen Daten maschinell abgeglichen werden, um Nichtverdächtige auszuschließen oder Personen festzustellen, die weitere für die Ermittlungen bedeutsame Prüfungsmerkmale erfüllen. Die Maßnahme darf nur angeordnet werden, wenn die Erforschung des Sachverhalts oder die Ermittlung des Aufenthaltsortes des Täters auf andere Weise erheblich weniger erfolgversprechend oder wesentlich erschwert wäre.
+
 (2) Zu dem in Absatz 1 bezeichneten Zweck hat die speichernde Stelle die für den Abgleich erforderlichen Daten aus den Datenbeständen auszusondern und den Strafverfolgungsbehörden zu übermitteln.
 
 (3) Soweit die zu übermittelnden Daten von anderen Daten nur mit unverhältnismäßigem Aufwand getrennt werden können, sind auf Anordnung auch die anderen Daten zu übermitteln. Ihre Nutzung ist nicht zulässig.
@@ -1062,6 +1115,8 @@ Zur Aufklärung einer Straftat oder zur Ermittlung des Aufenthaltsortes einer Pe
 
 6. Bildaufnahmen von der Postsendung, die zu Zwecken der Erbringung der Postdienstleistung erstellt wurden.
 
+Auskunft über den Inhalt der Postsendung darf darüber hinaus nur verlangt werden, wenn die in Satz 1 bezeichneten Personen oder Unternehmen davon auf rechtmäßige Weise Kenntnis erlangt haben. Auskunft nach den Sätzen 2 und 3 müssen sie auch über solche Postsendungen erteilen, die sich noch nicht oder nicht mehr in ihrem Gewahrsam befinden.
+
 ### § 100 — Verfahren bei der Postbeschlagnahme und Auskunftsverlangen
 
 (1) Zur Anordnung der Maßnahmen nach § 99 ist nur das Gericht, bei Gefahr im Verzug auch die Staatsanwaltschaft befugt.
@@ -1086,41 +1141,143 @@ Zur Aufklärung einer Straftat oder zur Ermittlung des Aufenthaltsortes einer Pe
 
 3. die Erforschung des Sachverhalts oder die Ermittlung des Aufenthaltsortes des Beschuldigten auf andere Weise wesentlich erschwert oder aussichtslos wäre.
 
+Die Überwachung und Aufzeichnung der Telekommunikation darf auch in der Weise erfolgen, dass mit technischen Mitteln in von dem Betroffenen genutzte informationstechnische Systeme eingegriffen wird, wenn dies notwendig ist, um die Überwachung und Aufzeichnung insbesondere in unverschlüsselter Form zu ermöglichen. Auf dem informationstechnischen System des Betroffenen gespeicherte Inhalte und Umstände der Kommunikation dürfen überwacht und aufgezeichnet werden, wenn sie auch während des laufenden Übertragungsvorgangs im öffentlichen Telekommunikationsnetz in verschlüsselter Form hätten überwacht und aufgezeichnet werden können.
+
 (2) Schwere Straftaten im Sinne des Absatzes 1 Nr. 1 sind:
 
-1. aus dem Strafgesetzbuch: a)Straftaten des Friedensverrats, des Hochverrats und der Gefährdung des demokratischen Rechtsstaates sowie des Landesverrats und der Gefährdung der äußeren Sicherheit nach den §§ 80a bis 82, 84 bis 86, 87 bis 89a, 89c Absatz 1 bis 4 und 8, 94 bis 100a,b)Bestechlichkeit und Bestechung von Mandatsträgern nach § 108e,c)Straftaten gegen die Landesverteidigung nach den §§ 109d bis 109h,d)Straftaten gegen die öffentliche Ordnung nach § 127 Absatz 3 und 4 sowie den §§ 129 bis 130,e)Geld- und Wertzeichenfälschung nach den §§ 146 und 151, jeweils auch in Verbindung mit § 152, sowie nach § 152a Abs. 3 und § 152b Abs. 1 bis 4,f)Straftaten gegen die sexuelle Selbstbestimmung in den Fällen der §§ 176, 176c, 176d und, unter den in § 177 Absatz 6 Satz 2 Nummer 2 genannten Voraussetzungen, des § 177,g)Verbreitung, Erwerb und Besitz kinder- und jugendpornographischer Inhalte nach § 184b, § 184c Absatz 2,h)Mord und Totschlag nach den §§ 211 und 212,i)Straftaten gegen die persönliche Freiheit nach den §§ 232, 232a Absatz 1 bis 5, den §§ 232b, 233 Absatz 2, den §§ 233a, 234 bis 234b, 239a und 239b,j)Bandendiebstahl nach § 244 Abs. 1 Nr. 2, Wohnungseinbruchdiebstahl nach § 244 Absatz 4 und schwerer Bandendiebstahl nach § 244a,k)Straftaten des Raubes und der Erpressung nach den §§ 249 bis 255,l)gewerbsmäßige Hehlerei, Bandenhehlerei und gewerbsmäßige Bandenhehlerei nach den §§ 260 und 260a,m)Geldwäsche nach § 261, wenn die Vortat eine der in den Nummern 1 bis 11 genannten schweren Straftaten ist,n)Betrug und Computerbetrug unter den in § 263 Abs. 3 Satz 2 genannten Voraussetzungen und im Falle des § 263 Abs. 5, jeweils auch in Verbindung mit § 263a Abs. 2,o)Subventionsbetrug unter den in § 264 Abs. 2 Satz 2 genannten Voraussetzungen und im Falle des § 264 Abs. 3 in Verbindung mit § 263 Abs. 5,p)Sportwettbetrug und Manipulation von berufssportlichen Wettbewerben unter den in § 265e Satz 2 genannten Voraussetzungen,q)Vorenthalten und Veruntreuen von Arbeitsentgelt unter den in § 266a Absatz 4 Satz 2 Nummer 3 oder 4 genannten Voraussetzungen,r)Straftaten der Urkundenfälschung unter den in § 267 Abs. 3 Satz 2 genannten Voraussetzungen und im Fall des § 267 Abs. 4, jeweils auch in Verbindung mit § 268 Abs. 5 oder § 269 Abs. 3, sowie nach § 275 Abs. 2 und § 276 Abs. 2,s)Bankrott unter den in § 283a Satz 2 genannten Voraussetzungen,t)Straftaten gegen den Wettbewerb nach § 298 und, unter den in § 300 Satz 2 genannten Voraussetzungen, nach § 299,u)gemeingefährliche Straftaten in den Fällen der §§ 306 bis 306c, 307 Abs. 1 bis 3, des § 308 Absatz 1 bis 4, des § 309 Abs. 1 bis 4, des § 310 Abs. 1, der §§ 313, 314, 315 Abs. 3, des § 315b Abs. 3 sowie der §§ 316a und 316c,v)Bestechlichkeit und Bestechung nach den §§ 332 und 334, Straftaten des Friedensverrats, des Hochverrats und der Gefährdung des demokratischen Rechtsstaates sowie des Landesverrats und der Gefährdung der äußeren Sicherheit nach den §§ 80a bis 82, 84 bis 86, 87 bis 89a, 89c Absatz 1 bis 4 und 8, 94 bis 100a, Bestechlichkeit und Bestechung von Mandatsträgern nach § 108e, Straftaten gegen die Landesverteidigung nach den §§ 109d bis 109h, Straftaten gegen die öffentliche Ordnung nach § 127 Absatz 3 und 4 sowie den §§ 129 bis 130, Geld- und Wertzeichenfälschung nach den §§ 146 und 151, jeweils auch in Verbindung mit § 152, sowie nach § 152a Abs. 3 und § 152b Abs. 1 bis 4, Straftaten gegen die sexuelle Selbstbestimmung in den Fällen der §§ 176, 176c, 176d und, unter den in § 177 Absatz 6 Satz 2 Nummer 2 genannten Voraussetzungen, des § 177, Verbreitung, Erwerb und Besitz kinder- und jugendpornographischer Inhalte nach § 184b, § 184c Absatz 2, Mord und Totschlag nach den §§ 211 und 212, Straftaten gegen die persönliche Freiheit nach den §§ 232, 232a Absatz 1 bis 5, den §§ 232b, 233 Absatz 2, den §§ 233a, 234 bis 234b, 239a und 239b, Bandendiebstahl nach § 244 Abs. 1 Nr. 2, Wohnungseinbruchdiebstahl nach § 244 Absatz 4 und schwerer Bandendiebstahl nach § 244a, Straftaten des Raubes und der Erpressung nach den §§ 249 bis 255, gewerbsmäßige Hehlerei, Bandenhehlerei und gewerbsmäßige Bandenhehlerei nach den §§ 260 und 260a, Geldwäsche nach § 261, wenn die Vortat eine der in den Nummern 1 bis 11 genannten schweren Straftaten ist, Betrug und Computerbetrug unter den in § 263 Abs. 3 Satz 2 genannten Voraussetzungen und im Falle des § 263 Abs. 5, jeweils auch in Verbindung mit § 263a Abs. 2, Subventionsbetrug unter den in § 264 Abs. 2 Satz 2 genannten Voraussetzungen und im Falle des § 264 Abs. 3 in Verbindung mit § 263 Abs. 5, Sportwettbetrug und Manipulation von berufssportlichen Wettbewerben unter den in § 265e Satz 2 genannten Voraussetzungen, Vorenthalten und Veruntreuen von Arbeitsentgelt unter den in § 266a Absatz 4 Satz 2 Nummer 3 oder 4 genannten Voraussetzungen, Straftaten der Urkundenfälschung unter den in § 267 Abs. 3 Satz 2 genannten Voraussetzungen und im Fall des § 267 Abs. 4, jeweils auch in Verbindung mit § 268 Abs. 5 oder § 269 Abs. 3, sowie nach § 275 Abs. 2 und § 276 Abs. 2, Bankrott unter den in § 283a Satz 2 genannten Voraussetzungen, Straftaten gegen den Wettbewerb nach § 298 und, unter den in § 300 Satz 2 genannten Voraussetzungen, nach § 299, gemeingefährliche Straftaten in den Fällen der §§ 306 bis 306c, 307 Abs. 1 bis 3, des § 308 Absatz 1 bis 4, des § 309 Abs. 1 bis 4, des § 310 Abs. 1, der §§ 313, 314, 315 Abs. 3, des § 315b Abs. 3 sowie der §§ 316a und 316c, Bestechlichkeit und Bestechung nach den §§ 332 und 334,
+1. aus dem Strafgesetzbuch:
 
-2. aus der Abgabenordnung: a)Steuerhinterziehung unter den in § 370 Absatz 3 Satz 2 Nummer 1 genannten Voraussetzungen, sofern der Täter als Mitglied einer Bande, die sich zur fortgesetzten Begehung von Taten nach § 370 Absatz 1 verbunden hat, handelt, oder unter den in § 370 Absatz 3 Satz 2 Nummer 5 genannten Voraussetzungen,b)gewerbsmäßiger, gewaltsamer und bandenmäßiger Schmuggel nach § 373,c)Steuerhehlerei im Falle des § 374 Abs. 2, Steuerhinterziehung unter den in § 370 Absatz 3 Satz 2 Nummer 1 genannten Voraussetzungen, sofern der Täter als Mitglied einer Bande, die sich zur fortgesetzten Begehung von Taten nach § 370 Absatz 1 verbunden hat, handelt, oder unter den in § 370 Absatz 3 Satz 2 Nummer 5 genannten Voraussetzungen, gewerbsmäßiger, gewaltsamer und bandenmäßiger Schmuggel nach § 373, Steuerhehlerei im Falle des § 374 Abs. 2,
+a) Straftaten des Friedensverrats, des Hochverrats und der Gefährdung des demokratischen Rechtsstaates sowie des Landesverrats und der Gefährdung der äußeren Sicherheit nach den §§ 80a bis 82, 84 bis 86, 87 bis 89a, 89c Absatz 1 bis 4 und 8, 94 bis 100a,
 
-3. aus dem Anti-Doping-Gesetz: Straftaten nach § 4 Absatz 4 Nummer 2 Buchstabe b,
+b) Bestechlichkeit und Bestechung von Mandatsträgern nach § 108e,
 
-4. aus dem Asylgesetz: a)Verleitung zur missbräuchlichen Asylantragstellung nach § 84 Abs. 3,b)gewerbs- und bandenmäßige Verleitung zur missbräuchlichen Asylantragstellung nach § 84a, Verleitung zur missbräuchlichen Asylantragstellung nach § 84 Abs. 3, gewerbs- und bandenmäßige Verleitung zur missbräuchlichen Asylantragstellung nach § 84a,
+c) Straftaten gegen die Landesverteidigung nach den §§ 109d bis 109h,
 
-5. aus dem Aufenthaltsgesetz: a)Einschleusen von Ausländern und Personen, auf die das Freizügigkeitsgesetz/EU Anwendung findet, nach § 96 Absatz 1, 2 und 4,b)Einschleusen mit Todesfolge und gewerbs- und bandenmäßiges Einschleusen nach § 97, Einschleusen von Ausländern und Personen, auf die das Freizügigkeitsgesetz/EU Anwendung findet, nach § 96 Absatz 1, 2 und 4, Einschleusen mit Todesfolge und gewerbs- und bandenmäßiges Einschleusen nach § 97,
+d) Straftaten gegen die öffentliche Ordnung nach § 127 Absatz 3 und 4 sowie den §§ 129 bis 130,
 
-5a. aus dem Ausgangsstoffgesetz: Straftaten nach § 13 Absatz 2,
+e) Geld- und Wertzeichenfälschung nach den §§ 146 und 151, jeweils auch in Verbindung mit § 152, sowie nach § 152a Abs. 3 und § 152b Abs. 1 bis 4,
 
-6. aus dem Außenwirtschaftsgesetz: vorsätzliche Straftaten nach den §§ 17 und 18 des Außenwirtschaftsgesetzes,
+f) Straftaten gegen die sexuelle Selbstbestimmung in den Fällen der §§ 176, 176c, 176d und, unter den in § 177 Absatz 6 Satz 2 Nummer 2 genannten Voraussetzungen, des § 177,
 
-7. aus dem Betäubungsmittelgesetz: a)Straftaten nach einer in § 29 Abs. 3 Satz 2 Nr. 1 in Bezug genommenen Vorschrift unter den dort genannten Voraussetzungen,b)Straftaten nach den §§ 29a, 30 Abs. 1 Nr. 1, 2 und 4 sowie den §§ 30a und 30b, Straftaten nach einer in § 29 Abs. 3 Satz 2 Nr. 1 in Bezug genommenen Vorschrift unter den dort genannten Voraussetzungen, Straftaten nach den §§ 29a, 30 Abs. 1 Nr. 1, 2 und 4 sowie den §§ 30a und 30b,
+g) Verbreitung, Erwerb und Besitz kinder- und jugendpornographischer Inhalte nach § 184b, § 184c Absatz 2,
 
-7a. aus dem Konsumcannabisgesetz: a)Straftaten nach einer in § 34 Absatz 3 Satz 2 Nummer 1 in Bezug genommenen Vorschrift unter den dort genannten Voraussetzungen,b)Straftaten nach § 34 Absatz 4, Straftaten nach einer in § 34 Absatz 3 Satz 2 Nummer 1 in Bezug genommenen Vorschrift unter den dort genannten Voraussetzungen, Straftaten nach § 34 Absatz 4,
+h) Mord und Totschlag nach den §§ 211 und 212,
 
-7b. aus dem Medizinal-Cannabisgesetz: a)Straftaten nach einer in § 25 Absatz 4 Satz 2 Nummer 1 in Bezug genommenen Vorschrift unter den dort genannten Voraussetzungen,b)Straftaten nach § 25 Absatz 5, Straftaten nach einer in § 25 Absatz 4 Satz 2 Nummer 1 in Bezug genommenen Vorschrift unter den dort genannten Voraussetzungen, Straftaten nach § 25 Absatz 5,
+i) Straftaten gegen die persönliche Freiheit nach den §§ 232, 232a Absatz 1 bis 5, den §§ 232b, 233 Absatz 2, den §§ 233a, 234 bis 234b, 239a und 239b,
 
-8. aus dem Grundstoffüberwachungsgesetz: Straftaten nach § 19 Abs. 1 unter den in § 19 Abs. 3 Satz 2 genannten Voraussetzungen,
+j) Bandendiebstahl nach § 244 Abs. 1 Nr. 2, Wohnungseinbruchdiebstahl nach § 244 Absatz 4 und schwerer Bandendiebstahl nach § 244a,
 
-9. aus dem Gesetz über die Kontrolle von Kriegswaffen: a)Straftaten nach § 19 Abs. 1 bis 3 und § 20 Abs. 1 und 2 sowie § 20a Abs. 1 bis 3, jeweils auch in Verbindung mit § 21,b)Straftaten nach § 22a Abs. 1 bis 3, Straftaten nach § 19 Abs. 1 bis 3 und § 20 Abs. 1 und 2 sowie § 20a Abs. 1 bis 3, jeweils auch in Verbindung mit § 21, Straftaten nach § 22a Abs. 1 bis 3,
+k) Straftaten des Raubes und der Erpressung nach den §§ 249 bis 255,
 
-9a. aus dem Neue-psychoaktive-Stoffe-Gesetz: Straftaten nach § 4 Absatz 3 Nummer 1 Buchstabe a,
+l) gewerbsmäßige Hehlerei, Bandenhehlerei und gewerbsmäßige Bandenhehlerei nach den §§ 260 und 260a,
 
-9b. aus dem Sprengstoffgesetz: Straftaten nach § 40 Absatz 3a,
+m) Geldwäsche nach § 261, wenn die Vortat eine der in den Nummern 1 bis 11 genannten schweren Straftaten ist,
 
-10. aus dem Völkerstrafgesetzbuch: a)Völkermord nach § 6,b)Verbrechen gegen die Menschlichkeit nach § 7,c)Kriegsverbrechen nach den §§ 8 bis 12,d)Verbrechen der Aggression nach § 13, Völkermord nach § 6, Verbrechen gegen die Menschlichkeit nach § 7, Kriegsverbrechen nach den §§ 8 bis 12, Verbrechen der Aggression nach § 13,
+n) Betrug und Computerbetrug unter den in § 263 Abs. 3 Satz 2 genannten Voraussetzungen und im Falle des § 263 Abs. 5, jeweils auch in Verbindung mit § 263a Abs. 2,
 
-11. aus dem Waffengesetz: a)Straftaten nach § 51 Abs. 1 bis 3,b)Straftaten nach § 52 Abs. 1 Nr. 1 und 2 Buchstabe c und d sowie Absatz 5 und 6, Straftaten nach § 51 Abs. 1 bis 3, Straftaten nach § 52 Abs. 1 Nr. 1 und 2 Buchstabe c und d sowie Absatz 5 und 6,
+o) Subventionsbetrug unter den in § 264 Abs. 2 Satz 2 genannten Voraussetzungen und im Falle des § 264 Abs. 3 in Verbindung mit § 263 Abs. 5,
 
-12. aus dem Schwarzarbeitsbekämpfungsgesetz: Straftaten nach § 9.
+p) Sportwettbetrug und Manipulation von berufssportlichen Wettbewerben unter den in § 265e Satz 2 genannten Voraussetzungen,
+
+q) Vorenthalten und Veruntreuen von Arbeitsentgelt unter den in § 266a Absatz 4 Satz 2 Nummer 3 oder 4 genannten Voraussetzungen,
+
+r) Straftaten der Urkundenfälschung unter den in § 267 Abs. 3 Satz 2 genannten Voraussetzungen und im Fall des § 267 Abs. 4, jeweils auch in Verbindung mit § 268 Abs. 5 oder § 269 Abs. 3, sowie nach § 275 Abs. 2 und § 276 Abs. 2,
+
+s) Bankrott unter den in § 283a Satz 2 genannten Voraussetzungen,
+
+t) Straftaten gegen den Wettbewerb nach § 298 und, unter den in § 300 Satz 2 genannten Voraussetzungen, nach § 299,
+
+u) gemeingefährliche Straftaten in den Fällen der §§ 306 bis 306c, 307 Abs. 1 bis 3, des § 308 Absatz 1 bis 4, des § 309 Abs. 1 bis 4, des § 310 Abs. 1, der §§ 313, 314, 315 Abs. 3, des § 315b Abs. 3 sowie der §§ 316a und 316c,
+
+v) Bestechlichkeit und Bestechung nach den §§ 332 und 334,
+
+2. aus der Abgabenordnung:
+
+a) Steuerhinterziehung unter den in § 370 Absatz 3 Satz 2 Nummer 1 genannten Voraussetzungen, sofern der Täter als Mitglied einer Bande, die sich zur fortgesetzten Begehung von Taten nach § 370 Absatz 1 verbunden hat, handelt, oder unter den in § 370 Absatz 3 Satz 2 Nummer 5 genannten Voraussetzungen,
+
+b) gewerbsmäßiger, gewaltsamer und bandenmäßiger Schmuggel nach § 373,
+
+c) Steuerhehlerei im Falle des § 374 Abs. 2,
+
+3. aus dem Anti-Doping-Gesetz:
+
+Straftaten nach § 4 Absatz 4 Nummer 2 Buchstabe b,
+
+4. aus dem Asylgesetz:
+
+a) Verleitung zur missbräuchlichen Asylantragstellung nach § 84 Abs. 3,
+
+b) gewerbs- und bandenmäßige Verleitung zur missbräuchlichen Asylantragstellung nach § 84a,
+
+5. aus dem Aufenthaltsgesetz:
+
+a) Einschleusen von Ausländern und Personen, auf die das Freizügigkeitsgesetz/EU Anwendung findet, nach § 96 Absatz 1, 2 und 4,
+
+b) Einschleusen mit Todesfolge und gewerbs- und bandenmäßiges Einschleusen nach § 97,
+
+5a. aus dem Ausgangsstoffgesetz:
+
+Straftaten nach § 13 Absatz 2,
+
+6. aus dem Außenwirtschaftsgesetz:
+
+vorsätzliche Straftaten nach den §§ 17 und 18 des Außenwirtschaftsgesetzes,
+
+7. aus dem Betäubungsmittelgesetz:
+
+a) Straftaten nach einer in § 29 Abs. 3 Satz 2 Nr. 1 in Bezug genommenen Vorschrift unter den dort genannten Voraussetzungen,
+
+b) Straftaten nach den §§ 29a, 30 Abs. 1 Nr. 1, 2 und 4 sowie den §§ 30a und 30b,
+
+7a. aus dem Konsumcannabisgesetz:
+
+a) Straftaten nach einer in § 34 Absatz 3 Satz 2 Nummer 1 in Bezug genommenen Vorschrift unter den dort genannten Voraussetzungen,
+
+b) Straftaten nach § 34 Absatz 4,
+
+7b. aus dem Medizinal-Cannabisgesetz:
+
+a) Straftaten nach einer in § 25 Absatz 4 Satz 2 Nummer 1 in Bezug genommenen Vorschrift unter den dort genannten Voraussetzungen,
+
+b) Straftaten nach § 25 Absatz 5,
+
+8. aus dem Grundstoffüberwachungsgesetz:
+
+Straftaten nach § 19 Abs. 1 unter den in § 19 Abs. 3 Satz 2 genannten Voraussetzungen,
+
+9. aus dem Gesetz über die Kontrolle von Kriegswaffen:
+
+a) Straftaten nach § 19 Abs. 1 bis 3 und § 20 Abs. 1 und 2 sowie § 20a Abs. 1 bis 3, jeweils auch in Verbindung mit § 21,
+
+b) Straftaten nach § 22a Abs. 1 bis 3,
+
+9a. aus dem Neue-psychoaktive-Stoffe-Gesetz:
+
+Straftaten nach § 4 Absatz 3 Nummer 1 Buchstabe a,
+
+9b. aus dem Sprengstoffgesetz:
+
+Straftaten nach § 40 Absatz 3a,
+
+10. aus dem Völkerstrafgesetzbuch:
+
+a) Völkermord nach § 6,
+
+b) Verbrechen gegen die Menschlichkeit nach § 7,
+
+c) Kriegsverbrechen nach den §§ 8 bis 12,
+
+d) Verbrechen der Aggression nach § 13,
+
+11. aus dem Waffengesetz:
+
+a) Straftaten nach § 51 Abs. 1 bis 3,
+
+b) Straftaten nach § 52 Abs. 1 Nr. 1 und 2 Buchstabe c und d sowie Absatz 5 und 6,
+
+12. aus dem Schwarzarbeitsbekämpfungsgesetz:
+
+Straftaten nach § 9.
 
 (3) Die Anordnung darf sich nur gegen den Beschuldigten oder gegen Personen richten, von denen auf Grund bestimmter Tatsachen anzunehmen ist, dass sie für den Beschuldigten bestimmte oder von ihm herrührende Mitteilungen entgegennehmen oder weitergeben oder dass der Beschuldigte ihren Anschluss oder ihr informationstechnisches System benutzt.
 
@@ -1128,11 +1285,17 @@ Zur Aufklärung einer Straftat oder zur Ermittlung des Aufenthaltsortes einer Pe
 
 (5) Bei Maßnahmen nach Absatz 1 Satz 2 und 3 ist technisch sicherzustellen, dass
 
-1. ausschließlich überwacht und aufgezeichnet werden können: a)die laufende Telekommunikation (Absatz 1 Satz 2), oderb)Inhalte und Umstände der Kommunikation, die ab dem Zeitpunkt der Anordnung nach § 100e Absatz 1 auch während des laufenden Übertragungsvorgangs im öffentlichen Telekommunikationsnetz hätten überwacht und aufgezeichnet werden können (Absatz 1 Satz 3), die laufende Telekommunikation (Absatz 1 Satz 2), oder Inhalte und Umstände der Kommunikation, die ab dem Zeitpunkt der Anordnung nach § 100e Absatz 1 auch während des laufenden Übertragungsvorgangs im öffentlichen Telekommunikationsnetz hätten überwacht und aufgezeichnet werden können (Absatz 1 Satz 3),
+1. ausschließlich überwacht und aufgezeichnet werden können:
+
+a) die laufende Telekommunikation (Absatz 1 Satz 2), oder
+
+b) Inhalte und Umstände der Kommunikation, die ab dem Zeitpunkt der Anordnung nach § 100e Absatz 1 auch während des laufenden Übertragungsvorgangs im öffentlichen Telekommunikationsnetz hätten überwacht und aufgezeichnet werden können (Absatz 1 Satz 3),
 
 2. an dem informationstechnischen System nur Veränderungen vorgenommen werden, die für die Datenerhebung unerlässlich sind, und
 
 3. die vorgenommenen Veränderungen bei Beendigung der Maßnahme, soweit technisch möglich, automatisiert rückgängig gemacht werden.
+
+Das eingesetzte Mittel ist nach dem Stand der Technik gegen unbefugte Nutzung zu schützen. Kopierte Daten sind nach dem Stand der Technik gegen Veränderung, unbefugte Löschung und unbefugte Kenntnisnahme zu schützen.
 
 (6) Bei jedem Einsatz des technischen Mittels sind zu protokollieren
 
@@ -1158,29 +1321,99 @@ Zur Aufklärung einer Straftat oder zur Ermittlung des Aufenthaltsortes einer Pe
 
 (2) Besonders schwere Straftaten im Sinne des Absatzes 1 Nummer 1 sind:
 
-1. aus dem Strafgesetzbuch: a)Straftaten des Hochverrats und der Gefährdung des demokratischen Rechtsstaates sowie des Landesverrats und der Gefährdung der äußeren Sicherheit nach den §§ 81, 82, 89a Absatz 1 bis 7, § 89c Absatz 1 sowie Absatz 3 und 4, wenn es sich um eine Tat nach Absatz 1 handelt, nach den §§ 94, 95 Absatz 3 und § 96 Absatz 1, jeweils auch in Verbindung mit § 97b, sowie nach den §§ 97a, 98 Absatz 1 Satz 2, § 99 und den §§ 100, 100a Absatz 4,b)Betreiben krimineller Handelsplattformen im Internet in den Fällen des § 127 Absatz 3 und 4, sofern der Zweck der Handelsplattform im Internet darauf ausgerichtet ist, in den Buchstaben a und c bis o sowie in den Nummern 2 bis 10 genannte besonders schwere Straftaten zu ermöglichen oder zu fördern,c)Bildung krimineller Vereinigungen nach § 129 Absatz 1 in Verbindung mit Absatz 5 Satz 3 und Bildung terroristischer Vereinigungen nach § 129a Absatz 1, 2, 4, 5 Satz 1 erste Alternative, jeweils auch in Verbindung mit § 129b Absatz 1,d)Geld- und Wertzeichenfälschung nach den §§ 146 und 151, jeweils auch in Verbindung mit § 152, sowie nach § 152a Absatz 3 und § 152b Absatz 1 bis 4,e)Straftaten gegen die sexuelle Selbstbestimmung in den Fällen des § 176 Absatz 1 und der §§ 176c, 176d und, unter den in § 177 Absatz 6 Satz 2 Nummer 2 genannten Voraussetzungen, des § 177,f)Verbreitung, Erwerb und Besitz kinderpornografischer Inhalte in den Fällen des § 184b Absatz 1 Satz 1 und Absatz 2,g)Mord und Totschlag nach den §§ 211, 212,h)Straftaten gegen die persönliche Freiheit in den Fällen des § 232 Absatz 2 und 3, des § 232a Absatz 1, 3, 4 und 5 zweiter Halbsatz, des § 232b Absatz 1 und 3 sowie Absatz 4, dieser in Verbindung mit § 232a Absatz 4 und 5 zweiter Halbsatz, des § 233 Absatz 2, des § 233a Absatz 1, 3 und 4 zweiter Halbsatz, der §§ 234 und 234a Absatz 1 und 2 sowie der §§ 239a und 239b,i)Bandendiebstahl nach § 244 Absatz 1 Nummer 2 und schwerer Bandendiebstahl nach § 244a,j)schwerer Raub und Raub mit Todesfolge nach § 250 Absatz 1 oder Absatz 2, § 251,k)räuberische Erpressung nach § 255 und besonders schwerer Fall einer Erpressung nach § 253 unter den in § 253 Absatz 4 Satz 2 genannten Voraussetzungen,l)gewerbsmäßige Hehlerei, Bandenhehlerei und gewerbsmäßige Bandenhehlerei nach den §§ 260, 260a,m)besonders schwerer Fall der Geldwäsche nach § 261 unter den in § 261 Absatz 5 Satz 2 genannten Voraussetzungen, wenn die Vortat eine der in den Nummern 1 bis 7 genannten besonders schweren Straftaten ist,n)Computerbetrug in den Fällen des § 263a Absatz 2 in Verbindung mit § 263 Absatz 5,o)besonders schwerer Fall der Bestechlichkeit und Bestechung nach § 335 Absatz 1 unter den in § 335 Absatz 2 Nummer 1 bis 3 genannten Voraussetzungen, Straftaten des Hochverrats und der Gefährdung des demokratischen Rechtsstaates sowie des Landesverrats und der Gefährdung der äußeren Sicherheit nach den §§ 81, 82, 89a Absatz 1 bis 7, § 89c Absatz 1 sowie Absatz 3 und 4, wenn es sich um eine Tat nach Absatz 1 handelt, nach den §§ 94, 95 Absatz 3 und § 96 Absatz 1, jeweils auch in Verbindung mit § 97b, sowie nach den §§ 97a, 98 Absatz 1 Satz 2, § 99 und den §§ 100, 100a Absatz 4, Betreiben krimineller Handelsplattformen im Internet in den Fällen des § 127 Absatz 3 und 4, sofern der Zweck der Handelsplattform im Internet darauf ausgerichtet ist, in den Buchstaben a und c bis o sowie in den Nummern 2 bis 10 genannte besonders schwere Straftaten zu ermöglichen oder zu fördern, Bildung krimineller Vereinigungen nach § 129 Absatz 1 in Verbindung mit Absatz 5 Satz 3 und Bildung terroristischer Vereinigungen nach § 129a Absatz 1, 2, 4, 5 Satz 1 erste Alternative, jeweils auch in Verbindung mit § 129b Absatz 1, Geld- und Wertzeichenfälschung nach den §§ 146 und 151, jeweils auch in Verbindung mit § 152, sowie nach § 152a Absatz 3 und § 152b Absatz 1 bis 4, Straftaten gegen die sexuelle Selbstbestimmung in den Fällen des § 176 Absatz 1 und der §§ 176c, 176d und, unter den in § 177 Absatz 6 Satz 2 Nummer 2 genannten Voraussetzungen, des § 177, Verbreitung, Erwerb und Besitz kinderpornografischer Inhalte in den Fällen des § 184b Absatz 1 Satz 1 und Absatz 2, Mord und Totschlag nach den §§ 211, 212, Straftaten gegen die persönliche Freiheit in den Fällen des § 232 Absatz 2 und 3, des § 232a Absatz 1, 3, 4 und 5 zweiter Halbsatz, des § 232b Absatz 1 und 3 sowie Absatz 4, dieser in Verbindung mit § 232a Absatz 4 und 5 zweiter Halbsatz, des § 233 Absatz 2, des § 233a Absatz 1, 3 und 4 zweiter Halbsatz, der §§ 234 und 234a Absatz 1 und 2 sowie der §§ 239a und 239b, Bandendiebstahl nach § 244 Absatz 1 Nummer 2 und schwerer Bandendiebstahl nach § 244a, schwerer Raub und Raub mit Todesfolge nach § 250 Absatz 1 oder Absatz 2, § 251, räuberische Erpressung nach § 255 und besonders schwerer Fall einer Erpressung nach § 253 unter den in § 253 Absatz 4 Satz 2 genannten Voraussetzungen, gewerbsmäßige Hehlerei, Bandenhehlerei und gewerbsmäßige Bandenhehlerei nach den §§ 260, 260a, besonders schwerer Fall der Geldwäsche nach § 261 unter den in § 261 Absatz 5 Satz 2 genannten Voraussetzungen, wenn die Vortat eine der in den Nummern 1 bis 7 genannten besonders schweren Straftaten ist, Computerbetrug in den Fällen des § 263a Absatz 2 in Verbindung mit § 263 Absatz 5, besonders schwerer Fall der Bestechlichkeit und Bestechung nach § 335 Absatz 1 unter den in § 335 Absatz 2 Nummer 1 bis 3 genannten Voraussetzungen,
+1. aus dem Strafgesetzbuch:
 
-2. aus dem Asylgesetz: a)Verleitung zur missbräuchlichen Asylantragstellung nach § 84 Absatz 3,b)gewerbs- und bandenmäßige Verleitung zur missbräuchlichen Asylantragstellung nach § 84a Absatz 1, Verleitung zur missbräuchlichen Asylantragstellung nach § 84 Absatz 3, gewerbs- und bandenmäßige Verleitung zur missbräuchlichen Asylantragstellung nach § 84a Absatz 1,
+a) Straftaten des Hochverrats und der Gefährdung des demokratischen Rechtsstaates sowie des Landesverrats und der Gefährdung der äußeren Sicherheit nach den §§ 81, 82, 89a Absatz 1 bis 7, § 89c Absatz 1 sowie Absatz 3 und 4, wenn es sich um eine Tat nach Absatz 1 handelt, nach den §§ 94, 95 Absatz 3 und § 96 Absatz 1, jeweils auch in Verbindung mit § 97b, sowie nach den §§ 97a, 98 Absatz 1 Satz 2, § 99 und den §§ 100, 100a Absatz 4,
 
-3. aus dem Aufenthaltsgesetz: a)Einschleusen von Ausländern nach § 96 Absatz 2,b)Einschleusen mit Todesfolge oder gewerbs- und bandenmäßiges Einschleusen nach § 97, Einschleusen von Ausländern nach § 96 Absatz 2, Einschleusen mit Todesfolge oder gewerbs- und bandenmäßiges Einschleusen nach § 97,
+b) Betreiben krimineller Handelsplattformen im Internet in den Fällen des § 127 Absatz 3 und 4, sofern der Zweck der Handelsplattform im Internet darauf ausgerichtet ist, in den Buchstaben a und c bis o sowie in den Nummern 2 bis 10 genannte besonders schwere Straftaten zu ermöglichen oder zu fördern,
 
-4. aus dem Außenwirtschaftsgesetz: a)Straftaten nach § 17 Absatz 1, 2 und 3, jeweils auch in Verbindung mit Absatz 6 oder 7,b)Straftaten nach § 18 Absatz 7 und 8, jeweils auch in Verbindung mit Absatz 10, Straftaten nach § 17 Absatz 1, 2 und 3, jeweils auch in Verbindung mit Absatz 6 oder 7, Straftaten nach § 18 Absatz 7 und 8, jeweils auch in Verbindung mit Absatz 10,
+c) Bildung krimineller Vereinigungen nach § 129 Absatz 1 in Verbindung mit Absatz 5 Satz 3 und Bildung terroristischer Vereinigungen nach § 129a Absatz 1, 2, 4, 5 Satz 1 erste Alternative, jeweils auch in Verbindung mit § 129b Absatz 1,
 
-5. aus dem Betäubungsmittelgesetz: a)besonders schwerer Fall einer Straftat nach § 29 Absatz 1 Satz 1 Nummer 1, 5, 6, 10, 11 oder 13, Absatz 3 unter der in § 29 Absatz 3 Satz 2 Nummer 1 genannten Voraussetzung,b)eine Straftat nach den §§ 29a, 30 Absatz 1 Nummer 1, 2, 4, § 30a, besonders schwerer Fall einer Straftat nach § 29 Absatz 1 Satz 1 Nummer 1, 5, 6, 10, 11 oder 13, Absatz 3 unter der in § 29 Absatz 3 Satz 2 Nummer 1 genannten Voraussetzung, eine Straftat nach den §§ 29a, 30 Absatz 1 Nummer 1, 2, 4, § 30a,
+d) Geld- und Wertzeichenfälschung nach den §§ 146 und 151, jeweils auch in Verbindung mit § 152, sowie nach § 152a Absatz 3 und § 152b Absatz 1 bis 4,
 
-5a. aus dem Konsumcannabisgesetz: Straftaten nach § 34 Absatz 4 Nummer 1, 3 oder Nummer 4,
+e) Straftaten gegen die sexuelle Selbstbestimmung in den Fällen des § 176 Absatz 1 und der §§ 176c, 176d und, unter den in § 177 Absatz 6 Satz 2 Nummer 2 genannten Voraussetzungen, des § 177,
 
-5b. aus dem Medizinal-Cannabisgesetz: Straftaten nach § 25 Absatz 5 Nummer 1, 3 oder Nummer 4,
+f) Verbreitung, Erwerb und Besitz kinderpornografischer Inhalte in den Fällen des § 184b Absatz 1 Satz 1 und Absatz 2,
 
-6. aus dem Gesetz über die Kontrolle von Kriegswaffen: a)eine Straftat nach § 19 Absatz 2 oder § 20 Absatz 1, jeweils auch in Verbindung mit § 21,b)besonders schwerer Fall einer Straftat nach § 22a Absatz 1 in Verbindung mit Absatz 2, eine Straftat nach § 19 Absatz 2 oder § 20 Absatz 1, jeweils auch in Verbindung mit § 21, besonders schwerer Fall einer Straftat nach § 22a Absatz 1 in Verbindung mit Absatz 2,
+g) Mord und Totschlag nach den §§ 211, 212,
 
-7. aus dem Grundstoffüberwachungsgesetz: Straftaten nach § 19 Absatz 3,
+h) Straftaten gegen die persönliche Freiheit in den Fällen des § 232 Absatz 2 und 3, des § 232a Absatz 1, 3, 4 und 5 zweiter Halbsatz, des § 232b Absatz 1 und 3 sowie Absatz 4, dieser in Verbindung mit § 232a Absatz 4 und 5 zweiter Halbsatz, des § 233 Absatz 2, des § 233a Absatz 1, 3 und 4 zweiter Halbsatz, der §§ 234 und 234a Absatz 1 und 2 sowie der §§ 239a und 239b,
 
-8. aus dem Neue-psychoaktive-Stoffe-Gesetz: Straftaten nach § 4 Absatz 3 Nummer 1,
+i) Bandendiebstahl nach § 244 Absatz 1 Nummer 2 und schwerer Bandendiebstahl nach § 244a,
 
-9. aus dem Völkerstrafgesetzbuch: a)Völkermord nach § 6,b)Verbrechen gegen die Menschlichkeit nach § 7,c)Kriegsverbrechen nach den §§ 8 bis 12,d)Verbrechen der Aggression nach § 13, Völkermord nach § 6, Verbrechen gegen die Menschlichkeit nach § 7, Kriegsverbrechen nach den §§ 8 bis 12, Verbrechen der Aggression nach § 13,
+j) schwerer Raub und Raub mit Todesfolge nach § 250 Absatz 1 oder Absatz 2, § 251,
 
-10. aus dem Waffengesetz: a)besonders schwerer Fall einer Straftat nach § 51 Absatz 1 in Verbindung mit Absatz 2,b)besonders schwerer Fall einer Straftat nach § 52 Absatz 1 Nummer 1 in Verbindung mit Absatz 5. besonders schwerer Fall einer Straftat nach § 51 Absatz 1 in Verbindung mit Absatz 2, besonders schwerer Fall einer Straftat nach § 52 Absatz 1 Nummer 1 in Verbindung mit Absatz 5.
+k) räuberische Erpressung nach § 255 und besonders schwerer Fall einer Erpressung nach § 253 unter den in § 253 Absatz 4 Satz 2 genannten Voraussetzungen,
+
+l) gewerbsmäßige Hehlerei, Bandenhehlerei und gewerbsmäßige Bandenhehlerei nach den §§ 260, 260a,
+
+m) besonders schwerer Fall der Geldwäsche nach § 261 unter den in § 261 Absatz 5 Satz 2 genannten Voraussetzungen, wenn die Vortat eine der in den Nummern 1 bis 7 genannten besonders schweren Straftaten ist,
+
+n) Computerbetrug in den Fällen des § 263a Absatz 2 in Verbindung mit § 263 Absatz 5,
+
+o) besonders schwerer Fall der Bestechlichkeit und Bestechung nach § 335 Absatz 1 unter den in § 335 Absatz 2 Nummer 1 bis 3 genannten Voraussetzungen,
+
+2. aus dem Asylgesetz:
+
+a) Verleitung zur missbräuchlichen Asylantragstellung nach § 84 Absatz 3,
+
+b) gewerbs- und bandenmäßige Verleitung zur missbräuchlichen Asylantragstellung nach § 84a Absatz 1,
+
+3. aus dem Aufenthaltsgesetz:
+
+a) Einschleusen von Ausländern nach § 96 Absatz 2,
+
+b) Einschleusen mit Todesfolge oder gewerbs- und bandenmäßiges Einschleusen nach § 97,
+
+4. aus dem Außenwirtschaftsgesetz:
+
+a) Straftaten nach § 17 Absatz 1, 2 und 3, jeweils auch in Verbindung mit Absatz 6 oder 7,
+
+b) Straftaten nach § 18 Absatz 7 und 8, jeweils auch in Verbindung mit Absatz 10,
+
+5. aus dem Betäubungsmittelgesetz:
+
+a) besonders schwerer Fall einer Straftat nach § 29 Absatz 1 Satz 1 Nummer 1, 5, 6, 10, 11 oder 13, Absatz 3 unter der in § 29 Absatz 3 Satz 2 Nummer 1 genannten Voraussetzung,
+
+b) eine Straftat nach den §§ 29a, 30 Absatz 1 Nummer 1, 2, 4, § 30a,
+
+5a. aus dem Konsumcannabisgesetz:
+
+Straftaten nach § 34 Absatz 4 Nummer 1, 3 oder Nummer 4,
+
+5b. aus dem Medizinal-Cannabisgesetz:
+
+Straftaten nach § 25 Absatz 5 Nummer 1, 3 oder Nummer 4,
+
+6. aus dem Gesetz über die Kontrolle von Kriegswaffen:
+
+a) eine Straftat nach § 19 Absatz 2 oder § 20 Absatz 1, jeweils auch in Verbindung mit § 21,
+
+b) besonders schwerer Fall einer Straftat nach § 22a Absatz 1 in Verbindung mit Absatz 2,
+
+7. aus dem Grundstoffüberwachungsgesetz:
+
+Straftaten nach § 19 Absatz 3,
+
+8. aus dem Neue-psychoaktive-Stoffe-Gesetz:
+
+Straftaten nach § 4 Absatz 3 Nummer 1,
+
+9. aus dem Völkerstrafgesetzbuch:
+
+a) Völkermord nach § 6,
+
+b) Verbrechen gegen die Menschlichkeit nach § 7,
+
+c) Kriegsverbrechen nach den §§ 8 bis 12,
+
+d) Verbrechen der Aggression nach § 13,
+
+10. aus dem Waffengesetz:
+
+a) besonders schwerer Fall einer Straftat nach § 51 Absatz 1 in Verbindung mit Absatz 2,
+
+b) besonders schwerer Fall einer Straftat nach § 52 Absatz 1 Nummer 1 in Verbindung mit Absatz 5.
 
 (3) Die Maßnahme darf sich nur gegen den Beschuldigten richten. Ein Eingriff in informationstechnische Systeme anderer Personen ist nur zulässig, wenn auf Grund bestimmter Tatsachen anzunehmen ist, dass
 
@@ -1188,9 +1421,11 @@ Zur Aufklärung einer Straftat oder zur Ermittlung des Aufenthaltsortes einer Pe
 
 2. die Durchführung des Eingriffs in informationstechnische Systeme des Beschuldigten allein nicht zur Erforschung des Sachverhalts oder zur Ermittlung des Aufenthaltsortes eines Mitbeschuldigten führen wird.
 
+Die Maßnahme darf auch durchgeführt werden, wenn andere Personen unvermeidbar betroffen werden.
+
 (4) § 100a Absatz 5 und 6 gilt mit Ausnahme von Absatz 5 Satz 1 Nummer 1 entsprechend.
 
-> § 100b: IdF d. Art. 3 Nr. 9 G v. 17.8.2017 I 3202 mWv 24.8.2017; nach Maßgabe der Entscheidungsformel gem. BVerfGE v. 24.6.2025 I Nr. 201 – 1 BvR 180/23 - mit Art. 10 Abs. 1 iVm Art. 19 Abs. 1 Satz 2 GG unvereinbar; die Vorschrift gilt bis zu einer Neuregelung fort
+> § 100b: IdF d. Art. 3 Nr. 9 G v. 17.8.2017 I 3202 mWv 24.8.2017; nach Maßgabe der Entscheidungsformel gem. BVerfGE v. 24.6.2025 I Nr. 201 – 1 BvR 180/23 - mit Art. 10 Abs. 1 iVm Art. 19 Abs. 1 Satz 2 GG unvereinbar; die Vorschrift gilt bis zu einer Neuregelung fort. Zur Umsetzung der Anforderungen des BVerfG vgl. G v. 20.3.2026 I Nr. 95 mWv 2.4.2026.
 
 ### § 100c — Akustische Wohnraumüberwachung
 
@@ -1209,6 +1444,8 @@ Zur Aufklärung einer Straftat oder zur Ermittlung des Aufenthaltsortes einer Pe
 1. der in der Anordnung nach § 100e Absatz 3 bezeichnete Beschuldigte sich dort aufhält und
 
 2. die Maßnahme in Wohnungen des Beschuldigten allein nicht zur Erforschung des Sachverhalts oder zur Ermittlung des Aufenthaltsortes eines Mitbeschuldigten führen wird.
+
+Die Maßnahme darf auch durchgeführt werden, wenn andere Personen unvermeidbar betroffen werden.
 
 ### § 100d — Kernbereich privater Lebensgestaltung; Zeugnisverweigerungsberechtigte
 
@@ -1280,23 +1517,71 @@ Zur Aufklärung einer Straftat oder zur Ermittlung des Aufenthaltsortes einer Pe
 
 2. eine Straftat mittels Telekommunikation begangen hat,
 
+so dürfen Verkehrsdaten (§§ 9 und 12 des Telekommunikation-Digitale-Dienste-Datenschutz-Gesetzes und § 2a Absatz 1 des Gesetzes über die Errichtung einer Bundesanstalt für den Digitalfunk der Behörden und Organisationen mit Sicherheitsaufgaben) erhoben werden, soweit dies für die Erforschung des Sachverhalts erforderlich ist und die Erhebung der Daten in einem angemessenen Verhältnis zur Bedeutung der Sache steht. Im Fall des Satzes 1 Nummer 2 ist die Maßnahme nur zulässig, wenn die Erforschung des Sachverhalts auf andere Weise aussichtslos wäre. Die Erhebung gespeicherter (retrograder) Standortdaten ist nach diesem Absatz nur unter den Voraussetzungen des Absatzes 2 zulässig. Im Übrigen ist die Erhebung von Standortdaten nur für künftig anfallende Verkehrsdaten oder in Echtzeit und nur im Fall des Satzes 1 Nummer 1 zulässig, soweit sie für die Erforschung des Sachverhalts oder die Ermittlung des Aufenthaltsortes des Beschuldigten erforderlich ist.
+
 (2) Begründen bestimmte Tatsachen den Verdacht, dass jemand als Täter oder Teilnehmer eine der in Satz 2 bezeichneten besonders schweren Straftaten begangen hat oder in Fällen, in denen der Versuch strafbar ist, eine solche Straftat zu begehen versucht hat, und wiegt die Tat auch im Einzelfall besonders schwer, dürfen die nach § 176 des Telekommunikationsgesetzes gespeicherten Verkehrsdaten erhoben werden, soweit die Erforschung des Sachverhalts oder die Ermittlung des Aufenthaltsortes des Beschuldigten auf andere Weise wesentlich erschwert oder aussichtslos wäre und die Erhebung der Daten in einem angemessenen Verhältnis zur Bedeutung der Sache steht. Besonders schwere Straftaten im Sinne des Satzes 1 sind:
 
-1. aus dem Strafgesetzbuch: a)Straftaten des Hochverrats und der Gefährdung des demokratischen Rechtsstaates sowie des Landesverrats und der Gefährdung der äußeren Sicherheit nach den §§ 81, 82, 89a, nach den §§ 94, 95 Absatz 3 und § 96 Absatz 1, jeweils auch in Verbindung mit § 97b, sowie nach den §§ 97a, 98 Absatz 1 Satz 2, § 99 Absatz 1 und den §§ 100, 100a Absatz 4,b)besonders schwerer Fall des Landfriedensbruchs nach § 125a sowie Betreiben krimineller Handelsplattformen im Internet in den Fällen des § 127 Absatz 3 und 4,c)Bildung krimineller Vereinigungen nach § 129 Absatz 1 in Verbindung mit Absatz 5 Satz 3 sowie Bildung terroristischer Vereinigungen nach § 129a Absatz 1, 2, 4, 5 Satz 1 erste Alternative, jeweils auch in Verbindung mit § 129b Absatz 1,d)Straftaten gegen die sexuelle Selbstbestimmung in den Fällen der §§ 176, 176c, 176d und, unter den in § 177 Absatz 6 Satz 2 Nummer 2 genannten Voraussetzungen, des § 177,e)Verbreitung, Erwerb und Besitz kinder- und jugendpornographischer Inhalte in den Fällen des § 184b Absatz 1 Satz 1, Absatz 2 und 3 sowie des § 184c Absatz 2,f)Mord und Totschlag nach den §§ 211 und 212,g)Straftaten gegen die persönliche Freiheit in den Fällen der §§ 234, 234a Absatz 1, 2, §§ 239a, 239b und Zwangsprostitution und Zwangsarbeit nach § 232a Absatz 3, 4 oder 5 zweiter Halbsatz, § 232b Absatz 3 oder 4 in Verbindung mit § 232a Absatz 4 oder 5 zweiter Halbsatz und Ausbeutung unter Ausnutzung einer Freiheitsberaubung nach § 233a Absatz 3 oder 4 zweiter Halbsatz,h)Einbruchdiebstahl in eine dauerhaft genutzte Privatwohnung nach § 244 Absatz 4, schwerer Bandendiebstahl nach § 244a Absatz 1, schwerer Raub nach § 250 Absatz 1 oder Absatz 2, Raub mit Todesfolge nach § 251, räuberische Erpressung nach § 255 und besonders schwerer Fall einer Erpressung nach § 253 unter den in § 253 Absatz 4 Satz 2 genannten Voraussetzungen, gewerbsmäßige Bandenhehlerei nach § 260a Absatz 1, besonders schwerer Fall der Geldwäsche nach § 261 unter den in § 261 Absatz 5 Satz 2 genannten Voraussetzungen, wenn die Vortat eine der in den Nummern 1 bis 8 genannten besonders schweren Straftaten ist,i)gemeingefährliche Straftaten in den Fällen der §§ 306 bis 306c, 307 Absatz 1 bis 3, des § 308 Absatz 1 bis 3, des § 309 Absatz 1 bis 4, des § 310 Absatz 1, der §§ 313, 314, 315 Absatz 3, des § 315b Absatz 3 sowie der §§ 316a und 316c, Straftaten des Hochverrats und der Gefährdung des demokratischen Rechtsstaates sowie des Landesverrats und der Gefährdung der äußeren Sicherheit nach den §§ 81, 82, 89a, nach den §§ 94, 95 Absatz 3 und § 96 Absatz 1, jeweils auch in Verbindung mit § 97b, sowie nach den §§ 97a, 98 Absatz 1 Satz 2, § 99 Absatz 1 und den §§ 100, 100a Absatz 4, besonders schwerer Fall des Landfriedensbruchs nach § 125a sowie Betreiben krimineller Handelsplattformen im Internet in den Fällen des § 127 Absatz 3 und 4, Bildung krimineller Vereinigungen nach § 129 Absatz 1 in Verbindung mit Absatz 5 Satz 3 sowie Bildung terroristischer Vereinigungen nach § 129a Absatz 1, 2, 4, 5 Satz 1 erste Alternative, jeweils auch in Verbindung mit § 129b Absatz 1, Straftaten gegen die sexuelle Selbstbestimmung in den Fällen der §§ 176, 176c, 176d und, unter den in § 177 Absatz 6 Satz 2 Nummer 2 genannten Voraussetzungen, des § 177, Verbreitung, Erwerb und Besitz kinder- und jugendpornographischer Inhalte in den Fällen des § 184b Absatz 1 Satz 1, Absatz 2 und 3 sowie des § 184c Absatz 2, Mord und Totschlag nach den §§ 211 und 212, Straftaten gegen die persönliche Freiheit in den Fällen der §§ 234, 234a Absatz 1, 2, §§ 239a, 239b und Zwangsprostitution und Zwangsarbeit nach § 232a Absatz 3, 4 oder 5 zweiter Halbsatz, § 232b Absatz 3 oder 4 in Verbindung mit § 232a Absatz 4 oder 5 zweiter Halbsatz und Ausbeutung unter Ausnutzung einer Freiheitsberaubung nach § 233a Absatz 3 oder 4 zweiter Halbsatz, Einbruchdiebstahl in eine dauerhaft genutzte Privatwohnung nach § 244 Absatz 4, schwerer Bandendiebstahl nach § 244a Absatz 1, schwerer Raub nach § 250 Absatz 1 oder Absatz 2, Raub mit Todesfolge nach § 251, räuberische Erpressung nach § 255 und besonders schwerer Fall einer Erpressung nach § 253 unter den in § 253 Absatz 4 Satz 2 genannten Voraussetzungen, gewerbsmäßige Bandenhehlerei nach § 260a Absatz 1, besonders schwerer Fall der Geldwäsche nach § 261 unter den in § 261 Absatz 5 Satz 2 genannten Voraussetzungen, wenn die Vortat eine der in den Nummern 1 bis 8 genannten besonders schweren Straftaten ist, gemeingefährliche Straftaten in den Fällen der §§ 306 bis 306c, 307 Absatz 1 bis 3, des § 308 Absatz 1 bis 3, des § 309 Absatz 1 bis 4, des § 310 Absatz 1, der §§ 313, 314, 315 Absatz 3, des § 315b Absatz 3 sowie der §§ 316a und 316c,
+1. aus dem Strafgesetzbuch:
 
-2. aus dem Aufenthaltsgesetz: a)Einschleusen von Ausländern nach § 96 Absatz 2,b)Einschleusen mit Todesfolge oder gewerbs- und bandenmäßiges Einschleusen nach § 97, Einschleusen von Ausländern nach § 96 Absatz 2, Einschleusen mit Todesfolge oder gewerbs- und bandenmäßiges Einschleusen nach § 97,
+a) Straftaten des Hochverrats und der Gefährdung des demokratischen Rechtsstaates sowie des Landesverrats und der Gefährdung der äußeren Sicherheit nach den §§ 81, 82, 89a, nach den §§ 94, 95 Absatz 3 und § 96 Absatz 1, jeweils auch in Verbindung mit § 97b, sowie nach den §§ 97a, 98 Absatz 1 Satz 2, § 99 Absatz 1 und den §§ 100, 100a Absatz 4,
 
-3. aus dem Außenwirtschaftsgesetz: Straftaten nach § 17 Absatz 1 bis 3 und § 18 Absatz 7 und 8,
+b) besonders schwerer Fall des Landfriedensbruchs nach § 125a sowie Betreiben krimineller Handelsplattformen im Internet in den Fällen des § 127 Absatz 3 und 4,
 
-4. aus dem Betäubungsmittelgesetz: a)besonders schwerer Fall einer Straftat nach § 29 Absatz 1 Satz 1 Nummer 1, 5, 6, 10, 11 oder 13, Absatz 3 unter der in § 29 Absatz 3 Satz 2 Nummer 1 genannten Voraussetzung,b)eine Straftat nach den §§ 29a, 30 Absatz 1 Nummer 1, 2, 4, § 30a, besonders schwerer Fall einer Straftat nach § 29 Absatz 1 Satz 1 Nummer 1, 5, 6, 10, 11 oder 13, Absatz 3 unter der in § 29 Absatz 3 Satz 2 Nummer 1 genannten Voraussetzung, eine Straftat nach den §§ 29a, 30 Absatz 1 Nummer 1, 2, 4, § 30a,
+c) Bildung krimineller Vereinigungen nach § 129 Absatz 1 in Verbindung mit Absatz 5 Satz 3 sowie Bildung terroristischer Vereinigungen nach § 129a Absatz 1, 2, 4, 5 Satz 1 erste Alternative, jeweils auch in Verbindung mit § 129b Absatz 1,
 
-5. aus dem Grundstoffüberwachungsgesetz: eine Straftat nach § 19 Absatz 1 unter den in § 19 Absatz 3 Satz 2 genannten Voraussetzungen,
+d) Straftaten gegen die sexuelle Selbstbestimmung in den Fällen der §§ 176, 176c, 176d und, unter den in § 177 Absatz 6 Satz 2 Nummer 2 genannten Voraussetzungen, des § 177,
 
-6. aus dem Gesetz über die Kontrolle von Kriegswaffen: a)eine Straftat nach § 19 Absatz 2 oder § 20 Absatz 1, jeweils auch in Verbindung mit § 21,b)besonders schwerer Fall einer Straftat nach § 22a Absatz 1 in Verbindung mit Absatz 2, eine Straftat nach § 19 Absatz 2 oder § 20 Absatz 1, jeweils auch in Verbindung mit § 21, besonders schwerer Fall einer Straftat nach § 22a Absatz 1 in Verbindung mit Absatz 2,
+e) Verbreitung, Erwerb und Besitz kinder- und jugendpornographischer Inhalte in den Fällen des § 184b Absatz 1 Satz 1, Absatz 2 und 3 sowie des § 184c Absatz 2,
 
-7. aus dem Völkerstrafgesetzbuch: a)Völkermord nach § 6,b)Verbrechen gegen die Menschlichkeit nach § 7,c)Kriegsverbrechen nach den §§ 8 bis 12,d)Verbrechen der Aggression nach § 13, Völkermord nach § 6, Verbrechen gegen die Menschlichkeit nach § 7, Kriegsverbrechen nach den §§ 8 bis 12, Verbrechen der Aggression nach § 13,
+f) Mord und Totschlag nach den §§ 211 und 212,
 
-8. aus dem Waffengesetz: a)besonders schwerer Fall einer Straftat nach § 51 Absatz 1 in Verbindung mit Absatz 2,b)besonders schwerer Fall einer Straftat nach § 52 Absatz 1 Nummer 1 in Verbindung mit Absatz 5. besonders schwerer Fall einer Straftat nach § 51 Absatz 1 in Verbindung mit Absatz 2, besonders schwerer Fall einer Straftat nach § 52 Absatz 1 Nummer 1 in Verbindung mit Absatz 5.
+g) Straftaten gegen die persönliche Freiheit in den Fällen der §§ 234, 234a Absatz 1, 2, §§ 239a, 239b und Zwangsprostitution und Zwangsarbeit nach § 232a Absatz 3, 4 oder 5 zweiter Halbsatz, § 232b Absatz 3 oder 4 in Verbindung mit § 232a Absatz 4 oder 5 zweiter Halbsatz und Ausbeutung unter Ausnutzung einer Freiheitsberaubung nach § 233a Absatz 3 oder 4 zweiter Halbsatz,
+
+h) Einbruchdiebstahl in eine dauerhaft genutzte Privatwohnung nach § 244 Absatz 4, schwerer Bandendiebstahl nach § 244a Absatz 1, schwerer Raub nach § 250 Absatz 1 oder Absatz 2, Raub mit Todesfolge nach § 251, räuberische Erpressung nach § 255 und besonders schwerer Fall einer Erpressung nach § 253 unter den in § 253 Absatz 4 Satz 2 genannten Voraussetzungen, gewerbsmäßige Bandenhehlerei nach § 260a Absatz 1, besonders schwerer Fall der Geldwäsche nach § 261 unter den in § 261 Absatz 5 Satz 2 genannten Voraussetzungen, wenn die Vortat eine der in den Nummern 1 bis 8 genannten besonders schweren Straftaten ist,
+
+i) gemeingefährliche Straftaten in den Fällen der §§ 306 bis 306c, 307 Absatz 1 bis 3, des § 308 Absatz 1 bis 3, des § 309 Absatz 1 bis 4, des § 310 Absatz 1, der §§ 313, 314, 315 Absatz 3, des § 315b Absatz 3 sowie der §§ 316a und 316c,
+
+2. aus dem Aufenthaltsgesetz:
+
+a) Einschleusen von Ausländern nach § 96 Absatz 2,
+
+b) Einschleusen mit Todesfolge oder gewerbs- und bandenmäßiges Einschleusen nach § 97,
+
+3. aus dem Außenwirtschaftsgesetz:
+
+Straftaten nach § 17 Absatz 1 bis 3 und § 18 Absatz 7 und 8,
+
+4. aus dem Betäubungsmittelgesetz:
+
+a) besonders schwerer Fall einer Straftat nach § 29 Absatz 1 Satz 1 Nummer 1, 5, 6, 10, 11 oder 13, Absatz 3 unter der in § 29 Absatz 3 Satz 2 Nummer 1 genannten Voraussetzung,
+
+b) eine Straftat nach den §§ 29a, 30 Absatz 1 Nummer 1, 2, 4, § 30a,
+
+5. aus dem Grundstoffüberwachungsgesetz:
+
+eine Straftat nach § 19 Absatz 1 unter den in § 19 Absatz 3 Satz 2 genannten Voraussetzungen,
+
+6. aus dem Gesetz über die Kontrolle von Kriegswaffen:
+
+a) eine Straftat nach § 19 Absatz 2 oder § 20 Absatz 1, jeweils auch in Verbindung mit § 21,
+
+b) besonders schwerer Fall einer Straftat nach § 22a Absatz 1 in Verbindung mit Absatz 2,
+
+7. aus dem Völkerstrafgesetzbuch:
+
+a) Völkermord nach § 6,
+
+b) Verbrechen gegen die Menschlichkeit nach § 7,
+
+c) Kriegsverbrechen nach den §§ 8 bis 12,
+
+d) Verbrechen der Aggression nach § 13,
+
+8. aus dem Waffengesetz:
+
+a) besonders schwerer Fall einer Straftat nach § 51 Absatz 1 in Verbindung mit Absatz 2,
+
+b) besonders schwerer Fall einer Straftat nach § 52 Absatz 1 Nummer 1 in Verbindung mit Absatz 5.
 
 (3) Die Erhebung aller in einer Funkzelle angefallenen Verkehrsdaten (Funkzellenabfrage) ist nur zulässig,
 
@@ -1305,6 +1590,8 @@ Zur Aufklärung einer Straftat oder zur Ermittlung des Aufenthaltsortes einer Pe
 2. soweit die Erhebung der Daten in einem angemessenen Verhältnis zur Bedeutung der Sache steht und
 
 3. soweit die Erforschung des Sachverhalts oder die Ermittlung des Aufenthaltsortes des Beschuldigten auf andere Weise aussichtslos oder wesentlich erschwert wäre.
+
+Auf nach § 176 des Telekommunikationsgesetzes gespeicherte Verkehrsdaten darf für eine Funkzellenabfrage nur unter den Voraussetzungen des Absatzes 2 zurückgegriffen werden.
 
 (4) Die Erhebung von Verkehrsdaten nach Absatz 2, auch in Verbindung mit Absatz 3 Satz 2, die sich gegen eine der in § 53 Absatz 1 Satz 1 Nummer 1 bis 5 genannten Personen richtet und die voraussichtlich Erkenntnisse erbringen würde, über die diese das Zeugnis verweigern dürfte, ist unzulässig. Dennoch erlangte Erkenntnisse dürfen nicht verwendet werden. Aufzeichnungen hierüber sind unverzüglich zu löschen. Die Tatsache ihrer Erlangung und der Löschung der Aufzeichnungen ist aktenkundig zu machen. Die Sätze 2 bis 4 gelten entsprechend, wenn durch eine Ermittlungsmaßnahme, die sich nicht gegen eine in § 53 Absatz 1 Satz 1 Nummer 1 bis 5 genannte Person richtet, von dieser Person Erkenntnisse erlangt werden, über die sie das Zeugnis verweigern dürfte. § 160a Absatz 3 und 4 gilt entsprechend.
 
@@ -1317,6 +1604,8 @@ Zur Aufklärung einer Straftat oder zur Ermittlung des Aufenthaltsortes einer Pe
 1. Bildaufnahmen hergestellt werden,
 
 2. sonstige besondere für Observationszwecke bestimmte technische Mittel verwendet werden,
+
+wenn die Erforschung des Sachverhalts oder die Ermittlung des Aufenthaltsortes eines Beschuldigten auf andere Weise weniger erfolgversprechend oder erschwert wäre. Eine Maßnahme nach Satz 1 Nr. 2 ist nur zulässig, wenn Gegenstand der Untersuchung eine Straftat von erheblicher Bedeutung ist.
 
 (2) Die Maßnahmen dürfen sich nur gegen einen Beschuldigten richten. Gegen andere Personen sind
 
@@ -1336,6 +1625,8 @@ Zur Aufklärung einer Straftat oder zur Ermittlung des Aufenthaltsortes einer Pe
 
 2. der Standort eines Mobilfunkendgerätes
 
+ermittelt werden, soweit dies für die Erforschung des Sachverhalts oder die Ermittlung des Aufenthaltsortes des Beschuldigten erforderlich ist.
+
 (2) Personenbezogene Daten Dritter dürfen anlässlich solcher Maßnahmen nur erhoben werden, wenn dies aus technischen Gründen zur Erreichung des Zwecks nach Absatz 1 unvermeidbar ist. Über den Datenabgleich zur Ermittlung der gesuchten Geräte- und Kartennummer hinaus dürfen sie nicht verwendet werden und sind nach Beendigung der Maßnahme unverzüglich zu löschen.
 
 (3) § 100a Abs. 3 und § 100e Absatz 1 Satz 1 bis 3, Absatz 3 Satz 1 und Absatz 5 Satz 1 gelten entsprechend. Die Anordnung ist auf höchstens sechs Monate zu befristen. Eine Verlängerung um jeweils nicht mehr als sechs weitere Monate ist zulässig, soweit die in Absatz 1 bezeichneten Voraussetzungen fortbestehen.
@@ -1347,6 +1638,8 @@ Zur Aufklärung einer Straftat oder zur Ermittlung des Aufenthaltsortes einer Pe
 1. über Bestandsdaten gemäß § 3 Nummer 6 des Telekommunikationsgesetzes und über die nach § 172 des Telekommunikationsgesetzes erhobenen Daten (§ 174 Absatz 1 Satz 1 des Telekommunikationsgesetzes) von demjenigen, der geschäftsmäßig Telekommunikationsdienste erbringt oder daran mitwirkt, und
 
 2. über Bestandsdaten gemäß § 2 Absatz 2 Nummer 2 des Telekommunikation-Digitale-Dienste-Datenschutz-Gesetzes (§ 22 Absatz 1 Satz 1 des Telekommunikation-Digitale-Dienste-Datenschutz-Gesetzes) von demjenigen, der geschäftsmäßig eigene oder fremde digitale Dienste zur Nutzung bereithält oder den Zugang zur Nutzung vermittelt.
+
+Bezieht sich das Auskunftsverlangen nach Satz 1 Nummer 1 auf Daten, mittels derer der Zugriff auf Endgeräte oder auf Speichereinrichtungen, die in diesen Endgeräten oder hiervon räumlich getrennt eingesetzt werden, geschützt wird (§ 174 Absatz 1 Satz 2 des Telekommunikationsgesetzes), darf die Auskunft nur verlangt werden, wenn die gesetzlichen Voraussetzungen für die Nutzung der Daten vorliegen. Bezieht sich das Auskunftsverlangen nach Satz 1 Nummer 2 auf als Bestandsdaten erhobene Passwörter oder andere Daten, mittels derer der Zugriff auf Endgeräte oder auf Speichereinrichtungen, die in diesen Endgeräten oder hiervon räumlich getrennt eingesetzt werden, geschützt wird (§ 23 des Telekommunikation-Digitale-Dienste-Datenschutz-Gesetzes), darf die Auskunft nur verlangt werden, wenn die gesetzlichen Voraussetzungen für ihre Nutzung zur Verfolgung einer besonders schweren Straftat nach § 100b Absatz 2 Nummer 1 Buchstabe a, c, e, f, g, h oder m, Nummer 3 Buchstabe b erste Alternative oder Nummer 5, 5a, 5b, 6, 9 oder 10 vorliegen.
 
 (2) Die Auskunft nach Absatz 1 darf auch anhand einer zu einem bestimmten Zeitpunkt zugewiesenen Internetprotokoll-Adresse verlangt werden (§ 174 Absatz 1 Satz 3, § 177 Absatz 1 Nummer 3 des Telekommunikationsgesetzes und § 22 Absatz 1 Satz 3 und 4 des Telekommunikation-Digitale-Dienste-Datenschutz-Gesetzes). Das Vorliegen der Voraussetzungen für ein Auskunftsverlangen nach Satz 1 ist aktenkundig zu machen.
 
@@ -1362,11 +1655,37 @@ Zur Aufklärung einer Straftat oder zur Ermittlung des Aufenthaltsortes einer Pe
 
 (2) Soweit die Straftat nicht von Absatz 1 erfasst wird, dürfen Nutzungsdaten auch dann erhoben werden, wenn bestimmte Tatsachen den Verdacht begründen, dass jemand als Täter oder Teilnehmer mittels Telemedien eine der folgenden Straftaten begangen hat und die Erforschung des Sachverhalts auf andere Weise aussichtslos wäre:
 
-1. aus dem Strafgesetzbuch a)Verwenden von Kennzeichen verfassungswidriger Organisationen nach § 86a,b)Anleitung zur Begehung einer schweren staatsgefährdenden Gewalttat nach § 91,c)Öffentliche Aufforderung zu Straftaten nach § 111,d)Straftaten gegen die öffentliche Ordnung nach den §§ 126, 131 und 140,e)Beschimpfung von Bekenntnissen, Religionsgesellschaften und Weltanschauungsvereinigungen nach § 166,f)Verbreitung, Erwerb und Besitz kinderpornographischer Inhalte nach § 184b,g)Beleidigung, üble Nachrede und Verleumdung nach den §§ 185 bis 187 und Verunglimpfung des Andenkens Verstorbener nach § 189,h)Verletzungen des persönlichen Lebens- und Geheimbereichs nach den §§ 201a, 202a und 202c,i)Nachstellung nach § 238,j)Bedrohung nach § 241,k)Vorbereitung eines Computerbetruges nach § 263a Absatz 3,l)Datenveränderung und Computersabotage nach den §§ 303a und 303b Absatz 1, Verwenden von Kennzeichen verfassungswidriger Organisationen nach § 86a, Anleitung zur Begehung einer schweren staatsgefährdenden Gewalttat nach § 91, Öffentliche Aufforderung zu Straftaten nach § 111, Straftaten gegen die öffentliche Ordnung nach den §§ 126, 131 und 140, Beschimpfung von Bekenntnissen, Religionsgesellschaften und Weltanschauungsvereinigungen nach § 166, Verbreitung, Erwerb und Besitz kinderpornographischer Inhalte nach § 184b, Beleidigung, üble Nachrede und Verleumdung nach den §§ 185 bis 187 und Verunglimpfung des Andenkens Verstorbener nach § 189, Verletzungen des persönlichen Lebens- und Geheimbereichs nach den §§ 201a, 202a und 202c, Nachstellung nach § 238, Bedrohung nach § 241, Vorbereitung eines Computerbetruges nach § 263a Absatz 3, Datenveränderung und Computersabotage nach den §§ 303a und 303b Absatz 1,
+1. aus dem Strafgesetzbuch
+
+a) Verwenden von Kennzeichen verfassungswidriger Organisationen nach § 86a,
+
+b) Anleitung zur Begehung einer schweren staatsgefährdenden Gewalttat nach § 91,
+
+c) Öffentliche Aufforderung zu Straftaten nach § 111,
+
+d) Straftaten gegen die öffentliche Ordnung nach den §§ 126, 131 und 140,
+
+e) Beschimpfung von Bekenntnissen, Religionsgesellschaften und Weltanschauungsvereinigungen nach § 166,
+
+f) Verbreitung, Erwerb und Besitz kinderpornographischer Inhalte nach § 184b,
+
+g) Beleidigung, üble Nachrede und Verleumdung nach den §§ 185 bis 187 und Verunglimpfung des Andenkens Verstorbener nach § 189,
+
+h) Verletzungen des persönlichen Lebens- und Geheimbereichs nach den §§ 201a, 202a und 202c,
+
+i) Nachstellung nach § 238,
+
+j) Bedrohung nach § 241,
+
+k) Vorbereitung eines Computerbetruges nach § 263a Absatz 3,
+
+l) Datenveränderung und Computersabotage nach den §§ 303a und 303b Absatz 1,
 
 2. aus dem Gesetz über Urheberrecht und verwandte Schutzrechte Straftaten nach den §§ 106 bis 108b,
 
 3. aus dem Bundesdatenschutzgesetz nach § 42.
+
+Satz 1 gilt nicht für die Erhebung von Standortdaten.
 
 (3) Abweichend von Absatz 1 und 2 darf die Staatsanwaltschaft ausschließlich zur Identifikation des Nutzers Auskunft über die nach § 2 Absatz 2 Nummer 3 Buchstabe a des Telekommunikation-Digitale-Dienste-Datenschutz-Gesetzes erhobenen Daten verlangen, wenn ihr der Inhalt der Nutzung des digitalen Dienstes nach § 1 Absatz 4 Nummer 1 des Digitale-Dienste-Gesetzes bereits bekannt ist.
 
@@ -1392,7 +1711,13 @@ Zur Aufklärung einer Straftat oder zur Ermittlung des Aufenthaltsortes einer Pe
 
 4. des § 100b die Zielperson sowie die erheblich mitbetroffenen Personen,
 
-5. des § 100c a)der Beschuldigte, gegen den sich die Maßnahme richtete,b)sonstige überwachte Personen,c)Personen, die die überwachte Wohnung zur Zeit der Durchführung der Maßnahme innehatten oder bewohnten, der Beschuldigte, gegen den sich die Maßnahme richtete, sonstige überwachte Personen, Personen, die die überwachte Wohnung zur Zeit der Durchführung der Maßnahme innehatten oder bewohnten,
+5. des § 100c
+
+a) der Beschuldigte, gegen den sich die Maßnahme richtete,
+
+b) sonstige überwachte Personen,
+
+c) Personen, die die überwachte Wohnung zur Zeit der Durchführung der Maßnahme innehatten oder bewohnten,
 
 6. des § 100f die Zielperson sowie die erheblich mitbetroffenen Personen,
 
@@ -1400,7 +1725,13 @@ Zur Aufklärung einer Straftat oder zur Ermittlung des Aufenthaltsortes einer Pe
 
 8. des § 100i die Zielperson,
 
-9. des § 110a a)die Zielperson,b)die erheblich mitbetroffenen Personen,c)die Personen, deren nicht allgemein zugängliche Wohnung der Verdeckte Ermittler betreten hat, die Zielperson, die erheblich mitbetroffenen Personen, die Personen, deren nicht allgemein zugängliche Wohnung der Verdeckte Ermittler betreten hat,
+9. des § 110a
+
+a) die Zielperson,
+
+b) die erheblich mitbetroffenen Personen,
+
+c) die Personen, deren nicht allgemein zugängliche Wohnung der Verdeckte Ermittler betreten hat,
 
 10. des § 163d die betroffenen Personen, gegen die nach Auswertung der Daten weitere Ermittlungen geführt wurden,
 
@@ -1409,6 +1740,8 @@ Zur Aufklärung einer Straftat oder zur Ermittlung des Aufenthaltsortes einer Pe
 12. des § 163f die Zielperson sowie die erheblich mitbetroffenen Personen,
 
 13. des § 163g die Zielperson
+
+zu benachrichtigen. Dabei ist auf die Möglichkeit nachträglichen Rechtsschutzes nach Absatz 7 und die dafür vorgesehene Frist hinzuweisen. Die Benachrichtigung unterbleibt, wenn ihr überwiegende schutzwürdige Belange einer betroffenen Person entgegenstehen. Zudem kann die Benachrichtigung einer in Satz 1 Nummer 2 und 3 bezeichneten Person, gegen die sich die Maßnahme nicht gerichtet hat, unterbleiben, wenn diese von der Maßnahme nur unerheblich betroffen wurde und anzunehmen ist, dass sie kein Interesse an einer Benachrichtigung hat. Nachforschungen zur Feststellung der Identität einer in Satz 1 bezeichneten Person sind nur vorzunehmen, wenn dies unter Berücksichtigung der Eingriffsintensität der Maßnahme gegenüber dieser Person, des Aufwands für die Feststellung ihrer Identität sowie der daraus für diese oder andere Personen folgenden Beeinträchtigungen geboten ist.
 
 (5) Die Benachrichtigung erfolgt, sobald dies ohne Gefährdung des Untersuchungszwecks, des Lebens, der körperlichen Unversehrtheit und der persönlichen Freiheit einer Person und von bedeutenden Vermögenswerten, im Fall des § 110a auch der Möglichkeit der weiteren Verwendung des Verdeckten Ermittlers möglich ist. Wird die Benachrichtigung nach Satz 1 zurückgestellt, sind die Gründe aktenkundig zu machen.
 
@@ -1426,6 +1759,8 @@ Zur Aufklärung einer Straftat oder zur Ermittlung des Aufenthaltsortes einer Pe
 
 2. der nach § 100a Absatz 4 Satz 1 zur Auskunft Verpflichtete auch mitzuteilen hat, welche der von ihm übermittelten Daten nach § 176 des Telekommunikationsgesetzes gespeichert wurden.
 
+In den Fällen des § 100g Absatz 2, auch in Verbindung mit § 100g Absatz 3 Satz 2, findet abweichend von Satz 1 § 100e Absatz 1 Satz 2 keine Anwendung. Bei Funkzellenabfragen nach § 100g Absatz 3 genügt abweichend von § 100e Absatz 3 Satz 2 Nummer 5 eine räumlich und zeitlich eng begrenzte und hinreichend bestimmte Bezeichnung der Telekommunikation.
+
 (1a) Bei der Erhebung und Beauskunftung von Nutzungsdaten eines digitalen Dienstes nach § 1 Absatz 4 Nummer 1 des Digitale-Dienste-Gesetzes nach § 100k gilt § 100a Absatz 3 und 4, bei der Erhebung von Nutzungsdaten nach § 100k Absatz 1 und 2 zudem § 100e Absatz 1 und 3 bis 5 entsprechend mit der Maßgabe, dass in der Entscheidungsformel nach § 100e Absatz 3 Satz 2 an die Stelle der Rufnummer (§ 100e Absatz 3 Satz 2 Nummer 5), soweit möglich eine eindeutige Kennung des Nutzerkontos des Betroffenen, ansonsten eine möglichst genaue Bezeichnung des digitalen Dienstes nach § 1 Absatz 4 Nummer 1 des Digitale-Dienste-Gesetzes tritt, auf den sich das Auskunftsverlangen bezieht.
 
 (2) Wird eine Maßnahme nach § 100g oder § 100k Absatz 1 oder Absatz 2 angeordnet oder verlängert, sind in der Begründung einzelfallbezogen insbesondere die wesentlichen Erwägungen zur Erforderlichkeit und Angemessenheit der Maßnahme, auch hinsichtlich des Umfangs der zu erhebenden Daten und des Zeitraums, für den sie erhoben werden sollen, darzulegen.
@@ -1437,6 +1772,8 @@ Zur Aufklärung einer Straftat oder zur Ermittlung des Aufenthaltsortes einer Pe
 1. in anderen Strafverfahren zur Aufklärung einer Straftat, auf Grund derer eine Maßnahme nach § 100g Absatz 2, auch in Verbindung mit § 100g Absatz 1 Satz 3 oder Absatz 3 Satz 2, angeordnet werden könnte, oder zur Ermittlung des Aufenthalts der einer solchen Straftat beschuldigten Person,
 
 2. Übermittlung zu Zwecken der Abwehr von konkreten Gefahren für Leib, Leben oder Freiheit einer Person oder für den Bestand des Bundes oder eines Landes (§ 177 Absatz 1 Nummer 2 des Telekommunikationsgesetzes).
+
+Die Stelle, die die Daten weiterleitet, macht die Weiterleitung und deren Zweck aktenkundig. Sind die Daten nach Satz 1 Nummer 2 nicht mehr zur Abwehr der Gefahr oder nicht mehr für eine vorgerichtliche oder gerichtliche Überprüfung der zur Gefahrenabwehr getroffenen Maßnahmen erforderlich, so sind Aufzeichnungen über diese Daten von der für die Gefahrenabwehr zuständigen Stelle unverzüglich zu löschen. Die Löschung ist aktenkundig zu machen. Soweit die Löschung lediglich für eine etwaige vorgerichtliche oder gerichtliche Überprüfung zurückgestellt ist, dürfen die Daten nur für diesen Zweck verwendet werden; für eine Verwendung zu anderen Zwecken sind sie zu sperren.
 
 (5) Sind verwertbare personenbezogene Daten, die nach § 176 des Telekommunikationsgesetzes gespeichert waren, durch eine entsprechende polizeirechtliche Maßnahme erlangt worden, dürfen sie in einem Strafverfahren ohne Einwilligung der Beteiligten der betroffenen Telekommunikation nur zur Aufklärung einer Straftat, auf Grund derer eine Maßnahme nach § 100g Absatz 2, auch in Verbindung mit Absatz 3 Satz 2, angeordnet werden könnte, oder zur Ermittlung des Aufenthalts der einer solchen Straftat beschuldigten Person verwendet werden.
 
@@ -1460,7 +1797,11 @@ Zur Aufklärung einer Straftat oder zur Ermittlung des Aufenthaltsortes einer Pe
 
 3. die jeweils zugrunde liegende Anlassstraftat nach der Unterteilung in § 100a Absatz 2;
 
-4. die Anzahl der Verfahren, in denen ein Eingriff in ein von dem Betroffenen genutztes informationstechnisches System nach § 100a Absatz 1 Satz 2 und 3 a)im richterlichen Beschluss angeordnet wurde undb)tatsächlich durchgeführt wurde. im richterlichen Beschluss angeordnet wurde und tatsächlich durchgeführt wurde.
+4. die Anzahl der Verfahren, in denen ein Eingriff in ein von dem Betroffenen genutztes informationstechnisches System nach § 100a Absatz 1 Satz 2 und 3
+
+a) im richterlichen Beschluss angeordnet wurde und
+
+b) tatsächlich durchgeführt wurde.
 
 (3) In den Übersichten über Maßnahmen nach § 100b sind anzugeben:
 
@@ -1500,9 +1841,25 @@ Zur Aufklärung einer Straftat oder zur Ermittlung des Aufenthaltsortes einer Pe
 
 (5) In den Übersichten über Maßnahmen nach § 100g sind anzugeben:
 
-1. unterschieden nach Maßnahmen nach § 100g Absatz 1, 2 und 3 a)die Anzahl der Verfahren, in denen diese Maßnahmen durchgeführt wurden;b)die Anzahl der Erstanordnungen, mit denen diese Maßnahmen angeordnet wurden;c)die Anzahl der Verlängerungsanordnungen, mit denen diese Maßnahmen angeordnet wurden; die Anzahl der Verfahren, in denen diese Maßnahmen durchgeführt wurden; die Anzahl der Erstanordnungen, mit denen diese Maßnahmen angeordnet wurden; die Anzahl der Verlängerungsanordnungen, mit denen diese Maßnahmen angeordnet wurden;
+1. unterschieden nach Maßnahmen nach § 100g Absatz 1, 2 und 3
 
-2. untergliedert nach der Anzahl der zurückliegenden Wochen, für die die Erhebung von Verkehrsdaten angeordnet wurde, jeweils bemessen ab dem Zeitpunkt der Anordnung a)die Anzahl der Anordnungen nach § 100g Absatz 1;b)die Anzahl der Anordnungen nach § 100g Absatz 2;c)die Anzahl der Anordnungen nach § 100g Absatz 3;d)die Anzahl der Anordnungen, die teilweise ergebnislos geblieben sind, weil die abgefragten Daten teilweise nicht verfügbar waren;e)die Anzahl der Anordnungen, die ergebnislos geblieben sind, weil keine Daten verfügbar waren. die Anzahl der Anordnungen nach § 100g Absatz 1; die Anzahl der Anordnungen nach § 100g Absatz 2; die Anzahl der Anordnungen nach § 100g Absatz 3; die Anzahl der Anordnungen, die teilweise ergebnislos geblieben sind, weil die abgefragten Daten teilweise nicht verfügbar waren; die Anzahl der Anordnungen, die ergebnislos geblieben sind, weil keine Daten verfügbar waren.
+a) die Anzahl der Verfahren, in denen diese Maßnahmen durchgeführt wurden;
+
+b) die Anzahl der Erstanordnungen, mit denen diese Maßnahmen angeordnet wurden;
+
+c) die Anzahl der Verlängerungsanordnungen, mit denen diese Maßnahmen angeordnet wurden;
+
+2. untergliedert nach der Anzahl der zurückliegenden Wochen, für die die Erhebung von Verkehrsdaten angeordnet wurde, jeweils bemessen ab dem Zeitpunkt der Anordnung
+
+a) die Anzahl der Anordnungen nach § 100g Absatz 1;
+
+b) die Anzahl der Anordnungen nach § 100g Absatz 2;
+
+c) die Anzahl der Anordnungen nach § 100g Absatz 3;
+
+d) die Anzahl der Anordnungen, die teilweise ergebnislos geblieben sind, weil die abgefragten Daten teilweise nicht verfügbar waren;
+
+e) die Anzahl der Anordnungen, die ergebnislos geblieben sind, weil keine Daten verfügbar waren.
 
 (6) In den Übersichten über Maßnahmen nach § 100k sind jeweils unterschieden nach Maßnahmen nach den Absätzen 1 und 2 anzugeben:
 
@@ -1510,7 +1867,11 @@ Zur Aufklärung einer Straftat oder zur Ermittlung des Aufenthaltsortes einer Pe
 
 2. die Anzahl der Anordnungen, unterschieden nach Erst- und Verlängerungsanordnungen;
 
-3. untergliedert nach der Anzahl der zurückliegenden Wochen, für die die Erhebung von Nutzungsdaten angeordnet wurde, jeweils bemessen ab dem Zeitpunkt der Anordnung a)die Anzahl der Anordnungen, die teilweise ergebnislos geblieben sind, weil die abgefragten Daten teilweise nicht verfügbar waren;b)die Anzahl der Anordnungen, die ergebnislos geblieben sind, weil keine Daten verfügbar waren. die Anzahl der Anordnungen, die teilweise ergebnislos geblieben sind, weil die abgefragten Daten teilweise nicht verfügbar waren; die Anzahl der Anordnungen, die ergebnislos geblieben sind, weil keine Daten verfügbar waren.
+3. untergliedert nach der Anzahl der zurückliegenden Wochen, für die die Erhebung von Nutzungsdaten angeordnet wurde, jeweils bemessen ab dem Zeitpunkt der Anordnung
+
+a) die Anzahl der Anordnungen, die teilweise ergebnislos geblieben sind, weil die abgefragten Daten teilweise nicht verfügbar waren;
+
+b) die Anzahl der Anordnungen, die ergebnislos geblieben sind, weil keine Daten verfügbar waren.
 
 ### § 102 — Durchsuchung bei Beschuldigten
 
@@ -1590,6 +1951,8 @@ Die in Verwahrung oder in Beschlag genommenen Gegenstände sind genau zu verzeic
 
 4. von einem Bandenmitglied oder in anderer Weise organisiert
 
+begangen worden ist. Zur Aufklärung von Verbrechen dürfen Verdeckte Ermittler auch eingesetzt werden, soweit auf Grund bestimmter Tatsachen die Gefahr der Wiederholung besteht. Der Einsatz ist nur zulässig, soweit die Aufklärung auf andere Weise aussichtslos oder wesentlich erschwert wäre. Zur Aufklärung von Verbrechen dürfen Verdeckte Ermittler außerdem eingesetzt werden, wenn die besondere Bedeutung der Tat den Einsatz gebietet und andere Maßnahmen aussichtslos wären. § 100d Absatz 1 und 2 gilt entsprechend.
+
 (2) Verdeckte Ermittler sind Beamte des Polizeidienstes, die unter einer ihnen verliehenen, auf Dauer angelegten, veränderten Identität (Legende) ermitteln. Sie dürfen unter der Legende am Rechtsverkehr teilnehmen.
 
 (3) Soweit es für den Aufbau oder die Aufrechterhaltung der Legende unerläßlich ist, dürfen entsprechende Urkunden hergestellt, verändert und gebraucht werden.
@@ -1603,6 +1966,8 @@ Die in Verwahrung oder in Beschlag genommenen Gegenstände sind genau zu verzeic
 1. die sich gegen einen bestimmten Beschuldigten richten oder
 
 2. bei denen der Verdeckte Ermittler eine Wohnung betritt, die nicht allgemein zugänglich ist,
+
+bedürfen der Zustimmung des Gerichts. Bei Gefahr im Verzug genügt die Zustimmung der Staatsanwaltschaft. Kann die Entscheidung der Staatsanwaltschaft nicht rechtzeitig eingeholt werden, so ist sie unverzüglich herbeizuführen. Die Maßnahme ist zu beenden, wenn nicht das Gericht binnen drei Werktagen zustimmt. Absatz 1 Satz 3 und 4 gilt entsprechend.
 
 (3) Die Identität des Verdeckten Ermittlers kann auch nach Beendigung des Einsatzes geheimgehalten werden. Die Staatsanwaltschaft und das Gericht, die für die Entscheidung über die Zustimmung zu dem Einsatz zuständig sind, können verlangen, daß die Identität ihnen gegenüber offenbart wird. Im übrigen ist in einem Strafverfahren die Geheimhaltung der Identität nach Maßgabe des § 96 zulässig, insbesondere dann, wenn Anlaß zu der Besorgnis besteht, daß die Offenbarung Leben, Leib oder Freiheit des Verdeckten Ermittlers oder einer anderen Person oder die Möglichkeit der weiteren Verwendung des Verdeckten Ermittlers gefährden würde.
 
@@ -1630,11 +1995,11 @@ Einsätze, bei denen entsprechend § 176e Absatz 5 oder § 184b Absatz 6 des Str
 
 (3) Die vorläufige Entziehung der Fahrerlaubnis wirkt zugleich als Anordnung oder Bestätigung der Beschlagnahme des von einer deutschen Behörde ausgestellten Führerscheins. Dies gilt auch, wenn der Führerschein von einer Behörde eines Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum ausgestellt worden ist, sofern der Inhaber seinen ordentlichen Wohnsitz im Inland hat.
 
-(4) Ist ein Führerschein beschlagnahmt, weil er nach § 69 Abs. 3 Satz 2 des Strafgesetzbuches eingezogen werden kann, und bedarf es einer richterlichen Entscheidung über die Beschlagnahme, so tritt an deren Stelle die Entscheidung über die vorläufige Entziehung der Fahrerlaubnis.
+(4) Ist ein Führerschein beschlagnahmt, weil er nach § 69 Absatz 3 Satz 2 oder nach § 69b Absatz 2 Satz 1 des Strafgesetzbuches eingezogen werden kann, und bedarf es einer richterlichen Entscheidung über die Beschlagnahme, so tritt an deren Stelle die Entscheidung über die vorläufige Entziehung der Fahrerlaubnis.
 
-(5) Ein Führerschein, der in Verwahrung genommen, sichergestellt oder beschlagnahmt ist, weil er nach § 69 Abs. 3 Satz 2 des Strafgesetzbuches eingezogen werden kann, ist dem Beschuldigten zurückzugeben, wenn der Richter die vorläufige Entziehung der Fahrerlaubnis wegen Fehlens der in Absatz 1 bezeichneten Voraussetzungen ablehnt, wenn er sie aufhebt oder wenn das Gericht im Urteil die Fahrerlaubnis nicht entzieht. Wird jedoch im Urteil ein Fahrverbot nach § 44 des Strafgesetzbuches verhängt, so kann die Rückgabe des Führerscheins aufgeschoben werden, wenn der Beschuldigte nicht widerspricht.
+(5) Ein Führerschein, der in Verwahrung genommen, sichergestellt oder beschlagnahmt ist, weil er nach § 69 Absatz 3 Satz 2 oder nach § 69b Absatz 2 Satz 1 des Strafgesetzbuches eingezogen werden kann, ist dem Beschuldigten zurückzugeben, wenn der Richter die vorläufige Entziehung der Fahrerlaubnis wegen Fehlens der in Absatz 1 bezeichneten Voraussetzungen ablehnt, wenn er sie aufhebt oder wenn das Gericht im Urteil die Fahrerlaubnis nicht entzieht. Wird jedoch im Urteil ein Fahrverbot nach § 44 des Strafgesetzbuches verhängt, so kann die Rückgabe des Führerscheins aufgeschoben werden, wenn der Beschuldigte nicht widerspricht.
 
-(6) In anderen als in Absatz 3 Satz 2 genannten ausländischen Führerscheinen ist die vorläufige Entziehung der Fahrerlaubnis zu vermerken. Bis zur Eintragung dieses Vermerkes kann der Führerschein beschlagnahmt werden (§ 94 Abs. 3, § 98).
+(6) In ausländischen Führerscheinen, die weder von einem Mitgliedstaat der Europäischen Union noch von einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ausgestellt wurden, ist die vorläufige Entziehung der Fahrerlaubnis zu vermerken. Bis zur Eintragung dieses Vermerkes kann der Führerschein beschlagnahmt werden (§ 94 Abs. 3, § 98).
 
 ### § 111b — Beschlagnahme zur Sicherung der Einziehung oder Unbrauchbarmachung
 
@@ -1752,15 +2117,15 @@ Einsätze, bei denen entsprechend § 176e Absatz 5 oder § 184b Absatz 6 des Str
 
 ### § 111p — Notveräußerung
 
-(1) Ein Gegenstand, der nach § 111c beschlagnahmt oder nach § 111f gepfändet worden ist, kann veräußert werden, wenn sein Verderb oder ein erheblicher Wertverlust droht oder seine Aufbewahrung, Pflege oder Erhaltung mit erheblichen Kosten oder Schwierigkeiten verbunden ist (Notveräußerung). Der Erlös tritt an die Stelle des veräußerten Gegenstandes.
+(1) Ein Gegenstand, bei dem die Beschlagnahme nach § 111c oder der Vermögensarrest nach § 111f vollzogen worden ist, kann veräußert werden, wenn sein Verderb oder ein erheblicher Wertverlust droht oder seine Aufbewahrung, Pflege oder Erhaltung mit erheblichen Kosten oder Schwierigkeiten verbunden ist (Notveräußerung). Der Erlös tritt an die Stelle des veräußerten Gegenstandes.
 
-(2) Die Notveräußerung wird durch die Staatsanwaltschaft angeordnet. Ihren Ermittlungspersonen (§ 152 des Gerichtsverfassungsgesetzes) steht diese Befugnis zu, wenn der Gegenstand zu verderben droht, bevor die Entscheidung der Staatsanwaltschaft herbeigeführt werden kann.
+(2) Die Notveräußerung wird von Amts wegen oder auf Antrag des Betroffenen durch die Staatsanwaltschaft angeordnet. Ihren Ermittlungspersonen (§ 152 des Gerichtsverfassungsgesetzes) steht diese Befugnis zu, wenn der Gegenstand zu verderben droht, bevor die Entscheidung der Staatsanwaltschaft herbeigeführt werden kann. Die Notveräußerung eines Grundstücks oder eines Rechts, das den Vorschriften über die Zwangsvollstreckung in das unbewegliche Vermögen unterliegt, wird durch das nach § 162 zuständige Gericht angeordnet.
 
-(3) Die von der Beschlagnahme oder Pfändung Betroffenen sollen vor der Anordnung gehört werden. Die Anordnung sowie Zeit und Ort der Veräußerung sind ihnen, soweit dies ausführbar erscheint, mitzuteilen.
+(3) Die von der Beschlagnahme oder dem Vermögensarrest Betroffenen sollen vor der Anordnung gehört werden, es sei denn, sie haben die Notveräußerung beantragt. Die Anordnung sowie Zeit und Ort der Veräußerung sind ihnen, soweit dies ausführbar erscheint, mitzuteilen.
 
-(4) Die Durchführung der Notveräußerung obliegt der Staatsanwaltschaft. Die Staatsanwaltschaft kann damit auch ihre Ermittlungspersonen (§ 152 des Gerichtsverfassungsgesetzes) beauftragen. Für die Notveräußerung gelten im Übrigen die Vorschriften der Zivilprozessordnung über die Verwertung von Gegenständen sinngemäß.
+(4) Die Durchführung der Notveräußerung obliegt der Staatsanwaltschaft. Die Staatsanwaltschaft kann damit auch ihre Ermittlungspersonen (§ 152 des Gerichtsverfassungsgesetzes) beauftragen. Die Durchführung der nach Absatz 2 Satz 3 angeordneten Notveräußerung beantragt die Staatsanwaltschaft bei dem zuständigen Amtsgericht. Die Anordnung des Gerichts nach Absatz 2 Satz 3 ersetzt den vollstreckbaren Titel; einer der Höhe nach festgestellten Wertersatzeinziehung bedarf es nicht. Für die Notveräußerung gelten im Übrigen die Vorschriften der Zivilprozessordnung über die Verwertung von Gegenständen sinngemäß.
 
-(5) Gegen die Notveräußerung und ihre Durchführung kann der Betroffene die Entscheidung des nach § 162 zuständigen Gerichts beantragen. Das Gericht, in dringenden Fällen der Vorsitzende, kann die Aussetzung der Veräußerung anordnen.
+(5) Gegen die Notveräußerung nach Absatz 2 Satz 1 und 2, ihre Durchführung sowie gegen die Ablehnung des Antrags auf Notveräußerung durch die Staatsanwaltschaft kann der Betroffene die Entscheidung des nach § 162 zuständigen Gerichts beantragen. Das Gericht, in dringenden Fällen der Vorsitzende, kann die Aussetzung der Notveräußerung anordnen. Gegen die Entscheidung des Gerichts nach Absatz 2 Satz 3 ist die sofortige Beschwerde statthaft.
 
 ### § 111q — Beschlagnahme von Verkörperungen eines Inhalts und Vorrichtungen
 
@@ -1786,7 +2151,15 @@ Einsätze, bei denen entsprechend § 176e Absatz 5 oder § 184b Absatz 6 des Str
 
 2. bei Würdigung der Umstände des Einzelfalles die Gefahr besteht, daß der Beschuldigte sich dem Strafverfahren entziehen werde (Fluchtgefahr), oder
 
-3. das Verhalten des Beschuldigten den dringenden Verdacht begründet, er werdea)Beweismittel vernichten, verändern, beiseite schaffen, unterdrücken oder fälschen oderb)auf Mitbeschuldigte, Zeugen oder Sachverständige in unlauterer Weise einwirken oderc)andere zu solchem Verhalten veranlassen, Beweismittel vernichten, verändern, beiseite schaffen, unterdrücken oder fälschen oder auf Mitbeschuldigte, Zeugen oder Sachverständige in unlauterer Weise einwirken oder andere zu solchem Verhalten veranlassen, und wenn deshalb die Gefahr droht, daß die Ermittlung der Wahrheit erschwert werde (Verdunkelungsgefahr).
+3. das Verhalten des Beschuldigten den dringenden Verdacht begründet, er werde
+
+a) Beweismittel vernichten, verändern, beiseite schaffen, unterdrücken oder fälschen oder
+
+b) auf Mitbeschuldigte, Zeugen oder Sachverständige in unlauterer Weise einwirken oder
+
+c) andere zu solchem Verhalten veranlassen,
+
+und wenn deshalb die Gefahr droht, daß die Ermittlung der Wahrheit erschwert werde (Verdunkelungsgefahr).
 
 (3) Gegen den Beschuldigten, der einer Straftat nach § 6 Absatz 1 Nummer 1 oder § 13 Absatz 1 des Völkerstrafgesetzbuches oder § 129a Abs. 1 oder Abs. 2, auch in Verbindung mit § 129b Abs. 1, oder nach den §§ 176c, 176d, 211, 212, 226, 306b oder 306c des Strafgesetzbuches oder, soweit durch die Tat Leib oder Leben eines anderen gefährdet worden ist, nach § 308 Absatz 1 bis 4 des Strafgesetzbuches dringend verdächtig ist, darf die Untersuchungshaft auch angeordnet werden, wenn ein Haftgrund nach Absatz 2 nicht besteht.
 
@@ -1797,6 +2170,8 @@ Einsätze, bei denen entsprechend § 176e Absatz 5 oder § 184b Absatz 6 des Str
 1. eine Straftat nach den §§ 174, 174a, 176 bis 176d, 177, 178, 184b Absatz 2 oder nach § 238 Abs. 2 und 3 des Strafgesetzbuches oder
 
 2. wiederholt oder fortgesetzt eine die Rechtsordnung schwerwiegend beeinträchtigende Straftat nach § 89a Absatz 1 bis 7, § 89c Absatz 1 sowie Absatz 3 und 4, wenn es sich um eine Tat nach Absatz 1 handelt, nach § 125a, nach den §§ 224 bis 227, nach den §§ 243, 244, 249 bis 255, 260, nach § 263, nach den §§ 306 bis 306c oder § 316a des Strafgesetzbuches oder nach § 29 Absatz 1 Satz 1 Nummer 1, 10 oder Abs. 3, § 29a Abs. 1, § 30 Abs. 1, § 30a Abs. 1 des Betäubungsmittelgesetzes oder nach einer in § 34 Absatz 3 Satz 2 Nummer 1, 3 oder Nummer 4 des Konsumcannabisgesetzes in Bezug genommenen Vorschrift unter den dort genannten Voraussetzungen oder nach § 34 Absatz 4 des Konsumcannabisgesetzes oder nach einer in § 25 Absatz 4 Satz 2 Nummer 1, 3 oder Nummer 4 des Medizinal-Cannabisgesetzes in Bezug genommenen Vorschrift unter den dort genannten Voraussetzungen oder nach § 25 Absatz 5 des Medizinal-Cannabisgesetzes oder nach § 4 Absatz 3 Nummer 1 Buchstabe a des Neue-psychoaktive-Stoffe-Gesetzes
+
+begangen zu haben, und bestimmte Tatsachen die Gefahr begründen, daß er vor rechtskräftiger Aburteilung weitere erhebliche Straftaten gleicher Art begehen oder die Straftat fortsetzen werde, die Haft zur Abwendung der drohenden Gefahr erforderlich und in den Fällen der Nummer 2 eine Freiheitsstrafe von mehr als einem Jahr zu erwarten ist. In die Beurteilung des dringenden Verdachts einer Tatbegehung im Sinne des Satzes 1 Nummer 2 sind auch solche Taten einzubeziehen, die Gegenstand anderer, auch rechtskräftig abgeschlossener, Verfahren sind oder waren.
 
 (2) Absatz 1 findet keine Anwendung, wenn die Voraussetzungen für den Erlaß eines Haftbefehls nach § 112 vorliegen und die Voraussetzungen für die Aussetzung des Vollzugs des Haftbefehls nach § 116 Abs. 1, 2 nicht gegeben sind.
 
@@ -1854,7 +2229,15 @@ Dem Beschuldigten ist bei der Verhaftung eine Abschrift des Haftbefehls auszuhä
 
 7. nach Maßgabe des § 147 Absatz 4 beantragen kann, die Akten einzusehen und unter Aufsicht amtlich verwahrte Beweisstücke zu besichtigen, soweit er keinen Verteidiger hat, und
 
-8. bei Aufrechterhaltung der Untersuchungshaft nach Vorführung vor den zuständigen Richter a)eine Beschwerde gegen den Haftbefehl einlegen oder eine Haftprüfung (§ 117 Absatz 1 und 2) und eine mündliche Verhandlung (§ 118 Absatz 1 und 2) beantragen kann,b)bei Unstatthaftigkeit der Beschwerde eine gerichtliche Entscheidung nach § 119 Absatz 5 beantragen kann undc)gegen behördliche Entscheidungen und Maßnahmen im Untersuchungshaftvollzug eine gerichtliche Entscheidung nach § 119a Absatz 1 beantragen kann. eine Beschwerde gegen den Haftbefehl einlegen oder eine Haftprüfung (§ 117 Absatz 1 und 2) und eine mündliche Verhandlung (§ 118 Absatz 1 und 2) beantragen kann, bei Unstatthaftigkeit der Beschwerde eine gerichtliche Entscheidung nach § 119 Absatz 5 beantragen kann und gegen behördliche Entscheidungen und Maßnahmen im Untersuchungshaftvollzug eine gerichtliche Entscheidung nach § 119a Absatz 1 beantragen kann.
+8. bei Aufrechterhaltung der Untersuchungshaft nach Vorführung vor den zuständigen Richter
+
+a) eine Beschwerde gegen den Haftbefehl einlegen oder eine Haftprüfung (§ 117 Absatz 1 und 2) und eine mündliche Verhandlung (§ 118 Absatz 1 und 2) beantragen kann,
+
+b) bei Unstatthaftigkeit der Beschwerde eine gerichtliche Entscheidung nach § 119 Absatz 5 beantragen kann und
+
+c) gegen behördliche Entscheidungen und Maßnahmen im Untersuchungshaftvollzug eine gerichtliche Entscheidung nach § 119a Absatz 1 beantragen kann.
+
+Der Beschuldigte ist auf das Akteneinsichtsrecht des Verteidigers nach § 147 hinzuweisen. Ein Beschuldigter, der der deutschen Sprache nicht hinreichend mächtig ist, ist in einer ihm verständlichen Sprache darauf hinzuweisen, dass er nach Maßgabe des § 187 Absatz 1 bis 3 des Gerichtsverfassungsgesetzes für das gesamte Strafverfahren die unentgeltliche Hinzuziehung eines Dolmetschers oder Übersetzers beanspruchen kann; ein hör- oder sprachbehinderter Beschuldigter ist auf sein Wahlrecht nach § 186 Absatz 1 und 2 des Gerichtsverfassungsgesetzes hinzuweisen. Ein ausländischer Staatsangehöriger ist darüber zu belehren, dass er die Unterrichtung der konsularischen Vertretung seines Heimatstaates verlangen und dieser Mitteilungen zukommen lassen kann.
 
 ### § 114c — Benachrichtigung von Angehörigen
 
@@ -1879,6 +2262,8 @@ Dem Beschuldigten ist bei der Verhaftung eine Abschrift des Haftbefehls auszuhä
 6. den Zeitpunkt der Rechtskraft des Urteils sowie
 
 7. andere Daten zur Person des Beschuldigten, die für die Erfüllung der Aufgaben der Vollzugsanstalt erforderlich sind, insbesondere solche über seine Persönlichkeit und weitere relevante Strafverfahren.
+
+Die Sätze 1 und 2 gelten bei Änderungen der mitgeteilten Tatsachen entsprechend. Mitteilungen unterbleiben, soweit die Tatsachen der Vollzugsanstalt bereits anderweitig bekannt geworden sind.
 
 (2) Die Staatsanwaltschaft unterstützt das Gericht bei der Erfüllung seiner Aufgaben nach Absatz 1 und teilt der Vollzugsanstalt von Amts wegen insbesondere Daten nach Absatz 1 Satz 2 Nr. 7 sowie von ihr getroffene Entscheidungen und sonstige Maßnahmen nach § 119 Abs. 1 und 2 mit. Zudem übermittelt die Staatsanwaltschaft der Vollzugsanstalt eine Abschrift der Anklageschrift und teilt dem nach § 126 Abs. 1 zuständigen Gericht die Anklageerhebung mit.
 
@@ -1992,6 +2377,8 @@ Für den Antrag auf Haftprüfung (§ 117 Abs. 1) und den Antrag auf mündliche V
 
 5. die gemeinsame Unterbringung und der gemeinsame Aufenthalt mit anderen Inhaftierten eingeschränkt oder ausgeschlossen werden.
 
+Die Anordnungen trifft das Gericht. Kann dessen Anordnung nicht rechtzeitig herbeigeführt werden, kann die Staatsanwaltschaft oder die Vollzugsanstalt eine vorläufige Anordnung treffen. Die Anordnung ist dem Gericht binnen drei Werktagen zur Genehmigung vorzulegen, es sei denn, sie hat sich zwischenzeitlich erledigt. Der Beschuldigte ist über Anordnungen in Kenntnis zu setzen. Die Anordnung nach Satz 2 Nr. 2 schließt die Ermächtigung ein, Besuche und Telekommunikation abzubrechen sowie Schreiben und Pakete anzuhalten.
+
 (2) Die Ausführung der Anordnungen obliegt der anordnenden Stelle. Das Gericht kann die Ausführung von Anordnungen widerruflich auf die Staatsanwaltschaft übertragen, die sich bei der Ausführung der Hilfe durch ihre Ermittlungspersonen und die Vollzugsanstalt bedienen kann. Die Übertragung ist unanfechtbar.
 
 (3) Ist die Überwachung der Telekommunikation nach Absatz 1 Satz 2 Nr. 2 angeordnet, ist die beabsichtigte Überwachung den Gesprächspartnern des Beschuldigten unmittelbar nach Herstellung der Verbindung mitzuteilen. Die Mitteilung kann durch den Beschuldigten selbst erfolgen. Der Beschuldigte ist rechtzeitig vor Beginn der Telekommunikation über die Mitteilungspflicht zu unterrichten.
@@ -2034,7 +2421,13 @@ Für den Antrag auf Haftprüfung (§ 117 Abs. 1) und den Antrag auf mündliche V
 
 18. den in § 53 Abs. 1 Satz 1 Nr. 1 und 4 genannten Personen in Bezug auf die dort bezeichneten Inhalte,
 
-19. soweit das Gericht nichts anderes anordnet, a)den Beiräten bei den Justizvollzugsanstalten undb)der konsularischen Vertretung seines Heimatstaates. den Beiräten bei den Justizvollzugsanstalten und der konsularischen Vertretung seines Heimatstaates.
+19. soweit das Gericht nichts anderes anordnet,
+
+a) den Beiräten bei den Justizvollzugsanstalten und
+
+b) der konsularischen Vertretung seines Heimatstaates.
+
+Die Maßnahmen, die erforderlich sind, um das Vorliegen der Voraussetzungen nach den Sätzen 1 und 2 festzustellen, trifft die nach Absatz 2 zuständige Stelle.
 
 (5) Gegen nach dieser Vorschrift ergangene Entscheidungen oder sonstige Maßnahmen kann gerichtliche Entscheidung beantragt werden, soweit nicht das Rechtsmittel der Beschwerde statthaft ist. Der Antrag hat keine aufschiebende Wirkung. Das Gericht kann jedoch vorläufige Anordnungen treffen.
 
@@ -2162,6 +2555,8 @@ In den Fällen des § 121 Abs. 1 darf der Vollzug der Haft nicht länger als ein
 
 2. auf Grund bestimmter Tatsachen zu befürchten ist, daß der Festgenommene der Hauptverhandlung fernbleiben wird.
 
+Die §§ 114a bis 114c gelten entsprechend.
+
 (2) Ein Haftbefehl (§ 128 Abs. 2 Satz 2) darf aus den Gründen des Absatzes 1 gegen den der Tat dringend Verdächtigen nur ergehen, wenn die Durchführung der Hauptverhandlung binnen einer Woche nach der Festnahme zu erwarten ist. Der Haftbefehl ist auf höchstens eine Woche ab dem Tage der Festnahme zu befristen.
 
 (3) Über den Erlaß des Haftbefehls soll der für die Durchführung des beschleunigten Verfahrens zuständige Richter entscheiden.
@@ -2228,6 +2623,8 @@ Wird wegen Verdachts einer Straftat, die nur auf Antrag verfolgbar ist, ein Haft
 
 2. eine im Bezirk des zuständigen Gerichts wohnende Person zum Empfang von Zustellungen bevollmächtigt.
 
+§ 116a Abs. 1 gilt entsprechend.
+
 (2) Die Anordnung dürfen nur der Richter, bei Gefahr im Verzuge auch die Staatsanwaltschaft und ihre Ermittlungspersonen (§ 152 des Gerichtsverfassungsgesetzes) treffen.
 
 (3) Befolgt der Beschuldigte die Anordnung nicht, so können Beförderungsmittel und andere Sachen, die der Beschuldigte mit sich führt und die ihm gehören, beschlagnahmt werden. Die §§ 94 und 98 gelten entsprechend.
@@ -2271,6 +2668,8 @@ Der Beschuldigte ist unverzüglich dem Richter vorzuführen und von diesem zu ve
 1. dem Verfahren ein vorsätzlich begangenes Tötungsdelikt zugrunde liegt und der Aufzeichnung weder die äußeren Umstände noch die besondere Dringlichkeit der Vernehmung entgegenstehen oder
 
 2. die schutzwürdigen Interessen von Beschuldigten, die erkennbar unter eingeschränkten geistigen Fähigkeiten oder einer schwerwiegenden seelischen Störung leiden, durch die Aufzeichnung besser gewahrt werden können.
+
+§ 58a Absatz 2 gilt entsprechend.
 
 (5) § 58b gilt entsprechend.
 
@@ -2318,17 +2717,21 @@ Der Beschuldigte ist unverzüglich dem Richter vorzuführen und von diesem zu ve
 
 3. wenn nicht spätestens ein Jahr nach der Ausschließung wegen des Sachverhalts, der zur Ausschließung geführt hat, das Hauptverfahren im Strafverfahren oder im ehren- oder berufsgerichtlichen Verfahren eröffnet oder ein Strafbefehl erlassen worden ist.
 
+Eine Ausschließung, die nach Nummer 3 aufzuheben ist, kann befristet, längstens jedoch insgesamt für die Dauer eines weiteren Jahres, aufrechterhalten werden, wenn die besondere Schwierigkeit oder der besondere Umfang der Sache oder ein anderer wichtiger Grund die Entscheidung über die Eröffnung des Hauptverfahrens noch nicht zuläßt.
+
 (4) Solange ein Verteidiger ausgeschlossen ist, kann er den Beschuldigten auch in anderen gesetzlich geordneten Verfahren nicht verteidigen. In sonstigen Angelegenheiten darf er den Beschuldigten, der sich nicht auf freiem Fuß befindet, nicht aufsuchen.
 
 (5) Andere Beschuldigte kann ein Verteidiger, solange er ausgeschlossen ist, in demselben Verfahren nicht verteidigen, in anderen Verfahren dann nicht, wenn diese eine Straftat nach § 129a, auch in Verbindung mit § 129b Abs. 1, des Strafgesetzbuches zum Gegenstand haben und die Ausschließung in einem Verfahren erfolgt ist, das ebenfalls eine solche Straftat zum Gegenstand hat. Absatz 4 gilt entsprechend.
 
 > (+++ § 138a Abs. 2 und 5 findet gemäß Artikel 2 Abs. 2 des Gesetzes zur Änderung der Strafprozeßordnung vom 14. April 1978 (BGBl. I S. 497) auch Anwendung, wenn Gegenstand der Untersuchung eine vor dem Inkrafttreten des § 129a des Strafgesetzbuches begangene Straftat nach § 129 des Strafgesetzbuches ist, sofern der Zweck oder die Tätigkeit der kriminellen Vereinigung darauf gerichtet war,
-
-1. Mord, Totschlag oder Völkermord (§§ 211, 212, 220a),
-
-2. Straftaten gegen die persönliche Freiheit in den Fällen des § 239a oder des § 239b oder
-
-3. gemeingefährliche Straftaten in den Fällen der §§ 306 bis 308, des § 310b Abs. 1, des § 311 Abs. 1, des § 311a Abs. 1, der §§ 312, 316c Abs. 1 oder des § 319
+> 
+> 1. Mord, Totschlag oder Völkermord (§§ 211, 212, 220a),
+> 
+> 2. Straftaten gegen die persönliche Freiheit in den Fällen des § 239a oder des § 239b oder
+> 
+> 3. gemeingefährliche Straftaten in den Fällen der §§ 306 bis 308, des § 310b Abs. 1, des § 311 Abs. 1, des § 311a Abs. 1, der §§ 312, 316c Abs. 1 oder des § 319
+> 
+> zu begehen +++)
 
 ### § 138b — Ausschließung bei Gefahr für die Sicherheit der Bundesrepublik Deutschland
 
@@ -2410,6 +2813,8 @@ Der als Verteidiger gewählte Rechtsanwalt kann mit Zustimmung dessen, der ihn g
 
 4. er gemäß § 201 zur Erklärung über die Anklageschrift aufgefordert worden ist; ergibt sich erst später, dass die Mitwirkung eines Verteidigers notwendig ist, so wird er sofort bestellt.
 
+Erfolgt die Vorführung in den Fällen des Satzes 1 Nummer 1 zur Entscheidung über den Erlass eines Haftbefehls nach § 127b Absatz 2 oder über die Vollstreckung eines Haftbefehls gemäß § 230 Absatz 2 oder § 329 Absatz 3, so wird ein Pflichtverteidiger nur bestellt, wenn der Beschuldigte dies nach Belehrung ausdrücklich beantragt. In den Fällen des Satzes 1 Nummer 2 und 3 kann die Bestellung unterbleiben, wenn beabsichtigt ist, das Verfahren alsbald einzustellen und keine anderen Untersuchungshandlungen als die Einholung von Registerauskünften oder die Beiziehung von Urteilen oder Akten vorgenommen werden sollen.
+
 ### § 141a — Vernehmungen und Gegenüberstellungen vor der Bestellung eines Pflichtverteidigers
 
 Im Vorverfahren dürfen Vernehmungen des Beschuldigten oder Gegenüberstellungen mit dem Beschuldigten vor der Bestellung eines Pflichtverteidigers abweichend von § 141 Absatz 2 und, wenn der Beschuldigte hiermit ausdrücklich einverstanden ist, auch abweichend von § 141 Absatz 1 durchgeführt werden, soweit dies
@@ -2417,6 +2822,8 @@ Im Vorverfahren dürfen Vernehmungen des Beschuldigten oder Gegenüberstellungen
 1. zur Abwehr einer gegenwärtigen Gefahr für Leib oder Leben oder für die Freiheit einer Person dringend erforderlich ist oder
 
 2. zur Abwendung einer erheblichen Gefährdung eines Strafverfahrens zwingend geboten ist.
+
+Das Recht des Beschuldigten, jederzeit, auch schon vor der Vernehmung, einen von ihm zu wählenden Verteidiger zu befragen, bleibt unberührt.
 
 ### § 142 — Zuständigkeit und Bestellungsverfahren
 
@@ -2459,6 +2866,8 @@ Im Vorverfahren dürfen Vernehmungen des Beschuldigten oder Gegenüberstellungen
 2. der anlässlich einer Vorführung vor den nächsten Richter gemäß § 115a bestellte Pflichtverteidiger die Aufhebung seiner Beiordnung aus wichtigem Grund, insbesondere wegen unzumutbarer Entfernung zum künftigen Aufenthaltsort des Beschuldigten, beantragt; der Antrag ist unverzüglich zu stellen, nachdem das Verfahren gemäß § 115a beendet ist; oder
 
 3. das Vertrauensverhältnis zwischen Verteidiger und Beschuldigtem endgültig zerstört ist oder aus einem sonstigen Grund keine angemessene Verteidigung des Beschuldigten gewährleistet ist.
+
+In den Fällen der Nummern 2 und 3 gilt § 142 Absatz 5 und 6 entsprechend.
 
 (3) Für die Revisionsinstanz ist die Bestellung des bisherigen Pflichtverteidigers aufzuheben und dem Beschuldigten ein neuer, von ihm bezeichneter Pflichtverteidiger zu bestellen, wenn er dies spätestens binnen einer Woche nach Beginn der Revisionsbegründungsfrist beantragt und der Bestellung des bezeichneten Verteidigers kein wichtiger Grund entgegensteht. Der Antrag ist bei dem Gericht zu stellen, dessen Urteil angefochten wird.
 
@@ -2521,12 +2930,14 @@ Ein Verteidiger kann nicht gleichzeitig mehrere derselben Tat Beschuldigte verte
 (2) Ist ein nicht auf freiem Fuß befindlicher Beschuldigter einer Tat nach § 129a, auch in Verbindung mit § 129b Abs. 1, des Strafgesetzbuches dringend verdächtig, soll das Gericht anordnen, dass im Verkehr mit Verteidigern Schriftstücke und andere Gegenstände zurückzuweisen sind, sofern sich der Absender nicht damit einverstanden erklärt, dass sie zunächst dem nach § 148a zuständigen Gericht vorgelegt werden. Besteht kein Haftbefehl wegen einer Straftat nach § 129a, auch in Verbindung mit § 129b Abs. 1, des Strafgesetzbuches, trifft die Entscheidung das Gericht, das für den Erlass eines Haftbefehls zuständig wäre. Ist der schriftliche Verkehr nach Satz 1 zu überwachen, sind für Gespräche mit Verteidigern Vorrichtungen vorzusehen, die die Übergabe von Schriftstücken und anderen Gegenständen ausschließen.
 
 > (+++ § 148 Abs. 2 findet gemäß Artikel 2 Abs. 2 des Gesetzes zur Änderung der Strafprozeßordnung vom 14. April 1978 (BGBl. I S. 497) auch Anwendung, wenn Gegenstand der Untersuchung eine vor dem Inkrafttreten des § 129a des Strafgesetzbuches begangene Straftat nach § 129 des Strafgesetzbuches ist, sofern der Zweck oder die Tätigkeit der kriminellen Vereinigung darauf gerichtet war,
-
-1. Mord, Totschlag oder Völkermord (§§ 211, 212, 220a),
-
-2. Straftaten gegen die persönliche Freiheit in den Fällen des § 239a oder des § 239b oder
-
-3. gemeingefährliche Straftaten in den Fällen der §§ 306 bis 308, des § 310b Abs. 1 des § 311 Abs. 1, des § 311a Abs. 1, der §§ 312, 316c Abs. 1 oder des § 319
+> 
+> 1. Mord, Totschlag oder Völkermord (§§ 211, 212, 220a),
+> 
+> 2. Straftaten gegen die persönliche Freiheit in den Fällen des § 239a oder des § 239b oder
+> 
+> 3. gemeingefährliche Straftaten in den Fällen der §§ 306 bis 308, des § 310b Abs. 1 des § 311 Abs. 1, des § 311a Abs. 1, der §§ 312, 316c Abs. 1 oder des § 319
+> 
+> zu begehen +++)
 
 ### § 148a — Durchführung von Überwachungsmaßnahmen
 
@@ -2586,6 +2997,8 @@ Landesgesetzliche Vorschriften über die Voraussetzungen, unter denen gegen Mitg
 
 8. sich psychiatrisch, psycho- oder sozialtherapeutisch betreuen und behandeln zu lassen (Therapieweisung).
 
+Zur Erfüllung der Auflagen und Weisungen setzt die Staatsanwaltschaft dem Beschuldigten eine Frist, die in den Fällen des Satzes 2 Nummer 1 bis 3, 5 und 7 höchstens sechs Monate, in den Fällen des Satzes 2 Nummer 4, 6 und 8 höchstens ein Jahr beträgt. Die Staatsanwaltschaft kann Auflagen und Weisungen nachträglich aufheben und die Frist einmal für die Dauer von drei Monaten verlängern; mit Zustimmung des Beschuldigten kann sie auch Auflagen und Weisungen nachträglich auferlegen und ändern. Erfüllt der Beschuldigte die Auflagen und Weisungen, so kann die Tat nicht mehr als Vergehen verfolgt werden. Erfüllt der Beschuldigte die Auflagen und Weisungen nicht, so werden Leistungen, die er zu ihrer Erfüllung erbracht hat, nicht erstattet. § 153 Abs. 1 Satz 2 gilt in den Fällen des Satzes 2 Nummer 1 bis 6 entsprechend. § 246a Absatz 2 gilt entsprechend.
+
 (2) Ist die Klage bereits erhoben, so kann das Gericht mit Zustimmung der Staatsanwaltschaft und des Angeschuldigten das Verfahren vorläufig einstellen und zugleich dem Angeschuldigten die in Absatz 1 Satz 1 und 2 bezeichneten Auflagen und Weisungen erteilen. Absatz 1 Satz 3 bis 6 und 8 gilt entsprechend. Die Entscheidung nach Satz 1 ergeht durch Beschluß. Der Beschluß ist nicht anfechtbar. Satz 4 gilt auch für eine Feststellung, daß gemäß Satz 1 erteilte Auflagen und Weisungen erfüllt worden sind.
 
 (3) Während des Laufes der für die Erfüllung der Auflagen und Weisungen gesetzten Frist ruht die Verjährung.
@@ -2607,6 +3020,8 @@ Landesgesetzliche Vorschriften über die Voraussetzungen, unter denen gegen Mitg
 2. die ein Ausländer im Inland auf einem ausländischen Schiff oder Luftfahrzeug begangen hat,
 
 3. wenn in den Fällen der §§ 129 und 129a, jeweils auch in Verbindung mit § 129b Abs. 1, des Strafgesetzbuches die Vereinigung nicht oder nicht überwiegend im Inland besteht und die im Inland begangenen Beteiligungshandlungen von untergeordneter Bedeutung sind oder sich auf die bloße Mitgliedschaft beschränken.
+
+Für Taten, die nach dem Völkerstrafgesetzbuch strafbar sind, gilt § 153f.
 
 (2) Die Staatsanwaltschaft kann von der Verfolgung einer Tat absehen, wenn wegen der Tat im Ausland schon eine Strafe gegen den Beschuldigten vollstreckt worden ist und die im Inland zu erwartende Strafe nach Anrechnung der ausländischen nicht ins Gewicht fiele oder der Beschuldigte wegen der Tat im Ausland rechtskräftig freigesprochen worden ist.
 
@@ -2642,6 +3057,8 @@ Landesgesetzliche Vorschriften über die Voraussetzungen, unter denen gegen Mitg
 
 4. die Tat vor einem internationalen Gerichtshof oder durch einen Staat, auf dessen Gebiet die Tat begangen wurde, dessen Angehöriger der Tat verdächtig ist oder dessen Angehöriger durch die Tat verletzt wurde, verfolgt wird.
 
+Dasselbe gilt, wenn sich ein wegen einer im Ausland begangenen Tat beschuldigter Ausländer im Inland aufhält, aber die Voraussetzungen nach Satz 1 Nr. 2 und 4 erfüllt sind und die Überstellung an einen internationalen Gerichtshof oder die Auslieferung an den verfolgenden Staat zulässig und beabsichtigt ist.
+
 (3) Ist in den Fällen des Absatzes 1 oder 2 die öffentliche Klage bereits erhoben, so kann die Staatsanwaltschaft die Klage in jeder Lage des Verfahrens zurücknehmen und das Verfahren einstellen.
 
 ### § 154 — Teileinstellung bei mehreren Taten
@@ -2667,6 +3084,8 @@ Landesgesetzliche Vorschriften über die Voraussetzungen, unter denen gegen Mitg
 1. für die zu erwartende Strafe oder Maßregel der Besserung und Sicherung oder
 
 2. neben einer Strafe oder Maßregel der Besserung und Sicherung, die gegen den Beschuldigten wegen einer anderen Tat rechtskräftig verhängt worden ist oder die er wegen einer anderen Tat zu erwarten hat,
+
+nicht beträchtlich ins Gewicht, so kann die Verfolgung auf die übrigen Teile der Tat oder die übrigen Gesetzesverletzungen beschränkt werden. § 154 Abs. 1 Nr. 2 gilt entsprechend. Die Beschränkung ist aktenkundig zu machen.
 
 (2) Nach Einreichung der Anklageschrift kann das Gericht in jeder Lage des Verfahrens mit Zustimmung der Staatsanwaltschaft die Beschränkung vornehmen.
 
@@ -2730,6 +3149,8 @@ Die öffentliche Klage kann nach Eröffnung des Hauptverfahrens nicht zurückgen
 
 ### § 157 — Bezeichnung als Angeschuldigter oder Angeklagter
 
+Im Sinne dieses Gesetzes ist Angeschuldigter der Beschuldigte, gegen den die öffentliche Klage erhoben ist, Angeklagter der Beschuldigte oder Angeschuldigte, gegen den die Eröffnung des Hauptverfahrens beschlossen ist.
+
 ## Zweiter Abschnitt: Vorbereitung der öffentlichen Klage
 
 ### § 158 — Strafanzeige; Strafantrag
@@ -2764,7 +3185,7 @@ Die öffentliche Klage kann nach Eröffnung des Hauptverfahrens nicht zurückgen
 
 ### § 160a — Maßnahmen bei zeugnisverweigerungsberechtigten Berufsgeheimnisträgern
 
-(1) Eine Ermittlungsmaßnahme, die sich gegen eine in § 53 Absatz 1 Satz 1 Nummer 1, 2 oder Nummer 4 genannte Person, einen Rechtsanwalt oder einen Kammerrechtsbeistand richtet und voraussichtlich Erkenntnisse erbringen würde, über die diese das Zeugnis verweigern dürfte, ist unzulässig. Dennoch erlangte Erkenntnisse dürfen nicht verwendet werden. Aufzeichnungen hierüber sind unverzüglich zu löschen. Die Tatsache ihrer Erlangung und der Löschung der Aufzeichnungen ist aktenkundig zu machen.Die Sätze 2 bis 4 gelten entsprechend, wenn durch eine Ermittlungsmaßnahme, die sich nicht gegen eine in Satz 1 in Bezug genommene Person richtet, von dieser Person Erkenntnisse erlangt werden, über die sie das Zeugnis verweigern dürfte.
+(1) Eine Ermittlungsmaßnahme, die sich gegen eine in § 53 Absatz 1 Satz 1 Nummer 1, 2 oder Nummer 4 genannte Person, einen Rechtsanwalt oder einen Kammerrechtsbeistand richtet und voraussichtlich Erkenntnisse erbringen würde, über die diese das Zeugnis verweigern dürfte, ist unzulässig. Dennoch erlangte Erkenntnisse dürfen nicht verwendet werden. Aufzeichnungen hierüber sind unverzüglich zu löschen. Die Tatsache ihrer Erlangung und der Löschung der Aufzeichnungen ist aktenkundig zu machen. Die Sätze 2 bis 4 gelten entsprechend, wenn durch eine Ermittlungsmaßnahme, die sich nicht gegen eine in Satz 1 in Bezug genommene Person richtet, von dieser Person Erkenntnisse erlangt werden, über die sie das Zeugnis verweigern dürfte.
 
 (2) Soweit durch eine Ermittlungsmaßnahme eine in § 53 Abs. 1 Satz 1 Nr. 3 bis 3b oder Nr. 5 genannte Person betroffen wäre und dadurch voraussichtlich Erkenntnisse erlangt würden, über die diese Person das Zeugnis verweigern dürfte, ist dies im Rahmen der Prüfung der Verhältnismäßigkeit besonders zu berücksichtigen; betrifft das Verfahren keine Straftat von erheblicher Bedeutung, ist in der Regel nicht von einem Überwiegen des Strafverfolgungsinteresses auszugehen. Soweit geboten, ist die Maßnahme zu unterlassen oder, soweit dies nach der Art der Maßnahme möglich ist, zu beschränken. Für die Verwertung von Erkenntnissen zu Beweiszwecken gilt Satz 1 entsprechend. Die Sätze 1 bis 3 gelten nicht für Rechtsanwälte und Kammerrechtsbeistände.
 
@@ -2826,6 +3247,8 @@ Die Staatsanwaltschaft kann den Stand des Verfahrens mit den Verfahrensbeteiligt
 
 4. bei unberechtigtem Ausbleiben oder unberechtigter Weigerung des Zeugen über die Verhängung der in den §§ 51 und 70 vorgesehenen Maßregeln; dabei bleibt die Festsetzung der Haft dem nach § 162 zuständigen Gericht vorbehalten.
 
+Im Übrigen trifft die erforderlichen Entscheidungen die die Vernehmung leitende Person.
+
 (5) Gegen Entscheidungen von Beamten des Polizeidienstes nach § 68b Absatz 1 Satz 3 sowie gegen Entscheidungen der Staatsanwaltschaft nach Absatz 4 Satz 1 Nummer 3 und 4 kann gerichtliche Entscheidung durch das nach § 162 zuständige Gericht beantragt werden. Die §§ 297 bis 300, 302, 306 bis 309, 311a und 473a gelten jeweils entsprechend. Gerichtliche Entscheidungen nach Satz 1 sind unanfechtbar.
 
 (6) Für die Belehrung des Sachverständigen durch Beamte des Polizeidienstes gelten § 52 Absatz 3 und § 55 Absatz 2 entsprechend. In den Fällen des § 81c Absatz 3 Satz 1 und 2 gilt § 52 Absatz 3 auch bei Untersuchungen durch Beamte des Polizeidienstes sinngemäß.
@@ -2866,6 +3289,8 @@ Die Staatsanwaltschaft kann den Stand des Verfahrens mit den Verfahrensbeteiligt
 
 2. eine der in § 100a Abs. 2 Nr. 6 bis 9 und 11 bezeichneten Straftaten
 
+begangen worden ist, so dürfen die anläßlich einer grenzpolizeilichen Kontrolle, im Falle der Nummer 1 auch die bei einer Personenkontrolle nach § 111 anfallenden Daten über die Identität von Personen sowie Umstände, die für die Aufklärung der Straftat oder für die Ergreifung des Täters von Bedeutung sein können, in einem Dateisystem gespeichert werden, wenn Tatsachen die Annahme rechtfertigen, daß die Auswertung der Daten zur Ergreifung des Täters oder zur Aufklärung der Straftat führen kann und die Maßnahme nicht außer Verhältnis zur Bedeutung der Sache steht. Dies gilt auch, wenn im Falle des Satzes 1 Pässe und Personalausweise automatisch gelesen werden. Die Übermittlung der Daten ist nur an Strafverfolgungsbehörden zulässig.
+
 (2) Maßnahmen der in Absatz 1 bezeichneten Art dürfen nur durch den Richter, bei Gefahr im Verzug auch durch die Staatsanwaltschaft und ihre Ermittlungspersonen (§ 152 des Gerichtsverfassungsgesetzes) angeordnet werden. Hat die Staatsanwaltschaft oder eine ihrer Ermittlungspersonen die Anordnung getroffen, so beantragt die Staatsanwaltschaft unverzüglich die richterliche Bestätigung der Anordnung. § 100e Absatz 1 Satz 3 gilt entsprechend.
 
 (3) Die Anordnung ergeht schriftlich. Sie muß die Personen, deren Daten gespeichert werden sollen, nach bestimmten Merkmalen oder Eigenschaften so genau bezeichnen, wie dies nach der zur Zeit der Anordnung vorhandenen Kenntnis von dem oder den Tatverdächtigen möglich ist. Art und Dauer der Maßnahmen sind festzulegen. Die Anordnung ist räumlich zu begrenzen und auf höchstens drei Monate zu befristen. Eine einmalige Verlängerung um nicht mehr als drei weitere Monate ist zulässig, soweit die in Absatz 1 bezeichneten Voraussetzungen fortbestehen.
@@ -2892,6 +3317,8 @@ Die Staatsanwaltschaft kann den Stand des Verfahrens mit den Verfahrensbeteiligt
 
 2. an mehr als zwei Tagen stattfinden
 
+soll (längerfristige Observation). Die Maßnahme darf nur angeordnet werden, wenn die Erforschung des Sachverhalts oder die Ermittlung des Aufenthaltsortes des Täters auf andere Weise erheblich weniger Erfolg versprechend oder wesentlich erschwert wäre. Gegen andere Personen ist die Maßnahme zulässig, wenn auf Grund bestimmter Tatsachen anzunehmen ist, dass sie mit dem Täter in Verbindung stehen oder eine solche Verbindung hergestellt wird, dass die Maßnahme zur Erforschung des Sachverhalts oder zur Ermittlung des Aufenthaltsortes des Täters führen wird und dies auf andere Weise erheblich weniger Erfolg versprechend oder wesentlich erschwert wäre.
+
 (2) Die Maßnahme darf auch durchgeführt werden, wenn Dritte unvermeidbar betroffen werden. § 100d Absatz 1 und 2 gilt entsprechend.
 
 (3) Die Maßnahme darf nur durch das Gericht, bei Gefahr im Verzug auch durch die Staatsanwaltschaft und ihre Ermittlungspersonen (§ 152 des Gerichtsverfassungsgesetzes) angeordnet werden. Die Anordnung der Staatsanwaltschaft oder ihrer Ermittlungspersonen tritt außer Kraft, wenn sie nicht binnen drei Werktagen von dem Gericht bestätigt wird. § 100e Absatz 1 Satz 4 und 5, Absatz 3 Satz 1 gilt entsprechend.
@@ -2907,6 +3334,8 @@ Die Staatsanwaltschaft kann den Stand des Verfahrens mit den Verfahrensbeteiligt
 1. die auf den Beschuldigten zugelassen sind oder von ihm genutzt werden oder
 
 2. die auf andere Personen als den Beschuldigten zugelassen sind oder von ihnen genutzt werden, wenn aufgrund bestimmter Tatsachen anzunehmen ist, dass sie mit dem Beschuldigten in Verbindung stehen oder eine solche Verbindung hergestellt wird, und die Ermittlung des Aufenthaltsortes des Beschuldigten auf andere Weise erheblich weniger erfolgversprechend oder wesentlich erschwert wäre.
+
+Der automatische Abgleich hat unverzüglich nach der automatischen Datenerhebung nach Absatz 1 zu erfolgen. Im Trefferfall ist unverzüglich die Übereinstimmung zwischen den nach Absatz 1 erhobenen Kennzeichen und den in Satz 1 bezeichneten weiteren Kennzeichen manuell zu überprüfen. Wenn kein Treffer vorliegt oder die manuelle Überprüfung den Treffer nicht bestätigt, sind die nach Absatz 1 erhobenen Daten sofort und spurenlos zu löschen.
 
 (3) Die Anordnung der Maßnahmen nach den Absätzen 1 und 2 ergeht schriftlich durch die Staatsanwaltschaft. Sie muss das Vorliegen der Voraussetzungen der Maßnahmen darlegen und diejenigen Kennzeichen, mit denen die automatisch erhobenen Daten nach Absatz 2 Satz 1 abgeglichen werden sollen, genau bezeichnen. Die örtliche Begrenzung im öffentlichen Verkehrsraum (Absatz 1 Satz 1) ist zu benennen und die Anordnung ist zu befristen. Bei Gefahr im Verzug darf die Anordnung auch mündlich und durch die Ermittlungspersonen der Staatsanwaltschaft (§ 152 des Gerichtsverfassungsgesetzes) ergehen; in diesem Fall sind die schriftlichen Darlegungen nach den Sätzen 2 und 3 binnen drei Tagen vom Anordnenden nachzuholen.
 
@@ -3126,7 +3555,15 @@ Im Sinne des § 4 Abs. 2, des § 209 sowie des § 210 Abs. 2 stehen
 
 1. die besonderen Strafkammern nach § 74 Abs. 2 sowie den §§ 74a und 74c des Gerichtsverfassungsgesetzes für ihren Bezirk gegenüber den allgemeinen Strafkammern und untereinander in der in § 74e des Gerichtsverfassungsgesetzes bezeichneten Rangfolge und
 
-2. die Jugendgerichte für die Entscheidung, ob Sachena)nach § 33 Abs. 1, § 103 Abs. 2 Satz 1 und § 107 des Jugendgerichtsgesetzes oderb)als Jugendschutzsachen (§ 26 Abs. 1 Satz 1, § 74b Satz 1 des Gerichtsverfassungsgesetzes) nach § 33 Abs. 1, § 103 Abs. 2 Satz 1 und § 107 des Jugendgerichtsgesetzes oder als Jugendschutzsachen (§ 26 Abs. 1 Satz 1, § 74b Satz 1 des Gerichtsverfassungsgesetzes) vor die Jugendgerichte gehören, gegenüber den für allgemeine Strafsachen zuständigen Gerichten gleicher Ordnung
+2. die Jugendgerichte für die Entscheidung, ob Sachen
+
+a) nach § 33 Abs. 1, § 103 Abs. 2 Satz 1 und § 107 des Jugendgerichtsgesetzes oder
+
+b) als Jugendschutzsachen (§ 26 Abs. 1 Satz 1, § 74b Satz 1 des Gerichtsverfassungsgesetzes)
+
+vor die Jugendgerichte gehören, gegenüber den für allgemeine Strafsachen zuständigen Gerichten gleicher Ordnung
+
+Gerichten höherer Ordnung gleich.
 
 ### § 210 — Rechtsmittel gegen den Eröffnungs- oder Ablehnungsbeschluss
 
@@ -3283,6 +3720,8 @@ Es können mehrere Beamte der Staatsanwaltschaft und mehrere Verteidiger in der 
 1. ein Angeklagter oder eine zur Urteilsfindung berufene Person wegen Krankheit oder
 
 2. eine zur Urteilsfindung berufene Person wegen gesetzlichen Mutterschutzes oder der Inanspruchnahme von Elternzeit
+
+nicht zu der Hauptverhandlung erscheinen kann, längstens jedoch für zwei Monate. Die in den Absätzen 1 und 2 genannten Fristen enden frühestens zehn Tage nach Ablauf der Hemmung. Beginn und Ende der Hemmung stellt das Gericht durch unanfechtbaren Beschluß fest.
 
 (4) Wird die Hauptverhandlung nicht spätestens am Tage nach Ablauf der in den vorstehenden Absätzen bezeichneten Frist fortgesetzt, so ist mit ihr von neuem zu beginnen. Ist der Tag nach Ablauf der Frist ein Sonntag, ein allgemeiner Feiertag oder ein Sonnabend, so kann die Hauptverhandlung am nächsten Werktag fortgesetzt werden.
 
@@ -3534,7 +3973,13 @@ In den Fällen der §§ 253 und 254 ist die Verlesung und ihr Grund auf Antrag d
 
 (1) Verlesen werden können
 
-1. die ein Zeugnis oder ein Gutachten enthaltenden Erklärungena)öffentlicher Behörden,b)der Sachverständigen, die für die Erstellung von Gutachten der betreffenden Art allgemein vereidigt sind, sowiec)der Ärzte eines gerichtsärztlichen Dienstes mit Ausschluss von Leumundszeugnissen, öffentlicher Behörden, der Sachverständigen, die für die Erstellung von Gutachten der betreffenden Art allgemein vereidigt sind, sowie der Ärzte eines gerichtsärztlichen Dienstes mit Ausschluss von Leumundszeugnissen,
+1. die ein Zeugnis oder ein Gutachten enthaltenden Erklärungen
+
+a) öffentlicher Behörden,
+
+b) der Sachverständigen, die für die Erstellung von Gutachten der betreffenden Art allgemein vereidigt sind, sowie
+
+c) der Ärzte eines gerichtsärztlichen Dienstes mit Ausschluss von Leumundszeugnissen,
 
 2. unabhängig vom Tatvorwurf ärztliche Atteste über Körperverletzungen,
 
@@ -3690,7 +4135,7 @@ Bei der Urteilsfällung ist zugleich von Amts wegen über die Fortdauer der Unte
 
 ### § 268c — Belehrung bei Anordnung eines Fahrverbots
 
-Wird in dem Urteil ein Fahrverbot angeordnet, so belehrt der Vorsitzende den Angeklagten über den Beginn der Verbotsfrist (§ 44 Abs. 3 Satz 1 des Strafgesetzbuches). Die Belehrung wird im Anschluß an die Urteilsverkündung erteilt. Ergeht das Urteil in Abwesenheit des Angeklagten, so ist er schriftlich zu belehren.
+Wird in dem Urteil ein Fahrverbot angeordnet, so belehrt der Vorsitzende den Angeklagten in den Fällen des § 44 Absatz 3 Satz 1 und 2 des Strafgesetzbuches über den Beginn der Verbotsfrist. Die Belehrung wird im Anschluß an die Urteilsverkündung erteilt. Ergeht das Urteil in Abwesenheit des Angeklagten, so ist er schriftlich zu belehren.
 
 ### § 268d — Belehrung bei vorbehaltener Sicherungsverwahrung
 
@@ -3904,6 +4349,8 @@ Wenn die Entscheidung über das Rechtsmittel auf Grund mündlicher Verhandlung s
 
 5. den Widerruf der Strafaussetzung, den Widerruf des Straferlasses und die Verurteilung zu der vorbehaltenen Strafe (§ 453 Abs. 2 Satz 3), die Anordnung vorläufiger Maßnahmen zur Sicherung des Widerrufs (§ 453c), die Aussetzung des Strafrestes und deren Widerruf (§ 454 Abs. 3 und 4), die Wiederaufnahme des Verfahrens (§ 372 Satz 1) oder die Einziehung oder die Unbrauchbarmachung nach den §§ 435, 436 Absatz 2 in Verbindung mit § 434 Absatz 2 und § 439 betreffen;
 
+§ 138d Abs. 6 bleibt unberührt.
+
 (5) Gegen Verfügungen des Ermittlungsrichters des Bundesgerichtshofes und des Oberlandesgerichts (§ 169 Abs. 1) ist die Beschwerde nur zulässig, wenn sie die Verhaftung, einstweilige Unterbringung, Bestellung eines Pflichtverteidigers oder deren Aufhebung, Beschlagnahme, Durchsuchung oder die in § 101 Abs. 1 bezeichneten Maßnahmen betreffen.
 
 ### § 305 — Nicht der Beschwerde unterliegende Entscheidungen
@@ -3951,6 +4398,8 @@ Entscheidungen der erkennenden Gerichte, die der Urteilsfällung vorausgehen, un
 2. eine einstweilige Unterbringung oder
 
 3. einen Vermögensarrest nach § 111e über einen Betrag von mehr als 20 000 Euro
+
+betreffen.
 
 (2) Im übrigen findet eine weitere Anfechtung der auf eine Beschwerde ergangenen Entscheidungen nicht statt.
 
@@ -4078,6 +4527,8 @@ Der Prüfung des Gerichts unterliegt das Urteil nur, soweit es angefochten ist.
 
 3. sich der Angeklagte vorsätzlich und schuldhaft in einen seine Verhandlungsfähigkeit ausschließenden Zustand versetzt hat und kein Verteidiger mit nachgewiesener Vertretungsvollmacht anwesend ist.
 
+Über eine Verwerfung wegen Verhandlungsunfähigkeit nach diesem Absatz entscheidet das Gericht nach Anhörung eines Arztes als Sachverständigen. Die Sätze 1 bis 3 finden keine Anwendung, wenn das Berufungsgericht erneut verhandelt, nachdem die Sache vom Revisionsgericht zurückverwiesen worden ist.
+
 (2) Soweit die Anwesenheit des Angeklagten nicht erforderlich ist, findet die Hauptverhandlung auch ohne ihn statt, wenn er durch einen Verteidiger mit nachgewiesener Vertretungsvollmacht vertreten wird oder seine Abwesenheit im Fall der Verhandlung auf eine Berufung der Staatsanwaltschaft nicht genügend entschuldigt ist. § 231b bleibt unberührt.
 
 (3) Kann die Hauptverhandlung auf eine Berufung der Staatsanwaltschaft hin nicht ohne den Angeklagten abgeschlossen werden oder ist eine Verwerfung der Berufung nach Absatz 1 Satz 4 nicht zulässig, ist die Vorführung oder Verhaftung des Angeklagten anzuordnen, soweit dies zur Durchführung der Hauptverhandlung geboten ist.
@@ -4136,7 +4587,17 @@ Der Beurteilung des Revisionsgerichts unterliegen auch die Entscheidungen, die d
 
 Ein Urteil ist stets als auf einer Verletzung des Gesetzes beruhend anzusehen,
 
-1. wenn das erkennende Gericht nicht vorschriftsmäßig besetzt war; war nach § 222a die Mitteilung der Besetzung vorgeschrieben, so kann die Revision auf die vorschriftswidrige Besetzung nur gestützt werden, wenn a)das Gericht in einer Besetzung entschieden hat, deren Vorschriftswidrigkeit nach § 222b Absatz 2 Satz 2 oder Absatz 3 Satz 4 festgestellt worden ist, oderb)das Rechtsmittelgericht nicht nach § 222b Absatz 3 entschieden hat und aa)die Vorschriften über die Mitteilung verletzt worden sind,bb)der rechtzeitig und in der vorgeschriebenen Form geltend gemachte Einwand der vorschriftswidrigen Besetzung übergangen oder zurückgewiesen worden ist odercc)die Besetzung nach § 222b Absatz 1 Satz 1 nicht mindestens eine Woche geprüft werden konnte, obwohl ein Antrag nach § 222a Absatz 2 gestellt wurde; das Gericht in einer Besetzung entschieden hat, deren Vorschriftswidrigkeit nach § 222b Absatz 2 Satz 2 oder Absatz 3 Satz 4 festgestellt worden ist, oder das Rechtsmittelgericht nicht nach § 222b Absatz 3 entschieden hat und aa)die Vorschriften über die Mitteilung verletzt worden sind,bb)der rechtzeitig und in der vorgeschriebenen Form geltend gemachte Einwand der vorschriftswidrigen Besetzung übergangen oder zurückgewiesen worden ist odercc)die Besetzung nach § 222b Absatz 1 Satz 1 nicht mindestens eine Woche geprüft werden konnte, obwohl ein Antrag nach § 222a Absatz 2 gestellt wurde; die Vorschriften über die Mitteilung verletzt worden sind, der rechtzeitig und in der vorgeschriebenen Form geltend gemachte Einwand der vorschriftswidrigen Besetzung übergangen oder zurückgewiesen worden ist oder die Besetzung nach § 222b Absatz 1 Satz 1 nicht mindestens eine Woche geprüft werden konnte, obwohl ein Antrag nach § 222a Absatz 2 gestellt wurde;
+1. wenn das erkennende Gericht nicht vorschriftsmäßig besetzt war; war nach § 222a die Mitteilung der Besetzung vorgeschrieben, so kann die Revision auf die vorschriftswidrige Besetzung nur gestützt werden, wenn
+
+a) das Gericht in einer Besetzung entschieden hat, deren Vorschriftswidrigkeit nach § 222b Absatz 2 Satz 2 oder Absatz 3 Satz 4 festgestellt worden ist, oder
+
+b) das Rechtsmittelgericht nicht nach § 222b Absatz 3 entschieden hat und
+
+aa) die Vorschriften über die Mitteilung verletzt worden sind,
+
+bb) der rechtzeitig und in der vorgeschriebenen Form geltend gemachte Einwand der vorschriftswidrigen Besetzung übergangen oder zurückgewiesen worden ist oder
+
+cc) die Besetzung nach § 222b Absatz 1 Satz 1 nicht mindestens eine Woche geprüft werden konnte, obwohl ein Antrag nach § 222a Absatz 2 gestellt wurde;
 
 2. wenn bei dem Urteil ein Richter oder Schöffe mitgewirkt hat, der von der Ausübung des Richteramtes kraft Gesetzes ausgeschlossen war;
 
@@ -4360,6 +4821,8 @@ Das für die Entscheidungen im Wiederaufnahmeverfahren zuständige Gericht beste
 
 3. der Verurteilte außerstande ist, ohne Beeinträchtigung des für ihn und seine Familie notwendigen Unterhalts auf eigene Kosten einen Verteidiger zu beauftragen.
 
+Ist dem Verurteilten bereits ein Verteidiger bestellt, so stellt das Gericht auf Antrag durch Beschluß fest, daß die Voraussetzungen der Nummern 1 bis 3 des Satzes 1 vorliegen.
+
 (2) Für das Verfahren zur Feststellung der Voraussetzungen des Absatzes 1 Satz 1 Nr. 3 gelten § 117 Abs. 2 bis 4 und § 118 Abs. 2 Satz 1, 2 und 4 der Zivilprozeßordnung entsprechend.
 
 ### § 365 — Geltung der allgemeinen Vorschriften über Rechtsmittel für den Antrag
@@ -4443,6 +4906,8 @@ Alle Entscheidungen, die aus Anlaß eines Antrags auf Wiederaufnahme des Verfahr
 4. die Geschwister und
 
 5. die Unterhaltsberechtigten
+
+einer Person, deren Tod eine direkte Folge der Tat, ihre Begehung unterstellt oder rechtskräftig festgestellt, gewesen ist.
 
 ## Zweiter Abschnitt: Privatklage
 
@@ -4814,6 +5279,8 @@ Die Vollstreckung richtet sich nach den Vorschriften, die für die Vollstreckung
 
 3. der Ausgang des gerichtlichen Verfahrens.
 
+Ist der Verletzte der deutschen Sprache nicht mächtig, so werden ihm auf Antrag Ort und Zeitpunkt der Hauptverhandlung in einer ihm verständlichen Sprache mitgeteilt.
+
 (2) Dem Verletzten ist auf Antrag mitzuteilen, ob
 
 1. dem Verurteilten die Weisung erteilt worden ist, zu dem Verletzten keinen Kontakt aufzunehmen oder mit ihm nicht zu verkehren;
@@ -4823,6 +5290,8 @@ Die Vollstreckung richtet sich nach den Vorschriften, die für die Vollstreckung
 3. der Beschuldigte oder Verurteilte sich einer freiheitsentziehenden Maßnahme durch Flucht entzogen hat und welche Maßnahmen zum Schutz des Verletzten deswegen gegebenenfalls getroffen worden sind;
 
 4. dem Verurteilten erneut Vollzugslockerung oder Urlaub gewährt wird, wenn dafür ein berechtigtes Interesse dargelegt oder ersichtlich ist und kein überwiegendes schutzwürdiges Interesse des Verurteilten am Ausschluss der Mitteilung vorliegt.
+
+Die Mitteilung erfolgt durch die Stelle, welche die Entscheidung gegenüber dem Beschuldigten oder Verurteilten getroffen hat; in den Fällen des Satzes 1 Nummer 3 erfolgt die Mitteilung durch die zuständige Staatsanwaltschaft.
 
 (3) Der Verletzte ist über die Informationsrechte aus Absatz 2 Satz 1 nach der Urteilsverkündung oder Einstellung des Verfahrens zu belehren. Über die Informationsrechte aus Absatz 2 Satz 1 Nummer 2 und 3 ist der Verletzte zudem bei Anzeigeerstattung zu belehren, wenn die Anordnung von Untersuchungshaft gegen den Beschuldigten zu erwarten ist.
 
@@ -4868,6 +5337,8 @@ Die Vollstreckung richtet sich nach den Vorschriften, die für die Vollstreckung
 
 2. die Bewilligung von Prozesskostenhilfe für die Hinzuziehung eines Rechtsanwalts.
 
+Im vorbereitenden Verfahren entscheidet das nach § 162 zuständige Gericht.
+
 (4) Auf Antrag dessen, der zum Anschluß als Nebenkläger berechtigt ist, kann in den Fällen des § 397a Abs. 2 einstweilen ein Rechtsanwalt als Beistand bestellt werden, wenn
 
 1. dies aus besonderen Gründen geboten ist,
@@ -4876,13 +5347,19 @@ Die Vollstreckung richtet sich nach den Vorschriften, die für die Vollstreckung
 
 3. die Bewilligung von Prozeßkostenhilfe möglich erscheint, eine rechtzeitige Entscheidung hierüber aber nicht zu erwarten ist.
 
+Für die Bestellung gelten § 142 Absatz 5 Satz 1 und 3 und § 162 entsprechend. Die Bestellung endet, wenn nicht innerhalb einer vom Richter zu bestimmenden Frist ein Antrag auf Bewilligung von Prozeßkostenhilfe gestellt oder wenn die Bewilligung von Prozeßkostenhilfe abgelehnt wird.
+
 ### § 406i — Unterrichtung des Verletzten über seine Befugnisse im Strafverfahren
 
 (1) Verletzte sind möglichst frühzeitig, regelmäßig schriftlich und soweit möglich in einer für sie verständlichen Sprache über ihre aus den §§ 406d bis 406h folgenden Befugnisse im Strafverfahren zu unterrichten und insbesondere auch auf Folgendes hinzuweisen:
 
 1. sie können nach Maßgabe des § 158 eine Straftat zur Anzeige bringen oder einen Strafantrag stellen;
 
-2. sie können sich unter den Voraussetzungen der §§ 395 und 396 oder des § 80 Absatz 3 des Jugendgerichtsgesetzes der erhobenen öffentlichen Klage mit der Nebenklage anschließen und dabei a)nach § 397a beantragen, dass ihnen ein anwaltlicher Beistand bestellt oder für dessen Hinzuziehung Prozesskostenhilfe bewilligt wird,b)nach Maßgabe des § 397 Absatz 3 und der §§ 185 und 187 des Gerichtsverfassungsgesetzes einen Anspruch auf Dolmetschung und Übersetzung im Strafverfahren geltend machen; nach § 397a beantragen, dass ihnen ein anwaltlicher Beistand bestellt oder für dessen Hinzuziehung Prozesskostenhilfe bewilligt wird, nach Maßgabe des § 397 Absatz 3 und der §§ 185 und 187 des Gerichtsverfassungsgesetzes einen Anspruch auf Dolmetschung und Übersetzung im Strafverfahren geltend machen;
+2. sie können sich unter den Voraussetzungen der §§ 395 und 396 oder des § 80 Absatz 3 des Jugendgerichtsgesetzes der erhobenen öffentlichen Klage mit der Nebenklage anschließen und dabei
+
+a) nach § 397a beantragen, dass ihnen ein anwaltlicher Beistand bestellt oder für dessen Hinzuziehung Prozesskostenhilfe bewilligt wird,
+
+b) nach Maßgabe des § 397 Absatz 3 und der §§ 185 und 187 des Gerichtsverfassungsgesetzes einen Anspruch auf Dolmetschung und Übersetzung im Strafverfahren geltend machen;
 
 3. sie können einen aus der Straftat erwachsenen vermögensrechtlichen Anspruch nach Maßgabe der §§ 403 bis 406c und des § 81 des Jugendgerichtsgesetzes im Strafverfahren geltend machen;
 
@@ -4906,7 +5383,13 @@ Verletzte sind möglichst frühzeitig, regelmäßig schriftlich und soweit mögl
 
 4. sie können nach Maßgabe von Verwaltungsvorschriften des Bundes oder der Länder gegebenenfalls Entschädigungsansprüche geltend machen;
 
-5. sie können Unterstützung und Hilfe durch Opferhilfeeinrichtungen erhalten, etwa a)in Form einer Beratung,b)durch Bereitstellung oder Vermittlung einer Unterkunft in einer Schutzeinrichtung oderc)durch Vermittlung von therapeutischen Angeboten wie medizinischer oder psychologischer Hilfe oder weiteren verfügbaren Unterstützungsangeboten im psychosozialen Bereich. in Form einer Beratung, durch Bereitstellung oder Vermittlung einer Unterkunft in einer Schutzeinrichtung oder durch Vermittlung von therapeutischen Angeboten wie medizinischer oder psychologischer Hilfe oder weiteren verfügbaren Unterstützungsangeboten im psychosozialen Bereich.
+5. sie können Unterstützung und Hilfe durch Opferhilfeeinrichtungen erhalten, etwa
+
+a) in Form einer Beratung,
+
+b) durch Bereitstellung oder Vermittlung einer Unterkunft in einer Schutzeinrichtung oder
+
+c) durch Vermittlung von therapeutischen Angeboten wie medizinischer oder psychologischer Hilfe oder weiteren verfügbaren Unterstützungsangeboten im psychosozialen Bereich.
 
 ### § 406k — Weitere Informationen
 
@@ -4937,6 +5420,8 @@ Verletzte sind möglichst frühzeitig, regelmäßig schriftlich und soweit mögl
 2a. Verbot des Haltens oder Betreuens von sowie des Handels oder des sonstigen berufsmäßigen Umgangs mit Tieren jeder oder einer bestimmten Art für die Dauer von einem Jahr bis zu drei Jahren sowie
 
 3. Absehen von Strafe.
+
+Hat der Angeschuldigte einen Verteidiger, so kann auch Freiheitsstrafe bis zu einem Jahr festgesetzt werden, wenn deren Vollstreckung zur Bewährung ausgesetzt wird.
 
 (3) Der vorherigen Anhörung des Angeschuldigten durch das Gericht (§ 33 Abs. 3) bedarf es nicht.
 
@@ -4975,6 +5460,8 @@ Erwägt der Richter, dem Antrag der Staatsanwaltschaft auf Erlaß eines Strafbef
 6. die Festsetzung der Rechtsfolgen,
 
 7. die Belehrung über die Möglichkeit des Einspruchs und die dafür vorgeschriebene Frist und Form sowie den Hinweis, daß der Strafbefehl rechtskräftig und vollstreckbar wird, soweit gegen ihn kein Einspruch nach § 410 eingelegt wird.
+
+Wird gegen den Angeklagten eine Freiheitsstrafe verhängt, wird er mit Strafvorbehalt verwarnt oder wird gegen ihn ein Fahrverbot angeordnet, so ist er zugleich nach § 268a Abs. 3 oder § 268c Satz 1 zu belehren. § 267 Abs. 6 Satz 2 gilt entsprechend.
 
 (2) Der Strafbefehl wird auch dem gesetzlichen Vertreter des Angeklagten mitgeteilt.
 
@@ -5120,6 +5607,8 @@ Würde die Herbeiführung einer Entscheidung über die Einziehung nach den §§ 
 
 2. den Umständen nach anzunehmen ist, dass diese Partei, Vereinigung oder Einrichtung oder einer ihrer Mittelsmänner den Gegenstand zur Förderung ihrer Bestrebungen zur Verfügung gestellt hat.
 
+Vor der Entscheidung über die Einziehung des Gegenstandes ist der Besitzer der Sache oder der zur Verfügung über das Recht Befugte zu hören, wenn dies ausführbar ist.
+
 ### § 426 — Anhörung von möglichen Einziehungsbeteiligten im vorbereitenden Verfahren
 
 (1) Ergeben sich im vorbereitenden Verfahren Anhaltspunkte dafür, dass jemand als Einziehungsbeteiligter in Betracht kommt, ist er zu hören. Dies gilt nur, wenn die Anhörung ausführbar erscheint. § 425 Absatz 2 gilt entsprechend.
@@ -5172,6 +5661,8 @@ Würde die Herbeiführung einer Entscheidung über die Einziehung nach den §§ 
 
 2. im vorausgegangenen Verfahren ohne sein Verschulden zum Schuldspruch nicht gehört worden ist.
 
+Erstreckt sich hiernach die Prüfung auch auf den Schuldspruch, legt das Gericht die zur Schuld getroffenen Feststellungen zugrunde, soweit nicht das Vorbringen des Einziehungsbeteiligten eine erneute Prüfung erfordert.
+
 (2) Im Berufungsverfahren gilt Absatz 1 nicht, wenn zugleich auf ein Rechtsmittel eines anderen Beteiligten über den Schuldspruch zu entscheiden ist.
 
 (3) Im Revisionsverfahren sind die Einwendungen gegen den Schuldspruch innerhalb der Begründungsfrist vorzubringen.
@@ -5199,6 +5690,8 @@ Würde die Herbeiführung einer Entscheidung über die Einziehung nach den §§ 
 (6) Eine Wiederaufnahme des Verfahrens nach § 359 Nummer 5 zu dem Zweck, die Einwendungen nach Absatz 1 geltend zu machen, ist ausgeschlossen.
 
 ### § 434 — Entscheidung im Nachverfahren
+
+(1) Die Entscheidung über die Einziehung im Nachverfahren trifft das Gericht des ersten Rechtszuges.
 
 (2) Das Gericht entscheidet durch Beschluss, gegen den sofortige Beschwerde zulässig ist.
 
@@ -5240,11 +5733,15 @@ Bei der Entscheidung über die selbständige Einziehung nach § 76a Absatz 4 des
 
 2. diese Person an dem Gegenstand ein sonstiges Recht hat, dessen Erlöschen nach § 75 Absatz 2 Satz 2 und 3 des Strafgesetzbuches im Falle der Einziehung angeordnet werden könnte.
 
+Für die Anordnung der Verfahrensbeteiligung gelten § 424 Absatz 2 bis 5 und § 425 entsprechend.
+
 (2) Das Gericht kann anordnen, dass sich die Beteiligung nicht auf die Frage der Schuld des Angeschuldigten erstreckt, wenn
 
 1. die Einziehung im Fall des Absatzes 1 Nummer 1 nur unter der Voraussetzung in Betracht kommt, dass der Gegenstand demjenigen gehört oder zusteht, gegen den sich die Einziehung richtet, oder
 
 2. der Gegenstand nach den Umständen, welche die Einziehung begründen können, auch auf Grund von Rechtsvorschriften außerhalb des Strafrechts ohne Entschädigung dauerhaft entzogen werden könnte.
+
+§ 424 Absatz 4 Satz 2 gilt entsprechend.
 
 (3) Im Übrigen gelten die §§ 426 bis 434 entsprechend mit der Maßgabe, dass in den Fällen des § 432 Absatz 2 und des § 433 das Gericht den Schuldspruch nicht nachprüft, wenn nach den Umständen, welche die Einziehung begründet haben, eine Anordnung nach Absatz 2 zulässig wäre.
 
@@ -5269,6 +5766,8 @@ Vernichtung, Unbrauchbarmachung und Beseitigung eines gesetzwidrigen Zustandes s
 5. einer in § 34 Absatz 3 Satz 2 Nummer 1, 3 oder Nummer 4 des Konsumcannabisgesetzes in Bezug genommenen Vorschrift unter den dort genannten Voraussetzungen oder einer Straftat nach § 34 Absatz 4 des Konsumcannabisgesetzes oder
 
 6. einer in § 25 Absatz 4 Satz 2 Nummer 1, 3 oder Nummer 4 des Medizinal-Cannabisgesetzes in Bezug genommenen Vorschrift unter den dort genannten Voraussetzungen oder einer Straftat nach § 25 Absatz 5 des Medizinal-Cannabisgesetzes
+
+die öffentliche Klage erhoben oder Haftbefehl erlassen worden ist, können mit Beschlag belegt werden. Die Beschlagnahme umfaßt auch das Vermögen, das dem Beschuldigten später zufällt. Die Beschlagnahme ist spätestens nach Beendigung der Hauptverhandlung des ersten Rechtszuges aufzuheben.
 
 (2) Die Beschlagnahme wird durch den Richter angeordnet. Bei Gefahr im Verzug kann die Staatsanwaltschaft die Beschlagnahme vorläufig anordnen; die vorläufige Anordnung tritt außer Kraft, wenn sie nicht binnen drei Tagen vom Richter bestätigt wird.
 
@@ -5350,15 +5849,25 @@ In Sachen, in denen im ersten Rechtszug in Ausübung von Gerichtsbarkeit des Bun
 
 1. die Staatsanwaltschaft und die Vollzugsanstalt die Aussetzung einer zeitigen Freiheitsstrafe befürworten und das Gericht die Aussetzung beabsichtigt,
 
-2. der Verurteilte die Aussetzung beantragt hat, zur Zeit der Antragstellunga)bei zeitiger Freiheitsstrafe noch nicht die Hälfte oder weniger als zwei Monate,b)bei lebenslanger Freiheitsstrafe weniger als dreizehn Jahre bei zeitiger Freiheitsstrafe noch nicht die Hälfte oder weniger als zwei Monate, bei lebenslanger Freiheitsstrafe weniger als dreizehn Jahre der Strafe verbüßt hat und das Gericht den Antrag wegen verfrühter Antragstellung ablehnt oder
+2. der Verurteilte die Aussetzung beantragt hat, zur Zeit der Antragstellung
+
+a) bei zeitiger Freiheitsstrafe noch nicht die Hälfte oder weniger als zwei Monate,
+
+b) bei lebenslanger Freiheitsstrafe weniger als dreizehn Jahre
+
+der Strafe verbüßt hat und das Gericht den Antrag wegen verfrühter Antragstellung ablehnt oder
 
 3. der Antrag des Verurteilten unzulässig ist (§ 57 Abs. 7, § 57a Abs. 4 des Strafgesetzbuches).
+
+Das Gericht entscheidet zugleich, ob eine Anrechnung nach § 43 Abs. 10 Nr. 3 des Strafvollzugsgesetzes ausgeschlossen wird.
 
 (2) Das Gericht holt das Gutachten eines Sachverständigen über den Verurteilten ein, wenn es erwägt, die Vollstreckung des Restes
 
 1. der lebenslangen Freiheitsstrafe auszusetzen oder
 
 2. einer zeitigen Freiheitsstrafe von mehr als zwei Jahren wegen einer Straftat der in § 66 Abs. 3 Satz 1 des Strafgesetzbuches bezeichneten Art auszusetzen und nicht auszuschließen ist, daß Gründe der öffentlichen Sicherheit einer vorzeitigen Entlassung des Verurteilten entgegenstehen.
+
+Das Gutachten hat sich namentlich zu der Frage zu äußern, ob bei dem Verurteilten keine Gefahr mehr besteht, daß dessen durch die Tat zutage getretene Gefährlichkeit fortbesteht. Der Sachverständige ist mündlich zu hören, wobei der Staatsanwaltschaft, dem Verurteilten, seinem Verteidiger und der Vollzugsanstalt Gelegenheit zur Mitwirkung zu geben ist. Das Gericht kann von der mündlichen Anhörung des Sachverständigen absehen, wenn der Verurteilte, sein Verteidiger und die Staatsanwaltschaft darauf verzichten.
 
 (3) Gegen die Entscheidungen nach Absatz 1 ist sofortige Beschwerde zulässig. Die Beschwerde der Staatsanwaltschaft gegen den Beschluß, der die Aussetzung des Strafrestes anordnet, hat aufschiebende Wirkung.
 
@@ -5382,6 +5891,8 @@ In Sachen, in denen im ersten Rechtszug in Ausübung von Gerichtsbarkeit des Bun
 
 3. bei lebenslanger Freiheitsstrafe fünfzehn Jahre
 
+der Strafe verbüßt sind. Dies gilt nicht für Strafreste, die auf Grund Widerrufs ihrer Aussetzung vollstreckt werden. Treten die Voraussetzungen für eine Unterbrechung der zunächst zu vollstreckenden Freiheitsstrafe bereits vor Vollstreckbarkeit der später zu vollstreckenden Freiheitsstrafe ein, erfolgt die Unterbrechung rückwirkend auf den Zeitpunkt des Eintritts der Vollstreckbarkeit.
+
 (3) Auf Antrag des Verurteilten kann die Vollstreckungsbehörde von der Unterbrechung der Vollstreckung von Freiheitsstrafen in den Fällen des Absatzes 2 Satz 1 Nummer 1 oder Nummer 2 absehen, wenn zu erwarten ist, dass nach deren vollständiger Verbüßung die Voraussetzungen einer Zurückstellung der Strafvollstreckung nach § 35 des Betäubungsmittelgesetzes für eine weitere zu vollstreckende Freiheitsstrafe erfüllt sein werden.
 
 (4) Hat die Vollstreckungsbehörde die Vollstreckung nach Absatz 2 unterbrochen, so trifft das Gericht die Entscheidungen nach den §§ 57 und 57a des Strafgesetzbuches erst, wenn über die Aussetzung der Vollstreckung der Reste aller Strafen gleichzeitig entschieden werden kann.
@@ -5401,6 +5912,8 @@ In Sachen, in denen im ersten Rechtszug in Ausübung von Gerichtsbarkeit des Bun
 2. wegen einer Krankheit von der Vollstreckung eine nahe Lebensgefahr für den Verurteilten zu besorgen ist oder
 
 3. der Verurteilte sonst schwer erkrankt und die Krankheit in einer Vollzugsanstalt oder einem Anstaltskrankenhaus nicht erkannt oder behandelt werden kann
+
+und zu erwarten ist, daß die Krankheit voraussichtlich für eine erhebliche Zeit fortbestehen wird. Die Vollstreckung darf nicht unterbrochen werden, wenn überwiegende Gründe, namentlich der öffentlichen Sicherheit, entgegenstehen.
 
 ### § 455a — Strafausstand aus Gründen der Vollzugsorganisation
 
@@ -5483,6 +5996,8 @@ Teilbeträge werden, wenn der Verurteilte bei der Zahlung keine Bestimmung triff
 1. in demselben Verfahren Freiheitsstrafe vollstreckt oder zur Bewährung ausgesetzt worden ist oder
 
 2. in einem anderen Verfahren Freiheitsstrafe verhängt ist und die Voraussetzungen des § 55 des Strafgesetzbuches nicht vorliegen
+
+und die Vollstreckung der Geldstrafe die Wiedereingliederung des Verurteilten erschweren kann.
 
 (2) Das Gericht kann eine Entscheidung nach Absatz 1 auch hinsichtlich der Kosten des Verfahrens treffen.
 
@@ -5640,13 +6155,15 @@ Ist jemand durch verschiedene rechtskräftige Urteile zu Strafen verurteilt word
 
 5. zur Verfolgung einer Straftat der in § 66 Absatz 3 Satz 1 des Strafgesetzbuches genannten Art oder einer Straftat nach § 129a Absatz 5 Satz 2, auch in Verbindung mit § 129b Absatz 1 des Strafgesetzbuches.
 
+Zur Einhaltung der Zweckbindung nach Satz 2 hat die Verarbeitung der Daten zur Feststellung von Verstößen nach Satz 2 Nummer 1 in Verbindung mit § 68b Absatz 1 Satz 1 Nummer 1 oder 2 des Strafgesetzbuches automatisiert zu erfolgen und sind die Daten gegen unbefugte Kenntnisnahme besonders zu sichern. Die Aufsichtsstelle kann die Erhebung und Verarbeitung der Daten durch die Behörden und Beamten des Polizeidienstes vornehmen lassen; diese sind verpflichtet, dem Ersuchen der Aufsichtsstelle zu genügen. Die in Satz 1 genannten Daten sind spätestens zwei Monate nach ihrer Erhebung zu löschen, soweit sie nicht für die in Satz 2 genannten Zwecke verwendet werden. Bei jedem Abruf der Daten sind zumindest der Zeitpunkt, die abgerufenen Daten und der Bearbeiter zu protokollieren; § 488 Absatz 3 Satz 5 gilt entsprechend. Werden innerhalb der Wohnung der verurteilten Person über den Umstand ihrer Anwesenheit hinausgehende Aufenthaltsdaten erhoben, dürfen diese nicht verwertet werden und sind unverzüglich nach Kenntnisnahme zu löschen. Die Tatsache ihrer Kenntnisnahme und Löschung ist zu dokumentieren.
+
 (5) Örtlich zuständig ist die Aufsichtsstelle, in deren Bezirk der Verurteilte seinen Wohnsitz hat. Hat der Verurteilte keinen Wohnsitz im Geltungsbereich dieses Gesetzes, so ist die Aufsichtsstelle örtlich zuständig, in deren Bezirk er seinen gewöhnlichen Aufenthaltsort hat und, wenn ein solcher nicht bekannt ist, seinen letzten Wohnsitz oder gewöhnlichen Aufenthaltsort hatte.
 
 ### § 463b — Beschlagnahme von Führerscheinen
 
 (1) Ist ein Führerschein nach § 44 Abs. 2 Satz 2 und 3 des Strafgesetzbuches amtlich zu verwahren und wird er nicht freiwillig herausgegeben, so ist er zu beschlagnahmen.
 
-(2) Ausländische Führerscheine können zur Eintragung eines Vermerks über das Fahrverbot oder über die Entziehung der Fahrerlaubnis und die Sperre (§ 44 Abs. 2 Satz 4, § 69b Abs. 2 des Strafgesetzbuches) beschlagnahmt werden.
+(2) Ausländische Führerscheine können zur Eintragung eines Vermerks über das Fahrverbot oder über die Entziehung der Fahrerlaubnis und die Sperre (§ 44 Abs. 2 Satz 4, § 69b Absatz 2 Satz 2 des Strafgesetzbuches) beschlagnahmt werden.
 
 (3) Der Verurteilte hat, wenn der Führerschein bei ihm nicht vorgefunden wird, auf Antrag der Vollstreckungsbehörde bei dem Amtsgericht eine eidesstattliche Versicherung über den Verbleib abzugeben. § 883 Abs. 2 und 3 der Zivilprozeßordnung gilt entsprechend.
 
@@ -5822,6 +6339,8 @@ Wird das Verfahren wegen Zurücknahme des Antrags, durch den es bedingt war, ein
 
 2. auf ein Nachverfahren (§ 433)
 
+verursacht worden sind.
+
 (7) Die Kosten der Wiedereinsetzung in den vorigen Stand fallen dem Antragsteller zur Last, soweit sie nicht durch einen unbegründeten Widerspruch des Gegners entstanden sind.
 
 ### § 473a — Kosten und notwendige Auslagen bei gesonderter Entscheidung über die Rechtmäßigkeit einer Ermittlungsmaßnahme
@@ -5841,6 +6360,8 @@ Hat das Gericht auf Antrag des Betroffenen in einer gesonderten Entscheidung üb
 2. diesen Stellen in sonstigen Fällen auf Grund einer besonderen Vorschrift von Amts wegen personenbezogene Daten aus Strafverfahren übermittelt werden dürfen oder soweit nach einer Übermittlung von Amts wegen die Übermittlung weiterer personenbezogener Daten zur Aufgabenerfüllung erforderlich ist oder
 
 3. die Auskünfte zur Vorbereitung von Maßnahmen erforderlich sind, nach deren Erlass auf Grund einer besonderen Vorschrift von Amts wegen personenbezogene Daten aus Strafverfahren an diese Stellen übermittelt werden dürfen.
+
+Die Erteilung von Auskünften an die Nachrichtendienste richtet sich nach § 18 des Bundesverfassungsschutzgesetzes, § 12 des Sicherheitsüberprüfungsgesetzes, § 10 des MAD-Gesetzes und § 10 des BND-Gesetzes sowie den entsprechenden landesrechtlichen Vorschriften.
 
 (3) Unter den Voraussetzungen des Absatzes 2 kann Akteneinsicht gewährt werden, wenn die Erteilung von Auskünften einen unverhältnismäßigen Aufwand erfordern würde oder die Akteneinsicht begehrende Stelle unter Angabe von Gründen erklärt, dass die Erteilung einer Auskunft zur Erfüllung ihrer Aufgabe nicht ausreichen würde.
 
@@ -5869,6 +6390,8 @@ Hat das Gericht auf Antrag des Betroffenen in einer gesonderten Entscheidung üb
 2. eine Nutzung anonymisierter Daten zu diesem Zweck nicht möglich oder die Anonymisierung mit einem unverhältnismäßigen Aufwand verbunden ist und
 
 3. das öffentliche Interesse an der Forschungsarbeit das schutzwürdige Interesse des Betroffenen an dem Ausschluss der Übermittlung erheblich überwiegt.
+
+Bei der Abwägung nach Satz 1 Nr. 3 ist im Rahmen des öffentlichen Interesses das wissenschaftliche Interesse an dem Forschungsvorhaben besonders zu berücksichtigen.
 
 (2) Die Übermittlung der Daten erfolgt durch Erteilung von Auskünften, wenn hierdurch der Zweck der Forschungsarbeit erreicht werden kann und die Erteilung keinen unverhältnismäßigen Aufwand erfordert. Andernfalls kann auch Akteneinsicht gewährt werden. Die Akten, die in Papierform vorliegen, können zur Einsichtnahme übersandt werden.
 
@@ -5914,11 +6437,15 @@ Auskünfte nach den §§ 474 bis 476 und Datenübermittlungen von Amts wegen nac
 
 4. nach Maßgabe des § 476.
 
+§ 100i Absatz 2 Satz 2 und § 108 Absatz 2 und 3 bleiben unberührt.
+
 (3) Wenn in den Fällen der §§ 474 bis 476
 
 1. der Angeklagte freigesprochen, die Eröffnung des Hauptverfahrens abgelehnt oder das Verfahren eingestellt wurde oder
 
 2. die Verurteilung nicht in ein Führungszeugnis für Behörden aufgenommen wird und seit der Rechtskraft der Entscheidung mehr als zwei Jahre verstrichen sind,
+
+dürfen Auskünfte aus den Akten und Akteneinsicht an nichtöffentliche Stellen nur gewährt werden, wenn ein rechtliches Interesse an der Kenntnis der Information glaubhaft gemacht ist und der frühere Beschuldigte kein schutzwürdiges Interesse an der Versagung hat.
 
 (4) Die Verantwortung für die Zulässigkeit der Übermittlung trägt die übermittelnde Stelle. Abweichend hiervon trägt in den Fällen der §§ 474 bis 476 der Empfänger die Verantwortung für die Zulässigkeit der Übermittlung, sofern dieser eine öffentliche Stelle oder ein Rechtsanwalt ist. Die übermittelnde Stelle prüft in diesem Falle nur, ob das Übermittlungsersuchen im Rahmen der Aufgaben des Empfängers liegt, es sei denn, dass ein besonderer Anlass zu einer weitergehenden Prüfung der Zulässigkeit der Übermittlung vorliegt.
 
@@ -5962,7 +6489,13 @@ Auskünfte nach den §§ 474 bis 476 und Datenübermittlungen von Amts wegen nac
 
 (1) Gerichte, Strafverfolgungsbehörden einschließlich Vollstreckungsbehörden, Bewährungshelfer, Aufsichtsstellen bei Führungsaufsicht und die Gerichtshilfe dürfen personenbezogene Daten in Dateisystemen verarbeiten, soweit dies für Zwecke des Strafverfahrens erforderlich ist. Die Polizei darf unter der Voraussetzung des Satzes 1 personenbezogene Daten auch in einem Informationssystem verarbeiten, welches nach Maßgabe eines anderen Gesetzes errichtet ist. Für dieses Informationssystem wird mindestens festgelegt:
 
-1. die Kennzeichnung der personenbezogenen Daten durch die Bezeichnung a)des Verfahrens, in dem die Daten erhoben wurden,b)der Maßnahme, wegen der die Daten erhoben wurden, sowie der Rechtsgrundlage der Erhebung undc)der Straftat, zu deren Aufklärung die Daten erhoben wurden, des Verfahrens, in dem die Daten erhoben wurden, der Maßnahme, wegen der die Daten erhoben wurden, sowie der Rechtsgrundlage der Erhebung und der Straftat, zu deren Aufklärung die Daten erhoben wurden,
+1. die Kennzeichnung der personenbezogenen Daten durch die Bezeichnung
+
+a) des Verfahrens, in dem die Daten erhoben wurden,
+
+b) der Maßnahme, wegen der die Daten erhoben wurden, sowie der Rechtsgrundlage der Erhebung und
+
+c) der Straftat, zu deren Aufklärung die Daten erhoben wurden,
 
 2. die Zugriffsberechtigungen,
 
@@ -5985,6 +6518,8 @@ Auskünfte nach den §§ 474 bis 476 und Datenübermittlungen von Amts wegen nac
 4. die Tatvorwürfe durch Angabe der gesetzlichen Vorschriften,
 
 5. die Einleitung des Verfahrens sowie die Verfahrenserledigungen bei der Staatsanwaltschaft und bei Gericht nebst Angabe der gesetzlichen Vorschriften
+
+in Dateisystemen verarbeiten.
 
 (2) Weitere personenbezogene Daten von Beschuldigten und Tatbeteiligten dürfen sie in Dateisystemen nur verarbeiten, soweit dies erforderlich ist, weil wegen der Art oder Ausführung der Tat, der Persönlichkeit des Beschuldigten oder Tatbeteiligten oder sonstiger Erkenntnisse Grund zu der Annahme besteht, dass weitere Strafverfahren gegen den Beschuldigten zu führen sind. Wird der Beschuldigte rechtskräftig freigesprochen, die Eröffnung des Hauptverfahrens gegen ihn unanfechtbar abgelehnt oder das Verfahren nicht nur vorläufig eingestellt, so ist die Verarbeitung nach Satz 1 unzulässig, wenn sich aus den Gründen der Entscheidung ergibt, dass die betroffene Person die Tat nicht oder nicht rechtswidrig begangen hat.
 
@@ -6027,6 +6562,8 @@ Die personenbezogenen Daten können für die in den §§ 483 bis 485 genannten S
 3. die Art der zu übermittelnden Daten und
 
 4. die nach § 64 des Bundesdatenschutzgesetzes erforderlichen technischen und organisatorischen Maßnahmen.
+
+Die Festlegung bedarf der Zustimmung der für die speichernde und die abrufende Stelle jeweils zuständigen Bundes- und Landesministerien. Die speichernde Stelle übersendet die Festlegungen der Stelle, die für die Kontrolle der Einhaltung der Vorschriften über den Datenschutz bei öffentlichen Stellen zuständig ist.
 
 (3) Die Verantwortung für die Zulässigkeit des einzelnen Abrufs trägt der Empfänger. Die speichernde Stelle prüft die Zulässigkeit der Abrufe nur, wenn dazu Anlass besteht. Die speichernde Stelle hat zu gewährleisten, dass die Übermittlung personenbezogener Daten festgestellt und überprüft werden kann. Im Rahmen der Protokollierung nach § 76 des Bundesdatenschutzgesetzes hat sie ergänzend zu den dort in Absatz 2 aufgeführten Daten die abgerufenen Daten, die Kennung der abrufenden Stelle und das Aktenzeichen des Empfängers zu protokollieren. Die Protokolldaten sind nach zwölf Monaten zu löschen.
 
@@ -6084,6 +6621,8 @@ Der Verantwortliche legt für jedes automatisierte Dateisystem in einer Errichtu
 
 7. Prüffristen und Speicherungsdauer.
 
+Dies gilt nicht für Dateisysteme, die nur vorübergehend vorgehalten und innerhalb von drei Monaten nach ihrer Erstellung gelöscht werden, und Informationssysteme gemäß § 483 Absatz 1 Satz 2.
+
 ### § 491 — Auskunft an betroffene Personen
 
 (1) Ist die betroffene Person bei einem gemeinsamen Dateisystem nicht in der Lage, den Verantwortlichen festzustellen, so kann sie sich zum Zweck der Auskunft nach § 57 des Bundesdatenschutzgesetzes an jede beteiligte speicherungsberechtigte Stelle wenden. Über die Erteilung einer Auskunft entscheidet die ersuchte speicherungsberechtigte Stelle im Einvernehmen mit dem Verantwortlichen.
@@ -6107,6 +6646,8 @@ Der Verantwortliche legt für jedes automatisierte Dateisystem in einer Errichtu
 4. die Tatvorwürfe durch Angabe der gesetzlichen Vorschriften,
 
 5. die Einleitung des Verfahrens sowie die Verfahrenserledigungen bei der Staatsanwaltschaft und bei Gericht nebst Angabe der gesetzlichen Vorschriften
+
+einzutragen. Die Daten dürfen nur für Strafverfahren gespeichert und verändert werden.
 
 (3) Die Staatsanwaltschaften teilen die einzutragenden Daten der Registerbehörde zu dem in Absatz 2 Satz 2 genannten Zweck mit. Auskünfte aus dem Verfahrensregister dürfen nur Strafverfolgungsbehörden für Zwecke eines Strafverfahrens erteilt werden. Dem Bundeskriminalamt dürfen Auskünfte auch erteilt werden, soweit dies im Einzelfall zur Erfüllung seiner Aufgaben nach § 5 Absatz 1, § 6 Absatz 1 oder § 7 Absatz 1 und 2 des Bundeskriminalamtgesetzes erforderlich ist. § 5 Abs. 5 Satz 1 Nr. 2 des Waffengesetzes, § 8a Absatz 5 Satz 1 Nummer 2 des Sprengstoffgesetzes, § 7 Absatz 3 Satz 1 Nummer 3 des Luftsicherheitsgesetzes, § 12 Absatz 1 Nummer 2 des Sicherheitsüberprüfungsgesetzes oder eine entsprechende landesrechtliche Vorschrift und § 31 Absatz 4a Satz 1 des Geldwäschegesetzes bleiben unberührt; die Auskunft über die Eintragung wird insoweit im Einvernehmen mit der Staatsanwaltschaft, die die personenbezogenen Daten zur Eintragung in das Verfahrensregister mitgeteilt hat, erteilt, wenn hiervon eine Gefährdung des Untersuchungszwecks nicht zu besorgen ist.
 
@@ -6196,6 +6737,42 @@ Elektronische Aktenkopien sind unverzüglich zu löschen, wenn sie nicht mehr er
 
 2. nur mit der Maßgabe, dass die Landesbeauftragte oder der Landesbeauftragte an die Stelle der oder des Bundesbeauftragten tritt.
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel III Sachgebiet A Abschnitte III und IV
+### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel III Sachgebiet A Abschnitte III und IV (BGBl. II 1990, 889, 933, 940) Abschnitt III - Maßgaben für das beigetretene Gebiet (Art. 3 EinigVtr) - Abschnitt IV - Sonderregelung für das Land Berlin -
 
-14. Strafprozeßordnung in der Fassung der Bekanntmachung vom 7. April 1987 (BGBl. I S. 1074, 1319), zuletzt geändert durch Artikel 12 Abs. 1 des Gesetzes vom 9. Juli 1990 (BGBl. I S. 1354), mit folgenden Maßgaben:a)bis c) (nicht mehr anzuwenden)d)Die Vollstreckung einer Rechtsfolge aus einer Entscheidung eines Strafgerichts der Deutschen Demokratischen Republik ist zulässig, es sei denn es wird durch ein Gericht festgestellt, daß die Verurteilung mit rechtsstaatlichen Maßstäben nicht vereinbar ist oder daß Art oder Höhe der Rechtsfolge nach rechtsstaatlichen Grundsätzen nicht angemessen sind oder dem Zweck eines Bundesgesetzes widersprechen. Es kann auch festgestellt werden, daß die Rechtsfolge in einer milderen Folgenart zu vollstrecken ist. Der Antrag auf Feststellung kann von dem Verurteilten oder von der Staatsanwaltschaft gestellt werden. Der Antrag ist unzulässig, wenn ein Kassationsverfahren oder ein Rehabilitierungsverfahren durchgeführt worden ist oder ein Rehabilitierungsverfahren noch durchgeführt werden kann. Über den Antrag entscheidet das Gericht, das nach dem Strafrechtlichen Rehabilitierungsgesetz vom 29. Oktober 1992 (BGBl. I S. 1814) für die Rehabilitierung zuständig wäre. § 458 Abs. 3 Satz 1 und § 462 Abs. 1 Satz 1 und Abs. 2 gelten entsprechend. Die Entscheidung ist nicht anfechtbar. Der Aufschub oder die Unterbrechung der Vollstreckung kann auch von der Staatsanwaltschaft angeordnet werden.e)(nicht mehr anzuwenden)f)(nicht mehr anzuwenden)g)u. h) (nicht mehr anzuwenden)i)u. j) (nicht mehr anzuwenden)k)(nicht mehr anzuwenden) bis c) (nicht mehr anzuwenden) Die Vollstreckung einer Rechtsfolge aus einer Entscheidung eines Strafgerichts der Deutschen Demokratischen Republik ist zulässig, es sei denn es wird durch ein Gericht festgestellt, daß die Verurteilung mit rechtsstaatlichen Maßstäben nicht vereinbar ist oder daß Art oder Höhe der Rechtsfolge nach rechtsstaatlichen Grundsätzen nicht angemessen sind oder dem Zweck eines Bundesgesetzes widersprechen. Es kann auch festgestellt werden, daß die Rechtsfolge in einer milderen Folgenart zu vollstrecken ist. Der Antrag auf Feststellung kann von dem Verurteilten oder von der Staatsanwaltschaft gestellt werden. Der Antrag ist unzulässig, wenn ein Kassationsverfahren oder ein Rehabilitierungsverfahren durchgeführt worden ist oder ein Rehabilitierungsverfahren noch durchgeführt werden kann. Über den Antrag entscheidet das Gericht, das nach dem Strafrechtlichen Rehabilitierungsgesetz vom 29. Oktober 1992 (BGBl. I S. 1814) für die Rehabilitierung zuständig wäre. § 458 Abs. 3 Satz 1 und § 462 Abs. 1 Satz 1 und Abs. 2 gelten entsprechend. Die Entscheidung ist nicht anfechtbar. Der Aufschub oder die Unterbrechung der Vollstreckung kann auch von der Staatsanwaltschaft angeordnet werden. (nicht mehr anzuwenden) (nicht mehr anzuwenden) u. h) (nicht mehr anzuwenden) u. j) (nicht mehr anzuwenden) (nicht mehr anzuwenden)
+Abschnitt III Bundesrecht tritt ... vorbehaltlich der Sonderregelung für das Land Berlin in Abschnitt IV in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft: ...
+
+14. Strafprozeßordnung in der Fassung der Bekanntmachung vom 7. April 1987 (BGBl. I S. 1074, 1319), zuletzt geändert durch Artikel 12 Abs. 1 des Gesetzes vom 9. Juli 1990 (BGBl. I S. 1354),
+
+mit folgenden Maßgaben:
+
+a) bis c) (nicht mehr anzuwenden)
+
+d) Die Vollstreckung einer Rechtsfolge aus einer Entscheidung eines Strafgerichts der Deutschen Demokratischen Republik ist zulässig, es sei denn es wird durch ein Gericht festgestellt, daß die Verurteilung mit rechtsstaatlichen Maßstäben nicht vereinbar ist oder daß Art oder Höhe der Rechtsfolge nach rechtsstaatlichen Grundsätzen nicht angemessen sind oder dem Zweck eines Bundesgesetzes widersprechen. Es kann auch festgestellt werden, daß die Rechtsfolge in einer milderen Folgenart zu vollstrecken ist. Der Antrag auf Feststellung kann von dem Verurteilten oder von der Staatsanwaltschaft gestellt werden. Der Antrag ist unzulässig, wenn ein Kassationsverfahren oder ein Rehabilitierungsverfahren durchgeführt worden ist oder ein Rehabilitierungsverfahren noch durchgeführt werden kann. Über den Antrag entscheidet das Gericht, das nach dem Strafrechtlichen Rehabilitierungsgesetz vom 29. Oktober 1992 (BGBl. I S. 1814) für die Rehabilitierung zuständig wäre. § 458 Abs. 3 Satz 1 und § 462 Abs. 1 Satz 1 und Abs. 2 gelten entsprechend. Die Entscheidung ist nicht anfechtbar. Der Aufschub oder die Unterbrechung der Vollstreckung kann auch von der Staatsanwaltschaft angeordnet werden.
+
+e) (nicht mehr anzuwenden)
+
+f) (nicht mehr anzuwenden)
+
+g) u. h) (nicht mehr anzuwenden)
+
+i) u. j) (nicht mehr anzuwenden)
+
+k) (nicht mehr anzuwenden)
+
+...
+
+28. (nicht mehr anzuwenden)
+
+Abschnitt IV ...
+
+3. Für folgende in Abschnitt III genannte Rechtsvorschriften gelten im Land Berlin folgende Besonderheiten:
+
+...
+
+e) (nicht mehr anzuwenden)
+
+...
+
+j) (nicht mehr anzuwenden)
+
+...

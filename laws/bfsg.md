@@ -18,7 +18,19 @@
 
 1. Hardwaresysteme für Universalrechner für Verbraucher einschließlich der für diese Hardwaresysteme bestimmte Betriebssysteme;
 
-2. die folgenden Selbstbedienungsterminals: a)Zahlungsterminals und zu diesen gehörige Hardware und Software;b)die folgenden Selbstbedienungsterminals, die zur Erbringung der unter dieses Gesetz fallenden Dienstleistungen bestimmt sind: aa)Geldautomaten;bb)Fahrausweisautomaten;cc)Check-in-Automaten;dd)interaktive Selbstbedienungsterminals zur Bereitstellung von Informationen, mit Ausnahme von Terminals, die als integrierte Bestandteile von Fahrzeugen, Luftfahrzeugen, Schiffen oder Schienenfahrzeugen eingebaut sind; Zahlungsterminals und zu diesen gehörige Hardware und Software; die folgenden Selbstbedienungsterminals, die zur Erbringung der unter dieses Gesetz fallenden Dienstleistungen bestimmt sind: aa)Geldautomaten;bb)Fahrausweisautomaten;cc)Check-in-Automaten;dd)interaktive Selbstbedienungsterminals zur Bereitstellung von Informationen, mit Ausnahme von Terminals, die als integrierte Bestandteile von Fahrzeugen, Luftfahrzeugen, Schiffen oder Schienenfahrzeugen eingebaut sind; Geldautomaten; Fahrausweisautomaten; Check-in-Automaten; interaktive Selbstbedienungsterminals zur Bereitstellung von Informationen, mit Ausnahme von Terminals, die als integrierte Bestandteile von Fahrzeugen, Luftfahrzeugen, Schiffen oder Schienenfahrzeugen eingebaut sind;
+2. die folgenden Selbstbedienungsterminals:
+
+a) Zahlungsterminals und zu diesen gehörige Hardware und Software;
+
+b) die folgenden Selbstbedienungsterminals, die zur Erbringung der unter dieses Gesetz fallenden Dienstleistungen bestimmt sind:
+
+aa) Geldautomaten;
+
+bb) Fahrausweisautomaten;
+
+cc) Check-in-Automaten;
+
+dd) interaktive Selbstbedienungsterminals zur Bereitstellung von Informationen, mit Ausnahme von Terminals, die als integrierte Bestandteile von Fahrzeugen, Luftfahrzeugen, Schiffen oder Schienenfahrzeugen eingebaut sind;
 
 3. Verbraucherendgeräte mit interaktivem Leistungsumfang, die für Telekommunikationsdienste verwendet werden;
 
@@ -30,7 +42,17 @@
 
 1. Telekommunikationsdienste mit Ausnahme von Übertragungsdiensten zur Bereitstellung von Diensten der Maschine-Maschine-Kommunikation;
 
-2. folgende Elemente von Personenbeförderungsdiensten im Luft-, Bus-, Schienen- und Schiffsverkehr mit Ausnahme von Stadt-, Vorort- und Regionalverkehrsdiensten, für die nur die Elemente unter Buchstabe e gelten: a)Webseiten;b)auf Mobilgeräten angebotene Dienstleistungen, einschließlich mobiler Anwendungen;c)elektronische Tickets und elektronische Ticketdienste;d)die Bereitstellung von Informationen in Bezug auf den Verkehrsdienst, einschließlich Reiseinformationen in Echtzeit, bei Informationsbildschirmen allerdings nur dann, wenn es sich um interaktive Bildschirme im Hoheitsgebiet der Europäischen Union handelt, unde)interaktive Selbstbedienungsterminals im Hoheitsgebiet der Europäischen Union, mit Ausnahme der Terminals, die als integrierte Bestandteile von Fahrzeugen, Luftfahrzeugen, Schiffen und Schienenfahrzeugen eingebaut sind und für die Erbringung von solchen Personenbeförderungsdiensten verwendet werden; Webseiten; auf Mobilgeräten angebotene Dienstleistungen, einschließlich mobiler Anwendungen; elektronische Tickets und elektronische Ticketdienste; die Bereitstellung von Informationen in Bezug auf den Verkehrsdienst, einschließlich Reiseinformationen in Echtzeit, bei Informationsbildschirmen allerdings nur dann, wenn es sich um interaktive Bildschirme im Hoheitsgebiet der Europäischen Union handelt, und interaktive Selbstbedienungsterminals im Hoheitsgebiet der Europäischen Union, mit Ausnahme der Terminals, die als integrierte Bestandteile von Fahrzeugen, Luftfahrzeugen, Schiffen und Schienenfahrzeugen eingebaut sind und für die Erbringung von solchen Personenbeförderungsdiensten verwendet werden;
+2. folgende Elemente von Personenbeförderungsdiensten im Luft-, Bus-, Schienen- und Schiffsverkehr mit Ausnahme von Stadt-, Vorort- und Regionalverkehrsdiensten, für die nur die Elemente unter Buchstabe e gelten:
+
+a) Webseiten;
+
+b) auf Mobilgeräten angebotene Dienstleistungen, einschließlich mobiler Anwendungen;
+
+c) elektronische Tickets und elektronische Ticketdienste;
+
+d) die Bereitstellung von Informationen in Bezug auf den Verkehrsdienst, einschließlich Reiseinformationen in Echtzeit, bei Informationsbildschirmen allerdings nur dann, wenn es sich um interaktive Bildschirme im Hoheitsgebiet der Europäischen Union handelt, und
+
+e) interaktive Selbstbedienungsterminals im Hoheitsgebiet der Europäischen Union, mit Ausnahme der Terminals, die als integrierte Bestandteile von Fahrzeugen, Luftfahrzeugen, Schiffen und Schienenfahrzeugen eingebaut sind und für die Erbringung von solchen Personenbeförderungsdiensten verwendet werden;
 
 3. Bankdienstleistungen für Verbraucher;
 
@@ -102,7 +124,17 @@ Im Sinne dieses Gesetzes ist oder sind
 
 23. „Rücknahme“ jede Maßnahme, mit der verhindert werden soll, dass ein Produkt, das sich in der Lieferkette befindet, auf dem Markt bereitgestellt wird, oder bewirkt werden soll, dass ein auf dem Markt bereitgestelltes Produkt dem Markt wieder entzogen wird;
 
-24. „Bankdienstleistungen für Verbraucher“ die Bereitstellung der folgenden Bank- und Finanzdienstleistungen für Verbraucher: a)Kreditverträge im Sinne der Richtlinie 2008/48/EG des Europäischen Parlaments und des Rates vom 23. April 2008 über Verbraucherkreditverträge und zur Aufhebung der Richtlinie 87/102/EWG des Rates (ABl. L 133 vom 22.5.2008, S. 66), mit der Maßgabe, dass die Höchstgrenze gemäß Artikel 2 Absatz 2 Buchstabe c der Richtlinie 2008/48/EG keine Anwendung findet, oder Kreditverträge im Sinne der Richtlinie 2014/17/EU des Europäischen Parlaments und des Rates vom 4. Februar 2014 über Wohnimmobilienkreditverträge für Verbraucher und zur Änderung der Richtlinien 2008/48/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010 (ABl. L 60 vom 28.2.2014, S. 34);b)Dienste gemäß Anhang I Abschnitt A Nummer 1, 2, 4 und 5 und Abschnitt B Nummer 1, 2, 4 und 5 der Richtlinie 2014/65/EU des Europäischen Parlaments und des Rates vom 15. Mai 2014 über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU (ABl. L 173 vom 12.6.2014, S. 349; L 74 vom 18.3.2015, S. 38; L 188 vom 13.7.2016, S. 28; L 273 vom 8.10.2016, S. 35; L 64 vom 10.3.2017, S. 116; L 278 vom 27.10.2017, S. 56), die zuletzt durch die Verordnung (EU) 2019/2115 (ABl. L 30 vom 11.12.2019, S. 1) geändert worden ist;c)Zahlungsdienste gemäß § 1 Absatz 1 Satz 2 des Zahlungsdiensteaufsichtsgesetzes vom 17. Juli 2017 (BGBl. I S. 2446), das zuletzt durch Artikel 9 Absatz 8 des Gesetzes vom 9. Dezember 2020 (BGBl. I S. 2773) geändert worden ist;d)mit einem Zahlungskonto verbundene Dienste gemäß § 2 Absatz 2 des Zahlungskontengesetzes vom 11. April 2016 (BGBl. I S. 720), das zuletzt durch Artikel 9 Absatz 7 des Gesetzes vom 9. Dezember 2020 (BGBl. I S. 2773) geändert worden ist unde)E-Geld gemäß § 1 Absatz 2 Satz 3 des Zahlungsdiensteaufsichtsgesetzes; Kreditverträge im Sinne der Richtlinie 2008/48/EG des Europäischen Parlaments und des Rates vom 23. April 2008 über Verbraucherkreditverträge und zur Aufhebung der Richtlinie 87/102/EWG des Rates (ABl. L 133 vom 22.5.2008, S. 66), mit der Maßgabe, dass die Höchstgrenze gemäß Artikel 2 Absatz 2 Buchstabe c der Richtlinie 2008/48/EG keine Anwendung findet, oder Kreditverträge im Sinne der Richtlinie 2014/17/EU des Europäischen Parlaments und des Rates vom 4. Februar 2014 über Wohnimmobilienkreditverträge für Verbraucher und zur Änderung der Richtlinien 2008/48/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010 (ABl. L 60 vom 28.2.2014, S. 34); Dienste gemäß Anhang I Abschnitt A Nummer 1, 2, 4 und 5 und Abschnitt B Nummer 1, 2, 4 und 5 der Richtlinie 2014/65/EU des Europäischen Parlaments und des Rates vom 15. Mai 2014 über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU (ABl. L 173 vom 12.6.2014, S. 349; L 74 vom 18.3.2015, S. 38; L 188 vom 13.7.2016, S. 28; L 273 vom 8.10.2016, S. 35; L 64 vom 10.3.2017, S. 116; L 278 vom 27.10.2017, S. 56), die zuletzt durch die Verordnung (EU) 2019/2115 (ABl. L 30 vom 11.12.2019, S. 1) geändert worden ist; Zahlungsdienste gemäß § 1 Absatz 1 Satz 2 des Zahlungsdiensteaufsichtsgesetzes vom 17. Juli 2017 (BGBl. I S. 2446), das zuletzt durch Artikel 9 Absatz 8 des Gesetzes vom 9. Dezember 2020 (BGBl. I S. 2773) geändert worden ist; mit einem Zahlungskonto verbundene Dienste gemäß § 2 Absatz 2 des Zahlungskontengesetzes vom 11. April 2016 (BGBl. I S. 720), das zuletzt durch Artikel 9 Absatz 7 des Gesetzes vom 9. Dezember 2020 (BGBl. I S. 2773) geändert worden ist und E-Geld gemäß § 1 Absatz 2 Satz 3 des Zahlungsdiensteaufsichtsgesetzes;
+24. „Bankdienstleistungen für Verbraucher“ die Bereitstellung der folgenden Bank- und Finanzdienstleistungen für Verbraucher:
+
+a) Kreditverträge im Sinne der Richtlinie 2008/48/EG des Europäischen Parlaments und des Rates vom 23. April 2008 über Verbraucherkreditverträge und zur Aufhebung der Richtlinie 87/102/EWG des Rates (ABl. L 133 vom 22.5.2008, S. 66), mit der Maßgabe, dass die Höchstgrenze gemäß Artikel 2 Absatz 2 Buchstabe c der Richtlinie 2008/48/EG keine Anwendung findet, oder Kreditverträge im Sinne der Richtlinie 2014/17/EU des Europäischen Parlaments und des Rates vom 4. Februar 2014 über Wohnimmobilienkreditverträge für Verbraucher und zur Änderung der Richtlinien 2008/48/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010 (ABl. L 60 vom 28.2.2014, S. 34);
+
+b) Dienste gemäß Anhang I Abschnitt A Nummer 1, 2, 4 und 5 und Abschnitt B Nummer 1, 2, 4 und 5 der Richtlinie 2014/65/EU des Europäischen Parlaments und des Rates vom 15. Mai 2014 über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU (ABl. L 173 vom 12.6.2014, S. 349; L 74 vom 18.3.2015, S. 38; L 188 vom 13.7.2016, S. 28; L 273 vom 8.10.2016, S. 35; L 64 vom 10.3.2017, S. 116; L 278 vom 27.10.2017, S. 56), die zuletzt durch die Verordnung (EU) 2019/2115 (ABl. L 30 vom 11.12.2019, S. 1) geändert worden ist;
+
+c) Zahlungsdienste gemäß § 1 Absatz 1 Satz 2 des Zahlungsdiensteaufsichtsgesetzes vom 17. Juli 2017 (BGBl. I S. 2446), das zuletzt durch Artikel 9 Absatz 8 des Gesetzes vom 9. Dezember 2020 (BGBl. I S. 2773) geändert worden ist;
+
+d) mit einem Zahlungskonto verbundene Dienste gemäß § 2 Absatz 2 des Zahlungskontengesetzes vom 11. April 2016 (BGBl. I S. 720), das zuletzt durch Artikel 9 Absatz 7 des Gesetzes vom 9. Dezember 2020 (BGBl. I S. 2773) geändert worden ist und
+
+e) E-Geld gemäß § 1 Absatz 2 Satz 3 des Zahlungsdiensteaufsichtsgesetzes;
 
 25. „Zahlungsterminal“ ein Gerät, dessen Hauptzweck es ist, Zahlungen mithilfe von Zahlungsinstrumenten im Sinne des § 1 Absatz 20 des Zahlungsdiensteaufsichtsgesetzes an einer physischen Verkaufsstelle vorzunehmen, nicht jedoch in einer virtuellen Umgebung;
 
@@ -120,15 +152,27 @@ Im Sinne dieses Gesetzes ist oder sind
 
 32. „Regionalverkehrsdienste“ Verkehrsdienste mit den Verkehrsmitteln Eisenbahn, Bus, U-Bahn, Straßenbahn und Oberleitungsomnibus, deren Hauptzweck es ist, die Verkehrsbedürfnisse einer, auch grenzüberschreitenden, Region abzudecken;
 
-33. „assistive Technologien“ jedes Element, Gerät oder Produktsystem, einschließlich Software, a)das genutzt wird, um die funktionellen Fähigkeiten von Menschen mit Behinderungen zu erhöhen, aufrechtzuerhalten, zu ersetzen oder zu verbessern, oderb)das der Linderung und dem Ausgleich von Behinderungen, Beeinträchtigungen der Aktivität oder Beeinträchtigungen der Teilhabe von Menschen mit Behinderungen dient; das genutzt wird, um die funktionellen Fähigkeiten von Menschen mit Behinderungen zu erhöhen, aufrechtzuerhalten, zu ersetzen oder zu verbessern, oder das der Linderung und dem Ausgleich von Behinderungen, Beeinträchtigungen der Aktivität oder Beeinträchtigungen der Teilhabe von Menschen mit Behinderungen dient;
+33. „assistive Technologien“ jedes Element, Gerät oder Produktsystem, einschließlich Software,
+
+a) das genutzt wird, um die funktionellen Fähigkeiten von Menschen mit Behinderungen zu erhöhen, aufrechtzuerhalten, zu ersetzen oder zu verbessern, oder
+
+b) das der Linderung und dem Ausgleich von Behinderungen, Beeinträchtigungen der Aktivität oder Beeinträchtigungen der Teilhabe von Menschen mit Behinderungen dient;
 
 34. „Betriebssystem“ die Software, die unter anderem die Schnittstelle zur peripheren Hardware steuert, Aufgaben plant, Speicherplatz zuweist und dem Verbraucher eine Standardschnittstelle anzeigt, wenn kein Anwenderprogramm läuft, einschließlich einer grafischen Nutzerschnittstelle, unabhängig davon, ob diese Software integraler Bestandteil der Hardware für Universalrechner für Verbraucher ist oder als externe Software zur Ausführung auf der Hardware für Universalrechner für Verbraucher bestimmt ist; ausgeschlossen sind Lader eines Betriebssystems, ein BIOS oder eine andere Firmware, die beim Hochfahren oder beim Installieren des Betriebssystems erforderlich ist;
 
-35. „Hardwaresystem für Universalrechner für Verbraucher“ die Kombination von Hardware, a)die einen vollständigen Computer bildet und durch ihren Mehrzweckcharakter und ihre Fähigkeit gekennzeichnet ist, mit der geeigneten Software die vom Verbraucher geforderten üblichen Computeraufgaben durchzuführen, undb)dazu bestimmt ist, von Verbrauchern bedient zu werden; einschließlich Personal Computer, insbesondere Desktops, Notebooks, Smartphones und Tablets; die einen vollständigen Computer bildet und durch ihren Mehrzweckcharakter und ihre Fähigkeit gekennzeichnet ist, mit der geeigneten Software die vom Verbraucher geforderten üblichen Computeraufgaben durchzuführen, und dazu bestimmt ist, von Verbrauchern bedient zu werden; einschließlich Personal Computer, insbesondere Desktops, Notebooks, Smartphones und Tablets;
+35. „Hardwaresystem für Universalrechner für Verbraucher“ die Kombination von Hardware,
+
+a) die einen vollständigen Computer bildet und durch ihren Mehrzweckcharakter und ihre Fähigkeit gekennzeichnet ist, mit der geeigneten Software die vom Verbraucher geforderten üblichen Computeraufgaben durchzuführen, und
+
+b) dazu bestimmt ist, von Verbrauchern bedient zu werden; einschließlich Personal Computer, insbesondere Desktops, Notebooks, Smartphones und Tablets;
 
 36. „interaktiver Leistungsumfang“ die Funktionalität zur Unterstützung der Interaktion zwischen Mensch und Gerät, um die Verarbeitung und Übertragung von Daten, Sprache oder Video oder einer beliebigen Kombination daraus zu ermöglichen;
 
-37. „E-Book und hierfür bestimmte Software“ a)einen Dienst, der in der Bereitstellung digitaler Dateien besteht, die eine elektronische Fassung eines Buches übermitteln und Zugriff, Blättern, Lektüre und Nutzung ermöglichen, undb)die Software, die speziell auf Zugriff, Navigieren, Lektüre und Nutzung der betreffenden digitalen Dateien ausgelegt ist, einschließlich Dienstleistungen und mobiler Anwendungen, die auf Mobilgeräten angeboten werden und ausgenommen Software für E-Book-Lesegeräte nach Nummer 38; einen Dienst, der in der Bereitstellung digitaler Dateien besteht, die eine elektronische Fassung eines Buches übermitteln und Zugriff, Blättern, Lektüre und Nutzung ermöglichen, und die Software, die speziell auf Zugriff, Navigieren, Lektüre und Nutzung der betreffenden digitalen Dateien ausgelegt ist, einschließlich Dienstleistungen und mobiler Anwendungen, die auf Mobilgeräten angeboten werden und ausgenommen Software für E-Book-Lesegeräte nach Nummer 38;
+37. „E-Book und hierfür bestimmte Software“
+
+a) einen Dienst, der in der Bereitstellung digitaler Dateien besteht, die eine elektronische Fassung eines Buches übermitteln und Zugriff, Blättern, Lektüre und Nutzung ermöglichen, und
+
+b) die Software, die speziell auf Zugriff, Navigieren, Lektüre und Nutzung der betreffenden digitalen Dateien ausgelegt ist, einschließlich Dienstleistungen und mobiler Anwendungen, die auf Mobilgeräten angeboten werden und ausgenommen Software für E-Book-Lesegeräte nach Nummer 38;
 
 38. „E-Book-Lesegerät“ ein spezielles Gerät, einschließlich Hardware und Software, das für Zugriff, Navigieren, Lektüre und Nutzung von E-Book-Dateien verwendet wird;
 
@@ -151,6 +195,8 @@ Im Sinne dieses Gesetzes ist oder sind
 2. die Zugänglichkeit und Gestaltung des Angebots und der Ausführung der Dienstleistungen,
 
 3. die Art und Weise der Bereitstellung von Informationen insbesondere zur Nutzung der Produkte, wie etwa an die Kennzeichnung, die Gebrauchsanleitung, Sicherheitsinformationen und die Funktionsweise der Dienstleistungen sowie an die Barrierefreiheitsmerkmale und Barrierefreiheitsfunktionen der Produkte und Dienstleistungen sowie an die mögliche Nutzung assistiver Technologien.
+
+Durch Rechtsverordnung nach Satz 1 können konkretisierende Bestimmungen auch insoweit erlassen werden, als Barrierefreiheitsanforderungen im Sinne des Anhangs I der Richtlinie (EU) 2019/882 nach Artikel 4 Absatz 9 dieser Richtlinie durch delegierte Rechtsakte der Europäischen Kommission präzisiert worden sind.
 
 (3) Absatz 1 gilt nicht für Kleinstunternehmen, die Dienstleistungen anbieten oder erbringen. Das Bundesministerium für Arbeit und Soziales erstellt im Einvernehmen mit dem Bundesministerium für Wirtschaft und Energie Leitlinien für Kleinstunternehmen, um ihnen die Anwendung dieses Gesetzes zu erleichtern. Das Bundesministerium für Arbeit und Soziales ist berechtigt, sich im Rahmen der Erstellung der Leitlinien nach Satz 2 Dritter zu bedienen.
 
@@ -390,6 +436,8 @@ Die Beratung der Bundesfachstelle für Barrierefreiheit nach § 13 Absatz 2 Satz
 
 2. die Beurteilung, die der Wirtschaftsakteur nach § 16 Absatz 1 Satz 2 und § 17 Absatz 1 Satz 2 durchgeführt hat.
 
+Soweit dies erforderlich ist, soll die Marktüberwachungsbehörde die ihr vorliegenden Informationen in einfacher und verständlicher Weise erläutern. Ist eine solche Erläuterung nach Satz 2 für den Verbraucher nicht ausreichend, soll die Marktüberwachungsbehörde die Informationen in Leichter Sprache erläutern. Die Verpflichtung nach Satz 1 gilt nicht, wenn die Informationen entsprechend Artikel 17 der Verordnung (EU) Nr. 2019/1020 aus Gründen der Vertraulichkeit nicht erteilt werden können.
+
 (5) Menschen mit Hörbehinderungen und Menschen mit Sprachbehinderungen haben das Recht, im Verfahren nach Absatz 4 in Deutscher Gebärdensprache, mit lautsprachbegleitenden Gebärden oder über andere geeignete Kommunikationshilfen mit der Marktüberwachungsbehörde zu kommunizieren. Die Kosten für Kommunikationshilfen sind von der Marktüberwachungsbehörde zu tragen. § 5 der Kommunikationshilfenverordnung vom 17. Juli 2002 (BGBl. I S. 2650), die zuletzt durch Artikel 12 Absatz 2 des Gesetzes vom 21. Dezember 2020 (BGBl. I S. 3229) geändert worden ist, in der jeweils geltenden Fassung gilt entsprechend.
 
 (6) Die §§ 10 und 11 des Behindertengleichstellungsgesetzes gelten für das Verfahren nach Absatz 4 entsprechend.
@@ -468,6 +516,8 @@ Die Beratung der Bundesfachstelle für Barrierefreiheit nach § 13 Absatz 2 Satz
 
 2. die Marktüberwachungsbehörden und deren jeweilige Zuständigkeiten.
 
+Hierfür greift sie auf das in Artikel 34 der Verordnung (EU) 2019/1020 genannte Informations- und Kommunikationssystem zurück. Die Länder teilen der zentralen Verbindungsstelle die nach Satz 1 Nummer 2 erforderlichen Informationen mit.
+
 (2) Die zentrale Verbindungsstelle stellt der Öffentlichkeit eine Zusammenfassung der Marktüberwachungsstrategie zur Verfügung.
 
 (3) Die zentrale Verbindungsstelle nimmt in Abstimmung mit den betroffenen Bundesministerien die Aufgaben nach Artikel 31 Absatz 2 Buchstabe a, f, g und m der Verordnung (EU) 2019/1020 im Hinblick auf die Marktüberwachung von Barrierefreiheitsanforderungen für Produkte nach der Richtlinie (EU) 2019/882 wahr.
@@ -493,6 +543,8 @@ Die Beratung der Bundesfachstelle für Barrierefreiheit nach § 13 Absatz 2 Satz
 1. die ihr vorliegenden Informationen darüber, ob ein bestimmter Wirtschaftsakteur die Barrierefreiheitsanforderungen der nach § 3 Absatz 2 zu erlassenden Rechtsverordnung einhält und
 
 2. die Beurteilung, die der Wirtschaftsakteur nach § 16 Absatz 1 Satz 2 oder § 17 Absatz 1 Satz 2 vorgenommen hat.
+
+Falls erforderlich, soll die Marktüberwachungsbehörde die ihr vorliegenden Informationen in einfacher und verständlicher Weise erläutern. Ist eine Erläuterung nach Satz 2 für den Verbraucher nicht ausreichend, soll die Marktüberwachungsbehörde die Informationen in Leichter Sprache erläutern. Die Verpflichtung nach Satz 1 gilt nicht, wenn die Informationen gemäß Artikel 17 der Verordnung (EU) Nr. 2019/1020 aus Gründen der Vertraulichkeit nicht erteilt werden können.
 
 (5) Menschen mit Hörbehinderungen und Menschen mit Sprachbehinderungen haben das Recht, im Verfahren nach Absatz 4 in Deutscher Gebärdensprache, mit lautsprachbegleitenden Gebärden oder über andere geeignete Kommunikationshilfen mit der Marktüberwachungsbehörde zu kommunizieren. Die Kosten für Kommunikationshilfen sind von der Marktüberwachungsbehörde zu tragen. § 5 der Kommunikationshilfenverordnung gilt entsprechend.
 
@@ -534,6 +586,8 @@ Die Beratung der Bundesfachstelle für Barrierefreiheit nach § 13 Absatz 2 Satz
 
 2. der geltend gemachte Verstoß des Wirtschaftsakteurs gegen eine Bestimmung dieses Gesetzes oder gegen eine Bestimmung der aufgrund des § 3 Absatz 2 erlassenen Rechtsverordnung den satzungsgemäßen Aufgabenbereich des Antragstellers berührt.
 
+Der Antragsteller hat in seinem Antrag nach Satz 1 Nummer 1 darzulegen, dass sein satzungsgemäßer Aufgabenbereich nach Satz 1 Nummer 2 berührt ist. Zur Geltendmachung des Rechts bedarf es keiner eigenen Rechtsverletzung des Antragstellers.
+
 (3) Die Marktüberwachungsbehörde entscheidet über einen Antrag nach Absatz 1 oder Absatz 2 durch Bescheid.
 
 (4) Menschen mit Hörbehinderungen und Menschen mit Sprachbehinderungen haben das Recht, im Verwaltungsverfahren nach Absatz 1 und Absatz 2 in Deutscher Gebärdensprache, mit lautsprachbegleitenden Gebärden oder über andere geeignete Kommunikationshilfen zu kommunizieren. Die Kosten für Kommunikationshilfen sind von der Marktüberwachungsbehörde zu tragen. § 5 der Kommunikationshilfenverordnung gilt entsprechend.
@@ -549,6 +603,8 @@ Die Beratung der Bundesfachstelle für Barrierefreiheit nach § 13 Absatz 2 Satz
 1. eine Bestimmung dieses Gesetzes oder eine Bestimmung der aufgrund des § 3 Absatz 2 erlassenen Rechtsverordnung verletzt ist und
 
 2. die Verletzung nach Nummer 1 ihren satzungsmäßigen Aufgabenbereich berührt.
+
+Sie können den Rechtsstreit auch vor dem Oberverwaltungsgericht selbst führen. Absatz 1 Satz 4 gilt entsprechend.
 
 ### § 34 — Schlichtung
 
@@ -606,38 +662,146 @@ Zur Vorbereitung der Berichterstattung an die Europäische Kommission teilen die
 
 (2) Selbstbedienungsterminals, die von den Dienstleistungserbringern vor dem 28. Juni 2025 zur Erbringung von Dienstleistungen unter Einhaltung der geltenden gesetzlichen Regelungen eingesetzt werden, dürfen bis zum Ende ihrer wirtschaftlichen Nutzungsdauer, aber nicht länger als fünfzehn Jahre nach ihrer Ingebrauchnahme, weiter zur Erbringung vergleichbarer Dienstleistungen eingesetzt werden.
 
-### Anlage 1 — (zu § 28)
+### Anlage 1 — (zu § 28) Überwachung von Dienstleistungen
 
-1. Überwachungsmethode Die folgende Überwachungsmethode fügt den durch die nach § 3 Absatz 2 zu erlassenden Rechtsverordnung festgelegten Anforderungen weder neue Anforderungen hinzu noch ersetzt sie diese oder geht ihnen vor. Die Methode ist unabhängig von bestimmten Prüfungen, Bewertungsinstrumenten für die Barrierefreiheit, Betriebssystemen, Web-Browsern oder spezifischen unterstützenden Technologien. Damit ist die Überwachungsmethode technologieneutral anzuwenden und dient der Überprüfung der Wahrnehmbarkeit, Bedienbarkeit, Verständlichkeit und Robustheit der zu prüfenden Dienstleistungen.a)Es werden in der Stichprobe alle Verfahrensschritte mindestens in der Standardreihenfolge eines üblichen Nutzers für die Erbringung der Dienstleistung überprüft. Medienbrüche durch nicht digitale Schritte sind zu vermeiden.b)Es werden mindestens die Interaktion mit Formularen sowie Steuerelementen und Dialogfeldern der Benutzeroberfläche, die Bestätigungen für die Dateneingabe, die Fehlermeldungen und sonstigen Rückmeldungen, die sich aus der Interaktion mit dem Nutzer ergeben, sowie das Verhalten der Webseite oder mobilen Anwendung beim Einsatz unterschiedlicher Software oder Hilfstechnologien bei unterschiedlichen Einstellungen oder Voreinstellungen bewertet. Gleichfalls werden Elemente wie Dokumente oder notwendige externe Interaktionsschritte, die sich auf Objekte außerhalb der Benutzeroberfläche beziehen überprüft, wenn diese für einen erfolgreichen Abschluss der Interaktion notwendig sind.c)Es können gegebenenfalls Prüfungen der Benutzerfreundlichkeit umfasst sein, zum Beispiel die Beobachtung und Analyse, wie Nutzer mit Behinderungen oder mit funktionellen Einschränkungen die Inhalte der Webseite oder mobilen Anwendung beim Einsatz unterschiedlicher Software oder Hilfstechnologien wahrnehmen, verstehen und wie schwierig die Bedienung bestimmter Elemente der Benutzeroberfläche wie Navigationsmenüs oder Formulare für sie ist. Es werden in der Stichprobe alle Verfahrensschritte mindestens in der Standardreihenfolge eines üblichen Nutzers für die Erbringung der Dienstleistung überprüft. Medienbrüche durch nicht digitale Schritte sind zu vermeiden. Es werden mindestens die Interaktion mit Formularen sowie Steuerelementen und Dialogfeldern der Benutzeroberfläche, die Bestätigungen für die Dateneingabe, die Fehlermeldungen und sonstigen Rückmeldungen, die sich aus der Interaktion mit dem Nutzer ergeben, sowie das Verhalten der Webseite oder mobilen Anwendung beim Einsatz unterschiedlicher Software oder Hilfstechnologien bei unterschiedlichen Einstellungen oder Voreinstellungen bewertet. Gleichfalls werden Elemente wie Dokumente oder notwendige externe Interaktionsschritte, die sich auf Objekte außerhalb der Benutzeroberfläche beziehen überprüft, wenn diese für einen erfolgreichen Abschluss der Interaktion notwendig sind. Es können gegebenenfalls Prüfungen der Benutzerfreundlichkeit umfasst sein, zum Beispiel die Beobachtung und Analyse, wie Nutzer mit Behinderungen oder mit funktionellen Einschränkungen die Inhalte der Webseite oder mobilen Anwendung beim Einsatz unterschiedlicher Software oder Hilfstechnologien wahrnehmen, verstehen und wie schwierig die Bedienung bestimmter Elemente der Benutzeroberfläche wie Navigationsmenüs oder Formulare für sie ist.
+(Fundstelle: BGBl. I 2021, 2985)
 
-2. Stichproben a)Für die Zwecke dieser Nummer bedeutet „Seite“ eine Webseite oder einen Bildschirm in einer mobilen Anwendung.b)Es werden die folgenden Seiten und Dokumente, falls vorhanden, geprüft: aa)Startseite (Home), Anmeldung (Login), Site-Übersicht (Sitemap), Kontakt, Hilfeseiten und Hilfefunktionen und Seiten mit rechtlichen Informationen;bb)mindestens eine relevante Seite für jede Art von Dienst, der von der Webseite oder mobilen Anwendung bereitgestellt wird und der nicht bereits durch Doppelbuchstabe aa erfasst wird, und für jeden anderen Hauptzweck, einschließlich der Suchfunktion, der nicht durch Doppelbuchstabe aa erfasst wird;cc)die Seiten mit der Information oder den Angaben zur Barrierefreiheit nach § 14 Absatz 1 Nummer 2 in Verbindung mit Anlage 3;dd)beispielhaft ausgewählte Seiten mit einem deutlich anderen Erscheinungsbild oder anderen Arten von Inhalten;ee)mindestens ein relevantes abrufbares Dokument, falls vorhanden, für jede Art von Dienst, der von der Webseite oder mobilen Anwendung bereitgestellt wird, und für jeden anderen Hauptzweck;ff)andere von der Marktüberwachungsbehörde als relevant betrachtete Seiten;gg)nach dem Zufallsprinzip weitere ausgewählte Seiten und Dokumente, falls vorhanden, im Umfang von mindestens 10 Prozent der unter den Doppelbuchstaben aa bis ff festgelegten Stichprobe.c)Beinhaltet eine der Seiten in der gemäß Buchstabe b ausgewählten Stichprobe einen Schritt in einem Verfahren, so werden alle Verfahrensschritte gemäß Nummer 1 Buchstabe a geprüft. Für die Zwecke dieser Nummer bedeutet „Seite“ eine Webseite oder einen Bildschirm in einer mobilen Anwendung. Es werden die folgenden Seiten und Dokumente, falls vorhanden, geprüft: aa)Startseite (Home), Anmeldung (Login), Site-Übersicht (Sitemap), Kontakt, Hilfeseiten und Hilfefunktionen und Seiten mit rechtlichen Informationen;bb)mindestens eine relevante Seite für jede Art von Dienst, der von der Webseite oder mobilen Anwendung bereitgestellt wird und der nicht bereits durch Doppelbuchstabe aa erfasst wird, und für jeden anderen Hauptzweck, einschließlich der Suchfunktion, der nicht durch Doppelbuchstabe aa erfasst wird;cc)die Seiten mit der Information oder den Angaben zur Barrierefreiheit nach § 14 Absatz 1 Nummer 2 in Verbindung mit Anlage 3;dd)beispielhaft ausgewählte Seiten mit einem deutlich anderen Erscheinungsbild oder anderen Arten von Inhalten;ee)mindestens ein relevantes abrufbares Dokument, falls vorhanden, für jede Art von Dienst, der von der Webseite oder mobilen Anwendung bereitgestellt wird, und für jeden anderen Hauptzweck;ff)andere von der Marktüberwachungsbehörde als relevant betrachtete Seiten;gg)nach dem Zufallsprinzip weitere ausgewählte Seiten und Dokumente, falls vorhanden, im Umfang von mindestens 10 Prozent der unter den Doppelbuchstaben aa bis ff festgelegten Stichprobe. Startseite (Home), Anmeldung (Login), Site-Übersicht (Sitemap), Kontakt, Hilfeseiten und Hilfefunktionen und Seiten mit rechtlichen Informationen; mindestens eine relevante Seite für jede Art von Dienst, der von der Webseite oder mobilen Anwendung bereitgestellt wird und der nicht bereits durch Doppelbuchstabe aa erfasst wird, und für jeden anderen Hauptzweck, einschließlich der Suchfunktion, der nicht durch Doppelbuchstabe aa erfasst wird; die Seiten mit der Information oder den Angaben zur Barrierefreiheit nach § 14 Absatz 1 Nummer 2 in Verbindung mit Anlage 3; beispielhaft ausgewählte Seiten mit einem deutlich anderen Erscheinungsbild oder anderen Arten von Inhalten; mindestens ein relevantes abrufbares Dokument, falls vorhanden, für jede Art von Dienst, der von der Webseite oder mobilen Anwendung bereitgestellt wird, und für jeden anderen Hauptzweck; andere von der Marktüberwachungsbehörde als relevant betrachtete Seiten; nach dem Zufallsprinzip weitere ausgewählte Seiten und Dokumente, falls vorhanden, im Umfang von mindestens 10 Prozent der unter den Doppelbuchstaben aa bis ff festgelegten Stichprobe. Beinhaltet eine der Seiten in der gemäß Buchstabe b ausgewählten Stichprobe einen Schritt in einem Verfahren, so werden alle Verfahrensschritte gemäß Nummer 1 Buchstabe a geprüft.
+1. Überwachungsmethode
 
-### Anlage 2 — (zu den §§ 6, 9, 18 und 19)
+Die folgende Überwachungsmethode fügt den durch die nach § 3 Absatz 2 zu erlassenden Rechtsverordnung festgelegten Anforderungen weder neue Anforderungen hinzu noch ersetzt sie diese oder geht ihnen vor. Die Methode ist unabhängig von bestimmten Prüfungen, Bewertungsinstrumenten für die Barrierefreiheit, Betriebssystemen, Web-Browsern oder spezifischen unterstützenden Technologien. Damit ist die Überwachungsmethode technologieneutral anzuwenden und dient der Überprüfung der Wahrnehmbarkeit, Bedienbarkeit, Verständlichkeit und Robustheit der zu prüfenden Dienstleistungen.
+
+a) Es werden in der Stichprobe alle Verfahrensschritte mindestens in der Standardreihenfolge eines üblichen Nutzers für die Erbringung der Dienstleistung überprüft. Medienbrüche durch nicht digitale Schritte sind zu vermeiden.
+
+b) Es werden mindestens die Interaktion mit Formularen sowie Steuerelementen und Dialogfeldern der Benutzeroberfläche, die Bestätigungen für die Dateneingabe, die Fehlermeldungen und sonstigen Rückmeldungen, die sich aus der Interaktion mit dem Nutzer ergeben, sowie das Verhalten der Webseite oder mobilen Anwendung beim Einsatz unterschiedlicher Software oder Hilfstechnologien bei unterschiedlichen Einstellungen oder Voreinstellungen bewertet. Gleichfalls werden Elemente wie Dokumente oder notwendige externe Interaktionsschritte, die sich auf Objekte außerhalb der Benutzeroberfläche beziehen überprüft, wenn diese für einen erfolgreichen Abschluss der Interaktion notwendig sind.
+
+c) Es können gegebenenfalls Prüfungen der Benutzerfreundlichkeit umfasst sein, zum Beispiel die Beobachtung und Analyse, wie Nutzer mit Behinderungen oder mit funktionellen Einschränkungen die Inhalte der Webseite oder mobilen Anwendung beim Einsatz unterschiedlicher Software oder Hilfstechnologien wahrnehmen, verstehen und wie schwierig die Bedienung bestimmter Elemente der Benutzeroberfläche wie Navigationsmenüs oder Formulare für sie ist.
+
+2. Stichproben
+
+a) Für die Zwecke dieser Nummer bedeutet „Seite“ eine Webseite oder einen Bildschirm in einer mobilen Anwendung.
+
+b) Es werden die folgenden Seiten und Dokumente, falls vorhanden, geprüft:
+
+aa) Startseite (Home), Anmeldung (Login), Site-Übersicht (Sitemap), Kontakt, Hilfeseiten und Hilfefunktionen und Seiten mit rechtlichen Informationen;
+
+bb) mindestens eine relevante Seite für jede Art von Dienst, der von der Webseite oder mobilen Anwendung bereitgestellt wird und der nicht bereits durch Doppelbuchstabe aa erfasst wird, und für jeden anderen Hauptzweck, einschließlich der Suchfunktion, der nicht durch Doppelbuchstabe aa erfasst wird;
+
+cc) die Seiten mit der Information oder den Angaben zur Barrierefreiheit nach § 14 Absatz 1 Nummer 2 in Verbindung mit Anlage 3;
+
+dd) beispielhaft ausgewählte Seiten mit einem deutlich anderen Erscheinungsbild oder anderen Arten von Inhalten;
+
+ee) mindestens ein relevantes abrufbares Dokument, falls vorhanden, für jede Art von Dienst, der von der Webseite oder mobilen Anwendung bereitgestellt wird, und für jeden anderen Hauptzweck;
+
+ff) andere von der Marktüberwachungsbehörde als relevant betrachtete Seiten;
+
+gg) nach dem Zufallsprinzip weitere ausgewählte Seiten und Dokumente, falls vorhanden, im Umfang von mindestens 10 Prozent der unter den Doppelbuchstaben aa bis ff festgelegten Stichprobe.
+
+c) Beinhaltet eine der Seiten in der gemäß Buchstabe b ausgewählten Stichprobe einen Schritt in einem Verfahren, so werden alle Verfahrensschritte gemäß Nummer 1 Buchstabe a geprüft.
+
+### Anlage 2 — (zu den §§ 6, 9, 18 und 19) Konformitätsbewertungsverfahren für Produkte
+
+(Fundstelle: BGBl. I 2021, 2986)
 
 Bei dem Konformitätsbewertungsverfahren handelt es sich um eine interne Fertigungskontrolle, mit dem der Hersteller die in den Nummern 1, 2 und 3 dieser Anlage genannten Verpflichtungen erfüllt sowie gewährleistet und auf eigene Verantwortung erklärt, dass die betreffenden Produkte den einschlägigen Anforderungen dieses Gesetzes genügen.
 
-1. Technische Dokumentation Der Hersteller erstellt die technische Dokumentation. Anhand der technischen Dokumentation muss es möglich sein, die Übereinstimmung des Produkts mit den Barrierefreiheitsanforderungen der nach § 3 Absatz 2 zu erlassenden Rechtsverordnung zu bewerten und, wenn sich der Hersteller auf § 16 oder § 17 gestützt hat, nachzuweisen, dass die Einhaltung dieser Barrierefreiheitsanforderungen eine grundlegende Veränderung oder eine unverhältnismäßige Belastung bedeuten würden. In der technischen Dokumentation sind nur die geltenden Anforderungen aufzuführen und die Gestaltung, die Herstellung und der Betrieb des Produkts zu erfassen, soweit sie für die Bewertung von Belang sind.
+1. Technische Dokumentation
 
-2. Die technische Dokumentation enthält gegebenenfalls zumindest folgende Elemente: a)eine allgemeine Beschreibung des Produkts;b)eine Aufstellung, welche harmonisierten Normen und technischen Spezifikationen, deren Fundstellen im Amtsblatt der Europäischen Union veröffentlicht wurden, vollständig oder in Teilen angewandt worden sind, und eine Beschreibung, mit welchen Lösungen den Barrierefreiheitsanforderungen der nach § 3 Absatz 2 zu erlassenden Rechtsverordnung in den Punkten entsprochen wurde, in denen diese harmonisierten Normen oder technischen Spezifikationen nicht angewandt wurden; bei teilweise angewendeten harmonisierten Normen oder technischen Spezifikationen werden die Teile, die angewandt wurden, in der technischen Dokumentation angegeben. eine allgemeine Beschreibung des Produkts; eine Aufstellung, welche harmonisierten Normen und technischen Spezifikationen, deren Fundstellen im Amtsblatt der Europäischen Union veröffentlicht wurden, vollständig oder in Teilen angewandt worden sind, und eine Beschreibung, mit welchen Lösungen den Barrierefreiheitsanforderungen der nach § 3 Absatz 2 zu erlassenden Rechtsverordnung in den Punkten entsprochen wurde, in denen diese harmonisierten Normen oder technischen Spezifikationen nicht angewandt wurden; bei teilweise angewendeten harmonisierten Normen oder technischen Spezifikationen werden die Teile, die angewandt wurden, in der technischen Dokumentation angegeben.
+Der Hersteller erstellt die technische Dokumentation. Anhand der technischen Dokumentation muss es möglich sein, die Übereinstimmung des Produkts mit den Barrierefreiheitsanforderungen der nach § 3 Absatz 2 zu erlassenden Rechtsverordnung zu bewerten und, wenn sich der Hersteller auf § 16 oder § 17 gestützt hat, nachzuweisen, dass die Einhaltung dieser Barrierefreiheitsanforderungen eine grundlegende Veränderung oder eine unverhältnismäßige Belastung bedeuten würden. In der technischen Dokumentation sind nur die geltenden Anforderungen aufzuführen und die Gestaltung, die Herstellung und der Betrieb des Produkts zu erfassen, soweit sie für die Bewertung von Belang sind.
 
-3. Herstellung Der Hersteller trifft alle erforderlichen Maßnahmen, damit der Fertigungsprozess und seine Überwachung die Übereinstimmung der Produkte mit der in Nummer 2 dieser Anlage genannten technischen Dokumentation und mit den Barrierefreiheitsanforderungen dieses Gesetzes gewährleisten.
+2. Die technische Dokumentation enthält gegebenenfalls zumindest folgende Elemente:
 
-4. CE-Kennzeichnung und EU-Konformitätserklärung a)Der Hersteller bringt an jedem einzelnen Produkt, das den geltenden Anforderungen dieses Gesetzes genügt, die in diesem Gesetz genannte CE-Kennzeichnung an.b)Der Hersteller stellt für ein Produktmuster eine schriftliche oder elektronische EU-Konformitätserklärung aus. Aus der EU-Konformitätserklärung muss hervorgehen, für welches Produkt sie ausgestellt wurde.Ein Exemplar der EU-Konformitätserklärung wird den zuständigen Behörden auf Verlangen zur Verfügung gestellt. Der Hersteller bringt an jedem einzelnen Produkt, das den geltenden Anforderungen dieses Gesetzes genügt, die in diesem Gesetz genannte CE-Kennzeichnung an. Der Hersteller stellt für ein Produktmuster eine schriftliche oder elektronische EU-Konformitätserklärung aus. Aus der EU-Konformitätserklärung muss hervorgehen, für welches Produkt sie ausgestellt wurde.
+a) eine allgemeine Beschreibung des Produkts;
 
-5. Bevollmächtigter Die in Nummer 4 genannten Verpflichtungen des Herstellers können von seinem Bevollmächtigten in seinem Auftrag und unter seiner Verantwortung erfüllt werden, falls sie im Auftrag festgelegt sind.
+b) eine Aufstellung, welche harmonisierten Normen und technischen Spezifikationen, deren Fundstellen im Amtsblatt der Europäischen Union veröffentlicht wurden, vollständig oder in Teilen angewandt worden sind, und eine Beschreibung, mit welchen Lösungen den Barrierefreiheitsanforderungen der nach § 3 Absatz 2 zu erlassenden Rechtsverordnung in den Punkten entsprochen wurde, in denen diese harmonisierten Normen oder technischen Spezifikationen nicht angewandt wurden; bei teilweise angewendeten harmonisierten Normen oder technischen Spezifikationen werden die Teile, die angewandt wurden, in der technischen Dokumentation angegeben.
 
-### Anlage 3 — (zu den §§ 14 und 28)
+3. Herstellung
 
-1. Der Dienstleistungserbringer gibt zu seiner Dienstleistung im Sinne des § 1 Absatz 3 in seinen Allgemeinen Geschäftsbedingungen oder auf andere deutlich wahrnehmbare Weise an, wie sie die Barrierefreiheitsanforderungen der nach § 3 Absatz 2 zu erlassenden Rechtsverordnung erfüllt. Die entsprechenden Informationen umfassen eine Beschreibung der geltenden Anforderungen und decken, soweit für die Bewertung von Belang, die Gestaltung und die Durchführung der Dienstleistung ab. Neben den Anforderungen an die Verbraucherinformation nach Artikel 246 des Einführungsgesetzes zum Bürgerlichen Gesetzbuch enthalten die Informationen, soweit anwendbar, jedenfalls folgende Elemente: a)eine allgemeine Beschreibung der Dienstleistung in einem barrierefreien Format;b)Beschreibungen und Erläuterungen, die zum Verständnis der Durchführung der Dienstleistung erforderlich sind;c)eine Beschreibung, wie die Dienstleistung die einschlägigen in der nach § 3 Absatz 2 zu erlassenden Rechtsverordnung aufgeführten Barrierefreiheitsanforderungen erfüllt;d)die Angabe der zuständigen Marktüberwachungsbehörde. eine allgemeine Beschreibung der Dienstleistung in einem barrierefreien Format; Beschreibungen und Erläuterungen, die zum Verständnis der Durchführung der Dienstleistung erforderlich sind; eine Beschreibung, wie die Dienstleistung die einschlägigen in der nach § 3 Absatz 2 zu erlassenden Rechtsverordnung aufgeführten Barrierefreiheitsanforderungen erfüllt; die Angabe der zuständigen Marktüberwachungsbehörde.
+Der Hersteller trifft alle erforderlichen Maßnahmen, damit der Fertigungsprozess und seine Überwachung die Übereinstimmung der Produkte mit der in Nummer 2 dieser Anlage genannten technischen Dokumentation und mit den Barrierefreiheitsanforderungen dieses Gesetzes gewährleisten.
+
+4. CE-Kennzeichnung und EU-Konformitätserklärung
+
+a) Der Hersteller bringt an jedem einzelnen Produkt, das den geltenden Anforderungen dieses Gesetzes genügt, die in diesem Gesetz genannte CE-Kennzeichnung an.
+
+b) Der Hersteller stellt für ein Produktmuster eine schriftliche oder elektronische EU-Konformitätserklärung aus. Aus der EU-Konformitätserklärung muss hervorgehen, für welches Produkt sie ausgestellt wurde.
+
+Ein Exemplar der EU-Konformitätserklärung wird den zuständigen Behörden auf Verlangen zur Verfügung gestellt.
+
+5. Bevollmächtigter
+
+Die in Nummer 4 genannten Verpflichtungen des Herstellers können von seinem Bevollmächtigten in seinem Auftrag und unter seiner Verantwortung erfüllt werden, falls sie im Auftrag festgelegt sind.
+
+### Anlage 3 — (zu den §§ 14 und 28) Informationen über Dienstleistungen, die den Barrierefreiheitsanforderungen entsprechen
+
+(Fundstelle: BGBl. I 2021, 2987)
+
+1. Der Dienstleistungserbringer gibt zu seiner Dienstleistung im Sinne des § 1 Absatz 3 in seinen Allgemeinen Geschäftsbedingungen oder auf andere deutlich wahrnehmbare Weise an, wie sie die Barrierefreiheitsanforderungen der nach § 3 Absatz 2 zu erlassenden Rechtsverordnung erfüllt. Die entsprechenden Informationen umfassen eine Beschreibung der geltenden Anforderungen und decken, soweit für die Bewertung von Belang, die Gestaltung und die Durchführung der Dienstleistung ab. Neben den Anforderungen an die Verbraucherinformation nach Artikel 246 des Einführungsgesetzes zum Bürgerlichen Gesetzbuch enthalten die Informationen, soweit anwendbar, jedenfalls folgende Elemente:
+
+a) eine allgemeine Beschreibung der Dienstleistung in einem barrierefreien Format;
+
+b) Beschreibungen und Erläuterungen, die zum Verständnis der Durchführung der Dienstleistung erforderlich sind;
+
+c) eine Beschreibung, wie die Dienstleistung die einschlägigen in der nach § 3 Absatz 2 zu erlassenden Rechtsverordnung aufgeführten Barrierefreiheitsanforderungen erfüllt;
+
+d) die Angabe der zuständigen Marktüberwachungsbehörde.
 
 2. Um den Anforderungen gemäß Nummer 1 dieser Anlage zu entsprechen, kann der Dienstleistungserbringer die harmonisierten Normen und technischen Spezifikationen, deren Fundstellen im Amtsblatt der Europäischen Union veröffentlicht wurden, vollständig oder in Teilen anwenden.
 
-### Anlage 4 — (zu den §§ 17, 21 und 28)
+### Anlage 4 — (zu den §§ 17, 21 und 28) Kriterien für die Beurteilung der unverhältnismäßigen Belastung
+
+(Fundstelle: BGBl. I 2021, 2988)
 
 Kriterien für die Beurteilung und für die Dokumentation der Beurteilung sind:
 
-1. Verhältnis der Nettokosten, die mit der Einhaltung der Barrierefreiheitsanforderungen verbunden sind, zu den Gesamtkosten (Betriebs- und Investitionsausgaben) für die Herstellung, den Vertrieb oder die Einfuhr des Produkts oder die Erbringung der Dienstleistung für die Wirtschaftsakteure; Kriterien für die Beurteilung der mit der Einhaltung der Barrierefreiheitsanforderungen verbundenen Nettokosten: a)Kriterien in Bezug auf einmalige Organisationskosten, die in die Beurteilung einzubeziehen sind: aa)Kosten für zusätzliches Personal mit Fachkenntnissen im Bereich Barrierefreiheit;bb)Kosten im Zusammenhang mit der Ausbildung von Personal und dem Erwerb von Kompetenzen im Bereich Barrierefreiheit;cc)Kosten für die Entwicklung eines neuen Prozesses zur Einbeziehung der Barrierefreiheit in die Produktentwicklung oder die Erbringung von Dienstleistungen;dd)Kosten im Zusammenhang mit der Entwicklung von Leitfäden zur Barrierefreiheit;ee)einmalige Kosten, um sich mit der Rechtslage zur Barrierefreiheit vertraut zu machen;b)Kriterien in Bezug auf laufende Kosten für Produktion und Entwicklung, die in die Beurteilung einzubeziehen sind: aa)Kosten im Zusammenhang mit der Planung und Auslegung von Barrierefreiheitsfunktionen des Produkts oder der Dienstleistung;bb)Kosten im Zusammenhang der Produktionsprozesse;cc)Kosten im Zusammenhang mit der Prüfung des Produkts oder der Dienstleistung unter dem Aspekt der Barrierefreiheit;dd)Kosten im Zusammenhang mit der Erstellung der Dokumentation. Kriterien in Bezug auf einmalige Organisationskosten, die in die Beurteilung einzubeziehen sind: aa)Kosten für zusätzliches Personal mit Fachkenntnissen im Bereich Barrierefreiheit;bb)Kosten im Zusammenhang mit der Ausbildung von Personal und dem Erwerb von Kompetenzen im Bereich Barrierefreiheit;cc)Kosten für die Entwicklung eines neuen Prozesses zur Einbeziehung der Barrierefreiheit in die Produktentwicklung oder die Erbringung von Dienstleistungen;dd)Kosten im Zusammenhang mit der Entwicklung von Leitfäden zur Barrierefreiheit;ee)einmalige Kosten, um sich mit der Rechtslage zur Barrierefreiheit vertraut zu machen; Kosten für zusätzliches Personal mit Fachkenntnissen im Bereich Barrierefreiheit; Kosten im Zusammenhang mit der Ausbildung von Personal und dem Erwerb von Kompetenzen im Bereich Barrierefreiheit; Kosten für die Entwicklung eines neuen Prozesses zur Einbeziehung der Barrierefreiheit in die Produktentwicklung oder die Erbringung von Dienstleistungen; Kosten im Zusammenhang mit der Entwicklung von Leitfäden zur Barrierefreiheit; einmalige Kosten, um sich mit der Rechtslage zur Barrierefreiheit vertraut zu machen; Kriterien in Bezug auf laufende Kosten für Produktion und Entwicklung, die in die Beurteilung einzubeziehen sind: aa)Kosten im Zusammenhang mit der Planung und Auslegung von Barrierefreiheitsfunktionen des Produkts oder der Dienstleistung;bb)Kosten im Zusammenhang der Produktionsprozesse;cc)Kosten im Zusammenhang mit der Prüfung des Produkts oder der Dienstleistung unter dem Aspekt der Barrierefreiheit;dd)Kosten im Zusammenhang mit der Erstellung der Dokumentation. Kosten im Zusammenhang mit der Planung und Auslegung von Barrierefreiheitsfunktionen des Produkts oder der Dienstleistung; Kosten im Zusammenhang der Produktionsprozesse; Kosten im Zusammenhang mit der Prüfung des Produkts oder der Dienstleistung unter dem Aspekt der Barrierefreiheit; Kosten im Zusammenhang mit der Erstellung der Dokumentation.
+1. Verhältnis der Nettokosten, die mit der Einhaltung der Barrierefreiheitsanforderungen verbunden sind, zu den Gesamtkosten (Betriebs- und Investitionsausgaben) für die Herstellung, den Vertrieb oder die Einfuhr des Produkts oder die Erbringung der Dienstleistung für die Wirtschaftsakteure;
+
+Kriterien für die Beurteilung der mit der Einhaltung der Barrierefreiheitsanforderungen verbundenen Nettokosten:
+
+a) Kriterien in Bezug auf einmalige Organisationskosten, die in die Beurteilung einzubeziehen sind:
+
+aa) Kosten für zusätzliches Personal mit Fachkenntnissen im Bereich Barrierefreiheit;
+
+bb) Kosten im Zusammenhang mit der Ausbildung von Personal und dem Erwerb von Kompetenzen im Bereich Barrierefreiheit;
+
+cc) Kosten für die Entwicklung eines neuen Prozesses zur Einbeziehung der Barrierefreiheit in die Produktentwicklung oder die Erbringung von Dienstleistungen;
+
+dd) Kosten im Zusammenhang mit der Entwicklung von Leitfäden zur Barrierefreiheit;
+
+ee) einmalige Kosten, um sich mit der Rechtslage zur Barrierefreiheit vertraut zu machen;
+
+b) Kriterien in Bezug auf laufende Kosten für Produktion und Entwicklung, die in die Beurteilung einzubeziehen sind:
+
+aa) Kosten im Zusammenhang mit der Planung und Auslegung von Barrierefreiheitsfunktionen des Produkts oder der Dienstleistung;
+
+bb) Kosten im Zusammenhang der Produktionsprozesse;
+
+cc) Kosten im Zusammenhang mit der Prüfung des Produkts oder der Dienstleistung unter dem Aspekt der Barrierefreiheit;
+
+dd) Kosten im Zusammenhang mit der Erstellung der Dokumentation.
 
 2. Die geschätzten Kosten und Vorteile für die Wirtschaftsakteure, einschließlich Produktionsprozessen und Investitionen, im Verhältnis zu dem geschätzten Nutzen für Menschen mit Behinderungen, wobei die Anzahl der Nutzungen und die Nutzungshäufigkeit des betreffenden Produkts oder der betreffenden Dienstleistung zu berücksichtigen sind.
 
-3. Verhältnis der Nettokosten, die mit der Einhaltung der Barrierefreiheitsanforderungen verbunden sind, zum Nettoumsatz des Wirtschaftsakteurs. Kriterien zur Beurteilung der mit der Einhaltung der Barrierefreiheitsanforderungen verbundenen Nettokosten: a)Kriterien in Bezug auf einmalige Organisationskosten, die in die Beurteilung einzubeziehen sind: aa)Kosten für zusätzliches Personal mit Fachkenntnissen im Bereich Barrierefreiheit;bb)Kosten im Zusammenhang mit der Ausbildung von Personal und dem Erwerb von Kompetenzen im Bereich Barrierefreiheit;cc)Kosten für die Entwicklung eines neuen Prozesses zur Einbeziehung der Barrierefreiheit in die Produktentwicklung oder die Erbringung von Dienstleistungen;dd)Kosten im Zusammenhang mit der Entwicklung von Leitfäden zur Barrierefreiheit;ee)einmalige Kosten, um sich mit der Rechtslage zur Barrierefreiheit vertraut zu machen;b)Kriterien in Bezug auf laufende Kosten für Produktion und Entwicklung, die in die Beurteilung einzubeziehen sind: aa)Kosten im Zusammenhang mit der Planung und Auslegung von Barrierefreiheitsfunktionen des Produkts oder der Dienstleistung;bb)Kosten im Zusammenhang der Produktionsprozesse;cc)Kosten im Zusammenhang mit der Prüfung des Produkts oder der Dienstleistung unter dem Aspekt der Barrierefreiheit;dd)Kosten im Zusammenhang mit der Erstellung der Dokumentation. Kriterien in Bezug auf einmalige Organisationskosten, die in die Beurteilung einzubeziehen sind: aa)Kosten für zusätzliches Personal mit Fachkenntnissen im Bereich Barrierefreiheit;bb)Kosten im Zusammenhang mit der Ausbildung von Personal und dem Erwerb von Kompetenzen im Bereich Barrierefreiheit;cc)Kosten für die Entwicklung eines neuen Prozesses zur Einbeziehung der Barrierefreiheit in die Produktentwicklung oder die Erbringung von Dienstleistungen;dd)Kosten im Zusammenhang mit der Entwicklung von Leitfäden zur Barrierefreiheit;ee)einmalige Kosten, um sich mit der Rechtslage zur Barrierefreiheit vertraut zu machen; Kosten für zusätzliches Personal mit Fachkenntnissen im Bereich Barrierefreiheit; Kosten im Zusammenhang mit der Ausbildung von Personal und dem Erwerb von Kompetenzen im Bereich Barrierefreiheit; Kosten für die Entwicklung eines neuen Prozesses zur Einbeziehung der Barrierefreiheit in die Produktentwicklung oder die Erbringung von Dienstleistungen; Kosten im Zusammenhang mit der Entwicklung von Leitfäden zur Barrierefreiheit; einmalige Kosten, um sich mit der Rechtslage zur Barrierefreiheit vertraut zu machen; Kriterien in Bezug auf laufende Kosten für Produktion und Entwicklung, die in die Beurteilung einzubeziehen sind: aa)Kosten im Zusammenhang mit der Planung und Auslegung von Barrierefreiheitsfunktionen des Produkts oder der Dienstleistung;bb)Kosten im Zusammenhang der Produktionsprozesse;cc)Kosten im Zusammenhang mit der Prüfung des Produkts oder der Dienstleistung unter dem Aspekt der Barrierefreiheit;dd)Kosten im Zusammenhang mit der Erstellung der Dokumentation. Kosten im Zusammenhang mit der Planung und Auslegung von Barrierefreiheitsfunktionen des Produkts oder der Dienstleistung; Kosten im Zusammenhang der Produktionsprozesse; Kosten im Zusammenhang mit der Prüfung des Produkts oder der Dienstleistung unter dem Aspekt der Barrierefreiheit; Kosten im Zusammenhang mit der Erstellung der Dokumentation.
+3. Verhältnis der Nettokosten, die mit der Einhaltung der Barrierefreiheitsanforderungen verbunden sind, zum Nettoumsatz des Wirtschaftsakteurs.
+
+Kriterien zur Beurteilung der mit der Einhaltung der Barrierefreiheitsanforderungen verbundenen Nettokosten:
+
+a) Kriterien in Bezug auf einmalige Organisationskosten, die in die Beurteilung einzubeziehen sind:
+
+aa) Kosten für zusätzliches Personal mit Fachkenntnissen im Bereich Barrierefreiheit;
+
+bb) Kosten im Zusammenhang mit der Ausbildung von Personal und dem Erwerb von Kompetenzen im Bereich Barrierefreiheit;
+
+cc) Kosten für die Entwicklung eines neuen Prozesses zur Einbeziehung der Barrierefreiheit in die Produktentwicklung oder die Erbringung von Dienstleistungen;
+
+dd) Kosten im Zusammenhang mit der Entwicklung von Leitfäden zur Barrierefreiheit;
+
+ee) einmalige Kosten, um sich mit der Rechtslage zur Barrierefreiheit vertraut zu machen;
+
+b) Kriterien in Bezug auf laufende Kosten für Produktion und Entwicklung, die in die Beurteilung einzubeziehen sind:
+
+aa) Kosten im Zusammenhang mit der Planung und Auslegung von Barrierefreiheitsfunktionen des Produkts oder der Dienstleistung;
+
+bb) Kosten im Zusammenhang der Produktionsprozesse;
+
+cc) Kosten im Zusammenhang mit der Prüfung des Produkts oder der Dienstleistung unter dem Aspekt der Barrierefreiheit;
+
+dd) Kosten im Zusammenhang mit der Erstellung der Dokumentation.

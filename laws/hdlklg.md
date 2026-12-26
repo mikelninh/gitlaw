@@ -2,7 +2,8 @@
 
 **Abkürzung:** HdlKlG
 **Ausfertigungsdatum:** 1968-12-05
-**Stand:** Neugefasst durch Bek. v. 23.11.1972 I 2201;
+**Stand:** zuletzt geändert durch Art. 2 Abs. 30 G v. 20.12.2022 I 2752
+**Hinweis:** Neugefasst durch Bek. v. 23.11.1972 I 2201;
 
 ---
 
@@ -18,6 +19,20 @@
 
 (1) In Rechtsverordnungen nach § 1 Abs. 1 sind die Merkmale zu bestimmen, welche die Erzeugnisse mindestens aufweisen müssen, wenn diese nach gesetzlichen Handelsklassen zum Verkauf vorrätig gehalten, angeboten, feilgehalten, geliefert, verkauft oder sonst in den Verkehr gebracht werden. Als Merkmale können insbesondere bestimmt werden:
 
+Qualität,
+
+Herkunft,
+
+Art und Weise sowie Zeitpunkt der Erzeugung, Gewinnung, Herstellung und Behandlung
+
+Angebotszustand,
+
+Reinheit und Zusammensetzung,
+
+Sortierung und
+
+Beständigkeit bestimmter Eigenschaften.
+
 (2) In Rechtsverordnungen nach § 1 kann ferner vorgeschrieben werden:
 
 1. Bezeichnung, Kennzeichnung, Aufmachung, Ausformung, Verpackung, Mengen- und Gewichtseinheiten für Erzeugnisse, die nach den gesetzlichen Handelsklassen zum Verkauf vorrätig gehalten, angeboten, feilgehalten, geliefert, verkauft oder sonst in den Verkehr gebracht werden;
@@ -30,7 +45,13 @@
 
 5. daß Börsen, Verwaltungen öffentlicher Märkte und sonstige Stellen, soweit sie amtliche oder für gesetzlich vorgesehene Zwecke bestimmte Preisnotierungen oder Preisfeststellungen vornehmen, verpflichtet sind, ihre Notierungen oder Feststellungen auf die gesetzlichen Handelsklassen zu erstrecken oder, soweit Vorschriften nach Nummer 2 oder entsprechende Rechtsakte der Europäischen Gemeinschaften oder der Europäischen Union erlassen sind, ihren Notierungen oder Feststellungen die gesetzlichen Handelsklassen zugrunde zu legen haben;
 
-6. welche Verfahrena)bei der Einreihung der Erzeugnisse in die gesetzlichen Handelsklassen undb)bei der Nachprüfung der Einreihung bei der Einreihung der Erzeugnisse in die gesetzlichen Handelsklassen und bei der Nachprüfung der Einreihung zu beachten sind.
+6. welche Verfahren
+
+a) bei der Einreihung der Erzeugnisse in die gesetzlichen Handelsklassen und
+
+b) bei der Nachprüfung der Einreihung
+
+zu beachten sind.
 
 (3) Vorschriften nach den Absätzen 1 und 2 sollen nur insoweit erlassen werden, als nicht entsprechende lebensmittelrechtliche Vorschriften oder Vorschriften des Mess- und Eichgesetzes und der auf Grund des Mess- und Eichgesetzes erlassenen Rechtsverordnungen bestehen, die auch den Zielen des § 1 Abs. 1 gerecht werden.
 
@@ -56,6 +77,8 @@ Bevor Rechtsverordnungen nach § 1 erlassen werden, soll das Bundesministerium d
 
 4. Auskunft verlangen.
 
+Diese Befugnisse erstrecken sich auch auf Erzeugnisse, die an öffentlichen Orten, insbesondere auf Märkten, Plätzen, Straßen oder im Umherziehen zum Verkauf vorrätig gehalten, angeboten, feilgehalten, geliefert, verkauft oder sonst in den Verkehr gebracht werden.
+
 (3) Inhaber oder Leiter der Betriebe sind verpflichtet, das Betreten der Geschäftsräume und Grundstücke, Verkaufseinrichtungen und Transportmittel sowie die dort vorzunehmenden Besichtigungen zu gestatten, die zu besichtigenden Erzeugnisse selbst oder durch andere so darzulegen, daß die Besichtigung ordnungsgemäß vorgenommen werden kann, selbst oder durch andere die erforderliche Hilfe bei der Besichtigung zu leisten, die Proben entnehmen zu lassen, die geschäftlichen Unterlagen vorzulegen, prüfen zu lassen und Auskünfte zu erteilen.
 
 (4) Erfolgt die Überwachung beim Verbringen in den Geltungsbereich oder aus dem Geltungsbereich dieses Gesetzes, so gelten die Absätze 2 und 3 entsprechend auch für denjenigen, der die Erzeugnisse im Sinne des § 1 für den Betriebsinhaber in den oder aus dem Geltungsbereich dieses Gesetzes verbringt.
@@ -78,7 +101,19 @@ Bevor Rechtsverordnungen nach § 1 erlassen werden, soll das Bundesministerium d
 
 3. einer nach § 1 in Verbindung mit § 2 Abs. 2 oder § 3 erlassenen Rechtsverordnung zuwiderhandelt, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist oder
 
-4. entgegen § 5 Abs. 3 oder 4a)das Betreten von Geschäftsräumen, Grundstücken, Verkaufseinrichtungen oder Transportmitteln oder deren Besichtigung nicht gestattet, b)die zu besichtigenden Erzeugnisse nicht so darlegt, daß die Besichtigung ordnungsgemäß vorgenommen werden kann, c)die erforderliche Hilfe bei der Besichtigung nicht leistet, d)Proben nicht entnehmen läßt, e)geschäftliche Unterlagen nicht, nicht vollständig oder nicht fristgemäß vorlegt oder nicht prüfen läßt oder f)eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht fristgemäß erteilt. das Betreten von Geschäftsräumen, Grundstücken, Verkaufseinrichtungen oder Transportmitteln oder deren Besichtigung nicht gestattet, die zu besichtigenden Erzeugnisse nicht so darlegt, daß die Besichtigung ordnungsgemäß vorgenommen werden kann, die erforderliche Hilfe bei der Besichtigung nicht leistet, Proben nicht entnehmen läßt, geschäftliche Unterlagen nicht, nicht vollständig oder nicht fristgemäß vorlegt oder nicht prüfen läßt oder eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht fristgemäß erteilt.
+4. entgegen § 5 Abs. 3 oder 4
+
+a) das Betreten von Geschäftsräumen, Grundstücken, Verkaufseinrichtungen oder Transportmitteln oder deren Besichtigung nicht gestattet,
+
+b) die zu besichtigenden Erzeugnisse nicht so darlegt, daß die Besichtigung ordnungsgemäß vorgenommen werden kann,
+
+c) die erforderliche Hilfe bei der Besichtigung nicht leistet,
+
+d) Proben nicht entnehmen läßt,
+
+e) geschäftliche Unterlagen nicht, nicht vollständig oder nicht fristgemäß vorlegt oder nicht prüfen läßt oder
+
+f) eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht fristgemäß erteilt.
 
 (2) Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu zehntausend Euro geahndet werden.
 

@@ -92,6 +92,8 @@ Diese Verordnung gilt für die Personalakten
 
 2. wieder lesbar gemachte Akten mit der Urschrift übereinstimmen.
 
+Die Ersetzung der Urschrift ist bei anerkannten Kriegsdienstverweigerinnen und Kriegsdienstverweigerern, die nicht zivildienstpflichtig sind, schon drei Monate nach Abschluss des Anerkennungsverfahrens zulässig.
+
 (2) Nach Übertragung ist die Übereinstimmung mit der Urschrift zu dokumentieren. Die Urschrift wird vernichtet. Der Datenträger ist in der Mikrofilmstelle oder in einem anderen Datenträgerarchiv aufzubewahren.
 
 (3) Für den Zugriff auf den Datenträger gelten die Vorschriften über den Zugriff auf die Urschrift entsprechend.

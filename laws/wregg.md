@@ -2,7 +2,7 @@
 
 **Abkürzung:** WRegG
 **Ausfertigungsdatum:** 2017-07-18
-**Stand:** Zuletzt geändert durch Art. 5 G v. 22.12.2025 I Nr. 369
+**Stand:** Zuletzt geändert durch Art. 4 G v. 12.5.2026 I Nr. 137
 
 ---
 
@@ -18,17 +18,37 @@
 
 (1) In das Wettbewerbsregister sind einzutragen:
 
-1. rechtskräftige strafgerichtliche Verurteilungen und Strafbefehle, die wegen einer der folgenden Straftaten ergangen sind: a)in § 123 Absatz 1 des Gesetzes gegen Wettbewerbsbeschränkungen aufgeführte Straftaten,b)Betrug nach § 263 des Strafgesetzbuchs und Subventionsbetrug nach § 264 des Strafgesetzbuchs, soweit sich die Straftat gegen öffentliche Haushalte richtet,c)Vorenthalten und Veruntreuen von Arbeitsentgelt nach § 266a des Strafgesetzbuchs,d)Steuerhinterziehung nach § 370 der Abgabenordnung odere)wettbewerbsbeschränkende Absprachen bei Ausschreibungen nach § 298 des Strafgesetzbuchs; in § 123 Absatz 1 des Gesetzes gegen Wettbewerbsbeschränkungen aufgeführte Straftaten, Betrug nach § 263 des Strafgesetzbuchs und Subventionsbetrug nach § 264 des Strafgesetzbuchs, soweit sich die Straftat gegen öffentliche Haushalte richtet, Vorenthalten und Veruntreuen von Arbeitsentgelt nach § 266a des Strafgesetzbuchs, Steuerhinterziehung nach § 370 der Abgabenordnung oder wettbewerbsbeschränkende Absprachen bei Ausschreibungen nach § 298 des Strafgesetzbuchs;
+1. rechtskräftige strafgerichtliche Verurteilungen und Strafbefehle, die wegen einer der folgenden Straftaten ergangen sind:
 
-2. rechtskräftige strafgerichtliche Verurteilungen und Strafbefehle sowie rechtskräftige Bußgeldentscheidungen, die wegen einer der folgenden Straftaten oder Ordnungswidrigkeiten ergangen sind, sofern auf Freiheitsstrafe von mehr als drei Monaten oder Geldstrafe von mehr als 90 Tagessätzen erkannt oder eine Geldbuße von wenigstens zweitausendfünfhundert Euro festgesetzt worden ist: a)nach § 8 Absatz 1 Nummer 2, Absatz 2 Nummer 3 und Absatz 3 und nach den §§ 9 bis 11 des Schwarzarbeitsbekämpfungsgesetzes,b)nach § 404 Absatz 1 und 2 Nummer 3 des Dritten Buches Sozialgesetzbuch – Arbeitsförderung – (Artikel 1 des Gesetzes vom 24. März 1997, BGBl. I S. 594, 595), das zuletzt durch Artikel 60 des Gesetzes vom 23. Oktober 2024 (BGBl. 2024 I Nr. 323) geändert worden ist,c)nach den §§ 15, 15a, 16 Absatz 1 Nummer 1, 1a, 1c, 1d, 1f, 2, 7b und 11 bis 17 des Arbeitnehmerüberlassungsgesetzes,d)nach § 21 Absatz 1 Nummer 1 bis 10, 12 und 13 sowie Absatz 2 des Mindestlohngesetzes,e)nach § 23 Absatz 1 Nummer 1 bis 11 und 13 sowie Absatz 2 des Arbeitnehmer-Entsendegesetzes; nach § 8 Absatz 1 Nummer 2, Absatz 2 Nummer 3 und Absatz 3 und nach den §§ 9 bis 11 des Schwarzarbeitsbekämpfungsgesetzes, nach § 404 Absatz 1 und 2 Nummer 3 des Dritten Buches Sozialgesetzbuch – Arbeitsförderung – (Artikel 1 des Gesetzes vom 24. März 1997, BGBl. I S. 594, 595), das zuletzt durch Artikel 60 des Gesetzes vom 23. Oktober 2024 (BGBl. 2024 I Nr. 323) geändert worden ist, nach den §§ 15, 15a, 16 Absatz 1 Nummer 1, 1a, 1c, 1d, 1f, 2, 7b und 11 bis 17 des Arbeitnehmerüberlassungsgesetzes, nach § 21 Absatz 1 Nummer 1 bis 10, 12 und 13 sowie Absatz 2 des Mindestlohngesetzes, nach § 23 Absatz 1 Nummer 1 bis 11 und 13 sowie Absatz 2 des Arbeitnehmer-Entsendegesetzes;
+a) in § 123 Absatz 1 des Gesetzes gegen Wettbewerbsbeschränkungen aufgeführte Straftaten,
 
-3. rechtskräftige Bußgeldentscheidungen, die nach § 30 des Gesetzes über Ordnungswidrigkeiten, auch in Verbindung mit § 130 des Gesetzes über Ordnungswidrigkeiten, wegen Straftaten nach Nummer 1 oder Straftaten oder Ordnungswidrigkeiten nach Nummer 2 ergangen sind; oder
+b) Betrug nach § 263 des Strafgesetzbuchs und Subventionsbetrug nach § 264 des Strafgesetzbuchs, soweit sich die Straftat gegen öffentliche Haushalte richtet,
+
+c) Vorenthalten und Veruntreuen von Arbeitsentgelt nach § 266a des Strafgesetzbuchs,
+
+d) Steuerhinterziehung nach § 370 der Abgabenordnung oder
+
+e) wettbewerbsbeschränkende Absprachen bei Ausschreibungen nach § 298 des Strafgesetzbuchs;
+
+2. rechtskräftige strafgerichtliche Verurteilungen und Strafbefehle sowie rechtskräftige Bußgeldentscheidungen, die wegen einer der folgenden Straftaten oder Ordnungswidrigkeiten ergangen sind, sofern auf Freiheitsstrafe von mehr als drei Monaten oder Geldstrafe von mehr als 90 Tagessätzen erkannt oder eine Geldbuße von wenigstens zweitausendfünfhundert Euro festgesetzt worden ist:
+
+a) nach § 8 Absatz 1 Nummer 2, Absatz 2 Nummer 3 und Absatz 3 und nach den §§ 9 bis 11 des Schwarzarbeitsbekämpfungsgesetzes,
+
+b) nach § 404 Absatz 1 und 2 Nummer 3 des Dritten Buches Sozialgesetzbuch – Arbeitsförderung – (Artikel 1 des Gesetzes vom 24. März 1997, BGBl. I S. 594, 595), das zuletzt durch Artikel 60 des Gesetzes vom 23. Oktober 2024 (BGBl. 2024 I Nr. 323) geändert worden ist,
+
+c) nach den §§ 15, 15a, 16 Absatz 1 Nummer 1, 1a, 1c, 1d, 1f, 2, 7b und 11 bis 17 des Arbeitnehmerüberlassungsgesetzes,
+
+d) nach § 21 Absatz 1 Nummer 1 bis 10, 12 und 13 sowie Absatz 2 des Mindestlohngesetzes,
+
+e) nach § 23 Absatz 1 Nummer 1 bis 11 und 13 sowie Absatz 2 des Arbeitnehmer-Entsendegesetzes;
+
+3. rechtskräftige Bußgeldentscheidungen, die nach § 30 des Gesetzes über Ordnungswidrigkeiten, auch in Verbindung mit § 130 des Gesetzes über Ordnungswidrigkeiten, wegen Straftaten nach Nummer 1 Buchstabe a bis d oder Straftaten oder Ordnungswidrigkeiten nach Nummer 2 ergangen sind; oder
 
 4. rechtskräftige Bußgeldentscheidungen, die wegen Ordnungswidrigkeiten nach § 24 Absatz 1 des Lieferkettensorgfaltspflichtengesetzes vom 16. Juli 2021 (BGBl. I S. 2959) ergangen sind, wenn ein Bußgeld von wenigstens einhundertfünfundsiebzigtausend Euro festgesetzt worden ist.
 
-(2) In das Wettbewerbsregister werden ferner Bußgeldentscheidungen eingetragen, die wegen Ordnungswidrigkeiten nach § 81 Absatz 1 Nummer 1, Absatz 2 Nummer 1 in Verbindung mit § 1 des Gesetzes gegen Wettbewerbsbeschränkungen ergangen sind, wenn eine Geldbuße von wenigstens fünfzigtausend Euro festgesetzt worden ist. Nicht eingetragen werden Bußgeldentscheidungen, die nach § 81a Absatz 1 bis 3 des Gesetzes gegen Wettbewerbsbeschränkungen ergangen sind.
+(2) In das Wettbewerbsregister werden ferner Bußgeldentscheidungen eingetragen, die wegen Ordnungswidrigkeiten nach § 81 Absatz 1 Nummer 1, Absatz 2 Nummer 1 in Verbindung mit § 1 des Gesetzes gegen Wettbewerbsbeschränkungen oder wegen Straftaten nach § 298 des Strafgesetzbuches ergangen sind, wenn eine Geldbuße von wenigstens fünfzigtausend Euro festgesetzt worden ist. Nicht eingetragen werden Bußgeldentscheidungen, die nach § 81a Absatz 1 bis 3 des Gesetzes gegen Wettbewerbsbeschränkungen ergangen sind.
 
-(3) Die Eintragung von strafgerichtlichen Entscheidungen und Bußgeldentscheidungen nach Absatz 1 Nummer 1 und 2 und von Entscheidungen gegen eine natürliche Person nach Absatz 2 erfolgt nur, wenn das Verhalten der natürlichen Person einem Unternehmen zuzurechnen ist. Das ist der Fall, wenn die natürliche Person als für die Leitung des Unternehmens Verantwortliche gehandelt hat, wozu auch die Überwachung der Geschäftsführung oder die sonstige Ausübung von Kontrollbefugnissen in leitender Stellung gehört.
+(3) Die Eintragung von strafgerichtlichen Entscheidungen und Bußgeldentscheidungen nach Absatz 1 Nummer 1 und 2 und von Entscheidungen gegen eine natürliche Person nach Absatz 1 Nummer 4 und Absatz 2 erfolgt nur, wenn das Verhalten der natürlichen Person einem Unternehmen zuzurechnen ist. Das ist der Fall, wenn die natürliche Person als für die Leitung des Unternehmens Verantwortliche gehandelt hat, wozu auch die Überwachung der Geschäftsführung oder die sonstige Ausübung von Kontrollbefugnissen in leitender Stellung gehört.
 
 (4) Unternehmen im Sinne dieses Gesetzes ist jede natürliche oder juristische Person oder eine Gruppe solcher Personen, die auf dem Markt die Lieferung von Waren, die Ausführung von Bauleistungen oder die Erbringung von sonstigen Leistungen anbietet. Erlischt eine juristische Person oder eine Personenvereinigung mit Unternehmenseigenschaft nachträglich, steht dies der Eintragung nicht entgegen.
 
@@ -44,9 +64,33 @@
 
 3. das Aktenzeichen des Vorgangs der mitteilenden Behörde,
 
-4. vom betroffenen Unternehmen a)die Firma,b)die Rechtsform,c)den Familiennamen und den Vornamen der gesetzlichen Vertreter,d)bei Personengesellschaften den Familiennamen und den Vornamen der geschäftsführenden Gesellschafter,e)die Postanschrift des Unternehmens,f)bei inländischen Unternehmen das Registergericht und die Registernummer aus dem Handels-, Genossenschafts-, Gesellschafts-, Vereins-, Partnerschafts- oder bei vergleichbaren amtlichen Registern die Registernummer und die registerführende Stelle, soweit vorhanden,g)bei ausländischen Unternehmen anstelle der in Buchstabe f genannten Angaben eine der Registernummer vergleichbare Nummer und die registerführende Stelle, soweit vorhanden, sowieh)soweit vorhanden, die Umsatzsteueridentifikationsnummer, die Firma, die Rechtsform, den Familiennamen und den Vornamen der gesetzlichen Vertreter, bei Personengesellschaften den Familiennamen und den Vornamen der geschäftsführenden Gesellschafter, die Postanschrift des Unternehmens, bei inländischen Unternehmen das Registergericht und die Registernummer aus dem Handels-, Genossenschafts-, Gesellschafts-, Vereins-, Partnerschafts- oder bei vergleichbaren amtlichen Registern die Registernummer und die registerführende Stelle, soweit vorhanden, bei ausländischen Unternehmen anstelle der in Buchstabe f genannten Angaben eine der Registernummer vergleichbare Nummer und die registerführende Stelle, soweit vorhanden, sowie soweit vorhanden, die Umsatzsteueridentifikationsnummer,
+4. vom betroffenen Unternehmen
 
-5. von der natürlichen Person, gegen die sich die einzutragende Entscheidung richtet oder die im Bußgeldbescheid nach § 30 des Gesetzes gegen Ordnungswidrigkeiten genannt wird, a)den Familiennamen, den Geburtsnamen und den Vornamen der natürlichen Person,b)das Geburtsdatum, den Geburtsort und den Staat der Geburt der natürlichen Personc)die Anschrift der betroffenen natürlichen Person undd)die die Zurechnung des Fehlverhaltens zu einem Unternehmen gemäß § 2 Absatz 3 Satz 2 begründenden Umstände sowie den Familiennamen, den Geburtsnamen und den Vornamen der natürlichen Person, das Geburtsdatum, den Geburtsort und den Staat der Geburt der natürlichen Person die Anschrift der betroffenen natürlichen Person und die die Zurechnung des Fehlverhaltens zu einem Unternehmen gemäß § 2 Absatz 3 Satz 2 begründenden Umstände sowie
+a) die Firma,
+
+b) die Rechtsform,
+
+c) den Familiennamen und den Vornamen der gesetzlichen Vertreter,
+
+d) bei Personengesellschaften den Familiennamen und den Vornamen der geschäftsführenden Gesellschafter,
+
+e) die Postanschrift des Unternehmens,
+
+f) bei inländischen Unternehmen das Registergericht und die Registernummer aus dem Handels-, Genossenschafts-, Gesellschafts-, Vereins-, Partnerschafts- oder bei vergleichbaren amtlichen Registern die Registernummer und die registerführende Stelle, soweit vorhanden,
+
+g) bei ausländischen Unternehmen anstelle der in Buchstabe f genannten Angaben eine der Registernummer vergleichbare Nummer und die registerführende Stelle, soweit vorhanden, sowie
+
+h) soweit vorhanden, die Umsatzsteueridentifikationsnummer,
+
+5. von der natürlichen Person, gegen die sich die einzutragende Entscheidung richtet oder die im Bußgeldbescheid nach § 30 des Gesetzes gegen Ordnungswidrigkeiten genannt wird,
+
+a) den Familiennamen, den Geburtsnamen und den Vornamen der natürlichen Person,
+
+b) das Geburtsdatum, den Geburtsort und den Staat der Geburt der natürlichen Person
+
+c) die Anschrift der betroffenen natürlichen Person und
+
+d) die die Zurechnung des Fehlverhaltens zu einem Unternehmen gemäß § 2 Absatz 3 Satz 2 begründenden Umstände sowie
 
 6. die zur Registereintragung führende Straftat oder Ordnungswidrigkeit einschließlich der verhängten Sanktion.
 
@@ -86,13 +130,15 @@
 
 ### § 6 — Abfragepflicht für Auftraggeber; Entscheidung über einen Ausschluss vom Vergabeverfahren
 
-(1) Ein öffentlicher Auftraggeber nach § 99 des Gesetzes gegen Wettbewerbsbeschränkungen ist verpflichtet, vor der Erteilung des Zuschlags in einem Verfahren über die Vergabe öffentlicher Aufträge mit einem geschätzten Auftragswert ab 30 000 Euro ohne Umsatzsteuer bei der Registerbehörde abzufragen, ob im Wettbewerbsregister Eintragungen zu demjenigen Bieter, an den der öffentliche Auftraggeber den Auftrag zu vergeben beabsichtigt, gespeichert sind. Ein Sektorenauftraggeber nach § 100 Absatz 1 Nummer 1 des Gesetzes gegen Wettbewerbsbeschränkungen sowie ein Konzessionsgeber nach § 101 Absatz 1 Nummer 1 und 2 des Gesetzes gegen Wettbewerbsbeschränkungen sind ab Erreichen der Schwellenwerte des § 106 des Gesetzes gegen Wettbewerbsbeschränkungen verpflichtet, bei der Registerbehörde vor Zuschlagserteilung abzufragen, ob im Wettbewerbsregister Eintragungen zu demjenigen Bieter, an den sie den Auftrag zu vergeben beabsichtigen, gespeichert sind. Eine Verpflichtung zur Abfrage besteht abweichend von den Sätzen 1 und 2 nicht bei Sachverhalten, für die das Vergaberecht Ausnahmen von der Anwendbarkeit des Vergaberechts vorsieht. Auslandsdienststellen sind abweichend von den Sätzen 1 und 2 nicht verpflichtet, das Wettbewerbsregister abzufragen. Auf eine erneute Abfrage bei der Registerbehörde kann der Auftraggeber verzichten, wenn er innerhalb der letzten zwei Monate zu dem entsprechenden Unternehmen bereits eine Auskunft aus dem Wettbewerbsregister erhalten hat. Auftraggeber dürfen von Bietern oder Bewerbern nicht die Vorlage einer Auskunft nach § 5 Absatz 2 Satz 1 verlangen.
+(1) Ein öffentlicher Auftraggeber nach § 99 des Gesetzes gegen Wettbewerbsbeschränkungen ist verpflichtet, vor der Erteilung des Zuschlags in einem Verfahren über die Vergabe öffentlicher Aufträge mit einem geschätzten Auftragswert ab 50 000 Euro ohne Umsatzsteuer bei der Registerbehörde abzufragen, ob im Wettbewerbsregister Eintragungen zu demjenigen Bieter, an den der öffentliche Auftraggeber den Auftrag zu vergeben beabsichtigt, gespeichert sind. Ein Sektorenauftraggeber nach § 100 Absatz 1 Nummer 1 des Gesetzes gegen Wettbewerbsbeschränkungen sowie ein Konzessionsgeber nach § 101 Absatz 1 Nummer 1 und 2 des Gesetzes gegen Wettbewerbsbeschränkungen sind ab Erreichen der Schwellenwerte des § 106 des Gesetzes gegen Wettbewerbsbeschränkungen verpflichtet, bei der Registerbehörde vor Zuschlagserteilung abzufragen, ob im Wettbewerbsregister Eintragungen zu demjenigen Bieter, an den sie den Auftrag zu vergeben beabsichtigen, gespeichert sind. Eine Verpflichtung zur Abfrage besteht abweichend von den Sätzen 1 und 2 nicht bei Sachverhalten, für die das Vergaberecht Ausnahmen von der Anwendbarkeit des Vergaberechts vorsieht. Auslandsdienststellen sind abweichend von den Sätzen 1 und 2 nicht verpflichtet, das Wettbewerbsregister abzufragen. Auf eine erneute Abfrage bei der Registerbehörde kann der Auftraggeber verzichten, wenn er innerhalb der letzten zwei Monate zu dem entsprechenden Unternehmen bereits eine Auskunft aus dem Wettbewerbsregister erhalten hat. Auftraggeber dürfen von Bietern oder Bewerbern nicht die Vorlage einer Auskunft nach § 5 Absatz 2 Satz 1 verlangen.
 
 (2) Daneben können Auftraggeber nach Absatz 1 bei der Registerbehörde abfragen
 
-1. bei öffentlichen Aufträgen und Konzessionen mit einem geschätzten Auftrags- oder Vertragswert unterhalb der Wertgrenzen nach Absatz 1, ob Eintragungen im Wettbewerbsregister zu demjenigen Bieter vorliegen, an den der Auftraggeber den Auftrag oder die Konzession zu vergeben beabsichtigt, und
+1. bei öffentlichen Aufträgen und Konzessionen mit einem geschätzten Auftrags- oder Vertragswert unterhalb der Wertgrenzen nach Absatz 1, ob Eintragungen im Wettbewerbsregister zu demjenigen Bieter vorliegen, an den der Auftraggeber den Auftrag oder die Konzession zu vergeben beabsichtigt,
 
-2. im Rahmen eines Teilnahmewettbewerbs, ob Eintragungen im Wettbewerbsregister in Bezug auf diejenigen Bewerber vorliegen, die der Auftraggeber zur Abgabe eines Angebots auffordern will.
+2. im Rahmen eines Teilnahmewettbewerbs, ob Eintragungen im Wettbewerbsregister in Bezug auf diejenigen Bewerber vorliegen, die der Auftraggeber zur Abgabe eines Angebots auffordern will, und
+
+3. bei einem Direktauftrag, ob Eintragungen im Wettbewerbsregister zu demjenigen Unternehmen vorliegen, von dem der Auftraggeber die Leistung beschaffen will.
 
 (3) Die Registerbehörde übermittelt dem abfragenden Auftraggeber die im Wettbewerbsregister gespeicherten Daten über das Unternehmen, das in der Abfrage benannt ist. Gibt es im Wettbewerbsregister zu einem Unternehmen keine Eintragung, teilt die Registerbehörde dies dem Auftraggeber mit.
 
@@ -122,6 +168,8 @@
 
 2. Gutachten oder andere Unterlagen vorlegt, die zur Bewertung der Selbstreinigungsmaßnahmen geeignet sind.
 
+Die §§ 57 und 59 bis 59b des Gesetzes gegen Wettbewerbsbeschränkungen sind entsprechend anzuwenden.
+
 (3) Zur Vorbereitung der Entscheidung über den Antrag kann die Registerbehörde die mitteilende Strafverfolgungsbehörde oder die Behörde, die für die Verfolgung von Ordnungswidrigkeiten berufen ist, ersuchen, ihr Informationen, die nach Einschätzung der Registerbehörde zur Bewertung des Antrags erforderlich sein können, zu übermitteln. Die ersuchte Behörde übermittelt diese Informationen.
 
 (4) Die Registerbehörde bewertet die von dem Unternehmen ergriffenen Selbstreinigungsmaßnahmen und berücksichtigt dabei die Schwere und die besonderen Umstände der Straftat oder des Fehlverhaltens. Hält sie die Selbstreinigungsmaßnahmen des Unternehmens für unzureichend, so verlangt sie von dem Unternehmen ergänzende Informationen oder lehnt den Antrag ab. Lehnt die Registerbehörde den Antrag ab, begründet sie diese Entscheidung gegenüber dem Unternehmen. Die Entscheidung über den Antrag auf vorzeitige Löschung einer Eintragung ist im Wettbewerbsregister zu vermerken. Die Registerbehörde übermittelt einem Auftraggeber auf dessen Ersuchen die Entscheidung zu dem Löschungsantrag sowie weitere Unterlagen.
@@ -142,7 +190,13 @@
 
 Die Bundesregierung erlässt mit Zustimmung des Bundesrates eine Rechtsverordnung, um Folgendes zu regeln:
 
-1. die technischen und organisatorischen Voraussetzungen für a)die Speicherung von Daten im Wettbewerbsregister,b)die Übermittlung von Daten an die Registerbehörde oder an Auftraggeber einschließlich des automatisierten Abrufverfahrens undc)die Kommunikation mit Unternehmen und natürlichen Personen, jeweils einschließlich Regelungen zur Identifizierung und Authentifizierung, sowie mit Stellen, die ein amtliches Verzeichnis führen, das den Anforderungen des Artikels 64 der Richtlinie 2014/24/EU entspricht, die Speicherung von Daten im Wettbewerbsregister, die Übermittlung von Daten an die Registerbehörde oder an Auftraggeber einschließlich des automatisierten Abrufverfahrens und die Kommunikation mit Unternehmen und natürlichen Personen, jeweils einschließlich Regelungen zur Identifizierung und Authentifizierung, sowie mit Stellen, die ein amtliches Verzeichnis führen, das den Anforderungen des Artikels 64 der Richtlinie 2014/24/EU entspricht,
+1. die technischen und organisatorischen Voraussetzungen für
+
+a) die Speicherung von Daten im Wettbewerbsregister,
+
+b) die Übermittlung von Daten an die Registerbehörde oder an Auftraggeber einschließlich des automatisierten Abrufverfahrens und
+
+c) die Kommunikation mit Unternehmen und natürlichen Personen, jeweils einschließlich Regelungen zur Identifizierung und Authentifizierung, sowie mit Stellen, die ein amtliches Verzeichnis führen, das den Anforderungen des Artikels 64 der Richtlinie 2014/24/EU entspricht,
 
 2. die erforderlichen datenschutzrechtlichen Vorgaben für die elektronische Kommunikation mit der Registerbehörde,
 
@@ -167,6 +221,8 @@ Die Bundesregierung erlässt mit Zustimmung des Bundesrates eine Rechtsverordnun
 1. die Sache besondere Schwierigkeiten tatsächlicher oder rechtlicher Art aufweist oder
 
 2. die Rechtssache grundsätzliche Bedeutung hat.
+
+Eine Rückübertragung auf den Einzelrichter ist ausgeschlossen.
 
 (3) Die Entscheidung über die Beschwerde kann ohne mündliche Verhandlung ergehen, es sei denn, ein Beteiligter beantragt, eine mündliche Verhandlung durchzuführen. § 65 Absatz 2 des Gesetzes gegen Wettbewerbsbeschränkungen ist entsprechend anzuwenden.
 

@@ -1,5 +1,4 @@
-# Verordnung über die Grundsätze für die Verteilung der deutschen Quote des
-Gemeinschaftszollkontingents 1989 für gefrorenes Rindfleisch
+# Verordnung über die Grundsätze für die Verteilung der deutschen Quote des Gemeinschaftszollkontingents 1989 für gefrorenes Rindfleisch
 
 **Abkürzung:** GZKtgRindFlV 1989
 **Ausfertigungsdatum:** 1989-01-09

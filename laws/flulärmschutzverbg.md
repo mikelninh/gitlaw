@@ -1,5 +1,4 @@
-# Gesetz zur Verbesserung des Schutzes vor Fluglärm in der Umgebung von 
-Flugplätzen
+# Gesetz zur Verbesserung des Schutzes vor Fluglärm in der Umgebung von Flugplätzen
 
 **Abkürzung:** FluLärmSchutzVerbG
 **Ausfertigungsdatum:** 2007-06-01

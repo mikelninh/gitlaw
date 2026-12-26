@@ -6,8 +6,7 @@
 
 ---
 
-## Erster Abschnitt: Erteilung der Vollstreckungsklausel
-zu gerichtlichen Entscheidungen und zu anderen Schuldtiteln
+## Erster Abschnitt: Erteilung der Vollstreckungsklausel zu gerichtlichen Entscheidungen und zu anderen Schuldtiteln
 
 ### § 1
 
@@ -40,6 +39,8 @@ Ist der Antrag begründet, so ordnet der Vorsitzende die Erteilung der Vollstrec
 ### § 7
 
 (1) Auf Grund der Anordnung des Vorsitzenden (§ 5) wird die Vollstreckungsklausel von dem Urkundsbeamten der Geschäftsstelle in folgender Form erteilt:
+
+"Gemäß der Anordnung des usw. (Bezeichnung des Vorsitzenden, des Gerichts und der Anordnung) ist die Zwangsvollstreckung aus usw. (Bezeichnung des Schuldtitels - § 1 Abs. 1 -) zugunsten des usw. (Bezeichnung des Gläubigers) zulässig."
 
 (2) Die Vollstreckungsklausel ist von dem Urkundsbeamten der Geschäftsstelle zu unterschreiben und mit dem Gerichtssiegel zu versehen. Sie ist entweder auf die Ausfertigung des Schuldtitels oder auf ein damit zu verbindendes Blatt zu setzen. Mit der Ausfertigung des Schuldtitels ist dessen Übersetzung (Artikel 10 Buchstaben a und d, Artikel 16 Abs. 2 des Vertrages) zu verbinden.
 
@@ -81,6 +82,8 @@ Solange eine mündliche Verhandlung nicht angeordnet ist, können auch zu Protok
 
 3. falls Beschwerde (§ 6 Abs. 2, § 11) eingelegt worden ist, nach Beendigung des Beschwerdeverfahrens
 
+entstanden sind.
+
 (2) Die Klage ist bei dem Landgericht zu erheben, das über die Erteilung der Vollstreckungsklausel entschieden hat.
 
 ### § 14
@@ -89,8 +92,7 @@ Solange eine mündliche Verhandlung nicht angeordnet ist, können auch zu Protok
 
 (2) Absatz 1 gilt nicht für die Vollstreckung einstweiliger Maßnahmen, einschließlich solcher, die auf eine Sicherung gerichtet sind.
 
-## Zweiter Abschnitt: Aufhebung oder Änderung der
-Vollstreckungsklausel
+## Zweiter Abschnitt: Aufhebung oder Änderung der Vollstreckungsklausel
 
 ### § 15
 
@@ -106,8 +108,7 @@ Vollstreckungsklausel
 
 (2) Für die Geltendmachung des Anspruchs ist das Landgericht ausschließlich zuständig, das über die Erteilung der Vollstreckungsklausel entschieden hat.
 
-## Dritter Abschnitt: Besondere Vorschriften für
-deutsche gerichtliche Entscheidungen
+## Dritter Abschnitt: Besondere Vorschriften für deutsche gerichtliche Entscheidungen
 
 ### § 17
 

@@ -1,5 +1,4 @@
-# Gesetz über die Aufnahme eines Kredits durch den Bund im Rahmen der von
-den Vereinigten Staaten gewährten Wirtschaftshilfe
+# Gesetz über die Aufnahme eines Kredits durch den Bund im Rahmen der von den Vereinigten Staaten gewährten Wirtschaftshilfe
 
 **Abkürzung:** KredAufnG
 **Ausfertigungsdatum:** 1952-05-23

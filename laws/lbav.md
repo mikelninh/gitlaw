@@ -30,6 +30,14 @@ Diese Verordnung regelt die Anerkennung von Berufsqualifikation als Befähigung 
 
 3. im Vergleich zu den Voraussetzungen, die nach Bundesrecht für den Erwerb der Laufbahnbefähigung zu erfüllen sind, keine wesentlichen Unterschiede aufweist.
 
+Weist die Berufsqualifikation im Vergleich zu den Voraussetzungen, die für den Erwerb der Laufbahnbefähigung zu erfüllen sind, wesentliche Unterschiede auf, muss die Antragstellerin oder der Antragsteller
+
+1. eine Eignungsprüfung (§ 6) bestanden haben,
+
+2. an einem Anpassungslehrgang (§ 7) erfolgreich teilgenommen haben oder
+
+3. eine Eignungsprüfung (§ 6) bestanden und an einem Anpassungslehrgang (§ 7) erfolgreich teilgenommen haben.
+
 (2) Hat die Antragstellerin oder der Antragsteller eine Tätigkeit im öffentlichen Dienst ausgeübt, die im Qualifikationsstaat nicht im Sinne des Artikels 3 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG reglementiert ist, wird die Berufsqualifikation nach Maßgabe des Absatzes 1 anerkannt, wenn die Antragstellerin oder der Antragsteller auf die Ausübung des betreffenden Berufs vorbereitet worden ist und
 
 1. die Tätigkeit innerhalb der letzten zehn Jahre ein Jahr lang ausgeübt worden ist oder
@@ -38,7 +46,13 @@ Diese Verordnung regelt die Anerkennung von Berufsqualifikation als Befähigung 
 
 (3) Einer Berufsqualifikation nach Absatz 1 sind gleichgestellt:
 
-1. eine Berufsqualifikation, die a)in einem Staat, der nicht in § 7 Absatz 1 Satz 1 Nummer 1 des Bundesbeamtengesetzes genannt ist, erworben worden ist undb)von einem Staat anerkannt worden ist, der in § 7 Absatz 1 Satz 1 Nummer 1 des Bundesbeamtengesetzes genannt ist,sofern die Antragstellerin oder der Antragsteller durch eine vom Anerkennungsstaat ausgestellte Bescheinigung nachweist, dass sie oder er den betreffenden Beruf drei Jahre lang im Anerkennungsstaat ausgeübt hat, sowie in einem Staat, der nicht in § 7 Absatz 1 Satz 1 Nummer 1 des Bundesbeamtengesetzes genannt ist, erworben worden ist und von einem Staat anerkannt worden ist, der in § 7 Absatz 1 Satz 1 Nummer 1 des Bundesbeamtengesetzes genannt ist,
+1. eine Berufsqualifikation, die
+
+a) in einem Staat, der nicht in § 7 Absatz 1 Satz 1 Nummer 1 des Bundesbeamtengesetzes genannt ist, erworben worden ist und
+
+b) von einem Staat anerkannt worden ist, der in § 7 Absatz 1 Satz 1 Nummer 1 des Bundesbeamtengesetzes genannt ist,
+
+sofern die Antragstellerin oder der Antragsteller durch eine vom Anerkennungsstaat ausgestellte Bescheinigung nachweist, dass sie oder er den betreffenden Beruf drei Jahre lang im Anerkennungsstaat ausgeübt hat, sowie
 
 2. eine in Artikel 12 der Richtlinie 2005/36/EG aufgeführte Berufsqualifikation.
 
@@ -49,6 +63,8 @@ Diese Verordnung regelt die Anerkennung von Berufsqualifikation als Befähigung 
 2. die Unterschiede zwischen der Tätigkeit im Qualifikationsstaat oder im Anerkennungsstaat und der Tätigkeit in der Laufbahn so groß sind, dass die Ausgleichsmaßnahmen nach Absatz 1 Nummer 2, 3 oder 4 einer Ausbildung für die Laufbahn gleichkäme, und
 
 3. sich die Tätigkeit, für die ein partieller Zugang beantragt wird, objektiv von anderen Tätigkeiten der Laufbahn trennen lässt.
+
+Aufgrund der Anerkennung der Befähigung nach Satz 1 kann die Antragstellerin oder der Antragsteller zur Ausübung einer bestimmten Tätigkeit der Laufbahn zugelassen werden.
 
 ### § 3 — Antrag
 
@@ -86,13 +102,23 @@ Diese Verordnung regelt die Anerkennung von Berufsqualifikation als Befähigung 
 
 1. die nachgewiesenen Ausbildungsinhalte erheblich von denen abweichen, die nach Bundesrecht für die Fachrichtung der Laufbahn vorgeschrieben sind, und die Kenntnis dieser Inhalte eine wesentliche Voraussetzung für den Erwerb der Laufbahnbefähigung ist, oder
 
-2. die Laufbahn eine oder mehrere Tätigkeiten umfasst, die im Qualifikationsstaat nicht Bestandteil des entsprechenden reglementierten Berufs sind, und wenn a)die Inhalte sich erheblich von denen unterscheiden, die von dem vorgelegten Befähigungs- oder Ausbildungsnachweis abgedeckt werden, undb)die Kenntnis dieser Inhalte eine wesentliche Voraussetzung für den Erwerb der Laufbahnbefähigung ist. die Inhalte sich erheblich von denen unterscheiden, die von dem vorgelegten Befähigungs- oder Ausbildungsnachweis abgedeckt werden, und die Kenntnis dieser Inhalte eine wesentliche Voraussetzung für den Erwerb der Laufbahnbefähigung ist.
+2. die Laufbahn eine oder mehrere Tätigkeiten umfasst, die im Qualifikationsstaat nicht Bestandteil des entsprechenden reglementierten Berufs sind, und wenn
+
+a) die Inhalte sich erheblich von denen unterscheiden, die von dem vorgelegten Befähigungs- oder Ausbildungsnachweis abgedeckt werden, und
+
+b) die Kenntnis dieser Inhalte eine wesentliche Voraussetzung für den Erwerb der Laufbahnbefähigung ist.
 
 (3) Bei einer Anerkennung für eine Laufbahn
 
 1. des einfachen und des mittleren Dienstes kann die Antragstellerin oder der Antragsteller zwischen einer Eignungsprüfung und einem Anpassungslehrgang wählen,
 
 2. des gehobenen und des höheren Dienstes kann die Antragstellerin oder der Antragsteller zwischen einer Eignungsprüfung und einem Anpassungslehrgang wählen, wenn der Befähigungsnachweis mindestens Artikel 11 Buchstabe c der Richtlinie 2005/36/EG entspricht.
+
+In den übrigen Fällen legt das Bundesverwaltungsamt oder die nach § 4 Absatz 2 beauftragte Behörde die Ausgleichsmaßnahme fest. Dabei können folgende Ausgleichsmaßnahmen festgelegt werden:
+
+1. bei einer Anerkennung für eine Laufbahn des gehobenen oder des höheren Dienstes eine Eignungsprüfung und ein Anpassungslehrgang, wenn der Befähigungsnachweis höchstens Artikel 11 Buchstabe a der Richtlinie 2005/36/EG entspricht,
+
+2. in den übrigen Fällen eine Eignungsprüfung oder ein Anpassungslehrgang.
 
 (4) Abweichend von Absatz 1 kann das Bundesverwaltungsamt oder die nach § 4 Absatz 2 beauftragte Behörde die Anerkennung einer Befähigung für eine Laufbahn des höheren Dienstes aufgrund eines Befähigungsnachweises, der nicht mindestens Artikel 11 Buchstabe b der Richtlinie 2005/36/EG entspricht, ablehnen.
 
@@ -146,7 +172,11 @@ Diese Verordnung regelt die Anerkennung von Berufsqualifikation als Befähigung 
 
 (3) Wird eine Ausgleichsmaßnahme festgelegt, muss die Begründung auch Aussagen dazu enthalten,
 
-1. welchem Qualifikationsniveau nach Artikel 11 der Richtlinie 2005/36/EG a)die für die Laufbahn zu fordernde Berufsqualifikation entspricht undb)die erworbene Berufsqualifikation entspricht, die für die Laufbahn zu fordernde Berufsqualifikation entspricht und die erworbene Berufsqualifikation entspricht,
+1. welchem Qualifikationsniveau nach Artikel 11 der Richtlinie 2005/36/EG
+
+a) die für die Laufbahn zu fordernde Berufsqualifikation entspricht und
+
+b) die erworbene Berufsqualifikation entspricht,
 
 2. weshalb wesentliche Unterschiede nicht durch Berufserfahrung, Zusatzqualifikationen oder Kenntnisse, Fähigkeiten und Kompetenzen, die außerhalb von formalen Bildungseinrichtungen erworben worden sind (§ 5 Absatz 1 Satz 2), ausgeglichen werden können.
 

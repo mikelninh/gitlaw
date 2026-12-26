@@ -57,12 +57,41 @@ Einsatzmedaille „Fluthilfe 2021“.
 
 4. Dienststelle/Einheit (gegebenenfalls Wohnanschrift)
 
+in Listenform bis spätestens 30. Juli 2023 zuzuleiten. Die Verleihungsvorschläge für Angehörige der Bundeswehr sind über das Anforderungstool Orden und Ehrenzeichen der Bundeswehr im Personalwirtschaftssystem zu stellen. Alle Vorgänge zur Verleihung des Ehrenzeichens sind vertraulich zu behandeln.
+
 (2) Die Verleihung wird nach Maßgabe der Listen gemäß Absatz 1 durch jeweiligen Erlass der Bundesministerin des Innern und für Heimat, der Bundesministerin der Verteidigung oder des Bundesministers für Digitales und Verkehr vollzogen.
 
 (3) Die Namen der Ausgezeichneten werden den Vorschlagsberechtigten unter Beifügung der Ehrenzeichen und der Verleihungsurkunden mitgeteilt. Diese veranlassen die Aushändigung der Auszeichnung in würdiger Form.
 
 ### Schlussformel
 
+Die Bundesministerin des Innern und für Heimat
+
+Die Bundesministerin der Verteidigung
+
+Der Bundesminister für Digitales und Verkehr
+
 ### (XXXX)
 
+(Fundstelle: BGBl. I 2022, 1497)
+
+| Im Namen der |  |
+| --- | --- |
+| Bundesrepublik Deutschland |  |
+| verleihe ich –––––––––––––––––––––––––––––––––––––––––––––––––––––––––––– |  |
+| als Dank und in Anerkennung für besonders aufopferungsvolle Hilfe bei der Rettung von Menschenleben, Abwehr von Gefahren und der Beseitigung von Schäden anlässlich der Hochwasserereignisse |  |
+| im Juli 2021 |  |
+| die |  |
+| Einsatzmedaille „Fluthilfe 2021“ |  |
+| Berlin, den |  |
+| Bonn, den |  |
+| Bundesministerin des Innern und für Heimat/der Verteidigung/ Bundesminister für Digitales und Verkehr |  |
+| Prägesiegel (Großes Bundessiegel) | Faksimile (Unterschrift) |
+
 ### (XXXX) — Fluthilfemedaille 2021
+
+(Fundstelle: BGBl. I 2022, 1498)
+
+| Vorderseite | Rückseite |
+| --- | --- |
+| [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |

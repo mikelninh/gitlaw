@@ -2,7 +2,7 @@
 
 **Abkürzung:** BKAmtZustAnO
 **Ausfertigungsdatum:** 2024-04-09
-**Stand:** Ersetzt AnO 2030-11-48-9 v. 12.2.2009 I 386 (BNDErnAnO 2009) u. AnO 2030-14-163 v. 12.2.2009 I 387 (BKWid/VtrAnO)
+**Hinweis:** Ersetzt AnO 2030-11-48-9 v. 12.2.2009 I 386 (BNDErnAnO 2009) u. AnO 2030-14-163 v. 12.2.2009 I 387 (BKWid/VtrAnO)
 
 ---
 
@@ -15,6 +15,8 @@ Nach
 – § 126 Absatz 3 Satz 2 und § 127 Absatz 3 Satz 1 des Bundesbeamtengesetzes vom 5. Februar 2009 (BGBl. I S. 160),
 
 – § 34 Absatz 5, § 42 Absatz 1 Satz 2 und § 84 Satz 2 des Bundesdisziplinargesetzes vom 9. Juli 2001 (BGBl. I S. 1510),
+
+ordnet der Chef des Bundeskanzleramtes an:
 
 ### § 1 — Ernennung und Entlassung
 

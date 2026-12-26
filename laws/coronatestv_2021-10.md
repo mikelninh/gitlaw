@@ -2,7 +2,8 @@
 
 **Abkürzung:** CoronaTestV 2021-10
 **Ausfertigungsdatum:** 2021-09-21
-**Stand:** Die V tritt gem. § 19 idF d. Art. 2 Nr. 7 V v. 29.11.2024 I Nr. 380 mit Ablauf des 31.12.2028 außer Kraft
+**Stand:** Zuletzt geändert durch Art. 2 V v. 29.11.2024 I Nr. 380
+**Hinweis:** Die V tritt gem. § 19 idF d. Art. 2 Nr. 7 V v. 29.11.2024 I Nr. 380 mit Ablauf des 31.12.2028 außer Kraft; Die Geltung dieser V ist durch § 19 Abs. 1 idF d. Art. 1 Nr. 8 V v. 12.11.2021 BAnz AT 12.11.2021 V1, d. Art. 2 Nr. 9 V v. 16.12.2021 BAnz AT 17.12.2021 V1, d. Art. 1 Nr. 9 V v. 29.3.2022 BAnz AT 30.03.2022 V1 u. d. Art. 1 Nr. 9 V v. 29.06.2022 BAnz AT 29.06.2022 V1 über den 31.12.2021 hinaus bis zum Ablauf des 25.11.2022 verlängert worden; die Geltung der V ist durch § 19 idF d. Art. 1 Nr. 11 V v. 24.11.2022 BAnz AT 24.11.2022 V2 u. d. Art. 2 Nr. 7 V v. 29.11.2024 I Nr. 380 über den 25.11.2022 hinaus bis zum Ablauf des 31.12.2028 verlängert worden; Ersetzt V 860-5-75 v. 24.6.2021 BAnz AT 25.06.2021 V1 (CoronaTestV 2021-07)
 
 ---
 
@@ -10,9 +11,9 @@
 
 Das Bundesministerium für Gesundheit verordnet auf Grund
 
-–
+– des § 20i Absatz 3 Satz 2 Nummer 1 Buchstabe b und Nummer 2, Satz 3, 9, 12, 13, 15 des Fünften Buches Sozialgesetzbuch, dessen Absatz 3 Satz 3, 14 bis 17 zuletzt durch Artikel 2a Nummer 1 des Gesetzes vom 28. Mai 2021 (BGBl. I S. 1174) geändert worden ist, nach Anhörung des Spitzenverbandes Bund der Krankenkassen, der Kassenärztlichen Bundesvereinigung und des Verbands der Privaten Krankenversicherung und
 
-–
+– des § 24 Satz 3 Nummer 2, Satz 4 und 5 des Infektionsschutzgesetzes, der durch Artikel 1 Nummer 15 Buchstabe b des Gesetzes vom 18. November 2020 (BGBl. I S. 2397) neu gefasst worden ist:
 
 ### Inhaltsübersicht
 
@@ -44,35 +45,39 @@ Das Bundesministerium für Gesundheit verordnet auf Grund
 
 (4) Die nach § 6 Absatz 1 der Coronavirus-Testverordnung in der bis zum 28. Februar 2023 geltenden Fassung berechtigten Leistungserbringer sind verpflichtet, die von der Kassenärztlichen Bundesvereinigung nach Absatz 6 Nummer 1 festgelegten Angaben in den Abrechnungsunterlagen auftragsbezogen zu dokumentieren und monatlich spätestens bis zum Ende des dritten auf den Abrechnungszeitraum folgenden Monats an die Kassenärztlichen Vereinigungen zu übermitteln. Die zu übermittelnden Angaben dürfen keinen Bezug zu der getesteten Person aufweisen. Vertragsärztliche Leistungserbringer können für die Abrechnung von Leistungen nach den §§ 11 und 12 den Abrechnungsweg über den Datensatz KVDT nutzen. Die erforderlichen Angaben sind elektronisch zu übermitteln. Vertragsärztliche Leistungserbringer, die den Abrechnungsweg über den Datensatz KVDT nutzen, übermitteln quartalsweise. Abweichend von Satz 1 sind Leistungen, die bis zum 30. November 2022 erbracht worden sind, bis spätestens zum Ablauf des 31. Januar 2023 abzurechnen. Die Abrechnung von Leistungen nach den §§ 9 bis 12 ist nach Ablauf der Fristen nach den Sätzen 1 und 6 ausgeschlossen.
 
-(5) Die nach § 6 Absatz 1 der Coronavirus-Testverordnung in der bis zum 28. Februar 2023 geltenden Fassung berechtigten Leistungserbringer und die sonstigen abrechnenden Stellen haben die nach Absatz 4 in Verbindung mit Absatz 6 Nummer 1 zu dokumentierenden Angaben und die für den Nachweis der korrekten Durchführung und Abrechnung notwendige Auftrags- und Leistungsdokumentation bis zum 31. Dezember 2028 unverändert zu speichern oder aufzubewahren. Zur Auftrags- und Leistungsdokumentation zählen soweit erforderlich insbesondere Das Nähere zur Auftrags- und Leistungsdokumentation, insbesondere von welchen einzelnen Angaben nach Satz 2 Nummer 1 bis 9 in den jeweiligen Fällen ganz oder teilweise abgesehen werden kann, regelt die Kassenärztliche Bundesvereinigung in ihren Vorgaben nach Absatz 6 Nummer 1. Das Ergebnis der Testung nach Satz 2 Nummer 5 und der Nachweis nach Satz 2 Nummer 7 sind abweichend von Satz 1 bis zum 31. Dezember 2023 unverändert zu speichern oder aufzubewahren.
+(5) Die nach § 6 Absatz 1 der Coronavirus-Testverordnung in der bis zum 28. Februar 2023 geltenden Fassung berechtigten Leistungserbringer und die sonstigen abrechnenden Stellen haben die nach Absatz 4 in Verbindung mit Absatz 6 Nummer 1 zu dokumentierenden Angaben und die für den Nachweis der korrekten Durchführung und Abrechnung notwendige Auftrags- und Leistungsdokumentation bis zum 31. Dezember 2028 unverändert zu speichern oder aufzubewahren. Zur Auftrags- und Leistungsdokumentation zählen soweit erforderlich insbesondere
 
-1.
+1. bei nach § 6 Absatz 1 Nummer 2 der Coronavirus-Testverordnung in der bis zum 28. Februar 2023 geltenden Fassung beauftragten Leistungserbringern der Nachweis der Beauftragung,
 
-2.
+2. bei Leistungen nach § 4a der Coronavirus-Testverordnung in der bis zum 28. Februar 2023 geltenden Fassung die Öffnungszeiten des Leistungserbringers je Tag und die Anzahl der Tests durchführenden Personen je Tag,
 
-3.
+3. bei der Abrechnung von Leistungen nach § 12 Absatz 3 das einrichtungs- oder unternehmensbezogene Testkonzept und für jede abgerechnete Leistung die Unterschrift der die Testung durchführenden Person,
 
-4.
+4. bei der Abrechnung von Sachkosten nach § 11 der Kaufvertrag oder die Rechnung oder bei unentgeltlicher Bereitstellung einen Nachweis des Bezugs,
 
-5.
+5. für jede durchgeführte Testung der Vorname, der Familienname, das Geburtsdatum und die Anschrift der getesteten Person, die Art der Leistung, der Testgrund nach den §§ 2 bis 4b der Coronavirus-Testverordnung in der bis zum 28. Februar 2023 geltenden Fassung, der Tag, die Uhrzeit, das Ergebnis der Testung und der Mitteilungsweg an die getestete Person,
 
-6.
+6. bei Durchführung eines PoC-Antigen-Tests oder eines Antigen-Tests zur Eigenanwendung die individuelle Test-ID gemäß der Marktübersicht des Bundesamtes für Arzneimittel und Medizinprodukte nach § 1 Absatz 1 Satz 6 der Coronavirus-Testverordnung in der bis zum 28. Februar 2023 geltenden Fassung,
 
-7.
+7. bei einem positiven Testergebnis ein Nachweis der Meldung an das zuständige Gesundheitsamt,
 
-8.
+8. die schriftliche oder elektronische Bestätigung der getesteten Person oder ihres gesetzlichen Vertreters über die Durchführung des Tests,
 
-9.
+9. bei der Abrechnung von Leistungen nach § 4a Absatz 1 Nummer 6 und 7 der Coronavirus-Testverordnung in der bis zum 24. November 2022 geltenden Fassung, die bis zum 24. November 2022 erbracht wurden, für jede durchgeführte Testung die Selbstauskunft nach § 6 Absatz 3 Nummer 5.
 
-(6) Die Kassenärztliche Bundesvereinigung legt spätestens bis zum 9. Dezember 2022 im Benehmen mit den maßgeblichen Verbänden der Ärzte und Einrichtungen, die Leistungen der Labordiagnostik erbringen, dem Deutschen Städte- und Gemeindebund, dem Deutschen Städtetag und dem Deutschen Landkreistag das Nähere fest über Die Kassenärztliche Bundesvereinigung passt die in Satz 1 genannten Festlegungen bis zum 31. Dezember 2024 an die durch die Dritte Verordnung zur Änderung der Coronavirus-Impfverordnung und der Coronavirus-Testverordnung vom 29. November 2024 (BGBl. 2024 I Nr. 380) bewirkten Änderungen dieser Verordnung an.
+Das Nähere zur Auftrags- und Leistungsdokumentation, insbesondere von welchen einzelnen Angaben nach Satz 2 Nummer 1 bis 9 in den jeweiligen Fällen ganz oder teilweise abgesehen werden kann, regelt die Kassenärztliche Bundesvereinigung in ihren Vorgaben nach Absatz 6 Nummer 1. Das Ergebnis der Testung nach Satz 2 Nummer 5 und der Nachweis nach Satz 2 Nummer 7 sind abweichend von Satz 1 bis zum 31. Dezember 2023 unverändert zu speichern oder aufzubewahren.
 
-1.
+(6) Die Kassenärztliche Bundesvereinigung legt spätestens bis zum 9. Dezember 2022 im Benehmen mit den maßgeblichen Verbänden der Ärzte und Einrichtungen, die Leistungen der Labordiagnostik erbringen, dem Deutschen Städte- und Gemeindebund, dem Deutschen Städtetag und dem Deutschen Landkreistag das Nähere fest über
 
-2.
+1. die von den Leistungserbringern für die Abrechnung und für Zwecke des § 16 an die Kassenärztlichen Vereinigungen zu übermittelnden Angaben und die für den Nachweis der korrekten Abrechnung notwendigen Auftrags- und Leistungsdokumentation,
 
-3.
+2. die Form der Abrechnungsunterlagen,
 
-4.
+3. die Erfüllung der Pflichten der nach § 6 Absatz 1 der Coronavirus-Testverordnung in der bis zum 28. Februar 2023 geltenden Fassung berechtigten Leistungserbringer und der sonstigen abrechnenden Stellen und
+
+4. die Erfüllung der Pflichten der Kassenärztlichen Vereinigungen.
+
+Die Kassenärztliche Bundesvereinigung passt die in Satz 1 genannten Festlegungen bis zum 31. Dezember 2024 an die durch die Dritte Verordnung zur Änderung der Coronavirus-Impfverordnung und der Coronavirus-Testverordnung vom 29. November 2024 (BGBl. 2024 I Nr. 380) bewirkten Änderungen dieser Verordnung an.
 
 (7) Die Kassenärztliche Bundesvereinigung legt spätestens bis zum 26. Februar 2022 im Benehmen mit den maßgeblichen Verbänden der Ärzte und Einrichtungen, die Leistungen der Labordiagnostik erbringen, dem Deutschen Städte- und Gemeindebund, dem Deutschen Städtetag und dem Deutschen Landkreistag Form und Inhalt des von allen Leistungserbringern für die Labordiagnostik zu verwendenden Vordrucks bundeseinheitlich fest. Im Vordruck ist insbesondere nach der Art der Testung, den in den §§ 2 bis 4b der Coronavirus-Testverordnung in der bis zum 28. Februar 2023 geltenden Fassung genannten Fällen und in den Fällen der §§ 3 und 4 der Coronavirus-Testverordnung in der bis zum 28. Februar 2023 geltenden Fassung danach zu differenzieren, welcher Art einer Einrichtung oder eines Unternehmens der Anspruch auf Testung einer zu testenden Person zuzuordnen ist. Der Vordruck soll elektronisch ausgestaltet werden.
 
@@ -84,19 +89,23 @@ Das Bundesministerium für Gesundheit verordnet auf Grund
 
 ### § 7a — Abrechnungsprüfung
 
-(1) Die Kassenärztliche Vereinigung prüft die Plausibilität der Abrechnungen bezogen auf den jeweiligen Leistungserbringer und die jeweilige sonstige abrechnende Stelle nach § 7, einschließlich der abgerechneten Sachkosten nach § 11 und der Kosten nach § 13. Abweichend von Satz 1 prüft die Kassenärztliche Vereinigung die Abrechnungen in Bezug auf die ab dem Monat Juli 2022 erbrachten Leistungen nach § 4a der Coronavirus-Testverordnung in der bis zum 28. Februar 2023 geltenden Fassung ausschließlich auf Die Kassenärztliche Vereinigung leitet die nach § 7 Absatz 4 Satz 1 in Verbindung mit Absatz 6 Nummer 1 übermittelten Angaben zu den ab dem Monat Juli 2022 erbrachten Leistungen nach § 4a der Coronavirus-Testverordnung in der bis zum 28. Februar 2023 geltenden Fassung monatlich über die Kassenärztliche Bundesvereinigung an das Robert Koch-Institut zum Zweck der Durchführung einer Analyse nach Absatz 1a weiter.
+(1) Die Kassenärztliche Vereinigung prüft die Plausibilität der Abrechnungen bezogen auf den jeweiligen Leistungserbringer und die jeweilige sonstige abrechnende Stelle nach § 7, einschließlich der abgerechneten Sachkosten nach § 11 und der Kosten nach § 13. Abweichend von Satz 1 prüft die Kassenärztliche Vereinigung die Abrechnungen in Bezug auf die ab dem Monat Juli 2022 erbrachten Leistungen nach § 4a der Coronavirus-Testverordnung in der bis zum 28. Februar 2023 geltenden Fassung ausschließlich auf
 
-1.
+1. die rechnerische Richtigkeit der erforderlichen Angaben in den Abrechnungsunterlagen nach § 7 Absatz 4 Satz 1 in Verbindung mit Absatz 6 Nummer 1,
 
-2.
+2. die Einhaltung der erforderlichen Form nach § 7 Absatz 6 Nummer 2 und
 
-3.
+3. die Vollständigkeit der erforderlichen Angaben in den Abrechnungsunterlagen nach § 7 Absatz 4 Satz 1.
 
-(1a) Im Rahmen seiner Aufgaben nach § 4 Absatz 1 Satz 2 und Absatz 2 Nummer 3 Buchstabe d des Infektionsschutzgesetzes analysiert das Robert Koch-Institut im Hinblick auf die nach § 4a der Coronavirus-Testverordnung in der bis zum 28. Februar 2023 geltenden Fassung durchgeführten Testungen die von der Kassenärztlichen Vereinigung nach Absatz 1 Satz 3 übermittelten Daten. Die durch das Robert Koch-Institut durchzuführende Analyse kann insbesondere umfassen Das Robert Koch-Institut ist befugt, die ihm nach Absatz 1 Satz 3 und nach § 7 Absatz 10 Satz 3 übermittelten Daten zum Zweck der Identifikation von Auffälligkeiten nach diesem Absatz zu verarbeiten. Es unterrichtet die nach Landesrecht zuständigen Stellen und die zuständige Kassenärztliche Vereinigung, wenn sich aus den Analysen Auffälligkeiten hinsichtlich der Abrechnungen ergeben.
+Die Kassenärztliche Vereinigung leitet die nach § 7 Absatz 4 Satz 1 in Verbindung mit Absatz 6 Nummer 1 übermittelten Angaben zu den ab dem Monat Juli 2022 erbrachten Leistungen nach § 4a der Coronavirus-Testverordnung in der bis zum 28. Februar 2023 geltenden Fassung monatlich über die Kassenärztliche Bundesvereinigung an das Robert Koch-Institut zum Zweck der Durchführung einer Analyse nach Absatz 1a weiter.
 
-1.
+(1a) Im Rahmen seiner Aufgaben nach § 4 Absatz 1 Satz 2 und Absatz 2 Nummer 3 Buchstabe d des Infektionsschutzgesetzes analysiert das Robert Koch-Institut im Hinblick auf die nach § 4a der Coronavirus-Testverordnung in der bis zum 28. Februar 2023 geltenden Fassung durchgeführten Testungen die von der Kassenärztlichen Vereinigung nach Absatz 1 Satz 3 übermittelten Daten. Die durch das Robert Koch-Institut durchzuführende Analyse kann insbesondere umfassen
 
-2.
+1. die Identifikation von statistischen Auffälligkeiten im Hinblick auf die Zahl der erbrachten Testungen, die Zahl der positiven Testergebnisse sowie die angegebenen Testgründe bezogen auf den jeweiligen Leistungserbringer und die jeweilige sonstige abrechnende Stelle nach § 7 mittels graphischer und analytischer Verfahren oder
+
+2. den Abgleich der Daten mit epidemiologischen und soziodemographischen Daten, um Auffälligkeiten insbesondere im Hinblick auf den Testgrund zu identifizieren.
+
+Das Robert Koch-Institut ist befugt, die ihm nach Absatz 1 Satz 3 und nach § 7 Absatz 10 Satz 3 übermittelten Daten zum Zweck der Identifikation von Auffälligkeiten nach diesem Absatz zu verarbeiten. Es unterrichtet die nach Landesrecht zuständigen Stellen und die zuständige Kassenärztliche Vereinigung, wenn sich aus den Analysen Auffälligkeiten hinsichtlich der Abrechnungen ergeben.
 
 (1b) Auf der Grundlage der Unterrichtung durch das Robert Koch-Institut nach Absatz 1a führen die nach Landesrecht zuständigen Stellen gezielt eine vertiefte Prüfung der ordnungsgemäßen Durchführung und Abrechnung der Testungen nach § 4a der Coronavirus-Testverordnung in der bis zum 28. Februar 2023 geltenden Fassung bezogen auf den jeweiligen Leistungserbringer oder die jeweilige sonstige abrechnende Stelle nach § 7 unter Einbeziehung der lokalen Dokumentation durch. Für die Durchführung der Prüfung sind die Leistungserbringer und die sonstigen abrechnenden Stellen nach § 7 verpflichtet, den nach Landesrecht zuständigen Stellen auf Verlangen alle Auskünfte zu erteilen und Dokumentationen zur Verfügung zu stellen, die für die Prüfung erforderlich sind; hierzu zählt insbesondere die Leistungsdokumentation nach § 7 Absatz 5. Die nach Landesrecht zuständigen Stellen sind befugt, die Daten nach Satz 2 für Zwecke der Prüfung nach Satz 1 zu verarbeiten. Sie haben die Kassenärztliche Vereinigung über den Umfang der nicht oder nicht ordnungsgemäß erbrachten Leistungen nach § 4a der Coronavirus-Testverordnung in der bis zum 28. Februar 2023 geltenden Fassung zu unterrichten. Sie sollen die Staatsanwaltschaft unterrichten, wenn die Prüfung ergibt, dass ein Anfangsverdacht auf strafbare Handlungen mit nicht nur geringfügiger Bedeutung besteht.
 
@@ -108,17 +117,19 @@ Das Bundesministerium für Gesundheit verordnet auf Grund
 
 (5) Während einer Prüfung nach Absatz 1, Absatz 1b oder Absatz 2 können Auszahlungen der Beträge nach § 14 Absatz 1 Satz 5 durch die Kassenärztliche Vereinigung ausgesetzt werden. Die Leistungserbringer und die sonstigen abrechnenden Stellen nach den §§ 7 und 13 haben die abgerechnete und ausgezahlte Vergütung an die Kassenärztliche Vereinigung zurückzuerstatten, soweit im Rahmen der Prüfung nach Absatz 1, Absatz 1b oder Absatz 2 festgestellt wird, dass die Vergütung zu Unrecht gewährt wurde. Die Vergütung wurde zu Unrecht gewährt, wenn die abgerechneten Leistungen nicht oder nicht ordnungsgemäß erbracht worden sind, die entsprechenden Dokumentationspflichten nicht vollständig erfüllt worden sind oder die geltend gemachten Kosten nicht den tatsächlichen Kosten entsprochen haben. Der Leistungserbringer trägt für die ordnungsgemäße Leistungserbringung und die korrekte Abrechnung der Kosten einschließlich der Erfüllung der jeweiligen Dokumentationspflichten die Darlegungs- und Beweislast. Die Kassenärztliche Vereinigung macht Rückzahlungsansprüche durch Bescheid geltend oder kann den sich ergebenden Rückerstattungsbetrag mit weiteren Forderungen der Leistungserbringer und der jeweiligen sonstigen abrechnenden Stelle nach §§ 7 und 13 verrechnen. Die Kassenärztliche Vereinigung zahlt die Rückerstattungsbeträge und die nach Abschluss einer Prüfung nach Absatz 1, Absatz 1b oder Absatz 2 nicht ausgezahlten Beträge nach Satz 1 an die Liquiditätsreserve des Gesundheitsfonds.
 
-(6) Zum Zweck der gegenseitigen Information über Tatsachen mit Bedeutung für die Beauftragung und die Aufhebung der Beauftragung sowie für die Abrechnungsprüfung wirken die zuständigen Stellen des öffentlichen Gesundheitsdienstes mit den Kassenärztlichen Vereinigungen zusammen. Im Rahmen eines regelmäßigen Austauschs unterrichten Zum Zweck der gegenseitigen Information können die zuständigen Stellen des öffentlichen Gesundheitsdienstes und die Kassenärztlichen Vereinigungen einander auch personenbezogene Daten übermitteln, soweit dies zum Zweck der Beauftragung, der Aufhebung der Beauftragung oder der Abrechnungsprüfung erforderlich ist.
+(6) Zum Zweck der gegenseitigen Information über Tatsachen mit Bedeutung für die Beauftragung und die Aufhebung der Beauftragung sowie für die Abrechnungsprüfung wirken die zuständigen Stellen des öffentlichen Gesundheitsdienstes mit den Kassenärztlichen Vereinigungen zusammen. Im Rahmen eines regelmäßigen Austauschs unterrichten
 
-1.
+1. die zuständigen Stellen des öffentlichen Gesundheitsdienstes die Kassenärztlichen Vereinigungen insbesondere über
 
-a)
+a) die Testkapazität eines beauftragten Leistungserbringers je Standort auf der Grundlage der Mitteilung nach § 6 Absatz 2 Satz 1 Nummer 3 der Coronavirus-Testverordnung in der bis zum 28. Februar 2023 geltenden Fassung,
 
-b)
+b) die Anzahl der durchgeführten Testungen nach § 4a der Coronavirus-Testverordnung in der bis zum 28. Februar 2023 geltenden Fassung und der positiven Testergebnisse je Standort auf der Grundlage der Mitteilungen nach § 7 Absatz 10 Satz 1,
 
-c)
+c) eine dauerhafte oder vorübergehende Betriebseinstellung sowie die erneute Aufnahme des Betriebs nach einer vorübergehenden Betriebseinstellung,
 
-2.
+2. die Kassenärztlichen Vereinigungen die zuständigen Stellen des öffentlichen Gesundheitsdienstes insbesondere über die Durchführung und die Ergebnisse der Abrechnungsprüfungen.
+
+Zum Zweck der gegenseitigen Information können die zuständigen Stellen des öffentlichen Gesundheitsdienstes und die Kassenärztlichen Vereinigungen einander auch personenbezogene Daten übermitteln, soweit dies zum Zweck der Beauftragung, der Aufhebung der Beauftragung oder der Abrechnungsprüfung erforderlich ist.
 
 ### § 7b — Abrechnung der Leistungen der Apotheken bei der Erstellung des COVID-19-Genesenenzertifikates nach § 22a Absatz 6 des Infektionsschutzgesetzes
 
@@ -132,7 +143,7 @@ c)
 
 ### § 8 — Verwaltungskostenersatz der Kassenärztlichen Vereinigungen
 
-Die Kassenärztlichen Vereinigungen behalten für den Aufwand der Beschaffung und Verteilung des zu verwendenden Vordrucks sowie der Abrechnung von Leistungen von Leistungserbringern nach dieser Verordnung einen Verwaltungskostensatz in Höhe von 0,7 Prozent des jeweiligen Gesamtbetrags der Abrechnungen abzüglich der Sachkosten nach § 11 ein. Für Leistungserbringer und sonstige abrechnende Stellen, die nicht Mitglied dieser Kassenärztlichen Vereinigung sind und noch keine Leistungen ihr gegenüber abgerechnet haben, behalten die Kassenärztlichen Vereinigungen einen Verwaltungskostensatz bis zum 30. April 2022 in Höhe von 3,5 Prozent und ab dem 1. Mai 2022 in Höhe von 2,5 Prozent des Gesamtbetrags der Abrechnungen abzüglich der Sachkosten nach § 11 ein. Für die Abrechnung der Sachkosten nach § 11 werden den Kassenärztlichen Vereinigungen Verwaltungskosten in Höhe von 1,6 Prozent des Gesamtbetrags der Abrechnungen durch das Bundesamt für Soziale Sicherung erstattet.
+Die Kassenärztlichen Vereinigungen behalten für den Aufwand der Beschaffung und Verteilung des zu verwendenden Vordrucks sowie der Abrechnung von Leistungen von Leistungserbringern nach dieser Verordnung einen Verwaltungskostensatz in Höhe von 0,7 Prozent des jeweiligen Gesamtbetrags der Abrechnungen abzüglich der Sachkosten nach § 11 ein. Für Leistungserbringer und sonstige abrechnende Stellen, die nicht Mitglied dieser Kassenärztlichen Vereinigung sind und noch keine Leistungen ihr gegenüber abgerechnet haben, behalten die Kassenärztlichen Vereinigungen einen Verwaltungskostensatz bis zum 30. April 2022 in Höhe von 3,5 Prozent und ab dem 1. Mai 2022 in Höhe von 2,5 Prozent des Gesamtbetrags der Abrechnungen abzüglich der Sachkosten nach § 11 ein. Für die Abrechnung der Sachkosten nach § 11 werden den Kassenärztlichen Vereinigungen Verwaltungskosten in Höhe von 1,6 Prozent des Gesamtbetrags der Abrechnungen durch das Bundesamt für Soziale Sicherung erstattet.
 
 ### § 9 — Vergütung von Leistungen der Diagnostik mittels Nukleinsäurenachweis
 
@@ -178,25 +189,27 @@ An die nach § 6 Absatz 1 der Coronavirus-Testverordnung in der bis zum 28. Febr
 
 ### § 14 — Verfahren für die Zahlung aus der Liquiditätsreserve des Gesundheitsfonds
 
-(1) Jede Kassenärztliche Vereinigung übermittelt monatlich oder quartalsweise, letztmalig bis zum 15. November 2023, folgende Angaben an das Bundesamt für Soziale Sicherung und an die jeweilige oberste Landesgesundheitsbehörde: Sachliche oder rechnerische Fehler in den nach Satz 1 übermittelten Angaben sind durch die jeweilige Kassenärztliche Vereinigung in der nächsten Übermittlung zu berichtigen; sachliche oder rechnerische Fehler in den letztmalig übermittelten Angaben sind bis zum 15. Dezember 2023 zu berichtigen. Jede Kassenärztliche Vereinigung kann Änderungen von nach den Sätzen 1 und 2 übermittelten Angaben bis zum 31. Oktober 2028 an das Bundesamt für Soziale Sicherung und an die jeweilige oberste Landesgesundheitsbehörde übermitteln, soweit diese Änderungen der bis zu den in den Sätzen 1 und 2 genannten Zeitpunkten übermittelten Angaben aus der Berücksichtigung von Beträgen resultieren, die mittels einer rechtskräftigen gerichtlichen Entscheidung oder eines gerichtlichen Vergleichs belegt werden; dies gilt nicht für Angaben zur Höhe der Verwaltungskosten nach § 8 Satz 3. Sachliche oder rechnerische Fehler in den nach Satz 3 übermittelten Angaben sind bis zum 30. November 2028 zu berichtigen. Das Bundesamt für Soziale Sicherung zahlt die nach den Sätzen 1 bis 4 übermittelten Beträge aus der Liquiditätsreserve des Gesundheitsfonds an die jeweilige Kassenärztliche Vereinigung.
+(1) Jede Kassenärztliche Vereinigung übermittelt monatlich oder quartalsweise, letztmalig bis zum 15. November 2023, folgende Angaben an das Bundesamt für Soziale Sicherung und an die jeweilige oberste Landesgesundheitsbehörde:
 
-1.
+1. den Gesamtbetrag der sich nach § 7 Absatz 1 in Verbindung mit den §§ 9 und 10 ergebenden Abrechnung,
 
-2.
+2. den Gesamtbetrag der sich nach § 7 Absatz 1 in Verbindung mit § 11 ergebenden Abrechnung,
 
-3.
+3. den Gesamtbetrag der sich nach § 7 Absatz 2 ergebenden Abrechnung,
 
-4.
+4. den Gesamtbetrag der sich nach § 7 Absatz 3 ergebenden Abrechnung mit Ausnahme des Betrages nach Nummer 5,
 
-5.
+5. den Gesamtbetrag der Abrechnung nach § 7 Absatz 3 in Verbindung mit § 12 Absatz 3 Satz 1,
 
-6.
+6. den Gesamtbetrag der für die Errichtung und den Betrieb von Testzentren durch den öffentlichen Gesundheitsdienst abgerechneten Kosten,
 
-7.
+7. den Gesamtbetrag der für die Errichtung und den Betrieb von Testzentren durch die nach § 6 Absatz 1 Satz 1 Nummer 2 der Coronavirus-Testverordnung in der bis zum 30. Juni 2021 geltenden Fassung als Testzentrum beauftragten Dritten abgerechneten Kosten,
 
-8.
+8. den Gesamtbetrag der für die Errichtung und den Betrieb von Testzentren durch die Kassenärztliche Vereinigung abgerechneten Kosten und
 
-9.
+9. die Höhe der Verwaltungskosten nach § 8 Satz 3.
+
+Sachliche oder rechnerische Fehler in den nach Satz 1 übermittelten Angaben sind durch die jeweilige Kassenärztliche Vereinigung in der nächsten Übermittlung zu berichtigen; sachliche oder rechnerische Fehler in den letztmalig übermittelten Angaben sind bis zum 15. Dezember 2023 zu berichtigen. Jede Kassenärztliche Vereinigung kann Änderungen von nach den Sätzen 1 und 2 übermittelten Angaben bis zum 31. Oktober 2028 an das Bundesamt für Soziale Sicherung und an die jeweilige oberste Landesgesundheitsbehörde übermitteln, soweit diese Änderungen der bis zu den in den Sätzen 1 und 2 genannten Zeitpunkten übermittelten Angaben aus der Berücksichtigung von Beträgen resultieren, die mittels einer rechtskräftigen gerichtlichen Entscheidung oder eines gerichtlichen Vergleichs belegt werden; dies gilt nicht für Angaben zur Höhe der Verwaltungskosten nach § 8 Satz 3. Sachliche oder rechnerische Fehler in den nach Satz 3 übermittelten Angaben sind bis zum 30. November 2028 zu berichtigen. Das Bundesamt für Soziale Sicherung zahlt die nach den Sätzen 1 bis 4 übermittelten Beträge aus der Liquiditätsreserve des Gesundheitsfonds an die jeweilige Kassenärztliche Vereinigung.
 
 (2) Das Bundesamt für Soziale Sicherung bestimmt das Nähere zu dem Verfahren der Übermittlung nach Absatz 1 Satz 1 bis 4, zu dem Verfahren der Zahlungen aus der Liquiditätsreserve des Gesundheitsfonds nach Absatz 1 Satz 5 und zu dem Verfahren der Rückzahlungen an die Liquiditätsreserve des Gesundheitsfonds nach § 7a Absatz 5 Satz 6.
 
@@ -216,23 +229,25 @@ An die nach § 6 Absatz 1 der Coronavirus-Testverordnung in der bis zum 28. Febr
 
 ### § 16 — Transparenz
 
-(1) Die Kassenärztlichen Vereinigungen haben dem Bundesministerium für Gesundheit und dem Spitzenverband Bund der Krankenkassen jeden Monat, letztmalig im Monat April des Jahres 2023, über die Kassenärztliche Bundesvereinigung folgende Angaben zu übermitteln: Die Angaben nach Satz 1 Nummer 1 und 3 sind nach den Vorgaben des § 7 Absatz 6 und 7 zu differenzieren.
+(1) Die Kassenärztlichen Vereinigungen haben dem Bundesministerium für Gesundheit und dem Spitzenverband Bund der Krankenkassen jeden Monat, letztmalig im Monat April des Jahres 2023, über die Kassenärztliche Bundesvereinigung folgende Angaben zu übermitteln:
 
-1.
+1. die Anzahl der nach § 7 Absatz 1 abgerechneten Leistungen, differenziert nach den §§ 9 bis 11, und den jeweiligen Gesamtbetrag der Abrechnung,
 
-2.
+2. die Anzahl der nach § 7 Absatz 2 abgerechneten PoC-Antigen-Tests und Antigen-Tests zur Eigenanwendung und den Gesamtbetrag der Abrechnung,
 
-3.
+3. die Anzahl der nach § 7 Absatz 3 abgerechneten Leistungen und den Gesamtbetrag der Abrechnung mit Ausnahme der Angaben nach Nummer 4,
 
-4.
+4. die Anzahl der nach § 7 Absatz 3 in Verbindung mit § 12 Absatz 3 Satz 1 abgerechneten Leistungen und den Gesamtbetrag der Abrechnung,
 
-5.
+5. die vom öffentlichen Gesundheitsdienst je Testzentrum abgerechneten Kosten einschließlich der Postleitzahl des jeweiligen Standortes oder den Gesamtbetrag der Abrechnung nach § 13 Absatz 5 Satz 3,
 
-6.
+6. die von als Testzentrum beauftragten Dritten je Testzentrum abgerechneten Kosten einschließlich der Postleitzahl des jeweiligen Standortes oder den Gesamtbetrag der Abrechnung nach § 13 Absatz 5 Satz 3,
 
-7.
+7. die von der Kassenärztlichen Vereinigung je Testzentrum abgerechneten Kosten einschließlich der Postleitzahl des jeweiligen Standortes und
 
-8.
+8. die Höhe der Verwaltungskosten nach § 8 Satz 3.
+
+Die Angaben nach Satz 1 Nummer 1 und 3 sind nach den Vorgaben des § 7 Absatz 6 und 7 zu differenzieren.
 
 (2) Die Kassenärztlichen Vereinigungen übermitteln zudem die Daten gemäß § 16 der Coronavirus-Testverordnung in der bis zum 10. Oktober 2021 geltenden Fassung, soweit diese Übermittlungen noch nicht erfolgt sind.
 
@@ -240,31 +255,33 @@ An die nach § 6 Absatz 1 der Coronavirus-Testverordnung in der bis zum 28. Febr
 
 (4) Die Kassenärztlichen Vereinigungen haben dem Bundesministerium für Gesundheit einmal im Quartal, letztmalig im Monat April des Jahres 2023, über die Kassenärztliche Bundesvereinigung einen Bericht über die Abrechnungsprüfungen nach § 7a zu übermitteln. Der Bericht muss insbesondere folgende Angaben enthalten:
 
-1.
+1. Angaben zur Anzahl der Abrechnungsprüfungen,
 
-2.
+2. Angaben zu den häufigsten Gründen für die Durchführung von Abrechnungsprüfungen,
 
-3.
+3. Angaben zur Anzahl der Verfahren, in denen Rückzahlungsbeträge nach § 7a Absatz 5 Satz 5 mit weiteren Forderungen verrechnet worden sind,
 
-4.
+4. Angaben zur Höhe der nach § 7 Absatz 5 Satz 5 verrechneten Rückzahlungsbeträge und
 
-5.
+5. Angaben zu den Gründen für die Rückzahlung von Beträgen an die Liquiditätsreserve des Gesundheitsfonds.
 
-(5) Die Kassenärztlichen Vereinigungen haben dem Bundesministerium für Gesundheit in den Jahren 2023 bis 2028 jeweils zum 31. Juli und zum 31. Dezember über die Kassenärztliche Bundesvereinigung einen Bericht mit folgenden Angaben zu übermitteln: Die Kassenärztliche Bundesvereinigung legt die Form eines von allen Kassenärztlichen Vereinigungen für die Erstellung des nach Satz 1 zu übermittelnden Berichts zu verwendenden Vordrucks bundeseinheitlich fest.
+(5) Die Kassenärztlichen Vereinigungen haben dem Bundesministerium für Gesundheit in den Jahren 2023 bis 2028 jeweils zum 31. Juli und zum 31. Dezember über die Kassenärztliche Bundesvereinigung einen Bericht mit folgenden Angaben zu übermitteln:
 
-1.
+1. Angaben zur Anzahl der laufenden Verfahren, in denen Auszahlungen der Beträge nach § 14 Absatz 1 Satz 5 nach § 7a Absatz 5 Satz 1 ausgesetzt wurden,
 
-2.
+2. Angaben zur Höhe der Beträge, deren Auszahlung nach § 7a Absatz 5 Satz 1 in laufenden Verfahren ausgesetzt wurden,
 
-3.
+3. Angaben zur Anzahl der laufenden Verfahren, in denen Rückzahlungsansprüche nach § 7a Absatz 5 Satz 5 durch Bescheid geltend gemacht wurden,
 
-4.
+4. Angaben zur Höhe der nach § 7a Absatz 5 Satz 5 in laufenden Verfahren durch Bescheid geltend gemachten Rückzahlungsansprüche und in Abstimmung mit dem Bundesamt für Soziale Sicherung Angaben zur Höhe der bereits nach § 7a Absatz 5 Satz 6 an die Liquiditätsreserve des Gesundheitsfonds gezahlten Rückerstattungsbeträge,
 
-5.
+5. Angaben zur Höhe der nach § 14 Absatz 1 Satz 5 durch das Bundesamt für Soziale Sicherung an die jeweilige Kassenärztliche Vereinigung gezahlten Beträge sowie zur Höhe der hiervon bereits an die Leistungserbringer gezahlten Beträge, der hiervon noch nicht an die Leistungserbringer gezahlten Beträge und der hiervon als Verwaltungskostensatz nach § 8 einbehaltenen Beträge,
 
-6.
+6. Angaben zu den Gründen dafür, dass bereits nach § 14 Absatz 1 Satz 5 durch das Bundesamt für Soziale Sicherung an die jeweilige Kassenärztliche Vereinigung gezahlte Beträge noch nicht an die Leistungserbringer gezahlt wurden, soweit dies der Fall ist,
 
-7.
+7. Angaben zur Höhe der Rückerstattungsbeträge, die nach § 7a Absatz 5 Satz 5 mit weiteren Forderungen der Leistungserbringer und der jeweiligen sonstigen abrechnenden Stelle nach den §§ 7 und 13 verrechnet wurden.
+
+Die Kassenärztliche Bundesvereinigung legt die Form eines von allen Kassenärztlichen Vereinigungen für die Erstellung des nach Satz 1 zu übermittelnden Berichts zu verwendenden Vordrucks bundeseinheitlich fest.
 
 ### § 17 — (weggefallen)
 

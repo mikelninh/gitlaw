@@ -1,5 +1,4 @@
-# Gesetz über Rechtsberatung und Vertretung für Bürger mit geringem
-Einkommen
+# Gesetz über Rechtsberatung und Vertretung für Bürger mit geringem Einkommen
 
 **Abkürzung:** BeratHiG
 **Ausfertigungsdatum:** 1980-06-18
@@ -39,6 +38,8 @@ Einkommen
 
 3. Rentenberater.
 
+Sie kann durch die in den Sätzen 1 und 2 genannten Personen (Beratungspersonen) auch in Beratungsstellen gewährt werden, die auf Grund einer Vereinbarung mit der Landesjustizverwaltung eingerichtet sind.
+
 (2) Die Beratungshilfe kann auch durch das Amtsgericht gewährt werden, soweit dem Anliegen durch eine sofortige Auskunft, einen Hinweis auf andere Möglichkeiten für Hilfe oder die Aufnahme eines Antrags oder einer Erklärung entsprochen werden kann.
 
 ### § 4 — Verfahren
@@ -52,6 +53,8 @@ Einkommen
 1. eine Erklärung der Rechtsuchenden über ihre persönlichen und wirtschaftlichen Verhältnisse, insbesondere Angaben zu Familienstand, Beruf, Vermögen, Einkommen und Lasten, sowie entsprechende Belege und
 
 2. eine Versicherung der Rechtsuchenden, dass ihnen in derselben Angelegenheit Beratungshilfe bisher weder gewährt noch durch das Gericht versagt worden ist, und dass in derselben Angelegenheit kein gerichtliches Verfahren anhängig ist oder war.
+
+In geeigneten Fällen kann die Geschäftsstelle Erklärungen und Versicherungen nach Satz 1 auch zu Protokoll aufnehmen.
 
 (4) Das Gericht kann verlangen, dass Rechtsuchende ihre tatsächlichen Angaben glaubhaft machen, und kann insbesondere auch die Abgabe einer Versicherung an Eides statt fordern. Es kann Erhebungen anstellen, insbesondere die Vorlegung von Urkunden anordnen und Auskünfte einholen. Zeugen und Sachverständige werden nicht vernommen.
 
@@ -79,6 +82,8 @@ Für das Verfahren gelten die Vorschriften des Gesetzes über das Verfahren in F
 
 2. die Rechtsuchenden bei der Mandatsübernahme auf die Möglichkeit der Antragstellung und der Aufhebung der Bewilligung sowie auf die sich für die Vergütung nach § 8a Absatz 2 ergebenden Folgen in Textform hingewiesen haben.
 
+Das Gericht hebt den Beschluss über die Bewilligung von Beratungshilfe nach Anhörung der Rechtsuchenden auf, wenn diese auf Grund des Erlangten die Voraussetzungen hinsichtlich der persönlichen und wirtschaftlichen Verhältnisse für die Bewilligung von Beratungshilfe nicht mehr erfüllen.
+
 ### § 7 — Rechtsbehelf
 
 Gegen den Beschluss, durch den der Antrag auf Bewilligung von Beratungshilfe zurückgewiesen oder durch den die Bewilligung von Amts wegen oder auf Antrag der Beratungsperson wieder aufgehoben wird, ist nur die Erinnerung statthaft.
@@ -102,6 +107,8 @@ Gegen den Beschluss, durch den der Antrag auf Bewilligung von Beratungshilfe zur
 1. keine Vergütung aus der Staatskasse fordert oder einbehält und
 
 2. die Rechtsuchenden bei der Mandatsübernahme auf die Möglichkeit der Aufhebung der Bewilligung sowie auf die sich für die Vergütung ergebenden Folgen hingewiesen hat.
+
+Soweit Rechtsuchende die Beratungshilfegebühr (Nummer 2500 der Anlage 1 des Rechtsanwaltsvergütungsgesetzes) bereits geleistet haben, ist sie auf den Vergütungsanspruch anzurechnen.
 
 (3) Wird die Bewilligung der Beratungshilfe aufgehoben, weil die persönlichen und wirtschaftlichen Voraussetzungen hierfür nicht vorgelegen haben, kann die Staatskasse von den Rechtsuchenden Erstattung des von ihr an die Beratungsperson geleisteten und von dieser einbehaltenen Betrages verlangen.
 

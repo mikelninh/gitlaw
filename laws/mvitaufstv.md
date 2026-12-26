@@ -118,6 +118,8 @@ Ziel des Masterstudiums ist es,
 
 2. die Pflichtmodule der Vertiefungsrichtung Verwaltung und Recht.
 
+Die Pflichtmodule der Vertiefungsrichtungen folgen thematisch den Pflichtmodulen und unterscheiden sich von ihnen in der Schwerpunktsetzung.
+
 (2) Erfolgt der Aufstieg in die Laufbahn des höheren technischen Verwaltungsdienstes, so sind die Pflichtmodule der Vertiefungsrichtung Informationstechnik zu belegen.
 
 (3) Erfolgt der Aufstieg in die Laufbahn des höheren nichttechnischen Verwaltungsdienstes, so sind die Pflichtmodule der Vertiefungsrichtung Verwaltung und Recht zu belegen.
@@ -152,7 +154,11 @@ Die Abfolge der Module, der Inhalt der Module und die Zahl der Leistungspunkte, 
 
 1. von jeder Hochschullehrerin und jedem Hochschullehrer der Universität der Bundeswehr München sowie
 
-2. von jeder Lehrperson, die a)prüfungsberechtigt ist nach der Hochschulprüferverordnung des Freistaates Bayern undb)in dem betreffenden Bereich des Studiengangs Lehrveranstaltungen abhält. prüfungsberechtigt ist nach der Hochschulprüferverordnung des Freistaates Bayern und in dem betreffenden Bereich des Studiengangs Lehrveranstaltungen abhält.
+2. von jeder Lehrperson, die
+
+a) prüfungsberechtigt ist nach der Hochschulprüferverordnung des Freistaates Bayern und
+
+b) in dem betreffenden Bereich des Studiengangs Lehrveranstaltungen abhält.
 
 ### § 11 — Masterprüfung
 

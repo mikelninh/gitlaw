@@ -2,7 +2,7 @@
 
 **Abkürzung:** WpI-AnzV
 **Ausfertigungsdatum:** 2023-12-07
-**Stand:** Geändert durch Art. 46 G v. 4.2.2026 I Nr. 33
+**Stand:** Zuletzt geändert durch Art. 19 G v. 25.3.2026 I Nr. 81
 
 ---
 
@@ -86,6 +86,8 @@ Auf Grund des § 14 Absatz 2 und 3 Satz 1, 3 und 4 in Verbindung mit § 40 Absat
 
 (3) Für die Erklärung nach Absatz 1 ist der Kenntnisstand der Personen zum Zeitpunkt der Abgabe der Erklärung maßgeblich.
 
+(4) Den Anzeigen der Absicht der Ermächtigung nach § 64 Absatz 1 Nummer 1 des Wertpapierinstitutsgesetzes oder Besetzung nach § 65 Absatz 1 Nummer 1 des Wertpapierinstitutsgesetzes ist eine Erklärung der dort genannten Personen zu den gemäß Artikel 4 Buchstabe a Ziffern iv bis ix der Delegierten Verordnung (EU) 2017/1943 zu machenden Angaben unter Verwendung des Formulars „Angaben zur Zuverlässigkeit und Mindestzeit gemäß Artikel 4 der Delegierten Verordnung (EU) 2017/1943“ nach Anlage 4 beizufügen. Die Angaben zur aufzuwendenden Mindestzeit entfallen.
+
 (5) Das Formular nach den Absätzen 1 und 4 ist vollständig auszufüllen und von der anzuzeigenden Person eigenhändig zu unterzeichnen.
 
 (6) In den Erklärungen nach den Absätzen 1 und 4 können Strafverfahren unberücksichtigt bleiben, die mangels hinreichenden Tatverdachts oder wegen eines Verfahrenshindernisses eingestellt oder mit einem Freispruch beendet worden sind oder bei denen eine ergangene Eintragung im Bundeszentralregister getilgt worden ist oder die gemäß § 53 des Bundeszentralregistergesetzes nicht offenbart werden müssen. Eintragungen, die gemäß § 153 der Gewerbeordnung aus dem Gewerbezentralregister zu tilgen sind, können unerwähnt bleiben. Die nach den §§ 153 und 153a der Strafprozessordnung eingestellten Strafverfahren sind anzugeben. Die gemäß den Absätzen 1 und 4 anzugebenden Sachverhalte sind gegebenenfalls zu erläutern. Kopien der Urteile, Beschlüsse, Sanktionen oder sonstiger Dokumente über den Abschluss der Verfahren sind beizufügen.
@@ -144,6 +146,8 @@ Die Bestimmungen nach den §§ 4 bis 9 gelten auch für die Ermächtigung einer 
 
 3. die Bezeichnung aller aufgenommenen oder beendeten Wertpapierdienstleistungen, Wertpapiernebendienstleistungen und Nebengeschäfte im Sinne des § 2 Absatz 2 bis 4 des Wertpapierinstitutsgesetzes.
 
+Für die Anzeige ist das Formular „Zweigstelle und grenzüberschreitender Dienstleistungsverkehr ohne Errichtung einer Zweigstelle im Drittstaat“ nach Anlage 5 zu verwenden.
+
 (2) Die Anzeige nach § 64 Absatz 1 Nummer 6 des Wertpapierinstitutsgesetzes ist für jeden Drittstaat einzeln einzureichen.
 
 ### § 13 — Anzeigen nach § 64 Absatz 1 Nummer 13 des Wertpapierinstitutsgesetzes (wesentliche Auslagerungen)
@@ -180,15 +184,29 @@ Die Bestimmungen nach den §§ 4 bis 9 gelten auch für die Ermächtigung einer 
 
 15. gegebenenfalls das Datum der letzten und der nächsten geplanten Prüfung durch das Wertpapierinstitut beim Erstauslagerungsunternehmen,
 
-16. gegebenenfalls den Namen und die Handelsregisternummern oder andere eindeutige Identifikationsnummern von Subauslagerungsunternehmen, an die wesentliche Teile einer wesentlichen Aktivität oder eines wesentlichen Prozesses weiter ausgelagert werden sollen oder wurden, jeweils einschließlich a)des Staates, in dem diese Subauslagerungsunternehmen registriert sind,b)des Standorts, an dem die Dienstleistung erbracht werden soll oder wird, undc)gegebenenfalls des Standorts, an dem die Daten gespeichert werden sollen oder werden, des Staates, in dem diese Subauslagerungsunternehmen registriert sind, des Standorts, an dem die Dienstleistung erbracht werden soll oder wird, und gegebenenfalls des Standorts, an dem die Daten gespeichert werden sollen oder werden,
+16. gegebenenfalls den Namen und die Handelsregisternummern oder andere eindeutige Identifikationsnummern von Subauslagerungsunternehmen, an die wesentliche Teile einer wesentlichen Aktivität oder eines wesentlichen Prozesses weiter ausgelagert werden sollen oder wurden, jeweils einschließlich
 
-17. das Ergebnis der Bewertung der Ersetzbarkeit des Erstauslagerungsunternehmens durch a)die Zuordnung zu den Kategorien „leicht“, „schwierig“ oder „unmöglich“,b)die Angabe der Möglichkeit einer Wiedereingliederung der wesentlichen Aktivität oder des wesentlichen Prozesses in das Wertpapierinstitut undc)die Angabe der Auswirkungen einer etwaigen Einstellung der wesentlichen Aktivität oder des wesentlichen Prozesses, die Zuordnung zu den Kategorien „leicht“, „schwierig“ oder „unmöglich“, die Angabe der Möglichkeit einer Wiedereingliederung der wesentlichen Aktivität oder des wesentlichen Prozesses in das Wertpapierinstitut und die Angabe der Auswirkungen einer etwaigen Einstellung der wesentlichen Aktivität oder des wesentlichen Prozesses,
+a) des Staates, in dem diese Subauslagerungsunternehmen registriert sind,
+
+b) des Standorts, an dem die Dienstleistung erbracht werden soll oder wird, und
+
+c) gegebenenfalls des Standorts, an dem die Daten gespeichert werden sollen oder werden,
+
+17. das Ergebnis der Bewertung der Ersetzbarkeit des Erstauslagerungsunternehmens durch
+
+a) die Zuordnung zu den Kategorien „leicht“, „schwierig“ oder „unmöglich“,
+
+b) die Angabe der Möglichkeit einer Wiedereingliederung der wesentlichen Aktivität oder des wesentlichen Prozesses in das Wertpapierinstitut und
+
+c) die Angabe der Auswirkungen einer etwaigen Einstellung der wesentlichen Aktivität oder des wesentlichen Prozesses,
 
 18. die Angabe, ob alternative Erstauslagerungsunternehmen gemäß der Bewertung nach Nummer 17 Buchstabe a vorhanden sind,
 
 19. die Angabe, ob die auszulagernde oder ausgelagerte wesentliche Aktivität oder der auszulagernde oder ausgelagerte wesentliche Prozess Geschäftsvorgänge unterstützt, die zeitkritisch sind, und
 
 20. das für die Auslagerung veranschlagte jährliche Budget oder die damit verbundenen Kosten.
+
+Bei Anzeigen nach Satz 1 ist der Erstauslagerungsvertrag auf Verlangen der Bundesanstalt einzureichen.
 
 (2) Anzeigen nach § 64 Absatz 1 Nummer 13 Variante 3 des Wertpapierinstitutsgesetzes über wesentliche Änderungen einer bestehenden wesentlichen Auslagerung sind insbesondere einzureichen bei
 
@@ -209,6 +227,8 @@ Die Bestimmungen nach den §§ 4 bis 9 gelten auch für die Ermächtigung einer 
 8. Kündigung oder sonstiger Beendigung des Erstauslagerungsvertrages,
 
 9. Kenntnis des Wertpapierinstituts von der Übernahme der Kontrolle im Sinne von § 2 Absatz 22 des Wertpapierinstitutsgesetzes über das Erstauslagerungsunternehmen durch ein anderes Unternehmen.
+
+Zeigt das Wertpapierinstitut die wesentliche Änderung einer wesentlichen Auslagerung an, die zum Zeitpunkt des Inkrafttretens dieser Verordnung bereits bestand, sind zudem die Daten nach Absatz 1 anzuzeigen.
 
 (3) Anzeigen nach den Absätzen 1 und 2 sind elektronisch über die Melde- und Veröffentlichungsplattform der Bundesanstalt einzureichen.
 
@@ -304,6 +324,8 @@ Wird der geprüfte Jahresabschluss ohne Änderungen festgestellt, so genügt die
 
 (3) Für die Allgemeinen Informationen nach Artikel 1 Buchstabe c der Delegierten Verordnung (EU) 2017/1943 sind beglaubigte Ablichtungen der Gründungsunterlagen, des Gesellschaftsvertrags oder der Satzung sowie die vorgesehene Geschäftsordnung für die Geschäftsleitung beizufügen.
 
+(4) Hinsichtlich der Informationen zum Kapital nach Artikel 2 der Delegierten Verordnung (EU) 2017/1943 ist auf Verlangen der Bundesanstalt eine schriftliche oder elektronische Bestätigung eines Prüfers, der im Falle der Erlaubniserteilung zur Prüfung des Jahresabschlusses des Antragstellers berechtigt wäre, über die vorhandenen Eigenmittel nach Artikel 9 der Verordnung (EU) 2019/2033 einzureichen. Diese Bestätigung ist auf Verlangen der Bundesanstalt auch auf die Prognosedaten gemäß Artikel 5 Buchstabe a Ziffer iii der Delegierten Verordnung 2017/1943 zu erstrecken.
+
 (5) Für Geschäftsleiter, Mitglieder des Verwaltungs- oder Aufsichtsorgans, Personen, die zur Einzelvertretung im gesamten Geschäftsbereich des Wertpapierinstituts ermächtigt sind, sowie Inhaber von Schlüsselfunktionen ist jeweils das Formular „Angaben zur Zuverlässigkeit und Mindestzeit gemäß Artikel 4 der Delegierten Verordnung (EU) 2017/1943“ nach Anlage 4 sowie, sofern zutreffend, das Formular „Nebentätigkeiten von Geschäftsleitern eines Wertpapierinstituts oder von Personen, die die Geschäfte einer Investmentholdinggesellschaft oder einer gemischten Finanzholdinggesellschaft tatsächlich führen“ nach Anlage 2 einzureichen.
 
 (6) Neben den Angaben nach Artikel 3 der Delegierten Verordnung (EU) 2017/1943 sind der Bundesanstalt auf Verlangen weitere Auskünfte zu erteilen. Die §§ 4 und 5 Absatz 1 bis 5 sowie die §§ 6 und 8 der Wertpapierinstituts-Inhaberkontrollverordnung sind entsprechend anzuwenden.
@@ -342,80 +364,888 @@ Meldungen nach Artikel 54 Absatz 1 und 2 und Artikel 55 Absatz 1 oder Absatz 2 d
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
-### Anlage 1 — (zu den §§ 4 und 10)
+### Anlage 1 — (zu den §§ 4 und 10) Formular WpI-PV Anzeige über Personelle Veränderungen nach dem Wertpapierinstitutsgesetz
 
-### Anlage 2 — (zu § 11 Absatz 1 und § 18 Absatz 5)
+(Fundstelle: BGBl. 2023 I Nr. 349, S. 13 - 15)
+
+(Anzeige nach § 64 Absatz 1 Nummer 1, 2 oder Nummer 3, § 65 Absatz 1 Nummer 1, § 67 Absatz 2 Satz 1 Nummer 1, 2, 4 oder Nummer 5 des Wertpapierinstitutsgesetzes)
+
+| Bundesanstalt für Finanzdienstleistungsaufsicht |  | Deutsche Bundesbank Hauptverwaltung |  | Ident-Nummer Geschäftsleiter/in |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  |  | Ident-Nummer des Wertpapierinstituts |  |
+|  |  |  |  | Wird von der Behörde ausgefüllt |  |
+
+| 1. Angaben zum/zur | □ Wertpapierinstitut □ Investmentholdinggesellschaft |
+| --- | --- |
+| Firma (laut Registereintragung) |  |
+| Sitz mit PLZ |  |
+| BAK-Nummer |  |
+| Ident-Nummer (falls bekannt) |  |
+
+| 2. Angaben zur Person | □ Herr □ Frau |  |
+| --- | --- | --- |
+| Familienname |  |  |
+| Geburtsname |  |  |
+| Sämtliche Vornamen |  |  |
+| Geburtsdatum |  |  |
+| Geburtsort, Geburtsstaat |  |  |
+| Staatsangehörigkeit |  |  |
+| Anschrift des Hauptwohnsitzes |  |  |
+|  | Straße, Hausnummer |  |
+| Postleitzahl |  |  |
+| Ort |  |  |
+| Staat |  |  |
+| Persönliche nationale Identifikationsnummer |  |  |
+| Kontaktdaten |  |  |
+|  | Telefon |  |
+| E-Mail |  |  |
+| Gesellschaftsrechtliche Funktion |  |  |
+
+| 3. Änderungen bei den Mitgliedern des Leitungsorgans des Wertpapierinstituts (Artikel 5 der Durchführungsverordnung (EU) 2017/1945 und § 64 Absatz 1 Nummer 3 WpIG) Bitte beachten Sie, dass die Anzeigen über die Absicht der Bestellung sowie das Ausscheiden eines Geschäftsleiters oder Mitglieds des Verwaltungs- oder Aufsichtsorgans mithilfe des Formblatts in Anhang III der Durchführungsverordnung (EU) 2017/1945 einzureichen sind. |  |
+| --- | --- |
+| Art der Anzeige |  |
+| Datum der Wirksamkeit |  |
+
+| 4. Änderung der Ermächtigung einer Person, die nicht Geschäftsleiter ist, zur Einzelvertretung des Wertpapierinstituts in dessen gesamten Geschäftsbereich (§ 64 Absatz 1 Nummer 1 und 2 WpIG) |  |
+| --- | --- |
+| Art der Anzeige |  |
+| Datum der Wirksamkeit |  |
+| Ggf. Grund für Änderung/Aufgabe der Absicht/Entzug |  |
+
+| 5. Änderung der Besetzung einer Schlüsselfunktion (§ 65 Absatz 1 Nummer 1 WpIG) |  |
+| --- | --- |
+| Art der Anzeige |  |
+| Datum der Wirksamkeit |  |
+| Grund für Entzug der Besetzung |  |
+
+| 6. Änderungen bei den Mitgliedern des Leitungsorgans einer Investmentholdinggesellschaft (§ 67 Absatz 2 WpIG) |  |
+| --- | --- |
+| Art der Anzeige |  |
+| Datum der Wirksamkeit |  |
+| Grund für das Ausscheiden |  |
+
+| 7. Änderungen bei der Ersatzperson im Verhinderungsfall (Artikel 8 Absatz 1 Buchstabe c und d der Delegierten Verordnung (EU) 2017/1943) |  |
+| --- | --- |
+| Art der Anzeige |  |
+| Datum der Wirksamkeit |  |
+
+8. Bemerkungen
+
+| 9. Kontakt für Rückfragen |  |
+| --- | --- |
+| Name |  |
+| Telefon-Nummer |  |
+| E-Mail |  |
+
+| 10. Unterschrift |  |
+| --- | --- |
+| Ort/Datum | eigenhändige Unterschrift |
+
+Oder der Person, die die Geschäfte der Investmentholdinggesellschaft oder der gemischten Finanzholdinggesellschaft tatsächlich leitet.
+
+Oder der Investmentholdinggesellschaft.
+
+Beispielsweise Vorstandsmitglied, Geschäftsführer, persönlich haftender Gesellschafter, Verhinderungsvertreter, Prokurist.
+
+Bitte Auswahl treffen aus folgenden Möglichkeiten: Vollzug der Bestellung eines Geschäftsleiters oder Vollzug der Bestellung eines Mitglieds des Verwaltungs- oder Aufsichtsorgans.
+
+Bitte Auswahl treffen aus folgenden Möglichkeiten: Absicht der Ermächtigung, Aufgabe oder Änderung der Absicht, Vollzug der Absicht oder Entzug der Befugnis zur Einzelvertretung (§ 64 Absatz 1 Nummer 2 WpIG).
+
+Bitte Auswahl treffen aus folgenden Möglichkeiten: Absicht der Besetzung, Vollzug der Absicht oder Entzug der Besetzung.
+
+Bitte Auswahl treffen aus folgenden Möglichkeiten: Absicht der Bestellung einer Person, die die Geschäfte der Investmentholdinggesellschaft tatsächlich führen soll (§ 67 Absatz 2 Satz 1 Nummer 1 WpIG), Vollzug der Absicht (§ 67 Absatz 2 Satz 1 Nummer 1 WpIG), Ausscheiden einer Person, die die Geschäfte der Investmentholdinggesellschaft tatsächlich geführt hat (§ 67 Absatz 2 Satz 1 Nummer 2 WpIG), Bestellung eines Mitglieds des Verwaltungs- oder Aufsichtsorgans (§ 67 Absatz 2 Satz 1 Nummer 4 WpIG) oder Ausscheiden eines Mitglieds des Verwaltungs- oder Aufsichtsorgans (§ 67 Absatz 2 Satz 1 Nummer 5 WpIG).
+
+Bitte Auswahl treffen aus folgenden Möglichkeiten: Ermächtigung einer Ersatzperson oder Wegfall der Ersatzperson.
+
+### Anlage 2 — (zu § 11 Absatz 1 und § 18 Absatz 5) Formular WpI-NT Nebentätigkeiten von Geschäftsleitern eines Wertpapierinstituts oder von Personen, die die Geschäfte einer Investmentholdinggesellschaft oder einer gemischten Finanzholdinggesellschaft tatsächlich führen
+
+(Fundstelle: BGBl. 2023 I Nr. 349, S. 16 - 17)
 
 (Anzeige nach § 67 Absatz 1 Nummer 1 des Wertpapierinstitutsgesetzes)
 
-### Anlage 3 — (zu § 11 Absatz 2)
+| Bundesanstalt für Finanzdienstleistungsaufsicht |  | Deutsche Bundesbank Hauptverwaltung |  | Ident-Nummer Geschäftsleiter/in |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  |  | Ident-Nummer des Wertpapierinstituts |  |
+|  |  |  |  | Wird von der Behörde ausgefüllt |  |
+
+| 1. Angaben zur Person | □ Herr □ Frau |  |
+| --- | --- | --- |
+| Familienname |  |  |
+| Sämtliche Vornamen |  |  |
+| Geburtsdatum |  |  |
+| Geburtsort, Geburtsstaat |  |  |
+| Anschrift des Hauptwohnsitzes |  |  |
+|  | Straße, Hausnummer |  |
+| Postleitzahl |  |  |
+| Ort |  |  |
+| Staat |  |  |
+| Persönliche nationale Identifikationsnummer |  |  |
+
+| 2. Angaben zur Tätigkeit als |  |
+| --- | --- |
+| Firma (laut Registereintragung) |  |
+| Sitz mit PLZ |  |
+| BAK-Nummer |  |
+| Ident-Nummer (falls bekannt) |  |
+
+| 3. Angaben zur anzuzeigenden Nebentätigkeit bei einem anderen Unternehmen |  |  |  |
+| --- | --- | --- | --- |
+| □ Beginn der Nebentätigkeit | □ Beendigung der Nebentätigkeit |  |  |
+| Datum der Wirksamkeit |  |  |  |
+| Nebentätigkeit als |  |  |  |
+| Unternehmen |  |  |  |
+|  | Firma und Rechtsform (laut Registereintragung) |  |  |
+| Sitz mit PLZ |  |  |  |
+| Sitzstaat |  |  |  |
+| Register-Nummer/Amtsgericht | LEI | Wirtschaftszweig | Ident-Nummer (falls bekannt) |
+
+(nur für Große Wertpapierinstitute relevant) 4. Angaben zur Mandatshöchstzahlberechnung gemäß den §§ 25c und 25d KWG Angabe von weiteren Mandaten bei Unternehmen, die nicht dem KWG unterliegen; Mandate, die als ein Mandat gelten; Mandate, die nicht zu berücksichtigen sind (ggf. auf einem gesonderten Blatt ausführen).
+
+5. Angaben zur zeitlichen Verfügbarkeit (ggf. auf einem gesonderten Blatt ausführen)
+
+| 6. Kontakt für Rückfragen |  |
+| --- | --- |
+| Name |  |
+| Telefon-Nummer |  |
+| E-Mail |  |
+
+| 7. Unterschrift |  |
+| --- | --- |
+| Ort/Datum | eigenhändige Unterschrift |
+
+Oder der Person, die die Geschäfte der Investmentholdinggesellschaft oder der gemischten Finanzholdinggesellschaft tatsächlich leitet.
+
+Oder der Investmentholdinggesellschaft/der gemischten Finanzholdinggesellschaft.
+
+Bitte Auswahl treffen aus folgenden Möglichkeiten: Geschäftsleiter des Wertpapierinstituts, Geschäftsleiter der Investmentholdinggesellschaft, Geschäftsleiter der gemischten Finanzholdinggesellschaft.
+
+Bitte Auswahl treffen aus folgenden Möglichkeiten: Geschäftsleiter, Mitglied des Aufsichtsrats, Mitglied des Verwaltungsrats oder Mitglied des Beirats.
+
+Bitte Auswahl treffen aus folgenden Möglichkeiten: Kreditinstitut (§ 2 Absatz 15 WpIG), Finanzinstitut (§ 2 Absatz 36 WpIG), Finanzholdinggesellschaft (Artikel 4 Absatz 1 Nummer 20 CRR), gemischte Holdinggesellschaft (Artikel 4 Absatz 1 Nummer 22 CRR), gemischte Finanzholdinggesellschaft (§ 2 Absatz 28 WpIG), Versicherungs-Holdinggesellschaft (§ 7 Nummer 31 VAG), Wertpapierinstitut (§ 2 Absatz 1 WpIG), Anbieter von Nebendienstleistungen (§ 2 Absatz 9 WpIG), Erstversicherungsunternehmen (§ 7 Nummer 33 Variante 1 VAG), Zahlungsinstitut (§ 1 Absatz 1 Satz 1 Nummer 1 ZAG), E-Geld-Institut (§ 1 Absatz 2 Satz 1 Nummer 1 ZAG), Kapitalverwaltungsgesellschaft (§ 17 KAGB), Rückversicherungsunternehmen (§ 7 Nummer 33 Variante 2 VAG), Investmentholdinggesellschaft (§ 2 Absatz 27 WpIG), Finanzholding (Artikel 4 Absatz 1 Nummer 16 IFR), vertraglich gebundener Vermittler (Artikel 4 Absatz 1 Nummer 52 IFR), sonstiges Unternehmen.
+
+Sofern eine einheitliche Identifikationsnummer „Legal Entity Identifier“ (LEI) existiert, ist diese anzugeben. Vorläufer der LEI, sogenannte Pre-LEI, sind ebenfalls zu berücksichtigen.
+
+### Anlage 3 — (zu § 11 Absatz 2) Formular WpI-BG Beteiligungen von Geschäftsleitern eines Wertpapierinstituts oder von Personen, die die Geschäfte einer Investmentholdinggesellschaft oder einer gemischten Finanzholdinggesellschaft tatsächlich führen
+
+(Fundstelle: BGBl. 2023 I Nr. 349, S. 18 - 19)
 
 (Anzeigen nach § 67 Absatz 1 Nummer 2 des Wertpapierinstitutsgesetzes)
 
-### Anlage 4 — (zu § 6 und § 18 Absatz 5)
+| Bundesanstalt für Finanzdienstleistungsaufsicht |  | Deutsche Bundesbank Hauptverwaltung |  | Ident-Nummer Geschäftsleiter/in |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  |  | Ident-Nummer des Wertpapierinstituts |  |
+|  |  |  |  | Wird von der Behörde ausgefüllt |  |
+
+| 1. Angaben zur Person | □ Herr □ Frau |  |
+| --- | --- | --- |
+| Familienname |  |  |
+| Sämtliche Vornamen |  |  |
+| Geburtsdatum |  |  |
+| Geburtsort, Geburtsstaat |  |  |
+| Anschrift des Hauptwohnsitzes |  |  |
+|  | Straße, Hausnummer |  |
+| Postleitzahl |  |  |
+| Ort |  |  |
+| Staat |  |  |
+| Servicenummer |  |  |
+| Persönliche nationale Identifikationsnummer |  |  |
+
+| 2. Angaben zur Tätigkeit als: |  |
+| --- | --- |
+| Firma (laut Registereintragung) |  |
+| Sitz mit PLZ |  |
+| BAK-Nummer |  |
+| Ident-Nummer (falls bekannt) |  |
+
+| 3. Anlass der Anzeige | □ Übernahme | □ Veränderung in der Höhe einer unmittelbaren Beteiligung | □ Aufgabe |
+| --- | --- | --- | --- |
+| Datum der Wirksamkeit |  |  |  |
+
+| 4. Beteiligungsunternehmen |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Firma und Rechtsform (laut Registereintragung) |  |  |  |  |
+| Sitz mit PLZ |  |  |  |  |
+| Sitzstaat |  |  |  |  |
+| Register-Nummer/Amtsgericht | LEI | Wirtschaftszweig | Servicenummer³ | Ident-Nummer (falls bekannt) |
+| Verhältnis zum Wertpapierinstitut nach § 4 WpIG i. V. m. § 15 KWG (nur für Große Wertpapierinstitute) |  |  |  |  |
+
+| 5. Angaben zu den Beteiligungsquoten |  |  |  |
+| --- | --- | --- | --- |
+| (wird durch die Bundesbank ausgefüllt) Ident-Nummer des Beteiligungsunternehmens | Kapitalanteil | Kapital des Unternehmens Tsd. Euro | Stimmrechtsanteil in Prozent |
+| In Prozent | Tsd. Euro |  |  |
+
+6. Besondere Bemerkungen
+
+| 7. Kontakt für Rückfragen |  |
+| --- | --- |
+| Name |  |
+| Telefon-Nummer |  |
+| E-Mail |  |
+
+| 8. Unterschrift |  |
+| --- | --- |
+| Ort/Datum | eigenhändige Unterschrift |
+
+Oder der Person, die die Geschäfte der Investmentholdinggesellschaft oder der gemischten Finanzholdinggesellschaft tatsächlich leitet.
+
+Oder der Investmentholdinggesellschaft/der gemischten Finanzholdinggesellschaft.
+
+Servicefeld für die elektronische Einreichung.
+
+Bitte Auswahl treffen aus folgenden Möglichkeiten: Geschäftsleiter des Wertpapierinstituts, Geschäftsleiter der Investmentholdinggesellschaft oder Geschäftsleiter der gemischten Finanzholdinggesellschaft.
+
+Bitte Auswahl treffen aus folgenden Möglichkeiten: Kreditinstitut (§ 2 Absatz 15 WpIG), Finanzinstitut (§ 2 Absatz 36 WpIG), Finanzholdinggesellschaft (Artikel 4 Absatz 1 Nummer 20 CRR), gemischte Holdinggesellschaft (Artikel 4 Absatz 1 Nummer 22 CRR), gemischte Finanzholdinggesellschaft (§ 2 Absatz 28 WpIG), Versicherungs-Holdinggesellschaft (§ 7 Nummer 31 VAG), Wertpapierinstitut (§ 2 Absatz 1 WpIG), Anbieter von Nebendienstleistungen (§ 2 Absatz 9 WpIG), Erstversicherungsunternehmen (§ 7 Nummer 33 Variante 1 VAG), Zahlungsinstitut (§ 1 Absatz 1 Satz 1 Nummer 1 ZAG), E-Geld-Institut (§ 1 Absatz 2 Satz 1 Nummer 1 ZAG), Kapitalverwaltungsgesellschaft (§ 17 KAGB), Rückversicherungsunternehmen (§ 7 Nummer 33 Variante 2 VAG), Investmentholdinggesellschaft (§ 2 Absatz 27 WpIG), Finanzholding (Artikel 4 Absatz 1 Nummer 16 IFR), vertraglich gebundener Vermittler (Artikel 4 Absatz 1 Nummer 52 IFR), sonstiges Unternehmen. Mehrfachauswahl ist nicht zulässig. Treffen gleichzeitig mehrere Varianten zu, ist die speziellere auszuwählen. Ist eine speziellere Auswahl nicht festlegbar, ist diejenige Variante auszuwählen, die dem größten Anteil am Geschäft des Unternehmens entspricht.
+
+Nur bei inländischen Unternehmen anzugeben.
+
+Sofern eine einheitliche Identifikationsnummer „Legal Entity Identifier“ (LEI) existiert, ist diese anzugeben. Vorläufer der LEI, sog. Pre-LEI, sind ebenfalls zu berücksichtigen.
+
+Dreistellige Schlüsselnummer entsprechend „Kundensystematik für die Bankenstatistik“.
+
+Hier gilt nur die direkte Beteiligung.
+
+Beteiligung am Nennwert (Nennkapital, Summe der Kapitalanteile); bei Personenhandelsgesellschaften und Gesellschaften des bürgerlichen Rechts ist auf das durch den Gesellschaftsvertrag festgelegte Beteiligungsverhältnis abzustellen. Angaben in Prozent mit einer Stelle nach dem Komma. Sofern der Nennwert nicht auf Euro lautet, ist zusätzlich der Nennwert in ausländischer Währung (in Tsd.) anzugeben. Der Nennwert ist zum Kurs des Meldestichtages umzurechnen.
+
+Sofern das Kapital des Unternehmens nicht auf Euro lautet, ist zusätzlich das Kapital in ausländischer Währung (in Tsd.) anzugeben. Das Kapital ist zum Kurs des Meldestichtages umzurechnen.
+
+Nur auszufüllen, soweit vom Kapitalanteil abweichend; Angaben in Prozent mit einer Stelle nach dem Komma.
+
+Namensaktien, Vinkulierte Namensaktien, ohne Nennkapital, Komplementär, Kommanditist, Anteil nicht voll einbezahlt, Kapitalveränderung, Fusion, Kapital reduziert um eigene Anteile, Stammdatenänderung, abweichende Stimmrechtsanteile, Beteiligung resultiert ganz oder teilweise aus einem stillen Beteiligungsverhältnis.
+
+### Anlage 4 — (zu § 6 und § 18 Absatz 5) Formular WpI-ZM Angaben zur Zuverlässigkeit und Mindestzeit gemäß Artikel 4 der Delegierten Verordnung (EU) 2017/1943
+
+(Fundstelle: BGBl. 2023 I Nr. 349, S. 20 - 22)
+
+| 1. Angaben zum/zur □ Wertpapierinstitut □ Investmentholdinggesellschaft |  |
+| --- | --- |
+| Firma (laut Registereintragung) |  |
+| Sitz mit PLZ |  |
+| BAK-Nummer |  |
+| Ident-Nummer (soweit vorhanden) |  |
+
+| 2. Angaben zur Person | □ Herr □ Frau |  |
+| --- | --- | --- |
+| Familienname |  |  |
+| Geburtsname |  |  |
+| Sämtliche Vornamen |  |  |
+| Geburtsdatum |  |  |
+| Geburtsort, Geburtsstaat |  |  |
+| Staatsangehörigkeit |  |  |
+| Anschrift des Hauptwohnsitzes |  |  |
+|  | Straße, Hausnummer |  |
+| Postleitzahl |  |  |
+| Ort |  |  |
+| Staat |  |  |
+| Persönliche nationale Identifikationsnummer |  |  |
+| Kontaktdaten |  |  |
+|  | Telefon |  |
+| E-Mail |  |  |
+| Funktion |  |  |
+
+| 3. Liste von Referenzpersonen(soweit vorhanden; ggf. auf einem gesonderten Blatt ausführen) |  |  |
+| --- | --- | --- |
+| Name, Vornamen | Kontaktdaten | Empfehlungsschreiben |
+|  |  | Anlage Nummer __ |
+|  |  | Anlage Nummer __ |
+|  |  | Anlage Nummer __ |
+
+| 4. Angaben zur Zuverlässigkeit sowie zu finanziellen und nichtfinanziellen Interessen oder Beziehungen |  |  |
+| --- | --- | --- |
+| Bestanden und/oder bestehen gegen den unter 2. Angegebenen strafrechtliche Ermittlungen und Verfahren, einschlägige Zivil- und Verwaltungssachen und Disziplinarmaßnahmen (einschließlich des Verbots der Tätigkeit als Unternehmensleiter, Konkurs-, Insolvenz- oder ähnliche Verfahren)? □ Nein. □ Ja. Die Verfahren und Sanktionen sind einzeln aufzuführen und zu erläutern.Amtliche Urkunden oder andere gleichwertige Dokumente sind als Nachweis beizufügen. Bei laufenden Ermittlungen können die Informationen in Form einer ehrenwörtlichen Erklärung vorgelegt werden. |  |  |
+| 1. |  | Anlage Nummer __ |
+| 2. |  | Anlage Nummer __ |
+| Wurde dem unter 2. Angegebenen die zur Ausübung einer Handelstätigkeit, einer Geschäftstätigkeit oder eines Berufs erforderliche Eintragung, Zulassung, Mitgliedschaft oder Lizenz verweigert, entzogen, widerrufen oder beendigt? Erfolgte ein Ausschluss durch eine Aufsichtsbehörde oder eine staatliche Einrichtung oder durch einen Berufsverband oder eine Berufsvereinigung? □ Nein. □ Ja. Die Verfahren und Sanktionen sind einzeln aufzuführen und zu erläutern. |  |  |
+| 1. |  | Anlage Nummer __ |
+| 2. |  | Anlage Nummer __ |
+| Wurde der unter 2. Angegebene aus einer Arbeitsstelle, einer Vertrauensstellung oder einem Treuhandverhältnis oder ähnlichen Situationen entlassen? □ Nein. □ Ja. Die Verfahren und Sanktionen sind einzeln aufzuführen und zu erläutern. |  |  |
+| 1. |  | Anlage Nummer __ |
+| 2. |  | Anlage Nummer __ |
+| Wurde eine Zuverlässigkeits- oder Eignungsprüfung des unter 2. Angegebenen bereits von einer anderen Aufsichtsbehörde durchgeführt? □ Nein. □ Ja. Es ist das Datum der Beurteilung und der Name der betreffenden Behörde anzugeben und ein Nachweis über das Ergebnis der Beurteilung beizufügen. |  |  |
+| 1. |  | Anlage Nummer __ |
+| 2. |  | Anlage Nummer __ |
+| Bestehen zwischen dem unter 2. Angegebenen oder seinen nahen Angehörigen finanzielle Interessen oder Beziehungen zu Mitgliedern des Leitungsorgans und Inhabern von Schlüsselfunktionen in demselben Wertpapierinstitut sowie dessen Mutter- oder Tochterunternehmen sowie bei Anteilseignern? □ Nein. □ Ja. Es sind Angaben zu Art und Umfang der finanziellen Interessen oder Beziehungen zu machen. |  |  |
+| 1. |  | Anlage Nummer __ |
+| 2. |  | Anlage Nummer __ |
+| Bestehen zwischen dem unter 2. Angegebenen oder seinen nahen Angehörigen familiäre oder sonstige enge Beziehungen zu Mitgliedern des Leitungsorgans und Inhabern von Schlüsselfunktionen in demselben Wertpapierinstitut sowie dessen Mutter- oder Tochterunternehmen sowie bei Anteilseignern? □ Nein. □ Ja. Es sind nähere Angaben zu den familiären und sonstigen engen Beziehungen zu machen. |  |  |
+| 1. |  | Anlage Nummer __ |
+| 2. |  | Anlage Nummer __ |
+
+| 5. Angaben zu weiteren Tätigkeiten(für Prokuristen, Inhaber von Schlüsselfunktionen und Verhinderungsvertreter nicht relevant) |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Hat der unter 2. Angegebene weitere Leitungs- und Aufsichtsfunktionen inne? □ Nein. □ Ja. Die Leitungs- und Aufsichtsfunktionen sind einzeln aufzuführen (ggf. auf einem gesonderten Blatt). |  |  |  |  |
+| Name des Unternehmens, Sitz | Organ, Funktion im Organ | tätig seit | unter Aufsicht der BaFin | Angaben zur Mandatshöchstzahlberechnung (als Eines zu zählen; nicht zu berücksichtigen) |
+
+6. Angaben zur Mindestzeit, die der Ausübung der Funktionen des unter 2. Angegebenen innerhalb des Unternehmens gewidmet werden wird. (für Prokuristen, Inhaber von Schlüsselfunktionen und Verhinderungsvertreter nicht relevant)
+
+| 7. Unterschrift |  |
+| --- | --- |
+| Ich versichere die Richtigkeit und Vollständigkeit meiner Angaben. Über etwaige nachträglich auftretende Änderungen werde ich unverzüglich in Schriftform gegenüber der Bundesanstalt berichten. Ich bin mir bewusst, dass unvollständige oder falsche Angaben in der Selbstauskunft die persönliche Zuverlässigkeit berühren. |  |
+| Ort/Datum | eigenhändige Unterschrift |
+
+Amtlicher Hinweis:
 
 Informationen zum Datenschutz und zu der Verarbeitung Ihrer personenbezogenen Daten finden Sie auf der Internetpräsenz der BaFin:
 
-### Anlage 5 — (zu § 12)
+https://www.bafin.de/DE/DieBaFin/Datenschutz/Informationen_zur_Datenverarbeitung/Informationen_zur_ Datenverarbeitung_node.html
+
+Nur anzugeben, sofern vorhanden.
+
+Bitte Auswahl treffen aus folgenden Möglichkeiten: Geschäftsleiter des Wertpapierinstituts, Mitglied des Aufsichts- und Verwaltungsrates des Wertpapierinstituts, Geschäftsleiter der Investmentholdinggesellschaft, Mitglied des Aufsichts- und Verwaltungsrates der Investmentholdinggesellschaft, Prokurist des Wertpapierinstituts oder Inhaber einer Schlüsselfunktion.
+
+Verhinderungsvertreter müssen gemäß Artikel 8 Absatz 2 der Delegierten Verordnung (EU) 2017/1943 nur die Angaben nach Artikel 4 Buchstabe a Ziffer i und iii bis vi der Delegierten Verordnung (EU) 2017/1943 machen.
+
+Falls und insoweit eine solche vom betreffenden Mitgliedstaat oder Drittland verfügbar ist.
+
+### Anlage 5 — (zu § 12) Formular WpI-ZD Zweigstelle und grenzüberschreitender Dienstleistungsverkehr ohne Errichtung einer Zweigstelle im Drittstaat
+
+(Fundstelle: BGBl. 2023 I Nr. 349, S. 23 - 24)
 
 (Anzeige nach § 64 Absatz 1 Nummer 6 des Wertpapierinstitutsgesetzes)
 
-### Anlage 6 — (zu § 14)
+| Bundesanstalt für Finanzdienstleistungsaufsicht |  | Deutsche Bundesbank Hauptverwaltung |  | Ident-Nummer des Wertpapierinstituts |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  |  | Wird von der Behörde ausgefüllt |  |
 
-### Anlage 7 — (zu § 14 Absatz 4)
+| 1. Angaben zum Wertpapierinstitut |  |
+| --- | --- |
+| Firma (laut Registereintragung) |  |
+| Sitz mit PLZ |  |
+| BAK-Nummer |  |
+| Ident-Nummer (falls bekannt) |  |
+
+| 2. Art der Anzeige |  |
+| --- | --- |
+
+| 3. Angabe des Drittstaates |  |
+| --- | --- |
+
+| 4. Datum der Wirksamkeit |  |
+| --- | --- |
+
+| 5. Anschrift der Zweigstelle(bei Verlegung neue Anschrift) |  |  |
+| --- | --- | --- |
+|  | Straße, Hausnummer |  |
+| Postleitzahl |  |  |
+| Ort |  |  |
+| Staat |  |  |
+| Kontaktdaten |  |  |
+|  | Telefon |  |
+| E-Mail |  |  |
+
+| 6. Angabe der im Drittstaat aufgenommenen Dienstleistungen (Bitte vollständige Angaben machen.) |  |
+| --- | --- |
+| 6.1 Wertpapierdienstleistungen (§ 2 Absatz 2 WpIG und § 15 Absatz 3 WpIG) |  |
+| □ | Finanzkommissionsgeschäft (§ 2 Absatz 2 Nummer 1 WpIG) |
+| □ | Emissionsgeschäft (§ 2 Absatz 2 Nummer 2 WpIG) |
+| □ | Anlagevermittlung (§ 2 Absatz 2 Nummer 3 WpIG) |
+| □ | Anlageberatung (§ 2 Absatz 2 Nummer 4 WpIG) |
+| □ | Abschlussvermittlung (§ 2 Absatz 2 Nummer 5 WpIG) |
+| □ | Betrieb eines multilateralen Handelssystems (§ 2 Absatz 2 Nummer 6 WpIG) |
+| □ | Betrieb eines organisierten Handelssystems (§ 2 Absatz 2 Nummer 7 WpIG) |
+| □ | Platzierungsgeschäft (§ 2 Absatz 2 Nummer 8 WpIG) |
+| □ | Finanzportfolioverwaltung (§ 2 Absatz 2 Nummer 9 WpIG) |
+| □ | Eigenhandel (§ 2 Absatz 2 Nummer 10 WpIG) |
+| □ | Eigengeschäft (§ 15 Absatz 3 WpIG) |
+| 6.2 Wertpapiernebendienstleistungen (§ 2 Absatz 3 WpIG) |  |
+| □ | Verwahrung und die Verwaltung von Finanzinstrumenten (§ 2 Absatz 3 Nummer 1 WpIG) |
+| □ | Gewährung von Darlehen (§ 2 Absatz 3 Nummer 2 WpIG) |
+| □ | Beratung von Unternehmen über die Kapitalstruktur (§ 2 Absatz 3 Nummer 3 WpIG) |
+| □ | Devisengeschäfte (§ 2 Absatz 3 Nummer 4 WpIG) |
+| □ | Erstellen oder Verbreiten von Empfehlungen oder Vorschlägen von Anlagestrategien (§ 2 Absatz 3 Nummer 5 WpIG) |
+| □ | Dienstleistungen, die im Zusammenhang mit dem Emissionsgeschäft stehen (§ 2 Absatz 3 Nummer 6 WpIG) |
+| □ | Dienstleistungen, die sich auf einen Basiswert im Sinne des § 2 Absatz 8 Nummer 2 oder Nummer 5 WpIG beziehen (§ 2 Absatz 3 Nummer 7 WpIG) |
+| 6.3 Nebengeschäfte (§ 2 Absatz 4 WpIG) |  |
+| □ | Verwahrung und die Verwaltung von Wertpapieren ausschließlich für alternative Investmentfonds (AIF) (§ 2 Absatz 4 Nummer 1 WpIG) |
+| □ | Drittstaateneinlagenvermittlung (§ 2 Absatz 4 Nummer 2 WpIG) |
+
+7. Bemerkungen
+
+| 8. Kontakt für Rückfragen |  |
+| --- | --- |
+| Name |  |
+| Telefon-Nummer |  |
+| E-Mail |  |
+
+| 9. Unterschrift |  |
+| --- | --- |
+| Ort/Datum | eigenhändige Unterschrift |
+
+Oder der Investmentholdinggesellschaft.
+
+Bitte Auswahl treffen aus folgenden Möglichkeiten: Errichtung, Verlegung oder Schließung einer Zweigstelle, Aufnahme oder Beendigung der grenzüberschreitenden Dienstleistungen.
+
+### Anlage 6 — (zu § 14) Formular WpI-AB Aktivische Beteiligungsanzeige
+
+(Fundstelle: BGBl. 2023 I Nr. 349, S. 25 - 27)
+
+(Anzeige nach § 64 Absatz 1 Nummer 11, § 65 Absatz 2 Nummer 1 oder § 67 Absatz 2 Satz 2 des Wertpapierinstitutsgesetzes)
+
+| Bundesanstalt für Finanzdienstleistungsaufsicht |  | Deutsche Bundesbank Hauptverwaltung |  | Ident-Nummer des Wertpapierinstituts |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  |  | Wird von der Behörde ausgefüllt |  |
+
+| 1. Angaben zum Anzeigepflichtigen |  |
+| --- | --- |
+| □ Wertpapierinstitut □ Investmentholdinggesellschaft |  |
+| Firma (laut Registereintragung) |  |
+| Sitz mit PLZ |  |
+| BAK-Nummer |  |
+
+| 2. Anzeige |  |  |  |
+| --- | --- | --- | --- |
+| □ Einzelanzeige □ Sammelanzeige (Das ist Teilanzeige Nummer __ von insgesamt __ Teilanzeigen.) |  |  |  |
+| Datum der Wirksamkeit/Stichtag |  |  |  |
+| 2.1 Art der Anzeige | □ Bedeutende Beteiligung (§ 64 Absatz 1 Nummer 11, § 65 Absatz 2 Nummer 1 WpIG) □ Nachgeordnete Unternehmen von Investmentholdinggesellschaften (§ 67 Absatz 2 Satz 2 WpIG) |  |  |
+| 2.2 Anlass der Anzeige | □ Entstehen | □ Veränderung | □ Beendigung |
+| einer bedeutenden Beteiligung |  |  |  |
+| 2.3 Beteiligungsunternehmen |  |  |  |
+|  | Firma und Rechtsform (laut Registereintragung) |  |  |
+| Sitz mit PLZ |  |  |  |
+| Sitzstaat |  |  |  |
+| Ident-Nummer (falls bekannt) |  |  |  |
+| Register-Nummer/Amtsgericht³ | LEI | Wirtschaftszweig | Servicenummer |
+
+| 3. Angaben zu den Beteiligungsquoten, |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| (wird durch die Bundesbank ausgefüllt) Ident-Nummer des Beteiligungsunternehmens | Firma, Rechtsform und Sitz (lt. Registereintragung) mit PLZ und Sitzstaat; Register-Nummer/Amtsgericht, LEI; Wirtschaftszweig; Ident-Nummer (falls bekannt); Servicenummer | Kapitalanteil | Kapital des Unter- nehmens Tsd. Euro | Stimm- rechts- an- teil10, in Prozent | Verhältnis zum Wert- papier- institut |
+| % | Nenn- wert Tsd. Euro | Buchwert Tsd. Euro |  |  |  |
+| (wird durch die Bundesbank ausgefüllt) Ident-Nummer des Beteiligungsunternehmens | Firma⁹, Rechtsform und Sitz (lt. Registereintragung) mit PLZ und Sitzstaat; Register-Nummer/Amtsgericht, LEI; Wirtschaftszweig; Ident-Nummer (falls bekannt); Servicenummer | Kapitalanteil¹⁰ | Kapital des Unter- nehmens¹¹ Tsd. Euro | Stimm- rechts- an- teil10, 12 in Prozent | Verhältnis zum Wert- papier- institut¹³ |
+| % | Nenn- wert¹⁴ Tsd. Euro | Buchwert Tsd. Euro |  |  |  |
+| Das Wertpapierinstitut hält an dem Beteiligungsunternehmen unter Nummer 2.3 eine durchgerechnete Kapitalquote in Höhe von __ Prozent. |  |  |  |  |  |
+
+| 4. Weitere Angaben |  |  |
+| --- | --- | --- |
+| 4.1 Nur auszufüllen bei der Anzeige bedeutender Beteiligungen, wenn weniger als 10 Prozent der Kapital- oder Stimmrechtsanteile gehalten werden |  |  |
+| □ Auf die Geschäftsführung des unter Nummer 2.3 aufgeführten Unternehmens kann ein maßgeblicher Einfluss ausgeübt werden. |  |  |
+| 4.2 Nur auszufüllen, wenn das Beteiligungsunternehmen ein nachgeordnetes Unternehmen ist |  |  |
+| Wird das Unternehmen durch den Erwerb Teil einer Gruppe? |  |  |
+| □ Nein. | □ Ja. Bitte geben Sie an, um welche Gruppe es sich handelt: |  |
+| 4.3 Nur auszufüllen, wenn das Beteiligungsunternehmen kein Unternehmen der Finanzbranche ist |  |  |
+| Unterliegt die Beteiligung den Ausnahmen nach Artikel 10 Absatz 3 oder Artikel 10 Absatz 4 der Verordnung (EU) 2019/2033 (IFR)? |  |  |
+| □ Ja. | □ Nein. | □ Teilweise. Nach Berücksichtigung der Ausnahmen verbleibt eine Beteiligung in Höhe von ____ Euro. |
+
+5. Besondere Bemerkungen
+
+| 6. Kontakt für Rückfragen |  |
+| --- | --- |
+| Name |  |
+| Telefon-Nummer |  |
+| E-Mail |  |
+
+| 7. Unterschrift |  |
+| --- | --- |
+| Ort/Datum | eigenhändige Unterschrift |
+
+Falls und insoweit eine solche vom betreffenden Mitgliedstaat oder Drittland verfügbar ist.
+
+Oder der Investmentholdinggesellschaft.
+
+Bitte Auswahl treffen aus folgenden Möglichkeiten: Kreditinstitut (§ 2 Absatz 15 WpIG), Finanzinstitut (§ 2 Absatz 36 WpIG), Finanzholdinggesellschaft (Artikel 4 Absatz 1 Nummer 20 CRR), gemischte Holdinggesellschaft (Artikel 4 Absatz 1 Nummer 22 CRR), gemischte Finanzholdinggesellschaft (§ 2 Absatz 28 WpIG), Versicherungs-Holdinggesellschaft (§ 7 Nummer 31 VAG), Wertpapierinstitut (§ 2 Absatz 1 WpIG), Anbieter von Nebendienstleistungen (§ 2 Absatz 9 WpIG), Erstversicherungsunternehmen (§ 7 Nummer 33 Variante 1 VAG), Zahlungsinstitut (§ 1 Absatz 1 Satz 1 Nummer 1 ZAG), E-Geld-Institut (§ 1 Absatz 2 Satz 1 Nummer 1 ZAG), Kapitalverwaltungsgesellschaft (§ 17 KAGB), Rückversicherungsunternehmen (§ 7 Nummer 33 Variante 2 VAG), Investmentholdinggesellschaft (§ 2 Absatz 27 WpIG), Finanzholding (Artikel 4 Absatz 1 Nummer 16 IFR), vertraglich gebundener Vermittler (Artikel 4 Absatz 1 Nummer 52 IFR) oder sonstiges Unternehmen. Mehrfachauswahl ist nicht zulässig. Treffen gleichzeitig mehrere Varianten zu, ist die speziellere anzukreuzen. Ist eine speziellere Auswahl nicht festlegbar, ist diejenige Variante auszuwählen, die dem größten Anteil am Geschäft des Unternehmens entspricht.
+
+Nur bei inländischen Unternehmen anzugeben.
+
+Sofern eine einheitliche Identifikationsnummer „Legal Entity Identifier“ (LEI) existiert, ist diese anzugeben. Vorläufer der LEI, sog. Pre-LEIs sind ebenfalls zu berücksichtigen.
+
+Dreistellige Schlüsselnummer entsprechend „Kundensystematik für die Bankenstatistik“.
+
+Servicefeld für die elektronische Einreichung.
+
+Für mittelbar gehaltene Beteiligungen gilt: Einzutragen ist die vollständige Beteiligungskette mit den jeweiligen unmittelbar gehaltenen Beteiligungsquoten zwischen den Beteiligungsunternehmen. Die Kette beginnt mit der unmittelbar gehaltenen Beteiligung des anzeigepflichtigen Wertpapierinstituts und endet mit dem anzuzeigenden mittelbar gehaltenen Beteiligungsunternehmen unter Nummer 2.3.
+
+Angaben zu den Beteiligungsquoten sind immer zu machen. Das Hauptformular ist dabei nur geeignet für einfache mittelbare Beteiligungsverhältnisse bis zu maximal vier Hierarchieebenen. Für komplexe Beteiligungsstrukturen oder mittelbare Beteiligungsverhältnisse über mehr als vier Ebenen sind die Angaben zu den Beteiligungsquoten in der Anlage für komplexe Beteiligungsstrukturen zu machen. In diesem Fall ist Nummer 4 des Hauptformulars nicht auszufüllen. Ggf. ist zusätzlich ein Organigramm beizufügen. Die Anlage für komplexe Beteiligungsstrukturen ist in jedem Fall einzureichen, wenn
+
+– in den Beteiligungsstrukturen Treuhandverhältnisse vorkommen,
+
+– Beteiligungen gleichzeitig unmittelbar und mittelbar oder über mehrere Beteiligungsketten gehalten werden,
+
+– sich die Tochtereigenschaft eines zwischengeschalteten Beteiligungsunternehmens nicht aus der Höhe des Kapital- und/oder Stimmrechtsanteils herleiten lässt.
+
+Zu dem unter Nummer 2.3 angegebenen Unternehmen müssen die weiteren Angaben (Rechtsform und Sitz (lt. Registereintragung) mit PLZ und Land; Register-Nummer/Amtsgericht, LEI, Wirtschaftszweig; Ident-Nummer (falls bekannt); Servicenummer), die schon unter Nummer 2.3 gemacht wurden, in den Angaben zu den Beteiligungsquoten nicht wiederholt werden. Lediglich der Name des Unternehmens muss eingetragen werden.
+
+Unmittelbarer Anteil des vorhergehenden (Tochter-)Unternehmens der Beteiligungskette an dem hier genannten Beteiligungsunternehmen (keine durchgerechneten Quoten).
+
+Sofern das Kapital des Unternehmens nicht auf Euro lautet, ist zusätzlich das Kapital in ausländischer Währung (in Tsd.) anzugeben. Das Kapital ist zum Kurs des Meldestichtages umzurechnen.
+
+Nur auszufüllen, soweit vom Kapitalanteil abweichend; Angaben in Prozent mit einer Stelle nach dem Komma.
+
+Ist das Beteiligungsunternehmen ein Tochterunternehmen des anzeigepflichtigen Wertpapierinstituts, ist „Tochter“ einzutragen. Ansonsten ist das Feld nicht auszufüllen.
+
+Beteiligung am Nennwert (Nennkapital, Summe der Kapitalanteile); bei Personenhandelsgesellschaften und Gesellschaften des bürgerlichen Rechts ist auf das durch den Gesellschaftsvertrag festgelegte Beteiligungsverhältnis abzustellen. Angaben in Prozent mit einer Stelle nach dem Komma. Sofern der Nennwert nicht auf Euro lautet, ist zusätzlich der Nennwert in ausländischer Währung (in Tsd.) anzugeben. Der Nennwert ist zum Kurs des Meldestichtages umzurechnen.
+
+Buchwert der Beteiligung.
+
+Namensaktien, vinkulierte Namensaktien, ohne Nennkapital, Komplementär, Kommanditist, Anteil nicht voll einbezahlt, Kapitalveränderung, Fusion, Stammdatenänderung, abweichende Stimmrechtsanteile, Beteiligung resultiert ganz oder teilweise aus einem stillen Beteiligungsverhältnis, Unterbeteiligung.
+
+### Anlage 7 — (zu § 14 Absatz 4) Formular WpI-KB Darstellung komplexer Beteiligungsstrukturen
+
+(Fundstelle: BGBl. 2023 I Nr. 349, S. 28 - 29)
+
+Unternehmensliste
+
+| (wird durch die Behörde ausgefüllt) Ident-Nummer des Unternehmens | Lfd. Nummer | Firma, Rechtsform und Sitz (lt. Registereintragung) mit PLZ und Sitzstaat; Ordnungsmerkmale Registereintragung, Wirtschaftszweig; Ident- Nummer (falls bekannt), bei natürlichen Personen neben Firma (falls vorhanden), voll- ständiger Name und Geburts- datum, Rechtsträgerkennung3, | Kapital des Unternehmens | Verhältnis zum Ziel- unternehmen |
+| --- | --- | --- | --- | --- |
+| Tsd. Euro | Fremdwährung |  |  |  |
+| Währung | Tsd. |  |  |  |
 
 Die geplante durchgerechnete Kapitalquote am Zielunternehmen beträgt ____ Prozent.
 
-### Anlage 8 — (zu § 15)
+Beteiligungsstruktur
+
+| Beteiligtes Unternehmen | Beteiligungs- unternehmen | Besonderer Vermittler | Art⁹ | Kapitalanteil10, | Stimmrechts- anteil in Prozent10, | Beherr- schender Einfluss |
+| --- | --- | --- | --- | --- | --- | --- |
+| in Prozent | Tsd. Euro |  |  |  |  |  |
+
+In der „Unternehmensliste“ ist in der ersten Zeile der Anzeigepflichtige und in der letzten Zeile das Zielunternehmen aufzuführen. Bei Stimmrechtszurechnung sind dazwischen in einer logischen Reihenfolge alle vermittelnden Unternehmen, alle sonstigen Vermittler von Kapital- oder Stimmrechtsanteilen nach § 2 Absatz 23 WpIG einschließlich der Personen, mit denen im Zusammenwirken in sonstiger Weise eine bedeutende Beteiligung gehalten werden soll oder gehalten wird, aufzuführen. Die Anzahl der Zeilen in der „Unternehmensliste“ ist bei Bedarf beliebig erweiterbar.
+
+Die Postleitzahl ist nur von Inländern anzugeben.
+
+Nur anzugeben, sofern eine Eintragung bzw. Rechtsträgerkennung vorliegt.
+
+Es ist die dreistellige Schlüsselnummer entsprechend der „Kundensystematik für die Bankenstatistik“ einzutragen.
+
+Legal Entity Identifier.
+
+Sofern das Kapital des Unternehmens nicht auf Euro lautet, ist zusätzlich das Kapital in ausländischer Währung (in Tsd.) anzugeben. Das Kapital ist zum Kurs des Meldestichtages umzurechnen.
+
+Ist der Anzeigepflichtige oder der die zukünftig gehaltenen Kapital- oder Stimmrechtsanteile Vermittelnde ein Mutterunternehmen des Zielunternehmens, ist „Mutter“ einzutragen. Ist der die zukünftig gehaltenen Kapital- oder Stimmrechtsanteile Vermittelnde ein Schwesterunternehmen des Zielunternehmens, ist „Schwester“ einzutragen. Ansonsten ist das Feld nicht auszufüllen.
+
+Alle Beteiligungsbeziehungen zur Darstellung des Beteiligungsgeflechtes, beginnend beim Anzeigepflichtigen über die Vermittler von Anteilen bis hin zum Zielunternehmen, sind in logischer Reihenfolge in der Beteiligungsstruktur darzustellen. In der ersten Zeile ist in der ersten Spalte „Beteiligtes Unternehmen“ stets der Anzeigepflichtige und in der zweiten Spalte grundsätzlich das erste Beteiligungsunternehmen einzutragen, das Anteile an dem ihm nachfolgenden weiten Beteiligungsunternehmen dem Anzeigepflichtigen vermittelt. In der folgenden Zeile, in der die Beziehung (Verkettung) zwischen dem ersten und dem zweiten Beteiligungsunternehmen darzustellen ist, tritt grundsätzlich das erste Beteiligungsunternehmen an die Stelle des Anzeigepflichtigen (Spalte 1), und das zweite Beteiligungsunternehmen tritt grundsätzlich an die Stelle des ersten Beteiligungsunternehmens (Spalte 2). Entsprechendes gilt für die Darstellung der folgenden Beteiligungsbeziehungen bis hin zum Zielunternehmen, das stets in Spalte 2 einzutragen ist. Eine Ausnahme gilt für den Fall, dass in einer oder mehreren Beteiligungsbeziehungen eine sonstige Stimmrechtszurechnung nach § 2 Absatz 23 WpIG oder eine sonstige Zurechnung von Kapital- oder Stimmrechtsanteilen durch Zusammenwirken mit anderen erfolgt. Die Beteiligungsbeziehungen sind dann wie folgt darzustellen: Derjenige, der in der jeweils betrachteten Beteiligungsbeziehung die betreffenden Anteile unmittelbar hält, ist in der Spalte „Besonderer Vermittler“, und derjenige, dem die betreffenden Anteile zugerechnet werden, ist in der ersten Spalte „Beteiligtes Unternehmen“ einzutragen. Diese Differenzierung ist aus technischen Gründen vorzunehmen und ermöglicht getrennte Auswertungen durch die Behörde.
+
+Liegt eines der folgenden besonderen Zurechnungsverhältnisse vor, ist in der Spalte „Besonderer Vermittler“ die Nummer der Person oder des Unternehmens laut Unternehmensliste einzutragen, die oder das die besondere Vermittlerposition gemäß der folgenden Übersicht einnimmt. In der Spalte „Art“ ist der entsprechende Kennbuchstabe des besonderen Zurechnungsverhältnisses zu vermerken. Eine Mehrfachauswahl ist zulässig.
+
+| Verhältnis | Besonderer Vermittler | Spalte Art |
+| --- | --- | --- |
+| § 34 Absatz 1 Satz 1 Nummer 2 WpHG | Dritter im Sinne des § 34 Absatz 1 Satz 1 Nummer 2 WpHG (insbesondere Treuhänder) | „T“ |
+| § 34 Absatz 1 Satz 1 Nummer 3 WpHG | Sicherungsnehmer | „S“ |
+| § 34 Absatz 1 Satz 1 Nummer 4 WpHG | Nießbrauchsgeber | „N“ |
+| § 34 Absatz 1 Satz 1 Nummer 5 WpHG | Erklärungsempfänger | „E“ |
+| § 34 Absatz 1 Satz 1 Nummer 6 WpHG | Vertretener im Sinne des § 22 Absatz 1 Satz 1 Nummer 6 WpHG | „V“ |
+| § 34 Absatz 1 Satz 1 Nummer 7 WpHG | Auf Grund einer Vereinbarung zur Ausübung der Stimmrechte Berechtigter im Sinne des § 34 Absatz 1 Satz 1 Nummer 7 WpHG | „A“ |
+| § 34 Absatz 1 Satz 1 Nummer 8 WpHG | Verwahrer im Sinne des § 34 Absatz 1 Satz 1 Nummer 8 WpHG | „W“ |
+| § 34 Absatz 2 Satz 1 WpHG | Dritter im Sinne des § 22 Absatz 2 Satz 1 WpHG | „D“ |
+| Unterbeteiligungsverhältnis | Hauptbeteiligter | „H“ |
+| Zusammenwirken in sonstiger Weise | Vermittelnder | „Z“ |
+
+Beteiligung am Nennwert (Nennkapital, Summe der Kapitalanteile); bei Personenhandelsgesellschaften und Gesellschaften des bürgerlichen Rechts ist auf das durch den Gesellschaftsvertrag festgelegte Beteiligungsverhältnis abzustellen. Angaben in Prozent mit einer Stelle nach dem Komma. Sofern der Nennwert nicht auf Euro lautet, ist zusätzlich der Nennwert in ausländischer Währung (in Tsd.) anzugeben. Der Nennwert ist zum Kurs des Meldestichtages umzurechnen.
+
+Beabsichtigter unmittelbarer Anteil des vorhergehenden Unternehmens der Beteiligungskette an dem hier genannten Zielunternehmen (keine durchgerechneten Quoten).
+
+Nur auszufüllen, soweit vom Kapitalanteil abweichend; Angaben in Prozent mit einer Stelle nach dem Komma.
+
+Nur anzukreuzen, wenn sich die Tochtereigenschaft eines zwischengeschalteten Beteiligungsunternehmens nicht aus der Höhe des Kapital- und/oder Stimmrechtsanteils herleiten lässt. Angaben zu den Kapital- und ggf. abweichenden Stimmrechtsanteilen sind in jedem Fall zu machen.
+
+### Anlage 8 — (zu § 15) Formular WpI-PB Passivische Beteiligungsanzeige
+
+(Fundstelle: BGBl. 2023 I Nr. 349, S. 30 - 32)
 
 (Anzeige nach § 64 Absatz 1 Nummer 9 oder § 64 Absatz 4 Nummer 2 des Wertpapierinstitutsgesetzes)
 
-### Anlage 9 — (zu § 19)
+| Bundesanstalt für Finanzdienstleistungsaufsicht |  | Deutsche Bundesbank Hauptverwaltung |  | Ident-Nummer des Wertpapierinstituts |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  |  | Wird von der Behörde ausgefüllt |  |
 
-### Anlage 10 — (zu § 19)
+| 1. Angaben zum Wertpapierinstitut |  |
+| --- | --- |
+| Firma (laut Registereintragung) |  |
+| Sitz mit PLZ |  |
+| BAK-Nummer |  |
+
+| 2. Anzeige |  |  |  |
+| --- | --- | --- | --- |
+| □ Einzelanzeige □ Sammelanzeige (Das ist Teilanzeige Nummer __ von insgesamt __ Teilanzeigen.) |  |  |  |
+| Datum der Wirksamkeit/Stichtag |  |  |  |
+| 2.1 Art der Anzeige | □ Bedeutende Beteiligung (§ 64 Absatz 1 Nummer 9, § 64 Absatz 4 Nummer 2 WpIG) □ Inhaber einer bedeutenden Beteiligung an einem dem Wertpapierinstitut nachgeordneten ausländischen Unternehmen (§ 64 Absatz 4 Nummer 2 WpIG) |  |  |
+| 2.2 Anlass der Anzeige | □ Erwerb | □ Veränderung | □ Aufgabe |
+| einer bedeutenden Beteiligung |  |  |  |
+| 2.3 Anteilseigner |  |  |  |
+|  | Name/Firma und Rechtsform (laut Registereintragung) |  |  |
+| Geburtsdatum (bei natürlichen Personen) |  |  |  |
+| Sitz mit PLZ |  |  |  |
+| Sitzstaat |  |  |  |
+| Ident-Nummer (falls bekannt) |  |  |  |
+| Register-Nummer/Amtsgericht² | LEI | Wirtschaftszweig | Servicenummer |
+| 2.4 Angaben zum nachgeordneten ausländischen Unternehmen (nur auszufüllen bei der Anzeige einer bedeutenden Beteiligung eines Dritten an einem nachgeordneten ausländischen Unternehmen (§ 64 Absatz 4 Nummer 2 WpIG)) |  |  |  |
+|  | Firma und Rechtsform (laut Registereintragung) |  |  |
+| Sitz mit PLZ |  |  |  |
+| Sitzstaat |  |  |  |
+| Ident-Nummer (falls bekannt) | LEI³ | Wirtschaftszweig⁴ | Servicenummer⁵ |
+
+| 3. Angaben zu den Beteiligungsquoten, |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| (wird durch die Bundesbank ausgefüllt) Ident-Nummer des Anteilseigners/ Beteiligungsunternehmens | Firma, Rechtsform und Sitz (lt. Registereintragung) mit PLZ und Sitzstaat; Register-Nummer/Amtsgericht, LEI; Wirtschaftszweig; bei natürlichen Personen zusätzlich Angabe des vollständigen Namen und Geburtsdatum; Ident-Nummer (falls bekannt); Servicenummer | Kapitalanteil, | Kapital des Wertpapier- instituts/Unter- nehmens Tsd. Euro | Stimm- rechts-an- teil10, in Prozent | Verhältnis zum Wert- papier- institut |
+| % | Tsd. Euro |  |  |  |  |
+| Der Anteilseigner hält an dem Wertpapierinstitut eine durchgerechnete Kapitalquote in Höhe von ____ Prozent. |  |  |  |  |  |
+
+| 4. Weitere Angaben |  |
+| --- | --- |
+| 4.1 Wird die Beteiligung an dem Wertpapierinstitut (bei Anzeigen nach § 64 Absatz 4 Nummer 2 WpIG: an dem nachgeordneten ausländischen Unternehmen) von dem Anteilseigner im Zusammenwirken mit anderen Personen oder Unternehmen gehalten |  |
+| □ Nein. | □ Ja. Es sind in der Unternehmensliste der Anlage für komplexe Beteiligungsstrukturen nähere Angaben zu den anderen Personen oder Unternehmen zu machen. |
+| 4.2 Nur auszufüllen, wenn keine oder weniger als 10 Prozent der Kapital- oder Stimmrechtsanteile gehalten werden |  |
+| □ Auf die Geschäftsführung kann ein maßgeblicher Einfluss ausgeübt werden. |  |
+| 4.3 Wird das Wertpapierinstitut durch den Erwerb Teil einer Gruppe? |  |
+| □ Nein. | □ Ja. Bitte geben Sie ein, um welche Gruppe es sich handelt: |
+
+5. Besondere Bemerkungen
+
+| 6. Kontakt für Rückfragen |  |
+| --- | --- |
+| Name |  |
+| Telefon-Nummer |  |
+| E-Mail |  |
+
+| 7. Unterschrift |  |
+| --- | --- |
+| Ort/Datum | eigenhändige Unterschrift |
+
+Bitte Auswahl treffen aus folgenden Möglichkeiten: Kreditinstitut (§ 2 Absatz 15 WpIG), Finanzinstitut (§ 2 Absatz 36 WpIG), Finanzholdinggesellschaft (Artikel 4 Absatz 1 Nummer 20 CRR), gemischte Holdinggesellschaft (Artikel 4 Absatz 1 Nummer 22 CRR), gemischte Finanzholdinggesellschaft (§ 2 Absatz 28 WpIG), Versicherungs-Holdinggesellschaft (§ 7 Nummer 31 VAG), Wertpapierinstitut (§ 2 Absatz 1 WpIG), Anbieter von Nebendienstleistungen (§ 2 Absatz 9 WpIG), Erstversicherungsunternehmen (§ 7 Nummer 33 Variante 1 VAG), Zahlungsinstitut (§ 1 Absatz 1 Satz 1 Nummer 1 ZAG), E-Geld-Institut (§ 1 Absatz 2 Satz 1 Nummer 1 ZAG), Kapitalverwaltungsgesellschaft (§ 17 KAGB), Rückversicherungsunternehmen (§ 7 Nummer 33 Variante 2 VAG), Investmentholdinggesellschaft (§ 2 Absatz 27 WpIG), Finanzholding (Artikel 4 Absatz 1 Nummer 16 IFR), vertraglich gebundener Vermittler (Artikel 4 Absatz 1 Nummer 52 IFR), sonstiges Unternehmen oder sonstiger Anteilseigner. Mehrfachauswahl ist nicht zulässig. Treffen gleichzeitig mehrere Varianten zu, ist die speziellere anzukreuzen. Ist eine speziellere Auswahl nicht festlegbar, ist diejenige Variante auszuwählen, die dem größten Anteil am Geschäft des Unternehmens entspricht. Die Auswahl „sonstiger Anteilseigner“ ist nur für Anteilseigner ohne Unternehmenseigenschaft zu treffen.
+
+Nur bei inländischen Anteilseignern anzugeben.
+
+Sofern eine einheitliche Identifikationsnummer „Legal Entity Identifier“ (LEI) existiert, ist diese anzugeben. Vorläufer der LEI, sog. Pre-LEIs sind ebenfalls zu berücksichtigen.
+
+Dreistellige Schlüsselnummer entsprechend „Kundensystematik für die Bankenstatistik“.
+
+Servicefeld für die elektronische Einreichung.
+
+Einzutragen ist die vollständige Beteiligungskette mit den jeweiligen unmittelbaren Beteiligungsquoten zwischen den Beteiligungsunternehmen. Die Kette beginnt in der ersten Zeile mit dem anzuzeigenden Anteilseigner laut Nummer 2.3 und endet mit dem anzeigepflichtigen Wertpapierinstitut. In der ersten Zeile ist neben der Firma des Anteilseigners lediglich dessen Verhältnis zum Wertpapierinstitut anzugeben. Ab der zweiten Zeile sind auch die Angaben zu den Anteilen auszufüllen.
+
+Angaben zu den Beteiligungsquoten sind immer zu machen. Das Hauptformular ist dabei nur geeignet für einfache mittelbare Beteiligungsverhältnisse bis zu maximal drei Hierarchieebenen. Für komplexe Beteiligungsstrukturen oder mittelbare Beteiligungsverhältnisse über mehr als drei Ebenen sind die Angaben zu den Beteiligungsquoten in der Anlage für komplexe Beteiligungsstrukturen zu machen. In diesem Fall ist die Tabelle unter Nummer 3 des Hauptformulars nicht auszufüllen. Die durchgerechnete Kapitalquote unter Nummer 3 des Hauptformulars ist in jedem Fall anzugeben. Ggf. ist zusätzlich ein Organigramm beizufügen. Die Anlage für komplexe Beteiligungsstrukturen ist in jedem Fall einzureichen, wenn
+
+– in den Beteiligungsstrukturen Treuhandverhältnisse vorkommen,
+
+– die Beteiligung von einem Anteilseigner gleichzeitig unmittelbar und mittelbar oder über mehrere Beteiligungsketten gehalten wird,
+
+– sich die Tochtereigenschaft eines zwischengeschalteten Beteiligungsunternehmens nicht aus der Höhe des Kapital- und/oder Stimmrechtsanteils herleiten lässt,
+
+– enge Verbindungen zu Schwesterunternehmen (§ 1 Absatz 7 KWG) angezeigt werden. In der Anlage für komplexe Beteiligungsstrukturen ist dabei lediglich die vollständige Beteiligungskette vom gemeinsamen Mutterunternehmen zum Schwesterunternehmen anzugeben,
+
+– eine bedeutende Beteiligung an einem dem anzeigepflichtigen Wertpapierinstitut gemäß § 10a Absatz 1 KWG nachgeordneten ausländischen Unternehmen angezeigt wird. In der Anlage für komplexe Beteiligungsstrukturen ist dabei lediglich die vollständige Beteiligungskette vom Anteilseigner zum nachgeordneten ausländischen Unternehmen anzugeben.
+
+Zu dem unter Nummer 2.3 angezeigten Anteilseigner müssen die Angaben zum Unternehmen (Firma, Rechtsform und Sitz (lt. Registereintragung) mit PLZ und Land; Register-Nummer/Amtsgericht; LEI; Wirtschaftszweig; Ident-Nummer (falls bekannt); Servicenummer), die schon unter Nummer 2.3 gemacht wurden, in den Angaben zu den Beteiligungsquoten nicht wiederholt werden. Lediglich die Firma des Anteilseigners muss eingetragen werden.
+
+Beteiligung am Nennwert (Nennkapital, Summe der Kapitalanteile); bei Personenhandelsgesellschaften und Gesellschaften des bürgerlichen Rechts ist auf das durch den Gesellschaftsvertrag festgelegte Beteiligungsverhältnis abzustellen. Angaben in Prozent mit einer Stelle nach dem Komma. Fremdwährungsbeträge sind in Euro umzurechnen. Sofern der Nennwert nicht auf Euro lautet, ist zusätzlich der Nennwert in ausländischer Währung (in Tsd.) anzugeben. Der Nennwert ist zum Kurs des Meldestichtages umzurechnen.
+
+Unmittelbarer Anteil des vorhergehenden Anteilseigners der Beteiligungskette an dem hier genannten Beteiligungsunternehmen (keine durchgerechneten Quoten).
+
+Sofern das Kapital des Unternehmens nicht auf Euro lautet, ist zusätzlich das Kapital in ausländischer Währung (in Tsd.) anzugeben. Das Kapital ist zum Kurs des Meldestichtages umzurechnen.
+
+Nur auszufüllen, soweit vom Kapitalanteil abweichend; Angaben in Prozent mit einer Stelle nach dem Komma.
+
+Ist das Beteiligungsunternehmen ein Mutterunternehmen des anzeigepflichtigen Wertpapierinstituts, ist „Mutter“ einzutragen. Ansonsten ist das Feld nicht auszufüllen.
+
+Namensaktien, Vinkulierte Namensaktien, ohne Nennkapital, Komplementär, Kommanditist, Anteil nicht voll einbezahlt, Kapitalveränderung, Fusion, Stammdatenänderung, abweichende Stimmrechtsanteile, Beteiligung resultiert ganz oder teilweise aus einem stillen Beteiligungsverhältnis, Unterbeteiligung.
+
+### Anlage 9 — (zu § 19) Formular WpI-GVWI Finanzinformationen gemäß § 66 Absatz 2 WpIG – Gewinn- und Verlustrechnung –
+
+(Fundstelle: BGBl. 2023 I Nr. 349, S. 33 - 35)
+
+|  |  |  |  |  |  |  |  |  | Stand: | _____________________ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Institutsnummer: | __________________ |  | Prüfziffer: | _________________ |  | Firma: | ____________________________________ |  | Ort: | _____________________ |
+| Die angegebenen Beträge lauten auf volle Euro. |  |  |  |  |  |  |  |  |  |  |
+
+| Gewinn- und Verlustrechnung |  | noch Gewinn- und Verlustrechnung |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 010 | Zinserträge |  | 010 | ____________ |  | 140 | Abschreibungen und Wertberichtigungen auf Forderungen und bestimmte Wertpapiere sowie Zuführung zu Rückstellungen im Kreditgeschäft |  | 140 | ____________ |  |  |  |  |
+|  | darunter: 011 | aus Kredit- und Geldmarktgeschäften |  | 011 | ____________ |  |  |  |  |  |  |  |  |  |
+|  | darunter: 012 | aus festverzinslichen Wertpapieren und Schuldbuchforderungen |  | 012 | ____________ |  | 150 | Erträge aus Zuschreibungen zu Forderungen und bestimmten Wertpapieren sowie aus der Auflösung von Rückstellungen im Kreditgeschäft |  | 150 | ____________ |  |  |  |
+| 020 | Zinsaufwendungen |  | 020 | ____________ |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  | 160 | Abschreibungen und Wertberichtigungen auf Beteiligungen, Anteile an verbundenen Unternehmen und wie Anlagevermögen behandelte Wertpapiere |  | 160 | ____________ |  |
+| 030 | Laufende Erträge |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 031 | aus Aktien und anderen nicht festverzinslichen Wertpapieren |  | 031 | ____________ |  | 170 | Erträge aus Zuschreibungen zu Beteiligungen, Anteilen an verbundenen Unternehmen und wie Anlagevermögen behandelten Wertpapieren |  | 170 | ____________ |  |  |  |
+|  | 032 | aus Beteiligungen |  | 032 | ____________ |  |  |  |  |  |  |  |  |  |
+|  | 033 | aus Anteilen an verbundenen Unternehmen |  | 033 | ____________ |  | 180 | Aufwendungen aus Verlustübernahme |  | 180 | ____________ |  |  |  |
+|  |  | (031 + 032 + 033) |  | 030 | ____________ |  | 181 | Übrige Ergebnisbeiträge, |  | 181 | ____________ |  |  |  |
+| 040 | Erträge aus Gewinngemeinschaften, Gewinnabführungs- oder Teilgewinnabführungsverträgen |  | 040 | ____________ |  | 200 | Ergebnis der normalen Geschäftstätigkeit³ (010 - 020 + 030 + 040 + 050 - 060 + 070 - 080 + 090 - 110 - 120 - 130 - 140 + 150 - 160 + 170 - 180 + 181) |  | 200 | ____________ |  |  |  |  |
+| 050 | Provisionserträge |  | 050 | ____________ |  |  |  |  |  |  |  |  |  |  |
+| 060 | Provisionsaufwendungen |  | 060 | ____________ |  | 210 | Außerordentliches Ergebnis³ |  |  |  |  |  |  |  |
+| 070 | Ertrag des Handelsbestands |  | 070 | ____________ |  |  | 211 | Außerordentliche Erträge |  | 211 | ____________ |  |  |  |
+|  | darunter: 071 | Wertpapiere² |  | 071 | ____________ |  |  | 212 | Außerordentliche Aufwendungen |  | 212 | ____________ |  |  |
+|  | darunter: 072 | Futures² |  | 072 | ____________ |  |  |  | (211 - 212) |  | 210 | ____________ |  |  |
+|  | darunter: 073 | Optionen² |  | 073 | ____________ |  | 220 | Steuern vom Einkommen und vom Ertrag |  | 220 | ____________ |  |  |  |
+|  | darunter: 074 | Devisen² |  | 074 | ____________ |  | 230 | Sonstige Steuern, soweit nicht unter Position 130 ausgewiesen |  | 230 | ____________ |  |  |  |
+|  | darunter: 075 | Kursdifferenzen aus Aufgabegeschäften² |  | 075 | ____________ |  | 240 | Erträge aus Verlustübernahme |  | 240 | ____________ |  |  |  |
+| 080 | Aufwand des Handelsbestands |  | 080 | ____________ |  | 250 | Auf Grund einer Gewinngemeinschaft, eines Gewinnabführungs- oder eines Teilgewinnabführungsvertrags abgeführte Gewinne |  | 250 | ____________ |  |  |  |  |
+|  | darunter: 081 | Wertpapiere |  | 081 | ____________ |  | 260 | Periodengewinn/Periodenverlust³ (200 + 210 - 220 - 230 + 240 - 250) |  | 260 | ____________ |  |  |  |
+|  | darunter: 082 | Futures² |  | 082 | ____________ |  |  |  |  |  |  |  |  |  |
+|  | darunter: 083 | Optionen² |  | 083 | ____________ |  |  |  |  |  |  |  |  |  |
+|  | darunter: 084 | Devisen² |  | 084 | ____________ |  |  |  |  |  |  |  |  |  |
+|  | darunter: 085 | Kursdifferenzen aus Aufgabegeschäften² |  | 085 | ____________ |  |  |  |  |  |  |  |  |  |
+| 090 | Sonstige betriebliche Erträge |  | 090 | ____________ |  |  |  |  |  |  |  |  |  |  |
+| 110 | Allgemeine Verwaltungsaufwendungen |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 111 | Personalaufwand |  | 111 | ____________ |  |  |  |  |  |  |  |  |  |
+|  |  | darunter: 112 | Löhne und Gehälter |  | 112 | ____________ |  |  |  |  |  |  |  |  |
+|  |  | darunter: 113 | Soziale Abgaben und Aufwendungen für Altersversorgung und für Unterstützung |  | 113 | ____________ |  |  |  |  |  |  |  |  |
+|  | 114 | andere Verwaltungsaufwendungen |  | 114 | ____________ |  |  |  |  |  |  |  |  |  |
+|  |  | (111 + 114) |  | 110 | ____________ |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  | Größere Veränderungen einzelner Positionen bitte gesondert erläutern. |  |  |  |  |  |  |  |
+| 120 | Abschreibungen und Wertberichtigungen auf immaterielle Anlagewerte und Sachanlagen |  | 120 | ____________ |  |  |  |  |  |  |  |  |  |  |
+| 130 | Sonstige betriebliche Aufwendungen |  | 130 | ____________ |  |  |  |  |  |  |  |  |  |  |
+
+Angaben bitte ohne Kommastellen, Rundung nach kaufmännischer Rundungsregel (5/4). Umrechnung von nicht auf Euro lautenden Positionen (Fremdwährungspositionen): Fremdwährungspositionen sind zu dem jeweiligen von der EZB am Meldestichtag festgestellten und von der Bundesbank veröffentlichten Referenzkurs („ESZB-Referenzkurs“) in Euro umzurechnen. Bei der Umrechnung von Währungen, für die kein ESZB-Referenzkurs veröffentlicht wird, sind die Mittelkurse aus feststellbaren An- und Verkaufskursen des Stichtags zugrunde zu legen. Positionen, die nicht als Bestandteil der Fremdwährungsposition behandelt werden, dürfen zu dem bei der Erstverbuchung verwendeten Devisenkurs umgerechnet werden. In den Meldungen für die Zweigstellen im Ausland sind Fremdwährungsbeträge direkt in die Währung umzurechnen, in der die Meldung erstellt wird, ohne Zwischenumrechnung in die Währung des Sitzlandes.
+
+Nur untergliedert anzugeben von Wertpapierinstituten, die Wertpapierdienstleistungen im Sinne des § 2 Absatz 2 Nummer 10 bzw. § 17 Absatz 1 Nummer 1 WpIG erbringen.
+
+Vorzeichen angeben.
+
+In diesem Posten sind den übrigen Posten nicht zuordenbare Ergebnisbestandteile zu berücksichtigen.
+
+### Anlage 10 — (zu § 19) Formular WpI-STWI Finanzinformationen gemäß § 66 Absatz 2 WpIG – Vermögensstatus –
+
+(Fundstelle: BGBl. 2023 I Nr. 349, S. 36 - 38)
+
+|  |  |  |  |  |  |  |  |  | Stand: | _____________________ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Institutsnummer: | __________________ |  | Prüfziffer: | _________________ |  | Firma: | ____________________________________ |  | Ort: | _____________________ |
+| Die angegebenen Beträge lauten auf volle Euro. |  |  |  |  |  |  |  |  |  |  |
+
+| Aktiva |  | Passiva |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 010 | Kassenbestand |  | 010 | ____________ |  | 210 | Verbindlichkeiten gegenüber Kreditinstituten |  | 210 | ____________ |  |  |  |  |
+| 020 | Guthaben bei Zentralnotenbanken |  | 020 | ____________ |  | 220 | Verbindlichkeiten gegenüber Kunden |  | 220 | ____________ |  |  |  |  |
+| 030 | Schatzwechsel, unverzinsliche Schatzanweisungen und ähnliche Schuldtitel öffentlicher Stellen, refinanzierbar |  | 030 | ____________ |  | 230 | Verbriefte Verbindlichkeiten |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  | 231 | begebene Schuldverschreibungen |  | 231 | ____________ |  |
+| 040 | Wechsel, refinanzierbar |  | 040 | ____________ |  |  | 232 | begebene Geldmarktpapiere |  | 232 | ____________ |  |  |  |
+|  |  |  |  |  |  |  |  |  | 233 | eigene Akzepte und Solawechsel im Umlauf |  | 233 | ____________ |  |
+| 050 | Forderungen an Kreditinstitute |  |  |  |  |  | 234 | sonstige verbriefte Verbindlichkeiten |  | 234 | ____________ |  |  |  |
+|  | 051 | täglich fällig |  | 051 | ____________ |  |  |  | (231 + 232 + 233 + 234) |  | 230 | ____________ |  |  |
+|  | 052 | andere Forderungen |  | 052 | ____________ |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | 235 | Handelsbestand |  | 235 | ____________ |  |  |
+|  |  | (051 + 052) |  | 050 | ____________ |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | 240 | Treuhandverbindlichkeiten |  | 240 | ____________ |  |  |
+| 060 | Forderungen an Kunden |  | 060 | ____________ |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | 250 | Rechnungsabgrenzungsposten |  | 250 | ____________ |  |  |
+| 070 | Schuldverschreibungen und andere festverzinsliche Wertpapiere |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | 260 | Rückstellungen |  | 260 | ____________ |  |  |
+|  | 071 | Geldmarktpapiere (soweit nicht in Position 030 erfasst) |  | 071 | ____________ |  |  |  |  |  |  |  |  |  |
+|  | 072 | Anleihen und Schuldverschreibungen |  | 072 | ____________ |  | 280 | Nachrangige Verbindlichkeiten |  | 280 | ____________ |  |  |  |
+|  | 073 | eigene Schuldverschreibungen |  | 073 | ____________ |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | 290 | Genussrechtskapital |  | 290 | ____________ |  |  |
+|  |  | (071 + 072 + 073) |  | 070 | ____________ |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  | darunter: 291 | vor Ablauf von zwei Jahren fällig |  | 291 | ____________ |  |
+| 080 | Aktien und andere nicht festverzinsliche Wertpapiere |  | 080 | ____________ |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | 300 | Fonds für allgemeine Bankrisiken |  | 300 | ____________ |  |  |
+| 081 | Handelsbestand |  | 081 | ____________ |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  | darunter: 301 | gemäß § 340e Absatz 4 HGB |  | 301 | ____________ |  |
+| 090 | Beteiligungen |  | 090 | ____________ |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | 310 | Eigenkapital |  |  |  |  |  |
+|  | darunter: 091 | an Kreditinstituten |  | 091 | ____________ |  |  |  |  |  |  |  |  |  |
+|  | darunter: 092 | an Finanzdienstleistungs- oder Wertpapierinstituten |  | 092 | ____________ |  |  | 311 | gezeichnetes Kapital |  | 311 | ____________ |  |  |
+|  |  |  |  |  |  |  |  | darunter: 312 | stille Einlagen |  | 312 | ____________ |  |  |
+| 100 | Anteile an verbundenen Unternehmen |  | 100 | ____________ |  |  | 313 | Abzugsposten: nicht eingeforderte ausstehende Einlagen |  | 313./. | ____________ |  |  |  |
+|  |  |  |  |  |  |  |  |  | 318 | Eingefordertes Kapital: (311 + (./.) 313) |  | 318 | ____________ |  |
+|  | darunter: 101 | an Kreditinstituten |  | 101 | ____________ |  |  | 314 | Rücklagen |  | 314 | ____________ |  |  |
+|  | darunter: 102 | an Finanzdienstleistungs- oder Wertpapierinstituten |  | 102 | ____________ |  |  | 315 | Gewinnvortrag/Verlustvortrag |  | 315 | ____________ |  |  |
+|  |  |  |  |  |  |  |  |  | 316 | Bilanzgewinn/Bilanzverlust² |  | 316 | ____________ |  |
+| 110 | Treuhandvermögen |  | 110 | ____________ |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | (318 + 314 + (./.) 315 + (./.) 316) |  | 310 | ____________ |  |
+| 120 | Ausgleichsforderungen gegen die öffentliche Hand (einschließlich Schuldverschreibungen aus dem Umtausch von Ausgleichsforderungen) |  | 120 | ____________ |  | 320 | Sonstige Verbindlichkeiten |  | 320 | ____________ |  |  |  |  |
+| 130 | Immaterielle Anlagewerte |  | 130 | ____________ |  | 322 | Übrige Passiva |  | 322 | ____________ |  |  |  |  |
+| 140 | Sachanlagen |  | 140 | ____________ |  |  | darunter: 323 | Periodengewinn |  | 323 | ____________ |  |  |  |
+| 141 | Eingefordertes, noch nicht eingezahltes Kapital |  | 141 | ____________ |  | 330 | Summe der Passiva (210 + 220 + 230 + 235 + 240 + 250 + 260 + 280 + 290 + 300 + 310 + 320 + 322) |  | 330 | ____________ |  |  |  |  |
+| 170 | Sonstige Vermögensgegenstände |  | 170 | ____________ |  | _______________________________________________________ |  |  |  |  |  |  |  |  |
+| 180 | Rechnungsabgrenzungsposten |  | 180 | ____________ |  | 340 | Eventualverbindlichkeiten |  |  |  |  |  |  |  |
+| 181 | Übrige Aktiva |  | 181 | ____________ |  |  | 341 | Eventualverbindlichkeiten aus weitergegebenen abgerechneten Wechseln (einschließlich eigener Ziehungen) |  | 341 | ____________ |  |  |  |
+|  | darunter: 182 | Periodenverlust |  | 182 | ____________ |  |  | 342 | Verbindlichkeiten aus Bürgschaften und Gewährleistungsverträgen |  | 342 | ____________ |  |  |
+| 190 | Nicht durch Eigenkapital gedeckter Fehlbetrag |  | 190 | ____________ |  |  | 343 | Haftung aus der Bestellung von Sicherheiten für fremde Verbindlichkeiten |  | 343 | ____________ |  |  |  |
+| 200 | Summe der Aktiva (010 + 020 + 030 + 040 + 050 + 060 + 070 + 080 + 081 + 090 + 100 + 110 + 120 + 130 + 140 + 141 + 170 + 180 + 181 + 190) |  | 200 | ____________ |  |  |  | (341 + 342 + 343) |  | 340 | ____________ |  |  |  |
+|  |  |  |  |  |  |  |  | 350 | Plazierungs- und Übernahmeverpflichtungen |  | 350 | ____________ |  |  |
+|  |  |  |  |  |  |  |  | 360 | Rücknahmeverpflichtungen aus unechten Pensionsgeschäften |  | 360 | ____________ |  |  |
+|  |  |  |  |  |  |  |  | 370 | Unwiderrufliche Kreditzusagen |  | 370 | ____________ |  |  |
+|  |  |  |  |  |  |  |  |  | Größere Veränderungen einzelner Positionen bitte gesondert erläutern. |  |  |  |  |  |
+
+Angaben bitte ohne Kommastellen, Rundung nach kaufmännischer Rundungsregel (5/4). Umrechnung von nicht auf Euro lautenden Aktiv- und Passivpositionen (Fremdwährungspositionen): Fremdwährungspositionen sind zu dem jeweiligen von der EZB am Meldestichtag festgestellten und von der Bundesbank veröffentlichten Referenzkurs („ESZB-Referenzkurs“) in Euro umzurechnen. Bei der Umrechnung von Währungen, für die kein ESZB-Referenzkurs veröffentlicht wird, sind die Mittelkurse aus feststellbaren An- und Verkaufskursen des Stichtags zugrunde zu legen. Vermögensgegenstände, die nicht als Bestandteil der Fremdwährungsposition behandelt werden, dürfen zu dem bei der Erstverbuchung verwendeten Devisenkurs umgerechnet werden. In den Meldungen für die Zweigstellen im Ausland sind Fremdwährungsbeträge direkt in die ohne Zwischenumrechnung in die Währung des Sitzlandes.
+
+Vorzeichen angeben.
 
 ### Anlage 11
 
+(Fundstelle: BGBl. 2026 I Nr. 81, S. 109)
+
 ### Anlage 12
+
+(Fundstelle: BGBl. 2026 I Nr. 81, S. 110)
 
 ### Anlage 13
 
+(Fundstelle: BGBl. 2026 I Nr. 81, S. 111)
+
 ### Anlage 14
+
+(Fundstelle: BGBl. 2026 I Nr. 81, S. 112)
 
 ### Anlage 15
 
+(Fundstelle: BGBl. 2026 I Nr. 81, S. 113)
+
 ### Anlage 16
+
+(Fundstelle: BGBl. 2026 I Nr. 81, S. 114)
 
 ### Anlage 17
 
+(Fundstelle: BGBl. 2026 I Nr. 81, S. 115)
+
 ### Anlage 18
+
+(Fundstelle: BGBl. 2026 I Nr. 81, S. 116)
 
 ### Anlage 19
 
+(Fundstelle: BGBl. 2026 I Nr. 81, S. 117)
+
 ### Anlage 20
+
+(Fundstelle: BGBl. 2026 I Nr. 81, S. 118)
 
 ### Anlage 21
 
+(Fundstelle: BGBl. 2026 I Nr. 81, S. 119)
+
 ### Anlage 22
+
+(Fundstelle: BGBl. 2026 I Nr. 81, S. 120)
 
 ### Anlage 23
 
+(Fundstelle: BGBl. 2026 I Nr. 81, S. 121)
+
 ### Anlage 24
+
+(Fundstelle: BGBl. 2026 I Nr. 81, S. 122)
 
 ### Anlage 25
 
+(Fundstelle: BGBl. 2026 I Nr. 81, S. 123)
+
 ### Anlage 26
+
+(Fundstelle: BGBl. 2026 I Nr. 81, S. 124)
 
 ### Anlage 27
 
+(Fundstelle: BGBl. 2026 I Nr. 81, S. 125)
+
 ### Anlage 28
+
+(Fundstelle: BGBl. 2026 I Nr. 81, S. 126)
 
 ### Anlage 29
 
+(Fundstelle: BGBl. 2026 I Nr. 81, S. 127)
+
 ### Anlage 30
+
+(Fundstelle: BGBl. 2026 I Nr. 81, S. 128)
 
 ### Anlage 31
 
+(Fundstelle: BGBl. 2026 I Nr. 81, S. 129)
+
 ### Anlage 32
 
+(Fundstelle: BGBl. 2026 I Nr. 81, S. 130)
+
 ### Anlage 33
+
+(Fundstelle: BGBl. 2026 I Nr. 81, S. 131)

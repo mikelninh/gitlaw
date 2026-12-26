@@ -44,6 +44,8 @@ Wegen irrigen Ansatzes dürfen Kosten nur nachgefordert werden, wenn der bericht
 
 5. wo, wann und wie die Gebühren und die Auslagen zu zahlen sind.
 
+Die Kostenentscheidung kann mündlich ergehen; sie ist auf Antrag schriftlich zu bestätigen. Soweit sie schriftlich oder elektronisch ergeht oder schriftlich bestätigt wird, ist auch die Rechtsgrundlage für die Erhebung der Kosten sowie deren Berechnung anzugeben.
+
 ### § 5
 
 (1) Mit dem Ablauf der in § 80 Abs. 8 des Gesetzes bestimmten Verjährungsfristen erlöschen die Ansprüche auf Zahlung der Gebühren sowie auf Erstattung der Auslagen.
@@ -70,8 +72,7 @@ Wegen irrigen Ansatzes dürfen Kosten nur nachgefordert werden, wenn der bericht
 
 (2) Wird die Kostenentscheidung angefochten, so kann die Kostenforderung auf Antrag des Kostenschuldners gestundet werden, bis die Kostenentscheidung unanfechtbar geworden ist.
 
-## Zweiter Abschnitt: Erstattung von Kosten durch
-Beteiligte
+## Zweiter Abschnitt: Erstattung von Kosten durch Beteiligte
 
 ### § 8
 
@@ -97,7 +98,7 @@ Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes vom 4. Januar
 
 (2) Sie findet auch Anwendung auf Verfahren vor der Kartellbehörde, die bei Inkrafttreten der Verordnung bereits abgeschlossen waren und in denen Gebühren noch nicht erhoben worden sind.
 
-(3) Mit dem gleichen Zeitpunkt treten folgende Rechtsvorschriften außer Kraft:
+(3) Mit dem gleichen Zeitpunkt treten folgende Rechtsvorschriften außer Kraft: 1.
 
 2. die für das Land Niedersachsen erlassene Verordnung über die Gebühren der Landeskartellbehörde vom 10. April 1967 (Nieders. GVBl S. 117);
 

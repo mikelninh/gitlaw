@@ -1,5 +1,4 @@
-# Verordnung über Leistungsbezüge und Zulagen an der Fachhochschule des
-Bundes für öffentliche Verwaltung
+# Verordnung über Leistungsbezüge und Zulagen an der Fachhochschule des Bundes für öffentliche Verwaltung
 
 **Abkürzung:** FHBLeistBV
 **Ausfertigungsdatum:** 2004-12-16

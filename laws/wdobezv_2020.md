@@ -3,6 +3,7 @@
 **Abkürzung:** WDOBezV 2020
 **Ausfertigungsdatum:** 2020-08-17
 **Stand:** Geändert durch Art. 4 Abs. 2 G v. 17.12.2024 I Nr. 424
+**Hinweis:** Ersetzt V 52-5-4 v. 7.2.2016 I 178 (WDOBezV 2016)
 
 ---
 
@@ -28,9 +29,29 @@ Auf Grund des § 146 der Wehrdisziplinarordnung, der durch Artikel 15 Nummer 5 d
 
 (2) Dienstbezüge im Sinne des § 24 der Wehrdisziplinarordnung sind
 
-1. für Reservistendienst Leistende a)die Prämie nach § 11 des Unterhaltssicherungsgesetzes,b)der Zuschlag für längeren Dienst nach § 12 des Unterhaltssicherungsgesetzes,c)der Zuschlag für die Verpflichtung zu längerem Dienst nach § 13 des Unterhaltssicherungsgesetzes,d)das Dienstgeld nach § 14 des Unterhaltssicherungsgesetzes,e)der Zuschlag für herausgehobene Funktionen nach § 15 des Unterhaltssicherungsgesetzes,f)der Auslandsverwendungszuschlag nach § 18 des Unterhaltssicherungsgesetzes undg)der Auslandszuschlag nach § 19 des Unterhaltssicherungsgesetzes; die Prämie nach § 11 des Unterhaltssicherungsgesetzes, der Zuschlag für längeren Dienst nach § 12 des Unterhaltssicherungsgesetzes, der Zuschlag für die Verpflichtung zu längerem Dienst nach § 13 des Unterhaltssicherungsgesetzes, das Dienstgeld nach § 14 des Unterhaltssicherungsgesetzes, der Zuschlag für herausgehobene Funktionen nach § 15 des Unterhaltssicherungsgesetzes, der Auslandsverwendungszuschlag nach § 18 des Unterhaltssicherungsgesetzes und der Auslandszuschlag nach § 19 des Unterhaltssicherungsgesetzes;
+1. für Reservistendienst Leistende
 
-2. für Soldatinnen und Soldaten, die Grundwehrdienst (§ 5 des Wehrpflichtgesetzes), freiwilligen zusätzlichen Wehrdienst im Anschluss an den Grundwehrdienst (§ 6b des Wehrpflichtgesetzes) oder unbefristeten Wehrdienst im Spannungs- und Verteidigungsfall leisten, a)die Prämie nach § 11 des Unterhaltssicherungsgesetzes,b)der Auslandsverwendungszuschlag nach § 18 des Unterhaltssicherungsgesetzes undc)der Auslandszuschlag nach § 19 des Unterhaltssicherungsgesetzes. die Prämie nach § 11 des Unterhaltssicherungsgesetzes, der Auslandsverwendungszuschlag nach § 18 des Unterhaltssicherungsgesetzes und der Auslandszuschlag nach § 19 des Unterhaltssicherungsgesetzes.
+a) die Prämie nach § 11 des Unterhaltssicherungsgesetzes,
+
+b) der Zuschlag für längeren Dienst nach § 12 des Unterhaltssicherungsgesetzes,
+
+c) der Zuschlag für die Verpflichtung zu längerem Dienst nach § 13 des Unterhaltssicherungsgesetzes,
+
+d) das Dienstgeld nach § 14 des Unterhaltssicherungsgesetzes,
+
+e) der Zuschlag für herausgehobene Funktionen nach § 15 des Unterhaltssicherungsgesetzes,
+
+f) der Auslandsverwendungszuschlag nach § 18 des Unterhaltssicherungsgesetzes und
+
+g) der Auslandszuschlag nach § 19 des Unterhaltssicherungsgesetzes;
+
+2. für Soldatinnen und Soldaten, die Grundwehrdienst (§ 5 des Wehrpflichtgesetzes), freiwilligen zusätzlichen Wehrdienst im Anschluss an den Grundwehrdienst (§ 6b des Wehrpflichtgesetzes) oder unbefristeten Wehrdienst im Spannungs- und Verteidigungsfall leisten,
+
+a) die Prämie nach § 11 des Unterhaltssicherungsgesetzes,
+
+b) der Auslandsverwendungszuschlag nach § 18 des Unterhaltssicherungsgesetzes und
+
+c) der Auslandszuschlag nach § 19 des Unterhaltssicherungsgesetzes.
 
 (3) Dienstbezüge im Sinne der §§ 63 bis 65 der Wehrdisziplinarordnung sind alle auf Grund des Soldatenverhältnisses zu gewährenden Bezüge.
 

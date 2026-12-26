@@ -2,7 +2,7 @@
 
 **Abkürzung:** DachdArbbV 13
 **Ausfertigungsdatum:** 2025-12-17
-**Stand:** V aufgeh. durch § 2 dieser V mit Ablauf des 31.12.2028
+**Hinweis:** V aufgeh. durch § 2 dieser V mit Ablauf des 31.12.2028
 
 ---
 
@@ -22,4 +22,8 @@ Diese Verordnung tritt mit Ablauf des 31. Dezember 2028 außer Kraft.
 
 Diese Verordnung tritt am 1. Januar 2026 in Kraft.
 
-### Anlage — (zu § 1)
+### Anlage — (zu § 1) Rechtsnormen des Tarifvertrags zur Regelung eines Mindestlohnes im Dachdeckerhandwerk – Dach-, Wand- und Abdichtungstechnik – im Gebiet der Bundesrepublik Deutschland (TV Mindestlohn) vom 2. Oktober 2025
+
+(Fundstelle: BGBl. 2025 I Nr. 333, S. 3 - 6)
+
+(Text der Anlage siehe: TVMindestlohnDachd 13)

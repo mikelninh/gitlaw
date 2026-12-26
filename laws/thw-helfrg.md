@@ -14,37 +14,39 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 (1) Das Technische Hilfswerk ist eine nicht rechtsfähige Bundesanstalt mit eigenem Verwaltungsunterbau im Geschäftsbereich des Bundesministeriums des Innern, für Bau und Heimat. Nach Maßgabe der folgenden Bestimmungen leistet es technische Unterstützung insbesondere
 
-1.
+1. auf Ersuchen von für die Gefahrenabwehr zuständigen Stellen bei der Wahrnehmung ihrer Aufgaben sowie
 
-2.
+2. auf Anforderung oberster Bundesbehörden, wenn das Bundesministerium des Innern, für Bau und Heimat zustimmt.
 
 (2) Die technische Unterstützung nach Absatz 1 Satz 2 umfasst insbesondere:
 
-1.
+1. technische Hilfe im Zivilschutz,
 
-2.
+2. Einsätze und Maßnahmen im Ausland im Auftrag der Bundesregierung,
 
-3.
+3. Bekämpfung von Katastrophen, öffentlichen Notständen und Unglücksfällen größeren Ausmaßes auf Anforderung der für die Gefahrenabwehr zuständigen Stellen sowie
 
-4.
+4. Unterstützungsleistungen und Maßnahmen im Sinne der Nummern 1 bis 3, die das Technische Hilfswerk durch Vereinbarung übernommen hat.
 
 (3) Das Technische Hilfswerk besteht aus Personen, die sich freiwillig zum ehrenamtlichen Dienst im Technischen Hilfswerk verpflichtet haben (Helferinnen und Helfer) und aus hauptamtlich Beschäftigten. Die Helferinnen und Helfer stehen zum Bund in einem öffentlich-rechtlichen Amtsverhältnis, das sich nach den Vorschriften dieses Gesetzes bestimmt; sie sind grundsätzlich in Ortsverbänden organisiert.
 
 ### § 1a — Einsatzkräfte und Einrichtungen
 
-(1) Zur Wahrnehmung seiner Aufgaben hält das Technische Hilfswerk Einheiten und Einrichtungen mit Einsatzkräften, bestehend aus Helferinnen und Helfern sowie hauptamtlich Beschäftigten, insbesondere in folgenden Fachbereichen vor: Es gewährleistet die Einsatzbereitschaft der Einsatzkräfte im Alarmfall.
+(1) Zur Wahrnehmung seiner Aufgaben hält das Technische Hilfswerk Einheiten und Einrichtungen mit Einsatzkräften, bestehend aus Helferinnen und Helfern sowie hauptamtlich Beschäftigten, insbesondere in folgenden Fachbereichen vor:
 
-1.
+1. Führungsunterstützung,
 
-2.
+2. Rettung und Bergung,
 
-3.
+3. Notversorgung und Notinstandsetzung.
+
+Es gewährleistet die Einsatzbereitschaft der Einsatzkräfte im Alarmfall.
 
 (2) Das Technische Hilfswerk gewährleistet die erforderliche Aus- und Fortbildung
 
-1.
+1. der Helferinnen und Helfer sowie
 
-2.
+2. der hauptamtlich Beschäftigten, soweit diese für THW-Einsätze vorgesehen sind.
 
 (3) Einsatzkräfte, die das Technische Hilfswerk im Rahmen technischer Unterstützung auf Anforderung zur Verfügung stellt, unterliegen den fachlichen Weisungen der anfordernden Stellen im Rahmen der dortigen Befugnisse. Einsatzkräfte des Technischen Hilfswerks üben keinen unmittelbaren Zwang gegenüber Personen aus.
 
@@ -56,7 +58,7 @@ Das Technische Hilfswerk beteiligt sich an internationalen, supranationalen und 
 
 (1) Dienste sollen in der Regel außerhalb der üblichen Arbeitszeit stattfinden. Dies gilt nicht für Einsätze.
 
-(2) Für die Verarbeitung personenbezogener Daten der Helferinnen und Helfer für Zwecke des Helferverhältnisses gilt § 26 des Bundesdatenschutzgesetzes entsprechend.
+(2) Für die Verarbeitung personenbezogener Daten der Helferinnen und Helfer für Zwecke des Helferverhältnisses gilt § 26 des Bundesdatenschutzgesetzes entsprechend.
 
 (3) Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates Zustandekommen, Inhalt und Beendigung des Helferverhältnisses im Einzelnen zu regeln.
 
@@ -94,27 +96,27 @@ Beim Bundesministerium des Innern, für Bau und Heimat wird ein Beirat aus Vertr
 
 (1) Das Technische Hilfswerk kann für seine im Rahmen der Amtshilfe erbrachten technischen Unterstützungsleistungen bei den ersuchenden Behörden, einschließlich der für die Gefahrenabwehr zuständigen Stellen, Auslagen erheben. Auf die Erhebung von Auslagen soll verzichtet werden, soweit dies im überwiegenden öffentlichen Interesse liegt und eine Auslagenerstattung an das Technische Hilfswerk zu Lasten der ersuchenden Gefahrenabwehrbehörde ginge. Die Auslagenerstattung ginge insbesondere dann zu Lasten der ersuchenden Gefahrenabwehrbehörde, wenn
 
-1.
+1. ihr kein Erstattungsanspruch gegenüber einer oder einem Dritten zusteht oder
 
-2.
+2. sie aus Gründen der Billigkeit oder des öffentlichen Interesses auf die Geltendmachung eines Erstattungsanspruchs gegenüber einer oder einem Dritten verzichtet.
 
 (2) Erbringt das Technische Hilfswerk zur Durchführung einer Amtshilfe eine individuell zurechenbare öffentliche Leistung mit Außenwirkung, so kann das Technische Hilfswerk für seine insoweit geleistete technische Unterstützung Gebühren und Auslagen erheben
 
-1.
+1. bei derjenigen oder demjenigen, die oder der eine Gefahr oder einen Schaden herbeigeführt hat,
 
-2.
+2. soweit die Gefahr von einer Sache ausgeht,
 
-a)
+a) bei der Inhaberin oder dem Inhaber der tatsächlichen Gewalt oder
 
-b)
+b) bei der Eigentümerin oder dem Eigentümer oder einer oder einem anderen Verfügungsberechtigten, es sei denn, dass die Inhaberin oder der Inhaber der tatsächlichen Gewalt diese ohne den Willen der oder des Verfügungsberechtigten ausübt,
 
-3.
+3. bei einer oder einem Dritten, zu deren oder dessen Gunsten die technische Unterstützung geleistet wurde, sofern diese oder dieser der Unterstützungsleistung nicht ausdrücklich widersprochen hat.
 
 (3) Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates das Verfahren zur Bemessung, Abrechnung und Festsetzung der jeweiligen Höhe von Gebühren und Auslagen für technische Unterstützungsleistungen des Technischen Hilfswerks sowie für die Erstattung von Kosten außerhalb der Amtshilfe näher zu bestimmen. In der Rechtsverordnung kann bestimmt oder zugelassen werden, dass aus Gründen der Billigkeit oder eines überwiegenden öffentlichen Interesses verzichtet wird
 
-1.
+1. auf die Erhebung von Gebühren und Auslagen sowie
 
-2.
+2. auf die Erstattung von Kosten außerhalb der Amtshilfe.
 
 ### § 7 — (weggefallen)
 

@@ -1,5 +1,4 @@
-# Verordnung über die Zuständigkeit des Luftfahrt-Bundesamtes für die
-Verfolgung und Ahndung von Ordnungswidrigkeiten im Luftsportwesen
+# Verordnung über die Zuständigkeit des Luftfahrt-Bundesamtes für die Verfolgung und Ahndung von Ordnungswidrigkeiten im Luftsportwesen
 
 **Abkürzung:** LuftSpZustV
 **Ausfertigungsdatum:** 1994-10-17

@@ -2,7 +2,7 @@
 
 **Abkürzung:** BauPG 2013
 **Ausfertigungsdatum:** 2012-12-05
-**Stand:** Zuletzt geändert durch Art. 5 G v. 27.7.2021 I 3146
+**Stand:** Zuletzt geändert durch Art. 1 G v. 9.1.2026 I Nr. 4
 
 ---
 
@@ -16,13 +16,9 @@
 
 (3) Das Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen unterrichtet die Europäische Kommission nach Artikel 42 Satz 1 der Verordnung (EU) Nr. 305/2011.
 
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 9.1.2026 I Nr. 4 +++)
-
 ### § 2 — Antrag auf Notifizierung nach der Verordnung (EU) Nr. 305/2011
 
 Dem Antrag auf Notifizierung nach Artikel 47 Absatz 1 der Verordnung (EU) Nr. 305/2011 ist die in Artikel 47 Absatz 2 genannte Akkreditierungsurkunde der Deutschen Akkreditierungsstelle GmbH beizufügen.
-
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 9.1.2026 I Nr. 4 +++)
 
 ## Abschnitt 2: Durchführungsbestimmungen zur Verordnung (EU) 2024/3110
 
@@ -32,27 +28,25 @@ Dem Antrag auf Notifizierung nach Artikel 47 Absatz 1 der Verordnung (EU) Nr. 30
 
 (2) Die Behörde nach Absatz 1 überwacht und bewertet die nach § 2 Absatz 1 benannte Technische Bewertungsstelle im Sinne des Artikels 39 Absatz 3 Satz 1 der Verordnung (EU) 2024/3110.
 
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 9.1.2026 I Nr. 4 +++)
-
 ### § 4 — Technische Bewertungsstelle
+
+(1) Das Deutsche Institut für Bautechnik ist Technische Bewertungsstelle im Sinne des Artikels 39 Absatz 1 Unterabsatz 1 der Verordnung (EU) 2024/3110, insbesondere für die in Anhang VII der Verordnung (EU) 2024/3110 aufgeführten Produktfamilien.
 
 (2) Das Deutsche Institut für Bautechnik wirkt im Auftrag des Bundesministeriums für Wohnen, Stadtentwicklung und Bauwesen in der Organisation Technischer Bewertungsstellen nach Artikel 41 der Verordnung (EU) 2024/3110 mit.
 
 (3) Dem Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen obliegen die Mitteilung nach Artikel 39 Absatz 1 Unterabsatz 2 der Verordnung (EU) 2024/3110 und die Unterrichtung nach Artikel 39 Absatz 3 Unterabsatz 2 der Verordnung (EU) 2024/3110.
 
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 9.1.2026 I Nr. 4 +++)
-
 ### § 5 — Notifizierende Behörde nach der Verordnung (EU) 2024/3110
 
-(3) Das Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen unterrichtet die Europäische Kommission nach Artikel 42 Absatz 2 Satz 1 der Verordnung (EU) 2024/3110.
+(1) Das Deutsche Institut für Bautechnik ist notifizierende Behörde im Sinne des Artikels 43 Absatz 1 der Verordnung (EU) 2024/3110. Es nimmt die Notifizierungen nach Artikel 42 Absatz 1 der Verordnung (EU) 2024/3110 vor.
 
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 9.1.2026 I Nr. 4 +++)
+(2) Bewertung und Überwachung nach Artikel 43 Absatz 1 und 2 der Verordnung (EU) 2024/3110 erfolgen durch die Deutsche Akkreditierungsstelle GmbH als Nationale Akkreditierungsstelle im Sinne des Artikels 2 Nummer 11 der Verordnung (EG) Nr. 765/2008. Für die nach Artikel 43 Absatz 4 der Verordnung (EU) 2024/3110 erforderliche Aufsicht gilt § 9 des Akkreditierungsstellengesetzes vom 31. Juli 2009 (BGBl. I S. 2625), das zuletzt durch Artikel 47 des Gesetzes vom 23. Oktober 2024 (BGBl. 2024 I Nr. 323) geändert worden ist.
+
+(3) Das Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen unterrichtet die Europäische Kommission nach Artikel 42 Absatz 2 Satz 1 der Verordnung (EU) 2024/3110.
 
 ### § 6 — Antrag auf Notifizierung nach der Verordnung (EU) 2024/3110
 
 Dem Antrag auf Notifizierung nach Artikel 50 Absatz 1 der Verordnung (EU) 2024/3110 ist als Akkreditierungsurkunde im Sinne des Artikels 50 Absatz 2 Satz 1 der Verordnung (EU) 2024/3110 die Akkreditierungsurkunde der Deutschen Akkreditierungsstelle GmbH beizufügen.
-
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 9.1.2026 I Nr. 4 +++)
 
 ## Abschnitt 3: Abschnitt 3 Allgemeine Vorschriften
 
@@ -70,15 +64,11 @@ Dem Antrag auf Notifizierung nach Artikel 50 Absatz 1 der Verordnung (EU) 2024/3
 
 (6) Ist kein verantwortlicher Wirtschaftsteilnehmer feststellbar oder befindet sich dessen Sitz außerhalb der Bundesrepublik Deutschland, so ist die Marktüberwachungsbehörde des Landes zuständig, die sich zuerst mit der Angelegenheit befasst hat.
 
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 9.1.2026 I Nr. 4 +++)
-
 ### § 8 — Sprache
 
 (1) Die für die Leistungserklärung nach Artikel 7 Absatz 4, die Gebrauchsanleitung und Sicherheitsinformationen nach Artikel 11 Absatz 6, Artikel 13 Absatz 4 und Artikel 14 Absatz 2 der Verordnung (EU) Nr. 305/2011 in der Fassung vom 30. Mai 2024 zu verwendende Sprache ist Deutsch. Die in Artikel 11 Absatz 8 Satz 1, Artikel 13 Absatz 9 Satz 1 und Artikel 14 Absatz 5 Satz 1 der Verordnung (EU) Nr. 305/2011 in der Fassung vom 30. Mai 2024 genannten Unterlagen und Informationen sind in deutscher Sprache auszuhändigen.
 
 (2) Die für die Leistungs- und Konformitätserklärung nach Artikel 16 Absatz 4 sowie für die Produktinformationen, Gebrauchsanweisungen und Sicherheitsinformationen nach Artikel 22 Absatz 6, Artikel 24 Absatz 3 und Artikel 25 Absatz 2 Buchstabe c der Verordnung (EU) 2024/3110 in der Fassung vom 27. November 2024 zu verwendende Sprache ist Deutsch.
-
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 9.1.2026 I Nr. 4 +++)
 
 ### § 9 — Verordnungsermächtigungen
 
@@ -90,8 +80,6 @@ Dem Antrag auf Notifizierung nach Artikel 50 Absatz 1 der Verordnung (EU) 2024/3
 
 2. die kostenpflichtigen Tatbestände der Prüfung, Überwachung und Zertifizierung sowie die Gebührensätze der Prüf-, Überwachungs- und Zertifizierungsstellen.
 
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 9.1.2026 I Nr. 4 +++)
-
 ## Abschnitt 4: Bußgeld- und Strafvorschriften
 
 ### § 10 — Bußgeldvorschriften
@@ -102,7 +90,11 @@ Dem Antrag auf Notifizierung nach Artikel 50 Absatz 1 der Verordnung (EU) 2024/3
 
 1. entgegen Artikel 7 Absatz 1 Unterabsatz 1, Absatz 2 oder Absatz 4 in Verbindung mit § 8 Absatz 1 Satz 1 dieses Gesetzes als Wirtschaftsakteur bei der Bereitstellung eines Bauprodukts auf dem Markt eine Abschrift der Leistungserklärung nicht, nicht richtig oder nicht in der vorgeschriebenen Weise zur Verfügung stellt,
 
-2. entgegen Artikel 11 Absatz 1 Unterabsatz 1 in Verbindung mit a)Artikel 4 Absatz 1 eine Leistungserklärung nicht, nicht richtig oder nicht rechtzeitig erstellt oderb)Artikel 9 Absatz 3 Satz 1 die CE-Kennzeichnung nicht, nicht richtig oder nicht rechtzeitig anbringt, Artikel 4 Absatz 1 eine Leistungserklärung nicht, nicht richtig oder nicht rechtzeitig erstellt oder Artikel 9 Absatz 3 Satz 1 die CE-Kennzeichnung nicht, nicht richtig oder nicht rechtzeitig anbringt,
+2. entgegen Artikel 11 Absatz 1 Unterabsatz 1 in Verbindung mit
+
+a) Artikel 4 Absatz 1 eine Leistungserklärung nicht, nicht richtig oder nicht rechtzeitig erstellt oder
+
+b) Artikel 9 Absatz 3 Satz 1 die CE-Kennzeichnung nicht, nicht richtig oder nicht rechtzeitig anbringt,
 
 3. entgegen Artikel 11 Absatz 1 Unterabsatz 2 beim Inverkehrbringen eines Bauprodukts eine technische Dokumentation nicht oder nicht richtig erstellt,
 
@@ -189,8 +181,6 @@ Dem Antrag auf Notifizierung nach Artikel 50 Absatz 1 der Verordnung (EU) 2024/3
 26. einer vollziehbaren Anordnung nach Artikel 65 Absatz 1 Unterabsatz 2 oder Artikel 67 Absatz 1 zuwiderhandelt.
 
 (4) Die Ordnungswidrigkeit kann in den Fällen der Absätze 1, 2 Nummer 2, 5, 8, 9, 12, 13, 14, 15 und 16 und des Absatzes 3 Nummer 5, 6, 8, 9, 12, 13, 14, 15, 17, 18, 19, 21, 22, 24 und 26 mit einer Geldbuße bis zu fünfzigtausend Euro und in den übrigen Fällen mit einer Geldbuße bis zu zehntausend Euro geahndet werden.
-
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 9.1.2026 I Nr. 4 +++)
 
 ### § 11 — Strafvorschriften
 

@@ -2,7 +2,7 @@
 
 **Abkürzung:** RaumausMstrV 2024
 **Ausfertigungsdatum:** 2023-09-04
-**Stand:** Ersetzt V 7110-3-178 v. 18.6.2008 I 1087 (RaumausMstrV)
+**Hinweis:** Ersetzt V 7110-3-178 v. 18.6.2008 I 1087 (RaumausMstrV)
 
 ---
 
@@ -18,7 +18,25 @@ Diese Verordnung regelt das Meisterprüfungsberufsbild, die in der Prüfung in d
 
 In den Teilen I und II der Meisterprüfung im Raumausstatter-Handwerk hat der Prüfling die beruflichen Handlungskompetenzen nachzuweisen, die sich auf wesentliche Tätigkeiten seines Gewerbes und die erforderlichen fachtheoretischen Kenntnisse beziehen. Grundlage dafür sind folgende Fertigkeiten und Kenntnisse:
 
-1. einen Betrieb im Raumausstatter-Handwerk führen und organisieren und dabei technische, kaufmännische und personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung a)der Kostenstrukturen,b)der Wettbewerbssituation,c)der für den Betrieb wesentlichen Aus-, Fort- und Weiterbildung des Personals,d)der Betriebsorganisation,e)des Qualitätsmanagements,f)des Arbeitsschutzrechtes,g)des Datenschutzes, der Datensicherheit und der Datenverarbeitung,h)der ökologischen, ökonomischen und sozialen Nachhaltigkeit sowiei)sowohl technologischer als auch gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien, der Kostenstrukturen, der Wettbewerbssituation, der für den Betrieb wesentlichen Aus-, Fort- und Weiterbildung des Personals, der Betriebsorganisation, des Qualitätsmanagements, des Arbeitsschutzrechtes, des Datenschutzes, der Datensicherheit und der Datenverarbeitung, der ökologischen, ökonomischen und sozialen Nachhaltigkeit sowie sowohl technologischer als auch gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
+1. einen Betrieb im Raumausstatter-Handwerk führen und organisieren und dabei technische, kaufmännische und personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung
+
+a) der Kostenstrukturen,
+
+b) der Wettbewerbssituation,
+
+c) der für den Betrieb wesentlichen Aus-, Fort- und Weiterbildung des Personals,
+
+d) der Betriebsorganisation,
+
+e) des Qualitätsmanagements,
+
+f) des Arbeitsschutzrechtes,
+
+g) des Datenschutzes, der Datensicherheit und der Datenverarbeitung,
+
+h) der ökologischen, ökonomischen und sozialen Nachhaltigkeit sowie
+
+i) sowohl technologischer als auch gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
 
 2. Konzepte für Betriebs- und Lagerausstattung sowie für logistische Geschäfts- und Arbeitsprozesse entwickeln und umsetzen,
 
@@ -30,9 +48,51 @@ In den Teilen I und II der Meisterprüfung im Raumausstatter-Handwerk hat der Pr
 
 6. Geschäfts- und Arbeitsprozesse zur Leistungserbringung planen, organisieren und überwachen,
 
-7. Leistungen im Raumausstatter-Handwerk erbringen, insbesondere a)dafür benötigte Materialien beurteilen und auswählen,b)Zusammenarbeit mit anderen Handwerken koordinieren,c)Zuschnittpläne, Zeichnungen, Verlegepläne, Arbeitsanweisungen und Ablaufpläne erstellen,d)Störungen bei der Leistungserbringung erkennen und Lösungen zu deren Behebung erarbeiten,e)Untergründe von Wand-, Decken- oder Bodenflächen in Innenräumen prüfen, den jeweiligen Zustand erkennen und bewerten sowie daraus Konsequenzen für die Leistungserbringung ableiten,f)Untergründe von Wand-, Decken- oder Bodenflächen in Innenräumen vorbereiten und bearbeiten,g)Wand-, Decken- oder Bodenflächen in Innenräumen unter Berücksichtigung der jeweiligen Materialeigenschaften für die Bearbeitung vorbereiten,h)sowohl Bodenflächen als auch Bodenbeläge in Innenräumen gestalten und verlegen,i)Wand- und Deckenflächen in Innenräumen gestalten, bekleiden und behandeln,j)Polstermöbel entwerfen, klassische und moderne Polsterungen herstellen oder instandsetzen,k)Raumdekorationen entwerfen, anfertigen, Räume hiermit ausstatten sowiel)Licht-, Sicht- und Sonnenschutz unter Berücksichtigung automatisierter Steuerungssysteme und klimaschutzrelevanter Gesichtspunkte planen, entwerfen, auswählen, anfertigen und montieren, dafür benötigte Materialien beurteilen und auswählen, Zusammenarbeit mit anderen Handwerken koordinieren, Zuschnittpläne, Zeichnungen, Verlegepläne, Arbeitsanweisungen und Ablaufpläne erstellen, Störungen bei der Leistungserbringung erkennen und Lösungen zu deren Behebung erarbeiten, Untergründe von Wand-, Decken- oder Bodenflächen in Innenräumen prüfen, den jeweiligen Zustand erkennen und bewerten sowie daraus Konsequenzen für die Leistungserbringung ableiten, Untergründe von Wand-, Decken- oder Bodenflächen in Innenräumen vorbereiten und bearbeiten, Wand-, Decken- oder Bodenflächen in Innenräumen unter Berücksichtigung der jeweiligen Materialeigenschaften für die Bearbeitung vorbereiten, sowohl Bodenflächen als auch Bodenbeläge in Innenräumen gestalten und verlegen, Wand- und Deckenflächen in Innenräumen gestalten, bekleiden und behandeln, Polstermöbel entwerfen, klassische und moderne Polsterungen herstellen oder instandsetzen, Raumdekorationen entwerfen, anfertigen, Räume hiermit ausstatten sowie Licht-, Sicht- und Sonnenschutz unter Berücksichtigung automatisierter Steuerungssysteme und klimaschutzrelevanter Gesichtspunkte planen, entwerfen, auswählen, anfertigen und montieren,
+7. Leistungen im Raumausstatter-Handwerk erbringen, insbesondere
 
-8. technische, organisatorische und rechtliche Gesichtspunkte bei der Leistungserbringung berücksichtigen, insbesondere a)Eigenschaften und Beschaffenheit von Untergründen und Untergrundkonstruktionen,b)Raumklima und Energieeffizienz in Räumen,c)Bau- und Einrichtungsstile, Anforderungen und Vorgaben des Denkmalschutzes,d)Gestaltungs- und Raumkonzepte unter Berücksichtigung von Form- und Farbwirkung,e)ergonomische und funktionale Anforderungen an die Raumausstattung,f)die berufsbezogenen Rechtsvorschriften und technischen Normen, insbesondere Prüf- und Beratungspflichten,g)die allgemein anerkannten Regeln der Technik,h)das einzusetzende Personal sowie die Materialien, Arbeits- und Betriebsmittel undi)die Möglichkeiten zum Einsatz von Auszubildenden, Eigenschaften und Beschaffenheit von Untergründen und Untergrundkonstruktionen, Raumklima und Energieeffizienz in Räumen, Bau- und Einrichtungsstile, Anforderungen und Vorgaben des Denkmalschutzes, Gestaltungs- und Raumkonzepte unter Berücksichtigung von Form- und Farbwirkung, ergonomische und funktionale Anforderungen an die Raumausstattung, die berufsbezogenen Rechtsvorschriften und technischen Normen, insbesondere Prüf- und Beratungspflichten, die allgemein anerkannten Regeln der Technik, das einzusetzende Personal sowie die Materialien, Arbeits- und Betriebsmittel und die Möglichkeiten zum Einsatz von Auszubildenden,
+a) dafür benötigte Materialien beurteilen und auswählen,
+
+b) Zusammenarbeit mit anderen Handwerken koordinieren,
+
+c) Zuschnittpläne, Zeichnungen, Verlegepläne, Arbeitsanweisungen und Ablaufpläne erstellen,
+
+d) Störungen bei der Leistungserbringung erkennen und Lösungen zu deren Behebung erarbeiten,
+
+e) Untergründe von Wand-, Decken- oder Bodenflächen in Innenräumen prüfen, den jeweiligen Zustand erkennen und bewerten sowie daraus Konsequenzen für die Leistungserbringung ableiten,
+
+f) Untergründe von Wand-, Decken- oder Bodenflächen in Innenräumen vorbereiten und bearbeiten,
+
+g) Wand-, Decken- oder Bodenflächen in Innenräumen unter Berücksichtigung der jeweiligen Materialeigenschaften für die Bearbeitung vorbereiten,
+
+h) sowohl Bodenflächen als auch Bodenbeläge in Innenräumen gestalten und verlegen,
+
+i) Wand- und Deckenflächen in Innenräumen gestalten, bekleiden und behandeln,
+
+j) Polstermöbel entwerfen, klassische und moderne Polsterungen herstellen oder instandsetzen,
+
+k) Raumdekorationen entwerfen, anfertigen, Räume hiermit ausstatten sowie
+
+l) Licht-, Sicht- und Sonnenschutz unter Berücksichtigung automatisierter Steuerungssysteme und klimaschutzrelevanter Gesichtspunkte planen, entwerfen, auswählen, anfertigen und montieren,
+
+8. technische, organisatorische und rechtliche Gesichtspunkte bei der Leistungserbringung berücksichtigen, insbesondere
+
+a) Eigenschaften und Beschaffenheit von Untergründen und Untergrundkonstruktionen,
+
+b) Raumklima und Energieeffizienz in Räumen,
+
+c) Bau- und Einrichtungsstile, Anforderungen und Vorgaben des Denkmalschutzes,
+
+d) Gestaltungs- und Raumkonzepte unter Berücksichtigung von Form- und Farbwirkung,
+
+e) ergonomische und funktionale Anforderungen an die Raumausstattung,
+
+f) die berufsbezogenen Rechtsvorschriften und technischen Normen, insbesondere Prüf- und Beratungspflichten,
+
+g) die allgemein anerkannten Regeln der Technik,
+
+h) das einzusetzende Personal sowie die Materialien, Arbeits- und Betriebsmittel und
+
+i) die Möglichkeiten zum Einsatz von Auszubildenden,
 
 9. Pläne, Skizzen, Zeichnungen und Schablonen für die Verlegung von Böden, für den Zuschnitt von Dekorationen und Polstern sowie für die Bekleidung von Wänden, auch unter Einsatz von Informations- und Kommunikationstechnologien, anfertigen, bewerten und korrigieren,
 
@@ -45,6 +105,8 @@ In den Teilen I und II der Meisterprüfung im Raumausstatter-Handwerk hat der Pr
 13. erbrachte Leistungen kontrollieren, Mängel beseitigen, Leistungen dokumentieren und übergeben sowie Nachkalkulationen durchführen, Auftragsabwicklung auswerten und Abnahmeprotokolle erstellen sowie
 
 14. Reklamationen bearbeiten.
+
+Die Tätigkeiten nach Satz 2 Nummer 7 Buchstabe f bis i und l erfolgen im Zusammenhang mit den Tätigkeiten im Raumausstatter-Handwerk.
 
 ### § 3 — Ziel und Gliederung der Prüfung in Teil I
 
@@ -60,7 +122,17 @@ In den Teilen I und II der Meisterprüfung im Raumausstatter-Handwerk hat der Pr
 
 1. im Rahmen der Planung ein Konzept für die Gestaltung eines Raumes unter Berücksichtigung der Raumsituation und energetischer Aspekte erstellen, dabei die baulichen Gegebenheiten prüfen, dokumentieren und analysieren, Entwurfszeichnungen anfertigen, Materialien und Gestaltungsaspekte begründen und den Auftrag kalkulieren,
 
-2. auf Grundlage der Tätigkeiten nach Nummer 1 die nachstehenden Arbeiten durchführen und dokumentieren: a)Verlegen von mindestens drei Quadratmetern Bodenbelag aus mindestens zwei unterschiedlichen Materialien oder Farben,b)Herstellen eines Hochpolsters mit Sitz, Rücken- und Armlehnteilen unter Anwendung einer klassischen Polsterung und Schnürung sowie moderner Polstermethoden,c)Anfertigen einer mehrteiligen Raumdekoration,d)Behandeln oder Bekleiden von mindestens zehn Quadratmetern Wand- und Deckenfläche unter Anwendung von mindestens zwei Techniken sowiee)Anfertigen und Montieren einer Licht-, Sicht- oder Sonnenschutzanlage und Verlegen von mindestens drei Quadratmetern Bodenbelag aus mindestens zwei unterschiedlichen Materialien oder Farben, Herstellen eines Hochpolsters mit Sitz, Rücken- und Armlehnteilen unter Anwendung einer klassischen Polsterung und Schnürung sowie moderner Polstermethoden, Anfertigen einer mehrteiligen Raumdekoration, Behandeln oder Bekleiden von mindestens zehn Quadratmetern Wand- und Deckenfläche unter Anwendung von mindestens zwei Techniken sowie Anfertigen und Montieren einer Licht-, Sicht- oder Sonnenschutzanlage und
+2. auf Grundlage der Tätigkeiten nach Nummer 1 die nachstehenden Arbeiten durchführen und dokumentieren:
+
+a) Verlegen von mindestens drei Quadratmetern Bodenbelag aus mindestens zwei unterschiedlichen Materialien oder Farben,
+
+b) Herstellen eines Hochpolsters mit Sitz, Rücken- und Armlehnteilen unter Anwendung einer klassischen Polsterung und Schnürung sowie moderner Polstermethoden,
+
+c) Anfertigen einer mehrteiligen Raumdekoration,
+
+d) Behandeln oder Bekleiden von mindestens zehn Quadratmetern Wand- und Deckenfläche unter Anwendung von mindestens zwei Techniken sowie
+
+e) Anfertigen und Montieren einer Licht-, Sicht- oder Sonnenschutzanlage und
 
 3. eine Analyse der Umsetzung des Meisterprüfungsprojekts, eine Nachkalkulation und eine Dokumentation anfertigen.
 
@@ -122,11 +194,43 @@ In den Teilen I und II der Meisterprüfung im Raumausstatter-Handwerk hat der Pr
 
 (2) Das Handlungsfeld „Anforderungen von Kundinnen und Kunden eines Betriebs im Raumausstatter-Handwerk analysieren, Lösungen erarbeiten und anbieten“ besteht aus folgenden Qualifikationen:
 
-1. Kundenwünsche und die Rahmenbedingungen zu deren Erfüllung analysieren, dokumentieren sowie bewerten und daraus Anforderungen ableiten, hierzu zählen insbesondere: a)Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten,b)Ausschreibungen oder Angebotsanfragen öffentlicher oder privater Auftraggeber analysieren und bewerten,c)Verfahren zur Prüfung der baulichen Gegebenheiten, insbesondere des Raumklimas, der Feuchtigkeit, des Untergrundes, der Untergrundkonstruktion, der Ebenheit von Oberflächen, des Lichteinfalls sowie der akustischen Eigenschaften erläutern und bewerten, fehlerhafte Vorleistungen oder Leistungen erkennen,d)Bau- und Einrichtungsstile beschreiben und im Hinblick auf Konsequenzen für die Raumgestaltung bewerten,e)ergonomische Anforderungen an Polster und Polstermöbel analysieren und bewerten sowief)Ergebnisse der vorstehenden Handlungsschritte dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten, Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, Ausschreibungen oder Angebotsanfragen öffentlicher oder privater Auftraggeber analysieren und bewerten, Verfahren zur Prüfung der baulichen Gegebenheiten, insbesondere des Raumklimas, der Feuchtigkeit, des Untergrundes, der Untergrundkonstruktion, der Ebenheit von Oberflächen, des Lichteinfalls sowie der akustischen Eigenschaften erläutern und bewerten, fehlerhafte Vorleistungen oder Leistungen erkennen, Bau- und Einrichtungsstile beschreiben und im Hinblick auf Konsequenzen für die Raumgestaltung bewerten, ergonomische Anforderungen an Polster und Polstermöbel analysieren und bewerten sowie Ergebnisse der vorstehenden Handlungsschritte dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten,
+1. Kundenwünsche und die Rahmenbedingungen zu deren Erfüllung analysieren, dokumentieren sowie bewerten und daraus Anforderungen ableiten, hierzu zählen insbesondere:
 
-2. Lösungsmöglichkeiten entwickeln, erläutern und begründen, auch unter Berücksichtigung der berufsbezogenen Rechtsvorschriften und technischen Normen sowie der allgemein anerkannten Regeln der Technik, hierzu zählen insbesondere: a)Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Maschinen, Werkzeugen, Geräten, Personal, auch unter Berücksichtigung einzusetzender Verfahren, darstellen, erläutern und begründen,b)Sicherheits-, Gesundheits- und Haftungsrisiken bewerten und Konsequenzen ableiten,c)Skizzen und Raumkonzepte unter Berücksichtigung von Anforderungen erstellen, bewerten und korrigieren sowie insbesondere im Hinblick auf Materialauswahl, Farbauswahl, Anordnung, Konstruktionsart und Oberflächengestaltung begründen,d)Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, darauf aufbauend Ausschreibungen oder Angebotsanfragen erstellen sowie hierauf eingehende Angebote bewerten sowiee)Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf verwendungsbezogene Anforderungen, Kostengesichtspunkte sowie gestalterische, rechtliche, raumklimatische, energetische, ergonomische, akustische und sicherheitstechnische Gesichtspunkte erläutern und abwägen sowie daraus eine Lösung auswählen und diese Auswahl begründen sowie Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Maschinen, Werkzeugen, Geräten, Personal, auch unter Berücksichtigung einzusetzender Verfahren, darstellen, erläutern und begründen, Sicherheits-, Gesundheits- und Haftungsrisiken bewerten und Konsequenzen ableiten, Skizzen und Raumkonzepte unter Berücksichtigung von Anforderungen erstellen, bewerten und korrigieren sowie insbesondere im Hinblick auf Materialauswahl, Farbauswahl, Anordnung, Konstruktionsart und Oberflächengestaltung begründen, Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, darauf aufbauend Ausschreibungen oder Angebotsanfragen erstellen sowie hierauf eingehende Angebote bewerten sowie Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf verwendungsbezogene Anforderungen, Kostengesichtspunkte sowie gestalterische, rechtliche, raumklimatische, energetische, ergonomische, akustische und sicherheitstechnische Gesichtspunkte erläutern und abwägen sowie daraus eine Lösung auswählen und diese Auswahl begründen sowie
+a) Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten,
 
-3. Angebote kalkulieren, erstellen und erläutern sowie Leistungen vereinbaren, hierzu zählen insbesondere: a)Personal-, Material- und Gerätekosten auf der Grundlage der Planungen kalkulieren,b)auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Preise kalkulieren,c)Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen,d)Angebotsunterlagen vorbereiten, Angebote erstellen unde)Angebotspositionen und Vertragsbedingungen gegenüber Kundinnen und Kunden erläutern und begründen sowie Leistungen vereinbaren. Personal-, Material- und Gerätekosten auf der Grundlage der Planungen kalkulieren, auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Preise kalkulieren, Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen, Angebotsunterlagen vorbereiten, Angebote erstellen und Angebotspositionen und Vertragsbedingungen gegenüber Kundinnen und Kunden erläutern und begründen sowie Leistungen vereinbaren.
+b) Ausschreibungen oder Angebotsanfragen öffentlicher oder privater Auftraggeber analysieren und bewerten,
+
+c) Verfahren zur Prüfung der baulichen Gegebenheiten, insbesondere des Raumklimas, der Feuchtigkeit, des Untergrundes, der Untergrundkonstruktion, der Ebenheit von Oberflächen, des Lichteinfalls sowie der akustischen Eigenschaften erläutern und bewerten, fehlerhafte Vorleistungen oder Leistungen erkennen,
+
+d) Bau- und Einrichtungsstile beschreiben und im Hinblick auf Konsequenzen für die Raumgestaltung bewerten,
+
+e) ergonomische Anforderungen an Polster und Polstermöbel analysieren und bewerten sowie
+
+f) Ergebnisse der vorstehenden Handlungsschritte dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten,
+
+2. Lösungsmöglichkeiten entwickeln, erläutern und begründen, auch unter Berücksichtigung der berufsbezogenen Rechtsvorschriften und technischen Normen sowie der allgemein anerkannten Regeln der Technik, hierzu zählen insbesondere:
+
+a) Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Maschinen, Werkzeugen, Geräten, Personal, auch unter Berücksichtigung einzusetzender Verfahren, darstellen, erläutern und begründen,
+
+b) Sicherheits-, Gesundheits- und Haftungsrisiken bewerten und Konsequenzen ableiten,
+
+c) Skizzen und Raumkonzepte unter Berücksichtigung von Anforderungen erstellen, bewerten und korrigieren sowie insbesondere im Hinblick auf Materialauswahl, Farbauswahl, Anordnung, Konstruktionsart und Oberflächengestaltung begründen,
+
+d) Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, darauf aufbauend Ausschreibungen oder Angebotsanfragen erstellen sowie hierauf eingehende Angebote bewerten sowie
+
+e) Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf verwendungsbezogene Anforderungen, Kostengesichtspunkte sowie gestalterische, rechtliche, raumklimatische, energetische, ergonomische, akustische und sicherheitstechnische Gesichtspunkte erläutern und abwägen sowie daraus eine Lösung auswählen und diese Auswahl begründen sowie
+
+3. Angebote kalkulieren, erstellen und erläutern sowie Leistungen vereinbaren, hierzu zählen insbesondere:
+
+a) Personal-, Material- und Gerätekosten auf der Grundlage der Planungen kalkulieren,
+
+b) auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Preise kalkulieren,
+
+c) Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen,
+
+d) Angebotsunterlagen vorbereiten, Angebote erstellen und
+
+e) Angebotspositionen und Vertragsbedingungen gegenüber Kundinnen und Kunden erläutern und begründen sowie Leistungen vereinbaren.
 
 ### § 9 — Handlungsfeld „Leistungen eines Betriebs im Raumausstatter-Handwerk erbringen, kontrollieren und übergeben“
 
@@ -134,11 +238,65 @@ In den Teilen I und II der Meisterprüfung im Raumausstatter-Handwerk hat der Pr
 
 (2) Das Handlungsfeld „Leistungen eines Betriebs im Raumausstatter-Handwerk erbringen, kontrollieren und übergeben“ besteht aus folgenden Qualifikationen:
 
-1. die Erbringung der Leistungen vorbereiten, hierzu zählen insbesondere: a)Methoden der Arbeitsplanung und -organisation erläutern, auswählen und die Auswahl begründen sowie unter Berücksichtigung einzusetzender Herstellungs- und Instandsetzungsverfahren den Einsatz von Personal, Material und Geräten, Maschinen und Werkzeugen planen,b)Gefährdungsbeurteilung durchführen und Maßnahmen daraus ableiten, insbesondere bei dem Entfernen und Entsorgen von Altbelägen, sowie dem Erkennen von gesundheitsschädlichen Materialien bei vorhandenen Altbelägen und dem Veranlassen von Maßnahmen zu deren Beseitigung,c)mögliche Störungen bei der Leistungserbringung, auch in der Zusammenarbeit mit anderen an der Leistungserbringung Beteiligten, vorhersehen und Auswirkungen bewerten sowie Lösungen zu deren Vermeidung oder Behebung entwickeln,d)benötigte Bestellmenge bestimmen, Bestellwege auswählen und Verfügbarkeit sicherstellen,e)Handhabungshinweise und Produktinformationen für Materialien leistungsbezogen auswerten und erläutern,f)Konstruktionszeichnungen, Verlegepläne und Arbeitsanweisungen erarbeiten, bewerten und korrigieren,g)Maßnahmen zur Koordination von Gewerken erläutern undh)Vorgehensweise zur Planung der auftragsbezogenen Logistik erläutern und bewerten, Methoden der Arbeitsplanung und -organisation erläutern, auswählen und die Auswahl begründen sowie unter Berücksichtigung einzusetzender Herstellungs- und Instandsetzungsverfahren den Einsatz von Personal, Material und Geräten, Maschinen und Werkzeugen planen, Gefährdungsbeurteilung durchführen und Maßnahmen daraus ableiten, insbesondere bei dem Entfernen und Entsorgen von Altbelägen, sowie dem Erkennen von gesundheitsschädlichen Materialien bei vorhandenen Altbelägen und dem Veranlassen von Maßnahmen zu deren Beseitigung, mögliche Störungen bei der Leistungserbringung, auch in der Zusammenarbeit mit anderen an der Leistungserbringung Beteiligten, vorhersehen und Auswirkungen bewerten sowie Lösungen zu deren Vermeidung oder Behebung entwickeln, benötigte Bestellmenge bestimmen, Bestellwege auswählen und Verfügbarkeit sicherstellen, Handhabungshinweise und Produktinformationen für Materialien leistungsbezogen auswerten und erläutern, Konstruktionszeichnungen, Verlegepläne und Arbeitsanweisungen erarbeiten, bewerten und korrigieren, Maßnahmen zur Koordination von Gewerken erläutern und Vorgehensweise zur Planung der auftragsbezogenen Logistik erläutern und bewerten,
+1. die Erbringung der Leistungen vorbereiten, hierzu zählen insbesondere:
 
-2. die Leistungen erbringen, hierzu zählen insbesondere: a)berufsbezogene Rechtsvorschriften und technische Normen sowie die allgemein anerkannten Regeln der Technik anwenden,b)Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern sowie Folgen ableiten,c)Fehler und Mängel in der Erbringung der Leistungen erläutern sowie Maßnahmen zu deren Beseitigung ableiten sowied)Vorgehensweise zur Erbringung von Leistungen unter Berücksichtigung von Materialeigenschaften erläutern und begründen, insbesondere zur aa)Behandlung, Strukturierung und Farbgebung von Oberflächen,bb)Gestaltung von Bodenflächen sowie zur Prüfung und zum Verlegen von Bodenbelägen aus unterschiedlichen Materialien und mit Winkelschnitten sowie Bauschlussreinigung und Erstpflege,cc)Gestaltung, Bekleidung und Behandlung von Wand- und Deckenflächen,dd)Instandsetzung von Polstermöbeln,ee)Planung und Anfertigung von Raumdekorationen sowie Ausstattung von Räumen hiermit undff)Montage von Licht-, Sicht- und Sonnenschutzsystemen sowie berufsbezogene Rechtsvorschriften und technische Normen sowie die allgemein anerkannten Regeln der Technik anwenden, Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern sowie Folgen ableiten, Fehler und Mängel in der Erbringung der Leistungen erläutern sowie Maßnahmen zu deren Beseitigung ableiten sowie Vorgehensweise zur Erbringung von Leistungen unter Berücksichtigung von Materialeigenschaften erläutern und begründen, insbesondere zur aa)Behandlung, Strukturierung und Farbgebung von Oberflächen,bb)Gestaltung von Bodenflächen sowie zur Prüfung und zum Verlegen von Bodenbelägen aus unterschiedlichen Materialien und mit Winkelschnitten sowie Bauschlussreinigung und Erstpflege,cc)Gestaltung, Bekleidung und Behandlung von Wand- und Deckenflächen,dd)Instandsetzung von Polstermöbeln,ee)Planung und Anfertigung von Raumdekorationen sowie Ausstattung von Räumen hiermit undff)Montage von Licht-, Sicht- und Sonnenschutzsystemen sowie Behandlung, Strukturierung und Farbgebung von Oberflächen, Gestaltung von Bodenflächen sowie zur Prüfung und zum Verlegen von Bodenbelägen aus unterschiedlichen Materialien und mit Winkelschnitten sowie Bauschlussreinigung und Erstpflege, Gestaltung, Bekleidung und Behandlung von Wand- und Deckenflächen, Instandsetzung von Polstermöbeln, Planung und Anfertigung von Raumdekorationen sowie Ausstattung von Räumen hiermit und Montage von Licht-, Sicht- und Sonnenschutzsystemen sowie
+a) Methoden der Arbeitsplanung und -organisation erläutern, auswählen und die Auswahl begründen sowie unter Berücksichtigung einzusetzender Herstellungs- und Instandsetzungsverfahren den Einsatz von Personal, Material und Geräten, Maschinen und Werkzeugen planen,
 
-3. die Leistungen kontrollieren, dokumentieren, übergeben und abrechnen, hierzu zählen insbesondere: a)Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern,b)Leistungen dokumentieren,c)Prüfergebnisse dokumentieren und bewerten,d)Vorgehensweise bei Übergabe der Leistungen und Information der Kundinnen und Kunden über Handhabung, Pflege und Wartung erläutern,e)Leistungen abrechnen,f)auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten,g)Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen,h)anlässlich der Übergabe spätere Serviceleistungen, insbesondere Reinigung und Pflege von Fensterdekorationen, Sicht- und Sonnenschutz, Polstern oder Böden, erläutern und bewerten sowiei)Vorgehensweise bei Reklamationen erläutern und begründen. Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern, Leistungen dokumentieren, Prüfergebnisse dokumentieren und bewerten, Vorgehensweise bei Übergabe der Leistungen und Information der Kundinnen und Kunden über Handhabung, Pflege und Wartung erläutern, Leistungen abrechnen, auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten, Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen, anlässlich der Übergabe spätere Serviceleistungen, insbesondere Reinigung und Pflege von Fensterdekorationen, Sicht- und Sonnenschutz, Polstern oder Böden, erläutern und bewerten sowie Vorgehensweise bei Reklamationen erläutern und begründen.
+b) Gefährdungsbeurteilung durchführen und Maßnahmen daraus ableiten, insbesondere bei dem Entfernen und Entsorgen von Altbelägen, sowie dem Erkennen von gesundheitsschädlichen Materialien bei vorhandenen Altbelägen und dem Veranlassen von Maßnahmen zu deren Beseitigung,
+
+c) mögliche Störungen bei der Leistungserbringung, auch in der Zusammenarbeit mit anderen an der Leistungserbringung Beteiligten, vorhersehen und Auswirkungen bewerten sowie Lösungen zu deren Vermeidung oder Behebung entwickeln,
+
+d) benötigte Bestellmenge bestimmen, Bestellwege auswählen und Verfügbarkeit sicherstellen,
+
+e) Handhabungshinweise und Produktinformationen für Materialien leistungsbezogen auswerten und erläutern,
+
+f) Konstruktionszeichnungen, Verlegepläne und Arbeitsanweisungen erarbeiten, bewerten und korrigieren,
+
+g) Maßnahmen zur Koordination von Gewerken erläutern und
+
+h) Vorgehensweise zur Planung der auftragsbezogenen Logistik erläutern und bewerten,
+
+2. die Leistungen erbringen, hierzu zählen insbesondere:
+
+a) berufsbezogene Rechtsvorschriften und technische Normen sowie die allgemein anerkannten Regeln der Technik anwenden,
+
+b) Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern sowie Folgen ableiten,
+
+c) Fehler und Mängel in der Erbringung der Leistungen erläutern sowie Maßnahmen zu deren Beseitigung ableiten sowie
+
+d) Vorgehensweise zur Erbringung von Leistungen unter Berücksichtigung von Materialeigenschaften erläutern und begründen, insbesondere zur
+
+aa) Behandlung, Strukturierung und Farbgebung von Oberflächen,
+
+bb) Gestaltung von Bodenflächen sowie zur Prüfung und zum Verlegen von Bodenbelägen aus unterschiedlichen Materialien und mit Winkelschnitten sowie Bauschlussreinigung und Erstpflege,
+
+cc) Gestaltung, Bekleidung und Behandlung von Wand- und Deckenflächen,
+
+dd) Instandsetzung von Polstermöbeln,
+
+ee) Planung und Anfertigung von Raumdekorationen sowie Ausstattung von Räumen hiermit und
+
+ff) Montage von Licht-, Sicht- und Sonnenschutzsystemen sowie
+
+3. die Leistungen kontrollieren, dokumentieren, übergeben und abrechnen, hierzu zählen insbesondere:
+
+a) Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern,
+
+b) Leistungen dokumentieren,
+
+c) Prüfergebnisse dokumentieren und bewerten,
+
+d) Vorgehensweise bei Übergabe der Leistungen und Information der Kundinnen und Kunden über Handhabung, Pflege und Wartung erläutern,
+
+e) Leistungen abrechnen,
+
+f) auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten,
+
+g) Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen,
+
+h) anlässlich der Übergabe spätere Serviceleistungen, insbesondere Reinigung und Pflege von Fensterdekorationen, Sicht- und Sonnenschutz, Polstern oder Böden, erläutern und bewerten sowie
+
+i) Vorgehensweise bei Reklamationen erläutern und begründen.
 
 ### § 10 — Handlungsfeld „Einen Betrieb im Raumausstatter-Handwerk führen und organisieren“
 
@@ -146,15 +304,63 @@ In den Teilen I und II der Meisterprüfung im Raumausstatter-Handwerk hat der Pr
 
 (2) Das Handlungsfeld „Einen Betrieb im Raumausstatter-Handwerk führen und organisieren“ besteht aus folgenden Qualifikationen:
 
-1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen, hierzu zählen insbesondere: a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)betriebliche Kostenstrukturen überprüfen,c)betriebliche Kennzahlen ermitteln und vergleichen,d)Maßnahmen zur Effizienzsteigerung ableiten unde)Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen, betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, betriebliche Kostenstrukturen überprüfen, betriebliche Kennzahlen ermitteln und vergleichen, Maßnahmen zur Effizienzsteigerung ableiten und Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen,
+1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen, hierzu zählen insbesondere:
 
-2. Marketingmaßnahmen zur Kundengewinnung und -pflege erarbeiten, hierzu zählen insbesondere: a)Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,b)Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und -pflege entwickeln,c)Informationen über Produkte und über das Leistungsspektrum des Betriebs erstellen sowied)Vertriebswege, auch informations- und kommunikationsgestützte, ermitteln und bewerten, Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen, Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und -pflege entwickeln, Informationen über Produkte und über das Leistungsspektrum des Betriebs erstellen sowie Vertriebswege, auch informations- und kommunikationsgestützte, ermitteln und bewerten,
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
 
-3. betriebliches Qualitätsmanagement entwickeln, hierzu zählen insbesondere: a)Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,b)Qualitätsmanagementsysteme unterscheiden und beurteilen,c)Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen,d)Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten sowiee)Maßnahmen zur Rückverfolgbarkeit der eingesetzten Produkte erläutern, Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen, Qualitätsmanagementsysteme unterscheiden und beurteilen, Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen, Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten sowie Maßnahmen zur Rückverfolgbarkeit der eingesetzten Produkte erläutern,
+b) betriebliche Kostenstrukturen überprüfen,
 
-4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen, hierzu zählen insbesondere: a)Einsatz von Personal disponieren,b)Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,c)Methoden zur Anleitung von Personal erläutern,d)Qualifikationsbedarfe ermitteln unde)Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Raumausstatter-Handwerk, planen und umsetzen sowie Einsatz von Personal disponieren, Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren, Methoden zur Anleitung von Personal erläutern, Qualifikationsbedarfe ermitteln und Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Raumausstatter-Handwerk, planen und umsetzen sowie
+c) betriebliche Kennzahlen ermitteln und vergleichen,
 
-5. Betriebs- und Lagerausstattung sowie Abläufe planen, hierzu zählen insbesondere: a)Durchführung der rechtlich vorgeschriebenen Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten,b)Ausstattung des Betriebs, des Lagers, der Werkstatt und der Fahrzeuge, insbesondere unter Berücksichtigung der betrieblichen Bedarfe des Gewerbes, des Arbeitsschutzes, der Gefahrgutlagerung sowie ökologischen, ökonomischen, sozialen und logistischen Gesichtspunkten, planen und begründen,c)Maßnahmen zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrgutlagerung, insbesondere unter Berücksichtigung ökologischer, ökonomischer und sozialer Gesichtspunkte, planen und begründen,d)Instandhaltung von Werkzeugen, Geräten, Maschinen und Fahrzeugen planen sowiee)Betriebsabläufe planen und verbessern, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material sowie Werkzeugen, Geräten, Maschinen und Fahrzeugen. Durchführung der rechtlich vorgeschriebenen Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten, Ausstattung des Betriebs, des Lagers, der Werkstatt und der Fahrzeuge, insbesondere unter Berücksichtigung der betrieblichen Bedarfe des Gewerbes, des Arbeitsschutzes, der Gefahrgutlagerung sowie ökologischen, ökonomischen, sozialen und logistischen Gesichtspunkten, planen und begründen, Maßnahmen zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrgutlagerung, insbesondere unter Berücksichtigung ökologischer, ökonomischer und sozialer Gesichtspunkte, planen und begründen, Instandhaltung von Werkzeugen, Geräten, Maschinen und Fahrzeugen planen sowie Betriebsabläufe planen und verbessern, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material sowie Werkzeugen, Geräten, Maschinen und Fahrzeugen.
+d) Maßnahmen zur Effizienzsteigerung ableiten und
+
+e) Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen,
+
+2. Marketingmaßnahmen zur Kundengewinnung und -pflege erarbeiten, hierzu zählen insbesondere:
+
+a) Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,
+
+b) Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und -pflege entwickeln,
+
+c) Informationen über Produkte und über das Leistungsspektrum des Betriebs erstellen sowie
+
+d) Vertriebswege, auch informations- und kommunikationsgestützte, ermitteln und bewerten,
+
+3. betriebliches Qualitätsmanagement entwickeln, hierzu zählen insbesondere:
+
+a) Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,
+
+b) Qualitätsmanagementsysteme unterscheiden und beurteilen,
+
+c) Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen,
+
+d) Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten sowie
+
+e) Maßnahmen zur Rückverfolgbarkeit der eingesetzten Produkte erläutern,
+
+4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen, hierzu zählen insbesondere:
+
+a) Einsatz von Personal disponieren,
+
+b) Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,
+
+c) Methoden zur Anleitung von Personal erläutern,
+
+d) Qualifikationsbedarfe ermitteln und
+
+e) Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Raumausstatter-Handwerk, planen und umsetzen sowie
+
+5. Betriebs- und Lagerausstattung sowie Abläufe planen, hierzu zählen insbesondere:
+
+a) Durchführung der rechtlich vorgeschriebenen Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten,
+
+b) Ausstattung des Betriebs, des Lagers, der Werkstatt und der Fahrzeuge, insbesondere unter Berücksichtigung der betrieblichen Bedarfe des Gewerbes, des Arbeitsschutzes, der Gefahrgutlagerung sowie ökologischen, ökonomischen, sozialen und logistischen Gesichtspunkten, planen und begründen,
+
+c) Maßnahmen zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrgutlagerung, insbesondere unter Berücksichtigung ökologischer, ökonomischer und sozialer Gesichtspunkte, planen und begründen,
+
+d) Instandhaltung von Werkzeugen, Geräten, Maschinen und Fahrzeugen planen sowie
+
+e) Betriebsabläufe planen und verbessern, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material sowie Werkzeugen, Geräten, Maschinen und Fahrzeugen.
 
 ### § 11 — Gewichtung, Bestehen der Prüfung in Teil II
 

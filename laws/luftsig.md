@@ -2,11 +2,54 @@
 
 **Abkürzung:** LuftSiG
 **Ausfertigungsdatum:** 2005-01-11
-**Stand:** Zuletzt geändert durch Art. 1 G v. 11.3.2026 I Nr. 68
+**Stand:** Zuletzt geändert durch Art. 12 Abs. 16 G v. 22.10.2026 I Nr. 318
 
 ---
 
 ### Inhaltsübersicht
+
+| Abschnitt 1 |  |
+| --- | --- |
+|  | Allgemeines |
+| § 1 | Zweck |
+| § 2 | Aufgaben |
+| Abschnitt 2 |  |
+|  | Sicherheitsmaßnahmen |
+| § 3 | Allgemeine Befugnisse der Luftsicherheitsbehörde |
+| § 3a | Flugverbot |
+| § 4 | Grundsatz der Verhältnismäßigkeit |
+| § 5 | Besondere Befugnisse der Luftsicherheitsbehörden |
+| § 6 | Verarbeitung personenbezogener Daten |
+| § 7 | Zuverlässigkeitsüberprüfungen |
+| § 7a | Gemeinsames Luftsicherheitsregister |
+| § 8 | Sicherheitsmaßnahmen der Flugplatzbetreiber |
+| § 9 | Sicherheitsmaßnahmen der Luftfahrtunternehmen |
+| § 9a | Sicherheitsmaßnahmen der Beteiligten an der sicheren Lieferkette |
+| § 10 | Zugangsberechtigungen |
+| § 10a | Sicherheitsausrüstung |
+| § 11 | Verbotene Gegenstände |
+| § 12 | Aufgaben und Befugnisse des verantwortlichen Luftfahrzeugführers |
+| Abschnitt 3 |  |
+|  | Unterstützung und Amtshilfe durch die Streitkräfte |
+| § 13 | Entscheidung der Bundesregierung |
+| § 14 | Einsatzmaßnahmen, Anordnungsbefugnis |
+| § 15 | Sonstige Maßnahmen |
+| § 15a | Gefahrenabwehr gegen unbemannte Luftfahrzeuge |
+| Abschnitt 4 |  |
+|  | Zuständigkeit und Verfahren |
+| § 16 | Zuständigkeiten |
+| § 16a | Beleihung |
+| § 17 | Ermächtigung zum Erlass von Rechtsverordnungen |
+| § 17a | Gebühren und Auslagen; Verordnungsermächtigung |
+| Abschnitt 5 |  |
+|  | Bußgeld- und Strafvorschriften |
+| § 18 | Bußgeldvorschriften |
+| § 19 | Strafvorschriften |
+| § 20 | Bußgeld- und Strafvorschriften zu § 12 |
+| Abschnitt 6 |  |
+|  | Schlussbestimmung |
+| § 21 | Grundrechtseinschränkungen |
+| § 22 | Übergangsregelung |
 
 ## Abschnitt 1: Allgemeines
 
@@ -90,7 +133,15 @@ Die Luftsicherheitsbehörde hat die Aufgabe, Angriffe auf die Sicherheit des Luf
 
 4. Luftfahrer im Sinne des § 4 Abs. 1 Satz 1 in Verbindung mit § 1 Abs. 2 Nr. 1 bis 3 und 5 des Luftverkehrsgesetzes und entsprechende Flugschüler sowie
 
-5. Mitglieder von flugplatzansässigen Vereinen, Schülerpraktikanten oder Führer von Luftfahrzeugen im Sinne von § 1 Absatz 2 des Luftverkehrsgesetzes oder sonstige Berechtigte, denen nicht nur gelegentlich Zugang zu a)dem Sicherheitsbereich des Geländes eines Flugplatzes im Sinne des § 8 oderb)den überlassenen Bereichen nach § 9 Absatz 1 Nummer 2gewährt werden soll. dem Sicherheitsbereich des Geländes eines Flugplatzes im Sinne des § 8 oder den überlassenen Bereichen nach § 9 Absatz 1 Nummer 2
+5. Mitglieder von flugplatzansässigen Vereinen, Schülerpraktikanten oder Führer von Luftfahrzeugen im Sinne von § 1 Absatz 2 des Luftverkehrsgesetzes oder sonstige Berechtigte, denen nicht nur gelegentlich Zugang zu
+
+a) dem Sicherheitsbereich des Geländes eines Flugplatzes im Sinne des § 8 oder
+
+b) den überlassenen Bereichen nach § 9 Absatz 1 Nummer 2
+
+gewährt werden soll.
+
+Ein unmittelbarer Einfluss auf die Sicherheit des Luftverkehrs im Sinne von Satz 1 Nummer 2 ist insbesondere anzunehmen bei Personen, die in Sicherheitsbereichen oder in anderen Bereichen als Sicherheitsbereichen Kontrollen und Zugangskontrollen oder andere Sicherheitskontrollen durchführen oder die Verantwortung für die Durchführung dieser Kontrollen tragen.
 
 (1a) Die Luftsicherheitsbehörde bewertet die Zuverlässigkeit der betroffenen Person auf Grund einer Gesamtwürdigung des Einzelfalles. In der Regel fehlt es an der erforderlichen Zuverlässigkeit,
 
@@ -100,7 +151,19 @@ Die Luftsicherheitsbehörde hat die Aufgabe, Angriffe auf die Sicherheit des Luf
 
 3. wenn tatsächliche Anhaltspunkte dafür bestehen, dass die betroffene Person Bestrebungen nach § 3 Absatz 1 des Bundesverfassungsschutzgesetzes verfolgt oder unterstützt oder in den letzten zehn Jahren verfolgt oder unterstützt hat.
 
-(2) Die Überprüfung erfolgt auf Antrag der betroffenen Person. Die Kosten für die Überprüfung zur Ausübung einer beruflichen Tätigkeit trägt der Arbeitgeber.
+Bei sonstigen Verurteilungen oder beim Vorliegen sonstiger Erkenntnisse ist im Wege der Gesamtwürdigung nach Satz 1 zu prüfen, ob sich daraus im Hinblick auf die Sicherheit des Luftverkehrs Zweifel an der Zuverlässigkeit der betroffenen Person ergeben. Als sonstige Erkenntnisse kommen insbesondere in Betracht:
+
+1. laufende oder eingestellte Ermittlungs- oder Strafverfahren,
+
+2. Sachverhalte, aus denen sich eine Erpressbarkeit durch Dritte ergibt,
+
+3. Sachverhalte, aus denen sich Zweifel am Bekenntnis zur freiheitlichen demokratischen Grundordnung ergeben,
+
+4. Alkohol-, Rauschmittel- oder Medikamentenabhängigkeit oder regelmäßiger Missbrauch dieser Substanzen,
+
+5. Angabe von unterschiedlichen beziehungsweise falschen Identitäten bei behördlichen Vorgängen.
+
+(2) Die Überprüfung erfolgt auf Antrag der betroffenen Person. Die Kosten für die Überprüfung zur Ausübung einer beruflichen Tätigkeit trägt der Arbeitgeber. Die betroffene Person ist bei Antragstellung über
 
 1. die zuständige Luftsicherheitsbehörde,
 
@@ -109,6 +172,8 @@ Die Luftsicherheitsbehörde hat die Aufgabe, Angriffe auf die Sicherheit des Luf
 3. die Stellen, deren Beteiligung nach Absatz 3 Satz 1 Nr. 2 bis 5 und Absatz 4 in Betracht kommt, sowie
 
 4. die Übermittlungsempfänger nach Absatz 7 Satz 2 und 3
+
+zu unterrichten. Auf Antrag der betroffenen Person entfällt die Überprüfung, wenn die betroffene Person nach § 9 oder § 10 des Sicherheitsüberprüfungsgesetzes überprüft wurde. Über das Entfallen einer Überprüfung unterrichtet die Luftsicherheitsbehörde die nach § 3 oder § 25 des Sicherheitsüberprüfungsgesetzes zuständige Stelle. Die nach § 3 oder § 25 des Sicherheitsüberprüfungsgesetzes zuständige Stelle informiert die Luftsicherheitsbehörde, wenn ein Sicherheitsrisiko nach § 5 des Sicherheitsüberprüfungsgesetzes festgestellt oder die Betrauung der betroffenen Person mit einer sicherheitsempfindlichen Tätigkeit gemäß § 16 Absatz 3 Satz 1 des Sicherheitsüberprüfungsgesetzes vorläufig untersagt wurde.
 
 (3) Zur Überprüfung der Zuverlässigkeit darf die Luftsicherheitsbehörde
 
@@ -123,6 +188,8 @@ Die Luftsicherheitsbehörde hat die Aufgabe, Angriffe auf die Sicherheit des Luf
 5. soweit im Einzelfall erforderlich, Anfragen an die Flugplatzbetreiber und Luftfahrtunternehmen sowie an die Arbeitgeber der letzten fünf Jahre und den gegenwärtigen Arbeitgeber der betroffenen Person nach dort vorhandenen, für die Beurteilung der Zuverlässigkeit bedeutsamen Informationen richten,
 
 6. in Fällen der Überprüfung von Beliehenen nach § 16a Anhaltspunkte, die gegen eine Beleihung sprechen könnten, mit der beleihenden Behörde erörtern.
+
+Die betroffene Person ist verpflichtet, an ihrer Überprüfung mitzuwirken. Soweit dies im Einzelfall geboten ist, kann diese Mitwirkungspflicht auch die Verpflichtung zur Beibringung eines ärztlichen Gutachtens, wenn Tatsachen die Annahme von Alkohol- oder Medikamentenabhängigkeit begründen, oder zur Durchführung eines Tests auf Betäubungsmittel nach dem Betäubungsmittelgesetz umfassen. Die Verpflichtung nach Satz 3 gilt auch, wenn die Überprüfung bereits abgeschlossen ist, jedoch Anhaltspunkte für den Missbrauch von Alkohol, Medikamenten oder Betäubungsmitteln vorlagen oder vorliegen.
 
 (4) Begründen die Auskünfte nach Absatz 3 Satz 1 Nummer 2 bis 4 Anhaltspunkte für Zweifel an der Zuverlässigkeit der betroffenen Person, darf die Luftsicherheitsbehörde Auskünfte von Strafverfolgungsbehörden einholen.
 
@@ -152,11 +219,27 @@ Die Luftsicherheitsbehörde hat die Aufgabe, Angriffe auf die Sicherheit des Luf
 
 (11) Die im Rahmen einer Zuverlässigkeitsprüfung gespeicherten personenbezogenen Daten sind zu löschen
 
-1. von den Luftsicherheitsbehörden a)bei positiver Bescheidung innerhalb von drei Jahren nach Ablauf der Gültigkeit der Zuverlässigkeitsüberprüfung,b)innerhalb von zwei Jahren im Fall der Ablehnung oder des Widerrufs der Zuverlässigkeit,c)unverzüglich nach Rücknahme des Antrags durch die betroffene Person, sofern dieser noch nicht beschieden wurde,d)im Fall des § 7 Absatz 2 Satz 4 innerhalb von drei Jahren nach Feststellung eines Sicherheitsrisikos nach § 5 des Sicherheitsüberprüfungsgesetzes; bei positiver Bescheidung innerhalb von drei Jahren nach Ablauf der Gültigkeit der Zuverlässigkeitsüberprüfung, innerhalb von zwei Jahren im Fall der Ablehnung oder des Widerrufs der Zuverlässigkeit, unverzüglich nach Rücknahme des Antrags durch die betroffene Person, sofern dieser noch nicht beschieden wurde, im Fall des § 7 Absatz 2 Satz 4 innerhalb von drei Jahren nach Feststellung eines Sicherheitsrisikos nach § 5 des Sicherheitsüberprüfungsgesetzes;
+1. von den Luftsicherheitsbehörden
 
-2. von den nach den Absätzen 3 und 4 beteiligten Behörden und den nach Absatz 3 Satz 1 Nummer 5 beteiligten Stellen a)drei Monate nach Ende der regelmäßigen Gültigkeitsdauer einer Zuverlässigkeitsüberprüfung, gerechnet ab dem Zeitpunkt der Anfrage durch die Luftsicherheitsbehörde, oderb)unmittelbar nach Mitteilung durch die Luftsicherheitsbehörde im Fall von Ablehnungen, Rücknahmen oder Widerrufen. drei Monate nach Ende der regelmäßigen Gültigkeitsdauer einer Zuverlässigkeitsüberprüfung, gerechnet ab dem Zeitpunkt der Anfrage durch die Luftsicherheitsbehörde, oder unmittelbar nach Mitteilung durch die Luftsicherheitsbehörde im Fall von Ablehnungen, Rücknahmen oder Widerrufen.
+a) bei positiver Bescheidung innerhalb von drei Jahren nach Ablauf der Gültigkeit der Zuverlässigkeitsüberprüfung,
+
+b) innerhalb von zwei Jahren im Fall der Ablehnung oder des Widerrufs der Zuverlässigkeit,
+
+c) unverzüglich nach Rücknahme des Antrags durch die betroffene Person, sofern dieser noch nicht beschieden wurde,
+
+d) im Fall des § 7 Absatz 2 Satz 4 innerhalb von drei Jahren nach Feststellung eines Sicherheitsrisikos nach § 5 des Sicherheitsüberprüfungsgesetzes;
+
+2. von den nach den Absätzen 3 und 4 beteiligten Behörden und den nach Absatz 3 Satz 1 Nummer 5 beteiligten Stellen
+
+a) drei Monate nach Ende der regelmäßigen Gültigkeitsdauer einer Zuverlässigkeitsüberprüfung, gerechnet ab dem Zeitpunkt der Anfrage durch die Luftsicherheitsbehörde, oder
+
+b) unmittelbar nach Mitteilung durch die Luftsicherheitsbehörde im Fall von Ablehnungen, Rücknahmen oder Widerrufen.
+
+Wenn Grund zu der Annahme besteht, dass durch die Löschung die schutzwürdigen Interessen der betroffenen Person beeinträchtigt würden, ist die Verarbeitung der Daten einzuschränken. In der Verarbeitung eingeschränkte Daten dürfen ohne Einwilligung der betroffenen Person nur verarbeitet werden, soweit dies zur Abwehr einer erheblichen Gefahr unerlässlich ist.
 
 (12) Widerspruch und Anfechtungsklage gegen einen Widerruf oder eine Rücknahme einer Zuverlässigkeitsfeststellung haben keine aufschiebende Wirkung.
+
+> (+++ § 7 Abs. 1 Satz 2: Zur Anwendung vgl. § 22 Abs. 1 +++) § 7 Abs. 1 Satz 1 Nr. 4 (früher Nr. 4): Die Vorschrift ist iVm § 4 Abs. 1 Satz 2 Nr. 3 LuftVG (96-1) idF d. Art. 2 Nr. 1 G v. 11.1.2005 I 78 mit dem GG (100-1) vereinbar gem. BVerfGE v. 4.5.2010 I 885 - 2 BvL 8/07, 2 BvL 9/07
 
 ### § 7a — Gemeinsames Luftsicherheitsregister
 
@@ -172,7 +255,15 @@ Die Luftsicherheitsbehörde hat die Aufgabe, Angriffe auf die Sicherheit des Luf
 
 1. Name, Vorname, gegebenenfalls Geburtsname, Geburtsdatum und Geburtsort der zuverlässigkeitsüberprüften Personen sowie
 
-2. die Tatsache, dass a)die Zuverlässigkeit festgestellt wurde, einschließlich der feststellenden Behörde und des Datums der Entscheidung,b)die Zuverlässigkeit verneint wurde, einschließlich der feststellenden Behörde und des Datums der Entscheidung,c)eine Entscheidung, mit der die Zuverlässigkeit festgestellt wurde, zurückgenommen oder widerrufen worden ist, einschließlich der rücknehmenden oder widerrufenden Behörde und des Datums der Entscheidung,d)ein Ersuchen einer Luftsicherheitsbehörde nach Absatz 5 oder einer Stelle oder eines Ausbildungsbetriebes nach Absatz 6, das auf Übermittlung der zu einer Person nach Nummer 1 und den Buchstaben a bis c gespeicherten Daten gestellt wurde, einschließlich der Behörde oder der Stelle oder des Ausbildungsbetriebes und des Datums des Ersuchens. die Zuverlässigkeit festgestellt wurde, einschließlich der feststellenden Behörde und des Datums der Entscheidung, die Zuverlässigkeit verneint wurde, einschließlich der feststellenden Behörde und des Datums der Entscheidung, eine Entscheidung, mit der die Zuverlässigkeit festgestellt wurde, zurückgenommen oder widerrufen worden ist, einschließlich der rücknehmenden oder widerrufenden Behörde und des Datums der Entscheidung, ein Ersuchen einer Luftsicherheitsbehörde nach Absatz 5 oder einer Stelle oder eines Ausbildungsbetriebes nach Absatz 6, das auf Übermittlung der zu einer Person nach Nummer 1 und den Buchstaben a bis c gespeicherten Daten gestellt wurde, einschließlich der Behörde oder der Stelle oder des Ausbildungsbetriebes und des Datums des Ersuchens.
+2. die Tatsache, dass
+
+a) die Zuverlässigkeit festgestellt wurde, einschließlich der feststellenden Behörde und des Datums der Entscheidung,
+
+b) die Zuverlässigkeit verneint wurde, einschließlich der feststellenden Behörde und des Datums der Entscheidung,
+
+c) eine Entscheidung, mit der die Zuverlässigkeit festgestellt wurde, zurückgenommen oder widerrufen worden ist, einschließlich der rücknehmenden oder widerrufenden Behörde und des Datums der Entscheidung,
+
+d) ein Ersuchen einer Luftsicherheitsbehörde nach Absatz 5 oder einer Stelle oder eines Ausbildungsbetriebes nach Absatz 6, das auf Übermittlung der zu einer Person nach Nummer 1 und den Buchstaben a bis c gespeicherten Daten gestellt wurde, einschließlich der Behörde oder der Stelle oder des Ausbildungsbetriebes und des Datums des Ersuchens.
 
 (4) Die Luftsicherheitsbehörden der Länder übermitteln der das gemeinsame Luftsicherheitsregister führenden Stelle die Daten nach Absatz 3. In den Fällen des Absatzes 3 Nummer 2 Buchstabe b und c darf eine Übermittlung der Daten erst erfolgen, wenn die der Speicherung der Daten zugrunde liegende Entscheidung unanfechtbar oder sofort vollziehbar ist. Entfällt die Vollziehbarkeit einer nach Absatz 3 Nummer 2 Buchstabe b und c eingetragenen Entscheidung auf Grund behördlicher oder gerichtlicher Entscheidung, so wird die Eintragung aus dem Register entfernt.
 
@@ -192,6 +283,8 @@ Die Luftsicherheitsbehörde hat die Aufgabe, Angriffe auf die Sicherheit des Luf
 
 5. Geburtsort.
 
+Die Übermittlung der Daten nach den Absätzen 5 und 6 darf nur erfolgen, wenn die in dem Ersuchen enthaltenen Daten mit den im Luftsicherheitsregister gespeicherten Daten nach Absatz 3 Nummer 1 übereinstimmen.
+
 (8) Die Übermittlung und der Abruf der Daten nach den Absätzen 4 bis 6 erfolgen im automatisierten Verfahren. Die nach Absatz 4 zur Übermittlung verpflichteten und nach den Absätzen 5 und 6 abrufberechtigten Stellen haben durch geeignete technische und organisatorische Maßnahmen sicherzustellen, dass Daten nur von hierzu befugten Personen übermittelt und abgerufen werden können. Stellen nach § 7 Absatz 1 Nummer 2 bedürfen für das automatisierte Verfahren einer Zulassung durch die für den Sitz des Unternehmens zuständige Luftsicherheitsbehörde. Die das gemeinsame Luftsicherheitsregister führende Stelle protokolliert bei Übermittlung und Abruf im automatisierten Verfahren
 
 1. die übermittelnde oder abrufende Stelle,
@@ -199,6 +292,8 @@ Die Luftsicherheitsbehörde hat die Aufgabe, Angriffe auf die Sicherheit des Luf
 2. die übermittelten oder abgerufenen Daten und
 
 3. den Zeitpunkt der Übermittlung oder des Abrufs.
+
+Die Protokolldaten sind nach zwei Jahren zu löschen.
 
 (9) Für die Löschung der im gemeinsamen Luftsicherheitsregister gespeicherten Daten gilt § 7 Absatz 11 Satz 1 Nummer 1 entsprechend.
 
@@ -222,6 +317,8 @@ Die Luftsicherheitsbehörde hat die Aufgabe, Angriffe auf die Sicherheit des Luf
 
 8. soweit erforderlich, an der Überprüfung nach § 7 mitzuwirken.
 
+Die in Satz 1 Nummer 1 bis 8 aufgeführten Sicherheitsmaßnahmen sind von dem Betreiber in einem Luftsicherheitsprogramm im Sinne des Artikels 12 Absatz 1 der Verordnung (EG) Nr. 300/2008 darzustellen, welcher der Luftsicherheitsbehörde innerhalb einer von ihr zu bestimmenden Frist zur Zulassung vorzulegen ist. Die Zulassung kann mit Nebenbestimmungen versehen werden. Nachträgliche Auflagen sind zulässig. Der Betreiber eines Flugplatzes ist verpflichtet, die im zugelassenen Luftsicherheitsprogramm dargestellten Sicherheitsmaßnahmen innerhalb der von der Luftsicherheitsbehörde vorgegebenen Frist oder, soweit keine Frist vorgegeben wird, innerhalb eines Monats nach der Zulassung durchzuführen; er benennt eine Person, die für die Sicherheit im Unternehmen zuständig ist. In regelmäßigen Abständen von nicht mehr als fünf Jahren hat eine Überprüfung des Luftsicherheitsprogramms zu erfolgen; die Luftsicherheitsbehörde kann kürzere Zeitabstände für die Überprüfung des Luftsicherheitsprogramms festlegen.
+
 (2) Für Flugplätze sowie für abgegrenzte Bereiche von Flugplätzen kann die Luftsicherheitsbehörde auf der Grundlage einer Risikobewertung Abweichungen von Absatz 1 festlegen, soweit die Voraussetzungen nach der Verordnung (EU) Nr. 1254/2009 der Kommission vom 18. Dezember 2009 zur Festlegung der Bedingungen, unter denen die Mitgliedstaaten von den gemeinsamen Grundnormen für die Luftsicherheit in der Zivilluftfahrt abweichen und alternative Sicherheitsmaßnahmen treffen können (ABl. L 338 vom 19.12.2009, S. 17), in der jeweils geltenden Fassung vorliegen. Hierbei ist den einsatz- und betriebsbezogenen Notwendigkeiten von polizeilichen Flügen sowie von Ambulanz-, Notfall- und Rettungsflügen besonders Rechnung zu tragen.
 
 (3) Für die Bereitstellung und Unterhaltung von Räumen und Flächen nach den Absätzen 1 und 2, die der für die Durchführung der Maßnahmen gemäß § 5 zuständigen Behörde zur Verfügung gestellt worden sind, kann der Verpflichtete die Vergütung seiner Selbstkosten verlangen. Im Übrigen trägt der Verpflichtete die Kosten für die Sicherheitsmaßnahmen nach den Absätzen 1 und 2. Zur Feststellung der Selbstkosten im Sinne dieses Gesetzes finden die Vorschriften des Preisrechts bei öffentlichen Aufträgen entsprechende Anwendung. Unterschreitet der Marktpreis die Selbstkosten, ist der Marktpreis maßgeblich.
@@ -241,6 +338,8 @@ Die Luftsicherheitsbehörde hat die Aufgabe, Angriffe auf die Sicherheit des Luf
 5. Luftfahrzeuge, die Gegenstand von Bedrohungen, insbesondere von Bombendrohungen sind, auf eine Sicherheitsposition zu verbringen oder bei einer Verbringung durch den Flugplatzbetreiber nach § 8 Absatz 1 Satz 1 Nummer 7 mitzuwirken;
 
 6. soweit erforderlich, an der Überprüfung nach § 7 mitzuwirken.
+
+Die in Satz 1 Nummer 1 bis 6 aufgeführten Sicherheitsmaßnahmen sind von dem Unternehmen in einem Luftsicherheitsprogramm im Sinne des Artikels 13 Absatz 1 der Verordnung (EG) Nr. 300/2008 darzustellen, welches der Luftsicherheitsbehörde innerhalb einer von ihr zu bestimmenden Frist zur Zulassung vorzulegen ist; die Luftsicherheitsbehörde kann Ausnahmen von der Vorlagepflicht sowie für Luftfahrtunternehmen, die ausschließlich Luftfahrzeuge mit einem Höchstgewicht von bis zu 5,7 Tonnen betreiben, auch Ausnahmen von den Verpflichtungen nach Absatz 1 zulassen. In regelmäßigen Abständen von nicht mehr als fünf Jahren hat eine Überprüfung der Zulassungsvoraussetzungen zu erfolgen; die Luftsicherheitsbehörde kann kürzere Zeitabstände für die Überprüfung der Zulassungsvoraussetzungen festlegen. Bestehen begründete Zweifel am Fortbestand der Zulassungsvoraussetzungen, kann die Zulassung entzogen werden. Die Zulassung kann mit Nebenbestimmungen versehen werden. Nachträgliche Auflagen sind zulässig. Die Luftfahrtunternehmen sind verpflichtet, die im Luftsicherheitsprogramm oder die im nach Artikel 13 Absatz 3 Satz 1 der Verordnung (EG) Nr. 300/2008 anzuerkennenden Luftsicherheitsprogramm dargestellten Sicherheitsmaßnahmen innerhalb der von der Luftsicherheitsbehörde vorgegebenen Frist oder, soweit keine Frist vorgegeben wird, innerhalb eines Monats nach der Zulassung durchzuführen; sie benennen eine Person, die für die Sicherheit im Unternehmen zuständig ist.
 
 (1a) Die Luftfahrtunternehmen sollen die Tätigkeit der Luftsicherheits-Verbindungsbeamten der Bundespolizei in Drittstaaten unterstützen.
 
@@ -300,6 +399,8 @@ Die Luftsicherheitsbehörde hat die Aufgabe, Angriffe auf die Sicherheit des Luf
 
 2. den weitergehenden Anforderungen an Leistung, Zuverlässigkeit und operative Einsatzfähigkeit nach der Rechtsverordnung nach § 17 Absatz 5
 
+entspricht. Die Standards nach Satz 2 Nummer 1 gelten als erfüllt, wenn die Sicherheitsausrüstung von der zuständigen Stelle eines anderen EU-Mitgliedstaates zertifiziert wurde und die zugrundeliegenden Prüfmethoden von der Luftsicherheitsbehörde anerkannt wurden.
+
 (3) Sicherheitsausrüstung muss ferner für die konkrete Verwendung am jeweiligen Einsatzort durch die Luftsicherheitsbehörde zugelassen sein. Die Sicherheitsausrüstung wird zugelassen, wenn die zertifizierte Sicherheitsausrüstung für den vorgesehenen Kontrollzweck geeignet ist und am konkreten Einsatzort die erforderlichen Maßnahmen für einen ordnungsgemäßen Einsatz der Sicherheitsausrüstung getroffen wurden.
 
 (4) Die Luftsicherheitsbehörde überwacht die Einhaltung der einschlägigen gesetzlichen Regelungen bei Verwendung der zertifizierten und zugelassenen Sicherheitsausrüstung.
@@ -315,6 +416,16 @@ Die Luftsicherheitsbehörde hat die Aufgabe, Angriffe auf die Sicherheit des Luf
 3. Gegenständen, die ihrer äußeren Form oder ihrer Kennzeichnung nach den Anschein von Waffen, Munition oder explosionsgefährlichen Stoffen erwecken,
 
 4. sonstigen in der Anlage 4-C zu Kapitel 4 des Anhangs der Durchführungsverordnung (EU) 2015/1998 genannten Gegenständen
+
+(„verbotene Gegenstände“) in Luftfahrzeugen und in den Bereichen der Luftseite auf Flugplätzen ist verboten. Abweichend von Satz 1 gelten als verbotene Gegenstände
+
+1. in aufgegebenem Gepäck die in Anlage 5-B zu Kapitel 5 des Anhangs der Durchführungsverordnung (EU) 2015/1998 genannten Gegenstände;
+
+2. in Fracht und Post die in Ziffer 6.0.2. des Anhangs der Durchführungsverordnung (EU) 2015/1998 genannten Gegenstände;
+
+3. in Bordvorräten und Flughafenlieferungen die in Anlage 1-A zu Kapitel 1 des Anhangs der Durchführungsverordnung (EU) 2015/1998 genannten Gegenstände;
+
+4. für Personen, die keine Fluggäste sind, die in Anlage 1-A zu Kapitel 1 des Anhangs der Durchführungsverordnung (EU) 2015/1998 genannten Gegenstände; dies gilt auch dann, wenn diese Gegenstände sich in sonstigen mitgeführten Gegenständen oder in Fahrzeugen befinden.
 
 (2) Das Bundesministerium des Innern kann allgemein oder im Einzelfall Ausnahmen von den in Absatz 1 geregelten Fällen zulassen, soweit ein Bedürfnis besteht und die nach anderen Rechtsvorschriften erforderliche Erlaubnis zum Mitführen dieser Gegenstände vorliegt. Die Erlaubnis kann mit einer Nebenbestimmung versehen werden. Soweit in Fällen des Absatzes 1 Satz 1 überlassene Bereiche im Sinne des § 9 Absatz 1 Satz 1 Nummer 2 betroffen sind sowie in Fällen des Absatzes 1 Satz 2 Nummer 2 kann das Bundesministerium des Innern Ausnahmen nur im Einvernehmen mit dem Bundesministerium für Verkehr und digitale Infrastruktur erteilen.
 
@@ -334,7 +445,7 @@ Die Luftsicherheitsbehörde hat die Aufgabe, Angriffe auf die Sicherheit des Luf
 
 4. eine Person fesseln, wenn Tatsachen die Annahme rechtfertigen, dass die Person den Luftfahrzeugführer oder Dritte angreifen oder Sachen beschädigen wird.
 
-(3) Zur Durchsetzung der Maßnahmen darf der Luftfahrzeugführer Zwangsmittel anwenden. Die Anwendung körperlicher Gewalt ist nur zulässig, wenn andere Zwangsmittel nicht in Betracht kommen, keinen Erfolg versprechen oder unzweckmäßig sind. Der Gebrauch von Schusswaffen ist Polizeivollzugsbeamten, insbesondere denjenigen der Bundespolizei nach § 4a des Bundespolizeigesetzes vorbehalten.
+(3) Zur Durchsetzung der Maßnahmen darf der Luftfahrzeugführer Zwangsmittel anwenden. Die Anwendung körperlicher Gewalt ist nur zulässig, wenn andere Zwangsmittel nicht in Betracht kommen, keinen Erfolg versprechen oder unzweckmäßig sind. Der Gebrauch von Schusswaffen ist Polizeivollzugsbeamten, insbesondere denjenigen der Bundespolizei nach § 5 des Bundespolizeigesetzes vorbehalten.
 
 (4) Alle an Bord befindlichen Personen haben den Anordnungen des Luftfahrzeugführers oder seiner Beauftragten nach Absatz 2 Folge zu leisten.
 
@@ -419,6 +530,8 @@ Die Luftsicherheitsbehörde hat die Aufgabe, Angriffe auf die Sicherheit des Luf
 2. die Erfüllung der übertragenen Aufgaben sichergestellt ist und
 
 3. keine überwiegenden öffentlichen Interessen entgegenstehen.
+
+Die beleihende Behörde hat sich anhand geeigneter Nachweise vom Vorliegen der in Satz 1 Nummer 1 genannten Voraussetzungen zu überzeugen. Die beleihende Behörde darf Auskünfte bei der Luftsicherheitsbehörde nach § 7 über dort vorliegende Erkenntnisse einholen.
 
 (3) Die Beleihung kann jederzeit ganz oder teilweise zurückgenommen, widerrufen oder mit Nebenbestimmungen verbunden werden.
 

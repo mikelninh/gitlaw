@@ -2,7 +2,7 @@
 
 **Abkürzung:** FVerlV 2022
 **Ausfertigungsdatum:** 2022-10-18
-**Stand:** Ersetzt V 610-6-8-1 v. 12.8.2008 I 1680 (FVerlV)
+**Hinweis:** Ersetzt V 610-6-8-1 v. 12.8.2008 I 1680 (FVerlV)
 
 ---
 

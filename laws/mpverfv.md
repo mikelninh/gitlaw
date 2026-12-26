@@ -25,6 +25,8 @@ Diese Verordnung regelt das Zulassungs- und allgemeine Prüfungsverfahren für d
 
 4. ein Handwerk oder ein sonstiges Gewerbe selbständig betreibt.
 
+Der Prüfling kann bei Anmeldung zu einem Teil der Meisterprüfung zwischen mehreren örtlich zuständigen Meisterprüfungsausschüssen wählen.
+
 (2) Für die Durchführung der Teile I und II der Meisterprüfung muss der Meisterprüfungsausschuss außerdem fachlich zuständig sein.
 
 (3) Die Entscheidung über die Zuständigkeit obliegt dem Vorsitzenden des Meisterprüfungsausschusses. Soweit er die Voraussetzungen für die Zuständigkeit nicht für gegeben hält, entscheidet der Meisterprüfungsausschuss.
@@ -81,11 +83,21 @@ Diese Verordnung regelt das Zulassungs- und allgemeine Prüfungsverfahren für d
 
 9. Personen, die durch ein auf längere Dauer angelegtes Pflegeverhältnis mit häuslicher Gemeinschaft wie Eltern und Kinder miteinander verbunden sind (Pflegeeltern und Pflegekinder).
 
+Angehörige sind die im Satz 1 aufgeführten Personen auch dann, wenn
+
+1. in den Fällen des Satzes 1 Nummer 2, 3, 4 und 7 die die Beziehung begründende Ehe oder die Lebenspartnerschaft nicht mehr besteht;
+
+2. in den Fällen des Satzes 1 Nummer 4 bis 8 die Verwandtschaft oder Schwägerschaft durch Annahme als Kind erloschen ist;
+
+3. im Falle des Satzes 1 Nummer 9 die häusliche Gemeinschaft nicht mehr besteht, sofern die Personen weiterhin wie Eltern und Kinder miteinander verbunden sind.
+
 (3) Dem Meisterprüfungsausschuss ist unverzüglich mitzuteilen, wenn
 
 1. ein Ausschlussgrund nach Absatz 1 vorliegt oder Zweifel bestehen, ob die dort genannten Voraussetzungen gegeben sind, oder
 
 2. ein Grund vorliegt, der geeignet ist, Misstrauen gegen eine unparteiische Mitwirkung zu begründen, oder ein Prüfling das Vorliegen eines solchen Grundes vorbringt.
+
+Der Meisterprüfungsausschuss entscheidet über den Ausschluss. Die betroffene Person darf an dieser Entscheidung nicht mitwirken und sich im Falle des Ausschlusses an dem weiteren Meisterprüfungsverfahren nicht mehr beteiligen.
 
 (4) Absatz 1 ist nicht anzuwenden, wenn für einen Prüfling die Durchführung eines Teils der Meisterprüfung weder durch den Einsatz stellvertretender Mitglieder des Meisterprüfungsausschusses, durch die Bildung der Prüfungskommissionen noch durch einen anderen Meisterprüfungsausschuss sichergestellt werden kann. Der Meisterprüfungsausschuss entscheidet nach Anhörung der Handwerkskammer, an deren Sitz der Meisterprüfungsausschuss errichtet ist, einstimmig über die Nichtanwendung des Absatzes 1; die von dem Mitwirkungsverbot betroffene Person darf an der Beschlussfassung nicht teilnehmen.
 
@@ -135,9 +147,17 @@ Die Mitglieder des Meisterprüfungsausschusses und der Prüfungskommissionen sin
 
 (1) Der Meisterprüfungsausschuss bildet für die anberaumten Prüfungstermine Prüfungskommissionen und weist ihnen folgende Aufgaben zu:
 
-1. die Abnahme und abschließende Bewertung der Prüfungsleistung für a)Meisterprüfungsprojekte oder Meisterprüfungsarbeiten (§ 17),b)Fachgespräche, Ergänzungsprüfungen und sonstige mündliche Prüfungen (§ 18) sowiec)Situationsaufgaben oder Arbeitsproben in Teil I sowie Präsentationen oder praktische Durchführungen einer Ausbildungssituation in Teil IV der Meisterprüfung (§ 19 Absatz 1); Meisterprüfungsprojekte oder Meisterprüfungsarbeiten (§ 17), Fachgespräche, Ergänzungsprüfungen und sonstige mündliche Prüfungen (§ 18) sowie Situationsaufgaben oder Arbeitsproben in Teil I sowie Präsentationen oder praktische Durchführungen einer Ausbildungssituation in Teil IV der Meisterprüfung (§ 19 Absatz 1);
+1. die Abnahme und abschließende Bewertung der Prüfungsleistung für
+
+a) Meisterprüfungsprojekte oder Meisterprüfungsarbeiten (§ 17),
+
+b) Fachgespräche, Ergänzungsprüfungen und sonstige mündliche Prüfungen (§ 18) sowie
+
+c) Situationsaufgaben oder Arbeitsproben in Teil I sowie Präsentationen oder praktische Durchführungen einer Ausbildungssituation in Teil IV der Meisterprüfung (§ 19 Absatz 1);
 
 2. die abschließende Bewertung der Prüfungsleistung für schriftliche Prüfungen (§ 20).
+
+Über die Bildung und Zuweisung entscheidet der Meisterprüfungsausschuss nach Maßgabe des § 3 Absatz 1 Satz 2 Nummer 3 und einstimmig. Der Meisterprüfungsausschuss kann mehrere Prüfungskommissionen für einen Prüfungstermin bilden.
 
 (2) Der Meisterprüfungsausschuss hat bei der Bildung der Prüfungskommissionen darauf zu achten, dass die Zuweisung der Abnahme und Bewertung der Prüfungsleistungen an die jeweilige Prüfungskommission so erfolgt, dass der inhaltliche Bezug einzelner Prüfungsleistungen im Rahmen der Teile I bis IV der Meisterprüfung gewahrt bleibt. Der Meisterprüfungsausschuss kann einer Prüfungskommission die Abnahme und Bewertung mehrerer Prüfungsleistungen zuweisen.
 
@@ -150,6 +170,8 @@ Die Mitglieder des Meisterprüfungsausschusses und der Prüfungskommissionen sin
 3. Prüfungskommissionen für Prüfungsleistungen in Teil IV der Meisterprüfung sollen mindestens ein Mitglied haben, das besonders sachkundig in den berufserzieherischen Kenntnissen ist;
 
 4. jede Prüfungskommission soll mindestens ein Mitglied haben, das in einem Handwerk oder handwerksähnlichen Gewerbe die Meisterprüfung erfolgreich abgelegt hat oder das Recht zum Ausbilden von Lehrlingen besitzt und in ihm als Geselle tätig ist.
+
+Im Falle des Satzes 2 Nummer 2 bis 4 braucht das Mitglied der Prüfungskommission nicht dem Handwerk anzugehören, in dem der Prüfling geprüft wird.
 
 (4) Nehmen Prüfungskommissionen aus zwei oder mehreren Teilleistungen bestehende Prüfungsleistungen in einer Stationenprüfung nach § 19 Absatz 1 Satz 2 ab, ist die Prüfungskommission mit der gleichen Anzahl an Personen zu besetzen wie Teilleistungen abzunehmen und zu bewerten sind. Für jede Teilleistung ist eine Person zu benennen, die den Anforderungen des Absatzes 3 Satz 2 Nummer 1 genügt. Insgesamt soll die Prüfungskommission möglichst ausgewogen sowohl mit Mitgliedern besetzt werden, die das Handwerk oder handwerksähnliche Gewerbe, in dem der Prüfling geprüft wird, als stehendes Gewerbe betreiben oder in ihm als Betriebsleiter tätig sind, als auch mit Mitgliedern, die in dem Handwerk oder handwerksähnlichen Gewerbe als Gesellen tätig sind. Aus dem Kreis der Mitglieder ist ein Vorsitzender der Prüfungskommission zu bestimmen.
 
@@ -213,6 +235,8 @@ Der Prüfling ist spätestens zwei Wochen vor der zu erbringenden Prüfungsleist
 
 3. über Richtlinien für Fachgespräche, für Ergänzungsprüfungen und für sonstige mündliche Prüfungen.
 
+Der Meisterprüfungsausschuss hat einheitliche Maßstäbe für die Bewertung der Prüfungsleistungen durch die Prüfungskommissionen festzulegen. Sofern die in Satz 1 genannten Rechtsverordnungen die Gewichtung der einzelnen Teilleistungen einer Prüfungsleistung zueinander nicht regeln, hat er auch diese Gewichtung nach Ermessen festzulegen.
+
 (2) Sofern der Meisterprüfungsausschuss nach Absatz 1 Satz 1 Nummer 2 Antwort-Wahl-Aufgaben in schriftlichen Prüfungsaufgaben stellt, hat er in den einheitlichen Maßstäben für die Bewertung nach Absatz 1 Satz 2 festzulegen, welche Antworten als zutreffend anzuerkennen sind und welche Punktzahl für die gestellten Antwort-Wahl-Aufgaben insgesamt erreicht werden kann. Bei der Gewichtung der einzelnen Aufgaben innerhalb der für die Antwort-Wahl-Aufgaben erreichbaren Gesamtpunktzahl hat der Prüfungskommission ein Bewertungsspielraum zu verbleiben. Ist die Prüfungskommission infolge der Bewertung der Auffassung, dass eine gestellte Antwort-Wahl-Aufgabe fehlerhaft gestellt war, hat sie zu entscheiden, ob und inwieweit Änderungen in der Bewertung veranlasst sind.
 
 (3) An den Beschlüssen des Meisterprüfungsausschusses nach den Absätzen 1 und 2 wirken neben dem Vorsitzenden
@@ -220,6 +244,8 @@ Der Prüfling ist spätestens zwei Wochen vor der zu erbringenden Prüfungsleist
 1. für die Teile I und II der Meisterprüfung jedenfalls die Beisitzer nach § 48 Absatz 3 und 4 oder § 51b Absatz 4 und 5 der Handwerksordnung mit und
 
 2. für die Teile III und IV der Meisterprüfung jedenfalls der Beisitzer nach § 48 Absatz 5 oder § 51b Absatz 6 der Handwerksordnung mit.
+
+Der Meisterprüfungsausschuss kann in seinen Beschlüssen für nicht schriftliche Prüfungsleistungen Vorschläge der Prüfungskommission übernehmen. Ferner soll er die Vorschläge des Prüflings zum Meisterprüfungsprojekt oder zur Meisterprüfungsarbeit berücksichtigen, wenn sie den Prüfungsanforderungen der jeweiligen Meisterprüfungsverordnung entsprechen und ihre Durchführung oder Anfertigung keinen für die Prüfungskommission unangemessenen Aufwand erfordern.
 
 (4) Der Meisterprüfungsausschuss kann für alle Prüflinge einheitlich festlegen, dass die Durchführung des Meisterprüfungsprojekts, die Anfertigung der Meisterprüfungsarbeit, die Bearbeitung der Situationsaufgabe oder der Arbeitsprobe unter ständiger Aufsicht zum selben Zeitpunkt am gleichen Ort (Klausur) erfolgen.
 
@@ -285,6 +311,8 @@ Der Prüfling ist spätestens zwei Wochen vor der zu erbringenden Prüfungsleist
 
 5. es ist sicher zu stellen, dass nach dem jeweiligen Stand der Technik von den Prüflingen eingegebene Daten diesen, auch während der Bewertung, stets eindeutig und innerhalb der Aufbewahrungsfristen nach § 25 Absatz 2 dauerhaft zugeordnet werden können.
 
+Die gesetzlichen Bestimmungen zum Schutz der personenbezogenen Daten sind einzuhalten.
+
 ### § 21 — Bewertung der Prüfungsleistungen und Berechnung der Prüfungsergebnisse in den Teilen der Meisterprüfung
 
 (1) Vorbehaltlich des Absatzes 2 haben die Mitglieder der Prüfungskommission anhand der einheitlichen Maßstäbe nach § 15 Absatz 1 Satz 2 und 3 sowie Absatz 2 jeweils einzeln die Prüfungsleistung mit Punkten nach Maßgabe der Anlage 1 Spalte 1 zu bewerten. Sodann haben sie die Einzelbewertungen einvernehmlich zu einer abschließenden Bewertung zusammenzuführen. Können sich die Mitglieder der Prüfungskommission nicht auf eine abschließende Bewertung verständigen und
@@ -292,6 +320,8 @@ Der Prüfling ist spätestens zwei Wochen vor der zu erbringenden Prüfungsleist
 1. weichen die Einzelbewertungen um bis zu 10 Prozent der erreichbaren Punkte voneinander ab, errechnet sich die abschließende Bewertung aus dem arithmetischen Mittel der Einzelbewertungen,
 
 2. weichen die Einzelbewertungen um mehr als 10 Prozent der erreichbaren Punkte voneinander ab, ist die abschließende Bewertung nach dem Verfahren der Sätze 4 und 5 festzulegen.
+
+Im Fall des Satzes 3 Nummer 2 haben sich die Mitglieder der Prüfungskommission unter Moderation des Vorsitzenden des Meisterprüfungsausschusses erneut zu beraten, um sich auf eine abschließende Bewertung zu verständigen. Wird erneut kein Einvernehmen über die abschließende Bewertung erzielt, hat der Vorsitzende des Meisterprüfungsausschusses das arithmetische Mittel der Einzelbewertungen als abschließende Bewertung festzulegen.
 
 (2) Bei einer Stationenprüfung nach § 19 Absatz 1 Satz 2 hat jedes Mitglied die von ihm abgenommene Teilleistung anhand der einheitlichen Maßstäbe nach § 15 Absatz 1 Satz 2 mit Punkten nach Maßgabe der Anlage 1 Spalte 1 zu bewerten. Sodann hat der Vorsitzende der Prüfungskommission die abschließende Bewertung der Prüfungsleistung zu ermitteln, indem er aus den Bewertungen nach den in § 15 Absatz 1 Satz 3 genannten Vorgaben das gewichtete arithmetische Mittel berechnet und auf eine Nachkommastelle kaufmännisch rundet.
 
@@ -355,9 +385,69 @@ Der Prüfling ist spätestens zwei Wochen vor der zu erbringenden Prüfungsleist
 
 (3) Soweit Meisterprüfungsverordnungen, die vor dem 1. Juli 2022 erlassen worden sind, Vorschriften zur Durchführung des Meisterprüfungsprojekts oder zur Anfertigung der Meisterprüfungsarbeit enthalten, die inhaltlich dem Regelungsbereich des § 17 Absatz 1 zuzuordnen sind, sind diese Vorschriften nicht mehr anzuwenden.
 
-### Anlage 1 — (zu § 21)
+### Anlage 1 — (zu § 21) Bewertungsmaßstab und -schlüssel
 
-### Anlage 2 — (zu § 22 Absatz 3)
+(Fundstelle: BGBl. I 2022, 48 - 49)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
+
+### Anlage 2 — (zu § 22 Absatz 3) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2022, 50)
+
+Teil A – Allgemeine Angaben:
 
 1. Bezeichnung der ausstellenden Behörde
 
@@ -367,17 +457,31 @@ Der Prüfling ist spätestens zwei Wochen vor der zu erbringenden Prüfungsleist
 
 4. Bezeichnung der bestandenen Meisterprüfung/Benennung des Meistertitels und der entsprechenden Abschlussbezeichnung Bachelor Professional
 
-5. Bezeichnung und Fundstelle a)der Meisterprüfungsverordnung nach den Angaben im Bundesgesetzblatt unter Berücksichtigung erfolgter Änderungen undb)der Allgemeinen Meisterprüfungsverordnung nach den Angaben im Bundesgesetzblatt unter Berücksichtigung erfolgter Änderungen der Meisterprüfungsverordnung nach den Angaben im Bundesgesetzblatt unter Berücksichtigung erfolgter Änderungen und der Allgemeinen Meisterprüfungsverordnung nach den Angaben im Bundesgesetzblatt unter Berücksichtigung erfolgter Änderungen
+5. Bezeichnung und Fundstelle
+
+a) der Meisterprüfungsverordnung nach den Angaben im Bundesgesetzblatt unter Berücksichtigung erfolgter Änderungen und
+
+b) der Allgemeinen Meisterprüfungsverordnung nach den Angaben im Bundesgesetzblatt unter Berücksichtigung erfolgter Änderungen
 
 6. Datum der Ausstellung des Zeugnisses samt Unterschrift oder Namenswiedergabe des Vorsitzenden des Meisterprüfungsausschusses
 
-1. Prüfungsteil I Benennung und Bewertung mit Note
+Teil B – Prüfungsergebnisse:
 
-2. Prüfungsteil II Benennung und Bewertung mit Note
+1. Prüfungsteil I
 
-3. Prüfungsteil III Benennung und Bewertung mit Note
+Benennung und Bewertung mit Note
 
-4. Prüfungsteil IV Benennung und Bewertung mit Note
+2. Prüfungsteil II
+
+Benennung und Bewertung mit Note
+
+3. Prüfungsteil III
+
+Benennung und Bewertung mit Note
+
+4. Prüfungsteil IV
+
+Benennung und Bewertung mit Note
 
 5. Befreiungen nach § 13
 

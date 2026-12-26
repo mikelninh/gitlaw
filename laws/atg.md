@@ -2,7 +2,8 @@
 
 **Abkürzung:** AtG
 **Ausfertigungsdatum:** 1959-12-23
-**Stand:** Neugefasst durch Bek. v. 15.7.1985 I 1565;
+**Stand:** zuletzt geändert durch Art. 16 G v. 22.7.2026 I Nr. 224
+**Hinweis:** Neugefasst durch Bek. v. 15.7.1985 I 1565
 
 ---
 
@@ -32,6 +33,8 @@ Zweck dieses Gesetzes ist,
 
 4. Stoffen, mit deren Hilfe in einer geeigneten Anlage eine sich selbst tragende Kettenreaktion aufrechterhalten werden kann und die in einer Rechtsverordnung bestimmt werden;
 
+der Ausdruck "mit den Isotopen 235 oder 233 angereichertes Uran" bedeutet Uran, das die Isotope 235 oder 233 oder diese beiden Isotope in einer solchen Menge enthält, dass die Summe der Mengen dieser beiden Isotope größer ist als die Menge des Isotops 238 multipliziert mit dem in der Natur auftretenden Verhältnis des Isotops 235 zum Isotop 238.
+
 (2) Die Aktivität oder spezifische Aktivität eines Stoffes kann im Sinne des Absatzes 1 Satz 1 außer Acht gelassen werden, wenn dieser nach einer auf Grund dieses Gesetzes erlassenen Rechtsverordnung
 
 1. festgelegte Freigrenzen unterschreitet,
@@ -40,15 +43,35 @@ Zweck dieses Gesetzes ist,
 
 3. soweit es sich um einen Stoff natürlichen Ursprungs handelt, der nicht auf Grund seiner Radioaktivität, als Kernbrennstoff oder zur Erzeugung von Kernbrennstoff genutzt wird, nicht der Überwachung nach diesem Gesetz oder einer auf Grund dieses Gesetzes erlassenen Rechtsverordnung unterliegt.
 
+Abweichend von Satz 1 kann eine auf Grund dieses Gesetzes erlassene Rechtsverordnung für die Verwendung von Stoffen am Menschen oder für den zweckgerichteten Zusatz von Stoffen bei der Herstellung von Arzneimitteln, Medizinprodukten, Pflanzenschutzmitteln, Schädlingsbekämpfungsmitteln, Stoffen nach § 2 Nummer 1 bis 8 des Düngegesetzes oder Konsumgütern oder deren Aktivierung festlegen, in welchen Fällen die Aktivität oder spezifische Aktivität eines Stoffes nicht außer Acht gelassen werden kann.
+
 (3) Für die Anwendung von Genehmigungsvorschriften nach diesem Gesetz oder der auf Grund dieses Gesetzes erlassenen Rechtsverordnungen gelten Stoffe, in denen der Anteil der Isotope Uran 233, Uran 235, Plutonium 239 und Plutonium 241 insgesamt 15 Gramm oder die Konzentration der genannten Isotope 15 Gramm pro 100 Kilogramm nicht überschreitet, als sonstige radioaktive Stoffe. Satz 1 gilt nicht für verfestigte hochradioaktive Spaltproduktlösungen aus der Aufarbeitung von Kernbrennstoffen.
 
 (3a) Des Weiteren ist im Sinne dieses Gesetzes:
 
-1. kerntechnische Anlage: a)ortsfeste Anlagen zur Erzeugung oder zur Bearbeitung oder Verarbeitung oder zur Spaltung von Kernbrennstoffen oder zur Aufarbeitung bestrahlter Kernbrennstoffe nach § 7 Absatz 1,b)Aufbewahrungen von bestrahlten Kernbrennstoffen nach § 6 Absatz 1 oder Absatz 3,c)Zwischenlagerungen für radioaktive Abfälle, wenn die Zwischenlagerungen direkt mit der jeweiligen kerntechnischen Anlage im Sinne des Buchstaben a oder b in Zusammenhang stehen und sich auf dem Gelände der Anlagen befinden; ortsfeste Anlagen zur Erzeugung oder zur Bearbeitung oder Verarbeitung oder zur Spaltung von Kernbrennstoffen oder zur Aufarbeitung bestrahlter Kernbrennstoffe nach § 7 Absatz 1, Aufbewahrungen von bestrahlten Kernbrennstoffen nach § 6 Absatz 1 oder Absatz 3, Zwischenlagerungen für radioaktive Abfälle, wenn die Zwischenlagerungen direkt mit der jeweiligen kerntechnischen Anlage im Sinne des Buchstaben a oder b in Zusammenhang stehen und sich auf dem Gelände der Anlagen befinden;
+1. kerntechnische Anlage:
 
-2. nukleare Sicherheit: das Erreichen und Aufrechterhalten ordnungsgemäßer Betriebsbedingungen, die Verhütung von Unfällen und die Abmilderung von Unfallfolgen, so dass Leben, Gesundheit und Sachgüter vor den Gefahren der Kernenergie und der schädlichen Wirkung ionisierender Strahlen geschützt werden;
+a) ortsfeste Anlagen zur Erzeugung oder zur Bearbeitung oder Verarbeitung oder zur Spaltung von Kernbrennstoffen oder zur Aufarbeitung bestrahlter Kernbrennstoffe nach § 7 Absatz 1,
 
-3. Umgang: a)Gewinnung, Erzeugung, Lagerung, Bearbeitung, Verarbeitung, sonstige Verwendung und Beseitigung von aa)künstlich erzeugten radioaktiven Stoffen undbb)natürlich vorkommenden radioaktiven Stoffen auf Grund ihrer Radioaktivität, zur Nutzung als Kernbrennstoff oder zur Erzeugung von Kernbrennstoffen,b)der Betrieb von Bestrahlungsvorrichtungen undc)das Aufsuchen, die Gewinnung und die Aufbereitung von Bodenschätzen im Sinne des Bundesberggesetzes. Gewinnung, Erzeugung, Lagerung, Bearbeitung, Verarbeitung, sonstige Verwendung und Beseitigung von aa)künstlich erzeugten radioaktiven Stoffen undbb)natürlich vorkommenden radioaktiven Stoffen auf Grund ihrer Radioaktivität, zur Nutzung als Kernbrennstoff oder zur Erzeugung von Kernbrennstoffen, künstlich erzeugten radioaktiven Stoffen und natürlich vorkommenden radioaktiven Stoffen auf Grund ihrer Radioaktivität, zur Nutzung als Kernbrennstoff oder zur Erzeugung von Kernbrennstoffen, der Betrieb von Bestrahlungsvorrichtungen und das Aufsuchen, die Gewinnung und die Aufbereitung von Bodenschätzen im Sinne des Bundesberggesetzes.
+b) Aufbewahrungen von bestrahlten Kernbrennstoffen nach § 6 Absatz 1 oder Absatz 3,
+
+c) Zwischenlagerungen für radioaktive Abfälle, wenn die Zwischenlagerungen direkt mit der jeweiligen kerntechnischen Anlage im Sinne des Buchstaben a oder b in Zusammenhang stehen und sich auf dem Gelände der Anlagen befinden;
+
+2. nukleare Sicherheit:
+
+das Erreichen und Aufrechterhalten ordnungsgemäßer Betriebsbedingungen, die Verhütung von Unfällen und die Abmilderung von Unfallfolgen, so dass Leben, Gesundheit und Sachgüter vor den Gefahren der Kernenergie und der schädlichen Wirkung ionisierender Strahlen geschützt werden;
+
+3. Umgang:
+
+a) Gewinnung, Erzeugung, Lagerung, Bearbeitung, Verarbeitung, sonstige Verwendung und Beseitigung von
+
+aa) künstlich erzeugten radioaktiven Stoffen und
+
+bb) natürlich vorkommenden radioaktiven Stoffen auf Grund ihrer Radioaktivität, zur Nutzung als Kernbrennstoff oder zur Erzeugung von Kernbrennstoffen,
+
+b) der Betrieb von Bestrahlungsvorrichtungen und
+
+c) das Aufsuchen, die Gewinnung und die Aufbereitung von Bodenschätzen im Sinne des Bundesberggesetzes.
 
 (4) Soweit sich die Haftung nach dem Pariser Übereinkommen in Verbindung mit § 25 Abs. 1 bis 4 bestimmt, entsprechen für die Anwendung der Vorschriften über die Haftung und Deckung dieses Gesetzes oder einer auf Grund dieses Gesetzes erlassenen Rechtsverordnung die Begriffe „nukleares Ereignis“, „nuklearer Schaden“, „Kernanlage“, „Kernbrennstoffe“, „radioaktive Erzeugnisse oder Abfälle“, „Kernmaterialien“ und „Inhaber einer Kernanlage“ den Begriffsbestimmungen in Artikel 1 Abs. a des Pariser Übereinkommens. Für die Begriffe „Kernanlage“ und „Kernbrennstoffe“ gilt Satz 1 mit der Maßgabe, dass Ergänzungen dieser Begriffsbestimmungen durch den Direktionsausschuss für Kernenergie der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung oder seines Funktionsnachfolgers (Direktionsausschuss) nach Artikel 1 Abs. a Ziffer ii und iii des Pariser Übereinkommens erst anzuwenden sind, wenn sie durch Gesetz oder durch eine Rechtsverordnung nach § 12a in Kraft gesetzt sind. Befinden sich zwei oder mehr Kernanlagen eines Inhabers auf demselben Gelände, so gelten sie, zusammen mit anderen dort gelegenen Anlagen, die Kernbrennstoffe oder radioaktive Erzeugnisse oder Abfälle enthalten, als eine Kernanlage.
 
@@ -104,6 +127,8 @@ Zweck dieses Gesetzes ist,
 
 11. gegebenenfalls mit einem Mitgliedstaat der Europäischen Union oder einem Drittland geschlossene Abkommen über Entsorgungsmaßnahmen in Bezug auf abgebrannte Brennelemente und radioaktive Abfälle; § 1 Absatz 1 des Standortauswahlgesetzes bleibt unberührt.
 
+Das Nationale Entsorgungsprogramm kann in einem oder in mehreren Dokumenten niedergelegt werden.
+
 (3) Die Bundesregierung überprüft das Nationale Entsorgungsprogramm regelmäßig, mindestens aber alle zehn Jahre ab der erstmaligen Erstellung, spätestens ab dem 23. August 2015, und aktualisiert es danach bei Bedarf, wobei sie gegebenenfalls den wissenschaftlichen und technischen Fortschritt sowie Empfehlungen, Erfahrungen und bewährte Praktiken, die sich aus den Prüfungen durch Experten ergeben, berücksichtigt.
 
 (4) Zur Vorbereitung der Darlegung der Bestandteile des Nationalen Entsorgungsprogramms sind die nach § 9a Absatz 1 Satz 1 Entsorgungspflichtigen und die Besitzer abgebrannter Brennelemente oder radioaktiver Abfälle, sofern beide ihre radioaktiven Abfälle nicht nach einer aufgrund dieses Gesetzes erlassenen Rechtsverordnung an eine Landessammelstelle abzuliefern haben, verpflichtet, auf Verlangen des für die kerntechnische Sicherheit und den Strahlenschutz zuständigen Bundesministeriums die erforderlichen Auskünfte zu erteilen über
@@ -113,6 +138,8 @@ Zweck dieses Gesetzes ist,
 2. die Mengen, Arten, Eigenschaften und Standorte der bei ihnen bisher angefallenen oder gelagerten abgebrannten Brennelemente und radioaktiven Abfälle sowie
 
 3. eine Schätzung der zukünftig bei ihnen anfallenden oder zu lagernden Mengen abgebrannter Brennelemente und radioaktiver Abfälle, klassifiziert nach Arten und Eigenschaften sowie unter Berücksichtigung von Stilllegungsmaßnahmen.
+
+Die Übermittlung des Auskunftsverlangens nach diesem Absatz an die Auskunftsverpflichteten und der erteilten Auskünfte an das für die kerntechnische Sicherheit und den Strahlenschutz zuständige Bundesministerium erfolgt über die zuständigen Behörden der Länder.
 
 ### § 2d — Grundsätze der nuklearen Entsorgung
 
@@ -192,6 +219,8 @@ Das Nationale Entsorgungsprogramm nach § 2c berücksichtigt folgende Grundsätz
 
 2. ein Versicherungsunternehmen eines Drittstaates im Sinne des § 7 Nummer 34 des Versicherungsaufsichtsgesetzes, das in seinem Sitzland zum Betrieb der Haftpflichtversicherung befugt ist, wenn neben ihm ein nach Nummer 1 befugtes Versicherungsunternehmen oder ein Verband solcher Versicherungsunternehmen die Pflichten eines Haftpflichtversicherers übernimmt.
 
+Eine sonstige finanzielle Sicherheit kann anstelle der Versicherung zugelassen werden, wenn gewährleistet ist, daß der zur Deckungsvorsorge Verpflichtete, solange mit seiner Inanspruchnahme gerechnet werden muß, in der Lage sein wird, seine gesetzlichen Schadensersatzverpflichtungen im Rahmen der Festsetzung der Deckungsvorsorge zu erfüllen.
+
 (3) Ist für einen Vertragsstaat des Pariser Übereinkommens das Brüsseler Zusatzübereinkommen nicht in Kraft getreten, so kann im Falle der Durchfuhr von Kernbrennstoffen die Genehmigung nach § 4 davon abhängig gemacht werden, daß der nach dem Recht dieses Vertragsstaates vorgesehene Höchstbetrag der Haftung des Inhabers der Kernanlage oder bei summenmäßig unbegrenzter Haftung des Inhabers der Kernanlage der Betrag der Versicherung oder der sonstigen finanziellen Sicherheit für ein nukleares Ereignis, das im Verlaufe der Beförderung im Inland eintritt, soweit erhöht wird, wie dies nach Menge und Beschaffenheit der Kernbrennstoffe sowie den getroffenen Sicherheitsmaßnahmen erforderlich ist. Der Inhaber der Kernanlage hat durch Vorlage einer von der zuständigen Behörde des Vertragsstaates ausgestellten Bescheinigung den Nachweis der Deckungsvorsorge für den nach Satz 1 erhöhten Betrag zu erbringen.
 
 (4) Im Falle der Einfuhr oder Ausfuhr von Kernbrennstoffen aus einem oder in einen anderen Vertragsstaat des Pariser Übereinkommens, für den das Brüsseler Zusatzübereinkommen nicht in Kraft getreten ist, kann die Genehmigung nach § 4 davon abhängig gemacht werden, daß der Inhaber der im Inland gelegenen Kernanlage, zu oder von der die Kernbrennstoffe befördert werden sollen, die Haftung für ein nukleares Ereignis, das im Verlaufe der Beförderung im Inland eintritt, nach den Vorschriften dieses Gesetzes übernimmt, wenn der in dem anderen Vertragsstaat des Pariser Übereinkommens vorgesehene Haftungshöchstbetrag oder bei summenmäßig unbegrenzter Haftung des Inhabers der Kernanlage der Betrag der Versicherung oder der sonstigen finanziellen Sicherheit im Hinblick auf die Menge und Beschaffenheit der Kernbrennstoffe sowie die getroffenen Sicherheitsmaßnahmen nicht angemessen ist.
@@ -202,8 +231,7 @@ Das Nationale Entsorgungsprogramm nach § 2c berücksichtigt folgende Grundsätz
 
 (2) (weggefallen)
 
-### § 5 — Berechtigung zum Besitz von Kernbrennstoffen;
-staatliche Verwahrung
+### § 5 — Berechtigung zum Besitz von Kernbrennstoffen; staatliche Verwahrung
 
 (1) Zum Besitz von Kernbrennstoffen ist berechtigt, wer auf Grund einer nach diesem Gesetz oder einer auf Grund dieses Gesetzes erlassenen Rechtsverordnung erteilten Genehmigung mit Kernbrennstoffen umgeht oder Kernbrennstoffe befördert, insbesondere Kernbrennstoffe
 
@@ -214,6 +242,8 @@ staatliche Verwahrung
 3. in einer nach § 7 genehmigten Anlage oder auf Grund einer Genehmigung nach § 9 bearbeitet, verarbeitet oder sonst verwendet,
 
 4. auf Grund der §§ 9a bis 9c in einer Landessammelstelle zwischenlagert oder in einer Anlage zur Sicherstellung oder zur Endlagerung radioaktiver Abfälle aufbewahrt oder beseitigt.
+
+Zum Besitz von Kernbrennstoffen berechtigt auch eine Anordnung nach § 19 Abs. 3 Satz 2 Nr. 2 zur Aufbewahrung von Kernbrennstoffen.
 
 (2) Wer Kernbrennstoffe in unmittelbarem Besitz hat, ohne nach Absatz 1 Satz 1 dazu berechtigt zu sein, hat zum Schutz der Allgemeinheit für den Verbleib der Kernbrennstoffe bei einem nach Absatz 1 Satz 1 zum Besitz der Kernbrennstoffe Berechtigten zu sorgen. Satz 1 gilt nicht für denjenigen, der Kernbrennstoffe findet und an sich nimmt, ohne seinen Willen die tatsächliche Gewalt über Kernbrennstoffe erlangt oder die tatsächliche Gewalt über Kernbrennstoffe erlangt, ohne zu wissen, dass diese Kernbrennstoffe sind.
 
@@ -267,6 +297,8 @@ staatliche Verwahrung
 
 6. mit Ablauf des 31. Dezember 2022 für die Kernkraftwerke Isar 2, Emsland und Neckarwestheim 2.
 
+Die Erzeugung der in Anlage 3 Spalte 2 aufgeführten Elektrizitätsmengen ist durch ein Messgerät zu messen. Das Messgerät nach Satz 2 muss den Vorschriften des Mess- und Eichgesetzes und den auf Grund des Mess- und Eichgesetzes erlassenen Rechtsverordnungen entsprechen. Ein Messgerät nach Satz 2 darf erst in Betrieb genommen werden, nachdem eine Behörde nach § 54 Absatz 1 des Mess- und Eichgesetzes dessen Eignung und ordnungsgemäßes Verwenden festgestellt hat. Wer ein Messgerät nach Satz 2 verwendet, muss das Messgerät unverzüglich so aufstellen und anschließen sowie so handhaben und warten, dass die Richtigkeit der Messung und die zuverlässige Ablesung der Anzeige gewährleistet sind. Die Vorschriften des Mess- und Eichgesetzes und der auf Grund dieses Gesetzes erlassenen Rechtsverordnung finden Anwendung. Der Genehmigungsinhaber hat den bestimmungsgemäßen Zustand des Messgerätes in jedem Kalenderjahr durch eine Sachverständigenorganisation und die in jedem Kalenderjahr erzeugte Elektrizitätsmenge binnen eines Monats durch einen Wirtschaftsprüfer oder eine Wirtschaftsprüfungsgesellschaft überprüfen und bescheinigen zu lassen.
+
 (1b) Elektrizitätsmengen nach Anlage 3 Spalte 2 können ganz oder teilweise von einer Anlage auf eine andere Anlage übertragen werden, wenn die empfangende Anlage den kommerziellen Leistungsbetrieb später als die abgebende Anlage begonnen hat. Elektrizitätsmengen können abweichend von Satz 1 auch von einer Anlage übertragen werden, die den kommerziellen Leistungsbetrieb später begonnen hat, wenn das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Wirtschaft und Energie der Übertragung zugestimmt hat. Die Zustimmung nach Satz 2 ist nicht erforderlich, wenn die abgebende Anlage den Leistungsbetrieb dauerhaft einstellt und ein Antrag nach Absatz 3 Satz 1 zur Stilllegung der Anlage gestellt worden ist. Elektrizitätsmengen nach Anlage 3 Spalte 2 können vorbehaltlich des Satzes 5 von Anlagen nach Absatz 1a Satz 1 Nummer 1 bis 6 auch nach Erlöschen der Berechtigung zum Leistungsbetrieb nach den Sätzen 1 bis 3 übertragen werden. Aus den Elektrizitätsmengenkontingenten der Kernkraftwerke Brunsbüttel und Krümmel gemäß Anlage 3 Spalte 2 sind von einer Übertragung nach den Sätzen 1 bis 4 ausgenommen
 
 1. für das Kernkraftwerk Brunsbüttel Elektrizitätsmengen von 7 333,113 Gigawattstunden und
@@ -280,6 +312,8 @@ staatliche Verwahrung
 2. die Ergebnisse der Überprüfungen und die Bescheinigungen nach Absatz 1a Satz 7 binnen eines Monats nach deren Vorliegen vorzulegen,
 
 3. die zwischen Anlagen vorgenommenen Übertragungen nach Absatz 1b binnen einer Woche nach Festlegung der Übertragung mitzuteilen.
+
+Der Genehmigungsinhaber hat in der ersten monatlichen Mitteilung über die erzeugte Elektrizitätsmenge nach Satz 1 Nr. 1 eine Mitteilung über die seit dem 1. Januar 2000 bis zum letzten Tag des April 2002 erzeugte Elektrizitätsmenge zu übermitteln, die von einem Wirtschaftsprüfer oder einer Wirtschaftsprüfungsgesellschaft überprüft und bescheinigt worden ist. Der Zeitraum der ersten monatlichen Mitteilung beginnt ab dem 1. Mai 2002. Die übermittelten Informationen nach Satz 1 Nummer 1 bis 3 sowie die Angabe der jeweils noch verbleibenden Elektrizitätsmenge werden durch die zuständige Behörde im Bundesanzeiger bekannt gemacht; hierbei werden die erzeugten Elektrizitätsmengen im Sinne des Satzes 1 Nummer 1 jährlich zusammengerechnet für ein Kalenderjahr im Bundesanzeiger bekannt gemacht, jedoch bei einer voraussichtlichen Restlaufzeit von weniger als sechs Monaten monatlich.
 
 (1d) Für das Kernkraftwerk Mülheim-Kärlich gelten Absatz 1a Satz 1, Absatz 1b Satz 1 bis 3 und Absatz 1c Satz 1 Nr. 3 mit der Maßgabe, dass vorbehaltlich des Satzes 2 die in Anlage 3 Spalte 2 aufgeführte Elektrizitätsmenge nur nach Übertragung auf die dort aufgeführten Kernkraftwerke in diesen produziert werden darf. Aus dem Elektrizitätsmengenkontingent des Kernkraftwerks Mülheim-Kärlich gemäß Anlage 3 Spalte 2 sind von einer Übertragung nach Absatz 1b Satz 1 bis 3 ausgenommen Elektrizitätsmengen von 25 900,00 Gigawattstunden.
 
@@ -308,6 +342,8 @@ staatliche Verwahrung
 (5) Für ortsveränderliche Anlagen gelten die Absätze 1, 2 und 4 entsprechend. Jedoch kann die in Absatz 4 Satz 3 genannte Rechtsverordnung vorsehen, daß von einer Bekanntmachung des Vorhabens und einer Auslegung der Unterlagen abgesehen werden kann und daß insoweit eine Erörterung von Einwendungen unterbleibt.
 
 (6) § 14 des Bundes-Immissionsschutzgesetzes gilt sinngemäß für Einwirkungen, die von einer genehmigten Anlage auf ein anderes Grundstück ausgehen.
+
+> § 7 Abs. 1a Satz 1 u. 2: IdF d. Art. 1 Nr. 1 Buchst. a G v. 31.7.2011 I 1704 mWv 6.8.2011; nach Maßgabe der Entscheidungsformel mit GG (100-1) unvereinbar gem. BVerfGE v. 6.12.2016 I 3451 (1 BvR 2821/11 u. a.); Zur Umsetzung der Anforderungen des BVerfG vgl. G v. 10.8.2021 I 3530 mWv 31.10.2021 § 7 Abs. 1b Satz 1: IdF d. Art. 1 Nr. 1 Buchst. b G v. 8.12.2010 I 1814 mWv 14.12.2010 u. d. Art. 1 Nr. 1 Buchst. b DBuchst. aa G v. 31.7.2011 I 1704 mWv 6.8.2011; nach Maßgabe der Entscheidungsformel mit GG (100-1) unvereinbar gem. BVerfGE v. 6.12.2016 I 3451 (1 BvR 2821/11 u. a.); Zur Umsetzung der Anforderungen des BVerfG vgl. G v. 10.8.2021 I 3530 mWv 31.10.2021 § 7 Abs. 1b Satz 4: Eingef. durch Art. 1 Nr. 1 Buchst. b DBuchst. bb G v. 31.7.2011 I 1704 mWv 6.8.2011; nach Maßgabe der Entscheidungsformel mit GG (100-1) unvereinbar gem. BVerfGE v. 6.12.2016 I 3451 (1 BvR 2821/11 u. a.); idF d. Art. 1 Nr. 1 Buchst. a G v. 10.8.2021 I 3530 mWv 31.10.2021; Zur Umsetzung der Anforderungen des BVerfG vgl. G v. 10.8.2021 I 3530 mWv 31.10.2021 § 7 Abs. 1c Satz 1 Nr. 1: IdF d. Art. 1 Nr. 1 Buchst. c DBuchst. aa G v. 8.12.2010 I 1814 mWv 14.12.2010 u. d. Art. 1 Nr. 1 Buchst. c DBuchst. aa G v. 31.7.2011 I 1704 mWv 6.8.2011; nach Maßgabe der Entscheidungsformel mit GG (100-1) unvereinbar gem. BVerfGE v. 6.12.2016 I 3451 (1 BvR 2821/11 u. a.); Zur Umsetzung der Anforderungen des BVerfG vgl. G v. 10.8.2021 I 3530 mWv 31.10.2021 § 7 Abs. 1c Satz 4: IdF d. Art. 1 Nr. 1 Buchst. c DBuchst. bb G v. 31.7.2011 I 1704 mWv 6.8.2011; nach Maßgabe der Entscheidungsformel mit GG (100-1) unvereinbar gem. BVerfGE v. 6.12.2016 I 3451 (1 BvR 2821/11 u. a.); Zur Umsetzung der Anforderungen des BVerfG vgl. G v. 10.8.2021 I 3530 mWv 31.10.2021
 
 ### § 7a — Vorbescheid
 
@@ -345,6 +381,8 @@ Soweit in einer Teilgenehmigung oder in einem Vorbescheid über einen Antrag nac
 
 5. die unter Berücksichtigung der aus Übungen und aus Unfällen gewonnenen Erkenntnisse regelmäßig überprüft und aktualisiert werden.
 
+Die organisatorischen Vorkehrungen des anlageninternen Notfallschutzes müssen die eindeutige Zuweisung von Zuständigkeiten, die Koordinierung mit den zuständigen Behörden sowie Vorkehrungen zur Annahme externer Unterstützung beinhalten. Bei den Verfahren und Vorkehrungen für den anlageninternen Notfallschutz hat der Genehmigungsinhaber Planungen und Maßnahmen des anlagenexternen Notfallschutzes zu berücksichtigen.
+
 ### § 7d — Weitere Vorsorge gegen Risiken
 
 Der Inhaber einer Genehmigung zum Betrieb einer Anlage zur Spaltung von Kernbrennstoffen zur gewerblichen Erzeugung von Elektrizität hat entsprechend dem fortschreitenden Stand von Wissenschaft und Technik dafür zu sorgen, dass die Sicherheitsvorkehrungen verwirklicht werden, die jeweils entwickelt, geeignet und angemessen sind, um zusätzlich zu den Anforderungen des § 7 Absatz 2 Nummer 3 einen nicht nur geringfügigen Beitrag zur weiteren Vorsorge gegen Risiken für die Allgemeinheit zu leisten.
@@ -363,7 +401,11 @@ Der Inhaber einer Genehmigung zum Betrieb einer Anlage zur Spaltung von Kernbren
 
 1. die RWE Nuclear GmbH einen Anspruch auf Zahlung von 860,398 Millionen Euro für Elektrizitätsmengen von 25 900,00 Gigawattstunden des Kernkraftwerks Mülheim-Kärlich,
 
-2. die Vattenfall Europe Nuclear Energy GmbH einen Anspruch auf Zahlung vona)243,606 025 Millionen Euro für Elektrizitätsmengen von 7 333,113 Gigawattstunden des Kernkraftwerks Brunsbüttel undb)1,181 809 277 Milliarden Euro für Elektrizitätsmengen von 41 022,555 Gigawattstunden des Kernkraftwerks Krümmel. 243,606 025 Millionen Euro für Elektrizitätsmengen von 7 333,113 Gigawattstunden des Kernkraftwerks Brunsbüttel und 1,181 809 277 Milliarden Euro für Elektrizitätsmengen von 41 022,555 Gigawattstunden des Kernkraftwerks Krümmel.
+2. die Vattenfall Europe Nuclear Energy GmbH einen Anspruch auf Zahlung von
+
+a) 243,606 025 Millionen Euro für Elektrizitätsmengen von 7 333,113 Gigawattstunden des Kernkraftwerks Brunsbüttel und
+
+b) 1,181 809 277 Milliarden Euro für Elektrizitätsmengen von 41 022,555 Gigawattstunden des Kernkraftwerks Krümmel.
 
 (3) Der Bund fordert einen Ausgleich, der auf Grund der Absätze 1 und 2 geleistet worden ist, zurück, soweit die Europäische Kommission durch bestandskräftigen Beschluss gemäß Artikel 9 Absatz 5 oder Artikel 13 der Verordnung (EU) 2015/1589 des Rates vom 13. Juli 2015 über besondere Vorschriften für die Anwendung von Artikel 108 des Vertrags über die Arbeitsweise der Europäischen Union (ABl. L 248 vom 24.9.2015, S. 9) oder ein Unionsgericht rechtskräftig festgestellt hat, dass der Ausgleich eine mit dem Binnenmarkt unvereinbare Beihilfe ist.Der zurückzuzahlende Betrag ist ab dem Zeitpunkt, zu dem der Anspruchsinhaber ihn empfangen hat, in Höhe des von der Europäischen Kommission festgelegten Zinssatzes auf Grund der Verordnung (EG) Nr. 794/2004 der Kommission vom 21. April 2004 zur Durchführung der Verordnung (EG) Nr. 659/1999 des Rates über besondere Vorschriften für die Anwendung von Artikel 93 des EG-Vertrags (ABl. L 140 vom 30.4.2004, S. 1; L 25 vom 28.1.2005, S. 74; L 131 vom 25.5.2005, S. 45), die zuletzt durch die Verordnung (EU) 2016/2105 (ABl. L 327 vom 2.12.2016, S. 19) geändert worden ist, zu verzinsen.
 
@@ -409,9 +451,7 @@ Das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit, das Bund
 
 (3) Für überwachungsbedürftige Anlagen nach § 2 Nummer 1 des Gesetzes über überwachungsbedürftige Anlagen, die in genehmigungspflichtigen Anlagen im Sinne des § 7 Verwendung finden, kann die Genehmigungsbehörde im Einzelfall Ausnahmen von den geltenden Rechtsvorschriften über die Errichtung und den Betrieb überwachungsbedürftiger Anlagen zulassen, soweit dies durch die besondere technische Eigenart der Anlagen nach § 7 bedingt ist.
 
-### § 9 — Bearbeitung, Verarbeitung und sonstige Verwendung
-von Kernbrennstoffen außerhalb genehmigungspflichtiger
-Anlagen
+### § 9 — Bearbeitung, Verarbeitung und sonstige Verwendung von Kernbrennstoffen außerhalb genehmigungspflichtiger Anlagen
 
 (1) Wer Kernbrennstoffe außerhalb von Anlagen der in § 7 bezeichneten Art bearbeitet, verarbeitet oder sonst verwendet, bedarf der Genehmigung. Einer Genehmigung bedarf ferner, wer von dem in der Genehmigungsurkunde festgelegten Verfahren für die Bearbeitung, Verarbeitung oder sonstige Verwendung wesentlich abweicht oder die in der Genehmigungsurkunde bezeichnete Betriebsstätte oder deren Lage wesentlich verändert.
 
@@ -453,13 +493,15 @@ Anlagen
 
 ### § 9b — Zulassungsverfahren
 
-(1) Die Errichtung, der Betrieb und die Stilllegung der in § 9a Abs. 3 genannten Anlagen des Bundes sowie die wesentliche Veränderung solcher Anlagen oder ihres Betriebes bedürfen der Planfeststellung. Auf Antrag kann das Vorhaben in Stufen durchgeführt und dementsprechend können Teilplanfeststellungsbeschlüsse erteilt werden, wenn eine vorläufige Prüfung ergibt, dass die Voraussetzungen nach Absatz 4 im Hinblick auf die Errichtung, den Betrieb der gesamten Anlage und die Stilllegung vorliegen werden. § 74 Abs. 6 des Verwaltungsverfahrensgesetzes gilt mit der Maßgabe, daß die zuständige Behörde nur dann auf Antrag oder von Amts wegen an Stelle eines Planfeststellungsbeschlusses eine Plangenehmigung erteilen kann, wenn die wesentliche Veränderung der in Satz 1 genannten Anlagen oder ihres Betriebes beantragt wird und die Veränderung keine erheblichen nachteiligen Auswirkungen auf ein in § 2 Absatz 1 des Gesetzes über die Umweltverträglichkeitsprüfung genanntes Schutzgut haben kann. § 76 des Verwaltungsverfahrensgesetzes findet keine Anwendung.
+(1) Die Errichtung, der Betrieb und die Stilllegung der in § 9a Abs. 3 genannten Anlagen des Bundes sowie die wesentliche Veränderung solcher Anlagen oder ihres Betriebes bedürfen der Planfeststellung. Auf Antrag kann das Vorhaben in Stufen durchgeführt und dementsprechend können Teilplanfeststellungsbeschlüsse erteilt werden, wenn eine vorläufige Prüfung ergibt, dass die Voraussetzungen nach Absatz 4 im Hinblick auf die Errichtung, den Betrieb der gesamten Anlage und die Stilllegung vorliegen werden. § 74a Absatz 1 bis 3 des Verwaltungsverfahrensgesetzes gilt mit der Maßgabe, dass die zuständige Behörde nur dann auf Antrag oder von Amts wegen an Stelle eines Planfeststellungsbeschlusses eine Plangenehmigung erteilen kann, wenn die wesentliche Veränderung der in Satz 1 genannten Anlagen oder ihres Betriebes beantragt wird und die Veränderung keine erheblichen nachteiligen Auswirkungen auf ein in § 2 Absatz 1 des Gesetzes über die Umweltverträglichkeitsprüfung genanntes Schutzgut haben kann. § 76 des Verwaltungsverfahrensgesetzes findet keine Anwendung.
 
 (1a) In den Fällen, in denen der Standort durch Bundesgesetz festgelegt wurde, tritt an die Stelle der Planfeststellung eine Genehmigung. Die Genehmigung darf nur erteilt werden, wenn die in § 7 Absatz 2 Nummer 1 bis 3 und 5 genannten Voraussetzungen erfüllt sind; für die Stilllegung gelten diese Voraussetzungen sinngemäß. Die Genehmigung ist zu versagen, wenn
 
 1. von der Errichtung, dem Betrieb oder der Stilllegung der geplanten Anlage Beeinträchtigungen des Wohls der Allgemeinheit zu erwarten sind, die durch inhaltliche Beschränkungen und Auflagen nicht verhindert werden können, oder
 
 2. sonstige öffentlich-rechtliche Vorschriften, insbesondere im Hinblick auf die Umweltverträglichkeit, der Errichtung, dem Betrieb oder der Stilllegung der Anlage entgegenstehen.
+
+Durch die Genehmigung wird die Zulässigkeit des Vorhabens im Hinblick auf alle von ihm berührten öffentlichen Belange festgestellt; neben der Genehmigung sind andere behördliche Entscheidungen, insbesondere öffentlich-rechtliche Genehmigungen, Verleihungen, Erlaubnisse, Bewilligungen, Zustimmungen und Planfeststellungen nicht erforderlich, mit Ausnahme von wasserrechtlichen Erlaubnissen und Bewilligungen sowie der Entscheidungen über die Zulässigkeit des Vorhabens nach den Vorschriften des Berg- und Tiefspeicherrechts. Bei der Genehmigungsentscheidung sind sämtliche Behörden des Bundes, der Länder, der Gemeinden und der sonstigen Gebietskörperschaften zu beteiligen, deren Zuständigkeitsbereich berührt wird. Die Entscheidung ist im Benehmen mit den jeweils zuständigen Behörden zu treffen. § 7b und die Atomrechtliche Verfahrensverordnung finden entsprechende Anwendung.
 
 (2) Bei der Planfeststellung ist die Umweltverträglichkeit der Anlage zu prüfen. Die Umweltverträglichkeitsprüfung ist Teil der Prüfung nach Absatz 4. In den Fällen des Absatzes 1a ist die Umweltverträglichkeit der Anlage zu prüfen; diese kann auf Grund der in dem Standortauswahlverfahren nach den Bestimmungen des Standortauswahlgesetzes bereits durchgeführten Umweltverträglichkeitsprüfung auf zusätzliche oder andere erhebliche Umweltauswirkungen der zuzulassenden Anlage beschränkt werden.
 
@@ -502,6 +544,8 @@ Für das Lagern oder Bearbeiten radioaktiver Abfälle in Landessammelstellen nac
 3. Bergbauberechtigungen sowie nach dem Bundesberggesetz aufrechterhaltene alte Rechte entzogen oder belastet werden,
 
 4. Rechtsverhältnisse begründet werden, die Rechte der in Nummer 2 bezeichneten Art gewähren.
+
+Grundstücksteile stehen Grundstücken nach Satz 1 gleich.
 
 (2) Die Enteignung ist nur zulässig, wenn das Wohl der Allgemeinheit, insbesondere die Sicherstellung der Endlagerung radioaktiver Abfälle nach § 9a, sie erfordert und wenn der Enteignungszweck unter Beachtung der Standortgebundenheit des Vorhabens auf andere zumutbare Weise nicht erreicht werden kann. Im Fall des § 9d Absatz 1 ist der festgestellte oder genehmigte Plan dem Enteignungsverfahren zugrunde zu legen und für die Enteignungsbehörde bindend. Die Enteignung setzt voraus, dass sich der Antragsteller ernsthaft um den freihändigen Erwerb der Rechte oder Befugnisse nach Absatz 1 oder um die Vereinbarung eines Nutzungsverhältnisses zu angemessenen Bedingungen vergeblich bemüht hat. Rechte und Befugnisse dürfen nur in dem Umfang enteignet werden, in dem dies zur Verwirklichung des Enteignungszwecks erforderlich ist. Soll ein Grundstück oder ein räumlich oder wirtschaftlich zusammenhängender Grundbesitz nur zu einem Teil enteignet werden, kann der Eigentümer die Ausdehnung der Enteignung auf das Restgrundstück oder den Restbesitz insoweit verlangen, als das Restgrundstück oder der Restbesitz nicht mehr in angemessenem Umfang baulich oder wirtschaftlich genutzt werden kann.
 
@@ -607,6 +651,8 @@ Durch Rechtsverordnung kann zur Erreichung der in § 1 bezeichneten Zwecke besti
 
 11. daß die Aufsichtsbehörde Verfügungen zur Durchführung der auf Grund der Nummern 1 bis 10 ergangenen Rechtsvorschriften erlassen kann.
 
+Satz 1 Nr. 1 und 7 gilt entsprechend für die Beförderung radioaktiver Stoffe, soweit es sich um die Erreichung der in § 1 Nr. 1, 3 und 4 genannten Zwecke und um Regelungen über die Deckungsvorsorge handelt.
+
 ### § 12a — Ermächtigungsvorschrift (Entscheidung des Direktionsausschusses)
 
 Die Bundesregierung wird ermächtigt, mit Zustimmung des Bundesrates Entscheidungen des Direktionsausschusses nach Artikel 1 Abs. a Ziffer ii und iii und Abs. b des Pariser Übereinkommens durch Rechtsverordnung in Kraft zu setzen, sofern dies zur Erfüllung der in § 1 bezeichneten Zwecke erforderlich ist.
@@ -623,6 +669,8 @@ Die Bundesregierung wird ermächtigt, mit Zustimmung des Bundesrates Entscheidun
 
 4. Sachverständige (§ 20).
 
+Bedienstete der nach Satz 1 zuständigen Genehmigungs- und Aufsichtsbehörden und Bedienstete anderer Behörden mit gesetzlichem Zutrittsrecht zu den jeweiligen Anlagen oder Einrichtungen sind von der Überprüfung der Zuverlässigkeit ausgenommen.
+
 (2) Die Überprüfung der Zuverlässigkeit erfolgt mit vorheriger schriftlicher Zustimmung der zu überprüfenden Person (Betroffener).
 
 (3) Zur Überprüfung darf die zuständige Behörde
@@ -636,6 +684,8 @@ Die Bundesregierung wird ermächtigt, mit Zustimmung des Bundesrates Entscheidun
 4. eine unbeschränkte Auskunft aus dem Bundeszentralregister oder ein Führungszeugnis für Behörden nach § 30 Abs. 5 des Bundeszentralregistergesetzes einholen,
 
 5. soweit im Einzelfall bei einem ausländischen Betroffenen erforderlich, um eine Übermittlung von Daten aus dem Ausländerzentralregister ersuchen und ein Ersuchen an die zuständige Ausländerbehörde nach vorhandenen, für die Beurteilung der Zuverlässigkeit bedeutsamen Erkenntnissen stellen.
+
+Maßnahmen nach Satz 1 sind unter Berücksichtigung der Art der Anlage oder Einrichtung, insbesondere der Art und Menge der darin vorhandenen radioaktiven Stoffe, der Art der Tätigkeit, des Umfangs der Zutrittsberechtigung und der Verantwortung des Betroffenen sowie bei der Beförderung radioaktiver Stoffe zusätzlich unter Berücksichtigung von Verpackung und Transportmittel verhältnismäßig abzustufen.
 
 (4) Bei tatsächlichen Anhaltspunkten für Zweifel an der Zuverlässigkeit des Betroffenen ist die zuständige Behörde befugt, zusätzlich
 
@@ -695,8 +745,7 @@ Die Bundesregierung wird ermächtigt, mit Zustimmung des Bundesrates Entscheidun
 
 (weggefallen)
 
-### § 17 — Inhaltliche Beschränkungen, Auflagen, Widerruf,
-Bezeichnung als Inhaber einer Kernanlage
+### § 17 — Inhaltliche Beschränkungen, Auflagen, Widerruf, Bezeichnung als Inhaber einer Kernanlage
 
 (1) Genehmigungen und allgemeine Zulassungen nach diesem Gesetz oder nach einer auf Grund dieses Gesetzes erlassenen Rechtsverordnung sind schriftlich, aber nicht in elektronischer Form zu erteilen; abweichend hiervon kann in den auf Grund dieses Gesetzes erlassenen Rechtsverordnungen vorgesehen werden, dass die Genehmigung oder allgemeine Zulassung auch in elektronischer Form mit einer dauerhaft überprüfbaren Signatur nach § 37 Abs. 4 des Verwaltungsverfahrensgesetzes erteilt werden kann. Sie können zur Erreichung der in § 1 bezeichneten Zwecke inhaltlich beschränkt und mit Auflagen verbunden werden. Soweit es zur Erreichung der in § 1 Nr. 2 und 3 bezeichneten Zwecke erforderlich ist, sind nachträgliche Auflagen zulässig. Genehmigungen, mit Ausnahme derjenigen nach § 7, sowie allgemeine Zulassungen können befristet werden.
 
@@ -794,7 +843,13 @@ Im Genehmigungs- und Aufsichtsverfahren nach diesem Gesetz und den auf Grund die
 
 3. der Zurücknahme eines Antrages auf Vornahme einer in Absatz 1 bezeichneten Amtshandlung nach Beginn der sachlichen Bearbeitung, jedoch vor deren Beendigung,
 
-4. der vollständigen oder teilweisen Zurückweisung oder der Zurücknahme eines Widerspruchs gegena)eine in Absatz 1 bezeichnete Amtshandlung oderb)eine nach Absatz 1 in Verbindung mit der nach Absatz 3 erlassenen Rechtsverordnung festgesetzte Kostenentscheidung eine in Absatz 1 bezeichnete Amtshandlung oder eine nach Absatz 1 in Verbindung mit der nach Absatz 3 erlassenen Rechtsverordnung festgesetzte Kostenentscheidung
+4. der vollständigen oder teilweisen Zurückweisung oder der Zurücknahme eines Widerspruchs gegen
+
+a) eine in Absatz 1 bezeichnete Amtshandlung oder
+
+b) eine nach Absatz 1 in Verbindung mit der nach Absatz 3 erlassenen Rechtsverordnung festgesetzte Kostenentscheidung
+
+werden Kosten erhoben. Die Gebühr darf in den Fällen des Satzes 1 Nr. 1, 2 und 4 Buchstabe a bis zur Höhe der für eine Amtshandlung festzusetzenden Gebühr, in den Fällen des Satzes 1 Nr. 3 bis zur Höhe von drei Vierteln der für die Amtshandlung festzusetzenden Gebühr und in den Fällen des Satzes 1 Nr. 4 Buchstabe b bis zur Höhe von 10 vom Hundert des streitigen Beitrages festgesetzt werden. Für Entscheidungen über Anträge nach § 6, die auf Grund der Verpflichtung nach § 9a Absatz 2a gestellt werden, werden keine Gebühren erhoben.
 
 (1b) Die Absätze 1 und 1a gelten nicht für Entscheidungen von Landesbehörden über Anträge auf Genehmigung von Maßnahmen im Zusammenhang mit dem Weiterbetrieb der Schachtanlage Asse II nach § 57b Absatz 2 Satz 2, einschließlich einer Rückholung radioaktiver Abfälle und hiermit im Zusammenhang stehender Maßnahmen, bis zur Stilllegung. Auf Entscheidungen nach Satz 1 findet Absatz 5 Anwendung.
 
@@ -842,6 +897,8 @@ Zur Ablösung der nach den §§ 21a und 21b zu erhebenden Kosten, Entgelte und B
 
 3. in den Fällen der Nummer 2 anordnen, dass Sendungen nach Nummer 1 auf Kosten und Gefahr des Verfügungsberechtigten den zuständigen Behörden vorgeführt werden.
 
+Das Brief- und Postgeheimnis nach Artikel 10 des Grundgesetzes wird nach Maßgabe der Sätze 1 und 2 eingeschränkt.
+
 (3) Soweit das Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA) auf Grund des Absatzes 1 entscheidet, ist es unbeschadet seiner Unterstellung unter das Bundesministerium für Wirtschaft und Energie und dessen auf anderen Rechtsvorschriften beruhender Weisungsbefugnisse an die fachlichen Weisungen des für die kerntechnische Sicherheit und den Strahlenschutz zuständigen Bundesministeriums gebunden.
 
 ### § 23 — Ausstattung der zuständigen Behörden
@@ -878,6 +935,8 @@ Das Bundesamt für die Sicherheit der nuklearen Entsorgung ist zuständig für
 
 9. die Entgegennahme und Bekanntmachung von Informationen nach § 7 Absatz 1c.
 
+In den Fällen, in denen der Standort nach dem Standortauswahlgesetz durch Bundesgesetz festgelegt wird, gelten die Zuständigkeitsregelungen des Satzes 1 erst nach dieser abschließenden Entscheidung über den Standort.
+
 ### § 24 — Zuständigkeit der Landesbehörden
 
 (1) Die übrigen Verwaltungsaufgaben nach diesem Gesetz und den hierzu ergehenden Rechtsverordnungen werden im Auftrage des Bundes durch die Länder ausgeführt. Die Beaufsichtigung der Beförderung radioaktiver Stoffe im Schienen- und Schiffsverkehr der Eisenbahnen sowie im Magnetschwebebahnverkehr obliegt dem Eisenbahn-Bundesamt; dies gilt nicht für die Beförderung radioaktiver Stoffe durch nichtbundeseigene Eisenbahnen, wenn die Verkehre ausschließlich über Schienenwege dieser Eisenbahnen führen. Satz 2 gilt auch für die Genehmigung solcher Beförderungen, soweit eine Zuständigkeit nach § 23d nicht gegeben ist.
@@ -894,6 +953,8 @@ Das Bundesamt für die Sicherheit der nuklearen Entsorgung ist zuständig für
 
 2. Informationen bei meldepflichtigen Ereignissen und bei Unfällen.
 
+Das Umweltinformationsgesetz und die Bestimmungen der Länder über die Verbreitung von Umweltinformationen bleiben unberührt.
+
 (2) Das für die kerntechnische Sicherheit und den Strahlenschutz zuständige Bundesministerium kann Informationen, die in atomrechtlichen Genehmigungen der nach den §§ 22 bis 24 zuständigen Behörden enthalten sind (Inhaber, Rechtsgrundlagen, wesentlicher Inhalt), an die für den Außenwirtschaftsverkehr zuständigen obersten Bundesbehörden zur Erfüllung ihrer Aufgaben bei Genehmigungen oder der Überwachung des Außenwirtschaftsverkehrs übermitteln. Reichen diese Informationen im Einzelfall nicht aus, können weitere Informationen aus der atomrechtlichen Genehmigung übermittelt werden. Die Empfänger dürfen die übermittelten Informationen, soweit gesetzlich nichts anderes bestimmt ist, nur zu dem Zweck verwenden, zu dem sie übermittelt worden sind.
 
 ### § 24b — Selbstbewertung und internationale Prüfung
@@ -904,6 +965,8 @@ Das Bundesamt für die Sicherheit der nuklearen Entsorgung ist zuständig für
 
 2. lädt das für die kerntechnische Sicherheit und den Strahlenschutz zuständige Bundesministerium internationale Experten zu einer Prüfung passender Segmente des Gesetzes-, Vollzugs- und Organisationsrahmens für die nukleare Sicherheit kerntechnischer Anlagen und für die sichere Entsorgung abgebrannter Brennelemente und radioaktiver Abfälle sowie der jeweils teilnehmenden zuständigen Behörden ein; über die Ergebnisse der Prüfung berichtet das für die kerntechnische Sicherheit und den Strahlenschutz zuständige Bundesministerium den Mitgliedstaaten der Europäischen Union und der Europäischen Kommission, sobald diese Ergebnisse verfügbar sind.
 
+Die Maßnahmen nach Satz 1 erfolgen mindestens alle zehn Jahre. Die Maßnahmen nach Satz 1 können getrennt für die nukleare Sicherheit kerntechnischer Anlagen und für die sichere Entsorgung abgebrannter Brennelemente und radioaktiver Abfälle durchgeführt werden. Die Selbstbewertung nach Satz 1 Nummer 1 umfasst für die Entsorgung abgebrannter Brennelemente und radioaktiver Abfälle auch das Nationale Entsorgungsprogramm nach § 2c sowie dessen Umsetzung.
+
 (2) Das für die kerntechnische Sicherheit und den Strahlenschutz zuständige Bundesministerium
 
 1. veranlasst im Hinblick auf ein ausgewähltes technisches Thema im Zusammenhang mit der nuklearen Sicherheit eine Selbstbewertung der in Betracht kommenden und sich im Geltungsbereich dieses Gesetzes befindlichen kerntechnischen Anlagen,
@@ -913,6 +976,8 @@ Das Bundesamt für die Sicherheit der nuklearen Entsorgung ist zuständig für
 3. veranlasst angemessene Folgemaßnahmen zu den Erkenntnissen, die aus dieser gegenseitigen Überprüfung gewonnen wurden und
 
 4. veröffentlicht einen Bericht über das Bewertungsverfahren und dessen wichtigste Ergebnisse, sobald diese vorliegen.
+
+Die erste Selbstbewertung nach Absatz 2 Satz 1 Nummer 1 leitet das für die kerntechnische Sicherheit und den Strahlenschutz zuständige Bundesministerium im Jahr 2017 ein, danach mindestens alle sechs Jahre.
 
 (3) Im Falle eines Unfalls in einer kerntechnischen Anlage, der Maßnahmen des anlagenexternen Notfallschutzes erfordert, lädt das für die kerntechnische Sicherheit und den Strahlenschutz zuständige Bundesministerium unverzüglich zu einer internationalen Überprüfung ein.
 
@@ -1196,6 +1261,8 @@ Ist eine vorsätzliche Ordnungswidrigkeit nach § 46 Absatz 1 Nummer 1a, 2, 3 od
 
 2. die zur Begehung oder Vorbereitung gebraucht wurden oder bestimmt gewesen sind,
 
+eingezogen werden.
+
 ### (XXXX) §§ 50 bis 52 — (weggefallen)
 
 ## Siebter Abschnitt: Schlußvorschriften
@@ -1234,7 +1301,13 @@ Für bis zum 30. Juni 1990 in dem in Artikel 3 des Einigungsvertrages genannten 
 
 3. (weggefallen)
 
-4. Die in Genehmigungen, Erlaubnissen und Zulassungen zur Annahme von weiteren radioaktiven Abfällen oder zu deren Einlagerung zum Zwecke der Endlagerung oder zur Annahme von weiteren Kernbrennstoffen oder sonstigen radioaktiven Stoffen zum Zwecke der Aufbewahrung oder Lagerung enthaltenen Gestattungena)zur Annahme von weiteren radioaktiven Abfällen oder zu deren Einlagerung zum Zwecke der Endlagerung oderb)zur Annahme von weiteren Kernbrennstoffen oder sonstigen radioaktiven Stoffen zum Zwecke der Aufbewahrung oder Lagerung zur Annahme von weiteren radioaktiven Abfällen oder zu deren Einlagerung zum Zwecke der Endlagerung oder zur Annahme von weiteren Kernbrennstoffen oder sonstigen radioaktiven Stoffen zum Zwecke der Aufbewahrung oder Lagerung werden mit dem 27. April 2002 unwirksam; im Übrigen bestehen diese Genehmigungen, Erlaubnisse oder Zulassungen als Genehmigungen nach den Vorschriften dieses Gesetzes fort. Die nach Satz 1 fortbestehenden Genehmigungen können nach den Vorschriften dieses Gesetzes geändert oder mit Anordnungen versehen werden.
+4. Die in Genehmigungen, Erlaubnissen und Zulassungen zur Annahme von weiteren radioaktiven Abfällen oder zu deren Einlagerung zum Zwecke der Endlagerung oder zur Annahme von weiteren Kernbrennstoffen oder sonstigen radioaktiven Stoffen zum Zwecke der Aufbewahrung oder Lagerung enthaltenen Gestattungen
+
+a) zur Annahme von weiteren radioaktiven Abfällen oder zu deren Einlagerung zum Zwecke der Endlagerung oder
+
+b) zur Annahme von weiteren Kernbrennstoffen oder sonstigen radioaktiven Stoffen zum Zwecke der Aufbewahrung oder Lagerung
+
+werden mit dem 27. April 2002 unwirksam; im Übrigen bestehen diese Genehmigungen, Erlaubnisse oder Zulassungen als Genehmigungen nach den Vorschriften dieses Gesetzes fort. Die nach Satz 1 fortbestehenden Genehmigungen können nach den Vorschriften dieses Gesetzes geändert oder mit Anordnungen versehen werden.
 
 (2) (weggefallen)
 
@@ -1253,6 +1326,8 @@ Für bis zum 30. Juni 1990 in dem in Artikel 3 des Einigungsvertrages genannten 
 1. die Aktivität der Stoffe das Zehnfache der Freigrenzen der Anlage III Tabelle 1 Spalte 3 der Strahlenschutzverordnung nicht überschreitet und
 
 2. er den Beginn der Bearbeitung, Verarbeitung, Lagerung oder sonstigen Verwendung der zuständigen Genehmigungsbehörde vorher anzeigt.
+
+Der Störfallplanungswert für die Planung von Rückholungs- und Stilllegungsmaßnahmen bei der Schachtanlage Asse II ist abweichend von § 117 Absatz 16 der Strahlenschutzverordnung bis zum Inkrafttreten allgemeiner Verwaltungsvorschriften zur Störfallvorsorge nach § 50 Absatz 4 der Strahlenschutzverordnung von der Genehmigungsbehörde im Einzelfall festzulegen.
 
 (6) Die Kosten für den Weiterbetrieb und die Stilllegung trägt der Bund.
 
@@ -1282,8 +1357,60 @@ Für bis zum 30. Juni 1990 in dem in Artikel 3 des Einigungsvertrages genannten 
 
 ### (XXXX) Anlage 1 und 2 — (weggefallen)
 
-### Anlage 3 — (zu § 7 Absatz 1a)
+### Anlage 3 — (zu § 7 Absatz 1a) Elektrizitätsmengen nach § 7 Absatz 1a
+
+(Fundstelle: BGBl. I 2010, 1815; bzgl. einzelner Änderungen vgl. Fußnote)
+
+| Anlage | Elektrizitätsmengen ab 1.1.2000 (TWh netto) | Beginn des kommerziellen Leistungsbetriebs |
+| --- | --- | --- |
+| Obrigheim | 8,70 | 1. 4.1969 |
+| Stade | 23,18 | 19. 5.1972 |
+| Biblis A | 62,00 | 26. 2.1975 |
+| Neckarwestheim 1 | 57,35 | 1.12.1976 |
+| Biblis B | 81,46 | 31. 1.1977 |
+| Brunsbüttel | 47,67 | 9. 2.1977 |
+| Isar 1 | 78,35 | 21. 3.1979 |
+| Unterweser | 117,98 | 6. 9.1979 |
+| Philippsburg 1 | 87,14 | 26. 3.1980 |
+| Grafenrheinfeld | 150,03 | 17. 6.1982 |
+| Krümmel | 158,22 | 28. 3.1984 |
+| Gundremmingen B | 160,92 | 19. 7.1984 |
+| Philippsburg 2 | 198,61 | 18. 4.1985 |
+| Grohnde | 200,90 | 1. 2.1985 |
+| Gundremmingen C | 168,35 | 18. 1.1985 |
+| Brokdorf | 217,88 | 22.12.1986 |
+| Isar 2 | 231,21 | 9. 4.1988 |
+| Emsland | 230,07 | 20. 6.1988 |
+| Neckarwestheim 2 | 236,04 | 15. 4.1989 |
+| Summe | 2516,06 |  |
+| Mülheim-Kärlich | 107,25 |  |
+| Gesamtsumme | 2623,31 |  |
+
+Die für das Kernkraftwerk Mülheim-Kärlich aufgeführte Elektrizitätsmenge von 107,25 TWh kann auf die Kernkraftwerke Emsland, Neckarwestheim 2, Isar 2, Brokdorf sowie Gundremmingen B und C übertragen werden.
 
 > Anlage 3 Fußn.: IdF d. Art. 1 Nr. 3 Buchst. b G v. 31.7.2011 I 1704 mWv 6.8.2011; nach Maßgabe der Entscheidungsformel mit GG (100-1) unvereinbar gem. BVerfGE v. 6.12.2016 I 3451 (1 BvR 2821/11 u. a.); Zur Umsetzung der Anforderungen des BVerfG vgl. G v. 10.8.2021 I 3530 mWv 31.10.2021
 
 ### Anlage 4 — Sicherheitsüberprüfung nach § 19a Abs. 1
+
+Fundstelle des Originaltextes: BGBl. I 2002, 1357
+
+| Anlage | Termin |
+| --- | --- |
+| Obrigheim | 31.12.1998 |
+| Stade | 31.12.2000 |
+| Biblis A | 31.12.2001 |
+| Biblis B | 31.12.2000 |
+| Neckarwestheim 1 | 31.12.2007 |
+| Brunsbüttel | 30. 6.2001 |
+| Isar 1 | 31.12.2004 |
+| Unterweser | 31.12.2001 |
+| Philippsburg 1 | 31. 8.2005 |
+| Grafenrheinfeld | 31.10.2008 |
+| Krümmel | 30. 6.2008 |
+| Gundremmingen B/C | 31.12.2007 |
+| Grohnde | 31.12.2000 |
+| Philippsburg 2 | 31.10.2008 |
+| Brokdorf | 31.10.2006 |
+| Isar 2 | 31.12.2009 |
+| Emsland | 31.12.2009 |
+| Neckarwestheim 2 | 31.12.2009 |

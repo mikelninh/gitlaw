@@ -1,5 +1,4 @@
-# Gesetz über die Schaffung eines besonderen Arbeitgebers für Hafenarbeiter
-(Gesamthafenbetrieb)
+# Gesetz über die Schaffung eines besonderen Arbeitgebers für Hafenarbeiter (Gesamthafenbetrieb)
 
 **Abkürzung:** GHfBetrG
 **Ausfertigungsdatum:** 1950-08-03

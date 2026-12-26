@@ -24,6 +24,8 @@ Die Anzeige nach § 2 Absatz 10 Satz 1 des Kreditwesengesetzes oder nach § 3 Ab
 
 3. den Tag des Beginns der Tätigkeit des vertraglich gebundenen Vermittlers für das haftende Unternehmen.
 
+Jede Änderung der nach Satz 1 angezeigten Angaben ist unverzüglich als Änderungsanzeige nach § 2 Absatz 10 Satz 3 des Kreditwesengesetzes oder § 3 Absatz 2 Satz 3 des Wertpapierinstitutsgesetzes in dem in § 1 vorgegebenen Verfahren einzureichen. Endet die Tätigkeit des vertraglich gebundenen Vermittlers für das haftende Unternehmen, ist der Tag der Beendigung der Tätigkeit anzuzeigen.
+
 ### § 3 — Bestätigung der fachlichen Eignung und Zuverlässigkeit
 
 In der Anzeige nach § 2 Absatz 10 Satz 1 des Kreditwesengesetzes oder nach § 3 Absatz 2 Satz 1 des Wertpapierinstitutsgesetzes hat das haftende Unternehmen, sofern es seinen Sitz im Inland hat, zu bestätigen, dass der vertraglich gebundene Vermittler fachlich geeignet und zuverlässig ist.

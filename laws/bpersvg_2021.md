@@ -3,6 +3,7 @@
 **Abkürzung:** BPersVG 2021
 **Ausfertigungsdatum:** 2021-06-09
 **Stand:** Zuletzt geändert durch Art. 13 G v. 9.1.2026 I Nr. 7
+**Hinweis:** Ersetzt G 2035-4 v. 15.3.1974 I 693 (BPersVG)
 
 ---
 
@@ -142,6 +143,8 @@ Erleidet eine Beamtin oder ein Beamter anlässlich der Wahrnehmung von Rechten o
 
 2. seit sechs Monaten Beschäftigte im öffentlichen Dienst des Bundes sind.
 
+Besteht die Dienststelle weniger als ein Jahr, ist Satz 1 Nummer 2 nicht anzuwenden.
+
 (2) Nicht wählbar sind
 
 1. Beschäftigte, die infolge Richterspruchs nicht die Fähigkeit besitzen, Rechte aus öffentlichen Wahlen zu erlangen,
@@ -167,6 +170,8 @@ Erleidet eine Beamtin oder ein Beamter anlässlich der Wahrnehmung von Rechten o
 5. 301 bis 600 Beschäftigten aus neun Mitgliedern,
 
 6. 601 bis 1 000 Beschäftigten aus elf Mitgliedern.
+
+Die Zahl der Mitglieder erhöht sich in Dienststellen mit 1 001 bis 5 000 Beschäftigten um je zwei Mitglieder für je weitere angefangene 1 000 Beschäftigte und in Dienststellen mit mehr als 5 000 Beschäftigten um je zwei Mitglieder für je weitere angefangene 2 000 Beschäftigte.
 
 (2) Die Höchstzahl der Mitglieder beträgt 31.
 
@@ -227,6 +232,8 @@ Erleidet eine Beamtin oder ein Beamter anlässlich der Wahrnehmung von Rechten o
 ### § 21 — Bestellung des Wahlvorstands durch den Personalrat
 
 Spätestens acht Wochen vor Ablauf der Amtszeit bestellt der Personalrat drei Wahlberechtigte, die das 18. Lebensjahr vollendet haben, als Wahlvorstand und eine oder einen von ihnen als Vorsitzende oder Vorsitzenden. Der Personalrat kann die Zahl der Wahlvorstandsmitglieder erhöhen, wenn dies zur ordnungsgemäßen Durchführung der Wahl erforderlich ist. Der Wahlvorstand muss aus einer ungeraden Zahl von Mitgliedern bestehen. Sind in der Dienststelle Angehörige verschiedener Gruppen beschäftigt, so muss jede Gruppe im Wahlvorstand vertreten sein. Hat die Dienststelle weibliche und männliche Beschäftigte, sollen dem Wahlvorstand Frauen und Männer angehören. Für jedes Mitglied des Wahlvorstands sollen für den Fall seiner Verhinderung bis zu drei Ersatzmitglieder bestellt werden. Jeweils eine Beauftragte oder ein Beauftragter der in der Dienststelle vertretenen Gewerkschaften ist berechtigt, an den Sitzungen des Wahlvorstands mit beratender Stimme teilzunehmen.
+
+> (+++ § 21: Zur Nichtanwendung vgl. § 112 Abs. 5 Satz 2 § 21: Zur Nichtanwendung vgl. § 113 Abs. 2 +++)
 
 ### § 22 — Wahl des Wahlvorstands durch die Personalversammlung
 
@@ -390,6 +397,8 @@ Die Mitgliedschaft einer Beamtin oder eines Beamten im Personalrat ruht, solange
 
 (3) Die Leiterin oder der Leiter der Dienststelle nimmt an den Sitzungen teil, die auf ihr oder sein Verlangen anberaumt worden sind oder zu denen sie oder er ausdrücklich eingeladen worden ist.
 
+> (+++ § 37 Abs. 2: Zur Nichtanwendung vgl. § 112 Abs. 5 Satz 2 § 37 Abs. 2: Zur Nichtanwendung vgl. § 113 Abs. 2 § 37 Abs. 1: Zur Nichtanwendung vgl. § 125 Abs. 4 Satz 1 § 37 Abs. 2: Zur Nichtanwendung vgl. § 125 Abs. 4 Satz 1 +++)
+
 ### § 38 — Zeitpunkt der Sitzungen und Nichtöffentlichkeit
 
 (1) Die Sitzungen des Personalrats finden in der Regel während der Arbeitszeit statt. Der Personalrat hat bei der Anberaumung seiner Sitzungen auf die dienstlichen Erfordernisse und auf die Arbeitszeiten seiner Mitglieder Rücksicht zu nehmen. Die Leiterin oder der Leiter der Dienststelle ist vom Zeitpunkt der Sitzung vorher zu verständigen.
@@ -403,6 +412,8 @@ Die Mitgliedschaft einer Beamtin oder eines Beamten im Personalrat ruht, solange
 2. nicht mindestens ein Viertel der Mitglieder oder die Mehrheit der Vertreterinnen und Vertreter einer Gruppe des Personalrats binnen einer von der oder dem Vorsitzenden zu bestimmenden Frist gegenüber der oder dem Vorsitzenden widerspricht und
 
 3. der Personalrat geeignete organisatorische Maßnahmen trifft, um sicherzustellen, dass Dritte vom Inhalt der Sitzung keine Kenntnis nehmen können.
+
+Eine Aufzeichnung ist unzulässig. Personalratsmitglieder, die mittels Video- oder Telefonkonferenz an Sitzungen teilnehmen, gelten als anwesend im Sinne des § 39 Absatz 1 Satz 1. § 43 Absatz 1 Satz 3 findet mit der Maßgabe Anwendung, dass die oder der Vorsitzende vor Beginn der Beratung die zugeschalteten Personalratsmitglieder feststellt und in die Anwesenheitsliste einträgt. Das Recht eines Personalratsmitglieds auf Teilnahme an der Sitzung vor Ort bleibt durch die Durchführung der Sitzung mittels Video- oder Telefonkonferenz unberührt.
 
 ### § 39 — Beschlussfassung
 
@@ -430,6 +441,8 @@ Die Mitgliedschaft einer Beamtin oder eines Beamten im Personalrat ruht, solange
 
 2. über einen Antrag auf seinen Ausschluss aus dem Personalrat.
 
+Angehörige im Sinne des Satzes 1 Nummer 1 sind die in § 20 Absatz 5 des Verwaltungsverfahrensgesetzes aufgeführten Personen. Hat ein Mitglied des Personalrats Grund zu der Annahme, dass in seiner Person ein Ausschließungsgrund vorliegt, so hat es dies der oder dem Vorsitzenden unverzüglich, spätestens jedoch vor Beginn der Beratung über die Angelegenheit anzuzeigen. Über das Vorliegen eines Ausschließungsgrundes entscheidet der Personalrat in Zweifelsfällen in Abwesenheit der oder des Betroffenen. Das betroffene Personalratsmitglied ist vorher anzuhören. Das ausgeschlossene Mitglied hat für die Dauer der Beratung und Beschlussfassung über die Angelegenheit nach Satz 1 den Sitzungsraum zu verlassen.
+
 (2) Absatz 1 gilt entsprechend für weitere Personen, die zur Teilnahme an den Sitzungen des Personalrats berechtigt sind.
 
 (3) Werden die den Ausschließungsgrund begründenden Umstände erst während der Sitzung bekannt, tritt ein Ersatzmitglied nach § 33 Absatz 1 Satz 2 nur ein, wenn es auf die Ladung durch die Vorsitzende oder den Vorsitzenden des Personalrats hin unverzüglich an der Sitzung teilnehmen kann.
@@ -443,6 +456,8 @@ Die Mitgliedschaft einer Beamtin oder eines Beamten im Personalrat ruht, solange
 (2) Nach Ablauf der Frist von fünf Arbeitstagen ist über die Angelegenheit neu zu beschließen. Wird der erste Beschluss bestätigt, so kann der Antrag auf Aussetzung nicht wiederholt werden.
 
 (3) Die Absätze 1 und 2 gelten entsprechend, wenn die Schwerbehindertenvertretung einen Beschluss des Personalrats als eine erhebliche Beeinträchtigung wichtiger Interessen der schwerbehinderten oder ihnen gleichgestellten Beschäftigten erachtet.
+
+> (+++ § 42 Abs. 1: Zur Nichtanwendung vgl. § 112 Abs. 5 Satz 2 § 42 Abs. 1: Zur Nichtanwendung vgl. § 113 Abs. 2 § 42 Abs. 1: Zur Nichtanwendung vgl. § 125 Abs. 4 Satz 1 +++)
 
 ### § 43 — Protokoll
 
@@ -520,6 +535,8 @@ Die zur ordnungsgemäßen Durchführung der Aufgaben des Personalrats erforderli
 
 11. 9 001 bis 10 000 Beschäftigten elf Mitglieder.
 
+In Dienststellen mit mehr als 10 000 Beschäftigten ist für je angefangene weitere 2 000 Beschäftigte ein weiteres Mitglied freizustellen. Von den Sätzen 1 und 2 kann im Einvernehmen zwischen Personalrat und der Leiterin oder dem Leiter der Dienststelle abgewichen werden.
+
 (3) Freistellungen können in Form von Teilfreistellungen erfolgen. Diese dürfen zusammengenommen nicht den Umfang der Freistellungen nach Absatz 2 überschreiten. Freistellungen müssen mindestens 20 Prozent der regelmäßigen wöchentlichen Arbeitszeit betragen.
 
 (4) Die von ihrer dienstlichen Tätigkeit vollständig freigestellten Personalratsmitglieder erhalten eine monatliche Aufwandsentschädigung. Die Bundesregierung bestimmt durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, die Höhe der Aufwandsentschädigung. Nur teilweise, aber mindestens für die Hälfte der regelmäßigen Arbeitszeit freigestellte Personalratsmitglieder erhalten die Hälfte der Aufwandsentschädigung.
@@ -562,6 +579,8 @@ Die zur ordnungsgemäßen Durchführung der Aufgaben des Personalrats erforderli
 
 2. das bereits nach Absatz 2 oder 3 begründete Arbeitsverhältnis aufzulösen.
 
+In dem Verfahren vor dem Verwaltungsgericht ist der Personalrat Beteiligter.
+
 (5) Die Absätze 2 bis 4 sind unabhängig davon anzuwenden, ob der Arbeitgeber seiner Mitteilungspflicht nach Absatz 1 nachgekommen ist.
 
 > (+++ § 56: Zur Anwendung vgl. § 127 Abs. 2 +++)
@@ -579,6 +598,8 @@ Die zur ordnungsgemäßen Durchführung der Aufgaben des Personalrats erforderli
 (1) Die Personalversammlung ist nicht öffentlich. Der Personalrat kann die Personalversammlung im Einvernehmen mit der Leiterin oder dem Leiter der Dienststelle mittels Videokonferenz in Nebenstellen oder Teile der Dienststelle übertragen. § 38 Absatz 3 Satz 2 Nummer 1 und 3 sowie Satz 3 gilt entsprechend. Die Möglichkeit zur Durchführung von Teilversammlungen bleibt unberührt.
 
 (2) Beauftragte der in der Dienststelle vertretenen Gewerkschaften und eine Beauftragte oder ein Beauftragter der Arbeitgebervereinigung, der die Dienststelle angehört, sind berechtigt, mit beratender Stimme an der Personalversammlung teilzunehmen. Der Personalrat hat die Einberufung der Personalversammlung den Gewerkschaften und der Arbeitgebervereinigung mitzuteilen. Ein beauftragtes Mitglied der Stufenvertretung und des Gesamtpersonalrats sowie eine Beauftragte oder ein Beauftragter der Dienststelle, bei der die Stufenvertretung besteht, können an der Personalversammlung ohne beratende Stimme teilnehmen. Teilnahmerechte auf Grund anderer Rechtvorschriften bleiben unberührt.
+
+> (+++ § 58 Abs. 2: Zur Nichtanwendung vgl. § 112 Abs. 5 Satz 2 § 58 Abs. 2: Zur Nichtanwendung vgl. § 113 Abs. 2 +++)
 
 ### § 59 — Ordentliche und außerordentliche Personalversammlung
 
@@ -693,6 +714,8 @@ Bei der Verarbeitung personenbezogener Daten hat der Personalrat die Vorschrifte
 (1) Kommt eine Einigung nicht zustande, so kann die Leiterin oder der Leiter der Dienststelle oder der Personalrat die Angelegenheit binnen fünf Arbeitstagen auf dem Dienstweg den übergeordneten Dienststellen, bei denen Stufenvertretungen bestehen, schriftlich oder elektronisch vorlegen. Der Personalrat und die Leiterin oder der Leiter der Dienststelle können im Einzelfall schriftlich oder elektronisch eine abweichende Frist vereinbaren. In Körperschaften, Anstalten oder Stiftungen des öffentlichen Rechts ist als oberste Dienstbehörde das in ihrer Verfassung für die Geschäftsführung vorgesehene oberste Organ anzurufen. In Zweifelsfällen bestimmt die zuständige oberste Bundesbehörde die anzurufende Stelle. Legt die Leiterin oder der Leiter der Dienststelle die Angelegenheit der übergeordneten Dienststelle vor, teilt sie oder er dies dem Personalrat unter Angabe der Gründe mit.
 
 (2) Die übergeordnete Dienststelle soll die Angelegenheit, sofern sie dem Anliegen des Personalrats nicht oder nicht in vollem Umfang entspricht, innerhalb von sechs Wochen der bei ihr gebildeten Stufenvertretung vorlegen. Für das weitere Verfahren gilt § 70 Absatz 2 und 3 entsprechend.
+
+> (+++ § 71 Abs. 1 Satz 3: Zur Nichtanwendung vgl. § 115 Abs. 1 Satz 2 § 71 Abs. 1 Satz 3: Zur Nichtanwendung vgl. § 116 Abs. 1 Satz 2 +++)
 
 ### § 72 — Anrufung der Einigungsstelle
 
@@ -922,6 +945,8 @@ Die Leiterin oder der Leiter der Dienststelle kann bei Maßnahmen, die der Natur
 
 5. die Weiterbeschäftigung der Arbeitnehmerin oder des Arbeitnehmers unter geänderten Vertragsbedingungen möglich ist und die Arbeitnehmerin oder der Arbeitnehmer sich damit einverstanden erklärt.
 
+Wird der Arbeitnehmerin oder dem Arbeitnehmer gekündigt, obwohl der Personalrat Einwendungen gegen die Kündigung erhoben hat, so ist dem Arbeitnehmer mit der Kündigung eine Kopie der Stellungnahme des Personalrats zuzuleiten, es sei denn, dass die Stufenvertretung in der Verhandlung nach § 82 Absatz 1 Satz 2 die Einwendungen nicht aufrechterhalten hat.
+
 (2) Hat die Arbeitnehmerin oder der Arbeitnehmer im Fall des Absatzes 1 Satz 4 nach dem Kündigungsschutzgesetz Klage auf Feststellung erhoben, dass das Arbeitsverhältnis durch die Kündigung nicht aufgelöst ist, so muss der Arbeitgeber auf Verlangen der Arbeitnehmerin oder des Arbeitnehmers diese oder diesen nach Ablauf der Kündigungsfrist bis zum rechtskräftigen Abschluss des Rechtsstreits bei unveränderten Arbeitsbedingungen weiterbeschäftigen. Auf Antrag des Arbeitgebers kann das Arbeitsgericht ihn durch einstweilige Verfügung von der Verpflichtung zur Weiterbeschäftigung nach Satz 1 entbinden, wenn
 
 1. die Klage keine hinreichende Aussicht auf Erfolg bietet oder mutwillig erscheint,
@@ -981,6 +1006,8 @@ Für die Rechtsstellung der Mitglieder der Stufenvertretung gilt Kapitel 2 Absch
 (3) Für die Aufgaben, Befugnisse und Pflichten der Stufenvertretungen gilt Kapitel 4 entsprechend.
 
 (4) Werden im Geschäftsbereich mehrstufiger Verwaltungen personelle oder soziale Maßnahmen von einer Dienststelle getroffen, bei der keine für eine Beteiligung an diesen Maßnahmen zuständige Personalvertretung vorgesehen ist, so ist die Stufenvertretung bei der nächsthöheren Dienststelle, zu deren Geschäftsbereich die entscheidende Dienststelle und die von der Entscheidung Betroffenen gehören, zu beteiligen.
+
+> (+++ § 92 Abs. 4: Zur Anwendung vgl. § 117 Abs. 5 § 92 Abs. 2: Zur Nichtanwendung vgl. § 125 Abs. 4 Satz 1 +++)
 
 ## Abschnitt 2: Bildung und Beteiligung des Gesamtpersonalrats
 
@@ -1220,6 +1247,8 @@ Für die nachstehenden Zweige des öffentlichen Dienstes gilt dieses Gesetz, sow
 
 3. sonstige freie Mitarbeiterinnen und Mitarbeiter sowie Personen, die auf Produktionsdauer beschäftigt sind.
 
+Beschäftigte, die in einer Einrichtung der Deutschen Welle im Ausland eingesetzt sind, sowie Volontärinnen und Volontäre sind nicht wählbar.
+
 (5) § 46 Absatz 2 Satz 1 ist mit der Maßgabe anzuwenden, dass an die Stelle des Bundesreisekostengesetzes die Reisekostenordnung der Deutschen Welle tritt.
 
 (6) Bei Beschäftigten, deren Vergütung sich nach der Vergütungsgruppe I des Vergütungstarifvertrags der Deutschen Welle bemisst oder deren Vergütung über der höchsten Vergütungsgruppe liegt, wird der Personalrat in den Fällen des § 78 Absatz 1 nicht beteiligt. Bei im Programmbereich Beschäftigten der Vergütungsgruppe II des Vergütungstarifvertrags der Deutschen Welle tritt in Fällen des § 78 Absatz 1 an die Stelle der Mitbestimmung des Personalrats die Mitwirkung. Bei Beschäftigten mit überwiegend wissenschaftlicher oder künstlerischer Tätigkeit sowie bei Beschäftigten, die maßgeblich an der Programmgestaltung beteiligt sind, bestimmt der Personalrat in den Fällen des § 78 Absatz 1 nur mit, wenn sie dies beantragen; § 75 Absatz 3 gilt entsprechend.
@@ -1239,6 +1268,8 @@ Für die nachstehenden Zweige des öffentlichen Dienstes gilt dieses Gesetz, sow
 1. bei personellen oder sozialen Maßnahmen, die von einer Dienststelle, bei der keine für eine Beteiligung an diesen Maßnahmen zuständige Personalvertretung vorgesehen ist, mit Wirkung für einzelne Beschäftigte einer ihr nicht nachgeordneten Dienststelle getroffen werden, der Personalrat dieser Dienststelle von deren Leiterin oder Leiter zu beteiligen ist, nachdem zuvor ein Einvernehmen zwischen den Dienststellen über die beabsichtigte Maßnahme hergestellt worden ist;
 
 2. bei innerdienstlichen oder sozialen Angelegenheiten, die Liegenschaften eines Dienstortes betreffen, die Beteiligung durch einen Ausschuss ausgeübt wird, der bei der für die Entscheidung zuständigen Stelle eingerichtet ist, sofern ein solcher gebildet worden ist und das gesetzlich zuständige Beteiligungsgremium zugestimmt hat. Die Aufgaben und Befugnisse der Leiterin oder des Leiters der Dienststelle werden in diesen Fällen durch die für die Entscheidung zuständige Stelle wahrgenommen. Kommt im Beteiligungsverfahren eine Einigung nicht zustande, richtet sich das weitere Verfahren nach den §§ 71 bis 75 oder nach § 82.
+
+(6) Die Mitgliedschaft in einem Personalrat beim Bundesamt für den Militärischen Abschirmdienst ruht bei Personen, die zu einer sicherheitsempfindlichen Tätigkeit nicht zugelassen sind.
 
 ## Abschnitt 2: Dienststellen des Bundes im Ausland
 
@@ -1271,6 +1302,8 @@ Für die Dienststellen des Bundes im Ausland gilt dieses Gesetz, soweit im Folge
 1. Besprechungen im Sinne des § 65 durch den Personalrat und die Vertrauensperson der lokal Beschäftigten gemeinsam wahrgenommen werden,
 
 2. eine gemeinsame Personalversammlung der lokal Beschäftigten und der Beschäftigten im Sinne des § 4 Absatz 1 Nummer 5 einberufen wird. § 61 Absatz 2 findet im Hinblick auf die lokal Beschäftigten keine Anwendung.
+
+Die Leiterin oder der Leiter der Dienststelle kann der gemeinsamen Wahrnehmung oder Einberufung einer gemeinsamen Personalversammlung widersprechen, wenn dienstliche Interessen der Bundesrepublik Deutschland entgegenstehen.
 
 ### § 121 — Ergänzende Regelungen für die Dienststellen im Geschäftsbereich des Auswärtigen Amts mit Ausnahme der Dienststellen des Deutschen Archäologischen Instituts
 
@@ -1315,6 +1348,8 @@ Auf die Dienststellen des Bundesnachrichtendienstes im Ausland findet § 119 Abs
 (4) § 37 Absatz 1, § 92 Absatz 2 und die Vorschriften über die Beteiligung der Gewerkschaften und Arbeitgebervereinigungen in § 37 Absatz 2 und § 42 Absatz 1 sind nicht anzuwenden. Angelegenheiten, die als Verschlusssachen mindestens des Geheimhaltungsgrades „VS-VERTRAULICH“ eingestuft sind, werden in der Personalversammlung nicht behandelt.
 
 (5) Die oberste Dienstbehörde kann anordnen, dass in den Fällen des Absatzes 1 Satz 1 dem Ausschuss und der Einigungsstelle Unterlagen nicht vorgelegt und Auskünfte nicht erteilt werden dürfen, soweit dies zur Vermeidung von Nachteilen für das Wohl der Bundesrepublik Deutschland oder eines ihrer Länder oder auf Grund internationaler Verpflichtungen geboten ist. Im Verfahren nach § 108 sind die gesetzlichen Voraussetzungen für die Anordnung glaubhaft zu machen.
+
+> (+++ § 125: Zur Anwendung vgl. § 112 Abs. 6 § 15: Zur Nichtanwendung vgl. § 113 Abs. 3 +++)
 
 ## Teil 2: Für die Länder geltende Vorschriften
 

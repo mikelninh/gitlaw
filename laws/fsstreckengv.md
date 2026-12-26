@@ -1,10 +1,9 @@
-# Verordnung über die Erhebung von Kosten für die
-Inanspruchnahme von Streckennavigations-Diensten und
-Streckennavigations-Einrichtungen der Flugsicherung
+# Verordnung über die Erhebung von Kosten für die Inanspruchnahme von Streckennavigations-Diensten und Streckennavigations-Einrichtungen der Flugsicherung
 
 **Abkürzung:** FSStreckenGV
 **Ausfertigungsdatum:** 1984-04-14
 **Stand:** Zuletzt geändert durch Art. 1 V v. 21.8.2024 I Nr. 268
+**Hinweis:** In Kraft gem. § 3 Abs. 1 iVm Bek. v. 7.1.1986 II 409 mWv 1.1.1986
 
 ---
 
@@ -42,8 +41,18 @@ Auf Grund des § 32 Abs. 1 Satz 1 Nr. 14 und Satz 4 des Luftverkehrsgesetzes in 
 
 ### Schlußformel
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel XI Sachgebiet C Abschnitt III
+Der Bundesminister für Verkehr
 
-3. Flugsicherungs-Streckengebührenverordnung vom 14. April 1984 (BGBl. I S. 629), zuletzt geändert durch Verordnung vom 10. September 1986 (BGBl. I S. 1524) und
+### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel XI Sachgebiet C Abschnitt III (BGBl. II 1990, 889, 1106)
 
-4. ... jeweils mit folgender Maßgabe: Bei den unter Nummern 3 und 4 genannten Rechtsvorschriften sind Flüge militärischer Luftfahrzeuge der Warschauer Vertragsstaaten denen der NATO-Mitgliedstaaten gebührenrechtlich gleichgestellt.
+Bundesrecht tritt in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft: 1. und 2. ...
+
+3. Flugsicherungs-Streckengebührenverordnung vom 14. April 1984 (BGBl. I S. 629), zuletzt geändert durch Verordnung vom 10. September 1986 (BGBl. I S. 1524)
+
+und
+
+4. ...
+
+jeweils mit folgender Maßgabe:
+
+Bei den unter Nummern 3 und 4 genannten Rechtsvorschriften sind Flüge militärischer Luftfahrzeuge der Warschauer Vertragsstaaten denen der NATO-Mitgliedstaaten gebührenrechtlich gleichgestellt.

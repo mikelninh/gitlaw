@@ -50,6 +50,8 @@ Auf Grund des § 53 Absatz 1 in Verbindung mit Absatz 2 des Berufsbildungsgesetz
 
 3. eine mindestens sechsjährige einschlägige Berufspraxis
 
+nachweist.
+
 (2) Die Berufspraxis nach Absatz 1 muss wesentliche Bezüge zu den Aufgaben eines Geprüften Poliers oder einer Geprüften Polierin im Sinne des § 1 Absatz 2 und 3 haben und die Qualifikationen eines Werkpoliers oder einer Werkpolierin nach Anlage 1 oder eine andere fachlich und nach Breite und Tiefe entsprechende Qualifikation beinhalten.
 
 (3) Abweichend von den in den Absätzen 1 und 2 genannten Voraussetzungen ist zur Prüfung auch zuzulassen, wer durch Vorlage von Zeugnissen oder auf andere Weise glaubhaft macht, Fertigkeiten, Kenntnisse und Fähigkeiten (berufliche Handlungsfähigkeit) erworben zu haben, die die Zulassung zur Prüfung rechtfertigen.
@@ -120,9 +122,57 @@ Auf Grund des § 53 Absatz 1 in Verbindung mit Absatz 2 des Berufsbildungsgesetz
 
 (1) Im Prüfungsteil „Bautechnik“ soll die Befähigung nachgewiesen werden, konstruktions- und fertigungstechnische Aufgaben unter Beachtung wirtschaftlicher und ökologischer Aspekte in einem Baubetrieb in den Bereichen „Hochbau“ oder „Tiefbau“ zu bearbeiten. Es sollen fachliche Sachverhalte beurteilt und bewertet werden. Bei den Aufgabenstellungen sollen fallorientiert jeweils mindestens fünf der nachfolgend aufgeführten Qualifikationsinhalte verknüpft werden:
 
-1. Im Bereich Hochbau: a)Prüfen von Bauzeichnungen, Materiallisten und Montageanweisungen auf Plausibilität und diese für die Ausführung erläutern und ergänzen; Anwenden von rechnergestützten Systemen;b)Beurteilen von Arten und Eigenschaften von Baustoffen und Bauhilfsstoffen sowie Zuordnen zu Verwendungszwecken;c)Organisieren des Materialeingangs, der Lagerung, des Transportes, der Be- und Verarbeitung sowie der Entsorgung von Bau- und Bauhilfsstoffen;d)Anordnen und Kontrollieren der Herstellung von Baugruben und Gräben, Gründungen und Unterfangungen sowie deren Sicherungen;e)Aufnehmen von Bauwerken im Bestand, Rückbau von Bauwerken und Bauteilen unter Berücksichtigung von Sicherungs-, Schutz- und Entsorgungsmaßnahmen;f)Beurteilen von Umbau-, Sanierungs-, Instandsetzungs- und Modernisierungsmaßnamen von Bauwerken unter Berücksichtigung energetischer Anforderungen;g)Anwenden von Methoden der Lage- und Höhenmessungen und Auswerten von Messprotokollen, auch mit rechnergestützten Systemen;h)Beurteilen von Konstruktionen für Bauteile und Bauwerke aus natürlichen und künstlichen Steinen, aus Beton und Stahlbeton, aus Holz und Holzwerkstoffen sowie aus Baustahl unter Berücksichtigung von Schnittstellen, Unterscheiden von Tragwerksystemen und Durchführen von Plausibilitätsprüfungen;i)Beurteilen von Konstruktionen für den Ausbau, insbesondere vorgefertigter Bauteile und Elemente, Estriche, Bekleidungen, Trockenbaukonstruktionen, Einbauteile, Treppenkonstruktionen, unter Berücksichtigung der Schnittstellen;j)Auswählen und Bewerten von Holz- und Stahlkonstruktionen für den Wand-, Decken- und Dachbereich unter Berücksichtigung bauphysikalischer und statischer Anforderungen;k)Anordnen und Kontrollieren der Herstellung von Bauwerksabdichtungen, Bauwerks- und Grundstücksentwässerungen sowie Dränungen;l)Entwickeln und Begründen von Lösungen für Konstruktionsdetails hinsichtlich des Wärme-, Kälte-, Feuchte-, Schall- und Brandschutzes;m)Beurteilen der Luft- und Winddichtigkeit von Bauteilen und Bauwerken; Prüfen von Bauzeichnungen, Materiallisten und Montageanweisungen auf Plausibilität und diese für die Ausführung erläutern und ergänzen; Anwenden von rechnergestützten Systemen; Beurteilen von Arten und Eigenschaften von Baustoffen und Bauhilfsstoffen sowie Zuordnen zu Verwendungszwecken; Organisieren des Materialeingangs, der Lagerung, des Transportes, der Be- und Verarbeitung sowie der Entsorgung von Bau- und Bauhilfsstoffen; Anordnen und Kontrollieren der Herstellung von Baugruben und Gräben, Gründungen und Unterfangungen sowie deren Sicherungen; Aufnehmen von Bauwerken im Bestand, Rückbau von Bauwerken und Bauteilen unter Berücksichtigung von Sicherungs-, Schutz- und Entsorgungsmaßnahmen; Beurteilen von Umbau-, Sanierungs-, Instandsetzungs- und Modernisierungsmaßnamen von Bauwerken unter Berücksichtigung energetischer Anforderungen; Anwenden von Methoden der Lage- und Höhenmessungen und Auswerten von Messprotokollen, auch mit rechnergestützten Systemen; Beurteilen von Konstruktionen für Bauteile und Bauwerke aus natürlichen und künstlichen Steinen, aus Beton und Stahlbeton, aus Holz und Holzwerkstoffen sowie aus Baustahl unter Berücksichtigung von Schnittstellen, Unterscheiden von Tragwerksystemen und Durchführen von Plausibilitätsprüfungen; Beurteilen von Konstruktionen für den Ausbau, insbesondere vorgefertigter Bauteile und Elemente, Estriche, Bekleidungen, Trockenbaukonstruktionen, Einbauteile, Treppenkonstruktionen, unter Berücksichtigung der Schnittstellen; Auswählen und Bewerten von Holz- und Stahlkonstruktionen für den Wand-, Decken- und Dachbereich unter Berücksichtigung bauphysikalischer und statischer Anforderungen; Anordnen und Kontrollieren der Herstellung von Bauwerksabdichtungen, Bauwerks- und Grundstücksentwässerungen sowie Dränungen; Entwickeln und Begründen von Lösungen für Konstruktionsdetails hinsichtlich des Wärme-, Kälte-, Feuchte-, Schall- und Brandschutzes; Beurteilen der Luft- und Winddichtigkeit von Bauteilen und Bauwerken;
+1. Im Bereich Hochbau:
 
-2. im Bereich Tiefbau: a)Prüfen von Bauzeichnungen, Materiallisten und Montageanweisungen auf Plausibilität und diese für die Ausführung erläutern und ergänzen, Anwenden von rechnergestützten Systemen;b)Beurteilen von Arten und Eigenschaften von Baustoffen und Bauhilfsstoffen sowie Zuordnen zu Verwendungszwecken;c)Planen und Kontrollieren der Auswahl und des Einsatzes von Baumaschinen und -geräten entsprechend dem gewählten Bauverfahren;d)Organisieren des Materialeingangs, der Lagerung, des Transportes, der Be- und Verarbeitung sowie der Entsorgung von Bau- und Bauhilfsstoffen;e)Veranlassen und Umsetzen von Verkehrssicherungsmaßnahmen;f)Anwenden von Methoden der Lage- und Höhenmessungen und Auswerten von Messprotokollen, auch mit rechnergestützten Systemen;g)Anordnen und Kontrollieren der Herstellung und Sicherung von Baugruben, Gräben, Dämmen, Böschungen und weiteren Erdbauwerken;h)Auswählen, Anordnen und Kontrollieren der Herstellung und der Unterhaltung von Wasserhaltungen;i)Beurteilen von Konstruktionen für Verkehrswege und Leitungen;j)Anordnen und Kontrollieren der Herstellung von Abdichtungen, Grundstücksentwässerungen sowie Dränungen;k)Durchführen und Beurteilen der einschlägigen Eigenüberwachungen, insbesondere der Dichtheitsprüfungen und Nachweise der Verdichtung. Prüfen von Bauzeichnungen, Materiallisten und Montageanweisungen auf Plausibilität und diese für die Ausführung erläutern und ergänzen, Anwenden von rechnergestützten Systemen; Beurteilen von Arten und Eigenschaften von Baustoffen und Bauhilfsstoffen sowie Zuordnen zu Verwendungszwecken; Planen und Kontrollieren der Auswahl und des Einsatzes von Baumaschinen und -geräten entsprechend dem gewählten Bauverfahren; Organisieren des Materialeingangs, der Lagerung, des Transportes, der Be- und Verarbeitung sowie der Entsorgung von Bau- und Bauhilfsstoffen; Veranlassen und Umsetzen von Verkehrssicherungsmaßnahmen; Anwenden von Methoden der Lage- und Höhenmessungen und Auswerten von Messprotokollen, auch mit rechnergestützten Systemen; Anordnen und Kontrollieren der Herstellung und Sicherung von Baugruben, Gräben, Dämmen, Böschungen und weiteren Erdbauwerken; Auswählen, Anordnen und Kontrollieren der Herstellung und der Unterhaltung von Wasserhaltungen; Beurteilen von Konstruktionen für Verkehrswege und Leitungen; Anordnen und Kontrollieren der Herstellung von Abdichtungen, Grundstücksentwässerungen sowie Dränungen; Durchführen und Beurteilen der einschlägigen Eigenüberwachungen, insbesondere der Dichtheitsprüfungen und Nachweise der Verdichtung.
+a) Prüfen von Bauzeichnungen, Materiallisten und Montageanweisungen auf Plausibilität und diese für die Ausführung erläutern und ergänzen; Anwenden von rechnergestützten Systemen;
+
+b) Beurteilen von Arten und Eigenschaften von Baustoffen und Bauhilfsstoffen sowie Zuordnen zu Verwendungszwecken;
+
+c) Organisieren des Materialeingangs, der Lagerung, des Transportes, der Be- und Verarbeitung sowie der Entsorgung von Bau- und Bauhilfsstoffen;
+
+d) Anordnen und Kontrollieren der Herstellung von Baugruben und Gräben, Gründungen und Unterfangungen sowie deren Sicherungen;
+
+e) Aufnehmen von Bauwerken im Bestand, Rückbau von Bauwerken und Bauteilen unter Berücksichtigung von Sicherungs-, Schutz- und Entsorgungsmaßnahmen;
+
+f) Beurteilen von Umbau-, Sanierungs-, Instandsetzungs- und Modernisierungsmaßnamen von Bauwerken unter Berücksichtigung energetischer Anforderungen;
+
+g) Anwenden von Methoden der Lage- und Höhenmessungen und Auswerten von Messprotokollen, auch mit rechnergestützten Systemen;
+
+h) Beurteilen von Konstruktionen für Bauteile und Bauwerke aus natürlichen und künstlichen Steinen, aus Beton und Stahlbeton, aus Holz und Holzwerkstoffen sowie aus Baustahl unter Berücksichtigung von Schnittstellen, Unterscheiden von Tragwerksystemen und Durchführen von Plausibilitätsprüfungen;
+
+i) Beurteilen von Konstruktionen für den Ausbau, insbesondere vorgefertigter Bauteile und Elemente, Estriche, Bekleidungen, Trockenbaukonstruktionen, Einbauteile, Treppenkonstruktionen, unter Berücksichtigung der Schnittstellen;
+
+j) Auswählen und Bewerten von Holz- und Stahlkonstruktionen für den Wand-, Decken- und Dachbereich unter Berücksichtigung bauphysikalischer und statischer Anforderungen;
+
+k) Anordnen und Kontrollieren der Herstellung von Bauwerksabdichtungen, Bauwerks- und Grundstücksentwässerungen sowie Dränungen;
+
+l) Entwickeln und Begründen von Lösungen für Konstruktionsdetails hinsichtlich des Wärme-, Kälte-, Feuchte-, Schall- und Brandschutzes;
+
+m) Beurteilen der Luft- und Winddichtigkeit von Bauteilen und Bauwerken;
+
+2. im Bereich Tiefbau:
+
+a) Prüfen von Bauzeichnungen, Materiallisten und Montageanweisungen auf Plausibilität und diese für die Ausführung erläutern und ergänzen, Anwenden von rechnergestützten Systemen;
+
+b) Beurteilen von Arten und Eigenschaften von Baustoffen und Bauhilfsstoffen sowie Zuordnen zu Verwendungszwecken;
+
+c) Planen und Kontrollieren der Auswahl und des Einsatzes von Baumaschinen und -geräten entsprechend dem gewählten Bauverfahren;
+
+d) Organisieren des Materialeingangs, der Lagerung, des Transportes, der Be- und Verarbeitung sowie der Entsorgung von Bau- und Bauhilfsstoffen;
+
+e) Veranlassen und Umsetzen von Verkehrssicherungsmaßnahmen;
+
+f) Anwenden von Methoden der Lage- und Höhenmessungen und Auswerten von Messprotokollen, auch mit rechnergestützten Systemen;
+
+g) Anordnen und Kontrollieren der Herstellung und Sicherung von Baugruben, Gräben, Dämmen, Böschungen und weiteren Erdbauwerken;
+
+h) Auswählen, Anordnen und Kontrollieren der Herstellung und der Unterhaltung von Wasserhaltungen;
+
+i) Beurteilen von Konstruktionen für Verkehrswege und Leitungen;
+
+j) Anordnen und Kontrollieren der Herstellung von Abdichtungen, Grundstücksentwässerungen sowie Dränungen;
+
+k) Durchführen und Beurteilen der einschlägigen Eigenüberwachungen, insbesondere der Dichtheitsprüfungen und Nachweise der Verdichtung.
 
 (2) Zum Nachweis der Befähigung sind zwei Situationsaufgaben entweder im Hochbau oder im Tiefbau schriftlich zu bearbeiten. Qualifikationsinhalte aus dem Prüfungsteil „Mitarbeiterführung und Personalmanagement“ sind integrativ zu berücksichtigen. Die Prüfungsdauer für die Bearbeitung der Situationsaufgaben beträgt jeweils mindestens 90 Minuten, insgesamt jedoch nicht mehr als vier Stunden.
 
@@ -142,13 +192,47 @@ Auf Grund des § 53 Absatz 1 in Verbindung mit Absatz 2 des Berufsbildungsgesetz
 
 (2) In den Qualifikationsschwerpunkten sind folgende Qualifikationen nachzuweisen:
 
-1. Im Qualifikationsschwerpunkt „Personalplanung und -auswahl“ soll die Fähigkeit nachgewiesen werden, bei der Ermittlung des Personalbedarfs mitwirken und den Personaleinsatz entsprechend den betrieblichen Anforderungen sicherstellen zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden: a)Ermitteln und Bestimmen des qualitativen und quantitativen Personalbedarfs, Erstellen von Anforderungsprofilen,b)Vorbereiten und Durchführen von Personalauswahlgesprächen,c)Auswählen sowie Mitwirken bei der Einstellung von Mitarbeitern und Mitarbeiterinnen; Ermitteln und Bestimmen des qualitativen und quantitativen Personalbedarfs, Erstellen von Anforderungsprofilen, Vorbereiten und Durchführen von Personalauswahlgesprächen, Auswählen sowie Mitwirken bei der Einstellung von Mitarbeitern und Mitarbeiterinnen;
+1. Im Qualifikationsschwerpunkt „Personalplanung und -auswahl“ soll die Fähigkeit nachgewiesen werden, bei der Ermittlung des Personalbedarfs mitwirken und den Personaleinsatz entsprechend den betrieblichen Anforderungen sicherstellen zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
 
-2. im Qualifikationsschwerpunkt „Mitarbeiter- und Teamführung“ soll die Fähigkeit nachgewiesen werden, Personalmaßnahmen durchführen, Mitarbeiter und Mitarbeiterinnen sowie Teams führen und deren Entwicklung fördern zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden: a)Beurteilen von Mitarbeitern und Mitarbeiterinnen,b)Führen von Arbeitsgruppen; Anwenden von Führungsmethoden zur Bewältigung betrieblicher Aufgaben und zum Lösen von Konflikten auf der Baustelle,c)Motivieren der Mitarbeiter und Mitarbeiterinnen zur Bewältigung betrieblicher Aufgaben,d)Fördern interkultureller Kompetenzen; Beurteilen von Mitarbeitern und Mitarbeiterinnen, Führen von Arbeitsgruppen; Anwenden von Führungsmethoden zur Bewältigung betrieblicher Aufgaben und zum Lösen von Konflikten auf der Baustelle, Motivieren der Mitarbeiter und Mitarbeiterinnen zur Bewältigung betrieblicher Aufgaben, Fördern interkultureller Kompetenzen;
+a) Ermitteln und Bestimmen des qualitativen und quantitativen Personalbedarfs, Erstellen von Anforderungsprofilen,
 
-3. im Qualifikationsschwerpunkt „Qualifizierung“ soll die Fähigkeit nachgewiesen werden, bei der Festlegung von Personalentwicklungs- und Qualifizierungszielen sowie Qualifizierungsaktivitäten mitwirken zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden: a)Beurteilen, Beraten und Fördern der beruflichen Entwicklung des Einzelnen unter Beachtung des bisherigen Berufsweges und unter Berücksichtigung persönlicher und sozialer Gegebenheiten,b)Erstellen von Einarbeitungs- und Qualifizierungskonzepten, Unterstützung bei Lernschwierigkeiten,c)Planen, Organisieren und Durchführen von Qualifizierungsmaßnahmen und Praktika, Einarbeiten neuer Mitarbeiter und Mitarbeiterinnen,d)Anwenden von Methoden der Unterweisung,e)Zusammenarbeiten mit zuständigen Stellen, Bildungseinrichtungen, Vorbereiten der Mitarbeiter und Mitarbeiterinnen auf Prüfungen und den Erwerb von Qualifikationsnachweisen; Beurteilen, Beraten und Fördern der beruflichen Entwicklung des Einzelnen unter Beachtung des bisherigen Berufsweges und unter Berücksichtigung persönlicher und sozialer Gegebenheiten, Erstellen von Einarbeitungs- und Qualifizierungskonzepten, Unterstützung bei Lernschwierigkeiten, Planen, Organisieren und Durchführen von Qualifizierungsmaßnahmen und Praktika, Einarbeiten neuer Mitarbeiter und Mitarbeiterinnen, Anwenden von Methoden der Unterweisung, Zusammenarbeiten mit zuständigen Stellen, Bildungseinrichtungen, Vorbereiten der Mitarbeiter und Mitarbeiterinnen auf Prüfungen und den Erwerb von Qualifikationsnachweisen;
+b) Vorbereiten und Durchführen von Personalauswahlgesprächen,
 
-4. im Qualifikationsschwerpunkt „Arbeitsrecht“ soll die Fähigkeit nachgewiesen werden, bei personellen Einzelmaßnahmen, Veränderungen der Arbeitsorganisation und des Einsatzes von Personal insbesondere arbeits- und sozialrechtliche Bestimmungen, Beteiligungsrechte der Mitarbeitervertretungen und betriebliche Erfordernisse berücksichtigen zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden: a)Anwenden des Betriebsverfassungsgesetzes, des Berufsbildungsgesetzes, der Handwerksordnung und des Tarifrechts,b)Anwenden von Arbeits- und Gesundheitsschutzbestimmungen, des Arbeitszeitgesetzes, des Mutterschutzgesetzes und des Jugendarbeitsschutzgesetzes,c)Anwenden von Vorschriften des Sozialversicherungsrechts,d)Anwenden von Rechtsbestimmungen beim Personaleinsatz von Fremdfirmen, insbesondere des Arbeitnehmerüberlassungsgesetzes,e)Mitwirken beim Beenden von Arbeitsverhältnissen und Erstellen von Zeugnissen. Anwenden des Betriebsverfassungsgesetzes, des Berufsbildungsgesetzes, der Handwerksordnung und des Tarifrechts, Anwenden von Arbeits- und Gesundheitsschutzbestimmungen, des Arbeitszeitgesetzes, des Mutterschutzgesetzes und des Jugendarbeitsschutzgesetzes, Anwenden von Vorschriften des Sozialversicherungsrechts, Anwenden von Rechtsbestimmungen beim Personaleinsatz von Fremdfirmen, insbesondere des Arbeitnehmerüberlassungsgesetzes, Mitwirken beim Beenden von Arbeitsverhältnissen und Erstellen von Zeugnissen.
+c) Auswählen sowie Mitwirken bei der Einstellung von Mitarbeitern und Mitarbeiterinnen;
+
+2. im Qualifikationsschwerpunkt „Mitarbeiter- und Teamführung“ soll die Fähigkeit nachgewiesen werden, Personalmaßnahmen durchführen, Mitarbeiter und Mitarbeiterinnen sowie Teams führen und deren Entwicklung fördern zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
+
+a) Beurteilen von Mitarbeitern und Mitarbeiterinnen,
+
+b) Führen von Arbeitsgruppen; Anwenden von Führungsmethoden zur Bewältigung betrieblicher Aufgaben und zum Lösen von Konflikten auf der Baustelle,
+
+c) Motivieren der Mitarbeiter und Mitarbeiterinnen zur Bewältigung betrieblicher Aufgaben,
+
+d) Fördern interkultureller Kompetenzen;
+
+3. im Qualifikationsschwerpunkt „Qualifizierung“ soll die Fähigkeit nachgewiesen werden, bei der Festlegung von Personalentwicklungs- und Qualifizierungszielen sowie Qualifizierungsaktivitäten mitwirken zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
+
+a) Beurteilen, Beraten und Fördern der beruflichen Entwicklung des Einzelnen unter Beachtung des bisherigen Berufsweges und unter Berücksichtigung persönlicher und sozialer Gegebenheiten,
+
+b) Erstellen von Einarbeitungs- und Qualifizierungskonzepten, Unterstützung bei Lernschwierigkeiten,
+
+c) Planen, Organisieren und Durchführen von Qualifizierungsmaßnahmen und Praktika, Einarbeiten neuer Mitarbeiter und Mitarbeiterinnen,
+
+d) Anwenden von Methoden der Unterweisung,
+
+e) Zusammenarbeiten mit zuständigen Stellen, Bildungseinrichtungen, Vorbereiten der Mitarbeiter und Mitarbeiterinnen auf Prüfungen und den Erwerb von Qualifikationsnachweisen;
+
+4. im Qualifikationsschwerpunkt „Arbeitsrecht“ soll die Fähigkeit nachgewiesen werden, bei personellen Einzelmaßnahmen, Veränderungen der Arbeitsorganisation und des Einsatzes von Personal insbesondere arbeits- und sozialrechtliche Bestimmungen, Beteiligungsrechte der Mitarbeitervertretungen und betriebliche Erfordernisse berücksichtigen zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
+
+a) Anwenden des Betriebsverfassungsgesetzes, des Berufsbildungsgesetzes, der Handwerksordnung und des Tarifrechts,
+
+b) Anwenden von Arbeits- und Gesundheitsschutzbestimmungen, des Arbeitszeitgesetzes, des Mutterschutzgesetzes und des Jugendarbeitsschutzgesetzes,
+
+c) Anwenden von Vorschriften des Sozialversicherungsrechts,
+
+d) Anwenden von Rechtsbestimmungen beim Personaleinsatz von Fremdfirmen, insbesondere des Arbeitnehmerüberlassungsgesetzes,
+
+e) Mitwirken beim Beenden von Arbeitsverhältnissen und Erstellen von Zeugnissen.
 
 (3) Zum Nachweis der Befähigung sind zwei Situationsaufgaben schriftlich zu bearbeiten. Die Situationsaufgabe 1 und die Situationsaufgabe 2 sind so zu gestalten, dass die Qualifikationsschwerpunkte nach Absatz 1 mindestens einmal thematisiert werden. Qualifikationsinhalte aus dem Prüfungsteil „Bautechnik“ sind integrativ zu berücksichtigen. Die Prüfungsdauer für die Bearbeitung der Situationsaufgaben beträgt jeweils mindestens eine Stunde, insgesamt jedoch nicht mehr als drei Stunden.
 
@@ -236,7 +320,9 @@ Diese Verordnung tritt am 1. Oktober 2012 in Kraft. Gleichzeitig tritt die Veror
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 1 — (zu § 2 Absatz 2)
+### Anlage 1 — (zu § 2 Absatz 2) Profil des Werkpoliers und der Werkpolierin
+
+(Fundstelle: BGBl. I 2012, 1931)
 
 Das Profil beschreibt die inhaltlichen Standards, die für eine Zulassung zur Prüfung zum Geprüften Polier oder zur Geprüften Polierin erforderlich sind. Der Werkpolier oder die Werkpolierin ist eine erste Ebene der Fortbildung für die gewerblichen Arbeitnehmer und Arbeitnehmerinnen der Bauwirtschaft, sie baut auf der Tätigkeit eines Vorarbeiters oder einer Vorarbeiterin auf und verbindet die Ebene der beruflichen Ausbildung mit der Ebene der Aufstiegsfortbildung, dem Geprüften Polier oder der Geprüften Polierin.
 
@@ -244,17 +330,123 @@ Die Tätigkeiten eines Werkpoliers oder einer Werkpolierin sind die Führung und
 
 Grundlage für die Qualifikation ist die Qualifizierung in den nachfolgend beschriebenen Arbeitsgebieten und Aufgaben:
 
-1. Arbeitsgebiete und Aufgaben Der Werkpolier oder die Werkpolierin hat in verschiedenen Spezialqualifikationen des Hoch- und Tiefbaus insbesondere auf Baustellen oder in Fertigungseinrichtungen die folgenden Aufgaben als Führungskraft unter der Anleitung einer übergeordneten Führungskraft unter Berücksichtigung insbesondere betriebswirtschaftlicher und rechtlicher Rahmenbedingungen wahrzunehmen: a)Planen, Einrichten, Vorhalten und Auflösen der Baustelle oder von Teilen der Baustelle,b)Mitwirken beim Planen, Organisieren, Überwachen und Dokumentieren des Bauprozesses durch Einsatz von Arbeitskräften, Betriebsmitteln und Materialien zur Erstellung einer vertraglich vereinbarten Bauleistung; Zusammenarbeit mit den am Bau Beteiligten,c)Umsetzen des betrieblichen Qualitätsmanagementsystems; Kontrollieren der Qualität von Bauleistungen,d)Durchführen und Sicherstellen der erforderlichen Maßnahmen des Arbeits-, Umwelt- und Gesundheitsschutzes,e)Führen von Mitarbeitern und Mitwirken bei Maßnahmen zur Personalentwicklung,f)Mitwirken bei der Berufsausbildung; Planen, Einrichten, Vorhalten und Auflösen der Baustelle oder von Teilen der Baustelle, Mitwirken beim Planen, Organisieren, Überwachen und Dokumentieren des Bauprozesses durch Einsatz von Arbeitskräften, Betriebsmitteln und Materialien zur Erstellung einer vertraglich vereinbarten Bauleistung; Zusammenarbeit mit den am Bau Beteiligten, Umsetzen des betrieblichen Qualitätsmanagementsystems; Kontrollieren der Qualität von Bauleistungen, Durchführen und Sicherstellen der erforderlichen Maßnahmen des Arbeits-, Umwelt- und Gesundheitsschutzes, Führen von Mitarbeitern und Mitwirken bei Maßnahmen zur Personalentwicklung, Mitwirken bei der Berufsausbildung;
+1. Arbeitsgebiete und Aufgaben
 
-2. Berufliche Qualifikationen Die Beherrschung der Arbeitsgebiete und Aufgaben unter Anleitung einer übergeordneten Führungskraft setzt folgende berufliche Qualifikationen voraus: a)Anwenden von Mess- und Prüfverfahren,b)Ergebnisorientiertes Handeln,c)Effektives Einsetzen von Personal,d)Kommunikationsfähigkeit,e)Erkennen von Planungs-, Prozess- und Systemzusammenhängen,f)Kundenorientierung,g)Befähigung zur Dokumentation,h)Fähigkeit zur Übernahme von Verantwortung,i)Fähigkeit zur Problemlösung und zur Konfliktbewältigung,j)Eigeninitiative und Entscheidungsfähigkeit,k)Mitarbeitermotivation,l)Kritik- und Urteilsfähigkeit,m)Fähigkeit zum selbstständigen Lernen,n)Erkennen von betriebswirtschaftlichen Zusammenhängen; Anwenden von Mess- und Prüfverfahren, Ergebnisorientiertes Handeln, Effektives Einsetzen von Personal, Kommunikationsfähigkeit, Erkennen von Planungs-, Prozess- und Systemzusammenhängen, Kundenorientierung, Befähigung zur Dokumentation, Fähigkeit zur Übernahme von Verantwortung, Fähigkeit zur Problemlösung und zur Konfliktbewältigung, Eigeninitiative und Entscheidungsfähigkeit, Mitarbeitermotivation, Kritik- und Urteilsfähigkeit, Fähigkeit zum selbstständigen Lernen, Erkennen von betriebswirtschaftlichen Zusammenhängen;
+Der Werkpolier oder die Werkpolierin hat in verschiedenen Spezialqualifikationen des Hoch- und Tiefbaus insbesondere auf Baustellen oder in Fertigungseinrichtungen die folgenden Aufgaben als Führungskraft unter der Anleitung einer übergeordneten Führungskraft unter Berücksichtigung insbesondere betriebswirtschaftlicher und rechtlicher Rahmenbedingungen wahrzunehmen:
 
-3. Nachweis der Qualifikationen Die Qualifikationen sind durch ein Zeugnis eines Prüfungsausschusses auf der Grundlage des Regelwerkes der Tarifvertragsparteien des Baugewerbes, durch ein Zeugnis der zuständigen Stellen oder durch eine Bescheinigung insbesondere von Arbeitgebern nachzuweisen. Dabei müssen diese Nachweise die Breite und Tiefe der Qualifikation abbilden.
+a) Planen, Einrichten, Vorhalten und Auflösen der Baustelle oder von Teilen der Baustelle,
 
-### Anlage 2 — (zu den §§ 8 und 9)
+b) Mitwirken beim Planen, Organisieren, Überwachen und Dokumentieren des Bauprozesses durch Einsatz von Arbeitskräften, Betriebsmitteln und Materialien zur Erstellung einer vertraglich vereinbarten Bauleistung; Zusammenarbeit mit den am Bau Beteiligten,
+
+c) Umsetzen des betrieblichen Qualitätsmanagementsystems; Kontrollieren der Qualität von Bauleistungen,
+
+d) Durchführen und Sicherstellen der erforderlichen Maßnahmen des Arbeits-, Umwelt- und Gesundheitsschutzes,
+
+e) Führen von Mitarbeitern und Mitwirken bei Maßnahmen zur Personalentwicklung,
+
+f) Mitwirken bei der Berufsausbildung;
+
+2. Berufliche Qualifikationen
+
+Die Beherrschung der Arbeitsgebiete und Aufgaben unter Anleitung einer übergeordneten Führungskraft setzt folgende berufliche Qualifikationen voraus:
+
+a) Anwenden von Mess- und Prüfverfahren,
+
+b) Ergebnisorientiertes Handeln,
+
+c) Effektives Einsetzen von Personal,
+
+d) Kommunikationsfähigkeit,
+
+e) Erkennen von Planungs-, Prozess- und Systemzusammenhängen,
+
+f) Kundenorientierung,
+
+g) Befähigung zur Dokumentation,
+
+h) Fähigkeit zur Übernahme von Verantwortung,
+
+i) Fähigkeit zur Problemlösung und zur Konfliktbewältigung,
+
+j) Eigeninitiative und Entscheidungsfähigkeit,
+
+k) Mitarbeitermotivation,
+
+l) Kritik- und Urteilsfähigkeit,
+
+m) Fähigkeit zum selbstständigen Lernen,
+
+n) Erkennen von betriebswirtschaftlichen Zusammenhängen;
+
+3. Nachweis der Qualifikationen
+
+Die Qualifikationen sind durch ein Zeugnis eines Prüfungsausschusses auf der Grundlage des Regelwerkes der Tarifvertragsparteien des Baugewerbes, durch ein Zeugnis der zuständigen Stellen oder durch eine Bescheinigung insbesondere von Arbeitgebern nachzuweisen. Dabei müssen diese Nachweise die Breite und Tiefe der Qualifikation abbilden.
+
+### Anlage 2 — (zu den §§ 8 und 9) Bewertungsmaßstab und -schlüssel
+
+(Fundstelle: BGBl. I 2019, 2370 - 2371)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 3 — (zu § 10)
+### Anlage 3 — (zu § 10) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2019, 2371)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -268,13 +460,27 @@ Grundlage für die Qualifikation ist die Qualifizierung in den nachfolgend besch
 
 6. Datum der Ausstellung des Zeugnisses samt Unterschrift der zuständigen Stelle.
 
+Teil B – Zeugnis mit Prüfungsergebnissen:
+
 Alle Angaben des Teils A sowie zusätzlich:
 
-1. zum Prüfungsteil „Baubetrieb“ a)Benennung des Prüfungsteils, die zusammengefasste Bewertung mit Note,b)Benennung der Projektarbeit, der Präsentation und des Fachgesprächs und die Bewertung mit Punkten, Benennung des Prüfungsteils, die zusammengefasste Bewertung mit Note, Benennung der Projektarbeit, der Präsentation und des Fachgesprächs und die Bewertung mit Punkten,
+1. zum Prüfungsteil „Baubetrieb“
 
-2. zum Prüfungsteil „Bautechnik“ a)Benennung des Prüfungsteils unter Angabe des Bereichs „Hochbau“ oder „Tiefbau“ und die Bewertung mit Note,b)Benennung der beiden Situationsaufgaben und die jeweilige Bewertung mit Punkten, Benennung des Prüfungsteils unter Angabe des Bereichs „Hochbau“ oder „Tiefbau“ und die Bewertung mit Note, Benennung der beiden Situationsaufgaben und die jeweilige Bewertung mit Punkten,
+a) Benennung des Prüfungsteils, die zusammengefasste Bewertung mit Note,
 
-3. zum Prüfungsteil „Mitarbeiterführung und Personalmanagement“ a)Benennung des Prüfungsteils „Mitarbeiterführung und Personalmanagement“ und die Bewertung mit Note,b)Benennung der beiden Situationsaufgaben und die jeweilige Bewertung mit Punkten, Benennung des Prüfungsteils „Mitarbeiterführung und Personalmanagement“ und die Bewertung mit Note, Benennung der beiden Situationsaufgaben und die jeweilige Bewertung mit Punkten,
+b) Benennung der Projektarbeit, der Präsentation und des Fachgesprächs und die Bewertung mit Punkten,
+
+2. zum Prüfungsteil „Bautechnik“
+
+a) Benennung des Prüfungsteils unter Angabe des Bereichs „Hochbau“ oder „Tiefbau“ und die Bewertung mit Note,
+
+b) Benennung der beiden Situationsaufgaben und die jeweilige Bewertung mit Punkten,
+
+3. zum Prüfungsteil „Mitarbeiterführung und Personalmanagement“
+
+a) Benennung des Prüfungsteils „Mitarbeiterführung und Personalmanagement“ und die Bewertung mit Note,
+
+b) Benennung der beiden Situationsaufgaben und die jeweilige Bewertung mit Punkten,
 
 4. die errechnete Gesamtpunktzahl für die gesamte Prüfung,
 

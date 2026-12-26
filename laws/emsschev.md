@@ -16,7 +16,13 @@ Auf Grund der §§ 7, 9 Abs. 1 Satz 1 Nr. 2, 3, 4 und 6, Satz 2, Abs. 2 Satz 1 N
 
 1. auf den Wasserflächen in der Emsmündung, die begrenzt werden durch die Küstenlinie bei mittlerem Hochwasser oder die seewärtige Begrenzung der Binnenwasserstraßen, die seewärtige Begrenzung des Küstenmeeres sowie im Osten durch die Verbindungslinie zwischen dem Pilsumer Watt (53 Grad 29' 08" N; 07 Grad 01' 52" O), Borkum (53 Grad 34' 06" N; 06 Grad 45' 31" O) und dem Schnittpunkt mit der seewärtigen Begrenzung des Küstenmeeres (53 Grad 40' 12" N; 06 Grad 35' 00" O),
 
-2. zwischen den Ufern der nachstehend bezeichneten Teile der angrenzenden Binnenwasserstraßen:a)Ems bis zu der bei der Hafeneinfahrt nach Papenburg über die Ems gehenden Verbindungslinie zwischen dem Diemer Schöpfwerk und dem Deichdurchlaß bei Halte; b)Leda bis zur Einfahrt in den Vorhafen der Seeschleuse von Leer. Ems bis zu der bei der Hafeneinfahrt nach Papenburg über die Ems gehenden Verbindungslinie zwischen dem Diemer Schöpfwerk und dem Deichdurchlaß bei Halte; Leda bis zur Einfahrt in den Vorhafen der Seeschleuse von Leer.
+2. zwischen den Ufern der nachstehend bezeichneten Teile der angrenzenden Binnenwasserstraßen:
+
+a) Ems bis zu der bei der Hafeneinfahrt nach Papenburg über die Ems gehenden Verbindungslinie zwischen dem Diemer Schöpfwerk und dem Deichdurchlaß bei Halte;
+
+b) Leda bis zur Einfahrt in den Vorhafen der Seeschleuse von Leer.
+
+Diese Wasserflächen sind Seeschiffahrtsstraßen.
 
 (2) Diese Verordnung und die Schiffahrtsordnung Emsmündung finden ferner auf den bundeseigenen Schiffahrtsanlagen, den dem Verkehr auf den Bundeswasserstraßen dienenden Grundstücken und im Schutz- und Sicherheitshafen Borkum Anwendung.
 
@@ -26,7 +32,9 @@ Auf Grund der §§ 7, 9 Abs. 1 Satz 1 Nr. 2, 3, 4 und 6, Satz 2, Abs. 2 Satz 1 N
 
 Ergänzend zu Artikel 1 der Schiffahrtsordnung Emsmündung sind im Sinne dieser Verordnung:
 
-1. Binnenschiffe Fahrzeuge, denen eine Fahrtauglichkeitsbescheinigung nach der Binnenschiffsuntersuchungsordnung vom 21. September 2018 (BGBl. I S. 1398) in der jeweils geltenden Fassung erteilt worden ist sowie Binnenfahrzeuge unter ausländischer Flagge,
+1. Binnenschiffe
+
+Fahrzeuge, denen eine Fahrtauglichkeitsbescheinigung nach der Binnenschiffsuntersuchungsordnung vom 21. September 2018 (BGBl. I S. 1398) in der jeweils geltenden Fassung erteilt worden ist sowie Binnenfahrzeuge unter ausländischer Flagge,
 
 2. Flammpunkt im Sinne des Artikels 21 Abs. 1 Nr. 2, 3, Abs. 2 Satz 2 der Schiffahrtsordnung Emsmündung die in Grad Celsius ausgedrückte niedrigste Temperatur, bei der sich entflammbare Dämpfe in solcher Menge entwickeln, daß sie entzündet werden können. Die in der Schiffahrtsordnung Emsmündung angegebenen Werte gelten für Versuche mit geschlossenem Tiegel, die in zugelassenen Prüfgeräten ermittelt werden.
 
@@ -58,7 +66,103 @@ Ergänzend zu Artikel 1 der Schiffahrtsordnung Emsmündung sind im Sinne dieser 
 
 (1) Ergänzend zu Artikel 2 Abs. 1 der Schiffahrtsordnung Emsmündung können im Anwendungsbereich dieser Verordnung folgende Schiffahrtszeichen verwendet werden:
 
-1. Geschwindigkeitsbeschränkung vor Stellen mit Badebetrieb Verbot, vor Stellen mit erkennbarem Badebetrieb außerhalb des Fahrwassers in einem Abstand von weniger als 300 m von der jeweiligen Wasserlinie des Ufers mit einer Geschwindigkeit von mehr als 8 km (4,3 sm) in der Stunde (Fahrt durch das Wasser) zu fahren: Stangen mit einem gelben liegenden Kreuz.
+1. Geschwindigkeitsbeschränkung vor Stellen mit Badebetrieb
+
+Verbot, vor Stellen mit erkennbarem Badebetrieb außerhalb des Fahrwassers in einem Abstand von weniger als 300 m von der jeweiligen Wasserlinie des Ufers mit einer Geschwindigkeit von mehr als 8 km (4,3 sm) in der Stunde (Fahrt durch das Wasser) zu fahren:
+
+Stangen mit einem gelben liegenden Kreuz.
+
+(Inhalt: Nicht darstellbare Abbildung, Fundstelle: BGBl. I 1989, 1584)
+
+2. Gesperrte Wasserflächen
+
+a) Fahrverbot für Maschinenfahrzeuge
+
+Verbot für Maschinenfahrzeuge, die wegen Badebetriebs gesperrten Wasserflächen zu befahren.
+
+| Farbe: | bei Tonne |
+| --- | --- |
+|  | weiß mit einem - von oben gesehen -rechtwinkligen gelben Kreuz |
+|  | bei Stange |
+|  | weiß mit einem breiten gelben Band |
+| Form: | Faßtonne, Kugeltonne oder Stange |
+| Toppzeichen: | Für Maschinenfahrzeuge geöffnete Durchfahrtsschneisen können durch zusätzliche weiße Flaggen als Toppzeichen gekennzeichnet werden. |
+
+(Inhalt: Nicht darstellbare Abbildungen, Fundstelle: BGBl. I 1989, 1585)
+
+b) Sperrgebiete (zusätzlich zum Schiffahrtszeichen E.5 des Anhangs 1 zur Schiffahrtsordnung Emsmündung)
+
+Verbot, die gesperrte Wasserfläche zu befahren - mit Ausnahme der berechtigten Fahrzeuge.
+
+| Farbe: | bei Faßtonne und Leuchttonne gelb mit einem - von oben gesehen - rechtwinkligen roten Kreuz bei Spierentonne und Stange gelb mit einem breiten roten Band |
+| --- | --- |
+| Form: | Faßtonne, Leuchttonne, Spierentonne oder Stange |
+| Beschriftung: | Nur auf Faßtonne und Leuchttonne mit schwarzen Buchstaben "Sperrgebiet" oder "Sperr-G." |
+| Toppzeichen (wenn vorhanden): |  |
+|  | gelbes liegendes Kreuz. Spierentonnen und Stangen sind immer mit Toppzeichen zu versehen. |
+| Feuer (wenn vorhanden): |  |
+| Farbe: | gelb |
+| Kennung: | /Fl/Blz., Oc(2)/Ubr.(2) oder Oc(3)/Ubr.(3) |
+
+(Inhalt: Nicht darstellbare Abbildungen, Fundstelle: BGBl. I 1989, 1585)
+
+3. Durchfahren von Brücken
+
+Verbot, die Brückenöffnung außerhalb des durch die beiden Tafeln begrenzten Raumes zu durchfahren (das Verbot gilt nicht für kleine Fahrzeuge von weniger als 12 m Länge)
+
+zwei quadratische, auf der Spitze stehende rot-weiße Tafeln.
+
+(Inhalt: Nicht darstellbare Abbildung, Fundstelle: BGBl. I 1989, 1585)
+
+4. Durchfahren beweglicher Brücken und Einfahren in Schleusen und Ausfahren sowie der Zufahrten zu ihnen
+
+a) Durchfahren/Einfahren verboten (Brücken/Schleuse geschlossen)
+
+ohne Einschränkungen:
+
+zwei feste rote Lichter nebeneinander;
+
+die Freigabe wird vorbereitet:
+
+ein festes rotes Licht;
+
+die Anlage (Brücke/Schleuse) kann unter Beachtung der Vorfahrt des Gegenverkehrs nach Artikel 18 Abs. 3 der Schiffahrtsordnung Emsmündung von Fahrzeugen durchfahren werden, für die die Durchfahrtshöhe mit Sicherheit ausreicht:
+
+zusätzlich ein festes weißes Licht über dem linken roten Licht.
+
+(Inhalt: Nicht darstellbare Abbildungen, Fundstelle: BGBl. I 1989, 1586)
+
+b) Durchfahren/Einfahren
+
+(Brücke/Schleuse geöffnet)
+
+Gegenverkehr gesperrt:
+
+zwei feste grüne Lichter nebeneinander;
+
+Gegenverkehr, Vorfahrt nach Artikel 18 Abs. 3 der Schiffahrtsordnung Emsmündung beachten:
+
+zusätzlich ein festes weißes Licht über dem linken grünen Licht.
+
+(Inhalt: Nicht darstellbare Abbildungen, Fundstelle: BGBl. I 1989, 1586)
+
+c) Ausfahren aus Schleusen
+
+Ausfahren verboten:
+
+ein festes rotes Licht;
+
+Ausfahren:
+
+ein festes grünes Licht.
+
+(Inhalt: Nicht darstellbare Abbildungen, Fundstelle: BGBl. I 1989, 1586)
+
+d) Die Anlage ist für die Schiffahrt gesperrt
+
+zwei feste rote Lichter übereinander.
+
+(Inhalt: Nicht darstellbare Abbildung, Fundstelle: BGBl. I 1989, 1586)
 
 (2) Die durch Gebots- und Verbotszeichen nach Absatz 1 getroffenen Anordnungen sind zu befolgen.
 
@@ -222,6 +326,8 @@ Die Strom- und Schiffahrtspolizeibehörden können von den Vorschriften dieser V
 
 2. nach den §§ 14 und 15 Abs. 1 und 2
 
+wird auf die Generaldirektion Wasserstraßen und Schifffahrt übertragen.
+
 ### § 16
 
 -
@@ -232,6 +338,21 @@ Diese Verordnung tritt am 1. Oktober 1989 in Kraft.
 
 ### Schlußformel
 
-### Anlage — (zu § 3 Absatz 4)
+Der Bundesminister für Verkehr
+
+### Anlage — (zu § 3 Absatz 4) Liste der berauschenden Mittel und Substanzen
+
+(Fundstelle: BGBl. 2024 I Nr. 286, S. 28)
+
+| Mittel | Substanz |
+| --- | --- |
+| Heroin | Morphin |
+| Morphin | Morphin |
+| Kokain | Benzoylecgonin |
+| Amfetamine | Amfetamin |
+| Designer Amfetamine | Methylendioxyamfetamin (MDA) |
+| Methylendioxyethylamfetamin (MDE) |  |
+| Methylendioxymetamfetamin (MDAE) |  |
+| Metamfetamin | Metamfetamin |
 
 Zum gesicherten Nachweis auf das Vorhandensein der in der Tabelle genannten Substanzen im Blut gelten die jeweils aktuellen Empfehlungen der Grenzwertkommission beim Bundesministerium für Digitales und Verkehr für den Bereich des Straßenverkehrs.

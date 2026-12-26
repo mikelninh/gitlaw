@@ -2,7 +2,8 @@
 
 **Abkürzung:** ArbGG
 **Ausfertigungsdatum:** 1953-09-03
-**Stand:** Neugefasst durch Bek. v. 2.7.1979 I 853, 1036;
+**Stand:** zuletzt geändert durch Art. 11 G v. 22.10.2026 I Nr. 321
+**Hinweis:** Neugefasst durch Bek. v. 2.7.1979 I 853, 1036;; Mittelbare Änderung durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten war
 
 ---
 
@@ -20,9 +21,25 @@ Die Gerichtsbarkeit in Arbeitssachen - §§ 2 bis 3 - wird ausgeübt durch die A
 
 2. bürgerliche Rechtsstreitigkeiten zwischen tariffähigen Parteien oder zwischen diesen und Dritten aus unerlaubten Handlungen, soweit es sich um Maßnahmen zum Zwecke des Arbeitskampfs oder um Fragen der Vereinigungsfreiheit einschließlich des hiermit im Zusammenhang stehenden Betätigungsrechts der Vereinigungen handelt;
 
-3. bürgerliche Rechtsstreitigkeiten zwischen Arbeitnehmern und Arbeitgeberna)aus dem Arbeitsverhältnis;b)über das Bestehen oder Nichtbestehen eines Arbeitsverhältnisses;c)aus Verhandlungen über die Eingehung eines Arbeitsverhältnisses und aus dessen Nachwirkungen;d)aus unerlaubten Handlungen, soweit diese mit dem Arbeitsverhältnis im Zusammenhang stehen;e)über Arbeitspapiere; aus dem Arbeitsverhältnis; über das Bestehen oder Nichtbestehen eines Arbeitsverhältnisses; aus Verhandlungen über die Eingehung eines Arbeitsverhältnisses und aus dessen Nachwirkungen; aus unerlaubten Handlungen, soweit diese mit dem Arbeitsverhältnis im Zusammenhang stehen; über Arbeitspapiere;
+3. bürgerliche Rechtsstreitigkeiten zwischen Arbeitnehmern und Arbeitgebern
 
-4. bürgerliche Rechtsstreitigkeiten zwischen Arbeitnehmern oder ihren Hinterbliebenen unda)Arbeitgebern über Ansprüche, die mit dem Arbeitsverhältnis in rechtlichem oder unmittelbar wirtschaftlichem Zusammenhang stehen;b)gemeinsamen Einrichtungen der Tarifvertragsparteien oder Sozialeinrichtungen des privaten Rechts oder Versorgungseinrichtungen, soweit Letztere reine Beitragszusagen nach § 1 Absatz 2 Nummer 2a des Betriebsrentengesetzes durchführen, über Ansprüche aus dem Arbeitsverhältnis oder Ansprüche, die mit dem Arbeitsverhältnis in rechtlichem oder unmittelbar wirtschaftlichem Zusammenhang stehen, Arbeitgebern über Ansprüche, die mit dem Arbeitsverhältnis in rechtlichem oder unmittelbar wirtschaftlichem Zusammenhang stehen; gemeinsamen Einrichtungen der Tarifvertragsparteien oder Sozialeinrichtungen des privaten Rechts oder Versorgungseinrichtungen, soweit Letztere reine Beitragszusagen nach § 1 Absatz 2 Nummer 2a des Betriebsrentengesetzes durchführen, über Ansprüche aus dem Arbeitsverhältnis oder Ansprüche, die mit dem Arbeitsverhältnis in rechtlichem oder unmittelbar wirtschaftlichem Zusammenhang stehen, soweit nicht die ausschließliche Zuständigkeit eines anderen Gerichts gegeben ist;
+a) aus dem Arbeitsverhältnis;
+
+b) über das Bestehen oder Nichtbestehen eines Arbeitsverhältnisses;
+
+c) aus Verhandlungen über die Eingehung eines Arbeitsverhältnisses und aus dessen Nachwirkungen;
+
+d) aus unerlaubten Handlungen, soweit diese mit dem Arbeitsverhältnis im Zusammenhang stehen;
+
+e) über Arbeitspapiere;
+
+4. bürgerliche Rechtsstreitigkeiten zwischen Arbeitnehmern oder ihren Hinterbliebenen und
+
+a) Arbeitgebern über Ansprüche, die mit dem Arbeitsverhältnis in rechtlichem oder unmittelbar wirtschaftlichem Zusammenhang stehen;
+
+b) gemeinsamen Einrichtungen der Tarifvertragsparteien oder Sozialeinrichtungen des privaten Rechts oder Versorgungseinrichtungen, soweit Letztere reine Beitragszusagen nach § 1 Absatz 2 Nummer 2a des Betriebsrentengesetzes durchführen, über Ansprüche aus dem Arbeitsverhältnis oder Ansprüche, die mit dem Arbeitsverhältnis in rechtlichem oder unmittelbar wirtschaftlichem Zusammenhang stehen,
+
+soweit nicht die ausschließliche Zuständigkeit eines anderen Gerichts gegeben ist;
 
 5. bürgerliche Rechtsstreitigkeiten zwischen Arbeitnehmern oder ihren Hinterbliebenen und dem Träger der Insolvenzsicherung über Ansprüche auf Leistungen der Insolvenzsicherung nach dem Vierten Abschnitt des Ersten Teils des Gesetzes zur Verbesserung der betrieblichen Altersversorgung;
 
@@ -78,7 +95,7 @@ b) die als Urheberrechtsstreitsachen aus Arbeitsverhältnissen ausschließlich A
 
 4. die Entscheidung über die Tariffähigkeit und die Tarifzuständigkeit einer Vereinigung;
 
-5. die Entscheidung über die Wirksamkeit einer Allgemeinverbindlicherklärung nach § 5 des Tarifvertragsgesetzes, einer Rechtsverordnung nach § 7 oder § 7a des Arbeitnehmer-Entsendegesetzes und einer Rechtsverordnung nach § 3a des Arbeitnehmerüberlassungsgesetzes;
+5. die Entscheidung über die Wirksamkeit einer Allgemeinverbindlicherklärung nach § 5 des Tarifvertragsgesetzes, einer Rechtsverordnung nach § 7 oder § 7a des Arbeitnehmer-Entsendegesetzes, einer Rechtsverordnung nach § 3a des Arbeitnehmerüberlassungsgesetzes und einer Rechtsverordnung nach § 5 des Bundestariftreuegesetzes;
 
 6. die Entscheidung über den nach § 4a Absatz 2 Satz 2 des Tarifvertragsgesetzes im Betrieb anwendbaren Tarifvertrag.
 
@@ -106,8 +123,7 @@ In den Fällen des § 2 Abs. 1 und 2 kann die Arbeitsgerichtsbarkeit nach Maßga
 
 (2) (weggefallen)
 
-### § 6a — Allgemeine Vorschriften über das Präsidium und die
-Geschäftsverteilung
+### § 6a — Allgemeine Vorschriften über das Präsidium und die Geschäftsverteilung
 
 Für die Gerichte für Arbeitssachen gelten die Vorschriften des Zweiten Titels des Gerichtsverfassungsgesetzes nach Maßgabe der folgenden Vorschriften entsprechend:
 
@@ -149,6 +165,8 @@ Für die Gerichte für Arbeitssachen gelten die Vorschriften des Zweiten Titels 
 
 2. § 193 Absatz 1 des Gerichtsverfassungsgesetzes keine Anwendung für die erstmalige gemeinsame Beratung und Abstimmung mit den ehrenamtlichen Richterinnen und Richtern bei einer Entscheidung aufgrund mündlicher Verhandlung.
 
+Die Vorschriften des Siebzehnten Titels des Gerichtsverfassungsgesetzes sind mit der Maßgabe entsprechend anzuwenden, dass an die Stelle des Oberlandesgerichts das Landesarbeitsgericht, an die Stelle des Bundesgerichtshofs das Bundesarbeitsgericht und an die Stelle der Zivilprozessordnung das Arbeitsgerichtsgesetz tritt.
+
 (3) Die Vorschriften über die Wahrnehmung der Geschäfte bei den ordentlichen Gerichten durch Rechtspfleger gelten in allen Rechtszügen entsprechend. Als Rechtspfleger können nur Beamte bestellt werden, die die Rechtspflegerprüfung oder die Prüfung für den gehobenen Dienst bei der Arbeitsgerichtsbarkeit bestanden haben.
 
 (4) Zeugen und Sachverständige erhalten eine Entschädigung oder Vergütung nach dem Justizvergütungs- und -entschädigungsgesetz.
@@ -174,6 +192,8 @@ Parteifähig im arbeitsgerichtlichen Verfahren sind auch Gewerkschaften und Vere
 4. Gewerkschaften und Vereinigungen von Arbeitgebern sowie Zusammenschlüsse solcher Verbände für ihre Mitglieder oder für andere Verbände oder Zusammenschlüsse mit vergleichbarer Ausrichtung und deren Mitglieder,
 
 5. juristische Personen, deren Anteile sämtlich im wirtschaftlichen Eigentum einer der in Nummer 4 bezeichneten Organisationen stehen, wenn die juristische Person ausschließlich die Rechtsberatung und Prozessvertretung dieser Organisation und ihrer Mitglieder oder anderer Verbände oder Zusammenschlüsse mit vergleichbarer Ausrichtung und deren Mitglieder entsprechend deren Satzung durchführt, und wenn die Organisation für die Tätigkeit der Bevollmächtigten haftet.
+
+Bevollmächtigte, die keine natürlichen Personen sind, handeln durch ihre Organe und mit der Prozessvertretung beauftragten Vertreter.
 
 (3) Das Gericht weist Bevollmächtigte, die nicht nach Maßgabe des Absatzes 2 vertretungsbefugt sind, durch unanfechtbaren Beschluss zurück. Prozesshandlungen eines nicht vertretungsbefugten Bevollmächtigten und Zustellungen oder Mitteilungen an diesen Bevollmächtigten sind bis zu seiner Zurückweisung wirksam. Das Gericht kann den in Absatz 2 Satz 2 Nr. 1 bis 3 bezeichneten Bevollmächtigten durch unanfechtbaren Beschluss die weitere Vertretung untersagen, wenn sie nicht in der Lage sind, das Sach- und Streitverhältnis sachgerecht darzustellen.
 
@@ -290,6 +310,8 @@ Die Vorschriften des Buches 11 der Zivilprozessordnung über die justizielle Zus
 2. wer wegen einer Tat angeklagt ist, die den Verlust der Fähigkeit zur Bekleidung öffentlicher Ämter zur Folge haben kann;
 
 3. wer das Wahlrecht zum Deutschen Bundestag nicht besitzt.
+
+Personen, die in Vermögensverfall geraten sind, sollen nicht als ehrenamtliche Richter berufen werden.
 
 (3) Beamte und Angestellte eines Gerichts für Arbeitssachen dürfen nicht als ehrenamtliche Richter berufen werden.
 
@@ -515,6 +537,8 @@ Die ehrenamtlichen Richter sollen zu den Sitzungen nach der Reihenfolge einer Li
 
 5. sonstige bundeseinheitliche Übermittlungswege, die durch Rechtsverordnung der Bundesregierung mit Zustimmung des Bundesrates festgelegt werden, bei denen die Authentizität und Integrität der Daten sowie die Barrierefreiheit gewährleistet sind.
 
+Das Nähere zu den Übermittlungswegen gemäß Satz 1 Nummer 2 bis 4 regelt die Rechtsverordnung nach Absatz 2 Satz 2.
+
 (5) Ein elektronisches Dokument ist eingegangen, sobald es auf der für den Empfang bestimmten Einrichtung des Gerichts gespeichert ist. Dem Absender ist eine automatisierte Bestätigung über den Zeitpunkt des Eingangs zu erteilen.
 
 (6) Ist ein elektronisches Dokument für das Gericht zur Bearbeitung nicht geeignet, ist dies dem Absender unter Hinweis auf die Unwirksamkeit des Eingangs unverzüglich mitzuteilen. Das Dokument gilt als zum Zeitpunkt der früheren Einreichung eingegangen, sofern der Absender es unverzüglich in einer für das Gericht zur Bearbeitung geeigneten Form nachreicht und glaubhaft macht, dass es mit dem zuerst eingereichten Dokument inhaltlich übereinstimmt.
@@ -568,6 +592,8 @@ Ist eine empfangsbedürftige Willenserklärung, die der schriftlichen oder elekt
 1. bürgerliche Rechtsstreitigkeiten zwischen Arbeitnehmern und Arbeitgebern aus einem Arbeitsverhältnis und aus Verhandlungen über die Eingehung eines Arbeitsverhältnisses, das sich nach einem Tarifvertrag bestimmt,
 
 2. bürgerliche Rechtsstreitigkeiten aus dem Verhältnis einer gemeinsamen Einrichtung der Tarifvertragsparteien zu den Arbeitnehmern oder Arbeitgebern.
+
+Im Geltungsbereich eines Tarifvertrags nach Satz 1 Nr. 1 gelten die tarifvertraglichen Bestimmungen über das örtlich zuständige Arbeitsgericht zwischen nicht tarifgebundenen Arbeitgebern und Arbeitnehmern, wenn die Anwendung des gesamten Tarifvertrags zwischen ihnen vereinbart ist. Die in § 38 Abs. 2 und 3 der Zivilprozeßordnung vorgesehenen Beschränkungen finden keine Anwendung.
 
 ### § 48a
 
@@ -679,6 +705,8 @@ Die Verhandlungen vor dem erkennenden Gericht einschließlich der Beweisaufnahme
 
 5. die Einholung eines schriftlichen Sachverständigengutachtens.
 
+Anordnungen nach Nummer 1 bis 3 und 5 können vor der streitigen Verhandlung ausgeführt werden.
+
 ### § 56 — Vorbereitung der streitigen Verhandlung
 
 (1) Der Vorsitzende hat die streitige Verhandlung so vorzubereiten, daß sie möglichst in einem Termin zu Ende geführt werden kann. Zu diesem Zweck soll er, soweit es sachdienlich erscheint, insbesondere
@@ -690,6 +718,8 @@ Die Verhandlungen vor dem erkennenden Gericht einschließlich der Beweisaufnahme
 3. das persönliche Erscheinen der Parteien anordnen;
 
 4. Zeugen, auf die sich eine Partei bezogen hat, und Sachverständige zur mündlichen Verhandlung laden sowie eine Anordnung nach § 378 der Zivilprozeßordnung treffen.
+
+Von diesen Maßnahmen sind die Parteien zu benachrichtigen.
 
 (2) Angriffs- und Verteidigungsmittel, die erst nach Ablauf einer nach Absatz 1 Satz 2 Nr. 1 gesetzten Frist vorgebracht werden, sind nur zuzulassen, wenn nach der freien Überzeugung des Gerichts ihre Zulassung die Erledigung des Rechtsstreits nicht verzögern würde oder wenn die Partei die Verspätung genügend entschuldigt. Die Parteien sind über die Folgen der Versäumung der nach Absatz 1 Satz 2 Nr. 1 gesetzten Frist zu belehren.
 
@@ -707,7 +737,7 @@ Die Verhandlungen vor dem erkennenden Gericht einschließlich der Beweisaufnahme
 
 (3) Insbesondere über die Zahl der in einem Arbeitsverhältnis stehenden Mitglieder oder das Vertretensein einer Gewerkschaft in einem Betrieb kann Beweis auch durch die Vorlegung öffentlicher Urkunden angetreten werden.
 
-(4) Der Vorsitzende kann auf Antrag oder von Amts wegen die Beweisaufnahmeper Bild- und Tonübertragung gestatten. Das Antragsrechtsteht den Verfahrensbeteiligten, Zeugen und Sachverständigen zu. § 50a Absatz 1, 3 und 4 gilt entsprechend. Satz 1 gilt nichtfür den Beweis durch Urkunden.
+(4) Der Vorsitzende kann auf Antrag oder von Amts wegen die Beweisaufnahme per Bild- und Tonübertragung gestatten. Das Antragsrecht steht den Verfahrensbeteiligten, Zeugen und Sachverständigen zu. § 50a Absatz 1, 3 und 4 gilt entsprechend. Satz 1 gilt nicht für den Beweis durch Urkunden.
 
 (5) § 375 Absatz 1 Nummer 2 und 3 der Zivilprozessordnung ist entsprechend anzuwenden für den Fall, dass eine Zeugenvernehmung nach § 58 Absatz 4 nicht stattfindet. § 479 Absatz 1 der Zivilprozessordnung ist entsprechend anzuwenden für den Fall, dass die Leistung des Eides nach § 58 Absatz 4 nicht stattfindet. § 411 Absatz 3 der Zivilprozessordnung ist mit der Maßgabe anzuwenden, dass das Erscheinen des Sachverständigen auch als Teilnahme per Bild- und Tonübertragung nach § 50a gestattet werden kann. § 492 Absatz 3 der Zivilprozessordnung ist mit der Maßgabe anzuwenden, dass für den Erörterungstermin § 50a entsprechend gilt.
 
@@ -763,6 +793,8 @@ Gegen ein Versäumnisurteil kann eine Partei, gegen die das Urteil ergangen ist,
 
 (2) Im übrigen finden auf die Zwangsvollstreckung einschließlich des Arrests und der einstweiligen Verfügung die Vorschriften des Achten Buchs der Zivilprozeßordnung Anwendung. Die Entscheidung über den Antrag auf Erlaß einer einstweiligen Verfügung kann in dringenden Fällen, auch dann, wenn der Antrag zurückzuweisen ist, ohne mündliche Verhandlung ergehen. Eine in das Schutzschriftenregister nach § 945a Absatz 1 der Zivilprozessordnung eingestellte Schutzschrift gilt auch als bei allen Arbeitsgerichten der Länder eingereicht.
 
+(3) Die §§ 752a und 753a der Zivilprozessordnung sind mit der Maßgabe anzuwenden, dass an die Stelle der in § 79 Absatz 2 Satz 1 und 2 Nummer 3 und 4 der Zivilprozessordnung Genannten die in § 11 Absatz 2 Satz 1 und 2 Nummer 3 bis 5 Genannten treten.
+
 ### § 63 — Übermittlung von Urteilen in Tarifvertragssachen
 
 Rechtskräftige Urteile, die in bürgerlichen Rechtsstreitigkeiten zwischen Tarifvertragsparteien aus dem Tarifvertrag oder über das Bestehen oder Nichtbestehen des Tarifvertrags ergangen sind, sind alsbald der zuständigen obersten Landesbehörde und dem Bundesministerium für Arbeit und Soziales in vollständiger Form abschriftlich zu übersenden oder elektronisch zu übermitteln. Ist die zuständige oberste Landesbehörde die Landesjustizverwaltung, so sind die Urteilsabschriften oder das Urteil in elektronischer Form auch der obersten Arbeitsbehörde des Landes zu übermitteln.
@@ -787,7 +819,13 @@ d) wenn es sich um ein Versäumnisurteil handelt, gegen das der Einspruch an sic
 
 1. die Rechtssache grundsätzliche Bedeutung hat,
 
-2. die Rechtssache Rechtsstreitigkeiten betriffta)zwischen Tarifvertragsparteien aus Tarifverträgen oder über das Bestehen oder Nichtbestehen von Tarifverträgen,b)über die Auslegung eines Tarifvertrags, dessen Geltungsbereich sich über den Bezirk eines Arbeitsgerichts hinaus erstreckt, oderc)zwischen tariffähigen Parteien oder zwischen diesen und Dritten aus unerlaubten Handlungen, soweit es sich um Maßnahmen zum Zwecke des Arbeitskampfs oder um Fragen der Vereinigungsfreiheit einschließlich des hiermit im Zusammenhang stehenden Betätigungsrechts der Vereinigungen handelt, oder zwischen Tarifvertragsparteien aus Tarifverträgen oder über das Bestehen oder Nichtbestehen von Tarifverträgen, über die Auslegung eines Tarifvertrags, dessen Geltungsbereich sich über den Bezirk eines Arbeitsgerichts hinaus erstreckt, oder zwischen tariffähigen Parteien oder zwischen diesen und Dritten aus unerlaubten Handlungen, soweit es sich um Maßnahmen zum Zwecke des Arbeitskampfs oder um Fragen der Vereinigungsfreiheit einschließlich des hiermit im Zusammenhang stehenden Betätigungsrechts der Vereinigungen handelt, oder
+2. die Rechtssache Rechtsstreitigkeiten betrifft
+
+a) zwischen Tarifvertragsparteien aus Tarifverträgen oder über das Bestehen oder Nichtbestehen von Tarifverträgen,
+
+b) über die Auslegung eines Tarifvertrags, dessen Geltungsbereich sich über den Bezirk eines Arbeitsgerichts hinaus erstreckt, oder
+
+c) zwischen tariffähigen Parteien oder zwischen diesen und Dritten aus unerlaubten Handlungen, soweit es sich um Maßnahmen zum Zwecke des Arbeitskampfs oder um Fragen der Vereinigungsfreiheit einschließlich des hiermit im Zusammenhang stehenden Betätigungsrechts der Vereinigungen handelt, oder
 
 3. das Arbeitsgericht in der Auslegung einer Rechtsvorschrift von einem ihm im Verfahren vorgelegten Urteil, das für oder gegen eine Partei des Rechtsstreits ergangen ist, oder von einem Urteil des im Rechtszug übergeordneten Landesarbeitsgerichts abweicht und die Entscheidung auf dieser Abweichung beruht.
 
@@ -927,6 +965,8 @@ Wegen eines Mangels im Verfahren des Arbeitsgerichts ist die Zurückverweisung u
 
 3. zwischen tariffähigen Parteien oder zwischen diesen und Dritten aus unerlaubten Handlungen, soweit es sich um Maßnahmen zum Zwecke des Arbeitskampfs oder um Fragen der Vereinigungsfreiheit einschließlich des hiermit im Zusammenhang stehenden Betätigungsrechts der Vereinigungen handelt.
 
+Das Bundesarbeitsgericht ist an die Zulassung gebunden. Die Ablehnung der Zulassung ist unanfechtbar.
+
 (3) Lehnt das Arbeitsgericht den Antrag auf Zulassung der Revision durch Beschluß ab, so beginnt mit der Zustellung dieser Entscheidung der Lauf der Berufungsfrist von neuem, sofern der Antrag in der gesetzlichen Form und Frist gestellt und die Zustimmungserklärung beigefügt war. Läßt das Arbeitsgericht die Revision durch Beschluß zu, so beginnt mit der Zustellung dieser Entscheidung der Lauf der Revisionsfrist.
 
 (4) Die Revision kann nicht auf Mängel des Verfahrens gestützt werden.
@@ -939,8 +979,7 @@ Wegen eines Mangels im Verfahren des Arbeitsgerichts ist die Zurückverweisung u
 
 Gegen den Beschluss des Landesarbeitsgerichts, der die Berufung als unzulässig verwirft, findet die Revisionsbeschwerde statt, wenn das Landesarbeitsgericht sie in dem Beschluss oder das Bundesarbeitsgericht sie zugelassen hat. Für die Zulassung der Revisionsbeschwerde gelten § 72 Absatz 2 und § 72a entsprechend. Über die Nichtzulassungsbeschwerde und die Revisionsbeschwerde entscheidet das Bundesarbeitsgericht ohne Hinzuziehung der ehrenamtlichen Richter. Die Vorschriften der Zivilprozessordnung über die Rechtsbeschwerde gelten entsprechend.
 
-## Vierter Unterabschnitt: Beschwerdeverfahren, Abhilfe bei Verletzung des
-Anspruchs auf rechtliches Gehör
+## Vierter Unterabschnitt: Beschwerdeverfahren, Abhilfe bei Verletzung des Anspruchs auf rechtliches Gehör
 
 ### § 78 — Beschwerdeverfahren
 
@@ -953,6 +992,8 @@ Hinsichtlich der Beschwerde gegen Entscheidungen der Arbeitsgerichte oder ihrer 
 1. ein Rechtsmittel oder ein anderer Rechtsbehelf gegen die Entscheidung nicht gegeben ist und
 
 2. das Gericht den Anspruch dieser Partei auf rechtliches Gehör in entscheidungserheblicher Weise verletzt hat.
+
+Gegen eine der Endentscheidung vorausgehende Entscheidung findet die Rüge nicht statt.
 
 (2) Die Rüge ist innerhalb einer Notfrist von zwei Wochen nach Kenntnis von der Verletzung des rechtlichen Gehörs zu erheben; der Zeitpunkt der Kenntniserlangung ist glaubhaft zu machen. Nach Ablauf eines Jahres seit Bekanntgabe der angegriffenen Entscheidung kann die Rüge nicht mehr erhoben werden. Formlos mitgeteilte Entscheidungen gelten mit dem vierten Tage nach Aufgabe zur Post als bekannt gegeben. Die Rüge ist schriftlich bei dem Gericht zu erheben, dessen Entscheidung angegriffen wird. Die Rüge muss die angegriffene Entscheidung bezeichnen und das Vorliegen der in Absatz 1 Satz 1 Nr. 2 genannten Voraussetzungen darlegen.
 
@@ -968,8 +1009,7 @@ Hinsichtlich der Beschwerde gegen Entscheidungen der Arbeitsgerichte oder ihrer 
 
 (8) Auf das Beschlussverfahren finden die Absätze 1 bis 7 entsprechende Anwendung.
 
-## Fünfter Unterabschnitt: Wiederaufnahme des
-Verfahrens
+## Fünfter Unterabschnitt: Wiederaufnahme des Verfahrens
 
 ### § 79
 
@@ -1095,8 +1135,7 @@ Das Gericht entscheidet nach seiner freien, aus dem Gesamtergebnis des Verfahren
 
 Die Nichtzulassung der Rechtsbeschwerde durch das Landesarbeitsgericht kann selbständig durch Beschwerde angefochten werden. § 72a Abs. 2 bis 7 ist entsprechend anzuwenden.
 
-### § 92b — Sofortige Beschwerde wegen verspäteter Absetzung der
-Beschwerdeentscheidung
+### § 92b — Sofortige Beschwerde wegen verspäteter Absetzung der Beschwerdeentscheidung
 
 Der Beschluss eines Landesarbeitsgerichts nach § 91 kann durch sofortige Beschwerde angefochten werden, wenn er nicht binnen fünf Monaten nach der Verkündung vollständig abgefasst und mit den Unterschriften sämtlicher Mitglieder der Kammer versehen der Geschäftsstelle übergeben worden ist. § 72b Abs. 2 bis 5 gilt entsprechend. § 92a findet keine Anwendung.
 
@@ -1130,8 +1169,7 @@ Die Rechtsbeschwerdeschrift und die Rechtsbeschwerdebegründung werden den Betei
 
 (2) § 76 Abs. 2 Satz 2, 3, Abs. 3 bis 6 ist entsprechend anzuwenden.
 
-## Vierter Unterabschnitt: Beschlußverfahren in
-besonderen Fällen
+## Vierter Unterabschnitt: Beschlußverfahren in besonderen Fällen
 
 ### § 97 — Entscheidung über die Tariffähigkeit oder Tarifzuständigkeit einer Vereinigung
 
@@ -1154,6 +1192,8 @@ besonderen Fällen
 1. jeder natürlichen oder juristischen Person oder
 
 2. einer Gewerkschaft oder einer Vereinigung von Arbeitgebern,
+
+die nach Bekanntmachung der Allgemeinverbindlicherklärung oder der Rechtsverordnung geltend macht, durch die Allgemeinverbindlicherklärung oder die Rechtsverordnung oder deren Anwendung in ihren Rechten verletzt zu sein oder in absehbarer Zeit verletzt zu werden.
 
 (2) Für Verfahren nach § 2a Absatz 1 Nummer 5 ist das Landesarbeitsgericht zuständig, in dessen Bezirk die Behörde ihren Sitz hat, die den Tarifvertrag für allgemeinverbindlich erklärt hat oder die Rechtsverordnung erlassen hat.
 
@@ -1273,8 +1313,7 @@ Ein vor dem Schiedsgericht geschlossener Vergleich ist unter Angabe des Tages se
 
 (4) Ist der Schiedsspruch für vollstreckbar erklärt, so ist in dem der Klage stattgebenden Urteil auch die Aufhebung der Vollstreckbarkeitserklärung auszusprechen.
 
-## Fünfter Teil: Übergangs- und
-Schlußvorschriften
+## Fünfter Teil: Übergangs- und Schlußvorschriften
 
 ### § 111 — Änderung von Vorschriften
 
@@ -1288,7 +1327,7 @@ Schlußvorschriften
 
 (2) § 43 des Einführungsgesetzes zum Gerichtsverfassungsgesetz gilt entsprechend.
 
-(3) Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache höher als VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen abweichend von den §§ 46c bis 46f bis zum 31. Dezember 2035 in Papierform erstellt, geführt und übermittelt werden. Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 abweichend von den §§ 46c bis 46f in Papierform übermittelt werden. Die für die Handhabung von Verschlusssachen geltenden Geheimschutzvorschriften bleiben unberührt.
+(3) Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache höher als VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen abweichend von den §§ 46c bis 46g bis zum 31. Dezember 2035 in Papierform erstellt, geführt und übermittelt werden. Akten, in denen Dokumente und Aktenteile enthalten sind, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache höher als VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis einschließlich 31. Dezember 2035 abweichend von den §§ 46c bis 46g in Papierform erstellt, geführt und übermittelt werden, wenn eine teilweise elektronische Aktenführung nur mit unverhältnismäßigem Aufwand möglich wäre. Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 abweichend von den §§ 46c bis 46g in Papierform übermittelt werden. Die für die Handhabung von Verschlusssachen geltenden Geheimschutzvorschriften bleiben unberührt.
 
 (4) Die Bundesregierung und die Landesregierungen können jeweils für ihren Bereich durch Rechtsverordnung bestimmen, dass Akten abweichend von § 46e Absatz 1 Satz 1 und Absatz 3 Satz 1 bis einschließlich 31. Dezember 2026 in Papierform angelegt sowie von anderer Stelle bis einschließlich 31. Dezember 2026 übermittelte elektronische Akten in Papierform geführt oder weitergeführt werden. Die Bestimmung kann auf einzelne Gerichte oder Verfahren beschränkt werden; wird von dieser Möglichkeit Gebrauch gemacht, so kann in der Rechtsverordnung bestimmt werden, dass durch Verwaltungsvorschrift, die öffentlich bekanntzumachen ist, geregelt wird, in welchen Verfahren Akten in Papierform angelegt oder elektronisch übermittelte Akten in Papierform geführt oder weitergeführt werden. Die Rechtsverordnung der Bundesregierung bedarf nicht der Zustimmung des Bundesrates. Die Bundesregierung kann die in Satz 1 genannte Ermächtigung durch Rechtsverordnung auf die zuständigen Bundesministerien übertragen. Die Landesregierungen können die in Satz 1 genannte Ermächtigung durch Rechtsverordnung auf die für die Arbeitsgerichtsbarkeit zuständigen obersten Landesbehörden übertragen.
 
@@ -1302,8 +1341,7 @@ Die Bundesregierung berichtet dem Deutschen Bundestag bis zum 8. September 2020 
 
 ### § 116 — (weggefallen)
 
-### § 117 — Verfahren bei Meinungsverschiedenheiten der beteiligten
-Verwaltungen
+### § 117 — Verfahren bei Meinungsverschiedenheiten der beteiligten Verwaltungen
 
 Soweit in den Fällen der §§ 40 und 41 das Einvernehmen nicht erzielt wird, entscheidet die Bundesregierung.
 

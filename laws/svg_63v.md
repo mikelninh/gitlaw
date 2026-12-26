@@ -2,7 +2,8 @@
 
 **Abkürzung:** SVG§63V
 **Ausfertigungsdatum:** 1962-05-15
-**Stand:** Neugefasst durch Bek. v. 29.6.1977 I 1178;
+**Stand:** zuletzt geändert durch Art. 14 G v. 20.8.2021 I 3932
+**Hinweis:** Neugefasst durch Bek. v. 29.6.1977 I 1178;
 
 ---
 
@@ -14,35 +15,37 @@
 
 (3) Zum Flugdienst gehören auch
 
-1.
+1. bei Luftfahrzeugen mit Strahl- oder Turbinenantrieb
 
-a)
+a) das Rollen, Schweben oder Anschwimmen von der Park- zur Startposition und das Rollen, Schweben oder Abschwimmen nach dem Verlassen der Start- und Landebahn oder des Landepunkts zur Parkposition,
 
-b)
+b) der Betrieb im Stand vom Anlassen des Triebwerks bis zum Stillstand des Triebwerks sowie die Bewegung bei laufendem Triebwerk zum Zwecke von Funktionsprüfungen oder Positionswechsel,
 
-2.
+2. bei Starrflüglern mit Kolbentriebwerk das Rollen auf nicht ordnungsgemäß ausgebauter und befestigter Oberfläche, die nicht durch Angehörige des Flugbetriebspersonals oder durch einen Luftfahrzeugführer vorher erkundet ist,
 
-3.
+3. im Luftnotfall der Absprung mit dem Fallschirm,
 
-4.
+4. im Luftrettungsdienst oder in der Ausbildung zum Luftrettungsdienst Dienstverrichtungen im Gefahrenbereich der Rotoren eines Drehflüglers oder beim Ab- oder Aufseilen an einem Drehflügler.
 
 ### § 2 — Fliegendes Personal
 
 (1) Soldaten, die zur Besatzung eines einsitzigen oder zweisitzigen strahlgetriebenen Kampfflugzeugs gehören oder in der Ausbildung zum Angehörigen der Besatzung eines solchen Luftfahrzeugs stehen, sind Angehörige des fliegenden Personals von einsitzigen und zweisitzigen strahlgetriebenen Kampfflugzeugen.
 
-(2) Soldaten, die sind Angehörige des besonders gefährdeten sonstigen fliegenden Personals.
+(2) Soldaten, die
 
-1.
+1. zur Besatzung eines mehr als zweisitzigen strahlgetriebenen Kampfflugzeugs oder eines sonstigen Starrflüglers im Strahl- oder Turbinenantrieb gehören,
 
-2.
+2. in der Ausbildung zum Angehörigen der Besatzung eines Luftfahrzeugs, zum Fluglehrer oder zum Testpiloten stehen oder auf einen anderen Luftfahrzeugtyp umgeschult werden,
 
-3.
+3. zum Lehrpersonal für die fliegerische Ausbildung oder zum Prüfpersonal für die Abnahme fliegerischer Prüfungen gehören,
 
-4.
+4. Dienstverrichtungen nach § 1 Abs. 3 vornehmen,
 
-5.
+5. einen besonders gefährlichen Auftrag (§ 3 Abs. 1) durchführen,
 
-6.
+6. zur Besatzung eines Luftfahrzeugs gehören, das sich in einem besonders gefährlichen Flug- oder Betriebszustand (§ 3 Abs. 3) befindet,
+
+sind Angehörige des besonders gefährdeten sonstigen fliegenden Personals.
 
 (3) Für Soldaten, die auf Grund eines Befehls in einem Luftfahrzeug des Bundes, eines Landes oder der verbündeten Streitkräfte mitfliegen, gelten die Absätze 1 und 2 sinngemäß.
 
@@ -50,71 +53,75 @@ b)
 
 (1) Ein besonders gefährlicher Auftrag (§ 2 Abs. 2 Nr. 5) liegt vor bei vorgeschriebenen Flügen
 
-1.
+1. in einer Flughöhe von weniger als 500 Meter über Grund,
 
-2.
+2. mit Verlastung oder Abwurf von Gegenständen,
 
-3.
+3. als Luftzielschleppflugzeug während des Beschusses,
 
-4.
+4. im Luftrettungseinsatz, dessen Durchführung mit einer besonderen Lebensgefahr verbunden ist,
 
-5.
+5. im Langsamflug, Kunstflug oder Verbandsflug,
 
-6.
+6. zur Durchführung von Messungen im Rahmen der Flugsicherung oder Wettererkundung (Meßflug),
 
-7.
+7. im Gebirge bei einem seitlichen Abstand von weniger als 20 Meter zu einer Steilwand,
 
-8.
+8. zur Erprobung oder zum Nachfliegen von neuen Luftfahrzeugtypen oder Luftfahrzeugen im Rahmen einer beabsichtigten Änderung des bisherigen Verwendungszwecks,
 
-9.
+9. zur Abnahme von neuen Luftfahrzeugen,
 
-10.
+10. zur Überprüfung von überholten Luftfahrzeugen oder neuen oder erneuerten wesentlichen Luftfahrzeugteilen,
 
-11.
+11. zur Durchführung von Triebwerks- und Geräteerprobungen.
 
 (2) Einem besonders gefährlichen Auftrag im Sinne des Absatzes 1 Nr. 1, 4, 5 und 7 stehen die Fälle gleich, in denen sich abweichend von dem erteilten Flugauftrag die Notwendigkeit der dort bezeichneten Flugarten erst nach dem Start auf Grund der die Flugbedingungen beeinflussenden Umstände ergibt.
 
 (3) Ein besonders gefährlicher Flug- oder Betriebszustand (§ 2 Abs. 2 Nr. 6) liegt vor
 
-1.
+1. für die Dauer des Start- und Landevorgangs (§ 1 Abs. 2),
 
-2.
+2. für die Dauer eines zur Durchführung des Flugauftrags notwendigen Durchfliegens von Schlechtwettergebieten, wenn das Luftfahrzeug nach Instrumentenflugregeln fliegen muß,
 
-3.
+3. wenn das Luftfahrzeug steuerungsunfähig ist.
 
 ### § 4 — Springendes Personal der Luftlandetruppen
 
-Soldaten, die sind für die Dauer des Sprungdiensts (§ 5) springendes Personal der Luftlandetruppen.
+Soldaten, die
 
-1.
+1. einer springenden Einheit der Bundeswehr angehören,
 
-2.
+2. im Fallschirmsprung ausgebildet werden,
 
-3.
+3. zum Lehr- oder Ausbildungspersonal für die Sprungausbildung gehören,
 
-4.
+4. mit der Erprobung oder Abnahme von Fallschirmen betraut sind,
+
+sind für die Dauer des Sprungdiensts (§ 5) springendes Personal der Luftlandetruppen.
 
 ### § 5 — Sprungdienst
 
 Sprungdienst ist
 
-1.
+1. die Übung an der Landefallgrube, an der Pendelvorrichtung oder am Sprungturm,
 
-2.
+2. der Fallschirmabsprung vom Zeitpunkt des Absprungs aus dem Luftfahrzeug bis zur Beendigung des Gesamtabsetzvorgangs.
 
 ### § 6 — Soldaten im Bergrettungsdienst
 
-(1) Soldaten, die sind während der Dienstverrichtung nach Absatz 2 Soldaten im Bergrettungsdienst.
+(1) Soldaten, die
 
-1.
+1. Heeresbergführer oder Angehörige der Heeresbergführerlehrgänge,
 
-2.
+2. Angehörige der Hochgebirgszüge der Gebirgstruppe,
 
-3.
+3. auf Befehl zur Bergnothilfe eingesetzt,
 
-4.
+4. in der Ausbildung für die Bergnothilfe oder
 
-5.
+5. Ausbildungspersonal für die Fels- und Eisausbildung sind,
+
+sind während der Dienstverrichtung nach Absatz 2 Soldaten im Bergrettungsdienst.
 
 (2) Bergrettungsdienst ist jede Dienstverrichtung, die beim Einsatz oder bei der Ausbildung zur Bergnothilfe ausgeübt wird, und zwar im Felsklettern ab Schwierigkeitsgrad III, im Eisgehen ab Schwierigkeitsgrad II oder unter sonstigen Bedingungen, mit denen eine besondere Lebensgefahr verbunden ist. Ausbildung sind auch alle Dienstverrichtungen im Sinne des Satzes 1, die notwendig sind, um den Soldaten für die Bergnothilfe in Übung zu halten.
 
@@ -126,13 +133,13 @@ Sprungdienst ist
 
 (3) Der Kampfschwimmerdienst umfaßt
 
-1.
+1. Langstreckenschwimmen im offenen Meer, Langstreckentauchen, Anschwimmen von Objekten und sonstigen Einzelkämpfereinsatz im Wasser, soweit diese Dienstverrichtungen unter Fortfall der sonst im Taucherdienst der Marine üblichen Sicherheitsvorkehrungen ausgeübt werden,
 
-2.
+2. Orientierungsschwimmen unter Wasser,
 
-3.
+3. Sprengtätigkeit im Rahmen von Einsatzaufgaben im Wasser sowie
 
-4.
+4. Absetzen und Wiederaufnehmen durch Schiffe, Luftfahrzeuge oder sonstige Transportmittel.
 
 (4) Der Minentaucherdienst der Marine umfaßt das Tauchen nach den verschiedenen Minentauchverfahren in stehenden und strömenden Gewässern unter Fortfall der sonst im Taucherdienst der Marine üblichen Sicherheitsvorkehrungen.
 
@@ -142,8 +149,7 @@ Sprungdienst ist
 
 (2) Der dienstliche Einsatz an Minen unter Wasser umfaßt das Klassifizieren, Identifizieren und Beseitigen von Minen.
 
-### § 9 — Versuchspersonal für die Erprobung von Minen und ähnlichen
-Kampfmitteln
+### § 9 — Versuchspersonal für die Erprobung von Minen und ähnlichen Kampfmitteln
 
 (1) Soldaten, die zur Erprobung von Minen und ähnlichen Kampfmitteln planmäßig oder auf dem Kommandoweg vorübergehend eingesetzt sind, sind Angehörige des Versuchspersonals für die dienstliche Erprobung von Minen und ähnlichen Kampfmitteln. Dies gilt auch für Soldaten, die zur dienstlichen Erprobung von Abwehrmitteln an Minen und ähnlichen Kampfmitteln planmäßig oder auf dem Kommandoweg vorübergehend eingesetzt sind, wenn eine Mine oder ein ähnliches Kampfmittel den Unfall verursacht hat.
 
@@ -159,8 +165,7 @@ Kampfmitteln
 
 (3) Dienstlicher Umgang mit Munition ist das befohlene Untersuchen (Prüfen und Feststellen des Zustands) von Munition, deren Zustand zweifelhaft oder deren Herkunft unbekannt ist. Dazu gehören alle Dienstverrichtungen, die mit der Untersuchung im Zusammenhang stehen, insbesondere das Suchen, Markieren, Freilegen, Befördern, Zerlegen und Vernichten sowie das Entfernen, Auswechseln und Hinzufügen von Teilen.
 
-### § 11 — Besonders gefährlicher Einsatz mit tauchfähigen
-Landfahrzeugen oder schwimmfähigen gepanzerten Landfahrzeugen
+### § 11 — Besonders gefährlicher Einsatz mit tauchfähigen Landfahrzeugen oder schwimmfähigen gepanzerten Landfahrzeugen
 
 (1) Soldaten, die zur Besatzung eines tauchfähigen Landfahrzeugs gehören, befinden sich in besonders gefährlichem Einsatz, wenn sie mit ihrem Fahrzeug zum Tauchen oder Waten eingesetzt sind und die für ihren Ausstieg aus dem Fahrzeug bestimmte Luke unter Wasser gerät.
 
@@ -182,12 +187,11 @@ Landfahrzeugen oder schwimmfähigen gepanzerten Landfahrzeugen
 
 (2) Besonders gefährlicher Tauchdienst ist jede Dienstverrichtung
 
-a)
+a) des Helmtauchers vom Schließen bis zum Öffnen des Helmfensters;
 
-b)
+b) des Schwimmtauchers vom Auf- bis zum Absetzen der Schwimmaske.
 
-### § 14 — Einsatz beim Ein- oder Aushängen von Außenlasten bei einem
-Drehflügelflugzeug
+### § 14 — Einsatz beim Ein- oder Aushängen von Außenlasten bei einem Drehflügelflugzeug
 
 (1) Soldaten, die unterhalb eines Drehflügelflugzeuges im Schwebeflug Außenlasten ein- oder aushängen, befinden sich im Einsatz beim Ein- oder Aushängen von Außenlasten. Der Einsatz umfaßt auch die Ausbildung und Erprobung.
 
@@ -199,8 +203,7 @@ Drehflügelflugzeug
 
 (2) Besonders gefährlich ist eine Diensthandlung, die bei einem besonderen militärischen Einsatz oder in der Ausbildung dazu vorgenommen wird und die nach der Art des Einsatzes oder der Ausbildung über die im Militärdienst übliche Gefährdung hinausgeht.
 
-### § 16 — Andere Angehörige des öffentlichen Dienstes im Bereich
-der Bundeswehr
+### § 16 — Andere Angehörige des öffentlichen Dienstes im Bereich der Bundeswehr
 
 Für Beamte, Angestellte und Arbeiter, die ihre Dienstobliegenheiten im Bereich der Bundeswehr verrichten, gelten die §§ 1 bis 15 entsprechend.
 

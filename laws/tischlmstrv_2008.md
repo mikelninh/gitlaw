@@ -14,69 +14,71 @@ Auf Grund des § 45 Abs. 1 der Handwerksordnung in der Fassung der Bekanntmachun
 
 Die Meisterprüfung im zulassungspflichtigen Tischler-Handwerk umfasst folgende selbständige Prüfungsteile:
 
-1.
+1. die Prüfung der meisterhaften Verrichtung wesentlicher Tätigkeiten (Teil I),
 
-2.
+2. die Prüfung der erforderlichen fachtheoretischen Kenntnisse (Teil II),
 
-3.
+3. die Prüfung der erforderlichen betriebswirtschaftlichen, kaufmännischen und rechtlichen Kenntnisse (Teil III) und
 
-4.
+4. die Prüfung der erforderlichen berufs- und arbeitspädagogischen Kenntnisse (Teil IV).
 
 ### § 2 — Meisterprüfungsberufsbild
 
-(1) Durch die Meisterprüfung wird festgestellt, ob der Prüfling befähigt ist, seine berufliche Handlungskompetenz eigenverantwortlich umzusetzen und an neue Bedarfslagen in diesen Bereichen anzupassen.
+(1) Durch die Meisterprüfung wird festgestellt, ob der Prüfling befähigt ist,
 
-1.
+1. einen Betrieb selbständig zu führen,
 
-2.
+2. technische, kaufmännische und personalwirtschaftliche Leitungsaufgaben wahrzunehmen,
 
-3.
+3. die Ausbildung durchzuführen und
+
+seine berufliche Handlungskompetenz eigenverantwortlich umzusetzen und an neue Bedarfslagen in diesen Bereichen anzupassen.
 
 (2) Im Tischler-Handwerk sind zum Zwecke der Meisterprüfung folgende Fertigkeiten und Kenntnisse als ganzheitliche Qualifikationen zu berücksichtigen:
 
-1.
+1. Kundenwünsche ermitteln, Kunden beraten, Serviceleistungen anbieten, Auftragsverhandlungen führen und Auftragsziele festlegen, Leistungen kalkulieren und Angebote erstellen, Verträge schließen,
 
-2.
+2. Aufgaben der technischen, kaufmännischen und personalwirtschaftlichen Betriebsführung wahrnehmen, insbesondere unter Berücksichtigung der Betriebsorganisation, der betrieblichen Aus- und Weiterbildung, des Qualitätsmanagements, des Arbeitsschutzrechtes, des Datenschutzes, des Umweltschutzes sowie von Informations- und Kommunikationstechniken,
 
-3.
+3. Auftragsabwicklungsprozesse planen, organisieren, durchführen und überwachen,
 
-4.
+4. Aufträge durchführen, insbesondere unter Berücksichtigung von gestalterischen Aspekten, Konstruktion, Fertigungs- und Montagetechniken, berufsbezogenen rechtlichen Vorschriften und technischen Normen sowie der allgemein anerkannten Regeln der Technik, Personal, Material, Maschinen und Geräten sowie von Möglichkeiten zum Einsatz von Auszubildenden,
 
-5.
+5. Entwürfe, Skizzen, Fertigungszeichnungen und Pläne, auch unter Einsatz von rechnergestützten Systemen, erstellen und präsentieren,
 
-6.
+6. statische Systeme erkennen und Plausibilitätsprüfungen durchführen; Bauunterlagen auswerten und für die zu erbringende Leistung nutzen sowie produktbezogene statische Berechnungen, die für einen Antrag in baubehördlichen Genehmigungsverfahren geeignet sind, erstellen und bewerten,
 
-7.
+7. Stilrichtungen sowie historische und zeitgemäße Formensprache in Architektur und Design bei Entwurf, Fertigung, Restaurierung und Rekonstruktion berücksichtigen,
 
-8.
+8. Möbel, Inneneinrichtungen und -ausbauten, insbesondere Büro- und Ladeneinrichtungen, Küchen, Wand- und Deckenverkleidungen, Böden sowie Messebauten gestalten, planen, konstruieren, fertigen, montieren und instand halten,
 
-9.
+9. fassadenabschließende Elemente und Bauelemente, insbesondere Fenster, Türen und Wintergärten, Treppen sowie Fahrzeugein- und -ausbauten gestalten, planen, konstruieren, fertigen, einbauen, montieren und instand halten,
 
-10.
+10. Restaurierungsarbeiten planen, durchführen und dokumentieren,
 
-11.
+11. Verwendung von montagefertigen Teilen, Erzeugnissen und Zukaufteilen bestimmen,
 
-12.
+12. Schließ- und Schutzsysteme auftragsbezogen planen, einbauen, montieren und instand halten,
 
-13.
+13. Produkte und Objekte einschließlich der elektro- und wassertechnischen Anschlüsse montieren, Montageabläufe gewerkspezifisch und -übergreifend koordinieren,
 
-14.
+14. Arten und Eigenschaften zu be- und verarbeitender Werkstoffe, insbesondere Holz, Holzwerk- und Kunststoffe sowie Glas und Trockenbaustoffe einschließlich der Verfahren zur Oberflächenbehandlung, bei der Gestaltung, Planung, Konstruktion, Fertigung, Montage und Instandhaltung berücksichtigen,
 
-15.
+15. Einsatz von Anlagen, Maschinen, Werkzeugen und Vorrichtungen planen und überwachen,
 
-16.
+16. Konzepte für Betriebsstätten einschließlich Betriebs- und Lagerausstattung sowie für logistische Prozesse entwickeln und umsetzen,
 
-17.
+17. Qualitäts- und Funktionsprüfungen durchführen, Ergebnisse bewerten und dokumentieren,
 
-18.
+18. Leistungen abnehmen und dokumentieren sowie Nachkalkulation durchführen.
 
 ### § 3 — Gliederung des Teils I
 
 Der Teil I der Meisterprüfung umfasst folgende Prüfungsbereiche:
 
-1.
+1. ein Meisterprüfungsprojekt und ein darauf bezogenes Fachgespräch,
 
-2.
+2. eine Situationsaufgabe.
 
 ### § 4 — Meisterprüfungsprojekt
 
@@ -84,15 +86,17 @@ Der Teil I der Meisterprüfung umfasst folgende Prüfungsbereiche:
 
 (2) Das Meisterprüfungsprojekt besteht aus Planungs-, Durchführungs- und Dokumentationsarbeiten.
 
-(3) Als Meisterprüfungsprojekt ist für ein Konzept einschließlich der Entwurfs- und Planungsunterlagen zu erstellen. Aus diesem Konzept ist ein Erzeugnis oder ein Teilerzeugnis zu kalkulieren, zu fertigen und zu dokumentieren.
+(3) Als Meisterprüfungsprojekt ist für
 
-1.
+1. einen Innenausbau,
 
-2.
+2. eine Inneneinrichtung,
 
-3.
+3. ein Bauelement oder
 
-4.
+4. einen Fassadenabschluss
+
+ein Konzept einschließlich der Entwurfs- und Planungsunterlagen zu erstellen. Aus diesem Konzept ist ein Erzeugnis oder ein Teilerzeugnis zu kalkulieren, zu fertigen und zu dokumentieren.
 
 (4) Die Entwurfs-, Planungs- und Kalkulationsunterlagen werden mit 40 Prozent, die durchgeführten Arbeiten mit 50 Prozent und die Dokumentationsunterlagen mit 10 Prozent gewichtet.
 
@@ -100,11 +104,11 @@ Der Teil I der Meisterprüfung umfasst folgende Prüfungsbereiche:
 
 Nach Durchführung des Meisterprüfungsprojekts ist hierüber das Fachgespräch zu führen. Dabei soll der Prüfling nachweisen, dass er befähigt ist,
 
-1.
+1. die fachlichen Zusammenhänge, die dem Meisterprüfungsprojekt zugrunde liegen, aufzuzeigen,
 
-2.
+2. den Ablauf des Meisterprüfungsprojekts zu begründen,
 
-3.
+3. mit dem Meisterprüfungsprojekt verbundene berufsbezogene Probleme sowie deren Lösungen darzustellen und dabei in der Lage ist, neue Entwicklungen zu berücksichtigen.
 
 ### § 6 — Situationsaufgabe
 
@@ -116,7 +120,7 @@ Nach Durchführung des Meisterprüfungsprojekts ist hierüber das Fachgespräch 
 
 (1) Die Durchführung des Meisterprüfungsprojekts soll nicht länger als 18 Arbeitstage, das Fachgespräch nicht länger als 30 Minuten und die Ausführung der Situationsaufgabe nicht länger als acht Stunden dauern.
 
-(2) Meisterprüfungsprojekt, Fachgespräch und Situationsaufgabe werden gesondert bewertet. Die Prüfungsleistungen im Meisterprüfungsprojekt und im Fachgespräch werden im Verhältnis 3 : 1 gewichtet. Hieraus wird eine Gesamtbewertung gebildet. Diese Gesamtbewertung wird zum Prüfungsergebnis der Situationsaufgabe im Verhältnis 2 : 1 gewichtet.
+(2) Meisterprüfungsprojekt, Fachgespräch und Situationsaufgabe werden gesondert bewertet. Die Prüfungsleistungen im Meisterprüfungsprojekt und im Fachgespräch werden im Verhältnis 3 : 1 gewichtet. Hieraus wird eine Gesamtbewertung gebildet. Diese Gesamtbewertung wird zum Prüfungsergebnis der Situationsaufgabe im Verhältnis 2 : 1 gewichtet.
 
 (3) Mindestvoraussetzung für das Bestehen des Teils I der Meisterprüfung ist eine insgesamt ausreichende Prüfungsleistung, wobei die Prüfung weder im Meisterprüfungsprojekt noch im Fachgespräch noch in der Situationsaufgabe mit weniger als 30 Punkten bewertet worden sein darf.
 
@@ -126,73 +130,81 @@ Nach Durchführung des Meisterprüfungsprojekts ist hierüber das Fachgespräch 
 
 (2) In jedem der folgenden Handlungsfelder ist mindestens eine Aufgabe zu bearbeiten, die fallorientiert sein muss:
 
-1.
+1. Gestaltung, Konstruktion und Fertigungstechnik
 
-a)
+Der Prüfling soll nachweisen, dass er in der Lage ist, gestalterische, konstruktions- und fertigungstechnische Aufgaben unter Berücksichtigung wirtschaftlicher und ökologischer Aspekte in einem Tischlerbetrieb zu bearbeiten. Dabei soll er berufsbezogene Sachverhalte analysieren und bewerten. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis e aufgeführten Qualifikationen verknüpft werden:
 
-b)
+a) konzeptionelle und funktionale Lösungen für die Fertigung unter Berücksichtigung der zu be- und verarbeitenden Werkstoffe einschließlich der Verfahren zur Oberflächenbehandlung sowie statischer Berechnungen erarbeiten, bewerten und korrigieren,
 
-c)
+b) die Bedeutung von Stilrichtungen und der Kunstgeschichte sowie der historischen und zeitgemäßen Formensprache für die Gestaltung, Fertigung, Restaurierung und Rekonstruktion von Möbeln, Inneneinrichtungen sowie von fassadenabschließenden Elementen beschreiben und begründen,
 
-d)
+c) Skizzen, Entwurfs- und Konstruktionszeichnungen anfertigen, bewerten und korrigieren,
 
-e)
+d) Möbel und Inneneinrichtungen, insbesondere Büro- und Ladeneinrichtungen, Küchen sowie Messebauten, auch unter Berücksichtigung der Ergonomie konzipieren, Fertigungstechniken bestimmen und die Auswahl begründen,
 
-2.
+e) Vorschläge für konstruktionstechnische Maßnahmen, insbesondere für fassadenabschließende Elemente und Bauelemente sowie für Wand- und Deckenverkleidungen, unter Berücksichtigung unterschiedlicher bauphysikalischer Gegebenheiten erarbeiten und begründen; konstruktionsspezifische Vorgaben bewerten und korrigieren;
 
-a)
+2. Montage und Instandhaltung
 
-b)
+Der Prüfling soll nachweisen, dass er Montageleistungen und Instandhaltungsmaßnahmen unter Berücksichtigung betrieblicher und baustellenbezogener Planungsbedingungen in Arbeitsaufträge umsetzen sowie die Durchführung veranlassen, koordinieren und kontrollieren kann. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis g aufgeführten Qualifikationen verknüpft werden:
 
-c)
+a) Ablaufpläne für Montagearbeiten einschließlich der zum Einsatz kommenden Werkzeuge und Maschinen konzipieren und begründen; vorgegebene Montagepläne prüfen, bewerten und korrigieren,
 
-d)
+b) Konzepte für Transport, Baustelleneinrichtung, Sicherheit und Abfallentsorgung entwickeln, bewerten und korrigieren,
 
-e)
+c) Notwendigkeit objektbezogener Zwischen- und Endkontrollen von Montagearbeiten und Instandhaltungsmaßnahmen darstellen und begründen,
 
-f)
+d) Kriterien für die Koordination von Montageleistungen mit Auftraggebern und beteiligten Gewerken festlegen und begründen,
 
-g)
+e) Montagetechniken beurteilen, Verwendungszwecken zuordnen und Zuordnung begründen,
 
-3.
+f) Vorschläge für Maßnahmen des Wärme-, Feuchte-, Schall-, Rauch-, Brand- und Strahlenschutzes unter Berücksichtigung der Normen, Richtlinien und Vorschriften erarbeiten, begründen und korrigieren,
 
-a)
+g) Schließ- und Schutzsysteme unterschiedlichen Verwendungszwecken zuordnen und Auswahl begründen;
 
-b)
+3. Auftragsabwicklung
 
-c)
+Der Prüfling soll nachweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse, auch unter Anwendung branchenüblicher Software, erfolgs-, kunden- und qualitätsorientiert zu planen, deren Durchführung zu kontrollieren und sie abzuschließen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis j aufgeführten Qualifikationen verknüpft werden:
 
-d)
+a) Möglichkeiten der Auftragsbeschaffung darstellen,
 
-e)
+b) Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen,
 
-f)
+c) Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung von Fertigung und Montage sowie des Einsatzes von Personal, Material und Geräten bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen und Gewerken berücksichtigen,
 
-g)
+d) berufsbezogene rechtliche Vorschriften und technische Normen sowie anerkannte Regeln der Technik anwenden, insbesondere Haftung bei der Fertigung, der Montage, der Instandhaltung und bei Dienstleistungen beurteilen,
 
-h)
+e) auftragsbezogenen Einsatz von Material, Maschinen und Geräten bestimmen und Auswahl begründen,
 
-i)
+f) Zeichnungen und Ablaufpläne für die Fertigung erstellen, bewerten und korrigieren,
 
-j)
+g) Unteraufträge vergeben und deren Durchführung kontrollieren,
 
-4.
+h) Konstruktions-, Verfahrens-, Fertigungs- und Oberflächentechniken sowie Beschläge auswählen, bewerten und Verwendungszwecken zuordnen,
 
-a)
+i) Mengen und Zeiten ermitteln und berechnen, Vor- und Nachkalkulation durchführen,
 
-b)
+j) Kennzeichnung, Verpackung, Lagerung und Transport von Erzeugnissen bestimmen und begründen;
 
-c)
+4. Betriebsführung und Betriebsorganisation
 
-d)
+Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation unter Berücksichtigung der rechtlichen Vorschriften, auch unter Anwendung von Informations- und Kommunikationssystemen, wahrzunehmen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis h aufgeführten Qualifikationen verknüpft werden:
 
-e)
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
 
-f)
+b) betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln,
 
-g)
+c) Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen sowie Konzepte für den Umgang mit Kunden erarbeiten; Präsentationskonzepte erstellen,
 
-h)
+d) betriebliches Qualitätsmanagement planen und darstellen,
+
+e) personalwirtschaftliche Aufgaben darstellen; den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung aufzeigen,
+
+f) betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,
+
+g) Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen,
+
+h) Chancen und Risiken betrieblicher Kooperation darstellen und beurteilen.
 
 (3) Die Prüfung in Teil II ist schriftlich durchzuführen. Sie soll in jedem Handlungsfeld nicht länger als drei Stunden dauern. Eine Prüfungsdauer von sechs Stunden täglich darf nicht überschritten werden.
 
@@ -202,9 +214,9 @@ h)
 
 (6) Mindestvoraussetzung für das Bestehen des Teils II der Meisterprüfung ist eine insgesamt ausreichende Prüfungsleistung. Die Prüfung des Teils II ist nicht bestanden, wenn
 
-1.
+1. ein Handlungsfeld mit weniger als 30 Punkten bewertet worden ist oder
 
-2.
+2. nach durchgeführter Ergänzungsprüfung zwei Handlungsfelder jeweils mit weniger als 50 Punkten bewertet worden sind.
 
 > (+++ § 8 Abs. 5 u. 6: Zur Anwendung vgl. § 10 +++)
 

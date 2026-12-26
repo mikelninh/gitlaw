@@ -8,6 +8,38 @@
 
 ### Inhaltsübersicht
 
+| Erster Teil |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Wahl des Sprecherausschusses | §§ 1 bis 33 |  |  |  |
+|  | Erster Abschnitt |  |  |  |
+|  |  | Allgemeine Vorschriften | §§ 1 bis 4 |  |
+|  | Zweiter Abschnitt |  |  |  |
+|  |  | Wahl mehrerer Mitglieder des Sprecherausschusses | §§ 5 bis 21 |  |
+|  |  |  | Erster Unterabschnitt |  |
+|  |  |  | Einreichung und Bekanntmachung von Vorschlagslisten | §§ 5 bis 9 |
+|  |  |  | Zweiter Unterabschnitt |  |
+|  |  |  | Wahlverfahren bei mehreren Vorschlagslisten | §§ 10 bis 17 |
+|  |  |  | Dritter Unterabschnitt |  |
+|  |  |  | Wahlverfahren bei nur einer Vorschlagsliste | §§ 18 bis 21 |
+|  | Dritter Abschnitt |  |  |  |
+|  |  | Wahl nur eines Mitglieds des Sprecherausschusses | § 22 |  |
+|  | Vierter Abschnitt |  |  |  |
+|  |  | Schriftliche Stimmabgabe | §§ 23 bis 25 |  |
+|  | Fünfter Abschnitt |  |  |  |
+|  |  | Abstimmung über die Wahl eines Sprecherausschusses | §§ 26 bis 33 |  |
+|  |  |  | Erster Unterabschnitt |  |
+|  |  |  | Vorbereitung der Abstimmung | § 26 |
+|  |  |  | Zweiter Unterabschnitt |  |
+|  |  |  | Abstimmung in einer Versammlung | §§ 27 bis 32 |
+|  |  |  | Dritter Unterabschnitt |  |
+|  |  |  | Schriftliche Abstimmung | § 33 |
+| Zweiter Teil |  |  |  |  |
+| Besondere Vorschriften für den Unternehmenssprecherausschuß | §§ 34 bis 38 |  |  |  |
+| Dritter Teil |  |  |  |  |
+| Besondere Vorschriften für die Seeschiffahrt | § 39 |  |  |  |
+| Vierter Teil |  |  |  |  |
+| Übergangs- und Schlußvorschriften | §§ 40 bis 42 |  |  |  |
+
 ### Eingangsformel
 
 Auf Grund des § 38 des Sprecherausschußgesetzes (Artikel 2 des Gesetzes vom 20. Dezember 1988 - BGBl. I S. 2312, 2316) wird verordnet:
@@ -27,6 +59,8 @@ Auf Grund des § 38 des Sprecherausschußgesetzes (Artikel 2 des Gesetzes vom 20
 1. zur Prüfung eingereichter Vorschlagslisten nach § 6 Absatz 2 Satz 2,
 
 2. zur Durchführung eines Losverfahrens nach § 9 Absatz 1.
+
+Es muss sichergestellt sein, dass Dritte vom Inhalt der Sitzung keine Kenntnis nehmen können. Eine Aufzeichnung der Sitzung ist unzulässig. Die mittels Video- und Telefonkonferenz Teilnehmenden bestätigen ihre Teilnahme gegenüber dem Vorsitzenden in Textform. Die Bestätigung ist der Niederschrift nach Absatz 3 beizufügen.
 
 (5) Erfolgt die Sitzung des Wahlvorstands mit der zusätzlichen Möglichkeit der Teilnahme mittels Video- und Telefonkonferenz, gilt auch eine Teilnahme vor Ort als erforderlich.
 
@@ -80,8 +114,7 @@ Auf Grund des § 38 des Sprecherausschußgesetzes (Artikel 2 des Gesetzes vom 20
 
 (3) Nach Ablauf der Einspruchsfrist soll der Wahlvorstand die Wählerliste nochmals auf ihre Vollständigkeit hin überprüfen. Im übrigen kann nach Ablauf der Einspruchsfrist die Wählerliste nur bei Schreibfehlern, offenbaren Unrichtigkeiten, in Erledigung rechtzeitig eingelegter Einsprüche oder bei Eintritt eines leitenden Angestellten in den Betrieb bis zum Abschluss der Stimmabgabe berichtigt oder ergänzt werden.
 
-## Erster Unterabschnitt: Einreichung und
-Bekanntmachung von Vorschlagslisten
+## Erster Unterabschnitt: Einreichung und Bekanntmachung von Vorschlagslisten
 
 ### § 5 — Vorschlagslisten
 
@@ -123,6 +156,8 @@ Bekanntmachung von Vorschlagslisten
 
 3. wenn die Vorschlagsliste infolge von Streichung gemäß § 5 Abs. 5 nicht mehr die erforderliche Zahl von Unterschriften aufweist,
 
+falls diese Mängel trotz Beanstandung nicht binnen einer Frist von drei Arbeitstagen beseitigt werden.
+
 ### § 8 — Nachfrist für Vorschlagslisten
 
 (1) Ist nach Ablauf der in § 5 Abs. 1 genannten Frist für die Wahl keine gültige Vorschlagsliste eingereicht, hat dies der Wahlvorstand sofort in gleicher Weise bekanntzumachen wie das Wahlausschreiben (§ 3 Abs. 4) und eine Nachfrist von einer Woche für die Einreichung von Vorschlagslisten zu setzen. In der Bekanntmachung ist darauf hinzuweisen, daß die Wahl nur stattfinden kann, wenn innerhalb der Nachfrist mindestens eine gültige Vorschlagsliste eingereicht wird.
@@ -135,8 +170,7 @@ Bekanntmachung von Vorschlagslisten
 
 (2) Spätestens eine Woche vor Beginn der Stimmabgabe hat der Wahlvorstand die als gültig anerkannten Vorschlagslisten bis zum Abschluß der Stimmabgabe in gleicher Weise bekanntzumachen wie das Wahlausschreiben nach § 3 Absatz 4 Satz 1 bis 3.
 
-## Zweiter Unterabschnitt: Wahlverfahren bei
-mehreren Vorschlagslisten
+## Zweiter Unterabschnitt: Wahlverfahren bei mehreren Vorschlagslisten
 
 ### § 10 — Stimmabgabe
 
@@ -212,8 +246,7 @@ Sobald die Mitglieder des Sprecherausschusses endgültig feststehen, hat der Wah
 
 Der Sprecherausschuß hat die Wahlakten mindestens bis zur Beendigung seiner Amtszeit aufzubewahren.
 
-## Dritter Unterabschnitt: Wahlverfahren bei
-nur einer Vorschlagsliste
+## Dritter Unterabschnitt: Wahlverfahren bei nur einer Vorschlagsliste
 
 ### § 18 — Stimmabgabe
 
@@ -237,8 +270,7 @@ Gewählt sind die Bewerber, die die meisten Stimmen erhalten haben. Bei Stimmeng
 
 (2) Lehnt ein Gewählter die Wahl ab, tritt an seine Stelle der nicht gewählte Bewerber mit der nächsthöchsten Stimmenzahl.
 
-## Dritter Abschnitt: Wahl nur eines Mitglieds
-des Sprecherausschusses
+## Dritter Abschnitt: Wahl nur eines Mitglieds des Sprecherausschusses
 
 ### § 22 — Verfahren
 
@@ -284,11 +316,15 @@ des Sprecherausschusses
 
 5. einen größeren Freiumschlag, der die Anschrift des Wahlvorstands und als Absender den Namen und die Anschrift des leitenden Angestellten sowie den Vermerk "Schriftliche Stimmabgabe" trägt,
 
+auszuhändigen oder zu übersenden. Die Wahlumschläge müssen sämtlich die gleiche Größe, Farbe, Beschaffenheit und Beschriftung haben. Der Wahlvorstand soll dem Wähler ferner ein Merkblatt über die Art und Weise der schriftlichen Stimmabgabe (§ 24) aushändigen oder übersenden. Der Wahlvorstand hat die Aushändigung oder die Übersendung der Unterlagen in der Wählerliste zu vermerken.
+
 (2) Wahlberechtigte, von denen dem Wahlvorstand bekannt ist, dass sie
 
 1. im Zeitpunkt der Wahl nach der Eigenart ihres Beschäftigungsverhältnisses, insbesondere im Außendienst oder mit Telearbeit Beschäftigte, oder
 
 2. vom Erlass des Wahlausschreibens bis zum Zeitpunkt der Wahl aus anderen Gründen, insbesondere bei Ruhen des Arbeitsverhältnisses oder Arbeitsunfähigkeit,
+
+voraussichtlich nicht im Betrieb anwesend sein werden, erhalten die in Absatz 1 bezeichneten Unterlagen, ohne dass es eines Verlangens der Wahlberechtigten bedarf. Der Arbeitgeber hat dem Wahlvorstand die dazu erforderlichen Informationen zur Verfügung zu stellen.
 
 (3) Für Betriebsteile und Betriebe im Sinne des § 1 Abs. 2 des Gesetzes kann der Wahlvorstand die schriftliche Stimmabgabe beschließen. Der Wahlvorstand hat den leitenden Angestellten die in Absatz 1 bezeichneten Unterlagen auszuhändigen oder zu übersenden.
 
@@ -302,14 +338,15 @@ Der Wähler gibt seine Stimme in der Weise ab, daß er
 
 3. den Wahlumschlag und die unterschriebene vorgedruckte Erklärung in dem Freiumschlag verschließt und diesen so rechtzeitig an den Wahlvorstand absendet oder übergibt, daß er vor Abschluß der Stimmabgabe vorliegt.
 
+Der Wähler kann unter den Voraussetzungen des § 11 Absatz 4 die in den Nummern 1 bis 3 bezeichneten Tätigkeiten durch eine Person des Vertrauens verrichten lassen.
+
 ### § 25 — Verfahren bei der Stimmabgabe
 
 (1) Zu Beginn der öffentlichen Sitzung zur Stimmauszählung nach § 12 öffnet der Wahlvorstand die bis zum Ende der Stimmabgabe (§ 3 Absatz 2 Nummer 9) eingegangenen Freiumschläge und entnimmt ihnen die Wahlumschläge sowie die vorgedruckten Erklärungen. Ist die schriftliche Stimmabgabe ordnungsgemäß erfolgt (§ 24), so vermerkt der Wahlvorstand die Stimmabgabe in der Wählerliste, öffnet die Wahlumschläge und legt die Stimmzettel in die Wahlurne. Befinden sich in einem Wahlumschlag mehrere gekennzeichnete Stimmzettel, werden sie in dem Wahlumschlag in die Wahlurne gelegt.
 
 (2) Verspätet eingehende Freiumschläge hat der Wahlvorstand mit einem Vermerk über den Zeitpunkt des Eingangs ungeöffnet zu den Wahlunterlagen zu nehmen. Die Freiumschläge sind einen Monat nach Bekanntgabe des Wahlergebnisses ungeöffnet zu vernichten, wenn die Wahl nicht angefochten worden ist.
 
-## Erster Unterabschnitt: Vorbereitung der
-Abstimmung
+## Erster Unterabschnitt: Vorbereitung der Abstimmung
 
 ### § 26 — Art der Abstimmung
 
@@ -317,8 +354,7 @@ Abstimmung
 
 (2) Der Wahlvorstand hat eine Liste der nach § 7 Abs. 3 des Gesetzes Abstimmungsberechtigten (Abstimmungsliste) aufzustellen. § 2 Abs. 1 Satz 2 sowie Abs. 2 und 4 gilt entsprechend. Abstimmungsberechtigt sind nur leitende Angestellte, die in die Abstimmungsliste eingetragen sind. Die Abstimmungsliste kann bei Schreibfehlern oder offenbaren Unrichtigkeiten bis zum Abschluss der Stimmabgabe berichtigt oder ergänzt werden.
 
-## Zweiter Unterabschnitt: Abstimmung in einer
-Versammlung
+## Zweiter Unterabschnitt: Abstimmung in einer Versammlung
 
 ### § 27 — Einladung und Abstimmungsausschreiben
 
@@ -364,11 +400,15 @@ Der Wahlvorstand hat geeignete Vorkehrungen zu treffen, daß der Abstimmende den
 
 4. einen größeren Freiumschlag, der die Anschrift des Wahlvorstands und als Absender den Namen und die Anschrift des Abstimmungsberechtigten sowie den Vermerk "Schriftliche Stimmabgabe" trägt,
 
+auszuhändigen oder zu übersenden. Die Abstimmungsumschläge müssen die gleiche Größe, Farbe, Beschaffenheit und Beschriftung haben. Der Wahlvorstand soll dem Abstimmungsberechtigten ferner ein Merkblatt über die Art und Weise der schriftlichen Stimmabgabe (Absatz 3) aushändigen oder übersenden. Der Wahlvorstand hat die Aushändigung oder die Übersendung der Unterlagen in der Abstimmungsliste zu vermerken.
+
 (2) Abstimmungsberechtigte, von denen dem Wahlvorstand bekannt ist, dass sie
 
 1. im Zeitpunkt der Versammlung nach der Eigenart ihres Beschäftigungsverhältnisses, insbesondere im Außendienst oder mit Telearbeit Beschäftigte, oder
 
 2. vom Erlass des Abstimmungsausschreibens bis zum Zeitpunkt der Versammlung aus anderen Gründen, insbesondere bei Ruhen des Arbeitsverhältnisses oder Arbeitsunfähigkeit,
+
+voraussichtlich nicht im Betrieb anwesend sein werden, erhalten die in Absatz 1 bezeichneten Unterlagen, ohne dass es eines Verlangens der Abstimmungsberechtigten bedarf. Der Arbeitgeber hat dem Wahlvorstand die dazu erforderlichen Informationen zur Verfügung zu stellen.
 
 (3) Der Abstimmende gibt seine Stimme in der Weise ab, daß er
 
@@ -396,8 +436,7 @@ Der Wahlvorstand hat geeignete Vorkehrungen zu treffen, daß der Abstimmende den
 
 (3) Ist ein Sprecherausschuß nicht zu wählen, endet das Amt des Wahlvorstands mit der Bekanntgabe des Abstimmungsergebnisses.
 
-## Dritter Unterabschnitt: Schriftliche
-Abstimmung
+## Dritter Unterabschnitt: Schriftliche Abstimmung
 
 ### § 33 — Verfahren bei schriftlicher Abstimmung
 
@@ -411,8 +450,7 @@ Abstimmung
 
 (5) Unmittelbar nach Ablauf der Frist (Absatz 1 Satz 1) öffnet der Wahlvorstand in öffentlicher Sitzung die bis zu diesem Zeitpunkt eingegangenen Freiumschläge und entnimmt ihnen die Abstimmungsumschläge sowie die vorgedruckten Erklärungen. Ist die schriftliche Stimmabgabe ordnungsgemäß erfolgt (Absatz 4 Satz 2), so vermerkt der Wahlvorstand die Stimmabgabe in der Abstimmungsliste, öffnet die Abstimmungsumschläge und legt die Abstimmungszettel in die Wahlurne. § 11 Absatz 1 Satz 3 und 4 sowie Absatz 5, § 30 Absatz 5, § 31 Absatz 1 Satz 1 und § 32 gelten entsprechend.
 
-## Zweiter Teil: Besondere Vorschriften für den
-Unternehmenssprecherausschuß
+## Zweiter Teil: Besondere Vorschriften für den Unternehmenssprecherausschuß
 
 ### § 34 — Wahl des Unternehmenssprecherausschusses
 
@@ -442,18 +480,15 @@ Für die Wahl des Unternehmenssprecherausschusses sind die §§ 1 bis 25 mit der
 
 Ist der Wahlvorstand für die Wahl eines Unternehmenssprecherausschusses gewählt (§ 20 Abs. 1 Satz 2, § 7 Abs. 2 des Gesetzes), hat er unverzüglich eine geheime Abstimmung darüber herbeizuführen, ob ein Unternehmenssprecherausschuß gewählt werden soll. § 26 Abs. 1 Satz 2 und 3 und Abs. 2 sowie die §§ 27 bis 34 Nr. 1 bis 3 gelten entsprechend.
 
-### § 37 — Wechsel von Sprecherausschüssen zum
-Unternehmenssprecherausschuß
+### § 37 — Wechsel von Sprecherausschüssen zum Unternehmenssprecherausschuß
 
 Bestehen in einem Unternehmen Sprecherausschüsse und stellen ein Zwanzigstel der leitenden Angestellten, jedoch mindestens drei leitende Angestellte des Unternehmens bei dem Sprecherausschuß der Hauptverwaltung oder, sofern ein solcher nicht besteht, bei dem Sprecherausschuß des nach der Zahl der leitenden Angestellten größten Betriebs einen Antrag auf Wahl eines Unternehmenssprecherausschusses (§ 20 Abs. 2 des Gesetzes), hat der Sprecherausschuß unverzüglich eine geheime Abstimmung darüber herbeizuführen, ob ein Unternehmenssprecherausschuß gewählt werden soll. Der Antrag muß spätestens ein Jahr vor Beginn des für die regelmäßigen Wahlen festgelegten Zeitraums (§ 5 Abs. 1 Satz 1 des Gesetzes) bei dem Sprecherausschuß eingehen. § 26 Abs. 1 Satz 2 und Abs. 2, die §§ 27 bis 32 Abs. 1 und 2 sowie die §§ 33 und 34 Nr. 1 bis 3 gelten entsprechend.
 
-### § 38 — Wechsel vom Unternehmenssprecherausschuß zu
-Sprecherausschüssen
+### § 38 — Wechsel vom Unternehmenssprecherausschuß zu Sprecherausschüssen
 
 Besteht ein Unternehmenssprecherausschuß und stellen ein Zwanzigstel der leitenden Angestellten, jedoch mindestens drei leitende Angestellte des Unternehmens einen Antrag auf Wahl von Sprecherausschüssen (§ 20 Abs. 3 des Gesetzes), hat der Unternehmenssprecherausschuß unverzüglich eine geheime Abstimmung darüber herbeizuführen, ob Sprecherausschüsse gewählt werden sollen. Der Antrag muß spätestens ein Jahr vor Beginn des für die regelmäßigen Wahlen festgelegten Zeitraums (§ 5 Abs. 1 Satz 1 des Gesetzes) bei dem Unternehmenssprecherausschuß eingehen. § 26 Abs. 1 Satz 2 und Abs. 2, die §§ 27 bis 32 Abs. 1 und 2 sowie die §§ 33 und 34 Nr. 1 bis 3 gelten entsprechend.
 
-## Dritter Teil: Besondere Vorschriften für die
-Seeschiffahrt
+## Dritter Teil: Besondere Vorschriften für die Seeschiffahrt
 
 ### § 39 — Teilnahme der Kapitäne an der Wahl
 
@@ -467,7 +502,13 @@ Werden in Landbetrieben von Seeschiffahrtsunternehmen Sprecherausschüsse gewäh
 
 4. Die in § 3 Abs. 1 Satz 1 genannte Frist für den Erlaß des Wahlausschreibens wird auf zwölf Wochen verlängert.
 
-5. Das Wahlausschreiben muß die Angabe enthalten, daßa)Einsprüche gegen die Wählerliste nur vor Ablauf von fünf Wochen seit dem Erlaß des Wahlausschreibens eingelegt werden können (§ 3 Abs. 2 Nr. 3); b)Wahlvorschläge vor Ablauf von fünf Wochen seit dem Erlaß des Wahlausschreibens beim Wahlvorstand einzureichen sind (§ 3 Abs. 2 Nr. 6); c)die Kapitäne in Briefwahl abstimmen (§ 3 Abs. 2 Nr. 10). Einsprüche gegen die Wählerliste nur vor Ablauf von fünf Wochen seit dem Erlaß des Wahlausschreibens eingelegt werden können (§ 3 Abs. 2 Nr. 3); Wahlvorschläge vor Ablauf von fünf Wochen seit dem Erlaß des Wahlausschreibens beim Wahlvorstand einzureichen sind (§ 3 Abs. 2 Nr. 6); die Kapitäne in Briefwahl abstimmen (§ 3 Abs. 2 Nr. 10).
+5. Das Wahlausschreiben muß die Angabe enthalten, daß
+
+a) Einsprüche gegen die Wählerliste nur vor Ablauf von fünf Wochen seit dem Erlaß des Wahlausschreibens eingelegt werden können (§ 3 Abs. 2 Nr. 3);
+
+b) Wahlvorschläge vor Ablauf von fünf Wochen seit dem Erlaß des Wahlausschreibens beim Wahlvorstand einzureichen sind (§ 3 Abs. 2 Nr. 6);
+
+c) die Kapitäne in Briefwahl abstimmen (§ 3 Abs. 2 Nr. 10).
 
 6. Die in § 4 Abs. 1 genannte Frist für Einsprüche gegen die Wählerliste wird auf fünf Wochen verlängert. § 4 Abs. 2 Satz 5 zweiter Halbsatz findet keine Anwendung.
 
@@ -494,3 +535,5 @@ Werden in Landbetrieben von Seeschiffahrtsunternehmen Sprecherausschüsse gewäh
 Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Arbeit und Sozialordnung

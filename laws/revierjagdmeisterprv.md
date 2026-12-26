@@ -2,7 +2,7 @@
 
 **Abkürzung:** RevierjagdMeisterPrV
 **Ausfertigungsdatum:** 2019-04-09
-**Stand:** Ersetzt V 806-21-13-2 v. 28.12.1982, 1983 I 3 (RevierjMeistPrV)
+**Hinweis:** Ersetzt V 806-21-13-2 v. 28.12.1982, 1983 I 3 (RevierjMeistPrV)
 
 ---
 
@@ -20,13 +20,109 @@ Auf Grund des § 53 Absatz 3 in Verbindung mit Absatz 2 des Berufsbildungsgesetz
 
 (2) Die Prüfung wird von den nach § 71 Absatz 3 und 8 des Berufsbildungsgesetzes zuständigen Stellen durchgeführt.
 
+(3) Durch die Erweiterung der beruflichen Handlungsfähigkeit soll der Revierjagdmeister oder die Revierjagdmeisterin in der Lage sein, die in den nachfolgenden drei Bereichen Jagd, Betriebswirtschaft sowie Personal und Qualifizierung genannten Aufgaben (Absatz 4 Nummer 1 bis 3) in unterschiedlich strukturierten Unternehmen der Wildbewirtschaftung, der Land- und Forstwirtschaft und in der Jagdverwaltung sowie in Behörden und in Einrichtungen des Naturschutzes, in der Lebensraumgestaltung und in der Landschaftspflege wahrzunehmen. Der Revierjagdmeister oder die Revierjagdmeisterin soll dabei diese Unternehmen, Behörden und Einrichtungen oder Teile von ihnen eigenverantwortlich führen und Leitungsaufgaben ausüben können sowie auf sich verändernde Anforderungen und Rahmenbedingungen reagieren können.
+
 (4) Zur erweiterten beruflichen Handlungsfähigkeit gehören die folgenden drei Bereiche mit den jeweils genannten Aufgaben:
 
-1. Bereich Jagd: a)Planen, Kalkulieren und Organisieren aa)der Bewirtschaftung von Wildbeständen und -besätzen,bb)des Jagdbetriebes,cc)der Reviergestaltung,dd)der nachhaltigen Nutzung natürlicher Ressourcen,ee)der Lebensraumgestaltung,ff)der Landschaftspflege,gg)des Personal- und des Technikeinsatzes,hh)der Öffentlichkeitsarbeit,ii)der Wildtier- und Naturpädagogik,jj)der Qualitätssicherung,kk)des Angebots von Dienstleistungen undll)von Maßnahmen für die Vermarktung von Produkten und Dienstleistungen,jeweils unter Beachtung der Betriebsverhältnisse und der Anforderungen des Marktes,b)Entwickeln und Umsetzen von betrieblichen Qualitäts- und Quantitätsvorgaben,c)Nutzen der Möglichkeiten der Digitalisierung,d)Beachten von Vorschriften zum Datenschutz und zur Datensicherheit,e)Entscheiden über Art, Umfang, Zielsetzung und Zeitpunkt betrieblicher Maßnahmen und Abläufe,f)Durchführen, Kontrollieren und Bewerten der Maßnahmen und Arbeiten unter Beachtung von Nachhaltigkeitsaspekten sowie der Belange der Land-, Forst- und Fischereiwirtschaft, des Natur-, Tier-, Arten-, Umwelt- und Verbraucherschutzes, der Anforderungen des Marktes und der Anforderungen des Gesundheitsschutzes, der Unfallverhütung und der Qualitätssicherung,g)Vermarkten von Produkten und Dienstleistungen undh)Vorbereiten und Durchführen der erforderlichen Maßnahmen des Arbeits- und Gesundheitsschutzes in Zusammenarbeit mit den mit der Arbeitssicherheit befassten Stellen; Planen, Kalkulieren und Organisieren aa)der Bewirtschaftung von Wildbeständen und -besätzen,bb)des Jagdbetriebes,cc)der Reviergestaltung,dd)der nachhaltigen Nutzung natürlicher Ressourcen,ee)der Lebensraumgestaltung,ff)der Landschaftspflege,gg)des Personal- und des Technikeinsatzes,hh)der Öffentlichkeitsarbeit,ii)der Wildtier- und Naturpädagogik,jj)der Qualitätssicherung,kk)des Angebots von Dienstleistungen undll)von Maßnahmen für die Vermarktung von Produkten und Dienstleistungen,jeweils unter Beachtung der Betriebsverhältnisse und der Anforderungen des Marktes, der Bewirtschaftung von Wildbeständen und -besätzen, des Jagdbetriebes, der Reviergestaltung, der nachhaltigen Nutzung natürlicher Ressourcen, der Lebensraumgestaltung, der Landschaftspflege, des Personal- und des Technikeinsatzes, der Öffentlichkeitsarbeit, der Wildtier- und Naturpädagogik, der Qualitätssicherung, des Angebots von Dienstleistungen und von Maßnahmen für die Vermarktung von Produkten und Dienstleistungen, Entwickeln und Umsetzen von betrieblichen Qualitäts- und Quantitätsvorgaben, Nutzen der Möglichkeiten der Digitalisierung, Beachten von Vorschriften zum Datenschutz und zur Datensicherheit, Entscheiden über Art, Umfang, Zielsetzung und Zeitpunkt betrieblicher Maßnahmen und Abläufe, Durchführen, Kontrollieren und Bewerten der Maßnahmen und Arbeiten unter Beachtung von Nachhaltigkeitsaspekten sowie der Belange der Land-, Forst- und Fischereiwirtschaft, des Natur-, Tier-, Arten-, Umwelt- und Verbraucherschutzes, der Anforderungen des Marktes und der Anforderungen des Gesundheitsschutzes, der Unfallverhütung und der Qualitätssicherung, Vermarkten von Produkten und Dienstleistungen und Vorbereiten und Durchführen der erforderlichen Maßnahmen des Arbeits- und Gesundheitsschutzes in Zusammenarbeit mit den mit der Arbeitssicherheit befassten Stellen;
+1. Bereich Jagd:
 
-2. Bereich Betriebswirtschaft: a)Entwickeln von Zielen, Konzepten und Maßnahmen für aa)den Jagdbetrieb und die Reviergestaltung,bb)die nachhaltige Nutzung natürlicher Ressourcen,cc)die Lebensraumgestaltung und Landschaftspflege sowiedd)das Vermarkten von Produkten und Dienstleistungen,jeweils unter Beachtung der Betriebsverhältnisse und der Anforderungen des Marktes,b)Analysieren und Planen der betrieblichen Abläufe und der Betriebsorganisation nach wirtschaftlichen Gesichtspunkten unter Beachtung rechtlicher Erfordernisse sowie der Prinzipien der Nachhaltigkeit,c)kaufmännische Disposition beim Beschaffen von Betriebsmitteln und Dienstleistungen, beim Arbeits-, Material- und Maschineneinsatz sowie bei der Vermarktung von Produkten und Dienstleistungen,d)ökonomische Kontrolle der Betriebsteile und des Gesamtbetriebes,e)Planen, Kalkulieren und Beurteilen von Investitionen,f)Zusammenarbeiten mit Verbänden, Behörden und Institutionen sowie mit Marktteilnehmern und anderen Betrieben,g)Nutzen der Möglichkeiten von Information, Beratung und Förderung undh)Beachten von Vorschriften zum Datenschutz und zur Datensicherheit; Entwickeln von Zielen, Konzepten und Maßnahmen für aa)den Jagdbetrieb und die Reviergestaltung,bb)die nachhaltige Nutzung natürlicher Ressourcen,cc)die Lebensraumgestaltung und Landschaftspflege sowiedd)das Vermarkten von Produkten und Dienstleistungen,jeweils unter Beachtung der Betriebsverhältnisse und der Anforderungen des Marktes, den Jagdbetrieb und die Reviergestaltung, die nachhaltige Nutzung natürlicher Ressourcen, die Lebensraumgestaltung und Landschaftspflege sowie das Vermarkten von Produkten und Dienstleistungen, Analysieren und Planen der betrieblichen Abläufe und der Betriebsorganisation nach wirtschaftlichen Gesichtspunkten unter Beachtung rechtlicher Erfordernisse sowie der Prinzipien der Nachhaltigkeit, kaufmännische Disposition beim Beschaffen von Betriebsmitteln und Dienstleistungen, beim Arbeits-, Material- und Maschineneinsatz sowie bei der Vermarktung von Produkten und Dienstleistungen, ökonomische Kontrolle der Betriebsteile und des Gesamtbetriebes, Planen, Kalkulieren und Beurteilen von Investitionen, Zusammenarbeiten mit Verbänden, Behörden und Institutionen sowie mit Marktteilnehmern und anderen Betrieben, Nutzen der Möglichkeiten von Information, Beratung und Förderung und Beachten von Vorschriften zum Datenschutz und zur Datensicherheit;
+a) Planen, Kalkulieren und Organisieren
 
-3. Bereich Personal und Qualifizierung: a)Prüfen der betrieblichen und der persönlichen Ausbildungsvoraussetzungen,b)Planen der Ausbildung unter inhaltlichen, methodischen und zeitlichen Aspekten entsprechend den Vorgaben der Ausbildungsordnung,c)Auswählen und Einstellen von Auszubildenden,d)Durchführen der Ausbildung unter Anwendung geeigneter Methoden bei der Vermittlung von Ausbildungsinhalten,e)Hinführen der Auszubildenden zu selbständigem Handeln,f)Vorbereiten auf Prüfungen,g)Informieren und Beraten über Fortbildungsmöglichkeiten,h)Auswählen und Einstellen von Mitarbeitern und Mitarbeiterinnen,i)Übertragen von Aufgaben auf Mitarbeiter und Mitarbeiterinnen entsprechend ihrer Leistungsfähigkeit, Qualifikation und Eignung,j)Anleiten und Kontrollieren von Mitarbeitern und Mitarbeiterinnen in Arbeitsprozessen,k)kooperatives Führen sowie Fördern und Motivieren von Mitarbeitern und Mitarbeiterinnen,l)Unterstützen der beruflichen Weiterbildung von Mitarbeitern und Mitarbeiterinnen undm)Beachten von Vorschriften zum Datenschutz und zur Datensicherheit. Prüfen der betrieblichen und der persönlichen Ausbildungsvoraussetzungen, Planen der Ausbildung unter inhaltlichen, methodischen und zeitlichen Aspekten entsprechend den Vorgaben der Ausbildungsordnung, Auswählen und Einstellen von Auszubildenden, Durchführen der Ausbildung unter Anwendung geeigneter Methoden bei der Vermittlung von Ausbildungsinhalten, Hinführen der Auszubildenden zu selbständigem Handeln, Vorbereiten auf Prüfungen, Informieren und Beraten über Fortbildungsmöglichkeiten, Auswählen und Einstellen von Mitarbeitern und Mitarbeiterinnen, Übertragen von Aufgaben auf Mitarbeiter und Mitarbeiterinnen entsprechend ihrer Leistungsfähigkeit, Qualifikation und Eignung, Anleiten und Kontrollieren von Mitarbeitern und Mitarbeiterinnen in Arbeitsprozessen, kooperatives Führen sowie Fördern und Motivieren von Mitarbeitern und Mitarbeiterinnen, Unterstützen der beruflichen Weiterbildung von Mitarbeitern und Mitarbeiterinnen und Beachten von Vorschriften zum Datenschutz und zur Datensicherheit.
+aa) der Bewirtschaftung von Wildbeständen und -besätzen,
+
+bb) des Jagdbetriebes,
+
+cc) der Reviergestaltung,
+
+dd) der nachhaltigen Nutzung natürlicher Ressourcen,
+
+ee) der Lebensraumgestaltung,
+
+ff) der Landschaftspflege,
+
+gg) des Personal- und des Technikeinsatzes,
+
+hh) der Öffentlichkeitsarbeit,
+
+ii) der Wildtier- und Naturpädagogik,
+
+jj) der Qualitätssicherung,
+
+kk) des Angebots von Dienstleistungen und
+
+ll) von Maßnahmen für die Vermarktung von Produkten und Dienstleistungen,
+
+jeweils unter Beachtung der Betriebsverhältnisse und der Anforderungen des Marktes,
+
+b) Entwickeln und Umsetzen von betrieblichen Qualitäts- und Quantitätsvorgaben,
+
+c) Nutzen der Möglichkeiten der Digitalisierung,
+
+d) Beachten von Vorschriften zum Datenschutz und zur Datensicherheit,
+
+e) Entscheiden über Art, Umfang, Zielsetzung und Zeitpunkt betrieblicher Maßnahmen und Abläufe,
+
+f) Durchführen, Kontrollieren und Bewerten der Maßnahmen und Arbeiten unter Beachtung von Nachhaltigkeitsaspekten sowie der Belange der Land-, Forst- und Fischereiwirtschaft, des Natur-, Tier-, Arten-, Umwelt- und Verbraucherschutzes, der Anforderungen des Marktes und der Anforderungen des Gesundheitsschutzes, der Unfallverhütung und der Qualitätssicherung,
+
+g) Vermarkten von Produkten und Dienstleistungen und
+
+h) Vorbereiten und Durchführen der erforderlichen Maßnahmen des Arbeits- und Gesundheitsschutzes in Zusammenarbeit mit den mit der Arbeitssicherheit befassten Stellen;
+
+2. Bereich Betriebswirtschaft:
+
+a) Entwickeln von Zielen, Konzepten und Maßnahmen für
+
+aa) den Jagdbetrieb und die Reviergestaltung,
+
+bb) die nachhaltige Nutzung natürlicher Ressourcen,
+
+cc) die Lebensraumgestaltung und Landschaftspflege sowie
+
+dd) das Vermarkten von Produkten und Dienstleistungen,
+
+jeweils unter Beachtung der Betriebsverhältnisse und der Anforderungen des Marktes,
+
+b) Analysieren und Planen der betrieblichen Abläufe und der Betriebsorganisation nach wirtschaftlichen Gesichtspunkten unter Beachtung rechtlicher Erfordernisse sowie der Prinzipien der Nachhaltigkeit,
+
+c) kaufmännische Disposition beim Beschaffen von Betriebsmitteln und Dienstleistungen, beim Arbeits-, Material- und Maschineneinsatz sowie bei der Vermarktung von Produkten und Dienstleistungen,
+
+d) ökonomische Kontrolle der Betriebsteile und des Gesamtbetriebes,
+
+e) Planen, Kalkulieren und Beurteilen von Investitionen,
+
+f) Zusammenarbeiten mit Verbänden, Behörden und Institutionen sowie mit Marktteilnehmern und anderen Betrieben,
+
+g) Nutzen der Möglichkeiten von Information, Beratung und Förderung und
+
+h) Beachten von Vorschriften zum Datenschutz und zur Datensicherheit;
+
+3. Bereich Personal und Qualifizierung:
+
+a) Prüfen der betrieblichen und der persönlichen Ausbildungsvoraussetzungen,
+
+b) Planen der Ausbildung unter inhaltlichen, methodischen und zeitlichen Aspekten entsprechend den Vorgaben der Ausbildungsordnung,
+
+c) Auswählen und Einstellen von Auszubildenden,
+
+d) Durchführen der Ausbildung unter Anwendung geeigneter Methoden bei der Vermittlung von Ausbildungsinhalten,
+
+e) Hinführen der Auszubildenden zu selbständigem Handeln,
+
+f) Vorbereiten auf Prüfungen,
+
+g) Informieren und Beraten über Fortbildungsmöglichkeiten,
+
+h) Auswählen und Einstellen von Mitarbeitern und Mitarbeiterinnen,
+
+i) Übertragen von Aufgaben auf Mitarbeiter und Mitarbeiterinnen entsprechend ihrer Leistungsfähigkeit, Qualifikation und Eignung,
+
+j) Anleiten und Kontrollieren von Mitarbeitern und Mitarbeiterinnen in Arbeitsprozessen,
+
+k) kooperatives Führen sowie Fördern und Motivieren von Mitarbeitern und Mitarbeiterinnen,
+
+l) Unterstützen der beruflichen Weiterbildung von Mitarbeitern und Mitarbeiterinnen und
+
+m) Beachten von Vorschriften zum Datenschutz und zur Datensicherheit.
 
 (5) Die erfolgreich abgelegte Prüfung führt zum anerkannten Fortbildungsabschluss Revierjagdmeister oder Revierjagdmeisterin.
 
@@ -74,6 +170,8 @@ Die Meisterprüfung umfasst die folgenden Prüfungsteile:
 
 7. Maßnahmen der Land- und Forstwirtschaft sowie des Natur-, Tier- und Artenschutzes anzuwenden
 
+und dabei den Einsatz von Arbeitskräften, Maschinen, Geräten, Waffen, Optik, Munition und Betriebseinrichtungen sowie von Betriebs- und Arbeitsstoffen zu planen, zu organisieren, durchzuführen, zu kontrollieren und zu beurteilen.
+
 (2) Bei der Prüfung soll der Prüfling auch zeigen, dass er die entsprechenden Maßnahmen unter Beachtung von Wirtschaftlichkeit, der Anforderungen des Marktes, der Land- und Forstwirtschaft, berufsbezogener Rechtsvorschriften, der Erfordernisse des Tier- und Artenschutzes, des Umwelt- und Naturschutzes, der Arbeitssicherheit, der Nachhaltigkeit, des Verbraucher- und Gesundheitsschutzes sowie der Qualitätssicherung als Führungskraft durchführen kann.
 
 (3) Die Prüfung erstreckt sich auf folgende Inhalte:
@@ -115,6 +213,8 @@ Die Prüfung besteht aus
 (3) Stellt der Prüfungsausschuss fest, dass das geplante Arbeitsprojekt in dem gewählten Unternehmen nicht durchgeführt werden kann, so hat er in Abstimmung mit dem Prüfling eine gleichwertige Aufgabe für ein Arbeitsprojekt in einem geeigneten Unternehmen zu stellen.
 
 (4) Der Prüfling hat das Arbeitsprojekt schriftlich zu planen, den Verlauf der Bearbeitung sowie die Ergebnisse zu dokumentieren und in einem Fachgespräch zu erläutern. Das Fachgespräch erstreckt sich auf den Verlauf und die Ergebnisse des Arbeitsprojekts sowie auf die hierfür relevanten Prüfungsinhalte nach § 4 Absatz 3.
+
+(5) Für die Durchführung des Arbeitsprojekts steht dem Prüfling ein Zeitraum von zwölf Monaten zur Verfügung. Das Fachgespräch soll nicht länger als 120 Minuten dauern.
 
 ### § 7 — Schriftliche Prüfung
 
@@ -322,6 +422,8 @@ Die Prüfung besteht aus
 
 (2) Der Prüfling soll die vorgegebene Situation analysieren, Handlungsoptionen entwickeln, diese schriftlich darlegen und in einem Fachgespräch erläutern.
 
+(3) Für die Bearbeitung der Fallstudie stehen 120 Minuten zur Verfügung. Das Fachgespräch soll nicht länger als 30 Minuten dauern.
+
 ## Abschnitt 5: Befreiung von Prüfungsleistungen, Bewertungen in den Prüfungen, Bestehens- und Zeugnisregelungen
 
 ### § 17 — Befreiung von Prüfungsleistungen
@@ -331,6 +433,26 @@ Für die Befreiung von einzelnen Prüfungsteilen nach § 3 oder von Prüfungen n
 ### § 18 — Bewertungen in den Prüfungen
 
 (1) Die drei Prüfungsteile nach § 3 sind gesondert zu bewerten.
+
+(2) Für die Bewertung des Prüfungsteils „Jagdbetrieb, Jagd- und Wildtiermanagement und Dienstleistungen“ ist eine Note aus der Bewertung des Arbeitsprojektes (§ 6) und der Bewertung der schriftlichen Prüfung (§ 7) nach folgender Formel zu bilden:
+
+|  | Note des Prüfungsteils = [Abbildung: siehe amtliche Fassung] . |
+| --- | --- |
+
+(3) Für die Bewertung des Prüfungsteils „Betriebs- und Unternehmensführung“ ist eine Note aus der Bewertung des Arbeitsprojektes (§ 10) und der Bewertung der schriftlichen Prüfung (§ 11) nach folgender Formel zu bilden:
+
+|  | Note des Prüfungsteils = [Abbildung: siehe amtliche Fassung] . |
+| --- | --- |
+
+(4) Im Prüfungsteil „Berufsausbildung und Mitarbeiterführung“ ist zunächst eine Note für die Bewertung des Abschnitts „Berufsausbildung“ aus der Bewertung des praktischen Teils (§ 14) und der Bewertung des schriftlichen Teils (§ 15) nach folgender Formel zu bilden:
+
+|  | Note des Abschnitts Berufsausbildung = [Abbildung: siehe amtliche Fassung] . |
+| --- | --- |
+
+Anschließend ist für die Bewertung des Prüfungsteils „Berufsausbildung und Mitarbeiterführung“ eine Note aus der Bewertung der Leistung im Abschnitt „Berufsausbildung“ nach Satz 1 und der Bewertung der Fallstudie (§ 16) nach folgender Formel zu bilden:
+
+|  | Note des Prüfungsteils = [Abbildung: siehe amtliche Fassung] . |
+| --- | --- |
 
 (5) Über die Gesamtleistung in der Prüfung ist eine Note zu bilden; sie wird als arithmetisches Mittel aus den Noten für die einzelnen Prüfungsteile errechnet. Im Fall der Befreiung von einzelnen Prüfungsbestandteilen nach § 17 entfällt diese Verpflichtung.
 
@@ -377,6 +499,8 @@ Für die Befreiung von einzelnen Prüfungsteilen nach § 3 oder von Prüfungen n
 ### § 22 — Übergangsvorschriften
 
 (1) Die bis zum Ablauf des 29. April 2019 begonnenen Prüfungsverfahren können nach den bis dahin geltenden Vorschriften zu Ende geführt werden.
+
+(2) Prüflinge, die die Prüfung nach den bis zum Ablauf des 29. April 2019 geltenden Vorschriften nicht bestanden haben und die sich innerhalb von zwei Jahren ab dem 30. April 2019 zu einer Wiederholungsprüfung anmelden, können die Wiederholungsprüfung nach den bis zum Ablauf des 29. April 2019 geltenden Vorschriften ablegen.
 
 ### § 23 — Inkrafttreten, Außerkrafttreten
 

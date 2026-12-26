@@ -2,7 +2,8 @@
 
 **Abkürzung:** MOG
 **Ausfertigungsdatum:** 1972-08-31
-**Stand:** Neugefasst durch Bek. v. 7.11.2017 I 3746;
+**Stand:** zuletzt geändert durch Art. 2 G v. 23.10.2024 I Nr. 327
+**Hinweis:** Neugefasst durch Bek. v. 7.11.2017 I 3746;
 
 ---
 
@@ -22,7 +23,11 @@
 
 1. die Bestimmungen des EG-Vertrages, des Vertrages über die Europäische Union (EU-Vertrag) sowie die Bestimmungen des AEU-Vertrages,
 
-2. die Bestimmungen in Verträgen, einschließlich der zu ihnen gehörigen Akte mit Protokollen, die a)auf Grund des EG-Vertrages oderb)auf Grund des EU-Vertrages oder des AEU-Vertrages zustande gekommen sind oder zu deren Erweiterung, Ergänzung oder Durchführung oder zur Begründung einer Assoziation, Präferenz oder Freihandelszone abgeschlossen und im Bundesgesetzblatt, im Bundesanzeiger oder im Amtsblatt der Europäischen Union veröffentlicht und als in Kraft getreten bekannt gegeben sind, auf Grund des EG-Vertrages oder auf Grund des EU-Vertrages oder des AEU-Vertrages zustande gekommen sind oder zu deren Erweiterung, Ergänzung oder Durchführung oder zur Begründung einer Assoziation, Präferenz oder Freihandelszone abgeschlossen und im Bundesgesetzblatt, im Bundesanzeiger oder im Amtsblatt der Europäischen Union veröffentlicht und als in Kraft getreten bekannt gegeben sind,
+2. die Bestimmungen in Verträgen, einschließlich der zu ihnen gehörigen Akte mit Protokollen, die
+
+a) auf Grund des EG-Vertrages oder
+
+b) auf Grund des EU-Vertrages oder des AEU-Vertrages zustande gekommen sind oder zu deren Erweiterung, Ergänzung oder Durchführung oder zur Begründung einer Assoziation, Präferenz oder Freihandelszone abgeschlossen und im Bundesgesetzblatt, im Bundesanzeiger oder im Amtsblatt der Europäischen Union veröffentlicht und als in Kraft getreten bekannt gegeben sind,
 
 3. Rechtsakte der Europäischen Gemeinschaften oder der Europäischen Union auf Grund oder im Rahmen der in den Nummern 1 und 2 genannten Verträge,
 
@@ -48,11 +53,33 @@ Soweit sich aus unmittelbar geltenden Regelungen im Sinne des § 1 Absatz 2 Numm
 
 1. über die Einfuhr für das Verbringen von Marktordnungswaren aus Gebieten, die nicht zum Zollgebiet der Union im Sinne des Artikels 4 der Verordnung (EU) Nr. 952/2013 des Europäischen Parlaments und des Rates vom 9. Oktober 2013 zur Festlegung des Zollkodex der Union (ABl. L 269 vom 10.10.2013, S. 1) in der jeweils geltenden Fassung gehören, in den Geltungsbereich dieses Gesetzes, sobald die Waren zum zollrechtlich freien Verkehr überlassen werden oder wenn einer der Tatbestände des Artikels 78 Absatz 1 oder des Artikels 79 Absatz 1 der Verordnung (EU) Nr. 952/2013 erfüllt wird; dies gilt auch dann, wenn die Ware nicht einfuhrabgabenpflichtig ist;
 
-2. über die Ausfuhr a)für das Verbringen von Marktordnungswaren, die Unionswaren sind, aus dem Geltungsbereich dieses Gesetzes nach Gebieten, die nicht zum Zollgebiet der Union gehören,b)für die Überführung von Marktordnungswaren, die Unionswaren sind, in ein Zollverfahren unter zollamtlicher Überwachung,c)für die Lieferung von Marktordnungswaren, soweit sie in Regelungen im Sinne des § 1 Absatz 2 Nummer 1 bis 3 der Ausfuhr gleichgestellt ist. für das Verbringen von Marktordnungswaren, die Unionswaren sind, aus dem Geltungsbereich dieses Gesetzes nach Gebieten, die nicht zum Zollgebiet der Union gehören, für die Überführung von Marktordnungswaren, die Unionswaren sind, in ein Zollverfahren unter zollamtlicher Überwachung, für die Lieferung von Marktordnungswaren, soweit sie in Regelungen im Sinne des § 1 Absatz 2 Nummer 1 bis 3 der Ausfuhr gleichgestellt ist.
+2. über die Ausfuhr
+
+a) für das Verbringen von Marktordnungswaren, die Unionswaren sind, aus dem Geltungsbereich dieses Gesetzes nach Gebieten, die nicht zum Zollgebiet der Union gehören,
+
+b) für die Überführung von Marktordnungswaren, die Unionswaren sind, in ein Zollverfahren unter zollamtlicher Überwachung,
+
+c) für die Lieferung von Marktordnungswaren, soweit sie in Regelungen im Sinne des § 1 Absatz 2 Nummer 1 bis 3 der Ausfuhr gleichgestellt ist.
 
 > (+++ Abschn. 1 (§§ 1 bis 5): Zur Anwendung vgl. § 2 Nr. 1 LwErzgSchulproG +++)
 
 ### § 5 — Sonstige Begriffsbestimmungen
+
+Im Sinne dieses Gesetzes sind:
+
+Ausfuhrabgaben:
+
+Abgaben einschließlich Prämien und sonstiger Zuschläge, die nach unmittelbar geltenden Regelungen im Sinne des § 1 Absatz 2 Nummer 1 bis 3 oder nach Rechtsverordnungen auf Grund dieses Gesetzes bei der Ausfuhr von Marktordnungswaren erhoben werden; Ausfuhrabgaben sind Steuern im Sinne der Abgabenordnung;
+
+Ausfuhrerstattungen: Erstattungen einschließlich Berichtigungs- und Differenzbeträgen, die nach oder auf Grund von Regelungen im Sinne des § 1 Absatz 2 Nummer 1 bis 3 bei der Ausfuhr von Marktordnungswaren gewährt werden;
+
+Interventionen:
+
+die Übernahme, Abgabe und Verwertung von Marktordnungswaren durch die Interventionsstelle;
+
+Lizenzen:
+
+Einfuhr- und Ausfuhrlizenzen einschließlich Teillizenzen sowie Vorausfestsetzungsbescheinigungen einschließlich Teilvorausfestsetzungsbescheinigungen für Marktordnungswaren.
 
 > (+++ Abschn. 1 (§§ 1 bis 5): Zur Anwendung vgl. § 2 Nr. 1 LwErzgSchulproG +++)
 
@@ -62,9 +89,51 @@ Soweit sich aus unmittelbar geltenden Regelungen im Sinne des § 1 Absatz 2 Numm
 
 (1) Das Bundesministerium für Ernährung und Landwirtschaft (Bundesministerium) wird ermächtigt, im Einvernehmen mit dem Bundesministerium der Finanzen und dem Bundesministerium für Wirtschaft und Energie durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, soweit dies zur Durchführung von
 
-1. Regelungen im Sinne des § 1 Absatz 2 hinsichtlich Marktordnungswaren, soweit diese Regelungen nicht unter Nummer 2 fallen, bei a)Ausfuhrerstattungen,b)Produktionserstattungen,c)Übergangsbeihilfen,d)Denaturierungsbeihilfen,e)Nichtvermarktungsbeihilfen,f)Beihilfen an Erzeuger oder Käufer,g)flächenbezogenen oder produktbezogenen Beihilfen,h)Vergütungen für frühe Aufnahme von Marktordnungswaren,i)Vergütungen im Zusammenhang mit der Destillation,j)Beihilfen an Erzeuger oder Agrarorganisationen für die Entnahme von Marktordnungswaren aus dem Handel, für die Ernte von Marktordnungswaren vor deren Reife oder für das Nichternten von Marktordnungswaren einschließlich der Verwaltungskosten,k)Vergütungen zum Ausgleich von Lagerkosten,l)Beihilfen für private Lagerhaltung,m)Beihilfen zur Erleichterung des Absatzes,n)Beihilfen für die Herstellung von Marktordnungswaren, die für bestimmte Zwecke verwendet werden,o)Einfuhrsubventionen zum Zwecke des Preisausgleichs,p)Erstattungen und Subventionen im innergemeinschaftlichen Handel,q)Beträgen, die zum Zwecke des Währungsausgleichs bei der Einfuhr oder Ausfuhr oder im innergemeinschaftlichen Handel gewährt werden,r)Beihilfen zur Produktionsverringerung oder Aufgabe der Produktion,s)Beihilfen an Agrarorganisationen sowie zu Betriebsfonds oder anderen Fonds dieser Organisationen,t)sonstigen Vergünstigungen zu Marktordnungszwecken, Ausfuhrerstattungen, Produktionserstattungen, Übergangsbeihilfen, Denaturierungsbeihilfen, Nichtvermarktungsbeihilfen, Beihilfen an Erzeuger oder Käufer, flächenbezogenen oder produktbezogenen Beihilfen, Vergütungen für frühe Aufnahme von Marktordnungswaren, Vergütungen im Zusammenhang mit der Destillation, Beihilfen an Erzeuger oder Agrarorganisationen für die Entnahme von Marktordnungswaren aus dem Handel, für die Ernte von Marktordnungswaren vor deren Reife oder für das Nichternten von Marktordnungswaren einschließlich der Verwaltungskosten, Vergütungen zum Ausgleich von Lagerkosten, Beihilfen für private Lagerhaltung, Beihilfen zur Erleichterung des Absatzes, Beihilfen für die Herstellung von Marktordnungswaren, die für bestimmte Zwecke verwendet werden, Einfuhrsubventionen zum Zwecke des Preisausgleichs, Erstattungen und Subventionen im innergemeinschaftlichen Handel, Beträgen, die zum Zwecke des Währungsausgleichs bei der Einfuhr oder Ausfuhr oder im innergemeinschaftlichen Handel gewährt werden, Beihilfen zur Produktionsverringerung oder Aufgabe der Produktion, Beihilfen an Agrarorganisationen sowie zu Betriebsfonds oder anderen Fonds dieser Organisationen, sonstigen Vergünstigungen zu Marktordnungszwecken,
+1. Regelungen im Sinne des § 1 Absatz 2 hinsichtlich Marktordnungswaren, soweit diese Regelungen nicht unter Nummer 2 fallen, bei
+
+a) Ausfuhrerstattungen,
+
+b) Produktionserstattungen,
+
+c) Übergangsbeihilfen,
+
+d) Denaturierungsbeihilfen,
+
+e) Nichtvermarktungsbeihilfen,
+
+f) Beihilfen an Erzeuger oder Käufer,
+
+g) flächenbezogenen oder produktbezogenen Beihilfen,
+
+h) Vergütungen für frühe Aufnahme von Marktordnungswaren,
+
+i) Vergütungen im Zusammenhang mit der Destillation,
+
+j) Beihilfen an Erzeuger oder Agrarorganisationen für die Entnahme von Marktordnungswaren aus dem Handel, für die Ernte von Marktordnungswaren vor deren Reife oder für das Nichternten von Marktordnungswaren einschließlich der Verwaltungskosten,
+
+k) Vergütungen zum Ausgleich von Lagerkosten,
+
+l) Beihilfen für private Lagerhaltung,
+
+m) Beihilfen zur Erleichterung des Absatzes,
+
+n) Beihilfen für die Herstellung von Marktordnungswaren, die für bestimmte Zwecke verwendet werden,
+
+o) Einfuhrsubventionen zum Zwecke des Preisausgleichs,
+
+p) Erstattungen und Subventionen im innergemeinschaftlichen Handel,
+
+q) Beträgen, die zum Zwecke des Währungsausgleichs bei der Einfuhr oder Ausfuhr oder im innergemeinschaftlichen Handel gewährt werden,
+
+r) Beihilfen zur Produktionsverringerung oder Aufgabe der Produktion,
+
+s) Beihilfen an Agrarorganisationen sowie zu Betriebsfonds oder anderen Fonds dieser Organisationen,
+
+t) sonstigen Vergünstigungen zu Marktordnungszwecken,
 
 2. Regelungen im Sinne des § 1 Absatz 2 bei Direktzahlungen
+
+erforderlich ist, Vorschriften zu erlassen über das Verfahren sowie über die Voraussetzungen und die Höhe dieser Vergünstigungen, soweit sie nach den Regelungen im Sinne des § 1 Absatz 2 bestimmt, bestimmbar oder begrenzt sind.
 
 (2) In Rechtsverordnungen nach Absatz 1 können, soweit dies in Regelungen im Sinne des § 1 Absatz 2 vorgesehen ist, im Rahmen einer Verbilligung der Abgabe von Marktordnungswaren Preise vorgeschrieben werden, um zu gewährleisten, dass der Zweck der Vergünstigung erreicht wird.
 
@@ -90,6 +159,8 @@ Soweit sich aus unmittelbar geltenden Regelungen im Sinne des § 1 Absatz 2 Numm
 
 4. die Angabe der Güteklasse, der Haltungsform, der Erzeugerkennzeichnung oder sonstige Angaben in Rechnungen, Lieferscheinen oder sonstigen Transportbegleitpapieren, ausgenommen in Rechnungen, Lieferscheinen oder sonstigen Transportbegleitpapieren des Einzelhandels, unter der die Marktordnungswaren jeweils geliefert, verkauft oder sonst in den Verkehr gebracht werden,
 
+soweit sie nach den Regelungen im Sinne des § 1 Absatz 2 Nummer 1 bis 3 bestimmt, bestimmbar oder begrenzt sind. In Rechtsverordnungen nach Satz 1 Nummer 1 kann auch bestimmt werden, dass Vermarktungsvorschriften ganz oder teilweise nicht anzuwenden sind.
+
 (2) In Rechtsverordnungen nach Absatz 1 kann vorgeschrieben werden, dass für Marktordnungswaren, für die Vorschriften im Sinne des § 1 Absatz 2 Nummer 1 bis 3 erlassen sind, in öffentlichen Bekanntmachungen oder in Mitteilungen, die für einen größeren Kreis von Personen bestimmt sind, nicht ohne Angabe der gesetzlichen Vermarktungsnorm geworben werden darf, sofern dabei Preise angegeben werden, die sich unmittelbar oder mittelbar auf eine Gewichtseinheit oder -klasse beziehen.
 
 (3) § 6 Absatz 4 Satz 2 und Absatz 5 gilt entsprechend.
@@ -103,6 +174,8 @@ Soweit sich aus unmittelbar geltenden Regelungen im Sinne des § 1 Absatz 2 Numm
 1. die Erledigung einzelner Maßnahmen bei Alkohol, der aus Marktordnungswaren hergestellt wird, den mit der Durchführung des Alkoholsteuergesetzes betrauten Finanzbehörden,
 
 2. die Zuständigkeit für die Überwachung der zweck- und fristgerechten Verwendung von Waren, die aus Interventionsbeständen eines Mitgliedstaates abgegeben werden, den Bundesfinanzbehörden
+
+zu übertragen.
 
 (2) Die Interventionsstelle gibt nach Weisung des Bundesministeriums die zur Durchführung der Intervention erforderlichen Richtlinien bekannt.
 
@@ -119,6 +192,26 @@ Soweit sich aus unmittelbar geltenden Regelungen im Sinne des § 1 Absatz 2 Numm
 1. die Vorschriften zur Durchführung von Regelungen im Sinne des § 1 Absatz 2 hinsichtlich Marktordnungswaren oder Direktzahlungen erforderlich sind und
 
 2. im Falle der Zuordnung von Mengen die Zuordnung nach den Regelungen im Sinne des § 1 Absatz 2 bestimmt, bestimmbar oder begrenzt ist.
+
+In Rechtsverordnungen nach Satz 1 können insbesondere
+
+1. die Voraussetzungen für die Zuordnung von Mengen und die Festlegung der Höhe von Mengen,
+
+2. die Aufteilung, Zuteilung, Kürzung, Entziehung und sonstige Änderung von Mengen unter Einschluss der Zuweisung von Mengen zu Flächen oder Betrieben,
+
+3. die Übertragung von Mengen, wobei
+
+a) persönliche, örtliche und zeitliche Übertragungsbeschränkungen,
+
+b) die Übernahme und Abgabe von Mengen durch staatliche Stellen sowie
+
+c) sonstige Ausgestaltungen des Systems zur Übertragung von Mengen
+
+vorgesehen werden können, und
+
+4. die Bildung und Verwendung von nationalen oder regionalen Mengenreserven
+
+geregelt werden. § 6 Absatz 4 Satz 2 und Absatz 5 gilt entsprechend.
 
 (2) Soweit Rechtsverordnungen nach Absatz 1 von Bundesfinanzbehörden durchgeführt werden, sind die Vorschriften der Abgabenordnung entsprechend anzuwenden, sofern nicht durch dieses Gesetz oder durch Rechtsverordnung auf Grund dieses Gesetzes eine von diesen Vorschriften abweichende Regelung getroffen ist.
 
@@ -152,7 +245,15 @@ Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministeriu
 
 1. Maßnahmen gegen drohende oder eingetretene Störungen bestimmter Märkte, die durch erhebliche Preissteigerungen oder Preisrückgänge auf dem Binnenmarkt oder Märkten in Drittländern oder andere Ereignisse oder Umstände hervorgerufen worden sind, oder
 
-2. Maßnahmen zur Stützung bestimmter Märkte auf Grund von Marktstörungen, a)die sich aus der Anwendung von Maßnahmen zur Bekämpfung der Ausbreitung von Tierseuchen ergeben können,b)die auf einen Vertrauensverlust der Verbraucher infolge von Risiken für die menschliche, tierische oder pflanzliche Gesundheit durch Lebensmittel oder landwirtschaftliche Erzeugnisse und infolge von Krankheiten oder von Tier- und Pflanzenseuchen zurückzuführen sind, oderc)auf Grund einer sehr schnellen Verschlechterung der Erzeugungs- und Marktbedingungen(außergewöhnliche Maßnahmen) erforderlich ist, Vorschriften zu erlassen über das Verfahren sowie über Voraussetzungen, Umfang und Höhe von Vergünstigungen bei den außergewöhnlichen Maßnahmen, soweit die Vergünstigungen nach den Regelungen im Sinne des § 1 Absatz 2 Nummer 1 bis 3 bestimmt, bestimmbar oder begrenzt sind. die sich aus der Anwendung von Maßnahmen zur Bekämpfung der Ausbreitung von Tierseuchen ergeben können, die auf einen Vertrauensverlust der Verbraucher infolge von Risiken für die menschliche, tierische oder pflanzliche Gesundheit durch Lebensmittel oder landwirtschaftliche Erzeugnisse und infolge von Krankheiten oder von Tier- und Pflanzenseuchen zurückzuführen sind, oder auf Grund einer sehr schnellen Verschlechterung der Erzeugungs- und Marktbedingungen
+2. Maßnahmen zur Stützung bestimmter Märkte auf Grund von Marktstörungen,
+
+a) die sich aus der Anwendung von Maßnahmen zur Bekämpfung der Ausbreitung von Tierseuchen ergeben können,
+
+b) die auf einen Vertrauensverlust der Verbraucher infolge von Risiken für die menschliche, tierische oder pflanzliche Gesundheit durch Lebensmittel oder landwirtschaftliche Erzeugnisse und infolge von Krankheiten oder von Tier- und Pflanzenseuchen zurückzuführen sind, oder
+
+c) auf Grund einer sehr schnellen Verschlechterung der Erzeugungs- und Marktbedingungen
+
+(außergewöhnliche Maßnahmen) erforderlich ist, Vorschriften zu erlassen über das Verfahren sowie über Voraussetzungen, Umfang und Höhe von Vergünstigungen bei den außergewöhnlichen Maßnahmen, soweit die Vergünstigungen nach den Regelungen im Sinne des § 1 Absatz 2 Nummer 1 bis 3 bestimmt, bestimmbar oder begrenzt sind.
 
 (2) Rechtsverordnungen auf Grund der Ermächtigungen der §§ 6, 6a, 7, 8, 9, 9a und 12 können auch zur Durchführung außergewöhnlicher Maßnahmen erlassen werden. Vergünstigungen bei außergewöhnlichen Maßnahmen können, auch in Verbindung mit den §§ 6, 6a, 7, 8, 9, 9a und 12, miteinander verknüpft werden, wenn Regelungen im Sinne des § 1 Absatz 2 dies vorsehen.
 
@@ -163,6 +264,12 @@ Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministeriu
 1. zur sachgerechten Durchführung der Regelungen im Sinne des § 1 Absatz 2 dienlich ist oder
 
 2. aus sachlichen Gründen geboten erscheint.
+
+In den in Satz 1 bezeichneten Rechtsverordnungen können insbesondere
+
+1. Einzelheiten der Berechnung von Vergünstigungen geregelt werden oder
+
+2. Beträge für Nichtmitglieder einer Agrarorganisation festgesetzt werden, die den tatsächlichen Kosten entsprechen, die der Agrarorganisation bei der ganzen oder teilweisen Durchführung von außergewöhnlichen Maßnahmen entstehen und die bei der Berechnung der Vergünstigung in Abzug zu bringen sind.
 
 (5) Rechtsverordnungen bedürfen abweichend von Absatz 1 der Zustimmung des Bundesrates, wenn die Länder Maßnahmen nach Absatz 1 durchführen oder an der Durchführung dieser Maßnahmen mitwirken. Rechtsverordnungen nach Absatz 1, auch in Verbindung mit Absatz 2 oder Absatz 3, können auch in den Fällen des Satzes 1 ohne Zustimmung des Bundesrates erlassen werden, wenn ihr unverzügliches Inkrafttreten zur Durchführung von Regelungen im Sinne des § 1 Absatz 2 Nummer 1 bis 3 erforderlich oder nach Absatz 4 Satz 2 dienlich oder geboten erscheint und ihre Geltungsdauer auf einen bestimmten Zeitraum von höchstens sechs Monaten begrenzt wird.
 
@@ -178,6 +285,8 @@ Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministeriu
 
 3. die finanzielle Beteiligung, auch zusammen mit einer finanziellen Beteiligung nach Nummer 1 oder 2, durch Beiträge der Erzeuger nach Maßgabe des Absatzes 3 aufgebracht wird.
 
+Ein Antrag darf im Falle der finanziellen Beteiligung von Ländern nur im Benehmen mit diesen Ländern gestellt werden. Ein Anspruch, dass ein Antrag nach Satz 1 gestellt wird, besteht nicht.
+
 (2) Die Durchführung einer außergewöhnlichen Maßnahme im Sinne des Absatzes 1 bestimmt sich nach § 9b, soweit sich nichts Abweichendes nach Absatz 3 oder auf Grund des Absatzes 3 ergibt.
 
 (3) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium der Finanzen durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, Vorschriften zu erlassen über die Voraussetzungen und das Verfahren
@@ -185,6 +294,24 @@ Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministeriu
 1. bei der Leistung freiwilliger Beiträge von Erzeugern zur finanziellen Beteiligung bei außergewöhnlichen Maßnahmen nach Absatz 1 Satz 1 Nummer 1 (Beiträge) und
 
 2. bei der Erstattung nicht verausgabter Beiträge.
+
+In Rechtsverordnungen nach Satz 1 können insbesondere
+
+1. die außergewöhnlichen Maßnahmen, bei denen Beiträge in Betracht kommen,
+
+2. nähere Anforderungen an einen Erzeuger,
+
+3. nähere Anforderungen an einen Verband, der die Interessen von Erzeugern vertritt, unabhängig davon, ob dies eine Agrarorganisation ist, (Erzeugerverband) und Beiträge für diese leisten kann,
+
+4. die gemeinsame Leistung aller Beiträge für eine außergewöhnliche Maßnahme durch einen Erzeugerverband,
+
+5. Mindest- oder Höchstbeträge für die Beiträge eines Erzeugers, für die Summe aller Beiträge oder für den Anteil der Beiträge eines Erzeugers an der Summe aller Beiträge für eine Maßnahme,
+
+6. die Anwendung von Sicherheiten zur Absicherung der Beiträge oder
+
+7. ein Betrag, unterhalb dessen die Erstattung nicht verausgabter Beiträge im Einzelfall ausgeschlossen ist, wobei dieser Betrag nicht größer als der nach den allgemeinen haushaltsrechtlichen Maßgaben bei der Auszahlung von Kleinbeträgen zur Anwendung kommende Betrag sein darf, jedoch mindestens drei Euro beträgt,
+
+geregelt werden. Der Anspruch auf Teilnahme an einer außergewöhnlichen Maßnahme richtet sich ausschließlich nach den Regelungen im Sinne des § 1 Absatz 2 Nummer 1 bis 3 und den Rechtsverordnungen auf Grund dieses Gesetzes. Nicht verausgabte Beiträge werden vorbehaltlich einer Rechtsverordnung nach Satz 1 anteilmäßig erstattet. § 14 Absatz 2 gilt entsprechend. Die Erstattung von Beiträgen, die für außergewöhnliche Maßnahmen verausgabt worden sind, ist ausgeschlossen.
 
 (4) Soweit die Länder für die Durchführung einer außergewöhnlichen Maßnahme zuständig sind, sind für den Erlass der zur Durchführung von Regelungen im Sinne des § 1 Absatz 2 Nummer 1 bis 3 erforderlichen Rechtsverordnungen auf Grund der §§ 6, 6a, 8, 9, 9a, 9b, 9e, 13, 15 und 16 sowie des Absatzes 3 die Landesregierungen zuständig. § 6 Absatz 5 Satz 3 gilt entsprechend.
 
@@ -200,6 +327,24 @@ Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministeriu
 
 2. bei der Erstattung nicht verausgabter Beiträge.
 
+In Rechtsverordnungen nach Satz 1 können insbesondere
+
+1. die außergewöhnlichen Maßnahmen, bei denen Beiträge in Betracht kommen,
+
+2. nähere Anforderungen an einen Erzeuger,
+
+3. nähere Anforderungen an einen Erzeugerverband,
+
+4. die gemeinsame Leistung aller Beiträge für eine außergewöhnliche Maßnahme durch einen Erzeugerverband,
+
+5. Mindest- oder Höchstbeträge für die Beiträge eines Erzeugers, für die Summe aller Beiträge oder für den Anteil der Beiträge eines Erzeugers an der Summe aller Beiträge für eine Maßnahme,
+
+6. die Anwendung von Sicherheiten zur Absicherung der Beiträge oder
+
+7. ein Betrag, unterhalb dessen die Erstattung nicht verausgabter Beiträge im Einzelfall ausgeschlossen ist, wobei dieser Betrag nicht größer als der nach den allgemeinen haushaltsrechtlichen Maßgaben bei der Auszahlung von Kleinbeträgen zur Anwendung kommende Betrag sein darf, jedoch mindestens drei Euro beträgt,
+
+geregelt werden. Der Anspruch auf Teilnahme an einer außergewöhnlichen Maßnahme richtet sich ausschließlich nach den Regelungen im Sinne des § 1 Absatz 2 Nummer 1 bis 3 und den Rechtsverordnungen auf Grund dieses Gesetzes. Nicht verausgabte Beiträge werden vorbehaltlich einer Rechtsverordnung nach Satz 1 anteilmäßig erstattet. § 14 Absatz 2 gilt entsprechend. Die Erstattung von Beiträgen, die für außergewöhnliche Maßnahmen verausgabt worden sind, ist ausgeschlossen.
+
 > (+++ Abschn. 2 (§§ 6 bis 17): Zur Anwendung vgl. § 2 Nr. 1 LwErzgSchulproG +++)
 
 ### § 9e — Vorbehalt der Nachprüfung
@@ -209,6 +354,14 @@ Das Bundesministerium wird ermächtigt, durch Rechtsverordnung mit Zustimmung de
 1. zu bestimmen, dass begünstigende Bescheide über Vergünstigungen, soweit und solange der Sachverhalt nicht abschließend geprüft ist, allgemein oder im Einzelfall nur unter dem Vorbehalt der Nachprüfung erlassen werden, und
 
 2. die näheren Einzelheiten des Verfahrens unter Berücksichtigung der Vorschriften der Abgabenordnung über die Steuerfestsetzung unter Vorbehalt der Nachprüfung für Steuern im Sinne des § 169 Absatz 2 Satz 1 Nummer 2 der Abgabenordnung zu regeln.
+
+Es bedürfen Rechtsverordnungen nach Satz 1
+
+1. bezüglich anderweitiger Verpflichtungen des Einvernehmens mit dem Bundesministerium der Finanzen, dem Bundesministerium für Wirtschaft und Energie und dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit und
+
+2. bezüglich Ausfuhrerstattungen des Einvernehmens mit dem Bundesministerium der Finanzen und dem Bundesministerium für Wirtschaft und Energie.
+
+§ 6 Absatz 4 Satz 2 und Absatz 5 gilt entsprechend.
 
 > (+++ Abschn. 2 (§§ 6 bis 17): Zur Anwendung vgl. § 2 Nr. 1 LwErzgSchulproG +++)
 
@@ -236,7 +389,15 @@ Der Begünstigte trägt, soweit nicht Regelungen im Sinne des § 1 Absatz 2 etwa
 
 1. das Verfahren bei Abgaben zu Marktordnungszwecken und
 
-2. die a)Voraussetzungen dieser Abgaben undb)die Höhe dieser Abgaben einschließlich der Einzelheiten der Berechnung der Abgabenhöhe, insbesondere unter Berücksichtigung von Referenzzeiträumen, Voraussetzungen dieser Abgaben und die Höhe dieser Abgaben einschließlich der Einzelheiten der Berechnung der Abgabenhöhe, insbesondere unter Berücksichtigung von Referenzzeiträumen,
+2. die
+
+a) Voraussetzungen dieser Abgaben und
+
+b) die Höhe dieser Abgaben einschließlich der Einzelheiten der Berechnung der Abgabenhöhe, insbesondere unter Berücksichtigung von Referenzzeiträumen,
+
+soweit sie nach den Regelungen im Sinne des § 1 Absatz 2 Nummer 1 bis 3 bestimmt, bestimmbar oder nach oben begrenzt sind.
+
+Rechtsverordnungen nach Satz 1 bedürfen jedoch der Zustimmung des Bundesrates, soweit der eigentlichen Abgabenerhebung ein selbständiges Verwaltungsverfahren vorgeschaltet ist, das von den Ländern durchgeführt wird. § 6 Absatz 4 Satz 2 gilt entsprechend.
 
 (3) In Rechtsverordnungen nach Absatz 2 Satz 1 können Abnehmer von Marktordnungswaren, die Abgaben zu Marktordnungszwecken unterliegen, zum Einbehalten und Abführen der Abgaben sowie zum Erstatten zu viel einbehaltener Abgaben verpflichtet werden, soweit dies zur Durchführung von Regelungen im Sinne des § 1 Absatz 2 Nummer 1 bis 3 erforderlich ist. Dabei kann vorgeschrieben werden, dass der so Verpflichtete (Abführungspflichtiger) von den Bundesfinanzbehörden für die Abgaben in Anspruch genommen werden kann,
 
@@ -290,9 +451,19 @@ In Rechtsverordnungen nach § 15 können Meldepflichten, Aufzeichnungspflichten,
 
 (1) Wer eine Vergünstigung in Anspruch nimmt oder an einer Intervention teilnimmt (Begünstigter), hat, soweit dies zur Durchführung von Regelungen im Sinne des § 1 Absatz 2 oder von Rechtsverordnungen auf Grund dieses Gesetzes erforderlich ist, in dem notwendigen Umfang die Entnahme von Mustern und Proben ohne Entschädigung zu dulden. Das Gleiche gilt für denjenigen, der, ohne Begünstigter zu sein,
 
-1. Marktordnungswaren a)erzeugt, gewinnt, be- oder verarbeitet,b)zum Verkauf vorrätig hält, anbietet, feilhält, bewirbt, liefert, verkauft oder sonst in den Verkehr bringt,c)ein- oder ausführt oder sonst in den oder aus dem Geltungsbereich dieses Gesetzes verbringt,d)besitzt oder erzeugt, gewinnt, be- oder verarbeitet, zum Verkauf vorrätig hält, anbietet, feilhält, bewirbt, liefert, verkauft oder sonst in den Verkehr bringt, ein- oder ausführt oder sonst in den oder aus dem Geltungsbereich dieses Gesetzes verbringt, besitzt oder
+1. Marktordnungswaren
+
+a) erzeugt, gewinnt, be- oder verarbeitet,
+
+b) zum Verkauf vorrätig hält, anbietet, feilhält, bewirbt, liefert, verkauft oder sonst in den Verkehr bringt,
+
+c) ein- oder ausführt oder sonst in den oder aus dem Geltungsbereich dieses Gesetzes verbringt,
+
+d) besitzt oder
 
 2. Eigentümer, Besitzer oder Bewirtschafter von landwirtschaftlichen Flächen ist,
+
+soweit dies zur Überwachung der in § 1 Absatz 2 genannten Regelungen erforderlich ist.
 
 (2) Für Überwachungsmaßnahmen einschließlich Warenuntersuchungen durch Behörden des Bundes im Zusammenhang mit Vergünstigungen können, vorbehaltlich des Absatzes 3, Gebühren und Auslagen erhoben werden, soweit nicht Regelungen im Sinne des § 1 Absatz 2 entgegenstehen. Gebührenschuldner ist, soweit in den in Satz 1 genannten Regelungen nichts anderes bestimmt ist, der Begünstigte. Sind Überwachungsmaßnahmen einschließlich Warenuntersuchungen bei Beteiligten, die nicht Gebührenschuldner sind, vorzunehmen und können die für die Durchführung dieser Maßnahmen zu erhebenden Gebühren keinem einzelnen Gebührenschuldner zugerechnet werden, kann in Rechtsverordnungen nach § 15 vorgeschrieben werden, wie die Gebühren auf die Beteiligten, die in diesem Falle als Gebührenschuldner gelten, zu verteilen sind.
 
@@ -338,6 +509,8 @@ Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministeriu
 
 4. der Überwachung der Einhaltung gemeinsamer Mindestpreisregelungen bei der Einfuhr und Ausfuhr von Marktordnungswaren
 
+sowie über die Voraussetzungen und den Umfang dieser Maßnahmen, soweit sie nach den Regelungen im Sinne des § 1 Absatz 2 Nummer 1 bis 3 bestimmt oder bestimmbar sind. Hinsichtlich des Satzes 1 Nummer 2 gilt § 13 Absatz 1 Satz 3 entsprechend.
+
 ### § 22 — Mengenkontingente
 
 (1) Soweit Regelungen im Sinne des § 1 Absatz 2 Nummer 1 bis 3 vorsehen, dass Genehmigungen im Sinne des § 18 Absatz 1 oder 2 insgesamt nur bis zu einer bestimmten Menge oder einem bestimmten Wert erteilt werden dürfen, sind diese so zu erteilen, dass die zugelassenen Mengen und Werte volkswirtschaftlich zweckmäßig ausgenutzt werden können. Dabei ist der Versorgungslage, der Wirtschaftlichkeit dieser Geschäfte und der Pflege bestehender Handelsbeziehungen Rechnung zu tragen. Im Rahmen dieser Grundsätze kann die Erteilung dieser Genehmigungen von sachlichen und persönlichen Voraussetzungen abhängig gemacht werden. Unternehmen, die durch die Beschränkung der Geschäfte in der Ausübung ihres Gewerbes besonders betroffen sind, können bevorzugt berücksichtigt werden.
@@ -376,7 +549,11 @@ Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministeriu
 
 1. (weggefallen)
 
-2. soweit nicht Regelungen im Sinne des § 1 Absatz 2 Nummer 1 bis 3 entgegenstehen und soweit dadurch nicht unangemessene Abgabenvorteile entstehen, für Waren, für die eine Ausfuhrabgabe vorgesehen ist, Befreiung von, Erlass oder Erstattung der Abgabe anzuordnen a)unter den sinngemäß anzuwendenden Voraussetzungen des § 29 Absatz 1 des Zollverwaltungsgesetzes; § 29 Absatz 2 des Zollverwaltungsgesetzes gilt sinngemäß,b)bei Waren, die in das Zolllagerverfahren oder in die aktive oder passive Veredelung übergeführt worden sind. unter den sinngemäß anzuwendenden Voraussetzungen des § 29 Absatz 1 des Zollverwaltungsgesetzes; § 29 Absatz 2 des Zollverwaltungsgesetzes gilt sinngemäß, bei Waren, die in das Zolllagerverfahren oder in die aktive oder passive Veredelung übergeführt worden sind.
+2. soweit nicht Regelungen im Sinne des § 1 Absatz 2 Nummer 1 bis 3 entgegenstehen und soweit dadurch nicht unangemessene Abgabenvorteile entstehen, für Waren, für die eine Ausfuhrabgabe vorgesehen ist, Befreiung von, Erlass oder Erstattung der Abgabe anzuordnen
+
+a) unter den sinngemäß anzuwendenden Voraussetzungen des § 29 Absatz 1 des Zollverwaltungsgesetzes; § 29 Absatz 2 des Zollverwaltungsgesetzes gilt sinngemäß,
+
+b) bei Waren, die in das Zolllagerverfahren oder in die aktive oder passive Veredelung übergeführt worden sind.
 
 (3) § 14 Absatz 1 und die §§ 15 und 16 gelten für Ausfuhrabgaben entsprechend mit der Maßgabe, dass die Rechtsverordnungen vom Bundesministerium der Finanzen im Einvernehmen mit dem Bundesministerium für Wirtschaft und Energie und dem Bundesministerium erlassen werden.
 
@@ -396,7 +573,13 @@ Für Maßnahmen, die in Regelungen im Sinne des § 1 Absatz 2 Nummer 1 bis 3 bei
 
 1. Die Erteilung von Lizenzen und die Festsetzung von Ausfuhrabgaben und Ausfuhrerstattungen in der Lizenz können von der Marktordnungsstelle nur auf Weisung des Bundesministeriums ganz oder teilweise eingestellt oder abgelehnt werden.
 
-2. a)Auf Weisung des Bundesministeriums der Finanzen können für die Dauer von höchstens drei Tagen aa)die Abfertigung bei der Einfuhr und Ausfuhr von Marktordnungswaren vorläufig ausgesetzt werden undbb)das Verbringen und Überführen von Marktordnungswaren, die bisher ohne zollamtliche Abfertigung in den freien Verkehr im Geltungsbereich dieses Gesetzes treten durften, in den freien Verkehr im Geltungsbereich dieses Gesetzes durch Bekanntmachung im Bundesanzeiger untersagt werden.b)Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium der Finanzen und dem Bundesministerium für Wirtschaft und Energie durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, anzuordnen, dass die Einfuhr und Ausfuhr von Marktordnungswaren ausgesetzt oder beschränkt, insbesondere von einer Erlaubnis oder Genehmigung abhängig gemacht werden; in der Rechtsverordnung können Vorschriften über das Verfahren erlassen, Vorschriften über Lizenzen auf die Erlaubnis und Genehmigung für anwendbar erklärt, die Stellung einer Kaution vorgesehen sowie deren Höhe festgesetzt werden; die Kaution darf fünf vom Hundert des durchschnittlichen Marktwertes der Waren auf der Großhandelsstufe nicht übersteigen. Auf Weisung des Bundesministeriums der Finanzen können für die Dauer von höchstens drei Tagen aa)die Abfertigung bei der Einfuhr und Ausfuhr von Marktordnungswaren vorläufig ausgesetzt werden undbb)das Verbringen und Überführen von Marktordnungswaren, die bisher ohne zollamtliche Abfertigung in den freien Verkehr im Geltungsbereich dieses Gesetzes treten durften, in den freien Verkehr im Geltungsbereich dieses Gesetzes durch Bekanntmachung im Bundesanzeiger untersagt werden. die Abfertigung bei der Einfuhr und Ausfuhr von Marktordnungswaren vorläufig ausgesetzt werden und das Verbringen und Überführen von Marktordnungswaren, die bisher ohne zollamtliche Abfertigung in den freien Verkehr im Geltungsbereich dieses Gesetzes treten durften, in den freien Verkehr im Geltungsbereich dieses Gesetzes durch Bekanntmachung im Bundesanzeiger untersagt werden. Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium der Finanzen und dem Bundesministerium für Wirtschaft und Energie durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, anzuordnen, dass die Einfuhr und Ausfuhr von Marktordnungswaren ausgesetzt oder beschränkt, insbesondere von einer Erlaubnis oder Genehmigung abhängig gemacht werden; in der Rechtsverordnung können Vorschriften über das Verfahren erlassen, Vorschriften über Lizenzen auf die Erlaubnis und Genehmigung für anwendbar erklärt, die Stellung einer Kaution vorgesehen sowie deren Höhe festgesetzt werden; die Kaution darf fünf vom Hundert des durchschnittlichen Marktwertes der Waren auf der Großhandelsstufe nicht übersteigen.
+2. a) Auf Weisung des Bundesministeriums der Finanzen können für die Dauer von höchstens drei Tagen
+
+aa) die Abfertigung bei der Einfuhr und Ausfuhr von Marktordnungswaren vorläufig ausgesetzt werden und
+
+bb) das Verbringen und Überführen von Marktordnungswaren, die bisher ohne zollamtliche Abfertigung in den freien Verkehr im Geltungsbereich dieses Gesetzes treten durften, in den freien Verkehr im Geltungsbereich dieses Gesetzes durch Bekanntmachung im Bundesanzeiger untersagt werden.
+
+b) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium der Finanzen und dem Bundesministerium für Wirtschaft und Energie durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, anzuordnen, dass die Einfuhr und Ausfuhr von Marktordnungswaren ausgesetzt oder beschränkt, insbesondere von einer Erlaubnis oder Genehmigung abhängig gemacht werden; in der Rechtsverordnung können Vorschriften über das Verfahren erlassen, Vorschriften über Lizenzen auf die Erlaubnis und Genehmigung für anwendbar erklärt, die Stellung einer Kaution vorgesehen sowie deren Höhe festgesetzt werden; die Kaution darf fünf vom Hundert des durchschnittlichen Marktwertes der Waren auf der Großhandelsstufe nicht übersteigen.
 
 3. Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium der Finanzen und dem Bundesministerium für Wirtschaft und Energie durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, zur Sicherung von durch die Europäische Union festzusetzenden Ausfuhrabgaben Vorschriften zu erlassen über die Voraussetzungen, die Höhe und das Verfahren der Hinterlegung eines Betrages oder der Stellung einer Sicherheit; der zu hinterlegende Betrag und die Sicherheit können bis zu einer Höhe bemessen werden, bei der eine entsprechende Ausfuhrabgabe geeignet ist, die Marktstörung oder die Gefahr einer Marktstörung zu beheben.
 
@@ -438,6 +621,8 @@ Für Maßnahmen, die in Regelungen im Sinne des § 1 Absatz 2 Nummer 1 bis 3 bei
 
 3. nach § 6 Absatz 1 Nummer 1 Buchstabe c, g, h, j, l, r und s und § 6a Absatz 1 die Marktordnungsstelle
 
+bestimmt werden. Wird bei Regelungen nach Satz 1 Nummer 2 die Sozialversicherung für Landwirtschaft, Forsten und Gartenbau als für die Durchführung zuständige Stelle bestimmt, bedarf die Rechtsverordnung des Einvernehmens des Bundesministeriums für Arbeit und Soziales. Satz 1 gilt nicht, soweit Regelungen im Sinne des § 1 Absatz 2 Nummer 4 Bestimmungen über die Zuständigkeit enthalten. Bei Regelungen nach Satz 1 bedürfen Rechtsverordnungen nach § 6 Absatz 1 Nummer 1 Buchstabe b, d, e, f, g, h, j, m, n, r, s und t der Zustimmung des Bundesrates. § 6 Absatz 4 Satz 2 gilt entsprechend.
+
 (3) Das Bundesministerium wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates die Marktordnungsstelle als zuständige Stelle für die Durchführung von Regelungen im Sinne des § 1 Absatz 2 Nummer 1 bis 3 hinsichtlich Marktordnungswaren zu bestimmen. § 6 Absatz 4 Satz 2 gilt entsprechend.
 
 ### § 31a — Aufsicht; Kostenerstattung
@@ -449,6 +634,8 @@ Für Maßnahmen, die in Regelungen im Sinne des § 1 Absatz 2 Nummer 1 bis 3 bei
 1. die Übertragung der Aufsicht an die Bundesanstalt,
 
 2. die Einzelheiten der Aufsicht
+
+zu regeln, soweit dies erforderlich ist, um Anforderungen in Regelungen in § 1 Absatz 2 Nummer 1 bis 3 hinsichtlich der Abwicklung von Zahlungen im Rahmen der Gemeinsamen Agrarpolitik einzuhalten.
 
 (3) Wird bei einer Regelung nach § 31 Absatz 2 Satz 1 Nummer 2 die Sozialversicherung für Landwirtschaft, Forsten und Gartenbau als für die Durchführung zuständige Stelle bestimmt, werden ihr alle Verwaltungskosten, die ihr durch die Wahrnehmung der Aufgabe entstehen, vom Bund erstattet.
 
@@ -492,7 +679,15 @@ Für Maßnahmen, die in Regelungen im Sinne des § 1 Absatz 2 Nummer 1 bis 3 bei
 
 (1) Betriebsdaten sind die in der Anlage bezeichneten Daten,
 
-1. die zur Durchführung a)von Regelungen im Sinne des § 1 Absatz 2 hinsichtlich Marktordnungswaren oder Direktzahlungen,b)dieses Gesetzes oderc)der auf Grund dieses Gesetzes erlassenen Rechtsverordnungenerhoben oder übermittelt werden oder von Regelungen im Sinne des § 1 Absatz 2 hinsichtlich Marktordnungswaren oder Direktzahlungen, dieses Gesetzes oder der auf Grund dieses Gesetzes erlassenen Rechtsverordnungen
+1. die zur Durchführung
+
+a) von Regelungen im Sinne des § 1 Absatz 2 hinsichtlich Marktordnungswaren oder Direktzahlungen,
+
+b) dieses Gesetzes oder
+
+c) der auf Grund dieses Gesetzes erlassenen Rechtsverordnungen
+
+erhoben oder übermittelt werden oder
 
 2. die bei der Überwachung der Einhaltung von Vorschriften im Sinne der Nummer 1 erhoben werden.
 
@@ -546,11 +741,33 @@ Die nach § 12 Absatz 1 Satz 1 anzuwendenden Straf- und Bußgeldvorschriften der
 
 (3) Ordnungswidrig handelt ferner, wer
 
-1. vorsätzlich oder leichtfertig entgegen einer Vorschrift in Regelungen im Sinne des § 1 Absatz 2 hinsichtlich Marktordnungswaren oder Direktzahlungen oder in Rechtsverordnungen auf Grund dieses Gesetzes oder entgegen § 33 a)einer Melde-, Aufzeichnungs- oder Aufbewahrungspflicht zuwiderhandelt,b)eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht fristgemäß erteilt,c)Geschäftsunterlagen nicht, nicht vollständig oder nicht fristgemäß vorlegt oder die Einsichtnahme in Geschäftspapiere oder sonstige Unterlagen nicht gestattet oderd)die Besichtigung von Grundstücken oder Räumen oder eine amtliche Überwachung der zweck- oder fristgerechten Verwendung nicht gestattet, einer Melde-, Aufzeichnungs- oder Aufbewahrungspflicht zuwiderhandelt, eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht fristgemäß erteilt, Geschäftsunterlagen nicht, nicht vollständig oder nicht fristgemäß vorlegt oder die Einsichtnahme in Geschäftspapiere oder sonstige Unterlagen nicht gestattet oder die Besichtigung von Grundstücken oder Räumen oder eine amtliche Überwachung der zweck- oder fristgerechten Verwendung nicht gestattet,
+1. vorsätzlich oder leichtfertig entgegen einer Vorschrift in Regelungen im Sinne des § 1 Absatz 2 hinsichtlich Marktordnungswaren oder Direktzahlungen oder in Rechtsverordnungen auf Grund dieses Gesetzes oder entgegen § 33
+
+a) einer Melde-, Aufzeichnungs- oder Aufbewahrungspflicht zuwiderhandelt,
+
+b) eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht fristgemäß erteilt,
+
+c) Geschäftsunterlagen nicht, nicht vollständig oder nicht fristgemäß vorlegt oder die Einsichtnahme in Geschäftspapiere oder sonstige Unterlagen nicht gestattet oder
+
+d) die Besichtigung von Grundstücken oder Räumen oder eine amtliche Überwachung der zweck- oder fristgerechten Verwendung nicht gestattet,
 
 2. die Nachprüfung (§ 33) von Umständen, die nach Regelungen im Sinne des § 1 Absatz 2 hinsichtlich Marktordnungswaren oder Direktzahlungen, nach diesem Gesetz oder nach Rechtsverordnungen auf Grund dieses Gesetzes erheblich sind, dadurch verhindert oder erschwert, dass er Bücher oder Aufzeichnungen, deren Führung oder Aufbewahrung ihm nach handels- oder steuerrechtlichen Vorschriften oder nach einer auf Grund dieses Gesetzes erlassenen Rechtsverordnung obliegt, nicht oder nicht ordentlich führt, nicht aufbewahrt oder verheimlicht,
 
-3. vorsätzlich oder leichtfertig einer Rechtsverordnung nach a)§ 6 Absatz 1, auch in Verbindung mit § 9 Absatz 2, § 9b Absatz 2 oder § 9d Absatz 1,b)§ 6 Absatz 2, auch in Verbindung mit § 7 Absatz 3 Satz 2, § 9 Absatz 2, § 9b Absatz 2 oder § 9d Absatz 1,c)§ 6a Absatz 1, § 8 Absatz 1 Satz 1, § 9 Absatz 1 Satz 1, § 9a Satz 1 oder § 12 Absatz 3 Satz 1, jeweils auch in Verbindung mit § 9b Absatz 2 oder § 9d Absatz 1,d)§ 9b Absatz 1, auch in Verbindung mit § 9d Absatz 1,e)§ 9d Absatz 2 Satz 1, § 21 Satz 1 Nummer 3 oder § 24 Absatz 1 oderf)§ 15 Satz 1, auch in Verbindung mit § 16, oder § 21 Satz 1 Nummer 4oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, oder § 6 Absatz 1, auch in Verbindung mit § 9 Absatz 2, § 9b Absatz 2 oder § 9d Absatz 1, § 6 Absatz 2, auch in Verbindung mit § 7 Absatz 3 Satz 2, § 9 Absatz 2, § 9b Absatz 2 oder § 9d Absatz 1, § 6a Absatz 1, § 8 Absatz 1 Satz 1, § 9 Absatz 1 Satz 1, § 9a Satz 1 oder § 12 Absatz 3 Satz 1, jeweils auch in Verbindung mit § 9b Absatz 2 oder § 9d Absatz 1, § 9b Absatz 1, auch in Verbindung mit § 9d Absatz 1, § 9d Absatz 2 Satz 1, § 21 Satz 1 Nummer 3 oder § 24 Absatz 1 oder § 15 Satz 1, auch in Verbindung mit § 16, oder § 21 Satz 1 Nummer 4
+3. vorsätzlich oder leichtfertig einer Rechtsverordnung nach
+
+a) § 6 Absatz 1, auch in Verbindung mit § 9 Absatz 2, § 9b Absatz 2 oder § 9d Absatz 1,
+
+b) § 6 Absatz 2, auch in Verbindung mit § 7 Absatz 3 Satz 2, § 9 Absatz 2, § 9b Absatz 2 oder § 9d Absatz 1,
+
+c) § 6a Absatz 1, § 8 Absatz 1 Satz 1, § 9 Absatz 1 Satz 1, § 9a Satz 1 oder § 12 Absatz 3 Satz 1, jeweils auch in Verbindung mit § 9b Absatz 2 oder § 9d Absatz 1,
+
+d) § 9b Absatz 1, auch in Verbindung mit § 9d Absatz 1,
+
+e) § 9d Absatz 2 Satz 1, § 21 Satz 1 Nummer 3 oder § 24 Absatz 1 oder
+
+f) § 15 Satz 1, auch in Verbindung mit § 16, oder § 21 Satz 1 Nummer 4
+
+oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, oder
 
 4. entgegen § 23 Absatz 2 Satz 1 Waren nicht anmeldet.
 
@@ -563,6 +780,8 @@ Die nach § 12 Absatz 1 Satz 1 anzuwendenden Straf- und Bußgeldvorschriften der
 1. nach den Absätzen 1, 2, 3 Nummer 3 Buchstabe a bis e und Absatz 4 kann mit einer Geldbuße bis zu fünfzigtausend Euro,
 
 2. nach Absatz 3 Nummer 1, 2, 3 Buchstabe f und Nummer 4 kann mit einer Geldbuße bis zu fünftausend Euro
+
+geahndet werden.
 
 (7) Gegenstände, auf die sich die Ordnungswidrigkeit bezieht, können eingezogen werden.
 
@@ -577,6 +796,8 @@ Die nach § 12 Absatz 1 Satz 1 anzuwendenden Straf- und Bußgeldvorschriften der
 2. Straftaten nach den §§ 263 und 264 des Strafgesetzbuches, die sich beziehen auf Vergünstigungen (§ 6) und Leistungen der Interventionsstelle im Rahmen von Interventionen (§ 7), die im Zusammenhang mit Regelungen im Sinne des § 1 Absatz 2 zu Zwecken der gemeinsamen Marktorganisationen gewährt werden, sowie auf Ausgleichsbeträge nach § 39 und
 
 3. Begünstigung einer Person, die eine Straftat nach Nummer 1 oder 2 begangen hat,
+
+Ermittlungen (§ 161 Absatz 1 Satz 1 Strafprozessordnung) auch durch die Hauptzollämter oder die Zollfahndungsämter vornehmen lassen. Satz 1 gilt für die Verwaltungsbehörde bei Ordnungswidrigkeiten nach den in § 35 bezeichneten Bußgeldvorschriften und bei Ordnungswidrigkeiten nach § 36 entsprechend.
 
 (2) Die Hauptzollämter und die Zollfahndungsämter sowie deren Beamte haben auch ohne Ersuchen der Staatsanwaltschaft oder der Verwaltungsbehörde Straftaten und Ordnungswidrigkeiten der in Absatz 1 bezeichneten Art zu erforschen und zu verfolgen, wenn diese das Verbringen in den oder aus dem Geltungsbereich dieses Gesetzes, die Einfuhr oder Ausfuhr, die Herstellung, Verwendung oder Behandlung von Marktordnungswaren betreffen, die der amtlichen Überwachung durch die Bundesfinanzverwaltung nach diesem Gesetz oder den auf Grund dieses Gesetzes erlassenen Rechtsverordnungen unterliegen. Dasselbe gilt für die sonstigen Straftaten und Ordnungswidrigkeiten, soweit Gefahr im Verzug ist. § 163 der Strafprozessordnung und § 53 des Gesetzes über Ordnungswidrigkeiten bleiben unberührt.
 
@@ -597,6 +818,8 @@ Die nach § 12 Absatz 1 Satz 1 anzuwendenden Straf- und Bußgeldvorschriften der
 2. von der Bundesanstalt durchgeführt werden, kann das Bundesministerium im Einvernehmen mit dem Bundesministerium der Finanzen durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, die Bundesanstalt auch als Verwaltungsbehörde im Sinne dieses Gesetzes und des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten bestimmen,
 
 3. von dem Bundesamt für Wirtschaft und Ausfuhrkontrolle durchgeführt werden, kann das Bundesministerium für Wirtschaft und Energie im Einvernehmen mit dem Bundesministerium und dem Bundesministerium der Finanzen durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, das Bundesamt für Wirtschaft und Ausfuhrkontrolle auch als Verwaltungsbehörde im Sinne dieses Gesetzes und des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten bestimmen.
+
+Im Falle einer Bestimmung nach Satz 3 Nummer 1 sind die Landesregierungen ermächtigt, durch Rechtsverordnung eine andere Landesbehörde zu bestimmen. Die Landesregierungen können die Ermächtigung nach Satz 4 durch Rechtsverordnung auf oberste Landesbehörden übertragen.
 
 (4) (weggefallen)
 
@@ -630,7 +853,15 @@ Für Vorschriften des Verwaltungsverfahrens in Rechtsverordnungen auf Grund
 
 2. des § 6 Absatz 1, soweit die jeweils geregelte Vergünstigung mit Bestimmungen über Mengen im Sinne des § 8 Absatz 1 Satz 1 oder Abgaben im Sinne des § 12 Absatz 2 Satz 1 im Zusammenhang steht, oder
 
-3. des § 13 Absatz 1 Satz 1 oder des § 15 Satz 1, auch in Verbindung mit § 16, soweit die Vorschriften der Durchführung a)von Bestimmungen über Mengen im Sinne des § 8 Absatz 1 Satz 1 oder Abgaben im Sinne des § 12 Absatz 2 Satz 1 oderb)im Falle der Nummer 2 von Vergünstigungendienen, von Bestimmungen über Mengen im Sinne des § 8 Absatz 1 Satz 1 oder Abgaben im Sinne des § 12 Absatz 2 Satz 1 oder im Falle der Nummer 2 von Vergünstigungen
+3. des § 13 Absatz 1 Satz 1 oder des § 15 Satz 1, auch in Verbindung mit § 16, soweit die Vorschriften der Durchführung
+
+a) von Bestimmungen über Mengen im Sinne des § 8 Absatz 1 Satz 1 oder Abgaben im Sinne des § 12 Absatz 2 Satz 1 oder
+
+b) im Falle der Nummer 2 von Vergünstigungen
+
+dienen,
+
+kann in der jeweiligen Rechtsverordnung mit Zustimmung des Bundesrates vorgeschrieben werden, dass von diesen Vorschriften durch Landesrecht nicht abgewichen werden kann. Die Vorschriften, von denen durch Landesrecht nicht abgewichen werden kann, sind dabei zu nennen. § 6 Absatz 4 Satz 2 ist im Falle einer Rechtsverordnung nach Satz 1 nicht anzuwenden.
 
 ### § 43 — (weggefallen)
 
@@ -648,8 +879,100 @@ Für Vorschriften des Verwaltungsverfahrens in Rechtsverordnungen auf Grund
 
 ### Anlage — (zu § 34a Absatz 1 und § 34f Absatz 2)
 
-I. Allgemeine Angaben im Zusammenhang mit Maßnahmen nach dem Marktorganisationsgesetz 1.Name und Vorname oder Name des Unternehmens, auch des Mutterunternehmens, des obersten Mutterunternehmens und der Tochterunternehmen,2.Name und Anschrift von Mitgliedern von Erzeugerorganisationen,3.Kurzbezeichnung des Betriebsgegenstands,4.Länderkennzeichen, Postleitzahl, Ort, Straße, Hausnummer,5.Länderkennzeichen, Postleitzahl und Ort jeweils des Postfachs sowie das Postfach,6.Telefonnummer, Faxnummer, Mobilfunknummer, E-Mail-Adresse, Homepage,7.falls abweichend von Nummer 1 bis 5: Unternehmensleitung, Vertreter und Empfänger jeweils mit Name, Straße oder Postfach, Postleitzahl, Ort, E-Mail-Adresse, Telefon-, Fax-, Mobilfunknummer,8.Handelsregisternummer,9.zuständiges Amtsgericht,10.Stand Handelsregisterauszug,11.Nebenadressen, Standorte,12.Zahlbeträge und Angaben zur Bewilligung der Maßnahme. Name und Vorname oder Name des Unternehmens, auch des Mutterunternehmens, des obersten Mutterunternehmens und der Tochterunternehmen, Name und Anschrift von Mitgliedern von Erzeugerorganisationen, Kurzbezeichnung des Betriebsgegenstands, Länderkennzeichen, Postleitzahl, Ort, Straße, Hausnummer, Länderkennzeichen, Postleitzahl und Ort jeweils des Postfachs sowie das Postfach, Telefonnummer, Faxnummer, Mobilfunknummer, E-Mail-Adresse, Homepage, falls abweichend von Nummer 1 bis 5: Unternehmensleitung, Vertreter und Empfänger jeweils mit Name, Straße oder Postfach, Postleitzahl, Ort, E-Mail-Adresse, Telefon-, Fax-, Mobilfunknummer, Handelsregisternummer, zuständiges Amtsgericht, Stand Handelsregisterauszug, Nebenadressen, Standorte, Zahlbeträge und Angaben zur Bewilligung der Maßnahme.
+(Fundstelle: BGBl. I 2017, 3764; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-II. Maßnahmespezifische Daten 1.Name, Anschrift und Registriernummer der Betriebsteile nach der Viehverkehrsverordnung,2.Name, Anschrift und Betriebsnummer von Mitgliedern von Erzeugerorganisationen,3.Datum des Eintritts des jeweiligen Mitglieds in eine Erzeugerorganisation,4.Datum des Austritts des jeweiligen Mitglieds aus einer Erzeugerorganisation,5.Betriebsnummer nach der InVeKoS-Verordnung,6.Nachweise über vorgeschaltete Verwaltungsverfahren,7.landwirtschaftlich genutzte Fläche und Art ihrer Nutzung,8.von der Maßnahme betroffene Marktordnungswaren, einschließlich des KN-Codes, und deren Menge,9.Produktionsdatum und Produktionsort der Marktordnungsware,10.Adresse und Zulassungsnummer des Lagerortes,11.Anzeige/Notifizierung der Durchführung oder der Absicht eines Maßnahme relevanten Handelns,12.Umsatzsteuer-Identifikationsnummer (= Verbrauchssteuernummer), auch des Mutterunternehmens, des obersten Mutterunternehmens und der Tochterunternehmen,13.Steuernummer, zuständiges Finanzamt, Identifikationsmerkmal gemäß § 139a der Abgabenordnung, auch des Mutterunternehmens, des obersten Mutterunternehmens und der Tochterunternehmen,14.Zoll- bzw. EORI-Nummer,15.Nummer, Art, besondere Bedingungen und Angaben zu einer Lizenz sowie die Daten der Gültigkeit, Übermittlung, Teilung, Stornierung und Löschung einer Lizenz,16.Angaben zu Drittländern (Versendungsland, Ursprungsland und Bestimmungsland),17.Beginn und Ende des Kontingentzeitraums,18.Toleranz,19.Identifikationsnummer und Zeitpunkt der Abschreibung einer Lizenz,20.Angaben zur Annahme der Zollanmeldung, zur Überführung in den freien Verkehr und zur Bescheinigung des Ausgangs für lizenzpflichtige Marktordnungswaren,21.Tag der Insolvenzeröffnung, Art des Insolvenzverfahrens,22.Sicherheiten und die Abrechnungen zum Zweck der Freigabe der Sicherheit,23.Maßnahme bezogene Bankverbindungen. Name, Anschrift und Registriernummer der Betriebsteile nach der Viehverkehrsverordnung, Name, Anschrift und Betriebsnummer von Mitgliedern von Erzeugerorganisationen, Datum des Eintritts des jeweiligen Mitglieds in eine Erzeugerorganisation, Datum des Austritts des jeweiligen Mitglieds aus einer Erzeugerorganisation, Betriebsnummer nach der InVeKoS-Verordnung, Nachweise über vorgeschaltete Verwaltungsverfahren, landwirtschaftlich genutzte Fläche und Art ihrer Nutzung, von der Maßnahme betroffene Marktordnungswaren, einschließlich des KN-Codes, und deren Menge, Produktionsdatum und Produktionsort der Marktordnungsware, Adresse und Zulassungsnummer des Lagerortes, Anzeige/Notifizierung der Durchführung oder der Absicht eines Maßnahme relevanten Handelns, Umsatzsteuer-Identifikationsnummer (= Verbrauchssteuernummer), auch des Mutterunternehmens, des obersten Mutterunternehmens und der Tochterunternehmen, Steuernummer, zuständiges Finanzamt, Identifikationsmerkmal gemäß § 139a der Abgabenordnung, auch des Mutterunternehmens, des obersten Mutterunternehmens und der Tochterunternehmen, Zoll- bzw. EORI-Nummer, Nummer, Art, besondere Bedingungen und Angaben zu einer Lizenz sowie die Daten der Gültigkeit, Übermittlung, Teilung, Stornierung und Löschung einer Lizenz, Angaben zu Drittländern (Versendungsland, Ursprungsland und Bestimmungsland), Beginn und Ende des Kontingentzeitraums, Toleranz, Identifikationsnummer und Zeitpunkt der Abschreibung einer Lizenz, Angaben zur Annahme der Zollanmeldung, zur Überführung in den freien Verkehr und zur Bescheinigung des Ausgangs für lizenzpflichtige Marktordnungswaren, Tag der Insolvenzeröffnung, Art des Insolvenzverfahrens, Sicherheiten und die Abrechnungen zum Zweck der Freigabe der Sicherheit, Maßnahme bezogene Bankverbindungen.
+Betriebsdaten
 
-III. Angaben im Zusammenhang mit der Kontrolle 1.Name, Anschrift und Betriebsnummer des Adressaten der Maßnahme,2.Angaben zum Ort und Zeitpunkt der Kontrollen sowie den bei den Kontrollen auskunftserteilenden Personen,3.Angaben zum Zeitpunkt der Ankündigung der Kontrollen,4.Angaben zu den eingesehenen Dokumenten,5.Art und Umfang der durchgeführten Kontrollen,6.Feststellungen der Kontrollen, insbesondere Angaben zur Anzahl, zum Gewicht und zum Zustand der von der Maßnahme betroffenen Marktordnungswaren und zur Größe der vermessenen Flächen,7.Bewertung der Feststellungen,8.Angaben zur Notwendigkeit zusätzlicher Kontrollen des Adressaten der Maßnahme,9.Sanktionierung. Name, Anschrift und Betriebsnummer des Adressaten der Maßnahme, Angaben zum Ort und Zeitpunkt der Kontrollen sowie den bei den Kontrollen auskunftserteilenden Personen, Angaben zum Zeitpunkt der Ankündigung der Kontrollen, Angaben zu den eingesehenen Dokumenten, Art und Umfang der durchgeführten Kontrollen, Feststellungen der Kontrollen, insbesondere Angaben zur Anzahl, zum Gewicht und zum Zustand der von der Maßnahme betroffenen Marktordnungswaren und zur Größe der vermessenen Flächen, Bewertung der Feststellungen, Angaben zur Notwendigkeit zusätzlicher Kontrollen des Adressaten der Maßnahme, Sanktionierung.
+I. Allgemeine Angaben im Zusammenhang mit Maßnahmen nach dem Marktorganisationsgesetz
+
+1. Name und Vorname oder Name des Unternehmens, auch des Mutterunternehmens, des obersten Mutterunternehmens und der Tochterunternehmen,
+
+2. Name und Anschrift von Mitgliedern von Erzeugerorganisationen,
+
+3. Kurzbezeichnung des Betriebsgegenstands,
+
+4. Länderkennzeichen, Postleitzahl, Ort, Straße, Hausnummer,
+
+5. Länderkennzeichen, Postleitzahl und Ort jeweils des Postfachs sowie das Postfach,
+
+6. Telefonnummer, Faxnummer, Mobilfunknummer, E-Mail-Adresse, Homepage,
+
+7. falls abweichend von Nummer 1 bis 5: Unternehmensleitung, Vertreter und Empfänger jeweils mit Name, Straße oder Postfach, Postleitzahl, Ort, E-Mail-Adresse, Telefon-, Fax-, Mobilfunknummer,
+
+8. Handelsregisternummer,
+
+9. zuständiges Amtsgericht,
+
+10. Stand Handelsregisterauszug,
+
+11. Nebenadressen, Standorte,
+
+12. Zahlbeträge und Angaben zur Bewilligung der Maßnahme.
+
+II. Maßnahmespezifische Daten
+
+1. Name, Anschrift und Registriernummer der Betriebsteile nach der Viehverkehrsverordnung,
+
+2. Name, Anschrift und Betriebsnummer von Mitgliedern von Erzeugerorganisationen,
+
+3. Datum des Eintritts des jeweiligen Mitglieds in eine Erzeugerorganisation,
+
+4. Datum des Austritts des jeweiligen Mitglieds aus einer Erzeugerorganisation,
+
+5. Betriebsnummer nach der InVeKoS-Verordnung,
+
+6. Nachweise über vorgeschaltete Verwaltungsverfahren,
+
+7. landwirtschaftlich genutzte Fläche und Art ihrer Nutzung,
+
+8. von der Maßnahme betroffene Marktordnungswaren, einschließlich des KN-Codes, und deren Menge,
+
+9. Produktionsdatum und Produktionsort der Marktordnungsware,
+
+10. Adresse und Zulassungsnummer des Lagerortes,
+
+11. Anzeige/Notifizierung der Durchführung oder der Absicht eines Maßnahme relevanten Handelns,
+
+12. Umsatzsteuer-Identifikationsnummer (= Verbrauchssteuernummer), auch des Mutterunternehmens, des obersten Mutterunternehmens und der Tochterunternehmen,
+
+13. Steuernummer, zuständiges Finanzamt, Identifikationsmerkmal gemäß § 139a der Abgabenordnung, auch des Mutterunternehmens, des obersten Mutterunternehmens und der Tochterunternehmen,
+
+14. Zoll- bzw. EORI-Nummer,
+
+15. Nummer, Art, besondere Bedingungen und Angaben zu einer Lizenz sowie die Daten der Gültigkeit, Übermittlung, Teilung, Stornierung und Löschung einer Lizenz,
+
+16. Angaben zu Drittländern (Versendungsland, Ursprungsland und Bestimmungsland),
+
+17. Beginn und Ende des Kontingentzeitraums,
+
+18. Toleranz,
+
+19. Identifikationsnummer und Zeitpunkt der Abschreibung einer Lizenz,
+
+20. Angaben zur Annahme der Zollanmeldung, zur Überführung in den freien Verkehr und zur Bescheinigung des Ausgangs für lizenzpflichtige Marktordnungswaren,
+
+21. Tag der Insolvenzeröffnung, Art des Insolvenzverfahrens,
+
+22. Sicherheiten und die Abrechnungen zum Zweck der Freigabe der Sicherheit,
+
+23. Maßnahme bezogene Bankverbindungen.
+
+III. Angaben im Zusammenhang mit der Kontrolle
+
+1. Name, Anschrift und Betriebsnummer des Adressaten der Maßnahme,
+
+2. Angaben zum Ort und Zeitpunkt der Kontrollen sowie den bei den Kontrollen auskunftserteilenden Personen,
+
+3. Angaben zum Zeitpunkt der Ankündigung der Kontrollen,
+
+4. Angaben zu den eingesehenen Dokumenten,
+
+5. Art und Umfang der durchgeführten Kontrollen,
+
+6. Feststellungen der Kontrollen, insbesondere Angaben zur Anzahl, zum Gewicht und zum Zustand der von der Maßnahme betroffenen Marktordnungswaren und zur Größe der vermessenen Flächen,
+
+7. Bewertung der Feststellungen,
+
+8. Angaben zur Notwendigkeit zusätzlicher Kontrollen des Adressaten der Maßnahme,
+
+9. Sanktionierung.

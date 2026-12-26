@@ -1,5 +1,4 @@
-# Gesetz über Begleitregelungen zur Einführung des digitalen
-Kontrollgeräts zur Kontrolle der Lenk- und Ruhezeiten
+# Gesetz über Begleitregelungen zur Einführung des digitalen Kontrollgeräts zur Kontrolle der Lenk- und Ruhezeiten
 
 **Abkürzung:** KontrGerätBeglG
 **Ausfertigungsdatum:** 2004-05-15

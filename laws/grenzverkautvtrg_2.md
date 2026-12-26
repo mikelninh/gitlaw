@@ -1,7 +1,4 @@
-# Gesetz zu dem Vertrag vom 17. Februar 1966 zwischen der Bundesrepublik
-Deutschland und der Republik Österreich über den Durchgangsverkehr auf den
-Straßen an der Walchen Ache und am Pittenbach sowie zum Bächen- und Rißtal im
-deutschen und österreichischen Grenzgebiet
+# Gesetz zu dem Vertrag vom 17. Februar 1966 zwischen der Bundesrepublik Deutschland und der Republik Österreich über den Durchgangsverkehr auf den Straßen an der Walchen Ache und am Pittenbach sowie zum Bächen- und Rißtal im deutschen und österreichischen Grenzgebiet
 
 **Abkürzung:** GrenzVerkAUTVtrG 2
 **Ausfertigungsdatum:** 1967-08-02

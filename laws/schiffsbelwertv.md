@@ -52,6 +52,8 @@ Gegenstand der Schiffsbeleihungswertermittlung sind Schiffe und Schiffsbauwerke,
 
 3. das Ergebnis der Plausibilitätsprüfung dokumentiert wird.
 
+Gutachten, die vom Darlehensnehmer oder Schiffseigentümer vorgelegt oder in Auftrag gegeben worden sind, dürfen nicht zugrunde gelegt werden.
+
 (3) Im Gutachten ist auf die in § 4 genannten Parameter einzugehen.
 
 (4) Im Gutachten sind der Schiffstyp und seine praktische Verwendbarkeit, insbesondere hinsichtlich Fahrtbereich, Einsatzmöglichkeit und Ladefähigkeit, unter Berücksichtigung der vorhandenen Ausrüstung, insbesondere in Bezug auf Lade- und Löscheinrichtungen, darzustellen. Auf Vorzüge und Mängel des Schiffes ist hinzuweisen.
@@ -69,6 +71,8 @@ Gegenstand der Schiffsbeleihungswertermittlung sind Schiffe und Schiffsbauwerke,
 2. das Schiff nicht älter als drei Jahre ist und das Klassifikationszertifikat bei Ablieferung vorgelegt wird, oder
 
 3. das Schiff nicht älter als fünf Jahre ist und neben dem Klassifikationszertifikat bei Ablieferung das Zertifikat über die Interimsklasse vorgelegt wird.
+
+Die Pfandbriefbank hat die Klassifikationsunterlagen auf Echtheit zu überprüfen.
 
 ### § 7 — Gutachter
 

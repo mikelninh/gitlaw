@@ -14,17 +14,71 @@ Für wirtschaftspolitische Planungsentscheidungen werden über Insolvenzverfahre
 
 Die Erhebungen erfassen folgende Erhebungsmerkmale:
 
-1. bei Stellung des Antrags auf Eröffnung des Insolvenzverfahrens: a)Datum der Antragstellung,b)Antragsteller,c)Schuldner, die in den letzten drei Jahren vor dem Antrag auf Eröffnung des Insolvenzverfahrens die Bestätigung eines Restrukturierungsplans in einer Restrukturierungssache erlangt haben; Datum der Antragstellung, Antragsteller, Schuldner, die in den letzten drei Jahren vor dem Antrag auf Eröffnung des Insolvenzverfahrens die Bestätigung eines Restrukturierungsplans in einer Restrukturierungssache erlangt haben;
+1. bei Stellung des Antrags auf Eröffnung des Insolvenzverfahrens:
 
-2. bei Eröffnung des Insolvenzverfahrens oder dessen Abweisung mangels Masse: a)Art des Verfahrens und des internationalen Bezugs,b)Art des Rechtsträgers oder der Vermögensmasse (Schuldner); bei Unternehmen zusätzlich Rechtsform, Geschäftszweig, Jahr der Gründung, Zahl der betroffenen Arbeitnehmer und die Eintragung in das Handels-, Genossenschafts-, Gesellschafts-, Partnerschafts- oder Vereinsregister,c)Datum der Verfahrenseröffnung,d)Eröffnungsgrund,e)Anordnung oder Ablehnung der Eigenverwaltung,f)voraussichtliche Summe der Forderungen; Art des Verfahrens und des internationalen Bezugs, Art des Rechtsträgers oder der Vermögensmasse (Schuldner); bei Unternehmen zusätzlich Rechtsform, Geschäftszweig, Jahr der Gründung, Zahl der betroffenen Arbeitnehmer und die Eintragung in das Handels-, Genossenschafts-, Gesellschafts-, Partnerschafts- oder Vereinsregister, Datum der Verfahrenseröffnung, Eröffnungsgrund, Anordnung oder Ablehnung der Eigenverwaltung, voraussichtliche Summe der Forderungen;
+a) Datum der Antragstellung,
 
-3. bei Annahme eines Schuldenbereinigungsplans, bei Eröffnung eines Verbraucherinsolvenzverfahrens oder bei der Abweisung des Antrags auf Eröffnung eines solchen Verfahrens mangels Masse: a)Summe der Forderungen,b)geschätzte Summe der zu erbringenden Leistungen; Summe der Forderungen, geschätzte Summe der zu erbringenden Leistungen;
+b) Antragsteller,
 
-4. bei Einstellung oder Aufhebung des Insolvenzverfahrens: a)Art der erfolgten Beendigung des Verfahrens,b)Höhe der befriedigten Absonderungsrechte und die Höhe der nicht befriedigten Absonderungsrechte,c)Höhe der quotenberechtigten Insolvenzforderungen und Höhe des zur Verteilung an die Insolvenzgläubiger verfügbaren Betrags, bei öffentlich-rechtlichen Insolvenzgläubigern zusätzlich deren jeweiliger Anteil,d)Angaben zur Betriebsfortführung, zum Sanierungserfolg und zur Eigenverwaltung,e)Angaben über die Vorfinanzierung von Arbeitsentgelt im Rahmen der Gewährung von Insolvenzgeld,f)Datum der Einreichung des Schlussberichts bei Gericht,g)Angaben über Abschlagsverteilungen,h)Datum der Beendigung des Verfahrens; Art der erfolgten Beendigung des Verfahrens, Höhe der befriedigten Absonderungsrechte und die Höhe der nicht befriedigten Absonderungsrechte, Höhe der quotenberechtigten Insolvenzforderungen und Höhe des zur Verteilung an die Insolvenzgläubiger verfügbaren Betrags, bei öffentlich-rechtlichen Insolvenzgläubigern zusätzlich deren jeweiliger Anteil, Angaben zur Betriebsfortführung, zum Sanierungserfolg und zur Eigenverwaltung, Angaben über die Vorfinanzierung von Arbeitsentgelt im Rahmen der Gewährung von Insolvenzgeld, Datum der Einreichung des Schlussberichts bei Gericht, Angaben über Abschlagsverteilungen, Datum der Beendigung des Verfahrens;
+c) Schuldner, die in den letzten drei Jahren vor dem Antrag auf Eröffnung des Insolvenzverfahrens die Bestätigung eines Restrukturierungsplans in einer Restrukturierungssache erlangt haben;
 
-5. bei Restschuldbefreiung: a)Ankündigung der Restschuldbefreiung,b)Entscheidung über die Restschuldbefreiung und das Datum der Entscheidung,c)bei Versagung der Restschuldbefreiung das Datum und die Gründe für die Versagung,d)Widerruf der erteilten Restschuldbefreiung und das Datum des Widerrufs,e)Sonstige Beendigung des Verfahrens und das Datum der sonstigen Beendigung,f)Höhe des zur Verteilung an die Insolvenzgläubiger verfügbaren Betrages, bei öffentlich-rechtlichen Insolvenzgläubigern zusätzlich deren jeweiliger Anteil; Ankündigung der Restschuldbefreiung, Entscheidung über die Restschuldbefreiung und das Datum der Entscheidung, bei Versagung der Restschuldbefreiung das Datum und die Gründe für die Versagung, Widerruf der erteilten Restschuldbefreiung und das Datum des Widerrufs, Sonstige Beendigung des Verfahrens und das Datum der sonstigen Beendigung, Höhe des zur Verteilung an die Insolvenzgläubiger verfügbaren Betrages, bei öffentlich-rechtlichen Insolvenzgläubigern zusätzlich deren jeweiliger Anteil;
+2. bei Eröffnung des Insolvenzverfahrens oder dessen Abweisung mangels Masse:
 
-6. bei Kostenfestsetzung: a)festgesetzte Höhe der Gerichtskosten sowie der Vergütungen und Auslagen von Insolvenzverwalter, Sachwalter, Treuhänder und Mitgliedern des Gläubigerausschusses,b)Datum der Festsetzung. festgesetzte Höhe der Gerichtskosten sowie der Vergütungen und Auslagen von Insolvenzverwalter, Sachwalter, Treuhänder und Mitgliedern des Gläubigerausschusses, Datum der Festsetzung.
+a) Art des Verfahrens und des internationalen Bezugs,
+
+b) Art des Rechtsträgers oder der Vermögensmasse (Schuldner); bei Unternehmen zusätzlich Rechtsform, Geschäftszweig, Jahr der Gründung, Zahl der betroffenen Arbeitnehmer und die Eintragung in das Handels-, Genossenschafts-, Gesellschafts-, Partnerschafts- oder Vereinsregister,
+
+c) Datum der Verfahrenseröffnung,
+
+d) Eröffnungsgrund,
+
+e) Anordnung oder Ablehnung der Eigenverwaltung,
+
+f) voraussichtliche Summe der Forderungen;
+
+3. bei Annahme eines Schuldenbereinigungsplans, bei Eröffnung eines Verbraucherinsolvenzverfahrens oder bei der Abweisung des Antrags auf Eröffnung eines solchen Verfahrens mangels Masse:
+
+a) Summe der Forderungen,
+
+b) geschätzte Summe der zu erbringenden Leistungen;
+
+4. bei Einstellung oder Aufhebung des Insolvenzverfahrens:
+
+a) Art der erfolgten Beendigung des Verfahrens,
+
+b) Höhe der befriedigten Absonderungsrechte und die Höhe der nicht befriedigten Absonderungsrechte,
+
+c) Höhe der quotenberechtigten Insolvenzforderungen und Höhe des zur Verteilung an die Insolvenzgläubiger verfügbaren Betrags, bei öffentlich-rechtlichen Insolvenzgläubigern zusätzlich deren jeweiliger Anteil,
+
+d) Angaben zur Betriebsfortführung, zum Sanierungserfolg und zur Eigenverwaltung,
+
+e) Angaben über die Vorfinanzierung von Arbeitsentgelt im Rahmen der Gewährung von Insolvenzgeld,
+
+f) Datum der Einreichung des Schlussberichts bei Gericht,
+
+g) Angaben über Abschlagsverteilungen,
+
+h) Datum der Beendigung des Verfahrens;
+
+5. bei Restschuldbefreiung:
+
+a) Ankündigung der Restschuldbefreiung,
+
+b) Entscheidung über die Restschuldbefreiung und das Datum der Entscheidung,
+
+c) bei Versagung der Restschuldbefreiung das Datum und die Gründe für die Versagung,
+
+d) Widerruf der erteilten Restschuldbefreiung und das Datum des Widerrufs,
+
+e) Sonstige Beendigung des Verfahrens und das Datum der sonstigen Beendigung,
+
+f) Höhe des zur Verteilung an die Insolvenzgläubiger verfügbaren Betrages, bei öffentlich-rechtlichen Insolvenzgläubigern zusätzlich deren jeweiliger Anteil;
+
+6. bei Kostenfestsetzung:
+
+a) festgesetzte Höhe der Gerichtskosten sowie der Vergütungen und Auslagen von Insolvenzverwalter, Sachwalter, Treuhänder und Mitgliedern des Gläubigerausschusses,
+
+b) Datum der Festsetzung.
 
 ### § 3 — Hilfsmerkmale in Insolvenzverfahren
 
@@ -90,11 +144,33 @@ Die Erhebungen erfassen folgende Erhebungsmerkmale:
 
 Die Erhebungen erfassen folgende Erhebungsmerkmale:
 
-1. bei Anzeige des Restrukturierungsvorhabens: a)Datum der Anzeige,b)Art des Rechtsträgers oder der Vermögensmasse (Schuldner); zusätzlich Rechtsform, Geschäftszweig, Jahr der Gründung, Zahl der Arbeitnehmer und die Eintragung in das Handels-, Genossenschafts-, Gesellschafts-, Partnerschafts- oder Vereinsregister,c)ob der Schuldner in den letzten drei Jahren vor der Anzeige des Restrukturierungsvorhabens die Bestätigung eines Restrukturierungsplans in einer Restrukturierungssache erwirkt hat; Datum der Anzeige, Art des Rechtsträgers oder der Vermögensmasse (Schuldner); zusätzlich Rechtsform, Geschäftszweig, Jahr der Gründung, Zahl der Arbeitnehmer und die Eintragung in das Handels-, Genossenschafts-, Gesellschafts-, Partnerschafts- oder Vereinsregister, ob der Schuldner in den letzten drei Jahren vor der Anzeige des Restrukturierungsvorhabens die Bestätigung eines Restrukturierungsplans in einer Restrukturierungssache erwirkt hat;
+1. bei Anzeige des Restrukturierungsvorhabens:
 
-2. bei Verlust der Wirkung der Anzeige des Restrukturierungsvorhabens: a)Bestätigung oder Versagung der Bestätigung des Restrukturierungsplans und Datum der Rechtskraft der Bestätigung oder Versagung,b)Höhe der befriedigten Anwartschaften und die Höhe der nicht befriedigten Anwartschaften der Inhaber von Absonderungsanwartschaften gemäß dem rechtskräftig bestätigten Restrukturierungsplan,c)Summe der Forderungen von Restrukturierungsgläubigern und die Höhe des zur Verteilung verfügbaren Betrages gemäß dem rechtskräftig bestätigten Restrukturierungsplan,d)Rücknahme der Anzeige und Datum der Rücknahme,e)Aufhebung der Restrukturierungssache und Datum der Aufhebung,f)Datum, zu dem die Anzeige ihre Wirkung kraft Zeitablaufs verloren hat; Bestätigung oder Versagung der Bestätigung des Restrukturierungsplans und Datum der Rechtskraft der Bestätigung oder Versagung, Höhe der befriedigten Anwartschaften und die Höhe der nicht befriedigten Anwartschaften der Inhaber von Absonderungsanwartschaften gemäß dem rechtskräftig bestätigten Restrukturierungsplan, Summe der Forderungen von Restrukturierungsgläubigern und die Höhe des zur Verteilung verfügbaren Betrages gemäß dem rechtskräftig bestätigten Restrukturierungsplan, Rücknahme der Anzeige und Datum der Rücknahme, Aufhebung der Restrukturierungssache und Datum der Aufhebung, Datum, zu dem die Anzeige ihre Wirkung kraft Zeitablaufs verloren hat;
+a) Datum der Anzeige,
 
-3. bei Kostenfestsetzung: a)festgesetzte Höhe der Gerichtskosten sowie der Vergütungen und Auslagen eines Restrukturierungsbeauftragten und Sanierungsmoderators,b)Datum der Festsetzung. festgesetzte Höhe der Gerichtskosten sowie der Vergütungen und Auslagen eines Restrukturierungsbeauftragten und Sanierungsmoderators, Datum der Festsetzung.
+b) Art des Rechtsträgers oder der Vermögensmasse (Schuldner); zusätzlich Rechtsform, Geschäftszweig, Jahr der Gründung, Zahl der Arbeitnehmer und die Eintragung in das Handels-, Genossenschafts-, Gesellschafts-, Partnerschafts- oder Vereinsregister,
+
+c) ob der Schuldner in den letzten drei Jahren vor der Anzeige des Restrukturierungsvorhabens die Bestätigung eines Restrukturierungsplans in einer Restrukturierungssache erwirkt hat;
+
+2. bei Verlust der Wirkung der Anzeige des Restrukturierungsvorhabens:
+
+a) Bestätigung oder Versagung der Bestätigung des Restrukturierungsplans und Datum der Rechtskraft der Bestätigung oder Versagung,
+
+b) Höhe der befriedigten Anwartschaften und die Höhe der nicht befriedigten Anwartschaften der Inhaber von Absonderungsanwartschaften gemäß dem rechtskräftig bestätigten Restrukturierungsplan,
+
+c) Summe der Forderungen von Restrukturierungsgläubigern und die Höhe des zur Verteilung verfügbaren Betrages gemäß dem rechtskräftig bestätigten Restrukturierungsplan,
+
+d) Rücknahme der Anzeige und Datum der Rücknahme,
+
+e) Aufhebung der Restrukturierungssache und Datum der Aufhebung,
+
+f) Datum, zu dem die Anzeige ihre Wirkung kraft Zeitablaufs verloren hat;
+
+3. bei Kostenfestsetzung:
+
+a) festgesetzte Höhe der Gerichtskosten sowie der Vergütungen und Auslagen eines Restrukturierungsbeauftragten und Sanierungsmoderators,
+
+b) Datum der Festsetzung.
 
 ### § 4b — Hilfsmerkmale in Restrukturierungssachen
 
@@ -155,6 +231,8 @@ Hilfsmerkmale der Erhebungen sind:
 2. danach, ob die Schuldner in Insolvenzverfahren oder Restrukturierungssachen natürliche oder juristische Personen sind,
 
 3. danach, ob das Restschuldbefreiungsverfahren nur Unternehmer oder sonstige natürliche Personen betrifft.
+
+Die Übermittlung nach Absatz 3 erfolgt erstmals für das Erhebungsjahr, das dem Tag der erstmaligen Anwendung des Durchführungsrechtsaktes nach Artikel 29 Absatz 7 der Richtlinie (EU) 2019/1023 folgt.
 
 ### § 5a — Nutzung der Insolvenzbekanntmachungen
 

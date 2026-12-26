@@ -3,6 +3,7 @@
 **Abkürzung:** FinSV
 **Ausfertigungsdatum:** 2016-09-05
 **Stand:** Geändert durch Art. 27 G v. 8.10.2023 I Nr. 272
+**Hinweis:** §§ 11 bis 20 treten gem. § 27 Abs. 1 Satz 1 dieser V am 17.9.2016 in Kraft
 
 ---
 
@@ -50,6 +51,8 @@ Die Schlichter werden von der Trägerin für die Dauer von drei Jahren bestellt.
 
 3. ein vergleichbar wichtiger Grund vorliegt.
 
+Der Schlichter hat die Trägerin über das Vorliegen von Abberufungsgründen nach Satz 1 unverzüglich zu unterrichten.
+
 ### § 4 — Verfahrenssprache
 
 Schlichtungsverfahren werden in deutscher Sprache geführt.
@@ -80,11 +83,15 @@ Die Schlichter und die in der Geschäftsstelle tätigen Personen sind zur Versch
 
 9. der Anspruch, der Gegenstand der Streitigkeit ist, verjährt ist und der Antragsgegner die Einrede der Verjährung erhoben hat.
 
+Stellt der Schlichter das Vorliegen eines Ablehnungsgrundes nach Satz 1 fest, ist die Durchführung des Schlichtungsverfahrens unverzüglich gegenüber den Beteiligten unter Hinweis auf den Ablehnungsgrund abzulehnen.
+
 (2) Der Schlichter kann die Durchführung des Schlichtungsverfahrens ablehnen, wenn
 
 1. eine grundsätzliche Rechtsfrage, die für die Schlichtung der Streitigkeit erheblich ist, nicht geklärt ist oder
 
 2. Tatsachen, die für den Inhalt eines Schlichtungsvorschlages entscheidend sind, im Schlichtungsverfahren streitig bleiben, weil der Sachverhalt von der Schlichtungsstelle nicht geklärt werden kann.
+
+Die Ablehnung nach Satz 1 ist gegenüber den Beteiligten zu begründen.
 
 (3) Eine Ablehnung nach Absatz 1 oder Absatz 2 ist nur bis drei Wochen nach dem Zeitpunkt möglich, zu dem dem Schlichter alle Informationen für das Schlichtungsverfahren vorlagen.
 
@@ -137,6 +144,8 @@ Die Schlichter und die in der Geschäftsstelle tätigen Personen sind zur Versch
 3. dass sie zur Annahme des Schlichtungsvorschlags nicht verpflichtet sind und
 
 4. dass sie bei Nichtannahme des Schlichtungsvorschlags berechtigt sind, wegen der Streitigkeit auch die Gerichte anzurufen.
+
+Nach Ablauf der Frist nach Satz 1 teilt die Geschäftsstelle den Beteiligten das Ergebnis des Schlichtungsverfahrens unter Angabe der Beteiligten und des Verfahrensgegenstands in Textform mit. In der Mitteilung ist das Ergebnis des Schlichtungsverfahrens zu erläutern. Mit dieser Mitteilung ist das Verfahren bei der Verbraucherschlichtungsstelle beendet.
 
 ### § 10 — Kosten des Verfahrens
 
@@ -234,7 +243,11 @@ Der Träger der Verbraucherschlichtungsstelle hat dem Bundesamt für Justiz mitz
 
 2. jede Abberufung eines Schlichters und die Gründe für seine Abberufung,
 
-3. jede Bestellung eines Schlichters, der nicht schon im Antrag auf Anerkennung benannt wurde, a)unter Angabe seines Namens, seiner Qualifikation, seines beruflichen Werdegangs in den letzten drei Jahren vor seiner Bestellung und des Inhalts seines Beschäftigungsverhältnisses mit dem Träger sowieb)mit der Mitteilung, ob der Verbraucherzentrale Bundesverband e. V. angehört wurde und welche Stellungnahme er abgegeben hat, unter Angabe seines Namens, seiner Qualifikation, seines beruflichen Werdegangs in den letzten drei Jahren vor seiner Bestellung und des Inhalts seines Beschäftigungsverhältnisses mit dem Träger sowie mit der Mitteilung, ob der Verbraucherzentrale Bundesverband e. V. angehört wurde und welche Stellungnahme er abgegeben hat,
+3. jede Bestellung eines Schlichters, der nicht schon im Antrag auf Anerkennung benannt wurde,
+
+a) unter Angabe seines Namens, seiner Qualifikation, seines beruflichen Werdegangs in den letzten drei Jahren vor seiner Bestellung und des Inhalts seines Beschäftigungsverhältnisses mit dem Träger sowie
+
+b) mit der Mitteilung, ob der Verbraucherzentrale Bundesverband e. V. angehört wurde und welche Stellungnahme er abgegeben hat,
 
 4. jede wesentliche Änderung bei der Finanzierung der Schlichtungsstelle.
 
@@ -254,7 +267,11 @@ Der Träger einer Verbraucherschlichtungsstelle hat für jedes Kalenderjahr eine
 
 ### § 21 — Evaluationsbericht
 
+Der Träger der Verbraucherschlichtungsstelle hat alle zwei Kalenderjahre einen Evaluationsbericht zu erstellen, in dem die Tätigkeit der Schlichtungsstelle umfassend dargestellt und bewertet wird. Der Evaluationsbericht muss die Informationen nach § 5 Absatz 1 der Verbraucherstreitbeilegungs-Informationspflichtenverordnung und nach § 20 enthalten. Der Evaluationsbericht ist bis zum 1. Februar des Jahres, das auf die Berichtsjahre folgt, an das Bundesamt für Justiz zu übermitteln. Die Berichtspflicht beginnt mit dem nächsten geraden Kalenderjahr, das auf das Kalenderjahr folgt, in dem die Verbraucherschlichtungsstelle ihre Tätigkeit aufgenommen hat. Sie beginnt frühestens mit dem 1. Februar 2018.
+
 ### § 22 — Informationen zur Schlichtungsstelle und ihrem Verfahren
+
+(1) Auf der Webseite der Verbraucherschlichtungsstelle sind die Informationen zur Verbraucherschlichtungsstelle und ihrem Verfahren entsprechend § 3 der Verbraucherstreitbeilegungs-Informationspflichtenverordnung klar und verständlich zu veröffentlichen. An die Stelle der Vorschriften des Verbraucherstreitbeilegungsgesetzes treten die entsprechenden Vorschriften dieser Verordnung. Die Informationen müssen stets aktuell sein.
 
 (2) Auf Anfrage sind die auf der Webseite zu veröffentlichenden Informationen jedermann in Textform zu übermitteln.
 

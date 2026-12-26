@@ -1,5 +1,4 @@
-# Gesetz zur Beschleunigung von
-Genehmigungsverfahren
+# Gesetz zur Beschleunigung von Genehmigungsverfahren
 
 **Abkürzung:** GenBeschlG
 **Ausfertigungsdatum:** 1996-09-12

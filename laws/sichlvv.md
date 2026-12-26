@@ -1,6 +1,4 @@
-# Verordnung über die Übertragung von Aufgaben und Befugnissen eines 
-Sicherungsfonds für die Lebensversicherung an die Protektor 
-Lebensversicherungs-AG
+# Verordnung über die Übertragung von Aufgaben und Befugnissen eines Sicherungsfonds für die Lebensversicherung an die Protektor Lebensversicherungs-AG
 
 **Abkürzung:** SichLVV
 **Ausfertigungsdatum:** 2006-05-11

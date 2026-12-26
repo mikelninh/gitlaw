@@ -40,7 +40,11 @@ Auf Grund des § 5 Abs. 1 Nr. 3, 4 und 5 in Verbindung mit § 12 des Seelotsgese
 
 (3) Das Seelotsrevier Weser II/Jade ist in zwei Lotsbezirke gegliedert.
 
-1. Der Lotsbezirk 1 (Außenweser) umfasst a)alle Fahrtstrecken zwischen Bremerhaven (Geestemündung) und dem Feuerschiff „GB“ undb)alle Fahrtstrecken zwischen der Leuchttonne „3/Jade 2“ und der „Schlüsseltonne“. alle Fahrtstrecken zwischen Bremerhaven (Geestemündung) und dem Feuerschiff „GB“ und alle Fahrtstrecken zwischen der Leuchttonne „3/Jade 2“ und der „Schlüsseltonne“.
+1. Der Lotsbezirk 1 (Außenweser) umfasst
+
+a) alle Fahrtstrecken zwischen Bremerhaven (Geestemündung) und dem Feuerschiff „GB“ und
+
+b) alle Fahrtstrecken zwischen der Leuchttonne „3/Jade 2“ und der „Schlüsseltonne“.
 
 2. Der Lotsbezirk 2 (Jade) umfasst alle Fahrtstrecken zwischen Wilhelmshaven und dem Feuerschiff „GB“.
 
@@ -102,7 +106,11 @@ Auf Grund des § 5 Abs. 1 Nr. 3, 4 und 5 in Verbindung mit § 12 des Seelotsgese
 
 2. auf den Fahrtstrecken zwischen der Position des Lotsenschiffes und Bremerhaven (Geestemündung) sowie Wilhelmshaven, mit Ausnahme der Neue Weser N-Reede, , mit Seeschiffen mit einer Länge ab 90 m oder einer Breite ab 13 m oder einem Tiefgang ab 8 m,
 
-3. auf den Fahrtstrecken zwischen den Lotsenversetzpositionen im Bereich des Verkehrstrennungsgebietes "Jade Approach" und der Position des Lotsenschiffes:a)Führer von Massengutschiffen mit einer Länge ab 250 m oder einer Breite ab 40 m oder einem Tiefgang ab 13,50 m,b)Führer von anderen Seeschiffen mit einer Länge ab 350 m oder einer Breite ab 45 m, Führer von Massengutschiffen mit einer Länge ab 250 m oder einer Breite ab 40 m oder einem Tiefgang ab 13,50 m, Führer von anderen Seeschiffen mit einer Länge ab 350 m oder einer Breite ab 45 m,
+3. auf den Fahrtstrecken zwischen den Lotsenversetzpositionen im Bereich des Verkehrstrennungsgebietes "Jade Approach" und der Position des Lotsenschiffes:
+
+a) Führer von Massengutschiffen mit einer Länge ab 250 m oder einer Breite ab 40 m oder einem Tiefgang ab 13,50 m,
+
+b) Führer von anderen Seeschiffen mit einer Länge ab 350 m oder einer Breite ab 45 m,
 
 4. wenn das Lotsenschiff auf einer Schlechtwetterposition liegt, auslaufend mit Seeschiffen mit einer Länge ab 170 Meter oder eine Breite ab 28 Meter auf den Fahrtstrecken von der jeweiligen Schlechtwetterposition bis zur Leuchttonne „3/Jade 2“.
 
@@ -110,7 +118,9 @@ Auf Grund des § 5 Abs. 1 Nr. 3, 4 und 5 in Verbindung mit § 12 des Seelotsgese
 
 1. auf den Fahrtstrecken binnenwärts der Position des Lotsenschiffes, mit Ausnahme der Neue Weser N-Reede, und der Blexen-Reede,
 
-2. auf den Fahrtstrecken zwischen den Lotsenversetzpositionen im Verkehrstrennungsgebiet "Jade Approach" und der Position des Lotsenschiffes bei einer Länge ab 150 m oder einer Breite ab 23 m. Auf den Fahrtstrecken binnenwärts der Lotsenversetzpositionen im Verkehrstrennungsgebiet "Jade Approach" sind Führer von Tankschiffen mit einer Länge ab 300 m oder einem Tiefgang ab 16,50 m zur Annahme von zwei Seelotsen verpflichtet.
+2. auf den Fahrtstrecken zwischen den Lotsenversetzpositionen im Verkehrstrennungsgebiet "Jade Approach" und der Position des Lotsenschiffes bei einer Länge ab 150 m oder einer Breite ab 23 m.
+
+Auf den Fahrtstrecken binnenwärts der Lotsenversetzpositionen im Verkehrstrennungsgebiet "Jade Approach" sind Führer von Tankschiffen mit einer Länge ab 300 m oder einem Tiefgang ab 16,50 m zur Annahme von zwei Seelotsen verpflichtet.
 
 (3) Hinsichtlich der Länge und Breite eines Schiffes kann nach Maßgabe des § 1 Absatz 6 interpoliert werden. Dabei dürfen folgende Obergrenzen nicht überschritten werden:
 
@@ -140,6 +150,8 @@ Auf Grund des § 5 Abs. 1 Nr. 3, 4 und 5 in Verbindung mit § 12 des Seelotsgese
 
 3. solange das Schiff mit einem einwandfrei arbeitenden Radargerät sowie mit einer einwandfrei arbeitenden UKW-Sprechfunkanlage mit den für die zu befahrende Strecke erforderlichen Kanälen ausgerüstet ist.
 
+Auf den Fahrtstrecken binnenwärts Bremerhaven (Geestemündung) gilt die Befreiung nach Satz 1 für die dort genannten Seeschiffe und unter den dort genannten Voraussetzungen nur, wenn der Tiefgang 6,50 Meter nicht überschreitet.
+
 (2) Schiffsführer, die für eine Fahrtstrecke bereits nach Absatz 1 befreit sind, müssen für eine weitere Befreiung auf derselben Fahrtstrecke nach Absatz 1 diese Fahrtstrecke dreimal unter Beratung durch einen Bordlotsen befahren haben.
 
 (3) Hinsichtlich der Länge und Breite eines Schiffes kann nach Maßgabe des § 1 Absatz 6 interpoliert werden. Als Obergrenze gelten 125 Meter Länge und 19,50 Meter Breite.
@@ -158,6 +170,8 @@ Auf Grund des § 5 Abs. 1 Nr. 3, 4 und 5 in Verbindung mit § 12 des Seelotsgese
 
 3. sie über ausreichende deutsche Sprachkenntnisse verfügen.
 
+Die Möglichkeit der Befreiung nach Satz 1 besteht nicht für Schiffe, die nach § 6 Absatz 1 Nummer 3 auf dem gesamten Revier lotsannahmepflichtig sind.
+
 (2) Führer von Fahrzeugen, welche auf dem Seelotsrevier mit Arbeiten beim Ausbau oder der Unterhaltung der Bundeswasserstraßen beschäftigt sind, können auf Antrag von der Schifffahrtspolizeibehörde von der Lotsenannahmepflicht befreit werden, wenn
 
 1. sie eine Fahrtstrecke befahren, die sie zuvor mit diesem Fahrzeug innerhalb der letzten zwölf Monate seit Beginn des Auftrags sechsmal unter Lotsenberatung befahren haben,
@@ -171,6 +185,8 @@ Auf Grund des § 5 Abs. 1 Nr. 3, 4 und 5 in Verbindung mit § 12 des Seelotsgese
 1. solange das Schiff mit einem einwandfrei arbeitenden Radargerät sowie mit einer einwandfrei arbeitenden UKW-Sprechfunkanlage mit den für die zu befahrende Strecke erforderlichen Kanälen ausgerüstet ist und
 
 2. solange auf den Fahrtstrecken binnenwärts Bremerhaven (Geestemündung) der Tiefgang nicht über 6,50 m und auf den anderen Fahrtstrecken der Tiefgang nicht über 8 m liegt.
+
+Die Tiefgangsbeschränkung nach Satz 1 Nr. 2 gilt nicht für Fahrzeuge nach Absatz 2.
 
 (4) Nach bestandener Prüfung wird dem Schiffsführer eine auf seinen und den Namen des Schiffes oder Fahrzeuges lautende Bescheinigung über die Befreiung von der Lotsenannahmepflicht ausgestellt und ausgehändigt, die an Bord mitzuführen ist.
 
@@ -198,7 +214,13 @@ Auf Grund des § 5 Abs. 1 Nr. 3, 4 und 5 in Verbindung mit § 12 des Seelotsgese
 
 (3) Die Befreiung kann erteilt werden, wenn der Schiffsführer
 
-1. eine Fahrtstrecke innerhalb der letzten zwölf Monate a)mit demselben Tankschiff nach Absatz 1 Nummer 1 sechsmal oderb)mit demselben Schiff nach Absatz 1 Nummer 2 zwölfmalunter Beratung eines Bordlotsen befahren hat, mit demselben Tankschiff nach Absatz 1 Nummer 1 sechsmal oder mit demselben Schiff nach Absatz 1 Nummer 2 zwölfmal
+1. eine Fahrtstrecke innerhalb der letzten zwölf Monate
+
+a) mit demselben Tankschiff nach Absatz 1 Nummer 1 sechsmal oder
+
+b) mit demselben Schiff nach Absatz 1 Nummer 2 zwölfmal
+
+unter Beratung eines Bordlotsen befahren hat,
 
 2. in einer Prüfung vor der Schifffahrtspolizeibehörde ausreichende Kenntnisse der Fahrwasserverhältnisse, der Verkehrsvorschriften und des Notfallmanagements nachweist und
 
@@ -262,9 +284,31 @@ Die Schifffahrtspolizeibehörde kann den Führer eines Schiffes in besonderen Ei
 
 (1) Nach seiner Bestallung darf ein Seelotse während einer Übergangszeit nur Schiffe bestimmter Größe lotsen, und zwar
 
-1. auf dem Seelotsrevier Weser Ia)im ersten Jahr Schiffe mit einer Länge von bis zu 125 Metern und einer Breite von bis zu 20 Metern,b)im dritten halben Jahr Schiffe mit einer Länge von bis zu 150 Metern und einer Breite von bis zu 25 Metern,c)im vierten halben Jahr Schiffe mit einer Länge von bis zu 170 Metern und einer Breite von bis zu 28 Metern,d)im fünften halben Jahr Schiffe mit einer Länge von bis zu 185 Metern und einer Breite von bis zu 31 Metern, im ersten Jahr Schiffe mit einer Länge von bis zu 125 Metern und einer Breite von bis zu 20 Metern, im dritten halben Jahr Schiffe mit einer Länge von bis zu 150 Metern und einer Breite von bis zu 25 Metern, im vierten halben Jahr Schiffe mit einer Länge von bis zu 170 Metern und einer Breite von bis zu 28 Metern, im fünften halben Jahr Schiffe mit einer Länge von bis zu 185 Metern und einer Breite von bis zu 31 Metern,
+1. auf dem Seelotsrevier Weser I
 
-2. auf dem Seelotsrevier Weser II/Jadea)im ersten halben Jahr Schiffe mit einer Länge von bis zu 165 Metern und einer Breite von bis zu 25 Metern,b)im zweiten halben Jahr Schiffe mit einer Länge von bis zu 180 Metern und einer Breite von bis zu 28 Metern,c)im zweiten Jahr Schiffe mit einer Länge von bis zu 210 Metern und einer Breite von bis zu 35 Metern,d)im fünften halben Jahr Schiffe mit einer Länge von bis zu 250 Metern und einer Breite von bis zu 45 Metern,e)im sechsten halben Jahr Schiffe mit einer Länge von bis zu 275 Metern und einer Breite von bis zu 47 Metern,f)im siebten halben Jahr Schiffe mit einer Länge von bis zu 300 Metern und einer Breite von bis zu 49 Metern,g)im achten halben Jahr Schiffe mit einer Länge von bis zu 350 Metern und einer Breite von bis zu 50 Metern. im ersten halben Jahr Schiffe mit einer Länge von bis zu 165 Metern und einer Breite von bis zu 25 Metern, im zweiten halben Jahr Schiffe mit einer Länge von bis zu 180 Metern und einer Breite von bis zu 28 Metern, im zweiten Jahr Schiffe mit einer Länge von bis zu 210 Metern und einer Breite von bis zu 35 Metern, im fünften halben Jahr Schiffe mit einer Länge von bis zu 250 Metern und einer Breite von bis zu 45 Metern, im sechsten halben Jahr Schiffe mit einer Länge von bis zu 275 Metern und einer Breite von bis zu 47 Metern, im siebten halben Jahr Schiffe mit einer Länge von bis zu 300 Metern und einer Breite von bis zu 49 Metern, im achten halben Jahr Schiffe mit einer Länge von bis zu 350 Metern und einer Breite von bis zu 50 Metern.
+a) im ersten Jahr Schiffe mit einer Länge von bis zu 125 Metern und einer Breite von bis zu 20 Metern,
+
+b) im dritten halben Jahr Schiffe mit einer Länge von bis zu 150 Metern und einer Breite von bis zu 25 Metern,
+
+c) im vierten halben Jahr Schiffe mit einer Länge von bis zu 170 Metern und einer Breite von bis zu 28 Metern,
+
+d) im fünften halben Jahr Schiffe mit einer Länge von bis zu 185 Metern und einer Breite von bis zu 31 Metern,
+
+2. auf dem Seelotsrevier Weser II/Jade
+
+a) im ersten halben Jahr Schiffe mit einer Länge von bis zu 165 Metern und einer Breite von bis zu 25 Metern,
+
+b) im zweiten halben Jahr Schiffe mit einer Länge von bis zu 180 Metern und einer Breite von bis zu 28 Metern,
+
+c) im zweiten Jahr Schiffe mit einer Länge von bis zu 210 Metern und einer Breite von bis zu 35 Metern,
+
+d) im fünften halben Jahr Schiffe mit einer Länge von bis zu 250 Metern und einer Breite von bis zu 45 Metern,
+
+e) im sechsten halben Jahr Schiffe mit einer Länge von bis zu 275 Metern und einer Breite von bis zu 47 Metern,
+
+f) im siebten halben Jahr Schiffe mit einer Länge von bis zu 300 Metern und einer Breite von bis zu 49 Metern,
+
+g) im achten halben Jahr Schiffe mit einer Länge von bis zu 350 Metern und einer Breite von bis zu 50 Metern.
 
 (2) Zur Landradarberatung ist ein Seelotse des Seelotsreviers Weser I und des Seelotsreviers Weser II/Jade nach seiner Bestallung grundsätzlich unbeschränkt befugt. In den Fällen des § 13 Abs. 2 kann im Seelotsrevier Weser I die Landradarberatung nur von einem Seelotsen erteilt werden, der nicht mehr den Beschränkungen des Absatzes 1 unterliegt. Im Seelotsrevier Weser II/Jade kann in den Fällen des § 13 Absatz 2 die Landradarberatung nur von einem Seelotsen erteilt werden, der innerhalb der Beschränkungen des Absatzes 1 Schiffe der Größe ab dem siebten halben Jahr lotsen darf.
 
@@ -302,8 +346,32 @@ Ordnungswidrig im Sinne des § 47 Abs. 1 Nr. 7 des Seelotsgesetzes handelt, wer 
 
 Diese Verordnung tritt am 1. März 2003 in Kraft.
 
-### Anlage 1 — (zu § 5 Absatz 3)
+### Anlage 1 — (zu § 5 Absatz 3) Ort und Anmeldung für die Lotsenanforderung
+
+(Fundstelle: BGBl. 2024 I Nr. 263, S. 3 – 4; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| Ort der Übernahme des Seelotsen | Anmeldezeit für die Anforderung des Seelotsen | a) Empfänger der Lotsenanforderung b) UKW-Kanal c) E-Mail d) Telefonnummer e) Telefax-Nummer |  |
+| --- | --- | --- | --- |
+| 1. | Von See einlaufende Schiffe |  |  |
+|  | Lotsenversetzpositionen im Verkehrstrennungsgebiet „Jade Approach“ | Mindestens 24 Stunden sowie zusätzlich drei Stunden vor der voraussichtlichen Ankunftszeit an der Lotsenversetzposition. Beträgt die Reisezeit von nahe gelegenen Häfen oder Liegeplätzen weniger als 24 Stunden, muss der Seelotse unverzüglich nach der letzten Abfahrt angefordert werden. | a) Lotsenstation Weser II/Jade b) 6 (WESER/JADE PILOT) c) dispo@weserjadepilot.de d) +49 471 944242 e) +49 471 9442439 |
+|  | Außenposition des Seelotsreviers Weser II/Jade-Lotsenschiff im Bereich Leuchttonne „Weser 3/Jade 2“ | Mindestens zwölf Stunden vor der voraussichtlichen Ankunftszeit an der Außenposition. Beträgt die Reisezeit von nahe gelegenen Häfen oder Liegeplätzen weniger als zwölf Stunden, muss der Seelotse unverzüglich nach der letzten Abfahrt angefordert werden. | a) Lotsenstation Weser II/Jade b) 6 (WESER/JADE PILOT) c) dispo@weserjadepilot.de d) +49 471 944242 e) +49 471 9442439 |
+|  | Außenstation des Seelotsreviers Weser I bei Bremerhaven | Mindestens zwölf Stunden vor der voraussichtlichen Ankunftszeit an der Lotsenstation. Beträgt die Reisezeit von nahe gelegenen Häfen oder Liegeplätzen weniger als zwölf Stunden, muss der Seelotse unverzüglich nach der letzten Abfahrt angefordert werden. | a) Lotsenstation Weser I b) 6 (WESER RIVER PILOT) c) order@weserriverpilot.com d) +49 471 9414141 e) entfällt |
+| 2. | Teilstreckenverkehr und auslaufende Schiffe |  |  |
+|  | Häfen und Liegeplätze im Seelotsrevier Weser I von Brake bis Bremen, ohne Schiffe ab Brake weseraufwärts | Mindestens zwei Stunden vor der voraussichtlichen Abfahrtszeit. Bei Abfahrten in der Zeit von 19 Uhr bis 8 Uhr muss die beabsichtigte Anforderung des Seelotsen bis 17 Uhr angezeigt werden. | a) Lotsenstation Weser I b) entfällt c) order@weserriverpilot.com d) +49 471 9414141 e) entfällt |
+|  | Häfen und Liegeplätze im Seelotsrevier Weser I von Nordenham bis Bremerhaven sowie Brake und Elsfleth bei Schiffen weseraufwärts | Mindestens drei Stunden vor der voraussichtlichen Abfahrtszeit. Bei Abfahrten in der Zeit von 19 Uhr bis 8 Uhr muss die beabsichtigte Anforderung des Seelotsen bis 17 Uhr angezeigt werden. | a) Lotsenstation Weser I b) entfällt c) order@weserriverpilot.com d) +49 471 9414141 e) entfällt |
+|  | Häfen und Liegeplätze im Seelotsrevier Weser II/Jade Lotsbezirk 1 (Außenweser und Lotsenversetzposition bei Bremerhaven) | Mindestens drei Stunden vor der voraussichtlichen Abfahrtszeit. Bei Abfahrten in der Zeit von 19 Uhr bis 8 Uhr muss die beabsichtigte Anforderung des Seelotsen bis 17 Uhr angezeigt werden. | a) Lotsenstation Weser II/Jade b) 6 (WESER/JADE PILOT) c) dispo@weserjadepilot.de d) +49 471 944242 e) +49 471 9442439 |
+|  | Häfen und Liegeplätze im Seelotsrevier Weser II/Jade Lotsbezirk 2 (Jade) | Mindestens drei Stunden vor der voraussichtlichen Abfahrtszeit. Bei Abfahrten in der Zeit von 19 Uhr bis 8 Uhr muss die beabsichtigte Anforderung des Seelotsen bis 17 Uhr angezeigt werden. | a) Lotsenstation Weser II/Jade b) 6 (WESER/JADE PILOT) c) dispo@weserjadepilot.de d) +49 471 944242 e) +49 471 9442439 |
 
 ____________
 
+Die Meldung der Anforderung von Lotsen für Schiffe, die aus dem Seelotsrevier Weser I kommen, soll mindestens zwei Stunden vor der voraussichtlichen Ankunftszeit an der Lotsenversetzposition „Geeste“ erfolgen.
+
 ### Anlage 2 — (zu § 8 Abs. 1, § 9 Abs. 1 und 2 und § 10 Abs. 3)
+
+Fundstelle des Originaltextes: BAnz. 2008, Nr. 64, 1513
+
+Bescheinigung zum Nachweis der Voraussetzungen zur Befreiung von der Lotsenannahmepflicht *) (bitte in Druckschrift ausfüllen) Schiffsname: .................................................................. Rufzeichen/IMO-Nummer ......................................................... BRT/BRZ/Länge ü. a./Breite ü. a. .............................................. Name und Kontaktadresse des Schiffsführers/Stellvertreter des Schiffsführers **) ............................................................ Ich versichere hiermit als Schiffsführer/Stellvertreter des Schiffsführers **), die Richtigkeit der nachstehenden Angaben und dass ich über ausreichende deutsche Sprachkenntnisse verfüge. ............................... Datum, Unterschrift --------------------------------------------------------------------------------- I I Fahrstrecke I Unterschrift I Lotse I I---------------------I des Schiffs- I----------------------- I I I I führers/ I I I Datum I I I Stellvertreters Name in I lfd. I der I I I des Schiffs- I Druck- I Nr. I Lotsung I von I nach I führers **) I schrift I Unterschrift --------------------------------------------------------------------------------- 1 I I I I I I --------------------------------------------------------------------------------- 2 I I I I I I --------------------------------------------------------------------------------- 3 I I I I I I --------------------------------------------------------------------------------- 4 I I I I I I --------------------------------------------------------------------------------- 5 I I I I I I --------------------------------------------------------------------------------- 6 I I I I I I --------------------------------------------------------------------------------- 7 I I I I I I --------------------------------------------------------------------------------- 8 I I I I I I --------------------------------------------------------------------------------- 9 I I I I I I --------------------------------------------------------------------------------- 10 I I I I I I --------------------------------------------------------------------------------- 11 I I I I I I --------------------------------------------------------------------------------- 12 I I I I I I --------------------------------------------------------------------------------- 13 I I I I I I --------------------------------------------------------------------------------- 14 I I I I I I --------------------------------------------------------------------------------- 15 I I I I I I --------------------------------------------------------------------------------- 16 I I I I I I --------------------------------------------------------------------------------- 17 I I I I I I --------------------------------------------------------------------------------- 18 I I I I I I --------------------------------------------------------------------------------- 19 I I I I I I --------------------------------------------------------------------------------- 20 I I I I I I --------------------------------------------------------------------------------- 21 I I I I I I --------------------------------------------------------------------------------- 22 I I I I I I --------------------------------------------------------------------------------- 23 I I I I I I --------------------------------------------------------------------------------- 24 I I I I I I ---------------------------------------------------------------------------------
+
+Bemerkungen des Lotsen (z. B. Sprachkenntnisse, Anwesenheit des Schiffsführers/Stellvertreters des Schiffsführers oder sonstige Vorkommnisse während der Beratung):
+
+*) Diese Bescheinigung ist in zweifacher Ausfertigung zu erstellen. Eine Ausfertigung ist zu Kontrollzwecken an Bord verfügbar zu halten. Eine Ausfertigung ist vor Antritt der ersten Reise ohne Lotsenberatung der Schifffahrtspolizeibehörde zuzuleiten. **) Nichtzutreffendes ist zu streichen.

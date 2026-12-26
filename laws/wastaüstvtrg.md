@@ -17,4 +17,8 @@ Der Staatsvertrag wird als Anlage zu diesem Gesetz veröffentlicht.
 
 Der Tag, an dem der Staatsvertrag nach seinem Artikel 5 in Kraft tritt, ist im Bundesgesetzblatt zu veröffentlichen.
 
-### Anlage
+### Anlage — Staatsvertrag über den Übergang der Aufgaben der Deutschen Dienststelle für die Benachrichtigung der nächsten Angehörigen von Gefallenen der ehemaligen Deutschen Wehrmacht
+
+(Fundstelle: BGBl. I 2018, 2258 - 2259)
+
+(Text der Anlage siehe: WAStAÜStVtr)

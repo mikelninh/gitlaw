@@ -100,6 +100,8 @@ Das Hauptzollamt überprüft unbeschadet anlassbezogener Überprüfungsmaßnahme
 
 4. die Auflösung des Unternehmens.
 
+Änderungen der räumlichen Ausdehnung des oder der Steuerlager oder der angeordneten Sicherungsmaßnahmen bedürfen der Zustimmung des Hauptzollamts.
+
 (2) Der Steuerlagerinhaber hat dem Hauptzollamt andere Veränderungen als die nach Absatz 1 unverzüglich nach ihrem Eintritt anzuzeigen. Hierzu gehören insbesondere
 
 1. seine Überschuldung, drohende oder eingetretene Zahlungsunfähigkeit oder Zahlungseinstellung,
@@ -156,6 +158,8 @@ Das Hauptzollamt überprüft unbeschadet anlassbezogener Überprüfungsmaßnahme
 
 4. dem Inhaber des Unternehmens, das den bisherigen Rechtsträger übernommen hat, für den die Erlaubnis vor der Umwandlung erteilt wurde,
 
+so gilt die Erlaubnis des Rechtsvorgängers für die Antragsteller bis zur Bestandskraft der Entscheidung über den Antrag fort. Wird eine neue Erlaubnis beantragt, kann, soweit sich keine Änderungen ergeben haben, auf die Angaben und Unterlagen Bezug genommen werden, die dem Hauptzollamt bereits vorliegen. Mit Zustimmung des Hauptzollamts kann bei Antragstellung auf die Verwendung des amtlich vorgeschriebenen Vordrucks verzichtet werden.
+
 (5) Die fortgeltende Erlaubnis erlischt
 
 1. in den Fällen des Absatzes 3, wenn auf die Fortführung des Steuerlagers oder der Steuerlager verzichtet wird,
@@ -166,11 +170,19 @@ Das Hauptzollamt überprüft unbeschadet anlassbezogener Überprüfungsmaßnahme
 
 1. in den Fällen des Absatzes 1 Nummer 1, 4, 5 und 6 der Steuerlagerinhaber,
 
-2. in den Fällen des Absatzes 1 Nummer 2 a)bei einer Nachlasspflegschaft der Nachlasspfleger,b)bei angeordneter Testamentsvollstreckung der Testamentsvollstrecker undc)im Übrigen die Erben, bei einer Nachlasspflegschaft der Nachlasspfleger, bei angeordneter Testamentsvollstreckung der Testamentsvollstrecker und im Übrigen die Erben,
+2. in den Fällen des Absatzes 1 Nummer 2
+
+a) bei einer Nachlasspflegschaft der Nachlasspfleger,
+
+b) bei angeordneter Testamentsvollstreckung der Testamentsvollstrecker und
+
+c) im Übrigen die Erben,
 
 3. in den Fällen des Absatzes 1 Nummer 3 die Liquidatoren und
 
 4. in den Fällen des Absatzes 1 Nummer 7 der Insolvenzverwalter.
+
+Die Steuer ist sofort fällig. Das Hauptzollamt kann für die Räumung des Steuerlagers eine Frist gewähren. Die Erlaubnis gilt für die Zwecke der Räumung bis zum Fristablauf weiter.
 
 ### § 9 — Belegheft, Buchführung
 
@@ -276,6 +288,12 @@ Wird Kaffee unter Steueraussetzung im Steuergebiet zu Begünstigten im Steuergeb
 
 7. den Bestimmungsort im anderen Mitgliedstaat.
 
+In Fällen, in denen der Kaffee durch den Empfänger abgeholt und befördert wird, hat der Versender zusätzlich hierüber den Beleg zu führen durch:
+
+1. eine Empfangsbestätigung des Empfängers oder seines Beauftragten,
+
+2. eine Versicherung des Empfängers oder seines Beauftragten, den Kaffee in einen anderen Mitgliedstaat zu befördern.
+
 (3) § 14 Absatz 7 gilt entsprechend.
 
 ### § 17 — Ausfuhr oder Überführung in das externe Versandverfahren
@@ -299,6 +317,12 @@ Wird Kaffee unter Steueraussetzung im Steuergebiet zu Begünstigten im Steuergeb
 2. im externen Versandverfahren nach Artikel 226 des Unionszollkodex oder im internen Versandverfahren nach Artikel 227 des Unionszollkodex oder,
 
 3. im TIR-Verfahren nach dem TIR-Übereinkommen 1975 vom 14. November 1975 (BGBl. 1979 II S. 445, 446), das zuletzt am 22. November 2018 (ABl. L 296 vom 22.11.2018, S. 1) geändert worden ist geändert worden ist, in der jeweils geltenden Fassung
+
+gilt, wenn diese Verfahren nicht bei einer Ausgangszollstelle beginnen, Satz 2. An die Stelle der Belege nach Absatz 1 Nummer 5 tritt in diesen Fällen:
+
+1. eine Ausgangsbestätigung der Abgangs(zoll)stelle, die bei einer Ausfuhr im gemeinsamen oder gemeinschaftlichen Versandverfahren nach Eingang der Kontrollergebnisnachricht, bei einer Ausfuhr mit Carnets TIR nach Eingang der Bescheinigung über die Beendigung erteilt wird, sofern sich aus letzterer die Ausfuhr ergibt, oder
+
+2. eine Abfertigungsbestätigung der Abgangsstelle in Verbindung mit einer Eingangsbescheinigung der Bestimmungsstelle im Drittland oder Drittgebiet.
 
 (3) § 14 Absatz 7 gilt entsprechend.
 
@@ -337,6 +361,8 @@ Wird Kaffee unter Steueraussetzung im Steuergebiet zu Begünstigten im Steuergeb
 2. die Steuernummer beim zuständigen Finanzamt,
 
 3. der Umfang der voraussichtlichen jährlichen Herstellung in Kilogramm.
+
+Auf Verlangen des Hauptzollamts hat der Anmeldepflichtige weitere Angaben zu machen oder zusätzliche Unterlagen vorzulegen, wenn diese Angaben oder diese Unterlagen zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheinen. Das Hauptzollamt kann auf Angaben nach Satz 2 verzichten, wenn Steuerbelange dadurch nicht beeinträchtigt werden.
 
 (2) Der Hersteller ist verpflichtet, über den hergestellten Kaffee Aufzeichnungen zu führen. Das Hauptzollamt kann dazu Anordnungen treffen. Es kann weitere Aufzeichnungen verlangen, wenn diese zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheinen.
 
@@ -399,6 +425,8 @@ Die Anzeige nach § 17 Absatz 4 Satz 2 des Gesetzes ist vom Beförderer vor der 
 1. das Hauptzollamt schriftlich oder elektronisch die Unternehmensnummer mitgeteilt hat und
 
 2. der Versandhändler die erforderliche Sicherheit nach § 18 Absatz 4 Satz 3 des Gesetzes geleistet hat.
+
+Für die Sicherheitsleistung gelten § 6 Absatz 1 Satz 2 und § 18 entsprechend. Das Hauptzollamt kann auf die Sicherheitsleistung verzichten, wenn Steuerbelange dadurch nicht gefährdet werden.
 
 (3) Beauftragt der Versandhändler nach § 18 Absatz 2 des Gesetzes einen Steuervertreter, hat er diesen vor der ersten Lieferung mittels einer Anzeige nach amtlich vorgeschriebenem Vordruck bei dem für den Steuervertreter zuständigen Hauptzollamt zu benennen. Ein Antrag nach Absatz 1 ist in diesem Fall nicht erforderlich. Ist der Versandhändler bei Benennung des Steuervertreters bereits steuerlich in Erscheinung getreten, geht die Zuständigkeit auf das für den Steuervertreter zuständige Hauptzollamt über.
 
@@ -511,6 +539,12 @@ Makler und Agenten von Rohkaffee sind den Rohkaffeehändlern nach § 20 Absatz 1
 8. die Beförderung oder Versendung in einen anderen Mitgliedstaat,
 
 9. den Bestimmungsort im anderen Mitgliedstaat.
+
+In Fällen, in denen der Kaffee oder die kaffeehaltigen Waren durch den Empfänger abgeholt und befördert werden, hat der Inhaber der Erlaubnis oder des Zusagescheins zusätzlich hierüber den Beleg zu führen durch:
+
+1. eine Empfangsbestätigung des Empfängers oder seines Beauftragten,
+
+2. eine Versicherung des Empfängers oder seines Beauftragten, den Kaffee oder die kaffeehaltigen Waren in einen anderen Mitgliedstaat zu liefern.
 
 ## Abschnitt 17: Zu § 23 Absatz 1 Nummer 1 des Gesetzes
 

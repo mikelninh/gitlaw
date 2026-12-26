@@ -2,7 +2,7 @@
 
 **Abkürzung:** PBNUBestV 2020
 **Ausfertigungsdatum:** 2020-03-17
-**Stand:** Ersetzt V 900-10-4-55 v. 18.5.2018 I 618, 2020 I 135 (PBNUBestV)
+**Hinweis:** Ersetzt V 900-10-4-55 v. 18.5.2018 I 618, 2020 I 135 (PBNUBestV); Die V ist gem. Bek. v. 27.5.2020 I 1208 am 15.5.2020 in Kraft getreten
 
 ---
 

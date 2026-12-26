@@ -3,6 +3,7 @@
 **Abkürzung:** SeeVersNachwG
 **Ausfertigungsdatum:** 2013-06-04
 **Stand:** Zuletzt geändert durch Art. 34 G v. 20.11.2019 I 1626
+**Hinweis:** Mittelbare Änderung durch Art. 5 Abs. 10 G v. 18.7.2016 I 1666 iVm Art. 6 u. 11 Abs. 2 G v. 25.11.2015 I 2095 ist berücksichtigt
 
 ---
 
@@ -14,7 +15,11 @@
 
 Dieses Gesetz regelt
 
-1. Versicherungspflichten und den Nachweis von Versicherungen in der Seeschifffahrt für a)Seeforderungen im Sinne des Übereinkommens von 1976 über die Beschränkung der Haftung für Seeforderungen vom 19. November 1976 (BGBl. 1986 II S. 786, 787), geändert durch das Protokoll vom 2. Mai 1996 (BGBl. 2000 II S. 790, 791), in seiner jeweils für die Bundesrepublik Deutschland geltenden Fassung (Haftungsbeschränkungsübereinkommen),b)Wrackbeseitigungskosten im Sinne des Internationalen Übereinkommens von Nairobi von 2007 über die Beseitigung von Wracks (BGBl. 2013 II S. 530, 531) (Wrackbeseitigungsübereinkommen), Seeforderungen im Sinne des Übereinkommens von 1976 über die Beschränkung der Haftung für Seeforderungen vom 19. November 1976 (BGBl. 1986 II S. 786, 787), geändert durch das Protokoll vom 2. Mai 1996 (BGBl. 2000 II S. 790, 791), in seiner jeweils für die Bundesrepublik Deutschland geltenden Fassung (Haftungsbeschränkungsübereinkommen), Wrackbeseitigungskosten im Sinne des Internationalen Übereinkommens von Nairobi von 2007 über die Beseitigung von Wracks (BGBl. 2013 II S. 530, 531) (Wrackbeseitigungsübereinkommen),
+1. Versicherungspflichten und den Nachweis von Versicherungen in der Seeschifffahrt für
+
+a) Seeforderungen im Sinne des Übereinkommens von 1976 über die Beschränkung der Haftung für Seeforderungen vom 19. November 1976 (BGBl. 1986 II S. 786, 787), geändert durch das Protokoll vom 2. Mai 1996 (BGBl. 2000 II S. 790, 791), in seiner jeweils für die Bundesrepublik Deutschland geltenden Fassung (Haftungsbeschränkungsübereinkommen),
+
+b) Wrackbeseitigungskosten im Sinne des Internationalen Übereinkommens von Nairobi von 2007 über die Beseitigung von Wracks (BGBl. 2013 II S. 530, 531) (Wrackbeseitigungsübereinkommen),
 
 2. die Anwendung der Verordnung (EG) Nr. 392/2009 des Europäischen Parlaments und des Rates vom 23. April 2009 über die Unfallhaftung von Beförderern von Reisenden auf See (ABl. L 131 vom 28.5.2009, S. 24).
 
@@ -27,6 +32,8 @@ Dieses Gesetz regelt
 1. die Bundesflagge führt oder
 
 2. einen Hafen im Inland anläuft oder verlässt oder eine vor der Küste gelegene Einrichtung innerhalb des Küstenmeeres der Bundesrepublik Deutschland anläuft oder verlässt,
+
+hat eine dem Artikel 3 Buchstabe b und dem Artikel 4 Absatz 3 der Richtlinie 2009/20/EG des Europäischen Parlaments und des Rates vom 23. April 2009 über die Versicherung von Schiffseigentümern für Seeforderungen (ABl. L 131 vom 28.5.2009, S. 128) in der jeweils geltenden Fassung entsprechende Versicherung oder sonstige finanzielle Sicherheit aufrechtzuerhalten, um seine Haftung für Seeforderungen im Sinne des Haftungsbeschränkungsübereinkommens abzudecken. Dies gilt nicht für Kriegsschiffe, Flottenhilfsschiffe oder sonstige Schiffe, die einem Staat gehören oder von ihm eingesetzt sind und die im Staatsdienst ausschließlich für andere als Handelszwecke genutzt werden.
 
 (2) Schiffseigentümer eines Schiffes ist der im Schiffsregister eingetragene Eigentümer oder jede andere Person, die für den Betrieb des Schiffes verantwortlich ist.
 
@@ -46,6 +53,8 @@ Der eingetragene Eigentümer eines Schiffes im Sinne des Artikels 1 Absatz 2 des
 
 2. einen Hafen im Inland anläuft oder verlässt oder eine vor der Küste gelegene Einrichtung innerhalb des Küstenmeeres der Bundesrepublik Deutschland anläuft oder verlässt,
 
+hat eine dem Artikel 12 Absatz 1 des Wrackbeseitigungsübereinkommens entsprechende Versicherung oder sonstige finanzielle Sicherheit aufrechtzuerhalten, um seine Haftung nach dem Wrackbeseitigungsübereinkommen abzudecken. Dies gilt nicht für Kriegsschiffe, Flottenhilfsschiffe oder sonstige Schiffe, die einem Staat gehören oder von ihm eingesetzt sind und die im Staatsdienst ausschließlich für andere als Handelszwecke genutzt werden.
+
 > (+++ § 4: Zur Anwendung vgl. § 14 Abs. 1 iVm Bek. v. 12.3.2015 I 320 +++)
 
 ### § 5 — Nachweis einer Versicherung für die Haftung nach dem Wrackbeseitigungsübereinkommen
@@ -58,6 +67,8 @@ Der eingetragene Eigentümer eines Schiffes im Sinne des Artikels 1 Absatz 2 des
 
 2. kein begründeter Anlass für die Annahme gegeben ist, dass der Versicherer oder Sicherheitsgeber nicht in der Lage sein wird, seine Verpflichtungen zu erfüllen.
 
+Satz 1 gilt entsprechend für den eingetragenen Eigentümer eines Schiffes, das die Flagge eines Nichtvertragsstaates des Wrackbeseitigungsübereinkommens führt, wenn dem eingetragenen Eigentümer nicht bereits von einem anderen Vertragsstaat eine Bescheinigung ausgestellt worden ist, die nach Artikel 12 Absatz 9 des Wrackbeseitigungsübereinkommens anzuerkennen ist.
+
 (3) Der eingetragene Eigentümer eines Schiffes nach § 4 Satz 1 hat sicherzustellen, dass die Wrackbeseitigungshaftungsbescheinigung an Bord ist. Der Schiffsführer ist verpflichtet, die Wrackbeseitigungshaftungsbescheinigung an Bord mitzuführen und der zuständigen Behörde auf Verlangen vorzulegen. Dies gilt auch für die Bescheinigung nach Artikel 12 Absatz 14 des Wrackbeseitigungsübereinkommens.
 
 (4) Der Pflichtige nach § 4 Satz 1 Nummer 1 hat der zuständigen Behörde des betroffenen Küstenstaates die Wrackbeseitigungshaftungsbescheinigung vorzulegen, wenn dieser Staat nach Maßgabe des Artikels 6 des Wrackbeseitigungsübereinkommens festgestellt hat, dass ein Wrack infolge eines Seeunfalls nach Artikel 1 Absatz 4 dieses Übereinkommens eine Gefahr darstellt.
@@ -65,6 +76,8 @@ Der eingetragene Eigentümer eines Schiffes im Sinne des Artikels 1 Absatz 2 des
 > (+++ § 5: Zur Anwendung vgl. § 14 Abs. 1 iVm Bek. v. 12.3.2015 I 320 +++)
 
 ### § 6 — Nachweis einer Versicherung für die Unfallhaftung von Beförderern in Bezug auf Tod und Körperverletzung von Reisenden auf See
+
+Der Beförderer, der die Beförderung nach Artikel 3 in Verbindung mit Anhang I Artikel 4bis Absatz 1 der Verordnung (EG) Nr. 392/2009 ganz oder teilweise tatsächlich durchführt, hat sicherzustellen, dass die Bescheinigung über eine Versicherung oder sonstige finanzielle Sicherheit für die Unfallhaftung von Beförderern in Bezug auf Tod und Körperverletzung von Reisenden auf See nach Artikel 3 in Verbindung mit Anhang I Artikel 4bis Absatz 2 der Verordnung (EG) Nr. 392/2009 (Personenhaftungsbescheinigung) an Bord ist. Der Schiffsführer ist verpflichtet, die Personenhaftungsbescheinigung an Bord mitzuführen und der zuständigen Behörde auf Verlangen vorzulegen. Dies gilt auch für die Bescheinigung nach Artikel 3 in Verbindung mit Anhang I Artikel 4bis Absatz 15 der Verordnung (EG) Nr. 392/2009.
 
 > (+++ § 6: Zur Anwendung vgl. § 13 +++)
 
@@ -80,6 +93,8 @@ Der eingetragene Eigentümer eines Schiffes im Sinne des Artikels 1 Absatz 2 des
 
 3. die Personenhaftungsbescheinigung
 
+nicht an Bord mitgeführt oder kann sie auf Verlangen nicht vorgelegt werden, so kann das Schiff festgehalten werden, bis die jeweilige Bescheinigung vorgelegt worden ist.
+
 (2) Einem Schiff, das von einem anderen Mitgliedstaat der Europäischen Union aus einem seiner Häfen ausgewiesen worden ist, da eine dem Artikel 6 Absatz 1 der Richtlinie 2009/20/EG entsprechende Bescheinigung nicht an Bord mitgeführt wird, ist der Zugang zu den Häfen der Bundesrepublik Deutschland zu verweigern, bis diese vorgelegt worden ist.
 
 (3) Die zuständige Behörde kann in den Betriebsräumen des Schiffes Kontrollen durchführen, um die Einhaltung der Pflichten nach den Absätzen 1 und 2, § 3 Absatz 3, § 5 Absatz 3 und § 6 zu überwachen.
@@ -87,6 +102,10 @@ Der eingetragene Eigentümer eines Schiffes im Sinne des Artikels 1 Absatz 2 des
 > (+++ § 7 Abs. 1 Nr. 2: Zur Anwendung vgl. § 14 Abs. 1 iVm Bek. v. 12.3.2015 I 320 +++)
 
 ### § 8 — Behördliche Zuständigkeiten
+
+(1) § 3 Absatz 3, § 5 Absatz 1 bis 3, die §§ 6 und 7 und Artikel 3 in Verbindung mit Anhang I Artikel 4bis Absatz 2 der Verordnung (EG) Nr. 392/2009 werden durch den Bund ausgeführt.
+
+(2) Die Wahrnehmung der Aufgaben nach § 5 Absatz 1 und 2 und Artikel 3 in Verbindung mit Anhang I Artikel 4bis Absatz 2 der Verordnung (EG) Nr. 392/2009 obliegt dem Bundesamt für Seeschifffahrt und Hydrographie.
 
 (3) Die Wahrnehmung der Aufgaben nach § 3 Absatz 3, § 5 Absatz 3 und den §§ 6 und 7 obliegt der Berufsgenossenschaft für Transport und Verkehrswirtschaft. Die §§ 6 und 9e des Seeaufgabengesetzes in der Fassung der Bekanntmachung vom 26. Juli 2002 (BGBl. I S. 2876), in der jeweils geltenden Fassung, sind entsprechend anzuwenden.
 
@@ -115,6 +134,8 @@ Das Bundesministerium für Verkehr und digitale Infrastruktur wird ermächtigt, 
 ## Abschnitt 4: Straf- und Bußgeldvorschriften
 
 ### § 11 — Strafvorschriften
+
+(1) Mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe wird bestraft, wer entgegen Artikel 3 Absatz 1 in Verbindung mit Anhang I Artikel 4bis Absatz 1 der Verordnung (EG) Nr. 392/2009 des Europäischen Parlaments und des Rates vom 23. April 2009 über die Unfallhaftung von Beförderern von Reisenden auf See (ABl. L 131 vom 28.5.2009, S. 24) eine Versicherung oder sonstige finanzielle Sicherheit nicht aufrechterhält.
 
 (2) Handelt der Täter in den Fällen des Absatzes 1 fahrlässig, so ist die Strafe Freiheitsstrafe bis zu einem Jahr oder Geldstrafe.
 
@@ -151,6 +172,8 @@ Die Verordnung (EG) Nr. 392/2009 und § 6 sind
 1. in Bezug auf Beförderungen zur See innerhalb der Bundesrepublik Deutschland auf Schiffen der Klasse A im Sinne des Artikels 4 Absatz 1 der Richtlinie 2009/45/EG des Europäischen Parlaments und des Rates vom 6. Mai 2009 über Sicherheitsvorschriften und -normen für Fahrgastschiffe (ABl. L 163 vom 25.6.2009, S. 1) ab dem 31. Dezember 2016,
 
 2. in Bezug auf Beförderungen zur See innerhalb der Bundesrepublik Deutschland auf Schiffen der Klasse B im Sinne des Artikels 4 Absatz 1 der Richtlinie 2009/45/EG ab dem 31. Dezember 2018
+
+anzuwenden.
 
 ### § 14 — Übergangsregelung
 

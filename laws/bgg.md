@@ -54,6 +54,8 @@ Barrierefrei sind bauliche und sonstige Anlagen, Verkehrsmittel, technische Gebr
 
 3. den Zeitpunkt oder einen Zeitplan zur Erfüllung der festgelegten Mindestbedingungen.
 
+Sie können ferner eine Vertragsstrafenabrede für den Fall der Nichterfüllung oder des Verzugs enthalten.
+
 (3) Ein Verband nach Absatz 1, der die Aufnahme von Verhandlungen verlangt, hat dies gegenüber dem Zielvereinbarungsregister (Absatz 5) unter Benennung von Verhandlungsparteien und Verhandlungsgegenstand anzuzeigen. Das Bundesministerium für Arbeit und Soziales gibt diese Anzeige auf seiner Internetseite bekannt. Innerhalb von vier Wochen nach der Bekanntgabe haben andere Verbände im Sinne des Absatzes 1 das Recht, den Verhandlungen durch Erklärung gegenüber den bisherigen Verhandlungsparteien beizutreten. Nachdem die beteiligten Verbände von Menschen mit Behinderungen eine gemeinsame Verhandlungskommission gebildet haben oder feststeht, dass nur ein Verband verhandelt, sind die Verhandlungen innerhalb von vier Wochen aufzunehmen.
 
 (4) Ein Anspruch auf Verhandlungen nach Absatz 1 Satz 2 besteht nicht,
@@ -76,8 +78,7 @@ Barrierefrei sind bauliche und sonstige Anlagen, Verkehrsmittel, technische Gebr
 
 (3) Menschen mit Hörbehinderungen (gehörlose, ertaubte und schwerhörige Menschen) und Menschen mit Sprachbehinderungen haben nach Maßgabe der einschlägigen Gesetze das Recht, die Deutsche Gebärdensprache, lautsprachbegleitende Gebärden oder andere geeignete Kommunikationshilfen zu verwenden.
 
-## Abschnitt 2: Verpflichtung zur Gleichstellung
-und Barrierefreiheit
+## Abschnitt 2: Verpflichtung zur Gleichstellung und Barrierefreiheit
 
 ### § 7 — Benachteiligungsverbot für Träger öffentlicher Gewalt
 
@@ -139,9 +140,25 @@ und Barrierefreiheit
 
 1. die Träger öffentlicher Gewalt,
 
-2. sonstige Einrichtungen des öffentlichen Rechts, die als juristische Personen des öffentlichen oder des privaten Rechts zu dem besonderen Zweck gegründet worden sind, im Allgemeininteresse liegende Aufgaben nicht gewerblicher Art zu erfüllen, wenn sie a)überwiegend vom Bund finanziert werden,b)hinsichtlich ihrer Leitung oder Aufsicht dem Bund unterstehen oderc)ein Verwaltungs-, Leitungs- oder Aufsichtsorgan haben, das mehrheitlich aus Mitgliedern besteht, die durch den Bund ernannt worden sind, und überwiegend vom Bund finanziert werden, hinsichtlich ihrer Leitung oder Aufsicht dem Bund unterstehen oder ein Verwaltungs-, Leitungs- oder Aufsichtsorgan haben, das mehrheitlich aus Mitgliedern besteht, die durch den Bund ernannt worden sind, und
+2. sonstige Einrichtungen des öffentlichen Rechts, die als juristische Personen des öffentlichen oder des privaten Rechts zu dem besonderen Zweck gegründet worden sind, im Allgemeininteresse liegende Aufgaben nicht gewerblicher Art zu erfüllen, wenn sie
 
-3. Vereinigungen, an denen mindestens eine öffentliche Stelle nach Nummer 1 oder Nummer 2 beteiligt ist, wenn a)die Vereinigung überwiegend vom Bund finanziert wird,b)die Vereinigung über den Bereich eines Landes hinaus tätig wird,c)dem Bund die absolute Mehrheit der Anteile an der Vereinigung gehört oderd)dem Bund die absolute Mehrheit der Stimmen an der Vereinigung zusteht. die Vereinigung überwiegend vom Bund finanziert wird, die Vereinigung über den Bereich eines Landes hinaus tätig wird, dem Bund die absolute Mehrheit der Anteile an der Vereinigung gehört oder dem Bund die absolute Mehrheit der Stimmen an der Vereinigung zusteht.
+a) überwiegend vom Bund finanziert werden,
+
+b) hinsichtlich ihrer Leitung oder Aufsicht dem Bund unterstehen oder
+
+c) ein Verwaltungs-, Leitungs- oder Aufsichtsorgan haben, das mehrheitlich aus Mitgliedern besteht, die durch den Bund ernannt worden sind, und
+
+3. Vereinigungen, an denen mindestens eine öffentliche Stelle nach Nummer 1 oder Nummer 2 beteiligt ist, wenn
+
+a) die Vereinigung überwiegend vom Bund finanziert wird,
+
+b) die Vereinigung über den Bereich eines Landes hinaus tätig wird,
+
+c) dem Bund die absolute Mehrheit der Anteile an der Vereinigung gehört oder
+
+d) dem Bund die absolute Mehrheit der Stimmen an der Vereinigung zusteht.
+
+Eine überwiegende Finanzierung durch den Bund wird angenommen, wenn er mehr als 50 Prozent der Gesamtheit der Mittel aufbringt.
 
 ### § 12a — Barrierefreie Informationstechnik
 
@@ -167,11 +184,21 @@ und Barrierefreiheit
 
 (2) Die Erklärung zur Barrierefreiheit enthält
 
-1. für den Fall, dass ausnahmsweise keine vollständige barrierefreie Gestaltung erfolgt ist, a)die Benennung der Teile des Inhalts, die nicht vollständig barrierefrei gestaltet sind,b)die Gründe für die nicht barrierefreie Gestaltung sowiec)gegebenenfalls einen Hinweis auf barrierefrei gestaltete Alternativen, die Benennung der Teile des Inhalts, die nicht vollständig barrierefrei gestaltet sind, die Gründe für die nicht barrierefreie Gestaltung sowie gegebenenfalls einen Hinweis auf barrierefrei gestaltete Alternativen,
+1. für den Fall, dass ausnahmsweise keine vollständige barrierefreie Gestaltung erfolgt ist,
+
+a) die Benennung der Teile des Inhalts, die nicht vollständig barrierefrei gestaltet sind,
+
+b) die Gründe für die nicht barrierefreie Gestaltung sowie
+
+c) gegebenenfalls einen Hinweis auf barrierefrei gestaltete Alternativen,
 
 2. eine unmittelbar zugängliche barrierefrei gestaltete Möglichkeit, elektronisch Kontakt aufzunehmen, um noch bestehende Barrieren mitzuteilen und um Informationen zur Umsetzung der Barrierefreiheit zu erfragen,
 
-3. einen Hinweis auf das Schlichtungsverfahren nach § 16, der a)die Möglichkeit, ein solches Schlichtungsverfahren durchzuführen, erläutert undb)die Verlinkung zur Schlichtungsstelle enthält. die Möglichkeit, ein solches Schlichtungsverfahren durchzuführen, erläutert und die Verlinkung zur Schlichtungsstelle enthält.
+3. einen Hinweis auf das Schlichtungsverfahren nach § 16, der
+
+a) die Möglichkeit, ein solches Schlichtungsverfahren durchzuführen, erläutert und
+
+b) die Verlinkung zur Schlichtungsstelle enthält.
 
 (3) Zu veröffentlichen ist die Erklärung zur Barrierefreiheit
 
@@ -191,11 +218,15 @@ und Barrierefreiheit
 
 2. der elektronisch unterstützten Verwaltungsabläufe.
 
+Sie erstellen verbindliche und überprüfbare Maßnahmen- und Zeitpläne zum weiteren Abbau von Barrieren ihrer Informationstechnik.
+
 (2) Die Länder erstatten alle drei Jahre, erstmals zum 30. Juni 2021, der Überwachungsstelle des Bundes für Barrierefreiheit von Informationstechnik (§ 13 Absatz 3) Bericht über den Stand der Barrierefreiheit
 
 1. der Websites der öffentlichen Stellen der Länder und
 
 2. der mobilen Anwendungen der öffentlichen Stellen der Länder.
+
+Zu berichten ist insbesondere über die Ergebnisse ihrer Überwachung nach Artikel 8 Absatz 1 bis 3 der Richtlinie (EU) 2016/2102. Art und Form des Berichts richten sich nach den Anforderungen, die auf der Grundlage des Artikels 8 Absatz 6 der Richtlinie (EU) 2016/2102 festgelegt werden.
 
 ### § 12d — Verordnungsermächtigung
 
@@ -229,7 +260,11 @@ Das Bundesministerium für Arbeit und Soziales wird ermächtigt durch Rechtsvero
 
 3. im Ausland als Assistenzhund anerkannt ist und dessen Ausbildung den Anforderungen des § 12f Satz 2 entspricht oder
 
-4. zusammen mit einem Menschen mit Behinderungen als Mensch-Assistenzhund-Gemeinschaft vor dem 1. Juli 2023 a)in einer den Anforderungen des § 12f Satz 2 entsprechenden Weise ausgebildet und entsprechend § 12g Satz 2 erfolgreich geprüft wurde oderb)sich in einer den Anforderungen des § 12f Satz 2 entsprechenden Ausbildung befunden hat und innerhalb von zwölf Monaten nach dem 1. Juli 2023 diese Ausbildung beendet und mit einer § 12g Satz 2 entsprechenden Prüfung erfolgreich abgeschlossen hat. in einer den Anforderungen des § 12f Satz 2 entsprechenden Weise ausgebildet und entsprechend § 12g Satz 2 erfolgreich geprüft wurde oder sich in einer den Anforderungen des § 12f Satz 2 entsprechenden Ausbildung befunden hat und innerhalb von zwölf Monaten nach dem 1. Juli 2023 diese Ausbildung beendet und mit einer § 12g Satz 2 entsprechenden Prüfung erfolgreich abgeschlossen hat.
+4. zusammen mit einem Menschen mit Behinderungen als Mensch-Assistenzhund-Gemeinschaft vor dem 1. Juli 2023
+
+a) in einer den Anforderungen des § 12f Satz 2 entsprechenden Weise ausgebildet und entsprechend § 12g Satz 2 erfolgreich geprüft wurde oder
+
+b) sich in einer den Anforderungen des § 12f Satz 2 entsprechenden Ausbildung befunden hat und innerhalb von zwölf Monaten nach dem 1. Juli 2023 diese Ausbildung beendet und mit einer § 12g Satz 2 entsprechenden Prüfung erfolgreich abgeschlossen hat.
 
 (4) Ein Assistenzhund ist als solcher zu kennzeichnen.
 
@@ -261,9 +296,17 @@ Eine Ausbildungsstätte, die Assistenzhunde nach § 12f ausbildet, bedarf der Zu
 
 3. die Anforderungen der Verordnung gemäß § 12l erfüllt und ein System zur Qualitätssicherung anwendet.
 
+Der Antrag muss alle Angaben und Nachweise erhalten, die erforderlich sind, um das Vorliegen der Voraussetzungen nach Satz 2 festzustellen. Das Zulassungsverfahren folgt dem Verfahren nach DIN EN ISO/IEC 17065:2013. Die Zulassung einer Ausbildungsstätte ist jeweils auf längstens fünf Jahre zu befristen. Die fachliche Stelle bescheinigt die Kompetenz und Leistungsfähigkeit der Ausbildungsstätte durch ein Zulassungszertifikat.
+
+Amtlicher Hinweis: Die bezeichnete technische Norm ist zu beziehen bei der Beuth Verlag GmbH, 10772 Berlin und in der Deutschen Nationalbibliothek archivmäßig gesichert, niedergelegt und einsehbar.
+
 ### § 12j — Fachliche Stelle und Prüfer
 
 (1) Als fachliche Stelle dürfen nur Zertifizierungsstellen für Produkte, Prozesse und Dienstleistungen nach DIN EN ISO/IEC 17065:2013 tätig werden, die von einer nationalen Akkreditierungsstelle im Sinne der Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rates vom 9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates (ABl. L 218 vom 13.8.2008, S. 30), die durch die Verordnung (EU) 2019/1020 (ABl. L 169 vom 25.6.2019, S. 1) geändert worden ist, in der jeweils geltenden Fassung akkreditiert worden sind. Die Akkreditierung ist jeweils auf längstens fünf Jahre zu befristen. Das Bundesministerium für Arbeit und Soziales übt im Anwendungsbereich dieses Gesetzes die Aufsicht über die nationale Akkreditierungsstelle aus.
+
+(2) Als Prüfer dürfen nur Stellen, die Personen zertifizieren, nach DIN EN ISO/IEC 17024:2012 tätig werden, die von einer nationalen Akkreditierungsstelle im Sinne der Verordnung (EG) Nr. 765/2008 in der jeweils geltenden Fassung akkreditiert worden sind. Die Akkreditierung ist jeweils auf längstens fünf Jahre zu befristen. Ist der Prüfer zugleich als Ausbildungsstätte im Sinne von § 12i tätig, kann die Akkreditierung erteilt werden, wenn die Unabhängigkeitsanforderungen durch interne organisatorische Trennung und die Anforderungen gemäß Nummer 5.2.3 der DIN EN ISO/IEC 17024:2012 erfüllt werden. Die näheren Anforderungen an das Akkreditierungsverfahren ergeben sich aus der Verordnung gemäß § 12l.
+
+Amtlicher Hinweis: Die in § 12j Absatz 2 bezeichneten technischen Normen sind zu beziehen bei der Beuth Verlag GmbH, 10772 Berlin und in der Deutschen Nationalbibliothek archivmäßig gesichert, niedergelegt und einsehbar.
 
 ### § 12k — Studie zur Untersuchung
 
@@ -305,6 +348,8 @@ Das Bundesministerium für Arbeit und Soziales wird ermächtigt, im Einvernehmen
 
 6. Bewusstseinsbildung durch Öffentlichkeitsarbeit.
 
+Ein Expertenkreis, dem mehrheitlich Vertreterinnen und Vertreter der Verbände von Menschen mit Behinderungen angehören, berät die Fachstelle.
+
 (3) Bei der Bundesfachstelle Barrierefreiheit wird eine Überwachungsstelle des Bundes für Barrierefreiheit von Informationstechnik eingerichtet. Ihre Aufgaben sind,
 
 1. periodisch zu überwachen, ob und inwiefern Websites und mobile Anwendungen öffentlicher Stellen des Bundes den Anforderungen an die Barrierefreiheit genügen,
@@ -334,6 +379,8 @@ Werden Menschen mit Behinderungen in ihren Rechten aus § 7 Absatz 1, § 8 Absat
 2. die Vorschriften des Bundesrechts zur Herstellung der Barrierefreiheit in § 46 Abs. 1 Satz 3 und 4 der Bundeswahlordnung, § 39 Abs. 1 Satz 3 und 4 der Europawahlordnung, § 43 Abs. 2 Satz 2 der Wahlordnung für die Sozialversicherung, § 17 Abs. 1 Nr. 4 des Ersten Buches Sozialgesetzbuch, § 4 Abs. 1 Nr. 2a des Gaststättengesetzes, § 3 Nr. 1 Buchstabe d des Gemeindeverkehrsfinanzierungsgesetzes, § 3 Abs. 1 Satz 2 und § 8 Abs. 1 des Bundesfernstraßengesetzes, § 8 Abs. 3 Satz 3 und 4 sowie § 13 Abs. 2a des Personenbeförderungsgesetzes, § 2 Abs. 3 der Eisenbahn-Bau- und Betriebsordnung, § 3 Abs. 5 Satz 1 der Straßenbahn-Bau- und Betriebsordnung, §§ 19d und 20b des Luftverkehrsgesetzes oder
 
 3. die Vorschriften des Bundesrechts zur Verwendung von Gebärdensprache oder anderer geeigneter Kommunikationshilfen in § 17 Abs. 2 des Ersten Buches Sozialgesetzbuch, § 82 des Neunten Buches Sozialgesetzbuch und § 19 Abs. 1 Satz 2 des Zehnten Buches Sozialgesetzbuch.
+
+Satz 1 gilt nicht, wenn eine Maßnahme aufgrund einer Entscheidung in einem verwaltungs- oder sozialgerichtlichen Streitverfahren erlassen worden ist.
 
 (2) Eine Klage ist nur zulässig, wenn der Verband durch die Maßnahme oder das Unterlassen in seinem satzungsgemäßen Aufgabenbereich berührt wird. Soweit ein Mensch mit Behinderung selbst seine Rechte durch eine Gestaltungs- oder Leistungsklage verfolgen kann oder hätte verfolgen können, kann die Klage nach Absatz 1 nur erhoben werden, wenn der Verband geltend macht, dass es sich bei der Maßnahme oder dem Unterlassen um einen Fall von allgemeiner Bedeutung handelt. Dies ist insbesondere der Fall, wenn eine Vielzahl gleich gelagerter Fälle vorliegt. Für Klagen nach Absatz 1 Satz 1 gelten die Vorschriften des 8. Abschnitts der Verwaltungsgerichtsordnung entsprechend mit der Maßgabe, dass es eines Vorverfahrens auch dann bedarf, wenn die angegriffene Maßnahme von einer obersten Bundes- oder einer obersten Landesbehörde erlassen worden ist; Gleiches gilt bei einem Unterlassen. Vor der Erhebung einer Klage nach Absatz 1 gegen einen Träger öffentlicher Gewalt hat der nach Absatz 3 anerkannte Verband ein Schlichtungsverfahren nach § 16 durchzuführen. Diese Klage ist nur zulässig, wenn keine gütliche Einigung im Schlichtungsverfahren erzielt werden konnte und dies nach § 16 Absatz 7 bescheinigt worden ist. Das Schlichtungsverfahren ersetzt ein vor der Klageerhebung durchzuführendes Vorverfahren.
 
@@ -372,6 +419,8 @@ Werden Menschen mit Behinderungen in ihren Rechten aus § 7 Absatz 1, § 8 Absat
 2. gegen die Vorschriften des Bundesrechts zur Herstellung der Barrierefreiheit nach § 15 Absatz 1 Satz 1 Nummer 2 oder
 
 3. gegen die Vorschriften des Bundesrechts zur Verwendung von Gebärdensprache oder anderer geeigneter Kommunikationshilfen nach § 15 Absatz 1 Satz 1 Nummer 3
+
+behauptet.
 
 (4) Der Antrag nach den Absätzen 2 und 3 kann in Textform oder zur Niederschrift bei der Schlichtungsstelle gestellt werden. Diese übermittelt zur Durchführung des Schlichtungsverfahrens eine Abschrift des Schlichtungsantrags an die öffentliche Stelle oder den Eigentümer, Besitzer oder Betreiber von beweglichen oder unbeweglichen Anlagen oder Einrichtungen.
 

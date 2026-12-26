@@ -1,5 +1,4 @@
-# Anordnung des Bundespräsidenten über die Amtstracht bei dem
-Bundesverwaltungsgericht
+# Anordnung des Bundespräsidenten über die Amtstracht bei dem Bundesverwaltungsgericht
 
 **Abkürzung:** BPräsKldgBVGAnO
 **Ausfertigungsdatum:** 1953-06-11

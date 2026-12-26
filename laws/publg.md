@@ -58,6 +58,8 @@
 
 2. Verwertungsgesellschaften nach dem Verwertungsgesellschaftengesetz.
 
+Dieser Abschnitt ist ferner auf Kreditinstitute im Sinne des § 340 des Handelsgesetzbuchs und auf die in § 2 Abs. 1 Nr. 1, 2 und 4 des Gesetzes über das Kreditwesen genannten Personen sowie auf Versicherungsunternehmen im Sinne des § 341 des Handelsgesetzbuchs nicht anzuwenden.
+
 (3) Dieser Abschnitt gilt nicht für Unternehmen in Abwicklung.
 
 ### § 4 — Gesetzliche Vertreter, Aufsichtsrat, Feststellung, Gericht
@@ -67,6 +69,8 @@
 1. bei einer juristischen Person die Mitglieder des vertretungsberechtigten Organs,
 
 2. bei einer Personenhandelsgesellschaft der oder die vertretungsberechtigten Gesellschafter.
+
+Die Vorschriften für die gesetzlichen Vertreter des Unternehmens gelten, wenn es sich um das Unternehmen eines Einzelkaufmanns handelt, sinngemäß für den Einzelkaufmann oder seinen gesetzlichen Vertreter.
 
 (2) Die Vorschriften dieses Gesetzes für den Aufsichtsrat gelten sinngemäß für ein entsprechendes Überwachungsorgan.
 
@@ -124,7 +128,7 @@ Hat das Unternehmen einen Aufsichtsrat, so haben die gesetzlichen Vertreter unve
 
 (4) Der festgestellte Jahresabschluß ist der Jahresabschluß im Sinne der für die Rechtsform des Unternehmens geltenden Vorschriften.
 
-### § 9 — Offenlegung des Jahresabschlusses und des Lageberichts
+### § 9 — Offenlegung des Jahresabschlusses und des Lageberichts Prüfung durch die das Unternehmensregister führende Stelle
 
 (1) Die gesetzlichen Vertreter des Unternehmens haben für dieses den Jahresabschluß und die sonst in § 325 Abs. 1 des Handelsgesetzbuchs bezeichneten Unterlagen, sofern sie aufzustellen sind, in sinngemäßer Anwendung des § 325 Absatz 1 bis 2b, 4 bis 6 sowie der §§ 327a und 328 des Handelsgesetzbuchs offenzulegen. § 329 Absatz 1, 2 und 4 des Handelsgesetzbuchs gilt sinngemäß.
 
@@ -141,6 +145,8 @@ Der Jahresabschluß ist nichtig, wenn er
 1. nicht nach § 6 Abs. 1 Satz 1 und 2 dieses Gesetzes in Verbindung mit § 316 Abs. 3 des Handelsgesetzbuchs geprüft worden ist oder
 
 2. von Personen geprüft worden ist, die nicht zum Abschlußprüfer bestellt sind oder nach § 6 Abs. 1 Satz 2 dieses Gesetzes in Verbindung mit § 319 Abs. 1 des Handelsgesetzbuchs nicht Abschlußprüfer sind.
+
+Die Nichtigkeit nach Nummer 2 kann nicht mehr geltend gemacht werden, wenn seit der Einstellung des Jahresabschlusses im Unternehmensregister sechs Monate verstrichen sind. § 256 Abs. 6 Satz 2 des Aktiengesetzes gilt sinngemäß.
 
 ## Zweiter Abschnitt: Rechnungslegung von Konzernen
 
@@ -167,6 +173,8 @@ Der Jahresabschluß ist nichtig, wenn er
 1. § 290 Abs. 2 bis 5 über die Pflicht zur Aufstellung sowie die §§ 291 und 292 über befreiende Konzernabschlüsse und Konzernlageberichte;
 
 2. § 315e über den Konzernabschluss nach internationalen Rechnungslegungsstandards, Absatz 2 der Vorschrift jedoch nur, wenn das Mutterunternehmen seiner Rechtsform nach in den Anwendungsbereich der Verordnung (EG) Nr. 1606/2002 des Europäischen Parlaments und des Rates vom 19. Juli 2002 betreffend die Anwendung internationaler Rechnungslegungsstandards (ABl. EG Nr. L 243 S. 1) in ihrer jeweils geltenden Fassung fällt.
+
+Sind die Voraussetzungen des § 315e des Handelsgesetzbuchs erfüllt, so gilt § 13 Abs. 2 Satz 1 und 2, Abs. 3 Satz 1 und 2 in Verbindung mit § 5 Abs. 5 dieses Gesetzes nicht.
 
 > (+++ § 11: Zur Anwendung vgl. § 22 Abs. 5 +++)
 
@@ -210,8 +218,7 @@ Der Jahresabschluß ist nichtig, wenn er
 
 -
 
-## Dritter Abschnitt: Straf-, Bußgeld- und
-Schlußvorschriften
+## Dritter Abschnitt: Straf-, Bußgeld- und Schlußvorschriften
 
 ### § 17 — Unrichtige Darstellung
 
@@ -259,9 +266,31 @@ Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer als
 
 (1) Ordnungswidrig handelt, wer als gesetzlicher Vertreter (§ 4 Abs. 1 Satz 1) eines Unternehmens oder eines Mutterunternehmens, beim Einzelkaufmann als Inhaber oder dessen gesetzlicher Vertreter,
 
-1. bei der Aufstellung oder Feststellung des Jahresabschlusses einer Vorschrifta)des § 243 Abs. 1 oder 2, der §§ 244, 245, 246, 247, 248, 249 Abs. 1 Satz 1 oder Abs. 2, des § 250 Abs. 1 oder Abs. 2 oder des § 251 des Handelsgesetzbuchs über Form oder Inhalt,b)des § 253 Abs. 1 Satz 1, 2, 3 oder Satz 4, Abs. 2 Satz 1, auch in Verbindung mit Satz 2, Absatz 3 Satz 1, 2, 3, 4 oder Satz 5, Abs. 4 oder Abs. 5 des Handelsgesetzbuchs über die Bewertung;c)(weggefallen)d)des § 5 Abs. 1 Satz 2 in Verbindung mit einer Vorschrift des § 264 Absatz 1a, des § 265 Abs. 2, 3, 4 oder 6, der §§ 266, 268 Absatz 3, 4, 5, 6 oder Absatz 7, der §§ 272, 274 oder des § 275 oder des § 277 des Handelsgesetzbuchs über die Gliederung odere)des § 5 Abs. 2 Satz 2 in Verbindung mit § 284 oder des § 285 Nummer 1 bis 4, 7 bis 13, 15a, 17 bis 33 oder Nummer 34 des Handelsgesetzbuchs über die im Anhang zu machenden Angaben, des § 243 Abs. 1 oder 2, der §§ 244, 245, 246, 247, 248, 249 Abs. 1 Satz 1 oder Abs. 2, des § 250 Abs. 1 oder Abs. 2 oder des § 251 des Handelsgesetzbuchs über Form oder Inhalt, des § 253 Abs. 1 Satz 1, 2, 3 oder Satz 4, Abs. 2 Satz 1, auch in Verbindung mit Satz 2, Absatz 3 Satz 1, 2, 3, 4 oder Satz 5, Abs. 4 oder Abs. 5 des Handelsgesetzbuchs über die Bewertung; (weggefallen) des § 5 Abs. 1 Satz 2 in Verbindung mit einer Vorschrift des § 264 Absatz 1a, des § 265 Abs. 2, 3, 4 oder 6, der §§ 266, 268 Absatz 3, 4, 5, 6 oder Absatz 7, der §§ 272, 274 oder des § 275 oder des § 277 des Handelsgesetzbuchs über die Gliederung oder des § 5 Abs. 2 Satz 2 in Verbindung mit § 284 oder des § 285 Nummer 1 bis 4, 7 bis 13, 15a, 17 bis 33 oder Nummer 34 des Handelsgesetzbuchs über die im Anhang zu machenden Angaben,
+1. bei der Aufstellung oder Feststellung des Jahresabschlusses einer Vorschrift
 
-2. bei der Aufstellung des Konzernabschlusses oder Teilkonzernabschlusses einer Vorschrift des § 13 Abs. 2 Satz 1 in Verbindung mit einer Vorschrifta)des § 294 Abs. 1 des Handelsgesetzbuchs über den Konsolidierungskreis,b)des § 297 Absatz 1a, 2 oder 3 oder des § 298 Abs. 1 in Verbindung mit den §§ 244, 245, 246, 247, 248, 249 Abs. 1 Satz 1 oder Abs. 2, des § 250 Abs. 1 oder Abs. 2 oder dem § 251 des Handelsgesetzbuchs über Inhalt oder Form des Konzernabschlusses,c)des § 300 des Handelsgesetzbuchs über die Konsolidierungsgrundsätze oder das Vollständigkeitsgebot,d)des § 308 Abs. 1 Satz 1 in Verbindung mit den in Nummer 1 Buchstabe b bezeichneten Vorschriften des Handelsgesetzbuchs, des § 308 Abs. 2 oder des § 308a des Handelsgesetzbuchs über die Bewertung,e)des § 311 Abs. 1 Satz 1 in Verbindung mit § 312 des Handelsgesetzbuchs über die Behandlung assoziierter Unternehmen oderf)des § 308 Abs. 1 Satz 3, des § 313 oder des § 314 des Handelsgesetzbuchs über die im Konzernanhang zu machenden Angaben, des § 294 Abs. 1 des Handelsgesetzbuchs über den Konsolidierungskreis, des § 297 Absatz 1a, 2 oder 3 oder des § 298 Abs. 1 in Verbindung mit den §§ 244, 245, 246, 247, 248, 249 Abs. 1 Satz 1 oder Abs. 2, des § 250 Abs. 1 oder Abs. 2 oder dem § 251 des Handelsgesetzbuchs über Inhalt oder Form des Konzernabschlusses, des § 300 des Handelsgesetzbuchs über die Konsolidierungsgrundsätze oder das Vollständigkeitsgebot, des § 308 Abs. 1 Satz 1 in Verbindung mit den in Nummer 1 Buchstabe b bezeichneten Vorschriften des Handelsgesetzbuchs, des § 308 Abs. 2 oder des § 308a des Handelsgesetzbuchs über die Bewertung, des § 311 Abs. 1 Satz 1 in Verbindung mit § 312 des Handelsgesetzbuchs über die Behandlung assoziierter Unternehmen oder des § 308 Abs. 1 Satz 3, des § 313 oder des § 314 des Handelsgesetzbuchs über die im Konzernanhang zu machenden Angaben,
+a) des § 243 Abs. 1 oder 2, der §§ 244, 245, 246, 247, 248, 249 Abs. 1 Satz 1 oder Abs. 2, des § 250 Abs. 1 oder Abs. 2 oder des § 251 des Handelsgesetzbuchs über Form oder Inhalt,
+
+b) des § 253 Abs. 1 Satz 1, 2, 3 oder Satz 4, Abs. 2 Satz 1, auch in Verbindung mit Satz 2, Absatz 3 Satz 1, 2, 3, 4 oder Satz 5, Abs. 4 oder Abs. 5 des Handelsgesetzbuchs über die Bewertung;
+
+c) (weggefallen)
+
+d) des § 5 Abs. 1 Satz 2 in Verbindung mit einer Vorschrift des § 264 Absatz 1a, des § 265 Abs. 2, 3, 4 oder 6, der §§ 266, 268 Absatz 3, 4, 5, 6 oder Absatz 7, der §§ 272, 274 oder des § 275 oder des § 277 des Handelsgesetzbuchs über die Gliederung oder
+
+e) des § 5 Abs. 2 Satz 2 in Verbindung mit § 284 oder des § 285 Nummer 1 bis 4, 7 bis 13, 15a, 17 bis 33 oder Nummer 34 des Handelsgesetzbuchs über die im Anhang zu machenden Angaben,
+
+2. bei der Aufstellung des Konzernabschlusses oder Teilkonzernabschlusses einer Vorschrift des § 13 Abs. 2 Satz 1 in Verbindung mit einer Vorschrift
+
+a) des § 294 Abs. 1 des Handelsgesetzbuchs über den Konsolidierungskreis,
+
+b) des § 297 Absatz 1a, 2 oder 3 oder des § 298 Abs. 1 in Verbindung mit den §§ 244, 245, 246, 247, 248, 249 Abs. 1 Satz 1 oder Abs. 2, des § 250 Abs. 1 oder Abs. 2 oder dem § 251 des Handelsgesetzbuchs über Inhalt oder Form des Konzernabschlusses,
+
+c) des § 300 des Handelsgesetzbuchs über die Konsolidierungsgrundsätze oder das Vollständigkeitsgebot,
+
+d) des § 308 Abs. 1 Satz 1 in Verbindung mit den in Nummer 1 Buchstabe b bezeichneten Vorschriften des Handelsgesetzbuchs, des § 308 Abs. 2 oder des § 308a des Handelsgesetzbuchs über die Bewertung,
+
+e) des § 311 Abs. 1 Satz 1 in Verbindung mit § 312 des Handelsgesetzbuchs über die Behandlung assoziierter Unternehmen oder
+
+f) des § 308 Abs. 1 Satz 3, des § 313 oder des § 314 des Handelsgesetzbuchs über die im Konzernanhang zu machenden Angaben,
 
 3. bei der Aufstellung des Lageberichts der Vorschrift des § 5 Abs. 2 Satz 2 in Verbindung mit § 289 Abs. 1 des Handelsgesetzbuchs über den Inhalt des Lageberichts,
 
@@ -271,6 +300,8 @@ Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer als
 
 6. einer auf Grund des § 5 Abs. 3 oder des § 13 Abs. 4, jeweils in Verbindung mit § 330 Satz 1 des Handelsgesetzbuchs, erlassenen Rechtsverordnung, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
 
+zuwiderhandelt.
+
 (1a) Ordnungswidrig handelt auch, wer entgegen § 2 Abs. 2 oder § 12 Abs. 2 die dort vorgeschriebene Erklärung an die das Unternehmensregister führende Stelle nicht oder nicht rechtzeitig übermittelt.
 
 (2) Ordnungswidrig handelt, wer einen Bestätigungsvermerk nach § 322 Absatz 1 des Handelsgesetzbuchs erteilt zu einem nach § 6 Absatz 1 Satz 1, auch in Verbindung mit Satz 3, zu prüfenden Abschluss
@@ -278,6 +309,18 @@ Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer als
 1. eines Unternehmens, das ein Unternehmen von öffentlichem Interesse nach § 316a Satz 2 Nummer 1 des Handelsgesetzbuchs ist, oder
 
 2. eines Unternehmens, das nicht in Nummer 1 genannt ist,
+
+obwohl nach § 6 Absatz 1 Satz 2 in Verbindung mit § 319 Absatz 2 oder 3 oder mit § 319b Absatz 1 Satz 1 oder 2 des Handelsgesetzbuchs er oder nach § 6 Absatz 1 Satz 2 in Verbindung mit § 319 Absatz 4 oder mit § 319b Absatz 1 Satz 1 oder 2 des Handelsgesetzbuchs die Wirtschaftsprüfungsgesellschaft oder die Buchführungsgesellschaft, für die er tätig wird, nicht Abschlussprüfer sein darf. Ordnungswidrig handelt auch, wer einen Bestätigungsvermerk nach § 322 Absatz 1 des Handelsgesetzbuchs erteilt zu einem nach § 14 Absatz 1 Satz 1 zu prüfenden Abschluss
+
+1. eines Mutterunternehmens, das ein Unternehmen von öffentlichem Interesse nach § 316a Satz 2 Nummer 1 des Handelsgesetzbuchs ist, oder
+
+2. eines Mutterunternehmens, das nicht in Nummer 1 genannt ist,
+
+obwohl nach § 14 Absatz 1 Satz 2 in Verbindung mit § 319 Absatz 2 oder 3 und Absatz 5 oder mit § 319b Absatz 1 Satz 1 oder 2 und Absatz 2 des Handelsgesetzbuchs er oder nach § 14 Absatz 1 Satz 2 in Verbindung mit § 319 Absatz 4 und 5 oder mit § 319b Absatz 1 Satz 1 oder 2 und Absatz 2 des Handelsgesetzbuchs die Wirtschaftsprüfungsgesellschaft oder die Buchführungsgesellschaft, für die er tätig wird, nicht Abschlussprüfer sein darf. Ordnungswidrig handelt ferner, wer einen Bestätigungsvermerk nach § 322 Absatz 1 des Handelsgesetzbuchs erteilt zu einem nach § 6 Absatz 1 Satz 1, auch in Verbindung mit Satz 3, oder nach § 14 Absatz 1 Satz 1 zu prüfenden Abschluss eines Unternehmens oder Mutterunternehmens, das ein Unternehmen von öffentlichem Interesse nach § 316a Satz 2 Nummer 1 des Handelsgesetzbuchs ist, obwohl
+
+1. er oder die Prüfungsgesellschaft, für die er tätig wird, oder ein Mitglied des Netzwerks, dem er oder die Prüfungsgesellschaft, für die er tätig wird, angehört, einer Vorschrift des Artikels 5 Absatz 4 Unterabsatz 1 Satz 1 oder Absatz 5 Unterabsatz 2 Satz 2 der Verordnung (EU) Nr. 537/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 über spezifische Anforderungen an die Abschlussprüfung bei Unternehmen von öffentlichem Interesse und zur Aufhebung des Beschlusses 2005/909/EG der Kommission (ABl. L 158 vom 27.5.2014, S. 77; L 170 vom 11.6.2014, S. 66) zuwiderhandelt oder
+
+2. er oder die Prüfungsgesellschaft, für die er tätig wird, nach Artikel 17 Absatz 3 der Verordnung (EU) Nr. 537/2014 die Abschlussprüfung nicht durchführen darf.
 
 (2a) Ordnungswidrig handelt, wer als Mitglied eines nach § 6 Absatz 1 Satz 2 in Verbindung mit § 324 Absatz 1 Satz 1 des Handelsgesetzbuchs oder nach § 7 Satz 5 in Verbindung mit § 107 Absatz 4 Satz 1 des Aktiengesetzes eingerichteten Prüfungsausschusses eines Unternehmens, das ein Unternehmen von öffentlichem Interesse nach § 316a Satz 2 Nummer 1 des Handelsgesetzbuchs ist,
 
@@ -303,11 +346,19 @@ Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer als
 
 3. das Zweifache des aus der Ordnungswidrigkeit gezogenen wirtschaftlichen Vorteils, wobei der wirtschaftliche Vorteil erzielte Gewinne und vermiedene Verluste umfasst und geschätzt werden kann.
 
+§ 334 Absatz 3b des Handelsgesetzbuchs ist entsprechend anzuwenden. In den Fällen des Absatzes 3 Satz 1 in Verbindung mit Absatz 2 Satz 1 Nummer 1, Satz 2 Nummer 1 oder Satz 3 ist § 30 Absatz 2 Satz 3 des Gesetzes über Ordnungswidrigkeiten anzuwenden.
+
 (4) Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten ist
 
 1. die Bundesanstalt für Finanzdienstleistungsaufsicht in den Fällen des Absatzes 1 bei Unternehmen, die kapitalmarktorientiert im Sinne des § 264d des Handelsgesetzbuchs sind,
 
-2. das Bundesamt für Justiz a)in den Fällen des Absatzes 1, in denen nicht die Bundesanstalt für Finanzdienstleistungsaufsicht nach Nummer 1 Verwaltungsbehörde ist,b)in den Fällen des Absatzes 1a undc)in den Fällen der Absätze 2a bis 2c, in den Fällen des Absatzes 1, in denen nicht die Bundesanstalt für Finanzdienstleistungsaufsicht nach Nummer 1 Verwaltungsbehörde ist, in den Fällen des Absatzes 1a und in den Fällen der Absätze 2a bis 2c,
+2. das Bundesamt für Justiz
+
+a) in den Fällen des Absatzes 1, in denen nicht die Bundesanstalt für Finanzdienstleistungsaufsicht nach Nummer 1 Verwaltungsbehörde ist,
+
+b) in den Fällen des Absatzes 1a und
+
+c) in den Fällen der Absätze 2a bis 2c,
 
 3. die Abschlussprüferaufsichtsstelle beim Bundesamt für Wirtschaft und Ausfuhrkontrolle in den Fällen des Absatzes 2.
 

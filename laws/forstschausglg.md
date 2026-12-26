@@ -2,7 +2,8 @@
 
 **Abkürzung:** ForstSchAusglG
 **Ausfertigungsdatum:** 1969-08-29
-**Stand:** Neugefasst durch Bek. v. 26.8.1985 I 1756;
+**Stand:** zuletzt geändert durch Art. 111 G v. 10.8.2021 I 3436
+**Hinweis:** Neugefasst durch Bek. v. 26.8.1985 I 1756;
 
 ---
 
@@ -14,7 +15,9 @@
 
 1. im Bundesgebiet bei allen Holzartengruppen voraussichtlich mindestens 25 vom Hundert oder bei einer Holzartengruppe voraussichtlich mindestens 40 vom Hundert des ungekürzten Einschlagsprogramms des Bundesgebietes oder
 
-2. a)in einem Land bei allen Holzartengruppen voraussichtlich mindestens 45 vom Hundert oder bei einer Holzartengruppe voraussichtlich mindestens 75 vom Hundert des ungekürzten Einschlagsprogramms dieses Landes undb)im Bundesgebiet bei allen Holzartengruppen voraussichtlich mindestens 20 vom Hundert oder bei der betreffenden Holzartengruppe voraussichtlich mindestens 30 vom Hundert des ungekürzten Einschlagsprogramms des Bundesgebietes erreicht. in einem Land bei allen Holzartengruppen voraussichtlich mindestens 45 vom Hundert oder bei einer Holzartengruppe voraussichtlich mindestens 75 vom Hundert des ungekürzten Einschlagsprogramms dieses Landes und im Bundesgebiet bei allen Holzartengruppen voraussichtlich mindestens 20 vom Hundert oder bei der betreffenden Holzartengruppe voraussichtlich mindestens 30 vom Hundert des ungekürzten Einschlagsprogramms des Bundesgebietes erreicht.
+2. a) in einem Land bei allen Holzartengruppen voraussichtlich mindestens 45 vom Hundert oder bei einer Holzartengruppe voraussichtlich mindestens 75 vom Hundert des ungekürzten Einschlagsprogramms dieses Landes und
+
+b) im Bundesgebiet bei allen Holzartengruppen voraussichtlich mindestens 20 vom Hundert oder bei der betreffenden Holzartengruppe voraussichtlich mindestens 30 vom Hundert des ungekürzten Einschlagsprogramms des Bundesgebietes erreicht.
 
 (3) Die Einschlagsbeschränkung kann für das Forstwirtschaftsjahr (1. Oktober bis 30. September), in dem die Kalamitätsnutzungen erforderlich werden, sowie für das darauf folgende Forstwirtschaftsjahr angeordnet werden. Eine Verlängerung um ein weiteres Forstwirtschaftsjahr ist zulässig, falls die Voraussetzungen der Absätze 1 und 2 weiterhin vorliegen.
 
@@ -26,8 +29,7 @@
 
 Die Einfuhr von Holz und Holzerzeugnissen der ersten Bearbeitungsstufe kann, soweit es mit dem Recht der Europäischen Wirtschaftsgemeinschaft vereinbar ist, auf Grund des Außenwirtschaftsgesetzes auch zur Wahrnehmung der durch § 1 Abs. 1 geschützten Belange beschränkt werden, wenn der Erfolg einer Einschlagsbeschränkung ohne die Einfuhrbeschränkung erheblich gefährdet würde und eine solche Gefährdung im Interesse der Allgemeinheit abgewendet werden muß oder wenn nach einem bundesweiten Großschaden eine Einschlagsbeschränkung angesichts der Schwere der Störung auf dem Rohholzmarkt wirkungslos wäre.
 
-### § 3 — Steuerfreie Rücklage für die Bildung eines betrieblichen
-Ausgleichsfonds
+### § 3 — Steuerfreie Rücklage für die Bildung eines betrieblichen Ausgleichsfonds
 
 (1) Steuerpflichtige, die Einkünfte aus dem Betrieb von Forstwirtschaft im Sinne des § 13 des Einkommensteuergesetzes beziehen und bei denen der nach § 4 Abs. 1 des Einkommensteuergesetzes ermittelte Gewinn der Besteuerung zugrunde gelegt wird, können unter den Voraussetzungen des Absatzes 2 eine den steuerlichen Gewinn mindernde Rücklage bilden. Satz 1 gilt entsprechend für natürliche Personen, Körperschaften, Personenvereinigungen und Vermögensmassen, bei denen Einkünfte aus dem Betrieb von Forstwirtschaft steuerlich als Einkünfte aus Gewerbebetrieb zu behandeln sind. Die Rücklage darf 100 vom Hundert, die jährliche Zuführung zur Rücklage 25 vom Hundert der im Durchschnitt der vorangegangenen drei Wirtschaftsjahre erzielten nutzungssatzmäßigen Einnahmen nicht übersteigen. Sinkt in den Folgejahren die nutzungssatzmäßige Einnahme ab, so bleibt dies ohne Wirkung auf die zulässige Höhe einer bereits gebildeten Rücklage.
 
@@ -78,6 +80,8 @@ Steuerpflichtige mit Einkünften aus Forstwirtschaft, bei denen der nach § 4 Ab
 2. Holzhalbwaren im Sinne der Nr. 44.05, 44.07, 44.11, 44.13, 44.15 und 44.18 des Zolltarifs und
 
 3. Halbstoffen aus Holz im Sinne der Nr. 47.01 des Zolltarifs
+
+an Bilanzstichtagen, die in einen Zeitraum fallen, für den eine Einschlagsbeschränkung im Sinne des § 1 angeordnet ist, statt mit dem sich nach § 6 Abs. 1 Nr. 2 des Einkommensteuergesetzes ergebenden Wert mit einem um 50 vom Hundert niedrigeren Wert ansetzen. Anstelle eines Bilanzstichtages innerhalb des Zeitraums einer Einschlagsbeschränkung kann Satz 1 auch auf den ersten Bilanzstichtag nach Ablauf der Einschlagsbeschränkung angewendet werden. Der niedrigere Wertansatz ist nur zulässig für Wirtschaftsgüter, die aus im Inland erzeugtem Holz bestehen.
 
 (2) Mehrbestand ist die mengenmäßige Erhöhung der Bestände an Holz oder Holzwaren im Sinne des Absatzes 1 gegenüber den durchschnittlichen Beständen an diesen Waren an den letzten drei vorangegangenen Bilanzstichtagen, die nach Abzug etwaiger bei diesen Wirtschaftsgütern eingetretener mengenmäßiger Bestandsminderungen verbleibt. Die mengenmäßigen Bestandsänderungen an Bilanzstichtagen gegenüber den durchschnittlichen Beständen an den letzten drei vorangegangenen Bilanzstichtagen sind dabei für die in Absatz 1 Satz 1 Nr. 1, 2 und 3 genannten Wirtschaftsgüter getrennt zu ermitteln. Der Abzug der Bestandsminderungen ist in der Weise durchzuführen, daß bei den Bestandserhöhungen die Mengen abzusetzen sind, die dem Wert der Bestandsminderungen entsprechen; dabei sind die Wirtschaftsgüter mit dem Wiederbeschaffungspreis am Bilanzstichtag zu bewerten.
 

@@ -21,6 +21,8 @@ Im Sinne dieser Verordnung sind Kräuter- und Früchtetee für Säuglinge oder K
 
 2. verzehrfertige Getränke, die aus Kräuter- oder Früchtetee, deren Extrakten oder Zubereitungen hergestellt worden sind, und die nach ihrer Bezeichnung, nach ihren sonstigen Angaben oder Bildzeichen auf der Verpackung oder auf einem an der Verpackung befestigten Etikett, nach ihrer Aufmachung, ihrem Aussehen oder nach werblichen Aussagen ausschließlich oder unter anderem zum Verzehr im Säuglings- und Kleinkindalter bestimmt sind.
 
+Im Übrigen sind die Begriffsbestimmungen des Artikels 2 der Verordnung (EU) Nr. 609/2013 anzuwenden.
+
 ## Abschnitt 2: Anzeige des Inverkehrbringens
 
 ### § 3 — Zuständige Behörde und Anzeige des Inverkehrbringens
@@ -65,6 +67,8 @@ Im Sinne dieser Verordnung sind Kräuter- und Früchtetee für Säuglinge oder K
 
 3. nicht aus Erzeugnissen hergestellt werden, bei deren Herstellung Pflanzenschutz- und Schädlingsbekämpfungsmittel angewendet wurden, die in Anlage 2 aufgeführte Wirkstoffe enthalten.
 
+Satz 1 Nummer 1 und 2 gelten nur, soweit andere lebensmittelrechtliche Vorschriften keine niedrigeren Werte festlegen. Die in Satz 1 Nummer 3 genannten Pflanzenschutz- und Schädlingsbekämpfungsmittel gelten als nicht verwendet, wenn ihre Rückstände einen Gehalt von 0,003 Milligramm pro Kilogramm nicht überschreiten.
+
 (3) Die Rückstandshöchstgehalte nach Absatz 2 beziehen sich auf das verzehrfertig angebotene oder nach den Anweisungen des Herstellers zubereitete Lebensmittel.
 
 ### § 5 — Besondere Anforderungen beim Inverkehrbringen von Kräuter- und Früchtetee für Säuglinge oder Kleinkinder
@@ -78,6 +82,8 @@ Im Sinne dieser Verordnung sind Kräuter- und Früchtetee für Säuglinge oder K
 1. dass bei der Zubereitung und vor der Verabreichung des Tees auf die Zugabe von Zucker und von anderen süßenden Zutaten verzichtet werden soll und
 
 2. ab welchem Alter Säuglingen oder Kleinkindern der Tee verabreicht werden darf.
+
+Die Hinweise nach Satz 1 müssen auf der Verpackung gut sichtbar, deutlich und gut lesbar angebracht sein und dürfen in keiner Weise durch andere Angaben oder Bildzeichen oder sonstiges eingefügtes Material verdeckt oder undeutlich gemacht werden. Das nach Satz 1 Nummer 2 anzugebende Alter darf nicht unter vier vollendeten Lebensmonaten liegen.
 
 ## Abschnitt 4: Sondervorschriften für bestimmte Lebensmittel
 
@@ -95,17 +101,27 @@ Im Sinne dieser Verordnung sind Kräuter- und Früchtetee für Säuglinge oder K
 
 2. „laktosefrei“ in anderen als den in Artikel 9 Absatz 2 Unterabsatz 1 der Delegierten Verordnung (EU) 2016/127 genannten Fällen
 
+in den Verkehr zu bringen.
+
 (2) Es ist verboten, Tagesrationen für gewichtskontrollierende Ernährung unter Verwendung des Hinweises
 
 1. „sehr kalorienarme Ernährung“ in anderen als den in Artikel 5 Nummer 9 der Delegierten Verordnung (EU) 2017/1798 genannten Fällen oder
 
 2. „kalorienarme Ernährung“ in anderen als den in Artikel 5 Nummer 10 der Delegierten Verordnung (EU) 2017/1798 genannten Fällen
 
+in den Verkehr zu bringen.
+
 (3) Es ist verboten, als Lebensmittelunternehmer
 
 1. Werbung für ein in Artikel 1 Absatz 1 der Verordnung (EU) Nr. 609/2013 genanntes Lebensmittel zu betreiben, die einer Anforderung des Artikels 9 Absatz 5 der genannten Verordnung nicht entspricht,
 
-2. Werbung für Säuglingsanfangsnahrung zu betreiben, die einer der folgenden Anforderungen nicht entspricht: a)den Anforderungen des Artikels 10 Absatz 1 oder 2 Unterabsatz 1 der Verordnung (EU) Nr. 609/2013,b)den Anforderungen des Artikels 6 Absatz 2 Buchstabe c in Verbindung mit Absatz 5 der Delegierten Verordnung (EU) 2016/127 oderc)den Anforderungen des Artikels 9 Absatz 3 oder des Artikels 10 Absatz 1 Unterabsatz 1 oder 2 Satz 2 oder 3 oder Absatz 2 der Delegierten Verordnung (EU) 2016/127, den Anforderungen des Artikels 10 Absatz 1 oder 2 Unterabsatz 1 der Verordnung (EU) Nr. 609/2013, den Anforderungen des Artikels 6 Absatz 2 Buchstabe c in Verbindung mit Absatz 5 der Delegierten Verordnung (EU) 2016/127 oder den Anforderungen des Artikels 9 Absatz 3 oder des Artikels 10 Absatz 1 Unterabsatz 1 oder 2 Satz 2 oder 3 oder Absatz 2 der Delegierten Verordnung (EU) 2016/127,
+2. Werbung für Säuglingsanfangsnahrung zu betreiben, die einer der folgenden Anforderungen nicht entspricht:
+
+a) den Anforderungen des Artikels 10 Absatz 1 oder 2 Unterabsatz 1 der Verordnung (EU) Nr. 609/2013,
+
+b) den Anforderungen des Artikels 6 Absatz 2 Buchstabe c in Verbindung mit Absatz 5 der Delegierten Verordnung (EU) 2016/127 oder
+
+c) den Anforderungen des Artikels 9 Absatz 3 oder des Artikels 10 Absatz 1 Unterabsatz 1 oder 2 Satz 2 oder 3 oder Absatz 2 der Delegierten Verordnung (EU) 2016/127,
 
 3. Werbung für Säuglingsanfangsnahrung oder Folgenahrung zu betreiben, die einer Anforderung des Artikels 6 Absatz 6 Unterabsatz 1 und 2 der Delegierten Verordnung (EU) 2016/127 nicht entspricht,
 
@@ -151,7 +167,15 @@ Im Sinne dieser Verordnung sind Kräuter- und Früchtetee für Säuglinge oder K
 
 (8) Nach § 59 Absatz 3 Nummer 2 Buchstabe a des Lebensmittel- und Futtermittelgesetzbuches wird bestraft, wer gegen die Delegierte Verordnung (EU) 2016/127 verstößt, indem er
 
-1. entgegen Artikel 1 Absatz 1 in Verbindung mit a)Artikel 6 Absatz 2 Buchstabe b oder Absatz 3 Buchstabe b, jeweils in Verbindung mit Absatz 5, ohne die dort genannte Warnung,b)Artikel 6 Absatz 2 Buchstabe c oder Absatz 3 Buchstabe a, jeweils in Verbindung mit Absatz 5, oderc)Artikel 6 Absatz 6 Unterabsatz 1 oder 2, Artikel 8 oder 9 Absatz 2 Unterabsatz 2Säuglingsanfangsnahrung oder Folgenahrung in den Verkehr bringt, Artikel 6 Absatz 2 Buchstabe b oder Absatz 3 Buchstabe b, jeweils in Verbindung mit Absatz 5, ohne die dort genannte Warnung, Artikel 6 Absatz 2 Buchstabe c oder Absatz 3 Buchstabe a, jeweils in Verbindung mit Absatz 5, oder Artikel 6 Absatz 6 Unterabsatz 1 oder 2, Artikel 8 oder 9 Absatz 2 Unterabsatz 2
+1. entgegen Artikel 1 Absatz 1 in Verbindung mit
+
+a) Artikel 6 Absatz 2 Buchstabe b oder Absatz 3 Buchstabe b, jeweils in Verbindung mit Absatz 5, ohne die dort genannte Warnung,
+
+b) Artikel 6 Absatz 2 Buchstabe c oder Absatz 3 Buchstabe a, jeweils in Verbindung mit Absatz 5, oder
+
+c) Artikel 6 Absatz 6 Unterabsatz 1 oder 2, Artikel 8 oder 9 Absatz 2 Unterabsatz 2
+
+Säuglingsanfangsnahrung oder Folgenahrung in den Verkehr bringt,
 
 2. entgegen Artikel 1 Absatz 2 ein Erzeugnis in den Verkehr bringt oder ausgibt oder
 
@@ -163,7 +187,13 @@ Im Sinne dieser Verordnung sind Kräuter- und Früchtetee für Säuglinge oder K
 
 (11) Nach § 59 Absatz 3 Nummer 2 Buchstabe a des Lebensmittel- und Futtermittelgesetzbuches wird bestraft, wer gegen die Delegierte Verordnung (EU) 2016/128 verstößt, indem er
 
-1. entgegen Artikel 1 in Verbindung mit a)Artikel 5 Absatz 2 Satz 1 Buchstabe a bis d, jeweils in Verbindung mit Satz 2, oder Buchstabe e bis h, jeweils in Verbindung mit Artikel 8 Absatz 1, oderb)Artikel 7, 8 Absatz 2 Unterabsatz 1 oder Absatz 3ein Lebensmittel in den Verkehr bringt oder Artikel 5 Absatz 2 Satz 1 Buchstabe a bis d, jeweils in Verbindung mit Satz 2, oder Buchstabe e bis h, jeweils in Verbindung mit Artikel 8 Absatz 1, oder Artikel 7, 8 Absatz 2 Unterabsatz 1 oder Absatz 3
+1. entgegen Artikel 1 in Verbindung mit
+
+a) Artikel 5 Absatz 2 Satz 1 Buchstabe a bis d, jeweils in Verbindung mit Satz 2, oder Buchstabe e bis h, jeweils in Verbindung mit Artikel 8 Absatz 1, oder
+
+b) Artikel 7, 8 Absatz 2 Unterabsatz 1 oder Absatz 3
+
+ein Lebensmittel in den Verkehr bringt oder
 
 2. entgegen Artikel 9 eine Angabe oder Information nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht vor dem Inverkehrbringen übermittelt.
 
@@ -195,7 +225,15 @@ Im Sinne dieser Verordnung sind Kräuter- und Früchtetee für Säuglinge oder K
 
 (6) Ordnungswidrig im Sinne des § 60 Absatz 4 Nummer 2 Buchstabe a des Lebensmittel- und Futtermittelgesetzbuches handelt, wer gegen die Delegierte Verordnung (EU) 2016/127 verstößt, indem er vorsätzlich oder fahrlässig
 
-1. entgegen Artikel 1 Absatz 1 in Verbindung mit a)Artikel 6 Absatz 2 Buchstabe a in Verbindung mit Absatz 5,b)Artikel 6 Absatz 2 Buchstabe b oder Absatz 3 Buchstabe b, jeweils in Verbindung mit Absatz 5, ohne die dort genannte Anleitung oderc)Artikel 7 Absatz 1, 3, 6 Satz 1, Absatz 7 Unterabsatz 1 oder Absatz 8Säuglingsanfangsnahrung oder Folgenahrung in den Verkehr bringt, Artikel 6 Absatz 2 Buchstabe a in Verbindung mit Absatz 5, Artikel 6 Absatz 2 Buchstabe b oder Absatz 3 Buchstabe b, jeweils in Verbindung mit Absatz 5, ohne die dort genannte Anleitung oder Artikel 7 Absatz 1, 3, 6 Satz 1, Absatz 7 Unterabsatz 1 oder Absatz 8
+1. entgegen Artikel 1 Absatz 1 in Verbindung mit
+
+a) Artikel 6 Absatz 2 Buchstabe a in Verbindung mit Absatz 5,
+
+b) Artikel 6 Absatz 2 Buchstabe b oder Absatz 3 Buchstabe b, jeweils in Verbindung mit Absatz 5, ohne die dort genannte Anleitung oder
+
+c) Artikel 7 Absatz 1, 3, 6 Satz 1, Absatz 7 Unterabsatz 1 oder Absatz 8
+
+Säuglingsanfangsnahrung oder Folgenahrung in den Verkehr bringt,
 
 2. entgegen Artikel 10 Absatz 3 ein Erzeugnis, eine Probe oder ein Werbegeschenk verteilt oder
 
@@ -227,4 +265,39 @@ Im Sinne dieser Verordnung sind Kräuter- und Früchtetee für Säuglinge oder K
 
 ### Anlage 1 — (zu § 4 Absatz 2 Satz 1 Nummer 2)
 
-### Anlage 2 — (zu § 4 Absatz 2 Satz 1 Nummer 3)
+(Fundstelle: BGBl. 2023 I Nr. 115, S. 9)
+
+Spezifische Rückstandshöchstgehalte für Wirkstoffe aus Pflanzenschutz- und Schädlingsbekämpfungsmitteln in Kräuter- und Früchtetee für Säuglinge oder Kleinkinder
+
+| Chemische Bezeichnung des Wirkstoffes (Muttersubstanz) | Rückstandshöchstgehalt (mg/kg) |
+| --- | --- |
+| Cadusafos | 0,006 |
+| Demeton-S-methyl |  |
+| Demeton-S-methyl-sulfon | 0,006 |
+| Oxydemeton-methyl |  |
+| Ethoprophos | 0,008 |
+| Fipronil | 0,004 |
+| Propineb | 0,006 |
+
+Es gilt die aktuelle Rückstandsdefinition gemäß der relevanten Anhänge II, III, IV oder V der Verordnung (EG) Nr. 396/2005 (die Rückstandsdefinition ist jeweils in Klammern hinter der Muttersubstanz angegeben).
+
+### Anlage 2 — (zu § 4 Absatz 2 Satz 1 Nummer 3) Wirkstoffe von Pflanzenschutz- und Schädlingsbekämpfungsmitteln, die bei Erzeugnissen, die zur Herstellung von Kräuter- und Früchtetee für Säuglinge oder Kleinkinder bestimmt sind, nicht angewendet werden dürfen
+
+(Fundstelle: BGBl. 2023 I Nr. 115, S. 10)
+
+| Chemische Bezeichnung des Wirkstoffes (Muttersubstanz) |  |
+| --- | --- |
+| Aldrin |  |
+| Dieldrin |  |
+| Disulfoton |  |
+| Endrin |  |
+| Fensulfothion |  |
+| Fentin |  |
+| Haloxyfop |  |
+| Heptachlor |  |
+| Hexachlorbenzen |  |
+| Nitrofen |  |
+| Omethoat |  |
+| Terbufos |  |
+
+Es gilt die aktuelle Rückstandsdefinition gemäß der relevanten Anhänge II, III, IV oder V der Verordnung (EG) Nr. 396/2005 (die Rückstandsdefinition ist jeweils in Klammern hinter der Muttersubstanz angegeben).

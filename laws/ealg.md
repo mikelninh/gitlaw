@@ -1,6 +1,4 @@
-# Gesetz über die Entschädigung nach dem Gesetz zur Regelung offener
-Vermögensfragen und über staatliche Ausgleichsleistungen für Enteignungen auf
-besatzungsrechtlicher oder besatzungshoheitlicher Grundlage
+# Gesetz über die Entschädigung nach dem Gesetz zur Regelung offener Vermögensfragen und über staatliche Ausgleichsleistungen für Enteignungen auf besatzungsrechtlicher oder besatzungshoheitlicher Grundlage
 
 **Abkürzung:** EALG
 **Ausfertigungsdatum:** 1994-09-27
@@ -12,14 +10,11 @@ besatzungsrechtlicher oder besatzungshoheitlicher Grundlage
 
 Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:
 
-### Art 1 — Gesetz über die Entschädigung nach dem Gesetz zur Regelung
-offener Vermögensfragen (Entschädigungsgesetz - EntschG)
+### Art 1 — Gesetz über die Entschädigung nach dem Gesetz zur Regelung offener Vermögensfragen (Entschädigungsgesetz - EntschG)
 
 -
 
-### Art 2 — Gesetz über staatliche Ausgleichsleistungen für Enteignungen auf
-besatzungsrechtlicher oder besatzungshoheitlicher Grundlage, die nicht
-mehr rückgängig gemacht werden können (Ausgleichsleistungsgesetz - AusglLeistG)
+### Art 2 — Gesetz über staatliche Ausgleichsleistungen für Enteignungen auf besatzungsrechtlicher oder besatzungshoheitlicher Grundlage, die nicht mehr rückgängig gemacht werden können (Ausgleichsleistungsgesetz - AusglLeistG)
 
 -
 
@@ -29,15 +24,11 @@ mehr rückgängig gemacht werden können (Ausgleichsleistungsgesetz - AusglLeist
 
 ### (XXXX) Art 4 bis 7
 
-### Art 8 — Gesetz zur Behandlung von Schuldbuchforderungen gegen die
-ehemalige Deutsche Demokratische Republik (DDR-Schuldbuchbereinigungsgesetz
-- SchuldBBerG)
+### Art 8 — Gesetz zur Behandlung von Schuldbuchforderungen gegen die ehemalige Deutsche Demokratische Republik (DDR-Schuldbuchbereinigungsgesetz - SchuldBBerG)
 
 -
 
-### Art 9 — Gesetz über eine einmalige Zuwendung an die im
-Beitrittsgebiet lebenden Vertriebenen (Vertriebenenzuwendungsgesetz
-- VertrZuwG)
+### Art 9 — Gesetz über eine einmalige Zuwendung an die im Beitrittsgebiet lebenden Vertriebenen (Vertriebenenzuwendungsgesetz - VertrZuwG)
 
 -
 

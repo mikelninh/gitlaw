@@ -1,5 +1,4 @@
-# Gesetz zur Änderung bewertungsrechtlicher und anderer steuerrechtlicher
-Vorschriften
+# Gesetz zur Änderung bewertungsrechtlicher und anderer steuerrechtlicher Vorschriften
 
 **Abkürzung:** BewÄndG 1971
 **Ausfertigungsdatum:** 1971-07-27
@@ -12,10 +11,13 @@ Vorschriften
 
 (2) Fortschreibungen, Nachfeststellungen und Aufhebungen von Einheitswerten des Grundbesitzes, denen die Wertverhältnisse vom 1. Januar 1964 zugrunde liegen, werden unter den Voraussetzungen der §§ 22 bis 24 des Bewertungsgesetzes in der Fassung des Artikels 3 dieses Gesetzes erstmals auf den 1. Januar 1974 vorgenommen.
 
-### Art 2 — *Ku Hauptfeststellung der Einheitswerte der
-Mineralgewinnungsrechte *KE
+### Art 2 — *Ku Hauptfeststellung der Einheitswerte der Mineralgewinnungsrechte *KE
 
-> Art. 2 Kursivdruck: Vgl. jetzt Art. 7 AOEG 1977 610-1-4
+(1) Für Mineralgewinnungsrechte findet die nächste Hauptfeststellung der Einheitswerte auf den 1. Januar 1972 statt (Hauptfeststellung 1972).
+
+(2) Die Einheitswerte für Mineralgewinnungsrechte, denen die Wertverhältnisse vom 1. Januar 1972 zugrunde liegen, sind erstmals anzuwenden bei der Feststellung von Einheitswerten der gewerblichen Betriebe auf den 1. Januar 1972 und bei der Festsetzung von Steuern, bei denen die Steuerschuld nach dem 31. Dezember 1971 entsteht.
+
+> Art. 2 Kursivdruck: Vgl. jetzt Art. 7 EGAO 610-1-4
 
 ### (XXXX) Art 3 und 4
 

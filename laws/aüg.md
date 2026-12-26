@@ -2,7 +2,8 @@
 
 **Abkürzung:** AÜG
 **Ausfertigungsdatum:** 1972-08-07
-**Stand:** Neugefasst durch Bek. v. 3.2.1995 I 158;
+**Stand:** zuletzt geändert durch Art. 10 G v. 22.12.2025 I Nr. 369
+**Hinweis:** Neugefasst durch Bek. v. 3.2.1995 I 158;
 
 ---
 
@@ -24,7 +25,11 @@
 
 2a. zwischen Arbeitgebern, wenn die Überlassung nur gelegentlich erfolgt und der Arbeitnehmer nicht zum Zweck der Überlassung eingestellt und beschäftigt wird,
 
-2b. zwischen Arbeitgebern, wenn Aufgaben eines Arbeitnehmers von dem bisherigen zu dem anderen Arbeitgeber verlagert werden und auf Grund eines Tarifvertrages des öffentlichen Dienstes a)das Arbeitsverhältnis mit dem bisherigen Arbeitgeber weiter besteht undb)die Arbeitsleistung zukünftig bei dem anderen Arbeitgeber erbracht wird, das Arbeitsverhältnis mit dem bisherigen Arbeitgeber weiter besteht und die Arbeitsleistung zukünftig bei dem anderen Arbeitgeber erbracht wird,
+2b. zwischen Arbeitgebern, wenn Aufgaben eines Arbeitnehmers von dem bisherigen zu dem anderen Arbeitgeber verlagert werden und auf Grund eines Tarifvertrages des öffentlichen Dienstes
+
+a) das Arbeitsverhältnis mit dem bisherigen Arbeitgeber weiter besteht und
+
+b) die Arbeitsleistung zukünftig bei dem anderen Arbeitgeber erbracht wird,
 
 2c. zwischen Arbeitgebern, wenn diese juristische Personen des öffentlichen Rechts sind und Tarifverträge des öffentlichen Dienstes oder Regelungen der öffentlich-rechtlichen Religionsgesellschaften anwenden, oder
 
@@ -51,6 +56,8 @@ Arbeitnehmerüberlassung nach § 1 in Betriebe des Baugewerbes für Arbeiten, di
 a) zwischen Betrieben des Baugewerbes und anderen Betrieben, wenn diese Betriebe erfassende, für allgemeinverbindlich erklärte Tarifverträge dies bestimmen,
 
 b) zwischen Betrieben des Baugewerbes, wenn der verleihende Betrieb nachweislich seit mindestens drei Jahren von denselben Rahmen- und Sozialkassentarifverträgen oder von deren Allgemeinverbindlichkeit erfasst wird.
+
+Abweichend von Satz 2 ist für Betriebe des Baugewerbes mit Geschäftssitz in einem anderen Mitgliedstaat des Europäischen Wirtschaftsraumes Arbeitnehmerüberlassung auch gestattet, wenn die ausländischen Betriebe nicht von deutschen Rahmen- und Sozialkassentarifverträgen oder für allgemeinverbindlich erklärten Tarifverträgen erfasst werden, sie aber nachweislich seit mindestens drei Jahren überwiegend Tätigkeiten ausüben, die unter den Geltungsbereich derselben Rahmen- und Sozialkassentarifverträge fallen, von denen der Betrieb des Entleihers erfasst wird.
 
 ### § 2 — Erteilung und Erlöschen der Erlaubnis
 
@@ -116,6 +123,8 @@ b) zwischen Betrieben des Baugewerbes, wenn der verleihende Betrieb nachweislich
 
 3. die Rechtswidrigkeit der Erlaubnis kannte oder infolge grober Fahrlässigkeit nicht kannte.
 
+Der Vermögensnachteil ist jedoch nicht über den Betrag des Interesses hinaus zu ersetzen, das der Verleiher an dem Bestand der Erlaubnis hat. Der auszugleichende Vermögensnachteil wird durch die Erlaubnisbehörde festgesetzt. Der Anspruch kann nur innerhalb eines Jahres geltend gemacht werden; die Frist beginnt, sobald die Erlaubnisbehörde den Verleiher auf sie hingewiesen hat.
+
 (3) Die Rücknahme ist nur innerhalb eines Jahres seit dem Zeitpunkt zulässig, in dem die Erlaubnisbehörde von den Tatsachen Kenntnis erhalten hat, die die Rücknahme der Erlaubnis rechtfertigen.
 
 ### § 5 — Widerruf
@@ -165,6 +174,8 @@ Werden Leiharbeitnehmer von einem Verleiher ohne die erforderliche Erlaubnis üb
 1. nach spätestens 15 Monaten einer Überlassung an einen Entleiher mindestens ein Arbeitsentgelt erreicht wird, das in dem Tarifvertrag als gleichwertig mit dem tarifvertraglichen Arbeitsentgelt vergleichbarer Arbeitnehmer in der Einsatzbranche festgelegt ist, und
 
 2. nach einer Einarbeitungszeit von längstens sechs Wochen eine stufenweise Heranführung an dieses Arbeitsentgelt erfolgt.
+
+Im Geltungsbereich eines solchen Tarifvertrages können nicht tarifgebundene Arbeitgeber und Arbeitnehmer die Anwendung der tariflichen Regelungen vereinbaren. Der Zeitraum vorheriger Überlassungen durch denselben oder einen anderen Verleiher an denselben Entleiher ist vollständig anzurechnen, wenn zwischen den Einsätzen jeweils nicht mehr als drei Monate liegen.
 
 (5) Der Verleiher ist verpflichtet, dem Leiharbeitnehmer mindestens das in einer Rechtsverordnung nach § 3a Absatz 2 für die Zeit der Überlassung und für Zeiten ohne Überlassung festgesetzte Mindeststundenentgelt zu zahlen.
 
@@ -232,6 +243,8 @@ Werden Arbeitnehmer entgegen § 1 Absatz 1 Satz 3 von einer anderen Person über
 
 2. ihrerseits Tätigkeiten von Arbeitnehmern, die sich im Arbeitskampf befinden, übernommen haben.
 
+Der Leiharbeitnehmer ist nicht verpflichtet, bei einem Entleiher tätig zu sein, soweit dieser durch einen Arbeitskampf unmittelbar betroffen ist. In den Fällen eines Arbeitskampfes hat der Verleiher den Leiharbeitnehmer auf das Recht, die Arbeitsleistung zu verweigern, hinzuweisen.
+
 (6) Die Tätigkeit des Leiharbeitnehmers bei dem Entleiher unterliegt den für den Betrieb des Entleihers geltenden öffentlich-rechtlichen Vorschriften des Arbeitsschutzrechts; die hieraus sich ergebenden Pflichten für den Arbeitgeber obliegen dem Entleiher unbeschadet der Pflichten des Verleihers. Insbesondere hat der Entleiher den Leiharbeitnehmer vor Beginn der Beschäftigung und bei Veränderungen in seinem Arbeitsbereich über Gefahren für Sicherheit und Gesundheit, denen er bei der Arbeit ausgesetzt sein kann, sowie über die Maßnahmen und Einrichtungen zur Abwendung dieser Gefahren zu unterrichten. Der Entleiher hat den Leiharbeitnehmer zusätzlich über die Notwendigkeit besonderer Qualifikationen oder beruflicher Fähigkeiten oder einer besonderen ärztlichen Überwachung sowie über erhöhte besondere Gefahren des Arbeitsplatzes zu unterrichten.
 
 (7) Hat der Leiharbeitnehmer während der Dauer der Tätigkeit bei dem Entleiher eine Erfindung oder einen technischen Verbesserungsvorschlag gemacht, so gilt der Entleiher als Arbeitgeber im Sinne des Gesetzes über Arbeitnehmererfindungen.
@@ -287,6 +300,8 @@ Der Entleiher hat dem Leiharbeitnehmer Zugang zu den Gemeinschaftseinrichtungen 
 1. gleichzeitig mehr als fünf Ausländer, die einen erforderlichen Aufenthaltstitel nach § 4a Absatz 5 Satz 1 des Aufenthaltsgesetzes, eine Erlaubnis oder Berechtigung nach § 4a Absatz 5 Satz 2 in Verbindung mit Absatz 4 des Aufenthaltsgesetzes, eine Aufenthaltsgestattung oder eine Duldung, die zur Ausübung der Beschäftigung berechtigen, oder eine Genehmigung nach § 284 Abs. 1 des Dritten Buches Sozialgesetzbuch nicht besitzen, tätig werden läßt oder
 
 2. eine in § 16 Abs. 1 Nr. 2 bezeichnete vorsätzliche Zuwiderhandlung beharrlich wiederholt,
+
+wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft. Handelt der Täter aus grobem Eigennutz, ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe.
 
 ### § 16 — Ordnungswidrigkeiten
 
@@ -390,6 +405,8 @@ Die §§ 2, 3 bis 7, 13, 14, 15 bis 20, 22 und 23 des Schwarzarbeitsbekämpfungs
 
 8. Familienname, Vornamen oder Firma sowie Anschrift des Entleihers.
 
+Änderungen bezüglich dieser Angaben hat der Verleiher unverzüglich zu melden.
+
 (2) Das Bundesministerium der Finanzen kann durch Rechtsverordnung im Einvernehmen mit dem Bundesministerium für Arbeit und Soziales ohne Zustimmung des Bundesrates bestimmen,
 
 1. in welchem Fall, auf welche Weise und unter welchen technischen und organisatorischen Voraussetzungen eine Anmeldung oder eine Änderungsmeldung abweichend von Absatz 1 elektronisch übermittelt werden kann,
@@ -446,11 +463,23 @@ Die §§ 2, 3 bis 7, 13, 14, 15 bis 20, 22 und 23 des Schwarzarbeitsbekämpfungs
 
 9. Verstöße gegen das Arbeitnehmer-Entsendegesetz,
 
+unterrichten sie die für die Verfolgung und Ahndung zuständigen Behörden, die Träger der Sozialhilfe sowie die Behörden nach § 71 des Aufenthaltsgesetzes.
+
 (3) In Strafsachen, die Straftaten nach den §§ 15 und 15a zum Gegenstand haben, sind der Bundesagentur für Arbeit und den Behörden der Zollverwaltung zur Verfolgung von Ordnungswidrigkeiten
 
 1. bei Einleitung des Strafverfahrens die Personendaten des Beschuldigten, der Straftatbestand, die Tatzeit und der Tatort,
 
 2. im Falle der Erhebung der öffentlichen Klage die das Verfahren abschließende Entscheidung mit Begründung
+
+zu übermitteln. Ist mit der in Nummer 2 genannten Entscheidung ein Rechtsmittel verworfen worden oder wird darin auf die angefochtene Entscheidung Bezug genommen, so ist auch die angefochtene Entscheidung zu übermitteln. Die Übermittlung veranlaßt die Strafvollstreckungs- oder die Strafverfolgungsbehörde. Eine Verwendung
+
+1. der Daten der Arbeitnehmer für Maßnahmen zu ihren Gunsten,
+
+2. der Daten des Arbeitgebers zur Besetzung seiner offenen Arbeitsplätze, die im Zusammenhang mit dem Strafverfahren bekanntgeworden sind,
+
+3. der in den Nummern 1 und 2 genannten Daten für Entscheidungen über die Einstellung oder Rückforderung von Leistungen der Bundesagentur für Arbeit
+
+ist zulässig.
 
 (4) (weggefallen)
 

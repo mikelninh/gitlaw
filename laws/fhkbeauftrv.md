@@ -2,7 +2,7 @@
 
 **Abkürzung:** FHKBeauftrV
 **Ausfertigungsdatum:** 2018-01-04
-**Stand:** Ersetzt V 96-1-29 v. 17.12.1992 I 2072 (FPKBeauftrV)
+**Hinweis:** Ersetzt V 96-1-29 v. 17.12.1992 I 2072 (FPKBeauftrV)
 
 ---
 

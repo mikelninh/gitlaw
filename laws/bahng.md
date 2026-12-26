@@ -1,5 +1,4 @@
-# Gesetz über Maßnahmen zur Aufrechterhaltung des Betriebs von
-Bahnunternehmen des öffentlichen Verkehrs
+# Gesetz über Maßnahmen zur Aufrechterhaltung des Betriebs von Bahnunternehmen des öffentlichen Verkehrs
 
 **Abkürzung:** BahnG
 **Ausfertigungsdatum:** 1934-03-07
@@ -54,3 +53,5 @@ Im Insolvenzverfahren über das Vermögen eines Bahneigentümers, der Bahnuntern
 ### § 7
 
 Die Bundesregierung erläßt mit Zustimmung des Bundesrates die zur Durchführung des Gesetzes erforderlichen Verwaltungsvorschriften.
+
+> §§ 5, 7: IdF d. § 9 Abs. 4 G v. 29.3.1951 I 225, 438; gelten in Berlin in der hier nicht wiedergegebenen ursprünglichen Fassung (§ 3 Abs. 2 G v. 10.7.1958 114-2)

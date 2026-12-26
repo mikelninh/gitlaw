@@ -44,7 +44,11 @@ Auf Grund des § 86f des Steuerberatungsgesetzes, der durch Artikel 4 Nummer 35 
 
 (1) Die Identifizierung und Authentisierung des Steuerberaters, des Steuerbevollmächtigten oder der Leitungspersonen einer Berufsausübungsgesellschaft im Sinne des § 89a Nummer 1 oder 2 des Steuerberatungsgesetzes erfolgt durch
 
-1. eines der folgenden Identifizierungsmittel: a)einen elektronischen Identitätsnachweis nach § 18 des Personalausweisgesetzes, nach § 12 des eID-Karte-Gesetzes oder nach § 78 Absatz 5 des Aufenthaltsgesetzes oderb)ein anderes elektronisches Identifizierungsmittel, das nach Artikel 6 der Verordnung (EU) Nr. 910/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG (ABl. L 257 vom 28.8.2014, S. 73; L 23 vom 29.1.2015, S. 19; L 155 vom 14.6.2016, S. 44) mit dem Sicherheitsniveau „hoch“ im Sinne des Artikels 8 Absatz 2 Buchstabe c der Verordnung notifiziert worden ist, sowie einen elektronischen Identitätsnachweis nach § 18 des Personalausweisgesetzes, nach § 12 des eID-Karte-Gesetzes oder nach § 78 Absatz 5 des Aufenthaltsgesetzes oder ein anderes elektronisches Identifizierungsmittel, das nach Artikel 6 der Verordnung (EU) Nr. 910/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG (ABl. L 257 vom 28.8.2014, S. 73; L 23 vom 29.1.2015, S. 19; L 155 vom 14.6.2016, S. 44) mit dem Sicherheitsniveau „hoch“ im Sinne des Artikels 8 Absatz 2 Buchstabe c der Verordnung notifiziert worden ist, sowie
+1. eines der folgenden Identifizierungsmittel:
+
+a) einen elektronischen Identitätsnachweis nach § 18 des Personalausweisgesetzes, nach § 12 des eID-Karte-Gesetzes oder nach § 78 Absatz 5 des Aufenthaltsgesetzes oder
+
+b) ein anderes elektronisches Identifizierungsmittel, das nach Artikel 6 der Verordnung (EU) Nr. 910/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG (ABl. L 257 vom 28.8.2014, S. 73; L 23 vom 29.1.2015, S. 19; L 155 vom 14.6.2016, S. 44) mit dem Sicherheitsniveau „hoch“ im Sinne des Artikels 8 Absatz 2 Buchstabe c der Verordnung notifiziert worden ist, sowie
 
 2. einen Abgleich mit den im Berufsregister enthaltenen Daten.
 
@@ -208,6 +212,8 @@ Die Bundessteuerberaterkammer und die Steuerberaterkammern können die Steuerber
 
 3. sonst von einer Person auf das besondere elektronische Steuerberaterpostfach unbefugt zugegriffen werden könnte.
 
+Eine Maßnahme nach Satz 1 kann insbesondere die Beantragung der Sperrung des Postfachs bei der Bundessteuerberaterkammer sein.
+
 (4) § 8 Absatz 3 gilt entsprechend.
 
 ### § 21 — Automatisches Löschen von Nachrichten
@@ -223,6 +229,8 @@ Die Bundessteuerberaterkammer und die Steuerberaterkammern können die Steuerber
 1. der Eintrag zum Postfachinhaber im Berufsregister gelöscht wurde oder
 
 2. der Postfachinhaber die Sperrung beantragt hat.
+
+Ein für eine weitere Beratungsstelle eingerichtetes weiteres elektronisches Steuerberaterpostfach ist zudem zu sperren, sobald die weitere Beratungsstelle aufgegeben wird. Die Steuerberaterkammer unterrichtet die Bundessteuerberaterkammer unverzüglich über die Löschung des Postfachinhabers aus dem Berufsregister. Satz 1 Nummer 1 und Satz 3 gilt nicht, wenn der Postfachinhaber von einer Steuerberaterkammer in eine andere wechselt.
 
 (2) Nach der Sperrung des besonderen elektronischen Steuerberaterpostfachs besteht zu diesem kein Zugang mehr. Die Zugangsberechtigung für Praxisabwickler und Praxistreuhänder nach § 19 Absatz 1 bleibt unberührt.
 

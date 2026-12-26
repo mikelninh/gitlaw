@@ -1,9 +1,8 @@
-# Gesetz zur Regelung vermögensrechtlicher Angelegenheiten der
-Wohnungsgenossenschaften im Beitrittsgebiet
+# Gesetz zur Regelung vermögensrechtlicher Angelegenheiten der Wohnungsgenossenschaften im Beitrittsgebiet
 
 **Abkürzung:** WGVG
 **Ausfertigungsdatum:** 1993-06-23
-**Stand:** Neugefasst durch Bek. v. 26.6.1994 I 1437
+**Hinweis:** Neugefasst durch Bek. v. 26.6.1994 I 1437
 
 ---
 
@@ -42,6 +41,8 @@ Wohnungsgenossenschaften im Beitrittsgebiet
 2. in Gemeinden mit mehr als 30.000 bis 100.000 Einwohnern 2 DM/qm,
 
 3. in Gemeinden mit mehr als 100.000 Einwohnern 3 DM/qm.
+
+Maßgeblich ist die Einwohnerzahl im Zeitpunkt der Entscheidung nach Absatz 1. Zulässig sind Vereinbarungen zwischen Wohnungsgenossenschaften und Gemeinden über geringere Ausgleichsbeträge.
 
 (3) Von den Absätzen 1 und 2 unberührt bleiben bis zum 27. Juni 1993 rechtswirksam geschlossene Vereinbarungen zwischen Wohnungsgenossenschaften und Gemeinden, durch die geringere als die in Absatz 2 Satz 1 bezeichneten Ausgleichsbeträge als Entgelte festgelegt worden sind. Soweit auf Grund von Vereinbarungen vor dem 27. Juni 1993 höhere Entgelte gezahlt worden sind, sind diese zu erstatten und künftig nicht mehr zu zahlen. Soweit sich die Wohnungsgenossenschaften auf Grund von Vereinbarungen gegenüber den Gemeinden zu sonstigen Leistungen verpflichtet haben, sind diese Vereinbarungen unwirksam.
 

@@ -17,4 +17,53 @@ Der Bundesminister der Justiz
 
 ### Anlage
 
+(Fundstelle: BGBl. I 1970, 1559)
+
 1. Prüf- und Gewährzeichen der Tschechoslowakischen Sozialistischen Repbublik die Zeichen CSN und ESC
+
+| Prüfzeichen | Gewährzeichen |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Das Zeichen CSN | Das Zeichen ESC |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+2. Amtliche tschechoslowakische Prägezeichen für Platin-, Gold- und Silberarbeiten
+
+a) Platin
+
+[Abbildung: siehe amtliche Fassung]
+
+b) Gold
+
+[Abbildung: siehe amtliche Fassung]
+
+c) Silber
+
+[Abbildung: siehe amtliche Fassung]
+
+d) Alte Arbeiten
+
+| Platin | Gold |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Silber | Ausfuhr |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+e) Arbeiten ausländischer Herkunft
+
+| Platin | Gold |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+Silber
+
+[Abbildung: siehe amtliche Fassung]

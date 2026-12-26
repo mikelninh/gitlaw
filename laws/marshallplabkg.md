@@ -1,6 +1,4 @@
-# Gesetz betreffend das Abkommen über Wirtschaftliche Zusammenarbeit
-zwischen den Vereinigten Staaten von Amerika und der Bundesrepublik Deutschland
-vom 15. Dezember 1949
+# Gesetz betreffend das Abkommen über Wirtschaftliche Zusammenarbeit zwischen den Vereinigten Staaten von Amerika und der Bundesrepublik Deutschland vom 15. Dezember 1949
 
 **Abkürzung:** MarshallplAbkG
 **Ausfertigungsdatum:** 1950-01-31

@@ -1,6 +1,4 @@
-# Gesetz zu dem Abkommen vom 10. März 2000
-zwischen der Bundesrepublik Deutschland
-und der Republik Korea über Soziale Sicherheit
+# Gesetz zu dem Abkommen vom 10. März 2000 zwischen der Bundesrepublik Deutschland und der Republik Korea über Soziale Sicherheit
 
 **Abkürzung:** SozSichAbkKORG
 **Ausfertigungsdatum:** 2001-09-14

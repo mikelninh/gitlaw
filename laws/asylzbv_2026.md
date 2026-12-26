@@ -3,6 +3,7 @@
 **Abkürzung:** AsylZBV 2026
 **Ausfertigungsdatum:** 2026-04-30
 **Stand:** Geändert durch Art. 2 V v. 30.4.2026 I Nr. 127
+**Hinweis:** Ersetzt V 26-7-3 v. 11.4.2008 I 645 (AsylZBV 2008)
 
 ---
 
@@ -22,7 +23,7 @@ Die Verordnung bestimmt die zuständigen Behörden für die Ausführung von Rech
 
 ### § 2 — Zuständigkeiten des Bundesamtes für Migration und Flüchtlinge
 
-(1) Das Bundesamt für Migration und Flüchtlinge ist zuständig für die Ausführung der Verordnung (EU)
+(1) Das Bundesamt für Migration und Flüchtlinge ist zuständig für die Ausführung der Verordnung (EU) Nr. 604/2013, der Verordnung (EU) 2024/1351, der Durchführungsverordnung (EU) Nr. 118/2014 und der Durchführungsverordnung (EU) 2025/2055 in Bezug auf
 
 1. die Übermittlung von Auf- und Wiederaufnahmeersuchen beziehungsweise Wiederaufnahmemitteilungen an die anderen Staaten sowie die Festlegung der Modalitäten der Überstellung,
 
@@ -109,6 +110,8 @@ Das Bundesverwaltungsamt ist zuständig für die Ausführung der Verordnung (EU)
 (2) Das Bundeskriminalamt ist zuständig für Schadenersatzansprüche gegen die Bundesrepublik Deutschland nach Artikel 37 der Verordnung (EU) 603/2013.
 
 ### § 7 — Zuständigkeiten für die Erfassung und Übermittlung von Daten zur Ausführung der Verordnung (EU) 2024/1358
+
+(1) Die für die erkennungsdienstlichen Maßnahmen zur Sicherung der Identität eines Ausländers zuständige Behörde ist zuständig für die Ausführung der Verordnung (EU) 2024/1358 in Bezug auf die Erfassung der nach der vorgenannten Verordnung zu erfassenden und an Eurodac zu übermittelnden Daten sowie deren Übermittlung an die Behörde nach § 5. Abweichend von Satz 1 ist die nach § 13a des Asylgesetzes zuständige Behörde zuständig für die Erfassung der nach Artikel 15 Absatz 1 Unterabsatz 1 Buchstabe a der Verordnung (EU) 2024/1358 zu erfassenden und an Eurodac zu übermittelnden Daten und sind die Ausländerbehörden zuständig für die Erfassung der nach Artikel 26 der Verordnung (EU) 2024/1358 zu erfassenden und an Eurodac zu übermittelnden Daten sowie deren Übermittlung an die Behörde nach § 5 und ist das Bundesamt für Migration und Flüchtlinge zuständig für die Erfassung von nach den Artikeln 18 und 20 der Verordnung (EU) 2024/1358 zu erfassenden und an Eurodac zu übermittelnden Daten sowie deren Übermittlung an die Behörde nach § 5.
 
 (2) Die nach Absatz 1 zuständige Behörde ist zuständig für die Ausführung der Verordnung (EU) 2024/1358 in Bezug auf die Übermittlung der zum Zwecke der Übermittlung an Eurodac erfassten Daten an Eurodac, sofern die Daten über die von eu-LISA bereitgestellte grafische Benutzeroberfläche übermittelt und empfangen werden.
 

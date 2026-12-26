@@ -24,6 +24,8 @@ Beamtinnen und Beamte des Auswärtigen Dienstes an außereuropäischen Dienstort
 
 3. an Dienstorten, an denen 15 oder 18 Arbeitstage Zusatzurlaub gewährt werden, nach zwei Monaten
 
+dienstlichen Aufenthalts, es sei denn, ein dienstlicher Aufenthalt an einem anderen Dienstort, an dem Zusatzurlaub gewährt wird, ging unmittelbar voraus.
+
 (2) Entsteht der Anspruch auf Zusatzurlaub im Laufe des Urlaubsjahres, beträgt er ein Zwölftel für jeden vollen Monat des dienstlichen Aufenthalts. Wechselt die Beamtin oder der Beamte den Dienstort, errechnet sich der Zusatzurlaub anteilig nach Satz 1. Bei einem Wechsel im Laufe eines Monats gilt dieser Monat als voller Monat am neuen Dienstort.
 
 ### § 3 — Reisetage
@@ -38,7 +40,15 @@ Beamtinnen und Beamte des Auswärtigen Dienstes an außereuropäischen Dienstort
 
 1. der Beamtinnen und Beamten des Auswärtigen Dienstes sowie
 
-2. der mit ihnen in häuslicher Gemeinschaft lebendena)Ehepartner,b)Kinder, die bei der Gewährung von Auslandszuschlag nach § 53 Abs. 4 Nr. 2 des Bundesbesoldungsgesetzes berücksichtigungsfähig sind, undc)anderen Personen, für die bei einem Umzug der Beamtin oder des Beamten Reisekostenvergütung gewährt würde, mit Ausnahme der Hausangestellten. Ehepartner, Kinder, die bei der Gewährung von Auslandszuschlag nach § 53 Abs. 4 Nr. 2 des Bundesbesoldungsgesetzes berücksichtigungsfähig sind, und anderen Personen, für die bei einem Umzug der Beamtin oder des Beamten Reisekostenvergütung gewährt würde, mit Ausnahme der Hausangestellten.
+2. der mit ihnen in häuslicher Gemeinschaft lebenden
+
+a) Ehepartner,
+
+b) Kinder, die bei der Gewährung von Auslandszuschlag nach § 53 Abs. 4 Nr. 2 des Bundesbesoldungsgesetzes berücksichtigungsfähig sind, und
+
+c) anderen Personen, für die bei einem Umzug der Beamtin oder des Beamten Reisekostenvergütung gewährt würde, mit Ausnahme der Hausangestellten.
+
+Der Zuschuss zu den Fahrkosten der in Nummer 2 genannten Personen entfällt, wenn diese auf Grund eines eigenen Beschäftigungsverhältnisses die Erstattung ihrer Fahrkosten von anderer Seite verlangen können.
 
 (2) Der Fahrkostenzuschuss wird grundsätzlich als Sachzuwendung in Form eines Fahrscheins der zweiten Bahnklasse oder, falls eine Flugreise notwendig ist, eines Flugscheins der niedrigsten Flugklasse für die Fahrt vom ausländischen Dienstort zum Sitz der zuständigen inländischen Dienststelle und zurück gewährt. Von finanziellen Belastungen, die daraus erwachsen, wird der oder die Anspruchsberechtigte freigestellt. Wurde aus Gründen, die der oder die Anspruchsberechtigte nicht zu vertreten hat, keine Sachzuwendung in Anspruch genommen, werden die nachgewiesenen notwendigen Kosten erstattet. Satz 2 gilt entsprechend. Wurde die Sachzuwendung aus anderen Gründen nicht in Anspruch genommen, werden die nachgewiesenen notwendigen Kosten bis zur Höhe der Kosten erstattet, die der Dienststelle bei Gewährung der Sachzuwendung entstanden wären. Für Nebenkosten der Reise wird eine Pauschale gewährt, die vom Auswärtigen Amt durch Verwaltungsvorschrift im Einvernehmen mit dem Bundesministerium des Innern, für Bau und Heimat und dem Bundesministerium der Finanzen festgesetzt wird.
 

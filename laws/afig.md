@@ -44,6 +44,8 @@ Dieses Gesetz dient der Durchführung
 
 3. missbräuchlich gegenüber dem von der Veröffentlichung betroffenen Begünstigten verwendet werden.
 
+Im Fall des Fischereifonds gilt Satz 1 Nummer 1 nur für die Daten nach Artikel 49 Absatz 3 Unterabsatz 2 der Verordnung (EU) 2021/1060.
+
 (3) Die nach Absatz 1 verarbeiteten Daten sind spätestens mit Ablauf von zwei Jahren nach dem Tag ihrer ersten Veröffentlichung auf den Internetseiten nach § 2 Absatz 1 und 2 von den in Absatz 1 bezeichneten Nutzern zu löschen. Für den Fischereifonds gilt Satz 1 nur für Daten nach Artikel 49 Absatz 3 Unterabsatz 2 der Verordnung (EU) 2021/1060. Auf den Internetseiten nach § 2 Absatz 1 und 2 wird auf den ersten Tag der Veröffentlichung hingewiesen.
 
 ### § 4 — Verordnungsermächtigungen

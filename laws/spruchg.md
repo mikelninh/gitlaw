@@ -54,6 +54,8 @@ Dieses Gesetz ist anzuwenden auf das gerichtliche Verfahren für die Bestimmung
 
 8. über die Verbindung von Verfahren.
 
+Im Einverständnis der Beteiligten kann der Vorsitzende auch im Übrigen an Stelle der Kammer entscheiden.
+
 ### § 3 — Antragsberechtigung
 
 Antragsberechtigt für Verfahren nach § 1 ist in den Fällen
@@ -71,6 +73,8 @@ Antragsberechtigt für Verfahren nach § 1 ist in den Fällen
 6. der Nummer 7 jedes in der dort angeführten Vorschrift des SCE-Ausführungsgesetzes bezeichnete Mitglied;
 
 7. der Nummer 8 jeder, der ein Angebot beim Widerruf der Zulassung von Wertpapieren zum Handel auf Antrag des Emittenten nach § 39 Absatz 2 Satz 2 Nummer 1 des Börsengesetzes angenommen hat.
+
+In den Fällen der Nummern 1, 2, 4, 5 und 6 ist die Antragsberechtigung nur gegeben, wenn der Antragsteller zum Zeitpunkt der Antragstellung Anteilsinhaber ist; dies gilt nicht für die Bestimmung der Barabfindung bei grenzüberschreitenden Umwandlungen (§§ 313, 327 und 340 des Umwandlungsgesetzes) gemäß § 1 Nummer 4. Die Stellung als Aktionär ist dem Gericht ausschließlich durch Urkunden nachzuweisen.
 
 ### § 4 — Antragsfrist und Antragsbegründung
 
@@ -92,6 +96,8 @@ Antragsberechtigt für Verfahren nach § 1 ist in den Fällen
 
 8. der Nummer 8 der Antrag auf Widerruf der Zulassung
 
+wirksam geworden ist. Die Frist wird in den Fällen des § 2 Absatz 2 durch Einreichung bei jedem zunächst zuständigen Gericht gewahrt. Die Frist wird auch dann gewahrt, wenn der Antrag bei einem sachlich oder örtlich unzuständigen Gericht eingereicht wird.
+
 (2) Der Antragsteller muss den Antrag innerhalb der Frist nach Absatz 1 begründen. Die Antragsbegründung hat zu enthalten:
 
 1. die Bezeichnung des Antragsgegners;
@@ -101,6 +107,8 @@ Antragsberechtigt für Verfahren nach § 1 ist in den Fällen
 3. Angaben zur Art der Strukturmaßnahme und der vom Gericht zu bestimmenden Kompensation nach § 1;
 
 4. Konkrete Einwendungen gegen die Angemessenheit der Kompensation nach § 1 oder gegebenenfalls gegen den als Grundlage für die Kompensation ermittelten Unternehmenswert, soweit hierzu Angaben in den in § 7 Abs. 3 genannten Unterlagen enthalten sind. Macht der Antragsteller glaubhaft, dass er im Zeitpunkt der Antragstellung aus Gründen, die er nicht zu vertreten hat, über diese Unterlagen nicht verfügt, so kann auf Antrag die Frist zur Begründung angemessen verlängert werden, wenn er gleichzeitig Abschrifterteilung gemäß § 7 Abs. 3 verlangt.
+
+Aus der Antragsbegründung soll sich außerdem die Zahl der von dem Antragsteller gehaltenen Anteile ergeben.
 
 ### § 5 — Antragsgegner
 
@@ -121,6 +129,8 @@ Der Antrag auf gerichtliche Entscheidung in einem Verfahren nach § 1 ist in den
 7. der Nummer 7 gegen die Europäische Genossenschaft;
 
 8. der Nummer 8 gegen den Bieter
+
+zu richten. In den Fällen des § 1 Nummer 1 ist auf Antrag der Gesellschaft der neue Aktionär als Beteiligter hinzuzuziehen. In den Fällen des Satzes 1 Nummer 5 kann bei einer Abspaltung ein Antrag auf Bestimmung der Barabfindung wahlweise auch gegen den übertragenden Rechtsträger gerichtet werden.
 
 ### § 5a — Vertretung durch einen Rechtsanwalt
 
@@ -200,7 +210,11 @@ Wird bei der Gründung einer Europäischen Genossenschaft durch Verschmelzung na
 
 (1) Soweit gemäß § 72a des Umwandlungsgesetzes oder § 255a des Aktiengesetzes zusätzliche Aktien zu gewähren sind, bestimmt das Gericht
 
-1. in den Fällen des § 72a Absatz 1 und 2 Satz 1 des Umwandlungsgesetzes unter Zugrundelegung des angemessenen Umtauschverhältnisses oder des § 255a Absatz 1 und 2 Satz 1 des Aktiengesetzes unter Zugrundelegung der angemessenen Einlage a)den zusätzlich zu gewährenden Nennbetrag oder bei Stückaktien die Zahl der zusätzlich zu gewährenden Aktien undb)den dem Zinsanspruch gemäß § 72a Absatz 6 Satz 1 Nummer 1 des Umwandlungsgesetzes oder § 255 Absatz 6 Satz 1 in Verbindung mit § 255a Absatz 6 des Aktiengesetzes zugrunde zu legenden Ausgleichsbetrag, den zusätzlich zu gewährenden Nennbetrag oder bei Stückaktien die Zahl der zusätzlich zu gewährenden Aktien und den dem Zinsanspruch gemäß § 72a Absatz 6 Satz 1 Nummer 1 des Umwandlungsgesetzes oder § 255 Absatz 6 Satz 1 in Verbindung mit § 255a Absatz 6 des Aktiengesetzes zugrunde zu legenden Ausgleichsbetrag,
+1. in den Fällen des § 72a Absatz 1 und 2 Satz 1 des Umwandlungsgesetzes unter Zugrundelegung des angemessenen Umtauschverhältnisses oder des § 255a Absatz 1 und 2 Satz 1 des Aktiengesetzes unter Zugrundelegung der angemessenen Einlage
+
+a) den zusätzlich zu gewährenden Nennbetrag oder bei Stückaktien die Zahl der zusätzlich zu gewährenden Aktien und
+
+b) den dem Zinsanspruch gemäß § 72a Absatz 6 Satz 1 Nummer 1 des Umwandlungsgesetzes oder § 255 Absatz 6 Satz 1 in Verbindung mit § 255a Absatz 6 des Aktiengesetzes zugrunde zu legenden Ausgleichsbetrag,
 
 2. im Fall des § 72a Absatz 2 Satz 2 des Umwandlungsgesetzes oder des § 255a Absatz 2 Satz 2 des Aktiengesetzes die Höhe des nachträglich einzuräumenden Bezugsrechts,
 
@@ -225,6 +239,8 @@ Wird bei der Gründung einer Europäischen Genossenschaft durch Verschmelzung na
 1. dem Gericht einen schriftlichen Vergleichsvorschlag unterbreiten oder
 
 2. einen schriftlichen oder zu Protokoll der mündlichen Verhandlung erklärten Vergleichsvorschlag des Gerichts durch Schriftsatz oder durch Erklärung zu Protokoll der mündlichen Verhandlung gegenüber dem Gericht annehmen.
+
+Das Gericht stellt das Zustandekommen und den Inhalt eines nach Satz 1 geschlossenen Vergleichs durch Beschluss fest. § 164 der Zivilprozessordnung gilt entsprechend. Der Beschluss ist den Beteiligten zuzustellen.
 
 ### § 11a — Ermittlung der Kompensation durch das Gericht
 
@@ -259,6 +275,8 @@ Die rechtskräftige Entscheidung in einem Verfahren nach § 1 ist ohne Gründe n
 7. der Nummer 7 durch die gesetzlichen Vertreter der Europäischen Genossenschaft und
 
 8. der Nummer 8 durch die gesetzlichen Vertreter des Emittenten
+
+bekannt zu machen.
 
 ### § 15 — Kosten
 

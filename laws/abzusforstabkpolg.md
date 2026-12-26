@@ -1,8 +1,4 @@
-# Gesetz zu dem Abkommen vom 20. März 1995
-zwischen der Bundesrepublik Deutschland und der
-Republik Polen über den Autobahnzusammenschluß
-sowie über den Bau und den Umbau einer Grenzbrücke
-im Raum Forst und Erlenholz (Olszyna)
+# Gesetz zu dem Abkommen vom 20. März 1995 zwischen der Bundesrepublik Deutschland und der Republik Polen über den Autobahnzusammenschluß sowie über den Bau und den Umbau einer Grenzbrücke im Raum Forst und Erlenholz (Olszyna)
 
 **Abkürzung:** ABZusForstAbkPOLG
 **Ausfertigungsdatum:** 1996-05-15

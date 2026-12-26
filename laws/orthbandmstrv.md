@@ -1,6 +1,4 @@
-# Verordnung über das Berufsbild und über die Prüfungsanforderungen im
-praktischen und im fachtheoretischen Teil der Meisterprüfung für das
-Orthopädiemechaniker- und Bandagisten-Handwerk
+# Verordnung über das Berufsbild und über die Prüfungsanforderungen im praktischen und im fachtheoretischen Teil der Meisterprüfung für das Orthopädiemechaniker- und Bandagisten-Handwerk
 
 **Abkürzung:** OrthBandMstrV
 **Ausfertigungsdatum:** 1994-04-26
@@ -92,11 +90,9 @@ Auf Grund des § 45 der Handwerksordnung in der Fassung der Bekanntmachung vom 2
 
 30. Instandhalten der berufsbezogenen Werkzeuge, Geräte, Maschinen und Anlagen.
 
-## 2. Abschnitt: Prüfungsanforderungen in den
-Teilen I und II der Meisterprüfung
+## 2. Abschnitt: Prüfungsanforderungen in den Teilen I und II der Meisterprüfung
 
-### § 2 — Gliederung, Dauer und Bestehen der praktischen
-Prüfung (Teil I)
+### § 2 — Gliederung, Dauer und Bestehen der praktischen Prüfung (Teil I)
 
 (1) In Teil I sind eine Meisterprüfungsarbeit anzufertigen und eine Arbeitsprobe auszuführen. Bei der Bestimmung der Meisterprüfungsarbeit sollen die Vorschläge des Prüflings nach Möglichkeit berücksichtigt werden.
 
@@ -108,9 +104,37 @@ Prüfung (Teil I)
 
 (1) Als Meisterprüfungsarbeit ist aus jedem der nachstehend genannten Bereiche eine Arbeit anzufertigen:
 
-1. aus dem Bereich der Prothesen:a)ein Kunstbein bei Hüftexartikulation, b)ein Oberschenkelkunstbein für Kurzstumpf, c)ein Oberschenkelkunstbein mit Kontaktschaft, d)ein Kunstbein bei Knieexartikulation, e)ein Unterschenkelkunstbein ohne Oberschenkelhülse mit knieumfassender Einbettung bei Unterschenkelstumpf, f)eine aktive Armprothese als Eigenkraftprothese oder g)eine aktive Armprothese als Fremdkraftprothese; ein Kunstbein bei Hüftexartikulation, ein Oberschenkelkunstbein für Kurzstumpf, ein Oberschenkelkunstbein mit Kontaktschaft, ein Kunstbein bei Knieexartikulation, ein Unterschenkelkunstbein ohne Oberschenkelhülse mit knieumfassender Einbettung bei Unterschenkelstumpf, eine aktive Armprothese als Eigenkraftprothese oder eine aktive Armprothese als Fremdkraftprothese;
+1. aus dem Bereich der Prothesen:
 
-2. aus dem Bereich der Orthesen:a)eine Orthese für das ganze Bein bei Lähmungen, b)eine Orthese bei Pseudarthrose im Bereich des Beines, c)eine Rumpforthese zur Skoliosebehandlung, d)eine Rumpforthese zur Behandlung des Morbus Scheuermann, e)eine Orthese bei Pseudarthrose im Bereich des Oberarms, f)eine Orthese bei Entfernung einer Totalendoprothese der Hüfte oder g)eine Orthese zur Fixation der Halswirbelsäule. eine Orthese für das ganze Bein bei Lähmungen, eine Orthese bei Pseudarthrose im Bereich des Beines, eine Rumpforthese zur Skoliosebehandlung, eine Rumpforthese zur Behandlung des Morbus Scheuermann, eine Orthese bei Pseudarthrose im Bereich des Oberarms, eine Orthese bei Entfernung einer Totalendoprothese der Hüfte oder eine Orthese zur Fixation der Halswirbelsäule.
+a) ein Kunstbein bei Hüftexartikulation,
+
+b) ein Oberschenkelkunstbein für Kurzstumpf,
+
+c) ein Oberschenkelkunstbein mit Kontaktschaft,
+
+d) ein Kunstbein bei Knieexartikulation,
+
+e) ein Unterschenkelkunstbein ohne Oberschenkelhülse mit knieumfassender Einbettung bei Unterschenkelstumpf,
+
+f) eine aktive Armprothese als Eigenkraftprothese oder
+
+g) eine aktive Armprothese als Fremdkraftprothese;
+
+2. aus dem Bereich der Orthesen:
+
+a) eine Orthese für das ganze Bein bei Lähmungen,
+
+b) eine Orthese bei Pseudarthrose im Bereich des Beines,
+
+c) eine Rumpforthese zur Skoliosebehandlung,
+
+d) eine Rumpforthese zur Behandlung des Morbus Scheuermann,
+
+e) eine Orthese bei Pseudarthrose im Bereich des Oberarms,
+
+f) eine Orthese bei Entfernung einer Totalendoprothese der Hüfte oder
+
+g) eine Orthese zur Fixation der Halswirbelsäule.
 
 (2) Der Prüfling hat vor Anfertigung der Meisterprüfungsarbeit dem Meisterprüfungsausschuß die Entwürfe, die auch eine Beschreibung der therapeutischen Zweckmäßigkeit seiner vorgeschlagenen Maßnahme und eine Krankheitsbeschreibung enthalten müssen, sowie die Vorkalkulation zur Genehmigung vorzulegen. Nach Genehmigung des Vorschlages hat der Prüfling die Werkzeichnung mit allen erforderlichen Maßen vorzulegen.
 
@@ -142,15 +166,57 @@ Prüfung (Teil I)
 
 (1) In Teil II sind Kenntnisse in den folgenden fünf Prüfungsfächern nachzuweisen:
 
-1. Technische Mathematik:a)Berechnen von Materialzuschnitten und orthopädischen Modellen, b)Berechnen von Kräften an biomechanischen Systemen, c)Berechnen von Drehmomenten an biomechanischen Gelenken, d)Berechnen von Arbeitsprozessen; Berechnen von Materialzuschnitten und orthopädischen Modellen, Berechnen von Kräften an biomechanischen Systemen, Berechnen von Drehmomenten an biomechanischen Gelenken, Berechnen von Arbeitsprozessen;
+1. Technische Mathematik:
 
-2. Technisches Zeichnen:a)Norm-Zeichen, b)Körperprojektion, insbesondere Ergänzung fehlender Ansichten, c)zeichnerische Darstellung eines einfachen orthopädie-technischen Bauteiles einschließlich der Teilschnitte; Norm-Zeichen, Körperprojektion, insbesondere Ergänzung fehlender Ansichten, zeichnerische Darstellung eines einfachen orthopädie-technischen Bauteiles einschließlich der Teilschnitte;
+a) Berechnen von Materialzuschnitten und orthopädischen Modellen,
 
-3. Fachtechnologie:a)Mechanik, insbesondere Biomechanik, b)Anatomie, Physiologie und Pathologie, c)Indikationen für orthopädie-technische Heil- und Hilfsmittel, d)Einordnung der Heil- und Hilfsmittel in die ärztliche Therapie, e)orthopädische Untersuchungsmethoden und Therapien, f)medizinische Terminologie, g)Behindertenpsychologie, insbesondere psychisches Trauma nach Amputationen und Querschnittslähmungen, h)technisch-diagnostische Analysemethoden, insbesondere der Röntgentechnik, i)Arbeitsschutz und Arbeitssicherheit, k)Instandhaltung der berufsbezogenen Werkzeuge, Geräte, Maschinen und Anlagen, l)Möglichkeiten des Maßnehmens und Anfertigung von Formabdrücken unter Berücksichtigung von Krankheitsbildern, m)Konstruktionsprinzipien von Heil-, Hilfs- und Rehabilitationsmitteln sowie deren Zuordnung zu Krankheitsbildern; Mechanik, insbesondere Biomechanik, Anatomie, Physiologie und Pathologie, Indikationen für orthopädie-technische Heil- und Hilfsmittel, Einordnung der Heil- und Hilfsmittel in die ärztliche Therapie, orthopädische Untersuchungsmethoden und Therapien, medizinische Terminologie, Behindertenpsychologie, insbesondere psychisches Trauma nach Amputationen und Querschnittslähmungen, technisch-diagnostische Analysemethoden, insbesondere der Röntgentechnik, Arbeitsschutz und Arbeitssicherheit, Instandhaltung der berufsbezogenen Werkzeuge, Geräte, Maschinen und Anlagen, Möglichkeiten des Maßnehmens und Anfertigung von Formabdrücken unter Berücksichtigung von Krankheitsbildern, Konstruktionsprinzipien von Heil-, Hilfs- und Rehabilitationsmitteln sowie deren Zuordnung zu Krankheitsbildern;
+b) Berechnen von Kräften an biomechanischen Systemen,
 
-4. Werkstoffkunde: Arten, Eigenschaften, Verwendung und Verarbeitung der in der Orthopädietechnik verwendeten Werk- und Hilfsstoffe;
+c) Berechnen von Drehmomenten an biomechanischen Gelenken,
 
-5. Kalkulation: Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren.
+d) Berechnen von Arbeitsprozessen;
+
+2. Technisches Zeichnen:
+
+a) Norm-Zeichen,
+
+b) Körperprojektion, insbesondere Ergänzung fehlender Ansichten,
+
+c) zeichnerische Darstellung eines einfachen orthopädie-technischen Bauteiles einschließlich der Teilschnitte;
+
+3. Fachtechnologie:
+
+a) Mechanik, insbesondere Biomechanik,
+
+b) Anatomie, Physiologie und Pathologie,
+
+c) Indikationen für orthopädie-technische Heil- und Hilfsmittel,
+
+d) Einordnung der Heil- und Hilfsmittel in die ärztliche Therapie,
+
+e) orthopädische Untersuchungsmethoden und Therapien,
+
+f) medizinische Terminologie,
+
+g) Behindertenpsychologie, insbesondere psychisches Trauma nach Amputationen und Querschnittslähmungen,
+
+h) technisch-diagnostische Analysemethoden, insbesondere der Röntgentechnik,
+
+i) Arbeitsschutz und Arbeitssicherheit,
+
+k) Instandhaltung der berufsbezogenen Werkzeuge, Geräte, Maschinen und Anlagen,
+
+l) Möglichkeiten des Maßnehmens und Anfertigung von Formabdrücken unter Berücksichtigung von Krankheitsbildern,
+
+m) Konstruktionsprinzipien von Heil-, Hilfs- und Rehabilitationsmitteln sowie deren Zuordnung zu Krankheitsbildern;
+
+4. Werkstoffkunde:
+
+Arten, Eigenschaften, Verwendung und Verarbeitung der in der Orthopädietechnik verwendeten Werk- und Hilfsstoffe;
+
+5. Kalkulation:
+
+Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren.
 
 (2) Die Prüfung ist schriftlich und mündlich durchzuführen.
 

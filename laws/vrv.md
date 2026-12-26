@@ -36,9 +36,27 @@ Das Registerblatt hat fünf Spalten. Die Einzelheiten ergeben sich aus dem Muste
 
 3. in Spalte 3: unter Buchstabe a die allgemeine Vertretungsregelung und unter Buchstabe b die Vertretungsberechtigten (der Vorstand und etwaige Liquidatoren) mit Namen, Vornamen, Wohnort, Geburtsdatum und, soweit zweckmäßig, auch die Stellung im Vorstand sowie besondere Vertretungsbefugnisse sowie die Änderung dieser Eintragungen unter kurzer Angabe des Grundes;
 
-4. in Spalte 4:a)unter Buchstabe a Angaben zur Satzung, namentlich die Rechtsform, das Datum der Errichtung der Satzung, ihre Änderungen unter Beschränkung auf die geänderten Vorschriften der Satzung und den Gegenstand ihrer Änderung, undb)unter Buchstabe b Angaben zu den sonstigen Rechtsverhältnissen, namentlich aa)Umwandlungen,bb)der Verzicht auf die Rechtsfähigkeit und die Entziehung der Rechtsfähigkeit,cc)der Beschluss, durch den die Eröffnung eines Insolvenzverfahrens mangels Masse rechtskräftig abgewiesen worden ist, die Eröffnung, Einstellung und Aufhebung eines Insolvenzverfahrens, die Aufhebung des Eröffnungsbeschlusses, die Bestellung eines vorläufigen Insolvenzverwalters oder Treuhänders unter den Voraussetzungen des § 75 Absatz 1 Nummer 2 des Bürgerlichen Gesetzbuchs und die Aufhebung dieser Maßnahme, die Anordnung der Eigenverwaltung durch den Schuldner, deren Aufhebung und die Anordnung der Zustimmungsbedürftigkeit bestimmter Rechtsgeschäfte des Schuldners sowie die Überwachung der Erfüllung des Insolvenzplans und die Aufhebung der Überwachung,dd)die Auflösung und die Fortsetzung,ee)die Beendigung des Vereins nach der Liquidation undff)das Erlöschen; unter Buchstabe a Angaben zur Satzung, namentlich die Rechtsform, das Datum der Errichtung der Satzung, ihre Änderungen unter Beschränkung auf die geänderten Vorschriften der Satzung und den Gegenstand ihrer Änderung, und unter Buchstabe b Angaben zu den sonstigen Rechtsverhältnissen, namentlich aa)Umwandlungen,bb)der Verzicht auf die Rechtsfähigkeit und die Entziehung der Rechtsfähigkeit,cc)der Beschluss, durch den die Eröffnung eines Insolvenzverfahrens mangels Masse rechtskräftig abgewiesen worden ist, die Eröffnung, Einstellung und Aufhebung eines Insolvenzverfahrens, die Aufhebung des Eröffnungsbeschlusses, die Bestellung eines vorläufigen Insolvenzverwalters oder Treuhänders unter den Voraussetzungen des § 75 Absatz 1 Nummer 2 des Bürgerlichen Gesetzbuchs und die Aufhebung dieser Maßnahme, die Anordnung der Eigenverwaltung durch den Schuldner, deren Aufhebung und die Anordnung der Zustimmungsbedürftigkeit bestimmter Rechtsgeschäfte des Schuldners sowie die Überwachung der Erfüllung des Insolvenzplans und die Aufhebung der Überwachung,dd)die Auflösung und die Fortsetzung,ee)die Beendigung des Vereins nach der Liquidation undff)das Erlöschen; Umwandlungen, der Verzicht auf die Rechtsfähigkeit und die Entziehung der Rechtsfähigkeit, der Beschluss, durch den die Eröffnung eines Insolvenzverfahrens mangels Masse rechtskräftig abgewiesen worden ist, die Eröffnung, Einstellung und Aufhebung eines Insolvenzverfahrens, die Aufhebung des Eröffnungsbeschlusses, die Bestellung eines vorläufigen Insolvenzverwalters oder Treuhänders unter den Voraussetzungen des § 75 Absatz 1 Nummer 2 des Bürgerlichen Gesetzbuchs und die Aufhebung dieser Maßnahme, die Anordnung der Eigenverwaltung durch den Schuldner, deren Aufhebung und die Anordnung der Zustimmungsbedürftigkeit bestimmter Rechtsgeschäfte des Schuldners sowie die Überwachung der Erfüllung des Insolvenzplans und die Aufhebung der Überwachung, die Auflösung und die Fortsetzung, die Beendigung des Vereins nach der Liquidation und das Erlöschen;
+4. in Spalte 4:
+
+a) unter Buchstabe a Angaben zur Satzung, namentlich die Rechtsform, das Datum der Errichtung der Satzung, ihre Änderungen unter Beschränkung auf die geänderten Vorschriften der Satzung und den Gegenstand ihrer Änderung, und
+
+b) unter Buchstabe b Angaben zu den sonstigen Rechtsverhältnissen, namentlich
+
+aa) Umwandlungen,
+
+bb) der Verzicht auf die Rechtsfähigkeit und die Entziehung der Rechtsfähigkeit,
+
+cc) der Beschluss, durch den die Eröffnung eines Insolvenzverfahrens mangels Masse rechtskräftig abgewiesen worden ist, die Eröffnung, Einstellung und Aufhebung eines Insolvenzverfahrens, die Aufhebung des Eröffnungsbeschlusses, die Bestellung eines vorläufigen Insolvenzverwalters oder Treuhänders unter den Voraussetzungen des § 75 Absatz 1 Nummer 2 des Bürgerlichen Gesetzbuchs und die Aufhebung dieser Maßnahme, die Anordnung der Eigenverwaltung durch den Schuldner, deren Aufhebung und die Anordnung der Zustimmungsbedürftigkeit bestimmter Rechtsgeschäfte des Schuldners sowie die Überwachung der Erfüllung des Insolvenzplans und die Aufhebung der Überwachung,
+
+dd) die Auflösung und die Fortsetzung,
+
+ee) die Beendigung des Vereins nach der Liquidation und
+
+ff) das Erlöschen;
 
 5. in Spalte 5: unter Buchstabe a das Datum einer Eintragung und unter Buchstabe b zum Verständnis der Eintragung notwendige Bemerkungen.
+
+Eintragungen in den Spalten 1 bis 4 sind in Spalte 5 zu unterschreiben.
 
 ### § 4 — Schließung des Registerblatts
 
@@ -49,6 +67,8 @@ Das Registerblatt hat fünf Spalten. Die Einzelheiten ergeben sich aus dem Muste
 1. der Verein wegen Wegfalls sämtlicher Mitglieder oder durch bestandskräftiges Verbot erloschen und das Erlöschen eingetragen ist,
 
 2. die Beendigung der Liquidation des Vereins, die Fortführung als nichtrechtsfähiger Verein oder der Verzicht auf die Rechtsfähigkeit eingetragen worden ist.
+
+Das Registerblatt eines aufgelösten Vereins kann geschlossen werden, wenn seit mindestens 1 Jahr von der Eintragung der Auflösung an keine weitere Eintragung erfolgt und eine schriftliche Anfrage des Registergerichts bei dem Verein unbeantwortet geblieben ist.
 
 (3) Ist ein Registerblatt zu Unrecht geschlossen worden, so wird die Schließung rückgängig gemacht.
 
@@ -158,8 +178,7 @@ Wird das Vereinsregister auf Grund einer Bestimmung nach § 55a Abs. 1 des Bürg
 
 Bei dem maschinell geführten Vereinsregister ist der in den dafür bestimmten Datenspeicher aufgenommene und auf Dauer unverändert in lesbarer Form wiedergabefähige Inhalt des Registerblatts (§ 2 Abs. 1 Satz 2) das Vereinsregister. Die Bestimmung des Datenspeichers nach Satz 1 kann durch Verfügung der nach Landesrecht zuständigen Stelle geändert werden, wenn dies dazu dient, die Erhaltung und die Abrufbarkeit der Daten sicherzustellen oder zu verbessern, und die Daten dabei nicht verändert werden. Die Verfügung kann auch in allgemeiner Form und vor Eintritt eines Änderungsfalls getroffen werden.
 
-### § 20 — Anforderungen an Anlagen und Programme, Sicherung
-der Anlagen, Programme und Daten
+### § 20 — Anforderungen an Anlagen und Programme, Sicherung der Anlagen, Programme und Daten
 
 (1) Hinsichtlich der Anforderungen an die für das maschinell geführte Vereinsregister verwendeten Anlagen und Programme, deren Sicherung sowie der Sicherung der Daten gelten die §§ 64 bis 66 der Grundbuchverfügung entsprechend.
 
@@ -175,8 +194,7 @@ Der Inhalt des maschinell geführten Vereinsregisters muß auf dem Bildschirm un
 
 -
 
-### § 23 — Anlegung des maschinell geführten
-Registerblattes durch Umschreibung
+### § 23 — Anlegung des maschinell geführten Registerblattes durch Umschreibung
 
 Ein bisher in Papierform geführtes Registerblatt ist für die maschinelle Führung umzuschreiben. Die Landesjustizverwaltung kann anordnen, dass für Registerblätter, die von anderen Registergerichten übernommen werden, bestimmte Nummern vergeben werden. Es können nicht mehr gültige Eintragungen übertragen werden, soweit dies im Einzelfall dazu dient, die Nachvollziehung von Eintragungen zu erleichtern. Der Tag der ersten Eintragung des Vereins in das Vereinsregister ist in dem maschinell geführten Registerblatt in Spalte 5 unter Buchstabe b zu vermerken.
 
@@ -187,6 +205,8 @@ Ein bisher in Papierform geführtes Registerblatt ist für die maschinelle Führ
 ### § 25 — Freigabe des maschinell geführten Registerblatts
 
 (1) Das nach § 23 angelegte maschinell geführte Registerblatt tritt mit seiner Freigabe an die Stelle des in Papierform geführten Registerblatts. Die Freigabe erfolgt, wenn die Vollständigkeit und Richtigkeit der Übertragung des angelegten maschinell geführten Registerblatts und seine Abrufbarkeit aus dem Datenspeicher gesichert sind.
+
+(2) In der Wiedergabe des Registerblatts auf dem Bildschirm oder bei Ausdrucken soll folgender Freigabevermerk erscheinen: "Dieses Blatt ist zur Fortführung auf EDV umgeschrieben worden und dabei an die Stelle des bisherigen Registerblatts getreten. Freigegeben am/zum ... Name(n)."
 
 (3) Die Umschreibung des Registerblattes einschließlich seiner Freigabe kann ganz oder teilweise dem Urkundsbeamten der Geschäftsstelle übertragen werden.
 
@@ -276,4 +296,17 @@ Für das in Papierform geführte Vereinsregister können die bisher zulässigen 
 
 ### Anlage 1 — (zu § 2 Satz 2)
 
+| < Fundstelle des Originaltextes: BGBl. I 1999, 154 > |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Vereinsregister des Amtsgerichts | Nummer des Vereins: VR |  |  |  |  |  |  |  |
+| Nummer der Eintragung | a) | Name | a) | Allgemeine Vertretungsregelung | a) | Satzung | a) | Tag der |
+| b) | Sitz | b) | Vertretungsberechtigte und besondere Vertretungsbefugnis | b) | Sonstige Rechtsverhältnisse | b) | Eintragung Bemerkungen |  |
+| 1 | 2 | 3 | 4 | 5 |  |  |  |  |
+
 ### Anlage 2 — (zu § 21 Satz 3)
+
+(Fundstelle des Originaltextes: BGBl. I 1999, 154;
+
+bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Vereinsregister Nummer des des Amtsgerichts Wiedergabe des aktuellen Registerinhalts Vereins: VR ------------------------------------------------------------------------------- 1. Anzahl der bisherigen Eintragungen 2. a) Name b) Sitz 3. a) Allgemeine Vertretungsregelung b) Vertretungsberechtigte und besondere Vertretungsbefugnis 4. a) Satzung b) Sonstige Rechtsverhältnisse 5. Tag der letzten Eintragung

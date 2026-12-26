@@ -2,7 +2,8 @@
 
 **Abkürzung:** BinSchG
 **Ausfertigungsdatum:** 1956-02-15
-**Stand:** Neugefasst durch Bek. v. 20.3.2023 I Nr. 82, Nr. 126;
+**Stand:** Zuletzt geändert durch Art. 8 G v. 22.10.2026 I Nr. 320
+**Hinweis:** Neugefasst durch Bek. v. 20.3.2023 I Nr. 82; 2023 I Nr. 126;
 
 ---
 
@@ -36,6 +37,16 @@
 
 3. einer juristischen Person oder Personenvereinigung gehört, die ihren Sitz nicht in einem Mitgliedstaat der Europäischen Union hat.
 
+Satz 1 gilt nicht für Seeschiffe auf Seeschifffahrtsstraßen. Satz 1 gilt auch, wenn an Stelle des Eigentümers ein Ausrüster die Voraussetzungen der Nummer 2 oder 3 erfüllt ohne Rücksicht darauf, ob für das Wasserfahrzeug eine Eintragung nach Nummer 1 vorliegt. Satz 1 Nummer 3 gilt trotz eines Sitzes einer juristischen Person oder Personenvereinigung in einem Mitgliedstaat der Europäischen Union, wenn
+
+1. natürliche Personen, die nicht Angehörige eines Mitgliedstaates der Europäischen Union sind, oder
+
+2. natürliche Personen ohne Wohnsitz in einem Mitgliedstaat der Europäischen Union oder
+
+3. juristische Personen oder Personenvereinigungen ohne Sitz in einem Mitgliedstaat der Europäischen Union
+
+unmittelbar oder mittelbar über die willensbestimmende Mehrheit der Anteile, des Kapitals oder der Stimmrechte verfügen.
+
 (2) Eine Erlaubnis ist nicht erforderlich
 
 1. für Wasserfahrzeuge, die für Sport- oder Erholungszwecke verwendet werden (Sportfahrzeuge),
@@ -52,9 +63,27 @@
 
 (1) Das Bundesministerium für Digitales und Verkehr wird ermächtigt, im Rahmen des § 1 Absatz 1 Nummer 1 bis 5 oder 7 Rechtsverordnungen zu erlassen über
 
-1. das Verhalten im Verkehr, einschließlich a)der Beschränkung oder des Verbotes des Führens eines Fahrzeugs, des selbständigen Bestimmens des Kurses und der Geschwindigkeit eines Fahrzeugs oder des Ausübens bestimmter Tätigkeiten als Mitglied der Besatzung eines Fahrzeugs aa)unter Wirkung einer bestimmten Menge Alkohols in der Atemluft, im Blut oder im Körper oder eines sonstigen bestimmten berauschenden Mittels,bb)auf Grund von Übermüdung, Medikamenten, Drogen oder eines anderen vergleichbaren Grundes,b)des Verhaltens der Beteiligten nach einem Verkehrsunfall, das geboten ist, um aa)den Verkehr zu sichern und Verletzten zu helfen,bb)zur Klärung und Sicherung zivilrechtlicher Ansprüche die Art der Beteiligung festzustellen undcc)Haftpflichtansprüche geltend machen zu können, der Beschränkung oder des Verbotes des Führens eines Fahrzeugs, des selbständigen Bestimmens des Kurses und der Geschwindigkeit eines Fahrzeugs oder des Ausübens bestimmter Tätigkeiten als Mitglied der Besatzung eines Fahrzeugs aa)unter Wirkung einer bestimmten Menge Alkohols in der Atemluft, im Blut oder im Körper oder eines sonstigen bestimmten berauschenden Mittels,bb)auf Grund von Übermüdung, Medikamenten, Drogen oder eines anderen vergleichbaren Grundes, unter Wirkung einer bestimmten Menge Alkohols in der Atemluft, im Blut oder im Körper oder eines sonstigen bestimmten berauschenden Mittels, auf Grund von Übermüdung, Medikamenten, Drogen oder eines anderen vergleichbaren Grundes, des Verhaltens der Beteiligten nach einem Verkehrsunfall, das geboten ist, um aa)den Verkehr zu sichern und Verletzten zu helfen,bb)zur Klärung und Sicherung zivilrechtlicher Ansprüche die Art der Beteiligung festzustellen undcc)Haftpflichtansprüche geltend machen zu können, den Verkehr zu sichern und Verletzten zu helfen, zur Klärung und Sicherung zivilrechtlicher Ansprüche die Art der Beteiligung festzustellen und Haftpflichtansprüche geltend machen zu können,
+1. das Verhalten im Verkehr, einschließlich
 
-2. die Anforderungen an a)Bau, Einrichtung, Ausrüstung, Betrieb und Freibord der Wasserfahrzeuge, Schwimmkörper und schwimmenden Anlagen,b)die auf Wasserfahrzeugen, Schwimmkörpern und schwimmenden Anlagen einzubauenden oder zu verwendenden Anlagen, Bauteile, Instrumente, Geräte und sonstige Ausrüstungsgegenstände, Bau, Einrichtung, Ausrüstung, Betrieb und Freibord der Wasserfahrzeuge, Schwimmkörper und schwimmenden Anlagen, die auf Wasserfahrzeugen, Schwimmkörpern und schwimmenden Anlagen einzubauenden oder zu verwendenden Anlagen, Bauteile, Instrumente, Geräte und sonstige Ausrüstungsgegenstände,
+a) der Beschränkung oder des Verbotes des Führens eines Fahrzeugs, des selbständigen Bestimmens des Kurses und der Geschwindigkeit eines Fahrzeugs oder des Ausübens bestimmter Tätigkeiten als Mitglied der Besatzung eines Fahrzeugs
+
+aa) unter Wirkung einer bestimmten Menge Alkohols in der Atemluft, im Blut oder im Körper oder eines sonstigen bestimmten berauschenden Mittels,
+
+bb) auf Grund von Übermüdung, Medikamenten, Drogen oder eines anderen vergleichbaren Grundes,
+
+b) des Verhaltens der Beteiligten nach einem Verkehrsunfall, das geboten ist, um
+
+aa) den Verkehr zu sichern und Verletzten zu helfen,
+
+bb) zur Klärung und Sicherung zivilrechtlicher Ansprüche die Art der Beteiligung festzustellen und
+
+cc) Haftpflichtansprüche geltend machen zu können,
+
+2. die Anforderungen an
+
+a) Bau, Einrichtung, Ausrüstung, Betrieb und Freibord der Wasserfahrzeuge, Schwimmkörper und schwimmenden Anlagen,
+
+b) die auf Wasserfahrzeugen, Schwimmkörpern und schwimmenden Anlagen einzubauenden oder zu verwendenden Anlagen, Bauteile, Instrumente, Geräte und sonstige Ausrüstungsgegenstände,
 
 2a. das Inverkehrbringen von Wasserfahrzeugen und Schwimmkörpern sowie deren Bauteile und Ausrüstungsgegenstände einschließlich der Überwachung und des Verfahrens,
 
@@ -80,6 +109,8 @@
 
 11. die Voraussetzungen und das Verfahren für die Zulassung von Simulatoren, die insbesondere zur Beurteilung von Befähigungen eingesetzt werden.
 
+In Rechtsverordnungen nach Satz 1 können auch die Rücknahme, der Widerruf, der Entzug, die Aussetzung oder das Ruhen von Befähigungszeugnissen und sonstigen Erlaubnissen, von Genehmigungen, Zulassungen oder Registrierungen geregelt werden.
+
 (2) Rechtsverordnungen nach Absatz 1 Nummer 1, 2 und 2a können auch erlassen werden
 
 1. zur Abwehr von Gefahren für das Wasser,
@@ -98,9 +129,29 @@
 
 (6) In den Rechtsverordnungen nach den Absätzen 1 und 4 kann auch
 
-1. geregelt werden, a)wie die Erfüllung der Anforderungen und Voraussetzungen nachzuweisen ist,b)auf Grund welcher Untersuchungs- oder Prüfungsergebnisse und wie eine Erlaubnis erteilt und eine Urkunde hierüber ausgestellt werden,c)auf welche Weise und unter welchen Voraussetzungen wegen aa)mangelnder Befähigung, Tauglichkeit oder Zuverlässigkeit des Inhabers,bb)technischer Mängel eines Wasserfahrzeugs, einer Anlage, eines Instrumentes, eines Gerätes oder eines sonstigen Ausrüstungsgegenstandeseine Erlaubnis entzogen und eine Urkunde hierüber vorläufig sichergestellt oder eingezogen werden kann, wie die Erfüllung der Anforderungen und Voraussetzungen nachzuweisen ist, auf Grund welcher Untersuchungs- oder Prüfungsergebnisse und wie eine Erlaubnis erteilt und eine Urkunde hierüber ausgestellt werden, auf welche Weise und unter welchen Voraussetzungen wegen aa)mangelnder Befähigung, Tauglichkeit oder Zuverlässigkeit des Inhabers,bb)technischer Mängel eines Wasserfahrzeugs, einer Anlage, eines Instrumentes, eines Gerätes oder eines sonstigen Ausrüstungsgegenstandeseine Erlaubnis entzogen und eine Urkunde hierüber vorläufig sichergestellt oder eingezogen werden kann, mangelnder Befähigung, Tauglichkeit oder Zuverlässigkeit des Inhabers, technischer Mängel eines Wasserfahrzeugs, einer Anlage, eines Instrumentes, eines Gerätes oder eines sonstigen Ausrüstungsgegenstandes
+1. geregelt werden,
 
-2. die Befugnis zur Übermittlung von personenbezogenen Daten durch die Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes oder die Polizeidienststellen der Länder oder durch andere mit Aufgaben nach § 1 Absatz 1 Nummer 1 bis 7 betraute Stellen eingeräumt werden, soweit dies erforderlich ist a)zur Erfüllung der Aufgaben nach § 1 Absatz 1 Nummer 1 bis 7,b)für die ordnungsgemäße Durchführung von Prüfungen und Untersuchungen,c)für Entscheidungen über die Entziehung oder die Anordnung über das Ruhen einer Erlaubnis,d)für die Durchsetzung der Entziehung oder der Anordnung über das Ruhen einer Erlaubnis. zur Erfüllung der Aufgaben nach § 1 Absatz 1 Nummer 1 bis 7, für die ordnungsgemäße Durchführung von Prüfungen und Untersuchungen, für Entscheidungen über die Entziehung oder die Anordnung über das Ruhen einer Erlaubnis, für die Durchsetzung der Entziehung oder der Anordnung über das Ruhen einer Erlaubnis.
+a) wie die Erfüllung der Anforderungen und Voraussetzungen nachzuweisen ist,
+
+b) auf Grund welcher Untersuchungs- oder Prüfungsergebnisse und wie eine Erlaubnis erteilt und eine Urkunde hierüber ausgestellt werden,
+
+c) auf welche Weise und unter welchen Voraussetzungen wegen
+
+aa) mangelnder Befähigung, Tauglichkeit oder Zuverlässigkeit des Inhabers,
+
+bb) technischer Mängel eines Wasserfahrzeugs, einer Anlage, eines Instrumentes, eines Gerätes oder eines sonstigen Ausrüstungsgegenstandes
+
+eine Erlaubnis entzogen und eine Urkunde hierüber vorläufig sichergestellt oder eingezogen werden kann,
+
+2. die Befugnis zur Übermittlung von personenbezogenen Daten durch die Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes oder die Polizeidienststellen der Länder oder durch andere mit Aufgaben nach § 1 Absatz 1 Nummer 1 bis 7 betraute Stellen eingeräumt werden, soweit dies erforderlich ist
+
+a) zur Erfüllung der Aufgaben nach § 1 Absatz 1 Nummer 1 bis 7,
+
+b) für die ordnungsgemäße Durchführung von Prüfungen und Untersuchungen,
+
+c) für Entscheidungen über die Entziehung oder die Anordnung über das Ruhen einer Erlaubnis,
+
+d) für die Durchsetzung der Entziehung oder der Anordnung über das Ruhen einer Erlaubnis.
 
 (7) Die Ermächtigungen nach Absatz 1 Nummer 2 bis 11 erstrecken sich nicht auf
 
@@ -121,6 +172,8 @@ b) überwachungsbedürftige Anlagen im Sinne des § 2 Nummer 30 des Produktsiche
 3. die Durchführung von Schulungen für Lehrkräfte für Lehrgänge im Sinne der Nummer 2,
 
 4. die Untersuchung und Feststellung der medizinischen Tauglichkeit von Besatzungsmitgliedern, der Binnenlotsen oder sonstiger Personen an Bord eines Fahrzeugs.
+
+Absatz 1 Satz 2 gilt entsprechend.
 
 ### § 3b — Binnenlotsen
 
@@ -159,6 +212,8 @@ Das Bundesministerium für Digitales und Verkehr kann zur Umsetzung der Richtlin
 1. durch arglistige Täuschung, Drohung oder Bestechung oder
 
 2. vorsätzlich oder grob fahrlässig durch Angaben, die in wesentlicher Beziehung unrichtig oder unvollständig waren,
+
+erwirkt hat. Die Zulassung ist zu widerrufen, wenn der Arzt nicht mehr über die notwendigen fachlichen Kenntnisse, die für die Untersuchung notwendige medizinische Ausstattung, die erforderliche Unabhängigkeit oder Zuverlässigkeit verfügt. Im Übrigen bleiben die §§ 48 und 49 des Verwaltungsverfahrensgesetzes unberührt. Die Berufsgenossenschaft kann, auch in den Fällen der Sätze 3 und 4, anstelle der Rücknahme oder des Widerrufs bis zur Beseitigung der Rücknahmegründe oder der Widerrufsgründe das Ruhen der Zulassung für einen bestimmten Zeitraum anordnen, soweit mit einer Beseitigung der Rücknahme- oder Widerrufsgründe binnen des bestimmten Zeitraums zu rechnen ist.
 
 (3) Die Berufsgenossenschaft kann sich bei der Durchführung des Zulassungsverfahrens der Unterstützung fachkundiger Dritter bedienen. Satz 1 gilt insbesondere für die Entgegennahme der Anträge, die Prüfung der Antragsunterlagen auf Vollständigkeit, die Mitwirkung bei der Prüfung der Zulassungsvoraussetzungen, die Anhörung des Antragstellers und die Mitwirkung beim Führen eines Verzeichnisses der zugelassenen Ärzte. Die Berufsgenossenschaft hat durch angemessene Maßnahmen dafür Sorge zu tragen, dass Interessenkonflikte im Hinblick auf die Unterstützung durch fachkundige Dritte bei der Zulassung von Ärzten ausgeschlossen sind.
 
@@ -236,15 +291,69 @@ Die Generaldirektion Wasserstraßen und Schifffahrt kann die Durchführung der i
 
 (1) Die Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes dürfen, soweit dies zum Betrieb von Binnenschifffahrtsinformationsdiensten, insbesondere für Verkehrsinformationen und zum Verkehrsmanagement, erforderlich ist, folgende Daten verarbeiten:
 
-1. die Identifikationsmerkmale eines in ein Schiffsregister eingetragenen oder mit einer amtlichen Funkstellenkennzeichnung versehenen Wasserfahrzeugs oder Verbandes, ausgenommen Sportfahrzeuge, bestehend aus: a)Schiffsname,b)Register,c)See- und Küstenfunkstellenkennzeichnung,d)IMO-Schiffsidentifikationsnummer,e)einheitliche europäische Schiffsnummer,f)Unterscheidungssignal oder Funkrufzeichen,g)Typ, Länge und Breite des Wasserfahrzeugs,h)Art, Länge und Breite eines Verbandes,i)Baujahr,j)Nationalität,k)Tragfähigkeit oder Verdrängung,l)Tiefgang,m)Maschinenleistung,n)Anzahl und Größe von Schubleichtern oder geschleppten Gefäßen,o)höchstzulässige Fahrgastzahl bei Tagesausflugsschiffen,p)Anzahl der Betten bei Kabinenschiffen, Schiffsname, Register, See- und Küstenfunkstellenkennzeichnung, IMO-Schiffsidentifikationsnummer, einheitliche europäische Schiffsnummer, Unterscheidungssignal oder Funkrufzeichen, Typ, Länge und Breite des Wasserfahrzeugs, Art, Länge und Breite eines Verbandes, Baujahr, Nationalität, Tragfähigkeit oder Verdrängung, Tiefgang, Maschinenleistung, Anzahl und Größe von Schubleichtern oder geschleppten Gefäßen, höchstzulässige Fahrgastzahl bei Tagesausflugsschiffen, Anzahl der Betten bei Kabinenschiffen,
+1. die Identifikationsmerkmale eines in ein Schiffsregister eingetragenen oder mit einer amtlichen Funkstellenkennzeichnung versehenen Wasserfahrzeugs oder Verbandes, ausgenommen Sportfahrzeuge, bestehend aus:
 
-2. die Identifikationsmerkmale eines Sportfahrzeugs, bestehend aus: a)Name,b)Bauart,c)Baujahr,d)Länge und Breite,e)Nationalitätenkennzeichen,f)sonstige amtliche oder amtlich anerkannte Kennzeichen, Name, Bauart, Baujahr, Länge und Breite, Nationalitätenkennzeichen, sonstige amtliche oder amtlich anerkannte Kennzeichen,
+a) Schiffsname,
 
-3. die Identifikationsmerkmale des Eigentümers, Ausrüsters, Charterers, Mieters, Gebührenschuldners oder Führers eines Wasserfahrzeugs, bestehend aus: a)Familienname,b)Geburtsname,c)Vornamen,d)Anschrift, Familienname, Geburtsname, Vornamen, Anschrift,
+b) Register,
+
+c) See- und Küstenfunkstellenkennzeichnung,
+
+d) IMO-Schiffsidentifikationsnummer,
+
+e) einheitliche europäische Schiffsnummer,
+
+f) Unterscheidungssignal oder Funkrufzeichen,
+
+g) Typ, Länge und Breite des Wasserfahrzeugs,
+
+h) Art, Länge und Breite eines Verbandes,
+
+i) Baujahr,
+
+j) Nationalität,
+
+k) Tragfähigkeit oder Verdrängung,
+
+l) Tiefgang,
+
+m) Maschinenleistung,
+
+n) Anzahl und Größe von Schubleichtern oder geschleppten Gefäßen,
+
+o) höchstzulässige Fahrgastzahl bei Tagesausflugsschiffen,
+
+p) Anzahl der Betten bei Kabinenschiffen,
+
+2. die Identifikationsmerkmale eines Sportfahrzeugs, bestehend aus:
+
+a) Name,
+
+b) Bauart,
+
+c) Baujahr,
+
+d) Länge und Breite,
+
+e) Nationalitätenkennzeichen,
+
+f) sonstige amtliche oder amtlich anerkannte Kennzeichen,
+
+3. die Identifikationsmerkmale des Eigentümers, Ausrüsters, Charterers, Mieters, Gebührenschuldners oder Führers eines Wasserfahrzeugs, bestehend aus:
+
+a) Familienname,
+
+b) Geburtsname,
+
+c) Vornamen,
+
+d) Anschrift,
 
 4. Start- und Zielhafen, Fahrtweg, letzter Auslauf- und nächster Anlaufhafen, voraussichtliche Abfahrts- und Ankunftszeit, auch an auf dem Fahrtweg liegenden Schifffahrtanlagen, Position zum Zeitpunkt der Datenerhebung, Geschwindigkeit, Fahrtrichtung, Status, Anzahl der blauen Kegel oder Lichter sowie Tiefgang,
 
 5. Ladungsdaten, insbesondere Güterart, HS Code, Ladehafen, Bestimmungshafen und Größe der Ladung (in Tonnen) sowie bei Gefahrgut zusätzlich die Güterbezeichnung, Ladungs-Code, Klasse, Verpackungscode und die UN-Nummer.
+
+Satz 1 gilt nicht für Wasserfahrzeuge der Bundeswehr und der Behörden des Bundes und der Länder, sofern sie zur Wahrnehmung von Vollzugsaufgaben bestimmt sind.
 
 (2) Soweit dies zur Erstellung eigener Statistiken erforderlich ist, dürfen die Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes die Daten nach Absatz 1 Satz 1 Nummer 1, 2, 4 und 5 mit Ausnahme des Schiffsnamens, der IMO-Schiffsidentifikationsnummer, der einheitlichen europäischen Schiffsnummer und der amtlichen oder amtlich anerkannten Kennzeichen erheben, speichern und verwenden.
 
@@ -264,13 +373,31 @@ Die Generaldirektion Wasserstraßen und Schifffahrt kann die Durchführung der i
 
 (7) Die Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes dürfen die Daten nach den Absätzen 1 bis 5 zum Zwecke
 
-1. der Durchführung von Verwaltungsaufgaben nach a)diesem Gesetz, dem Seeaufgabengesetz, dem Flaggenrechtsgesetz, dem Seelotsgesetz, dem Bundeswasserstraßengesetz, dem Gefahrgutbeförderungsgesetz, dem Wasserhaushaltsgesetz, dem Verkehrsleistungsgesetz und dem Verkehrssicherstellungsgesetz,b)auf Grund der unter Buchstabe a genannten Gesetze erlassenen Rechtsverordnungen oderc)den Landeswassergesetzen oder nach auf Grund dieser Gesetze erlassenen Rechtsverordnungen diesem Gesetz, dem Seeaufgabengesetz, dem Flaggenrechtsgesetz, dem Seelotsgesetz, dem Bundeswasserstraßengesetz, dem Gefahrgutbeförderungsgesetz, dem Wasserhaushaltsgesetz, dem Verkehrsleistungsgesetz und dem Verkehrssicherstellungsgesetz, auf Grund der unter Buchstabe a genannten Gesetze erlassenen Rechtsverordnungen oder den Landeswassergesetzen oder nach auf Grund dieser Gesetze erlassenen Rechtsverordnungen
+1. der Durchführung von Verwaltungsaufgaben nach
+
+a) diesem Gesetz, dem Seeaufgabengesetz, dem Flaggenrechtsgesetz, dem Seelotsgesetz, dem Bundeswasserstraßengesetz, dem Gefahrgutbeförderungsgesetz, dem Wasserhaushaltsgesetz, dem Verkehrsleistungsgesetz und dem Verkehrssicherstellungsgesetz,
+
+b) auf Grund der unter Buchstabe a genannten Gesetze erlassenen Rechtsverordnungen oder
+
+c) den Landeswassergesetzen oder nach auf Grund dieser Gesetze erlassenen Rechtsverordnungen
+
+an das Bundesministerium für Digitales und Verkehr, die Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes, die Polizeidienststellen der Länder, die Dienststellen der Wasser- und Schifffahrtsverwaltungen der Länder, Hafenverwaltungen und nicht-öffentliche Stellen,
+
+2. der Verfolgung von Straftaten, die im Zusammenhang mit dem Schiffsverkehr oder sonst in einem auf die Schifffahrt bezogenen Zusammenhang mit Wasserfahrzeugen stehen sowie von schweren Straftaten nach § 100a Absatz 2 Strafprozessordnung, an Gerichte, Staatsanwaltschaften, das Bundeskriminalamt als Strafverfolgungsbehörde, die Polizeidienststellen der Länder, die Bundespolizei und den Zoll,
+
+3. der Durchführung von Forschungsvorhaben im Bereich der Binnenschifffahrt und der Bundeswasserstraßen in anonymisierter Form an die vom Bundesministerium für Digitales und Verkehr oder den Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes beauftragten Forschungsnehmer,
+
+4. der Durchführung der Verordnung (EU) Nr. 1177/2010 des Europäischen Parlaments und des Rates vom 24. November 2010 über die Fahrgastrechte im See- und Binnenschiffsverkehr und zur Änderung der Verordnung (EG) Nr. 2006/2004 (ABl. L 334 vom 17.12.2010, S. 1) an das Eisenbahn-Bundesamt,
+
+auf Ersuchen der jeweils zuständigen Stelle übermitteln, soweit dies im Einzelfall für die Erfüllung der in den Nummern 1 bis 4 genannten Aufgaben jeweils erforderlich ist.
 
 (8) Die Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes dürfen die Daten nach Absatz 1 Satz 1 auf Ersuchen der jeweils zuständigen Stelle an die hierfür zuständigen Organe und Einrichtungen der Europäischen Union, an über- oder zwischenstaatliche Stellen, an internationale Organisationen oder öffentliche Stellen anderer Staaten übermitteln, soweit dies
 
 1. zur Durchführung von Verwaltungsmaßnahmen auf dem Gebiet der Schifffahrt,
 
 2. zur Verfolgung von Straftaten, die im Zusammenhang mit dem Schiffsverkehr oder sonst in einem auf die Schifffahrt bezogenen Zusammenhang mit Wasserfahrzeugen stehen,
+
+durch die zuständigen Organe und Einrichtungen der Europäischen Union, über- oder zwischenstaatliche Stellen, internationale Organisationen oder öffentliche Stellen anderer Staaten im Einzelfall jeweils erforderlich ist. Der Empfänger ist darauf hinzuweisen, dass die Daten nur zu dem Zweck verarbeitet werden dürfen, zu dem sie übermittelt wurden.
 
 (9) Die Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes dürfen die zum Betrieb von staatenübergreifenden Binnenschifffahrtsinformationsdiensten erforderlichen Daten nach Absatz 1 Satz 1 an benachbarte Staaten übermitteln.
 
@@ -288,11 +415,29 @@ Die Generaldirektion Wasserstraßen und Schifffahrt kann die Durchführung der i
 
 1. zur Feststellung des Bestandes der Binnenflotte und deren Zustandes,
 
-2. für die Erteilung von Auskünften, um a)Personen in ihrer Eigenschaft als Eigentümer oder Ausrüster von Wasserfahrzeugen oderb)Daten eines Wasserfahrzeugsfestzustellen oder zu bestimmen. Personen in ihrer Eigenschaft als Eigentümer oder Ausrüster von Wasserfahrzeugen oder Daten eines Wasserfahrzeugs
+2. für die Erteilung von Auskünften, um
+
+a) Personen in ihrer Eigenschaft als Eigentümer oder Ausrüster von Wasserfahrzeugen oder
+
+b) Daten eines Wasserfahrzeugs
+
+festzustellen oder zu bestimmen.
 
 (2) Zu den in Absatz 1 genannten Zwecken können folgende Daten gespeichert werden:
 
-1. Eigentümerdaten, a)bei natürlichen Personen:Familiennamen, Geburtsnamen, Vornamen, Tage und Orte der Geburt, Anschriften, Telefon- und Telefaxnummern,b)bei juristischen Personen und Behörden:Namen oder Bezeichnungen und Anschriften des Geschäftssitzes sowie ein benannter Vertreter mit Familiennamen, Geburtsnamen, Vornamen, Tag und Ort der Geburt, Telefon- und Telefaxnummer undc)bei Vereinigungen:ein benannter Vertreter mit den Angaben nach Buchstabe a und gegebenenfalls Name der Vereinigung, und, falls ein Ausrüsterverhältnis besteht, des Ausrüsters oder des bestellten Vertreters mit den Angaben nach Buchstabe a, bei natürlichen Personen: Familiennamen, Geburtsnamen, Vornamen, Tage und Orte der Geburt, Anschriften, Telefon- und Telefaxnummern, bei juristischen Personen und Behörden: Namen oder Bezeichnungen und Anschriften des Geschäftssitzes sowie ein benannter Vertreter mit Familiennamen, Geburtsnamen, Vornamen, Tag und Ort der Geburt, Telefon- und Telefaxnummer und bei Vereinigungen: ein benannter Vertreter mit den Angaben nach Buchstabe a und gegebenenfalls Name der Vereinigung, und, falls ein Ausrüsterverhältnis besteht, des Ausrüsters oder des bestellten Vertreters mit den Angaben nach Buchstabe a,
+1. Eigentümerdaten,
+
+a) bei natürlichen Personen:
+
+Familiennamen, Geburtsnamen, Vornamen, Tage und Orte der Geburt, Anschriften, Telefon- und Telefaxnummern,
+
+b) bei juristischen Personen und Behörden:
+
+Namen oder Bezeichnungen und Anschriften des Geschäftssitzes sowie ein benannter Vertreter mit Familiennamen, Geburtsnamen, Vornamen, Tag und Ort der Geburt, Telefon- und Telefaxnummer und
+
+c) bei Vereinigungen:
+
+ein benannter Vertreter mit den Angaben nach Buchstabe a und gegebenenfalls Name der Vereinigung, und, falls ein Ausrüsterverhältnis besteht, des Ausrüsters oder des bestellten Vertreters mit den Angaben nach Buchstabe a,
 
 2. Heimatort, Art, Name und einheitliche europäische Schiffsnummer des Wasserfahrzeugs,
 
@@ -308,15 +453,29 @@ Die Generaldirektion Wasserstraßen und Schifffahrt kann die Durchführung der i
 
 (5) Die nach Absatz 2 gespeicherten personenbezogenen Daten dürfen, soweit dies erforderlich ist, zum Zwecke der
 
-1. Durchführung von Verwaltungsaufgaben a)nach diesem Gesetz, dem Gefahrgutbeförderungsgesetz und der auf Grund des Gefahrgutbeförderungsgesetzes erlassenen Rechtsverordnungen oderb)auf Grund dieses Gesetzes oder des Seeaufgabengesetzes erlassener Rechtsvorschriften oderc)auf Grund der Landeswassergesetze oder auf Grund dieser Gesetze erlassener Rechtsverordnungen oderd)auf Grund des Gesetzes zur Sicherung von Verkehrsleistungen vom 23. Juli 2004 (BGBl. I S. 1865), zuletzt geändert durch Artikel 304 der Verordnung vom 31. Oktober 2006 (BGBl. I S. 2407),an die Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes oder der Polizeidienststellen der Länder, an die obersten Dienststellen der Wasser- und Schifffahrtsverwaltungen der Länder, an die Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation und an die jeweilige deutsche Niederlassung der im Anhang VII der Anlage zur Binnenschiffsuntersuchungsordnung aufgeführten Klassifikationsgesellschaften, nach diesem Gesetz, dem Gefahrgutbeförderungsgesetz und der auf Grund des Gefahrgutbeförderungsgesetzes erlassenen Rechtsverordnungen oder auf Grund dieses Gesetzes oder des Seeaufgabengesetzes erlassener Rechtsvorschriften oder auf Grund der Landeswassergesetze oder auf Grund dieser Gesetze erlassener Rechtsverordnungen oder auf Grund des Gesetzes zur Sicherung von Verkehrsleistungen vom 23. Juli 2004 (BGBl. I S. 1865), zuletzt geändert durch Artikel 304 der Verordnung vom 31. Oktober 2006 (BGBl. I S. 2407),
+1. Durchführung von Verwaltungsaufgaben
+
+a) nach diesem Gesetz, dem Gefahrgutbeförderungsgesetz und der auf Grund des Gefahrgutbeförderungsgesetzes erlassenen Rechtsverordnungen oder
+
+b) auf Grund dieses Gesetzes oder des Seeaufgabengesetzes erlassener Rechtsvorschriften oder
+
+c) auf Grund der Landeswassergesetze oder auf Grund dieser Gesetze erlassener Rechtsverordnungen oder
+
+d) auf Grund des Gesetzes zur Sicherung von Verkehrsleistungen vom 23. Juli 2004 (BGBl. I S. 1865), zuletzt geändert durch Artikel 304 der Verordnung vom 31. Oktober 2006 (BGBl. I S. 2407),
+
+an die Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes oder der Polizeidienststellen der Länder, an die obersten Dienststellen der Wasser- und Schifffahrtsverwaltungen der Länder, an die Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation und an die jeweilige deutsche Niederlassung der im Anhang VII der Anlage zur Binnenschiffsuntersuchungsordnung aufgeführten Klassifikationsgesellschaften,
 
 2. Überprüfung von Angaben, die im Zusammenhang mit der Beantragung und Ausstellung der in Artikel 2 Absatz 3 der Revidierten Rheinschifffahrtsakte genannten Urkunde gemacht werden, an die vom Bundesministerium für Digitales und Verkehr zu bestimmende Stelle,
 
 3. Verfolgung von Straftaten, die im Zusammenhang mit dem Schiffsverkehr oder sonst im Zusammenhang mit Wasserfahrzeugen oder Dokumenten, die das Schiff, seine Ladung oder Besatzung betreffen, stehen, oder Ordnungswidrigkeiten auf dem Gebiet der Schifffahrt an Gerichte, Staatsanwaltschaften, das Bundeskriminalamt als Strafverfolgungsbehörde, die Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes und der Polizeidienststellen der Länder,
 
-4. Überprüfung von Angaben in Zusammenhang mit den Regelungen des Energiesteuergesetzes oder der auf Grund dieses Gesetzes erlassenen Rechtsverordnungen über den Bezug von steuerbegünstigten Kraftstoffen für die Schifffahrt an Dienststellen der Zollverwaltung des Bundes,
+4. Erfüllung der Aufgaben als Vermögensabschöpfungsstelle nach Artikel 5 der Richtlinie (EU) 2024/1260 in der Fassung vom 24. April 2024 an Staatsanwaltschaften und das Bundeskriminalamt,
 
-5. Durchführung der Marktbeobachtung nach § 14 des Güterkraftverkehrsgesetzes an das Bundesamt für Logistik und Mobilität
+5. Überprüfung von Angaben in Zusammenhang mit den Regelungen des Energiesteuergesetzes oder der auf Grund dieses Gesetzes erlassenen Rechtsverordnungen über den Bezug von steuerbegünstigten Kraftstoffen für die Schifffahrt an Dienststellen der Zollverwaltung des Bundes,
+
+6. Durchführung der Marktbeobachtung nach § 14 des Güterkraftverkehrsgesetzes an das Bundesamt für Logistik und Mobilität
+
+übermittelt werden.
 
 (6) Die nach Absatz 2 gespeicherten personenbezogenen Daten dürfen übermittelt werden an die hierfür zuständigen Stellen anderer Staaten oder der Europäischen Union sowie an über- oder zwischenstaatliche Stellen oder an internationale Organisationen, soweit dies
 
@@ -325,6 +484,8 @@ Die Generaldirektion Wasserstraßen und Schifffahrt kann die Durchführung der i
 2. zur Verfolgung von Zuwiderhandlungen gegen Vorschriften auf dem Gebiet der Schifffahrt oder
 
 3. zur Verfolgung von Straftaten, die im Zusammenhang mit dem Schiffsverkehr oder sonst mit Wasserfahrzeugen oder Dokumenten, die das Schiff, seine Ladung oder Besatzung betreffen, stehen,
+
+erforderlich ist. Der Empfänger ist darauf hinzuweisen, dass die Daten nur zu dem Zweck verarbeitet werden dürfen, zu dem sie übermittelt worden sind. Die Übermittlung von personenbezogenen Daten ist auch dann, wenn beim Empfänger ein angemessener Datenschutzstandard nicht gewährleistet ist, zulässig, soweit sie zur Abwehr von erheblichen Gefahren für die Sicherheit des Schiffsverkehrs oder bei begründetem Verdacht für die Verhinderung oder Verfolgung von Straftaten nach dem Kriegswaffenkontrollgesetz oder dem Betäubungsmittelgesetz, die jeweils mit Freiheitsstrafe nicht unter einem Jahr bedroht sind, erforderlich ist.
 
 (7) Die Generaldirektion Wasserstraßen und Schifffahrt übermittelt
 
@@ -336,6 +497,8 @@ Die Generaldirektion Wasserstraßen und Schifffahrt kann die Durchführung der i
 
 4. alle Änderungen der genannten Daten
 
+in automatisierter Form an die Europäische Kommission zur Einstellung in die dort geführte elektronische Schiffsdatenbank. Satz 1 gilt entsprechend, soweit die Europäische Kommission eine dritte Stelle mit der Führung der elektronischen Schiffsdatenbank beauftragt.
+
 (8) Die nach Absatz 2 gespeicherten personenbezogenen Daten sind zu löschen, soweit sie für die Aufgaben nach Absatz 1 nicht mehr erforderlich sind, spätestens jedoch fünf Jahre, nachdem das Wasserfahrzeug entweder untergegangen und als endgültig verloren anzusehen oder nachdem es ausbesserungsunfähig geworden ist.
 
 ### § 10 — Amtliche Mitteilung
@@ -345,6 +508,8 @@ Die Amtsgerichte, bei denen ein Binnenschiffsregister geführt wird, teilen Tats
 1. nach den §§ 12 und 17 Absatz 1 und 4 der Schiffsregisterordnung zum Binnenschiffsregister angemeldet werden,
 
 2. nach § 4 Absatz 3 der Schiffsregisterordnung angegeben werden,
+
+der Datei führenden Stelle nach § 9 Absatz 1 mit.
 
 ### § 11 — Ordnungswidrigkeitendatei
 
@@ -374,15 +539,25 @@ Die Amtsgerichte, bei denen ein Binnenschiffsregister geführt wird, teilen Tats
 
 2. Verfahren von besonderer Bedeutung nach Absatz 7 und die dabei einzuhaltenden Löschungsfristen
 
+zu bestimmen.
+
 (4) Die nach Absatz 2 gespeicherten personenbezogenen Daten dürfen, soweit dies erforderlich ist, zum Zwecke der
 
-1. Durchführung von Verwaltungsaufgaben a)nach diesem Gesetz, dem Gefahrgutbeförderungsgesetz sowie dazu erlassener Rechtsverordnungen oderb)auf Grund dieses Gesetzes oder des Seeaufgabengesetzes erlassener Rechtsvorschriftenan Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes und der Polizeidienststellen der Länder sowie an die Bundeskasse, nach diesem Gesetz, dem Gefahrgutbeförderungsgesetz sowie dazu erlassener Rechtsverordnungen oder auf Grund dieses Gesetzes oder des Seeaufgabengesetzes erlassener Rechtsvorschriften
+1. Durchführung von Verwaltungsaufgaben
+
+a) nach diesem Gesetz, dem Gefahrgutbeförderungsgesetz sowie dazu erlassener Rechtsverordnungen oder
+
+b) auf Grund dieses Gesetzes oder des Seeaufgabengesetzes erlassener Rechtsvorschriften
+
+an Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes und der Polizeidienststellen der Länder sowie an die Bundeskasse,
 
 2. Verfolgung von Straftaten, die im Zusammenhang mit dem Schiffsverkehr oder sonst im Zusammenhang mit Wasserfahrzeugen oder Dokumenten, die das Schiff, seine Ladung oder Besatzung betreffen, stehen, oder von Ordnungswidrigkeiten auf dem Gebiet der Schifffahrt an Gerichte, Staatsanwaltschaften, Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes und Polizeidienststellen der Länder,
 
 3. Vollstreckung von Bußgeldbescheiden oder von Anordnungen der Einziehung des Wertes von Taterträgen im Sinne des § 29a des Gesetzes über Ordnungswidrigkeiten an Gerichte, Staatsanwaltschaften und Hauptzollämter oder
 
 4. Auswertung von Schiffsunfällen an Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes
+
+übermittelt werden.
 
 (5) Die nach Absatz 2 gespeicherten personenbezogenen Daten dürfen an die hierfür zuständigen Stellen anderer Staaten übermittelt werden, soweit dies
 
@@ -394,6 +569,8 @@ Die Amtsgerichte, bei denen ein Binnenschiffsregister geführt wird, teilen Tats
 
 4. zur Verfolgung von Straftaten, die im Zusammenhang mit dem Schiffsverkehr oder sonst im Zusammenhang mit Wasserfahrzeugen oder Dokumenten, die das Schiff, seine Ladung oder Besatzung betreffen, stehen,
 
+erforderlich ist. Der Empfänger ist darauf hinzuweisen, dass die Daten nur zu dem Zweck verarbeitet werden dürfen, zu dem sie übermittelt worden sind. Die Übermittlung von personenbezogenen Daten ist auch dann, wenn beim Empfänger ein angemessener Datenschutzstandard nicht gewährleistet ist, zulässig, soweit sie zur Abwehr von erheblichen Gefahren für die Sicherheit des Schiffsverkehrs oder bei begründetem Verdacht für die Verhinderung oder Verfolgung von Straftaten nach dem Kriegswaffenkontrollgesetz in der Fassung der Bekanntmachung vom 22. November 1980 (BGBl. I S. 2506), zuletzt geändert durch Artikel 10 des Gesetzes vom 28. Oktober 1994 (BGBl. I S. 3186), in der jeweils geltenden Fassung, oder dem Betäubungsmittelgesetz, die jeweils mit Freiheitsstrafe nicht unter einem Jahr bedroht sind oder für die Entscheidung über die Entziehung einer Erlaubnis nach diesem Gesetz erforderlich ist.
+
 (6) Die nach Absatz 2 gespeicherten personenbezogenen Daten dürfen auch übermittelt werden, wenn der Empfänger unter Angabe der Personalien der betroffenen Person glaubhaft darlegt, dass
 
 1. er die Daten zur Geltendmachung, Sicherung oder Vollstreckung oder zur Befriedigung oder Abwehr von Rechtsansprüchen im Zusammenhang mit der Teilnahme am Schiffsverkehr oder zur Erhebung einer Privatklage wegen im Schiffsverkehr begangener Ordnungswidrigkeiten oder Straftaten benötigt,
@@ -401,6 +578,8 @@ Die Amtsgerichte, bei denen ein Binnenschiffsregister geführt wird, teilen Tats
 2. ihm ohne Kenntnis der Daten die Geltendmachung, Sicherung oder Vollstreckung oder die Befriedigung oder Abwehr des Rechtsanspruchs oder die Erhebung der Privatklage nicht möglich ist und
 
 3. er die Daten auf andere Weise nicht oder nur mit unverhältnismäßigem Aufwand erlangen kann.
+
+Die Übermittlung ist nur zulässig, wenn die betroffene Person kein überwiegendes schutzwürdiges Interesse an dem Ausschluss der Übermittlung hat. Der Empfänger ist darauf hinzuweisen, dass die Daten nur zu dem Zweck verarbeitet werden dürfen, zu dem sie übermittelt worden sind.
 
 (7) Die nach Absatz 2 gespeicherten personenbezogenen Daten sind zu löschen, soweit sie für die Aufgaben nach Absatz 1 nicht mehr erforderlich sind, spätestens jedoch nach dem Ende der Vollstreckungsverjährung, soweit nicht bei Verfahren von besonderer Bedeutung eine längere Frist erforderlich ist.
 
@@ -412,25 +591,45 @@ Die Amtsgerichte, bei denen ein Binnenschiffsregister geführt wird, teilen Tats
 
 1. Zuteilung von Kennzeichen,
 
-2. Erteilung von Auskünften, um a)Personen in ihrer Eigenschaft als Eigentümer von Kleinfahrzeugen oderb)Identitätsmerkmale von Kleinfahrzeugenfestzustellen oder zu bestimmen. Personen in ihrer Eigenschaft als Eigentümer von Kleinfahrzeugen oder Identitätsmerkmale von Kleinfahrzeugen
+2. Erteilung von Auskünften, um
+
+a) Personen in ihrer Eigenschaft als Eigentümer von Kleinfahrzeugen oder
+
+b) Identitätsmerkmale von Kleinfahrzeugen
+
+festzustellen oder zu bestimmen.
 
 (2) Zu den in Absatz 1 genannten Zwecken können folgende Daten gespeichert werden:
 
 1. das zugeteilte Kennzeichen,
 
-2. Eigentümerdaten, a)bei natürlichen Personen:Familiennamen, Geburtsnamen, Vornamen, Tage und Orte der Geburt, Anschriften,b)bei juristischen Personen und Behörden:Namen oder Bezeichnungen und Anschriften des Geschäftssitzes sowie ein benannter Vertreter mit Familiennamen, Geburtsnamen, Vornamen, Tag und Ort der Geburt undc)bei Vereinigungen:ein benannter Vertreter mit den Angaben nach Buchstabe a und Name der Vereinigung, bei natürlichen Personen: Familiennamen, Geburtsnamen, Vornamen, Tage und Orte der Geburt, Anschriften, bei juristischen Personen und Behörden: Namen oder Bezeichnungen und Anschriften des Geschäftssitzes sowie ein benannter Vertreter mit Familiennamen, Geburtsnamen, Vornamen, Tag und Ort der Geburt und bei Vereinigungen: ein benannter Vertreter mit den Angaben nach Buchstabe a und Name der Vereinigung,
+2. Eigentümerdaten,
+
+a) bei natürlichen Personen:
+
+Familiennamen, Geburtsnamen, Vornamen, Tage und Orte der Geburt, Anschriften,
+
+b) bei juristischen Personen und Behörden:
+
+Namen oder Bezeichnungen und Anschriften des Geschäftssitzes sowie ein benannter Vertreter mit Familiennamen, Geburtsnamen, Vornamen, Tag und Ort der Geburt und
+
+c) bei Vereinigungen:
+
+ein benannter Vertreter mit den Angaben nach Buchstabe a und Name der Vereinigung,
 
 3. Beschaffenheit und Identitätsmerkmale des Kleinfahrzeugs (Fahrzeugdaten) und bei vermieteten Kleinfahrzeugen, soweit erforderlich, zusätzliche Merkmale.
 
 (3) Das Bundesministerium für Digitales und Verkehr wird ermächtigt, durch Rechtsverordnung das Nähere über Art und Umfang der zu speichernden Daten nach Absatz 2 zu bestimmen.
 
-(4) Die nach Absatz 2 gespeicherten personenbezogenen Daten dürfen, soweit dies erforderlich ist, zum Zwecke der
+(4) Die nach Absatz 2 gespeicherten personenbezogenen Daten dürfen, soweit dies erforderlich ist, übermittelt werden zum Zwecke der
 
 1. Durchführung von Verwaltungsaufgaben nach diesem Gesetz oder auf Grund dieses Gesetzes oder des Seeaufgabengesetzes erlassener Rechtsvorschriften an Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes oder an andere mit Aufgaben der Kennzeichnung betraute Stellen,
 
-2. Verfolgung von Straftaten, die im Zusammenhang mit dem Schiffsverkehr stehen, der Vollstreckung oder des Vollzuges von Maßnahmen im Sinne des § 11 Absatz 1 Nummer 8 des Strafgesetzbuches an Gerichte, Staatsanwaltschaften und das Bundeskriminalamt als Strafverfolgungsbehörde, oder
+2. Verfolgung von Straftaten, die im Zusammenhang mit dem Schiffsverkehr stehen, der Vollstreckung oder des Vollzuges von Maßnahmen im Sinne des § 11 Absatz 1 Nummer 8 des Strafgesetzbuches an Gerichte, Staatsanwaltschaften und das Bundeskriminalamt als Strafverfolgungsbehörde,
 
-3. Verfolgung von Ordnungswidrigkeiten auf dem Gebiet der Schifffahrt an Gerichte und Staatsanwaltschaften übermittelt werden.
+3. Erfüllung der Aufgaben als Vermögensabschöpfungsstelle nach Artikel 5 der Richtlinie (EU) 2024/1260 in der Fassung vom 24. April 2024 an Staatsanwaltschaften und das Bundeskriminalamt,
+
+4. Verfolgung von Ordnungswidrigkeiten auf dem Gebiet der Schifffahrt an Gerichte und Staatsanwaltschaften.
 
 (5) Die Wasserstraßen- und Schifffahrtsämter übermitteln in regelmäßigen Abständen, mindestens jedoch alle drei Monate, die nach Absatz 2 gespeicherten Daten an das beim Präsidium der Wasserschutzpolizei Nordrhein-Westfalen zu führende Verzeichnis zur Durchführung schifffahrts- oder hafenpolizeilicher Vollzugsaufgaben.
 
@@ -442,6 +641,8 @@ Die Amtsgerichte, bei denen ein Binnenschiffsregister geführt wird, teilen Tats
 
 3. zur Verfolgung von Straftaten, die im Zusammenhang mit dem Schiffsverkehr stehen,
 
+erforderlich ist. Der Empfänger ist darauf hinzuweisen, dass die Daten nur zu dem Zweck verarbeitet werden dürfen, zu dem sie übermittelt worden sind. Die Übermittlung von personenbezogenen Daten ist auch dann, wenn beim Empfänger ein angemessener Datenschutzstandard nicht gewährleistet ist, zulässig, soweit sie zur Abwehr von erheblichen Gefahren für die Sicherheit des Schiffsverkehrs oder bei begründetem Verdacht für die Verhinderung oder Verfolgung von Straftaten nach dem Strafgesetzbuch oder nach dem Kriegswaffenkontrollgesetz oder dem Betäubungsmittelgesetz, die jeweils mit Freiheitsstrafe nicht unter einem Jahr bedroht sind, erforderlich ist.
+
 (7) Die nach Absatz 2 gespeicherten personenbezogenen Daten dürfen auch übermittelt werden, wenn der Empfänger unter Angabe der Personalien der betroffenen Person glaubhaft darlegt, dass
 
 1. er die Daten zur Geltendmachung, Sicherung oder Vollstreckung oder zur Befriedigung oder Abwehr von Rechtsansprüchen im Zusammenhang mit der Teilnahme am Schiffsverkehr oder zur Erhebung einer Privatklage wegen im Schiffsverkehr begangener Ordnungswidrigkeiten oder Straftaten benötigt,
@@ -449,6 +650,8 @@ Die Amtsgerichte, bei denen ein Binnenschiffsregister geführt wird, teilen Tats
 2. ihm ohne Kenntnis der Daten die Geltendmachung, Sicherung oder Vollstreckung oder die Befriedigung oder Abwehr des Rechtsanspruchs oder die Erhebung der Privatklage nicht möglich ist und
 
 3. er die Daten auf andere Weise nicht oder nur mit unverhältnismäßigem Aufwand erlangen kann.
+
+Die Übermittlung ist nur zulässig, wenn die betroffene Person kein überwiegendes schutzwürdiges Interesse an dem Ausschluss der Übermittlung hat. Der Empfänger ist darauf hinzuweisen, dass die Daten nur zu dem Zweck verarbeitet werden dürfen, zu dem sie übermittelt worden sind.
 
 (8) Die nach Absatz 2 gespeicherten personenbezogenen Daten sind zu löschen, soweit sie für die Aufgaben nach Absatz 1 nicht mehr erforderlich sind, spätestens jedoch zwei Jahre, nachdem das Kleinfahrzeug abgemeldet worden ist.
 
@@ -488,13 +691,21 @@ Die Amtsgerichte, bei denen ein Binnenschiffsregister geführt wird, teilen Tats
 
 (5) Die nach Absatz 2 gespeicherten personenbezogenen Daten dürfen zum Zwecke der
 
-1. Durchführung von Verwaltungsaufgaben a)nach diesem Gesetz oder auf Grund dieses Gesetzes oder des Seeaufgabengesetzes erlassener Rechtsvorschriften oderb)auf Grund der Landeswassergesetze oder auf Grund dieser Gesetze erlassener Rechtsverordnungen,einschließlich der Feststellung der Tauglichkeit, Zuverlässigkeit und Befähigung einer Person, an Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes, Polizeidienststellen der Länder, die Dienststellen der Wasser- und Schifffahrtsverwaltungen der Länder, die mit der Abnahme von Prüfungen in der Binnenschifffahrt Beauftragten und die nach § 3a beliehenen Dritten, nach diesem Gesetz oder auf Grund dieses Gesetzes oder des Seeaufgabengesetzes erlassener Rechtsvorschriften oder auf Grund der Landeswassergesetze oder auf Grund dieser Gesetze erlassener Rechtsverordnungen,
+1. Durchführung von Verwaltungsaufgaben
+
+a) nach diesem Gesetz oder auf Grund dieses Gesetzes oder des Seeaufgabengesetzes erlassener Rechtsvorschriften oder
+
+b) auf Grund der Landeswassergesetze oder auf Grund dieser Gesetze erlassener Rechtsverordnungen,
+
+einschließlich der Feststellung der Tauglichkeit, Zuverlässigkeit und Befähigung einer Person, an Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes, Polizeidienststellen der Länder, die Dienststellen der Wasser- und Schifffahrtsverwaltungen der Länder, die mit der Abnahme von Prüfungen in der Binnenschifffahrt Beauftragten und die nach § 3a beliehenen Dritten,
 
 2. Verfolgung von Straftaten, die im Zusammenhang mit dem Schiffsverkehr stehen, an Gerichte, Staatsanwaltschaften, das Bundeskriminalamt als Strafverfolgungsbehörde und die Polizeidienststellen der Länder,
 
 3. Verfolgung von Ordnungswidrigkeiten auf dem Gebiet der Schifffahrt an Gerichte, Staatsanwaltschaften, Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes und die Polizeidienststellen der Länder oder
 
 4. Vollstreckung einer Anordnung über das Ruhen von Fahrerlaubnissen, Patenten, Befähigungszeugnissen und sonstigen Befähigungsnachweisen, ihre Entziehung, ihre Rücknahme, ihren Widerruf oder ihr Ruhen an Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes und die Polizeidienststellen der Länder
+
+übermittelt werden, soweit dies im Einzelfall zur Erfüllung der in den Nummern 1 bis 4 genannten Aufgaben jeweils erforderlich ist.
 
 (6) Die nach Absatz 2 gespeicherten personenbezogenen Daten dürfen von der Generaldirektion Wasserstraßen und Schifffahrt in automatisierter Form an die Europäische Kommission zur Einstellung in die von ihr geführte elektronische Datenbank für Befähigungsnachweise und Schifferdienstbücher übermittelt werden. Dies gilt nicht, soweit es sich um Daten über Sportbootführerscheine handelt. Die Generaldirektion Wasserstraßen und Schifffahrt darf die in der Datenbank nach Satz 1 gespeicherten personenbezogenen Daten zum Zwecke der Durchführung von Verwaltungsaufgaben nach diesem Gesetz oder auf Grund dieses Gesetzes oder des Seeaufgabengesetzes erlassener Rechtsvorschriften erheben, speichern und übermitteln.
 
@@ -505,6 +716,8 @@ Die Amtsgerichte, bei denen ein Binnenschiffsregister geführt wird, teilen Tats
 2. zur Verfolgung von Zuwiderhandlungen gegen Rechtsvorschriften auf dem Gebiet der Schifffahrt oder
 
 3. zur Verfolgung von Straftaten nach Maßgabe der Vorschriften für die internationale Rechtshilfe in Strafsachen.
+
+Der Empfänger ist darauf hinzuweisen, dass die Daten nur zu dem Zweck verwendet werden dürfen, zu dem sie übermittelt worden sind.
 
 (8) Die nach Absatz 2 gespeicherten personenbezogenen Daten sind unverzüglich zu löschen, sobald sie für die Aufgaben nach Absatz 1 nicht mehr erforderlich sind, spätestens jedoch,
 

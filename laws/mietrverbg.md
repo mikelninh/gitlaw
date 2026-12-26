@@ -22,11 +22,15 @@ b) die anderweitige Verwendung von Wohnraum, der nach dem 31. Mai 1990 unter wes
 
 (2) Die Genehmigung kann auch befristet, bedingt oder unter Auflagen erteilt werden. Ist die Wirksamkeit der Genehmigung erloschen, so ist der Raum wieder als Wohnraum zu behandeln.
 
+> Art. 6 § 1 Abs. 1 Satz 1: Nach Maßgabe des Entscheidungssatzes mit dem GG vereinbar, BVerfGE 4.2.1975 I 699 - 2 BvL 5/74 -
+
 ### § 2
 
 (1) Ordnungswidrig handelt, wer ohne die erforderliche Genehmigung Wohnraum für andere als Wohnzwecke im Sinne des § 1 Abs. 1 verwendet oder überläßt.
 
 (2) Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu fünfzigtausend Euro geahndet werden.
+
+> Art. 6 § 2: Nach Maßgabe des Entscheidungssatzes mit dem GG vereinbar, BVerfGE 4.2.1975 I 699 - 2 BvL 5/74 -
 
 ### § 3
 

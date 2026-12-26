@@ -3,6 +3,7 @@
 **Abkürzung:** ÜblG 6
 **Ausfertigungsdatum:** 1990-09-25
 **Stand:** Zuletzt geändert durch Art. 1 V v. 31.10.2006 I 2407
+**Hinweis:** G in Kraft gem. § 5 iVm Bek. v. 3.10.1990 I 2153 mWv 3.10.1990
 
 ---
 
@@ -52,7 +53,27 @@ Folgendes Bundesrecht findet in Berlin (West) weiterhin keine Anwendung:
 
 5. NATO-Truppenstatut vom 19. Juni 1951 nebst zugehörigem Vertragsgesetz vom 18. August 1961 (BGBl. 1961 II S. 1183, 1190),
 
-6. Zusatzvereinbarungen zum NATO-Truppenstatut:a)Zusatzabkommen zu dem Abkommen zwischen den Parteien des Nordatlantikvertrages über die Rechtsstellung ihrer Truppen hinsichtlich der in der Bundesrepublik Deutschland stationierten ausländischen Truppen vom 3. August 1959 nebst zugehörigem Vertragsgesetz vom 18. August 1961 (BGBl. 1961 II S. 1183, 1218) in der Fassung vom 21. Oktober 1971 (BGBl. 1973 II S. 1022), b)Unterzeichnungsprotokoll zum Zusatzabkommen vom 3. August 1959 nebst zugehörigem Vertragsgesetz vom 18. August 1961 (BGBl. 1961 II S. 1183, 1313) in der Fassung vom 18. Mai 1981 (BGBl. 1982 II S. 531), c)Abkommen zu Artikel 45 Absatz 5 des Zusatzabkommens zu dem Abkommen zwischen den Parteien des Nordatlantikvertrages über die Rechtsstellung ihrer Truppen hinsichtlich der in der Bundesrepublik Deutschland stationierten ausländischen Truppen vom 3. August 1959 nebst zugehörigem Vertragsgesetz vom 18. August 1961 (BGBl. 1961 II S. 1183, 1355), d)Abkommen zwischen der Bundesrepublik Deutschland, Kanada und dem Vereinigten Königreich von Großbritannien und Nordirland über die Durchführung von Manövern und anderen Übungen im Raume Soltau - Lüneburg vom 3. August 1959 nebst zugehörigem Vertragsgesetz vom 18. August 1961 (BGBl. 1961 II S. 1183, 1362) in der Fassung vom 12. Mai 1970 (BGBl. 1971 II S. 1078), e)Abkommen zwischen der Bundesrepublik Deutschland und dem Königreich Belgien über die Beilegung von Streitigkeiten bei Direktbeschaffungen vom 3. August 1959 nebst zugehörigem Vertragsgesetz vom 18. August 1961 (BGBl. 1961 II S. 1183, 1368), f)Abkommen zwischen der Bundesrepublik Deutschland und Kanada über die Beilegung von Streitigkeiten bei Direktbeschaffungen vom 3. August 1959 nebst zugehörigem Vertragsgesetz vom 18. August 1961 (BGBl. 1961 II S. 1183, 1371), g)Abkommen zwischen der Bundesrepublik Deutschland und der Französischen Republik über die Beilegung von Streitigkeiten bei Direktbeschaffungen vom 3. August 1959 nebst zugehörigem Vertragsgesetz vom 18. August 1961 (BGBl. 1961 II S. 1183, 1374), h)Abkommen zwischen der Bundesrepublik Deutschland und dem Vereinigten Königreich von Großbritannien und Nordirland über die Beilegung von Streitigkeiten bei Direktbeschaffungen vom 3. August 1959 nebst zugehörigem Vertragsgesetz vom 18. August 1961 (BGBl. 1961 II S. 1183, 1377), i)Abkommen zwischen der Bundesrepublik Deutschland und den Vereinigten Staaten von Amerika über die Beilegung von Streitigkeiten bei Direktbeschaffungen vom 3. August 1959 nebst zugehörigem Vertragsgesetz vom 18. August 1961 (BGBl. 1961 II S. 1183, 1382) j)Abkommen zwischen der Bundesrepublik Deutschland und den Vereinigten Staaten von Amerika über die Rechtsstellung von Urlaubern vom 3. August 1959 nebst zugehörigem Vertragsgesetz vom 18. August 1961 (BGBl. 1961 II S. 1183, 1385), Zusatzabkommen zu dem Abkommen zwischen den Parteien des Nordatlantikvertrages über die Rechtsstellung ihrer Truppen hinsichtlich der in der Bundesrepublik Deutschland stationierten ausländischen Truppen vom 3. August 1959 nebst zugehörigem Vertragsgesetz vom 18. August 1961 (BGBl. 1961 II S. 1183, 1218) in der Fassung vom 21. Oktober 1971 (BGBl. 1973 II S. 1022), Unterzeichnungsprotokoll zum Zusatzabkommen vom 3. August 1959 nebst zugehörigem Vertragsgesetz vom 18. August 1961 (BGBl. 1961 II S. 1183, 1313) in der Fassung vom 18. Mai 1981 (BGBl. 1982 II S. 531), Abkommen zu Artikel 45 Absatz 5 des Zusatzabkommens zu dem Abkommen zwischen den Parteien des Nordatlantikvertrages über die Rechtsstellung ihrer Truppen hinsichtlich der in der Bundesrepublik Deutschland stationierten ausländischen Truppen vom 3. August 1959 nebst zugehörigem Vertragsgesetz vom 18. August 1961 (BGBl. 1961 II S. 1183, 1355), Abkommen zwischen der Bundesrepublik Deutschland, Kanada und dem Vereinigten Königreich von Großbritannien und Nordirland über die Durchführung von Manövern und anderen Übungen im Raume Soltau - Lüneburg vom 3. August 1959 nebst zugehörigem Vertragsgesetz vom 18. August 1961 (BGBl. 1961 II S. 1183, 1362) in der Fassung vom 12. Mai 1970 (BGBl. 1971 II S. 1078), Abkommen zwischen der Bundesrepublik Deutschland und dem Königreich Belgien über die Beilegung von Streitigkeiten bei Direktbeschaffungen vom 3. August 1959 nebst zugehörigem Vertragsgesetz vom 18. August 1961 (BGBl. 1961 II S. 1183, 1368), Abkommen zwischen der Bundesrepublik Deutschland und Kanada über die Beilegung von Streitigkeiten bei Direktbeschaffungen vom 3. August 1959 nebst zugehörigem Vertragsgesetz vom 18. August 1961 (BGBl. 1961 II S. 1183, 1371), Abkommen zwischen der Bundesrepublik Deutschland und der Französischen Republik über die Beilegung von Streitigkeiten bei Direktbeschaffungen vom 3. August 1959 nebst zugehörigem Vertragsgesetz vom 18. August 1961 (BGBl. 1961 II S. 1183, 1374), Abkommen zwischen der Bundesrepublik Deutschland und dem Vereinigten Königreich von Großbritannien und Nordirland über die Beilegung von Streitigkeiten bei Direktbeschaffungen vom 3. August 1959 nebst zugehörigem Vertragsgesetz vom 18. August 1961 (BGBl. 1961 II S. 1183, 1377), Abkommen zwischen der Bundesrepublik Deutschland und den Vereinigten Staaten von Amerika über die Beilegung von Streitigkeiten bei Direktbeschaffungen vom 3. August 1959 nebst zugehörigem Vertragsgesetz vom 18. August 1961 (BGBl. 1961 II S. 1183, 1382) Abkommen zwischen der Bundesrepublik Deutschland und den Vereinigten Staaten von Amerika über die Rechtsstellung von Urlaubern vom 3. August 1959 nebst zugehörigem Vertragsgesetz vom 18. August 1961 (BGBl. 1961 II S. 1183, 1385),
+6. Zusatzvereinbarungen zum NATO-Truppenstatut:
+
+a) Zusatzabkommen zu dem Abkommen zwischen den Parteien des Nordatlantikvertrages über die Rechtsstellung ihrer Truppen hinsichtlich der in der Bundesrepublik Deutschland stationierten ausländischen Truppen vom 3. August 1959 nebst zugehörigem Vertragsgesetz vom 18. August 1961 (BGBl. 1961 II S. 1183, 1218) in der Fassung vom 21. Oktober 1971 (BGBl. 1973 II S. 1022),
+
+b) Unterzeichnungsprotokoll zum Zusatzabkommen vom 3. August 1959 nebst zugehörigem Vertragsgesetz vom 18. August 1961 (BGBl. 1961 II S. 1183, 1313) in der Fassung vom 18. Mai 1981 (BGBl. 1982 II S. 531),
+
+c) Abkommen zu Artikel 45 Absatz 5 des Zusatzabkommens zu dem Abkommen zwischen den Parteien des Nordatlantikvertrages über die Rechtsstellung ihrer Truppen hinsichtlich der in der Bundesrepublik Deutschland stationierten ausländischen Truppen vom 3. August 1959 nebst zugehörigem Vertragsgesetz vom 18. August 1961 (BGBl. 1961 II S. 1183, 1355),
+
+d) Abkommen zwischen der Bundesrepublik Deutschland, Kanada und dem Vereinigten Königreich von Großbritannien und Nordirland über die Durchführung von Manövern und anderen Übungen im Raume Soltau - Lüneburg vom 3. August 1959 nebst zugehörigem Vertragsgesetz vom 18. August 1961 (BGBl. 1961 II S. 1183, 1362) in der Fassung vom 12. Mai 1970 (BGBl. 1971 II S. 1078),
+
+e) Abkommen zwischen der Bundesrepublik Deutschland und dem Königreich Belgien über die Beilegung von Streitigkeiten bei Direktbeschaffungen vom 3. August 1959 nebst zugehörigem Vertragsgesetz vom 18. August 1961 (BGBl. 1961 II S. 1183, 1368),
+
+f) Abkommen zwischen der Bundesrepublik Deutschland und Kanada über die Beilegung von Streitigkeiten bei Direktbeschaffungen vom 3. August 1959 nebst zugehörigem Vertragsgesetz vom 18. August 1961 (BGBl. 1961 II S. 1183, 1371),
+
+g) Abkommen zwischen der Bundesrepublik Deutschland und der Französischen Republik über die Beilegung von Streitigkeiten bei Direktbeschaffungen vom 3. August 1959 nebst zugehörigem Vertragsgesetz vom 18. August 1961 (BGBl. 1961 II S. 1183, 1374),
+
+h) Abkommen zwischen der Bundesrepublik Deutschland und dem Vereinigten Königreich von Großbritannien und Nordirland über die Beilegung von Streitigkeiten bei Direktbeschaffungen vom 3. August 1959 nebst zugehörigem Vertragsgesetz vom 18. August 1961 (BGBl. 1961 II S. 1183, 1377),
+
+i) Abkommen zwischen der Bundesrepublik Deutschland und den Vereinigten Staaten von Amerika über die Beilegung von Streitigkeiten bei Direktbeschaffungen vom 3. August 1959 nebst zugehörigem Vertragsgesetz vom 18. August 1961 (BGBl. 1961 II S. 1183, 1382)
+
+j) Abkommen zwischen der Bundesrepublik Deutschland und den Vereinigten Staaten von Amerika über die Rechtsstellung von Urlaubern vom 3. August 1959 nebst zugehörigem Vertragsgesetz vom 18. August 1961 (BGBl. 1961 II S. 1183, 1385),
 
 7. Protokoll über die Rechtsstellung der auf Grund des Nordatlantikvertrages errichteten internationalen militärischen Hauptquartiere vom 28. August 1952 nebst zugehörigem Vertragsgesetz vom 17. Oktober 1969 (BGBl. 1969 II S. 1997, 2000),
 
@@ -64,11 +85,29 @@ Folgendes Bundesrecht findet in Berlin (West) weiterhin keine Anwendung:
 
 ### § 4 — Außerkrafttretende Sondervorschriften
 
-(1) Mit dem Inkrafttreten dieses Gesetzes treten außer Kraft:
+(1) Mit dem Inkrafttreten dieses Gesetzes treten außer Kraft: 1.
 
 2. bis 4.
 
+5.
+
+6. Verordnung des Berliner Senats zur Durchführung des Reichswaffengesetzes vom 21. September 1956 (GVBl. S. 1064), geändert durch Verordnung vom 4. April 1962 (GVBl. S. 316),
+
+7.
+
+8. Verordnung des Berliner Senats zur Durchführung des Beschußgesetzes vom 9. November 1983 (GVBl. S. 1494),
+
+9. bis 11.
+
+12.
+
+13. und 14.
+
+(2) Mit dem Inkrafttreten dieses Gesetzes tritt das Gesetz zur Regelung der Rechtsverhältnisse der in einzelnen Verwaltungszweigen des Landes Berlin beschäftigten Personen in der im Bundesgesetzblatt Teil III, Gliederungsnummer 2030-4, veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel II § 4 des Gesetzes vom 20. Juli 1967 (BGBl. I S. 725), außer Kraft. Die durch dieses Gesetz erfaßten Rechtsverhältnisse der Beamten, Angestellten und Arbeiter sowie die öffentlich-rechtlichen Amtsverhältnisse des Präsidenten und Vizepräsidenten der Landespostdirektion Berlin werden mit dem Bund fortgesetzt. § 9 Abs. 2 Satz 1 des Finanzverwaltungsgesetzes vom 30. August 1971 (BGBl. I S. 1426, 1427), das zuletzt durch Artikel 4 des Gesetzes vom 19. Dezember 1985 (BGBl. I S. 2436) geändert worden ist, bleibt unberührt. Für die Arbeitnehmer gelten die bei Inkrafttreten dieses Gesetzes maßgebenden Tarifverträge weiter, bis sie durch andere Tarifverträge ersetzt oder aufgehoben werden. Entsprechendes gilt für Arbeitnehmer, die bei Weitergeltung des Gesetzes im bisherigen räumlichen Geltungsbereich hiervon erfaßt worden wären.
+
 (3) bis (5)
+
+> § 4 Abs. 1 Nr. 6 Kursivdruck: Betr. Landesrecht § 4 Abs. 1 Nr. 8 Kursivdruck: Betr. Landesrecht § 4 Abs. 2 Satz 1 Kursivdruck: Aufhebungsvorschrift
 
 ### § 5 — Inkrafttreten
 

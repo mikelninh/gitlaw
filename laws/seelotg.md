@@ -2,7 +2,8 @@
 
 **Abkürzung:** SeelotG
 **Ausfertigungsdatum:** 1954-10-13
-**Stand:** Neugefasst durch Bek. v. 13.9.1984 I 1213;
+**Stand:** zuletzt geändert durch Art. 72 Abs. 6 G v. 23.10.2024 I Nr. 323
+**Hinweis:** Neugefasst durch Bek. v. 13.9.1984 I 1213;; Änderung durch Art. 1 G v. 11.11.2026 I Nr. 339 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet; Änderung durch Art. 2 G v. 11.11.2026 I Nr. 339 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 
 ---
 
@@ -28,19 +29,39 @@ Seelotsreviere sind Fahrtstrecken und Seegebiete, für die zur Sicherheit der Sc
 
 (3) Das Bundesministerium für Verkehr und digitale Infrastruktur wird ermächtigt, durch Rechtsverordnung Behörden der Wasserstraßen- und Schifffahrtsverwaltung des Bundes als Aufsichtsbehörden zu bestimmen.
 
-### § 4
+### § 4 — Verordnungsermächtigung
 
-Das Bundesministerium für Verkehr und digitale Infrastruktur wird ermächtigt, durch Rechtsverordnung
+Das Bundesministerium für Verkehr wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, Folgendes festzulegen:
 
-1. die Erteilung von Lotsenausweisen zu regeln,
+1. zur Regelung der Aus- und Fortbildung der Seelotsinnen und Seelotsen:
 
-2. zur Regelung der Untersuchungen zur Seelotseignung Folgendes festzulegen: a)die näheren Anforderungen an die gesundheitliche Eignung für den Beruf der Seelotsin oder des Seelotsen,b)die Durchführung und den Umfang der Untersuchungen zur Seelotseignung,c)die Ausgestaltung des Seelotseignungszeugnisses,d)die näheren Voraussetzungen für die Zulassung und Überwachung von Ärztinnen und Ärzten zur Durchführung von Untersuchungen zur Seelotseignung,e)die Anforderungen an die Fortbildung der zugelassenen Ärztinnen und Ärzte,f)die Einzelheiten der technischen Datenverarbeitung aus dem Seelotseignungsverzeichnis,g)die Kosten der Untersuchungen zur Seelotseignung und deren Übernahme sowie das jeweilige Verfahren, die näheren Anforderungen an die gesundheitliche Eignung für den Beruf der Seelotsin oder des Seelotsen, die Durchführung und den Umfang der Untersuchungen zur Seelotseignung, die Ausgestaltung des Seelotseignungszeugnisses, die näheren Voraussetzungen für die Zulassung und Überwachung von Ärztinnen und Ärzten zur Durchführung von Untersuchungen zur Seelotseignung, die Anforderungen an die Fortbildung der zugelassenen Ärztinnen und Ärzte, die Einzelheiten der technischen Datenverarbeitung aus dem Seelotseignungsverzeichnis, die Kosten der Untersuchungen zur Seelotseignung und deren Übernahme sowie das jeweilige Verfahren,
+a) die Kriterien für die Auswahl der Seelotsenanwärterinnen und Seelotsenanwärter sowie deren Zulassung, insbesondere ihre Qualifikation, den Aufbau, die Dauer und die Dokumentation der Ausbildung, die Zuständigkeiten der ausbildenden Stellen, die inhaltlichen Anforderungen an die Ausbildung und die Prüfungen, das Prüfungsverfahren, insbesondere dessen Dokumentation und die Anzahl der zulässigen Prüfungsversuche, die Zuständigkeit der prüfenden Stellen sowie die Folgen nicht bestandener Prüfungen für die Seelotsenanwärterinnen und Seelotsenanwärter,
 
-3. den Umfang der vorgeschriebenen Ausbildung und Prüfungen, das Verfahren bei Abnahme der Prüfungen und bei Erstattung der in § 20 Absatz 3 Satz 2 näher bezeichneten, für die Finanzierung der Ausbildung erforderlichen Kosten wegen Abbruchs der Ausbildung oder wegen vorzeitigen Verzichts auf die Bestallung festzulegen,
+b) Regelungen über das Verfahren und die behördliche Zuständigkeit im Zusammenhang mit der Zahlung der für die Finanzierung der Ausbildung erforderlichen Kosten (§ 20 Absatz 3 Satz 2) im Falle des Verzichts auf die Bestallung oder des Widerrufs der Bestallung sowie die Höhe der zu zahlenden Beträge,
 
-4. Art und Umfang der Weiterbildung der Seelotsinnen und Seelotsen zur laufenden Ergänzung der für die Lotstätigkeit notwendigen Kenntnisse zu bestimmen,
+c) die Höhe der nach § 28 Absatz 1 Nummer 9 Buchstabe a von den Brüderschaften jeweils insgesamt einzubehaltenden Beträge und die Höhe des Anteils, der von der einzelnen Seelotsin oder dem einzelnen Seelotsen jeweils zu tragen ist,
 
-5. das Verfahren, wie die Schiffsführung eine Seelotsin oder einen Seelotsen anfordern muß, festzulegen.
+d) die Höhe der nach § 28 Absatz 1 Nummer 9 Buchstabe d von den Lotsenbrüderschaften einzubehaltenden und an die Bundeslotsenkammer abzuführenden Beträge und das Verfahren für die Abführung und
+
+e) Art, Umfang und Nachweis verpflichtender Fortbildungen der Seelotsinnen und Seelotsen zur laufenden Ergänzung der für die Lotstätigkeit und die Ausbildung der Seelotsenanwärterinnen und Seelotsenanwärter notwendigen Kenntnisse sowie die Kostenübernahme hierfür,
+
+2. die für den Beruf der Seelotsin oder des Seelotsen erforderlichen Kenntnisse der deutschen und englischen Sprache sowie die Bedingungen, das Verfahren und die Zuständigkeiten für die Prüfung der Sprachkenntnisse sowie die Bescheinigung des Prüfergebnisses,
+
+3. hinsichtlich der Seelotseignung:
+
+a) die Voraussetzungen, unter denen die Seelotseignung und die psychologische Eignung vorliegt,
+
+b) die Durchführung einschließlich der abschließenden Beurteilung durch eine Eignungskommission, den Umfang und die Dokumentation der Seelotseignungsuntersuchungen und des psychologischen Eignungstests,
+
+c) die Geltungsdauer und die Ausgestaltung des Seelotseignungszeugnisses und der Bescheinigung über das Ergebnis des psychologischen Eignungstests,
+
+d) die näheren Voraussetzungen für die Zulassung und Überwachung von Ärztinnen und Ärzten, die die Seelotseignungsuntersuchungen durchführen, sowie den Umfang und die Anforderungen an die von ihnen zu absolvierenden Fortbildungen,
+
+e) die Einzelheiten der technischen Datenverarbeitung aus dem Seelotseignungsverzeichnis und
+
+f) die Höhe der Kosten der Seelotseignungsuntersuchung und des psychologischen Eignungstests und die Kostenübernahme sowie das Verfahren zur Festlegung und Erhebung der Kosten,
+
+4. das Verfahren zur Erteilung von Seelotsenanwärterausweisen und Seelotsenausweisen und deren Gestaltung.
 
 ## 1.: Ordnung der Seelotsreviere
 
@@ -104,11 +125,15 @@ Wer den Beruf einer Seelotsin oder eines Seelotsen in einem Seelotsrevier ausüb
 
 2. ein mit dem Befähigungszeugnis nach Nummer 1 als gleichwertig anerkanntes Befähigungszeugnis für den nautischen Schiffsdienst eines anderen Mitgliedstaates der Europäischen Union oder Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum,
 
+kann sie oder er zu einer Ausbildung zugelassen werden, die um eine weitere praxisorientierte revierübergreifende Ausbildungszeit von sechs Monaten verlängert ist. Die Nachweise nach Absatz 2 Nummer 2 und 5 sind für die Zulassung nicht notwendig.
+
 (5) Die Gleichwertigkeit nach Absatz 4 Nummer 2 wird auf Antrag vom Bundesamt für Seeschifffahrt und Hydrographie festgestellt, wenn die Bewerberin oder der Bewerber den Nachweis erbracht hat, dass sie oder er über gleichwertige Kenntnisse verfügt, wie sie von der Inhaberin oder dem Inhaber eines gültigen Befähigungszeugnisses zum Nautischen Wachoffizier NWO nach Absatz 4 Nummer 1 verlangt werden. Der Nachweis gilt regelmäßig als erbracht, wenn die Bewerberin oder der Bewerber
 
 1. eine vergleichbare Ausbildung entsprechend den Anforderungen nach § 30 Absatz 1 Satz 1 Nummer 2 der Seeleute-Befähigungsverordnung erfolgreich absolviert hat und
 
 2. einen Lehrgang mit den Inhalten der Nummer 5 der Anlage 2 (zu § 5) zur Seeleute-Befähigungsverordnung bestanden hat.
+
+Das Bundesamt kann im Einzelfall den Nachweis des erfolgreichen Abschlusses eines Anpassungslehrgangs oder eine angemessene berufliche Erfahrung verlangen.
 
 (6) Der Ersterwerb der Befähigungszeugnisse, die für eine Zulassung nach den Absätzen 3 oder 4 erforderlich sind, darf bei Bewerbungseingang nicht länger als drei Jahre zurückliegen.
 
@@ -144,6 +169,8 @@ Die Lotsverordnung kann vorsehen, daß die Seelotsin oder der Seelotse nach ihre
 
 3. auf der Grundlage eines Gutachtens einer Fachärztin oder eines Facharztes.
 
+Die Berufsgenossenschaft ist befugt, Untersuchungsergebnisse über diese Person im Einzelfall von der Ärztin oder dem Arzt, die oder der die vorhergegangene Untersuchung durchgeführt hat, anzufordern.
+
 (3) Die Berufsgenossenschaft kann, soweit es erforderlich ist, um
 
 1. Mehrfachuntersuchungen zu vermeiden,
@@ -151,6 +178,8 @@ Die Lotsverordnung kann vorsehen, daß die Seelotsin oder der Seelotse nach ihre
 2. der Notwendigkeit besonderer ärztlicher Beurteilung Rechnung zu tragen oder
 
 3. die Tätigkeit der zugelassenen Ärztinnen und Ärzte zu überwachen,
+
+gegenüber einer zu untersuchenden Person anordnen, dass eine Seelotseignungsuntersuchung ausschließlich durch Ärztinnen oder Ärzte des seeärztlichen Dienstes der Berufsgenossenschaft durchgeführt und das Seelotseignungszeugnis durch diese erteilt wird. Die Anordnung ist zusätzlich als Sperrvermerk in das Seelotseignungsverzeichnis einzutragen.
 
 (4) Der seeärztliche Dienst der Berufsgenossenschaft kann anordnen, dass sich die Seelotsin, der Seelotse, die Seelotsenanwärterin oder der Seelotsenanwärter binnen einer von ihm zu bestimmenden Frist einer Untersuchung bei einer oder einem vom seeärztlichen Dienst der Berufsgenossenschaft bestimmten Ärztin oder Arzt zu unterziehen hat, wenn Grund zur Annahme besteht, dass die Seelotsin, der Seelotse, die Seelotsenanwärterin oder der Seelotsenanwärter die Anforderungen an die Seelotseignung nicht mehr erfüllt. Ein Grund zur Annahme besteht insbesondere, wenn die Erkenntnisse der Aufsichtsbehörde vermuten lassen, dass die Seelotsin, der Seelotse, die Seelotsenanwärterin oder der Seelotsenanwärter auf Grund gesundheitlicher Mängel ihre oder seine Tätigkeit nicht mehr ordnungsgemäß ausübt. Die Berufsgenossenschaft kann ergänzend zu der Untersuchung nach Satz 1 das Gutachten einer Fachärztin oder eines Facharztes heranziehen. Sie ist befugt, Untersuchungsergebnisse über die untersuchte Person von der Ärztin oder dem Arzt, die oder der die vorhergegangene Untersuchung durchgeführt hat, anzufordern.
 
@@ -256,6 +285,8 @@ Seelotsinnen und Seelotsen haben sich durch ihr Verhalten innerhalb und außerha
 
 3. einen Verstoß gegen Artikel 3 der Verordnung (EG) Nr. 725/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 zur Erhöhung der Gefahrenabwehr auf Schiffen und in Hafenanlagen (ABl. L 129 vom 29.4.2004, S. 6), die zuletzt durch die Verordnung (EG) Nr. 219/2009 (ABl. L 87 vom 31.3.2009, S. 109) geändert worden ist.
 
+Über jeden Unfall eines von ihr oder ihm gelotsten Schiffes hat sie oder er der Aufsichtsbehörde zu berichten und auf Verlangen weitere Auskünfte zu geben.
+
 (2) Eine nach diesem Gesetz tätige Seelotsin oder ein nach diesem Gesetz tätiger Seelotse eines Schiffes, das sich im Hoheitsgebiet eines Mitgliedstaats der Europäischen Gemeinschaft auf der Fahrt zu oder von einem Liegeplatz oder zu einem Hafen befindet, hat die zuständige Behörde des Hafen- oder Küstenstaats unverzüglich unter genauer Bezeichnung des Schiffes einschließlich der Angabe seines Heimathafens über alle Mängel zu unterrichten, von denen sie oder er bei der Erfüllung ihrer oder seiner üblichen Pflichten Kenntnis erhält und die die sichere Fahrt des Schiffes oder die Meeresumwelt gefährden können.
 
 ## 4.: Lotsenbrüderschaften
@@ -290,7 +321,17 @@ Seelotsinnen und Seelotsen haben sich durch ihr Verhalten innerhalb und außerha
 
 8. die Lotsgelder für Rechnung der Seelotsinnen und Seelotsen einzunehmen;
 
-9. von den eingenommenen Lotsgeldern a)die Beträge einzubehalten, die nach Nummer 2, nach § 27 Absatz 3 und nach § 35 Absatz 2 Nummer 6 sowie für die Versorgung der Seelotsinnen und Seelotsen und die Zahlung von Unterhaltsbeiträgen an die Seelotsenanwärterinnen und Seelotsenanwärter erforderlich sind,b)die einbehaltenen Versorgungsbeiträge an die dafür zuständigen Stellen abzuführen,c)die einbehaltenen Unterhaltsbeiträge für die brüderschaftsbezogene Ausbildung an die Seelotsenanwärterinnen und Seelotsenanwärter auszuzahlen,d)die einbehaltenen Beträge für die revierübergreifende und die revierbezogene Ausbildung an die Bundeslotsenkammer abzuführen,sowie den Rest der Lotsgelder nach Maßgabe einer Verteilungsordnung an die Seelotsinnen und Seelotsen zu verteilen. die Beträge einzubehalten, die nach Nummer 2, nach § 27 Absatz 3 und nach § 35 Absatz 2 Nummer 6 sowie für die Versorgung der Seelotsinnen und Seelotsen und die Zahlung von Unterhaltsbeiträgen an die Seelotsenanwärterinnen und Seelotsenanwärter erforderlich sind, die einbehaltenen Versorgungsbeiträge an die dafür zuständigen Stellen abzuführen, die einbehaltenen Unterhaltsbeiträge für die brüderschaftsbezogene Ausbildung an die Seelotsenanwärterinnen und Seelotsenanwärter auszuzahlen, die einbehaltenen Beträge für die revierübergreifende und die revierbezogene Ausbildung an die Bundeslotsenkammer abzuführen,
+9. von den eingenommenen Lotsgeldern
+
+a) die Beträge einzubehalten, die nach Nummer 2, nach § 27 Absatz 3 und nach § 35 Absatz 2 Nummer 6 sowie für die Versorgung der Seelotsinnen und Seelotsen und die Zahlung von Unterhaltsbeiträgen an die Seelotsenanwärterinnen und Seelotsenanwärter erforderlich sind,
+
+b) die einbehaltenen Versorgungsbeiträge an die dafür zuständigen Stellen abzuführen,
+
+c) die einbehaltenen Unterhaltsbeiträge für die brüderschaftsbezogene Ausbildung an die Seelotsenanwärterinnen und Seelotsenanwärter auszuzahlen,
+
+d) die einbehaltenen Beträge für die revierübergreifende und die revierbezogene Ausbildung an die Bundeslotsenkammer abzuführen,
+
+sowie den Rest der Lotsgelder nach Maßgabe einer Verteilungsordnung an die Seelotsinnen und Seelotsen zu verteilen.
 
 (2) Die Börtordnung bedarf der Genehmigung der Aufsichtsbehörde.
 
@@ -404,8 +445,7 @@ Die Mitgliederversammlung stellt den Betrag fest, der zur Deckung des persönlic
 
 (3) Für die Aufsicht über die Bundeslotsenkammer gelten die Absätze 1 und 2 entsprechend.
 
-## Dritter Abschnitt: Seelotswesen außerhalb der
-Seelotsreviere
+## Dritter Abschnitt: Seelotswesen außerhalb der Seelotsreviere
 
 ### § 42
 
@@ -464,6 +504,8 @@ Vereinbarungen von Seelotsinnen und Seelotsen, durch die das Seelotswesen eines 
 4. die Befreiung von der Zahlungspflicht und
 
 5. die für die Erhebung der Lotsabgaben und Lotsgelder nach Maßgabe des Absatzes 4 zuständigen Stellen
+
+näher zu bestimmen. Soweit die Lotsabgaben betroffen sind, ist das Einvernehmen mit dem Bundesministerium der Finanzen herzustellen.
 
 (3) Die Lotsabgaben sind so zu bemessen, daß ihr Aufkommen höchstens die öffentlichen Ausgaben für Zwecke des Seelotswesens deckt; das öffentliche Interesse an der Förderung des Verkehrs ist zu berücksichtigen. Die Lotsgelder sind so zu bemessen, daß die Seelotsinnen und Seelotsen bei normaler Inanspruchnahme ein Einkommen und eine Versorgung haben, die ihrer Vorbildung und der Verantwortung ihres Berufes entsprechen und die Seelotsenanwärterinnen und Seelotsenanwärter einen Unterhaltsbeitrag erhalten können. Auslagen können nach Maßgabe des tatsächlichen Aufwandes festgesetzt werden.
 
@@ -585,6 +627,18 @@ Ist eine Ausbildung zur Seelotsin oder zum Seelotsen vor dem 1. Dezember 2022 be
 
 Eine Genehmigung zur Ausübung des Seelotsenberufes in der bis zum 30. November 2022 geltenden Fassung dieses Gesetzes gilt für Fahrtstrecken, die auf Grund der vom 1. Dezember 2022 an geltenden Fassung dieses Gesetzes zu Seelotsrevieren bestimmt werden, als Bestallung, im Übrigen als Erlaubnis im Sinne des Dritten Abschnitts fort.
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel XI Sachgebiet D Abschnitt III
+### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel XI Sachgebiet D Abschnitt III (BGBl. II 1990, 889, 1108)
 
-4. Gesetz über das Seelotswesen in der Fassung der Bekanntmachung vom 13. September 1984 (BGBl. I S. 1213), zuletzt geändert durch Gesetz vom 16. Dezember 1986 (BGBl. I S. 2441), mit folgenden Maßgaben:a)Die Grenzen der neuen Seelotsreviere nach § 5 Abs. 1, die Grenzen der neuen Fahrtgebiete nach § 43 Nr. 1 sowie die für die neuen Seelotsreviere geltenden Lotsabgaben und Lotsgelder nach § 45 Abs. 2 werden vom Bundesminister für Verkehr durch Bekanntmachung im Bundesanzeiger bestimmt. b)Die nach den bisher geltenden Rechtsvorschriften der Deutschen Demokratischen Republik über das Lotswesen erteilten Lotsenzulassungen gelten als Bestallungen und Erlaubnisse nach diesem Gesetz. c)Bei der Anwendung von § 45 Abs. 3 Satz 2 ist während eines Zeitraums von fünf Jahren nach Wirksamwerden des Beitritts das öffentliche Interesse an der Förderung des Verkehrs zu berücksichtigen. Die Grenzen der neuen Seelotsreviere nach § 5 Abs. 1, die Grenzen der neuen Fahrtgebiete nach § 43 Nr. 1 sowie die für die neuen Seelotsreviere geltenden Lotsabgaben und Lotsgelder nach § 45 Abs. 2 werden vom Bundesminister für Verkehr durch Bekanntmachung im Bundesanzeiger bestimmt. Die nach den bisher geltenden Rechtsvorschriften der Deutschen Demokratischen Republik über das Lotswesen erteilten Lotsenzulassungen gelten als Bestallungen und Erlaubnisse nach diesem Gesetz. Bei der Anwendung von § 45 Abs. 3 Satz 2 ist während eines Zeitraums von fünf Jahren nach Wirksamwerden des Beitritts das öffentliche Interesse an der Förderung des Verkehrs zu berücksichtigen.
+Bundesrecht tritt in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft: 1. - 3. ...
+
+4. Gesetz über das Seelotswesen in der Fassung der Bekanntmachung vom 13. September 1984 (BGBl. I S. 1213), zuletzt geändert durch Gesetz vom 16. Dezember 1986 (BGBl. I S. 2441),
+
+mit folgenden Maßgaben:
+
+a) Die Grenzen der neuen Seelotsreviere nach § 5 Abs. 1, die Grenzen der neuen Fahrtgebiete nach § 43 Nr. 1 sowie die für die neuen Seelotsreviere geltenden Lotsabgaben und Lotsgelder nach § 45 Abs. 2 werden vom Bundesminister für Verkehr durch Bekanntmachung im Bundesanzeiger bestimmt.
+
+b) Die nach den bisher geltenden Rechtsvorschriften der Deutschen Demokratischen Republik über das Lotswesen erteilten Lotsenzulassungen gelten als Bestallungen und Erlaubnisse nach diesem Gesetz.
+
+c) Bei der Anwendung von § 45 Abs. 3 Satz 2 ist während eines Zeitraums von fünf Jahren nach Wirksamwerden des Beitritts das öffentliche Interesse an der Förderung des Verkehrs zu berücksichtigen.
+
+...

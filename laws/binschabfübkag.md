@@ -2,7 +2,7 @@
 
 **Abkürzung:** BinSchAbfÜbkAG
 **Ausfertigungsdatum:** 2021-01-27
-**Stand:** Ersetzt V 2129-39 v. 13.12.2003 I 2642 (Rhein/BinSchAbfÜbkAG)
+**Hinweis:** Ersetzt V 2129-39 v. 13.12.2003 I 2642 (Rhein/BinSchAbfÜbkAG)
 
 ---
 
@@ -26,9 +26,21 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 (1) Die Betreiber von Umschlagsanlagen
 
-1. außerhalb von Häfen sind verpflichtet, Annahmestellen einzurichten und zu betreiben für a)Abfälle aus dem Ladungsbereich, sofern beim Entladen von Gütern nach Anhang III der Anlage 2 zum Übereinkommen entsprechende Abfälle anfallen,b)Dämpfe, sofern beim Entladen von Gütern nach Anhang IIIa der Anlage 2 zum Übereinkommen entsprechende Dämpfe anfallen,c)Hausmüll; Abfälle aus dem Ladungsbereich, sofern beim Entladen von Gütern nach Anhang III der Anlage 2 zum Übereinkommen entsprechende Abfälle anfallen, Dämpfe, sofern beim Entladen von Gütern nach Anhang IIIa der Anlage 2 zum Übereinkommen entsprechende Dämpfe anfallen, Hausmüll;
+1. außerhalb von Häfen sind verpflichtet, Annahmestellen einzurichten und zu betreiben für
 
-2. innerhalb von Häfen sind verpflichtet, Annahmestellen einzurichten und zu betreiben für a)Abfälle aus dem Ladungsbereich, sofern beim Entladen von Gütern nach Anhang III der Anlage 2 zum Übereinkommen entsprechende Abfälle anfallen,b)Dämpfe, sofern beim Entladen von Gütern nach Anhang IIIa der Anlage 2 zum Übereinkommen entsprechende Dämpfe anfallen. Abfälle aus dem Ladungsbereich, sofern beim Entladen von Gütern nach Anhang III der Anlage 2 zum Übereinkommen entsprechende Abfälle anfallen, Dämpfe, sofern beim Entladen von Gütern nach Anhang IIIa der Anlage 2 zum Übereinkommen entsprechende Dämpfe anfallen.
+a) Abfälle aus dem Ladungsbereich, sofern beim Entladen von Gütern nach Anhang III der Anlage 2 zum Übereinkommen entsprechende Abfälle anfallen,
+
+b) Dämpfe, sofern beim Entladen von Gütern nach Anhang IIIa der Anlage 2 zum Übereinkommen entsprechende Dämpfe anfallen,
+
+c) Hausmüll;
+
+2. innerhalb von Häfen sind verpflichtet, Annahmestellen einzurichten und zu betreiben für
+
+a) Abfälle aus dem Ladungsbereich, sofern beim Entladen von Gütern nach Anhang III der Anlage 2 zum Übereinkommen entsprechende Abfälle anfallen,
+
+b) Dämpfe, sofern beim Entladen von Gütern nach Anhang IIIa der Anlage 2 zum Übereinkommen entsprechende Dämpfe anfallen.
+
+Zu den Umschlagsanlagen zählen auch Häfen, die selber Güter umschlagen. Im Falle flüssiger Ladung geht die Pflicht nach Satz 1 Nummer 1 Buchstabe a und b, Nummer 2 Buchstabe a und b auf die diese Umschlagsanlagen nutzenden Befrachter über.
 
 (2) Die Betreiber von Häfen sind verpflichtet, Annahmestellen einzurichten und zu betreiben für
 
@@ -46,7 +58,11 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 (7) Die nach Absatz 1 Verpflichteten können jeweils den Fracht- oder Schiffsführern für Waschwasser oder für Dämpfe eine vorhandene geeignete Annahmestelle im Sinne von Artikel 7.05 Absatz 1, 2 und 2a der Anlage 2 zum Übereinkommen zuweisen.
 
+(8) Die Einrichtung und den Betrieb von Annahmestellen für öl- und fetthaltige Schiffsbetriebsabfälle regelt die innerstaatliche Institution nach Artikel 9 des Übereinkommens.
+
 (9) Der Betrieb von Annahmestellen für gasförmige Ladungsreste gemäß Absatz 1 Satz 1 Nummer 1 Buchstabe b, Nummer 2 Buchstabe b sowie Satz 2 und 3 ist bis zum Zeitpunkt nach § 24 unter Berücksichtigung der Übergangsvorschriften, die in Artikel 11.01 der Anlage 2 zum Übereinkommen genannt sind, sicherzustellen. Im Übrigen gelten die Anforderungen der Absätze 1 bis 7 unmittelbar.
+
+Innerstaatliche Institution nach Artikel 9 des Übereinkommens ist nach Artikel 1 des Staatsvertrags der Länder über die Bestimmung einer innerstaatlichen Institution nach dem Gesetz zu dem Übereinkommen vom 9. September 1996 über die Sammlung, Abgabe und Annahme von Abfällen in der Rhein- und Binnenschifffahrt (Bilgenentwässerungsverband-Staatsvertrag) von 2008 der Bilgenentwässerungsverband mit Sitz in Duisburg.
 
 ### § 3 — Vereinbarungen über gemeinsam zu nutzende Annahmestellen
 
@@ -89,6 +105,8 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 1. Annahmestellen nach § 2 Absatz 1 Satz 1 Nummer 1 Buchstabe b und Nummer 2 Buchstabe b für Dämpfe zu errichten und zu betreiben, sofern die im Bedarfsplan ausgewiesenen Annahmestellen der Annahme von Dämpfen dienen,
 
 2. Annahmestellen nach § 2 Absatz 2 Nummer 2 für Slops und übrigen Sonderabfall zu errichten und zu betreiben, sofern die im Bedarfsplan ausgewiesenen Annahmestellen der Annahme von Slops und übrigem Sonderabfall dienen.
+
+Diese Häfen, Umschlagsanlagen oder Befrachter können verpflichtet werden, einen Beitrag zu den Kosten derjenigen Annahmestellen zu leisten, die im Bedarfsplan aufgeführt sind. Bei der Festlegung der Kosten können die bei den einzelnen Beteiligten vorrangig anfallenden Abfallarten und -mengen oder Dämpfe sowie der mit Errichtung und Betrieb bestimmter Annahmestellen verbundene besondere Aufwand berücksichtigt werden. Die Verpflichtung und die Höhe der anteilig zu tragenden Kosten sind in die Vereinbarung nach § 3 aufzunehmen.
 
 ### § 5 — Weitere Entsorgung durch Annahmestellen nach der Annahme
 
@@ -148,11 +166,21 @@ Die weitere Entsorgung der Abfälle, die den Annahmestellen nach den Vorschrifte
 
 Der Betreiber einer Bunkerstelle ist in Bezug auf Anlage 2 zum Übereinkommen verpflichtet,
 
-1. im Falle der Entrichtung der Entsorgungsgebühr über das elektronische Zahlungssystem nach Artikel 3.03 Absatz 4 a)beim Bunkern die Entsorgungsgebühr nach Artikel 3.03 Absatz 5 Satz 2 Buchstabe d Satzteil vor Satz 2 mittels Magnetkarte des Schiffsführers und eines mobilen elektronischen Terminals des elektronischen Zahlungssystems im Sinne des Artikels 3.01 Buchstabe b abzubuchen,b)nach jedem Bunkervorgang dem Schiffsführer unverzüglich eine Ausfertigung des nach Artikel 3.04 Absatz 1 Satz 1 auszufertigenden Bezugsnachweises für Gasöl mit der beizufügenden Quittung für die Entrichtung der Gebühr nach Artikel 3.04 Absatz 2 Satz 1 auszuhändigen; beim Bunkern die Entsorgungsgebühr nach Artikel 3.03 Absatz 5 Satz 2 Buchstabe d Satzteil vor Satz 2 mittels Magnetkarte des Schiffsführers und eines mobilen elektronischen Terminals des elektronischen Zahlungssystems im Sinne des Artikels 3.01 Buchstabe b abzubuchen, nach jedem Bunkervorgang dem Schiffsführer unverzüglich eine Ausfertigung des nach Artikel 3.04 Absatz 1 Satz 1 auszufertigenden Bezugsnachweises für Gasöl mit der beizufügenden Quittung für die Entrichtung der Gebühr nach Artikel 3.04 Absatz 2 Satz 1 auszuhändigen;
+1. im Falle der Entrichtung der Entsorgungsgebühr über das elektronische Zahlungssystem nach Artikel 3.03 Absatz 4
 
-2. im Falle des schriftlichen Verfahrens nach Artikel 3.03 Absatz 6 a)nach jedem Bunkervorgang dem Schiffsführer unverzüglich eine Ausfertigung des nach Artikel 3.04 Absatz 1 Satz 1 in Verbindung mit Absatz 3 auszufertigenden Bezugsnachweises für Gasöl auszuhändigen,b)die in Artikel 3.03 Absatz 7 Satz 1 bezeichneten Angaben zu den in Artikel 3.03 Absatz 7 bezeichneten Zwecken spätestens sieben Tage nach dem Bunkervorgang an die innerstaatliche Institution nach Artikel 9 des Übereinkommens zu übermitteln; nach jedem Bunkervorgang dem Schiffsführer unverzüglich eine Ausfertigung des nach Artikel 3.04 Absatz 1 Satz 1 in Verbindung mit Absatz 3 auszufertigenden Bezugsnachweises für Gasöl auszuhändigen, die in Artikel 3.03 Absatz 7 Satz 1 bezeichneten Angaben zu den in Artikel 3.03 Absatz 7 bezeichneten Zwecken spätestens sieben Tage nach dem Bunkervorgang an die innerstaatliche Institution nach Artikel 9 des Übereinkommens zu übermitteln;
+a) beim Bunkern die Entsorgungsgebühr nach Artikel 3.03 Absatz 5 Satz 2 Buchstabe d Satzteil vor Satz 2 mittels Magnetkarte des Schiffsführers und eines mobilen elektronischen Terminals des elektronischen Zahlungssystems im Sinne des Artikels 3.01 Buchstabe b abzubuchen,
+
+b) nach jedem Bunkervorgang dem Schiffsführer unverzüglich eine Ausfertigung des nach Artikel 3.04 Absatz 1 Satz 1 auszufertigenden Bezugsnachweises für Gasöl mit der beizufügenden Quittung für die Entrichtung der Gebühr nach Artikel 3.04 Absatz 2 Satz 1 auszuhändigen;
+
+2. im Falle des schriftlichen Verfahrens nach Artikel 3.03 Absatz 6
+
+a) nach jedem Bunkervorgang dem Schiffsführer unverzüglich eine Ausfertigung des nach Artikel 3.04 Absatz 1 Satz 1 in Verbindung mit Absatz 3 auszufertigenden Bezugsnachweises für Gasöl auszuhändigen,
+
+b) die in Artikel 3.03 Absatz 7 Satz 1 bezeichneten Angaben zu den in Artikel 3.03 Absatz 7 bezeichneten Zwecken spätestens sieben Tage nach dem Bunkervorgang an die innerstaatliche Institution nach Artikel 9 des Übereinkommens zu übermitteln;
 
 3. eine weitere Ausfertigung der in Nummer 1 Buchstabe b oder Nummer 2 Buchstabe a bezeichneten Unterlagen nach Artikel 3.04 Absatz 2 Satz 3 zwölf Monate nach der Aushändigung bei der Bunkerstelle aufzubewahren.
+
+Die Frist für die Aufbewahrung der in Satz 1 Nummer 3 bezeichneten Unterlagen beginnt mit deren jeweiliger Aushändigung.
 
 ### § 8 — Besondere Pflichten des Schiffsbetreibers
 
@@ -178,15 +206,63 @@ Der Betreiber einer Bunkerstelle ist in Bezug auf Anlage 2 zum Übereinkommen ve
 
 1. nach Artikel 2.03 Absatz 2 Satz 2 der Anlage 2 zum Übereinkommen im Ölkontrollbuch nach dem Muster des Anhangs I der Anlage 2 zum Übereinkommen die Annahme öl- und fetthaltiger Schiffsbetriebsabfälle;
 
-2. nach Artikel 7.01 Absatz 1 der Anlage 2 zum Übereinkommen in der Entladebescheinigung nach den Mustern des Anhangs IV der Anlage 2 zum Übereinkommen a)die Entladung des Fahrzeugs,b)das Waschen oder Entgasen, sofern er die Aufgabe übernommen hat, die Laderäume oder Ladetanks zu waschen oder zu entgasen, undc)die Annahme der Abfälle aus dem Ladungsbereich; die Entladung des Fahrzeugs, das Waschen oder Entgasen, sofern er die Aufgabe übernommen hat, die Laderäume oder Ladetanks zu waschen oder zu entgasen, und die Annahme der Abfälle aus dem Ladungsbereich;
+2. nach Artikel 7.01 Absatz 1 der Anlage 2 zum Übereinkommen in der Entladebescheinigung nach den Mustern des Anhangs IV der Anlage 2 zum Übereinkommen
 
-3. nach Artikel 7.01 a)Absatz 2 der Anlage 2 zum Übereinkommen die Annahme von Waschwasser,b)Absatz 3 der Anlage 2 zum Übereinkommen die Durchführung der Entgasungin der Entladebescheinigung nach den Mustern des Anhangs IV der Anlage 2 zum Übereinkommen; Absatz 2 der Anlage 2 zum Übereinkommen die Annahme von Waschwasser, Absatz 3 der Anlage 2 zum Übereinkommen die Durchführung der Entgasung
+a) die Entladung des Fahrzeugs,
 
-4. nach Artikel 9.03 Absatz 3 der Anlage 2 zum Übereinkommen die Annahme von Klärschlamm in einer Annahmebescheinigung, die Folgendes enthält: a)Datum der Annahme,b)Schiffsname und einheitliche europäische Schiffsnummer,c)Ort der Annahmestelle,d)Anschrift des Betreibers der Annahmestelle,e)Menge des angenommenen Klärschlamms,f)Unterschrift des Betreibers der Annahmestelle und des Schiffsführers; Datum der Annahme, Schiffsname und einheitliche europäische Schiffsnummer, Ort der Annahmestelle, Anschrift des Betreibers der Annahmestelle, Menge des angenommenen Klärschlamms, Unterschrift des Betreibers der Annahmestelle und des Schiffsführers;
+b) das Waschen oder Entgasen, sofern er die Aufgabe übernommen hat, die Laderäume oder Ladetanks zu waschen oder zu entgasen, und
 
-5. nach Artikel 10.01 Absatz 2 der Anlage 2 zum Übereinkommen die Annahme von Slops in einer Annahmebescheinigung, die Folgendes enthält: a)Datum der Annahme,b)Schiffsname und einheitliche europäische Schiffsnummer,c)Ort der Annahmestelle,d)Anschrift des Betreibers der Annahmestelle,e)Menge der angenommenen Slops,f)Unterschrift des Betreibers der Annahmestelle und des Schiffsführers; Datum der Annahme, Schiffsname und einheitliche europäische Schiffsnummer, Ort der Annahmestelle, Anschrift des Betreibers der Annahmestelle, Menge der angenommenen Slops, Unterschrift des Betreibers der Annahmestelle und des Schiffsführers;
+c) die Annahme der Abfälle aus dem Ladungsbereich;
 
-6. nach § 2 Absatz 5 Satz 2 dieses Gesetzes die Annahme von häuslichen Abwässern in einer Annahmebescheinigung, die Folgendes enthält: a)Datum der Annahme,b)Schiffsname und einheitliche europäische Schiffsnummer,c)Ort der Annahmestelle,d)Anschrift des Betreibers der Annahmestelle,e)Menge der angenommenen häuslichen Abwässer,f)Unterschrift des Betreibers der Annahmestelle und des Schiffsführers. Datum der Annahme, Schiffsname und einheitliche europäische Schiffsnummer, Ort der Annahmestelle, Anschrift des Betreibers der Annahmestelle, Menge der angenommenen häuslichen Abwässer, Unterschrift des Betreibers der Annahmestelle und des Schiffsführers.
+3. nach Artikel 7.01
+
+a) Absatz 2 der Anlage 2 zum Übereinkommen die Annahme von Waschwasser,
+
+b) Absatz 3 der Anlage 2 zum Übereinkommen die Durchführung der Entgasung
+
+in der Entladebescheinigung nach den Mustern des Anhangs IV der Anlage 2 zum Übereinkommen;
+
+4. nach Artikel 9.03 Absatz 3 der Anlage 2 zum Übereinkommen die Annahme von Klärschlamm in einer Annahmebescheinigung, die Folgendes enthält:
+
+a) Datum der Annahme,
+
+b) Schiffsname und einheitliche europäische Schiffsnummer,
+
+c) Ort der Annahmestelle,
+
+d) Anschrift des Betreibers der Annahmestelle,
+
+e) Menge des angenommenen Klärschlamms,
+
+f) Unterschrift des Betreibers der Annahmestelle und des Schiffsführers;
+
+5. nach Artikel 10.01 Absatz 2 der Anlage 2 zum Übereinkommen die Annahme von Slops in einer Annahmebescheinigung, die Folgendes enthält:
+
+a) Datum der Annahme,
+
+b) Schiffsname und einheitliche europäische Schiffsnummer,
+
+c) Ort der Annahmestelle,
+
+d) Anschrift des Betreibers der Annahmestelle,
+
+e) Menge der angenommenen Slops,
+
+f) Unterschrift des Betreibers der Annahmestelle und des Schiffsführers;
+
+6. nach § 2 Absatz 5 Satz 2 dieses Gesetzes die Annahme von häuslichen Abwässern in einer Annahmebescheinigung, die Folgendes enthält:
+
+a) Datum der Annahme,
+
+b) Schiffsname und einheitliche europäische Schiffsnummer,
+
+c) Ort der Annahmestelle,
+
+d) Anschrift des Betreibers der Annahmestelle,
+
+e) Menge der angenommenen häuslichen Abwässer,
+
+f) Unterschrift des Betreibers der Annahmestelle und des Schiffsführers.
 
 ### § 10 — Besondere Pflichten des Schiffsführers
 
@@ -200,6 +276,8 @@ Der Schiffsführer ist verpflichtet, die Eintragungen, die in den in § 9 Absatz
 
 2. dessen öl- und fetthaltige Schiffsbetriebsabfälle nicht über das System nach Artikel 6 des Übereinkommens entsorgt werden,
 
+hat gemäß Absatz 2 einen Nachweis darüber an Bord mitzuführen, wann die letzte Entsorgung der Schiffsbetriebsabfälle oder die letzte Abgabe der Schiffsbetriebsabfälle erfolgt ist.
+
 (2) Der Schiffsführer hat den Nachweis zwölf Monate an Bord mitzuführen, gerechnet ab dem Tag, an dem die Entsorgung oder Abgabe erfolgt ist.
 
 (3) Für Schiffsführer von Fahrzeugen, die außerhalb des Anwendungsbereiches der Anlage 1 zum Übereinkommen tanken, gelten die Absätze 1 und 2 entsprechend. Dies gilt nicht, wenn sie einen Nachweis über das Tanken durch einen Bezugsnachweis für Gasöl nach Artikel 3.04 Absatz 1 Satz 1 der Anlage 2 zum Übereinkommen an Bord mitführen.
@@ -211,6 +289,8 @@ Der Schiffsführer ist verpflichtet, die Eintragungen, die in den in § 9 Absatz
 1. nach den §§ 2, 6 und 9 auf den beauftragten Dritten über sowie
 
 2. nach Artikel 13 des Übereinkommens, den Artikeln 7.01, 7.03 Absatz 2 und 3, Artikel 7.04 Absatz 1, 2, 3 Buchstabe b und c, Artikel 10.01 der Anlage 2 zum Übereinkommen auf den beauftragten Dritten über.
+
+Die ursprüngliche Verantwortung der nach diesem Gesetz Verpflichteten für die Erfüllung ihrer Pflichten bleibt hiervon unberührt und so lange bestehen, bis die Pflichtenerfüllung endgültig und ordnungsgemäß abgeschlossen ist.
 
 (2) Die beauftragten Dritten müssen ihre Zuverlässigkeit und fachliche Eignung gegenüber der zuständigen Behörde nachweisen können.
 
@@ -248,7 +328,11 @@ Der Schiffsführer ist verpflichtet, die Eintragungen, die in den in § 9 Absatz
 
 (3) Zuständige Behörden für das Ausstellen oder die Erneuerung des Ölkontrollbuchs im Sinne des Artikels 2.03 Absatz 1 der Anlage 2 zum Übereinkommen sind für den Bereich der Bundeswasserstraßen
 
-1. bei untersuchungspflichtigen Fahrzeugen a)für die erstmalige Ausstellung des Ölkontrollbuchs die Generaldirektion Wasserstraßen und Schifffahrt,b)für die Erneuerung des Ölkontrollbuchs die Wasserstraßen- und Schifffahrtsämter; für die erstmalige Ausstellung des Ölkontrollbuchs die Generaldirektion Wasserstraßen und Schifffahrt, für die Erneuerung des Ölkontrollbuchs die Wasserstraßen- und Schifffahrtsämter;
+1. bei untersuchungspflichtigen Fahrzeugen
+
+a) für die erstmalige Ausstellung des Ölkontrollbuchs die Generaldirektion Wasserstraßen und Schifffahrt,
+
+b) für die Erneuerung des Ölkontrollbuchs die Wasserstraßen- und Schifffahrtsämter;
 
 2. bei nicht untersuchungspflichtigen Fahrzeugen die Wasserstraßen- und Schifffahrtsämter.
 
@@ -284,7 +368,15 @@ Der Schiffsführer ist verpflichtet, die Eintragungen, die in den in § 9 Absatz
 
 (1) Zum Zweck der Überwachung der Einhaltung der Bestimmungen dieses Gesetzes, der nach diesem Gesetz erlassenen Rechtsverordnungen und des Übereinkommens können die zuständigen Behörden sowie die von diesen Behörden beauftragten Sachverständigen
 
-1. während der üblichen Geschäfts- und Betriebszeiten a)Geschäfts- und Betriebsgrundstücke,b)öffentlich zugängliche Geschäfts- und Betriebsräume an Bord eines Fahrzeugs sowiec)sonstige öffentlich zugängliche Geschäfts- und Betriebsräume Geschäfts- und Betriebsgrundstücke, öffentlich zugängliche Geschäfts- und Betriebsräume an Bord eines Fahrzeugs sowie sonstige öffentlich zugängliche Geschäfts- und Betriebsräume der in § 6 Absatz 4 genannten Personen betreten,
+1. während der üblichen Geschäfts- und Betriebszeiten
+
+a) Geschäfts- und Betriebsgrundstücke,
+
+b) öffentlich zugängliche Geschäfts- und Betriebsräume an Bord eines Fahrzeugs sowie
+
+c) sonstige öffentlich zugängliche Geschäfts- und Betriebsräume
+
+der in § 6 Absatz 4 genannten Personen betreten,
 
 2. alle gebotenen Überprüfungen von Fahrzeugen sowie von Annahmestellen und Umschlagsanlagen vornehmen,
 
@@ -294,9 +386,21 @@ Der Schiffsführer ist verpflichtet, die Eintragungen, die in den in § 9 Absatz
 
 1. die im Einzelfall zur Feststellung des Verstoßes erforderlichen und angemessenen Aufklärungsmaßnahmen gegenüber den in § 6 Absatz 4 genannten Personen zu treffen,
 
-2. gegenüber den in § 6 Absatz 4 genannten Personen die Anordnungen und Maßnahmen zu treffen, die erforderlich und angemessen sind zur Beseitigung eines festgestellten oder zur Verhütung eines zukünftigen Verstoßes gegen die Bestimmungen a)dieses Gesetzes,b)der nach diesem Gesetz erlassenen Rechtsverordnungen oderc)des Übereinkommens und dieses Gesetzes, der nach diesem Gesetz erlassenen Rechtsverordnungen oder des Übereinkommens und
+2. gegenüber den in § 6 Absatz 4 genannten Personen die Anordnungen und Maßnahmen zu treffen, die erforderlich und angemessen sind zur Beseitigung eines festgestellten oder zur Verhütung eines zukünftigen Verstoßes gegen die Bestimmungen
 
-3. Fahrzeuge, Annahmestellen und Umschlagsanlagen zu überprüfen auf die Einhaltung der Bestimmungen a)dieses Gesetzes,b)der nach diesem Gesetz erlassenen Rechtsverordnungen undc)des Übereinkommens. dieses Gesetzes, der nach diesem Gesetz erlassenen Rechtsverordnungen und des Übereinkommens.
+a) dieses Gesetzes,
+
+b) der nach diesem Gesetz erlassenen Rechtsverordnungen oder
+
+c) des Übereinkommens und
+
+3. Fahrzeuge, Annahmestellen und Umschlagsanlagen zu überprüfen auf die Einhaltung der Bestimmungen
+
+a) dieses Gesetzes,
+
+b) der nach diesem Gesetz erlassenen Rechtsverordnungen und
+
+c) des Übereinkommens.
 
 (3) Zur Abwehr dringender Gefahren für die öffentliche Sicherheit im Hinblick auf dieses Gesetz, die nach diesem Gesetz erlassenen Rechtsverordnungen und das Übereinkommen können die zuständigen Behörden über die Absätze 1 und 2 hinaus auch außerhalb der üblichen Geschäfts- und Betriebszeiten
 
@@ -305,6 +409,8 @@ Der Schiffsführer ist verpflichtet, die Eintragungen, die in den in § 9 Absatz
 2. Wohn-, Geschäfts- und Betriebsräume an Bord eines Fahrzeugs sowie
 
 3. sonstige Geschäfts- und Betriebsräume
+
+der in § 6 Absatz 4 genannten Personen betreten; das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 des Grundgesetzes) wird insoweit eingeschränkt.
 
 (4) Durchsuchungen sind von den in den Absätzen 1 bis 3 genannten Befugnissen nicht umfasst.
 
@@ -316,6 +422,8 @@ Der Schiffsführer ist verpflichtet, die Eintragungen, die in den in § 9 Absatz
 
 2. den Weiterbetrieb der betroffenen Annahmestelle oder Umschlagsanlage untersagen,
 
+bis die erforderlichen Maßnahmen getroffen worden sind oder der Verstoß beseitigt worden ist. Die Pflicht aus Artikel 7.05 der Anlage 2 zum Übereinkommen in Verbindung mit § 2 Absatz 7 bleibt unberührt.
+
 (7) Landesrechtliche Regelungen zu Eingriffsbefugnissen, Weiterfahrverboten und Weiterbetriebsverboten zur Durchsetzung geltender Vorschriften bleiben von den vorhergehenden Absätzen unberührt.
 
 ### § 18 — Verordnungsermächtigungen
@@ -324,9 +432,17 @@ Der Schiffsführer ist verpflichtet, die Eintragungen, die in den in § 9 Absatz
 
 1. Einzelheiten zur Umsetzung der in Artikel 3 Absatz 1, Artikel 4 Absatz 3, den Artikeln 11, 12 und 13 des Übereinkommens sowie der in Anlage 2 zum Übereinkommen enthaltenen Ge- und Verbote im Geltungsbereich nach § 1 Absatz 1,
 
-2. Einzelheiten a)des einheitlichen Verfahrens zur Sammlung und Abgabe von Schiffsabfällen an den Annahmestellen und des Nachweises über die ordnungsgemäße Abgabe der Abfälle nach Artikel 4 Absatz 2 des Übereinkommens sowieb)zu den Vorgaben der Anlage 2 zum Übereinkommen, des einheitlichen Verfahrens zur Sammlung und Abgabe von Schiffsabfällen an den Annahmestellen und des Nachweises über die ordnungsgemäße Abgabe der Abfälle nach Artikel 4 Absatz 2 des Übereinkommens sowie zu den Vorgaben der Anlage 2 zum Übereinkommen,
+2. Einzelheiten
 
-3. Einzelheiten zur Umsetzung des in Artikel 6 Absatz 1 des Übereinkommens enthaltenen Verfahrens der Finanzierung der Annahme und Entsorgung öl- und fetthaltiger Schiffsbetriebsabfälle einschließlich a)der Sicherstellung der in Artikel 6 Absatz 4 des Übereinkommens genannten, den Schiffsführern und Bunkerstellen obliegenden Verpflichtungen sowieb)der Kontrolle der Gebührenerhebung und der Kosten der Annahme sowie der Entsorgung nach Artikel 3.04 Absatz 2 bis 7 der Anlage 2 zum Übereinkommen, der Sicherstellung der in Artikel 6 Absatz 4 des Übereinkommens genannten, den Schiffsführern und Bunkerstellen obliegenden Verpflichtungen sowie der Kontrolle der Gebührenerhebung und der Kosten der Annahme sowie der Entsorgung nach Artikel 3.04 Absatz 2 bis 7 der Anlage 2 zum Übereinkommen,
+a) des einheitlichen Verfahrens zur Sammlung und Abgabe von Schiffsabfällen an den Annahmestellen und des Nachweises über die ordnungsgemäße Abgabe der Abfälle nach Artikel 4 Absatz 2 des Übereinkommens sowie
+
+b) zu den Vorgaben der Anlage 2 zum Übereinkommen,
+
+3. Einzelheiten zur Umsetzung des in Artikel 6 Absatz 1 des Übereinkommens enthaltenen Verfahrens der Finanzierung der Annahme und Entsorgung öl- und fetthaltiger Schiffsbetriebsabfälle einschließlich
+
+a) der Sicherstellung der in Artikel 6 Absatz 4 des Übereinkommens genannten, den Schiffsführern und Bunkerstellen obliegenden Verpflichtungen sowie
+
+b) der Kontrolle der Gebührenerhebung und der Kosten der Annahme sowie der Entsorgung nach Artikel 3.04 Absatz 2 bis 7 der Anlage 2 zum Übereinkommen,
 
 4. Einzelheiten der Finanzierung der Annahme und Entsorgung von sonstigen Schiffsbetriebsabfällen nach Artikel 7 des Übereinkommens.
 
@@ -339,6 +455,8 @@ Der Schiffsführer ist verpflichtet, die Eintragungen, die in den in § 9 Absatz
 (5) Rechtsverordnungen nach Absatz 1 Nummer 1 und 2 bedürfen nicht der Zustimmung des Bundesrates.
 
 (6) Das Bundesministerium für Verkehr und digitale Infrastruktur wird ermächtigt, ohne Anhörung des Bundesrates durch Einzelanordnung einen vorläufigen Einleitungsstandard im Sinne des Artikels 6.01 Absatz 4 Satz 2 der Anlage 2 zum Übereinkommen festzulegen.
+
+> (+++ § 18 Abs. 1 Nr. 3: Zur Anwendung vgl. § 22 Abs. 3 Nr. 1 § 18 Abs. 1 Nr. 2 Buchst. a: Zur Anwendung vgl. § 22 Abs. 3 Nr. 2 § 18 Abs. 1 Nr. 2 Buchst. b: Zur Anwendung vgl. § 22 Abs. 3 Nr. 3 +++)
 
 ### § 19 — Übertragung von Aufgaben
 
@@ -354,6 +472,8 @@ Das Bundesministerium für Verkehr und digitale Infrastruktur kann durch Rechtsv
 
 2. die innerstaatliche Institution nach Artikel 9 des Übereinkommens
 
+die nach diesen Vorschriften erhobenen und gespeicherten Daten untereinander austauschen, wenn dies im Einzelfall jeweils für die Wahrnehmung ihrer Aufgaben erforderlich ist.
+
 (3) Die übermittelten Daten sind vom Empfänger unmittelbar nach Wahrnehmung der jeweiligen Aufgabe nach den Absätzen 1 und 2, spätestens jedoch nach Ablauf eines Jahres nach der Übermittlung zu löschen.
 
 (4) Die nach § 13 Absatz 2 gespeicherten personenbezogenen Daten dürfen von der Generaldirektion Wasserstraßen und Schifffahrt an die in den Nummern 1 bis 4 genannten Empfänger und an entsprechende Stellen der Unterzeichnerstaaten des Übereinkommens zu folgenden Zwecken übermittelt werden:
@@ -366,6 +486,8 @@ Das Bundesministerium für Verkehr und digitale Infrastruktur kann durch Rechtsv
 
 4. zur statistischen Auswertung von Schiffsunfällen an Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes,
 
+soweit dies im Einzelfall zur Erfüllung der in den Nummern 1 bis 4 genannten Aufgaben jeweils erforderlich ist.
+
 (5) Die nach § 13 Absatz 2 gespeicherten personenbezogenen Daten dürfen von der Generaldirektion Wasserstraßen und Schifffahrt auch übermittelt werden, wenn der Empfänger unter Angabe der Personalien des Betroffenen schriftlich glaubhaft darlegt, dass
 
 1. er die Daten zur Geltendmachung, Sicherung oder Vollstreckung oder zur Befriedigung oder Abwehr von Rechtsansprüchen im Zusammenhang mit dem Übereinkommen oder zur Erhebung einer Privatklage wegen im Rahmen des Übereinkommens begangener Ordnungswidrigkeiten oder Straftaten benötigt,
@@ -373,6 +495,8 @@ Das Bundesministerium für Verkehr und digitale Infrastruktur kann durch Rechtsv
 2. ihm ohne Kenntnis der Daten die Geltendmachung, Sicherung oder Vollstreckung oder die Befriedigung oder Abwehr des Rechtsanspruchs oder die Erhebung der Privatklage nicht möglich ist und
 
 3. er die Daten auf andere Weise nicht oder nur mit unverhältnismäßigem Aufwand erlangen kann.
+
+Die Übermittlung ist nur zulässig, wenn der Betroffene kein überwiegendes schutzwürdiges Interesse an dem Ausschluss der Übermittlung hat. Der Empfänger ist darauf hinzuweisen, dass die Daten nur zu dem Zweck verarbeitet werden dürfen, zu dem sie übermittelt worden sind.
 
 ### § 21 — Befreiung der innerstaatlichen Institution von der Körperschaftsteuer
 
@@ -410,7 +534,45 @@ Die innerstaatliche Institution nach Artikel 9 Absatz 1 des Übereinkommens ist 
 
 2. entgegen dessen Artikel 4 Absatz 3 in Verbindung mit Artikel 2.03 Absatz 2, Artikel 6.03 Absatz 2 bis 8, der Artikel 7.03, 7.04 und 10.01 Absatz 1 der Anlage 2 zum Übereinkommen, auch in Verbindung mit einer Rechtsverordnung nach § 18 Absatz 1 Nummer 1, Schiffsabfälle nicht annimmt,
 
-3. gegen eine Vorschrift der Anlage 2 zum Übereinkommen verstößt, indem er a)entgegen deren Artikel 2.02 Absatz 1 Satz 1 nicht sicherstellt, dass öl- oder fetthaltige Schiffsbetriebsabfälle an Bord getrennt in dafür vorgesehenen Behältern oder Bilgenwasser in den Maschinenraumbilgen gesammelt werden,b)entgegen deren Artikel 2.02 Absatz 2 einen dort genannten Behälter als Altölsammelbehälter verwendet, Abfälle an Bord verbrennt oder die dort genannten Reinigungsmittel in die Maschinenraumbilgen einbringt,c)entgegen deren Artikel 2.03 Absatz 1 Satz 1 ein gültiges Ölkontrollbuch nicht an Bord hat,d)entgegen deren Artikel 2.03 Absatz 1 oder Artikel 6.03 Absatz 1 Satz 1 oder 2 ein Kontrollbuch oder eine Entladebescheinigung nicht oder nicht mindestens sechs Monate aufbewahrt,e)entgegen deren Artikel 3.04 Absatz 2 Satz 2 in Verbindung mit § 7 Satz 2 eine dort genannte Kopie nicht oder nicht mindestens zwölf Monate an Bord aufbewahrt,f)entgegen deren Artikel 6.03 Absatz 3, 4 oder 6 eine Fahrt fortsetzt,g)entgegen deren Artikel 7.03 Absatz 2 Satz 1 oder Absatz 3 Satz 1, jeweils auch in Verbindung mit Artikel 7.08 Satz 1, nicht dafür sorgt, dass das Fahrzeug frei von Umschlagsrückständen bleibt,h)entgegen deren Artikel 7.03 Absatz 2 Satz 2 oder Absatz 3 Satz 2, jeweils auch in Verbindung mit Artikel 7.08 Satz 1, nicht dafür sorgt, dass Umschlagsrückstände beseitigt werden,i)entgegen deren Artikel 7.04 Absatz 1 Satz 1 oder 3, jeweils auch in Verbindung mit Artikel 7.08 Satz 1, nicht dafür sorgt, dass der Ladetank oder Laderaum in einem dort genannten Zustand übergeben wird,j)entgegen deren Artikel 7.04 Absatz 1 Satz 2 oder 7, jeweils auch in Verbindung mit Artikel 7.08 Satz 1, eine Restladung oder Umschlagsrückstände nicht annimmt,k)entgegen deren Artikel 7.04 Absatz 2 Satz 1, auch in Verbindung mit Artikel 7.08, nicht für einen waschreinen oder entgasten Laderaum oder Ladetank sorgt,l)entgegen deren Artikel 7.05 Absatz 1 das Waschwasser nicht annimmt oder eine Annahmestelle nicht zuweist,m)entgegen deren Artikel 7.05 Absatz 2 oder 2a eine Annahmestelle nicht zuweist,n)entgegen deren Artikel 7.09 eine Bezeichnung oder eine Nummer nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig angibt,o)entgegen deren Artikel 9.03 Absatz 1 Satz 1 oder Absatz 4 nicht sicherstellt, dass die dort genannten Abfälle oder Abwässer in einer dort genannten Weise gesammelt oder abgegeben werden,p)entgegen deren Artikel 9.03 Absatz 2 Abfälle verbrennt,q)entgegen deren Artikel 9.03 Absatz 3 nicht dafür sorgt, dass Klärschlamm ordnungsgemäß abgegeben wird,r)entgegen Absatz 3 Satz 6 des Anhangs II der Anlage 2 zum Übereinkommen einen Nachweis nicht mitführt oders)entgegen Nummer 2 des Anhangs V der Anlage 2 zum Übereinkommen einen dort genannten Grenzwert nicht einhält. entgegen deren Artikel 2.02 Absatz 1 Satz 1 nicht sicherstellt, dass öl- oder fetthaltige Schiffsbetriebsabfälle an Bord getrennt in dafür vorgesehenen Behältern oder Bilgenwasser in den Maschinenraumbilgen gesammelt werden, entgegen deren Artikel 2.02 Absatz 2 einen dort genannten Behälter als Altölsammelbehälter verwendet, Abfälle an Bord verbrennt oder die dort genannten Reinigungsmittel in die Maschinenraumbilgen einbringt, entgegen deren Artikel 2.03 Absatz 1 Satz 1 ein gültiges Ölkontrollbuch nicht an Bord hat, entgegen deren Artikel 2.03 Absatz 1 oder Artikel 6.03 Absatz 1 Satz 1 oder 2 ein Kontrollbuch oder eine Entladebescheinigung nicht oder nicht mindestens sechs Monate aufbewahrt, entgegen deren Artikel 3.04 Absatz 2 Satz 2 in Verbindung mit § 7 Satz 2 eine dort genannte Kopie nicht oder nicht mindestens zwölf Monate an Bord aufbewahrt, entgegen deren Artikel 6.03 Absatz 3, 4 oder 6 eine Fahrt fortsetzt, entgegen deren Artikel 7.03 Absatz 2 Satz 1 oder Absatz 3 Satz 1, jeweils auch in Verbindung mit Artikel 7.08 Satz 1, nicht dafür sorgt, dass das Fahrzeug frei von Umschlagsrückständen bleibt, entgegen deren Artikel 7.03 Absatz 2 Satz 2 oder Absatz 3 Satz 2, jeweils auch in Verbindung mit Artikel 7.08 Satz 1, nicht dafür sorgt, dass Umschlagsrückstände beseitigt werden, entgegen deren Artikel 7.04 Absatz 1 Satz 1 oder 3, jeweils auch in Verbindung mit Artikel 7.08 Satz 1, nicht dafür sorgt, dass der Ladetank oder Laderaum in einem dort genannten Zustand übergeben wird, entgegen deren Artikel 7.04 Absatz 1 Satz 2 oder 7, jeweils auch in Verbindung mit Artikel 7.08 Satz 1, eine Restladung oder Umschlagsrückstände nicht annimmt, entgegen deren Artikel 7.04 Absatz 2 Satz 1, auch in Verbindung mit Artikel 7.08, nicht für einen waschreinen oder entgasten Laderaum oder Ladetank sorgt, entgegen deren Artikel 7.05 Absatz 1 das Waschwasser nicht annimmt oder eine Annahmestelle nicht zuweist, entgegen deren Artikel 7.05 Absatz 2 oder 2a eine Annahmestelle nicht zuweist, entgegen deren Artikel 7.09 eine Bezeichnung oder eine Nummer nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig angibt, entgegen deren Artikel 9.03 Absatz 1 Satz 1 oder Absatz 4 nicht sicherstellt, dass die dort genannten Abfälle oder Abwässer in einer dort genannten Weise gesammelt oder abgegeben werden, entgegen deren Artikel 9.03 Absatz 2 Abfälle verbrennt, entgegen deren Artikel 9.03 Absatz 3 nicht dafür sorgt, dass Klärschlamm ordnungsgemäß abgegeben wird, entgegen Absatz 3 Satz 6 des Anhangs II der Anlage 2 zum Übereinkommen einen Nachweis nicht mitführt oder entgegen Nummer 2 des Anhangs V der Anlage 2 zum Übereinkommen einen dort genannten Grenzwert nicht einhält.
+3. gegen eine Vorschrift der Anlage 2 zum Übereinkommen verstößt, indem er
+
+a) entgegen deren Artikel 2.02 Absatz 1 Satz 1 nicht sicherstellt, dass öl- oder fetthaltige Schiffsbetriebsabfälle an Bord getrennt in dafür vorgesehenen Behältern oder Bilgenwasser in den Maschinenraumbilgen gesammelt werden,
+
+b) entgegen deren Artikel 2.02 Absatz 2 einen dort genannten Behälter als Altölsammelbehälter verwendet, Abfälle an Bord verbrennt oder die dort genannten Reinigungsmittel in die Maschinenraumbilgen einbringt,
+
+c) entgegen deren Artikel 2.03 Absatz 1 Satz 1 ein gültiges Ölkontrollbuch nicht an Bord hat,
+
+d) entgegen deren Artikel 2.03 Absatz 1 oder Artikel 6.03 Absatz 1 Satz 1 oder 2 ein Kontrollbuch oder eine Entladebescheinigung nicht oder nicht mindestens sechs Monate aufbewahrt,
+
+e) entgegen deren Artikel 3.04 Absatz 2 Satz 2 in Verbindung mit § 7 Satz 2 eine dort genannte Kopie nicht oder nicht mindestens zwölf Monate an Bord aufbewahrt,
+
+f) entgegen deren Artikel 6.03 Absatz 3, 4 oder 6 eine Fahrt fortsetzt,
+
+g) entgegen deren Artikel 7.03 Absatz 2 Satz 1 oder Absatz 3 Satz 1, jeweils auch in Verbindung mit Artikel 7.08 Satz 1, nicht dafür sorgt, dass das Fahrzeug frei von Umschlagsrückständen bleibt,
+
+h) entgegen deren Artikel 7.03 Absatz 2 Satz 2 oder Absatz 3 Satz 2, jeweils auch in Verbindung mit Artikel 7.08 Satz 1, nicht dafür sorgt, dass Umschlagsrückstände beseitigt werden,
+
+i) entgegen deren Artikel 7.04 Absatz 1 Satz 1 oder 3, jeweils auch in Verbindung mit Artikel 7.08 Satz 1, nicht dafür sorgt, dass der Ladetank oder Laderaum in einem dort genannten Zustand übergeben wird,
+
+j) entgegen deren Artikel 7.04 Absatz 1 Satz 2 oder 7, jeweils auch in Verbindung mit Artikel 7.08 Satz 1, eine Restladung oder Umschlagsrückstände nicht annimmt,
+
+k) entgegen deren Artikel 7.04 Absatz 2 Satz 1, auch in Verbindung mit Artikel 7.08, nicht für einen waschreinen oder entgasten Laderaum oder Ladetank sorgt,
+
+l) entgegen deren Artikel 7.05 Absatz 1 das Waschwasser nicht annimmt oder eine Annahmestelle nicht zuweist,
+
+m) entgegen deren Artikel 7.05 Absatz 2 oder 2a eine Annahmestelle nicht zuweist,
+
+n) entgegen deren Artikel 7.09 eine Bezeichnung oder eine Nummer nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig angibt,
+
+o) entgegen deren Artikel 9.03 Absatz 1 Satz 1 oder Absatz 4 nicht sicherstellt, dass die dort genannten Abfälle oder Abwässer in einer dort genannten Weise gesammelt oder abgegeben werden,
+
+p) entgegen deren Artikel 9.03 Absatz 2 Abfälle verbrennt,
+
+q) entgegen deren Artikel 9.03 Absatz 3 nicht dafür sorgt, dass Klärschlamm ordnungsgemäß abgegeben wird,
+
+r) entgegen Absatz 3 Satz 6 des Anhangs II der Anlage 2 zum Übereinkommen einen Nachweis nicht mitführt oder
+
+s) entgegen Nummer 2 des Anhangs V der Anlage 2 zum Übereinkommen einen dort genannten Grenzwert nicht einhält.
 
 (3) Die Bußgeldvorschriften
 
@@ -418,7 +580,13 @@ Die innerstaatliche Institution nach Artikel 9 Absatz 1 des Übereinkommens ist 
 
 2. des Absatzes 2 Nummer 1 und 2 gelten auch in Verbindung mit einer Rechtsverordnung nach § 18 Absatz 1 Nummer 2 Buchstabe a,
 
-3. des Absatzes 2 Nummer 3 a)Buchstabe a, b, f bis m, o, p, q und s,b)Buchstabe c, d, e, n und r Buchstabe a, b, f bis m, o, p, q und s, Buchstabe c, d, e, n und r
+3. des Absatzes 2 Nummer 3
+
+a) Buchstabe a, b, f bis m, o, p, q und s,
+
+b) Buchstabe c, d, e, n und r
+
+gelten auch in Verbindung mit einer Rechtsverordnung nach § 18 Absatz 1 Nummer 2 Buchstabe b.
 
 (4) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nummer 1 und 11, des Absatzes 2 Nummer 1 bis 3 Buchstabe a, b, f bis m, o, p, q und s und des Absatzes 3 Nummer 2 und 3 Buchstabe a mit einer Geldbuße bis zu fünfzigtausend Euro und in den übrigen Fällen mit einer Geldbuße bis zu zehntausend Euro geahndet werden.
 
@@ -434,9 +602,33 @@ Die innerstaatliche Institution nach Artikel 9 Absatz 1 des Übereinkommens ist 
 
 Folgende Regelungen sind erst ab dem ersten Tag des sechsten Monats nach der Hinterlegung der letzten Ratifikations-, Annahme- oder Genehmigungsurkunde zum Beschluss CDNI 2017-I-4 beim Verwahrer des Übereinkommens wie folgt anzuwenden:
 
-1. in Bezug auf die Bestimmungen zu Dämpfen a)§ 2 Absatz 1 Satz 1 Nummer 1 Buchstabe b und Nummer 2 Buchstabe b in Verbindung mit Satz 3, Absatz 6, 7 und 9,b)§ 3 Absatz 1 Nummer 1,c)§ 4 Absatz 2 Nummer 2, Absatz 5 Satz 1 Nummer 1 und Satz 3,d)§ 5,e)§ 12,f)§ 20 undg)§ 22 Absatz 1 Nummer 1, Absatz 2 Nummer 1 und 2, § 2 Absatz 1 Satz 1 Nummer 1 Buchstabe b und Nummer 2 Buchstabe b in Verbindung mit Satz 3, Absatz 6, 7 und 9, § 3 Absatz 1 Nummer 1, § 4 Absatz 2 Nummer 2, Absatz 5 Satz 1 Nummer 1 und Satz 3, § 5, § 12, § 20 und § 22 Absatz 1 Nummer 1, Absatz 2 Nummer 1 und 2,
+1. in Bezug auf die Bestimmungen zu Dämpfen
 
-2. in Bezug auf die Bestimmungen zum Entgasen a)§ 9 Absatz 1 Nummer 3 in Verbindung mit Absatz 2 Nummer 2 Buchstabe b und Nummer 3 Buchstabe b,b)§ 10,c)§ 20 undd)§ 22 Absatz 2 Nummer 3 Buchstabe k. § 9 Absatz 1 Nummer 3 in Verbindung mit Absatz 2 Nummer 2 Buchstabe b und Nummer 3 Buchstabe b, § 10, § 20 und § 22 Absatz 2 Nummer 3 Buchstabe k.
+a) § 2 Absatz 1 Satz 1 Nummer 1 Buchstabe b und Nummer 2 Buchstabe b in Verbindung mit Satz 3, Absatz 6, 7 und 9,
+
+b) § 3 Absatz 1 Nummer 1,
+
+c) § 4 Absatz 2 Nummer 2, Absatz 5 Satz 1 Nummer 1 und Satz 3,
+
+d) § 5,
+
+e) § 12,
+
+f) § 20 und
+
+g) § 22 Absatz 1 Nummer 1, Absatz 2 Nummer 1 und 2,
+
+2. in Bezug auf die Bestimmungen zum Entgasen
+
+a) § 9 Absatz 1 Nummer 3 in Verbindung mit Absatz 2 Nummer 2 Buchstabe b und Nummer 3 Buchstabe b,
+
+b) § 10,
+
+c) § 20 und
+
+d) § 22 Absatz 2 Nummer 3 Buchstabe k.
+
+Das Bundesministerium für Verkehr und digitale Infrastruktur gibt den Tag der Hinterlegung im Bundesgesetzblatt bekannt. Bis dahin ist das Übereinkommen in der Fassung vom 13. Dezember 2003 (BGBl. 2003 II S. 1799), das zuletzt durch die Verordnung vom 17. Juli 2018 (BGBl. 2018 II S. 330) geändert worden ist, anzuwenden.
 
 ### § 25 — Inkrafttreten, Außerkrafttreten
 

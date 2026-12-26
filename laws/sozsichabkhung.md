@@ -1,6 +1,4 @@
-# Gesetz zu dem Abkommen vom 2. Mai 1998 zwischen der
-Bundesrepublik Deutschland und der Republik Ungarn
-über Soziale Sicherheit
+# Gesetz zu dem Abkommen vom 2. Mai 1998 zwischen der Bundesrepublik Deutschland und der Republik Ungarn über Soziale Sicherheit
 
 **Abkürzung:** SozSichAbkHUNG
 **Ausfertigungsdatum:** 1999-10-04
@@ -19,6 +17,8 @@ Folgenden in Budapest am 2. Mai 1998 unterzeichneten zwischenstaatlichen Überei
 1. dem Abkommen zwischen der Bundesrepublik Deutschland und der Republik Ungarn über Soziale Sicherheit,
 
 2. der Vereinbarung zur Durchführung des Abkommens vom 2. Mai 1998 zwischen der Bundesrepublik Deutschland und der Republik Ungarn über Soziale Sicherheit.
+
+Das Abkommen und die Durchführungsvereinbarung werden nachstehend veröffentlicht.
 
 ### Art 2
 

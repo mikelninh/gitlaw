@@ -2,7 +2,7 @@
 
 **Abkürzung:** MiLoG
 **Ausfertigungsdatum:** 2014-08-11
-**Stand:** Zuletzt geändert durch Art. 6 G v. 22.12.2025 I Nr. 369
+**Stand:** Zuletzt geändert durch Art. 8 Abs. 3 G v. 12.5.2026 I Nr. 137
 
 ---
 
@@ -27,6 +27,8 @@
 1. zum Zeitpunkt der vereinbarten Fälligkeit,
 
 2. spätestens am letzten Bankarbeitstag (Frankfurt am Main) des Monats, der auf den Monat folgt, in dem die Arbeitsleistung erbracht wurde,
+
+zu zahlen. Für den Fall, dass keine Vereinbarung über die Fälligkeit getroffen worden ist, bleibt § 614 des Bürgerlichen Gesetzbuchs unberührt.
 
 (2) Abweichend von Absatz 1 Satz 1 sind bei Arbeitnehmerinnen und Arbeitnehmern die über die vertraglich vereinbarte Arbeitszeit hinausgehenden und auf einem schriftlich vereinbarten Arbeitszeitkonto eingestellten Arbeitsstunden spätestens innerhalb von zwölf Kalendermonaten nach ihrer monatlichen Erfassung durch bezahlte Freizeitgewährung oder Zahlung des Mindestlohns auszugleichen, soweit der Anspruch auf den Mindestlohn für die geleisteten Arbeitsstunden nach § 1 Absatz 1 nicht bereits durch Zahlung des verstetigten Arbeitsentgelts erfüllt ist. Im Falle der Beendigung des Arbeitsverhältnisses hat der Arbeitgeber nicht ausgeglichene Arbeitsstunden spätestens in dem auf die Beendigung des Arbeitsverhältnisses folgenden Kalendermonat auszugleichen. Die auf das Arbeitszeitkonto eingestellten Arbeitsstunden dürfen monatlich jeweils 50 Prozent der vertraglich vereinbarten Arbeitszeit nicht übersteigen.
 
@@ -68,6 +70,8 @@ Vereinbarungen, die den Anspruch auf Mindestlohn unterschreiten oder seine Gelte
 
 3. einer Einrichtung, die von den in der Nummer 1 oder Nummer 2 genannten Vereinigungen getragen wird.
 
+§ 5 Absatz 1 Satz 3 und 4 und Absatz 2 gilt entsprechend.
+
 (2) Die beratenden Mitglieder unterstützen die Mindestlohnkommission insbesondere bei der Prüfung nach § 9 Absatz 2 durch die Einbringung wissenschaftlichen Sachverstands. Sie haben das Recht, an den Beratungen der Mindestlohnkommission teilzunehmen.
 
 ### § 8 — Rechtsstellung der Mitglieder
@@ -101,6 +105,8 @@ Vereinbarungen, die den Anspruch auf Mindestlohn unterschreiten oder seine Gelte
 1. kein Mitglied diesem Verfahren unverzüglich widerspricht und
 
 2. sichergestellt ist, dass Dritte vom Inhalt der Sitzung keine Kenntnis nehmen können.
+
+Die übrigen Verfahrensregelungen trifft die Mindestlohnkommission in einer Geschäftsordnung.
 
 ### § 11 — Rechtsverordnung
 
@@ -138,11 +144,13 @@ Die §§ 2 bis 7, 13, 14, 15 bis 20, 22 und 23 des Schwarzarbeitsbekämpfungsges
 
 2. die nach § 5 Absatz 1 des Schwarzarbeitsbekämpfungsgesetzes zur Mitwirkung Verpflichteten diese Unterlagen vorzulegen haben.
 
+Entsandte Arbeitnehmerinnen und Arbeitnehmer können im Rahmen der Prüfungen nach dem Schwarzarbeitsbekämpfungsgesetz auch nach dem Abschluss der Entsendung kontaktiert werden.
+
 ### § 16 — Meldepflicht
 
-(1) Ein Arbeitgeber mit Sitz im Ausland, der eine Arbeitnehmerin oder einen Arbeitnehmer oder mehrere Arbeitnehmerinnen oder Arbeitnehmer in den in § 2a des Schwarzarbeitsbekämpfungsgesetzes genannten Wirtschaftsbereichen oder Wirtschaftszweigen im Anwendungsbereich dieses Gesetzes beschäftigt, ist verpflichtet, vor Beginn jeder Werk- oder Dienstleistung eine schriftliche Anmeldung in deutscher Sprache bei der zuständigen Behörde der Zollverwaltung nach Absatz 6 vorzulegen, die die für die Prüfung wesentlichen Angaben enthält. Wesentlich sind die Angaben über
+(1) Ein Arbeitgeber mit Sitz im Ausland, der eine Arbeitnehmerin oder einen Arbeitnehmer oder mehrere Arbeitnehmerinnen oder Arbeitnehmer in den in § 2a des Schwarzarbeitsbekämpfungsgesetzes genannten Wirtschaftsbereichen oder Wirtschaftszweigen im Anwendungsbereich dieses Gesetzes beschäftigt, ist verpflichtet, vor Beginn jeder Werk- oder Dienstleistung eine schriftliche Anmeldung in deutscher Sprache bei der zuständigen Behörde der Zollverwaltung vorzulegen, die die für die Prüfung wesentlichen Angaben enthält. Wesentlich sind die Angaben über
 
-1. den Familiennamen, den Vornamen und das Geburtsdatum der von ihm im Geltungsbereich dieses Gesetzes beschäftigten Arbeitnehmerinnen und Arbeitnehmer,
+1. den Familiennamen, den Vornamen, das Geburtsdatum, die Staatsangehörigkeit und Kontaktdaten der von ihm im Geltungsbereich dieses Gesetzes beschäftigten Arbeitnehmerinnen und Arbeitnehmer,
 
 2. den Beginn und die voraussichtliche Dauer der Beschäftigung,
 
@@ -150,13 +158,17 @@ Die §§ 2 bis 7, 13, 14, 15 bis 20, 22 und 23 des Schwarzarbeitsbekämpfungsges
 
 4. den Ort im Inland, an dem die nach § 17 erforderlichen Unterlagen bereitgehalten werden,
 
-5. den Familiennamen, den Vornamen, das Geburtsdatum und die Anschrift in Deutschland der oder des verantwortlich Handelnden,
+5. den Familiennamen, den Vornamen und die Anschrift in Deutschland einer oder eines Zustellungsbevollmächtigten,
 
-6. die Branche, in die die Arbeitnehmerinnen und Arbeitnehmer entsandt werden sollen, und
+6. die Branche, in die die Arbeitnehmerinnen und Arbeitnehmer entsandt werden sollen,
 
-7. den Familiennamen, den Vornamen und die Anschrift in Deutschland einer oder eines Zustellungsbevollmächtigten, soweit diese oder dieser nicht mit der oder dem in Nummer 5 genannten verantwortlich Handelnden identisch ist.
+7. die Tätigkeit oder die Position der im Geltungsbereich dieses Gesetzes beschäftigten Arbeitnehmerinnen oder Arbeitnehmer für die Dauer der Beschäftigung und
 
-(2) Abweichend von Absatz 1 ist ein Arbeitgeber mit Sitz in einem anderen Mitgliedstaat der Europäischen Union oder des Europäischen Wirtschaftsraums verpflichtet, der zuständigen Behörde der Zollverwaltung vor Beginn der Beschäftigung einer Kraftfahrerin oder eines Kraftfahrers für die Durchführung von Güter- oder Personenbeförderungen im Inland nach § 36 Absatz 1 des Arbeitnehmer-Entsendegesetzes eine Anmeldung mit folgenden Angaben elektronisch zuzuleiten:
+8. den Familiennamen, den Vornamen oder die Firma sowie die Anschrift des Auftraggebers.
+
+Änderungen bezüglich dieser Angaben hat der Arbeitgeber im Sinne des Satzes 1 unverzüglich zu melden.
+
+(2) Abweichend von Absatz 1 ist ein Arbeitgeber mit Sitz in einem anderen Mitgliedstaat der Europäischen Union, des Europäischen Wirtschaftsraums oder des Vereinigten Königreichs Großbritannien und Nordirland verpflichtet, der zuständigen Behörde der Zollverwaltung vor Beginn der Beschäftigung einer Kraftfahrerin oder eines Kraftfahrers für die Durchführung von Güter- oder Personenbeförderungen im Inland nach § 36 Absatz 1 des Arbeitnehmer-Entsendegesetzes eine Anmeldung mit folgenden Angaben elektronisch zuzuleiten:
 
 1. die Identität des Unternehmens, sofern diese verfügbar ist in Form der Nummer der Gemeinschaftslizenz,
 
@@ -172,9 +184,11 @@ Die §§ 2 bis 7, 13, 14, 15 bis 20, 22 und 23 des Schwarzarbeitsbekämpfungsges
 
 7. ob es sich bei den von der Kraftfahrerin oder dem Kraftfahrer zu erbringenden Verkehrsdienstleistungen um Güterbeförderung oder Personenbeförderung und grenzüberschreitende Beförderung oder Kabotage handelt;
 
+die Anmeldung ist mittels der elektronischen Schnittstelle des Binnenmarkt-Informationssystems nach Artikel 1 in Verbindung mit Artikel 5 Buchstabe a der Verordnung (EU) Nr. 1024/2012 des Europäischen Parlaments und des Rates vom 25. Oktober 2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“) (ABI. L 316 vom 14.11.2012, S. 1), die zuletzt durch die Verordnung (EU) 2020/1055 (ABI. L 249 vom 31.7.2020, S. 17) geändert worden ist, zuzuleiten. Absatz 1 Satz 3 gilt entsprechend.
+
 (3) Überlässt ein Verleiher mit Sitz im Ausland eine Arbeitnehmerin oder einen Arbeitnehmer oder mehrere Arbeitnehmerinnen oder Arbeitnehmer zur Arbeitsleistung einem Entleiher, hat der Verleiher in den in § 2a des Schwarzarbeitsbekämpfungsgesetzes genannten Wirtschaftsbereichen oder Wirtschaftszweigen unter den Voraussetzungen des Absatzes 1 Satz 1 vor Beginn jeder Werk- oder Dienstleistung der zuständigen Behörde der Zollverwaltung eine schriftliche Anmeldung in deutscher Sprache mit folgenden Angaben zuzuleiten:
 
-1. den Familiennamen, den Vornamen und das Geburtsdatum der überlassenen Arbeitnehmerinnen und Arbeitnehmer,
+1. den Familiennamen, den Vornamen, das Geburtsdatum, die Staatsangehörigkeit und Kontaktdaten der überlassenen Arbeitnehmerinnen und Arbeitnehmer,
 
 2. den Beginn und die Dauer der Überlassung,
 
@@ -186,19 +200,23 @@ Die §§ 2 bis 7, 13, 14, 15 bis 20, 22 und 23 des Schwarzarbeitsbekämpfungsges
 
 6. die Branche, in die die Arbeitnehmerinnen und Arbeitnehmer entsandt werden sollen,
 
-7. den Familiennamen, den Vornamen oder die Firma sowie die Anschrift des Entleihers.
+7. die Tätigkeit oder die Position der im Geltungsbereich dieses Gesetzes beschäftigten Arbeitnehmerinnen und Arbeitnehmer für die Dauer der Beschäftigung und
+
+8. den Familiennamen, den Vornamen oder die Firma sowie die Anschrift des Entleihers.
+
+Absatz 1 Satz 3 gilt entsprechend.
 
 (4) Das Bundesministerium der Finanzen kann durch Rechtsverordnung im Einvernehmen mit dem Bundesministerium für Arbeit und Soziales ohne Zustimmung des Bundesrates bestimmen,
 
-1. dass, auf welche Weise und unter welchen technischen und organisatorischen Voraussetzungen eine Anmeldung, eine Änderungsmeldung und die Versicherung abweichend von Absatz 1 Satz 1 und 3, Absatz 2 und 3 Satz 1 und 2 und Absatz 4 elektronisch übermittelt werden kann,
+1. dass, auf welche Weise und unter welchen technischen und organisatorischen Voraussetzungen eine Anmeldung oder eine Änderungsmeldung abweichend von Absatz 1 Satz 1 und 3, Absatz 2 und 3 Satz 1 und 2 elektronisch übermittelt werden kann,
 
 2. unter welchen Voraussetzungen eine Änderungsmeldung ausnahmsweise entfallen kann, und
 
 3. wie das Meldeverfahren vereinfacht oder abgewandelt werden kann, sofern die entsandten Arbeitnehmerinnen und Arbeitnehmer im Rahmen einer regelmäßig wiederkehrenden Werk- oder Dienstleistung eingesetzt werden oder sonstige Besonderheiten der zu erbringenden Werk- oder Dienstleistungen dies erfordern.
 
-(5) Das Bundesministerium der Finanzen kann durch Rechtsverordnung ohne Zustimmung des Bundesrates die zuständige Behörde nach Absatz 1 Satz 1 und Absatz 3 Satz 1 bestimmen.
+(5) Das Bundesministerium der Finanzen kann durch Rechtsverordnung ohne Zustimmung des Bundesrates die zuständige Behörde nach Absatz 1 Satz 1, Absatz 2 Satz 1 und Absatz 3 Satz 1 bestimmen.
 
-> (+++ § 16 Abs. 1 bis 4: Zur Anwendung vgl. § 1 Abs. 1 u. 2 MiLoDokV +++)
+> (+++ § 16 Abs. 1 u. 3: Zur Anwendung vgl. § 1 Abs. 1 u. 2 MiLoDokV +++)
 
 ### § 17 — Erstellen und Bereithalten von Dokumenten
 
@@ -214,6 +232,8 @@ Die §§ 2 bis 7, 13, 14, 15 bis 20, 22 und 23 des Schwarzarbeitsbekämpfungsges
 
 3. alle Aufzeichnungen des Fahrtenschreibers, insbesondere die in Artikel 34 Absatz 6 Buchstabe f und Absatz 7 der Verordnung (EU) Nr. 165/2014 des Europäischen Parlaments und des Rates vom 4. Februar 2014 über Fahrtenschreiber im Straßenverkehr, zur Aufhebung der Verordnung (EWG) Nr. 3821/85 des Rates über das Kontrollgerät im Straßenverkehr und zur Änderung der Verordnung (EG) Nr. 561/2006 des Europäischen Parlaments und des Rates zur Harmonisierung bestimmter Sozialvorschriften im Straßenverkehr (ABl. L 60 vom 28.2.2014, S. 1; L 93 vom 9.4.2015, S. 103; L 246 vom 23.9.2015, S. 11), die zuletzt durch die Verordnung (EU) 2020/1054 (ABI. L 249 vom 31.7.2020, S. 1) geändert worden ist, genannten Ländersymbole der Mitgliedstaaten, in denen sich der Kraftfahrer oder die Kraftfahrerin bei grenzüberschreitenden Beförderungen und Kabotagebeförderungen aufgehalten hat, oder die Aufzeichnungen nach § 1 Absatz 6 Satz 1 und 2 der Fahrpersonalverordnung vom 27. Juni 2005 (BGBl. I S. 1882), die zuletzt durch Artikel 1 der Verordnung vom 8. August 2017 (BGBl. I S. 3158) geändert worden ist.
 
+Die Kraftfahrerin oder der Kraftfahrer hat im Falle einer Beschäftigung im Inland nach § 36 Absatz 1 des Arbeitnehmer-Entsendegesetzes die ihm oder ihr nach Satz 1 zur Verfügung gestellten Unterlagen mit sich zu führen und den Behörden der Zollverwaltung auf Verlangen als Schriftstück oder in einem elektronischen Format vorzulegen; liegt keine Beschäftigung im Inland nach § 36 Absatz 1 des Arbeitnehmer-Entsendegesetzes vor, gilt die Pflicht nach dem ersten Halbsatz nur im Rahmen einer auf der Straße vorgenommenen Kontrolle für die Unterlagen nach Satz 1 Nummer 2 und 3.
+
 (2b) Nach Beendigung der Beschäftigung der Kraftfahrerin oder des Kraftfahrers im Inland nach § 36 Absatz 1 des Arbeitnehmer-Entsendegesetzes hat der Arbeitgeber mit Sitz in einem anderen Mitgliedstaat der Europäischen Union oder des Europäischen Wirtschaftsraums den Behörden der Zollverwaltung auf Verlangen über die mit dem Binnenmarkt-Informationssystem verbundene elektronische Schnittstelle folgende Unterlagen innerhalb von acht Wochen ab dem Tag des Verlangens zu übermitteln:
 
 1. Kopien der Unterlagen nach Absatz 2a Satz 1 Nummer 2 und 3,
@@ -223,6 +243,8 @@ Die §§ 2 bis 7, 13, 14, 15 bis 20, 22 und 23 des Schwarzarbeitsbekämpfungsges
 3. den Arbeitsvertrag oder gleichwertige Unterlagen im Sinne des Artikels 3 Absatz 1 der Richtlinie 91/533/EWG des Rates vom 14. Oktober 1991 über die Pflicht des Arbeitgebers zur Unterrichtung des Arbeitnehmers über die für seinen Arbeitsvertrag oder sein Arbeitsverhältnis geltenden Bedingungen (ABl. L 288 vom 18.10.1991, S. 32) und
 
 4. Unterlagen über die Zeiterfassung, die sich auf die Arbeit der Kraftfahrerin oder des Kraftfahrers beziehen, insbesondere die Aufzeichnungen des Fahrtenschreibers.
+
+Die Behörden der Zollverwaltung dürfen die Unterlagen nach Satz 1 nur für den Zeitraum der Beschäftigung nach § 36 Absatz 1 des Arbeitnehmer-Entsendegesetzes verlangen, der zum Zeitpunkt des Verlangens beendet ist. Soweit eine Anmeldung nach § 16 Absatz 2 nicht zugeleitet wurde, obwohl eine Beschäftigung im Inland nach § 36 Absatz 1 des Arbeitnehmer-Entsendegesetzes vorliegt, hat der Arbeitgeber mit Sitz in einem anderen Mitgliedstaat der Europäischen Union oder des Europäischen Wirtschaftsraums den Behörden der Zollverwaltung auf Verlangen die Unterlagen nach Satz 1 außerhalb der mit dem Binnenmarkt-Informationssystem verbundenen elektronischen Schnittstelle als Schriftstück oder in einem elektronischen Format zu übermitteln.
 
 (3) Das Bundesministerium für Arbeit und Soziales kann durch Rechtsverordnung ohne Zustimmung des Bundesrates die Verpflichtungen des Arbeitgebers, des Verleihers oder eines Entleihers nach § 16 und den Absätzen 1 und 2 hinsichtlich bestimmter Gruppen von Arbeitnehmerinnen und Arbeitnehmern oder der Wirtschaftsbereiche oder den Wirtschaftszweigen einschränken oder erweitern.
 
@@ -246,7 +268,7 @@ Die §§ 2 bis 7, 13, 14, 15 bis 20, 22 und 23 des Schwarzarbeitsbekämpfungsges
 
 (3) Öffentliche Auftraggeber nach Absatz 2 fordern im Rahmen ihrer Tätigkeit beim Wettbewerbsregister Auskünfte über rechtskräftige Bußgeldentscheidungen wegen einer Ordnungswidrigkeit nach § 21 Absatz 1 Nummer 1 bis 10, 12 und 13 oder Absatz 2 an oder verlangen von Bewerberinnen oder Bewerbern eine Erklärung, dass die Voraussetzungen für einen Ausschluss nach Absatz 1 nicht vorliegen. Im Falle einer Erklärung der Bewerberin oder des Bewerbers können öffentliche Auftraggeber nach Absatz 2 jederzeit zusätzlich Auskünfte des Wettbewerbsregisters anfordern.
 
-(4) Bei Aufträgen ab einer Höhe von 30 000 Euro fordert der öffentliche Auftraggeber nach Absatz 2 für die Bewerberin oder den Bewerber, die oder der den Zuschlag erhalten soll, vor der Zuschlagserteilung eine Auskunft aus dem Wettbewerbsregisters an.
+(4) Bei Aufträgen mit einem geschätzten Auftragswert ab 50 000 Euro ohne Umsatzsteuer fordert der öffentliche Auftraggeber nach Absatz 2 für die Bewerberin oder den Bewerber, die oder der den Zuschlag erhalten soll, vor der Zuschlagserteilung eine Auskunft aus dem Wettbewerbsregisters an.
 
 (5) Vor der Entscheidung über den Ausschluss ist die Bewerberin oder der Bewerber zu hören.
 
@@ -309,6 +331,8 @@ Arbeitgeber mit Sitz im In- oder Ausland sind verpflichtet, ihren im Inland besc
 3. ein Praktikum von bis zu drei Monaten begleitend zu einer Berufs- oder Hochschulausbildung leisten, wenn nicht zuvor ein solches Praktikumsverhältnis mit demselben Ausbildenden bestanden hat, oder
 
 4. an einer Einstiegsqualifizierung nach § 54a des Dritten Buches Sozialgesetzbuch oder an einer Berufsausbildungsvorbereitung nach §§ 68 bis 70 des Berufsbildungsgesetzes teilnehmen.
+
+Praktikantin oder Praktikant ist unabhängig von der Bezeichnung des Rechtsverhältnisses, wer sich nach der tatsächlichen Ausgestaltung und Durchführung des Vertragsverhältnisses für eine begrenzte Dauer zum Erwerb praktischer Kenntnisse und Erfahrungen einer bestimmten betrieblichen Tätigkeit zur Vorbereitung auf eine berufliche Tätigkeit unterzieht, ohne dass es sich dabei um eine Berufsausbildung im Sinne des Berufsbildungsgesetzes oder um eine damit vergleichbare praktische Ausbildung handelt.
 
 (2) Personen im Sinne von § 2 Absatz 1 und 2 des Jugendarbeitsschutzgesetzes ohne abgeschlossene Berufsausbildung gelten nicht als Arbeitnehmerinnen und Arbeitnehmer im Sinne dieses Gesetzes.
 

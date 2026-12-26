@@ -2,7 +2,7 @@
 
 **Abkürzung:** VVG-InfoV
 **Ausfertigungsdatum:** 2007-12-18
-**Stand:** Zuletzt geändert durch Art. 6 G v. 9.6.2021 I 1666
+**Stand:** Zuletzt geändert durch Art. 13 G v. 26.5.2026 I Nr. 156
 
 ---
 
@@ -24,7 +24,9 @@ Auf Grund des § 7 Abs. 2 und 3 des Versicherungsvertragsgesetzes vom 23. Novemb
 
 5. gegebenenfalls Angaben über das Bestehen eines Garantiefonds oder anderer Entschädigungsregelungen; Name und Anschrift des Garantiefonds sind anzugeben;
 
-6. a)die für das Versicherungsverhältnis geltenden Allgemeinen Versicherungsbedingungen einschließlich der Tarifbestimmungen;b)die wesentlichen Merkmale der Versicherungsleistung, insbesondere Angaben über Art, Umfang und Fälligkeit der Leistung des Versicherers; die für das Versicherungsverhältnis geltenden Allgemeinen Versicherungsbedingungen einschließlich der Tarifbestimmungen; die wesentlichen Merkmale der Versicherungsleistung, insbesondere Angaben über Art, Umfang und Fälligkeit der Leistung des Versicherers;
+6. a) die für das Versicherungsverhältnis geltenden Allgemeinen Versicherungsbedingungen einschließlich der Tarifbestimmungen;
+
+b) die wesentlichen Merkmale der Versicherungsleistung, insbesondere Angaben über Art, Umfang und Fälligkeit der Leistung des Versicherers;
 
 7. den Gesamtpreis der Versicherung einschließlich aller Steuern und sonstigen Preisbestandteile, wobei die Prämien einzeln auszuweisen sind, wenn das Versicherungsverhältnis mehrere selbständige Versicherungsverträge umfassen soll, oder, wenn ein genauer Preis nicht angegeben werden kann, Angaben zu den Grundlagen seiner Berechnung, die dem Versicherungsnehmer eine Überprüfung des Preises ermöglichen;
 
@@ -97,6 +99,8 @@ Auf Grund des § 7 Abs. 2 und 3 des Versicherungsvertragsgesetzes vom 23. Novemb
 1. stets die jährliche Wertentwicklung vor Kosten zugrunde zu legen, die bei der Berechnung des Gesamtkostenindikators nach Anhang VI der Delegierten Verordnung (EU) 2017/653 verwendet würde, und
 
 2. die in diesem Gesamtkostenindikator enthaltene Kostenkomponente für das biometrische Risiko zu übernehmen, wenn das zugrunde liegende Produkt eine zumindest 90-prozentige Beteiligung an Risikoüberschüssen gewährleistet.
+
+Die jährliche Wertentwicklung vor Kosten kann durch einen angemessenen Schätzwert ersetzt werden, wenn der in Satz 2 genannte Gesamtkostenindikator nicht zu berechnen ist. Die Sätze 1 bis 3 sind nicht anzuwenden auf Altersvorsorgeverträge und Basisrentenverträge im Sinne der §§ 1 und 2 des Altersvorsorgeverträge-Zertifizierungsgesetzes.
 
 ### § 3 — Informationspflichten bei der Krankenversicherung
 

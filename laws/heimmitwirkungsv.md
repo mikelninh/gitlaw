@@ -1,16 +1,71 @@
-# Verordnung über die Mitwirkung der Bewohnerinnen und Bewohner in
-Angelegenheiten des Heimbetriebes
+# Verordnung über die Mitwirkung der Bewohnerinnen und Bewohner in Angelegenheiten des Heimbetriebes
 
 **Abkürzung:** HeimMitwirkungsV
 **Ausfertigungsdatum:** 1976-07-19
-**Stand:** Neugefasst durch Bek. v. 25.7.2002 I 2896
+**Hinweis:** Neugefasst durch Bek. v. 25.7.2002 I 2896
 
 ---
 
 ### Inhaltsübersicht
 
-## Erster Abschnitt: Bildung und Zusammensetzung von
-Heimbeiräten
+| Erster Teil |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Heimbeirat und Heimfürsprecher |  |  |  |  |
+|  |  | Erster Abschnitt |  |  |  |
+|  |  |  | Bildung und Zusammensetzung von Heimbeiräten |  |  |
+|  |  |  |  | Allgemeines | § 1 |
+|  |  |  |  | Aufgaben der Träger | § 2 |
+|  |  |  |  | Wahlberechtigung und Wählbarkeit | § 3 |
+|  |  |  |  | Zahl der Heimbeiratsmitglieder | § 4 |
+|  |  |  |  | Wahlverfahren | § 5 |
+|  |  |  |  | Bestellung des Wahlausschusses | § 6 |
+|  |  |  |  | Vorbereitung und Durchführung der Wahl | § 7 |
+|  |  |  |  | Wahlversammlung | § 7a |
+|  |  |  |  | Mithilfe der Leitung | § 8 |
+|  |  |  |  | Wahlschutz und Wahlkosten | § 9 |
+|  |  |  |  | Wahlanfechtung | § 10 |
+|  |  |  |  | Mitteilung an die zuständige Behörde | § 11 |
+|  |  |  |  | Abweichende Bestimmungen für die Bildung des Heimbeirates | § 11a |
+|  |  | Zweiter Abschnitt |  |  |  |
+|  |  |  | Amtszeit des Heimbeirates |  |  |
+|  |  |  |  | Amtszeit | § 12 |
+|  |  |  |  | Neuwahl des Heimbeirates | § 13 |
+|  |  |  |  | Erlöschen der Mitgliedschaft | § 14 |
+|  |  |  |  | Nachrücken von Ersatzmitgliedern | § 15 |
+|  |  | Dritter Abschnitt |  |  |  |
+|  |  |  | Geschäftsführung des Heimbeirates |  |  |
+|  |  |  |  | Vorsitz | § 16 |
+|  |  |  |  | Sitzungen des Heimbeirates | § 17 |
+|  |  |  |  | Beschlüsse des Heimbeirates | § 18 |
+|  |  |  |  | Sitzungsniederschrift | § 19 |
+|  |  |  |  | Bewohnerversammlung und Tätigkeitsbericht des Heimbeirates | § 20 |
+|  |  |  |  | Kosten und Sachaufwand des Heimbeirates | § 21 |
+|  |  | Vierter Abschnitt |  |  |  |
+|  |  |  | Stellung der Heimbeiratsmitglieder |  |  |
+|  |  |  |  | Ehrenamtliche Tätigkeit | § 22 |
+|  |  |  |  | Benachteiligungs- und Begünstigungsverbot | § 23 |
+|  |  |  |  | Verschwiegenheitspflicht | § 24 |
+|  |  | Fünfter Abschnitt |  |  |  |
+|  |  |  | Heimfürsprecher |  |  |
+|  |  |  |  | Bestellung des Heimfürsprechers | § 25 |
+|  |  |  |  | Aufhebung der Bestellung des Heimfürsprechers | § 26 |
+|  |  |  |  | Beendigung der Tätigkeit | § 27 |
+|  |  |  |  | Stellung und Amtsführung des Heimfürsprechers | § 28 |
+|  |  |  |  | Ersatzgremium | § 28a |
+| Zweiter Teil |  |  |  |  |  |
+|  | Mitwirkung des Heimbeirates und des Heimfürsprechers |  |  |  |  |
+|  |  |  |  | Aufgaben des Heimbeirates | § 29 |
+|  |  |  |  | Mitwirkung bei Entscheidungen | § 30 |
+|  |  |  |  | Mitwirkung bei Leistung von Finanzierungsbeiträgen | § 31 |
+|  |  |  |  | Form und Durchführung der Mitwirkung des Heimbeirates | § 32 |
+|  |  |  |  | Mitwirkung des Heimfürsprechers | § 33 |
+| Dritter Teil |  |  |  |  |  |
+|  | Ordnungswidrigkeiten und Schlussvorschriften |  |  |  |  |
+|  |  |  |  | Ordnungswidrigkeiten | § 34 |
+|  |  |  |  | Übergangsvorschrift | § 35 |
+|  |  |  |  | Inkrafttreten | § 36 |
+
+## Erster Abschnitt: Bildung und Zusammensetzung von Heimbeiräten
 
 ### § 1 — Allgemeines
 
@@ -37,6 +92,24 @@ Heimbeiräten
 (3) Nicht wählbar ist, wer bei dem Heimträger, bei den Kostenträgern oder bei der zuständigen Behörde gegen Entgelt beschäftigt ist oder als Mitglied des Vorstandes, des Aufsichtsrates oder eines gleichartigen Organs des Trägers tätig ist. Nicht wählbar ist ebenfalls, wer bei einem anderen Heimträger oder einem Verband von Heimträgern eine Leitungsfunktion innehat.
 
 ### § 4 — Zahl der Heimbeiratsmitglieder
+
+(1) Der Heimbeirat besteht in Heimen mit in der Regel
+
+| bis 50 Bewohnerinnen und Bewohnern aus | drei Mitgliedern, |
+| --- | --- |
+| 51 bis 150 Bewohnerinnen und Bewohnern aus | fünf Mitgliedern, |
+| 151 bis 250 Bewohnerinnen und Bewohnern aus | sieben Mitgliedern, |
+| über 250 Bewohnerinnen und Bewohnern aus | neun Mitgliedern. |
+
+(2) Die Zahl der gewählten Personen, die nicht im Heim wohnen, darf in Heimen mit in der Regel
+
+| bis 50 Bewohnerinnen und Bewohnern | höchstens ein Mitglied, |
+| --- | --- |
+| 51 bis 150 Bewohnerinnen und Bewohnern | höchstens zwei Mitglieder, |
+| 151 bis 250 Bewohnerinnen und Bewohnern | höchstens drei Mitglieder, |
+| über 250 Bewohnerinnen und Bewohnern | höchstens vier Mitglieder |
+
+betragen.
 
 ### § 5 — Wahlverfahren
 
@@ -246,8 +319,7 @@ Die Tätigkeit des Heimfürsprechers endet mit
 
 Von der Bestellung eines Heimfürsprechers nach § 10 Abs. 4 Satz 5 des Gesetzes kann die zuständige Behörde absehen, wenn ein Ersatzgremium besteht, das die Mitwirkung der Bewohnerinnen und Bewohner auf andere Weise gewährleisten und die Aufgaben des Heimbeirates übernehmen kann. Für das Ersatzgremium gelten die §§ 20 bis 24 und die §§ 29 bis 32 entsprechend.
 
-## Zweiter Teil: Mitwirkung des Heimbeirates und des
-Heimfürsprechers
+## Zweiter Teil: Mitwirkung des Heimbeirates und des Heimfürsprechers
 
 ### § 29 — Aufgaben des Heimbeirates
 

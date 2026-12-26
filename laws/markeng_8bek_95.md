@@ -13,8 +13,18 @@ Auf Grund des § 8 Abs. 2 Nr. 7 des Markengesetzes vom 5. Oktober 1994 (BGBl. I 
 
 2. Sicherheitszeichen für elektrische Geräte (Anlage 2).
 
-### Anlage 1 — Estnisches Kontrollzeichen für Gegenstände aus
-Edelmetall
+Diese Bekanntmachung ergeht im Anschluß an die Bekanntmachung vom 13. Dezember 1994 (BGBl. I S. 3920).
 
-### Anlage 2 — Estnisches Sicherheitszeichen für elektrische
-Geräte (blau oder schwarz)
+Bundesministerium der Justiz
+
+### Anlage 1 — Estnisches Kontrollzeichen für Gegenstände aus Edelmetall
+
+Fundstelle: BGBl. I 1995, 1587)
+
+[Abbildung: siehe amtliche Fassung]
+
+### Anlage 2 — Estnisches Sicherheitszeichen für elektrische Geräte (blau oder schwarz)
+
+Fundstelle: BGBl. I 1995, 1588)
+
+[Abbildung: siehe amtliche Fassung]

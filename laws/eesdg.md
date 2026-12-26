@@ -3,6 +3,7 @@
 **Abkürzung:** EESDG
 **Ausfertigungsdatum:** 2023-04-20
 **Stand:** Geändert durch Art. 4 G v. 27.10.2025 I Nr. 256
+**Hinweis:** Das G ist gem. Bek. v. 3.9.2025 I Nr. 202 am 12.10.2025 in Kraft getreten
 
 ---
 
@@ -61,6 +62,8 @@
 2. eine Liste der zugangsberechtigten Polizeibehörden, Strafverfolgungsbehörden und Nachrichtendienste sowie
 
 3. eine Liste der Organisationseinheiten, die innerhalb der zugangsberechtigten Behörden zum Zugang zum Einreise- /Ausreisesystem ermächtigt sind.
+
+Die Länder teilen die erforderlichen Angaben sowie jede nachträgliche Änderung dem Bundesministerium des Innern und für Heimat mit. Das Bundesministerium des Innern und für Heimat übermittelt die Listen der zugangsberechtigten Behörden und der zentralen Zugangsstellen sowie jede nachträgliche Änderung an die Europäische Agentur für das Betriebsmanagement von IT-Großsystemen im Raum der Freiheit, der Sicherheit und des Rechts (eu-LISA) und an die Europäische Kommission.
 
 ### § 3 — Sicherheits- und Qualitätsniveau der EES-Registrierung und der EES-Abfrage
 

@@ -1,5 +1,4 @@
-# Verordnung über den Übergang des zur Bundeswasserstraße Rhein
-gehörenden Altarms Ginsheimer Altrhein auf die Gemeinde Ginsheim-Gustavsburg
+# Verordnung über den Übergang des zur Bundeswasserstraße Rhein gehörenden Altarms Ginsheimer Altrhein auf die Gemeinde Ginsheim-Gustavsburg
 
 **Abkürzung:** WaStrRheinÜbgV 2005
 **Ausfertigungsdatum:** 2005-05-25

@@ -3,6 +3,7 @@
 **Abkürzung:** PrümVtrAG
 **Ausfertigungsdatum:** 2006-07-10
 **Stand:** Zuletzt geändert durch Art. 6 G v. 1.6.2017 I 1354
+**Hinweis:** G in Kraft gem. Bek. v. 21.6.2007 II 857 mWv 23.11.2006
 
 ---
 
@@ -39,6 +40,8 @@ In dem Verzeichnis nach § 78 des Bundeskriminalamtgesetzes wird für die DNA-An
 1. für jeden zugriffsberechtigten Bearbeiter eine Kennung zu vergeben ist, die ihn eindeutig identifiziert, und
 
 2. der zugriffsberechtigte Bearbeiter diese Kennung bei jedem Abruf und jeder Übermittlung nutzen muss.
+
+Die Einzelheiten sind in dem Verzeichnis nach § 78 des Bundeskriminalamtgesetzes zu regeln.
 
 ### § 7 — Bundesbeauftragter für den Datenschutz und die Informationsfreiheit
 

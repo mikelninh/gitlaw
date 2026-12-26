@@ -16,3 +16,7 @@
 Der Bundesminister der Justiz
 
 ### Anlage — Amtlicher Stempel der Pariser Münze
+
+(Fundstelle: BGBl. I 1968, 1416)
+
+[Abbildung: siehe amtliche Fassung]

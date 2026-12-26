@@ -63,21 +63,105 @@ Die Prüfung findet im Prüfungsbereich „Softwarelösungen planen, entwickeln,
 
 Im Prüfungsbereich „Softwarelösungen planen, entwickeln, implementieren und evaluieren“ hat die zu prüfende Person nachzuweisen, dass sie in der Lage ist, in unterschiedlichen Anwendungsszenarien Softwarelösungen nach kundenspezifischen Anforderungen zu planen und zu entwickeln sowie unter Einhaltung von Qualitätsstandards zu implementieren, zu testen und zu evaluieren. Dabei hat sie nachzuweisen, dass sie Kunden- und Systemanforderungen analysieren, passgenaue Softwarelösungen unter Einhaltungen von Qualitätsstandards entwickeln und implementieren, Software- und Anwenderdokumentationen erstellen sowie Übergabe- und Evaluationsprozesse von Softwarelösungen initiieren kann. In diesem Rahmen wird aus den Inhalten der folgenden Qualifikationsschwerpunkte geprüft:
 
-1. Qualifikationsschwerpunkt „Analysieren und Planen der Softwarearchitekturen“: a)Ermitteln von Kundenanforderungen,b)Auswählen, Planen und Einführen von Standardsoftware oder von individuellen Softwarelösungen,c)Analysieren und Interpretieren von Benutzeranforderungen,d)Analysieren bestehender Softwarearchitektur sowie Dokumentieren und adressatengerechtes Kommunizieren des Analyseergebnisses,e)Abstimmen von Anforderungsdefinitionen und Softwareentwürfen mit Auftraggebern,f)Auswählen von Systemplattformen und Systemumgebungen sowie Entwerfen von Grob-Designs des Gesamtsystems,g)Festlegen der Designs von Gesamtsystemen, Komponenten, Protokollen und Datenbankmodellen sowie Erstellen der Detailspezifikationen sowieh)Erstellen von Migrationsplänen sowie von Wartungskonzepten und -plänen, Ermitteln von Kundenanforderungen, Auswählen, Planen und Einführen von Standardsoftware oder von individuellen Softwarelösungen, Analysieren und Interpretieren von Benutzeranforderungen, Analysieren bestehender Softwarearchitektur sowie Dokumentieren und adressatengerechtes Kommunizieren des Analyseergebnisses, Abstimmen von Anforderungsdefinitionen und Softwareentwürfen mit Auftraggebern, Auswählen von Systemplattformen und Systemumgebungen sowie Entwerfen von Grob-Designs des Gesamtsystems, Festlegen der Designs von Gesamtsystemen, Komponenten, Protokollen und Datenbankmodellen sowie Erstellen der Detailspezifikationen sowie Erstellen von Migrationsplänen sowie von Wartungskonzepten und -plänen,
+1. Qualifikationsschwerpunkt „Analysieren und Planen der Softwarearchitekturen“:
 
-2. Qualifikationsschwerpunkt „Entwickeln von Softwarearchitekturen“: a)Analysieren, Definieren, Implementieren und Testen von Schnittstellen,b)Analysieren und Entwerfen von Datenbanken und Integrieren der Datenbanken in Anwendungen,c)Entwickeln und Erstellen der Lösungskomponenten und Implementieren in eine kundenspezifische Softwareanwendung,d)Ableiten geeigneter Datenmodelle aus den fachlichen Anforderungen und Visualisieren dieser Datenmodelle,e)Umsetzten von Kundenanforderungen in einer Applikation mithilfe einer definierten Programmiersprache und unter Einhaltung festgelegter Standards,f)Entwickeln und Umsetzen von Release-Wechseln, Updates und Patches sowieg)Umsetzen von Sicherheitsmaßnahmen bei der Entwicklung von Softwarelösungen, Analysieren, Definieren, Implementieren und Testen von Schnittstellen, Analysieren und Entwerfen von Datenbanken und Integrieren der Datenbanken in Anwendungen, Entwickeln und Erstellen der Lösungskomponenten und Implementieren in eine kundenspezifische Softwareanwendung, Ableiten geeigneter Datenmodelle aus den fachlichen Anforderungen und Visualisieren dieser Datenmodelle, Umsetzten von Kundenanforderungen in einer Applikation mithilfe einer definierten Programmiersprache und unter Einhaltung festgelegter Standards, Entwickeln und Umsetzen von Release-Wechseln, Updates und Patches sowie Umsetzen von Sicherheitsmaßnahmen bei der Entwicklung von Softwarelösungen,
+a) Ermitteln von Kundenanforderungen,
 
-3. Qualifikationsschwerpunkt „Sicherstellen der Produktqualität“: a)Festlegen von Qualitätsmerkmalen für die geplanten Softwarelösungen sowie Sicherstellen und Bewerten der Qualität der entwickelten Softwarelösungen,b)Ableiten von Testzielen anhand der Anforderungen aus Lastenheften sowie Definieren und Bewerten von Testmethoden, Testszenarien und Testfällen,c)Festlegen und Bereitstellen einer Testumgebung auf der Grundlage definierter Testziele,d)Auswählen und Umsetzen von Testverfahren sowie Bewerten und Dokumentieren von Testergebnissen sowiee)Einleiten von Maßnahmen zur Verbesserung der Produktqualität aufgrund der Testergebnisse, Festlegen von Qualitätsmerkmalen für die geplanten Softwarelösungen sowie Sicherstellen und Bewerten der Qualität der entwickelten Softwarelösungen, Ableiten von Testzielen anhand der Anforderungen aus Lastenheften sowie Definieren und Bewerten von Testmethoden, Testszenarien und Testfällen, Festlegen und Bereitstellen einer Testumgebung auf der Grundlage definierter Testziele, Auswählen und Umsetzen von Testverfahren sowie Bewerten und Dokumentieren von Testergebnissen sowie Einleiten von Maßnahmen zur Verbesserung der Produktqualität aufgrund der Testergebnisse,
+b) Auswählen, Planen und Einführen von Standardsoftware oder von individuellen Softwarelösungen,
 
-4. Qualifikationsschwerpunkt „Software- und Anwenderdokumentationen erstellen“: a)Erstellen und Bereitstellen prozessbegleitender Softwaredokumentationen,b)Erstellen und Bereitstellen von Anwenderdokumentationen,c)Erstellen kundenspezifischer Schulungsunterlagen sowied)Pflegen von Wissensdatenbanken, Erstellen und Bereitstellen prozessbegleitender Softwaredokumentationen, Erstellen und Bereitstellen von Anwenderdokumentationen, Erstellen kundenspezifischer Schulungsunterlagen sowie Pflegen von Wissensdatenbanken,
+c) Analysieren und Interpretieren von Benutzeranforderungen,
 
-5. Qualifikationsschwerpunkt „Übergeben und Einführen von Systemen“: a)Definieren von Abnahmeverfahren, Durchführen von Abnahmen und Erstellen von Abnahmeprotokollen,b)Übergeben von Softwarelösungen an Kunden,c)Mitwirken beim Roll-out des Gesamtsystems beim Kunden sowied)Vorbereiten und Durchführen von Schulungen zur Einführung von Softwarelösungen, Definieren von Abnahmeverfahren, Durchführen von Abnahmen und Erstellen von Abnahmeprotokollen, Übergeben von Softwarelösungen an Kunden, Mitwirken beim Roll-out des Gesamtsystems beim Kunden sowie Vorbereiten und Durchführen von Schulungen zur Einführung von Softwarelösungen,
+d) Analysieren bestehender Softwarearchitektur sowie Dokumentieren und adressatengerechtes Kommunizieren des Analyseergebnisses,
 
-6. Qualifikationsschwerpunkt „Evaluation als Basis kontinuierlicher Verbesserung durchführen“: a)Bewerten und kritisches Reflektieren von Prozessschritten der Softwareentwicklung sowie Initiieren von Verbesserungen,b)Einleiten von Maßnahmen zur Optimierung von Datenmodellen und Entwicklungsverfahren sowiec)Dokumentieren der Evaluation von Softwareentwicklungsprozessen und Bereitstellen der Evaluationsergebnisse im betrieblichen Wissensmanagement, Bewerten und kritisches Reflektieren von Prozessschritten der Softwareentwicklung sowie Initiieren von Verbesserungen, Einleiten von Maßnahmen zur Optimierung von Datenmodellen und Entwicklungsverfahren sowie Dokumentieren der Evaluation von Softwareentwicklungsprozessen und Bereitstellen der Evaluationsergebnisse im betrieblichen Wissensmanagement,
+e) Abstimmen von Anforderungsdefinitionen und Softwareentwürfen mit Auftraggebern,
 
-7. Qualifikationsschwerpunkt „Organisatorische und rechtliche Vorgaben“: a)Ermitteln von Anforderungen an Datensicherheitskonzepte,b)Mitwirken bei der Entwicklung von Datensicherheitskonzepten,c)Berücksichtigen und Umsetzen von Datensicherheitskonzepten,d)Identifizieren und Bewerten von Risiken sowie Einleiten von Maßnahmen zur Minimierung von Risiken sowiee)Sicherstellen der Einhaltung organisatorischer und rechtlicher Vorgaben sowie Ermitteln von Anforderungen an Datensicherheitskonzepte, Mitwirken bei der Entwicklung von Datensicherheitskonzepten, Berücksichtigen und Umsetzen von Datensicherheitskonzepten, Identifizieren und Bewerten von Risiken sowie Einleiten von Maßnahmen zur Minimierung von Risiken sowie Sicherstellen der Einhaltung organisatorischer und rechtlicher Vorgaben sowie
+f) Auswählen von Systemplattformen und Systemumgebungen sowie Entwerfen von Grob-Designs des Gesamtsystems,
 
-8. Qualifikationsschwerpunkt „Projektunterstützung und -koordination“: a)Unterstützen der Projektleitung durch Übernehmen und Umsetzen von Teilprojekten,b)organisatorisches Begleiten von Projekten, insbesondere Erstellen von Projektplänen und Planen des Mitarbeitendeneinsatzes,c)Mitwirken bei der Aufwandsanalyse und -kalkulation von Projekten,d)projektbegleitendes Beraten von Kunden sowie Unterstützen und Beraten von Kunden in der Roll-out-Phase,e)Mitwirken beim Projektcontrolling, bei der Nachverfolgung von Aufgaben und beim Aufbereiten von Statusberichten sowief)Planen und Umsetzen von projektbezogenen Schulungs- und Trainingsmaßnahmen. Unterstützen der Projektleitung durch Übernehmen und Umsetzen von Teilprojekten, organisatorisches Begleiten von Projekten, insbesondere Erstellen von Projektplänen und Planen des Mitarbeitendeneinsatzes, Mitwirken bei der Aufwandsanalyse und -kalkulation von Projekten, projektbegleitendes Beraten von Kunden sowie Unterstützen und Beraten von Kunden in der Roll-out-Phase, Mitwirken beim Projektcontrolling, bei der Nachverfolgung von Aufgaben und beim Aufbereiten von Statusberichten sowie Planen und Umsetzen von projektbezogenen Schulungs- und Trainingsmaßnahmen.
+g) Festlegen der Designs von Gesamtsystemen, Komponenten, Protokollen und Datenbankmodellen sowie Erstellen der Detailspezifikationen sowie
+
+h) Erstellen von Migrationsplänen sowie von Wartungskonzepten und -plänen,
+
+2. Qualifikationsschwerpunkt „Entwickeln von Softwarearchitekturen“:
+
+a) Analysieren, Definieren, Implementieren und Testen von Schnittstellen,
+
+b) Analysieren und Entwerfen von Datenbanken und Integrieren der Datenbanken in Anwendungen,
+
+c) Entwickeln und Erstellen der Lösungskomponenten und Implementieren in eine kundenspezifische Softwareanwendung,
+
+d) Ableiten geeigneter Datenmodelle aus den fachlichen Anforderungen und Visualisieren dieser Datenmodelle,
+
+e) Umsetzten von Kundenanforderungen in einer Applikation mithilfe einer definierten Programmiersprache und unter Einhaltung festgelegter Standards,
+
+f) Entwickeln und Umsetzen von Release-Wechseln, Updates und Patches sowie
+
+g) Umsetzen von Sicherheitsmaßnahmen bei der Entwicklung von Softwarelösungen,
+
+3. Qualifikationsschwerpunkt „Sicherstellen der Produktqualität“:
+
+a) Festlegen von Qualitätsmerkmalen für die geplanten Softwarelösungen sowie Sicherstellen und Bewerten der Qualität der entwickelten Softwarelösungen,
+
+b) Ableiten von Testzielen anhand der Anforderungen aus Lastenheften sowie Definieren und Bewerten von Testmethoden, Testszenarien und Testfällen,
+
+c) Festlegen und Bereitstellen einer Testumgebung auf der Grundlage definierter Testziele,
+
+d) Auswählen und Umsetzen von Testverfahren sowie Bewerten und Dokumentieren von Testergebnissen sowie
+
+e) Einleiten von Maßnahmen zur Verbesserung der Produktqualität aufgrund der Testergebnisse,
+
+4. Qualifikationsschwerpunkt „Software- und Anwenderdokumentationen erstellen“:
+
+a) Erstellen und Bereitstellen prozessbegleitender Softwaredokumentationen,
+
+b) Erstellen und Bereitstellen von Anwenderdokumentationen,
+
+c) Erstellen kundenspezifischer Schulungsunterlagen sowie
+
+d) Pflegen von Wissensdatenbanken,
+
+5. Qualifikationsschwerpunkt „Übergeben und Einführen von Systemen“:
+
+a) Definieren von Abnahmeverfahren, Durchführen von Abnahmen und Erstellen von Abnahmeprotokollen,
+
+b) Übergeben von Softwarelösungen an Kunden,
+
+c) Mitwirken beim Roll-out des Gesamtsystems beim Kunden sowie
+
+d) Vorbereiten und Durchführen von Schulungen zur Einführung von Softwarelösungen,
+
+6. Qualifikationsschwerpunkt „Evaluation als Basis kontinuierlicher Verbesserung durchführen“:
+
+a) Bewerten und kritisches Reflektieren von Prozessschritten der Softwareentwicklung sowie Initiieren von Verbesserungen,
+
+b) Einleiten von Maßnahmen zur Optimierung von Datenmodellen und Entwicklungsverfahren sowie
+
+c) Dokumentieren der Evaluation von Softwareentwicklungsprozessen und Bereitstellen der Evaluationsergebnisse im betrieblichen Wissensmanagement,
+
+7. Qualifikationsschwerpunkt „Organisatorische und rechtliche Vorgaben“:
+
+a) Ermitteln von Anforderungen an Datensicherheitskonzepte,
+
+b) Mitwirken bei der Entwicklung von Datensicherheitskonzepten,
+
+c) Berücksichtigen und Umsetzen von Datensicherheitskonzepten,
+
+d) Identifizieren und Bewerten von Risiken sowie Einleiten von Maßnahmen zur Minimierung von Risiken sowie
+
+e) Sicherstellen der Einhaltung organisatorischer und rechtlicher Vorgaben sowie
+
+8. Qualifikationsschwerpunkt „Projektunterstützung und -koordination“:
+
+a) Unterstützen der Projektleitung durch Übernehmen und Umsetzen von Teilprojekten,
+
+b) organisatorisches Begleiten von Projekten, insbesondere Erstellen von Projektplänen und Planen des Mitarbeitendeneinsatzes,
+
+c) Mitwirken bei der Aufwandsanalyse und -kalkulation von Projekten,
+
+d) projektbegleitendes Beraten von Kunden sowie Unterstützen und Beraten von Kunden in der Roll-out-Phase,
+
+e) Mitwirken beim Projektcontrolling, bei der Nachverfolgung von Aufgaben und beim Aufbereiten von Statusberichten sowie
+
+f) Planen und Umsetzen von projektbezogenen Schulungs- und Trainingsmaßnahmen.
 
 ### § 5 — Form und Ablauf der Prüfung
 
@@ -121,6 +205,12 @@ Im Prüfungsbereich „Softwarelösungen planen, entwickeln, implementieren und 
 
 2. das Fachgespräch nach § 7 Absatz 3.
 
+Aus den Bewertungen der Präsentation und des Fachgesprächs wird als Bewertung der mündlichen Prüfung das gewichtete arithmetische Mittel berechnet. Dabei sind die Bewertungen wie folgt zu gewichten:
+
+1. die Bewertung der Präsentation mit einem Drittel,
+
+2. die Bewertung des Fachgesprächs mit zwei Dritteln.
+
 ### § 9 — Bestehen der Prüfung, Gesamtnote
 
 (1) Die Prüfung ist bestanden, wenn in allen Prüfungsleistungen ohne Rundung mindestens 50 Punkte erreicht worden sind.
@@ -161,9 +251,69 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 (5) Wer sich nach Ablauf der Frist nach Absatz 4 zur Wiederholung von Prüfungsleistungen anmeldet, muss die gesamte Fortbildungsprüfung wiederholen.
 
-### Anlage 1 — (zu den §§ 8 und 9)
+### Anlage 1 — (zu den §§ 8 und 9) Bewertungsmaßstab und -schlüssel
 
-### Anlage 2 — (zu § 11)
+(Fundstelle: BGBl. 2024 I Nr. 296, S. 31 - 32)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
+
+### Anlage 2 — (zu § 11) Zeugnisinhalte
+
+(Fundstelle: BGBl. 2024 I Nr. 296, S. 33)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -176,6 +326,8 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 5. Bezeichnung und Fundstelle dieser Fortbildungsprüfungsverordnung nach den Angaben im Bundesgesetzblatt unter Berücksichtigung erfolgter Änderungen dieser Verordnung,
 
 6. Datum der Ausstellung des Zeugnisses samt Faksimile oder Unterschrift einer zeichnungsberechtigten Person der zuständigen Stelle.
+
+Teil B – Zeugnis mit Prüfungsergebnissen:
 
 Alle Angaben des Teils A sowie zusätzlich
 

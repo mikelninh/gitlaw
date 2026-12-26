@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 10
-Deutschen Mark (Olympiamünze)
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 10 Deutschen Mark (Olympiamünze)
 
 **Abkürzung:** OlympiaMünzBek 1970
 **Ausfertigungsdatum:** 1970-01-14
@@ -24,4 +23,10 @@ Deutschen Mark (Olympiamünze)
 
 ### Schlußformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Inhalt: nicht darstellbare Abbildung)
+
+Fundstelle: BGBl I 1970, 35

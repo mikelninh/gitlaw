@@ -2,7 +2,7 @@
 
 **Abkürzung:** NSGPBRV
 **Ausfertigungsdatum:** 2017-09-22
-**Stand:** Ersetzt V 791-8-2 v. 15.9.2005 I 2778 (NatSGPomBuchtV)
+**Hinweis:** Ersetzt V 791-8-2 v. 15.9.2005 I 2778 (NatSGPomBuchtV)
 
 ---
 
@@ -31,6 +31,8 @@ Das in § 2 näher bezeichnete Meeresgebiet im Bereich der deutschen ausschließ
 (3) Für die Abgrenzung des deutschen Küstenmeeres und der deutschen ausschließlichen Wirtschaftszone bleiben die diesbezüglichen Proklamationen der Bundesrepublik Deutschland von 1994 maßgeblich.
 
 (4) Der Bereich der Nordansteuerung und der Außenreede der Häfen Swinemünde und Stettin gemäß dem Raumordnungsplan für die deutsche ausschließliche Wirtschaftszone in der Ostsee (Anlage zur Verordnung über die Raumordnung in der deutschen ausschließlichen Wirtschaftszone in der Ostsee vom 10. Dezember 2009 (BGBl. I S. 3861, Anlageband) ist nicht Gegenstand dieser Verordnung. Die Modalitäten der Anwendung des Artikels 5 Absatz 2 des Vertrages vom 22. Mai 1989 zwischen der Deutschen Demokratischen Republik und der Volksrepublik Polen über die Abgrenzung der Seegebiete in der Oderbucht (GBl. II Nr. 9 S. 150) bleiben einer späteren Regelung nach Konsultationen mit der Republik Polen vorbehalten.
+
+(5) Das Naturschutzgebiet wird in die Bereiche I, II, III und IV gegliedert. Bereich I bezeichnet das Gebiet „Westliche Rönnebank“ im Sinne von § 1 Satz 3 Nummer 1 und ist durch die Verbindung der in Anlage 1 Abschnitt B Nummer 1 aufgeführten Punkte begrenzt. Zwischen den Punkten PBR4, PBR5, PBR6 und PBR7 ist die Grenze des Bereiches I deckungsgleich mit der Außengrenze des Naturschutzgebietes nach den Absätzen 2 und 3. Die Punkte PBR4 und PBR7 sind durch eine Loxodrome miteinander verbunden. Bereich II bezeichnet das Gebiet „Adlergrund“ im Sinne von § 1 Satz 3 Nummer 2 und ist durch die Verbindung der in Anlage 1 Abschnitt B Nummer 2 aufgeführten Punkte begrenzt. Die Punkte PBR2, PBR8 und PBR9 der Grenze des Bereiches II sind durch Loxodrome miteinander verbunden, im Übrigen ist die Grenze deckungsgleich mit der Außengrenze des Naturschutzgebietes nach den Absätzen 2 und 3. Bereich III bezeichnet vorbehaltlich des Absatzes 4 das Gebiet „Pommersche Bucht mit Oderbank“ im Sinne von § 1 Satz 3 Nummer 3. Im Norden wird der Bereich III durch den Breitengrad 54° 30' N begrenzt, im Übrigen ist die Grenze deckungsgleich mit den Außengrenzen des Naturschutzgebietes nach den Absätzen 2 und 3. Bereich IV bezeichnet vorbehaltlich des Absatzes 4 das Gebiet „Pommersche Bucht“ im Sinne von § 1 Satz 3 Nummer 4. Er ist durch die Verbindung der in Anlage 1 Abschnitt B Nummer 3 aufgeführten Punkte begrenzt. Die Punkte PBR4 und PBR7 der Grenze des Bereiches IV sind durch eine Loxodrome miteinander verbunden, im Übrigen ist die Grenze deckungsgleich mit der Außengrenze des Naturschutzgebietes nach den Absätzen 2 und 3.
 
 (6) Im Naturschutzgebiet wird eine Zone eingerichtet. Im Westen ist die Zone nördlich des Breitengrads 54° 36‘ durch den Längengrad 14° 08' E und südlich dieses Breitengrads durch den Längengrad 14° 15' E, zwischen diesen Längengraden im Süden durch den Breitengrad 54° 36' und im Übrigen durch die Außengrenzen des Naturschutzgebietes nach den Absätzen 2 und 3 begrenzt.
 
@@ -148,9 +150,33 @@ Das in § 2 näher bezeichnete Meeresgebiet im Bereich der deutschen ausschließ
 
 (1) Zu den im Bereich IV des Naturschutzgebietes verfolgten Schutzzwecken gehören die Erhaltung oder, soweit erforderlich, die Wiederherstellung eines günstigen Erhaltungszustands
 
-1. der im Bereich vorkommenden Arten nach Anhang I der Richtlinie 2009/147/EG, insbesondere a)Sterntaucher (Gavia stellata, EU-Code A001),b)Prachttaucher (Gavia arctica, EU-Code A002) undc)Ohrentaucher (Podiceps auritus, EU-Code A007), Sterntaucher (Gavia stellata, EU-Code A001), Prachttaucher (Gavia arctica, EU-Code A002) und Ohrentaucher (Podiceps auritus, EU-Code A007),
+1. der im Bereich vorkommenden Arten nach Anhang I der Richtlinie 2009/147/EG, insbesondere
 
-2. der regelmäßig auftretenden Zugvogelarten, insbesondere a)Rothalstaucher (Podiceps grisegena,EU-Code A006),b)Gelbschnabeltaucher (Gavia adamsii,EU-Code A010),c)Eisente (Clangula hyemalis, EU-Code A064),d)Trauerente (Melanitta nigra, EU-Code A065),e)Samtente (Melanitta fusca, EU-Code A066),f)Sturmmöwe (Larus canus, EU-Code A182),g)Trottellumme (Uria aalge, EU-Code A199),h)Tordalk (Alca torda, EU-Code A200) undi)Gryllteiste (Cepphus grylle, EU-Code A202), sowie Rothalstaucher (Podiceps grisegena,EU-Code A006), Gelbschnabeltaucher (Gavia adamsii,EU-Code A010), Eisente (Clangula hyemalis, EU-Code A064), Trauerente (Melanitta nigra, EU-Code A065), Samtente (Melanitta fusca, EU-Code A066), Sturmmöwe (Larus canus, EU-Code A182), Trottellumme (Uria aalge, EU-Code A199), Tordalk (Alca torda, EU-Code A200) und Gryllteiste (Cepphus grylle, EU-Code A202), sowie
+a) Sterntaucher (Gavia stellata, EU-Code A001),
+
+b) Prachttaucher (Gavia arctica, EU-Code A002) und
+
+c) Ohrentaucher (Podiceps auritus, EU-Code A007),
+
+2. der regelmäßig auftretenden Zugvogelarten, insbesondere
+
+a) Rothalstaucher (Podiceps grisegena, EU-Code A006),
+
+b) Gelbschnabeltaucher (Gavia adamsii, EU-Code A010),
+
+c) Eisente (Clangula hyemalis, EU-Code A064),
+
+d) Trauerente (Melanitta nigra, EU-Code A065),
+
+e) Samtente (Melanitta fusca, EU-Code A066),
+
+f) Sturmmöwe (Larus canus, EU-Code A182),
+
+g) Trottellumme (Uria aalge, EU-Code A199),
+
+h) Tordalk (Alca torda, EU-Code A200) und
+
+i) Gryllteiste (Cepphus grylle, EU-Code A202), sowie
 
 3. des Bereiches in seiner Funktion als Nahrungs-, Überwinterungs-, Mauser-, Durchzugs- und Rastgebiet für die genannten Arten.
 
@@ -202,6 +228,8 @@ Das in § 2 näher bezeichnete Meeresgebiet im Bereich der deutschen ausschließ
 
 4. zur Verlegung und zum Betrieb von unterseeischen Kabeln
 
+innerhalb des Naturschutzgebietes sind vor ihrer Zulassung oder Durchführung auf ihre Verträglichkeit mit dem Schutzzweck nach den §§ 4 bis 7 zu prüfen.
+
 (2) Projekte im Sinne des Absatzes 1 sind zulässig, wenn sie nach § 34 Absatz 2 des Bundesnaturschutzgesetzes nicht zu erheblichen Beeinträchtigungen der für den Schutzzweck nach den §§ 4 bis 7 maßgeblichen Bestandteile des Gebietes führen können oder die Anforderungen nach § 34 Absatz 3 bis 5 des Bundesnaturschutzgesetzes erfüllen.
 
 (3) Der Projektträger hat die zur Prüfung nach den Absätzen 1 und 2 erforderlichen Unterlagen vorzulegen.
@@ -215,6 +243,8 @@ Das in § 2 näher bezeichnete Meeresgebiet im Bereich der deutschen ausschließ
 2. Bohrungen im Festlandsockel, die Verwendung von Sprengstoffen, den Einsatz von Luftpulsern oder die Zuführung von Schadstoffen in die Meeresumwelt vorsehen oder
 
 3. von unmittelbarer Bedeutung für die Erforschung und Ausbeutung der lebenden oder nicht lebenden Ressourcen sind,
+
+gelten die Absätze 1 bis 3 entsprechend.
 
 (6) Für Pläne, die bei behördlichen Entscheidungen zu beachten oder zu berücksichtigen sind, gelten die Absätze 1 bis 4 entsprechend. Bei der Aufstellung, Änderung, Ergänzung oder Aufhebung von Raumordnungsplänen nach § 17 Absatz 3 des Raumordnungsgesetzes vom 22. Dezember 2008 (BGBl. I S. 2986), das zuletzt durch Artikel 2 Absatz 15 des Gesetzes vom 20. Juli 2017 (BGBl. I S. 2808) geändert worden ist, erfolgt die Verträglichkeitsprüfung nach Maßgabe des § 7 Absatz 6 des Raumordnungsgesetzes.
 
@@ -260,10 +290,54 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt 
 
 ### Anlage 1 — (zu § 2 Absatz 2 und 5)
 
-1. Geographische Koordinaten des Bereiches IPBR454° 38' 51,3" N13° 59' 29,1" EPBR554° 43' 09,1" N13° 54' 03,7" EPBR654° 46' 14,0" N14° 00' 14,0" EPBR754° 42' 09,0" N14° 06' 14,0" EPBR454° 38' 51,3" N13° 59' 29,1" E
+(Fundstelle: BGBl. I 2017, 3421)
 
-2. Geographische Koordinaten des Bereiches IIPBR154° 48' 43,0" N14° 14' 21,1" EPBR254° 39' 27,8" N14° 24' 47,0" EPBR854° 41' 56,0" N14° 07' 02,0" EPBR954° 43' 18,0" N14° 08' 30,0" EPBR154° 48' 43,0" N14° 14' 21,1" E
+| Abschnitt A Geographische Koordinaten des Naturschutzgebietes „Pommersche Bucht – Rönnebank“ |  |
+| --- | --- |
 
-3. Geographische Koordinaten des Bereiches IVPBR154° 48' 43,0" N14° 14' 21,1" EPBR254° 39' 27,8" N14° 24' 47,0" EPBR354° 07' 34,1" N14° 12' 05,2" EPBR454° 38' 51,3" N13° 59' 29,1" EPBR754° 42' 09,0" N14° 06' 14,0" EPBR954° 43' 18,0" N14° 08' 30,0" EPBR154° 48' 43,0" N14° 14' 21,1" E
+| PBR1 | 54° 48' 43,0" N | 14° 14' 21,1" E |
+| --- | --- | --- |
+| PBR2 | 54° 39' 27,8" N | 14° 24' 47,0" E |
+| PBR3 | 54° 07' 34,1" N | 14° 12' 05,2" E |
+| PBR4 | 54° 38' 51,3" N | 13° 59' 29,1" E |
+| PBR5 | 54° 43' 09,1" N | 13° 54' 03,7" E |
+| PBR6 | 54° 46' 14,0" N | 14° 00' 14,0" E |
+| PBR7 | 54° 42' 09,0" N | 14° 06' 14,0" E |
+| PBR9 | 54° 43' 18,0" N | 14° 08' 30,0" E |
+| PBR1 | 54° 48' 43,0" N | 14° 14' 21,1" E |
 
-### Anlage 2 — (zu § 2 Absatz 7)
+| Abschnitt B |  |
+| --- | --- |
+
+1. Geographische Koordinaten des Bereiches I
+
+| PBR4 | 54° 38' 51,3" N | 13° 59' 29,1" E |
+| --- | --- | --- |
+| PBR5 | 54° 43' 09,1" N | 13° 54' 03,7" E |
+| PBR6 | 54° 46' 14,0" N | 14° 00' 14,0" E |
+| PBR7 | 54° 42' 09,0" N | 14° 06' 14,0" E |
+| PBR4 | 54° 38' 51,3" N | 13° 59' 29,1" E |
+
+2. Geographische Koordinaten des Bereiches II
+
+| PBR1 | 54° 48' 43,0" N | 14° 14' 21,1" E |
+| --- | --- | --- |
+| PBR2 | 54° 39' 27,8" N | 14° 24' 47,0" E |
+| PBR8 | 54° 41' 56,0" N | 14° 07' 02,0" E |
+| PBR9 | 54° 43' 18,0" N | 14° 08' 30,0" E |
+| PBR1 | 54° 48' 43,0" N | 14° 14' 21,1" E |
+
+3. Geographische Koordinaten des Bereiches IV
+
+| PBR1 | 54° 48' 43,0" N | 14° 14' 21,1" E |
+| --- | --- | --- |
+| PBR2 | 54° 39' 27,8" N | 14° 24' 47,0" E |
+| PBR3 | 54° 07' 34,1" N | 14° 12' 05,2" E |
+| PBR4 | 54° 38' 51,3" N | 13° 59' 29,1" E |
+| PBR7 | 54° 42' 09,0" N | 14° 06' 14,0" E |
+| PBR9 | 54° 43' 18,0" N | 14° 08' 30,0" E |
+| PBR1 | 54° 48' 43,0" N | 14° 14' 21,1" E |
+
+### Anlage 2 — (zu § 2 Absatz 7) Übersichtskarte des Naturschutzgebietes
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 63 v. 27.9.2017)

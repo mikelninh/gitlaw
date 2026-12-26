@@ -58,8 +58,7 @@ Durch die Gesetzgebung eines Landes, in dem mehrere Oberlandesgerichte errichtet
 
 ### § 11 — (weggefallen)
 
-## Zweiter Abschnitt: Verfahrensübergreifende Mitteilungen
-von Amts wegen
+## Zweiter Abschnitt: Verfahrensübergreifende Mitteilungen von Amts wegen
 
 ### § 12
 
@@ -85,13 +84,19 @@ von Amts wegen
 
 4. die Daten auf Grund einer Rechtsvorschrift von Amts wegen öffentlich bekanntzumachen sind oder in ein von einem Gericht geführtes, für jedermann unbeschränkt einsehbares öffentliches Register einzutragen sind oder es sich um die Abweisung des Antrags auf Eröffnung des Insolvenzverfahrens mangels Masse handelt oder
 
-5. auf Grund einer Entscheidunga)bestimmte Rechtsfolgen eingetreten sind, insbesondere der Verlust der Rechtsstellung aus einem öffentlich-rechtlichen Amts- oder Dienstverhältnis, der Ausschluß vom Wehr- oder Zivildienst, der Verlust des Wahlrechts oder der Wählbarkeit oder der Wegfall von Leistungen aus öffentlichen Kassen, undb)die Kenntnis der Daten aus der Sicht der übermittelnden Stelle für die Verwirklichung der Rechtsfolgen erforderlich ist; bestimmte Rechtsfolgen eingetreten sind, insbesondere der Verlust der Rechtsstellung aus einem öffentlich-rechtlichen Amts- oder Dienstverhältnis, der Ausschluß vom Wehr- oder Zivildienst, der Verlust des Wahlrechts oder der Wählbarkeit oder der Wegfall von Leistungen aus öffentlichen Kassen, und die Kenntnis der Daten aus der Sicht der übermittelnden Stelle für die Verwirklichung der Rechtsfolgen erforderlich ist;
+5. auf Grund einer Entscheidung
+
+a) bestimmte Rechtsfolgen eingetreten sind, insbesondere der Verlust der Rechtsstellung aus einem öffentlich-rechtlichen Amts- oder Dienstverhältnis, der Ausschluß vom Wehr- oder Zivildienst, der Verlust des Wahlrechts oder der Wählbarkeit oder der Wegfall von Leistungen aus öffentlichen Kassen, und
+
+b) die Kenntnis der Daten aus der Sicht der übermittelnden Stelle für die Verwirklichung der Rechtsfolgen erforderlich ist;
+
+dies gilt auch, wenn auf Grund der Entscheidung der Erlaß eines Verwaltungsaktes vorgeschrieben ist, ein Verwaltungsakt nicht erlassen werden darf oder wenn die betroffene Person ihr durch Verwaltungsakt gewährte Rechte auch nur vorläufig nicht wahrnehmen darf.
 
 (2) In anderen als in den in Absatz 1 genannten Fällen dürfen Gerichte und Staatsanwaltschaften personenbezogene Daten zur Erfüllung der in der Zuständigkeit des Empfängers liegenden Aufgaben einschließlich der Wahrnehmung personalrechtlicher Befugnisse übermitteln, wenn eine Übermittlung nach den §§ 14 bis 17 zulässig ist und soweit nicht für die übermittelnde Stelle offensichtlich ist, daß schutzwürdige Interessen der betroffenen Person an dem Ausschluß der Übermittlung überwiegen. Übermittelte Daten dürfen auch für die Wahrnehmung der Aufgaben nach dem Sicherheitsüberprüfungsgesetz oder einem entsprechenden Landesgesetz verarbeitet werden.
 
 > (+++ § 13: Zur Anwendung vgl. Art. 35 G 300-1/1 v. 18.6.1997 I 1430 (JuMiG); tritt mit der Maßgabe in Kraft, daß Absatz 1 Nr. 4 bis zum 31. Dezember 1998 in folgender Fassung anzuwenden ist:
-
-"4. die Daten auf Grund einer Rechtsvorschrift von Amts wegen öffentlich bekanntzumachen sind oder in ein von einem Gericht geführtes, für jedermann unbeschränkt einsehbares öffentliches Register einzutragen sind oder es sich um die Abweisung des Antrags auf Eröffnung des Konkursverfahrens oder des Gesamtvollstreckungsverfahrens mangels Masse handelt, oder" +++)
+> 
+> "4. die Daten auf Grund einer Rechtsvorschrift von Amts wegen öffentlich bekanntzumachen sind oder in ein von einem Gericht geführtes, für jedermann unbeschränkt einsehbares öffentliches Register einzutragen sind oder es sich um die Abweisung des Antrags auf Eröffnung des Konkursverfahrens oder des Gesamtvollstreckungsverfahrens mangels Masse handelt, oder" +++)
 
 ### § 14
 
@@ -99,15 +104,31 @@ von Amts wegen
 
 1. bis 3 (weggefallen)
 
-4. dienstrechtliche Maßnahmen oder Maßnahmen der Aufsicht, fallsa)die betroffene Person wegen ihres Berufs- oder Amtsverhältnisses einer Dienst-; Staats- oder Standesaufsicht unterliegt, Geistlicher einer Kirche ist oder ein entsprechendes Amt bei einer anderen öffentlich-rechtlichen Religionsgesellschaft bekleidet oder Beamter einer Kirche oder einer Religionsgesellschaft ist undb)die Daten auf eine Verletzung von Pflichten schließen lassen, die bei der Ausübung des Berufs oder der Wahrnehmung der Aufgaben aus dem Amtsverhältnis zu beachten sind oder in anderer Weise geeignet sind, Zweifel an der Eignung, Zuverlässigkeit oder Befähigung hervorzurufen, die betroffene Person wegen ihres Berufs- oder Amtsverhältnisses einer Dienst-; Staats- oder Standesaufsicht unterliegt, Geistlicher einer Kirche ist oder ein entsprechendes Amt bei einer anderen öffentlich-rechtlichen Religionsgesellschaft bekleidet oder Beamter einer Kirche oder einer Religionsgesellschaft ist und die Daten auf eine Verletzung von Pflichten schließen lassen, die bei der Ausübung des Berufs oder der Wahrnehmung der Aufgaben aus dem Amtsverhältnis zu beachten sind oder in anderer Weise geeignet sind, Zweifel an der Eignung, Zuverlässigkeit oder Befähigung hervorzurufen,
+4. dienstrechtliche Maßnahmen oder Maßnahmen der Aufsicht, falls
 
-5. die Entscheidung über eine Kündigung oder für andere arbeitsrechtliche Maßnahmen, für die Entscheidung über eine Amtsenthebung, für den Widerruf, die Rücknahme, die Einschränkung einer behördlichen Erlaubnis, Genehmigung oder Zulassung zur Ausübung eines Gewerbes, einer sonstigen wirtschaftlichen Unternehmung oder eines Berufs oder zum Führen einer Berufsbezeichnung, für die Untersagung der beruflichen, gewerblichen oder ehrenamtlichen Tätigkeit oder der sonstigen wirtschaftlichen Unternehmung oder für die Untersagung der Einstellung, Beschäftigung, Beaufsichtigung von Kindern und Jugendlichen, für die Untersagung der Durchführung der Berufsausbildung oder für die Anordnung einer Auflage, fallsa)die betroffene Person ein nicht unter Nummer 4 fallender Angehöriger des öffentlichen Dienstes oder des Dienstes einer öffentlich-rechtlichen Religionsgesellschaft, ein Gewerbetreibender oder ein Vertretungsberechtigter eines Gewerbetreibenden oder eine mit der Leitung eines Gewerbebetriebes oder einer sonstigen wirtschaftlichen Unternehmung beauftragte Person, ein sonstiger Berufstätiger oder Inhaber eines Ehrenamtes ist undb)die Daten auf eine Verletzung von Pflichten schließen lassen, die bei der Ausübung des Dienstes, des Gewerbes, der sonstigen wirtschaftlichen Unternehmung, des Berufs oder des Ehrenamtes zu beachten sind oder in anderer Weise geeignet sind, Zweifel an der Eignung, Zuverlässigkeit oder Befähigung hervorzurufen, die betroffene Person ein nicht unter Nummer 4 fallender Angehöriger des öffentlichen Dienstes oder des Dienstes einer öffentlich-rechtlichen Religionsgesellschaft, ein Gewerbetreibender oder ein Vertretungsberechtigter eines Gewerbetreibenden oder eine mit der Leitung eines Gewerbebetriebes oder einer sonstigen wirtschaftlichen Unternehmung beauftragte Person, ein sonstiger Berufstätiger oder Inhaber eines Ehrenamtes ist und die Daten auf eine Verletzung von Pflichten schließen lassen, die bei der Ausübung des Dienstes, des Gewerbes, der sonstigen wirtschaftlichen Unternehmung, des Berufs oder des Ehrenamtes zu beachten sind oder in anderer Weise geeignet sind, Zweifel an der Eignung, Zuverlässigkeit oder Befähigung hervorzurufen,
+a) die betroffene Person wegen ihres Berufs- oder Amtsverhältnisses einer Dienst-; Staats- oder Standesaufsicht unterliegt, Geistlicher einer Kirche ist oder ein entsprechendes Amt bei einer anderen öffentlich-rechtlichen Religionsgesellschaft bekleidet oder Beamter einer Kirche oder einer Religionsgesellschaft ist und
+
+b) die Daten auf eine Verletzung von Pflichten schließen lassen, die bei der Ausübung des Berufs oder der Wahrnehmung der Aufgaben aus dem Amtsverhältnis zu beachten sind oder in anderer Weise geeignet sind, Zweifel an der Eignung, Zuverlässigkeit oder Befähigung hervorzurufen,
+
+5. die Entscheidung über eine Kündigung oder für andere arbeitsrechtliche Maßnahmen, für die Entscheidung über eine Amtsenthebung, für den Widerruf, die Rücknahme, die Einschränkung einer behördlichen Erlaubnis, Genehmigung oder Zulassung zur Ausübung eines Gewerbes, einer sonstigen wirtschaftlichen Unternehmung oder eines Berufs oder zum Führen einer Berufsbezeichnung, für die Untersagung der beruflichen, gewerblichen oder ehrenamtlichen Tätigkeit oder der sonstigen wirtschaftlichen Unternehmung oder für die Untersagung der Einstellung, Beschäftigung, Beaufsichtigung von Kindern und Jugendlichen, für die Untersagung der Durchführung der Berufsausbildung oder für die Anordnung einer Auflage, falls
+
+a) die betroffene Person ein nicht unter Nummer 4 fallender Angehöriger des öffentlichen Dienstes oder des Dienstes einer öffentlich-rechtlichen Religionsgesellschaft, ein Gewerbetreibender oder ein Vertretungsberechtigter eines Gewerbetreibenden oder eine mit der Leitung eines Gewerbebetriebes oder einer sonstigen wirtschaftlichen Unternehmung beauftragte Person, ein sonstiger Berufstätiger oder Inhaber eines Ehrenamtes ist und
+
+b) die Daten auf eine Verletzung von Pflichten schließen lassen, die bei der Ausübung des Dienstes, des Gewerbes, der sonstigen wirtschaftlichen Unternehmung, des Berufs oder des Ehrenamtes zu beachten sind oder in anderer Weise geeignet sind, Zweifel an der Eignung, Zuverlässigkeit oder Befähigung hervorzurufen,
 
 6. Dienstordnungsmaßnahmen mit versorgungsrechtlichen Folgen oder für den Entzug von Hinterbliebenenversorgung, falls die betroffene Person aus einem öffentlich-rechtlichen Amts- oder Dienstverhältnis oder aus einem Amts- oder Dienstverhältnis mit einer Kirche oder anderen öffentlich-rechtlichen Religionsgesellschaft Versorgungsbezüge erhält oder zu beanspruchen hat,
 
-7. den Widerruf, die Rücknahme, die Versagung oder Einschränkung der Berechtigung, der Erlaubnis oder der Genehmigung oder für die Anordnung einer Auflage, falls die betroffene Persona)in einem besonderen gesetzlichen Sicherheitsanforderungen unterliegenden genehmigungs- oder erlaubnispflichtigen Betrieb verantwortlich tätig oderb)Inhaber einer atom-, waffen-, sprengstoff-, gefahrstoff-, immissionsschutz-, abfall-, wasser-, seuchen-, tierseuchen-, betäubungsmittel- oder arzneimittelrechtlichen Berechtigung, Erlaubnis oder Genehmigung, einer Genehmigung nach dem Gentechnikgesetz, dem Gesetz über die Kontrolle von Kriegswaffen oder dem Außenwirtschaftsgesetz, einer Erlaubnis zur Arbeitsvermittlung nach dem Dritten Buch Sozialgesetzbuch, einer Verleiherlaubnis nach dem Arbeitnehmerüberlassungsgesetz, einer Erlaubnis nach tierschutzrechtlichen Vorschriften, eines Jagdscheins, eines Fischereischeins, einer verkehrsrechtlichen oder im übrigen einer sicherheitsrechtlichen Erlaubnis oder Befähigung ist oder einen entsprechenden Antrag gestellt hat, in einem besonderen gesetzlichen Sicherheitsanforderungen unterliegenden genehmigungs- oder erlaubnispflichtigen Betrieb verantwortlich tätig oder Inhaber einer atom-, waffen-, sprengstoff-, gefahrstoff-, immissionsschutz-, abfall-, wasser-, seuchen-, tierseuchen-, betäubungsmittel- oder arzneimittelrechtlichen Berechtigung, Erlaubnis oder Genehmigung, einer Genehmigung nach dem Gentechnikgesetz, dem Gesetz über die Kontrolle von Kriegswaffen oder dem Außenwirtschaftsgesetz, einer Erlaubnis zur Arbeitsvermittlung nach dem Dritten Buch Sozialgesetzbuch, einer Verleiherlaubnis nach dem Arbeitnehmerüberlassungsgesetz, einer Erlaubnis nach tierschutzrechtlichen Vorschriften, eines Jagdscheins, eines Fischereischeins, einer verkehrsrechtlichen oder im übrigen einer sicherheitsrechtlichen Erlaubnis oder Befähigung ist oder einen entsprechenden Antrag gestellt hat,
+7. den Widerruf, die Rücknahme, die Versagung oder Einschränkung der Berechtigung, der Erlaubnis oder der Genehmigung oder für die Anordnung einer Auflage, falls die betroffene Person
 
-8. Maßnahmen der Aufsicht, falls es sicha)um Strafsachen im Zusammenhang mit Betriebsunfällen, in denen Zuwiderhandlungen gegen Unfallverhütungsvorschriften bekannt werden, oderb)um Straftaten gegen Vorschriften zum Schutz der Arbeitskraft oder zum Schutz der Gesundheit von Arbeitnehmern handelt, um Strafsachen im Zusammenhang mit Betriebsunfällen, in denen Zuwiderhandlungen gegen Unfallverhütungsvorschriften bekannt werden, oder um Straftaten gegen Vorschriften zum Schutz der Arbeitskraft oder zum Schutz der Gesundheit von Arbeitnehmern handelt,
+a) in einem besonderen gesetzlichen Sicherheitsanforderungen unterliegenden genehmigungs- oder erlaubnispflichtigen Betrieb verantwortlich tätig oder
+
+b) Inhaber einer atom-, waffen-, sprengstoff-, gefahrstoff-, immissionsschutz-, abfall-, wasser-, seuchen-, tierseuchen-, betäubungsmittel- oder arzneimittelrechtlichen Berechtigung, Erlaubnis oder Genehmigung, einer Genehmigung nach dem Gentechnikgesetz, dem Gesetz über die Kontrolle von Kriegswaffen oder dem Außenwirtschaftsgesetz, einer Erlaubnis zur Arbeitsvermittlung nach dem Dritten Buch Sozialgesetzbuch, einer Verleiherlaubnis nach dem Arbeitnehmerüberlassungsgesetz, einer Erlaubnis nach tierschutzrechtlichen Vorschriften, eines Jagdscheins, eines Fischereischeins, einer verkehrsrechtlichen oder im übrigen einer sicherheitsrechtlichen Erlaubnis oder Befähigung ist oder einen entsprechenden Antrag gestellt hat,
+
+8. Maßnahmen der Aufsicht, falls es sich
+
+a) um Strafsachen im Zusammenhang mit Betriebsunfällen, in denen Zuwiderhandlungen gegen Unfallverhütungsvorschriften bekannt werden, oder
+
+b) um Straftaten gegen Vorschriften zum Schutz der Arbeitskraft oder zum Schutz der Gesundheit von Arbeitnehmern handelt,
 
 9. die Abwehr erheblicher Nachteile für Tiere und Pflanzen, Boden, Wasser, Luft, Klima und Landschaft sowie das kulturelle Erbe oder
 
@@ -153,6 +174,8 @@ Die Übermittlung personenbezogener Daten ist ferner zulässig, wenn die Kenntni
 
 5. zur Prüfung gewichtiger Anhaltspunkte für die Gefährdung des Wohls eines Kindes oder Jugendlichen
 
+erforderlich ist.
+
 ### § 18
 
 (1) Sind mit personenbezogenen Daten, die nach diesem Abschnitt übermittelt werden dürfen, weitere personenbezogene Daten der betroffenen Person oder eines Dritten so verbunden, daß eine Trennung nicht oder nur mit unvertretbarem Aufwand möglich ist, so ist die Übermittlung auch dieser Daten zulässig, soweit nicht berechtigte Interessen der betroffenen Person oder eines Dritten an deren Geheimhaltung offensichtlich überwiegen. Eine Verwendung der Daten durch den Empfänger ist unzulässig; für Daten der betroffenen Person gilt § 19 Abs. 1 Satz 2 entsprechend.
@@ -188,6 +211,8 @@ Die Übermittlung personenbezogener Daten ist ferner zulässig, wenn die Kenntni
 2. sie die öffentliche Sicherheit oder Ordnung gefährden oder sonst dem Wohle des Bundes oder eines Landes Nachteile bereiten würden oder
 
 3. die Daten oder die Tatsache ihrer Übermittlung nach einer Rechtsvorschrift oder ihrem Wesen nach, insbesondere wegen der überwiegenden berechtigten Interessen eines Dritten, geheimgehalten werden müssen
+
+und deswegen das Interesse der betroffenen Person an der Auskunftserteilung oder Unterrichtung zurücktreten muß. Die Unterrichtung der betroffenen Person unterbleibt ferner, wenn erhebliche Nachteile für seine Gesundheit zu befürchten sind.
 
 (5) Die Ablehnung der Auskunftserteilung bedarf keiner Begründung, soweit durch die Mitteilung der tatsächlichen und rechtlichen Gründe, auf die die Entscheidung gestützt wird, der mit der Auskunftsverweigerung verfolgte Zweck gefährdet würde.
 
@@ -264,6 +289,8 @@ Bei verfahrensübergreifenden Mitteilungen von Amts wegen im Sinne dieses Abschn
 1. die Rechtssache grundsätzliche Bedeutung hat oder
 
 2. die Fortbildung des Rechts oder die Sicherung einer einheitlichen Rechtsprechung eine Entscheidung des Rechtsbeschwerdegerichts erfordert.
+
+Das Rechtsbeschwerdegericht ist an die Zulassung gebunden.
 
 (3) Auf das weitere Verfahren sind § 17 sowie die §§ 71 bis 74a des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit entsprechend anzuwenden.
 
@@ -370,6 +397,8 @@ Die Vorschriften der §§ 31 bis 37 gelten entsprechend, wenn eine Maßregel der
 2. Straftaten gegen die persönliche Freiheit in den Fällen des § 239a oder des § 239b oder
 
 3. gemeingefährliche Straftaten in den Fällen der §§ 306 bis 308, des § 310b Abs. 1, des § 311 Abs. 1, des § 311a Abs. 1, der §§ 312, 316c Abs. 1 oder des § 319
+
+zu begehen. Sie finden entsprechende Anwendung auch für den Fall, dass der nach § 31 Satz 2 zweiter Halbsatz erforderliche dringende Tatverdacht sich auf eine Straftat nach § 129 des Strafgesetzbuches bezieht, die die Voraussetzungen des Satzes 1 Nr. 1 bis 3 erfüllt.
 
 (2) Das Gleiche gilt, wenn der Gefangene wegen einer solchen Straftat rechtskräftig verurteilt worden ist.
 

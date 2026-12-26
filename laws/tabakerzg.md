@@ -14,19 +14,19 @@
 
 (1) Für die Anwendung dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Rechtsverordnungen gelten die Begriffsbestimmungen
 
-1.
+1. des Artikels 2 der Richtlinie 2014/40/EU des Europäischen Parlaments und des Rates vom 3. April 2014 zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Herstellung, die Aufmachung und den Verkauf von Tabakerzeugnissen und verwandten Erzeugnissen und zur Aufhebung der Richtlinie 2001/37/EG (ABl. L 127 vom 29.4.2014, S. 1) mit folgenden Maßgaben:
 
-a)
+a) die Nummer 14 mit der Maßgabe, dass der Begriff „neuartiges Tabakerzeugnis“ auch erhitzte Tabakerzeugnisse im Sinne des Artikels 7 Absatz 12 Unterabsatz 2 der Richtlinie 2014/40/EU umfasst,
 
-b)
+b) die Nummern 16 und 17 mit der Maßgabe, dass die dort bezeichneten Begriffe auch nicht nikotinhaltige elektronische Zigaretten und nicht nikotinhaltige Nachfüllbehälter umfassen,
 
-c)
+c) die Nummer 40 mit der Maßgabe, dass die Bereitstellung von Produkten jede Abgabe eines Produkts zum Vertrieb, Verbrauch oder zur Verwendung auf dem Gemeinschaftsmarkt im Rahmen einer Geschäftstätigkeit umfasst,
 
-2.
+2. des Artikels 2 der Durchführungsverordnung (EU) 2018/574 der Kommission vom 15. Dezember 2017 über technische Standards für die Errichtung und den Betrieb eines Rückverfolgbarkeitssystems für Tabakerzeugnisse (ABl. L 96 vom 16.4.2018, S. 7),
 
-3.
+3. des Artikels 2 der Delegierten Verordnung (EU) 2018/573 der Kommission vom 15. Dezember 2017 über Kernelemente der im Rahmen eines Rückverfolgbarkeitssystems für Tabakerzeugnisse zu schließenden Datenspeicherungsverträge (ABl. L 96 vom 16.4.2018, S. 1) und
 
-4.
+4. des Artikels 2 des Durchführungsbeschlusses (EU) 2018/576 der Kommission vom 15. Dezember 2017 über technische Standards für Sicherheitsmerkmale von Tabakerzeugnissen (ABl. L 96 vom 16.4.2018, S. 57).
 
 (2) Bestimmungen über den Schutz der menschlichen Gesundheit oder zum Schutz der Verbraucherinnen und Verbraucher vor Täuschung aufgrund anderer Gesetze und der aufgrund dieser Gesetze erlassenen Rechtsverordnungen bleiben unberührt.
 
@@ -34,25 +34,25 @@ c)
 
 Im Sinne dieses Gesetzes und der aufgrund dieses Gesetzes erlassenen Rechtsverordnungen ist oder sind:
 
-1.
+1. Erzeugnisse: Tabakerzeugnisse und verwandte Erzeugnisse,
 
-2.
+2. verwandte Erzeugnisse: elektronische Zigaretten, Nachfüllbehälter und pflanzliche Raucherzeugnisse,
 
-3.
+3. Behandeln: das Wiegen, Messen, Um- und Abfüllen, Stempeln, Bedrucken, Verpacken, Kühlen, Lagern, Aufbewahren, Befördern sowie jede sonstige Tätigkeit, die nicht als Herstellen oder Inverkehrbringen anzusehen ist,
 
-4.
+4. werbliche Informationen: Bezeichnungen, Angaben, Aufmachungen, Darstellungen, Zeichen und Symbole zu Zwecken der Werbung,
 
-5.
+5. Werbung: jede Art kommerzieller Kommunikation mit dem Ziel oder mit der direkten oder indirekten Wirkung, den Verkauf eines Erzeugnisses zu fördern,
 
-6.
+6. Sponsoring: jeder öffentliche oder private Beitrag zu einer Veranstaltung oder einer Aktivität oder jede Unterstützung von Einzelpersonen mit dem Ziel oder der direkten oder indirekten Wirkung, den Verkauf eines Erzeugnisses zu fördern,
 
-7.
+7. Dienste der Informationsgesellschaft: Dienste im Sinne des Artikels 1 Absatz 1 Buchstabe b der Richtlinie (EU) 2015/1535 des Europäischen Parlaments und des Rates vom 9. September 2015 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft (ABl. L 241 vom 17.9.2015, S. 1),
 
-8.
+8. Bedarfsgegenstände: Packungen, Behältnisse oder sonstige Umhüllungen, die dazu bestimmt sind, mit Erzeugnissen in Berührung zu kommen,
 
-9.
+9. Außenwerbung: jede Werbung außerhalb geschlossener Räume einschließlich Schaufensterwerbung,
 
-10.
+10. Zollbehörden: die Hauptzollämter und Zollfahndungsämter.
 
 ### § 3 — Verantwortliche Personen
 
@@ -66,11 +66,11 @@ Im Sinne dieses Gesetzes und der aufgrund dieses Gesetzes erlassenen Rechtsveror
 
 (1) Zigaretten dürfen nur in der Weise hergestellt oder in den Verkehr gebracht werden, dass folgende Emissionswerte nicht überschritten werden:
 
-1.
+1. Teer: 10 Milligramm je Zigarette,
 
-2.
+2. Nikotin: 1,0 Milligramm je Zigarette,
 
-3.
+3. Kohlenmonoxid: 10 Milligramm je Zigarette.
 
 (2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Wirtschaft und Klimaschutz durch Rechtsverordnung mit Zustimmung des Bundesrates weitere Höchstwerte für Emissionen festzulegen, soweit dies zum Schutz der Verbraucherinnen und Verbraucher vor Gesundheitsschäden oder zur Durchführung von Rechtsakten der Europäischen Union erforderlich ist.
 
@@ -78,37 +78,39 @@ Im Sinne dieses Gesetzes und der aufgrund dieses Gesetzes erlassenen Rechtsveror
 
 (1) Es ist verboten, in den Verkehr zu bringen:
 
-1.
+1. Zigaretten, Tabak zum Selbstdrehen und erhitzte Tabakerzeugnisse, die
 
-a)
+a) ein charakteristisches Aroma haben oder
 
-b)
+b) Aromastoffe in ihren Bestandteilen enthalten oder sonstige technische Merkmale aufweisen, mit denen sich der Geruch oder Geschmack oder die Rauchintensität verändern lassen;
 
-2.
+2. Filter, Papier und Kapseln für Zigaretten, Tabak zum Selbstdrehen und erhitzte Tabakerzeugnisse, die Tabak oder Nikotin enthalten;
 
-3.
+3. Tabakerzeugnisse, die Zusatzstoffe in Mengen enthalten, die die toxische oder suchterzeugende Wirkung oder die krebserregenden, erbgutverändernden oder fortpflanzungsschädigenden Eigenschaften (CMR-Eigenschaften) beim Konsum messbar erhöhen;
 
-4.
+4. Tabakerzeugnisse, die den Anforderungen einer nach Absatz 2 Satz 1 Nummer 3 oder 4 erlassenen Rechtsverordnung nicht genügen.
 
-(2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Wirtschaft und Klimaschutz durch Rechtsverordnung mit Zustimmung des Bundesrates, soweit dies zum Schutz der Verbraucherinnen und Verbraucher vor Gesundheitsschäden erforderlich ist, oder zur Durchführung von Rechtsakten der Europäischen Union, Zuständig für die Durchführung von Regelungen nach Satz 1 Nummer 5 ist das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit.
+(2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Wirtschaft und Klimaschutz durch Rechtsverordnung mit Zustimmung des Bundesrates, soweit dies zum Schutz der Verbraucherinnen und Verbraucher vor Gesundheitsschäden erforderlich ist, oder zur Durchführung von Rechtsakten der Europäischen Union,
 
-1.
+1. die Zusatzstoffe oder Kombinationen von Zusatzstoffen zu bestimmen, die als charakteristisches Aroma nach Absatz 1 Nummer 1 Buchstabe a gelten,
 
-2.
+2. Zigaretten, Tabak zum Selbstdrehen und erhitzte Tabakerzeugnisse zu bestimmen, die Zusatzstoffe oder Kombinationen von Zusatzstoffen enthalten, die ein charakteristisches Aroma nach Absatz 1 Nummer 1 Buchstabe a erzeugen,
 
-3.
+3. das Inverkehrbringen von Tabakerzeugnissen mit bestimmten Inhaltsstoffen oder mit bestimmten Mengen an Inhaltsstoffen zu verbieten oder zu beschränken und diese Inhaltsstoffe festzulegen oder die Mengen festzusetzen,
 
-4.
+4. Höchstmengen für den Gehalt an bestimmten Zusatzstoffen in Tabakerzeugnissen festzusetzen und
 
-5.
+5. das bei der Bestimmung nach den Nummern 1 und 2 anzuwendende Verfahren zu regeln und dabei insbesondere vorzuschreiben, dass
 
-a)
+a) beim Hersteller oder Importeur, auch unter Fristsetzung, Folgendes angefordert werden kann:
 
-aa)
+aa) schriftliche Stellungnahmen und sonstige Angaben, insbesondere über die Vermarktung, das Herstellen oder die Zusammensetzung von Tabakerzeugnissen, über die hierbei verwendeten Zusatzstoffe, über deren Funktion und die Gründe für deren Verwendung sowie über die Wirkungen dieser Zusatzstoffe insbesondere hinsichtlich der Erzeugung eines charakteristischen Aromas,
 
-bb)
+bb) Angaben über getroffene Maßnahmen, insbesondere zur Rücknahme der Erzeugnisse vom Markt;
 
-b)
+b) die Kommission, andere Mitgliedstaaten oder Dritte beteiligt oder informiert werden sowie die beteiligten Dritten zur Stellungnahme und zur Mitteilung bestimmter Angaben aufgefordert werden können.
+
+Zuständig für die Durchführung von Regelungen nach Satz 1 Nummer 5 ist das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit.
 
 > (+++ § 5 Abs. 1 Nr. 1 Buchst. a: Zur Anwendung vgl. § 47 Abs. 4 +++) (+++ § 5 Abs. 1 Nr. 1 u. 2 i. d. am 21.7.2023 geltende Fassung: Zur Anwendung vgl. § 47 Abs. 10 +++)
 
@@ -118,9 +120,9 @@ b)
 
 (2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt,
 
-1.
+1. im Einvernehmen mit dem Bundesministerium für Wirtschaft und Klimaschutz und dem Bundesministerium für Gesundheit durch Rechtsverordnung mit Zustimmung des Bundesrates zur Durchführung von Rechtsakten der Europäischen Union Inhalt, Art und Weise, Umfang und das Verfahren der Kennzeichnung mit gesundheitsbezogenen Warnhinweisen zu regeln,
 
-2.
+2. im Einvernehmen mit dem Bundesministerium der Finanzen und dem Bundesministerium für Wirtschaft und Klimaschutz durch Rechtsverordnung mit Zustimmung des Bundesrates zur Durchführung von Rechtsakten der Europäischen Union vorzuschreiben, dass Tabakerzeugnisse nur in bestimmten Einheiten und in Packungen einer bestimmten Art oder Größe in den Verkehr gebracht werden dürfen.
 
 ### § 7 — Rückverfolgbarkeit; Erkennungs- und Sicherheitsmerkmal
 
@@ -128,37 +130,37 @@ b)
 
 (2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium der Finanzen durch Rechtsverordnung mit Zustimmung des Bundesrates zur Durchführung von Rechtsakten der Europäischen Union, Inhalt, Art und Weise, Umfang und das Verfahren der Kennzeichnung mit einem individuellen Erkennungsmerkmal und einem fälschungssicheren Sicherheitsmerkmal zu regeln. Es kann dabei insbesondere
 
-1.
+1. vorschreiben, dass Wirtschaftsteilnehmer und Inhaber erster Verkaufsstellen
 
-a)
+a) bestimmte Informationen, insbesondere den Zeitpunkt, den Ort und die Art und Weise der Herstellung, die Art, Menge, Herkunft und Beschaffenheit der Tabakerzeugnisse sowie die Namen und Anschriften aller Abnehmer in der Vertriebskette, zu erfassen haben und
 
-b)
+b) diese Informationen an ein Repository-System nach Nummer 3 elektronisch zu übermitteln haben;
 
-2.
+2. Hersteller von Tabakerzeugnissen verpflichten, den übrigen Wirtschaftsteilnehmern die technische Ausrüstung für die Erfassung und elektronische Übermittlung der Informationen nach Nummer 1 Buchstabe a bereitzustellen;
 
-2a.
+2a. Regelungen zur Abgabe und Übermittlung von Erklärungen über die Antimanipulationsvorrichtung nach Artikel 7 Absatz 2 der Durchführungsverordnung (EU) 2018/574 treffen;
 
-3.
+3. Hersteller und Importeure von Tabakerzeugnissen verpflichten, die Informationen nach Nummer 1 Buchstabe a durch unabhängige Dritte in einem im Gebiet der Europäischen Union befindlichen Datenspeicher verarbeiten und verwalten zu lassen und hierüber Datenspeicherungsverträge abzuschließen, sowie Vorschriften erlassen über
 
-a)
+a) die Anforderungen und das Verfahren bei der Auswahl und Zulassung der unabhängigen Dritten durch die Kommission,
 
-b)
+b) die Vereinbarkeit der Verarbeitung und Verwaltung der Informationen nach Nummer 1 Buchstabe a mit den Anforderungen der Datensicherung und des Datenschutzes,
 
-c)
+c) die Überwachung der unabhängigen Dritten durch externe Prüfer, deren Auswahl und Vergütung durch den Hersteller sowie über die Berichtspflichten der Prüfer,
 
-d)
+d) den Zugriff auf die Informationen nach Nummer 1 Buchstabe a und die Duldung des Zugangs der Kommission, der zuständigen Behörden, der zuständigen Behörden der Mitgliedstaaten der Europäischen Union und der Zollbehörden zum physischen Standort des Speichers; dabei kann auch vorgesehen werden, dass in begründeten Fällen auch den Herstellern oder Importeuren Zugriff auf diese Informationen gewährt werden kann;
 
-4.
+4. den Wirtschaftsteilnehmern und den Inhabern erster Verkaufsstellen vorschreiben, Aufzeichnungen über die Vertriebskette zu führen und aufzubewahren;
 
-5.
+5. zur Sicherstellung der Integrität von Authentifizierungselementen
 
-a)
+a) Regelungen zur Rotation von Sicherheitsmerkmalen nach Artikel 6 Absatz 1 des Durchführungsbeschlusses (EU) 2018/576 einführen oder beenden,
 
-b)
+b) den Austausch oder die Änderung von Sicherheitsmerkmalen oder einzelnen Authentifizierungselementen nach Artikel 6 Absatz 2 des Durchführungsbeschlusses (EU) 2018/576 verlangen oder
 
-c)
+c) formale Leitlinien oder Anforderungen hinsichtlich der Sicherheit von Produktions- und Vertriebsverfahren nach Artikel 6 Absatz 3 des Durchführungsbeschlusses (EU) 2018/576 festlegen;
 
-6.
+6. die nationalen Behörden für die Administration und Zugangsberechtigung nach Artikel 25 Absatz 1 Buchstabe k und Artikel 27 Absatz 3 der Durchführungsverordnung (EU) 2018/574 benennen.
 
 > (+++ § 7: Zur Anwendung vgl. § 47 Abs. 3 +++)
 
@@ -168,13 +170,13 @@ c)
 
 (2) Die Ausgabestelle
 
-1.
+1. erbringt die Leistungen nach Absatz 1 gegenüber den Wirtschaftsteilnehmern und Inhabern erster Verkaufsstellen im eigenen Namen und in privatrechtlichen Handlungsformen, wobei für Rechtsstreitigkeiten zwischen der Ausgabestelle und den Wirtschaftsteilnehmern sowie zwischen der Ausgabestelle und den Inhabern erster Verkaufsstellen der ordentliche Rechtsweg eröffnet ist;
 
-2.
+2. kann nach Maßgabe des Artikels 3 Absatz 9 der Durchführungsverordnung (EU) 2018/574 Entgelte erheben;
 
-3.
+3. kann zur Unterstützung ihrer Tätigkeit Behörden des Bundes oder der Länder um Hilfeleistung ersuchen oder zu diesem Zweck private Dritte beauftragen; insbesondere kann die Ausgabestelle zur Identifizierung und Authentifizierung von Wirtschaftsteilnehmern oder Inhabern erster Verkaufsstellen sowie zur Feststellung, ob diese ihren Betrieb nach § 14 Absatz 1 Satz 2 Nummer 3 der Gewerbeordnung aufgegeben haben, die ihr vorliegenden Daten mit den außenwirtschafts-, gewerbe- oder steuerrechtlichen Daten abgleichen, die bei den zuständigen Behörden vorliegen; die Regelungen der Abgabenordnung bleiben hiervon unberührt;
 
-4.
+4. stellt für den Fall der Einstellung der Tätigkeit nach Absatz 1 sicher, dass eine Kontinuität der Aufgabenwahrnehmung bis zur Betriebsaufnahme durch eine Nachfolgerin gewährleistet ist; die Sicherstellung erfolgt insbesondere durch die Entwicklung eines Ausstiegsplanes nach Artikel 3 Absatz 8 Buchstabe b der Durchführungsverordnung (EU) 2018/574.
 
 (3) Die Ausgabestelle ist unabhängig und erfüllt für die Dauer ihrer Tätigkeit die Anforderungen des Artikels 35 der Durchführungsverordnung (EU) 2018/574. Sie legt dem Bundesministerium für Ernährung und Landwirtschaft jährlich zum 1. April eine Erklärung darüber vor, dass die Kriterien nach Artikel 35 Absatz 2 der Durchführungsverordnung (EU) 2018/574 erfüllt sind, und belegt dies durch entsprechende Unterlagen.
 
@@ -184,47 +186,47 @@ c)
 
 (1) Das Bundesministerium für Ernährung und Landwirtschaft kann im Einvernehmen mit dem Bundesministerium der Finanzen
 
-1.
+1. durch Rechtsverordnung mit Zustimmung des Bundesrates bestimmen, dass Private die Aufgaben und Befugnisse der Ausgabestelle oder des unabhängigen Anbieters oder die Aufgaben und Befugnisse sowohl der Ausgabestelle als auch des unabhängigen Anbieters wahrnehmen, oder
 
-2.
+2. durch Vertrag Private mit der Ausführung der in Nummer 1 genannten Aufgaben und der Ausübung der dort genannten Befugnisse im eigenen Namen beauftragen.
 
 (2) In Rechtsverordnungen nach Absatz 1 Nummer 1 können für die Privaten, die mit den Aufgaben und Befugnissen der Ausgabestelle oder des unabhängigen Anbieters betraut sind, insbesondere Regelungen erlassen werden über
 
-1.
+1. die Aufbau- und Ablauforganisation,
 
-2.
+2. die Unterstützung durch um Hilfestellung ersuchte Behörden des Bundes oder der Länder oder durch beauftragte private Dritte,
 
-3.
+3. die Zuverlässigkeit und Unabhängigkeit, auch hinsichtlich der nach § 7a Absatz 2 Nummer 3 beauftragten privaten Dritten,
 
-4.
+4. die Haushalts- und Wirtschaftsführung und die Rechnungslegung,
 
-5.
+5. den Abschluss von privatrechtlichen Verträgen mit Wirtschaftsteilnehmern sowie mit Inhabern erster Verkaufsstellen, den Gegenstand dieser Verträge, die Rechte und Pflichten der Vertragsparteien, insbesondere Regelungen über Haftungsausschlüsse und über die Höhe und Erhebung von Entgelten, und die Beendigung dieser Verträge,
 
-6.
+6. die Zuständigkeit der Ausgabestelle für in das Inland verbrachte Tabakerzeugnisse gemäß Artikel 4 Absatz 1 Satz 2 der Durchführungsverordnung (EU) 2018/574 sowie
 
-7.
+7. die Deaktivierung von Identifikationscodes nach Artikel 15 Absatz 4, Artikel 17 Absatz 4 und Artikel 19 Absatz 4 der Durchführungsverordnung (EU) 2018/574.
 
 ### § 8 — Bestrahlung
 
 (1) Es ist verboten,
 
-1.
+1. als Hersteller bei Tabakerzeugnissen eine nicht zugelassene Bestrahlung mit ultravioletten oder ionisierenden Strahlen anzuwenden,
 
-2.
+2. Tabakerzeugnisse in den Verkehr zu bringen, die entgegen dem Verbot nach Nummer 1 oder entgegen den Anforderungen einer nach Absatz 2 erlassenen Rechtsverordnung bestrahlt worden sind.
 
 (2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Bildung und Forschung und dem Bundesministerium für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz durch Rechtsverordnung mit Zustimmung des Bundesrates,
 
-1.
+1. soweit dies mit dem Schutz der Verbraucherinnen und Verbraucher vor Gesundheitsschäden vereinbar ist, eine Bestrahlung mit ultravioletten oder ionisierenden Strahlen allgemein oder für bestimmte Tabakerzeugnisse oder für bestimmte Verwendungszwecke zuzulassen und,
 
-2.
+2. soweit dies zum Schutz der Verbraucherinnen und Verbraucher vor Gesundheitsschäden erforderlich ist, bestimmte technische Verfahren für zugelassene Bestrahlungen vorzuschreiben.
 
 ### § 9 — Pflanzenschutzmittel
 
 Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Wirtschaft und Klimaschutz durch Rechtsverordnung mit Zustimmung des Bundesrates, soweit dies zum Schutz der Verbraucherinnen und Verbraucher vor Gesundheitsschäden erforderlich ist,
 
-1.
+1. für Pflanzenschutzmittel und deren Abbau- und Reaktionsprodukte Höchstmengen festzusetzen, die in oder auf Tabakerzeugnissen beim Inverkehrbringen nicht überschritten sein dürfen,
 
-2.
+2. das Inverkehrbringen von Tabakerzeugnissen, bei denen oder bei deren Ausgangsstoffen bestimmte Pflanzenschutzmittel angewendet worden sind, zu verbieten.
 
 ### § 10 — Kenntlichmachung
 
@@ -232,9 +234,9 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Ei
 
 (2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Wirtschaft und Klimaschutz durch Rechtsverordnung mit Zustimmung des Bundesrates, soweit dies zum Schutz der Verbraucherinnen und Verbraucher vor Gesundheitsschäden erforderlich ist,
 
-1.
+1. Vorschriften über die Kenntlichmachung von Tabakerzeugnissen, die Stoffe im Sinne des § 9 enthalten, zu erlassen,
 
-2.
+2. vorzuschreiben, dass Tabakerzeugnissen bestimmte Angaben, insbesondere über die Anwendung dieser Stoffe, beizufügen sind.
 
 ### § 11 — Tabakerzeugnisse zum oralen Gebrauch
 
@@ -252,9 +254,9 @@ Es ist verboten, Tabakerzeugnisse zum oralen Gebrauch in den Verkehr zu bringen.
 
 (5) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Wirtschaft und Klimaschutz durch Rechtsverordnung mit Zustimmung des Bundesrates das Zulassungsverfahren zu regeln einschließlich der vom Antragsteller beizubringenden Informationen insbesondere über
 
-1.
+1. die gesundheitlichen Auswirkungen einschließlich des Suchtpotenzials und einer Risiko-Nutzen-Analyse,
 
-2.
+2. Marktforschung und die erwartete Verbraucherwahrnehmung.
 
 ## Abschnitt 3: Verwandte Erzeugnisse
 
@@ -262,83 +264,89 @@ Es ist verboten, Tabakerzeugnisse zum oralen Gebrauch in den Verkehr zu bringen.
 
 (1) Elektronische Zigaretten und Nachfüllbehälter dürfen nur in den Verkehr gebracht werden, wenn
 
-1.
+1. sie den Anforderungen einer nach Absatz 2 Nummer 1 bis 3 erlassenen Rechtsverordnung genügen,
 
-2.
+2. bei der Herstellung der zu verdampfenden Flüssigkeit nur Inhaltsstoffe von hoher Reinheit verwendet werden, wobei bis auf technisch unvermeidbare Spuren keine anderen Stoffe als diese reinen Inhaltsstoffe enthalten sein dürfen, und
 
-3.
+3. bei der Herstellung der zu verdampfenden Flüssigkeit außer Nikotin nur Inhaltsstoffe verwendet werden, die in erhitzter und nicht erhitzter Form kein Risiko für die menschliche Gesundheit darstellen.
 
 (2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Wirtschaft und Klimaschutz durch Rechtsverordnung mit Zustimmung des Bundesrates, soweit dies zum Schutz der Verbraucherinnen und Verbraucher vor Gesundheitsschäden erforderlich ist, für elektronische Zigaretten und Nachfüllbehälter
 
-1.
+1. die Verwendung bestimmter Inhaltsstoffe allgemein oder für bestimmte Zwecke sowie die Anwendung bestimmter Verfahren beim Herstellen oder Behandeln zu verbieten oder zu beschränken,
 
-2.
+2. Höchstmengen für den Gehalt an bestimmten Inhaltsstoffen festzusetzen,
 
-3.
+3. Vorschriften über den Reinheitsgrad von Inhaltsstoffen zu erlassen.
 
 ### § 14 — Beschaffenheit von elektronischen Zigaretten und Nachfüllbehältern
 
-(1) Elektronische Zigaretten und Nachfüllbehälter, die Nikotin enthalten, dürfen nach Maßgabe des Satzes 2 nur in den Verkehr gebracht werden, wenn Die nikotinhaltige zu verdampfende Flüssigkeit darf einen Nikotingehalt von höchstens 20 Milligramm pro Milliliter haben.
+(1) Elektronische Zigaretten und Nachfüllbehälter, die Nikotin enthalten, dürfen nach Maßgabe des Satzes 2 nur in den Verkehr gebracht werden, wenn
 
-1.
+1. Nachfüllbehälter ein Volumen von höchstens 10 Millilitern haben,
 
-2.
+2. elektronische Einwegzigaretten oder Einwegkartuschen ein Volumen von höchstens 2 Millilitern haben.
+
+Die nikotinhaltige zu verdampfende Flüssigkeit darf einen Nikotingehalt von höchstens 20 Milligramm pro Milliliter haben.
 
 (2) Elektronische Zigaretten, die Nikotin enthalten, dürfen nur in den Verkehr gebracht werden, wenn die Nikotindosis unter normalen Gebrauchsbedingungen auf einem gleichmäßigen Niveau abgegeben wird.
 
 (3) Elektronische Zigaretten und Nachfüllbehälter dürfen nur in den Verkehr gebracht werden, wenn sie kinder- und manipulationssicher sowie bruch- und auslaufsicher sind und über einen Mechanismus für eine auslauffreie Nachfüllung verfügen. Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Wirtschaft und Klimaschutz durch Rechtsverordnung mit Zustimmung des Bundesrates, soweit dies zum Schutz der Verbraucherinnen und Verbraucher vor Gesundheitsschäden oder zur Durchführung von Rechtsakten der Europäischen Union erforderlich ist, für elektronische Zigaretten und Nachfüllbehälter
 
-1.
+1. technische Anforderungen an die Kinder-, Manipulations-, Bruch- und Auslaufsicherheit festzulegen,
 
-2.
+2. Anforderungen an eine auslauffreie Nachfüllung festzulegen.
 
 ### § 15 — Beipackzettel, Warnhinweis und Verpackung für elektronische Zigaretten und Nachfüllbehälter
 
 (1) Elektronische Zigaretten und Nachfüllbehälter dürfen nur in den Verkehr gebracht werden
 
-1.
+1. mit einem Beipackzettel, der eine Gebrauchsanleitung und Informationen über gesundheitliche Auswirkungen sowie Kontaktdaten enthält, und
 
-2.
+2. wenn die Packungen und Außenverpackungen
 
-a)
+a) von elektronischen Zigaretten und Nachfüllbehältern, die Nikotin enthalten, mit einem gesundheitsbezogenen Warnhinweis versehen sind,
 
-b)
+b) den Anforderungen einer nach Absatz 2 Nummer 3 erlassenen Rechtsverordnung genügen im Hinblick auf
 
-aa)
+aa) Aufmachung und Gestaltung und
 
-bb)
+bb) produktspezifische Angaben und Hinweise.
 
 (2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Wirtschaft und Klimaschutz durch Rechtsverordnung mit Zustimmung des Bundesrates, soweit dies zum Schutz der Verbraucherinnen und Verbraucher oder Dritter vor Gesundheitsschäden erforderlich ist,
 
-1.
+1. Inhalt und Aufmachung des Beipackzettels im Einzelnen zu regeln,
 
-2.
+2. Inhalt, Art und Weise, Umfang und das Verfahren der Kennzeichnung mit gesundheitsbezogenen Warnhinweisen zu regeln,
 
-3.
+3. für Packungen und Außenverpackungen Anforderungen zu regeln an
 
-a)
+a) Aufmachung und Gestaltung und
 
-b)
+b) produktspezifische Angaben und Hinweise,
 
-4.
+4. vorzuschreiben, dass im Verkehr mit elektronischen Zigaretten und Nachfüllbehältern Angaben über den Gehalt an bestimmten Inhaltsstoffen zu machen sind.
 
 ### § 16 — Allgemeine Pflichten des Herstellers, des Importeurs und des Händlers von elektronischen Zigaretten und Nachfüllbehältern
 
 (1) Der Hersteller, der Importeur und der Händler haben jeweils im Rahmen ihrer Geschäftstätigkeit Vorkehrungen für geeignete Maßnahmen zur Vermeidung von Risiken zu treffen, die mit der elektronischen Zigarette oder dem Nachfüllbehälter verbunden sein können, die oder den sie in den Verkehr gebracht haben. Diese Maßnahmen müssen den Produkteigenschaften angemessen sein und reichen bis zur Rücknahme, zu angemessenen und wirksamen Warnungen und zum Rückruf.
 
-(2) Der Hersteller, der Importeur und der Händler haben jeweils im Rahmen ihrer Geschäftstätigkeit Welche Stichproben geboten sind, hängt vom Grad des Risikos ab, das mit den elektronischen Zigaretten und Nachfüllbehältern verbunden ist, und von den Möglichkeiten, das Risiko zu vermeiden.
+(2) Der Hersteller, der Importeur und der Händler haben jeweils im Rahmen ihrer Geschäftstätigkeit
 
-1.
+1. bei den in den Verkehr gebrachten elektronischen Zigaretten und Nachfüllbehältern Stichproben durchzuführen,
 
-2.
+2. Beschwerden über in den Verkehr gebrachte elektronische Zigaretten oder Nachfüllbehälter zu prüfen und, falls erforderlich, ein Beschwerdebuch zu führen sowie
 
-3.
+3. die anderen Wirtschaftsteilnehmer und Inhaber erster Verkaufsstellen über weitere Maßnahmen zu unterrichten.
 
-(3) Der Hersteller, der Importeur und der Händler haben jeweils unverzüglich die an ihrem Geschäftssitz zuständige Marktüberwachungsbehörde zu unterrichten, wenn sie wissen oder wenn sie aufgrund der ihnen vorliegenden Informationen oder ihrer Erfahrung wissen müssen, dass eine elektronische Zigarette oder ein Nachfüllbehälter, die oder den sie in den Verkehr gebracht haben, ein Risiko für die Sicherheit und Gesundheit von Personen darstellt. Sie haben der Marktüberwachungsbehörde Einzelheiten mitzuteilen über Die Marktüberwachungsbehörde unterrichtet unverzüglich das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit über den Sachverhalt, insbesondere bei Rückrufen. Eine Unterrichtung nach Satz 1 darf nicht zur strafrechtlichen Verfolgung des Unterrichtenden oder für ein Verfahren nach dem Gesetz über Ordnungswidrigkeiten gegen den Unterrichtenden verwendet werden.
+Welche Stichproben geboten sind, hängt vom Grad des Risikos ab, das mit den elektronischen Zigaretten und Nachfüllbehältern verbunden ist, und von den Möglichkeiten, das Risiko zu vermeiden.
 
-1.
+(3) Der Hersteller, der Importeur und der Händler haben jeweils unverzüglich die an ihrem Geschäftssitz zuständige Marktüberwachungsbehörde zu unterrichten, wenn sie wissen oder wenn sie aufgrund der ihnen vorliegenden Informationen oder ihrer Erfahrung wissen müssen, dass eine elektronische Zigarette oder ein Nachfüllbehälter, die oder den sie in den Verkehr gebracht haben, ein Risiko für die Sicherheit und Gesundheit von Personen darstellt. Sie haben der Marktüberwachungsbehörde Einzelheiten mitzuteilen über
 
-2.
+1. die Risiken für die menschliche Gesundheit und Sicherheit sowie
+
+2. die Maßnahmen, die sie zur Vermeidung dieser Risiken getroffen haben.
+
+Die Marktüberwachungsbehörde unterrichtet unverzüglich das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit über den Sachverhalt, insbesondere bei Rückrufen. Eine Unterrichtung nach Satz 1 darf nicht zur strafrechtlichen Verfolgung des Unterrichtenden oder für ein Verfahren nach dem Gesetz über Ordnungswidrigkeiten gegen den Unterrichtenden verwendet werden.
 
 (4) Der Hersteller, der Importeur und der Händler haben unbeschadet des Absatzes 3 Satz 1 unverzüglich die zuständigen Marktüberwachungsbehörden der Mitgliedstaaten der Europäischen Union zu unterrichten, in denen die elektronische Zigarette oder der Nachfüllbehälter in den Verkehr gebracht wird oder werden soll. Absatz 3 Satz 2 gilt entsprechend.
 
@@ -356,33 +364,33 @@ b)
 
 (1) Es ist verboten,
 
-1.
+1. nicht zum Konsum geeignete Erzeugnisse oder Erzeugnisse, die entgegen den Vorschriften des § 25 hergestellt oder behandelt worden sind, in den Verkehr zu bringen,
 
-2.
+2. Erzeugnisse ohne ausreichende Kenntlichmachung in den Verkehr zu bringen, die
 
-a)
+a) nachgemacht sind,
 
-b)
+b) hinsichtlich ihrer Beschaffenheit von der Verkehrsauffassung abweichen und dadurch in ihrem Wert oder in ihrer Brauchbarkeit nicht unerheblich gemindert sind oder
 
-c)
+c) geeignet sind, den Anschein einer besseren als der tatsächlichen Beschaffenheit zu erwecken.
 
 (2) Es ist verboten, Tabakerzeugnisse unter Verwendung irreführender werblicher Informationen auf Packungen, Außenverpackungen oder auf dem Tabakerzeugnis selbst in den Verkehr zu bringen. Eine Irreführung liegt insbesondere dann vor,
 
-1.
+1. wenn Tabakerzeugnissen insbesondere gesundheitliche oder stimulierende Wirkungen zugeschrieben werden, die ihnen nach den Erkenntnissen der Wissenschaft nicht zukommen oder die wissenschaftlich nicht hinreichend gesichert sind,
 
-2.
+2. wenn der Eindruck erweckt wird, dass ein Tabakerzeugnis weniger schädlich als andere sei oder auf die Reduzierung schädlicher Bestandteile des Rauchs abziele,
 
-3.
+3. wenn sich die werblichen Informationen auf Geschmack, Geruch, Aromastoffe oder sonstige Zusatzstoffe oder auf deren Fehlen beziehen,
 
-4.
+4. wenn Tabakerzeugnissen der Anschein eines Arzneimittels, Lebensmittels oder kosmetischen Mittels gegeben wird,
 
-5.
+5. wenn zur Täuschung geeignete werbliche Informationen über die Herkunft der Tabakerzeugnisse, über ihre Menge, ihr Gewicht, über den Zeitpunkt der Herstellung oder Abpackung, über ihre Haltbarkeit, über sonstige, insbesondere natürliche oder ökologische Eigenschaften oder über Umstände, die für ihre Bewertung mitbestimmend sind, verwendet werden.
 
 (3) Es ist verboten, Tabakerzeugnisse in den Verkehr zu bringen,
 
-1.
+1. wenn die Packung, die Außenverpackung oder werbliche Informationen Angaben über den Gehalt des Tabakerzeugnisses an Nikotin, Teer oder Kohlenmonoxid enthalten oder
 
-2.
+2. wenn die Packung oder die Außenverpackung den Eindruck erweckt, Verbraucherinnen oder Verbraucher könnten einen wirtschaftlichen Vorteil erlangen.
 
 (4) Für elektronische Zigaretten und Nachfüllbehälter gelten die Verbote der Absätze 2 und 3 mit Ausnahme der Informationen über die Aromastoffe und den Nikotingehalt entsprechend.
 
@@ -394,9 +402,9 @@ c)
 
 (2) Es ist verboten, für Tabakerzeugnisse, elektronische Zigaretten oder Nachfüllbehälter in der Presse oder in einer anderen gedruckten Veröffentlichung zu werben. Abweichend von Satz 1 darf in einer gedruckten Veröffentlichung geworben werden,
 
-1.
+1. die ausschließlich für im Handel mit Tabakerzeugnissen oder elektronischen Zigaretten oder Nachfüllbehältern tätige Personen bestimmt ist,
 
-2.
+2. die in einem Staat, der kein Mitgliedstaat der Europäischen Union ist, gedruckt und herausgegeben wird, sofern diese Veröffentlichung nicht hauptsächlich für den Markt in der Europäischen Union bestimmt ist.
 
 (3) Absatz 2 gilt für die Werbung in Diensten der Informationsgesellschaft entsprechend.
 
@@ -404,11 +412,11 @@ c)
 
 (5) Es ist verboten, eine Veranstaltung oder Aktivität mit dem Ziel oder der direkten oder indirekten Wirkung zu sponsern, den Verkauf von Tabakerzeugnissen, elektronischen Zigaretten oder Nachfüllbehältern zu fördern, wenn
 
-1.
+1. an der Veranstaltung oder Aktivität mehrere Mitgliedstaaten der Europäischen Union beteiligt sind,
 
-2.
+2. die Veranstaltung oder Aktivität in mehreren Mitgliedstaaten der Europäischen Union stattfindet oder
 
-3.
+3. die Veranstaltung oder Aktivität eine sonstige grenzüberschreitende Wirkung hat.
 
 ### § 20 — Verbot der audiovisuellen kommerziellen Kommunikation
 
@@ -428,43 +436,43 @@ Es ist verboten, Außenwerbung für Tabakerzeugnisse, elektronische Zigaretten o
 
 (1) Es ist verboten, im Verkehr mit Tabakerzeugnissen oder in der Werbung dafür werbliche Informationen zu verwenden,
 
-1.
+1. durch die der Eindruck erweckt wird, dass der Genuss oder die bestimmungsgemäße Verwendung von Tabakerzeugnissen gesundheitlich unbedenklich oder dazu geeignet ist, die Funktion des Körpers, die Leistungsfähigkeit oder das Wohlbefinden günstig zu beeinflussen,
 
-2.
+2. die ihrer Art nach besonders dazu geeignet sind, Jugendliche oder Heranwachsende zum Konsum zu veranlassen oder darin zu bestärken,
 
-3.
+3. die das Inhalieren des Tabakrauchs als nachahmenswert erscheinen lassen,
 
-4.
+4. die den Eindruck erwecken, dass die Inhaltsstoffe natürlich oder naturrein seien.
 
 (2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Wirtschaft und Klimaschutz durch Rechtsverordnung mit Zustimmung des Bundesrates, soweit dies zum Schutz der Verbraucherinnen und Verbraucher vor Gesundheitsschäden erforderlich ist, Vorschriften zur Durchführung der Verbote des Absatzes 1 zu erlassen, insbesondere
 
-1.
+1. die Art, den Umfang oder die Gestaltung der Werbung durch bestimmte Werbemittel oder an bestimmten Orten oder zu bestimmten Zeiten zu regeln,
 
-2.
+2. die Verwendung von Darstellungen oder Äußerungen von Angehörigen bestimmter Personengruppen zu verbieten oder zu beschränken.
 
 ### § 22 — Grenzüberschreitender Fernabsatz an Verbraucher; Datenschutz
 
 (1) Wer grenzüberschreitenden Fernabsatz von Tabakerzeugnissen, elektronischen Zigaretten oder Nachfüllbehältern an Verbraucherinnen und Verbraucher in der Europäischen Union betreiben will, muss
 
-1.
+1. ein Altersüberprüfungssystem verwenden, das beim Verkauf kontrolliert, ob der bestellende Verbraucher das für den Erwerb von Erzeugnissen vorgeschriebene Mindestalter hat, das in dem jeweiligen Mitgliedstaat der Europäischen Union gilt, in dem die Erzeugnisse in den Verkehr gebracht werden sollen, und
 
-2.
+2. bei der zuständigen Behörde registriert sein.
 
 (2) Die Registrierung erfolgt,
 
-1.
+1. wenn sich der Ort der Geschäftstätigkeit im Inland befindet,
 
-a)
+a) bei der zuständigen Behörde im Inland sowie
 
-b)
+b) bei der zuständigen Behörde des jeweiligen Mitgliedstaates der Europäischen Union, in dem die Erzeugnisse in den Verkehr gebracht werden oder werden sollen;
 
-2.
+2. wenn sich der Ort der Geschäftstätigkeit in einem anderen Mitgliedstaat der Europäischen Union befindet,
 
-a)
+a) bei der zuständigen Behörde im Inland sowie
 
-b)
+b) bei der zuständigen Behörde des Mitgliedstaates der Europäischen Union, in dem sich der Ort der Geschäftstätigkeit befindet;
 
-3.
+3. wenn sich der Ort der Geschäftstätigkeit außerhalb des Gebiets der Europäischen Union befindet, bei der zuständigen Behörde im Inland.
 
 (3) Wer grenzüberschreitenden Fernabsatz ausschließlich von nicht nikotinhaltigen elektronischen Zigaretten und nicht nikotinhaltigen Nachfüllbehältern an Verbraucherinnen und Verbraucher in der Europäischen Union betreiben will, muss abweichend von Absatz 2 Nummer 1 und 2 nur bei der zuständigen Behörde im Inland registriert sein.
 
@@ -476,47 +484,51 @@ b)
 
 (7) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium der Finanzen und dem Bundesministerium für Wirtschaft und Klimaschutz durch Rechtsverordnung mit Zustimmung des Bundesrates zur Durchführung von Rechtsakten der Europäischen Union
 
-1.
+1. Inhalt, Art und Weise und das Verfahren der Registrierung zu regeln,
 
-2.
+2. die Zuständigkeit für die Registrierung nach Absatz 2 Nummer 1 Buchstabe a, Nummer 2 Buchstabe a und Nummer 3 ganz oder teilweise auf das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit zu übertragen.
 
 ### § 23 — Ermächtigungen
 
 (1) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Wirtschaft und Klimaschutz durch Rechtsverordnung mit Zustimmung des Bundesrates,
 
-1.
+1. soweit dies zum Schutz der Verbraucherinnen und Verbraucher oder Dritter vor Gesundheitsschäden erforderlich ist, in den Fällen des Buchstaben f auch zur Durchführung von Rechtsakten der Europäischen Union,
 
-a)
+a) die Anwendung bestimmter Verfahren beim Herstellen oder Behandeln zu verbieten oder zu beschränken,
 
-b)
+b) Untersuchungsverfahren festzulegen, nach denen der Gehalt an bestimmten Stoffen in Erzeugnissen oder in deren Emissionen zu bestimmen ist,
 
-c)
+c) vorzuschreiben, dass die Überprüfungen auf den Gehalt an bestimmten Stoffen in Erzeugnissen oder in deren Emissionen nur von dafür zugelassenen Prüflaboratorien durchgeführt werden, und die Anforderungen an diese Prüflaboratorien, insbesondere hinsichtlich Eignungsprüfungen, laufender Schulung sowie Zuverlässigkeit und Unabhängigkeit, festzulegen sowie das Verfahren für die Zulassung zu regeln,
 
-d)
+d) Vorschriften über die Beschaffenheit und den Wirkungsgrad von Gegenständen oder Mitteln zur Verringerung des Gehaltes an bestimmten Stoffen in Erzeugnissen oder in deren Emissionen zu erlassen sowie die Verwendung solcher Gegenstände oder Mittel vorzuschreiben,
 
-e)
+e) vorzuschreiben, unter welchen Voraussetzungen Angaben verwendet werden dürfen, die sich auf den Gehalt an bestimmten Stoffen in Erzeugnissen oder in deren Emissionen beziehen,
 
-f)
+f) vorzuschreiben, dass Hersteller und Importeure
 
-aa)
+aa) der zuständigen Behörde bestimmte Angaben machen, insbesondere über die Produkteigenschaften, die Vermarktung, das Herstellen oder die Zusammensetzung von Erzeugnissen, über die hierbei verwendeten Inhaltsstoffe, über deren Funktion und die Gründe für deren Hinzufügung, über ihren Status oder ihre Einstufung nach Rechtsakten der Europäischen Union, über die Wirkungen dieser Inhaltsstoffe und über Bewertungen, aus denen sich die gesundheitliche Beurteilung ergibt, einschließlich der Emissionen,
 
-bb)
+bb) Studien, insbesondere über die gesundheitlichen Auswirkungen von Inhaltsstoffen und Emissionen, die konsumfördernden Eigenschaften und zur Marktforschung, durchführen, von einem unabhängigen wissenschaftlichen Gremium überprüfen lassen oder der zuständigen Behörde vorlegen,
 
-cc)
+cc) der zuständigen Behörde Verkaufsmengendaten mitteilen,
 
-dd)
+dd) Erklärungen über die Übernahme der Gewähr für Konformität, Qualität und Sicherheit von elektronischen Zigaretten und Nachfüllbehältern abgeben
 
-2.
+und Einzelheiten des Verfahrens, insbesondere die Übermittlung an ein gemeinsames elektronisches Portal, die Vergabe von Kennnummern für Datenübermittler und Produkt, die Speicherung und Nutzung der Informationen und den Zugriff auf die Informationen, und das Format der Mitteilung sowie die Veröffentlichung der mitgeteilten Informationen unter Berücksichtigung des Schutzes von Betriebs- und Geschäftsgeheimnissen zu regeln;
 
-a)
+2. soweit dies zum Schutz der Verbraucherinnen und Verbraucher vor Täuschung erforderlich ist, vorzuschreiben,
 
-b)
+a) dass auf Packungen und Außenverpackungen, in denen Erzeugnisse in den Verkehr gebracht werden, oder auf den Erzeugnissen selbst Angaben, insbesondere über den Zeitpunkt der Herstellung oder der Abpackung, über die Haltbarkeitsdauer, über die Herkunft oder die Zubereitung anzubringen sind,
 
-(2) Erzeugnisse, bei denen Anforderungen einer nach erlassenen Rechtsverordnung nicht eingehalten worden sind, dürfen nicht in den Verkehr gebracht werden.
+b) dass Erzeugnisse, die bestimmten Anforderungen an die Herstellung, Zusammensetzung oder Beschaffenheit nicht genügen, nicht in den Verkehr gebracht werden dürfen oder nur unter ausreichender Kenntlichmachung oder nur unter bestimmten Bezeichnungen, sonstigen Angaben oder bestimmten Aufmachungen in den Verkehr gebracht werden dürfen.
 
-1.
+(2) Erzeugnisse, bei denen Anforderungen einer nach
 
-2.
+1. Absatz 1 Nummer 1 Buchstabe a oder d oder
+
+2. Absatz 1 Nummer 1 Buchstabe f
+
+erlassenen Rechtsverordnung nicht eingehalten worden sind, dürfen nicht in den Verkehr gebracht werden.
 
 ## Abschnitt 5: Bedarfsgegenstände
 
@@ -534,21 +546,23 @@ Bedarfsgegenstände dürfen nur in den Verkehr gebracht werden, wenn sie aufgrun
 
 (1) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates, soweit dies erforderlich ist, um eine Gefährdung der Sicherheit und Gesundheit von Personen zu vermeiden,
 
-1.
+1. die Verwendung bestimmter Stoffe, Stoffgruppen und Stoffgemische beim Herstellen oder Behandeln bestimmter Bedarfsgegenstände zu verbieten oder zu beschränken;
 
-2.
+2. vorzuschreiben, dass für das Herstellen bestimmter Bedarfsgegenstände oder einzelner Teile von ihnen nur bestimmte Stoffe verwendet werden dürfen;
 
-3.
+3. die Anwendung bestimmter Verfahren beim Herstellen bestimmter Bedarfsgegenstände zu verbieten oder zu beschränken;
 
-4.
+4. Höchstmengen für Stoffe festzusetzen, die aus bestimmten Bedarfsgegenständen auf Verbraucher einwirken oder übergehen können oder die beim Herstellen, Behandeln oder Inverkehrbringen von bestimmten Bedarfsgegenständen in oder auf diesen vorhanden sein dürfen;
 
-5.
+5. Reinheitsanforderungen für bestimmte Stoffe festzusetzen, die beim Herstellen bestimmter Bedarfsgegenstände verwendet werden;
 
-6.
+6. vorzuschreiben, dass
 
-a)
+a) der Gehalt an bestimmten Stoffen in bestimmten Bedarfsgegenständen kenntlich zu machen ist,
 
-b)
+b) bei bestimmten Bedarfsgegenständen eine Beschränkung des Verwendungszwecks kenntlich zu machen ist,
+
+sowie die Art der Kenntlichmachung zu regeln.
 
 (2) Bedarfsgegenstände, die den Anforderungen einer nach Absatz 1 Nummer 1 bis 3 oder 5 erlassenen Rechtsverordnung nicht genügen, dürfen nicht in den Verkehr gebracht werden.
 
@@ -564,25 +578,29 @@ b)
 
 ### § 27a — Durchführung der Überwachung
 
-Die Überwachung der Einhaltung dieses Gesetzes, der aufgrund dieses Gesetzes erlassenen Rechtsverordnungen und der unmittelbar geltenden Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union im Anwendungsbereich dieses Gesetzes ist durch fachlich ausgebildete Personen durchzuführen. Das Bundesministerium für Ernährung und Landwirtschaft (Bundesministerium) wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates zu stellen sind, sowie das Verfahren des Nachweises der Sachkunde und der fachlichen Anforderungen zu regeln. Die Landesregierungen werden ermächtigt, Rechtsverordnungen nach Satz 2 Nummer 3 zu erlassen, soweit das Bundesministerium von seiner Befugnis keinen Gebrauch macht. Die Landesregierungen sind befugt, die Ermächtigung durch Rechtsverordnung auf andere Behörden zu übertragen.
+Die Überwachung der Einhaltung dieses Gesetzes, der aufgrund dieses Gesetzes erlassenen Rechtsverordnungen und der unmittelbar geltenden Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union im Anwendungsbereich dieses Gesetzes ist durch fachlich ausgebildete Personen durchzuführen. Das Bundesministerium für Ernährung und Landwirtschaft (Bundesministerium) wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates
 
-1.
+1. vorzuschreiben, dass bestimmte Überwachungsmaßnahmen einer wissenschaftlich ausgebildeten Person obliegen und dabei andere fachlich ausgebildete Personen nach Weisung der zuständigen Behörde und unter der fachlichen Aufsicht einer wissenschaftlich ausgebildeten Person eingesetzt werden können,
 
-2.
+2. vorzuschreiben, dass abweichend von Satz 1 bestimmte Überwachungsmaßnahmen von sachkundigen Personen durchgeführt werden können,
 
-3.
+3. Vorschriften zu erlassen über die
 
-a)
+a) Anforderungen an die Sachkunde, die an die in Nummer 1 genannte wissenschaftlich ausgebildete Person und die in Nummer 2 genannten sachkundigen Personen,
 
-b)
+b) fachlichen Anforderungen, die an die in Satz 1 genannten Personen
+
+zu stellen sind, sowie das Verfahren des Nachweises der Sachkunde und der fachlichen Anforderungen zu regeln. Die Landesregierungen werden ermächtigt, Rechtsverordnungen nach Satz 2 Nummer 3 zu erlassen, soweit das Bundesministerium von seiner Befugnis keinen Gebrauch macht. Die Landesregierungen sind befugt, die Ermächtigung durch Rechtsverordnung auf andere Behörden zu übertragen.
 
 ### § 28 — Aufgaben der Marktüberwachungsbehörden
 
-(1) Die Marktüberwachungsbehörden haben eine wirksame Marktüberwachung auf der Grundlage eines Überwachungskonzepts zu gewährleisten. Das Überwachungskonzept soll insbesondere umfassen: Die Marktüberwachungsbehörden überprüfen und bewerten regelmäßig, mindestens alle vier Jahre, die Wirksamkeit des Überwachungskonzepts.
+(1) Die Marktüberwachungsbehörden haben eine wirksame Marktüberwachung auf der Grundlage eines Überwachungskonzepts zu gewährleisten. Das Überwachungskonzept soll insbesondere umfassen:
 
-1.
+1. die Erhebung und Auswertung von Informationen zur Ermittlung von Mängelschwerpunkten und Warenströmen,
 
-2.
+2. die Aufstellung und Durchführung von Marktüberwachungsprogrammen, auf deren Grundlage die Erzeugnisse überprüft werden; die Marktüberwachungsprogramme sind regelmäßig zu aktualisieren.
+
+Die Marktüberwachungsbehörden überprüfen und bewerten regelmäßig, mindestens alle vier Jahre, die Wirksamkeit des Überwachungskonzepts.
 
 (2) Die Marktüberwachungsbehörden stellen die Marktüberwachungsprogramme nach Absatz 1 Satz 2 Nummer 2 der Öffentlichkeit elektronisch und gegebenenfalls in anderer Form zur Verfügung.
 
@@ -594,21 +612,23 @@ b)
 
 (1) Die Marktüberwachungsbehörden kontrollieren anhand angemessener Stichproben auf geeignete Art und Weise und in angemessenem Umfang, ob die Erzeugnisse die Anforderungen dieses Gesetzes, der aufgrund dieses Gesetzes erlassenen Rechtsverordnungen und der unmittelbar geltenden Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union im Anwendungsbereich dieses Gesetzes erfüllen. Dazu überprüfen sie die Unterlagen oder führen, wenn dies angezeigt ist, physische Kontrollen und Laborprüfungen durch. Die Marktüberwachungsbehörden berücksichtigen bei ihrer Kontrolle die geltenden Grundsätze der Risikobewertung, eingegangene Beschwerden und sonstige Informationen.
 
-(2) Die Marktüberwachungsbehörden treffen die erforderlichen Maßnahmen, wenn sie den begründeten Verdacht haben, dass ein Erzeugnis nicht die Anforderungen dieses Gesetzes, der aufgrund dieses Gesetzes erlassenen Rechtsverordnungen und der unmittelbar geltenden Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union im Anwendungsbereich dieses Gesetzes erfüllt. Sie sind insbesondere befugt, Die Marktüberwachungsbehörden sind des Weiteren befugt, Maßnahmen anzuordnen, die gewährleisten, dass die Werbeverbote der §§ 19 bis 21 eingehalten werden.
+(2) Die Marktüberwachungsbehörden treffen die erforderlichen Maßnahmen, wenn sie den begründeten Verdacht haben, dass ein Erzeugnis nicht die Anforderungen dieses Gesetzes, der aufgrund dieses Gesetzes erlassenen Rechtsverordnungen und der unmittelbar geltenden Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union im Anwendungsbereich dieses Gesetzes erfüllt. Sie sind insbesondere befugt,
 
-1.
+1. Maßnahmen anzuordnen, die gewährleisten, dass ein Erzeugnis erst dann in den Verkehr gebracht wird, wenn es den Anforderungen dieses Gesetzes und der aufgrund dieses Gesetzes erlassenen Rechtsverordnungen entspricht,
 
-2.
+2. anzuordnen, dass der Hersteller ein Erzeugnis prüft oder prüfen lässt und das Ergebnis der Prüfung mitteilt,
 
-3.
+3. das Inverkehrbringen eines Erzeugnisses vorübergehend zu verbieten, bis das Ergebnis einer entnommenen Probe oder einer von den Marktüberwachungsbehörden veranlassten oder nach Nummer 2 angeordneten Prüfung vorliegt,
 
-4.
+4. zu verbieten, dass ein Erzeugnis in den Verkehr gebracht wird,
 
-5.
+5. die Rücknahme oder den Rückruf eines in den Verkehr gebrachten Erzeugnisses anzuordnen,
 
-6.
+6. ein Erzeugnis sicherzustellen, dieses Erzeugnis zu vernichten, vernichten zu lassen oder auf andere Weise unbrauchbar zu machen,
 
-7.
+7. anzuordnen, dass die Öffentlichkeit vor den Risiken gewarnt wird, die mit einem in den Verkehr gebrachten Erzeugnis verbunden sind; die Marktüberwachungsbehörde kann selbst die Öffentlichkeit warnen, wenn der nach § 3 Verpflichtete nicht oder nicht rechtzeitig warnt oder eine andere ebenso wirksame Maßnahme nicht oder nicht rechtzeitig trifft.
+
+Die Marktüberwachungsbehörden sind des Weiteren befugt, Maßnahmen anzuordnen, die gewährleisten, dass die Werbeverbote der §§ 19 bis 21 eingehalten werden.
 
 (3) Die Marktüberwachungsbehörde widerruft oder ändert eine Maßnahme nach Absatz 2, sobald der nach § 3 Verpflichtete nachweist, dass er wirksame Maßnahmen getroffen hat.
 
@@ -624,15 +644,17 @@ Die Maßnahmen der Marktüberwachungsbehörde sind gegen den nach § 3 Verpflich
 
 ### § 31 — Betretensrechte und Befugnisse, Probenahme
 
-(1) Die Marktüberwachungsbehörden und die von ihnen beauftragten Personen sind, soweit dies zur Erfüllung ihrer Überwachungsaufgaben erforderlich ist, befugt, zu den Betriebs- und Geschäftszeiten Geschäftsräume und Betriebsgrundstücke zu betreten, in oder auf denen im Rahmen einer Geschäftstätigkeit Erzeugnisse Sie sind befugt, diese Erzeugnisse zu besichtigen, zu prüfen oder prüfen zu lassen. Diese Besichtigungs- und Prüfbefugnis haben die Marktüberwachungsbehörden und ihre Beauftragten auch dann, wenn die Erzeugnisse in Seehäfen zum weiteren Transport bereitgestellt sind. Hat die Kontrolle ergeben, dass das Erzeugnis die Anforderungen dieses Gesetzes, der aufgrund dieses Gesetzes erlassenen Rechtsverordnungen und der unmittelbar geltenden Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union im Anwendungsbereich dieses Gesetzes nicht erfüllt, erheben die Marktüberwachungsbehörden die Kosten für Besichtigungen und Prüfungen nach den Sätzen 2 und 3 von den Personen, die das Erzeugnis herstellen oder zum Zweck des Inverkehrbringens einführen, lagern oder ausstellen.
+(1) Die Marktüberwachungsbehörden und die von ihnen beauftragten Personen sind, soweit dies zur Erfüllung ihrer Überwachungsaufgaben erforderlich ist, befugt, zu den Betriebs- und Geschäftszeiten Geschäftsräume und Betriebsgrundstücke zu betreten, in oder auf denen im Rahmen einer Geschäftstätigkeit Erzeugnisse
 
-1.
+1. hergestellt werden,
 
-2.
+2. erstmals verwendet werden,
 
-3.
+3. zum Zweck des Inverkehrbringens lagern oder
 
-4.
+4. ausgestellt sind.
+
+Sie sind befugt, diese Erzeugnisse zu besichtigen, zu prüfen oder prüfen zu lassen. Diese Besichtigungs- und Prüfbefugnis haben die Marktüberwachungsbehörden und ihre Beauftragten auch dann, wenn die Erzeugnisse in Seehäfen zum weiteren Transport bereitgestellt sind. Hat die Kontrolle ergeben, dass das Erzeugnis die Anforderungen dieses Gesetzes, der aufgrund dieses Gesetzes erlassenen Rechtsverordnungen und der unmittelbar geltenden Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union im Anwendungsbereich dieses Gesetzes nicht erfüllt, erheben die Marktüberwachungsbehörden die Kosten für Besichtigungen und Prüfungen nach den Sätzen 2 und 3 von den Personen, die das Erzeugnis herstellen oder zum Zweck des Inverkehrbringens einführen, lagern oder ausstellen.
 
 (2) Die Marktüberwachungsbehörden und die von ihnen beauftragten Personen können Proben entnehmen, Muster verlangen und die für ihre Aufgabenerfüllung erforderlichen Unterlagen und Informationen anfordern. Die Proben, Muster, Unterlagen und Informationen sind ihnen unentgeltlich zur Verfügung zu stellen.
 
@@ -648,13 +670,13 @@ Die nach § 3 Verpflichteten haben Maßnahmen nach § 31 Absatz 1 bis 3 zu dulde
 
 Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, um eine einheitliche Durchführung der Überwachung zu fördern, durch Rechtsverordnung mit Zustimmung des Bundesrates,
 
-1.
+1. Vorschriften zu erlassen über
 
-a)
+a) die personelle, apparative und sonstige technische Mindestausstattung von Prüflaboratorien,
 
-b)
+b) die Voraussetzungen und das Verfahren für die Zulassung privater Sachverständiger, die zur Untersuchung von amtlich zurückgelassenen Proben befugt sind;
 
-2.
+2. Vorschriften über Verfahren zur Probenahme und Untersuchung von Erzeugnissen zu erlassen.
 
 ## Abschnitt 7: Straf- und Bußgeldvorschriften
 
@@ -662,57 +684,65 @@ b)
 
 (1) Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer
 
-1.
+1. entgegen § 4 Absatz 1, auch in Verbindung mit einer Rechtsverordnung nach § 4 Absatz 2, eine Zigarette herstellt oder in den Verkehr bringt,
 
-2.
+2. entgegen § 5 Absatz 1 Nummer 1 in Verbindung mit einer Rechtsverordnung nach § 5 Absatz 2 Satz 1 Nummer 1 oder 2 eine Zigarette, Tabak zum Selbstdrehen oder ein erhitztes Tabakerzeugnis in den Verkehr bringt,
 
-3.
+3. entgegen § 5 Absatz 1 Nummer 2 Filter, Papier oder eine Kapsel in den Verkehr bringt,
 
-4.
+4. entgegen
 
-a)
+a) § 5 Absatz 1 Nummer 3 oder 4 in Verbindung mit einer Rechtsverordnung nach § 5 Absatz 2 Satz 1 Nummer 3 oder 4,
 
-b)
+b) § 8 Absatz 1 Nummer 2 in Verbindung mit einer Rechtsverordnung nach § 8 Absatz 2 Nummer 2 oder
 
-c)
+c) § 11
 
-5.
+ein Tabakerzeugnis in den Verkehr bringt,
 
-6.
+5. einer Rechtsverordnung nach § 9 oder § 26 Absatz 1 Nummer 4 oder einer vollziehbaren Anordnung aufgrund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Strafvorschrift verweist,
 
-7.
+6. ohne Zulassung nach § 12 Absatz 1 ein neuartiges Tabakerzeugnis in den Verkehr bringt,
 
-a)
+7. entgegen
 
-b)
+a) § 13 Absatz 1 Nummer 1 in Verbindung mit einer Rechtsverordnung nach § 13 Absatz 2,
 
-c)
+b) § 13 Absatz 1 Nummer 2 oder 3 oder
 
-8.
+c) § 14 Absatz 1 Satz 1, Absatz 2 oder 3 Satz 1 in Verbindung mit einer Rechtsverordnung nach § 14 Absatz 3 Satz 2
 
-a)
+eine elektronische Zigarette oder einen Nachfüllbehälter in den Verkehr bringt,
 
-b)
+8. entgegen
 
-c)
+a) § 18 Absatz 1 Nummer 1 in Verbindung mit einer Rechtsverordnung nach § 25 Absatz 2 Satz 1,
 
-9.
+b) § 18 Absatz 1 Nummer 2 oder
 
-10.
+c) § 23 Absatz 2 Nummer 1 in Verbindung mit einer Rechtsverordnung nach § 23 Absatz 1 Nummer 1 Buchstabe a oder d
 
-11.
+ein Erzeugnis in den Verkehr bringt,
 
-12.
+9. entgegen § 18 Absatz 2 Satz 1, auch in Verbindung mit § 18 Absatz 4 oder 5 Satz 1, ein Tabakerzeugnis, eine elektronische Zigarette, einen Nachfüllbehälter oder ein pflanzliches Raucherzeugnis in den Verkehr bringt,
 
-13.
+10. entgegen § 18 Absatz 3, auch in Verbindung mit § 18 Absatz 4, ein Tabakerzeugnis, eine elektronische Zigarette oder einen Nachfüllbehälter in den Verkehr bringt,
 
-14.
+11. entgegen § 18 Absatz 5 Satz 2 ein pflanzliches Raucherzeugnis in den Verkehr bringt,
 
-(2) Ebenso wird bestraft, wer einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Union zuwiderhandelt, die inhaltlich soweit eine Rechtsverordnung nach § 37 Nummer 1 für einen bestimmten Tatbestand auf diese Strafvorschrift verweist.
+12. entgegen § 22 Absatz 1 Nummer 1 ein Altersüberprüfungssystem nicht oder nicht richtig verwendet,
 
-1.
+13. ohne Registrierung nach § 22 Absatz 1 Nummer 2 Fernabsatz betreibt oder
 
-2.
+14. entgegen § 24 oder § 26 Absatz 2 in Verbindung mit einer Rechtsverordnung nach § 26 Absatz 1 Nummer 1 bis 3 oder 5 einen Bedarfsgegenstand in den Verkehr bringt.
+
+(2) Ebenso wird bestraft, wer einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Union zuwiderhandelt, die inhaltlich
+
+1. einem in Absatz 1 Nummer 1 bis 4 Buchstabe a oder Nummer 7 genannten Gebot oder Verbot entspricht, oder
+
+2. einer Regelung entspricht, zu der die in Absatz 1 Nummer 5 genannten Vorschriften ermächtigen,
+
+soweit eine Rechtsverordnung nach § 37 Nummer 1 für einen bestimmten Tatbestand auf diese Strafvorschrift verweist.
 
 ### § 35 — Bußgeldvorschriften
 
@@ -720,61 +750,71 @@ c)
 
 (2) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1.
+1. einer Rechtsverordnung nach
 
-a)
+a) § 5 Absatz 2 Satz 1 Nummer 5, § 6 Absatz 2 Nummer 2, § 10 Absatz 2 Nummer 1, § 15 Absatz 2 Nummer 4, § 23 Absatz 1 Nummer 1 Buchstabe b, c oder e oder § 26 Absatz 1 Nummer 6,
 
-b)
+b) § 7 Absatz 2 Satz 2 Nummer 1, 2 oder 3,
 
-c)
+c) § 7 Absatz 2 Satz 2 Nummer 4 oder § 10 Absatz 2 Nummer 2
 
-2.
+oder einer vollziehbaren Anordnung aufgrund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
 
-a)
+2. entgegen
 
-b)
+a) § 6 Absatz 1 in Verbindung mit einer Rechtsverordnung nach § 6 Absatz 2 Nummer 1 oder
 
-3.
+b) § 7 Absatz 1 in Verbindung mit einer Rechtsverordnung nach § 7 Absatz 2 Satz 1,
 
-4.
+ein Tabakerzeugnis in den Verkehr bringt,
 
-5.
+3. entgegen § 10 Absatz 1 Satz 1 in Verbindung mit § 10 Absatz 1 Satz 2 die Anwendung einer Bestrahlung nicht kenntlich macht,
 
-6.
+4. entgegen § 15 Absatz 1 in Verbindung mit einer Rechtsverordnung nach § 15 Absatz 2 Nummer 1, 2 oder 3 eine elektronische Zigarette oder einen Nachfüllbehälter in den Verkehr bringt,
 
-7.
+5. entgegen § 16 Absatz 3 Satz 1, auch in Verbindung mit § 16 Absatz 4 Satz 1, eine dort genannte Behörde nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig unterrichtet,
 
-8.
+6. entgegen § 17 Absatz 1 in Verbindung mit einer Rechtsverordnung nach § 17 Absatz 2 ein pflanzliches Raucherzeugnis in den Verkehr bringt,
 
-9.
+7. entgegen § 19 Absatz 1 oder 2 Satz 1, auch in Verbindung mit Absatz 3, für ein Tabakerzeugnis, eine elektronische Zigarette oder einen Nachfüllbehälter wirbt,
 
-10.
+8. entgegen § 19 Absatz 4 oder 5 ein dort genanntes Hörfunkprogramm oder eine dort genannte Veranstaltung oder Aktivität sponsert,
 
-11.
+9. entgegen § 20 oder § 20a Satz 1 audiovisuelle kommerzielle Kommunikation oder Außenwerbung betreibt,
 
-12.
+10. entgegen § 20b Absatz 1 ein Erzeugnis abgibt,
 
-13.
+11. entgegen § 20b Absatz 2 ein Erzeugnis ausspielt,
 
-14.
+12. entgegen § 21 Absatz 1, auch in Verbindung mit einer Rechtsverordnung nach § 21 Absatz 2, eine dort genannte werbliche Information verwendet,
 
-15.
+13. entgegen § 23 Absatz 2 Nummer 2 in Verbindung mit einer Rechtsverordnung nach § 23 Absatz 1 Nummer 1 Buchstabe f ein Erzeugnis in den Verkehr bringt,
 
-(3) Ordnungswidrig handelt, wer einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Union zuwiderhandelt, die inhaltlich soweit eine Rechtsverordnung nach § 37 Nummer 2 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
+14. entgegen § 32 Satz 1 eine dort genannte Maßnahme nicht duldet oder die Marktüberwachungsbehörde oder einen Beauftragten nicht unterstützt oder
 
-1.
+15. entgegen § 32 Satz 2 eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt.
 
-a)
+(3) Ordnungswidrig handelt, wer einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Union zuwiderhandelt, die inhaltlich
 
-b)
+1. einer Regelung entspricht, zu der die in Absatz 2 Nummer 1
 
-c)
+a) Buchstabe a,
 
-2.
+b) Buchstabe b oder
 
-a)
+c) Buchstabe c
 
-b)
+genannten Vorschriften ermächtigen, oder
+
+2. einem in Absatz 2
+
+a) Nummer 2, 3 oder 5 oder
+
+b) Nummer 4 oder 12
+
+genannten Gebot oder Verbot entspricht,
+
+soweit eine Rechtsverordnung nach § 37 Nummer 2 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
 
 (4) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 2 Nummer 1 Buchstabe b und des Absatzes 3 Nummer 1 Buchstabe b mit einer Geldbuße bis zu fünfzigtausend Euro, in den Fällen der Absätze 1, 2 Nummer 1 Buchstabe a, Nummer 2, 3, 5 bis 9 und des Absatzes 3 Nummer 1 Buchstabe a und Nummer 2 Buchstabe a mit einer Geldbuße bis zu dreißigtausend Euro, in den Fällen des Absatzes 2 Nummer 4 und 12 und des Absatzes 3 Nummer 2 Buchstabe b mit einer Geldbuße bis zu zehntausend Euro und in den übrigen Fällen mit einer Geldbuße bis zu fünftausend Euro geahndet werden.
 
@@ -786,9 +826,9 @@ Gegenstände, auf die sich eine Straftat nach § 34 oder eine Ordnungswidrigkeit
 
 Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, soweit es zur Durchführung der Rechtsakte der Europäischen Union erforderlich ist, durch Rechtsverordnung mit Zustimmung des Bundesrates die Tatbestände zu bezeichnen, die
 
-1.
+1. als Straftat nach § 34 Absatz 2 zu ahnden sind oder
 
-2.
+2. als Ordnungswidrigkeit nach § 35 Absatz 3 geahndet werden können.
 
 ## Abschnitt 8: Schlussbestimmungen
 
@@ -826,9 +866,9 @@ Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit veröffentlicht 
 
 Die zuständigen Behörden dürfen die Einfuhr oder das sonstige Verbringen von Erzeugnissen im Sinne dieses Gesetzes in das Inland im Einzelfall vorübergehend verbieten oder beschränken, wenn
 
-1.
+1. Deutschland von der Kommission hierzu ermächtigt worden ist und das Bundesministerium für Ernährung und Landwirtschaft dies im Bundesanzeiger bekannt gemacht hat oder
 
-2.
+2. Tatsachen vorliegen, die darauf schließen lassen, dass die Erzeugnisse geeignet sind, die menschliche Gesundheit zu gefährden.
 
 ### § 42 — Ausfuhr
 
@@ -866,47 +906,55 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch
 
 ### § 47 — Übergangsregelungen
 
-(1) Tabakerzeugnisse und pflanzliche Raucherzeugnisse, die dürfen noch bis zum 20. Mai 2017 in den Verkehr gebracht werden oder im Verkehr verbleiben.
+(1) Tabakerzeugnisse und pflanzliche Raucherzeugnisse, die
 
-1.
+1. vor dem 20. Mai 2016
 
-a)
+a) hergestellt oder
 
-b)
+b) in den freien Verkehr gebracht und gekennzeichnet wurden und
 
-2.
+2. den bis dahin geltenden Vorschriften entsprechen,
 
-(2) Elektronische Zigaretten oder Nachfüllbehälter, die dürfen noch bis zum 20. Mai 2017 in den Verkehr gebracht werden oder im Verkehr verbleiben.
+dürfen noch bis zum 20. Mai 2017 in den Verkehr gebracht werden oder im Verkehr verbleiben.
 
-1.
+(2) Elektronische Zigaretten oder Nachfüllbehälter, die
 
-a)
+1. vor dem 20. November 2016
 
-b)
+a) hergestellt oder
 
-2.
+b) in den freien Verkehr gebracht und gekennzeichnet wurden und
+
+2. den bis dahin geltenden Vorschriften entsprechen,
+
+dürfen noch bis zum 20. Mai 2017 in den Verkehr gebracht werden oder im Verkehr verbleiben.
 
 (3) Die §§ 7 bis 7b sind für Zigaretten und für Tabak zum Selbstdrehen ab dem 20. Mai 2019 und für die übrigen Tabakerzeugnisse ab dem 20. Mai 2024 anzuwenden.
 
-(4) Zigaretten und Tabak zum Selbstdrehen, die dürfen noch bis zum 20. Mai 2020 in den Verkehr gebracht werden oder im Verkehr verbleiben.
+(4) Zigaretten und Tabak zum Selbstdrehen, die
 
-1.
+1. vor dem 20. Mai 2019
 
-a)
+a) hergestellt oder importiert wurden oder
 
-b)
+b) in den freien Verkehr gebracht wurden und
 
-2.
+2. den bis dahin geltenden Vorschriften entsprechen,
 
-(5) Andere Tabakerzeugnisse als Zigaretten und Tabak zum Selbstdrehen, die dürfen noch bis zum 20. Mai 2026 in den Verkehr gebracht werden oder im Verkehr verbleiben.
+dürfen noch bis zum 20. Mai 2020 in den Verkehr gebracht werden oder im Verkehr verbleiben.
 
-1.
+(5) Andere Tabakerzeugnisse als Zigaretten und Tabak zum Selbstdrehen, die
 
-a)
+1. vor dem 20. Mai 2024
 
-b)
+a) hergestellt oder importiert wurden oder
 
-2.
+b) in den freien Verkehr gebracht wurden und
+
+2. den bis dahin geltenden Vorschriften entsprechen,
+
+dürfen noch bis zum 20. Mai 2026 in den Verkehr gebracht werden oder im Verkehr verbleiben.
 
 (6) § 5 Absatz 1 Nummer 1 Buchstabe a ist für Zigaretten und Tabake zum Selbstdrehen, deren unionsweite Verkaufsmengen 3 Prozent oder mehr einer bestimmten Erzeugniskategorie ausmachen, ab dem 20. Mai 2020 anzuwenden.
 
@@ -914,14 +962,16 @@ b)
 
 (8) § 20a ist auf Außenwerbung für erhitzte Tabakerzeugnisse ab dem 1. Januar 2023 und auf Außenwerbung für elektronische Zigaretten oder Nachfüllbehälter ab dem 1. Januar 2024 anzuwenden. Im Übrigen ist § 20a ab dem 1. Januar 2022 anzuwenden.
 
-(9) Nicht nikotinhaltige elektronische Zigaretten oder nicht nikotinhaltige Nachfüllbehälter, die dürfen noch bis zum 31. März 2021 in Verkehr gebracht werden oder im Verkehr bleiben.
+(9) Nicht nikotinhaltige elektronische Zigaretten oder nicht nikotinhaltige Nachfüllbehälter, die
 
-1.
+1. vor dem 1. Januar 2021
 
-a)
+a) hergestellt oder
 
-b)
+b) in den freien Verkehr gebracht und gekennzeichnet wurden und
 
-2.
+2. den bis zum 31. Dezember 2020 geltenden Vorschriften entsprechen,
+
+dürfen noch bis zum 31. März 2021 in Verkehr gebracht werden oder im Verkehr bleiben.
 
 (10) § 1 Absatz 1 Nummer 1 Buchstabe a und § 5 Absatz 1 Nummer 1 und 2 sind ab dem 23. Oktober 2023 anzuwenden. Bis zum Ablauf des 22. Oktober 2023 ist § 5 Absatz 1 Nummer 1 und 2 in der am 21. Juli 2023 geltenden Fassung weiter anzuwenden.

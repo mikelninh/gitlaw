@@ -1,5 +1,4 @@
-# Gesetz zur Verbesserung der ambulanten und teilstationären Versorgung
-psychisch Kranker
+# Gesetz zur Verbesserung der ambulanten und teilstationären Versorgung psychisch Kranker
 
 **Abkürzung:** PsychKVVerbG
 **Ausfertigungsdatum:** 1986-02-26

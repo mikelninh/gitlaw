@@ -1,5 +1,4 @@
-# Anordnung über Ehrenpensionen für Kämpfer gegen den Faschismus und für
-Verfolgte des Faschismus sowie für deren Hinterbliebene
+# Anordnung über Ehrenpensionen für Kämpfer gegen den Faschismus und für Verfolgte des Faschismus sowie für deren Hinterbliebene
 
 **Abkürzung:** FEhrPensAnO
 **Ausfertigungsdatum:** 1976-09-20
@@ -7,6 +6,8 @@ Verfolgte des Faschismus sowie für deren Hinterbliebene
 ---
 
 ### Eingangsformel
+
+Unsere sozialistische Gesellschaft und ihr Staat achten und ehren die Männer und Frauen, die Jahrzehnte ihres Lebens dem Kampf gegen Faschismus und Militarismus verschrieben und mithalfen, den Boden zu bereiten auf dem wachsen konnte, was in der Deutschen Demokratischen Republik verwirklicht wird. Die Verdienste der Kämpfer gegen den Faschismus und die vieljährigen physischen und psychischen Drangsale der Verfolgten des Faschismus würdigend, wird in Übereinstimmung mit der Zentralleitung des Komitees der Antifaschistischen Widerstandskämpfer der Deutschen Demokratischen Republik und dem Bundesvorstand des Freien Deutschen Gewerkschaftsbundes folgendes angeordnet:
 
 ### § 1
 
@@ -17,6 +18,8 @@ Verfolgte des Faschismus sowie für deren Hinterbliebene
 -
 
 ### § 3
+
+(1) (2)
 
 (3) ... Für den Anspruch auf Kinderzuschlag gelten die Bestimmungen des § 7.
 
@@ -80,10 +83,18 @@ Besteht Anspruch auf zwei Pensionen nach dieser Anordnung, wird nur die höhere 
 
 Der Staatssekretär für Arbeit und Löhne
 
-### Anhang EV — Auszug aus EinigVtr Anlage II Kapitel VIII Sachgebiet H Abschnitt III
+### Anhang EV — Auszug aus EinigVtr Anlage II Kapitel VIII Sachgebiet H Abschnitt III (BGBl. II 1990, 885, 1214)
+
+Abschnitt III Folgendes Recht der Deutschen Demokratischen Republik bleibt mit folgenden Maßgaben in Kraft:
 
 1. bis 4. ...
 
-5. Anordnung über Ehrenpensionen für Kämpfer gegen den Faschismus und für Verfolgte des Faschismus und für deren Hinterbliebene vom 20. September 1976, zuletzt geändert durch das Rentenangleichungsgesetz vom 28. Juni 1990 (GBl. I Nr. 38 S. 495), mit folgenden Maßgaben:a)Die Anordnung ist bis zum 31. Dezember 1991 anzuwenden. Die zu diesem Zeitpunkt laufenden Leistungen an Berechtigte und sich daraus ableitende Leistungen an Hinterbliebene werden weitergezahlt.b)(aufgehoben) Die Anordnung ist bis zum 31. Dezember 1991 anzuwenden. Die zu diesem Zeitpunkt laufenden Leistungen an Berechtigte und sich daraus ableitende Leistungen an Hinterbliebene werden weitergezahlt. (aufgehoben)
+5. Anordnung über Ehrenpensionen für Kämpfer gegen den Faschismus und für Verfolgte des Faschismus und für deren Hinterbliebene vom 20. September 1976, zuletzt geändert durch das Rentenangleichungsgesetz vom 28. Juni 1990 (GBl. I Nr. 38 S. 495),
+
+mit folgenden Maßgaben:
+
+a) Die Anordnung ist bis zum 31. Dezember 1991 anzuwenden. Die zu diesem Zeitpunkt laufenden Leistungen an Berechtigte und sich daraus ableitende Leistungen an Hinterbliebene werden weitergezahlt.
+
+b) (aufgehoben)
 
 6. bis 9. ...

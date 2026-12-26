@@ -3,6 +3,7 @@
 **Abkürzung:** SBGWV 2017
 **Ausfertigungsdatum:** 2017-05-31
 **Stand:** Geändert durch Art. 4 G v. 21.02.2025 I Nr. 55
+**Hinweis:** Ersetzt V 51-3-4 v. 18.3.1997 I 558 (SBGWV)
 
 ---
 
@@ -17,6 +18,8 @@
 (2) Sobald bei einer Wählergruppe nach § 4 Absatz 1 Satz 1 des Soldatinnen- und Soldatenbeteiligungsgesetzes die Voraussetzungen für eine Zuteilung nach § 4 Absatz 6 des Soldatinnen- und Soldatenbeteiligungsgesetzes vorliegen, meldet die oder der Disziplinarvorgesetzte dies unverzüglich der zuständigen Kommandobehörde. Gleichzeitig legt sie oder er einen Vorschlag vor, welcher Dienststelle oder Einheit die Wahlberechtigten zugeteilt werden sollen. Die Zuteilung durch die zuständige Kommandobehörde wird mit Bekanntgabe der Entscheidung an die Disziplinarvorgesetzte oder den Disziplinarvorgesetzten wirksam. Die Kommandos im Sinne des § 39 Absatz 1 des Soldatinnen- und Soldatenbeteiligungsgesetzes sollen für wiederkehrende Fälle allgemeine Regelungen treffen.
 
 ### § 2 — Zuständige Disziplinarvorgesetzte
+
+(1) Die Aufgaben und Befugnisse der oder des Disziplinarvorgesetzten nach diesem Kapitel und nach dem Soldatinnen- und Soldatenbeteiligungsgesetz nimmt die oder der unterste gemeinsame Disziplinarvorgesetzte der Angehörigen derjenigen Wählergruppe wahr, für die die Vertrauensperson und die stellvertretenden Vertrauenspersonen gewählt werden sollen.
 
 (2) Die oder der Disziplinarvorgesetzte unterstützt den Wahlvorstand. Insbesondere weist sie oder er ihn in seine Aufgaben ein, erteilt Auskünfte und stellt die notwendigen Unterlagen und Räume sowie den erforderlichen Geschäftsbedarf zur Verfügung.
 
@@ -64,7 +67,15 @@ Der Wahlvorstand legt im Einvernehmen mit der oder dem Disziplinarvorgesetzten u
 
 (2) Das Wahlausschreiben enthält
 
-1. zu jedem Mitglied des Wahlvorstands a)den Familiennamen,b)die Vornamen,c)den Dienstgrad undd)die Dienststelle, den Familiennamen, die Vornamen, den Dienstgrad und die Dienststelle,
+1. zu jedem Mitglied des Wahlvorstands
+
+a) den Familiennamen,
+
+b) die Vornamen,
+
+c) den Dienstgrad und
+
+d) die Dienststelle,
 
 2. den Tag, ab dem das Wählerverzeichnis zur Einsicht ausliegt,
 
@@ -108,6 +119,8 @@ Der Wahlvorstand legt im Einvernehmen mit der oder dem Disziplinarvorgesetzten u
 
 3. der Dienstgrad.
 
+Dem Wahlvorschlag ist die schriftliche Zustimmung der Bewerberin oder des Bewerbers für die Aufstellung zur Wahl beizufügen.
+
 (2) Der Wahlvorstand gibt einen Wahlvorschlag unverzüglich zurück, wenn
 
 1. dieser nicht die erforderliche Zahl von Unterschriften aufweist,
@@ -117,6 +130,8 @@ Der Wahlvorstand legt im Einvernehmen mit der oder dem Disziplinarvorgesetzten u
 3. dieser nicht wählbare Bewerberinnen oder Bewerber enthält oder
 
 4. keine schriftliche Zustimmung der Bewerberinnen oder Bewerber vorliegt.
+
+Die Rückgabe ist zu begründen. Der oder dem Vorschlagenden ist Gelegenheit zu geben, die Mängel innerhalb von zwei Wochen nach Aushang des Wahlausschreibens zu beseitigen.
 
 (3) Sind nach Ablauf der Frist nach Absatz 1 Satz 1 weniger als drei Bewerberinnen oder Bewerber gültig vorgeschlagen worden, fordert der Wahlvorstand die Wahlberechtigten durch einen Aushang auf, innerhalb einer Nachfrist von drei Werktagen weitere Wahlvorschläge einzureichen. Der Aushang erfolgt an denselben Stellen, an denen das Wahlausschreiben ausgehängt worden ist. Gehen keine weiteren Wahlvorschläge ein, ist die Wahl mit den vorliegenden Wahlvorschlägen durchzuführen.
 
@@ -164,7 +179,11 @@ Der Wahlvorstand legt im Einvernehmen mit der oder dem Disziplinarvorgesetzten u
 
 2. einen Stimmzettelumschlag,
 
-3. eine vorgedruckte Erklärung, dass die oder der Wahlberechtigte den Stimmzettel a)persönlich und geheim gekennzeichnet hat oderb)im Fall eines körperlichen Gebrechens gemäß ihrem oder seinem erklärten Willen durch eine Person des Vertrauens hat kennzeichnen lassen, persönlich und geheim gekennzeichnet hat oder im Fall eines körperlichen Gebrechens gemäß ihrem oder seinem erklärten Willen durch eine Person des Vertrauens hat kennzeichnen lassen,
+3. eine vorgedruckte Erklärung, dass die oder der Wahlberechtigte den Stimmzettel
+
+a) persönlich und geheim gekennzeichnet hat oder
+
+b) im Fall eines körperlichen Gebrechens gemäß ihrem oder seinem erklärten Willen durch eine Person des Vertrauens hat kennzeichnen lassen,
 
 4. einen an den Wahlvorstand adressierten Freiumschlag mit der oder dem Wahlberechtigten als Absenderin oder Absender und der Aufschrift „Schriftliche Stimmabgabe“ sowie
 
@@ -198,6 +217,8 @@ Der Wahlvorstand legt im Einvernehmen mit der oder dem Disziplinarvorgesetzten u
 
 3. aus denen sich der Wählerwille nicht zweifelsfrei ergibt.
 
+Ungültige Stimmzettel sind in einer Liste zu erfassen, mit fortlaufenden Nummern zu versehen und von den übrigen Stimmzetteln zu trennen.
+
 (4) Zur Vertrauensperson ist die Bewerberin oder der Bewerber gewählt, auf die oder den die meisten Stimmen entfallen. Zu stellvertretenden Vertrauenspersonen sind in der Reihenfolge der erreichten Stimmenzahlen die Soldatinnen oder Soldaten gewählt, die die nächstniedrigeren Stimmenzahlen erhalten haben. Bei Stimmengleichheit entscheidet das Los. Dieses wird im unmittelbaren Anschluss an die Auszählung von der oder dem Vorsitzenden des Wahlvorstands gezogen.
 
 (5) Der Wahlvorstand stellt das Ergebnis der Wahl fest.
@@ -229,6 +250,8 @@ Der Wahlvorstand legt im Einvernehmen mit der oder dem Disziplinarvorgesetzten u
 1. auf die Aufgabe und Bedeutung des Amtes einer Vertrauensperson sowie auf die Folgen der Nichtbenennung von Bewerberinnen oder Bewerbern hinzuweisen und
 
 2. sie aufzufordern, nunmehr Wahlvorschläge einzureichen.
+
+Gehen auch danach keine Wahlvorschläge ein, ist das Wahlverfahren abzubrechen. Auf Antrag von mindestens drei Wahlberechtigten ist ein neues Wahlverfahren einzuleiten.
 
 ### § 16 — Wahlvorgang im vereinfachten Wahlverfahren
 
@@ -370,11 +393,15 @@ Der Wahlvorstand legt im Einvernehmen mit der oder dem Disziplinarvorgesetzten u
 
 2. die Dienststellen im Sinne des Absatzes 1 Nummer 2 gemeinsam durch mindestens ein Mitglied vertreten sein sollen.
 
+Für die Berechnung der Anzahl der auf den jeweiligen Kommandobereich im Sinne des Absatzes 1 Nummer 1 und auf die Dienststellen im Sinne des Absatzes 1 Nummer 2 gemeinsam entfallenden Mitglieder ist die Zahl der in der Regel beschäftigten Soldatinnen und Soldaten zu Grunde zu legen, soweit sie in den Kommandobereichen und Organisationsbereichen zur Wahl von Vertrauenspersonen berechtigt sind. Stichtag für die Berechnung ist der Tag der Bestellung des zentralen Wahlvorstands.
+
 (3) Entfallen nach Absatz 2 auf einen Kommandobereich mehrere Sitze, werden diese im Höchstzahlverfahren nach d´Hondt weiter auf die Laufbahngruppen des Kommandobereichs verteilt. Erhält hierbei eine Laufbahngruppe, der mindestens 5 Prozent der nach Absatz 2 zu berücksichtigenden Soldatinnen und Soldaten angehören, keinen Sitz, so ist ihr ein Mindestsitz zuzuteilen; die Sitze der übrigen Laufbahngruppen vermindern sich entsprechend. Bei gleichen Höchstzahlen entscheidet das von der oder dem Vorsitzenden des zentralen Wahlvorstands zu ziehende Los, welche Laufbahngruppe den Sitz abzugeben hat. Satz 2 gilt nicht, soweit
 
 1. die Anzahl der Sitze vermindert werden müsste, die ihrerseits Mindestsitze sind, oder
 
 2. die Zuteilung eines Mindestsitzes dazu führen würde, dass eine Laufbahngruppe, der mehr als die Hälfte der zu berücksichtigenden Soldatinnen und Soldaten des Kommandobereichs angehören, weniger als die Hälfte der Sitze des Kommandobereichs erhält.
+
+Erhält eine Laufbahngruppe keinen Sitz, weist der zentrale Wahlvorstand sie einer anderen Laufbahngruppe des Kommandobereichs zur gemeinsamen Wahl ihrer Vertreterinnen und Vertreter zu.
 
 > (+++ § 23: Zur Anwendung vgl. § 29 Abs. 4 +++)
 
@@ -388,7 +415,15 @@ Die Wahl der Mitglieder des Gesamtvertrauenspersonenausschusses findet als Brief
 
 (2) Das Wahlausschreiben enthält
 
-1. zu jedem Mitglied des zentralen Wahlvorstands a)den Familiennamen,b)die Vornamen,c)den Dienstgrad undd)die Dienststelle, den Familiennamen, die Vornamen, den Dienstgrad und die Dienststelle,
+1. zu jedem Mitglied des zentralen Wahlvorstands
+
+a) den Familiennamen,
+
+b) die Vornamen,
+
+c) den Dienstgrad und
+
+d) die Dienststelle,
 
 2. die Kommandobereiche und Organisationsbereiche sowie die Großverbände und vergleichbaren Dienststellen, bei denen dezentrale Wahlvorstande gebildet werden,
 
@@ -460,6 +495,8 @@ Die Wahl der Mitglieder des Gesamtvertrauenspersonenausschusses findet als Brief
 
 6. den Beginn und das voraussichtliche Ende der Amtszeit als Vertrauensperson oder als Mitglied des amtierenden Gesamtvertrauenspersonenausschusses.
 
+Die Bewerberin oder der Bewerber muss die Bewerbung unterschreiben.
+
 (3) Der dezentrale Wahlvorstand bestätigt den Bewerberinnen und Bewerbern unverzüglich schriftlich den Eingang ihrer Bewerbung. Er gibt Bewerbungen, die die Voraussetzungen der Absätze 1 und 2 nicht erfüllen, unverzüglich unter Angabe des Grundes zurück. Der dezentrale Wahlvorstand gibt den Bewerberinnen und Bewerbern Gelegenheit, den Mangel binnen drei Werktagen nach Zugang der Rückgabe der Bewerbung zu beseitigen.
 
 (4) Verspätet eingegangene Bewerbungen gibt der dezentrale Wahlvorstand mit einem entsprechenden Vermerk zurück.
@@ -492,7 +529,11 @@ Die Wahl der Mitglieder des Gesamtvertrauenspersonenausschusses findet als Brief
 
 2. einem Stimmzettelumschlag,
 
-3. einer vorgedruckten Erklärung, dass die oder der Wahlberechtigte den Stimmzettel a)persönlich und geheim gekennzeichnet hat oderb)im Fall eines körperlichen Gebrechens gemäß ihrem oder seinem erklärten Willen durch eine Person des Vertrauens hat kennzeichnen lassen, persönlich und geheim gekennzeichnet hat oder im Fall eines körperlichen Gebrechens gemäß ihrem oder seinem erklärten Willen durch eine Person des Vertrauens hat kennzeichnen lassen,
+3. einer vorgedruckten Erklärung, dass die oder der Wahlberechtigte den Stimmzettel
+
+a) persönlich und geheim gekennzeichnet hat oder
+
+b) im Fall eines körperlichen Gebrechens gemäß ihrem oder seinem erklärten Willen durch eine Person des Vertrauens hat kennzeichnen lassen,
 
 4. einem an den dezentralen Wahlvorstand adressierten Freiumschlag mit der oder dem Wahlberechtigten als Absenderin oder Absender und der Aufschrift „Schriftliche Stimmabgabe“ und
 
@@ -525,6 +566,8 @@ Die Wahl der Mitglieder des Gesamtvertrauenspersonenausschusses findet als Brief
 2. die mit einem Zusatz oder einem Vorbehalt versehen sind oder
 
 3. aus denen sich der Wählerwille nicht zweifelsfrei ergibt.
+
+Ungültige Stimmzettel sind von den übrigen Stimmzetteln zu trennen, in einer Liste zu erfassen und mit fortlaufenden Nummern zu versehen.
 
 (4) Zu Mitgliedern des Gesamtvertrauenspersonenausschusses sind die Bewerberinnen und Bewerber gewählt, die in ihren Wahlgängen die meisten Stimmen erhalten haben. Bei Stimmengleichheit entscheidet das Los. Dieses wird im unmittelbaren Anschluss an die Auszählung von der oder dem Vorsitzenden des zentralen Wahlvorstands gezogen.
 
@@ -608,6 +651,8 @@ Die Wahl der Mitglieder des Gesamtvertrauenspersonenausschusses findet als Brief
 
 2. für sicherheitsempfindliche Bereiche.
 
+Der Wahlvorstand nach § 41 Absatz 3 Satz 1 des Soldatinnen- und Soldatenbeteiligungsgesetzes ist in diesen Fällen zentraler Wahlvorstand.
+
 (2) Die Mitglieder des Wahlvorstands sind für die Durchführung der Wahl von ihrer dienstlichen Tätigkeit freizustellen, soweit erforderlich.
 
 (3) Der Wahlvorstand fasst seine Beschlüsse mit einfacher Mehrheit seiner Mitglieder.
@@ -642,7 +687,15 @@ Die Wahl der Mitglieder der Vertrauenspersonenausschüsse findet als Briefwahl s
 
 (2) Das Wahlausschreiben enthält
 
-1. zu jedem Mitglied des Wahlvorstands a)den Familiennamen,b)die Vornamen,c)den Dienstgrad undd)die Dienststelle, den Familiennamen, die Vornamen, den Dienstgrad und die Dienststelle,
+1. zu jedem Mitglied des Wahlvorstands
+
+a) den Familiennamen,
+
+b) die Vornamen,
+
+c) den Dienstgrad und
+
+d) die Dienststelle,
 
 2. den Tag, bis zu dem die Bewerbungen einzureichen sind,
 
@@ -710,6 +763,8 @@ Die Wahl der Mitglieder der Vertrauenspersonenausschüsse findet als Briefwahl s
 
 6. den Beginn und das voraussichtliche Ende der Amtszeit als Vertrauensperson oder als Mitglied des amtierenden Vertrauenspersonenausschusses.
 
+Die Bewerberin oder der Bewerber muss die Bewerbung unterschreiben.
+
 (3) Der Wahlvorstand bestätigt den Bewerberinnen und Bewerbern unverzüglich schriftlich den Eingang ihrer Bewerbung. Er gibt Bewerbungen, die die Voraussetzungen der Absätze 1 und 2 nicht erfüllen, unverzüglich unter Angabe des Grundes zurück. Der zuständige Wahlvorstand gibt den Bewerberinnen und Bewerbern Gelegenheit, den Mangel zu beseitigen.
 
 (4) Verspätet eingegangene Bewerbungen gibt der Wahlvorstand mit einem entsprechenden Vermerk zurück.
@@ -736,7 +791,11 @@ Die Wahl der Mitglieder der Vertrauenspersonenausschüsse findet als Briefwahl s
 
 2. einem Stimmzettelumschlag,
 
-3. einer vorgedruckten Erklärung, dass die oder der Wahlberechtigte den Stimmzettel a)persönlich und geheim gekennzeichnet hat oderb)im Fall eines körperlichen Gebrechens gemäß ihrem oder seinem erklärten Willen durch eine Person des Vertrauens hat kennzeichnen lassen, persönlich und geheim gekennzeichnet hat oder im Fall eines körperlichen Gebrechens gemäß ihrem oder seinem erklärten Willen durch eine Person des Vertrauens hat kennzeichnen lassen,
+3. einer vorgedruckten Erklärung, dass die oder der Wahlberechtigte den Stimmzettel
+
+a) persönlich und geheim gekennzeichnet hat oder
+
+b) im Fall eines körperlichen Gebrechens gemäß ihrem oder seinem erklärten Willen durch eine Person des Vertrauens hat kennzeichnen lassen,
 
 4. einem an den Wahlvorstand adressierten Freiumschlag mit der oder dem Wahlberechtigten als Absenderin oder Absender und der Aufschrift „Schriftliche Stimmabgabe“ sowie
 
@@ -769,6 +828,8 @@ Die Wahl der Mitglieder der Vertrauenspersonenausschüsse findet als Briefwahl s
 2. die mit einem Zusatz oder einem Vorbehalt versehen sind oder
 
 3. aus denen sich der Wählerwille nicht zweifelsfrei ergibt.
+
+Ungültige Stimmzettel sind von den übrigen Stimmzetteln zu trennen, in einer Liste zu erfassen und mit Nummern zu versehen.
 
 (4) Zu Mitgliedern des Vertrauenspersonenausschusses sind die Bewerberinnen und Bewerber gewählt, die in ihren Wahlgängen die meisten Stimmen erhalten haben. Bei Stimmengleichheit entscheidet das Los. Dieses wird im unmittelbaren Anschluss an die Auszählung von der oder dem Vorsitzenden des Wahlvorstands gezogen.
 

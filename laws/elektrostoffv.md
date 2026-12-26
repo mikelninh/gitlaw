@@ -1,4 +1,4 @@
-# Verordnung zur Beschränkung der Verwendung gefährlicher Stoffe in Elektro- und Elektronikgeräten
+# Verordnung zur Beschränkung der Verwendung gefährlicher Stoffe in Elektro- und Elektronikgeräten,
 
 **Abkürzung:** ElektroStoffV
 **Ausfertigungsdatum:** 2013-04-19
@@ -46,7 +46,13 @@ Auf Grund
 
 2. Ausrüstungsgegenstände für einen Einsatz im Weltraum,
 
-3. Geräte, die a)speziell als Teil eines anderen, von dieser Verordnung ausgenommenen oder nicht in den Geltungsbereich dieser Verordnung fallenden Gerätetyps konzipiert sind und installiert werden sollen,b)ihre Funktion nur als Teil dieses Geräts erfüllen können undc)nur durch gleichartige Geräte ersetzt werden können, speziell als Teil eines anderen, von dieser Verordnung ausgenommenen oder nicht in den Geltungsbereich dieser Verordnung fallenden Gerätetyps konzipiert sind und installiert werden sollen, ihre Funktion nur als Teil dieses Geräts erfüllen können und nur durch gleichartige Geräte ersetzt werden können,
+3. Geräte, die
+
+a) speziell als Teil eines anderen, von dieser Verordnung ausgenommenen oder nicht in den Geltungsbereich dieser Verordnung fallenden Gerätetyps konzipiert sind und installiert werden sollen,
+
+b) ihre Funktion nur als Teil dieses Geräts erfüllen können und
+
+c) nur durch gleichartige Geräte ersetzt werden können,
 
 4. ortsfeste industrielle Großwerkzeuge,
 
@@ -70,63 +76,159 @@ Auf Grund
 
 Im Sinne dieser Verordnung bezeichnet der Ausdruck
 
-1. Elektro- und Elektronikgerät: ein Gerät, das für den Betrieb mit Wechselstrom von höchstens 1 000 Volt oder für den Betrieb mit Gleichstrom von höchstens 1 500 Volt ausgelegt ist und a)das zu seinem ordnungsgemäßen Betrieb von elektrischen Strömen oder elektromagnetischen Feldern abhängig ist, das heißt, dass elektrische Ströme oder elektromagnetische Felder benötigt werden, um mindestens eine der beabsichtigten Funktionen des Geräts zu erfüllen,b)der Erzeugung, Übertragung und Messung solcher Felder und Ströme dient; das zu seinem ordnungsgemäßen Betrieb von elektrischen Strömen oder elektromagnetischen Feldern abhängig ist, das heißt, dass elektrische Ströme oder elektromagnetische Felder benötigt werden, um mindestens eine der beabsichtigten Funktionen des Geräts zu erfüllen, der Erzeugung, Übertragung und Messung solcher Felder und Ströme dient;
+1. Elektro- und Elektronikgerät:
 
-2. ortsfestes industrielles Großwerkzeug: eine groß angelegte Anordnung mehrerer Maschinen, Geräte oder Bauteile mit einer gemeinsamen Funktion für eine bestimmte Anwendung, die a)von Fachpersonal dauerhaft an einem bestimmten Ort installiert und von Fachpersonal abgebaut wird undb)von Fachpersonal in einer industriellen Fertigungsanlage oder einer Forschungs- und Entwicklungsanlage eingesetzt und instand gehalten wird; von Fachpersonal dauerhaft an einem bestimmten Ort installiert und von Fachpersonal abgebaut wird und von Fachpersonal in einer industriellen Fertigungsanlage oder einer Forschungs- und Entwicklungsanlage eingesetzt und instand gehalten wird;
+ein Gerät, das für den Betrieb mit Wechselstrom von höchstens 1 000 Volt oder für den Betrieb mit Gleichstrom von höchstens 1 500 Volt ausgelegt ist und
 
-3. ortsfeste Großanlage: eine groß angelegte Anordnung von Geräten unterschiedlicher Art und gegebenenfalls weiteren Einrichtungen, die a)von Fachpersonal montiert und installiert wird undb)dazu bestimmt ist, auf Dauer an einem festen Ort betrieben zu werden und von Fachpersonal abgebaut zu werden; von Fachpersonal montiert und installiert wird und dazu bestimmt ist, auf Dauer an einem festen Ort betrieben zu werden und von Fachpersonal abgebaut zu werden;
+a) das zu seinem ordnungsgemäßen Betrieb von elektrischen Strömen oder elektromagnetischen Feldern abhängig ist, das heißt, dass elektrische Ströme oder elektromagnetische Felder benötigt werden, um mindestens eine der beabsichtigten Funktionen des Geräts zu erfüllen,
 
-4. Kabel: ein Kabel mit einer Nennspannung von weniger als 250 Volt, das als Verbindungs- oder Verlängerungskabel zum Anschluss eines Elektro- oder Elektronikgeräts an eine Steckdose oder zur Verbindung von zwei oder mehr Elektro- oder Elektronikgeräten dient;
+b) der Erzeugung, Übertragung und Messung solcher Felder und Ströme dient;
 
-5. Hersteller: jede natürliche oder juristische Person oder rechtsfähige Personengesellschaft, die ein Elektro- oder Elektronikgerät herstellt oder entwickeln oder herstellen lässt und es unter ihrem eigenen Namen oder ihrer eigenen Marke vermarktet;
+2. ortsfestes industrielles Großwerkzeug:
 
-6. Bevollmächtigter: jede in der Union ansässige natürliche oder juristische Person oder rechtsfähige Personengesellschaft, die der Hersteller schriftlich ermächtigt hat, in seinem Namen bestimmte Aufgaben wahrzunehmen;
+eine groß angelegte Anordnung mehrerer Maschinen, Geräte oder Bauteile mit einer gemeinsamen Funktion für eine bestimmte Anwendung, die
 
-7. Vertreiber: jede natürliche oder juristische Person oder rechtsfähige Personengesellschaft, die ein Elektro- oder Elektronikgerät anbietet oder auf dem Markt bereitstellt, mit Ausnahme des Herstellers und des Importeurs;
+a) von Fachpersonal dauerhaft an einem bestimmten Ort installiert und von Fachpersonal abgebaut wird und
 
-8. Importeur: jede in der Europäischen Union ansässige natürliche oder juristische Person oder rechtsfähige Personengesellschaft, die ein Elektro- oder Elektronikgerät aus einem Drittstaat anbietet oder in Verkehr bringt;
+b) von Fachpersonal in einer industriellen Fertigungsanlage oder einer Forschungs- und Entwicklungsanlage eingesetzt und instand gehalten wird;
 
-9. Wirtschaftsakteur: den Hersteller, den Bevollmächtigten, den Importeur und den Vertreiber;
+3. ortsfeste Großanlage:
 
-10. Bereitstellung auf dem Markt: jede entgeltliche oder unentgeltliche Abgabe eines Elektro- oder Elektronikgeräts zum Vertrieb, zum Verbrauch oder zur Verwendung auf dem Markt der Europäischen Union im Rahmen einer Geschäftstätigkeit;
+eine groß angelegte Anordnung von Geräten unterschiedlicher Art und gegebenenfalls weiteren Einrichtungen, die
 
-11. Inverkehrbringen: die erstmalige Bereitstellung eines Elektro- oder Elektronikgeräts auf dem Markt zum Vertrieb, zum Verbrauch oder zur Verwendung;
+a) von Fachpersonal montiert und installiert wird und
 
-12. harmonisierte Norm: eine Norm, die von einem europäischen Normungsgremium im Sinne des Anhangs I der Richtlinie 98/34/EG des Europäischen Parlaments und des Rates vom 22. Juni 1998 über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft (ABl. L 204 vom 21.7.1998, S. 37), die zuletzt durch die Richtlinie 2006/96/EG des Rates (ABl. L 363 vom 20.12.2006, S. 81) geändert worden ist, auf Ersuchen der Kommission nach Artikel 6 der Richtlinie 93/34/EG erstellt wurde;
+b) dazu bestimmt ist, auf Dauer an einem festen Ort betrieben zu werden und von Fachpersonal abgebaut zu werden;
 
-13. technische Spezifikation: ein Dokument, in dem die technischen Anforderungen festgelegt sind, die ein Produkt, ein Verfahren oder eine Dienstleistung erfüllen muss;
+4. Kabel:
 
-14. CE-Kennzeichnung: die Kennzeichnung, durch die der Hersteller erklärt, dass das Elektro- oder Elektronikgerät die geltenden Anforderungen erfüllt, die in den Harmonisierungsrechtsvorschriften der Europäischen Union, die ihre Anbringung vorschreiben, festgelegt sind;
+ein Kabel mit einer Nennspannung von weniger als 250 Volt, das als Verbindungs- oder Verlängerungskabel zum Anschluss eines Elektro- oder Elektronikgeräts an eine Steckdose oder zur Verbindung von zwei oder mehr Elektro- oder Elektronikgeräten dient;
 
-15. Konformitätsbewertung: das Verfahren zur Bewertung, ob die Anforderungen dieser Verordnung in Bezug auf ein Elektro- oder Elektronikgerät erfüllt sind;
+5. Hersteller:
 
-16. Marktüberwachung: die von den zuständigen Behörden durchgeführten Tätigkeiten und von ihnen getroffenen Maßnahmen, durch die sichergestellt werden soll, dass ein Elektro- oder Elektronikgerät die Anforderungen dieser Verordnung erfüllt und die Sicherheit und Gesundheit von Personen oder andere im öffentlichen Interesse schützenswerte Bereiche nicht gefährdet;
+jede natürliche oder juristische Person oder rechtsfähige Personengesellschaft, die ein Elektro- oder Elektronikgerät herstellt oder entwickeln oder herstellen lässt und es unter ihrem eigenen Namen oder ihrer eigenen Marke vermarktet;
 
-17. Rückruf: jede Maßnahme, mit der die Rückgabe eines an die Endverbraucherin oder den Endverbraucher abgegebenen Elektro- oder Elektronikgeräts bewirkt werden soll;
+6. Bevollmächtigter:
 
-18. Rücknahme: jede Maßnahme, mit der verhindert werden soll, dass ein Elektro- oder Elektronikgerät, das sich in der Lieferkette befindet, auf dem Markt bereitgestellt wird;
+jede in der Union ansässige natürliche oder juristische Person oder rechtsfähige Personengesellschaft, die der Hersteller schriftlich ermächtigt hat, in seinem Namen bestimmte Aufgaben wahrzunehmen;
 
-19. homogener Werkstoff: einen Werkstoff von durchgehend gleichförmiger Zusammensetzung oder einen aus verschiedenen Werkstoffen bestehenden Werkstoff, der nicht durch mechanische Vorgänge wie Abschrauben, Schneiden, Zerkleinern, Mahlen und Schleifen in einzelne Werkstoffe zerlegt oder getrennt werden kann;
+7. Vertreiber:
 
-20. medizinisches Gerät: ein Medizinprodukt im Sinne von Artikel 2 Nummer 1 der Verordnung (EU) 2017/745 des Europäischen Parlaments und des Rates vom 5. April 2017 über Medizinprodukte, zur Änderung der Richtlinie 2001/83/EG, der Verordnung (EG) Nr. 178/2002 und der Verordnung (EG) Nr. 1223/2009 und zur Aufhebung der Richtlinien 90/385/EWG und 93/42/EWG des Rates (ABl. L 117 vom 5.5.2017, S. 1; L 117 vom 3.5.2019, S. 9; L 334 vom 27.12.2019, S. 165, die durch die Verordnung (EU) 2020/561 (ABl. L 130 vom 24.4.2020, S. 18) geändert worden ist, in der jeweils geltenden Fassung);
+jede natürliche oder juristische Person oder rechtsfähige Personengesellschaft, die ein Elektro- oder Elektronikgerät anbietet oder auf dem Markt bereitstellt, mit Ausnahme des Herstellers und des Importeurs;
 
-21. In-vitro-Diagnostikum: ein In-vitro-Diagnostikum im Sinne von Artikel 2 Nummer 2 der Verordnung (EU) 2017/746 des Europäischen Parlaments und des Rates 1092 Bundesgesetzblatt Jahrgang 2021 Teil I Nr. 24, ausgegeben zu Bonn am 21. Mai 2021 vom 5. April 2017 über In-vitro-Diagnostika und zur Aufhebung der Richtlinie 98/79/EG und des Beschlusses 2010/227/EU der Kommission (ABl. L 117 vom 5.5.2017, S. 176; L 117 vom 3.5.2019, S. 11; L 334 vom 27.12.2019, S. 167) in der jeweils geltenden Fassung;
+8. Importeur:
 
-22. aktives, implantierbares medizinisches Gerät: jedes aktive, implantierbare Medizinprodukt im Sinne von Artikel 2 Nummer 4 und 5 der Verordnung (EU) 2017/745;
+jede in der Europäischen Union ansässige natürliche oder juristische Person oder rechtsfähige Personengesellschaft, die ein Elektro- oder Elektronikgerät aus einem Drittstaat anbietet oder in Verkehr bringt;
 
-23. Überwachungs- und Kontrollinstrument: ein Überwachungs- und Kontrollinstrument, das für andere als ausschließlich industrielle und gewerbliche Zwecke bestimmt ist;
+9. Wirtschaftsakteur:
 
-24. industrielles Überwachungs- und Kontrollinstrument: ein Überwachungs- und Kontrollinstrument, das ausschließlich für industrielle und gewerbliche Zwecke bestimmt ist;
+den Hersteller, den Bevollmächtigten, den Importeur und den Vertreiber;
 
-25. Ersatzteil: ein Einzelteil eines Elektro- oder Elektronikgeräts, das einen Bestandteil eines Elektro- oder Elektronikgeräts ersetzen kann und das dessen a)Funktionstüchtigkeit wiederherstellt oder verbessert,b)Wiederverwendung ermöglicht,c)Funktionen aktualisiert oderd)Leistungsvermögen erweitert; Funktionstüchtigkeit wiederherstellt oder verbessert, Wiederverwendung ermöglicht, Funktionen aktualisiert oder Leistungsvermögen erweitert;
+10. Bereitstellung auf dem Markt:
 
-26. bewegliche Maschinen: Maschinen mit eigener Energieversorgung oder mit externem Antrieb über Netzkabel, die a)vorrangig nicht für den Straßenverkehr bestimmt sind,b)ausschließlich bei einer beruflichen Tätigkeit genutzt werden undc)beim Betrieb entweder beweglich sind oder kontinuierlich oder halbkontinuierlich zu verschiedenen festen Betriebsorten bewegt werden. vorrangig nicht für den Straßenverkehr bestimmt sind, ausschließlich bei einer beruflichen Tätigkeit genutzt werden und beim Betrieb entweder beweglich sind oder kontinuierlich oder halbkontinuierlich zu verschiedenen festen Betriebsorten bewegt werden.
+jede entgeltliche oder unentgeltliche Abgabe eines Elektro- oder Elektronikgeräts zum Vertrieb, zum Verbrauch oder zur Verwendung auf dem Markt der Europäischen Union im Rahmen einer Geschäftstätigkeit;
+
+11. Inverkehrbringen:
+
+die erstmalige Bereitstellung eines Elektro- oder Elektronikgeräts auf dem Markt zum Vertrieb, zum Verbrauch oder zur Verwendung;
+
+12. harmonisierte Norm:
+
+eine Norm, die von einem europäischen Normungsgremium im Sinne des Anhangs I der Richtlinie 98/34/EG des Europäischen Parlaments und des Rates vom 22. Juni 1998 über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft (ABl. L 204 vom 21.7.1998, S. 37), die zuletzt durch die Richtlinie 2006/96/EG des Rates (ABl. L 363 vom 20.12.2006, S. 81) geändert worden ist, auf Ersuchen der Kommission nach Artikel 6 der Richtlinie 93/34/EG erstellt wurde;
+
+13. technische Spezifikation:
+
+ein Dokument, in dem die technischen Anforderungen festgelegt sind, die ein Produkt, ein Verfahren oder eine Dienstleistung erfüllen muss;
+
+14. CE-Kennzeichnung:
+
+die Kennzeichnung, durch die der Hersteller erklärt, dass das Elektro- oder Elektronikgerät die geltenden Anforderungen erfüllt, die in den Harmonisierungsrechtsvorschriften der Europäischen Union, die ihre Anbringung vorschreiben, festgelegt sind;
+
+15. Konformitätsbewertung:
+
+das Verfahren zur Bewertung, ob die Anforderungen dieser Verordnung in Bezug auf ein Elektro- oder Elektronikgerät erfüllt sind;
+
+16. Marktüberwachung:
+
+die von den zuständigen Behörden durchgeführten Tätigkeiten und von ihnen getroffenen Maßnahmen, durch die sichergestellt werden soll, dass ein Elektro- oder Elektronikgerät die Anforderungen dieser Verordnung erfüllt und die Sicherheit und Gesundheit von Personen oder andere im öffentlichen Interesse schützenswerte Bereiche nicht gefährdet;
+
+17. Rückruf:
+
+jede Maßnahme, mit der die Rückgabe eines an die Endverbraucherin oder den Endverbraucher abgegebenen Elektro- oder Elektronikgeräts bewirkt werden soll;
+
+18. Rücknahme:
+
+jede Maßnahme, mit der verhindert werden soll, dass ein Elektro- oder Elektronikgerät, das sich in der Lieferkette befindet, auf dem Markt bereitgestellt wird;
+
+19. homogener Werkstoff:
+
+einen Werkstoff von durchgehend gleichförmiger Zusammensetzung oder einen aus verschiedenen Werkstoffen bestehenden Werkstoff, der nicht durch mechanische Vorgänge wie Abschrauben, Schneiden, Zerkleinern, Mahlen und Schleifen in einzelne Werkstoffe zerlegt oder getrennt werden kann;
+
+20. medizinisches Gerät:
+
+ein Medizinprodukt im Sinne von Artikel 2 Nummer 1 der Verordnung (EU) 2017/745 des Europäischen Parlaments und des Rates vom 5. April 2017 über Medizinprodukte, zur Änderung der Richtlinie 2001/83/EG, der Verordnung (EG) Nr. 178/2002 und der Verordnung (EG) Nr. 1223/2009 und zur Aufhebung der Richtlinien 90/385/EWG und 93/42/EWG des Rates (ABl. L 117 vom 5.5.2017, S. 1; L 117 vom 3.5.2019, S. 9; L 334 vom 27.12.2019, S. 165, die durch die Verordnung (EU) 2020/561 (ABl. L 130 vom 24.4.2020, S. 18) geändert worden ist, in der jeweils geltenden Fassung);
+
+21. In-vitro-Diagnostikum:
+
+ein In-vitro-Diagnostikum im Sinne von Artikel 2 Nummer 2 der Verordnung (EU) 2017/746 des Europäischen Parlaments und des Rates 1092 Bundesgesetzblatt Jahrgang 2021 Teil I Nr. 24, ausgegeben zu Bonn am 21. Mai 2021 vom 5. April 2017 über In-vitro-Diagnostika und zur Aufhebung der Richtlinie 98/79/EG und des Beschlusses 2010/227/EU der Kommission (ABl. L 117 vom 5.5.2017, S. 176; L 117 vom 3.5.2019, S. 11; L 334 vom 27.12.2019, S. 167) in der jeweils geltenden Fassung;
+
+22. aktives, implantierbares medizinisches Gerät:
+
+jedes aktive, implantierbare Medizinprodukt im Sinne von Artikel 2 Nummer 4 und 5 der Verordnung (EU) 2017/745;
+
+23. Überwachungs- und Kontrollinstrument:
+
+ein Überwachungs- und Kontrollinstrument, das für andere als ausschließlich industrielle und gewerbliche Zwecke bestimmt ist;
+
+24. industrielles Überwachungs- und Kontrollinstrument:
+
+ein Überwachungs- und Kontrollinstrument, das ausschließlich für industrielle und gewerbliche Zwecke bestimmt ist;
+
+25. Ersatzteil:
+
+ein Einzelteil eines Elektro- oder Elektronikgeräts, das einen Bestandteil eines Elektro- oder Elektronikgeräts ersetzen kann und das dessen
+
+a) Funktionstüchtigkeit wiederherstellt oder verbessert,
+
+b) Wiederverwendung ermöglicht,
+
+c) Funktionen aktualisiert oder
+
+d) Leistungsvermögen erweitert;
+
+26. bewegliche Maschinen:
+
+Maschinen mit eigener Energieversorgung oder mit externem Antrieb über Netzkabel, die
+
+a) vorrangig nicht für den Straßenverkehr bestimmt sind,
+
+b) ausschließlich bei einer beruflichen Tätigkeit genutzt werden und
+
+c) beim Betrieb entweder beweglich sind oder kontinuierlich oder halbkontinuierlich zu verschiedenen festen Betriebsorten bewegt werden.
 
 ### § 3 — Voraussetzungen für das Inverkehrbringen
 
 (1) Elektro- und Elektronikgeräte einschließlich Kabeln und Ersatzteilen dürfen nur in Verkehr gebracht werden, wenn die zulässigen Höchstkonzentrationen folgender Stoffe nicht überschritten werden:
 
-1. 0,1 Gewichtsprozent je homogenen Werkstoff: a)Blei,b)Quecksilber,c)sechswertiges Chrom,d)polybromiertes Biphenyl (PBB),e)polybromierte Diphenylether (PBDE),f)Di(2-ethylhexyl)phthalat (DEHP),g)Butylbenzylphthalat (BBP),h)Dibutylphthalat (DBP) oderi)Diisobutylphthalat (DIBP) oder Blei, Quecksilber, sechswertiges Chrom, polybromiertes Biphenyl (PBB), polybromierte Diphenylether (PBDE), Di(2-ethylhexyl)phthalat (DEHP), Butylbenzylphthalat (BBP), Dibutylphthalat (DBP) oder Diisobutylphthalat (DIBP) oder
+1. 0,1 Gewichtsprozent je homogenen Werkstoff:
+
+a) Blei,
+
+b) Quecksilber,
+
+c) sechswertiges Chrom,
+
+d) polybromiertes Biphenyl (PBB),
+
+e) polybromierte Diphenylether (PBDE),
+
+f) Di(2-ethylhexyl)phthalat (DEHP),
+
+g) Butylbenzylphthalat (BBP),
+
+h) Dibutylphthalat (DBP) oder
+
+i) Diisobutylphthalat (DIBP) oder
 
 2. 0,01 Gewichtsprozent Cadmium je homogenen Werkstoff.
 
@@ -139,6 +241,8 @@ Im Sinne dieser Verordnung bezeichnet der Ausdruck
 3. für sie die EU-Konformitätserklärung gemäß § 11 ausgestellt wurde und
 
 4. gemäß § 12 die CE-Kennzeichnung angebracht wurde.
+
+Ist nach anderen geltenden Rechtsvorschriften der Europäischen Union die Durchführung eines Konformitätsbewertungsverfahrens erforderlich, bei dem mindestens die Anforderungen des Moduls A in Anhang II des Beschlusses Nr. 768/2008/EG erfüllt sein müssen, so kann die Erfüllung der Anforderungen gemäß Absatz 1 im Rahmen dieses alternativen Verfahrens nachgewiesen werden. Es können einheitliche technische Unterlagen erstellt werden.
 
 (3) Absatz 1 gilt nicht für Verwendungszwecke, die in den Anhängen III und IV der Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten (ABl. L 174 vom 1.7.2011, S. 88), die zuletzt durch die Richtlinie (EU) 2017/2102 (ABl. L 305 vom 21.11.2017, S. 8) geändert worden ist, in der jeweils geltenden Fassung festgelegt sind. Bei diesen Verwendungszwecken hat die interne Fertigungskontrolle nach Absatz 2 Satz 1 Nummer 2 nachzuweisen, dass die Voraussetzungen für die jeweilige Ausnahme nach den Anhängen III und IV der Richtlinie 2011/65/EU erfüllt werden.
 
@@ -196,6 +300,8 @@ Im Sinne dieser Verordnung bezeichnet der Ausdruck
 
 3. der Hersteller das Elektro- oder Elektronikgerät nach § 5 Absatz 1 und 2 gekennzeichnet hat.
 
+Besteht Grund zu der Annahme, dass ein Elektro- oder Elektronikgerät nicht die Anforderungen nach § 3 Absatz 1 erfüllt, darf der Importeur dieses Gerät nicht in Verkehr bringen. Er informiert hierüber den Hersteller und die zuständigen Behörden.
+
 (2) Besteht Grund zu der Annahme, dass ein vom Importeur in Verkehr gebrachtes Elektro- oder Elektronikgerät nicht den Anforderungen des § 3 entspricht, hat der Importeur unverzüglich Maßnahmen zu ergreifen, durch die die Konformität dieses Geräts hergestellt wird; wenn dies nicht möglich ist, muss er das Elektro- oder Elektronikgerät erforderlichenfalls vom Markt nehmen oder zurückrufen. Er muss unverzüglich die zuständigen Behörden darüber informieren und ausführliche Angaben machen, insbesondere über die Nichtkonformität und die ergriffenen Maßnahmen.
 
 (3) Der Importeur muss ein Verzeichnis der von ihm importierten nichtkonformen Elektro- und Elektronikgeräte sowie der diesbezüglichen Rückrufe und Rücknahmen von Elektro- und Elektronikgeräten führen und die Vertreiber über die in diesem Verzeichnis gelisteten Elektro- und Elektronikgeräte in regelmäßigen Abständen informieren.
@@ -213,6 +319,8 @@ Im Sinne dieser Verordnung bezeichnet der Ausdruck
 1. das Gerät mit der CE-Kennzeichnung nach § 12 versehen ist und
 
 2. der Hersteller die Kennzeichnungspflichten nach § 5 Absatz 1 und 2 oder der Importeur seine Kennzeichnungspflicht nach § 7 Absatz 5 erfüllt hat.
+
+Besteht Grund zu der Annahme, dass ein Elektro- oder Elektronikgerät nicht die Anforderungen nach § 3 Absatz 1 erfüllt, darf der Vertreiber dieses Gerät nicht auf dem Markt bereitstellen. Er informiert hierüber den Hersteller oder den Importeur und die zuständigen Behörden.
 
 (2) Besteht Grund zu der Annahme, dass ein vom Vertreiber auf dem Markt bereitgestelltes Elektro- oder Elektronikgerät nicht die Anforderungen des § 3 erfüllt, muss der Vertreiber sicherstellen, dass die Maßnahmen ergriffen werden, durch die die Konformität dieses Geräts hergestellt wird; wenn dies nicht möglich ist, muss der Vertreiber erforderlichenfalls dieses Gerät zurücknehmen oder zurückrufen. Er muss unverzüglich die zuständigen Behörden darüber informieren und ausführliche Angaben machen, insbesondere über die Nichtkonformität und die ergriffenen Maßnahmen. Er informiert hierüber auch den Hersteller oder den Importeur.
 
@@ -251,6 +359,8 @@ Ein Importeur oder Vertreiber gilt für die Zwecke dieser Verordnung als Herstel
 2. die in Anhang VI der Richtlinie 2011/65/EU angegebenen Elemente enthalten und
 
 3. vom Hersteller regelmäßig aktualisiert werden.
+
+Eine unterzeichnete Version muss nach Wahl des Herstellers entweder in deutscher oder englischer Sprache vorgehalten werden. Sie ist auf Verlangen der zuständigen Behörde in die deutsche Sprache zu übersetzen.
 
 ### § 12 — CE-Kennzeichnung
 

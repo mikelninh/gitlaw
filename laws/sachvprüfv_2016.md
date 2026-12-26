@@ -70,6 +70,8 @@ Auf Grund des § 39 Absatz 1 Satz 1 Nummer 4 in Verbindung mit Satz 2, 4 und 5 d
 
 2. der Rückstellung für drohende Verluste aus dem Versicherungsgeschäft gemäß § 341e Absatz 2 Nummer 3 des Handelsgesetzbuchs in Verbindung mit § 31 Absatz 1 Nummer 2 der Versicherungsunternehmens-Rechnungslegungsverordnung.
 
+In der Stellungnahme ist insbesondere auf die Angemessenheit der Rückstellungen einzugehen.
+
 (4) Für das selbst abgeschlossene Versicherungsgeschäft in der Schaden- und Unfallversicherung sind für alle in § 51 Absatz 4 der Versicherungsunternehmens-Rechnungslegungsverordnung genannten Versicherungszweiggruppen, Versicherungszweige und -arten die Methoden zur Ermittlung der Rückstellungen für die bis zum Bilanzstichtag eingetretenen und gemeldeten Versicherungsfälle sowie die Methoden zur Ermittlung der Rückstellungen für Spätschäden und für Schadenregulierungsaufwendungen darzustellen und zu beurteilen. Bei der Beurteilung der Berechnungs- und Bewertungsmethoden der Rückstellungen ist die Abwicklung der Ursprungsschadenrückstellung und gegebenenfalls der Rückstellungen nach Zeichnungsjahren, insbesondere im Hinblick auf deren Angemessenheit, zu berücksichtigen. Ferner ist darüber zu berichten, ob für die Schwankungsrückstellung und ähnliche Rückstellungen die in § 341h des Handelsgesetzbuchs, in den §§ 29 und 30 sowie in der Anlage zu § 29 der Versicherungsunternehmens-Rechnungslegungsverordnung ergangenen Bestimmungen über die Bildung, Höhe, Zuführung, Entnahme und Auflösung beachtet worden sind.
 
 (5) Absatz 4 ist entsprechend anzuwenden
@@ -81,6 +83,8 @@ Auf Grund des § 39 Absatz 1 Satz 1 Nummer 4 in Verbindung mit Satz 2, 4 und 5 d
 (6) Bei Sterbekassen sowie bei Krankenversicherungsunternehmen ist zusätzlich auf die Bilanzstruktur im Vergleich zum letzten Abschlussstichtag, zu dem eine Berechnung der Deckungsrückstellung vorgenommen wurde, einzugehen. Hierbei sind wesentliche Änderungen zu erläutern.
 
 ### § 6 — Prüfungsvermerk
+
+(1) Bestehen nach dem abschließenden Ergebnis der Prüfung keine Einwendungen, so hat der Sachverständige folgenden Prüfungsvermerk zu erteilen: „Der Jahresabschluss vermittelt unter Beachtung der Grundsätze ordnungsgemäßer Buchführung ein den tatsächlichen Verhältnissen des Unternehmens entsprechendes Bild der Vermögens-, Finanz- und Ertragslage. Der Lagebericht vermittelt eine zutreffende Vorstellung von der Lage des Unternehmens.“
 
 (2) Bestehen Einwendungen, so hat der Sachverständige den Prüfungsvermerk einzuschränken oder zu versagen. § 321 Absatz 1 Satz 3 des Handelsgesetzbuchs ist entsprechend anzuwenden. Der Sachverständige hat über Feststellungen und Tatsachen der in § 321 Absatz 1 Satz 3 des Handelsgesetzbuchs beschriebenen Art unverzüglich die Aufsichtsbehörde zu unterrichten.
 

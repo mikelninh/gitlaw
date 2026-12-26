@@ -16,3 +16,7 @@
 Der Bundesminister der Justiz
 
 ### Anlage
+
+(Inhalt: Nicht darstellbare Bezeichnung und Kennzeichen,
+
+Fundstelle: BGBl. I 1985, 1897)

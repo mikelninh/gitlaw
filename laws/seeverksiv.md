@@ -46,6 +46,8 @@ Die Führer von Seeschiffen sind verpflichtet, sich bei der Führung ihres Seesc
 
 4. Anschrift des Maklers oder Agenten am Ort.
 
+Die Verpflichtung entsteht nicht, wenn der Hafen oder Liegeplatz im Hoheitsgebiet eines Staates liegt, in dem die Bundesrepublik Deutschland keine diplomatische oder konsularische Vertretung unterhält, oder wenn die Erfüllung der Verpflichtung wegen besonderer Umstände nicht tunlich ist.
+
 (2) Die Meldung ist unter Beachtung von Anordnungen über das Einhalten der Funkstille an die nächstgelegene diplomatische oder konsularische Vertretung der Bundesrepublik Deutschland oder deren Außenstelle im angelaufenen Hafen zu richten.
 
 (3) Die Seeverkehrsbehörden können im Einzelfall weitere Angaben über das Seeschiff anfordern, wenn dies im Interesse der Sicherheit oder des weiteren Einsatzes des Seeschiffs erforderlich ist.
@@ -90,15 +92,33 @@ Diese Verordnung findet keine Anwendung auf Schiffe der Streitkräfte, der Bunde
 
 1. als Führer eines Seeschiffes entgegen § 4 Satz 2 oder 3 den der Verhinderung oder Verringerung von Gefahren dienenden Forderungen, die von einer für die Sicherheit der Seeschiffahrt zuständigen Stelle gestellt worden sind, nicht entspricht, die bestimmten Seegebiete nicht meidet, die bestimmten Seewege nicht benutzt oder die Fernmelde- und Ortungsmittel nicht in der bestimmten Weise benutzt,
 
-2. als Führer eines Seeschiffsa)die nach § 5 Abs. 1 vorgeschriebeneoderb)die nach § 5 Abs. 3 angeforderte die nach § 5 Abs. 1 vorgeschriebene oder die nach § 5 Abs. 3 angeforderte Meldung nicht, nicht rechtzeitig oder nicht vollständig erstattet,
+2. als Führer eines Seeschiffs
 
-3. als Reeder, Ausrüster oder Führer eines Seeschiffs entgegen einer Verpflichtunga)nach § 2 oder § 10 die Schiffsausrüstung zum Schutz des Schiffes sowie der darauf befindlichen Personen und beförderten Güter nicht ergänzt,b)nach § 3 oder § 10 sein Schiff nicht entmagnetisieren läßt,oderc)nach § 6 oder § 10 bei der Beladung seines Seeschiffs die bestimmte Reihenfolge oder die bestimmte Ladezeit nicht beachtet, nach § 2 oder § 10 die Schiffsausrüstung zum Schutz des Schiffes sowie der darauf befindlichen Personen und beförderten Güter nicht ergänzt, nach § 3 oder § 10 sein Schiff nicht entmagnetisieren läßt, oder nach § 6 oder § 10 bei der Beladung seines Seeschiffs die bestimmte Reihenfolge oder die bestimmte Ladezeit nicht beachtet,
+a) die nach § 5 Abs. 1 vorgeschriebene
+
+oder
+
+b) die nach § 5 Abs. 3 angeforderte
+
+Meldung nicht, nicht rechtzeitig oder nicht vollständig erstattet,
+
+3. als Reeder, Ausrüster oder Führer eines Seeschiffs entgegen einer Verpflichtung
+
+a) nach § 2 oder § 10 die Schiffsausrüstung zum Schutz des Schiffes sowie der darauf befindlichen Personen und beförderten Güter nicht ergänzt,
+
+b) nach § 3 oder § 10 sein Schiff nicht entmagnetisieren läßt,
+
+oder
+
+c) nach § 6 oder § 10 bei der Beladung seines Seeschiffs die bestimmte Reihenfolge oder die bestimmte Ladezeit nicht beachtet,
 
 4. als Reeder, Ausrüster, Führer eines Seeschiffs oder sonst für die Be- und Entladung Verantwortlicher entgegen einer Verpflichtung nach § 7 andere als die bestimmten Plätze benutzt oder die bestimmten Liegezeiten nicht einhält,
 
 5. als Reeder oder Führer eines Seeschiffs entgegen einer Verpflichtung nach § 8 oder § 10 sein Schiff nicht wie vorgeschrieben besetzt und bemannt hält,
 
 6. als Reeder entgegen § 9 ohne Erlaubnis sein Schiff auflegt, umbaut, an Gebietsfremde veräußert oder sonst rechtsgeschäftlich überläßt
+
+begeht eine Zuwiderhandlung im Sinne des § 26 des Verkehrssicherstellungsgesetzes, die nach den Vorschriften des Wirtschaftsstrafgesetzes 1954 in der Fassung der Bekanntmachung vom 3. Juni 1975 (BGBl. I S. 1313) geahndet wird.
 
 (2) Zuständige Verwaltungsbehörde im Sinne des § 29 des Verkehrssicherstellungsgesetzes ist
 

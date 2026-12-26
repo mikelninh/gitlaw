@@ -2,7 +2,7 @@
 
 **Abkürzung:** SGB 14
 **Ausfertigungsdatum:** 2019-12-12
-**Stand:** Zuletzt geändert durch Art. 1 V v. 13.6.2025 I Nr. 144
+**Stand:** Zuletzt geändert durch Art. 1 V v. 17.6.2026 I Nr. 179
 
 ---
 
@@ -26,6 +26,8 @@
 
 4. Schutzimpfungen oder andere Maßnahmen der spezifischen Prophylaxe nach Kapitel 2 Abschnitt 2 Unterabschnitt 4,
 
+die eine gesundheitliche Schädigung verursacht haben.
+
 (3) Das schädigende Ereignis kann ein zeitlich begrenztes, ein wiederkehrendes oder ein über längere Zeit einwirkendes Ereignis sein.
 
 > (+++ § 1: Inkraft gem. Art. 60 Abs. 7 G v. 12.12.2019 I 2652 mWv 1.1.2024 +++)
@@ -45,6 +47,8 @@
 2. Eltern sowie
 
 3. Betreuungsunterhaltsberechtigte
+
+einer an den Folgen einer Schädigung verstorbenen Person. Als Waisen gelten auch in den Haushalt der an den Folgen einer Schädigung verstorbenen Person aufgenommene Stiefkinder sowie Pflegekinder im Sinne des § 2 Absatz 1 Satz 1 Nummer 2 des Bundeskindergeldgesetzes.
 
 (5) Nahestehende sind Geschwister sowie Personen, die mit Geschädigten eine Lebensgemeinschaft führen, die der Ehe ähnlich ist.
 
@@ -88,7 +92,13 @@ Die Soziale Entschädigung umfasst:
 
 (2) Ein Anspruch entsprechend Absatz 1 besteht auch bei gesundheitlichen Schädigungen, die
 
-1. herbeigeführt worden sind durch einen Unfall von Geschädigten a)auf einem Hin- oder Rückweg, der notwendig ist, um Leistungen nach diesem Buch in Anspruch zu nehmen,b)bei Inanspruchnahme der ihnen nach diesem Buch zustehenden Leistungen oderc)bei der unverzüglichen Erstattung einer Strafanzeige oder auf dem Hin- oder Rückweg hiervon, auf einem Hin- oder Rückweg, der notwendig ist, um Leistungen nach diesem Buch in Anspruch zu nehmen, bei Inanspruchnahme der ihnen nach diesem Buch zustehenden Leistungen oder bei der unverzüglichen Erstattung einer Strafanzeige oder auf dem Hin- oder Rückweg hiervon,
+1. herbeigeführt worden sind durch einen Unfall von Geschädigten
+
+a) auf einem Hin- oder Rückweg, der notwendig ist, um Leistungen nach diesem Buch in Anspruch zu nehmen,
+
+b) bei Inanspruchnahme der ihnen nach diesem Buch zustehenden Leistungen oder
+
+c) bei der unverzüglichen Erstattung einer Strafanzeige oder auf dem Hin- oder Rückweg hiervon,
 
 2. eine Person bei einem Unfall im Sinne von Nummer 1 bei der notwendigen Begleitung einer geschädigten Person erleidet.
 
@@ -234,6 +244,10 @@ Personen, die durch ein schädigendes Ereignis nach den §§ 13 und 14 im Auslan
 
 2. sich zum Tatzeitpunkt für einen vorübergehenden Zeitraum von längstens sechs Monaten außerhalb des Geltungsbereichs dieses Gesetzes aufgehalten haben.
 
+Die Frist nach Satz 1 Nummer 2 verlängert sich auf ein Jahr, wenn der Auslandsaufenthalt dem Besuch einer Schule, Hochschule, der Berufsausbildung oder der Leistung eines freiwilligen Dienstes im Sinne des § 32 Absatz 4 Satz 1 Nummer 2 Buchstabe d des Einkommensteuergesetzes dient.
+
+> (+++ § 15 Abs. 2 bis 6: Zur Geltung vgl. § 45 Satz 2 +++) (+++ § 15: Inkraft gem. Art. 60 Abs. 7 G v. 12.12.2019 I 2652 mWv 1.1.2024 +++)
+
 ### § 16 — Ausschluss von Ansprüchen und Leistungen
 
 (1) Von Ansprüchen nach diesem Buch ist ausgeschlossen, wer das schädigende Ereignis in vorwerfbarer Weise verursacht hat.
@@ -253,6 +267,8 @@ Personen, die durch ein schädigendes Ereignis nach den §§ 13 und 14 im Auslan
 ### § 18 — Ansprüche bei Gebrauch eines Kraftfahrzeugs
 
 Wird eine Gewalttat im Sinne des § 13 durch den Gebrauch eines Kraftfahrzeugs oder eines Anhängers verübt, werden Leistungen nach diesem Buch erbracht.
+
+> (+++ § 18: Zur Geltung vgl. § 19 Abs. 2 § 18: Inkraft gem. Art. 60 Abs. 7 G v. 12.12.2019 I 2652 mWv 1.1.2024 +++)
 
 ### § 19 — Ausschluss von Ansprüchen und Leistungen für Angehörige, Hinterbliebene und Nahestehende, Konkurrenzen
 
@@ -302,7 +318,11 @@ Wer im Inland durch Auswirkungen kriegerischer Vorgänge im Zusammenhang mit ein
 
 2. auf dem unmittelbaren Hin- oder Rückweg bei Antritt und Beendigung des Zivildienstes,
 
-3. auf einem vom unmittelbaren Weg abweichenden Weg, um a)ein Kind, das mit dem Dienstleistenden in einem Haushalt lebt, wegen des Zivildienstes fremder Obhut anzuvertrauen oderb)mit anderen Dienstleistenden oder Berufstätigen oder in der gesetzlichen Unfallversicherung versicherten Personen gemeinsam ein Fahrzeug zu benutzen, ein Kind, das mit dem Dienstleistenden in einem Haushalt lebt, wegen des Zivildienstes fremder Obhut anzuvertrauen oder mit anderen Dienstleistenden oder Berufstätigen oder in der gesetzlichen Unfallversicherung versicherten Personen gemeinsam ein Fahrzeug zu benutzen,
+3. auf einem vom unmittelbaren Weg abweichenden Weg, um
+
+a) ein Kind, das mit dem Dienstleistenden in einem Haushalt lebt, wegen des Zivildienstes fremder Obhut anzuvertrauen oder
+
+b) mit anderen Dienstleistenden oder Berufstätigen oder in der gesetzlichen Unfallversicherung versicherten Personen gemeinsam ein Fahrzeug zu benutzen,
 
 4. auf dem Weg von und nach der ständigen Familienwohnung, wenn der Dienstleistende wegen der Entfernung seiner Familienwohnung vom Dienstort oder wegen der Pflicht zum Wohnen in einer dienstlichen Unterkunft am Dienstort oder in dessen Nähe eine Unterkunft hat.
 
@@ -323,6 +343,8 @@ Wer durch eine Schutzimpfung nach § 2 Nummer 9 des Infektionsschutzgesetzes ode
 3. die von Gesundheitsämtern nach § 20 Absatz 5 des Infektionsschutzgesetzes unentgeltlich durchgeführt wurde oder
 
 4. die auf Grund einer Rechtsverordnung nach § 20 Absatz 6 oder 7 des Infektionsschutzgesetzes angeordnet wurde oder sonst auf Grund eines Gesetzes vorgeschrieben war,
+
+eine gesundheitliche Schädigung erlitten hat, die über das übliche Ausmaß einer Reaktion auf eine Schutzimpfung oder andere Maßnahme der spezifischen Prophylaxe hinausgeht, erhält bei Vorliegen der Voraussetzungen nach § 4 Absatz 1 Leistungen der Sozialen Entschädigung. Dies gilt auch, wenn die Schutzimpfung mit vermehrungsfähigen Erregern durchgeführt und eine andere als die geimpfte Person geschädigt wurde.
 
 > (+++ § 24: Inkraft gem. Art. 60 Abs. 7 G v. 12.12.2019 I 2652 mWv 1.1.2024 +++)
 
@@ -367,6 +389,8 @@ Leistungen zur medizinischen Rehabilitation und zur Teilhabe am Arbeitsleben, di
 (3) Leistungsansprüche aus privaten Sicherungs- oder Versorgungssystemen sind auf Leistungen nach diesem Buch nicht anzurechnen.
 
 (4) Die Absätze 1 bis 3 gelten, soweit dieses Buch nichts Abweichendes bestimmt.
+
+> (+++ § 28 Abs. 3: Zur Nichtanwendung vgl. § 101 Abs. 3 Satz 7 § 28: Inkraft gem. Art. 60 Abs. 7 G v. 12.12.2019 I 2652 mWv 1.1.2024 +++)
 
 ## Abschnitt 1: Leistungen der Schnellen Hilfen
 
@@ -428,9 +452,13 @@ Leistungen zur medizinischen Rehabilitation und zur Teilhabe am Arbeitsleben, di
 
 (2) Angehörige, Hinterbliebene und Nahestehende sollen psychotherapeutische Frühintervention in einer Traumaambulanz erhalten, wenn die erste Sitzung innerhalb von zwölf Monaten erfolgt, nachdem sie von dem schädigenden Ereignis Kenntnis erlangt haben.
 
+> (+++ §§ 31 bis 37: Inkraft gem. Art. 60 Abs. 5 G vom 12.12.2019 I 2652 mWv 1.1.2021 +++)
+
 ### § 33 — Psychotherapeutische Intervention in anderen Fällen
 
 Geschädigte sowie Angehörige, Hinterbliebene und Nahestehende sollen psychotherapeutische Intervention in einer Traumaambulanz erhalten, wenn ein mehr als zwölf Monate zurückliegendes schädigendes Ereignis zu einer akuten psychischen Belastung geführt hat und die erste Sitzung innerhalb von zwölf Monaten nach Auftreten der akuten Belastung erfolgt.
+
+> (+++ §§ 31 bis 37: Inkraft gem. Art. 60 Abs. 5 G vom 12.12.2019 I 2652 mWv 1.1.2021 +++)
 
 ### § 34 — Leistungsvoraussetzungen und Leistungsumfang
 
@@ -440,17 +468,23 @@ Geschädigte sowie Angehörige, Hinterbliebene und Nahestehende sollen psychothe
 
 (3) Geschädigte sowie Angehörige, Hinterbliebene und Nahestehende haben Anspruch auf bis zu zehn weitere Sitzungen, wenn diese erforderlich sind und ein Anspruch auf Leistungen der Traumaambulanz festgestellt wurde. Der Anspruch auf bis zu zehn weitere Sitzungen besteht auch dann, wenn die zuständige Behörde zwei Wochen nach Vorliegen des Antrags keine Entscheidung getroffen hat und die Traumaambulanz die dringende Behandlungsbedürftigkeit sowie die geplante Durchführung der weiteren Sitzungen vorab angezeigt hat.
 
+> (+++ §§ 31 bis 37: Inkraft gem. Art. 60 Abs. 5 G vom 12.12.2019 I 2652 mWv 1.1.2021 +++)
+
 ### § 35 — Weiterer Bedarf nach Betreuung in der Traumaambulanz
 
 (1) Besteht bei Personen, die die Betreuung in der Traumaambulanz in Anspruch nehmen, auch nach dieser Betreuung weiterer psychotherapeutischer Behandlungsbedarf, so verweist der Träger der Sozialen Entschädigung sie auf weitere psychotherapeutische Angebote.
 
 (2) Die Traumaambulanz ist verpflichtet, der zuständigen Behörde den weiteren Bedarf so frühzeitig wie möglich mitzuteilen. Die nach Landesrecht zuständigen Behörden legen in den nach § 37 zu schließenden Vereinbarungen die Konsequenzen eines Verstoßes gegen die Informationspflicht aus Satz 1 fest.
 
+> (+++ §§ 31 bis 37: Inkraft gem. Art. 60 Abs. 5 G vom 12.12.2019 I 2652 mWv 1.1.2021 +++)
+
 ### § 36 — Fahrkosten
 
 (1) Übernommen werden die erforderlichen Fahrkosten zur nächstgelegenen Traumaambulanz. Gleiches gilt für die erforderlichen Fahrkosten einer notwendigen Begleitperson sowie für Kinder, deren Mitnahme erforderlich ist, weil ihre Betreuung nicht sichergestellt ist. Übernommen werden auch die notwendigen Betreuungskosten für zu pflegende oder zu betreuende Familienangehörige sowohl für die Berechtigten als auch für die notwendigen Begleitpersonen für Kinder und Jugendliche.
 
 (2) Die Fahrkosten werden in Höhe des Betrages zu Grunde gelegt, der bei der Beförderung in der niedrigsten Klasse des zweckmäßigsten öffentlichen Verkehrsmittels zu zahlen ist. Bei der Beförderung in einem anderen Verkehrsmittel wird ein Betrag in Höhe der Wegstreckenentschädigung nach § 5 Absatz 1 Satz 2 des Bundesreisekostengesetzes zu Grunde gelegt.
+
+> (+++ §§ 31 bis 37: Inkraft gem. Art. 60 Abs. 5 G vom 12.12.2019 I 2652 mWv 1.1.2021 +++)
 
 ### § 37 — Vereinbarungen mit Traumaambulanzen
 
@@ -470,6 +504,8 @@ Geschädigte sowie Angehörige, Hinterbliebene und Nahestehende sollen psychothe
 
 6. die Vergütung der von der Traumaambulanz erbrachten Leistungen.
 
+> (+++ §§ 31 bis 37: Inkraft gem. Art. 60 Abs. 5 G vom 12.12.2019 I 2652 mWv 1.1.2021 +++)
+
 ### § 38 — Verordnungsermächtigung
 
 Das Nähere zu den Vereinbarungen nach § 37 regelt eine vom Bundesministerium für Arbeit und Soziales mit Zustimmung des Bundesrates zu erlassende Rechtsverordnung, die zum 1. Januar 2024 in Kraft tritt. Mindestinhalt der Verordnung sind Bestimmungen
@@ -487,6 +523,8 @@ Das Nähere zu den Vereinbarungen nach § 37 regelt eine vom Bundesministerium f
 6. zur Schweigepflichtentbindung und
 
 7. zur Vertraulichkeit.
+
+> (+++ § 38: Inkraft gem. Art. 60 Abs. 3 Nr. 1 G vom 12.12.2019 I 2652 mWv 20.12.2019 +++)
 
 ## Abschnitt 4: Kooperationsvereinbarungen
 
@@ -524,6 +562,8 @@ Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durch Rechtsver
 
 2. weitere Leistungen der Krankenbehandlung in den Leistungsbereichen nach Nummer 1 entsprechend der jeweiligen Satzung der nach § 57 Absatz 2 oder Absatz 3 zuständigen Krankenkasse.
 
+Dabei gelten die Grundsätze der Leistungserbringung des Rechts der gesetzlichen Krankenversicherung.
+
 (2) Geschädigte mit einem Grad der Schädigungsfolgen von 50 oder höher können für Nichtschädigungsfolgen Leistungen entsprechend dem Dritten Kapitel des Fünften Buches erhalten, wenn sie keine anderweitige Absicherung im Krankheitsfall haben oder diese auf Grund der Schädigungsfolgen nicht mehr unterhalten können und das Versagen von Leistungen eine unbillige Härte bedeuten würde.
 
 (3) Angehörige nach § 2 Absatz 3 und Nahestehende nach § 2 Absatz 5 von Geschädigten, die einen Grad der Schädigungsfolgen von 50 oder höher haben, können Leistungen entsprechend dem Dritten Kapitel des Fünften Buches erhalten, wenn sie keine anderweitige Absicherung im Krankheitsfall haben oder diese auf Grund der Schädigungsfolgen nicht mehr unterhalten können und das Versagen von Leistungen eine unbillige Härte bedeuten würde.
@@ -540,7 +580,13 @@ Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durch Rechtsver
 
 (2) Ergänzende Leistungen sind insbesondere
 
-1. besondere psychotherapeutische Leistungen, die a)über die nach dem Leistungskatalog des Fünften Buches anerkannten Behandlungsverfahren hinausgehen,b)die zulässigen Höchstgrenzen der maximalen Stundenzahl für das jeweilige Verfahren und die Behandlungsfrequenz je Woche überschreiten oderc)von psychotherapeutisch tätigen Ärztinnen und Ärzten oder Psychotherapeutinnen und Psychotherapeuten, die nicht an der vertragsärztlichen Versorgung teilnehmen, oder von Heilpraktikerinnen und Heilpraktikern, die eine Qualifizierung im Bereich der Psychotherapie nachweisen, erbracht werden, über die nach dem Leistungskatalog des Fünften Buches anerkannten Behandlungsverfahren hinausgehen, die zulässigen Höchstgrenzen der maximalen Stundenzahl für das jeweilige Verfahren und die Behandlungsfrequenz je Woche überschreiten oder von psychotherapeutisch tätigen Ärztinnen und Ärzten oder Psychotherapeutinnen und Psychotherapeuten, die nicht an der vertragsärztlichen Versorgung teilnehmen, oder von Heilpraktikerinnen und Heilpraktikern, die eine Qualifizierung im Bereich der Psychotherapie nachweisen, erbracht werden,
+1. besondere psychotherapeutische Leistungen, die
+
+a) über die nach dem Leistungskatalog des Fünften Buches anerkannten Behandlungsverfahren hinausgehen,
+
+b) die zulässigen Höchstgrenzen der maximalen Stundenzahl für das jeweilige Verfahren und die Behandlungsfrequenz je Woche überschreiten oder
+
+c) von psychotherapeutisch tätigen Ärztinnen und Ärzten oder Psychotherapeutinnen und Psychotherapeuten, die nicht an der vertragsärztlichen Versorgung teilnehmen, oder von Heilpraktikerinnen und Heilpraktikern, die eine Qualifizierung im Bereich der Psychotherapie nachweisen, erbracht werden,
 
 2. besondere zahnärztliche, implantologische, kieferchirurgische und kieferorthopädische Leistungen sowie Mehrleistungen für Zahnersatz,
 
@@ -568,6 +614,8 @@ Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durch Rechtsver
 
 (2) Geschädigte erhalten Sachleistungen ohne Beteiligung an den Kosten. Dies gilt nicht für nach § 42 Absatz 2 erbrachte Sachleistungen.
 
+> (+++ § 44 Abs. 2: Zur Geltung vgl. § 151 Abs. 1 Satz 2 +++) (+++ § 44: Inkraft gem. Art. 60 Abs. 7 G v. 12.12.2019 I 2652 mWv 1.1.2024 +++)
+
 ### § 45 — Nachweispflicht
 
 Für den Nachweis der Berechtigung zur Inanspruchnahme von Leistungen der Krankenbehandlung der Sozialen Entschädigung nach § 42 gilt § 15 Absatz 2 bis 6 des Fünften Buches entsprechend. Abweichend von Satz 1 legitimieren sich Berechtigte, die über keine elektronische Gesundheitskarte nach § 291 des Fünften Buches verfügen, durch Vorlage von Behandlungsscheinen. Diese werden den Berechtigten von der nach § 57 Absatz 3 oder 4 zuständigen Krankenkasse ausgestellt.
@@ -582,11 +630,15 @@ Für den Nachweis der Berechtigung zur Inanspruchnahme von Leistungen der Kranke
 
 2. einen Pauschbetrag für außergewöhnlichen Verschleiß von Kleidung und Wäsche.
 
+Zahnersatz gilt nicht als Hilfsmittel.
+
 (2) Art und Umfang der Hilfsmittel sowie der Pauschbetrag richten sich nach
 
 1. der Rechtsverordnung nach § 31 Absatz 2 des Siebten Buches in der jeweils geltenden Fassung und
 
 2. den gemeinsamen Richtlinien der Verbände der Unfallversicherungsträger über die Hilfsmittelversorgung im Bereich der gesetzlichen Unfallversicherung nach § 31 Absatz 2 Satz 2 des Siebten Buches.
+
+Dabei gelten die Grundsätze der Leistungserbringung des Rechts der gesetzlichen Unfallversicherung.
 
 > (+++ § 46: Inkraft gem. Art. 60 Abs. 7 G v. 12.12.2019 I 2652 mWv 1.1.2024 +++)
 
@@ -619,6 +671,8 @@ Für den Nachweis der Berechtigung zur Inanspruchnahme von Leistungen der Kranke
 1. nach Abschluss der Krankenbehandlung erforderlich sind und
 
 2. aus Gründen, die die Geschädigten nicht zu vertreten haben, nicht unmittelbar anschließend durchgeführt werden können.
+
+Satz 1 gilt nur, wenn Geschädigte arbeitsunfähig sind und ihnen kein Anspruch auf Krankengeld nach dem Fünften Buch zusteht oder ihnen nach Wiedererlangung der Arbeitsfähigkeit keine zumutbare Beschäftigung vermittelt werden kann.
 
 (10) Ein wegen anerkannter Schädigungsfolgen erkranktes Kind, das dadurch bedingt der Beaufsichtigung, Betreuung oder Pflege bedarf, hat für den betreuenden Elternteil Anspruch auf Krankengeld der Sozialen Entschädigung. Es gilt § 45 des Fünften Buches entsprechend mit der Maßgabe, dass das Krankengeld der Sozialen Entschädigung
 
@@ -704,6 +758,8 @@ Anstelle der Versorgung mit Zahnersatz können Geschädigte für die Beschaffung
 
 3. Beiträge zu öffentlichen oder privaten Versicherungsunternehmen auf Grund von Lebensversicherungsverträgen, die der Alterssicherung dienen.
 
+Die Erstattung erfolgt bis zur Höhe der Beiträge, die zur gesetzlichen Rentenversicherung für die Zeit des Bezugs von Krankengeld der Sozialen Entschädigung zu entrichten wären, wenn die Geschädigten rentenversicherungspflichtig wären.
+
 (3) In Fällen des § 47 Absatz 10 werden
 
 1. abweichend von Absatz 1 die Beiträge für den Elternteil entrichtet, für den das geschädigte Kind Anspruch auf Krankengeld der Sozialen Entschädigung hat oder
@@ -738,6 +794,8 @@ Anstelle der Versorgung mit Zahnersatz können Geschädigte für die Beschaffung
 
 (2) Der Anspruch ist bei der nach § 57 Absatz 2 und Absatz 3 zuständigen Krankenkasse geltend zu machen.
 
+> (+++ § 54: Zur Geltung vgl. § 143 Abs. 1 S 2 +++) (+++ § 54: Inkraft gem. Art. 60 Abs. 7 G v. 12.12.2019 I 2652 mWv 1.1.2024 +++)
+
 ### § 55 — Vergütung für ergänzende Leistungen
 
 (1) Die Erbringer der in § 43 Absatz 1 genannten ergänzenden Leistungen haben Anspruch auf Vergütung. Der Anspruch ist bei der zuständigen Verwaltungsbehörde geltend zu machen.
@@ -762,11 +820,15 @@ Anstelle der Versorgung mit Zahnersatz können Geschädigte für die Beschaffung
 
 (7) Die Höhe der Vergütung für besondere über die allgemeinen Krankenhausleistungen hinausgehende ärztliche und nichtärztliche Leistungen im Rahmen einer stationären Behandlung nach § 43 Absatz 2 Nummer 5 richtet sich nach § 17 des Gesetzes über die Entgelte für vollstationäre und teilstationäre Krankenhausleistungen in der jeweils geltenden Fassung.
 
+> (+++ § 55: Zur Geltung vgl. § 143 Abs. 1 S 2 +++) (+++ § 55: Inkraft gem. Art. 60 Abs. 7 G v. 12.12.2019 I 2652 mWv 1.1.2024 +++)
+
 ### § 56 — Vergütung für die Versorgung mit Hilfsmitteln
 
 (1) Leistungserbringer der Versorgung mit Hilfsmitteln nach § 46 haben Anspruch auf die Vergütung, die für die Versorgung Versicherter der gesetzlichen Unfallversicherung zu zahlen ist.
 
 (2) Der Anspruch ist bei der zuständigen Unfallkasse des Landes geltend zu machen.
+
+> (+++ § 56: Zur Geltung vgl. § 143 Abs. 1 S 2 +++) (+++ § 56: Inkraft gem. Art. 60 Abs. 7 G v. 12.12.2019 I 2652 mWv 1.1.2024 +++)
 
 ## Abschnitt 3: Zuständigkeit und Datenübermittlung
 
@@ -790,6 +852,8 @@ Anstelle der Versorgung mit Zahnersatz können Geschädigte für die Beschaffung
 
 3. die Leistungen nach § 53, die mit der Inanspruchnahme einer Hauptleistung nach § 42 in Zusammenhang stehen,
 
+erbringt. Die Wahl der Krankenkasse nach Satz 1 ist innerhalb von zwei Wochen nach Bekanntgabe der Entscheidung über den Anspruch auf Leistungen der Sozialen Entschädigung auszuüben. Wird sie nicht fristgerecht ausgeübt, gilt das Verfahren nach § 175 Absatz 3 Satz 2 des Fünften Buches entsprechend. § 175 Absatz 4 Satz 1 bis 5 des Fünften Buches gilt entsprechend. Kein Recht auf Wahl der Krankenkasse besteht für Geschädigte, für die bereits eine Krankenkasse nach § 264 Absatz 1 Satz 2 oder Absatz 3 des Fünften Buches zuständig ist. Diese Krankenkasse ist verpflichtet, die Leistungen nach Satz 1 zu erbringen.
+
 (4) Das Wahlrecht nach Absatz 3 gilt entsprechend für Angehörige, Hinterbliebene und Nahestehende, die Leistungen nach § 42 Absatz 3 oder Absatz 4 erhalten.
 
 (5) Die Versorgung mit Hilfsmitteln nach § 46 Absatz 1 Satz 1 Nummer 1 erbringt die zuständige Unfallkasse des Landes für die zuständige Verwaltungsbehörde. Hierzu zählt auch die Wahrnehmung der sich aus dem Medizinprodukterecht ergebenden Pflichten. Sie erbringt auch die Leistungen nach § 53, die mit der Inanspruchnahme einer Hauptleistung nach § 46 Absatz 1 Satz 1 Nummer 1 in Zusammenhang stehen.
@@ -802,11 +866,15 @@ Anstelle der Versorgung mit Zahnersatz können Geschädigte für die Beschaffung
 
 Über Widersprüche gegen Verwaltungsakte, die im Rahmen der Leistungserbringung von Krankenkassen nach § 57 Absatz 2, 3 und 4 und von Unfallkassen der Länder nach § 57 Absatz 5 erlassen werden, entscheidet die für die zuständige Verwaltungsbehörde zuständige Widerspruchsbehörde.
 
+> (+++ § 58: Zur Geltung vgl. § 143 Abs. 1 S 2 +++) (+++ § 58: Inkraft gem. Art. 60 Abs. 7 G v. 12.12.2019 I 2652 mWv 1.1.2024 +++)
+
 ### § 59 — Datenübermittlung
 
 (1) Die Leistungserbringer der Krankenbehandlung sind verpflichtet, der zuständigen Krankenkasse oder der zuständigen Verwaltungsbehörde die in den §§ 294, 294a, 295, 295a Absatz 3, §§ 298, 300, 301, 302 und 303 des Fünften Buches genannten Daten zu übermitteln, soweit dies für die Erfüllung der Aufgaben der zuständigen Krankenkasse oder der zuständigen Verwaltungsbehörde erforderlich ist.
 
 (2) Die Leistungserbringer der Krankenbehandlung sind verpflichtet, der zuständigen Unfallkasse des Landes die in den §§ 201 und 203 des Siebten Buches genannten Daten zu übermitteln, soweit dies für die Erfüllung der Aufgaben der zuständigen Unfallkasse des Landes erforderlich ist.
+
+> (+++ § 59: Zur Geltung vgl. § 143 Abs. 1 S 2 +++) (+++ § 59: Inkraft gem. Art. 60 Abs. 7 G v. 12.12.2019 I 2652 mWv 1.1.2024 +++)
 
 ## Abschnitt 4: Erstattungen von Aufwendungen und Verwaltungskosten
 
@@ -852,6 +920,8 @@ Anstelle der Versorgung mit Zahnersatz können Geschädigte für die Beschaffung
 
 7. die anerkannte Schädigungsfolge.
 
+Zusätzlich übermittelt die zuständige Verwaltungsbehörde eine Kopie des aktuellen Anerkennungsbescheides. Die Übermittlung der Daten und der Kopie des Anerkennungsbescheides erfolgt unverzüglich nach Feststellung des Anspruches auf Leistungen der Krankenbehandlung der Sozialen Entschädigung. Die Verwaltungsbehörde informiert die Krankenkasse unverzüglich über ihr bekannte Änderungen der in Satz 1 genannten Daten. Bei Änderung der Anspruchsvoraussetzungen übermittelt sie der Krankenkasse unverzüglich eine Kopie des Neufeststellungsbescheides.
+
 (2) Werden der Krankenkasse Tatsachen bekannt, die zu einer Änderung der nach Absatz 1 übermittelten Daten führen können, so teilt sie dies unverzüglich der zuständigen Verwaltungsbehörde mit. Die Verwaltungsbehörde prüft, ob eine Änderung der nach Absatz 1 übermittelten Daten angezeigt ist und meldet Änderungen nach Absatz 1.
 
 (3) Für Berechtigte, die einen Anspruch auf Leistungen der Krankenbehandlung der Sozialen Entschädigung gemäß § 143 Absatz 1 haben und eine monatliche Zahlung nach § 83 oder § 144 beziehen, ist Absatz 1 mit der Maßgabe anzuwenden, dass eine erstmalige Übermittlung der Daten bis zum 31. Dezember 2024 zu erfolgen hat. Absatz 2 gilt entsprechend.
@@ -866,11 +936,23 @@ Anstelle der Versorgung mit Zahnersatz können Geschädigte für die Beschaffung
 
 3. die Aufwendungen, die bei der Leistungserbringung der Krankenkassen entstanden sind.
 
+Für Datenübermittlungen zwischen den Leistungserbringern der Krankenbehandlung und den Krankenkassen gilt die Mitteilung nach Satz 1 als Aufgabe im Sinne von § 59. Zugleich übermitteln die Krankenkassen die Daten nach Satz 1 in anonymisierter Form an den Spitzenverband Bund der Krankenkassen.
+
 (6) Die Bundesstelle für Soziale Entschädigung stellt den zuständigen Verwaltungsbehörden, dem Spitzenverband Bund der Krankenkassen, dem Bundesministerium für Arbeit und Soziales und dem Bundesministerium für Gesundheit anonymisierte Auswertungen über die auftragsgemäße Erbringung der Krankenbehandlung nach diesem Buch zur Verfügung. Bei der Bundesstelle für Soziale Entschädigung werden hierfür folgende Daten anonymisiert erfasst:
 
-1. Anzahl der gemeldeten Leistungsfälle aufgegliedert nach a)Ländern,b)Krankenkassen,c)Diagnoseschlüsseln undd)Leistungsbereichen sowie Ländern, Krankenkassen, Diagnoseschlüsseln und Leistungsbereichen sowie
+1. Anzahl der gemeldeten Leistungsfälle aufgegliedert nach
+
+a) Ländern,
+
+b) Krankenkassen,
+
+c) Diagnoseschlüsseln und
+
+d) Leistungsbereichen sowie
 
 2. die Höhe der Aufwendungen der Krankenkassen.
+
+Die zuständigen Verwaltungsbehörden übermitteln der Bundesstelle für Soziale Entschädigung die von den Krankenkassen zur Verfügung gestellten Angaben nach Absatz 5 in strukturierter und anonymisierter Form. Die Bundesstelle für Soziale Entschädigung legt das strukturierte Format für die anonymisierte Übermittlung der Daten einheitlich fest und erstellt auf dieser Grundlage halbjährlich, erstmals zum 1. Juli 2027 und letztmalig zum 1. Juli 2029, eine Auswertung der von den zuständigen Landesbehörden übermittelten Daten.
 
 (7) Die Krankenkassen melden die in Absatz 5 Satz 1 genannten Daten ab dem Jahr 2029 in anonymisierter Form an den Spitzenverband Bund der Krankenkassen. Für die Datenmeldung legt der Spitzenverband Bund der Krankenkassen das strukturierte Format für die anonymisierte Übermittlung der Daten fest.
 
@@ -897,6 +979,8 @@ Leistungen zur Teilhabe sind
 3. Leistungen zur Sozialen Teilhabe und
 
 4. Leistungen zur medizinischen Rehabilitation.
+
+Handelt es sich bei den Leistungen nach Satz 1 Nummer 1 bis 3 um eine Versorgung mit Hilfsmitteln, werden diese entsprechend § 46 Absatz 1 Satz 1 Nummer 1 und Absatz 2 erbracht. Die §§ 56 und 57 Absatz 5, die §§ 58 und 59 Absatz 2 und § 61 gelten entsprechend. Die Leistungen nach Nummer 4 einschließlich der erforderlichen unterhaltssichernden und anderen ergänzenden Leistungen werden im Rahmen der Leistungen der Krankenbehandlung nach Kapitel 5 erbracht.
 
 > (+++ § 62: Inkraft gem. Art. 60 Abs. 7 G v. 12.12.2019 I 2652 mWv 1.1.2024 +++)
 
@@ -931,6 +1015,8 @@ Leistungen zur Teilhabe sind
 2. Reisekosten nach § 73 des Neunten Buches und
 
 3. Haushalts- oder Betriebshilfe und Kinderbetreuungskosten nach § 74 des Neunten Buches.
+
+Übergangsgeld nach Satz 1 Nummer 1 wird nicht erbracht beim Bezug von Leistungen im Arbeitsbereich einer anerkannten Werkstatt nach § 63 Absatz 2 des Neunten Buches oder beim Bezug von Leistungen nach § 63 Absatz 3 Satz 2 des Neunten Buches.
 
 (2) Für die Berechnung des Übergangsgeldes während der Teilnahme an Leistungen zur Teilhabe am Arbeitsleben ist Leistungsbemessungsgrenze im Sinne des § 67 Absatz 4 des Neunten Buches der 360. Teil der jährlichen Beitragsbemessungsgrenze der allgemeinen Rentenversicherung.
 
@@ -1136,15 +1222,15 @@ Für die Erbringer von Leistungen bei Pflegebedürftigkeit gelten die §§ 104 b
 
 (1) Geschädigte erhalten eine monatliche Entschädigungszahlung von
 
-1. 434 Euro bei einem Grad der Schädigungsfolgen von 30 und 40,
+1. 452 Euro bei einem Grad der Schädigungsfolgen von 30 und 40,
 
-2. 868 Euro bei einem Grad der Schädigungsfolgen von 50 und 60,
+2. 905 Euro bei einem Grad der Schädigungsfolgen von 50 und 60,
 
-3. 1 302 Euro bei einem Grad der Schädigungsfolgen von 70 und 80,
+3. 1 357 Euro bei einem Grad der Schädigungsfolgen von 70 und 80,
 
-4. 1 736 Euro bei einem Grad der Schädigungsfolgen von 90,
+4. 1 810 Euro bei einem Grad der Schädigungsfolgen von 90,
 
-5. 2 169 Euro bei einem Grad der Schädigungsfolgen von 100.
+5. 2 261 Euro bei einem Grad der Schädigungsfolgen von 100.
 
 (2) Die monatliche Entschädigungszahlung nach Absatz 1 Nummer 5 erhöht sich für Geschädigte mit schwersten Schädigungsfolgen um 20 Prozent.
 
@@ -1160,6 +1246,8 @@ Für die Erbringer von Leistungen bei Pflegebedürftigkeit gelten die §§ 104 b
 
 5. Blinden mit völligem Verlust einer oberen und einer unteren Gliedmaße
 
+eine weitere wesentliche Schädigungsfolge vorliegt, so dass der Leidenszustand vergleichbar außergewöhnlich ist wie bei den Geschädigten nach Satz 1. Schwerste Schädigungsfolgen können auch andere Geschädigte mit einem GdS von 100 haben, wenn deren außergewöhnlicher Leidenszustand vergleichbar ist mit den Geschädigten nach Satz 1.
+
 ### § 84 — Abfindung
 
 (1) Geschädigte, die einen Anspruch auf eine monatliche Entschädigungszahlung nach § 83 Absatz 1 Nummer 1 bis 5 haben, erhalten auf Antrag eine Abfindung. Der Antrag ist innerhalb eines Jahres nach Bewilligung der Entschädigungszahlung zu stellen.
@@ -1174,7 +1262,7 @@ Für die Erbringer von Leistungen bei Pflegebedürftigkeit gelten die §§ 104 b
 
 ### § 85 — Monatliche Entschädigungszahlung an Witwen und Witwer sowie an Partner einer eheähnlichen Gemeinschaft
 
-(1) Eine monatliche Entschädigungszahlung in Höhe von 1 144 Euro erhält die Witwe oder der Witwer des oder der schädigungsbedingt verstorbenen Geschädigten. Dieser Betrag erhöht sich um jeweils 54 Euro monatlich für jedes im Haushalt lebende minderjährige Kind, das eine monatliche Entschädigungszahlung für Waisen bezieht oder einen monatlichen Betrag nach § 144 Absatz 1 erhält, in dem eine Geldleistung nach § 45 Absatz 1 des Bundesversorgungsgesetzes in der am 31. Dezember 2023 geltenden Fassung enthalten ist.
+(1) Eine monatliche Entschädigungszahlung in Höhe von 1 193 Euro erhält die Witwe oder der Witwer des oder der schädigungsbedingt verstorbenen Geschädigten. Dieser Betrag erhöht sich um jeweils 56 Euro monatlich für jedes im Haushalt lebende minderjährige Kind, das eine monatliche Entschädigungszahlung für Waisen bezieht oder einen monatlichen Betrag nach § 144 Absatz 1 erhält, in dem eine Geldleistung nach § 45 Absatz 1 des Bundesversorgungsgesetzes in der am 31. Dezember 2023 geltenden Fassung enthalten ist.
 
 (2) Die monatliche Entschädigungszahlung nach Absatz 1 erhalten auch Partner einer eheähnlichen Gemeinschaft, sofern ein Partner an den Schädigungsfolgen verstorben ist und der andere unter Verzicht auf eine Erwerbstätigkeit die Betreuung eines gemeinschaftlichen Kindes ausübt. Dieser Anspruch besteht für die ersten drei Lebensjahre des Kindes.
 
@@ -1184,15 +1272,15 @@ Für die Erbringer von Leistungen bei Pflegebedürftigkeit gelten die §§ 104 b
 
 (1) Witwen und Witwer erhalten auf Antrag eine Abfindung anstelle der monatlichen Entschädigungszahlung. Der Antrag ist innerhalb eines Jahres nach Bewilligung der Entschädigungszahlung zu stellen.
 
-(2) Die Abfindung beträgt 137 337 Euro. Auf die Abfindung sind bereits geleistete monatliche Entschädigungszahlungen anzurechnen.
+(2) Die Abfindung beträgt 143 160 Euro. Auf die Abfindung sind bereits geleistete monatliche Entschädigungszahlungen anzurechnen.
 
 (3) Mit der Zahlung der Abfindung sind alle Ansprüche auf die monatlichen Entschädigungszahlungen abgegolten.
 
 ### § 87 — Monatliche Entschädigungszahlung an Waisen
 
-(1) Waisen eines schädigungsbedingt verstorbenen Elternteils erhalten jeweils eine monatliche Entschädigungszahlung in Höhe von 423 Euro.
+(1) Waisen eines schädigungsbedingt verstorbenen Elternteils erhalten jeweils eine monatliche Entschädigungszahlung in Höhe von 441 Euro.
 
-(2) Waisen schädigungsbedingt verstorbener Eltern erhalten jeweils eine monatliche Entschädigungszahlung in Höhe von 662 Euro.
+(2) Waisen schädigungsbedingt verstorbener Eltern erhalten jeweils eine monatliche Entschädigungszahlung in Höhe von 690 Euro.
 
 (3) Die monatlichen Entschädigungszahlungen werden gezahlt, bis die Waise 18 Jahre alt wird.
 
@@ -1212,11 +1300,13 @@ Für die Erbringer von Leistungen bei Pflegebedürftigkeit gelten die §§ 104 b
 
 3. das 60. Lebensjahr vollendet haben,
 
+frühestens jedoch von dem Monat an, in dem der oder die Geschädigte das 18. Lebensjahr vollendet hätte.
+
 (2) Die monatliche Entschädigungszahlung an Eltern beträgt für jedes Kind, das an den Folgen der Schädigung gestorben ist,
 
-1. für ein noch lebendes Elternteil 271 Euro,
+1. für ein noch lebendes Elternteil 282 Euro,
 
-2. für beide Elternteile je 163 Euro.
+2. für beide Elternteile je 170 Euro.
 
 (3) Den Eltern werden gleichgestellt
 
@@ -1232,7 +1322,11 @@ Für die Erbringer von Leistungen bei Pflegebedürftigkeit gelten die §§ 104 b
 
 1. bei ihr oder ihm ein Grad der Schädigungsfolgen von mindestens 30 anerkannt worden ist und
 
-2. Leistungen zur medizinischen Rehabilitation oder zur Teilhabe am Arbeitsleben a)bei ihr oder ihm nicht mehr erfolgversprechend sind oderb)ihr oder ihm nicht mehr zugemutet werden können. bei ihr oder ihm nicht mehr erfolgversprechend sind oder ihr oder ihm nicht mehr zugemutet werden können.
+2. Leistungen zur medizinischen Rehabilitation oder zur Teilhabe am Arbeitsleben
+
+a) bei ihr oder ihm nicht mehr erfolgversprechend sind oder
+
+b) ihr oder ihm nicht mehr zugemutet werden können.
 
 (2) Einkommensverlust ist der Unterschiedsbetrag zwischen dem derzeitigen Bruttoeinkommen aus gegenwärtiger oder früherer Tätigkeit (derzeitiges Einkommen) und dem höheren Vergleichseinkommen. Ist die Rente aus der gesetzlichen Rentenversicherung gemindert, weil das Erwerbseinkommen in einem in der Vergangenheit liegenden Zeitraum, der nicht mehr als die Hälfte des Erwerbslebens umfasst, schädigungsbedingt gemindert war, so ist die Rentenminderung abweichend von Satz 1 der Einkommensverlust. Das Ausmaß der Minderung wird ermittelt, indem der Rentenberechnung für Geschädigte Entgeltpunkte zugrunde gelegt werden, die sich ohne Berücksichtigung der Zeiten ergäben, in denen das Erwerbseinkommen der Geschädigten schädigungsbedingt gemindert ist.
 
@@ -1246,6 +1340,14 @@ Für die Erbringer von Leistungen bei Pflegebedürftigkeit gelten die §§ 104 b
 
 2. auf Grund eines Gesetzes, eines Tarifvertrags, einer Betriebsvereinbarung oder einer Vereinbarung mit dem Arbeitgeber von der Möglichkeit des vorzeitigen Übergangs in den Ruhestand unter Verzicht auf Erwerbseinkommen Gebrauch macht und deswegen die Erwerbstätigkeit aufgibt oder aufgeben würde.
 
+Satz 2 Nummer 1 und Nummer 2 sind nicht anwendbar, wenn die oder der Geschädigte glaubhaft macht, dass sie ohne die Schädigung noch erwerbstätig wären. Die Ermittlung der Pauschale nach Satz 1 erfolgt, indem das Vergleichseinkommen wie folgt gemindert wird
+
+1. bei verheirateten Geschädigten um 18 Prozent, der 716 Euro übersteigende Teil um 36 Prozent und der 1 790 Euro übersteigende Teil um 40 Prozent und
+
+2. bei nicht verheirateten Geschädigten um 18 Prozent, der 460 Euro übersteigende Teil um 40 Prozent und der 1 380 Euro übersteigende Teil um 49 Prozent.
+
+Im Übrigen gelten 50 Prozent des Vergleichseinkommens als dessen Nettobetrag.
+
 (6) Das Nettoeinkommen aus gegenwärtiger oder früherer Erwerbstätigkeit wird pauschal aus dem derzeitigen Bruttoeinkommen ermittelt, indem
 
 1. das Bruttoeinkommen aus gegenwärtiger Erwerbstätigkeit um die in Absatz 5 Satz 1 Nummer 1 und 2 genannten Vomhundertsätze gemindert wird,
@@ -1256,6 +1358,8 @@ Für die Erbringer von Leistungen bei Pflegebedürftigkeit gelten die §§ 104 b
 
 4. das übrige Bruttoeinkommen um die in Nummer 2 genannten Vomhundertsätze und zusätzlich um 19 vom Hundert des 562 Euro übersteigenden Betrages gemindert wird; Nummer 2 letzter Halbsatz gilt entsprechend.
 
+In den Fällen des Absatzes 8 tritt an die Stelle des Nettoeinkommens im Sinne des Satzes 1 der nach Absatz 5 ermittelte Nettobetrag des Durchschnittseinkommens.
+
 (7) Der Berufsschadensausgleich wird in den Fällen einer Rentenminderung im Sinne des Absatzes 2 Satz 2 nur gezahlt, wenn die Zeiten des Erwerbslebens, in denen das Erwerbseinkommen nicht schädigungsbedingt gemindert war, von einem gesetzlichen oder einem gleichwertigen Alterssicherungssystem erfasst sind.
 
 (8) Eine Einkommensminderung, die auf einen Nachschaden zurückzuführen ist, bleibt bei der Berechnung des Berufsschadensausgleichs unberücksichtigt. Ein Nachschaden ist ein Schaden, der
@@ -1263,6 +1367,8 @@ Für die Erbringer von Leistungen bei Pflegebedürftigkeit gelten die §§ 104 b
 1. keine gesundheitliche Schädigung nach § 4 darstellt und
 
 2. zeitlich nach einem schädigenden Ereignis gemäß § 4 eintritt.
+
+Arbeitslosigkeit, schädigungs- oder altersbedingtes Ausscheiden aus dem Erwerbsleben sind grundsätzlich kein Nachschaden. Satz 1 findet auch Anwendung bei erfolgreich durchgeführten Maßnahmen der beruflichen Rehabilitation, wenn die oder der Geschädigte auf den im Anschluss möglichen Einkommenserwerb ohne rechtfertigenden Grund verzichtet oder bei Elternzeit über den Zeitraum des Elterngeldbezuges hinaus.
 
 (9) Geschädigte nach Absatz 1, die einen gemeinsamen Haushalt mit ihrer Ehegattin oder ihrem Ehegatten, einem Verwandten oder einem Stief- oder Pflegekind führen oder ohne die Schädigung führen würden, erhalten als Berufsschadensausgleich einen Betrag in Höhe der Hälfte der wegen der Folgen der Schädigung notwendigen Mehraufwendungen bei der Führung des gemeinsamen Haushalts.
 
@@ -1341,6 +1447,8 @@ Das Bundesministerium für Arbeit und Soziales wird ermächtigt, im Einvernehmen
 1. der Tod eines Elternteils während der Ausbildung eintritt oder
 
 2. die Ausbildung innerhalb von fünf Jahren nach dem Tod eines Elternteils beginnt.
+
+Im Fall des Satzes 1 Nummer 1 gelten die Darlehensleistungen ab dem Zeitpunkt des Todes als schädigungsbedingt.
 
 (3) Der Antrag ist für nach § 17 Absatz 2 oder 3 des Bundesausbildungsförderungsgesetzes geleistete Darlehen spätestens drei Monate nach Bekanntgabe des Bescheids des Bundesverwaltungsamtes nach § 18 Absatz 9 des Bundesausbildungsförderungsgesetzes zu stellen. Für nach § 17 Absatz 3 des Bundesausbildungsförderungsgesetzes in der bis zum 31. Juli 2019 anzuwendenden Fassung geleistete Darlehen ist der Antrag spätestens drei Monate nach Zugang der Mitteilung der Kreditanstalt für Wiederaufbau nach § 18c Absatz 8 des Bundesausbildungsförderungsgesetzes zu stellen. Dem Antrag ist der Bescheid nach Satz 1 beziehungsweise die Mitteilung nach Satz 2 beizufügen. Der Antrag kann in den Fällen des Satzes 1 bereits vor der Bekanntgabe des Bescheides und in den Fällen des Satzes 3 bereits vor dem Zugang der Mitteilung gestellt werden. Sofern in den Fällen des Satzes 1 der Bescheid im Zeitpunkt der Antragstellung noch nicht vorliegt, ist dieser unverzüglich nach dessen Bekanntgabe nachzureichen. Sofern in den Fällen des Satzes 2 die Mitteilung im Zeitpunkt der Antragstellung noch nicht vorliegt, ist diese unverzüglich nach ihrem Zugang nachzureichen.
 
@@ -1436,6 +1544,8 @@ Art, Ausmaß und Dauer der Besonderen Leistungen im Einzelfall richten sich nach
 
 (9) Die Leistung zur Förderung einer Ausbildung nach § 94 wird erbracht.
 
+> (+++ § 101 Abs. 2 Satz 2: Zur Geltung vgl. § 102 Abs. 2 Satz 2 § 101: Inkraft gem. Art. 60 Abs. 7 G v. 12.12.2019 I 2652 mWv 1.1.2024 +++)
+
 ## Kapitel 15: Besonderheiten der Leistungserbringung für einzelne Entschädigungstatbestände
 
 ### § 102 — Leistungen bei Gewalttaten im Ausland
@@ -1448,17 +1558,17 @@ Art, Ausmaß und Dauer der Besonderen Leistungen im Einzelfall richten sich nach
 
 (4) Geschädigte erhalten Einmalzahlungen in Höhe von
 
-1. 2 821 Euro bei einem Grad der Schädigungsfolgen von mindestens 30, aber weniger als 50,
+1. 2 941 Euro bei einem Grad der Schädigungsfolgen von mindestens 30, aber weniger als 50,
 
-2. 8 461 Euro bei einem Grad der Schädigungsfolgen von 50 bis 60,
+2. 8 820 Euro bei einem Grad der Schädigungsfolgen von 50 bis 60,
 
-3. 14 102 Euro bei einem Grad der Schädigungsfolgen von 70 und 80,
+3. 14 700 Euro bei einem Grad der Schädigungsfolgen von 70 und 80,
 
-4. 22 564 Euro bei einem Grad der Schädigungsfolgen von 90,
+4. 23 521 Euro bei einem Grad der Schädigungsfolgen von 90,
 
-5. 31 026 Euro bei einem Grad der Schädigungsfolgen von 100.
+5. 32 342 Euro bei einem Grad der Schädigungsfolgen von 100.
 
-(5) Ist eine Person, bei der die Voraussetzungen nach Absatz 1 vorliegen, an den Folgen der Schädigung gestorben, erhalten Hinterbliebene eine Einmalzahlung. Die Einmalzahlung beträgt bei Halbwaisen 2 821 Euro, bei Vollwaisen 3 797 Euro und bei weiteren Hinterbliebenen 8 461 Euro.
+(5) Ist eine Person, bei der die Voraussetzungen nach Absatz 1 vorliegen, an den Folgen der Schädigung gestorben, erhalten Hinterbliebene eine Einmalzahlung. Die Einmalzahlung beträgt bei Halbwaisen 2 941 Euro, bei Vollwaisen 3 958 Euro und bei weiteren Hinterbliebenen 8 820 Euro.
 
 (6) Angehörige und Hinterbliebene haben Anspruch auf Leistungen der Schnellen Hilfen. Diese werden im Inland erbracht. Überführungs- und Bestattungskosten werden nach § 99 erstattet.
 
@@ -1524,6 +1634,8 @@ Zivildienstgeschädigte, die infolge einer Zivildienstschädigung arbeitsunfähi
 
 3. als Familienzuschlag ein Betrag in Höhe von 90 Prozent der Regelbedarfsstufe 1 für nicht getrennt lebende Ehegatten und für jede Person, die von Berechtigten oder deren nicht getrennt lebenden Ehegatten überwiegend unterhalten wird.
 
+Die Einkommensgrenze nach den Sätzen 1 und 2 beträgt höchstens das Achtfache der Regelbedarfsstufe 1 zuzüglich eines Betrags in Höhe von 75 Prozent des jeweiligen Familienzuschlags.
+
 (2) Ist bei minderjährigen unverheirateten Berechtigten zur Deckung des Bedarfs auch das Einkommen der Eltern oder eines Elternteils einzusetzen, so werden die Einkommen Berechtigter und ihrer Eltern oder eines Elternteils unabhängig voneinander betrachtet. Dabei gilt für die Berechtigten die sich aus Absatz 1 ergebende Einkommensgrenze. Für die Eltern oder den Elternteil gilt eine eigene Einkommensgrenze, bei deren Ermittlung die in Absatz 1 genannten Beträge zu berücksichtigen sind. Werden beide Einkommensgrenzen überschritten, so ist vorrangig das Einkommen der Berechtigten einzusetzen.
 
 (3) Die Absätze 1 und 2 gelten nicht bei Leistungen zum Lebensunterhalt.
@@ -1578,6 +1690,8 @@ Träger der Sozialen Entschädigung sind die Länder.
 
 Sachlich zuständig sind die nach Landesrecht bestimmten Behörden. Die Zuständigkeit kann auf gemeinsame Behörden oder auf andere Träger übertragen werden.
 
+> (+++ §§ 111 u. 112: Inkraft gem. Art. 60 Abs. 5 G vom 12.12.2019 I 2652 mWv 1.1.2021 +++)
+
 ### § 113 — Örtliche Zuständigkeit
 
 (1) Die örtliche Zuständigkeit der Behörden nach § 112 bestimmen die Länder.
@@ -1591,6 +1705,8 @@ Sachlich zuständig sind die nach Landesrecht bestimmten Behörden. Die Zuständ
 (5) Bei der Entschädigung nach § 24 ist dasjenige Land zuständig, in dem die ursächliche Schutzimpfung oder andere Maßnahme der spezifischen Prophylaxe vorgenommen wurde. Wurde die ursächliche Schutzimpfung oder andere Maßnahme der spezifischen Prophylaxe auf Grund einer Rechtsverordnung nach § 20i Absatz 3 des Fünften Buches im Ausland vorgenommen, ist dasjenige Land zuständig, in dem die Antragstellerin oder der Antragsteller zum Zeitpunkt der Antragstellung ihren oder seinen Wohnsitz oder gewöhnlichen Aufenthalt hat, oder, wenn im Zeitpunkt der Antragstellung ein Wohnsitz oder gewöhnlicher Aufenthalt im Geltungsbereich dieses Gesetzes nicht vorhanden ist, ist dasjenige Land zuständig, in dem die Antragstellerin oder der Antragsteller zuletzt ihren oder seinen Wohnsitz oder gewöhnlichen Aufenthalt gehabt hat oder in dem die Behörde oder die Einrichtung ihren Sitz hat, für die die Antragstellerin oder der Antragsteller oder deren oder dessen Angehörige oder deren oder dessen Angehöriger tätig ist oder war.
 
 (6) Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durch Rechtsverordnung, die der Zustimmung des Bundesrates bedarf, die örtliche Zuständigkeit für Personen, die ihren Wohnsitz oder gewöhnlichen Aufenthalt im Ausland haben, zu bestimmen.
+
+> (+++ § 113 Abs. 6: Inkraft gem. Art. 60 Abs. 3 Nr. 1 G vom 12.12.2019 I 2652 mWv 20.12.2019 +++) (+++ § 113 Abs. 1 bis 5: Inkraft gem. Art. 60 Abs. 7 G v. 12.12.2019 I 2652 mWv 1.1.2024 +++)
 
 ### § 114 — Aufgaben des Bundesministeriums für Arbeit und Soziales
 
@@ -1619,6 +1735,8 @@ Sachlich zuständig sind die nach Landesrecht bestimmten Behörden. Die Zuständ
 (2) Ergibt die weitere Prüfung, dass keine Leistungsansprüche der Sozialen Entschädigung bestehen, wird der Antrag abgelehnt. Zugleich wird der Verwaltungsakt, der zuvor im Erleichterten Verfahren ergangen ist, mit Wirkung für die Zukunft widerrufen.
 
 (3) Ergibt die weitere Prüfung, dass Leistungsansprüche der Sozialen Entschädigung bestehen, erging im Erleichterten Verfahren aber ein nicht begünstigender Verwaltungsakt, wird der im Erleichterten Verfahren ergangene Verwaltungsakt widerrufen und über den Antrag neu entschieden.
+
+> (+++ §§ 115 u. 116: Inkraft gem. Art. 60 Abs. 5 G vom 12.12.2019 I 2652 mWv 1.1.2021 +++)
 
 ### § 117 — Beweiserleichterungen
 
@@ -1702,27 +1820,15 @@ Unter der Bezeichnung „Bundesstelle für Soziale Entschädigung“ führt das 
 
 (4) Die Bundesstelle für Soziale Entschädigung unterstützt als Kompetenzzentrum für Soziale Entschädigung das Bundesministerium für Arbeit und Soziales bei Aufgaben der Qualitätssicherung und bei der bundeseinheitlichen Durchführung der Sozialen Entschädigung insbesondere durch
 
-1. die Begleitung der Umsetzung und Fortschreibung der Rechtsverordnung nach § 40,
+1. die Organisation von Veranstaltungen des Bundesministeriums für Arbeit und Soziales für Mitarbeiterinnen und Mitarbeiter der Behörden und der Personen, die Leistungen der Schnellen Hilfen erbringen,
 
-2. die Organisation von Veranstaltungen des Bundesministeriums für Arbeit und Soziales für Mitarbeiterinnen und Mitarbeiter der Behörden und der Personen, die Leistungen der Schnellen Hilfen erbringen,
+2. die Organisation von Erfahrungsaustauschen des Bundesministeriums für Arbeit und Soziales für Personen, die an der Durchführung dieses Buches beteiligt sind sowie
 
-3. die Organisation von Erfahrungsaustauschen des Bundesministeriums für Arbeit und Soziales für Personen, die an der Durchführung dieses Buches beteiligt sind,
+3. das Erstellen und Führen der amtlichen Statistik nach § 126.
 
-4. die Entwicklung von Arbeitshilfen und Formularen,
+(5) Die Bundesstelle für Soziale Entschädigung erledigt weitere Aufgaben, die mit den Aufgaben des Bundes im Bereich der Sozialen Entschädigung zusammenhängen und mit deren Durchführung sie vom Bundesministerium für Arbeit und Soziales beauftragt wird.
 
-5. das Führen eines Verzeichnisses von im Sozialen Entschädigungsrecht erfahrenen medizinischen Gutachtern,
-
-6. das Erstellen und Führen der amtlichen Statistik nach § 126,
-
-7. die Erstellung des Berichts nach § 132 sowie
-
-8. die Abwicklung von Forschungsprojekten im Bereich der Sozialen Entschädigung.
-
-(5) Die Bundesstelle für Soziale Entschädigung erledigt weitere Aufgaben des Bundes, die mit den in den Absätzen 2 bis 4 genannten Aufgaben zusammenhängen und mit deren Durchführung sie vom Bundesministerium für Arbeit und Soziales beauftragt wird.
-
-(6) Die Wahrnehmung der Aufgaben nach Absatz 4 Nummer 2 bis 5 kann die Bundesstelle für Soziale Entschädigung ganz oder teilweise auf Dritte übertragen oder sich bei der Wahrnehmung der Aufgaben nach § 60 Absatz 6 und nach Absatz 4 Nummer 2 bis 8 durch Dritte unterstützen lassen.
-
-> (+++ § 124: Inkraft gem. Art. 60 Abs. 7 G v. 12.12.2019 I 2652 mWv 1.1.2024 +++)
+(6) Die Wahrnehmung der Aufgaben nach Absatz 4 Nummer 1 und 2 und nach Absatz 5 kann die Bundesstelle für Soziale Entschädigung ganz oder teilweise auf Dritte übertragen oder sich bei der Wahrnehmung der Aufgaben nach Absatz 4 durch Dritte unterstützen lassen.
 
 ### § 125 — Fachbeirat Soziale Entschädigung
 
@@ -1735,6 +1841,8 @@ Unter der Bezeichnung „Bundesstelle für Soziale Entschädigung“ führt das 
 2. fünf Vertreterinnen oder Vertreter der Länder und
 
 3. vier Vertreterinnen oder Vertreter der Wissenschaft, die sich mit den medizinischen, psychischen und sozialen Folgen schädigender Ereignisse im Sinne dieses Buches beschäftigen.
+
+Die Vertreterinnen oder Vertreter der Länder werden auf gemeinsamen Vorschlag der Länder ernannt.
 
 (3) Die Mitglieder des Fachbeirats werden für einen Zeitraum von drei Jahren vom Bundesministerium für Arbeit und Soziales ernannt. Das Bundesministerium für Gesundheit hat ein Vorschlagsrecht zur Benennung eines Mitglieds für die Wahrnehmung der Interessen von Impfgeschädigten. Das Bundesministerium für Familie, Senioren, Frauen und Jugend hat ein Vorschlagsrecht zur Benennung eines Mitglieds für die Wahrnehmung der Interessen der Betroffenen von sexualisierter Gewalt in Kindheit und Jugend. Scheidet ein Mitglied vorzeitig aus, wird für den Rest der Amtszeit eine Nachfolgerin oder ein Nachfolger berufen.
 
@@ -1770,15 +1878,53 @@ Unter der Bezeichnung „Bundesstelle für Soziale Entschädigung“ führt das 
 
 2. das Land und die Kennnummer des zuständigen Trägers der Sozialen Entschädigung,
 
-3. die Zugehörigkeit zu den Empfängergruppen: a)Geschädigte, aufgegliedert nach dem Grad der Schädigungsfolgen,b)Angehörige, Hinterbliebene und Nahestehende, Geschädigte, aufgegliedert nach dem Grad der Schädigungsfolgen, Angehörige, Hinterbliebene und Nahestehende,
+3. die Zugehörigkeit zu den Empfängergruppen:
 
-4. die Art des schädigenden Ereignisses: a)Gewalttat, aufgegliedert nach aa)Gewalttat im Inland oderbb)Gewalttat im Ausland,b)Weltkriegsauswirkungen und Fälle nach § 139,c)Schutzimpfung oder eine andere Maßnahme der spezifischen Prophylaxe,d)Ereignis im Zusammenhang mit der Ableistung des Zivildienstes,e)Gewahrsam im Sinne des Häftlingshilfegesetzes,f)rechtsstaatswidrige Verwaltungsmaßnahme im Sinne des Verwaltungsrechtlichen Rehabilitierungsgesetzes,g)rechtsstaatswidrige Entscheidung oder Maßnahme im Sinne des Strafrechtlichen Rehabilitierungsgesetzes, Gewalttat, aufgegliedert nach aa)Gewalttat im Inland oderbb)Gewalttat im Ausland, Gewalttat im Inland oder Gewalttat im Ausland, Weltkriegsauswirkungen und Fälle nach § 139, Schutzimpfung oder eine andere Maßnahme der spezifischen Prophylaxe, Ereignis im Zusammenhang mit der Ableistung des Zivildienstes, Gewahrsam im Sinne des Häftlingshilfegesetzes, rechtsstaatswidrige Verwaltungsmaßnahme im Sinne des Verwaltungsrechtlichen Rehabilitierungsgesetzes, rechtsstaatswidrige Entscheidung oder Maßnahme im Sinne des Strafrechtlichen Rehabilitierungsgesetzes,
+a) Geschädigte, aufgegliedert nach dem Grad der Schädigungsfolgen,
+
+b) Angehörige, Hinterbliebene und Nahestehende,
+
+4. die Art des schädigenden Ereignisses:
+
+a) Gewalttat, aufgegliedert nach
+
+aa) Gewalttat im Inland oder
+
+bb) Gewalttat im Ausland,
+
+b) Weltkriegsauswirkungen und Fälle nach § 139,
+
+c) Schutzimpfung oder eine andere Maßnahme der spezifischen Prophylaxe,
+
+d) Ereignis im Zusammenhang mit der Ableistung des Zivildienstes,
+
+e) Gewahrsam im Sinne des Häftlingshilfegesetzes,
+
+f) rechtsstaatswidrige Verwaltungsmaßnahme im Sinne des Verwaltungsrechtlichen Rehabilitierungsgesetzes,
+
+g) rechtsstaatswidrige Entscheidung oder Maßnahme im Sinne des Strafrechtlichen Rehabilitierungsgesetzes,
 
 5. die Zahl der Anträge im Erhebungsmonat, aufgegliedert nach Empfängergruppen,
 
-6. die Zahl der im Erhebungsmonat erledigten Anträge, aufgegliedert nach a)Leistungsempfängergruppen undb)der Art der Erledigung, aufgegliedert nach aa)Ablehnung,bb)Bewilligung,cc)Rücknahme des Antrags unddd)sonstige Erledigung, Leistungsempfängergruppen und der Art der Erledigung, aufgegliedert nach aa)Ablehnung,bb)Bewilligung,cc)Rücknahme des Antrags unddd)sonstige Erledigung, Ablehnung, Bewilligung, Rücknahme des Antrags und sonstige Erledigung,
+6. die Zahl der im Erhebungsmonat erledigten Anträge, aufgegliedert nach
 
-7. die Zahl der Fälle im Erhebungsmonat mit a)Ausübung des Wahlrechts nach § 152 Absatz 1 oderb)Überführung nach § 152 Absatz 4. Ausübung des Wahlrechts nach § 152 Absatz 1 oder Überführung nach § 152 Absatz 4.
+a) Leistungsempfängergruppen und
+
+b) der Art der Erledigung, aufgegliedert nach
+
+aa) Ablehnung,
+
+bb) Bewilligung,
+
+cc) Rücknahme des Antrags und
+
+dd) sonstige Erledigung,
+
+7. die Zahl der Fälle im Erhebungsmonat mit
+
+a) Ausübung des Wahlrechts nach § 152 Absatz 1 oder
+
+b) Überführung nach § 152 Absatz 4.
 
 (2) In den von der Richtlinie 2004/80/EG erfassten Fällen werden zudem folgende Merkmale erhoben:
 
@@ -1890,6 +2036,8 @@ Dieses Buch gilt für Anträge auf Leistungen der Sozialen Entschädigung, die a
 
 4. ihren Wohnsitz oder gewöhnlichen Aufenthalt im Inland haben.
 
+Bedürftig sind Personen, wenn sie nicht oder nicht ausreichend in der Lage sind, ihren Lebensunterhalt aus ihrem Einkommen und Vermögen zu decken. Für den Einsatz von Einkommen und Vermögen gilt Kapitel 16. Die Entschädigung umfasst alle nach diesem Buch vorgesehenen Leistungen mit Ausnahme des Berufsschadensausgleichs.
+
 (4) Hinterbliebene einer in der Zeit vom 23. Mai 1949 bis 15. Mai 1976 geschädigten Person erhalten Leistungen für Hinterbliebene nach diesem Buch, solange sie bedürftig sind und ihren Wohnsitz oder ständigen Aufenthalt im Inland haben. Absatz 3 Satz 2 und 3 gilt entsprechend.
 
 (5) In dem in Artikel 3 des Einigungsvertrages genannten Gebiet gilt dieses Buch nur für Ansprüche aus Taten, die nach dem 2. Oktober 1990 begangen worden sind. Die Absätze 1 und 2 gelten entsprechend. Die Absätze 3 und 4 gelten mit der Maßgabe, dass auf die Zeit vom 7. Oktober 1949 bis zum 2. Oktober 1990 abgestellt wird.
@@ -1897,6 +2045,8 @@ Dieses Buch gilt für Anträge auf Leistungen der Sozialen Entschädigung, die a
 (6) Für Taten vor dem 23. Mai 1949 werden keine Leistungen nach diesem Buch erbracht. In dem in Artikel 3 des Einigungsvertrages genannten Gebiet gilt dies für Taten vor dem 7. Oktober 1949.
 
 (7) Für Taten im Zeitraum vom 1. Januar 2021 bis zum 31. Dezember 2023 sollen für Geschädigte, Angehörige, Hinterbliebene und Nahestehende im Sinne des § 2 die Leistungen nach den §§ 31 bis 36 erbracht werden, wenn die Voraussetzungen nach dem Opferentschädigungsgesetz in der zum Tatzeitpunkt geltenden Fassung erfüllt sind.
+
+> (+++ § 138 Abs. 7: Inkraft gem. Art. 60 Abs. 5 G vom 12.12.2019 I 2652 mWv 1.1.2021 +++) (+++ § 138 Abs. 1 bis 6: Inkraft gem. Art. 60 Abs. 7 G v. 12.12.2019 I 2652 mWv 1.1.2024 +++)
 
 ### § 139 — Besonderer zeitlicher Geltungsbereich für Kriegsopfer beider Weltkriege
 
@@ -1936,7 +2086,11 @@ Personen, die vor dem Inkrafttreten dieses Buches geschädigt worden sind, erhal
 
 (3) Personen, deren Ansprüche auf einzelne Leistungen der Krankenbehandlung nach dem Bundesversorgungsgesetz oder eines Gesetzes, das das Bundesversorgungsgesetz ganz oder teilweise für entsprechend anwendbar erklärt, bis zum 31. Dezember 2023 bestandskräftig festgestellt worden sind, erhalten für sich oder die jeweils berechtigten Leistungsempfängerinnen und Leistungsempfänger diese Leistungen in dem bewilligten Umfang. Dies gilt auch für Ansprüche auf einzelne Leistungen der Krankenbehandlung, die bis zum 31. Dezember 2023 beantragt, aber noch nicht bestandskräftig beschieden worden sind. § 18a des Bundesversorgungsgesetzes in der am 31. Dezember 2023 geltenden Fassung findet auf Leistungen nach den Sätzen 1 und 2 weiter Anwendung.
 
+(4) Zuständig für die Erbringung der Leistungen nach den Absätzen 2 und 3 bleiben die bis zum Außerkrafttreten des Bundesversorgungsgesetzes zuständigen Verwaltungsbehörden oder Krankenkassen.
+
 (5) (weggefallen)
+
+> (+++ § 143: Inkraft gem. Art. 60 Abs. 7 G v. 12.12.2019 I 2652 mWv 1.1.2024 +++) § 143 Abs. 4 Kursivdruck: Aufgrund offensichtlicher Unrichtigkeit wurde das Wort "Außerkraftteten" durch das Wort "Außerkrafttreten" ersetzt
 
 ### § 143a — Wahrnehmung von Pflichten bei der Versorgung mit Hilfsmitteln
 
@@ -1976,17 +2130,23 @@ Personen, die vor dem Inkrafttreten dieses Buches geschädigt worden sind, erhal
 
 14. die Elternrente nach den §§ 49 bis 52.
 
+Der sich nach Satz 2 ergebende Betrag wird um 25 Prozent erhöht. Bei der Berechnung der von Einkommen beeinflussten Leistungen nach Satz 2 bleiben Anrechnungen von einmaligen Leistungen im Wege der Verrentung unberücksichtigt. Ist eine Grundrente kapitalisiert nach § 72 Bundesversorgungsgesetz oder nach § 1 Absatz 1 Rentenkapitalisierungsgesetz-KOV, verringert sich der Betrag nach Satz 1 während des Abfindungszeitraums um den kapitalisierten Betrag. Bei der Feststellung der Geldleistungen bleiben Beträge unberücksichtigt, die nach § 65 des Bundesversorgungsgesetzes zum Ruhen der Versorgungsleistungen geführt haben.
+
 (2) Der Anspruch nach Absatz 1 Satz 1 und 2 erlischt
 
 1. bei Witwen und Witwern durch Wiederverheiratung einer Witwe oder eines Witwers,
 
 2. bei Waisen durch Wegfall der Voraussetzungen nach § 45 des Bundesversorgungsgesetzes in der bis zum 31. Dezember 2023 geltenden Fassung.
 
+Das Erlöschen betrifft nur den von einem oder einer Berechtigten abgeleiteten Anspruch.
+
 (3) Der Betrag nach Absatz 1 Satz 1 und 2 verringert sich um folgende Anteile, wenn die Anspruchsvoraussetzungen der folgend genannten Leistungen dem Grunde nach wegfallen:
 
 1. den Anteil des Ehegattenzuschlags nach § 33a,
 
 2. den Anteil des Kinderzuschlags nach § 33b
+
+des Bundesversorgungsgesetzes in der bis zum 31. Dezember 2023 geltenden Fassung.
 
 (4) Für Berechtigte nach § 142 Absatz 2 gilt Absatz 1 entsprechend, wenn für Dezember 2023 ein Anspruch auf die in Absatz 1 genannten Geldleistungen festgestellt wird.
 
@@ -1999,6 +2159,8 @@ Personen, die vor dem Inkrafttreten dieses Buches geschädigt worden sind, erhal
 1. im Dezember 2023 befristete Geldleistungen oder befristete Sachleistungen nach dem Bundesversorgungsgesetz in der am 31. Dezember 2023 geltenden Fassung oder nach einem Gesetz, das das Bundesversorgungsgesetz ganz oder teilweise für entsprechend anwendbar erklärt, bezogen haben, und
 
 2. binnen zwei Wochen nach Ablauf der Befristung die Weiterbewilligung der Leistung nach dem Bundesversorgungsgesetz in der am 31. Dezember 2023 geltenden Fassung oder nach einem Gesetz, das das Bundesversorgungsgesetz ganz oder teilweise für entsprechend anwendbar erklärt, in der am 31. Dezember 2023 geltenden Fassung beantragen,
+
+erhalten die bezogenen Leistungen nach dem Bundesversorgungsgesetz in der am 31. Dezember 2023 geltenden Fassung oder nach einem Gesetz, das das Bundesversorgungsgesetz ganz oder teilweise für entsprechend anwendbar erklärt, weiter bis längstens zum 31. Dezember 2033. Satz 1 findet auf Leistungen nach § 143 Absatz 2 und Absatz 3 keine Anwendung.
 
 (2) Leistungen im Sinne des Absatzes 1 sind insbesondere folgende Leistungen nach dem Bundesversorgungsgesetz in der am 31. Dezember 2023 geltenden Fassung:
 
@@ -2022,7 +2184,15 @@ Personen, die vor dem Inkrafttreten dieses Buches geschädigt worden sind, erhal
 
 4. an die Stelle der Einkommensfreibeträge nach der Verordnung zur Kriegsopferfürsorge in der am 31. Dezember 2023 geltenden Fassung die Einkommensfreibeträge der Verordnung nach § 109 treten und
 
-5. bei der Ermittlung der Vermögensschonbeträge nach § 25f des Bundesversorgungsgesetzes in der am 31. Dezember 2023 geltenden Fassung an Stelle des Betrages von a)40 Prozent des Bemessungsbetrages ein Betrag in Höhe des 40fachen der Regelbedarfsstufe 1 zugrunde gelegt wird,b)35 Prozent des Bemessungsbetrages ein Betrag in Höhe des 35fachen der Regelbedarfsstufe 1 zugrunde gelegt wird,c)20 Prozent des Bemessungsbetrages ein Betrag in Höhe des 20fachen der Regelbedarfsstufe 1 zugrunde gelegt wird undd)2 Prozent des Bemessungsbetrages ein Betrag in Höhe des zweifachen der Regelbedarfsstufe 1 zugrunde gelegt wird. 40 Prozent des Bemessungsbetrages ein Betrag in Höhe des 40fachen der Regelbedarfsstufe 1 zugrunde gelegt wird, 35 Prozent des Bemessungsbetrages ein Betrag in Höhe des 35fachen der Regelbedarfsstufe 1 zugrunde gelegt wird, 20 Prozent des Bemessungsbetrages ein Betrag in Höhe des 20fachen der Regelbedarfsstufe 1 zugrunde gelegt wird und 2 Prozent des Bemessungsbetrages ein Betrag in Höhe des zweifachen der Regelbedarfsstufe 1 zugrunde gelegt wird.
+5. bei der Ermittlung der Vermögensschonbeträge nach § 25f des Bundesversorgungsgesetzes in der am 31. Dezember 2023 geltenden Fassung an Stelle des Betrages von
+
+a) 40 Prozent des Bemessungsbetrages ein Betrag in Höhe des 40fachen der Regelbedarfsstufe 1 zugrunde gelegt wird,
+
+b) 35 Prozent des Bemessungsbetrages ein Betrag in Höhe des 35fachen der Regelbedarfsstufe 1 zugrunde gelegt wird,
+
+c) 20 Prozent des Bemessungsbetrages ein Betrag in Höhe des 20fachen der Regelbedarfsstufe 1 zugrunde gelegt wird und
+
+d) 2 Prozent des Bemessungsbetrages ein Betrag in Höhe des zweifachen der Regelbedarfsstufe 1 zugrunde gelegt wird.
 
 (4) Die Absätze 1 bis 3 gelten nicht, wenn die Leistungen nach Kapitel 1 bis 4 und 6 bis 22 erbracht werden können und diese für die Berechtigten mindestens gleichwertig sind.
 
@@ -2048,6 +2218,8 @@ Witwen und Witwer erhalten einen monatlichen Pflegeausgleich, wenn
 
 4. sie nicht einen monatlichen Betrag nach § 144 Absatz 1 erhalten, in dem eine Geldleistung nach § 144 Absatz 1 Satz 2 Nummer 12 enthalten ist.
 
+Der monatliche Pflegeausgleich beträgt für jedes Jahr der über zehn Jahre hinausgehenden Pflegezeit 23 Euro. Kalendermonate, in denen die Pflege nicht unentgeltlich geleistet wurde, werden dabei nicht mitgezählt. Die anzurechnende Gesamtpflegezeit wird auf volle Jahre aufgerundet.
+
 ### § 148 — Monatliche Entschädigungszahlung für Witwen und Witwer bei nicht schädigungsbedingtem Tod
 
 (1) Witwen und Witwer eines oder einer nicht schädigungsbedingt verstorbenen Geschädigten erhalten eine monatliche Entschädigungszahlung, wenn
@@ -2068,6 +2240,8 @@ Witwen und Witwer erhalten einen monatlichen Pflegeausgleich, wenn
 
 3. mindestens fünf Jahre Berufsschadensausgleich nach § 30 des Bundesversorgungsgesetzes
 
+hatte.
+
 (3) Die Voraussetzungen des Absatzes 1 Nummer 3 gelten auch als erfüllt, wenn der oder die Geschädigte nach dem 31. Dezember 2023 Anspruch auf
 
 1. eine Entschädigungszahlung eines Geschädigten mit einem Grad der Schädigungsfolgen von 100 nach § 83 Absatz 1 oder
@@ -2076,13 +2250,15 @@ Witwen und Witwer erhalten einen monatlichen Pflegeausgleich, wenn
 
 3. mindestens fünf Jahre Berufsschadensausgleich nach Kapitel 10
 
+hatte.
+
 (4) Der Anspruch auf die in Absatz 2 Nummer 1 und 2 und Absatz 3 Nummer 1 und 2 genannten Leistungen muss im Zeitpunkt des Todes des Geschädigten bestanden haben.
 
-(5) Die monatliche Entschädigungszahlung beträgt 543 Euro. Sie beträgt 813 Euro für Witwen und Witwer von Geschädigten mit einem Grad der Schädigungsfolgen von 100.
+(5) Die monatliche Entschädigungszahlung beträgt 566 Euro. Sie beträgt 847 Euro für Witwen und Witwer von Geschädigten mit einem Grad der Schädigungsfolgen von 100.
 
 (6) Berechtigte nach Absatz 1 erhalten auf Antrag eine Abfindung anstelle der monatlichen Entschädigungszahlung. Der Antrag ist innerhalb eines Jahres nach Bewilligung der Entschädigungszahlung zu stellen.
 
-(7) Die Abfindung beträgt 65 089 Euro bei einer monatlichen Entschädigungszahlung nach Absatz 5 Satz 1, 97 633 Euro bei einer monatlichen Entschädigungszahlung nach Absatz 5 Satz 2.
+(7) Die Abfindung beträgt 67 849 Euro bei einer monatlichen Entschädigungszahlung nach Absatz 5 Satz 1, 101 773 Euro bei einer monatlichen Entschädigungszahlung nach Absatz 5 Satz 2.
 
 (8) Auf die Abfindung sind bereits geleistete monatliche Entschädigungszahlungen anzurechnen. Mit der Zahlung der Abfindung sind alle Ansprüche auf die monatlichen Entschädigungszahlungen bei nicht schädigungsbedingtem Tod abgegolten.
 
@@ -2209,5 +2385,7 @@ Zur Begleitung der Umsetzung der Vorschriften zu Besitzständen treffen sich Bun
 2. der Praktikabilität der Abläufe bei der Umsetzung der Regelungen sowie
 
 3. dem Übergang vom Bundesversorgungsgesetz und dem Opferentschädigungsgesetz auf dieses Buch.
+
+Die Erkenntnisse sollen bei der Weiterentwicklung des Sozialen Entschädigungsrechts berücksichtigt werden.
 
 > (+++ § 158: Inkraft gem. Art. 60 Abs. 7 G v. 12.12.2019 I 2652 mWv 1.1.2024 +++)

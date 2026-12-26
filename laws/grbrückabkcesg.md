@@ -1,7 +1,4 @@
-# Gesetz zu dem Vertrag vom 13. Juli 1995
-zwischen der Bundesrepublik Deutschland und der
-Tschechischen Republik über den Bau einer Grenzbrücke
-an der gemeinsamen Staatsgrenze im Zuge der Europastraße E 49
+# Gesetz zu dem Vertrag vom 13. Juli 1995 zwischen der Bundesrepublik Deutschland und der Tschechischen Republik über den Bau einer Grenzbrücke an der gemeinsamen Staatsgrenze im Zuge der Europastraße E 49
 
 **Abkürzung:** GrBrückAbkCESG
 **Ausfertigungsdatum:** 1996-11-26

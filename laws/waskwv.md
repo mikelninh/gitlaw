@@ -32,6 +32,8 @@ Die steuerliche Begünstigung tritt nur ein, wenn der Baubeginn der Anlagen in d
 
 ### § 5 — Vermögensteuer und Aufbringungsumlage
 
+Die Vermögensteuer und die Aufbringungsumlage, die auf die steuerbegünstigten Anlagen entfallen, sind während der Bauzeit nicht zu entrichten. Sie ermäßigen sich ab dem Betriebsbeginn für die Dauer von zwanzig Jahren auf die Hälfte der gesetzlichen Beträge.
+
 ### § 6 — Gewerbesteuer
 
 (1) Die einheitlichen Gewerbesteuermeßbeträge, die auf die steuerbegünstigten Anlagen entfallen, ermäßigen sich ab dem Betriebsbeginn für die Dauer von zwanzig Jahren auf die Hälfte der gesetzlichen Beträge.
@@ -67,3 +69,5 @@ c) bei der Festsetzung der einheitlichen Gewerbesteuermeßbeträge für das Kale
 (3) § 8 in der im Bundesgesetzblatt Teil III, Gliederungsnummer 610-6-2, veröffentlichten bereinigten Fassung ist letztmals für Wirtschaftsjahre anzuwenden, die vor dem 1. Januar 1984 enden.
 
 ### Schlußformel
+
+Der Reichsminister der Finanzen

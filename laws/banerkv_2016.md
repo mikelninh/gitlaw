@@ -14,6 +14,8 @@ Das Bundesministerium für Wirtschaft und Energie verordnet auf Grund
 
 – des § 21 Absatz 2 des Elektromagnetische-Verträglichkeit-Gesetzes vom 14. Dezember 2016 (BGBl. I S. 2879)
 
+jeweils in Verbindung mit § 23 Absatz 2 des Bundesgebührengesetzes vom 7. August 2013 (BGBl. I S. 3154):
+
 ### Inhaltsübersicht
 
 ## Abschnitt 1: Allgemeine Vorschriften
@@ -22,9 +24,17 @@ Das Bundesministerium für Wirtschaft und Energie verordnet auf Grund
 
 Diese Verordnung regelt die Anforderungen und das Verfahren
 
-1. im Hinblick auf Funkanlagen für a)die Anerkennung von Konformitätsbewertungsstellen als notifizierte Stellen undb)die Anerkennung von Konformitätsbewertungsstellen für Drittstaaten nach den in Anlage 1 zu dieser Verordnung aufgeführten Abkommen zwischen der Europäischen Gemeinschaft und den genannten Drittstaaten sowie die Anerkennung von Konformitätsbewertungsstellen als notifizierte Stellen und die Anerkennung von Konformitätsbewertungsstellen für Drittstaaten nach den in Anlage 1 zu dieser Verordnung aufgeführten Abkommen zwischen der Europäischen Gemeinschaft und den genannten Drittstaaten sowie
+1. im Hinblick auf Funkanlagen für
 
-2. im Hinblick auf die elektromagnetische Verträglichkeit von Betriebsmitteln für a)die Anerkennung von Konformitätsbewertungsstellen als notifizierte Stellen undb)die Anerkennung von Konformitätsbewertungsstellen für Drittstaaten nach den in Anlage 2 zu dieser Verordnung aufgeführten Abkommen zwischen der Europäischen Gemeinschaft und den genannten Drittstaaten. die Anerkennung von Konformitätsbewertungsstellen als notifizierte Stellen und die Anerkennung von Konformitätsbewertungsstellen für Drittstaaten nach den in Anlage 2 zu dieser Verordnung aufgeführten Abkommen zwischen der Europäischen Gemeinschaft und den genannten Drittstaaten.
+a) die Anerkennung von Konformitätsbewertungsstellen als notifizierte Stellen und
+
+b) die Anerkennung von Konformitätsbewertungsstellen für Drittstaaten nach den in Anlage 1 zu dieser Verordnung aufgeführten Abkommen zwischen der Europäischen Gemeinschaft und den genannten Drittstaaten sowie
+
+2. im Hinblick auf die elektromagnetische Verträglichkeit von Betriebsmitteln für
+
+a) die Anerkennung von Konformitätsbewertungsstellen als notifizierte Stellen und
+
+b) die Anerkennung von Konformitätsbewertungsstellen für Drittstaaten nach den in Anlage 2 zu dieser Verordnung aufgeführten Abkommen zwischen der Europäischen Gemeinschaft und den genannten Drittstaaten.
 
 ### § 2 — Zuständige Behörde
 
@@ -58,9 +68,17 @@ Diese Verordnung regelt die Anforderungen und das Verfahren
 
 2. der Antragsteller muss in Deutschland seinen Hauptsitz haben.
 
+Es sind die Antragsunterlagen der Bundesnetzagentur zu verwenden.
+
 (2) Dem Antrag auf Notifizierung legt der Antragsteller Folgendes bei:
 
-1. eine Beschreibung a)der Konformitätsbewertungstätigkeiten,b)des Konformitätsmoduls oder der Konformitätsmodule undc)des Geräts für das oder der Funkanlage für die der Antragsteller Kompetenz beansprucht und der Konformitätsbewertungstätigkeiten, des Konformitätsmoduls oder der Konformitätsmodule und des Geräts für das oder der Funkanlage für die der Antragsteller Kompetenz beansprucht und
+1. eine Beschreibung
+
+a) der Konformitätsbewertungstätigkeiten,
+
+b) des Konformitätsmoduls oder der Konformitätsmodule und
+
+c) des Geräts für das oder der Funkanlage für die der Antragsteller Kompetenz beansprucht und
 
 2. wenn vorhanden, eine Akkreditierungsurkunde, die von der nationalen Akkreditierungsstelle ausgestellt wurde, und in der diese bescheinigt, dass der Antragsteller die Anforderungen des § 5 dieser Verordnung erfüllt.
 
@@ -74,7 +92,13 @@ Diese Verordnung regelt die Anforderungen und das Verfahren
 
 (1) Hat die Bundesnetzagentur festgestellt, dass der Antragsteller die Anforderungen des § 5 dieser Verordnung erfüllt, so erteilt sie diesem die Befugnis, Konformitätsbewertungen durchzuführen. Die Befugnis wird durch schriftlichen oder elektronischen Bescheid erteilt. Der Bescheid muss Folgendes enthalten:
 
-1. Vollständige Angaben zu a)den Konformitätsbewertungstätigkeiten,b)dem betreffenden Konformitätsbewertungsmodul oder den betreffenden Konformitätsbewertungsmodulen undc)dem betreffenden Gerät oder der betreffenden Funkanlage, den Konformitätsbewertungstätigkeiten, dem betreffenden Konformitätsbewertungsmodul oder den betreffenden Konformitätsbewertungsmodulen und dem betreffenden Gerät oder der betreffenden Funkanlage,
+1. Vollständige Angaben zu
+
+a) den Konformitätsbewertungstätigkeiten,
+
+b) dem betreffenden Konformitätsbewertungsmodul oder den betreffenden Konformitätsbewertungsmodulen und
+
+c) dem betreffenden Gerät oder der betreffenden Funkanlage,
 
 2. die Bestätigung, dass die Voraussetzungen des § 5 dieser Verordnung erfüllt sind und
 
@@ -120,7 +144,15 @@ Diese Verordnung regelt die Anforderungen und das Verfahren
 
 4. angemessene Instrumente, eine angemessene Qualitätsmanagementpolitik und geeignete Verfahren, bei denen zwischen den Aufgaben, die sie als notifizierte Stelle wahrnimmt und anderen Tätigkeiten unterschieden wird und
 
-5. Verfahren zur Durchführung der Bewertungstätigkeit, die Folgendes berücksichtigen: a)die Größe eines Unternehmens,b)die Branche, in der das Unternehmen tätig ist,c)die Struktur und den Grad an Komplexität der jeweiligen Geräte- oder Funkanlagentechnologie sowied)ob es sich bei dem Produktionsprozess um eine Massenfertigung oder Serienproduktion handelt. die Größe eines Unternehmens, die Branche, in der das Unternehmen tätig ist, die Struktur und den Grad an Komplexität der jeweiligen Geräte- oder Funkanlagentechnologie sowie ob es sich bei dem Produktionsprozess um eine Massenfertigung oder Serienproduktion handelt.
+5. Verfahren zur Durchführung der Bewertungstätigkeit, die Folgendes berücksichtigen:
+
+a) die Größe eines Unternehmens,
+
+b) die Branche, in der das Unternehmen tätig ist,
+
+c) die Struktur und den Grad an Komplexität der jeweiligen Geräte- oder Funkanlagentechnologie sowie
+
+d) ob es sich bei dem Produktionsprozess um eine Massenfertigung oder Serienproduktion handelt.
 
 (7) Die notifizierte Stelle stellt sicher, dass die Mitarbeiter, die für die Durchführung der Konformitätsbewertungstätigkeiten zuständig sind,
 
@@ -130,9 +162,17 @@ Diese Verordnung regelt die Anforderungen und das Verfahren
 
 (8) Die notifizierte Stelle stellt zudem sicher, dass
 
-1. wenn die Notifizierung nach der Richtlinie 2014/30/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die elektromagnetische Verträglichkeit (ABl. L 96 vom 29.3.2014, S. 79) erfolgt, die Mitarbeiter, die für die Durchführung der Konformitätsbewertungstätigkeiten zuständig sind, über Folgendes verfügen: a)angemessene Kenntnisse und Verständnis der grundlegenden Anforderungen nach Anhang I dieser Richtlinie, der anwendbaren harmonisierten Normen und der betreffenden Bestimmungen der Harmonisierungsrechtsvorschriften der Europäischen Union und ihrer Durchführungsvorschriften undb)die Fähigkeit zur Erstellung von Bescheinigungen, Protokollen und Berichten als Nachweis für die durchgeführten Konformitätsbewertungen nach Anhang III der Richtlinie 2014/30/EU, angemessene Kenntnisse und Verständnis der grundlegenden Anforderungen nach Anhang I dieser Richtlinie, der anwendbaren harmonisierten Normen und der betreffenden Bestimmungen der Harmonisierungsrechtsvorschriften der Europäischen Union und ihrer Durchführungsvorschriften und die Fähigkeit zur Erstellung von Bescheinigungen, Protokollen und Berichten als Nachweis für die durchgeführten Konformitätsbewertungen nach Anhang III der Richtlinie 2014/30/EU,
+1. wenn die Notifizierung nach der Richtlinie 2014/30/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die elektromagnetische Verträglichkeit (ABl. L 96 vom 29.3.2014, S. 79) erfolgt, die Mitarbeiter, die für die Durchführung der Konformitätsbewertungstätigkeiten zuständig sind, über Folgendes verfügen:
 
-2. wenn die Notifizierung nach der Richtlinie 2014/53/EU des Europäischen Parlaments und des Rates vom 16. April 2014 über die Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Bereitstellung von Funkanlagen auf dem Markt und zur Aufhebung der Richtlinie 1999/5/EG (ABl. L 153 vom 22.5.2014, S. 62) erfolgt, die Mitarbeiter, die für die Durchführung der Konformitätsbewertungstätigkeiten zuständig sind, über Folgendes verfügen: a)angemessene Kenntnisse und Verständnis der grundlegenden Anforderungen nach Artikel 3 dieser Richtlinie, der anwendbaren harmonisierten Normen und der betreffenden Bestimmungen der Harmonisierungsrechtsvorschriften der Europäischen Union und ihrer Durchführungsvorschriften undb)die Fähigkeit zur Erstellung von EU-Baumusterprüfbescheinigungen oder Zulassungen von Qualitätsmanagementsystemen, Protokollen und Berichten als Nachweis für die durchgeführten Konformitätsbewertungen nach Anhang III oder Anhang IV der Richtlinie 2014/53/EU. angemessene Kenntnisse und Verständnis der grundlegenden Anforderungen nach Artikel 3 dieser Richtlinie, der anwendbaren harmonisierten Normen und der betreffenden Bestimmungen der Harmonisierungsrechtsvorschriften der Europäischen Union und ihrer Durchführungsvorschriften und die Fähigkeit zur Erstellung von EU-Baumusterprüfbescheinigungen oder Zulassungen von Qualitätsmanagementsystemen, Protokollen und Berichten als Nachweis für die durchgeführten Konformitätsbewertungen nach Anhang III oder Anhang IV der Richtlinie 2014/53/EU.
+a) angemessene Kenntnisse und Verständnis der grundlegenden Anforderungen nach Anhang I dieser Richtlinie, der anwendbaren harmonisierten Normen und der betreffenden Bestimmungen der Harmonisierungsrechtsvorschriften der Europäischen Union und ihrer Durchführungsvorschriften und
+
+b) die Fähigkeit zur Erstellung von Bescheinigungen, Protokollen und Berichten als Nachweis für die durchgeführten Konformitätsbewertungen nach Anhang III der Richtlinie 2014/30/EU,
+
+2. wenn die Notifizierung nach der Richtlinie 2014/53/EU des Europäischen Parlaments und des Rates vom 16. April 2014 über die Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Bereitstellung von Funkanlagen auf dem Markt und zur Aufhebung der Richtlinie 1999/5/EG (ABl. L 153 vom 22.5.2014, S. 62) erfolgt, die Mitarbeiter, die für die Durchführung der Konformitätsbewertungstätigkeiten zuständig sind, über Folgendes verfügen:
+
+a) angemessene Kenntnisse und Verständnis der grundlegenden Anforderungen nach Artikel 3 dieser Richtlinie, der anwendbaren harmonisierten Normen und der betreffenden Bestimmungen der Harmonisierungsrechtsvorschriften der Europäischen Union und ihrer Durchführungsvorschriften und
+
+b) die Fähigkeit zur Erstellung von EU-Baumusterprüfbescheinigungen oder Zulassungen von Qualitätsmanagementsystemen, Protokollen und Berichten als Nachweis für die durchgeführten Konformitätsbewertungen nach Anhang III oder Anhang IV der Richtlinie 2014/53/EU.
 
 (9) Die notifizierte Stelle hat ihre Unparteilichkeit, die ihrer obersten Leitungsebene und die ihrer für die Konformitätsbewertung zuständigen Mitarbeiter sicherzustellen. Die Vergütung der obersten Leitungsebene und der für die Konformitätsbewertung zuständigen Mitarbeiter darf sich nicht nach der Anzahl der durchgeführten Konformitätsbewertungen oder nach deren Ergebnissen richten.
 
@@ -258,7 +298,9 @@ Mit der Anerkennung als notifizierte Stelle im Sinne des Gesetzes über die elek
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt die Anerkennungs-Verordnung vom 7. Juni 2002 (BGBl. I S. 1792), die zuletzt durch Artikel 460 der Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist, außer Kraft.
 
-### Anlage 1 — (zu § 11)
+### Anlage 1 — (zu § 11) Abkommen im Hinblick auf die Anerkennung von Konformitätsbewertungsstellen im Sektor Telekommunikation
+
+(Fundstelle: BGBl. I 2016, 83)
 
 Beschluss des Rates 98/508/EG vom 18. Juni 1998 über den Abschluss des Abkommens zwischen der Europäischen Gemeinschaft und Australien über die gegenseitige Anerkennung der Konformitätsbewertung, der Bescheinigungen und der Kennzeichnungen (ABl. L 229 vom 17.8.1998, S. 1), zuletzt geändert durch Beschluss des Rates 2012/837/EU (ABl. L 359 vom 29.12.2012, S. 1)
 
@@ -270,7 +312,9 @@ Beschluss des Rates 98/78/EG vom 22. Juni 1998 über den Abschluss des Abkommens
 
 Beschluss des Rates 2001/747/EG vom 27. September 2001 über den Abschluss des Abkommens zwischen der Europäischen Gemeinschaft und Japan über die gegenseitige Anerkennung (ABl. L 284 vom 29.10.2001, S. 1), zuletzt geändert durch Beschluss des Rates 2002/804/EG (ABl. L 278 vom 16.10.2002, S. 23)
 
-### Anlage 2 — (zu § 13)
+### Anlage 2 — (zu § 13) Abkommen im Hinblick auf die Anerkennung von Konformitätsbewertungsstellen im Sektor elektromagnetische Verträglichkeit
+
+(Fundstelle: BGBl. I 2016, 84)
 
 Beschluss des Rates 98/508/EG vom 18. Juni 1998 über den Abschluss des Abkommens zwischen der Europäischen Gemeinschaft und Australien über die gegenseitige Anerkennung der Konformitätsbewertung, der Bescheinigungen und der Kennzeichnungen (ABl. L 229 vom 17.8.1998, S. 1), zuletzt geändert durch Beschluss des Rates 2012/837/EU (ABl. L 359 vom 29.12.2012, S. 1)
 

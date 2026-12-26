@@ -24,6 +24,34 @@ Auf Grund des § 7 Abs. 1 und des § 12 des Energiewirtschaftsgesetzes in der im
 
 (1) Konzessionsabgaben dürfen nur in Centbeträge je gelieferter Kilowattstunde vereinbart werden.
 
+(2) Bei der Belieferung von Tarifkunden dürfen folgende Höchstbeträge je Kilowattstunde nicht überschritten werden:
+
+| 1. | a) | bei Strom, der im Rahmen eines Schwachlasttarifs nach § 9 der Bundestarifordnung Elektrizität oder der dem Schwachlasttarif entsprechenden Zone eines zeitvariablen Tarifs (Schwachlaststrom) geliefert wird, | 0,61 Cent, |
+| --- | --- | --- | --- |
+|  | b) | Bei Strom, der nicht als Schwachlaststrom geliefert wird, in Gemeinden |  |
+|  |  | bis 25.000 Einwohner | 1,32 Cent, |
+|  |  | bis 100.000 Einwohner | 1,59 Cent, |
+|  |  | bis 500.000 Einwohner | 1,99 Cent, |
+|  |  | über 500.000 Einwohner | 2,39 Cent, |
+| 2. | a) | bei Gas ausschließlich für Kochen und Warmwasser in Gemeinden |  |
+|  |  | bis 25.000 Einwohner | 0,51 Cent, |
+|  |  | bis 100.000 Einwohner | 0,61 Cent, |
+|  |  | bis 500.000 Einwohner | 0,77 Cent, |
+|  |  | über 500.000 Einwohner | 0,93 Cent, |
+|  | b) | bei sonstigen Tariflieferungen in Gemeinden |  |
+|  |  | bis 25.000 Einwohner | 0,22 Cent, |
+|  |  | bis 100.000 Einwohner | 0,27 Cent, |
+|  |  | bis 500.000 Einwohner | 0,33 Cent, |
+|  |  | über 500.000 Einwohner | 0,40 Cent. |
+
+Maßgeblich ist die jeweils vom statistischen Landesamt amtlich fortgeschriebene Einwohnerzahl.
+
+(3) Bei der Belieferung von Sondervertragskunden dürfen folgende Höchstbeträge je Kilowattstunde nicht überschritten werden:
+
+| 1. | bei Strom | 0,11 Cent, |
+| --- | --- | --- |
+| 2. | bei Gas | 0,03 Cent. |
+
 (4) Bei Strom dürfen Konzessionsabgaben für Lieferungen an Sondervertragskunden nicht vereinbart oder gezahlt werden, deren Durchschnittspreis im Kalenderjahr je Kilowattstunde unter dem Durchschnittserlös je Kilowattstunde aus der Lieferung von Strom an alle Sondervertragskunden liegt. Maßgeblich ist der in der amtlichen Statistik des Bundes jeweils für das vorletzte Kalenderjahr veröffentlichte Wert ohne Umsatzsteuer. Versorgungsunternehmen und Gemeinde können höhere Grenzpreise vereinbaren. Der Grenzpreisvergleich wird für die Liefermenge eines jeden Lieferanten an der jeweiligen Betriebsstätte oder Abnahmestelle unter Einschluß des Netznutzungsentgelts durchgeführt.
 
 (5) Bei Gas dürfen Konzessionsabgaben für Lieferungen an Sondervertragskunden nicht vereinbart oder gezahlt werden,
@@ -31,6 +59,8 @@ Auf Grund des § 7 Abs. 1 und des § 12 des Energiewirtschaftsgesetzes in der im
 1. die pro Jahr und Abnahmefall 5 Millionen Kilowattstunden übersteigen oder
 
 2. deren Durchschnittspreis im Kalenderjahr unter 1,50 Cent je Kilowattstunde liegt, wobei dieser Preis im Verhältnis der Durchschnittserlöse des Versorgungsunternehmens aus der Belieferung von Sondervertragskunden im Jahr 1989 und im jeweiligen Kalenderjahr zu verändern ist. Für nach dem 1. Januar 1992 abgeschlossene Verträge ist der Durchschnittserlös je Kilowattstunde aus den Lieferungen von Gas an alle Letztverbraucher zugrunde zu legen und entsprechend zu verändern; maßgeblich ist der in der amtlichen Statistik des Bundes für das Jahr des Vertragsabschlusses veröffentlichte Wert ohne Umsatzsteuer.
+
+Versorgungsunternehmen und Gemeinde können niedrigere Grenzmengen oder höhere Grenzpreise vereinbaren.
 
 (6) Liefern Dritte im Wege der Durchleitung Strom oder Gas an Letztverbraucher, so können im Verhältnis zwischen Netzbetreiber und Gemeinde für diese Lieferungen Konzessionsabgaben bis zu der Höhe vereinbart oder gezahlt werden, wie sie der Netzbetreiber in vergleichbaren Fällen für Lieferungen seines Unternehmens oder durch verbundene oder assoziierte Unternehmen in diesem Konzessionsgebiet zu zahlen hat. Diese Konzessionsabgaben können dem Durchleitungsentgelt hinzugerechnet werden. Macht der Dritte geltend, auf seine Lieferungen entfielen niedrigere Konzessionsabgaben als im Durchleitungsentgelt zugrunde gelegt, so kann er den Nachweis auch durch das Testat eines Wirtschaftsprüfers oder vereidigten Buchprüfers gegenüber dem Netzbetreiber erbringen.
 
@@ -47,6 +77,8 @@ Auf Grund des § 7 Abs. 1 und des § 12 des Energiewirtschaftsgesetzes in der im
 2. Vergütung notwendiger Kosten, die bei Bau- und Unterhaltungsmaßnahmen an öffentlichen Verkehrswegen der Gemeinden durch Versorgungsleitungen entstehen, die in oder über diesen Verkehrswegen verlegt sind,
 
 3. Verwaltungskostenbeiträge der Versorgungsunternehmen für Leistungen, die die Gemeinde auf Verlangen oder im Einvernehmen mit dem Versorgungsunternehmen zu seinem Vorteil erbringt.
+
+Für die Benutzung anderer als gemeindlicher öffentlicher Verkehrswege sowie für die Belieferung von Verteilerunternehmen und deren Eigenverbrauch dürfen ausschließlich die in Satz 1 Nr. 2 und 3 genannten Leistungen vereinbart oder gewährt werden.
 
 (2) Nicht vereinbart oder gewährt werden dürfen insbesondere
 

@@ -32,6 +32,8 @@ Das Züchten und das Halten von sowie das Arbeiten mit folgenden Schadorganismen
 
 2. Personen, die im Rahmen der amtlichen Anerkennung von Pflanzgut nach § 14 Absatz 1, § 17 Absatz 1 oder § 18 Absatz 1 der Pflanzkartoffelverordnung in der jeweils geltenden Fassung tätig sind,
 
+wenn sie über das Auftreten oder den Verdacht des Auftretens eines Schadorganismus nach § 1 Kenntnis erhalten.
+
 ### § 3 — Ausnahmen zu Versuchs- und Züchtungszwecken
 
 (1) Die zuständige Behörde kann auf Antrag im Einzelfall Ausnahmen von § 1 für wissenschaftliche Untersuchungen zur Biologie oder zu Bekämpfungsverfahren des Schadorganismus oder Versuche zur Bestimmung der Art, der Rasse, des Pathotyps oder der Virulenzgruppe der Schadorganismen sowie zur Prüfung von Kartoffeln auf Resistenz oder für Züchtungsvorhaben genehmigen, soweit hierdurch die Bekämpfung der Schadorganismen nach § 1 nicht beeinträchtigt wird und keine Gefahr einer Ausbreitung dieser Schadorganismen besteht.
@@ -45,6 +47,8 @@ Das Züchten und das Halten von sowie das Arbeiten mit folgenden Schadorganismen
 3. Art, Dauer, Ziel und Beschreibung des Vorhabens,
 
 4. Anschrift und Beschreibung der Lagerorte des Schadorganismus oder der befallenen Kartoffeln oder Kartoffelpflanzen sowie der Orte der Durchführung des Vorhabens.
+
+Dem Antrag ist ein Herkunftsnachweis für das Pflanzenmaterial oder den Schadorganismus beizufügen. Die zuständige Behörde kann weitere Angaben verlangen, soweit dies im Einzelfall zur Verhinderung der Ausbreitung des Schadorganismus erforderlich ist.
 
 (3) Die Genehmigung kann erteilt werden, wenn die Einhaltung der Anforderungen des Anhangs I der Richtlinie 2008/61/EG der Kommission vom 17. Juni 2008 mit den Bedingungen, unter denen bestimmte Pflanzen, Pflanzenerzeugnisse und andere Gegenstände gemäß den Anhängen I bis V der Richtlinie 2000/29/EG des Rates zu Versuchs-, Forschungs- und Züchtungszwecken in die Gemeinschaft oder bestimmte Schutzgebiete derselben eingeführt oder darin verbracht werden dürfen (ABl. L 158 vom 18.6.2008, S. 41) in der jeweils geltenden Fassung sichergestellt ist. Der Antragsteller ist verpflichtet, unverzüglich jede Änderung im Verlauf des im Antrag angegebenen Vorhabens oder jede Änderung des Zwecks anzuzeigen. Die Genehmigung kann, auch nachträglich, mit Auflagen verbunden werden. Sie kann eine Befreiung von den Anzeigepflichten nach § 2 enthalten, wenn der Antragsteller dies beantragt hat. Die Vorschriften der Pflanzenbeschauverordnung über die Einfuhr oder das Verbringen von Schadorganismen in die oder innerhalb der Europäischen Union bleiben unberührt.
 
@@ -93,6 +97,8 @@ Bei Befall mit Kartoffelkrebs haben der Verfügungsberechtigte und der Besitzer 
 3. als befallsfreie Fläche in das Verzeichnis nach § 10 eingetragen ist,
 
 4. durch eine befallsfreie Fläche des Verfügungsberechtigten mit einer Mindestbreite von 15 Metern (Abstandszone) von einer Fläche getrennt ist, die als Befallsfläche desselben Verfügungsberechtigten in das Verzeichnis nach § 10 eingetragen ist; dabei muss die Mindestbreite der Abstandszone über die gesamte Länge der Fläche eingehalten werden, Befallsfläche und Abstandszone müssen zusammen eine Mindestgröße von 0,5 Hektar haben.
+
+Die zuständige Behörde kann auf Antrag Abweichungen von der Mindestgröße nach Satz 1 Nummer 1 genehmigen, wenn besondere Arten von Pflanzgut erzeugt werden sollen. Die Abgrenzung einer Teilfläche einer einheitlich bewirtschafteten Fläche zur Erzeugung von Pflanzkartoffeln auch zum Zwecke des Nachbaus ist nicht zulässig, wenn bei amtlichen Untersuchungen nach § 8 oder amtlichen Erhebungen nach § 9 Befall mit Kartoffelzystennematoden an mehreren Stellen dieser einheitlich bewirtschafteten Fläche festgestellt worden ist, es sei denn, die Befallsstellen konzentrieren sich auf einen örtlich begrenzten Bereich der Fläche. Abweichend von Satz 1 Nummer 4 kann die zuständige Behörde unter Berücksichtigung des Ausmaßes des Befalls und des möglichen Verschleppungsrisikos eine andere Mindestbreite der Abstandszone festlegen.
 
 (2) Abweichend von Absatz 1 Satz 1 Nummer 2 kann der Anbau von Kartoffeln, die zur Erzeugung von Pflanzkartoffeln oder von Pflanzen nach Anhang I der Richtlinie 2007/33/EG, die zur Erzeugung von Pflanzen zum Anbau bestimmt sind, auch in einer Vegetationsperiode erfolgen, die nicht unmittelbar auf die amtliche Untersuchung folgt, wenn der Verfügungsberechtigte nachgewiesen hat, dass zum Zeitpunkt der amtlichen Untersuchung weder Kartoffeln noch andere in Anhang I Nummer 1 der Richtlinie 2007/33/EG genannte Wirtspflanzen vorhanden waren und seit der Untersuchung nicht angebaut worden sind. Sind zwischen der Untersuchung der Fläche und dem Anbau von Kartoffeln, die zur Erzeugung von Pflanzkartoffeln bestimmt sind oder Pflanzen nach Anhang I der Richtlinie 2007/33/EG, die zur Erzeugung von Pflanzen zum Anbau bestimmt sind, mehr als zwei Jahre vergangen, ist eine erneute Untersuchung nach Absatz 1 Satz 1 Nummer 2 notwendig.
 
@@ -176,6 +182,8 @@ Kartoffeln zur industriellen Verarbeitung, Größensortierung oder Abpackung dü
 
 2. von der zuständigen Behörde nach Satz 2 genehmigte Verfahren
 
+anwenden. Die zuständige Behörde kann andere als in Anlage 2 aufgeführte, geeignete Beseitigungsverfahren, die regionale und betriebliche Gegebenheiten berücksichtigen, genehmigen, wenn keine Gefahr der Ausbreitung oder Verschleppung der Schadorganismen besteht. Die bei der Anlieferung und Verarbeitung anfallenden Resterden dürfen nicht auf Flächen, auf denen Kartoffeln angebaut werden, aufgebracht werden.
+
 ### § 15 — Ausnahmen für Nachbau
 
 (1) Abweichend von § 7 Absatz 1 Nummer 1 bis 3 dürfen Kartoffeln zur Erzeugung von Pflanzkartoffeln zum Zwecke des Nachbaus ohne amtliche Untersuchung und Eintragung in das Verzeichnis nach § 10 angebaut werden, wenn ihr Anbau innerhalb desselben Betriebes und nur innerhalb eines Umkreises von 20 Kilometern um die Erzeugungsfläche der Pflanzkartoffeln zum Zwecke des Nachbaus erfolgt. Die nach Satz 1 erzeugten Pflanzkartoffeln dürfen nicht in Verkehr gebracht werden. Nachweise über die Erzeugung und Verwendung von Pflanzkartoffeln zum Zwecke des Nachbaus sind vom Erzeuger zu führen und auf Anforderung der zuständigen Behörde vorzulegen. Aufzuzeichnen sind Lage und Größe der Produktionsfläche der zum Nachbau bestimmten Pflanzkartoffeln, der Lagerort sowie die Anbaufläche auf der die zum Nachbau bestimmten Pflanzkartoffeln angepflanzt werden.
@@ -218,7 +226,9 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt 
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage 1 — (zu § 12)
+### Anlage 1 — (zu § 12) Geeignete Maßnahmen für das amtliche Bekämpfungsprogramm
+
+(Fundstelle: BGBl. I 2010, 1388)
 
 Geeignete Maßnahmen für das amtliche Bekämpfungsprogramm sind:
 
@@ -230,7 +240,9 @@ Geeignete Maßnahmen für das amtliche Bekämpfungsprogramm sind:
 
 4. andere geeignete Maßnahmen zur Reduzierung der Kartoffelzystennematodenpopulation. Diese Maßnahmen müssen von der zuständigen Behörde genehmigt werden.
 
-### Anlage 2 — (zu § 14)
+### Anlage 2 — (zu § 14) Anerkannte Behandlungs- oder Beseitigungsverfahren für Resterden aus der Kartoffelverarbeitung
+
+(Fundstelle: BGBl. I 2010, 1388)
 
 Anerkannte Behandlungs- oder Beseitigungsverfahren für Resterden aus der Kartoffelverarbeitung sind:
 

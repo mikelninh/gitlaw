@@ -2,11 +2,82 @@
 
 **Abkürzung:** ASG
 **Ausfertigungsdatum:** 1968-07-09
-**Stand:** Zuletzt geändert durch Art. 6 G v. 22.12.2025 I Nr. 345
+**Stand:** Zuletzt geändert durch Art. 13 G v. 22.12.2025 I Nr. 370
 
 ---
 
 ### Inhaltsübersicht
+
+| Erster Abschnitt: |  |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | Grundsätzliche Vorschriften |  |  |  |
+|  |  |  | Vorrang des freien Arbeitsvertrages | § 1 |
+|  |  |  | Maßnahmen der Sicherstellung von Arbeitsleistungen | § 2 |
+|  |  |  | Voraussetzungen für die Sicherstellung von Arbeitsleistungen | § 3 |
+|  |  |  | Anwendungsbereich | § 4 |
+|  |  |  | Befreiungen | § 5 |
+|  |  |  | Abgrenzung zum Wehrdienst und anderen Dienstleistungen | § 6 |
+| Zweiter Abschnitt: |  |  |  |  |
+|  | Beschränkung der Beendigung eines Arbeitsverhältnisses im Verteidigungsfall und in Spannungszeiten |  |  |  |
+|  |  |  | Zustimmungsbedürftigkeit der Beendigung eines Arbeitsverhältnisses | § 7 |
+|  |  |  | Ausnahmen von der Zustimmungsbedürftigkeit | § 8 |
+|  |  |  | Zustimmungsverfahren | § 9 |
+| Dritter Abschnitt: |  |  |  |  |
+|  | Verpflichtung in ein Arbeitsverhältnis im Verteidigungsfall und in Spannungszeiten |  |  |  |
+|  |  | 1. | Unterabschnitt: |  |
+|  |  |  | Verpflichtungsvorschriften |  |
+|  |  |  | Inhalt der Verpflichtung | § 10 |
+|  |  |  | Verpflichtungsbehörden | § 11 |
+|  |  |  | Grundsätze für die Verpflichtung | § 12 |
+|  |  |  | Verpflichtungsbescheid | § 13 |
+|  |  | 2. | Unterabschnitt: |  |
+|  |  |  | Rechtsstellung der verpflichteten Person |  |
+|  |  |  | Inhalt des durch Verpflichtung begründeten Arbeitsverhältnisses | § 14 |
+|  |  |  | Einfluß der Verpflichtung auf ein Arbeitsoder Vertragsverhältnis in der privaten Wirtschaft | § 15 |
+|  |  |  | Einfluß der Verpflichtung auf ein Dienstoder Arbeitsverhältnis im öffentlichen Dienst | § 16 |
+|  |  |  | Zahlung von Unterschiedsbeträgen und Ersatz für Vertreterkosten und laufende Betriebsausgaben | § 17 |
+|  |  | 3. | Unterabschnitt: |  |
+|  |  |  | Sozialversicherung, Arbeitslosenversicherung, Pflegeversicherung |  |
+|  |  |  | Allgemeines | § 18 |
+|  |  |  | Krankenversicherung | § 19 |
+|  |  |  | Unfallversicherung | § 20 |
+|  |  |  | Rentenversicherung; Versicherungsfreiheit und Zuständigkeit | § 21 |
+|  |  |  | Rentenversicherung; Entgelt und Beiträge . | § 22 |
+|  |  |  | Arbeitslosenversicherung | § 23 |
+|  |  |  | Pflegeversicherung | § 23a |
+| Vierter Abschnitt: |  |  |  |  |
+|  | Ergänzende Vorschriften |  |  |  |
+|  |  |  | Auskunftspflicht | § 24 |
+|  |  |  | Persönliche Vorstellung | § 25 |
+|  |  |  | Kosten des Verpflichtungs- und Zustimmungsverfahrens | § 26 |
+|  |  |  | Rechtsweg | § 27 |
+| Fünfter Abschnitt: |  |  |  |  |
+|  | Besondere Vorschriften |  |  |  |
+|  |  | 1. | Unterabschnitt: |  |
+|  |  |  | Freiwillig begründete Arbeitsverhältnisse |  |
+|  |  |  | Anwendung der §§ 14 bis 23 | § 28 |
+|  |  | 2. | Unterabschnitt: |  |
+|  |  |  | Ausbildungsveranstaltungen, Ausbildungsveranstaltungen | § 29 |
+|  |  |  | Bereithaltungsbescheid | § 30 |
+|  |  | 3. | Unterabschnitt: |  |
+|  |  |  | Sonderregelungen |  |
+|  |  |  | Zumutung von Gefahren | § 31 |
+| Sechster Abschnitt: |  |  |  |  |
+|  | Datenverarbeitung |  |  |  |
+|  |  |  | Datenübermittlung von den Meldebehörden | § 31a |
+|  |  |  | Datenübermittlung durch die Jobcenter; Verordnungsermächtigung | § 31b |
+|  |  |  | Zweck der Verarbeitung und Löschung der Daten | § 31c |
+| Siebter Abschnitt: |  |  |  |  |
+|  | Schlussvorschriften |  |  |  |
+|  |  |  | Verletzung von Sicherstellungsvorschriften | § 32 |
+|  |  |  | (weggefallen) | § 33 |
+|  |  |  | Koordinierung und Bedarfsdeckung | § 34 |
+|  |  |  | Weisungsrecht gegenüber der Bundesagentur für Arbeit | § 35 |
+|  |  |  | Begriffsbestimmung | § 36 |
+|  |  |  | Öffentlich-rechtliche Dienstverhältnisse | § 37 |
+|  |  |  | Rechtsverordnung | § 38 |
+|  |  |  | Einschränkung von Grundrechten | § 39 |
+|  |  |  | Inkrafttreten | § 40 |
 
 ### Eingangsformel
 
@@ -28,8 +99,7 @@ Für Zwecke der Verteidigung einschließlich des Schutzes der Zivilbevölkerung 
 
 3. eine Frau vom vollendeten achtzehnten bis zum vollendeten fünfundfünfzigsten Lebensjahr im zivilen Sanitäts- oder Heilwesen sowie in der ortsfesten militärischen Lazarettorganisation in ein Arbeitsverhältnis verpflichtet werden.
 
-### § 3 — Voraussetzungen für die Sicherstellung von
-Arbeitsleistungen
+### § 3 — Voraussetzungen für die Sicherstellung von Arbeitsleistungen
 
 Beschränkungen und Verpflichtungen nach § 2 sind im Verteidigungsfall zulässig. Beschränkungen und Verpflichtungen nach § 2 Nr. 1 und 2 sind außerdem nach Maßgabe des Artikels 12a Abs. 5 Satz 1 und Abs. 6 Satz 2 des Grundgesetzes zulässig. Die Verpflichtung zu Ausbildungsveranstaltungen (§ 29) ist auch zulässig, wenn die Voraussetzungen der Sätze 1 und 2 nicht gegeben sind.
 
@@ -66,6 +136,8 @@ Beschränkungen und Verpflichtungen nach § 2 sind im Verteidigungsfall zulässi
 9. bei der nach § 31b Abs. 1 des Luftverkehrsgesetzes beauftragten Flugsicherungsorganisation und, soweit die Flugsicherungsorganisationen hoheitliche Aufgaben betreffend den Luftraum über dem Hoheitsgebiet der Bundesrepublik Deutschland wahrnehmen, bei den nach § 31f Absatz 1, auch in Verbindung mit Absatz 2 Satz 2, des Luftverkehrsgesetzes oder durch internationale Vereinbarung beauftragten Flugsicherungsorganisationen,
 
 10. bei Betrieben, soweit sie Leistungen zur Sicherstellung der Funktionsfähigkeit oder der Sicherheit der Informationstechnik gegenüber Betrieben oder Dienststellen im Sinne der Nummern 1a bis 9 erbringen.
+
+Militärausrüstung im Sinne des Satzes 1 Nummer 1c ist jede Ausrüstung, die eigens zu militärischen Zwecken konzipiert oder für militärische Zwecke angepasst wird und zum Einsatz als Waffe, Munition oder Kriegsmaterial bestimmt ist.
 
 (2) Über Absatz 1 hinaus kann die Bundesregierung nach Eintritt der Voraussetzungen für die Sicherstellung von Arbeitsleistungen (§ 3) durch Rechtsverordnung bestimmen, daß Verpflichtungen und Beschränkungen auch in anderen Bereichen innerhalb des Anwendungsbereichs nach Artikel 12a Abs. 3, 4 und 6 des Grundgesetzes zulässig sind. Die Rechtsverordnung kann den Anwendungsbereich auch einschränken oder abgrenzen. Die Bundesregierung hat die Rechtsverordnung aufzuheben, wenn der Bundestag es verlangt.
 
@@ -107,12 +179,9 @@ Beschränkungen und Verpflichtungen nach § 2 sind im Verteidigungsfall zulässi
 
 Die Verpflichtung zum Dienst in den Streitkräften, in der Bundespolizei, in einem Zivilschutzverband und im Zivildienst geht einer Maßnahme zur Sicherstellung von Arbeitsleistungen nach § 2 vor. Die §§ 13 und 13a des Wehrpflichtgesetzes und die §§ 14 und 16 des Zivildienstgesetzes bleiben unberührt.
 
-## Zweiter Abschnitt: Beschränkung der Beendigung
-eines Arbeitsverhältnisses im Verteidigungsfall und in
-Spannungszeiten
+## Zweiter Abschnitt: Beschränkung der Beendigung eines Arbeitsverhältnisses im Verteidigungsfall und in Spannungszeiten
 
-### § 7 — Zustimmungsbedürftigkeit der Beendigung eines
-Arbeitsverhältnisses
+### § 7 — Zustimmungsbedürftigkeit der Beendigung eines Arbeitsverhältnisses
 
 (1) Arbeitnehmer und private Arbeitgeber im Anwendungsbereich des Gesetzes (§ 4) bedürfen nach Eintritt der Voraussetzungen für die Sicherstellung von Arbeitsleistungen (§ 3) für die Beendigung eines Arbeitsverhältnisses der Zustimmung der Agentur für Arbeit. Die Agentur für Arbeit hat der Beendigung zuzustimmen, sofern durch sie die Sicherstellung von Arbeitsleistungen nicht beeinträchtigt wird oder die Fortsetzung des Arbeitsverhältnisses unzumutbar ist. § 1 ist zu beachten.
 
@@ -174,17 +243,17 @@ Durch den Verpflichtungsbescheid (§ 13) wird ein Arbeitsverhältnis begründet.
 
 8. die voraussichtliche Dauer der Verpflichtung.
 
+Der Verpflichtungsbescheid muß außerdem einen Hinweis auf die Vorschriften zur wirtschaftlichen und sozialen Sicherung des Verpflichteten, eine Rechtsmittelbelehrung und eine Unterrichtung darüber enthalten, daß eine Zuwiderhandlung gegen die Verpflichtung als Ordnungswidrigkeit oder als Straftat geahndet werden kann.
+
 (2) Der Verpflichtungsbescheid kann Auflagen für den Arbeitgeber, insbesondere zum Schutz des Verpflichteten enthalten.
 
 (3) Der Verpflichtungsbescheid ist schriftlich zu erteilen und Arbeitnehmer und Arbeitgeber sowie dem bisherigen Arbeitgeber oder Dienstherrn und, bei in Heimarbeit Beschäftigten, dem bisherigen Auftraggeber (Zwischenmeister) zuzustellen, der sie mindestens ein Jahr ausschließlich oder überwiegend beschäftigt hat.
 
 (4) Bei Gefahr im Verzug kann die Verpflichtung auch mündlich oder fernmündlich ausgesprochen werden. Sie ist unverzüglich schriftlich zu bestätigen.
 
-## 2. Unterabschnitt: Rechtsstellung der
-verpflichteten Person
+## 2. Unterabschnitt: Rechtsstellung der verpflichteten Person
 
-### § 14 — Inhalt des durch Verpflichtung begründeten
-Arbeitsverhältnisses
+### § 14 — Inhalt des durch Verpflichtung begründeten Arbeitsverhältnisses
 
 (1) Die gegenseitigen Rechte und Pflichten aus dem Arbeitsverhältnis richten sich nach den Bedingungen, die im Betrieb, in der Dienststelle oder in entsprechenden Betrieben oder Dienststellen für Arbeitsleistungen vergleichbarer Art üblich sind; bei dem Arbeitgeber bestehende Regelungen über eine zusätzliche Alters- und Hinterbliebenenversorgung werden nicht angewendet. Der Arbeitgeber hat dem Arbeitnehmer die aus der An- und Abreise entstehenden notwendigen Aufwendungen einschließlich der Umzugskosten zu erstatten und ihm eine Trennungsentschädigung zu zahlen.
 
@@ -216,8 +285,7 @@ Arbeitsverhältnisses
 
 (5) (weggefallen)
 
-## 3. Unterabschnitt: Sozialversicherung,
-Arbeitslosenversicherung, Pflegeversicherung
+## 3. Unterabschnitt: Sozialversicherung, Arbeitslosenversicherung, Pflegeversicherung
 
 ### § 18 — Allgemeines
 
@@ -237,8 +305,7 @@ Personen, die in ein Arbeitsverhältnis verpflichtet werden, unterliegen der Ver
 
 (2) Erleidet jemand, dem sonst Unfallfürsorge nach beamtenrechtlichen Vorschriften oder Grundsätzen gewährleistet ist, während seiner Verpflichtung in ein Arbeitsverhältnis einen Versicherungsfall, gelten § 61 Abs. 1 und § 82 Abs. 4 des Siebten Buches Sozialgesetzbuch mit der Maßgabe, daß sich der Jahresarbeitsverdienst nach § 82 Abs. 1 und 2 des Siebten Buches Sozialgesetzbuch errechnet, wenn es für den Berechtigten günstiger ist.
 
-### § 21 — Rentenversicherung Versicherungsfreiheit und
-Zuständigkeit
+### § 21 — Rentenversicherung Versicherungsfreiheit und Zuständigkeit
 
 (1) In der gesetzlichen Rentenversicherung sind während der Verpflichtung in ein Arbeitsverhältnis auch versicherungsfrei
 
@@ -304,15 +371,13 @@ Das Verfahren vor der Agentur für Arbeit ist kostenfrei. Notwendige Auslagen, d
 
 (3) Absatz 2 gilt nicht für Rechtsstreitigkeiten über Leistungen nach § 17 dieses Gesetzes.
 
-## 1. Unterabschnitt: Freiwillig begründete
-Arbeitsverhältnisse
+## 1. Unterabschnitt: Freiwillig begründete Arbeitsverhältnisse
 
 ### § 28 — Anwendung der §§ 14 bis 23
 
 Wird nach Eintritt der Voraussetzungen für die Sicherstellung von Arbeitsleistungen (§ 3) im Anwendungsbereich des Gesetzes (§ 4) freiwillig ein Arbeitsverhältnis begründet, in das ein Wehrpflichtiger verpflichtet werden könnte, so kann die Agentur für Arbeit auf Antrag des Arbeitnehmers anordnen, daß die §§ 14 bis 23a anzuwenden sind. Dem Antrag soll, solange das bisherige Arbeitsverhältnis besteht, nicht entsprochen werden, wenn der bisherige Arbeitgeber widerspricht und die Anordnung für ihn eine unzumutbare Belastung zur Folge hätte. Für die Anordnung gelten die §§ 11 und 13 Abs. 3 und 4 sinngemäß.
 
-## 2. Unterabschnitt: Ausbildungsveranstaltungen
-Bereithaltungsbescheid
+## 2. Unterabschnitt: Ausbildungsveranstaltungen Bereithaltungsbescheid
 
 ### § 29 — Ausbildungsveranstaltungen
 
@@ -326,7 +391,19 @@ Bereithaltungsbescheid
 
 3. das Verfahren bei der Verpflichtung zur Teilnahme an Ausbildungsveranstaltungen regeln und
 
-4. die Rechte und Pflichten der Teilnehmer nach folgenden Grundsätzen regeln:a)dem Teilnehmer dürfen in seinem Dienst- oder Arbeitsverhältnis keine Nachteile entstehen, b)die Heranziehung von Versicherten der gesetzlichen Kranken- und Rentenversicherung sowie der Arbeitslosenversicherung und der sozialen Pflegeversicherung berührt das Versicherungsverhältnis nicht, c)dem Teilnehmer ist ein Anspruch auf Weiterzahlung des Arbeitsentgelts zu gewähren, wobei dem privaten Arbeitgeber das weitergezahlte Arbeitsentgelt einschließlich der vom Arbeitgeber zu tragenden Beiträge zur Sozial- und Arbeitslosenversicherung sowie zur sozialen Pflegeversicherung für einen Ausfall von mehr als zwei Stunden erstattet wird, d)dem Teilnehmer ist ein Ersatz des Verdienstausfalls zu gewähren, wobei ein Höchstbetrag festgesetzt werden kann, e)dem Teilnehmer sind die notwendigen Auslagen und Schäden an mitgebrachten Sachen zu ersetzen, f)während der Ausbildung ist der Schutz der gesetzlichen Unfallversicherung sicherzustellen. dem Teilnehmer dürfen in seinem Dienst- oder Arbeitsverhältnis keine Nachteile entstehen, die Heranziehung von Versicherten der gesetzlichen Kranken- und Rentenversicherung sowie der Arbeitslosenversicherung und der sozialen Pflegeversicherung berührt das Versicherungsverhältnis nicht, dem Teilnehmer ist ein Anspruch auf Weiterzahlung des Arbeitsentgelts zu gewähren, wobei dem privaten Arbeitgeber das weitergezahlte Arbeitsentgelt einschließlich der vom Arbeitgeber zu tragenden Beiträge zur Sozial- und Arbeitslosenversicherung sowie zur sozialen Pflegeversicherung für einen Ausfall von mehr als zwei Stunden erstattet wird, dem Teilnehmer ist ein Ersatz des Verdienstausfalls zu gewähren, wobei ein Höchstbetrag festgesetzt werden kann, dem Teilnehmer sind die notwendigen Auslagen und Schäden an mitgebrachten Sachen zu ersetzen, während der Ausbildung ist der Schutz der gesetzlichen Unfallversicherung sicherzustellen.
+4. die Rechte und Pflichten der Teilnehmer nach folgenden Grundsätzen regeln:
+
+a) dem Teilnehmer dürfen in seinem Dienst- oder Arbeitsverhältnis keine Nachteile entstehen,
+
+b) die Heranziehung von Versicherten der gesetzlichen Kranken- und Rentenversicherung sowie der Arbeitslosenversicherung und der sozialen Pflegeversicherung berührt das Versicherungsverhältnis nicht,
+
+c) dem Teilnehmer ist ein Anspruch auf Weiterzahlung des Arbeitsentgelts zu gewähren, wobei dem privaten Arbeitgeber das weitergezahlte Arbeitsentgelt einschließlich der vom Arbeitgeber zu tragenden Beiträge zur Sozial- und Arbeitslosenversicherung sowie zur sozialen Pflegeversicherung für einen Ausfall von mehr als zwei Stunden erstattet wird,
+
+d) dem Teilnehmer ist ein Ersatz des Verdienstausfalls zu gewähren, wobei ein Höchstbetrag festgesetzt werden kann,
+
+e) dem Teilnehmer sind die notwendigen Auslagen und Schäden an mitgebrachten Sachen zu ersetzen,
+
+f) während der Ausbildung ist der Schutz der gesetzlichen Unfallversicherung sicherzustellen.
 
 ### § 30 — Bereithaltungsbescheid
 
@@ -380,7 +457,11 @@ Die Jobcenter sind verpflichtet, im Verteidigungsfall oder nach Maßgabe von Art
 
 (1) Ordnungswidrig handelt, wer
 
-1. als Arbeitnehmer, der in ein Arbeitsverhältnis verpflichtet ist oder zur Beendigung seines Arbeitsverhältnisses der Zustimmung der Agentur für Arbeit bedarf, ohne anerkennenswerten Grunda)seine Arbeitsstelle verläßt oder ihr fernbleibt und vorsätzlich oder fahrlässig länger als drei volle Kalendertage abwesend ist oder b)sich beharrlich weigert, eine ihm aufgetragene und zumutbare Arbeit zu verrichten, die Zwecken der Verteidigung einschließlich des Schutzes der Zivilbevölkerung dient, seine Arbeitsstelle verläßt oder ihr fernbleibt und vorsätzlich oder fahrlässig länger als drei volle Kalendertage abwesend ist oder sich beharrlich weigert, eine ihm aufgetragene und zumutbare Arbeit zu verrichten, die Zwecken der Verteidigung einschließlich des Schutzes der Zivilbevölkerung dient,
+1. als Arbeitnehmer, der in ein Arbeitsverhältnis verpflichtet ist oder zur Beendigung seines Arbeitsverhältnisses der Zustimmung der Agentur für Arbeit bedarf, ohne anerkennenswerten Grund
+
+a) seine Arbeitsstelle verläßt oder ihr fernbleibt und vorsätzlich oder fahrlässig länger als drei volle Kalendertage abwesend ist oder
+
+b) sich beharrlich weigert, eine ihm aufgetragene und zumutbare Arbeit zu verrichten, die Zwecken der Verteidigung einschließlich des Schutzes der Zivilbevölkerung dient,
 
 2. als Arbeitgeber, der zur Beendigung eines Arbeitsverhältnisses der Zustimmung der Agentur für Arbeit bedarf, einen Arbeitnehmer zu einer Handlung nach Nummer 1 anleitet oder ihn dabei fördert.
 

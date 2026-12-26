@@ -1,6 +1,4 @@
-# Gesetz zu dem Abkommen vom 24. September 1997 zwischen der
-Bundesrepublik Deutschland und der Republik Slowenien über
-Soziale Sicherheit
+# Gesetz zu dem Abkommen vom 24. September 1997 zwischen der Bundesrepublik Deutschland und der Republik Slowenien über Soziale Sicherheit
 
 **Abkürzung:** SozSichAbkSVNG
 **Ausfertigungsdatum:** 1998-08-25
@@ -19,6 +17,8 @@ Den folgenden, in Laibach am 24. September 1997 unterzeichneten zwischenstaatlic
 1. Abkommen zwischen der Bundesrepublik Deutschland und der Republik Slowenien über Soziale Sicherheit,
 
 2. Vereinbarung zur Durchführung des Abkommens zwischen der Bundesrepublik Deutschland und der Republik Slowenien über Soziale Sicherheit.
+
+Das Abkommen und die Durchführungsvereinbarung werden nachstehend veröffentlicht.
 
 ### Art 2
 
@@ -49,6 +49,8 @@ Die Aufgaben der zuständigen Behörde nach
 - den Artikeln 4 und 6 des Abkommens vom 25. April 1973 zwischen der Bundesrepublik Deutschland und der Volksrepublik Polen über die Sozialversicherung von Arbeitnehmern, die in das Gebiet des anderen Staates vorübergehend entsandt werden (BGBl. 1974 II S. 925),
 
 - den Artikeln 7 und 11 des Abkommens vom 16. April 1984 zwischen der Bundesrepublik Deutschland und der Tunesischen Republik über Soziale Sicherheit (BGBl. 1986 II S. 582)
+
+werden vom Inkrafttreten dieses Gesetzes an auf die Deutsche Verbindungsstelle Krankenversicherung-Ausland, Bonn, übertragen.
 
 ### Art 5
 

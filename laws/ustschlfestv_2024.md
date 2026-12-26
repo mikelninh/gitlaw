@@ -2,7 +2,7 @@
 
 **Abkürzung:** UStSchlFestV 2024
 **Ausfertigungsdatum:** 2023-10-17
-**Stand:** Die V tritt gem. § 7 Abs. 2 mit Ablauf des 31.12.2026 außer Kraft
+**Hinweis:** Die V tritt gem. § 7 Abs. 2 mit Ablauf des 31.12.2026 außer Kraft
 
 ---
 
@@ -13,6 +13,24 @@ Auf Grund des § 5a Absatz 3 Satz 1 und des § 5c des Gemeindefinanzreformgesetz
 ### § 1 — Länderschlüsselzahlen
 
 Der Gemeindeanteil an der Umsatzsteuer verteilt sich nach § 5a Absatz 1 des Gemeindefinanzreformgesetzes auf die Länder nach folgenden Schlüsselzahlen:
+
+| Baden-Württemberg | 0,137704457 |
+| --- | --- |
+| Bayern | 0,170686895 |
+| Berlin | 0,042022533 |
+| Brandenburg | 0,019892527 |
+| Bremen | 0,011170930 |
+| Hamburg | 0,037425321 |
+| Hessen | 0,085265860 |
+| Mecklenburg-Vorpommern | 0,013890198 |
+| Niedersachsen | 0,085496664 |
+| Nordrhein-Westfalen | 0,233966237 |
+| Rheinland-Pfalz | 0,041101866 |
+| Saarland | 0,011515874 |
+| Sachsen | 0,041962866 |
+| Sachsen-Anhalt | 0,019440450 |
+| Schleswig-Holstein | 0,027981395 |
+| Thüringen | 0,020475927 |
 
 ### § 2 — Ermittlung der Gemeindeschlüsselzahlen
 

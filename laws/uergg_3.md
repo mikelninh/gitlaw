@@ -6,8 +6,7 @@
 
 ---
 
-## Erster Abschnitt: Verlegung des Sitzes von
-Kreditinstituten
+## Erster Abschnitt: Verlegung des Sitzes von Kreditinstituten
 
 ### § 1
 
@@ -33,8 +32,7 @@ Ist die Anerkennung als verlagertes Geldinstitut nach § 3 der Fünfunddreißigs
 
 ### (XXXX) §§ 4 bis 7 — (weggefallen)
 
-## Dritter Abschnitt: Änderung von Vorschriften des
-Umstellungsrechts
+## Dritter Abschnitt: Änderung von Vorschriften des Umstellungsrechts
 
 ### § 8
 

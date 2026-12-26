@@ -56,6 +56,8 @@
 
 2. diese Unterschiede nicht anderweitig, insbesondere durch Berufspraxis oder Weiterbildungsmaßnahmen, ausgeglichen wurden.
 
+Die Auferlegung einer Eignungsprüfung gilt als Entscheidung nach Absatz 1 Satz 3. Beabsichtigt das Deutsche Patent- und Markenamt, von der Auferlegung einer Eignungsprüfung abzusehen, so hat es zuvor eine Stellungnahme der Patentanwaltskammer einzuholen.
+
 (4) Das Deutsche Patent- und Markenamt hat die Auferlegung einer Eignungsprüfung zu begründen und der antragstellenden Person dabei mitzuteilen,
 
 1. welchem Qualifikationsniveau nach Artikel 11 der Richtlinie 2005/36/EG in der jeweils geltenden Fassung zum einen die von ihr erlangte Berufsqualifikation und zum anderen die nach § 5 Absatz 2 der Patentanwaltsordnung geforderte Berufsqualifikation entspricht und
@@ -164,6 +166,8 @@ Sofern für eine Entscheidung über die Zulassung zur Patentanwaltschaft nach §
 
 4. Bescheinigungen über das Bestehen und den Umfang einer Berufshaftpflichtversicherung
 
+erforderlich sind, genügen Bescheinigungen des Heimat- oder Herkunftsstaates, die den Anforderungen des Artikels 50 Absatz 1 in Verbindung mit Anhang VII Nummer 1 Buchstabe d bis f der Richtlinie 2005/36/EG in der jeweils geltenden Fassung entsprechen.
+
 > (+++ § 12: Zur Anwendung vgl. § 12 Abs. 2 +++)
 
 ### § 12 — Partieller Zugang zum Beruf des Patentanwalts
@@ -240,6 +244,8 @@ Der dienstleistende europäische Patentanwalt ist verpflichtet, eine Berufshaftp
 
 4. auf Antrag bei Streitigkeiten zwischen dienstleistenden europäischen Patentanwälten und ihrer Mandantschaft zu vermitteln; dies umfasst die Befugnis, Schlichtungsvorschläge zu unterbreiten.
 
+Der Vorstand kann die in Satz 2 Nummer 1, 3 und 4 bezeichneten Aufgaben einzelnen Mitgliedern des Vorstands übertragen.
+
 (2) § 49 Absatz 1, die §§ 50 und 69 Absatz 3 sowie die §§ 70, 70a, 144a, 148, 150a und 151 der Patentanwaltsordnung gelten entsprechend.
 
 (3) Die Patentanwaltskammer kann bei Zweifeln an der Rechtmäßigkeit der Niederlassung des dienstleistenden europäischen Patentanwalts oder daran, dass gegen ihn keine berufs- oder strafrechtlichen Sanktionen vorliegen, von den zuständigen Behörden des Niederlassungsstaates Informationen einholen.
@@ -301,6 +307,8 @@ Für öffentlich-rechtliche Streitigkeiten nach diesem Gesetz oder nach einer na
 2. strafrechtliche oder in Ordnungswidrigkeitenverfahren verhängte Sanktionen, die sich auf die Ausübung der patentanwaltlichen Tätigkeit auswirken können, und
 
 3. sonstige schwerwiegende Sachverhalte, die sich auf die Ausübung der patentanwaltlichen Tätigkeit auswirken können.
+
+Ist der Patentanwaltskammer nach § 94g der Patentanwaltsordnung eine gerichtliche Entscheidung übermittelt worden, hat sie den anderen Mitgliedstaaten binnen drei Tagen nach Rechtskraft der Entscheidung über das Binnenmarkt-Informationssystem der Europäischen Union die Angaben zur Identität des Patentanwalts und die Tatsache, dass er einen gefälschten Berufsqualifikationsnachweis verwendet hat, mitzuteilen.
 
 (2) Unverzüglich nach einer Mitteilung nach Absatz 1 hat eine Mitteilung nach § 8d Absatz 2 des Verwaltungsverfahrensgesetzes zu erfolgen. In ihr ist auf die zulässigen Rechtsbehelfe gegen die Entscheidung, die Mitteilung nach Absatz 1 zu veranlassen, hinzuweisen. Wird ein Rechtsbehelf gegen die Entscheidung eingelegt, ergänzt die Patentanwaltskammer die Mitteilung nach Absatz 1 um einen entsprechenden Hinweis.
 

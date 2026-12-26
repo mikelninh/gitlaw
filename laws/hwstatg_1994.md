@@ -16,6 +16,8 @@
 
 2. Zählungen.
 
+(3) (weggefallen)
+
 ### § 2 — Erhebungseinheiten
 
 Erhebungseinheiten sind selbständige Betriebe und Unternehmen
@@ -23,6 +25,8 @@ Erhebungseinheiten sind selbständige Betriebe und Unternehmen
 1. des zulassungspflichtigen Handwerks nach Anlage A und
 
 2. des zulassungsfreien Handwerks nach Anlage B Abschnitt 1
+
+der Handwerksordnung.
 
 ### § 3 — Vierteljährliche Erhebung
 

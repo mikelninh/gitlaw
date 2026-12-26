@@ -8,6 +8,28 @@
 
 ### Inhaltsübersicht
 
+|  | Abschnitt 1 |
+| --- | --- |
+| Allgemeine Schutzbestimmungen |  |
+| § 1 | Anzeigepflichten |
+| § 2 | Überwachung |
+| § 3 | Befallsverdacht |
+| § 4 | Befallsfeststellung |
+| § 5 | Abgrenzung und Aufhebung der Sicherheitszone |
+| § 6 | Schutzmaßnahmen in der Sicherheitszone |
+| § 7 | Züchtungs- und Haltungsverbot |
+|  | Abschnitt 2 |
+| Besondere Schutzbestimmungen bei Befall |  |
+| § 8 | Verwendung und Behandlung bei Befall an Kartoffeln |
+| § 9 | Verwendung und Behandlung bei Befall an Tomatenpflanzen |
+| § 10 | Verbote und Beschränkungen bei Befall mit der Bakteriellen Ringfäule |
+| § 11 | Verbote und Beschränkungen bei Befall mit der Schleimkrankheit an Kartoffeln |
+| § 12 | Verbote und Beschränkungen bei Befall mit der Schleimkrankheit an Tomatenpflanzen |
+|  | Abschnitt 3 |
+| Ausnahmen, Ordnungswidrigkeiten |  |
+| § 13 | Ausnahmen zu Versuchs- und Züchtungszwecken |
+| § 14 | Ordnungswidrigkeiten |
+
 ## Abschnitt 1: Allgemeine Schutzbestimmungen
 
 ### § 1 — Anzeigepflichten
@@ -17,6 +39,8 @@
 1. der Bakteriellen Ringfäule der Kartoffel (Bakterielle Ringfäule) (Schadorganismus: Clavibacter michiganensis (Smith) Smith et al. ssp. sepedonicus (Spieck. et Kotth.) Davis et al.) oder
 
 2. der Schleimkrankheit (Schadorganismus: Ralstonia solanacearum (Smith) Yabuuchi et al.) an Kartoffeln, Tomatenpflanzen oder anderen Wirtspflanzen
+
+unter Angabe des Standortes der Pflanzen oder des Lagerortes der Kartoffeln unverzüglich der zuständigen Behörde anzuzeigen.
 
 (2) Anzeigepflichtig sind
 
@@ -29,6 +53,8 @@
 1. mit Kartoffeln Kenntnis über das Auftreten oder den Verdacht des Auftretens der Bakteriellen Ringfäule oder der Schleimkrankheit oder
 
 2. mit Tomatenpflanzen Kenntnis über das Auftreten oder den Verdacht des Auftretens der Schleimkrankheit
+
+erhält, hat dies unverzüglich der zuständigen Behörde anzuzeigen. Zur unverzüglichen Anzeige sind auch öffentliche oder private Untersuchungsstellen, die Untersuchungen an Kartoffeln durchführen, sowie Personen verpflichtet, die im Rahmen der amtlichen Anerkennung von Pflanzgut auf Grund des § 14 Abs. 1, § 17 Abs. 1 oder § 18 Abs. 1 der Pflanzkartoffelverordnung in der jeweils geltenden Fassung tätig sind, wenn sie über das Auftreten oder den Verdacht des Auftretens eines Schadorganismus nach Absatz 1 Kenntnis erhalten.
 
 (4) Die Vorschriften dieser Verordnung gelten nicht für Früchte und Samen von Tomatenpflanzen.
 
@@ -52,6 +78,8 @@
 
 3. der Abwässer, die aus Anlagen zur Verarbeitung oder Verpackung von Kartoffeln oder Tomatenpflanzen stammen und zur Beregnung oder Bewässerung bei der Erzeugung von Kartoffeln oder Tomatenpflanzen verwendet werden,
 
+durch. Sie kann auch Abwässer, die aus Anlagen zur Verarbeitung oder Verpackung von Kartoffeln stammen und zur Beregnung oder Bewässerung bei der Erzeugung von Kartoffeln verwendet werden, auf die Bakterielle Ringfäule untersuchen.
+
 (5) Die zuständige Behörde kann auch anderes Material, insbesondere Kultursubstrat, Erde oder feste Abfälle industrieller Verarbeitungs- und Verpackungsanlagen in die Untersuchungen nach Absatz 4 einbeziehen.
 
 ### § 3 — Befallsverdacht
@@ -62,11 +90,19 @@
 
 2. wenn der Verdacht des Befalls mit der Schleimkrankheit an Tomatenpflanzen festgestellt wird.
 
+Die zuständige Behörde kann bei Sendungen oder Partien von Maßnahmen absehen, wenn sie festgestellt hat, dass keine Gefahr der Verschleppung der Bakteriellen Ringfäule oder der Schleimkrankheit besteht.
+
 (2) Der Verdacht des Befalls
 
 1. mit der Bakteriellen Ringfäule liegt vor, wenn Kartoffeln sichtbare Anzeichen der Krankheit zeigen oder der Immunfluoreszenztest nach Anhang I der Richtlinie 93/85/EWG oder ein anderer geeigneter Test,
 
-2. mit der Schleimkrankheit liegt vor, wenna)Kartoffeln sichtbare Anzeichen der Krankheit zeigen und ein Schnelltest nach Anhang II Abschnitt I Nr. 1 und Abschnitt II Nr. 2 oder ein Schnelltest nach Anhang II Abschnitt I Nr. 2 und Abschnitt III der Richtlinie 98/57/EG oderb)Tomatenpflanzen sichtbare Anzeichen zeigen und ein Schnelltest nach Anhang II Abschnitt I Nr. 1 und Abschnitt II Nr. 2 der Richtlinie 98/57/EG Kartoffeln sichtbare Anzeichen der Krankheit zeigen und ein Schnelltest nach Anhang II Abschnitt I Nr. 1 und Abschnitt II Nr. 2 oder ein Schnelltest nach Anhang II Abschnitt I Nr. 2 und Abschnitt III der Richtlinie 98/57/EG oder Tomatenpflanzen sichtbare Anzeichen zeigen und ein Schnelltest nach Anhang II Abschnitt I Nr. 1 und Abschnitt II Nr. 2 der Richtlinie 98/57/EG zu einem positiven Ergebnis führen.
+2. mit der Schleimkrankheit liegt vor, wenn
+
+a) Kartoffeln sichtbare Anzeichen der Krankheit zeigen und ein Schnelltest nach Anhang II Abschnitt I Nr. 1 und Abschnitt II Nr. 2 oder ein Schnelltest nach Anhang II Abschnitt I Nr. 2 und Abschnitt III der Richtlinie 98/57/EG oder
+
+b) Tomatenpflanzen sichtbare Anzeichen zeigen und ein Schnelltest nach Anhang II Abschnitt I Nr. 1 und Abschnitt II Nr. 2 der Richtlinie 98/57/EG
+
+zu einem positiven Ergebnis führen.
 
 (3) Die zuständige Behörde prüft den Verdacht, indem sie
 
@@ -76,19 +112,31 @@
 
 3. bei der Schleimkrankheit an Tomatenpflanzen und anderen Wirtspflanzen das in Anhang II Abschnitt I Nr. 1 und 3, Abschnitt II und Abschnitt III Punkt 2 der Richtlinie 98/57/EG
 
+vorgesehene Verfahren durchführt. Liegen bei der Schleimkrankheit Anhaltspunkte für mögliche andere Infektionsquellen vor, untersucht die zuständige Behörde zumindest Wasser- und Bodenproben nach dem Verfahren in Anhang II Abschnitte IV und V der Richtlinie 98/57/EG.
+
 (4) Die Laborproben sind nach den Untersuchungen
 
 1. auf die Bakterielle Ringfäule entsprechend den Maßgaben des Anhangs II der Richtlinie 93/85/EWG und
 
 2. auf die Schleimkrankheit entsprechend den Maßgaben des Anhangs III der Richtlinie 98/57/EG
 
+aufzubewahren.
+
 ### § 4 — Befallsfeststellung
 
 (1) Die zuständige Behörde stellt fest
 
-1. im Falle der Bakteriellen Ringfäulea)den Befall undb)unter Berücksichtigung insbesondere des Anhangs III Nr. 1 der Richtlinie 93/85/EWG den wahrscheinlichen Befall oder den Befall und unter Berücksichtigung insbesondere des Anhangs III Nr. 1 der Richtlinie 93/85/EWG den wahrscheinlichen Befall oder
+1. im Falle der Bakteriellen Ringfäule
 
-2. im Falle der Schleimkrankheita)den Befall undb)unter Berücksichtigung insbesondere des Anhangs V Nr. 1 der Richtlinie 98/57/EG den wahrscheinlichen Befall. den Befall und unter Berücksichtigung insbesondere des Anhangs V Nr. 1 der Richtlinie 98/57/EG den wahrscheinlichen Befall.
+a) den Befall und
+
+b) unter Berücksichtigung insbesondere des Anhangs III Nr. 1 der Richtlinie 93/85/EWG den wahrscheinlichen Befall oder
+
+2. im Falle der Schleimkrankheit
+
+a) den Befall und
+
+b) unter Berücksichtigung insbesondere des Anhangs V Nr. 1 der Richtlinie 98/57/EG den wahrscheinlichen Befall.
 
 (2) Eine Anbaufläche, ein Lager, eine Lagereinheit, eine Sendung oder eine Partie gelten als befallen, wenn an mindestens einer Kartoffelpflanze oder Kartoffelknolle Befall mit der Bakteriellen Ringfäule oder der Schleimkrankheit oder an mindestens einer Tomatenpflanze der Befall mit der Schleimkrankheit festgestellt worden ist. Bei der Schleimkrankheit gelten auch andere Wirtspflanzen des Schadorganismus als befallen oder Oberflächengewässer als belastet, wenn an den Pflanzen oder im Oberflächengewässer der Schadorganismus festgestellt worden ist.
 
@@ -102,9 +150,17 @@
 
 (2) Die Sicherheitszone umfasst
 
-1. im Falle der Bakteriellen Ringfäule insbesonderea)Betriebe, Lager oder Lagereinheiten, bei denen Befall nach § 4 Abs. 1 Nr. 1 Buchstabe a oder wahrscheinlicher Befall nach § 4 Abs. 1 Nr. 1 Buchstabe b festgestellt worden ist, und b)unter Berücksichtigung des Anhangs III Nr. 2 der Richtlinie 93/85/EWG ein Gebiet, in dem sich der Schadorganismus nach der Produktionsplanung und den Produktionsbedingungen in diesem Gebiet verbreiten könnte, Betriebe, Lager oder Lagereinheiten, bei denen Befall nach § 4 Abs. 1 Nr. 1 Buchstabe a oder wahrscheinlicher Befall nach § 4 Abs. 1 Nr. 1 Buchstabe b festgestellt worden ist, und unter Berücksichtigung des Anhangs III Nr. 2 der Richtlinie 93/85/EWG ein Gebiet, in dem sich der Schadorganismus nach der Produktionsplanung und den Produktionsbedingungen in diesem Gebiet verbreiten könnte,
+1. im Falle der Bakteriellen Ringfäule insbesondere
 
-2. im Falle der Schleimkrankheit insbesonderea)Betriebe, Lager oder Lagereinheiten, bei denen Befall nach § 4 Abs. 1 Nr. 2 Buchstabe a oder wahrscheinlicher Befall nach § 4 Abs. 1 Nr. 2 Buchstabe b festgestellt worden ist, und b)unter Berücksichtigung des Anhangs V Nr. 2 der Richtlinie 98/57/EG ein Gebiet, in dem sich der Schadorganismus nach der Produktionsplanung und den Produktionsbedingungen in diesem Gebiet verbreiten könnte. Betriebe, Lager oder Lagereinheiten, bei denen Befall nach § 4 Abs. 1 Nr. 2 Buchstabe a oder wahrscheinlicher Befall nach § 4 Abs. 1 Nr. 2 Buchstabe b festgestellt worden ist, und unter Berücksichtigung des Anhangs V Nr. 2 der Richtlinie 98/57/EG ein Gebiet, in dem sich der Schadorganismus nach der Produktionsplanung und den Produktionsbedingungen in diesem Gebiet verbreiten könnte.
+a) Betriebe, Lager oder Lagereinheiten, bei denen Befall nach § 4 Abs. 1 Nr. 1 Buchstabe a oder wahrscheinlicher Befall nach § 4 Abs. 1 Nr. 1 Buchstabe b festgestellt worden ist, und
+
+b) unter Berücksichtigung des Anhangs III Nr. 2 der Richtlinie 93/85/EWG ein Gebiet, in dem sich der Schadorganismus nach der Produktionsplanung und den Produktionsbedingungen in diesem Gebiet verbreiten könnte,
+
+2. im Falle der Schleimkrankheit insbesondere
+
+a) Betriebe, Lager oder Lagereinheiten, bei denen Befall nach § 4 Abs. 1 Nr. 2 Buchstabe a oder wahrscheinlicher Befall nach § 4 Abs. 1 Nr. 2 Buchstabe b festgestellt worden ist, und
+
+b) unter Berücksichtigung des Anhangs V Nr. 2 der Richtlinie 98/57/EG ein Gebiet, in dem sich der Schadorganismus nach der Produktionsplanung und den Produktionsbedingungen in diesem Gebiet verbreiten könnte.
 
 (3) Die zuständige Behörde hebt die Sicherheitszone auf, wenn bei der Bakteriellen Ringfäule oder der Schleimkrankheit an Kartoffeln oder an Tomatenpflanzen seit dem letzten Auftreten der Krankheit drei Jahre vergangen sind.
 
@@ -118,6 +174,8 @@
 
 3. Maschinen oder Lagerräume, die mit Kartoffeln in Berührung gekommen sind, unmittelbar nach dieser Berührung nur nach Reinigung und Desinfektion verwendet werden.
 
+Satz 3 Nr. 2 gilt nicht, wenn zwischen den Arbeitsgängen für Pflanzkartoffeln und für Speise- und Wirtschaftskartoffeln Reinigungs- und Desinfektionsmaßnahmen durchgeführt worden sind.
+
 (2) In der Sicherheitszone dürfen bei der Schleimkrankheit Kartoffeln nur unter Verwendung amtlich anerkannten oder unter amtlicher Überwachung erzeugten Pflanzguts angebaut werden. Pflanzkartoffeln, die an Produktionsorten erzeugt worden sind, die nach § 4 Abs. 1 Nr. 1 Buchstabe b als wahrscheinlich befallen gelten, dürfen nur dann verwendet werden, wenn sie nach dem in Anhang II der Richtlinie 98/57/EG vorgesehenen Verfahren von der zuständigen Behörde untersucht worden sind. Bei der Schleimkrankheit dürfen in der Sicherheitszone außerdem
 
 1. Kartoffeln nicht mit Pflanzmaschinen der Stechgreifer-Art und nicht geschnitten gepflanzt werden,
@@ -126,6 +184,8 @@
 
 3. Maschinen oder Lagerräume, die mit Kartoffeln in Berührung gekommen sind, unmittelbar nach dieser Berührung nur nach Reinigung und Desinfektion verwendet werden.
 
+Satz 3 Nr. 2 gilt nicht, wenn zwischen den Arbeitsgängen für Pflanzkartoffeln und für Speise- und Wirtschaftskartoffeln Reinigungs- und Desinfektionsmaßnahmen durchgeführt worden sind.
+
 (3) Bei der Schleimkrankheit an Tomatenpflanzen dürfen in der Sicherheitszone nur Tomatenpflanzen aus Samen, die den Anforderungen von Anhang IV Teil A Kapitel II in Verbindung mit Anhang V Teil A Kapitel I oder Anhang IV Teil A Kapitel I in Verbindung mit Anhang V Teil B Kapitel I der Richtlinie 2000/29/EG des Rates vom 8. Mai 2000 über Maßnahmen zum Schutz der Gemeinschaft gegen die Einschleppung und Ausbreitung von Schadorganismen der Pflanzen und Pflanzenerzeugnisse (ABl. EG Nr. L 169 S. 1), zuletzt geändert durch die Richtlinie 2006/35/EG der Kommission vom 24. März 2006 (ABl. EU Nr. L 88 S. 9), entsprechen, verwendet werden. Tomatenpflanzen aus vegetativer Vermehrung dürfen verwendet werden, wenn das Saatgut der zur Vermehrung genutzten Tomatenpflanzen unter amtlicher Kontrolle angebaut wurde. Maschinen oder Lagerräume, die mit Tomatenpflanzen in Berührung gekommen sind, dürfen unmittelbar nach dieser Berührung nur nach Reinigung und Desinfektion verwendet werden.
 
 (4) Die zuständige Behörde kann für die Sicherheitszone darüber hinaus alle zur Bekämpfung der Schadorganismen nach § 1 Abs. 1 erforderlichen Anordnungen treffen, insbesondere bestimmte Verfahren des Pflanzenschutzes vorschreiben oder verbieten. Sie überwacht
@@ -133,6 +193,8 @@
 1. bei der Bakteriellen Ringfäule die Betriebe, die Kartoffeln und
 
 2. bei der Schleimkrankheit die Betriebe, die Kartoffeln oder Tomatenpflanzen
+
+erzeugen, befördern oder lagern und Betriebe, die Maschinen für die Erzeugung von Kartoffeln, bei der Schleimkrankheit auch die Betriebe, die Maschinen für die Erzeugung von Tomatenpflanzen an andere zur Verfügung stellen. Satz 2 gilt auch für Betriebe, die außerhalb der Sicherheitszone liegen und die Maschinen an Betriebe innerhalb der Sicherheitszone zur Verfügung stellen. Sie führt im Rahmen der Überwachung in der Sicherheitszone systematische Erhebungen nach § 2 Abs. 1 Nr. 1 durch.
 
 (5) Stellt die zuständige Behörde in Oberflächengewässern den Befall mit der Schleimkrankheit fest, so führt sie in der Sicherheitszone jährliche Untersuchungen des Oberflächengewässers und an geeigneten Wirtspflanzen aus der Familie der Nachtschattengewächse, insbesondere an Pflanzen des Bittersüßen Nachtschattens (Solanum dulcamara) durch, soweit diese in dem Oberflächengewässer vorkommen. In diesen Fällen überwacht sie Bewässerungs- und Beregnungsmaßnahmen und die Entsorgung der Abwässer aus Anlagen zur Verarbeitung oder Verpackung von Kartoffeln oder Tomatenpflanzen. Sie kann Bewässerungs- und Beregnungsmaßnahmen und die Entsorgung der Abwässer aus Anlagen zur Verarbeitung oder Verpackung von Kartoffeln oder Tomatenpflanzen, außer Früchte und Samen, verbieten oder beschränken, sofern dies zur Abwehr der Gefahr einer Verschleppung der Schleimkrankheit erforderlich ist.
 
@@ -158,6 +220,8 @@ Das Züchten und das Halten der Schadorganismen nach § 1 Abs. 1 sowie das Arbei
 
 3. andere Pflanzenteile, deren wahrscheinlicher Befall mit der Schleimkrankheit festgestellt worden ist, unverzüglich so zu beseitigen oder zu verwenden, dass keine Gefahr der Verschleppung des jeweiligen Schadorganismus entsteht.
 
+Die Pflicht zur Vernichtung oder Behandlung nach Nummer 2 endet, wenn keine Gefahr einer Übertragung des Erregers der Bakteriellen Ringfäule mehr besteht, spätestens aber wenn seit der tatsächlichen oder möglichen Berührung mit Kartoffeln einer befallenen Anbaufläche, einer befallenen Lagereinheit oder eines befallenen Teils einer Sendung zwölf Monate verstrichen sind.
+
 (2) Verwendungen von Kartoffeln nach Absatz 1 Nr. 1 sind die Verfütterung gedämpfter Knollen sowie die Verarbeitung, wenn die Lieferung auf direktem Wege an einen Betrieb erfolgt, der über Reinigungs- und Desinfektionsmöglichkeiten sowie über Anlagen zur Behandlung der Abfälle verfügt, die gewährleisten, dass der Schadorganismus nicht verschleppt werden kann. Die Transportmittel, mit denen die Belieferung des Verarbeitungsbetriebes mit befallenen Kartoffeln erfolgt ist, sind vor einer erneuten Verwendung zu reinigen und zu desinfizieren. Werden Kartoffeln, die mit der Bakteriellen Ringfäule befallen sind, nach Satz 1 verarbeitet, so hat der Betriebsleiter des Verarbeitungsbetriebes nach den in Anhang V der Richtlinie 93/85/EWG aufgeführten Verfahren die bei der Verarbeitung befallener Kartoffeln anfallenden Abfälle unverzüglich zu entsorgen und die anfallenden Abwässer unverzüglich zu behandeln. Werden Kartoffeln, die mit der Schleimkrankheit befallen sind, nach Satz 1 verarbeitet, so hat der Betriebsleiter des Verarbeitungsbetriebes nach den in Anhang VII der Richtlinie 98/57/EG aufgeführten Verfahren die bei der Verarbeitung befallener Kartoffeln anfallenden Abfälle unverzüglich zu entsorgen und die anfallenden Abwässer unverzüglich zu behandeln. Kartoffelknollen, deren wahrscheinlicher Befall festgestellt worden ist, dürfen auch als Speise- oder Wirtschaftskartoffeln in Verpackungen zur unmittelbaren Abgabe an den Endverbraucher in Verkehr gebracht werden.
 
 (3) Die zuständige Behörde kann zu den Absätzen 1 und 2 nähere Anordnungen treffen, soweit dies zur Bekämpfung des jeweiligen Schadorganismus erforderlich ist.
@@ -171,6 +235,8 @@ Das Züchten und das Halten der Schadorganismen nach § 1 Abs. 1 sowie das Arbei
 2. Sachen, die mit Tomatenpflanzen einer befallenen Anbaufläche, einer befallenen Gewächshauseinheit oder eines befallenen Teils einer Sendung oder mit Tomatenpflanzen, deren wahrscheinlicher Befall nach § 4 Abs. 1 Nr. 2 Buchstabe b festgestellt worden ist, tatsächlich oder möglicherweise in Berührung gekommen sind, unverzüglich zu vernichten oder nur so zu behandeln, dass der Erreger der Schleimkrankheit vernichtet wird, bevor sie mit anderen Tomatenpflanzen oder anderen Wirtspflanzen in Berührung kommen,
 
 3. andere Pflanzenteile, deren Befall oder wahrscheinlicher Befall mit der Schleimkrankheit festgestellt worden ist, unverzüglich so zu beseitigen oder zu verwenden, dass keine Gefahr der Verschleppung des Schadorganismus besteht.
+
+Die Pflicht zur Vernichtung oder Behandlung nach Nummer 2 endet, wenn seit der tatsächlichen oder möglichen Berührung mit Kartoffeln einer befallenen Anbaufläche, einer befallenen Lagereinheit oder eines befallenen Teils einer Sendung zwölf Monate verstrichen sind.
 
 (2) Die Verwendung von Tomatenpflanzen nach Absatz 1 Nr. 1 ist auch die Verarbeitung, wenn die Lieferung auf direktem Weg an einen Betrieb erfolgt, der über Reinigungs- und Desinfektionsmöglichkeiten sowie über Anlagen zur Behandlung der Abfälle verfügt, die gewährleisten, dass der Schadorganismus nicht verschleppt werden kann. Die Transportmittel, mit denen die Belieferung des Verarbeitungsbetriebes mit befallenen Tomaten erfolgt ist, sind vor einer erneuten Verwendung zu reinigen und zu desinfizieren. Werden Tomatenpflanzen, die mit der Schleimkrankheit befallen sind, nach Satz 1 verarbeitet, so hat der Betriebsleiter des Verarbeitungsbetriebes nach den in Anhang VII der Richtlinie 98/57/EG aufgeführten Verfahren die bei der Verarbeitung befallener Pflanzen anfallenden Abfälle unverzüglich zu entsorgen und die anfallenden Abwässer unverzüglich zu behandeln.
 
@@ -192,6 +258,8 @@ Das Züchten und das Halten der Schadorganismen nach § 1 Abs. 1 sowie das Arbei
 
 3. im dritten Jahr, das der Befallsfeststellung folgt, dürfen außerdem unter Verwendung von Pflanzkartoffeln, die aus amtlich anerkanntem Pflanzgut erzeugt und nach dem in § 2 Abs. 2 vorgesehenen Verfahren amtlich untersucht wurden, Kartoffeln erzeugt werden.
 
+Durchwuchs und Wirtspflanzen einschließlich Unkräuter aus der Familie der Nachtschattengewächse sind in den ersten drei Anbaujahren, die der Befallsfeststellung folgen, zu beseitigen. Die zuständige Behörde führt in drei Anbaujahren Untersuchungen der auf diesen Flächen geernteten Kartoffeln nach Anhang I der Richtlinie 93/85/EWG durch.
+
 (5) Wird Befall bei Kartoffeln festgestellt, dürfen unmittelbar nach der Befallsfeststellung und nach dem ersten Anbaujahr auf dem Produktionsort alle für die Kartoffelerzeugung eingesetzten Maschinen und Lagerräume jeweils nur nach Reinigung und Desinfektion, die mindestens einmal jährlich durchzuführen sind, verwendet werden.
 
 (6) Wird der Befall bei Kartoffeln festgestellt, die in einem Nährsubstrat erzeugt werden, sind die Kartoffeln und das Nährsubstrat vom Betriebsinhaber zu beseitigen. Die erneute Kartoffelerzeugung in einem Nährsubstrat bedarf der Genehmigung durch die zuständige Behörde. Die Genehmigung wird auf Antrag erteilt, wenn die Maßnahmen nach § 8 Abs. 1 Nr. 2 durchgeführt worden sind und nur amtlich anerkanntes Pflanzgut oder aus untersuchter Herkunft stammende Miniknollen oder Meristempflanzen verwendet werden.
@@ -201,6 +269,8 @@ Das Züchten und das Halten der Schadorganismen nach § 1 Abs. 1 sowie das Arbei
 1. die Kartoffelerzeugung in Betriebsteilen erfolgt, die deutlich voneinander getrennt sind, oder
 
 2. die Kartoffeln nicht im Betrieb erzeugt und deutlich getrennt von den übrigen Kartoffeln gelagert worden sind.
+
+Sie kann hierzu alle zur Bekämpfung des Schadorganismus und zur Vermeidung seiner Verschleppung erforderlichen Anordnungen treffen. Sie kann insbesondere anordnen, Aufzeichnungen über Herkunft und Verwendung der in den Betriebsteilen erzeugten Partien sowie über die produktionstechnischen Maßnahmen und durchgeführten Reinigungs- und Desinfektionsmaßnahmen in den Betriebsteilen zu führen. Die Aufzeichnungen sind mindestens 3 Jahre aufzubewahren. Eine deutliche Trennung der Betriebsteile liegt insbesondere vor, wenn keine klonale Verbundenheit der im Betrieb vorhandenen Kartoffeln besteht sowie Anbau, Behandlung und Lagerung der Kartoffeln getrennt in den Betriebsteilen erfolgen. Die zuständige Behörde überwacht die Betriebsteile und untersucht die in den Betriebsteilen erzeugten Kartoffeln.
 
 ### § 11 — Verbote und Beschränkungen bei Befall mit der Schleimkrankheit
 
@@ -216,15 +286,31 @@ Das Züchten und das Halten der Schadorganismen nach § 1 Abs. 1 sowie das Arbei
 
 (4) Auf den anderen Anbauflächen des befallenen Produktionsortes dürfen, soweit die zuständige Behörde festgestellt hat, dass keine Gefahr von Durchwuchs und anderen Wirtspflanzen besteht, unter folgenden Voraussetzungen Kartoffeln und Tomatenpflanzen angebaut werden:
 
-1. Kartoffelna)in dem Anbaujahr, das der Befallsfeststellung folgt, dürfen nur unter Verwendung amtlich anerkannten Pflanzguts Speise- und Wirtschaftskartoffeln erzeugt werden,b)im zweiten Jahr, das der Befallsfeststellung folgt, dürfen unter Verwendung amtlich anerkannten Pflanzguts Pflanzkartoffeln erzeugt werden,c)im dritten Jahr, das der Befallsfeststellung folgt, dürfen außerdem unter Verwendung von Pflanzkartoffeln, die aus amtlich anerkanntem Pflanzgut erzeugt und nach dem in § 2 Abs. 2 vorgesehenen Verfahren von der zuständigen Behörde untersucht wurden, Kartoffeln erzeugt werden; in dem Anbaujahr, das der Befallsfeststellung folgt, dürfen nur unter Verwendung amtlich anerkannten Pflanzguts Speise- und Wirtschaftskartoffeln erzeugt werden, im zweiten Jahr, das der Befallsfeststellung folgt, dürfen unter Verwendung amtlich anerkannten Pflanzguts Pflanzkartoffeln erzeugt werden, im dritten Jahr, das der Befallsfeststellung folgt, dürfen außerdem unter Verwendung von Pflanzkartoffeln, die aus amtlich anerkanntem Pflanzgut erzeugt und nach dem in § 2 Abs. 2 vorgesehenen Verfahren von der zuständigen Behörde untersucht wurden, Kartoffeln erzeugt werden;
+1. Kartoffeln
 
-2. Tomatenpflanzena)im Jahr, das der Befallsfeststellung folgt, dürfen nur unter Verwendung von Tomatenpflanzen, die aus Samen erzeugt wurden, die den Anforderungen von Anhang IV Teil A Kapitel II in Verbindung mit Anhang V Teil A Kapitel I oder Anhang IV Teil A Kapitel I in Verbindung mit Anhang V Teil B Kapitel I der Richtlinie 2000/29/EG entsprechen, Tomatenfrüchte erzeugt werden,b)im zweiten Jahr, das der Befallsfeststellung folgt, dürfen unter Verwendung von Tomatenpflanzen, die aus Samen erzeugt wurden, die den Anforderungen von Anhang IV Teil A Kapitel II in Verbindung mit Anhang V Teil A Kapitel I oder Anhang IV Teil A Kapitel I in Verbindung mit Anhang V Teil B Kapitel I der Richtlinie 2000/29/EG entsprechen, Tomatenpflanzen und Tomatenfrüchte erzeugt werden; verwendet werden dürfen auch Tomatenpflanzen aus vegetativer Vermehrung, wenn die zur Vermehrung verwendeten Tomatenpflanzen aus Saatgut erzeugt wurden, das unter Kontrolle der zuständigen Behörde in anderen als in Absatz 1 genannten Produktionsorten erzeugt wurde,c)im dritten Jahr, das der Befallsfeststellung folgt, dürfen unter Verwendung von Tomatenpflanzen aus Samen, die den Anforderungen von Anhang IV Teil A Kapitel II in Verbindung mit Anhang V Teil A Kapitel I oder Anhang IV Teil A Kapitel I in Verbindung mit Anhang V Teil B Kapitel I der Richtlinie 2000/29/EG entsprechen, oder unter Verwendung von Tomatenpflanzen, die unter amtlicher Kontrolle aus solchen Pflanzen erzeugt wurden, Tomatenpflanzen oder Tomatenfrüchte erzeugt werden. im Jahr, das der Befallsfeststellung folgt, dürfen nur unter Verwendung von Tomatenpflanzen, die aus Samen erzeugt wurden, die den Anforderungen von Anhang IV Teil A Kapitel II in Verbindung mit Anhang V Teil A Kapitel I oder Anhang IV Teil A Kapitel I in Verbindung mit Anhang V Teil B Kapitel I der Richtlinie 2000/29/EG entsprechen, Tomatenfrüchte erzeugt werden, im zweiten Jahr, das der Befallsfeststellung folgt, dürfen unter Verwendung von Tomatenpflanzen, die aus Samen erzeugt wurden, die den Anforderungen von Anhang IV Teil A Kapitel II in Verbindung mit Anhang V Teil A Kapitel I oder Anhang IV Teil A Kapitel I in Verbindung mit Anhang V Teil B Kapitel I der Richtlinie 2000/29/EG entsprechen, Tomatenpflanzen und Tomatenfrüchte erzeugt werden; verwendet werden dürfen auch Tomatenpflanzen aus vegetativer Vermehrung, wenn die zur Vermehrung verwendeten Tomatenpflanzen aus Saatgut erzeugt wurden, das unter Kontrolle der zuständigen Behörde in anderen als in Absatz 1 genannten Produktionsorten erzeugt wurde, im dritten Jahr, das der Befallsfeststellung folgt, dürfen unter Verwendung von Tomatenpflanzen aus Samen, die den Anforderungen von Anhang IV Teil A Kapitel II in Verbindung mit Anhang V Teil A Kapitel I oder Anhang IV Teil A Kapitel I in Verbindung mit Anhang V Teil B Kapitel I der Richtlinie 2000/29/EG entsprechen, oder unter Verwendung von Tomatenpflanzen, die unter amtlicher Kontrolle aus solchen Pflanzen erzeugt wurden, Tomatenpflanzen oder Tomatenfrüchte erzeugt werden.
+a) in dem Anbaujahr, das der Befallsfeststellung folgt, dürfen nur unter Verwendung amtlich anerkannten Pflanzguts Speise- und Wirtschaftskartoffeln erzeugt werden,
+
+b) im zweiten Jahr, das der Befallsfeststellung folgt, dürfen unter Verwendung amtlich anerkannten Pflanzguts Pflanzkartoffeln erzeugt werden,
+
+c) im dritten Jahr, das der Befallsfeststellung folgt, dürfen außerdem unter Verwendung von Pflanzkartoffeln, die aus amtlich anerkanntem Pflanzgut erzeugt und nach dem in § 2 Abs. 2 vorgesehenen Verfahren von der zuständigen Behörde untersucht wurden, Kartoffeln erzeugt werden;
+
+2. Tomatenpflanzen
+
+a) im Jahr, das der Befallsfeststellung folgt, dürfen nur unter Verwendung von Tomatenpflanzen, die aus Samen erzeugt wurden, die den Anforderungen von Anhang IV Teil A Kapitel II in Verbindung mit Anhang V Teil A Kapitel I oder Anhang IV Teil A Kapitel I in Verbindung mit Anhang V Teil B Kapitel I der Richtlinie 2000/29/EG entsprechen, Tomatenfrüchte erzeugt werden,
+
+b) im zweiten Jahr, das der Befallsfeststellung folgt, dürfen unter Verwendung von Tomatenpflanzen, die aus Samen erzeugt wurden, die den Anforderungen von Anhang IV Teil A Kapitel II in Verbindung mit Anhang V Teil A Kapitel I oder Anhang IV Teil A Kapitel I in Verbindung mit Anhang V Teil B Kapitel I der Richtlinie 2000/29/EG entsprechen, Tomatenpflanzen und Tomatenfrüchte erzeugt werden; verwendet werden dürfen auch Tomatenpflanzen aus vegetativer Vermehrung, wenn die zur Vermehrung verwendeten Tomatenpflanzen aus Saatgut erzeugt wurden, das unter Kontrolle der zuständigen Behörde in anderen als in Absatz 1 genannten Produktionsorten erzeugt wurde,
+
+c) im dritten Jahr, das der Befallsfeststellung folgt, dürfen unter Verwendung von Tomatenpflanzen aus Samen, die den Anforderungen von Anhang IV Teil A Kapitel II in Verbindung mit Anhang V Teil A Kapitel I oder Anhang IV Teil A Kapitel I in Verbindung mit Anhang V Teil B Kapitel I der Richtlinie 2000/29/EG entsprechen, oder unter Verwendung von Tomatenpflanzen, die unter amtlicher Kontrolle aus solchen Pflanzen erzeugt wurden, Tomatenpflanzen oder Tomatenfrüchte erzeugt werden.
+
+Durchwuchs und Wirtspflanzen einschließlich Unkräuter aus der Familie der Nachtschattengewächse sind in den ersten drei Anbaujahren, die der Befallsfeststellung folgen, zu beseitigen. Die zuständige Behörde führt in den drei Anbaujahren Untersuchungen der geernteten Kartoffeln auf diesen Flächen nach dem in Anhang II der Richtlinie 98/57/EG vorgesehenen Verfahren durch.
 
 (5) Wird Befall bei Kartoffeln oder Tomatenpflanzen festgestellt, dürfen unmittelbar nach der Befallsfeststellung und nach dem ersten Anbaujahr auf dem Produktionsort
 
 1. alle für die Kartoffel- oder Tomatenerzeugung eingesetzten Maschinen oder Lagerräume jeweils nur nach Reinigung und Desinfektion, die mindestens einmal jährlich durchzuführen sind, verwendet werden,
 
 2. vorgesehene Bewässerungs- und Beregnungsmaßnahmen aus Oberflächengewässern nur mit Genehmigung der zuständigen Behörde durchgeführt werden.
+
+Die zuständige Behörde kann die Genehmigung nach Satz 1 Nr. 2 mit Auflagen versehen.
 
 (6) Wird der Befall an Kartoffeln oder Tomatenpflanzen festgestellt, die in einem Nährsubstrat erzeugt werden, sind die Kartoffeln, Tomatenpflanzen und das Nährsubstrat vom Besitzer so zu beseitigen, dass keine Gefahr einer Verschleppung des Schadorganismus besteht. Die erneute Erzeugung von Kartoffeln oder Tomaten in einem Nährsubstrat bedarf der Genehmigung durch die zuständige Behörde. Die Genehmigung wird auf Antrag erteilt, wenn
 
@@ -258,6 +344,8 @@ Das Züchten und das Halten der Schadorganismen nach § 1 Abs. 1 sowie das Arbei
 
 5. Anschrift und Beschreibung der Lagerorte und der Orte der Durchführung des Vorhabens.
 
+Dem Antrag ist ein geeigneter Herkunftsnachweis für das Pflanzenmaterial oder den Schadorganismus beizufügen. Die zuständige Behörde kann weitere Angaben verlangen, soweit dies im Einzelfall zur Verhinderung der Ausbreitung des Schadorganismus erforderlich ist.
+
 (3) Die Genehmigung kann erteilt werden, wenn die Einhaltung der Anforderungen des Anhanges I der Richtlinie 95/44/EG der Kommission vom 26. Juli 1995 mit den Bedingungen, unter denen bestimmte Pflanzen, Pflanzenerzeugnisse und andere Gegenstände gemäß den Anhängen I bis V der Richtlinie 77/93/EWG des Rates zu Versuchs-, Forschungs- und Züchtungszwecken in die Gemeinschaft oder bestimmte Schutzgebiete derselben eingeführt oder darin verbracht werden dürfen (ABl. EG Nr. L 184 S. 34), in der jeweils geltenden Fassung sichergestellt ist. Der Antragsteller ist verpflichtet, unverzüglich jede Änderung im Verlauf des im Antrag angegebenen Vorhabens oder jede Änderung des Zwecks anzuzeigen. Die Genehmigung kann, auch nachträglich, mit Auflagen verbunden werden. Sie kann eine Befreiung von den Anzeigepflichten nach § 1 enthalten, wenn der Antragsteller dies beantragt hat. Die Vorschriften des § 14a der Pflanzenbeschauverordnung bleiben unberührt.
 
 ### § 14 — Ordnungswidrigkeiten
@@ -276,9 +364,17 @@ Ordnungswidrig im Sinne des § 68 Absatz 1 Nummer 3 Buchstabe a des Pflanzenschu
 
 4. entgegen § 7 einen Schadorganismus züchtet, hält oder mit ihm arbeitet,
 
-5. entgegen § 8 Abs. 1 Satz 1 Nr. 1 oder § 9 Abs. 1 Satz 1 Nr. 1a)Kartoffeln oder Tomatenpflanzen nicht oder nicht rechtzeitig vernichtet oderb)Kartoffeln oder Tomatenpflanzen verwendet oder behandelt, Kartoffeln oder Tomatenpflanzen nicht oder nicht rechtzeitig vernichtet oder Kartoffeln oder Tomatenpflanzen verwendet oder behandelt,
+5. entgegen § 8 Abs. 1 Satz 1 Nr. 1 oder § 9 Abs. 1 Satz 1 Nr. 1
 
-6. entgegen § 8 Abs. 1 Satz 1 Nr. 2 oder § 9 Abs. 1 Satz 1 Nr. 2a)Sachen nicht oder nicht rechtzeitig vernichtet oderb)Sachen behandelt, Sachen nicht oder nicht rechtzeitig vernichtet oder Sachen behandelt,
+a) Kartoffeln oder Tomatenpflanzen nicht oder nicht rechtzeitig vernichtet oder
+
+b) Kartoffeln oder Tomatenpflanzen verwendet oder behandelt,
+
+6. entgegen § 8 Abs. 1 Satz 1 Nr. 2 oder § 9 Abs. 1 Satz 1 Nr. 2
+
+a) Sachen nicht oder nicht rechtzeitig vernichtet oder
+
+b) Sachen behandelt,
 
 7. entgegen § 8 Abs. 1 Nr. 3 oder § 9 Abs. 1 Satz 1 Nr. 3 Pflanzenteile nicht, nicht richtig oder nicht rechtzeitig beseitigt und nicht, nicht richtig oder nicht rechtzeitig verwendet,
 

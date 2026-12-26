@@ -3,6 +3,7 @@
 **Abkürzung:** BImSchV 11 2004
 **Ausfertigungsdatum:** 2004-04-29
 **Stand:** Neugefasst durch Bek. v. 5.3.2007 I 289
+**Status:** Seit 2026-11-25 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

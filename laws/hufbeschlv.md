@@ -11,17 +11,55 @@ Auf Grund des § 8 Abs. 1 des Hufbeschlaggesetzes vom 19. April 2006 (BGBl. I S.
 
 ### Inhaltsübersicht
 
+| Abschnitt 1 |  |
+| --- | --- |
+| Staatliche Anerkennung |  |
+| § 1 | Staatlich anerkannter Hufbeschlagschmied/Staatlich anerkannte Hufbeschlagschmiedin |
+| § 2 | Staatlich anerkannter Hufbeschlaglehrschmied/Staatlich anerkannte Hufbeschlaglehrschmiedin |
+| § 3 | Staatlich anerkannte Hufbeschlagschule |
+| Abschnitt 2 |  |
+| Ausbildung und Prüfung zum Hufbeschlagschmied/zur Hufbeschlagschmiedin und erforderliche Lehrgänge |  |
+| § 4 | Ziel der Prüfung |
+| § 5 | Zulassung zur Prüfung |
+| § 6 | Einführungslehrgang |
+| § 7 | Praktische Tätigkeit |
+| § 8 | Vorbereitungslehrgang |
+| § 9 | Prüfungsteile |
+| § 10 | Praktischer Teil der Prüfung |
+| § 11 | Theoretischer Teil der Prüfung |
+| § 12 | Prüfungsausschuss |
+| § 13 | Prüfungsverfahren |
+| § 14 | Bewerten und Bestehen der Prüfung |
+| § 15 | Wiederholung der Prüfung |
+| Abschnitt 3 |  |
+| Prüfung zum Hufbeschlaglehrschmied/zur Hufbeschlaglehrschmiedin |  |
+| § 16 | Ziel der Prüfung |
+| § 17 | Zulassung zur Prüfung |
+| § 18 | Prüfung |
+| § 19 | Prüfungsausschuss |
+| § 20 | Prüfungsverfahren |
+| § 21 | Bewerten und Bestehen der Prüfung |
+| § 22 | Wiederholung der Prüfung |
+| Abschnitt 4 |  |
+| Schlussvorschriften |  |
+| § 23 | Übergangsvorschriften |
+| § 24 | Inkrafttreten |
+| Anlage 1 (zu § 1 Abs. 1) |  |
+| Anlage 2 (zu § 2 Abs. 1) |  |
+| Anlage 3 (zu § 3) |  |
+| Anlage 4 (zu § 14 Abs. 1 und § 21 Abs. 1) |  |
+| Anlage 5 (zu § 14 Abs. 4) |  |
+| Anlage 6 (zu § 21 Abs. 4) |  |
+
 ## Abschnitt 1: Staatliche Anerkennung
 
-### § 1 — Staatlich anerkannter Hufbeschlagschmied/Staatlich anerkannte
-Hufbeschlagschmiedin
+### § 1 — Staatlich anerkannter Hufbeschlagschmied/Staatlich anerkannte Hufbeschlagschmiedin
 
 (1) Als Hufbeschlagschmied/Hufbeschlagschmiedin ist durch die nach Landesrecht zuständige Behörde anzuerkennen, wer durch Vorlage der entsprechenden Unterlagen die Erfüllung der Voraussetzungen des § 4 Abs. 1 des Hufbeschlaggesetzes nachweist. Der Nachweis der nach § 4 Abs. 1 Nr. 2 des Hufbeschlaggesetzes erforderlichen praktischen Beschäftigung im Hufbeschlag kann auch mit einem Tätigkeitsnachweis nach § 7 Abs. 2 erbracht werden. Zur Beurteilung der nach § 4 Abs. 1 Nr. 4 des Hufbeschlaggesetzes erforderlichen Zuverlässigkeit ist mit dem Antrag auf Anerkennung ein Führungszeugnis zur Vorlage bei der für die Anerkennung zuständigen Behörde zu beantragen. Über die Anerkennung ist eine Urkunde nach dem Muster der Anlage 1 auszustellen.
 
 (2) Personen, die nach § 5 Abs. 3 oder 4 oder nach § 23 Abs. 2 zur Prüfung zugelassen worden sind, sind für die staatliche Anerkennung von dem Einhalten der Voraussetzungen des § 4 Abs. 1 Nr. 1 und 2 des Hufbeschlaggesetzes befreit.
 
-### § 2 — Staatlich anerkannter Hufbeschlaglehrschmied/Staatlich anerkannte
-Hufbeschlaglehrschmiedin
+### § 2 — Staatlich anerkannter Hufbeschlaglehrschmied/Staatlich anerkannte Hufbeschlaglehrschmiedin
 
 (1) Als Hufbeschlaglehrschmied/Hufbeschlaglehrschmiedin ist durch die nach Landesrecht zuständige Behörde anzuerkennen, wer durch Vorlage der entsprechenden Unterlagen die Erfüllung der Voraussetzungen nach § 5 Abs. 1 des Hufbeschlaggesetzes nachweist. Der Nachweis des nach § 5 Abs. 1 Nr. 3 des Hufbeschlaggesetzes erforderlichen Besuchs von Fortbildungsveranstaltungen ist durch Teilnahmebestätigungen der Veranstalter zu erbringen. Die Veranstaltungen müssen einen eindeutigen Tätigkeitsbezug zum Huf- und Klauenbeschlag haben. Die nach § 5 Abs. 1 Nr. 4 des Hufbeschlaggesetzes erforderlichen berufs- und arbeitspädagogischen Kenntnisse können auch durch die Vorlage einer Bescheinigung über die erfolgreiche Teilnahme an einer Prüfung nach § 3 der Ausbildereignungsverordnung oder der erfolgreichen Absolvierung eines dem § 2 der Ausbildereignungsverordnung entsprechenden Teils einer Meisterprüfung nachgewiesen werden. Über die Anerkennung ist eine Urkunde nach dem Muster der Anlage 2 auszustellen.
 
@@ -31,8 +69,7 @@ Hufbeschlaglehrschmiedin
 
 Eine Bildungseinrichtung ist durch die nach Landesrecht zuständige Behörde als Hufbeschlagschule anzuerkennen, wenn sie durch Vorlage der entsprechenden Unterlagen die Erfüllung der Voraussetzungen des § 6 Abs. 2 des Hufbeschlaggesetzes nachweist. Über die Anerkennung ist eine Urkunde nach dem Muster der Anlage 3 auszustellen.
 
-## Abschnitt 2: Ausbildung und Prüfung zum Hufbeschlagschmied/zur
-Hufbeschlagschmiedin und erforderliche Lehrgänge
+## Abschnitt 2: Ausbildung und Prüfung zum Hufbeschlagschmied/zur Hufbeschlagschmiedin und erforderliche Lehrgänge
 
 ### § 4 — Ziel der Prüfung
 
@@ -68,6 +105,8 @@ Durch die Prüfung ist festzustellen, ob der Prüfling befähigt ist, den Anford
 
 3. eine Erklärung darüber, ob und wo sich die antragstellende Person bereits einer Prüfung zum Hufbeschlagschmied/zur Hufbeschlagschmiedin unterzogen oder zur Ablegung der Prüfung angemeldet hat,
 
+vorzulegen.
+
 (7) In den Fällen einer Zulassung nach Absatz 4 sind
 
 1. eine Begründung für den Antrag auf die Befreiung von Zulassungsvoraussetzungen nach Absatz 1 für die Prüfung,
@@ -75,6 +114,8 @@ Durch die Prüfung ist festzustellen, ob der Prüfling befähigt ist, den Anford
 2. ein Nachweis über die Teilnahme an einem Vorbereitungslehrgang nach § 8 und
 
 3. eine Erklärung darüber, ob und wo sich die antragstellende Person bereits einer Prüfung zum Hufbeschlagschmied/zur Hufbeschlagschmiedin unterzogen oder zur Ablegung der Prüfung angemeldet hat,
+
+vorzulegen.
 
 (8) Über die Zulassung zur Prüfung entscheidet die zuständige Behörde.
 
@@ -114,6 +155,8 @@ Durch die Prüfung ist festzustellen, ob der Prüfling befähigt ist, den Anford
 
 10. Dokumentation und Abrechnung der Arbeiten; Qualitätssicherung.
 
+In Zusammenhang mit dem Erwerb der Fertigkeiten, Kenntnisse und Fähigkeiten soll die praktische Umsetzung der maßgeblichen berufsbezogenen Vorschriften, insbesondere des Tierschutzes, der Arbeitssicherheit, des Gesundheitsschutzes, des Umweltschutzes und der Haftung, verwirklicht werden.
+
 (2) Die während der praktischen Tätigkeit erworbene berufliche Handlungsfähigkeit ist durch einen Tätigkeitsnachweis zu dokumentieren und durch die Unterschrift des Arbeitgebers zu bestätigen.
 
 ### § 8 — Vorbereitungslehrgang
@@ -142,13 +185,25 @@ Durch die Prüfung ist festzustellen, ob der Prüfling befähigt ist, den Anford
 
 9. Maßnahmen bei der Umstellung in der Art der Hufversorgung,
 
-10. Durchführung des Hufbeschlags nach den Nummern 1 bis 9, insbesondere auch füra)Fohlen, b)unregelmäßige Hufe, c)besondere Gebrauchszwecke, d)erkrankte oder durch Erkrankungen veränderte Hufe in Zusammenarbeit mit dem Tierarzt/der Tierärztin, e)unregelmäßige Gliedmaßenstellungen und Bewegungsabläufe, Fohlen, unregelmäßige Hufe, besondere Gebrauchszwecke, erkrankte oder durch Erkrankungen veränderte Hufe in Zusammenarbeit mit dem Tierarzt/der Tierärztin, unregelmäßige Gliedmaßenstellungen und Bewegungsabläufe,
+10. Durchführung des Hufbeschlags nach den Nummern 1 bis 9, insbesondere auch für
+
+a) Fohlen,
+
+b) unregelmäßige Hufe,
+
+c) besondere Gebrauchszwecke,
+
+d) erkrankte oder durch Erkrankungen veränderte Hufe in Zusammenarbeit mit dem Tierarzt/der Tierärztin,
+
+e) unregelmäßige Gliedmaßenstellungen und Bewegungsabläufe,
 
 11. Anwendung von Pflegemitteln,
 
 12. Schmieden von Hufeisen,
 
 13. Durchführen des Klauenbeschlags an Rindern oder an Präparaten
+
+zu vermitteln und zu vertiefen.
 
 (4) Der theoretische Teil des Vorbereitungslehrgangs umfasst mindestens 220 Stunden. In ihm sind insbesondere Kenntnisse zu den Gebieten
 
@@ -184,6 +239,8 @@ Durch die Prüfung ist festzustellen, ob der Prüfling befähigt ist, den Anford
 
 16. Organisation der Arbeit sowie des Arbeitskräfte-, Material- und Maschineneinsatzes; Arbeitsschutz und Arbeitssicherheit
 
+zu vermitteln.
+
 ### § 9 — Prüfungsteile
 
 Die Prüfung besteht aus einem praktischen Teil nach Maßgabe des § 10 und einem theoretischen Teil nach Maßgabe des § 11.
@@ -199,6 +256,16 @@ Die Prüfung besteht aus einem praktischen Teil nach Maßgabe des § 10 und eine
 3. Durchführung einer Barhufversorgung nach Maßgabe des Absatzes 4 und
 
 4. Herstellung eines Huf- oder Klaueneisens nach Maßgabe des Absatzes 5.
+
+Bei der Durchführung der Aufgaben der Prüfungsbereiche nach den Nummern 1 bis 3 soll, entsprechend dem Grundsatz der vollständigen Handlung, die Prüfung jeweils alle hierbei erforderlichen Tätigkeitsschritte umfassen. Hierzu gehören neben der unmittelbaren Durchführung der Maßnahme insbesondere auch
+
+1. die Beurteilung und Vorstellung des Pferdes vor und nach der Bearbeitung,
+
+2. die Planung und Dokumentation der Bearbeitung,
+
+3. die notwendige Beratung und Information des Pferdehalters und
+
+4. die Beachtung des Tier- und des Arbeitsschutzes bei den Arbeiten.
 
 Die Prüfung kann durch den Prüfungsausschuss aus Gründen des Tierschutzes abgebrochen werden. Der abgebrochene Prüfungsbereich ist mit ungenügend zu bewerten, soweit der Abbruch durch den Prüfling zu vertreten ist.
 
@@ -242,6 +309,8 @@ Die Prüfung kann durch den Prüfungsausschuss aus Gründen des Tierschutzes abg
 
 10. Rechnungslegung und Kundenberatung.
 
+Die schriftliche Arbeit soll nicht länger als 180 Minuten dauern. Sie ist durch eine mündliche Prüfung zu ergänzen, soweit diese für das Bestehen der Prüfung oder für die eindeutige Beurteilung der Prüfungsleistung von Bedeutung ist. Die Ergänzungsprüfung soll je Prüfling nicht länger als 30 Minuten dauern.
+
 ### § 12 — Prüfungsausschuss
 
 (1) Die Prüfung wird vor einem Prüfungsausschuss der zuständigen Behörde abgelegt.
@@ -282,6 +351,8 @@ Die Prüfung kann durch den Prüfungsausschuss aus Gründen des Tierschutzes abg
 
 2. in einem der Prüfungsbereiche des theoretischen Teils der Prüfung
 
+mindestens ausreichende Leistungen erbracht worden sind. Wird eine der Leistungen der Prüfungsbereiche in den Prüfungsteilen nach § 10 Abs. 1 und § 11 Abs. 1 mit ungenügend bewertet, so ist die Prüfung insgesamt nicht bestanden.
+
 (4) Über das Ergebnis der Prüfung ist dem Prüfling ein Prüfungszeugnis nach dem in der Anlage 5 enthaltenen Muster auszustellen.
 
 ### § 15 — Wiederholung der Prüfung
@@ -292,8 +363,7 @@ Die Prüfung kann durch den Prüfungsausschuss aus Gründen des Tierschutzes abg
 
 (3) Der Antrag auf Wiederholungsprüfung ist bei der gleichen Behörde zu stellen, bei der die vorausgegangene Prüfung erfolgte. In begründeten Fällen kann diese Behörde mit Zustimmung des Antragstellers die Prüfung bei einer anderen Behörde zulassen.
 
-## Abschnitt 3: Prüfung zum Hufbeschlaglehrschmied/zur
-Hufbeschlaglehrschmiedin
+## Abschnitt 3: Prüfung zum Hufbeschlaglehrschmied/zur Hufbeschlaglehrschmiedin
 
 ### § 16 — Ziel der Prüfung
 
@@ -306,6 +376,8 @@ Durch die Prüfung zum Hufbeschlaglehrschmied/zur Hufbeschlaglehrschmiedin ist f
 1. als Hufbeschlagschmied/Hufbeschlagschmiedin staatlich anerkannt ist und
 
 2. diesen Beruf seit der Anerkennung mindestens fünf Jahre hauptberuflich ausübt.
+
+(2) Die zuständige Behörde kann nach Anhörung des Prüfungsausschusses im Einzelfall Ausnahmen von Absatz 1 Nr. 2 zulassen. Eine Zulassung zur Prüfung ohne das Vorliegen der staatlichen Anerkennung als Hufbeschlagschmied/Hufbeschlagschmiedin ist nicht zulässig.
 
 (3) Der Antrag auf Zulassung zur Prüfung ist schriftlich an die zuständige Behörde zu richten. Dem Antrag sind beizufügen:
 
@@ -320,6 +392,8 @@ Durch die Prüfung zum Hufbeschlaglehrschmied/zur Hufbeschlaglehrschmiedin ist f
 2. eine Abschrift der Urkunde über die staatliche Anerkennung als Hufbeschlagschmied/als Hufbeschlagschmiedin und
 
 3. eine Erklärung darüber, ob und wo sich die antragstellende Person bereits einer Prüfung zum Hufbeschlaglehrschmied/zur Hufbeschlaglehrschmiedin unterzogen oder zur Ablegung dieser Prüfung angemeldet hat,
+
+vorzulegen.
 
 (5) Über die Zulassung zur Prüfung entscheidet die zuständige Behörde.
 
@@ -340,6 +414,8 @@ Durch die Prüfung zum Hufbeschlaglehrschmied/zur Hufbeschlaglehrschmiedin ist f
 1. das Erkennen der Beeinträchtigung oder Erkrankung des Hufs oder der Klaue und
 
 2. die daraus folgenden erforderlichen Maßnahmen, deren Durchführung und Ergebnis
+
+schriftlich und bildlich zu dokumentieren. In ihnen ist auch auf Einsatzmöglichkeiten, Auswahl sowie Verwendung verschiedener praxisüblicher Hufschutzmaterialien einzugehen. Eine Stellungnahme des beteiligten Tierarztes ist der jeweiligen Fallstudie beizufügen. Die Fallstudien sind dem Prüfungsausschuss in einem Fachgespräch vorzustellen und mit ihm zu erörtern. Für das Fachgespräch stehen bis zu 30 Minuten zur Verfügung.
 
 (3) Bei der Durchführung der orthopädischen Maßnahme hat der Prüfling ein Tier - vorrangig ein Pferd - unter Berücksichtigung des tierärztlichen Vorberichts und der Diagnose durch eine herausgehobene fachliche Arbeit zu versorgen. Für die Durchführung dieser Aufgabe stehen bis zu 360 Minuten zur Verfügung. Die Prüfung kann durch den Prüfungsausschuss aus Gründen des Tierschutzes abgebrochen werden. Der Prüfungsteil ist mit ungenügend zu bewerten, soweit der Abbruch durch den Prüfling zu vertreten ist.
 
@@ -411,12 +487,134 @@ Der Bundesrat hat zugestimmt.
 
 ### Anlage 1 — (zu § 1 Abs. 1)
 
+Fundstelle des Originaltextes: BGBl. I 2006, 3213
+
+Anerkennungsurkunde
+
+Nach § 4 Abs. 1 des Hufbeschlaggesetzes vom 19. April 2006 (BGBl. I S. 900) wird
+
+Herr/Frau .................................................................... geboren am ...................................................................
+
+als
+
+Geprüfter Hufbeschlagschmied/ Geprüfte Hufbeschlagschmiedin *)
+
+staatlich anerkannt
+
+und ist zur selbstständigen Ausübung des Huf- und Klauenbeschlags berechtigt.
+
+................................ , den .......................................
+
+.............................................................................. (Unterschrift/Siegel)
+
+----- *) Geschlechtsspezifische Bezeichnung verwenden.
+
 ### Anlage 2 — (zu § 2 Abs. 1)
+
+Fundstelle des Originaltextes: BGBl. I 2006, 3214
+
+Anerkennungsurkunde
+
+Nach § 5 Abs. 1 des Hufbeschlaggesetzes vom 19. April 2006 (BGBl. I S. 900) wird
+
+Herr/Frau ....................................................................
+
+geboren am ...................................................................
+
+als
+
+Geprüfter Hufbeschlaglehrschmied/ Geprüfte Hufbeschlaglehrschmiedin *)
+
+staatlich anerkannt.
+
+................................ , den .......................................
+
+.............................................................................. (Unterschrift/Siegel)
+
+----- *) Geschlechtsspezifische Bezeichnung verwenden.
 
 ### Anlage 3 — (zu § 3)
 
-### Anlage 4 — (zu § 14 Abs. 1 und § 21 Abs. 1)
+Fundstelle des Originaltextes: BGBl. I 2006, 3215
+
+Anerkennungsurkunde
+
+Nach § 6 Abs. 1 des Hufbeschlaggesetzes vom 19. April 2006 (BGBl. I S. 900) wird
+
+nachfolgende Einrichtung *) .............................................................................. .............................................................................. ..............................................................................
+
+als
+
+Hufbeschlagschule
+
+staatlich anerkannt.
+
+.................................. , den ....................................
+
+.............................................................................. (Unterschrift/Siegel)
+
+----- *) Bezeichnung der Einrichtung und Anschrift einfügen.
+
+### Anlage 4 — (zu § 14 Abs. 1 und § 21 Abs. 1) Bewertungsskala für die Bildung der Noten in den einzelnen Prüfungsleistungen der Prüfungen nach § 10 Abs. 1, § 11 Abs. 1 und § 18 Abs. 1
+
+(Fundstelle des Originaltextes: BGBl. I 2006, 3216)
+
+Die einzelnen Leistungen in den Prüfungsteilen sind mit einer der folgenden Noten gemäß der verbalen Darstellung des Leistungsniveaus in Bezug auf die Anforderungen des § 4 Abs. 2 oder § 5 Abs. 2 des Hufbeschlaggesetzes zu bewerten:
+
+| Note 1 = sehr gut: | eine den Anforderungen in besonderem Maße entsprechende Leistung. |
+| --- | --- |
+| Note 2 = gut: | eine den Anforderungen voll entsprechende Leistung. |
+| Note 3 = befriedigend: | eine den Anforderungen im Allgemeinen entsprechende Leistung. |
+| Note 4 = ausreichend: | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht. |
+| Note 5 = mangelhaft: | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass notwendige Grundlagen für die berufliche Handlungsfähigkeit vorhanden sind. |
+| Note 6 = ungenügend: | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundlagen für die berufliche Handlungsfähigkeit fehlen. |
 
 ### Anlage 5 — (zu § 14 Abs. 4)
 
+Fundstelle des Originaltextes: BGBl. I 2006, 3217
+
+Prüfungszeugnis
+
+Herr/Frau .................................................................... geboren am .................................. in ............................. hat am ....................
+
+vor dem Prüfungsausschuss der zuständigen Behörde des Landes ................. die in § 9 der Hufbeschlagverordnung vom 15. Dezember 2006 (BGBl. I S. 3205) vorgeschriebene
+
+Prüfung zum Hufbeschlagschmied/zur Hufbeschlagschmiedin 1)
+
+mit folgenden Ergebnissen 2) bestanden/nicht bestanden: 3)
+
+Praktischer Teil Durchführung eines Warmbeschlags nach § 10 Abs. 2 der Hufbeschlagverordnung: .......................... Durchführung eines Beschlags mit alternativen Hufschutzmaterialien nach § 10 Abs. 3 der Hufbeschlagverordnung: .......................... Durchführung einer Barhufversorgung nach § 10 Abs. 4 der Hufbeschlagverordnung: .......................... Herstellung eines Huf- oder Klaueneisens nach § 10 Abs. 5 der Hufbeschlagverordnung: ..........................
+
+Theoretischer Teil Anfertigung eines Fallberichts nach § 11 Abs. 2 der Hufbeschlagverordnung: .......................... Schriftliche Arbeit nach § 11 Abs. 3 der Hufbeschlagverordnung: ..........................
+
+......................, den ......................
+
+Der/Die Vorsitzende des Prüfungsausschusses
+
+................................................... (Unterschrift/Siegel)
+
+----- 1) Geschlechtsspezifische Bezeichnung verwenden. 2) Noten (sehr gut, gut, befriedigend, ausreichend, mangelhaft, ungenügend). 3) Nichtzutreffendes bitte streichen.
+
 ### Anlage 6 — (zu § 21 Abs. 4)
+
+Fundstelle des Originaltextes: BGBl. I 2006, 3218
+
+Prüfungszeugnis
+
+Herr/Frau .................................................................... geboren am .................................. in ............................. hat am ....................
+
+vor dem Prüfungsausschuss der zuständigen Behörde des Landes ................. die in § 18 der Hufbeschlagverordnung vom 15. Dezember 2006 (BGBl. I S. 3205) vorgeschriebene
+
+Prüfung zum Hufbeschlaglehrschmied/zur Hufbeschlaglehrschmiedin 1)
+
+mit folgenden Ergebnissen 2) bestanden/nicht bestanden: 3)
+
+Anfertigung und Erörterung von Fallstudien nach § 18 Abs. 2 der Hufbeschlagverordnung: ................. Durchführung einer orthopädischen Maßnahme nach § 18 Abs. 3 der Hufbeschlagverordnung: ................. Nachweis der schmiedetechnischen Fertigkeiten nach § 18 Abs. 4 der Hufbeschlagverordnung: ................. Vorbereitung und Durchführung von praktischen und theoretischen Unterweisungen nach § 18 Abs. 5 der Hufbeschlagverordnung: .................
+
+......................, den ......................
+
+Der/Die Vorsitzende des Prüfungsausschusses
+
+................................................... (Unterschrift/Siegel)
+
+----- 1) Geschlechtsspezifische Bezeichnung verwenden. 2) Noten (sehr gut, gut, befriedigend, ausreichend, mangelhaft, ungenügend). 3) Nichtzutreffendes bitte streichen.

@@ -1,9 +1,8 @@
-# Verordnung über den automatisierten Datenabgleich bei Leistungen
-der Grundsicherung für Arbeitsuchende
+# Verordnung über den automatisierten Datenabgleich bei Leistungen der Grundsicherung für Arbeitsuchende
 
 **Abkürzung:** GrSiDAV
 **Ausfertigungsdatum:** 2005-07-27
-**Stand:** Zuletzt geändert durch Art. 1 V v. 30.11.2017 I 3826
+**Stand:** Zuletzt geändert durch Art. 11 Abs. 13 G v. 16.4.2026 I Nr. 107
 
 ---
 
@@ -29,11 +28,15 @@ Die zugelassenen kommunalen Träger beziehen in den Datenabgleich alle Personen 
 
 2. veranlasst den Datenabgleich bei der Datenstelle der Rentenversicherung nach § 2 Absatz 6.
 
+Kann eine Versicherungsnummer nicht ermittelt werden, erfolgt die Übermittlung nur, wenn ein Datenabgleich ohne Versicherungsnummer möglich ist.
+
 (2) Die Kopfstelle übermittelt der Bundesagentur für Arbeit und den zugelassenen kommunalen Trägern zu von ihnen übermittelten Anfragedatensätzen die Antwortdatensätze in den Fällen
 
 1. des § 52 Absatz 1 Satz 1 des Zweiten Buches Sozialgesetzbuch bis zum Ende des zweiten Monats und
 
 2. des § 52 Absatz 1 Satz 3 des Zweiten Buches Sozialgesetzbuch bis zum Ende des Monats,
+
+der auf den Abgleichszeitraum folgt.
 
 ### § 2 — Verfahren bei den Auskunftsstellen und der Datenstelle der Rentenversicherung
 
@@ -49,7 +52,7 @@ Die zugelassenen kommunalen Träger beziehen in den Datenabgleich alle Personen 
 
 2. von Zinserträgen, die auf Grund der Richtlinie 2003/48/EG des Rates vom 3. Juni 2003 im Bereich der Besteuerung von Zinserträgen (ABl. EU Nr. L 157 S. 38) mitgeteilt wurden.
 
-(5) Die Zentrale Zulagenstelle für Altersvermögen gleicht die ihr übermittelten Daten mit den bei ihr gespeicherten Daten ab zur Feststellung ob und in welcher Höhe ein Kapital nach § 12 Absatz 2 Satz 1 Nummer 2 des Zweiten Buches Sozialgesetzbuch nicht mehr dem Zweck einer geförderten zusätzlichen Altersvorsorge im Sinne des § 10a oder des Abschnitts XI des Einkommensteuergesetzes dient.
+(5) Die Zentrale Zulagenstelle für Altersvermögen gleicht die ihr übermittelten Daten mit den bei ihr gespeicherten Daten ab zur Feststellung ob und in welcher Höhe ein Kapital nach § 12 Absatz 1 Satz 2 Nummer 3 des Zweiten Buches Sozialgesetzbuch nicht mehr dem Zweck einer geförderten zusätzlichen Altersvorsorge im Sinne des § 10a oder des Abschnitts XI des Einkommensteuergesetzes dient.
 
 (6) Die Datenstelle der Rentenversicherung gleicht die ihr übermittelten Daten mit den bei ihr gespeicherten Daten ab zur Feststellung von Zeiten einer geringfügigen Beschäftigung und einer versicherungspflichtigen Beschäftigung, zur Feststellung der Betriebsnummer, des Namens und der Anschrift des Arbeitgebers sowie zur Feststellung des Bezugs von Leistungen der Grundsicherung für Arbeitsuchende im Abgleichszeitraum.
 

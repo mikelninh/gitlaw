@@ -1,5 +1,4 @@
-# Verordnung zur Änderung der Zuständigkeit des
-Paul-Ehrlich-Instituts
+# Verordnung zur Änderung der Zuständigkeit des Paul-Ehrlich-Instituts
 
 **Abkürzung:** PEhrlInstZustV
 **Ausfertigungsdatum:** 1996-09-25

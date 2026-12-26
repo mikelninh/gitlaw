@@ -1,6 +1,4 @@
-# Verordnung über das Meisterprüfungsberufsbild und über die
-Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im
-Maurer- und Betonbauer-Handwerk
+# Verordnung über das Meisterprüfungsberufsbild und über die Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im Maurer- und Betonbauer-Handwerk
 
 **Abkürzung:** MaurerBetonbMstrV
 **Ausfertigungsdatum:** 2004-08-30
@@ -170,13 +168,85 @@ Auf der Grundlage der Prüfungsleistungen in der Meisterprüfungsarbeit wird ein
 
 (3) In jedem der Prüfungsfächer ist mindestens eine Aufgabe zu bearbeiten, die fallorientiert sein muss:
 
-1. Baukonstruktion Der Prüfling soll nachweisen, dass er in der Lage ist, konstruktionstechnische Aufgaben und Probleme unter Beachtung wirtschaftlicher und ökologischer Aspekte in einem Maurer- und Betonbauerbetrieb zu bearbeiten. Er soll fachliche Sachverhalte beurteilen und beschreiben. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:a)Baugruben und Gräben, Baugruben- und Gebäudesicherung, insbesondere Grabenverbau, Unterfangungen sowie Gründungen planen,b)Konstruktionen für Bauteile und Bauwerke aus natürlichen und künstlichen Steinen, aus Beton- und Stahlbeton, aus Holz und Holzwerkstoffen sowie aus Baustahl unter Einbeziehung von Abdichtungs- und Dämmstoffen sowie Bauhilfskonstruktionen entwerfen, berechnen und bemessen,c)Konstruktionen für Bauteile und Bauwerke von Feuerungsanlagen und Industrieöfen sowie Schornsteine von Industrieanlagen entwerfen und berechnen,d)Konstruktionen für den Ausbau auswählen und bewerten,e)Bauwerks- und Grundstücksentwässerungen planen. Baugruben und Gräben, Baugruben- und Gebäudesicherung, insbesondere Grabenverbau, Unterfangungen sowie Gründungen planen, Konstruktionen für Bauteile und Bauwerke aus natürlichen und künstlichen Steinen, aus Beton- und Stahlbeton, aus Holz und Holzwerkstoffen sowie aus Baustahl unter Einbeziehung von Abdichtungs- und Dämmstoffen sowie Bauhilfskonstruktionen entwerfen, berechnen und bemessen, Konstruktionen für Bauteile und Bauwerke von Feuerungsanlagen und Industrieöfen sowie Schornsteine von Industrieanlagen entwerfen und berechnen, Konstruktionen für den Ausbau auswählen und bewerten, Bauwerks- und Grundstücksentwässerungen planen.
+1. Baukonstruktion
 
-2. Baustoffe und Bauphysik Der Prüfling soll nachweisen, dass er in der Lage ist, Baustoffe entsprechend ihren Verwendungszwecken zuzuordnen. Er soll Bauteile und Bauwerke unter Beachtung bauphysikalischer Zusammenhänge beurteilen. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:a)Arten und Eigenschaften von Baustoffen beurteilen und Verwendungszwecken zuordnen; Probleme der Lagerung, des Transports und der Materialbe- und -verarbeitung beschreiben, Lösungen erarbeiten, bewerten und korrigieren,b)Bodenarten unterscheiden und bodenmechanische Zusammenhänge beurteilen,c)Arten von Bauwerksabdichtungen beschreiben, Verwendungszwecken zuordnen und die Zuordnung begründen,d)Bauteile unter Berücksichtigung rechtlicher Vorgaben und Normen des Wärmeschutzes berechnen und bewerten,e)Probleme der Tauwasserbildung beschreiben sowie Lösungen für deren Vermeidung erarbeiten, bewerten und korrigieren,f)Konstruktionen des Schallschutzes mit vereinfachten Methoden bewerten, Lösungen unter Berücksichtigung von Regelkonstruktionen erarbeiten,g)Baustoffe und Baukonstruktionen unter Beachtung der Brandschutzbestimmungen auswählen und ihre Verwendung begründen,h)Luftdichtheit von Bauteilen und Bauwerken beurteilen. Arten und Eigenschaften von Baustoffen beurteilen und Verwendungszwecken zuordnen; Probleme der Lagerung, des Transports und der Materialbe- und -verarbeitung beschreiben, Lösungen erarbeiten, bewerten und korrigieren, Bodenarten unterscheiden und bodenmechanische Zusammenhänge beurteilen, Arten von Bauwerksabdichtungen beschreiben, Verwendungszwecken zuordnen und die Zuordnung begründen, Bauteile unter Berücksichtigung rechtlicher Vorgaben und Normen des Wärmeschutzes berechnen und bewerten, Probleme der Tauwasserbildung beschreiben sowie Lösungen für deren Vermeidung erarbeiten, bewerten und korrigieren, Konstruktionen des Schallschutzes mit vereinfachten Methoden bewerten, Lösungen unter Berücksichtigung von Regelkonstruktionen erarbeiten, Baustoffe und Baukonstruktionen unter Beachtung der Brandschutzbestimmungen auswählen und ihre Verwendung begründen, Luftdichtheit von Bauteilen und Bauwerken beurteilen.
+Der Prüfling soll nachweisen, dass er in der Lage ist, konstruktionstechnische Aufgaben und Probleme unter Beachtung wirtschaftlicher und ökologischer Aspekte in einem Maurer- und Betonbauerbetrieb zu bearbeiten. Er soll fachliche Sachverhalte beurteilen und beschreiben. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:
 
-3. Auftragsabwicklung Der Prüfling soll nachweisen, dass er in der Lage ist, bei der Auftragsabwicklung die ablaufbezogenen Maßnahmen, die für den technischen und wirtschaftlichen Erfolg in einem Maurer- und Betonbauerbetrieb notwendig sind, kunden- und qualitätsorientiert einzuleiten und abzuschließen. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:a)Auftragsabwicklungsprozesse planen, Arbeitsabläufe mit den am Bau Beteiligten abstimmen und mit anderen Gewerken koordinieren,b)Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Fertigungs- und Instandsetzungsmethoden sowie des Einsatzes von Material, Geräten und Personal bewerten, dabei qualitätssichernde Aspekte darstellen,c)auftragsbezogenen Einsatz von Baumaschinen und -geräten bestimmen und begründen,d)Arbeitspläne und Montageanweisungen erarbeiten, bewerten und korrigieren,e)Genehmigungsvorgaben auswerten und bei der Auftragsabwicklung berücksichtigen,f)berufsbezogene Gesetze, Vorschriften und Normen sowie anerkannte Regeln der Technik anwenden,g)Baustellenberichte erstellen, überprüfen und bewerten,h)Methoden von Lage- und Höhenmessungen beschreiben und Messprotokolle auswerten,i)Aufmaß und Rechnungslegung unter Beachtung von Vertragsgrundlagen sowie Nachkalkulation durchführen. Auftragsabwicklungsprozesse planen, Arbeitsabläufe mit den am Bau Beteiligten abstimmen und mit anderen Gewerken koordinieren, Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Fertigungs- und Instandsetzungsmethoden sowie des Einsatzes von Material, Geräten und Personal bewerten, dabei qualitätssichernde Aspekte darstellen, auftragsbezogenen Einsatz von Baumaschinen und -geräten bestimmen und begründen, Arbeitspläne und Montageanweisungen erarbeiten, bewerten und korrigieren, Genehmigungsvorgaben auswerten und bei der Auftragsabwicklung berücksichtigen, berufsbezogene Gesetze, Vorschriften und Normen sowie anerkannte Regeln der Technik anwenden, Baustellenberichte erstellen, überprüfen und bewerten, Methoden von Lage- und Höhenmessungen beschreiben und Messprotokolle auswerten, Aufmaß und Rechnungslegung unter Beachtung von Vertragsgrundlagen sowie Nachkalkulation durchführen.
+a) Baugruben und Gräben, Baugruben- und Gebäudesicherung, insbesondere Grabenverbau, Unterfangungen sowie Gründungen planen,
 
-4. Betriebsführung und Betriebsorganisation Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation in einem Maurer- und Betonbauerbetrieb wahrzunehmen. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:a)Möglichkeiten der Auftragsbeschaffung darstellen, geeignete Ausschreibungen auswählen,b)auf der Grundlage der technischen Entwicklung und des Marktes und unter Berücksichtigung neuer Geschäftsfelder Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden entwerfen,c)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge und tarifvertragliche Regelungen der Bauwirtschaft berücksichtigen; betriebliche Kennzahlen anhand vorgegebener Schemata ermitteln und anwenden,d)Stundenverrechnungssätze anhand einer vorgegebenen Kostenstruktur berechnen,e)Informations- und Kommunikationssysteme in Bezug auf ihre betrieblichen Einsatzmöglichkeiten beurteilen,f)betriebliches Qualitätsmanagement planen und darstellen,g)Personalentwicklungs- und -führungskonzepte entwerfen und umsetzen,h)Betriebsausstattung und Logistik planen und darstellen,i)betriebliche Gefährdungsanalyse unter Berücksichtigung der Erfordernisse des Arbeitsschutzes, der Arbeitssicherheit, des Gesundheits- und des Umweltschutzes erstellen, Gefahrenpotentiale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,k)Haftung bei der Erstellung und Instandhaltung von Bauteilen und Bauwerken sowie bei Dienstleistungen beurteilen. Möglichkeiten der Auftragsbeschaffung darstellen, geeignete Ausschreibungen auswählen, auf der Grundlage der technischen Entwicklung und des Marktes und unter Berücksichtigung neuer Geschäftsfelder Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden entwerfen, betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge und tarifvertragliche Regelungen der Bauwirtschaft berücksichtigen; betriebliche Kennzahlen anhand vorgegebener Schemata ermitteln und anwenden, Stundenverrechnungssätze anhand einer vorgegebenen Kostenstruktur berechnen, Informations- und Kommunikationssysteme in Bezug auf ihre betrieblichen Einsatzmöglichkeiten beurteilen, betriebliches Qualitätsmanagement planen und darstellen, Personalentwicklungs- und -führungskonzepte entwerfen und umsetzen, Betriebsausstattung und Logistik planen und darstellen, betriebliche Gefährdungsanalyse unter Berücksichtigung der Erfordernisse des Arbeitsschutzes, der Arbeitssicherheit, des Gesundheits- und des Umweltschutzes erstellen, Gefahrenpotentiale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen, Haftung bei der Erstellung und Instandhaltung von Bauteilen und Bauwerken sowie bei Dienstleistungen beurteilen.
+b) Konstruktionen für Bauteile und Bauwerke aus natürlichen und künstlichen Steinen, aus Beton- und Stahlbeton, aus Holz und Holzwerkstoffen sowie aus Baustahl unter Einbeziehung von Abdichtungs- und Dämmstoffen sowie Bauhilfskonstruktionen entwerfen, berechnen und bemessen,
+
+c) Konstruktionen für Bauteile und Bauwerke von Feuerungsanlagen und Industrieöfen sowie Schornsteine von Industrieanlagen entwerfen und berechnen,
+
+d) Konstruktionen für den Ausbau auswählen und bewerten,
+
+e) Bauwerks- und Grundstücksentwässerungen planen.
+
+2. Baustoffe und Bauphysik
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, Baustoffe entsprechend ihren Verwendungszwecken zuzuordnen. Er soll Bauteile und Bauwerke unter Beachtung bauphysikalischer Zusammenhänge beurteilen. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:
+
+a) Arten und Eigenschaften von Baustoffen beurteilen und Verwendungszwecken zuordnen; Probleme der Lagerung, des Transports und der Materialbe- und -verarbeitung beschreiben, Lösungen erarbeiten, bewerten und korrigieren,
+
+b) Bodenarten unterscheiden und bodenmechanische Zusammenhänge beurteilen,
+
+c) Arten von Bauwerksabdichtungen beschreiben, Verwendungszwecken zuordnen und die Zuordnung begründen,
+
+d) Bauteile unter Berücksichtigung rechtlicher Vorgaben und Normen des Wärmeschutzes berechnen und bewerten,
+
+e) Probleme der Tauwasserbildung beschreiben sowie Lösungen für deren Vermeidung erarbeiten, bewerten und korrigieren,
+
+f) Konstruktionen des Schallschutzes mit vereinfachten Methoden bewerten, Lösungen unter Berücksichtigung von Regelkonstruktionen erarbeiten,
+
+g) Baustoffe und Baukonstruktionen unter Beachtung der Brandschutzbestimmungen auswählen und ihre Verwendung begründen,
+
+h) Luftdichtheit von Bauteilen und Bauwerken beurteilen.
+
+3. Auftragsabwicklung
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, bei der Auftragsabwicklung die ablaufbezogenen Maßnahmen, die für den technischen und wirtschaftlichen Erfolg in einem Maurer- und Betonbauerbetrieb notwendig sind, kunden- und qualitätsorientiert einzuleiten und abzuschließen. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:
+
+a) Auftragsabwicklungsprozesse planen, Arbeitsabläufe mit den am Bau Beteiligten abstimmen und mit anderen Gewerken koordinieren,
+
+b) Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Fertigungs- und Instandsetzungsmethoden sowie des Einsatzes von Material, Geräten und Personal bewerten, dabei qualitätssichernde Aspekte darstellen,
+
+c) auftragsbezogenen Einsatz von Baumaschinen und -geräten bestimmen und begründen,
+
+d) Arbeitspläne und Montageanweisungen erarbeiten, bewerten und korrigieren,
+
+e) Genehmigungsvorgaben auswerten und bei der Auftragsabwicklung berücksichtigen,
+
+f) berufsbezogene Gesetze, Vorschriften und Normen sowie anerkannte Regeln der Technik anwenden,
+
+g) Baustellenberichte erstellen, überprüfen und bewerten,
+
+h) Methoden von Lage- und Höhenmessungen beschreiben und Messprotokolle auswerten,
+
+i) Aufmaß und Rechnungslegung unter Beachtung von Vertragsgrundlagen sowie Nachkalkulation durchführen.
+
+4. Betriebsführung und Betriebsorganisation
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation in einem Maurer- und Betonbauerbetrieb wahrzunehmen. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:
+
+a) Möglichkeiten der Auftragsbeschaffung darstellen, geeignete Ausschreibungen auswählen,
+
+b) auf der Grundlage der technischen Entwicklung und des Marktes und unter Berücksichtigung neuer Geschäftsfelder Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden entwerfen,
+
+c) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge und tarifvertragliche Regelungen der Bauwirtschaft berücksichtigen; betriebliche Kennzahlen anhand vorgegebener Schemata ermitteln und anwenden,
+
+d) Stundenverrechnungssätze anhand einer vorgegebenen Kostenstruktur berechnen,
+
+e) Informations- und Kommunikationssysteme in Bezug auf ihre betrieblichen Einsatzmöglichkeiten beurteilen,
+
+f) betriebliches Qualitätsmanagement planen und darstellen,
+
+g) Personalentwicklungs- und -führungskonzepte entwerfen und umsetzen,
+
+h) Betriebsausstattung und Logistik planen und darstellen,
+
+i) betriebliche Gefährdungsanalyse unter Berücksichtigung der Erfordernisse des Arbeitsschutzes, der Arbeitssicherheit, des Gesundheits- und des Umweltschutzes erstellen, Gefahrenpotentiale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,
+
+k) Haftung bei der Erstellung und Instandhaltung von Bauteilen und Bauwerken sowie bei Dienstleistungen beurteilen.
 
 (4) Die Prüfung im Teil II ist schriftlich durchzuführen. Sie soll insgesamt nicht länger als 16 Stunden dauern. Eine Prüfungsdauer von sechs Stunden täglich darf nicht überschritten werden.
 

@@ -2,7 +2,8 @@
 
 **Abkürzung:** GAPDZV
 **Ausfertigungsdatum:** 2022-01-24
-**Stand:** Zuletzt geändert durch Art. 1 G v. 4.12.2024 I Nr. 396
+**Stand:** Zuletzt geändert durch Art. 1 V v. 12.8.2026 I Nr. 237
+**Hinweis:** Gem. § 28 Abs. 2 F. 24.1.2022 iVm Bek. v. 9.12.2022 I 2287 ist diese V im Übrigen am 22.11.2022 in Kraft getreten
 
 ---
 
@@ -50,23 +51,53 @@ Die Vorschriften dieser Verordnung gelten für die Durchführung des GAP-Direktz
 
 3. eine Aussaat zum Zwecke der Begrünung durchgeführt wird.
 
+Bei einer Dauerkultur im Sinne des § 6 ist mindestens in jedem zweiten Jahr auch eine Pflegemaßnahme an den Dauerkulturpflanzen durchzuführen. Satz 2 findet keine Anwendung, soweit eine Tätigkeit nach Satz 1 Nummer 1 oder 2 auch an den Dauerkulturpflanzen durchgeführt wird.
+
 (3) Soweit dies aus natur-, umwelt- oder klimaschutzfachlichen Gründen gerechtfertigt ist, kann die nach Landesrecht zuständige Behörde auf Antrag oder durch Allgemeinverfügung als Ausnahme von Absatz 2 die Durchführung einer anderen als der in Absatz 2 Satz 1 Nummer 1 bis 3 genannten Tätigkeiten oder der in Absatz 2 Satz 2 genannten Tätigkeit an den Dauerkulturpflanzen genehmigen. In einem Fall des Satzes 1 ist die Tätigkeit vor dem 16. November des jeweiligen Jahres durchzuführen, soweit die Genehmigung nicht eine Durchführung nach dem 15. November vorschreibt.
 
 (4) Eine Genehmigung nach Absatz 3 gilt nach Ablauf von 15 Arbeitstagen nach Eingang des Antrags bei der nach Landesrecht zuständigen Behörde als erteilt, wenn
 
-1. es sich um eine Maßnahme handelt a)in einem Plan oder einem Projekt für Pflege-, Entwicklungs- und Wiederherstellungsmaßnahmen zur Umsetzung aa)der Richtlinie 92/43/EWG oderbb)der Richtlinie 2009/147/EG oderb)in einer Vereinbarung im Rahmen von Naturschutzprogrammen oder von anderen Agrarumwelt- und Klimamaßnahmen der Länder oder einer vom Bund oder Land anerkannten Naturschutzvereinigung, und in einem Plan oder einem Projekt für Pflege-, Entwicklungs- und Wiederherstellungsmaßnahmen zur Umsetzung aa)der Richtlinie 92/43/EWG oderbb)der Richtlinie 2009/147/EG oder der Richtlinie 92/43/EWG oder der Richtlinie 2009/147/EG oder in einer Vereinbarung im Rahmen von Naturschutzprogrammen oder von anderen Agrarumwelt- und Klimamaßnahmen der Länder oder einer vom Bund oder Land anerkannten Naturschutzvereinigung, und
+1. es sich um eine Maßnahme handelt
+
+a) in einem Plan oder einem Projekt für Pflege-, Entwicklungs- und Wiederherstellungsmaßnahmen zur Umsetzung
+
+aa) der Richtlinie 92/43/EWG oder
+
+bb) der Richtlinie 2009/147/EG oder
+
+b) in einer Vereinbarung im Rahmen von Naturschutzprogrammen oder von anderen Agrarumwelt- und Klimamaßnahmen der Länder oder einer vom Bund oder Land anerkannten Naturschutzvereinigung, und
 
 2. mindestens in jedem zweiten Jahr eine Tätigkeit auf der betreffenden Fläche durchzuführen ist.
+
+Soweit in einem Fall des Satzes 1 die Tätigkeit nicht nach dem 15. November durchgeführt werden muss, ist sie vor dem 16. November durchzuführen.
 
 (5) (weggefallen)
 
 (6) Abweichend von den Absätzen 2 und 3 liegt die Erhaltung einer landwirtschaftlichen Fläche im Sinne des Absatzes 1 Nummer 3 auch vor, wenn
 
-1. die Fläche einer Verpflichtung unterliegt im Rahmen einer a)Agrarumweltmaßnahme nach den Artikeln 22 bis 24 der Verordnung (EG) Nr. 1257/1999 in der für den Zeitpunkt der Verpflichtung geltenden Fassung,b)Agrarumweltmaßnahme nach Artikel 39 der Verordnung (EG) Nr. 1698/2005 in der für den Zeitpunkt der Verpflichtung geltenden Fassung,c)Agrarumwelt- und Klimamaßnahme nach Artikel 28 der Verordnung (EU) Nr. 1305/2013 in der für den Zeitpunkt der Verpflichtung geltenden Fassung,d)freiwilligen Umwelt-, Klima- oder anderen Bewirtschaftungsverpflichtung nach dem Rechtsakt, durch den die Verordnung (EU) Nr. 1305/2013 aufgehoben wird (ELER-Regelung), in der für den Zeitpunkt der Verpflichtung geltenden Fassung,e)aus öffentlichen Mitteln finanzierten freiwilligen Maßnahme, die mit den Vorgaben der in den Buchstaben a bis d genannten im Zeitpunkt der Verpflichtung jeweils geltenden Grundlage im Einklang stand oder steht, oderf)produktionsintegrierten Kompensationsmaßnahme gemäß § 15 Absatz 3 Satz 2 des Bundesnaturschutzgesetzes sowie entsprechender Regelungen in den bundes- oder landesrechtlichen Vorschriften, Agrarumweltmaßnahme nach den Artikeln 22 bis 24 der Verordnung (EG) Nr. 1257/1999 in der für den Zeitpunkt der Verpflichtung geltenden Fassung, Agrarumweltmaßnahme nach Artikel 39 der Verordnung (EG) Nr. 1698/2005 in der für den Zeitpunkt der Verpflichtung geltenden Fassung, Agrarumwelt- und Klimamaßnahme nach Artikel 28 der Verordnung (EU) Nr. 1305/2013 in der für den Zeitpunkt der Verpflichtung geltenden Fassung, freiwilligen Umwelt-, Klima- oder anderen Bewirtschaftungsverpflichtung nach dem Rechtsakt, durch den die Verordnung (EU) Nr. 1305/2013 aufgehoben wird (ELER-Regelung), in der für den Zeitpunkt der Verpflichtung geltenden Fassung, aus öffentlichen Mitteln finanzierten freiwilligen Maßnahme, die mit den Vorgaben der in den Buchstaben a bis d genannten im Zeitpunkt der Verpflichtung jeweils geltenden Grundlage im Einklang stand oder steht, oder produktionsintegrierten Kompensationsmaßnahme gemäß § 15 Absatz 3 Satz 2 des Bundesnaturschutzgesetzes sowie entsprechender Regelungen in den bundes- oder landesrechtlichen Vorschriften,
+1. die Fläche einer Verpflichtung unterliegt im Rahmen einer
 
-2. deren Voraussetzungen a)gewährleisten, dass die Fläche in einem Zustand erhalten bleibt, der sie ohne über die Anwendung von in der Landwirtschaft üblichen Methoden und Maschinen hinausgehende Vorbereitungsmaßnahmen für die Beweidung oder den Anbau geeignet macht, undb)bei Durchführung einer Tätigkeit nach Absatz 2 oder Absatz 3 Satz 1 nicht mehr erfüllt wären, und gewährleisten, dass die Fläche in einem Zustand erhalten bleibt, der sie ohne über die Anwendung von in der Landwirtschaft üblichen Methoden und Maschinen hinausgehende Vorbereitungsmaßnahmen für die Beweidung oder den Anbau geeignet macht, und bei Durchführung einer Tätigkeit nach Absatz 2 oder Absatz 3 Satz 1 nicht mehr erfüllt wären, und
+a) Agrarumweltmaßnahme nach den Artikeln 22 bis 24 der Verordnung (EG) Nr. 1257/1999 in der für den Zeitpunkt der Verpflichtung geltenden Fassung,
+
+b) Agrarumweltmaßnahme nach Artikel 39 der Verordnung (EG) Nr. 1698/2005 in der für den Zeitpunkt der Verpflichtung geltenden Fassung,
+
+c) Agrarumwelt- und Klimamaßnahme nach Artikel 28 der Verordnung (EU) Nr. 1305/2013 in der für den Zeitpunkt der Verpflichtung geltenden Fassung,
+
+d) freiwilligen Umwelt-, Klima- oder anderen Bewirtschaftungsverpflichtung nach dem Rechtsakt, durch den die Verordnung (EU) Nr. 1305/2013 aufgehoben wird (ELER-Regelung), in der für den Zeitpunkt der Verpflichtung geltenden Fassung,
+
+e) aus öffentlichen Mitteln finanzierten freiwilligen Maßnahme, die mit den Vorgaben der in den Buchstaben a bis d genannten im Zeitpunkt der Verpflichtung jeweils geltenden Grundlage im Einklang stand oder steht, oder
+
+f) produktionsintegrierten Kompensationsmaßnahme gemäß § 15 Absatz 3 Satz 2 des Bundesnaturschutzgesetzes sowie entsprechender Regelungen in den bundes- oder landesrechtlichen Vorschriften,
+
+2. deren Voraussetzungen
+
+a) gewährleisten, dass die Fläche in einem Zustand erhalten bleibt, der sie ohne über die Anwendung von in der Landwirtschaft üblichen Methoden und Maschinen hinausgehende Vorbereitungsmaßnahmen für die Beweidung oder den Anbau geeignet macht, und
+
+b) bei Durchführung einer Tätigkeit nach Absatz 2 oder Absatz 3 Satz 1 nicht mehr erfüllt wären, und
 
 3. der Betriebsinhaber die Voraussetzungen dieser Verpflichtung einhält.
+
+Soweit in einem Fall des Satzes 1 die Tätigkeit nicht nach dem 15. November durchgeführt werden muss, ist sie vor dem 16. November durchzuführen.
 
 ### § 4 — Landwirtschaftliche Fläche
 
@@ -96,7 +127,19 @@ Die Vorschriften dieser Verordnung gelten für die Durchführung des GAP-Direktz
 
 1. die zum Zeitpunkt der Stilllegung die Voraussetzungen des Absatzes 1 für Ackerland erfüllt hat und
 
-2. die stillgelegt worden ist a)nach dem GLÖZ-Standard des § 11 des GAP-Konditionalitäten-Gesetzes,b)nach der Öko-Regelung nach § 20 Absatz 1 Nummer 1 Buchstabe a des GAP-Direktzahlungen-Gesetzes,c)im Rahmen einer Agrarumweltmaßnahme nach den Artikeln 22 bis 24 der Verordnung (EG) Nr. 1257/1999 in der für den Zeitpunkt der Stilllegung geltenden Fassung,d)im Rahmen einer Agrarumweltmaßnahme nach Artikel 39 der Verordnung (EG) Nr. 1698/2005 in der für den Zeitpunkt der Stilllegung geltenden Fassung,e)im Rahmen einer Agrarumwelt- und Klimamaßnahme nach Artikel 28 der Verordnung (EU) Nr. 1305/2013 in der für den Zeitpunkt der Stilllegung geltenden Fassung oderf)im Rahmen einer freiwilligen Umwelt-, Klima- oder anderen Bewirtschaftungsverpflichtung nach der ELER-Regelung. nach dem GLÖZ-Standard des § 11 des GAP-Konditionalitäten-Gesetzes, nach der Öko-Regelung nach § 20 Absatz 1 Nummer 1 Buchstabe a des GAP-Direktzahlungen-Gesetzes, im Rahmen einer Agrarumweltmaßnahme nach den Artikeln 22 bis 24 der Verordnung (EG) Nr. 1257/1999 in der für den Zeitpunkt der Stilllegung geltenden Fassung, im Rahmen einer Agrarumweltmaßnahme nach Artikel 39 der Verordnung (EG) Nr. 1698/2005 in der für den Zeitpunkt der Stilllegung geltenden Fassung, im Rahmen einer Agrarumwelt- und Klimamaßnahme nach Artikel 28 der Verordnung (EU) Nr. 1305/2013 in der für den Zeitpunkt der Stilllegung geltenden Fassung oder im Rahmen einer freiwilligen Umwelt-, Klima- oder anderen Bewirtschaftungsverpflichtung nach der ELER-Regelung.
+2. die stillgelegt worden ist
+
+a) nach dem GLÖZ-Standard des § 11 des GAP-Konditionalitäten-Gesetzes,
+
+b) nach der Öko-Regelung nach § 20 Absatz 1 Nummer 1 Buchstabe a des GAP-Direktzahlungen-Gesetzes,
+
+c) im Rahmen einer Agrarumweltmaßnahme nach den Artikeln 22 bis 24 der Verordnung (EG) Nr. 1257/1999 in der für den Zeitpunkt der Stilllegung geltenden Fassung,
+
+d) im Rahmen einer Agrarumweltmaßnahme nach Artikel 39 der Verordnung (EG) Nr. 1698/2005 in der für den Zeitpunkt der Stilllegung geltenden Fassung,
+
+e) im Rahmen einer Agrarumwelt- und Klimamaßnahme nach Artikel 28 der Verordnung (EU) Nr. 1305/2013 in der für den Zeitpunkt der Stilllegung geltenden Fassung oder
+
+f) im Rahmen einer freiwilligen Umwelt-, Klima- oder anderen Bewirtschaftungsverpflichtung nach der ELER-Regelung.
 
 (3) Ein begrünter Randstreifen einer Ackerlandfläche, der von untergeordneter Bedeutung ist, ist Ackerland. Eine untergeordnete Bedeutung liegt bei einer Breite von mehr als 15 Metern nicht vor.
 
@@ -130,9 +173,17 @@ Die Vorschriften dieser Verordnung gelten für die Durchführung des GAP-Direktz
 
 3. seit mindestens fünf Jahren nicht gepflügt worden sind.
 
+Hiervon ausgenommen sind Flächen, die am 1. Januar 2026 Ackerland waren. Satz 2 findet keine Anwendung, wenn der Betriebsinhaber bis spätestens zum Ablauf des 30. September 2026 gegenüber der zuständigen Behörde erklärt, dass Satz 2 auf eine bestimmte Fläche seines Betriebes nicht angewendet werden soll. Die Erklärung kann nicht geändert und nicht zurückgenommen werden.
+
 (2) Gras oder andere Grünfutterpflanzen sind
 
-1. alle krautartigen Pflanzen, die herkömmlicherweise in natürlichem Grünland anzutreffen sind oder die normalerweise Teil von Saatgutmischungen für Weideland oder Wiesen sind, unabhängig davon, ob die Flächen als Viehweiden genutzt werden, mit Ausnahme von a)Gras oder anderen Grünfutterpflanzen bei dem Anbau zur Erzeugung von Saatgut,b)Gras bei dem Anbau zur Erzeugung von Rollrasen undc)Leguminosen bei der Aussaat in Reinsaat oder in Mischungen von Leguminosen, solange diese Leguminosen auf der Fläche vorherrschen, und Gras oder anderen Grünfutterpflanzen bei dem Anbau zur Erzeugung von Saatgut, Gras bei dem Anbau zur Erzeugung von Rollrasen und Leguminosen bei der Aussaat in Reinsaat oder in Mischungen von Leguminosen, solange diese Leguminosen auf der Fläche vorherrschen, und
+1. alle krautartigen Pflanzen, die herkömmlicherweise in natürlichem Grünland anzutreffen sind oder die normalerweise Teil von Saatgutmischungen für Weideland oder Wiesen sind, unabhängig davon, ob die Flächen als Viehweiden genutzt werden, mit Ausnahme von
+
+a) Gras oder anderen Grünfutterpflanzen bei dem Anbau zur Erzeugung von Saatgut,
+
+b) Gras bei dem Anbau zur Erzeugung von Rollrasen und
+
+c) Leguminosen bei der Aussaat in Reinsaat oder in Mischungen von Leguminosen, solange diese Leguminosen auf der Fläche vorherrschen, und
 
 2. Pflanzen der Gattungen Juncus und Carex, soweit sie auf der Fläche gegenüber Gras oder anderen Grünfutterpflanzen im Sinne der Nummer 1 nicht vorherrschen.
 
@@ -154,7 +205,17 @@ Die Vorschriften dieser Verordnung gelten für die Durchführung des GAP-Direktz
 
 3. bei Ackerland ein Anspruch auf die Zahlung für dem Klima- und Umweltschutz förderliche Landbewirtschaftungsmethoden als im Umweltinteresse genutzte Fläche im Sinne des Artikels 46 Absatz 2 Buchstabe a der Verordnung (EU) Nr. 1307/2013 in der für das jeweilige Jahr geltenden Fassung bestand oder
 
-4. kein Fall des Absatzes 8 Nummer 4 vorliegt und Ackerland einer Verpflichtung zur Nutzung mit Gras oder anderen Grünfutterpflanzen unterlag a)im Rahmen einer Agrarumweltmaßnahme nach den Artikeln 22 bis 24 der Verordnung (EG) Nr. 1257/1999 in der für den Zeitpunkt der Verpflichtung geltenden Fassung,b)im Rahmen einer Agrarumweltmaßnahme nach Artikel 39 der Verordnung (EG) Nr. 1698/2005 in der für den Zeitpunkt der Verpflichtung geltenden Fassung,c)im Rahmen einer Agrarumwelt- und Klimamaßnahme nach Artikel 28 der Verordnung (EU) Nr. 1305/2013 in der für den Zeitpunkt der Verpflichtung geltenden Fassung,d)im Rahmen einer freiwilligen Umwelt-, Klima- oder anderen Bewirtschaftungsverpflichtung nach der ELER-Regelung in der für den Zeitpunkt der Verpflichtung geltenden Fassung odere)im Rahmen einer staatlich finanzierten freiwilligen Maßnahme, die mit den Vorgaben der in den Buchstaben a bis d genannten im Zeitpunkt der Verpflichtung jeweils geltenden Grundlage im Einklang stand. im Rahmen einer Agrarumweltmaßnahme nach den Artikeln 22 bis 24 der Verordnung (EG) Nr. 1257/1999 in der für den Zeitpunkt der Verpflichtung geltenden Fassung, im Rahmen einer Agrarumweltmaßnahme nach Artikel 39 der Verordnung (EG) Nr. 1698/2005 in der für den Zeitpunkt der Verpflichtung geltenden Fassung, im Rahmen einer Agrarumwelt- und Klimamaßnahme nach Artikel 28 der Verordnung (EU) Nr. 1305/2013 in der für den Zeitpunkt der Verpflichtung geltenden Fassung, im Rahmen einer freiwilligen Umwelt-, Klima- oder anderen Bewirtschaftungsverpflichtung nach der ELER-Regelung in der für den Zeitpunkt der Verpflichtung geltenden Fassung oder im Rahmen einer staatlich finanzierten freiwilligen Maßnahme, die mit den Vorgaben der in den Buchstaben a bis d genannten im Zeitpunkt der Verpflichtung jeweils geltenden Grundlage im Einklang stand.
+4. kein Fall des Absatzes 8 Nummer 4 vorliegt und Ackerland einer Verpflichtung zur Nutzung mit Gras oder anderen Grünfutterpflanzen unterlag
+
+a) im Rahmen einer Agrarumweltmaßnahme nach den Artikeln 22 bis 24 der Verordnung (EG) Nr. 1257/1999 in der für den Zeitpunkt der Verpflichtung geltenden Fassung,
+
+b) im Rahmen einer Agrarumweltmaßnahme nach Artikel 39 der Verordnung (EG) Nr. 1698/2005 in der für den Zeitpunkt der Verpflichtung geltenden Fassung,
+
+c) im Rahmen einer Agrarumwelt- und Klimamaßnahme nach Artikel 28 der Verordnung (EU) Nr. 1305/2013 in der für den Zeitpunkt der Verpflichtung geltenden Fassung,
+
+d) im Rahmen einer freiwilligen Umwelt-, Klima- oder anderen Bewirtschaftungsverpflichtung nach der ELER-Regelung in der für den Zeitpunkt der Verpflichtung geltenden Fassung oder
+
+e) im Rahmen einer staatlich finanzierten freiwilligen Maßnahme, die mit den Vorgaben der in den Buchstaben a bis d genannten im Zeitpunkt der Verpflichtung jeweils geltenden Grundlage im Einklang stand.
 
 (7) Dauergrünland sind, wenn Gras und andere Grünfutterpflanzen in Weidegebieten traditionell nicht vorherrschen oder nicht vorkommen, auch Flächen, die mit anderen Pflanzenarten im Sinne des Absatzes 3 bedeckt sind, die Teil eines etablierten lokalen Bewirtschaftungsverfahrens sind. Ein etabliertes lokales Bewirtschaftungsverfahren ist jede
 
@@ -162,7 +223,11 @@ Die Vorschriften dieser Verordnung gelten für die Durchführung des GAP-Direktz
 
 2. traditionelle Mahdnutzung,
 
-3. Praktik, die von Bedeutung ist a)für die Erhaltung der in Anhang I der Richtlinie 92/43/EWG genannten Lebensraumtypen und der in den Anhängen II und IV der Richtlinie 92/43/EWG genannten Arten oderb)für die Erhaltung der Lebensräume der unter die Richtlinie 2009/147/EG fallenden Arten oder für die Erhaltung der in Anhang I der Richtlinie 92/43/EWG genannten Lebensraumtypen und der in den Anhängen II und IV der Richtlinie 92/43/EWG genannten Arten oder für die Erhaltung der Lebensräume der unter die Richtlinie 2009/147/EG fallenden Arten oder
+3. Praktik, die von Bedeutung ist
+
+a) für die Erhaltung der in Anhang I der Richtlinie 92/43/EWG genannten Lebensraumtypen und der in den Anhängen II und IV der Richtlinie 92/43/EWG genannten Arten oder
+
+b) für die Erhaltung der Lebensräume der unter die Richtlinie 2009/147/EG fallenden Arten oder
 
 4. Kombination der in den Nummern 1 bis 3 genannten Praktiken.
 
@@ -198,7 +263,11 @@ Aktiver Betriebsinhaber ist ein Betriebsinhaber,
 
 5. der für das Vorjahr zu dem Jahr, für das ein Antrag auf Direktzahlungen gestellt wird, vor Anwendung von Sanktionen keinen Anspruch auf Direktzahlungen von über 5 000 Euro hatte,
 
-6. der a)für das Vorjahr zu dem Jahr, für das ein Antrag auf Direktzahlungen gestellt wird, keine Direktzahlungen beantragt hat undb)einen Anspruch hat, bei dem der Betrag, der sich ergibt durch die Multiplikation des Betrags von 225 Euro mit der Hektarzahl der förderfähigen Flächen, die er in dem Sammelantrag nach § 5 des GAP-Integriertes Verwaltungs- und Kontrollsystem-Gesetzes im Jahr der Antragstellung angegeben hat, nicht größer als 5 000 Euro ist, oder für das Vorjahr zu dem Jahr, für das ein Antrag auf Direktzahlungen gestellt wird, keine Direktzahlungen beantragt hat und einen Anspruch hat, bei dem der Betrag, der sich ergibt durch die Multiplikation des Betrags von 225 Euro mit der Hektarzahl der förderfähigen Flächen, die er in dem Sammelantrag nach § 5 des GAP-Integriertes Verwaltungs- und Kontrollsystem-Gesetzes im Jahr der Antragstellung angegeben hat, nicht größer als 5 000 Euro ist, oder
+6. der
+
+a) für das Vorjahr zu dem Jahr, für das ein Antrag auf Direktzahlungen gestellt wird, keine Direktzahlungen beantragt hat und
+
+b) einen Anspruch hat, bei dem der Betrag, der sich ergibt durch die Multiplikation des Betrags von 225 Euro mit der Hektarzahl der förderfähigen Flächen, die er in dem Sammelantrag nach § 5 des GAP-Integriertes Verwaltungs- und Kontrollsystem-Gesetzes im Jahr der Antragstellung angegeben hat, nicht größer als 5 000 Euro ist, oder
 
 7. der, sofern nicht bereits ein Fall nach den Nummern 1 bis 6 vorliegt, mindestens eine zusätzliche sozialversicherte Arbeitskraft, ausgenommen der Fall einer geringfügigen Beschäftigung, in seinem landwirtschaftlichen Betrieb beschäftigt.
 
@@ -212,7 +281,13 @@ Weitere Voraussetzung für die Eigenschaft als Junglandwirtin oder Junglandwirt 
 
 2. erfolgreich an von den zuständigen Stellen der Länder anerkannten Bildungsmaßnahmen im Agrarbereich zur Vermittlung von Kenntnissen und Fähigkeiten zur Führung eines landwirtschaftlichen Betriebs in einem Umfang von mindestens 300 Stunden teilgenommen hat oder
 
-3. mindestens zwei Jahre in einem oder mehreren landwirtschaftlichen Betrieben tätig war a)aufgrund eines Arbeitsvertrages mit einer vereinbarten regelmäßigen wöchentlichen Arbeitszeit von mindestens 15 Stunden,b)als mithelfende Familienangehörige oder mithelfender Familienangehöriger im Rahmen einer krankenversicherungspflichtigen Beschäftigung oderc)als Gesellschafterin oder Gesellschafter eines landwirtschaftlichen Betriebsinhabers mit einer im Rahmen des Gesellschaftsvertrages vereinbarten regelmäßigen wöchentlichen Leistung von Diensten im Umfang von mindestens 15 Stunden. aufgrund eines Arbeitsvertrages mit einer vereinbarten regelmäßigen wöchentlichen Arbeitszeit von mindestens 15 Stunden, als mithelfende Familienangehörige oder mithelfender Familienangehöriger im Rahmen einer krankenversicherungspflichtigen Beschäftigung oder als Gesellschafterin oder Gesellschafter eines landwirtschaftlichen Betriebsinhabers mit einer im Rahmen des Gesellschaftsvertrages vereinbarten regelmäßigen wöchentlichen Leistung von Diensten im Umfang von mindestens 15 Stunden.
+3. mindestens zwei Jahre in einem oder mehreren landwirtschaftlichen Betrieben tätig war
+
+a) aufgrund eines Arbeitsvertrages mit einer vereinbarten regelmäßigen wöchentlichen Arbeitszeit von mindestens 15 Stunden,
+
+b) als mithelfende Familienangehörige oder mithelfender Familienangehöriger im Rahmen einer krankenversicherungspflichtigen Beschäftigung oder
+
+c) als Gesellschafterin oder Gesellschafter eines landwirtschaftlichen Betriebsinhabers mit einer im Rahmen des Gesellschaftsvertrages vereinbarten regelmäßigen wöchentlichen Leistung von Diensten im Umfang von mindestens 15 Stunden.
 
 ### § 10 — Angaben nach § 33 Absatz 1 Satz 2 des GAP-Direktzahlungen-Gesetzes
 
@@ -224,11 +299,57 @@ Die §§ 3 bis 8 regeln horizontale Begriffsbestimmungen im Sinne des § 33 Absa
 
 (1) Der Begriff förderfähige Fläche umfasst vorbehaltlich des Absatzes 2 jede Fläche, die dem Betriebsinhaber in dem in § 13 Absatz 1 bezeichneten Zeitpunkt zur Verfügung steht und die jederzeit während des Kalenderjahres die Voraussetzungen einer der nachstehenden Nummern erfüllt:
 
-1. landwirtschaftliche Fläche des Betriebs, die in dem Jahr, für das Direktzahlungen beantragt werden, a)ausschließlich für eine landwirtschaftliche Tätigkeit genutzt wird oderb)hauptsächlich für eine landwirtschaftliche Tätigkeit genutzt wird, wenn die Fläche auch für eine nichtlandwirtschaftliche Tätigkeit genutzt wird, ausschließlich für eine landwirtschaftliche Tätigkeit genutzt wird oder hauptsächlich für eine landwirtschaftliche Tätigkeit genutzt wird, wenn die Fläche auch für eine nichtlandwirtschaftliche Tätigkeit genutzt wird,
+1. landwirtschaftliche Fläche des Betriebs, die in dem Jahr, für das Direktzahlungen beantragt werden,
 
-2. Fläche des Betriebs, die a)Landschaftselemente beinhaltet, die im Rahmen von nach dem GAP-Konditionalitäten-Gesetz oder nach einer Rechtsverordnung auf Grund des GAP-Konditionalitäten-Gesetzes zu beachtenden GLÖZ-Standards nicht beseitigt werden dürfen,b)andere als die von Buchstabe a umfassten Landschaftselemente bis zu einer Größe von 500 Quadratmetern je Landschaftselement umfasst, wenn diese anderen Landschaftselemente insgesamt höchstens 25 Prozent der Fläche der landwirtschaftlichen Parzelle einnehmen, wobei Landschaftselemente, die den von Buchstabe a erfassten Typen von Landschaftselementen entsprechen, nur berücksichtigt werden, wenn sie die für diese Landschaftselemente geltenden Mindestmaße unterschreiten, und Landschaftselemente beinhaltet, die im Rahmen von nach dem GAP-Konditionalitäten-Gesetz oder nach einer Rechtsverordnung auf Grund des GAP-Konditionalitäten-Gesetzes zu beachtenden GLÖZ-Standards nicht beseitigt werden dürfen, andere als die von Buchstabe a umfassten Landschaftselemente bis zu einer Größe von 500 Quadratmetern je Landschaftselement umfasst, wenn diese anderen Landschaftselemente insgesamt höchstens 25 Prozent der Fläche der landwirtschaftlichen Parzelle einnehmen, wobei Landschaftselemente, die den von Buchstabe a erfassten Typen von Landschaftselementen entsprechen, nur berücksichtigt werden, wenn sie die für diese Landschaftselemente geltenden Mindestmaße unterschreiten, und
+a) ausschließlich für eine landwirtschaftliche Tätigkeit genutzt wird oder
 
-3. Fläche des Betriebs, für die ein Anspruch auf Zahlung der Einkommensgrundstützung nach § 4 des GAP-Direktzahlungen-Gesetzes oder im Rahmen der Basisprämienregelung nach Titel III der Verordnung (EU) Nr. 1307/2013 in der für den Zeitpunkt der Verpflichtung geltenden Fassung bestand und die keine förderfähige Fläche nach den Nummern 1 oder 2 ist: a)infolge der Anwendung einer der folgenden Richtlinien auf diese Fläche: aa)der Richtlinie 92/43/EWG,bb)der Richtlinie 2000/60/EG odercc)der Richtlinie 2009/147/EG,b)infolge einer flächenbezogenen Maßnahme nach der in § 1 genannten Unionsregelung oder der ELER-Regelung, die nach dem ab dem Jahr 2023 geltenden Recht der Europäischen Union dem Integrierten Verwaltungs- und Kontrollsystem unterliegt und die Erzeugung von Erzeugnissen, die nicht in Anhang I des Vertrags über die Arbeitsweise der Europäischen Union aufgeführt sind, mittels Paludikultur erlaubt, oder einer nationalen Maßnahme zur Erhaltung der biologischen Vielfalt oder Verringerung der Treibhausgasemissionen, deren Voraussetzungen mit solchen flächenbezogenen Maßnahmen im Einklang stehen, wenn die flächenbezogene Maßnahme oder die nationale Maßnahme beiträgt zu einem oder mehreren der folgenden Ziele: aa)Klimaschutz und Anpassung an den Klimawandel, auch durch Verringerung der Treibhausgasemissionen und Verbesserung der Kohlenstoffbindung, sowie Förderung nachhaltiger Energie,bb)Förderung der nachhaltigen Entwicklung und der effizienten Bewirtschaftung natürlicher Ressourcen wie Wasser, Böden und Luft, auch durch Verringerung der Abhängigkeit von Chemikalien, sowiecc)Eindämmung und Umkehrung des Verlusts an biologischer Vielfalt, Verbesserung von Ökosystemleistungen und Erhaltung von Lebensräumen und Landschaften,c)für die Laufzeit einer Aufforstungsverpflichtung des Betriebsinhabers aa)im Rahmen einer Maßnahme nach Artikel 31 der Verordnung (EG) Nr. 1257/1999 in der für den Zeitpunkt der Verpflichtung geltenden Fassung,bb)im Rahmen einer Maßnahme nach Artikel 43 der Verordnung (EG) Nr. 1698/2005 in der für den Zeitpunkt der Verpflichtung geltenden Fassung,cc)im Rahmen einer Maßnahme nach Artikel 22 der Verordnung (EU) Nr. 1305/2013 in der für den Zeitpunkt der Verpflichtung geltenden Fassung,dd)im Rahmen einer freiwilligen Umwelt-, Klima- oder anderen Bewirtschaftungsverpflichtung oder einer Unterstützung für Investitionen nach der ELER-Regelung in der für den Zeitpunkt der Verpflichtung geltenden Fassung oderee)im Rahmen einer aus öffentlichen Mitteln finanzierten freiwilligen Maßnahme, die mit den in den Doppelbuchstaben bb bis dd genannten im Zeitpunkt der Verpflichtung jeweils geltenden Grundlage im Einklang steht oderd)für die Laufzeit einer Stilllegungsverpflichtung des Betriebsinhabers aa)im Rahmen einer Agrarumweltmaßnahme nach den Artikeln 22 bis 24 der Verordnung (EG) Nr. 1257/1999 in der für den Zeitpunkt der Verpflichtung geltenden Fassung,bb)im Rahmen einer Agrarumweltmaßnahme nach Artikel 39 der Verordnung (EG) Nr. 1698/2005 in der für den Zeitpunkt der Verpflichtung geltenden Fassung,cc)im Rahmen einer Agrarumwelt- und Klimamaßnahme nach Artikel 28 der Verordnung (EU) Nr. 1305/2013 in der für den Zeitpunkt der Verpflichtung geltenden Fassung oderdd)im Rahmen einer freiwilligen Umwelt-, Klima- oder anderen Bewirtschaftungsverpflichtung nach der ELER-Regelung in der für den Zeitpunkt der Verpflichtung geltenden Fassung. infolge der Anwendung einer der folgenden Richtlinien auf diese Fläche: aa)der Richtlinie 92/43/EWG,bb)der Richtlinie 2000/60/EG odercc)der Richtlinie 2009/147/EG, der Richtlinie 92/43/EWG, der Richtlinie 2000/60/EG oder der Richtlinie 2009/147/EG, infolge einer flächenbezogenen Maßnahme nach der in § 1 genannten Unionsregelung oder der ELER-Regelung, die nach dem ab dem Jahr 2023 geltenden Recht der Europäischen Union dem Integrierten Verwaltungs- und Kontrollsystem unterliegt und die Erzeugung von Erzeugnissen, die nicht in Anhang I des Vertrags über die Arbeitsweise der Europäischen Union aufgeführt sind, mittels Paludikultur erlaubt, oder einer nationalen Maßnahme zur Erhaltung der biologischen Vielfalt oder Verringerung der Treibhausgasemissionen, deren Voraussetzungen mit solchen flächenbezogenen Maßnahmen im Einklang stehen, wenn die flächenbezogene Maßnahme oder die nationale Maßnahme beiträgt zu einem oder mehreren der folgenden Ziele: aa)Klimaschutz und Anpassung an den Klimawandel, auch durch Verringerung der Treibhausgasemissionen und Verbesserung der Kohlenstoffbindung, sowie Förderung nachhaltiger Energie,bb)Förderung der nachhaltigen Entwicklung und der effizienten Bewirtschaftung natürlicher Ressourcen wie Wasser, Böden und Luft, auch durch Verringerung der Abhängigkeit von Chemikalien, sowiecc)Eindämmung und Umkehrung des Verlusts an biologischer Vielfalt, Verbesserung von Ökosystemleistungen und Erhaltung von Lebensräumen und Landschaften, Klimaschutz und Anpassung an den Klimawandel, auch durch Verringerung der Treibhausgasemissionen und Verbesserung der Kohlenstoffbindung, sowie Förderung nachhaltiger Energie, Förderung der nachhaltigen Entwicklung und der effizienten Bewirtschaftung natürlicher Ressourcen wie Wasser, Böden und Luft, auch durch Verringerung der Abhängigkeit von Chemikalien, sowie Eindämmung und Umkehrung des Verlusts an biologischer Vielfalt, Verbesserung von Ökosystemleistungen und Erhaltung von Lebensräumen und Landschaften, für die Laufzeit einer Aufforstungsverpflichtung des Betriebsinhabers aa)im Rahmen einer Maßnahme nach Artikel 31 der Verordnung (EG) Nr. 1257/1999 in der für den Zeitpunkt der Verpflichtung geltenden Fassung,bb)im Rahmen einer Maßnahme nach Artikel 43 der Verordnung (EG) Nr. 1698/2005 in der für den Zeitpunkt der Verpflichtung geltenden Fassung,cc)im Rahmen einer Maßnahme nach Artikel 22 der Verordnung (EU) Nr. 1305/2013 in der für den Zeitpunkt der Verpflichtung geltenden Fassung,dd)im Rahmen einer freiwilligen Umwelt-, Klima- oder anderen Bewirtschaftungsverpflichtung oder einer Unterstützung für Investitionen nach der ELER-Regelung in der für den Zeitpunkt der Verpflichtung geltenden Fassung oderee)im Rahmen einer aus öffentlichen Mitteln finanzierten freiwilligen Maßnahme, die mit den in den Doppelbuchstaben bb bis dd genannten im Zeitpunkt der Verpflichtung jeweils geltenden Grundlage im Einklang steht oder im Rahmen einer Maßnahme nach Artikel 31 der Verordnung (EG) Nr. 1257/1999 in der für den Zeitpunkt der Verpflichtung geltenden Fassung, im Rahmen einer Maßnahme nach Artikel 43 der Verordnung (EG) Nr. 1698/2005 in der für den Zeitpunkt der Verpflichtung geltenden Fassung, im Rahmen einer Maßnahme nach Artikel 22 der Verordnung (EU) Nr. 1305/2013 in der für den Zeitpunkt der Verpflichtung geltenden Fassung, im Rahmen einer freiwilligen Umwelt-, Klima- oder anderen Bewirtschaftungsverpflichtung oder einer Unterstützung für Investitionen nach der ELER-Regelung in der für den Zeitpunkt der Verpflichtung geltenden Fassung oder im Rahmen einer aus öffentlichen Mitteln finanzierten freiwilligen Maßnahme, die mit den in den Doppelbuchstaben bb bis dd genannten im Zeitpunkt der Verpflichtung jeweils geltenden Grundlage im Einklang steht oder für die Laufzeit einer Stilllegungsverpflichtung des Betriebsinhabers aa)im Rahmen einer Agrarumweltmaßnahme nach den Artikeln 22 bis 24 der Verordnung (EG) Nr. 1257/1999 in der für den Zeitpunkt der Verpflichtung geltenden Fassung,bb)im Rahmen einer Agrarumweltmaßnahme nach Artikel 39 der Verordnung (EG) Nr. 1698/2005 in der für den Zeitpunkt der Verpflichtung geltenden Fassung,cc)im Rahmen einer Agrarumwelt- und Klimamaßnahme nach Artikel 28 der Verordnung (EU) Nr. 1305/2013 in der für den Zeitpunkt der Verpflichtung geltenden Fassung oderdd)im Rahmen einer freiwilligen Umwelt-, Klima- oder anderen Bewirtschaftungsverpflichtung nach der ELER-Regelung in der für den Zeitpunkt der Verpflichtung geltenden Fassung. im Rahmen einer Agrarumweltmaßnahme nach den Artikeln 22 bis 24 der Verordnung (EG) Nr. 1257/1999 in der für den Zeitpunkt der Verpflichtung geltenden Fassung, im Rahmen einer Agrarumweltmaßnahme nach Artikel 39 der Verordnung (EG) Nr. 1698/2005 in der für den Zeitpunkt der Verpflichtung geltenden Fassung, im Rahmen einer Agrarumwelt- und Klimamaßnahme nach Artikel 28 der Verordnung (EU) Nr. 1305/2013 in der für den Zeitpunkt der Verpflichtung geltenden Fassung oder im Rahmen einer freiwilligen Umwelt-, Klima- oder anderen Bewirtschaftungsverpflichtung nach der ELER-Regelung in der für den Zeitpunkt der Verpflichtung geltenden Fassung.
+b) hauptsächlich für eine landwirtschaftliche Tätigkeit genutzt wird, wenn die Fläche auch für eine nichtlandwirtschaftliche Tätigkeit genutzt wird,
+
+2. Fläche des Betriebs, die
+
+a) Landschaftselemente beinhaltet, die im Rahmen von nach dem GAP-Konditionalitäten-Gesetz oder nach einer Rechtsverordnung auf Grund des GAP-Konditionalitäten-Gesetzes zu beachtenden GLÖZ-Standards nicht beseitigt werden dürfen,
+
+b) andere als die von Buchstabe a umfassten Landschaftselemente bis zu einer Größe von 500 Quadratmetern je Landschaftselement umfasst, wenn diese anderen Landschaftselemente insgesamt höchstens 25 Prozent der Fläche der landwirtschaftlichen Parzelle einnehmen, wobei Landschaftselemente, die den von Buchstabe a erfassten Typen von Landschaftselementen entsprechen, nur berücksichtigt werden, wenn sie die für diese Landschaftselemente geltenden Mindestmaße unterschreiten, und
+
+3. Fläche des Betriebs, für die ein Anspruch auf Zahlung der Einkommensgrundstützung nach § 4 des GAP-Direktzahlungen-Gesetzes oder im Rahmen der Basisprämienregelung nach Titel III der Verordnung (EU) Nr. 1307/2013 in der für den Zeitpunkt der Verpflichtung geltenden Fassung bestand und die keine förderfähige Fläche nach den Nummern 1 oder 2 ist:
+
+a) infolge der Anwendung einer der folgenden Richtlinien auf diese Fläche:
+
+aa) der Richtlinie 92/43/EWG,
+
+bb) der Richtlinie 2000/60/EG oder
+
+cc) der Richtlinie 2009/147/EG,
+
+b) infolge einer flächenbezogenen Maßnahme nach der in § 1 genannten Unionsregelung oder der ELER-Regelung, die nach dem ab dem Jahr 2023 geltenden Recht der Europäischen Union dem Integrierten Verwaltungs- und Kontrollsystem unterliegt und die Erzeugung von Erzeugnissen, die nicht in Anhang I des Vertrags über die Arbeitsweise der Europäischen Union aufgeführt sind, mittels Paludikultur erlaubt, oder einer nationalen Maßnahme zur Erhaltung der biologischen Vielfalt oder Verringerung der Treibhausgasemissionen, deren Voraussetzungen mit solchen flächenbezogenen Maßnahmen im Einklang stehen, wenn die flächenbezogene Maßnahme oder die nationale Maßnahme beiträgt zu einem oder mehreren der folgenden Ziele:
+
+aa) Klimaschutz und Anpassung an den Klimawandel, auch durch Verringerung der Treibhausgasemissionen und Verbesserung der Kohlenstoffbindung, sowie Förderung nachhaltiger Energie,
+
+bb) Förderung der nachhaltigen Entwicklung und der effizienten Bewirtschaftung natürlicher Ressourcen wie Wasser, Böden und Luft, auch durch Verringerung der Abhängigkeit von Chemikalien, sowie
+
+cc) Eindämmung und Umkehrung des Verlusts an biologischer Vielfalt, Verbesserung von Ökosystemleistungen und Erhaltung von Lebensräumen und Landschaften,
+
+c) für die Laufzeit einer Aufforstungsverpflichtung des Betriebsinhabers
+
+aa) im Rahmen einer Maßnahme nach Artikel 31 der Verordnung (EG) Nr. 1257/1999 in der für den Zeitpunkt der Verpflichtung geltenden Fassung,
+
+bb) im Rahmen einer Maßnahme nach Artikel 43 der Verordnung (EG) Nr. 1698/2005 in der für den Zeitpunkt der Verpflichtung geltenden Fassung,
+
+cc) im Rahmen einer Maßnahme nach Artikel 22 der Verordnung (EU) Nr. 1305/2013 in der für den Zeitpunkt der Verpflichtung geltenden Fassung,
+
+dd) im Rahmen einer freiwilligen Umwelt-, Klima- oder anderen Bewirtschaftungsverpflichtung oder einer Unterstützung für Investitionen nach der ELER-Regelung in der für den Zeitpunkt der Verpflichtung geltenden Fassung oder
+
+ee) im Rahmen einer aus öffentlichen Mitteln finanzierten freiwilligen Maßnahme, die mit den in den Doppelbuchstaben bb bis dd genannten im Zeitpunkt der Verpflichtung jeweils geltenden Grundlage im Einklang steht oder
+
+d) für die Laufzeit einer Stilllegungsverpflichtung des Betriebsinhabers
+
+aa) im Rahmen einer Agrarumweltmaßnahme nach den Artikeln 22 bis 24 der Verordnung (EG) Nr. 1257/1999 in der für den Zeitpunkt der Verpflichtung geltenden Fassung,
+
+bb) im Rahmen einer Agrarumweltmaßnahme nach Artikel 39 der Verordnung (EG) Nr. 1698/2005 in der für den Zeitpunkt der Verpflichtung geltenden Fassung,
+
+cc) im Rahmen einer Agrarumwelt- und Klimamaßnahme nach Artikel 28 der Verordnung (EU) Nr. 1305/2013 in der für den Zeitpunkt der Verpflichtung geltenden Fassung oder
+
+dd) im Rahmen einer freiwilligen Umwelt-, Klima- oder anderen Bewirtschaftungsverpflichtung nach der ELER-Regelung in der für den Zeitpunkt der Verpflichtung geltenden Fassung.
 
 (2) Eine zum Hanfanbau genutzte Fläche nach Absatz 1 Nummer 1 ist nur förderfähig, wenn
 
@@ -236,7 +357,11 @@ Die §§ 3 bis 8 regeln horizontale Begriffsbestimmungen im Sinne des § 33 Absa
 
 2. der Tetrahydrocannabinolgehalt der verwendeten Hanfsorte, ermittelt nach der Methode, deren Anwendung die in § 1 genannte Unionsregelung den Mitgliedstaaten der Europäischen Union für diesen Zweck vorschreibt, im Durchschnitt aller Proben der betreffenden Hanfsorte in zwei aufeinanderfolgenden Jahren nicht größer als 0,3 Prozent war und
 
-3. das verwendete Saatgut zertifiziert ist a)nach der Richtlinie 2002/57/EG oderb)im Fall einer Erhaltungssorte nach Artikel 10 der Richtlinie 2008/62/EG. nach der Richtlinie 2002/57/EG oder im Fall einer Erhaltungssorte nach Artikel 10 der Richtlinie 2008/62/EG.
+3. das verwendete Saatgut zertifiziert ist
+
+a) nach der Richtlinie 2002/57/EG oder
+
+b) im Fall einer Erhaltungssorte nach Artikel 10 der Richtlinie 2008/62/EG.
 
 ### § 12 — Hauptsächliche Nutzung für eine landwirtschaftliche Tätigkeit
 
@@ -254,7 +379,13 @@ Die §§ 3 bis 8 regeln horizontale Begriffsbestimmungen im Sinne des § 33 Absa
 
 (3) Die landwirtschaftliche Tätigkeit ist in der Regel stark eingeschränkt im Sinne des Absatzes 1, wenn
 
-1. die nichtlandwirtschaftliche Tätigkeit führt zu a)einer Zerstörung der Kulturpflanze oder Grasnarbe,b)einer wesentlichen Beeinträchtigung des Bewuchses oderc)einer wesentlichen Minderung des Ertrages, einer Zerstörung der Kulturpflanze oder Grasnarbe, einer wesentlichen Beeinträchtigung des Bewuchses oder einer wesentlichen Minderung des Ertrages,
+1. die nichtlandwirtschaftliche Tätigkeit führt zu
+
+a) einer Zerstörung der Kulturpflanze oder Grasnarbe,
+
+b) einer wesentlichen Beeinträchtigung des Bewuchses oder
+
+c) einer wesentlichen Minderung des Ertrages,
 
 2. innerhalb der Vegetationsperiode oder in dem Fall, dass Ackerland mit Kulturpflanzen genutzt wird, innerhalb der Vegetationsperiode in dem Zeitraum zwischen der Aussaat oder der Pflanzung und der Ernte eine nichtlandwirtschaftliche Tätigkeit, die eine gleichzeitige landwirtschaftliche Tätigkeit in diesem Zeitraum erheblich beeinträchtigt oder ausschließt, länger als 14 aufeinanderfolgende Tage andauert oder an insgesamt mehr als 21 Tagen im Kalenderjahr durchgeführt wird,
 
@@ -268,7 +399,11 @@ Die §§ 3 bis 8 regeln horizontale Begriffsbestimmungen im Sinne des § 33 Absa
 
 2. dem Luftverkehr dienende Funktionsflächen, insbesondere Roll-, Start- und Landebahnen,
 
-3. Flächen, die für Freizeit- oder Erholungszwecke oder zum Sport genutzt werden und hierfür eingerichtet sind oder in einem hierfür bestimmten Zustand erhalten werden, es sei denn, a)der Betriebsinhaber weist nach, dass die landwirtschaftliche Tätigkeit dadurch nicht stark eingeschränkt ist, oderb)die Fläche wird außerhalb der Vegetationsperiode für Wintersport genutzt, der Betriebsinhaber weist nach, dass die landwirtschaftliche Tätigkeit dadurch nicht stark eingeschränkt ist, oder die Fläche wird außerhalb der Vegetationsperiode für Wintersport genutzt,
+3. Flächen, die für Freizeit- oder Erholungszwecke oder zum Sport genutzt werden und hierfür eingerichtet sind oder in einem hierfür bestimmten Zustand erhalten werden, es sei denn,
+
+a) der Betriebsinhaber weist nach, dass die landwirtschaftliche Tätigkeit dadurch nicht stark eingeschränkt ist, oder
+
+b) die Fläche wird außerhalb der Vegetationsperiode für Wintersport genutzt,
 
 4. Parkanlagen und Ziergärten,
 
@@ -283,6 +418,8 @@ Die §§ 3 bis 8 regeln horizontale Begriffsbestimmungen im Sinne des § 33 Absa
 1. eine Bearbeitung der Fläche unter Einsatz üblicher landwirtschaftlicher Methoden, Maschinen und Geräte nicht ausschließt und
 
 2. die landwirtschaftlich nutzbare Fläche unter Zugrundelegung der DIN SPEC 91434:2021-05 um höchstens 15 Prozent verringert.
+
+Die genannte DIN-SPEC-Norm ist bei der Beuth Verlag GmbH, Berlin, zu beziehen und ist in der Deutschen Nationalbibliothek archivmäßig gesichert niedergelegt.
 
 ### § 13 — Verfügbarkeit der förderfähigen Flächen
 
@@ -346,7 +483,13 @@ Der in § 34 Absatz 2 des GAP-Direktzahlungen-Gesetzes genannte Faktor beträgt 
 
 2. die während des Zeitraums vom 15. Mai des Jahres, für das die Zahlung beantragt wird, bis zum 15. August desselben Jahres (Haltungszeitraum) im Betrieb gehalten werden und
 
-3. für die spätestens am letzten Tag des Haltungszeitraums die Pflichten zur Kennzeichnung und Registrierung von gehaltenen Schafen und Ziegen erfüllt sind nach a)Teil IV Titel I Kapitel 2 Abschnitt 1 der Verordnung (EU) 2016/429,b)den Rechtsakten der Europäischen Union, die im Rahmen der in Buchstabe a genannten Vorschriften und zu deren Durchführung erlassen worden sind oder werden, sowiec)der Viehverkehrsverordnung. Teil IV Titel I Kapitel 2 Abschnitt 1 der Verordnung (EU) 2016/429, den Rechtsakten der Europäischen Union, die im Rahmen der in Buchstabe a genannten Vorschriften und zu deren Durchführung erlassen worden sind oder werden, sowie der Viehverkehrsverordnung.
+3. für die spätestens am letzten Tag des Haltungszeitraums die Pflichten zur Kennzeichnung und Registrierung von gehaltenen Schafen und Ziegen erfüllt sind nach
+
+a) Teil IV Titel I Kapitel 2 Abschnitt 1 der Verordnung (EU) 2016/429,
+
+b) den Rechtsakten der Europäischen Union, die im Rahmen der in Buchstabe a genannten Vorschriften und zu deren Durchführung erlassen worden sind oder werden, sowie
+
+c) der Viehverkehrsverordnung.
 
 (4) Scheidet ein Tier aufgrund natürlicher Lebensumstände aus dem Bestand aus, ist die Anforderung des Absatzes 3 Nummer 2 gewahrt, wenn es unverzüglich nach dem Ausscheiden durch ein anderes förderfähiges Tier ersetzt wird.
 
@@ -368,7 +511,13 @@ Der in § 34 Absatz 2 des GAP-Direktzahlungen-Gesetzes genannte Faktor beträgt 
 
 2. die während des Zeitraums vom 15. Mai des Jahres, für das die Zahlung beantragt wird, bis zum 15. August desselben Jahres (Haltungszeitraum) im Betrieb gehalten werden und
 
-3. für die spätestens am letzten Tag des Haltungszeitraums die Pflichten zur Kennzeichnung und Registrierung von gehaltenen Rindern erfüllt sind nach a)Teil IV Titel I Kapitel 2 Abschnitt 1 der Verordnung (EU) 2016/429,b)den Rechtsakten der Europäischen Union, die im Rahmen der in Buchstabe a genannten Vorschriften und zu deren Durchführung erlassen worden sind oder werden, sowiec)der Viehverkehrsverordnung. Teil IV Titel I Kapitel 2 Abschnitt 1 der Verordnung (EU) 2016/429, den Rechtsakten der Europäischen Union, die im Rahmen der in Buchstabe a genannten Vorschriften und zu deren Durchführung erlassen worden sind oder werden, sowie der Viehverkehrsverordnung.
+3. für die spätestens am letzten Tag des Haltungszeitraums die Pflichten zur Kennzeichnung und Registrierung von gehaltenen Rindern erfüllt sind nach
+
+a) Teil IV Titel I Kapitel 2 Abschnitt 1 der Verordnung (EU) 2016/429,
+
+b) den Rechtsakten der Europäischen Union, die im Rahmen der in Buchstabe a genannten Vorschriften und zu deren Durchführung erlassen worden sind oder werden, sowie
+
+c) der Viehverkehrsverordnung.
 
 (3) Scheidet ein Tier im Haltungszeitraum aufgrund natürlicher Lebensumstände aus dem Bestand aus, ist die Anforderung des Absatzes 2 Nummer 2 gewahrt, wenn es unverzüglich nach dem Ausscheiden durch ein anderes förderfähiges Tier ersetzt wird.
 
@@ -394,7 +543,19 @@ Der in § 34 Absatz 2 des GAP-Direktzahlungen-Gesetzes genannte Faktor beträgt 
 
 (3) Grundlagen der Berechnung der tatsächlichen Einheitsbeträge sind
 
-1. die geplanten Einheitsbeträge für die Direktzahlungen, nämlich a)die Einkommensgrundstützung,b)die Umverteilungseinkommensstützung,c)die Junglandwirte-Einkommensstützung,d)jede Öko-Regelung,e)die Zahlung für Mutterschafe und -ziegen,f)die Zahlung für Mutterkühe, die Einkommensgrundstützung, die Umverteilungseinkommensstützung, die Junglandwirte-Einkommensstützung, jede Öko-Regelung, die Zahlung für Mutterschafe und -ziegen, die Zahlung für Mutterkühe,
+1. die geplanten Einheitsbeträge für die Direktzahlungen, nämlich
+
+a) die Einkommensgrundstützung,
+
+b) die Umverteilungseinkommensstützung,
+
+c) die Junglandwirte-Einkommensstützung,
+
+d) jede Öko-Regelung,
+
+e) die Zahlung für Mutterschafe und -ziegen,
+
+f) die Zahlung für Mutterkühe,
 
 2. für jeden geplanten Einheitsbetrag die Gesamtzahl der von den Ländern nach § 30 des GAP-Direktzahlungen-Gesetzes mitgeteilten Einheiten (begünstigungsfähige Einheiten),
 
@@ -462,6 +623,8 @@ Der in § 34 Absatz 2 des GAP-Direktzahlungen-Gesetzes genannte Faktor beträgt 
 
 4. ein Differenzwert im Fall der Öko-Regelungen des Jahres 2027 nicht berücksichtigt wird.
 
+Die sich nach Satz 1 ergebende Summe der zu berücksichtigenden Differenzwerte sind die Restmittel.
+
 ### § 25 — Anpassung von vorläufigen Einheitsbeträgen durch Verwendung von Restmitteln
 
 (1) Die Restmittel werden nach Maßgabe der Absätze 2 bis 4 verwendet, um die nach § 23 Absatz 3, 5 bis 7 und 9 bis 11 berechneten vorläufigen Einheitsbeträge zu erhöhen.
@@ -482,7 +645,11 @@ Der in § 34 Absatz 2 des GAP-Direktzahlungen-Gesetzes genannte Faktor beträgt 
 
 1. unter den jeweiligen geplanten Mindesteinheitsbetrag nicht stattfindet,
 
-2. der vorläufigen Einheitsbeträge für die Umverteilungseinkommensstützung a)nur erfolgt, wenn die Summe der Produkte aus den jeweiligen vorläufigen Einheitsbeträgen vor Absenkung und den jeweiligen begünstigungsfähigen Einheiten größer ist als 10 Prozent der einschlägigen Zuweisung nach § 5 Absatz 2 des GAP-Direktzahlungen-Gesetzes, undb)nur soweit erfolgt, bis die Summe der Produkte aus den jeweiligen abgesenkten vorläufigen Einheitsbeträgen und der jeweiligen Anzahl der begünstigungsfähigen Einheiten gleich 10 Prozent der einschlägigen Zuweisung nach § 5 Absatz 2 des GAP-Direktzahlungen-Gesetzes ist, sowie nur erfolgt, wenn die Summe der Produkte aus den jeweiligen vorläufigen Einheitsbeträgen vor Absenkung und den jeweiligen begünstigungsfähigen Einheiten größer ist als 10 Prozent der einschlägigen Zuweisung nach § 5 Absatz 2 des GAP-Direktzahlungen-Gesetzes, und nur soweit erfolgt, bis die Summe der Produkte aus den jeweiligen abgesenkten vorläufigen Einheitsbeträgen und der jeweiligen Anzahl der begünstigungsfähigen Einheiten gleich 10 Prozent der einschlägigen Zuweisung nach § 5 Absatz 2 des GAP-Direktzahlungen-Gesetzes ist, sowie
+2. der vorläufigen Einheitsbeträge für die Umverteilungseinkommensstützung
+
+a) nur erfolgt, wenn die Summe der Produkte aus den jeweiligen vorläufigen Einheitsbeträgen vor Absenkung und den jeweiligen begünstigungsfähigen Einheiten größer ist als 10 Prozent der einschlägigen Zuweisung nach § 5 Absatz 2 des GAP-Direktzahlungen-Gesetzes, und
+
+b) nur soweit erfolgt, bis die Summe der Produkte aus den jeweiligen abgesenkten vorläufigen Einheitsbeträgen und der jeweiligen Anzahl der begünstigungsfähigen Einheiten gleich 10 Prozent der einschlägigen Zuweisung nach § 5 Absatz 2 des GAP-Direktzahlungen-Gesetzes ist, sowie
 
 3. der vorläufigen Einheitsbeträge für die Junglandwirte-Einkommensstützung und für die Öko-Regelungen nicht stattfindet.
 
@@ -526,39 +693,158 @@ Ist ein Verstoß gegen eine Voraussetzung für die Gewährung einer Direktzahlun
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage 1 — (zu § 4 Absatz 2)
+### Anlage 1 — (zu § 4 Absatz 2) Arten von Gehölzpflanzen, deren Anbau bei Agroforstsystemen ausgeschlossen ist
+
+(Fundstelle: BGBl. I 2022, 153; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| Botanische Bezeichnung | Deutsche Bezeichnung |
+| --- | --- |
+| Acer negundo | Eschen-Ahorn |
+| Buddleja davidii | Schmetterlingsstrauch |
+| Fraxinus pennsylvanica | Rot-Esche |
+| Prunus serotina | Späte Traubenkirsche |
+| Rhus typhina | Essigbaum |
+| Robinia pseudoacacia | Robinie |
+| Rosa rugosa | Kartoffel-Rose |
+| Symphoricarpos albus | Gewöhnliche Schneebeere |
+| Quercus rubra | Roteiche |
+| Paulownia tomentosa und ihre Hybriden, sofern sie nicht steril sind | Blauglockenbaum |
 
 Die Negativliste gilt für Agroforstsysteme, die ab dem 1. Januar 2022 neu angelegt werden. Der Ausschluss nicht steriler Hybride von Paulownia tomentosa gilt für Agroforstsysteme, die nach dem 31. Dezember 2024 angelegt werden.
 
-### Anlage 2 — (zu § 6 Absatz 3)
+### Anlage 2 — (zu § 6 Absatz 3) Für Niederwald mit Kurzumtrieb zulässige Arten
 
-### Anlage 3 — (zu § 15 Absatz 2)
+(Fundstelle: BGBl. I 2022, 154)
 
-### Anlage 4 — (zu § 16 Absatz 1)
+| Gattung | Art |  |  |
+| --- | --- | --- | --- |
+| Botanische Bezeichnung | Deutsche Bezeichnung | Botanische Bezeichnung | Deutsche Bezeichnung |
+| Salix | Weiden | alle Arten |  |
+| Populus | Pappeln | alle Arten |  |
+| Robinia¹ | Robinien | alle Arten |  |
+| Betula | Birken | alle Arten |  |
+| Alnus | Erlen | alle Arten |  |
+| Fraxinus | Eschen | F. excelsior | Gemeine Esche |
+| Quercus | Eichen | Q. robur | Stieleiche |
+| Q. petraea | Traubeneiche |  |  |
+| Q. rubra | Roteiche |  |  |
 
-1. § 20 Absatz 1 Nummer 1 des GAP-Direktzahlungen-Gesetzesa)§ 20 Absatz 1 Nummer 1 Buchstabe a des GAP-Direktzahlungen-Gesetzes Antragsjahr 2023Antragsjahr 2024Antragsjahr 2025Antragsjahr 2026Geplanter Einheitsbetrag Stufe 11 300 Euro1 300 Euro1 300 Euro1 300 EuroGeplanter Einheitsbetrag Stufe 2500 Euro500 Euro500 Euro500 EuroGeplanter Einheitsbetrag Stufe 3300 Euro300 Euro300 Euro300 EuroFür die nach Anlage 5 Nummer 1.1.2 begünstigungsfähige Fläche im Umfang von bis zu 1 Prozent des förderfähigen Ackerlands wird der geplante Einheitsbetrag Stufe 1 angewendet. Abweichend von Satz 1 wird der geplante Einheitsbetrag Stufe 1 in dem in Anlage 5 Nummer 1.1.1 Satz 4 genannten Fall im Umfang von bis zu 1 Hektar begünstigungsfähiger Fläche auch dann angewendet, wenn diese Fläche größer ist als 1 Prozent des förderfähigen Ackerlands des Betriebs. Für die darüber hinausgehende nach Anlage 5 Nummer 1.1.2 begünstigungsfähige Fläche bis zum Umfang von 2 Prozent des förderfähigen Ackerlands wird der geplante Einheitsbetrag Stufe 2 angewendet. Für die darüber hinausgehende nach Anlage 5 Nummer 1.1.2 begünstigungsfähige Fläche wird der geplante Einheitsbetrag Stufe 3 angewendet.b)§ 20 Absatz 1 Nummer 1 Buchstabe b des GAP-Direktzahlungen-Gesetzes Antragsjahr 2023Antragsjahr 2024Antragsjahr 2025Antragsjahr 2026Geplanter Einheitsbetrag150 Euro200 Euro200 Euro200 Euroc)§ 20 Absatz 1 Nummer 1 Buchstabe c des GAP-Direktzahlungen-Gesetzes Antragsjahr 2023Antragsjahr 2024Antragsjahr 2025Antragsjahr 2026Geplanter Einheitsbetrag150 Euro200 Euro200 Euro200 Eurod)§ 20 Absatz 1 Nummer 1 Buchstabe d des GAP-Direktzahlungen-Gesetzes Antragsjahr 2023Antragsjahr 2024Antragsjahr 2025Antragsjahr 2026Geplanter Einheitsbetrag Stufe 1900 Euro900 Euro900 Euro1 000 EuroGeplanter Einheitsbetrag Stufe 2400 Euro400 Euro400 Euro450 EuroGeplanter Einheitsbetrag Stufe 3200 Euro200 Euro200 Euro200 EuroFür die nach Anlage 5 Nummer 1.4 begünstigungsfähige Fläche im Umfang von 1 Prozent des förderfähigen Dauergrünlands wird der geplante Einheitsbetrag Stufe 1 angewendet. Abweichend von Satz 1 wird der geplante Einheitsbetrag Stufe 1 in dem in Anlage 5 Nummer 1.4.1 Satz 4 genannten Fall im Umfang von bis zu 1 Hektar begünstigungsfähiger Fläche auch dann angewendet, wenn diese Fläche größer ist als 1 Prozent des förderfähigen Dauergrünlands des Betriebs. Für die darüber hinausgehende nach Anlage 5 Nummer 1.4 begünstigungsfähige Fläche bis zum Umfang von 3 Prozent des förderfähigen Dauergrünlands wird der geplante Einheitsbetrag Stufe 2 angewendet. Für die darüber hinausgehende nach Anlage 5 Nummer 1.4 begünstigungsfähige Fläche wird der geplante Einheitsbetrag Stufe 3 angewendet. § 20 Absatz 1 Nummer 1 Buchstabe a des GAP-Direktzahlungen-Gesetzes Antragsjahr 2023Antragsjahr 2024Antragsjahr 2025Antragsjahr 2026Geplanter Einheitsbetrag Stufe 11 300 Euro1 300 Euro1 300 Euro1 300 EuroGeplanter Einheitsbetrag Stufe 2500 Euro500 Euro500 Euro500 EuroGeplanter Einheitsbetrag Stufe 3300 Euro300 Euro300 Euro300 Euro Für die nach Anlage 5 Nummer 1.1.2 begünstigungsfähige Fläche im Umfang von bis zu 1 Prozent des förderfähigen Ackerlands wird der geplante Einheitsbetrag Stufe 1 angewendet. Abweichend von Satz 1 wird der geplante Einheitsbetrag Stufe 1 in dem in Anlage 5 Nummer 1.1.1 Satz 4 genannten Fall im Umfang von bis zu 1 Hektar begünstigungsfähiger Fläche auch dann angewendet, wenn diese Fläche größer ist als 1 Prozent des förderfähigen Ackerlands des Betriebs. Für die darüber hinausgehende nach Anlage 5 Nummer 1.1.2 begünstigungsfähige Fläche bis zum Umfang von 2 Prozent des förderfähigen Ackerlands wird der geplante Einheitsbetrag Stufe 2 angewendet. Für die darüber hinausgehende nach Anlage 5 Nummer 1.1.2 begünstigungsfähige Fläche wird der geplante Einheitsbetrag Stufe 3 angewendet. § 20 Absatz 1 Nummer 1 Buchstabe b des GAP-Direktzahlungen-Gesetzes Antragsjahr 2023Antragsjahr 2024Antragsjahr 2025Antragsjahr 2026Geplanter Einheitsbetrag150 Euro200 Euro200 Euro200 Euro § 20 Absatz 1 Nummer 1 Buchstabe c des GAP-Direktzahlungen-Gesetzes Antragsjahr 2023Antragsjahr 2024Antragsjahr 2025Antragsjahr 2026Geplanter Einheitsbetrag150 Euro200 Euro200 Euro200 Euro § 20 Absatz 1 Nummer 1 Buchstabe d des GAP-Direktzahlungen-Gesetzes Antragsjahr 2023Antragsjahr 2024Antragsjahr 2025Antragsjahr 2026Geplanter Einheitsbetrag Stufe 1900 Euro900 Euro900 Euro1 000 EuroGeplanter Einheitsbetrag Stufe 2400 Euro400 Euro400 Euro450 EuroGeplanter Einheitsbetrag Stufe 3200 Euro200 Euro200 Euro200 Euro Für die nach Anlage 5 Nummer 1.4 begünstigungsfähige Fläche im Umfang von 1 Prozent des förderfähigen Dauergrünlands wird der geplante Einheitsbetrag Stufe 1 angewendet. Abweichend von Satz 1 wird der geplante Einheitsbetrag Stufe 1 in dem in Anlage 5 Nummer 1.4.1 Satz 4 genannten Fall im Umfang von bis zu 1 Hektar begünstigungsfähiger Fläche auch dann angewendet, wenn diese Fläche größer ist als 1 Prozent des förderfähigen Dauergrünlands des Betriebs. Für die darüber hinausgehende nach Anlage 5 Nummer 1.4 begünstigungsfähige Fläche bis zum Umfang von 3 Prozent des förderfähigen Dauergrünlands wird der geplante Einheitsbetrag Stufe 2 angewendet. Für die darüber hinausgehende nach Anlage 5 Nummer 1.4 begünstigungsfähige Fläche wird der geplante Einheitsbetrag Stufe 3 angewendet.
+Bei einer Neuanlage von Niederwald mit Kurzumtrieb ab dem 1. Januar 2022 sind die Arten der Gattung Robinia sowie die Art Quercus rubra nicht mehr zulässig. Niederwaldflächen mit Kurzumtrieb, die vor dem 1. Januar 2022 angelegt worden sind, bleiben davon unberührt.
 
-2. § 20 Absatz 1 Nummer 2 des GAP-Direktzahlungen-GesetzesAntragsjahr 2023Antragsjahr 2024Antragsjahr 2025Antragsjahr 2026Geplanter Einheitsbetrag45 Euro60 Euro60 Euro60 Euro
+### Anlage 3 — (zu § 15 Absatz 2) Indikative Mittelzuweisungen in Euro für die in § 20 Absatz 1 des GAP-Direktzahlungen-Gesetzes genannten Öko-Regelungen
 
-3. § 20 Absatz 1 Nummer 3 des GAP-Direktzahlungen-GesetzesAntragsjahr 2023Antragsjahr 2024Antragsjahr 2025Antragsjahr 2026Geplanter Einheitsbetrag60 Euro200 Euro200 Euro600 Euro
+(Fundstelle: BGBl. I 2022, 155; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-4. § 20 Absatz 1 Nummer 4 des GAP-Direktzahlungen-GesetzesAntragsjahr 2023Antragsjahr 2024Antragsjahr 2025Antragsjahr 2026Geplanter Einheitsbetrag115 Euro100 Euro100 Euro100 Euro
+| Öko-Regelung | Antragsjahr 2023 | Antragsjahr 2024 | Antragsjahr 2025 | Antragsjahr 2026 |
+| --- | --- | --- | --- | --- |
+| § 20 Absatz 1 Nummer 1 GAPDZG | 326 273 710 | 336 005 670 | 330 500 464 | 268 268 869 |
+| § 20 Absatz 1 Nummer 2 GAPDZG | 120 315 992 | 161 510 657 | 164 333 859 | 155 822 273 |
+| § 20 Absatz 1 Nummer 3 GAPDZG | 1 500 000 | 1 500 000 | 1 900 000 | 2 300 000 |
+| § 20 Absatz 1 Nummer 4 GAPDZG | 227 479 352 | 197 808 132 | 197 808 132 | 158 246 480 |
+| § 20 Absatz 1 Nummer 5 GAPDZG | 153 745 143 | 153 745 143 | 144 136 071 | 267 432 276 |
+| § 20 Absatz 1 Nummer 6 GAPDZG | 135 754 299 | 103 192 794 | 98 124 721 | 56 468 100 |
+| § 20 Absatz 1 Nummer 7 GAPDZG | 52 480 464 | 52 480 464 | 52 480 464 | 52 480 464 |
 
-5. § 20 Absatz 1 Nummer 5 des GAP-Direktzahlungen-GesetzesAntragsjahr 2023Antragsjahr 2024Antragsjahr 2025Antragsjahr 2026Geplanter Einheitsbetrag240 Euro240 Euro225 Euro210 Euro
+### Anlage 4 — (zu § 16 Absatz 1) Geplante Einheitsbeträge je Hektar begünstigungsfähiger Fläche und Antragsjahr für die in § 20 Absatz 1 des GAP-Direktzahlungen-Gesetzes genannten Öko-Regelungen
 
-6. § 20 Absatz 1 Nummer 6 des GAP-Direktzahlungen-GesetzesAntragsjahr 2023Antragsjahr 2024Antragsjahr 2025Antragsjahr 2026Geplanter Einheitsbetrag Stufe 1130 Euro150 Euro150 Euro150 EuroGeplanter Einheitsbetrag Stufe 250 Euro50 Euro50 Euro50 Euro Für eine nach Anlage 5 Nummer 6 begünstigungsfähige Fläche mit einer von Anlage 5 Nummer 6.2 oder 6.4 umfassten Kultur wird der geplante Einheitsbetrag Stufe 1 angewendet. Für eine nach Anlage 5 Nummer 6 begünstigungsfähige Fläche mit einer von Anlage 5 Nummer 6.3 umfassten Kultur wird der geplante Einheitsbetrag Stufe 2 angewendet.
+(Fundstelle: BGBl. I 2022, 156 - 157; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-7. § 20 Absatz 1 Nummer 7 des GAP-Direktzahlungen-GesetzesAntragsjahr 2023Antragsjahr 2024Antragsjahr 2025Antragsjahr 2026Geplanter Einheitsbetrag40 Euro40 Euro40 Euro40 Euro
+1. § 20 Absatz 1 Nummer 1 des GAP-Direktzahlungen-Gesetzes
+
+a) § 20 Absatz 1 Nummer 1 Buchstabe a des GAP-Direktzahlungen-Gesetzes
+
+|  | Antragsjahr 2023 | Antragsjahr 2024 | Antragsjahr 2025 | Antragsjahr 2026 |
+| --- | --- | --- | --- | --- |
+| Geplanter Einheitsbetrag Stufe 1 | 1 300 Euro | 1 300 Euro | 1 300 Euro | 1 300 Euro |
+| Geplanter Einheitsbetrag Stufe 2 | 500 Euro | 500 Euro | 500 Euro | 500 Euro |
+| Geplanter Einheitsbetrag Stufe 3 | 300 Euro | 300 Euro | 300 Euro | 300 Euro |
+
+Für die nach Anlage 5 Nummer 1.1.2 begünstigungsfähige Fläche im Umfang von bis zu 1 Prozent des förderfähigen Ackerlands wird der geplante Einheitsbetrag Stufe 1 angewendet. Abweichend von Satz 1 wird der geplante Einheitsbetrag Stufe 1 in dem in Anlage 5 Nummer 1.1.1 Satz 4 genannten Fall im Umfang von bis zu 1 Hektar begünstigungsfähiger Fläche auch dann angewendet, wenn diese Fläche größer ist als 1 Prozent des förderfähigen Ackerlands des Betriebs. Für die darüber hinausgehende nach Anlage 5 Nummer 1.1.2 begünstigungsfähige Fläche bis zum Umfang von 2 Prozent des förderfähigen Ackerlands wird der geplante Einheitsbetrag Stufe 2 angewendet. Für die darüber hinausgehende nach Anlage 5 Nummer 1.1.2 begünstigungsfähige Fläche wird der geplante Einheitsbetrag Stufe 3 angewendet.
+
+b) § 20 Absatz 1 Nummer 1 Buchstabe b des GAP-Direktzahlungen-Gesetzes
+
+|  | Antragsjahr 2023 | Antragsjahr 2024 | Antragsjahr 2025 | Antragsjahr 2026 |
+| --- | --- | --- | --- | --- |
+| Geplanter Einheitsbetrag | 150 Euro | 200 Euro | 200 Euro | 200 Euro |
+
+c) § 20 Absatz 1 Nummer 1 Buchstabe c des GAP-Direktzahlungen-Gesetzes
+
+|  | Antragsjahr 2023 | Antragsjahr 2024 | Antragsjahr 2025 | Antragsjahr 2026 |
+| --- | --- | --- | --- | --- |
+| Geplanter Einheitsbetrag | 150 Euro | 200 Euro | 200 Euro | 200 Euro |
+
+d) § 20 Absatz 1 Nummer 1 Buchstabe d des GAP-Direktzahlungen-Gesetzes
+
+|  | Antragsjahr 2023 | Antragsjahr 2024 | Antragsjahr 2025 | Antragsjahr 2026 |
+| --- | --- | --- | --- | --- |
+| Geplanter Einheitsbetrag Stufe 1 | 900 Euro | 900 Euro | 900 Euro | 1 000 Euro |
+| Geplanter Einheitsbetrag Stufe 2 | 400 Euro | 400 Euro | 400 Euro | 450 Euro |
+| Geplanter Einheitsbetrag Stufe 3 | 200 Euro | 200 Euro | 200 Euro | 200 Euro |
+
+Für die nach Anlage 5 Nummer 1.4 begünstigungsfähige Fläche im Umfang von 1 Prozent des förderfähigen Dauergrünlands wird der geplante Einheitsbetrag Stufe 1 angewendet. Abweichend von Satz 1 wird der geplante Einheitsbetrag Stufe 1 in dem in Anlage 5 Nummer 1.4.1 Satz 4 genannten Fall im Umfang von bis zu 1 Hektar begünstigungsfähiger Fläche auch dann angewendet, wenn diese Fläche größer ist als 1 Prozent des förderfähigen Dauergrünlands des Betriebs. Für die darüber hinausgehende nach Anlage 5 Nummer 1.4 begünstigungsfähige Fläche bis zum Umfang von 3 Prozent des förderfähigen Dauergrünlands wird der geplante Einheitsbetrag Stufe 2 angewendet. Für die darüber hinausgehende nach Anlage 5 Nummer 1.4 begünstigungsfähige Fläche wird der geplante Einheitsbetrag Stufe 3 angewendet.
+
+2. § 20 Absatz 1 Nummer 2 des GAP-Direktzahlungen-Gesetzes
+
+|  | Antragsjahr 2023 | Antragsjahr 2024 | Antragsjahr 2025 | Antragsjahr 2026 |
+| --- | --- | --- | --- | --- |
+| Geplanter Einheitsbetrag | 45 Euro | 60 Euro | 60 Euro | 60 Euro |
+
+3. § 20 Absatz 1 Nummer 3 des GAP-Direktzahlungen-Gesetzes
+
+|  | Antragsjahr 2023 | Antragsjahr 2024 | Antragsjahr 2025 | Antragsjahr 2026 |
+| --- | --- | --- | --- | --- |
+| Geplanter Einheitsbetrag | 60 Euro | 200 Euro | 200 Euro | 600 Euro |
+
+4. § 20 Absatz 1 Nummer 4 des GAP-Direktzahlungen-Gesetzes
+
+|  | Antragsjahr 2023 | Antragsjahr 2024 | Antragsjahr 2025 | Antragsjahr 2026 |
+| --- | --- | --- | --- | --- |
+| Geplanter Einheitsbetrag | 115 Euro | 100 Euro | 100 Euro | 100 Euro |
+
+5. § 20 Absatz 1 Nummer 5 des GAP-Direktzahlungen-Gesetzes
+
+|  | Antragsjahr 2023 | Antragsjahr 2024 | Antragsjahr 2025 | Antragsjahr 2026 |
+| --- | --- | --- | --- | --- |
+| Geplanter Einheitsbetrag | 240 Euro | 240 Euro | 225 Euro | 210 Euro |
+
+6. § 20 Absatz 1 Nummer 6 des GAP-Direktzahlungen-Gesetzes
+
+|  | Antragsjahr 2023 | Antragsjahr 2024 | Antragsjahr 2025 | Antragsjahr 2026 |
+| --- | --- | --- | --- | --- |
+| Geplanter Einheitsbetrag Stufe 1 | 130 Euro | 150 Euro | 150 Euro | 150 Euro |
+| Geplanter Einheitsbetrag Stufe 2 | 50 Euro | 50 Euro | 50 Euro | 50 Euro |
+
+Für eine nach Anlage 5 Nummer 6 begünstigungsfähige Fläche mit einer von Anlage 5 Nummer 6.2 oder 6.4 umfassten Kultur wird der geplante Einheitsbetrag Stufe 1 angewendet. Für eine nach Anlage 5 Nummer 6 begünstigungsfähige Fläche mit einer von Anlage 5 Nummer 6.3 umfassten Kultur wird der geplante Einheitsbetrag Stufe 2 angewendet.
+
+7. § 20 Absatz 1 Nummer 7 des GAP-Direktzahlungen-Gesetzes
+
+|  | Antragsjahr 2023 | Antragsjahr 2024 | Antragsjahr 2025 | Antragsjahr 2026 |
+| --- | --- | --- | --- | --- |
+| Geplanter Einheitsbetrag | 40 Euro | 40 Euro | 40 Euro | 40 Euro |
 
 > (+++ Anlage 4: Zur Anwendung vgl. § 28 Abs. 4 +++)
 
-### Anlage 5 — (zu § 17 Absatz 1)
+### Anlage 5 — (zu § 17 Absatz 1) Verpflichtungen, die bei den Öko-Regelungen nach § 20 Absatz 1 des GAP-Direktzahlungen-Gesetzes jeweils eingehalten werden müssen, und die jeweils begünstigungsfähige Fläche
+
+(Fundstelle: BGBl. I 2022, 158 - 161; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 1. Zu § 20 Absatz 1 Nummer 1 des GAP-Direktzahlungen-Gesetzes
 
 1.1 § 20 Absatz 1 Nummer 1 Buchstabe a des GAP-Direktzahlungen-Gesetzes
 
-1.1.1 Es sind nichtproduktive Flächen auf förderfähigem Ackerland über den Anteil, der sich aus § 11 des GAP-Konditionalitäten-Gesetzes oder aus einer Rechtsverordnung auf Grund des GAP-Konditionalitäten-Gesetzes ergibt, hinaus bereitzustellen. Begünstigungsfähig ist nichtproduktives Ackerland höchstens im Umfang von 8 Prozent des förderfähigen Ackerlands des Betriebes. Zu den nichtproduktiven Flächen gehören nicht a)die in § 11 Absatz 1 Nummer 2 Buchstabe a genannten Flächen undb)Ackerland, auf dem sich ein Agroforstsystem befindet.Abweichend von Satz 2 ist nichtproduktives Ackerland im Umfang von bis zu einem Hektar auch dann begünstigungsfähig, wenn dieses mehr als 8 Prozent des förderfähigen Ackerlands des Betriebes ausmacht und a)der Betrieb mehr als 10 Hektar Ackerland aufweist,b)der Betrieb mindestens eine förderfähige Dauerkulturfläche mit Rebstöcken aufweist oderc)dem Betriebsinhaber für mindestens eine Fläche, die er im Sammelantrag nach § 5 des GAP-Integriertes Verwaltungs- und Kontrollsystem-Gesetzes für das Antragsjahr angegeben hat, eine im Antragsjahr gültige Wiederbepflanzungsgenehmigung gemäß § 6 Absatz 1 Satz 1 des Weingesetzes erteilt worden ist. die in § 11 Absatz 1 Nummer 2 Buchstabe a genannten Flächen und Ackerland, auf dem sich ein Agroforstsystem befindet. der Betrieb mehr als 10 Hektar Ackerland aufweist, der Betrieb mindestens eine förderfähige Dauerkulturfläche mit Rebstöcken aufweist oder dem Betriebsinhaber für mindestens eine Fläche, die er im Sammelantrag nach § 5 des GAP-Integriertes Verwaltungs- und Kontrollsystem-Gesetzes für das Antragsjahr angegeben hat, eine im Antragsjahr gültige Wiederbepflanzungsgenehmigung gemäß § 6 Absatz 1 Satz 1 des Weingesetzes erteilt worden ist.
+1.1.1 Es sind nichtproduktive Flächen auf förderfähigem Ackerland über den Anteil, der sich aus § 11 des GAP-Konditionalitäten-Gesetzes oder aus einer Rechtsverordnung auf Grund des GAP-Konditionalitäten-Gesetzes ergibt, hinaus bereitzustellen. Begünstigungsfähig ist nichtproduktives Ackerland höchstens im Umfang von 8 Prozent des förderfähigen Ackerlands des Betriebes. Zu den nichtproduktiven Flächen gehören nicht
+
+a) die in § 11 Absatz 1 Nummer 2 Buchstabe a genannten Flächen und
+
+b) Ackerland, auf dem sich ein Agroforstsystem befindet.
+
+Abweichend von Satz 2 ist nichtproduktives Ackerland im Umfang von bis zu einem Hektar auch dann begünstigungsfähig, wenn dieses mehr als 8 Prozent des förderfähigen Ackerlands des Betriebes ausmacht und
+
+a) der Betrieb mehr als 10 Hektar Ackerland aufweist,
+
+b) der Betrieb mindestens eine förderfähige Dauerkulturfläche mit Rebstöcken aufweist oder
+
+c) dem Betriebsinhaber für mindestens eine Fläche, die er im Sammelantrag nach § 5 des GAP-Integriertes Verwaltungs- und Kontrollsystem-Gesetzes für das Antragsjahr angegeben hat, eine im Antragsjahr gültige Wiederbepflanzungsgenehmigung gemäß § 6 Absatz 1 Satz 1 des Weingesetzes erteilt worden ist.
 
 1.1.2 Begünstigungsfähige Fläche ist die nichtproduktive Fläche nach Nummer 1.1.1, die die Voraussetzungen der Nummern 1.1.3 und 1.1.4 erfüllt.
 
@@ -576,13 +862,17 @@ Die Negativliste gilt für Agroforstsysteme, die ab dem 1. Januar 2022 neu angel
 
 1.2.4 Auf einem Blühstreifen oder einer Blühfläche muss sich ein Pflanzenbestand nach Maßgabe der Nummern 1.2.5 bis 1.2.7 befinden, der durch Aussaat einer Saatgutmischung nach Anhang 1 etabliert worden ist. Düngemittel einschließlich Wirtschaftsdünger und Pflanzenschutzmittel dürfen nicht angewendet werden.
 
-1.2.5 Die Saatgutmischung muss aus a)mindestens 10 der in Anhang 1 in Gruppe A aufgeführten Arten bestehen oderb)mindestens 5 der in Anhang 1 in Gruppe A und mindestens 5 der in Anhang 1 in Gruppe B aufgeführten Arten bestehen. mindestens 10 der in Anhang 1 in Gruppe A aufgeführten Arten bestehen oder mindestens 5 der in Anhang 1 in Gruppe A und mindestens 5 der in Anhang 1 in Gruppe B aufgeführten Arten bestehen.
+1.2.5 Die Saatgutmischung muss aus
+
+a) mindestens 10 der in Anhang 1 in Gruppe A aufgeführten Arten bestehen oder
+
+b) mindestens 5 der in Anhang 1 in Gruppe A und mindestens 5 der in Anhang 1 in Gruppe B aufgeführten Arten bestehen.
 
 1.2.6 Eine Fläche kann in dem Jahr, das auf das erste Antragsjahr folgt, ohne erneute Aussaat wieder beantragt werden, wenn bei der Aussaat eine Mischung nach Nummer 1.2.5 Buchstabe b verwendet wurde.
 
 1.2.7 Die Aussaat hat bis zum 15. Mai des jeweiligen Antragsjahres zu erfolgen. Im Fall der Nummer 1.2.6 ist der 15. Mai des ersten Antragsjahres spätester Aussaattermin. Eine Nachsaat ist zulässig, wenn die erste Aussaat unzureichend aufgegangen ist.
 
-1.2.8 Ab dem 1. September des Antragsjahres ist eine Bodenbearbeitung erlaubt, wenn dieser die Aussaat oder die Pflanzung einer Folgekultur folgt, die nicht vor Ablauf des Antragsjahres zu einer Ernte führt. Satz 1 gilt nur, wenn der Blühstreifen oder die Blühfläche bereits in dem dem Antragsjahr vorhergehenden Jahr im Rahmen der Öko-Regelung nach Nummer 1.2 als Blühstreifen oder Blühfläche beantragt worden ist und begünstigungsfähig war.
+1.2.8 Ab dem 1. September des Antragsjahres ist eine Bodenbearbeitung erlaubt, wenn dieser die Aussaat oder die Pflanzung einer Folgekultur folgt, die nicht vor Ablauf des Antragsjahres zu einer Ernte führt. Satz 1 gilt nur, wenn der Blühstreifen oder die Blühfläche bereits in dem dem Antragsjahr vorhergehenden Jahr im Rahmen der Öko-Regelung nach Nummer 1.2 als Blühstreifen oder Blühfläche beantragt worden ist und begünstigungsfähig war. Die Zerkleinerung und ganzflächige Verteilung des Aufwuchses sind erst ab dem 1. September des zweiten aufeinanderfolgenden Antragsjahres zulässig.
 
 1.3 § 20 Absatz 1 Nummer 1 Buchstabe c des GAP-Direktzahlungen-Gesetzes
 
@@ -604,15 +894,27 @@ Die Negativliste gilt für Agroforstsysteme, die ab dem 1. Januar 2022 neu angel
 
 2.3 Jede Hauptfruchtart muss auf mindestens 10 Prozent und darf auf höchstens 30 Prozent der Fläche nach Nummer 2.2 angebaut werden. Es müssen mindestens 10 Prozent Leguminosen einschließlich deren Gemenge, bei denen Leguminosen auf der Fläche überwiegen, angebaut werden. Satz 1 gilt nicht in den in der Nummer 2.2 Satz 2 geregelten Fällen.
 
-2.4 Als Hauptfrucht zählen a)eine Kultur einer der verschiedenen in der botanischen Klassifikation landwirtschaftlicher Kulturpflanzen definierten Gattungen,b)jede Art im Fall der Familien Brassicaceae, Solanaceae und Cucurbitaceae,c)Gras oder andere Grünfutterpflanzen im Sinne des § 7 Absatz 2 mit Ausnahme von Leguminosenmischkultur im Sinne der Nummer 2.7. eine Kultur einer der verschiedenen in der botanischen Klassifikation landwirtschaftlicher Kulturpflanzen definierten Gattungen, jede Art im Fall der Familien Brassicaceae, Solanaceae und Cucurbitaceae, Gras oder andere Grünfutterpflanzen im Sinne des § 7 Absatz 2 mit Ausnahme von Leguminosenmischkultur im Sinne der Nummer 2.7.
+2.4 Als Hauptfrucht zählen
+
+a) eine Kultur einer der verschiedenen in der botanischen Klassifikation landwirtschaftlicher Kulturpflanzen definierten Gattungen,
+
+b) jede Art im Fall der Familien Brassicaceae, Solanaceae und Cucurbitaceae,
+
+c) Gras oder andere Grünfutterpflanzen im Sinne des § 7 Absatz 2 mit Ausnahme von Leguminosenmischkultur im Sinne der Nummer 2.7.
 
 2.5 Winter- und Sommerkulturen gelten als unterschiedliche Hauptfruchtarten, auch wenn sie zur selben Gattung gehören.
 
 2.6 Triticum spelta gilt als unterschiedliche Hauptfruchtart gegenüber Hauptfruchtarten, die zu derselben Gattung gehören.
 
-2.7 Alle Mischkulturen von feinkörnigen Leguminosen oder von feinkörnigen Leguminosen mit anderen Pflanzen, sofern feinkörnige Leguminosen überwiegen, zählen zu der einzigen Hauptfruchtart feinkörnige Leguminosenmischkultur. Alle Mischkulturen von großkörnigen Leguminosen oder von großkörnigen Leguminosen mit anderen Pflanzen, sofern großkörnige Leguminosen überwiegen, zählen zu der einzigen Hauptfruchtart großkörnige Leguminosenmischkultur.
+2.7 Alle Mischkulturen von feinkörnigen Leguminosen oder von feinkörnigen Leguminosen mit anderen Pflanzen, sofern feinkörnige Leguminosen überwiegen, zählen zu der einzigen Hauptfruchtart feinkörnige Leguminosenmischkultur.
 
-2.8 Alle Mischkulturen, die nicht unter Nummer 2.4 Buchstabe c oder Nummer 2.7 fallen und die durch Aussaat einer Saatgutmischung oder Aussaat oder Anpflanzung mehrerer Kulturpflanzen in getrennten Reihen nach der Ernte der Hauptkultur im Vorjahr etabliert wurden, zählen zu der einzigen Hauptfruchtart Wintermischkultur. Alle Mischkulturen, die nicht unter Nummer 2.4 Buchstabe c oder Nummer 2.7 fallen und die durch Aussaat einer Saatgutmischung oder Aussaat oder Anpflanzung mehrerer Kulturen in getrennten Reihen zur Ernte im selben Jahr etabliert wurden, zählen zu der einzigen Hauptfruchtart Sommermischkultur. Alle Mischkulturen mit Mais zählen zu der Hauptfruchtart Mais.
+Alle Mischkulturen von großkörnigen Leguminosen oder von großkörnigen Leguminosen mit anderen Pflanzen, sofern großkörnige Leguminosen überwiegen, zählen zu der einzigen Hauptfruchtart großkörnige Leguminosenmischkultur.
+
+2.8 Alle Mischkulturen, die nicht unter Nummer 2.4 Buchstabe c oder Nummer 2.7 fallen und die durch Aussaat einer Saatgutmischung oder Aussaat oder Anpflanzung mehrerer Kulturpflanzen in getrennten Reihen nach der Ernte der Hauptkultur im Vorjahr etabliert wurden, zählen zu der einzigen Hauptfruchtart Wintermischkultur.
+
+Alle Mischkulturen, die nicht unter Nummer 2.4 Buchstabe c oder Nummer 2.7 fallen und die durch Aussaat einer Saatgutmischung oder Aussaat oder Anpflanzung mehrerer Kulturen in getrennten Reihen zur Ernte im selben Jahr etabliert wurden, zählen zu der einzigen Hauptfruchtart Sommermischkultur.
+
+Alle Mischkulturen mit Mais zählen zu der Hauptfruchtart Mais.
 
 2.9 Bei dem Anbau von mehr als fünf Hauptfruchtarten werden zur Berechnung der Mindestanteile nach Nummer 2.3 Hauptfruchtarten zusammengefasst. Der in Nummer 2.2 Satz 2 geregelte beetweise Anbau kann nicht mit anderen Hauptfruchtarten zusammengefasst werden.
 
@@ -642,13 +944,25 @@ Die Negativliste gilt für Agroforstsysteme, die ab dem 1. Januar 2022 neu angel
 
 4.1 Begünstigungsfähig ist das gesamte förderfähige Dauergrünland eines Betriebs, wenn die Voraussetzungen der Nummern 4.2 bis 4.5 erfüllt sind.
 
-4.2 Im Gesamtbetrieb ist im Antragsjahr durchschnittlich ein Viehbesatz von mindestens 0,3 und höchstens 1,4 raufutterfressenden Großvieheinheiten (RGV) je Hektar förderfähiges Dauergrünland einzuhalten. Zugrunde gelegt wird der Berechnungsschlüssel nach der nachfolgenden Tabelle: ArtAlter/KategorieKoeffizientRinderweniger als 6 Monate0,400zwischen 6 Monaten und 2 Jahren0,600über 2 Jahre1,000Equidenüber 6 Monate1,000Schafe und Ziegen0,150GehegewildDamwild0,150Rotwild0,300 Bei Anwendung des Berechnungsschlüssels ist die Kategorie Lämmer von Schafen und Ziegen von der angegebenen RGV für die Kategorie Schafe und Ziegen mitumfasst. Bei Anwendung des Berechnungsschlüssels ist die Kategorie Kälber von Damwild und Rotwild jeweils von der angegebenen RGV für die Kategorie Damwild und Rotwild mitumfasst.
+4.2 Im Gesamtbetrieb ist im Antragsjahr durchschnittlich ein Viehbesatz von mindestens 0,3 und höchstens 1,4 raufutterfressenden Großvieheinheiten (RGV) je Hektar förderfähiges Dauergrünland einzuhalten. Zugrunde gelegt wird der Berechnungsschlüssel nach der nachfolgenden Tabelle:
+
+| Art | Alter/Kategorie | Koeffizient |
+| --- | --- | --- |
+| Rinder | weniger als 6 Monate | 0,400 |
+| zwischen 6 Monaten und 2 Jahren | 0,600 |  |
+| über 2 Jahre | 1,000 |  |
+| Equiden | über 6 Monate | 1,000 |
+| Schafe und Ziegen |  | 0,150 |
+| Gehegewild | Damwild | 0,150 |
+| Rotwild | 0,300 |  |
+
+Bei Anwendung des Berechnungsschlüssels ist die Kategorie Lämmer von Schafen und Ziegen von der angegebenen RGV für die Kategorie Schafe und Ziegen mitumfasst. Bei Anwendung des Berechnungsschlüssels ist die Kategorie Kälber von Damwild und Rotwild jeweils von der angegebenen RGV für die Kategorie Damwild und Rotwild mitumfasst.
 
 4.3 Die Verwendung von Düngemitteln einschließlich Wirtschaftsdüngern ist nur in dem Umfang erlaubt, der dem Dunganfall von höchstens 1,4 RGV je Hektar förderfähiges Dauergrünland des Betriebs entspricht.
 
 4.4 Pflanzenschutzmittel dürfen nicht angewendet werden. Die nach Landesrecht zuständige Behörde kann im Einzelfall auf Antrag Ausnahmen zulassen.
 
-4.5 Dauergrünlandflächen des Betriebs dürfen im Antragsjahr nicht gepflügt werden. Zur Wiederherstellung der Grasnarbe nach einer Zerstörung durch höhere Gewalt oder außergewöhnliche Umstände kann die nach Landesrecht zuständige Behörde im Einzelfall auf Antrag Ausnahmen zulassen.
+4.5 Dauergrünlandflächen des Betriebs dürfen im Antragsjahr nicht gepflügt werden. Zur Wiederherstellung der Grasnarbe nach einer Zerstörung durch höhere Gewalt oder außergewöhnliche Umstände sowie zur naturschutzfachlichen Aufwertung kann die nach Landesrecht zuständige Behörde im Einzelfall auf Antrag Ausnahmen zulassen.
 
 5. Zu § 20 Absatz 1 Nummer 5 des GAP-Direktzahlungen-Gesetzes
 
@@ -658,28 +972,252 @@ Die Negativliste gilt für Agroforstsysteme, die ab dem 1. Januar 2022 neu angel
 
 6.1 Begünstigungsfähig sind vom Antragsteller bezeichnete förderfähige Ackerland- und bezeichnete förderfähige Dauerkulturflächen des Betriebs, auf denen keines der chemisch-synthetischen Pflanzenschutzmittel nach Nummer 6.5, dessen Anwendung nach den rechtlichen Vorgaben nicht verboten ist, angewendet wird für die von den Nummern 6.2, 6.3 und 6.4 umfassten Kulturen und in den jeweiligen Zeiträumen.
 
-6.2 Chemisch-synthetische Pflanzenschutzmittel nach Nummer 6.5 dürfen vom 1. Januar bis zur Ernte auf der jeweiligen Fläche, jedoch mindestens bis zum 31. August des Antragsjahres nicht auf vom Antragsteller bezeichnetem förderfähigen Ackerland angewendet werden, das im Antragsjahr zur Erzeugung genutzt wird von a)Sommergetreide, einschließlich Mais, Hirse und Pseudogetreide,b)Leguminosen, einschließlich Gemenge, außer Ackerfutter,c)Sommer-Ölsaaten,d)Hackfrüchte,e)Feldgemüse. Sommergetreide, einschließlich Mais, Hirse und Pseudogetreide, Leguminosen, einschließlich Gemenge, außer Ackerfutter, Sommer-Ölsaaten, Hackfrüchte, Feldgemüse.
+6.2 Chemisch-synthetische Pflanzenschutzmittel nach Nummer 6.5 dürfen vom 1. Januar bis zur Ernte auf der jeweiligen Fläche, jedoch mindestens bis zum 31. August des Antragsjahres nicht auf vom Antragsteller bezeichnetem förderfähigen Ackerland angewendet werden, das im Antragsjahr zur Erzeugung genutzt wird von
 
-6.3 Chemisch-synthetische Pflanzenschutzmittel nach Nummer 6.5 dürfen auf vom Antragsteller bezeichnetem förderfähigen Ackerland, das im Antragsjahr zur Erzeugung von Gras oder anderen Grünfutterpflanzen oder von als Ackerfutter genutzten Leguminosen, einschließlich Gemenge, genutzt wird, vom 1. Januar bis 15. November des Antragsjahres nicht angewendet werden. Dieser Zeitraum endet mit dem Zeitpunkt der letzten Ernte im Antragsjahr, sofern nach der Ernte im Antragsjahr eine Bodenbearbeitung zur Vorbereitung des Anbaus einer Folgekultur erfolgt, jedoch frühestens mit dem 31. August.
+a) Sommergetreide, einschließlich Mais, Hirse und Pseudogetreide,
+
+b) Leguminosen, einschließlich Gemenge, außer Ackerfutter,
+
+c) Sommer-Ölsaaten,
+
+d) Hackfrüchte,
+
+e) Feldgemüse.
+
+6.3 Chemisch-synthetische Pflanzenschutzmittel nach Nummer 6.5 dürfen auf vom Antragsteller bezeichnetem förderfähigen Ackerland, das im Antragsjahr zur Erzeugung von Gras oder anderen Grünfutterpflanzen oder von als Ackerfutter genutzten Leguminosen, einschließlich Gemenge, genutzt wird, vom 1. Januar bis 15. November des Antragsjahres nicht angewendet werden.
+
+Dieser Zeitraum endet mit dem Zeitpunkt der letzten Ernte im Antragsjahr, sofern nach der Ernte im Antragsjahr eine Bodenbearbeitung zur Vorbereitung des Anbaus einer Folgekultur erfolgt, jedoch frühestens mit dem 31. August.
 
 6.4 Chemisch-synthetische Pflanzenschutzmittel nach Nummer 6.5 dürfen auf vom Antragsteller bezeichneten förderfähigen Dauerkulturflächen vom 1. Januar bis 15. November des Antragsjahres nicht angewendet werden.
 
-6.5 Chemisch-synthetische Pflanzenschutzmittel im Sinne dieser Öko-Regelung sind alle Pflanzenschutzmittel mit Ausnahme von Pflanzenschutzmitteln, die a)ausschließlich Wirkstoffe enthalten, die als Wirkstoff mit geringem Risiko genehmigt sind nach Artikel 22 der Verordnung (EG) Nr. 1107/2009,b)für die ökologische Landwirtschaft zugelassen sind. ausschließlich Wirkstoffe enthalten, die als Wirkstoff mit geringem Risiko genehmigt sind nach Artikel 22 der Verordnung (EG) Nr. 1107/2009, für die ökologische Landwirtschaft zugelassen sind.
+6.5 Chemisch-synthetische Pflanzenschutzmittel im Sinne dieser Öko-Regelung sind alle Pflanzenschutzmittel mit Ausnahme von Pflanzenschutzmitteln, die
+
+a) ausschließlich Wirkstoffe enthalten, die als Wirkstoff mit geringem Risiko genehmigt sind nach Artikel 22 der Verordnung (EG) Nr. 1107/2009,
+
+b) für die ökologische Landwirtschaft zugelassen sind.
 
 7. Zu § 20 Absatz 1 Nummer 7 des GAP-Direktzahlungen-Gesetzes
 
-7.1 Begünstigungsfähig sind förderfähige landwirtschaftliche Flächen, die in Gebieten nach Nummer 7.3 liegen, die die Voraussetzungen der Nummer 7.2 erfüllen und unter Nummer 7.4 fallen.
+7.1 Begünstigungsfähig sind förderfähige landwirtschaftliche Flächen, die in Gebieten nach Nummer 7.3 liegen und die die Voraussetzungen der Nummer 7.2 erfüllen.
 
-7.2 Im Antragsjahr dürfen a)weder zusätzliche Entwässerungsmaßnahmen noch eine Instandsetzung bestehender Anlagen zur Absenkung von Grundwasser oder zur Drainage durchgeführt werden, sowieb)keine Auffüllungen, Aufschüttungen oder Abgrabungen vorgenommen werden, es sei denn, es handelt sich um eine von einer für Naturschutz zuständigen Behörde genehmigte, angeordnete oder durchgeführte Maßnahme. weder zusätzliche Entwässerungsmaßnahmen noch eine Instandsetzung bestehender Anlagen zur Absenkung von Grundwasser oder zur Drainage durchgeführt werden, sowie keine Auffüllungen, Aufschüttungen oder Abgrabungen vorgenommen werden, es sei denn, es handelt sich um eine von einer für Naturschutz zuständigen Behörde genehmigte, angeordnete oder durchgeführte Maßnahme.
+7.2 Im Antragsjahr dürfen
 
-7.3 Die Gebiete nach Nummer 7.1 sind die Gebiete, die a)in die Liste nach Artikel 4 Absatz 2 Unterabsatz 3 der Richtlinie 92/43/EWG eingetragen sind oderb)nach Artikel 4 Absatz 1 der Richtlinie 2009/147/EG als Schutzgebiet ausgewiesen sind. in die Liste nach Artikel 4 Absatz 2 Unterabsatz 3 der Richtlinie 92/43/EWG eingetragen sind oder nach Artikel 4 Absatz 1 der Richtlinie 2009/147/EG als Schutzgebiet ausgewiesen sind.
+a) weder zusätzliche Entwässerungsmaßnahmen noch eine Instandsetzung bestehender Anlagen zur Absenkung von Grundwasser oder zur Drainage durchgeführt werden, sowie
 
-7.4 Förderfähige landwirtschaftliche Flächen, bei denen rechtliche Vorgaben mindestens einer der Maßnahmen nach Nummer 7.2 nicht entgegenstehen, sind begünstigungsfähig.
+b) keine Auffüllungen, Aufschüttungen oder Abgrabungen vorgenommen werden, es sei denn, es handelt sich um eine von einer für Naturschutz zuständigen Behörde genehmigte, angeordnete oder durchgeführte Maßnahme.
+
+7.3 Die Gebiete nach Nummer 7.1 sind die Gebiete, die
+
+a) in die Liste nach Artikel 4 Absatz 2 Unterabsatz 3 der Richtlinie 92/43/EWG eingetragen sind oder
+
+b) nach Artikel 4 Absatz 1 der Richtlinie 2009/147/EG als Schutzgebiet ausgewiesen sind.
 
 > (+++ Anlage 5: Zur Anwendung vgl. § 28 Abs. 4 +++)
 
 ### Anhang 1 — Zulässige Arten für Saatgutmischungen bei Blühstreifen oder -flächen
 
-### Anlage 6 — (zu § 18 Absatz 1)
+(Fundstelle: BGBl. I 2022, 161 - 165; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-### Anlage 7 — (zu § 20 Absatz 1)
+Gruppe A:
+
+| Botanische Bezeichnung | Deutsche Bezeichnung |
+| --- | --- |
+| Alliaria petiolata | Lauchhederich |
+| Anagallis arvensis | Acker-Gauchheil |
+| Anethum graveolens | Dill |
+| Aphanes arvensis | Gewöhnlicher Ackerfrauenmantel |
+| Arabidopsis thaliana | Acker-Schmalwand |
+| Arenaria serpyllifolia | Quendel-Sandkraut |
+| Borago officinalis | Borretsch |
+| Calendula officinalis | Ringelblume |
+| Cerastium glomeratum | Knäuel-Hornkraut |
+| Cerastium semidecandrum | Fünfmänniges Hornkraut |
+| Crepis capillaris | Kleinköpfiger Pippau |
+| (weggefallen) |  |
+| Euphorbia exigua | Kleine Wolfsmilch |
+| Euphorbia helioscopia | Sonnenwend-Wolfsmilch |
+| Euphorbia peplus | Garten-Wolfsmilch |
+| Fagopyrum esculentum | Buchweizen |
+| Fallopia dumetorum | Hecken-Flügelknöterich |
+| Filago arvensis | Acker-Filzkraut |
+| Filago minima | Zwerg-Filzkraut |
+| Fumaria officinalis | Gewöhnlicher Erdrauch |
+| Galeopsis bifida | Kleinblütiger Hohlzahn |
+| Gnaphalium uliginosum | Sumpf-Ruhrkraut |
+| Helianthus annuus | Sonnenblume |
+| Holosteum umbellatum | Spurre |
+| Jasione montana | Berg-Sandglöckchen |
+| Lamium purpureum | Purpurrote Taubnessel |
+| Lapsana communis | Gewöhnlicher Rainkohl |
+| Lepidium campestre | Feld-Kresse |
+| Lepidium sativum | Kresse |
+| Linum usitatissimum | Lein |
+| Malva neglecta | Weg-Malve |
+| Myosotis arvensis | Acker-Vergissmeinnicht |
+| Myosotis stricta | Sand-Vergissmeinnicht |
+| Myosurus minimus | Kleines Mäuseschwänzchen |
+| Odontites vulgaris | Roter Zahntrost |
+| Ornithopus perpusillus | Kleiner Vogelfuß |
+| Papaver dubium | Saat-Mohn |
+| Phacelia tanacetifolia | Rainfarn-Phazelie |
+| Polygonum arenastrum | Gleichblättriger Vogelknöterich |
+| Raphanus sativus | Ölrettich |
+| Reseda lutea | Gelber Wau |
+| Spergula arvensis | Acker-Spergel |
+| Spergularia rubra | Rote Schuppenmiere |
+| Teesdalia nudicaulis | Bauernsenf |
+| Torilis japonica | Gewöhnlicher Klettenkerbel |
+| Trifolium arvense | Hasen-Klee |
+| Trifolium campestre | Feld-Klee |
+| Trifolium dubium | Kleiner Klee |
+| Valerianella carinata | Gekieltes Rapünzchen |
+| Valerianella locusta | Gewöhnliches Rapünzchen |
+| Veronica agrestis | Acker-Ehrenpreis |
+| Veronica arvensis | Feld-Ehrenpreis |
+
+Gruppe B:
+
+| Botanische Bezeichnung | Deutsche Bezeichnung |
+| --- | --- |
+| Achillea millefolium | Gewöhnliche Schafgarbe |
+| Agrimonia eupatoria | Kleiner Odermennig |
+| Agrimonia procera | Großer Odermennig |
+| Allium oleraceum | Gemüse-Lauch |
+| Allium scorodoprasum | Schlangen-Lauch |
+| Allium vineale | Weinbergs-Lauch |
+| Angelica sylvestris | Wald-Engelwurz |
+| Anthemis tinctoria | Färber-Hundskamille |
+| Anthriscus sylvestris | Wiesen-Kerbel |
+| Arctium lappa | Große Klette |
+| Arctium minus | Kleine Klette |
+| Asparagus officinalis | Gemüse-Spargel |
+| Astragalus glycyphyllos | Süßer Tragant |
+| Ballota nigra | Gewöhnliche Schwarznessel |
+| Bellis perennis | Ausdauerndes Gänseblümchen |
+| Bistorta officinalis | Schlangen-Wiesenknöterich |
+| Bryonia dioica | Rotbeerige Zaunrübe |
+| Campanula rapunculoides | Acker-Glockenblume |
+| Cardamine pratensis | Wiesen-Schaumkraut |
+| Carum carvi | Kümmel |
+| Cerastium arvense | Acker-Hornkraut |
+| Cerastium holosteoides | Gewöhnliches Hornkraut |
+| Chelidonium majus | Schöllkraut |
+| Chondrilla juncea | Großer Knorpellattich |
+| Cichorium intybus | Gewöhnliche Wegwarte |
+| Clinopodium vulgare | Wirbeldost |
+| Crepis biennis | Wiesen-Pippau |
+| Cruciata laevipes | Gewimpertes Kreuzlabkraut |
+| Daucus carota | Wilde Möhre |
+| Dipsacus fullonum | Wilde Karde |
+| Dipsacus pilosus | Behaarte Karde |
+| Echium vulgare | Gewöhnlicher Natternkopf |
+| Epilobium angustifolium | Schmalblättriges Weidenröschen |
+| Epilobium hirsutum | Behaartes Weidenröschen |
+| Epilobium lamyi | Graugrünes Weidenröschen |
+| Epilobium montanum | Berg-Weidenröschen |
+| Epilobium tetragonum | Vierkantiges Weidenröschen |
+| Eupatorium cannabinum | Gewöhnlicher Wasserdost |
+| Euphorbia cyparissias | Zypressen-Wolfsmilch |
+| Euphorbia esula | Esels-Wolfsmilch |
+| Filipendula ulmaria | Echtes Mädesüß |
+| Foeniculum vulgare | Fenchel |
+| Galium album | Weißes Labkraut |
+| Galium verum | Echtes Labkraut |
+| Geranium pratense | Wiesen-Storchschnabel |
+| Geranium sylvaticum | Wald-Storchschnabel |
+| Geum rivale | Bach-Nelkenwurz |
+| Geum urbanum | Echte Nelkenwurz |
+| Glechoma hederacea | Gewöhnlicher Gundermann |
+| Gnaphalium sylvaticum | Wald-Ruhrkraut |
+| Heracleum sphondylium | Gewöhnliche Bärenklau |
+| Hieracium lachenalii | Gewöhnliches Habichtskraut |
+| Hieracium laevigatum | Glattes Habichtskraut |
+| Hieracium pilosella | Kleines Habichtskraut |
+| Hieracium piloselloides | Florentiner Habichtskraut |
+| Hieracium umbellatum | Doldiges Habichtskraut |
+| Hypochaeris radicata | Gewöhnliches Ferkelkraut |
+| Knautia arvensis | Wiesen-Witwenblume |
+| Lamium album | Weiße Taubnessel |
+| Lamium maculatum | Gefleckte Taubnessel |
+| Lathyrus pratensis | Wiesen-Platterbse |
+| Lathyrus tuberosus | Knollen-Platterbse |
+| Lathyrus sylvestris | Wald-Platterbse |
+| Leontodon autumnalis | Herbstlöwenzahn |
+| Leontodon saxatilis | Nickender Löwenzahn |
+| Leucanthemum ircutianum | Wiesen-Margerite |
+| Leucanthemum vulgare | Frühe Margerite |
+| Linaria vulgaris | Gewöhnliches Leinkraut |
+| Lotus corniculatus | Hornschotenklee |
+| Lotus pedunculatus | Sumpf-Hornklee |
+| Lychnis flos-cuculi | Kuckucks-Lichtnelke |
+| Lysimachia vulgaris | Gewöhnlicher Gilbweiderich |
+| Lythrum salicaria | Gewöhnlicher Blutweiderich |
+| Malva alcea | Spitzblatt-Malve |
+| Malva moschata | Moschus-Malve |
+| Malva sylvestris | Wilde Malve |
+| Medicago falcata | Sichel-Luzerne |
+| Medicago sativa | Luzerne |
+| Melilotus albus | Weißer Steinklee |
+| Myosotis scorpioides | Sumpf-Vergissmeinnicht |
+| Onobrychis viciifolia | Saat-Esparsette |
+| Ononis repens | Kriechende Hauhechel |
+| Onopordum acanthium | Gewöhnliche Eselsdistel |
+| Origanum vulgare | Gewöhnlicher Dost |
+| Ornithogalum umbellatum | Dolden-Milchstern |
+| Pastinaca sativa | Gewöhnlicher Pastinak |
+| Picris hieracioides | Gewöhnliches Bitterkraut |
+| Pimpinella major | Große Pimpinelle |
+| Pimpinella saxifraga | Kleine Pimpinelle |
+| Potentilla anserina | Gänse-Fingerkraut |
+| Potentilla argentea | Silber-Fingerkraut |
+| Potentilla erecta | Blutwurz |
+| Potentilla recta | Aufrechtes Fingerkraut |
+| Potentilla reptans | Kriechendes Fingerkraut |
+| Prunella vulgaris | Gewöhnliche Braunelle |
+| Reseda luteola | Färber-Wau |
+| Saponaria officinalis | Echtes Seifenkraut |
+| Scabiosa columbaria | Tauben-Skabiose |
+| Scrophularia nodosa | Knoten-Braunwurz |
+| Securigera varia | Bunte Beilwicke |
+| Sedum acre | Scharfer Mauerpfeffer |
+| Sedum sexangulare | Milder Mauerpfeffer |
+| Solidago virgaurea | Gewöhnliche Goldrute |
+| Stachys sylvatica | Wald-Ziest |
+| Stellaria aquatica | Wasser-Sternmiere |
+| Stellaria graminea | Gras-Sternmiere |
+| Tanacetum vulgare | Rainfarn |
+| Teucrium scorodonia | Salbei-Gamander |
+| Tragopogon pratensis | Wiesen-Bocksbart |
+| Trifolium medium | Zickzack-Klee |
+| Trifolium pratense | Rotklee |
+| Trifolium repens | Weißklee |
+| Verbascum densiflorum | Großblütige Königskerze |
+| Verbascum lychnitis | Mehlige Königskerze |
+| Verbascum nigrum | Schwarze Königskerze |
+| Verbascum phlomoides | Windblumen-Königskerze |
+| Verbascum thapsus | Kleinblütige Königskerze |
+| Veronica chamaedrys | Gamander-Ehrenpreis |
+| Veronica officinalis | Echter Ehrenpreis |
+| Vicia angustifolia | Schmalblättrige Wicke |
+| Vicia cracca | Vogel-Wicke |
+| Vicia sepium | Zaun-Wicke |
+| Vicia tenuifolia | Feinblättrige Wicke |
+| Viola hirta | Behaartes Veilchen |
+
+> (+++ Anhang 1: Zur Anwendung vgl. § 28 Abs. 5 +++)
+
+### Anlage 6 — (zu § 18 Absatz 1) Geplante Einheitsbeträge für die Zahlung für Mutterschafe und -ziegen
+
+(Fundstelle: BGBl. I 2022, 166; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+|  | Antragsjahr 2023 | Antragsjahr 2024 | Antragsjahr 2025 | Antragsjahr 2026 |
+| --- | --- | --- | --- | --- |
+| Geplanter Einheitsbetrag | 34,83 Euro | 34,44 Euro | 39,00 Euro | 37,89 Euro |
+
+### Anlage 7 — (zu § 20 Absatz 1) Geplante Einheitsbeträge für die Zahlung für Mutterkühe
+
+(Fundstelle: BGBl. I 2022, 167; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+|  | Antragsjahr 2023 | Antragsjahr 2024 | Antragsjahr 2025 | Antragsjahr 2026 |
+| --- | --- | --- | --- | --- |
+| Geplanter Einheitsbetrag | 77,93 Euro | 77,06 Euro | 87,72 Euro | 85,22 Euro |

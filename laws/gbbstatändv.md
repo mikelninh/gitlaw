@@ -1,5 +1,4 @@
-# Verordnung zur Änderung des Statuts der Genossenschaftsbank Berlin und zu
-deren Umwandlung
+# Verordnung zur Änderung des Statuts der Genossenschaftsbank Berlin und zu deren Umwandlung
 
 **Abkürzung:** GBBStatÄndV
 **Ausfertigungsdatum:** 1991-11-15
@@ -30,3 +29,5 @@ Das Statut der GBB Genossenschafts-Holding Berlin erhält die Fassung der Anlage
 Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 ### Anlage — Statut der GBB Genossenschafts-Holding Berlin
+
+(Text siehe: GBBStatÄndVAnl)

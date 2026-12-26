@@ -2,11 +2,14 @@
 
 **Abkürzung:** StPOEG
 **Ausfertigungsdatum:** 1877-02-01
-**Stand:** Zuletzt geändert durch Art. 4 G v. 8.12.2025 I Nr. 319
+**Stand:** Zuletzt geändert durch Art. 5 G v. 22.10.2026 I Nr. 321
+**Hinweis:** Mittelbare Änderung durch Art. 15 Nr. 7 G v. 22.10.2026 I Nr. 321 ist berücksichtigt
 
 ---
 
 ### Eingangsformel
+
+Wir ... verordnen im Namen des Deutschen Reichs, nach erfolgter Zustimmung des Bundesrats und des Reichstags, was folgt:
 
 ### § 1
 
@@ -56,9 +59,73 @@ Gesetz im Sinne der Strafprozeßordnung und dieses Gesetzes ist jede Rechtsnorm.
 
 (1) Das Gericht unterrichtet die zuständigen Behörden der anderen Mitgliedstaaten der Europäischen Union, der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum und der Schweiz mittels des durch die Verordnung (EU) Nr. 1024/2012 des Europäischen Parlaments und des Rates vom 25. Oktober 2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“) (ABl. L 316 vom 14.11.2012, S. 1), die zuletzt durch die Richtlinie 2014/67/EU (ABl. L 159 vom 28.5.2014, S. 11) geändert worden ist, in der jeweils geltenden Fassung eingerichteten Binnenmarkt-Informationssystems über Entscheidungen in Strafsachen, durch die ein vorläufiges Berufsverbot nach § 132a der Strafprozessordnung oder ein Berufsverbot nach § 70 des Strafgesetzbuches gegen Angehörige folgender Berufe angeordnet wurde:
 
-1. Heilberufe: a)Ärztinnen und Ärzte,b)Altenpflegerinnen und -pfleger,c)Apothekerinnen und Apotheker,d)Diätassistentinnen und -assistenten,e)Ergotherapeutinnen und -therapeuten,f)Hebammen und Entbindungspfleger,g)Heilpraktikerinnen und -praktiker,h)Kinder- und Jugendlichenpsychotherapeutinnen und -therapeuten,i)Krankenschwestern und -pfleger,j)Logopädinnen und Logopäden,k)Masseurinnen und Masseure sowie medizinische Bademeisterinnen und -meister,l)Medizinisch-technische Assistentinnen und Assistenten,m)Notfallsanitäterinnen und -sanitäter,n)Orthoptistinnen und Orthoptisten,o)Pharmazeutisch-technische Assistentinnen und Assistenten,p)Physiotherapeutinnen und -therapeuten,q)Podologinnen und Podologen,r)Psychotherapeutinnen und Psychotherapeuten,s)Psychologische Psychotherapeutinnen und -therapeuten,t)Rettungsassistentinnen und -assistenten,u)Tierärztinnen und Tierärzte,v)Zahnärztinnen und Zahnärzte undw)sonstige Angehörige reglementierter Berufe, die Tätigkeiten ausüben, die Auswirkungen auf die Patientensicherheit haben; Ärztinnen und Ärzte, Altenpflegerinnen und -pfleger, Apothekerinnen und Apotheker, Diätassistentinnen und -assistenten, Ergotherapeutinnen und -therapeuten, Hebammen und Entbindungspfleger, Heilpraktikerinnen und -praktiker, Kinder- und Jugendlichenpsychotherapeutinnen und -therapeuten, Krankenschwestern und -pfleger, Logopädinnen und Logopäden, Masseurinnen und Masseure sowie medizinische Bademeisterinnen und -meister, Medizinisch-technische Assistentinnen und Assistenten, Notfallsanitäterinnen und -sanitäter, Orthoptistinnen und Orthoptisten, Pharmazeutisch-technische Assistentinnen und Assistenten, Physiotherapeutinnen und -therapeuten, Podologinnen und Podologen, Psychotherapeutinnen und Psychotherapeuten, Psychologische Psychotherapeutinnen und -therapeuten, Rettungsassistentinnen und -assistenten, Tierärztinnen und Tierärzte, Zahnärztinnen und Zahnärzte und sonstige Angehörige reglementierter Berufe, die Tätigkeiten ausüben, die Auswirkungen auf die Patientensicherheit haben;
+1. Heilberufe:
 
-2. Erziehungsberufe: a)Erzieherinnen und Erzieher,b)Lehrerinnen und Lehrer undc)sonstige Angehörige reglementierter Berufe, die Tätigkeiten im Bereich der Erziehung Minderjähriger ausüben. Erzieherinnen und Erzieher, Lehrerinnen und Lehrer und sonstige Angehörige reglementierter Berufe, die Tätigkeiten im Bereich der Erziehung Minderjähriger ausüben.
+a) Ärztinnen und Ärzte,
+
+b) Altenpflegerinnen und -pfleger,
+
+c) Apothekerinnen und Apotheker,
+
+d) Diätassistentinnen und -assistenten,
+
+e) Ergotherapeutinnen und -therapeuten,
+
+f) Hebammen und Entbindungspfleger,
+
+g) Heilpraktikerinnen und -praktiker,
+
+h) Kinder- und Jugendlichenpsychotherapeutinnen und -therapeuten,
+
+i) Krankenschwestern und -pfleger,
+
+j) Logopädinnen und Logopäden,
+
+k) Masseurinnen und Masseure sowie medizinische Bademeisterinnen und -meister,
+
+l) Medizinisch-technische Assistentinnen und Assistenten,
+
+m) Notfallsanitäterinnen und -sanitäter,
+
+n) Orthoptistinnen und Orthoptisten,
+
+o) Pharmazeutisch-technische Assistentinnen und Assistenten,
+
+p) Physiotherapeutinnen und -therapeuten,
+
+q) Podologinnen und Podologen,
+
+r) Psychotherapeutinnen und Psychotherapeuten,
+
+s) Psychologische Psychotherapeutinnen und -therapeuten,
+
+t) Rettungsassistentinnen und -assistenten,
+
+u) Tierärztinnen und Tierärzte,
+
+v) Zahnärztinnen und Zahnärzte und
+
+w) sonstige Angehörige reglementierter Berufe, die Tätigkeiten ausüben, die Auswirkungen auf die Patientensicherheit haben;
+
+2. Erziehungsberufe:
+
+a) Erzieherinnen und Erzieher,
+
+b) Lehrerinnen und Lehrer und
+
+c) sonstige Angehörige reglementierter Berufe, die Tätigkeiten im Bereich der Erziehung Minderjähriger ausüben.
+
+Die Unterrichtung erfolgt im Fall eines vorläufigen Berufsverbots spätestens drei Tage nach dessen Anordnung durch das entscheidende Gericht, im Fall eines Berufsverbots spätestens drei Tage nach dessen Rechtskraft durch das Gericht, bei dem das Verfahren im Zeitpunkt der Rechtskraft anhängig ist. Dabei sind folgende Daten mitzuteilen:
+
+1. Angaben zur Identität der betroffenen Person,
+
+2. betroffener Beruf,
+
+3. Angabe des Gerichts, das die Anordnung getroffen hat,
+
+4. Umfang des Berufsverbots und
+
+5. Zeitraum, für den das Berufsverbot gilt.
 
 (2) Wird eine Person verurteilt, weil sie bei einem Antrag auf Anerkennung ihrer Berufsqualifikation nach der Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. L 255 vom 30.9.2005, S. 22; L 271 vom 16.10.2007, S. 18; L 93 vom 4.4.2008, S. 28; L 33 vom 3.2.2009, S. 49; L 305 vom 24.10.2014, S. 115), die zuletzt durch die Richtlinie 2013/55/EU (ABl. L 354 vom 28.12.2013, S. 132; L 268 vom 15.10.2015, S. 35; L 95 vom 9.4.2016, S. 20) geändert worden ist, in der jeweils geltenden Fassung einen gefälschten Berufsqualifikationsnachweis verwendet hat, unterrichtet das Gericht, bei dem das Verfahren im Zeitpunkt der Rechtskraft der Verurteilung anhängig ist, die zuständigen Behörden der anderen in Absatz 1 Satz 1 genannten Staaten mittels des Binnenmarkt-Informationssystems spätestens drei Tage nach Rechtskraft hierüber. Dabei sind folgende Daten mitzuteilen:
 
@@ -94,15 +161,17 @@ Das Gesetz zur Reform der strafrechtlichen Vermögensabschöpfung vom 13. April 
 
 ### § 15 — Übergangsregelung zum Gesetz zur Einführung der elektronischen Akte in der Justiz und zur weiteren Förderung des elektronischen Rechtsverkehrs; Verordnungsermächtigung
 
-(1) Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache höher als VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 abweichend von den §§ 32 bis 32f der Strafprozessordnung in Papierform erstellt, geführt und übermittelt werden. Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 abweichend von den §§ 32 bis 32f der Strafprozessordnung in Papierform übermittelt werden. Die für die Handhabung von Verschlusssachen geltenden Geheimschutzvorschriften bleiben unberührt.
+(1) Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache höher als VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 abweichend von den §§ 32 bis 32f der Strafprozessordnung in Papierform erstellt, geführt und übermittelt werden. Akten, in denen Dokumente und Aktenteile enthalten sind, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache höher als VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis einschließlich 31. Dezember 2035 abweichend von den §§ 32 bis 32f der Strafprozessordnung in Papierform erstellt, geführt und übermittelt werden, wenn eine teilweise elektronische Aktenführung nur mit unverhältnismäßigem Aufwand möglich wäre. Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 abweichend von den §§ 32 bis 32f der Strafprozessordnung in Papierform übermittelt werden. Die für die Handhabung von Verschlusssachen geltenden Geheimschutzvorschriften bleiben unberührt.
 
-(2) Die Bundesregierung und die Landesregierungen können jeweils für ihren Bereich durch Rechtsverordnung bestimmen, dass Akten abweichend von § 32 Absatz 1 Satz 1 und 2 der Strafprozessordnung bis einschließlich 31. Dezember 2026 in Papierform angelegt sowie von anderer Stelle bis einschließlich 31. Dezember 2026 übermittelte elektronische Akten in Papierform geführt oder weitergeführt werden. Die Bestimmung kann auf einzelne Gerichte oder Strafverfolgungsbehörden oder allgemein bestimmte gerichtliche Verfahren beschränkt werden; wird von dieser Möglichkeit Gebrauch gemacht, so kann in der Rechtsverordnung bestimmt werden, dass durch Verwaltungsvorschrift, die öffentlich bekanntzumachen ist, geregelt wird, in welchen Verfahren Akten in Papierform angelegt oder elektronisch übermittelte Akten in Papierform geführt oder weitergeführt werden. Die Rechtsverordnung der Bundesregierung bedarf nicht der Zustimmung des Bundesrates. Die Bundesregierung und die Landesregierungen können die in Satz 1 genannte Ermächtigung durch Rechtsverordnung auf die zuständigen Bundes- oder Landesministerien übertragen.
+(2) Die Landesregierungen können durch Rechtsverordnung bestimmen, dass Akten abweichend von § 32 Absatz 1 Satz 1 und 2 der Strafprozessordnung bis einschließlich 31. Dezember 2029 in Papierform angelegt sowie von anderer Stelle bis einschließlich 31. Dezember 2029 übermittelte elektronische Akten in Papierform geführt oder weitergeführt werden. Die Bestimmung kann auf einzelne Gerichte oder Strafverfolgungsbehörden oder allgemein bestimmte gerichtliche Verfahren beschränkt werden; wird von dieser Möglichkeit Gebrauch gemacht, so kann in der Rechtsverordnung bestimmt werden, dass durch Verwaltungsvorschrift, die öffentlich bekanntzumachen ist, geregelt wird, in welchen Verfahren Akten in Papierform angelegt oder elektronisch übermittelte Akten in Papierform geführt oder weitergeführt werden. Die Landesregierungen können die in Satz 1 genannte Ermächtigung durch Rechtsverordnung auf die zuständigen Landesministerien übertragen.
 
 (3) Abweichend von § 32 Absatz 1 Satz 1 der Strafprozessordnung können die Akten ohne gesonderte Bestimmung nach Absatz 2 in Papierform angelegt oder elektronisch angelegte Akten in Papierform geführt oder weitergeführt werden, wenn Behörden des Polizeidienstes oder sonstige Behörden ihre Ermittlungsvorgänge im Sinne des § 163 Absatz 2 Satz 1 der Strafprozessordnung
 
 1. in Papierform übermitteln und die elektronische Aktenführung mit unverhältnismäßigem Aufwand verbunden wäre oder
 
 2. in elektronischer Form übermitteln und eine Verarbeitung im Empfängersystem aus technischen Gründen nicht oder nur mit unverhältnismäßigem Aufwand möglich wäre.
+
+(4) Abweichend von § 32 Absatz 1 Satz 1 der Strafprozessordnung können elektronisch angelegte Akten ohne gesonderte Bestimmung nach Absatz 2 in Papierform geführt oder weitergeführt werden, wenn Gerichte oder Strafverfolgungsbehörden die Akten zur Abgabe der Aktenführung oder der Bearbeitung übermitteln und eine Verarbeitung im Empfängersystem aus technischen Gründen nicht oder nur mit unverhältnismäßigem Aufwand möglich wäre.
 
 ### § 16 — Übergangsregelung zum Gesetz zur effektiveren und praxistauglicheren Ausgestaltung des Strafverfahrens
 

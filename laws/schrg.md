@@ -148,8 +148,7 @@ Ist eine Vormerkung oder ein Widerspruch auf Grund einer einstweiligen Verfügun
 
 (2) Ein Recht, wegen dessen ein Widerspruch gegen die Richtigkeit des Schiffsregisters eingetragen ist, steht einem eingetragenen Recht gleich.
 
-## Zweiter Abschnitt: Eintragung und Inhalt der
-Schiffshypothek
+## Zweiter Abschnitt: Eintragung und Inhalt der Schiffshypothek
 
 ### § 24
 
@@ -305,8 +304,7 @@ Der Eigentümer kann gegen Befriedigung des Gläubigers die Aushändigung der zu
 
 Liegen dem Eigentümer gegenüber die Voraussetzungen vor, unter denen ein Schuldner in Verzug kommt, so gebühren dem Gläubiger Verzugszinsen aus dem Schiff.
 
-## Dritter Abschnitt: Die Geltendmachung der
-Schiffshypothek
+## Dritter Abschnitt: Die Geltendmachung der Schiffshypothek
 
 ### § 47
 
@@ -330,8 +328,7 @@ Solange die Forderung dem Eigentümer gegenüber nicht fällig geworden ist, kan
 
 (3) § 45 gilt sinngemäß.
 
-## Vierter Abschnitt: Übertragung, Änderung und
-Erlöschen der Schiffshypothek
+## Vierter Abschnitt: Übertragung, Änderung und Erlöschen der Schiffshypothek
 
 ### § 51
 
@@ -469,8 +466,7 @@ Steht dem Eigentümer eine Einrede zu, durch welche die Geltendmachung der Schif
 
 Verzichtet der Gläubiger einer Gesamtschiffshypothek nur an einem der Schiffe auf die Schiffshypothek, so steht dem Eigentümer dieses Schiffs die Befugnis nach § 57 Abs. 3 nicht zu. Gleiches gilt, wenn der Gläubiger nach § 66 mit seinem Recht an einem der Schiffe ausgeschlossen wird.
 
-## Fünfter Abschnitt: Schiffshypothek für Inhaber-
-und Orderpapiere, Höchstbetragsschiffshypothek
+## Fünfter Abschnitt: Schiffshypothek für Inhaber- und Orderpapiere, Höchstbetragsschiffshypothek
 
 ### § 72
 
@@ -498,8 +494,7 @@ Ist die Schiffshypothek für eine Forderung aus einer Schuldverschreibung auf de
 
 (4) (weggefallen)
 
-## Sechster Abschnitt: Die Schiffshypothek an
-Schiffsbauwerken und Schwimmdocks
+## Sechster Abschnitt: Die Schiffshypothek an Schiffsbauwerken und Schwimmdocks
 
 ### § 76
 

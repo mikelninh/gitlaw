@@ -23,6 +23,8 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 2. für deren Erwerb es nach den §§ 1 bis 5 der Ersten Verordnung zum Waffengesetz vom 19. Dezember 1972 (Bundesgesetzbl. I S. 2522) keiner Erlaubnis bedurfte,
 
+für deren Erwerb es jedoch nach diesem Gesetz oder auf Grund einer Rechtsverordnung der Erlaubnis bedarf, so hat er diese Schußwaffen bis zum 30. Juni 1976 nach Maßgabe des § 59 Abs. 1 des Waffengesetzes anzumelden. § 59 Abs. 2 bis 4 des Waffengesetzes ist entsprechend anzuwenden.
+
 ### Art 3
 
 Der Bundesminister des Innern wird ermächtigt, das Waffengesetz unter Berücksichtigung der Änderungen durch dieses Gesetz mit neuem Datum bekanntzumachen und dabei Unstimmigkeiten des Wortlauts zu beseitigen.

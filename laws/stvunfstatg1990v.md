@@ -1,5 +1,4 @@
-# Verordnung zur näheren Bestimmung des schwerwiegenden Unfalls mit
-Sachschaden im Sinne des Straßenverkehrsunfallstatistikgesetzes
+# Verordnung zur näheren Bestimmung des schwerwiegenden Unfalls mit Sachschaden im Sinne des Straßenverkehrsunfallstatistikgesetzes
 
 **Abkürzung:** StVUnfStatG1990V
 **Ausfertigungsdatum:** 1994-12-21
@@ -13,15 +12,19 @@ Auf Grund des § 6 des Straßenverkehrsunfallstatistikgesetzes, der durch Artike
 
 ### § 1
 
-Ein schwerwiegender Unfall mit Sachschaden im Sinne des § 2 Abs. 1 des Straßenverkehrsunfallstatistikgesetzes vom 15. Juni 1990, das durch Artikel 1 des Gesetzes vom 23. November 1994 (BGBl. I S. 3491) geändert worden ist, liegt vor, wenn nach den Feststellungen der Beamten des Polizeidienstes Ein schwerwiegender Unfall mit Sachschaden liegt auch vor, wenn ohne Rücksicht auf Art des Sachschadens ein Unfallbeteiligter unter der Einwirkung von Alkohol oder anderen berauschenden Mitteln gestanden hat.
+Ein schwerwiegender Unfall mit Sachschaden im Sinne des § 2 Abs. 1 des Straßenverkehrsunfallstatistikgesetzes vom 15. Juni 1990, das durch Artikel 1 des Gesetzes vom 23. November 1994 (BGBl. I S. 3491) geändert worden ist, liegt vor, wenn nach den Feststellungen der Beamten des Polizeidienstes
 
-1.
+1. als Unfallursache
 
-a)
+a) eine Ordnungswidrigkeit, bei der gemäß Bußgeldkatalog-Verordnung vom 4. Juli 1989 (BGBl. I S. 1305), zuletzt geändert durch Verordnung vom 4. Dezember 1993 (BGBl. I S. 2043), in der jeweils geltenden Fassung eine Geldbuße festzusetzen ist, oder
 
-b)
+b) eine Straftat, die im Zusammenhang mit der Teilnahme am Straßenverkehr begangen worden ist,
 
-2.
+anzunehmen ist und
+
+2. mindestens ein Kraftfahrzeug aufgrund eines Unfallschadens von der Unfallstelle abgeschleppt werden muß.
+
+Ein schwerwiegender Unfall mit Sachschaden liegt auch vor, wenn ohne Rücksicht auf Art des Sachschadens ein Unfallbeteiligter unter der Einwirkung von Alkohol oder anderen berauschenden Mitteln gestanden hat.
 
 ### § 2 — Inkrafttreten
 

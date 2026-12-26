@@ -22,11 +22,27 @@ Auf die Polizeivollzugsbeamten finden die für Bundesbeamte allgemein geltenden 
 
 (1) Für die in § 1 bezeichneten Polizeivollzugsbeamten bestehen folgende Laufbahnen:
 
-1. in der Bundespolizei:a)die Laufbahn des mittleren Polizeivollzugsdienstes,b)die Laufbahn des gehobenen Polizeivollzugsdienstes,c)die Laufbahn des höheren Polizeivollzugsdienstes; die Laufbahn des mittleren Polizeivollzugsdienstes, die Laufbahn des gehobenen Polizeivollzugsdienstes, die Laufbahn des höheren Polizeivollzugsdienstes;
+1. in der Bundespolizei:
 
-2. im kriminalpolizeilichen Vollzugsdienst des Bundes:a)die Laufbahn des gehobenen Kriminaldienstes,b)die Laufbahn des höheren Kriminaldienstes; die Laufbahn des gehobenen Kriminaldienstes, die Laufbahn des höheren Kriminaldienstes;
+a) die Laufbahn des mittleren Polizeivollzugsdienstes,
 
-3. beim Deutschen Bundestag:a)die Laufbahn des mittleren Polizeivollzugsdienstes,b)die Laufbahn des gehobenen Polizeivollzugsdienstes,c)die Laufbahn des höheren Polizeivollzugsdienstes. die Laufbahn des mittleren Polizeivollzugsdienstes, die Laufbahn des gehobenen Polizeivollzugsdienstes, die Laufbahn des höheren Polizeivollzugsdienstes.
+b) die Laufbahn des gehobenen Polizeivollzugsdienstes,
+
+c) die Laufbahn des höheren Polizeivollzugsdienstes;
+
+2. im kriminalpolizeilichen Vollzugsdienst des Bundes:
+
+a) die Laufbahn des gehobenen Kriminaldienstes,
+
+b) die Laufbahn des höheren Kriminaldienstes;
+
+3. beim Deutschen Bundestag:
+
+a) die Laufbahn des mittleren Polizeivollzugsdienstes,
+
+b) die Laufbahn des gehobenen Polizeivollzugsdienstes,
+
+c) die Laufbahn des höheren Polizeivollzugsdienstes.
 
 (2) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates allgemeine Vorschriften für die Laufbahnen zu erlassen, insbesondere Vorschriften über
 
@@ -64,6 +80,30 @@ Auf die Polizeivollzugsbeamten finden die für Bundesbeamte allgemein geltenden 
 
 (1) Polizeivollzugsbeamte auf Lebenszeit treten mit dem Ende des Monats in den Ruhestand, in dem sie das 62. Lebensjahr vollenden.
 
+(2) Polizeivollzugsbeamte auf Lebenszeit, die vor dem 1. Januar 1952 geboren sind, treten mit dem Ende des Monats in den Ruhestand, in dem sie das 60. Lebensjahr vollenden. Für Polizeivollzugsbeamte, die nach dem 31. Dezember 1951 geboren sind, wird die Altersgrenze wie folgt angehoben:
+
+| Geburtsjahr Geburtsmonat | Anhebung um Monate | Altersgrenze |  |
+| --- | --- | --- | --- |
+| Jahr | Monat |  |  |
+| 1952 |  |  |  |
+| Januar | 1 | 60 | 1 |
+| Februar | 2 | 60 | 2 |
+| März | 3 | 60 | 3 |
+| April | 4 | 60 | 4 |
+| Mai | 5 | 60 | 5 |
+| Juni–Dezember | 6 | 60 | 6 |
+| 1953 | 7 | 60 | 7 |
+| 1954 | 8 | 60 | 8 |
+| 1955 | 9 | 60 | 9 |
+| 1956 | 10 | 60 | 10 |
+| 1957 | 11 | 60 | 11 |
+| 1958 | 12 | 61 | 0 |
+| 1959 | 14 | 61 | 2 |
+| 1960 | 16 | 61 | 4 |
+| 1961 | 18 | 61 | 6 |
+| 1962 | 20 | 61 | 8 |
+| 1963 | 22 | 61 | 10 |
+
 (3) § 147 Absatz 2 des Bundesbeamtengesetzes gilt entsprechend.
 
 ### § 6
@@ -88,8 +128,7 @@ Die Polizeivollzugsbeamten erhalten eine Ausbildung, die sie für eine Verwendun
 
 Die Bundesregierung kann jährlich bestimmen, in welchem Umfange Beamten der Laufbahn des mittleren Polizeivollzugsdienstes in der Regel bis zur Besoldungsgruppe A 7 der Bundesbesoldungsordnung freie, frei werdende und neu geschaffene Planstellen für Beamte des mittleren Dienstes beim Bund und bei den bundesunmittelbaren Körperschaften, Anstalten und Stiftungen des öffentlichen Rechts vorbehalten werden.
 
-### § 10 — Wohnen in Gemeinschaftsunterkunft und Teilnahme an der
-Gemeinschaftsverpflegung
+### § 10 — Wohnen in Gemeinschaftsunterkunft und Teilnahme an der Gemeinschaftsverpflegung
 
 (1) Die Polizeivollzugsbeamten, die noch nicht fünf Dienstjahre abgeleistet oder noch nicht das fünfundzwanzigste Lebensjahr vollendet haben, sind auf Anordnung des Dienstvorgesetzten verpflichtet, in einer Gemeinschaftsunterkunft zu wohnen und an einer Gemeinschaftsverpflegung teilzunehmen.
 
@@ -120,6 +159,8 @@ Hat ein Polizeivollzugsbeamter, der sich zum Eintritt in die Bundespolizei verpf
 -
 
 ### § 14 — Verweisungen und Bezeichnungen in anderen Vorschriften
+
+Wird in anderen Vorschriften auf Vorschriften und Bezeichnungen verwiesen, die durch dieses Gesetz geändert worden oder weggefallen sind, treten an ihre Stelle die Vorschriften und Bezeichnungen nach den geänderten Vorschriften.
 
 ### § 15 — Verwaltungsvorschriften
 

@@ -16,6 +16,8 @@
 
 3. der nach Artikel 61 der Verordnung (EU) Nr. 1306/2013 mit dem Integrierten Verwaltungs- und Kontrollsystem vereinbar zu gestaltenden Verwaltungs- und Kontrollverfahren zur Anwendung der Stützungsregelungen im Weinsektor,
 
+soweit die Verarbeitung der personenbezogenen Daten des Begünstigten im Sinne des Artikels 2 Absatz 1 Satz 2 Nummer 1 der Delegierten Verordnung (EU) Nr. 640/2014 der Kommission vom 11. März 2014 zur Ergänzung der Verordnung (EU) Nr. 1306/2013 des Europäischen Parlaments und des Rates in Bezug auf das integrierte Verwaltungs- und Kontrollsystem und die Bedingungen für die Ablehnung oder Rücknahme von Zahlungen sowie für Verwaltungssanktionen im Rahmen von Direktzahlungen, Entwicklungsmaßnahmen für den ländlichen Raum und der Cross-Compliance (ABl. L 181 vom 20.6.2014, S. 48) in der jeweils geltenden Fassung (Betriebsdaten) zu den in den §§ 3 bis 5 genannten Zwecken erforderlich ist. Satz 1 Nummer 2 gilt nicht im Hinblick auf die Verordnung (EU) Nr. 1305/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 über die Förderung der ländlichen Entwicklung durch den Europäischen Landwirtschaftsfonds für die Entwicklung des ländlichen Raums (ELER) und zur Aufhebung der Verordnung (EG) Nr. 1698/2005 (ABl. L 347 vom 20.12.2013, S. 487) in der jeweils geltenden Fassung.
+
 (2) Dieses Gesetz dient ferner der Durchführung der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 922/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007 (ABl. L 347 vom 20.12.2013, S. 671) in der jeweils geltenden Fassung und der im Rahmen dieser Verordnungen oder zu ihrer Durchführung erlassenen Rechtsakte der Europäischen Union und des Bundes, sowie auf Grund solcher Rechtsakte erlassenen Rechtsverordnungen, soweit danach eine Verarbeitung von Angaben über Mitglieder von Erzeugerorganisationen des Sektors Obst und Gemüse für die Durchführung und Kontrolle von Vorschriften über Erzeugerorganisationen und Beihilfen im Sektor Obst und Gemüse nach der Verordnung (EU) Nr. 1308/2013 erforderlich ist.
 
 (3) Auf die Verarbeitung der Betriebsdaten, die keine personenbezogenen Daten sind, sind die Vorschriften dieses Gesetzes nicht anzuwenden.
@@ -96,6 +98,8 @@ Die Länder können die Betriebsdaten nach Maßgabe ihres Landesorganisationsrec
 
 4. des Informationssystems zwischen den in den §§ 2 und 3 genannten Behörden im Zusammenhang mit der Durchführung und Kontrolle der Verpflichtungen im Sinne der Artikel 91 bis 94 der Verordnung (EU) Nr. 1306/2013,
 
+um die Rechtsakte der Europäischen Union im Anwendungsbereich des § 1 Absatz 1 sachgerecht durchzuführen.
+
 (2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates die Anlage an die jeweils geltenden Rechtsakte der Europäischen Union hinsichtlich der in § 1 Absatz 1 Satz 1 Nummer 1 bis 3 genannten Stützungsregelungen und Vorgaben sowie die Rechtsvorschriften des Bundes zu deren Durchführung anzupassen.
 
 (3) Rechtsverordnungen nach den Absätzen 1 und 2 können ohne Zustimmung des Bundesrates erlassen werden, wenn ihr unverzügliches Inkrafttreten zur Durchführung von Rechtsakten der Europäischen Union im Anwendungsbereich des § 1 Absatz 1 erforderlich ist. Sie treten spätestens sechs Monate nach ihrem Inkrafttreten außer Kraft; ihre Geltungsdauer kann nur mit Zustimmung des Bundesrates verlängert werden.
@@ -108,10 +112,80 @@ Die Länder können die Betriebsdaten nach Maßgabe ihres Landesorganisationsrec
 
 (5) Soweit die Landesregierungen auf Grund des Agrarzahlungen-Verpflichtungengesetzes oder durch Rechtsverordnung auf Grund des Agrarzahlungen-Verpflichtungengesetzes oder des Marktorganisationsgesetzes hinsichtlich der in § 1 Absatz 1 Satz 1 Nummer 1 bis 3 genannten Stützungsregelungen und Vorgaben zum Erlass von Rechtsverordnungen ermächtigt sind, werden sie ermächtigt, durch Rechtsverordnung die Anlage für den Bereich des jeweiligen Landes an die Vorschriften anzupassen, die sie auf Grund der vorgenannten Ermächtigungen regeln. Die Landesregierungen können die Ermächtigungen nach Satz 1 durch Rechtsverordnung auf oberste Landesbehörden übertragen.
 
-### Anlage — (zu § 2)
+### Anlage — (zu § 2) Verzeichnis der Betriebsdaten
 
-1. Angaben im Zusammenhang mit der Beantragung a)Namen oder Firma, Geburtsdatum und Geburtsort natürlicher Personen, Anschrift, Betriebsnummer, Bankverbindung und zuständiges Finanzamt,b)Name, Anschrift und Registriernummer nach Viehverkehrsverordnung der Betriebsteile,c)Angaben zur Feststellung der Eigenschaft als aktiver Betriebsinhaber im Sinne des Artikels 9 der Verordnung (EU) Nr. 1307/2013,d)Angaben zu den beantragten Direktzahlungen,e)Angaben zur Aufspaltung des Betriebes eines Betriebsinhabers nach dem 18. Oktober 2011 oder zur Entstehung eines Betriebes durch eine solche Aufspaltung,f)Angaben zur Feststellung der Eigenschaft als Junglandwirt im Sinne des Artikels 50 Absatz 2, auch in Verbindung mit den Absätzen 3 und 11 der Verordnung (EU) Nr. 1307/2013,g)Angaben zur Teilnahme an der Kleinerzeugerregelung im Sinne des Titels V der Verordnung (EU) Nr. 1307/2013,h)landwirtschaftliche und, soweit sie für die Aktivierung von Zahlungsansprüchen verwendet werden sollen, nichtlandwirtschaftliche Flächen des Betriebes nach Lage und Größe zuzüglich kartographischer Unterlagen, die sie betreffenden Bewirtschaftungsauflagen und die jeweiligen Nutzungen,i)Arten, Anzahl und Bestandsregister der gehaltenen landwirtschaftlichen Nutztiere,j)Landschaftselemente als Bestandteil jeder einzelnen landwirtschaftlichen Fläche,k)bei Ackerland im Umweltinteresse genutzte Flächen als Bestandteil jeder einzelnen landwirtschaftlichen Fläche,l)Aufnahme von Wirtschaftsdünger oder sonstigen organischen Düngemitteln,m)Zahlungen auf Grund von Stützungsregelungen im Weinsektor nach Artikel 46 oder 47 der Verordnung (EU) Nr. 1308/2013,n)Beregnung oder sonstige Bewässerung landwirtschaftlicher Flächen,o)Angaben zu geltend gemachten Fällen höherer Gewalt oder außergewöhnlicher Umstände,p)Angaben zur Feststellung der Eigenschaft als Betriebsinhaber im Sinne des Artikels 43 Absatz 11 der Verordnung (EU) Nr. 1307/2013,q)Hoftankstellen oder Lagerstätten für Pflanzenschutzmittel auf dem Betrieb des Betriebsinhabers,r)Teilnahme an einem in Artikel 69 Absatz 1 Unterabsatz 2 der Durchführungsverordnung (EU) Nr. 809/2014 bezeichneten Betriebsberatungssystem oder Zertifizierungssystem,s)ist der Antragsteller eine juristische Person Gründungsdatum und Gründungsort sowie Name und Anschrift der natürlichen Personen, die Gesellschafter des Antragstellers sind,t)Name und Anschrift der vom Antragsteller bevollmächtigten Personen. Namen oder Firma, Geburtsdatum und Geburtsort natürlicher Personen, Anschrift, Betriebsnummer, Bankverbindung und zuständiges Finanzamt, Name, Anschrift und Registriernummer nach Viehverkehrsverordnung der Betriebsteile, Angaben zur Feststellung der Eigenschaft als aktiver Betriebsinhaber im Sinne des Artikels 9 der Verordnung (EU) Nr. 1307/2013, Angaben zu den beantragten Direktzahlungen, Angaben zur Aufspaltung des Betriebes eines Betriebsinhabers nach dem 18. Oktober 2011 oder zur Entstehung eines Betriebes durch eine solche Aufspaltung, Angaben zur Feststellung der Eigenschaft als Junglandwirt im Sinne des Artikels 50 Absatz 2, auch in Verbindung mit den Absätzen 3 und 11 der Verordnung (EU) Nr. 1307/2013, Angaben zur Teilnahme an der Kleinerzeugerregelung im Sinne des Titels V der Verordnung (EU) Nr. 1307/2013, landwirtschaftliche und, soweit sie für die Aktivierung von Zahlungsansprüchen verwendet werden sollen, nichtlandwirtschaftliche Flächen des Betriebes nach Lage und Größe zuzüglich kartographischer Unterlagen, die sie betreffenden Bewirtschaftungsauflagen und die jeweiligen Nutzungen, Arten, Anzahl und Bestandsregister der gehaltenen landwirtschaftlichen Nutztiere, Landschaftselemente als Bestandteil jeder einzelnen landwirtschaftlichen Fläche, bei Ackerland im Umweltinteresse genutzte Flächen als Bestandteil jeder einzelnen landwirtschaftlichen Fläche, Aufnahme von Wirtschaftsdünger oder sonstigen organischen Düngemitteln, Zahlungen auf Grund von Stützungsregelungen im Weinsektor nach Artikel 46 oder 47 der Verordnung (EU) Nr. 1308/2013, Beregnung oder sonstige Bewässerung landwirtschaftlicher Flächen, Angaben zu geltend gemachten Fällen höherer Gewalt oder außergewöhnlicher Umstände, Angaben zur Feststellung der Eigenschaft als Betriebsinhaber im Sinne des Artikels 43 Absatz 11 der Verordnung (EU) Nr. 1307/2013, Hoftankstellen oder Lagerstätten für Pflanzenschutzmittel auf dem Betrieb des Betriebsinhabers, Teilnahme an einem in Artikel 69 Absatz 1 Unterabsatz 2 der Durchführungsverordnung (EU) Nr. 809/2014 bezeichneten Betriebsberatungssystem oder Zertifizierungssystem, ist der Antragsteller eine juristische Person Gründungsdatum und Gründungsort sowie Name und Anschrift der natürlichen Personen, die Gesellschafter des Antragstellers sind, Name und Anschrift der vom Antragsteller bevollmächtigten Personen.
+(Fundstelle: BGBl. I 2014, 1934)
 
-2. Zahlungsanspruchsbezogene Angaben a)Angaben zur Identifizierung jedes Zahlungsanspruchs, zum Zeitpunkt des Entstehens, zum Ursprung der Zuteilung, zu den Jahreswerten und zu regionalen Beschränkungen,b)Angaben zur Identifizierung der früheren und gegenwärtigen Inhaber eines Zahlungsanspruchs,c)bei Übertragung eines Zahlungsanspruchs deren Art und Zeitpunkt sowie bei befristeter Übertragung deren Dauer,d)Datum der letzten Aktivierung eines Zahlungsanspruchs,e)Rückgabe oder Rückfall eines Zahlungsanspruchs in die nationale Reserve. Angaben zur Identifizierung jedes Zahlungsanspruchs, zum Zeitpunkt des Entstehens, zum Ursprung der Zuteilung, zu den Jahreswerten und zu regionalen Beschränkungen, Angaben zur Identifizierung der früheren und gegenwärtigen Inhaber eines Zahlungsanspruchs, bei Übertragung eines Zahlungsanspruchs deren Art und Zeitpunkt sowie bei befristeter Übertragung deren Dauer, Datum der letzten Aktivierung eines Zahlungsanspruchs, Rückgabe oder Rückfall eines Zahlungsanspruchs in die nationale Reserve.
+1. Angaben im Zusammenhang mit der Beantragung
 
-3. Kontrollbezogene Angaben a)Name, Anschrift und Betriebsnummer des Begünstigten,b)Angaben zum Ort und Zeitpunkt der Kontrollen sowie den bei den Kontrollen auskunftserteilenden Personen,c)Angaben zum Zeitpunkt der Ankündigung der Kontrollen,d)Angaben zu den kontrollierten und vermessenen Flächen,e)Angaben zu den von der Kontrolle betroffenen Grundanforderungen an die Betriebsführung und den Standards für die Erhaltung von Flächen in gutem landwirtschaftlichen und ökologischen Zustand nach Anhang II der Verordnung (EU) Nr. 1306/2013,f)Art und Umfang der durchgeführten Kontrollen und diesbezügliche Feststellungen,g)Bewertungen der Feststellungen der von der Kontrolle betroffenen Grundanforderungen an die Betriebsführung und den Standards für die Erhaltung von Flächen in gutem landwirtschaftlichen und ökologischen Zustand nach Anhang II der Verordnung (EU) Nr. 1306/2013 zum Zwecke der Sanktionierung nach Artikel 99 Absatz 1 Unterabsatz 2 der Verordnung (EU) Nr. 1306/2013,h)Angaben zur Notwendigkeit zusätzlicher Kontrollen des Begünstigten,i)Angaben zur Bewilligung und Sanktionierung. Name, Anschrift und Betriebsnummer des Begünstigten, Angaben zum Ort und Zeitpunkt der Kontrollen sowie den bei den Kontrollen auskunftserteilenden Personen, Angaben zum Zeitpunkt der Ankündigung der Kontrollen, Angaben zu den kontrollierten und vermessenen Flächen, Angaben zu den von der Kontrolle betroffenen Grundanforderungen an die Betriebsführung und den Standards für die Erhaltung von Flächen in gutem landwirtschaftlichen und ökologischen Zustand nach Anhang II der Verordnung (EU) Nr. 1306/2013, Art und Umfang der durchgeführten Kontrollen und diesbezügliche Feststellungen, Bewertungen der Feststellungen der von der Kontrolle betroffenen Grundanforderungen an die Betriebsführung und den Standards für die Erhaltung von Flächen in gutem landwirtschaftlichen und ökologischen Zustand nach Anhang II der Verordnung (EU) Nr. 1306/2013 zum Zwecke der Sanktionierung nach Artikel 99 Absatz 1 Unterabsatz 2 der Verordnung (EU) Nr. 1306/2013, Angaben zur Notwendigkeit zusätzlicher Kontrollen des Begünstigten, Angaben zur Bewilligung und Sanktionierung.
+a) Namen oder Firma, Geburtsdatum und Geburtsort natürlicher Personen, Anschrift, Betriebsnummer, Bankverbindung und zuständiges Finanzamt,
+
+b) Name, Anschrift und Registriernummer nach Viehverkehrsverordnung der Betriebsteile,
+
+c) Angaben zur Feststellung der Eigenschaft als aktiver Betriebsinhaber im Sinne des Artikels 9 der Verordnung (EU) Nr. 1307/2013,
+
+d) Angaben zu den beantragten Direktzahlungen,
+
+e) Angaben zur Aufspaltung des Betriebes eines Betriebsinhabers nach dem 18. Oktober 2011 oder zur Entstehung eines Betriebes durch eine solche Aufspaltung,
+
+f) Angaben zur Feststellung der Eigenschaft als Junglandwirt im Sinne des Artikels 50 Absatz 2, auch in Verbindung mit den Absätzen 3 und 11 der Verordnung (EU) Nr. 1307/2013,
+
+g) Angaben zur Teilnahme an der Kleinerzeugerregelung im Sinne des Titels V der Verordnung (EU) Nr. 1307/2013,
+
+h) landwirtschaftliche und, soweit sie für die Aktivierung von Zahlungsansprüchen verwendet werden sollen, nichtlandwirtschaftliche Flächen des Betriebes nach Lage und Größe zuzüglich kartographischer Unterlagen, die sie betreffenden Bewirtschaftungsauflagen und die jeweiligen Nutzungen,
+
+i) Arten, Anzahl und Bestandsregister der gehaltenen landwirtschaftlichen Nutztiere,
+
+j) Landschaftselemente als Bestandteil jeder einzelnen landwirtschaftlichen Fläche,
+
+k) bei Ackerland im Umweltinteresse genutzte Flächen als Bestandteil jeder einzelnen landwirtschaftlichen Fläche,
+
+l) Aufnahme von Wirtschaftsdünger oder sonstigen organischen Düngemitteln,
+
+m) Zahlungen auf Grund von Stützungsregelungen im Weinsektor nach Artikel 46 oder 47 der Verordnung (EU) Nr. 1308/2013,
+
+n) Beregnung oder sonstige Bewässerung landwirtschaftlicher Flächen,
+
+o) Angaben zu geltend gemachten Fällen höherer Gewalt oder außergewöhnlicher Umstände,
+
+p) Angaben zur Feststellung der Eigenschaft als Betriebsinhaber im Sinne des Artikels 43 Absatz 11 der Verordnung (EU) Nr. 1307/2013,
+
+q) Hoftankstellen oder Lagerstätten für Pflanzenschutzmittel auf dem Betrieb des Betriebsinhabers,
+
+r) Teilnahme an einem in Artikel 69 Absatz 1 Unterabsatz 2 der Durchführungsverordnung (EU) Nr. 809/2014 bezeichneten Betriebsberatungssystem oder Zertifizierungssystem,
+
+s) ist der Antragsteller eine juristische Person Gründungsdatum und Gründungsort sowie Name und Anschrift der natürlichen Personen, die Gesellschafter des Antragstellers sind,
+
+t) Name und Anschrift der vom Antragsteller bevollmächtigten Personen.
+
+2. Zahlungsanspruchsbezogene Angaben
+
+a) Angaben zur Identifizierung jedes Zahlungsanspruchs, zum Zeitpunkt des Entstehens, zum Ursprung der Zuteilung, zu den Jahreswerten und zu regionalen Beschränkungen,
+
+b) Angaben zur Identifizierung der früheren und gegenwärtigen Inhaber eines Zahlungsanspruchs,
+
+c) bei Übertragung eines Zahlungsanspruchs deren Art und Zeitpunkt sowie bei befristeter Übertragung deren Dauer,
+
+d) Datum der letzten Aktivierung eines Zahlungsanspruchs,
+
+e) Rückgabe oder Rückfall eines Zahlungsanspruchs in die nationale Reserve.
+
+3. Kontrollbezogene Angaben
+
+a) Name, Anschrift und Betriebsnummer des Begünstigten,
+
+b) Angaben zum Ort und Zeitpunkt der Kontrollen sowie den bei den Kontrollen auskunftserteilenden Personen,
+
+c) Angaben zum Zeitpunkt der Ankündigung der Kontrollen,
+
+d) Angaben zu den kontrollierten und vermessenen Flächen,
+
+e) Angaben zu den von der Kontrolle betroffenen Grundanforderungen an die Betriebsführung und den Standards für die Erhaltung von Flächen in gutem landwirtschaftlichen und ökologischen Zustand nach Anhang II der Verordnung (EU) Nr. 1306/2013,
+
+f) Art und Umfang der durchgeführten Kontrollen und diesbezügliche Feststellungen,
+
+g) Bewertungen der Feststellungen der von der Kontrolle betroffenen Grundanforderungen an die Betriebsführung und den Standards für die Erhaltung von Flächen in gutem landwirtschaftlichen und ökologischen Zustand nach Anhang II der Verordnung (EU) Nr. 1306/2013 zum Zwecke der Sanktionierung nach Artikel 99 Absatz 1 Unterabsatz 2 der Verordnung (EU) Nr. 1306/2013,
+
+h) Angaben zur Notwendigkeit zusätzlicher Kontrollen des Begünstigten,
+
+i) Angaben zur Bewilligung und Sanktionierung.

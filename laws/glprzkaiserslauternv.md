@@ -7,6 +7,7 @@ Ausbildungsberufen
 **Abkürzung:** GlPrZKaiserslauternV
 **Ausfertigungsdatum:** 2007-07-19
 **Stand:** V aufgeh. durch § 3 Abs. 1 idF Art. 1 Nr. 2 V v. 20.6.2012 I 1388 mWv 1.10.2016; die Geltung dieser V ist gem. § 3 Abs. 1 idF d. Art. 1 V v. 18.7.2016 I 1721 über den 1.10.2016 hinaus bis zum 30.9.2026 verlängert worden
+**Status:** Seit 2026-10-01 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

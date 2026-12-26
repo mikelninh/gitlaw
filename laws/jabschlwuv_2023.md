@@ -2,7 +2,7 @@
 
 **Abkürzung:** JAbschlWUV 2023
 **Ausfertigungsdatum:** 2023-06-14
-**Stand:** Ersetzt V 4141-13 v. 22.9.1970 I 1334 (JAbschlWUV)
+**Hinweis:** Ersetzt V 4141-13 v. 22.9.1970 I 1334 (JAbschlWUV)
 
 ---
 
@@ -14,7 +14,11 @@ Auf Grund des § 330 Absatz 1 Satz 1 des Handelsgesetzbuchs, der zuletzt durch A
 
 Im Sinne dieser Verordnung sind
 
-1. Wohnungsunternehmen: Unternehmen, die a)in der Rechtsform einer Aktiengesellschaft, Kommanditgesellschaft auf Aktien, Gesellschaft mit beschränkter Haftung, Personenhandelsgesellschaft im Sinne des § 264a Absatz 1 des Handelsgesetzbuchs oder eingetragenen Genossenschaft betrieben werden, undb)sich nach dem in ihrer Satzung oder ihrem Gesellschaftsvertrag festgesetzten Gegenstand oder nach ihrer überwiegenden tatsächlichen Geschäftstätigkeit mit dem Bau oder der Bewirtschaftung von Wohnungen im eigenen Namen befassen, Wohnungsbauten betreuen oder Eigenheime oder Eigentumswohnungen errichten und veräußern; in der Rechtsform einer Aktiengesellschaft, Kommanditgesellschaft auf Aktien, Gesellschaft mit beschränkter Haftung, Personenhandelsgesellschaft im Sinne des § 264a Absatz 1 des Handelsgesetzbuchs oder eingetragenen Genossenschaft betrieben werden, und sich nach dem in ihrer Satzung oder ihrem Gesellschaftsvertrag festgesetzten Gegenstand oder nach ihrer überwiegenden tatsächlichen Geschäftstätigkeit mit dem Bau oder der Bewirtschaftung von Wohnungen im eigenen Namen befassen, Wohnungsbauten betreuen oder Eigenheime oder Eigentumswohnungen errichten und veräußern;
+1. Wohnungsunternehmen: Unternehmen, die
+
+a) in der Rechtsform einer Aktiengesellschaft, Kommanditgesellschaft auf Aktien, Gesellschaft mit beschränkter Haftung, Personenhandelsgesellschaft im Sinne des § 264a Absatz 1 des Handelsgesetzbuchs oder eingetragenen Genossenschaft betrieben werden, und
+
+b) sich nach dem in ihrer Satzung oder ihrem Gesellschaftsvertrag festgesetzten Gegenstand oder nach ihrer überwiegenden tatsächlichen Geschäftstätigkeit mit dem Bau oder der Bewirtschaftung von Wohnungen im eigenen Namen befassen, Wohnungsbauten betreuen oder Eigenheime oder Eigentumswohnungen errichten und veräußern;
 
 2. mittelgroße Wohnungsunternehmen: Wohnungsunternehmen, die die Voraussetzungen des § 267 Absatz 2 und 4 des Handelsgesetzbuchs, auch in Verbindung mit § 264a Absatz 1 oder § 336 Absatz 2 Satz 1 Nummer 2 des Handelsgesetzbuchs, erfüllen;
 
@@ -36,19 +40,63 @@ Im Sinne dieser Verordnung sind
 
 (1) Wohnungsunternehmen haben abweichend von § 275 Absatz 2 und 3 des Handelsgesetzbuchs bei der Aufstellung der Gewinn- und Verlustrechnung nach dem Gesamtkostenverfahren oder dem Umsatzkostenverfahren den Posten 1 wie folgt auszuweisen:
 
-„1. Umsatzerlösea)aus Bewirtschaftungstätigkeitb)aus Verkauf von Grundstückenc)aus Betreuungstätigkeitd)aus anderen Lieferungen und Leistungen“. aus Bewirtschaftungstätigkeit aus Verkauf von Grundstücken aus Betreuungstätigkeit aus anderen Lieferungen und Leistungen“.
+„1. Umsatzerlöse
+
+a) aus Bewirtschaftungstätigkeit
+
+b) aus Verkauf von Grundstücken
+
+c) aus Betreuungstätigkeit
+
+d) aus anderen Lieferungen und Leistungen“.
+
+Die Umsatzerlöse dürfen zusammengefasst in Posten 1 ausgewiesen werden, wenn die Unterposten Nummer 1 Buchstabe a bis d im Anhang gesondert angegeben werden.
 
 (2) Wohnungsunternehmen haben abweichend von § 275 Absatz 2 des Handelsgesetzbuchs bei der Aufstellung der Gewinn- und Verlustrechnung nach dem Gesamtkostenverfahren die Posten 2 und 5 wie folgt auszuweisen:
 
 „2. Erhöhung oder Verminderung des Bestands an zum Verkauf bestimmten Grundstücken mit fertigen oder unfertigen Bauten sowie unfertigen Leistungen“,
 
-„5. Aufwendungen für bezogene Lieferungen und Leistungen a)Aufwendungen für Bewirtschaftungstätigkeitb)Aufwendungen für Verkaufsgrundstückec)Aufwendungen für Betreuungstätigkeitd)Aufwendungen für andere Lieferungen und Leistungen“. Aufwendungen für Bewirtschaftungstätigkeit Aufwendungen für Verkaufsgrundstücke Aufwendungen für Betreuungstätigkeit Aufwendungen für andere Lieferungen und Leistungen“.
+„5. Aufwendungen für bezogene Lieferungen und Leistungen
+
+a) Aufwendungen für Bewirtschaftungstätigkeit
+
+b) Aufwendungen für Verkaufsgrundstücke
+
+c) Aufwendungen für Betreuungstätigkeit
+
+d) Aufwendungen für andere Lieferungen und Leistungen“.
 
 (3) Kleine Wohnungsunternehmen brauchen Absatz 1 nicht anzuwenden. Die größenabhängigen Erleichterungen in § 275 Absatz 5 und § 276 des Handelsgesetzbuchs bleiben unberührt.
 
 ### § 4 — Gliederung des Jahresabschlusses bei der Offenlegung
 
 Abweichend von § 327 Nummer 1 des Handelsgesetzbuchs ist § 325 Absatz 1 des Handelsgesetzbuchs auf mittelgroße Wohnungsunternehmen mit der Maßgabe anzuwenden, dass die Bilanz nur in der für kleine Wohnungsunternehmen nach § 2 Absatz 4 Satz 1 vorgeschriebenen Form der das Unternehmensregister führenden Stelle elektronisch zur Einstellung in das Unternehmensregister übermittelt werden muss. In der Bilanz oder im Anhang sind jedoch die folgenden Posten des Formblatts zusätzlich gesondert anzugeben:
+
+| Auf der Aktivseite |  |  |
+| --- | --- | --- |
+|  | A II 1 | Grundstücke und grundstücksgleiche Rechte mit Wohnbauten |
+|  | A II 2 | Grundstücke und grundstücksgleiche Rechte mit Geschäfts- und anderen Bauten |
+|  | A II 3 | Grundstücke und grundstücksgleiche Rechte ohne Bauten |
+|  | A II 4 | Grundstücke mit Erbbaurechten Dritter |
+|  | A II 5 | Bauten auf fremden Grundstücken |
+|  | A II 6 | technische Anlagen und Maschinen |
+|  | A II 7 | andere Anlagen, Betriebs- und Geschäftsausstattung |
+|  | A II 8 | Anlagen im Bau |
+|  | A II 9 | Bauvorbereitungskosten |
+|  | A II 10 | geleistete Anzahlungen |
+|  | A III 1 | Anteile an verbundenen Unternehmen |
+|  | A III 2 | Ausleihungen an verbundene Unternehmen |
+|  | A III 3 | Beteiligungen |
+|  | A III 4 | Ausleihungen an Unternehmen, mit denen ein Beteiligungsverhältnis besteht |
+|  | B II 5 | Forderungen gegen verbundene Unternehmen |
+|  | B II 6 | Forderungen gegen Unternehmen, mit denen ein Beteiligungsverhältnis besteht |
+|  | B III 1 | Anteile an verbundenen Unternehmen |
+| Auf der Passivseite |  |  |
+|  | C 1 | Anleihen |
+|  |  | davon konvertibel |
+|  | C 2 | Verbindlichkeiten gegenüber Kreditinstituten |
+|  | C 7 | Verbindlichkeiten gegenüber verbundenen Unternehmen |
+|  | C 8 | Verbindlichkeiten gegenüber Unternehmen, mit denen ein Beteiligungsverhältnis besteht. |
 
 ### § 5 — Ordnungswidrigkeiten
 
@@ -66,4 +114,98 @@ Diese Verordnung ist erstmals auf Jahresabschlüsse für ein Geschäftsjahr anzu
 
 Diese Verordnung tritt am 1. Juli 2023 in Kraft. Gleichzeitig tritt die Verordnung über Formblätter für die Gliederung des Jahresabschlusses von Wohnungsunternehmen vom 22. September 1970 (BGBl. I S. 1334), die zuletzt durch Artikel 23 des Gesetzes vom 5. Juli 2021 (BGBl. I S. 3338) geändert worden ist, außer Kraft.
 
-### Anlage — (zu § 2 Absatz 1)
+### Anlage — (zu § 2 Absatz 1) Formblatt
+
+(Fundstelle: BGBl. 2023 I Nr. 152, S. 5 - 7)
+
+| Bilanz |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Aktivseite |  |  |  |  |
+| A. | Anlagevermögen |  |  |  |
+|  | I. | Immaterielle Vermögensgegenstände |  |  |
+|  |  | 1. | selbst geschaffene gewerbliche Schutzrechte und ähnliche Rechte und Werte |  |
+|  |  | 2. | entgeltlich erworbene Konzessionen, gewerbliche Schutzrechte und ähnliche Rechte und Werte sowie Lizenzen an solchen Rechten und Werten |  |
+|  |  | 3. | Geschäfts- oder Firmenwert |  |
+|  |  | 4. | geleistete Anzahlungen |  |
+|  | II. | Sachanlagen |  |  |
+|  |  | 1. | Grundstücke und grundstücksgleiche Rechte mit Wohnbauten |  |
+|  |  | 2. | Grundstücke und grundstücksgleiche Rechte mit Geschäfts- und anderen Bauten |  |
+|  |  | 3. | Grundstücke und grundstücksgleiche Rechte ohne Bauten |  |
+|  |  | 4. | Grundstücke mit Erbbaurechten Dritter |  |
+|  |  | 5. | Bauten auf fremden Grundstücken |  |
+|  |  | 6. | technische Anlagen und Maschinen |  |
+|  |  | 7. | andere Anlagen, Betriebs- und Geschäftsausstattung |  |
+|  |  | 8. | Anlagen im Bau |  |
+|  |  | 9. | Bauvorbereitungskosten |  |
+|  |  | 10. | geleistete Anzahlungen |  |
+|  | III. | Finanzanlagen |  |  |
+|  |  | 1. | Anteile an verbundenen Unternehmen |  |
+|  |  | 2. | Ausleihungen an verbundene Unternehmen |  |
+|  |  | 3. | Beteiligungen |  |
+|  |  | 4. | Ausleihungen an Unternehmen, mit denen ein Beteiligungsverhältnis besteht |  |
+|  |  | 5. | Wertpapiere des Anlagevermögens |  |
+|  |  | 6. | sonstige Ausleihungen |  |
+| B. | Umlaufvermögen |  |  |  |
+|  | I. | Zum Verkauf bestimmte Grundstücke und andere Vorräte |  |  |
+|  |  | 1. | Grundstücke und grundstücksgleiche Rechte ohne Bauten |  |
+|  |  | 2. | Bauvorbereitungskosten |  |
+|  |  | 3. | Grundstücke und grundstücksgleiche Rechte mit unfertigen Bauten |  |
+|  |  | 4. | Grundstücke und grundstücksgleiche Rechte mit fertigen Bauten |  |
+|  |  | 5. | unfertige Leistungen |  |
+|  |  | 6. | andere Vorräte |  |
+|  |  | 7. | geleistete Anzahlungen |  |
+|  | II. | Forderungen und sonstige Vermögensgegenstände |  |  |
+|  |  | 1. | Forderungen aus Vermietung |  |
+|  |  | 2. | Forderungen aus Grundstücksverkäufen |  |
+|  |  | 3. | Forderungen aus Betreuungstätigkeit |  |
+|  |  | 4. | Forderungen aus anderen Lieferungen und Leistungen |  |
+|  |  | 5. | Forderungen gegen verbundene Unternehmen |  |
+|  |  | 6. | Forderungen gegen Unternehmen, mit denen ein Beteiligungsverhältnis besteht |  |
+|  |  | 7. | sonstige Vermögensgegenstände |  |
+|  | III. | Wertpapiere |  |  |
+|  |  | 1. | Anteile an verbundenen Unternehmen |  |
+|  |  | 2. | sonstige Wertpapiere |  |
+|  | IV. | Flüssige Mittel und Bausparguthaben |  |  |
+|  |  | 1. | Kassenbestand, Bundesbankguthaben, Guthaben bei Kreditinstituten und Schecks |  |
+|  |  | 2. | Bausparguthaben |  |
+| C. | Rechnungsabgrenzungsposten |  |  |  |
+| D. | Aktive latente Steuern |  |  |  |
+| E. | Aktiver Unterschiedsbetrag aus der Vermögensverrechnung |  |  |  |
+| Passivseite |  |  |  |  |
+| A. | Eigenkapital |  |  |  |
+|  | I. | Gezeichnetes Kapital |  |  |
+|  | II. | Kapitalrücklage |  |  |
+|  | III. | Gewinnrücklagen |  |  |
+|  |  | 1. | gesetzliche Rücklage |  |
+|  |  | 2. | Rücklage für Anteile an einem herrschenden oder mehrheitlich beteiligten Unternehmen |  |
+|  |  | 3. | satzungsmäßige Rücklage |  |
+|  |  | 4. | Bauerneuerungsrücklage |  |
+|  |  | 5. | andere Gewinnrücklagen |  |
+|  | IV. | Gewinnvortrag/Verlustvortrag |  |  |
+|  | V. | Jahresüberschuss/Jahresfehlbetrag |  |  |
+| B. | Rückstellungen |  |  |  |
+|  |  | 1. | Rückstellungen für Pensionen und ähnliche Verpflichtungen |  |
+|  |  | 2. | Steuerrückstellungen |  |
+|  |  | 3. | Rückstellungen für Bauinstandhaltung |  |
+|  |  | 4. | sonstige Rückstellungen |  |
+| C. | Verbindlichkeiten |  |  |  |
+|  |  | 1. | Anleihen |  |
+|  |  |  | davon konvertibel |  |
+|  |  | 2. | Verbindlichkeiten gegenüber Kreditinstituten |  |
+|  |  | 3. | Verbindlichkeiten gegenüber anderen Kreditgebern |  |
+|  |  | 4. | erhaltene Anzahlungen |  |
+|  |  | 5. | Verbindlichkeiten aus Lieferungen und Leistungen |  |
+|  |  |  | a) | Verbindlichkeiten aus Vermietung |
+|  |  |  | b) | Verbindlichkeiten aus Grundstücksverkäufen |
+|  |  |  | c) | Verbindlichkeiten aus Betreuungstätigkeit |
+|  |  |  | d) | Verbindlichkeiten aus anderen Lieferungen und Leistungen |
+|  |  | 6. | Verbindlichkeiten aus der Annahme gezogener Wechsel und der Ausstellung eigener Wechsel |  |
+|  |  | 7. | Verbindlichkeiten gegenüber verbundenen Unternehmen |  |
+|  |  | 8. | Verbindlichkeiten gegenüber Unternehmen, mit denen ein Beteiligungsverhältnis besteht |  |
+|  |  | 9. | sonstige Verbindlichkeiten |  |
+|  |  |  | davon aus Steuern |  |
+|  |  |  | davon im Rahmen der sozialen Sicherheit |  |
+| D. | Rechnungsabgrenzungsposten |  |  |  |
+| E. | Passive latente Steuern |  |  |  |
+
+Personenhandelsgesellschaften im Sinne des § 264a Absatz 1 des Handelsgesetzbuchs haben das Eigenkapital nach Maßgabe des § 264c Absatz 2 des Handelsgesetzbuchs auszuweisen. Eingetragene Genossenschaften haben das Eigenkapital nach Maßgabe des § 337 des Handelsgesetzbuchs auszuweisen.

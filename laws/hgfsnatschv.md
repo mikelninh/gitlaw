@@ -1,5 +1,4 @@
-# Verordnung über das Befahren des Naturschutzgebietes "Helgoländer
-Felssockel"
+# Verordnung über das Befahren des Naturschutzgebietes "Helgoländer Felssockel"
 
 **Abkürzung:** HgFSNatSchV
 **Ausfertigungsdatum:** 1985-05-13
@@ -19,9 +18,37 @@ Zur Erhaltung der Vielfalt der erdgeschichtlichen Erscheinungen des Helgoländer
 
 (1) Es ist untersagt, das Gebiet der Nordsee um Helgoland innerhalb folgender Koordinaten zu befahren:
 
-a) um die Insel Helgoland: 54 Grad 09, 0' N; 7 Grad 53, 6' O, 54 Grad 10, 6' N; 7 Grad 48, 2' O, 54 Grad 13, 4' N; 7 Grad 49, 0' O, 54 Grad 12, 2' N; 7 Grad 51, 8' O, 54 Grad 11, 5' N; 7 Grad 53, 1' O, 54 Grad 11, 4' N; 7 Grad 53, 1' O, 54 Grad 10, 2' N; 7 Grad 53, 8' O, 54 Grad 10, 1' N; 7 Grad 54, 3' O,
+a) um die Insel Helgoland:
 
-b) nördlich der Düne: 54 Grad 11, 5' N; 7 Grad 53, 9' O, 54 Grad 13, 4' N; 7 Grad 50, 6' O, 54 Grad 14, 4' N; 7 Grad 49, 8' O, 54 Grad 13, 5' N; 7 Grad 56, 0' O, 54 Grad 11, 7' N; 7 Grad 55, 3' O.
+54 Grad 09, 0' N; 7 Grad 53, 6' O,
+
+54 Grad 10, 6' N; 7 Grad 48, 2' O,
+
+54 Grad 13, 4' N; 7 Grad 49, 0' O,
+
+54 Grad 12, 2' N; 7 Grad 51, 8' O,
+
+54 Grad 11, 5' N; 7 Grad 53, 1' O,
+
+54 Grad 11, 4' N; 7 Grad 53, 1' O,
+
+54 Grad 10, 2' N; 7 Grad 53, 8' O,
+
+54 Grad 10, 1' N; 7 Grad 54, 3' O,
+
+b) nördlich der Düne:
+
+54 Grad 11, 5' N; 7 Grad 53, 9' O,
+
+54 Grad 13, 4' N; 7 Grad 50, 6' O,
+
+54 Grad 14, 4' N; 7 Grad 49, 8' O,
+
+54 Grad 13, 5' N; 7 Grad 56, 0' O,
+
+54 Grad 11, 7' N; 7 Grad 55, 3' O.
+
+Es ist untersagt, in dem Gebiet um die Düne bei Helgoland innerhalb folgender Koordinaten zu ankern: 54 Grad 09, 5' N; 7 Grad 56, 0' O, 54 Grad 10, 5' N; 7 Grad 54, 5' O, 54 Grad 10, 9' N; 7 Grad 54, 6' O, 54 Grad 11, 2' N; 7 Grad 54, 1' O, 54 Grad 11, 4' N; 7 Grad 54, 0' O, 54 Grad 11, 5' N; 7 Grad 53, 9' O, 54 Grad 11, 7' N; 7 Grad 55, 3' O, 54 Grad 11, 5' N; 7 Grad 55, 2' O, 54 Grad 13, 5' N; 7 Grad 56, 0' O, 54 Grad 10, 9' N; 7 Grad 56, 2' O. Diese Gebiete sind in der als Anlage zu dieser Verordnung beigefügten Karte dargestellt.
 
 (2) Das vom Bundesministerium für Verkehr und digitale Infrastruktur im Verkehrsblatt oder Bundesanzeiger bekanntgemachte Wasserstraßen- und Schifffahrtsamt kann von den Verboten nach Absatz 1 allgemein oder im Einzelfall, zeitlich begrenzt oder auf Dauer Befreiungen gewähren, wenn
 
@@ -31,6 +58,8 @@ b) nördlich der Düne: 54 Grad 11, 5' N; 7 Grad 53, 9' O, 54 Grad 13, 4' N; 7 G
 
 3. überwiegende Gründe des Wohls der Allgemeinheit die Befreiung erfordern.
 
+Eine Befreiung darf nach den Nummern 1 und 2 nur erteilt werden, wenn dies mit dem Schutzzweck der Verordnung vereinbar ist.
+
 ### § 3
 
 Die Verbote nach § 2 gelten nicht für
@@ -39,7 +68,9 @@ Die Verbote nach § 2 gelten nicht für
 
 2. Fahrzeuge der Deutschen Gesellschaft zur Rettung Schiffbrüchiger im Einsatzfall,
 
-3. a)Fahrzeuge zur Ausübung des ordnungsgemäßen Fischfangs mit stehendem Gerät durch Berufsfischer mit Hauptwohnung in Helgoland,b)Fahrzeuge zur Ausübung des Fischfangs mit der Handangel durch Personen mit der Hauptwohnung in Helgoland, Fahrzeuge zur Ausübung des ordnungsgemäßen Fischfangs mit stehendem Gerät durch Berufsfischer mit Hauptwohnung in Helgoland, Fahrzeuge zur Ausübung des Fischfangs mit der Handangel durch Personen mit der Hauptwohnung in Helgoland,
+3. a) Fahrzeuge zur Ausübung des ordnungsgemäßen Fischfangs mit stehendem Gerät durch Berufsfischer mit Hauptwohnung in Helgoland,
+
+b) Fahrzeuge zur Ausübung des Fischfangs mit der Handangel durch Personen mit der Hauptwohnung in Helgoland,
 
 4. Fahrzeuge zur ordnungsgemäßen Ausübung der Jagd,
 
@@ -65,4 +96,8 @@ Diese Verordnung tritt am 15. Juni 1985 in Kraft. Gleichzeitig tritt Abschnitt A
 
 ### Schlußformel
 
+Der Bundesminister für Verkehr
+
 ### Anlage
+
+(Inhalt: nicht darstellbare Karte, Fundstelle: BGBl I 1985, 777)

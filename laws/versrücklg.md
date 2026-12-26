@@ -2,12 +2,12 @@
 
 **Abkürzung:** VersRücklG
 **Ausfertigungsdatum:** 1998-07-09
-**Stand:** Neugefasst durch Bek. v. 27.3.2007 I 482;
+**Stand:** zuletzt geändert durch Art. 53 G v. 20.8.2021 I 3932
+**Hinweis:** Neugefasst durch Bek. v. 27.3.2007 I 482;
 
 ---
 
-## Abschnitt 1: Sondervermögen
-"Versorgungsrücklage des Bundes"
+## Abschnitt 1: Sondervermögen "Versorgungsrücklage des Bundes"
 
 ### § 1 — Geltungsbereich
 
@@ -91,6 +91,8 @@ Das Bundesministerium des Innern, für Bau und Heimat stellt ab dem 1. Januar 19
 
 4. je eine Vertreterin oder ein Vertreter des Deutschen Richterbundes, des Bundes Deutscher Verwaltungsrichter und Verwaltungsrichterinnen, des Christlichen Gewerkschaftsbundes und des Deutschen Bundeswehrverbandes.
 
+Für jedes Mitglied wird eine Stellvertreterin oder ein Stellvertreter berufen. Scheidet ein Mitglied, eine Stellvertreterin oder ein Stellvertreter vorzeitig aus, wird für den Rest der Amtszeit eine Nachfolgerin oder ein Nachfolger berufen.
+
 (3) Das Sondervermögen zahlt an die Mitglieder, Stellvertreterinnen und Stellvertreter für ihre Tätigkeit keine Vergütung. Auslagen werden nicht erstattet.
 
 (4) Der Beirat gibt sich eine Geschäftsordnung.
@@ -99,8 +101,7 @@ Das Bundesministerium des Innern, für Bau und Heimat stellt ab dem 1. Januar 19
 
 Das Sondervermögen gilt nach Auszahlung seines Vermögens (§ 7) als aufgelöst.
 
-## Abschnitt 2: Sondervermögen
- "Versorgungsfonds des Bundes"
+## Abschnitt 2: Sondervermögen "Versorgungsfonds des Bundes"
 
 ### § 13 — Geltungsbereich
 

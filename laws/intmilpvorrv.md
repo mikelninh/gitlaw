@@ -1,6 +1,4 @@
-# Verordnung über die Gewährung von Vorrechten und Befreiungen an
-Militärpersonal der internationalen militärischen Hauptquartiere in der
-Bundesrepublik Deutschland
+# Verordnung über die Gewährung von Vorrechten und Befreiungen an Militärpersonal der internationalen militärischen Hauptquartiere in der Bundesrepublik Deutschland
 
 **Abkürzung:** IntMilPVorRV
 **Ausfertigungsdatum:** 1976-03-29

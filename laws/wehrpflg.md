@@ -2,11 +2,95 @@
 
 **Abkürzung:** WehrPflG
 **Ausfertigungsdatum:** 1956-07-21
-**Stand:** Neugefasst durch Bek. v. 15.8.2011 I 1730;
+**Stand:** zuletzt geändert durch Art. 1 G v. 22.12.2025 I Nr. 370
+**Hinweis:** Neugefasst durch Bek. v. 15.8.2011 I 1730;
 
 ---
 
 ### Inhaltsübersicht
+
+| Abschnitt 1 |  |
+| --- | --- |
+| Wehrpflicht |  |
+|  | Unterabschnitt 1 |
+|  | Umfang der Wehrpflicht |
+| § 1 | Allgemeine Wehrpflicht |
+| § 2 | Anwendung dieses Gesetzes |
+| § 2a | Anordnung der Bedarfswehrpflicht durch Gesetz |
+| § 3 | Inhalt und Dauer der Wehrpflicht |
+|  | Unterabschnitt 2 |
+|  | Wehrdienst |
+| § 4 | Arten des Wehrdienstes |
+| § 5 | Grundwehrdienst |
+| § 6 | Wehrübungen |
+| § 6a | Freiwillige Verlängerung des Grundwehrdienstes |
+| § 7 | Anrechnung von freiwillig geleistetem Wehrdienst und von geleistetem Zivildienst |
+| § 8 | Wehrdienst außerhalb der Bundeswehr; Anrechnung von Wehrdienst und anderen Diensten außerhalb der Bundeswehr |
+| § 8a | Tauglichkeitsgrade; Verwendungsgrade |
+|  | Unterabschnitt 3 |
+|  | Wehrdienstausnahmen |
+| § 9 | Wehrdienstunfähigkeit |
+| § 10 | Ausschluss vom Wehrdienst |
+| § 11 | Befreiung vom Wehrdienst |
+| § 12 | Zurückstellung vom Wehrdienst |
+| § 13 | Unabkömmlichstellung |
+| § 13a | Zivilschutz oder Katastrophenschutz |
+| § 13b | Entwicklungsdienst |
+| Abschnitt 2 |  |
+| Wehrersatzwesen |  |
+| § 14 | Wehrersatzbehörden |
+| § 15 | Erfassung |
+| § 15a | Bereitschaftserklärung |
+| § 15b | Datenverarbeitung |
+| § 15c | Datenaktualisierung |
+| § 15d | Datenübermittlung für die Durchführung des Arbeitssicherstellungsgesetzes |
+| § 16 | Zweck der Musterung |
+| § 17 | Durchführung der Musterung |
+| § 18 | (weggefallen) |
+| § 19 | Verfahrensgrundsätze |
+| § 20 | Zurückstellungsanträge |
+| § 20a | Eignungsuntersuchung und Eignungsfeststellung nach der Musterung |
+| § 20b | Überprüfungsuntersuchung; Anhörung |
+| § 21 | Einberufung |
+| § 22 | (weggefallen) |
+| § 23 | Heranziehung von gedienten Wehrpflichtigen |
+| § 24 | Wehrüberwachung; Haftung |
+| § 24a | (weggefallen) |
+| § 24b | Aufenthaltsfeststellungsverfahren |
+| Abschnitt 3 |  |
+| Personalakten |  |
+| § 25 | Personalakten ungedienter Wehrpflichtiger |
+| § 26 | (weggefallen) |
+| § 27 | (weggefallen) |
+| Abschnitt 4 |  |
+| Beendigung des Wehrdienstes und Verlust des Dienstgrades |  |
+| § 28 | Beendigungsgründe |
+| § 29 | Entlassung |
+| § 29a | Verlängerung des Wehrdienstes bei stationärer truppenärztlicher Behandlung |
+| § 29b | Verlängerung des Wehrdienstes aus sonstigen Gründen |
+| § 30 | Ausschluss aus der Bundeswehr und Verlust des Dienstgrades |
+| § 31 | Wiederaufnahme des Verfahrens |
+| Abschnitt 5 |  |
+| Rechtsbehelfe; Rechtsmittel |  |
+| § 32 | Rechtsweg |
+| § 33 | Besondere Vorschriften für das Vorverfahren |
+| § 34 | Rechtsmittel gegen die Entscheidungen des Verwaltungsgerichts |
+| § 35 | Besondere Vorschriften für die Anfechtungsklage |
+| Abschnitt 6 |  |
+| Einschränkung von Grundrechten, Sonder-, Bußgeld- und Übergangsvorschriften |  |
+| §§ 36 bis 41 | (weggefallen) |
+| § 42 | Sondervorschriften für Angehörige des Polizeivollzugsdienstes |
+| § 42a | Grenzschutzdienstpflicht |
+| § 43 | (weggefallen) |
+| § 44 | Zustellung, Vorführung und Zuführung |
+| § 45 | Bußgeldvorschriften |
+| § 46 | (weggefallen) |
+| § 47 | (weggefallen) |
+| § 48 | Bereitschaftsdienst, Spannungs- oder Verteidigungsfall |
+| § 49 | (weggefallen) |
+| § 50 | Zuständigkeit für den Erlass von Rechtsverordnungen |
+| § 51 | Einschränkung von Grundrechten |
+| § 52 | Übergangsvorschrift |
 
 ## Unterabschnitt 1: Umfang der Wehrpflicht
 
@@ -16,7 +100,11 @@
 
 1. ihren ständigen Aufenthalt in der Bundesrepublik Deutschland haben oder
 
-2. ihren ständigen Aufenthalt außerhalb der Bundesrepublik Deutschland haben und entweder a)ihren früheren ständigen Aufenthalt in der Bundesrepublik Deutschland hatten oderb)einen Pass oder eine Staatsangehörigkeitsurkunde der Bundesrepublik Deutschland besitzen oder sich auf andere Weise ihrem Schutz unterstellt haben. ihren früheren ständigen Aufenthalt in der Bundesrepublik Deutschland hatten oder einen Pass oder eine Staatsangehörigkeitsurkunde der Bundesrepublik Deutschland besitzen oder sich auf andere Weise ihrem Schutz unterstellt haben.
+2. ihren ständigen Aufenthalt außerhalb der Bundesrepublik Deutschland haben und entweder
+
+a) ihren früheren ständigen Aufenthalt in der Bundesrepublik Deutschland hatten oder
+
+b) einen Pass oder eine Staatsangehörigkeitsurkunde der Bundesrepublik Deutschland besitzen oder sich auf andere Weise ihrem Schutz unterstellt haben.
 
 (2) Die Wehrpflicht ruht, solange Wehrpflichtige ihren ständigen Aufenthalt und ihre Lebensgrundlage außerhalb der Bundesrepublik Deutschland haben, wenn Tatsachen die Annahme rechtfertigen, dass sie beabsichtigen, ihren ständigen Aufenthalt im Ausland beizubehalten.
 
@@ -54,6 +142,8 @@ Der Bundestag entscheidet durch Gesetz über die Einsetzung einer Bedarfswehrpfl
 
 (5) Im Spannungs- oder Verteidigungsfall endet die Wehrpflicht mit Ablauf des Jahres, in dem der Wehrpflichtige das 60. Lebensjahr vollendet.
 
+> (+++ Hinweis: § 3 Abs. 2: Vgl. Bek. v. 9.4.2026 BAnz AT 16.04.2026 B3 +++)
+
 ## Unterabschnitt 2: Wehrdienst
 
 ### § 4 — Arten des Wehrdienstes
@@ -76,11 +166,23 @@ Der Bundestag entscheidet durch Gesetz über die Einsetzung einer Bedarfswehrpfl
 
 (1) Grundwehrdienst leisten Wehrpflichtige, die zu dem für den Diensteintritt festgesetzten Zeitpunkt das 23. Lebensjahr noch nicht vollendet haben.Abweichend hiervon leisten Grundwehrdienst Wehrpflichtige, die zu dem für den Diensteintritt festgesetzten Zeitpunkt
 
-1. das 25. Lebensjahr noch nicht vollendet haben, wenn sie a)wegen einer Zurückstellung nach § 12 nicht vor Vollendung des 23. Lebensjahres zum Grundwehrdienst herangezogen werden konnten und der Zurückstellungsgrund entfallen ist,b)wegen eines ungenehmigten Auslandsaufenthalts (§ 3 Absatz 2) nicht bis zur Vollendung des 23. Lebensjahres zum Grundwehrdienst herangezogen werden konnten,c)nach § 29 Absatz 6 Satz 1 als aus dem Grundwehrdienst entlassen gelten und nach Absatz 3 Satz 1 eine Nachdienverpflichtung zu erfüllen haben,d)nach Vollendung des 22. Lebensjahres auf ihre Anerkennung als Kriegsdienstverweigerer verzichten, es sei denn, dass sie im Zeitpunkt des Verzichts wegen Überschreitens der bis zu diesem Zeitpunkt maßgeblichen Altersgrenze nicht mehr zum Zivildienst einberufbar sind und sich nicht im Zivildienst befinden odere)wegen Aussetzung der Vollziehung des Einberufungsbescheides oder der Anordnung der aufschiebenden Wirkung des Widerspruchs oder der Klage nicht vor Vollendung des 23. Lebensjahres zum Grundwehrdienst herangezogen werden konnten; wegen einer Zurückstellung nach § 12 nicht vor Vollendung des 23. Lebensjahres zum Grundwehrdienst herangezogen werden konnten und der Zurückstellungsgrund entfallen ist, wegen eines ungenehmigten Auslandsaufenthalts (§ 3 Absatz 2) nicht bis zur Vollendung des 23. Lebensjahres zum Grundwehrdienst herangezogen werden konnten, nach § 29 Absatz 6 Satz 1 als aus dem Grundwehrdienst entlassen gelten und nach Absatz 3 Satz 1 eine Nachdienverpflichtung zu erfüllen haben, nach Vollendung des 22. Lebensjahres auf ihre Anerkennung als Kriegsdienstverweigerer verzichten, es sei denn, dass sie im Zeitpunkt des Verzichts wegen Überschreitens der bis zu diesem Zeitpunkt maßgeblichen Altersgrenze nicht mehr zum Zivildienst einberufbar sind und sich nicht im Zivildienst befinden oder wegen Aussetzung der Vollziehung des Einberufungsbescheides oder der Anordnung der aufschiebenden Wirkung des Widerspruchs oder der Klage nicht vor Vollendung des 23. Lebensjahres zum Grundwehrdienst herangezogen werden konnten;
+1. das 25. Lebensjahr noch nicht vollendet haben, wenn sie
+
+a) wegen einer Zurückstellung nach § 12 nicht vor Vollendung des 23. Lebensjahres zum Grundwehrdienst herangezogen werden konnten und der Zurückstellungsgrund entfallen ist,
+
+b) wegen eines ungenehmigten Auslandsaufenthalts (§ 3 Absatz 2) nicht bis zur Vollendung des 23. Lebensjahres zum Grundwehrdienst herangezogen werden konnten,
+
+c) nach § 29 Absatz 6 Satz 1 als aus dem Grundwehrdienst entlassen gelten und nach Absatz 3 Satz 1 eine Nachdienverpflichtung zu erfüllen haben,
+
+d) nach Vollendung des 22. Lebensjahres auf ihre Anerkennung als Kriegsdienstverweigerer verzichten, es sei denn, dass sie im Zeitpunkt des Verzichts wegen Überschreitens der bis zu diesem Zeitpunkt maßgeblichen Altersgrenze nicht mehr zum Zivildienst einberufbar sind und sich nicht im Zivildienst befinden oder
+
+e) wegen Aussetzung der Vollziehung des Einberufungsbescheides oder der Anordnung der aufschiebenden Wirkung des Widerspruchs oder der Klage nicht vor Vollendung des 23. Lebensjahres zum Grundwehrdienst herangezogen werden konnten;
 
 2. das 32. Lebensjahr noch nicht vollendet haben, wenn sie wegen ihrer beruflichen Ausbildung während des Grundwehrdienstes vorwiegend militärfachlich verwendet werden;
 
 3. das 28. Lebensjahr noch nicht vollendet haben, wenn sie wegen einer Verpflichtung zur Leistung eines Dienstes als Helfer im Zivilschutz oder Katastrophenschutz (§ 13a) oder wegen einer Verpflichtung zur Leistung eines Entwicklungsdienstes (§ 13b) nicht vor Vollendung des 23. Lebensjahres zum Grundwehrdienst herangezogen worden sind.
+
+Bei Wehrpflichtigen, die wegen eines Anerkennungsverfahrens nach den Vorschriften des Kriegsdienstverweigerungsgesetzes nicht mehr vor Vollendung des 23. Lebensjahres oder vor Eintritt einer bis dahin bestehen gebliebenen Wehrdienstausnahme zum Grundwehrdienst einberufen werden konnten, verlängert sich der Zeitraum, innerhalb dessen Grundwehrdienst zu leisten ist, um die Dauer des Anerkennungsverfahrens, nicht jedoch über die Vollendung des 25. Lebensjahres hinaus.
 
 (2) Der Grundwehrdienst dauert sechs Monate und wird zusammenhängend geleistet. Einem Antrag auf vorzeitige Heranziehung kann nach Vollendung des 17. Lebensjahres und soll nach Vollendung des 18. Lebensjahres entsprochen werden. Der Antrag Minderjähriger bedarf der Zustimmung des gesetzlichen Vertreters.
 
@@ -95,6 +197,8 @@ Der Bundestag entscheidet durch Gesetz über die Einsetzung einer Bedarfswehrpfl
 4. Verbüßung von Freiheitsstrafe, Strafarrest, Jugendstrafe, Jugendarrest, Disziplinararrest, strengem Disziplinararrest oder
 
 5. Untersuchungshaft, der eine rechtskräftige Verurteilung gefolgt ist,
+
+keinen Dienst geleistet hat, sind nachzudienen. Tage, an denen der Soldat während der Verbüßung von Disziplinararrest oder strengem Disziplinararrest zu dienstlichen Aufgaben außerhalb der Vollzugseinrichtung herangezogen wird, sind nicht nachzudienen. Dies gilt auch, wenn der Soldat Freiheitsstrafe, Strafarrest oder Jugendarrest in einer Vollzugseinrichtung der Bundeswehr verbüßt oder wenn er aus Gründen, die nicht in seiner Person liegen, während des Vollzuges bei der Bundeswehr nicht zu dienstlichen Aufgaben außerhalb der Vollzugseinrichtung herangezogen wird.
 
 ### § 6 — Wehrübungen
 
@@ -184,9 +288,35 @@ Vom Wehrdienst ist ausgeschlossen,
 
 1. deren Vater, Mutter, Bruder oder Schwester an den Folgen einer Wehr- oder Zivildienstbeschädigung verstorben ist,
 
-2. deren zwei Geschwister a)Grundwehrdienst von der in § 5 Absatz 1a bestimmten Dauer,b)Zivildienst von der in § 24 Absatz 2 des Zivildienstgesetzes bestimmten Dauer,c)Dienst im Zivilschutz oder Katastrophenschutz nach § 13a Absatz 1 Satz 1 dieses Gesetzes oder nach § 14 Absatz 1 des Zivildienstgesetzes,d)Entwicklungsdienst nach § 13b Absatz 1 dieses Gesetzes oder nach § 14a Absatz 1 des Zivildienstgesetzes,e)einen anderen Dienst im Ausland nach § 14b Absatz 1 des Zivildienstgesetzes,f)einen freiwilligen Dienst nach dem Jugendfreiwilligendienstegesetz oder nach dem Bundesfreiwilligendienstgesetz von jeweils mindestens sechs Monaten,g)ein freies Arbeitsverhältnis nach § 15a Absatz 1 des Zivildienstgesetzes oderh)Wehrdienst von höchstens zwei Jahren Dauer als Soldatin auf Zeit oder Soldat auf Zeitgeleistet haben oder Grundwehrdienst von der in § 5 Absatz 1a bestimmten Dauer, Zivildienst von der in § 24 Absatz 2 des Zivildienstgesetzes bestimmten Dauer, Dienst im Zivilschutz oder Katastrophenschutz nach § 13a Absatz 1 Satz 1 dieses Gesetzes oder nach § 14 Absatz 1 des Zivildienstgesetzes, Entwicklungsdienst nach § 13b Absatz 1 dieses Gesetzes oder nach § 14a Absatz 1 des Zivildienstgesetzes, einen anderen Dienst im Ausland nach § 14b Absatz 1 des Zivildienstgesetzes, einen freiwilligen Dienst nach dem Jugendfreiwilligendienstegesetz oder nach dem Bundesfreiwilligendienstgesetz von jeweils mindestens sechs Monaten, ein freies Arbeitsverhältnis nach § 15a Absatz 1 des Zivildienstgesetzes oder Wehrdienst von höchstens zwei Jahren Dauer als Soldatin auf Zeit oder Soldat auf Zeit
+2. deren zwei Geschwister
 
-3. die a)verheiratet sind,b)eingetragene Lebenspartner sind oderc)die elterliche Sorge gemeinsam oder als Alleinerziehende ausüben. verheiratet sind, eingetragene Lebenspartner sind oder die elterliche Sorge gemeinsam oder als Alleinerziehende ausüben.
+a) Grundwehrdienst von der in § 5 Absatz 1a bestimmten Dauer,
+
+b) Zivildienst von der in § 24 Absatz 2 des Zivildienstgesetzes bestimmten Dauer,
+
+c) Dienst im Zivilschutz oder Katastrophenschutz nach § 13a Absatz 1 Satz 1 dieses Gesetzes oder nach § 14 Absatz 1 des Zivildienstgesetzes,
+
+d) Entwicklungsdienst nach § 13b Absatz 1 dieses Gesetzes oder nach § 14a Absatz 1 des Zivildienstgesetzes,
+
+e) einen anderen Dienst im Ausland nach § 14b Absatz 1 des Zivildienstgesetzes,
+
+f) einen freiwilligen Dienst nach dem Jugendfreiwilligendienstegesetz oder nach dem Bundesfreiwilligendienstgesetz von jeweils mindestens sechs Monaten,
+
+g) ein freies Arbeitsverhältnis nach § 15a Absatz 1 des Zivildienstgesetzes oder
+
+h) Wehrdienst von höchstens zwei Jahren Dauer als Soldatin auf Zeit oder Soldat auf Zeit
+
+geleistet haben oder
+
+3. die
+
+a) verheiratet sind,
+
+b) eingetragene Lebenspartner sind oder
+
+c) die elterliche Sorge gemeinsam oder als Alleinerziehende ausüben.
+
+Der Antrag ist frühestens nach der Aufforderung nach § 15a Absatz 1 und spätestens bis zum Abschluss der Musterung zu stellen, es sei denn, der Befreiungsgrund tritt erst später ein oder wird später bekannt. Der Antrag ist schriftlich oder zur Niederschrift beim Bundesamt für das Personalmanagement der Bundeswehr zu stellen. Er ist zu begründen.
 
 ### § 12 — Zurückstellung vom Wehrdienst
 
@@ -208,11 +338,27 @@ Vom Wehrdienst ist ausgeschlossen,
 
 (4) Vom Wehrdienst soll ein Wehrpflichtiger auf Antrag zurückgestellt werden, wenn die Heranziehung zum Wehrdienst für ihn wegen persönlicher, insbesondere häuslicher, wirtschaftlicher oder beruflicher Gründe eine besondere Härte bedeuten würde. Eine solche liegt in der Regel vor,
 
-1. wenn im Falle der Einberufung des Wehrpflichtigen a)die Versorgung seiner Familie, hilfsbedürftiger Angehöriger oder anderer hilfsbedürftiger Personen, für deren Lebensunterhalt er aus rechtlicher oder sittlicher Verpflichtung aufzukommen hat, gefährdet würde oderb)für Verwandte ersten Grades besondere Notstände zu erwarten sind, die Versorgung seiner Familie, hilfsbedürftiger Angehöriger oder anderer hilfsbedürftiger Personen, für deren Lebensunterhalt er aus rechtlicher oder sittlicher Verpflichtung aufzukommen hat, gefährdet würde oder für Verwandte ersten Grades besondere Notstände zu erwarten sind,
+1. wenn im Falle der Einberufung des Wehrpflichtigen
+
+a) die Versorgung seiner Familie, hilfsbedürftiger Angehöriger oder anderer hilfsbedürftiger Personen, für deren Lebensunterhalt er aus rechtlicher oder sittlicher Verpflichtung aufzukommen hat, gefährdet würde oder
+
+b) für Verwandte ersten Grades besondere Notstände zu erwarten sind,
 
 2. wenn der Wehrpflichtige für die Erhaltung und Fortführung eines eigenen Betriebes unentbehrlich ist,
 
-3. wenn die Einberufung des Wehrpflichtigen a)eine zu einem schulischen Abschluss führende Ausbildung,b)ein Hochschulstudium, bei dem zum vorgesehenen Diensteintritt das dritte Semester erreicht ist,c)einen zum vorgesehenen Diensteintritt begonnenen dualen Bildungsgang (Studium mit studienbegleitender betrieblicher Ausbildung), dessen Regelstudienzeit acht Semester nicht überschreitet und bei dem das Studium spätestens drei Monate nach Beginn der betrieblichen Ausbildung aufgenommen wird,d)einen zum vorgesehenen Diensteintritt zu einem Drittel absolvierten sonstigen Ausbildungsabschnitt odere)eine bereits begonnene Berufsausbildungunterbrechen oder die Aufnahme einer rechtsverbindlich zugesagten oder vertraglich gesicherten Berufsausbildung verhindern würde. eine zu einem schulischen Abschluss führende Ausbildung, ein Hochschulstudium, bei dem zum vorgesehenen Diensteintritt das dritte Semester erreicht ist, einen zum vorgesehenen Diensteintritt begonnenen dualen Bildungsgang (Studium mit studienbegleitender betrieblicher Ausbildung), dessen Regelstudienzeit acht Semester nicht überschreitet und bei dem das Studium spätestens drei Monate nach Beginn der betrieblichen Ausbildung aufgenommen wird, einen zum vorgesehenen Diensteintritt zu einem Drittel absolvierten sonstigen Ausbildungsabschnitt oder eine bereits begonnene Berufsausbildung
+3. wenn die Einberufung des Wehrpflichtigen
+
+a) eine zu einem schulischen Abschluss führende Ausbildung,
+
+b) ein Hochschulstudium, bei dem zum vorgesehenen Diensteintritt das dritte Semester erreicht ist,
+
+c) einen zum vorgesehenen Diensteintritt begonnenen dualen Bildungsgang (Studium mit studienbegleitender betrieblicher Ausbildung), dessen Regelstudienzeit acht Semester nicht überschreitet und bei dem das Studium spätestens drei Monate nach Beginn der betrieblichen Ausbildung aufgenommen wird,
+
+d) einen zum vorgesehenen Diensteintritt zu einem Drittel absolvierten sonstigen Ausbildungsabschnitt oder
+
+e) eine bereits begonnene Berufsausbildung
+
+unterbrechen oder die Aufnahme einer rechtsverbindlich zugesagten oder vertraglich gesicherten Berufsausbildung verhindern würde.
 
 (5) Vom Wehrdienst kann ein Wehrpflichtiger ferner zurückgestellt werden, wenn gegen ihn ein Strafverfahren anhängig ist, in dem Freiheitsstrafe, Strafarrest, Jugendstrafe oder eine freiheitsentziehende Maßregel der Besserung und Sicherung zu erwarten ist, oder wenn seine Einberufung die militärische Ordnung oder das Ansehen der Bundeswehr ernstlich gefährden würde.
 
@@ -301,6 +447,8 @@ Die Aufgaben des Wehrersatzwesens werden in bundeseigener Verwaltung durchgefüh
 6. Selbsteinschätzung der körperlichen Leistungsfähigkeit,
 
 7. Wehrdienst in fremden Streitkräften.
+
+Die Aufforderung zur Abgabe der Bereitschaftserklärung kann vollständig durch automatische Einrichtungen erlassen werden. Zusammen mit der Aufforderung nach Satz 1 kann das Bundesamt für das Personalmanagement der Bundeswehr Informationen über Laufbahnen und Verwendungen in der Bundeswehr und über gesetzlich geregelte Freiwilligendienste zur Verfügung stellen.
 
 (2) Die Bereitschaftserklärung ist mittels eines zur Verfügung gestellten Online-Fragebogens oder schriftlich abzugeben.
 
@@ -494,6 +642,8 @@ Wehrpflichtige, die bereits in der Bundeswehr gedient haben, werden nach Prüfun
 
 7. auf Verlangen der zuständigen Wehrersatzbehörde sich im Hinblick auf eine für sie vorgesehene sicherheitsempfindliche Tätigkeit in der Bundeswehr einer erstmaligen Sicherheitsüberprüfung und weiteren Sicherheitsüberprüfungen zu unterziehen. Die Durchführung der Sicherheitsüberprüfung bestimmt sich nach dem Sicherheitsüberprüfungsgesetz. Einer Zustimmung des Wehrpflichtigen bedarf es nicht.
 
+Auf Wehrpflichtige, die nach Ablauf des Jahres, in dem sie das 32. Lebensjahr vollenden, noch der Wehrüberwachung unterliegen, findet Satz 1 Nummer 1 zweiter Halbsatz keine Anwendung. Satz 1 Nummer 4 und 5 gilt auch für die Zeit nach Beendigung der Wehrüberwachung.
+
 (6a) Die Wehrpflichtigen haben für vorsätzlich oder grob fahrlässig verursachte Schäden und Verluste an ausgehändigten Bekleidungs- und Ausrüstungsstücken Geldersatz zu leisten. Die Schadensersatzansprüche verjähren in drei Jahren von dem Zeitpunkt an, in dem die zuständigen Behörden von dem Schaden Kenntnis erlangen, ohne Rücksicht auf diese Kenntnis in zehn Jahren von der Begehung der Handlung an.
 
 (7) Während der Wehrüberwachung haben die Wehrpflichtigen ferner der zuständigen Wehrersatzbehörde unverzüglich schriftlich, elektronisch oder mündlich zu melden
@@ -520,6 +670,8 @@ Wehrpflichtige, die bereits in der Bundeswehr gedient haben, werden nach Prüfun
 
 4. das Geschäftszeichen.
 
+Das Bundesverwaltungsamt hat diese Daten jeweils unter Angabe der ausschreibenden Behörde zu speichern.
+
 (2) Das Bundesverwaltungsamt hat die Daten zu dem in Absatz 1 genannten Zweck in regelmäßigen Abständen in einer Datei zusammengefasst folgenden Stellen zu übermitteln:
 
 1. den Wehrersatzbehörden,
@@ -529,6 +681,8 @@ Wehrpflichtige, die bereits in der Bundeswehr gedient haben, werden nach Prüfun
 3. dem Auswärtigen Amt, das sie zu dem in Absatz 1 genannten Zweck an die Auslandsvertretungen weiterübermittelt,
 
 4. den Behörden, die für die polizeiliche Kontrolle des grenzüberschreitenden Verkehrs zuständig sind.
+
+Diese Stellen dürfen die Daten zu dem Zweck, zu dem sie ihnen übermittelt worden sind, speichern und nutzen. Wird diesen Stellen der Aufenthaltsort eines Wehrpflichtigen bekannt, haben sie ihn der ausschreibenden Behörde mitzuteilen, soweit keine besonderen Verwendungsregelungen entgegenstehen. Sodann löschen sie unverzüglich die ihnen vom Bundesverwaltungsamt übermittelten Daten des Betroffenen. Die ausschreibende Behörde unterrichtet das Bundesverwaltungsamt sowie die übrigen Stellen nach Satz 1 davon, dass der Aufenthaltsort festgestellt worden und eine weitere Speicherung nicht mehr erforderlich ist. Diese Stellen haben die Daten des Betroffenen nach der Unterrichtung zu löschen.
 
 (3) Die ausschreibende Behörde unterrichtet das Bundesverwaltungsamt rechtzeitig, wenn für einen Betroffenen die Wehrpflicht nach § 3 Absatz 3 bis 5 endet. Das Bundesverwaltungsamt hat die Daten des Betroffenen spätestens mit Ende der Wehrpflicht zu löschen; Gleiches gilt für die übrigen Stellen nach Absatz 2 Satz 1, die durch das Bundesverwaltungsamt über das Ende der Wehrpflicht unverzüglich zu unterrichten sind.
 
@@ -568,6 +722,28 @@ Der Wehrdienst endet
 
 3. Bereitschaftsdienst nach § 6 Absatz 6 angeordnet wird oder der Spannungs- oder Verteidigungsfall eingetreten ist.
 
+Im Übrigen ist er zu entlassen, wenn
+
+1. die Anordnung des Bereitschaftsdienstes nach § 6 Absatz 6 aufgehoben wird, es sei denn, dass der Spannungs- oder Verteidigungsfall eingetreten ist,
+
+2. seine Verwendung während des Spannungs- oder Verteidigungsfalles beendet ist,
+
+3. sich herausstellt, dass die Voraussetzungen des § 1 nicht erfüllt sind oder im Frieden die Wehrpflicht des Soldaten endet,
+
+4. der Einberufungsbescheid aufgehoben wird, eine zwingende Wehrdienstausnahme vorliegt – in den Fällen des § 11 erst nach Befreiung durch das Karrierecenter der Bundeswehr – oder wenn innerhalb des ersten Monats des Grundwehrdienstes im Rahmen der Einstellungsuntersuchung festgestellt wird, dass der Soldat wegen einer Gesundheitsstörung dauernd oder voraussichtlich für einen Zeitraum von mehr als einem Monat vorübergehend dienstunfähig ist,
+
+5. nach dem bisherigen Verhalten durch sein Verbleiben in der Bundeswehr die militärische Ordnung oder die Sicherheit der Truppe ernstlich gefährdet würde,
+
+6. bei ihm die Voraussetzungen des § 46 Absatz 2a des Soldatengesetzes vorliegen,
+
+7. er als Kriegsdienstverweigerer anerkannt ist, soweit er nicht nach § 19 Absatz 2 des Zivildienstgesetzes in den Zivildienst überführt wird,
+
+8. er seiner Aufstellung für die Wahl zum Deutschen Bundestag, zu einem Landtag oder zum Europäischen Parlament zugestimmt hat,
+
+9. er unabkömmlich gestellt ist,
+
+10. er nach § 12 Absatz 7 zurückgestellt ist.
+
 (2) Er ist ferner zu entlassen, wenn er wegen seines körperlichen Zustandes oder aus gesundheitlichen Gründen zur Erfüllung seiner Dienstpflichten dauernd unfähig (dienstunfähig) ist. Auf seinen Antrag kann er auch dann entlassen werden, wenn die Wiederherstellung seiner Dienstfähigkeit innerhalb der gesetzlichen Wehrdienstzeit nicht zu erwarten ist. Er ist verpflichtet, sich von Ärzten der Bundeswehr oder von hierzu bestimmten Ärzten untersuchen zu lassen. Auf die Untersuchung ist § 17 Absatz 6 anzuwenden. Das Recht des Soldaten, darüber hinaus Gutachten von Ärzten seiner Wahl einzuholen, bleibt unberührt. Die über die Entlassung entscheidende Dienststelle kann auch andere Beweise erheben.
 
 (3) (weggefallen)
@@ -593,6 +769,8 @@ Befindet sich ein Soldat, der nach Maßgabe dieses Gesetzes Wehrdienst leistet, 
 1. wenn die stationäre truppenärztliche Behandlung beendet ist, spätestens jedoch drei Monate nach dem Entlassungszeitpunkt, oder
 
 2. wenn er innerhalb der drei Monate schriftlich erklärt, dass er mit der Fortsetzung des Wehrdienstverhältnisses nicht einverstanden ist, mit dem Tage der Abgabe dieser Erklärung.
+
+Das Wehrdienstverhältnis des Soldaten bleibt hiervon unberührt.
 
 ### § 29b — Verlängerung des Wehrdienstes aus sonstigen Gründen
 
@@ -708,7 +886,25 @@ Männer, die nach dem Bundesgrenzschutzgesetz vom 18. August 1972 (BGBl. I S. 18
 
 4. ist bei der Einberufung Wehrpflichtiger, die bereits in den Streitkräften gedient haben, § 23 Satz 2 und 3 nicht anzuwenden; als Untersuchung gilt die Einstellungsuntersuchung;
 
-5. haben männliche Personen, die das 17. Lebensjahr vollendet haben, auf Anordnung der Bundesregierung a)Vorsorge dafür zu treffen, dass Mitteilungen der Wehrersatzbehörde sie unverzüglich erreichen, auch wenn sie der Wehrüberwachung nicht unterliegen,b)die Genehmigung des zuständigen Karrierecenters der Bundeswehr einzuholen, wenn sie die Bundesrepublik Deutschland verlassen wollen,c)unverzüglich zurückzukehren, wenn sie sich außerhalb der Bundesrepublik Deutschland aufhalten, und sich beim zuständigen oder nächsten Karrierecenter der Bundeswehr zu melden. Vorsorge dafür zu treffen, dass Mitteilungen der Wehrersatzbehörde sie unverzüglich erreichen, auch wenn sie der Wehrüberwachung nicht unterliegen, die Genehmigung des zuständigen Karrierecenters der Bundeswehr einzuholen, wenn sie die Bundesrepublik Deutschland verlassen wollen, unverzüglich zurückzukehren, wenn sie sich außerhalb der Bundesrepublik Deutschland aufhalten, und sich beim zuständigen oder nächsten Karrierecenter der Bundeswehr zu melden.
+5. haben männliche Personen, die das 17. Lebensjahr vollendet haben, auf Anordnung der Bundesregierung
+
+a) Vorsorge dafür zu treffen, dass Mitteilungen der Wehrersatzbehörde sie unverzüglich erreichen, auch wenn sie der Wehrüberwachung nicht unterliegen,
+
+b) die Genehmigung des zuständigen Karrierecenters der Bundeswehr einzuholen, wenn sie die Bundesrepublik Deutschland verlassen wollen,
+
+c) unverzüglich zurückzukehren, wenn sie sich außerhalb der Bundesrepublik Deutschland aufhalten, und sich beim zuständigen oder nächsten Karrierecenter der Bundeswehr zu melden.
+
+Satz 1 Nummer 5 gilt nicht für männliche Personen, die
+
+1. ihren ständigen Aufenthalt außerhalb der Bundesrepublik Deutschland haben,
+
+2. außerhalb der Bundesrepublik Deutschland bei einer deutschen Dienststelle oder einer über- oder zwischenstaatlichen Organisation beschäftigt sind oder
+
+3. mit Genehmigung einer obersten Bundes- oder Landesbehörde oder einer von ihr bestimmten Stelle
+
+a) sich außerhalb der Bundesrepublik Deutschland aufhalten oder
+
+b) die Bundesrepublik Deutschland verlassen.
 
 (2) Im Spannungs- oder Verteidigungsfall gelten Absatz 1 Satz 1 Nummer 2 bis 5 und folgende Vorschriften:
 

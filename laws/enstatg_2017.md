@@ -60,11 +60,41 @@
 
 (1) Die Erhebung erfasst, jeweils bezogen auf das Inland, monatlich bei allen Betreibern
 
-1. von denjenigen Anlagen zur Erzeugung von Elektrizität ab einer installierten Nettonennleistung von 1 Megawatt elektrisch, die Brennstoffe oder Wasserkraft als Energieträger einsetzen, soweit sie nicht nach § 7 Satz 1 Nummer 2 oder 3 erfasst werden, Angaben zu folgenden Erhebungsmerkmalen: a)die Menge der erzeugten Elektrizität oder erzeugten Elektrizität und Wärme, getrennt nach eingesetzten Energieträgern und Prozessarten,b)die Menge der abgegebenen Wärme, getrennt nach Abnehmergruppen,c)die Menge des Eigenverbrauchs, jeweils von Elektrizität und Wärme,d)die Nettonennleistung der Anlagen zur Erzeugung von Elektrizität oder von Elektrizität und Wärme,e)die Hocheffizienzeigenschaft der KWK-Anlagen, getrennt nach Prozessarten,f)die Primärenergieeinsparung der KWK-Anlagen, getrennt nach Prozessarten,g)die Menge des Vorratsbestands von Brennstoffen zur Erzeugung von Elektrizität oder von Elektrizität und Wärme bei KWK-Anlagen, jeweils getrennt nach Energieträgern und Energiegehalt,h)die Menge der eingesetzten Brennstoffe zur Erzeugung von Elektrizität oder von Elektrizität und Wärme bei KWK-Anlagen, jeweils getrennt nach Energieträgern und Energiegehalt, die Menge der erzeugten Elektrizität oder erzeugten Elektrizität und Wärme, getrennt nach eingesetzten Energieträgern und Prozessarten, die Menge der abgegebenen Wärme, getrennt nach Abnehmergruppen, die Menge des Eigenverbrauchs, jeweils von Elektrizität und Wärme, die Nettonennleistung der Anlagen zur Erzeugung von Elektrizität oder von Elektrizität und Wärme, die Hocheffizienzeigenschaft der KWK-Anlagen, getrennt nach Prozessarten, die Primärenergieeinsparung der KWK-Anlagen, getrennt nach Prozessarten, die Menge des Vorratsbestands von Brennstoffen zur Erzeugung von Elektrizität oder von Elektrizität und Wärme bei KWK-Anlagen, jeweils getrennt nach Energieträgern und Energiegehalt, die Menge der eingesetzten Brennstoffe zur Erzeugung von Elektrizität oder von Elektrizität und Wärme bei KWK-Anlagen, jeweils getrennt nach Energieträgern und Energiegehalt,
+1. von denjenigen Anlagen zur Erzeugung von Elektrizität ab einer installierten Nettonennleistung von 1 Megawatt elektrisch, die Brennstoffe oder Wasserkraft als Energieträger einsetzen, soweit sie nicht nach § 7 Satz 1 Nummer 2 oder 3 erfasst werden, Angaben zu folgenden Erhebungsmerkmalen:
 
-2. von Anlagen zur Speicherung von Elektrizität ab einer installierten Nettonennleistung von 1 Megawatt elektrisch oder ab einer Speicherkapazität von 1 Megawattstunde Angaben zu folgenden Erhebungsmerkmalen: a)die Menge der ein- und ausgespeicherten Elektrizität, getrennt nach Speichertechnologie, bei Pumpspeicherkraftwerken zusätzlich getrennt nach Erzeugung aus dem Pumpbetrieb und aus natürlichem Zufluss,b)die installierte elektrische Nettonennleistung, bei Pumpspeicherkraftwerken zusätzlich getrennt nach Erzeugung und Pumpbetrieb,c)die nutzbare Speicherkapazität, die Menge der ein- und ausgespeicherten Elektrizität, getrennt nach Speichertechnologie, bei Pumpspeicherkraftwerken zusätzlich getrennt nach Erzeugung aus dem Pumpbetrieb und aus natürlichem Zufluss, die installierte elektrische Nettonennleistung, bei Pumpspeicherkraftwerken zusätzlich getrennt nach Erzeugung und Pumpbetrieb, die nutzbare Speicherkapazität,
+a) die Menge der erzeugten Elektrizität oder erzeugten Elektrizität und Wärme, getrennt nach eingesetzten Energieträgern und Prozessarten,
 
-3. von Elektrizitätsversorgungsnetzen, bezogen auf die von ihnen betriebenen Netze, Angaben zu folgenden Erhebungsmerkmalen: a)länderweise die Anzahl, die installierte Nettonennleistung der Anlagen zur Erzeugung, die direkt an das von ihnen betriebene Netz angeschlossen sind, sowie die Einspeisung von Elektrizität in physikalischen Mengen, jeweils getrennt nach eingesetzten Energieträgern sowie innerhalb der Energieträger jeweils getrennt nach Anlagen unter und ab einer Nettonennleistung von 1 Megawatt elektrisch,b)die Ein- und Ausfuhr von Elektrizität in physikalischen Mengen, getrennt nach Staaten,c)die Menge der Netzverluste,d)die Menge der entnommenen Elektrizität, getrennt nach Abnehmergruppen. länderweise die Anzahl, die installierte Nettonennleistung der Anlagen zur Erzeugung, die direkt an das von ihnen betriebene Netz angeschlossen sind, sowie die Einspeisung von Elektrizität in physikalischen Mengen, jeweils getrennt nach eingesetzten Energieträgern sowie innerhalb der Energieträger jeweils getrennt nach Anlagen unter und ab einer Nettonennleistung von 1 Megawatt elektrisch, die Ein- und Ausfuhr von Elektrizität in physikalischen Mengen, getrennt nach Staaten, die Menge der Netzverluste, die Menge der entnommenen Elektrizität, getrennt nach Abnehmergruppen.
+b) die Menge der abgegebenen Wärme, getrennt nach Abnehmergruppen,
+
+c) die Menge des Eigenverbrauchs, jeweils von Elektrizität und Wärme,
+
+d) die Nettonennleistung der Anlagen zur Erzeugung von Elektrizität oder von Elektrizität und Wärme,
+
+e) die Hocheffizienzeigenschaft der KWK-Anlagen, getrennt nach Prozessarten,
+
+f) die Primärenergieeinsparung der KWK-Anlagen, getrennt nach Prozessarten,
+
+g) die Menge des Vorratsbestands von Brennstoffen zur Erzeugung von Elektrizität oder von Elektrizität und Wärme bei KWK-Anlagen, jeweils getrennt nach Energieträgern und Energiegehalt,
+
+h) die Menge der eingesetzten Brennstoffe zur Erzeugung von Elektrizität oder von Elektrizität und Wärme bei KWK-Anlagen, jeweils getrennt nach Energieträgern und Energiegehalt,
+
+2. von Anlagen zur Speicherung von Elektrizität ab einer installierten Nettonennleistung von 1 Megawatt elektrisch oder ab einer Speicherkapazität von 1 Megawattstunde Angaben zu folgenden Erhebungsmerkmalen:
+
+a) die Menge der ein- und ausgespeicherten Elektrizität, getrennt nach Speichertechnologie, bei Pumpspeicherkraftwerken zusätzlich getrennt nach Erzeugung aus dem Pumpbetrieb und aus natürlichem Zufluss,
+
+b) die installierte elektrische Nettonennleistung, bei Pumpspeicherkraftwerken zusätzlich getrennt nach Erzeugung und Pumpbetrieb,
+
+c) die nutzbare Speicherkapazität,
+
+3. von Elektrizitätsversorgungsnetzen, bezogen auf die von ihnen betriebenen Netze, Angaben zu folgenden Erhebungsmerkmalen:
+
+a) länderweise die Anzahl, die installierte Nettonennleistung der Anlagen zur Erzeugung, die direkt an das von ihnen betriebene Netz angeschlossen sind, sowie die Einspeisung von Elektrizität in physikalischen Mengen, jeweils getrennt nach eingesetzten Energieträgern sowie innerhalb der Energieträger jeweils getrennt nach Anlagen unter und ab einer Nettonennleistung von 1 Megawatt elektrisch,
+
+b) die Ein- und Ausfuhr von Elektrizität in physikalischen Mengen, getrennt nach Staaten,
+
+c) die Menge der Netzverluste,
+
+d) die Menge der entnommenen Elektrizität, getrennt nach Abnehmergruppen.
 
 (2) Die Erhebung erfasst, jeweils bezogen auf das Inland und länderweise, bei allen Energieversorgungsunternehmen einschließlich der Stromhändler, die Letztverbraucher mit Elektrizität beliefern, jährlich für das Vorjahr Angaben zu folgenden Erhebungsmerkmalen:
 
@@ -81,6 +111,8 @@
 2. die Menge der Netzausspeisungen an Letztverbraucher sowie Netzeinspeisungen von Elektrizität, getrennt nach Energieträgern,
 
 3. die Standorte, die Anzahl und die installierte Nettonennleistung der Anlagen zur Erzeugung, die direkt an das von ihnen betriebene Netz angeschlossen sind.
+
+Die Angaben nach Satz 1 Nummer 1 und 2 sind auch länderweise zu erfassen.
 
 (4) Die Erhebung erfasst, jeweils bezogen auf das Inland und jeweils länderweise, bei allen Betreibern von Elektrizitätsversorgungsnetzen, bezogen auf die von ihnen betriebenen Netze, für KWK-Anlagen unter 1 Megawatt Nettonennleistung jährlich für das Vorjahr Angaben zu folgenden Erhebungsmerkmalen:
 
@@ -112,27 +144,95 @@
 
 2. zum Transport von Erdgas Angaben über die Ein- und Ausfuhr von Erdgas in physischen Mengen, getrennt nach Nachbarstaaten,
 
-3. zur Speicherung von Erdgas Angaben zu folgenden Erhebungsmerkmalen: a)Speichersaldo am Monatsende,b)Speicherfüllstände am Monatsende. Speichersaldo am Monatsende, Speicherfüllstände am Monatsende.
+3. zur Speicherung von Erdgas Angaben zu folgenden Erhebungsmerkmalen:
+
+a) Speichersaldo am Monatsende,
+
+b) Speicherfüllstände am Monatsende.
 
 (2) Die Erhebung erfasst, jeweils bezogen auf das Inland, monatlich
 
-1. bei allen Betreibern von Anlagen zur Gewinnung von Erdgas Angaben zu folgenden Erhebungsmerkmalen: a)die Menge des gewonnenen Erdgases,b)die Menge des Eigenverbrauchs, die Menge des gewonnenen Erdgases, die Menge des Eigenverbrauchs,
+1. bei allen Betreibern von Anlagen zur Gewinnung von Erdgas Angaben zu folgenden Erhebungsmerkmalen:
 
-2. bei allen Betreibern von Anlagen zum Transport von Erdgas oder Biogas durch Fernleitungen Angaben zu folgenden Erhebungsmerkmalen: a)die Menge des in das Fernleitungsnetz eingespeisten Erdgases,b)die Menge des in das Fernleitungsnetz eingespeisten Biogases,c)die Menge des aus dem Fernleitungsnetz ausgespeisten Gases,d)die Ein- und Ausfuhr von Erdgas in physischen Mengen, getrennt nach Nachbarstaaten,e)die Menge des Eigenverbrauchs, die Menge des in das Fernleitungsnetz eingespeisten Erdgases, die Menge des in das Fernleitungsnetz eingespeisten Biogases, die Menge des aus dem Fernleitungsnetz ausgespeisten Gases, die Ein- und Ausfuhr von Erdgas in physischen Mengen, getrennt nach Nachbarstaaten, die Menge des Eigenverbrauchs,
+a) die Menge des gewonnenen Erdgases,
 
-3. bei allen Betreibern von Anlagen zur Speicherung von Erdgas Angaben zu folgenden Erhebungsmerkmalen: a)den Speichersaldo am Monatsende,b)die Speicherfüllstände am Monatsende,c)die Menge des Eigenverbrauchs. den Speichersaldo am Monatsende, die Speicherfüllstände am Monatsende, die Menge des Eigenverbrauchs.
+b) die Menge des Eigenverbrauchs,
+
+2. bei allen Betreibern von Anlagen zum Transport von Erdgas oder Biogas durch Fernleitungen Angaben zu folgenden Erhebungsmerkmalen:
+
+a) die Menge des in das Fernleitungsnetz eingespeisten Erdgases,
+
+b) die Menge des in das Fernleitungsnetz eingespeisten Biogases,
+
+c) die Menge des aus dem Fernleitungsnetz ausgespeisten Gases,
+
+d) die Ein- und Ausfuhr von Erdgas in physischen Mengen, getrennt nach Nachbarstaaten,
+
+e) die Menge des Eigenverbrauchs,
+
+3. bei allen Betreibern von Anlagen zur Speicherung von Erdgas Angaben zu folgenden Erhebungsmerkmalen:
+
+a) den Speichersaldo am Monatsende,
+
+b) die Speicherfüllstände am Monatsende,
+
+c) die Menge des Eigenverbrauchs.
 
 (3) Die Erhebung erfasst, jeweils bezogen auf das Inland, jährlich für das Vorjahr
 
-1. bei allen Betreibern von Anlagen zur Gewinnung und Erzeugung von Gas Angaben zu folgenden Erhebungsmerkmalen: a)die Menge des gewonnenen und erzeugten Gases,b)die Menge des abgesetzten Gases, getrennt nach Abnehmergruppen,c)die Erlöse aus dem Absatz von Gas, getrennt nach Abnehmergruppen,d)die Ein- und Ausfuhr von Erdgas nach Vertragsmengen, getrennt nach Ursprungs- und Bestimmungsstaaten,e)die Menge des abgefackelten Gases,f)die Menge des Eigenverbrauchs,g)die Menge der sonstigen Verluste, die Menge des gewonnenen und erzeugten Gases, die Menge des abgesetzten Gases, getrennt nach Abnehmergruppen, die Erlöse aus dem Absatz von Gas, getrennt nach Abnehmergruppen, die Ein- und Ausfuhr von Erdgas nach Vertragsmengen, getrennt nach Ursprungs- und Bestimmungsstaaten, die Menge des abgefackelten Gases, die Menge des Eigenverbrauchs, die Menge der sonstigen Verluste,
+1. bei allen Betreibern von Anlagen zur Gewinnung und Erzeugung von Gas Angaben zu folgenden Erhebungsmerkmalen:
 
-2. bei allen Betreibern von Anlagen zum Transport von Gas durch Fernleitungen Angaben zu folgenden Erhebungsmerkmalen: a)die Menge des eingespeisten Gases,b)die Ein- und Ausfuhr von Erdgas in physischen Mengen, getrennt nach Nachbarstaaten,c)die Menge des Eigenverbrauchs,d)die Menge der sonstigen Verluste, die Menge des eingespeisten Gases, die Ein- und Ausfuhr von Erdgas in physischen Mengen, getrennt nach Nachbarstaaten, die Menge des Eigenverbrauchs, die Menge der sonstigen Verluste,
+a) die Menge des gewonnenen und erzeugten Gases,
 
-3. bei allen Betreibern von Anlagen zur Speicherung von Gas Angaben zu folgenden Erhebungsmerkmalen: a)die Anzahl, die Art, das Arbeitsvolumen und die maximale Ausspeiseleistung der Speicher,b)die am Jahresende kumulierte Menge des eingespeisten Gases und die am Jahresende kumulierte Menge des ausgespeisten Gases,c)die Menge des Eigenverbrauchs,d)die Menge der sonstigen Verluste, die Anzahl, die Art, das Arbeitsvolumen und die maximale Ausspeiseleistung der Speicher, die am Jahresende kumulierte Menge des eingespeisten Gases und die am Jahresende kumulierte Menge des ausgespeisten Gases, die Menge des Eigenverbrauchs, die Menge der sonstigen Verluste,
+b) die Menge des abgesetzten Gases, getrennt nach Abnehmergruppen,
 
-4. bei allen Betreibern von Gasverteilernetzen Angaben zu folgenden Erhebungsmerkmalen: a)die Menge des in das Gasverteilernetz eingespeisten Gases,b)die Menge des Eigenverbrauchs,c)die Menge der sonstigen Verluste, die Menge des in das Gasverteilernetz eingespeisten Gases, die Menge des Eigenverbrauchs, die Menge der sonstigen Verluste,
+c) die Erlöse aus dem Absatz von Gas, getrennt nach Abnehmergruppen,
 
-5. bei allen Gaslieferanten und Großhändlern Angaben zu folgenden Erhebungsmerkmalen: a)die Ein- und Ausfuhr von Erdgas nach Vertragsmengen, getrennt nach Ursprungs- und Bestimmungsstaaten,b)die Menge des abgesetzten Gases, getrennt nach Abnehmergruppen,c)die Erlöse aus dem Absatz von Gas, getrennt nach Abnehmergruppen. die Ein- und Ausfuhr von Erdgas nach Vertragsmengen, getrennt nach Ursprungs- und Bestimmungsstaaten, die Menge des abgesetzten Gases, getrennt nach Abnehmergruppen, die Erlöse aus dem Absatz von Gas, getrennt nach Abnehmergruppen.
+d) die Ein- und Ausfuhr von Erdgas nach Vertragsmengen, getrennt nach Ursprungs- und Bestimmungsstaaten,
+
+e) die Menge des abgefackelten Gases,
+
+f) die Menge des Eigenverbrauchs,
+
+g) die Menge der sonstigen Verluste,
+
+2. bei allen Betreibern von Anlagen zum Transport von Gas durch Fernleitungen Angaben zu folgenden Erhebungsmerkmalen:
+
+a) die Menge des eingespeisten Gases,
+
+b) die Ein- und Ausfuhr von Erdgas in physischen Mengen, getrennt nach Nachbarstaaten,
+
+c) die Menge des Eigenverbrauchs,
+
+d) die Menge der sonstigen Verluste,
+
+3. bei allen Betreibern von Anlagen zur Speicherung von Gas Angaben zu folgenden Erhebungsmerkmalen:
+
+a) die Anzahl, die Art, das Arbeitsvolumen und die maximale Ausspeiseleistung der Speicher,
+
+b) die am Jahresende kumulierte Menge des eingespeisten Gases und die am Jahresende kumulierte Menge des ausgespeisten Gases,
+
+c) die Menge des Eigenverbrauchs,
+
+d) die Menge der sonstigen Verluste,
+
+4. bei allen Betreibern von Gasverteilernetzen Angaben zu folgenden Erhebungsmerkmalen:
+
+a) die Menge des in das Gasverteilernetz eingespeisten Gases,
+
+b) die Menge des Eigenverbrauchs,
+
+c) die Menge der sonstigen Verluste,
+
+5. bei allen Gaslieferanten und Großhändlern Angaben zu folgenden Erhebungsmerkmalen:
+
+a) die Ein- und Ausfuhr von Erdgas nach Vertragsmengen, getrennt nach Ursprungs- und Bestimmungsstaaten,
+
+b) die Menge des abgesetzten Gases, getrennt nach Abnehmergruppen,
+
+c) die Erlöse aus dem Absatz von Gas, getrennt nach Abnehmergruppen.
+
+Die Angaben nach Satz 1 Nummer 2 Buchstabe a und Nummer 4 Buchstabe a sind auch nach Gasarten getrennt zu erfassen. Die Angaben nach Satz 1 Nummer 2 Buchstabe c und d und Nummer 4 Buchstabe b und c schließen Erdgasverdichterstationen mit ein. Die Angaben nach Satz 1 Nummer 3 Buchstabe c schließen Kissengas mit ein. Die Angaben nach Satz 1 Nummer 1 Buchstabe b und c, Nummer 2 Buchstabe a, c und d, Nummer 3 Buchstabe b, Nummer 4 Buchstabe a sowie Nummer 5 Buchstabe b und c sind auch länderweise zu erfassen.
 
 ### § 5 — Erhebungen in der Wärmewirtschaft einschließlich der erneuerbaren Energien
 
@@ -164,6 +264,8 @@ Die Erhebung erfasst, jeweils bezogen auf das Inland, bei allen Betreibern von H
 
 13. die Menge der eingeführten Wärme und die Menge der ausgeführten Wärme.
 
+Alle Angaben mit Ausnahme der Angaben nach Satz 1 Nummer 7 und 13 sind länderweise zu erfassen.
+
 ### § 6 — Erhebungen über Kohleeinfuhr und -ausfuhr
 
 Die Erhebung erfasst, jeweils bezogen auf das Inland, bei allen Unternehmen, die Braunkohle, Braunkohleprodukte, Steinkohle, Steinkohlenkoks oder -briketts ein- oder ausführen, monatlich Angaben zu folgenden Erhebungsmerkmalen:
@@ -180,15 +282,53 @@ Die Erhebungen erfassen, jeweils bezogen auf das Inland, jährlich für das Vorj
 
 1. bei allen Unternehmen, die jährlich mindestens 100 Tonnen Flüssiggas an Letztverbraucher oder Wiederverkäufer abgeben, länderweise die abgegebene Menge von Flüssiggas, getrennt nach Abnehmergruppen,
 
-2. bei allen Betreibern von Anlagen, die Klärgas erzeugen oder Klärschlamm zur Erzeugung von Elektrizität und Wärme einsetzen, Angaben zu folgenden Erhebungsmerkmalen: a)die Menge des gewonnenen Klärgases und die Menge des gewonnenen Klärschlamms zur Erzeugung von Elektrizität und Wärme, getrennt nach Energiegehalt,b)die Menge des genutzten Klärgases, getrennt nach Verwendungsarten,c)die Menge des abgegebenen Klärgases, getrennt nach Abnehmergruppen,d)die Menge der aus Klärgas und Klärschlamm erzeugten und abgegebenen Elektrizität und Wärme,e)die installierte elektrische Nettonennleistung und thermische Nettonennleistung der Anlagen zur Erzeugung von Elektrizität und Wärme, die Menge des gewonnenen Klärgases und die Menge des gewonnenen Klärschlamms zur Erzeugung von Elektrizität und Wärme, getrennt nach Energiegehalt, die Menge des genutzten Klärgases, getrennt nach Verwendungsarten, die Menge des abgegebenen Klärgases, getrennt nach Abnehmergruppen, die Menge der aus Klärgas und Klärschlamm erzeugten und abgegebenen Elektrizität und Wärme, die installierte elektrische Nettonennleistung und thermische Nettonennleistung der Anlagen zur Erzeugung von Elektrizität und Wärme,
+2. bei allen Betreibern von Anlagen, die Klärgas erzeugen oder Klärschlamm zur Erzeugung von Elektrizität und Wärme einsetzen, Angaben zu folgenden Erhebungsmerkmalen:
 
-3. bei allen Betreibern von Anlagen zur Nutzung der Tiefengeothermie Angaben zu folgenden Erhebungsmerkmalen: a)die Art und die Leistung der Anlagen,b)die Menge der erzeugten Wärme und Elektrizität, getrennt nach Verwendungsarten,c)die Menge der abgegebenen Wärme und Elektrizität, getrennt nach Abnehmergruppen, die Art und die Leistung der Anlagen, die Menge der erzeugten Wärme und Elektrizität, getrennt nach Verwendungsarten, die Menge der abgegebenen Wärme und Elektrizität, getrennt nach Abnehmergruppen,
+a) die Menge des gewonnenen Klärgases und die Menge des gewonnenen Klärschlamms zur Erzeugung von Elektrizität und Wärme, getrennt nach Energiegehalt,
 
-4. bei allen Betreibern von Anlagen zur Erzeugung von Biokraftstoffen Angaben zu folgenden Erhebungsmerkmalen: a)die Art und die Leistung der Anlagen,b)die Menge der eingesetzten Bioenergieträger, jeweils getrennt nach Art und Herkunft aus dem In- und Ausland,c)die Menge der erzeugten Biokraftstoffe, getrennt nach Arten,d)die Menge der eingeführten und die Menge der ausgeführten Biokraftstoffe, getrennt nach Arten,e)die Menge der abgegebenen Biokraftstoffe, getrennt nach Arten, die Art und die Leistung der Anlagen, die Menge der eingesetzten Bioenergieträger, jeweils getrennt nach Art und Herkunft aus dem In- und Ausland, die Menge der erzeugten Biokraftstoffe, getrennt nach Arten, die Menge der eingeführten und die Menge der ausgeführten Biokraftstoffe, getrennt nach Arten, die Menge der abgegebenen Biokraftstoffe, getrennt nach Arten,
+b) die Menge des genutzten Klärgases, getrennt nach Verwendungsarten,
 
-5. bei allen Unternehmen, die Mineralöl fördern oder Mineralölerzeugnisse herstellen oder herstellen lassen, Angaben zu folgenden Erhebungsmerkmalen: a)die Menge des geförderten Mineralöls,b)die eingesetzte Menge von Mineralöl, von zur Verarbeitung bestimmten Mineralölerzeugnissen und von sonstigen Einsatzstoffen in Verarbeitungsanlagen,c)die zur Herstellung von Mineralölerzeugnissen eigenverbrauchte Menge an Mineralöl und Mineralölerzeugnissen,d)die Menge der hergestellten Mineralölerzeugnisse,e)die Bestandsmengen von Mineralöl und Mineralölerzeugnissen, die Menge des geförderten Mineralöls, die eingesetzte Menge von Mineralöl, von zur Verarbeitung bestimmten Mineralölerzeugnissen und von sonstigen Einsatzstoffen in Verarbeitungsanlagen, die zur Herstellung von Mineralölerzeugnissen eigenverbrauchte Menge an Mineralöl und Mineralölerzeugnissen, die Menge der hergestellten Mineralölerzeugnisse, die Bestandsmengen von Mineralöl und Mineralölerzeugnissen,
+c) die Menge des abgegebenen Klärgases, getrennt nach Abnehmergruppen,
+
+d) die Menge der aus Klärgas und Klärschlamm erzeugten und abgegebenen Elektrizität und Wärme,
+
+e) die installierte elektrische Nettonennleistung und thermische Nettonennleistung der Anlagen zur Erzeugung von Elektrizität und Wärme,
+
+3. bei allen Betreibern von Anlagen zur Nutzung der Tiefengeothermie Angaben zu folgenden Erhebungsmerkmalen:
+
+a) die Art und die Leistung der Anlagen,
+
+b) die Menge der erzeugten Wärme und Elektrizität, getrennt nach Verwendungsarten,
+
+c) die Menge der abgegebenen Wärme und Elektrizität, getrennt nach Abnehmergruppen,
+
+4. bei allen Betreibern von Anlagen zur Erzeugung von Biokraftstoffen Angaben zu folgenden Erhebungsmerkmalen:
+
+a) die Art und die Leistung der Anlagen,
+
+b) die Menge der eingesetzten Bioenergieträger, jeweils getrennt nach Art und Herkunft aus dem In- und Ausland,
+
+c) die Menge der erzeugten Biokraftstoffe, getrennt nach Arten,
+
+d) die Menge der eingeführten und die Menge der ausgeführten Biokraftstoffe, getrennt nach Arten,
+
+e) die Menge der abgegebenen Biokraftstoffe, getrennt nach Arten,
+
+5. bei allen Unternehmen, die Mineralöl fördern oder Mineralölerzeugnisse herstellen oder herstellen lassen, Angaben zu folgenden Erhebungsmerkmalen:
+
+a) die Menge des geförderten Mineralöls,
+
+b) die eingesetzte Menge von Mineralöl, von zur Verarbeitung bestimmten Mineralölerzeugnissen und von sonstigen Einsatzstoffen in Verarbeitungsanlagen,
+
+c) die zur Herstellung von Mineralölerzeugnissen eigenverbrauchte Menge an Mineralöl und Mineralölerzeugnissen,
+
+d) die Menge der hergestellten Mineralölerzeugnisse,
+
+e) die Bestandsmengen von Mineralöl und Mineralölerzeugnissen,
 
 6. bei allen Unternehmen, die Heizöle oder Flugkraftstoffe an Letztverbraucher abgeben, länderweise die Menge der abgesetzten Mineralölerzeugnisse, getrennt nach Erzeugnissen und Abnehmergruppen.
+
+Soweit den statistischen Ämtern der Länder die Daten nach Satz 1 Nummer 5 aus Erhebungen anderer Behörden zur Verfügung gestellt werden, ist von der Durchführung der Erhebung nach Satz 1 Nummer 5 abzusehen.
 
 ### § 8 — Erhebungen über die Energieverwendung einschließlich der erneuerbaren Energien
 
@@ -214,23 +354,45 @@ Hilfsmerkmale bei der Erhebung sind:
 
 3. Art und Standort der Anlagen.
 
+Bei Betreibern von Elektrizitätsversorgungsnetzen ist der Standort der Anlage kein Hilfsmerkmal, sondern Erhebungsmerkmal nach § 3 Absatz 3 Satz 1 Nummer 3.
+
 ### § 10 — Auskunftspflicht
 
 (1) Für die Erhebungen besteht Auskunftspflicht. Die Auskunftserteilung zu den Angaben nach § 9 Satz 1 Nummer 2 ist freiwillig.
 
 (2) Auskunftspflichtig sind
 
-1. für die Erhebungen nach § 3 Absatz 1 bis 4: a)die Leitungen der Unternehmen, Betriebe oder sonstigen Einrichtungen, die Anlagen zur Erzeugung oder Speicherung betreiben, andere mit Energie versorgen, einen anderen Energieversorger mit Elektrizität beliefern oder ein Netz für die allgemeine Versorgung betreiben,b)die Leitungen der Unternehmen, Betriebe oder sonstigen Einrichtungen, die sich der Anlagen zur Übertragung und Verteilung bedienen,c)die Leitungen der Unternehmen, Betriebe oder sonstigen Einrichtungen zur thermischen Verwertung von Abfällen, die Leitungen der Unternehmen, Betriebe oder sonstigen Einrichtungen, die Anlagen zur Erzeugung oder Speicherung betreiben, andere mit Energie versorgen, einen anderen Energieversorger mit Elektrizität beliefern oder ein Netz für die allgemeine Versorgung betreiben, die Leitungen der Unternehmen, Betriebe oder sonstigen Einrichtungen, die sich der Anlagen zur Übertragung und Verteilung bedienen, die Leitungen der Unternehmen, Betriebe oder sonstigen Einrichtungen zur thermischen Verwertung von Abfällen,
+1. für die Erhebungen nach § 3 Absatz 1 bis 4:
+
+a) die Leitungen der Unternehmen, Betriebe oder sonstigen Einrichtungen, die Anlagen zur Erzeugung oder Speicherung betreiben, andere mit Energie versorgen, einen anderen Energieversorger mit Elektrizität beliefern oder ein Netz für die allgemeine Versorgung betreiben,
+
+b) die Leitungen der Unternehmen, Betriebe oder sonstigen Einrichtungen, die sich der Anlagen zur Übertragung und Verteilung bedienen,
+
+c) die Leitungen der Unternehmen, Betriebe oder sonstigen Einrichtungen zur thermischen Verwertung von Abfällen,
 
 2. für die Erhebung nach § 3 Absatz 5 die Leitungen der Unternehmen oder Betriebe des Bergbaus, des Verarbeitenden Gewerbes oder der Gewinnung von Steinen und Erden, soweit diese Unternehmen oder Betriebe Anlagen zur Erzeugung für die Eigenversorgung betreiben,
 
 3. für die Erhebung nach § 4 Absatz 1 die Leitungen der Unternehmen, Betriebe oder sonstigen Einrichtungen, die Anlagen zur Gewinnung, zum Transport oder zur Speicherung von Erdgas betreiben,
 
-4. für die Erhebung nach § 4 Absatz 2: a)die Leitungen der Unternehmen, Betriebe oder sonstigen Einrichtungen, die Anlagen zur Gewinnung, zum Transport oder zur Speicherung von Erdgas betreiben,b)die Leitungen der Unternehmen, die Großhändler sind und Ein- und Ausfuhr betreiben, die Leitungen der Unternehmen, Betriebe oder sonstigen Einrichtungen, die Anlagen zur Gewinnung, zum Transport oder zur Speicherung von Erdgas betreiben, die Leitungen der Unternehmen, die Großhändler sind und Ein- und Ausfuhr betreiben,
+4. für die Erhebung nach § 4 Absatz 2:
 
-5. für die Erhebung nach § 4 Absatz 3: a)die Leitungen der Unternehmen, Betriebe oder sonstigen Einrichtungen, die Anlagen zur Gewinnung, zur Erzeugung, zum Transport, zur Speicherung, zum Vertrieb oder zur leitungsgebundenen Verteilung von Gas betreiben,b)die Leitungen der Unternehmen, Betriebe oder sonstigen Einrichtungen, die sich der Anlagen zur leitungsgebundenen Verteilung von Gas bedienen,c)die Leitungen der Unternehmen, die Gaslieferant oder Großhändler sind, die Leitungen der Unternehmen, Betriebe oder sonstigen Einrichtungen, die Anlagen zur Gewinnung, zur Erzeugung, zum Transport, zur Speicherung, zum Vertrieb oder zur leitungsgebundenen Verteilung von Gas betreiben, die Leitungen der Unternehmen, Betriebe oder sonstigen Einrichtungen, die sich der Anlagen zur leitungsgebundenen Verteilung von Gas bedienen, die Leitungen der Unternehmen, die Gaslieferant oder Großhändler sind,
+a) die Leitungen der Unternehmen, Betriebe oder sonstigen Einrichtungen, die Anlagen zur Gewinnung, zum Transport oder zur Speicherung von Erdgas betreiben,
 
-6. für die Erhebung nach § 5: a)die Leitungen der Unternehmen, Betriebe oder sonstigen Einrichtungen, die Heizwerke oder Anlagen zur netzgebundenen Wärmeversorgung einschließlich wärmegeführter Blockheizkraftwerke betreiben,b)die Leitungen der Unternehmen, Betriebe oder sonstigen Einrichtungen, die sich der Anlagen zur Verteilung bedienen, die Leitungen der Unternehmen, Betriebe oder sonstigen Einrichtungen, die Heizwerke oder Anlagen zur netzgebundenen Wärmeversorgung einschließlich wärmegeführter Blockheizkraftwerke betreiben, die Leitungen der Unternehmen, Betriebe oder sonstigen Einrichtungen, die sich der Anlagen zur Verteilung bedienen,
+b) die Leitungen der Unternehmen, die Großhändler sind und Ein- und Ausfuhr betreiben,
+
+5. für die Erhebung nach § 4 Absatz 3:
+
+a) die Leitungen der Unternehmen, Betriebe oder sonstigen Einrichtungen, die Anlagen zur Gewinnung, zur Erzeugung, zum Transport, zur Speicherung, zum Vertrieb oder zur leitungsgebundenen Verteilung von Gas betreiben,
+
+b) die Leitungen der Unternehmen, Betriebe oder sonstigen Einrichtungen, die sich der Anlagen zur leitungsgebundenen Verteilung von Gas bedienen,
+
+c) die Leitungen der Unternehmen, die Gaslieferant oder Großhändler sind,
+
+6. für die Erhebung nach § 5:
+
+a) die Leitungen der Unternehmen, Betriebe oder sonstigen Einrichtungen, die Heizwerke oder Anlagen zur netzgebundenen Wärmeversorgung einschließlich wärmegeführter Blockheizkraftwerke betreiben,
+
+b) die Leitungen der Unternehmen, Betriebe oder sonstigen Einrichtungen, die sich der Anlagen zur Verteilung bedienen,
 
 7. für die Erhebung nach § 6 die Leitungen der Unternehmen,
 
@@ -243,6 +405,8 @@ Hilfsmerkmale bei der Erhebung sind:
 11. für die Erhebungen nach § 7 Satz 1 Nummer 6 die Leitungen der Unternehmen, die Heizöle oder Flugkraftstoffe an Letztverbraucher abgeben,
 
 12. für die Erhebung nach § 8 die Leitungen der Betriebe und Einrichtungen.
+
+Von der Auskunftspflicht nach Satz 1 Nummer 5 ausgenommen sind Unternehmen, Betriebe oder sonstige Einrichtungen, die Anlagen zur Gewinnung, zum Transport oder zur Speicherung von Biogas betreiben.
 
 ### § 11 — Durchführung der Erhebung, Übermittlungsfrist
 
@@ -281,6 +445,8 @@ Das Statistische Bundesamt nutzt für die Erstellung der jeweiligen Bundesstatis
 1. die Daten, die im Marktstammdatenregister nach § 111e des Energiewirtschaftsgesetzes gespeichert sind, sowie
 
 2. die Daten, die auf Grund von Bestimmungen des Energiewirtschaftsgesetzes, des Erneuerbare-Energien-Gesetzes oder des Kraft-Wärme-Kopplungsgesetzes oder der auf Grund dieser Gesetze erlassenen Rechtsverordnungen veröffentlicht worden sind.
+
+Soweit das Statistische Bundesamt die in Satz 1 genannten Daten nutzt, sieht es von einer Erhebung bei den nach § 10 Absatz 2 Auskunftspflichtigen ab.
 
 ### § 15 — Übergangsregelung
 

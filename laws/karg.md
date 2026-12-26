@@ -1,5 +1,4 @@
-# Gesetz über Änderungen von Vorschriften des Zweiten Buches der
-Reichsversicherungsordnung und zur Ergänzung des Sozialgerichtsgesetzes
+# Gesetz über Änderungen von Vorschriften des Zweiten Buches der Reichsversicherungsordnung und zur Ergänzung des Sozialgerichtsgesetzes
 
 **Abkürzung:** KARG
 **Ausfertigungsdatum:** 1955-08-17
@@ -94,6 +93,8 @@ Die Treuhandschaft des Bundes und des Landes Berlin an dem Eigentum und den sons
 Die bei Inkrafttreten dieses Gesetzes zwischen den bestehenden Vereinigungen der Kassenärzte und den Krankenkassen und ihren Verbänden geltenden Verträge über die kassenärztliche Versorgung bleiben in Kraft. Mit der Errichtung der Kassenärztlichen Bundesvereinigungen und der Kassenärztlichen Vereinigungen treten diese entsprechend ihrer Zuständigkeit nach § 368g Abs. 2 und 3 in die Verträge ein.
 
 ### § 13
+
+(1) Die Bestimmungen und Richtlinien des früheren Reichsausschusses für Ärzte und Krankenkassen und die vom früheren Reichsarbeitsminister an Stelle des Reichsausschusses erlassenen Bestimmungen bleiben, soweit sie nicht durch die Vorschriften dieses Gesetzes überholt sind oder ihnen entgegenstehen, in Kraft, bis sie durch Richtlinien der Bundesausschüsse oder durch Bundesmantelverträge (§ 368g Abs. 2 Satz 2) ersetzt werden.
 
 (2) Das gleiche gilt, soweit in den Ländern nach dem 8. Mai 1945 Bestimmungen und Richtlinien durch Stellen erlassen sind, welche die Aufgaben des früheren Reichsausschusses für Ärzte und Krankenkassen übernommen haben.
 

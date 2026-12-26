@@ -2,7 +2,8 @@
 
 **Abkürzung:** BSAVfV
 **Ausfertigungsdatum:** 1985-12-30
-**Stand:** Neugefasst durch Bek. v. 28.9.2004 I 2552;
+**Stand:** zuletzt geändert durch Art. 1 V v. 9.10.2019 I 1441
+**Hinweis:** Neugefasst durch Bek. v. 28.9.2004 I 2552;
 
 ---
 
@@ -25,6 +26,8 @@
 4. Winterraps zur Körnernutzung oder
 
 5. Kartoffel,
+
+so sind ihm Ergebnisse von Prüfungen beizufügen, die Aufschluss über die Eigenschaften der Sorte geben. Das Bundessortenamt setzt, soweit es zur Sicherstellung der Vergleichbarkeit der Ergebnisse notwendig ist, nach Anhörung der betroffenen Spitzenverbände allgemeine Anforderungen an die Prüfungen fest und teilt diese auf Anfrage mit.
 
 ### § 1a — Zulassung der elektronischen Form
 
@@ -88,14 +91,15 @@ Das Bundessortenamt bestimmt, wann, wo und in welcher Menge und Beschaffenheit d
 
 2. im Falle der in Artikel 1 der Richtlinie 2003/91/EG der Kommission vom 6. Oktober 2003 mit Durchführungsbestimmungen zu Artikel 7 der Richtlinie 2002/55/EG des Rates hinsichtlich der Merkmale, auf welche sich die Prüfungen mindestens zu erstrecken haben, und der Mindestanforderungen für die Prüfung bestimmter Sorten von Gemüsearten (ABl. EU Nr. L 254 S. 11) genannten Arten
 
+die Prüfung auf die Erfüllung der dort jeweils genannten Bedingungen unter Einbeziehung der dort jeweils in den jeweiligen Artikel 2 genannten Merkmale und berücksichtigt die dort jeweils in den jeweiligen Artikel 3 genannten Anforderungen. Soweit in den jeweiligen Artikeln 1 bis 3 der Richtlinien 2003/90/EG und 2003/91/EG auf die Anhänge dieser Richtlinien verwiesen wird, wendet das Bundessortenamt die Anhänge in der jeweils geltenden Fassung an. Werden diese Anhänge geändert, wendet das Bundessortenamt die Anhänge in der geänderten und im Amtsblatt der Europäischen Union veröffentlichten Fassung mit Beginn des in der Änderungsrichtlinie festgelegten Anwendungstages an.
+
 (2) Gibt der Antragsteller im Antrag auf Sortenzulassung verschiedene, nicht vom selben Prüfungsumfang erfasste Anbauweisen oder Nutzungsrichtungen an, so werden die Wertprüfung und bei Sorten von Rebe die Prüfung der physiologischen Merkmale für jede angegebene Anbauweise oder Nutzungsrichtung gesondert durchgeführt.
 
 ### § 7 — Prüfungsberichte
 
 Das Bundessortenamt übersendet dem Antragsteller jeweils einen Prüfungsbericht, sobald es das Ergebnis der Registerprüfung, der Wertprüfung oder bei Sorten von Rebe der Prüfung der physiologischen Merkmale zur Beurteilung der Sorte für ausreichend hält.
 
-### § 8 — Nachprüfung des Fortbestehens der Sorte,
-Überwachung der Sortenerhaltung
+### § 8 — Nachprüfung des Fortbestehens der Sorte, Überwachung der Sortenerhaltung
 
 (1) Für die Nachprüfung des Fortbestehens der geschützten Sorten und die Überwachung der Erhaltung der zugelassenen Sorten gelten die §§ 5 und 6 Abs. 1 entsprechend.
 
@@ -106,6 +110,8 @@ Das Bundessortenamt übersendet dem Antragsteller jeweils einen Prüfungsbericht
 2. aus im Verkehr befindlichem Saatgut oder
 
 3. von den jeweils zuständigen Stellen für andere Zwecke
+
+entnommen worden sind, heranziehen.
 
 (3) Der Sortenschutzinhaber hat dem Bundessortenamt die für die Nachprüfung des Fortbestehens der Sorte notwendigen Auskünfte zu erteilen und die Überprüfung der zur Sicherung des Fortbestehens der Sorte getroffenen Maßnahmen zu gestatten. Der Züchter und jeder weitere Züchter hat dem Bundessortenamt die für die Sortenüberwachung oder die Überwachung der weiteren Erhaltungszüchtung notwendigen Auskünfte zu erteilen und die Überprüfung der für die systematische Erhaltungszüchtung getroffenen Maßnahmen zu gestatten.
 
@@ -119,8 +125,7 @@ Zur Feststellung der Anbau- und Marktbedeutung einer Sorte nach § 36 Abs. 2 Nr.
 
 Als Blatt für Bekanntmachungen des Bundessortenamtes wird das vom Bundessortenamt herausgegebene Blatt für Sortenwesen bestimmt.
 
-## Abschnitt 2: Anerkennung von Saatgut
-nicht zugelassener Sorten
+## Abschnitt 2: Anerkennung von Saatgut nicht zugelassener Sorten
 
 ### § 11
 
@@ -152,12 +157,52 @@ Prüfungsgebühren, bei denen die Gebührenschuld nach § 13 Absatz 1 Satz 2 vor
 
 ### Anlage — (zu § 1b Absatz 1)
 
-1. Die elektronischen Dokumente sind mit einer qualifizierten elektronischen Signatur zu versehen und an das Bundessortenamt im Wege der Dateiübertragung mittels des Protokolls HTTP-S (Hyper Text Transfer Protocol Secure) zu übermitteln. Die offene Übertragung als Dateianhang an eine elektronische Nachricht (E-Mail) ist nicht erlaubt. Die Übermittlung auf Datenträgern ist nicht zugelassen.
+(Fundstelle: BGBl. I 2007, 578 - 579; *% bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-2. Zur qualifizierten elektronischen Signatur sind die aktuellen Hinweise auf der Internetseite http://www.bundessortenamt.de/signatur zu beachten. Die Signatur bezieht den Antrag mit allen seinen Anlagen ein.
+1. Die elektronischen Dokumente sind mit einer qualifizierten elektronischen Signatur zu versehen und an das Bundessortenamt im Wege der Dateiübertragung mittels des Protokolls HTTP-S (Hyper Text Transfer Protocol Secure) zu übermitteln. Die offene Übertragung als Dateianhang an eine elektronische Nachricht (E-Mail) ist nicht erlaubt.
 
-3. Das elektronische Dokument muss folgenden Formatbedingungen genügen:a)Antrag mit Technischem FragebogenAdobe PDF 1.6 (Portable Document Format) und höher (gemäß den bereitgestellten Anträgen), Formatänderungen sind nicht erlaubt,b)Anlagenaa)Adobe PDF 1.3 (Portable Document Format) und höherbb)Microsoft Word 97 und höhercc)Microsoft Excel 97 und höherdd)ASCII (American Standard Code for Information Interchange)ee)JPEG (Joint Photographic Experts Group). Antrag mit Technischem Fragebogen Adobe PDF 1.6 (Portable Document Format) und höher (gemäß den bereitgestellten Anträgen), Formatänderungen sind nicht erlaubt, Anlagenaa)Adobe PDF 1.3 (Portable Document Format) und höherbb)Microsoft Word 97 und höhercc)Microsoft Excel 97 und höherdd)ASCII (American Standard Code for Information Interchange)ee)JPEG (Joint Photographic Experts Group). Adobe PDF 1.3 (Portable Document Format) und höher Microsoft Word 97 und höher Microsoft Excel 97 und höher ASCII (American Standard Code for Information Interchange) JPEG (Joint Photographic Experts Group).
+Die Übermittlung auf Datenträgern ist nicht zugelassen.
 
-4. Die Dateinamen für Anlagen müssen einer der folgenden Bedingungen genügen:a)Bezeichnung "Anlage" mit fortlaufender Nummer–Beispiel 1: Anlage1.pdf–Beispiel 2: Anlage2.doc,b)Bezeichnung "Anlage" mit inhaltlicher Kurzbezeichnung (Dateiname einschließlich dessen Erweiterung: maximal 25-stellig, ohne Sonderzeichen; Umlaute sind zu umschreiben)–Beispiel 3: Anlage Vollmacht.pdf–Beispiel 4: Anlage Zeitvorrang.pdf–Beispiel 5: Anlage Foto1.jpg. Bezeichnung "Anlage" mit fortlaufender Nummer–Beispiel 1: Anlage1.pdf–Beispiel 2: Anlage2.doc, Beispiel 1: Anlage1.pdf Beispiel 2: Anlage2.doc, Bezeichnung "Anlage" mit inhaltlicher Kurzbezeichnung (Dateiname einschließlich dessen Erweiterung: maximal 25-stellig, ohne Sonderzeichen; Umlaute sind zu umschreiben)–Beispiel 3: Anlage Vollmacht.pdf–Beispiel 4: Anlage Zeitvorrang.pdf–Beispiel 5: Anlage Foto1.jpg. Beispiel 3: Anlage Vollmacht.pdf Beispiel 4: Anlage Zeitvorrang.pdf Beispiel 5: Anlage Foto1.jpg.
+2. Zur qualifizierten elektronischen Signatur sind die aktuellen Hinweise auf der Internetseite
+
+http://www.bundessortenamt.de/signatur
+
+zu beachten.
+
+Die Signatur bezieht den Antrag mit allen seinen Anlagen ein.
+
+3. Das elektronische Dokument muss folgenden Formatbedingungen genügen:
+
+a) Antrag mit Technischem Fragebogen
+
+Adobe PDF 1.6 (Portable Document Format) und höher (gemäß den bereitgestellten Anträgen), Formatänderungen sind nicht erlaubt,
+
+b) Anlagen
+
+aa) Adobe PDF 1.3 (Portable Document Format) und höher
+
+bb) Microsoft Word 97 und höher
+
+cc) Microsoft Excel 97 und höher
+
+dd) ASCII (American Standard Code for Information Interchange)
+
+ee) JPEG (Joint Photographic Experts Group).
+
+4. Die Dateinamen für Anlagen müssen einer der folgenden Bedingungen genügen:
+
+a) Bezeichnung "Anlage" mit fortlaufender Nummer
+
+– Beispiel 1: Anlage1.pdf
+
+– Beispiel 2: Anlage2.doc,
+
+b) Bezeichnung "Anlage" mit inhaltlicher Kurzbezeichnung (Dateiname einschließlich dessen Erweiterung: maximal 25-stellig, ohne Sonderzeichen; Umlaute sind zu umschreiben)
+
+– Beispiel 3: Anlage Vollmacht.pdf
+
+– Beispiel 4: Anlage Zeitvorrang.pdf
+
+– Beispiel 5: Anlage Foto1.jpg.
 
 5. Die Anlagen können für die Übersendung in einer Archivdatei des Formates ZIP zusammengefasst werden. Das ZIP-Archiv darf keine anderen ZIP-Archive und keine Verzeichnisstrukturen enthalten. In einem ZIP-Archiv sollen nur Dateien abgelegt werden, die zu einem Antrag gehören – Beispiel 6: Anlage.zip.

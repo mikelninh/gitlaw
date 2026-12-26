@@ -31,7 +31,27 @@ Zuständig für die Durchführung des Bescheinigungsverfahrens sind bei Anlagen 
 
 1. das belastete Grundstück für den Betrieb, die Instandsetzung und Erneuerung einschließlich Neubau von Energieanlagen und Anlagen nach § 1 Satz 1 zu betreten oder sonst zu benutzen,
 
-2. auf dem Grundstücka)bei Energieanlagen (§ 9 Abs. 1 des Grundbuchbereinigungsgesetzes)aa)die Leitung auf einem Gestänge, auf Masten, Tragkonstruktionen, in einer Rohrleitung, auf einem Sockel, in der Erde, in einem Tunnel oder in einem Kanal zu führen, bb)die für die Fortleitung erforderlichen Einrichtungen (Buchstabe aa) einschließlich der Fundamente und Gründungen nebst Zubehör und dazu erforderliche Einrichtungen zur Informationsübermittlung zu halten, zu unterhalten, instandzusetzen, zu betreiben und zu erneuern, cc)die für die Fortleitung auf dem jeweiligen Grundstück eingerichteten Transformatoren-, Umformer-, Regler- und Pumpstationen, Umspannwerke und vergleichbare bestehende Sonder- und Nebenanlagen und alle sonstigen für Energieumwandlung, Druckregelung und Fortleitung auf dem Grundstück eingerichteten Anlagen zu betreiben, instandzusetzen und zu erneuern, b)bei Anlagen der öffentlichen Wasserversorgung oder Abwasserbeseitigung (§ 9 Abs. 9 Satz 1 Nr. 1 des Grundbuchbereinigungsgesetzes)aa)Wasser oder Abwasser in einer Leitung, einem (Sammel-)Kanal oder in einem Graben zu führen, bb)die für die Fortleitung auf dem jeweiligen Grundstück eingerichteten Brunnen, Brunnengalerien, Pumpwerke, Wassertürme, Regenwasserrückhaltebecken, Absturzbauwerke, öffentliche Sammelbecken und ähnliche Sonder- und Nebenanlagen zu betreiben, zu unterhalten, instandzusetzen und zu erneuern, c)bei Hochwasserrückhaltebecken (§ 9 Abs. 9 Satz 1 Nr. 2 des Grundbuchbereinigungsgesetzes) diese einschließlich der zu ihrer Anlage errichteten Dämme und Deiche und der erforderlichen Entwässerungsgräben und ähnlichen Nebenanlagen zu betreiben, zu unterhalten, zu bepflanzen, soweit dies zum Schutz der Anlage geboten ist, und bei Hochwasser vollständig oder teilweise zu überfluten, d)bei Schöpfwerken und gewässerkundlichen Meßanlagen (§ 9 Abs. 9 Satz 1 Nr. 2 und 3 des Grundbuchbereinigungsgesetzes) das Schöpfwerk und die gewässerkundliche Meßanlage einschließlich der dafür erforderlichen Leitungen und Datenübertragungsanlagen zu betreiben, zu unterhalten oder zu erneuern. bei Energieanlagen (§ 9 Abs. 1 des Grundbuchbereinigungsgesetzes)aa)die Leitung auf einem Gestänge, auf Masten, Tragkonstruktionen, in einer Rohrleitung, auf einem Sockel, in der Erde, in einem Tunnel oder in einem Kanal zu führen, bb)die für die Fortleitung erforderlichen Einrichtungen (Buchstabe aa) einschließlich der Fundamente und Gründungen nebst Zubehör und dazu erforderliche Einrichtungen zur Informationsübermittlung zu halten, zu unterhalten, instandzusetzen, zu betreiben und zu erneuern, cc)die für die Fortleitung auf dem jeweiligen Grundstück eingerichteten Transformatoren-, Umformer-, Regler- und Pumpstationen, Umspannwerke und vergleichbare bestehende Sonder- und Nebenanlagen und alle sonstigen für Energieumwandlung, Druckregelung und Fortleitung auf dem Grundstück eingerichteten Anlagen zu betreiben, instandzusetzen und zu erneuern, die Leitung auf einem Gestänge, auf Masten, Tragkonstruktionen, in einer Rohrleitung, auf einem Sockel, in der Erde, in einem Tunnel oder in einem Kanal zu führen, die für die Fortleitung erforderlichen Einrichtungen (Buchstabe aa) einschließlich der Fundamente und Gründungen nebst Zubehör und dazu erforderliche Einrichtungen zur Informationsübermittlung zu halten, zu unterhalten, instandzusetzen, zu betreiben und zu erneuern, die für die Fortleitung auf dem jeweiligen Grundstück eingerichteten Transformatoren-, Umformer-, Regler- und Pumpstationen, Umspannwerke und vergleichbare bestehende Sonder- und Nebenanlagen und alle sonstigen für Energieumwandlung, Druckregelung und Fortleitung auf dem Grundstück eingerichteten Anlagen zu betreiben, instandzusetzen und zu erneuern, bei Anlagen der öffentlichen Wasserversorgung oder Abwasserbeseitigung (§ 9 Abs. 9 Satz 1 Nr. 1 des Grundbuchbereinigungsgesetzes)aa)Wasser oder Abwasser in einer Leitung, einem (Sammel-)Kanal oder in einem Graben zu führen, bb)die für die Fortleitung auf dem jeweiligen Grundstück eingerichteten Brunnen, Brunnengalerien, Pumpwerke, Wassertürme, Regenwasserrückhaltebecken, Absturzbauwerke, öffentliche Sammelbecken und ähnliche Sonder- und Nebenanlagen zu betreiben, zu unterhalten, instandzusetzen und zu erneuern, Wasser oder Abwasser in einer Leitung, einem (Sammel-)Kanal oder in einem Graben zu führen, die für die Fortleitung auf dem jeweiligen Grundstück eingerichteten Brunnen, Brunnengalerien, Pumpwerke, Wassertürme, Regenwasserrückhaltebecken, Absturzbauwerke, öffentliche Sammelbecken und ähnliche Sonder- und Nebenanlagen zu betreiben, zu unterhalten, instandzusetzen und zu erneuern, bei Hochwasserrückhaltebecken (§ 9 Abs. 9 Satz 1 Nr. 2 des Grundbuchbereinigungsgesetzes) diese einschließlich der zu ihrer Anlage errichteten Dämme und Deiche und der erforderlichen Entwässerungsgräben und ähnlichen Nebenanlagen zu betreiben, zu unterhalten, zu bepflanzen, soweit dies zum Schutz der Anlage geboten ist, und bei Hochwasser vollständig oder teilweise zu überfluten, bei Schöpfwerken und gewässerkundlichen Meßanlagen (§ 9 Abs. 9 Satz 1 Nr. 2 und 3 des Grundbuchbereinigungsgesetzes) das Schöpfwerk und die gewässerkundliche Meßanlage einschließlich der dafür erforderlichen Leitungen und Datenübertragungsanlagen zu betreiben, zu unterhalten oder zu erneuern.
+2. auf dem Grundstück
+
+a) bei Energieanlagen (§ 9 Abs. 1 des Grundbuchbereinigungsgesetzes)
+
+aa) die Leitung auf einem Gestänge, auf Masten, Tragkonstruktionen, in einer Rohrleitung, auf einem Sockel, in der Erde, in einem Tunnel oder in einem Kanal zu führen,
+
+bb) die für die Fortleitung erforderlichen Einrichtungen (Buchstabe aa) einschließlich der Fundamente und Gründungen nebst Zubehör und dazu erforderliche Einrichtungen zur Informationsübermittlung zu halten, zu unterhalten, instandzusetzen, zu betreiben und zu erneuern,
+
+cc) die für die Fortleitung auf dem jeweiligen Grundstück eingerichteten Transformatoren-, Umformer-, Regler- und Pumpstationen, Umspannwerke und vergleichbare bestehende Sonder- und Nebenanlagen und alle sonstigen für Energieumwandlung, Druckregelung und Fortleitung auf dem Grundstück eingerichteten Anlagen zu betreiben, instandzusetzen und zu erneuern,
+
+b) bei Anlagen der öffentlichen Wasserversorgung oder Abwasserbeseitigung (§ 9 Abs. 9 Satz 1 Nr. 1 des Grundbuchbereinigungsgesetzes)
+
+aa) Wasser oder Abwasser in einer Leitung, einem (Sammel-)Kanal oder in einem Graben zu führen,
+
+bb) die für die Fortleitung auf dem jeweiligen Grundstück eingerichteten Brunnen, Brunnengalerien, Pumpwerke, Wassertürme, Regenwasserrückhaltebecken, Absturzbauwerke, öffentliche Sammelbecken und ähnliche Sonder- und Nebenanlagen zu betreiben, zu unterhalten, instandzusetzen und zu erneuern,
+
+c) bei Hochwasserrückhaltebecken (§ 9 Abs. 9 Satz 1 Nr. 2 des Grundbuchbereinigungsgesetzes) diese einschließlich der zu ihrer Anlage errichteten Dämme und Deiche und der erforderlichen Entwässerungsgräben und ähnlichen Nebenanlagen zu betreiben, zu unterhalten, zu bepflanzen, soweit dies zum Schutz der Anlage geboten ist, und bei Hochwasser vollständig oder teilweise zu überfluten,
+
+d) bei Schöpfwerken und gewässerkundlichen Meßanlagen (§ 9 Abs. 9 Satz 1 Nr. 2 und 3 des Grundbuchbereinigungsgesetzes) das Schöpfwerk und die gewässerkundliche Meßanlage einschließlich der dafür erforderlichen Leitungen und Datenübertragungsanlagen zu betreiben, zu unterhalten oder zu erneuern.
+
+Die Fortleitung schließt die Förderung und Sammlung mit ein. Für den Inhalt der beschränkten persönlichen Dienstbarkeit sind Art und Umfang der gesicherten Anlage am 3. Oktober 1990 maßgeblich.
 
 (2) Absatz 1 gilt entsprechend gegenüber einem Erbbauberechtigten oder Gebäudeeigentümer.
 
@@ -44,6 +64,8 @@ Zuständig für die Durchführung des Bescheinigungsverfahrens sind bei Anlagen 
 3. das Gelände im Schutzstreifen nicht erhöht oder abträgt und
 
 4. einen auf dem Grundstück befindlichen Wald so bewirtschaftet, daß Betrieb und Nutzung der Anlage nicht gestört werden.
+
+Das Freischneiden von Leitungstrassen kann nicht verlangt werden. Breite und Anordnung des Schutzstreifens bestimmen sich nach den für die Anlage am 3. Oktober 1990 geltenden technischen Normen, wenn solche nicht bestehen, nach sachverständiger Beurteilung. Maßgeblich ist der jeweils bestimmte Mindestumfang. Soweit der Schutzstreifen nach dem 2. Oktober 1990 schmaler sein kann, beschränkt er sich auf diesen Umfang. Ist das Recht bereits im Grundbuch eingetragen, können alle Beteiligten wechselseitig die Anpassung des Schutzstreifens verlangen.
 
 (4) Abweichend von Absatz 3 Satz 1 kann auf Grund der Dienstbarkeit die Beseitigung bestehender baulicher Anlagen nicht verlangt werden, die
 
@@ -58,6 +80,8 @@ Zuständig für die Durchführung des Bescheinigungsverfahrens sind bei Anlagen 
 5. den Abwassereinleitungsbedingungen vom 22. Dezember 1987 (GBl. 1988 I Nr. 3 S. 27) oder
 
 6. den Wasserversorgungsbedingungen vom 26. Januar 1978 (GBl. I Nr. 6 S. 89), geändert durch die Anordnung zur Änderung der Wasserversorgungsbedingungen vom 15. Januar 1979 (GBl. I Nr. 6 S. 60)
+
+zulässig waren. Der Grundstückseigentümer, Gebäudeeigentümer oder Erbbauberechtigte darf ein ihm gehörendes Gebäude oder eine ihm gehörende Anlage weiterhin in dem am 3. Oktober 1990 zulässigen Rahmen nutzen, instandsetzen und erneuern, soweit eine Leitungsgefährdung nicht zu befürchten ist.
 
 (5) Die Ausübung der Dienstbarkeit richtet sich nach den örtlichen Verhältnissen und kann einem Dritten überlassen werden.
 
@@ -85,13 +109,27 @@ Wenn nach dem 24. Dezember 1993 die Voraussetzungen für eine Verpflichtung zur 
 
 (2) Nach Ablauf von 4 Wochen von dem Tag der Bekanntmachung nach Absatz 1 erteilt die zuständige Behörde die Leitungs- und Anlagenrechtsbescheinigung, wenn
 
-1. in einer auf der Grundlage der amtlichen Flurkarte erstellten Kartea)der Verlauf der Leitung einschließlich der Schutzstreifen, b)die Standorte aller Transformatoren, Umspannwerke, Pumpwerke, Brunnen, Brunnengalerien, Regenwasserrückhaltebecken, Wassertürme, Absturzbauwerke und vergleichbarer Neben- und Sonderanlagen sowie c)die Standorte der Dämme und Deiche, Entwässerungsgräben, Schöpfwerke, gewässerkundlichen Meßanlagen einschließlich der dafür erforderlichen Leitungen und Datenübertragungsanlagen der Verlauf der Leitung einschließlich der Schutzstreifen, die Standorte aller Transformatoren, Umspannwerke, Pumpwerke, Brunnen, Brunnengalerien, Regenwasserrückhaltebecken, Wassertürme, Absturzbauwerke und vergleichbarer Neben- und Sonderanlagen sowie die Standorte der Dämme und Deiche, Entwässerungsgräben, Schöpfwerke, gewässerkundlichen Meßanlagen einschließlich der dafür erforderlichen Leitungen und Datenübertragungsanlagen so genau dargestellt werden, daß die betroffenen Flurstücke erkennbar sind, und
+1. in einer auf der Grundlage der amtlichen Flurkarte erstellten Karte
 
-2. folgende Unterlagen übergeben werden:a)eine Liste, aus der sich ergibt, welchen Gesamtinhalt die Dienstbarkeit auf den einzelnen Grundstücken, falls diese aus mehreren Flurstücken bestehen, auf den jeweiligen Flurstücken hat, b)ein Übersichtsplan, der auch schematisch sein kann, über das Gesamtnetz, zu dem die beantragte Leitung gehört, den Standort der Anlage sowie die für ihren Zustand am 3. Oktober 1990 maßgeblichen Entscheidungen über die Errichtung, den Ausbau oder die Rekonstruktion der Leitung nach § 67 der Energieverordnung vom 1. Juni 1988 (GBl. I Nr. 10 S. 89), zuletzt geändert durch die Verordnung vom 25. Juli 1990 (GBl. I Nr. 46 S. 812), oder vergleichbaren Vorschriften oder, soweit der Plan und die Entscheidungen nicht vorhanden sind, eine Versicherung der Richtigkeit der Liste nach Buchstabe a, die von der technischen Leitung des Unternehmens unterschrieben sein muß, und eine Liste, aus der sich ergibt, welchen Gesamtinhalt die Dienstbarkeit auf den einzelnen Grundstücken, falls diese aus mehreren Flurstücken bestehen, auf den jeweiligen Flurstücken hat, ein Übersichtsplan, der auch schematisch sein kann, über das Gesamtnetz, zu dem die beantragte Leitung gehört, den Standort der Anlage sowie die für ihren Zustand am 3. Oktober 1990 maßgeblichen Entscheidungen über die Errichtung, den Ausbau oder die Rekonstruktion der Leitung nach § 67 der Energieverordnung vom 1. Juni 1988 (GBl. I Nr. 10 S. 89), zuletzt geändert durch die Verordnung vom 25. Juli 1990 (GBl. I Nr. 46 S. 812), oder vergleichbaren Vorschriften oder, soweit der Plan und die Entscheidungen nicht vorhanden sind, eine Versicherung der Richtigkeit der Liste nach Buchstabe a, die von der technischen Leitung des Unternehmens unterschrieben sein muß, und
+a) der Verlauf der Leitung einschließlich der Schutzstreifen,
+
+b) die Standorte aller Transformatoren, Umspannwerke, Pumpwerke, Brunnen, Brunnengalerien, Regenwasserrückhaltebecken, Wassertürme, Absturzbauwerke und vergleichbarer Neben- und Sonderanlagen sowie
+
+c) die Standorte der Dämme und Deiche, Entwässerungsgräben, Schöpfwerke, gewässerkundlichen Meßanlagen einschließlich der dafür erforderlichen Leitungen und Datenübertragungsanlagen
+
+so genau dargestellt werden, daß die betroffenen Flurstücke erkennbar sind, und
+
+2. folgende Unterlagen übergeben werden:
+
+a) eine Liste, aus der sich ergibt, welchen Gesamtinhalt die Dienstbarkeit auf den einzelnen Grundstücken, falls diese aus mehreren Flurstücken bestehen, auf den jeweiligen Flurstücken hat,
+
+b) ein Übersichtsplan, der auch schematisch sein kann, über das Gesamtnetz, zu dem die beantragte Leitung gehört, den Standort der Anlage sowie die für ihren Zustand am 3. Oktober 1990 maßgeblichen Entscheidungen über die Errichtung, den Ausbau oder die Rekonstruktion der Leitung nach § 67 der Energieverordnung vom 1. Juni 1988 (GBl. I Nr. 10 S. 89), zuletzt geändert durch die Verordnung vom 25. Juli 1990 (GBl. I Nr. 46 S. 812), oder vergleichbaren Vorschriften oder, soweit der Plan und die Entscheidungen nicht vorhanden sind, eine Versicherung der Richtigkeit der Liste nach Buchstabe a, die von der technischen Leitung des Unternehmens unterschrieben sein muß, und
 
 3. die bescheinigte Anlage am 3. Oktober 1990 genutzt wurde und
 
 4. das antragstellende Versorgungsunternehmen am 25. Dezember 1993 Betreiber der Anlage war oder Rechtsnachfolger dieses Betreibers ist.
+
+In der Leitungs- und Anlagenrechtsbescheinigung sind solche Grundstücke auszunehmen, auf denen nach § 9 Abs. 2 des Grundbuchbereinigungsgesetzes eine Dienstbarkeit nach § 9 Abs. 1 dieses Gesetzes nicht begründet worden ist.
 
 (3) Bei den in § 4 Abs. 1 Nr. 2 Buchstabe b bis d dieser Verordnung genannten Anlagen und Einrichtungen darf die Bescheinigung nur erteilt werden, wenn die Anlagen und Einrichtungen öffentlichen Zwecken dienen. An die Stelle des in Absatz 2 Satz 1 Nr. 4 genannten Zeitpunkts tritt der 11. Januar 1995.
 
@@ -123,8 +161,7 @@ Die §§ 6 bis 10 sind von dem Tage an auf Energieanlagen anzuwenden, an dem in 
 
 ## Abschnitt 2: Wertbeständige Hypotheken, nicht eingetragene Rechte
 
-### § 12 — Mittelwerte und Marktpreise bei sonstigen wertbeständigen
-Grundpfandrechten
+### § 12 — Mittelwerte und Marktpreise bei sonstigen wertbeständigen Grundpfandrechten
 
 Bei wertbeständigen Grundpfandrechten im Sinne des § 3 Abs. 1 Satz 1 und Abs. 2 des Grundbuchbereinigungsgesetzes sind für die jeweils bestimmten Waren oder Leistungen folgende Werte zugrundezulegen:
 

@@ -1,5 +1,4 @@
-# Gesetz zu dem Wiener Übereinkommen vom 24. April 1963 über konsularische
-Beziehungen
+# Gesetz zu dem Wiener Übereinkommen vom 24. April 1963 über konsularische Beziehungen
 
 **Abkürzung:** KonsÜbkG
 **Ausfertigungsdatum:** 1969-08-26

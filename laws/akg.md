@@ -8,6 +8,83 @@
 
 ### Inhaltsübersicht
 
+| ERSTER TEIL |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Allgemeine Vorschriften |  |  |  |  |
+|  |  |  |  | Erlöschen von Ansprüchen | § 1 |
+|  |  |  |  | Gleichgestellte Ansprüche | § 2 |
+|  |  |  |  | Dem Gesetz nicht unterliegende Schäden und Ansprüche | § 3 |
+| ZWEITER TEIL |  |  |  |  |  |
+|  | Zu erfüllende Ansprüche |  |  |  |  |
+|  |  |  |  | Ansprüche aus der Nachkriegszeit | § 4 |
+|  |  |  |  | Versorgungs- und Schadensersatzansprüche | § 5 |
+|  |  |  |  | Wohnsitzvoraussetzungen | § 6 |
+|  |  |  |  | Ansprüche aus gegenseitigen Verträgen | § 7 |
+|  |  |  |  | Auflösung von Verträgen | § 8 |
+|  |  |  |  | Ansprüche aus Grundstücksübereignungen | § 9 |
+|  |  |  |  | Ansprüche aus Grundpfandrechten | § 10 |
+|  |  |  |  | Ansprüche auf Nutzungsentschädigung | § 11 |
+|  |  |  |  | Ansprüche aus Verwahrungen | § 12 |
+|  |  |  |  | Ansprüche auf Abgabe von Erklärungen | § 13 |
+|  |  |  |  | Ansprüche aus Urteilen und Schiedssprüchen | § 14 |
+|  |  |  |  | Ausgleichungsansprüche | § 15 |
+|  |  |  |  | Gesetzeskonkurrenz | § 16 |
+|  |  |  |  | Zulässigkeit von Aufrechnungen | § 17 |
+|  |  |  |  | Umstellung von Reichsmarkansprüchen | § 18 |
+|  |  |  |  | Ansprüche aus dinglichen Rechten und aus der Beeinträchtigung dieser Rechte | § 19 |
+|  |  |  |  | Verweigerung der Herausgabe von Grundstücken | § 20 |
+|  |  |  |  | Beweisregel | § 21 |
+|  |  |  |  | Enteignungsrecht | § 22 |
+|  |  |  |  | Erwerbspflicht der öffentlichen Hand bei Grundstücksbesitz | § 23 |
+|  |  |  |  | Erwerbspflicht der öffentlichen Hand bei Grundstücksbeeinträchtigungen | § 24 |
+|  |  |  |  | Anspruchsschuldner | § 25 |
+|  |  |  |  | Anmeldung | § 26 |
+|  |  |  |  | Anmeldestellen | § 27 |
+|  |  |  |  | Anmeldefrist, Nachsichtgewährung | § 28 |
+|  |  |  |  | Klagefrist | § 29 |
+| DRITTER TEIL (§§ 30 - 67) | (weggefallen) |  |  |  |  |
+| VIERTER TEIL (§§ 68 - 84) | (weggefallen) |  |  |  |  |
+| FÜNFTER TEIL (§ 85) | (weggefallen) |  |  |  |  |
+| SECHSTER TEIL |  |  |  |  |  |
+|  | Schlußvorschriften |  |  |  |  |
+|  |  | Erster Abschnitt |  |  |  |
+|  |  |  | Vertragshilfevorschriften |  |  |
+|  |  | Erster Titel |  |  |  |
+|  |  |  | Änderung des Vertragshilfegesetzes |  |  |
+|  |  |  |  | Aufhebung von Gesetzesvorschriften | § 86 |
+|  |  | Zweiter Titel |  |  |  |
+|  |  |  | Stundung und Herabsetzung von Ansprüchen aus Schuldverschreibungen |  |  |
+|  |  |  |  | Stundung und Herabsetzung | § 87 |
+|  |  |  |  | Vertretung der Gläubiger | § 88 |
+|  |  |  |  | Versammlung der Gläubiger | § 89 |
+|  |  |  |  | Besonderheiten des Verfahrens | § 90 |
+|  |  |  |  | Frühere Vertragshilfeentscheidungen, Erledigung anhängiger Verfahren | § 91 |
+|  |  | Zweiter Abschnitt |  |  |  |
+|  |  |  | Auflösung der auf Grund des Anleihestockgesetzes und der Dividendenabgabeverordnung gebildeten Treuhandvermögen |  |  |
+|  |  |  |  | Verwaltung der nach dem Anleihestockgesetz und der Dividendenabgabeverordnung gebildeten Sondervermögen | § 92 |
+|  |  |  |  | Verwertung der Ablösungsschuld und Ausschüttung | § 93 |
+|  |  |  |  | Sondervermögen eigener Art | § 94 |
+|  |  | Dritter Abschnitt |  |  |  |
+|  |  |  | Sonstige Schlußvorschriften |  |  |
+|  |  |  |  | Unmittelbare Haftung der Beamten aus Amtspflichtverletzungen | § 95 |
+|  |  |  |  | Änderung des Einkommensteuergesetzes | § 96 |
+|  |  |  |  | Zusatzversorgungsanstalten des öffentlichen Dienstes | § 97 |
+|  |  |  |  | Ablösungsschuld der Deutschen Bundesbahn | § 98 |
+|  |  |  |  | Nachversicherung ausgeschiedener Angehöriger des öffentlichen Dienstes | § 99 |
+|  |  |  |  | Kraftloswerden von Wertpapieren | § 100 |
+|  |  |  |  | Londoner Schuldenabkommen | § 101 |
+|  |  |  |  | Ansprüche ausländischer und staatenloser Gläubiger | § 102 |
+|  |  |  |  | Gerichtliche Verfahren über Ansprüche ausländischer und staatenloser Gläubiger | § 103 |
+|  |  |  |  | Regelungen von Verbindlichkeiten der Konversionskasse für deutsche Auslandsschulden | § 104 |
+|  |  |  |  | Leistungsausschluß für Tätigkeit gebietsfremder Behörden | § 105 |
+|  |  |  |  | Kosten anhängiger Gerichtsverfahren | § 106 |
+|  |  |  |  | Freistellung von Verwaltungsgebühren | § 107 |
+|  |  |  |  | Amts- und Rechtshilfe | § 108 |
+|  |  |  |  | Sondervorschriften für Berlin | § 109 |
+|  |  |  |  | Sondervorschriften wegen des Saarlandes | § 110 |
+|  |  |  |  | Berlin-Klausel | § 111 |
+|  |  |  |  | Inkrafttreten | § 112 |
+
 ## Erster Teil: Allgemeine Vorschriften
 
 ### § 1 — Erlöschen von Ansprüchen
@@ -19,6 +96,8 @@
 2. das ehemalige Land Preußen,
 
 3. das Unternehmen Reichsautobahnen
+
+erlöschen, soweit dieses Gesetz nichts anderes bestimmt.
 
 (2) Unberührt bleiben Gesetze der Bundesrepublik Deutschland, ihrer Länder, der Verwaltung des Vereinigten Wirtschaftsgebietes oder Gesetze der Besatzungsmächte, in denen Ansprüche dieser Art geregelt sind oder wegen bisher bestehender Ansprüche dieser Art Leistungen gewährt werden.
 
@@ -88,6 +167,8 @@ Die Vorschriften dieses Gesetzes sind entsprechend anzuwenden auf
 
 4. Ansprüchen, die auf Rechtsverhältnissen der in Artikel 131 des Grundgesetzes bezeichneten Art beruhen.
 
+Insoweit verbleibt es bei den bundesgesetzlichen Regelungen.
+
 (3) § 8 des Zweiten Gesetzes zur Überleitung von Lasten und Deckungsmitteln auf den Bund (Zweites Überleitungsgesetz) vom 21. August 1951 (Bundesgesetzbl. I S. 774) wird aufgehoben. Aus § 7 des vorbezeichneten Gesetzes können Ansprüche der Geschädigten gegen den Bund nicht hergeleitet werden. Auf Grund des Zweiten Überleitungsgesetzes durch Rechtsgeschäfte oder gerichtliche Entscheidungen bereits zuerkannte Ansprüche werden durch die Vorschriften dieses Gesetze nicht berührt.
 
 ### § 6 — Wohnsitzvoraussetzungen
@@ -100,7 +181,31 @@ Die Vorschriften dieses Gesetzes sind entsprechend anzuwenden auf
 
 2a. nach dem 31. Dezember 1952 aus der sowjetischen Besatzungszone oder aus dem Sowjetsektor von Berlin, ohne daß sie dort durch ihr Verhalten gegen die Grundsätze der Menschlichkeit oder Rechtsstaatlichkeit verstoßen haben, im Wege der Notaufnahme oder eines vergleichbaren Verfahrens zugezogen sind und am 31. Dezember 1961 oder am 31. Dezember 1964 ihren Wohnsitz oder ständigen Aufenthalt im Geltungsbereich dieses Gesetzes gehabt haben oder
 
-3. nach dem 31. Dezember 1952 im Geltungsbereich dieses Gesetzes ihren Wohnsitz begründet haben oder begründen oder ständigen Aufenthalt genommen haben oder nehmena)als Vertriebene (Aussiedler) gemäß § 11 Abs. 2 Nr. 3 des Lastenausgleichsgesetzes spätestens sechs Monate nach dem Zeitpunkt, in dem sie die zur Zeit unter fremder Verwaltung stehenden deutschen Ostgebiete oder das Gebiet desjenigen Staates, aus dem sie vertrieben oder ausgesiedelt worden sind, verlassen haben; hierbei werden solche Zeiten nicht mitgerechnet, in denen ein Vertriebener nach Verlassen eines der in § 11 Abs. 2 Nr. 3 des Lastenausgleichsgesetzes bezeichneten Staaten, aus dem er vertrieben oder ausgesiedelt worden ist, in einem anderen der dort bezeichneten Staaten sich aufgehalten hat, ferner nicht solche Zeiten, in denen er oder ein mit ihm ausgesiedelter Familienangehöriger im Anschluß an die Aussiedlung erkrankt und infolgedessen zur Fortsetzung der Reise außerstande war, sowie solche Zeiten, in denen er oder ein mit ihm ausgesiedelter Familienangehöriger in der sowjetischen Besatzungszone oder im sowjetisch besetzten Sektor von Berlin aus Gründen, die er nicht zu vertreten hat, gewaltsam festgehalten worden ist; oder b)als Heimkehrer nach den Vorschriften des Heimkehrergesetzes oder c)als Sowjetzonenflüchtlinge im Sinne des § 3 des Bundesvertriebenengesetzes oder d)im Wege der Familienzusammenführung mit einer Person, die schon am 31. Dezember 1952 im Geltungsbereich dieses Gesetzes den Wohnsitz oder ständigen Aufenthalt hatte oder unter Buchstaben a, b oder c oder unter Nummer 2a fällt. Als Familienzusammenführung gilt die Zusammenführungaa)von Ehegatten, bb)von minderjährigen Kindern zu den Eltern, cc)von hilfsbedürftigen Eltern zu Kindern, wobei auch Schwiegerkinder zu berücksichtigen sind, wenn das einzige oder letzte Kind verstorben oder verschollen ist, dd)von hilfsbedürftigen Großeltern zu Enkelkindern, ee)von volljährigen hilfsbedürftigen oder in Ausbildung stehenden Kindern zu den Eltern, ff)von minderjährigen Kindern zu den Großeltern, wenn die Eltern nicht mehr leben oder sich ihrer nicht annehmen können, gg)von Minderjährigen oder Hilfsbedürftigen zu Geschwistern, wenn Verwandte der geraden Linie nicht mehr leben oder sich ihrer nicht annehmen können. Wer das 65. Lebensjahr vollendet hat, gilt als hilfsbedürftig. als Vertriebene (Aussiedler) gemäß § 11 Abs. 2 Nr. 3 des Lastenausgleichsgesetzes spätestens sechs Monate nach dem Zeitpunkt, in dem sie die zur Zeit unter fremder Verwaltung stehenden deutschen Ostgebiete oder das Gebiet desjenigen Staates, aus dem sie vertrieben oder ausgesiedelt worden sind, verlassen haben; hierbei werden solche Zeiten nicht mitgerechnet, in denen ein Vertriebener nach Verlassen eines der in § 11 Abs. 2 Nr. 3 des Lastenausgleichsgesetzes bezeichneten Staaten, aus dem er vertrieben oder ausgesiedelt worden ist, in einem anderen der dort bezeichneten Staaten sich aufgehalten hat, ferner nicht solche Zeiten, in denen er oder ein mit ihm ausgesiedelter Familienangehöriger im Anschluß an die Aussiedlung erkrankt und infolgedessen zur Fortsetzung der Reise außerstande war, sowie solche Zeiten, in denen er oder ein mit ihm ausgesiedelter Familienangehöriger in der sowjetischen Besatzungszone oder im sowjetisch besetzten Sektor von Berlin aus Gründen, die er nicht zu vertreten hat, gewaltsam festgehalten worden ist; oder als Heimkehrer nach den Vorschriften des Heimkehrergesetzes oder als Sowjetzonenflüchtlinge im Sinne des § 3 des Bundesvertriebenengesetzes oder im Wege der Familienzusammenführung mit einer Person, die schon am 31. Dezember 1952 im Geltungsbereich dieses Gesetzes den Wohnsitz oder ständigen Aufenthalt hatte oder unter Buchstaben a, b oder c oder unter Nummer 2a fällt. Als Familienzusammenführung gilt die Zusammenführungaa)von Ehegatten, bb)von minderjährigen Kindern zu den Eltern, cc)von hilfsbedürftigen Eltern zu Kindern, wobei auch Schwiegerkinder zu berücksichtigen sind, wenn das einzige oder letzte Kind verstorben oder verschollen ist, dd)von hilfsbedürftigen Großeltern zu Enkelkindern, ee)von volljährigen hilfsbedürftigen oder in Ausbildung stehenden Kindern zu den Eltern, ff)von minderjährigen Kindern zu den Großeltern, wenn die Eltern nicht mehr leben oder sich ihrer nicht annehmen können, gg)von Minderjährigen oder Hilfsbedürftigen zu Geschwistern, wenn Verwandte der geraden Linie nicht mehr leben oder sich ihrer nicht annehmen können. von Ehegatten, von minderjährigen Kindern zu den Eltern, von hilfsbedürftigen Eltern zu Kindern, wobei auch Schwiegerkinder zu berücksichtigen sind, wenn das einzige oder letzte Kind verstorben oder verschollen ist, von hilfsbedürftigen Großeltern zu Enkelkindern, von volljährigen hilfsbedürftigen oder in Ausbildung stehenden Kindern zu den Eltern, von minderjährigen Kindern zu den Großeltern, wenn die Eltern nicht mehr leben oder sich ihrer nicht annehmen können, von Minderjährigen oder Hilfsbedürftigen zu Geschwistern, wenn Verwandte der geraden Linie nicht mehr leben oder sich ihrer nicht annehmen können. Wer das 65. Lebensjahr vollendet hat, gilt als hilfsbedürftig.
+3. nach dem 31. Dezember 1952 im Geltungsbereich dieses Gesetzes ihren Wohnsitz begründet haben oder begründen oder ständigen Aufenthalt genommen haben oder nehmen
+
+a) als Vertriebene (Aussiedler) gemäß § 11 Abs. 2 Nr. 3 des Lastenausgleichsgesetzes spätestens sechs Monate nach dem Zeitpunkt, in dem sie die zur Zeit unter fremder Verwaltung stehenden deutschen Ostgebiete oder das Gebiet desjenigen Staates, aus dem sie vertrieben oder ausgesiedelt worden sind, verlassen haben; hierbei werden solche Zeiten nicht mitgerechnet, in denen ein Vertriebener nach Verlassen eines der in § 11 Abs. 2 Nr. 3 des Lastenausgleichsgesetzes bezeichneten Staaten, aus dem er vertrieben oder ausgesiedelt worden ist, in einem anderen der dort bezeichneten Staaten sich aufgehalten hat, ferner nicht solche Zeiten, in denen er oder ein mit ihm ausgesiedelter Familienangehöriger im Anschluß an die Aussiedlung erkrankt und infolgedessen zur Fortsetzung der Reise außerstande war, sowie solche Zeiten, in denen er oder ein mit ihm ausgesiedelter Familienangehöriger in der sowjetischen Besatzungszone oder im sowjetisch besetzten Sektor von Berlin aus Gründen, die er nicht zu vertreten hat, gewaltsam festgehalten worden ist; oder
+
+b) als Heimkehrer nach den Vorschriften des Heimkehrergesetzes oder
+
+c) als Sowjetzonenflüchtlinge im Sinne des § 3 des Bundesvertriebenengesetzes oder
+
+d) im Wege der Familienzusammenführung mit einer Person, die schon am 31. Dezember 1952 im Geltungsbereich dieses Gesetzes den Wohnsitz oder ständigen Aufenthalt hatte oder unter Buchstaben a, b oder c oder unter Nummer 2a fällt. Als Familienzusammenführung gilt die Zusammenführung
+
+aa) von Ehegatten,
+
+bb) von minderjährigen Kindern zu den Eltern,
+
+cc) von hilfsbedürftigen Eltern zu Kindern, wobei auch Schwiegerkinder zu berücksichtigen sind, wenn das einzige oder letzte Kind verstorben oder verschollen ist,
+
+dd) von hilfsbedürftigen Großeltern zu Enkelkindern,
+
+ee) von volljährigen hilfsbedürftigen oder in Ausbildung stehenden Kindern zu den Eltern,
+
+ff) von minderjährigen Kindern zu den Großeltern, wenn die Eltern nicht mehr leben oder sich ihrer nicht annehmen können,
+
+gg) von Minderjährigen oder Hilfsbedürftigen zu Geschwistern, wenn Verwandte der geraden Linie nicht mehr leben oder sich ihrer nicht annehmen können.
+
+Wer das 65. Lebensjahr vollendet hat, gilt als hilfsbedürftig.
 
 (2) Standen oder stehen zu dem in Absatz 1 bezeichneten Zeitpunkt Ansprüche der in § 5 bezeichneten Art einer Erbengemeinschaft oder ehelichen Gütergemeinschaft zu, so sind die Ansprüche auch dann zu erfüllen, wenn die Voraussetzungen des Absatzes 1 Nr. 1 bis 3 in der Person eines der Mitberechtigten gegeben sind.
 
@@ -176,8 +281,7 @@ Die Vorschriften dieses Gesetzes stehen der Aufrechnung mit einem Anspruch (§ 1
 
 § 14 des Umstellungsgesetzes tritt hinsichtlich der in §§ 4 bis 15 und 19 bezeichneten, bisher nicht umgestellten Ansprüche außer Kraft.
 
-### § 19 — Ansprüche aus dinglichen Rechten und aus der Beeinträchtigung
-dieser Rechte
+### § 19 — Ansprüche aus dinglichen Rechten und aus der Beeinträchtigung dieser Rechte
 
 (1) Ansprüche (§ 1) aus dem Eigentum oder anderen Rechten an einer Sache auf Herausgabe der Sache sind zu erfüllen. Bei einem Anspruch auf Herausgabe eines Grundstücks finden die Vorschriften des Bürgerlichen Gesetzbuchs über Ansprüche aus dem Eigentum mit der Maßgabe Anwendung, daß bis zum Ablauf der in § 20 Abs. 1 bezeichneten Fristen die in §§ 987 bis 992 des Bürgerlichen Gesetzbuchs bezeichneten Voraussetzungen als nicht vorliegend zu erachten sind. Ansprüche auf Nutzungsentschädigung nach § 11 bleiben unberührt.
 
@@ -209,7 +313,7 @@ Ist streitig, ob ein Anspruch (§ 1) erfüllt ist, und sind die Beweismittel inf
 
 (1) Soweit ein Grundstück, das ein in § 1 Abs. 1 genannter Rechtsträger anders als auf Grund eines Kauf- oder Tauschvertrages in Besitz genommen hat, zum Wohle der Allgemeinheit benötigt wird, kann der Anspruchsschuldner (§ 25) die Enteignung nach den Vorschriften des Absatzes 2 innerhalb der in § 20 Abs. 1 Nr. 1 bezeichneten Frist beantragen.
 
-(2) Für die Enteignung gelten die Vorschriften des Zweiten und des Dritten Teils sowie der §§ 67, 68, 71, 73,
+(2) Für die Enteignung gelten die Vorschriften des Zweiten und des Dritten Teils sowie der §§ 67, 68, 71, 73, 74 des Landbeschaffungsgesetzes vom 23. Februar 1957 (Bundesgesetzbl. I S. 134) sinngemäß mit folgender Maßgabe:
 
 1. Abweichend von § 17 Abs. 3 des genannten Gesetzes ist für die Bemessung der Entschädigung der Zustand des Grundstücks in dem Zeitpunkt maßgebend, in dem ein in § 1 Abs. 1 genannter Rechtsträger das Grundstück in Besitz genommen hat. Ist der Zustand in dem Zeitpunkt schlechter, in dem die Enteignungsbehörde über den Antrag entscheidet, so ist er maßgebend, jedoch ist in diesem Fall eine zusätzliche Entschädigung für eine Wertminderung festzusetzen, die von den in § 1 Abs. 1 genannten oder mit der Verwaltung des Grundstücks betrauten Rechtsträgern nach dem 31. Juli 1945 verursacht worden ist, es sei denn, daß die Wertminderung von den Besatzungsmächten veranlaßt worden ist. Als Verschlechterung des Zustandes gilt nicht eine Veränderung des Grundstücks zu einem Zweck, für den das Grundstück im Zeitpunkt der Enteignung genutzt wird.
 
@@ -229,8 +333,7 @@ Ist streitig, ob ein Anspruch (§ 1) erfüllt ist, und sind die Beweismittel inf
 
 Hat ein in § 1 Abs. 1 genannter Rechtsträger den Zustand eines herauszugebenden Grundstücks oder eines Teils dieses Grundstücks so verändert oder verlangt ein Anspruchsschuldner (§ 25) für den Fall der Herausgabe des Grundstücks von dem Eigentümer so hohe Erstattungsleistungen, daß dem Eigentümer die Rücknahme des Grundstücks nicht zuzumuten ist, so kann der Eigentümer innerhalb eines Jahres nach Inkrafttreten dieses Gesetzes verlangen, daß der Anspruchsschuldner das Grundstück oder den veränderten Teil des Grundstücks gegen Entschädigung zu Eigentum erwirbt. Der Anspruchsschuldner kann den Erwerb des veränderten Grundstücksteils verweigern, wenn der Eigentümer ihm nicht innerhalb der vorbezeichneten Frist anbietet, diejenigen weiteren Teile des herauszugebenden Grundstücks gegen Entschädigung zu erwerben, ohne die der Anspruchsschuldner den veränderten Grundstücksteil nicht zweckmäßig benutzen kann. Ist der Herausgabeschuldner nicht der Bund, so gilt die vorbezeichnete Frist auch dann als gewahrt, wenn der Eigentümer das Grundstück zum Erwerb innerhalb der Frist dem Bund angeboten hat. Die Höhe der Entschädigung bestimmt sich nach § 22 Abs. 2.
 
-### § 24 — Erwerbspflicht der öffentlichen Hand bei
-Grundstücksbeeinträchtigungen
+### § 24 — Erwerbspflicht der öffentlichen Hand bei Grundstücksbeeinträchtigungen
 
 Ist ein Anspruch aus § 1004 des Bürgerlichen Gesetzbuchs im Falle der Beeinträchtigung des Eigentums oder eines anderen Rechts an einem Grundstück nach diesem Gesetz nicht zu erfüllen und ist dem Berechtigten wegen der Beeinträchtigung nicht zuzumuten, sein Recht an dem Grundstück zu behalten, so ist § 23 entsprechend anzuwenden.
 
@@ -243,6 +346,8 @@ Ist ein Anspruch aus § 1004 des Bürgerlichen Gesetzbuchs im Falle der Beeintr�
 1. um einen Anspruch, der in einem rechtlichen oder wirtschaftlichen Zusammenhang mit einem einzelnen Vermögensgegenstand steht, und ist dieser anders als durch Rechtsgeschäft in das Eigentum oder in die Verwaltung eines anderen öffentlichen Rechtsträgers als des Bundes übergegangen, oder
 
 2. um einen Anspruch, der im Rahmen von Verwaltungsaufgaben entstanden ist, die auf einen anderen öffentlichen Rechtsträger als den Bund übergegangen sind,
+
+so ist Anspruchsschuldner dieser andere Rechtsträger. Treffen für einen Anspruch sowohl die Voraussetzungen des Satzes 1 Nr. 1 als auch die Voraussetzungen des Satzes 1 Nr. 2 zu und sind hiernach verschiedene Rechtsträger Anspruchsschuldner, so ist in ihrem Verhältnis zueinander der Rechtsträger allein verpflichtet, dessen Haftung sich aus Satz 1 Nr. 2 ergibt.
 
 (3) In den Fällen des Absatzes 2 kann auch vom Bund Erfüllung des Anspruchs verlangt werden, sofern dieser nicht das Vorliegen der in Absatz 2 bezeichneten Voraussetzungen nachweist.
 
@@ -278,6 +383,8 @@ Auf Grund der nach diesem Gesetz zu erfüllenden Ansprüche können Leistungen n
 
 4. in den Fällen des § 6 Abs. 1 Nr. 2a mit dem Inkrafttreten des Reparationsschädengesetzes.
 
+Die Frist gilt auch dann als gewahrt, wenn der Anspruch innerhalb der Frist bei einer unzuständigen Dienststelle im Geltungsbereich dieses Gesetzes angemeldet wird. Einer Anmeldung innerhalb der Frist bedarf es nicht, wenn der Anspruchsschuldner (§ 25) nach dem 31. Juli 1945 auf die Ansprüche Teilleistungen gewährt hat.
+
 (2) War der Antragsteller ohne sein Verschulden verhindert, die Anmeldefrist einzuhalten, so ist ihm auf Antrag Nachsicht zu gewähren. Nach Ablauf eines Jahres, von dem Ende der versäumten Frist an gerechnet, kann Nachsichtgewährung nicht mehr beantragt werden.
 
 (3) Ablehnende Entscheidungen der Anmeldestelle sind nach den Vorschriften des Verwaltungszustellungsgesetzes zuzustellen.
@@ -302,8 +409,7 @@ Lehnt eine Anmeldestelle (§ 27) die Erfüllung eines nach § 26 angemeldeten An
 
 -
 
-## Zweiter Titel: Stundung und Herabsetzung
-von Ansprüchen aus Schuldverschreibungen
+## Zweiter Titel: Stundung und Herabsetzung von Ansprüchen aus Schuldverschreibungen
 
 ### § 87 — Stundung und Herabsetzung
 
@@ -333,19 +439,15 @@ Für die Einberufung und die Beschlüsse der Versammlung gelten die Vorschriften
 
 (2) Die Entscheidung über den Antrag kann nur für alle Gläubiger einheitlich ergehen. Sie wirkt für und gegen alle Gläubiger. § 19 Abs. 5 Satz 2 des Vertragshilfegesetzes ist nicht anwendbar.
 
-### § 91 — Frühere Vertragshilfeentscheidungen, Erledigung anhängiger
-Verfahren
+### § 91 — Frühere Vertragshilfeentscheidungen, Erledigung anhängiger Verfahren
 
 (1) Gerichtliche Entscheidungen, die in Vertragshilfeverfahren über Ansprüche der in § 87 Abs. 1 Satz 1 bezeichneten Art ergangen und vor dem Inkrafttreten dieses Gesetzes rechtskräftig geworden sind, bleiben unberührt. Das gleiche gilt für Vergleiche, die vor dem Inkrafttreten dieses Gesetzes abgeschlossen worden sind.
 
 (2) Ist über einen Anspruch der in § 87 Abs. 1 Satz 1 bezeichneten Art zu der Zeit, zu der ein Antrag nach § 87 Abs. 1 Satz 2 gestellt wird, ein Vertragshilfeverfahren anhängig, so ruht es bis zur rechtskräftigen Entscheidung über den Antrag. Wird über den Antrag in der Sache selbst entschieden oder wird er zurückgenommen, so ist das Vertragshilfeverfahren erledigt; gerichtliche Gebühren und Auslagen werden nicht erhoben. Wird der Antrag durch eine nicht in der Sache selbst ergehende Entscheidung zurückgewiesen, so kann das Vertragshilfeverfahren fortgesetzt werden.
 
-## Zweiter Abschnitt: Auflösung der auf Grund
-des Anleihestockgesetzes und der Dividendenabgabeverordnung
-gebildeten Treuhandvermögen
+## Zweiter Abschnitt: Auflösung der auf Grund des Anleihestockgesetzes und der Dividendenabgabeverordnung gebildeten Treuhandvermögen
 
-### § 92 — Verwaltung der nach dem Anleihestockgesetz und der
-Dividendenabgabeverordnung gebildeten Sondervermögen
+### § 92 — Verwaltung der nach dem Anleihestockgesetz und der Dividendenabgabeverordnung gebildeten Sondervermögen
 
 (1) Die treuhänderische Verwaltung eines von einer Kapitalgesellschaft nach dem Gesetz über die Gewinnverteilung bei Kapitalgesellschaften (Anleihestockgesetz) vom 4. Dezember 1934 (Reichsgesetzbl. I S. 1222) gebildeten Anleihestocks geht mit dem Inkrafttreten dieses Gesetzes von der Deutschen Golddiskontbank auf die Kapitalgesellschaft über.
 
@@ -425,8 +527,7 @@ Das Abkommen vom 27. Februar 1953 über deutsche Auslandsschulden und die zu sei
 
 (3) Auf die Gewährung von Härtebeihilfen auf Grund der in § 68 bezeichneten Tatbestände sind die Absätze 1 und 2 entsprechend anzuwenden.
 
-### § 103 — Gerichtliche Verfahren für Ansprüche ausländischer und
-staatenloser Gläubiger
+### § 103 — Gerichtliche Verfahren für Ansprüche ausländischer und staatenloser Gläubiger
 
 (1) Die in § 27 Abs. 3 genannten Personen können auf Grund von Ansprüchen, für deren Anmeldung nach § 28 Abs. 1 eine Frist vorgesehen ist, bis zum Ablauf der in § 102 Abs. 1 bezeichneten Frist nur Klage auf Feststellung des angemeldeten Anspruchs erheben. Das Gericht hat in jedem Fall zu prüfen, ob der dem Erfüllungsverlangen zugrunde liegende Anspruch (§ 1) besteht oder bis zum Inkrafttreten dieses Gesetzes bestanden hat. Das Gericht hat auf Antrag des Beklagten gleichzeitig zu prüfen und darüber zu entscheiden,
 
@@ -440,8 +541,7 @@ staatenloser Gläubiger
 
 (3) Absatz 1 ist in Verwaltungsstreitverfahren über die Gewährung einer beantragten Härtebeihilfe, deren Gewährung nach § 102 Abs. 3 noch nicht verlangt werden kann, entsprechend anzuwenden; dabei tritt an die Stelle des § 28 die Vorschrift des § 80.
 
-### § 104 — Regelungen von Verbindlichkeiten der Konversionskasse für
-deutsche Auslandsschulden
+### § 104 — Regelungen von Verbindlichkeiten der Konversionskasse für deutsche Auslandsschulden
 
 (1) Die Regelungsangebote der Regierung der Bundesrepublik Deutschland für die dreiprozentigen im Inland zahlbaren Schuldverschreibungen und Teilgutscheine sowie für die Scrips der Konversionskasse für deutsche Auslandsschulden vom 25. April 1955 - veröffentlicht im Bundesanzeiger Nr. 83 vom 30. April 1955 - richten sich auch an Gläubiger, die am Tage des Inkrafttretens dieses Gesetzes in dessen Geltungsbereich als Deutsche im Sinne des Artikels 116 des Grundgesetzes ihren Wohnsitz oder ständigen Aufenthalt oder als juristische Personen ihren Sitz oder den Ort ihrer Geschäftsleitung haben. Ein Sitz in Berlin gilt als Sitz im Geltungsbereich dieses Gesetzes nur dann, wenn sich die Geschäftsleitung im Geltungsbereich dieses Gesetzes befindet.
 
@@ -481,6 +581,8 @@ Die Vorschriften dieses Gesetzes gelten im Land Berlin mit der Maßgabe, daß
 
 6. in § 97 an Stelle des § 24 des Umstellungsgesetzes die entsprechenden Vorschriften des Artikels 21 der Umstellungsverordnung
 
+treten.
+
 ### § 110 — Sondervorschriften wegen des Saarlandes
 
 (1) Dieses Gesetz gilt wegen der besonderen Verhältnisse im Saarland mit folgender Maßgabe:
@@ -495,6 +597,8 @@ Die Vorschriften dieses Gesetzes gelten im Land Berlin mit der Maßgabe, daß
 
 5. §§ 87 bis 91 finden im Saarland keine Anwendung.
 
+6.
+
 (2) Soweit die Anwendung des Gesetzes durch Absatz 1 ausgeschlossen wird, bleibt eine besondere gesetzliche Regelung vorbehalten, wenn dies die Sach- und Rechtslage im Saarland erfordert.
 
 ### § 111 — Berlin-Klausel
@@ -506,3 +610,132 @@ Dieses Gesetz gilt nach Maßgabe der §§ 12, 13 Abs. 1 des Dritten Überleitung
 Das Gesetz tritt am ersten Tage des zweiten Monats nach seiner Verkündung in Kraft.
 
 ### Anlage — (zu § 30)
+
+Fundstelle des Originaltextes: BGBl. Teil III 653-1, S. 50 - 52
+
+| Liste der ablösbaren Ansprüche |  |  |  |
+| --- | --- | --- | --- |
+| (§ 30 Nr. 1, 3, 5) |  |  |  |
+| I. | Deutsches Reich |  |  |
+| a) | Schuldverschreibungen |  |  |
+|  | 1. | Schuldverschreibungen der Anleiheablösungsschuld des Deutschen Reichs von 1925 mit Auslosungsscheinen |  |
+|  | 2. | Schuldverschreibungen der Anleiheablösungsschuld des Deutschen Reichs von 1925 ohne Auslosungsscheine |  |
+|  | 3. | Auslosungsscheine zur Anleiheablösungsschuld des Deutschen Reichs von 1925 ohne Schuldverschreibungen |  |
+|  | 4. | Schuldverschreibungen der 5 v. H. Anleihe des Deutschen Reichs von 1927 |  |
+|  | 5. | Schuldverschreibungen der 7%igen Anleihe des Deutschen Reichs von 1929 (Zinsen auf 6 % herabgesetzt) |  |
+|  | 6. | Schuldverschreibungen der 4 v. H. Anleihe des Deutschen Reichs von 1934 |  |
+|  | 7. | Schuldverschreibungen der 4 1/2 v. H. Anleihe des Deutschen Reichs von 1935 |  |
+|  | 8. | Schuldverschreibungen der 4 1/2 v. H. Anleihe des Deutschen Reichs von 1935 Zweite Ausgabe |  |
+|  | 9. | Schuldverschreibungen der 4 1/2 v. H. Anleihe des Deutschen Reichs von 1937 |  |
+|  | 10. | Schuldverschreibungen der 4 1/2%igen Anleihe des Deutschen Reichs von 1938 |  |
+|  | 11. | Schuldverschreibungen der 4 1/2%igen Anleihe des Deutschen Reichs von 1938 Zweite Ausgabe |  |
+|  | 12. | Schuldverschreibungen der 4 1/2%igen Anleihe des Deutschen Reichs von 1939 |  |
+|  | 13. | Schuldverschreibungen der 4 1/2%igen Anleihe des Deutschen Reichs von 1939 Zweite Ausgabe |  |
+|  | 14. | Schuldverschreibungen der 4 1/2%igen Anleihe des Deutschen Reichs von 1940 |  |
+|  | 15. | Schuldverschreibungen der 4%igen Anleihe des Deutschen Reichs von 1940 |  |
+|  | 16. | Schuldverschreibungen der 3 1/2%igen Anleihe des Deutschen Reichs von 1941 |  |
+|  | 17. | Schuldverschreibungen der 3 1/2%igen Anleihe des Deutschen Reichs von 1942 |  |
+|  | 18. | Schuldverschreibungen der 3 1/2%igen Anleihe des Deutschen Reichs von 1943 |  |
+|  | 19. | Schuldverschreibungen der 3 1/2%igen Anleihe des Deutschen Reichs von 1944 |  |
+|  | 20. | Schuldverschreibungen der 3 1/2%igen Anleihe des Deutschen Reichs von 1945 |  |
+| b) | Auslosbare Schatzanweisungen |  |  |
+|  | 21. | 2 - 5 v. H. auslosbare Schatzanweisungen des Deutschen Reichs von 1923 K |  |
+|  | 22. | 4 1/2%ige auslosbare Schatzanweisungen des Deutschen Reichs von 1935 |  |
+|  | 23. | 4 1/2%ige auslosbare Schatzanweisungen des Deutschen Reichs von 1936 |  |
+|  | 24. | 4 1/2%ige auslosbare Schatzanweisungen des Deutschen Reichs von 1936 Zweite Folge |  |
+|  | 25. | 4 1/2%ige auslosbare Schatzanweisungen des Deutschen Reichs von 1936 Dritte Folge |  |
+|  | 26. | 4 1/2%ige auslosbare Schatzanweisungen des Deutschen Reichs von 1937 Erste Folge |  |
+|  | 27. | 4 1/2%ige auslosbare Schatzanweisungen des Deutschen Reichs von 1937 Zweite Folge |  |
+|  | 28. | 4 1/2%ige auslosbare Schatzanweisungen des Deutschen Reichs von 1937 Dritte Folge |  |
+|  | 29. | 4 1/2%ige auslosbare Schatzanweisungen des Deutschen Reichs von 1938 Erste Folge |  |
+|  | 30. | 4 1/2%ige auslosbare Schatzanweisungen des Deutschen Reichs von 1938 Zweite Folge |  |
+|  | 31. | 4 1/2%ige auslosbare Schatzanweisungen des Deutschen Reichs von 1938 Dritte Folge |  |
+|  | 32. | 4 1/2%ige auslosbare Schatzanweisungen des Deutschen Reichs von 1938 Vierte Folge |  |
+| c) | Schatzanweisungen |  |  |
+|  | 33. | 6 zinsige Schatzanweisungen des Deutschen Reichs von 1923 (fällig 1.12.1932) |  |
+|  | 34. | 6 V. H. Schatzanweisungen des Deutschen Reichs von 1923 (fällig 2.9.1935) |  |
+|  | 35. | 4 1/2%ige Schatzanweisungen des Deutschen Reichs von 1936 Folge XV |  |
+|  | 36. | 4 1/2%ige Schatzanweisungen des Deutschen Reichs von 1937 Folge IX |  |
+|  | 37. | 4 1/2%ige Schatzanweisungen des Deutschen Reichs von 1937 Folge X |  |
+|  | 38. | 4 1/2%ige Schatzanweisungen des Deutschen Reichs von 1937 Folge XI |  |
+|  | 39. | 4 1/2%ige Schatzanweisungen des Deutschen Reichs von 1937 Folge XII |  |
+|  | 40. | 4%ige Schatzanweisungen des Deutschen Reichs von 1938 Folge VIII |  |
+|  | 41. | 4%ige Schatzanweisungen des Deutschen Reichs von 1938 Folge IX |  |
+|  | 42. | 4%ige Schatzanweisungen des Deutschen Reichs von 1938 Folge X |  |
+|  | 43. | 4%ige Schatzanweisungen des Deutschen Reichs von 1938 Folge XI |  |
+|  | 44. | 4%ige Schatzanweisungen des Deutschen Reichs von 1940 Folge I |  |
+|  | 45. | 4%ige Schatzanweisungen des Deutschen Reichs von 1940 Folge II |  |
+|  | 46. | 4%ige Schatzanweisungen des Deutschen Reichs von 1940 Folge III |  |
+|  | 47. | 4%ige Schatzanweisungen des Deutschen Reichs von 1940 Folge IV |  |
+|  | 48. | 4%ige Schatzanweisungen des Deutschen Reichs von 1940 Folge V |  |
+|  | 49. | 4%ige Schatzanweisungen des Deutschen Reichs von 1940 Folge VI |  |
+|  | 50. | 4%ige Schatzanweisungen des Deutschen Reichs von 1940 Folge VII |  |
+|  | 51. | 3 1/2%ige Schatzanweisungen des Deutschen Reichs von 1941 Folge I |  |
+|  | 52. | 3 1/2%ige Schatzanweisungen des Deutschen Reichs von 1941 Folge II |  |
+|  | 53. | 3 1/2%ige Schatzanweisungen des Deutschen Reichs von 1941 Folge III |  |
+|  | 54. | 3 1/2%ige Schatzanweisungen des Deutschen Reichs von 1941 Folge IV |  |
+|  | 55. | 3 1/2%ige Schatzanweisungen des Deutschen Reichs von 1941 Folge V |  |
+|  | 56. | 3 1/2%ige Schatzanweisungen des Deutschen Reichs von 1941 Folge VI |  |
+|  | 57. | 3%ige Schatzanweisungen des Deutschen Reichs von 1941 Folge VII |  |
+|  | 58. | 3 1/2%ige Schatzanweisungen des Deutschen Reichs von 1942 Folge I |  |
+|  | 59. | 4%ige Schatzanweisungen des Deutschen Reichs von 1942 Folge II |  |
+|  | 60. | 3 1/2%ige Schatzanweisungen des Deutschen Reichs von 1942 Folge III |  |
+|  | 61. | 3 1/2%ige Schatzanweisungen des Deutschen Reichs von 1942 Folge IV |  |
+|  | 62. | 3 1/2%ige Schatzanweisungen des Deutschen Reichs von 1943 Folge I |  |
+|  | 63. | 3 1/2%ige Schatzanweisungen des Deutschen Reichs von 1943 Folge II |  |
+|  | 64. | 3 1/2%ige Schatzanweisungen des Deutschen Reichs von 1943 Folge III |  |
+|  | 65. | 3 1/2%ige Schatzanweisungen des Deutschen Reichs von 1944 Folge I |  |
+|  | 66. | 3 1/2%ige Schatzanweisungen des Deutschen Reichs von 1944 Folge II |  |
+|  | 67. | 3 1/2%ige Schatzanweisungen des Deutschen Reichs von 1944 Folge III |  |
+|  | 68. | 3 1/2%ige Schatzanweisungen des Deutschen Reichs von 1945 Folge I |  |
+| d) | Reichsverbürgte Anleihen |  |  |
+|  | 69. | Bürgschaftsschuld des Deutschen Reichs auf Grund des Gesetzes vom 23. Juni 1933 für die Deutschen Schutzgebietsanleihen (§ 30 Nr. 5) |  |
+| II. | Deutsche Reichsbahn |  |  |
+| a) | Schuldverschreibungen |  |  |
+|  | 70. | 4 1/2%ige Schuldverschreibungen der Deutschen Reichsbahn-Gesellschaft v. J. 1931 |  |
+|  | 71. | Schuldverschreibungen der 4%igen Anleihe der Deutschen Reichsbahn von 1940 |  |
+| b) | Auslosbare Schatzanweisungen |  |  |
+|  | 72. | 4 1/2%ige auslosbare Schatzanweisungen der Deutschen Reichsbahn von 1939 |  |
+| c) | Schatzanweisungen |  |  |
+|  | 73. | 6%ige Schatzanweisungen der Deutschen Reichsbahn-Gesellschaft v. J. 1930 Reihe I |  |
+|  | 74. | 4 1/2%ige Schatzanweisungen der Deutschen Reichsbahn-Gesellschaft v. J. 1935 Reihe I |  |
+|  | 75. | 4 1/2%ige Schatzanweisungen der Deutschen Reichsbahn-Gesellschaft v. J. 1936 Reihe I |  |
+|  | 76. | 3 1/2%ige Schatzanweisungen der Deutschen Reichsbahn von 1941 |  |
+|  | 77. | 3 1/2%ige Schatzanweisungen der Deutschen Reichsbahn von 1944 |  |
+| d) | Vorzugsaktien |  |  |
+|  | 78. | Zertifikate der Deutschen Reichsbank über Vorzugsaktien der Deutschen Reichsbahn - Reichsbahnvorzugsaktien - (§ 30 Nr. 3) |  |
+| e) | Schuldverschreibungen übernommener Gesellschaften |  |  |
+|  | 79. | Schuldverschreibungen der Localbahn-ACTIEN-Gesellschaft in München von 1890, 1891, 1894 |  |
+|  | 80. | Teilschuldverschreibungen der Braunschweigischen Landes-Eisenbahn-Gesellschaft in Braunschweig |  |
+|  |  | I. | Emission von 1885 (3 1/2 %) |
+|  |  | II. | Emission von 1891 (4 %) |
+|  |  | III. | Emission von 1899 (3 1/2 %) |
+|  |  | IV. | Emission von 1904 (3 1/2 %) |
+| III. | Deutsche Reichspost |  |  |
+| Schatzanweisungen |  |  |  |
+|  | 81. | 6 1/2%ige Schatzanweisungen der Deutschen Reichspost von 1926 |  |
+|  | 82. | 6%ige Schatzanweisungen der Deutschen Reichspost von 1930 Folge I |  |
+|  | 83. | 6%ige Schatzanweisungen der Deutschen Reichspost von 1930 Folge II |  |
+|  | 84. | 6%ige Schatzanweisungen der Deutschen Reichspost von 1931 Folge I |  |
+|  | 85. | 5%ige Schatzanweisungen der Deutschen Reichspost von 1933 Folge I |  |
+|  | 86. | 4 1/2%ige Schatzanweisungen der Deutschen Reichspost von 1934 Folge I |  |
+|  | 87. | 4 1/2%ige Schatzanweisungen der Deutschen Reichspost von 1935 Folge I |  |
+|  | 88. | 4 1/2%ige Schatzanweisungen der Deutschen Reichspost von 1939 Folge I |  |
+|  | 89. | 4%ige Schatzanweisungen der Deutschen Reichspost von 1940 |  |
+|  | 90. | 3 1/2%ige Schatzanweisungen der Deutschen Reichspost von 1944 |  |
+| IV. | Preußen |  |  |
+| a) | Schuldverschreibungen |  |  |
+|  | 91. | Schuldverschreibungen der 6 v. H. Preußischen Staatsanleihe von 1928 - auslosbar - (Zinsen später auf 4 1/2 v. H. herabgesetzt) |  |
+|  | 92. | Schuldverschreibungen der 4 1/2 v. H. Preußischen Staatsanleihe von 1937 |  |
+|  | 93. | Schuldverschreibungen der 4 % Preußischen konsolidierten Staatsanleihe von 1940 |  |
+| b) | Schatzanweisungen |  |  |
+|  | 94. | Schatzanweisungen der Preußischen 5 zins. Kalianleihe von 1923 |  |
+|  | 95. | Schatzanweisungen der Preußischen 5 zins. Roggenanleihe von 1923 |  |
+|  | 96. | 6 zinsige Preußische Schatzanweisungen von 1933 Folge I |  |
+|  | 97. | 4 1/2zinsige Preußische Schatzanweisungen von 1934 Folge I |  |
+|  | 98. | 4 1/2zinsige Preußische Schatzanweisungen von 1936 Folge I |  |
+| c) | Lübeckische Schuldverschreibungen |  |  |
+|  | 99. | Schuldverschreibungen der Ablösungsanleihe des Lübeckischen Staates mit Auslosungsscheinen |  |
+|  | 100. | Schuldverschreibungen der Ablösungsanleihe des Lübeckischen Staates ohne Auslosungsscheine |  |
+|  | 101. | Auslosungsscheine zur Ablösungsanleihe des Lübeckischen Staates ohne Schuldverschreibungen |  |
+|  | 102. | Schuldverschreibungen der 8 % Lübeckischen Staatsanleihe von 1928 (Zinsen später auf 6 % und 4 1/2 % herabgesetzt) |  |

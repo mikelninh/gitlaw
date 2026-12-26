@@ -3,6 +3,7 @@
 **Abkürzung:** KäseV
 **Ausfertigungsdatum:** 1965-06-24
 **Stand:** V aufgeh. durch § 32 dieser V idF v. 24.11.2025 mWv 14.7.2026
+**Status:** Seit 2026-06-14 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

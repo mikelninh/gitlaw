@@ -38,6 +38,8 @@ Auf Grund des § 226 Absatz 7 des Versicherungsaufsichtsgesetzes vom 1. April 20
 
 3. übrige Mitglieder (Kategorie 2).
 
+Der Kategorie 1 gehören die Mitglieder mit dem günstigsten Risikomaß an, deren versicherungstechnische Netto-Rückstellungen in der Summe 20 Prozent der versicherungstechnischen Netto-Rückstellungen aller Mitglieder betragen. Der Kategorie 3 gehören die Mitglieder mit dem ungünstigsten Risikomaß an, deren versicherungstechnische Netto-Rückstellungen in der Summe 20 Prozent der versicherungstechnischen Netto-Rückstellungen aller Mitglieder betragen. Das letzte Mitglied in den Rangfolgen beginnend mit dem günstigsten oder ungünstigsten Risikomaß, bei dem durch die Zurechnung seiner versicherungstechnischen Netto-Rückstellungen der Anteil von 20 Prozent jeweils überschritten wird, gehört noch der Kategorie 1 oder 3 an. Für die Ermittlung der Rangfolge gilt Absatz 3 entsprechend.
+
 (7) Für die Mitglieder der Kategorie 1 gilt ein Risikofaktor von 0,75. Für die Mitglieder der Kategorie 3 gilt ein Risikofaktor von 1,25. Für die Mitglieder der Kategorie 2 gilt ein individueller Risikofaktor, der sich innerhalb des Spektrums von 0,75 und 1,25 von Unternehmen zu Unternehmen linear, bezogen auf das Risikomaß, erhöht.
 
 (8) Der Korrekturfaktor ist für die Mitglieder einer Gruppe einheitlich und so zu bemessen, dass die Summe der Soll-Beteiligungen aller Mitglieder einer Gruppe dem auf die jeweilige Gruppe entfallenden Sicherungsvermögen gemäß § 1 Absatz 1 entspricht.

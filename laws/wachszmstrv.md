@@ -1,6 +1,4 @@
-# Verordnung über das Berufsbild und über die Prüfungsanforderungen im
-praktischen und im fachtheoretischen Teil der Meisterprüfung für das
-Wachszieher-Handwerk
+# Verordnung über das Berufsbild und über die Prüfungsanforderungen im praktischen und im fachtheoretischen Teil der Meisterprüfung für das Wachszieher-Handwerk
 
 **Abkürzung:** WachszMstrV
 **Ausfertigungsdatum:** 1987-06-23
@@ -96,11 +94,9 @@ Auf Grund des § 45 der Handwerksordnung in der Fassung der Bekanntmachung vom 2
 
 33. Einstellen, Bedienen und Instandhalten der Schmelzanlagen, Wärmespender, Wärmeträger, Maschinen, Geräte und Werkzeuge.
 
-## 2. Abschnitt: Prüfungsanforderungen in den Teilen I
-und II der Meisterprüfung
+## 2. Abschnitt: Prüfungsanforderungen in den Teilen I und II der Meisterprüfung
 
-### § 2 — Gliederung, Dauer und Bestehen der praktischen Prüfung
-(Teil I)
+### § 2 — Gliederung, Dauer und Bestehen der praktischen Prüfung (Teil I)
 
 (1) In Teil I sind eine Meisterprüfungsarbeit anzufertigen und eine Arbeitsprobe auszuführen. Bei der Bestimmung der Meisterprüfungsarbeit sollen die Vorschläge des Prüflings nach Möglichkeit berücksichtigt werden.
 
@@ -148,17 +144,63 @@ und II der Meisterprüfung
 
 (1) In Teil II sind Kenntnisse in den folgenden sechs Prüfungsfächern nachzuweisen:
 
-1. Technische Mathematik: Berechnen vona)Kompositionen aus verschiedenen Wachsrohstoffen, b)Vorguß, Gleichguß, Ausguß bei gegossenen Kerzen, c)Austunk bei Kerzen, d)Farbmengen für Kerzen und Wachsmassen, e)Stückzahlen und Gewichten; Kompositionen aus verschiedenen Wachsrohstoffen, Vorguß, Gleichguß, Ausguß bei gegossenen Kerzen, Austunk bei Kerzen, Farbmengen für Kerzen und Wachsmassen, Stückzahlen und Gewichten;
+1. Technische Mathematik:
 
-2. Zeichnen:a)Anfertigen von Skizzen und Zeichnungen, b)Anfertigen von Dekoren, c)Vergrößern und Verkleinern von Entwürfen; Anfertigen von Skizzen und Zeichnungen, Anfertigen von Dekoren, Vergrößern und Verkleinern von Entwürfen;
+Berechnen von
 
-3. Fachtechnologie:a)Funktionsweise und Einsatz von berufsbezogenen Geräten und mechanischen, hydraulischen, pneumatischen und elektrischen Maschinen, b)Funktionsweise der Schmelzanlagen, Wärmespender und -träger, c)Brennverhalten von Kerzen, d)Herstellungstechniken in der Einzel- und Serienfertigung, e)Weiterverarbeitungs- und Veredelungstechniken, insbesondere Farbgebung, Verzierung, Patinierung, Bemalung und Lackierung, f)berufsbezogene Vorschriften des Umwelt-, insbesondere des Immissionsschutzes, sowie über Energie- und Rohstoffeinsparung, g)berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes; Funktionsweise und Einsatz von berufsbezogenen Geräten und mechanischen, hydraulischen, pneumatischen und elektrischen Maschinen, Funktionsweise der Schmelzanlagen, Wärmespender und -träger, Brennverhalten von Kerzen, Herstellungstechniken in der Einzel- und Serienfertigung, Weiterverarbeitungs- und Veredelungstechniken, insbesondere Farbgebung, Verzierung, Patinierung, Bemalung und Lackierung, berufsbezogene Vorschriften des Umwelt-, insbesondere des Immissionsschutzes, sowie über Energie- und Rohstoffeinsparung, berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes;
+a) Kompositionen aus verschiedenen Wachsrohstoffen,
 
-4. Gestaltung und Formgebung:a)Geschichte des Wachses, der Kerze und des Wachszieher-Handwerks, b)Stile, Symbole, Ornamentik, Heraldik und Schriftarten, c)Farbenlehre; Geschichte des Wachses, der Kerze und des Wachszieher-Handwerks, Stile, Symbole, Ornamentik, Heraldik und Schriftarten, Farbenlehre;
+b) Vorguß, Gleichguß, Ausguß bei gegossenen Kerzen,
 
-5. Werkstoffkunde:a)Arten, Herstellung, Eigenschaften, chemische Zusammensetzung, Lagerung, Verwendung und Verarbeitung der Roh-, Werk- und Hilfsstoffe, b)Kompositionen aus verschiedenen Wachsrohstoffen, c)Gütebestimmungen; Arten, Herstellung, Eigenschaften, chemische Zusammensetzung, Lagerung, Verwendung und Verarbeitung der Roh-, Werk- und Hilfsstoffe, Kompositionen aus verschiedenen Wachsrohstoffen, Gütebestimmungen;
+c) Austunk bei Kerzen,
 
-6. Kalkulation: Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren, einschließlich der Berechnungen für die Angebots- und Nachkalkulation.
+d) Farbmengen für Kerzen und Wachsmassen,
+
+e) Stückzahlen und Gewichten;
+
+2. Zeichnen:
+
+a) Anfertigen von Skizzen und Zeichnungen,
+
+b) Anfertigen von Dekoren,
+
+c) Vergrößern und Verkleinern von Entwürfen;
+
+3. Fachtechnologie:
+
+a) Funktionsweise und Einsatz von berufsbezogenen Geräten und mechanischen, hydraulischen, pneumatischen und elektrischen Maschinen,
+
+b) Funktionsweise der Schmelzanlagen, Wärmespender und -träger,
+
+c) Brennverhalten von Kerzen,
+
+d) Herstellungstechniken in der Einzel- und Serienfertigung,
+
+e) Weiterverarbeitungs- und Veredelungstechniken, insbesondere Farbgebung, Verzierung, Patinierung, Bemalung und Lackierung,
+
+f) berufsbezogene Vorschriften des Umwelt-, insbesondere des Immissionsschutzes, sowie über Energie- und Rohstoffeinsparung,
+
+g) berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes;
+
+4. Gestaltung und Formgebung:
+
+a) Geschichte des Wachses, der Kerze und des Wachszieher-Handwerks,
+
+b) Stile, Symbole, Ornamentik, Heraldik und Schriftarten,
+
+c) Farbenlehre;
+
+5. Werkstoffkunde:
+
+a) Arten, Herstellung, Eigenschaften, chemische Zusammensetzung, Lagerung, Verwendung und Verarbeitung der Roh-, Werk- und Hilfsstoffe,
+
+b) Kompositionen aus verschiedenen Wachsrohstoffen,
+
+c) Gütebestimmungen;
+
+6. Kalkulation:
+
+Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren, einschließlich der Berechnungen für die Angebots- und Nachkalkulation.
 
 (2) Die Prüfung ist schriftlich und mündlich durchzuführen.
 
@@ -189,3 +231,5 @@ Die bei Inkrafttreten dieser Verordnung laufenden Prüfungsverfahren werden nach
 (2) Die auf Grund des § 122 der Handwerksordnung weiter anzuwendenden Vorschriften sind, soweit sie Gegenstände dieser Verordnung regeln, nicht mehr anzuwenden.
 
 ### Schlußformel
+
+Der Bundesminister für Wirtschaft

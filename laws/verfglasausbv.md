@@ -4,6 +4,7 @@ Glastechnik/zur Verfahrensmechanikerin Glastechnik
 **Abkürzung:** VerfGlasAusbV
 **Ausfertigungsdatum:** 2000-06-19
 **Stand:** V aufgeh. durch § 10 idF d. Art. 2 V v. 16.12.2025 I Nr. 336 mWv 1.8.2026
+**Status:** Seit 2026-08-01 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

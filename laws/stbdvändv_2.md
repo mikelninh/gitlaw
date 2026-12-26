@@ -1,6 +1,4 @@
-# Zweite Verordnung zur Änderung der Verordnung
-zur Durchführung der Vorschriften über Steuerberater,
-Steuerbevollmächtigte und Steuerberatungsgesellschaften
+# Zweite Verordnung zur Änderung der Verordnung zur Durchführung der Vorschriften über Steuerberater, Steuerbevollmächtigte und Steuerberatungsgesellschaften
 
 **Abkürzung:** StBDVÄndV 2
 **Ausfertigungsdatum:** 1996-07-25

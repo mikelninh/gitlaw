@@ -24,7 +24,19 @@
 
 2. hinterbliebene Ehegatten verstorbener ehemaliger Kriegsgefangener, sofern sie keine neue Ehe eingegangen sind;
 
-3. Personen, die als ehemalige Kriegsgefangene im Sinne dieses Gesetzes gelten (Geltungskriegsgefangene). Ehemalige Geltungskriegsgefangene sinda)Deutsche, die im ursächlichen Zusammenhang mit Ereignissen, die unmittelbar mit der Kriegsführung des Zweiten Weltkrieges zusammenhingen, von einer ausländischen Machtaa)auf engbegrenztem Raum unter dauernder Bewachung festgehalten oderbb)in ein ausländisches Staatsgebiet verschleppt wurden, undb)Deutsche, die im ursächlichen Zusammenhang mit dem Zweiten Weltkrieg im Ausland wegen ihrer Volkszugehörigkeit oder ihrer Staatsangehörigkeitaa)auf engbegrenztem Raum unter dauernder Bewachung festgehalten oderbb)aus dem Ausland in ein anderes ausländisches Staatsgebiet verschleppt wurden. Deutsche, die im ursächlichen Zusammenhang mit Ereignissen, die unmittelbar mit der Kriegsführung des Zweiten Weltkrieges zusammenhingen, von einer ausländischen Machtaa)auf engbegrenztem Raum unter dauernder Bewachung festgehalten oderbb)in ein ausländisches Staatsgebiet verschleppt wurden, und auf engbegrenztem Raum unter dauernder Bewachung festgehalten oder in ein ausländisches Staatsgebiet verschleppt wurden, und Deutsche, die im ursächlichen Zusammenhang mit dem Zweiten Weltkrieg im Ausland wegen ihrer Volkszugehörigkeit oder ihrer Staatsangehörigkeitaa)auf engbegrenztem Raum unter dauernder Bewachung festgehalten oderbb)aus dem Ausland in ein anderes ausländisches Staatsgebiet verschleppt wurden. auf engbegrenztem Raum unter dauernder Bewachung festgehalten oder aus dem Ausland in ein anderes ausländisches Staatsgebiet verschleppt wurden.
+3. Personen, die als ehemalige Kriegsgefangene im Sinne dieses Gesetzes gelten (Geltungskriegsgefangene). Ehemalige Geltungskriegsgefangene sind
+
+a) Deutsche, die im ursächlichen Zusammenhang mit Ereignissen, die unmittelbar mit der Kriegsführung des Zweiten Weltkrieges zusammenhingen, von einer ausländischen Macht
+
+aa) auf engbegrenztem Raum unter dauernder Bewachung festgehalten oder
+
+bb) in ein ausländisches Staatsgebiet verschleppt wurden, und
+
+b) Deutsche, die im ursächlichen Zusammenhang mit dem Zweiten Weltkrieg im Ausland wegen ihrer Volkszugehörigkeit oder ihrer Staatsangehörigkeit
+
+aa) auf engbegrenztem Raum unter dauernder Bewachung festgehalten oder
+
+bb) aus dem Ausland in ein anderes ausländisches Staatsgebiet verschleppt wurden.
 
 (2) Absatz 1 Nr. 3 gilt nicht für Deutsche, die entweder vor dem anrückenden Feind evakuiert wurden oder geflohen sind oder als Vertriebene in Lagern im Ausland zum Zwecke ihres Abtransportes untergebracht waren. Absatz 1 Nr. 3 gilt ferner nicht für Deutsche, die außerhalb des Geltungsbereiches des Gesetzes arbeitsverpflichtet wurden, auch wenn sie lagermäßig untergebracht waren.
 
@@ -45,6 +57,8 @@
 5. nach dem 8. Mai 1945 wegen eines Verbrechens rechtskräftig zu einer Freiheitsstrafe von mindestens einem Jahr verurteilt worden ist, das er vor dem 8. Mai 1945 in Ausübung seiner tatsächlichen oder angemaßten Befehlsbefugnis begangen hat, oder
 
 6. nach dem 8. Mai 1945 wegen Verbrechen oder Vergehen an Mitgefangenen in ausländischem Gewahrsam verurteilt worden ist.
+
+Die Verurteilung nach den Nummern 5 und 6 muß durch ein deutsches Gericht im Geltungsbereich dieses Gesetzes erfolgt sein. Solange wegen der in den Nummern 5 und 6 genannten Straftaten ein Ermittlungsverfahren schwebt, sind die Entscheidungen über Anträge auf Leistungen nach diesem Gesetz zurückzustellen. Wird ein solches Verfahren eingeleitet, nachdem eine Leistung durch Bescheid zuerkannt, aber noch nicht ausgezahlt ist, so ist die Auszahlung auszusetzen.
 
 ### § 3 — Leistungen
 

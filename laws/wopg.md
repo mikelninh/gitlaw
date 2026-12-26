@@ -2,7 +2,8 @@
 
 **Abkürzung:** WoPG
 **Ausfertigungsdatum:** 1952-03-17
-**Stand:** Neugefasst durch Bek. v. 30.10.1997 I 2678;
+**Stand:** zuletzt geändert durch Art. 27 G v. 12.12.2019 I 2451
+**Hinweis:** Neugefasst durch Bek. v. 30.10.1997 I 2678;
 
 ---
 
@@ -32,6 +33,8 @@ Unbeschränkt einkommensteuerpflichtige Personen im Sinne des § 1 Absatz 1, 2 o
 
 2. im Fall der Abtretung der Erwerber die Bausparsumme oder die auf Grund einer Beleihung empfangenen Beträge unverzüglich und unmittelbar zum Wohnungsbau für die abtretende Person oder deren Angehörige im Sinne des § 15 der Abgabenordnung verwendet.
 
+Unschädlich ist jedoch eine Verfügung ohne Verwendung zum Wohnungsbau, die frühestens sieben Jahre nach dem Vertragsabschluss erfolgt, wenn der Bausparer bei Vertragsabschluss das 25. Lebensjahr noch nicht vollendet hatte. Die Prämienbegünstigung ist in diesen Fällen auf die Berücksichtigung der in Absatz 1 Nr. 1 bezeichneten Aufwendungen der letzten sieben Sparjahre bis zu der Verfügung beschränkt. Jeder Bausparer kann nur einmal über einen vor Vollendung des 25. Lebensjahres abgeschlossenen Bausparvertrag ohne wohnungswirtschaftliche Verwendung prämienunschädlich verfügen. Unschädlich ist auch eine Verfügung ohne Verwendung zum Wohnungsbau, wenn der Bausparer oder sein von ihm nicht dauernd getrennt lebender Ehegatte nach Vertragsabschluss gestorben oder völlig erwerbsunfähig geworden ist oder der Bausparer nach Vertragsabschluss arbeitslos geworden ist und die Arbeitslosigkeit mindestens ein Jahr lang ununterbrochen bestanden hat und im Zeitpunkt der Verfügung noch besteht. Die Prämienbegünstigung ist in diesen Fällen auf die Berücksichtigung der in Absatz 1 Nr. 1 bezeichneten Aufwendungen der letzten sieben Sparjahre bis zum Eintritt des Ereignisses beschränkt. Die Vereinbarung über die Erhöhung der Bausparsumme ist als selbständiger Vertrag zu behandeln. Als Wohnungsbau im Sinne der Nummern 1 und 2 gelten auch bauliche Maßnahmen des Mieters zur Modernisierung seiner Wohnung. Dies gilt ebenfalls für den ersten Erwerb von Anteilen an Bau- und Wohnungsgenossenschaften im Sinne des Absatzes 1 Nr. 2 und den Erwerb von Rechten zur dauernden Selbstnutzung von Wohnraum in Alten-, Altenpflege- und Behinderteneinrichtungen oder -anlagen. Sofern nichts anderes bestimmt ist, setzt die Unschädlichkeit weiter voraus, dass die empfangenen Beträge nur zum Wohnungsbau in einem Mitgliedstaat der Europäischen Union oder in einem Staat eingesetzt werden, auf den das Abkommen über den Europäischen Wirtschaftsraum anwendbar ist.
+
 (3) Für vor dem 1. Januar 2009 abgeschlossene Verträge, für die bis zum 31. Dezember 2008 mindestens ein Beitrag in Höhe der Regelsparrate entrichtet wurde, ist Voraussetzung für die Prämienbegünstigung der in Absatz 1 Nr. 1 bezeichneten Aufwendungen, dass vor Ablauf von sieben Jahren seit Vertragsabschluss weder die Bausparsumme ganz oder zum Teil ausgezahlt noch geleistete Beiträge ganz oder zum Teil zurückgezahlt oder Ansprüche aus dem Bausparvertrag abgetreten oder beliehen werden. Unschädlich ist jedoch die vorzeitige Verfügung, wenn
 
 1. die Bausparsumme ausgezahlt oder die Ansprüche aus dem Vertrag beliehen werden und der Bausparer die empfangenen Beträge unverzüglich und unmittelbar zum Wohnungsbau verwendet,
@@ -41,6 +44,8 @@ Unbeschränkt einkommensteuerpflichtige Personen im Sinne des § 1 Absatz 1, 2 o
 3. der Bausparer oder sein von ihm nicht dauernd getrennt lebender Ehegatte nach Vertragsabschluss gestorben oder völlig erwerbsunfähig geworden ist oder
 
 4. der Bausparer nach Vertragsabschluss arbeitslos geworden ist und die Arbeitslosigkeit mindestens ein Jahr lang ununterbrochen bestanden hat und im Zeitpunkt der vorzeitigen Verfügung noch besteht.
+
+Absatz 2 Satz 7 bis 10 gilt sinngemäß.
 
 ### § 2a — Einkommensgrenze
 
@@ -81,6 +86,8 @@ a) der Bausparvertrag zugeteilt,
 b) die in § 2 Abs. 3 Satz 1 genannte Frist überschritten oder
 
 c) unschädlich im Sinne des § 2 Abs. 3 Satz 2 verfügt
+
+worden ist. Die Anmeldung ist nach amtlich vorgeschriebenem Vordruck (Wohnungsbauprämien-Anmeldung) bei dem für die Besteuerung der Bausparkasse nach dem Einkommen zuständigen Finanzamt (§ 20 der Abgabenordnung) abzugeben. Hierbei hat die Bausparkasse zu bestätigen, daß die Voraussetzungen für die Auszahlung des angemeldeten Prämienbetrags vorliegen. Die Wohnungsbauprämien-Anmeldung gilt als Steueranmeldung im Sinne der Abgabenordnung. Das Finanzamt veranlaßt die Auszahlung an die Bausparkasse zugunsten der Prämienberechtigten durch die zuständige Bundeskasse. Die Bausparkasse hat die erhaltenen Prämien unverzüglich dem Prämienberechtigten gutzuschreiben oder auszuzahlen.
 
 (3) Die Bausparkasse hat die für die Überprüfung des Prämienanspruchs erforderlichen Daten innerhalb von vier Monaten nach Ablauf der Antragsfrist für das Sparjahr (§ 4 Abs. 2 Satz 1) nach amtlich vorgeschriebenem Datensatz durch Datenfernübertragung an die Zentralstelle der Länder zu übermitteln. Besteht der Prämienanspruch nicht oder in anderer Höhe, so teilt die Zentralstelle dies der Bausparkasse durch einen Datensatz mit.
 
@@ -130,7 +137,7 @@ Der Bund stellt die Beträge für die Prämien den Ländern in voller Höhe geso
 
 ### § 9 — Ermächtigungen
 
-(1) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Vorschriften zur Durchführung dieses Gesetzes zu erlassen über
+(1) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Vorschriften zur Durchführung dieses Gesetzes zu erlassen über 1. (weggefallen)
 
 2. die Bestimmung der Genossenschaften, die zu den Bau- und Wohnungsgenossenschaften gehören (§ 2 Abs. 1 Nr. 2);
 
@@ -149,6 +156,8 @@ Der Bund stellt die Beträge für die Prämien den Ländern in voller Höhe geso
 a) den in § 4 Abs. 2 Satz 1 und den in § 4a Abs. 2 Satz 3 vorgeschriebenen Vordruck und
 
 b) die in § 4a Abs. 3 vorgeschriebenen Datensätze
+
+zu bestimmen.
 
 ### § 10 — Schlußvorschriften
 

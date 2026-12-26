@@ -2,7 +2,7 @@
 
 **Abkürzung:** GeflPestSchV
 **Ausfertigungsdatum:** 2007-10-18
-**Stand:** Neugefasst durch Bek. v. 15.10.2018 I 1665, 2664
+**Hinweis:** Neugefasst durch Bek. v. 15.10.2018 I 1665, 2664
 
 ---
 
@@ -16,11 +16,27 @@
 
 (1) Im Sinne dieser Verordnung liegen vor:
 
-1. Geflügelpest, wenn a)hochpathogenes aviäres Influenza-A-Virus der Subtypen H5 oder H7, das für multiple basische Aminosäuren im Spaltbereich des Hämagglutininmoleküls kodiert, durch Virus-, Antigen- oder Genomnachweis (virologische Untersuchung) oderb)andere als in Buchstabe a genannte Influenzaviren mit einem intravenösen Pathogenitätsindex von mehr als 1,2 in sechs Wochen alten Hühnern durch virologische Untersuchung hochpathogenes aviäres Influenza-A-Virus der Subtypen H5 oder H7, das für multiple basische Aminosäuren im Spaltbereich des Hämagglutininmoleküls kodiert, durch Virus-, Antigen- oder Genomnachweis (virologische Untersuchung) oder andere als in Buchstabe a genannte Influenzaviren mit einem intravenösen Pathogenitätsindex von mehr als 1,2 in sechs Wochen alten Hühnern durch virologische Untersuchung (hochpathogenes aviäres Influenzavirus) bei einem gehaltenen Vogel oder hochpathogenes aviäres Influenza-A-Virus der Subtypen H5 oder H7, das für multiple basische Aminosäuren im Spaltbereich des Hämagglutininmoleküls kodiert, bei einem Wildvogel durch eine virologische Untersuchung nachgewiesen worden ist;
+1. Geflügelpest, wenn
 
-2. Verdacht auf Geflügelpest, wenn a)das Ergebnis der virologischen, serologischen, pathologisch-anatomischen oder klinischen Untersuchung unter Berücksichtigung der epidemiologischen Erkenntnisse den Ausbruch der Geflügelpest bei einem gehaltenen Vogel befürchten lässt oderb)aviäres Influenza-A-Virus der Subtypen H5 oder H7 durch virologische Untersuchung bei einem Wildvogel nachgewiesen worden ist; das Ergebnis der virologischen, serologischen, pathologisch-anatomischen oder klinischen Untersuchung unter Berücksichtigung der epidemiologischen Erkenntnisse den Ausbruch der Geflügelpest bei einem gehaltenen Vogel befürchten lässt oder aviäres Influenza-A-Virus der Subtypen H5 oder H7 durch virologische Untersuchung bei einem Wildvogel nachgewiesen worden ist;
+a) hochpathogenes aviäres Influenza-A-Virus der Subtypen H5 oder H7, das für multiple basische Aminosäuren im Spaltbereich des Hämagglutininmoleküls kodiert, durch Virus-, Antigen- oder Genomnachweis (virologische Untersuchung) oder
 
-3. niedrigpathogene aviäre Influenza, wenn durch virologische Untersuchung a)aviäres Influenza-A-Virus der Subtypen H5 oder H7 mit einem intravenösen Pathogenitätsindex von weniger als 1,2 in sechs Wochen alten Hühnern oderb)aviäres Influenza-A-Virus der Subtypen H5 oder H7, das nicht für multiple basische Aminosäuren im Spaltbereich des Hämagglutininmoleküls kodiert, aviäres Influenza-A-Virus der Subtypen H5 oder H7 mit einem intravenösen Pathogenitätsindex von weniger als 1,2 in sechs Wochen alten Hühnern oder aviäres Influenza-A-Virus der Subtypen H5 oder H7, das nicht für multiple basische Aminosäuren im Spaltbereich des Hämagglutininmoleküls kodiert, (niedrigpathogenes aviäres Influenzavirus) bei einem gehaltenen Vogel nachgewiesen worden ist.
+b) andere als in Buchstabe a genannte Influenzaviren mit einem intravenösen Pathogenitätsindex von mehr als 1,2 in sechs Wochen alten Hühnern durch virologische Untersuchung
+
+(hochpathogenes aviäres Influenzavirus) bei einem gehaltenen Vogel oder hochpathogenes aviäres Influenza-A-Virus der Subtypen H5 oder H7, das für multiple basische Aminosäuren im Spaltbereich des Hämagglutininmoleküls kodiert, bei einem Wildvogel durch eine virologische Untersuchung nachgewiesen worden ist;
+
+2. Verdacht auf Geflügelpest, wenn
+
+a) das Ergebnis der virologischen, serologischen, pathologisch-anatomischen oder klinischen Untersuchung unter Berücksichtigung der epidemiologischen Erkenntnisse den Ausbruch der Geflügelpest bei einem gehaltenen Vogel befürchten lässt oder
+
+b) aviäres Influenza-A-Virus der Subtypen H5 oder H7 durch virologische Untersuchung bei einem Wildvogel nachgewiesen worden ist;
+
+3. niedrigpathogene aviäre Influenza, wenn durch virologische Untersuchung
+
+a) aviäres Influenza-A-Virus der Subtypen H5 oder H7 mit einem intravenösen Pathogenitätsindex von weniger als 1,2 in sechs Wochen alten Hühnern oder
+
+b) aviäres Influenza-A-Virus der Subtypen H5 oder H7, das nicht für multiple basische Aminosäuren im Spaltbereich des Hämagglutininmoleküls kodiert,
+
+(niedrigpathogenes aviäres Influenzavirus) bei einem gehaltenen Vogel nachgewiesen worden ist.
 
 (2) Im Sinne dieser Verordnung sind:
 
@@ -38,11 +54,17 @@
 
 7. Wildvogel: ein freilebender Vogel der Ordnungen Hühnervögel, Gänsevögel, Greifvögel, Eulen, Regenpfeiferartige, Lappentaucherartige oder Schreitvögel sowie ein zu wissenschaftlichen Zwecken gehaltener Vogel dieser Ordnungen;
 
-8. Impfung: Schutzimpfung oder Notimpfung;
+8. Impfung:
 
-9. Schutzimpfung: eine vorbeugende Impfung gehaltener Vögel zur Verminderung klinischer Erscheinungen oder der Virusausscheidung für den Fall der Ansteckung mit dem hochpathogenen oder dem niedrigpathogenen aviären Influenzavirus;
+Schutzimpfung oder Notimpfung;
 
-10. Notimpfung: eine Impfung gehaltener Vögel nach dem Ausbruch der Geflügelpest zur Verhinderung der Verschleppung des hochpathogenen aviären Influenzavirus in einen Bestand oder eine sonstige Vogelhaltung oder innerhalb eines bestimmten Gebiets.
+9. Schutzimpfung:
+
+eine vorbeugende Impfung gehaltener Vögel zur Verminderung klinischer Erscheinungen oder der Virusausscheidung für den Fall der Ansteckung mit dem hochpathogenen oder dem niedrigpathogenen aviären Influenzavirus;
+
+10. Notimpfung:
+
+eine Impfung gehaltener Vögel nach dem Ausbruch der Geflügelpest zur Verhinderung der Verschleppung des hochpathogenen aviären Influenzavirus in einen Bestand oder eine sonstige Vogelhaltung oder innerhalb eines bestimmten Gebiets.
 
 ## Unterabschnitt 1: Allgemeine Schutzmaßregeln
 
@@ -60,7 +82,15 @@
 
 4. für den Fall, dass mehr als 1 000 Stück Geflügel gehalten werden, je Werktag zusätzlich die Gesamtzahl der gelegten Eier jedes Bestandes,
 
-5. im Falle der Abgabe von Geflügel auf einer Geflügelausstellung oder einer Veranstaltung ähnlicher Art zusätzlich a)die Anzahl undb)die Kennzeichnung die Anzahl und die Kennzeichnung des Geflügels.
+5. im Falle der Abgabe von Geflügel auf einer Geflügelausstellung oder einer Veranstaltung ähnlicher Art zusätzlich
+
+a) die Anzahl und
+
+b) die Kennzeichnung
+
+des Geflügels.
+
+Werden in Gefangenschaft gehaltene Vögel anderer Arten zu Erwerbszwecken gehalten, gelten die Sätze 1 und 2 Nummer 1 bis 3 und 5 Buchstabe a entsprechend.
 
 (3) Jede Person, die gewerbsmäßig im Rahmen der Ein- oder Ausstallung von Geflügel tätig ist, hat den Namen und die Anschrift des jeweiligen Betriebes, in dem sie tätig geworden ist, die Art der Tätigkeit, den Zeitpunkt der Tätigkeit und die Art des Geflügels, auf die sich die Tätigkeit bezogen hat, aufzuzeichnen. Die Aufzeichnungen müssen fest miteinander verbunden, chronologisch aufgebaut und mit fortlaufenden Seitenzahlen versehen sein. Sie können statt in verbundener Form auch elektronisch geführt werden. Die Aufzeichnungen sind unverzüglich nach der Ausführung der aufzeichnungspflichtigen Tätigkeit in dauerhafter Weise vorzunehmen.
 
@@ -84,11 +114,15 @@ Wer Geflügel hält, hat sicherzustellen, dass
 
 2. mehr als 2 vom Hundert der Tiere bei einer Größe des Bestandes oder des räumlich abgegrenzten Teils des Bestandes von mehr als 100 Tieren
 
+auf oder kommt es zu einer Abnahme der üblichen Legeleistung oder der durchschnittlichen Gewichtszunahme von jeweils mehr als 5 vom Hundert, so hat der Tierhalter, vorbehaltlich des Absatzes 2, unverzüglich durch einen Tierarzt das Vorliegen einer Infektion mit dem hochpathogenen oder niedrigpathogenen aviären Influenzavirus durch geeignete Untersuchungen ausschließen zu lassen.
+
 (2) Treten in einem Bestand oder einem räumlich abgegrenzten Teil eines Bestandes, in dem ausschließlich Enten und Gänse gehalten werden, über einen Zeitraum von mehr als vier Tagen
 
 1. Verluste von mehr als der dreifachen üblichen Sterblichkeit der Tiere des Bestandes oder des räumlich abgegrenzten Teils des Bestandes oder
 
 2. eine Abnahme der üblichen Gewichtszunahme oder Legeleistung von mehr als 5 vom Hundert
+
+ein, so hat der Tierhalter unverzüglich durch einen Tierarzt das Vorliegen einer Infektion mit dem hochpathogenen oder niedrigpathogenen aviären Influenzavirus durch geeignete Untersuchungen ausschließen zu lassen.
 
 ### § 5 — Schutzkleidung
 
@@ -96,7 +130,7 @@ Der Tierhalter hat sicherzustellen, dass jede Person, die Geflügel impft oder g
 
 ### § 6 — Weitere allgemeine Schutzmaßregeln
 
-(1) Werden in einem Geflügelbestand mehr als
+(1) Werden in einem Geflügelbestand mehr als 1 000 Stück Geflügel gehalten, so hat der Tierhalter sicherzustellen, dass
 
 1. die Ein- und Ausgänge zu den Ställen oder die sonstigen Standorte des Geflügels gegen unbefugten Zutritt oder unbefugtes Befahren gesichert sind,
 
@@ -108,7 +142,13 @@ Der Tierhalter hat sicherzustellen, dass jede Person, die Geflügel impft oder g
 
 5. betriebseigene Fahrzeuge abweichend von § 17 Absatz 1 Satz 1 und 2 der Viehverkehrsverordnung unmittelbar nach Abschluss eines Geflügeltransports auf einem befestigten Platz gereinigt und desinfiziert werden,
 
-6. Fahrzeuge, Maschinen und sonstige Gerätschaften, die in der Geflügelhaltung eingesetzt und a)in mehreren Ställen oderb)von mehreren Betrieben gemeinsambenutzt werden, jeweils vor der Benutzung in einem anderen Stall oder, in den Fällen des Buchstaben b, im abgebenden Betrieb vor der Abgabe gereinigt und desinfiziert werden, in mehreren Ställen oder von mehreren Betrieben gemeinsam
+6. Fahrzeuge, Maschinen und sonstige Gerätschaften, die in der Geflügelhaltung eingesetzt und
+
+a) in mehreren Ställen oder
+
+b) von mehreren Betrieben gemeinsam
+
+benutzt werden, jeweils vor der Benutzung in einem anderen Stall oder, in den Fällen des Buchstaben b, im abgebenden Betrieb vor der Abgabe gereinigt und desinfiziert werden,
 
 7. eine ordnungsgemäße Schadnagerbekämpfung durchgeführt wird und hierüber Aufzeichnungen gemacht werden,
 
@@ -128,6 +168,12 @@ Der Tierhalter hat sicherzustellen, dass jede Person, die Geflügel impft oder g
 
 2. die Örtlichkeit, an der die jeweilige Veranstaltung abgehalten wird, nach dem Ende der jeweiligen Veranstaltung nach näherer Anweisung der zuständigen Behörde gereinigt und desinfiziert wird, es sei denn, die jeweilige Veranstaltung findet in geschlossenen Räumen statt.
 
+Für den Veranstalter einer Geflügelausstellung, eines Geflügelmarktes oder einer Veranstaltung ähnlicher Art gilt § 3 entsprechend. Auf Verlangen hat der Halter des auf einer Veranstaltung nach Satz 1 aufgestellten Geflügels der zuständigen Behörde die Registriernummer nach § 26 Absatz 2 der Viehverkehrsverordnung mitzuteilen. Die Sätze 1 und 2 gelten nicht für eine Geflügelausstellung, einen Geflügelmarkt oder eine Veranstaltung ähnlicher Art, soweit die aufgestellten Vögel vor der jeweiligen Veranstaltung in Beständen gehalten worden sind, die
+
+1. in dem Kreis oder in der kreisfreien Stadt (Kreis) gelegen sind, in dem die jeweilige Veranstaltung stattfindet, oder
+
+2. in einem Kreis gelegen ist, der an einen Kreis im Sinne der Nummer 1 angrenzt.
+
 (2) Enten und Gänse dürfen auf einem Geflügelmarkt oder einer Veranstaltung ähnlicher Art nur aufgestellt werden, soweit längstens sieben Tage vor der jeweiligen Veranstaltung Proben von 60 Tieren des jeweiligen Bestands in einer von der zuständigen Behörde bestimmten Untersuchungseinrichtung virologisch mit negativem Ergebnis auf hochpathogenes aviäres Influenzavirus untersucht worden sind. Die Proben sind mittels eines kombinierten Rachen- und Kloakentupfers zu entnehmen. Werden weniger als 60 Enten und Gänse gehalten, sind die jeweils vorhandenen Tiere zu untersuchen. Anstelle der Untersuchung nach Satz 1 kann der Tierhalter Enten und Gänse zusammen mit Hühnern oder Puten halten, soweit die Hühner oder Puten dazu dienen, die Einschleppung oder Verschleppung der Geflügelpest in den Bestand frühzeitig zu erkennen. In diesem Fall muss die in der Anlage 2 in Spalte 2 vorgesehene Anzahl von Hühnern oder Puten gehalten werden. Ferner hat der Tierhalter in den Fällen des Satzes 4 jedes verendete Stück Geflügel in einer von der zuständigen Behörde bestimmten Untersuchungseinrichtung unverzüglich auf hochpathogenes aviäres Influenzavirus virologisch untersuchen zu lassen.
 
 (3) In den Fällen des Absatzes 2 Satz 4 hat der Tierhalter der zuständigen Behörde die gemeinsame Haltung von Enten und Gänsen mit Hühnern und Puten unverzüglich anzuzeigen. Die zuständige Behörde hat dem Tierhalter über die Anzeige eine Bestätigung auszustellen.
@@ -136,9 +182,17 @@ Der Tierhalter hat sicherzustellen, dass jede Person, die Geflügel impft oder g
 
 (5) Die zuständige Behörde kann für
 
-1. Geflügelausstellungen, Geflügelmärkte und Veranstaltungen ähnlicher Art anordnen, dass a)die jeweilige Veranstaltung in geschlossenen Räumen durchgeführt wird,b)die auf der jeweiligen Veranstaltung aufgestellten, anderen gehaltenen Vögel als Enten und Gänse auf hochpathogenes aviäres Influenzavirus virologisch untersucht werden,c)in den Fällen des Absatzes 1 Satz 4 die auf der jeweiligen Veranstaltung aufgestellten gehaltenen Vögel vor der jeweiligen Veranstaltung klinisch tierärztlich untersucht werden, die jeweilige Veranstaltung in geschlossenen Räumen durchgeführt wird, die auf der jeweiligen Veranstaltung aufgestellten, anderen gehaltenen Vögel als Enten und Gänse auf hochpathogenes aviäres Influenzavirus virologisch untersucht werden, in den Fällen des Absatzes 1 Satz 4 die auf der jeweiligen Veranstaltung aufgestellten gehaltenen Vögel vor der jeweiligen Veranstaltung klinisch tierärztlich untersucht werden,
+1. Geflügelausstellungen, Geflügelmärkte und Veranstaltungen ähnlicher Art anordnen, dass
+
+a) die jeweilige Veranstaltung in geschlossenen Räumen durchgeführt wird,
+
+b) die auf der jeweiligen Veranstaltung aufgestellten, anderen gehaltenen Vögel als Enten und Gänse auf hochpathogenes aviäres Influenzavirus virologisch untersucht werden,
+
+c) in den Fällen des Absatzes 1 Satz 4 die auf der jeweiligen Veranstaltung aufgestellten gehaltenen Vögel vor der jeweiligen Veranstaltung klinisch tierärztlich untersucht werden,
 
 2. Enten und Gänse, die auf einer Geflügelausstellung aufgestellt werden sollen, eine Untersuchung auf hochpathogenes aviäres Influenzavirus anordnen,
+
+soweit dies aus Gründen der Tierseuchenbekämpfung erforderlich ist. In den Fällen des Satzes 1 Nummer 1 Buchstabe b und Nummer 2 gilt Absatz 2 Satz 2 entsprechend.
 
 (5a) Die zuständige Behörde kann Ausnahmen von Absatz 1 Satz 1 und 2 für in Gefangenschaft gehaltene Vögel anderer Arten genehmigen, soweit auf der Ausstellung, dem Markt oder der Veranstaltung ähnlicher Art kein Geflügel aufgestellt wird und sonstige Belange der Tierseuchenbekämpfung nicht entgegenstehen.
 
@@ -160,11 +214,45 @@ Der Tierhalter hat sicherzustellen, dass jede Person, die Geflügel impft oder g
 
 2. zur Arterhaltung oder zur Erhaltung seltener Rassen nach Anlage 1
 
+gehalten werden.
+
 (4) Vor der Entscheidung über die Genehmigung nach Absatz 3 übermittelt die zuständige Behörde dem Bundesministerium für Ernährung und Landwirtschaft (Bundesministerium) zum Zweck der Weiterleitung an die Kommission einen Impfplan, der folgende Angaben enthalten muss:
 
-1. im Falle einer Genehmigung nach Absatz 3 Nummer 1 a)Anschrift, Registriernummer nach § 26 Absatz 2 der Viehverkehrsverordnung und Standort des zoologischen Gartens oder der ähnlichen Einrichtung, in dem oder in der die Schutzimpfung durchgeführt werden soll,b)Anzahl und Art der zu impfenden Vögel,c)vorgesehene Kennzeichen, die die Vögel als geimpft ausweisen,d)Impfstoff und Impfschema der Schutzimpfung,e)Zeitplan für die Schutzimpfung,f)Gründe für die Schutzimpfung; Anschrift, Registriernummer nach § 26 Absatz 2 der Viehverkehrsverordnung und Standort des zoologischen Gartens oder der ähnlichen Einrichtung, in dem oder in der die Schutzimpfung durchgeführt werden soll, Anzahl und Art der zu impfenden Vögel, vorgesehene Kennzeichen, die die Vögel als geimpft ausweisen, Impfstoff und Impfschema der Schutzimpfung, Zeitplan für die Schutzimpfung, Gründe für die Schutzimpfung;
+1. im Falle einer Genehmigung nach Absatz 3 Nummer 1
 
-2. im Falle einer Genehmigung nach Absatz 3 Nummer 2 a)Darstellung des Gebiets, in dem die Schutzimpfung durchgeführt werden soll,b)Anzahl aller Bestände in dem Gebiet nach Buchstabe a,c)Anschrift, Registriernummer nach § 26 Absatz 2 der Viehverkehrsverordnung und Standort der Bestände, in denen die Schutzimpfung durchgeführt werden soll,d)Anzahl und Art der zu impfenden Vögel,e)vorgesehene Kennzeichen, die die Vögel als geimpft ausweisen,f)Impfstoff und Impfschema der Schutzimpfung,g)Zeitplan für die Schutzimpfung,h)vorgesehene Aufzeichnungen zur Durchführung der Schutzimpfung,i)Angaben zu den vorgesehenen Untersuchungen sowie den vorgesehenen Verbringungen von Vögeln nach der Durchführung der Schutzimpfung,j)Gründe für die Schutzimpfung. Darstellung des Gebiets, in dem die Schutzimpfung durchgeführt werden soll, Anzahl aller Bestände in dem Gebiet nach Buchstabe a, Anschrift, Registriernummer nach § 26 Absatz 2 der Viehverkehrsverordnung und Standort der Bestände, in denen die Schutzimpfung durchgeführt werden soll, Anzahl und Art der zu impfenden Vögel, vorgesehene Kennzeichen, die die Vögel als geimpft ausweisen, Impfstoff und Impfschema der Schutzimpfung, Zeitplan für die Schutzimpfung, vorgesehene Aufzeichnungen zur Durchführung der Schutzimpfung, Angaben zu den vorgesehenen Untersuchungen sowie den vorgesehenen Verbringungen von Vögeln nach der Durchführung der Schutzimpfung, Gründe für die Schutzimpfung.
+a) Anschrift, Registriernummer nach § 26 Absatz 2 der Viehverkehrsverordnung und Standort des zoologischen Gartens oder der ähnlichen Einrichtung, in dem oder in der die Schutzimpfung durchgeführt werden soll,
+
+b) Anzahl und Art der zu impfenden Vögel,
+
+c) vorgesehene Kennzeichen, die die Vögel als geimpft ausweisen,
+
+d) Impfstoff und Impfschema der Schutzimpfung,
+
+e) Zeitplan für die Schutzimpfung,
+
+f) Gründe für die Schutzimpfung;
+
+2. im Falle einer Genehmigung nach Absatz 3 Nummer 2
+
+a) Darstellung des Gebiets, in dem die Schutzimpfung durchgeführt werden soll,
+
+b) Anzahl aller Bestände in dem Gebiet nach Buchstabe a,
+
+c) Anschrift, Registriernummer nach § 26 Absatz 2 der Viehverkehrsverordnung und Standort der Bestände, in denen die Schutzimpfung durchgeführt werden soll,
+
+d) Anzahl und Art der zu impfenden Vögel,
+
+e) vorgesehene Kennzeichen, die die Vögel als geimpft ausweisen,
+
+f) Impfstoff und Impfschema der Schutzimpfung,
+
+g) Zeitplan für die Schutzimpfung,
+
+h) vorgesehene Aufzeichnungen zur Durchführung der Schutzimpfung,
+
+i) Angaben zu den vorgesehenen Untersuchungen sowie den vorgesehenen Verbringungen von Vögeln nach der Durchführung der Schutzimpfung,
+
+j) Gründe für die Schutzimpfung.
 
 ### § 9 — Durchführung der Schutzimpfung
 
@@ -174,11 +262,15 @@ Der Tierhalter hat sicherzustellen, dass jede Person, die Geflügel impft oder g
 
 2. im Falle des § 8 Absatz 3 Nummer 2, alle Vögel der jeweiligen Haltung geimpft werden.
 
+Die Schutzimpfung darf nur mit einem Impfstoff durchgeführt werden, der es ermöglicht, geimpfte und infizierte Vögel von geimpften und nicht infizierten Vögeln zu unterscheiden.
+
 (2) Der Inhaber einer Genehmigung hat unverzüglich nach Durchführung der Schutzimpfung
 
 1. die Vögel, die geimpft worden sind, deutlich zu kennzeichnen und
 
 2. über die Schutzimpfungen Aufzeichnungen zu machen.
+
+Die Aufzeichnungen nach Satz 1 Nummer 2 sind mindestens fünf Jahre lang aufzubewahren und der zuständigen Behörde auf Verlangen vorzulegen. Die Frist beginnt mit dem Ablauf des letzten Tages des Kalendermonats, in dem die Schutzimpfung beendet worden ist.
 
 ### § 10 — Untersuchungen im Falle der Schutzimpfung
 
@@ -204,13 +296,23 @@ Der Tierhalter hat sicherzustellen, dass jede Person, die Geflügel impft oder g
 
 2. dürfen Vögel, die zur Arterhaltung oder zur Erhaltung seltener Rassen nach Anlage 1 gehalten werden, nicht aus dem Bestand verbracht werden.
 
+Die zuständige Behörde kann Ausnahmen von Satz 1 Nummer 2 genehmigen für das Verbringen von Vögeln in einen anderen Bestand, soweit die Vögel längstens drei Tage vor dem Verbringen virologisch mit negativem Ergebnis auf hochpathogenes oder niedrigpathogenes aviäres Influenzavirus untersucht worden sind. § 10 Absatz 1 Satz 2 gilt entsprechend.
+
 (2) Das Aufstellen geimpfter Vögel auf einer Geflügelausstellung, einem Geflügelmarkt oder einer Veranstaltung ähnlicher Art ist verboten. Die zuständige Behörde kann nach Ablauf einer Frist von 30 Tagen nach Beendigung der Untersuchungen nach § 10 Absatz 2 Nummer 3 Ausnahmen von Satz 1 genehmigen, soweit sichergestellt ist, dass
 
-1. das geimpfte Geflügel a)längstens drei Tage vor der jeweiligen Veranstaltung virologisch,b)vor der jeweiligen Veranstaltung klinisch tierärztlich längstens drei Tage vor der jeweiligen Veranstaltung virologisch, vor der jeweiligen Veranstaltung klinisch tierärztlich mit negativem Ergebnis auf hochpathogenes oder niedrigpathogenes aviäres Influenzavirus untersucht worden ist,
+1. das geimpfte Geflügel
+
+a) längstens drei Tage vor der jeweiligen Veranstaltung virologisch,
+
+b) vor der jeweiligen Veranstaltung klinisch tierärztlich
+
+mit negativem Ergebnis auf hochpathogenes oder niedrigpathogenes aviäres Influenzavirus untersucht worden ist,
 
 2. die jeweilige Veranstaltung in geschlossenen Räumen durchgeführt wird und
 
 3. das geimpfte Geflügel getrennt von nicht geimpftem Geflügel gehalten wird.
+
+Die virologische Untersuchung nach Satz 2 Nummer 1 Buchstabe a ist dem Veranstalter vom Tierhalter durch die Vorlage des Untersuchungsbefundes nachzuweisen. Der Untersuchungsbefund ist der zuständigen Behörde auf Verlangen vorzulegen.
 
 ### § 12 — Maßregeln bei Feststellung von Geflügelpest oder niedrigpathogener aviärer Influenza bei geimpften Vögeln
 
@@ -219,6 +321,8 @@ Wird nach einer virologischen Untersuchung nach § 10 Absatz 1 Satz 1 oder Absat
 1. hochpathogenes aviäres Influenzavirus oder
 
 2. niedrigpathogenes aviäres Influenzavirus der Subtypen H5 oder H7
+
+amtlich festgestellt, finden im Falle der Nummer 1 die Maßregeln nach den §§ 18 bis 33 sowie § 35 und im Falle der Nummer 2 die Maßregeln nach den §§ 46 bis 51 Anwendung.
 
 ## Unterabschnitt 2: Aufstallung, Anordnungen
 
@@ -230,6 +334,8 @@ Wird nach einer virologischen Untersuchung nach § 10 Absatz 1 Satz 1 oder Absat
 
 2. unter einer Vorrichtung, die aus einer überstehenden, nach oben gegen Einträge gesicherten dichten Abdeckung und mit einer gegen das Eindringen von Wildvögeln gesicherten Seitenbegrenzung bestehen muss (Schutzvorrichtung),
 
+an, soweit dies auf der Grundlage einer Risikobewertung nach Maßgabe des Absatzes 2 zur Vermeidung der Einschleppung oder Verschleppung der Geflügelpest durch Wildvögel erforderlich ist. Dabei kann sie für bestimmte Haltungen oder Örtlichkeiten Ausnahmen vorsehen, soweit Belange der Tierseuchenbekämpfung nicht entgegenstehen und sichergestellt ist, dass der Kontakt zu Wildvögeln auf andere Weise weitestgehend vermieden wird. Netze oder Gitter dürfen zur Vermeidung des Kontaktes zu Wildvögeln nur genutzt werden, wenn sie als Abdeckung nach oben eine Maschenweite von nicht mehr als 25 mm aufweisen.
+
 (2) Der Risikobewertung nach Absatz 1 sind zu Grunde zu legen:
 
 1. die örtlichen Gegebenheiten einschließlich der Nähe des Bestands zu einem Gebiet, in dem sich wildlebende Wat- und Wasservögel sammeln, insbesondere einem Feuchtbiotop, einem See, einem Fluss oder einem Küstengewässer, an dem die genannten Vögel rasten oder brüten,
@@ -240,13 +346,21 @@ Wird nach einer virologischen Untersuchung nach § 10 Absatz 1 Satz 1 oder Absat
 
 3. der Verdacht auf Geflügelpest oder der Ausbruch der Geflügelpest in einem Kreis, der an einen Kreis angrenzt, in dem eine Anordnung nach Absatz 1 getroffen werden soll.
 
+Zu berücksichtigen ist ferner, soweit vorhanden, eine Risikobewertung des Friedrich-Loeffler-Institutes. Der Risikobewertung können weitere Tatsachen zu Grunde gelegt werden, soweit dies für eine hinreichende Abschätzung der Gefährdungslage erforderlich ist.
+
 (3) Die zuständige Behörde kann Ausnahmen von Absatz 1 Satz 1 genehmigen, soweit
 
-1. eine Aufstallung a)wegen der bestehenden Haltungsverhältnisse nicht möglich ist oderb)eine artgerechte Haltung erheblich beeinträchtigt, wegen der bestehenden Haltungsverhältnisse nicht möglich ist oder eine artgerechte Haltung erheblich beeinträchtigt,
+1. eine Aufstallung
+
+a) wegen der bestehenden Haltungsverhältnisse nicht möglich ist oder
+
+b) eine artgerechte Haltung erheblich beeinträchtigt,
 
 2. sichergestellt ist, dass der Kontakt zu Wildvögeln auf andere Weise weitestgehend vermieden wird, und
 
 3. sonstige Belange der Tierseuchenbekämpfung nicht entgegenstehen.
+
+Absatz 1 Satz 3 gilt entsprechend.
 
 (4) Ist eine Ausnahme nach Absatz 1 Satz 2 oder eine Genehmigung nach Absatz 3 erteilt worden, sind Enten, Gänse und Laufvögel räumlich getrennt von sonstigem Geflügel zu halten. In diesem Fall hat der Halter von Enten, Gänsen und Laufvögeln sicherzustellen, dass die Tiere vierteljährlich virologisch auf hochpathogenes aviäres Influenzavirus untersucht werden. Anstelle der Untersuchung nach Satz 2 kann der Tierhalter Enten, Gänse und Laufvögel abweichend von Satz 1 nach Maßgabe der Sätze 4 und 5 zusammen mit Hühnern oder Puten halten, soweit die Hühner oder Puten dazu dienen, die Einschleppung oder Verschleppung der Geflügelpest in den Bestand frühzeitig zu erkennen. In diesem Fall muss die in der Anlage 2 in Spalte 2 vorgesehene Anzahl von Hühnern oder Puten gehalten werden. Ferner hat der Tierhalter in den Fällen des Satzes 3
 
@@ -260,6 +374,14 @@ Wird nach einer virologischen Untersuchung nach § 10 Absatz 1 Satz 1 oder Absat
 
 2. im Fall von Laufvögeln an 60 Proben je Bestand
 
+in einer von der zuständigen Behörde bestimmten Untersuchungseinrichtung durchzuführen. Werden weniger als 60 Enten, Gänse oder Laufvögel gehalten, sind im Fall von Enten und Gänsen die jeweils vorhandenen Tiere, im Fall von Laufvögeln eine der Zahl der Tiere im Bestand entsprechende Anzahl von Proben zu untersuchen. Die Proben sind
+
+1. im Fall von Enten und Gänsen mittels eines kombinierten Rachen- und Kloakentupfers,
+
+2. im Fall von Laufvögeln mittels Kloakentupfer oder gleichmäßig über die Haltung verteilter frischer Kotproben
+
+zu entnehmen.
+
 (6) Der Tierhalter hat der zuständigen Behörde das Ergebnis einer virologischen Untersuchung nach Absatz 4 Satz 2 oder 5 Nummer 1 unverzüglich mitzuteilen. Ferner hat er das Ergebnis der Untersuchung mindestens ein Jahr lang aufzubewahren. Die Frist beginnt mit dem Ablauf des Kalendermonats, in dem ihm das Ergebnis der Untersuchung schriftlich mitgeteilt worden ist.
 
 (7) Die zuständige Behörde kann anordnen, dass
@@ -268,17 +390,31 @@ Wird nach einer virologischen Untersuchung nach § 10 Absatz 1 Satz 1 oder Absat
 
 2. in den Fällen des Absatzes 4 Satz 3 das Geflügel auf das hochpathogene aviäre Influenzavirus virologisch untersucht werden muss,
 
+soweit dies zur Erkennung der Einschleppung oder Verschleppung der Geflügelpest erforderlich ist.
+
 (8) Für die gemeinsame Haltung von Enten, Gänsen und Laufvögeln mit Hühnern und Puten nach Absatz 4 Satz 3 gilt § 7 Absatz 3 entsprechend.
 
 ### § 14 — Weitere Anordnungen
 
 (1) Die zuständige Behörde kann, soweit dies aus Gründen der Tierseuchenbekämpfung erforderlich ist, anordnen, dass
 
-1. ein Geflügelhalter a)das von ihm gehaltene Geflügel serologisch auf Antikörper gegen aviäres Influenzavirus oder virologisch auf hochpathogenes oder niedrigpathogenes aviäres Influenzavirus untersuchen lassen muss und der zuständigen Behörde das Ergebnis der Untersuchung mitzuteilen hat,b)von ihm gehaltene Katzen und Schweine untersuchen lassen muss, das von ihm gehaltene Geflügel serologisch auf Antikörper gegen aviäres Influenzavirus oder virologisch auf hochpathogenes oder niedrigpathogenes aviäres Influenzavirus untersuchen lassen muss und der zuständigen Behörde das Ergebnis der Untersuchung mitzuteilen hat, von ihm gehaltene Katzen und Schweine untersuchen lassen muss,
+1. ein Geflügelhalter
+
+a) das von ihm gehaltene Geflügel serologisch auf Antikörper gegen aviäres Influenzavirus oder virologisch auf hochpathogenes oder niedrigpathogenes aviäres Influenzavirus untersuchen lassen muss und der zuständigen Behörde das Ergebnis der Untersuchung mitzuteilen hat,
+
+b) von ihm gehaltene Katzen und Schweine untersuchen lassen muss,
 
 2. gehaltene Vögel eines bestimmten Gebietes serologisch auf Antikörper gegen aviäres Influenzavirus oder virologisch auf hochpathogenes oder niedrigpathogenes aviäres Influenzavirus zu untersuchen sind,
 
-3. gehaltene Vögel, die in einen Bestand eingestellt werden sollen, a)klinisch, virologisch oder serologisch zu untersuchen,b)abzusondern oderc)behördlich zu beobachten klinisch, virologisch oder serologisch zu untersuchen, abzusondern oder behördlich zu beobachten sind, soweit Regelungen dieser Verordnung oder Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union nicht entgegenstehen.
+3. gehaltene Vögel, die in einen Bestand eingestellt werden sollen,
+
+a) klinisch, virologisch oder serologisch zu untersuchen,
+
+b) abzusondern oder
+
+c) behördlich zu beobachten
+
+sind, soweit Regelungen dieser Verordnung oder Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union nicht entgegenstehen.
 
 (2) Der Tierhalter hat der zuständigen Behörde unverzüglich jeden Nachweis des hochpathogenen oder niedrigpathogenen aviären Influenzavirus mitzuteilen. Ferner hat er die Ergebnisse der Untersuchungen nach Absatz 1 mindestens ein Jahr lang aufzubewahren und der zuständigen Behörde auf Verlangen vorzulegen. Die Frist beginnt mit dem Ablauf des letzten Tages des Kalendermonats, in dem ihm die Ergebnisse der Untersuchungen schriftlich mitgeteilt worden sind.
 
@@ -289,6 +425,8 @@ Wird nach einer virologischen Untersuchung nach § 10 Absatz 1 Satz 1 oder Absat
 1. klinisch tierärztlich oder,
 
 2. im Fall von Enten und Gänsen, virologisch
+
+nach näherer Anweisung der zuständigen Behörde mit negativem Ergebnis auf hochpathogenes oder niedrigpathogenes aviäres Influenzavirus untersucht worden ist. Im Fall von Enten und Gänsen gilt § 13 Absatz 5 Satz 1 Nummer 1, Satz 2 und 3 Nummer 1 entsprechend. Derjenige, der das Geflügel abgibt, hat eine tierärztliche Bescheinigung über das Ergebnis der Untersuchung nach Satz 1 mitzuführen. Die Bescheinigung ist der zuständigen Behörde auf Verlangen vorzulegen. Die Bescheinigung nach Satz 3 ist mindestens ein Jahr aufzubewahren. Die Frist beginnt mit dem Ablauf des letzten Tages des Kalendermonats, an dem die Bescheinigung ausgestellt worden ist.
 
 (2) Absatz 1 gilt nicht für die Abgabe von Geflügel, das unmittelbar zur Schlachtung verbracht wird.
 
@@ -302,13 +440,37 @@ Wird nach einer virologischen Untersuchung nach § 10 Absatz 1 Satz 1 oder Absat
 
 2. führt epidemiologische Nachforschungen durch.
 
+Diese Nachforschungen erstrecken sich auf
+
+1. den Zeitraum, in dem das hochpathogene aviäre Influenzavirus bereits im Verdachtsbestand vorhanden gewesen sein kann, bevor der Verdacht angezeigt worden ist,
+
+2. die mögliche Eintragsquelle der Geflügelpest,
+
+3. die Ermittlung anderer Bestände, aus denen gehaltene Vögel in den Verdachtsbestand oder aus dem Verdachtsbestand in diese Bestände verbracht worden sind,
+
+4. Personen, Fahrzeuge, Fleisch, Eier, tierische Nebenprodukte, Futtermittel und alle sonstigen Gegenstände, mit denen das hochpathogene aviäre Influenzavirus in den oder aus dem Verdachtsbestand verschleppt worden sein kann.
+
+Die zuständige Behörde kann von der Anordnung nach Satz 2 Nummer 1 absehen, soweit Belange der Tierseuchenbekämpfung nicht entgegenstehen. In diesem Fall ordnet die zuständige Behörde die Sperre des Verdachtsbestands an.
+
 (2) Bis zur Bekanntgabe der Anordnung nach Absatz 1 Satz 1 hat der Tierhalter des Verdachtsbestands im Falle des Verdachts auf Geflügelpest
 
 1. die gehaltenen Vögel nach Art und Rasse sowie gehaltene Säugetiere zu zählen oder, für den Fall, dass mehr als 350 Vögel je nach Art und Rasse gehalten werden, die Anzahl der gehaltenen Vögel nach Art und Rasse zu schätzen und über das Ergebnis der Zählung oder Schätzung Aufzeichnungen zu machen,
 
-2. sämtliche gehaltenen Vögel des Bestands a)in geschlossenen Ställen oderb)unter einer Schutzvorrichtungzu halten, in geschlossenen Ställen oder unter einer Schutzvorrichtung
+2. sämtliche gehaltenen Vögel des Bestands
 
-3. täglich Aufzeichnungen über a)die Besuche betriebsfremder Personen unter Angabe des Namens, der Anschrift und des Besuchsdatums,b)bereits erkrankte, verendete und ansteckungsverdächtige gehaltene Vögel, getrennt nach Art und Rasse,zu machen, die Besuche betriebsfremder Personen unter Angabe des Namens, der Anschrift und des Besuchsdatums, bereits erkrankte, verendete und ansteckungsverdächtige gehaltene Vögel, getrennt nach Art und Rasse,
+a) in geschlossenen Ställen oder
+
+b) unter einer Schutzvorrichtung
+
+zu halten,
+
+3. täglich Aufzeichnungen über
+
+a) die Besuche betriebsfremder Personen unter Angabe des Namens, der Anschrift und des Besuchsdatums,
+
+b) bereits erkrankte, verendete und ansteckungsverdächtige gehaltene Vögel, getrennt nach Art und Rasse,
+
+zu machen,
 
 4. verendete oder getötete gehaltene Vögel so aufzubewahren, dass sie Witterungseinflüssen nicht ausgesetzt sind und Menschen oder Tiere nicht mit ihnen in Berührung kommen können,
 
@@ -316,9 +478,25 @@ Wird nach einer virologischen Untersuchung nach § 10 Absatz 1 Satz 1 oder Absat
 
 6. an den Ein- und Ausgängen der Ställe oder sonstigen Standorten Matten oder sonstige saugfähige Bodenauflagen auszulegen und sie mit einem wirksamen Desinfektionsmittel zu tränken und feucht zu halten,
 
-7. sicherzustellen, dass a)der jeweilige Stall oder sonstige Standort nur von ihm, seinem Vertreter, den mit der Betreuung und Beaufsichtigung betrauten Personen, Tierärzten oder Personen im amtlichen Auftrag und nur mit Schutzkleidung betreten wird und diese unverzüglich nach Verlassen des Stalls oder sonstigen Standorts abgelegt, gereinigt und desinfiziert oder, im Falle von Einwegschutzkleidung, unverzüglich nach Gebrauch unschädlich beseitigt wird,b)Schuhwerk vor dem Betreten und nach dem Verlassen des Bestands sowie nach Verlassen eines Stalls oder sonstigen Standorts gereinigt und desinfiziert wird,c)gehaltene Vögel sowie gehaltene Säugetiere weder in den noch aus dem Bestand verbracht werden, der jeweilige Stall oder sonstige Standort nur von ihm, seinem Vertreter, den mit der Betreuung und Beaufsichtigung betrauten Personen, Tierärzten oder Personen im amtlichen Auftrag und nur mit Schutzkleidung betreten wird und diese unverzüglich nach Verlassen des Stalls oder sonstigen Standorts abgelegt, gereinigt und desinfiziert oder, im Falle von Einwegschutzkleidung, unverzüglich nach Gebrauch unschädlich beseitigt wird, Schuhwerk vor dem Betreten und nach dem Verlassen des Bestands sowie nach Verlassen eines Stalls oder sonstigen Standorts gereinigt und desinfiziert wird, gehaltene Vögel sowie gehaltene Säugetiere weder in den noch aus dem Bestand verbracht werden,
+7. sicherzustellen, dass
 
-8. sicherzustellen, dass a)Fleisch und Eier von gehaltenen Vögeln,b)Futtermittel, Einstreu und Dung,c)sonstige Gegenstände und Abfälle, die das hochpathogene aviäre Influenzavirus übertragen können,nicht aus dem Bestand verbracht werden. Fleisch und Eier von gehaltenen Vögeln, Futtermittel, Einstreu und Dung, sonstige Gegenstände und Abfälle, die das hochpathogene aviäre Influenzavirus übertragen können,
+a) der jeweilige Stall oder sonstige Standort nur von ihm, seinem Vertreter, den mit der Betreuung und Beaufsichtigung betrauten Personen, Tierärzten oder Personen im amtlichen Auftrag und nur mit Schutzkleidung betreten wird und diese unverzüglich nach Verlassen des Stalls oder sonstigen Standorts abgelegt, gereinigt und desinfiziert oder, im Falle von Einwegschutzkleidung, unverzüglich nach Gebrauch unschädlich beseitigt wird,
+
+b) Schuhwerk vor dem Betreten und nach dem Verlassen des Bestands sowie nach Verlassen eines Stalls oder sonstigen Standorts gereinigt und desinfiziert wird,
+
+c) gehaltene Vögel sowie gehaltene Säugetiere weder in den noch aus dem Bestand verbracht werden,
+
+8. sicherzustellen, dass
+
+a) Fleisch und Eier von gehaltenen Vögeln,
+
+b) Futtermittel, Einstreu und Dung,
+
+c) sonstige Gegenstände und Abfälle, die das hochpathogene aviäre Influenzavirus übertragen können,
+
+nicht aus dem Bestand verbracht werden.
+
+Die Genehmigung nach Satz 1 Nummer 5 darf von der zuständigen Behörde nur zu diagnostischen Zwecken oder zur unschädlichen Beseitigung erteilt werden.
 
 (3) Mit der Bekanntgabe der Anordnung nach Absatz 1 Satz 1 gilt für den Verdachtsbestand Absatz 2 sowie zusätzlich, dass
 
@@ -328,11 +506,21 @@ Wird nach einer virologischen Untersuchung nach § 10 Absatz 1 Satz 1 oder Absat
 
 (4) Die zuständige Behörde kann, soweit es aus Gründen der Tierseuchenbekämpfung erforderlich ist, anordnen, dass im Verdachtsbestand
 
-1. eine Reinigung und Desinfektion a)der Ställe und sonstigen Standorte, in denen Vögel gehalten worden sind, und ihrer unmittelbaren Umgebung,b)der Einrichtungsgegenstände und Gerätschaften, die mit gehaltenen Vögeln in Berührung gekommen sein können,c)der Fahrzeuge, mit denen getötete oder verendete Vögel transportiert worden sind,nach Maßgabe des Anhangs VI der Richtlinie 2005/94/EG des Rates vom 20. Dezember 2005 mit Gemeinschaftsmaßnahmen zur Bekämpfung der Aviären Influenza und zur Aufhebung der Richtlinie 92/40/EWG (ABl. L 10 vom 14.1.2006, S. 16) durchgeführt wird, der Ställe und sonstigen Standorte, in denen Vögel gehalten worden sind, und ihrer unmittelbaren Umgebung, der Einrichtungsgegenstände und Gerätschaften, die mit gehaltenen Vögeln in Berührung gekommen sein können, der Fahrzeuge, mit denen getötete oder verendete Vögel transportiert worden sind,
+1. eine Reinigung und Desinfektion
+
+a) der Ställe und sonstigen Standorte, in denen Vögel gehalten worden sind, und ihrer unmittelbaren Umgebung,
+
+b) der Einrichtungsgegenstände und Gerätschaften, die mit gehaltenen Vögeln in Berührung gekommen sein können,
+
+c) der Fahrzeuge, mit denen getötete oder verendete Vögel transportiert worden sind,
+
+nach Maßgabe des Anhangs VI der Richtlinie 2005/94/EG des Rates vom 20. Dezember 2005 mit Gemeinschaftsmaßnahmen zur Bekämpfung der Aviären Influenza und zur Aufhebung der Richtlinie 92/40/EWG (ABl. L 10 vom 14.1.2006, S. 16) durchgeführt wird,
 
 1a. nach der Tötung und unschädlichen Beseitigung der gehaltenen Vögel oder der Schlachtung eine Wiederbelegung mit Vögeln frühestens 21 Tage nach Beendigung der Reinigung und Desinfektion nach Nummer 1 Buchstabe a und deren Abnahme durch die zuständige Behörde vorgenommen werden darf,
 
 2. eine Entwesung der Ställe und sonstigen Standorte und ihrer unmittelbaren Umgebung durchgeführt wird.
+
+Im Falle der Freilandhaltung hat der Tierhalter eine Reinigung und Desinfektion nach näherer Anweisung der zuständigen Behörde durchzuführen.
 
 (5) Die zuständige Behörde kann, soweit Belange der Tierseuchenbekämpfung nicht entgegenstehen, auf der Grundlage einer von ihr durchgeführten Risikobewertung Ausnahmen
 
@@ -344,11 +532,15 @@ Wird nach einer virologischen Untersuchung nach § 10 Absatz 1 Satz 1 oder Absat
 
 4. von Absatz 2 Satz 1 Nummer 8, auch in Verbindung mit Absatz 3, genehmigen.
 
+Für die Risikobewertung nach Satz 1 gilt § 13 Absatz 2 entsprechend.
+
 (6) Ferner kann sie, soweit Belange der Tierseuchenbekämpfung nicht entgegenstehen, Ausnahmen von Absatz 2 Satz 1 Nummer 8 Buchstabe a, auch in Verbindung mit Absatz 3, für das Verbringen von Eiern genehmigen
 
 1. unmittelbar in einen Verarbeitungsbetrieb für Eiprodukte nach Anhang III Abschnitt X Kapitel II der Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 mit spezifischen Hygienevorschriften für Lebensmittel tierischen Ursprungs (ABl. EU Nr. L 139 S. 55, Nr. L 226 S. 22) in der jeweils geltenden Fassung, soweit die Eier dort nach Maßgabe des Anhangs II Kapitel XI der Verordnung (EG) Nr. 852/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 über Lebensmittelhygiene (ABl. EU Nr. L 139 S. 1, Nr. L 226 S. 3) in der jeweils geltenden Fassung behandelt werden,
 
 2. zur unschädlichen Beseitigung.
+
+Eine Genehmigung nach Satz 1 Nummer 1 darf nur unter Berücksichtigung der Anforderungen des Anhangs III der Richtlinie 2005/94/EG erteilt werden.
 
 ### § 16 — Anordnung für weitere Bestände
 
@@ -360,7 +552,13 @@ Die zuständige Behörde kann, soweit es aus Gründen der Tierseuchenbekämpfung
 
 1. um den Verdachtsbestand eine Überwachungszone festlegen und für innerhalb der Überwachungszone gelegene Bestände Maßregeln nach § 15 Absatz 2 Satz 1 und Absatz 4 anordnen,
 
-2. anordnen, dass a)gehaltene Vögel und Eier, die das hochpathogene aviäre Influenzavirus verschleppen können, aus der Überwachungszone nicht verbracht werden dürfen,b)bestimmte Verkehrswege in der Überwachungszone für den Verkehr mit gehaltenen Vögeln, von diesen gewonnenen Erzeugnissen oder tierischen Nebenprodukten von Geflügel gesperrt werden. gehaltene Vögel und Eier, die das hochpathogene aviäre Influenzavirus verschleppen können, aus der Überwachungszone nicht verbracht werden dürfen, bestimmte Verkehrswege in der Überwachungszone für den Verkehr mit gehaltenen Vögeln, von diesen gewonnenen Erzeugnissen oder tierischen Nebenprodukten von Geflügel gesperrt werden.
+2. anordnen, dass
+
+a) gehaltene Vögel und Eier, die das hochpathogene aviäre Influenzavirus verschleppen können, aus der Überwachungszone nicht verbracht werden dürfen,
+
+b) bestimmte Verkehrswege in der Überwachungszone für den Verkehr mit gehaltenen Vögeln, von diesen gewonnenen Erzeugnissen oder tierischen Nebenprodukten von Geflügel gesperrt werden.
+
+Soweit eine Anordnung nach Satz 1 Nummer 1 ergangen ist, gilt § 15 Absatz 2 Satz 2, Absatz 3, 5 und 6 entsprechend.
 
 (2) Schutzmaßregeln nach Absatz 1 sind auch dann zur Tierseuchenbekämpfung erforderlich, wenn
 
@@ -380,17 +578,35 @@ Die zuständige Behörde macht den Ausbruch der Geflügelpest sowie den Zeitpunk
 
 1. die sofortige Tötung und unschädliche Beseitigung der nicht bereits nach § 15 Absatz 1 Satz 2 Nummer 1 getöteten und unschädlich beseitigten gehaltenen Vögel,
 
-2. die unschädliche Beseitigung von a)Fleisch von gehaltenen Vögeln und Eiern, soweit diese Erzeugnisse in der Zeit von der mutmaßlichen Einschleppung der Seuche in den Bestand bis zu ihrer amtlichen Feststellung gewonnen worden sind,b)vorhandenen tierischen Nebenprodukten, Futtermitteln und Einstreu, die mit seuchenkranken oder seuchenverdächtigen gehaltenen Vögeln in Berührung gekommen sein können, Fleisch von gehaltenen Vögeln und Eiern, soweit diese Erzeugnisse in der Zeit von der mutmaßlichen Einschleppung der Seuche in den Bestand bis zu ihrer amtlichen Feststellung gewonnen worden sind, vorhandenen tierischen Nebenprodukten, Futtermitteln und Einstreu, die mit seuchenkranken oder seuchenverdächtigen gehaltenen Vögeln in Berührung gekommen sein können,
+2. die unschädliche Beseitigung von
 
-3. die Reinigung und Desinfektion a)der Ställe und sonstigen Standorte, in denen Vögel gehalten worden sind, und ihrer unmittelbaren Umgebung,b)der Einrichtungsgegenstände und Gerätschaften, die mit gehaltenen Vögeln in Berührung gekommen sein können,c)der Fahrzeuge, mit denen getötete oder verendete Vögel befördert worden sind,nach Maßgabe des Anhangs VI der Richtlinie 2005/94/EG, der Ställe und sonstigen Standorte, in denen Vögel gehalten worden sind, und ihrer unmittelbaren Umgebung, der Einrichtungsgegenstände und Gerätschaften, die mit gehaltenen Vögeln in Berührung gekommen sein können, der Fahrzeuge, mit denen getötete oder verendete Vögel befördert worden sind,
+a) Fleisch von gehaltenen Vögeln und Eiern, soweit diese Erzeugnisse in der Zeit von der mutmaßlichen Einschleppung der Seuche in den Bestand bis zu ihrer amtlichen Feststellung gewonnen worden sind,
 
-3a. die Desinfektion a)des Kotes oder benutzter Einstreu nach Maßgabe des Anhangs VI Nummer 3 Buchstabe a der Richtlinie 2005/94/EG,b)der Gülle nach Maßgabe des Anhangs VI Nummer 3 Buchstabe b der Richtlinie 2005/94/EG oder nach ihrer näheren Anweisung, des Kotes oder benutzter Einstreu nach Maßgabe des Anhangs VI Nummer 3 Buchstabe a der Richtlinie 2005/94/EG, der Gülle nach Maßgabe des Anhangs VI Nummer 3 Buchstabe b der Richtlinie 2005/94/EG oder nach ihrer näheren Anweisung,
+b) vorhandenen tierischen Nebenprodukten, Futtermitteln und Einstreu, die mit seuchenkranken oder seuchenverdächtigen gehaltenen Vögeln in Berührung gekommen sein können,
+
+3. die Reinigung und Desinfektion
+
+a) der Ställe und sonstigen Standorte, in denen Vögel gehalten worden sind, und ihrer unmittelbaren Umgebung,
+
+b) der Einrichtungsgegenstände und Gerätschaften, die mit gehaltenen Vögeln in Berührung gekommen sein können,
+
+c) der Fahrzeuge, mit denen getötete oder verendete Vögel befördert worden sind,
+
+nach Maßgabe des Anhangs VI der Richtlinie 2005/94/EG,
+
+3a. die Desinfektion
+
+a) des Kotes oder benutzter Einstreu nach Maßgabe des Anhangs VI Nummer 3 Buchstabe a der Richtlinie 2005/94/EG,
+
+b) der Gülle nach Maßgabe des Anhangs VI Nummer 3 Buchstabe b der Richtlinie 2005/94/EG oder nach ihrer näheren Anweisung,
 
 4. eine Entwesung der Ställe und sonstigen Standorte sowie ihrer unmittelbaren Umgebung,
 
 5. das Verbot, Säugetiere, ausgenommen Schweine, aus dem Bestand zu verbringen,
 
 6. für den Fall, dass in dem betroffenen Seuchenbestand auch Schweine gehalten werden, die Maßnahmen nach Maßgabe des Kapitels IV Nummer 8.21 Buchstabe a bis c des Anhangs der Entscheidung 2006/437/EG.
+
+Schweine dürfen aus dem Seuchenbestand nur verbracht werden, soweit die Ergebnisse nach Satz 1 Nummer 6 angeordneter Untersuchungen vorliegen. In einen anderen Bestand, in dem Geflügel oder Schweine gehalten werden, dürfen Schweine aus dem Seuchenbestand nur verbracht werden, soweit zusätzlich zu den Maßnahmen nach Satz 1 Nummer 6 Untersuchungen nach Maßgabe des Kapitels IV Nummer 8.21 Buchstabe d erster Unterabsatz des Anhangs der Entscheidung 2006/437/EG durchgeführt worden sind, die Ergebnisse dieser Untersuchungen vorliegen und die zuständige Behörde das Verbringen der Schweine genehmigt hat. Ist bei einem Schwein durch virologische Untersuchung nach Satz 1 Nummer 6 oder Satz 3 hochpathogenes aviäres Influenzavirus nachgewiesen worden, dürfen Schweine aus dem betroffenen Seuchenbestand nur mit Genehmigung der zuständigen Behörde in eine von ihr bezeichnete Schlachtstätte verbracht werden, soweit sichergestellt ist, dass das hochpathogene aviäre Influenzavirus nicht verbreitet wird. Die zuständige Behörde kann die Tötung und unschädliche Beseitigung der Schweine des Seuchenbestands anordnen, soweit dies aus Gründen der Tierseuchenbekämpfung erforderlich ist. § 15 Absatz 1 Satz 2 Nummer 2 und Satz 3 Nummer 1 und 2 gilt entsprechend.
 
 (2) Mit Bekanntgabe der Anordnung nach Absatz 1 Satz 1 hat der Tierhalter des Seuchenbestands sowohl die Maßregeln des § 15 Absatz 2 Satz 1 Nummer 1 bis 8 einzuhalten als auch
 
@@ -406,13 +622,19 @@ Die zuständige Behörde macht den Ausbruch der Geflügelpest sowie den Zeitpunk
 
 2. tierischen Nebenprodukten und Futtermitteln, die in der Zeit von der mutmaßlichen Einschleppung der Seuche in den Seuchenbestand bis zu ihrer amtlichen Feststellung aus dem Seuchenbestand verbracht worden sind.
 
+Sie unterrichtet die für den Ort des Verbleibs der Vögel, Erzeugnisse oder sonstigen Gegenstände nach den Sätzen 1 und 2 zuständige Behörde über den Verbleib. Diese ordnet die unschädliche Beseitigung der nach Satz 3 mitgeteilten Vögel, Erzeugnisse und sonstigen Gegenstände an. Satz 4 gilt nicht für Vögel, die nach dem Verbringen nach Satz 1 mit negativem Ergebnis auf Geflügelpest untersucht worden sind.
+
 ### § 20 — Schutzmaßregeln in besonderen Einrichtungen
 
 (1) Die zuständige Behörde kann, vorbehaltlich des Absatzes 2, bei Geflügelpest in einem zoologischen Garten oder einer ähnlichen Einrichtung, einem Zirkus, einem Zoofachgeschäft, einer Haltung, in der in Gefangenschaft gehaltene Vögel anderer Arten, Vögel zur Arterhaltung oder zur Erhaltung seltener Rassen nach Anlage 1 oder Vögel zu anderen als zu Erwerbszwecken gehalten werden, oder einer wissenschaftlichen Einrichtung Ausnahmen von § 19 Absatz 1 Satz 1 Nummer 1 und, soweit Eier betroffen sind, von § 19 Absatz 1 Satz 1 Nummer 2 Buchstabe a, genehmigen, soweit die Einrichtung auf Grund ihrer Struktur, ihres Umfangs und ihrer Funktion in Bezug auf die Haltung einschließlich der Betreuung, Fütterung und Entsorgung so vollständig getrennt von anderen gehaltenen Vögeln ist, dass eine Verbreitung des hochpathogenen aviären Influenzavirus ausgeschlossen werden kann. Satz 1 gilt im Falle des Verdachts auf Geflügelpest entsprechend mit der Maßgabe, dass die zuständige Behörde Ausnahmen von § 15 Absatz 1 Satz 2 Nummer 1 genehmigen kann.
 
 (2) Eine Genehmigung nach Absatz 1 darf nur erteilt werden, soweit sichergestellt ist, dass
 
-1. die gehaltenen Vögel a)in geschlossenen Ställen oder unter einer Schutzvorrichtung gehalten werden undb)mindestens wöchentlich klinisch tierärztlich mit negativem Ergebnis auf Geflügelpest untersucht werden und in geschlossenen Ställen oder unter einer Schutzvorrichtung gehalten werden und mindestens wöchentlich klinisch tierärztlich mit negativem Ergebnis auf Geflügelpest untersucht werden und
+1. die gehaltenen Vögel
+
+a) in geschlossenen Ställen oder unter einer Schutzvorrichtung gehalten werden und
+
+b) mindestens wöchentlich klinisch tierärztlich mit negativem Ergebnis auf Geflügelpest untersucht werden und
 
 1a. die Maßnahmen nach Maßgabe des Kapitels IV Nummer 8.4 des Anhangs der Entscheidung 2006/437/EG durchgeführt und die dort vorgeschriebenen virologischen Untersuchungen in einer von der zuständigen Behörde bezeichneten Untersuchungseinrichtung vorgenommen werden,
 
@@ -424,6 +646,8 @@ Die zuständige Behörde macht den Ausbruch der Geflügelpest sowie den Zeitpunk
 
 2. zur Schlachtung nur verbracht werden, wenn die für die Schlachtstätte zuständige Behörde
 
+dem Versand der gehaltenen Vögel zugestimmt hat.
+
 (3) Die zuständige Behörde kann, soweit dies zur Erkennung der Einschleppung oder Verschleppung des hochpathogenen aviären Influenzavirus erforderlich ist, anordnen, dass
 
 1. die gehaltenen Vögel serologisch auf Antikörper gegen das aviäre Influenzavirus zu untersuchen sind und das Ergebnis der Untersuchung der zuständigen Behörde mitzuteilen ist,
@@ -431,6 +655,8 @@ Die zuständige Behörde macht den Ausbruch der Geflügelpest sowie den Zeitpunk
 2. weitere Tiere eines Bestands zu untersuchen sind,
 
 3. die virologischen Untersuchungen nach Absatz 2 Nummer 1a in einem kürzeren als dem in Kapitel IV Nummer 8.4 Buchstabe c des Anhangs der Entscheidung 2006/437/EG genannten Untersuchungsabstand durchgeführt werden.
+
+Im Falle einer Anordnung nach Satz 1 Nummer 1 sind die Untersuchungen jeweils an Proben von 15 Vögeln je Bestand durchzuführen. Werden weniger als 15 Vögel gehalten, sind die jeweils vorhandenen Vögel zu untersuchen.
 
 (4) Die in Absatz 1 genannten Einrichtungen teilen der zuständigen Behörde die Voraussetzungen und Vorkehrungen, die Grundlage für eine Genehmigung nach Absatz 1 sein können, spätestens drei Monate nach Inbetriebnahme der Einrichtung mit. Änderungen der Voraussetzungen oder Vorkehrungen sind der zuständigen Behörde unverzüglich mitzuteilen. Für Einrichtungen, die die Voraussetzungen und Vorkehrungen als Grundlage für eine Genehmigung nach § 9 Absatz 3 Satz 1 der Nutzgeflügel-Geflügelpestschutzverordnung vom 10. August 2006 (eBAnz AT41 2006 V1), geändert durch Artikel 1 der Verordnung vom 24. November 2006 (BGBl. I S. 2663), in der bis zum Inkrafttreten dieser Verordnung geltenden Fassung bereits mitgeteilt haben, gilt Satz 2 entsprechend.
 
@@ -448,11 +674,19 @@ Die zuständige Behörde macht den Ausbruch der Geflügelpest sowie den Zeitpunk
 
 2. Belange der Tierseuchenbekämpfung nicht entgegenstehen.
 
+§ 13 Absatz 2 gilt entsprechend.
+
 (4) Die zuständige Behörde
 
 1. bringt an den Hauptzufahrtswegen zu dem Sperrbezirk Schilder mit der deutlichen und haltbaren Aufschrift „Geflügelpest – Sperrbezirk“ gut sichtbar an,
 
-2. führt in den im Sperrbezirk gelegenen Beständen, in denen Vögel zu Erwerbszwecken gehalten werden, a)Untersuchungen über den Verbleib von gehaltenen Vögeln, Fleisch von Geflügel, Eiern, tierischen Nebenprodukten und Futtermitteln sowieb)die Maßnahmen nach Maßgabe des Kapitels IV Nummer 8.6 des Anhangs der Entscheidung 2006/437/EGdurch, Untersuchungen über den Verbleib von gehaltenen Vögeln, Fleisch von Geflügel, Eiern, tierischen Nebenprodukten und Futtermitteln sowie die Maßnahmen nach Maßgabe des Kapitels IV Nummer 8.6 des Anhangs der Entscheidung 2006/437/EG
+2. führt in den im Sperrbezirk gelegenen Beständen, in denen Vögel zu Erwerbszwecken gehalten werden,
+
+a) Untersuchungen über den Verbleib von gehaltenen Vögeln, Fleisch von Geflügel, Eiern, tierischen Nebenprodukten und Futtermitteln sowie
+
+b) die Maßnahmen nach Maßgabe des Kapitels IV Nummer 8.6 des Anhangs der Entscheidung 2006/437/EG
+
+durch,
 
 3. kann für die im Sperrbezirk gelegenen Bestände serologische oder virologische Untersuchungen anordnen,
 
@@ -460,11 +694,15 @@ Die zuständige Behörde macht den Ausbruch der Geflügelpest sowie den Zeitpunk
 
 5. kann die Jagd auf Federwild untersagen, soweit dies aus Gründen der Tierseuchenbekämpfung erforderlich ist.
 
+Im Falle einer Anordnung nach Satz 1 Nummer 4 gilt § 20 entsprechend. Zum Zwecke der Mitteilung an die Kommission teilt die zuständige Behörde dem Bundesministerium die nach Satz 1 Nummer 4 getroffenen Maßnahmen mit.
+
 (5) Mit der Bekanntgabe der Festlegung des Sperrbezirks haben Tierhalter der zuständigen Behörde unverzüglich die Anzahl
 
 1. der gehaltenen Vögel unter Angabe ihrer Nutzungsart und ihres Standorts und
 
 2. der verendeten gehaltenen Vögel
+
+sowie jede Änderung anzuzeigen.
 
 (6) Außerdem gilt, vorbehaltlich der §§ 22 bis 25, für den Sperrbezirk Folgendes:
 
@@ -482,19 +720,53 @@ Die zuständige Behörde macht den Ausbruch der Geflügelpest sowie den Zeitpunk
 
 7. Transportfahrzeuge und Behälter, mit denen gehaltene Vögel, frisches Fleisch von Geflügel, tierische Nebenprodukte von Geflügel, Futtermittel und sonstige Materialien, die Träger des hochpathogenen aviären Influenzavirus sein können, befördert worden sind, sowie Fahrzeuge, mit denen ein Bestand mit gehaltenen Vögeln befahren worden ist, sind unverzüglich nach jeder Beförderung nach näherer Anweisung der zuständigen Behörde zu reinigen und zu desinfizieren.
 
+Satz 1 Nummer 3 gilt nicht, soweit
+
+1. das frische Fleisch von Geflügel außerhalb des Sperrbezirks gewonnen und von frischem Fleisch von Geflügel, das im Sperrbezirk gewonnen worden ist, getrennt gelagert und befördert worden ist oder
+
+2. das frische Fleisch von Geflügel vor dem 21. Tag der mutmaßlichen Einschleppung des hochpathogenen aviären Influenzavirus in den Seuchenbestand gewonnen und von frischem Fleisch getrennt gelagert und befördert worden ist, das nach diesem Zeitpunkt gewonnen worden ist.
+
+Ferner gilt Satz 1 Nummer 5 nicht
+
+1. für die Beförderung im Durchgangsverkehr auf Bundesfernstraßen oder Schienenverbindungen, soweit das Fahrzeug nicht anhält und Geflügel oder frisches Fleisch von Geflügel nicht entladen wird, und
+
+2. für die sonstige Beförderung von Konsumeiern, die außerhalb des Sperrbezirks erzeugt worden sind.
+
 ### § 22 — Ausnahmen von der Sperrbezirksregelung für gehaltene Vögel
 
 (1) Die zuständige Behörde kann Ausnahmen von § 21 Absatz 6 Satz 1 Nummer 1 genehmigen für das Verbringen von Geflügel, ausgenommen Eintagsküken, unmittelbar zur Schlachtung in eine von der zuständigen Behörde bezeichnete Schlachtstätte, soweit
 
 1. die zuständige Behörde innerhalb von 24 Stunden vor dem Versand zur Schlachtung eine klinische Untersuchung des Geflügels mit negativem Ergebnis auf Geflügelpest durchgeführt hat und
 
-2. sichergestellt ist, dass a)die für die bezeichnete Schlachtstätte zuständige Behörde aa)dem Versand des Geflügels zugestimmt hat undbb)die für die Geflügelhaltung zuständige Behörde unverzüglich über die durchgeführte Schlachtung unterrichtet,b)das Geflügel in einem verplombten Transportfahrzeug oder unter amtlicher Überwachung befördert wird,c)das Geflügel am Ende des Schlachttages geschlachtet wird und die zur Schlachtung benutzten Gegenstände anschließend unverzüglich gereinigt und desinfiziert werden,d)der amtliche Tierarzt eine Schlachttier- und Fleischuntersuchung durchführt,e)das frische Fleisch mit einem Genusstauglichkeitskennzeichen nach Anhang II der Richtlinie 2002/99/EG des Rates vom 16. Dezember 2002 zur Festlegung von tierseuchenrechtlichen Vorschriften für das Herstellen, die Verarbeitung, den Vertrieb und die Einfuhr von Lebensmitteln tierischen Ursprungs (ABl. EG 2003 Nr. L 18 S. 11) in der jeweils geltenden Fassung oder mit einem alternativen Kennzeichen nach der Entscheidung 2007/118/EG der Kommission vom 16. Februar 2007 zur Festlegung von Einzelvorschriften für ein alternatives Identitätskennzeichen gemäß der Richtlinie 2002/99/EG des Rates (ABl. L 51 vom 20.2.2007, S. 19) in der jeweils geltenden Fassung versehen wird und das frische Fleisch nicht innergemeinschaftlich oder in Drittländer verbracht wird undf)das frische Fleisch getrennt von frischem Fleisch, das für andere Mitgliedstaaten oder Drittländer bestimmt ist, gewonnen, zubereitet, gelagert und befördert wird und nicht für Fleischzubereitungen verwendet wird, die für andere Mitgliedstaaten oder Drittländer bestimmt sind, es sei denn, das frische Fleisch wurde nach Maßgabe des Anhangs III der Richtlinie 2002/99/EG behandelt.Die zuständige Behörde kann anordnen, dass Untersuchungen des zur Schlachtung bestimmten Geflügels nach Maßgabe des Kapitels IV Nummer 8.8 Buchstabe c des Anhangs der Entscheidung 2006/437/EG durchzuführen sind, soweit dies aus Gründen der Tierseuchenbekämpfung erforderlich ist. die für die bezeichnete Schlachtstätte zuständige Behörde aa)dem Versand des Geflügels zugestimmt hat undbb)die für die Geflügelhaltung zuständige Behörde unverzüglich über die durchgeführte Schlachtung unterrichtet, dem Versand des Geflügels zugestimmt hat und die für die Geflügelhaltung zuständige Behörde unverzüglich über die durchgeführte Schlachtung unterrichtet, das Geflügel in einem verplombten Transportfahrzeug oder unter amtlicher Überwachung befördert wird, das Geflügel am Ende des Schlachttages geschlachtet wird und die zur Schlachtung benutzten Gegenstände anschließend unverzüglich gereinigt und desinfiziert werden, der amtliche Tierarzt eine Schlachttier- und Fleischuntersuchung durchführt, das frische Fleisch mit einem Genusstauglichkeitskennzeichen nach Anhang II der Richtlinie 2002/99/EG des Rates vom 16. Dezember 2002 zur Festlegung von tierseuchenrechtlichen Vorschriften für das Herstellen, die Verarbeitung, den Vertrieb und die Einfuhr von Lebensmitteln tierischen Ursprungs (ABl. EG 2003 Nr. L 18 S. 11) in der jeweils geltenden Fassung oder mit einem alternativen Kennzeichen nach der Entscheidung 2007/118/EG der Kommission vom 16. Februar 2007 zur Festlegung von Einzelvorschriften für ein alternatives Identitätskennzeichen gemäß der Richtlinie 2002/99/EG des Rates (ABl. L 51 vom 20.2.2007, S. 19) in der jeweils geltenden Fassung versehen wird und das frische Fleisch nicht innergemeinschaftlich oder in Drittländer verbracht wird und das frische Fleisch getrennt von frischem Fleisch, das für andere Mitgliedstaaten oder Drittländer bestimmt ist, gewonnen, zubereitet, gelagert und befördert wird und nicht für Fleischzubereitungen verwendet wird, die für andere Mitgliedstaaten oder Drittländer bestimmt sind, es sei denn, das frische Fleisch wurde nach Maßgabe des Anhangs III der Richtlinie 2002/99/EG behandelt.
+2. sichergestellt ist, dass
+
+a) die für die bezeichnete Schlachtstätte zuständige Behörde
+
+aa) dem Versand des Geflügels zugestimmt hat und
+
+bb) die für die Geflügelhaltung zuständige Behörde unverzüglich über die durchgeführte Schlachtung unterrichtet,
+
+b) das Geflügel in einem verplombten Transportfahrzeug oder unter amtlicher Überwachung befördert wird,
+
+c) das Geflügel am Ende des Schlachttages geschlachtet wird und die zur Schlachtung benutzten Gegenstände anschließend unverzüglich gereinigt und desinfiziert werden,
+
+d) der amtliche Tierarzt eine Schlachttier- und Fleischuntersuchung durchführt,
+
+e) das frische Fleisch mit einem Genusstauglichkeitskennzeichen nach Anhang II der Richtlinie 2002/99/EG des Rates vom 16. Dezember 2002 zur Festlegung von tierseuchenrechtlichen Vorschriften für das Herstellen, die Verarbeitung, den Vertrieb und die Einfuhr von Lebensmitteln tierischen Ursprungs (ABl. EG 2003 Nr. L 18 S. 11) in der jeweils geltenden Fassung oder mit einem alternativen Kennzeichen nach der Entscheidung 2007/118/EG der Kommission vom 16. Februar 2007 zur Festlegung von Einzelvorschriften für ein alternatives Identitätskennzeichen gemäß der Richtlinie 2002/99/EG des Rates (ABl. L 51 vom 20.2.2007, S. 19) in der jeweils geltenden Fassung versehen wird und das frische Fleisch nicht innergemeinschaftlich oder in Drittländer verbracht wird und
+
+f) das frische Fleisch getrennt von frischem Fleisch, das für andere Mitgliedstaaten oder Drittländer bestimmt ist, gewonnen, zubereitet, gelagert und befördert wird und nicht für Fleischzubereitungen verwendet wird, die für andere Mitgliedstaaten oder Drittländer bestimmt sind, es sei denn, das frische Fleisch wurde nach Maßgabe des Anhangs III der Richtlinie 2002/99/EG behandelt.
+
+Die zuständige Behörde kann anordnen, dass Untersuchungen des zur Schlachtung bestimmten Geflügels nach Maßgabe des Kapitels IV Nummer 8.8 Buchstabe c des Anhangs der Entscheidung 2006/437/EG durchzuführen sind, soweit dies aus Gründen der Tierseuchenbekämpfung erforderlich ist.
 
 (2) Die zuständige Behörde kann ferner Ausnahmen von § 21 Absatz 6 Satz 1 Nummer 1 genehmigen für das Verbringen von Geflügel, ausgenommen Eintagsküken, von außerhalb des Sperrbezirks in eine von der zuständigen Behörde bezeichnete Schlachtstätte im Sperrbezirk, soweit sichergestellt ist, dass
 
 1. das gewonnene frische Fleisch unverzüglich nach außerhalb des Sperrbezirks befördert wird,
 
-2. die für die bezeichnete Schlachtstätte zuständige Behörde a)dem Versand des Geflügels zugestimmt hat undb)die für die Geflügelhaltung zuständige Behörde unverzüglich über die durchgeführte Schlachtung unterrichtet, dem Versand des Geflügels zugestimmt hat und die für die Geflügelhaltung zuständige Behörde unverzüglich über die durchgeführte Schlachtung unterrichtet,
+2. die für die bezeichnete Schlachtstätte zuständige Behörde
+
+a) dem Versand des Geflügels zugestimmt hat und
+
+b) die für die Geflügelhaltung zuständige Behörde unverzüglich über die durchgeführte Schlachtung unterrichtet,
 
 3. das von außerhalb des Sperrbezirks stammende Geflügel getrennt von Geflügel aus dem Sperrbezirk gehalten und geschlachtet wird,
 
@@ -510,13 +782,27 @@ Die zuständige Behörde macht den Ausbruch der Geflügelpest sowie den Zeitpunk
 
 3. die für den Herkunftsbestand zuständige Behörde die für den Bestimmungsbestand zuständige Behörde über den Versand unterrichtet hat und
 
-4. sichergestellt ist, dass a)die Legehennen oder Truthühner in einem von der zuständigen Behörde verplombten Transportfahrzeug oder unter amtlicher Überwachung befördert werden,b)sich in dem Stall des Bestimmungsbestandes, in den die Legehennen oder Truthühner verbracht werden sollen, kein Geflügel befindet,c)der Bestimmungsbestand amtlich überwacht wird und,d)für den Fall, dass der Bestimmungsbestand außerhalb eines Sperrbezirks oder Beobachtungsgebiets gelegen ist, der Tierhalter des Bestimmungsbestandes die Legehennen oder Truthühner mindestens 21 Tage in diesem Bestand hält. die Legehennen oder Truthühner in einem von der zuständigen Behörde verplombten Transportfahrzeug oder unter amtlicher Überwachung befördert werden, sich in dem Stall des Bestimmungsbestandes, in den die Legehennen oder Truthühner verbracht werden sollen, kein Geflügel befindet, der Bestimmungsbestand amtlich überwacht wird und, für den Fall, dass der Bestimmungsbestand außerhalb eines Sperrbezirks oder Beobachtungsgebiets gelegen ist, der Tierhalter des Bestimmungsbestandes die Legehennen oder Truthühner mindestens 21 Tage in diesem Bestand hält.
+4. sichergestellt ist, dass
+
+a) die Legehennen oder Truthühner in einem von der zuständigen Behörde verplombten Transportfahrzeug oder unter amtlicher Überwachung befördert werden,
+
+b) sich in dem Stall des Bestimmungsbestandes, in den die Legehennen oder Truthühner verbracht werden sollen, kein Geflügel befindet,
+
+c) der Bestimmungsbestand amtlich überwacht wird und,
+
+d) für den Fall, dass der Bestimmungsbestand außerhalb eines Sperrbezirks oder Beobachtungsgebiets gelegen ist, der Tierhalter des Bestimmungsbestandes die Legehennen oder Truthühner mindestens 21 Tage in diesem Bestand hält.
 
 (4) Die zuständige Behörde kann Ausnahmen von § 21 Absatz 6 Satz 1 Nummer 1 für das Verbringen von Eintagsküken aus einem Bestand im Sperrbezirk in einen Bestand im Inland genehmigen, soweit
 
 1. die für den Herkunftsbestand zuständige Behörde die für den Bestimmungsbestand zuständige Behörde über den Versand unterrichtet hat und
 
-2. sichergestellt ist, dass a)die Eintagsküken in einem von der zuständigen Behörde verplombten Transportfahrzeug oder unter amtlicher Überwachung befördert werden,b)der Bestimmungsbestand amtlich überwacht wird und,c)für den Fall, dass der Bestimmungsbestand außerhalb eines Sperrbezirks oder Beobachtungsgebiets gelegen ist, der Tierhalter des Bestimmungsbestandes die Eintagsküken mindestens 21 Tage in diesem Bestand hält. die Eintagsküken in einem von der zuständigen Behörde verplombten Transportfahrzeug oder unter amtlicher Überwachung befördert werden, der Bestimmungsbestand amtlich überwacht wird und, für den Fall, dass der Bestimmungsbestand außerhalb eines Sperrbezirks oder Beobachtungsgebiets gelegen ist, der Tierhalter des Bestimmungsbestandes die Eintagsküken mindestens 21 Tage in diesem Bestand hält.
+2. sichergestellt ist, dass
+
+a) die Eintagsküken in einem von der zuständigen Behörde verplombten Transportfahrzeug oder unter amtlicher Überwachung befördert werden,
+
+b) der Bestimmungsbestand amtlich überwacht wird und,
+
+c) für den Fall, dass der Bestimmungsbestand außerhalb eines Sperrbezirks oder Beobachtungsgebiets gelegen ist, der Tierhalter des Bestimmungsbestandes die Eintagsküken mindestens 21 Tage in diesem Bestand hält.
 
 (5) Die zuständige Behörde kann ferner Ausnahmen von § 21 Absatz 6 Satz 1 Nummer 1 für das Verbringen von Eintagsküken genehmigen, die aus Bruteiern geschlüpft sind, die von außerhalb des Sperrbezirks stammen, in einen Bestand im Inland, soweit sichergestellt ist, dass die Bruteier oder Eintagsküken von außerhalb des Sperrbezirks in der Brüterei nicht mit Bruteiern oder Eintagsküken aus dem Sperrbezirk in Kontakt gekommen sind.
 
@@ -528,7 +814,21 @@ Die zuständige Behörde macht den Ausbruch der Geflügelpest sowie den Zeitpunk
 
 1. aus einem Bestand im Inland in eine von der zuständigen Behörde bezeichnete Brüterei oder eine wissenschaftliche oder pharmazeutische Einrichtung im Sperrbezirk,
 
-2. aus einem Bestand im Sperrbezirk in eine von der zuständigen Behörde bezeichnete Brüterei im Inland, soweit a)im Elterntierbestand, aus dem die Bruteier stammen, die Maßnahmen nach Maßgabe des Kapitels IV Nummer 8.10 des Anhangs der Entscheidung 2006/437/EG durchgeführt worden sind,b)die für den Elterntierbestand zuständige Behörde die für die Bestimmungsbrüterei zuständige Behörde über den Versand unterrichtet hat undc)sichergestellt ist, dass aa)die Bruteier und deren Verpackungen vor der Beförderung desinfiziert werden,bb)die Rückverfolgbarkeit der Bruteier gewährleistet ist,cc)die Bruteier in einem von der zuständigen Behörde verplombten Transportfahrzeug oder unter amtlicher Überwachung befördert werden unddd)die Brüterei amtlich überwacht wird. im Elterntierbestand, aus dem die Bruteier stammen, die Maßnahmen nach Maßgabe des Kapitels IV Nummer 8.10 des Anhangs der Entscheidung 2006/437/EG durchgeführt worden sind, die für den Elterntierbestand zuständige Behörde die für die Bestimmungsbrüterei zuständige Behörde über den Versand unterrichtet hat und sichergestellt ist, dass aa)die Bruteier und deren Verpackungen vor der Beförderung desinfiziert werden,bb)die Rückverfolgbarkeit der Bruteier gewährleistet ist,cc)die Bruteier in einem von der zuständigen Behörde verplombten Transportfahrzeug oder unter amtlicher Überwachung befördert werden unddd)die Brüterei amtlich überwacht wird. die Bruteier und deren Verpackungen vor der Beförderung desinfiziert werden, die Rückverfolgbarkeit der Bruteier gewährleistet ist, die Bruteier in einem von der zuständigen Behörde verplombten Transportfahrzeug oder unter amtlicher Überwachung befördert werden und die Brüterei amtlich überwacht wird.
+2. aus einem Bestand im Sperrbezirk in eine von der zuständigen Behörde bezeichnete Brüterei im Inland, soweit
+
+a) im Elterntierbestand, aus dem die Bruteier stammen, die Maßnahmen nach Maßgabe des Kapitels IV Nummer 8.10 des Anhangs der Entscheidung 2006/437/EG durchgeführt worden sind,
+
+b) die für den Elterntierbestand zuständige Behörde die für die Bestimmungsbrüterei zuständige Behörde über den Versand unterrichtet hat und
+
+c) sichergestellt ist, dass
+
+aa) die Bruteier und deren Verpackungen vor der Beförderung desinfiziert werden,
+
+bb) die Rückverfolgbarkeit der Bruteier gewährleistet ist,
+
+cc) die Bruteier in einem von der zuständigen Behörde verplombten Transportfahrzeug oder unter amtlicher Überwachung befördert werden und
+
+dd) die Brüterei amtlich überwacht wird.
 
 (2) Die zuständige Behörde kann Ausnahmen von § 21 Absatz 6 Satz 1 Nummer 1 für das Verbringen von Konsumeiern genehmigen, soweit sichergestellt ist, dass die Konsumeier
 
@@ -556,15 +856,31 @@ Die zuständige Behörde macht den Ausbruch der Geflügelpest sowie den Zeitpunk
 
 Abweichend von § 21 Absatz 6 Satz 1 Nummer 1 dürfen
 
-1. tierische Nebenprodukte, die die Anforderungen a)des Anhangs IV,b)des Anhangs X Kapitel II Abschnitt 1 Buchstabe B, Abschnitt 2 Buchstabe B, Abschnitt 3 Buchstabe B, Abschnitt 5 Buchstabe B und D, Abschnitt 6 Buchstabe B, Abschnitt 7 Buchstabe B, Abschnitt 8 Buchstabe B, Abschnitt 9 Buchstabe B,c)des Anhangs XI Kapitel I Abschnitt 2 undd)des Anhangs XIII Kapitel II Nummer 3 und 4der Verordnung (EU) Nr. 142/2011 der Kommission vom 25. Februar 2011 zur Durchführung der Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte sowie zur Durchführung der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter gemäß der genannten Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und Waren (ABl. L 54 vom 26.2.2011, S. 1) in der jeweils geltenden Fassung an die Verarbeitung erfüllen, des Anhangs IV, des Anhangs X Kapitel II Abschnitt 1 Buchstabe B, Abschnitt 2 Buchstabe B, Abschnitt 3 Buchstabe B, Abschnitt 5 Buchstabe B und D, Abschnitt 6 Buchstabe B, Abschnitt 7 Buchstabe B, Abschnitt 8 Buchstabe B, Abschnitt 9 Buchstabe B, des Anhangs XI Kapitel I Abschnitt 2 und des Anhangs XIII Kapitel II Nummer 3 und 4
+1. tierische Nebenprodukte, die die Anforderungen
+
+a) des Anhangs IV,
+
+b) des Anhangs X Kapitel II Abschnitt 1 Buchstabe B, Abschnitt 2 Buchstabe B, Abschnitt 3 Buchstabe B, Abschnitt 5 Buchstabe B und D, Abschnitt 6 Buchstabe B, Abschnitt 7 Buchstabe B, Abschnitt 8 Buchstabe B, Abschnitt 9 Buchstabe B,
+
+c) des Anhangs XI Kapitel I Abschnitt 2 und
+
+d) des Anhangs XIII Kapitel II Nummer 3 und 4
+
+der Verordnung (EU) Nr. 142/2011 der Kommission vom 25. Februar 2011 zur Durchführung der Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte sowie zur Durchführung der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter gemäß der genannten Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und Waren (ABl. L 54 vom 26.2.2011, S. 1) in der jeweils geltenden Fassung an die Verarbeitung erfüllen,
 
 2. von Geflügel oder Federwild stammende unbehandelte Federn oder Federteile, die die Anforderungen des Anhangs XIII Kapitel VII Abschnitt A Nummer 1 der Verordnung (EU) Nr. 142/2011 an das Inverkehrbringen erfüllen, aus dem Sperrbezirk,
 
 3. von Geflügel oder Federwild stammende Federn und Federteile, die einer Dampfspannung ausgesetzt oder nach einem anderen, die Abtötung des hochpathogenen aviären Influenzavirus gewährleistenden Verfahrens behandelt worden sind, aus dem Sperrbezirk,
 
-4. tierische Nebenprodukte a)zur Verarbeitung in einen Verarbeitungsbetrieb für Material der Kategorie 1 oder 2 nach Artikel 24 Absatz 1 Buchstabe a der Verordnung (EG) Nr. 1069/2009 oderb)in einen Betrieb im Inland, soweit die tierischen Nebenprodukte im Rahmen der Schlachtung nach § 22 Absatz 1 oder 2 angefallen sind, zur Verarbeitung in einen Verarbeitungsbetrieb für Material der Kategorie 1 oder 2 nach Artikel 24 Absatz 1 Buchstabe a der Verordnung (EG) Nr. 1069/2009 oder in einen Betrieb im Inland, soweit die tierischen Nebenprodukte im Rahmen der Schlachtung nach § 22 Absatz 1 oder 2 angefallen sind,
+4. tierische Nebenprodukte
+
+a) zur Verarbeitung in einen Verarbeitungsbetrieb für Material der Kategorie 1 oder 2 nach Artikel 24 Absatz 1 Buchstabe a der Verordnung (EG) Nr. 1069/2009 oder
+
+b) in einen Betrieb im Inland, soweit die tierischen Nebenprodukte im Rahmen der Schlachtung nach § 22 Absatz 1 oder 2 angefallen sind,
 
 5. Gülle oder Einstreu zur Behandlung in eine Biogas- oder Kompostierungsanlage nach Artikel 24 Absatz 1 Buchstabe g der Verordnung (EG) Nr. 1069/2009
+
+verbracht werden. Federn oder Federteile nach Satz 1 Nummer 2 und Federn oder Federteile nach Satz 1 Nummer 3 müssen beim Verbringen von einem Handelspapier nach Anhang VIII Kapitel III der Verordnung (EU) Nr. 142/2011 begleitet sein, aus dem im Hinblick auf Federn oder Federteile nach Satz 1 Nummer 3 hervorgeht, dass diese einer Dampfspannung ausgesetzt oder nach einem anderen Verfahren behandelt worden sind, das die Abtötung von Krankheitserregern gewährleistet. Satz 2 gilt nicht für behandelte Zierfedern, behandelte Federn, die von Reisenden zum eigenen Gebrauch im persönlichen Reisegepäck mitgeführt werden, oder behandelte Federn, die Privatpersonen zu nicht gewerblichen Zwecken zugesandt werden.
 
 ### § 26 — Reinigung und Desinfektion von Transportfahrzeugen
 
@@ -573,6 +889,8 @@ Transportfahrzeuge, mit denen
 1. gehaltene Vögel nach § 22 Absatz 1 Satz 1 Nummer 2 Buchstabe b, Absatz 3 Nummer 3 Buchstabe a oder Absatz 4 Nummer 1 oder Bruteier nach § 23 Absatz 1 Nummer 2 Buchstabe b Doppelbuchstabe cc befördert worden sind,
 
 2. Fleisch von Geflügel und Federwild sowie von aus diesem Fleisch hergestelltes Hackfleisch, Separatorenfleisch, Fleischzubereitungen oder Fleischerzeugnisse nach § 24 Absatz 1 oder frisches Fleisch nach § 24 Absatz 2 Nummer 1 oder tierische Nebenprodukte nach § 25 Satz 1 verbracht worden ist oder sind,
+
+sind unverzüglich nach jeder Beförderung nach näherer Anweisung der zuständigen Behörde zu reinigen oder zu desinfizieren.
 
 ### § 27 — Schutzmaßregeln in Bezug auf das Beobachtungsgebiet
 
@@ -602,11 +920,45 @@ Transportfahrzeuge, mit denen
 
 (2) Die zuständige Behörde kann ferner Ausnahmen von § 27 Absatz 4 Nummer 1 genehmigen für das Verbringen von
 
-1. Geflügel, soweit a)das Geflügel innerhalb von 24 Stunden vor dem Versand zur Schlachtung von der zuständigen Behörde klinisch mit negativem Ergebnis auf Geflügelpest untersucht worden ist,b)sichergestellt ist, dass aa)das Geflügel in eine Schlachtstätte in dem Beobachtungsgebiet oder in eine von der zuständigen Behörde bezeichnete Schlachtstätte außerhalb des Beobachtungsgebiets verbracht wird undbb)die für die bezeichnete Schlachtstätte zuständige Behörde aaa)dem Versand des Geflügels zugestimmt hat undbbb)die für die Geflügelhaltung zuständige Behörde unverzüglich über die durchgeführte Schlachtung unterrichtet, das Geflügel innerhalb von 24 Stunden vor dem Versand zur Schlachtung von der zuständigen Behörde klinisch mit negativem Ergebnis auf Geflügelpest untersucht worden ist, sichergestellt ist, dass aa)das Geflügel in eine Schlachtstätte in dem Beobachtungsgebiet oder in eine von der zuständigen Behörde bezeichnete Schlachtstätte außerhalb des Beobachtungsgebiets verbracht wird undbb)die für die bezeichnete Schlachtstätte zuständige Behörde aaa)dem Versand des Geflügels zugestimmt hat undbbb)die für die Geflügelhaltung zuständige Behörde unverzüglich über die durchgeführte Schlachtung unterrichtet, das Geflügel in eine Schlachtstätte in dem Beobachtungsgebiet oder in eine von der zuständigen Behörde bezeichnete Schlachtstätte außerhalb des Beobachtungsgebiets verbracht wird und die für die bezeichnete Schlachtstätte zuständige Behörde aaa)dem Versand des Geflügels zugestimmt hat undbbb)die für die Geflügelhaltung zuständige Behörde unverzüglich über die durchgeführte Schlachtung unterrichtet, dem Versand des Geflügels zugestimmt hat und die für die Geflügelhaltung zuständige Behörde unverzüglich über die durchgeführte Schlachtung unterrichtet,
+1. Geflügel, soweit
 
-2. Legehennen oder Truthühnern in einen Bestand im Inland, soweit a)die für den Herkunftsbestand zuständige Behörde die für den Bestimmungsbestand zuständige Behörde über den Versand unterrichtet hat undb)sichergestellt ist, dass aa)die Legehennen oder Truthühner innerhalb von 24 Stunden vor dem Versand von der zuständigen Behörde klinisch mit negativem Ergebnis auf Geflügelpest untersucht werden,bb)sich in dem Stall des Bestimmungsbestandes, in den die Legehennen oder Truthühner verbracht werden sollen, kein Geflügel befindet,cc)der Bestimmungsbestand amtlich überwacht wird und,dd)für den Fall, dass der Bestimmungsbestand außerhalb eines Sperrbezirks oder Beobachtungsgebiets gelegen ist, der Tierhalter des Bestimmungsbestandes die Legehennen oder Truthühner mindestens 21 Tage in diesem Bestand hält, die für den Herkunftsbestand zuständige Behörde die für den Bestimmungsbestand zuständige Behörde über den Versand unterrichtet hat und sichergestellt ist, dass aa)die Legehennen oder Truthühner innerhalb von 24 Stunden vor dem Versand von der zuständigen Behörde klinisch mit negativem Ergebnis auf Geflügelpest untersucht werden,bb)sich in dem Stall des Bestimmungsbestandes, in den die Legehennen oder Truthühner verbracht werden sollen, kein Geflügel befindet,cc)der Bestimmungsbestand amtlich überwacht wird und,dd)für den Fall, dass der Bestimmungsbestand außerhalb eines Sperrbezirks oder Beobachtungsgebiets gelegen ist, der Tierhalter des Bestimmungsbestandes die Legehennen oder Truthühner mindestens 21 Tage in diesem Bestand hält, die Legehennen oder Truthühner innerhalb von 24 Stunden vor dem Versand von der zuständigen Behörde klinisch mit negativem Ergebnis auf Geflügelpest untersucht werden, sich in dem Stall des Bestimmungsbestandes, in den die Legehennen oder Truthühner verbracht werden sollen, kein Geflügel befindet, der Bestimmungsbestand amtlich überwacht wird und, für den Fall, dass der Bestimmungsbestand außerhalb eines Sperrbezirks oder Beobachtungsgebiets gelegen ist, der Tierhalter des Bestimmungsbestandes die Legehennen oder Truthühner mindestens 21 Tage in diesem Bestand hält,
+a) das Geflügel innerhalb von 24 Stunden vor dem Versand zur Schlachtung von der zuständigen Behörde klinisch mit negativem Ergebnis auf Geflügelpest untersucht worden ist,
 
-3. Eintagsküken a)in einen Bestand im Inland, soweit aa)die für den Herkunftsbestand zuständige Behörde die für den Bestimmungsbestand zuständige Behörde über den Versand unterrichtet hat undbb)sichergestellt ist, dass der Bestimmungsbestand amtlich überwacht wird und, für den Fall, dass der Bestimmungsbestand außerhalb eines Sperrbezirks oder Beobachtungsgebiets gelegen ist, der Tierhalter des Bestimmungsbestandes die Eintagsküken mindestens 21 Tage in diesem Bestand hält,oderb)in einen Bestand im Inland oder in einen anderen Mitgliedstaat, wenn die Eintagsküken aus Bruteiern geschlüpft sind, die von außerhalb des Sperrbezirks oder des Beobachtungsgebiets stammen, und die Eintagsküken oder Bruteier nicht mit Eintagsküken oder Bruteiern aus dem Sperrbezirk oder dem Beobachtungsgebiet in Berührung gekommen sind, in einen Bestand im Inland, soweit aa)die für den Herkunftsbestand zuständige Behörde die für den Bestimmungsbestand zuständige Behörde über den Versand unterrichtet hat undbb)sichergestellt ist, dass der Bestimmungsbestand amtlich überwacht wird und, für den Fall, dass der Bestimmungsbestand außerhalb eines Sperrbezirks oder Beobachtungsgebiets gelegen ist, der Tierhalter des Bestimmungsbestandes die Eintagsküken mindestens 21 Tage in diesem Bestand hält,oder die für den Herkunftsbestand zuständige Behörde die für den Bestimmungsbestand zuständige Behörde über den Versand unterrichtet hat und sichergestellt ist, dass der Bestimmungsbestand amtlich überwacht wird und, für den Fall, dass der Bestimmungsbestand außerhalb eines Sperrbezirks oder Beobachtungsgebiets gelegen ist, der Tierhalter des Bestimmungsbestandes die Eintagsküken mindestens 21 Tage in diesem Bestand hält, in einen Bestand im Inland oder in einen anderen Mitgliedstaat, wenn die Eintagsküken aus Bruteiern geschlüpft sind, die von außerhalb des Sperrbezirks oder des Beobachtungsgebiets stammen, und die Eintagsküken oder Bruteier nicht mit Eintagsküken oder Bruteiern aus dem Sperrbezirk oder dem Beobachtungsgebiet in Berührung gekommen sind,
+b) sichergestellt ist, dass
+
+aa) das Geflügel in eine Schlachtstätte in dem Beobachtungsgebiet oder in eine von der zuständigen Behörde bezeichnete Schlachtstätte außerhalb des Beobachtungsgebiets verbracht wird und
+
+bb) die für die bezeichnete Schlachtstätte zuständige Behörde
+
+aaa) dem Versand des Geflügels zugestimmt hat und
+
+bbb) die für die Geflügelhaltung zuständige Behörde unverzüglich über die durchgeführte Schlachtung unterrichtet,
+
+2. Legehennen oder Truthühnern in einen Bestand im Inland, soweit
+
+a) die für den Herkunftsbestand zuständige Behörde die für den Bestimmungsbestand zuständige Behörde über den Versand unterrichtet hat und
+
+b) sichergestellt ist, dass
+
+aa) die Legehennen oder Truthühner innerhalb von 24 Stunden vor dem Versand von der zuständigen Behörde klinisch mit negativem Ergebnis auf Geflügelpest untersucht werden,
+
+bb) sich in dem Stall des Bestimmungsbestandes, in den die Legehennen oder Truthühner verbracht werden sollen, kein Geflügel befindet,
+
+cc) der Bestimmungsbestand amtlich überwacht wird und,
+
+dd) für den Fall, dass der Bestimmungsbestand außerhalb eines Sperrbezirks oder Beobachtungsgebiets gelegen ist, der Tierhalter des Bestimmungsbestandes die Legehennen oder Truthühner mindestens 21 Tage in diesem Bestand hält,
+
+3. Eintagsküken
+
+a) in einen Bestand im Inland, soweit
+
+aa) die für den Herkunftsbestand zuständige Behörde die für den Bestimmungsbestand zuständige Behörde über den Versand unterrichtet hat und
+
+bb) sichergestellt ist, dass der Bestimmungsbestand amtlich überwacht wird und, für den Fall, dass der Bestimmungsbestand außerhalb eines Sperrbezirks oder Beobachtungsgebiets gelegen ist, der Tierhalter des Bestimmungsbestandes die Eintagsküken mindestens 21 Tage in diesem Bestand hält,
+
+oder
+
+b) in einen Bestand im Inland oder in einen anderen Mitgliedstaat, wenn die Eintagsküken aus Bruteiern geschlüpft sind, die von außerhalb des Sperrbezirks oder des Beobachtungsgebiets stammen, und die Eintagsküken oder Bruteier nicht mit Eintagsküken oder Bruteiern aus dem Sperrbezirk oder dem Beobachtungsgebiet in Berührung gekommen sind,
 
 4. in Gefangenschaft gehaltenen Vögeln anderer Arten, soweit sichergestellt ist, dass diese Vögel nicht mit im Bestand gehaltenem Geflügel in Kontakt gekommen sind.
 
@@ -614,9 +966,31 @@ Transportfahrzeuge, mit denen
 
 (1) Die zuständige Behörde kann Ausnahmen von § 27 Absatz 4 Nummer 1 genehmigen für das Verbringen von
 
-1. Bruteiern, soweit a)sichergestellt ist, dass aa)die Bruteier aaa)in eine von der zuständigen Behörde bezeichnete Brüterei verbracht,bbb)vor dem Verbringen desinfiziert undccc)in einem verplombten Transportfahrzeug oder unter amtlicher Überwachung befördertwerden,bb)die Rückverfolgbarkeit der Bruteier gewährleistet ist undb)die für den Elterntierbestand zuständige Behörde die für den Bestimmungsort zuständige Behörde über den Versand unterrichtet hat, sichergestellt ist, dass aa)die Bruteier aaa)in eine von der zuständigen Behörde bezeichnete Brüterei verbracht,bbb)vor dem Verbringen desinfiziert undccc)in einem verplombten Transportfahrzeug oder unter amtlicher Überwachung befördertwerden,bb)die Rückverfolgbarkeit der Bruteier gewährleistet ist und die Bruteier aaa)in eine von der zuständigen Behörde bezeichnete Brüterei verbracht,bbb)vor dem Verbringen desinfiziert undccc)in einem verplombten Transportfahrzeug oder unter amtlicher Überwachung befördertwerden, in eine von der zuständigen Behörde bezeichnete Brüterei verbracht, vor dem Verbringen desinfiziert und in einem verplombten Transportfahrzeug oder unter amtlicher Überwachung befördert die Rückverfolgbarkeit der Bruteier gewährleistet ist und die für den Elterntierbestand zuständige Behörde die für den Bestimmungsort zuständige Behörde über den Versand unterrichtet hat,
+1. Bruteiern, soweit
 
-2. Konsumeiern, soweit sichergestellt ist, dass die Konsumeier a)in eine von der zuständigen Behörde bezeichnete Packstelle befördert und dort in Einwegverpackungen verpackt werden,b)in einen Verarbeitungsbetrieb für Eiprodukte nach Anhang III Abschnitt X Kapitel II der Verordnung (EG) Nr. 853/2004 verbracht werden und dort nach Maßgabe des Anhangs II Kapitel XI der Verordnung (EG) Nr. 852/2004 behandelt werden oderc)unschädlich beseitigt werden. in eine von der zuständigen Behörde bezeichnete Packstelle befördert und dort in Einwegverpackungen verpackt werden, in einen Verarbeitungsbetrieb für Eiprodukte nach Anhang III Abschnitt X Kapitel II der Verordnung (EG) Nr. 853/2004 verbracht werden und dort nach Maßgabe des Anhangs II Kapitel XI der Verordnung (EG) Nr. 852/2004 behandelt werden oder unschädlich beseitigt werden.
+a) sichergestellt ist, dass
+
+aa) die Bruteier
+
+aaa) in eine von der zuständigen Behörde bezeichnete Brüterei verbracht,
+
+bbb) vor dem Verbringen desinfiziert und
+
+ccc) in einem verplombten Transportfahrzeug oder unter amtlicher Überwachung befördert
+
+werden,
+
+bb) die Rückverfolgbarkeit der Bruteier gewährleistet ist und
+
+b) die für den Elterntierbestand zuständige Behörde die für den Bestimmungsort zuständige Behörde über den Versand unterrichtet hat,
+
+2. Konsumeiern, soweit sichergestellt ist, dass die Konsumeier
+
+a) in eine von der zuständigen Behörde bezeichnete Packstelle befördert und dort in Einwegverpackungen verpackt werden,
+
+b) in einen Verarbeitungsbetrieb für Eiprodukte nach Anhang III Abschnitt X Kapitel II der Verordnung (EG) Nr. 853/2004 verbracht werden und dort nach Maßgabe des Anhangs II Kapitel XI der Verordnung (EG) Nr. 852/2004 behandelt werden oder
+
+c) unschädlich beseitigt werden.
 
 (2) Die zuständige Behörde kann ferner Ausnahmen von § 27 Absatz 4 Nummer 1 für das Verbringen von Bruteiern in eine wissenschaftliche oder pharmazeutische Einrichtung genehmigen.
 
@@ -630,11 +1004,19 @@ Transportfahrzeuge, mit denen
 
 2. zur Durchführung von Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union auf dem Gebiet der Tierseuchenbekämpfung
 
+erforderlich ist.
+
 (2) Im Falle der Festlegung einer Kontrollzone
 
 1. bringt die zuständige Behörde an den Hauptzufahrtswegen zu der Kontrollzone Schilder mit der deutlichen und haltbaren Aufschrift „Geflügelpest – Kontrollzone“ gut sichtbar an,
 
-2. kann die zuständige Behörde für die in der Kontrollzone gehaltenen Vögel a)serologische oder virologische Untersuchungen oderb)unter Berücksichtigung des Anhangs IV der Richtlinie 2005/94/EG die Tötunganordnen, soweit dies aus Gründen der Tierseuchenbekämpfung, insbesondere zur unverzüglichen Beseitigung eines Infektionsherdes, erforderlich ist. serologische oder virologische Untersuchungen oder unter Berücksichtigung des Anhangs IV der Richtlinie 2005/94/EG die Tötung
+2. kann die zuständige Behörde für die in der Kontrollzone gehaltenen Vögel
+
+a) serologische oder virologische Untersuchungen oder
+
+b) unter Berücksichtigung des Anhangs IV der Richtlinie 2005/94/EG die Tötung
+
+anordnen, soweit dies aus Gründen der Tierseuchenbekämpfung, insbesondere zur unverzüglichen Beseitigung eines Infektionsherdes, erforderlich ist.
 
 (2a) § 21 Absatz 2 gilt entsprechend.
 
@@ -642,7 +1024,21 @@ Transportfahrzeuge, mit denen
 
 1. 15 Tagen nach der Festlegung gehaltene Vögel, ausgenommen Eintagsküken,
 
-2. 30 Tagen nach der Festlegung a)Eintagsküken und Bruteier,b)in Gefangenschaft gehaltene Vögel anderer Arten undc)frisches Fleisch von Geflügel und Federwild sowie tierische Nebenprodukte von Geflügel Eintagsküken und Bruteier, in Gefangenschaft gehaltene Vögel anderer Arten und frisches Fleisch von Geflügel und Federwild sowie tierische Nebenprodukte von Geflügel
+2. 30 Tagen nach der Festlegung
+
+a) Eintagsküken und Bruteier,
+
+b) in Gefangenschaft gehaltene Vögel anderer Arten und
+
+c) frisches Fleisch von Geflügel und Federwild sowie tierische Nebenprodukte von Geflügel
+
+aus einem Bestand nicht verbracht werden. In der Kontrollzone dürfen ferner für die Dauer von 30 Tagen nach deren Festlegung
+
+1. gehaltene Vögel und Bruteier und
+
+2. frisches Fleisch von Geflügel und Federwild sowie tierische Nebenprodukte
+
+in einen Geflügelbestand oder eine sonstige Vogelhaltung nicht verbracht werden. Satz 2 gilt nicht für Bruteier, frisches Fleisch von Geflügel oder Federwild oder tierische Nebenprodukte, die außerhalb eines Sperrbezirks nach § 21 Absatz 1, eines Beobachtungsgebiets nach § 27 Absatz 1 oder einer Kontrollzone nach Absatz 1 gewonnen oder hergestellt worden ist oder sind und sich zu keiner Zeit in einem dieser Gebiete befunden hat oder haben.
 
 (4) Liegt ein Bestand oder eine sonstige Vogelhaltung sowohl in einem Sperrbezirk nach § 21 Absatz 1, in einem Beobachtungsgebiet nach § 27 Absatz 1 oder in einer Kontrollzone nach Absatz 1 als auch in einem Sperrbezirk oder einem Beobachtungsgebiet nach § 55 Absatz 1 oder 3, sind die jeweils strengeren Schutzregeln anzuwenden.
 
@@ -676,7 +1072,11 @@ Transportfahrzeuge, mit denen
 
 1. im Inland oder
 
-2. in einem Mitgliedstaat oder einem Drittland, soweit a)die zuständige Behörde des Mitgliedstaates oder des Drittlandes zugestimmt hat, oderb)die Bruteier in einem Bestand erzeugt worden sind, in dem serologische Stichprobenuntersuchungen des Geflügels durchgeführt worden sind, um mit einer Wahrscheinlichkeit von 95 vom Hundert und einer angenommenen Rate von 5 vom Hundert von Geflügelpest befallene Tiere zu erkennen und die Rückverfolgbarkeit der Bruteier sichergestellt ist. die zuständige Behörde des Mitgliedstaates oder des Drittlandes zugestimmt hat, oder die Bruteier in einem Bestand erzeugt worden sind, in dem serologische Stichprobenuntersuchungen des Geflügels durchgeführt worden sind, um mit einer Wahrscheinlichkeit von 95 vom Hundert und einer angenommenen Rate von 5 vom Hundert von Geflügelpest befallene Tiere zu erkennen und die Rückverfolgbarkeit der Bruteier sichergestellt ist.
+2. in einem Mitgliedstaat oder einem Drittland, soweit
+
+a) die zuständige Behörde des Mitgliedstaates oder des Drittlandes zugestimmt hat, oder
+
+b) die Bruteier in einem Bestand erzeugt worden sind, in dem serologische Stichprobenuntersuchungen des Geflügels durchgeführt worden sind, um mit einer Wahrscheinlichkeit von 95 vom Hundert und einer angenommenen Rate von 5 vom Hundert von Geflügelpest befallene Tiere zu erkennen und die Rückverfolgbarkeit der Bruteier sichergestellt ist.
 
 (2) In den Fällen des Absatzes 1 Nummer 2 muss, soweit bei einem gehaltenen Vogel hochpathogenes aviäres Influenzavirus des Subtyps H5N1 amtlich festgestellt worden ist, die Gesundheitsbescheinigung nach dem Muster 1 des Anhangs IV der Richtlinie 2009/158/EG, die Sendungen von Bruteiern beim Verbringen in andere Mitgliedstaaten begleitet, folgenden Vermerk enthalten: „Diese Sendung erfüllt die Hygienebedingungen der Entscheidung 2006/415/EG der Kommission“.
 
@@ -690,6 +1090,14 @@ Ist Geflügelpest bei einem gehaltenen Vogel amtlich festgestellt, kann die zust
 
 2. im Falle leerstehender Gebäude oder Einrichtungen zur Haltung von Vögeln frühestens 30 Tage nach Erlass der Anordnung
 
+wiederbelegt werden dürfen. Die Anordnung darf nur ergehen,
+
+1. für ein Gebiet, in dem mindestens 500 Stück Geflügel pro Quadratkilometer gehalten werden, und
+
+2. soweit eine von der zuständigen Behörde durchgeführte Risikobewertung ergeben hat, dass die Anordnung aus Gründen der Tierseuchenbekämpfung erforderlich ist.
+
+Die Anordnung ist auf die erforderlichen Vogelarten zu beschränken.
+
 ### § 33 — Risikobewertung
 
 Eine Genehmigung nach § 22 bis § 24, § 28, § 29, § 31 und § 32 darf nur erteilt werden, soweit sichergestellt ist, dass
@@ -697,6 +1105,8 @@ Eine Genehmigung nach § 22 bis § 24, § 28, § 29, § 31 und § 32 darf nur er
 1. die Gesundheit von Vögeln und
 
 2. die tierseuchenrechtlichen Anforderungen, die die von Vögeln gewonnenen Erzeugnisse beim Inverkehrbringen, beim innergemeinschaftlichen Verbringen und bei der Ausfuhr erfüllen müssen,
+
+nicht beeinträchtigt werden.
 
 ### § 34 — Seuchenausbruch in einem benachbarten Mitgliedstaat
 
@@ -714,7 +1124,13 @@ Wird auf einem Gebiet eines benachbarten Mitgliedstaates oder Drittlandes der Ve
 
 1. ordnet die zuständige Behörde eine Untersuchung nach Kapitel IV Nummer 8.5 des Anhangs der Entscheidung 2006/437/EG an,
 
-2. kann die zuständige Behörde, soweit dies aus Gründen der Tierseuchenbekämpfung erforderlich ist, a)unter Berücksichtigung des Anhangs IV der Richtlinie 2005/94/EG die Tötung und unschädliche Beseitigung,b)zusätzlich zu den Untersuchungen nach Nummer 1 eine serologische und virologische Untersuchungder gehaltenen Vögel des Bestandes anordnen, unter Berücksichtigung des Anhangs IV der Richtlinie 2005/94/EG die Tötung und unschädliche Beseitigung, zusätzlich zu den Untersuchungen nach Nummer 1 eine serologische und virologische Untersuchung
+2. kann die zuständige Behörde, soweit dies aus Gründen der Tierseuchenbekämpfung erforderlich ist,
+
+a) unter Berücksichtigung des Anhangs IV der Richtlinie 2005/94/EG die Tötung und unschädliche Beseitigung,
+
+b) zusätzlich zu den Untersuchungen nach Nummer 1 eine serologische und virologische Untersuchung
+
+der gehaltenen Vögel des Bestandes anordnen,
 
 3. gilt § 15 Absatz 2 Satz 1 Nummer 2 bis 8, Satz 2 und Absatz 4 entsprechend.
 
@@ -724,7 +1140,11 @@ Wird auf einem Gebiet eines benachbarten Mitgliedstaates oder Drittlandes der Ve
 
 1. eine zustimmende Entscheidung der Kommission zur Durchführung der Notimpfung ergangen ist und
 
-2. bei gehaltenen Vögeln a)Geflügelpest amtlich festgestellt worden ist und die Geflügelpest sich auszubreiten droht,b)Geflügelpest in einem benachbarten Mitgliedstaat oder einem Drittland eine Einschleppung der Geflügelpest in das Inland befürchten lässt. Geflügelpest amtlich festgestellt worden ist und die Geflügelpest sich auszubreiten droht, Geflügelpest in einem benachbarten Mitgliedstaat oder einem Drittland eine Einschleppung der Geflügelpest in das Inland befürchten lässt.
+2. bei gehaltenen Vögeln
+
+a) Geflügelpest amtlich festgestellt worden ist und die Geflügelpest sich auszubreiten droht,
+
+b) Geflügelpest in einem benachbarten Mitgliedstaat oder einem Drittland eine Einschleppung der Geflügelpest in das Inland befürchten lässt.
 
 (2) Die zuständige Behörde übermittelt vor der Genehmigung der Notimpfung dem Bundesministerium zum Zwecke der Weiterleitung an die Kommission einen Impfplan, der die Angaben nach § 8 Absatz 4 Nummer 2 enthält.
 
@@ -736,29 +1156,61 @@ Wird auf einem Gebiet eines benachbarten Mitgliedstaates oder Drittlandes der Ve
 
 3. gehaltene Vögel und Eier nicht in einen im Impfgebiet gelegenen Bestand
 
+verbracht werden.
+
 (4) Im Falle der Anordnung einer Notimpfung gilt § 9 entsprechend.
 
 ### § 37 — Ausnahmen für das Verbringen innerhalb des Impfgebiets
 
 Die zuständige Behörde kann Ausnahmen von § 36 Absatz 3 Nummer 1 genehmigen für das Verbringen innerhalb des Impfgebiets von
 
-1. gehaltenen Vögeln, soweit a)die Vögel gegen Geflügelpest geimpft worden sind,b)die Vögel nach Maßgabe des Kapitels IV Nummer 8.24 Buchstabe b des Anhangs der Entscheidung 2006/437/EG untersucht worden sind undc)sichergestellt ist, dass die Vögel in einen Stall oder sonstigen Standort verbracht werden, in dem kein Geflügel oder nur gegen Geflügelpest geimpftes Geflügel gehalten wird, die Vögel gegen Geflügelpest geimpft worden sind, die Vögel nach Maßgabe des Kapitels IV Nummer 8.24 Buchstabe b des Anhangs der Entscheidung 2006/437/EG untersucht worden sind und sichergestellt ist, dass die Vögel in einen Stall oder sonstigen Standort verbracht werden, in dem kein Geflügel oder nur gegen Geflügelpest geimpftes Geflügel gehalten wird,
+1. gehaltenen Vögeln, soweit
 
-2. Geflügel unmittelbar zur Schlachtung in eine von der zuständigen Behörde bezeichnete Schlachtstätte, soweit sichergestellt ist, dass a)die für die bezeichnete Schlachtstätte zuständige Behörde spätestens 24 Stunden vor dem Versand des Geflügels über den Versand unterrichtet wird und die für die bezeichnete Schlachtstätte zuständige Behörde die für die Geflügelhaltung zuständige Behörde unverzüglich über die durchgeführte Schlachtung unterrichtet undb)das Geflügel vor dem Verbringen nach Nummer 1 Buchstabe a untersucht worden ist, die für die bezeichnete Schlachtstätte zuständige Behörde spätestens 24 Stunden vor dem Versand des Geflügels über den Versand unterrichtet wird und die für die bezeichnete Schlachtstätte zuständige Behörde die für die Geflügelhaltung zuständige Behörde unverzüglich über die durchgeführte Schlachtung unterrichtet und das Geflügel vor dem Verbringen nach Nummer 1 Buchstabe a untersucht worden ist,
+a) die Vögel gegen Geflügelpest geimpft worden sind,
 
-3. Eintagsküken, soweit sie aus Bruteiern geschlüpft sind, a)deren Rückverfolgbarkeit gewährleistet ist,b)die aus einem Bestand stammen, dessen gehaltene Vögel nach Maßgabe des Kapitels IV Nummer 8.24 Buchstabe a des Anhangs der Entscheidung 2006/437/EG untersucht worden sind, undc)die vor dem Versand nach näherer Anweisung der zuständigen Behörde desinfiziert und in eine von der zuständigen Behörde bezeichnete Brüterei befördert worden sind, deren Rückverfolgbarkeit gewährleistet ist, die aus einem Bestand stammen, dessen gehaltene Vögel nach Maßgabe des Kapitels IV Nummer 8.24 Buchstabe a des Anhangs der Entscheidung 2006/437/EG untersucht worden sind, und die vor dem Versand nach näherer Anweisung der zuständigen Behörde desinfiziert und in eine von der zuständigen Behörde bezeichnete Brüterei befördert worden sind,
+b) die Vögel nach Maßgabe des Kapitels IV Nummer 8.24 Buchstabe b des Anhangs der Entscheidung 2006/437/EG untersucht worden sind und
+
+c) sichergestellt ist, dass die Vögel in einen Stall oder sonstigen Standort verbracht werden, in dem kein Geflügel oder nur gegen Geflügelpest geimpftes Geflügel gehalten wird,
+
+2. Geflügel unmittelbar zur Schlachtung in eine von der zuständigen Behörde bezeichnete Schlachtstätte, soweit sichergestellt ist, dass
+
+a) die für die bezeichnete Schlachtstätte zuständige Behörde spätestens 24 Stunden vor dem Versand des Geflügels über den Versand unterrichtet wird und die für die bezeichnete Schlachtstätte zuständige Behörde die für die Geflügelhaltung zuständige Behörde unverzüglich über die durchgeführte Schlachtung unterrichtet und
+
+b) das Geflügel vor dem Verbringen nach Nummer 1 Buchstabe a untersucht worden ist,
+
+3. Eintagsküken, soweit sie aus Bruteiern geschlüpft sind,
+
+a) deren Rückverfolgbarkeit gewährleistet ist,
+
+b) die aus einem Bestand stammen, dessen gehaltene Vögel nach Maßgabe des Kapitels IV Nummer 8.24 Buchstabe a des Anhangs der Entscheidung 2006/437/EG untersucht worden sind, und
+
+c) die vor dem Versand nach näherer Anweisung der zuständigen Behörde desinfiziert und in eine von der zuständigen Behörde bezeichnete Brüterei befördert worden sind,
 
 4. Bruteiern, die die Anforderungen nach Nummer 3 erfüllen,
 
-5. Konsumeiern, die aus einem Bestand stammen, dessen Legehennen nach Maßgabe des Kapitels IV Nummer 8.24 Buchstabe a des Anhangs der Entscheidung 2006/437/EG untersucht worden sind und die unmittelbar a)in eine von der zuständigen Behörde bezeichnete Packstelle verbracht und dort in Einwegpackungen verpackt werden oderb)in einen Verarbeitungsbetrieb für Eiprodukte nach Anhang III Abschnitt X Kapitel II der Verordnung (EG) Nr. 853/2004 verbracht und dort nach Maßgabe des Anhangs II Kapitel XI der Verordnung (EG) Nr. 852/2004 behandelt werden. in eine von der zuständigen Behörde bezeichnete Packstelle verbracht und dort in Einwegpackungen verpackt werden oder in einen Verarbeitungsbetrieb für Eiprodukte nach Anhang III Abschnitt X Kapitel II der Verordnung (EG) Nr. 853/2004 verbracht und dort nach Maßgabe des Anhangs II Kapitel XI der Verordnung (EG) Nr. 852/2004 behandelt werden.
+5. Konsumeiern, die aus einem Bestand stammen, dessen Legehennen nach Maßgabe des Kapitels IV Nummer 8.24 Buchstabe a des Anhangs der Entscheidung 2006/437/EG untersucht worden sind und die unmittelbar
+
+a) in eine von der zuständigen Behörde bezeichnete Packstelle verbracht und dort in Einwegpackungen verpackt werden oder
+
+b) in einen Verarbeitungsbetrieb für Eiprodukte nach Anhang III Abschnitt X Kapitel II der Verordnung (EG) Nr. 853/2004 verbracht und dort nach Maßgabe des Anhangs II Kapitel XI der Verordnung (EG) Nr. 852/2004 behandelt werden.
+
+In den Fällen des Satzes 1 Nummer 3 muss ferner sichergestellt sein, dass die Eintagsküken in einen Stall oder sonstigen Standort verbracht werden, in dem kein Geflügel oder nur gegen Geflügelpest geimpftes Geflügel gehalten wird.
 
 ### § 38 — Ausnahmen für das Verbringen aus dem Impfgebiet
 
 (1) Die zuständige Behörde kann Ausnahmen von § 36 Absatz 3 Nummer 1 genehmigen für das Verbringen gehaltener Vögel aus einem im Impfgebiet gelegenen Bestand
 
-1. in einen Bestand außerhalb des Impfgebiets, soweit die gehaltenen Vögel nicht gegen Geflügelpest geimpft worden sind und sichergestellt ist, dass a)sie in einen Stall oder sonstigen Standort verbracht werden, in dem kein Geflügel gehalten wird undb)die Maßnahmen nach Maßgabe des Kapitels IV Nummer 8.24 Buchstabe b des Anhangs der Entscheidung 2006/437/EG durchgeführt worden sind, sie in einen Stall oder sonstigen Standort verbracht werden, in dem kein Geflügel gehalten wird und die Maßnahmen nach Maßgabe des Kapitels IV Nummer 8.24 Buchstabe b des Anhangs der Entscheidung 2006/437/EG durchgeführt worden sind,
+1. in einen Bestand außerhalb des Impfgebiets, soweit die gehaltenen Vögel nicht gegen Geflügelpest geimpft worden sind und sichergestellt ist, dass
 
-2. in eine Schlachtstätte außerhalb des Impfgebiets, soweit Geflügel unmittelbar zur Schlachtung in eine von der zuständigen Behörde bezeichnete Schlachtstätte verbracht wird und sichergestellt ist, dass a)die für die bezeichnete Schlachtstätte zuständige Behörde spätestens 24 Stunden vor dem Versand des Geflügels über den Versand unterrichtet wird und die für die bezeichnete Schlachtstätte zuständige Behörde die für die Geflügelhaltung zuständige Behörde unverzüglich über die durchgeführte Schlachtung unterrichtet undb)die Maßnahmen nach Maßgabe des Kapitels IV Nummer 8.24 Buchstabe b des Anhangs der Entscheidung 2006/437/EG durchgeführt worden sind. die für die bezeichnete Schlachtstätte zuständige Behörde spätestens 24 Stunden vor dem Versand des Geflügels über den Versand unterrichtet wird und die für die bezeichnete Schlachtstätte zuständige Behörde die für die Geflügelhaltung zuständige Behörde unverzüglich über die durchgeführte Schlachtung unterrichtet und die Maßnahmen nach Maßgabe des Kapitels IV Nummer 8.24 Buchstabe b des Anhangs der Entscheidung 2006/437/EG durchgeführt worden sind.
+a) sie in einen Stall oder sonstigen Standort verbracht werden, in dem kein Geflügel gehalten wird und
+
+b) die Maßnahmen nach Maßgabe des Kapitels IV Nummer 8.24 Buchstabe b des Anhangs der Entscheidung 2006/437/EG durchgeführt worden sind,
+
+2. in eine Schlachtstätte außerhalb des Impfgebiets, soweit Geflügel unmittelbar zur Schlachtung in eine von der zuständigen Behörde bezeichnete Schlachtstätte verbracht wird und sichergestellt ist, dass
+
+a) die für die bezeichnete Schlachtstätte zuständige Behörde spätestens 24 Stunden vor dem Versand des Geflügels über den Versand unterrichtet wird und die für die bezeichnete Schlachtstätte zuständige Behörde die für die Geflügelhaltung zuständige Behörde unverzüglich über die durchgeführte Schlachtung unterrichtet und
+
+b) die Maßnahmen nach Maßgabe des Kapitels IV Nummer 8.24 Buchstabe b des Anhangs der Entscheidung 2006/437/EG durchgeführt worden sind.
 
 (2) Die zuständige Behörde kann Ausnahmen von § 36 Absatz 3 Nummer 1 genehmigen für das Verbringen von Eintagsküken aus einem im Impfgebiet gelegenen Bestand in einen Bestand außerhalb des Impfgebiets, soweit die Eintagsküken
 
@@ -774,9 +1226,19 @@ Die zuständige Behörde kann Ausnahmen von § 36 Absatz 3 Nummer 1 genehmigen f
 
 2. Konsumeiern die Anforderungen nach § 37 Satz 1 Nummer 5
 
+erfüllt werden.
+
 (4) Die zuständige Behörde kann ferner Ausnahmen von § 36 Absatz 3 Nummer 2 genehmigen für das Verbringen von Fleisch, das von im Impfgebiet gehaltenem Geflügel gewonnen worden ist, soweit im Falle der Gewinnung von Fleisch von
 
-1. geimpftem Geflügel a)die Tiere mit einem Impfstoff geimpft worden sind, der es ermöglicht, geimpfte und infizierte Vögel von geimpften und nicht infizierten Vögeln zu unterscheiden,b)die Maßnahmen nach Maßgabe des Kapitels IV Nummer 8.24 Buchstabe b des Anhangs der Entscheidung 2006/437/EG durchgeführt worden sind,c)die Tiere längstens 48 Stunden vor dem Verbringen von der zuständigen Behörde klinisch mit negativem Ergebnis auf Geflügelpest untersucht worden sind undd)sichergestellt ist, dass die Tiere in eine von der zuständigen Behörde bezeichnete Schlachtstätte verbracht werden, oder die Tiere mit einem Impfstoff geimpft worden sind, der es ermöglicht, geimpfte und infizierte Vögel von geimpften und nicht infizierten Vögeln zu unterscheiden, die Maßnahmen nach Maßgabe des Kapitels IV Nummer 8.24 Buchstabe b des Anhangs der Entscheidung 2006/437/EG durchgeführt worden sind, die Tiere längstens 48 Stunden vor dem Verbringen von der zuständigen Behörde klinisch mit negativem Ergebnis auf Geflügelpest untersucht worden sind und sichergestellt ist, dass die Tiere in eine von der zuständigen Behörde bezeichnete Schlachtstätte verbracht werden, oder
+1. geimpftem Geflügel
+
+a) die Tiere mit einem Impfstoff geimpft worden sind, der es ermöglicht, geimpfte und infizierte Vögel von geimpften und nicht infizierten Vögeln zu unterscheiden,
+
+b) die Maßnahmen nach Maßgabe des Kapitels IV Nummer 8.24 Buchstabe b des Anhangs der Entscheidung 2006/437/EG durchgeführt worden sind,
+
+c) die Tiere längstens 48 Stunden vor dem Verbringen von der zuständigen Behörde klinisch mit negativem Ergebnis auf Geflügelpest untersucht worden sind und
+
+d) sichergestellt ist, dass die Tiere in eine von der zuständigen Behörde bezeichnete Schlachtstätte verbracht werden, oder
 
 2. nicht geimpftem Geflügel die Maßnahmen nach Maßgabe des Kapitels IV Nummer 8.24 Buchstabe b des Anhangs der Entscheidung 2006/437/EG durchgeführt worden sind.
 
@@ -792,7 +1254,11 @@ Die zuständige Behörde kann Ausnahmen von § 36 Absatz 3 Nummer 3 genehmigen f
 
 4. Bruteiern, die außerhalb des Impfgebiets erzeugt worden sind, in eine von der zuständigen Behörde bezeichnete, im Impfgebiet gelegene Brüterei, soweit die Rückverfolgbarkeit der Bruteier gewährleistet ist,
 
-5. Konsumeiern, die außerhalb des Impfgebiets erzeugt worden sind, soweit sichergestellt ist, dass die Eier a)in einer von der zuständigen Behörde bezeichneten, im Impfgebiet gelegenen Packstelle in Einwegpackungen verpackt werden oderb)in einem im Impfgebiet gelegenen Verarbeitungsbetrieb für Eiprodukte, der die Anforderungen des Anhangs III Abschnitt X Kapitel II der Verordnung (EG) Nr. 853/2004 erfüllt, nach Maßgabe des Anhangs II Kapitel XI der Verordnung (EG) Nr. 852/2004 behandelt werden. in einer von der zuständigen Behörde bezeichneten, im Impfgebiet gelegenen Packstelle in Einwegpackungen verpackt werden oder in einem im Impfgebiet gelegenen Verarbeitungsbetrieb für Eiprodukte, der die Anforderungen des Anhangs III Abschnitt X Kapitel II der Verordnung (EG) Nr. 853/2004 erfüllt, nach Maßgabe des Anhangs II Kapitel XI der Verordnung (EG) Nr. 852/2004 behandelt werden.
+5. Konsumeiern, die außerhalb des Impfgebiets erzeugt worden sind, soweit sichergestellt ist, dass die Eier
+
+a) in einer von der zuständigen Behörde bezeichneten, im Impfgebiet gelegenen Packstelle in Einwegpackungen verpackt werden oder
+
+b) in einem im Impfgebiet gelegenen Verarbeitungsbetrieb für Eiprodukte, der die Anforderungen des Anhangs III Abschnitt X Kapitel II der Verordnung (EG) Nr. 853/2004 erfüllt, nach Maßgabe des Anhangs II Kapitel XI der Verordnung (EG) Nr. 852/2004 behandelt werden.
 
 ### § 40 — Untersuchungen im Falle der Notimpfung
 
@@ -810,6 +1276,8 @@ Abweichend von § 36 Absatz 1 Nummer 1 kann die zuständige Behörde bei Gefahr 
 
 2. die Maßregeln nach § 36 Absatz 3 eingehalten werden.
 
+Im Falle einer Anordnung nach Satz 1 gelten die §§ 37 bis 41 entsprechend.
+
 ## Unterabschnitt 4: Schutzmaßregeln in Schlachtstätten, auf dem Transport und in Grenzkontrollstellen
 
 ### § 43 — Schutzmaßregeln
@@ -823,6 +1291,8 @@ Abweichend von § 36 Absatz 1 Nummer 1 kann die zuständige Behörde bei Gefahr 
 3. die Reinigung, Desinfektion und, soweit erforderlich, Entwesung der Schlachtstätte, des Transportmittels oder der Grenzkontrollstelle nach Maßgabe des Anhangs VI der Richtlinie 2005/94/EG,
 
 4. für Bestände, die in der Nähe der Schlachtstätte oder Grenzkontrollstelle liegen, die behördliche Beobachtung
+
+anordnen. Abweichend von Satz 2 Nummer 3 kann die zuständige Behörde im Fall des Verdachts auf Geflügelpest in einem Flugzeug eine Reinigung, eine Desinfektion und, soweit erforderlich, eine Entwesung des Frachtraumes sowie der benutzten Behältnisse und Gerätschaften anordnen.
 
 (2) Wird bei einem Vogel, der sich in einer Schlachtstätte, einem Transportmittel oder einer Grenzkontrollstelle befindet, Geflügelpest amtlich festgestellt, so ordnet die zuständige Behörde die in Absatz 1 Satz 2 vorgesehenen Maßregeln an. Absatz 1 Satz 3 gilt entsprechend.
 
@@ -850,17 +1320,31 @@ Abweichend von § 36 Absatz 1 Nummer 1 kann die zuständige Behörde bei Gefahr 
 
 3. eine Grobreinigung und Vordesinfektion des Seuchenbestands nach Maßgabe des Anhangs VI Nummer 2 Buchstabe a der Richtlinie 2005/94/EG sowie eine Feinreinigung und Schlussdesinfektion nach Maßgabe des Anhangs VI Nummer 2 Buchstabe b der Richtlinie 2005/94/EG durchgeführt und von der zuständigen Behörde abgenommen worden sind,
 
-4. eine Desinfektion a)des Kotes oder benutzter Einstreu nach Maßgabe des Anhangs VI Nummer 3 Buchstabe a der Richtlinie 2005/94/EG undb)der Gülle nach Maßgabe des Anhangs VI Nummer 3 Buchstabe b der Richtlinie 2005/94/EG oder nach näherer Anweisung der zuständigen Behördedurchgeführt und von ihr abgenommen worden ist, des Kotes oder benutzter Einstreu nach Maßgabe des Anhangs VI Nummer 3 Buchstabe a der Richtlinie 2005/94/EG und der Gülle nach Maßgabe des Anhangs VI Nummer 3 Buchstabe b der Richtlinie 2005/94/EG oder nach näherer Anweisung der zuständigen Behörde
+4. eine Desinfektion
+
+a) des Kotes oder benutzter Einstreu nach Maßgabe des Anhangs VI Nummer 3 Buchstabe a der Richtlinie 2005/94/EG und
+
+b) der Gülle nach Maßgabe des Anhangs VI Nummer 3 Buchstabe b der Richtlinie 2005/94/EG oder nach näherer Anweisung der zuständigen Behörde
+
+durchgeführt und von ihr abgenommen worden ist,
 
 5. eine Entwesung sowie eine Reinigung und Desinfektion der Fahrzeuge, die mit gehaltenen Vögeln im Seuchenbestand in Berührung gekommen sind, nach näherer Anweisung der zuständigen Behörde durchgeführt und von ihr abgenommen worden sind und,
 
-6. im Fall der Nummer 1 oder, wenn ein Sperrbezirk oder ein Beobachtungsgebiet eingerichtet worden ist, im Fall der Nummer 2, a)im Sperrbezirk nach Abnahme der Grobreinigung und Vordesinfektion nach Nummer 3 die Maßnahmen nach Maßgabe des Kapitels IV Nummer 8.11 des Anhangs der Entscheidung 2006/437/EG durchgeführt worden sind, jedoch frühestens 21 Tage nach Abnahme der Grobreinigung und Vordesinfektion,b)im Beobachtungsgebiet nach Abnahme der Grobreinigung und Vordesinfektion nach Nummer 3 gehaltene Vögel nach näherer Anweisung der zuständigen Behörde mit negativem Ergebnis auf hochpathogenes aviäres Influenzavirus untersucht worden sind, jedoch frühestens 30 Tage nach Abnahme der Grobreinigung und Vordesinfektion. im Sperrbezirk nach Abnahme der Grobreinigung und Vordesinfektion nach Nummer 3 die Maßnahmen nach Maßgabe des Kapitels IV Nummer 8.11 des Anhangs der Entscheidung 2006/437/EG durchgeführt worden sind, jedoch frühestens 21 Tage nach Abnahme der Grobreinigung und Vordesinfektion, im Beobachtungsgebiet nach Abnahme der Grobreinigung und Vordesinfektion nach Nummer 3 gehaltene Vögel nach näherer Anweisung der zuständigen Behörde mit negativem Ergebnis auf hochpathogenes aviäres Influenzavirus untersucht worden sind, jedoch frühestens 30 Tage nach Abnahme der Grobreinigung und Vordesinfektion.
+6. im Fall der Nummer 1 oder, wenn ein Sperrbezirk oder ein Beobachtungsgebiet eingerichtet worden ist, im Fall der Nummer 2,
+
+a) im Sperrbezirk nach Abnahme der Grobreinigung und Vordesinfektion nach Nummer 3 die Maßnahmen nach Maßgabe des Kapitels IV Nummer 8.11 des Anhangs der Entscheidung 2006/437/EG durchgeführt worden sind, jedoch frühestens 21 Tage nach Abnahme der Grobreinigung und Vordesinfektion,
+
+b) im Beobachtungsgebiet nach Abnahme der Grobreinigung und Vordesinfektion nach Nummer 3 gehaltene Vögel nach näherer Anweisung der zuständigen Behörde mit negativem Ergebnis auf hochpathogenes aviäres Influenzavirus untersucht worden sind, jedoch frühestens 30 Tage nach Abnahme der Grobreinigung und Vordesinfektion.
+
+Die Proben nach Satz 1 Nummer 2 sind mittels eines kombinierten Rachen- und Kloakentupfers zu entnehmen. Werden weniger als 60 Vögel gehalten, sind die jeweils vorhandenen Vögel zu untersuchen.
 
 (3) Nach Aufhebung des Sperrbezirks gelten für dieses Gebiet die Maßregeln nach § 27 Absatz 4 sowie die §§ 28 und 29 entsprechend, soweit
 
 1. die gehaltenen Vögel des Seuchenbestandes nach Absatz 2 Satz 1 Nummer 1 verendet oder getötet und unschädlich beseitigt worden sind und
 
 2. die Maßnahmen nach Absatz 2 Satz 1 Nummer 2, 3, 5 und 6 Buchstabe a, im Falle der Nummer 2 mit negativem Ergebnis, durchgeführt worden sind.
+
+Mit der Aufhebung der Maßregeln im Beobachtungsgebiet gelten auch die Maßregeln in der Kontrollzone als aufgehoben.
 
 (4) Der Verdacht auf Geflügelpest bei gehaltenen Vögeln gilt als unbegründet, wenn der Verdacht auf Grund einer virologischen Untersuchung nicht bestätigt werden konnte.
 
@@ -871,6 +1355,8 @@ Abweichend von § 36 Absatz 1 Nummer 1 kann die zuständige Behörde bei Gefahr 
 1. frühestens 21 Tage nach Beendigung der Feinreinigung und Schlussdesinfektion nach § 44 Absatz 2 Nummer 3 und
 
 2. nach Aufhebung der Schutzmaßregeln nach § 44 Absatz 1 Nummer 1.
+
+Die Wiederbelegung der Kontaktbestände und sonstigen Vogelhaltungen, in denen auf Anordnung der zuständigen Behörde Geflügel oder gehaltene Vögel getötet und unschädlich beseitigt worden sind, erfolgt nach näherer Anweisung der zuständigen Behörde auf der Grundlage einer von ihr durchgeführten Bewertung des Risikos eines erneuten Ausbruchs der Geflügelpest.
 
 (2) Nach der Wiederbelegung nach Absatz 1 hat der Tierhalter innerhalb von 21 Tagen die Maßnahmen nach Maßgabe des Kapitels IV Nummer 8.22 Buchstabe a bis d des Anhangs der Entscheidung 2006/437/EG durchzuführen oder durchführen zu lassen.
 
@@ -886,11 +1372,17 @@ Abweichend von § 36 Absatz 1 Nummer 1 kann die zuständige Behörde bei Gefahr 
 
 2. die unschädliche Beseitigung der vorhandenen Bruteier und tierischen Nebenprodukte
 
+an und führt epidemiologische Nachforschungen nach § 15 Absatz 1 Satz 3 durch.
+
 (2) Die zuständige Behörde kann auf der Grundlage einer Risikobewertung und nach Maßgabe des Anhangs V der Richtlinie 2005/94/EG im Falle von Geflügel anstelle der Tötungsanordnung nach Absatz 1 Nummer 1 das Verbringen des Geflügels unmittelbar zur Schlachtung in eine von ihr bezeichnete Schlachtstätte anordnen, soweit sichergestellt ist, dass
 
 1. die Maßnahmen nach Maßgabe des Kapitels IV Nummer 8.16 des Anhangs der Entscheidung 2006/437/EG durchgeführt worden sind,
 
-2. die für die bezeichnete Schlachtstätte zuständige Behörde a)dem Versand des Geflügels zugestimmt hat undb)die für die Geflügelhaltung zuständige Behörde unverzüglich über die durchgeführte Schlachtung unterrichtet, dem Versand des Geflügels zugestimmt hat und die für die Geflügelhaltung zuständige Behörde unverzüglich über die durchgeführte Schlachtung unterrichtet,
+2. die für die bezeichnete Schlachtstätte zuständige Behörde
+
+a) dem Versand des Geflügels zugestimmt hat und
+
+b) die für die Geflügelhaltung zuständige Behörde unverzüglich über die durchgeführte Schlachtung unterrichtet,
 
 3. das Geflügel in einem verplombten Transportfahrzeug oder unter amtlicher Überwachung befördert wird,
 
@@ -900,13 +1392,49 @@ Abweichend von § 36 Absatz 1 Nummer 1 kann die zuständige Behörde bei Gefahr 
 
 6. die Einrichtungsgegenstände und Gerätschaften sowie die Fahrzeuge, mit denen das Geflügel transportiert worden ist, nach Maßgabe des Anhangs VI der Richtlinie 2005/94/EG gereinigt und desinfiziert werden
 
+und Belange der Tierseuchenbekämpfung nicht entgegenstehen.
+
 (3) Mit der Bekanntgabe der Anordnung nach Absatz 1 Nummer 1 oder Absatz 2 gilt § 15 Absatz 2 Satz 1 Nummer 1 bis 7 Buchstabe a und b entsprechend.
 
 (4) Die zuständige Behörde
 
-1. führt Untersuchungen durch über den Verbleib von a)Bruteiern, die in der Zeit von der mutmaßlichen Einschleppung der Seuche in den Bestand oder die sonstige Vogelhaltung bis zu ihrer amtlichen Feststellung aus dem Bestand oder der sonstigen Vogelhaltung verbracht worden sind,b)Geflügel aus Bruteiern, das in der Zeit von der mutmaßlichen Einschleppung der Seuche in den Bestand oder die sonstige Vogelhaltung bis zu ihrer amtlichen Feststellung aus Bruteiern geschlüpft und aus dem Bestand oder der sonstigen Vogelhaltung verbracht worden ist, Bruteiern, die in der Zeit von der mutmaßlichen Einschleppung der Seuche in den Bestand oder die sonstige Vogelhaltung bis zu ihrer amtlichen Feststellung aus dem Bestand oder der sonstigen Vogelhaltung verbracht worden sind, Geflügel aus Bruteiern, das in der Zeit von der mutmaßlichen Einschleppung der Seuche in den Bestand oder die sonstige Vogelhaltung bis zu ihrer amtlichen Feststellung aus Bruteiern geschlüpft und aus dem Bestand oder der sonstigen Vogelhaltung verbracht worden ist,
+1. führt Untersuchungen durch über den Verbleib von
 
-2. ordnet an, dass a)Säugetiere, die im Bestand oder der sonstigen Vogelhaltung gehalten werden, nicht aus dem Bestand oder der sonstigen Vogelhaltung verbracht werden,b)Konsumeier, die in der Zeit der mutmaßlichen Einschleppung der Seuche in den Bestand oder die sonstige Vogelhaltung bis zu ihrer amtlichen Feststellung im Bestand oder der sonstigen Vogelhaltung erzeugt worden sind, aa)in eine von der zuständigen Behörde bezeichneten Packstelle befördert und dort in Einwegpackungen verpackt werden oderbb)in einen Verarbeitungsbetrieb für Eiprodukte nach Anhang III Abschnitt X Kapitel II der Verordnung (EG) Nr. 853/2004 verbracht und dort nach Maßgabe des Anhangs II Kapitel XI der Verordnung (EG) Nr. 852/2004 behandelt werden,c)eine Reinigung und Desinfektion aa)der Ställe und sonstigen Standorte, in denen Vögel gehalten worden sind, und ihrer unmittelbaren Umgebung,bb)der Einrichtungsgegenstände und Gerätschaften, die mit gehaltenen Vögeln in Berührung gekommen sein können,cc)der Fahrzeuge, mit denen getötete oder verendete Vögel transportiert worden sind,nach Maßgabe des Anhangs VI der Richtlinie 2005/94/EG durchgeführt werden,d)eine Entwesung der Ställe und sonstigen Standorte, in denen Vögel gehalten werden, und ihrer unmittelbaren Umgebung durchgeführt wird unde)eine Desinfektion aa)des Kotes oder benutzter Einstreu nach Maßgabe des Anhangs VI Nummer 3 Buchstabe a der Richtlinie 2005/94/EG undbb)der Gülle nach Maßgabe des Anhangs VI Nummer 3 Buchstabe b der Richtlinie 2005/94/EG oder nach näherer Anweisung der zuständigen Behördedurchgeführt wird. Säugetiere, die im Bestand oder der sonstigen Vogelhaltung gehalten werden, nicht aus dem Bestand oder der sonstigen Vogelhaltung verbracht werden, Konsumeier, die in der Zeit der mutmaßlichen Einschleppung der Seuche in den Bestand oder die sonstige Vogelhaltung bis zu ihrer amtlichen Feststellung im Bestand oder der sonstigen Vogelhaltung erzeugt worden sind, aa)in eine von der zuständigen Behörde bezeichneten Packstelle befördert und dort in Einwegpackungen verpackt werden oderbb)in einen Verarbeitungsbetrieb für Eiprodukte nach Anhang III Abschnitt X Kapitel II der Verordnung (EG) Nr. 853/2004 verbracht und dort nach Maßgabe des Anhangs II Kapitel XI der Verordnung (EG) Nr. 852/2004 behandelt werden, in eine von der zuständigen Behörde bezeichneten Packstelle befördert und dort in Einwegpackungen verpackt werden oder in einen Verarbeitungsbetrieb für Eiprodukte nach Anhang III Abschnitt X Kapitel II der Verordnung (EG) Nr. 853/2004 verbracht und dort nach Maßgabe des Anhangs II Kapitel XI der Verordnung (EG) Nr. 852/2004 behandelt werden, eine Reinigung und Desinfektion aa)der Ställe und sonstigen Standorte, in denen Vögel gehalten worden sind, und ihrer unmittelbaren Umgebung,bb)der Einrichtungsgegenstände und Gerätschaften, die mit gehaltenen Vögeln in Berührung gekommen sein können,cc)der Fahrzeuge, mit denen getötete oder verendete Vögel transportiert worden sind,nach Maßgabe des Anhangs VI der Richtlinie 2005/94/EG durchgeführt werden, der Ställe und sonstigen Standorte, in denen Vögel gehalten worden sind, und ihrer unmittelbaren Umgebung, der Einrichtungsgegenstände und Gerätschaften, die mit gehaltenen Vögeln in Berührung gekommen sein können, der Fahrzeuge, mit denen getötete oder verendete Vögel transportiert worden sind, eine Entwesung der Ställe und sonstigen Standorte, in denen Vögel gehalten werden, und ihrer unmittelbaren Umgebung durchgeführt wird und eine Desinfektion aa)des Kotes oder benutzter Einstreu nach Maßgabe des Anhangs VI Nummer 3 Buchstabe a der Richtlinie 2005/94/EG undbb)der Gülle nach Maßgabe des Anhangs VI Nummer 3 Buchstabe b der Richtlinie 2005/94/EG oder nach näherer Anweisung der zuständigen Behördedurchgeführt wird. des Kotes oder benutzter Einstreu nach Maßgabe des Anhangs VI Nummer 3 Buchstabe a der Richtlinie 2005/94/EG und der Gülle nach Maßgabe des Anhangs VI Nummer 3 Buchstabe b der Richtlinie 2005/94/EG oder nach näherer Anweisung der zuständigen Behörde
+a) Bruteiern, die in der Zeit von der mutmaßlichen Einschleppung der Seuche in den Bestand oder die sonstige Vogelhaltung bis zu ihrer amtlichen Feststellung aus dem Bestand oder der sonstigen Vogelhaltung verbracht worden sind,
+
+b) Geflügel aus Bruteiern, das in der Zeit von der mutmaßlichen Einschleppung der Seuche in den Bestand oder die sonstige Vogelhaltung bis zu ihrer amtlichen Feststellung aus Bruteiern geschlüpft und aus dem Bestand oder der sonstigen Vogelhaltung verbracht worden ist,
+
+2. ordnet an, dass
+
+a) Säugetiere, die im Bestand oder der sonstigen Vogelhaltung gehalten werden, nicht aus dem Bestand oder der sonstigen Vogelhaltung verbracht werden,
+
+b) Konsumeier, die in der Zeit der mutmaßlichen Einschleppung der Seuche in den Bestand oder die sonstige Vogelhaltung bis zu ihrer amtlichen Feststellung im Bestand oder der sonstigen Vogelhaltung erzeugt worden sind,
+
+aa) in eine von der zuständigen Behörde bezeichneten Packstelle befördert und dort in Einwegpackungen verpackt werden oder
+
+bb) in einen Verarbeitungsbetrieb für Eiprodukte nach Anhang III Abschnitt X Kapitel II der Verordnung (EG) Nr. 853/2004 verbracht und dort nach Maßgabe des Anhangs II Kapitel XI der Verordnung (EG) Nr. 852/2004 behandelt werden,
+
+c) eine Reinigung und Desinfektion
+
+aa) der Ställe und sonstigen Standorte, in denen Vögel gehalten worden sind, und ihrer unmittelbaren Umgebung,
+
+bb) der Einrichtungsgegenstände und Gerätschaften, die mit gehaltenen Vögeln in Berührung gekommen sein können,
+
+cc) der Fahrzeuge, mit denen getötete oder verendete Vögel transportiert worden sind,
+
+nach Maßgabe des Anhangs VI der Richtlinie 2005/94/EG durchgeführt werden,
+
+d) eine Entwesung der Ställe und sonstigen Standorte, in denen Vögel gehalten werden, und ihrer unmittelbaren Umgebung durchgeführt wird und
+
+e) eine Desinfektion
+
+aa) des Kotes oder benutzter Einstreu nach Maßgabe des Anhangs VI Nummer 3 Buchstabe a der Richtlinie 2005/94/EG und
+
+bb) der Gülle nach Maßgabe des Anhangs VI Nummer 3 Buchstabe b der Richtlinie 2005/94/EG oder nach näherer Anweisung der zuständigen Behörde
+
+durchgeführt wird.
+
+Die zuständige Behörde kann Ausnahmen nach Satz 1 Nummer 2 Buchstabe a genehmigen, soweit sichergestellt ist, dass die Säugetiere nicht mit im Bestand oder in der sonstigen Vogelhaltung gehaltenen Vögeln in Kontakt gekommen sind.
 
 ### § 47 — Schutzmaßregeln in besonderen Einrichtungen
 
@@ -917,6 +1445,8 @@ Abweichend von § 36 Absatz 1 Nummer 1 kann die zuständige Behörde bei Gefahr 
 1. die Anforderungen nach § 20 Absatz 2 Nummer 1 erfüllt werden und
 
 2. die Maßnahmen nach Maßgabe des Kapitels IV Nummer 8.17 des Anhangs der Entscheidung 2006/437/EG durchgeführt und die dort vorgeschriebenen virologischen Untersuchungen in einer von der zuständigen Behörde bezeichneten Untersuchungseinrichtung vorgenommen werden.
+
+Ist eine Genehmigung nach Absatz 1 erteilt worden, gilt § 20 Absatz 2a entsprechend. Ferner kann die zuständige Behörde, soweit dies zur Erkennung der Einschleppung oder Verschleppung des aviären Influenzavirus erforderlich ist, anordnen, dass die virologischen Untersuchungen nach Satz 1 Nummer 2 in einem kürzeren als dem in Kapitel IV Nummer 8.17 Buchstabe c des Anhangs der Entscheidung 2006/437/EG genannten Untersuchungsabstand durchgeführt werden.
 
 (3) Eine Genehmigung nach Absatz 1 darf in Bezug auf Bruteier nur erteilt werden nach Maßgabe des Anhangs V der Richtlinie 2005/94/EG und soweit Belange der Tierseuchenbekämpfung nicht entgegenstehen.
 
@@ -930,7 +1460,15 @@ Abweichend von § 36 Absatz 1 Nummer 1 kann die zuständige Behörde bei Gefahr 
 
 1. sich in einem Radius von einem Kilometer um den Bestand keine Geflügelhaltung befindet, oder
 
-2. niedrigpathogene aviäre Influenza der Subtypen H5 oder H7 a)bei einem gehaltenen Vogel in einem zoologischen Garten oder einer ähnlichen Einrichtung, einem Zirkus, einem Zoofachgeschäft, einer Haltung, in der in Gefangenschaft gehaltene Vögel, Vögel zur Arterhaltung oder zur Erhaltung seltener Rassen nach Anlage 1 oder Vögel zu anderen als zu Erwerbszwecken gehalten werden, oder einer wissenschaftlichen Einrichtung oderb)in einer Brütereiamtlich festgestellt worden ist und Belange der Tierseuchenbekämpfung nicht entgegenstehen. bei einem gehaltenen Vogel in einem zoologischen Garten oder einer ähnlichen Einrichtung, einem Zirkus, einem Zoofachgeschäft, einer Haltung, in der in Gefangenschaft gehaltene Vögel, Vögel zur Arterhaltung oder zur Erhaltung seltener Rassen nach Anlage 1 oder Vögel zu anderen als zu Erwerbszwecken gehalten werden, oder einer wissenschaftlichen Einrichtung oder in einer Brüterei
+2. niedrigpathogene aviäre Influenza der Subtypen H5 oder H7
+
+a) bei einem gehaltenen Vogel in einem zoologischen Garten oder einer ähnlichen Einrichtung, einem Zirkus, einem Zoofachgeschäft, einer Haltung, in der in Gefangenschaft gehaltene Vögel, Vögel zur Arterhaltung oder zur Erhaltung seltener Rassen nach Anlage 1 oder Vögel zu anderen als zu Erwerbszwecken gehalten werden, oder einer wissenschaftlichen Einrichtung oder
+
+b) in einer Brüterei
+
+amtlich festgestellt worden ist und Belange der Tierseuchenbekämpfung nicht entgegenstehen.
+
+Für die Risikobewertung gilt § 13 Absatz 2 entsprechend.
 
 (3) Im Sperrgebiet führt die zuständige Behörde in Geflügelbeständen, die Erwerbszwecken dienen, die Maßnahmen nach Maßgabe des Kapitels IV Nummer 8.19 des Anhangs der Entscheidung 2006/437/EG durch.
 
@@ -952,6 +1490,8 @@ Abweichend von § 36 Absatz 1 Nummer 1 kann die zuständige Behörde bei Gefahr 
 
 8. Transportfahrzeuge und Behälter, mit denen gehaltene Vögel, frisches Fleisch von Geflügel, tierische Nebenprodukte von Geflügel, Futtermittel oder sonstige Materialien, die Träger des niedrigpathogenen aviären Influenzavirus der Subtypen H5 oder H7 sein können, befördert worden sind, sowie Fahrzeuge, mit denen ein Bestand mit gehaltenen Vögeln befahren worden ist, sind unverzüglich nach jeder Beförderung zu reinigen und zu desinfizieren.
 
+§ 21 Absatz 2 und 5 gilt entsprechend.
+
 (5) § 32a gilt entsprechend.
 
 (6) Die zuständige Behörde kann für im Sperrgebiet gelegene Bestände serologische und virologische Untersuchungen anordnen.
@@ -964,11 +1504,21 @@ Abweichend von § 36 Absatz 1 Nummer 1 kann die zuständige Behörde bei Gefahr 
 
 2. Geflügel, ausgenommen Eintagsküken, unmittelbar zur Schlachtung in eine von der zuständigen Behörde bezeichnete Schlachtstätte, soweit sichergestellt ist, dass die für die bezeichnete Schlachtstätte zuständige Behörde spätestens 24 Stunden vor dem Versand des Geflügels über den Versand unterrichtet wird und die für die bezeichnete Schlachtstätte zuständige Behörde die für die Geflügelhaltung zuständige Behörde unverzüglich über die durchgeführte Schlachtung unterrichtet,
 
-3. Geflügel in einen Bestand im Inland, soweit sichergestellt ist, dass a)der Bestimmungsbestand amtlich überwacht wird,b)der Tierhalter des Bestimmungsbestandes das Geflügel mindestens 21 Tage in diesem Bestand hält undc)in dem Bestand anderes Geflügel nicht gehalten wird, der Bestimmungsbestand amtlich überwacht wird, der Tierhalter des Bestimmungsbestandes das Geflügel mindestens 21 Tage in diesem Bestand hält und in dem Bestand anderes Geflügel nicht gehalten wird,
+3. Geflügel in einen Bestand im Inland, soweit sichergestellt ist, dass
+
+a) der Bestimmungsbestand amtlich überwacht wird,
+
+b) der Tierhalter des Bestimmungsbestandes das Geflügel mindestens 21 Tage in diesem Bestand hält und
+
+c) in dem Bestand anderes Geflügel nicht gehalten wird,
 
 3a. Eintagsküken in einen Bestand im Sperrgebiet,
 
-4. Eintagsküken in einen Bestand im Inland, soweit sichergestellt ist, dass a)die Anforderungen nach Nummer 3 erfüllt werden oderb)die Eintagsküken aus Bruteiern geschlüpft sind, die aus Geflügelbeständen von außerhalb des Sperrgebiets stammen, und die Eintagsküken in der Brüterei nicht mit Bruteiern oder Eintagsküken aus dem Sperrgebiet in Kontakt gekommen sind, die Anforderungen nach Nummer 3 erfüllt werden oder die Eintagsküken aus Bruteiern geschlüpft sind, die aus Geflügelbeständen von außerhalb des Sperrgebiets stammen, und die Eintagsküken in der Brüterei nicht mit Bruteiern oder Eintagsküken aus dem Sperrgebiet in Kontakt gekommen sind,
+4. Eintagsküken in einen Bestand im Inland, soweit sichergestellt ist, dass
+
+a) die Anforderungen nach Nummer 3 erfüllt werden oder
+
+b) die Eintagsküken aus Bruteiern geschlüpft sind, die aus Geflügelbeständen von außerhalb des Sperrgebiets stammen, und die Eintagsküken in der Brüterei nicht mit Bruteiern oder Eintagsküken aus dem Sperrgebiet in Kontakt gekommen sind,
 
 5. Bruteiern, die in eine von der zuständigen Behörde bezeichnete Brüterei im Inland befördert werden, soweit sichergestellt ist, dass die Bruteier vor dem Verbringen desinfiziert werden und die Rückverfolgbarkeit der Bruteier gewährleistet ist,
 
@@ -978,11 +1528,15 @@ Abweichend von § 36 Absatz 1 Nummer 1 kann die zuständige Behörde bei Gefahr 
 
 8. Gülle oder Einstreu zur Behandlung in einer Biogas- oder Kompostierungsanlage nach Artikel 24 Absatz 1 Buchstabe g der Verordnung (EG) Nr. 1069/2009.
 
+Abweichend von Satz 1 Nummer 5 bis 7 kann die zuständige Behörde die unschädliche Beseitigung der Eier anordnen.
+
 (1a) In den Fällen des Absatzes 1 Satz 1 Nummer 2 und 3 kann die zuständige Behörde die Genehmigung insbesondere mit der Auflage verbinden, dass der Geflügelbestand oder die sonstige Vogelhaltung
 
 1. frühestens 21 Tage nach Beendigung der Feinreinigung und Schlussdesinfektion nach Maßgabe des Anhangs VI Nummer 2 Buchstabe b der Richtlinie 2005/94/EG und deren Abnahme durch die zuständige Behörde und
 
 2. nach Aufhebung der Schutzmaßregeln nach § 52 Absatz 1
+
+mit Vögeln wiederbelegt werden darf.
 
 (2) Abweichend von § 48 Absatz 4 Satz 1 Nummer 7 kann die zuständige Behörde die Durchführung von Geflügelausstellungen, Geflügelmärkten oder Veranstaltungen ähnlicher Art genehmigen, soweit Belange der Tierseuchenbekämpfung nicht entgegenstehen.
 
@@ -996,6 +1550,16 @@ Führen die epidemiologischen Nachforschungen nach § 46 Absatz 1 zu dem Ergebni
 
 2. eine Untersuchung nach Kapitel IV Nummer 8.18 des Anhangs der Entscheidung 2006/437/EG
 
+an. Ferner kann sie, soweit dies aus Gründen der Tierseuchenbekämpfung erforderlich ist,
+
+1. unter Berücksichtigung des Anhangs IV der Richtlinie 2005/94/EG die Tötung und unschädliche Beseitigung,
+
+2. zusätzlich zu den Untersuchungen nach Satz 1 Nummer 2 eine serologische und virologische Untersuchung der gehaltenen Vögel und
+
+3. Schutzmaßregeln nach § 15 Absatz 2 Satz 1 Nummer 2 bis 8, Satz 2 und Absatz 4
+
+anordnen.
+
 ### § 51 — Notimpfung
 
 Die zuständige Behörde kann unter Beachtung einer Risikobewertung des Friedrich-Loeffler-Instituts die Durchführung einer Notimpfung anordnen. Die §§ 36 bis 42 gelten entsprechend.
@@ -1006,17 +1570,35 @@ Die zuständige Behörde kann unter Beachtung einer Risikobewertung des Friedric
 
 (2) Niedrigpathogene aviäre Influenza der Subtypen H5 oder H7 bei gehaltenen Vögeln gilt als erloschen, soweit
 
-1. die gehaltenen Vögel des betroffenen Bestandes oder der betroffenen sonstigen Vogelhaltung a)verendet oder getötet und unschädlich beseitigt oderb)geschlachtetworden sind oder, verendet oder getötet und unschädlich beseitigt oder geschlachtet
+1. die gehaltenen Vögel des betroffenen Bestandes oder der betroffenen sonstigen Vogelhaltung
+
+a) verendet oder getötet und unschädlich beseitigt oder
+
+b) geschlachtet
+
+worden sind oder,
 
 2. in den Fällen des § 47 Absatz 1, bei den gehaltenen Vögeln im Abstand von mindestens 21 Tagen jeweils eine virologische Untersuchung an Proben von jeweils 60 Vögeln je Bestand in einer von der zuständigen Behörde bezeichneten Untersuchungseinrichtung mit negativem Ergebnis auf niedrigpathogenes aviäres Influenzavirus der Subtypen H5 oder H7 durchgeführt worden ist,
 
 3. eine Grobreinigung und Vordesinfektion des betroffenen Bestands oder der betroffenen sonstigen Vogelhaltung nach Maßgabe des Anhangs VI Nummer 2 Buchstabe a der Richtlinie 2005/94/EG sowie eine Feinreinigung und Schlussdesinfektion nach Maßgabe des Anhangs VI Nummer 2 Buchstabe b der Richtlinie 2005/94/EG durchgeführt und von der zuständigen Behörde abgenommen worden sind,
 
-4. eine Desinfektion a)des Kotes oder benutzter Einstreu nach Maßgabe des Anhangs VI Nummer 3 Buchstabe a der Richtlinie 2005/94/EG undb)der Gülle nach Maßgabe des Anhangs VI Nummer 3 Buchstabe b der Richtlinie 2005/94/EG oder nach näherer Anweisung der zuständigen Behördedurchgeführt und von ihr abgenommen worden ist, des Kotes oder benutzter Einstreu nach Maßgabe des Anhangs VI Nummer 3 Buchstabe a der Richtlinie 2005/94/EG und der Gülle nach Maßgabe des Anhangs VI Nummer 3 Buchstabe b der Richtlinie 2005/94/EG oder nach näherer Anweisung der zuständigen Behörde
+4. eine Desinfektion
+
+a) des Kotes oder benutzter Einstreu nach Maßgabe des Anhangs VI Nummer 3 Buchstabe a der Richtlinie 2005/94/EG und
+
+b) der Gülle nach Maßgabe des Anhangs VI Nummer 3 Buchstabe b der Richtlinie 2005/94/EG oder nach näherer Anweisung der zuständigen Behörde
+
+durchgeführt und von ihr abgenommen worden ist,
 
 5. eine Entwesung sowie eine Reinigung und Desinfektion von Fahrzeugen, die mit gehaltenen Vögeln des betroffenen Bestands oder der betroffenen sonstigen Vogelhaltung in Berührung gekommen sind, nach näherer Anweisung der zuständigen Behörde durchgeführt und von ihr abgenommen worden sind und,
 
-6. im Fall der Nummer 1 oder, wenn ein Sperrgebiet eingerichtet worden ist, im Fall der Nummer 2, a)im Sperrgebiet nach Abnahme der Grobreinigung und Vordesinfektion nach Nummer 3 die Maßnahmen nach Maßgabe des Kapitels IV Nummer 8.20 Buchstabe a und b des Anhangs der Entscheidung 2006/437/EG durchgeführt worden sind, jedoch frühestens 21 Tage nach Abnahme der Grobreinigung und Vordesinfektion, undb)die zuständige Behörde auf der Grundlage einer von ihr durchgeführten Risikobewertung zu dem Ergebnis gelangt, dass eine Verschleppung des niedrigpathogenen aviären Influenzavirus der Subtypen H5 oder H7 nicht zu befürchten ist.Die Proben nach Satz 1 Nummer 2 sind mittels eines kombinierten Rachen- und Kloakentupfers zu entnehmen. Werden weniger als 60 Vögel gehalten, sind die jeweils vorhandenen Vögel zu untersuchen. im Sperrgebiet nach Abnahme der Grobreinigung und Vordesinfektion nach Nummer 3 die Maßnahmen nach Maßgabe des Kapitels IV Nummer 8.20 Buchstabe a und b des Anhangs der Entscheidung 2006/437/EG durchgeführt worden sind, jedoch frühestens 21 Tage nach Abnahme der Grobreinigung und Vordesinfektion, und die zuständige Behörde auf der Grundlage einer von ihr durchgeführten Risikobewertung zu dem Ergebnis gelangt, dass eine Verschleppung des niedrigpathogenen aviären Influenzavirus der Subtypen H5 oder H7 nicht zu befürchten ist.
+6. im Fall der Nummer 1 oder, wenn ein Sperrgebiet eingerichtet worden ist, im Fall der Nummer 2,
+
+a) im Sperrgebiet nach Abnahme der Grobreinigung und Vordesinfektion nach Nummer 3 die Maßnahmen nach Maßgabe des Kapitels IV Nummer 8.20 Buchstabe a und b des Anhangs der Entscheidung 2006/437/EG durchgeführt worden sind, jedoch frühestens 21 Tage nach Abnahme der Grobreinigung und Vordesinfektion, und
+
+b) die zuständige Behörde auf der Grundlage einer von ihr durchgeführten Risikobewertung zu dem Ergebnis gelangt, dass eine Verschleppung des niedrigpathogenen aviären Influenzavirus der Subtypen H5 oder H7 nicht zu befürchten ist.
+
+Die Proben nach Satz 1 Nummer 2 sind mittels eines kombinierten Rachen- und Kloakentupfers zu entnehmen. Werden weniger als 60 Vögel gehalten, sind die jeweils vorhandenen Vögel zu untersuchen.
 
 ### § 53 — Wiederbelegung
 
@@ -1026,11 +1608,17 @@ Die zuständige Behörde kann unter Beachtung einer Risikobewertung des Friedric
 
 Ist niedrigpathogene aviäre Influenza der Subtypen H5 oder H7 bei einem gehaltenen Vogel in einem Bestand oder einer sonstigen Vogelhaltung durch eine amtliche serologische Untersuchung festgestellt worden, so kann die zuständige Behörde anordnen, dass
 
-1. eine Desinfektion a)des Kotes oder benutzter Einstreu nach Maßgabe des Anhangs VI Nummer 3 Buchstabe a der Richtlinie 2005/94/EG undb)der Gülle nach Maßgabe des Anhangs VI Nummer 3 Buchstabe b der Richtlinie 2005/94/EG oder nach ihrer näheren Anweisung, des Kotes oder benutzter Einstreu nach Maßgabe des Anhangs VI Nummer 3 Buchstabe a der Richtlinie 2005/94/EG und der Gülle nach Maßgabe des Anhangs VI Nummer 3 Buchstabe b der Richtlinie 2005/94/EG oder nach ihrer näheren Anweisung,
+1. eine Desinfektion
+
+a) des Kotes oder benutzter Einstreu nach Maßgabe des Anhangs VI Nummer 3 Buchstabe a der Richtlinie 2005/94/EG und
+
+b) der Gülle nach Maßgabe des Anhangs VI Nummer 3 Buchstabe b der Richtlinie 2005/94/EG oder nach ihrer näheren Anweisung,
 
 2. eine Entwesung sowie eine Reinigung und Desinfektion von Fahrzeugen, die mit gehaltenen Vögeln des betroffenen Bestands oder der betroffenen sonstigen Vogelhaltung in Berührung gekommen sind und
 
 3. eine Wiederbelegung frühestens 21 Tage nach Beendigung der Feinreinigung und Schlussdesinfektion nach § 52 Absatz 2 Nummer 3
+
+durchgeführt wird, soweit dies aus Gründen der Tierseuchenbekämpfung erforderlich ist.
 
 ## Unterabschnitt 1: Allgemeine Schutzmaßregeln
 
@@ -1042,11 +1630,15 @@ Ist niedrigpathogene aviäre Influenza der Subtypen H5 oder H7 bei einem gehalte
 
 2. der zuständigen Behörde das gehäufte Auftreten kranker oder verendeter Wildvögel unter Angabe des Fundortes unverzüglich anzuzeigen.
 
+Die zuständige Behörde kann die Untersuchung anderer Wildvögel anordnen, soweit dies aus Gründen der Tierseuchenbekämpfung erforderlich ist.
+
 (2) Vögel der Ordnungen Gänsevögel und Regenpfeiferartige dürfen als Lockvögel zur Jagd auf Wildvögel nicht benutzt werden. Die zuständige Behörde kann abweichend von Satz 1 genehmigen, Vögel der genannten Ordnungen als Lockvögel zu nutzen, um Wildvögel
 
 1. zum Zwecke der Probengewinnung nach Absatz 1 Satz 1 Nummer 1 oder Satz 2 oder
 
 2. zur Durchführung von Programmen zur Erkennung der Einschleppung oder Verschleppung des aviären Influenzavirus
+
+anzulocken.
 
 ## Teil 1: Vor amtlicher Feststellung
 
@@ -1058,6 +1650,8 @@ Ist niedrigpathogene aviäre Influenza der Subtypen H5 oder H7 bei einem gehalte
 
 2. drei Kilometern als Beobachtungsgebiet
 
+festlegen, soweit dies aus Gründen der Tierseuchenbekämpfung erforderlich ist. Bei ihrer Entscheidung berücksichtigt sie insbesondere das Vorhandensein eines Sperrbezirks nach § 21 Absatz 1, eines Beobachtungsgebiets nach § 27 Absatz 1 oder einer Kontrollzone nach § 30 Absatz 1, die Strukturen des Handels und der örtlichen Gegebenheiten, insbesondere Feuchtbiotope, Seen, Flüsse oder Küstengewässer, an denen Wildvögel rasten oder brüten, die Geflügeldichte, natürliche Grenzen, epidemiologische Erkenntnisse, ökologische Gegebenheiten, das Vorkommen und das Verhalten der Vogelart, der der befallene Wildvogel zugehört, Überwachungsmöglichkeiten sowie das Vorhandensein von Schlachtstätten und Verarbeitungsbetrieben für Material der Kategorie 1 und 2 nach Artikel 24 Absatz 1 Buchstabe a der Verordnung (EG) Nr. 1069/2009.
+
 (2) Die zuständige Behörde kann ferner unter Berücksichtigung einer von ihr durchgeführten Risikobewertung nach Maßgabe des Absatzes 1 Satz 2 ein Gebiet als Beobachtungsgebiet festlegen, wenn ein Sperrbezirk nach § 21 Absatz 1 oder ein Beobachtungsgebiet nach § 27 Absatz 1 aufgehoben wird und dieser Sperrbezirk oder dieses Beobachtungsgebiet mit dem Gebiet oder einem Teil eines Gebiets eines Sperrbezirks, wenn dieser nach Absatz 1 Satz 1 Nummer 1 eingerichtet worden ist, zusammenfällt.
 
 ## Teil 2: Nach amtlicher Feststellung
@@ -1066,11 +1660,31 @@ Ist niedrigpathogene aviäre Influenza der Subtypen H5 oder H7 bei einem gehalte
 
 (1) Im Fall der Festlegung eines Sperrbezirks nach § 55 Absatz 1 Satz 1 Nummer 1
 
-1. hat die zuständige Behörde a)das im Sperrbezirk gehaltene Geflügel aa)regelmäßig klinisch und,bb)soweit Belange der Tierseuchenbekämpfung dies erfordern, virologischzu untersuchen,b)eine Untersuchung von Wildvögeln, insbesondere von Wasservögeln und von kranken oder verendet aufgefundenen Wildvögeln, auf das hochpathogene aviäre Influenzavirus durchzuführen, das im Sperrbezirk gehaltene Geflügel aa)regelmäßig klinisch und,bb)soweit Belange der Tierseuchenbekämpfung dies erfordern, virologischzu untersuchen, regelmäßig klinisch und, soweit Belange der Tierseuchenbekämpfung dies erfordern, virologisch eine Untersuchung von Wildvögeln, insbesondere von Wasservögeln und von kranken oder verendet aufgefundenen Wildvögeln, auf das hochpathogene aviäre Influenzavirus durchzuführen,
+1. hat die zuständige Behörde
+
+a) das im Sperrbezirk gehaltene Geflügel
+
+aa) regelmäßig klinisch und,
+
+bb) soweit Belange der Tierseuchenbekämpfung dies erfordern, virologisch
+
+zu untersuchen,
+
+b) eine Untersuchung von Wildvögeln, insbesondere von Wasservögeln und von kranken oder verendet aufgefundenen Wildvögeln, auf das hochpathogene aviäre Influenzavirus durchzuführen,
 
 2. dürfen gehaltene Vögel und Bruteier aus einem Bestand nicht verbracht werden,
 
-3. dürfen a)frisches Fleisch,b)Hackfleisch oder Separatorenfleisch,c)Fleischerzeugnisse,d)Fleischzubereitungen,das oder die von gehaltenen Vögeln oder von Federwild aus dem Sperrbezirk gewonnen worden ist oder sind, nicht verbracht werden, frisches Fleisch, Hackfleisch oder Separatorenfleisch, Fleischerzeugnisse, Fleischzubereitungen,
+3. dürfen
+
+a) frisches Fleisch,
+
+b) Hackfleisch oder Separatorenfleisch,
+
+c) Fleischerzeugnisse,
+
+d) Fleischzubereitungen,
+
+das oder die von gehaltenen Vögeln oder von Federwild aus dem Sperrbezirk gewonnen worden ist oder sind, nicht verbracht werden,
 
 4. dürfen tierische Nebenprodukte von gehaltenen Vögeln aus einem Bestand nicht verbracht werden,
 
@@ -1082,11 +1696,15 @@ Ist niedrigpathogene aviäre Influenza der Subtypen H5 oder H7 bei einem gehalte
 
 8. darf Geflügel nur im Durchgangsverkehr auf Autobahnen, anderen Straßen des Fernverkehrs oder Schienenverbindungen befördert werden und nur, wenn das Fahrzeug nicht anhält und Geflügel nicht entladen wird.
 
+Die Maßregeln nach Satz 1 gelten für die Dauer von 21 Tagen nach Festlegung des Sperrbezirks.
+
 (2) Im Fall der Festlegung eines Beobachtungsgebiets nach § 55 Absatz 1 Satz 1 Nummer 2 oder Absatz 2 dürfen
 
 1. für die Dauer von 15 Tagen nach Festlegung des Beobachtungsgebiets gehaltene Vögel aus dem Beobachtungsgebiet nicht verbracht werden,
 
 2. für die Dauer von 30 Tagen nach Festlegung des Beobachtungsgebiets gehaltene Vögel nicht zur Aufstockung des Wildvogelbestandes freigelassen werden.
+
+Ferner kann die zuständige Behörde für die Dauer von 30 Tagen nach Festlegung des Beobachtungsgebiets die Jagd auf Federwild untersagen, soweit dies aus Gründen der Tierseuchenbekämpfung erforderlich ist. Die zuständige Behörde kann die Maßregeln nach Satz 1 Nummer 2 und Satz 2 frühestens 21 Tage nach Festlegung des Beobachtungsgebiets aufheben, soweit Belange der Tierseuchenbekämpfung nicht entgegenstehen. In den Fällen des § 55 Absatz 2 berechnen sich die Fristen nach Satz 1 und 2 vom Zeitpunkt der Festlegung des Sperrbezirks an, der aufgehoben worden ist.
 
 (3) Die zuständige Behörde kann zur Vermeidung der Verschleppung der Geflügelpest anordnen, dass Hunde und Katzen im Sperrbezirk oder im Beobachtungsgebiet oder in Teilen dieser Gebiete nicht frei umherlaufen dürfen.
 
@@ -1097,6 +1715,8 @@ Ist niedrigpathogene aviäre Influenza der Subtypen H5 oder H7 bei einem gehalte
 1. im Fall der Festlegung eines Sperrbezirks nach § 55 Absatz 1 Satz 1 Nummer 1 an den Hauptzufahrtswegen zu dem Sperrbezirk Schilder mit der deutlichen und haltbaren Aufschrift „Wildvogelgeflügelpest-Sperrbezirk“ und
 
 2. im Fall der Festlegung eines Beobachtungsgebiets nach § 55 Absatz 1 Satz 1 Nummer 2 oder Absatz 2 an den Hauptzufahrtswegen zu dem Beobachtungsgebiet Schilder mit der deutlichen und haltbaren Aufschrift „Wildvogelgeflügelpest-Beobachtungsgebiet“
+
+gut sichtbar an.
 
 (6) Im Fall der Festlegung eines Sperrbezirks nach § 55 Absatz 1 Satz 1 Nummer 1 oder im Fall der Festlegung eines Beobachtungsgebiets nach § 55 Absatz 1 Satz 1 Nummer 2 oder Absatz 2 gilt für den Sperrbezirk und das Beobachtungsgebiet § 21 Absatz 2 entsprechend.
 
@@ -1112,13 +1732,31 @@ Ist niedrigpathogene aviäre Influenza der Subtypen H5 oder H7 bei einem gehalte
 
 (3) Die zuständige Behörde kann im Fall der Festlegung eines Sperrbezirks nach § 55 Absatz 1 Satz 1 Nummer 1 ferner Ausnahmen von § 56 Absatz 1 Satz 1 Nummer 2 für das Verbringen von Bruteiern genehmigen
 
-1. in eine a)von ihr bestimmte Brüterei oderb)wissenschaftliche oder pharmazeutische Einrichtung, von ihr bestimmte Brüterei oder wissenschaftliche oder pharmazeutische Einrichtung,
+1. in eine
 
-2. in einen Mitgliedstaat oder in ein Drittland, soweit a)die Bruteier aus einem Bestand stammen, bei dem kein Verdacht auf Geflügelpest vorliegt und in dem Stichprobenuntersuchungen durchgeführt worden sind, um mit einer Wahrscheinlichkeit von 95 vom Hundert und einer angenommenen Rate von 5 vom Hundert befallene Tiere zu erkennen, undb)sichergestellt ist, dass aa)die Bruteier und deren Verpackungen vor der Beförderung desinfiziert werden,bb)die Rückverfolgbarkeit der Bruteier gewährleistet ist,cc)die Bruteier in einem von der zuständigen Behörde verplombten Transportfahrzeug oder unter amtlicher Überwachung befördert werden unddd)die Brüterei amtlich überwacht wird, die Bruteier aus einem Bestand stammen, bei dem kein Verdacht auf Geflügelpest vorliegt und in dem Stichprobenuntersuchungen durchgeführt worden sind, um mit einer Wahrscheinlichkeit von 95 vom Hundert und einer angenommenen Rate von 5 vom Hundert befallene Tiere zu erkennen, und sichergestellt ist, dass aa)die Bruteier und deren Verpackungen vor der Beförderung desinfiziert werden,bb)die Rückverfolgbarkeit der Bruteier gewährleistet ist,cc)die Bruteier in einem von der zuständigen Behörde verplombten Transportfahrzeug oder unter amtlicher Überwachung befördert werden unddd)die Brüterei amtlich überwacht wird, die Bruteier und deren Verpackungen vor der Beförderung desinfiziert werden, die Rückverfolgbarkeit der Bruteier gewährleistet ist, die Bruteier in einem von der zuständigen Behörde verplombten Transportfahrzeug oder unter amtlicher Überwachung befördert werden und die Brüterei amtlich überwacht wird,
+a) von ihr bestimmte Brüterei oder
+
+b) wissenschaftliche oder pharmazeutische Einrichtung,
+
+2. in einen Mitgliedstaat oder in ein Drittland, soweit
+
+a) die Bruteier aus einem Bestand stammen, bei dem kein Verdacht auf Geflügelpest vorliegt und in dem Stichprobenuntersuchungen durchgeführt worden sind, um mit einer Wahrscheinlichkeit von 95 vom Hundert und einer angenommenen Rate von 5 vom Hundert befallene Tiere zu erkennen, und
+
+b) sichergestellt ist, dass
+
+aa) die Bruteier und deren Verpackungen vor der Beförderung desinfiziert werden,
+
+bb) die Rückverfolgbarkeit der Bruteier gewährleistet ist,
+
+cc) die Bruteier in einem von der zuständigen Behörde verplombten Transportfahrzeug oder unter amtlicher Überwachung befördert werden und
+
+dd) die Brüterei amtlich überwacht wird,
 
 3. in einen Verarbeitungsbetrieb für Eiprodukte nach Anhang III Abschnitt X Kapitel II der Verordnung (EG) Nr. 853/2004, soweit die Bruteier dort nach Maßgabe des Anhangs II Kapitel XI der Verordnung (EG) Nr. 852/2004 behandelt werden,
 
 4. in einen Verarbeitungsbetrieb für Material der Kategorie 1 oder 2 nach Artikel 24 Absatz 1 Buchstabe a der Verordnung (EG) Nr. 1069/2009.
+
+In den Fällen des Satzes 1 Nummer 1 Buchstabe a oder Nummer 2 muss die Gesundheitsbescheinigung nach dem Muster 1 des Anhangs IV der Richtlinie 2009/158/EG, die Sendungen von Bruteiern beim Verbringen in andere Mitgliedstaaten begleitet, folgenden Vermerk enthalten: „Diese Sendung erfüllt die Tiergesundheitsbedingungen der Entscheidung 2006/563/EG der Kommission.“
 
 ### § 58 — Ausnahmen von der Sperrbezirksregelung für Fleisch
 
@@ -1128,7 +1766,15 @@ Im Fall der Festlegung eines Sperrbezirks nach § 55 Absatz 1 Satz 1 Nummer 1 da
 
 2. Hackfleisch, Separatorenfleisch, Fleischerzeugnisse und Fleischzubereitungen, das oder die frisches Fleisch nach Nummer 1 enthält oder enthalten und das oder die nach Maßgabe des Anhangs III Abschnitt V und VI der Verordnung (EG) Nr. 853/2004 erzeugt worden ist oder sind,
 
-3. frisches Fleisch von Geflügel und Federwild sowie Hackfleisch, Separatorenfleisch, Fleischerzeugnisse und Fleischzubereitungen, das oder die solches frisches Fleisch enthält oder enthalten, soweit a)das frische Fleisch mit einem Genusstauglichkeitskennzeichen nach Anhang II der Richtlinie 2002/99/EG oder mit einem alternativen Kennzeichen nach der Entscheidung 2007/118/EG versehen ist undb)sichergestellt ist, dass das frische Fleisch aa)getrennt von frischem Fleisch gewonnen, zubereitet, gelagert und transportiert wird, das für einen anderen Mitgliedstaat oder ein Drittland bestimmt ist, undbb)nicht für Fleischerzeugnisse oder Fleischzubereitungen verwendet wird, die für einen anderen Mitgliedstaat oder ein Drittland bestimmt sind, es sei denn, das frische Fleisch ist nach Maßgabe des Anhangs III Tabelle 1 Buchstabe a, b oder c der Richtlinie 2002/99/EG behandelt worden, das frische Fleisch mit einem Genusstauglichkeitskennzeichen nach Anhang II der Richtlinie 2002/99/EG oder mit einem alternativen Kennzeichen nach der Entscheidung 2007/118/EG versehen ist und sichergestellt ist, dass das frische Fleisch aa)getrennt von frischem Fleisch gewonnen, zubereitet, gelagert und transportiert wird, das für einen anderen Mitgliedstaat oder ein Drittland bestimmt ist, undbb)nicht für Fleischerzeugnisse oder Fleischzubereitungen verwendet wird, die für einen anderen Mitgliedstaat oder ein Drittland bestimmt sind, es sei denn, das frische Fleisch ist nach Maßgabe des Anhangs III Tabelle 1 Buchstabe a, b oder c der Richtlinie 2002/99/EG behandelt worden, getrennt von frischem Fleisch gewonnen, zubereitet, gelagert und transportiert wird, das für einen anderen Mitgliedstaat oder ein Drittland bestimmt ist, und nicht für Fleischerzeugnisse oder Fleischzubereitungen verwendet wird, die für einen anderen Mitgliedstaat oder ein Drittland bestimmt sind, es sei denn, das frische Fleisch ist nach Maßgabe des Anhangs III Tabelle 1 Buchstabe a, b oder c der Richtlinie 2002/99/EG behandelt worden,
+3. frisches Fleisch von Geflügel und Federwild sowie Hackfleisch, Separatorenfleisch, Fleischerzeugnisse und Fleischzubereitungen, das oder die solches frisches Fleisch enthält oder enthalten, soweit
+
+a) das frische Fleisch mit einem Genusstauglichkeitskennzeichen nach Anhang II der Richtlinie 2002/99/EG oder mit einem alternativen Kennzeichen nach der Entscheidung 2007/118/EG versehen ist und
+
+b) sichergestellt ist, dass das frische Fleisch
+
+aa) getrennt von frischem Fleisch gewonnen, zubereitet, gelagert und transportiert wird, das für einen anderen Mitgliedstaat oder ein Drittland bestimmt ist, und
+
+bb) nicht für Fleischerzeugnisse oder Fleischzubereitungen verwendet wird, die für einen anderen Mitgliedstaat oder ein Drittland bestimmt sind, es sei denn, das frische Fleisch ist nach Maßgabe des Anhangs III Tabelle 1 Buchstabe a, b oder c der Richtlinie 2002/99/EG behandelt worden,
 
 4. frisches Fleisch, Hackfleisch und Separatorenfleisch, das von außerhalb des Sperrbezirks stammt und in einem Betrieb im Sperrbezirk verarbeitet wird, sowie Fleischzubereitungen und Fleischerzeugnisse, die solches Fleisch enthalten,
 
@@ -1142,9 +1788,29 @@ Im Fall der Festlegung eines Sperrbezirks nach § 55 Absatz 1 Satz 1 Nummer 1 da
 
 2. unbehandelte Federn oder Federteile von Geflügel, die die Anforderungen des Anhangs XIII Kapitel VII Abschnitt A Nummer 1 der Verordnung (EU) Nr. 142/2011 an das Inverkehrbringen erfüllen und von Geflügel stammen, das außerhalb des Sperrbezirks gehalten worden ist,
 
-3. tierische Nebenprodukte, die die Anforderungen a)nach Artikel 8 und 9 der Verordnung (EG) Nr. 1069/2009 in Verbindung mit Anhang IV der Verordnung (EU) Nr. 142/2011,b)nach Artikel 21 Absatz 1 der Verordnung (EG) Nr. 1069/2009 in Verbindung mit aa)Anhang X Kapitel II Abschnitt 1 Buchstabe B, Abschnitt 2 Buchstabe B, Abschnitt 3 Buchstabe B, Abschnitt 5 Buchstabe B und D, Abschnitt 6 Buchstabe B, Abschnitt 7 Buchstabe B, Abschnitt 8 Buchstabe B, Abschnitt 9 Buchstabe B,bb)Anhang XI Kapitel I Abschnitt 2 undcc)Anhang XIII Kapitel II Nummer 3 und 4der Verordnung (EU) Nr. 142/2011an die Verarbeitung erfüllen, nach Artikel 8 und 9 der Verordnung (EG) Nr. 1069/2009 in Verbindung mit Anhang IV der Verordnung (EU) Nr. 142/2011, nach Artikel 21 Absatz 1 der Verordnung (EG) Nr. 1069/2009 in Verbindung mit aa)Anhang X Kapitel II Abschnitt 1 Buchstabe B, Abschnitt 2 Buchstabe B, Abschnitt 3 Buchstabe B, Abschnitt 5 Buchstabe B und D, Abschnitt 6 Buchstabe B, Abschnitt 7 Buchstabe B, Abschnitt 8 Buchstabe B, Abschnitt 9 Buchstabe B,bb)Anhang XI Kapitel I Abschnitt 2 undcc)Anhang XIII Kapitel II Nummer 3 und 4der Verordnung (EU) Nr. 142/2011 Anhang X Kapitel II Abschnitt 1 Buchstabe B, Abschnitt 2 Buchstabe B, Abschnitt 3 Buchstabe B, Abschnitt 5 Buchstabe B und D, Abschnitt 6 Buchstabe B, Abschnitt 7 Buchstabe B, Abschnitt 8 Buchstabe B, Abschnitt 9 Buchstabe B, Anhang XI Kapitel I Abschnitt 2 und Anhang XIII Kapitel II Nummer 3 und 4
+3. tierische Nebenprodukte, die die Anforderungen
 
-4. tierische Nebenprodukte a)zur Verarbeitung in einen Verarbeitungsbetrieb für Material der Kategorie 1 oder 2 nach Artikel 24 Absatz 1 Buchstabe a der Verordnung (EG) Nr. 1069/2009,b)in einen Betrieb im Inland, soweit die tierischen Nebenprodukte im Rahmen der Gewinnung oder Erzeugung nach § 58 angefallen sind, oderc)in einen Verarbeitungsbetrieb zum Zwecke der Behandlung nach Nummer 3, zur Verarbeitung in einen Verarbeitungsbetrieb für Material der Kategorie 1 oder 2 nach Artikel 24 Absatz 1 Buchstabe a der Verordnung (EG) Nr. 1069/2009, in einen Betrieb im Inland, soweit die tierischen Nebenprodukte im Rahmen der Gewinnung oder Erzeugung nach § 58 angefallen sind, oder in einen Verarbeitungsbetrieb zum Zwecke der Behandlung nach Nummer 3,
+a) nach Artikel 8 und 9 der Verordnung (EG) Nr. 1069/2009 in Verbindung mit Anhang IV der Verordnung (EU) Nr. 142/2011,
+
+b) nach Artikel 21 Absatz 1 der Verordnung (EG) Nr. 1069/2009 in Verbindung mit
+
+aa) Anhang X Kapitel II Abschnitt 1 Buchstabe B, Abschnitt 2 Buchstabe B, Abschnitt 3 Buchstabe B, Abschnitt 5 Buchstabe B und D, Abschnitt 6 Buchstabe B, Abschnitt 7 Buchstabe B, Abschnitt 8 Buchstabe B, Abschnitt 9 Buchstabe B,
+
+bb) Anhang XI Kapitel I Abschnitt 2 und
+
+cc) Anhang XIII Kapitel II Nummer 3 und 4
+
+der Verordnung (EU) Nr. 142/2011
+
+an die Verarbeitung erfüllen,
+
+4. tierische Nebenprodukte
+
+a) zur Verarbeitung in einen Verarbeitungsbetrieb für Material der Kategorie 1 oder 2 nach Artikel 24 Absatz 1 Buchstabe a der Verordnung (EG) Nr. 1069/2009,
+
+b) in einen Betrieb im Inland, soweit die tierischen Nebenprodukte im Rahmen der Gewinnung oder Erzeugung nach § 58 angefallen sind, oder
+
+c) in einen Verarbeitungsbetrieb zum Zwecke der Behandlung nach Nummer 3,
 
 5. tierische Nebenprodukte zum Zwecke der Behandlung nach Artikel 13 Buchstabe e Ziffer ii der Verordnung (EG) Nr. 1069/2009,
 
@@ -1278,6 +1944,54 @@ Die Befugnis der zuständigen Behörde, bei Feststellung der Geflügelpest oder 
 
 ### § 68 — (Inkrafttreten)
 
-### Anlage 1 — (zu § 8 Absatz 3, § 10 Absatz 3, § 11 Absatz 1, § 15 Absatz 5, § 20 Absatz 1, § 21 Absatz 3, § 47 Absatz 1, § 48 Absatz 2)
+### Anlage 1 — (zu § 8 Absatz 3, § 10 Absatz 3, § 11 Absatz 1, § 15 Absatz 5, § 20 Absatz 1, § 21 Absatz 3, § 47 Absatz 1, § 48 Absatz 2) Liste der gehaltenen Vögel seltener Rassen
+
+(Fundstelle: BGBl. I 2018, 1698)
+
+| 1. Große Hühner |  |  |
+| --- | --- | --- |
+| Altsteirer | Deutsche Reichshühner | Ostfriesische Möwen |
+| Andalusier | Deutsche Sperber | Ramelsloher |
+| Appenzeller Spitzhauben | Dominikaner | Rheinländer |
+| Augsburger | Hamburger Hühner | Sachsenhühner |
+| Barnevelder | Italiener | Sulmtaler |
+| Bergische Kräher | Krüper | Sundheimer |
+| Bergische Schlotterkämme | Lakenfelder | Thüringer Barthühner |
+| Brakel | Mechelner | Vorwerkhühner |
+| Deutsche Lachshühner | Minorka | Westfälische Totleger |
+| Deutsche Langschan | Orpington | Wyandotten |
+
+| 2. Puten |  |  |
+| --- | --- | --- |
+| Bronzeputen | Cröllwitzer Puten | Deutsche Puten |
+
+| 3. Gänse |  |  |
+| --- | --- | --- |
+| Bayerische Landgänse | Emdener Gänse | Pommerngänse |
+| Deutsche Legegänse | Leinegänse |  |
+| Diepholzer Gänse | Lippegänse |  |
+
+| 4. Enten |  |  |
+| --- | --- | --- |
+| Aylesburyenten | Laufenten | Rouenenten |
+| Deutsche Pekingenten | Orpingtonenten | Warzenenten |
+| Hochbrutflugenten | Pommernenten |  |
+
+| 5. Zwerghühner |  |  |
+| --- | --- | --- |
+| Bergische Zwerg-Kräher | Zwerg-Brakel | Zwerg-Nackthalshühner |
+| Ruhlaer Zwerg Kaulhühner | Zwerg-Holländer Haubenhühner | Zwerg-Orloff |
+| Thüringer Zwerg-Barthühner | Zwerg-Kaulhühner | Zwerg-Paduaner |
+| Zwerg-Andalusier | Zwerg-Minorka | Zwerg-Yokohama |
 
 ### Anlage 2 — (zu § 7 Absatz 2, § 13 Absatz 4)
+
+(Fundstelle: BGBl. I 2018, 1699)
+
+| Anzahl der gehaltenen Enten, Gänse oder Laufvögel je Bestand | Anzahl der zu haltenden Hühner oder Puten |
+| --- | --- |
+| 1 | 2 |
+| weniger als 10 | mindestens 1, höchstens jedoch dieselbe Anzahl wie gehaltene Enten, Gänse und Laufvögel |
+| 11 – 100 | 10 – 50 |
+| 101 – 1 000 | 20 – 60 |
+| mehr als 1 000 | 30 – 70 |

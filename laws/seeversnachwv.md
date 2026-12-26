@@ -28,7 +28,11 @@ Haftungsbescheinigung im Sinne dieser Verordnung ist
 
 (2) Dem Antrag sind beizufügen:
 
-1. eine Erklärung des Versicherers oder sonstigen Sicherheitsgebers, dass a)die Sicherheit den Voraussetzungen des Internationalen Übereinkommens von Nairobi von 2007 über die Beseitigung von Wracks (BGBl. 2013 II S. 530, 531) (Wrackbeseitigungsübereinkommen) entspricht undb)eine vorzeitige Beendigung oder Änderung, die dazu führt, dass die Versicherung oder sonstige Sicherheit den Voraussetzungen des Wrackbeseitigungsübereinkommens nicht mehr genügt, Dritten gegenüber erst drei Monate nach Anzeige der Beendigung oder der Änderung an das Bundesamt für Seeschifffahrt und Hydrographie wirksam wird, die Sicherheit den Voraussetzungen des Internationalen Übereinkommens von Nairobi von 2007 über die Beseitigung von Wracks (BGBl. 2013 II S. 530, 531) (Wrackbeseitigungsübereinkommen) entspricht und eine vorzeitige Beendigung oder Änderung, die dazu führt, dass die Versicherung oder sonstige Sicherheit den Voraussetzungen des Wrackbeseitigungsübereinkommens nicht mehr genügt, Dritten gegenüber erst drei Monate nach Anzeige der Beendigung oder der Änderung an das Bundesamt für Seeschifffahrt und Hydrographie wirksam wird,
+1. eine Erklärung des Versicherers oder sonstigen Sicherheitsgebers, dass
+
+a) die Sicherheit den Voraussetzungen des Internationalen Übereinkommens von Nairobi von 2007 über die Beseitigung von Wracks (BGBl. 2013 II S. 530, 531) (Wrackbeseitigungsübereinkommen) entspricht und
+
+b) eine vorzeitige Beendigung oder Änderung, die dazu führt, dass die Versicherung oder sonstige Sicherheit den Voraussetzungen des Wrackbeseitigungsübereinkommens nicht mehr genügt, Dritten gegenüber erst drei Monate nach Anzeige der Beendigung oder der Änderung an das Bundesamt für Seeschifffahrt und Hydrographie wirksam wird,
 
 2. ein Nachweis über den Raumgehalt des Schiffes und
 
@@ -76,11 +80,17 @@ Haftungsbescheinigung im Sinne dieser Verordnung ist
 
 2. jede weitere Änderung derselben, die dazu führt, dass sie den Voraussetzungen des § 4 Satz 1 des Seeversicherungsnachweisgesetzes nicht mehr genügt,
 
-(2) Der nach Artikel 3 in Verbindung mit Anhang I Artikel 4
+unverzüglich dem Bundesamt für Seeschifffahrt und Hydrographie mitzuteilen.
+
+(2) Der nach Artikel 3 in Verbindung mit Anhang I Artikel 4bis Absatz 1 der Verordnung (EG) Nr. 392/2009 zur Aufrechterhaltung einer Versicherung oder sonstigen finanziellen Sicherheit verpflichtete Beförderer, der die Beförderung ganz oder teilweise tatsächlich durchführt, hat
 
 1. eine vorzeitige Beendigung derselben und
 
 2. jede weitere Änderung derselben, die dazu führt, dass sie den Voraussetzungen des Artikels 3 der Verordnung (EG) Nr. 392/2009 nicht mehr genügt,
+
+unverzüglich dem Bundesamt für Seeschifffahrt und Hydrographie mitzuteilen.
+
+> (+++ § 5: Zur Anwendung vgl. § 6 Abs. 1 u. 2 +++)
 
 ### § 6 — Übergangsregelung
 
@@ -92,20 +102,104 @@ Haftungsbescheinigung im Sinne dieser Verordnung ist
 
 2. in Bezug auf Beförderungen zur See innerhalb der Bundesrepublik Deutschland auf Schiffen der Klasse B gemäß Artikel 4 Absatz 1 der Richtlinie 2009/45/EG ab dem 31. Dezember 2018
 
+anzuwenden.
+
 (3) Das Bundesministerium für Verkehr und digitale Infrastruktur gibt den in Absatz 1 bezeichneten Tag im Bundesgesetzblatt bekannt.
 
 ### Anlage 1 — (zu § 4 Absatz 1)
+
+(Fundstelle: BGBl I 2013, 1929)
+
+Bundesrepublik Deutschland Bundesamt für Seeschifffahrt und Hydrographie
+
+Federal Republic of Germany Federal Maritime and Hydrographic Agency
+
+[Abbildung: siehe amtliche Fassung]
+
+Bescheinigung über die Versicherung oder sonstige finanzielle Sicherheit hinsichtlich der Haftung für die Beseitigung von Wracks
+
+Certificate of Insurance or other Financial Security in respect of Liability for the Removal of Wrecks
 
 Ausgestellt nach Artikel 12 des Internationalen Übereinkommens von Nairobi von 2007 über die Beseitigung von Wracks
 
 Issued in accordance with the provisions of article 12 of the Nairobi International Convention on the Removal of Wrecks, 2007
 
+| Name des Schiffes | Brutto- raumzahl | Unterscheidungssignal | IMO-Schiffs- identifikationsnummer | Heimat- hafen | Name und vollständige Anschrift des Hauptgeschäftssitzes des eingetragenen Eigentümers |
+| --- | --- | --- | --- | --- | --- |
+| Name of Ship | Gross tonnage | Distinctive number or letters | IMO Ship Identification Number | Port of Registry | Name and full address of the principal place of business of the registered owner |
+
 Hiermit wird bescheinigt, dass für das vorgenannte Schiff eine Versicherungspolice oder sonstige finanzielle Sicherheit nach Maßgabe des Artikels 12 des Internationalen Übereinkommens von Nairobi von 2007 über die Beseitigung von Wracks besteht.
 
 This is to certify that there is in force, in respect of the above-named ship, a policy of insurance or other financial security satisfying the requirements of article 12 of the Nairobi International Convention on the Removal of Wrecks, 2007.
 
+Art der Sicherheit Type of Security . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Laufzeit der Sicherheit Duration of Security . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Name und Anschrift des (der) Versicherers (Versicherer) und/oder Sicherheitsgebers (Sicherheitsgeber) Name and address of the insurer(s) and/or guarantor(s)
+
+Name Name . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Anschrift Address . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Diese Bescheinigung gilt bis This certificate is valid until . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Ausgestellt oder bestätigt von der Regierung der Bundesrepublik Deutschland, Bundesamt für Seeschifffahrt und Hydrographie
+
+Issued or certified by the Government of the Federal Republic of Germany, Federal Maritime and Hydrographic Agency
+
+|  |  | Datum/Date |
+| --- | --- | --- |
+| in/at Hamburg | am/on |  |
+|  |  | (Unterschrift und Amtsbezeichnung des ausstellenden oder bestätigenden Bediensteten) (Signature and Title of issuing or certifying official) Im Auftrag/For the Federal Maritime and Hydrographic Agency |
+
 ### Anlage 2 — (zu § 4 Absatz 2)
+
+(Fundstelle: BGBl. I 2013, 1930 – 1931)
+
+Bundesrepublik Deutschland Bundesamt für Seeschifffahrt und Hydrographie
+
+Federal Republic of Germany Federal Maritime and Hydrographic Agency
+
+[Abbildung: siehe amtliche Fassung]
+
+Bescheinigung über eine Versicherung oder sonstige finanzielle Sicherheit für die Haftung bei Tod und Körperverletzung von Reisenden
+
+Certificate of Insurance or other Financial Security in Respect of Liability for the Death of and Personal Injury to Passengers
+
+Ausgestellt nach Artikel 4bis des Athener Übereinkommens von 2002 über die Beförderung von Reisenden und ihrem Gepäck auf See
+
+Issued in accordance with the provisions of Article 4bis of the Athens Convention relating to the Carriage of Passengers and their Luggage by Sea, 2002
+
+| Name des Schiffes | Unterschei- dungssignal | IMO-Schiffsidentifikationsnummer | Heimathafen | Name und vollständige Anschrift der Hauptniederlassung des Beförderers, der die Beförderung tatsächlich durchführt |
+| --- | --- | --- | --- | --- |
+| Name of Ship | Distinctive number or letters | IMO Ship Identification Number | Port of Registry | Name and full address of the principal place of business of the carrier who actually performs the carriage |
+
+Hiermit wird bescheinigt, dass für das vorgenannte Schiff eine Versicherung oder sonstige finanzielle Sicherheit besteht, die den Erfordernissen des Artikels 4bis des Athener Übereinkommens von 2002 über die Beförderung von Reisenden und ihrem Gepäck auf See genügt.
+
+This is to certify that there is in force in respect of the above named ship a policy of insurance or other financial security satisfying the requirements of Article 4bis of the Athens Convention relating to the Carriage of Passengers and their Luggage by Sea, 2002.
+
+Art und Laufzeit der Sicherheit für Kriegsrisiken Type and duration of Security for war risks . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Art und Laufzeit der Sicherheit für Nichtkriegsrisiken Type and duration of Security for non-war risks . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Name und Anschrift des (der) Versicherers (Versicherer) und/oder Sicherheitsgebers (Sicherheitsgeber) Name and address of the insurer(s) and/or guarantor(s)
 
 Der hiermit bescheinigte Versicherungsschutz ist gemäß den vom Rechtsausschuss der Internationalen Seeschifffahrts-Organisation im Oktober 2006 angenommenen Durchführungsrichtlinien in eine Versicherung für Kriegsrisiken und eine Versicherung für sonstige Risiken aufgeteilt. Für beide Teile des Versicherungsschutzes gelten sämtliche Ausnahmen und Beschränkungen, die nach dem Übereinkommen und den Durchführungsrichtlinien zulässig sind. Die Versicherer haften nicht gesamtschuldnerisch. Die Versicherer sind:
 
 The insurance cover hereby certified is split in one war insurance part and one non-war insurance part, pursuant to the implementation guidelines adopted by the Legal Committee of the International Maritime Organisation in October 2006. Each of these parts of the insurance cover is subject to all exceptions and limitations allowed under the Convention and the implementation guidelines. The insurers are not jointly and severally liable. The insurers are:
+
+Name und Anschrift des (der) Versicherers (Versicherer) und/oder Sicherheitsgebers (Sicherheitsgeber) Name and address of the insurer(s) and/or guarantor(s)
+
+für Kriegsrisiken: (Name, Anschrift) For war risks: (Name, Address) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+für Nichtkriegsrisiken: (Name, Anschrift) For non-war risks: (Name, Address) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Diese Bescheinigung gilt bis This certificate is valid until . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Ausgestellt oder bestätigt von der Regierung der Bundesrepublik Deutschland, Bundesamt für Seeschifffahrt und Hydrographie Issued or certified by the Government of the Federal Republic of Germany, Federal Maritime and Hydrographic Agency
+
+|  |  | Datum/Date |
+| --- | --- | --- |
+| in/at Hamburg | am/on |  |
+|  |  | (Unterschrift und Amtsbezeichnung des ausstellenden oder bestätigenden Bediensteten) (Signature and Title of issuing or certifying official) Im Auftrag/For the Federal Maritime and Hydrographic Agency |

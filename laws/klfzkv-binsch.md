@@ -1,5 +1,4 @@
-# Verordnung über die Kennzeichnung von auf Binnenschiffahrtsstraßen
-verkehrenden Kleinfahrzeugen
+# Verordnung über die Kennzeichnung von auf Binnenschiffahrtsstraßen verkehrenden Kleinfahrzeugen
 
 **Abkürzung:** KlFzKV-BinSch
 **Ausfertigungsdatum:** 1995-02-21
@@ -17,9 +16,35 @@ Auf Grund des § 3 Abs. 1 Nr. 3, Abs. 4 und 6 des Binnenschiffahrtsaufgabengeset
 
 Im Sinne dieser Verordnung sind:
 
-1. Binnenschiffahrtsstraßen: die Bundeswasserstraßen Rhein, Mosel und Donau sowie diejenigen sonstigen Bundeswasserstraßen, auf denen die Binnenschiffahrtsstraßen-Ordnung gilt,
+1. Binnenschiffahrtsstraßen:
 
-2. Kleinfahrzeuge: Wasserfahrzeuge, deren Schiffskörper, ohne Ruder und Bugspriet, eine Höchstlänge von weniger als 20 m aufweisen, ausgenommena)Wasserfahrzeuge, die nach den Bestimmungen der Binnenschiffahrtsstraßen-Ordnung nicht als Kleinfahrzeuge gelten:aa)Wasserfahrzeuge, die gebaut oder eingerichtet sind, um andere Fahrzeuge als Kleinfahrzeuge zu schleppen, zu schieben oder längsseits gekuppelt mitzuführen;bb)Fahrgastschiffe, die zur Beförderung von mehr als 12 Personen zugelassen sind;cc)Fähren;dd)schwimmende Geräte;b)Fahrgastboote im Sinne des § 2 Absatz 3 Nummer 11 der Binnenschiffsuntersuchungsordnung;c)Barkassen im Sinne des § 2 Absatz 3 Nummer 12 der Binnenschiffsuntersuchungsordnung;d)Wasserfahrzeuge, die nur mit Muskelkraft fortbewegt werden können;e)Wasserfahrzeuge bis zu 5,50 m Länge, die nur unter Segel fortbewegt werden können;f)Wasserfahrzeuge mit Antriebsmaschine, deren effektive Nutzleistung nicht mehr als 2,21 kW beträgt;g)Beiboote. Wasserfahrzeuge, die nach den Bestimmungen der Binnenschiffahrtsstraßen-Ordnung nicht als Kleinfahrzeuge gelten:aa)Wasserfahrzeuge, die gebaut oder eingerichtet sind, um andere Fahrzeuge als Kleinfahrzeuge zu schleppen, zu schieben oder längsseits gekuppelt mitzuführen;bb)Fahrgastschiffe, die zur Beförderung von mehr als 12 Personen zugelassen sind;cc)Fähren;dd)schwimmende Geräte; Wasserfahrzeuge, die gebaut oder eingerichtet sind, um andere Fahrzeuge als Kleinfahrzeuge zu schleppen, zu schieben oder längsseits gekuppelt mitzuführen; Fahrgastschiffe, die zur Beförderung von mehr als 12 Personen zugelassen sind; Fähren; schwimmende Geräte; Fahrgastboote im Sinne des § 2 Absatz 3 Nummer 11 der Binnenschiffsuntersuchungsordnung; Barkassen im Sinne des § 2 Absatz 3 Nummer 12 der Binnenschiffsuntersuchungsordnung; Wasserfahrzeuge, die nur mit Muskelkraft fortbewegt werden können; Wasserfahrzeuge bis zu 5,50 m Länge, die nur unter Segel fortbewegt werden können; Wasserfahrzeuge mit Antriebsmaschine, deren effektive Nutzleistung nicht mehr als 2,21 kW beträgt; Beiboote.
+die Bundeswasserstraßen Rhein, Mosel und Donau sowie diejenigen sonstigen Bundeswasserstraßen, auf denen die Binnenschiffahrtsstraßen-Ordnung gilt,
+
+2. Kleinfahrzeuge:
+
+Wasserfahrzeuge, deren Schiffskörper, ohne Ruder und Bugspriet, eine Höchstlänge von weniger als 20 m aufweisen, ausgenommen
+
+a) Wasserfahrzeuge, die nach den Bestimmungen der Binnenschiffahrtsstraßen-Ordnung nicht als Kleinfahrzeuge gelten:
+
+aa) Wasserfahrzeuge, die gebaut oder eingerichtet sind, um andere Fahrzeuge als Kleinfahrzeuge zu schleppen, zu schieben oder längsseits gekuppelt mitzuführen;
+
+bb) Fahrgastschiffe, die zur Beförderung von mehr als 12 Personen zugelassen sind;
+
+cc) Fähren;
+
+dd) schwimmende Geräte;
+
+b) Fahrgastboote im Sinne des § 2 Absatz 3 Nummer 11 der Binnenschiffsuntersuchungsordnung;
+
+c) Barkassen im Sinne des § 2 Absatz 3 Nummer 12 der Binnenschiffsuntersuchungsordnung;
+
+d) Wasserfahrzeuge, die nur mit Muskelkraft fortbewegt werden können;
+
+e) Wasserfahrzeuge bis zu 5,50 m Länge, die nur unter Segel fortbewegt werden können;
+
+f) Wasserfahrzeuge mit Antriebsmaschine, deren effektive Nutzleistung nicht mehr als 2,21 kW beträgt;
+
+g) Beiboote.
 
 ### § 2 — Kennzeichnungspflicht
 
@@ -37,13 +62,19 @@ Im Sinne dieser Verordnung sind:
 
 ### § 3 — Ausnahmen
 
-Von der Kennzeichnungspflicht sind ausgenommen:
+Von der Kennzeichnungspflicht sind ausgenommen: Kleinfahrzeuge, die
 
 1. durch Führen der Dienstflagge oder durch Aufschriften als Behördenfahrzeuge gekennzeichnet sind;
 
 2. durch Führen einer Flagge oder durch Aufschriften als Wasserrettungsfahrzeuge einer als gemeinnützig anerkannten Körperschaft gekennzeichnet sind;
 
-3. ihren Heimathafen oder -ort und deren Eigentümer ihren Wohnsitz außerhalb des Geltungsbereichs dieser Verordnung haben, bis zu einem Jahr nach Einreise in den Geltungsbereich dieser Verordnung, wenn siea)das nach dem Recht ihres Heimatstaates vorgeschriebene Kennzeichen, verbunden mit dem Nationalitätenkennzeichen, führen oderb)ihren Namen und Heimathafen oder -ort außen in mindestens 10 cm hohen lateinischen Buchstaben sowie den Namen und Anschrift des Eigentümers an einer innen gut sichtbaren Stelle fest angebracht führen, soweit ein Kennzeichen nicht vorgeschrieben ist; das nach dem Recht ihres Heimatstaates vorgeschriebene Kennzeichen, verbunden mit dem Nationalitätenkennzeichen, führen oder ihren Namen und Heimathafen oder -ort außen in mindestens 10 cm hohen lateinischen Buchstaben sowie den Namen und Anschrift des Eigentümers an einer innen gut sichtbaren Stelle fest angebracht führen, soweit ein Kennzeichen nicht vorgeschrieben ist; dies gilt nur, soweit Gegenseitigkeit gewährleistet ist;
+3. ihren Heimathafen oder -ort und deren Eigentümer ihren Wohnsitz außerhalb des Geltungsbereichs dieser Verordnung haben, bis zu einem Jahr nach Einreise in den Geltungsbereich dieser Verordnung, wenn sie
+
+a) das nach dem Recht ihres Heimatstaates vorgeschriebene Kennzeichen, verbunden mit dem Nationalitätenkennzeichen, führen oder
+
+b) ihren Namen und Heimathafen oder -ort außen in mindestens 10 cm hohen lateinischen Buchstaben sowie den Namen und Anschrift des Eigentümers an einer innen gut sichtbaren Stelle fest angebracht führen, soweit ein Kennzeichen nicht vorgeschrieben ist;
+
+dies gilt nur, soweit Gegenseitigkeit gewährleistet ist;
 
 4. ein nach landesrechtlichen Vorschriften zugeteiltes amtliches Kennzeichen führen, soweit es vom Bundesministerium für Digitales und Verkehr anerkannt worden ist; diese amtlichen Kennzeichen werden im Verkehrsblatt bekanntgemacht.
 
@@ -54,6 +85,8 @@ Von der Kennzeichnungspflicht sind ausgenommen:
 1. einem oder mehreren Buchstaben, die das Wasserstraßen- und Schifffahrtsamt erkennen läßt, das das Kennzeichen zugeteilt hat, und
 
 2. Buchstaben und Ziffern, die mit Bindestrich angeschlossen werden.
+
+Die Kennzeichen nach Nummer 1 ergeben sich aus dem fahrzeugzulassungsrechtlichen Unterscheidungszeichen des Verwaltungsbezirkes in dem der zuteilende Dienstort des Wasserstraßen- und Schifffahrtsamtes seinen Sitz hat; Unterscheidungszeichen, die als Wunschkennzeichen gelten, sind nicht zu berücksichtigen. Die Kennzeichen, die auf der Grundlage der am 30. April 2024 geltenden Fassung dieser Verordnung erteilt worden sind, gelten weiter.
 
 (2) Als amtliche Kennzeichen im Sinne dieser Verordnung gelten auch unverwechselbare Unterscheidungszeichen nach anderen Rechtsvorschriften des Bundes, insbesondere:
 
@@ -77,9 +110,17 @@ Zum Nachweis über das zugeteilte Kennzeichen ist an Bord mitzuführen:
 
 1. in den Fällen des § 4 Abs. 1 der dem Eigentümer des Kleinfahrzeugs ausgestellte Ausweis über das zugeteilte Kennzeichen oder eine amtlich beglaubigte Kopie dieses Ausweises;
 
-2. in den Fällen des § 4 Abs. 2a)der Schiffsbrief oder amtlich beglaubigter Auszug aus dem Schiffsbrief; b)das Schiffszertifikat, der amtlich beglaubigte Auszug aus dem Schiffszertifikat oder das Sicherheitszeugnis; c)das Flaggenzertifikat; der Schiffsbrief oder amtlich beglaubigter Auszug aus dem Schiffsbrief; das Schiffszertifikat, der amtlich beglaubigte Auszug aus dem Schiffszertifikat oder das Sicherheitszeugnis; das Flaggenzertifikat;
+2. in den Fällen des § 4 Abs. 2
+
+a) der Schiffsbrief oder amtlich beglaubigter Auszug aus dem Schiffsbrief;
+
+b) das Schiffszertifikat, der amtlich beglaubigte Auszug aus dem Schiffszertifikat oder das Sicherheitszeugnis;
+
+c) das Flaggenzertifikat;
 
 3. in den Fällen des § 5 der Internationale Bootsschein.
+
+Die in Satz 1 genannten Urkunden sind den zur Kontrolle befugten Personen auf Verlangen zur Prüfung auszuhändigen.
 
 ## II.: Verfahren
 
@@ -89,11 +130,39 @@ Zum Nachweis über das zugeteilte Kennzeichen ist an Bord mitzuführen:
 
 (2) Der Antrag muss enthalten:
 
-1. Angaben über den Eigentümer:a)bei natürlichen Personen:Familiennamen, Geburtsnamen, Vornamen, Tage und Orte der Geburt, Anschriften,b)bei juristischen Personen und Behörden:Namen oder Bezeichnungen und Anschriften des Sitzes sowie einen benannten Vertreter mit Familiennamen, Geburtsnamen, Vornamen, Tag und Ort der Geburt undc)bei Vereinigungen:ein benannter Vertreter mit den Angaben nach Buchstabe a und Name der Vereinigung; bei natürlichen Personen: Familiennamen, Geburtsnamen, Vornamen, Tage und Orte der Geburt, Anschriften, bei juristischen Personen und Behörden: Namen oder Bezeichnungen und Anschriften des Sitzes sowie einen benannten Vertreter mit Familiennamen, Geburtsnamen, Vornamen, Tag und Ort der Geburt und bei Vereinigungen: ein benannter Vertreter mit den Angaben nach Buchstabe a und Name der Vereinigung;
+1. Angaben über den Eigentümer:
+
+a) bei natürlichen Personen:
+
+Familiennamen, Geburtsnamen, Vornamen, Tage und Orte der Geburt, Anschriften,
+
+b) bei juristischen Personen und Behörden:
+
+Namen oder Bezeichnungen und Anschriften des Sitzes sowie einen benannten Vertreter mit Familiennamen, Geburtsnamen, Vornamen, Tag und Ort der Geburt und
+
+c) bei Vereinigungen:
+
+ein benannter Vertreter mit den Angaben nach Buchstabe a und Name der Vereinigung;
 
 2. die den Erwerb des Eigentums begründenden Tatsachen;
 
-3. Angaben über das Fahrzeug:a)die Fahrzeugart und den Hauptbaustoff;b)das Baujahr;c)die Breite und Länge des Schiffskörpers ohne Ruder und Bugspriet;d)den Hersteller, das Fabrikat und die Baunummer oder die internationale Bootsidentifizierungsnummer, soweit diese am Schiffskörper fest angebracht ist;e)die Motornummer (Seriennummer), den Hersteller, das Fabrikat und die Motorleistung in kW, bei Innenbordmotoren mit Z-Antrieb - soweit vorhanden - auch die Seriennummer des Antriebs;f)bei Eigentumsänderung das bisherige Kennzeichen;g)sonstige für die Identität wesentliche Merkmale, zum Beispiel die Wasserverdrängung oder die Antriebsart. die Fahrzeugart und den Hauptbaustoff; das Baujahr; die Breite und Länge des Schiffskörpers ohne Ruder und Bugspriet; den Hersteller, das Fabrikat und die Baunummer oder die internationale Bootsidentifizierungsnummer, soweit diese am Schiffskörper fest angebracht ist; die Motornummer (Seriennummer), den Hersteller, das Fabrikat und die Motorleistung in kW, bei Innenbordmotoren mit Z-Antrieb - soweit vorhanden - auch die Seriennummer des Antriebs; bei Eigentumsänderung das bisherige Kennzeichen; sonstige für die Identität wesentliche Merkmale, zum Beispiel die Wasserverdrängung oder die Antriebsart.
+3. Angaben über das Fahrzeug:
+
+a) die Fahrzeugart und den Hauptbaustoff;
+
+b) das Baujahr;
+
+c) die Breite und Länge des Schiffskörpers ohne Ruder und Bugspriet;
+
+d) den Hersteller, das Fabrikat und die Baunummer oder die internationale Bootsidentifizierungsnummer, soweit diese am Schiffskörper fest angebracht ist;
+
+e) die Motornummer (Seriennummer), den Hersteller, das Fabrikat und die Motorleistung in kW, bei Innenbordmotoren mit Z-Antrieb - soweit vorhanden - auch die Seriennummer des Antriebs;
+
+f) bei Eigentumsänderung das bisherige Kennzeichen;
+
+g) sonstige für die Identität wesentliche Merkmale, zum Beispiel die Wasserverdrängung oder die Antriebsart.
+
+Im Falle eines Eigenbaues ist von diesem mindestens ein Foto vorzulegen. Die Vorlage weiterer Unterlagen, insbesondere zusätzliche Fotos oder Konstruktionszeichnungen, kann verlangt werden. Die Angaben nach Satz 1 Nr. 1 sind, soweit natürliche Personen betroffen sind, durch Vorlage des Personalausweises oder des Reisepasses nachzuweisen; im Übrigen sind die Angaben glaubhaft zu machen. Der Vorlage des Personalausweises oder Reisepasses steht bei schriftlicher oder elektronischer Antragstellung die Beifügung einer Kopie gleich.
 
 ### § 8 — Zuteilung des Kennzeichens, Ausstellung des Ausweises
 
@@ -115,6 +184,8 @@ Zum Nachweis über das zugeteilte Kennzeichen ist an Bord mitzuführen:
 
 3. die Eigentumsverhältnisse
 
+geändert haben. In diesen Fällen ist der Ausweis zur Berichtigung vorzulegen. Wird eine Änderung nach Satz 1 elektronisch mitgeteilt, ist der bisherige Ausweis unbrauchbar zu machen. Die Unbrauchbarkeit ist glaubhaft zu machen. Hierzu ist die Übermittlung eines aussagekräftigen Bildes zusammen mit der elektronischen Mitteilung ausreichend. Die Sätze 2 bis 5 gelten auch, wenn das Kleinfahrzeug zerstört wird, für den Verkehr auf Binnenschifffahrtsstraßen nicht mehr geeignet ist oder abgemeldet werden soll.
+
 (2) Im Falle einer Wohnsitz- oder Eigentumsänderung kann das Wasserstraßen- und Schifffahrtsamt die Beibehaltung des bisherigen Kennzeichens zulassen.
 
 (3) Der Eigentümer hat ein ungültiges oder ungültig gewordenes Kennzeichen unverzüglich zu entfernen oder unkenntlich zu machen. Dies gilt auch, wenn er das Kleinfahrzeug abgemeldet hat.
@@ -129,9 +200,35 @@ Zum Nachweis über das zugeteilte Kennzeichen ist an Bord mitzuführen:
 
 Ordnungswidrig im Sinne des § 7 Abs. 1 des Binnenschiffahrtsaufgabengesetzes handelt, wer vorsätzlich oder fahrlässig
 
-1. als Schiffsführera)entgegen § 2 Abs. 1 Satz 1 oder Abs. 5 ein Kleinfahrzeug führt,b)entgegen § 2 Abs. 1 Satz 2 ein anderes als das dort genannte Nationalitätenkennzeichen verwendet,c)entgegen § 2 Abs. 1 Satz 4 nicht dafür sorgt, daß das Kennzeichen jederzeit deutlich sichtbar oder lesbar ist,d)entgegen § 6 Satz 1 eine dort genannte Urkunde an Bord nicht mitführt odere)entgegen § 6 Satz 2 eine dort genannte Urkunde nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig zur Prüfung aushändigt. entgegen § 2 Abs. 1 Satz 1 oder Abs. 5 ein Kleinfahrzeug führt, entgegen § 2 Abs. 1 Satz 2 ein anderes als das dort genannte Nationalitätenkennzeichen verwendet, entgegen § 2 Abs. 1 Satz 4 nicht dafür sorgt, daß das Kennzeichen jederzeit deutlich sichtbar oder lesbar ist, entgegen § 6 Satz 1 eine dort genannte Urkunde an Bord nicht mitführt oder entgegen § 6 Satz 2 eine dort genannte Urkunde nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig zur Prüfung aushändigt.
+1. als Schiffsführer
 
-2. als Eigentümer eines Kleinfahrzeugsa)entgegen § 2 Abs. 3 Satz 1 ein Kennzeichen nicht oder nicht in der vorgeschriebenen Weise anbringt,b)entgegen § 2 Abs. 3 Satz 2 ein anderes als das dort genannte Nationalitätenkennzeichen verwendet,c)entgegen § 2 Abs. 3 Satz 3 anordnet oder zuläßt, daß der Schiffsführer ein Kleinfahrzeug führt,d)entgegen § 2 Abs. 3 Satz 4 mehr als ein Kennzeichen anbringt,e)einer vollziehbaren Auflage nach § 8 Abs. 1 Satz 2 zuwiderhandelt,f)entgegen § 9 Abs. 1 Satz 1 eine Mitteilung nicht oder nicht rechtzeitig macht,g)entgegen § 9 Abs. 1 Satz 2 oder 3 den Ausweis nicht vorlegt oderh)entgegen § 9 Abs. 3 Satz 1 ein Kennzeichen nicht oder nicht rechtzeitig entfernt und nicht oder nicht rechtzeitig unkenntlich macht. entgegen § 2 Abs. 3 Satz 1 ein Kennzeichen nicht oder nicht in der vorgeschriebenen Weise anbringt, entgegen § 2 Abs. 3 Satz 2 ein anderes als das dort genannte Nationalitätenkennzeichen verwendet, entgegen § 2 Abs. 3 Satz 3 anordnet oder zuläßt, daß der Schiffsführer ein Kleinfahrzeug führt, entgegen § 2 Abs. 3 Satz 4 mehr als ein Kennzeichen anbringt, einer vollziehbaren Auflage nach § 8 Abs. 1 Satz 2 zuwiderhandelt, entgegen § 9 Abs. 1 Satz 1 eine Mitteilung nicht oder nicht rechtzeitig macht, entgegen § 9 Abs. 1 Satz 2 oder 3 den Ausweis nicht vorlegt oder entgegen § 9 Abs. 3 Satz 1 ein Kennzeichen nicht oder nicht rechtzeitig entfernt und nicht oder nicht rechtzeitig unkenntlich macht.
+a) entgegen § 2 Abs. 1 Satz 1 oder Abs. 5 ein Kleinfahrzeug führt,
+
+b) entgegen § 2 Abs. 1 Satz 2 ein anderes als das dort genannte Nationalitätenkennzeichen verwendet,
+
+c) entgegen § 2 Abs. 1 Satz 4 nicht dafür sorgt, daß das Kennzeichen jederzeit deutlich sichtbar oder lesbar ist,
+
+d) entgegen § 6 Satz 1 eine dort genannte Urkunde an Bord nicht mitführt oder
+
+e) entgegen § 6 Satz 2 eine dort genannte Urkunde nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig zur Prüfung aushändigt.
+
+2. als Eigentümer eines Kleinfahrzeugs
+
+a) entgegen § 2 Abs. 3 Satz 1 ein Kennzeichen nicht oder nicht in der vorgeschriebenen Weise anbringt,
+
+b) entgegen § 2 Abs. 3 Satz 2 ein anderes als das dort genannte Nationalitätenkennzeichen verwendet,
+
+c) entgegen § 2 Abs. 3 Satz 3 anordnet oder zuläßt, daß der Schiffsführer ein Kleinfahrzeug führt,
+
+d) entgegen § 2 Abs. 3 Satz 4 mehr als ein Kennzeichen anbringt,
+
+e) einer vollziehbaren Auflage nach § 8 Abs. 1 Satz 2 zuwiderhandelt,
+
+f) entgegen § 9 Abs. 1 Satz 1 eine Mitteilung nicht oder nicht rechtzeitig macht,
+
+g) entgegen § 9 Abs. 1 Satz 2 oder 3 den Ausweis nicht vorlegt oder
+
+h) entgegen § 9 Abs. 3 Satz 1 ein Kennzeichen nicht oder nicht rechtzeitig entfernt und nicht oder nicht rechtzeitig unkenntlich macht.
 
 ### § 12
 
@@ -151,6 +248,18 @@ Ordnungswidrig im Sinne des § 7 Abs. 1 des Binnenschiffahrtsaufgabengesetzes ha
 
 3. § 2 Abs. 1 und § 11 Nr. 1 Buchstabe a, b, Nr. 2 Buchstabe a am 1. Mai 1997 für Kleinfahrzeuge unter Segel.
 
+(2) Mit Ablauf des 28. Februar 1995 treten außer Kraft: 1. 2.
+
+3. die Verordnung über die Kennzeichnung von Kleinfahrzeugen, die mit Motorkraft angetrieben werden, auf den Bundeswasserstraßen im Bereich der Wasser- und Schiffahrtsdirektion Hannover vom 26. Juli 1961 (Verkehrsblatt S. 391), geändert durch die Verordnung vom 8. August 1969 (Verkehrsblatt S. 535), mit Ausnahme des § 2 für Kleinfahrzeuge mit Antriebsmaschine;
+
+4. die Schiffahrtspolizeiliche Verordnung über die Kennzeichnung der Sportfahrzeuge auf den Westdeutschen Kanälen im Bereich der Wasser- und Schiffahrtsdirektionen Münster, Aurich und Bremen vom 1., 7. und 9. Juli 1970 (Verkehrsblatt S. 490) mit Ausnahme des § 1 für Kleinfahrzeuge mit Antriebsmaschine oder unter Segel;
+
+5. die Schiffahrtspolizeiliche Anordnung über die Kennzeichnung der Kleinfahrzeuge auf den Bundeswasserstraßen Main, Regnitz und Main-Donau-Kanal im Bereich der Wasser- und Schiffahrtsdirektion Würzburg vom 6. März 1968 (Verkehrsblatt S. 127), geändert durch Verordnung vom 5. März 1992 (Verkehrsblatt S. 87), mit Ausnahme des § 2;
+
+6. die Verordnung über die Kennzeichnung der Kleinfahrzeuge auf der Bundeswasserstraße Donau vom 24. Juni 1968 (Verkehrsblatt S. 613) mit Ausnahme des § 2;
+
+7. § 1 Nr. 6 der Schiffahrtspolizeilichen Verordnung zur vorübergehenden Abweichung von der Binnenschiffahrtsstraßen-Ordnung vom 11. Juni 1992 (Verkehrsblatt S. 323) mit Ausnahme des Buchstabens a.
+
 (3) Die in Absatz 2 Nr. 3 bis 7 ausgenommenen Vorschriften der dort genannten Verordnungen treten außer Kraft:
 
 1. am 1. Mai 1995 für Kleinfahrzeuge mit einer Antriebsmaschine, deren größte Nutzleistung mehr als 3,68 kW beträgt,
@@ -161,6 +270,12 @@ Ordnungswidrig im Sinne des § 7 Abs. 1 des Binnenschiffahrtsaufgabengesetzes ha
 
 ### Anlage — (zu § 8 Abs. 2)
 
+(Fundstelle: BGBl. 2025 I Nr. 242, S. 56)
+
 Vorderseiten
 
+[Abbildung: siehe amtliche Fassung]
+
 Rückseiten
+
+[Abbildung: siehe amtliche Fassung]

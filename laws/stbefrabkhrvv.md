@@ -6,6 +6,7 @@ für Straßenfahrzeuge im internationalen Verkehr
 
 **Abkürzung:** StBefrAbkHRVV
 **Ausfertigungsdatum:** 1998-02-27
+**Status:** Seit 2026-07-21 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

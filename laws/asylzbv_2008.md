@@ -3,6 +3,7 @@
 **Abkürzung:** AsylZBV 2008
 **Ausfertigungsdatum:** 2008-04-02
 **Stand:** Die V ersetzt die V 26-7-1 v. 26.11.1993 I 1914 mWv 11.4.2008
+**Status:** Seit 2026-06-12 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

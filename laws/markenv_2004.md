@@ -12,6 +12,111 @@ Auf Grund des § 65 Abs. 1 Nr. 2 bis 10 und 13 sowie des § 138 Abs. 1 des Marke
 
 ### Inhaltsübersicht
 
+| Teil 1 |  |  |  |
+| --- | --- | --- | --- |
+|  | Anwendungsbereich |  |  |
+| § 1 | Verfahren in Markenangelegenheiten |  |  |
+| Teil 2 |  |  |  |
+|  | Verfahren bis zur Eintragung |  |  |
+|  |  | Abschnitt 1 |  |
+|  |  |  | Anmeldungen |
+| § 2 | Form der Anmeldung |  |  |
+| § 3 | Inhalt der Anmeldung |  |  |
+| § 4 | Anmeldung von Kollektiv- oder Gewährleistungsmarken |  |  |
+| § 5 | Angaben zum Anmelder und zu seinem Vertreter |  |  |
+| § 6 | Angaben zur Markenform |  |  |
+| § 6a | Markendarstellung |  |  |
+| § 6b | Markenbeschreibung |  |  |
+| § 7 | Wortmarken |  |  |
+| § 8 | Bildmarken |  |  |
+| § 9 | Dreidimensionale Marken |  |  |
+| § 10 | Farbmarken |  |  |
+| § 11 | Klangmarken |  |  |
+| § 12 | Positionsmarken, Kennfadenmarken, Mustermarken, Bewegungsmarken, Multimediamarken, Hologrammmarken |  |  |
+| § 12a | Sonstige Markenformen |  |  |
+| § 13 | Muster und Modelle |  |  |
+| § 14 | (weggefallen) |  |  |
+| § 15 | Fremdsprachige Anmeldungen, Darstellungen mit nichtlateinischen Schriftzeichen |  |  |
+| § 16 | Fremdsprachige Dokumente |  |  |
+| § 17 | Berufung auf eine im Ursprungsland eingetragene Marke |  |  |
+| § 18 | Verschiebung des Zeitrangs bei Verkehrsdurchsetzung |  |  |
+|  |  | Abschnitt 2 |  |
+|  |  |  | Klasseneinteilung von Waren und Dienstleistungen |
+| § 19 | Klassifizierung |  |  |
+| § 20 | Verzeichnis der Waren und Dienstleistungen |  |  |
+| § 21 | Entscheidung über die Klassifizierung |  |  |
+| § 22 | (weggefallen) |  |  |
+|  |  | Abschnitt 3 |  |
+|  |  |  | Veröffentlichung der Anmeldung |
+| § 23 | Veröffentlichungen zur Anmeldung |  |  |
+| Teil 3 |  |  |  |
+|  | Register, Urkunde, Veröffentlichung |  |  |
+| § 24 | Ort und Form des Registers |  |  |
+| § 25 | Inhalt des Registers |  |  |
+| § 26 | Urkunde, Bescheinigungen |  |  |
+| § 27 | Veröffentlichungen zu Eintragungen im Register |  |  |
+| § 28 | (weggefallen) |  |  |
+| Teil 4 |  |  |  |
+|  | Einzelne Verfahren |  |  |
+|  |  | Abschnitt 1 |  |
+|  |  |  | Widerspruchsverfahren |
+| § 29 | Form des Widerspruchs |  |  |
+| § 30 | Inhalt des Widerspruchs |  |  |
+| § 31 | Gemeinsame Entscheidung über mehrere Widersprüche |  |  |
+| § 32 | Aussetzung |  |  |
+|  |  | Abschnitt 2 |  |
+|  |  |  | Teilübergang, Teilung von Anmeldungen und Eintragungen |
+| § 33 | Teilübergang einer eingetragenen Marke |  |  |
+| § 34 | Rechtsübergang, dingliche Rechte, Insolvenzverfahren und Maßnahmen der Zwangsvollstreckung bei Anmeldungen |  |  |
+| § 35 | Teilung von Anmeldungen |  |  |
+| § 36 | Teilung von Eintragungen |  |  |
+|  |  | Abschnitt 3 |  |
+|  |  |  | Verlängerung |
+| § 37 | Verlängerung durch Gebührenzahlung |  |  |
+| § 38 | Antrag auf teilweise Verlängerung |  |  |
+|  |  | Abschnitt 4 |  |
+|  |  |  | Verzicht |
+| § 39 | Verzicht |  |  |
+| § 40 | Zustimmung Dritter |  |  |
+|  |  | Abschnitt 5 |  |
+|  |  |  | Löschung |
+| § 41 | Verfall |  |  |
+| § 42 | Nichtigkeit wegen absoluter Schutzhindernisse und älterer Rechte |  |  |
+|  |  | Abschnitt 6 |  |
+|  |  |  | Lizenz |
+| § 42a | Eintragung einer Lizenz |  |  |
+| § 42b | Änderung oder Löschung einer Lizenz |  |  |
+| § 42c | Erklärung der Lizenzierungs- oder Veräußerungsbereitschaft |  |  |
+| Teil 5 |  |  |  |
+|  | Internationale Registrierungen |  |  |
+| § 43 | (weggefallen) |  |  |
+| § 44 | Anträge und sonstige Mitteilungen im Verfahren der internationalen Registrierung nach dem Protokoll zum Madrider Markenabkommen |  |  |
+| § 45 | (weggefallen) |  |  |
+| § 46 | Schutzverweigerung |  |  |
+| Teil 6 |  |  |  |
+|  | Verfahren nach der Verordnung (EU) 2024/1143 |  |  |
+|  |  | Abschnitt 1 |  |
+|  |  |  | Eintragungsverfahren |
+| § 47 | Eintragungsantrag |  |  |
+| § 48 | Veröffentlichung des Antrags |  |  |
+| § 49 | Nationaler Einspruch |  |  |
+|  |  | Abschnitt 2 |  |
+|  |  |  | Zwischenstaatliches Einspruchsverfahren |
+| § 50 | Einspruch |  |  |
+| § 51 | Einspruchsverfahren |  |  |
+|  |  | Abschnitt 3 |  |
+|  |  |  | Änderungen der Spezifikation; Löschung; Akteneinsicht |
+| § 52 | Änderungen der Spezifikation |  |  |
+| § 53 | Löschungsantrag |  |  |
+| § 54 | Akteneinsicht |  |  |
+| § 55 | (weggefallen) |  |  |
+| Teil 7 |  |  |  |
+|  | Schlussvorschriften |  |  |
+| § 56 | Übergangsregelung aus Anlass des Inkrafttretens dieser Verordnung |  |  |
+| § 57 | Übergangsregelung für künftige Änderungen |  |  |
+| § 58 | Inkrafttreten, Außerkrafttreten |  |  |
+| Anhang (weggefallen) |  |  |  |
+
 ## Teil 1: Anwendungsbereich
 
 ### § 1 — Verfahren in Markenangelegenheiten
@@ -60,7 +165,13 @@ Auf Grund des § 65 Abs. 1 Nr. 2 bis 10 und 13 sowie des § 138 Abs. 1 des Marke
 
 1. wenn der Anmelder eine natürliche Person ist: Vornamen und Namen oder, falls die Eintragung unter der Firma des Anmelders erfolgen soll, die Firma, wie sie im Handelsregister eingetragen ist, sowie die Anschrift des Wohn- oder Firmensitzes (Straße, Hausnummer, Postleitzahl, Ort),
 
-2. wenn der Anmelder eine juristische Person oder eine Personengesellschaft ist: a)Name oder Firma, Rechtsform sowie Anschrift (Straße, Hausnummer, Postleitzahl, Ort) des Sitzes der juristischen Person oder Personengesellschaft; die Bezeichnung der Rechtsform kann auf übliche Weise abgekürzt werden; wenn die juristische Person oder Personengesellschaft in einem Register eingetragen ist, müssen die Angaben dem Registereintrag entsprechen;b)bei einer Gesellschaft bürgerlichen Rechts, die nicht im Gesellschaftsregister eingetragen ist, zusätzlich Name und Anschrift (Straße, Hausnummer, Postleitzahl, Ort) mindestens eines vertretungsberechtigten Gesellschafters. Name oder Firma, Rechtsform sowie Anschrift (Straße, Hausnummer, Postleitzahl, Ort) des Sitzes der juristischen Person oder Personengesellschaft; die Bezeichnung der Rechtsform kann auf übliche Weise abgekürzt werden; wenn die juristische Person oder Personengesellschaft in einem Register eingetragen ist, müssen die Angaben dem Registereintrag entsprechen; bei einer Gesellschaft bürgerlichen Rechts, die nicht im Gesellschaftsregister eingetragen ist, zusätzlich Name und Anschrift (Straße, Hausnummer, Postleitzahl, Ort) mindestens eines vertretungsberechtigten Gesellschafters.
+2. wenn der Anmelder eine juristische Person oder eine Personengesellschaft ist:
+
+a) Name oder Firma, Rechtsform sowie Anschrift (Straße, Hausnummer, Postleitzahl, Ort) des Sitzes der juristischen Person oder Personengesellschaft; die Bezeichnung der Rechtsform kann auf übliche Weise abgekürzt werden; wenn die juristische Person oder Personengesellschaft in einem Register eingetragen ist, müssen die Angaben dem Registereintrag entsprechen;
+
+b) bei einer Gesellschaft bürgerlichen Rechts, die nicht im Gesellschaftsregister eingetragen ist, zusätzlich Name und Anschrift (Straße, Hausnummer, Postleitzahl, Ort) mindestens eines vertretungsberechtigten Gesellschafters.
+
+Wenn der Anmelder seinen Wohnsitz oder Sitz im Ausland hat, so ist bei der Angabe der Anschrift nach Satz 1 außer dem Ortsnamen auch der Staat anzugeben. Weitere Angaben zum Bezirk, zur Provinz oder zum Bundesstaat, in dem der Anmelder seinen Wohnsitz oder Sitz hat oder dessen Rechtsordnung er unterliegt, sind freiwillig.
 
 (2) In der Anmeldung können zusätzlich eine von der Anschrift des Anmelders abweichende Postanschrift, eine Postfachanschrift sowie Telefonnummern, Telefaxnummern und E-Mail-Adressen angegeben werden.
 
@@ -85,6 +196,8 @@ In der Anmeldung ist anzugeben, ob die Marke als
 6. Positionsmarke, Kennfadenmarke, Mustermarke, Bewegungsmarke, Multimediamarke, Hologrammmarke (§ 12) oder
 
 7. sonstige Marke (§ 12a)
+
+in das Register eingetragen werden soll.
 
 ### § 6a — Markendarstellung
 
@@ -121,6 +234,8 @@ Wenn der Anmelder angibt, dass die Marke in der vom Deutschen Patent- und Marken
 (5) Die richtige Stellung der Marke ist durch den Vermerk „oben“ abgesetzt oberhalb der Darstellung zu kennzeichnen, soweit sich dies nicht von selbst ergibt.
 
 (6) § 6a bleibt unberührt.
+
+> (+++ § 8: Zur Anwendung vgl. §§ 12 Abs. 2, 12a Abs. 2 +++) (+++ § 8 Abs. 2 bis 6: Zur Anwendung vgl. §§ 9 Abs. 4, 10 Abs. 3, 11 Abs. 3 +++)
 
 ### § 9 — Dreidimensionale Marken
 
@@ -196,11 +311,15 @@ Der Anmeldung dürfen keine Muster oder Modelle der mit der Marke versehenen Geg
 
 2. in englischer, französischer, italienischer oder spanischer Sprache eingereicht wurden,
 
+sind nur auf Anforderung des Deutschen Patent- und Markenamts nachzureichen. Das Deutsche Patent- und Markenamt setzt für die Nachreichung eine angemessene Frist.
+
 (4) Werden sonstige Dokumente, die nicht zu den Unterlagen der Anmeldung zählen, in anderen Sprachen eingereicht als in Absatz 3 Satz 1 Nummer 2 aufgeführt, so sind Übersetzungen in die deutsche Sprache innerhalb eines Monats nach Eingang der Dokumente nachzureichen.
 
 (5) Wird die Übersetzung im Sinne der Absätze 2 bis 4 nach Ablauf der Frist eingereicht, so gilt das fremdsprachige Dokument als zum Zeitpunkt des Eingangs der Übersetzung eingegangen. Wird keine Übersetzung eingereicht, so gilt das fremdsprachige Dokument als nicht eingegangen.
 
 ### § 17 — Berufung auf eine im Ursprungsland eingetragene Marke
+
+(1) Beruft sich der Anmelder auf eine im Ursprungsland eingetragene Marke nach Artikel 6quinquies der Pariser Verbandsübereinkunft, so kann die entsprechende Erklärung auch noch nach der Anmeldung abgegeben werden.
 
 (2) Der Anmelder hat eine von der zuständigen Behörde ausgestellte Bescheinigung über die Eintragung im Ursprungsland vorzulegen.
 
@@ -326,13 +445,41 @@ In das Register werden eingetragen:
 
 21. wenn nach Ablauf der Widerspruchsfrist kein Widerspruch gegen die Eintragung der Marke erhoben worden ist, eine entsprechende Angabe,
 
-22. wenn Widerspruch erhoben worden ist, a)eine entsprechende Angabe,b)Angaben zum Widerspruchszeichen, auf das der Widerspruch gestützt wird,c)der Status des Widerspruchs,d)der Tag des Abschlusses des Widerspruchsverfahrens,e)bei vollständiger Löschung der Marke eine entsprechende Angabe,f)bei teilweiser Löschung der Marke die Waren und Dienstleistungen, auf die sich die Löschung bezieht, eine entsprechende Angabe, Angaben zum Widerspruchszeichen, auf das der Widerspruch gestützt wird, der Status des Widerspruchs, der Tag des Abschlusses des Widerspruchsverfahrens, bei vollständiger Löschung der Marke eine entsprechende Angabe, bei teilweiser Löschung der Marke die Waren und Dienstleistungen, auf die sich die Löschung bezieht,
+22. wenn Widerspruch erhoben worden ist,
+
+a) eine entsprechende Angabe,
+
+b) Angaben zum Widerspruchszeichen, auf das der Widerspruch gestützt wird,
+
+c) der Status des Widerspruchs,
+
+d) der Tag des Abschlusses des Widerspruchsverfahrens,
+
+e) bei vollständiger Löschung der Marke eine entsprechende Angabe,
+
+f) bei teilweiser Löschung der Marke die Waren und Dienstleistungen, auf die sich die Löschung bezieht,
 
 23. die Verlängerung der Schutzdauer,
 
-24. wenn ein Dritter Antrag auf Erklärung des Verfalls oder der Nichtigkeit einer eingetragenen Marke gestellt oder Klage auf Erklärung des Verfalls oder der Nichtigkeit einer eingetragenen Marke erhoben hat, a)im Fall eines Antrags auf Erklärung des Verfalls oder der Nichtigkeit nach den §§ 49 bis 51 des Markengesetzes eine entsprechende Angabe,b)im Fall einer Klage auf Erklärung des Verfalls oder der Nichtigkeit einer eingetragenen Marke der Tag der Erhebung,c)im Fall eines Antrags auf Erklärung des Verfalls oder der Nichtigkeit nach den §§ 49 bis 51 des Markengesetzes der Abschluss des Verfalls- oder Nichtigkeitsverfahrens,d)im Fall einer Klage auf Erklärung des Verfalls oder der Nichtigkeit einer eingetragenen Marke das Ergebnis des Verfahrens mit dem Datum der Rechtskraft,e)bei vollständiger Verfalls- oder Nichtigkeitserklärung und Löschung der Marke eine entsprechende Angabe unter Bezeichnung des Verfalls- oder Nichtigkeitsgrundes,f)bei teilweiser Verfalls- oder Nichtigkeitserklärung und Löschung der Marke eine entsprechende Angabe unter Bezeichnung des Verfalls- oder Nichtigkeitsgrundes und der Waren und Dienstleistungen, auf die sich die Löschung bezieht, im Fall eines Antrags auf Erklärung des Verfalls oder der Nichtigkeit nach den §§ 49 bis 51 des Markengesetzes eine entsprechende Angabe, im Fall einer Klage auf Erklärung des Verfalls oder der Nichtigkeit einer eingetragenen Marke der Tag der Erhebung, im Fall eines Antrags auf Erklärung des Verfalls oder der Nichtigkeit nach den §§ 49 bis 51 des Markengesetzes der Abschluss des Verfalls- oder Nichtigkeitsverfahrens, im Fall einer Klage auf Erklärung des Verfalls oder der Nichtigkeit einer eingetragenen Marke das Ergebnis des Verfahrens mit dem Datum der Rechtskraft, bei vollständiger Verfalls- oder Nichtigkeitserklärung und Löschung der Marke eine entsprechende Angabe unter Bezeichnung des Verfalls- oder Nichtigkeitsgrundes, bei teilweiser Verfalls- oder Nichtigkeitserklärung und Löschung der Marke eine entsprechende Angabe unter Bezeichnung des Verfalls- oder Nichtigkeitsgrundes und der Waren und Dienstleistungen, auf die sich die Löschung bezieht,
+24. wenn ein Dritter Antrag auf Erklärung des Verfalls oder der Nichtigkeit einer eingetragenen Marke gestellt oder Klage auf Erklärung des Verfalls oder der Nichtigkeit einer eingetragenen Marke erhoben hat,
 
-25. wenn ein Nichtigkeitsverfahren von Amts wegen eingeleitet wird, a)bei vollständiger Nichtigkeitserklärung und Löschung der Marke eine entsprechende Angabe unter Bezeichnung des Nichtigkeitsgrundes,b)bei teilweiser Nichtigkeitserklärung und Löschung der Marke eine entsprechende Angabe unter Bezeichnung des Nichtigkeitsgrundes und die Waren und Dienstleistungen, auf die sich die Löschung bezieht, bei vollständiger Nichtigkeitserklärung und Löschung der Marke eine entsprechende Angabe unter Bezeichnung des Nichtigkeitsgrundes, bei teilweiser Nichtigkeitserklärung und Löschung der Marke eine entsprechende Angabe unter Bezeichnung des Nichtigkeitsgrundes und die Waren und Dienstleistungen, auf die sich die Löschung bezieht,
+a) im Fall eines Antrags auf Erklärung des Verfalls oder der Nichtigkeit nach den §§ 49 bis 51 des Markengesetzes eine entsprechende Angabe,
+
+b) im Fall einer Klage auf Erklärung des Verfalls oder der Nichtigkeit einer eingetragenen Marke der Tag der Erhebung,
+
+c) im Fall eines Antrags auf Erklärung des Verfalls oder der Nichtigkeit nach den §§ 49 bis 51 des Markengesetzes der Abschluss des Verfalls- oder Nichtigkeitsverfahrens,
+
+d) im Fall einer Klage auf Erklärung des Verfalls oder der Nichtigkeit einer eingetragenen Marke das Ergebnis des Verfahrens mit dem Datum der Rechtskraft,
+
+e) bei vollständiger Verfalls- oder Nichtigkeitserklärung und Löschung der Marke eine entsprechende Angabe unter Bezeichnung des Verfalls- oder Nichtigkeitsgrundes,
+
+f) bei teilweiser Verfalls- oder Nichtigkeitserklärung und Löschung der Marke eine entsprechende Angabe unter Bezeichnung des Verfalls- oder Nichtigkeitsgrundes und der Waren und Dienstleistungen, auf die sich die Löschung bezieht,
+
+25. wenn ein Nichtigkeitsverfahren von Amts wegen eingeleitet wird,
+
+a) bei vollständiger Nichtigkeitserklärung und Löschung der Marke eine entsprechende Angabe unter Bezeichnung des Nichtigkeitsgrundes,
+
+b) bei teilweiser Nichtigkeitserklärung und Löschung der Marke eine entsprechende Angabe unter Bezeichnung des Nichtigkeitsgrundes und die Waren und Dienstleistungen, auf die sich die Löschung bezieht,
 
 26. bei vollständiger oder teilweiser Löschung der Marke auf Grund einer entsprechenden Erklärung des Inhabers der Marke, wie insbesondere eines Antrags auf teilweise Verlängerung der Schutzdauer oder einem Teilverzicht, die entsprechende Angabe unter Bezeichnung des Löschungsgrundes und, soweit es sich um eine teilweise Löschung handelt, das Verzeichnis der Waren und Dienstleistungen in der Fassung, wie es sich nach dem Vollzug der Löschung ergibt,
 
@@ -424,8 +571,7 @@ Der Inhaber einer Marke erhält neben der Urkunde über die Eintragung der Marke
 
 (2) Eine Aussetzung kommt insbesondere in Betracht, wenn dem Widerspruch voraussichtlich stattzugeben wäre und der Widerspruch auf eine angemeldete Marke gestützt worden ist oder vor dem Deutschen Patent- und Markenamt ein Verfalls- und Nichtigkeitsverfahren anhängig ist.
 
-## Abschnitt 2: Teilübergang, Teilung von Anmeldungen
-und Eintragungen
+## Abschnitt 2: Teilübergang, Teilung von Anmeldungen und Eintragungen
 
 ### § 33 — Teilübergang einer eingetragenen Marke
 
@@ -541,6 +687,8 @@ Für die nach § 48 Abs. 2 des Markengesetzes erforderliche Zustimmung eines im 
 
 2. bei einem Antrag nach § 53 Absatz 3 des Markengesetzes: Angaben, die es erlauben, den Inhaber des älteren Rechts festzustellen.
 
+Bei weder angemeldeten noch eingetragenen älteren Rechten sind zumindest die Art, die Wiedergabe, die Form, der Zeitrang, der Gegenstand sowie der Inhaber anzugeben.
+
 (3) Für den Antrag auf Nichtigkeit wegen älterer Rechte nach § 53 Absatz 1 des Markengesetzes sind des Weiteren die zur Begründung dienenden Tatsachen und Beweismittel anzugeben.
 
 (4) Sofern nicht bereits zur Identitätsfeststellung des älteren Rechts nach Absatz 2 Satz 1 Nummer 1 oder zur Feststellung des Inhabers nach Absatz 2 Satz 1 Nummer 2 erforderlich, sind bei sämtlichen Anträgen anzugeben:
@@ -600,6 +748,8 @@ Für Anträge und für sonstige Mitteilungen im Verfahren der internationalen Re
 ### § 45 — (weggefallen)
 
 ### § 46 — Schutzverweigerung
+
+(1) Wird einer international registrierten Marke, deren Schutz nach Artikel 3ter des Protokolls zum Madrider Markenabkommen auf das Gebiet der Bundesrepublik Deutschland erstreckt worden ist, der Schutz ganz oder teilweise verweigert und wird diese Schutzverweigerung dem Internationalen Büro der Weltorganisation für geistiges Eigentum zur Weiterleitung an den Inhaber der internationalen Registrierung übermittelt, so wird die Frist, innerhalb derer ein Inlandsvertreter bestellt werden muss, damit der Schutz nicht endgültig verweigert wird, auf vier Monate ab dem Tag der Absendung der Mitteilung der Schutzverweigerung durch das Internationale Büro der Weltorganisation für geistiges Eigentum festgesetzt.
 
 (2) Wird die Schutzverweigerung endgültig, weil der Inhaber der international registrierten Marke keinen Inlandsvertreter bestellt hat, so ist eine gegen die Schutzverweigerung gegebene Erinnerung oder Beschwerde beim Deutschen Patent- und Markenamt innerhalb eines weiteren Monats nach Ablauf der in Absatz 1 genannten Frist einzulegen. Der Schutzverweigerung muss eine entsprechende Rechtsmittelbelehrung beigefügt sein. § 61 Abs. 2 des Markengesetzes ist entsprechend anzuwenden.
 

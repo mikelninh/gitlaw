@@ -1,5 +1,4 @@
-# Anordnung des Bundespräsidenten über die Amtstracht bei dem
-Bundesarbeitsgericht und bei dem Bundessozialgericht
+# Anordnung des Bundespräsidenten über die Amtstracht bei dem Bundesarbeitsgericht und bei dem Bundessozialgericht
 
 **Abkürzung:** BPräsKldgBAG/BSGAnO
 **Ausfertigungsdatum:** 1954-05-07

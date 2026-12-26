@@ -36,7 +36,11 @@ Im Sinne dieses Gesetzes und der auf seiner Grundlage ergangenen Rechtsverordnun
 
 4. Händler ist jede natürliche oder juristische Person in der Lieferkette, die ein Produkt auf dem Markt bereitstellt, mit Ausnahme des Herstellers oder des Einführers,
 
-5. harmonisierte Norm ist eine Norm a)im Sinne des Artikels 2 Nummer 1 Buchstabe c der Verordnung (EU) Nr. 1025/2012 des Europäischen Parlaments und des Rates vom 25. Oktober 2012 zur europäischen Normung, zur Änderung der Richtlinien 89/686/EWG und 93/15/EWG des Rates sowie der Richtlinien 94/9/EG, 94/25/EG, 95/16/EG, 97/23/EG, 2004/22/EG, 2007/23/EG, 2009/23/EG und 2009/105/EG des Europäischen Parlaments und des Rates und zur Aufhebung des Beschlusses 87/95/EWG des Rates und des Beschlusses Nr. 1673/2006/EG des Europäischen Parlaments und des Rates (ABl. L 316 vom 14.11.2012, S. 12) undb)deren Fundstelle im Amtsblatt der Europäischen Union veröffentlicht wurde, im Sinne des Artikels 2 Nummer 1 Buchstabe c der Verordnung (EU) Nr. 1025/2012 des Europäischen Parlaments und des Rates vom 25. Oktober 2012 zur europäischen Normung, zur Änderung der Richtlinien 89/686/EWG und 93/15/EWG des Rates sowie der Richtlinien 94/9/EG, 94/25/EG, 95/16/EG, 97/23/EG, 2004/22/EG, 2007/23/EG, 2009/23/EG und 2009/105/EG des Europäischen Parlaments und des Rates und zur Aufhebung des Beschlusses 87/95/EWG des Rates und des Beschlusses Nr. 1673/2006/EG des Europäischen Parlaments und des Rates (ABl. L 316 vom 14.11.2012, S. 12) und deren Fundstelle im Amtsblatt der Europäischen Union veröffentlicht wurde,
+5. harmonisierte Norm ist eine Norm
+
+a) im Sinne des Artikels 2 Nummer 1 Buchstabe c der Verordnung (EU) Nr. 1025/2012 des Europäischen Parlaments und des Rates vom 25. Oktober 2012 zur europäischen Normung, zur Änderung der Richtlinien 89/686/EWG und 93/15/EWG des Rates sowie der Richtlinien 94/9/EG, 94/25/EG, 95/16/EG, 97/23/EG, 2004/22/EG, 2007/23/EG, 2009/23/EG und 2009/105/EG des Europäischen Parlaments und des Rates und zur Aufhebung des Beschlusses 87/95/EWG des Rates und des Beschlusses Nr. 1673/2006/EG des Europäischen Parlaments und des Rates (ABl. L 316 vom 14.11.2012, S. 12) und
+
+b) deren Fundstelle im Amtsblatt der Europäischen Union veröffentlicht wurde,
 
 6. Hersteller ist jede natürliche oder juristische Person, die ein Produkt herstellt oder ein Produkt entwickeln oder herstellen lässt und dieses Produkt unter ihrem eigenen Namen oder ihrer eigenen Marke vermarktet oder für eigene Zwecke in Betrieb nimmt; einem Hersteller eines Messgeräts ist gleichgestellt, wer ein auf dem Markt befindliches Messgerät so verändert, dass die Konformität mit den wesentlichen Anforderungen nach § 6 Absatz 2 beeinträchtigt werden kann,
 
@@ -94,15 +98,41 @@ Im Sinne dieses Gesetzes und der auf seiner Grundlage ergangenen Rechtsverordnun
 
 19. Prüfbarkeit ist die Eigenschaft eines Messgeräts, überprüfen zu können, ob die wesentlichen Anforderungen nach § 6 Absatz 2 vorliegen; die Prüfbarkeit beinhaltet auch die Darstellung der Messergebnisse,
 
-20. Teilgerät ist eine als solche in einer Rechtsverordnung nach § 4 Absatz 3 genannte Baueinheit, die unabhängig arbeitet und zusammen mit folgenden Geräten ein Messgerät darstellt: a)mit anderen Teilgeräten, mit denen sie kompatibel ist, oderb)mit einem Messgerät, mit dem sie kompatibel ist, mit anderen Teilgeräten, mit denen sie kompatibel ist, oder mit einem Messgerät, mit dem sie kompatibel ist,
+20. Teilgerät ist eine als solche in einer Rechtsverordnung nach § 4 Absatz 3 genannte Baueinheit, die unabhängig arbeitet und zusammen mit folgenden Geräten ein Messgerät darstellt:
+
+a) mit anderen Teilgeräten, mit denen sie kompatibel ist, oder
+
+b) mit einem Messgerät, mit dem sie kompatibel ist,
 
 21. Verkehrsfehlergrenze ist die beim Verwenden eines Messgeräts zulässige Abweichung der Messergebnisse des Messgeräts vom wahren Messergebnis,
 
-22. Verwenden eines Messgeräts ist das erforderliche Betreiben oder Bereithalten eines Messgeräts zur Bestimmung von Messwerten a)im geschäftlichen oder amtlichen Verkehr oderb)bei Messungen im öffentlichen Interesse;bereitgehalten wird ein Messgerät, wenn es ohne besondere Vorbereitung für die genannten Zwecke in Betrieb genommen werden kann und ein Betrieb zu diesen Zwecken nach Lage der Umstände zu erwarten ist, im geschäftlichen oder amtlichen Verkehr oder bei Messungen im öffentlichen Interesse;
+22. Verwenden eines Messgeräts ist das erforderliche Betreiben oder Bereithalten eines Messgeräts zur Bestimmung von Messwerten
 
-23. Verwenden von Messwerten ist die erforderliche Nutzung von Messergebnissen eines Messgeräts a)im geschäftlichen oder amtlichen Verkehr oderb)bei Messungen im öffentlichen Interesse, im geschäftlichen oder amtlichen Verkehr oder bei Messungen im öffentlichen Interesse,
+a) im geschäftlichen oder amtlichen Verkehr oder
 
-24. Zusatzeinrichtung zu einem Messgerät ist eine mit einem Messgerät verbundene Einrichtung, die für die Funktionsfähigkeit des Messgeräts nicht erforderlich ist und zu einem der folgenden Zwecke bestimmt ist: a)zur Ermittlung zusätzlicher Messgrößen,b)zur erstmaligen Speicherung oder Darstellung von Messergebnissen zum Zweck des Verwendens von Messwerten oder von Daten über die elektronische Steuerung des Messgeräts,c)zur Steuerung von Leistungen,d)zur Ermittlung des zu zahlenden Preises einer Kaufsache oder einer Dienstleistung in Anwesenheit der betroffenen Parteien (Direktverkauf),e)zur Verarbeitung von Messergebnissen zum Zweck der Übermittlung an Zusatzeinrichtungen im Sinne der Buchstaben a bis d oderf)zum Anschluss an eine nicht rückwirkungsfreie Schnittstelle des Messgeräts. zur Ermittlung zusätzlicher Messgrößen, zur erstmaligen Speicherung oder Darstellung von Messergebnissen zum Zweck des Verwendens von Messwerten oder von Daten über die elektronische Steuerung des Messgeräts, zur Steuerung von Leistungen, zur Ermittlung des zu zahlenden Preises einer Kaufsache oder einer Dienstleistung in Anwesenheit der betroffenen Parteien (Direktverkauf), zur Verarbeitung von Messergebnissen zum Zweck der Übermittlung an Zusatzeinrichtungen im Sinne der Buchstaben a bis d oder zum Anschluss an eine nicht rückwirkungsfreie Schnittstelle des Messgeräts.
+b) bei Messungen im öffentlichen Interesse;
+
+bereitgehalten wird ein Messgerät, wenn es ohne besondere Vorbereitung für die genannten Zwecke in Betrieb genommen werden kann und ein Betrieb zu diesen Zwecken nach Lage der Umstände zu erwarten ist,
+
+23. Verwenden von Messwerten ist die erforderliche Nutzung von Messergebnissen eines Messgeräts
+
+a) im geschäftlichen oder amtlichen Verkehr oder
+
+b) bei Messungen im öffentlichen Interesse,
+
+24. Zusatzeinrichtung zu einem Messgerät ist eine mit einem Messgerät verbundene Einrichtung, die für die Funktionsfähigkeit des Messgeräts nicht erforderlich ist und zu einem der folgenden Zwecke bestimmt ist:
+
+a) zur Ermittlung zusätzlicher Messgrößen,
+
+b) zur erstmaligen Speicherung oder Darstellung von Messergebnissen zum Zweck des Verwendens von Messwerten oder von Daten über die elektronische Steuerung des Messgeräts,
+
+c) zur Steuerung von Leistungen,
+
+d) zur Ermittlung des zu zahlenden Preises einer Kaufsache oder einer Dienstleistung in Anwesenheit der betroffenen Parteien (Direktverkauf),
+
+e) zur Verarbeitung von Messergebnissen zum Zweck der Übermittlung an Zusatzeinrichtungen im Sinne der Buchstaben a bis d oder
+
+f) zum Anschluss an eine nicht rückwirkungsfreie Schnittstelle des Messgeräts.
 
 ### § 4 — Verordnungsermächtigungen
 
@@ -113,6 +143,8 @@ Im Sinne dieses Gesetzes und der auf seiner Grundlage ergangenen Rechtsverordnun
 2. im geschäftlichen Verkehr zum Schutz des lauteren Handelsverkehrs sowie
 
 3. im amtlichen Verkehr und bei Messungen im öffentlichen Interesse,
+
+durch Rechtsverordnung mit Zustimmung des Bundesrates diejenigen Messgeräte näher zu bestimmen, die vom Anwendungsbereich dieses Gesetzes erfasst sind. Dabei kann die Bundesregierung auch die Begriffe „amtlicher Verkehr“ und „Messungen im öffentlichen Interesse“ nach Satz 1 Nummer 3 näher bestimmen. Rechtsverordnungen nach Satz 1 können auch zur Umsetzung von Rechtsakten der Europäischen Union erlassen werden.
 
 (2) Die Bundesregierung wird ermächtigt, zur Umsetzung von Rechtsakten der Europäischen Union durch Rechtsverordnung mit Zustimmung des Bundesrates sonstige Messgeräte näher zu bestimmen.
 
@@ -155,6 +187,8 @@ Wenn in den nachfolgenden Abschnitten Regelungen für Messgeräte oder Produkte 
 2. einem normativen Dokument, soweit dieses ganz oder teilweise von der Europäischen Kommission für entsprechend anwendbar erklärt wurde, oder
 
 3. einer vom Ausschuss nach § 46 ermittelten technischen Spezifikation oder Regel, deren Fundstelle von der Physikalisch-Technischen Bundesanstalt im Bundesanzeiger bekannt gemacht wurde,
+
+so wird vermutet, dass das Messgerät die wesentlichen Anforderungen des § 6 Absatz 2 erfüllt, soweit diese von den in den Nummern 1 bis 3 genannten harmonisierten Normen, normativen Dokumenten, technischen Spezifikationen oder Regeln jeweils abgedeckt sind. Satz 1 ist auch für Teile der harmonisierten Norm, des normativen Dokuments, der technischen Spezifikation oder Regel im Sinne des Satzes 1 Nummer 1 bis 3 anzuwenden.
 
 (2) Ist die Marktüberwachungsbehörde der Auffassung, dass eine harmonisierte Norm oder ein normatives Dokument den von ihr oder ihm abgedeckten wesentlichen Anforderungen nach § 6 Absatz 2 nicht entspricht, so informiert sie hierüber unter Angabe der Gründe die Physikalisch-Technische Bundesanstalt. Die Physikalisch-Technische Bundesanstalt überprüft die eingegangenen Meldungen auf Vollständigkeit und Schlüssigkeit und beteiligt den Ausschuss nach § 46. Sie leitet die Meldungen mit einer Stellungnahme, aus der auch die Stellungnahme des Ausschusses nach § 46 ersichtlich ist, dem zuständigen Bundesministerium zu.
 
@@ -212,6 +246,8 @@ Messgeräte, die den Bestimmungen dieses Gesetzes nicht entsprechen, dürfen auf
 
 2. sie für die Tätigkeiten akkreditiert ist.
 
+Die Anerkennung kann unter weiteren Bedingungen erteilt und mit Auflagen verbunden werden. Sie kann befristet und mit dem Vorbehalt des Widerrufs sowie nachträglicher Auflagen erteilt werden.
+
 (2) Dem Antrag nach Absatz 1 Satz 2 Nummer 1 legt die Konformitätsbewertungsstelle Folgendes bei:
 
 1. eine Beschreibung der Konformitätsbewertungstätigkeiten und der Messgerätearten, für die sie Kompetenz beansprucht, sowie
@@ -227,6 +263,8 @@ Messgeräte, die den Bestimmungen dieses Gesetzes nicht entsprechen, dürfen auf
 1. die betreffenden Anforderungen des § 15 erfüllt oder
 
 2. die auf Grund ihrer Zielsetzung im Wesentlichen vergleichbaren Anforderungen des ausstellenden Staates erfüllt.
+
+Die Anerkennung nach Satz 1 oder die Nachweise nach Satz 2 hat der Antragsteller der anerkennenden Stelle bei Antragstellung im Original oder in Kopie vorzulegen. Die anerkennende Stelle kann eine Beglaubigung der Kopie und eine beglaubigte deutsche Übersetzung verlangen.
 
 ### § 14 — Konformitätsbewertungsstellen bei Behörden
 
@@ -255,6 +293,8 @@ Messgeräte, die den Bestimmungen dieses Gesetzes nicht entsprechen, dürfen auf
 2. Beschreibungen von Verfahren, nach denen die Konformitätsbewertung durchgeführt wird, um die Transparenz und die Wiederholbarkeit dieser Verfahren sicherzustellen, sowie über eine angemessene Politik und geeignete Verfahren, bei denen zwischen den Aufgaben, die sie als anerkannte Konformitätsbewertungsstelle wahrnimmt, und anderen Tätigkeiten unterschieden wird, und
 
 3. Verfahren zur Durchführung von Tätigkeiten unter gebührender Berücksichtigung der Größe eines Unternehmens, der Branche, in der es tätig ist, seiner Struktur, des Grades an Komplexität der jeweiligen Produkttechnologie und der Tatsache, dass es sich bei dem Produktionsprozess um eine Massenfertigung oder Serienproduktion handelt.
+
+Die Konformitätsbewertungsstelle muss über die erforderlichen Mittel zur angemessenen Erledigung der technischen und administrativen Aufgaben, die mit der Konformitätsbewertung verbunden sind, verfügen und sie hat Zugang zu allen benötigten Ausrüstungen oder Einrichtungen.
 
 (6) Die Konformitätsbewertungsstelle stellt sicher, dass die Mitarbeiter, die für die Durchführung der Konformitätsbewertungstätigkeiten zuständig sind,
 
@@ -291,6 +331,8 @@ Messgeräte, die den Bestimmungen dieses Gesetzes nicht entsprechen, dürfen auf
 1. innerhalb von zwei Wochen, sofern eine Akkreditierungsurkunde vorliegt, oder
 
 2. innerhalb von zwei Monaten, sofern keine Akkreditierungsurkunde vorliegt.
+
+Die Konformitätsbewertungsstellen nach § 14 Absatz 1 dürfen Bewertungen von Messgeräten nach Satz 1 nicht vornehmen, nachdem die anerkennende Stelle die Notifizierung zurückgezogen hat. Die anerkennende Stelle hat die Notifizierung zurückzuziehen, wenn die Kompetenz der Konformitätsbewertungsstelle nicht mehr gegeben ist.
 
 (3) Beruht die Bestätigung der Kompetenz nicht auf einer Akkreditierungsurkunde, legt die anerkennende Stelle der Europäischen Kommission und den übrigen Mitgliedstaaten der Europäischen Union die Unterlagen als Nachweis vor, die die Kompetenz der Konformitätsbewertungsstelle bestätigen. Sie legt ferner die Vereinbarungen vor, die getroffen wurden, um sicherzustellen, dass die Konformitätsbewertungsstelle regelmäßig überwacht wird und stets den Anforderungen nach § 15 genügt.
 
@@ -426,6 +468,8 @@ Messgeräte, die den Bestimmungen dieses Gesetzes nicht entsprechen, dürfen auf
 
 2. ihnen die in einer Rechtsverordnung nach § 30 Nummer 2 bestimmten Informationen für die Verwendung in deutscher Sprache beigefügt sind.
 
+Satz 1 Nummer 1 ist auch bei sonstigen Messgeräten anzuwenden.
+
 (2) Besteht berechtigter Grund zu der Annahme, dass ein Messgerät die wesentlichen Anforderungen nach § 6 Absatz 2 nicht einhält, darf der Händler das Messgerät erst auf dem Markt bereitstellen oder in Betrieb nehmen, wenn die Einhaltung der wesentlichen Anforderungen gewährleistet ist. Geht von dem Messgerät auf Grund messtechnischer Eigenschaften eine Gefahr aus, informiert er den Hersteller oder den Einführer sowie die nach Landesrecht zuständige Behörde unverzüglich über die Nichtkonformität.
 
 (3) Besteht berechtigter Grund zu der Annahme, dass ein Messgerät, das vom Händler auf dem Markt bereitgestellt wurde, die gesetzlichen Anforderungen nicht einhält, hat der Händler die erforderlichen Maßnahmen zu ergreifen, um die Konformität des Messgeräts herzustellen. Soweit notwendig, ruft er Messgeräte zurück oder nimmt sie zurück. Geht von dem Messgerät auf Grund messtechnischer Eigenschaften eine Gefahr aus, informiert er die nach Landesrecht zuständige Behörde unverzüglich über die Nichtkonformität und die bereits ergriffenen Maßnahmen.
@@ -451,6 +495,8 @@ Messgeräte, die den Bestimmungen dieses Gesetzes nicht entsprechen, dürfen auf
 1. nicht die CE-Kennzeichnung, die EG-Bauartzulassung oder die EG-Ersteichung erhalten können und
 
 2. in einem Mitgliedstaat der Europäischen Union oder einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, in der Schweiz oder der Türkei rechtmäßig in Verkehr gebracht wurden,
+
+dürfen auch im Geltungsbereich dieses Gesetzes in Verkehr gebracht werden, wenn die Messrichtigkeit, Messbeständigkeit und Prüfbarkeit bei diesen Messgeräten in gleichwertiger Weise gewährleistet sind wie bei Messgeräten, die nach diesem Gesetz in Verkehr gebracht worden sind.
 
 (2) Die nach Landesrecht zuständigen Behörden haben bei einer Prüfung der Gleichwertigkeit von Messgeräten im Sinne des Absatzes 1 die Vorschriften der Verordnung (EU) 2019/515 des Europäischen Parlaments und des Rates vom 19. März 2019 über die gegenseitige Anerkennung von Waren, die in einem anderen Mitgliedstaat rechtmäßig in Verkehr gebracht worden sind und zur Aufhebung der Verordnung (EG) Nr. 764/2008 (ABl. L 91 vom 29.3.2019, S. 1) zu beachten.
 
@@ -558,6 +604,8 @@ Die Pflichten dieses Unterabschnitts sind nicht anzuwenden, soweit in der Rechts
 
 2. wenn die Eichfrist nach Absatz 2 vorzeitig endet.
 
+Für Messgeräte, die nach den Vorschriften des Abschnitts 2 in Verkehr gebracht wurden, beginnt die Eichfrist mit dem Inverkehrbringen; sie entsprechen geeichten Messgeräten für die Dauer der mit dem Inverkehrbringen beginnenden jeweiligen Eichfrist und bedürfen für die Dauer dieser Eichfrist keiner Eichung.
+
 (2) Die Eichfrist endet vorzeitig, wenn
 
 1. das Messgerät die wesentlichen Anforderungen im Sinne des § 6 Absatz 2 nicht erfüllt, wobei anstelle der Fehlergrenzen nach § 6 Absatz 2 die in einer Rechtsverordnung nach § 41 Absatz 1 Nummer 1 bestimmten Verkehrsfehlergrenzen einzuhalten sind,
@@ -566,9 +614,15 @@ Die Pflichten dieses Unterabschnitts sind nicht anzuwenden, soweit in der Rechts
 
 3. die vorgeschriebene Bezeichnung des Messgeräts geändert oder eine unzulässige Bezeichnung, Aufschrift, Messgröße, Einteilung oder Hervorhebung einer Einteilung angebracht wird,
 
-4. die in einer Rechtsverordnung nach § 30 Nummer 4 oder § 41 Absatz 1 Nummer 6 vorgeschriebenen Kennzeichen unkenntlich, entwertet oder vom Messgerät entfernt sind; dies ist nicht anzuwenden, wenna)die Unkenntlichmachung, Entwertung oder Entfernung unter Aufsicht einer nach § 40 zuständigen Stelle durchgeführt werden undb)die unkenntlich gemachten, entwerteten oder entfernten Kennzeichen durch geeignete Kennzeichen der beaufsichtigenden Stelle ersetzt werden, die Unkenntlichmachung, Entwertung oder Entfernung unter Aufsicht einer nach § 40 zuständigen Stelle durchgeführt werden und die unkenntlich gemachten, entwerteten oder entfernten Kennzeichen durch geeignete Kennzeichen der beaufsichtigenden Stelle ersetzt werden,
+4. die in einer Rechtsverordnung nach § 30 Nummer 4 oder § 41 Absatz 1 Nummer 6 vorgeschriebenen Kennzeichen unkenntlich, entwertet oder vom Messgerät entfernt sind; dies ist nicht anzuwenden, wenn
+
+a) die Unkenntlichmachung, Entwertung oder Entfernung unter Aufsicht einer nach § 40 zuständigen Stelle durchgeführt werden und
+
+b) die unkenntlich gemachten, entwerteten oder entfernten Kennzeichen durch geeignete Kennzeichen der beaufsichtigenden Stelle ersetzt werden,
 
 5. das Messgerät mit einer Einrichtung verbunden wird, deren Anfügung nicht zulässig ist.
+
+Satz 1 Nummer 2 ist nicht anzuwenden auf ein Smart-Meter-Gateway nach § 2 Satz 1 Nummer 19 des Messstellenbetriebsgesetzes, wenn ein Smart-Meter-Gateway-Administrator eine Software-Aktualisierung nach den Vorgaben des § 40 Absatz 5 der Mess- und Eichverordnung durchführt.
 
 (3) Die Eichung erfolgt auf Antrag. Bei der Eichung können vorgelegte aktuelle Prüf- und Untersuchungsergebnisse berücksichtigt werden.
 
@@ -594,6 +648,8 @@ Die Pflichten dieses Unterabschnitts sind nicht anzuwenden, soweit in der Rechts
 
 4. eine Behörde nach Satz 1 das Vorliegen dieser Voraussetzungen durch eine Stichprobenprüfung überprüft hat.
 
+Die Eichfristen des jeweiligen Messgeräts bleiben hiervon unberührt.
+
 ### § 38 — Verspätete Eichungen
 
 Hat der Verwender die Eichung mindestens zehn Wochen vor Ablauf der Eichfrist beantragt und das zur Eichung seinerseits Erforderliche getan oder angeboten, steht das Messgerät trotz des Ablaufs der Eichfrist bis zum Zeitpunkt der behördlichen Überprüfung einem geeichten Messgerät gleich. Hat der Verwender die Eichung zu einem späteren Zeitpunkt beantragt und ist der Behörde eine Eichung vor Ablauf der Eichfrist nicht möglich, so kann sie das weitere Verwenden des Messgeräts bis zum Zeitpunkt der behördlichen Überprüfung gestatten. Die Behörde soll die Eichung nach Ablauf der Eichfrist unverzüglich vornehmen.
@@ -618,6 +674,8 @@ Hat der Verwender die Eichung mindestens zehn Wochen vor Ablauf der Eichfrist be
 
 (4) Begeht ein Angehöriger der Prüfstelle bei Ausübung seiner Tätigkeit eine Amtspflichtverletzung, so haftet der Träger der Prüfstelle dem Land, dessen Behörde die Prüfstelle anerkannt hat, für den daraus entstehenden Schaden einschließlich der gerichtlichen und außergerichtlichen Kosten, die durch die Verteidigung gegen geltend gemachte Ansprüche entstehen. Die Möglichkeit des Rückgriffs ist weiterhin gegeben.
 
+(5) Den zuständigen Behörden stehen bei der Eichung und bei der Befundprüfung die Befugnisse nach § 56 zur Verfügung; das Grundrecht der Unverletzlichkeit der Wohnung gemäß Artikel 13 des Grundgesetzes wird insoweit eingeschränkt. Die staatlich anerkannten Prüfstellen können Maßnahmen nach § 55 Absatz 1 Satz 2 Nummer 6 ergreifen, wenn Messgeräte von ihnen entgegen den ihnen obliegenden Verpflichtungen geeicht oder sonst geprüft wurden. Ihnen stehen die Befugnisse der Beauftragten nach § 56 zur Verfügung.
+
 ## Unterabschnitt 3: Verordnungsermächtigung
 
 ### § 41 — Verordnungsermächtigung
@@ -628,19 +686,41 @@ Hat der Verwender die Eichung mindestens zehn Wochen vor Ablauf der Eichfrist be
 
 2. zur Konkretisierung der sich aus § 33 Absatz 1 ergebenden Pflichten sowie über Ausnahmen von diesen Pflichten,
 
-3. über das Verwenden öffentlicher Messgeräte im Sinne des § 31 Absatz 2 Nummer 2, insbesondere über a)die Ausstattung, die Unterhaltung und den Betrieb öffentlicher Messgeräte, die Durchführung von Messungen und die Anzeigepflichten des Verwenders eines öffentlichen Messgeräts,b)die Anforderungen an die Sachkunde und Unabhängigkeit des Verwenders und des Betriebspersonals sowie an die Prüfung dieser Anforderungen,c)den Nachweis der Messungen und die Aufbewahrung der Unterlagen,d)die Kennzeichnung der öffentlichen Messgeräte,e)das Verfahren im Zusammenhang mit den Buchstaben a bis d, die Ausstattung, die Unterhaltung und den Betrieb öffentlicher Messgeräte, die Durchführung von Messungen und die Anzeigepflichten des Verwenders eines öffentlichen Messgeräts, die Anforderungen an die Sachkunde und Unabhängigkeit des Verwenders und des Betriebspersonals sowie an die Prüfung dieser Anforderungen, den Nachweis der Messungen und die Aufbewahrung der Unterlagen, die Kennzeichnung der öffentlichen Messgeräte, das Verfahren im Zusammenhang mit den Buchstaben a bis d,
+3. über das Verwenden öffentlicher Messgeräte im Sinne des § 31 Absatz 2 Nummer 2, insbesondere über
+
+a) die Ausstattung, die Unterhaltung und den Betrieb öffentlicher Messgeräte, die Durchführung von Messungen und die Anzeigepflichten des Verwenders eines öffentlichen Messgeräts,
+
+b) die Anforderungen an die Sachkunde und Unabhängigkeit des Verwenders und des Betriebspersonals sowie an die Prüfung dieser Anforderungen,
+
+c) den Nachweis der Messungen und die Aufbewahrung der Unterlagen,
+
+d) die Kennzeichnung der öffentlichen Messgeräte,
+
+e) das Verfahren im Zusammenhang mit den Buchstaben a bis d,
 
 4. über das Verbot der Ausnutzung von Verkehrsfehlergrenzen und Abweichungen,
 
 5. zur Bestimmung von Ausnahmen von den Pflichten beim Verwenden von Messgeräten oder Messwerten für bestimmte Verwendungen nach § 36,
 
-6. über die Eichung und die Eichfristen, insbesondere über a)Beginn und Dauer der Eichfristen,b)die Voraussetzungen zur Verlängerung von Eichfristen, insbesondere Vorgaben in Bezug auf die Durchführung und die Wiederholung von Prüfungen sowie Anforderungen an die Beschaffenheit und Prüfung von Prüf- und Kontrollmitteln,c)die Vorbereitung und Durchführung der Eichung, einschließlich der Kennzeichnung und der Wiederholung von Prüfungen sowie der Pflichten des Antragstellers zur Vorlage von Dokumenten und zur Mitwirkung bei der Vorbereitung und Durchführung der Eichung, Beginn und Dauer der Eichfristen, die Voraussetzungen zur Verlängerung von Eichfristen, insbesondere Vorgaben in Bezug auf die Durchführung und die Wiederholung von Prüfungen sowie Anforderungen an die Beschaffenheit und Prüfung von Prüf- und Kontrollmitteln, die Vorbereitung und Durchführung der Eichung, einschließlich der Kennzeichnung und der Wiederholung von Prüfungen sowie der Pflichten des Antragstellers zur Vorlage von Dokumenten und zur Mitwirkung bei der Vorbereitung und Durchführung der Eichung,
+6. über die Eichung und die Eichfristen, insbesondere über
+
+a) Beginn und Dauer der Eichfristen,
+
+b) die Voraussetzungen zur Verlängerung von Eichfristen, insbesondere Vorgaben in Bezug auf die Durchführung und die Wiederholung von Prüfungen sowie Anforderungen an die Beschaffenheit und Prüfung von Prüf- und Kontrollmitteln,
+
+c) die Vorbereitung und Durchführung der Eichung, einschließlich der Kennzeichnung und der Wiederholung von Prüfungen sowie der Pflichten des Antragstellers zur Vorlage von Dokumenten und zur Mitwirkung bei der Vorbereitung und Durchführung der Eichung,
 
 7. zu den Anforderungen an eine Instandsetzung im Sinne des § 37 Absatz 5, insbesondere Vorgaben für Instandsetzungsbetriebe sowie die Kennzeichnung entsprechend instand gesetzter Geräte,
 
 8. zu den Einzelheiten des Verfahrens bei der Aktualisierung von Software im Sinne des § 37 Absatz 6,
 
-9. zu den Voraussetzungen, dem Umfang und dem Verfahren a)der Anerkennung von Prüfstellen im Sinne des § 40 Absatz 3, einschließlich näherer Regelungen über die Verpflichtung zum Abschluss einer Haftpflichtversicherung, insbesondere zum Umfang des notwendigen Versicherungsschutzes, zur Mindestversicherungssumme je Versicherungsfall sowie zu zulässigen Risikoausschlüssen, undb)der öffentlichen Bestellung und Verpflichtung des Prüfstellenpersonals sowiec)des Betriebs der Prüfstelle, einschließlich der dafür erforderlichen Dokumentationspflichten der Prüfstelle, der Anerkennung von Prüfstellen im Sinne des § 40 Absatz 3, einschließlich näherer Regelungen über die Verpflichtung zum Abschluss einer Haftpflichtversicherung, insbesondere zum Umfang des notwendigen Versicherungsschutzes, zur Mindestversicherungssumme je Versicherungsfall sowie zu zulässigen Risikoausschlüssen, und der öffentlichen Bestellung und Verpflichtung des Prüfstellenpersonals sowie des Betriebs der Prüfstelle, einschließlich der dafür erforderlichen Dokumentationspflichten der Prüfstelle,
+9. zu den Voraussetzungen, dem Umfang und dem Verfahren
+
+a) der Anerkennung von Prüfstellen im Sinne des § 40 Absatz 3, einschließlich näherer Regelungen über die Verpflichtung zum Abschluss einer Haftpflichtversicherung, insbesondere zum Umfang des notwendigen Versicherungsschutzes, zur Mindestversicherungssumme je Versicherungsfall sowie zu zulässigen Risikoausschlüssen, und
+
+b) der öffentlichen Bestellung und Verpflichtung des Prüfstellenpersonals sowie
+
+c) des Betriebs der Prüfstelle, einschließlich der dafür erforderlichen Dokumentationspflichten der Prüfstelle,
 
 10. zu den besonderen Anforderungen an die Verwendung von Maßverkörperungen, die zum gewerbsmäßigen Ausschank von Getränken gegen Entgelt bestimmt sind (Ausschankmaße), einschließlich der Festlegung bestimmter, von Ausschankmaßen einzuhaltender Maßvolumina.
 
@@ -722,6 +802,8 @@ Die Physikalisch-Technische Bundesanstalt hat zur Sicherung der Einheitlichkeit 
 
 3. Regeln und Erkenntnisse zu ermitteln, um die Pflichten von Personen näher zu bestimmen, die Messgeräte oder Messwerte verwenden.
 
+Der Ausschuss berücksichtigt bei seiner Tätigkeit insbesondere die Potenziale für innovative Produkte und Verfahren im Bereich des gesetzlichen Messwesens.
+
 (2) Die Physikalisch-Technische Bundesanstalt kann die Fundstellen der vom Ausschuss nach Absatz 1 ermittelten technischen Regeln und Erkenntnisse im Bundesanzeiger bekannt machen. Die Dokumente, auf die Bezug genommenen wird, müssen in deutscher Sprache verfügbar sein.
 
 (3) Ist die nach Landesrecht zuständige Behörde der Auffassung, dass eine nach Absatz 1 ermittelte und nach Absatz 2 veröffentlichte Regel, technische Spezifikation oder sonstige Erkenntnis nicht zur Abdeckung der gesetzlichen Anforderungen geeignet ist, für die sie vom Ausschuss als geeignet ermittelt wurde, so informiert sie hierüber unter Angabe der Gründe die Physikalisch-Technische Bundesanstalt. Die Physikalisch-Technische Bundesanstalt überprüft die eingegangenen Meldungen auf Vollständigkeit und Schlüssigkeit; sie leitet die Meldungen dem Ausschuss zu.
@@ -742,6 +824,8 @@ Die Physikalisch-Technische Bundesanstalt hat zur Sicherung der Einheitlichkeit 
 
 6. Verbraucherverbände.
 
+Die Mitgliedschaft ist ehrenamtlich.
+
 (6) Das Bundesministerium für Wirtschaft und Energie beruft die Mitglieder des Ausschusses für die Dauer von drei Jahren. Den Vorsitz und die Geschäftsstelle führt die Physikalisch-Technische Bundesanstalt.
 
 (7) Der Ausschuss gibt sich eine Geschäftsordnung, die der Zustimmung des Bundesministeriums für Wirtschaft und Energie bedarf.
@@ -760,6 +844,8 @@ Die Physikalisch-Technische Bundesanstalt hat zur Sicherung der Einheitlichkeit 
 
 (2) Die Marktüberwachungsbehörden arbeiten mit den für die Kontrolle der Außengrenzen zuständigen Behörden gemäß Kapitel III Abschnitt 3 der Verordnung (EG) Nr. 765/2008 zusammen. Satz 1 ist entsprechend auch für solche Messgeräte anzuwenden, die nicht von der Verordnung (EG) Nr. 765/2008 erfasst sind. Im Rahmen dieser Zusammenarbeit können die Behörden, die für die Kontrolle der Außengrenzen zuständig sind, den Marktüberwachungsbehörden auf deren Ersuchen die Informationen übermitteln, die sie bei der Überführung von Produkten in den zollrechtlich freien Verkehr erlangt haben und die für die Aufgabenerfüllung der Marktüberwachungsbehörden erforderlich sind.
 
+(3) Die Marktüberwachungsbehörden und die für die Kontrolle der Außengrenzen zuständigen Behörden schützen im Rahmen des geltenden Rechts Betriebsgeheimnisse und personenbezogene Daten.
+
 ### § 49 — Marktüberwachungskonzept
 
 (1) Die Marktüberwachungsbehörden haben eine wirksame Marktüberwachung auf der Grundlage eines Marktüberwachungskonzepts zu gewährleisten. Das Marktüberwachungskonzept soll insbesondere umfassen:
@@ -767,6 +853,10 @@ Die Physikalisch-Technische Bundesanstalt hat zur Sicherung der Einheitlichkeit 
 1. die Erhebung und Auswertung von Informationen zur Ermittlung von Mängelschwerpunkten und Warenströmen,
 
 2. die Aufstellung, regelmäßige Anpassung und Durchführung von Marktüberwachungsprogrammen, auf deren Grundlage die Produkte überprüft werden können.
+
+Die Marktüberwachungsbehörden überprüfen und bewerten regelmäßig, mindestens alle vier Jahre, die Wirksamkeit des Überwachungskonzepts.
+
+(2) Die zuständigen obersten Landesbehörden stellen die Koordinierung der Marktüberwachung sowie die Entwicklung und Fortschreibung des Marktüberwachungskonzepts sicher.
 
 (3) Die Länder stellen die Marktüberwachungsprogramme nach Absatz 1 Satz 2 Nummer 2 der Öffentlichkeit in nicht personenbezogener Form auf elektronischem Weg und gegebenenfalls in anderer Weise zur Verfügung.
 
@@ -788,7 +878,11 @@ Die Physikalisch-Technische Bundesanstalt hat zur Sicherung der Einheitlichkeit 
 
 5. zu verbieten, dass ein Produkt auf dem Markt bereitgestellt wird,
 
-6. Maßnahmen zu ergreifen, a)die verhindern, dass ein Produkt, das sich in der Lieferkette befindet, auf dem Markt bereitgestellt wird (Rücknahme) oderb)die erwirken, dass ein dem Endverbraucher schon bereits bereitgestelltes Produkt zurückgegeben wird (Rückruf), die verhindern, dass ein Produkt, das sich in der Lieferkette befindet, auf dem Markt bereitgestellt wird (Rücknahme) oder die erwirken, dass ein dem Endverbraucher schon bereits bereitgestelltes Produkt zurückgegeben wird (Rückruf),
+6. Maßnahmen zu ergreifen,
+
+a) die verhindern, dass ein Produkt, das sich in der Lieferkette befindet, auf dem Markt bereitgestellt wird (Rücknahme) oder
+
+b) die erwirken, dass ein dem Endverbraucher schon bereits bereitgestelltes Produkt zurückgegeben wird (Rückruf),
 
 7. ein Produkt sicherzustellen, dieses Produkt zu vernichten, vernichten zu lassen oder auf andere Weise unbrauchbar zu machen oder unbrauchbar machen zu lassen,
 
@@ -824,6 +918,8 @@ Die Physikalisch-Technische Bundesanstalt hat zur Sicherung der Einheitlichkeit 
 
 8. eine andere Anforderung nach § 23 oder § 25 nicht erfüllt ist.
 
+Satz 1 Nummer 5 gilt nicht für nicht selbsttätige Waagen.
+
 (2) Besteht die Nichtkonformität weiter, so hat die Marktüberwachungsbehörde die erforderlichen Maßnahmen zu treffen, um die Bereitstellung des Messgeräts auf dem Markt zu beschränken oder zu untersagen oder um dafür zu sorgen, dass es zurückgerufen oder zurückgenommen wird.
 
 ### § 50b — Risiko durch konforme Messgeräte
@@ -857,6 +953,8 @@ Die Physikalisch-Technische Bundesanstalt hat zur Sicherung der Einheitlichkeit 
 4. ausgestellt sind oder
 
 5. in Betrieb genommen werden.
+
+Sie sind befugt, die Produkte zu besichtigen, zu prüfen oder prüfen zu lassen sowie insbesondere zu Prüfzwecken in Betrieb nehmen zu lassen. Diese Besichtigungs- und Prüfbefugnis haben die Marktüberwachungsbehörden und ihre Beauftragten auch dann, wenn die Produkte in Seehäfen zum weiteren Transport bereitgestellt sind.
 
 (2) Die Marktüberwachungsbehörden und ihre Beauftragten können Proben entnehmen, Muster verlangen und die für ihre Aufgabenerfüllung erforderlichen Unterlagen und Informationen anfordern. Die Proben, Muster, Unterlagen und Informationen sind unentgeltlich zur Verfügung zu stellen. Ist die unentgeltliche Überlassung wirtschaftlich nicht zumutbar, ist auf Verlangen des Wirtschaftsakteurs eine angemessene Entschädigung zu leisten.
 
@@ -946,6 +1044,8 @@ Die Physikalisch-Technische Bundesanstalt hat zur Sicherung der Einheitlichkeit 
 
 3. anordnen, dass die Öffentlichkeit vor den Risiken gewarnt wird, die mit einem Messgerät verbunden sind, das von einer staatlich anerkannten Prüfstelle entgegen den ihr obliegenden Verpflichtungen geeicht oder sonst geprüft wurde; warnt die verpflichtete Prüfstelle die Öffentlichkeit nicht oder nicht rechtzeitig oder trifft sie eine andere ebenso wirksame Maßnahme nicht oder nicht rechtzeitig, kann die zuständige Behörde selbst die Öffentlichkeit warnen.
 
+Kommt eine staatlich anerkannte Prüfstelle einer Weisung nicht oder nicht fristgerecht nach, kann die zuständige Behörde die erforderlichen Maßnahmen an Stelle und auf Kosten der Prüfstelle selbst durchführen oder durch einen anderen durchführen lassen.
+
 ### § 58 — Betretensrechte, Mitwirkungs- und Duldungspflichten bei der Überwachung staatlich anerkannter Prüfstellen
 
 (1) Soweit es zur Aufsicht erforderlich ist, sind die Behörden und ihre Beauftragten befugt, zu den üblichen Betriebs- und Geschäftszeiten Grundstücke, Geschäftsräume oder Betriebsgrundstücke zu betreten, auf oder in denen Prüfstellen ansässig sind. Die Behörden oder ihre Beauftragten können Prüfungen und Untersuchungen durchführen und Einsicht in geschäftliche Unterlagen der Prüfstelle nehmen.
@@ -967,6 +1067,8 @@ Die Physikalisch-Technische Bundesanstalt hat zur Sicherung der Einheitlichkeit 
 1. nach § 52 ergibt, dass ein Messgerät den Bestimmungen dieses Gesetzes und der hierauf erlassenen Rechtsverordnungen entspricht,
 
 2. nach § 56 ergibt, dass ein Messgerät entsprechend den Bestimmungen dieses Gesetzes und der hierauf erlassenen Rechtsverordnungen verwendet wurde.
+
+Ergibt eine Befundprüfung nach § 39, dass ein Messgerät die Verkehrsfehlergrenze nicht einhält oder den sonstigen wesentlichen Anforderungen nach § 6 Absatz 2 nicht entspricht, sind die Gebühren und Auslagen von demjenigen zu tragen, der das Messgerät verwendet, in den übrigen Fällen von demjenigen, der die Befundprüfung beantragt hatte.
 
 (2) Die Gebühr soll die mit der individuell zurechenbaren öffentlichen Leistung verbundenen Kosten aller an der Leistung Beteiligten decken. In die Gebühr sind die mit der Leistung regelmäßig verbundenen Auslagen einzubeziehen. Zur Ermittlung der Gebühr sind die Kosten, die nach betriebswirtschaftlichen Grundsätzen als Einzel- und Gemeinkosten zurechenbar und ansatzfähig sind, insbesondere Personal- und Sachkosten sowie kalkulatorische Kosten, zu Grunde zu legen. Zu den Gemeinkosten zählen auch die Kosten der Rechts- und Fachaufsicht. Grundlage der Gebührenermittlung nach den Sätzen 1 bis 4 sind die in der Gesamtheit der Länder mit der jeweiligen Leistung verbundenen Kosten. § 9 Absatz 3 des Bundesgebührengesetzes ist entsprechend anzuwenden.
 
@@ -998,7 +1100,13 @@ Die Physikalisch-Technische Bundesanstalt hat zur Sicherung der Einheitlichkeit 
 
 11. entgegen § 25 Absatz 4 Satz 2 eine dort genannte Unterlage nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vorlegt,
 
-12. entgegen a)§ 26 Absatz 1 Satz 1 Nummer 1, auch in Verbindung mit Satz 2, oderb)§ 26 Absatz 1 Satz 1 Nummer 2 in Verbindung mit einer Rechtsverordnung nach § 30 Nummer 2nicht sicherstellt, dass ein Messgerät oder ein sonstiges Messgerät nur unter den dort genannten Voraussetzungen auf dem Markt bereitgestellt oder für eigene Zwecke in Betrieb genommen wird, § 26 Absatz 1 Satz 1 Nummer 1, auch in Verbindung mit Satz 2, oder § 26 Absatz 1 Satz 1 Nummer 2 in Verbindung mit einer Rechtsverordnung nach § 30 Nummer 2
+12. entgegen
+
+a) § 26 Absatz 1 Satz 1 Nummer 1, auch in Verbindung mit Satz 2, oder
+
+b) § 26 Absatz 1 Satz 1 Nummer 2 in Verbindung mit einer Rechtsverordnung nach § 30 Nummer 2
+
+nicht sicherstellt, dass ein Messgerät oder ein sonstiges Messgerät nur unter den dort genannten Voraussetzungen auf dem Markt bereitgestellt oder für eigene Zwecke in Betrieb genommen wird,
 
 13. entgegen § 26 Absatz 2 Satz 2 oder Absatz 3 Satz 3 eine Information nicht, nicht richtig oder nicht rechtzeitig gibt,
 
@@ -1028,7 +1136,13 @@ Die Physikalisch-Technische Bundesanstalt hat zur Sicherung der Einheitlichkeit 
 
 26. einer Rechtsverordnung nach § 41 Absatz 1 Nummer 4, 6, 7, 8 oder Nummer 10 oder § 44 Absatz 2 in Verbindung mit § 44 Absatz 1 Nummer 1, 2, 6, 7, 9 oder Nummer 11 oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist oder
 
-27. einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Union zuwiderhandelt, die inhaltlich a)einem in Nummer 21 oder Nummer 22 genannten Verbot entspricht oderb)einer Regelung entspricht, zu der die in Nummer 21 oder Nummer 22 genannten Vorschriften ermächtigen,soweit eine Rechtsverordnung nach Absatz 4 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist. einem in Nummer 21 oder Nummer 22 genannten Verbot entspricht oder einer Regelung entspricht, zu der die in Nummer 21 oder Nummer 22 genannten Vorschriften ermächtigen,
+27. einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Union zuwiderhandelt, die inhaltlich
+
+a) einem in Nummer 21 oder Nummer 22 genannten Verbot entspricht oder
+
+b) einer Regelung entspricht, zu der die in Nummer 21 oder Nummer 22 genannten Vorschriften ermächtigen,
+
+soweit eine Rechtsverordnung nach Absatz 4 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
 
 (2) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nummer 1, 14, 15, 19, 21 und 22 mit einer Geldbuße bis zu fünfzigtausend Euro und in den übrigen Fällen mit einer Geldbuße bis zu zwanzigtausend Euro geahndet werden.
 

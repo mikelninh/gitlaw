@@ -31,6 +31,8 @@ Diese Verordnung ist anzuwenden auf Erzeugungsanlagen sowie Anlagen zur Speicher
 
 2. bei der Überwachung der mit dem Netzbetreiber vertraglich vereinbarten Anschlusswirkleistung für Einspeisung ist für die mit dem Netzbetreiber vereinbarte Anschlusswirkleistung ein Minimalwert von 54 Prozent der installierten Wirkleistung aller hinter demselben Verknüpfungspunkt mit dem Netz der allgemeinen Versorgung betriebenen Erzeugungsanlagen anzuwenden; ein Unterschreiten dieses Wertes ist erlaubt, soweit für die Überwachung der mit dem Netzbetreiber vertraglich vereinbarten Anschlusswirkleistung die technischen Regeln des in § 49 Absatz 2 Satz 1 Nummer 1 des Energiewirtschaftsgesetzes bezeichneten Verbandes für Erzeugungsanlagen mit Anschluss an ein Mittelspannungsnetz eingehalten werden.
 
+Anstelle einer übergeordneten Entkupplungsschutzeinrichtung nach Satz 1 Nummer 1 kann auch eine alternative Einrichtung verwendet werden, die in den technischen Regeln für Erzeugungsanlagen des in § 49 Absatz 2 Satz 1 Nummer 1 des Energiewirtschaftsgesetzes bezeichneten Verbandes als der Entkupplungsschutzeinrichtung im Hinblick auf die Schutzfunktion gleichwertig anerkannt ist.
+
 ### § 4 — Verhältnis zu anderen Rechtsvorschriften
 
 (1) § 49 des Energiewirtschaftsgesetzes bleibt unberührt.

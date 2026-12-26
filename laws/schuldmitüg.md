@@ -1,7 +1,4 @@
-# Gesetz zur Mitübernahme der Schulden des
-Erblastentilgungsfonds, des Bundeseisenbahnvermögens
-sowie des Ausgleichsfonds zur Sicherung des
-Steinkohleneinsatzes in die Bundesschuld
+# Gesetz zur Mitübernahme der Schulden des Erblastentilgungsfonds, des Bundeseisenbahnvermögens sowie des Ausgleichsfonds zur Sicherung des Steinkohleneinsatzes in die Bundesschuld
 
 **Abkürzung:** SchuldMitüG
 **Ausfertigungsdatum:** 1999-06-21

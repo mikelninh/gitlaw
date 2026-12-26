@@ -18,6 +18,8 @@
 
 4. die bei der Honorarvereinbarung einzuhaltende Form und die zu beachtenden Hinweispflichten.
 
+Bei der Bestimmung der Honorartafeln zur Honorarorientierung nach Satz 1 Nummer 2 ist zur Ermittlung angemessener Honorare den berechtigten Interessen der Ingenieure und Architekten und der zur Zahlung Verpflichteten Rechnung zu tragen. Diese sind an der Art und dem Umfang der Aufgabe sowie an der Leistung des Ingenieurs oder Architekten auszurichten.
+
 (2) Grundleistungen im Sinne des Absatzes 1 Nummer 2 und 3 sind Leistungen, die regelmäßig im Rahmen von Flächen-, Objekt- oder Fachplanungen auszuführen sind. Sie umfassen insbesondere auch Leistungen der Beratung, Planung, Maßnahmendurchführung sowie Leistungen im Zusammenhang mit Vergabeverfahren.
 
 ### § 2 — Unverbindlichkeit der Kopplung von Grundstückskaufverträgen mit Ingenieur- und Architektenverträgen

@@ -18,7 +18,29 @@ Diese Verordnung regelt das Meisterprüfungsberufsbild sowie die in der Prüfung
 
 In den Teilen I und II der Meisterprüfung im Metallblasinstrumentenmacher-Handwerk hat der Prüfling den Teil seiner beruflichen Handlungskompetenz nachzuweisen, der sich auf Tätigkeiten seines Gewerbes und die erforderlichen fachtheoretischen Kenntnisse bezieht. Grundlage dafür sind folgende Fertigkeiten und Kenntnisse:
 
-1. einen Metallblasinstrumentenmacher-Betrieb führen und organisieren und dabei technische, kaufmännische und personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung a)der Kostenstrukturen,b)der Wettbewerbssituation,c)der betrieblichen Aus- und Weiterbildung,d)der Betriebsorganisation,e)des Qualitätsmanagements,f)des Arbeitsschutzrechtes,g)des Datenschutzes,h)der Datenverarbeitung,i)des Umweltschutzes,j)der Ressourceneffizienz undk)technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien, der Kostenstrukturen, der Wettbewerbssituation, der betrieblichen Aus- und Weiterbildung, der Betriebsorganisation, des Qualitätsmanagements, des Arbeitsschutzrechtes, des Datenschutzes, der Datenverarbeitung, des Umweltschutzes, der Ressourceneffizienz und technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
+1. einen Metallblasinstrumentenmacher-Betrieb führen und organisieren und dabei technische, kaufmännische und personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung
+
+a) der Kostenstrukturen,
+
+b) der Wettbewerbssituation,
+
+c) der betrieblichen Aus- und Weiterbildung,
+
+d) der Betriebsorganisation,
+
+e) des Qualitätsmanagements,
+
+f) des Arbeitsschutzrechtes,
+
+g) des Datenschutzes,
+
+h) der Datenverarbeitung,
+
+i) des Umweltschutzes,
+
+j) der Ressourceneffizienz und
+
+k) technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
 
 2. Konzepte für Betriebsstätten einschließlich Betriebs- und Lagerausstattung sowie für logistische Geschäfts- und Arbeitsprozesse entwickeln und umsetzen,
 
@@ -30,9 +52,51 @@ In den Teilen I und II der Meisterprüfung im Metallblasinstrumentenmacher-Handw
 
 6. Geschäfts- und Arbeitsprozesse zur Leistungserbringung planen, organisieren und überwachen,
 
-7. Leistungen erbringen, insbesondere a)Skizzen, Konstruktionszeichnungen und Fertigungspläne mit Materialbedarfsplanungen und Verfahrensauswahl auch unter Anwendung von Informations- und Kommunikationstechnologien anfertigen,b)geometrische Abwicklung und Mensurverlauf berechnen, Intonation bestimmen und verbessern,c)Prototypen entwickeln, bauen und testen,d)Spezialwerkzeuge, Biegevorrichtungen und Schablonen herstellen,e)Bauteile für Metallblasinstrumente planen, fertigen und verbinden,f)Instrumente zerlegen, entlacken, reinigen,g)Mechaniken instand setzen, Korpusse ausbeulen,h)Oberflächen bearbeiten undi)Instrumente anspielen und ausstimmen, Skizzen, Konstruktionszeichnungen und Fertigungspläne mit Materialbedarfsplanungen und Verfahrensauswahl auch unter Anwendung von Informations- und Kommunikationstechnologien anfertigen, geometrische Abwicklung und Mensurverlauf berechnen, Intonation bestimmen und verbessern, Prototypen entwickeln, bauen und testen, Spezialwerkzeuge, Biegevorrichtungen und Schablonen herstellen, Bauteile für Metallblasinstrumente planen, fertigen und verbinden, Instrumente zerlegen, entlacken, reinigen, Mechaniken instand setzen, Korpusse ausbeulen, Oberflächen bearbeiten und Instrumente anspielen und ausstimmen,
+7. Leistungen erbringen, insbesondere
 
-8. technische, organisatorische und rechtliche Gesichtspunkte bei der Leistungserbringung berücksichtigen, insbesondere a)Eigenschaften und Zustand von Materialien in Abhängigkeit von äußeren Einflüssen,b)die akustischen und musikalischen Grundlagen,c)Mensuren, Bauarten und Stilrichtungen von Metallblasinstrumenten, insbesondere auch von historischen Instrumenten,d)Verfahren zur Überprüfung von Instrumenten,e)Verfahren zur Verformung, Verbindung und Oberflächenveredelung von Metallen,f)Maßnahmen zum Arbeitsschutz und zur Unfallverhütung,g)die Handhabung, die Lagerung und die Verarbeitung von Gefahrgütern,h)Verfahren zur Ausstimmung von Instrumenten,i)die berufsbezogenen Rechtsvorschriften und technischen Normen,j)die allgemein anerkannten Regeln der Technik,k)das einzusetzende Personal sowie die Materialien, die Vorrichtungen, Maschinen und Werkzeuge undl)die Möglichkeiten zum Einsatz von Auszubildenden, Eigenschaften und Zustand von Materialien in Abhängigkeit von äußeren Einflüssen, die akustischen und musikalischen Grundlagen, Mensuren, Bauarten und Stilrichtungen von Metallblasinstrumenten, insbesondere auch von historischen Instrumenten, Verfahren zur Überprüfung von Instrumenten, Verfahren zur Verformung, Verbindung und Oberflächenveredelung von Metallen, Maßnahmen zum Arbeitsschutz und zur Unfallverhütung, die Handhabung, die Lagerung und die Verarbeitung von Gefahrgütern, Verfahren zur Ausstimmung von Instrumenten, die berufsbezogenen Rechtsvorschriften und technischen Normen, die allgemein anerkannten Regeln der Technik, das einzusetzende Personal sowie die Materialien, die Vorrichtungen, Maschinen und Werkzeuge und die Möglichkeiten zum Einsatz von Auszubildenden,
+a) Skizzen, Konstruktionszeichnungen und Fertigungspläne mit Materialbedarfsplanungen und Verfahrensauswahl auch unter Anwendung von Informations- und Kommunikationstechnologien anfertigen,
+
+b) geometrische Abwicklung und Mensurverlauf berechnen, Intonation bestimmen und verbessern,
+
+c) Prototypen entwickeln, bauen und testen,
+
+d) Spezialwerkzeuge, Biegevorrichtungen und Schablonen herstellen,
+
+e) Bauteile für Metallblasinstrumente planen, fertigen und verbinden,
+
+f) Instrumente zerlegen, entlacken, reinigen,
+
+g) Mechaniken instand setzen, Korpusse ausbeulen,
+
+h) Oberflächen bearbeiten und
+
+i) Instrumente anspielen und ausstimmen,
+
+8. technische, organisatorische und rechtliche Gesichtspunkte bei der Leistungserbringung berücksichtigen, insbesondere
+
+a) Eigenschaften und Zustand von Materialien in Abhängigkeit von äußeren Einflüssen,
+
+b) die akustischen und musikalischen Grundlagen,
+
+c) Mensuren, Bauarten und Stilrichtungen von Metallblasinstrumenten, insbesondere auch von historischen Instrumenten,
+
+d) Verfahren zur Überprüfung von Instrumenten,
+
+e) Verfahren zur Verformung, Verbindung und Oberflächenveredelung von Metallen,
+
+f) Maßnahmen zum Arbeitsschutz und zur Unfallverhütung,
+
+g) die Handhabung, die Lagerung und die Verarbeitung von Gefahrgütern,
+
+h) Verfahren zur Ausstimmung von Instrumenten,
+
+i) die berufsbezogenen Rechtsvorschriften und technischen Normen,
+
+j) die allgemein anerkannten Regeln der Technik,
+
+k) das einzusetzende Personal sowie die Materialien, die Vorrichtungen, Maschinen und Werkzeuge und
+
+l) die Möglichkeiten zum Einsatz von Auszubildenden,
 
 9. Unteraufträge, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, vergeben und deren Ausführung kontrollieren,
 
@@ -69,6 +133,36 @@ In den Teilen I und II der Meisterprüfung im Metallblasinstrumentenmacher-Handw
 6. Cimbasso oder
 
 7. F-Kontrabassposaune.
+
+Die Instrumente nach Satz 2 Nummer 1 bis 6 müssen mindestens vier Ventile haben. Die Planungsarbeiten bestehen aus einem Konzept mit Begründung des Instrumentenaufbaus, Entwurfszeichnung, einer Stück- und Materialliste, der Gesamtzeichnung für das Instrument in drei Ansichten sowie der Kostenkalkulation. Auf dieser Grundlage sind die nachfolgenden Baugruppen zu fertigen:
+
+1. Mundrohr, außer bei einem Instrument nach Satz 2 Nummer 7,
+
+2. alle Zugsätze und den Stimmzugbogen,
+
+3. mindestens acht Stützen, darunter Mundrohr- und Schallstückstütze,
+
+4. mindestens vier weitere Biegeteile, darunter
+
+a) bei einem Instrument nach Satz 2 Nummer 1 und 2 die zwei Schleifen für das vierte Ventil,
+
+b) bei einem Instrument nach Satz 2 Nummer 3 den Anstoß aus einem Stück,
+
+c) bei einem Instrument nach Satz 2 Nummer 4 zwei dritte Zugschleifen sowie das Schallstück,
+
+d) bei einem Instrument nach Satz 2 Nummer 5 den ersten und zweiten Anstoß oder
+
+e) bei einem Instrument nach Satz 2 Nummer 6 und 7 alle Knie- und Ventilbögen ohne Halbtonbogen,
+
+5. bei einem Instrument nach Satz 2 Nummer 7 die Zugglocken, die lange Wasserklappenmechanik bis zum Quersteg, der Posaunenzug aus ungerichtetem und unbeschichtetem Zugrohr,
+
+6. bei einem Instrument nach Satz 2 Nummer 1 bis 3 sowie Nummer 5 und 6 eine handgeschmiedete Wasserklappe,
+
+7. bei einem Instrument nach Satz 2 Nummer 4 handgeschmiedete Mundrohr- und die Schallstückstütze oder
+
+8. bei einem Instrument nach Satz 2 Nummer 4 optional statt der Bauteile nach Satz 5 Nummer 1 bis 7 die Doppelhornmaschine.
+
+Die gefertigten sowie die zugekauften Bauteile sind zusammenzulöten, zu polieren und als spielfertiges Instrument zusammenzubauen. Die Kontroll- und Dokumentationsarbeiten bestehen aus dem Anspielen, Prüfen und Ausstimmen des Instruments sowie der Dokumentation der Arbeitsschritte und des methodischen Vorgehens und der Nachkalkulation.
 
 (3) Die Anforderungen an das Meisterprüfungsprojekt im Einzelnen werden vom Meisterprüfungsausschuss festgelegt. Der Meisterprüfungsausschuss soll dabei Vorschläge des Prüflings berücksichtigen.
 
@@ -144,11 +238,55 @@ In den Teilen I und II der Meisterprüfung im Metallblasinstrumentenmacher-Handw
 
 (2) Das Handlungsfeld „Anforderungen von Kunden eines Metallblasinstrumentenmacher-Betriebs analysieren, Lösungen erarbeiten und anbieten“ besteht aus folgenden Qualifikationen:
 
-1. Kundenwünsche und die Rahmenbedingungen zu deren Erfüllung analysieren und bewerten und daraus Anforderungen ableiten, hierzu zählen insbesondere: a)Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, insbesondere im Hinblick auf musikalische, haptische, optische und ergonomische Anforderungen, Kontaktallergien, Kundenbudget und Einsatzzweck des Instruments,b)Verfahren zur Analyse des technischen und optischen Zustands, der Intonation, der Ansprache und des Klangs erläutern und vorgegebene Messergebnisse aus Diagrammen zu Resonanzamplitude, Resonanzgüte, Intonation und Impulsübertragungskurve interpretieren sowie Messverfahren zur Prüfung der Dichtheit erläutern,c)Verfahren zur geometrischen und akustischen Vermessung von Instrumenten erläutern, deren Möglichkeiten und Grenzen beurteilen und vorgegebene Messergebnisse bewerten,d)Mensuren, Bauarten und Stilrichtungen von Metallblasinstrumenten unterscheiden und hinsichtlich ihrer akustischen und musikalischen Eigenschaften bewerten,e)die geschichtliche Entwicklung des Metallblasinstrumentenbaus erläutern und Instrumente Epochen und Musikrichtungen zuordnen,f)historische Instrumente analysieren und daraus Erkenntnisse für die Weiterentwicklung und Verbesserung von Instrumenten ableiten,g)Wert von Instrumenten unter Berücksichtigung von Abnutzung, Alter und kulturhistorischen Merkmalen einschätzen sowieh)Ergebnisse dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten, Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, insbesondere im Hinblick auf musikalische, haptische, optische und ergonomische Anforderungen, Kontaktallergien, Kundenbudget und Einsatzzweck des Instruments, Verfahren zur Analyse des technischen und optischen Zustands, der Intonation, der Ansprache und des Klangs erläutern und vorgegebene Messergebnisse aus Diagrammen zu Resonanzamplitude, Resonanzgüte, Intonation und Impulsübertragungskurve interpretieren sowie Messverfahren zur Prüfung der Dichtheit erläutern, Verfahren zur geometrischen und akustischen Vermessung von Instrumenten erläutern, deren Möglichkeiten und Grenzen beurteilen und vorgegebene Messergebnisse bewerten, Mensuren, Bauarten und Stilrichtungen von Metallblasinstrumenten unterscheiden und hinsichtlich ihrer akustischen und musikalischen Eigenschaften bewerten, die geschichtliche Entwicklung des Metallblasinstrumentenbaus erläutern und Instrumente Epochen und Musikrichtungen zuordnen, historische Instrumente analysieren und daraus Erkenntnisse für die Weiterentwicklung und Verbesserung von Instrumenten ableiten, Wert von Instrumenten unter Berücksichtigung von Abnutzung, Alter und kulturhistorischen Merkmalen einschätzen sowie Ergebnisse dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten,
+1. Kundenwünsche und die Rahmenbedingungen zu deren Erfüllung analysieren und bewerten und daraus Anforderungen ableiten, hierzu zählen insbesondere:
 
-2. Lösungsmöglichkeiten entwickeln, erläutern und begründen, hierzu zählen insbesondere: a)Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Werkzeugen, auch unter Berücksichtigung einzusetzender Verfahren, erläutern und begründen,b)Sicherheits-, Gesundheits- und Haftungsrisiken bewerten und Konsequenzen ableiten,c)Eigenschaften und Zustand von Materialien, insbesondere auch in Abhängigkeit von äußeren Einflüssen und unter Berücksichtigung der Verwendungszwecke, von Kontaktallergien bewerten, Materialienauswahl benennen und Auswahl begründen,d)Skizzen, Pläne, Materiallisten, Fertigungszeichnungen für Metallblasinstrumente und deren Bauteile unter Berücksichtigung von Anforderungen erstellen, bewerten und korrigieren sowie Prototypen planen und bewerten,e)geometrische Abwicklung und Mensurverlauf berechnen und konstruieren,f)Möglichkeiten der Beschaffung, Fremdfertigung oder Eigenfertigung, auch unter Berücksichtigung zeitlicher Planungen, von Bauteilen beurteilen undg)Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostengesichtspunkte, klangliche, optische, haptische und ergonomische Gesichtspunkte erläutern und abwägen sowie eine Lösungsmöglichkeit auswählen und die Auswahl begründen sowie Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Werkzeugen, auch unter Berücksichtigung einzusetzender Verfahren, erläutern und begründen, Sicherheits-, Gesundheits- und Haftungsrisiken bewerten und Konsequenzen ableiten, Eigenschaften und Zustand von Materialien, insbesondere auch in Abhängigkeit von äußeren Einflüssen und unter Berücksichtigung der Verwendungszwecke, von Kontaktallergien bewerten, Materialienauswahl benennen und Auswahl begründen, Skizzen, Pläne, Materiallisten, Fertigungszeichnungen für Metallblasinstrumente und deren Bauteile unter Berücksichtigung von Anforderungen erstellen, bewerten und korrigieren sowie Prototypen planen und bewerten, geometrische Abwicklung und Mensurverlauf berechnen und konstruieren, Möglichkeiten der Beschaffung, Fremdfertigung oder Eigenfertigung, auch unter Berücksichtigung zeitlicher Planungen, von Bauteilen beurteilen und Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostengesichtspunkte, klangliche, optische, haptische und ergonomische Gesichtspunkte erläutern und abwägen sowie eine Lösungsmöglichkeit auswählen und die Auswahl begründen sowie
+a) Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, insbesondere im Hinblick auf musikalische, haptische, optische und ergonomische Anforderungen, Kontaktallergien, Kundenbudget und Einsatzzweck des Instruments,
 
-3. Angebote kalkulieren, erstellen und erläutern sowie Leistungen vereinbaren, hierzu zählen insbesondere: a)Personal-, Material- und Geräteaufwand auf der Grundlage der Planungen kalkulieren,b)auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Preise kalkulieren,c)Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, sowie Angebote bewerten,d)Lieferantenangebote analysieren und Entscheidung für Fremd- oder Eigenfertigung begründen,e)Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen,f)Angebotsunterlagen vorbereiten, Angebote erstellen undg)Angebotspositionen und Vertragsbedingungen gegenüber Kunden erläutern und begründen sowie Leistungen vereinbaren. Personal-, Material- und Geräteaufwand auf der Grundlage der Planungen kalkulieren, auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Preise kalkulieren, Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, sowie Angebote bewerten, Lieferantenangebote analysieren und Entscheidung für Fremd- oder Eigenfertigung begründen, Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen, Angebotsunterlagen vorbereiten, Angebote erstellen und Angebotspositionen und Vertragsbedingungen gegenüber Kunden erläutern und begründen sowie Leistungen vereinbaren.
+b) Verfahren zur Analyse des technischen und optischen Zustands, der Intonation, der Ansprache und des Klangs erläutern und vorgegebene Messergebnisse aus Diagrammen zu Resonanzamplitude, Resonanzgüte, Intonation und Impulsübertragungskurve interpretieren sowie Messverfahren zur Prüfung der Dichtheit erläutern,
+
+c) Verfahren zur geometrischen und akustischen Vermessung von Instrumenten erläutern, deren Möglichkeiten und Grenzen beurteilen und vorgegebene Messergebnisse bewerten,
+
+d) Mensuren, Bauarten und Stilrichtungen von Metallblasinstrumenten unterscheiden und hinsichtlich ihrer akustischen und musikalischen Eigenschaften bewerten,
+
+e) die geschichtliche Entwicklung des Metallblasinstrumentenbaus erläutern und Instrumente Epochen und Musikrichtungen zuordnen,
+
+f) historische Instrumente analysieren und daraus Erkenntnisse für die Weiterentwicklung und Verbesserung von Instrumenten ableiten,
+
+g) Wert von Instrumenten unter Berücksichtigung von Abnutzung, Alter und kulturhistorischen Merkmalen einschätzen sowie
+
+h) Ergebnisse dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten,
+
+2. Lösungsmöglichkeiten entwickeln, erläutern und begründen, hierzu zählen insbesondere:
+
+a) Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Werkzeugen, auch unter Berücksichtigung einzusetzender Verfahren, erläutern und begründen,
+
+b) Sicherheits-, Gesundheits- und Haftungsrisiken bewerten und Konsequenzen ableiten,
+
+c) Eigenschaften und Zustand von Materialien, insbesondere auch in Abhängigkeit von äußeren Einflüssen und unter Berücksichtigung der Verwendungszwecke, von Kontaktallergien bewerten, Materialienauswahl benennen und Auswahl begründen,
+
+d) Skizzen, Pläne, Materiallisten, Fertigungszeichnungen für Metallblasinstrumente und deren Bauteile unter Berücksichtigung von Anforderungen erstellen, bewerten und korrigieren sowie Prototypen planen und bewerten,
+
+e) geometrische Abwicklung und Mensurverlauf berechnen und konstruieren,
+
+f) Möglichkeiten der Beschaffung, Fremdfertigung oder Eigenfertigung, auch unter Berücksichtigung zeitlicher Planungen, von Bauteilen beurteilen und
+
+g) Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostengesichtspunkte, klangliche, optische, haptische und ergonomische Gesichtspunkte erläutern und abwägen sowie eine Lösungsmöglichkeit auswählen und die Auswahl begründen sowie
+
+3. Angebote kalkulieren, erstellen und erläutern sowie Leistungen vereinbaren, hierzu zählen insbesondere:
+
+a) Personal-, Material- und Geräteaufwand auf der Grundlage der Planungen kalkulieren,
+
+b) auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Preise kalkulieren,
+
+c) Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, sowie Angebote bewerten,
+
+d) Lieferantenangebote analysieren und Entscheidung für Fremd- oder Eigenfertigung begründen,
+
+e) Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen,
+
+f) Angebotsunterlagen vorbereiten, Angebote erstellen und
+
+g) Angebotspositionen und Vertragsbedingungen gegenüber Kunden erläutern und begründen sowie Leistungen vereinbaren.
 
 ### § 10 — Handlungsfeld „Leistungen eines Metallblasinstrumentenmacher-Betriebs erbringen, kontrollieren und übergeben“
 
@@ -156,11 +294,57 @@ In den Teilen I und II der Meisterprüfung im Metallblasinstrumentenmacher-Handw
 
 (2) Das Handlungsfeld „Leistungen eines Metallblasinstrumentenmacher-Betriebs erbringen, kontrollieren und übergeben“ besteht aus folgenden Qualifikationen:
 
-1. das Erbringen der Leistungen vorbereiten, hierzu zählen insbesondere: a)Methoden der Arbeitsplanung und -organisation erläutern, auswählen und Auswahl begründen sowie dabei unter Berücksichtigung einzusetzender Fertigungs- und Instandsetzungsverfahren den Einsatz von Personal, Material, Maschinen, Werkzeugen und Vorrichtungen planen,b)mögliche Störungen, auch in der Zusammenarbeit mit Lieferanten und Unterauftragnehmern, vorhersehen und Auswirkungen bewerten sowie Lösungen entwickeln,c)Handhabungshinweise und Produktinformationen von Materialien leistungsbezogen auswerten und erläutern,d)Skizzen, Fertigungspläne und -zeichnungen auch unter Anwendung von Informations- und Kommunikationstechnologien anfertigen sowiee)Spezialwerkzeuge, Vorrichtungen, Schablonen und Schallstückformen planen, Methoden der Arbeitsplanung und -organisation erläutern, auswählen und Auswahl begründen sowie dabei unter Berücksichtigung einzusetzender Fertigungs- und Instandsetzungsverfahren den Einsatz von Personal, Material, Maschinen, Werkzeugen und Vorrichtungen planen, mögliche Störungen, auch in der Zusammenarbeit mit Lieferanten und Unterauftragnehmern, vorhersehen und Auswirkungen bewerten sowie Lösungen entwickeln, Handhabungshinweise und Produktinformationen von Materialien leistungsbezogen auswerten und erläutern, Skizzen, Fertigungspläne und -zeichnungen auch unter Anwendung von Informations- und Kommunikationstechnologien anfertigen sowie Spezialwerkzeuge, Vorrichtungen, Schablonen und Schallstückformen planen,
+1. das Erbringen der Leistungen vorbereiten, hierzu zählen insbesondere:
 
-2. die Leistungen erbringen, hierzu zählen insbesondere: a)berufsbezogene Rechtsvorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden und beurteilen,b)Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern und Folgen ableiten,c)Fehler und Mängel bei der Leistungserbringung erläutern sowie Maßnahmen zur Beseitigung ableiten,d)Vorgehensweise zum Zerlegen von Instrumenten unter Berücksichtigung von Materialeigenschaften und deren Veränderungen im Zeitablauf erläutern und begründen,e)Vorgehensweise zur Entlackung und zum Reinigen von Metallblasinstrumenten mit mechanischen und chemischen Verfahren unter Berücksichtigung von Umweltschutzgesichtspunkten erläutern und begründen,f)Verfahren zur Fertigung und Verbindung von Bauteilen für Metallblasinstrumente erläutern, auswählen und deren Auswahl begründen,g)historische Fertigungsverfahren erläutern, auswählen und deren Auswahl begründen,h)Vorgehensweise zur Instandsetzung von Bauteilen erläutern und begründen,i)Verfahren zur Oberflächenbearbeitung und -beschichtung erläutern, auftragsbezogen auswählen und begründen sowiej)Vorgehensweise zum Ausstimmen von Metallblasinstrumenten erläutern und berufsbezogene Rechtsvorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden und beurteilen, Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern und Folgen ableiten, Fehler und Mängel bei der Leistungserbringung erläutern sowie Maßnahmen zur Beseitigung ableiten, Vorgehensweise zum Zerlegen von Instrumenten unter Berücksichtigung von Materialeigenschaften und deren Veränderungen im Zeitablauf erläutern und begründen, Vorgehensweise zur Entlackung und zum Reinigen von Metallblasinstrumenten mit mechanischen und chemischen Verfahren unter Berücksichtigung von Umweltschutzgesichtspunkten erläutern und begründen, Verfahren zur Fertigung und Verbindung von Bauteilen für Metallblasinstrumente erläutern, auswählen und deren Auswahl begründen, historische Fertigungsverfahren erläutern, auswählen und deren Auswahl begründen, Vorgehensweise zur Instandsetzung von Bauteilen erläutern und begründen, Verfahren zur Oberflächenbearbeitung und -beschichtung erläutern, auftragsbezogen auswählen und begründen sowie Vorgehensweise zum Ausstimmen von Metallblasinstrumenten erläutern und
+a) Methoden der Arbeitsplanung und -organisation erläutern, auswählen und Auswahl begründen sowie dabei unter Berücksichtigung einzusetzender Fertigungs- und Instandsetzungsverfahren den Einsatz von Personal, Material, Maschinen, Werkzeugen und Vorrichtungen planen,
 
-3. die Leistungen kontrollieren, dokumentieren, übergeben und abrechnen, hierzu zählen insbesondere: a)Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern,b)Kontroll- und Messverfahren zur Prüfung des Instruments erläutern, Prüfergebnisse dokumentieren und bewerten,c)Leistungen dokumentieren,d)Vorgehensweise zur Übergabe der Leistungen erläutern und Kunden über Handhabung, Pflege und Wartung informieren,e)auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten,f)Leistungen abrechnen,g)Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen sowieh)Serviceleistungen erläutern und bewerten. Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern, Kontroll- und Messverfahren zur Prüfung des Instruments erläutern, Prüfergebnisse dokumentieren und bewerten, Leistungen dokumentieren, Vorgehensweise zur Übergabe der Leistungen erläutern und Kunden über Handhabung, Pflege und Wartung informieren, auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten, Leistungen abrechnen, Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen sowie Serviceleistungen erläutern und bewerten.
+b) mögliche Störungen, auch in der Zusammenarbeit mit Lieferanten und Unterauftragnehmern, vorhersehen und Auswirkungen bewerten sowie Lösungen entwickeln,
+
+c) Handhabungshinweise und Produktinformationen von Materialien leistungsbezogen auswerten und erläutern,
+
+d) Skizzen, Fertigungspläne und -zeichnungen auch unter Anwendung von Informations- und Kommunikationstechnologien anfertigen sowie
+
+e) Spezialwerkzeuge, Vorrichtungen, Schablonen und Schallstückformen planen,
+
+2. die Leistungen erbringen, hierzu zählen insbesondere:
+
+a) berufsbezogene Rechtsvorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden und beurteilen,
+
+b) Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern und Folgen ableiten,
+
+c) Fehler und Mängel bei der Leistungserbringung erläutern sowie Maßnahmen zur Beseitigung ableiten,
+
+d) Vorgehensweise zum Zerlegen von Instrumenten unter Berücksichtigung von Materialeigenschaften und deren Veränderungen im Zeitablauf erläutern und begründen,
+
+e) Vorgehensweise zur Entlackung und zum Reinigen von Metallblasinstrumenten mit mechanischen und chemischen Verfahren unter Berücksichtigung von Umweltschutzgesichtspunkten erläutern und begründen,
+
+f) Verfahren zur Fertigung und Verbindung von Bauteilen für Metallblasinstrumente erläutern, auswählen und deren Auswahl begründen,
+
+g) historische Fertigungsverfahren erläutern, auswählen und deren Auswahl begründen,
+
+h) Vorgehensweise zur Instandsetzung von Bauteilen erläutern und begründen,
+
+i) Verfahren zur Oberflächenbearbeitung und -beschichtung erläutern, auftragsbezogen auswählen und begründen sowie
+
+j) Vorgehensweise zum Ausstimmen von Metallblasinstrumenten erläutern und
+
+3. die Leistungen kontrollieren, dokumentieren, übergeben und abrechnen, hierzu zählen insbesondere:
+
+a) Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern,
+
+b) Kontroll- und Messverfahren zur Prüfung des Instruments erläutern, Prüfergebnisse dokumentieren und bewerten,
+
+c) Leistungen dokumentieren,
+
+d) Vorgehensweise zur Übergabe der Leistungen erläutern und Kunden über Handhabung, Pflege und Wartung informieren,
+
+e) auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten,
+
+f) Leistungen abrechnen,
+
+g) Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen sowie
+
+h) Serviceleistungen erläutern und bewerten.
 
 ### § 11 — Handlungsfeld „Einen Metallblasinstrumentenmacher-Betrieb führen und organisieren“
 
@@ -168,15 +352,65 @@ In den Teilen I und II der Meisterprüfung im Metallblasinstrumentenmacher-Handw
 
 (2) Das Handlungsfeld „Einen Metallblasinstrumentenmacher-Betrieb führen und organisieren“ besteht aus folgenden Qualifikationen:
 
-1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen, hierzu zählen insbesondere: a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)betriebliche Kostenstrukturen überprüfen,c)betriebliche Kennzahlen ermitteln und vergleichen,d)Maßnahmen zur Effizienzsteigerung ableiten unde)Stundenverrechnungssätze und Maschinenstundensätze berechnen, betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, betriebliche Kostenstrukturen überprüfen, betriebliche Kennzahlen ermitteln und vergleichen, Maßnahmen zur Effizienzsteigerung ableiten und Stundenverrechnungssätze und Maschinenstundensätze berechnen,
+1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen, hierzu zählen insbesondere:
 
-2. Marketingmaßnahmen zur Kundengewinnung und -pflege erarbeiten, hierzu zählen insbesondere: a)Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,b)Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und -pflege entwickeln,c)Informationen über Produkte und über das Leistungsspektrum des Betriebs zusammenstellen, strukturieren und veröffentlichen,d)informations- und kommunikationsgestützte Vertriebswege ermitteln und bewerten sowiee)Präsenz in Fachpublikationen planen, Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen, Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und -pflege entwickeln, Informationen über Produkte und über das Leistungsspektrum des Betriebs zusammenstellen, strukturieren und veröffentlichen, informations- und kommunikationsgestützte Vertriebswege ermitteln und bewerten sowie Präsenz in Fachpublikationen planen,
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
 
-3. betriebliches Qualitätsmanagement entwickeln, hierzu zählen insbesondere: a)Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,b)Qualitätsmanagementsysteme unterscheiden und beurteilen,c)Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen sowie aufgetretener Probleme und deren Lösungen bei der Leistungserbringung,d)Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten sowiee)Maßnahmen zur Rückverfolgbarkeit von eingesetzten Produkten und Materialien erläutern, insbesondere bei Exporten und Reklamationen, Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen, Qualitätsmanagementsysteme unterscheiden und beurteilen, Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen sowie aufgetretener Probleme und deren Lösungen bei der Leistungserbringung, Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten sowie Maßnahmen zur Rückverfolgbarkeit von eingesetzten Produkten und Materialien erläutern, insbesondere bei Exporten und Reklamationen,
+b) betriebliche Kostenstrukturen überprüfen,
 
-4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen, hierzu zählen insbesondere: a)Einsatz von Personal disponieren,b)Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,c)Methoden zur Anleitung von Personal erläutern,d)Qualifikationsbedarfe ermitteln unde)Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Metallblasinstrumentenmacher-Handwerk, planen und Einsatz von Personal disponieren, Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren, Methoden zur Anleitung von Personal erläutern, Qualifikationsbedarfe ermitteln und Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Metallblasinstrumentenmacher-Handwerk, planen und
+c) betriebliche Kennzahlen ermitteln und vergleichen,
 
-5. Betriebs- und Lagerausstattung sowie Abläufe planen, hierzu zählen insbesondere: a)Durchführung einer Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten,b)Ausstattung der Geschäftsräume, des Lagers und der Werkstatt, insbesondere unter Berücksichtigung der Vorschriften der Unfallverhütung, des Arbeitsschutzes, der Gefahrgutlagerung, der Ressourceneffizienz sowie des Umweltschutzes planen und begründen,c)Maßnahmen, insbesondere zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrgutlagerung und zur Ressourceneffizienz sowie zum Umweltschutz, planen und begründen,d)Instandhaltung und Ersatz von Werkzeugen, Maschinen und Vorrichtungen planen sowiee)Betriebsabläufe planen und verbessern, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material sowie Werkzeugen, Maschinen und Vorrichtungen. Durchführung einer Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten, Ausstattung der Geschäftsräume, des Lagers und der Werkstatt, insbesondere unter Berücksichtigung der Vorschriften der Unfallverhütung, des Arbeitsschutzes, der Gefahrgutlagerung, der Ressourceneffizienz sowie des Umweltschutzes planen und begründen, Maßnahmen, insbesondere zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrgutlagerung und zur Ressourceneffizienz sowie zum Umweltschutz, planen und begründen, Instandhaltung und Ersatz von Werkzeugen, Maschinen und Vorrichtungen planen sowie Betriebsabläufe planen und verbessern, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material sowie Werkzeugen, Maschinen und Vorrichtungen.
+d) Maßnahmen zur Effizienzsteigerung ableiten und
+
+e) Stundenverrechnungssätze und Maschinenstundensätze berechnen,
+
+2. Marketingmaßnahmen zur Kundengewinnung und -pflege erarbeiten, hierzu zählen insbesondere:
+
+a) Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,
+
+b) Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und -pflege entwickeln,
+
+c) Informationen über Produkte und über das Leistungsspektrum des Betriebs zusammenstellen, strukturieren und veröffentlichen,
+
+d) informations- und kommunikationsgestützte Vertriebswege ermitteln und bewerten sowie
+
+e) Präsenz in Fachpublikationen planen,
+
+3. betriebliches Qualitätsmanagement entwickeln, hierzu zählen insbesondere:
+
+a) Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,
+
+b) Qualitätsmanagementsysteme unterscheiden und beurteilen,
+
+c) Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen sowie aufgetretener Probleme und deren Lösungen bei der Leistungserbringung,
+
+d) Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten sowie
+
+e) Maßnahmen zur Rückverfolgbarkeit von eingesetzten Produkten und Materialien erläutern, insbesondere bei Exporten und Reklamationen,
+
+4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen, hierzu zählen insbesondere:
+
+a) Einsatz von Personal disponieren,
+
+b) Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,
+
+c) Methoden zur Anleitung von Personal erläutern,
+
+d) Qualifikationsbedarfe ermitteln und
+
+e) Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Metallblasinstrumentenmacher-Handwerk, planen und
+
+5. Betriebs- und Lagerausstattung sowie Abläufe planen, hierzu zählen insbesondere:
+
+a) Durchführung einer Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten,
+
+b) Ausstattung der Geschäftsräume, des Lagers und der Werkstatt, insbesondere unter Berücksichtigung der Vorschriften der Unfallverhütung, des Arbeitsschutzes, der Gefahrgutlagerung, der Ressourceneffizienz sowie des Umweltschutzes planen und begründen,
+
+c) Maßnahmen, insbesondere zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrgutlagerung und zur Ressourceneffizienz sowie zum Umweltschutz, planen und begründen,
+
+d) Instandhaltung und Ersatz von Werkzeugen, Maschinen und Vorrichtungen planen sowie
+
+e) Betriebsabläufe planen und verbessern, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material sowie Werkzeugen, Maschinen und Vorrichtungen.
 
 ### § 12 — Gewichtung; Bestehen der Prüfung in Teil II
 

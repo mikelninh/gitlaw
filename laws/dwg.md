@@ -2,11 +2,30 @@
 
 **Abkürzung:** DWG
 **Ausfertigungsdatum:** 1997-12-16
-**Stand:** Neugefasst durch Bek. v. 11.1.2005 I 90
+**Stand:** zuletzt geändert durch Art. 15 G v. 6.5.2024 I Nr. 149
+**Hinweis:** Neugefasst durch Bek. v. 11.1.2005 I 90
 
 ---
 
 ### Inhaltsübersicht
+
+| Abschnitt 1: | Grundlagen der Anstalt |  |
+| --- | --- | --- |
+| Unterabschnitt 1: | Allgemeine Vorschriften | §§ 1 - 3 |
+| Unterabschnitt 2: | Gestaltung der Sendungen | §§ 4 - 7a |
+| Unterabschnitt 3: | Erfüllung der Aufgaben | §§ 8 - 15 |
+| Unterabschnitt 4: | Rechte Dritter | §§ 16 - 21 |
+| Unterabschnitt 5: | Verantwortung für Sendungen | §§ 22 - 23 |
+| Abschnitt 2: | Struktur der Anstalt |  |
+| Unterabschnitt 1: | Allgemeine Vorschriften | §§ 24 - 30 |
+| Unterabschnitt 2: | Rundfunkrat | §§ 31 - 35 |
+| Unterabschnitt 3: | Verwaltungsrat | §§ 36 - 39 |
+| Unterabschnitt 4: | Intendant | §§ 40 - 43 |
+| Abschnitt 3: | Finanzierung der Anstalt |  |
+| Unterabschnitt 1: | Finanzwesen | §§ 44 - 57 |
+| Unterabschnitt 2: | Vermögen, Beteiligungen, Baumaßnahmen | §§ 58 - 60 |
+| Abschnitt 4: | Aufsicht | §§ 61 - 62 |
+| Abschnitt 5: | Datenschutz | §§ 63 - 66 |
 
 ## Unterabschnitt 1: Allgemeine Vorschriften
 
@@ -95,6 +114,8 @@ Die Angebote der Deutschen Welle sollen Deutschland als europäisch gewachsene K
 6. in die Liste nach § 18 des Jugendschutzgesetzes aufgenommen sind oder mit einem in diese Liste aufgenommenen Werk ganz oder im Wesentlichen inhaltsgleich sind,
 
 7. offensichtlich geeignet sind, die Entwicklung von Kindern und Jugendlichen oder ihre Erziehung zu einer eigenverantwortlichen und gemeinschaftsfähigen Persönlichkeit unter Berücksichtigung der besonderen Wirkungsform des Verbreitungsmediums schwer zu gefährden.
+
+Im Fall der Nummer 2 gilt § 131 Abs. 2 des Strafgesetzbuches entsprechend. Im Fall der Nummer 3 gilt § 86 Absatz 4 des Strafgesetzbuches entsprechend.
 
 (2) Nach Aufnahme des Angebotes in die Liste nach § 18 des Jugendschutzgesetzes wirken die Verbote nach Absatz 1 auch nach wesentlichen inhaltlichen Veränderungen bis zu einer Entscheidung durch die Bundesprüfstelle für jugendgefährdende Medien.
 
@@ -376,6 +397,8 @@ Den Evangelischen Kirchen, der Katholischen Kirche und der Jüdischen Gemeinde s
 
 4. einer öffentlich-rechtlichen Anstalt, der die Zulassung von und die Aufsicht über Rundfunkveranstalter des privaten Rechts obliegt,
 
+sein. Satz 2 gilt nicht für von der Deutschen Welle entsandte Mitglieder von Aufsichtsorganen oder Gremien eines Unternehmens, an dem die Deutsche Welle beteiligt ist.
+
 (3) Die Mitglieder der Gremien dürfen weder auf Grund eines Dienst- oder Arbeitsvertrages noch als freie Mitarbeiter oder sonstwie gegen Entgelt für die Deutsche Welle oder eine der in Absatz 2 Satz 2 genannten Anstalten, Zusammenschlüsse von Anstalten, Gesellschaften oder Firmen tätig sein, es sei denn, es handelt sich um eine gelegentliche, nicht ständige Vortragstätigkeit.
 
 (4) Die von den gesellschaftlichen Gruppen und Organisationen benannten Mitglieder des Rundfunkrates sowie die vom Rundfunkrat aus diesen Gruppen und Organisationen gewählten Mitglieder des Verwaltungsrates dürfen nicht Mitglied des Europäischen Parlaments, einer gesetzgebenden Körperschaft des Bundes oder eines Landes oder Mitglied der Bundesregierung oder einer Landesregierung sein.
@@ -572,6 +595,8 @@ Die Mitglieder der Gremien haben Anspruch auf Aufwandsentschädigung sowie Reise
 
 8. Ernennung und Amtsenthebung des Beauftragten für den Datenschutz der Deutschen Welle.
 
+Der Betrag nach Satz 1 Nr. 5 kann durch die Satzung entsprechend der wirtschaftlichen Entwicklung angepasst werden.
+
 (4) Der Intendant ist verpflichtet, den Verwaltungsrat vor dem Abschluss von Verträgen über die Herstellung und Lieferung von Programmteilen zu unterrichten, soweit der Geschäftswert den in Absatz 3 Satz 1 Nr. 5 genannten Betrag im Einzelfall überschreitet.
 
 (5) Der Verwaltungsrat ist vor Abberufung des Intendanten durch den Rundfunkrat anzuhören.
@@ -744,6 +769,8 @@ Die Deutsche Welle erstellt für jedes Wirtschaftsjahr einen Jahresabschluss. De
 
 5. dem Geschäftsbericht zur Erläuterung der Vorgänge von besonderer Bedeutung.
 
+Hierfür sind die für große Kapitalgesellschaften im Sinne des § 267 des Handelsgesetzbuchs geltenden Vorschriften entsprechend anzuwenden, soweit sich nicht aus diesem Gesetz, der Finanzordnung der Deutschen Welle oder den Besonderheiten der Deutschen Welle als Rundfunkanstalt des Bundesrechts anderes ergibt. Die Deutsche Welle leitet den festgestellten Jahresabschluss und den Geschäftsbericht unverzüglich der Bundesregierung und dem Bundesrechnungshof zu.
+
 ### § 56 — Prüfungen
 
 (1) Der Bundesrechnungshof prüft die Haushalts- und Wirtschaftsführung der Deutschen Welle gemäß § 111 der Bundeshaushaltsordnung. § 44 Abs. 1 Satz 3 der Bundeshaushaltsordnung bleibt hiervon unberührt.
@@ -861,6 +888,8 @@ Die Deutsche Welle unterliegt keiner staatlichen Fachaufsicht.
 1. eine schwere Verfehlung begangen hat oder
 
 2. die Voraussetzungen für die Wahrnehmung seiner Aufgaben nicht mehr erfüllt.
+
+Die Amtsenthebung erfolgt durch Beschluss des Rundfunkrats auf Vorschlag des Verwaltungsrats; der Beauftragte für den Datenschutz der Deutschen Welle ist vor der Entscheidung über die Amtsenthebung zu hören.
 
 (8) Die Deutsche Welle stellt dem Beauftragten für den Datenschutz der Deutschen Welle die Ausstattung zur Verfügung, die für die Erfüllung seiner Aufgaben und für die Ausübung seiner Befugnisse notwendig ist. Die Deutsche Welle weist die erforderlichen Mittel jährlich, öffentlich und gesondert im Wirtschaftsplan aus und weist sie dem Beauftragten für den Datenschutz der Deutschen Welle im Haushaltsvollzug zu. Der Beauftragte für den Datenschutz der Deutschen Welle unterliegt der Finanzkontrolle durch den Verwaltungsrat nur, soweit seine völlige Unabhängigkeit bei der Ausübung seines Amtes dadurch nicht beeinträchtigt wird. Der Beauftragte für den Datenschutz der Deutschen Welle ist in der Wahl seiner Mitarbeiter frei. Diese unterstehen allein der Leitung des Beauftragten für den Datenschutz der Deutschen Welle.
 

@@ -1,5 +1,4 @@
-# Gesetz zur Gleichstellung mit Zusatzversorgungssystemen des
-Beitrittsgebiets
+# Gesetz zur Gleichstellung mit Zusatzversorgungssystemen des Beitrittsgebiets
 
 **Abkürzung:** ZVsG
 **Ausfertigungsdatum:** 1993-06-24
@@ -62,6 +61,8 @@ Auf die nach diesem Gesetz gleichgestellten Ansprüche und Anwartschaften sind d
 2. Rente der Sozialpflichtversicherung, freiwilliger Zusatzrentenversicherung und Leistungen nach dem Pensionsstatut oder
 
 3. Rente der Sozialpflichtversicherung, Leistungen aus einem Zusatz- oder Sonderversorgungssystem und Leistungen nach dem Pensionsstatut
+
+übersteigt. § 14 Abs. 2 des Anspruchs- und Anwartschaftsüberführungsgesetzes ist entsprechend anzuwenden.
 
 (5) Unterschreitet der Monatsbetrag der neu berechneten Rente den jeweiligen Monatsbetrag nach Absatz 4 Satz 2, werden überzahlte Beträge nicht zurückgefordert. Ein Erhöhungsbetrag, der sich aus Rentenanpassungen ergibt, wird solange nicht ausgezahlt, bis die neu berechnete Rente den nach Satz 1 jeweils maßgebenden Monatsbetrag erreicht.
 

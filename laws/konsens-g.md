@@ -123,11 +123,43 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 (5) Die Steuerungsgruppe Informationstechnik hat die Aufgabe, die Strategie und die Architektur im Gesamtvorhaben KONSENS festzulegen und zu steuern.
 
-1. Dazu entscheidet sie insbesondere über: a)die grundsätzlichen Festlegungen der Architektur, der IT-Verfahren und der Software,b)die grundsätzlichen Festlegungen der Hardware, der IT-Infrastruktur und der IT-Standards, soweit sie für den einheitlichen Betrieb technisch oder wirtschaftlich notwendig sind,c)die Festlegung des Gesamtprojektauftrags über die Entwicklung und den Einsatz der IT-Verfahren und der Software zur Umsetzung des genehmigten Vorhabensplans einschließlich der Aufgabenbeschreibungen und Fertigstellungstermine sowie der Besetzung der Gesamtleitung,d)die Festlegung der Projektaufträge der Einzelprojekte zur Umsetzung des genehmigten Vorhabensplans einschließlich der Aufgabenbeschreibungen und Fertigstellungstermine sowie der Besetzung der Projektleitung,e)die Zuweisung von Aufgaben an ein Auftrag nehmendes Land oder an mehrere Auftrag nehmende Länder,f)die Sourcingstrategie,g)die Einführung eines Qualitätsmanagement-Systems (einschließlich des Vorgehensmodells),h)die von den Auftrag nehmenden Ländern vorgelegten Lastenhefte,i)die Regelungen für die Freigabe und die Pflege und Wartung der Software,j)die Beschaffung von Standardsoftware undk)die Anerkennung einer beantragten unabweisbaren Besonderheit nach § 4 Absatz 3, die bei der einheitlichen Entwicklung zu berücksichtigen ist. die grundsätzlichen Festlegungen der Architektur, der IT-Verfahren und der Software, die grundsätzlichen Festlegungen der Hardware, der IT-Infrastruktur und der IT-Standards, soweit sie für den einheitlichen Betrieb technisch oder wirtschaftlich notwendig sind, die Festlegung des Gesamtprojektauftrags über die Entwicklung und den Einsatz der IT-Verfahren und der Software zur Umsetzung des genehmigten Vorhabensplans einschließlich der Aufgabenbeschreibungen und Fertigstellungstermine sowie der Besetzung der Gesamtleitung, die Festlegung der Projektaufträge der Einzelprojekte zur Umsetzung des genehmigten Vorhabensplans einschließlich der Aufgabenbeschreibungen und Fertigstellungstermine sowie der Besetzung der Projektleitung, die Zuweisung von Aufgaben an ein Auftrag nehmendes Land oder an mehrere Auftrag nehmende Länder, die Sourcingstrategie, die Einführung eines Qualitätsmanagement-Systems (einschließlich des Vorgehensmodells), die von den Auftrag nehmenden Ländern vorgelegten Lastenhefte, die Regelungen für die Freigabe und die Pflege und Wartung der Software, die Beschaffung von Standardsoftware und die Anerkennung einer beantragten unabweisbaren Besonderheit nach § 4 Absatz 3, die bei der einheitlichen Entwicklung zu berücksichtigen ist.
+1. Dazu entscheidet sie insbesondere über:
 
-2. Dazu wacht sie über: a)die Steuerung und Durchführung des Gesamtprojekts durch die Gesamtleitung undb)die Steuerung und Durchführung des Gesamtvorhabens KONSENS (Planung, Beschaffung, Entwicklung, Einsatz, Pflege, Wartung und Betrieb der IT-Verfahren und Software sowie Betrieb der zentralen Produktions- und Servicestellen). die Steuerung und Durchführung des Gesamtprojekts durch die Gesamtleitung und die Steuerung und Durchführung des Gesamtvorhabens KONSENS (Planung, Beschaffung, Entwicklung, Einsatz, Pflege, Wartung und Betrieb der IT-Verfahren und Software sowie Betrieb der zentralen Produktions- und Servicestellen).
+a) die grundsätzlichen Festlegungen der Architektur, der IT-Verfahren und der Software,
 
-3. Dazu berät und entscheidet sie über die Vorlage an das Auftraggeber-Gremium a)des Vorhabensplans für das nächste und die folgenden vier Jahre,b)des Gesamtbudgetplans sowie des Berichts über die Ergebnisse des Finanzcontrollings für das Vorjahr undc)der länderübergreifenden, verbindlichen Release- und Einsatzplanung für das nächste sowie die folgenden vier Jahre. des Vorhabensplans für das nächste und die folgenden vier Jahre, des Gesamtbudgetplans sowie des Berichts über die Ergebnisse des Finanzcontrollings für das Vorjahr und der länderübergreifenden, verbindlichen Release- und Einsatzplanung für das nächste sowie die folgenden vier Jahre.
+b) die grundsätzlichen Festlegungen der Hardware, der IT-Infrastruktur und der IT-Standards, soweit sie für den einheitlichen Betrieb technisch oder wirtschaftlich notwendig sind,
+
+c) die Festlegung des Gesamtprojektauftrags über die Entwicklung und den Einsatz der IT-Verfahren und der Software zur Umsetzung des genehmigten Vorhabensplans einschließlich der Aufgabenbeschreibungen und Fertigstellungstermine sowie der Besetzung der Gesamtleitung,
+
+d) die Festlegung der Projektaufträge der Einzelprojekte zur Umsetzung des genehmigten Vorhabensplans einschließlich der Aufgabenbeschreibungen und Fertigstellungstermine sowie der Besetzung der Projektleitung,
+
+e) die Zuweisung von Aufgaben an ein Auftrag nehmendes Land oder an mehrere Auftrag nehmende Länder,
+
+f) die Sourcingstrategie,
+
+g) die Einführung eines Qualitätsmanagement-Systems (einschließlich des Vorgehensmodells),
+
+h) die von den Auftrag nehmenden Ländern vorgelegten Lastenhefte,
+
+i) die Regelungen für die Freigabe und die Pflege und Wartung der Software,
+
+j) die Beschaffung von Standardsoftware und
+
+k) die Anerkennung einer beantragten unabweisbaren Besonderheit nach § 4 Absatz 3, die bei der einheitlichen Entwicklung zu berücksichtigen ist.
+
+2. Dazu wacht sie über:
+
+a) die Steuerung und Durchführung des Gesamtprojekts durch die Gesamtleitung und
+
+b) die Steuerung und Durchführung des Gesamtvorhabens KONSENS (Planung, Beschaffung, Entwicklung, Einsatz, Pflege, Wartung und Betrieb der IT-Verfahren und Software sowie Betrieb der zentralen Produktions- und Servicestellen).
+
+3. Dazu berät und entscheidet sie über die Vorlage an das Auftraggeber-Gremium
+
+a) des Vorhabensplans für das nächste und die folgenden vier Jahre,
+
+b) des Gesamtbudgetplans sowie des Berichts über die Ergebnisse des Finanzcontrollings für das Vorjahr und
+
+c) der länderübergreifenden, verbindlichen Release- und Einsatzplanung für das nächste sowie die folgenden vier Jahre.
 
 (6) Auf Vorschlag des Bundes entscheidet die Steuerungsgruppe Informationstechnik darüber, ob und inwieweit durch ein Auftrag nehmendes Land oder mehrere Auftrag nehmende Länder arbeitsteilig nach Maßgabe dieses Gesetzes IT-Verfahren oder Software, für die der Bund zuständig ist, entwickelt, gepflegt, gewartet oder betrieben werden.
 
@@ -186,6 +218,8 @@ Die Länder sind verpflichtet, die durch die Auftrag nehmenden Länder entwickel
 2. eine Release- und Einsatzplanung für das nächste sowie die folgenden vier Jahre sowie
 
 3. einen Gesamtbudgetplan und die Planung des Umfangs der Inanspruchnahme externer Unterstützung auf der Basis der beschlossenen Sourcingstrategie
+
+und legt diese Pläne der Steuerungsgruppe Informationstechnik vor.
 
 (5) Die Gesamtleitung hat bei Beratungen und Entscheidungen der Steuerungsgruppe Informationstechnik ein Anhörungs- und Vorschlagsrecht. Vor Entscheidungen über die Besetzung von Projektleitungen stellt die Steuerungsgruppe Informationstechnik Benehmen mit der Gesamtleitung her.
 
@@ -366,6 +400,12 @@ Das Qualitätsmanagement unterstützt die Gesamtleitung bei der Erstellung und P
 2. der Leiter des zuliefernden Projektes oder die Leiter der zuliefernden Projekte und
 
 3. ein Vertreter des Multiprojektmanagements.
+
+Es können außerdem vertreten sein:
+
+1. die Gesamtleitung, sofern sie es für erforderlich hält, und
+
+2. ein Vertreter des Bundesministeriums der Finanzen, sofern es dies für erforderlich hält.
 
 (6) Bei wesentlichen Änderungen in einem Projekt oder im Gesamtprojekt ist eine von der Steuerungsgruppe Informationstechnik zu genehmigende Anpassung des Projektauftrags erforderlich. Wesentlich sind insbesondere Änderungen, die eine Anpassung des Budgets, der Personalressourcen, der Meilensteinplanung oder der fachlichen Anforderungen erforderlich machen.
 

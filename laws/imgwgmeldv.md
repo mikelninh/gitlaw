@@ -44,9 +44,11 @@ Im Sinne dieser Rechtsverordnung sind
 
 1. In einem Anhang zu einem unmittelbar geltenden Rechtsakt der Europäischen Gemeinschaften oder der Europäischen Union, der der Durchführung einer vom Rat der Europäischen Union im Bereich der Gemeinsamen Außen- und Sicherheitspolitik beschlossenen wirtschaftlichen Sanktionsmaßnahme dient, oder
 
-2. in einer im Bundesanzeiger veröffentlichten Allgemeinverfügung des Bundesministeriums für Wirtschaft und Energie nach § 6 Absatz 1 Satz 2 in Verbindung mit § 4 Absatz 1 Nummer 2 und 3 und Absatz 2 Nummer 3 des Außenwirtschaftsgesetzes.1
+2. in einer im Bundesanzeiger veröffentlichten Allgemeinverfügung des Bundesministeriums für Wirtschaft und Energie nach § 6 Absatz 1 Satz 2 in Verbindung mit § 4 Absatz 1 Nummer 2 und 3 und Absatz 2 Nummer 3 des Außenwirtschaftsgesetzes.¹
 
 (4) Die Zentralstelle für Finanztransaktionsuntersuchungen stellt den Verpflichteten eine Liste der nach Absatz 1 Nummer 2 zu berücksichtigenden Staaten in deutscher Übersetzung sowie Informationen zu den nach Absatz 3 zu berücksichtigenden Personen über ihre Internetseite zur Verfügung.
+
+https://www.zoll.de/fiu-international-gelistete-risikostaaten.
 
 ### § 4 — Meldepflichten wegen Auffälligkeiten im Zusammenhang mit den beteiligten Personen oder dem wirtschaftlich Berechtigten
 
@@ -60,11 +62,15 @@ Im Sinne dieser Rechtsverordnung sind
 
 2. ein Treuhandverhältnis anlässlich des Rechtsgeschäfts beendet wird oder werden soll,
 
+und das Treuhandverhältnis keinen offensichtlichen wirtschaftlichen oder sonstigen rechtmäßigen Zweck hat.
+
 (4) Der Verpflichtete hat zu melden, wenn
 
 1. gegen einen an dem Erwerbsvorgang Beteiligten oder einen wirtschaftlich Berechtigten wegen einer rechtswidrigen Tat nach § 261 des Strafgesetzbuches ermittelt wird oder ein Strafverfahren anhängig oder rechtshängig ist oder eine solche Person wegen einer solchen Tat innerhalb der letzten fünf Jahre verurteilt wurde und ein Zusammenhang zwischen der Tat und dem Erwerbsvorgang nicht ausgeschlossen werden kann oder
 
 2. gegen einen an dem Erwerbsvorgang Beteiligten oder einen wirtschaftlich Berechtigten wegen einer rechtswidrigen Tat, bei der es sich um die Vortat einer Geldwäschestraftat nach § 261 des Strafgesetzbuchs handeln könnte, ermittelt wird oder ein Strafverfahren anhängig oder rechtshängig ist oder eine solche Person wegen einer solchen Tat innerhalb der letzten fünf Jahre verurteilt wurde und ein Zusammenhang zwischen dem Tatertrag oder dem Tatprodukt der Tat und dem Erwerbsvorgang nicht ausgeschlossen werden kann.
+
+Die Meldepflicht besteht nicht, wenn sich der an dem Erwerbsvorgang Beteiligte oder der wirtschaftlich Berechtigte im Rahmen des Ermittlungs- oder Strafverfahrens des Verpflichteten als Verteidiger bedient oder bedient hat oder der Verpflichtete an der Verteidigung im Ermittlungs- oder Strafverfahren mitwirkende Person im Sinne von § 203 Absatz 3 des Strafgesetzbuches ist.
 
 (5) Der Verpflichtete hat zu melden, wenn Tatsachen darauf hindeuten, dass der Erwerbsvorgang in einem groben Missverhältnis zu dem legalen Einkommen und Vermögen eines Veräußerers, Erwerbers oder wirtschaftlich Berechtigten steht.
 
@@ -88,13 +94,53 @@ Der Verpflichtete hat zu melden, wenn ein an dem Erwerbsvorgang Beteiligter
 
 (1) Der Verpflichtete hat zu melden, wenn die Gegenleistung
 
-1. vollständig oder teilweise wie folgt erbracht wurde oder erbracht werden soll: a)abweichend von § 16a Absatz 1 des Geldwäschegesetzes mittels Bargeld, Gold, Platin oder Edelsteinen, sofern der durch Bargeld, Gold, Platin oder Edelsteine erbrachte oder zu erbringende Betrag einen Gegenwert von 10 000 Euro überschreitet,b)mittels anderer Barmittel im Sinne des Artikels 2 Absatz 1 Buchstabe a der Verordnung (EU) 2018/1672 des Europäischen Parlaments und des Rates vom 23. Oktober 2018 über die Überwachung von Barmitteln, die in die Union oder aus der Union verbracht werden, und zur Aufhebung der Verordnung (EG) Nr. 1889/2005 (ABl. L 284 vom 12.11.2018, S. 6) oder mittels gleichgestellter Zahlungsmittel im Sinne des § 1 Absatz 4 Satz 4 des Zollverwaltungsgesetzes, sofern der durch diese Barmittel oder gleichgestellte Zahlungsmittel erbrachte oder zu erbringende Betrag einen Gegenwert von 10 000 Euro überschreitet,c)abweichend von § 16a Absatz 1 des Geldwäschegesetzes mittels Kryptowerten im Sinne des Artikels 3 Absatz 1 Nummer 5 der Verordnung (EU) 2023/1114 des Europäischen Parlaments und des Rates vom 31. Mai 2023 über Märkte für Kryptowerte und zur Änderung der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 1095/2010 sowie der Richtlinien 2013/36/EU und (EU) 2019/1937 (ABl. L 150 vom 9.6.2023, S. 40), sofern der durch die Kryptowerte erbrachte oder zu erbringende Betrag einen Gegenwert von 10 000 Euro überschreitet, oderd)über ein Bankkonto in einem Staat im Sinne des § 3 Absatz 1, es sei denn, die Vertragspartei, die das Bankkonto verwendet, ist in diesem Staat ansässig, abweichend von § 16a Absatz 1 des Geldwäschegesetzes mittels Bargeld, Gold, Platin oder Edelsteinen, sofern der durch Bargeld, Gold, Platin oder Edelsteine erbrachte oder zu erbringende Betrag einen Gegenwert von 10 000 Euro überschreitet, mittels anderer Barmittel im Sinne des Artikels 2 Absatz 1 Buchstabe a der Verordnung (EU) 2018/1672 des Europäischen Parlaments und des Rates vom 23. Oktober 2018 über die Überwachung von Barmitteln, die in die Union oder aus der Union verbracht werden, und zur Aufhebung der Verordnung (EG) Nr. 1889/2005 (ABl. L 284 vom 12.11.2018, S. 6) oder mittels gleichgestellter Zahlungsmittel im Sinne des § 1 Absatz 4 Satz 4 des Zollverwaltungsgesetzes, sofern der durch diese Barmittel oder gleichgestellte Zahlungsmittel erbrachte oder zu erbringende Betrag einen Gegenwert von 10 000 Euro überschreitet, abweichend von § 16a Absatz 1 des Geldwäschegesetzes mittels Kryptowerten im Sinne des Artikels 3 Absatz 1 Nummer 5 der Verordnung (EU) 2023/1114 des Europäischen Parlaments und des Rates vom 31. Mai 2023 über Märkte für Kryptowerte und zur Änderung der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 1095/2010 sowie der Richtlinien 2013/36/EU und (EU) 2019/1937 (ABl. L 150 vom 9.6.2023, S. 40), sofern der durch die Kryptowerte erbrachte oder zu erbringende Betrag einen Gegenwert von 10 000 Euro überschreitet, oder über ein Bankkonto in einem Staat im Sinne des § 3 Absatz 1, es sei denn, die Vertragspartei, die das Bankkonto verwendet, ist in diesem Staat ansässig,
+1. vollständig oder teilweise wie folgt erbracht wurde oder erbracht werden soll:
 
-2. um mehr als 25 Prozent von dem tatsächlichen Verkehrswert des Geschäftsgegenstandes abweicht, soweit die Differenz nicht auf einer dem Verpflichteten offengelegten unentgeltlichen Zuwendung beruht, es sei denn, die veräußernde Person a)ist Partei kraft Amtes,b)ist ein verbundenes Unternehmen im Sinne des § 15 des Aktiengesetzes,c)ist ein im Grundbuch eingetragener und abzulösender Gläubiger oder ein abzulösender Gläubiger, dem nach § 10 Absatz 1 Nummer 1, 1a oder 2 des Gesetzes über die Zwangsversteigerung und die Zwangsverwaltung bei einer Zwangsvollstreckung ein Recht auf Befriedigung aus dem Geschäftsgegenstand gewährt werden würde,d)ist eine juristische Person des öffentlichen Rechts odere)unterliegt der Aufsicht der zuständigen Aufsichtsbehörde nach § 50 Nummer 1 oder 2 des Geldwäschegesetzes, ist Partei kraft Amtes, ist ein verbundenes Unternehmen im Sinne des § 15 des Aktiengesetzes, ist ein im Grundbuch eingetragener und abzulösender Gläubiger oder ein abzulösender Gläubiger, dem nach § 10 Absatz 1 Nummer 1, 1a oder 2 des Gesetzes über die Zwangsversteigerung und die Zwangsverwaltung bei einer Zwangsvollstreckung ein Recht auf Befriedigung aus dem Geschäftsgegenstand gewährt werden würde, ist eine juristische Person des öffentlichen Rechts oder unterliegt der Aufsicht der zuständigen Aufsichtsbehörde nach § 50 Nummer 1 oder 2 des Geldwäschegesetzes,
+a) abweichend von § 16a Absatz 1 des Geldwäschegesetzes mittels Bargeld, Gold, Platin oder Edelsteinen, sofern der durch Bargeld, Gold, Platin oder Edelsteine erbrachte oder zu erbringende Betrag einen Gegenwert von 10 000 Euro überschreitet,
 
-3. vollständig oder teilweise bereits vor Abschluss des Rechtsgeschäftes erbracht wurde oder erbracht werden soll, es sei denn, a)der erbrachte oder zu erbringende Betrag beträgt nicht mehr als 20 000 Euro oderb)die veräußernde Person ist eine Person im Sinne der Nummer 2 Buchstabe a bis e, der erbrachte oder zu erbringende Betrag beträgt nicht mehr als 20 000 Euro oder die veräußernde Person ist eine Person im Sinne der Nummer 2 Buchstabe a bis e,
+b) mittels anderer Barmittel im Sinne des Artikels 2 Absatz 1 Buchstabe a der Verordnung (EU) 2018/1672 des Europäischen Parlaments und des Rates vom 23. Oktober 2018 über die Überwachung von Barmitteln, die in die Union oder aus der Union verbracht werden, und zur Aufhebung der Verordnung (EG) Nr. 1889/2005 (ABl. L 284 vom 12.11.2018, S. 6) oder mittels gleichgestellter Zahlungsmittel im Sinne des § 1 Absatz 4 Satz 4 des Zollverwaltungsgesetzes, sofern der durch diese Barmittel oder gleichgestellte Zahlungsmittel erbrachte oder zu erbringende Betrag einen Gegenwert von 10 000 Euro überschreitet,
 
-4. vollständig oder teilweise von einer oder an eine Person erbracht wird oder werden soll, die weder am Erwerbsvorgang Beteiligter noch wirtschaftlich Berechtigter ist, und der erbrachte oder zu erbringende Betrag mehr als 20 000 Euro beträgt, es sei denn, diese Person a)ist Partei kraft Amtes,b)ist Verpflichteter nach § 2 Absatz 1 Nummer 10 oder 12 des Geldwäschegesetzes und die Zahlung erfolgt über ein Anderkonto,c)ist der derzeitige oder frühere Ehepartner oder eingetragene Lebenspartner einer Vertragspartei des Erwerbsvorgangs,d)ist ein Verwandter ersten Grades, dessen Ehepartner oder eingetragener Lebenspartner einer Vertragspartei des Erwerbsvorgangs,e)ist ein Verwandter zweiten Grades, dessen Ehepartner oder eingetragener Lebenspartner einer Vertragspartei des Erwerbsvorgangs,f)ist ein verbundenes Unternehmen im Sinne des § 15 des Aktiengesetzes,g)ist ein im Grundbuch eingetragener und abzulösender Gläubiger oder ein abzulösender Gläubiger, dem nach § 10 Absatz 1 Nummer 1, 1a oder 2 des Gesetzes über die Zwangsversteigerung und die Zwangsverwaltung bei einer Zwangsvollstreckung ein Recht auf Befriedigung aus dem Geschäftsgegenstand gewährt werden würde,h)ist eine juristische Person des öffentlichen Rechts oderi)unterliegt der Aufsicht der zuständigen Aufsichtsbehörde nach § 50 Nummer 1 und 2 des Geldwäschegesetzes, oder ist Partei kraft Amtes, ist Verpflichteter nach § 2 Absatz 1 Nummer 10 oder 12 des Geldwäschegesetzes und die Zahlung erfolgt über ein Anderkonto, ist der derzeitige oder frühere Ehepartner oder eingetragene Lebenspartner einer Vertragspartei des Erwerbsvorgangs, ist ein Verwandter ersten Grades, dessen Ehepartner oder eingetragener Lebenspartner einer Vertragspartei des Erwerbsvorgangs, ist ein Verwandter zweiten Grades, dessen Ehepartner oder eingetragener Lebenspartner einer Vertragspartei des Erwerbsvorgangs, ist ein verbundenes Unternehmen im Sinne des § 15 des Aktiengesetzes, ist ein im Grundbuch eingetragener und abzulösender Gläubiger oder ein abzulösender Gläubiger, dem nach § 10 Absatz 1 Nummer 1, 1a oder 2 des Gesetzes über die Zwangsversteigerung und die Zwangsverwaltung bei einer Zwangsvollstreckung ein Recht auf Befriedigung aus dem Geschäftsgegenstand gewährt werden würde, ist eine juristische Person des öffentlichen Rechts oder unterliegt der Aufsicht der zuständigen Aufsichtsbehörde nach § 50 Nummer 1 und 2 des Geldwäschegesetzes, oder
+c) abweichend von § 16a Absatz 1 des Geldwäschegesetzes mittels Kryptowerten im Sinne des Artikels 3 Absatz 1 Nummer 5 der Verordnung (EU) 2023/1114 des Europäischen Parlaments und des Rates vom 31. Mai 2023 über Märkte für Kryptowerte und zur Änderung der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 1095/2010 sowie der Richtlinien 2013/36/EU und (EU) 2019/1937 (ABl. L 150 vom 9.6.2023, S. 40), sofern der durch die Kryptowerte erbrachte oder zu erbringende Betrag einen Gegenwert von 10 000 Euro überschreitet, oder
+
+d) über ein Bankkonto in einem Staat im Sinne des § 3 Absatz 1, es sei denn, die Vertragspartei, die das Bankkonto verwendet, ist in diesem Staat ansässig,
+
+2. um mehr als 25 Prozent von dem tatsächlichen Verkehrswert des Geschäftsgegenstandes abweicht, soweit die Differenz nicht auf einer dem Verpflichteten offengelegten unentgeltlichen Zuwendung beruht, es sei denn, die veräußernde Person
+
+a) ist Partei kraft Amtes,
+
+b) ist ein verbundenes Unternehmen im Sinne des § 15 des Aktiengesetzes,
+
+c) ist ein im Grundbuch eingetragener und abzulösender Gläubiger oder ein abzulösender Gläubiger, dem nach § 10 Absatz 1 Nummer 1, 1a oder 2 des Gesetzes über die Zwangsversteigerung und die Zwangsverwaltung bei einer Zwangsvollstreckung ein Recht auf Befriedigung aus dem Geschäftsgegenstand gewährt werden würde,
+
+d) ist eine juristische Person des öffentlichen Rechts oder
+
+e) unterliegt der Aufsicht der zuständigen Aufsichtsbehörde nach § 50 Nummer 1 oder 2 des Geldwäschegesetzes,
+
+3. vollständig oder teilweise bereits vor Abschluss des Rechtsgeschäftes erbracht wurde oder erbracht werden soll, es sei denn,
+
+a) der erbrachte oder zu erbringende Betrag beträgt nicht mehr als 20 000 Euro oder
+
+b) die veräußernde Person ist eine Person im Sinne der Nummer 2 Buchstabe a bis e,
+
+4. vollständig oder teilweise von einer oder an eine Person erbracht wird oder werden soll, die weder am Erwerbsvorgang Beteiligter noch wirtschaftlich Berechtigter ist, und der erbrachte oder zu erbringende Betrag mehr als 20 000 Euro beträgt, es sei denn, diese Person
+
+a) ist Partei kraft Amtes,
+
+b) ist Verpflichteter nach § 2 Absatz 1 Nummer 10 oder 12 des Geldwäschegesetzes und die Zahlung erfolgt über ein Anderkonto,
+
+c) ist der derzeitige oder frühere Ehepartner oder eingetragene Lebenspartner einer Vertragspartei des Erwerbsvorgangs,
+
+d) ist ein Verwandter ersten Grades, dessen Ehepartner oder eingetragener Lebenspartner einer Vertragspartei des Erwerbsvorgangs,
+
+e) ist ein Verwandter zweiten Grades, dessen Ehepartner oder eingetragener Lebenspartner einer Vertragspartei des Erwerbsvorgangs,
+
+f) ist ein verbundenes Unternehmen im Sinne des § 15 des Aktiengesetzes,
+
+g) ist ein im Grundbuch eingetragener und abzulösender Gläubiger oder ein abzulösender Gläubiger, dem nach § 10 Absatz 1 Nummer 1, 1a oder 2 des Gesetzes über die Zwangsversteigerung und die Zwangsverwaltung bei einer Zwangsvollstreckung ein Recht auf Befriedigung aus dem Geschäftsgegenstand gewährt werden würde,
+
+h) ist eine juristische Person des öffentlichen Rechts oder
+
+i) unterliegt der Aufsicht der zuständigen Aufsichtsbehörde nach § 50 Nummer 1 und 2 des Geldwäschegesetzes, oder
 
 5. vollständig oder teilweise später als ein Jahr nach Stellung des Antrages auf Eintragung beim Grundbuchamt erbracht werden soll, ohne dass dafür ein nachvollziehbarer Grund besteht.
 
@@ -103,6 +149,14 @@ Der Verpflichtete hat zu melden, wenn ein an dem Erwerbsvorgang Beteiligter
 1. innerhalb von zwei Jahren nach vorangegangenem Erwerb zu einem Preis weiterveräußert wurde oder werden soll, der erheblich von dem vorherigen Preis abweicht, ohne dass dafür ein nachvollziehbarer Grund besteht, oder
 
 2. innerhalb von drei Jahren nach vorangegangenem Erwerb wieder an den vorherigen Eigentümer oder einen vorherigen Anteilsinhaber veräußert wurde oder werden soll, ohne dass dafür ein nachvollziehbarer Grund besteht.
+
+Für die Fristbestimmung nach Satz 1 ist maßgeblich
+
+1. für den Erwerb der Zeitpunkt des dinglichen Rechtserwerbs und
+
+2. für die Veräußerung der Zeitpunkt des Abschlusses des zugrundeliegenden Rechtsgeschäfts.
+
+Erfolgt die Veräußerung vor dem dinglichen Rechtserwerb, so ist für den Erwerb der Zeitpunkt des Abschlusses des vorhergehenden Rechtsgeschäfts maßgeblich.
 
 (3) Der Verpflichtete hat zu melden, wenn die Gegenleistung über ein Anderkonto erbracht werden soll, ohne dass ein berechtigtes Sicherungsinteresse besteht. Satz 1 gilt nicht für Anderkonten des Notars.
 

@@ -16,6 +16,14 @@ Ausgehend davon,
 
 - daß Bonn in Wahrnehmung der Aufgaben als provisorische Bundeshauptstadt Wesentliches zum Aufbau und zur Identifikation des demokratischen, an bundesstaatlichen Prinzipien orientierten Deutschlands geleistet hat,
 
+hat der Deutsche Bundestag
+
+- auf der Grundlage seines Beschlusses vom 20. Juni 1991 zur Vollendung der Einheit Deutschlands sowie seines Beschlusses zum dritten Zwischenbericht der Konzeptkommission des Ältestenrates vom 10. März 1994 und
+
+- in Kenntnis der Entscheidungen der Bundesregierung vom 3. Juni 1992 sowie vom 12. Oktober 1993
+
+das folgende Gesetz beschlossen:
+
 ### § 1 — Zweck des Gesetzes
 
 (1) Zweck des Gesetzes ist es, zur Umsetzung des Beschlusses des Deutschen Bundestages zur Vollendung der Einheit Deutschlands vom 20. Juni 1991 Grundsätze für die Verlagerung der Verfassungsorgane Bundestag und Bundesregierung in die Bundeshauptstadt Berlin zu bestimmen sowie die Wahrnehmung von Regierungstätigkeiten in der Bundeshauptstadt Berlin und in der Bundesstadt Bonn zu sichern und einen Ausgleich für die Region Bonn zu gewährleisten.
@@ -26,7 +34,17 @@ Ausgehend davon,
 
 2. Ansiedlung des Kernbereichs der Regierungsfunktionen in der Bundeshauptstadt Berlin.
 
-3. Erhalt und Förderung politischer Funktionen in der Bundesstadt Bonn in folgenden Politikbereichen:a)Bildung und Wissenschaft, Kultur, Forschung und Technologie, Telekommunikation, b)Umwelt und Gesundheit, c)Ernährung, Landwirtschaft und Forsten, d)Entwicklungspolitik, nationale, internationale und supranationale Einrichtungen, e)Verteidigung. Bildung und Wissenschaft, Kultur, Forschung und Technologie, Telekommunikation, Umwelt und Gesundheit, Ernährung, Landwirtschaft und Forsten, Entwicklungspolitik, nationale, internationale und supranationale Einrichtungen, Verteidigung.
+3. Erhalt und Förderung politischer Funktionen in der Bundesstadt Bonn in folgenden Politikbereichen:
+
+a) Bildung und Wissenschaft, Kultur, Forschung und Technologie, Telekommunikation,
+
+b) Umwelt und Gesundheit,
+
+c) Ernährung, Landwirtschaft und Forsten,
+
+d) Entwicklungspolitik, nationale, internationale und supranationale Einrichtungen,
+
+e) Verteidigung.
 
 4. Gewährleistung der politischen Verantwortung der Bundesregierung gegenüber dem Deutschen Bundestag und dem Bundesrat sowie der Funktionsfähigkeit der Bundesregierung und ihrer Behörden.
 
@@ -113,6 +131,8 @@ Ausgehend davon,
 10. Zentralstelle Postbank,
 
 11. Zentralstelle für Arbeitsvermittlung
+
+betreffen, werden wie folgt geändert: a) - k) ...
 
 (2) Der Bund wird die Zentrale des Eisenbahn-Bundesamtes und die Hauptverwaltung des Bundeseisenbahnvermögens in der Bundesstadt Bonn ansiedeln sowie Teile folgender Bundeseinrichtungen nach Bonn verlagern:
 

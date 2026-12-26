@@ -1,6 +1,4 @@
-# Gesetz zu dem Abkommen vom 11. September 1970 zwischen der Bundesrepublik
-Deutschland und den Vereinigten Staaten von Amerika über die Rentenversicherung
-gewisser Arbeitnehmer der Landstreitkräfte der Vereinigten Staaten von Amerika
+# Gesetz zu dem Abkommen vom 11. September 1970 zwischen der Bundesrepublik Deutschland und den Vereinigten Staaten von Amerika über die Rentenversicherung gewisser Arbeitnehmer der Landstreitkräfte der Vereinigten Staaten von Amerika
 
 **Abkürzung:** RVStreitkrAbkUSAG
 **Ausfertigungsdatum:** 1972-03-03

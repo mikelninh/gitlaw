@@ -2,7 +2,8 @@
 
 **Abkürzung:** BierStDB
 **Ausfertigungsdatum:** 1931-03-28
-**Stand:** Neugefasst durch Bek. v. 29.7.1993 I 1422;
+**Stand:** zuletzt geändert durch Art. 6 V v. 2.6.2021 I 1362
+**Hinweis:** Neugefasst durch Bek. v. 29.7.1993 I 1422;; V aufgeh. mit Ausnahme der Bezeichnung der V, der §§ 3, 8 Satz 2 bis 4, der §§ 16 bis 19, § 20 Abs. 1 Satz 2 u. §§ 21 u. 22 Abs. 1 sowie der Überschr. vor § 16 durch § 28 Satz 1 G 612-6-3 (BierStG 1993) v. 21.12.1992 I 2150, 2158 mWv 1.1.1993
 
 ---
 

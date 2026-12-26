@@ -16,6 +16,20 @@
 
 2. für die Erteilung von Genehmigungen für Anlagen nach § 60 Absatz 3 Satz 1 Nummer 2 und 3 des Wasserhaushaltsgesetzes.
 
+Die §§ 8, 9 und 10 gelten auch für Indirekteinleitungen nach § 58 und § 59 des Wasserhaushaltsgesetzes, die aus Anlagen nach § 3 der Verordnung über genehmigungsbedürftige Anlagen stammen, die entweder
+
+1. nicht nach den Vorschriften des Bundes-Immissionsschutzgesetzes genehmigt worden sind,
+
+2. nicht nach den Vorschriften des Bundes-Immissionsschutzgesetzes überwacht werden oder
+
+3. vor dem 1. März 2010 keiner Indirekteinleitergenehmigung bedurften.
+
+Die §§ 8, 9 und 10 gelten darüber hinaus auch für Indirekteinleitungen nach den §§ 58 und 59 des Wasserhaushaltsgesetzes, die aus Deponien im Sinne von § 3 Absatz 27 des Kreislaufwirtschaftsgesetzes mit einer Aufnahmekapazität von mindestens 10 Tonnen pro Tag oder mit einer Gesamtkapazität von mindestens 25 000 Tonnen, ausgenommen Deponien für Inertabfälle, stammen, sofern
+
+1. die Zulassung der Deponie sich nicht auf die Indirekteinleitung erstreckt oder
+
+2. es vor dem 1. März 2010 keiner Indirekteinleitergenehmigung bedurfte.
+
 (2) Gewässerbenutzungen im Sinne dieser Verordnung sind Gewässerbenutzungen im Sinne von § 9 Absatz 1 Nummer 4 und Absatz 2 Nummer 2 des Wasserhaushaltsgesetzes.
 
 (3) Industrieanlagen im Sinne dieser Verordnung sind Anlagen nach § 60 Absatz 3 Satz 1 Nummer 2 und 3 des Wasserhaushaltsgesetzes sowie Anlagen nach § 3 der Verordnung über genehmigungsbedürftige Anlagen.
@@ -27,6 +41,8 @@
 (1) Ist mit der Errichtung, dem Betrieb oder der wesentlichen Änderung einer Industrieanlage eine Gewässerbenutzung verbunden oder wird die Genehmigung einer Anlage nach § 60 Absatz 3 Satz 1 Nummer 2 oder Nummer 3 des Wasserhaushaltsgesetzes beantragt, so ist das Verfahren zur Erteilung einer Erlaubnis oder einer Genehmigung nach den §§ 3 bis 6 durchzuführen. Ist für die Gewässerbenutzung oder die Errichtung und den Betrieb einer Anlage nach § 60 Absatz 3 Satz 1 Nummer 2 oder Nummer 3 des Wasserhaushaltsgesetzes die Durchführung einer Umweltverträglichkeitsprüfung erforderlich, so ist die Umweltverträglichkeitsprüfung jeweils unselbständiger Bestandteil des Zulassungsverfahrens.
 
 (2) Soweit für ein Vorhaben nach Absatz 1 eine Zulassung nach dem Wasserhaushaltsgesetz sowie nach anderen Gesetzen vorgeschrieben ist, ist eine vollständige Koordinierung der Zulassungsverfahren sowie der Inhalts- und Nebenbestimmungen für das Vorhaben sicherzustellen, um ein hohes Schutzniveau für die Umwelt insgesamt zu gewährleisten. Die für das Zulassungsverfahren nach dieser Verordnung zuständige Behörde hat mit den Behörden, die für die anderweitigen Verfahren zuständig sind, den von ihr beabsichtigten Inhalt der Zulassung frühzeitig zu erörtern und abzustimmen.
+
+> (+++ § 2: Zur Nichtanwendung vgl. § 61f Abs. 1 Satz 5 WHG 2009 +++)
 
 ### § 3 — Antragsunterlagen und Entscheidungsfrist
 
@@ -44,6 +60,8 @@
 
 6. die wichtigsten vom Antragsteller geprüften anderweitigen Lösungsmöglichkeiten in einer Übersicht.
 
+Entsprechende Angaben in einer Umwelterklärung nach Anhang IV der Verordnung (EG) Nr. 1221/2009 des Europäischen Parlaments und des Rates vom 25. November 2009 über die freiwillige Teilnahme von Organisationen an einem Gemeinschaftssystem für Umweltmanagement und Umweltbetriebsprüfung und zur Aufhebung der Verordnung (EG) Nr. 761/2001 sowie der Beschlüsse der Kommission 2001/681/EG und 2006/193/EG (ABl. L 342 vom 22.12.2009, S. 1) können in den Antrag aufgenommen oder diesem beigefügt werden. Bei den Beschreibungen nach Satz 1 kann auf solche Angaben verzichtet werden, die für die beantragte Erlaubnis oder Genehmigung offensichtlich ohne Belang sind. Dem Antrag auf Erteilung der Erlaubnis oder Genehmigung ist eine nichttechnische Zusammenfassung der in Satz 1 genannten Angaben beizufügen, die auch Hinweise auf solche Angaben enthält, auf die nach Satz 3 verzichtet werden kann.
+
 (2) Der Antrag auf die Genehmigung einer Anlage nach § 60 Absatz 3 Satz 1 Nummer 2 oder Nummer 3 des Wasserhaushaltsgesetzes hat zudem folgende Angaben zu enthalten:
 
 1. die Beschreibung der Anlage sowie Art und Umfang ihrer Tätigkeit,
@@ -56,9 +74,13 @@
 
 5. die Maßnahmen zur Vermeidung, Vorbereitung, Wiederverwendung, zum Recycling und zur Verwertung der von der Anlage erzeugten Abfälle.
 
+§ 13 sowie § 25 Absatz 2 der Verordnung über das Genehmigungsverfahren gelten entsprechend.
+
 (3) Unterlagen, die Geschäfts- oder Betriebsgeheimnisse enthalten, sind zu kennzeichnen und getrennt vorzulegen. Ihr Inhalt muss, soweit es ohne Preisgabe des Geheimnisses geschehen kann, in den öffentlich auszulegenden Unterlagen so ausführlich vom Antragsteller dargestellt sein, dass es Dritten möglich ist zu beurteilen, ob und in welchem Umfang sie von den Auswirkungen der Gewässerbenutzung oder der Anlage betroffen sind.
 
 (4) Das Zulassungsverfahren setzt einen schriftlichen oder elektronischen Antrag und die Vorlage der in den Absätzen 1 bis 3 genannten Antragsunterlagen voraus. Reichen die Unterlagen für die Prüfung nicht aus, so hat der Antragsteller sie auf Verlangen der zuständigen Behörde innerhalb einer angemessenen Frist zu ergänzen. Erfolgt die Antragstellung elektronisch, kann die zuständige Behörde Mehrfertigungen sowie die Übermittlung der Unterlagen, die dem Antrag beizufügen sind, auch in schriftlicher Form verlangen. Über den Antrag auf Erteilung einer Erlaubnis oder Genehmigung ist nach Eingang des Antrags und der nach den Sätzen 1 und 2 einzureichenden Unterlagen innerhalb einer Frist von sieben Monaten zu entscheiden. Die zuständige Behörde kann die Frist verlängern, wenn dies wegen der Schwierigkeit der Prüfung oder aus Gründen, die dem Antragsteller zuzurechnen sind, erforderlich ist. Die Fristverlängerung soll gegenüber dem Antragsteller begründet werden.
+
+> (+++ § 3 Abs. 1 bis 3 und Abs. 4 Satz 1 bis 3: zur Nichtanwendung vgl. § 61f Abs. 1 Satz 5 WHG 2009 +++)
 
 ### § 4 — Öffentlichkeitsbeteiligung und Zugang zu Informationen
 
@@ -86,9 +108,11 @@
 
 8. die Ergebnisse der entsprechend den Inhalts- und Nebenbestimmungen erforderlichen Überwachung der Gewässerbenutzungen oder der Anlage nach § 60 Absatz 3 Satz 1 Nummer 2 oder Nummer 3 des Wasserhaushaltsgesetzes, die bei der zuständigen Behörde vorliegen.
 
+Der Erlaubnisbescheid oder der Genehmigungsbescheid, die Bezeichnung des für die Gewässerbenutzung oder für die Anlage nach § 60 Absatz 3 Satz 1 Nummer 2 oder Nummer 3 des Wasserhaushaltsgesetzes maßgeblichen BVT-Merkblatts sowie die Informationen nach Satz 3 Nummer 7 sind im Internet öffentlich bekannt zu machen. Von der Veröffentlichungspflicht ausgenommen sind die dem Antrag beigefügten Unterlagen. Sofern die Bescheide Geschäfts- oder Betriebsgeheimnisse enthalten, sind die entsprechenden Stellen unkenntlich zu machen.
+
 (3) Für die Beteiligung anderer Behörden gilt § 11 der Verordnung über das Genehmigungsverfahren entsprechend.
 
-> (+++ § 4: Zur Geltung vgl. § 5 Abs. 1 Nr. 1 bis 3 LNGG +++)
+> (+++ § 4: Zur Geltung vgl. § 5 Abs. 1 Nr. 1 bis 3 LNGG +++) (+++ § 4 Abs. 1 u. 3: Zur Nichtanwendung vgl. § 61f Abs. 1 Satz 5 WHG 2009 +++) (+++ § 4 Abs. 2: Zur Anwendung vgl. § 61f Abs. 1 Satz 6 WHG 2009 +++)
 
 ### § 5 — Grenzüberschreitende Beteiligung von Behörden und Öffentlichkeit
 
@@ -104,6 +128,8 @@
 
 3. gegebenenfalls auf den Ausschluss privatrechtlicher Abwehransprüche nach § 16 Absatz 1 Satz 1 des Wasserhaushaltsgesetzes hingewiesen wird.
 
+Die in dem anderen Staat ansässigen Personen sind Inländern gleichgestellt.
+
 (4) Die unterrichtende Behörde kann, sofern in Bezug auf den anderen Staat die Voraussetzungen der Grundsätze von Gegenseitigkeit und Gleichwertigkeit erfüllt sind, verlangen, dass ihr der Träger des Vorhabens Folgendes zur Verfügung stellt:
 
 1. eine Übersetzung der Kurzbeschreibung entsprechend § 4 Absatz 3 Satz 1 der Verordnung über das Genehmigungsverfahren und
@@ -115,6 +141,8 @@
 (6) Die für die Entscheidung über Anträge für Erlaubnisse oder Genehmigungen oder über Anpassungsmaßnahmen zuständige Behörde berücksichtigt die Ergebnisse der grenzüberschreitenden Behörden- und Öffentlichkeitsbeteiligung bei ihrer Entscheidung.
 
 (7) Zulassungen und Anpassungen von Zulassungen von Behörden anderer Staaten sind der Öffentlichkeit nach Landesrecht zugänglich zu machen.
+
+> (+++ § 5: Zur Nichtanwendung vgl. § 61f Abs. 1 Satz 5 WHG 2009 +++)
 
 ### § 6 — Notwendige Vorgaben in der Erlaubnis und der Genehmigung
 
@@ -128,15 +156,31 @@ Die Erlaubnis für Gewässerbenutzungen, die zu einer Industrieanlage gehören, 
 
 4. bei der Genehmigung von Anlagen nach § 60 Absatz 3 Satz 1 Nummer 2 oder Nummer 3 des Wasserhaushaltsgesetzes Inhalts- und Nebenbestimmungen zur Überwachung und Behandlung der in der Anlage erzeugten Abfälle;
 
-5. folgende Anforderungen an die Überwachung der Emissionen: a)die Messmethodik, die Messhäufigkeit und das Bewertungsverfahren;b)die Vorgabe, dass in den Fällen, in denen ein Wert außerhalb der in den BVT-Schlussfolgerungen genannten Emissionsbandbreiten festgelegt wurde, die Ergebnisse der Emissionsüberwachung für die gleichen Zeiträume und Referenzbedingungen verfügbar sein müssen wie für die Emissionsbandbreiten der BVT-Schlussfolgerungen nach § 54 Absatz 4 des Wasserhaushaltsgesetzes;c)weitere erforderliche Auflagen für die Überprüfung der Einhaltung der Emissionsgrenzwerte; die Messmethodik, die Messhäufigkeit und das Bewertungsverfahren; die Vorgabe, dass in den Fällen, in denen ein Wert außerhalb der in den BVT-Schlussfolgerungen genannten Emissionsbandbreiten festgelegt wurde, die Ergebnisse der Emissionsüberwachung für die gleichen Zeiträume und Referenzbedingungen verfügbar sein müssen wie für die Emissionsbandbreiten der BVT-Schlussfolgerungen nach § 54 Absatz 4 des Wasserhaushaltsgesetzes; weitere erforderliche Auflagen für die Überprüfung der Einhaltung der Emissionsgrenzwerte;
+5. folgende Anforderungen an die Überwachung der Emissionen:
 
-6. Anforderungen an sowie Fristen für a)die regelmäßige Wartung,b)die Überwachung der Maßnahmen zur Vermeidung der Verschmutzung von Boden und Grundwasser durch den Anlagenbetreiber nach Nummer 3 sowiec)die regelmäßige Überwachung von Boden und Grundwasser hinsichtlich der relevanten gefährlichen Stoffe, die wahrscheinlich am Ort der Anlage oder der Gewässerbenutzung vorkommen, unter Berücksichtigung möglicher Boden- und Grundwasserverschmutzungen auf dem Anlagengrundstück; die regelmäßige Wartung, die Überwachung der Maßnahmen zur Vermeidung der Verschmutzung von Boden und Grundwasser durch den Anlagenbetreiber nach Nummer 3 sowie die regelmäßige Überwachung von Boden und Grundwasser hinsichtlich der relevanten gefährlichen Stoffe, die wahrscheinlich am Ort der Anlage oder der Gewässerbenutzung vorkommen, unter Berücksichtigung möglicher Boden- und Grundwasserverschmutzungen auf dem Anlagengrundstück;
+a) die Messmethodik, die Messhäufigkeit und das Bewertungsverfahren;
+
+b) die Vorgabe, dass in den Fällen, in denen ein Wert außerhalb der in den BVT-Schlussfolgerungen genannten Emissionsbandbreiten festgelegt wurde, die Ergebnisse der Emissionsüberwachung für die gleichen Zeiträume und Referenzbedingungen verfügbar sein müssen wie für die Emissionsbandbreiten der BVT-Schlussfolgerungen nach § 54 Absatz 4 des Wasserhaushaltsgesetzes;
+
+c) weitere erforderliche Auflagen für die Überprüfung der Einhaltung der Emissionsgrenzwerte;
+
+6. Anforderungen an sowie Fristen für
+
+a) die regelmäßige Wartung,
+
+b) die Überwachung der Maßnahmen zur Vermeidung der Verschmutzung von Boden und Grundwasser durch den Anlagenbetreiber nach Nummer 3 sowie
+
+c) die regelmäßige Überwachung von Boden und Grundwasser hinsichtlich der relevanten gefährlichen Stoffe, die wahrscheinlich am Ort der Anlage oder der Gewässerbenutzung vorkommen, unter Berücksichtigung möglicher Boden- und Grundwasserverschmutzungen auf dem Anlagengrundstück;
 
 7. bei Anlagen nach § 60 Absatz 3 Satz 1 Nummer 2 und 3 des Wasserhaushaltsgesetzes den Bericht über den Ausgangszustand nach § 4a Absatz 4 der Verordnung über das Genehmigungsverfahren;
 
 8. Maßnahmen im Hinblick auf von den normalen Betriebsbedingungen abweichende Bedingungen wie das An- und Abfahren der Anlage, das unbeabsichtigte Austreten von Stoffen, Störungen, kurzzeitiges Herunterfahren der Anlage sowie die endgültige Stilllegung des Betriebs sowie
 
 9. Vorkehrungen zur weitestgehenden Verminderung der weiträumigen oder grenzüberschreitenden Umweltverschmutzung.
+
+In den Fällen von Nummer 6 Buchstabe c sind die Zeiträume für die Überwachung so festzulegen, dass sie mindestens alle fünf Jahre für das Grundwasser und mindestens alle zehn Jahre für den Boden betragen, es sei denn, diese Überwachung erfolgt anhand einer systematischen Beurteilung gemäß § 9 Absatz 2 des Verschmutzungsrisikos.
+
+> (+++ § 6: Zur Nichtanwendung vgl. § 61f Abs. 1 Satz 5 WHG 2009 +++)
 
 ### § 7 — Besondere Pflichten des Inhabers einer Erlaubnis oder einer Genehmigung
 
@@ -153,6 +197,8 @@ Die Erlaubnis für Gewässerbenutzungen, die zu einer Industrieanlage gehören, 
 1. eine Zusammenfassung der Ergebnisse der Emissionsüberwachung,
 
 2. sonstige Daten, die erforderlich sind, um die Einhaltung der Einleitungs- oder Genehmigungsanforderungen zu prüfen.
+
+Die Pflicht nach Satz 1 besteht nicht, soweit die erforderlichen Angaben der zuständigen Behörde bereits auf Grund anderer Vorschriften vorzulegen sind. Wird in der Abwasserverordnung in ihrer am 28. Februar 2010 geltenden Fassung, einer Rechtsverordnung nach § 23 des Wasserhaushaltsgesetzes oder in einer Inhalts- oder Nebenbestimmung ein Emissionsgrenzwert oberhalb der in den BVT-Schlussfolgerungen genannten Emissionsbandbreiten bestimmt, so hat die Zusammenfassung nach Satz 1 Nummer 1 einen Vergleich mit den in den BVT-Schlussfolgerungen genannten Emissionsbandbreiten zu ermöglichen.
 
 (3) Der Inhaber einer Erlaubnis oder Genehmigung nach § 1 Absatz 1 Satz 1 kann von der zuständigen Behörde verpflichtet werden, diejenigen Daten zu übermitteln, deren Übermittlung nach einem Durchführungsakt nach Artikel 72 Absatz 2 der Richtlinie 2010/75/EU vorgeschrieben ist und die zur Erfüllung der Berichtspflicht nach § 10 erforderlich sind, soweit solche Daten nicht bereits auf Grund anderer Vorschriften bei der zuständigen Behörde vorhanden sind. § 3 Absatz 1 Satz 2 und § 5 Absatz 2 bis 6 des Gesetzes zur Ausführung des Protokolls über Schadstofffreisetzungs- und -verbringungsregister vom 21. Mai 2003 sowie zur Durchführung der Verordnung (EG) Nr. 166/2006 vom 6. Juni 2007 (BGBl. I S. 1002), das durch Artikel 1 des Gesetzes vom 9. Dezember 2020 (BGBl. I S. 2873) geändert worden ist, gelten entsprechend.
 
@@ -192,6 +238,8 @@ Die Erlaubnis für Gewässerbenutzungen, die zu einer Industrieanlage gehören, 
 
 6. soweit erforderlich Bestimmungen für die Zusammenarbeit zwischen verschiedenen Überwachungsbehörden.
 
+Die Überwachungspläne sind von den zuständigen Behörden regelmäßig zu überprüfen und soweit erforderlich zu aktualisieren.
+
 (2) Auf der Grundlage der Überwachungspläne erstellen oder aktualisieren die zuständigen Behörden regelmäßig Überwachungsprogramme, in denen die Zeiträume angegeben sind, in denen Vor-Ort-Besichtigungen stattfinden müssen. In welchem zeitlichen Abstand Anlagen nach § 60 Absatz 3 Satz 1 Nummer 2 und 3 des Wasserhaushaltsgesetzes und Gewässerbenutzungen, die zu einer Industrieanlage gehören, vor Ort besichtigt werden müssen, richtet sich nach einer systematischen Beurteilung der mit der Anlage oder Gewässerbenutzung verbundenen Umweltrisiken, insbesondere anhand der folgenden Kriterien:
 
 1. mögliche und tatsächliche Auswirkungen der betreffenden Anlage oder Gewässerbenutzung auf die menschliche Gesundheit und auf die Umwelt unter Berücksichtigung der Emissionswerte und -typen, der Empfindlichkeit der örtlichen Umgebung und des von der Anlage oder der Gewässerbenutzung ausgehenden Unfallrisikos;
@@ -205,6 +253,8 @@ Die Erlaubnis für Gewässerbenutzungen, die zu einer Industrieanlage gehören, 
 1. ein Jahr bei Gewässerbenutzungen, die zu Industrieanlagen gehören, die der höchsten Risikostufe unterfallen, sowie
 
 2. drei Jahre bei Gewässerbenutzungen, die zu Industrieanlagen gehören, die der niedrigsten Risikostufe unterfallen.
+
+Wurde bei einer Überwachung festgestellt, dass eine Gewässerbenutzung oder eine Anlage nach § 60 Absatz 3 Satz 1 Nummer 2 oder Nummer 3 des Wasserhaushaltsgesetzes in schwerwiegender Weise gegen die Erlaubnis oder Genehmigung verstößt, hat die zuständige Behörde innerhalb von sechs Monaten nach der Feststellung des Verstoßes eine zusätzliche Vor-Ort-Besichtigung durchzuführen.
 
 (4) Die zuständige Behörde führt unbeschadet des Absatzes 2 bei Ereignissen mit erheblichen Umweltauswirkungen, bei Verstößen gegen wasserrechtliche Vorschriften sowie bei Beschwerden wegen ernsthafter Umweltbeeinträchtigungen unverzüglich und, soweit erforderlich, vor der Erteilung, Erneuerung oder Aktualisierung einer Genehmigung oder Erlaubnis eine Überwachung durch.
 
@@ -221,6 +271,8 @@ Die Länder übermitteln dem Bundesministerium für Umwelt, Naturschutz und nukl
 3. Informationen darüber, ob und inwieweit der Stand der Technik oder seine Ausnahmen bei dem Betrieb der Anlagen oder Gewässerbenutzungen angewendet werden,
 
 4. die Berichte nach § 15.
+
+In den Anforderungen nach Satz 1 bestimmt das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit, welche Art von Informationen, in welcher Form und zu welchem Zeitpunkt von den Ländern auf der Grundlage der Festlegung nach Artikel 72 Absatz 2 der Richtlinie 2010/75/EU zu übermitteln sind. § 5 Absatz 1 Satz 2 und Absatz 2 bis 6 des Gesetzes zur Ausführung des Protokolls über Schadstofffreisetzungs- und -verbringungsregister vom 21. Mai 2003 sowie zur Durchführung der Verordnung (EG) Nr. 166/2006 vom 6. Juni 2007 (BGBl. I S. 1002), das durch Artikel 1 des Gesetzes vom 9. Dezember 2020 (BGBl. I S. 2873) geändert worden ist, gilt entsprechend.
 
 ## Abschnitt 3: Sonderregelungen für Abwasser aus Abfallverbrennungsanlagen
 

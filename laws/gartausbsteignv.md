@@ -1,5 +1,4 @@
-# Verordnung über die Eignung der Ausbildungsstätte
-für die Berufsausbildung zum Gärtner/zur Gärtnerin
+# Verordnung über die Eignung der Ausbildungsstätte für die Berufsausbildung zum Gärtner/zur Gärtnerin
 
 **Abkürzung:** GartAusbStEignV
 **Ausfertigungsdatum:** 1997-08-12
@@ -31,8 +30,7 @@ Für die Eignung der Ausbildungsstätte gelten neben den in § 22 Abs. 1 Nr. 2 d
 
 (7) Wenn über das Vermögen des Inhabers ein Konkurs- oder Vergleichsverfahren eröffnet worden ist, ist zu vermuten, daß der Betrieb als Ausbildungsstätte ungeeignet ist.
 
-### § 3 — Fachrichtungsspezifische Mindestanforderungen
-an die Ausbildungsstätte
+### § 3 — Fachrichtungsspezifische Mindestanforderungen an die Ausbildungsstätte
 
 (1) Die Ausbildungsstätte in der Fachrichtung Baumschule muß über ein ausreichend breites Sortiment für verschiedene Verwendungszwecke in regelmäßiger Kulturfolge verfügen sowie Fertigkeiten und Kenntnisse von der Anzucht bis zur verkaufsfertigen Pflanze vermitteln können. Ausreichende Flächen des ganzjährig geschützten Anbaus, Überwinterungsräume, Freiland- und Containerflächen sowie geeignete Einrichtungen für die Aufbereitung und die Vermarktung der Baumschulerzeugnisse müssen vorhanden sein.
 

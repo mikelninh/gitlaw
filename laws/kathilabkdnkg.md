@@ -1,6 +1,4 @@
-# Gesetz zu dem Abkommen vom 16. Mai 1985 zwischen der Bundesrepublik
-Deutschland und dem Königreich Dänemark über die gegenseitige Hilfeleistung bei
-Katastrophen oder schweren Unglücksfällen
+# Gesetz zu dem Abkommen vom 16. Mai 1985 zwischen der Bundesrepublik Deutschland und dem Königreich Dänemark über die gegenseitige Hilfeleistung bei Katastrophen oder schweren Unglücksfällen
 
 **Abkürzung:** KatHiLAbkDNKG
 **Ausfertigungsdatum:** 1988-03-17

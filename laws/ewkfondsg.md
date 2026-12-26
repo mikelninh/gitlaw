@@ -2,7 +2,7 @@
 
 **Abkürzung:** EWKFondsG
 **Ausfertigungsdatum:** 2023-05-11
-**Stand:** Geändert durch Art. 3 G v. 11.5.2023 I Nr. 124, Nr. 183
+**Stand:** Zuletzt geändert durch Art. 5 G v. 13.7.2026 I Nr. 207
 
 ---
 
@@ -26,7 +26,11 @@ Für dieses Gesetz gelten die folgenden Begriffsbestimmungen:
 
 2. Kunststoff: ein Werkstoff bestehend aus einem Polymer nach Artikel 3 Nummer 5 der Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission (ABl. L 396 vom 30.12.2006, S. 1), die zuletzt durch die Verordnung (EU) 2020/507 (ABl. L 110 vom 8.4.2020, S. 1) geändert worden ist, in der jeweils geltenden Fassung, dem möglicherweise Zusatzstoffe oder andere Stoffe zugesetzt wurden und der als Hauptstrukturbestandteil von Endprodukten fungieren kann; ausgenommen sind Werkstoffe aus natürlichen Polymeren, die nicht chemisch modifiziert wurden;
 
-3. Hersteller: jede natürliche oder juristische Person oder rechtsfähige Personengesellschaft, die a)im Geltungsbereich dieses Gesetzes niedergelassen ist und als Produzent, Befüller, Verkäufer oder Importeur unabhängig von der Verkaufsmethode, einschließlich von Fernabsatzverträgen im Sinne des § 312c des Bürgerlichen Gesetzbuchs, gewerbsmäßig Einwegkunststoffprodukte nach Anlage 1 im Geltungsbereich dieses Gesetzes erstmals auf dem Markt bereitstellt oderb)nicht im Geltungsbereich dieses Gesetzes niedergelassen ist und gewerbsmäßig Einwegkunststoffprodukte nach Anlage 1 mittels Fernkommunikationsmitteln im Sinne von § 312c Absatz 2 des Bürgerlichen Gesetzbuchs im Geltungsbereich dieses Gesetzes unmittelbar an private Haushalte oder andere Nutzer verkauft; im Geltungsbereich dieses Gesetzes niedergelassen ist und als Produzent, Befüller, Verkäufer oder Importeur unabhängig von der Verkaufsmethode, einschließlich von Fernabsatzverträgen im Sinne des § 312c des Bürgerlichen Gesetzbuchs, gewerbsmäßig Einwegkunststoffprodukte nach Anlage 1 im Geltungsbereich dieses Gesetzes erstmals auf dem Markt bereitstellt oder nicht im Geltungsbereich dieses Gesetzes niedergelassen ist und gewerbsmäßig Einwegkunststoffprodukte nach Anlage 1 mittels Fernkommunikationsmitteln im Sinne von § 312c Absatz 2 des Bürgerlichen Gesetzbuchs im Geltungsbereich dieses Gesetzes unmittelbar an private Haushalte oder andere Nutzer verkauft;
+3. Hersteller: jede natürliche oder juristische Person oder rechtsfähige Personengesellschaft, die
+
+a) im Geltungsbereich dieses Gesetzes niedergelassen ist und als Produzent, Befüller, Verkäufer oder Importeur unabhängig von der Verkaufsmethode, einschließlich von Fernabsatzverträgen im Sinne des § 312c des Bürgerlichen Gesetzbuchs, gewerbsmäßig Einwegkunststoffprodukte nach Anlage 1 im Geltungsbereich dieses Gesetzes erstmals auf dem Markt bereitstellt oder
+
+b) nicht im Geltungsbereich dieses Gesetzes niedergelassen ist und gewerbsmäßig Einwegkunststoffprodukte nach Anlage 1 mittels Fernkommunikationsmitteln im Sinne von § 312c Absatz 2 des Bürgerlichen Gesetzbuchs im Geltungsbereich dieses Gesetzes unmittelbar an private Haushalte oder andere Nutzer verkauft;
 
 4. Bereitstellung auf dem Markt: jede entgeltliche oder unentgeltliche Abgabe eines Produkts zum Vertrieb, zum Verbrauch oder zur Verwendung auf dem Markt im Geltungsbereich dieses Gesetzes im Rahmen einer Geschäftstätigkeit;
 
@@ -40,7 +44,7 @@ Für dieses Gesetz gelten die folgenden Begriffsbestimmungen:
 
 9. Bevollmächtigter: jede natürliche oder juristische Person oder rechtsfähige Personengesellschaft, die im Geltungsbereich dieses Gesetzes niedergelassen ist und die ein Hersteller, der nicht im Geltungsbereich dieses Gesetzes niedergelassen ist, beauftragt hat, in eigenem Namen Aufgaben wahrzunehmen, um bestimmte Herstellerpflichten nach diesem Gesetz zu erfüllen;
 
-10. Zentrale Stelle: die nach § 24 Absatz 1 des Verpackungsgesetzes vom 5. Juli 2017 (BGBl. I S. 2234), das zuletzt durch Artikel 2 des Gesetzes vom 22. September 2021 (BGBl. I S. 4363) geändert worden ist, in der jeweils geltenden Fassung, eingerichtete Stiftung „Zentrale Stelle Verpackungsregister“;
+10. Zentrale Stelle Verpackungsregister: die nach § 48 des Verpackungsrecht-Durchführungsgesetzes beibehaltene oder neu eingerichtete Stiftung;
 
 11. öffentliches Sammelsystem: öffentlich ist ein Sammelsystem, das an allgemein zugänglichen Orten errichtet ist und von oder im Auftrag von einem öffentlich-rechtlichen Entsorgungsträger oder einer juristischen Person des öffentlichen Rechts betrieben wird;
 
@@ -74,6 +78,8 @@ Für dieses Gesetz gelten die folgenden Begriffsbestimmungen:
 
 3. zum Ausgleich von unverhältnismäßigen Schwankungen des Punktewertes nach § 20 Absatz 1.
 
+Im Falle des Satzes 1 Nummer 3 dürfen von den Einnahmen eines Haushaltsjahres jedoch nicht mehr als 10 Prozent für weitere Haushaltsjahre vorgesehen werden.
+
 ### § 6 — Jahresübersicht
 
 (1) Unbeschadet der §§ 80 bis 85 der Bundeshaushaltsordnung vom 19. August 1969 (BGBl. I S. 1284), die zuletzt durch Artikel 2 des Gesetzes vom 1. Juli 2022 (BGBl. I S. 1030) geändert worden ist, in der jeweils geltenden Fassung, stellt das Umweltbundesamt nach Ende eines jeden Haushaltsjahres in der Jahresübersicht die Summen der Einnahmen und Ausgaben des Einwegkunststofffonds dar.
@@ -90,7 +96,11 @@ Für dieses Gesetz gelten die folgenden Begriffsbestimmungen:
 
 1. Name, Anschrift und Kontaktdaten des Herstellers, insbesondere Postleitzahl und Ort, Straße und Hausnummer, Land, Telefonnummer sowie die europäische oder nationale Steuernummer,
 
-2. im Falle einer Bevollmächtigung nach § 10 Absatz 1: a)Name, Anschrift und Kontaktdaten des Bevollmächtigten nach Nummer 1 sowieb)die schriftliche Beauftragung durch den Hersteller, Name, Anschrift und Kontaktdaten des Bevollmächtigten nach Nummer 1 sowie die schriftliche Beauftragung durch den Hersteller,
+2. im Falle einer Bevollmächtigung nach § 10 Absatz 1:
+
+a) Name, Anschrift und Kontaktdaten des Bevollmächtigten nach Nummer 1 sowie
+
+b) die schriftliche Beauftragung durch den Hersteller,
 
 3. eine vertretungsberechtigte natürliche Person,
 
@@ -101,6 +111,8 @@ Für dieses Gesetz gelten die folgenden Begriffsbestimmungen:
 6. Arten der erstmals auf dem Markt bereitgestellten oder verkauften Einwegkunststoffprodukte nach Anlage 1 und
 
 7. Erklärung, dass sämtliche gemachten Angaben der Wahrheit entsprechen.
+
+Die Angaben nach Satz 1 Nummer 1 bis 4 entfallen, wenn der Hersteller einer Nutzung dieser Daten unter Angabe seiner Registrierungsnummer aus dem Register nach § 6 des Verpackungsrecht-Durchführungsgesetzes zustimmt.
 
 (3) Die Registrierung sowie die Änderungsmitteilungen haben über das vom Umweltbundesamt nach § 8 Absatz 1 zur Verfügung gestellte informationstechnische System zu erfolgen.
 
@@ -120,9 +132,9 @@ Für dieses Gesetz gelten die folgenden Begriffsbestimmungen:
 
 (1) Zur Registrierung der Hersteller nach § 7 richtet das Umweltbundesamt ein informationstechnisches System ein und eröffnet den Zugang für die Hersteller und die Bevollmächtigten auf seiner Internetseite. Das Umweltbundesamt kann nähere Anweisungen zum elektronischen Registrierungsverfahren erteilen sowie für die sonstige Kommunikation mit den Herstellern und den Bevollmächtigten die elektronische Übermittlung, eine bestimmte Verschlüsselung sowie die Eröffnung eines Zugangs für die Übermittlung elektronischer Dokumente bestimmen. Das Umweltbundesamt ist befugt, die in § 7 Absatz 2 genannten Daten abzurufen, zu erheben, zu speichern und zu verwenden. Die Daten sind drei Jahre nach Ablauf des Tages, an dem die Registrierung des Herstellers endet, automatisiert zu löschen.
 
-(2) Soweit die Angaben nach § 7 Absatz 2 Satz 1 Nummer 1 bis 4 bereits durch die Registrierung nach § 9 des Verpackungsgesetzes bei der Zentralen Stelle vorliegen, ist das Umweltbundesamt bei Vorliegen der Zustimmung des Herstellers nach § 7 Absatz 2 Satz 2 verpflichtet und befugt, die dort zur Verfügung stehenden Daten zu erheben, zu speichern und zu verwenden. Dazu stellt die Zentrale Stelle dem Umweltbundesamt diese Daten sowie die notwendigen technischen Informationen zur Art der Datenübermittlung zur Verfügung und dokumentiert die Abrufe. Die Dokumentation darf nur für Zwecke der Datenschutzkontrolle, der Datensicherung oder zur Sicherstellung eines ordnungsgemäßen Betriebs der Datenverarbeitungsanlage verwendet werden. Die Dokumentation ist nach sechs Monaten automatisiert zu löschen.
+(2) Soweit die Angaben nach § 7 Absatz 2 Satz 1 Nummer 1 bis 4 bereits durch die Registrierung nach § 6 des Verpackungsrecht-Durchführungsgesetzes bei der Zentralen Stelle Verpackungsregister vorliegen, ist das Umweltbundesamt bei Vorliegen der Zustimmung des Herstellers nach § 7 Absatz 2 Satz 2 verpflichtet und befugt, die dort zur Verfügung stehenden Daten zu erheben, zu speichern und zu verwenden. Dazu stellt die Zentrale Stelle Verpackungsregister dem Umweltbundesamt diese Daten sowie die notwendigen technischen Informationen zur Art der Datenübermittlung zur Verfügung und dokumentiert die Abrufe. Die Dokumentation darf nur für Zwecke der Datenschutzkontrolle, der Datensicherung oder zur Sicherstellung eines ordnungsgemäßen Betriebs der Datenverarbeitungsanlage verwendet werden. Die Dokumentation ist nach sechs Monaten automatisiert zu löschen.
 
-(3) Das Umweltbundesamt übermittelt der Zentralen Stelle jährlich elektronisch bis zum 31. Januar die Daten aller im vorangegangenen Kalenderjahr registrierten Hersteller mit den Angaben nach § 7 Absatz 2 Satz 1 Nummer 1 bis 6 und § 11 Absatz 1, soweit dies zur Erfüllung der Pflichten nach dem Verpackungsgesetz erforderlich ist. Das Umweltbundesamt und die Zentrale Stelle legen das Format der elektronischen Übermittlung im Einvernehmen fest.
+(3) Das Umweltbundesamt übermittelt der Zentralen Stelle Verpackungsregister jährlich elektronisch bis zum 31. Januar die Daten aller im vorangegangenen Kalenderjahr registrierten Hersteller mit den Angaben nach § 7 Absatz 2 Satz 1 Nummer 1 bis 6 und § 11 Absatz 1, soweit dies zur Erfüllung der Pflichten nach dem Verpackungsrecht-Durchführungsgesetz erforderlich ist. Das Umweltbundesamt und die Zentrale Stelle Verpackungsregister legen das Format der elektronischen Übermittlung im Einvernehmen fest.
 
 (4) Das Umweltbundesamt übermittelt dem Statistischen Bundesamt jährlich elektronisch bis zum 31. Januar die Daten aller im vorangegangenen Kalenderjahr registrierten Hersteller mit den Angaben nach § 7 Absatz 2 Satz 1 Nummer 1 bis 6, soweit dies für die Aufgabenerfüllung des Statistischen Bundesamtes nach § 5a des Umweltstatistikgesetzes erforderlich ist. Das Umweltbundesamt und das Statistische Bundesamt legen das Format der elektronischen Übermittlung im Einvernehmen fest.
 
@@ -150,15 +162,15 @@ Für dieses Gesetz gelten die folgenden Begriffsbestimmungen:
 
 ### § 11 — Jährliche Meldung der Hersteller
 
-(1) Hersteller haben jährlich bis zum 15. Mai dem Umweltbundesamt die von ihnen im vorangegangenen Kalenderjahr erstmals auf dem Markt bereitgestellten oder verkauften Einwegkunststoffprodukte nach Anlage 1 gemäß den Sätzen 2 und 3, aufgeschlüsselt nach jeweiliger Art und Masse, in Kilogramm, zu melden. Die Meldung bedarf der Prüfung und Bestätigung durch einen registrierten Sachverständigen im Sinne von § 3 Absatz 15 des Verpackungsgesetzes oder einen nach § 27 Absatz 2 des Verpackungsgesetzes registrierten Wirtschaftsprüfer, Steuerberater oder vereidigten Buchprüfer. Die Bestätigung ist mit einer qualifizierten elektronischen Signatur gemäß Artikel 3 Nummer 12 der Verordnung (EU) Nr. 910/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG (ABl. L 257 vom 28.8.2014, S. 73) zu versehen und vom Hersteller dem Umweltbundesamt zusammen mit der Meldung und dem Prüfbericht elektronisch zu übermitteln. Im Fall einer Bevollmächtigung nach § 10 Absatz 1 übermittelt das Umweltbundesamt die vom Hersteller getätigten Angaben unverzüglich dem Bevollmächtigten.
+(1) Hersteller haben jährlich bis zum 15. Mai dem Umweltbundesamt die von ihnen im vorangegangenen Kalenderjahr erstmals auf dem Markt bereitgestellten oder verkauften Einwegkunststoffprodukte nach Anlage 1 gemäß den Sätzen 2 und 3, aufgeschlüsselt nach jeweiliger Art und Masse, in Kilogramm, zu melden. Die Meldung bedarf der Prüfung und Bestätigung durch einen registrierten Sachverständigen nach § 3 Absatz 16 des Verpackungsrecht-Durchführungsgesetzes oder einen nach § 56 Absatz 2 des Verpackungsrecht-Durchführungsgesetzes registrierten Wirtschaftsprüfer, Steuerberater oder vereidigten Buchprüfer. Die Bestätigung ist mit einer qualifizierten elektronischen Signatur gemäß Artikel 3 Nummer 12 der Verordnung (EU) Nr. 910/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG (ABl. L 257 vom 28.8.2014, S. 73) zu versehen und vom Hersteller dem Umweltbundesamt zusammen mit der Meldung und dem Prüfbericht elektronisch zu übermitteln. Im Fall einer Bevollmächtigung nach § 10 Absatz 1 übermittelt das Umweltbundesamt die vom Hersteller getätigten Angaben unverzüglich dem Bevollmächtigten.
 
 (2) Das Umweltbundesamt stellt für die Meldung nach Absatz 1 Satz 1, die Bestätigung und die Übermittlung der Meldung und des Prüfberichts nach Absatz 1 Satz 3 sowie die sonstige Kommunikation mit den Herstellern einheitliche elektronische Formulare zur Verfügung und regelt das nähere Verfahren. Das Umweltbundesamt veröffentlicht jährlich auf seiner Internetseite bis zum 31. Dezember Daten über die im Vorjahr insgesamt erstmals auf dem Markt bereitgestellten oder verkauften Einwegkunststoffprodukte nach Anlage 1, aufgeschlüsselt nach jeweiliger Art und Masse.
 
 (3) Bei Vorliegen von Anhaltspunkten für eine Unrichtigkeit oder Unvollständigkeit der Meldung kann das Umweltbundesamt von dem Hersteller die Vorlage weiterer für die Prüfung im Einzelfall erforderlicher Unterlagen verlangen. Werden die Unterlagen nicht eingereicht oder sind die eingereichten Unterlagen nicht geeignet, um die Anhaltspunkte für eine Unrichtigkeit oder Unvollständigkeit zu widerlegen, gilt die Meldung nach Absatz 1 Satz 1 als nicht abgegeben.
 
-(4) Von der Pflicht nach Absatz 1 Satz 2 ist befreit, wer im vorangegangen Kalenderjahr insgesamt weniger als 100 Kilogramm Einwegkunststoffprodukte nach Anlage 1 oder ausschließlich bepfandete Getränkeflaschen nach § 31 des Verpackungsgesetzes erstmals auf dem Markt bereitgestellt oder verkauft hat. Das Umweltbundesamt kann in den Fällen des Satzes 1 jederzeit verlangen, dass eine Prüfung gemäß Absatz 1 Satz 2 durchzuführen und die Bestätigung gemäß Absatz 1 Satz 3 vorzulegen ist.
+(4) Von der Pflicht nach Absatz 1 Satz 2 ist befreit, wer im vorangegangen Kalenderjahr insgesamt weniger als 100 Kilogramm Einwegkunststoffprodukte nach Anlage 1 oder ausschließlich bepfandete Getränkeflaschen nach § 46 des Verpackungsrecht-Durchführungsgesetzes erstmals auf dem Markt bereitgestellt oder verkauft hat. Das Umweltbundesamt kann in den Fällen des Satzes 1 jederzeit verlangen, dass eine Prüfung gemäß Absatz 1 Satz 2 durchzuführen und die Bestätigung gemäß Absatz 1 Satz 3 vorzulegen ist.
 
-(5) Das Umweltbundesamt hat im Einvernehmen mit dem Bundeskartellamt Prüfleitlinien zu entwickeln, die von den registrierten Sachverständigen sowie den registrierten Wirtschaftsprüfern, Steuerberatern und vereidigten Buchprüfern bei Prüfungen im Rahmen dieses Gesetzes zu beachten sind. Verstöße gegen die Prüfleitlinien hat das Umweltbundesamt der Zentralen Stelle unverzüglich mitzuteilen und dabei vorhandene Beweisdokumente beizufügen.
+(5) Das Umweltbundesamt hat im Einvernehmen mit dem Bundeskartellamt Prüfleitlinien zu entwickeln, die von den registrierten Sachverständigen sowie den registrierten Wirtschaftsprüfern, Steuerberatern und vereidigten Buchprüfern bei Prüfungen im Rahmen dieses Gesetzes zu beachten sind. Verstöße gegen die Prüfleitlinien hat das Umweltbundesamt der Zentralen Stelle Verpackungsregister unverzüglich mitzuteilen und dabei vorhandene Beweisdokumente beizufügen.
 
 ## Teil 4: Einwegkunststoffabgabe
 
@@ -276,7 +288,11 @@ Zur Registrierung der Anspruchsberechtigten nach § 15 richtet das Umweltbundesa
 
 (2) Der Gesamtauszahlungsbetrag berechnet sich aus den bis zum 31. August eingegangenen Einnahmen des Einwegkunststofffonds
 
-1. abzüglich von a)im vorangegangenen Kalenderjahr angefallenen Verwaltungskosten,b)vorgesehenen Mitteln nach § 5 Absatz 2 Satz 1 sowie im vorangegangenen Kalenderjahr angefallenen Verwaltungskosten, vorgesehenen Mitteln nach § 5 Absatz 2 Satz 1 sowie
+1. abzüglich von
+
+a) im vorangegangenen Kalenderjahr angefallenen Verwaltungskosten,
+
+b) vorgesehenen Mitteln nach § 5 Absatz 2 Satz 1 sowie
 
 2. gegebenenfalls zuzüglich von Mitteln nach § 5 Absatz 2 Satz 1 Nummer 3.
 
@@ -298,6 +314,8 @@ Das Umweltbundesamt setzt die auszuzahlenden Mittel aus dem Einwegkunststofffond
 
 3. ob eine natürliche oder juristische Person oder rechtsfähige Personengesellschaft Hersteller im Sinne des § 3 Nummer 3 Buchstabe a oder b ist.
 
+Die Feststellung nach Satz 1 Nummer 1 und 2 kann als Allgemeinverfügung erfolgen.
+
 (2) Das Umweltbundesamt kann zu den in Absatz 1 genannten Sachverhalten Verwaltungsvorschriften erlassen.
 
 (3) Das Umweltbundesamt kann nähere Anweisungen für die Kommunikation mit dem Antragsteller, insbesondere die Verwendung bestimmter elektronischer Formulare und Eingabemasken, eine bestimmte Verschlüsselung sowie die Eröffnung eines Zugangs für die Übermittlung elektronischer Dokumente vorschreiben.
@@ -312,7 +330,15 @@ Das Umweltbundesamt setzt die auszuzahlenden Mittel aus dem Einwegkunststofffond
 
 1. das Bundesministerium für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz bei der Überprüfung und Anpassung der Abgabesätze nach § 14 Absatz 3 und des Punktesystems nach § 19 Absatz 4 und
 
-2. das Umweltbundesamt bei a)der Berechnung des Punktewertes nach § 20,b)der Einordnung als Einwegkunststoffprodukt nach § 22 Absatz 1 Satz 1 Nummer 1 und 2 sowiec)der Konzeption der Studien nach Absatz 2 Satz 4. der Berechnung des Punktewertes nach § 20, der Einordnung als Einwegkunststoffprodukt nach § 22 Absatz 1 Satz 1 Nummer 1 und 2 sowie der Konzeption der Studien nach Absatz 2 Satz 4.
+2. das Umweltbundesamt bei
+
+a) der Berechnung des Punktewertes nach § 20,
+
+b) der Einordnung als Einwegkunststoffprodukt nach § 22 Absatz 1 Satz 1 Nummer 1 und 2 sowie
+
+c) der Konzeption der Studien nach Absatz 2 Satz 4.
+
+Das Umweltbundesamt unterstützt die Einwegkunststoffkommission bei der Wahrnehmung ihrer Aufgaben durch eine Geschäftsstelle. Die Geschäftsstelle ist für die Einberufung und Organisation der Sitzungen verantwortlich.
 
 (2) Die Beratung durch die Einwegkunststoffkommission erfolgt in Form von Empfehlungen auf Grundlage vorliegender Daten und wissenschaftlicher Erkenntnisse. Die Empfehlungen werden mit der Mehrheit der abgegebenen Stimmen beschlossen. Einzelheiten hierzu werden in der Geschäftsordnung nach Absatz 4 geregelt. Zur Vorbereitung der Beratungen der Einwegkunststoffkommission nach Absatz 1 Satz 2 Nummer 1 gibt das Umweltbundesamt eine Studie oder mehrere Studien in Auftrag. Entscheidungen in den Verfahren nach Absatz 1 Satz 2 Nummer 1, die von den Empfehlungen der Einwegkunststoffkommission abweichen, sind zu begründen.
 
@@ -336,6 +362,8 @@ Das Umweltbundesamt setzt die auszuzahlenden Mittel aus dem Einwegkunststofffond
 
 6. ein Vertreter der Verbraucherverbände.
 
+Die Tätigkeit der Mitglieder ist ehrenamtlich. Eine Vergütung oder Erstattung von Auslagen wird nicht gewährt.
+
 (2) Die jeweiligen Verbände und sonstigen Interessenvertreter benennen dem Umweltbundesamt die Mitglieder und Stellvertretungen. Dazu fordert das Umweltbundesamt die Verbände und sonstigen Interessenvertreter auf, innerhalb einer Frist eine einvernehmliche Benennung der Mitglieder und Stellvertretungen vorzunehmen. Wird innerhalb dieser Frist keine einvernehmliche Benennung vorgenommen, werden die jeweiligen Mitglieder und Stellvertretungen durch das Umweltbundesamt benannt. Einzelheiten werden in der Geschäftsordnung nach § 23 Absatz 4 Satz 1 geregelt.
 
 ## Teil 9: Schlussbestimmungen
@@ -350,7 +378,13 @@ Das Umweltbundesamt untersteht hinsichtlich der ihm nach diesem Gesetz übertrag
 
 1. entgegen § 7 Absatz 1 Satz 1 sich nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig registrieren lässt,
 
-2. entgegen a)§ 7 Absatz 1 Satz 2 oderb)§ 10 Absatz 2 Satz 5eine Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht, § 7 Absatz 1 Satz 2 oder § 10 Absatz 2 Satz 5
+2. entgegen
+
+a) § 7 Absatz 1 Satz 2 oder
+
+b) § 10 Absatz 2 Satz 5
+
+eine Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
 
 3. entgegen § 9 Absatz 1 ein Einwegkunststoffprodukt erstmals auf dem Markt bereitstellt oder verkauft,
 
@@ -379,6 +413,8 @@ Ist eine Ordnungswidrigkeit nach § 26 Absatz 1 begangen worden, so können Gege
 1. auf die sich die Ordnungswidrigkeit bezieht oder
 
 2. die zu ihrer Begehung oder Vorbereitung gebraucht worden sind oder bestimmt gewesen sind.
+
+§ 23 des Gesetzes über Ordnungswidrigkeiten ist anzuwenden.
 
 ### § 28 — Evaluierung
 
@@ -410,11 +446,25 @@ Die Bundesregierung evaluiert bis zum 31. Dezember 2027 die Wirkung der in diese
 
 > (+++ § 30: Tritt gem. Art. 4 Abs. 4 G v. 15.5.2023 I Nr. 124 mit Ablauf des 31.12.2023 außer Kraft +++)
 
-### Anlage 1 — (zu den §§ 1, 2 Absatz 1, zu § 3 Nummer 3, 5 bis 8 und 12 bis 15, § 7 Absatz 2 Satz 1 Nummer 5 und 6,
+### Anlage 1 — (zu den §§ 1, 2 Absatz 1, zu § 3 Nummer 3, 5 bis 8 und 12 bis 15, § 7 Absatz 2 Satz 1 Nummer 5 und 6, zu den §§ 9, 10 Absatz 4, zu § 11 Absatz 1 Satz 1, Absatz 2 und Absatz 4, zu den §§ 12, 13 Absatz 1 Satz 2 und Absatz 2, zu § 14 Absatz 1 Satz 1, § 22 Absatz 1 Satz 1 Nummer 2, § 28 Satz 2 Nummer 1 und 2) Liste der Einwegkunststoffprodukte
 
-1. Lebensmittelbehälter, das heißt, Behältnisse, wie Boxen mit oder ohne Deckel, für Lebensmittel, die a)dazu bestimmt sind, unmittelbar verzehrt zu werden, entweder vor Ort oder als Mitnahme-Gericht,b)in der Regel aus dem Behältnis heraus verzehrt werden undc)ohne weitere Zubereitung wie Kochen, Sieden oder Erhitzen verzehrt werden können;keine Lebensmittelbehälter in diesem Sinne sind Getränkebehälter, Getränkebecher, Teller sowie Tüten und Folienverpackungen, wie Wrappers, mit Lebensmittelinhalt; dazu bestimmt sind, unmittelbar verzehrt zu werden, entweder vor Ort oder als Mitnahme-Gericht, in der Regel aus dem Behältnis heraus verzehrt werden und ohne weitere Zubereitung wie Kochen, Sieden oder Erhitzen verzehrt werden können;
+(Fundstelle: BGBl. 2023 I Nr. 123, S. 13; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-2. aus flexiblem Material hergestellte Tüten und Folienverpackungen, wie Wrappers, mit Lebensmittelinhalt, der a)dazu bestimmt ist, unmittelbar aus der Tüte oder der Folienpackung heraus verzehrt zu werden undb)keiner weiteren Zubereitung bedarf; dazu bestimmt ist, unmittelbar aus der Tüte oder der Folienpackung heraus verzehrt zu werden und keiner weiteren Zubereitung bedarf;
+1. Lebensmittelbehälter, das heißt, Behältnisse, wie Boxen mit oder ohne Deckel, für Lebensmittel, die
+
+a) dazu bestimmt sind, unmittelbar verzehrt zu werden, entweder vor Ort oder als Mitnahme-Gericht,
+
+b) in der Regel aus dem Behältnis heraus verzehrt werden und
+
+c) ohne weitere Zubereitung wie Kochen, Sieden oder Erhitzen verzehrt werden können;
+
+keine Lebensmittelbehälter in diesem Sinne sind Getränkebehälter, Getränkebecher, Teller sowie Tüten und Folienverpackungen, wie Wrappers, mit Lebensmittelinhalt;
+
+2. aus flexiblem Material hergestellte Tüten und Folienverpackungen, wie Wrappers, mit Lebensmittelinhalt, der
+
+a) dazu bestimmt ist, unmittelbar aus der Tüte oder der Folienpackung heraus verzehrt zu werden und
+
+b) keiner weiteren Zubereitung bedarf;
 
 3. Getränkebehälter mit einem Füllvolumen von bis zu 3 Litern, das heißt, Behältnisse, die zur Aufnahme von Flüssigkeiten verwendet werden, wie bepfandete und nicht bepfandete Getränkeflaschen und Verbundgetränkeverpackungen, einschließlich ihrer Verschlüsse und Deckel; keine Getränkebehälter in diesem Sinne sind Getränkebehälter aus Glas oder Metall mit Verschlüssen, Deckeln, Etiketten, Aufklebern oder Umhüllungen aus Kunststoff;
 
@@ -430,4 +480,22 @@ Die Bundesregierung evaluiert bis zum 31. Dezember 2027 die Wirkung der in diese
 
 9. Feuerwerkskörper im Sinne von § 3 Absatz 1 Nummer 4 des Sprengstoffgesetzes.
 
-### Anlage 2 — (zu den §§ 12, 14 Absatz 1 Satz 1)
+Tabakprodukte sind Tabakerzeugnisse gemäß Artikel 2 der Richtlinie 2014/40/EU des Europäischen Parlaments und des Rates vom 3. April 2014 zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Herstellung, die Aufmachung und den Verkauf von Tabakerzeugnissen und verwandten Erzeugnissen und zur Aufhebung der Richtlinie 2001/37/EG (ABl. L 127 vom 29.4.2014, S. 1).
+
+### Anlage 2 — (zu den §§ 12, 14 Absatz 1 Satz 1) Kostentragung nach Produktart
+
+(Fundstelle: BGBl. 2023 I Nr. 123, S. 14; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| Produktart | Kostenart |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Sammlungskosten | Reinigungskosten | Sensibilisierungskosten | Datenerhebungs- und Übermittlungskosten | Verwaltungskosten |  |
+| Lebensmittelbehälter (Anlage 1 Nummer 1) | X | X | X | X | X |
+| Tüten und Folienverpackungen (Anlage 1 Nummer 2) | X | X | X | X | X |
+| Getränkebehälter (Anlage 1 Nummer 3) | X | X | X | X | X |
+| nach § 46 des Verpackungsrecht-Durchführungsgesetzes bepfandete Getränkeflaschen (Anlage 1 Nummer 3) | X | X | X | X | X |
+| Getränkebecher (Anlage 1 Nummer 4) | X | X | X | X | X |
+| leichte Kunststofftragetaschen (Anlage 1 Nummer 5) | X | X | X | X | X |
+| Feuchttücher (Anlage 1 Nummer 6) |  | X | X | X | X |
+| Luftballons (Anlage 1 Nummer 7) |  | X | X | X | X |
+| Tabakprodukte mit Filtern und Filter für Tabakprodukte (Anlage 1 Nummer 8) | X | X | X | X | X |
+| Feuerwerkskörper (Anlage 1 Nummer 9) |  | X | X | X | X |

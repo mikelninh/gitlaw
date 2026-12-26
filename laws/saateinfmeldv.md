@@ -41,3 +41,5 @@ Die Bundesanstalt kann den Bestätigungsvermerk mit der Auflage verbinden, das S
 Diese Verordnung tritt am 1. Juli 1975 in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Ernährung, Landwirtschaft und Forsten

@@ -49,6 +49,8 @@ Dieses Gesetz regelt die Durchführung der Verordnung (EU) 2023/2854 (Datenveror
 
 (1) Bei der Wahrnehmung ihrer Aufgaben und Befugnisse arbeiten die Bundesnetzagentur und die von ihr beteiligten Behörden im Rahmen ihrer jeweiligen Zuständigkeiten kooperativ und vertrauensvoll zusammen. Sie teilen einander Beobachtungen und Feststellungen mit, die für die Erfüllung der jeweiligen Aufgaben von Bedeutung sein können.
 
+(2) Die Bundesnetzagentur trifft bei besonderen sektoralen Angelegenheiten des Datenzugangs und der Datennutzung im Zusammenhang mit der Anwendung der Datenverordnung abschließende Entscheidungen nach Artikel 37 Absatz 5 Buchstabe b und j der Datenverordnung im Benehmen mit den jeweils im Rahmen ihrer sachlichen Zuständigkeit betroffenen oberen Bundesbehörden. Hierfür ist erforderlich, dass die in Satz 1 genannten Behörden die Möglichkeit haben, innerhalb einer angemessenen Frist eine Stellungnahme abzugeben, und dass die Bundesnetzagentur diese Stellungnahmen im Rahmen ihrer Entscheidungsfindung würdigt. Es ist nicht erforderlich, sich mit den in Satz 1 genannten Behörden ins Benehmen zu setzen, wenn deren Auffassungen bekannt sind oder sich aus einem gleichgelagerten Fall oder einer Handlungsempfehlung nach § 13 Absatz 2 Satz 1 ergeben. Die Bundesnetzagentur kann sich bei Entscheidungen nach Artikel 37 Absatz 5 Buchstabe b und j der Datenverordnung mit weiteren Behörden ins Benehmen setzen.
+
 (3) Soweit es zur Erfüllung ihrer Aufgaben nach diesem Gesetz oder nach der Datenverordnung erforderlich ist, können die Bundesnetzagentur und die anderen Behörden Informationen, einschließlich personenbezogener Daten und Geschäftsgeheimnissen, verarbeiten.
 
 ### § 5 — Zulassung von Streitbeilegungsstellen; Verordnungsermächtigung
@@ -91,6 +93,8 @@ Zur Wahrnehmung der Aufgaben und Befugnisse gemäß der Datenverordnung, insbeso
 
 2. die geschäftlichen Unterlagen vorzulegen.
 
+Bei juristischen Personen, bei Gesellschaften und nicht rechtsfähigen Vereinen gelten die Verpflichtungen nach Satz 1 für die nach Gesetz oder Satzung zur Vertretung berufenen Personen.
+
 (2) Die nach Absatz 1 zur Information Verpflichteten können die Auskunft auf solche Fragen verweigern, deren Beantwortung sie selbst oder Personen nach § 383 Absatz 1 Nummer 1 bis 3 der Zivilprozessordnung der Gefahr strafgerichtlicher Verfolgung oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde.
 
 ### § 9 — Durchsetzung von Verpflichtungen
@@ -125,7 +129,15 @@ Die Bundesnetzagentur kann bis zu einer endgültigen Entscheidung vorläufige An
 
 1. die vollständige Entscheidung auf der Internetseite der Bundesnetzagentur veröffentlicht wird und
 
-2. Folgendes im Amtsblatt der Bundesnetzagentur bekannt gemacht wird: a)der verfügende Teil der Allgemeinverfügung,b)die Rechtsbehelfsbelehrung undc)ein Hinweis auf die Veröffentlichung der vollständigen Entscheidung auf der jeweiligen Internetseite. der verfügende Teil der Allgemeinverfügung, die Rechtsbehelfsbelehrung und ein Hinweis auf die Veröffentlichung der vollständigen Entscheidung auf der jeweiligen Internetseite.
+2. Folgendes im Amtsblatt der Bundesnetzagentur bekannt gemacht wird:
+
+a) der verfügende Teil der Allgemeinverfügung,
+
+b) die Rechtsbehelfsbelehrung und
+
+c) ein Hinweis auf die Veröffentlichung der vollständigen Entscheidung auf der jeweiligen Internetseite.
+
+Die Allgemeinverfügung gilt zwei Wochen nach der Bekanntmachung nach Satz 2 als bekannt gegeben; hierauf ist in der Bekanntmachung hinzuweisen. § 41 Absatz 4 Satz 4 des Verwaltungsverfahrensgesetzes gilt entsprechend.
 
 ### § 13 — Information der Öffentlichkeit
 

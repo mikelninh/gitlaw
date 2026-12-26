@@ -29,6 +29,8 @@ Dieses Gesetz regelt die Durchführung der Vorschriften der Verordnung (EU) 2022
 
 2. die zentrale Informationsstelle nach Artikel 8 Absatz 1 des Daten-Governance-Rechtsakts, bis Bund und Länder eine neue Stelle mit dieser Aufgabe beauftragen.
 
+Die Durchführung der Aufgaben nach den Artikeln 7 und 8 des Daten-Governance-Rechtsakts hat räumlich, organisatorisch und personell getrennt von den Bereichen, die Aufgaben der Bundesstatistik wahrnehmen, zu erfolgen.
+
 ### § 3 — Behördliche Zusammenarbeit
 
 (1) Soweit es zum Zwecke der Durchführung der in Artikel 7 Absatz 1 und 4 des Daten-Governance-Rechtsakts genannten Unterstützungsmaßnahmen erforderlich ist, sind die öffentlichen Stellen, die nach Bundes- oder Landesrecht dafür zuständig sind, Zugang zur Weiterverwendung von Daten der in Artikel 3 Absatz 1 des Daten-Governance-Rechtsakts genannten Datenkategorien zu gewähren oder zu verweigern, befugt, der zuständigen Stelle Daten zu übermitteln, die aus den in Artikel 3 Absatz 1 des Daten-Governance-Rechtsakts genannten Gründen geschützt sind. Diese öffentlichen Stellen dürfen die zuständige Stelle ermächtigen, nach Durchführung der erforderlichen Unterstützungsmaßnahmen Daten zur Weiterverwendung zu übermitteln.
@@ -92,6 +94,8 @@ Die Bundesnetzagentur übermittelt der Europäischen Kommission auf deren Ersuch
 1. untersagt die Bundesnetzagentur dieser, in ihrer schriftlichen, elektronischen und mündlichen Kommunikation die Bezeichnung „in der Union anerkannte datenaltruistische Organisation“ zu führen, und
 
 2. streicht die Bundesnetzagentur diese aus dem nationalen Register der anerkannten datenaltruistischen Organisationen.
+
+Die Entscheidung nach Satz 1 Nummer 1 ist durch die Bundesnetzagentur öffentlich zugänglich zu machen.
 
 (5) Zur Durchsetzung der Entscheidung nach Absatz 4 Satz 1 Nummer 1 kann die Bundesnetzagentur nach Maßgabe des Verwaltungsvollstreckungsgesetzes ein Zwangsgeld in Höhe von bis zu 25 000 Euro festsetzen. Das Zwangsgeld kann mehrfach festgesetzt werden.
 

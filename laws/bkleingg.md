@@ -104,13 +104,21 @@ Der Verpächter kann den Kleingartenpachtvertrag ohne Einhaltung einer Kündigun
 
 5. die als Kleingarten genutzte Grundstücksfläche alsbald der im Bebauungsplan festgesetzten anderen Nutzung zugeführt oder alsbald für diese Nutzung vorbereitet werden soll; die Kündigung ist auch vor Rechtsverbindlichkeit des Bebauungsplans zulässig, wenn die Gemeinde seine Aufstellung, Änderung oder Ergänzung beschlossen hat, nach dem Stand der Planungsarbeiten anzunehmen ist, daß die beabsichtigte andere Nutzung festgesetzt wird, und dringende Gründe des öffentlichen Interesses die Vorbereitung oder die Verwirklichung der anderen Nutzung vor Rechtsverbindlichkeit des Bebauungsplans erfordern, oder
 
-6. die als Kleingartenanlage genutzte Grundstücksflächea)nach abgeschlossener Planfeststellung für die festgesetzte Nutzung oder b)für die in § 1 Abs. 1 des Landbeschaffungsgesetzes in der im Bundesgesetzblatt Teil III, Gliederungsnummer 54-3, veröffentlichten bereinigten Fassung, das zuletzt durch § 33 des Gesetzes vom 20. Dezember 1976 (BGBl. I S. 3574) geändert worden ist, genannten Zwecke nach abgeschlossener Planfeststellung für die festgesetzte Nutzung oder für die in § 1 Abs. 1 des Landbeschaffungsgesetzes in der im Bundesgesetzblatt Teil III, Gliederungsnummer 54-3, veröffentlichten bereinigten Fassung, das zuletzt durch § 33 des Gesetzes vom 20. Dezember 1976 (BGBl. I S. 3574) geändert worden ist, genannten Zwecke alsbald benötigt wird.
+6. die als Kleingartenanlage genutzte Grundstücksfläche
+
+a) nach abgeschlossener Planfeststellung für die festgesetzte Nutzung oder
+
+b) für die in § 1 Abs. 1 des Landbeschaffungsgesetzes in der im Bundesgesetzblatt Teil III, Gliederungsnummer 54-3, veröffentlichten bereinigten Fassung, das zuletzt durch § 33 des Gesetzes vom 20. Dezember 1976 (BGBl. I S. 3574) geändert worden ist, genannten Zwecke
+
+alsbald benötigt wird.
 
 (2) Die Kündigung ist nur für den 30. November eines Jahres zulässig; sie hat spätestens zu erfolgen
 
 1. in den Fällen des Absatzes 1 Nr. 1 am dritten Werktag im August,
 
 2. in den Fällen des Absatzes 1 Nr. 2 bis 6 am dritten Werktag im Februar
+
+dieses Jahres. Wenn dringende Gründe die vorzeitige Inanspruchnahme der kleingärtnerisch genutzten Fläche erfordern, ist eine Kündigung in den Fällen des Absatzes 1 Nr. 5 und 6 spätestens am dritten Werktag eines Kalendermonats für den Ablauf des nächsten Monats zulässig.
 
 (3) Ist der Kleingartenpachtvertrag auf bestimmte Zeit eingegangen, ist die Kündigung nach Absatz 1 Nr. 3 oder 4 unzulässig.
 
@@ -134,12 +142,13 @@ Der Verpächter kann den Kleingartenpachtvertrag ohne Einhaltung einer Kündigun
 
 (3) Der Anspruch ist fällig, sobald das Pachtverhältnis beendet und der Kleingarten geräumt ist.
 
-### § 12 — Beendigung des Kleingartenpachtvertrages bei Tod
-des Kleingärtners
+### § 12 — Beendigung des Kleingartenpachtvertrages bei Tod des Kleingärtners
 
 (1) Stirbt der Kleingärtner, endet der Kleingartenpachtvertrag mit dem Ablauf des Kalendermonats, der auf den Tod des Kleingärtners folgt.
 
 (2) Ein Kleingartenpachtvertrag, den Eheleute oder Lebenspartner gemeinschaftlich geschlossen haben, wird beim Tode eines Ehegatten oder Lebenspartners mit dem überlebenden Ehegatten oder Lebenspartner fortgesetzt. Erklärt der überlebende Ehegatte oder Lebenspartner binnen eines Monats nach dem Todesfall in Textform gegenüber dem Verpächter, dass er den Kleingartenpachtvertrag nicht fortsetzen will, gilt Absatz 1 entsprechend.
+
+(3) Im Falle des Absatzes 2 Satz 1 ist § 563b Abs. 1 und 2 über die Haftung und über die Anrechnung der gezahlten Miete entsprechend anzuwenden.
 
 > Kursivdruck: Muss richtig "§ 563b Abs. 1 und 2 des Bürgerlichen Gesetzbuchs" lauten
 
@@ -185,6 +194,8 @@ Vereinbarungen, durch die zum Nachteil des Pächters von den Vorschriften dieses
 
 (4) Ist die Kleingartenanlage vor Ablauf der in Absatz 3 bestimmten Pachtzeit im Bebauungsplan als Fläche für Dauerkleingärten festgesetzt worden, gilt der Vertrag als auf unbestimmte Zeit verlängert. Hat die Gemeinde vor Ablauf des 31. März 1987 beschlossen, einen Bebauungsplan aufzustellen mit dem Ziel, die Fläche für Dauerkleingärten festzusetzen, und den Beschluß nach § 2 Abs. 1 Satz 2 des Baugesetzbuchs bekanntgemacht, verlängert sich der Vertrag vom Zeitpunkt der Bekanntmachung an um vier Jahre; der vom Zeitpunkt der vereinbarten Beendigung der Pachtzeit bis zum 31. März 1987 abgelaufene Zeitraum ist hierbei anzurechnen. Vom Zeitpunkt der Rechtsverbindlichkeit des Bebauungsplans an sind die Vorschriften über Dauerkleingärten anzuwenden.
 
+> § 16 Abs. 3: Nach Maßgabe der Gründe mit GG vereinbar gem. BVerfGE v. 23.9.1992; 1993 I 42 - 1 BvL 15/85 u.a. - § 16 Abs. 4 Satz 1: Mit GG vereinbar gem. BVerfGE v. 23.9.1992; 1993 I 42 - 1 BvL 15/85 u.a. -
+
 ### § 17 — Überleitungsvorschrift für die kleingärtnerische Gemeinnützigkeit
 
 Anerkennungen der kleingärtnerischen Gemeinnützigkeit, die vor Inkrafttreten dieses Gesetzes ausgesprochen worden sind, bleiben unberührt.
@@ -201,9 +212,11 @@ Die Freie und Hansestadt Hamburg gilt für die Anwendung des Gesetzes auch als G
 
 ### § 20 — Aufhebung von Vorschriften
 
-(1) Mit Inkrafttreten dieses Gesetzes treten außer Kraft:
+(1) Mit Inkrafttreten dieses Gesetzes treten außer Kraft: 1. - 9.
 
 10. Hamburg: Verordnung über Pachtpreise für Kleingärten vom 28. März 1961 (Hamburgisches Gesetz- und Verordnungsbl. S. 115), geändert durch die Verordnung zur Änderung der Verordnung über Pachtpreise für Kleingärten vom 18. Februar 1969 (Hamburgisches Gesetz- und Verordnungsbl. S. 22);
+
+11. - 13.
 
 (2) Mit Inkrafttreten dieses Gesetzes erlöschen beschränkte persönliche Dienstbarkeiten, die aufgrund von § 5 Abs. 1 Satz 5 des nach Absatz 1 Nr. 12 außer Kraft tretenden Kleingartengesetzes von Schleswig-Holstein im Grundbuch eingetragen worden sind. Für die Berichtigung des Grundbuchs werden Kosten nicht erhoben.
 
@@ -221,7 +234,15 @@ In dem in Artikel 3 des Einigungsvertrages genannten Gebiet ist dieses Gesetz mi
 
 5. Anerkennungen der kleingärtnerischen Gemeinnützigkeit, die vor dem Wirksamwerden des Beitritts ausgesprochen worden sind, bleiben unberührt.
 
-6. Die bei Inkrafttreten des Gesetzes zur Änderung des Bundeskleingartengesetzes zu leistende Pacht kann bis zur Höhe der nach § 5 Abs. 1 zulässigen Höchstpacht in folgenden Schritten erhöht werden:1.ab 1. Mai 1994 auf das Doppelte, 2.ab 1. Januar 1996 auf das Dreifache, 3.ab 1. Januar 1998 auf das Vierfache ab 1. Mai 1994 auf das Doppelte, ab 1. Januar 1996 auf das Dreifache, ab 1. Januar 1998 auf das Vierfache der ortsüblichen Pacht im erwerbsmäßigen Obst- und Gemüseanbau. Liegt eine ortsübliche Pacht im erwerbsmäßigen Obst- und Gemüseanbau nicht vor, ist die entsprechende Pacht in einer vergleichbaren Gemeinde als Bemessungsgrundlage zugrunde zu legen. Bis zum 1. Januar 1998 geltend gemachte Erstattungsbeträge gemäß § 5 Abs. 5 Satz 3 können vom Pächter in Teilleistungen, höchstens in acht Jahresleistungen, entrichtet werden.
+6. Die bei Inkrafttreten des Gesetzes zur Änderung des Bundeskleingartengesetzes zu leistende Pacht kann bis zur Höhe der nach § 5 Abs. 1 zulässigen Höchstpacht in folgenden Schritten erhöht werden:
+
+1. ab 1. Mai 1994 auf das Doppelte,
+
+2. ab 1. Januar 1996 auf das Dreifache,
+
+3. ab 1. Januar 1998 auf das Vierfache
+
+der ortsüblichen Pacht im erwerbsmäßigen Obst- und Gemüseanbau. Liegt eine ortsübliche Pacht im erwerbsmäßigen Obst- und Gemüseanbau nicht vor, ist die entsprechende Pacht in einer vergleichbaren Gemeinde als Bemessungsgrundlage zugrunde zu legen. Bis zum 1. Januar 1998 geltend gemachte Erstattungsbeträge gemäß § 5 Abs. 5 Satz 3 können vom Pächter in Teilleistungen, höchstens in acht Jahresleistungen, entrichtet werden.
 
 7. Vor dem Wirksamwerden des Beitritts rechtmäßig errichtete Gartenlauben, die die in § 3 Abs. 2 vorgesehene Größe überschreiten, oder andere der kleingärtnerischen Nutzung dienende bauliche Anlagen können unverändert genutzt werden. Die Kleintierhaltung in Kleingartenanlagen bleibt unberührt, soweit sie die Kleingärtnergemeinschaft nicht wesentlich stört und der kleingärtnerischen Nutzung nicht widerspricht.
 

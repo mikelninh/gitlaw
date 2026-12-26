@@ -14,15 +14,15 @@ Auf Grund des § 16 Abs. 1 Satz 4 des Versorgungsrücklagegesetzes vom 9. Juli 1
 
 (1) Die für die Höhe der regelmäßigen Zuweisungen an das Sondervermögen „Versorgungsfonds des Bundes“ maßgebenden Prozentsätze der jeweiligen ruhegehaltfähigen Dienstbezüge (Zuweisungssätze) betragen:
 
-1.
+1. für Beamtinnen und Beamte mit besonderer Altersgrenze nach § 51 Absatz 1 Satz 2 des Bundesbeamtengesetzes 32,6 Prozent,
 
-2.
+2. für alle übrigen Beamtinnen und Beamten des höheren Dienstes sowie für Richterinnen und Richter 36,9 Prozent,
 
-3.
+3. für alle übrigen Beamtinnen und Beamten des gehobenen Dienstes 29,3 Prozent,
 
-4.
+4. für alle übrigen Beamtinnen und Beamten des mittleren und einfachen Dienstes 27,9 Prozent,
 
-5.
+5. für Berufssoldatinnen und Berufssoldaten 36,9 Prozent.
 
 (2) Für Beschäftigte, denen eine Anwartschaft auf Versorgung nach beamtenrechtlichen Vorschriften oder Grundsätzen gewährleistet wird, gelten die Zuweisungssätze der Beamtinnen und Beamten in den entsprechenden Laufbahnen.
 

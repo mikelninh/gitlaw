@@ -16,7 +16,13 @@
 
 Im Sinn dieses Gesetzes ist:
 
-1. Kernbrennstoff: a)Plutonium 239 und Plutonium 241,b)Uran 233 und Uran 235,auch in Verbindungen, Legierungen, keramischen Erzeugnissen und Mischungen; Plutonium 239 und Plutonium 241, Uran 233 und Uran 235,
+1. Kernbrennstoff:
+
+a) Plutonium 239 und Plutonium 241,
+
+b) Uran 233 und Uran 235,
+
+auch in Verbindungen, Legierungen, keramischen Erzeugnissen und Mischungen;
 
 2. Brennelement: aus einer Vielzahl von Brennstäben montierte Anordnung, in der der Kernbrennstoff im Kernreaktor eingesetzt wird;
 
@@ -53,6 +59,8 @@ Die Steuer für ein Gramm Plutonium 239, Plutonium 241, Uran 233 oder Uran 235 b
 2. die vollständige Dokumentation über die in den Kernreaktor eingesetzten Brennelemente und Brennstäbe einschließlich der technischen Spezifikation des Herstellers und der Berechnung des in einem Brennelement oder Brennstab enthaltenen Kernbrennstoffs;
 
 3. der Betrag der anzumeldenden und zu entrichtenden Steuer.
+
+Das Hauptzollamt kann weitere Aufzeichnungen verlangen, wenn sie zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheinen. Es kann einfachere Aufzeichnungen zulassen, wenn die Steuerbelange dadurch nicht beeinträchtigt werden.
 
 (4) Die Aufzeichnungen nach Absatz 3 müssen so beschaffen sein, dass es einem sachverständigen Dritten innerhalb einer angemessenen Frist möglich ist, die Grundlagen für die Steuerberechnung festzustellen.
 

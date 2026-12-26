@@ -2,7 +2,8 @@
 
 **Abkürzung:** WinterbeschV
 **Ausfertigungsdatum:** 2006-04-26
-**Stand:** Zuletzt geändert durch Art. 2 V v. 2.12.2025 I Nr. 303
+**Stand:** Zuletzt geändert durch Art. 2 V v. 10.9.2026 I Nr. 263
+**Hinweis:** Mittelbare Änderung durch Art. 3 Nr. 1 V v. 10.9.2026 I Nr. 263 ist berücksichtigt
 
 ---
 
@@ -22,6 +23,8 @@ Auf Grund des § 182 Abs. 3 in Verbindung mit Abs. 4 und des § 357 Abs. 1 des D
 
 4. des Garten- und Landschaftsbaus (§ 1 Abs. 4 der Baubetriebe-Verordnung)
 
+erhalten entsprechend bestehenden Vereinbarungen der Tarifvertragsparteien ergänzende Leistungen nach § 102 Absatz 2 bis 4 des Dritten Buches Sozialgesetzbuch.
+
 (2) Das Zuschuss-Wintergeld beträgt 2,50 Euro je Stunde.
 
 ### § 2 — Umlage
@@ -39,6 +42,8 @@ Die Mittel für die ergänzenden Leistungen sowie die Verwaltungskosten und sons
 3. des Dachdeckerhandwerks (§ 1 Abs. 3 Nr. 2 der Baubetriebe-Verordnung) 1,6 Prozent,
 
 4. des Garten- und Landschaftsbaus (§ 1 Abs. 4 der Baubetriebe-Verordnung) 1,85 Prozent
+
+der umlagepflichtigen Bruttoarbeitsentgelte der gewerblichen Arbeitnehmer.
 
 (2) Die Umlage wird in Betrieben
 
@@ -60,11 +65,13 @@ Die Mittel für die ergänzenden Leistungen sowie die Verwaltungskosten und sons
 
 4. in Betrieben nach Absatz 1 Nr. 2 das 13. Monatseinkommen oder betriebliche Zahlungen mit gleichem Charakter.
 
+Umlagepflichtiges Bruttoarbeitsentgelt ist bei Arbeitnehmern, die nicht dem deutschen Lohnsteuerrecht unterliegen, der Bruttoarbeitslohn einschließlich der Sachbezüge nach Satz 1, der bei Anwendung des deutschen Lohnsteuerrechts als Bruttoarbeitslohn gelten würde.
+
 ### § 3a — Befristete Absenkung des Umlagesatzes im Baugewerbe
 
-(1) In der Zeit vom 1. Januar 2026 bis zum 31. Dezember 2026 beträgt der Umlagesatz nach § 3 Absatz 1 Nummer 1 1 Prozent.
+(1) In der Zeit vom 1. Januar 2026 bis zum 31. Dezember 2027 beträgt der Umlagesatz nach § 3 Absatz 1 Nummer 1 1 Prozent.
 
-(2) In der Zeit vom 1. Januar 2026 bis zum 31. Dezember 2026 wird die Umlage nach § 3 Absatz 2 Nummer 1 anteilig durch die Arbeitgeber in Höhe von 0,6 Prozent und durch die Arbeitnehmer in Höhe von 0,4 Prozent aufgebracht.
+(2) In der Zeit vom 1. Januar 2026 bis zum 31. Dezember 2027 wird die Umlage nach § 3 Absatz 2 Nummer 1 anteilig durch die Arbeitgeber in Höhe von 0,6 Prozent und durch die Arbeitnehmer in Höhe von 0,4 Prozent aufgebracht.
 
 ### § 4 — Einzugsstellen
 
@@ -113,8 +120,6 @@ Die Bundesagentur für Arbeit (Bundesagentur) gibt im Bundesanzeiger bekannt, ü
 (1) Die im Zusammenhang mit der Gewährung der ergänzenden Leistungen und dem Einzug der zur Finanzierung dieser Leistungen erhobenen Umlage entstehenden Verwaltungskosten sind der Bundesagentur von den Wirtschaftszweigen, in denen diese Leistungen in Anspruch genommen werden können, pauschaliert zu erstatten.
 
 (2) Sie werden für diese Wirtschaftszweige im Verhältnis der Anteile an den Ausgaben getrennt festgestellt.
-
-(3) Von den Betrieben nach § 1 Absatz 1 Nummer 1 werden die anteilig zu den Ausgaben für die ergänzenden Leistungen nach § 102 des Dritten Buches Sozialgesetzbuch berechneten Verwaltungskosten bis zu einer Höhe von maximal 17,5 Millionen Euro erstattet.
 
 ### § 10 — Inkrafttreten, Außerkrafttreten
 

@@ -20,6 +20,8 @@ Dem Bundesamt für Logistik und Mobilität wird die Befugnis übertragen,
 
 3. Rechtsverordnungen nach § 4i Satz 1 des Bundesfernstraßenmautgesetzes
 
+zu erlassen.
+
 ### § 2 — Inkrafttreten
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft.

@@ -8,6 +8,12 @@
 
 ### Übersicht
 
+| 1. | Abschnitt | Übergangsvorschriften | §§ 1-26q |
+| --- | --- | --- | --- |
+| 2. | Abschnitt | Anwendung aktienrechtlicher Vorschriften auf Unternehmen mit anderer Rechtsform | §§ 27-28a |
+| 3. | Abschnitt | Aufhebung und Änderung von Gesetzen | §§ 29-44 |
+| 4. | Abschnitt | Schlußvorschriften | §§ 45-46 |
+
 ### Eingangsformel
 
 Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:
@@ -54,7 +60,7 @@ Für Aktiengesellschaften, die vor dem 1. Januar 1999 in das Handelsregister ein
 
 (1) Sind Mehrstimmrechte nach § 5 Absatz 1 in der bis einschließlich 14. Dezember 2023 geltenden Fassung erloschen oder nach § 5 Absatz 2 in der bis einschließlich 14. Dezember 2023 geltenden Fassung beseitigt worden, so gilt § 5 Absatz 3 bis 6 in der bis einschließlich 14. Dezember 2023 geltenden Fassung.
 
-(2) Für Mehrstimmrechtsaktien, deren Fortgeltung nach § 5 Absatz 1 Satz 1 in der bis einschließlich 14. Dezember 2023 geltenden Fassung beschlossen wurde, gelten die Regelungen des § 135a Absatz 1 Satz 2 und Absatz 2 des Aktiengesetzes erst ab dem Zeitpunkt, in dem nach dem 15. Dezember 2023 die Gesellschaft börsennotiert im Sinne des § 3 Absatz 2 des Aktiengesetzes wird oder die Aktien der Gesellschaft in den Handel im Freiverkehr nach § 48 des Börsengesetzes einbezogen werden; die in § 135a Absatz 1 Satz 1 des Aktiengesetzes vorgesehene Beschränkung auf Namensaktien gilt nicht.
+(2) Für Mehrstimmrechtsaktien, deren Fortgeltung nach § 5 Absatz 1 Satz 1 in der bis einschließlich 14. Dezember 2023 geltenden Fassung beschlossen wurde, gelten die Regelungen des § 135a Absatz 1 Satz 2 und Absatz 2 des Aktiengesetzes erst ab dem Zeitpunkt, in dem nach dem 15. Dezember 2023 die Gesellschaft börsennotiert im Sinne des § 3 Absatz 2 des Aktiengesetzes wird oder die Aktien der Gesellschaft in den Handel im Freiverkehr nach § 48 des Börsengesetzes einbezogen werden; die in § 135a Absatz 1 Satz 1 des Aktiengesetzes vorgesehene Beschränkung auf Namensaktien gilt nicht.§ 135a Absatz 1 Satz 2 des Aktiengesetzes gilt zudem auch dann, wenn die Aktien der Gesellschaft nach dem 4. Dezember 2026 in den Handel an einem multilateralen Handelssystem nach § 2 Absatz 6 des Börsengesetzes einbezogen werden, das kein Freiverkehr ist, und die Gesellschaft zu diesem Zeitpunkt noch nicht börsennotiert ist und noch keine Aktien in den Handel an einem multilateralen Handelssystem einbezogen hatte.
 
 (3) Für Höchststimmrechte bei börsennotierten Gesellschaften, die vor dem 1. Mai 1998 von der Satzung bestimmt sind, gelten die Sätze 2 bis 5 des § 134 Abs. 1 des Aktiengesetzes in der vor dem 1. Mai 1998 geltenden Fassung bis zum 1. Juni 2000 fort.
 
@@ -110,8 +116,7 @@ Die Unwirksamkeit gemäß § 52 Aktiengesetz eines vor dem 1. Januar 2000 geschl
 
 § 175 des Aktiengesetzes in der Fassung des Artikels 1 Nr. 21 des Transparenz- und Publizitätsgesetzes vom 19. Juli 2002 (BGBl. I S. 2681) ist erstmals auf den Konzernabschluss und den Konzernlagebericht für das nach dem 31. Dezember 2001 beginnende Geschäftsjahr anzuwenden. Auf den Konzernabschluss und den Konzernlagebericht für ein vorangehendes Geschäftsjahr sind die §§ 175, 337 Abs. 3 des Aktiengesetzes in der bis zum 25. Juli 2002 geltenden Fassung weiterhin anzuwenden. § 337 Abs. 2 des Aktiengesetzes in der bis zum 25. Juli 2002 geltenden Fassung ist letztmals auf den Konzernabschluss und den Konzernlagebericht für das nach dem 31. Dezember 2001 beginnende Geschäftsjahr anzuwenden.
 
-### § 14 — Übergangsvorschrift zu § 171 Abs. 2, 3 und § 173 Abs. 1 des
-Aktiengesetzes
+### § 14 — Übergangsvorschrift zu § 171 Abs. 2, 3 und § 173 Abs. 1 des Aktiengesetzes
 
 § 171 Abs. 2 Satz 5, Abs. 3 Satz 3 zweiter Halbsatz und § 173 Abs. 1 Satz 2 des Aktiengesetzes in der Fassung des Artikels 1 Nr. 18, 19 des Transparenz- und Publizitätsgesetzes vom 19. Juli 2002 (BGBl. I S. 2681) ist erstmals auf den Konzernabschluss für das nach dem 31. Dezember 2001 beginnende Geschäftsjahr anzuwenden.
 
@@ -119,13 +124,11 @@ Aktiengesetzes
 
 Die Erklärung nach § 161 des Aktiengesetzes ist erstmals im Jahr 2002 abzugeben. Sie kann in diesem Jahr aber darauf beschränkt werden, dass den Empfehlungen der "Regierungskommission Deutscher Corporate Governance Kodex" entsprochen wird oder welche Empfehlungen nicht angewendet werden.
 
-### § 16 — Übergangsvorschrift zu § 123 Abs. 2, 3 und § 125 Abs. 2 des
-Aktiengesetzes
+### § 16 — Übergangsvorschrift zu § 123 Abs. 2, 3 und § 125 Abs. 2 des Aktiengesetzes
 
 § 123 Abs. 2 und 3 und § 125 Abs. 2 des Aktiengesetzes in der Fassung des Gesetzes zur Unternehmensintegrität und Modernisierung des Anfechtungsrechts gelten für Hauptversammlungen, zu denen nach dem 1. November 2005 einberufen wird. Solange eine börsennotierte Gesellschaft ihre Satzung noch nicht an § 123 in der Fassung des Gesetzes zur Unternehmensintegrität und Modernisierung des Anfechtungsrechts angepasst hat, gilt die bisherige Satzungsregelung für die Teilnahme an der Hauptversammlung oder die Ausübung des Stimmrechts mit der Maßgabe fort, dass für den Zeitpunkt der Hinterlegung oder der Ausstellung eines sonstigen Legitimationsnachweises auf den Beginn des einundzwanzigsten Tages vor der Versammlung abzustellen ist. Hat eine Gesellschaft auf Grund des Entwurfs des Gesetzes zur Unternehmensintegrität und Modernisierung des Anfechtungsrechts einen Vorratsbeschluss gefasst, ist der Vorstand mit Zustimmung des Aufsichtsrats ermächtigt, den Beschluss hinsichtlich des Zeitpunkts der Ausstellung des Legitimationsnachweises zu ändern.
 
-### § 17 — Übergangsvorschrift zu § 243 Abs. 3 Nr. 2 und § 249 Abs. 1 Satz 1 des
-Aktiengesetzes
+### § 17 — Übergangsvorschrift zu § 243 Abs. 3 Nr. 2 und § 249 Abs. 1 Satz 1 des Aktiengesetzes
 
 § 243 Abs. 3 Nr. 2 und § 249 Abs. 1 Satz 1 des Aktiengesetzes in der Fassung des Bilanzrechtsreformgesetzes vom 4. Dezember 2004 (BGBl. I S. 3166) sind erstmals auf Anfechtungsklagen und Nichtigkeitsklagen anzuwenden, die nach dem 31. Dezember 2004 erhoben worden sind.
 
@@ -153,8 +156,7 @@ Die Pflicht, die inländische Geschäftsanschrift bei dem Gericht nach § 37 des
 
 (7) § 27 Abs. 3 und 4 des Aktiengesetzes in der ab dem 1. September 2009 geltenden Fassung gilt auch für Einlagenleistungen, die vor diesem Zeitpunkt bewirkt worden sind, soweit sie nach der vor dem 1. September 2009 geltenden Rechtslage wegen der Vereinbarung einer Einlagenrückgewähr oder wegen einer verdeckten Sacheinlage keine Erfüllung der Einlagenverpflichtung bewirkt haben. Dies gilt nicht, soweit über die aus der Unwirksamkeit folgenden Ansprüche zwischen der Gesellschaft und dem Gesellschafter bereits vor dem 1. September 2009 ein rechtskräftiges Urteil ergangen oder eine wirksame Vereinbarung zwischen der Gesellschaft und dem Gesellschafter getroffen worden ist; in diesem Fall beurteilt sich die Rechtslage nach den bis zum 1. September 2009 geltenden Vorschriften.
 
-### § 21 — Heilung der Nichtigkeit von
-Jahresabschlüssen
+### § 21 — Heilung der Nichtigkeit von Jahresabschlüssen
 
 § 256 Abs. 6 des Aktiengesetzes über die Heilung der Nichtigkeit von Jahresabschlüssen gilt auch für Jahresabschlüsse, die vor dem Inkrafttreten des Aktiengesetzes festgestellt worden sind; jedoch bleibt es für die Heilung der Nichtigkeit nach § 256 Abs. 2 des Aktiengesetzes bei den bisherigen Vorschriften. Die in § 256 Abs. 6 des Aktiengesetzes bestimmten Fristen beginnen für Jahresabschlüsse, die vor dem Inkrafttreten des Aktiengesetzes festgestellt worden sind, nicht vor dem Inkrafttreten des Aktiengesetzes.
 
@@ -204,14 +206,15 @@ Die Vorschriften des Aktiengesetzes über Sacheinlagen und Sachübernahmen sowie
 
 Die Vorschriften des Aktiengesetzes über Verschmelzungen und Vermögensübertragungen in der vom 1. Januar 1983 an geltenden Fassung sind nicht auf Vorgänge anzuwenden, zu deren Vorbereitung bereits vor diesem Tag der Verschmelzungs- oder Übertragungsvertrag beurkundet oder eine Haupt-, Gesellschafter- oder Gewerkenversammlung oder eine oberste Vertretung einberufen worden ist.
 
-### § 26e — Übergangsregelung zum Gesetz zur Anpassung von
-Verjährungsvorschriften an das Gesetz zur Modernisierung des Schuldrechts
+### § 26e — Übergangsregelung zum Gesetz zur Anpassung von Verjährungsvorschriften an das Gesetz zur Modernisierung des Schuldrechts
 
 § 327 Abs. 4 des Aktiengesetzes in der ab dem 15. Dezember 2004 geltenden Fassung ist auf vor diesem Datum entstandene Verbindlichkeiten anzuwenden, wenn
 
 1. die Eintragung des Endes der Eingliederung in das Handelsregister nach § 10 des Handelsgesetzbuchs nach diesem Datum bekannt gemacht worden ist und
 
 2. die Verbindlichkeiten nicht später als vier Jahre nach dem Tag, an dem die Eintragung des Endes der Eingliederung in das Handelsregister nach § 10 des Handelsgesetzbuchs bekannt gemacht worden ist, fällig werden.
+
+Auf später fällig werdende Verbindlichkeiten im Sinne des Satzes 1 ist das bisher geltende Recht mit der Maßgabe anwendbar, dass die Verjährungsfrist ein Jahr beträgt.
 
 ### § 26f — Übergangsregelungen zum Kleinstkapitalgesellschaften-Bilanzrechtsänderungsgesetz
 
@@ -295,8 +298,7 @@ Die §§ 111, 170, 171, 176, 237 und 283 des Aktiengesetzes in der Fassung des C
 
 § 124 Absatz 2 und § 124a Satz 1 des Aktiengesetzes in der Fassung des Vierten Bürokratieentlastungsgesetzes vom 23. Oktober 2024 (BGBl. 2024 I Nr. 323) sind erstmals auf Hauptversammlungen anzuwenden, die ab dem 1. Februar 2025 einberufen werden.
 
-## Zweiter Abschnitt: Anwendung aktienrechtlicher
-Vorschriften auf Unternehmen mit anderer Rechtsform
+## Zweiter Abschnitt: Anwendung aktienrechtlicher Vorschriften auf Unternehmen mit anderer Rechtsform
 
 ### § 27 — Entscheidung über die Zusammensetzung des Aufsichtsrats
 
@@ -310,8 +312,7 @@ Vorschriften auf Unternehmen mit anderer Rechtsform
 
 Die Vorschriften des Aktiengesetzes über herrschende Unternehmen sind auf die Treuhandanstalt nicht anzuwenden. Dies gilt nicht für die Anwendung von Vorschriften über die Vertretung der Arbeitnehmer im Aufsichtsrat eines von der Treuhandanstalt verwalteten Unternehmens.
 
-## Dritter Abschnitt: Aufhebung und Änderung von
-Gesetzen
+## Dritter Abschnitt: Aufhebung und Änderung von Gesetzen
 
 ### § 29 — (weggefallen)
 
@@ -339,8 +340,14 @@ Dieses Gesetz gilt nach Maßgabe des § 13 Abs. 1 des Dritten Überleitungsgeset
 
 Dieses Gesetz tritt am 1. Januar 1966 in Kraft.
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel III Sachgebiet D Abschnitt III
+### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel III Sachgebiet D Abschnitt III (BGBl. II 1990, 889, 960)
 
-6. Einführungsgesetz zum Aktiengesetz vom 6. September 1965 (BGBl. I S. 1185), zuletzt geändert durch Artikel 10 Abs. 11 des Gesetzes vom 19. Dezember 1985 (BGBl. I S. 2355), mit folgender Maßgabe: § 22 Abs. 1 ist für Aktiengesellschaften, die vor dem 1. Juli 1990 in das Handelsregister eingetragen wurden, mit der Maßgabe anzuwenden, daß das Datum "31. Dezember 1965" durch das Datum "30. Juni 1990" ersetzt wird.Für Aktiengesellschaften, die vor dem 1. Juli 1990 zur Eintragung in das Handelsregister angemeldet, aber noch nicht eingetragen worden sind, bleibt es bei den bisherigen Rechtsvorschriften über die Errichtung und Eintragung der Gesellschaft.
+Abschnitt III Bundesrecht tritt in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft: ...
+
+6. Einführungsgesetz zum Aktiengesetz vom 6. September 1965 (BGBl. I S. 1185), zuletzt geändert durch Artikel 10 Abs. 11 des Gesetzes vom 19. Dezember 1985 (BGBl. I S. 2355),
+
+mit folgender Maßgabe:
+
+§ 22 Abs. 1 ist für Aktiengesellschaften, die vor dem 1. Juli 1990 in das Handelsregister eingetragen wurden, mit der Maßgabe anzuwenden, daß das Datum "31. Dezember 1965" durch das Datum "30. Juni 1990" ersetzt wird.Für Aktiengesellschaften, die vor dem 1. Juli 1990 zur Eintragung in das Handelsregister angemeldet, aber noch nicht eingetragen worden sind, bleibt es bei den bisherigen Rechtsvorschriften über die Errichtung und Eintragung der Gesellschaft.
 
 > Anhang EV Abschn. III Nr. 6 Satz 2 Kursivdruck: Nicht mehr anzuwenden gem. § 1 Abs. 1 Nr. 4 Buchst. e G v. 19.4.2006 I 866, 891 (BMJMaßgabenBerG) mWv 25.4.2006

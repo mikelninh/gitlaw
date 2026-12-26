@@ -13,6 +13,8 @@ Auf Grund des § 3 Abs. 2 des Gesetzes über Titel, Orden und Ehrenzeichen vom 2
 
 2. das Leistungsabzeichen und das Lehrabzeichen der Wasserwacht des Deutschen Roten Kreuzes
 
+als Ehrenzeichen an.
+
 ### Art 2
 
 Die Verleihungsbedingungen sowie die Abbildungen und Beschreibungen der nach Artikel 1 anerkannten Ehrenzeichen werden vom Bundesminister des Innern im Bundesanzeiger veröffentlicht.
@@ -22,3 +24,5 @@ Die Verleihungsbedingungen sowie die Abbildungen und Beschreibungen der nach Art
 Jede Änderung der Verleihungsbedingungen und jede Änderung der Form oder Benennung der hiermit anerkannten Ehrenzeichen ist mir vor dem Inkraftsetzen anzuzeigen.
 
 ### Schlußformel
+
+Der Bundespräsident Der Bundesminister des Innern

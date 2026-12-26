@@ -15,7 +15,11 @@
 
 1. die gefahrenabwehrrechtliche Ermittlung und Sicherstellung von im Geltungsbereich dieses Gesetzes befindlichen Geldern und wirtschaftlichen Ressourcen bestimmter Personen oder Personengesellschaften, die nach einem im Amtsblatt der Europäischen Gemeinschaften oder der Europäischen Union veröffentlichten unmittelbar geltenden Rechtsakt der Europäischen Gemeinschaften oder der Europäischen Union, der der Durchführung einer vom Rat der Europäischen Union im Bereich der Gemeinsamen Außen- und Sicherheitspolitik beschlossenen wirtschaftlichen Sanktionsmaßnahme dient, eingefroren sind,
 
-2. die gefahrenabwehrrechtliche Ermittlung und Sicherstellung von im Geltungsbereich dieses Gesetzes befindlichen Geldern und wirtschaftlichen Ressourcen, die a)von bestimmten Personen oder Personengesellschaften kontrolliert werden, denen nach einem im Amtsblatt der Europäischen Gemeinschaften oder der Europäischen Union veröffentlichten unmittelbar geltenden Rechtsakt der Europäischen Gemeinschaften oder der Europäischen Union, der der Durchführung einer vom Rat der Europäischen Union im Bereich der Gemeinsamen Außen- und Sicherheitspolitik beschlossenen wirtschaftlichen Sanktionsmaßnahme dient, weder unmittelbar noch mittelbar Gelder oder wirtschaftliche Ressourcen zur Verfügung gestellt werden oder zu Gute kommen dürfen,b)bestimmten Personen oder Personengesellschaften zur Verfügung gestellt werden oder zu Gute kommen sollen, denen nach einem im Amtsblatt der Europäischen Gemeinschaften oder der Europäischen Union veröffentlichten unmittelbar geltenden Rechtsakt der Europäischen Gemeinschaften oder der Europäischen Union, der der Durchführung einer vom Rat der Europäischen Union im Bereich der Gemeinsamen Außen- und Sicherheitspolitik beschlossenen wirtschaftlichen Sanktionsmaßnahme dient, weder unmittelbar noch mittelbar Gelder oder wirtschaftliche Ressourcen zur Verfügung gestellt werden oder zu Gute kommen dürfen, von bestimmten Personen oder Personengesellschaften kontrolliert werden, denen nach einem im Amtsblatt der Europäischen Gemeinschaften oder der Europäischen Union veröffentlichten unmittelbar geltenden Rechtsakt der Europäischen Gemeinschaften oder der Europäischen Union, der der Durchführung einer vom Rat der Europäischen Union im Bereich der Gemeinsamen Außen- und Sicherheitspolitik beschlossenen wirtschaftlichen Sanktionsmaßnahme dient, weder unmittelbar noch mittelbar Gelder oder wirtschaftliche Ressourcen zur Verfügung gestellt werden oder zu Gute kommen dürfen, bestimmten Personen oder Personengesellschaften zur Verfügung gestellt werden oder zu Gute kommen sollen, denen nach einem im Amtsblatt der Europäischen Gemeinschaften oder der Europäischen Union veröffentlichten unmittelbar geltenden Rechtsakt der Europäischen Gemeinschaften oder der Europäischen Union, der der Durchführung einer vom Rat der Europäischen Union im Bereich der Gemeinsamen Außen- und Sicherheitspolitik beschlossenen wirtschaftlichen Sanktionsmaßnahme dient, weder unmittelbar noch mittelbar Gelder oder wirtschaftliche Ressourcen zur Verfügung gestellt werden oder zu Gute kommen dürfen,
+2. die gefahrenabwehrrechtliche Ermittlung und Sicherstellung von im Geltungsbereich dieses Gesetzes befindlichen Geldern und wirtschaftlichen Ressourcen, die
+
+a) von bestimmten Personen oder Personengesellschaften kontrolliert werden, denen nach einem im Amtsblatt der Europäischen Gemeinschaften oder der Europäischen Union veröffentlichten unmittelbar geltenden Rechtsakt der Europäischen Gemeinschaften oder der Europäischen Union, der der Durchführung einer vom Rat der Europäischen Union im Bereich der Gemeinsamen Außen- und Sicherheitspolitik beschlossenen wirtschaftlichen Sanktionsmaßnahme dient, weder unmittelbar noch mittelbar Gelder oder wirtschaftliche Ressourcen zur Verfügung gestellt werden oder zu Gute kommen dürfen,
+
+b) bestimmten Personen oder Personengesellschaften zur Verfügung gestellt werden oder zu Gute kommen sollen, denen nach einem im Amtsblatt der Europäischen Gemeinschaften oder der Europäischen Union veröffentlichten unmittelbar geltenden Rechtsakt der Europäischen Gemeinschaften oder der Europäischen Union, der der Durchführung einer vom Rat der Europäischen Union im Bereich der Gemeinsamen Außen- und Sicherheitspolitik beschlossenen wirtschaftlichen Sanktionsmaßnahme dient, weder unmittelbar noch mittelbar Gelder oder wirtschaftliche Ressourcen zur Verfügung gestellt werden oder zu Gute kommen dürfen,
 
 3. die Überwachung der Einhaltung der Verfügungsbeschränkungen und Bereitstellungsverbote im Sinne der Nummern 1 und 2, soweit nicht nach dem Außenwirtschaftsgesetz die Deutsche Bundesbank oder das Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA) zuständig ist,
 
@@ -44,6 +48,8 @@
 1. zur Ermittlung von im Geltungsbereich dieses Gesetzes befindlichen Geldern und wirtschaftlichen Ressourcen bestimmter Personen oder Personengesellschaften, die nach einem im Amtsblatt der Europäischen Gemeinschaften oder der Europäischen Union veröffentlichten unmittelbar geltenden Rechtsakt der Europäischen Gemeinschaften oder der Europäischen Union, der der Durchführung einer vom Rat der Europäischen Union im Bereich der Gemeinsamen Außen- und Sicherheitspolitik beschlossenen wirtschaftlichen Sanktionsmaßnahme dient, einer Verfügungsbeschränkung unterliegen, sowie
 
 2. zur Überwachung der Einhaltung der Verfügungsbeschränkungen und Bereitstellungsverbote im Sinne des § 1 Absatz 1 Satz 2 Nummer 3.
+
+Satz 1 gilt entsprechend, soweit eine vorläufige Beschränkung nach § 5a des Außenwirtschaftsgesetzes oder ein Verfügungs- oder Bereitstellungsverbot aufgrund einer vollziehbaren Anordnung nach § 6 Absatz 1 Satz 2 des Außenwirtschaftsgesetzes besteht.
 
 (2) Insbesondere kann die Zentralstelle für Sanktionsdurchsetzung zur Erfüllung ihrer Aufgaben nach diesem Gesetz
 
@@ -97,6 +103,8 @@
 
 5. der Berechtigte sie nicht innerhalb einer ausreichend bemessenen Frist abholt, obwohl ihm eine Mitteilung über die Frist verbunden mit dem Hinweis bekanntgegeben worden ist, dass die Sache verwertet wird, wenn sie nicht innerhalb der Frist abgeholt wird.
 
+Andere gesetzliche Bestimmungen, die einer Verwertung entgegenstehen, bleiben unberührt.
+
 (6) Die betroffene Person, der Eigentümer und andere Personen, denen ein Recht an der Sache zusteht, sollen vor der Verwertung gehört werden. Die Anordnung sowie Zeit und Ort der Verwertung sind ihnen mitzuteilen, soweit die Umstände und der Zweck der Maßnahmen es erlauben.
 
 (7) Die Sache wird durch öffentliche Versteigerung verwertet. Neben der Versteigerung vor Ort kann die öffentliche Versteigerung auch als allgemein zugängliche Versteigerung im Internet erfolgen. Bleibt die Versteigerung erfolglos, erscheint sie von vornherein aussichtslos oder würden die Kosten der Versteigerung den zu erwartenden Erlös voraussichtlich übersteigen, so kann die Sache freihändig verkauft werden. Der Erlös tritt an die Stelle der verwerteten Sache. Findet sich innerhalb angemessener Frist kein Käufer, so kann die Sache einem gemeinnützigen Zweck zugeführt werden.
@@ -108,6 +116,8 @@
 1. im Falle einer Verwertung die Gründe, die zu ihrer Sicherstellung berechtigten, fortbestehen oder Sicherstellungsgründe erneut entstehen würden,
 
 2. die Verwertung aus anderen Gründen nicht möglich ist.
+
+Andere gesetzliche Bestimmungen, die einer Verwertung entgegenstehen, bleiben hiervon unberührt.
 
 (10) Die Kosten der Sicherstellung, Verwahrung, Verwertung und Vernichtung fallen dem Eigentümer oder dem Inhaber der tatsächlichen Sachherrschaft zur Last. Mehrere Verantwortliche haften als Gesamtschuldner. Die Herausgabe der Sache nach § 3 Absatz 3 kann von der Zahlung der Kosten abhängig gemacht werden. Ist eine Sache verwertet worden, sind die Kosten aus dem Erlös zu decken. Soweit die Kosten den Erlös übersteigen, können diese im Verwaltungsvollstreckungsverfahren beigetrieben werden. Die Erhebung von Gebühren und Auslagen aufgrund des Bundesgebührengesetzes bleibt unberührt. Satz 1 gilt nicht für eine vorläufige Sicherstellung, die nach § 3 Absatz 2 Satz 6 wieder aufgehoben wird, ohne dass sich eine Sicherstellung nach § 3 Absatz 1 anschließt.
 
@@ -152,6 +162,8 @@
 4. zum Zwecke der Besteuerung oder
 
 5. zur Erfüllung einer gesetzlich zugewiesenen Aufgabe des Empfängers, die der Durchführung von im Amtsblatt der Europäischen Gemeinschaften oder der Europäischen Union veröffentlichten unmittelbar geltenden Rechtsakt der Europäischen Gemeinschaften oder der Europäischen Union, der der Durchführung einer vom Rat der Europäischen Union im Bereich der Gemeinsamen Außen- und Sicherheitspolitik beschlossenen wirtschaftlichen Sanktionsmaßnahme dient.
+
+Gesetzliche Verschwiegenheitspflichten stehen, soweit sie nicht auf Vorschriften der Europäischen Union beruhen, insoweit nicht entgegen. Die Übermittlung der Daten unterbleibt, soweit die Weitergabe der Daten unverhältnismäßig wäre.
 
 (2) Erfolgt die Übermittlung auf Ersuchen der empfangenden Stelle, trägt die empfangende Stelle die Verantwortung.
 
@@ -231,6 +243,8 @@
 
 2. mit der Zentralstelle für Sanktionsdurchsetzung bei der Überprüfung solcher Informationen zusammenzuarbeiten.
 
+Eine Meldung nach Satz 1 Nummer 1 ist nicht erforderlich, soweit gegenüber der Zentralstelle für Sanktionsdurchsetzung eine Meldung über Gelder oder wirtschaftliche Ressourcen nach einer anderen Rechtsvorschrift abgegeben wurde.
+
 (2) Die Meldung nach Absatz 1 Satz 1 Nummer 1 muss den Namen oder die Firma des betroffenen Ausländers oder Inländers sowie Angaben zur Art und zum Wert der von ihr erfassten Gelder oder wirtschaftlichen Ressourcen enthalten. Sie muss den Absender erkennen lassen.
 
 (3) Die Zentralstelle für Sanktionsdurchsetzung, die Deutsche Bundesbank und das Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA) unterrichten sich gegenseitig unverzüglich nach Eingang einer Meldung nach Absatz 1 Satz 1 Nummer 1 über Gelder oder wirtschaftliche Ressourcen.
@@ -263,6 +277,8 @@
 
 2. in einem Verfahren nach § 11 der Eigentümer oder wirtschaftlich Berechtigte bestimmter Gelder oder wirtschaftlicher Ressourcen unbekannt geblieben ist oder Zweifel an dessen Eigentum oder wirtschaftlicher Berechtigung bestehen.
 
+Satz 1 gilt entsprechend, wenn eine vorläufige Beschränkung nach § 5a des Außenwirtschaftsgesetzes oder ein Verfügungs- oder Bereitstellungsverbot aufgrund einer vollziehbaren Anordnung nach § 6 Absatz 1 Satz 2 des Außenwirtschaftsgesetzes besteht.
+
 (2) Zur Durchführung von Ermittlungen nach Absatz 1 stehen der Zentralstelle für Sanktionsdurchsetzung die Befugnisse nach Abschnitt 2 zu.
 
 (3) Haben die Ermittlungen nach den Absätzen 1 und 2 ergeben, dass die Gelder oder wirtschaftlichen Ressourcen in einer Art und Weise in Verbindung mit einer Person oder Personengesellschaft im Sinne von Absatz 1 Nummer 1 stehen, dass sie einer Verfügungsbeschränkung unterliegen, sind diese Informationen in das Register nach § 14 aufzunehmen.
@@ -291,6 +307,8 @@ Widerspruch und Anfechtungsklage gegen Verwaltungsakte nach diesem Gesetz haben 
 
 3. Angaben zu Vermögenswerten, zu denen nachvollziehbare Hinweise vorliegen, dass sie von bestimmten Personen oder Personengesellschaften kontrolliert werden, die nach einem im Amtsblatt der Europäischen Gemeinschaften oder der Europäischen Union veröffentlichten unmittelbar geltenden Rechtsakt der Europäischen Gemeinschaften oder der Europäischen Union, der der Durchführung einer vom Rat der Europäischen Union im Bereich der Gemeinsamen Außen- und Sicherheitspolitik beschlossenen wirtschaftlichen Sanktionsmaßnahme dient, einem Bereitstellungsverbot unterliegen und bei denen an einer Eigentümerschaft oder wirtschaftlichen Berechtigung anderer Personen oder Personengesellschaften nach dem Abschluss eines Verfahrens nach den §§ 11 oder 12 durch Tatsachen begründete Zweifel bestehen.
 
+Im Falle des Satzes 1 Nummer 3 werden nur erhebliche Vermögenswerte von Personen oder Personengesellschaften erfasst. Erhebliche Vermögenswerte sind Gelder oder wirtschaftliche Ressourcen, die zum Zeitpunkt der Eintragung in ihrem Wert über jeweils 100 000 Euro hinausgehen. Die Eintragungen nach diesem Absatz sind mit Wegfall der jeweils zugrundeliegenden Verfügungsbeschränkung unverzüglich zu löschen.
+
 (2) Zu den Sachverhalten nach Absatz 1 werden die folgenden Angaben gespeichert und einander zugeordnet:
 
 1. Name und Geburtsdatum von sanktionsbefangenen Personen nach Absatz 1,
@@ -311,7 +329,11 @@ Widerspruch und Anfechtungsklage gegen Verwaltungsakte nach diesem Gesetz haben 
 
 (5) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, im Einvernehmen mit dem Bundesministerium für Wirtschaft und Klimaschutz und dem Auswärtigen Amt folgende Einzelheiten zu regeln:
 
-1. die technischen und organisatorischen Voraussetzungen für a)die Speicherung von Daten im Register,b)die Übermittlung von Daten an die Registerbehörde einschließlich des automatisierten Abrufverfahrens, die Speicherung von Daten im Register, die Übermittlung von Daten an die Registerbehörde einschließlich des automatisierten Abrufverfahrens,
+1. die technischen und organisatorischen Voraussetzungen für
+
+a) die Speicherung von Daten im Register,
+
+b) die Übermittlung von Daten an die Registerbehörde einschließlich des automatisierten Abrufverfahrens,
 
 2. die erforderlichen datenschutzrechtlichen Vorgaben für die elektronische Kommunikation mit der Registerbehörde.
 
@@ -358,3 +380,5 @@ Ist eine Straftat nach § 16 oder eine Ordnungswidrigkeit nach § 17 begangen wo
 1. Gegenstände, auf die sich die Straftat oder die Ordnungswidrigkeit bezieht, oder
 
 2. Gegenstände, die zu ihrer Begehung oder Vorbereitung gebraucht worden oder bestimmt gewesen sind,
+
+eingezogen werden. § 74a des Strafgesetzbuches und § 23 des Gesetzes über Ordnungswidrigkeiten sind anzuwenden.

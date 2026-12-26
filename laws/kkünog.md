@@ -1,5 +1,4 @@
-# Gesetz zu Übergangsregelungen zur Neuorganisation der vertragsärztlichen
-Selbstverwaltung und Organisation der Krankenkassen
+# Gesetz zu Übergangsregelungen zur Neuorganisation der vertragsärztlichen Selbstverwaltung und Organisation der Krankenkassen
 
 **Abkürzung:** KKÜNOG
 **Ausfertigungsdatum:** 2003-11-14
@@ -7,8 +6,7 @@ Selbstverwaltung und Organisation der Krankenkassen
 
 ---
 
-### § 1 — Durchführung von Organisationsänderungen bei einzelnen Kassenärztlichen
-Vereinigungen
+### § 1 — Durchführung von Organisationsänderungen bei einzelnen Kassenärztlichen Vereinigungen
 
 Die zu vereinigenden Kassenärztlichen Vereinigungen haben die nach § 77 Abs. 1 und 2 des Fünften Buches Sozialgesetzbuch in der ab 1. Januar 2005 geltenden Fassung erforderlichen Organisationsänderungen im Einvernehmen mit den für die Sozialversicherung zuständigen obersten Verwaltungsbehörden der Länder bis zum 30. Juni 2004 durchzuführen.
 
@@ -40,12 +38,10 @@ Die Vertreterversammlung nach § 4 wählt bis zum 31. März 2005 den Vorstand so
 
 (4) Richtlinien und sonstige Beschlüsse der Ausschüsse nach den §§ 91, 137c, 137e des Fünften Buches Sozialgesetzbuch und Vereinbarungen nach § 137 Abs. 1 des Fünften Buches Sozialgesetzbuch in der bis zum Inkrafttreten dieses Gesetzes geltenden Fassung bleiben bestehen; sie können vom Gemeinsamen Bundesausschuss geändert und aufgehoben werden.
 
-### § 7 — Moratorium für die Öffnung neu errichteter Betriebs- und
-Innungskrankenkassen
+### § 7 — Moratorium für die Öffnung neu errichteter Betriebs- und Innungskrankenkassen
 
 Neu errichtete Betriebs- und Innungskrankenkassen, bei denen die Abstimmung nach § 148 Abs. 2 und § 158 Abs. 2 des Fünften Buches Sozialgesetzbuch am 9. September 2003 noch nicht durchgeführt worden ist, können bis zum 31. Dezember 2008 in ihren Satzungen keine Regelungen nach § 173 Abs. 2 Satz 1 Nr. 4 des Fünften Buches Sozialgesetzbuch vorsehen.
 
-### § 8 — Weitergeltung des Gesetzes zur Stabilisierung des Mitgliederkreises von
-Bundesknappschaft und See-Krankenkasse
+### § 8 — Weitergeltung des Gesetzes zur Stabilisierung des Mitgliederkreises von Bundesknappschaft und See-Krankenkasse
 
 § 1 des Gesetzes zur Stabilisierung des Mitgliederkreises von Bundesknappschaft und See-Krankenkasse vom 19. April 2000 (BGBl. I S. 571) wird durch die Vorschriften dieses Gesetzes nicht berührt.

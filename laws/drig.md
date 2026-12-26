@@ -2,7 +2,8 @@
 
 **Abkürzung:** DRiG
 **Ausfertigungsdatum:** 1961-09-08
-**Stand:** Neugefasst durch Bek. v. 19.4.1972 I 713;
+**Stand:** zuletzt geändert durch Art. 9 G v. 22.10.2024 I Nr. 320
+**Hinweis:** Neugefasst durch Bek. v. 19.4.1972 I 713;
 
 ---
 
@@ -70,6 +71,8 @@ Die Richter stehen im Dienst des Bundes oder eines Landes.
 
 4. einem Rechtsanwalt
 
+sowie bei einer oder mehreren Wahlstationen, bei denen eine sachgerechte Ausbildung gewährleistet ist.
+
 (3) Die Ausbildung kann in angemessenem Umfang bei überstaatlichen, zwischenstaatlichen oder ausländischen Ausbildungsstellen oder ausländischen Rechtsanwälten stattfinden. Eine Ausbildung an einer rechtswissenschaftlichen Fakultät sowie an der Deutschen Hochschule für Verwaltungswissenschaften Speyer kann angerechnet werden. Das Landesrecht kann bestimmen, dass die Ausbildung nach Absatz 2 Nr. 1 zum Teil bei einem Gericht der Arbeitsgerichtsbarkeit, die Ausbildung nach Absatz 2 Nr. 3 zum Teil bei einem Gericht der Verwaltungs-, der Finanz- oder der Sozialgerichtsbarkeit stattfinden kann.
 
 (4) Eine Pflichtstation dauert mindestens drei Monate, die Pflichtstation bei einem Rechtsanwalt neun Monate; das Landesrecht kann bestimmen, dass die Ausbildung nach Absatz 2 Nr. 4 bis zu einer Dauer von drei Monaten bei einem Notar, einem Unternehmen, einem Verband oder bei einer sonstigen Ausbildungsstelle stattfinden kann, bei der eine sachgerechte rechtsberatende Ausbildung gewährleistet ist. Der Vorbereitungsdienst kann im Einzelfall aus zwingenden Gründen verlängert werden, nicht jedoch wegen unzureichender Leistungen.
@@ -81,6 +84,8 @@ Die Richter stehen im Dienst des Bundes oder eines Landes.
 1. mindestens eines Kindes unter 18 Jahren oder
 
 2. eines laut ärztlichen Gutachtens pflegebedürftigen Ehegatten, Lebenspartners oder in gerader Linie Verwandten.
+
+Liegen besondere persönliche Gründe vor, die in Art und Umfang den in Satz 1 genannten Gründen vergleichbar sind und eine besondere Härte darstellen, kann auf Antrag die Ableistung des Vorbereitungsdienstes in Teilzeit eröffnet werden. Für die Ableistung in Teilzeit wird der regelmäßige Dienst um ein Fünftel reduziert. Die Dauer des Vorbereitungsdienstes in Teilzeit beträgt zweieinhalb Jahre. Die Zeit der Verlängerung des Vorbereitungsdienstes ist in angemessener Weise auf die Pflichtstationen zu verteilen.
 
 (7) Das Nähere regelt das Landesrecht.
 
@@ -147,6 +152,8 @@ In das Richterverhältnis darf nur berufen werden, wer
 4. als Rechtsanwalt, Notar oder als Assessor bei einem Rechtsanwalt oder Notar,
 
 5. in anderen Berufen, wenn die Tätigkeit nach Art und Bedeutung wie die unter den Nummern 1 bis 4 genannten Tätigkeiten geeignet war, Kenntnisse und Erfahrungen für die Ausübung des Richteramts zu vermitteln.
+
+Die Anrechnung von mehr als zwei Jahren dieser Tätigkeiten setzt besondere Kenntnisse und Erfahrungen des zu Ernennenden voraus.
 
 ### § 11 — Ernennung auf Zeit
 
@@ -306,6 +313,8 @@ Wird gegen einen Richter durch Urteil eines deutschen Gerichts im Geltungsbereic
 
 4. Verwirkung eines Grundrechts gemäß Artikel 18 des Grundgesetzes,
 
+so endet das Richterverhältnis mit der Rechtskraft dieses Urteils, ohne daß es einer weiteren gerichtlichen Entscheidung bedarf.
+
 ## Abschnitt 4: Unabhängigkeit des Richters
 
 ### § 25 — Grundsatz
@@ -352,6 +361,8 @@ Der Richter ist unabhängig und nur dem Gesetz unterworfen.
 
 4. bei Veränderung der Gerichtsorganisation (§ 32)
 
+in ein anderes Amt versetzt oder seines Amtes enthoben werden.
+
 (2) Die Versetzung oder Amtsenthebung kann - außer im Fall des Absatzes 1 Nr. 4 - nur auf Grund rechtskräftiger richterlicher Entscheidung ausgesprochen werden.
 
 (3) Der Versetzung steht es gleich, wenn ein Richter, der mehrere Richterämter innehat, eines Amtes enthoben wird.
@@ -365,6 +376,8 @@ Ein Richter auf Lebenszeit oder ein Richter auf Zeit kann
 2. in den einstweiligen Ruhestand oder
 
 3. in den Ruhestand
+
+versetzt werden, wenn Tatsachen außerhalb seiner richterlichen Tätigkeit eine Maßnahme dieser Art zwingend gebieten, um eine schwere Beeinträchtigung der Rechtspflege abzuwenden.
 
 ### § 32 — Veränderung der Gerichtsorganisation
 
@@ -407,6 +420,8 @@ In einem Verfahren nach § 18 Abs. 3, § 19 Abs. 3, § 21 Abs. 3, §§ 30 und 34
 ### § 38 — Richtereid
 
 (1) Der Richter hat folgenden Eid in öffentlicher Sitzung eines Gerichts zu leisten:
+
+"Ich schwöre, das Richteramt getreu dem Grundgesetz für die Bundesrepublik Deutschland und getreu dem Gesetz auszuüben, nach bestem Wissen und Gewissen ohne Ansehen der Person zu urteilen und nur der Wahrheit und Gerechtigkeit zu dienen, so wahr mir Gott helfe."
 
 (2) Der Eid kann ohne die Worte "so wahr mir Gott helfe" geleistet werden.
 
@@ -474,7 +489,13 @@ Der Richter hat über den Hergang bei der Beratung und Abstimmung auch nach Been
 
 (2) Der ehrenamtliche Richter ist vor seiner ersten Dienstleistung in öffentlicher Sitzung des Gerichts durch den Vorsitzenden zu vereidigen. Die Vereidigung gilt für die Dauer des Amtes, bei erneuter Bestellung auch für die sich unmittelbar anschließende Amtszeit. Der Schwörende soll bei der Eidesleistung die rechte Hand erheben.
 
+(3) Der ehrenamtliche Richter leistet den Eid, indem er die Worte spricht: "Ich schwöre, die Pflichten eines ehrenamtlichen Richters getreu dem Grundgesetz für die Bundesrepublik Deutschland und getreu dem Gesetz zu erfüllen, nach bestem Wissen und Gewissen ohne Ansehen der Person zu urteilen und nur der Wahrheit und Gerechtigkeit zu dienen, so wahr mir Gott helfe." Der Eid kann ohne die Worte "so wahr mir Gott helfe" geleistet werden. Hierüber ist der Schwörende vor der Eidesleistung durch den Vorsitzenden zu belehren.
+
+(4) Gibt ein ehrenamtlicher Richter an, daß er aus Glaubens- oder Gewissensgründen keinen Eid leisten wolle, so spricht er die Worte: "Ich gelobe, die Pflichten eines ehrenamtlichen Richters getreu dem Grundgesetz für die Bundesrepublik Deutschland und getreu dem Gesetz zu erfüllen, nach bestem Wissen und Gewissen ohne Ansehen der Person zu urteilen und nur der Wahrheit und Gerechtigkeit zu dienen." Das Gelöbnis steht dem Eid gleich.
+
 (5) Gibt ein ehrenamtlicher Richter an, daß er als Mitglied einer Religions- oder Bekenntnisgemeinschaft eine Beteuerungsformel dieser Gemeinschaft verwenden wolle, so kann er diese dem Eid oder dem Gelöbnis anfügen.
+
+(6) Die ehrenamtlichen Richter in der Finanzgerichtsbarkeit leisten den Eid dahin, die Pflichten eines ehrenamtlichen Richters getreu dem Grundgesetz für die Bundesrepublik Deutschland und getreu dem Gesetz zu erfüllen, das Steuergeheimnis zu wahren, nach bestem Wissen und Gewissen ohne Ansehen der Person zu urteilen und nur der Wahrheit und Gerechtigkeit zu dienen. Dies gilt für das Gelöbnis entsprechend.
 
 (7) Für ehrenamtliche Richter bei den Gerichten der Länder können der Eid und das Gelöbnis eine zusätzliche Verpflichtung auf die Landesverfassung enthalten.
 
@@ -502,6 +523,53 @@ In Angelegenheiten der Richter im Bundesdienst wirkt im Bundespersonalausschuß 
 
 (2) Der Eintritt in den Ruhestand kann nicht hinausgeschoben werden.
 
+(3) Richter auf Lebenszeit, die vor dem 1. Januar 1947 geboren sind, erreichen die Regelaltersgrenze mit Vollendung des 65. Lebensjahres. Für Richter auf Lebenszeit, die nach dem 31. Dezember 1946 geboren sind, wird die Regelaltersgrenze wie folgt angehoben:
+
+| Geburtsjahr | Anhebung um Monate | Altersgrenze |  |
+| --- | --- | --- | --- |
+| Jahr | Monat |  |  |
+| 1947 | 1 | 65 | 1 |
+| 1948 | 2 | 65 | 2 |
+| 1949 | 3 | 65 | 3 |
+| 1950 | 4 | 65 | 4 |
+| 1951 | 5 | 65 | 5 |
+| 1952 | 6 | 65 | 6 |
+| 1953 | 7 | 65 | 7 |
+| 1954 | 8 | 65 | 8 |
+| 1955 | 9 | 65 | 9 |
+| 1956 | 10 | 65 | 10 |
+| 1957 | 11 | 65 | 11 |
+| 1958 | 12 | 66 | 0 |
+| 1959 | 14 | 66 | 2 |
+| 1960 | 16 | 66 | 4 |
+| 1961 | 18 | 66 | 6 |
+| 1962 | 20 | 66 | 8 |
+| 1963 | 22 | 66 | 10 |
+
+(4) Richter auf Lebenszeit sind auf ihren Antrag in den Ruhestand zu versetzen, wenn sie das 62. Lebensjahr vollendet haben und schwerbehindert im Sinne des § 2 Abs. 2 des Neunten Buches Sozialgesetzbuch sind. Richter auf Lebenszeit, die schwerbehindert im Sinne des § 2 Abs. 2 des Neunten Buches Sozialgesetzbuch und vor dem 1. Januar 1952 geboren sind, sind auf ihren Antrag in den Ruhestand zu versetzen, wenn sie das 60. Lebensjahr vollendet haben. Für Richter, die schwerbehindert im Sinne des § 2 Abs. 2 des Neunten Buches Sozialgesetzbuch und nach dem 31. Dezember 1951 geboren sind, wird die Altersgrenze wie folgt angehoben:
+
+| Geburtsjahr Geburtsmonat | Anhebung um Monate | Altersgrenze |  |
+| --- | --- | --- | --- |
+| Jahr | Monat |  |  |
+| 1952 |  |  |  |
+| Januar | 1 | 60 | 1 |
+| Februar | 2 | 60 | 2 |
+| März | 3 | 60 | 3 |
+| April | 4 | 60 | 4 |
+| Mai | 5 | 60 | 5 |
+| Juni–Dezember | 6 | 60 | 6 |
+| 1953 | 7 | 60 | 7 |
+| 1954 | 8 | 60 | 8 |
+| 1955 | 9 | 60 | 9 |
+| 1956 | 10 | 60 | 10 |
+| 1957 | 11 | 60 | 11 |
+| 1958 | 12 | 61 | 0 |
+| 1959 | 14 | 61 | 2 |
+| 1960 | 16 | 61 | 4 |
+| 1961 | 18 | 61 | 6 |
+| 1962 | 20 | 61 | 8 |
+| 1963 | 22 | 61 | 10 |
+
 (5) Richter auf Lebenszeit sind auf ihren Antrag in den Ruhestand zu versetzen, wenn sie das 63. Lebensjahr vollendet haben.
 
 (6) § 147 Absatz 2 des Bundesbeamtengesetzes gilt entsprechend.
@@ -513,6 +581,14 @@ In Angelegenheiten der Richter im Bundesdienst wirkt im Bundespersonalausschuß 
 1. Teilzeitbeschäftigung bis zur Hälfte des regelmäßigen Dienstes,
 
 2. ein Urlaub ohne Dienstbezüge bis zur Dauer von drei Jahren mit der Möglichkeit der Verlängerung
+
+zu bewilligen, wenn er
+
+a) mindestens ein Kind unter achtzehn Jahren oder
+
+b) einen nach ärztlichem Gutachten pflegebedürftigen sonstigen Angehörigen
+
+tatsächlich betreut oder pflegt.
 
 (2) Die Dauer des Urlaubs im Sinne des Absatzes 1 darf auch in Verbindung mit Urlaub nach § 48b Abs. 1 zwölf Jahre nicht überschreiten. Der Antrag auf Verlängerung einer Teilzeitbeschäftigung oder eines Urlaubs ist spätestens sechs Monate vor Ablauf der genehmigten Freistellung zu stellen.
 
@@ -588,6 +664,8 @@ Für die Befugnisse und Pflichten des Richterrats gelten § 2 Absatz 1, §§ 65 
 
 2. den anderen obersten Gerichtshöfen des Bundes aus dem Präsidenten als Vorsitzendem, seinem ständigen Vertreter, einem vom Präsidium aus seiner Mitte gewählten Mitglied und zwei weiteren Mitgliedern.
 
+Ist kein ständiger Vertreter ernannt, so wirkt an seiner Stelle der dienstälteste, bei gleichem Dienstalter der lebensälteste Vorsitzende Richter mit. Die weiteren Mitglieder werden von den Richtern des Gerichts, bei dem der Präsidialrat errichtet ist, geheim und unmittelbar gewählt. § 51 Abs. 2 gilt entsprechend.
+
 (2) An die Stelle der beiden von den Richtern des Bundesverwaltungsgerichts gewählten Mitglieder treten in Angelegenheiten der Richter der Truppendienstgerichte zwei von den Richtern dieser Gerichte gewählte Mitglieder; Absatz 1 Satz 5 und 6 gilt entsprechend.
 
 (3) Für die Richter des Bundespatentgerichts wird ein Präsidialrat errichtet; er besteht aus dem Präsidenten als Vorsitzendem, seinem ständigen Vertreter, zwei vom Präsidium aus seiner Mitte gewählten Mitgliedern und drei weiteren Mitgliedern. Absatz 1 Satz 5 und 6 gilt entsprechend.
@@ -650,9 +728,31 @@ Für Rechtsstreitigkeiten aus der Bildung oder Tätigkeit der Richtervertretunge
 
 2. über die Versetzung im Interesse der Rechtspflege;
 
-3. bei Richtern auf Lebenszeit oder auf Zeit über diea)Nichtigkeit einer Ernennung,b)Rücknahme einer Ernennung,c)Entlassung,d)Versetzung in den Ruhestand wegen Dienstunfähigkeit,e)eingeschränkte Verwendung wegen begrenzter Dienstfähigkeit; Nichtigkeit einer Ernennung, Rücknahme einer Ernennung, Entlassung, Versetzung in den Ruhestand wegen Dienstunfähigkeit, eingeschränkte Verwendung wegen begrenzter Dienstfähigkeit;
+3. bei Richtern auf Lebenszeit oder auf Zeit über die
 
-4. bei Anfechtunga)einer Maßnahme wegen Veränderung der Gerichtsorganisation,b)der Abordnung eines Richters gemäß § 37 Abs. 3,c)einer Verfügung, durch die ein Richter auf Probe oder kraft Auftrags entlassen, durch die seine Ernennung zurückgenommen oder die Nichtigkeit seiner Ernennung festgestellt oder durch die er wegen Dienstunfähigkeit in den Ruhestand versetzt wird,d)der Heranziehung zu einer Nebentätigkeit,e)einer Maßnahme der Dienstaufsicht aus den Gründen des § 26 Abs. 3,f)einer Verfügung über Ermäßigung des Dienstes oder Beurlaubung nach §§ 48a bis 48c. einer Maßnahme wegen Veränderung der Gerichtsorganisation, der Abordnung eines Richters gemäß § 37 Abs. 3, einer Verfügung, durch die ein Richter auf Probe oder kraft Auftrags entlassen, durch die seine Ernennung zurückgenommen oder die Nichtigkeit seiner Ernennung festgestellt oder durch die er wegen Dienstunfähigkeit in den Ruhestand versetzt wird, der Heranziehung zu einer Nebentätigkeit, einer Maßnahme der Dienstaufsicht aus den Gründen des § 26 Abs. 3, einer Verfügung über Ermäßigung des Dienstes oder Beurlaubung nach §§ 48a bis 48c.
+a) Nichtigkeit einer Ernennung,
+
+b) Rücknahme einer Ernennung,
+
+c) Entlassung,
+
+d) Versetzung in den Ruhestand wegen Dienstunfähigkeit,
+
+e) eingeschränkte Verwendung wegen begrenzter Dienstfähigkeit;
+
+4. bei Anfechtung
+
+a) einer Maßnahme wegen Veränderung der Gerichtsorganisation,
+
+b) der Abordnung eines Richters gemäß § 37 Abs. 3,
+
+c) einer Verfügung, durch die ein Richter auf Probe oder kraft Auftrags entlassen, durch die seine Ernennung zurückgenommen oder die Nichtigkeit seiner Ernennung festgestellt oder durch die er wegen Dienstunfähigkeit in den Ruhestand versetzt wird,
+
+d) der Heranziehung zu einer Nebentätigkeit,
+
+e) einer Maßnahme der Dienstaufsicht aus den Gründen des § 26 Abs. 3,
+
+f) einer Verfügung über Ermäßigung des Dienstes oder Beurlaubung nach §§ 48a bis 48c.
 
 (2) Das Dienstgericht des Bundes entscheidet auch über die Revision gegen Urteile der Dienstgerichte der Länder (§ 79).
 
@@ -778,9 +878,31 @@ Das Dienstgericht entscheidet
 
 2. über die Versetzung im Interesse der Rechtspflege;
 
-3. bei Richtern auf Lebenszeit oder auf Zeit über diea)Nichtigkeit einer Ernennung,b)Rücknahme einer Ernennung,c)Entlassung,d)Versetzung in den Ruhestand wegen Dienstunfähigkeit,e)eingeschränkte Verwendung wegen begrenzter Dienstfähigkeit; Nichtigkeit einer Ernennung, Rücknahme einer Ernennung, Entlassung, Versetzung in den Ruhestand wegen Dienstunfähigkeit, eingeschränkte Verwendung wegen begrenzter Dienstfähigkeit;
+3. bei Richtern auf Lebenszeit oder auf Zeit über die
 
-4. bei Anfechtunga)einer Maßnahme wegen Veränderung der Gerichtsorganisation,b)der Abordnung eines Richters gemäß § 37 Abs. 3,c)einer Verfügung, durch die ein Richter auf Probe oder kraft Auftrags entlassen, durch die seine Ernennung zurückgenommen oder die Nichtigkeit seiner Ernennung festgestellt oder durch die er wegen Dienstunfähigkeit in den Ruhestand versetzt wird,d)der Heranziehung zu einer Nebentätigkeit,e)einer Maßnahme der Dienstaufsicht aus den Gründen des § 26 Abs. 3,f)einer Verfügung über Ermäßigung des Dienstes oder Beurlaubung. einer Maßnahme wegen Veränderung der Gerichtsorganisation, der Abordnung eines Richters gemäß § 37 Abs. 3, einer Verfügung, durch die ein Richter auf Probe oder kraft Auftrags entlassen, durch die seine Ernennung zurückgenommen oder die Nichtigkeit seiner Ernennung festgestellt oder durch die er wegen Dienstunfähigkeit in den Ruhestand versetzt wird, der Heranziehung zu einer Nebentätigkeit, einer Maßnahme der Dienstaufsicht aus den Gründen des § 26 Abs. 3, einer Verfügung über Ermäßigung des Dienstes oder Beurlaubung.
+a) Nichtigkeit einer Ernennung,
+
+b) Rücknahme einer Ernennung,
+
+c) Entlassung,
+
+d) Versetzung in den Ruhestand wegen Dienstunfähigkeit,
+
+e) eingeschränkte Verwendung wegen begrenzter Dienstfähigkeit;
+
+4. bei Anfechtung
+
+a) einer Maßnahme wegen Veränderung der Gerichtsorganisation,
+
+b) der Abordnung eines Richters gemäß § 37 Abs. 3,
+
+c) einer Verfügung, durch die ein Richter auf Probe oder kraft Auftrags entlassen, durch die seine Ernennung zurückgenommen oder die Nichtigkeit seiner Ernennung festgestellt oder durch die er wegen Dienstunfähigkeit in den Ruhestand versetzt wird,
+
+d) der Heranziehung zu einer Nebentätigkeit,
+
+e) einer Maßnahme der Dienstaufsicht aus den Gründen des § 26 Abs. 3,
+
+f) einer Verfügung über Ermäßigung des Dienstes oder Beurlaubung.
 
 ### § 79 — Rechtszug
 
@@ -882,6 +1004,8 @@ Wer am 1. Juli 2003 zum Richteramt befähigt ist, behält diese Befähigung.
 
 2. Prüfungsarbeiten in mindestens zwei der in Absatz 3 Satz 2 genannten Rechtsgebieten bestanden sind, davon mindestens eine Prüfungsarbeit auf dem Gebiet des Zivilrechts.
 
+Sofern die hinreichende Beherrschung eines der in Absatz 3 Satz 2 genannten Rechtsgebiete bereits im Rahmen der Prüfung nach Absatz 2 Satz 1 festgestellt wurde, gelten die Prüfungsarbeiten auf diesem Gebiet als bestanden.
+
 (5) Eine nicht bestandene Eignungsprüfung kann einmal wiederholt werden.
 
 (6) Die Feststellung der Gleichwertigkeit nach Absatz 1 oder Absatz 1a hat die Wirkung einer bestandenen ersten Prüfung im Sinne des § 5 Abs. 1.
@@ -940,8 +1064,44 @@ Für die Rechtsstellung der nach dem 1. Juni 1978 in die gesetzgebende Körpersc
 
 Dieses Gesetz tritt am 1. Juli 1962 in Kraft. Die §§ 114 und 116 treten jedoch bereits am Tage nach der Verkündung in Kraft.
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel III Sachgebiet A Abschnitte III und IV
+### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel III Sachgebiet A Abschnitte III und IV (BGBl. II 1990, 889, 929, 939) Abschnitt III - Maßgaben für die beigetretenen fünf Länder (Art. 1 Abs. 1 EinigVtr) - Abschnitt IV - Maßgaben für das Land Berlin -
 
-8. Deutsches Richtergesetz in der Fassung der Bekanntmachung vom 19. April 1972 (BGBl. I S. 713), zuletzt geändert durch Artikel 4 des Gesetzes vom 26. Juni 1990 (BGBl. I S. 1206), mit folgenden Maßgaben:a)bis x) (nicht mehr anzuwenden)y)Für das in Artikel 1 Abs. 1 des Vertrages genannte Gebiet gelten folgende Überleitungsvorschriften:aa)bis ii) (nicht mehr anzuwenden)jj)Ein an der Juristischen Hochschule Potsdam-Eiche oder einer vergleichbaren Einrichtung erworbener Abschluß berechtigt nicht zur Aufnahme eines gesetzlich geregelten juristischen Berufs.z)Für Staatsanwälte gilt folgendes:aa)u. bb) (nicht mehr anzuwenden)cc)Im übrigen gelten die Maßgaben a), b), c), e), h), k), p), q), v), w), y)aa), y)bb), y)ee), y)ff) und y)jj) sinngemäß. bis x) (nicht mehr anzuwenden) Für das in Artikel 1 Abs. 1 des Vertrages genannte Gebiet gelten folgende Überleitungsvorschriften:aa)bis ii) (nicht mehr anzuwenden)jj)Ein an der Juristischen Hochschule Potsdam-Eiche oder einer vergleichbaren Einrichtung erworbener Abschluß berechtigt nicht zur Aufnahme eines gesetzlich geregelten juristischen Berufs. bis ii) (nicht mehr anzuwenden) Ein an der Juristischen Hochschule Potsdam-Eiche oder einer vergleichbaren Einrichtung erworbener Abschluß berechtigt nicht zur Aufnahme eines gesetzlich geregelten juristischen Berufs. Für Staatsanwälte gilt folgendes:aa)u. bb) (nicht mehr anzuwenden)cc)Im übrigen gelten die Maßgaben a), b), c), e), h), k), p), q), v), w), y)aa), y)bb), y)ee), y)ff) und y)jj) sinngemäß. u. bb) (nicht mehr anzuwenden) Im übrigen gelten die Maßgaben a), b), c), e), h), k), p), q), v), w), y)aa), y)bb), y)ee), y)ff) und y)jj) sinngemäß.
+Abschnitt III Bundesrecht tritt ... vorbehaltlich der Sonderregelung für das Land Berlin in Abschnitt IV in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft: ...
+
+8. Deutsches Richtergesetz in der Fassung der Bekanntmachung vom 19. April 1972 (BGBl. I S. 713), zuletzt geändert durch Artikel 4 des Gesetzes vom 26. Juni 1990 (BGBl. I S. 1206),
+
+mit folgenden Maßgaben:
+
+a) bis x) (nicht mehr anzuwenden)
+
+y) Für das in Artikel 1 Abs. 1 des Vertrages genannte Gebiet gelten folgende Überleitungsvorschriften:
+
+aa) bis ii) (nicht mehr anzuwenden)
+
+jj) Ein an der Juristischen Hochschule Potsdam-Eiche oder einer vergleichbaren Einrichtung erworbener Abschluß berechtigt nicht zur Aufnahme eines gesetzlich geregelten juristischen Berufs.
+
+z) Für Staatsanwälte gilt folgendes:
+
+aa) u. bb) (nicht mehr anzuwenden)
+
+cc) Im übrigen gelten die Maßgaben a), b), c), e), h), k), p), q), v), w), y)aa), y)bb), y)ee), y)ff) und y)jj) sinngemäß.
+
+...
+
+28. (nicht mehr anzuwenden)
+
+Abschnitt IV ...
+
+3. Für folgende in Abschnitt III genannte Rechtsvorschriften gelten im Land Berlin folgende Besonderheiten:
+
+...
+
+b) (nicht mehr anzuwenden)
+
+...
+
+j) (nicht mehr anzuwenden)
+
+...
 
 > Abschn. III Nr. 8 Buchst. i Kursivdruck: Nicht mehr anzuwenden gem. § 17 Nr. 1 Buchst. e nach Maßgabe d. § 14 G v. 26.6.1992 I 1147 (RpflAnpG) mWv 1.7.1992

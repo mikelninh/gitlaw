@@ -1,7 +1,4 @@
-# Gesetz zu dem Zusatzabkommen vom 2. November 1984 zum Abkommen vom 30.
-April 1964 zwischen der Bundesrepublik Deutschland und der Republik Türkei über
-Soziale Sicherheit und zu der Vereinbarung vom 2. November 1984 zur
-Durchführung des Abkommens
+# Gesetz zu dem Zusatzabkommen vom 2. November 1984 zum Abkommen vom 30. April 1964 zwischen der Bundesrepublik Deutschland und der Republik Türkei über Soziale Sicherheit und zu der Vereinbarung vom 2. November 1984 zur Durchführung des Abkommens
 
 **Abkürzung:** SozSichAbkÄndAbk2ZAbkTURG
 **Ausfertigungsdatum:** 1986-12-11

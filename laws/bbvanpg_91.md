@@ -1,5 +1,4 @@
-# Gesetz über die Anpassung von Dienst- und Versorgungsbezügen in Bund und
-Ländern 1991
+# Gesetz über die Anpassung von Dienst- und Versorgungsbezügen in Bund und Ländern 1991
 
 **Abkürzung:** BBVAnpG 91
 **Ausfertigungsdatum:** 1992-02-21
@@ -11,8 +10,7 @@ Ländern 1991
 
 Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:
 
-## Art 1: Anpassung von Dienst- und
-Versorgungsbezügen in Bund und Ländern
+## Art 1: Anpassung von Dienst- und Versorgungsbezügen in Bund und Ländern
 
 ### (XXXX) §§ 1 bis 5 — (weggefallen)
 
@@ -26,8 +24,7 @@ Versorgungsbezügen in Bund und Ländern
 
 (4) Die Anpassung der Versorgungsbezüge nach den Absätzen 1 und 2 gilt nicht als Erhöhung der beamtenrechtlichen Versorgungsbezüge im Sinne des § 57 Abs. 2 Satz 2 und des § 58 Abs. 2 Satz 1 des Beamtenversorgungsgesetzes. Satz 1 gilt entsprechend in den Fällen des § 73 Absatz 2 Satz 2 und des § 74 Absatz 2 Satz 1 des Soldatenversorgungsgesetzes.
 
-## Art 2: Sonstige Änderungen des
-Besoldungsrechts
+## Art 2: Sonstige Änderungen des Besoldungsrechts
 
 ### (XXXX) §§ 1 und 2 — (weggefallen)
 

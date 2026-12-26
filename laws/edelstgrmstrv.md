@@ -1,6 +1,4 @@
-# Verordnung über das Berufsbild und über die Prüfungsanforderungen im
-praktischen und im fachtheoretischen Teil der Meisterprüfung für das
-Edelsteingraveur-Handwerk
+# Verordnung über das Berufsbild und über die Prüfungsanforderungen im praktischen und im fachtheoretischen Teil der Meisterprüfung für das Edelsteingraveur-Handwerk
 
 **Abkürzung:** EdelstGrMstrV
 **Ausfertigungsdatum:** 1992-08-10
@@ -15,6 +13,8 @@ Auf Grund des § 45 der Handwerksordnung in der Fassung der Bekanntmachung vom 2
 ## 1. Abschnitt: Berufsbild
 
 ### § 1 — Berufsbild
+
+(1) Dem Edelsteingraveur-Handwerk sind folgende Tätigkeiten zuzurechnen: Entwurf, Gestaltung, Anfertigung, Bearbeitung und Restaurierung von Schmuck sowie anderen Gegenständen aus Edelsteinen, synthetischen Steinen und künstlichen Produkten.
 
 (2) Dem Edelsteingraveur-Handwerk sind folgende Kenntnisse und Fertigkeiten zuzurechnen:
 
@@ -70,11 +70,9 @@ Auf Grund des § 45 der Handwerksordnung in der Fassung der Bekanntmachung vom 2
 
 26. Instandhalten der Betriebseinrichtungen, insbesondere der berufsbezogenen Werkzeuge, Geräte und Maschinen.
 
-## 2. Abschnitt: Prüfungsanforderungen in den
-Teilen I und II der Meisterprüfung
+## 2. Abschnitt: Prüfungsanforderungen in den Teilen I und II der Meisterprüfung
 
-### § 2 — Gliederung, Dauer und Bestehen der praktischen
-Prüfung (Teil I)
+### § 2 — Gliederung, Dauer und Bestehen der praktischen Prüfung (Teil I)
 
 (1) In Teil I sind eine Meisterprüfungsarbeit anzufertigen und eine Arbeitsprobe auszuführen. Bei der Bestimmung der Meisterprüfungsarbeit sollen die Vorschläge des Prüflings nach Möglichkeit berücksichtigt werden.
 
@@ -122,17 +120,83 @@ Prüfung (Teil I)
 
 (1) In Teil II sind Kenntnisse in den folgenden sechs Prüfungsfächern nachzuweisen:
 
-1. Technische Mathematik und Kalkulation:a)Berechnen von Längen, Flächen, Körpern und Gewichten, b)Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren; Berechnen von Längen, Flächen, Körpern und Gewichten, Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren;
+1. Technische Mathematik und Kalkulation:
 
-2. Gestalten und Darstellen:a)Gestaltungsgrundlagen, b)Entwerfen, Skizzieren, Zeichnen, perspektivisches Darstellen und Kolorieren, c)technisches Zeichnen, d)Modellieren; Gestaltungsgrundlagen, Entwerfen, Skizzieren, Zeichnen, perspektivisches Darstellen und Kolorieren, technisches Zeichnen, Modellieren;
+a) Berechnen von Längen, Flächen, Körpern und Gewichten,
 
-3. Kunstgeschichte:a)Geschichte der Edelsteinbearbeitung, b)Geschichte der Graveurkunst, c)Symbolik, d)Heraldik, e)zeitgenössische Edelsteinbearbeitung; Geschichte der Edelsteinbearbeitung, Geschichte der Graveurkunst, Symbolik, Heraldik, zeitgenössische Edelsteinbearbeitung;
+b) Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren;
 
-4. Fachtechnologie:a)Vorkommen, Gewinnung, Arten, Eigenschaften und Verwendung der Werk- und Hilfsstoffe, b)Untersuchen und Bestimmen von Edelsteinen, synthetischen Steinen, künstlichen Produkten und organischen Substanzen, c)Werkzeuge, Geräte, Maschinen und Anlagen, d)Werkstoffbearbeitung, e)Oberflächenbearbeitung und -veredelung, f)Anwendung von Säuren, Basen, Salzen und Gasen, g)Gieß- und Abdruckverfahren, h)berufsbezogene technische Regeln, gewerbliche Vorschriften über den Verkehr mit Edelsteinen, synthetischen Steinen, künstlichen Produkten und organischen Substanzen, i)berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes, k)berufsbezogene Umwelt-, insbesondere Immissions- und Wasserschutz, einschließlich Entsorgung gasförmiger, flüssiger und fester Chemikalien; Vorkommen, Gewinnung, Arten, Eigenschaften und Verwendung der Werk- und Hilfsstoffe, Untersuchen und Bestimmen von Edelsteinen, synthetischen Steinen, künstlichen Produkten und organischen Substanzen, Werkzeuge, Geräte, Maschinen und Anlagen, Werkstoffbearbeitung, Oberflächenbearbeitung und -veredelung, Anwendung von Säuren, Basen, Salzen und Gasen, Gieß- und Abdruckverfahren, berufsbezogene technische Regeln, gewerbliche Vorschriften über den Verkehr mit Edelsteinen, synthetischen Steinen, künstlichen Produkten und organischen Substanzen, berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes, berufsbezogene Umwelt-, insbesondere Immissions- und Wasserschutz, einschließlich Entsorgung gasförmiger, flüssiger und fester Chemikalien;
+2. Gestalten und Darstellen:
 
-5. Allgemeine Edelsteinkunde:a)Kristallsysteme und -strukturen, b)Kristallphysik und -chemie:Feststellen von Härte, Spaltbarkeit, Bruch, Dichte, Wärmeleitvermögen und -beständigkeit sowie von elektrischen Eigenschaften, c)Kristalloptik:Bewerten von optischen Eigenschaften, einschließlich Farbe und Lichterscheinungen; Kristallsysteme und -strukturen, Kristallphysik und -chemie: Feststellen von Härte, Spaltbarkeit, Bruch, Dichte, Wärmeleitvermögen und -beständigkeit sowie von elektrischen Eigenschaften, Kristalloptik: Bewerten von optischen Eigenschaften, einschließlich Farbe und Lichterscheinungen;
+a) Gestaltungsgrundlagen,
 
-6. Spezielle Edelsteinkunde unter Berücksichtigung der materialspezifischen Bearbeitungstechnik:a)Edelsteine, b)rekonstruierte Steine, c)synthetische Steine, d)künstliche Produkte, e)Imitationen, f)Dubletten und Mixten, g)organische Substanzen. Edelsteine, rekonstruierte Steine, synthetische Steine, künstliche Produkte, Imitationen, Dubletten und Mixten, organische Substanzen.
+b) Entwerfen, Skizzieren, Zeichnen, perspektivisches Darstellen und Kolorieren,
+
+c) technisches Zeichnen,
+
+d) Modellieren;
+
+3. Kunstgeschichte:
+
+a) Geschichte der Edelsteinbearbeitung,
+
+b) Geschichte der Graveurkunst,
+
+c) Symbolik,
+
+d) Heraldik,
+
+e) zeitgenössische Edelsteinbearbeitung;
+
+4. Fachtechnologie:
+
+a) Vorkommen, Gewinnung, Arten, Eigenschaften und Verwendung der Werk- und Hilfsstoffe,
+
+b) Untersuchen und Bestimmen von Edelsteinen, synthetischen Steinen, künstlichen Produkten und organischen Substanzen,
+
+c) Werkzeuge, Geräte, Maschinen und Anlagen,
+
+d) Werkstoffbearbeitung,
+
+e) Oberflächenbearbeitung und -veredelung,
+
+f) Anwendung von Säuren, Basen, Salzen und Gasen,
+
+g) Gieß- und Abdruckverfahren,
+
+h) berufsbezogene technische Regeln, gewerbliche Vorschriften über den Verkehr mit Edelsteinen, synthetischen Steinen, künstlichen Produkten und organischen Substanzen,
+
+i) berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes,
+
+k) berufsbezogene Umwelt-, insbesondere Immissions- und Wasserschutz, einschließlich Entsorgung gasförmiger, flüssiger und fester Chemikalien;
+
+5. Allgemeine Edelsteinkunde:
+
+a) Kristallsysteme und -strukturen,
+
+b) Kristallphysik und -chemie:
+
+Feststellen von Härte, Spaltbarkeit, Bruch, Dichte, Wärmeleitvermögen und -beständigkeit sowie von elektrischen Eigenschaften,
+
+c) Kristalloptik:
+
+Bewerten von optischen Eigenschaften, einschließlich Farbe und Lichterscheinungen;
+
+6. Spezielle Edelsteinkunde unter Berücksichtigung der materialspezifischen Bearbeitungstechnik:
+
+a) Edelsteine,
+
+b) rekonstruierte Steine,
+
+c) synthetische Steine,
+
+d) künstliche Produkte,
+
+e) Imitationen,
+
+f) Dubletten und Mixten,
+
+g) organische Substanzen.
 
 (2) Die Prüfung ist schriftlich und mündlich durchzuführen.
 

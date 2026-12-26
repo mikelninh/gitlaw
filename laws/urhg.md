@@ -2,7 +2,7 @@
 
 **Abkürzung:** UrhG
 **Ausfertigungsdatum:** 1965-09-09
-**Stand:** Zuletzt geändert durch Art. 28 G v. 23.10.2024 I Nr. 323
+**Stand:** Zuletzt geändert durch Art. 2 G v. 26.5.2026 I Nr. 157
 
 ---
 
@@ -20,19 +20,19 @@ Die Urheber von Werken der Literatur, Wissenschaft und Kunst genießen für ihre
 
 (1) Zu den geschützten Werken der Literatur, Wissenschaft und Kunst gehören insbesondere:
 
-1.
+1. Sprachwerke, wie Schriftwerke, Reden und Computerprogramme;
 
-2.
+2. Werke der Musik;
 
-3.
+3. pantomimische Werke einschließlich der Werke der Tanzkunst;
 
-4.
+4. Werke der bildenden Künste einschließlich der Werke der Baukunst und der angewandten Kunst und Entwürfe solcher Werke;
 
-5.
+5. Lichtbildwerke einschließlich der Werke, die ähnlich wie Lichtbildwerke geschaffen werden;
 
-6.
+6. Filmwerke einschließlich der Werke, die ähnlich wie Filmwerke geschaffen werden;
 
-7.
+7. Darstellungen wissenschaftlicher oder technischer Art, wie Zeichnungen, Pläne, Karten, Skizzen, Tabellen und plastische Darstellungen.
 
 (2) Werke im Sinne dieses Gesetzes sind nur persönliche geistige Schöpfungen.
 
@@ -116,23 +116,23 @@ Der Urheber hat das Recht, eine Entstellung oder eine andere Beeinträchtigung s
 
 (1) Der Urheber hat das ausschließliche Recht, sein Werk in körperlicher Form zu verwerten; das Recht umfaßt insbesondere
 
-1.
+1. das Vervielfältigungsrecht (§ 16),
 
-2.
+2. das Verbreitungsrecht (§ 17),
 
-3.
+3. das Ausstellungsrecht (§ 18).
 
 (2) Der Urheber hat ferner das ausschließliche Recht, sein Werk in unkörperlicher Form öffentlich wiederzugeben (Recht der öffentlichen Wiedergabe). Das Recht der öffentlichen Wiedergabe umfasst insbesondere
 
-1.
+1. das Vortrags-, Aufführungs- und Vorführungsrecht (§ 19),
 
-2.
+2. das Recht der öffentlichen Zugänglichmachung (§ 19a),
 
-3.
+3. das Senderecht (§ 20),
 
-4.
+4. das Recht der Wiedergabe durch Bild- oder Tonträger (§ 21),
 
-5.
+5. das Recht der Wiedergabe von Funksendungen und von öffentlicher Zugänglichmachung (§ 22).
 
 (3) Die Wiedergabe ist öffentlich, wenn sie für eine Mehrzahl von Mitgliedern der Öffentlichkeit bestimmt ist. Zur Öffentlichkeit gehört jeder, der nicht mit demjenigen, der das Werk verwertet, oder mit den anderen Personen, denen das Werk in unkörperlicher Form wahrnehmbar oder zugänglich gemacht wird, durch persönliche Beziehungen verbunden ist.
 
@@ -150,9 +150,9 @@ Der Urheber hat das Recht, eine Entstellung oder eine andere Beeinträchtigung s
 
 (3) Vermietung im Sinne der Vorschriften dieses Gesetzes ist die zeitlich begrenzte, unmittelbar oder mittelbar Erwerbszwecken dienende Gebrauchsüberlassung. Als Vermietung gilt jedoch nicht die Überlassung von Originalen oder Vervielfältigungsstücken
 
-1.
+1. von Bauwerken und Werken der angewandten Kunst oder
 
-2.
+2. im Rahmen eines Arbeits- oder Dienstverhältnisses zu dem ausschließlichen Zweck, bei der Erfüllung von Verpflichtungen aus dem Arbeits- oder Dienstverhältnis benutzt zu werden.
 
 ### § 18 — Ausstellungsrecht
 
@@ -180,11 +180,13 @@ Das Senderecht ist das Recht, das Werk durch Funk, wie Ton- und Fernsehrundfunk,
 
 (1) Wird eine Satellitensendung innerhalb des Gebietes eines Mitgliedstaates der Europäischen Union oder Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum ausgeführt, so gilt sie ausschließlich als in diesem Mitgliedstaat oder Vertragsstaat erfolgt.
 
-(2) Wird eine Satellitensendung im Gebiet eines Staates ausgeführt, der weder Mitgliedstaat der Europäischen Union noch Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ist und in dem für das Recht der Satellitensendung das in Kapitel II der Richtlinie 93/83/EWG des Rates vom 27. September 1993 zur Koordinierung bestimmter urheber- und leistungsschutzrechtlicher Vorschriften betreffend Satellitenrundfunk und Kabelweiterverbreitung (ABl. EG Nr. L 248 S. 15) vorgesehene Schutzniveau nicht gewährleistet ist, so gilt sie als in dem Mitgliedstaat oder Vertragsstaat erfolgt, Das Senderecht ist im Fall der Nummer 1 gegenüber dem Betreiber der Erdfunkstation, im Fall der Nummer 2 gegenüber dem Sendeunternehmen geltend zu machen.
+(2) Wird eine Satellitensendung im Gebiet eines Staates ausgeführt, der weder Mitgliedstaat der Europäischen Union noch Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ist und in dem für das Recht der Satellitensendung das in Kapitel II der Richtlinie 93/83/EWG des Rates vom 27. September 1993 zur Koordinierung bestimmter urheber- und leistungsschutzrechtlicher Vorschriften betreffend Satellitenrundfunk und Kabelweiterverbreitung (ABl. EG Nr. L 248 S. 15) vorgesehene Schutzniveau nicht gewährleistet ist, so gilt sie als in dem Mitgliedstaat oder Vertragsstaat erfolgt,
 
-1.
+1. in dem die Erdfunkstation liegt, von der aus die programmtragenden Signale zum Satelliten geleitet werden, oder
 
-2.
+2. in dem das Sendeunternehmen seine Niederlassung hat, wenn die Voraussetzung nach Nummer 1 nicht gegeben ist.
+
+Das Senderecht ist im Fall der Nummer 1 gegenüber dem Betreiber der Erdfunkstation, im Fall der Nummer 2 gegenüber dem Sendeunternehmen geltend zu machen.
 
 (3) Satellitensendung im Sinne von Absatz 1 und 2 ist die unter der Kontrolle und Verantwortung des Sendeunternehmens stattfindende Eingabe der für den öffentlichen Empfang bestimmten programmtragenden Signale in eine ununterbrochene Übertragungskette, die zum Satelliten und zurück zur Erde führt.
 
@@ -192,9 +194,9 @@ Das Senderecht ist das Recht, das Werk durch Funk, wie Ton- und Fernsehrundfunk,
 
 (1) Das Recht, ein gesendetes Werk im Rahmen eines zeitgleich, unverändert und vollständig weiterübertragenen Programms weiterzusenden (Weitersendung), kann nur durch eine Verwertungsgesellschaft geltend gemacht werden. Dies gilt nicht für
 
-1.
+1. Rechte an einem Werk, das ausschließlich im Internet gesendet wird,
 
-2.
+2. Rechte, die ein Sendeunternehmen in Bezug auf seine Sendungen geltend macht.
 
 (1a) Bei der Weitersendung über einen Internetzugangsdienst ist Absatz 1 nur anzuwenden, wenn der Betreiber des Weitersendedienstes ausschließlich berechtigten Nutzern in einer gesicherten Umgebung Zugang zum Programm bietet.
 
@@ -206,9 +208,9 @@ Das Senderecht ist das Recht, das Werk durch Funk, wie Ton- und Fernsehrundfunk,
 
 (1) Ein ergänzender Online-Dienst eines Sendeunternehmens ist
 
-1.
+1. die Sendung von Programmen im Internet zeitgleich mit ihrer Sendung in anderer Weise,
 
-2.
+2. die öffentliche Zugänglichmachung bereits gesendeter Programme im Internet, die für einen begrenzten Zeitraum nach der Sendung abgerufen werden können, auch mit ergänzenden Materialien zum Programm.
 
 (2) Die Vervielfältigung und die öffentliche Wiedergabe von Werken zur Ausführung eines ergänzenden Online-Dienstes eines Sendeunternehmens in einem Mitgliedstaat der Europäischen Union oder einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum gelten ausschließlich als in dem Mitgliedstaat oder Vertragsstaat erfolgt, in dem das Sendeunternehmen seine Hauptniederlassung hat. Der Rechtsinhaber und das Sendeunternehmen können den Umfang von Nutzungsrechten für ergänzende Online-Dienste des Sendeunternehmens beschränken.
 
@@ -224,8 +226,7 @@ Das Senderecht ist das Recht, das Werk durch Funk, wie Ton- und Fernsehrundfunk,
 
 Das Recht der Wiedergabe durch Bild- oder Tonträger ist das Recht, Vorträge oder Aufführungen des Werkes mittels Bild- oder Tonträger öffentlich wahrnehmbar zu machen. § 19 Abs. 3 gilt entsprechend.
 
-### § 22 — Recht der Wiedergabe von Funksendungen und von öffentlicher
-Zugänglichmachung
+### § 22 — Recht der Wiedergabe von Funksendungen und von öffentlicher Zugänglichmachung
 
 Das Recht der Wiedergabe von Funksendungen und der Wiedergabe von öffentlicher Zugänglichmachung ist das Recht, Funksendungen und auf öffentlicher Zugänglichmachung beruhende Wiedergaben des Werkes durch Bildschirm, Lautsprecher oder ähnliche technische Einrichtungen öffentlich wahrnehmbar zu machen. § 19 Abs. 3 gilt entsprechend.
 
@@ -233,15 +234,17 @@ Das Recht der Wiedergabe von Funksendungen und der Wiedergabe von öffentlicher 
 
 (1) Bearbeitungen oder andere Umgestaltungen eines Werkes, insbesondere auch einer Melodie, dürfen nur mit Zustimmung des Urhebers veröffentlicht oder verwertet werden. Wahrt das neu geschaffene Werk einen hinreichenden Abstand zum benutzten Werk, so liegt keine Bearbeitung oder Umgestaltung im Sinne des Satzes 1 vor.
 
-(2) Handelt es sich um so bedarf bereits das Herstellen der Bearbeitung oder Umgestaltung der Zustimmung des Urhebers.
+(2) Handelt es sich um
 
-1.
+1. die Verfilmung eines Werkes,
 
-2.
+2. die Ausführung von Plänen und Entwürfen eines Werkes der bildenden Künste,
 
-3.
+3. den Nachbau eines Werkes der Baukunst oder
 
-4.
+4. die Bearbeitung oder Umgestaltung eines Datenbankwerkes,
+
+so bedarf bereits das Herstellen der Bearbeitung oder Umgestaltung der Zustimmung des Urhebers.
 
 (3) Auf ausschließlich technisch bedingte Änderungen eines Werkes bei Nutzungen nach § 44b Absatz 2, § 60d Absatz 1, § 60e Absatz 1 sowie § 60f Absatz 2 sind die Absätze 1 und 2 nicht anzuwenden.
 
@@ -259,17 +262,19 @@ Das Recht der Wiedergabe von Funksendungen und der Wiedergabe von öffentlicher 
 
 (1) Wird das Original eines Werkes der bildenden Künste oder eines Lichtbildwerkes weiterveräußert und ist hieran ein Kunsthändler oder Versteigerer als Erwerber, Veräußerer oder Vermittler beteiligt, so hat der Veräußerer dem Urheber einen Anteil des Veräußerungserlöses zu entrichten. Als Veräußerungserlös im Sinne des Satzes 1 gilt der Verkaufspreis ohne Steuern. Ist der Veräußerer eine Privatperson, so haftet der als Erwerber oder Vermittler beteiligte Kunsthändler oder Versteigerer neben ihm als Gesamtschuldner; im Verhältnis zueinander ist der Veräußerer allein verpflichtet. Die Verpflichtung nach Satz 1 entfällt, wenn der Veräußerungserlös weniger als 400 Euro beträgt.
 
-(2) Die Höhe des Anteils des Veräußerungserlöses beträgt: Der Gesamtbetrag der Folgerechtsvergütung aus einer Weiterveräußerung beträgt höchstens 12.500 Euro.
+(2) Die Höhe des Anteils des Veräußerungserlöses beträgt:
 
-1.
+1. 4 Prozent für den Teil des Veräußerungserlöses bis zu 50.000 Euro,
 
-2.
+2. 3 Prozent für den Teil des Veräußerungserlöses von 50.000,01 bis 200.000 Euro,
 
-3.
+3. 1 Prozent für den Teil des Veräußerungserlöses von 200.000,01 bis 350.000 Euro,
 
-4.
+4. 0,5 Prozent für den Teil des Veräußerungserlöses von 350.000,01 bis 500.000 Euro,
 
-5.
+5. 0,25 Prozent für den Teil des Veräußerungserlöses über 500.000 Euro.
+
+Der Gesamtbetrag der Folgerechtsvergütung aus einer Weiterveräußerung beträgt höchstens 12.500 Euro.
 
 (3) Das Folgerecht ist unveräußerlich. Der Urheber kann auf seinen Anteil im Voraus nicht verzichten.
 
@@ -359,9 +364,9 @@ Der Rechtsnachfolger des Urhebers hat die dem Urheber nach diesem Gesetz zustehe
 
 Die §§ 32, 32a, 32d bis 32f und 38 Absatz 4 finden zwingend Anwendung
 
-1.
+1. wenn auf den Nutzungsvertrag mangels einer Rechtswahl deutsches Recht anzuwenden wäre oder
 
-2.
+2. soweit Gegenstand des Vertrages maßgebliche Nutzungshandlungen im räumlichen Geltungsbereich dieses Gesetzes sind.
 
 ### § 32c — Vergütung für später bekannte Nutzungsarten
 
@@ -379,19 +384,21 @@ Die §§ 32, 32a, 32d bis 32f und 38 Absatz 4 finden zwingend Anwendung
 
 (2) Die Absätze 1 und 1a sind nicht anzuwenden, soweit
 
-1.
+1. der Urheber einen lediglich nachrangigen Beitrag zu einem Werk, einem Produkt oder einer Dienstleistung erbracht hat, es sei denn, der Urheber legt aufgrund nachprüfbarer Tatsachen klare Anhaltspunkte dafür dar, dass er die Auskunft für eine Vertragsanpassung (§ 32a Absatz 1 und 2) benötigt; nachrangig ist ein Beitrag insbesondere dann, wenn er den Gesamteindruck eines Werkes oder die Beschaffenheit eines Produktes oder einer Dienstleistung wenig prägt, etwa weil er nicht zum typischen Inhalt eines Werkes, eines Produktes oder einer Dienstleistung gehört, oder
 
-2.
+2. die Inanspruchnahme des Vertragspartners aus anderen Gründen unverhältnismäßig ist, insbesondere wenn der Aufwand für die Auskunft außer Verhältnis zu den Einnahmen aus der Werknutzung stünde.
 
 (3) Von den Absätzen 1 bis 2 kann nur durch eine Vereinbarung abgewichen werden, die auf einer gemeinsamen Vergütungsregel (§ 36) oder einem Tarifvertrag beruht. Im Fall des Satzes 1 wird vermutet, dass die kollektiven Vereinbarungen dem Urheber zumindest ein vergleichbares Maß an Transparenz wie die gesetzlichen Bestimmungen gewährleisten.
 
 ### § 32e — Auskunft und Rechenschaft Dritter in der Lizenzkette
 
-(1) Hat der Vertragspartner des Urhebers das Nutzungsrecht übertragen oder weitere Nutzungsrechte eingeräumt, so kann der Urheber Auskunft und Rechenschaft im Umfang des § 32d Absatz 1 bis 2 auch von denjenigen Dritten verlangen, Ansprüche nach Satz 1 kann der Urheber nur geltend machen, soweit sein Vertragspartner seiner Auskunftspflicht nach § 32d nicht innerhalb von drei Monaten ab Fälligkeit nachgekommen ist oder die Auskunft nicht hinreichend über die Werknutzung Dritter und die hieraus gezogenen Erträge und Vorteile informiert.
+(1) Hat der Vertragspartner des Urhebers das Nutzungsrecht übertragen oder weitere Nutzungsrechte eingeräumt, so kann der Urheber Auskunft und Rechenschaft im Umfang des § 32d Absatz 1 bis 2 auch von denjenigen Dritten verlangen,
 
-1.
+1. die die Nutzungsvorgänge in der Lizenzkette wirtschaftlich wesentlich bestimmen oder
 
-2.
+2. aus deren Erträgnissen oder Vorteilen sich die unverhältnismäßig niedrige Vergütung des Urhebers gemäß § 32a Absatz 2 ergibt.
+
+Ansprüche nach Satz 1 kann der Urheber nur geltend machen, soweit sein Vertragspartner seiner Auskunftspflicht nach § 32d nicht innerhalb von drei Monaten ab Fälligkeit nachgekommen ist oder die Auskunft nicht hinreichend über die Werknutzung Dritter und die hieraus gezogenen Erträge und Vorteile informiert.
 
 (2) Für die Geltendmachung der Ansprüche nach Absatz 1 genügt es, dass aufgrund nachprüfbarer Tatsachen klare Anhaltspunkte für deren Voraussetzungen vorliegen.
 
@@ -441,11 +448,11 @@ Rechtsinhaber und Werknutzer können insbesondere bei Vertragsverhandlungen übe
 
 (3) Ein Verfahren zur Aufstellung gemeinsamer Vergütungsregeln vor der Schlichtungsstelle (§ 36a) findet statt, wenn die Parteien dies vereinbaren. Das Verfahren findet auf schriftliches Verlangen einer Partei statt, wenn
 
-1.
+1. die andere Partei nicht binnen drei Monaten, nachdem eine Partei schriftlich die Aufnahme von Verhandlungen verlangt hat, Verhandlungen über gemeinsame Vergütungsregeln beginnt,
 
-2.
+2. Verhandlungen über gemeinsame Vergütungsregeln ein Jahr, nachdem schriftlich ihre Aufnahme verlangt worden ist, ohne Ergebnis bleiben oder
 
-3.
+3. eine Partei die Verhandlungen endgültig für gescheitert erklärt hat.
 
 (4) Die Schlichtungsstelle hat allen Parteien, die sich am Verfahren beteiligt haben oder nach § 36a Absatz 4a zur Beteiligung aufgefordert worden sind, einen begründeten Einigungsvorschlag zu machen, der den Inhalt der gemeinsamen Vergütungsregeln enthält. Er gilt als angenommen, wenn innerhalb von sechs Wochen nach Empfang des Vorschlages keine der in Satz 1 genannten Parteien widerspricht.
 
@@ -455,17 +462,19 @@ Rechtsinhaber und Werknutzer können insbesondere bei Vertragsverhandlungen übe
 
 (2) Die Schlichtungsstelle besteht aus einer gleichen Anzahl von Beisitzern, die jeweils von einer Partei bestellt werden, und einem unparteiischen Vorsitzenden, auf dessen Person sich beide Parteien einigen sollen.
 
-(3) Wenn sich die Parteien nicht einigen, entscheidet das nach § 1062 der Zivilprozessordnung zuständige Oberlandesgericht auf Antrag einer Partei über Solange der Ort des Schlichtungsverfahrens noch nicht bestimmt ist, ist für die Entscheidung das Oberlandesgericht zuständig, in dessen Bezirk der Antragsgegner seinen Sitz oder seinen gewöhnlichen Aufenthalt hat. Für das Verfahren vor dem Oberlandesgericht gelten die §§ 1063 und 1065 der Zivilprozessordnung entsprechend.
+(3) Wenn sich die Parteien nicht einigen, entscheidet das nach § 1062 der Zivilprozessordnung zuständige Oberlandesgericht auf Antrag einer Partei über
 
-1.
+1. die Person des Vorsitzenden,
 
-2.
+2. die Anzahl der Beisitzer,
 
-3.
+3. die Voraussetzungen des Schlichtungsverfahrens in Bezug auf
 
-a)
+a) die Fähigkeit der Werknutzer sowie Vereinigungen von Werknutzern und Urhebern, Partei des Schlichtungsverfahrens zu sein (§ 36 Absatz 1 Satz 1 und Absatz 2),
 
-b)
+b) ein Verfahren vor der Schlichtungsstelle, das auf Verlangen nur einer Partei stattfindet (§ 36 Absatz 3 Satz 2).
+
+Solange der Ort des Schlichtungsverfahrens noch nicht bestimmt ist, ist für die Entscheidung das Oberlandesgericht zuständig, in dessen Bezirk der Antragsgegner seinen Sitz oder seinen gewöhnlichen Aufenthalt hat. Für das Verfahren vor dem Oberlandesgericht gelten die §§ 1063 und 1065 der Zivilprozessordnung entsprechend.
 
 (4) Das Verlangen auf Durchführung des Schlichtungsverfahrens gemäß § 36 Abs. 3 Satz 2 muss einen Vorschlag über die Aufstellung gemeinsamer Vergütungsregeln enthalten. Die Schlichtungsstelle stellt den Schriftsatz, mit dem die Durchführung des Verfahrens verlangt wird, der anderen Partei mit der Aufforderung zu, sich innerhalb eines Monats schriftlich zur Sache zu äußern.
 
@@ -481,11 +490,13 @@ b)
 
 ### § 36b — Unterlassungsanspruch bei Verstoß gegen gemeinsame Vergütungsregeln
 
-(1) Wer in einem Vertrag mit einem Urheber eine Bestimmung verwendet, die zum Nachteil des Urhebers von gemeinsamen Vergütungsregeln abweicht, kann auf Unterlassung in Anspruch genommen werden, wenn und soweit er Der Anspruch auf Unterlassung steht denjenigen Vereinigungen von Urhebern oder Werknutzern und denjenigen einzelnen Werknutzern zu, die die gemeinsamen Vergütungsregeln aufgestellt haben.
+(1) Wer in einem Vertrag mit einem Urheber eine Bestimmung verwendet, die zum Nachteil des Urhebers von gemeinsamen Vergütungsregeln abweicht, kann auf Unterlassung in Anspruch genommen werden, wenn und soweit er
 
-1.
+1. als Werknutzer die gemeinsamen Vergütungsregeln selbst aufgestellt hat oder
 
-2.
+2. Mitglied einer Vereinigung von Werknutzern ist, die die gemeinsamen Vergütungsregeln aufgestellt hat.
+
+Der Anspruch auf Unterlassung steht denjenigen Vereinigungen von Urhebern oder Werknutzern und denjenigen einzelnen Werknutzern zu, die die gemeinsamen Vergütungsregeln aufgestellt haben.
 
 (2) Auf das Verfahren sind § 8c Absatz 1, 2 Nummer 1 und Absatz 3 und § 12 Absatz 1, 3 und 4 sowie § 13 Absatz 1 des Gesetzes gegen den unlauteren Wettbewerb entsprechend anzuwenden; soweit die Abmahnung berechtigt ist, kann der Abmahnende vom Abgemahnten Ersatz der erforderlichen Aufwendungen verlangen. Für die Bekanntmachung des Urteils gilt § 103.
 
@@ -543,13 +554,13 @@ Der Vertragspartner, der an der Aufstellung von gemeinsamen Vergütungsregeln ge
 
 (3) Abweichend von Absatz 1 kann der Urheber bei Vertragsschluss ein zeitlich unbeschränktes ausschließliches Nutzungsrecht einräumen, wenn
 
-1.
+1. er einen lediglich nachrangigen Beitrag zu einem Werk, einem Produkt oder einer Dienstleistung erbringt; nachrangig ist ein Beitrag insbesondere dann, wenn er den Gesamteindruck eines Werkes oder die Beschaffenheit eines Produktes oder einer Dienstleistung wenig prägt, etwa weil er nicht zum typischen Inhalt eines Werkes, eines Produktes oder einer Dienstleistung gehört,
 
-2.
+2. es sich um ein Werk der Baukunst oder den Entwurf eines solchen Werkes handelt,
 
-3.
+3. das Werk mit Zustimmung des Urhebers für eine Marke oder ein sonstiges Kennzeichen, ein Design oder ein Gemeinschaftsgeschmacksmuster bestimmt ist oder
 
-4.
+4. das Werk nicht veröffentlicht werden soll.
 
 (4) Von den Absätzen 1 bis 3 kann zum Nachteil des Urhebers nur durch eine Vereinbarung abgewichen werden, die auf einer gemeinsamen Vergütungsregel (§ 36) oder einem Tarifvertrag beruht.
 
@@ -611,11 +622,13 @@ Die Vorschriften dieses Unterabschnitts sind auch anzuwenden, wenn der Urheber d
 
 ### § 44a — Vorübergehende Vervielfältigungshandlungen
 
-Zulässig sind vorübergehende Vervielfältigungshandlungen, die flüchtig oder begleitend sind und einen integralen und wesentlichen Teil eines technischen Verfahrens darstellen und deren alleiniger Zweck es ist, eines Werkes oder sonstigen Schutzgegenstands zu ermöglichen, und die keine eigenständige wirtschaftliche Bedeutung haben.
+Zulässig sind vorübergehende Vervielfältigungshandlungen, die flüchtig oder begleitend sind und einen integralen und wesentlichen Teil eines technischen Verfahrens darstellen und deren alleiniger Zweck es ist,
 
-1.
+1. eine Übertragung in einem Netz zwischen Dritten durch einen Vermittler oder
 
-2.
+2. eine rechtmäßige Nutzung
+
+eines Werkes oder sonstigen Schutzgegenstands zu ermöglichen, und die keine eigenständige wirtschaftliche Bedeutung haben.
 
 ### § 44b — Text und Data Mining
 
@@ -659,11 +672,11 @@ Zulässig sind vorübergehende Vervielfältigungshandlungen, die flüchtig oder 
 
 (5) Das Bundesministerium der Justiz und für Verbraucherschutz wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates in Bezug auf befugte Stellen Folgendes zu regeln:
 
-1.
+1. deren Pflichten im Zusammenhang mit den Nutzungen nach den Absätzen 1 und 2,
 
-2.
+2. deren Pflicht zur Anzeige als befugte Stelle beim Deutschen Patent- und Markenamt,
 
-3.
+3. die Aufsicht des Deutschen Patent- und Markenamts über die Einhaltung der Pflichten nach Nummer 1 nach Maßgabe des § 85 Absatz 1 und 3 sowie des § 89 des Verwertungsgesellschaftengesetzes.
 
 ### § 45d — Gesetzlich erlaubte Nutzung und vertragliche Nutzungsbefugnis
 
@@ -691,9 +704,9 @@ Auf Vereinbarungen, die nach den §§ 45b und 45c erlaubte Nutzungen zum Nachtei
 
 (1) Zulässig ist
 
-1.
+1. die Vervielfältigung und Verbreitung von Reden über Tagesfragen in Zeitungen, Zeitschriften sowie in anderen Druckschriften oder sonstigen Datenträgern, die im Wesentlichen den Tagesinteressen Rechnung tragen, wenn die Reden bei öffentlichen Versammlungen gehalten oder durch öffentliche Wiedergabe im Sinne von § 19a oder § 20 veröffentlicht worden sind, sowie die öffentliche Wiedergabe solcher Reden,
 
-2.
+2. die Vervielfältigung, Verbreitung und öffentliche Wiedergabe von Reden, die bei öffentlichen Verhandlungen vor staatlichen, kommunalen oder kirchlichen Organen gehalten worden sind.
 
 (2) Unzulässig ist jedoch die Vervielfältigung und Verbreitung der in Absatz 1 Nr. 2 bezeichneten Reden in Form einer Sammlung, die überwiegend Reden desselben Urhebers enthält.
 
@@ -709,13 +722,15 @@ Zur Berichterstattung über Tagesereignisse durch Funk oder durch ähnliche tech
 
 ### § 51 — Zitate
 
-Zulässig ist die Vervielfältigung, Verbreitung und öffentliche Wiedergabe eines veröffentlichten Werkes zum Zweck des Zitats, sofern die Nutzung in ihrem Umfang durch den besonderen Zweck gerechtfertigt ist. Zulässig ist dies insbesondere, wenn Von der Zitierbefugnis gemäß den Sätzen 1 und 2 umfasst ist die Nutzung einer Abbildung oder sonstigen Vervielfältigung des zitierten Werkes, auch wenn diese selbst durch ein Urheberrecht oder ein verwandtes Schutzrecht geschützt ist.
+Zulässig ist die Vervielfältigung, Verbreitung und öffentliche Wiedergabe eines veröffentlichten Werkes zum Zweck des Zitats, sofern die Nutzung in ihrem Umfang durch den besonderen Zweck gerechtfertigt ist. Zulässig ist dies insbesondere, wenn
 
-1.
+1. einzelne Werke nach der Veröffentlichung in ein selbständiges wissenschaftliches Werk zur Erläuterung des Inhalts aufgenommen werden,
 
-2.
+2. Stellen eines Werkes nach der Veröffentlichung in einem selbständigen Sprachwerk angeführt werden,
 
-3.
+3. einzelne Stellen eines erschienenen Werkes der Musik in einem selbständigen Werk der Musik angeführt werden.
+
+Von der Zitierbefugnis gemäß den Sätzen 1 und 2 umfasst ist die Nutzung einer Abbildung oder sonstigen Vervielfältigung des zitierten Werkes, auch wenn diese selbst durch ein Urheberrecht oder ein verwandtes Schutzrecht geschützt ist.
 
 ### § 51a — Karikatur, Parodie und Pastiche
 
@@ -737,31 +752,35 @@ Zulässig ist die Vervielfältigung, die Verbreitung und die öffentliche Wieder
 
 (1) Zulässig sind einzelne Vervielfältigungen eines Werkes durch eine natürliche Person zum privaten Gebrauch auf beliebigen Trägern, sofern sie weder unmittelbar noch mittelbar Erwerbszwecken dienen, soweit nicht zur Vervielfältigung eine offensichtlich rechtswidrig hergestellte oder öffentlich zugänglich gemachte Vorlage verwendet wird. Der zur Vervielfältigung Befugte darf die Vervielfältigungsstücke auch durch einen anderen herstellen lassen, sofern dies unentgeltlich geschieht oder es sich um Vervielfältigungen auf Papier oder einem ähnlichen Träger mittels beliebiger photomechanischer Verfahren oder anderer Verfahren mit ähnlicher Wirkung handelt.
 
-(2) Zulässig ist, einzelne Vervielfältigungsstücke eines Werkes herzustellen oder herstellen zu lassen Dies gilt nur, wenn zusätzlich
+(2) Zulässig ist, einzelne Vervielfältigungsstücke eines Werkes herzustellen oder herstellen zu lassen
 
-1.
+1. (weggefallen)
 
-2.
+2. zur Aufnahme in ein eigenes Archiv, wenn und soweit die Vervielfältigung zu diesem Zweck geboten ist und als Vorlage für die Vervielfältigung ein eigenes Werkstück benutzt wird,
 
-3.
+3. zur eigenen Unterrichtung über Tagesfragen, wenn es sich um ein durch Funk gesendetes Werk handelt,
 
-4.
+4. zum sonstigen eigenen Gebrauch,
 
-a)
+a) wenn es sich um kleine Teile eines erschienenen Werkes oder um einzelne Beiträge handelt, die in Zeitungen oder Zeitschriften erschienen sind,
 
-b)
+b) wenn es sich um ein seit mindestens zwei Jahren vergriffenes Werk handelt.
 
-1.
+Dies gilt nur, wenn zusätzlich
 
-2.
+1. die Vervielfältigung auf Papier oder einem ähnlichen Träger mittels beliebiger photomechanischer Verfahren oder anderer Verfahren mit ähnlicher Wirkung vorgenommen wird oder
+
+2. eine ausschließlich analoge Nutzung stattfindet.
 
 (3) (weggefallen)
 
-(4) Die Vervielfältigung ist, soweit sie nicht durch Abschreiben vorgenommen wird, stets nur mit Einwilligung des Berechtigten zulässig oder unter den Voraussetzungen des Absatzes 2 Satz 1 Nr. 2 oder zum eigenen Gebrauch, wenn es sich um ein seit mindestens zwei Jahren vergriffenes Werk handelt.
+(4) Die Vervielfältigung
 
-a)
+a) graphischer Aufzeichnungen von Werken der Musik,
 
-b)
+b) eines Buches oder einer Zeitschrift, wenn es sich um eine im wesentlichen vollständige Vervielfältigung handelt,
+
+ist, soweit sie nicht durch Abschreiben vorgenommen wird, stets nur mit Einwilligung des Berechtigten zulässig oder unter den Voraussetzungen des Absatzes 2 Satz 1 Nr. 2 oder zum eigenen Gebrauch, wenn es sich um ein seit mindestens zwei Jahren vergriffenes Werk handelt.
 
 (5) Die Absätze 1 und 2 Satz 1 Nr. 2 bis 4 finden keine Anwendung auf Datenbankwerke, deren Elemente einzeln mit Hilfe elektronischer Mittel zugänglich sind.
 
@@ -797,9 +816,9 @@ b)
 
 (3) Die Vergütungspflicht des Händlers entfällt,
 
-1.
+1. soweit ein zur Zahlung der Vergütung Verpflichteter, von dem der Händler die Geräte oder die Speichermedien bezieht, an einen Gesamtvertrag über die Vergütung gebunden ist oder
 
-2.
+2. wenn der Händler Art und Stückzahl der bezogenen Geräte und Speichermedien und seine Bezugsquelle der nach § 54h Abs. 3 bezeichneten Empfangsstelle jeweils zum 10. Januar und 10. Juli für das vorangegangene Kalenderhalbjahr schriftlich mitteilt.
 
 ### § 54c — Vergütungspflicht des Betreibers von Ablichtungsgeräten
 
@@ -809,7 +828,7 @@ b)
 
 ### § 54d — Hinweispflicht
 
-Soweit nach § 14 Abs. 2 Satz 1 Nr. 2 Satz 2 des Umsatzsteuergesetzes eine Verpflichtung zur Erteilung einer Rechnung besteht, ist in Rechnungen über die Veräußerung oder ein sonstiges Inverkehrbringen der in § 54 Abs. 1 genannten Geräte oder Speichermedien auf die auf das Gerät oder Speichermedium entfallende Urhebervergütung hinzuweisen.
+Soweit nach § 14 Absatz 2 Satz 2 Nummer 1 und 2 des Umsatzsteuergesetzes eine Verpflichtung zur Erteilung einer Rechnung besteht, ist in Rechnungen über die Veräußerung oder ein sonstiges Inverkehrbringen der in § 54 Abs. 1 genannten Geräte oder Speichermedien auf die auf das Gerät oder Speichermedium entfallende Urhebervergütung hinzuweisen.
 
 ### § 54e — Meldepflicht
 
@@ -885,21 +904,23 @@ Zulässig sind die Vervielfältigung, Verbreitung und öffentliche Zugänglichma
 
 (1) Zur Veranschaulichung des Unterrichts und der Lehre an Bildungseinrichtungen dürfen zu nicht kommerziellen Zwecken bis zu 15 Prozent eines veröffentlichten Werkes vervielfältigt, verbreitet, öffentlich zugänglich gemacht und in sonstiger Weise öffentlich wiedergegeben werden
 
-1.
+1. für Lehrende und Teilnehmer der jeweiligen Veranstaltung,
 
-2.
+2. für Lehrende und Prüfer an derselben Bildungseinrichtung sowie
 
-3.
+3. für Dritte, soweit dies der Präsentation des Unterrichts, von Unterrichts- oder Lernergebnissen an der Bildungseinrichtung dient.
 
 (2) Abbildungen, einzelne Beiträge aus derselben Fachzeitschrift oder wissenschaftlichen Zeitschrift, sonstige Werke geringen Umfangs und vergriffene Werke dürfen abweichend von Absatz 1 vollständig genutzt werden.
 
-(3) Nicht nach den Absätzen 1 und 2 erlaubt sind folgende Nutzungen: Satz 1 ist nur anzuwenden, wenn Lizenzen für diese Nutzungen leicht verfügbar und auffindbar sind, den Bedürfnissen und Besonderheiten von Bildungseinrichtungen entsprechen und Nutzungen nach Satz 1 Nummer 1 bis 3 erlauben.
+(3) Nicht nach den Absätzen 1 und 2 erlaubt sind folgende Nutzungen:
 
-1.
+1. Vervielfältigung durch Aufnahme auf Bild- oder Tonträger und öffentliche Wiedergabe eines Werkes, während es öffentlich vorgetragen, aufgeführt oder vorgeführt wird,
 
-2.
+2. Vervielfältigung, Verbreitung und öffentliche Wiedergabe eines Werkes, das ausschließlich für den Unterricht an Schulen geeignet, bestimmt und entsprechend gekennzeichnet ist, an Schulen sowie
 
-3.
+3. Vervielfältigung von grafischen Aufzeichnungen von Werken der Musik, soweit sie nicht für die öffentliche Zugänglichmachung nach den Absätzen 1 oder 2 erforderlich ist.
+
+Satz 1 ist nur anzuwenden, wenn Lizenzen für diese Nutzungen leicht verfügbar und auffindbar sind, den Bedürfnissen und Besonderheiten von Bildungseinrichtungen entsprechen und Nutzungen nach Satz 1 Nummer 1 bis 3 erlauben.
 
 (3a) Werden Werke in gesicherten elektronischen Umgebungen für die in Absatz 1 Nummer 1 und 2 sowie Absatz 2 genannten Zwecke in Mitgliedstaaten der Europäischen Union und Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum genutzt, so gilt diese Nutzung nur als in dem Mitgliedstaat oder Vertragsstaat erfolgt, in dem die Bildungseinrichtung ihren Sitz hat.
 
@@ -917,9 +938,9 @@ Zulässig sind die Vervielfältigung, Verbreitung und öffentliche Zugänglichma
 
 (1) Zum Zweck der nicht kommerziellen wissenschaftlichen Forschung dürfen bis zu 15 Prozent eines Werkes vervielfältigt, verbreitet und öffentlich zugänglich gemacht werden
 
-1.
+1. für einen bestimmt abgegrenzten Kreis von Personen für deren eigene wissenschaftliche Forschung sowie
 
-2.
+2. für einzelne Dritte, soweit dies der Überprüfung der Qualität wissenschaftlicher Forschung dient.
 
 (2) Für die eigene wissenschaftliche Forschung dürfen bis zu 75 Prozent eines Werkes vervielfältigt werden.
 
@@ -931,25 +952,29 @@ Zulässig sind die Vervielfältigung, Verbreitung und öffentliche Zugänglichma
 
 (1) Vervielfältigungen für Text und Data Mining (§ 44b Absatz 1 und 2 Satz 1) sind für Zwecke der wissenschaftlichen Forschung nach Maßgabe der nachfolgenden Bestimmungen zulässig.
 
-(2) Zu Vervielfältigungen berechtigt sind Forschungsorganisationen. Forschungsorganisationen sind Hochschulen, Forschungsinstitute oder sonstige Einrichtungen, die wissenschaftliche Forschung betreiben, sofern sie Nicht nach Satz 1 berechtigt sind Forschungsorganisationen, die mit einem privaten Unternehmen zusammenarbeiten, das einen bestimmenden Einfluss auf die Forschungsorganisation und einen bevorzugten Zugang zu den Ergebnissen der wissenschaftlichen Forschung hat.
+(2) Zu Vervielfältigungen berechtigt sind Forschungsorganisationen. Forschungsorganisationen sind Hochschulen, Forschungsinstitute oder sonstige Einrichtungen, die wissenschaftliche Forschung betreiben, sofern sie
 
-1.
+1. nicht kommerzielle Zwecke verfolgen,
 
-2.
+2. sämtliche Gewinne in die wissenschaftliche Forschung reinvestieren oder
 
-3.
+3. im Rahmen eines staatlich anerkannten Auftrags im öffentlichen Interesse tätig sind.
+
+Nicht nach Satz 1 berechtigt sind Forschungsorganisationen, die mit einem privaten Unternehmen zusammenarbeiten, das einen bestimmenden Einfluss auf die Forschungsorganisation und einen bevorzugten Zugang zu den Ergebnissen der wissenschaftlichen Forschung hat.
 
 (3) Zu Vervielfältigungen berechtigt sind ferner
 
-1.
+1. Bibliotheken und Museen, sofern sie öffentlich zugänglich sind, sowie Archive und Einrichtungen im Bereich des Film- oder Tonerbes (Kulturerbe-Einrichtungen),
 
-2.
+2. einzelne Forscher, sofern sie nicht kommerzielle Zwecke verfolgen.
 
-(4) Berechtigte nach den Absätzen 2 und 3, die nicht kommerzielle Zwecke verfolgen, dürfen Vervielfältigungen nach Absatz 1 folgenden Personen öffentlich zugänglich machen: Sobald die gemeinsame wissenschaftliche Forschung oder die Überprüfung der Qualität wissenschaftlicher Forschung abgeschlossen ist, ist die öffentliche Zugänglichmachung zu beenden.
+(4) Berechtigte nach den Absätzen 2 und 3, die nicht kommerzielle Zwecke verfolgen, dürfen Vervielfältigungen nach Absatz 1 folgenden Personen öffentlich zugänglich machen:
 
-1.
+1. einem bestimmt abgegrenzten Kreis von Personen für deren gemeinsame wissenschaftliche Forschung sowie
 
-2.
+2. einzelnen Dritten zur Überprüfung der Qualität wissenschaftlicher Forschung.
+
+Sobald die gemeinsame wissenschaftliche Forschung oder die Überprüfung der Qualität wissenschaftlicher Forschung abgeschlossen ist, ist die öffentliche Zugänglichmachung zu beenden.
 
 (5) Berechtigte nach den Absätzen 2 und 3 Nummer 1 dürfen Vervielfältigungen nach Absatz 1 mit angemessenen Sicherheitsvorkehrungen gegen unbefugte Benutzung aufbewahren, solange sie für Zwecke der wissenschaftlichen Forschung oder zur Überprüfung wissenschaftlicher Erkenntnisse erforderlich sind.
 
@@ -989,11 +1014,11 @@ Zulässig sind die Vervielfältigung, Verbreitung und öffentliche Zugänglichma
 
 (2) Folgende Nutzungen sind abweichend von Absatz 1 vergütungsfrei:
 
-1.
+1. die öffentliche Wiedergabe für Angehörige von Bildungseinrichtungen und deren Familien nach § 60a Absatz 1 Nummer 1 und 3 sowie Absatz 2 mit Ausnahme der öffentlichen Zugänglichmachung,
 
-2.
+2. Vervielfältigungen zum Zweck der Erhaltung gemäß § 60e Absatz 1 und 6 sowie § 60f Absatz 1 und 3 sowie zum Zweck der Indexierung, Katalogisierung und Restaurierung nach § 60e Absatz 1 und § 60f Absatz 1,
 
-3.
+3. Vervielfältigungen im Rahmen des Text und Data Mining für Zwecke der wissenschaftlichen Forschung nach § 60d Absatz 1.
 
 (3) Eine pauschale Vergütung oder eine repräsentative Stichprobe der Nutzung für die nutzungsabhängige Berechnung der angemessenen Vergütung genügt. Dies gilt nicht bei Nutzungen nach den §§ 60b und 60e Absatz 5.
 
@@ -1007,13 +1032,15 @@ Zulässig sind die Vervielfältigung, Verbreitung und öffentliche Zugänglichma
 
 (1) Zulässig sind die Vervielfältigung und die öffentliche Zugänglichmachung verwaister Werke nach Maßgabe der Absätze 3 bis 5.
 
-(2) Verwaiste Werke im Sinne dieses Gesetzes sind aus Sammlungen (Bestandsinhalte) von öffentlich zugänglichen Bibliotheken, Bildungseinrichtungen, Museen, Archiven sowie von Einrichtungen im Bereich des Film- oder Tonerbes, wenn diese Bestandsinhalte bereits veröffentlicht worden sind, deren Rechtsinhaber auch durch eine sorgfältige Suche nicht festgestellt oder ausfindig gemacht werden konnte.
+(2) Verwaiste Werke im Sinne dieses Gesetzes sind
 
-1.
+1. Werke und sonstige Schutzgegenstände in Büchern, Fachzeitschriften, Zeitungen, Zeitschriften oder anderen Schriften,
 
-2.
+2. Filmwerke sowie Bildträger und Bild- und Tonträger, auf denen Filmwerke aufgenommen sind, und
 
-3.
+3. Tonträger
+
+aus Sammlungen (Bestandsinhalte) von öffentlich zugänglichen Bibliotheken, Bildungseinrichtungen, Museen, Archiven sowie von Einrichtungen im Bereich des Film- oder Tonerbes, wenn diese Bestandsinhalte bereits veröffentlicht worden sind, deren Rechtsinhaber auch durch eine sorgfältige Suche nicht festgestellt oder ausfindig gemacht werden konnte.
 
 (3) Gibt es mehrere Rechtsinhaber eines Bestandsinhalts, kann dieser auch dann vervielfältigt und öffentlich zugänglich gemacht werden, wenn selbst nach sorgfältiger Suche nicht alle Rechtsinhaber festgestellt oder ausfindig gemacht werden konnten, aber von den bekannten Rechtsinhabern die Erlaubnis zur Nutzung eingeholt worden ist.
 
@@ -1029,15 +1056,17 @@ Zulässig sind die Vervielfältigung, Verbreitung und öffentliche Zugänglichma
 
 (3) Für die in § 61 Absatz 4 genannten Bestandsinhalte ist eine sorgfältige Suche in dem Mitgliedstaat der Europäischen Union durchzuführen, in dem die Institution ihren Sitz hat, die den Bestandsinhalt mit Erlaubnis des Rechtsinhabers der Öffentlichkeit zugänglich gemacht hat.
 
-(4) Die nutzende Institution dokumentiert ihre sorgfältige Suche und leitet die folgenden Informationen dem Deutschen Patent- und Markenamt zu: Diese Informationen werden von dem Deutschen Patent- und Markenamt unverzüglich an das Harmonisierungsamt für den Binnenmarkt (Marken, Muster, Modelle) weitergeleitet.
+(4) Die nutzende Institution dokumentiert ihre sorgfältige Suche und leitet die folgenden Informationen dem Deutschen Patent- und Markenamt zu:
 
-1.
+1. die genaue Bezeichnung des Bestandsinhalts, der nach den Ergebnissen der sorgfältigen Suche verwaist ist,
 
-2.
+2. die Art der Nutzung des verwaisten Werkes durch die Institution,
 
-3.
+3. jede Änderung des Status eines genutzten verwaisten Werkes gemäß § 61b,
 
-4.
+4. die Kontaktdaten der Institution wie Name, Anschrift sowie gegebenenfalls Telefonnummer, Faxnummer und E-Mail-Adresse.
+
+Diese Informationen werden von dem Deutschen Patent- und Markenamt unverzüglich an das Harmonisierungsamt für den Binnenmarkt (Marken, Muster, Modelle) weitergeleitet.
 
 (5) Einer sorgfältigen Suche bedarf es nicht für Bestandsinhalte, die bereits in der Datenbank des Harmonisierungsamtes für den Binnenmarkt (Marken, Muster, Modelle) als verwaist erfasst sind.
 
@@ -1047,11 +1076,13 @@ Wird ein Rechtsinhaber eines Bestandsinhalts nachträglich festgestellt oder aus
 
 ### § 61c — Nutzung verwaister Werke durch öffentlich-rechtliche Rundfunkanstalten
 
-Zulässig sind die Vervielfältigung und die öffentliche Zugänglichmachung von die vor dem 1. Januar 2003 von öffentlich-rechtlichen Rundfunkanstalten hergestellt wurden und sich in deren Sammlung befinden, unter den Voraussetzungen des § 61 Absatz 2 bis 5 auch durch öffentlich-rechtliche Rundfunkanstalten. Die §§ 61a und 61b gelten entsprechend.
+Zulässig sind die Vervielfältigung und die öffentliche Zugänglichmachung von
 
-1.
+1. Filmwerken sowie Bildträgern und Bild- und Tonträgern, auf denen Filmwerke aufgenommen sind, und
 
-2.
+2. Tonträgern,
+
+die vor dem 1. Januar 2003 von öffentlich-rechtlichen Rundfunkanstalten hergestellt wurden und sich in deren Sammlung befinden, unter den Voraussetzungen des § 61 Absatz 2 bis 5 auch durch öffentlich-rechtliche Rundfunkanstalten. Die §§ 61a und 61b gelten entsprechend.
 
 ## Unterabschnitt 5a: Besondere gesetzlich erlaubte Nutzungen nicht verfügbarer Werke
 
@@ -1069,9 +1100,9 @@ Zulässig sind die Vervielfältigung und die öffentliche Zugänglichmachung von
 
 Das Bundesministerium der Justiz und für Verbraucherschutz wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates zu folgenden Regelungen nähere Bestimmungen zu treffen:
 
-1.
+1. Ausübung und Rechtsfolgen des Widerspruchs des Rechtsinhabers (§ 61d Absatz 2),
 
-2.
+2. Informationspflichten (§ 61d Absatz 3).
 
 ### § 61f — Information über nicht verfügbare Werke
 
@@ -1147,8 +1178,7 @@ Vervielfältigungen gemeinfreier visueller Werke werden nicht durch verwandte Sc
 
 Die Fristen dieses Abschnitts beginnen mit dem Ablauf des Kalenderjahres, in dem das für den Beginn der Frist maßgebende Ereignis eingetreten ist.
 
-## Abschnitt 8: Besondere Bestimmungen
-für Computerprogramme
+## Abschnitt 8: Besondere Bestimmungen für Computerprogramme
 
 ### § 69a — Gegenstand des Schutzes
 
@@ -1172,13 +1202,13 @@ für Computerprogramme
 
 Der Rechtsinhaber hat das ausschließliche Recht, folgende Handlungen vorzunehmen oder zu gestatten:
 
-1.
+1. die dauerhafte oder vorübergehende Vervielfältigung, ganz oder teilweise, eines Computerprogramms mit jedem Mittel und in jeder Form. Soweit das Laden, Anzeigen, Ablaufen, Übertragen oder Speichern des Computerprogramms eine Vervielfältigung erfordert, bedürfen diese Handlungen der Zustimmung des Rechtsinhabers;
 
-2.
+2. die Übersetzung, die Bearbeitung, das Arrangement und andere Umarbeitungen eines Computerprogramms sowie die Vervielfältigung der erzielten Ergebnisse. Die Rechte derjenigen, die das Programm bearbeiten, bleiben unberührt;
 
-3.
+3. jede Form der Verbreitung des Originals eines Computerprogramms oder von Vervielfältigungsstücken, einschließlich der Vermietung. Wird ein Vervielfältigungsstück eines Computerprogramms mit Zustimmung des Rechtsinhabers im Gebiet der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum im Wege der Veräußerung in Verkehr gebracht, so erschöpft sich das Verbreitungsrecht in bezug auf dieses Vervielfältigungsstück mit Ausnahme des Vermietrechts;
 
-4.
+4. die drahtgebundene oder drahtlose öffentliche Wiedergabe eines Computerprogramms einschließlich der öffentlichen Zugänglichmachung in der Weise, dass es Mitgliedern der Öffentlichkeit von Orten und zu Zeiten ihrer Wahl zugänglich ist.
 
 ### § 69d — Ausnahmen von den zustimmungsbedürftigen Handlungen
 
@@ -1192,13 +1222,13 @@ Der Rechtsinhaber hat das ausschließliche Recht, folgende Handlungen vorzunehme
 
 (5) § 60a ist auf Computerprogramme mit folgenden Maßgaben anzuwenden:
 
-1.
+1. Nutzungen sind digital unter Verantwortung einer Bildungseinrichtung in ihren Räumlichkeiten, an anderen Orten oder in einer gesicherten elektronischen Umgebung zulässig.
 
-2.
+2. Die Computerprogramme dürfen auch gemäß § 69c Nummer 2 genutzt werden.
 
-3.
+3. Die Computerprogramme dürfen vollständig genutzt werden.
 
-4.
+4. Die Nutzung muss zum Zweck der Veranschaulichung von Unterricht und Lehre gerechtfertigt sein.
 
 (6) § 60d ist auf Computerprogramme nicht anzuwenden.
 
@@ -1208,19 +1238,19 @@ Der Rechtsinhaber hat das ausschließliche Recht, folgende Handlungen vorzunehme
 
 (1) Die Zustimmung des Rechtsinhabers ist nicht erforderlich, wenn die Vervielfältigung des Codes oder die Übersetzung der Codeform im Sinne des § 69c Nr. 1 und 2 unerläßlich ist, um die erforderlichen Informationen zur Herstellung der Interoperabilität eines unabhängig geschaffenen Computerprogramms mit anderen Programmen zu erhalten, sofern folgende Bedingungen erfüllt sind:
 
-1.
+1. Die Handlungen werden von dem Lizenznehmer oder von einer anderen zur Verwendung eines Vervielfältigungsstücks des Programms berechtigten Person oder in deren Namen von einer hierzu ermächtigten Person vorgenommen;
 
-2.
+2. die für die Herstellung der Interoperabilität notwendigen Informationen sind für die in Nummer 1 genannten Personen noch nicht ohne weiteres zugänglich gemacht;
 
-3.
+3. die Handlungen beschränken sich auf die Teile des ursprünglichen Programms, die zur Herstellung der Interoperabilität notwendig sind.
 
 (2) Bei Handlungen nach Absatz 1 gewonnene Informationen dürfen nicht
 
-1.
+1. zu anderen Zwecken als zur Herstellung der Interoperabilität des unabhängig geschaffenen Programms verwendet werden,
 
-2.
+2. an Dritte weitergegeben werden, es sei denn, daß dies für die Interoperabilität des unabhängig geschaffenen Programms notwendig ist,
 
-3.
+3. für die Entwicklung, Herstellung oder Vermarktung eines Programms mit im wesentlichen ähnlicher Ausdrucksform oder für irgendwelche anderen das Urheberrecht verletzenden Handlungen verwendet werden.
 
 (3) Die Absätze 1 und 2 sind so auszulegen, daß ihre Anwendung weder die normale Auswertung des Werkes beeinträchtigt noch die berechtigten Interessen des Rechtsinhabers unzumutbar verletzt.
 
@@ -1298,19 +1328,19 @@ Die in den §§ 74 und 75 bezeichneten Rechte erlöschen mit dem Tode des ausüb
 
 (1) Der ausübende Künstler hat das ausschließliche Recht, seine Darbietung
 
-1.
+1. öffentlich zugänglich zu machen (§ 19a),
 
-2.
+2. zu senden, es sei denn, dass die Darbietung erlaubterweise auf Bild- oder Tonträger aufgenommen worden ist, die erschienen oder erlaubterweise öffentlich zugänglich gemacht worden sind,
 
-3.
+3. außerhalb des Raumes, in dem sie stattfindet, durch Bildschirm, Lautsprecher oder ähnliche technische Einrichtungen öffentlich wahrnehmbar zu machen.
 
 (2) Dem ausübenden Künstler ist eine angemessene Vergütung zu zahlen, wenn
 
-1.
+1. die Darbietung nach Absatz 1 Nr. 2 erlaubterweise gesendet,
 
-2.
+2. die Darbietung mittels Bild- oder Tonträger öffentlich wahrnehmbar gemacht oder
 
-3.
+3. die Sendung oder die auf öffentlicher Zugänglichmachung beruhende Wiedergabe der Darbietung öffentlich wahrnehmbar gemacht wird.
 
 (3) Auf Vergütungsansprüche nach Absatz 2 kann der ausübende Künstler im Voraus nicht verzichten. Sie können im Voraus nur an eine Verwertungsgesellschaft abgetreten werden.
 
@@ -1324,11 +1354,13 @@ Die in den §§ 74 und 75 bezeichneten Rechte erlöschen mit dem Tode des ausüb
 
 (2a) Auf Übertragungen nach Absatz 1 und Rechtseinräumungen nach Absatz 2 sind die §§ 31, 32 bis 32b, 32d bis 40, 41, 42 und 43 entsprechend anzuwenden.
 
-(3) Unterlässt es der Tonträgerhersteller, Kopien des Tonträgers in ausreichender Menge zum Verkauf anzubieten oder den Tonträger öffentlich zugänglich zu machen, so kann der ausübende Künstler den Vertrag, mit dem er dem Tonträgerhersteller seine Rechte an der Aufzeichnung der Darbietung eingeräumt oder übertragen hat (Übertragungsvertrag), kündigen. Die Kündigung ist zulässig Ist der Übertragungsvertrag gekündigt, so erlöschen die Rechte des Tonträgerherstellers am Tonträger. Auf das Kündigungsrecht kann der ausübende Künstler nicht verzichten.
+(3) Unterlässt es der Tonträgerhersteller, Kopien des Tonträgers in ausreichender Menge zum Verkauf anzubieten oder den Tonträger öffentlich zugänglich zu machen, so kann der ausübende Künstler den Vertrag, mit dem er dem Tonträgerhersteller seine Rechte an der Aufzeichnung der Darbietung eingeräumt oder übertragen hat (Übertragungsvertrag), kündigen. Die Kündigung ist zulässig
 
-1.
+1. nach Ablauf von 50 Jahren nach dem Erscheinen eines Tonträgers oder 50 Jahre nach der ersten erlaubten Benutzung des Tonträgers zur öffentlichen Wiedergabe, wenn der Tonträger nicht erschienen ist, und
 
-2.
+2. wenn der Tonträgerhersteller innerhalb eines Jahres nach Mitteilung des ausübenden Künstlers, den Übertragungsvertrag kündigen zu wollen, nicht beide in Satz 1 genannten Nutzungshandlungen ausführt.
+
+Ist der Übertragungsvertrag gekündigt, so erlöschen die Rechte des Tonträgerherstellers am Tonträger. Auf das Kündigungsrecht kann der ausübende Künstler nicht verzichten.
 
 ### § 79a — Vergütungsanspruch des ausübenden Künstlers
 
@@ -1342,9 +1374,9 @@ Die in den §§ 74 und 75 bezeichneten Rechte erlöschen mit dem Tode des ausüb
 
 (5) Hat der ausübende Künstler einem Tonträgerhersteller gegen Zahlung einer wiederkehrenden Vergütung Rechte an seiner Darbietung eingeräumt oder übertragen, so darf der Tonträgerhersteller nach Ablauf folgender Fristen weder Vorschüsse noch vertraglich festgelegte Abzüge von der Vergütung abziehen:
 
-1.
+1. 50 Jahre nach dem Erscheinen des Tonträgers, der die Darbietung enthält, oder
 
-2.
+2. 50 Jahre nach der ersten erlaubten Benutzung des die Darbietung enthaltenden Tonträgers zur öffentlichen Wiedergabe, wenn der Tonträger nicht erschienen ist.
 
 ### § 79b — Vergütung des ausübenden Künstlers für später bekannte Nutzungsarten
 
@@ -1380,8 +1412,7 @@ Auf die dem ausübenden Künstler nach den §§ 77 und 78 sowie die dem Veransta
 
 -
 
-## Abschnitt 4: Schutz des Herstellers von
-Tonträgern
+## Abschnitt 4: Schutz des Herstellers von Tonträgern
 
 ### § 85 — Verwertungsrechte
 
@@ -1403,11 +1434,11 @@ Wird ein erschienener oder erlaubterweise öffentlich zugänglich gemachter Tont
 
 (1) Das Sendeunternehmen hat das ausschließliche Recht,
 
-1.
+1. seine Funksendung weiterzusenden und öffentlich zugänglich zu machen,
 
-2.
+2. seine Funksendung auf Bild- oder Tonträger aufzunehmen, Lichtbilder von seiner Funksendung herzustellen sowie die Bild- oder Tonträger oder Lichtbilder zu vervielfältigen und zu verbreiten, ausgenommen das Vermietrecht,
 
-3.
+3. an Stellen, die der Öffentlichkeit nur gegen Zahlung eines Eintrittsgeldes zugänglich sind, seine Funksendung öffentlich wahrnehmbar zu machen.
 
 (2) Das Recht ist übertragbar. Das Sendeunternehmen kann einem anderen das Recht einräumen, die Funksendung auf einzelne oder alle der ihm vorbehaltenen Nutzungsarten zu nutzen. § 31 und die §§ 33 und 38 gelten entsprechend.
 
@@ -1433,21 +1464,23 @@ Wird ein erschienener oder erlaubterweise öffentlich zugänglich gemachter Tont
 
 (2) § 10 Abs. 1, § 17 Abs. 2 und § 27 Abs. 2 und 3 gelten entsprechend.
 
+(3) Absatz 1 ist in den in Artikel 43 der Verordnung (EU) 2023/2854 genannten Fällen nicht anzuwenden.
+
 ### § 87c — Schranken des Rechts des Datenbankherstellers
 
 (1) Die Vervielfältigung eines nach Art oder Umfang wesentlichen Teils einer Datenbank ist zulässig
 
-1.
+1. zum privaten Gebrauch; dies gilt nicht für eine Datenbank, deren Elemente einzeln mit Hilfe elektronischer Mittel zugänglich sind,
 
-2.
+2. zu Zwecken der wissenschaftlichen Forschung gemäß § 60c,
 
-3.
+3. zu Zwecken der Veranschaulichung des Unterrichts und der Lehre gemäß den §§ 60a und 60b,
 
-4.
+4. zu Zwecken des Text und Data Mining gemäß § 44b,
 
-5.
+5. zu Zwecken des Text und Data Mining für Zwecke der wissenschaftlichen Forschung gemäß § 60d,
 
-6.
+6. zu Zwecken der Erhaltung einer Datenbank gemäß § 60e Absatz 1 und 6 und § 60f Absatz 1 und 3.
 
 (2) Die Vervielfältigung, Verbreitung und öffentliche Wiedergabe eines nach Art oder Umfang wesentlichen Teils einer Datenbank ist zulässig zur Verwendung in Verfahren vor einem Gericht, einem Schiedsgericht oder einer Behörde sowie für Zwecke der öffentlichen Sicherheit.
 
@@ -1471,13 +1504,15 @@ Eine vertragliche Vereinbarung, durch die sich der Eigentümer eines mit Zustimm
 
 ### § 87f — Begriffsbestimmungen
 
-(1) Presseveröffentlichung ist eine hauptsächlich aus Schriftwerken journalistischer Art bestehende Sammlung, die auch sonstige Werke oder nach diesem Gesetz geschützte Schutzgegenstände enthalten kann, und die Periodika, die für wissenschaftliche oder akademische Zwecke verlegt werden, sind keine Presseveröffentlichungen.
+(1) Presseveröffentlichung ist eine hauptsächlich aus Schriftwerken journalistischer Art bestehende Sammlung, die auch sonstige Werke oder nach diesem Gesetz geschützte Schutzgegenstände enthalten kann, und die
 
-1.
+1. eine Einzelausgabe in einer unter einem einheitlichen Titel periodisch erscheinenden oder regelmäßig aktualisierten Veröffentlichung, etwa Zeitungen oder Magazinen von allgemeinem oder besonderem Interesse, darstellt,
 
-2.
+2. dem Zweck dient, die Öffentlichkeit über Nachrichten oder andere Themen zu informieren, und
 
-3.
+3. unabhängig vom Medium auf Initiative eines Presseverlegers nach Absatz 2 unter seiner redaktionellen Verantwortung und Aufsicht veröffentlicht wird.
+
+Periodika, die für wissenschaftliche oder akademische Zwecke verlegt werden, sind keine Presseveröffentlichungen.
 
 (2) Presseverleger ist, wer eine Presseveröffentlichung herstellt. Ist die Presseveröffentlichung in einem Unternehmen hergestellt worden, so gilt der Inhaber des Unternehmens als Hersteller.
 
@@ -1489,13 +1524,13 @@ Eine vertragliche Vereinbarung, durch die sich der Eigentümer eines mit Zustimm
 
 (2) Die Rechte des Presseverlegers umfassen nicht
 
-1.
+1. die Nutzung der in einer Presseveröffentlichung enthaltenen Tatsachen,
 
-2.
+2. die private oder nicht kommerzielle Nutzung einer Presseveröffentlichung durch einzelne Nutzer,
 
-3.
+3. das Setzen von Hyperlinks auf eine Presseveröffentlichung und
 
-4.
+4. die Nutzung einzelner Wörter oder sehr kurzer Auszüge aus einer Presseveröffentlichung.
 
 (3) Die Rechte des Presseverlegers sind übertragbar. Die §§ 31 und 33 gelten entsprechend.
 
@@ -1505,9 +1540,9 @@ Eine vertragliche Vereinbarung, durch die sich der Eigentümer eines mit Zustimm
 
 (2) Die Rechte des Presseverlegers dürfen nicht zu dem Zweck geltend gemacht werden,
 
-1.
+1. Dritten die berechtigte Nutzung solcher Werke oder solcher anderen nach diesem Gesetz geschützten Schutzgegenstände zu untersagen, die auf Grundlage eines einfachen Nutzungsrechts in die Presseveröffentlichung aufgenommen wurden, oder
 
-2.
+2. Dritten die Nutzung von nach diesem Gesetz nicht mehr geschützten Werken oder anderen Schutzgegenständen zu untersagen, die in die Presseveröffentlichung aufgenommen wurden.
 
 ### § 87i — Vermutung der Rechtsinhaberschaft; gesetzlich erlaubte Nutzungen
 
@@ -1545,13 +1580,15 @@ Die Rechte des Presseverlegers erlöschen zwei Jahre nach der erstmaligen Veröf
 
 ### § 90 — Einschränkung der Rechte
 
-(1) Für die in § 88 Absatz 1 und § 89 Absatz 1 bezeichneten Rechte gelten nicht die Bestimmungen Satz 1 findet bis zum Beginn der Dreharbeiten für das Recht zur Verfilmung keine Anwendung. Ein Ausschluss der Ausübung des Rückrufsrechts wegen Nichtausübung (§ 41) bis zum Beginn der Dreharbeiten kann mit dem Urheber im Voraus für eine Dauer von bis zu fünf Jahren vereinbart werden.
+(1) Für die in § 88 Absatz 1 und § 89 Absatz 1 bezeichneten Rechte gelten nicht die Bestimmungen
 
-1.
+1. über die Übertragung von Nutzungsrechten (§ 34),
 
-2.
+2. über die Einräumung weiterer Nutzungsrechte (§ 35) und
 
-3.
+3. über die Rückrufsrechte (§§ 41 und 42).
+
+Satz 1 findet bis zum Beginn der Dreharbeiten für das Recht zur Verfilmung keine Anwendung. Ein Ausschluss der Ausübung des Rückrufsrechts wegen Nichtausübung (§ 41) bis zum Beginn der Dreharbeiten kann mit dem Urheber im Voraus für eine Dauer von bis zu fünf Jahren vereinbart werden.
 
 (2) Für die in § 88 und § 89 Absatz 1 bezeichneten Rechte gilt nicht die Bestimmung über das Recht zur anderweitigen Verwertung nach zehn Jahren bei pauschaler Vergütung (§ 40a).
 
@@ -1599,79 +1636,81 @@ Die §§ 88, 89 Abs. 4, 90, 93 und 94 sind auf Bildfolgen und Bild- und Tonfolge
 
 (3) Verboten sind die Herstellung, die Einfuhr, die Verbreitung, der Verkauf, die Vermietung, die Werbung im Hinblick auf Verkauf oder Vermietung und der gewerblichen Zwecken dienende Besitz von Vorrichtungen, Erzeugnissen oder Bestandteilen sowie die Erbringung von Dienstleistungen, die
 
-1.
+1. Gegenstand einer Verkaufsförderung, Werbung oder Vermarktung mit dem Ziel der Umgehung wirksamer technischer Maßnahmen sind oder
 
-2.
+2. abgesehen von der Umgehung wirksamer technischer Maßnahmen nur einen begrenzten wirtschaftlichen Zweck oder Nutzen haben oder
 
-3.
+3. hauptsächlich entworfen, hergestellt, angepasst oder erbracht werden, um die Umgehung wirksamer technischer Maßnahmen zu ermöglichen oder zu erleichtern.
 
 (4) Von den Verboten der Absätze 1 und 3 unberührt bleiben Aufgaben und Befugnisse öffentlicher Stellen zum Zwecke des Schutzes der öffentlichen Sicherheit oder der Strafrechtspflege sowie die Befugnisse von Kulturerbe-Einrichtungen gemäß § 61d.
 
 ### § 95b — Durchsetzung von Schrankenbestimmungen
 
-(1) Soweit ein Rechtsinhaber technische Maßnahmen nach Maßgabe dieses Gesetzes anwendet, ist er verpflichtet, den durch eine der nachfolgend genannten Bestimmungen Begünstigten, soweit sie rechtmäßig Zugang zu dem Werk oder Schutzgegenstand haben, die notwendigen Mittel zur Verfügung zu stellen, um von diesen Bestimmungen in dem erforderlichen Maße Gebrauch machen zu können: Vereinbarungen zum Ausschluss der Verpflichtungen nach Satz 1 sind unwirksam.
+(1) Soweit ein Rechtsinhaber technische Maßnahmen nach Maßgabe dieses Gesetzes anwendet, ist er verpflichtet, den durch eine der nachfolgend genannten Bestimmungen Begünstigten, soweit sie rechtmäßig Zugang zu dem Werk oder Schutzgegenstand haben, die notwendigen Mittel zur Verfügung zu stellen, um von diesen Bestimmungen in dem erforderlichen Maße Gebrauch machen zu können:
 
-1.
+1. § 44b (Text und Data Mining),
 
-1a.
+1a. § 45 (Rechtspflege und öffentliche Sicherheit),
 
-2.
+2. § 45a (Menschen mit Behinderungen),
 
-3.
+3. § 45b (Menschen mit einer Seh- oder Lesebehinderung),
 
-4.
+4. § 45c (Befugte Stellen; Vergütung; Verordnungsermächtigung),
 
-5.
+5. § 47 (Schulfunksendungen),
 
-6.
+6. § 53 (Vervielfältigungen zum privaten und sonstigen eigenen Gebrauch)
 
-a)
+a) Absatz 1, soweit es sich um Vervielfältigungen auf Papier oder einen ähnlichen Träger mittels beliebiger photomechanischer Verfahren oder anderer Verfahren mit ähnlicher Wirkung handelt,
 
-b)
+b) (weggefallen)
 
-c)
+c) Absatz 2 Satz 1 Nr. 2 in Verbindung mit Satz 2 Nr. 1,
 
-d)
+d) Absatz 2 Satz 1 Nr. 3 und 4 jeweils in Verbindung mit Satz 2 Nr. 1,
 
-7.
+7. § 55 (Vervielfältigung durch Sendeunternehmen),
 
-8.
+8. § 60a (Unterricht und Lehre),
 
-9.
+9. § 60b (Unterrichts- und Lehrmedien),
 
-10.
+10. § 60c (Wissenschaftliche Forschung),
 
-11.
+11. § 60d (Text und Data Mining für Zwecke der wissenschaftlichen Forschung),
 
-12.
+12. § 60e (Bibliotheken)
 
-a)
+a) Absatz 1,
 
-b)
+b) Absatz 2,
 
-c)
+c) Absatz 3,
 
-d)
+d) Absatz 5,
 
-13.
+13. § 60f (Archive, Museen und Bildungseinrichtungen).
+
+Vereinbarungen zum Ausschluss der Verpflichtungen nach Satz 1 sind unwirksam.
 
 (2) Wer gegen das Gebot nach Absatz 1 verstößt, kann von dem Begünstigen einer der genannten Bestimmungen darauf in Anspruch genommen werden, die zur Verwirklichung der jeweiligen Befugnis benötigten Mittel zur Verfügung zu stellen. Entspricht das angebotene Mittel einer Vereinbarung zwischen Vereinigungen der Rechtsinhaber und der durch die Schrankenregelung Begünstigten, so wird vermutet, dass das Mittel ausreicht.
 
 (3) Werden Werke und sonstige Schutzgegenstände auf Grund einer vertraglichen Vereinbarung nach § 19a öffentlich zugänglich gemacht, so gelten die Absätze 1 und 2 nur für gesetzlich erlaubte Nutzungen gemäß den nachfolgend genannten Vorschriften:
 
-1.
+1. § 44b (Text und Data Mining),
 
-2.
+2. § 45b (Menschen mit einer Seh- oder Lesebehinderung),
 
-3.
+3. § 45c (Befugte Stellen; Vergütung; Verordnungsermächtigung),
 
-4.
+4. § 60a (Unterricht und Lehre), soweit digitale Nutzungen unter Verantwortung einer Bildungseinrichtung in ihren Räumlichkeiten oder an anderen Orten oder in einer gesicherten elektronischen Umgebung erlaubt sind,
 
-5.
+5. § 60d (Text und Data Mining für Zwecke der wissenschaftlichen Forschung), soweit Forschungsorganisationen sowie Kulturerbe-Einrichtungen Vervielfältigungen anfertigen dürfen,
 
-6.
+6. § 60e (Bibliotheken), soweit Vervielfältigungen zum Zweck der Erhaltung erlaubt sind, sowie
 
-7.
+7. § 60f (Archive, Museen und Bildungseinrichtungen), soweit Vervielfältigungen zum Zweck der Erhaltung erlaubt sind.
 
 (4) Zur Erfüllung der Verpflichtungen aus Absatz 1 angewandte technische Maßnahmen, einschließlich der zur Umsetzung freiwilliger Vereinbarungen angewandten Maßnahmen, genießen Rechtsschutz nach § 95a.
 
@@ -1695,8 +1734,7 @@ d)
 
 (2) Rechtswidrig veranstaltete Funksendungen dürfen nicht auf Bild- oder Tonträger aufgenommen oder öffentlich wiedergegeben werden.
 
-## Unterabschnitt 1: Bürgerlich-rechtliche Vorschriften;
-Rechtsweg
+## Unterabschnitt 1: Bürgerlich-rechtliche Vorschriften; Rechtsweg
 
 ### § 97 — Anspruch auf Unterlassung und Schadensersatz
 
@@ -1708,21 +1746,25 @@ Rechtsweg
 
 (1) Der Verletzte soll den Verletzer vor Einleitung eines gerichtlichen Verfahrens auf Unterlassung abmahnen und ihm Gelegenheit geben, den Streit durch Abgabe einer mit einer angemessenen Vertragsstrafe bewehrten Unterlassungsverpflichtung beizulegen.
 
-(2) Die Abmahnung hat in klarer und verständlicher Weise Eine Abmahnung, die nicht Satz 1 entspricht, ist unwirksam.
+(2) Die Abmahnung hat in klarer und verständlicher Weise
 
-1.
+1. Name oder Firma des Verletzten anzugeben, wenn der Verletzte nicht selbst, sondern ein Vertreter abmahnt,
 
-2.
+2. die Rechtsverletzung genau zu bezeichnen,
 
-3.
+3. geltend gemachte Zahlungsansprüche als Schadensersatz- und Aufwendungsersatzansprüche aufzuschlüsseln und
 
-4.
+4. wenn darin eine Aufforderung zur Abgabe einer Unterlassungsverpflichtung enthalten ist, anzugeben, ob die vorgeschlagene Unterlassungsverpflichtung erheblich über die abgemahnte Rechtsverletzung hinausgeht.
 
-(3) Soweit die Abmahnung berechtigt ist und Absatz 2 Satz 1 Nummer 1 bis 4 entspricht, kann der Ersatz der erforderlichen Aufwendungen verlangt werden. Für die Inanspruchnahme anwaltlicher Dienstleistungen beschränkt sich der Ersatz der erforderlichen Aufwendungen hinsichtlich der gesetzlichen Gebühren auf Gebühren nach einem Gegenstandswert für den Unterlassungs- und Beseitigungsanspruch von 1 000 Euro, wenn der Abgemahnte Der in Satz 2 genannte Wert ist auch maßgeblich, wenn ein Unterlassungs- und ein Beseitigungsanspruch nebeneinander geltend gemacht werden. Satz 2 gilt nicht, wenn der genannte Wert nach den besonderen Umständen des Einzelfalles unbillig ist.
+Eine Abmahnung, die nicht Satz 1 entspricht, ist unwirksam.
 
-1.
+(3) Soweit die Abmahnung berechtigt ist und Absatz 2 Satz 1 Nummer 1 bis 4 entspricht, kann der Ersatz der erforderlichen Aufwendungen verlangt werden. Für die Inanspruchnahme anwaltlicher Dienstleistungen beschränkt sich der Ersatz der erforderlichen Aufwendungen hinsichtlich der gesetzlichen Gebühren auf Gebühren nach einem Gegenstandswert für den Unterlassungs- und Beseitigungsanspruch von 1 000 Euro, wenn der Abgemahnte
 
-2.
+1. eine natürliche Person ist, die nach diesem Gesetz geschützte Werke oder andere nach diesem Gesetz geschützte Schutzgegenstände nicht für ihre gewerbliche oder selbständige berufliche Tätigkeit verwendet, und
+
+2. nicht bereits wegen eines Anspruchs des Abmahnenden durch Vertrag, auf Grund einer rechtskräftigen gerichtlichen Entscheidung oder einer einstweiligen Verfügung zur Unterlassung verpflichtet ist.
+
+Der in Satz 2 genannte Wert ist auch maßgeblich, wenn ein Unterlassungs- und ein Beseitigungsanspruch nebeneinander geltend gemacht werden. Satz 2 gilt nicht, wenn der genannte Wert nach den besonderen Umständen des Einzelfalles unbillig ist.
 
 (4) Soweit die Abmahnung unberechtigt oder unwirksam ist, kann der Abgemahnte Ersatz der für seine Rechtsverteidigung erforderlichen Aufwendungen verlangen, es sei denn, es war für den Abmahnenden zum Zeitpunkt der Abmahnung nicht erkennbar, dass die Abmahnung unberechtigt war. Weitergehende Ersatzansprüche bleiben unberührt.
 
@@ -1750,21 +1792,23 @@ Handelt der Verletzer weder vorsätzlich noch fahrlässig, kann er zur Abwendung
 
 (1) Wer in gewerblichem Ausmaß das Urheberrecht oder ein anderes nach diesem Gesetz geschütztes Recht widerrechtlich verletzt, kann von dem Verletzten auf unverzügliche Auskunft über die Herkunft und den Vertriebsweg der rechtsverletzenden Vervielfältigungsstücke oder sonstigen Erzeugnisse in Anspruch genommen werden. Das gewerbliche Ausmaß kann sich sowohl aus der Anzahl der Rechtsverletzungen als auch aus der Schwere der Rechtsverletzung ergeben.
 
-(2) In Fällen offensichtlicher Rechtsverletzung oder in Fällen, in denen der Verletzte gegen den Verletzer Klage erhoben hat, besteht der Anspruch unbeschadet von Absatz 1 auch gegen eine Person, die in gewerblichem Ausmaß es sei denn, die Person wäre nach den §§ 383 bis 385 der Zivilprozessordnung im Prozess gegen den Verletzer zur Zeugnisverweigerung berechtigt. Im Fall der gerichtlichen Geltendmachung des Anspruchs nach Satz 1 kann das Gericht den gegen den Verletzer anhängigen Rechtsstreit auf Antrag bis zur Erledigung des wegen des Auskunftsanspruchs geführten Rechtsstreits aussetzen. Der zur Auskunft Verpflichtete kann von dem Verletzten den Ersatz der für die Auskunftserteilung erforderlichen Aufwendungen verlangen.
+(2) In Fällen offensichtlicher Rechtsverletzung oder in Fällen, in denen der Verletzte gegen den Verletzer Klage erhoben hat, besteht der Anspruch unbeschadet von Absatz 1 auch gegen eine Person, die in gewerblichem Ausmaß
 
-1.
+1. rechtsverletzende Vervielfältigungsstücke in ihrem Besitz hatte,
 
-2.
+2. rechtsverletzende Dienstleistungen in Anspruch nahm,
 
-3.
+3. für rechtsverletzende Tätigkeiten genutzte Dienstleistungen erbrachte oder
 
-4.
+4. nach den Angaben einer in Nummer 1, 2 oder Nummer 3 genannten Person an der Herstellung, Erzeugung oder am Vertrieb solcher Vervielfältigungsstücke, sonstigen Erzeugnisse oder Dienstleistungen beteiligt war,
+
+es sei denn, die Person wäre nach den §§ 383 bis 385 der Zivilprozessordnung im Prozess gegen den Verletzer zur Zeugnisverweigerung berechtigt. Im Fall der gerichtlichen Geltendmachung des Anspruchs nach Satz 1 kann das Gericht den gegen den Verletzer anhängigen Rechtsstreit auf Antrag bis zur Erledigung des wegen des Auskunftsanspruchs geführten Rechtsstreits aussetzen. Der zur Auskunft Verpflichtete kann von dem Verletzten den Ersatz der für die Auskunftserteilung erforderlichen Aufwendungen verlangen.
 
 (3) Der zur Auskunft Verpflichtete hat Angaben zu machen über
 
-1.
+1. Namen und Anschrift der Hersteller, Lieferanten und anderer Vorbesitzer der Vervielfältigungsstücke oder sonstigen Erzeugnisse, der Nutzer der Dienstleistungen sowie der gewerblichen Abnehmer und Verkaufsstellen, für die sie bestimmt waren, und
 
-2.
+2. die Menge der hergestellten, ausgelieferten, erhaltenen oder bestellten Vervielfältigungsstücke oder sonstigen Erzeugnisse sowie über die Preise, die für die betreffenden Vervielfältigungsstücke oder sonstigen Erzeugnisse bezahlt wurden.
 
 (4) Die Ansprüche nach den Absätzen 1 und 2 sind ausgeschlossen, wenn die Inanspruchnahme im Einzelfall unverhältnismäßig ist.
 
@@ -1844,33 +1888,37 @@ Für alle Rechtsstreitigkeiten, durch die ein Anspruch aus einem der in diesem G
 
 ### § 107 — Unzulässiges Anbringen der Urheberbezeichnung
 
-(1) Wer wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft, wenn die Tat nicht in anderen Vorschriften mit schwererer Strafe bedroht ist.
+(1) Wer
 
-1.
+1. auf dem Original eines Werkes der bildenden Künste die Urheberbezeichnung (§ 10 Abs. 1) ohne Einwilligung des Urhebers anbringt oder ein derart bezeichnetes Original verbreitet,
 
-2.
+2. auf einem Vervielfältigungsstück, einer Bearbeitung oder Umgestaltung eines Werkes der bildenden Künste die Urheberbezeichnung (§ 10 Abs. 1) auf eine Art anbringt, die dem Vervielfältigungsstück, der Bearbeitung oder Umgestaltung den Anschein eines Originals gibt, oder ein derart bezeichnetes Vervielfältigungsstück, eine solche Bearbeitung oder Umgestaltung verbreitet,
+
+wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft, wenn die Tat nicht in anderen Vorschriften mit schwererer Strafe bedroht ist.
 
 (2) Der Versuch ist strafbar.
 
 ### § 108 — Unerlaubte Eingriffe in verwandte Schutzrechte
 
-(1) Wer in anderen als den gesetzlich zugelassenen Fällen ohne Einwilligung des Berechtigten wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
+(1) Wer in anderen als den gesetzlich zugelassenen Fällen ohne Einwilligung des Berechtigten
 
-1.
+1. eine wissenschaftliche Ausgabe (§ 70) oder eine Bearbeitung oder Umgestaltung einer solchen Ausgabe vervielfältigt, verbreitet oder öffentlich wiedergibt,
 
-2.
+2. ein nachgelassenes Werk oder eine Bearbeitung oder Umgestaltung eines solchen Werkes entgegen § 71 verwertet,
 
-3.
+3. ein Lichtbild (§ 72) oder eine Bearbeitung oder Umgestaltung eines Lichtbildes vervielfältigt, verbreitet oder öffentlich wiedergibt,
 
-4.
+4. die Darbietung eines ausübenden Künstlers entgegen den § 77 Abs. 1 oder Abs. 2 Satz 1, § 78 Abs. 1 verwertet,
 
-5.
+5. einen Tonträger entgegen § 85 verwertet,
 
-6.
+6. eine Funksendung entgegen § 87 verwertet,
 
-7.
+7. einen Bildträger oder Bild- und Tonträger entgegen §§ 94 oder 95 in Verbindung mit § 94 verwertet,
 
-8.
+8. eine Datenbank entgegen § 87b Abs. 1 verwertet,
+
+wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
 
 (2) Der Versuch ist strafbar.
 
@@ -1880,18 +1928,21 @@ Für alle Rechtsstreitigkeiten, durch die ein Anspruch aus einem der in diesem G
 
 (2) Der Versuch ist strafbar.
 
-### § 108b — Unerlaubte Eingriffe in technische Schutzmaßnahmen und
-zur Rechtewahrnehmung erforderliche Informationen
+### § 108b — Unerlaubte Eingriffe in technische Schutzmaßnahmen und zur Rechtewahrnehmung erforderliche Informationen
 
-(1) Wer wird, wenn die Tat nicht ausschließlich zum eigenen privaten Gebrauch des Täters oder mit dem Täter persönlich verbundener Personen erfolgt oder sich auf einen derartigen Gebrauch bezieht, mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft.
+(1) Wer
 
-1.
+1. in der Absicht, sich oder einem Dritten den Zugang zu einem nach diesem Gesetz geschützten Werk oder einem anderen nach diesem Gesetz geschützten Schutzgegenstand oder deren Nutzung zu ermöglichen, eine wirksame technische Maßnahme ohne Zustimmung des Rechtsinhabers umgeht oder
 
-2.
+2. wissentlich unbefugt
 
-a)
+a) eine von Rechtsinhabern stammende Information für die Rechtewahrnehmung entfernt oder verändert, wenn irgendeine der betreffenden Informationen an einem Vervielfältigungsstück eines Werkes oder eines sonstigen Schutzgegenstandes angebracht ist oder im Zusammenhang mit der öffentlichen Wiedergabe eines solchen Werkes oder Schutzgegenstandes erscheint, oder
 
-b)
+b) ein Werk oder einen sonstigen Schutzgegenstand, bei dem eine Information für die Rechtewahrnehmung unbefugt entfernt oder geändert wurde, verbreitet, zur Verbreitung einführt, sendet, öffentlich wiedergibt oder öffentlich zugänglich macht
+
+und dadurch wenigstens leichtfertig die Verletzung von Urheberrechten oder verwandten Schutzrechten veranlasst, ermöglicht, erleichtert oder verschleiert,
+
+wird, wenn die Tat nicht ausschließlich zum eigenen privaten Gebrauch des Täters oder mit dem Täter persönlich verbundener Personen erfolgt oder sich auf einen derartigen Gebrauch bezieht, mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft.
 
 (2) Ebenso wird bestraft, wer entgegen § 95a Abs. 3 eine Vorrichtung, ein Erzeugnis oder einen Bestandteil zu gewerblichen Zwecken herstellt, einführt, verbreitet, verkauft oder vermietet.
 
@@ -1913,20 +1964,19 @@ Wird in den Fällen der §§ 106 bis 108b auf Strafe erkannt, so ist, wenn der V
 
 (1) Ordnungswidrig handelt, wer
 
-1.
+1. entgegen § 95a Abs. 3
 
-a)
+a) eine Vorrichtung, ein Erzeugnis oder einen Bestandteil verkauft, vermietet oder über den Kreis der mit dem Täter persönlich verbundenen Personen hinaus verbreitet oder
 
-b)
+b) zu gewerblichen Zwecken eine Vorrichtung, ein Erzeugnis oder einen Bestandteil besitzt, für deren Verkauf oder Vermietung wirbt oder eine Dienstleistung erbringt,
 
-2.
+2. entgegen § 95b Abs. 1 Satz 1 ein notwendiges Mittel nicht zur Verfügung stellt oder
 
-3.
+3. entgegen § 95d Absatz 2 Werke oder andere Schutzgegenstände nicht oder nicht vollständig kennzeichnet.
 
 (2) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nr. 1 und 2 mit einer Geldbuße bis zu fünfzigtausend Euro und in den übrigen Fällen mit einer Geldbuße bis zu zehntausend Euro geahndet werden.
 
-## Unterabschnitt 3: Vorschriften
-über Maßnahmen der Zollbehörde
+## Unterabschnitt 3: Vorschriften über Maßnahmen der Zollbehörde
 
 ### § 111b — Verfahren nach deutschem Recht
 
@@ -1936,11 +1986,13 @@ b)
 
 (3) Wird der Beschlagnahme nicht spätestens nach Ablauf von zwei Wochen nach Zustellung der Mitteilung nach Absatz 2 Satz 1 widersprochen, so ordnet die Zollbehörde die Einziehung der beschlagnahmten Vervielfältigungsstücke an.
 
-(4) Widerspricht der Verfügungsberechtigte der Beschlagnahme, so unterrichtet die Zollbehörde hiervon unverzüglich den Antragsteller. Dieser hat gegenüber der Zollbehörde unverzüglich zu erklären, ob er den Antrag nach Absatz 1 in bezug auf die beschlagnahmten Vervielfältigungsstücke aufrechterhält.Liegen die Fälle der Nummern 1 oder 2 nicht vor, hebt die Zollbehörde die Beschlagnahme nach Ablauf von zwei Wochen nach Zustellung der Mitteilung an den Antragsteller nach Satz 1 auf; weist der Antragsteller nach, daß die gerichtliche Entscheidung nach Nummer 2 beantragt, ihm aber noch nicht zugegangen ist, wird die Beschlagnahme für längstens zwei weitere Wochen aufrechterhalten.
+(4) Widerspricht der Verfügungsberechtigte der Beschlagnahme, so unterrichtet die Zollbehörde hiervon unverzüglich den Antragsteller. Dieser hat gegenüber der Zollbehörde unverzüglich zu erklären, ob er den Antrag nach Absatz 1 in bezug auf die beschlagnahmten Vervielfältigungsstücke aufrechterhält.
 
-1.
+1. Nimmt der Antragsteller den Antrag zurück, hebt die Zollbehörde die Beschlagnahme unverzüglich auf.
 
-2.
+2. Hält der Antragsteller den Antrag aufrecht und legt er eine vollziehbare gerichtliche Entscheidung vor, die die Verwahrung der beschlagnahmten Vervielfältigungsstücke oder eine Verfügungsbeschränkung anordnet, trifft die Zollbehörde die erforderlichen Maßnahmen.
+
+Liegen die Fälle der Nummern 1 oder 2 nicht vor, hebt die Zollbehörde die Beschlagnahme nach Ablauf von zwei Wochen nach Zustellung der Mitteilung an den Antragsteller nach Satz 1 auf; weist der Antragsteller nach, daß die gerichtliche Entscheidung nach Nummer 2 beantragt, ihm aber noch nicht zugegangen ist, wird die Beschlagnahme für längstens zwei weitere Wochen aufrechterhalten.
 
 (5) Erweist sich die Beschlagnahme als von Anfang an ungerechtfertigt und hat der Antragsteller den Antrag nach Absatz 1 in bezug auf die beschlagnahmten Vervielfältigungsstücke aufrechterhalten oder sich nicht unverzüglich erklärt (Absatz 4 Satz 2), so ist er verpflichtet, den dem Verfügungsberechtigten durch die Beschlagnahme entstandenen Schaden zu ersetzen.
 
@@ -1960,8 +2012,7 @@ Für das Verfahren nach der Verordnung (EU) Nr. 608/2013 gilt § 111b Absatz 5 u
 
 Die Zulässigkeit der Zwangsvollstreckung in ein nach diesem Gesetz geschütztes Recht richtet sich nach den allgemeinen Vorschriften, soweit sich aus den §§ 113 bis 119 nichts anderes ergibt.
 
-## Unterabschnitt 2: Zwangsvollstreckung
-wegen Geldforderungen gegen den Urheber
+## Unterabschnitt 2: Zwangsvollstreckung wegen Geldforderungen gegen den Urheber
 
 ### § 113 — Urheberrecht
 
@@ -1971,16 +2022,17 @@ Gegen den Urheber ist die Zwangsvollstreckung wegen Geldforderungen in das Urheb
 
 (1) Gegen den Urheber ist die Zwangsvollstreckung wegen Geldforderungen in die ihm gehörenden Originale seiner Werke nur mit seiner Einwilligung zulässig. Die Einwilligung kann nicht durch den gesetzlichen Vertreter erteilt werden.
 
-(2) Der Einwilligung bedarf es nicht, In den Fällen der Nummern 2 und 3 darf das Original des Werkes ohne Zustimmung des Urhebers verbreitet werden.
+(2) Der Einwilligung bedarf es nicht,
 
-1.
+1. soweit die Zwangsvollstreckung in das Original des Werkes zur Durchführung der Zwangsvollstreckung in ein Nutzungsrecht am Werk notwendig ist,
 
-2.
+2. zur Zwangsvollstreckung in das Original eines Werkes der Baukunst,
 
-3.
+3. zur Zwangsvollstreckung in das Original eines anderen Werkes der bildenden Künste, wenn das Werk veröffentlicht ist.
 
-## Unterabschnitt 3: Zwangsvollstreckung
-wegen Geldforderungen gegen den Rechtsnachfolger des Urhebers
+In den Fällen der Nummern 2 und 3 darf das Original des Werkes ohne Zustimmung des Urhebers verbreitet werden.
+
+## Unterabschnitt 3: Zwangsvollstreckung wegen Geldforderungen gegen den Rechtsnachfolger des Urhebers
 
 ### § 115 — Urheberrecht
 
@@ -1990,30 +2042,29 @@ Gegen den Rechtsnachfolger des Urhebers (§ 30) ist die Zwangsvollstreckung wege
 
 (1) Gegen den Rechtsnachfolger des Urhebers (§ 30) ist die Zwangsvollstreckung wegen Geldforderungen in die ihm gehörenden Originale von Werken des Urhebers nur mit seiner Einwilligung zulässig.
 
-(2) Der Einwilligung bedarf es nicht § 114 Abs. 2 Satz 2 gilt entsprechend.
+(2) Der Einwilligung bedarf es nicht
 
-1.
+1. in den Fällen des § 114 Abs. 2 Satz 1,
 
-2.
+2. zur Zwangsvollstreckung in das Original eines Werkes, wenn das Werk erschienen ist.
+
+§ 114 Abs. 2 Satz 2 gilt entsprechend.
 
 ### § 117 — Testamentsvollstrecker
 
 Ist nach § 28 Abs. 2 angeordnet, daß das Urheberrecht durch einen Testamentsvollstrecker ausgeübt wird, so ist die nach den §§ 115 und 116 erforderliche Einwilligung durch den Testamentsvollstrecker zu erteilen.
 
-## Unterabschnitt 4: Zwangsvollstreckung
-wegen Geldforderungen gegen den Verfasser wissenschaftlicher Ausgaben
-und gegen den Lichtbildner
+## Unterabschnitt 4: Zwangsvollstreckung wegen Geldforderungen gegen den Verfasser wissenschaftlicher Ausgaben und gegen den Lichtbildner
 
 ### § 118 — Entsprechende Anwendung
 
 Die §§ 113 bis 117 sind sinngemäß anzuwenden
 
-1.
+1. auf die Zwangsvollstreckung wegen Geldforderungen gegen den Verfasser wissenschaftlicher Ausgaben (§ 70) und seinen Rechtsnachfolger,
 
-2.
+2. auf die Zwangsvollstreckung wegen Geldforderungen gegen den Lichtbildner (§ 72) und seinen Rechtsnachfolger.
 
-## Unterabschnitt 5: Zwangsvollstreckung
-wegen Geldforderungen in bestimmte Vorrichtungen
+## Unterabschnitt 5: Zwangsvollstreckung wegen Geldforderungen in bestimmte Vorrichtungen
 
 ### § 119 — Zwangsvollstreckung in bestimmte Vorrichtungen
 
@@ -2025,16 +2076,15 @@ wegen Geldforderungen in bestimmte Vorrichtungen
 
 ## Unterabschnitt 1: Urheberrecht
 
-### § 120 — Deutsche Staatsangehörige und Staatsangehörige
-anderer EU-Staaten und EWR-Staaten
+### § 120 — Deutsche Staatsangehörige und Staatsangehörige anderer EU-Staaten und EWR-Staaten
 
 (1) Deutsche Staatsangehörige genießen den urheberrechtlichen Schutz für alle ihre Werke, gleichviel, ob und wo die Werke erschienen sind. Ist ein Werk von Miturhebern (§ 8) geschaffen, so genügt es, wenn ein Miturheber deutscher Staatsangehöriger ist.
 
 (2) Deutschen Staatsangehörigen stehen gleich:
 
-1.
+1. Deutsche im Sinne des Artikels 116 Abs. 1 des Grundgesetzes, die nicht die deutsche Staatsangehörigkeit besitzen, und
 
-2.
+2. Staatsangehörige eines anderen Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum.
 
 ### § 121 — Ausländische Staatsangehörige
 
@@ -2104,9 +2154,9 @@ Für den Schutz wissenschaftlicher Ausgaben (§ 70) und den Schutz von Lichtbild
 
 (2) Die nach deutschem Recht oder dem Recht eines der in § 120 Abs. 2 Nr. 2 bezeichneten Staaten gegründeten juristischen Personen ohne Sitz im Geltungsbereich dieses Gesetzes genießen den nach § 87b gewährten Schutz, wenn
 
-1.
+1. ihre Hauptverwaltung oder Hauptniederlassung sich im Gebiet eines der in § 120 Abs. 2 Nr. 2 bezeichneten Staaten befindet oder
 
-2.
+2. ihr satzungsmäßiger Sitz sich im Gebiet eines dieser Staaten befindet und ihre Tätigkeit eine tatsächliche Verbindung zur deutschen Wirtschaft oder zur Wirtschaft eines dieser Staaten aufweist.
 
 (3) Im übrigen genießen ausländische Staatsangehörige sowie juristische Personen den Schutz nach dem Inhalt von Staatsverträgen sowie von Vereinbarungen, die die Europäische Gemeinschaft mit dritten Staaten schließt; diese Vereinbarungen werden vom Bundesministerium der Justiz und für Verbraucherschutz im Bundesgesetzblatt bekanntgemacht.
 
@@ -2334,28 +2384,29 @@ Die Vorschriften dieses Gesetzes über den Schutz des Presseverlegers (§§ 87f 
 
 (5) Der Bundesminister der Justiz und für Verbraucherschutz wird ermächtigt, durch Rechtsverordnung
 
-1.
+1. Bestimmungen über die Form des Antrags und die Führung des Registers zu erlassen,
 
-2.
+2. zur Deckung der Verwaltungskosten die Erhebung von Kosten (Gebühren und Auslagen) für die Eintragung, für die Ausfertigung eines Eintragungsscheins und für die Erteilung sonstiger Auszüge und deren Beglaubigung anzuordnen sowie Bestimmungen über den Kostenschuldner, die Fälligkeit von Kosten, die Kostenvorschußpflicht, Kostenbefreiungen, die Verjährung, das Kostenfestsetzungsverfahren und die Rechtsbehelfe gegen die Kostenfestsetzung zu treffen.
 
 (6) Eintragungen, die nach § 56 des Gesetzes betreffend das Urheberrecht an Werken der Literatur und der Tonkunst vom 19. Juni 1901 beim Stadtrat in Leipzig vorgenommen worden sind, bleiben wirksam.
 
 ### § 138a — Datenschutz
 
-Soweit personenbezogene Daten im Register anonymer und pseudonymer Werke enthalten sind, bestehen nicht Das Recht auf Erhalt einer Kopie nach Artikel 15 Absatz 3 der Verordnung (EU) 2016/679 wird dadurch erfüllt, dass die betroffene Person Einsicht in das Register anonymer und pseudonymer Werke des Deutschen Patent- und Markenamtes nehmen kann.
+Soweit personenbezogene Daten im Register anonymer und pseudonymer Werke enthalten sind, bestehen nicht
 
-1.
+1. das Recht auf Auskunft gemäß Artikel 15 Absatz 1 Buchstabe c der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72),
 
-2.
+2. die Mitteilungspflicht gemäß Artikel 19 Satz 2 der Verordnung (EU) 2016/679 und
 
-3.
+3. das Recht auf Widerspruch gemäß Artikel 21 Absatz 1 der Verordnung (EU) 2016/679.
+
+Das Recht auf Erhalt einer Kopie nach Artikel 15 Absatz 3 der Verordnung (EU) 2016/679 wird dadurch erfüllt, dass die betroffene Person Einsicht in das Register anonymer und pseudonymer Werke des Deutschen Patent- und Markenamtes nehmen kann.
 
 ### § 139 — Änderung der Strafprozessordnung
 
 -
 
-### § 140 — Änderung des Gesetzes über das am 6. September 1952
-unterzeichnete Welturheberrechtsabkommen
+### § 140 — Änderung des Gesetzes über das am 6. September 1952 unterzeichnete Welturheberrechtsabkommen
 
 -
 
@@ -2375,64 +2426,66 @@ Die Bundesregierung erstattet vier Jahre nach Inkrafttreten des Urheberrechts-Wi
 
 ### Anlage (zu § 61a) — Quellen einer sorgfältigen Suche
 
-1.
+(Fundstelle: BGBl. I 2013, 3731 - 3732)
 
-a)
+1. Für veröffentlichte Bücher:
 
-b)
+a) der Katalog der Deutschen Nationalbibliothek sowie die von Bibliotheken und anderen Institutionen geführten Bibliothekskataloge und Schlagwortlisten;
 
-c)
+b) Informationen der Verleger- und Autorenverbände, insbesondere das Verzeichnis lieferbarer Bücher (VLB);
 
-d)
+c) bestehende Datenbanken und Verzeichnisse, WATCH (Writers, Artists and their Copyright Holders) und die ISBN (International Standard Book Number);
 
-e)
+d) die Datenbanken der entsprechenden Verwertungsgesellschaften, insbesondere der mit der Wahrnehmung von Vervielfältigungsrechten betrauten Verwertungsgesellschaften wie die Datenbank der VG Wort;
 
-2.
+e) Quellen, die mehrere Datenbanken und Verzeichnisse zusammenfassen, einschließlich der Gemeinsamen Normdatei (GND), VIAF (Virtual International Authority Files) und ARROW (Accessible Registries of Rights Information and Orphan Works);
 
-a)
+2. für Zeitungen, Zeitschriften, Fachzeitschriften und Periodika:
 
-b)
+a) das deutsche ISSN (International Standard Serial Number) – Zentrum für regelmäßige Veröffentlichungen;
 
-c)
+b) Indexe und Kataloge von Bibliotheksbeständen und -sammlungen, insbesondere der Katalog der Deutschen Nationalbibliothek sowie die Zeitschriftendatenbank (ZDB);
 
-d)
+c) Depots amtlich hinterlegter Pflichtexemplare;
 
-e)
+d) Verlegerverbände und Autoren- und Journalistenverbände, insbesondere das Verzeichnis lieferbarer Zeitschriften (VLZ), das Verzeichnis lieferbarer Bücher (VLB), Banger Online, STAMM und pressekatalog.de;
 
-3.
+e) die Datenbanken der entsprechenden Verwertungsgesellschaften, einschließlich der mit der Wahrnehmung von Vervielfältigungsrechten betrauten Verwertungsgesellschaften, insbesondere die Datenbank der VG Wort;
 
-a)
+3. für visuelle Werke, einschließlich Werken der bildenden Künste, Fotografien, Illustrationen, Design- und Architekturwerken, sowie für deren Entwürfe und für sonstige derartige Werke, die in Büchern, Zeitschriften, Zeitungen und Magazinen oder anderen Werken enthalten sind:
 
-b)
+a) die in den Ziffern 1 und 2 genannten Quellen;
 
-c)
+b) die Datenbanken der entsprechenden Verwertungsgesellschaften, insbesondere der Verwertungsgesellschaften für bildende Künste, einschließlich der mit der Wahrnehmung von Vervielfältigungsrechten betrauten Verwertungsgesellschaften wie die Datenbank der VG BildKunst;
 
-4.
+c) die Datenbanken von Bildagenturen;
 
-a)
+4. für Filmwerke sowie für Bildträger und Bild- und Tonträger, auf denen Filmwerke aufgenommen sind, und für Tonträger:
 
-b)
+a) die Depots amtlich hinterlegter Pflichtexemplare, insbesondere der Katalog der Deutschen Nationalbibliothek;
 
-c)
+b) Informationen der Produzentenverbände;
 
-d)
+c) die Informationen der Filmförderungseinrichtungen des Bundes und der Länder;
 
-e)
+d) die Datenbanken von im Bereich des Film- oder Tonerbes tätigen Einrichtungen und nationalen Bibliotheken, insbesondere des Kinematheksverbunds, des Bundesarchivs, der Stiftung Deutsche Kinemathek, des Deutschen Filminstituts (Datenbank und Katalog www.filmportal.de), der DEFA- und Friedrich-Wilhelm-Murnau-Stiftung, sowie die Kataloge der Staatsbibliotheken zu Berlin und München;
 
-f)
+e) Datenbanken mit einschlägigen Standards und Kennungen wie ISAN (International Standard Audiovisual Number) für audiovisuelles Material, ISWC (International Standard Music Work Code) für Musikwerke und ISRC (International Standard Recording Code) für Tonträger;
 
-g)
+f) die Datenbanken der entsprechenden Verwertungsgesellschaften, insbesondere für Autoren, ausübende Künstler sowie Hersteller von Tonträgern und Filmwerken;
 
-h)
+g) die Aufführung der Mitwirkenden und andere Informationen auf der Verpackung des Werks oder in seinem Vor- oder Abspann;
 
-5.
+h) die Datenbanken anderer maßgeblicher Verbände, die eine bestimmte Kategorie von Rechtsinhabern vertreten, wie die Verbände der Regisseure, Drehbuchautoren, Filmkomponisten, Komponisten, Theaterverlage, Theater- und Opernvereinigungen;
 
-a)
+5. für Bestandsinhalte, die nicht erschienen sind oder nicht gesendet wurden:
 
-b)
+a) aktuelle und ursprüngliche Eigentümer des Werkstücks;
 
-c)
+b) nationale Nachlassverzeichnisse (Zentrale Datenbank Nachlässe und Kalliope);
 
-d)
+c) Findbücher der nationalen Archive;
 
-e)
+d) Bestandsverzeichnisse von Museen;
+
+e) Auskunftsdateien und Telefonbücher.

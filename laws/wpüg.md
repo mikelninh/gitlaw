@@ -8,6 +8,104 @@
 
 ### Inhaltsübersicht
 
+| Abschnitt 1 |  |
+| --- | --- |
+| Allgemeine Vorschriften |  |
+| § 1 | Anwendungsbereich |
+| § 2 | Begriffsbestimmungen |
+| § 3 | Allgemeine Grundsätze |
+| Abschnitt 2 |  |
+| Zuständigkeit der Bundesanstalt für Finanzdienstleistungsaufsicht |  |
+| § 4 | Aufgaben und Befugnisse |
+| § 5 | (weggefallen) |
+| § 6 | (weggefallen) |
+| § 7 | Zusammenarbeit mit Aufsichtsbehörden im Inland |
+| § 8 | Zusammenarbeit mit zuständigen Stellen im Ausland |
+| § 9 | Verschwiegenheitspflicht |
+| Abschnitt 3 |  |
+| Angebote zum Erwerb von Wertpapieren |  |
+| § 10 | Veröffentlichung der Entscheidung zur Abgabe eines Angebots |
+| § 11 | Angebotsunterlage |
+| § 11a | Europäischer Pass |
+| § 12 | Haftung für die Angebotsunterlage |
+| § 13 | Finanzierung des Angebots |
+| § 14 | Übermittlung und Veröffentlichung der Angebotsunterlage |
+| § 15 | Untersagung des Angebots |
+| § 16 | Annahmefristen; Einberufung der Hauptversammlung |
+| § 17 | Unzulässigkeit der öffentlichen Aufforderung zur Abgabe von Angeboten |
+| § 18 | Bedingungen; Unzulässigkeit des Vorbehalts des Rücktritts und des Widerrufs |
+| § 19 | Zuteilung bei einem Teilangebot |
+| § 20 | Handelsbestand |
+| § 21 | Änderung des Angebots |
+| § 22 | Konkurrierende Angebote |
+| § 23 | Veröffentlichungspflichten des Bieters nach Abgabe des Angebots |
+| § 24 | Grenzüberschreitende Angebote |
+| § 25 | Beschluss der Gesellschafterversammlung des Bieters |
+| § 26 | Sperrfrist |
+| § 27 | Stellungnahme des Vorstands und Aufsichtsrats der Zielgesellschaft |
+| § 28 | Werbung |
+| Abschnitt 4 |  |
+| Übernahmeangebote |  |
+| § 29 | Begriffsbestimmungen |
+| § 30 | Zurechnung von Stimmrechten; Verordnungsermächtigung |
+| § 31 | Gegenleistung |
+| § 32 | Unzulässigkeit von Teilangeboten |
+| § 33 | Handlungen des Vorstands der Zielgesellschaft |
+| § 33a | Europäisches Verhinderungsverbot |
+| § 33b | Europäische Durchbrechungsregel |
+| § 33c | Vorbehalt der Gegenseitigkeit |
+| § 33d | Verbot der Gewährung ungerechtfertigter Leistungen |
+| § 34 | Anwendung der Vorschriften des Abschnitts 3 |
+| Abschnitt 5 |  |
+| Pflichtangebote |  |
+| § 35 | Verpflichtung zur Veröffentlichung und zur Abgabe eines Angebots |
+| § 36 | Nichtberücksichtigung von Stimmrechten |
+| § 37 | Befreiung von der Verpflichtung zur Veröffentlichung und zur Abgabe eines Angebots |
+| § 38 | Anspruch auf Zinsen |
+| § 39 | Anwendung der Vorschriften des Abschnitts 3 und 4 |
+| Abschnitt 5a |  |
+| Ausschluss, Andienungsrecht |  |
+| § 39a | Ausschluss der übrigen Aktionäre |
+| § 39b | Ausschlussverfahren |
+| § 39c | Andienungsrecht |
+| Abschnitt 6 |  |
+| Verfahren |  |
+| § 40 | Ermittlungsbefugnisse der Bundesanstalt |
+| § 41 | Widerspruchsverfahren |
+| § 42 | Sofortige Vollziehbarkeit |
+| § 43 | Bekanntgabe und Zustellung |
+| § 44 | Veröffentlichungsrecht der Bundesanstalt |
+| § 45 | Mitteilungen an die Bundesanstalt |
+| § 46 | Zwangsmittel |
+| § 47 | (weggefallen) |
+| Abschnitt 7 |  |
+| Rechtsmittel |  |
+| § 48 | Statthaftigkeit, Zuständigkeit |
+| § 49 | Aufschiebende Wirkung |
+| § 50 | Anordnung der sofortigen Vollziehung |
+| § 51 | Frist und Form |
+| § 52 | Beteiligte am Beschwerdeverfahren |
+| § 53 | Anwaltszwang |
+| § 54 | Mündliche Verhandlung |
+| § 55 | Untersuchungsgrundsatz |
+| § 56 | Beschwerdeentscheidung; Vorlagepflicht |
+| § 57 | Akteneinsicht |
+| § 58 | Geltung von Vorschriften des Gerichtsverfassungsgesetzes und der Zivilprozessordnung |
+| Abschnitt 8 |  |
+| Sanktionen |  |
+| § 59 | Rechtsverlust |
+| § 60 | Bußgeldvorschriften |
+| § 61 | Zuständige Verwaltungsbehörde |
+| § 62 | Zuständigkeit des Oberlandesgerichts im gerichtlichen Verfahren |
+| § 63 | Rechtsbeschwerde zum Bundesgerichtshof |
+| § 64 | Wiederaufnahme gegen Bußgeldbescheid |
+| § 65 | Gerichtliche Entscheidung bei der Vollstreckung |
+| Abschnitt 9 |  |
+| Gerichtliche Zuständigkeit; Übergangsregelungen |  |
+| § 66 | Gerichte für Wertpapiererwerbs- und Übernahmesachen |
+| § 67 | Senat für Wertpapiererwerbs- und Übernahmesachen beim Oberlandesgericht |
+| § 68 | Übergangsregelungen |
+
 ## Abschnitt 1: Allgemeine Vorschriften
 
 ### § 1 — Anwendungsbereich
@@ -20,7 +118,15 @@
 
 1. es handelt sich um ein europäisches Angebot zum Erwerb stimmberechtigter Wertpapiere, und
 
-2. a)die stimmberechtigten Wertpapiere sind nur im Inland zum Handel an einem organisierten Markt zugelassen, oderb)die stimmberechtigten Wertpapiere sind sowohl im Inland als auch in einem anderen Staat des Europäischen Wirtschaftsraums, jedoch nicht in dem Staat, in dem die Zielgesellschaft ihren Sitz hat, zum Handel an einem organisierten Markt zugelassen, undaa)die Zulassung erfolgte zuerst zum Handel an einem organisierten Markt im Inland, oderbb)die Zulassungen erfolgten gleichzeitig, und die Zielgesellschaft hat sich für die Bundesanstalt für Finanzdienstleistungsaufsicht (Bundesanstalt) als zuständige Aufsichtsbehörde entschieden. die stimmberechtigten Wertpapiere sind nur im Inland zum Handel an einem organisierten Markt zugelassen, oder die stimmberechtigten Wertpapiere sind sowohl im Inland als auch in einem anderen Staat des Europäischen Wirtschaftsraums, jedoch nicht in dem Staat, in dem die Zielgesellschaft ihren Sitz hat, zum Handel an einem organisierten Markt zugelassen, undaa)die Zulassung erfolgte zuerst zum Handel an einem organisierten Markt im Inland, oderbb)die Zulassungen erfolgten gleichzeitig, und die Zielgesellschaft hat sich für die Bundesanstalt für Finanzdienstleistungsaufsicht (Bundesanstalt) als zuständige Aufsichtsbehörde entschieden. die Zulassung erfolgte zuerst zum Handel an einem organisierten Markt im Inland, oder die Zulassungen erfolgten gleichzeitig, und die Zielgesellschaft hat sich für die Bundesanstalt für Finanzdienstleistungsaufsicht (Bundesanstalt) als zuständige Aufsichtsbehörde entschieden.
+2. a) die stimmberechtigten Wertpapiere sind nur im Inland zum Handel an einem organisierten Markt zugelassen, oder
+
+b) die stimmberechtigten Wertpapiere sind sowohl im Inland als auch in einem anderen Staat des Europäischen Wirtschaftsraums, jedoch nicht in dem Staat, in dem die Zielgesellschaft ihren Sitz hat, zum Handel an einem organisierten Markt zugelassen, und
+
+aa) die Zulassung erfolgte zuerst zum Handel an einem organisierten Markt im Inland, oder
+
+bb) die Zulassungen erfolgten gleichzeitig, und die Zielgesellschaft hat sich für die Bundesanstalt für Finanzdienstleistungsaufsicht (Bundesanstalt) als zuständige Aufsichtsbehörde entschieden.
+
+Liegen die in Satz 1 genannten Voraussetzungen vor, ist dieses Gesetz nur anzuwenden, soweit es Fragen der Gegenleistung, des Inhalts der Angebotsunterlage und des Angebotsverfahrens regelt.
 
 (4) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen darüber, in welchem Umfang Vorschriften dieses Gesetzes in den Fällen des Absatzes 2 und des Absatzes 3 anwendbar sind, zu erlassen.
 
@@ -68,8 +174,7 @@
 
 (5) Beim Handel mit Wertpapieren der Zielgesellschaft, der Bietergesellschaft oder anderer durch das Angebot betroffener Gesellschaften dürfen keine Marktverzerrungen geschaffen werden.
 
-## Abschnitt 2: Zuständigkeit der Bundesanstalt für
-Finanzdienstleistungsaufsicht
+## Abschnitt 2: Zuständigkeit der Bundesanstalt für Finanzdienstleistungsaufsicht
 
 ### § 4 — Aufgaben und Befugnisse
 
@@ -107,6 +212,8 @@ Finanzdienstleistungsaufsicht
 
 3. das Bundesministerium für Wirtschaft und Energie,
 
+soweit die Tatsachen für die Erfüllung der Aufgaben dieser Stellen oder Personen erforderlich sind. Für die bei den in Satz 3 genannten Stellen beschäftigten oder von ihnen beauftragten Personen gilt die Verschwiegenheitspflicht nach den Sätzen 1 bis 3 entsprechend. An eine ausländische Stelle dürfen die Tatsachen nur weitergegeben werden, wenn diese Stelle und die von ihr beauftragten Personen einer den Sätzen 1 bis 3 entsprechenden Verschwiegenheitspflicht unterliegen.
+
 (2) Die §§ 93, 97 und 105 Absatz 1, § 111 Absatz 5 in Verbindung mit § 105 Absatz 1 sowie § 116 Absatz 1 der Abgabenordnung gelten für die in Absatz 1 Satz 1 und 2 bezeichneten Personen nur, soweit die Finanzbehörden die Kenntnisse für die Durchführung eines Verfahrens wegen einer Steuerstraftat oder eines Besteuerungsverfahrens benötigen, es sei denn, der Weitergabe der Informationen stehen andere Vorschriften entgegen. Die in Satz 1 genannten Vorschriften sind jedoch nicht anzuwenden, soweit Tatsachen betroffen sind,
 
 1. die den in Absatz 1 Satz 1 oder Satz 2 bezeichneten Personen durch eine Stelle eines anderen Staates im Sinne von Absatz 1 Satz 3 Nummer 2 oder durch von dieser Stelle beauftragte Personen mitgeteilt worden sind oder
@@ -129,11 +236,15 @@ Finanzdienstleistungsaufsicht
 
 3. (weggefallen)
 
+mitzuteilen. Die Geschäftsführungen dürfen die ihnen nach Satz 1 mitgeteilten Entscheidungen vor der Veröffentlichung nur zum Zwecke der Entscheidung verwenden, ob die Feststellung des Börsenpreises auszusetzen oder einzustellen ist. Die Bundesanstalt kann gestatten, dass Bieter mit Wohnort oder Sitz im Ausland die Mitteilung nach Satz 1 gleichzeitig mit der Veröffentlichung vornehmen, wenn dadurch die Entscheidungen der Geschäftsführungen über die Aussetzung oder Einstellung der Feststellung des Börsenpreises nicht beeinträchtigt werden.
+
 (3) Die Veröffentlichung der Entscheidung nach Absatz 1 Satz 1 ist
 
 1. durch Bekanntgabe im Internet und
 
 2. über ein elektronisch betriebenes Informationsverbreitungssystem, das bei Kreditinstituten, Finanzdienstleistungsinstituten, Wertpapierinstituten, nach § 53 Abs. 1 des Gesetzes über das Kreditwesen tätigen Unternehmen, anderen Unternehmen, die ihren Sitz im Inland haben und an einer inländischen Börse zur Teilnahme am Handel zugelassen sind, und Versicherungsunternehmen weit verbreitet ist,
+
+in deutscher Sprache vorzunehmen. Dabei hat der Bieter auch die Adresse anzugeben, unter der die Veröffentlichung der Angebotsunterlage im Internet nach § 14 Abs. 3 Satz 1 Nr. 1 erfolgen wird. Eine Veröffentlichung in anderer Weise darf nicht vor der Veröffentlichung nach Satz 1 vorgenommen werden.
 
 (4) Der Bieter hat die Veröffentlichung nach Absatz 3 Satz 1 unverzüglich den Geschäftsführungen der in Absatz 2 Satz 1 Nr. 1 und 2 erfassten Börsen und der Bundesanstalt zu übersenden. Dies gilt im Hinblick auf die Geschäftsführungen der in Absatz 2 Satz 1 Nummer 1 und 2 erfassten Börsen nicht, soweit die Bundesanstalt nach Absatz 2 Satz 3 gestattet hat, die Mitteilung nach Absatz 2 Satz 1 gleichzeitig mit der Veröffentlichung vorzunehmen.
 
@@ -161,6 +272,18 @@ Finanzdienstleistungsaufsicht
 
 6. der Beginn und das Ende der Annahmefrist.
 
+Ergänzende Angaben sind
+
+1. Angaben zu den notwendigen Maßnahmen, die sicherstellen, dass dem Bieter die zur vollständigen Erfüllung des Angebots notwendigen Mittel zur Verfügung stehen, und zu den erwarteten Auswirkungen eines erfolgreichen Angebots auf die Vermögens-, Finanz- und Ertragslage des Bieters,
+
+2. Angaben über die Absichten des Bieters im Hinblick auf die künftige Geschäftstätigkeit der Zielgesellschaft sowie, soweit von dem Angebot betroffen, des Bieters, insbesondere den Sitz und den Standort wesentlicher Unternehmensteile, die Verwendung des Vermögens, künftige Verpflichtungen, die Arbeitnehmer und deren Vertretungen, die Mitglieder der Geschäftsführungsorgane und wesentliche Änderungen der Beschäftigungsbedingungen einschließlich der insoweit vorgesehenen Maßnahmen,
+
+3. Angaben über Geldleistungen oder andere geldwerte Vorteile, die Vorstands- oder Aufsichtsratsmitgliedern der Zielgesellschaft gewährt oder in Aussicht gestellt werden,
+
+4. die Bestätigung nach § 13 Abs. 1 Satz 2 unter Angabe von Firma, Sitz und Rechtsform des Wertpapierdienstleistungsunternehmens.
+
+(3) Die Angebotsunterlage muss Namen und Anschrift, bei juristischen Personen oder Gesellschaften Firma, Sitz und Rechtsform, der Personen oder Gesellschaften aufführen, die für den Inhalt der Angebotsunterlage die Verantwortung übernehmen; sie muss eine Erklärung dieser Personen oder Gesellschaften enthalten, dass ihres Wissens die Angaben richtig und keine wesentlichen Umstände ausgelassen sind.
+
 (4) Das Bundesministerium der Finanzen kann durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf,
 
 1. nähere Bestimmungen über die Gestaltung und die in die Angebotsunterlage aufzunehmenden Angaben erlassen und
@@ -180,6 +303,8 @@ Die von der zuständigen Aufsichtsstelle eines anderen Staates des Europäischen
 1. von denjenigen, die für die Angebotsunterlage die Verantwortung übernommen haben, und
 
 2. von denjenigen, von denen der Erlass der Angebotsunterlage ausgeht,
+
+als Gesamtschuldnern den Ersatz des ihm aus der Annahme des Angebots oder Übertragung der Aktien entstandenen Schadens verlangen.
 
 (2) Nach Absatz 1 kann nicht in Anspruch genommen werden, wer nachweist, dass er die Unrichtigkeit oder Unvollständigkeit der Angaben der Angebotsunterlage nicht gekannt hat und die Unkenntnis nicht auf grober Fahrlässigkeit beruht.
 
@@ -223,6 +348,8 @@ Die von der zuständigen Aufsichtsstelle eines anderen Staates des Europäischen
 
 2. Bekanntgabe im Bundesanzeiger oder durch Bereithalten zur kostenlosen Ausgabe bei einer geeigneten Stelle im Inland; im letzteren Fall ist im Bundesanzeiger bekannt zu machen, bei welcher Stelle die Angebotsunterlage bereit gehalten wird und unter welcher Adresse die Veröffentlichung der Angebotsunterlage im Internet nach Nummer 1 erfolgt ist.
 
+Der Bieter hat der Bundesanstalt die Veröffentlichung nach Satz 1 Nummer 2 unverzüglich unter Übermittlung der veröffentlichten Angebotsunterlage mitzuteilen. Die Verpflichtung des Bieters besteht auch im Fall einer Veröffentlichung oder Bekanntmachung im Sinne des § 12 Absatz 3 Nummer 3.
+
 (4) Der Bieter hat die Angebotsunterlage dem Vorstand der Zielgesellschaft unverzüglich nach der Veröffentlichung nach Absatz 3 Satz 1 zu übermitteln. Der Vorstand der Zielgesellschaft hat die Angebotsunterlage unverzüglich dem zuständigen Betriebsrat oder, sofern ein solcher nicht besteht, unmittelbar den Arbeitnehmern zu übermitteln. Der Bieter hat die Angebotsunterlage ebenso seinem zuständigen Betriebsrat oder, sofern ein solcher nicht besteht, unmittelbar den Arbeitnehmern unverzüglich nach der Veröffentlichung nach Absatz 3 Satz 1 zu übermitteln.
 
 ### § 15 — Untersagung des Angebots
@@ -257,8 +384,7 @@ Die von der zuständigen Aufsichtsstelle eines anderen Staates des Europäischen
 
 Eine öffentliche auf den Erwerb von Wertpapieren der Zielgesellschaft gerichtete Aufforderung des Bieters zur Abgabe von Angeboten durch die Inhaber der Wertpapiere ist unzulässig.
 
-### § 18 — Bedingungen; Unzulässigkeit des Vorbehalts des Rücktritts und des
-Widerrufs
+### § 18 — Bedingungen; Unzulässigkeit des Vorbehalts des Rücktritts und des Widerrufs
 
 (1) Ein Angebot darf vorbehaltlich § 25 nicht von Bedingungen abhängig gemacht werden, deren Eintritt der Bieter, mit ihm gemeinsam handelnde Personen oder deren Tochterunternehmen oder im Zusammenhang mit dem Angebot für diese Personen oder Unternehmen tätige Berater ausschließlich selbst herbeiführen können.
 
@@ -294,6 +420,8 @@ Ist bei einem Angebot, das auf den Erwerb nur eines bestimmten Anteils oder eine
 
 4. auf Bedingungen verzichten.
 
+Für die Wahrung der Frist nach Satz 1 ist auf die Veröffentlichung der Änderung nach Absatz 2 abzustellen.
+
 (2) Der Bieter hat die Änderung des Angebots unter Hinweis auf das Rücktrittsrecht nach Absatz 4 unverzüglich nach Maßgabe des § 14 Absatz 3 Satz 1 zu veröffentlichen. Der Bieter hat der Bundesanstalt die Veröffentlichung nach § 14 Absatz 3 Satz 1 Nummer 2 unverzüglich unter Übermittlung der veröffentlichten Änderung des Angebots mitzuteilen. § 14 Absatz 4 gilt entsprechend.
 
 (3) § 11 Abs. 1 Satz 2 bis 5, Abs. 3, §§ 12, 13 und 15 Abs.1 Nr. 2 gelten entsprechend.
@@ -323,6 +451,8 @@ Ist bei einem Angebot, das auf den Erwerb nur eines bestimmten Anteils oder eine
 3. unverzüglich nach Ablauf der weiteren Annahmefrist und
 
 4. unverzüglich nach Erreichen der für einen Ausschluss nach § 39a Abs. 1 und 2 erforderlichen Beteiligungshöhe
+
+gemäß § 14 Abs. 3 Satz 1 zu veröffentlichen und der Bundesanstalt mitzuteilen. § 14 Abs. 3 Satz 2 und § 31 Abs. 6 gelten entsprechend.
 
 (2) Erwerben bei Übernahmeangeboten, bei denen der Bieter die Kontrolle über die Zielgesellschaft erlangt hat, und bei Pflichtangeboten der Bieter, mit ihm gemeinsam handelnde Personen oder deren Tochterunternehmen nach der Veröffentlichung der Angebotsunterlage und vor Ablauf eines Jahres nach der Veröffentlichung gemäß Absatz 1 Nr. 2 außerhalb des Angebotsverfahrens Aktien der Zielgesellschaft, so hat der Bieter die Höhe der erworbenen Aktien- und Stimmrechtsanteile unter Angabe der Art und Höhe der für jeden Anteil gewährten Gegenleistung unverzüglich gemäß § 14 Abs. 3 Satz 1 zu veröffentlichen und der Bundesanstalt mitzuteilen. § 14 Absatz 3 Satz 2 und § 31 Absatz 6 gelten entsprechend.
 
@@ -406,13 +536,19 @@ Um Missständen bei der Werbung im Zusammenhang mit Angeboten zum Erwerb von Wer
 
 8. die bei dem Bieter als Sicherheit verwahrt werden, sofern dieser die Stimmrechte hält und die Absicht bekundet, sie auszuüben.
 
+Für die Zurechnung nach Satz 1 Nummer 2 bis 8 stehen dem Bieter Tochterunternehmen des Bieters gleich. Stimmrechte des Tochterunternehmens werden dem Bieter in voller Höhe zugerechnet.
+
 (2) Dem Bieter werden auch Stimmrechte eines Dritten aus Aktien der Zielgesellschaft in voller Höhe zugerechnet, mit dem der Bieter oder sein Tochterunternehmen sein Verhalten in Bezug auf die Zielgesellschaft auf Grund einer Vereinbarung oder in sonstiger Weise abstimmt; ausgenommen sind Vereinbarungen in Einzelfällen. Ein abgestimmtes Verhalten setzt voraus, dass der Bieter oder sein Tochterunternehmen und der Dritte sich über die Ausübung von Stimmrechten verständigen oder mit dem Ziel einer dauerhaften und erheblichen Änderung der unternehmerischen Ausrichtung der Zielgesellschaft in sonstiger Weise zusammenwirken. Für die Berechnung des Stimmrechtsanteils des Dritten gilt Absatz 1 entsprechend.
 
 (3) Für die Zurechnung nach dieser Vorschrift gilt ein Wertpapierdienstleistungsunternehmen hinsichtlich der Beteiligungen, die von ihm im Rahmen einer Wertpapierdienstleistung nach § 2 Absatz 8 Satz 1 Nummer 7 des Wertpapierhandelsgesetzes verwaltet werden, unter den folgenden Voraussetzungen nicht als Tochterunternehmen im Sinne des § 2 Absatz 6:
 
 1. das Wertpapierdienstleistungsunternehmen übt die Stimmrechte, die mit den betreffenden Aktien verbunden sind, unabhängig vom Bieter aus,
 
-2. das Wertpapierdienstleistungsunternehmen a)darf die Stimmrechte nur aufgrund von in schriftlicher Form oder über elektronische Hilfsmittel erteilten Weisungen ausüben oderb)stellt durch geeignete Vorkehrungen sicher, dass die Finanzportfolioverwaltung unabhängig von anderen Dienstleistungen und unter Bedingungen erfolgt, die gleichwertig sind denen der Richtlinie 2009/65/EG des Europäischen Parlaments und des Rates vom 13. Juli 2009 zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) (ABl. L 302 vom 17.11.2009, S. 32) in der jeweils geltenden Fassung, darf die Stimmrechte nur aufgrund von in schriftlicher Form oder über elektronische Hilfsmittel erteilten Weisungen ausüben oder stellt durch geeignete Vorkehrungen sicher, dass die Finanzportfolioverwaltung unabhängig von anderen Dienstleistungen und unter Bedingungen erfolgt, die gleichwertig sind denen der Richtlinie 2009/65/EG des Europäischen Parlaments und des Rates vom 13. Juli 2009 zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) (ABl. L 302 vom 17.11.2009, S. 32) in der jeweils geltenden Fassung,
+2. das Wertpapierdienstleistungsunternehmen
+
+a) darf die Stimmrechte nur aufgrund von in schriftlicher Form oder über elektronische Hilfsmittel erteilten Weisungen ausüben oder
+
+b) stellt durch geeignete Vorkehrungen sicher, dass die Finanzportfolioverwaltung unabhängig von anderen Dienstleistungen und unter Bedingungen erfolgt, die gleichwertig sind denen der Richtlinie 2009/65/EG des Europäischen Parlaments und des Rates vom 13. Juli 2009 zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) (ABl. L 302 vom 17.11.2009, S. 32) in der jeweils geltenden Fassung,
 
 3. der Bieter teilt der Bundesanstalt den Namen des Wertpapierdienstleistungsunternehmens und die für dessen Überwachung zuständige Behörde oder das Fehlen einer solchen Behörde mit und
 
@@ -499,6 +635,8 @@ Ein Übernahmeangebot, das sich nur auf einen Teil der Aktien der Zielgesellscha
 2. während der Annahmefrist eines Übernahmeangebots entfalten in einer Hauptversammlung, die über Abwehrmaßnahmen beschließt, Stimmbindungsverträge keine Wirkung und Mehrstimmrechtsaktien berechtigen zu nur einer Stimme und
 
 3. in der ersten Hauptversammlung, die auf Verlangen des Bieters einberufen wird, um die Satzung zu ändern oder über die Besetzung der Leitungsorgane der Gesellschaft zu entscheiden, entfalten, sofern der Bieter nach dem Angebot über mindestens 75 Prozent der Stimmrechte der Zielgesellschaft verfügt, Stimmbindungsverträge sowie Entsendungsrechte keine Wirkung und Mehrstimmrechtsaktien berechtigen zu nur einer Stimme.
+
+Satz 1 gilt nicht für Vorzugsaktien ohne Stimmrecht sowie für vor dem 22. April 2004 zwischen der Zielgesellschaft und Aktionären oder zwischen Aktionären vereinbarten Übertragungsbeschränkungen und Stimmbindungen.
 
 (3) Der Vorstand der Zielgesellschaft hat die Bundesanstalt sowie die Aufsichtsstellen der Staaten des Europäischen Wirtschaftsraums, in denen Wertpapiere der Gesellschaft zum Handel an einem organisierten Markt zugelassen sind, unverzüglich davon zu unterrichten, dass die Zielgesellschaft eine Satzungsbestimmung nach Absatz 1 beschlossen hat.
 
@@ -730,8 +868,7 @@ Vor dem Beschwerdegericht müssen die Beteiligten sich durch einen Rechtsanwalt 
 
 (2) Einsicht in Vorakten, Beiakten, Gutachten und Unterlagen über Auskünfte ist nur mit Zustimmung der Stellen zulässig, denen die Akten gehören oder die die Äußerung eingeholt haben. Die Bundesanstalt hat die Zustimmung zur Einsicht in die ihr gehörigen Unterlagen zu versagen, soweit dies aus wichtigen Gründen, insbesondere zur Wahrung von berechtigten Interessen Beteiligter oder dritter Personen, geboten ist. Wird die Einsicht abgelehnt oder ist sie unzulässig, dürfen diese Unterlagen der Entscheidung nur insoweit zugrunde gelegt werden, als ihr Inhalt vorgetragen worden ist. Das Beschwerdegericht kann die Offenlegung von Tatsachen oder Beweismitteln, deren Geheimhaltung aus wichtigen Gründen, insbesondere zur Wahrung von berechtigten Interessen Beteiligter oder Dritter verlangt wird, nach Anhörung des von der Offenlegung Betroffenen durch Beschluss anordnen, soweit es für die Entscheidung auf diese Tatsachen oder Beweismittel ankommt, andere Möglichkeiten der Sachaufklärung nicht bestehen und nach Abwägung aller Umstände des Einzelfalles die Bedeutung der Sache für die Sicherung eines ordnungsgemäßen Verfahrens das Interesse des Betroffenen an der Geheimhaltung überwiegt. Der Beschluss ist zu begründen. In dem Verfahren nach Satz 4 muss sich der Betroffene nicht anwaltlich vertreten lassen.
 
-### § 58 — Geltung von Vorschriften des Gerichtsverfassungsgesetzes und der
-Zivilprozessordnung
+### § 58 — Geltung von Vorschriften des Gerichtsverfassungsgesetzes und der Zivilprozessordnung
 
 Im Verfahren vor dem Beschwerdegericht gelten, soweit nichts anderes bestimmt ist, entsprechend
 
@@ -749,9 +886,25 @@ Rechte aus Aktien, die dem Bieter, mit ihm gemeinsam handelnden Personen oder de
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder leichtfertig
 
-1. entgegena)§ 10 Abs. 1 Satz 1, § 14 Abs. 2 Satz 1 oder § 35 Abs.1 Satz 1 oder Abs. 2 Satz 1,b)§ 21 Abs. 2 Satz 1, § 23 Abs. 1 Satz 1 oder Abs. 2 Satz 1 oder § 27 Abs. 3 Satz 1 oderc)§ 1 Abs. 5 Satz 2 in Verbindung mit einer Rechtsverordnung nach § 1 Abs. 5 Satz 3 § 10 Abs. 1 Satz 1, § 14 Abs. 2 Satz 1 oder § 35 Abs.1 Satz 1 oder Abs. 2 Satz 1, § 21 Abs. 2 Satz 1, § 23 Abs. 1 Satz 1 oder Abs. 2 Satz 1 oder § 27 Abs. 3 Satz 1 oder § 1 Abs. 5 Satz 2 in Verbindung mit einer Rechtsverordnung nach § 1 Abs. 5 Satz 3 eine Veröffentlichung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig vornimmt,
+1. entgegen
 
-2. entgegena)§ 10 Abs. 2 Satz 1, auch in Verbindung mit § 35 Abs.1 Satz 4, § 14 Abs. 1 Satz 1 oder § 35 Abs. 2 Satz 1,b)§ 10 Abs. 5, auch in Verbindung mit § 35 Abs. 1 Satz 4, oder § 14 Abs. 4, auch in Verbindung mit § 21 Abs. 2 Satz 2 oder § 35 Abs. 2 Satz 2, oderc)§ 27 Abs. 3 Satz 2 § 10 Abs. 2 Satz 1, auch in Verbindung mit § 35 Abs.1 Satz 4, § 14 Abs. 1 Satz 1 oder § 35 Abs. 2 Satz 1, § 10 Abs. 5, auch in Verbindung mit § 35 Abs. 1 Satz 4, oder § 14 Abs. 4, auch in Verbindung mit § 21 Abs. 2 Satz 2 oder § 35 Abs. 2 Satz 2, oder § 27 Abs. 3 Satz 2 eine Mitteilung, Unterrichtung oder Übermittlung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig vornimmt,
+a) § 10 Abs. 1 Satz 1, § 14 Abs. 2 Satz 1 oder § 35 Abs.1 Satz 1 oder Abs. 2 Satz 1,
+
+b) § 21 Abs. 2 Satz 1, § 23 Abs. 1 Satz 1 oder Abs. 2 Satz 1 oder § 27 Abs. 3 Satz 1 oder
+
+c) § 1 Abs. 5 Satz 2 in Verbindung mit einer Rechtsverordnung nach § 1 Abs. 5 Satz 3
+
+eine Veröffentlichung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig vornimmt,
+
+2. entgegen
+
+a) § 10 Abs. 2 Satz 1, auch in Verbindung mit § 35 Abs.1 Satz 4, § 14 Abs. 1 Satz 1 oder § 35 Abs. 2 Satz 1,
+
+b) § 10 Abs. 5, auch in Verbindung mit § 35 Abs. 1 Satz 4, oder § 14 Abs. 4, auch in Verbindung mit § 21 Abs. 2 Satz 2 oder § 35 Abs. 2 Satz 2, oder
+
+c) § 27 Abs. 3 Satz 2
+
+eine Mitteilung, Unterrichtung oder Übermittlung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig vornimmt,
 
 3. entgegen § 10 Abs. 3 Satz 3, auch in Verbindung mit § 35 Abs. 1 Satz 4, oder § 14 Abs. 2 Satz 2, auch in Verbindung mit § 35 Abs. 2 Satz 2, eine Veröffentlichung vornimmt oder eine Angebotsunterlage bekannt gibt,
 
@@ -787,6 +940,8 @@ Rechte aus Aktien, die dem Bieter, mit ihm gemeinsam handelnden Personen oder de
 
 3. in den übrigen Fällen zwei Millionen Euro
 
+nicht überschreiten.
+
 (5) Über die in den Absätzen 3 und 4 genannten Beträge hinaus kann die Ordnungswidrigkeit mit einer Geldbuße bis zum Zweifachen des aus dem Verstoß gezogenen wirtschaftlichen Vorteils geahndet werden. Der wirtschaftliche Vorteil umfasst erzielte Gewinne und vermiedene Verluste und kann geschätzt werden.
 
 (6) Gesamtumsatz im Sinne des Absatzes 4 ist
@@ -821,8 +976,7 @@ Im Wiederaufnahmeverfahren gegen den Bußgeldbescheid der Bundesanstalt (§ 85 A
 
 Die bei der Vollstreckung notwendig werdenden gerichtlichen Entscheidungen (§ 104 des Gesetzes über Ordnungswidrigkeiten) werden von dem nach § 62 Abs. 1 zuständigen Gericht erlassen.
 
-## Abschnitt 9: Gerichtliche Zuständigkeit;
-Übergangsregelungen
+## Abschnitt 9: Gerichtliche Zuständigkeit; Übergangsregelungen
 
 ### § 66 — Gerichte für Wertpapiererwerbs und Übernahmesachen
 
@@ -834,8 +988,7 @@ Die bei der Vollstreckung notwendig werdenden gerichtlichen Entscheidungen (§ 1
 
 (4) (weggefallen)
 
-### § 67 — Senat für Wertpapiererwerbs- und Übernahmesachen beim
-Oberlandesgericht
+### § 67 — Senat für Wertpapiererwerbs- und Übernahmesachen beim Oberlandesgericht
 
 In den ihm nach § 48 Abs. 4, § 62 Abs. 1, §§ 64 und 65 zugewiesenen Rechtssachen entscheidet das Oberlandesgericht durch einen Wertpapiererwerbs- und Übernahmesenat.
 

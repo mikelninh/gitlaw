@@ -1,5 +1,4 @@
-# Verordnung über die Eignung der Ausbildungsstätte für die
-Berufsausbildung zum Tierwirt/zur Tierwirtin
+# Verordnung über die Eignung der Ausbildungsstätte für die Berufsausbildung zum Tierwirt/zur Tierwirtin
 
 **Abkürzung:** TWirtAusbStEignV 2005
 **Ausfertigungsdatum:** 2005-07-13

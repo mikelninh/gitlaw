@@ -52,6 +52,8 @@ Auf Grund des § 10 Abs. 1 Satz 2, § 12 Abs. 5, § 13 Abs. 4, § 16 Abs. 3 Satz
 
 4. Zeit, Ort und Ergebnis der abschließenden mündlichen Prüfung sowie die Namen und Berufsbezeichnungen der Mitglieder der Prüfungskommission.
 
+Die schriftlichen Aufsichtsarbeiten und ihre Bewertung sowie eine detaillierte Beschreibung von Inhalten und Ablauf des Lehrgangs sind dem Zeugnis beizufügen.
+
 ### § 5 — Berufshaftpflichtversicherung
 
 (1) Die nach § 12 Abs. 1 Nr. 3 des Rechtsdienstleistungsgesetzes von der registrierten Person zu unterhaltende Berufshaftpflichtversicherung muss bei einem im Inland zum Geschäftsbetrieb befugten Versicherungsunternehmen zu den nach Maßgabe des Versicherungsaufsichtsgesetzes eingereichten Allgemeinen Versicherungsbedingungen genommen werden. Der Versicherungsvertrag muss Deckung für die sich aus der beruflichen Tätigkeit der registrierten Person ergebenden Haftpflichtgefahren für Vermögensschäden gewähren und sich auch auf solche Vermögensschäden erstrecken, für die die registrierte Person nach § 278 oder § 831 des Bürgerlichen Gesetzbuchs einzustehen hat.
@@ -108,9 +110,15 @@ Für öffentliche Bekanntmachungen nach § 16 Absatz 2 Satz 1 Nummer 1 des Recht
 
 5. Registrierungsbereich in den Fällen des § 16 Absatz 2 Satz 1 Nummer 1 des Rechtsdienstleistungsgesetzes,
 
-6. Familienname, Vorname, Firma oder Name a)der registrierten Person, ihrer gesetzlichen Vertreter oder einer qualifizierten Person in den Fällen des § 16 Absatz 2 Satz 1 Nummer 1 des Rechtsdienstleistungsgesetzes,b)der Person oder Vereinigung, der die Erbringung von Rechtsdienstleistungen untersagt ist, oder ihrer gesetzlichen Vertreter in den Fällen des § 16 Absatz 2 Satz 1 Nummer 2 des Rechtsdienstleistungsgesetzes oder der registrierten Person, ihrer gesetzlichen Vertreter oder einer qualifizierten Person in den Fällen des § 16 Absatz 2 Satz 1 Nummer 1 des Rechtsdienstleistungsgesetzes, der Person oder Vereinigung, der die Erbringung von Rechtsdienstleistungen untersagt ist, oder ihrer gesetzlichen Vertreter in den Fällen des § 16 Absatz 2 Satz 1 Nummer 2 des Rechtsdienstleistungsgesetzes oder
+6. Familienname, Vorname, Firma oder Name
+
+a) der registrierten Person, ihrer gesetzlichen Vertreter oder einer qualifizierten Person in den Fällen des § 16 Absatz 2 Satz 1 Nummer 1 des Rechtsdienstleistungsgesetzes,
+
+b) der Person oder Vereinigung, der die Erbringung von Rechtsdienstleistungen untersagt ist, oder ihrer gesetzlichen Vertreter in den Fällen des § 16 Absatz 2 Satz 1 Nummer 2 des Rechtsdienstleistungsgesetzes oder
 
 7. Anschrift.
+
+Die Angaben nach Satz 2 können unvollständig sein, sofern sie Unterscheidungskraft besitzen.
 
 ### § 9 — (weggefallen)
 

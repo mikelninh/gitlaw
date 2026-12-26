@@ -1,6 +1,4 @@
-# Gesetz zu dem Abkommen vom 14. Juli 1994 zwischen der Bundesrepublik
-Deutschland und der Islamischen Republik Pakistan zur Vermeidung der
-Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen
+# Gesetz zu dem Abkommen vom 14. Juli 1994 zwischen der Bundesrepublik Deutschland und der Islamischen Republik Pakistan zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen
 
 **Abkürzung:** DBAPAKG
 **Ausfertigungsdatum:** 1995-09-21

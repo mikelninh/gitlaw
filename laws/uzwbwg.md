@@ -16,23 +16,25 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 (1) Soldatinnen und Soldaten der Bundeswehr, denen militärische Wach- oder Sicherheitsaufgaben übertragen sind, sind befugt, in rechtmäßiger Erfüllung dieser Aufgaben nach den Vorschriften dieses Gesetzes
 
-1.
+1. Personen anzuhalten, zu überprüfen, vorläufig festzunehmen und zu durchsuchen,
 
-2.
+2. Sachen sicherzustellen und zu beschlagnahmen und
 
-3.
+3. unmittelbaren Zwang gegen Personen und Sachen anzuwenden.
 
 (2) Soldatinnen und Soldaten verbündeter Streitkräfte, die im Einzelfall mit der Wahrnehmung militärischer Wach- oder Sicherheitsaufgaben betraut werden können, unterstehen den von der Bundesministerin oder von dem Bundesminister der Verteidigung bestimmten und dieser oder diesem für die Wahrnehmung des Wach- oder Sicherheitsdienstes verantwortlichen Vorgesetzten; Soldatinnen und Soldaten verbündeter Streitkräfte können dann die Befugnisse nach diesem Gesetz ausüben.
 
-(3) Wer, ohne Soldatin oder Soldat zu sein, mit militärischen Wachaufgaben der Bundeswehr beauftragt ist (zivile Wachperson), hat in rechtmäßiger Erfüllung dieser Aufgaben die Befugnisse nach diesem Gesetz, soweit sie ihm durch das Bundesministerium der Verteidigung oder durch eine von diesem bestimmte Stelle übertragen werden. Zivile Wachpersonen, denen Befugnisse nach diesem Gesetz übertragen werden, müssen daraufhin überprüft werden, ob sie die folgenden Voraussetzungen erfüllen: Sie müssen zudem das 18. Lebensjahr vollendet und sollen das 67. Lebensjahr nicht überschritten haben.
+(3) Wer, ohne Soldatin oder Soldat zu sein, mit militärischen Wachaufgaben der Bundeswehr beauftragt ist (zivile Wachperson), hat in rechtmäßiger Erfüllung dieser Aufgaben die Befugnisse nach diesem Gesetz, soweit sie ihm durch das Bundesministerium der Verteidigung oder durch eine von diesem bestimmte Stelle übertragen werden. Zivile Wachpersonen, denen Befugnisse nach diesem Gesetz übertragen werden, müssen daraufhin überprüft werden, ob sie die folgenden Voraussetzungen erfüllen:
 
-1.
+1. persönliche Zuverlässigkeit,
 
-2.
+2. körperliche Eignung,
 
-3.
+3. ausreichende Vorbildung im Wachdienst und
 
-4.
+4. gute Kenntnisse der Befugnisse nach diesem Gesetz.
+
+Sie müssen zudem das 18. Lebensjahr vollendet und sollen das 67. Lebensjahr nicht überschritten haben.
 
 ### § 2 — Militärische Bereiche und Sicherheitsbereiche
 
@@ -46,31 +48,29 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 (1) Straftaten gegen die Bundeswehr im Sinne dieses Gesetzes sind Straftaten gegen
 
-1.
+1. Angehörige der Bundeswehr, zivile Wachpersonen oder Angehörige der verbündeten Streitkräfte
 
-a)
+a) während der rechtmäßigen Ausübung ihres Dienstes, wenn die Handlungen die Ausübung des Dienstes stören oder tätliche Angriffe sind,
 
-b)
+b) während ihres Aufenthalts in militärischen Bereichen oder Sicherheitsbereichen (§ 2), wenn die Handlungen tätliche Angriffe sind,
 
-2.
+2. militärische Bereiche oder Gegenstände der Bundeswehr oder der verbündeten Streitkräfte in der Bundesrepublik,
 
-3.
+3. die militärische Geheimhaltung in der Bundeswehr oder in den verbündeten Streitkräften.
 
 (2) Angehörige der verbündeten Streitkräfte im Sinne des Absatzes 1 sind Soldatinnen und Soldaten sowie Beamtinnen und Beamte und mit militärischen Aufgaben, insbesondere mit Wach- oder Sicherheitsaufgaben beauftragte sonstige Zivilbedienstete der verbündeten Streitkräfte in der Bundesrepublik Deutschland.
 
 (3) Verbündete Streitkräfte sind die Streitkräfte solcher Staaten, mit denen die Bundesrepublik Deutschland zum Zwecke der Landes- und Bündnisverteidigung sowie im Einklang mit Artikel 51 der Charta der Vereinten Nationen eine Verpflichtung zum gegenseitigen Beistand oder zur gegenseitigen Hilfe und Unterstützung im Falle eines bevorstehenden oder bereits erfolgten bewaffneten Angriffs auf einen der Partner eingegangen ist. Hierzu zählen insbesondere die Mitgliedstaaten der Europäischen Union und die Vertragsstaaten des Nordatlantikvertrages.
 
-## 2. Abschnitt: Anhalten, Personenüberprüfung,
-vorläufige Festnahme, Durchsuchung, Beschlagnahme und
-Voraussetzungen des unmittelbaren Zwanges
+## 2. Abschnitt: Anhalten, Personenüberprüfung, vorläufige Festnahme, Durchsuchung, Beschlagnahme und Voraussetzungen des unmittelbaren Zwanges
 
 ### § 4 — Anhalten und Überprüfen von Personen im militärischen Sicherheitsbereich
 
 (1) Zur Feststellung seiner Person und seiner Berechtigung zum Aufenthalt in einem militärischen Sicherheitsbereich (§ 2 Abs. 2) kann angehalten und überprüft werden, wer
 
-1.
+1. sich in einem solchen Bereich aufhält,
 
-2.
+2. einen solchen Bereich betreten oder verlassen will.
 
 (2) Angehalten und überprüft werden kann auch, wer unmittelbar nach dem Verlassen des militärischen Sicherheitsbereichs oder dem Versuch, ihn zu betreten, verfolgt wird, wenn den Umständen nach anzunehmen ist, daß er nicht berechtigt ist, sich in diesem Bereich aufzuhalten.
 
@@ -78,9 +78,9 @@ Voraussetzungen des unmittelbaren Zwanges
 
 (1) Wer nach § 4 der Personenüberprüfung unterliegt, kann zum Wachvorgesetzten oder zur nächsten Dienststelle der Bundeswehr gebracht werden, wenn
 
-1.
+1. seine Person oder Aufenthaltsberechtigung nicht sofort festgestellt werden kann oder
 
-2.
+2. er einer Straftat gegen die Bundeswehr dringend verdächtigt ist und Gefahr im Verzug ist.
 
 (2) Wer nach Absatz 1 zum Wachvorgesetzten oder zu einer Dienststelle der Bundeswehr gebracht worden ist, ist sofort zu überprüfen. Er darf nur weiter festgehalten werden, wenn die Voraussetzungen der vorläufigen Festnahme vorliegen und die Festnahme erklärt wird; andernfalls ist er sofort freizulassen.
 
@@ -110,37 +110,41 @@ Voraussetzungen des unmittelbaren Zwanges
 
 (1) Die Feststellung der Identität einer Person und ihrer Berechtigung zum Aufenthalt in einem militärischen Bereich nach § 2 Absatz 1 kann erfolgen, wenn sich die Person
 
-1.
+1. in einem solchen Bereich aufhält oder
 
-2.
+2. einen solchen Bereich betreten oder verlassen will.
 
-(2) Die Feststellung der Identität einer Person im nahen Umfeld eines militärischen Sicherheitsbereiches nach § 2 Absatz 2 kann erfolgen, wenn tatsächliche Anhaltspunkte dafür vorliegen, dass durch das Verhalten der Person die Einsatzbereitschaft, Schlagkraft oder Sicherheit der Truppe gefährdet werden könnte und die Person Im nahen Umfeld eines militärischen Sicherheitsbereiches befindet sich, wer sich in Sicht- oder Rufweite dieses Bereiches aufhält. § 4 Absatz 2 bleibt unberührt.
+(2) Die Feststellung der Identität einer Person im nahen Umfeld eines militärischen Sicherheitsbereiches nach § 2 Absatz 2 kann erfolgen, wenn tatsächliche Anhaltspunkte dafür vorliegen, dass durch das Verhalten der Person die Einsatzbereitschaft, Schlagkraft oder Sicherheit der Truppe gefährdet werden könnte und die Person
 
-1.
+1. den militärischen Sicherheitsbereich oder militärische Aktivitäten in oder an dem militärischen Sicherheitsbereich mit oder ohne Hilfsmittel beobachtet oder
 
-2.
+2. mit Gegenständen umgeht, die geeignet sind, eine solche Gefährdung herbeizuführen, insbesondere mit
 
-a)
+a) Waffen und ähnlich gefährlichen Gegenständen,
 
-b)
+b) Einbruchswerkzeugen,
 
-c)
+c) Beobachtungshilfen oder
 
-d)
+d) unbemannten Luftfahrzeugen und Geräten zu deren Steuerung.
 
-(3) Die Feststellung der Identität einer Person außerhalb eines militärischen Bereiches nach § 2 Absatz 1 kann durch Soldatinnen und Soldaten mit Sicherheitsaufgaben erfolgen, wenn tatsächliche Anhaltspunkte dafür vorliegen, dass durch das Verhalten der Person die Einsatzbereitschaft, Schlagkraft oder Sicherheit der Truppe gefährdet werden könnte und die Person Militärische Aktivitäten sind alle dienstlichen Tätigkeiten der Streitkräfte im Geltungsbereich dieses Gesetzes.
+Im nahen Umfeld eines militärischen Sicherheitsbereiches befindet sich, wer sich in Sicht- oder Rufweite dieses Bereiches aufhält. § 4 Absatz 2 bleibt unberührt.
 
-1.
+(3) Die Feststellung der Identität einer Person außerhalb eines militärischen Bereiches nach § 2 Absatz 1 kann durch Soldatinnen und Soldaten mit Sicherheitsaufgaben erfolgen, wenn tatsächliche Anhaltspunkte dafür vorliegen, dass durch das Verhalten der Person die Einsatzbereitschaft, Schlagkraft oder Sicherheit der Truppe gefährdet werden könnte und die Person
 
-2.
+1. militärische Aktivitäten mit oder ohne Hilfsmittel beobachtet oder
 
-a)
+2. im nahen Umfeld militärischer Aktivitäten mit Gegenständen umgeht, die geeignet sind, eine solche Gefährdung herbeizuführen, insbesondere mit
 
-b)
+a) Waffen und ähnlich gefährlichen Gegenständen,
 
-c)
+b) Einbruchswerkzeugen,
 
-d)
+c) Beobachtungshilfen oder
+
+d) unbemannten Luftfahrzeugen und Geräten zu deren Steuerung.
+
+Militärische Aktivitäten sind alle dienstlichen Tätigkeiten der Streitkräfte im Geltungsbereich dieses Gesetzes.
 
 (4) Zur Feststellung der Identität nach den Absätzen 1 bis 3 können die erforderlichen Maßnahmen getroffen werden. Insbesondere kann die betroffene Person angehalten, nach ihren Personalien befragt und von ihr verlangt werden, dass sie Angaben zur Feststellung ihrer Identität macht und mitgeführte Ausweispapiere zur Prüfung aushändigt. Die betroffene Person kann festgehalten und zur nächstgelegenen Dienststelle der Bundeswehr oder der Polizei gebracht werden, wenn die Identität auf andere Weise nicht oder nur unter erheblichen Schwierigkeiten festgestellt werden kann. § 5 Absatz 2 sowie § 6 gelten entsprechend.
 
@@ -156,11 +160,11 @@ d)
 
 Unmittelbarer Zwang darf nach Maßgabe der Vorschriften des 3. Abschnitts nur angewandt werden, wenn dies den Umständen nach erforderlich ist und geschieht,
 
-1.
+1. um die unmittelbar bevorstehende Ausführung oder die Fortsetzung einer Straftat gegen die Bundeswehr zu verhindern,
 
-2.
+2. um sonstige rechtswidrige Störungen der dienstlichen Tätigkeit der Bundeswehr zu beseitigen, wenn sie die Einsatzbereitschaft, Schlagkraft oder Sicherheit der Truppe gefährden,
 
-3.
+3. um eine nach diesem Gesetz zulässige Maßnahme oder eine vorläufige Festnahme nach § 127 Abs. 1 der Strafprozeßordnung wegen einer Straftat gegen die Bundeswehr zu erzwingen.
 
 ## 3. Abschnitt: Anwendung des unmittelbaren Zwanges
 
@@ -192,31 +196,31 @@ Wird unmittelbarer Zwang angewandt, ist Verletzten, soweit es nötig ist und die
 
 Wer der weiteren Überprüfung nach § 5 Abs. 1 unterliegt oder vorläufig festgenommen worden ist, darf gefesselt werden, wenn
 
-1.
+1. die Gefahr besteht, daß er Personen angreift, oder wenn er Widerstand leistet,
 
-2.
+2. er zu fliehen versucht, oder wenn bei Würdigung aller Tatsachen, besonders der persönlichen Verhältnisse, die einer Flucht entgegenstehen, zu befürchten ist, daß er sich aus dem Gewahrsam befreien wird,
 
-3.
+3. Selbstmordgefahr besteht.
 
 ### § 15 — Schußwaffengebrauch gegen Personen
 
 (1) Schußwaffen dürfen gegen einzelne Personen nur gebraucht werden, wenn dies den Umständen nach erforderlich ist und geschieht,
 
-1.
+1. um die unmittelbar bevorstehende Ausführung oder die Fortsetzung einer Straftat gegen die Bundeswehr zu verhindern, die sich darstellt als
 
-a)
+a) Verbrechen,
 
-b)
+b) Vergehen, das unter Anwendung oder Mitführung von Schußwaffen oder Explosivmitteln begangen werden soll oder ausgeführt wird,
 
-c)
+c) tätlicher Angriff gegen Leib oder Leben von Angehörigen der Bundeswehr, zivilen Wachpersonen oder Angehörigen der verbündeten Streitkräfte während der rechtmäßigen Ausübung ihres Dienstes oder ihres Aufenthalts in militärischen Bereichen oder Sicherheitsbereichen (§ 2),
 
-d)
+d) vorsätzliche unbefugte Zerstörung, Beschädigung, Veränderung, Unbrauchbarmachung oder Beseitigung eines Wehrmittels oder einer Anlage, einer Einrichtung oder eines Schiffes der Bundeswehr oder der verbündeten Streitkräfte, wenn dadurch die Sicherheit der Bundesrepublik Deutschland oder eines Entsendestaats einer verbündeten Streitkraft oder die Schlagkraft der deutschen oder der verbündeten Truppe oder Menschenleben gefährdet werden;
 
-2.
+2. um eine Person anzuhalten, die sich der Personenüberprüfung nach diesem Gesetz trotz wiederholter Weisung, zu halten oder diese Überprüfung zu dulden, durch Flucht zu entziehen sucht;
 
-3.
+3. um eine Person anzuhalten, die sich der vorläufigen Festnahme durch Flucht zu entziehen sucht, wenn sie bei einer Straftat im Sinne der Nummer 1 auf frischer Tat getroffen oder verfolgt wird;
 
-4.
+4. um eine Person an der Flucht zu hindern oder sofort wiederzuergreifen, die sich zur Personenüberprüfung nach § 5 oder wegen dringenden Verdachts einer Straftat im Sinne der Nummer 1 im Gewahrsam der Bundeswehr befindet oder befand.
 
 (2) Schußwaffen dürfen gegen eine Menschenmenge nur gebraucht werden, wenn von ihr oder aus ihr heraus Straftaten gegen die Bundeswehr unter Gewaltanwendung begangen werden oder solche Straftaten unmittelbar bevorstehen und Zwangsmaßnahmen gegen einzelne nicht zum Ziele führen oder offensichtlich keinen Erfolg versprechen.
 

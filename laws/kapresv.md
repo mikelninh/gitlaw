@@ -50,7 +50,11 @@ Im Sinne dieser Verordnung bedeutet
 
 14. Gebotswert: jährliche Vergütung für die Gebotsmenge in Euro pro Megawatt,
 
-14a. Höchsterbringungsdauer: die Zeit in Minuten, die bei mehreren aufeinanderfolgenden Abrufen, die jeweils in einem Abstand von sechs Stunden erfolgen, a)eine Erzeugungsanlage oder ein Speicher höchstens in der Lage ist, Strom im Umfang der Reserveleistung unter voller Last zu erzeugen und in das Netz einzuspeisen,b)eine regelbare Last höchstens in der Lage ist, ihren Wirkleistungsbezug um die Reserveleistung zu reduzieren, eine Erzeugungsanlage oder ein Speicher höchstens in der Lage ist, Strom im Umfang der Reserveleistung unter voller Last zu erzeugen und in das Netz einzuspeisen, eine regelbare Last höchstens in der Lage ist, ihren Wirkleistungsbezug um die Reserveleistung zu reduzieren,
+14a. Höchsterbringungsdauer: die Zeit in Minuten, die bei mehreren aufeinanderfolgenden Abrufen, die jeweils in einem Abstand von sechs Stunden erfolgen,
+
+a) eine Erzeugungsanlage oder ein Speicher höchstens in der Lage ist, Strom im Umfang der Reserveleistung unter voller Last zu erzeugen und in das Netz einzuspeisen,
+
+b) eine regelbare Last höchstens in der Lage ist, ihren Wirkleistungsbezug um die Reserveleistung zu reduzieren,
 
 15. kalter Zustand: bei Erzeugungsanlagen und Speichern der Zustand der Anlage nach einer Stillstandszeit von mehr als 50 Stunden und ohne Betrieb einer Anlagenfeuerung,
 
@@ -62,7 +66,11 @@ Im Sinne dieser Verordnung bedeutet
 
 19. regelbare Last: Einheit zum Verbrauch elektrischer Energie, von der eine Abschaltleistung in der Form herbeigeführt werden kann, dass der Wirkleistungsbezug zuverlässig um eine bestimmte Leistung reduziert werden kann,
 
-20. Reserveleistung: die einem Übertragungsnetzbetreiber im Falle einer Zuschlagserteilung am Netzanschlusspunkt für den Einsatz als Kapazitätsreserve zur Verfügung stehende und die technischen Anforderungen nach § 9 erfüllende a)Wirkleistungseinspeisung im Falle einer Erzeugungsanlage oder eines Speichers,b)Reduktion des Wirkleistungsbezugs im Fall einer regelbaren Last, Wirkleistungseinspeisung im Falle einer Erzeugungsanlage oder eines Speichers, Reduktion des Wirkleistungsbezugs im Fall einer regelbaren Last,
+20. Reserveleistung: die einem Übertragungsnetzbetreiber im Falle einer Zuschlagserteilung am Netzanschlusspunkt für den Einsatz als Kapazitätsreserve zur Verfügung stehende und die technischen Anforderungen nach § 9 erfüllende
+
+a) Wirkleistungseinspeisung im Falle einer Erzeugungsanlage oder eines Speichers,
+
+b) Reduktion des Wirkleistungsbezugs im Fall einer regelbaren Last,
 
 21. Strommärkte: Gesamtheit der Märkte und sonstigen Vertriebswege, über die ein Betreiber die Leistung oder die Arbeit seiner Anlage veräußern kann; dies umfasst insbesondere den vor- und untertägigen börslichen und außerbörslichen Handel, börsliche und außerbörsliche Termingeschäfte, sonstige Vereinbarungen im außerbörslichen Handel sowie die Märkte für Regelenergie und regelbare Lasten,
 
@@ -86,9 +94,13 @@ Im Sinne dieser Verordnung bedeutet
 
 2. ob er für zwei direkt aufeinander folgende Erbringungszeiträume Reserveleistung für die Kapazitätsreserve bereitstellen will und nach Beendigung seiner Teilnahme für den Zeitraum von 12 Monaten nicht an den Märkten für Regelenergie veräußern darf.
 
+Das Wahlrecht ist innerhalb eines Monats ab Unterrichtung durch die Übertragungsnetzbetreiber nach § 18 Absatz 1 auszuüben. Übt der Betreiber der regelbaren Last das Wahlrecht nicht fristgemäß aus, gilt die Variante in Satz 1 Nummer 1 als gewählt. Der Betreiber ist an seine Wahl gebunden.
+
 (6) Baut der Betreiber die Erzeugungsanlage oder den Speicher ab und baut er sie vollständig oder teilweise an einem anderen Standort wieder auf, darf der in dieser Anlage nach dem Wiederaufbau erzeugte Strom nur außerhalb der europäischen Strommärkte nach § 3 Nummer 43 des Energiewirtschaftsgesetzes vermarktet werden. Satz 1 ist entsprechend für die Verwendung des erzeugten Stroms für den Eigenverbrauch anzuwenden.
 
 (7) Die Absätze 2 bis 6 sind auch auf Rechtsnachfolger des Betreibers sowie im Falle der vollständigen oder teilweisen Veräußerung der Anlage auf deren Erwerber anzuwenden.
+
+> (+++ § 3 Abs. 1 Satz 2: Zur Anwendung vgl. § 25 Abs. 3 Satz 4 iVm Sätze 1 bis 3 +++) (+++ § 3 Abs. 2 Satz 1 u. 2: Zur Anwendung vgl. § 24 Abs. 1 Satz 2 +++)
 
 ### § 4 — Anzeige- und Mitteilungspflichten der Betreiber
 
@@ -151,6 +163,8 @@ Die Übertragungsnetzbetreiber müssen die Kapazitätsreserve in einem wettbewer
 5. bei Erzeugungsanlagen und Speichern eine Mindestteillast von maximal 50 Prozent der Reserveleistung nach § 14 Absatz 4 Nummer 1, sowie
 
 6. eine Höchsterbringungsdauer von mindestens 60 Minuten.
+
+Die Übertragungsnetzbetreiber dürfen in Abstimmung mit der Bundesnetzagentur die Anforderungen nach Satz 1 konkretisieren.
 
 (2) Die Übertragungsnetzbetreiber müssen in Abstimmung mit der Bundesnetzagentur zusätzliche Anforderungen gemeinsam und einheitlich festlegen:
 
@@ -244,6 +258,8 @@ Die Übertragungsnetzbetreiber müssen die Kapazitätsreserve in einem wettbewer
 
 5. die Höchsterbringungsdauer, wobei bei einer den Wert von 2 400 Minuten übersteigenden Höchsterbringungsdauer maximal 2 400 Minuten berücksichtigungsfähig sind.
 
+Die nach Satz 1 Nummer 1 anzugebende Gebotsmenge ermittelt sich aus der Multiplikation der Reserveleistung der Anlage, mit der die Reserveleistung erbracht werden soll, und des in der Anlage zu dieser Verordnung aufgeführten einschlägigen Reduktionsfaktors.
+
 (5) Handelt es sich bei dem Bieter um eine rechtsfähige Personengesellschaft oder um eine juristische Person, muss jedes Gebot zur Durchführung der Ausschreibung zusätzlich folgende Angaben enthalten:
 
 1. den Sitz,
@@ -317,6 +333,8 @@ Dem Gebot sind in geeigneter Form beizufügen:
 2. eine Anlage des Bieters den Funktionstest nach § 28 Absatz 1 nicht bestehen wird oder
 
 3. der Bieter mit anderen Bietern oder Dritten Absprachen über die Gebotswerte oder die Gebotsmengen der in dieser oder einer vorangegangenen Ausschreibung abgegebenen Gebote oder sonst wettbewerbswidrige Absprachen getroffen hat.
+
+Dritte im Sinne von Satz 1 Nummer 3 sind Betreiber von Anlagen, die die Teilnahmevoraussetzungen für die Kapazitätsreserve erfüllen, jedoch in der Ausschreibung, auf die sich der Verdacht der Absprache bezieht, kein Gebot abgegeben haben.
 
 ### § 18 — Zuschlag
 
@@ -446,6 +464,8 @@ Dem Gebot sind in geeigneter Form beizufügen:
 
 3. im untertägigen, kontinuierlichen Handel an der Strombörse für eine Fahrplanviertelstunde offene Kaufgebote in Höhe des technischen Preislimits eingestellt sind, die nicht innerhalb einer Stunde vollständig erfüllt werden.
 
+Bei der Aktivierung haben die Übertragungsnetzbetreiber jeweils die Anfahrtszeit zu berücksichtigen. Strombörse im Sinne von Satz 1 ist die Strombörse, die im ersten Quartal des vorangegangenen Kalenderjahres das höchste Handelsvolumen für Stundenkontrakte für die Preiszone Deutschland am Spotmarkt aufgewiesen hat. Die Übertragungsnetzbetreiber veröffentlichen die Strombörse im Sinne von Satz 1 auf der gemeinsamen Internetplattform.
+
 (2) Die Übertragungsnetzbetreiber müssen im Regelfall alle Kapazitätsreserveanlagen aktivieren. Sie sind befugt, nur einen Teil der Anlagen zu aktivieren, wenn dies nach ihren Prognosen ausreicht, um eine Gefährdung oder Störung der Sicherheit oder Zuverlässigkeit des Elektrizitätsversorgungssystems zu vermeiden oder zu beseitigen. Sie müssen diese Anlagen anhand technischer Eignung und ökonomischer Kriterien auswählen.
 
 (3) Um die infolge der Aktivierung der Kapazitätsreserveanlagen eingespeisten Strommengen auszugleichen, sind die Übertragungsnetzbetreiber berechtigt und verpflichtet, von den Betreibern der in den Strommärkten aktiven Anlagen zu verlangen, dass diese in vergleichbarem Umfang die Wirkleistungseinspeisung ihrer Anlagen anpassen. Die Übertragungsnetzbetreiber müssen diese Anlagen anhand ihrer technischen Eignung und anhand ökonomischer Kriterien auswählen. § 13a Absatz 1 Satz 1 des Energiewirtschaftsgesetzes ist entsprechend anzuwenden. Die Sätze 1 bis 3 sind für die Strommengen nach § 3 Absatz 1 Satz 2 und den §§ 28 bis 30 entsprechend anzuwenden.
@@ -487,6 +507,8 @@ Dem Gebot sind in geeigneter Form beizufügen:
 (2) Die Anzahl der Probeabrufe verringert sich um je einen Probeabruf für jeden Abruf im Rahmen der Kapazitätsreserve; es sei denn, die Anlage hat die angeforderte Leistung nicht, nicht vollständig oder nicht rechtzeitig erbracht.
 
 (3) Betreiber von Kapazitätsreserveanlagen dürfen Testfahrten der Kapazitätsreserveanlage durchführen, wenn und soweit dies aus technischen Gründen erforderlich ist. Die Kosten hierfür, einschließlich der Kosten für Ausgleichsenergie, trägt der Betreiber der Anlage. Der Zeitpunkt der Testfahrt ist vor der geplanten Durchführung mit dem Anschluss-Übertragungsnetzbetreiber abzustimmen und im Falle von im Verteilernetz angeschlossenen Anlagen dem Verteilernetzbetreiber schriftlich oder elektronisch mitzuteilen. Der Anschluss-Übertragungsnetzbetreiber kann verlangen, dass die Testfahrt zu einem anderen Zeitpunkt durchgeführt wird, wenn zu erwarten ist, dass zum gewünschten Zeitpunkt kein bilanzieller Ausgleich gewährleistet werden kann oder sonstige netztechnische Gründe einer Einspeisung entgegenstehen. Die Pflicht aus § 27 Absatz 1 bleibt hiervon unberührt. Die Dauer einer Testfahrt soll die nach § 14 Absatz 4 Satz 1 Nummer 5 berücksichtigungsfähige Höchsterbringungsdauer nicht überschreiten. Testfahrten verringern nicht die Anzahl der Probeabrufe nach Absatz 1.
+
+> (+++ § 29: Zur Anwendung vgl. § 25 Abs. 3 Satz 4 iVm Sätze 1 bis 3 +++) (+++ § 29 Abs. 1 Satz 4: Zur Anwendung vgl. § 30 Abs. 2 Satz 3 +++)
 
 ### § 30 — Nachbesserung
 
@@ -588,7 +610,11 @@ Im Falle eines Verstoßes gegen § 3 Absatz 2 bis 6 muss der Betreiber einer Kap
 
 1. die Teilnahmevoraussetzungen und Festlegungen nach § 9 Absatz 2, einschließlich eines Hinweises auf die Anforderungen nach § 9 Absatz 1 und die Standardbedingungen nach § 37 Absatz 1 Nummer 1; wobei die Veröffentlichung spätestens einen Monat vor der jeweiligen Bekanntmachung nach § 11 erfolgen soll,
 
-2. die Entscheidung über die Zuschläge und die Höhe des Zuschlagswerts nach § 18; wobei die Veröffentlichung spätestens einen Monat nach Zuschlagserteilung erfolgen soll und folgende Angaben erforderlich sind: a)der Gebotstermin der Ausschreibung, für die die Zuschläge erteilt werden, undb)die Namen der Bieter, die einen Zuschlag erhalten, einschließlich der Nummer der Anlage im Marktstammdatenregister, der Reserveleistung sowie einer eindeutigen Zuschlagsnummer. der Gebotstermin der Ausschreibung, für die die Zuschläge erteilt werden, und die Namen der Bieter, die einen Zuschlag erhalten, einschließlich der Nummer der Anlage im Marktstammdatenregister, der Reserveleistung sowie einer eindeutigen Zuschlagsnummer.
+2. die Entscheidung über die Zuschläge und die Höhe des Zuschlagswerts nach § 18; wobei die Veröffentlichung spätestens einen Monat nach Zuschlagserteilung erfolgen soll und folgende Angaben erforderlich sind:
+
+a) der Gebotstermin der Ausschreibung, für die die Zuschläge erteilt werden, und
+
+b) die Namen der Bieter, die einen Zuschlag erhalten, einschließlich der Nummer der Anlage im Marktstammdatenregister, der Reserveleistung sowie einer eindeutigen Zuschlagsnummer.
 
 (2) Die Übertragungsnetzbetreiber teilen der Bundesnetzagentur unverzüglich wesentliche Vorgänge oder Änderungen im Zusammenhang mit der Kapazitätsreserve mit, insbesondere
 
@@ -633,6 +659,8 @@ Im Falle eines Verstoßes gegen § 3 Absatz 2 bis 6 muss der Betreiber einer Kap
 1. der Funktionstest nach § 28 Absatz 1 erfolgreich war oder
 
 2. der Funktionstest nach § 28 Absatz 3 erfolgreich war und der Bieter die Vertragsstrafe nach § 34 Absatz 1 geleistet hat.
+
+Die Rückgabe ist auf den Betrag zu begrenzen, um den die Zweitsicherheit die mögliche Strafzahlung nach § 34 Absatz 4 Satz 1 überschreitet. Die Zweitsicherheit ist vollständig zurückzugeben, wenn der Vertrag beendet ist und der Anschluss-Übertragungsnetzbetreiber keine Forderungen gegen den Bieter aufgrund des Vertrages oder aufgrund dieser Verordnung hat.
 
 ### § 41 — Mitwirkungspflicht der Verteilernetzbetreiber
 
@@ -686,7 +714,9 @@ Die aufgrund dieser Verordnung von der Bundesnetzagentur und den Übertragungsne
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
-### Anlage — (zu § 14 Absatz 4 Satz 2)
+### Anlage — (zu § 14 Absatz 4 Satz 2) Reduktionsfaktoren
+
+(Fundstelle: BGBl. 2025 I Nr. 264, S. 5)
 
 Der Reduktionsfaktor beträgt für Anlagen mit einer Höchsterbringungsdauer von mindestens
 

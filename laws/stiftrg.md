@@ -2,7 +2,7 @@
 
 **Abkürzung:** StiftRG
 **Ausfertigungsdatum:** 2021-07-16
-**Stand:** Geändert durch Art. 34 G v. 8.12.2025 I Nr. 319
+**Stand:** Zuletzt geändert durch Art. 2 G v. 30.11.2026 I Nr. 361
 
 ---
 

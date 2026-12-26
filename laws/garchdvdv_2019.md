@@ -3,6 +3,7 @@
 **Abkürzung:** GArchDVDV 2019
 **Ausfertigungsdatum:** 2019-04-23
 **Stand:** Geändert durch Art. 2 Abs. 23 V v. 11.3.2026 I Nr. 67
+**Hinweis:** Ersetzt V 2030-8-5-6 v. 18.12.2015 I 2478 (GArchDVDV)
 
 ---
 
@@ -48,6 +49,8 @@
 
 3. die Stiftung Preußischer Kulturbesitz.
 
+Zu ihren Aufgaben gehören die Ausschreibung der zu besetzenden Stellen und die Entscheidung über eine Verkürzung oder Verlängerung des Vorbereitungsdienstes.
+
 (2) Ausbildungsstellen sind
 
 1. das Bundesarchiv,
@@ -55,6 +58,8 @@
 2. die oder der Bundesbeauftragte und
 
 3. das Geheime Staatsarchiv – Preußischer Kulturbesitz.
+
+Sie sind insbesondere für die Organisation und Durchführung der Praktika und der Laufbahnprüfung zuständig.
 
 (3) Die Einstellungsbehörde kann ihre Aufgaben auf die Ausbildungsstelle übertragen.
 
@@ -75,6 +80,18 @@
 (4) Gewährte Nachteilsausgleiche sind zu dokumentieren.
 
 ### § 4 — Bewertung von Leistungen
+
+(1) Leistungen werden wie folgt bewertet:
+
+|  | Rangpunkte/Rangpunktzahl | Note | Notendefinition |
+| --- | --- | --- | --- |
+|  | 1 | 2 | 3 |
+| 1 | 15 bis 14 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 2 | 13 bis 11 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 3 | 10 bis 8 | befriedigend | eine Leistung, die den Anforderungen entspricht |
+| 4 | 7 bis 5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 5 | 4 bis 2 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden können |
+| 6 | 1 bis 0 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden können |
 
 (2) Es werden nur ganze Rangpunkte vergeben.
 
@@ -172,6 +189,8 @@ Das Auswahlverfahren besteht aus
 
 4. die Bewertung der persönlichen Eignung mit 25 Prozent.
 
+Das Gesamtergebnis wird auf zwei Nachkommastellen ohne Rundung berechnet.
+
 (3) Zum Vorbereitungsdienst kann nur zugelassen werden, wer im Gesamtergebnis eine Rangpunktzahl von mindestens 8,50 erreicht hat.
 
 (4) Anhand des Gesamtergebnisses des Auswahlverfahrens legt die Auswahlkommission die für die Einstellung maßgebliche Rangfolge der geeigneten Bewerberinnen und Bewerber fest.
@@ -179,6 +198,18 @@ Das Auswahlverfahren besteht aus
 ## Abschnitt 3: Ausbildung
 
 ### § 12 — Dauer und Gliederung des Vorbereitungsdienstes
+
+(1) Der Vorbereitungsdienst dauert drei Jahre. Er besteht aus folgenden Ausbildungsphasen:
+
+|  | Ausbildungsphase | Durchführende Stelle | Dauer |
+| --- | --- | --- | --- |
+|  | 1 | 2 | 3 |
+| 1 | Praktikum I | Bundesarchiv, die oder der Bundesbeauftragte oder Geheimes Staatsarchiv – Preußischer Kulturbesitz | 3 Monate |
+| 2 | Praktikum II | Bundesarchiv, die oder der Bundesbeauftragte oder Geheimes Staatsarchiv – Preußischer Kulturbesitz | 2 Monate |
+| 3 | Fachstudium I | Hochschule Mayen | 3 Monate |
+| 4 | Praktikum III | Bundesarchiv, die oder der Bundesbeauftragte oder Geheimes Staatsarchiv – Preußischer Kulturbesitz | 4 Monate |
+| 5 | Fachstudium II einschließlich Zwischenprüfung | Archivschule Marburg | 18 Monate |
+| 6 | Praktikum IV einschließlich Laufbahnprüfung | Bundesarchiv, die oder der Bundesbeauftragte oder Geheimes Staatsarchiv – Preußischer Kulturbesitz | 6 Monate |
 
 (2) Für die Fachstudien werden die Anwärterinnen und Anwärter an die jeweilige Hochschule abgeordnet. Das Fachstudium I kann auch an einer anderen Hochschule absolviert werden, die ein dreimonatiges Verwaltungsgrundstudium anbietet.
 
@@ -348,6 +379,8 @@ Das Auswahlverfahren besteht aus
 
 3. dass die gedruckte und die elektronische Fassung übereinstimmen.
 
+Die Erklärung ist von der Anwärterin oder dem Anwärter zu unterschreiben.
+
 (5) Wird eine archivarische Abschlussarbeit nicht, nicht rechtzeitig oder nicht formgemäß abgegeben, so gilt sie als mit null Rangpunkten bewertet.
 
 ### § 25 — Klausur
@@ -381,6 +414,8 @@ Das Auswahlverfahren besteht aus
 3. in Anspruch genommene Nachteilsausgleiche und
 
 4. besondere Vorkommnisse.
+
+Das Protokoll ist von der oder dem Aufsichtführenden zu unterschreiben.
 
 (5) Wird eine Klausur nicht oder nicht rechtzeitig abgegeben, so gilt sie als mit null Rangpunkten bewertet.
 
@@ -452,6 +487,8 @@ Das Auswahlverfahren besteht aus
 
 3. die gesamte Laufbahnprüfung für nicht bestanden erklärt wird.
 
+Die oder der Vorsitzende der Prüfungskommission informiert das Prüfungsamt über die Vorkommnisse und über die getroffenen Entscheidungen.
+
 (3) Wird eine Täuschung erst nach Abschluss der mündlichen Prüfung festgestellt oder kann sie erst nach Abschluss der mündlichen Prüfung nachgewiesen werden, so kann das Prüfungsamt nach Anhörung der Einstellungsbehörde die Laufbahnprüfung innerhalb von fünf Jahren nach dem Tag, der auf die mündliche Prüfung folgt, für nicht bestanden erklären. Wird die Laufbahnprüfung für nicht bestanden erklärt, so erhält die betroffene Person einen Bescheid über das Nichtbestehen. Der Bescheid ist mit einer Rechtsbehelfsbelehrung zu versehen.
 
 (4) Vor einer Entscheidung nach Absatz 2 oder Absatz 3 ist die Anwärterin oder der Anwärter anzuhören.
@@ -473,6 +510,8 @@ Das Auswahlverfahren besteht aus
 5. die Rangpunkte für die Klausur mit 5 Prozent und
 
 6. die Rangpunktzahl für die mündliche Prüfung mit 10 Prozent.
+
+Die abschließende Rangpunktzahl wird auf zwei Nachkommastellen ohne Rundung berechnet.
 
 (3) Den Bewertungen der Hochschule Mayen oder einer anderen nach § 12 Absatz 2 Satz 2 für das Fachstudium I zugelassenen Hochschule und der Archivschule Marburg sind für die Berechnung der abschließenden Rangpunktzahl soweit erforderlich die entsprechenden Rangpunkte nach § 4 zuzuweisen.
 

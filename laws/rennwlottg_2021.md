@@ -3,6 +3,7 @@
 **Abkürzung:** RennwLottG 2021
 **Ausfertigungsdatum:** 2021-06-25
 **Stand:** Geändert durch Art. 1 G v. 23.5.2022 I 752
+**Hinweis:** Ersetzt G v. 8.4.1922 RGBl I 1922, 335, 393 (RennwLottG)
 
 ---
 
@@ -74,6 +75,8 @@
 
 5. die Einzelheiten des Zuweisungsverfahrens, die Begrenzung der Höhe der Zuweisungen auf die Nettokosten nach § 7 Absatz 1 sowie die Zerlegung des zuweisungsfähigen Aufkommens der Buchmachersteuer nach den §§ 7 und 8 Absatz 2 und der Sportwettensteuer nach den §§ 7 und 16 sowie die besonderen Mitteilungspflichten nach § 7 Absatz 3
 
+zu regeln.
+
 (2) Die Landesregierungen werden ermächtigt, Rechtsverordnungen nach Absatz 1 zu erlassen, soweit das Bundesministerium für Ernährung und Landwirtschaft von seiner Befugnis keinen Gebrauch macht. Sie können diese Befugnis auf oberste Landesbehörden übertragen.
 
 (3) Die Länder können über Rechtsverordnungen nach den Absätzen 1 und 2 hinaus weitergehende Vorschriften über das Veranstalten und Vermitteln von Pferdewetten, das Vermitteln von Pferdewetten über das Internet und in das Ausland sowie Vorschriften über Regelungen zur Spielersperre, Spielwerbung und zum Schutz Minderjähriger erlassen. Die landesrechtlichen Vorschriften können auch Regelungen zum Schutz der Allgemeinheit, insbesondere die Gefahrenaufklärung der Öffentlichkeit, umfassen.
@@ -103,6 +106,8 @@
 2. ein Rennen, für das die Wette abgeschlossen ist, nicht zustande kommt oder
 
 3. ein Pferd, auf das sich die Wette bezieht, an dem Rennen nicht teilnimmt,
+
+mindert die Bemessungsgrundlage in dem Anmeldungszeitraum (§ 13), in dem die Rückzahlung oder Verrechnung vorgenommen wird.
 
 ### § 10 — Steuersatz
 
@@ -169,6 +174,8 @@ Wetten aus Anlass von Sportereignissen, die nicht als Rennwetten nach den §§ 8
 2. das Sportereignis, für das die Sportwette abgeschlossen ist, nicht stattfindet oder
 
 3. ein Teilnehmer, auf den sich die Sportwette bezieht, an dem Sportereignis nicht teilnimmt,
+
+mindert die Bemessungsgrundlage in dem Anmeldungszeitraum (§ 21), in dem die Rückzahlung oder Verrechnung vorgenommen wird.
 
 ### § 18 — Steuersatz
 
@@ -338,6 +345,8 @@ Im Internet angebotene Nachbildungen terrestrischer Automatenspiele (virtuelle A
 
 2. der Spieler die zur Entstehung des Spielvertrages erforderlichen Handlungen im Geltungsbereich dieses Gesetzes vornimmt.
 
+Der Virtuellen Automatensteuer unterliegen nicht das terrestrische Automatenspiel sowie im Internet angebotene Nachbildungen des terrestrischen Automatenspiels, die nur an bestimmten, ortsgebundenen Eingabegeräten gespielt werden können.
+
 ### § 37 — Bemessungsgrundlage
 
 Die Virtuelle Automatensteuer bemisst sich nach dem geleisteten Spieleinsatz abzüglich der Virtuellen Automatensteuer. Der geleistete Spieleinsatz umfasst sämtliche Aufwendungen des Spielers zur Teilnahme am virtuellen Automatenspiel nach § 36.
@@ -414,6 +423,8 @@ Varianten des Pokerspiels ohne Bankhalter, bei denen an einem virtuellen Tisch g
 
 2. der Spieler die zur Entstehung des Spielvertrages erforderlichen Handlungen im Geltungsbereich dieses Gesetzes vornimmt.
 
+Alle Formen des terrestrischen Pokerspiels sowie Pokerspiele mit Bankhalter an einem virtuellen Tisch unterliegen nicht der Online-Pokersteuer.
+
 ### § 47 — Bemessungsgrundlage
 
 (1) Die Online-Pokersteuer bemisst sich nach dem Spieleinsatz abzüglich der Online-Pokersteuer. Der Spieleinsatz umfasst sämtliche Aufwendungen des Spielers zur Teilnahme am Online-Poker nach § 46. Hierzu gehören insbesondere der Betrag, den der Spieler bei Beginn des Spiels zum Setzen zur Verfügung hat sowie alle sonstigen vom Spieler an den Veranstalter oder dessen Beauftragten zur Teilnahme bewirkten Leistungen. Werden während des Spiels weitere Beträge zur Verlängerung des Spiels eingesetzt, gelten diese zu dem Betrag zugehörig, den der Spieler bei Beginn des Spiels zum Setzen zur Verfügung hat.
@@ -427,6 +438,8 @@ Varianten des Pokerspiels ohne Bankhalter, bei denen an einem virtuellen Tisch g
 Die Online-Pokersteuer beträgt 5,3 Prozent der Bemessungsgrundlage nach § 47.
 
 ### § 49 — Steuerschuldner
+
+Steuerschuldner ist der Veranstalter des Online-Pokers. Veranstalter ist, wer die planmäßige Ausführung des gesamten Unternehmens selbst oder durch andere ins Werk setzt und dabei das Spielgeschehen maßgeblich gestaltet.
 
 ### § 50 — Steuerentstehung
 

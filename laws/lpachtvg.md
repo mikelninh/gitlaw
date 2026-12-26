@@ -52,6 +52,8 @@ Den Vorschriften dieses Gesetzes unterliegen Landpachtverträge nach § 585 des 
 
 2. deren Erwerb öffentlich gefördert wurde,
 
+dem Verfahrens- oder Förderungszweck zuwider verändert wird.
+
 (6) Die Länder können bestimmen, dass in bestimmten Teilen des Landesgebietes ein anzuzeigender Landpachtvertrag über die in Absatz 1 genannten Gründe hinaus beanstandet werden kann, soweit dies in dem betroffenen Teil des Landesgebietes zur Abwehr einer erheblichen Gefahr für die Agrarstruktur zwingend erforderlich ist.
 
 ### § 5 — Härteklausel
@@ -76,8 +78,7 @@ Landpachtverträge und Vertragsänderungen dürfen nicht nach § 4 beanstandet w
 
 (2) Auf Antrag eines Vertragsteils kann das Landwirtschaftsgericht Anordnungen über die Abwicklung eines aufgehobenen Landpachtvertrags treffen. Der Inhalt von Anordnungen des Landwirtschaftsgerichts gilt unter den Vertragsteilen als Vertragsinhalt. Über Streitigkeiten, die diesen Vertragsinhalt betreffen, entscheidet auf Antrag das Landwirtschaftsgericht.
 
-### § 9 — Unzulässigkeit der Änderung eines Landpachtvertrags
-durch das Landwirtschaftsgericht
+### § 9 — Unzulässigkeit der Änderung eines Landpachtvertrags durch das Landwirtschaftsgericht
 
 Ein Antrag nach § 593 Abs. 4 des Bürgerlichen Gesetzbuchs auf Änderung eines anzuzeigenden Landpachtvertrags ist nur zulässig, wenn der Vertrag angezeigt worden ist.
 

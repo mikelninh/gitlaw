@@ -1,6 +1,4 @@
-# Verordnung über die Berufsausbildung zum
-Sozialversicherungsfachangestellten/zur
-Sozialversicherungsfachangestellten
+# Verordnung über die Berufsausbildung zum Sozialversicherungsfachangestellten/zur Sozialversicherungsfachangestellten
 
 **Abkürzung:** SVFAngAusbV 1997
 **Ausfertigungsdatum:** 1996-12-18
@@ -16,17 +14,19 @@ Auf Grund des § 25 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl. I S. 1
 
 (1) Der Ausbildungsberuf Sozialversicherungsfachangestellter/Sozialversicherungsfachangestellte wird staatlich anerkannt.
 
-(2) Es kann zwischen den Fachrichtungen gewählt werden.
+(2) Es kann zwischen den Fachrichtungen
 
-1.
+1. allgemeine Krankenversicherung,
 
-2.
+2. gesetzliche Unfallversicherung,
 
-3.
+3. gesetzliche Rentenversicherung,
 
-4.
+4. knappschaftliche Sozialversicherung,
 
-5.
+5. landwirtschaftliche Sozialversicherung
+
+gewählt werden.
 
 ### § 2 — Ausbildungsdauer
 
@@ -36,141 +36,141 @@ Die Ausbildung dauert drei Jahre.
 
 (1) Gegenstand der Berufsausbildung sind mindestens die folgenden Fertigkeiten und Kenntnisse:
 
-1.
+1. der Ausbildungsbetrieb:
 
-1.1
+1.1 Stellung des Ausbildungsbetriebes im System der sozialen Sicherung,
 
-1.2
+1.2 Unternehmensziele und Organisation,
 
-1.3
+1.3 Personalwesen,
 
-1.4
+1.4 Selbstverwaltung und Aufsicht,
 
-1.5
+1.5 Arbeits- und Dienstrecht, Berufsbildung,
 
-1.6
+1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung;
 
-2.
+2. Aufgaben der Sozialversicherung:
 
-2.1
+2.1 Sozialversicherung im System der sozialen Sicherung,
 
-2.2
+2.2 Versicherte, Mitglieder,
 
-2.3
+2.3 Beiträge für Beschäftigte,
 
-2.4
+2.4 Leistungen;
 
-3.
+3. Informationsverarbeitung und Datenschutz:
 
-3.1
+3.1 Informationsbeschaffung, -verarbeitung und -aufbereitung,
 
-3.2
+3.2 Informations- und Kommunikationssysteme,
 
-3.3
+3.3 Datenschutz;
 
-4.
+4. Kommunikation und Kooperation:
 
-4.1
+4.1 Kommunikation und Kooperation in berufstypischen Situationen,
 
-4.2
+4.2 Umgang mit Konflikten;
 
-5.
+5. Verwaltungshandeln und gerichtliche Verfahren;
 
-6.
+6. Anwenden von Lern- und Arbeitstechniken.
 
 (2) Gegenstand der Berufsausbildung in den Fachrichtungen sind mindestens die folgenden Fertigkeiten und Kenntnisse:
 
-A.
+A. in der Fachrichtung allgemeine Krankenversicherung:
 
-1.
+1. Marketing;
 
-2.
+2. Versicherungsverhältnisse und Beiträge:
 
-2.1
+2.1 Versicherungspflicht und Versicherungsfreiheit,
 
-2.2
+2.2 freiwillige Versicherung,
 
-2.3
+2.3 Familienversicherung,
 
-2.4
+2.4 Wahlrecht,
 
-2.5
+2.5 Berechnung, Einzug und Überwachung der Beiträge,
 
-2.6
+2.6 Ausgleich der Arbeitgeberaufwendungen bei Krankheit und Mutterschaft;
 
-3.
+3. Leistungen und Verträge:
 
-3.1
+3.1 Anspruchsvoraussetzungen und Umfang der Leistungen,
 
-3.2
+3.2 Zusammenarbeit mit Vertragspartnern;
 
-B.
+B. in der Fachrichtung gesetzliche Unfallversicherung:
 
-1.
+1. versicherter Personenkreis;
 
-2.
+2. Mitgliedschaft;
 
-3.
+3. Finanzierung;
 
-4.
+4. Leistungen;
 
-C.
+C. in der Fachrichtung gesetzliche Rentenversicherung:
 
-1.
+1. Versicherungsverhältnisse:
 
-1.1
+1.1 Versicherungspflicht und Versicherungsfreiheit,
 
-1.2
+1.2 freiwillige Versicherung;
 
-2.
+2. Finanzierung;
 
-3.
+3. Leistungen:
 
-3.1
+3.1 Rehabilitation,
 
-3.2
+3.2 Rentenansprüche,
 
-3.3
+3.3 Rentenhöhe und Rentenzahlung,
 
-3.4
+3.4 Zusatzleistungen und sonstige Leistungen,
 
-3.5
+3.5 Kontenklärung und Rentenauskunft;
 
-D.
+D. in der Fachrichtung knappschaftliche Sozialversicherung:
 
-1.
+1. Marketing;
 
-2.
+2. Versicherungsverhältnisse:
 
-2.1
+2.1 Versicherungspflicht und Versicherungsfreiheit,
 
-2.2
+2.2 freiwillige Versicherung,
 
-2.3
+2.3 Familienversicherung;
 
-3.
+3. Finanzierung;
 
-4.
+4. Leistungen:
 
-4.1
+4.1 Leistungen in der Kranken- und Pflegeversicherung,
 
-4.2
+4.2 Leistungen in der Rentenversicherung;
 
-E.
+E. in der Fachrichtung landwirtschaftliche Sozialversicherung:
 
-1.
+1. Versicherungsverhältnisse;
 
-2.
+2. Mitgliedschaft;
 
-3.
+3. Finanzierung;
 
-4.
+4. Leistungen:
 
-4.1
+4.1 Leistungen in der landwirtschaftlichen Unfallversicherung,
 
-4.2
+4.2 Leistungen in der Alterssicherung der Landwirte,
 
-4.3
+4.3 Leistungen in der Krankenversicherung der Landwirte und in der landwirtschaftlichen Pflegeversicherung.
 
 ### § 4 — Ausbildungsrahmenplan
 
@@ -200,18 +200,15 @@ Der Auszubildende hat ein Berichtsheft in Form eines Ausbildungsnachweises zu f�
 
 (3) Die Zwischenprüfung ist schriftlich anhand praxisbezogener Aufgaben in insgesamt höchstens 180 Minuten in folgenden Prüfungsfächern durchzuführen:
 
-1.
+1. Versicherung und Finanzierung,
 
-2.
+2. Leistungen,
 
-3.
+3. Wirtschafts- und Sozialkunde.
 
 (4) Die in Absatz 3 genannte Prüfungsdauer kann insbesondere unterschritten werden, soweit die Prüfung in programmierter Form durchgeführt wird.
 
-### § 9 — Abschlußprüfung zum
-Sozialversicherungsfachangestellten/zur
-Sozialversicherungsfachangestellten, Fachrichtung
-allgemeine Krankenversicherung
+### § 9 — Abschlußprüfung zum Sozialversicherungsfachangestellten/zur Sozialversicherungsfachangestellten, Fachrichtung allgemeine Krankenversicherung
 
 (1) Die Abschlußprüfung in der Fachrichtung allgemeine Krankenversicherung erstreckt sich auf die in der Anlage 1 aufgeführten Fertigkeiten und Kenntnisse sowie auf den im Berufsschulunterricht vermittelten Lehrstoff, soweit er für die Berufsausbildung wesentlich ist.
 
@@ -219,21 +216,31 @@ allgemeine Krankenversicherung
 
 (3) Die Anforderungen in den Prüfungsfächern sind:
 
-1.
+1. Prüfungsfach Versicherung und Finanzierung:
 
-2.
+In 240 Minuten soll der Prüfling praxisbezogene Aufgaben insbesondere aus den Gebieten Versicherungsverhältnisse und Beiträge lösen. Er soll dabei zeigen, daß er die Sachverhalte analysieren, rechtlich beurteilen und kundengerecht bearbeiten kann.
 
-a)
+2. Prüfungsfach Leistungen:
 
-b)
+In 210 Minuten soll der Prüfling praxisbezogene Aufgaben insbesondere aus den Gebieten
 
-3.
+a) Leistungen bei Krankheit,
 
-a)
+b) Leistungen bei Mutterschaft
 
-b)
+lösen. Er soll dabei zeigen, daß er die Sachverhalte analysieren, rechtlich beurteilen und kundengerecht bearbeiten kann.
 
-c)
+3. Prüfungsfach Wirtschafts- und Sozialkunde:
+
+In 90 Minuten soll der Prüfling praxisbezogene Aufgaben insbesondere aus den Gebieten
+
+a) Arbeitsrecht und Beschäftigung,
+
+b) betrieblicher Leistungsprozeß,
+
+c) Wirtschaftskreislauf und Konjunktur
+
+bearbeiten. Er soll dabei zeigen, daß er wirtschaftliche, sozialrechtliche und gesellschaftliche Zusammenhänge der Berufs- und Arbeitswelt darstellen und beurteilen kann.
 
 (4) Die mündliche Prüfung besteht aus einem Prüfungsgespräch. In dem Prüfungsgespräch von höchstens 30 Minuten Dauer soll der Prüfling auf der Grundlage einer ihm gestellten Aufgabe eine Beratungssituation gestalten. Er soll dabei zeigen, daß er Kunden beraten, in berufstypischen Situationen kooperieren, kommunizieren und die fachlichen Fertigkeiten und Kenntnisse anwenden kann. Dem Prüfling ist eine Vorbereitungszeit von höchstens 15 Minuten einzuräumen.
 
@@ -243,10 +250,7 @@ c)
 
 (7) Zum Bestehen der Abschlußprüfung müssen im Gesamtergebnis und in mindestens zwei der in Absatz 3 Nr. 1 bis 3 genannten Prüfungsfächer mindestens ausreichende Leistungen erbracht werden. Bei der Ermittlung des Gesamtergebnisses hat die mündliche Prüfung gegenüber jedem der schriftlichen Prüfungsfächer das doppelte Gewicht. Werden die Prüfungsleistungen in einem Prüfungsfach oder in der mündlichen Prüfung mit "ungenügend" bewertet, ist die Prüfung nicht bestanden.
 
-### § 10 — Abschlußprüfung zum
-Sozialversicherungsfachangestellten/zur
-Sozialversicherungsfachangestellten, Fachrichtung
-gesetzliche Unfallversicherung
+### § 10 — Abschlußprüfung zum Sozialversicherungsfachangestellten/zur Sozialversicherungsfachangestellten, Fachrichtung gesetzliche Unfallversicherung
 
 (1) Die Abschlußprüfung in der Fachrichtung gesetzliche Unfallversicherung erstreckt sich auf die in der Anlage 2 aufgeführten Fertigkeiten und Kenntnisse sowie auf den im Berufsschulunterricht vermittelten Lehrstoff, soweit er für die Berufsausbildung wesentlich ist.
 
@@ -254,21 +258,31 @@ gesetzliche Unfallversicherung
 
 (3) Die Anforderungen in den Prüfungsfächern sind:
 
-1.
+1. Prüfungsfach Versicherung und Finanzierung:
 
-2.
+In 210 Minuten soll der Prüfling praxisbezogene Aufgaben insbesondere aus den Gebieten Versicherungsverhältnisse und Beiträge lösen. Er soll dabei zeigen, daß er die Sachverhalte analysieren, rechtlich beurteilen und verfahrensmäßig bearbeiten kann.
 
-a)
+2. Prüfungsfach Leistungen:
 
-b)
+In 240 Minuten soll der Prüfling praxisbezogene Aufgaben insbesondere aus den Gebieten
 
-3.
+a) Heilbehandlung bei Arbeitsunfall und Berufskrankheit,
 
-a)
+b) Geldleistungen bei Arbeitsunfall und Berufskrankheit
 
-b)
+lösen. Er soll dabei zeigen, daß er die Sachverhalte analysieren, rechtlich beurteilen und verfahrensmäßig bearbeiten kann.
 
-c)
+3. Prüfungsfach Wirtschafts- und Sozialkunde:
+
+In 90 Minuten soll der Prüfling praxisbezogene Aufgaben insbesondere aus den Gebieten
+
+a) Arbeitsrecht und Beschäftigung,
+
+b) betrieblicher Leistungsprozeß,
+
+c) Wirtschaftskreislauf und Konjunktur
+
+bearbeiten. Er soll dabei zeigen, daß er wirtschaftliche, sozialrechtliche und gesellschaftliche Zusammenhänge der Berufs- und Arbeitswelt darstellen und beurteilen kann.
 
 (4) Die mündliche Prüfung besteht aus einem Prüfungsgespräch. In dem Prüfungsgespräch von höchstens 30 Minuten Dauer soll der Prüfling auf der Grundlage einer Aufgabe zeigen, daß er berufspraktische Vorgänge und Problemstellungen bearbeiten, Lösungen darstellen und in berufstypischen Situationen kooperieren und kommunizieren kann. Dem Prüfling ist eine Vorbereitungszeit von höchstens 15 Minuten einzuräumen.
 
@@ -278,10 +292,7 @@ c)
 
 (7) Zum Bestehen der Abschlußprüfung müssen im Gesamtergebnis und in mindestens zwei der in Absatz 3 Nr. 1 bis 3 genannten Prüfungsfächer mindestens ausreichende Leistungen erbracht werden. Bei der Ermittlung des Gesamtergebnisses haben die drei Prüfungsfächer und die mündliche Prüfung das gleiche Gewicht. Werden die Prüfungsleistungen in einem Prüfungsfach oder in der mündlichen Prüfung mit "ungenügend" bewertet, ist die Prüfung nicht bestanden.
 
-### § 11 — Abschlußprüfung zum
-Sozialversicherungsfachangestellten/zur
-Sozialversicherungsfachangestellten, Fachrichtung
-gesetzliche Rentenversicherung
+### § 11 — Abschlußprüfung zum Sozialversicherungsfachangestellten/zur Sozialversicherungsfachangestellten, Fachrichtung gesetzliche Rentenversicherung
 
 (1) Die Abschlußprüfung in der Fachrichtung gesetzliche Rentenversicherung erstreckt sich auf die in der Anlage 3 aufgeführten Fertigkeiten und Kenntnisse sowie auf den im Berufsschulunterricht vermittelten Lehrstoff, soweit er für die Berufsausbildung wesentlich ist.
 
@@ -289,21 +300,31 @@ gesetzliche Rentenversicherung
 
 (3) Die Anforderungen in den Prüfungsfächern sind:
 
-1.
+1. Prüfungsfach Versicherung und Finanzierung:
 
-2.
+In 180 Minuten soll der Prüfling praxisbezogene Aufgaben insbesondere aus den Gebieten Versicherungsverhältnisse und Beiträge lösen. Er soll dabei zeigen, daß er die Sachverhalte analysieren, rechtlich beurteilen und verfahrensmäßig bearbeiten kann.
 
-a)
+2. Prüfungsfach Leistungen:
 
-b)
+In 270 Minuten soll der Prüfling praxisbezogene Aufgaben insbesondere aus den Gebieten
 
-3.
+a) Rehabilitation,
 
-a)
+b) Rentenansprüche, -höhe und -zahlung
 
-b)
+lösen. Er soll dabei zeigen, daß er die Sachverhalte analysieren, rechtlich beurteilen und verfahrensgemäß bearbeiten kann.
 
-c)
+3. Prüfungsfach Wirtschafts- und Sozialkunde:
+
+In 90 Minuten soll der Prüfling praxisbezogene Aufgaben insbesondere aus den Gebieten
+
+a) Arbeitsrecht und Beschäftigung,
+
+b) betrieblicher Leistungsprozeß,
+
+c) Wirtschaftskreislauf und Konjunktur
+
+bearbeiten. Er soll dabei zeigen, daß er wirtschaftliche, sozialrechtliche und gesellschaftliche Zusammenhänge der Berufs- und Arbeitswelt darstellen und beurteilen kann.
 
 (4) Die mündliche Prüfung besteht aus einem Prüfungsgespräch. In dem Prüfungsgespräch von höchstens 30 Minuten Dauer soll der Prüfling auf der Grundlage einer Aufgabe zeigen, daß er berufspraktische Vorgänge und Problemstellungen bearbeiten, Lösungen darstellen und in berufstypischen Situationen kooperieren und kommunizieren kann. Dem Prüfling ist eine Vorbereitungszeit von höchstens 15 Minuten einzuräumen.
 
@@ -313,10 +334,7 @@ c)
 
 (7) Zum Bestehen der Abschlußprüfung müssen im Gesamtergebnis und in mindestens zwei der in Absatz 3 Nr. 1 bis 3 genannten Prüfungsfächer mindestens ausreichende Leistungen erbracht werden. Bei der Ermittlung des Gesamtergebnisses haben die drei Prüfungsfächer und die mündliche Prüfung das gleiche Gewicht. Werden die Prüfungsleistungen in einem Prüfungsfach oder in der mündlichen Prüfung mit "ungenügend" bewertet, ist die Prüfung nicht bestanden.
 
-### § 12 — Abschlußprüfung zum
-Sozialversicherungsfachangestellten/zur
-Sozialversicherungsfachangestellten, Fachrichtung
-knappschaftliche Sozialversicherung
+### § 12 — Abschlußprüfung zum Sozialversicherungsfachangestellten/zur Sozialversicherungsfachangestellten, Fachrichtung knappschaftliche Sozialversicherung
 
 (1) Die Abschlußprüfung in der Fachrichtung knappschaftliche Sozialversicherung erstreckt sich auf die in der Anlage 4 aufgeführten Fertigkeiten und Kenntnisse sowie auf den im Berufsschulunterricht vermittelten Lehrstoff, soweit er für die Berufsausbildung wesentlich ist.
 
@@ -324,23 +342,33 @@ knappschaftliche Sozialversicherung
 
 (3) Die Anforderungen in den Prüfungsfächern sind:
 
-1.
+1. Prüfungsfach Versicherung und Finanzierung:
 
-2.
+In 150 Minuten soll der Prüfling praxisbezogene Aufgaben insbesondere aus den Gebieten Versicherungsverhältnisse und Beiträge lösen. Er soll dabei zeigen, daß er die Sachverhalte analysieren, rechtlich beurteilen und verfahrensmäßig bearbeiten kann.
 
-a)
+2. Prüfungsfach Leistungen:
 
-b)
+In 300 Minuten soll der Prüfling praxisbezogene Aufgaben insbesondere aus den Gebieten
 
-c)
+a) Leistungen bei Krankheit,
 
-3.
+b) Rehabilitation,
 
-a)
+c) Rentenansprüche, -höhe und -zahlung
 
-b)
+lösen. Er soll dabei zeigen, daß er die Sachverhalte analysieren, rechtlich beurteilen und verfahrensmäßig bearbeiten kann.
 
-c)
+3. Prüfungsfach Wirtschafts- und Sozialkunde:
+
+In 90 Minuten soll der Prüfling praxisbezogene Aufgaben insbesondere aus den Gebieten
+
+a) Arbeitsrecht und Beschäftigung,
+
+b) betrieblicher Leistungsprozeß,
+
+c) Wirtschaftskreislauf und Konjunktur
+
+bearbeiten. Er soll dabei zeigen, daß er wirtschaftliche, sozialrechtliche und gesellschaftliche Zusammenhänge der Berufs- und Arbeitswelt darstellen und beurteilen kann.
 
 (4) Die mündliche Prüfung besteht aus einem Prüfungsgespräch. In dem Prüfungsgespräch von höchstens 30 Minuten Dauer soll der Prüfling auf der Grundlage einer Aufgabe zeigen, daß er berufspraktische Vorgänge und Problemstellungen bearbeiten, Lösungen darstellen und in berufstypischen Situationen kooperieren und kommunizieren kann. Dem Prüfling ist eine Vorbereitungszeit von höchstens 15 Minuten einzuräumen.
 
@@ -350,10 +378,7 @@ c)
 
 (7) Zum Bestehen der Abschlußprüfung müssen im Gesamtergebnis und in mindestens zwei der in Absatz 3 Nr. 1 bis 3 genannten Prüfungsfächer mindestens ausreichende Leistungen erbracht werden. Bei der Ermittlung des Gesamtergebnisses haben die drei Prüfungsfächer und die mündliche Prüfung das gleiche Gewicht. Werden die Prüfungsleistungen in einem Prüfungsfach oder in der mündlichen Prüfung mit "ungenügend" bewertet, ist die Prüfung nicht bestanden.
 
-### § 13 — Abschlußprüfung zum
-Sozialversicherungsfachangestellten/zur
-Sozialversicherungsfachangestellten, Fachrichtung
-landwirtschaftliche Sozialversicherung
+### § 13 — Abschlußprüfung zum Sozialversicherungsfachangestellten/zur Sozialversicherungsfachangestellten, Fachrichtung landwirtschaftliche Sozialversicherung
 
 (1) Die Abschlußprüfung in der Fachrichtung landwirtschaftliche Sozialversicherung erstreckt sich auf die in der Anlage 5 aufgeführten Fertigkeiten und Kenntnisse sowie auf den im Berufsschulunterricht vermittelten Lehrstoff, soweit er für die Berufsausbildung wesentlich ist.
 
@@ -361,23 +386,33 @@ landwirtschaftliche Sozialversicherung
 
 (3) Die Anforderungen in den Prüfungsfächern sind:
 
-1.
+1. Prüfungsfach Versicherung und Finanzierung:
 
-2.
+In 210 Minuten soll der Prüfling praxisbezogene Aufgaben insbesondere aus den Gebieten Versicherungsverhältnisse und Beiträge lösen. Er soll dabei zeigen, daß er die Sachverhalte analysieren, rechtlich beurteilen und verfahrensmäßig bearbeiten kann.
 
-a)
+2. Prüfungsfach Leistungen:
 
-b)
+In 240 Minuten soll der Prüfling praxisbezogene Aufgaben insbesondere aus den Gebieten
 
-c)
+a) Leistungen bei Arbeitsunfall und Berufskrankheit,
 
-3.
+b) Ansprüche auf Renten in der Alterssicherung der Landwirte,
 
-a)
+c) Leistungen bei Krankheit in der Krankenversicherung der Landwirte
 
-b)
+lösen. Er soll dabei zeigen, daß er die Sachverhalte analysieren, rechtlich beurteilen und verfahrensmäßig bearbeiten kann.
 
-c)
+3. Prüfungsfach Wirtschafts- und Sozialkunde:
+
+In 90 Minuten soll der Prüfling praxisbezogene Aufgaben insbesondere aus den Gebieten
+
+a) Arbeitsrecht und Beschäftigung,
+
+b) betrieblicher Leistungsprozeß,
+
+c) Wirtschaftskreislauf und Konjunktur
+
+bearbeiten. Er soll dabei zeigen, daß er wirtschaftliche, sozialrechtliche und gesellschaftliche Zusammenhänge der Berufs- und Arbeitswelt darstellen und beurteilen kann.
 
 (4) Die mündliche Prüfung besteht aus einem Prüfungsgespräch. In dem Prüfungsgespräch von höchstens 30 Minuten Dauer soll der Prüfling auf der Grundlage einer Aufgabe zeigen, daß er berufspraktische Vorgänge und Problemstellungen bearbeiten, Lösungen darstellen und in berufstypischen Situationen kooperieren und kommunizieren kann. Dem Prüfling ist eine Vorbereitungszeit von höchstens 15 Minuten einzuräumen.
 
@@ -395,1008 +430,1914 @@ Auf Berufsausbildungsverhältnisse, die bei Inkrafttreten dieser Verordnung best
 
 Diese Verordnung tritt am 1. August 1997 in Kraft.
 
-### Anlage 1 — (zu § 4)
+### Anlage 1 — (zu § 4) Ausbildungsrahmenplan für die Berufsausbildung zum Sozialversicherungsfachangestellten/zur Sozialversicherungsfachangestellten für die Fachrichtung allgemeine Krankenversicherung
+
+(Fundstelle: BGBl. I 1996, S. 1981 - 1988; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+A. Sachliche Gliederung
+
+| Abschnitt I: Gemeinsame Fertigkeiten und Kenntnisse |  |  |  |
+| --- | --- | --- | --- |
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten und Kenntnisse |  |
+| 1 | 2 | 3 |  |
+| 1 | Der Ausbildungsbetrieb (§ 3 Abs. 1 Nr. 1) |  |  |
+| 1.1 | Stellung des Ausbildungsbetriebes im System der sozialen Sicherung (§ 3 Abs. 1 Nr. 1.1) | a) | Stellung des Ausbildungsbetriebes im System der sozialen Sicherung erklären |
+| b) | Rechtsform des Ausbildungsbetriebes erläutern |  |  |
+| c) | Aufgaben der für den Ausbildungsbetrieb wichtigen Institutionen sowie Organisationen der Arbeitgeber und Arbeitnehmer erläutern |  |  |
+| 1.2 | Unternehmensziele und Organisation (§ 3 Abs. 1 Nr. 1.2) | a) | Tätigkeitsfelder des Ausbildungsbetriebes und Ziele erläutern |
+| b) | die Organisationsstrukturen des Ausbildungsbetriebes beschreiben |  |  |
+| c) | betriebliche Organisationsvorgaben in Arbeitsabläufen umsetzen |  |  |
+| 1.3 | Personalwesen (§ 3 Abs. 1 Nr. 1.3) | a) | Personalplanung, -beschaffung und -einsatz im Zusammenhang mit der Organisation des Ausbildungsbetriebes an Beispielen erläutern |
+| b) | die Qualifizierung von Beschäftigten als Personalentwicklungsmaßnahme und ihre Bedeutung für die persönliche Entwicklung sowie für den Ausbildungsbetrieb aufzeigen |  |  |
+| c) | für das Arbeitsverhältnis wichtige Nachweise und die Positionen der Gehaltsabrechnung erläutern |  |  |
+| 1.4 | Selbstverwaltung und Aufsicht (§ 3 Abs. 1 Nr. 1.4) | a) | die Wirkungen des Selbstverwaltungsprinzips auf die Aufgabenwahrnehmung beim Ausbildungsbetrieb beschreiben |
+| b) | Satzung und sonstige Normen als autonomes Recht des Ausbildungsbetriebes erläutern |  |  |
+| c) | Organe des Ausbildungsbetriebes und ihre Aufgaben beschreiben |  |  |
+| d) | Aufgaben der Staatsaufsicht und Aufsichtsmittel gegenüber dem Ausbildungsbetrieb darstellen |  |  |
+| 1.5 | Arbeits- und Dienstrecht, Berufsbildung (§ 3 Abs. 1 Nr. 1.5) | a) | Rechte und Pflichten aus dem Berufsausbildungsvertrag, dem Arbeitsvertrag sowie weiteren für den Ausbildungsbetrieb geltenden Rechtsgrundlagen beschreiben |
+| b) | arbeits- und dienstrechtliche Stellung der Beschäftigtengruppen des Ausbildungsbetriebes abgrenzen |  |  |
+| c) | den Ausbildungsplan mit der Ausbildungsordnung vergleichen und zu seiner Umsetzung beitragen |  |  |
+| d) | die sich aus den Rechten und Funktionen der Personal- oder Betriebsvertretung ergebenden Möglichkeiten erläutern |  |  |
+| e) | arbeits- und verwaltungsgerichtliche Verfahren als Formen des Rechtsschutzes der Beschäftigten erläutern |  |  |
+| 1.6 | Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung (§ 3 Abs. 1 Nr. 1.6) | a) | Regelungen über Sicherheit und Gesundheit bei der Arbeit einhalten und sich situationsgerecht verhalten |
+| b) | zur Vermeidung betriebsbedingter Umweltbelastungen im beruflichen Einwirkungsbereich beitragen |  |  |
+| c) | zur rationellen Ressourcenverwendung im beruflichen Einwirkungsbereich beitragen |  |  |
+| 2 | Aufgaben der Sozialversicherung (§ 3 Abs. 1 Nr. 2) |  |  |
+| 2.1 | Sozialversicherung im System der sozialen Sicherung (§ 3 Abs. 1 Nr. 2.1) | a) | die Stellung der Sozialversicherung im System der sozialen Sicherung erklären |
+| b) | die Gliederung der Sozialversicherung in Versicherungszweige erläutern |  |  |
+| c) | die in den Zweigen der Sozialversicherung zu lösenden Aufgaben den Versicherungsträgern zuordnen |  |  |
+| d) | gemeinsame Vorschriften für die Sozialleistungsbereiche anwenden |  |  |
+| e) | die für das Zusammenwirken der Sozialleistungsträger erforderlichen Maßnahmen einleiten |  |  |
+| f) | Wirkungen des über- und zwischenstaatlichen Sozialversicherungsrechts berücksichtigen |  |  |
+| 2.2 | Versicherte, Mitglieder (§ 3 Abs. 1 Nr. 2.2) | a) | Versicherungspflicht, Versicherungsfreiheit und Befreiung von der Versicherungspflicht Beschäftigter feststellen |
+| b) | Versicherungsberechtigung Beschäftigter feststellen |  |  |
+| c) | zuständigen Versicherungszweig und Versicherungsträger ermitteln |  |  |
+| 2.3 | Beiträge für Beschäftigte (§ 3 Abs. 1 Nr. 2.3) | a) | Beitragspflicht und Beitragsfreiheit feststellen |
+| b) | Bestimmungsgrößen für die Berechnung der Beiträge anwenden |  |  |
+| c) | Verteilung der Beitragslast sowie den Beitragszahler ermitteln |  |  |
+| d) | Fälligkeit der Beiträge bestimmen |  |  |
+| e) | Folgen des Zahlungsverzugs aufzeigen |  |  |
+| 2.4 | Leistungen (§ 3 Abs. 1 Nr. 2.4) | a) | Leistungsarten unterscheiden |
+| b) | Ansprüche auf gesundheitliche Maßnahmen feststellen |  |  |
+| c) | Ansprüche auf Maßnahmen zur wirtschaftlichen Sicherung feststellen |  |  |
+| d) | Wirksamkeit, Wirtschaftlichkeit und Bedarfsgerechtigkeit bei der Leistungserbringung berücksichtigen |  |  |
+| e) | Aufgaben der unterschiedlichen medizinischen Dienste beschreiben |  |  |
+| f) | Maßnahmen zur Sicherung von Erstattungsansprüchen gegenüber Leistungsempfängern und anderen Sozialleistungsträgern einleiten |  |  |
+| g) | Maßnahmen zur Sicherung von Schadensersatzansprüchen einleiten |  |  |
+| 3 | Informationsverarbeitung und Datenschutz (§ 3 Abs. 1 Nr. 3) |  |  |
+| 3.1 | Informationsbeschaffung, -Verarbeitung und -aufbereitung (§ 3 Abs. 1 Nr. 3.1) | a) | Ziele und Einsatzbereiche der Informationsverarbeitung beschreiben sowie Auswirkungen auf Arbeitsabläufe im Ausbildungsbetrieb erläutern |
+| b) | Daten für die Informationsverarbeitung beschaffen, aufbereiten und auswerten |  |  |
+| 3.2 | Informations- und Kommunikationssysteme (§ 3 Abs. 1 Nr. 3.2) | a) | Aufbau und Funktion der Informations- und Kommunikationssysteme des Ausbildungsbetriebes beschreiben |
+| b) | Informations- und Kommunikationstechniken des Ausbildungsbetriebes aufgabenorientiert einsetzen |  |  |
+| c) | Schutzvorschriften für mit Informations- und Kommunikationstechniken ausgestattete Arbeitsplätze anwenden |  |  |
+| 3.3 | Datenschutz (§ 3 Abs. 1 Nr. 3.3) | a) | Vorschriften zum Datenschutz anwenden |
+| b) | betriebliche Regelungen zur Datensicherheit bei der Erhebung, Verarbeitung und Nutzung von Daten anwenden |  |  |
+| 4 | Kommunikation und Kooperation (§ 3 Abs. 1 Nr. 4) |  |  |
+| 4.1 | Kommunikation und Kooperation in berufstypischen Situationen (§ 3 Abs. 1 Nr. 4.1) | a) | Grundsätze und Formen der Kommunikation und Kooperation in unterschiedlichen Situationen auf das berufliche Handeln anwenden |
+| b) | Kommunikation unter Beachtung rechtlicher, wirtschaftlicher und formaler Anforderungen ziel-, adressaten- und situationsgerecht gestalten |  |  |
+| c) | Notwendigkeit gegenseitiger Information und Vorzüge von Zusammenarbeit aufzeigen |  |  |
+| d) | bei der Kommunikation und Kooperation eigene Standpunkte artikulieren |  |  |
+| e) | gemeinsame Vorschriften über Aufklärung, Beratung und Auskunft anwenden |  |  |
+| 4.2 | Umgang mit Konflikten (§ 3 Abs. 1 Nr. 4.2) | a) | Konfliktursachen im Kommunikations- und Kooperationsprozeß feststellen |
+| b) | Möglichkeiten zur Konfliktregelung im Interesse eines sachbezogenen Ergebnisses anwenden |  |  |
+| c) | Konflikte als Chance für verbesserte Kommunikation und Kooperation erläutern |  |  |
+| 5 | Verwaltungshandeln und gerichtliche Verfahren (§ 3 Abs. 1 Nr. 5) | a) | Grundsätze und Formen des Verwaltungshandelns anwenden |
+| b) | Regelungen für Einleitung, Durchführung und Abschluß des Verwaltungsverfahrens anwenden |  |  |
+| c) | Regelungen zum Widerspruchsverfahren beim Versicherungsträger anwenden |  |  |
+| d) | Wirkungen des Sozialgerichtsverfahrens auf das Verwaltungshandeln des Versicherungsträgers erläutern |  |  |
+| e) | bei Ordnungswidrigkeiten erforderliche Maßnahmen veranlassen |  |  |
+| 6 | Anwenden von Lern- und Arbeitstechniken (§ 3 Abs. 1 Nr. 6) | a) | Methoden für systematisches und kontinuierliches Lernen berücksichtigen |
+| b) | eigene Arbeitsorganisation rationell und funktionsgerecht gestalten |  |  |
+| c) | Fachliteratur, Dokumentationen und andere Informationsmittel nutzen |  |  |
+| d) | Arbeitsmittel rationell, funktionsgerecht und umweltschonend einsetzen |  |  |
+| e) | Techniken der Rechtsanwendung beim Wahrnehmen von Fachaufgaben einsetzen |  |  |
+| f) | aus mündlichen und schriftlichen Informationen den wesentlichen Sachverhalt ermitteln, Lösungen entwickeln und Ergebnisse adressatengerecht gestalten |  |  |
+| Abschnitt II: Fertigkeiten und Kenntnisse in der Fachrichtung |  |  |  |
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten und Kenntnisse |  |
+| 1 | 2 | 3 |  |
+| 1 | Marketing (§ 3 Abs. 2 Buchstabe A Nr. 1) | a) | Zusammenhänge zwischen Wettbewerb und Marketing in der Krankenversicherung darstellen |
+| b) | die besondere Marktsituation in der allgemeinen Krankenversicherung und die sich daraus ergebenden Möglichkeiten des Marketing beschreiben |  |  |
+| c) | Zusammenhänge zwischen Marketingzielen und Unternehmenszielen erläutern |  |  |
+| d) | Marketingmaßnahmen des Ausbildungsbetriebes den Marketingzielen zuordnen |  |  |
+| e) | für verschiedene Zielgruppen typische Bedürfnisse und Erwartungen unterscheiden |  |  |
+| f) | Ergebnisse der Marktforschung im Kundenkontakt anwenden |  |  |
+| g) | bei Marketingmaßnahmen des Ausbildungsbetriebes mitwirken |  |  |
+| h) | Mittel und Verfahren der Erfolgskontrolle an Beispielen des Ausbildungsbetriebes erläutern |  |  |
+| 2 | Versicherungsverhältnisse und Beiträge (§ 3 Abs. 2 Buchstabe A Nr. 2) |  |  |
+| 2.1 | Versicherungspflicht und Versicherungsfreiheit (§ 3 Abs. 2 Buchstabe A Nr. 2.1) | a) | Arbeitgeber und Beschäftigte über die Versicherungspflicht, Versicherungsfreiheit und Befreiung von der Versicherungspflicht beraten und kundengerechte Lösungen anbieten |
+| b) | Meldetatbestände feststellen und die Arbeitgeber beim Erfüllen ihrer Meldepflicht unterstützen |  |  |
+| c) | Versicherungspflicht der Bezieher von Leistungen nach dem Dritten Buch Sozialgesetzbuch sowie Versicherungspflicht und -freiheit der Rentenantragsteller, Rentner, Studenten und Praktikanten feststellen und diese über ihren Versicherungsschutz beraten |  |  |
+| 2.2 | Freiwillige Versicherung (§ 3 Abs. 2 Buchstabe A Nr. 2.2) | a) | die Möglichkeiten zur freiwilligen Mitgliedschaft feststellen |
+| b) | Kunden über die Vorteile einer freiwilligen Mitgliedschaft beraten |  |  |
+| 2.3 | Familienversicherung (§ 3 Abs. 2 Buchstabe A Nr. 2.3) | a) | die Voraussetzungen für die Familienversicherung feststellen |
+| b) | Kunden über Umfang und Dauer des Familienversicherungsschutzes beraten |  |  |
+| 2.4 | Wahlrecht (§ 3 Abs. 2 Buchstabe A Nr. 2.4) | a) | Versicherte und Arbeitgeber bei der Wahl der Krankenkasse beraten |
+| b) | die Auswirkungen des Wahlrechts auf den Wettbewerb in der Krankenversicherung darstellen |  |  |
+| 2.5 | Berechnung, Einzug und Überwachung der Beiträge (§ 3 Abs. 2 Buchstabe A Nr. 2.5) | a) | die Arbeitgeber in Fragen der Beitragsberechnung und -abrechnung beraten und sie dabei unterstützen |
+| b) | Rentenantragsteller, Rentner, Studenten und Praktikanten über die Regelungen der Beitragsgestaltung beraten |  |  |
+| c) | die Beitragsregelungen des Ausbildungsbetriebes für freiwillige Mitglieder anwenden |  |  |
+| d) | die Beitragszahlung überwachen und Maßnahmen zum Einzug rückständiger Beiträge veranlassen |  |  |
+| 2.6 | Ausgleich der Arbeitgeberaufwendungen bei Krankheit und Mutterschaft (§ 3 Abs. 2 Buchstabe A Nr. 2.6) | a) | die Arbeitgeber über die Lohnausgleichsversicherung beraten |
+| b) | den Arbeitgebern die fortgezahlten Aufwendungen bei Krankheit und Mutterschaft erstatten |  |  |
+| 3 | Leistungen und Verträge (§ 3 Abs. 2 Buchstabe A Nr. 3) |  |  |
+| 3.1 | Anspruchsvoraussetzungen und Umfang der Leistungen (§ 3 Abs. 2 Buchstabe A Nr. 3.1) | a) | kundenorientiert über Leistungen zur Krankheitsverhütung und -früherkennung beraten und diese Leistungen zur Verfügung stellen |
+| b) | kundenorientiert über die Leistungen bei Krankheit sowie zur wirtschaftlichen Sicherung bei Arbeitsunfähigkeit und bei Erkrankung eines Kindes beraten und diese Leistungen zur Verfügung stellen |  |  |
+| c) | Pflegebedürftige, Pflegepersonen und weitere Beteiligte über die Leistungen bei Pflegebedürftigkeit kundenorientiert beraten und diese Leistungen einschließlich der Zusatzangebote für Pflegepersonen zur Verfügung stellen |  |  |
+| d) | kundenorientiert über die Leistungen bei Familienplanung, Schwangerschaft, Mutterschaft und Tod beraten und diese Leistungen zur Verfügung stellen |  |  |
+| 3.2 | Zusammenarbeit mit Vertragspartnern (§ 3 Abs. 2 Buchstabe A Nr. 3.2) | a) | die Beziehungen zu Vertragspartnern erläutern und im Kundenservice nutzen |
+| b) | die für die Kunden erforderlichen Maßnahmen einleiten |  |  |
 
-(Fundstelle: BGBl. I 1996, S. 1981 - 1988;(1) In einem Zeitraum von insgesamt zwei bis vier Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A Abschnitt I der Berufsbildpositionenzu vermitteln.
+B. Zeitliche Gliederung
 
-1.1
+Erstes Ausbildungsjahr
 
-1.2
+(1) In einem Zeitraum von insgesamt zwei bis vier Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A Abschnitt I der Berufsbildpositionen
 
-1.3
+1.1 Stellung des Ausbildungsbetriebes im System der sozialen Sicherung,
 
-1.4
+1.2 Unternehmensziele und Organisation, Lernziele a und b,
 
-1.5
+1.3 Personalwesen, Lernziel c,
 
-2.1
+1.4 Selbstverwaltung und Aufsicht,
 
-(2) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A Abschnitt I der Berufsbildpositionenin Verbindung mit zu vermitteln.
+1.5 Arbeits- und Dienstrecht, Berufsbildung,
 
-2.2
+2.1 Sozialversicherung im System der sozialen Sicherung, Lernziele a bis c,
 
-2.3
+zu vermitteln.
 
-1.2
+(2) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A Abschnitt I der Berufsbildpositionen
 
-1.6
+2.2 Versicherte, Mitglieder,
 
-3
+2.3 Beiträge für Beschäftigte, Lernziele a bis c,
 
-4.1
+in Verbindung mit
 
-6
+1.2 Unternehmensziele und Organisation, Lernziel c,
 
-(3) In einem Zeitraum von insgesamt vier bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A Abschnitt I der Berufsbildposition in Verbindung mit zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.(1) In einem Zeitraum von insgesamt vier bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen in Verbindung mit zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.
+1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
 
-2.4
+3 Informationsverarbeitung und Datenschutz,
 
-2.1
+4.1 Kommunikation und Kooperation in berufstypischen Situationen,
 
-5
+6 Anwenden von Lern- und Arbeitstechniken
 
-1.2
+zu vermitteln.
 
-1.6
+(3) In einem Zeitraum von insgesamt vier bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A Abschnitt I der Berufsbildposition
 
-3
+2.4 Leistungen, Lernziele a bis d,
 
-4.1
+in Verbindung mit
 
-6
+2.1 Sozialversicherung im System der sozialen Sicherung, Lernziel d,
 
-II. *1)
+5 Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
 
-II.
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
 
-II.
+1.2 Unternehmensziele und Organisation, Lernziel c,
 
-II.
+1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
 
-II.
+3 Informationsverarbeitung und Datenschutz,
 
-I. *2)
+4.1 Kommunikation und Kooperation in berufstypischen Situationen,
 
-II.
+6 Anwenden von Lern- und Arbeitstechniken
 
-I.
+fortzuführen.
 
-I.
+Zweites Ausbildungsjahr
 
-I.
+(1) In einem Zeitraum von insgesamt vier bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen
 
-I.
+II. *1) 2.1 Versicherungspflicht und Versicherungsfreiheit, Lernziele a und b,
 
-I.
+II. 2.2 Freiwillige Versicherung,
 
-I.
+II. 2.3 Familienversicherung,
 
-(2) In einem Zeitraum von insgesamt zwei bis vier Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.
+II. 2.4 Wahlrecht,
 
-I.
+II. 2.5 Berechnung, Einzug und Überwachung der Beiträge, Lernziel c,
 
-II.
+in Verbindung mit
 
-I.
+I. *2) 4.2 Umgang mit Konflikten,
 
-I.
+II. 1 Marketing,
 
-I.
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
 
-I.
+I. 1.2 Unternehmensziele und Organisation, Lernziel c,
 
-I.
+I. 1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
 
-I.
+I. 3 Informationsverarbeitung und Datenschutz,
 
-II.
+I. 4.1 Kommunikation und Kooperation in berufstypischen Situationen,
 
-(3) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildposition in Verbindung mit zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.(1) In einem Zeitraum von insgesamt drei bis vier Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.
+I. 5 Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
 
-II.
+I. 6 Anwenden von Lern- und Arbeitstechniken
 
-I.
+fortzuführen.
 
-II.
+(2) In einem Zeitraum von insgesamt zwei bis vier Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen
 
-I.
+I. 2.3 Beiträge für Beschäftigte, Lernziele d und e,
 
-I.
+II. 2.5 Berechnung, Einzug und Überwachung der Beiträge, Lernziele a und d,
 
-I.
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
 
-I.
+I. 1.2 Unternehmensziele und Organisation, Lernziel c,
 
-I.
+I. 1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
 
-I.
+I. 3 Informationsverarbeitung und Datenschutz,
 
-II.
+I. 4 Kommunikation und Kooperation,
 
-II.
+I. 5 Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
 
-II.
+I. 6 Anwenden von Lern- und Arbeitstechniken
 
-I.
+II. 1 Marketing
 
-I.
+fortzuführen.
 
-I.
+(3) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildposition
 
-I.
+II. 3.1 Anspruchsvoraussetzungen und Umfang der Leistungen, Lernziele a und b,
 
-I.
+in Verbindung mit
 
-I.
+I. 2.4 Leistungen, Lernziel e,
 
-II.
+II. 3.2 Zusammenarbeit mit Vertragspartnern
 
-(2) In einem Zeitraum von insgesamt vier bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
 
-I.
+I. 1.2 Unternehmensziele und Organisation, Lernziel c,
 
-I.
+I. 1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
 
-I.
+I. 3 Informationsverarbeitung und Datenschutz,
 
-II.
+I. 4 Kommunikation und Kooperation,
 
-II.
+I. 5 Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
 
-I.
+I. 6 Anwenden von Lern- und Arbeitstechniken
 
-I.
+II. 1 Marketing
 
-I.
+fortzuführen.
 
-I.
+Drittes Ausbildungsjahr
 
-I.
+(1) In einem Zeitraum von insgesamt drei bis vier Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen
 
-I.
+II. 2.1 Versicherungspflicht und Versicherungsfreiheit, Lernziel c,
 
-I.
+II. 2.5 Berechnung, Einzug und Überwachung der Beiträge, Lernziel b,
 
-II.
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
 
-II.
+I. 1.2 Unternehmensziele und Organisation, Lernziel c,
 
-II.
+I. 1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
 
-(3) In einem Zeitraum von insgesamt zwei bis drei Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildposition zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.---------- *1) Abschnitt II.*2) Abschnitt I.
+I. 3 Informationsverarbeitung und Datenschutz,
 
-I.
+I. 4 Kommunikation und Kooperation,
 
-I.
+I. 5 Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
 
-I.
+I. 6 Anwenden von Lern- und Arbeitstechniken,
 
-I.
+II. 1 Marketing
 
-I.
+fortzuführen.
 
-I.
+(2) In einem Zeitraum von insgesamt vier bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen
 
-I.
+I. 2.1 Sozialversicherung im System der sozialen Sicherung, Lernziele e und f,
 
-I.
+I. 2.4 Leistungen, Lernziele f und g,
 
-II.
+I. 5 Verwaltungshandeln und gerichtliche Verfahren, Lernziele c bis e,
 
-### Anlage 2 — (zu § 4)
+II. 2.6 Ausgleich der Arbeitgeberaufwendungen bei Krankheit und Mutterschaft,
+
+II. 3.1 Anspruchsvoraussetzungen und Umfang der Leistungen, Lernziele c und d,
+
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
+
+I. 1.2 Unternehmensziele und Organisation, Lernziel c,
+
+I. 1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
+
+I. 2.4 Leistungen, Lernziel e,
+
+I. 3 Informationsverarbeitung und Datenschutz,
+
+I. 4 Kommunikation und Kooperation,
+
+I. 5 Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
+
+I. 6 Anwenden von Lern- und Arbeitstechniken,
+
+II. 1 Marketing
+
+II. 3.1 Anspruchsvoraussetzungen und Umfang der Leistungen, Lernziele a und b,
+
+II. 3.2 Zusammenarbeit mit Vertragspartnern
+
+fortzuführen.
+
+(3) In einem Zeitraum von insgesamt zwei bis drei Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildposition
+
+I. 1.3 Personalwesen, Lernziele a und b,
+
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
+
+I. 1.2 Unternehmensziele und Organisation, Lernziel c,
+
+I. 1.5 Arbeits- und Dienstrecht, Berufsbildung, Lernziel d,
+
+I. 1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
+
+I. 3 Informationsverarbeitung und Datenschutz,
+
+I. 4 Kommunikation und Kooperation,
+
+I. 5 Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
+
+I. 6 Anwenden von Lern- und Arbeitstechniken,
+
+II. 1 Marketing
+
+fortzuführen. ---------- *1) Abschnitt II. *2) Abschnitt I.
+
+### Anlage 2 — (zu § 4) Ausbildungsrahmenplan für die Berufsausbildung zum Sozialversicherungsfachangestellten/zur Sozialversicherungsfachangestellten für die Fachrichtung gesetzliche Unfallversicherung
 
 (Fundstelle: BGBl. I 1996, S. 1989 - 1995)
 
-(1) In einem Zeitraum von insgesamt zwei bis vier Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A Abschnitt I der Berufsbildpositionen zu vermitteln.
+A. Sachliche Gliederung
+
+| Abschnitt I: Gemeinsame Fertigkeiten und Kenntnisse |  |  |  |
+| --- | --- | --- | --- |
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten und Kenntnisse |  |
+| 1 | 2 | 3 |  |
+| 1 | Der Ausbildungsbetrieb (§ 3 Abs. 1 Nr. 1) |  |  |
+| 1.1 | Stellung des Ausbildungsbetriebes im System der sozialen Sicherung (§ 3 Abs. 1 Nr. 1.1) | a) | Stellung des Ausbildungsbetriebes im System der sozialen Sicherung erklären |
+| b) | Rechtsform des Ausbildungsbetriebes erläutern |  |  |
+| c) | Aufgaben der für den Ausbildungsbetrieb wichtigen Institutionen sowie Organisationen der Arbeitgeber und Arbeitnehmer erläutern |  |  |
+| 1.2 | Unternehmensziele und Organisation (§ 3 Abs. 1 Nr. 1.2) | a) | Tätigkeitsfelder des Ausbildungsbetriebes und Ziele erläutern |
+| b) | die Organisationsstrukturen des Ausbildungsbetriebes beschreiben |  |  |
+| c) | betriebliche Organisationsvorgaben in Arbeitsabläufen umsetzen |  |  |
+| 1.3 | Personalwesen (§ 3 Abs. 1 Nr. 1.3) | a) | Personalplanung, -beschaffung und -einsatz im Zusammenhang mit der Organisation des Ausbildungsbetriebes an Beispielen erläutern |
+| b) | die Qualifizierung von Beschäftigten als Personalentwicklungsmaßnahme und ihre Bedeutung für die persönliche Entwicklung sowie für den Ausbildungsbetrieb aufzeigen |  |  |
+| c) | für das Arbeitsverhältnis wichtige Nachweise und die Positionen der Gehaltsabrechnung erläutern |  |  |
+| 1.4 | Selbstverwaltung und Aufsicht (§ 3 Abs. 1 Nr. 1.4) | a) | die Wirkungen des Selbstverwaltungsprinzips auf die Aufgabenwahrnehmung beim Ausbildungsbetrieb beschreiben |
+| b) | Satzung und sonstige Normen als autonomes Recht des Ausbildungsbetriebes erläutern |  |  |
+| c) | Organe des Ausbildungsbetriebes und ihre Aufgaben beschreiben |  |  |
+| d) | Aufgaben der Staatsaufsicht und Aufsichtsmittel gegenüber dem Ausbildungsbetrieb darstellen |  |  |
+| 1.5 | Arbeits- und Dienstrecht, Berufsbildung (§ 3 Abs. 1 Nr. 1.5) | a) | Rechte und Pflichten aus dem Berufsausbildungsvertrag, dem Arbeitsvertrag sowie weiteren für den Ausbildungsbetrieb geltenden Rechtsgrundlagen beschreiben |
+| b) | arbeits- und dienstrechtliche Stellung der Beschäftigtengruppen des Ausbildungsbetriebes abgrenzen |  |  |
+| c) | den Ausbildungsplan mit der Ausbildungsordnung vergleichen und zu seiner Umsetzung beitragen |  |  |
+| d) | die sich aus den Rechten und Funktionen der Personal- oder Betriebsvertretung ergebenden Möglichkeiten erläutern |  |  |
+| e) | arbeits- und verwaltungsgerichtliche Verfahren als Formen des Rechtsschutzes der Beschäftigten erläutern |  |  |
+| 1.6 | Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung (§ 3 Abs. 1 Nr. 1.6) | a) | Regelungen über Sicherheit und Gesundheit bei der Arbeit einhalten und sich situationsgerecht verhalten |
+| b) | zur Vermeidung betriebsbedingter Umweltbelastungen im beruflichen Einwirkungsbereich beitragen |  |  |
+| c) | zur rationellen Ressourcenverwendung im beruflichen Einwirkungsbereich beitragen |  |  |
+| 2 | Aufgaben der Sozialversicherung (§ 3 Abs. 1 Nr. 2) |  |  |
+| 2.1 | Sozialversicherung im System der sozialen Sicherung (§ 3 Abs. 1 Nr. 2.1) | a) | die Stellung der Sozialversicherung im System der sozialen Sicherung erklären |
+| b) | die Gliederung der Sozialversicherung in Versicherungszweige erläutern |  |  |
+| c) | die in den Zweigen der Sozialversicherung zu lösenden Aufgaben den Versicherungsträgern zuordnen |  |  |
+| d) | gemeinsame Vorschriften für die Sozialleistungsbereiche anwenden |  |  |
+| e) | die für das Zusammenwirken der Sozialleistungsträger erforderlichen Maßnahmen einleiten |  |  |
+| f) | Wirkungen des über- und zwischenstaatlichen Sozialversicherungsrechts berücksichtigen |  |  |
+| 2.2 | Versicherte, Mitglieder (§ 3 Abs. 1 Nr. 2.2) | a) | Versicherungspflicht, Versicherungsfreiheit und Befreiung von der Versicherungspflicht Beschäftigter feststellen |
+| b) | Versicherungsberechtigung Beschäftigter feststellen |  |  |
+| c) | zuständigen Versicherungszweig und Versicherungsträger ermitteln |  |  |
+| 2.3 | Beiträge für Beschäftigte (§ 3 Abs. 1 Nr. 2.3) | a) | Beitragspflicht und Beitragsfreiheit feststellen |
+| b) | Bestimmungsgrößen für die Berechnung der Beiträge anwenden |  |  |
+| c) | Verteilung der Beitragslast sowie den Beitragszahler ermitteln |  |  |
+| d) | Fälligkeit der Beiträge bestimmen |  |  |
+| e) | Folgen des Zahlungsverzugs aufzeigen |  |  |
+| 2.4 | Leistungen (§ 3 Abs. 1 Nr. 2.4) | a) | Leistungsarten unterscheiden |
+| b) | Ansprüche auf gesundheitliche Maßnahmen feststellen |  |  |
+| c) | Ansprüche auf Maßnahmen zur wirtschaftlichen Sicherung feststellen |  |  |
+| d) | Wirksamkeit, Wirtschaftlichkeit und Bedarfsgerechtigkeit bei der Leistungserbringung berücksichtigen |  |  |
+| e) | Aufgaben der unterschiedlichen medizinischen Dienste beschreiben |  |  |
+| f) | Maßnahmen zur Sicherung von Erstattungsansprüchen gegenüber Leistungsempfängern und anderen Sozialleistungsträgern einleiten |  |  |
+| g) | Maßnahmen zur Sicherung von Schadensersatzansprüchen einleiten |  |  |
+| 3 | Informationsverarbeitung und Datenschutz (§ 3 Abs. 1 Nr. 3) |  |  |
+| 3.1 | Informationsbeschaffung, -Verarbeitung und -aufbereitung (§ 3 Abs. 1 Nr. 3.1) | a) | Ziele und Einsatzbereiche der Informationsverarbeitung beschreiben sowie Auswirkungen auf Arbeitsabläufe im Ausbildungsbetrieb erläutern |
+| b) | Daten für die Informationsverarbeitung beschaffen, aufbereiten und auswerten |  |  |
+| 3.2 | Informations- und Kommunikationssysteme (§ 3 Abs. 1 Nr. 3.2) | a) | Aufbau und Funktion der Informations- und Kommunikationssysteme des Ausbildungsbetriebes beschreiben |
+| b) | Informations- und Kommunikationstechniken des Ausbildungsbetriebes aufgabenorientiert einsetzen |  |  |
+| c) | Schutzvorschriften für mit Informations- und Kommunikationstechniken ausgestattete Arbeitsplätze anwenden |  |  |
+| 3.3 | Datenschutz (§ 3 Abs. 1 Nr. 3.3) | a) | Vorschriften zum Datenschutz anwenden |
+| b) | betriebliche Regelungen zur Datensicherheit bei der Erhebung, Verarbeitung und Nutzung von Daten anwenden |  |  |
+| 4 | Kommunikation und Kooperation (§ 3 Abs. 1 Nr. 4) |  |  |
+| 4.1 | Kommunikation und Kooperation in berufstypischen Situationen (§ 3 Abs. 1 Nr. 4.1) | a) | Grundsätze und Formen der Kommunikation und Kooperation in unterschiedlichen Situationen auf das berufliche Handeln anwenden |
+| b) | Kommunikation unter Beachtung rechtlicher, wirtschaftlicher und formaler Anforderungen ziel-, adressaten- und situationsgerecht gestalten |  |  |
+| c) | Notwendigkeit gegenseitiger Information und Vorzüge von Zusammenarbeit aufzeigen |  |  |
+| d) | bei der Kommunikation und Kooperation eigene Standpunkte artikulieren |  |  |
+| e) | gemeinsame Vorschriften über Aufklärung, Beratung und Auskunft anwenden |  |  |
+| 4.2 | Umgang mit Konflikten (§ 3 Abs. 1 Nr. 4.2) | a) | Konfliktursachen im Kommunikations- und Kooperationsprozeß feststellen |
+| b) | Möglichkeiten zur Konfliktregelung im Interesse eines sachbezogenen Ergebnisses anwenden |  |  |
+| c) | Konflikte als Chance für verbesserte Kommunikation und Kooperation erläutern |  |  |
+| 5 | Verwaltungshandeln und gerichtliche Verfahren (§ 3 Abs. 1 Nr. 5) | a) | Grundsätze und Formen des Verwaltungshandelns anwenden |
+| b) | Regelungen für Einleitung, Durchführung und Abschluß des Verwaltungsverfahrens anwenden |  |  |
+| c) | Regelungen zum Widerspruchsverfahren beim Versicherungsträger anwenden |  |  |
+| d) | Wirkungen des Sozialgerichtsverfahrens auf das Verwaltungshandeln des Versicherungsträgers erläutern |  |  |
+| e) | bei Ordnungswidrigkeiten erforderliche Maßnahmen veranlassen |  |  |
+| 6 | Anwenden von Lern- und Arbeitstechniken (§ 3 Abs. 1 Nr. 6) | a) | Methoden für systematisches und kontinuierliches Lernen berücksichtigen |
+| b) | eigene Arbeitsorganisation rationell und funktionsgerecht gestalten |  |  |
+| c) | Fachliteratur, Dokumentationen und andere Informationsmittel nutzen |  |  |
+| d) | Arbeitsmittel rationell, funktionsgerecht und umweltschonend einsetzen |  |  |
+| e) | Techniken der Rechtsanwendung beim Wahrnehmen von Fachaufgaben einsetzen |  |  |
+| f) | aus mündlichen und schriftlichen Informationen den wesentlichen Sachverhalt ermitteln, Lösungen entwickeln und Ergebnisse adressatengerecht gestalten |  |  |
+| Abschnitt II: Fertigkeiten und Kenntnisse in der Fachrichtung |  |  |  |
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten und Kenntnisse |  |
+| 1 | 2 | 3 |  |
+| 1 | Versicherter Personenkreis (§ 3 Abs. 2 Buchstabe B Nr. 1) | a) | Versicherungspflicht kraft Gesetzes oder Satzung als Voraussetzung für die Beitragspflicht des Unternehmers und die Leistungspflicht des Unfallversicherungsträgers feststellen |
+| b) | Versicherungsfreiheit und die Berechtigung zur freiwilligen Versicherung feststellen |  |  |
+| 2 | Mitgliedschaft (§ 3 Abs. 2 Buchstabe B Nr. 2) | a) | den zuständigen Unfallversicherungsträger bestimmen |
+| b) | Auswirkungen auf die Zuständigkeit in der gesetzlichen Unfallversicherung bei Änderungen des Unternehmers und des Unternehmens feststellen |  |  |
+| 3 | Finanzierung (§ 3 Abs. 2 Buchstabe B Nr. 3) | a) | die Finanzierung der gesetzlichen Unfallversicherung erläutern |
+| b) | Beitragspflicht feststellen, Beiträge berechnen sowie Beitragsentrichtung veranlassen und überwachen |  |  |
+| c) | Beitreibung von rückständigen Beiträgen einleiten |  |  |
+| 4 | Leistungen (§ 3 Abs. 2 Buchstabe B Nr. 4) | a) | in Zusammenarbeit mit anderen Beteiligten bei der Verhütung von Arbeitsunfällen, Berufskrankheiten und arbeitsbedingten Gesundheitsgefahren mitwirken |
+| b) | Arbeitsunfälle und Berufskrankheiten feststellen |  |  |
+| c) | Anspruch auf Heilbehandlung feststellen |  |  |
+| d) | Anspruch auf Pflege, berufsfördernde Leistungen zur Rehabilitation, Leistungen zur sozialen Rehabilitation und ergänzende Leistungen feststellen |  |  |
+| e) | Geldleistungen während der Heilbehandlung und der berufsfördernden Leistungen zur Rehabilitation bewirken |  |  |
+| f) | Renten an Versicherte und Leistungen an Hinterbliebene feststellen |  |  |
+| g) | Tatbestände für Änderung, Ruhen, Ende und Ausschluß von Renten feststellen und die erforderlichen Maßnahmen einleiten |  |  |
+| h) | Abfindung von Renten feststellen |  |  |
+| i) | Regelungen über die Zusammenarbeit zwischen den Unfallversicherungsträgern sowie mit Leistungserbringern anwenden |  |  |
+| k) | bei der Prüfung von Schadensersatzansprüchen gegenüber Unternehmern und Betriebsangehörigen mitwirken |  |  |
 
-1.1
+B. Zeitliche Gliederung
 
-1.2
+Erstes Ausbildungsjahr
 
-1.3
+(1) In einem Zeitraum von insgesamt zwei bis vier Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A Abschnitt I der Berufsbildpositionen
 
-1.4
+1.1 Stellung des Ausbildungsbetriebes im System der sozialen Sicherung,
 
-1.5
+1.2 Unternehmensziele und Organisation, Lernziele a und b,
 
-2.1
+1.3 Personalwesen, Lernziel c,
 
-(2) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A Abschnitt I der Berufsbildpositionen in Verbindung mit zu vermitteln.
+1.4 Selbstverwaltung und Aufsicht,
 
-2.2
+1.5 Arbeits- und Dienstrecht, Berufsbildung,
 
-2.3
+2.1 Sozialversicherung im System der sozialen Sicherung, Lernziele a bis c,
 
-1.2
+zu vermitteln.
 
-1.6
+(2) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A Abschnitt I der Berufsbildpositionen
 
-3
+2.2 Versicherte, Mitglieder,
 
-4.1
+2.3 Beiträge für Beschäftigte, Lernziele a bis c,
 
-6
+in Verbindung mit
 
-(3) In einem Zeitraum von insgesamt vier bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A Abschnitt I der Berufsbildposition in Verbindung mit zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.
+1.2 Unternehmensziele und Organisation, Lernziel c,
 
-2.4
+1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
 
-2.1
+3 Informationsverarbeitung und Datenschutz,
 
-5
+4.1 Kommunikation und Kooperation in berufstypischen Situationen,
 
-1.2
+6 Anwenden von Lern- und Arbeitstechniken
 
-1.6
+zu vermitteln.
 
-3
+(3) In einem Zeitraum von insgesamt vier bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A Abschnitt I der Berufsbildposition
 
-4.1
+2.4 Leistungen, Lernziele a bis d,
 
-6
+in Verbindung mit
 
-(1) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.
+2.1 Sozialversicherung im System der sozialen Sicherung, Lernziel d,
 
-I.
+5 Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
 
-II.
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
 
-II.
+1.2 Unternehmensziele und Organisation, Lernziel c,
 
-II.
+1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
 
-I.
+3 Informationsverarbeitung und Datenschutz,
 
-I.
+4.1 Kommunikation und Kooperation in berufstypischen Situationen,
 
-I.
+6 Anwenden von Lern- und Arbeitstechniken
 
-I.
+fortzuführen.
 
-I.
+Zweites Ausbildungsjahr
 
-I.
+(1) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen
 
-(2) In einem Zeitraum von insgesamt vier bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.
+I. 1) 2.3 Beiträge für Beschäftigte, Lernziele d und e,
 
-I.
+II. 2) 1 Versicherter Personenkreis,
 
-II.
+II. 2 Mitgliedschaft,
 
-I.
+II. 3 Finanzierung
 
-I.
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
 
-I.
+I. 1.2 Unternehmensziele und Organisation, Lernziel c,
 
-I.
+I. 1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
 
-I.
+I. 3 Informationsverarbeitung und Datenschutz,
 
-I.
+I. 4.1 Kommunikation und Kooperation in berufstypischen Situationen,
 
-(3) In einem Zeitraum von insgesamt zwei bis vier Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildposition zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.
+I. 5 Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
 
-II.
+I. 6 Anwenden von Lern- und Arbeitstechniken
 
-I.
+fortzuführen.
 
-I.
+(2) In einem Zeitraum von insgesamt vier bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen
 
-I.
+I. 2.4 Leistungen, Lernziel e,
 
-I.
+II. 4 Leistungen, Lernziele a bis e,
 
-I.
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
 
-I.
+I. 1.2 Unternehmensziele und Organisation, Lernziel c,
 
-(1) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.
+I. 1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
 
-I.
+I. 3 Informationsverarbeitung und Datenschutz,
 
-I.
+I. 4.1 Kommunikation und Kooperation in berufstypischen Situationen,
 
-I.
+I. 5 Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
 
-I.
+I. 6 Anwenden von Lern- und Arbeitstechniken
 
-I.
+fortzuführen.
 
-I.
+(3) In einem Zeitraum von insgesamt zwei bis vier Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildposition
 
-I.
+II. 4 Leistungen, Lernziele f bis i,
 
-I.
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
 
-I.
+I. 1.2 Unternehmensziele und Organisation, Lernziel c,
 
-I.
+I. 1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
 
-II.
+I. 3 Informationsverarbeitung und Datenschutz,
 
-II.
+I. 4.1 Kommunikation und Kooperation in berufstypischen Situationen,
 
-(2) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.
+I. 5 Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
 
-I.
+I. 6 Anwenden von Lern- und Arbeitstechniken
 
-I.
+fortzuführen.
 
-I.
+Drittes Ausbildungsjahr
 
-II.
+(1) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen
 
-I.
+I. 1.3 Personalwesen, Lernziele a und b,
 
-I.
+I. 2.1 Sozialversicherung im System der sozialen Sicherung, Lernziel e,
 
-I.
+I. 2.4 Leistungen, Lernziel f,
 
-I.
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
 
-I.
+I. 1.2 Unternehmensziele und Organisation, Lernziel c,
 
-I.
+I. 1.5 Arbeits- und Dienstrecht, Berufsbildung, Lernziele a, b, d und e,
 
-II.
+I. 1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
 
-II.
+I. 3 Informationsverarbeitung und Datenschutz,
 
-II.
+I. 4.1 Kommunikation und Kooperation in berufstypischen Situationen,
 
-II.
+I. 5 Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
 
-(3) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.----------
+I. 6 Anwenden von Lern- und Arbeitstechniken,
 
-I.
+II. 1 Versicherter Personenkreis,
 
-I.
+II. 4 Leistungen, Lernziele a bis i,
 
-I.
+fortzuführen.
 
-I.
+(2) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen
 
-I.
+I. 2.4 Leistungen, Lernziel g,
 
-I.
+I. 4.2 Umgang mit Konflikten,
 
-I.
+I. 5 Verwaltungshandeln und gerichtliche Verfahren, Lernziel e,
 
-I.
+II. 4 Leistungen, Lernziel k,
 
-II.
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
 
-II.
+I. 1.2 Unternehmensziele und Organisation, Lernziel c,
 
-II.
+I. 1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
 
-II.
+I. 3 Informationsverarbeitung und Datenschutz,
 
-### Anlage 3 — (zu § 4)
+I. 4.1 Kommunikation und Kooperation in berufstypischen Situationen,
+
+I. 5 Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
+
+I. 6 Anwenden von Lern- und Arbeitstechniken,
+
+II. 1 Versicherter Personenkreis,
+
+II. 2 Mitgliedschaft,
+
+II. 3 Finanzierung,
+
+II. 4 Leistungen, Lernziele a bis i,
+
+fortzuführen.
+
+(3) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen
+
+I. 2.1 Sozialversicherung im System der sozialen Sicherung, Lernziel f,
+
+I. 5 Verwaltungshandeln und gerichtliche Verfahren, Lernziele c und d,
+
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
+
+I. 1.2 Unternehmensziele und Organisation, Lernziel c,
+
+I. 1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
+
+I. 3 Informationsverarbeitung und Datenschutz,
+
+I. 4 Kommunikation und Kooperation,
+
+I. 5 Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
+
+I. 6 Anwenden von Lern- und Arbeitstechniken,
+
+II. 1 Versicherter Personenkreis,
+
+II. 2 Mitgliedschaft,
+
+II. 3 Finanzierung,
+
+II. 4 Leistungen
+
+fortzuführen. ---------- 1) Abschnitt I. 2) Abschnitt II.
+
+### Anlage 3 — (zu § 4) Ausbildungsrahmenplan für die Berufsausbildung zum Sozialversicherungsfachangestellten/zur Sozialversicherungsfachangestellten für die Fachrichtung gesetzliche Rentenversicherung
 
 (Fundstelle: BGBl. I 1996, S. 1996 - 2003)
 
-(1) In einem Zeitraum von insgesamt zwei bis vier Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A Abschnitt I der Berufsbildpositionen zu vermitteln.
+| A. Sachliche Gliederung |  |  |  |
+| --- | --- | --- | --- |
+| Abschnitt I: Gemeinsame Fertigkeiten und Kenntnisse |  |  |  |
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten und Kenntnisse |  |
+| 1 | 2 | 3 |  |
+| 1 | Der Ausbildungsbetrieb (§ 3 Abs. 1 Nr. 1) |  |  |
+| 1.1 | Stellung des Ausbildungsbetriebes im System der sozialen Sicherung (§ 3 Abs. 1 Nr. 1.1) | a) | Stellung des Ausbildungsbetriebes im System der sozialen Sicherung erklären |
+| b) | Rechtsform des Ausbildungsbetriebes erläutern |  |  |
+| c) | Aufgaben der für den Ausbildungsbetrieb wichtigen Institutionen sowie Organisationen der Arbeitgeber und Arbeitnehmer erläutern |  |  |
+| 1.2 | Unternehmensziele und Organisation (§ 3 Abs. 1 Nr. 1.2) | a) | Tätigkeitsfelder des Ausbildungsbetriebes und Ziele erläutern |
+| b) | die Organisationsstrukturen des Ausbildungsbetriebes beschreiben |  |  |
+| c) | betriebliche Organisationsvorgaben in Arbeitsabläufen umsetzen |  |  |
+| 1.3 | Personalwesen (§ 3 Abs. 1 Nr. 1.3) | a) | Personalplanung, -beschaffung und -einsatz im Zusammenhang mit der Organisation des Ausbildungsbetriebes an Beispielen erläutern |
+| b) | die Qualifizierung von Beschäftigten als Personalentwicklungsmaßnahme und ihre Bedeutung für die persönliche Entwicklung sowie für den Ausbildungsbetrieb aufzeigen |  |  |
+| c) | für das Arbeitsverhältnis wichtige Nachweise und die Positionen der Gehaltsabrechnung erläutern |  |  |
+| 1.4 | Selbstverwaltung und Aufsicht (§ 3 Abs. 1 Nr. 1.4) | a) | die Wirkungen des Selbstverwaltungsprinzips auf die Aufgabenwahrnehmung beim Ausbildungsbetrieb beschreiben |
+| b) | Satzung und sonstige Normen als autonomes Recht des Ausbildungsbetriebes erläutern |  |  |
+| c) | Organe des Ausbildungsbetriebes und ihre Aufgaben beschreiben |  |  |
+| d) | Aufgaben der Staatsaufsicht und Aufsichtsmittel gegenüber dem Ausbildungsbetrieb darstellen |  |  |
+| 1.5 | Arbeits- und Dienstrecht, Berufsbildung (§ 3 Abs. 1 Nr. 1.5) | a) | Rechte und Pflichten aus dem Berufsausbildungsvertrag, dem Arbeitsvertrag sowie weiteren für den Ausbildungsbetrieb geltenden Rechtsgrundlagen beschreiben |
+| b) | arbeits- und dienstrechtliche Stellung der Beschäftigtengruppen des Ausbildungsbetriebes abgrenzen |  |  |
+| c) | den Ausbildungsplan mit der Ausbildungsordnung vergleichen und zu seiner Umsetzung beitragen |  |  |
+| d) | die sich aus den Rechten und Funktionen der Personal- oder Betriebsvertretung ergebenden Möglichkeiten erläutern |  |  |
+| e) | arbeits- und verwaltungsgerichtliche Verfahren als Formen des Rechtsschutzes der Beschäftigten erläutern |  |  |
+| 1.6 | Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung (§ 3 Abs. 1 Nr. 1.6) | a) | Regelungen über Sicherheit und Gesundheit bei der Arbeit einhalten und sich situationsgerecht verhalten |
+| b) | zur Vermeidung betriebsbedingter Umweltbelastungen im beruflichen Einwirkungsbereich beitragen |  |  |
+| c) | zur rationellen Ressourcenverwendung im beruflichen Einwirkungsbereich beitragen |  |  |
+| 2 | Aufgaben der Sozialversicherung (§ 3 Abs. 1 Nr. 2) |  |  |
+| 2.1 | Sozialversicherung im System der sozialen Sicherung (§ 3 Abs. 1 Nr. 2.1) | a) | die Stellung der Sozialversicherung im System der sozialen Sicherung erklären |
+| b) | die Gliederung der Sozialversicherung in Versicherungszweige erläutern |  |  |
+| c) | die in den Zweigen der Sozialversicherung zu lösenden Aufgaben den Versicherungsträgern zuordnen |  |  |
+| d) | gemeinsame Vorschriften für die Sozialleistungsbereiche anwenden |  |  |
+| e) | die für das Zusammenwirken der Sozialleistungsträger erforderlichen Maßnahmen einleiten |  |  |
+| f) | Wirkungen des über- und zwischenstaatlichen Sozialversicherungsrechts berücksichtigen |  |  |
+| 2.2 | Versicherte, Mitglieder (§ 3 Abs. 1 Nr. 2.2) | a) | Versicherungspflicht, Versicherungsfreiheit und Befreiung von der Versicherungspflicht Beschäftigter feststellen |
+| b) | Versicherungsberechtigung Beschäftigter feststellen |  |  |
+| c) | zuständigen Versicherungszweig und Versicherungsträger ermitteln |  |  |
+| 2.3 | Beiträge für Beschäftigte (§ 3 Abs. 1 Nr. 2.3) | a) | Beitragspflicht und Beitragsfreiheit feststellen |
+| b) | Bestimmungsgrößen für die Berechnung der Beiträge anwenden |  |  |
+| c) | Verteilung der Beitragslast sowie den Beitragszahler ermitteln |  |  |
+| d) | Fälligkeit der Beiträge bestimmen |  |  |
+| e) | Folgen des Zahlungsverzugs aufzeigen |  |  |
+| 2.4 | Leistungen (§ 3 Abs. 1 Nr. 2.4) | a) | Leistungsarten unterscheiden |
+| b) | Ansprüche auf gesundheitliche Maßnahmen feststellen |  |  |
+| c) | Ansprüche auf Maßnahmen zur wirtschaftlichen Sicherung feststellen |  |  |
+| d) | Wirksamkeit, Wirtschaftlichkeit und Bedarfsgerechtigkeit bei der Leistungserbringung berücksichtigen |  |  |
+| e) | Aufgaben der unterschiedlichen medizinischen Dienste beschreiben |  |  |
+| f) | Maßnahmen zur Sicherung von Erstattungsansprüchen gegenüber Leistungsempfängern und anderen Sozialleistungsträgern einleiten |  |  |
+| g) | Maßnahmen zur Sicherung von Schadensersatzansprüchen einleiten |  |  |
+| 3 | Informationsverarbeitung und Datenschutz (§ 3 Abs. 1 Nr. 3) |  |  |
+| 3.1 | Informationsbeschaffung, -Verarbeitung und -aufbereitung (§ 3 Abs. 1 Nr. 3.1) | a) | Ziele und Einsatzbereiche der Informationsverarbeitung beschreiben sowie Auswirkungen auf Arbeitsabläufe im Ausbildungsbetrieb erläutern |
+| b) | Daten für die Informationsverarbeitung beschaffen, aufbereiten und auswerten |  |  |
+| 3.2 | Informations- und Kommunikationssysteme (§ 3 Abs. 1 Nr. 3.2) | a) | Aufbau und Funktion der Informations- und Kommunikationssysteme des Ausbildungsbetriebes beschreiben |
+| b) | Informations- und Kommunikationstechniken des Ausbildungsbetriebes aufgabenorientiert einsetzen |  |  |
+| c) | Schutzvorschriften für mit Informations- und Kommunikationstechniken ausgestattete Arbeitsplätze anwenden |  |  |
+| 3.3 | Datenschutz (§ 3 Abs. 1 Nr. 3.3) | a) | Vorschriften zum Datenschutz anwenden |
+| b) | betriebliche Regelungen zur Datensicherheit bei der Erhebung, Verarbeitung und Nutzung von Daten anwenden |  |  |
+| 4 | Kommunikation und Kooperation (§ 3 Abs. 1 Nr. 4) |  |  |
+| 4.1 | Kommunikation und Kooperation in berufstypischen Situationen (§ 3 Abs. 1 Nr. 4.1) | a) | Grundsätze und Formen der Kommunikation und Kooperation in unterschiedlichen Situationen auf das berufliche Handeln anwenden |
+| b) | Kommunikation unter Beachtung rechtlicher, wirtschaftlicher und formaler Anforderungen ziel-, adressaten- und situationsgerecht gestalten |  |  |
+| c) | Notwendigkeit gegenseitiger Information und Vorzüge von Zusammenarbeit aufzeigen |  |  |
+| d) | bei der Kommunikation und Kooperation eigene Standpunkte artikulieren |  |  |
+| e) | gemeinsame Vorschriften über Aufklärung, Beratung und Auskunft anwenden |  |  |
+| 4.2 | Umgang mit Konflikten (§ 3 Abs. 1 Nr. 4.2) | a) | Konfliktursachen im Kommunikations- und Kooperationsprozeß feststellen |
+| b) | Möglichkeiten zur Konfliktregelung im Interesse eines sachbezogenen Ergebnisses anwenden |  |  |
+| c) | Konflikte als Chance für verbesserte Kommunikation und Kooperation erläutern |  |  |
+| 5 | Verwaltungshandeln und gerichtliche Verfahren (§ 3 Abs. 1 Nr. 5) | a) | Grundsätze und Formen des Verwaltungshandelns anwenden |
+| b) | Regelungen für Einleitung, Durchführung und Abschluß des Verwaltungsverfahrens anwenden |  |  |
+| c) | Regelungen zum Widerspruchsverfahren beim Versicherungsträger anwenden |  |  |
+| d) | Wirkungen des Sozialgerichtsverfahrens auf das Verwaltungshandeln des Versicherungsträgers erläutern |  |  |
+| e) | bei Ordnungswidrigkeiten erforderliche Maßnahmen veranlassen |  |  |
+| 6 | Anwenden von Lern- und Arbeitstechniken (§ 3 Abs. 1 Nr. 6) | a) | Methoden für systematisches und kontinuierliches Lernen berücksichtigen |
+| b) | eigene Arbeitsorganisation rationell und funktionsgerecht gestalten |  |  |
+| c) | Fachliteratur, Dokumentationen und andere Informationsmittel nutzen |  |  |
+| d) | Arbeitsmittel rationell, funktionsgerecht und umweltschonend einsetzen |  |  |
+| e) | Techniken der Rechtsanwendung beim Wahrnehmen von Fachaufgaben einsetzen |  |  |
+| f) | aus mündlichen und schriftlichen Informationen den wesentlichen Sachverhalt ermitteln, Lösungen entwickeln und Ergebnisse adressatengerecht gestalten |  |  |
+| Abschnitt II: Fertigkeiten und Kenntnisse in der Fachrichtung |  |  |  |
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten und Kenntnisse |  |
+| 1 | 2 | 3 |  |
+| 1 | Versicherungsverhältnisse (§ 3 Abs. 2 Buchstabe C Nr. 1) |  |  |
+| 1.1 | Versicherungspflicht und Versicherungsfreiheit (§ 3 Abs. 2 Buchstabe C Nr. 1.1) | a) | Versicherungspflicht, Versicherungsfreiheit und Befreiung von der Versicherungspflicht selbständig Tätiger sowie sonstiger Personen feststellen |
+| b) | Verpflichtung zur Nachversicherung feststellen |  |  |
+| 1.2 | Freiwillige Versicherung (§ 3 Abs. 2 Buchstabe C Nr. 1.2) | a) | Berechtigung zur freiwilligen Versicherung feststellen |
+| b) | Berechtigung zur Nachzahlung von Beiträgen feststellen |  |  |
+| 2 | Finanzierung (§ 3 Abs. 2 Buchstabe C Nr. 2) | a) | die Finanzierung der gesetzlichen Rentenversicherung erläutern |
+| b) | für selbständig Tätige und sonstige Personen Beitragspflicht oder Beitragsfreiheit feststellen sowie Beiträge berechnen oder überprüfen |  |  |
+| c) | für selbständig Tätige und sonstige Personen Verteilung der Beitragslast und Beitragsschuldner bestimmen sowie Beitragszahlung veranlassen und überwachen |  |  |
+| d) | Wirksamkeit der Beitragszahlung feststellen und Beitragserstattungen durchführen |  |  |
+| 3 | Leistungen (§ 3 Abs. 2 Buchstabe C Nr. 3) |  |  |
+| 3.1 | Rehabilitation(§ 3 Abs. 2 Buchstabe C Nr. 3.1) | a) | Ansprüche auf Leistungen zur beruflichen und medizinischen Rehabilitation feststellen |
+| b) | Anspruch auf Übergangsgeld feststellen und Zahlung veranlassen |  |  |
+| c) | Anspruch auf ergänzende Leistungen prüfen |  |  |
+| 3.2 | Rentenansprüche (§ 3 Abs. 2 Buchstabe C Nr. 3.2) | a) | Ansprüche auf Renten aus eigener Versicherung und auf Renten wegen Todes feststellen |
+| b) | Renten überprüfen, neu feststellen oder weitergewähren |  |  |
+| 3.3 | Rentenhöhe und Rentenzahlung (§ 3 Abs. 2 Buchstabe C Nr. 3.3) | a) | die Faktoren der Rentenformel erläutern und die monatliche Rente berechnen |
+| b) | Mitgliedschaft in der Krankenversicherung und in der Pflegeversicherung prüfen und berücksichtigen |  |  |
+| c) | Auswirkungen sonstiger Tatbestände auf die Höhe des Rentenzahlbetrages oder Rentenauszahlungsbetrages berücksichtigen |  |  |
+| d) | die wesentlichen Berechnungsvorschriften beim Zusammentreffen von Renten und von Einkommen anwenden |  |  |
+| e) | Rentenzahlung veranlassen |  |  |
+| f) | Tatbestände bei Ausschluß und Minderung von Leistungen berücksichtigen |  |  |
+| 3.4 | Zusatzleistungen und sonstige Leistungen (§ 3 Abs. 2 Buchstabe C Nr. 3.4) | a) | Rentenabfindungen feststellen |
+| b) | die Zahlung von Zuschüssen zur Krankenversicherung und zur Pflegeversicherung veranlassen |  |  |
+| c) | Beitragserstattungen durchführen |  |  |
+| 3.5 | Kontenklärung und Rentenauskunft (§ 3 Abs. 2 Buchstabe C Nr. 3.5) | a) | Versicherungskonto klären |
+| b) | Rentenauskunft erteilen |  |  |
 
-1.1
+B. Zeitliche Gliederung
 
-1.2
+Erstes Ausbildungsjahr
 
-1.3
+(1) In einem Zeitraum von insgesamt zwei bis vier Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A Abschnitt I der Berufsbildpositionen
 
-1.4
+1.1 Stellung des Ausbildungsbetriebes im System der sozialen Sicherung,
 
-1.5
+1.2 Unternehmensziele und Organisation, Lernziele a und b,
 
-2.1
+1.3 Personalwesen, Lernziel c,
 
-(2) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A Abschnitt I der Berufsbildpositionen in Verbindung mit zu vermitteln.
+1.4 Selbstverwaltung und Aufsicht,
 
-2.2
+1.5 Arbeits- und Dienstrecht, Berufsbildung,
 
-2.3
+2.1 Sozialversicherung im System der sozialen Sicherung, Lernziele a bis c,
 
-1.2
+zu vermitteln.
 
-1.6
+(2) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A Abschnitt I der Berufsbildpositionen
 
-3
+2.2 Versicherte, Mitglieder,
 
-4.1
+2.3 Beiträge für Beschäftigte, Lernziele a bis c,
 
-6
+in Verbindung mit
 
-(3) In einem Zeitraum von insgesamt vier bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A Abschnitt I der Berufsbildposition in Verbindung mit zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.
+1.2 Unternehmensziele und Organisation, Lernziel c,
 
-2.4
+1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
 
-2.1
+3 Informationsverarbeitung und Datenschutz,
 
-5
+4.1 Kommunikation und Kooperation in berufstypischen Situationen,
 
-1.2
+6 Anwenden von Lern- und Arbeitstechniken
 
-1.6
+zu vermitteln.
 
-3
+(3) In einem Zeitraum von insgesamt vier bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A Abschnitt I der Berufsbildposition
 
-4.1
+2.4 Leistungen, Lernziele a bis d,
 
-6
+in Verbindung mit
 
-(1) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.
+2.1 Sozialversicherung im System der sozialen Sicherung, Lernziel d,
 
-I. *1)
+5 Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
 
-II. *2)
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
 
-II.
+1.2 Unternehmensziele und Organisation, Lernziel c,
 
-I.
+1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
 
-I.
+3 Informationsverarbeitung und Datenschutz,
 
-1.6
+4.1 Kommunikation und Kooperation in berufstypischen Situationen,
 
-I.
+6 Anwenden von Lern- und Arbeitstechniken
 
-I.
+fortzuführen.
 
-4.1
+Zweites Ausbildungsjahr
 
-I.
+(1) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen
 
-I.
+I. *1) 2.3
 
-(2) In einem Zeitraum von insgesamt zwei bis vier Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.
+Beiträge für Beschäftigte, Lernziele d und e,
 
-I.
+II. *2) 1
 
-II.
+Versicherungsverhältnisse,
 
-3.1
+II. 2
 
-I.
+Finanzierung
 
-I.
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
 
-1.6
+I. 1.2
 
-I.
+Unternehmensziele und Organisation, Lernziel c,
 
-I.
+I. 1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
 
-4.1
+I. 3
 
-I.
+Informationsverarbeitung und Datenschutz,
 
-I.
+I. 4.1 Kommunikation und Kooperation in berufstypischen Situationen,
 
-(3) In einem Zeitraum von insgesamt vier bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.
+I. 5
 
-II.
+Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
 
-II.
+I. 6
 
-3.3
+Anwenden von Lern- und Arbeitstechniken
 
-II.
+fortzuführen.
 
-3.5
+(2) In einem Zeitraum von insgesamt zwei bis vier Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen
 
-I.
+I. 2.4
 
-I.
+Leistungen, Lernziel e,
 
-1.6
+II. 3.1 Rehabilitation, Lernziele a und c,
 
-I.
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
 
-I.
+I. 1.2
 
-4.1
+Unternehmensziele und Organisation, Lernziel c,
 
-I.
+I. 1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
 
-I.
+I. 3
 
-(1) In einem Zeitraum von insgesamt zwei bis drei Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildposition zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.
+Informationsverarbeitung und Datenschutz,
 
-II.
+I. 4.1 Kommunikation und Kooperation in berufstypischen Situationen,
 
-I.
+I. 5
 
-I.
+Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
 
-1.6
+I. 6
 
-I.
+Anwenden von Lern- und Arbeitstechniken
 
-I.
+fortzuführen.
 
-4.1
+(3) In einem Zeitraum von insgesamt vier bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen
 
-I.
+II. 3.2
 
-I.
+Rentenansprüche,
 
-II.
+II. 3.3 Rentenhöhe und Rentenzahlung, Lernziele a und b,
 
-3.1
+II. 3.5 Kontenklärung und Rentenauskunft
 
-(2) In einem Zeitraum von insgesamt vier bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
 
-I.
+I. 1.2
 
-II.
+Unternehmensziele und Organisation, Lernziel c,
 
-3.3
+I. 1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
 
-II.
+I. 3
 
-3.4
+Informationsverarbeitung und Datenschutz,
 
-I.
+I. 4.1 Kommunikation und Kooperation in berufstypischen Situationen,
 
-I.
+I. 5
 
-1.6
+Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
 
-I.
+I. 6
 
-I.
+Anwenden von Lern- und Arbeitstechniken
 
-I.
+fortzuführen.
 
-I.
+Drittes Ausbildungsjahr
 
-II.
+(1) In einem Zeitraum von insgesamt zwei bis drei Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildposition
 
-3.2
+II. 3.1
 
-II.
+Rehabilitation, Lernziel b,
 
-3.3
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
 
-(3) In einem Zeitraum von insgesamt zwei bis drei Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.
+I. 1.2
 
-I.
+Unternehmensziele und Organisation, Lernziel c,
 
-I.
+I. 1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
 
-2.4
+I. 3
 
-I.
+Informationsverarbeitung und Datenschutz,
 
-I.
+I. 4.1 Kommunikation und Kooperation in berufstypischen Situationen,
 
-I.
+I. 5
 
-1.6
+Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
 
-I.
+I. 6
 
-I.
+Anwenden von Lern- und Arbeitstechniken,
 
-4.1
+II. 3.1 Rehabilitation, Lernziele a und c,
 
-I.
+fortzuführen.
 
-I.
+(2) In einem Zeitraum von insgesamt vier bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen
 
-II.
+I. 4.2
 
-II.
+Umgang mit Konflikten,
 
-II.
+II. 3.3 Rentenhöhe und Rentenzahlung, Lernziele c bis f,
 
-(4) In einem Zeitraum von insgesamt zwei bis drei Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildposition zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.---------- *1) Abschnitt I.*2) Abschnitt II.
+II. 3.4 Zusatzleistungen und sonstige Leistungen
 
-I.
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
 
-I.
+I. 1.2
 
-I.
+Unternehmensziele und Organisation, Lernziel c,
 
-1.5
+I. 1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
 
-I.
+I. 3
 
-1.6
+Informationsverarbeitung und Datenschutz,
 
-I.
+I. 4
 
-I.
+Kommunikation und Kooperation,
 
-I.
+I. 5
 
-I.
+Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
 
-### Anlage 4 — (zu § 4)
+I. 6
+
+Anwenden von Lern- und Arbeitstechniken,
+
+II. 3.2 Rentenansprüche,
+
+II. 3.3 Rentenhöhe und Rentenzahlung, Lernziele a und b,
+
+fortzuführen.
+
+(3) In einem Zeitraum von insgesamt zwei bis drei Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen
+
+I. 2.1
+
+Sozialversicherung im System der sozialen Sicherung, Lernziele e und f,
+
+I. 2.4 Leistungen, Lernziele f und g,
+
+I. 5
+
+Verwaltungshandeln und gerichtliche Verfahren, Lernziele c bis e,
+
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
+
+I. 1.2
+
+Unternehmensziele und Organisation, Lernziel c,
+
+I. 1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
+
+I. 3
+
+Informationsverarbeitung und Datenschutz,
+
+I. 4.1 Kommunikation und Kooperation in berufstypischen Situationen,
+
+I. 5
+
+Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
+
+I. 6
+
+Anwenden von Lern- und Arbeitstechniken,
+
+II. 1
+
+Versicherungsverhältnisse,
+
+II. 2
+
+Finanzierung,
+
+II. 3
+
+Leistungen
+
+fortzuführen.
+
+(4) In einem Zeitraum von insgesamt zwei bis drei Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildposition
+
+I. 1.3
+
+Personalwesen, Lernziele a und b,
+
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
+
+I. 1.2
+
+Unternehmensziele und Organisation, Lernziel c,
+
+I. 1.5 Arbeits- und Dienstrecht, Berufsbildung, Lernziele a, b, d und e,
+
+I. 1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
+
+I. 3
+
+Informationsverarbeitung und Datenschutz,
+
+I. 4
+
+Kommunikation und Kooperation,
+
+I. 5
+
+Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
+
+I. 6
+
+Anwenden von Lern- und Arbeitstechniken
+
+fortzuführen. ---------- *1) Abschnitt I. *2) Abschnitt II.
+
+### Anlage 4 — (zu § 4) Ausbildungsrahmenplan für die Berufsausbildung zum Sozialversicherungsfachangestellten/zur Sozialversicherungsfachangestellten für die Fachrichtung knappschaftliche Sozialversicherung
 
 (Fundstelle: BGBl. I 1996, S. 2004 - 2011)
 
-(1) In einem Zeitraum von insgesamt zwei bis vier Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A Abschnitt I der Berufsbildpositionen zu vermitteln.
+| A. Sachliche Gliederung |  |  |  |
+| --- | --- | --- | --- |
+| Abschnitt I: Gemeinsame Fertigkeiten und Kenntnisse |  |  |  |
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten und Kenntnisse |  |
+| 1 | 2 | 3 |  |
+| 1 | Der Ausbildungsbetrieb (§ 3 Abs. 1 Nr. 1) |  |  |
+| 1.1 | Stellung des Ausbildungsbetriebes im System der sozialen Sicherung (§ 3 Abs. 1 Nr. 1.1) | a) | Stellung des Ausbildungsbetriebes im System der sozialen Sicherung erklären |
+| b) | Rechtsform des Ausbildungsbetriebes erläutern |  |  |
+| c) | Aufgaben der für den Ausbildungsbetrieb wichtigen Institutionen sowie Organisationen der Arbeitgeber und Arbeitnehmer erläutern |  |  |
+| 1.2 | Unternehmensziele und Organisation (§ 3 Abs. 1 Nr. 1.2) | a) | Tätigkeitsfelder des Ausbildungsbetriebes und Ziele erläutern |
+| b) | die Organisationsstrukturen des Ausbildungsbetriebes beschreiben |  |  |
+| c) | betriebliche Organisationsvorgaben in Arbeitsabläufen umsetzen |  |  |
+| 1.3 | Personalwesen (§ 3 Abs. 1 Nr. 1.3) | a) | Personalplanung, -beschaffung und -einsatz im Zusammenhang mit der Organisation des Ausbildungsbetriebes an Beispielen erläutern |
+| b) | die Qualifizierung von Beschäftigten als Personalentwicklungsmaßnahme und ihre Bedeutung für die persönliche Entwicklung sowie für den Ausbildungsbetrieb aufzeigen |  |  |
+| c) | für das Arbeitsverhältnis wichtige Nachweise und die Positionen der Gehaltsabrechnung erläutern |  |  |
+| 1.4 | Selbstverwaltung und Aufsicht (§ 3 Abs. 1 Nr. 1.4) | a) | die Wirkungen des Selbstverwaltungsprinzips auf die Aufgabenwahrnehmung beim Ausbildungsbetrieb beschreiben |
+| b) | Satzung und sonstige Normen als autonomes Recht des Ausbildungsbetriebes erläutern |  |  |
+| c) | Organe des Ausbildungsbetriebes und ihre Aufgaben beschreiben |  |  |
+| d) | Aufgaben der Staatsaufsicht und Aufsichtsmittel gegenüber dem Ausbildungsbetrieb darstellen |  |  |
+| 1.5 | Arbeits- und Dienstrecht, Berufsbildung (§ 3 Abs. 1 Nr. 1.5) | a) | Rechte und Pflichten aus dem Berufsausbildungsvertrag, dem Arbeitsvertrag sowie weiteren für den Ausbildungsbetrieb geltenden Rechtsgrundlagen beschreiben |
+| b) | arbeits- und dienstrechtliche Stellung der Beschäftigtengruppen des Ausbildungsbetriebes abgrenzen |  |  |
+| c) | den Ausbildungsplan mit der Ausbildungsordnung vergleichen und zu seiner Umsetzung beitragen |  |  |
+| d) | die sich aus den Rechten und Funktionen der Personal- oder Betriebsvertretung ergebenden Möglichkeiten erläutern |  |  |
+| e) | arbeits- und verwaltungsgerichtliche Verfahren als Formen des Rechtsschutzes der Beschäftigten erläutern |  |  |
+| 1.6 | Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung (§ 3 Abs. 1 Nr. 1.6) | a) | Regelungen über Sicherheit und Gesundheit bei der Arbeit einhalten und sich situationsgerecht verhalten |
+| b) | zur Vermeidung betriebsbedingter Umweltbelastungen im beruflichen Einwirkungsbereich beitragen |  |  |
+| c) | zur rationellen Ressourcenverwendung im beruflichen Einwirkungsbereich beitragen |  |  |
+| 2 | Aufgaben der Sozialversicherung (§ 3 Abs. 1 Nr. 2) |  |  |
+| 2.1 | Sozialversicherung im System der sozialen Sicherung (§ 3 Abs. 1 Nr. 2.1) | a) | die Stellung der Sozialversicherung im System der sozialen Sicherung erklären |
+| b) | die Gliederung der Sozialversicherung in Versicherungszweige erläutern |  |  |
+| c) | die in den Zweigen der Sozialversicherung zu lösenden Aufgaben den Versicherungsträgern zuordnen |  |  |
+| d) | gemeinsame Vorschriften für die Sozialleistungsbereiche anwenden |  |  |
+| e) | die für das Zusammenwirken der Sozialleistungsträger erforderlichen Maßnahmen einleiten |  |  |
+| f) | Wirkungen des über- und zwischenstaatlichen Sozialversicherungsrechts berücksichtigen |  |  |
+| 2.2 | Versicherte, Mitglieder (§ 3 Abs. 1 Nr. 2.2) | a) | Versicherungspflicht, Versicherungsfreiheit und Befreiung von der Versicherungspflicht Beschäftigter feststellen |
+| b) | Versicherungsberechtigung Beschäftigter feststellen |  |  |
+| c) | zuständigen Versicherungszweig und Versicherungsträger ermitteln |  |  |
+| 2.3 | Beiträge für Beschäftigte (§ 3 Abs. 1 Nr. 2.3) | a) | Beitragspflicht und Beitragsfreiheit feststellen |
+| b) | Bestimmungsgrößen für die Berechnung der Beiträge anwenden |  |  |
+| c) | Verteilung der Beitragslast sowie den Beitragszahler ermitteln |  |  |
+| d) | Fälligkeit der Beiträge bestimmen |  |  |
+| e) | Folgen des Zahlungsverzugs aufzeigen |  |  |
+| 2.4 | Leistungen (§ 3 Abs. 1 Nr. 2.4) | a) | Leistungsarten unterscheiden |
+| b) | Ansprüche auf gesundheitliche Maßnahmen feststellen |  |  |
+| c) | Ansprüche auf Maßnahmen zur wirtschaftlichen Sicherung feststellen |  |  |
+| d) | Wirksamkeit, Wirtschaftlichkeit und Bedarfsgerechtigkeit bei der Leistungserbringung berücksichtigen |  |  |
+| e) | Aufgaben der unterschiedlichen medizinischen Dienste beschreiben |  |  |
+| f) | Maßnahmen zur Sicherung von Erstattungsansprüchen gegenüber Leistungsempfängern und anderen Sozialleistungsträgern einleiten |  |  |
+| g) | Maßnahmen zur Sicherung von Schadensersatzansprüchen einleiten |  |  |
+| 3 | Informationsverarbeitung und Datenschutz (§ 3 Abs. 1 Nr. 3) |  |  |
+| 3.1 | Informationsbeschaffung, -verarbeitung und -aufbereitung (§ 3 Abs. 1 Nr. 3.1) | a) | Ziele und Einsatzbereiche der Informationsverarbeitung beschreiben sowie Auswirkungen auf Arbeitsabläufe im Ausbildungsbetrieb erläutern |
+| b) | Daten für die Informationsverarbeitung beschaffen, aufbereiten und auswerten |  |  |
+| 3.2 | Informations- und Kommunikationssysteme (§ 3 Abs. 1 Nr. 3.2) | a) | Aufbau und Funktion der Informations- und Kommunikationssysteme des Ausbildungsbetriebes beschreiben |
+| b) | Informations- und Kommunikationstechniken des Ausbildungsbetriebes aufgabenorientiert einsetzen |  |  |
+| c) | Schutzvorschriften für mit Informations- und Kommunikationstechniken ausgestattete Arbeitsplätze anwenden |  |  |
+| 3.3 | Datenschutz (§ 3 Abs. 1 Nr. 3.3) | a) | Vorschriften zum Datenschutz anwenden |
+| b) | betriebliche Regelungen zur Datensicherheit bei der Erhebung, Verarbeitung und Nutzung von Daten anwenden |  |  |
+| 4 | Kommunikation und Kooperation (§ 3 Abs. 1 Nr. 4) |  |  |
+| 4.1 | Kommunikation und Kooperation in berufstypischen Situationen (§ 3 Abs. 1 Nr. 4.1) | a) | Grundsätze und Formen der Kommunikation und Kooperation in unterschiedlichen Situationen auf das berufliche Handeln anwenden |
+| b) | Kommunikation unter Beachtung rechtlicher, wirtschaftlicher und formaler Anforderungen ziel-, adressaten- und situationsgerecht gestalten |  |  |
+| c) | Notwendigkeit gegenseitiger Information und Vorzüge von Zusammenarbeit aufzeigen |  |  |
+| d) | bei der Kommunikation und Kooperation eigene Standpunkte artikulieren |  |  |
+| e) | gemeinsame Vorschriften über Aufklärung, Beratung und Auskunft anwenden |  |  |
+| 4.2 | Umgang mit Konflikten (§ 3 Abs. 1 Nr. 4.2) | a) | Konfliktursachen im Kommunikations- und Kooperationsprozeß feststellen |
+| b) | Möglichkeiten zur Konfliktregelung im Interesse eines sachbezogenen Ergebnisses anwenden |  |  |
+| c) | Konflikte als Chance für verbesserte Kommunikation und Kooperation erläutern |  |  |
+| 5 | Verwaltungshandeln und gerichtliche Verfahren (§ 3 Abs. 1 Nr. 5) | a) | Grundsätze und Formen des Verwaltungshandelns anwenden |
+| b) | Regelungen für Einleitung, Durchführung und Abschluß des Verwaltungsverfahrens anwenden |  |  |
+| c) | Regelungen zum Widerspruchsverfahren beim Versicherungsträger anwenden |  |  |
+| d) | Wirkungen des Sozialgerichtsverfahrens auf das Verwaltungshandeln des Versicherungsträgers erläutern |  |  |
+| e) | bei Ordnungswidrigkeiten erforderliche Maßnahmen veranlassen |  |  |
+| 6 | Anwenden von Lern- und Arbeitstechniken (§ 3 Abs. 1 Nr. 6) | a) | Methoden für systematisches und kontinuierliches Lernen berücksichtigen |
+| b) | eigene Arbeitsorganisation rationell und funktionsgerecht gestalten |  |  |
+| c) | Fachliteratur, Dokumentationen und andere Informationsmittel nutzen |  |  |
+| d) | Arbeitsmittel rationell, funktionsgerecht und umweltschonend einsetzen |  |  |
+| e) | Techniken der Rechtsanwendung beim Wahrnehmen von Fachaufgaben einsetzen |  |  |
+| f) | aus mündlichen und schriftlichen Informationen den wesentlichen Sachverhalt ermitteln, Lösungen entwickeln und Ergebnisse adressatengerecht gestalten |  |  |
+| Abschnitt II: Fertigkeiten und Kenntnisse in der Fachrichtung |  |  |  |
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten und Kenntnisse |  |
+| 1 | 2 | 3 |  |
+| 1 | Marketing (§ 3 Abs. 2 Buchstabe D Nr. 1) | a) | Zusammenhänge zwischen Wettbewerb und Marketing in der Krankenversicherung darstellen |
+| b) | Zusammenhänge zwischen Marketingzielen und Unternehmenszielen erläutern |  |  |
+| c) | bei Marketingmaßnahmen des Ausbildungsbetriebes mitwirken |  |  |
+| 2 | Versicherungsverhältnisse (§ 3 Abs. 2 Buchstabe D Nr. 2) |  |  |
+| 2.1 | Versicherungspflicht und Versicherungsfreiheit (§ 3 Abs. 2 Buchstabe D Nr. 2.1) | a) | Versicherungspflicht, Versicherungsfreiheit und Befreiung von der Versicherungspflicht sonstiger Personen feststellen |
+| b) | Verpflichtung zur Nachversicherung feststellen |  |  |
+| 2.2 | Freiwillige Versicherung (§ 3 Abs. 2 Buchstabe D Nr. 2.2) | a) | Berechtigung zur freiwilligen Versicherung in der Rentenversicherung feststellen |
+| b) | die Möglichkeiten zur freiwilligen Versicherung in der Krankenversicherung feststellen und die Kunden über die Vorteile einer freiwilligen Mitgliedschaft beraten |  |  |
+| 2.3 | Familienversicherung (§ 3 Abs. 2 Buchstabe D Nr. 2.3) | a) | die Voraussetzungen für die Familienversicherung feststellen |
+| b) | Kunden über Umfang und Dauer des Familienversicherungsschutzes beraten |  |  |
+| 3 | Finanzierung (§ 3 Abs. 2 Buchstabe D Nr. 3) | a) | die Finanzierung der Renten-, Kranken- und Pflegeversicherung erläutern |
+| b) | für sonstige Personen Beitragspflicht oder Beitragsfreiheit feststellen sowie Beiträge berechnen oder überprüfen |  |  |
+| c) | für sonstige Personen Verteilung der Beitragslast und Beitragsschuldner bestimmen sowie Beitragszahlung veranlassen und überwachen |  |  |
+| d) | Wirksamkeit der Beitragszahlung feststellen und Beitragserstattungen durchführen |  |  |
+| 4 | Leistungen (§ 3 Abs. 2 Buchstabe D Nr. 4) |  |  |
+| 4.1 | Leistungen in der Kranken- und Pflegeversicherung (§ 3 Abs. 2 Buchstabe D Nr. 4.1) | a) | die Versicherten über Leistungen zur Krankheitsverhütung und -früherkennung sowie Familienplanung beraten und diese Leistungen zur Verfügung stellen |
+| b) | die Versicherten über die Leistungen bei Krankheit sowie zur wirtschaftlichen Sicherung bei Arbeitsunfähigkeit und bei Erkrankung eines Kindes beraten und diese Leistungen zur Verfügung stellen |  |  |
+| c) | Pflegebedürftige, Pflegepersonen und weitere Versicherte über die Leistungen bei Pflegebedürftigkeit beraten und diese Leistungen einschließlich der Zusatzangebote für Pflegepersonen zur Verfügung stellen |  |  |
+| d) | die Versicherten über die Leistungen bei Schwangerschaft, Mutterschaft und Tod beraten und diese Leistungen zur Verfügung stellen |  |  |
+| e) | die Beziehungen zu den Vertragspartnern erläutern |  |  |
+| 4.2 | Leistungen in der Rentenversicherung (§ 3 Abs. 2 Buchstabe D Nr. 4.2) | a) | Ansprüche auf Leistungen zur Rehabilitation feststellen |
+| b) | Ansprüche auf Renten aus eigener Versicherung und auf Renten wegen Todes feststellen |  |  |
+| c) | Renten überprüfen, neu feststellen oder weitergewähren |  |  |
+| d) | die Faktoren der Rentenformel erläutern und die monatliche Rente berechnen |  |  |
+| e) | Mitgliedschaft in der Krankenversicherung und in der Pflegeversicherung prüfen und berücksichtigen |  |  |
+| f) | Auswirkungen sonstiger Tatbestände auf die Höhe des Rentenzahlbetrages oder Rentenauszahlungsbetrages berücksichtigen |  |  |
+| g) | die wesentlichen Berechnungsvorschriften beim Zusammentreffen von Renten und von Einkommen anwenden |  |  |
+| h) | Rentenzahlung veranlassen |  |  |
+| i) | Tatbestände bei Ausschluß und Minderung von Leistungen berücksichtigen |  |  |
+| k) | Rentenabfindungen feststellen |  |  |
+| l) | die Zahlung von Zuschüssen zur Krankenversicherung und zur Pflegeversicherung veranlassen |  |  |
+| m) | Beitragserstattungen durchführen |  |  |
+| n) | Versicherungskonto klären |  |  |
+| o) | Rentenauskunft erteilen |  |  |
 
-1.1
+B. Zeitliche Gliederung
 
-1.2
+Erstes Ausbildungsjahr
 
-1.3
+(1) In einem Zeitraum von insgesamt zwei bis vier Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A Abschnitt I der Berufsbildpositionen
 
-1.4
+1.1 Stellung des Ausbildungsbetriebes im System der sozialen Sicherung,
 
-1.5
+1.2 Unternehmensziele und Organisation, Lernziele a und b,
 
-2.1
+1.3 Personalwesen, Lernziel c,
 
-(2) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A Abschnitt I der Berufsbildpositionen in Verbindung mit zu vermitteln.
+1.4 Selbstverwaltung und Aufsicht,
 
-2.2
+1.5 Arbeits- und Dienstrecht, Berufsbildung,
 
-2.3
+2.1 Sozialversicherung im System der sozialen Sicherung, Lernziele a bis c,
 
-1.2
+zu vermitteln.
 
-1.6
+(2) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A Abschnitt I der Berufsbildpositionen
 
-3
+2.2 Versicherte, Mitglieder,
 
-4.1
+2.3 Beiträge für Beschäftigte, Lernziele a bis c,
 
-6
+in Verbindung mit
 
-(3) In einem Zeitraum von insgesamt vier bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A Abschnitt I der Berufsbildposition in Verbindung mit zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.
+1.2 Unternehmensziele und Organisation, Lernziel c,
 
-2.4
+1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
 
-2.1
+3 Informationsverarbeitung und Datenschutz,
 
-5
+4.1 Kommunikation und Kooperation in berufstypischen Situationen,
 
-1.2
+6 Anwenden von Lern- und Arbeitstechniken
 
-1.6
+zu vermitteln.
 
-3
+(3) In einem Zeitraum von insgesamt vier bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A Abschnitt I der Berufsbildposition
 
-4.1
+2.4 Leistungen, Lernziele a bis d,
 
-6
+in Verbindung mit
 
-(1) In einem Zeitraum von insgesamt zwei bis drei Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.
+2.1 Sozialversicherung im System der sozialen Sicherung, Lernziel d,
 
-I. *1)
+5 Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
 
-II. *2)
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
 
-II.
+1.2 Unternehmensziele und Organisation, Lernziel c,
 
-I.
+1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
 
-I.
+3 Informationsverarbeitung und Datenschutz,
 
-1.6
+4.1 Kommunikation und Kooperation in berufstypischen Situationen,
 
-I.
+6 Anwenden von Lern- und Arbeitstechniken
 
-I.
+fortzuführen.
 
-4.1
+Zweites Ausbildungsjahr
 
-I.
+(1) In einem Zeitraum von insgesamt zwei bis drei Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen
 
-I.
+I. *1) 2.3
 
-(2) In einem Zeitraum von insgesamt vier bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.
+Beiträge für Beschäftigte, Lernziele d und e,
 
-I.
+II. *2) 2
 
-II.
+Versicherungsverhältnisse,
 
-4.2
+II. 3
 
-I.
+Finanzierung, Lernziele a bis c,
 
-I.
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
 
-1.6
+I. 1.2
 
-I.
+Unternehmensziele und Organisation, Lernziel c,
 
-I.
+I. 1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
 
-4.1
+I. 3
 
-I.
+Informationsverarbeitung und Datenschutz,
 
-I.
+I. 4.1 Kommunikation und Kooperation in berufstypischen Situationen,
 
-(3) In einem Zeitraum von insgesamt vier bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildposition in Verbindung mit zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.
+I. 5
 
-II.
+Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
 
-I.
+I. 6
 
-II.
+Anwenden von Lern- und Arbeitstechniken
 
-I.
+fortzuführen.
 
-I.
+(2) In einem Zeitraum von insgesamt vier bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen
 
-1.6
+I. 2.4
 
-I.
+Leistungen, Lernziel e,
 
-I.
+II. 4.2 Leistungen in der Rentenversicherung, Lernziele a, b, d, e, h, n und o,
 
-4.1
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
 
-I.
+I. 1.2
 
-I.
+Unternehmensziele und Organisation, Lernziel c,
 
-(1) In einem Zeitraum von insgesamt vier bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildposition zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.
+I. 1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
 
-II.
+I. 3
 
-I.
+Informationsverarbeitung und Datenschutz,
 
-I.
+I. 4.1 Kommunikation und Kooperation in berufstypischen Situationen,
 
-1.6
+I. 5
 
-I.
+Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
 
-2.3
+I. 6
 
-I.
+Anwenden von Lern- und Arbeitstechniken
 
-I.
+fortzuführen.
 
-I.
+(3) In einem Zeitraum von insgesamt vier bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildposition
 
-I.
+II. 4.1
 
-II.
+Leistungen in der Kranken- und Pflegeversicherung, Lernziele a bis d,
 
-II.
+in Verbindung mit
 
-II.
+I. 4.2
 
-4.2
+Umgang mit Konflikten,
 
-(2) In einem Zeitraum von insgesamt vier bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.
+II. 1
 
-II.
+Marketing
 
-II.
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
 
-4.1
+I. 1.2
 
-I.
+Unternehmensziele und Organisation, Lernziel c,
 
-I.
+I. 1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
 
-1.6
+I. 3
 
-I.
+Informationsverarbeitung und Datenschutz,
 
-2.3
+I. 4.1 Kommunikation und Kooperation in berufstypischen Situationen,
 
-I.
+I. 5
 
-I.
+Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
 
-I.
+I. 6
 
-I.
+Anwenden von Lern- und Arbeitstechniken
 
-II.
+fortzuführen.
 
-II.
+Drittes Ausbildungsjahr
 
-II.
+(1) In einem Zeitraum von insgesamt vier bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildposition
 
-II.
+II. 4.2
 
-4.1
+Leistungen in der Rentenversicherung, Lernziele c, f, g, i, k, l und m,
 
-(3) In einem Zeitraum von insgesamt zwei bis drei Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.---------- *1) Abschnitt I.*2) Abschnitt II.
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
 
-I.
+I. 1.2
 
-I.
+Unternehmensziele und Organisation, Lernziel c,
 
-2.1
+I. 1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
 
-I.
+I. 2.3 Beiträge für Beschäftigte, Lernziele d und e,
 
-2.4
+I. 3
 
-I.
+Informationsverarbeitung und Datenschutz,
 
-I.
+I. 4
 
-I.
+Kommunikation und Kooperation,
 
-1.5
+I. 5
 
-I.
+Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
 
-1.6
+I. 6
 
-I.
+Anwenden von Lern- und Arbeitstechniken,
 
-I.
+II. 2
 
-I.
+Versicherungsverhältnisse,
 
-I.
+II. 3
 
-II.
+Finanzierung, Lernziele a bis c,
 
-II.
+II. 4.2 Leistungen in der Rentenversicherung, Lernziele a, b, d, e, h, n und o,
 
-II.
+fortzuführen.
 
-### Anlage 5 — (zu § 4)
+(2) In einem Zeitraum von insgesamt vier bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen
 
-(Fundstelle: BGBl. I 1996, S. 2012 - 2019)(1) In einem Zeitraum von insgesamt zwei bis vier Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A Abschnitt I der Berufsbildpositionen zu vermitteln.(2) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A Abschnitt I der Berufsbildpositionen in Verbindung mit zu vermitteln.(3) In einem Zeitraum von insgesamt vier bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A Abschnitt I der Berufsbildposition in Verbindung mit zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.(1) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.(2) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.(3) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildposition zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.(1) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.(2) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildposition zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.(3) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen fortzuführen.----------
+II. 3
 
-1.1
+Finanzierung, Lernziel d,
 
-1.2
+II. 4.1 Leistungen in der Kranken- und Pflegeversicherung, Lernziel e,
 
-1.3
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
 
-1.4
+I. 1.2
 
-1.5
+Unternehmensziele und Organisation, Lernziel c,
 
-2.1
+I. 1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
 
-2.2
+I. 2.3 Beiträge für Beschäftigte, Lernziele d und e,
 
-2.3
+I. 3
 
-1.2
+Informationsverarbeitung und Datenschutz,
 
-1.6
+I. 4
 
-3
+Kommunikation und Kooperation,
 
-4.1
+I. 5
 
-6
+Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
 
-2.4
+I. 6
 
-2.1
+Anwenden von Lern- und Arbeitstechniken,
 
-5
+II. 1
 
-1.2
+Marketing,
 
-1.6
+II. 2
 
-3
+Versicherungsverhältnisse,
 
-4.1
+II. 3
 
-6
+Finanzierung, Lernziele a bis c,
 
-II.
+II. 4.1 Leistungen in der Kranken- und Pflegeversicherung, Lernziele a bis d,
 
-II.
+fortzuführen.
 
-II.
+(3) In einem Zeitraum von insgesamt zwei bis drei Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen
 
-I.
+I. 1.3
 
-I.
+Personalwesen, Lernziele a und b,
 
-I.
+I. 2.1 Sozialversicherung im System der sozialen Sicherung, Lernziele e und f,
 
-I.
+I. 2.4 Leistungen, Lernziele f und g,
 
-I.
+I. 5
 
-I.
+Verwaltungshandeln und gerichtliche Verfahren, Lernziele c bis e,
 
-I.
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
 
-II.
+I. 1.2
 
-I.
+Unternehmensziele und Organisation, Lernziel c,
 
-I.
+I. 1.5 Arbeits- und Dienstrecht, Berufsbildung, Lernziele a, b, d und e,
 
-I.
+I. 1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
 
-I.
+I. 3
 
-I.
+Informationsverarbeitung und Datenschutz,
 
-I.
+I. 4
 
-II.
+Kommunikation und Kooperation,
 
-I.
+I. 5
 
-I.
+Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
 
-I.
+I. 6
 
-I.
+Anwenden von Lern- und Arbeitstechniken,
 
-I.
+II. 2
 
-I.
+Versicherungsverhältnisse,
 
-I.
+II. 3
 
-II.
+Finanzierung,
 
-I.
+II. 4
 
-I.
+Leistungen
 
-I.
+fortzuführen. ---------- *1) Abschnitt I. *2) Abschnitt II.
 
-I.
+### Anlage 5 — (zu § 4) Ausbildungsrahmenplan für die Berufsausbildung zum Sozialversicherungsfachangestellten/zur Sozialversicherungsfachangestellten für die Fachrichtung landwirtschaftliche Sozialversicherung
 
-I.
+(Fundstelle: BGBl. I 1996, S. 2012 - 2019)
 
-I.
+A. Sachliche Gliederung
 
-II.
+| Abschnitt I: Gemeinsame Fertigkeiten und Kenntnisse |  |  |  |
+| --- | --- | --- | --- |
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten und Kenntnisse |  |
+| 1 | 2 | 3 |  |
+| 1 | Der Ausbildungsbetrieb (§ 3 Abs. 1 Nr. 1) |  |  |
+| 1.1 | Stellung des Ausbildungsbetriebes im System der sozialen Sicherung (§ 3 Abs. 1 Nr. 1.1) | a) | Stellung des Ausbildungsbetriebes im System der sozialen Sicherung erklären |
+| b) | Rechtsform des Ausbildungsbetriebes erläutern |  |  |
+| c) | Aufgaben der für den Ausbildungsbetrieb wichtigen Institutionen sowie Organisationen der Arbeitgeber und Arbeitnehmer erläutern |  |  |
+| 1.2 | Unternehmensziele und Organisation (§ 3 Abs. 1 Nr. 1.2) | a) | Tätigkeitsfelder des Ausbildungsbetriebes und Ziele erläutern |
+| b) | die Organisationsstrukturen des Ausbildungsbetriebes beschreiben |  |  |
+| c) | betriebliche Organisationsvorgaben in Arbeitsabläufen umsetzen |  |  |
+| 1.3 | Personalwesen (§ 3 Abs. 1 Nr. 1.3) | a) | Personalplanung, -beschaffung und -einsatz im Zusammenhang mit der Organisation des Ausbildungsbetriebes an Beispielen erläutern |
+| b) | die Qualifizierung von Beschäftigten als Personalentwicklungsmaßnahme und ihre Bedeutung für die persönliche Entwicklung sowie für den Ausbildungsbetrieb aufzeigen |  |  |
+| c) | für das Arbeitsverhältnis wichtige Nachweise und die Positionen der Gehaltsabrechnung erläutern |  |  |
+| 1.4 | Selbstverwaltung und Aufsicht (§ 3 Abs. 1 Nr. 1.4) | a) | die Wirkungen des Selbstverwaltungsprinzips auf die Aufgabenwahrnehmung beim Ausbildungsbetrieb beschreiben |
+| b) | Satzung und sonstige Normen als autonomes Recht des Ausbildungsbetriebes erläutern |  |  |
+| c) | Organe des Ausbildungsbetriebes und ihre Aufgaben beschreiben |  |  |
+| d) | Aufgaben der Staatsaufsicht und Aufsichtsmittel gegenüber dem Ausbildungsbetrieb darstellen |  |  |
+| 1.5 | Arbeits- und Dienstrecht, Berufsbildung (§ 3 Abs. 1 Nr. 1.5) | a) | Rechte und Pflichten aus dem Berufsausbildungsvertrag, dem Arbeitsvertrag sowie weiteren für den Ausbildungsbetrieb geltenden Rechtsgrundlagen beschreiben |
+| b) | arbeits- und dienstrechtliche Stellung der Beschäftigtengruppen des Ausbildungsbetriebes abgrenzen |  |  |
+| c) | den Ausbildungsplan mit der Ausbildungsordnung vergleichen und zu seiner Umsetzung beitragen |  |  |
+| d) | die sich aus den Rechten und Funktionen der Personal- oder Betriebsvertretung ergebenden Möglichkeiten erläutern |  |  |
+| e) | arbeits- und verwaltungsgerichtliche Verfahren als Formen des Rechtsschutzes der Beschäftigten erläutern |  |  |
+| 1.6 | Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung (§ 3 Abs. 1 Nr. 1.6) | a) | Regelungen über Sicherheit und Gesundheit bei der Arbeit einhalten und sich situationsgerecht verhalten |
+| b) | zur Vermeidung betriebsbedingter Umweltbelastungen im beruflichen Einwirkungsbereich beitragen |  |  |
+| c) | zur rationellen Ressourcenverwendung im beruflichen Einwirkungsbereich beitragen |  |  |
+| 2 | Aufgaben der Sozialversicherung (§ 3 Abs. 1 Nr. 2) |  |  |
+| 2.1 | Sozialversicherung im System der sozialen Sicherung (§ 3 Abs. 1 Nr. 2.1) | a) | die Stellung der Sozialversicherung im System der sozialen Sicherung erklären |
+| b) | die Gliederung der Sozialversicherung in Versicherungszweige erläutern |  |  |
+| c) | die in den Zweigen der Sozialversicherung zu lösenden Aufgaben den Versicherungsträgern zuordnen |  |  |
+| d) | gemeinsame Vorschriften für die Sozialleistungsbereiche anwenden |  |  |
+| e) | die für das Zusammenwirken der Sozialleistungsträger erforderlichen Maßnahmen einleiten |  |  |
+| f) | Wirkungen des über- und zwischenstaatlichen Sozialversicherungsrechts berücksichtigen |  |  |
+| 2.2 | Versicherte, Mitglieder (§ 3 Abs. 1 Nr. 2.2) | a) | Versicherungspflicht, Versicherungsfreiheit und Befreiung von der Versicherungspflicht Beschäftigter feststellen |
+| b) | Versicherungsberechtigung Beschäftigter feststellen |  |  |
+| c) | zuständigen Versicherungszweig und Versicherungsträger ermitteln |  |  |
+| 2.3 | Beiträge für Beschäftigte (§ 3 Abs. 1 Nr. 2.3) | a) | Beitragspflicht und Beitragsfreiheit feststellen |
+| b) | Bestimmungsgrößen für die Berechnung der Beiträge anwenden |  |  |
+| c) | Verteilung der Beitragslast sowie den Beitragszahler ermitteln |  |  |
+| d) | Fälligkeit der Beiträge bestimmen |  |  |
+| e) | Folgen des Zahlungsverzugs aufzeigen |  |  |
+| 2.4 | Leistungen (§ 3 Abs. 1 Nr. 2.4) | a) | Leistungsarten unterscheiden |
+| b) | Ansprüche auf gesundheitliche Maßnahmen feststellen |  |  |
+| c) | Ansprüche auf Maßnahmen zur wirtschaftlichen Sicherung feststellen |  |  |
+| d) | Wirksamkeit, Wirtschaftlichkeit und Bedarfsgerechtigkeit bei der Leistungserbringung berücksichtigen |  |  |
+| e) | Aufgaben der unterschiedlichen medizinischen Dienste beschreiben |  |  |
+| f) | Maßnahmen zur Sicherung von Erstattungsansprüchen gegenüber Leistungsempfängern und anderen Sozialleistungsträgern einleiten |  |  |
+| g) | Maßnahmen zur Sicherung von Schadensersatzansprüchen einleiten |  |  |
+| 3 | Informationsverarbeitung und Datenschutz (§ 3 Abs. 1 Nr. 3) |  |  |
+| 3.1 | Informationsbeschaffung, -verarbeitung und -aufbereitung (§ 3 Abs. 1 Nr. 3.1) | a) | Ziele und Einsatzbereiche der Informationsverarbeitung beschreiben sowie Auswirkungen auf Arbeitsabläufe im Ausbildungsbetrieb erläutern |
+| b) | Daten für die Informationsverarbeitung beschaffen, aufbereiten und auswerten |  |  |
+| 3.2 | Informations- und Kommunikationssysteme (§ 3 Abs. 1 Nr. 3.2) | a) | Aufbau und Funktion der Informations- und Kommunikationssysteme des Ausbildungsbetriebes beschreiben |
+| b) | Informations- und Kommunikationstechniken des Ausbildungsbetriebes aufgabenorientiert einsetzen |  |  |
+| c) | Schutzvorschriften für mit Informations- und Kommunikationstechniken ausgestattete Arbeitsplätze anwenden |  |  |
+| 3.3 | Datenschutz (§ 3 Abs. 1 Nr. 3.3) | a) | Vorschriften zum Datenschutz anwenden |
+| b) | betriebliche Regelungen zur Datensicherheit bei der Erhebung, Verarbeitung und Nutzung von Daten anwenden |  |  |
+| 4 | Kommunikation und Kooperation (§ 3 Abs. 1 Nr. 4) |  |  |
+| 4.1 | Kommunikation und Kooperation in berufstypischen Situationen (§ 3 Abs. 1 Nr. 4.1) | a) | Grundsätze und Formen der Kommunikation und Kooperation in unterschiedlichen Situationen auf das berufliche Handeln anwenden |
+| b) | Kommunikation unter Beachtung rechtlicher, wirtschaftlicher und formaler Anforderungen ziel-, adressaten- und situationsgerecht gestalten |  |  |
+| c) | Notwendigkeit gegenseitiger Information und Vorzüge von Zusammenarbeit aufzeigen |  |  |
+| d) | bei der Kommunikation und Kooperation eigene Standpunkte artikulieren |  |  |
+| e) | gemeinsame Vorschriften über Aufklärung, Beratung und Auskunft anwenden |  |  |
+| 4.2 | Umgang mit Konflikten (§ 3 Abs. 1 Nr. 4.2) | a) | Konfliktursachen im Kommunikations- und Kooperationsprozeß feststellen |
+| b) | Möglichkeiten zur Konfliktregelung im Interesse eines sachbezogenen Ergebnisses anwenden |  |  |
+| c) | Konflikte als Chance für verbesserte Kommunikation und Kooperation erläutern |  |  |
+| 5 | Verwaltungshandeln und gerichtliche Verfahren (§ 3 Abs. 1 Nr. 5) | a) | Grundsätze und Formen des Verwaltungshandelns anwenden |
+| b) | Regelungen für Einleitung, Durchführung und Abschluß des Verwaltungsverfahrens anwenden |  |  |
+| c) | Regelungen zum Widerspruchsverfahren beim Versicherungsträger anwenden |  |  |
+| d) | Wirkungen des Sozialgerichtsverfahrens auf das Verwaltungshandeln des Versicherungsträgers erläutern |  |  |
+| e) | bei Ordnungswidrigkeiten erforderliche Maßnahmen veranlassen |  |  |
+| 6 | Anwenden von Lern- und Arbeitstechniken (§ 3 Abs. 1 Nr. 6) | a) | Methoden für systematisches und kontinuierliches Lernen berücksichtigen |
+| b) | eigene Arbeitsorganisation rationell und funktionsgerecht gestalten |  |  |
+| c) | Fachliteratur, Dokumentationen und andere Informationsmittel nutzen |  |  |
+| d) | Arbeitsmittel rationell, funktionsgerecht und umweltschonend einsetzen |  |  |
+| e) | Techniken der Rechtsanwendung beim Wahrnehmen von Fachaufgaben einsetzen |  |  |
+| f) | aus mündlichen und schriftlichen Informationen den wesentlichen Sachverhalt ermitteln, Lösungen entwickeln und Ergebnisse adressatengerecht gestalten |  |  |
+| Abschnitt II: Fertigkeiten und Kenntnisse in der Fachrichtung |  |  |  |
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten und Kenntnisse |  |
+| 1 | 2 | 3 |  |
+| 1 | Versicherungsverhältnisse (§ 3 Abs. 2 Buchstabe E Nr. 1) | a) | versicherten Personenkreis, Befreiung von der Versicherungspflicht sowie freiwillige Versicherung in der landwirtschaftlichen Unfallversicherung feststellen |
+| b) | Versicherungspflicht, Versicherungsfreiheit, Befreiung von der Versicherungspflicht, freiwillige Versicherung sowie freiwillige Weiterversicherung von Landwirten, deren Ehegatten und mitarbeitenden Familienangehörigen in der Alterssicherung der Landwirte feststellen |  |  |
+| c) | Versicherungspflicht, Versicherungsfreiheit, Befreiung von der Versicherungspflicht sowie freiwillige Versicherung und Familienversicherung in der Krankenversicherung der Landwirte feststellen |  |  |
+| d) | den zuständigen Versicherungsträger für krankenversicherte Personen ermitteln |  |  |
+| e) | Versicherungsverhältnisse in der landwirtschaftlichen Pflegeversicherung feststellen |  |  |
+| 2 | Mitgliedschaft (§ 3 Abs. 2 Buchstabe E Nr. 2) | a) | Zuständigkeit sowie Auswirkungen von Unternehmensänderungen auf die Zuständigkeit in der landwirtschaftlichen Unfallversicherung feststellen |
+| b) | Regelungen zur Berichtigung des Mitgliederverzeichnisses sowie zur Überweisung in der landwirtschaftlichen Unfallversicherung anwenden |  |  |
+| c) | Mitgliedschaft in der Alterssicherung der Landwirte feststellen |  |  |
+| d) | Beginn, Ende, Fortbestehen und Hinausschieben der Mitgliedschaft in der Krankenversicherung der Landwirte feststellen |  |  |
+| 3 | Finanzierung (§ 3 Abs. 2 Buchstabe E Nr. 3) | a) | Rahmenbedingungen der Finanzierung der landwirtschaftlichen Sozialversicherung erläutern |
+| b) | Beitrag zur landwirtschaftlichen Unfallversicherung unter Beachtung des jeweiligen Beitragsmaßstabes und des Bundesmittelanteiles feststellen |  |  |
+| c) | Beitrag in der Alterssicherung der Landwirte unter Berücksichtigung der Verteilung der Beitragslast feststellen |  |  |
+| d) | Beitrag zur landwirtschaftlichen Krankenversicherung unter Berücksichtigung des Vergleichsbeitrags feststellen |  |  |
+| e) | Beitrag zur Pflegeversicherung feststellen |  |  |
+| f) | Beitragsentrichtung veranlassen und überwachen sowie Beitreibung von Beitragsrückständen einleiten |  |  |
+| 4 | Leistungen (§ 3 Abs. 2 Buchstabe E Nr. 4) |  |  |
+| 4.1 | Leistungen der landwirtschaftlichen Unfallversicherung (§ 3 Abs. 2 Buchstabe E Nr. 4.1) | a) | Arbeitsunfall und Berufskrankheit feststellen |
+| b) | in Zusammenarbeit mit anderen Beteiligten bei der Verhütung von Arbeitsunfällen, Berufskrankheiten und arbeitsbedingten Gesundheitsgefahren mitwirken |  |  |
+| c) | Ansprüche auf Heilbehandlung, berufsfördernde Leistungen zur Rehabilitation, Leistungen zur sozialen Rehabilitation sowie auf Leistungen bei Pflegebedürftigkeit feststellen |  |  |
+| d) | Geldleistungen während der Heilbehandlung und der beruflichen Rehabilitation bewirken |  |  |
+| e) | Ansprüche auf Betriebs- und Haushaltshilfe und Verletztengeld feststellen |  |  |
+| f) | Renten an Versicherte und Leistungen an Hinterbliebene feststellen |  |  |
+| g) | über Abfindungsmöglichkeiten von Renten informieren |  |  |
+| h) | Ersatzansprüche gegenüber Unternehmern und Unternehmensangehörigen erläutern |  |  |
+| 4.2 | Leistungen in der Alterssicherung der Landwirte (§ 3 Abs. 2 Buchstabe E Nr. 4.2) | a) | Ansprüche auf Leistungen zur medizinischen Rehabilitation sowie sie ergänzende Ansprüche auf Betriebs- und Haushaltshilfe feststellen |
+| b) | Ansprüche auf Renten wegen Alters, Erwerbsunfähigkeit und wegen Todes feststellen und die Zahlung bewirken |  |  |
+| c) | Tatbestände für Änderung, Ruhen, Ende sowie Ausschluß und Minderung von Renten feststellen und die erforderlichen Maßnahmen einleiten |  |  |
+| d) | Ansprüche auf Beitragszuschüsse an versicherungspflichtige Landwirte feststellen |  |  |
+| e) | Ansprüche auf Betriebs- und Haushaltshilfe oder auf sonstige Leistungen zur Aufrechterhaltung des Unternehmens der Landwirtschaft feststellen |  |  |
+| f) | Ansprüche auf Landabgaberente sowie Produktionsaufgaberente feststellen |  |  |
+| g) | Ansprüche auf Ausgleichsgeld feststellen |  |  |
+| 4.3 | Leistungen in der Krankenversicherung der Landwirte und in der landwirtschaftlichen Pflegeversicherung (§ 3 Abs. 2 Buchstabe E Nr. 4.3) | a) | Ansprüche auf Leistungen zur Früherkennung von Krankheiten und auf Krankenbehandlung feststellen |
+| b) | Ansprüche auf Krankengeld für rentenversicherungspflichtige Personen und nicht rentenversicherungspflichtige mitarbeitende Familienangehörige feststellen |  |  |
+| c) | Ansprüche auf Betriebs- und Haushaltshilfe für landwirtschaftliche Unternehmerfeststellen |  |  |
+| d) | Ansprüche auf Leistungen bei Schwangerschaft und Mutterschaft feststellen |  |  |
+| e) | Ansprüche auf Leistungen der Pflegeversicherung feststellen |  |  |
 
-II.
+B. Zeitliche Gliederung
 
-I.
+Erstes Ausbildungsjahr
 
-I.
+(1) In einem Zeitraum von insgesamt zwei bis vier Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A Abschnitt I der Berufsbildpositionen
 
-I.
+1.1 Stellung des Ausbildungsbetriebes im System der sozialen Sicherung,
 
-I.
+1.2 Unternehmensziele und Organisation, Lernziele a und b,
 
-I.
+1.3 Personalwesen, Lernziel c,
 
-I.
+1.4 Selbstverwaltung und Aufsicht,
 
-II.
+1.5 Arbeits- und Dienstrecht, Berufsbildung,
 
-I.
+2.1 Sozialversicherung im System der sozialen Sicherung, Lernziele a bis c,
 
-I.
+zu vermitteln.
 
-I.
+(2) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A Abschnitt I der Berufsbildpositionen
 
-I.
+2.2 Versicherte, Mitglieder,
 
-I.
+2.3 Beiträge für Beschäftigte, Lernziele a bis c,
 
-I.
+in Verbindung mit
 
-I.
+1.2 Unternehmensziele und Organisation, Lernziel c,
 
-I.
+1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
 
-I.
+3 Informationsverarbeitung und Datenschutz,
 
-I.
+4.1 Kommunikation und Kooperation in berufstypischen Situationen,
 
-I.
+6 Anwenden von Lern- und Arbeitstechniken
 
-I.
+zu vermitteln.
 
-II.
+(3) In einem Zeitraum von insgesamt vier bis sechs Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A Abschnitt I der Berufsbildposition
 
-II.
+2.4 Leistungen, Lernziele a bis d,
 
-II.
+in Verbindung mit
 
-II.
+2.1 Sozialversicherung im System der sozialen Sicherung, Lernziel d,
+
+5 Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
+
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
+
+1.2 Unternehmensziele und Organisation, Lernziel c,
+
+1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
+
+3 Informationsverarbeitung und Datenschutz,
+
+4.1 Kommunikation und Kooperation in berufstypischen Situationen,
+
+6 Anwenden von Lern- und Arbeitstechniken
+
+fortzuführen.
+
+Zweites Ausbildungsjahr
+
+(1) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen
+
+II. 1) 1 Versicherungsverhältnisse,
+
+II. 2 Mitgliedschaft,
+
+II. 3 Finanzierung, Lernziel a,
+
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
+
+I. 2) 1.2 Unternehmensziele und Organisation, Lernziel c,
+
+I. 1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
+
+I. 3 Informationsverarbeitung und Datenschutz,
+
+I. 4.1 Kommunikation und Kooperation in berufstypischen Situationen,
+
+I. 5 Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
+
+I. 6 Anwenden von Lern- und Arbeitstechniken
+
+fortzuführen.
+
+(2) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen
+
+I. 2.3 Beiträge für Beschäftigte, Lernziele d und e,
+
+II. 3 Finanzierung, Lernziele b bis f,
+
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
+
+I. 1.2 Unternehmensziele und Organisation, Lernziel c,
+
+I. 1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
+
+I. 3 Informationsverarbeitung und Datenschutz,
+
+I. 4.1 Kommunikation und Kooperation in berufstypischen Situationen,
+
+I. 5 Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
+
+I. 6 Anwenden von Lern- und Arbeitstechniken
+
+fortzuführen.
+
+(3) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildposition
+
+II. 4.1 Leistungen der landwirtschaftlichen Unfallversicherung
+
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
+
+I. 1.2 Unternehmensziele und Organisation, Lernziel c,
+
+I. 1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
+
+I. 3 Informationsverarbeitung und Datenschutz,
+
+I. 4.1 Kommunikation und Kooperation in berufstypischen Situationen, Lernziel a und b,
+
+I. 5 Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
+
+I. 6 Anwenden von Lern- und Arbeitstechniken
+
+fortzuführen.
+
+Drittes Ausbildungsjahr
+
+(1) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen
+
+I. 2.4 Leistungen, Lernziel e,
+
+II. 4.3 Leistungen in der Krankenversicherung der Landwirte und in der landwirtschaftlichen Pflegeversicherung
+
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
+
+I. 1.2 Unternehmensziele und Organisation, Lernziel c,
+
+I. 1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
+
+I. 3 Informationsverarbeitung und Datenschutz,
+
+I. 4.1 Kommunikation und Kooperation in berufstypischen Situationen,
+
+I. 5 Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
+
+I. 6 Anwenden von Lern- und Arbeitstechniken,
+
+II. 1 Versicherungsverhältnisse, Lernziele c bis e,
+
+fortzuführen.
+
+(2) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildposition
+
+II. 4.2 Leistungen in der Alterssicherung der Landwirte
+
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
+
+I. 1.2 Unternehmensziele und Organisation, Lernziel c,
+
+I. 1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
+
+I. 3 Informationsverarbeitung und Datenschutz,
+
+I. 4.1 Kommunikation und Kooperation in berufstypischen Situationen,
+
+I. 5 Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
+
+I. 6 Anwenden von Lern- und Arbeitstechniken,
+
+II. 1 Versicherungsverhältnisse, Lernziele c bis e,
+
+fortzuführen.
+
+(3) In einem Zeitraum von insgesamt drei bis fünf Monaten sind schwerpunktmäßig die Fertigkeiten und Kenntnisse gemäß Teil A der Berufsbildpositionen
+
+I. 1.3 Personalwesen, Lernziele a und b,
+
+I. 2.1 Sozialversicherung im System der sozialen Sicherung, Lernziele e und f,
+
+I. 2.4 Leistungen, Lernziele f und g,
+
+I. 4.2 Umgang mit Konflikten,
+
+I. 5 Verwaltungshandeln und gerichtliche Verfahren, Lernziele c bis e,
+
+zu vermitteln und im Zusammenhang damit die Vermittlung der Fertigkeiten und Kenntnisse der Berufsbildpositionen
+
+I. 1.2 Unternehmensziele und Organisation, Lernziel c,
+
+I. 1.5 Arbeits- und Dienstrecht, Berufsbildung, Lernziele a, b, d und e,
+
+I. 1.6 Sicherheit und Gesundheitsschutz am Arbeitsplatz, Umweltschutz und rationelle Ressourcenverwendung,
+
+I. 3 Informationsverarbeitung und Datenschutz,
+
+I. 4.1 Kommunikation und Kooperation in berufstypischen Situationen,
+
+I. 5 Verwaltungshandeln und gerichtliche Verfahren, Lernziele a und b,
+
+I. 6 Anwenden von Lern- und Arbeitstechniken,
+
+II. 1 Versicherungsverhältnisse,
+
+II. 2 Mitgliedschaft,
+
+II. 3 Finanzierung,
+
+II. 4 Leistungen
+
+fortzuführen.
+
+---------- 1) Abschnitt II. 2) Abschnitt I.

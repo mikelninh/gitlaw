@@ -51,6 +51,8 @@ Auf Grund des § 170 Satz 1 in Verbindung mit Satz 3 des Versicherungsaufsichtsg
 
 2. die Originalbedingungen zum anderen einen versicherungstechnischen Risikotransfer beinhalten.
 
+Ein hinreichender Risikotransfer liegt insbesondere dann nicht vor, wenn der rückversicherte Anteil die Originalbedingungen so verändert, dass ein Verlust des Rückversicherers während der Vertragslaufzeit in keinem Fall eintreten kann, oder wenn der Vorversicherer auf Grund des Rückversicherungsvertrages verpflichtet ist, einen eventuell auftretenden Verlust des Rückversicherers vollständig auszugleichen.
+
 (3) Sind Risiken aus der Lebensversicherung Vertragsgegenstand, liegt ein hinreichender Risikotransfer vor, wenn
 
 1. der Rückversicherer im Rahmen einer realistischen Betrachtung durch eine Übertragung von versicherungstechnischem Risiko und von Zeitpunktrisiko über die Gesamtlaufzeit des Vertrages mit einer Mindestwahrscheinlichkeit einen nicht unerheblichen Verlust erleiden wird,
@@ -58,6 +60,8 @@ Auf Grund des § 170 Satz 1 in Verbindung mit Satz 3 des Versicherungsaufsichtsg
 2. der Rückversicherer vom Vorversicherer Geschäft übernimmt, das nach den im Herkunftsstaat des Vorversicherers geltenden Vorschriften als Versicherungsgeschäft anerkannt ist, und
 
 3. sämtliche Forderungen und Verbindlichkeiten des Vorversicherers und des Rückversicherers sowie alle aus einer Verrechnung herrührenden Salden aus dem Vertrag in einem sachlichen Zusammenhang mit dem Verlauf des zugrunde liegenden Versicherungsgeschäfts stehen.
+
+Das Kriterium des Satzes 1 Nummer 1 ist insbesondere dann erfüllt, wenn der rückversicherte Anteil den Originalbedingungen des Vorversicherers folgt oder diese Originalbedingungen zu Ungunsten des Rückversicherers verändert. Ein sachlicher Zusammenhang im Sinne des Satzes 1 Nummer 3 ist vor allem dann anzunehmen, wenn etwaige Verpflichtungen des Vorversicherers mit dem Risikotransfer nicht nur willkürlich verbunden sind und wenn der Rückversicherer aus dem Vertrag keinen unabdingbaren Rückzahlungsanspruch, sondern nur die Chance auf künftige Risiko-, Zins- und Kostengewinne erhält. Alle Verpflichtungen der Vertragspartner unter dem Vertrag sind unabhängig davon, ob ein solcher sachlicher Zusammenhang besteht, in die Ermittlung des Risikotransfers einzubeziehen; jedoch dürfen Vertragsstrafen für den Fall einer außerordentlichen Beendigung des Vertrages bei dem Risikotransfertest nicht berücksichtigt werden. Abweichend von Satz 1 liegt ein hinreichender Risikotransfer auch vor, wenn eine der in Satz 1 Nummer 2 und 3 genannten Voraussetzungen nicht erfüllt ist und das Unternehmen den hinreichenden Risikotransfer mit Hilfe nachprüfbarer Berechnungen auf der Grundlage geeigneter realistischer Szenarien nachweist und dokumentiert. Absatz 2 Satz 4 gilt für die Risiken aus der Lebensversicherung entsprechend. Zusatzrisiken zur Lebensversicherung im Sinne von § 10 Absatz 4 des Versicherungsaufsichtsgesetzes sind in die Ermittlung des Risikotransfers unter dem Lebensrückversicherungsvertrag einzubeziehen.
 
 (4) Sind Risiken aus der Krankenversicherung, die nach Art der Lebensversicherung betrieben wird, Vertragsgegenstand, ist Absatz 3 entsprechend anzuwenden.
 
@@ -79,6 +83,8 @@ Auf Grund des § 170 Satz 1 in Verbindung mit Satz 3 des Versicherungsaufsichtsg
 
 3. im Rahmen der in Nummer 2 genannten Prüfung ein hinreichender Risikotransfer im Sinne der zugrunde gelegten Rechnungslegungsstandards festgestellt wird.
 
+In diesem Fall gilt der hinreichende Risikotransfer als nachgewiesen.
+
 (4) Für die Berechnung des erwarteten Verlusts und des erwarteten Beitrags sind Rechnungsgrundlagen zu verwenden, die zum Zeitpunkt des Vertragsschlusses angemessenen sind. Für die Barwertberechnung sind zu diesem Zeitpunkt geeignete währungskongruente Zinssätze für risikofreie Kapitalanlagen anzuwenden, die sich an der Laufzeit der zugrunde gelegten Zahlungsströme orientieren müssen.
 
 (5) Sofern sich der erwartete Verlust oder der erwartete Beitrag nicht berechnen lässt, weil keine ausreichenden oder verlässlichen auf Erfahrungsbasis beruhenden Daten zur Verfügung stehen, ist der Risikotransfertest anhand von Schätzungen und auf der Grundlage geeigneter realistischer Szenarien durchzuführen.
@@ -92,6 +98,8 @@ Auf Grund des § 170 Satz 1 in Verbindung mit Satz 3 des Versicherungsaufsichtsg
 1. keine mündlichen Vereinbarungen bestehen, die auf den Vertragsinhalt sowie auf Art oder Umfang des Risikotransfers Einfluss haben können, und
 
 2. alle schriftlichen Vereinbarungen körperlich oder, im Falle einer ausschließlich elektronischen Bestandsverwaltung, datentechnisch mit dem Vertragsdokument verbunden oder diesem als Anlage beigefügt sind oder durch eine ausdrückliche Verweisung im Vertrag kenntlich gemacht sind; für den Fall einer elektronischen Bestandsverwaltung muss vereinbart werden, dass nachträgliche Veränderungen erkennbar sind.
+
+Die Bestimmung hat ferner vorzusehen, dass Nachträge nur schriftlich erfolgen und dass diese körperlich oder, im Falle einer ausschließlich elektronischen Bestandsverwaltung, datentechnisch mit dem Vertragsdokument zu verbinden, diesem Vertragsdokument als Anlage beizufügen oder durch einen Hinweis im Vertrag ausdrücklich zu kennzeichnen sind.
 
 (2) Ist der Finanzrückversicherungsvertrag wirtschaftlich verbunden mit einem anderen Vertrag, der mit dem Vertragspartner oder einem mit dem Vertragspartner in einer engen Verbindung stehenden Unternehmen bereits besteht, so ist in geeigneter Weise auf den anderen Vertrag hinzuweisen. Eine wirtschaftliche Verbindung mit einem anderen Vertrag ist insbesondere dann anzunehmen, wenn der Finanzrückversicherungsvertrag die Wirkungsweise des anderen Vertrages gezielt steuert oder verändert.
 

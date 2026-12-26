@@ -16,15 +16,15 @@ Durch den Verlagsvertrag über ein Werk der Literatur oder der Tonkunst wird der
 
 (2) Dem Verfasser verbleibt jedoch die Befugnis zur Vervielfältigung und Verbreitung:
 
-1.
+1. Für die Übersetzung in eine andere Sprache oder in eine andere Mundart;
 
-2.
+2. für die Wiedergabe einer Erzählung in dramatischer Form oder eines Bühnenwerkes in der Form einer Erzählung;
 
-3.
+3. für die Bearbeitung eines Werkes der Tonkunst, soweit sie nicht bloß ein Auszug oder eine Übertragung in eine andere Tonart oder Stimmlage ist;
 
-4.
+4. für die Benutzung des Werkes zum Zwecke der mechanischen Wiedergabe für das Gehör;
 
-5.
+5. für die Benutzung eines Schriftwerkes oder einer Abbildung zu einer bildlichen Darstellung, welche das Originalwerk seinem Inhalt nach im Wege der Kinematographie oder eines ihr ähnlichen Verfahrens wiedergibt.
 
 (3) Auch ist der Verfasser zur Vervielfältigung und Verbreitung in einer Gesamtausgabe befugt, wenn seit dem Ablaufe des Kalenderjahrs, in welchem das Werk erschienen ist, zwanzig Jahre verstrichen sind.
 

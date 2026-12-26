@@ -58,7 +58,13 @@
 
 1. Eisenbahnverkehrsunternehmen oder internationale Gruppierungen von Eisenbahnverkehrsunternehmen oder
 
-2. andere natürliche oder juristische Personen, insbesondere a)zuständige Behörden im Rahmen der Verordnung (EG) Nr. 1370/2007 des Europäischen Parlaments und des Rates vom 23. Oktober 2007 über öffentliche Personenverkehrsdienste auf Schiene und Straße und zur Aufhebung der Verordnungen (EWG) Nr. 1191/69 und (EWG) Nr. 1107/70 des Rates (ABl. L 315 vom 3.12.2007, S. 1),b)Verlader, Spediteure und Unternehmen des kombinierten Verkehrs, die ein gemeinwirtschaftliches oder einzelwirtschaftliches Interesse am Erwerb von Schienenwegkapazität oder Kapazitäten in Serviceeinrichtungen haben; dazu gehören insbesondere Unternehmen, die Güter durch ein Eisenbahnverkehrsunternehmen befördern lassen wollen, sowiec)die nach § 1 Absatz 2 des Regionalisierungsgesetzes durch Landesrecht bestimmten Stellen. zuständige Behörden im Rahmen der Verordnung (EG) Nr. 1370/2007 des Europäischen Parlaments und des Rates vom 23. Oktober 2007 über öffentliche Personenverkehrsdienste auf Schiene und Straße und zur Aufhebung der Verordnungen (EWG) Nr. 1191/69 und (EWG) Nr. 1107/70 des Rates (ABl. L 315 vom 3.12.2007, S. 1), Verlader, Spediteure und Unternehmen des kombinierten Verkehrs, die ein gemeinwirtschaftliches oder einzelwirtschaftliches Interesse am Erwerb von Schienenwegkapazität oder Kapazitäten in Serviceeinrichtungen haben; dazu gehören insbesondere Unternehmen, die Güter durch ein Eisenbahnverkehrsunternehmen befördern lassen wollen, sowie die nach § 1 Absatz 2 des Regionalisierungsgesetzes durch Landesrecht bestimmten Stellen.
+2. andere natürliche oder juristische Personen, insbesondere
+
+a) zuständige Behörden im Rahmen der Verordnung (EG) Nr. 1370/2007 des Europäischen Parlaments und des Rates vom 23. Oktober 2007 über öffentliche Personenverkehrsdienste auf Schiene und Straße und zur Aufhebung der Verordnungen (EWG) Nr. 1191/69 und (EWG) Nr. 1107/70 des Rates (ABl. L 315 vom 3.12.2007, S. 1),
+
+b) Verlader, Spediteure und Unternehmen des kombinierten Verkehrs, die ein gemeinwirtschaftliches oder einzelwirtschaftliches Interesse am Erwerb von Schienenwegkapazität oder Kapazitäten in Serviceeinrichtungen haben; dazu gehören insbesondere Unternehmen, die Güter durch ein Eisenbahnverkehrsunternehmen befördern lassen wollen, sowie
+
+c) die nach § 1 Absatz 2 des Regionalisierungsgesetzes durch Landesrecht bestimmten Stellen.
 
 (13) Ein überlasteter Schienenweg ist ein Schienenwegabschnitt, auf dem der Nachfrage nach Zugtrassen auch nach Koordinierung der verschiedenen Anträge auf Zuweisung von Zugtrassen während bestimmter Zeitabschnitte nicht in angemessenem Umfang entsprochen werden kann.
 
@@ -110,6 +116,8 @@
 
 3. mindestens ein Eisenbahnverkehrsunternehmen, das Schienenverkehrsdienste auf dem Netz des Betreibers von Eisenbahnanlagen durchführt, von diesem kontrolliert wird.
 
+Ein vertikal integriertes Unternehmen ist auch ein Unternehmen, das aus voneinander getrennten Bereichen besteht, die keine eigene Rechtspersönlichkeit haben und bei denen ein Bereich den Betrieb von Eisenbahnanlagen und mindestens ein anderer Bereich die Durchführung von Verkehrsdiensten umfasst. Kein vertikal integriertes Unternehmen liegt vor, wenn ein Betreiber von Eisenbahnanlagen und ein Eisenbahnverkehrsunternehmen, die voneinander unabhängig sind, unmittelbar durch den Bund oder mindestens ein Land ohne zwischengeschaltete Stelle kontrolliert werden.
+
 (26) Personenbahnsteige sind der am Schienenweg gelegene Bereich für den Ein- und Ausstieg von Fahrgästen einschließlich aller Aufbauten und Einrichtungen, die nicht gesetzlich dem Betrieb des Personenbahnhofs zugewiesen sind.
 
 (27) Laderampen sind an Schienenwegen liegende ortsfeste bauliche Anlagen, die die Be- und Entladung von Güterwagen erleichtern, indem sie der Überwindung des Höhenunterschieds zwischen dem Güterwagen und der Umgebung dienen.
@@ -134,7 +142,33 @@
 
 1. die §§ 8 bis 9 für Betreiber der Schienenwege von nicht regelspurigen Eisenbahnen,
 
-2. die §§ 8 bis 9 für Betreiber der Schienenwege von regelspurigen Eisenbahnen oder von S-Bahnen ohne besondere Bahnstromsysteme, soweit die Betreiber der Schienenwege a)eigenständige örtliche und regionale Schienennetze für Personenverkehrsdienste betreiben,b)nur für die Durchführung von Schienenpersonenverkehrsdiensten im Stadt- oder Vorortverkehr bestimmte Netze betreiben oderc)regionale Schienennetze, die ausschließlich für regionale Güterverkehrsdienste genutzt werden, bis zu dem Zeitpunkt, zu dem von einem anderen Antragsteller die Zuweisung von Fahrwegkapazität auf dem betreffenden Netz beantragt wird, betreiben; eigenständige örtliche und regionale Schienennetze für Personenverkehrsdienste betreiben, nur für die Durchführung von Schienenpersonenverkehrsdiensten im Stadt- oder Vorortverkehr bestimmte Netze betreiben oder regionale Schienennetze, die ausschließlich für regionale Güterverkehrsdienste genutzt werden, bis zu dem Zeitpunkt, zu dem von einem anderen Antragsteller die Zuweisung von Fahrwegkapazität auf dem betreffenden Netz beantragt wird, betreiben;
+2. die §§ 8 bis 9 für Betreiber der Schienenwege von regelspurigen Eisenbahnen oder von S-Bahnen ohne besondere Bahnstromsysteme, soweit die Betreiber der Schienenwege
+
+a) eigenständige örtliche und regionale Schienennetze für Personenverkehrsdienste betreiben,
+
+b) nur für die Durchführung von Schienenpersonenverkehrsdiensten im Stadt- oder Vorortverkehr bestimmte Netze betreiben oder
+
+c) regionale Schienennetze, die ausschließlich für regionale Güterverkehrsdienste genutzt werden, bis zu dem Zeitpunkt, zu dem von einem anderen Antragsteller die Zuweisung von Fahrwegkapazität auf dem betreffenden Netz beantragt wird, betreiben;
+
+im Fall des Buchstabens c gilt dies auch, wenn die Strecke in begrenztem Umfang auch für Personenverkehrsdienste genutzt wird,
+
+3. die §§ 8 bis 9 für Betreiber von örtlichen Schienennetzen mit schwachem Verkehrsaufkommen, die für den Güterverkehr zwischen einer Hauptstrecke und dem Abfahrtsort oder dem Bestimmungsort der Verbringung entlang dieser Strecken genutzt werden, sofern diese Strecken von anderen Stellen als dem Hauptinfrastrukturbetreiber betrieben werden und
+
+a) diese Strecken von einem einzigen Eisenbahnverkehrsunternehmen für Güterverkehrsdienste genutzt werden oder
+
+b) die wesentlichen Funktionen bezüglich dieser Strecken von einer nicht von einem Eisenbahnverkehrsunternehmen kontrollierten Stelle wahrgenommen werden;
+
+dies gilt auch, wenn die Strecke in begrenztem Umfang auch für Personenverkehrsdienste genutzt wird,
+
+4. die §§ 8 bis 8d für Betreiber von regionalen Schienennetzen mit schwachem Verkehrsaufkommen, die von einer anderen Stelle als dem Hauptinfrastrukturbetreiber betrieben und für den Betrieb regionaler Personenverkehrsdienste genutzt werden, die von einem einzigen, nichtbundeseigenen Eisenbahnverkehrsunternehmen durchgeführt werden, jedoch nur
+
+a) bis zu dem Zeitpunkt, zu dem Kapazität für Personenverkehrsdienste auf diesem Schienennetz beantragt wird, und
+
+b) sofern das Unternehmen unabhängig von Eisenbahnverkehrsunternehmen ist, die Güterverkehrsdienste durchführen;
+
+dies gilt auch, wenn die Strecke in begrenztem Umfang auch für Güterverkehrsdienste genutzt wird,
+
+5. § 12 für Betreiber von Serviceeinrichtungen, soweit die Serviceeinrichtungen an nicht regelspurigen Schienenwegen liegen.
 
 (4) Die Regulierungsbehörde soll auf Antrag Eisenbahnen ganz oder teilweise von der Anwendung der §§ 5, 6, 7 Absatz 1, 2 und 4 Satz 1 sowie der §§ 8 bis 8d und 12 befreien, wenn eine Beeinträchtigung des Wettbewerbs nicht zu erwarten ist. Eine Beeinträchtigung ist insbesondere nicht zu erwarten, wenn ihre Schienenwege nach Streckenlänge und Betriebsleistung oder ihre Verkehrsleistung von geringer Bedeutung sind.
 
@@ -156,7 +190,19 @@
 
 1. für Betreiber der Schienenwege von nicht regelspurigen Eisenbahnen das Kapitel 3,
 
-2. für Betreiber der Schienenwege von regelspurigen Eisenbahnen oder von S-Bahnen ohne besondere Bahnstromsysteme die §§ 18 und 23 Absatz 2, §§ 24 bis 30, 31 Absatz 2, § 34 Absatz 3 und 4, §§ 35 bis 38, 39 Absatz 2 bis 5, §§ 45, 49 bis 55 und 58 bis 60, soweit die Betreiber der Schienenwege a)eigenständige örtliche und regionale Schienennetze für Personenverkehrsdienste betreiben,b)nur für die Durchführung von Schienenpersonenverkehrsdiensten im Stadt- oder Vorortverkehr bestimmte Netze betreiben oderc)regionale Schienennetze betreiben, die ausschließlich für regionale Güterverkehrsdienste genutzt werden, bis zu dem Zeitpunkt, zu dem von einem anderen Antragsteller die Zuweisung von Fahrwegkapazität auf dem betreffenden Netz beantragt wird; eigenständige örtliche und regionale Schienennetze für Personenverkehrsdienste betreiben, nur für die Durchführung von Schienenpersonenverkehrsdiensten im Stadt- oder Vorortverkehr bestimmte Netze betreiben oder regionale Schienennetze betreiben, die ausschließlich für regionale Güterverkehrsdienste genutzt werden, bis zu dem Zeitpunkt, zu dem von einem anderen Antragsteller die Zuweisung von Fahrwegkapazität auf dem betreffenden Netz beantragt wird;
+2. für Betreiber der Schienenwege von regelspurigen Eisenbahnen oder von S-Bahnen ohne besondere Bahnstromsysteme die §§ 18 und 23 Absatz 2, §§ 24 bis 30, 31 Absatz 2, § 34 Absatz 3 und 4, §§ 35 bis 38, 39 Absatz 2 bis 5, §§ 45, 49 bis 55 und 58 bis 60, soweit die Betreiber der Schienenwege
+
+a) eigenständige örtliche und regionale Schienennetze für Personenverkehrsdienste betreiben,
+
+b) nur für die Durchführung von Schienenpersonenverkehrsdiensten im Stadt- oder Vorortverkehr bestimmte Netze betreiben oder
+
+c) regionale Schienennetze betreiben, die ausschließlich für regionale Güterverkehrsdienste genutzt werden, bis zu dem Zeitpunkt, zu dem von einem anderen Antragsteller die Zuweisung von Fahrwegkapazität auf dem betreffenden Netz beantragt wird;
+
+im Fall des Buchstabens c gilt dies auch, wenn die Strecke in begrenztem Umfang auch für Personenverkehrsdienste genutzt wird,
+
+3. für Betreiber der Schienenwege, die ein Schienennetz von höchstens 1 000 Kilometern Länge betreiben, die §§ 24 bis 30.
+
+Für Satz 1 Nummer 2 gilt § 2 Absatz 7 bis 9 entsprechend.
 
 (2) Die Regulierungsbehörde soll Betreiber von Eisenbahnanlagen, die ausschließlich von Betreibern kulturhistorischer Eisenbahnen im Rahmen ihrer Zweckbestimmung genutzt werden, auf Antrag von den Pflichten dieses Gesetzes mit Ausnahme des § 17 Absatz 2 Nummer 1 befreien, wenn die Eisenbahnanlage ohne strategische Bedeutung für das Funktionieren des Schienenverkehrsmarktes ist.
 
@@ -180,9 +226,13 @@
 
 3. die Anwendung dieser Vorschriften das Funktionieren des Marktes für Serviceeinrichtungen beeinträchtigen könnte.
 
+Satz 1 ist nicht anzuwenden, soweit ein auf Grund des Artikels 13 Absatz 9 der Richtlinie 2012/34/EU des Europäischen Parlaments und des Rates vom 21. November 2012 zur Schaffung eines einheitlichen europäischen Eisenbahnraums (ABl. L 343 vom 14.12.2012, S. 32; L 67 vom 12.3.2015, S. 32), die zuletzt durch den Delegierten Beschluss (EU) 2017/2075 (ABl. L 295 vom 14.11.2017, S. 69) geändert worden ist, erlassener Durchführungsrechtsakt eine inhaltsgleiche oder eine entgegenstehende Regelung trifft.
+
 (3) Die Regulierungsbehörde soll Betreiber einer Serviceeinrichtung, die ausschließlich von Betreibern kulturhistorischer Eisenbahnen für eigene Zwecke genutzt wird, auf Antrag von den Pflichten dieses Gesetzes mit Ausnahme des § 17 Absatz 2 Nummer 1 befreien, wenn die Serviceeinrichtung oder Leistung ohne strategische Bedeutung für das Funktionieren des Schienenverkehrsmarktes ist.
 
 (4) Werden die Kriterien für die Gewährung einer Ausnahme nicht länger erfüllt, ist die Entscheidung zu widerrufen.
+
+> §§ 2a bis 2c: Eingef. durch Art. 1 Nr. 5 G v. 9.6.2021 I 1737 mWv 18.6.2021, bzgl. § 2c mWv dem Tag, an dem dem Bundesministerium für Verkehr und digitale Infrastruktur die Entscheidung der Europäischen Kommission nach Artikel 2 Absatz 4 Satz 3 der Richtlinie 2012/34/EU des Europäischen Parlaments und des Rates vom 21. November 2012 zur Schaffung eines einheitlichen europäischen Eisenbahnraums (ABl. L 343 vom 14.12.2012, S. 32; L 67 vom 12.3.2015, S. 32), die zuletzt durch den Delegierten Beschluss (EU) 2017/2075 (ABl. L 295 vom 14.11.2017, S. 69) geändert worden ist, zugeht
 
 ### § 3 — Ziele der Regulierung
 
@@ -254,6 +304,8 @@ Die Eisenbahnverkehrsunternehmen müssen nach den betriebswirtschaftlichen Grund
 
 2. Bonuszahlungen, die im Wesentlichen mit der finanziellen Leistungsfähigkeit einzelner Eisenbahnverkehrsunternehmen verknüpft sind.
 
+Ihnen können jedoch Anreize geboten werden, die im Zusammenhang mit der Gesamtleistung des Eisenbahnsystems zu sehen sind. Die Gesamtleistung des Eisenbahnsystems umfasst die Gesamtleistung aller Eisenbahnverkehrsunternehmen.
+
 (5) Verfügen verschiedene Einheiten in einem vertikal integrierten Unternehmen über gemeinsame Informationssysteme, so muss der Zugang zu sensiblen Informationen betreffend wesentliche Funktionen auf befugtes Personal des Betreibers von Eisenbahnanlagen beschränkt werden. Sensible Informationen dürfen nicht an andere Einheiten in einem vertikal integrierten Unternehmen weitergegeben werden.
 
 (6) Vertikal integrierte Unternehmen müssen sicherstellen, dass andere rechtliche Einheiten innerhalb dieser Unternehmen keinen entscheidenden Einfluss auf Ernennungen und Entlassungen von Personen ausüben, die Entscheidungen über die wesentlichen Funktionen zu treffen haben.
@@ -310,6 +362,8 @@ Die Eisenbahnverkehrsunternehmen müssen nach den betriebswirtschaftlichen Grund
 
 2. nach Preisen, die die Produktionskosten widerspiegeln, zuzüglich einer angemessenen Gewinnspanne
 
+bezahlt.
+
 (7) Verbindlichkeiten des Betreibers von Eisenbahnanlagen werden eindeutig getrennt von Verbindlichkeiten anderer rechtlicher Einheiten vertikal integrierter Unternehmen ausgewiesen. Derartige Verbindlichkeiten werden gesondert bedient. Zulässig ist jedoch, dass die abschließende Begleichung der Verbindlichkeiten über ein Unternehmen, das Teil eines vertikal integrierten Unternehmens ist und das sowohl ein Eisenbahnverkehrsunternehmen als auch einen Betreiber von Eisenbahnanlagen kontrolliert, oder über eine andere Einheit des Unternehmens erfolgt.
 
 (8) Die Konten des Betreibers von Eisenbahnanlagen und der übrigen rechtlichen Einheiten eines vertikal integrierten Unternehmens werden so geführt, dass die Einhaltung dieses Paragrafen sichergestellt ist und eine getrennte Rechnungsführung sowie transparente Finanzkreisläufe innerhalb des Unternehmens ermöglicht werden.
@@ -335,6 +389,8 @@ Der Hauptinfrastrukturbetreiber arbeitet mit den Hauptinfrastrukturbetreibern de
 6. die Befassung mit grenzüberschreitenden Engpässen und
 
 7. die Erörterung der Anwendung der Zusammenarbeit im Rahmen der §§ 41 und 47.
+
+Für die Zwecke der Nummer 4 legt das Netzwerk gemeinsame Grundsätze und Verfahren für die Überwachung und den Vergleich der Leistung in einheitlicher Weise fest. Die Koordinierung nach Maßgabe dieses Absatzes berührt weder das Recht der Zugangsberechtigten, die Regulierungsbehörde zu befassen, noch die Befugnisse der Regulierungsbehörde gemäß den §§ 66 bis 74.
 
 ### § 9 — Geschäftsplan des Betreibers von Eisenbahnanlagen
 
@@ -380,6 +436,8 @@ Der Hauptinfrastrukturbetreiber arbeitet mit den Hauptinfrastrukturbetreibern de
 
 2. für Schienenwege, Personenbahnsteige und Laderampen jeweils getrennt ermittelt.
 
+Für Betreiber, die gemäß Satz 1 Nummer 2 die Entgelte für Personenbahnsteige und Laderampen jeweils getrennt von anderen Eisenbahnanlagen ermitteln, gelten, soweit dieses Gesetz nichts anderes bestimmt, die Anforderungen des § 32; die §§ 31a und 33 sind nicht anwendbar.
+
 (5) Die Betreiber der Personenbahnsteige beschreiben in den Nutzungsbedingungen die für den Personenverkehr erbrachten Leistungen verbindlich mindestens hinsichtlich der zugesicherten Ausstattung, Qualität und zeitlichen Verfügbarkeit.
 
 ### § 11 — Zugang zu Leistungen
@@ -422,6 +480,8 @@ Der Hauptinfrastrukturbetreiber arbeitet mit den Hauptinfrastrukturbetreibern de
 
 2. ein Betreiber von Eisenbahnanlagen
 
+Zusatzleistungen nach Anlage 2 Nummer 3, so muss er diese zu angemessenen, nichtdiskriminierenden und transparenten Bedingungen für alle Zugangsberechtigten erbringen, die dies beantragen. Diese Pflicht gilt nur für diejenigen Betriebsstandorte, an denen solche Leistungen angeboten werden.
+
 (2) Ein Zugangsberechtigter kann den Betreiber von Eisenbahnanlagen oder den Betreiber einer Serviceeinrichtung um Nebenleistungen nach Anlage 2 Nummer 4 ersuchen. Der Betreiber von Eisenbahnanlagen oder der Betreiber einer Serviceeinrichtung ist zur Erbringung dieser Leistungen nicht verpflichtet. Beschließt der Betreiber von Eisenbahnanlagen oder der Betreiber einer Serviceeinrichtung, anderen Zugangsberechtigten solche Leistungen anzubieten, so muss er diese zu angemessenen, nichtdiskriminierenden und transparenten Bedingungen für alle Zugangsberechtigten erbringen, die dies beantragen. Diese Pflicht gilt nur für diejenigen Betriebsstandorte, an denen solche Leistungen angeboten werden.
 
 (3) § 13 Absatz 1 gilt entsprechend.
@@ -450,7 +510,27 @@ Die §§ 13, 14 und 15 sind insoweit nicht anzuwenden, als ein auf Grund des Art
 
 1. die Nutzung der Schienennetze und Serviceeinrichtungen,
 
-2. die Entwicklung der Rahmenbedingungen im Eisenbahnsektor, insbesondere in Bezug auf a)die Wegeentgelte und Entgelte für Serviceeinrichtungen und Nebenleistungen,b)die Kapazitätszuweisung,c)getätigte Investitionen in die Eisenbahnanlagen,d)die Entwicklungen bei Preisen und Qualität der Schienenverkehrsdienste,e)die Schienenverkehrsdienste im Rahmen öffentlicher Dienstleistungsaufträge,f)die Erteilung von Genehmigungen,g)den Grad der Marktöffnung,h)die Entwicklung der Beschäftigungsbedingungen und der betreffenden sozialen Bedingungen im Eisenbahnsektor sowiei)den Markt für Hochgeschwindigkeits-Personenverkehrsdienste,j)die Entwicklung auf den Märkten für Serviceeinrichtungen und deren Leistungen, die Wegeentgelte und Entgelte für Serviceeinrichtungen und Nebenleistungen, die Kapazitätszuweisung, getätigte Investitionen in die Eisenbahnanlagen, die Entwicklungen bei Preisen und Qualität der Schienenverkehrsdienste, die Schienenverkehrsdienste im Rahmen öffentlicher Dienstleistungsaufträge, die Erteilung von Genehmigungen, den Grad der Marktöffnung, die Entwicklung der Beschäftigungsbedingungen und der betreffenden sozialen Bedingungen im Eisenbahnsektor sowie den Markt für Hochgeschwindigkeits-Personenverkehrsdienste, die Entwicklung auf den Märkten für Serviceeinrichtungen und deren Leistungen,
+2. die Entwicklung der Rahmenbedingungen im Eisenbahnsektor, insbesondere in Bezug auf
+
+a) die Wegeentgelte und Entgelte für Serviceeinrichtungen und Nebenleistungen,
+
+b) die Kapazitätszuweisung,
+
+c) getätigte Investitionen in die Eisenbahnanlagen,
+
+d) die Entwicklungen bei Preisen und Qualität der Schienenverkehrsdienste,
+
+e) die Schienenverkehrsdienste im Rahmen öffentlicher Dienstleistungsaufträge,
+
+f) die Erteilung von Genehmigungen,
+
+g) den Grad der Marktöffnung,
+
+h) die Entwicklung der Beschäftigungsbedingungen und der betreffenden sozialen Bedingungen im Eisenbahnsektor sowie
+
+i) den Markt für Hochgeschwindigkeits-Personenverkehrsdienste,
+
+j) die Entwicklung auf den Märkten für Serviceeinrichtungen und deren Leistungen,
 
 3. Pilotprojekte nach § 52a; die Regulierungsbehörde schlägt der Bundesregierung aufgrund der Erfahrungen mit diesen Pilotprojekten gegebenenfalls Anpassungen des Rechtsrahmens vor, um neue Fahrplankonzepte dauerhaft zu ermöglichen.
 
@@ -574,6 +654,8 @@ Ein Eisenbahnverkehrsunternehmen kann zur Erfüllung seiner Verpflichtungen aus 
 
 3. rechtswidrige Zerstörungen durch Dritte in erheblichem Umfang
 
+entstehen. Besondere Mehrbelastungen liegen insbesondere dann vor, wenn die Kosten für eine Maßnahme unvorhersehbar und in hohem Umfang über die kalkulierten Kosten der Maßnahme hinausgehen.
+
 (2) Erhält der Betreiber der Schienenwege Zuwendungen zur Finanzierung der im Mindestzugangspaket zu berücksichtigenden Vermögensgegenstände des Anlagevermögens, kann die Regulierungsbehörde vom Betreiber der Schienenwege jederzeit eine Darlegung verlangen, dass die erhaltenen Zuwendungen bei der Ermittlung der Anschaffungs- und Herstellkosten des Anlagevermögens und entsprechend bei der Ermittlung der im Ausgangsniveau der Gesamtkosten zu berücksichtigenden Abschreibungen in Abzug gebracht werden. Im Falle der Gewährung von Zuwendungen, die in keinem unmittelbaren Zusammenhang mit investiven Maßnahmen stehen, ist entsprechend in Bezug auf zuwendungsgedeckte Kosten zu verfahren.
 
 ### § 28 — Inflationsfaktor, Produktivitätsfaktor
@@ -640,6 +722,8 @@ Die Anerkennung einer Vereinbarung als qualifizierte Regulierungsvereinbarung mu
 
 2. Entgelte der Betreiber von Personenbahnhöfen.
 
+Die jeweilige Genehmigung ist zu erteilen, wenn die Anforderungen des § 32 erfüllt sind. Für Betreiber der Schienenwege der Eisenbahnen des Bundes und für Personenbahnhöfe der Eisenbahnen des Bundes gilt abweichend von Satz 2 für Personenverkehrsdienste nach § 36 Absatz 2 Satz 2 Nummer 2 der § 37, soweit nicht § 37 Absatz 3 Abweichendes regelt.
+
 (2) Andere als die genehmigten Entgelte dürfen nicht vereinbart werden. Ist in einem Vertrag eine Entgeltvereinbarung wegen Verstoßes gegen Satz 1 unwirksam, gilt das jeweils genehmigte Entgelt als vereinbart. Das genehmigte Entgelt gilt als billiges Entgelt im Sinne des § 315 des Bürgerlichen Gesetzbuches.
 
 ### § 34 — Entgeltgrundsätze
@@ -672,6 +756,8 @@ Die Anerkennung einer Vereinbarung als qualifizierte Regulierungsvereinbarung mu
 
 2. der Vertragspartner im letzten Geschäftsjahr vor der Klageerhebung, für das ein Jahresabschluss vorliegt, einen Jahresumsatz von mehr als 500 Millionen Euro erzielt hat.
 
+Gehört der Vertragspartner zu einem vertikal integrierten Unternehmen, ist dessen Umsatz zu berücksichtigen.
+
 (8) In dem Verfahren nach Absatz 6 in Verbindung mit § 123 der Verwaltungsgerichtsordnung kann das Gericht durch Beschluss anordnen, dass nur solche Personen beigeladen werden, die dies innerhalb einer bestimmten Frist beantragen. Der Beschluss ist unanfechtbar. Er ist im elektronischen Bundesanzeiger bekannt zu machen und auf der Internetseite der Bundesnetzagentur zu veröffentlichen. Die Bekanntmachung kann zusätzlich in einem von dem Gericht für Bekanntmachungen bestimmten Informations- und Kommunikationssystem erfolgen. Die Frist gemäß Satz 1 muss mindestens einen Monat ab der Bekanntmachung im elektronischen Bundesanzeiger betragen. In der Veröffentlichung auf der Internetseite der Bundesnetzagentur ist mitzuteilen, an welchem Tag die Frist abläuft. Für die Wiedereinsetzung in den vorigen Stand bei Versäumung der Frist gilt § 60 der Verwaltungsgerichtsordnung entsprechend. Das Gericht soll Personen, die von der Entscheidung erkennbar in besonderem Maße betroffen werden, auch ohne Antrag beiladen.
 
 ### § 36 — Ausgestaltung der Entgelte
@@ -685,6 +771,8 @@ Die Anerkennung einer Vereinbarung als qualifizierte Regulierungsvereinbarung mu
 2. Schienenpersonennahverkehrsdienste und sonstige Personenverkehrsdienste im Rahmen eines öffentlichen Dienstleistungsauftrags und
 
 3. Schienenpersonenfernverkehrsdienste.
+
+Die erhobenen Entgelte dürfen nicht die Nutzung der Schienenwege durch Verkehrsdienste oder Marktsegmente ausschließen, die mindestens die Kosten, die unmittelbar auf Grund des Zugbetriebs anfallen, sowie eine Rendite, die der Markt tragen kann, erbringen können. Aufschläge müssen so gewählt werden, dass die Verkehrsdienste Güterverkehrsdienst und Personenverkehrsdienst die dem Betreiber der Schienenwege insgesamt entstehenden Kosten decken.
 
 (3) Ein Betreiber der Schienenwege kann die Verkehrsdienste in Marktsegmente je nach Art der transportierten Güter oder der Personenbeförderung weiter untergliedern. Marktsegmente, in denen Eisenbahnverkehrsunternehmen gegenwärtig nicht tätig sind, in denen sie aber während der Laufzeit der Entgeltregelung Leistungen erbringen könnten, werden ebenfalls festgelegt. Der Betreiber der Schienenwege nimmt in die Entgeltregelung für diese Marktsegmente keine Aufschläge auf. Die Liste der Marktsegmente wird in den Schienennetz-Nutzungsbedingungen veröffentlicht und mindestens alle fünf Jahre überprüft. Die Regulierungsbehörde überwacht diese Liste nach Maßgabe des § 67.
 
@@ -707,6 +795,8 @@ Die Anerkennung einer Vereinbarung als qualifizierte Regulierungsvereinbarung mu
 1. die Mengen- und Erlösentwicklungen untersuchen oder
 
 2. untersuchen, ob die Eisenbahninfrastrukturunternehmen des Bundes für Verkehrsdienste nach § 36 Absatz 2 Satz 2 Nummer 2 in Verbindung mit den Absätzen 1 bis 3a dieser Vorschrift die Aufschläge nach § 36 Absatz 2 Satz 4 so wählen können, dass die Kosten, die den Betreibern von Eisenbahnanlagen für diese Verkehrsdienste entstehen, gedeckt werden können.
+
+Sie überprüft auch, ob die Stationspreise der Eisenbahninfrastrukturunternehmen des Bundes für Halte von Verkehrsdiensten nach § 36 Absatz 2 Satz 2 Nummer 2, die sich aus den Absätzen 1 bis 3a ergeben, die diesen Halten nach § 32 zuzuordnenden Kosten decken oder ob in Summe höhere Entgelte eingenommen werden, als zur Deckung dieser Kosten erforderlich sind.
 
 (5) Die Regulierungsbehörde hat auf Grundlage der Erkenntnisse nach Absatz 4 einen Berichtsentwurf zu erstellen. Dieser stellt die finanzielle Situation der Betreiber der Eisenbahnanlagen im Hinblick auf die Kostendeckung in den einzelnen Verkehrsdiensten nach § 36 Absatz 2 Satz 2 Nummer 2, auch im Verhältnis zu den Verkehrsdiensten nach § 36 Absatz 2 Satz 2 Nummer 3 dar. Der Berichtsentwurf hat auch die finanzielle Situation im Hinblick auf die Kostendeckung für Stationshalte des Schienenpersonennahverkehrs darzustellen. Die Eisenbahninfrastrukturunternehmen des Bundes erhalten Gelegenheit, innerhalb einer von der Regulierungsbehörde zu setzenden angemessenen Frist zu dem Berichtsentwurf Stellung zu nehmen.
 
@@ -775,6 +865,8 @@ Die Anerkennung einer Vereinbarung als qualifizierte Regulierungsvereinbarung mu
 (4) Wird das Recht auf Nutzung einer Serviceeinrichtung aus einer Vereinbarung nach § 20 Absatz 1 und 3 innerhalb eines Monats nach Beginn einer Netzfahrplanperiode oder nach dem vereinbarten Benutzungsbeginn ganz oder teilweise aus Gründen nicht wahrgenommen, die der Zugangsberechtigte zu vertreten hat, kann der Betreiber der Serviceeinrichtung insoweit die Vereinbarung mit sofortiger Wirkung kündigen. Ist die Kündigung noch nicht erfolgt und stellt ein dritter Zugangsberechtigter einen Antrag auf die Nutzung dieser Serviceeinrichtung, ist das Angebot diesem Dritten gegenüber unter der aufschiebenden Bedingung der Kündigung zu machen. Hat der Dritte das Angebot nach Satz 2 angenommen, muss der Betreiber der Serviceeinrichtung die in Satz 1 genannte Vereinbarung insoweit kündigen. Der Zugangsberechtigte, dem nach Satz 3 gekündigt wurde, bleibt zum Ersatz des durch die Beendigung des Vertrags entstehenden Schadens verpflichtet; er hat insbesondere dem Betreiber der Serviceeinrichtung das entgangene Entgelt für die Nutzung der Serviceeinrichtung zu zahlen.
 
 ### § 44 — Zuweisung von Zugtrassen und Schienenwegkapazität
+
+(1) Ein Betreiber der Schienenwege hat die Zuweisung von Zugtrassen einschließlich des Verfahrens angemessen, nichtdiskriminierend und transparent durchzuführen. Für den Fall, dass die Schienenwegkapazität durch Baumaßnahmen vorübergehend nur eingeschränkt zur Verfügung steht, kann der Betreiber der Schienenwege ein besonderes Zuweisungsverfahren von Schienenwegkapazität im Netzfahrplan anwenden. Das besondere Zuweisungsverfahren ist in den Schienennetz-Nutzungsbedingungen festzulegen. Es muss Kriterien für die Bewertung der Umleitungsfähigkeit der Verkehrsarten beinhalten und eine Veröffentlichung der beabsichtigten sowie der endgültigen Verteilung der eingeschränkten Schienenwegkapazität auf die einzelnen Verkehrsarten durch den Betreiber der Schienenwege vorsehen. Vor einer Festlegung der Verteilung der eingeschränkten Schienenwegkapazität auf die einzelnen Verkehrsarten in den Schienennetz-Nutzungsbedingungen hat eine Konsultation der Zugangsberechtigten stattzufinden. Die als Ergebnis der Konsultation beabsichtigte Verteilung der Schienenwegkapazität wird für Trassenanmeldungen zum Netzfahrplan verbindlich, wenn sie die Regulierungsbehörde nicht nach § 73 Absatz 1 Nummer 6 abgelehnt und der Betreiber der Schienenwege die endgültige Festlegung der Verteilung der Kapazität auf die Verkehrsarten veröffentlicht hat.
 
 (2) Der Betreiber der Schienenwege hat allen Anträgen auf Zuweisung von Zugtrassen stattzugeben, soweit die Zugtrassen zur Verfügung stehen.
 
@@ -902,11 +994,15 @@ Die Anerkennung einer Vereinbarung als qualifizierte Regulierungsvereinbarung mu
 
 4. vollständige Angaben zu den bei der Zuweisung von Schienenwegkapazität verwendeten Kriterien.
 
+Diese Informationen werden nach Maßgabe des § 4 bereitgestellt, ohne dass die Identität anderer Zugangsberechtigter offengelegt wird, es sei denn, die Zugangsberechtigten haben einer Offenlegung zugestimmt.
+
 (6) Die Grundsätze des Koordinierungsverfahrens sind in die Schienennetz-Nutzungsbedingungen aufzunehmen. Sie tragen insbesondere
 
 1. der Schwierigkeit, grenzüberschreitende Zugtrassen zu vereinbaren, und
 
 2. den Auswirkungen etwaiger Änderungen auf andere Betreiber der Schienenwege
+
+Rechnung.
 
 (7) Unbeschadet der bestehenden Rechtsbehelfe und des § 66 hat jeder Betreiber der Schienenwege für Streitfälle in Bezug auf die Zuweisung von Schienenwegkapazität ein Verfahren vorzusehen, das geeignet ist, Streitigkeiten rasch beilegen zu können. Danach soll der Betreiber der Schienenwege vorbehaltlich der sich aus § 49 ergebenden Rechte der Zugangsberechtigten und vorbehaltlich der Bestimmungen der §§ 55 und 57 nach Maßgabe folgender Reihenfolge entscheiden:
 
@@ -916,11 +1012,15 @@ Die Anerkennung einer Vereinbarung als qualifizierte Regulierungsvereinbarung mu
 
 3. Zugtrassen für den Güterverkehr.
 
+Abweichungen von dieser Reihenfolge sind insbesondere aus Gründen der sicheren Durchführung von Zugfahrten möglich. Bei seiner Entscheidung hat der Betreiber der Schienenwege die Auswirkungen auf andere Betreiber der Schienenwege angemessen zu berücksichtigen.
+
 (8) Bei einer Entscheidung zwischen gleichrangigen Verkehren im Sinne des Absatzes 7 Satz 2 hat der Betreiber der Schienenwege die Entgelte für die streitigen Zugtrassen gegenüberzustellen und
 
 1. bei einem Konflikt zwischen zwei Zugtrassen der Zugtrasse den Vorrang einzuräumen, bei der das höchste Regelentgelt zu erzielen ist,
 
 2. bei einem Konflikt zwischen mehr als zwei Zugtrassen den Zugtrassen den Vorrang einzuräumen, bei denen in der Summe das höchste Regelentgelt zu erzielen ist.
+
+Ist zwischen vertaktetem Schienenpersonennahverkehr und anderem Verkehr nach Absatz 7 zu entscheiden, kann der Betreiber der Schienenwege abweichend von Satz 1 dem vertakteten Schienenpersonennahverkehr den Vorrang einräumen. Ist eine Entscheidung auf dieser Grundlage nicht möglich, muss der Betreiber der Schienenwege die Zugangsberechtigten auffordern, innerhalb von fünf Arbeitstagen ein Entgelt anzubieten, das über dem Entgelt liegt, das auf der Grundlage der Schienennetz-Nutzungsbedingungen zu zahlen wäre. Die Angebote dürfen dem Betreiber der Schienenwege ausschließlich über die Regulierungsbehörde zugeleitet werden, die die übrigen Bieter nach Ablauf der Frist von fünf Arbeitstagen über die Angebote und deren Höhe informiert. Der Betreiber der Schienenwege hat gegenüber dem Zugangsberechtigten, der das höchste Entgelt zu zahlen bereit ist, das Angebot nach § 54 zu machen. Entgeltnachlässe sind in diesen Fällen unzulässig. Ergänzungen und Abweichungen hat der Betreiber der Schienenwege in die Schienennetz-Nutzungsbedingungen aufzunehmen. Gelangt dieses System zur Anwendung, muss innerhalb von zehn Arbeitstagen eine Entscheidung getroffen werden.
 
 (9) Das Regelentgelt im Sinne von Absatz 8 beinhaltet nicht umweltbezogene Aufschläge oder Abschläge nach § 35 Absatz 2, insbesondere keine Entgeltdifferenzierung nach Lärmauswirkungen.
 
@@ -935,6 +1035,8 @@ Die Anerkennung einer Vereinbarung als qualifizierte Regulierungsvereinbarung mu
 2. wie für die ausgewählten Schienenwege eine Mittelfristperspektive für die Kapazitätsnutzung über die Laufzeit der Pilotprojekte aussehen kann und
 
 3. welchen Bedingungen die Konstruktionsparameter unbeschadet des Absatzes 2 Satz 6 zu genügen haben.
+
+In der Verordnung können auch Vorgaben zur Laufzeit der Pilotprojekte sowie zur Berücksichtigung der Bedarfe und des gesellschaftlichen Nutzens der jeweiligen Verkehrsdienste gemäß Absatz 2 getroffen werden.
 
 (2) Für nach Absatz 1 festgelegte Schienenwege hat der Betreiber der Schienenwege jeweils einen Kapazitätsnutzungsplan aufzustellen. Der Betreiber der Schienenwege darf dabei von den Vorgaben der §§ 52, 55 und 57 abweichen. In dem Kapazitätsnutzungsplan sind die Kapazitäten auf die einzelnen Verkehrsdienste entsprechend ihren Bedarfen zu verteilen. Übersteigen die Bedarfe die Kapazitäten, ist bei der Kapazitätsverteilung zusätzlich der gesellschaftliche Nutzen der jeweiligen Verkehrsdienste zu berücksichtigen. § 56 Absatz 3 bleibt unberührt. Der Betreiber der Schienenwege hat bei der Festlegung der Konstruktionsparameter darauf zu achten, dass diese einem wirksamen Wettbewerb nicht entgegenstehen. In dem Kapazitätsnutzungsplan sind ferner unter Berücksichtigung der Ziele des § 3 die im Rahmen der Erstellung des Netzfahrplans maßgeblichen Einzelheiten des Koordinierungs- und Streitbeilegungsverfahrens zu regeln.
 
@@ -955,6 +1057,8 @@ Steht der endgültige Netzfahrplanentwurf fest, hat der Betreiber der Schienenwe
 1. ein Angebot zum Abschluss einer Vereinbarung nach § 20 Absatz 1 und § 21 abzugeben oder
 
 2. die Ablehnung des Antrags mitzuteilen.
+
+Die Erklärung erfolgt gegenüber dem Zugangsberechtigten. Das Angebot kann nur innerhalb von fünf Arbeitstagen angenommen werden.
 
 ### § 55 — Überlastete Schienenwege
 
@@ -1011,6 +1115,8 @@ Steht der endgültige Netzfahrplanentwurf fest, hat der Betreiber der Schienenwe
 5. eine Kosten-Nutzen-Analyse der Maßnahmen nach Nummer 4 und
 
 6. ein Zeitplan für die Durchführung der Maßnahmen nach Nummer 4,
+
+darzulegen.
 
 (2) Beabsichtigt der Betreiber der Schienenwege einen Plan zur Erhöhung der Schienenwegkapazität vorzulegen, so ist der Plan mindestens drei Monate vor seiner Vorlage nach Absatz 1 auf der Internetseite des Betreibers der Schienenwege zu veröffentlichen. Der Veröffentlichung ist eine Darstellung der geplanten Maßnahmen in geeigneter Form beizufügen. Bei der Veröffentlichung ist darauf hinzuweisen, dass Zugangsberechtigte einen Monat lang zum Plan zur Erhöhung der Schienenwegkapazität Stellung nehmen können. Es ist anzugeben, auf welchem Weg diese Stellungnahmen erfolgen können.
 
@@ -1078,7 +1184,15 @@ Steht der endgültige Netzfahrplanentwurf fest, hat der Betreiber der Schienenwe
 
 2. es zu den satzungsgemäßen Aufgaben des Verbandes gehört, die Interessen der Verbraucher nicht gewerbsmäßig und nicht nur vorübergehend wahrzunehmen, und
 
-3. der Verband a)als Mitglieder entweder in dem in Nummer 2 genannten Aufgabenbereich tätige Verbände oder mindestens 75 natürliche Personen hat,b)seit mindestens einem Jahr besteht undc)auf Grund seiner bisherigen Tätigkeit Gewähr für eine sachgerechte Aufgabenerfüllung bietet. als Mitglieder entweder in dem in Nummer 2 genannten Aufgabenbereich tätige Verbände oder mindestens 75 natürliche Personen hat, seit mindestens einem Jahr besteht und auf Grund seiner bisherigen Tätigkeit Gewähr für eine sachgerechte Aufgabenerfüllung bietet.
+3. der Verband
+
+a) als Mitglieder entweder in dem in Nummer 2 genannten Aufgabenbereich tätige Verbände oder mindestens 75 natürliche Personen hat,
+
+b) seit mindestens einem Jahr besteht und
+
+c) auf Grund seiner bisherigen Tätigkeit Gewähr für eine sachgerechte Aufgabenerfüllung bietet.
+
+Ein Verband, der in die Liste nach § 4 Absatz 2 Satz 1 in Verbindung mit Satz 2 des Unterlassungsklagengesetzes eingetragen ist, genügt den Anforderungen des Satzes 2.
 
 (3) Kommt eine Vereinbarung über den Zugang oder über einen Rahmenvertrag nicht zustande, können die Entscheidungen des Eisenbahninfrastrukturunternehmens durch die Regulierungsbehörde auf Antrag des Zugangsberechtigten oder von Amts wegen überprüft werden. Der Antrag ist innerhalb der Frist zu stellen, in der das Angebot zum Abschluss von Vereinbarungen nach § 13 Absatz 1 Satz 2 oder § 54 Satz 3 angenommen werden kann.
 
@@ -1142,6 +1256,8 @@ Steht der endgültige Netzfahrplanentwurf fest, hat der Betreiber der Schienenwe
 
 2. entscheidet die Regulierungsbehörde über die Geltung des Vertrags oder des Entgeltes, erklärt entgegenstehende Verträge für unwirksam und setzt die Vertragsbedingungen oder Entgelte fest.
 
+Die Entscheidung nach Satz 1 kann auch Schienennetz-Nutzungsbedingungen oder Nutzungsbedingungen für Serviceeinrichtungen betreffen.
+
 (3) Die Regulierungsbehörde kann mit Wirkung für die Zukunft das Eisenbahninfrastrukturunternehmen zur Änderung von Maßnahmen im Sinne des § 66 Absatz 4 verpflichten oder diese Maßnahmen für ungültig erklären, soweit diese nicht mit den Vorschriften dieses Gesetzes oder unmittelbar geltenden Rechtsakten der Europäischen Union im Anwendungsbereich dieses Gesetzes in Einklang stehen.
 
 ### § 69 — Gebühren und Auslagen
@@ -1196,6 +1312,8 @@ Alle Eisenbahninfrastrukturunternehmen haben die Regulierungsbehörde unter Anga
 
 7. die beabsichtigte Entscheidung über die Verteilung der eingeschränkten Schienenwegkapazität im Sinne des § 44 Absatz 1.
 
+Als teilweise Ablehnung im Sinne des Satzes 1 Nummer 1 bis 3 gelten nicht solche Veränderungen von Inhalten der Anmeldung, die im Rahmen eines Verfahrens nach § 52 oder nach Artikel 10 der Durchführungsverordnung (EU) 2017/2177 einvernehmlich erfolgen. Die Regulierungsbehörde kann Festlegungen zur Ausgestaltung der Unterrichtungen aus Satz 1 treffen. Die Unterrichtungspflicht nach Satz 1 Nummer 5 entfällt bei zu genehmigenden Entgelten und Entgeltgrundsätzen. Die Regelungen in Satz 1 Nummer 1 und 2 gelten entsprechend für die Zuweisung von Zugtrassen im Sinne des Artikels 14 Absatz 3 der Verordnung (EU) Nr. 913/2010.
+
 ### § 73 — Vorabprüfung durch die Regulierungsbehörde
 
 (1) Die Regulierungsbehörde kann nach Eingang einer Unterrichtung nach § 72 innerhalb von
@@ -1212,11 +1330,21 @@ Alle Eisenbahninfrastrukturunternehmen haben die Regulierungsbehörde unter Anga
 
 6. sechs Wochen die beabsichtigte Festlegung nach § 72 Satz 1 Nummer 7
 
+ablehnen und die Ablehnung mit Vorgaben verbinden, soweit die beabsichtigten Entscheidungen, Neufassungen, Änderungen und Festlegungen nicht den gesetzlichen Voraussetzungen genügen.
+
 (2) Vor Ablauf der Frist
 
 1. kann das betreffende Eisenbahninfrastrukturunternehmen die in Absatz 1 Nummer 1 bis 3, 5 und 6 erfasste beabsichtigte Entscheidung oder Festlegung dem Zugangsberechtigten nur als rechtlich nicht bindenden Entwurf mitteilen oder die Festlegung der Kapazitätsverteilung nach § 44 Absatz 1 Satz 4 nur als rechtlich nicht bindenden Entwurf veröffentlichen und
 
 2. treten die in Absatz 1 Nummer 4 erfassten Schienennetz-Nutzungsbedingungen oder die Nutzungsbedingungen für Serviceeinrichtungen sowie Entgeltgrundsätze und die Festlegung der Entgelthöhen nicht in Kraft.
+
+Die Regulierungsbehörde kann dem betreffenden Eisenbahninfrastrukturunternehmen vor Ablauf der Frist von Amts wegen mitteilen, dass sie ihr Ablehnungsrecht nicht ausüben wird. In diesem Fall kann sie bestimmen, dass
+
+1. in den Fällen des Satzes 1 Nummer 1 eine wirksame Mitteilung oder Veröffentlichung möglich ist und
+
+2. in den Fällen des Satzes 1 Nummer 2 ein Inkrafttreten vor Ablauf der Frist möglich ist.
+
+§ 68 bleibt unberührt.
 
 (3) Übt die Regulierungsbehörde ihr Ablehnungsrecht aus,
 
@@ -1278,6 +1406,8 @@ Für bürgerliche Rechtsstreitigkeiten, die sich aus diesem Gesetz ergeben, gilt
 
 3. für Maßnahmen zur Erlangung von Auskünften, Nachweisen, Hilfsmitteln und Hilfeleistungen nach § 67 Absatz 4 bis 7 außerhalb von Beschlusskammerverfahren.
 
+Die Entscheidungen der Beschlusskammern ergehen durch Verwaltungsakt.
+
 (2) Die Beschlusskammern entscheiden in der Besetzung mit einem oder einer Vorsitzenden und zwei beisitzenden Mitgliedern. Der oder die Vorsitzende und die beisitzenden Mitglieder müssen die Befähigung für eine Laufbahn des höheren Dienstes erworben und ein rechtswissenschaftliches, wirtschaftswissenschaftliches oder ingenieurwissenschaftliches Studium abgeschlossen haben. Mindestens ein Mitglied der Beschlusskammer muss die Befähigung zum Richteramt haben. In den Fällen des § 73 Absatz 1 Nummer 2 kann der oder die Vorsitzende anstatt der Beschlusskammer entscheiden, sofern die Entscheidung ohne mündliche Verhandlung ergeht.
 
 (3) Die Beschlusskammer leitet ein Verfahren von Amts wegen oder innerhalb eines Monats nach Eingang eines entsprechenden Antrages ein. An dem Verfahren vor der Beschlusskammer sind beteiligt:
@@ -1318,6 +1448,8 @@ Für bürgerliche Rechtsstreitigkeiten, die sich aus diesem Gesetz ergeben, gilt
 
 2. die Beschwerde gegen Beschlüsse über den Rechtsweg nach § 17a Absatz 2 und 3 des Gerichtsverfassungsgesetzes.
 
+Auf die Beschwerde gegen die Beschlüsse über den Rechtsweg ist § 17a Absatz 4 Satz 4 bis 6 des Gerichtsverfassungsgesetzes entsprechend anzuwenden.
+
 ### § 78 — Gutachten der Monopolkommission
 
 (1) Die Monopolkommission erstellt alle zwei Jahre ein Gutachten, in dem sie
@@ -1330,6 +1462,8 @@ Für bürgerliche Rechtsstreitigkeiten, die sich aus diesem Gesetz ergeben, gilt
 
 4. zu sonstigen aktuellen wettbewerbspolitischen Fragen im Zusammenhang mit dem Betrieb von Eisenbahnen Stellung nimmt.
 
+Das Gutachten soll in dem Jahr abgeschlossen sein, in dem kein Hauptgutachten nach § 44 des Gesetzes gegen Wettbewerbsbeschränkungen vorgelegt wird.
+
 (2) Die Monopolkommission leitet ihr Gutachten der Bundesregierung zu. Die Bundesregierung legt das Gutachten unverzüglich den gesetzgebenden Körperschaften vor und nimmt zu den getroffenen Feststellungen innerhalb einer angemessenen Frist nach der Vorlage Stellung. Das Gutachten wird von der Monopolkommission zu dem Zeitpunkt veröffentlicht, zu dem es von der Bundesregierung den gesetzgebenden Körperschaften vorgelegt wird.
 
 ### § 79 — Eisenbahninfrastrukturbeirat
@@ -1339,6 +1473,8 @@ Für bürgerliche Rechtsstreitigkeiten, die sich aus diesem Gesetz ergeben, gilt
 1. die Regulierungsbehörde bei der Wahrnehmung ihrer Aufgaben und der Erstellung des Berichts nach § 71 zu beraten,
 
 2. der Regulierungsbehörde Vorschläge für die Schwerpunkte ihrer Tätigkeit zu machen.
+
+Er ist gegenüber der Regulierungsbehörde berechtigt, Auskünfte und Stellungnahmen einzuholen. Die Regulierungsbehörde ist insoweit auskunftspflichtig.
 
 (2) Stehen grundlegende Entscheidungen der Regulierungsbehörde mit erheblichen Auswirkungen auf den Eisenbahnmarkt bevor, so hört die Regulierungsbehörde den Eisenbahninfrastrukturbeirat vor Erlass der Entscheidung zu deren wesentlichen Inhalten an. Die Regulierungsbehörde kann die Anhörungen im schriftlichen Verfahren durchführen.
 
@@ -1357,6 +1493,8 @@ Für bürgerliche Rechtsstreitigkeiten, die sich aus diesem Gesetz ergeben, gilt
 (5) Auf Entscheidungen der Regulierungsbehörde, die vor dem 18. Juni 2021 ergangen sind, ist § 77a Absatz 3 nicht anzuwenden.
 
 ### Anlage 1 — Verzeichnis der Eisenbahnanlagen
+
+(Fundstelle: BGBl. I 2016, 2111; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 Die Eisenbahnanlagen umfassen folgende Anlagen, sofern diese zu den Haupt- und Nebengleisen gehören, ausgenommen Gleise innerhalb der Ausbesserungswerke, Bahnbetriebswerke oder Lokomotivschuppen sowie private Gleisanschlüsse:
 
@@ -1380,17 +1518,73 @@ Die Eisenbahnanlagen umfassen folgende Anlagen, sofern diese zu den Haupt- und N
 
 10. Dienstgebäude des Wegedienstes, einschließlich eines Teils der Anlagen für die Erhebung von Beförderungsentgelten.
 
-### Anlage 2 — (zu den §§ 10 bis 14)
+### Anlage 2 — (zu den §§ 10 bis 14) Für die Eisenbahnverkehrsunternehmen zu erbringende Leistungen
 
-1. Das Mindestzugangspaket umfasst Folgendes: a)die Bearbeitung von Anträgen auf Zuweisung von Schienenwegkapazität der Eisenbahn;b)das Recht zur Nutzung zugewiesener Schienenwegkapazität;c)die Nutzung der Eisenbahnanlagen einschließlich Weichen und Abzweigungen;d)die Zugsteuerung einschließlich der Signalisierung, Regelung, Abfertigung und der Übermittlung und Bereitstellung von Informationen über Zugbewegungen;e)die Nutzung von Anlagen zur streckenbezogenen Versorgung mit Fahrstrom, sofern vorhanden;f)alle anderen Informationen, die zur Durchführung oder zum Betrieb des Verkehrsdienstes, für den Kapazität zugewiesen wurde, erforderlich sind. die Bearbeitung von Anträgen auf Zuweisung von Schienenwegkapazität der Eisenbahn; das Recht zur Nutzung zugewiesener Schienenwegkapazität; die Nutzung der Eisenbahnanlagen einschließlich Weichen und Abzweigungen; die Zugsteuerung einschließlich der Signalisierung, Regelung, Abfertigung und der Übermittlung und Bereitstellung von Informationen über Zugbewegungen; die Nutzung von Anlagen zur streckenbezogenen Versorgung mit Fahrstrom, sofern vorhanden; alle anderen Informationen, die zur Durchführung oder zum Betrieb des Verkehrsdienstes, für den Kapazität zugewiesen wurde, erforderlich sind.
+(Fundstelle: BGBl. I 2016, 2112; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-2. Der Zugang, einschließlich des Schienenzugangs, wird zu folgenden Serviceeinrichtungen, soweit vorhanden, und zu den Leistungen, die in diesen Einrichtungen erbracht werden, gewährt: a)Personenbahnhöfe, deren Gebäude und sonstige Einrichtungen, einschließlich Einrichtungen für die Anzeige von Reiseauskünften sowie geeigneter Örtlichkeiten für den Fahrscheinverkauf;b)Güterterminals;c)Rangierbahnhöfe und Zugbildungseinrichtungen einschließlich Rangiereinrichtungen;d)Abstellgleise;e)Wartungseinrichtungen, mit Ausnahme von Leistungen im Rahmen der schweren Instandhaltung, die für Hochgeschwindigkeitszüge oder andere Arten von Fahrzeugen erbracht werden, die besonderer Einrichtungen bedürfen;f)andere technische Einrichtungen einschließlich Reinigungs- und Wascheinrichtungen;g)See- und Binnenhafenanlagen mit Schienenverkehr;h)Hilfseinrichtungen; zu Hilfseinrichtungen gehören auch Zuführungsgleise und Verladeeinrichtungen für Autozugverkehre;i)Einrichtungen für die Aufnahme von Brennstoffen und alternativen Kraftstoffen und Bereitstellung von Brennstoffen und alternativen Kraftstoffen in diesen Einrichtungen, deren Preis auf der Rechnung getrennt auszuweisen ist;j)Ladeeinrichtungen, in denen die Ladung der Fahrzeuge mit Strom ausschließlich während des Fahrzeugstillstandes erfolgt, und die Bereitstellung von Ladestrom, dessen Preis auf der Rechnung getrennt von den für die Nutzung der Ladeeinrichtung erhobenen Entgelten auszuweisen ist, unbeschadet der Vorschriften des Energiewirtschaftsgesetzes. Personenbahnhöfe, deren Gebäude und sonstige Einrichtungen, einschließlich Einrichtungen für die Anzeige von Reiseauskünften sowie geeigneter Örtlichkeiten für den Fahrscheinverkauf; Güterterminals; Rangierbahnhöfe und Zugbildungseinrichtungen einschließlich Rangiereinrichtungen; Abstellgleise; Wartungseinrichtungen, mit Ausnahme von Leistungen im Rahmen der schweren Instandhaltung, die für Hochgeschwindigkeitszüge oder andere Arten von Fahrzeugen erbracht werden, die besonderer Einrichtungen bedürfen; andere technische Einrichtungen einschließlich Reinigungs- und Wascheinrichtungen; See- und Binnenhafenanlagen mit Schienenverkehr; Hilfseinrichtungen; zu Hilfseinrichtungen gehören auch Zuführungsgleise und Verladeeinrichtungen für Autozugverkehre; Einrichtungen für die Aufnahme von Brennstoffen und alternativen Kraftstoffen und Bereitstellung von Brennstoffen und alternativen Kraftstoffen in diesen Einrichtungen, deren Preis auf der Rechnung getrennt auszuweisen ist; Ladeeinrichtungen, in denen die Ladung der Fahrzeuge mit Strom ausschließlich während des Fahrzeugstillstandes erfolgt, und die Bereitstellung von Ladestrom, dessen Preis auf der Rechnung getrennt von den für die Nutzung der Ladeeinrichtung erhobenen Entgelten auszuweisen ist, unbeschadet der Vorschriften des Energiewirtschaftsgesetzes.
+1. Das Mindestzugangspaket umfasst Folgendes:
 
-3. Die Zusatzleistungen können Folgendes umfassen: a)Bereitstellung von Fahrstrom, dessen Preis auf der Rechnung getrennt von den für die Nutzung der Stromversorgungseinrichtungen erhobenen Entgelten auszuweisen ist, unbeschadet der Vorschriften des Energiewirtschaftsgesetzes;b)Vorheizen von Personenzügen;c)kundenspezifische Verträge über aa)die Überwachung von Gefahrguttransporten,bb)die Unterstützung beim Betrieb ungewöhnlicher Züge. Bereitstellung von Fahrstrom, dessen Preis auf der Rechnung getrennt von den für die Nutzung der Stromversorgungseinrichtungen erhobenen Entgelten auszuweisen ist, unbeschadet der Vorschriften des Energiewirtschaftsgesetzes; Vorheizen von Personenzügen; kundenspezifische Verträge über aa)die Überwachung von Gefahrguttransporten,bb)die Unterstützung beim Betrieb ungewöhnlicher Züge. die Überwachung von Gefahrguttransporten, die Unterstützung beim Betrieb ungewöhnlicher Züge.
+a) die Bearbeitung von Anträgen auf Zuweisung von Schienenwegkapazität der Eisenbahn;
 
-4. Die Nebenleistungen können Folgendes umfassen: a)Zugang zu Telekommunikationsnetzen;b)Bereitstellung zusätzlicher Informationen;c)technische Inspektion der Fahrzeuge;d)Fahrscheinverkauf in Personenbahnhöfen;e)Leistungen im Rahmen der schweren Instandhaltung, die in Wartungseinrichtungen erbracht werden, die für Hochgeschwindigkeitszüge oder andere Arten von Fahrzeugen bestimmt sind, die besonderer Einrichtungen bedürfen. Zugang zu Telekommunikationsnetzen; Bereitstellung zusätzlicher Informationen; technische Inspektion der Fahrzeuge; Fahrscheinverkauf in Personenbahnhöfen; Leistungen im Rahmen der schweren Instandhaltung, die in Wartungseinrichtungen erbracht werden, die für Hochgeschwindigkeitszüge oder andere Arten von Fahrzeugen bestimmt sind, die besonderer Einrichtungen bedürfen.
+b) das Recht zur Nutzung zugewiesener Schienenwegkapazität;
 
-### Anlage 3 — (zu § 19)
+c) die Nutzung der Eisenbahnanlagen einschließlich Weichen und Abzweigungen;
+
+d) die Zugsteuerung einschließlich der Signalisierung, Regelung, Abfertigung und der Übermittlung und Bereitstellung von Informationen über Zugbewegungen;
+
+e) die Nutzung von Anlagen zur streckenbezogenen Versorgung mit Fahrstrom, sofern vorhanden;
+
+f) alle anderen Informationen, die zur Durchführung oder zum Betrieb des Verkehrsdienstes, für den Kapazität zugewiesen wurde, erforderlich sind.
+
+2. Der Zugang, einschließlich des Schienenzugangs, wird zu folgenden Serviceeinrichtungen, soweit vorhanden, und zu den Leistungen, die in diesen Einrichtungen erbracht werden, gewährt:
+
+a) Personenbahnhöfe, deren Gebäude und sonstige Einrichtungen, einschließlich Einrichtungen für die Anzeige von Reiseauskünften sowie geeigneter Örtlichkeiten für den Fahrscheinverkauf;
+
+b) Güterterminals;
+
+c) Rangierbahnhöfe und Zugbildungseinrichtungen einschließlich Rangiereinrichtungen;
+
+d) Abstellgleise;
+
+e) Wartungseinrichtungen, mit Ausnahme von Leistungen im Rahmen der schweren Instandhaltung, die für Hochgeschwindigkeitszüge oder andere Arten von Fahrzeugen erbracht werden, die besonderer Einrichtungen bedürfen;
+
+f) andere technische Einrichtungen einschließlich Reinigungs- und Wascheinrichtungen;
+
+g) See- und Binnenhafenanlagen mit Schienenverkehr;
+
+h) Hilfseinrichtungen; zu Hilfseinrichtungen gehören auch Zuführungsgleise und Verladeeinrichtungen für Autozugverkehre;
+
+i) Einrichtungen für die Aufnahme von Brennstoffen und alternativen Kraftstoffen und Bereitstellung von Brennstoffen und alternativen Kraftstoffen in diesen Einrichtungen, deren Preis auf der Rechnung getrennt auszuweisen ist;
+
+j) Ladeeinrichtungen, in denen die Ladung der Fahrzeuge mit Strom ausschließlich während des Fahrzeugstillstandes erfolgt, und die Bereitstellung von Ladestrom, dessen Preis auf der Rechnung getrennt von den für die Nutzung der Ladeeinrichtung erhobenen Entgelten auszuweisen ist, unbeschadet der Vorschriften des Energiewirtschaftsgesetzes.
+
+3. Die Zusatzleistungen können Folgendes umfassen:
+
+a) Bereitstellung von Fahrstrom, dessen Preis auf der Rechnung getrennt von den für die Nutzung der Stromversorgungseinrichtungen erhobenen Entgelten auszuweisen ist, unbeschadet der Vorschriften des Energiewirtschaftsgesetzes;
+
+b) Vorheizen von Personenzügen;
+
+c) kundenspezifische Verträge über
+
+aa) die Überwachung von Gefahrguttransporten,
+
+bb) die Unterstützung beim Betrieb ungewöhnlicher Züge.
+
+4. Die Nebenleistungen können Folgendes umfassen:
+
+a) Zugang zu Telekommunikationsnetzen;
+
+b) Bereitstellung zusätzlicher Informationen;
+
+c) technische Inspektion der Fahrzeuge;
+
+d) Fahrscheinverkauf in Personenbahnhöfen;
+
+e) Leistungen im Rahmen der schweren Instandhaltung, die in Wartungseinrichtungen erbracht werden, die für Hochgeschwindigkeitszüge oder andere Arten von Fahrzeugen bestimmt sind, die besonderer Einrichtungen bedürfen.
+
+### Anlage 3 — (zu § 19) Inhalt der Schienennetz-Nutzungsbedingungen
+
+(Fundstelle: BGBl. I 2016, 2113; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 Die Schienennetz-Nutzungsbedingungen nach § 19 müssen folgende Angaben enthalten:
 
@@ -1398,7 +1592,23 @@ Die Schienennetz-Nutzungsbedingungen nach § 19 müssen folgende Angaben enthalt
 
 2. Einen Abschnitt mit einer Darlegung der Entgeltgrundsätze und der Entgelte. Dieser Abschnitt umfasst hinreichende Einzelheiten der Entgeltregelung sowie ausreichende Informationen zu den Entgelten und andere für den Zugang relevante Angaben bezüglich der in Anlage 2 aufgeführten Leistungen, die nur von einem einzigen Anbieter erbracht werden. Es ist im Einzelnen aufzuführen, welche Verfahren, Regeln und gegebenenfalls Tabellen zur Durchführung der §§ 34 bis 40 in Bezug sowohl auf Kosten als auch auf Entgelte angewandt werden. Dieser Abschnitt enthält ferner Angaben zu bereits beschlossenen oder, soweit verfügbar, in den kommenden fünf Jahren vorgesehenen Entgeltänderungen.
 
-3. Einen Abschnitt über die Grundsätze und die Kriterien für die Zuweisung von Schienenwegkapazität. Es sind Angaben zu den allgemeinen Kapazitätsmerkmalen des Schienenwegs, der den Eisenbahnverkehrsunternehmen zur Verfügung steht, sowie zu etwaigen Nutzungseinschränkungen, einschließlich des zu erwartenden Kapazitätsbedarfs für Instandhaltungszwecke, zu machen. In diesem Abschnitt sind ferner die Abwicklung und die Fristen des Verfahrens der Zuweisung von Schienenwegkapazität anzugeben. Er enthält spezifische Kriterien, die für dieses Verfahren von Belang sind, insbesondere a)die Verfahren für die Stellung von Anträgen auf Zuweisung von Schienenwegkapazität durch Zugangsberechtigte beim Betreiber der Schienenwege,b)Anforderungen an Zugangsberechtigte,c)Zeitplan des Antrags- und Zuweisungsverfahrens und der Verfahren, die bei der Anforderung von Informationen zur Netzfahrplanerstellung einzuhalten sind, sowie der Verfahren zur zeitlichen Planung planmäßiger und außerplanmäßiger Instandhaltungsarbeiten,d)Grundsätze des Koordinierungsverfahrens und des in diesem Rahmen eingerichteten Streitbeilegungssystems,e)im Fall einer Schienenwegüberlastung durchzuführende Verfahren und anzuwendende Kriterien,f)Einzelheiten zur Nutzungsbeschränkung von Schienenwegen,g)Bedingungen, durch die dem Grad der bisherigen Inanspruchnahme von Schienenwegkapazität bei der Festlegung von Rangfolgen im Zuweisungsverfahren Rechnung getragen wird.In diesem Abschnitt ist im Einzelnen anzugeben, welche Maßnahmen getroffen wurden, um eine angemessene Behandlung der Güterverkehrsdienste, der grenzüberschreitenden Verkehrsdienste und der Anträge außerhalb des Netzfahrplans sicherzustellen. Er enthält ein Muster für die Beantragung von Schienenwegkapazität. Der Betreiber der Schienenwege veröffentlicht zudem genaue Angaben zu den Verfahren für die Zuweisung grenzüberschreitender Zugtrassen. die Verfahren für die Stellung von Anträgen auf Zuweisung von Schienenwegkapazität durch Zugangsberechtigte beim Betreiber der Schienenwege, Anforderungen an Zugangsberechtigte, Zeitplan des Antrags- und Zuweisungsverfahrens und der Verfahren, die bei der Anforderung von Informationen zur Netzfahrplanerstellung einzuhalten sind, sowie der Verfahren zur zeitlichen Planung planmäßiger und außerplanmäßiger Instandhaltungsarbeiten, Grundsätze des Koordinierungsverfahrens und des in diesem Rahmen eingerichteten Streitbeilegungssystems, im Fall einer Schienenwegüberlastung durchzuführende Verfahren und anzuwendende Kriterien, Einzelheiten zur Nutzungsbeschränkung von Schienenwegen, Bedingungen, durch die dem Grad der bisherigen Inanspruchnahme von Schienenwegkapazität bei der Festlegung von Rangfolgen im Zuweisungsverfahren Rechnung getragen wird.
+3. Einen Abschnitt über die Grundsätze und die Kriterien für die Zuweisung von Schienenwegkapazität. Es sind Angaben zu den allgemeinen Kapazitätsmerkmalen des Schienenwegs, der den Eisenbahnverkehrsunternehmen zur Verfügung steht, sowie zu etwaigen Nutzungseinschränkungen, einschließlich des zu erwartenden Kapazitätsbedarfs für Instandhaltungszwecke, zu machen. In diesem Abschnitt sind ferner die Abwicklung und die Fristen des Verfahrens der Zuweisung von Schienenwegkapazität anzugeben. Er enthält spezifische Kriterien, die für dieses Verfahren von Belang sind, insbesondere
+
+a) die Verfahren für die Stellung von Anträgen auf Zuweisung von Schienenwegkapazität durch Zugangsberechtigte beim Betreiber der Schienenwege,
+
+b) Anforderungen an Zugangsberechtigte,
+
+c) Zeitplan des Antrags- und Zuweisungsverfahrens und der Verfahren, die bei der Anforderung von Informationen zur Netzfahrplanerstellung einzuhalten sind, sowie der Verfahren zur zeitlichen Planung planmäßiger und außerplanmäßiger Instandhaltungsarbeiten,
+
+d) Grundsätze des Koordinierungsverfahrens und des in diesem Rahmen eingerichteten Streitbeilegungssystems,
+
+e) im Fall einer Schienenwegüberlastung durchzuführende Verfahren und anzuwendende Kriterien,
+
+f) Einzelheiten zur Nutzungsbeschränkung von Schienenwegen,
+
+g) Bedingungen, durch die dem Grad der bisherigen Inanspruchnahme von Schienenwegkapazität bei der Festlegung von Rangfolgen im Zuweisungsverfahren Rechnung getragen wird.
+
+In diesem Abschnitt ist im Einzelnen anzugeben, welche Maßnahmen getroffen wurden, um eine angemessene Behandlung der Güterverkehrsdienste, der grenzüberschreitenden Verkehrsdienste und der Anträge außerhalb des Netzfahrplans sicherzustellen. Er enthält ein Muster für die Beantragung von Schienenwegkapazität. Der Betreiber der Schienenwege veröffentlicht zudem genaue Angaben zu den Verfahren für die Zuweisung grenzüberschreitender Zugtrassen.
 
 4. Einen Abschnitt mit Informationen bezüglich der Beantragung von Genehmigungen nach § 6 des Allgemeinen Eisenbahngesetzes und von nach § 7a des Allgemeinen Eisenbahngesetzes erteilten Sicherheitsbescheinigungen oder mit der Angabe einer Webseite, auf der diese Informationen unentgeltlich in elektronischer Form zur Verfügung gestellt werden.
 
@@ -1408,7 +1618,9 @@ Die Schienennetz-Nutzungsbedingungen nach § 19 müssen folgende Angaben enthalt
 
 7. Einen Mustervertrag für den Abschluss von Rahmenverträgen zwischen dem Betreiber der Schienenwege und Zugangsberechtigten nach § 49.
 
-### Anlage 4 — (zu den §§ 25 bis 27)
+### Anlage 4 — (zu den §§ 25 bis 27) Anreizsetzung
+
+(Fundstelle: BGBl. I 2016, 2114 - 2115; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 Anlage 4 verdeutlicht die grundsätzliche Vorgehensweise im Rahmen der Anreizsetzung.
 
@@ -1434,7 +1646,9 @@ Durchführung der Anreizsetzung
 
 3.2 Werden Zuwendungen gewährt, sind die Prüfergebnisse und die Prüfberichte der mit der Verwendungsprüfung dieser Zuwendungen beauftragten Stellen und Institutionen der Regulierungsbehörde zugänglich zu machen. Weiterhin sind der Regulierungsbehörde vollständige Übersichten und Stammdateninformationen über sämtliche Anlagen vorzulegen, die im Basisjahr aktiv waren und auf der Grundlage von Zuwendungen finanziert wurden. Aus diesen Übersichten sollen mindestens die Anschaffungs- und Herstellkosten, die Finanzierungsanteile über Zuwendungen, vertraglich vereinbarte Eigenmittel und sonstige Mittel, die Aktivierungszeitpunkte sowie die Abschreibungsdauern und Abschreibungshöhen der jeweiligen Anlagen hervorgehen. Die Systematiken der Aufteilung der vertraglich vereinbarten Mittel auf den Bereich zur Erbringung des Mindestzugangspakets sowie auf die im Basisjahr aktivierten Anlagen sind der Regulierungsbehörde darzulegen.
 
-4. Kostenmindernde Erlöse und Erträge Die Kosten mindern sich um sonstige neben der Leistungsbereitstellung nach § 25 Absatz 1 anfallende Erlöse und Erträge und aktivierte Eigenleistungen abzüglich diesen zuzuordnenden Kosten, soweit sie sachlich der Erbringung der relevanten Leistungen zuzurechnen sind. Erlöse und Erträge, die als Zuwendungen gewährt werden, sind hiervon ausgenommen.
+4. Kostenmindernde Erlöse und Erträge
+
+Die Kosten mindern sich um sonstige neben der Leistungsbereitstellung nach § 25 Absatz 1 anfallende Erlöse und Erträge und aktivierte Eigenleistungen abzüglich diesen zuzuordnenden Kosten, soweit sie sachlich der Erbringung der relevanten Leistungen zuzurechnen sind. Erlöse und Erträge, die als Zuwendungen gewährt werden, sind hiervon ausgenommen.
 
 5. Kapitalkosten
 
@@ -1450,13 +1664,49 @@ Durchführung der Anreizsetzung
 
 5.3 Zur Ermittlung der Kapitalkosten werden die festgelegten Zinssätze auf das für das Mindestzugangspaket nach Anlage 2 Nummer 1 eingesetzte, verzinsliche Kapital nach § 25 Absatz 1 angewendet.
 
-6. Anpassung der Obergrenze der Gesamtkosten aufgrund qualifizierter Regulierungsvereinbarungen Vor einer Anpassung nach § 25 Absatz 3 prüft die Regulierungsbehörde, ob sich der Aufwand gegenüber dem Ausgangsniveau der Gesamtkosten mehr als geringfügig verändern wird. Soweit es sich um Aufwendungen handelt, die in der qualifizierten Regulierungsvereinbarung pro Jahr benannt sind, ergibt sich der Nachweis aus der Vereinbarung selbst. Für Aufwendungen, die in der qualifizierten Regulierungsvereinbarung benannt, jedoch nicht pro Jahr benannt sind, hat der Betreiber der Schienenwege Planungsaufwand und Aufwandsverlauf darzulegen. Für alle darüber hinaus gehenden Aufwendungen kommt das nachfolgende Prüfschema zur Anwendung.
+6. Anpassung der Obergrenze der Gesamtkosten aufgrund qualifizierter Regulierungsvereinbarungen
 
-6.1 Instandhaltung Für die Überprüfung nach § 25 Absatz 3 hat der Betreiber der Schienenwege insbesondere die nachfolgenden Informationen darzulegen: –den Veränderungssachverhalt im Vergleich zum Ausgangsniveau der Gesamtkosten resultierend aus einer qualifizierten Regulierungsvereinbarung,–den Planaufwand auf der Grundlage eines Instandhaltungsplans und des Instandhaltungsverlaufs nach Instandhaltungsart und Instandhaltungsobjekten über die Laufzeit der qualifizierten Regulierungsvereinbarung,–die Veränderung des Instandhaltungsaufwands und damit der Kostenhöhe im Vergleich zum Ausgangsniveau der Gesamtkosten,–den Zusammenhang zwischen der Veränderung des Instandhaltungsaufwands und der Vorgabe der qualifizierten Regulierungsvereinbarung. Der Nachweis ist erfolgt, wenn 1.der Betreiber der Schienenwege dargelegt hat, dass der Instandhaltungsaufwand in infrastrukturellen Rahmenkostenstellen nach Instandhaltungsmaßnahmen, Instandhaltungsart und Instandhaltungsobjekten erbracht wird, die durch die qualifizierte Regulierungsvereinbarung erfasst sind und2.der Betreiber der Schienenwege mit Blick auf die qualifizierte Regulierungsvereinbarung den Grund für die zusätzlichen Instandhaltungsmaßnahmen plausibel dargelegt hat. den Veränderungssachverhalt im Vergleich zum Ausgangsniveau der Gesamtkosten resultierend aus einer qualifizierten Regulierungsvereinbarung, den Planaufwand auf der Grundlage eines Instandhaltungsplans und des Instandhaltungsverlaufs nach Instandhaltungsart und Instandhaltungsobjekten über die Laufzeit der qualifizierten Regulierungsvereinbarung, die Veränderung des Instandhaltungsaufwands und damit der Kostenhöhe im Vergleich zum Ausgangsniveau der Gesamtkosten, den Zusammenhang zwischen der Veränderung des Instandhaltungsaufwands und der Vorgabe der qualifizierten Regulierungsvereinbarung. Der Nachweis ist erfolgt, wenn 1.der Betreiber der Schienenwege dargelegt hat, dass der Instandhaltungsaufwand in infrastrukturellen Rahmenkostenstellen nach Instandhaltungsmaßnahmen, Instandhaltungsart und Instandhaltungsobjekten erbracht wird, die durch die qualifizierte Regulierungsvereinbarung erfasst sind und2.der Betreiber der Schienenwege mit Blick auf die qualifizierte Regulierungsvereinbarung den Grund für die zusätzlichen Instandhaltungsmaßnahmen plausibel dargelegt hat. der Betreiber der Schienenwege dargelegt hat, dass der Instandhaltungsaufwand in infrastrukturellen Rahmenkostenstellen nach Instandhaltungsmaßnahmen, Instandhaltungsart und Instandhaltungsobjekten erbracht wird, die durch die qualifizierte Regulierungsvereinbarung erfasst sind und der Betreiber der Schienenwege mit Blick auf die qualifizierte Regulierungsvereinbarung den Grund für die zusätzlichen Instandhaltungsmaßnahmen plausibel dargelegt hat.
+Vor einer Anpassung nach § 25 Absatz 3 prüft die Regulierungsbehörde, ob sich der Aufwand gegenüber dem Ausgangsniveau der Gesamtkosten mehr als geringfügig verändern wird.
 
-6.2 Ersatzinvestitionen Für die Überprüfung nach § 25 Absatz 3 hat der Betreiber der Schienenwege insbesondere die nachfolgenden Informationen darzulegen:–den Veränderungssachverhalt im Vergleich zum Ausgangsniveau der Gesamtkosten resultierend aus einer qualifizierten Regulierungsvereinbarung,–den Planaufwand auf der Grundlage eines anlagenspezifischen Investitionsplans und Investitionsverlaufs sowie eines entsprechenden Abschreibungsverlaufs über die Laufzeit der qualifizierten Regulierungsvereinbarung,–die Veränderung des Abschreibungsaufwandes und damit der Kostenhöhe im Vergleich zum Ausgangsniveau der Gesamtkosten,–den Zusammenhang zwischen der Veränderung des Abschreibungsaufwandes und der Vorgabe der qualifizierten Regulierungsvereinbarung. Der Nachweis ist erfolgt, wenn 1.der Betreiber der Schienenwege dargelegt hat, dass der anlagenspezifische Abschreibungsaufwand in Anlagenklassen erbracht wird, die durch die qualifizierte Regulierungsvereinbarung erfasst sind und2.der Betreiber der Schienenwege mit Blick auf die qualifizierte Regulierungsvereinbarung den Grund für die zusätzlichen Ersatzinvestitionen plausibel dargelegt hat.Der Abschreibungsaufwand, der zu den von der Anpassung betroffenen Ersatzinvestitionen gehört, darf nur begrenzt auf die Dauer der jeweiligen Abschreibungszeiträume in die nachfolgenden Ausgangsniveaus der Gesamtkosten eingehen. den Veränderungssachverhalt im Vergleich zum Ausgangsniveau der Gesamtkosten resultierend aus einer qualifizierten Regulierungsvereinbarung, den Planaufwand auf der Grundlage eines anlagenspezifischen Investitionsplans und Investitionsverlaufs sowie eines entsprechenden Abschreibungsverlaufs über die Laufzeit der qualifizierten Regulierungsvereinbarung, die Veränderung des Abschreibungsaufwandes und damit der Kostenhöhe im Vergleich zum Ausgangsniveau der Gesamtkosten, den Zusammenhang zwischen der Veränderung des Abschreibungsaufwandes und der Vorgabe der qualifizierten Regulierungsvereinbarung. Der Nachweis ist erfolgt, wenn 1.der Betreiber der Schienenwege dargelegt hat, dass der anlagenspezifische Abschreibungsaufwand in Anlagenklassen erbracht wird, die durch die qualifizierte Regulierungsvereinbarung erfasst sind und2.der Betreiber der Schienenwege mit Blick auf die qualifizierte Regulierungsvereinbarung den Grund für die zusätzlichen Ersatzinvestitionen plausibel dargelegt hat. der Betreiber der Schienenwege dargelegt hat, dass der anlagenspezifische Abschreibungsaufwand in Anlagenklassen erbracht wird, die durch die qualifizierte Regulierungsvereinbarung erfasst sind und der Betreiber der Schienenwege mit Blick auf die qualifizierte Regulierungsvereinbarung den Grund für die zusätzlichen Ersatzinvestitionen plausibel dargelegt hat.
+Soweit es sich um Aufwendungen handelt, die in der qualifizierten Regulierungsvereinbarung pro Jahr benannt sind, ergibt sich der Nachweis aus der Vereinbarung selbst. Für Aufwendungen, die in der qualifizierten Regulierungsvereinbarung benannt, jedoch nicht pro Jahr benannt sind, hat der Betreiber der Schienenwege Planungsaufwand und Aufwandsverlauf darzulegen. Für alle darüber hinaus gehenden Aufwendungen kommt das nachfolgende Prüfschema zur Anwendung.
 
-### Anlage 5 — (zu § 29)
+6.1 Instandhaltung
+
+Für die Überprüfung nach § 25 Absatz 3 hat der Betreiber der Schienenwege insbesondere die nachfolgenden Informationen darzulegen:
+
+– den Veränderungssachverhalt im Vergleich zum Ausgangsniveau der Gesamtkosten resultierend aus einer qualifizierten Regulierungsvereinbarung,
+
+– den Planaufwand auf der Grundlage eines Instandhaltungsplans und des Instandhaltungsverlaufs nach Instandhaltungsart und Instandhaltungsobjekten über die Laufzeit der qualifizierten Regulierungsvereinbarung,
+
+– die Veränderung des Instandhaltungsaufwands und damit der Kostenhöhe im Vergleich zum Ausgangsniveau der Gesamtkosten,
+
+– den Zusammenhang zwischen der Veränderung des Instandhaltungsaufwands und der Vorgabe der qualifizierten Regulierungsvereinbarung. Der Nachweis ist erfolgt, wenn
+
+1. der Betreiber der Schienenwege dargelegt hat, dass der Instandhaltungsaufwand in infrastrukturellen Rahmenkostenstellen nach Instandhaltungsmaßnahmen, Instandhaltungsart und Instandhaltungsobjekten erbracht wird, die durch die qualifizierte Regulierungsvereinbarung erfasst sind und
+
+2. der Betreiber der Schienenwege mit Blick auf die qualifizierte Regulierungsvereinbarung den Grund für die zusätzlichen Instandhaltungsmaßnahmen plausibel dargelegt hat.
+
+6.2 Ersatzinvestitionen
+
+Für die Überprüfung nach § 25 Absatz 3 hat der Betreiber der Schienenwege insbesondere die nachfolgenden Informationen darzulegen:
+
+– den Veränderungssachverhalt im Vergleich zum Ausgangsniveau der Gesamtkosten resultierend aus einer qualifizierten Regulierungsvereinbarung,
+
+– den Planaufwand auf der Grundlage eines anlagenspezifischen Investitionsplans und Investitionsverlaufs sowie eines entsprechenden Abschreibungsverlaufs über die Laufzeit der qualifizierten Regulierungsvereinbarung,
+
+– die Veränderung des Abschreibungsaufwandes und damit der Kostenhöhe im Vergleich zum Ausgangsniveau der Gesamtkosten,
+
+– den Zusammenhang zwischen der Veränderung des Abschreibungsaufwandes und der Vorgabe der qualifizierten Regulierungsvereinbarung. Der Nachweis ist erfolgt, wenn
+
+1. der Betreiber der Schienenwege dargelegt hat, dass der anlagenspezifische Abschreibungsaufwand in Anlagenklassen erbracht wird, die durch die qualifizierte Regulierungsvereinbarung erfasst sind und
+
+2. der Betreiber der Schienenwege mit Blick auf die qualifizierte Regulierungsvereinbarung den Grund für die zusätzlichen Ersatzinvestitionen plausibel dargelegt hat.
+
+Der Abschreibungsaufwand, der zu den von der Anpassung betroffenen Ersatzinvestitionen gehört, darf nur begrenzt auf die Dauer der jeweiligen Abschreibungszeiträume in die nachfolgenden Ausgangsniveaus der Gesamtkosten eingehen.
+
+### Anlage 5 — (zu § 29) Grundsätze und Eckdaten für Regulierungsvereinbarungen zwischen den zuständigen Stellen und Betreibern der Schienenwege
+
+(Fundstelle: BGBl. I 2016, 2116; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 Die Regulierungsvereinbarung spezifiziert die in § 29 aufgeführten Elemente, was sich mindestens auf Folgendes bezieht:
 
@@ -1472,7 +1722,9 @@ Die Regulierungsvereinbarung spezifiziert die in § 29 aufgeführten Elemente, w
 
 6. die vereinbarte Laufzeit der Vereinbarung.
 
-### Anlage 6 — (zu § 34 Absatz 4)
+### Anlage 6 — (zu § 34 Absatz 4) Abweichungen und Ergänzungen von Durchführungsrechtsakten der Kommission
+
+(Fundstelle: BGBl. I 2016, 2117)
 
 Zu § 34 Absatz 4, betreffend Artikel 7 Absatz 1 der Durchführungsverordnung (EU) 2015/909
 
@@ -1480,18 +1732,192 @@ Abweichend von Artikel 7 Absatz 1 Satz 1 der Durchführungsverordnung (EU) 2015/
 
 Liegen die nach Artikel 3 Absatz 1 der Durchführungsverordnung berechneten direkten Kosten des gesamten Netzes oder die nach Artikel 6 der Durchführungsverordnung mithilfe der Modellierung berechneten direkten Kosten multipliziert mit der Anzahl der Zugkilometer, Fahrzeugkilometer und/oder Bruttotonnenkilometer für den Referenzzeitraum entweder unter 30 Prozent der Vollkosten für die Instandhaltung und Erneuerung oder unter der Summe aus 20 Prozent der Instandhaltungskosten und 40 Prozent der Erneuerungskosten, kann die Regulierungsstelle die nach Artikel 56 Absatz 2 der Richtlinie 2012/34/EU, umgesetzt in § 66 Absatz 4, vorgesehenen Kontrollen der Berechnung der im gesamten Netz angefallenen Kosten in vereinfachter Weise durchführen.
 
-### Anlage 7 — (zu § 36 Absatz 2 und § 39)
+### Anlage 7 — (zu § 36 Absatz 2 und § 39) Anforderungen in Bezug auf die Kosten der Eisenbahnanlagen und Zugangsentgelte
 
-1. Die Paare, die von den Betreibern von Eisenbahnanlagen zu berücksichtigen sind, wenn sie eine Liste von Marktsegmenten im Hinblick auf die Einführung von Aufschlägen in der Entgeltregelung nach § 36 Absatz 1 festlegen, umfassen mindestens die folgenden: a)Personenverkehr/Güterverkehr;b)Gefahrgutzüge/andere Güterzüge;c)Inländischer Verkehr/grenzüberschreitender Verkehr;d)Kombinierter Verkehr/Direktverkehr;e)Personenstadt- oder -regionalverkehr/Personenfernverkehr;f)Ganzzüge/Einzelwagenverkehr;g)Netzfahrplan/Ad-hoc-Verkehr. Personenverkehr/Güterverkehr; Gefahrgutzüge/andere Güterzüge; Inländischer Verkehr/grenzüberschreitender Verkehr; Kombinierter Verkehr/Direktverkehr; Personenstadt- oder -regionalverkehr/Personenfernverkehr; Ganzzüge/Einzelwagenverkehr; Netzfahrplan/Ad-hoc-Verkehr.
+(Fundstelle: BGBl. I 2016, 2118 - 2119; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-2. Für leistungsabhängige Entgeltregelungen nach § 39 gelten die folgenden Grundsätze: a)Um ein vereinbartes Leistungsniveau zu erreichen und die wirtschaftliche Tragfähigkeit eines Verkehrsdienstes nicht zu gefährden, vereinbart der Betreiber von Eisenbahnanlagen mit den Zugangsberechtigten die Eckwerte der leistungsabhängigen Entgeltregelung, insbesondere die Dauer von Verspätungen und die Grenzwerte, ab denen nach Maßgabe der leistungsabhängigen Entgeltregelung Zahlungen fällig werden, und zwar sowohl für Einzelfahrten als auch für sämtliche Zugbewegungen, die ein Eisenbahnverkehrsunternehmen in einer bestimmten Zeit durchführt.b)Der Betreiber von Eisenbahnanlagen teilt den Eisenbahnverkehrsunternehmen den Netzfahrplan, anhand dessen die Verspätungen berechnet werden, mindestens fünf Tage vor der Zugfahrt mit. Im Falle höherer Gewalt oder kurzfristiger Netzfahrplanänderungen kann der Betreiber von Eisenbahnanlagen eine kürzere Mitteilungsfrist anwenden.c)Alle Verspätungen sind einer der nachstehenden Kategorien und Unterkategorien zuzuordnen:1.Betriebs-/Planungsmanagement des Betreibers von Eisenbahnanlagen1.1Fahrplanerstellung1.2Zugbildung1.3Fehler im Betriebsverfahren1.4Falsche Anwendung der Vorrangregeln1.5Personal1.6Andere Ursachen2.Infrastruktureinrichtungen des Betreibers von Eisenbahnanlagen2.1Signalanlagen2.2Signalanlagen an Bahnübergängen2.3Telekommunikationsanlagen2.4Stromversorgungseinrichtungen2.5Gleis2.6Bauwerke2.7Personal2.8Andere Ursachen3.Dem Betreiber von Eisenbahnanlagen zuzuschreibende bautechnische Ursachen3.1Geplante Bauarbeiten3.2Probleme bei der Ausführung von Bauarbeiten3.3Geschwindigkeitsbeschränkung wegen schadhafter Gleise3.4Andere Ursachen4.Anderen Betreibern von Eisenbahnanlagen zuzuschreibende Probleme4.1verursacht durch den vorgelagerten Betreiber von Eisenbahnanlagen4.2verursacht durch den nachgelagerten Betreiber von Eisenbahnanlagen5.Dem Eisenbahnverkehrsunternehmen zuzuschreibende kommerzielle Ursachen5.1Überschreitung der Haltezeit5.2Antrag des Eisenbahnverkehrsunternehmens5.3Ladevorgänge5.4Ladeprobleme5.5Zugvorbereitung5.6Personal5.7Andere Ursachen6.Fahrzeuge des Eisenbahnverkehrsunternehmens6.1Umlaufplanerstellung und -änderung6.2Zugbildung durch das Eisenbahnverkehrsunternehmen6.3Probleme mit Reisezugwagen6.4Probleme mit Güterwagen6.5Probleme mit Fahrzeugen, Lokomotiven und Triebwagen6.6Personal6.7Andere Ursachen7.Anderen Eisenbahnverkehrsunternehmen zuzuschreibende Probleme7.1verursacht durch das nachgelagerte Eisenbahnverkehrsunternehmen7.2verursacht durch das vorgelagerte Eisenbahnverkehrsunternehmen8.Externe Ursachen, die weder dem Betreiber von Eisenbahnanlagen noch dem Eisenbahnverkehrsunternehmen zuzuschreiben sind8.1Streik8.2Verwaltungsformalitäten8.3Äußere Einflüsse8.4Wetterbedingte Auswirkungen und natürliche Ursachen8.5Verspätung durch externe Ursachen im nachgelagerten Schienennetz8.6Andere Ursachen9.Sekundäre Ursachen, die weder dem Betreiber von Eisenbahnanlagen noch dem Eisenbahnverkehrsunternehmen zuzuschreiben sind9.1Gefährliche Ereignisse, Unfälle und Risiken9.2Streckenbelegung wegen Verspätung desselben Zuges9.3Streckenbelegung wegen Verspätung eines anderen Zuges9.4Umlauf9.5Anschlüsse9.6Weitere Untersuchung erforderlich.d)Verspätungen sollten nach Möglichkeit nur einer einzigen Organisation zugeschrieben werden, wobei sowohl die Verantwortung für die Störung als auch die Fähigkeit zur Wiederherstellung des normalen Verkehrsbetriebs zu berücksichtigen sind.e)Bei der Berechnung der Zahlungen ist die durchschnittliche Verspätung von Eisenbahnverkehrsdiensten zu berücksichtigen, für die ähnliche Pünktlichkeitsanforderungen gelten.f)Der Betreiber von Eisenbahnanlagen teilt den Eisenbahnverkehrsunternehmen so rasch wie möglich die Berechnung der nach der leistungsabhängigen Entgeltregelung fälligen Zahlungen mit. Die Berechnung umfasst sämtliche verspäteten Zugfahrten innerhalb eines Zeitraums von höchstens einem Monat.g)Unbeschadet der bestehenden Rechtsbehelfe und des § 66 ist für Streitfälle in Bezug auf die leistungsabhängige Entgeltregelung ein Streitbeilegungssystem einzurichten, damit solche Angelegenheiten rasch bereinigt werden können. Dieses Streitbeilegungssystem gewährleistet Unparteilichkeit gegenüber den beteiligten Parteien. Gelangt dieses System zur Anwendung, ist innerhalb von zehn Arbeitstagen eine Entscheidung zu treffen.h)Auf der Grundlage der in der leistungsabhängigen Entgeltregelung vereinbarten Eckwerte veröffentlicht der Betreiber von Eisenbahnanlagen einmal jährlich das von den Eisenbahnverkehrsunternehmen im Jahresdurchschnitt erzielte Leistungsniveau. Um ein vereinbartes Leistungsniveau zu erreichen und die wirtschaftliche Tragfähigkeit eines Verkehrsdienstes nicht zu gefährden, vereinbart der Betreiber von Eisenbahnanlagen mit den Zugangsberechtigten die Eckwerte der leistungsabhängigen Entgeltregelung, insbesondere die Dauer von Verspätungen und die Grenzwerte, ab denen nach Maßgabe der leistungsabhängigen Entgeltregelung Zahlungen fällig werden, und zwar sowohl für Einzelfahrten als auch für sämtliche Zugbewegungen, die ein Eisenbahnverkehrsunternehmen in einer bestimmten Zeit durchführt. Der Betreiber von Eisenbahnanlagen teilt den Eisenbahnverkehrsunternehmen den Netzfahrplan, anhand dessen die Verspätungen berechnet werden, mindestens fünf Tage vor der Zugfahrt mit. Im Falle höherer Gewalt oder kurzfristiger Netzfahrplanänderungen kann der Betreiber von Eisenbahnanlagen eine kürzere Mitteilungsfrist anwenden. Alle Verspätungen sind einer der nachstehenden Kategorien und Unterkategorien zuzuordnen:1.Betriebs-/Planungsmanagement des Betreibers von Eisenbahnanlagen1.1Fahrplanerstellung1.2Zugbildung1.3Fehler im Betriebsverfahren1.4Falsche Anwendung der Vorrangregeln1.5Personal1.6Andere Ursachen2.Infrastruktureinrichtungen des Betreibers von Eisenbahnanlagen2.1Signalanlagen2.2Signalanlagen an Bahnübergängen2.3Telekommunikationsanlagen2.4Stromversorgungseinrichtungen2.5Gleis2.6Bauwerke2.7Personal2.8Andere Ursachen3.Dem Betreiber von Eisenbahnanlagen zuzuschreibende bautechnische Ursachen3.1Geplante Bauarbeiten3.2Probleme bei der Ausführung von Bauarbeiten3.3Geschwindigkeitsbeschränkung wegen schadhafter Gleise3.4Andere Ursachen4.Anderen Betreibern von Eisenbahnanlagen zuzuschreibende Probleme4.1verursacht durch den vorgelagerten Betreiber von Eisenbahnanlagen4.2verursacht durch den nachgelagerten Betreiber von Eisenbahnanlagen5.Dem Eisenbahnverkehrsunternehmen zuzuschreibende kommerzielle Ursachen5.1Überschreitung der Haltezeit5.2Antrag des Eisenbahnverkehrsunternehmens5.3Ladevorgänge5.4Ladeprobleme5.5Zugvorbereitung5.6Personal5.7Andere Ursachen6.Fahrzeuge des Eisenbahnverkehrsunternehmens6.1Umlaufplanerstellung und -änderung6.2Zugbildung durch das Eisenbahnverkehrsunternehmen6.3Probleme mit Reisezugwagen6.4Probleme mit Güterwagen6.5Probleme mit Fahrzeugen, Lokomotiven und Triebwagen6.6Personal6.7Andere Ursachen7.Anderen Eisenbahnverkehrsunternehmen zuzuschreibende Probleme7.1verursacht durch das nachgelagerte Eisenbahnverkehrsunternehmen7.2verursacht durch das vorgelagerte Eisenbahnverkehrsunternehmen8.Externe Ursachen, die weder dem Betreiber von Eisenbahnanlagen noch dem Eisenbahnverkehrsunternehmen zuzuschreiben sind8.1Streik8.2Verwaltungsformalitäten8.3Äußere Einflüsse8.4Wetterbedingte Auswirkungen und natürliche Ursachen8.5Verspätung durch externe Ursachen im nachgelagerten Schienennetz8.6Andere Ursachen9.Sekundäre Ursachen, die weder dem Betreiber von Eisenbahnanlagen noch dem Eisenbahnverkehrsunternehmen zuzuschreiben sind9.1Gefährliche Ereignisse, Unfälle und Risiken9.2Streckenbelegung wegen Verspätung desselben Zuges9.3Streckenbelegung wegen Verspätung eines anderen Zuges9.4Umlauf9.5Anschlüsse9.6Weitere Untersuchung erforderlich. Betriebs-/Planungsmanagement des Betreibers von Eisenbahnanlagen Fahrplanerstellung Zugbildung Fehler im Betriebsverfahren Falsche Anwendung der Vorrangregeln Personal Andere Ursachen Infrastruktureinrichtungen des Betreibers von Eisenbahnanlagen Signalanlagen Signalanlagen an Bahnübergängen Telekommunikationsanlagen Stromversorgungseinrichtungen Gleis Bauwerke Personal Andere Ursachen Dem Betreiber von Eisenbahnanlagen zuzuschreibende bautechnische Ursachen Geplante Bauarbeiten Probleme bei der Ausführung von Bauarbeiten Geschwindigkeitsbeschränkung wegen schadhafter Gleise Andere Ursachen Anderen Betreibern von Eisenbahnanlagen zuzuschreibende Probleme verursacht durch den vorgelagerten Betreiber von Eisenbahnanlagen verursacht durch den nachgelagerten Betreiber von Eisenbahnanlagen Dem Eisenbahnverkehrsunternehmen zuzuschreibende kommerzielle Ursachen Überschreitung der Haltezeit Antrag des Eisenbahnverkehrsunternehmens Ladevorgänge Ladeprobleme Zugvorbereitung Personal Andere Ursachen Fahrzeuge des Eisenbahnverkehrsunternehmens Umlaufplanerstellung und -änderung Zugbildung durch das Eisenbahnverkehrsunternehmen Probleme mit Reisezugwagen Probleme mit Güterwagen Probleme mit Fahrzeugen, Lokomotiven und Triebwagen Personal Andere Ursachen Anderen Eisenbahnverkehrsunternehmen zuzuschreibende Probleme verursacht durch das nachgelagerte Eisenbahnverkehrsunternehmen verursacht durch das vorgelagerte Eisenbahnverkehrsunternehmen Externe Ursachen, die weder dem Betreiber von Eisenbahnanlagen noch dem Eisenbahnverkehrsunternehmen zuzuschreiben sind Streik Verwaltungsformalitäten Äußere Einflüsse Wetterbedingte Auswirkungen und natürliche Ursachen Verspätung durch externe Ursachen im nachgelagerten Schienennetz Andere Ursachen Sekundäre Ursachen, die weder dem Betreiber von Eisenbahnanlagen noch dem Eisenbahnverkehrsunternehmen zuzuschreiben sind Gefährliche Ereignisse, Unfälle und Risiken Streckenbelegung wegen Verspätung desselben Zuges Streckenbelegung wegen Verspätung eines anderen Zuges Umlauf Anschlüsse Weitere Untersuchung erforderlich. Verspätungen sollten nach Möglichkeit nur einer einzigen Organisation zugeschrieben werden, wobei sowohl die Verantwortung für die Störung als auch die Fähigkeit zur Wiederherstellung des normalen Verkehrsbetriebs zu berücksichtigen sind. Bei der Berechnung der Zahlungen ist die durchschnittliche Verspätung von Eisenbahnverkehrsdiensten zu berücksichtigen, für die ähnliche Pünktlichkeitsanforderungen gelten. Der Betreiber von Eisenbahnanlagen teilt den Eisenbahnverkehrsunternehmen so rasch wie möglich die Berechnung der nach der leistungsabhängigen Entgeltregelung fälligen Zahlungen mit. Die Berechnung umfasst sämtliche verspäteten Zugfahrten innerhalb eines Zeitraums von höchstens einem Monat. Unbeschadet der bestehenden Rechtsbehelfe und des § 66 ist für Streitfälle in Bezug auf die leistungsabhängige Entgeltregelung ein Streitbeilegungssystem einzurichten, damit solche Angelegenheiten rasch bereinigt werden können. Dieses Streitbeilegungssystem gewährleistet Unparteilichkeit gegenüber den beteiligten Parteien. Gelangt dieses System zur Anwendung, ist innerhalb von zehn Arbeitstagen eine Entscheidung zu treffen. Auf der Grundlage der in der leistungsabhängigen Entgeltregelung vereinbarten Eckwerte veröffentlicht der Betreiber von Eisenbahnanlagen einmal jährlich das von den Eisenbahnverkehrsunternehmen im Jahresdurchschnitt erzielte Leistungsniveau.
+1. Die Paare, die von den Betreibern von Eisenbahnanlagen zu berücksichtigen sind, wenn sie eine Liste von Marktsegmenten im Hinblick auf die Einführung von Aufschlägen in der Entgeltregelung nach § 36 Absatz 1 festlegen, umfassen mindestens die folgenden:
+
+a) Personenverkehr/Güterverkehr;
+
+b) Gefahrgutzüge/andere Güterzüge;
+
+c) Inländischer Verkehr/grenzüberschreitender Verkehr;
+
+d) Kombinierter Verkehr/Direktverkehr;
+
+e) Personenstadt- oder -regionalverkehr/Personenfernverkehr;
+
+f) Ganzzüge/Einzelwagenverkehr;
+
+g) Netzfahrplan/Ad-hoc-Verkehr.
+
+2. Für leistungsabhängige Entgeltregelungen nach § 39 gelten die folgenden Grundsätze:
+
+a) Um ein vereinbartes Leistungsniveau zu erreichen und die wirtschaftliche Tragfähigkeit eines Verkehrsdienstes nicht zu gefährden, vereinbart der Betreiber von Eisenbahnanlagen mit den Zugangsberechtigten die Eckwerte der leistungsabhängigen Entgeltregelung, insbesondere die Dauer von Verspätungen und die Grenzwerte, ab denen nach Maßgabe der leistungsabhängigen Entgeltregelung Zahlungen fällig werden, und zwar sowohl für Einzelfahrten als auch für sämtliche Zugbewegungen, die ein Eisenbahnverkehrsunternehmen in einer bestimmten Zeit durchführt.
+
+b) Der Betreiber von Eisenbahnanlagen teilt den Eisenbahnverkehrsunternehmen den Netzfahrplan, anhand dessen die Verspätungen berechnet werden, mindestens fünf Tage vor der Zugfahrt mit. Im Falle höherer Gewalt oder kurzfristiger Netzfahrplanänderungen kann der Betreiber von Eisenbahnanlagen eine kürzere Mitteilungsfrist anwenden.
+
+c) Alle Verspätungen sind einer der nachstehenden Kategorien und Unterkategorien zuzuordnen:
+
+1. Betriebs-/Planungsmanagement des Betreibers von Eisenbahnanlagen
+
+1.1 Fahrplanerstellung
+
+1.2 Zugbildung
+
+1.3 Fehler im Betriebsverfahren
+
+1.4 Falsche Anwendung der Vorrangregeln
+
+1.5 Personal
+
+1.6 Andere Ursachen
+
+2. Infrastruktureinrichtungen des Betreibers von Eisenbahnanlagen
+
+2.1 Signalanlagen
+
+2.2 Signalanlagen an Bahnübergängen
+
+2.3 Telekommunikationsanlagen
+
+2.4 Stromversorgungseinrichtungen
+
+2.5 Gleis
+
+2.6 Bauwerke
+
+2.7 Personal
+
+2.8 Andere Ursachen
+
+3. Dem Betreiber von Eisenbahnanlagen zuzuschreibende bautechnische Ursachen
+
+3.1 Geplante Bauarbeiten
+
+3.2 Probleme bei der Ausführung von Bauarbeiten
+
+3.3 Geschwindigkeitsbeschränkung wegen schadhafter Gleise
+
+3.4 Andere Ursachen
+
+4. Anderen Betreibern von Eisenbahnanlagen zuzuschreibende Probleme
+
+4.1 verursacht durch den vorgelagerten Betreiber von Eisenbahnanlagen
+
+4.2 verursacht durch den nachgelagerten Betreiber von Eisenbahnanlagen
+
+5. Dem Eisenbahnverkehrsunternehmen zuzuschreibende kommerzielle Ursachen
+
+5.1 Überschreitung der Haltezeit
+
+5.2 Antrag des Eisenbahnverkehrsunternehmens
+
+5.3 Ladevorgänge
+
+5.4 Ladeprobleme
+
+5.5 Zugvorbereitung
+
+5.6 Personal
+
+5.7 Andere Ursachen
+
+6. Fahrzeuge des Eisenbahnverkehrsunternehmens
+
+6.1 Umlaufplanerstellung und -änderung
+
+6.2 Zugbildung durch das Eisenbahnverkehrsunternehmen
+
+6.3 Probleme mit Reisezugwagen
+
+6.4 Probleme mit Güterwagen
+
+6.5 Probleme mit Fahrzeugen, Lokomotiven und Triebwagen
+
+6.6 Personal
+
+6.7 Andere Ursachen
+
+7. Anderen Eisenbahnverkehrsunternehmen zuzuschreibende Probleme
+
+7.1 verursacht durch das nachgelagerte Eisenbahnverkehrsunternehmen
+
+7.2 verursacht durch das vorgelagerte Eisenbahnverkehrsunternehmen
+
+8. Externe Ursachen, die weder dem Betreiber von Eisenbahnanlagen noch dem Eisenbahnverkehrsunternehmen zuzuschreiben sind
+
+8.1 Streik
+
+8.2 Verwaltungsformalitäten
+
+8.3 Äußere Einflüsse
+
+8.4 Wetterbedingte Auswirkungen und natürliche Ursachen
+
+8.5 Verspätung durch externe Ursachen im nachgelagerten Schienennetz
+
+8.6 Andere Ursachen
+
+9. Sekundäre Ursachen, die weder dem Betreiber von Eisenbahnanlagen noch dem Eisenbahnverkehrsunternehmen zuzuschreiben sind
+
+9.1 Gefährliche Ereignisse, Unfälle und Risiken
+
+9.2 Streckenbelegung wegen Verspätung desselben Zuges
+
+9.3 Streckenbelegung wegen Verspätung eines anderen Zuges
+
+9.4 Umlauf
+
+9.5 Anschlüsse
+
+9.6 Weitere Untersuchung erforderlich.
+
+d) Verspätungen sollten nach Möglichkeit nur einer einzigen Organisation zugeschrieben werden, wobei sowohl die Verantwortung für die Störung als auch die Fähigkeit zur Wiederherstellung des normalen Verkehrsbetriebs zu berücksichtigen sind.
+
+e) Bei der Berechnung der Zahlungen ist die durchschnittliche Verspätung von Eisenbahnverkehrsdiensten zu berücksichtigen, für die ähnliche Pünktlichkeitsanforderungen gelten.
+
+f) Der Betreiber von Eisenbahnanlagen teilt den Eisenbahnverkehrsunternehmen so rasch wie möglich die Berechnung der nach der leistungsabhängigen Entgeltregelung fälligen Zahlungen mit. Die Berechnung umfasst sämtliche verspäteten Zugfahrten innerhalb eines Zeitraums von höchstens einem Monat.
+
+g) Unbeschadet der bestehenden Rechtsbehelfe und des § 66 ist für Streitfälle in Bezug auf die leistungsabhängige Entgeltregelung ein Streitbeilegungssystem einzurichten, damit solche Angelegenheiten rasch bereinigt werden können. Dieses Streitbeilegungssystem gewährleistet Unparteilichkeit gegenüber den beteiligten Parteien. Gelangt dieses System zur Anwendung, ist innerhalb von zehn Arbeitstagen eine Entscheidung zu treffen.
+
+h) Auf der Grundlage der in der leistungsabhängigen Entgeltregelung vereinbarten Eckwerte veröffentlicht der Betreiber von Eisenbahnanlagen einmal jährlich das von den Eisenbahnverkehrsunternehmen im Jahresdurchschnitt erzielte Leistungsniveau.
 
 ### Anlage 8 — (weggefallen)
 
-### Anlage 9 — (zu § 70 Absatz 1)
+### Anlage 9 — (zu § 70 Absatz 1) Der Regulierungsbehörde auf Verlangen vorzulegende Buchführungsdaten
 
-1. Getrennte Rechnungsführung: a)getrennte Gewinn- und Verlustrechnungen und Bilanzen für die Bereiche Güterverkehr, Personenverkehr und den Betrieb der Schienenwege und Serviceeinrichtungen;b)genaue und transparente Angaben über einzelne Quellen und Verwendungen von öffentlichen Geldern und Ausgleichsleistungen anderer Art. Dazu gehört auch eine detaillierte Übersicht über die Zahlungsströme der Unternehmen, damit festgestellt werden kann, wofür diese öffentlichen Mittel und Ausgleichsleistungen anderer Art verwendet wurden;c)Aufwands- und Ertragsposten, anhand derer sich nach den Anforderungen der Regulierungsbehörde feststellen lässt, ob zwischen den verschiedenen Tätigkeitsbereichen eine Quersubvention stattgefunden hat;d)das für die Aufteilung der Kosten auf die einzelnen Tätigkeitsbereiche angewendete Verfahren;e)falls das regulierte Unternehmen Teil einer Unternehmensgruppe ist, vollständige Angaben über Zahlungen zwischen den Unternehmen der Gruppe. getrennte Gewinn- und Verlustrechnungen und Bilanzen für die Bereiche Güterverkehr, Personenverkehr und den Betrieb der Schienenwege und Serviceeinrichtungen; genaue und transparente Angaben über einzelne Quellen und Verwendungen von öffentlichen Geldern und Ausgleichsleistungen anderer Art. Dazu gehört auch eine detaillierte Übersicht über die Zahlungsströme der Unternehmen, damit festgestellt werden kann, wofür diese öffentlichen Mittel und Ausgleichsleistungen anderer Art verwendet wurden; Aufwands- und Ertragsposten, anhand derer sich nach den Anforderungen der Regulierungsbehörde feststellen lässt, ob zwischen den verschiedenen Tätigkeitsbereichen eine Quersubvention stattgefunden hat; das für die Aufteilung der Kosten auf die einzelnen Tätigkeitsbereiche angewendete Verfahren; falls das regulierte Unternehmen Teil einer Unternehmensgruppe ist, vollständige Angaben über Zahlungen zwischen den Unternehmen der Gruppe.
+(Fundstelle: BGBl. I 2016, 2121)
 
-2. Kontrolle der Wegeentgelte: a)verschiedene Kostenkategorien, insbesondere hinreichende Informationen über die Grenzkosten oder direkten Kosten der einzelnen Dienste oder Gruppen von Diensten, um eine Kontrolle der Wegeentgelte zu ermöglichen;b)hinreichende Angaben, um eine Kontrolle der Einzelentgelte, die für Dienste (oder Gruppen von Diensten) entrichtet werden, zu ermöglichen. Auf Verlangen der Regulierungsbehörde gehören dazu auch Angaben zum Umfang einzelner Dienste, zu den Preisen für einzelne Dienste sowie zu den Gesamteinnahmen, die aus den von internen und externen Kunden für einzelne Dienste entrichteten Entgelten erzielt werden;c)nach der von der Regulierungsbehörde geforderten Kostenrechnungsmethode Angaben zu den Kosten einzelner Dienste (oder Gruppen von Diensten) und den daraus erzielten Einnahmen, damit eine etwaige wettbewerbswidrige Preispolitik (Quersubventionen, Verdrängungspreise und überhöhte Preise) festgestellt werden kann. verschiedene Kostenkategorien, insbesondere hinreichende Informationen über die Grenzkosten oder direkten Kosten der einzelnen Dienste oder Gruppen von Diensten, um eine Kontrolle der Wegeentgelte zu ermöglichen; hinreichende Angaben, um eine Kontrolle der Einzelentgelte, die für Dienste (oder Gruppen von Diensten) entrichtet werden, zu ermöglichen. Auf Verlangen der Regulierungsbehörde gehören dazu auch Angaben zum Umfang einzelner Dienste, zu den Preisen für einzelne Dienste sowie zu den Gesamteinnahmen, die aus den von internen und externen Kunden für einzelne Dienste entrichteten Entgelten erzielt werden; nach der von der Regulierungsbehörde geforderten Kostenrechnungsmethode Angaben zu den Kosten einzelner Dienste (oder Gruppen von Diensten) und den daraus erzielten Einnahmen, damit eine etwaige wettbewerbswidrige Preispolitik (Quersubventionen, Verdrängungspreise und überhöhte Preise) festgestellt werden kann.
+1. Getrennte Rechnungsführung:
 
-3. Angaben zur finanziellen Leistungsfähigkeit: a)Erklärung zur finanziellen Leistungsfähigkeit,b)Ausgabenerklärung (Übersicht),c)Erklärung zu den Instandhaltungsausgaben,d)Erklärung zu den Betriebsausgaben,e)Gewinn- und Verlustrechnung. Erklärung zur finanziellen Leistungsfähigkeit, Ausgabenerklärung (Übersicht), Erklärung zu den Instandhaltungsausgaben, Erklärung zu den Betriebsausgaben, Gewinn- und Verlustrechnung.
+a) getrennte Gewinn- und Verlustrechnungen und Bilanzen für die Bereiche Güterverkehr, Personenverkehr und den Betrieb der Schienenwege und Serviceeinrichtungen;
+
+b) genaue und transparente Angaben über einzelne Quellen und Verwendungen von öffentlichen Geldern und Ausgleichsleistungen anderer Art. Dazu gehört auch eine detaillierte Übersicht über die Zahlungsströme der Unternehmen, damit festgestellt werden kann, wofür diese öffentlichen Mittel und Ausgleichsleistungen anderer Art verwendet wurden;
+
+c) Aufwands- und Ertragsposten, anhand derer sich nach den Anforderungen der Regulierungsbehörde feststellen lässt, ob zwischen den verschiedenen Tätigkeitsbereichen eine Quersubvention stattgefunden hat;
+
+d) das für die Aufteilung der Kosten auf die einzelnen Tätigkeitsbereiche angewendete Verfahren;
+
+e) falls das regulierte Unternehmen Teil einer Unternehmensgruppe ist, vollständige Angaben über Zahlungen zwischen den Unternehmen der Gruppe.
+
+2. Kontrolle der Wegeentgelte:
+
+a) verschiedene Kostenkategorien, insbesondere hinreichende Informationen über die Grenzkosten oder direkten Kosten der einzelnen Dienste oder Gruppen von Diensten, um eine Kontrolle der Wegeentgelte zu ermöglichen;
+
+b) hinreichende Angaben, um eine Kontrolle der Einzelentgelte, die für Dienste (oder Gruppen von Diensten) entrichtet werden, zu ermöglichen. Auf Verlangen der Regulierungsbehörde gehören dazu auch Angaben zum Umfang einzelner Dienste, zu den Preisen für einzelne Dienste sowie zu den Gesamteinnahmen, die aus den von internen und externen Kunden für einzelne Dienste entrichteten Entgelten erzielt werden;
+
+c) nach der von der Regulierungsbehörde geforderten Kostenrechnungsmethode Angaben zu den Kosten einzelner Dienste (oder Gruppen von Diensten) und den daraus erzielten Einnahmen, damit eine etwaige wettbewerbswidrige Preispolitik (Quersubventionen, Verdrängungspreise und überhöhte Preise) festgestellt werden kann.
+
+3. Angaben zur finanziellen Leistungsfähigkeit:
+
+a) Erklärung zur finanziellen Leistungsfähigkeit,
+
+b) Ausgabenerklärung (Übersicht),
+
+c) Erklärung zu den Instandhaltungsausgaben,
+
+d) Erklärung zu den Betriebsausgaben,
+
+e) Gewinn- und Verlustrechnung.

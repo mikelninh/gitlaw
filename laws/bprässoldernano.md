@@ -1,5 +1,4 @@
-# Anordnung des Bundespräsidenten über die Ernennung und Entlassung der
-Soldaten
+# Anordnung des Bundespräsidenten über die Ernennung und Entlassung der Soldaten
 
 **Abkürzung:** BPräsSoldErnAnO
 **Ausfertigungsdatum:** 1969-07-10
